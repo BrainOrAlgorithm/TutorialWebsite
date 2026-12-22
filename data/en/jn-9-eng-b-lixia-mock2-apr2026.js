@@ -898,7 +898,7 @@ zw: {
   "sec-5|4|kind": "类型",
   "sec-5|5|force sb to do sth": "促使",
   "sec-5|6|provide sb with sth": "给 AI 提供",
-  "sec-5|8|help with": "帮忙处理",
+  "sec-5|8|help with": "帮忙",
   "sec-5|9|look for": "找",
   "sec-5|12|the clearer ..., the better ...": "越清楚，它的表现就会越好",
   "sec-5|13|more than": "不止",

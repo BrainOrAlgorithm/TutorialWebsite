@@ -6695,7 +6695,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I also ask AI to help with job descriptions.",
-          "zh": "我还会请 AI 帮忙处理与求职有关的描述。",
+          "zh": "我还会请 AI 帮忙写职位描述。",
           "words": [
             {
               "w": "help with",

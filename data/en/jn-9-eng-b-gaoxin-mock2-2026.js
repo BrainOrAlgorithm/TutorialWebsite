@@ -32,7 +32,7 @@
   ask: "问的是：关于这门书法课，哪一句说得对。四个选项说的是四件事，要一个一个回到海报里核对。",
   m: [
     ["B|a part of the Art Month","意思相同",4,"a special part of our city's Art Month","海报说，它是我市“艺术月”活动中一个特别的组成部分。去掉“特别的”，就是 B 选项说的“艺术月”活动的一部分。","“艺术月”活动的一部分","“艺术月”活动中一个特别的组成部分"],
-    ["4|It","指的是",3,"Chinese calligraphy(书法) course","这一句开头的 It（它），指的是上一句里的 Chinese calligraphy course（中国书法课程）。所以说的就是题目问的这门课。","它","中国书法课程"] ],
+    ["4|It","指的是",3,"Chinese calligraphy(书法) course","说到“艺术月”的这一句，开头是 It（它）。It 指的是上一句里的 Chinese calligraphy course（中国书法课程）。所以这一句说的就是题目问的这门课。","它","中国书法课程"] ],
   l: "海报说这门课是“艺术月”活动的一部分，和 B 选项一致，所以选 B。",
   w: {
     A: "海报说 Paper is provided（纸张由课程提供），不用自己预订。可以预订的是 the beginners' tool set（初学者工具套装）。",
@@ -116,7 +116,7 @@
 "29": {
   ask: "问的是：这个故事告诉我们什么道理。道理常写在最后，所以重点看第 5 段 Emily 明白了什么。",
   m: [
-    ["17|It","指的是",16,"her connection to the kite","这一句开头的 It（它），指的是上一句里的 her connection to the kite（她与那只风筝之间的联系）。","","她与那只风筝之间的联系"],
+    ["17|It","指的是",16,"her connection to the kite","第 5 段说到 the memories（回忆）的这一句，开头是 It（它）。It 指的是上一句里的 her connection to the kite（她与那只风筝之间的联系）。","","她与那只风筝之间的联系"],
     ["D|value","珍惜的就是它",17,"the memories","value 在这里是动词“珍惜”。Emily 发现，她和风筝的联系不仅仅在于风筝这个物体，更在于回忆。所以要珍惜的是这些回忆。","珍惜","回忆"],
     ["D|happy family time","说的是同一件事",17,"flying it with her family","这些回忆是她和家人一起放风筝时留下的。和家人一起放风筝，就是 D 选项说的家庭时光。","快乐的家庭时光","和家人一起放这只风筝"],
     ["D|happy family time","意思相同",14,"the happy time together","第 5 段还说，每个人都享受着在一起的快乐时光。这就是快乐的家庭时光。","快乐的家庭时光","在一起的快乐时光"] ],
@@ -147,14 +147,14 @@
   m: [
     ["题目|the two examples","第一个例子",8,"some players","第一个例子说的是一些运动员。他们可能是完美主义者，为了取得尽可能好的成绩而努力。","这两个例子","一些运动员"],
     ["题目|the two examples","第二个例子",12,"a doctor","第二个例子说的是医生做手术。大家都希望手术做得完美，所以这时候需要完美。","这两个例子","医生"],
-    ["C|good results","例子要说明的",7,"It can be good","第一个例子前面的这一句说，这样做可以是一件好事。两个例子说的也都是好的一面。","好的结果","可以是一件好事"],
-    ["7|always try to be excellent","说的是同一件事",4,"always try to do everything perfectly","这一句说，完美主义者总是努力把每件事都做得完美，这就是在追求卓越。第 2 段说追求卓越可以是好事，也就是说完美主义有好的一面。","始终努力追求卓越","总是努力把每件事都做得完美"] ],
+    ["C|good results","例子要说明的",7,"It can be good","第一个例子前面的这一句说，始终努力追求卓越可以是一件好事。两个例子说的也都是好的一面。","好的结果","可以是一件好事"],
+    ["7|always try to be excellent","说的是同一件事",4,"always try to do everything perfectly","第 1 段说，完美主义者总是努力把每件事都做得完美，这就是在追求卓越。第 2 段说追求卓越可以是好事，也就是说完美主义有好的一面。","始终努力追求卓越","总是努力把每件事都做得完美"] ],
   l: "两个例子都在说明追求完美可以是好事，所以选 C：完美主义可能带来好的结果。",
   w: {
-    A: "原文只说 some players may be perfectionists（一些运动员可能就是完美主义者），没有说运动员应该这样做。",
+    A: "原文只说 some players may be perfectionists（一些运动员可能就是完美主义者），没有说运动员应该成为完美主义者。",
     B: "完美主义的 bad effects（不良影响）是第 3 段才说的。第 2 段的两个例子说的是好处。",
     C: "和例子前面的 It can be good（可以是一件好事）意思一致。",
-    D: "原文没有说只有完美主义者才能成功。Only（只有）这个词说得太满了。" },
+    D: "原文没有说只有完美主义者才能成功，只说一些运动员可能是完美主义者，他们为了好成绩而努力。" },
   k: "写作意图：例子用来说明什么",
   e: "容易错选 B，因为文章后面讲了很多坏处，但题目问的是第 2 段，这一段讲的是好处。" },
 "32": {
@@ -195,7 +195,7 @@
   w: {
     A: "后面举的例子在说影响有多坏，没有说这些影响常见不常见。",
     B: "“积极的”是好的意思，但后面说的饮酒过量、心脏疾病都是坏事。",
-    C: "“宝贵的”也是好的意思，和后面的 problems（问题）正好相反。",
+    C: "“宝贵的”也是好的意思，可后面举的都是 problems（问题），是坏事，对不上。",
     D: "和 bad effects（不良影响）意思相近，也和后面举的例子对得上。" },
   k: "猜词义：看后一句举的例子",
   e: "容易错选 A，因为 common effects（常见的影响）读着也通，但后面举的都是对人有害的事。" },
@@ -258,7 +258,7 @@
 "39": {
   ask: "问的是：作者写最后一段是为了什么。重点看最后一句，not 后面说的不是重点，but 后面说的才是重点。",
   m: [
-    ["18|forbid(禁止) all the ads","这不是重点",19,"not whether to turn down ads","上一句先问，要不要禁止所有的广告。这一句回答说，关键可能不在于要不要拒绝广告。turn down 是“拒绝”。","禁止所有的广告","不在于要不要拒绝广告"],
+    ["18|forbid(禁止) all the ads","这不是重点",19,"not whether to turn down ads","这一段的倒数第二句先问，要不要禁止所有的广告。最后一句回答说，关键也许不在于要不要拒绝广告。turn down 是“拒绝”。","禁止所有的广告","不在于要不要拒绝广告"],
     ["D|realize","意思相近",19,"understand","but 是“而是”，后面才是作者真正想说的话：帮助自己去了解。realize 是“认识到”，和 understand（了解）意思相近。","认识到","了解"],
     ["D|the effect of ads","意思相同",19,"the influence of ads","effect 和 influence 都是“影响”。要了解的就是广告的影响，和 D 选项说的一样。","广告的影响","广告的影响"] ],
   l: "作者想让大家了解广告的影响，所以选 D：提醒人们认识到广告的影响。",
@@ -311,7 +311,7 @@
   l: "第二种回应虽然一开始不舒服，但可能让人更好地理解问题，所以填 A。",
   w: {
     A: "But（但）接上一句的“没那么让人舒服”，后面说有用的地方，又能接下一句。",
-    B: "“学生应该自己解决问题”和这一段不一致。这一段讲的是朋友怎样帮忙，是多出来的选项。",
+    B: "这一段讲的是朋友怎样帮忙，没有说“学生应该自己解决问题”。B 是多出来的选项。",
     C: "“改变我们看待自己和他人的方式”是在说友谊的作用，填在最后一段的第 45 空。",
     D: "These good values（这些美好的品质）在这一段找不到是哪些品质。它填在第 41 空。",
     E: "They（他们）和 also（还）在这里接不上，上一句说的是一种回应，不是人。它填在第 44 空。",
@@ -337,7 +337,7 @@
     F: "“总是完全意见一致”和下一句相反，下一句说朋友会帮我们看到 another side（事情的另一面）。",
     G: "Instead（相反）接上一句的“不会只是”，they 和 them 在上一句也都找得到。" },
   k: "七选五：not 后面接 Instead",
-  e: "容易错选 E，因为 They 也能指朋友，但它讲的是说话要友好，和下一句帮我们看清自己接不上。" },
+  e: "容易错选 E，因为 E 里的 They 也能指朋友，但 E 讲的是说话要友好，和下一句帮我们看清自己接不上。" },
 "44": {
   ask: "这一空在第 4 段。这一段说朋友不应该总是说教。上一句说友谊需要温暖，要选的句子得再说一点朋友要注意的事。",
   z: "朋友们还必须避免让自己听起来不友好或者过于自以为是",
@@ -367,7 +367,7 @@
   l: "It 指友谊，also 接着说友谊的又一个作用，所以填 C：它还能改变我们看待自己和他人的方式。",
   w: {
     A: "But（但）后面的意思要和上一句相反，可上一句说的是友谊的好处，这里不用转折。它填在第 42 空。",
-    B: "“学生应该自己解决问题”和全文相反，全文讲的是朋友怎样帮助我们，是多出来的选项。",
+    B: "全文讲的是朋友怎样帮助我们，和“学生应该自己解决问题”相反。B 是多出来的选项。",
     C: "It（它）指上一句的 friendship（友谊），又接着说友谊的作用，前后连得上。",
     D: "These good values（这些美好的品质）在上一句找不到是哪些品质。它填在第 41 空。",
     E: "They（他们）在上一句找不到指哪些人。它填在第 4 段的第 44 空。",
@@ -389,7 +389,7 @@
     C: "“我受不了它”是很讨厌的意思。Susan 后面还接着打听，说明她不讨厌。",
     D: "“别在意它”用来劝人别放在心上。Li Lan 没有烦恼，不用这样劝。" },
   k: "补全对话：听到新消息的回答",
-  e: "容易错选 B，因为它是很常见的客气话，但它只能用来回答别人的感谢。" },
+  e: "容易错选 B，因为它是很常见的客气话，但它是用来回答别人的感谢的，Li Lan 没有说谢谢。" },
 "47": {
   ask: "这一空是 Li Lan 的回答。Susan 问是不是在学校里过，Li Lan 说了 No（不是），后面就要说真正去哪里。",
   z: "我们要去一个农场",
@@ -400,7 +400,7 @@
   l: "不在学校，要去的地方能种菜、挤牛奶，所以选 C：我们要去一个农场。",
   w: {
     A: "“待在学校里”和前面的 No（不是）矛盾，Li Lan 刚说了不在学校。",
-    B: "“只面向成年人”没有回答去哪里。后面说 We will learn（我们要学习），是 Li Lan 他们自己去参加。",
+    B: "“只面向成年人”没有回答去哪里。后面 Li Lan 说 We will learn（我们要学习），也没有说只让成年人去。",
     C: "说出了要去的地方，和后面的种蔬菜、挤牛奶也对得上。",
     D: "him（他）在前面的话里找不到指谁，这句话也没有回答去哪里。" },
   k: "补全对话：回答去哪里",
@@ -445,7 +445,7 @@
   w: {
     A: "约好见面以后说“到时候见”，正好结束对话。",
     B: "“我不知道”和前面的 No problem（没问题）矛盾，她已经知道时间和地点了。",
-    C: "“没关系”用来回答别人的道歉或感谢。Li Lan 没有道歉，也没有感谢她。",
+    C: "“没关系”用来回答别人的道歉或感谢。Li Lan 没有道歉，也没有说谢谢。",
     D: "“我不这么认为”是不同意，和前面的 No problem（没问题）矛盾。" },
   k: "补全对话：约好后告别",
   e: "容易错选 C，因为它和 No problem 都有“没关系”的意思，但这里要说的是告别的话。" },
@@ -453,7 +453,7 @@
   z: "礼物",
   m: [
     ["____","包括这几样",2,"a diamond, a watch, or something else special","冒号后面列出了朋友们收到的东西：钻石、手表，或者其他特别的东西。能把这几样都包括进去的词，就是“礼物”。","","钻石、手表，或者其他特别的东西"],
-    ["____","也是说礼物",3,"a surprise","下一句说，作者在想家人有没有给自己准备 a surprise（惊喜）。看到朋友们都有礼物，才会这样想。","","惊喜"] ],
+    ["____","也是说礼物",3,"a surprise","下一句说，作者在想家人有没有给自己准备 a surprise（惊喜）。后面写到，这个惊喜是一个梳妆盒，也是一份礼物。","","惊喜"] ],
   l: "钻石、手表都是毕业时收到的礼物，所以选 presents（礼物）。",
   r: "presents 是可数名词 present 的复数，作动词 received（收到）的宾语。朋友们收到的礼物不止一件，所以加 s。",
   w: {
@@ -474,7 +474,7 @@
   w: {
     A: ["conj.","wonder whether 想知道是否；whether … or not 是否","I don't know whether my parents will come to the party.","我不知道爸妈{是否}会来参加派对。","“想知道家人是否准备了惊喜”，意思通顺，后面的句子也完整。"],
     B: ["pron.","what to do 做什么","I wonder what my sister bought for Mama yesterday.","我想知道姐姐昨天给妈妈买了{什么}。","后面已经说了准备的是 a surprise（惊喜），不能再用“什么”。"],
-    C: ["adv.","where to go 去哪里","Nobody knew where she had put the small box.","没有人知道她把小盒子放在了{哪里}。","“在哪里准备惊喜”，说不通，作者想的是有没有惊喜，不是地点。"],
+    C: ["adv.","where to go 去哪里","Nobody knew where she had put the small box.","没有人知道她把小盒子放在了{哪里}。","“在哪里准备惊喜”问的是地点，可作者这时想的是有没有惊喜，不是地点。"],
     D: ["adv.","why not do sth. 为什么不做某事","Can you tell me why you were late for school?","你能告诉我你{为什么}上学迟到了吗？","“为什么准备惊喜”，说明已经知道有惊喜了，可作者这时还不知道。"] },
   k: "连词辨析：whether 表示“是否”",
   e: "容易错选 B，因为想知道的常常是“什么”，但后面已经有了 a surprise（惊喜），句子不缺东西。" },
@@ -526,7 +526,7 @@
   m: [
     ["the only thing","指的是",10,"Her silver brooch","本句的 the only thing（唯一的东西），指的是上一句里的 Her silver brooch（她的银胸针）。","唯一的东西","她的银胸针"],
     ["her mother","谁的妈妈",9,"Mama","her mother 是“她妈妈”。her（她的）指的是第 3 段里的 Mama（妈妈），所以胸针是妈妈的妈妈给的。","她妈妈","妈妈"],
-    ["____","所以很着急",12,"I would never let her","下一句作者说，要是早知道，绝不会让妈妈这样做。可见这枚胸针对妈妈非常珍贵，不是随便一件东西。","","我绝不会让她"] ],
+    ["____","所以很着急",12,"I would never let her","下一句作者说 I would never let her（我绝不会让她……）。话没有说完，意思是不会让妈妈拿胸针去换梳妆盒。可见这枚胸针对妈妈非常珍贵。","","我绝不会让她"] ],
   l: "胸针是妈妈的妈妈留给她的唯一的东西，所以选 left（留给）。",
   r: "left 是动词 leave 的过去式，要单独记。它的主语是 her mother。leave sb. sth. 是“把某物留给某人”，留下的东西就是前面的 the only thing。",
   w: {
@@ -596,7 +596,7 @@
   z: "一",
   m: [
     ["____","固定搭配",18,"every","every single day 是固定的说法，意思是“每一天”。single 让语气更重，强调一天也不少。","","每"],
-    ["____","为了换回它",18,"give me back the brooch","作者想请店主把胸针还给自己，就答应来干活。说每一天都来，才能让店主看到她的决心。","","把胸针还给我"] ],
+    ["____","为了换回它",18,"give me back the brooch","作者想请店主把胸针还给自己，就说愿意来给他干活。说每一天都来，能让店主看到她的决心。","","把胸针还给我"] ],
   l: "暑假里每一天都来干活，说 every single day，所以选 single（单个的）。",
   r: "single 是形容词，放在 every 和 day 中间，修饰 day（天）。every day 是“每天”，加上 single 语气更重，就是“每一天，一天也不少”。",
   w: {
@@ -631,7 +631,7 @@
   r: "job 是可数名词，放在 with a 后面，用单数。后面的 that started tomorrow 说明这是一份明天就开始的工作。",
   w: {
     A: ["n.","with a smile 带着微笑","The shop owner greeted me with a warm smile.","店主带着温暖的{微笑}和我打招呼。","with a smile 很常见，但“明天就开始的微笑”说不通。"],
-    B: ["n.","go on a trip 去旅行","We took a trip to the sea last July.","去年七月，我们去海边{旅行}了一次。","作者暑假里要给店主干活，原文没有说去旅行。"],
+    B: ["n.","go on a trip 去旅行","We took a trip to the sea last July.","去年七月，我们去海边做了一次{旅行}。","作者暑假里要给店主干活，原文没有说去旅行。"],
     C: ["n.","as a hobby 作为爱好","My favorite hobby is reading books in the library.","我最大的{爱好}是在图书馆看书。","给店主干活是为了换回胸针，不是作者的爱好。"],
     D: ["n.","find a job 找到工作","My cousin got a summer job at a bookstore.","我表姐在书店找到了一份暑期{工作}。","和前面的 work for him（给他干活）说的是同一件事。"] },
   k: "名词辨析：和 work for him 对上",
@@ -647,7 +647,7 @@
     A: ["adj.","get lost 迷路；feel lost 感到迷茫","I felt lost when I first came to the city.","刚来到这座城市时，我感到很{迷茫}。","作者很清楚自己要做什么（I knew what I must do），也做到了，不会迷茫。"],
     B: ["adj.","be tired of … 对……厌倦","We were tired after working in the shop all day.","在店里干了一整天活，我们都很{累}。","工作明天才开始，今天还没有干活，说不上累。"],
     C: ["adj.","be proud of … 为……自豪","My parents were proud of me for helping others.","爸妈为我帮助别人而感到{自豪}。","靠自己换回了妈妈的胸针，感到自豪很自然。"],
-    D: ["adj.","be nervous about … 为……紧张","He was nervous before he talked to the teacher.","和老师谈话之前，他很{紧张}。","紧张是开口问店主以前的心情，现在店主已经答应了。"] },
+    D: ["adj.","be nervous about … 为……紧张","He was nervous before he talked to the teacher.","和老师谈话之前，他很{紧张}。","开口问店主以前，作者可能会紧张。现在店主已经答应了，不用再紧张。"] },
   k: "形容词辨析：看做成了什么事",
   e: "容易错选 D，因为作者去商店时要鼓起勇气，但本句说的是事情办成以后的心情。" },
 "65": {
@@ -776,7 +776,7 @@ zw: {
   "sec-1-g0|20|excellent": "好",
   "sec-1-g0|20|handwriting": "字",
   "sec-1-g0|21|step-by-step": "一步一步地",
-  "sec-1-g0|24|be touched by": "被我的作品打动",
+  "sec-1-g0|24|be touched by": "打动",
   "sec-1-g1|4|in the shape of": "形",
   "sec-1-g1|7|pull": "扯走",
   "sec-1-g1|8|spend (time) doing sth": "花了好几个小时",
@@ -786,7 +786,7 @@ zw: {
   "sec-1-g1|10|turn into": "转眼已过了",
   "sec-1-g1|16|physical": "看得见、摸得着的",
   "sec-1-g1|19|lead to": "迎来",
-  "sec-1-g2|5|expect sb. to do": "期望身边的其他人也做到",
+  "sec-1-g2|5|expect sb. to do": "期望",
   "sec-1-g2|11|expectation": "标准",
   "sec-1-g2|12|carry out": "做#1",
   "sec-1-g2|12|would like sth. to be": "希望",
@@ -794,21 +794,21 @@ zw: {
   "sec-1-g2|20|fail to do": "没能",
   "sec-1-g2|24|upset": "心情低落",
   "sec-1-g3|6|be led to do": "因此",
-  "sec-1-g3|10|react to": "对一组杂乱无序的图形会作何反应",
+  "sec-1-g3|10|react to": "作何反应",
   "sec-1-g3|11|so ... that ...": "非常",
   "sec-1-g3|12|choose": "选",
   "sec-1-g3|18|create": "制造出",
   "sec-1-g3|18|alarmed": "恐慌",
-  "sec-1-g3|19|not ... but ...": "不在于要不要拒绝广告，而在于",
-  "sec-1-g3|19|make a choice": "作出更明智的选择",
+  "sec-1-g3|19|not ... but ...": "不在于",
+  "sec-1-g3|19|make a choice": "选择",
   "sec-2|4|upset": "心情很糟",
   "sec-2|6|hurt": "受伤",
   "sec-2|8|lead to": "让人",
   "sec-2|10|thoughtful": "用心的",
   "sec-2|12|make it possible for sb. to do": "让我们能够",
-  "sec-2|13|refuse to do": "拒绝看到",
+  "sec-2|13|refuse to do": "拒绝",
   "sec-2|14|self-understanding": "认识自己",
-  "sec-2|17|avoid doing sth.": "避免让自己听起来",
+  "sec-2|17|avoid doing sth.": "避免",
   "sec-2|17|be sure of oneself": "自以为是",
   "sec-2|18|feel like": "像",
   "sec-2|19|come first": "放在第一位",
@@ -817,7 +817,7 @@ zw: {
   "sec-2|24|both ... and ...": "和",
   "sec-3|2|cool": "酷",
   "sec-3|5|plant": "种",
-  "sec-3|5|milk": "挤牛奶",
+  "sec-3|5|milk": "挤",
   "sec-3|5|cow": "牛",
   "sec-3|6|else": "还",
   "sec-3|7|environmental protection": "环保",
@@ -826,10 +826,10 @@ zw: {
   "sec-4|5|admire": "很喜欢",
   "sec-4|5|store": "店",
   "sec-4|6|smile at": "笑了",
-  "sec-4|7|show sth. to sb.": "拿给我的姐妹 Christine 看",
+  "sec-4|7|show sth. to sb.": "拿给",
   "sec-4|9|exchange ... for ...": "换来",
   "sec-4|10|silver": "银",
-  "sec-4|11|leave sb. sth.": "留给她",
+  "sec-4|11|leave sb. sth.": "留给",
   "sec-4|13|touch": "抚了抚",
   "sec-4|14|more than": "比起",
   "sec-4|16|payment": "抵账",
@@ -847,6 +847,6 @@ zw: {
   "sec-7|5|think for oneself": "自己动脑思考",
   "sec-7|6|suggest doing": "建议",
   "sec-7|6|for example": "比如",
-  "sec-7|7|help sb. do sth.": "帮我们设定",
+  "sec-7|7|help sb. do sth.": "帮",
   "sec-7|7|limit": "时限" }
 };

@@ -6033,7 +6033,7 @@ window.JINAN_PAPERS.push({
               "while conj. 而（表对比）"
             ]
           },
-          "stemZh": "第 59 空：……有些骆驼自己就坐下了，有些则需要一些______，然而还有许多骆驼即使下了很大工夫也不坐下。",
+          "stemZh": "第 59 空：……有些骆驼自己就坐下了，有些则需要一些______，然而还有许多骆驼即使费了很大的力气也不坐下。",
           "optionsZh": {
             "A": "努力；力气",
             "B": "天赋；才能",
@@ -6441,7 +6441,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He [[68|ended]] up buying a nice used e-bike on Xianyu—it only cost a quarter of the new one's price.",
-          "zh": "最后他在闲鱼上买了一辆不错的二手电动车——价格只有新车的四分之一。",
+          "zh": "最后他在闲鱼上买了一辆不错的二手电动自行车——价格只有新车的四分之一。",
           "words": [
             {
               "w": "end up doing sth",
@@ -6879,7 +6879,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般过去时（end up doing）",
-          "analysis": "**① 句子结构**：主语 He，空格与 up 一起作谓语，构成短语 end up doing sth（最终做了某事），buying a nice used e-bike 是 end up 后的动名词。\n**② 判断形式**：时态：上一句时间状语 Last week（上周），破折号后又有“it only cost a quarter of ...”（过去式 cost），说的是上周已经发生的事，用一般过去时；end 是规则动词，过去式直接加 -ed。\n**③ 得出答案**：end → 一般过去时 → ended。\n**④ 代入验证**：He ended up buying a nice used e-bike on Xianyu—it only cost a quarter of the new one's price.（最后他在闲鱼上买了一辆不错的二手电动车——价格只有新车的四分之一。）\n**结论**：官方答案：ended。",
+          "analysis": "**① 句子结构**：主语 He，空格与 up 一起作谓语，构成短语 end up doing sth（最终做了某事），buying a nice used e-bike 是 end up 后的动名词。\n**② 判断形式**：时态：上一句时间状语 Last week（上周），破折号后又有“it only cost a quarter of ...”（过去式 cost），说的是上周已经发生的事，用一般过去时；end 是规则动词，过去式直接加 -ed。\n**③ 得出答案**：end → 一般过去时 → ended。\n**④ 代入验证**：He ended up buying a nice used e-bike on Xianyu—it only cost a quarter of the new one's price.（最后他在闲鱼上买了一辆不错的二手电动自行车——价格只有新车的四分之一。）\n**结论**：官方答案：ended。",
           "handout": {
             "core": "end up doing sth 最终做了某事；Last week → 一般过去时。",
             "trap": "不要写成 ends：时间线索在上一句（Last week），要联系上下文判断时态。",
@@ -6939,7 +6939,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 比较级（much + 比较级）",
-          "analysis": "**① 句子结构**：主语 they，谓语 can find，宾语 almost anything，in good condition 修饰 anything，at much ___ prices 是介词短语作状语（以……的价格）。\n**② 判断形式**：空格前有 much，much 可以修饰比较级，表示“……得多”；这里是把二手平台的价格与新品价格作比较（前文买二手电动车只花了新车价格的四分之一），所以要用比较级。\n**③ 得出答案**：low → 比较级 → lower（单音节词直接加 -er）。\n**④ 代入验证**：On platforms, they can find almost anything in good condition at much lower prices.（在平台上，他们几乎可以用低得多的价格买到任何成色良好的东西。）\n**结论**：官方答案：lower。",
+          "analysis": "**① 句子结构**：主语 they，谓语 can find，宾语 almost anything，in good condition 修饰 anything，at much ___ prices 是介词短语作状语（以……的价格）。\n**② 判断形式**：空格前有 much，much 可以修饰比较级，表示“……得多”；这里是把二手平台的价格与新品价格作比较（前文买二手电动自行车只花了新车价格的四分之一），所以要用比较级。\n**③ 得出答案**：low → 比较级 → lower（单音节词直接加 -er）。\n**④ 代入验证**：On platforms, they can find almost anything in good condition at much lower prices.（在平台上，他们几乎可以用低得多的价格买到任何成色良好的东西。）\n**结论**：官方答案：lower。",
           "handout": {
             "core": "much / far / even / a little + 比较级。",
             "trap": "不要写成 lowest：much 修饰比较级，不修饰最高级；也不能写原级 low。",

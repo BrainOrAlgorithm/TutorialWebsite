@@ -4505,7 +4505,7 @@ window.JINAN_PAPERS.push({
       "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出最佳答案完成对话。",
-      "passage": "**补全对话**\n\nLi Lan: Hi, Susan. Guess what? The Labor(劳动) Week is coming.\nSusan: ____46____ Is it at school?\nLi Lan: No. ____47____ There will be a lot of interesting activities.\nSusan: Really? What will you do there?\nLi Lan: We will learn to plant vegetables and milk the cows.\nSusan: It must be fun. ____48____ \nLi Lan: We'll also have some environmental protection activities. For example, we will turn old bottles into flower pots and plant flowers in them.\nSusan: Sounds like a good way to recycle things! ____49____ \nLi Lan: Sure. We'll start next Monday and meet at the school gate at 9:00 a.m..\nSusan: No problem. ____50____ ",
+      "passage": "**补全对话**\n\nLi Lan: Hi, Susan. Guess what? The Labor(劳动) Week is coming.\nSusan: ____46____ Is it at school?\nLi Lan: No. ____47____ There will be a lot of interesting activities.\nSusan: Really? What will you do there?\nLi Lan: We will learn to plant vegetables and milk the cows.\nSusan: It must be fun. ____48____ \nLi Lan: We'll also have some environmental protection activities. For example, we will turn old bottles into flower pots and plant flowers in them.\nSusan: Sounds like a good way to recycle things! ____49____ \nLi Lan: Sure. We'll start next Monday and meet at the school gate at 9:00 a.m.\nSusan: No problem. ____50____ ",
       "translation": [
         {
           "para": 1,
@@ -4689,7 +4689,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "Li Lan: Sure. We'll start next Monday and meet at the school gate at 9:00 a.m..",
+          "en": "Li Lan: Sure. We'll start next Monday and meet at the school gate at 9:00 a.m.",
           "zh": "Li Lan：当然可以。我们下周一开始，上午 9 点在校门口集合。",
           "words": [
             {
@@ -4865,7 +4865,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 请求与应答（Sure）",
-          "analysis": "**① 空格位置**：对话第 8 轮，Susan 称赞了旧瓶改花盆的活动后提出一个问题，Li Lan 用 Sure 回答。\n**② 线索**：空前：“Sounds like a good way to recycle things!”（听起来是个回收利用物品的好办法！）Susan 对活动很感兴趣。空后：Li Lan 答“Sure. We'll start next Monday and meet at the school gate at 9:00 a.m..”（当然可以。我们下周一开始，上午 9 点在校门口集合。）Sure 表示同意对方的请求，后面告诉 Susan 出发时间和集合地点，说明 Susan 要一起去。\n**③ 代入验证**：B 项“Can I join you?”（我可以加入你们吗？）连读：“听起来是个回收利用的好办法！我可以加入你们吗？”——“当然可以。我们下周一开始，上午 9 点在校门口集合。”——“没问题。”请求、同意、告知时间地点，环环相扣。\n**④ 排除**：A 项 Do you like the project? 也能用 Sure 回答，但后面告诉对方集合时间和地点就没有必要了，而且 Susan 最后说 No problem（没问题）表示接受安排，说明她是要参加的人。C 项 How often do you take it?（你多久参加一次）应回答频率。D 项 What can I do for it?（我能为它做什么）应回答具体任务，与 Sure 和集合时间都不对应。\n**结论**：Susan 请求加入，Li Lan 同意并告诉她集合时间地点。官方答案：B。",
+          "analysis": "**① 空格位置**：对话第 8 轮，Susan 称赞了旧瓶改花盆的活动后提出一个问题，Li Lan 用 Sure 回答。\n**② 线索**：空前：“Sounds like a good way to recycle things!”（听起来是个回收利用物品的好办法！）Susan 对活动很感兴趣。空后：Li Lan 答“Sure. We'll start next Monday and meet at the school gate at 9:00 a.m.”（当然可以。我们下周一开始，上午 9 点在校门口集合。）Sure 表示同意对方的请求，后面告诉 Susan 出发时间和集合地点，说明 Susan 要一起去。\n**③ 代入验证**：B 项“Can I join you?”（我可以加入你们吗？）连读：“听起来是个回收利用的好办法！我可以加入你们吗？”——“当然可以。我们下周一开始，上午 9 点在校门口集合。”——“没问题。”请求、同意、告知时间地点，环环相扣。\n**④ 排除**：A 项 Do you like the project? 也能用 Sure 回答，但后面告诉对方集合时间和地点就没有必要了，而且 Susan 最后说 No problem（没问题）表示接受安排，说明她是要参加的人。C 项 How often do you take it?（你多久参加一次）应回答频率。D 项 What can I do for it?（我能为它做什么）应回答具体任务，与 Sure 和集合时间都不对应。\n**结论**：Susan 请求加入，Li Lan 同意并告诉她集合时间地点。官方答案：B。",
           "handout": {
             "core": "Sure + 告知集合时间和地点 → 前面是“我能加入吗”的请求。",
             "trap": "A 项能用 Sure 回答，但与后面的集合安排和 Susan 的 No problem 衔接不上。",
@@ -4906,7 +4906,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "情景交际 · 告别用语",
-          "analysis": "**① 空格位置**：对话最后一轮，Susan 接受了集合安排，空格是整段对话的结束语。\n**② 线索**：空前：Li Lan 说“We'll start next Monday and meet at the school gate at 9:00 a.m..”（我们下周一开始，上午 9 点在校门口集合。）Susan 答“No problem.”（没问题。）已经约好了见面的时间和地点，最后自然要用告别语结束对话。\n**③ 代入验证**：A 项“See you then.”（到时候见。）then 指代前面约定的“下周一上午 9 点”。连读：“我们下周一开始，上午 9 点在校门口集合。”——“没问题。到时候见。”结束得自然得体。\n**④ 排除**：B 项 I have no idea.（我不知道）与 No problem 意思矛盾；C 项 That's all right.（没关系）用来回应道歉或感谢；D 项 I don't think so.（我不这么认为）表示不同意，与前面接受安排的 No problem 矛盾。\n**结论**：约定好时间地点后，用 See you then 道别。官方答案：A。",
+          "analysis": "**① 空格位置**：对话最后一轮，Susan 接受了集合安排，空格是整段对话的结束语。\n**② 线索**：空前：Li Lan 说“We'll start next Monday and meet at the school gate at 9:00 a.m.”（我们下周一开始，上午 9 点在校门口集合。）Susan 答“No problem.”（没问题。）已经约好了见面的时间和地点，最后自然要用告别语结束对话。\n**③ 代入验证**：A 项“See you then.”（到时候见。）then 指代前面约定的“下周一上午 9 点”。连读：“我们下周一开始，上午 9 点在校门口集合。”——“没问题。到时候见。”结束得自然得体。\n**④ 排除**：B 项 I have no idea.（我不知道）与 No problem 意思矛盾；C 项 That's all right.（没关系）用来回应道歉或感谢；D 项 I don't think so.（我不这么认为）表示不同意，与前面接受安排的 No problem 矛盾。\n**结论**：约定好时间地点后，用 See you then 道别。官方答案：A。",
           "handout": {
             "core": "约好时间地点后结束对话 → See you then.",
             "trap": "That's all right 用于回应道歉或感谢，不是告别语。",

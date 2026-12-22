@@ -232,7 +232,8 @@ body.exam-mode-active .site-h, body.exam-mode-active .page, body.exam-mode-activ
 .split-resizer-tip { display: none; } .is-dragging .split-resizer-tip { display: block; position: sticky; top: 50vh; width: 44px; margin-left: -15px; padding: 3px 0; text-align: center; font-size: 12.5px; border-radius: 6px; background: var(--ink); color: var(--card); } .is-split-resizing { user-select: none; cursor: col-resize; }
 
 /* ---------- 正文字体：按学科、按位置分开 ---------- */
-.exam-workspace[data-subject="英语"] { --body: var(--en); --ana: var(--en-in); } .exam-workspace[data-subject="英语"][data-font="sans"] { --body: var(--ui); --ana: var(--ui); }
+.exam-workspace[data-subject="英语"] { --body: var(--en); --ana: var(--en-in); --only: var(--en); } .exam-workspace[data-subject="英语"][data-font="sans"] { --body: "QC Inter Quote", var(--ui); --ana: var(--ui); --only: "QC Inter Quote", var(--ui); }
+.exam-workspace[data-subject="英语"] :is(.x-ana, .x-ans) [lang="en"] { font-family: var(--only); }
 .exam-workspace[data-font="serif"]:not([data-subject="英语"]) { --body: var(--song); } .exam-workspace[data-font="kai"] { --body: var(--kai); } .exam-workspace[data-font="exam"] { --body: var(--song); --text: var(--kai); }
 .x-stem, .x-opt, .exam-passage, .x-bank, .model-essay-body, .tr-en { font-family: var(--body); }
 .exam-workspace[data-font="exam"] .exam-passage { font-family: var(--text); }
@@ -419,7 +420,7 @@ var { font-family: "QC Math", "KaTeX_Math", "Times New Roman", serif; font-style
 .en-s mark { padding: 1px 2px; margin: 0 -1px; border-radius: 3px; background: var(--mark); color: inherit; } .en-s mark.en-fill { background: none; font-weight: 600; color: var(--ok); border-bottom: 1.5px solid currentColor; border-radius: 0; }
 .en-gl { color: var(--ink3); } .en-ar { font-style: normal; color: var(--brand); padding: 0 .28em; } .en-ty { display: inline-block; margin-right: 10px; padding: 0 8px; border-radius: 5px; background: var(--brand-w); color: var(--brand-d); font: 500 13px/1.75 var(--ui); vertical-align: 1px; }
 .en-ask { font-weight: 500; } .en-so { margin-top: 8px; font-weight: 600; } .en-op { display: flex; flex-wrap: wrap; gap: 0 12px; } .en-op [lang] { font-weight: 500; } .x-ana .en-op + p { margin-top: 2px; color: var(--ink2); }
-.x-ans .en-ansx { display: inline-flex; flex-wrap: wrap; gap: 0 12px; } .x-ans .en-ansx, .x-ans .en-ansx > * { font: 400 calc(var(--fs, 17px) - 1px)/1.7 var(--en-in); }
+.x-ans .en-ansx { display: inline-flex; flex-wrap: wrap; gap: 0 12px; } .x-ans .en-ansx, .x-ans .en-ansx > :not([lang="en"]) { font: 400 calc(var(--fs, 17px) - 1px)/1.7 var(--en-in); }
 mark.en-m { background: var(--mark); color: inherit; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 1px 0; } mark.en-m[data-n]::before { content: attr(data-n); margin-right: 4px; padding: 1px 5px; border-radius: 4px; background: var(--part); color: var(--card); font: 600 11px/1.4 var(--ui); vertical-align: 2px; }
 .ev-quiet mark.en-m:not(.is-now) { background: none; } .ev-quiet mark.en-m:not(.is-now)::before { display: none; } mark.en-m.is-now { animation: enNow 1.4s ease; } @keyframes enNow { 0%, 60% { box-shadow: 0 0 0 3px var(--part-l); } 100% { box-shadow: 0 0 0 3px transparent; } }
 .pn { display: inline-block; min-width: 1.5em; margin-right: 6px; color: var(--ink3); font: 500 12px/1 var(--ui); vertical-align: 1px; user-select: none; }

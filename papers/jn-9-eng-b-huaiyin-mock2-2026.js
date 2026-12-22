@@ -3706,7 +3706,7 @@ window.JINAN_PAPERS.push({
       "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
-      "passage": "Have you ever thought about what really makes people achieve great things? Take Newton as an example. He didn't just care about the apple falling, he kept asking why it fell straight down. ____41____\nAfter watching how people act in different areas for many years, I have realized something very important. Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance. ____42____ you need both to be great.\nLuckily, we don't need to learn these qualities. We are born with them, and we just need to bring them back. A great man from ancient China once said, \"The great man is he who does not lose his child's heart.\" ____43____ We stop asking questions. We stop going against the usual ways. We just follow what others do. So we must push ourselves to wake them up and keep them active.\nThen, how can you start? ____44____ A friend of mine couldn't cook well. She was curious about how to improve, so she started with simple dishes. Now she cooks for her family with joy.\nAnother way to start is to answer the excuses you make for yourself. Do you think you have no special ability or time? Many people without special abilities or with little time still manage to get things done. Harriet Stowe, a mother of six, wrote parts of Uncle Tom's Cabin while she was cooking. ____45____ Remember that Thomas Costain published his first novel at 57, and Grandma Moses showed her first pictures at 78.",
+      "passage": "Have you ever thought about what really makes people achieve great things? Take Newton as an example. He didn't just care about the apple falling, he kept asking why it fell straight down. ____41____\nAfter watching how people act in different areas for many years, I have realized something very important. Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance. ____42____ You need both to be great.\nLuckily, we don't need to learn these qualities. We are born with them, and we just need to bring them back. A great man from ancient China once said, \"The great man is he who does not lose his child's heart.\" ____43____ We stop asking questions. We stop going against the usual ways. We just follow what others do. So we must push ourselves to wake them up and keep them active.\nThen, how can you start? ____44____ A friend of mine couldn't cook well. She was curious about how to improve, so she started with simple dishes. Now she cooks for her family with joy.\nAnother way to start is to answer the excuses you make for yourself. Do you think you have no special ability or time? Many people without special abilities or with little time still manage to get things done. Harriet Stowe, a mother of six, wrote parts of Uncle Tom's Cabin while she was cooking. ____45____ Remember that Thomas Costain published his first novel at 57, and Grandma Moses showed her first pictures at 78.",
       "sharedOptions": [
         {
           "key": "A",
@@ -3956,7 +3956,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "you need both to be great.",
+          "en": "You need both to be great.",
           "zh": "要想成就伟大，这两种品质你都需要。",
           "words": [
             {
@@ -4450,7 +4450,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 代词指代与同义复现",
-          "analysis": "**① 空格位置**：第 2 段段中（倒数第二句），承接上一句提出的“两种品质”，引出后面的“you need both to be great”。\n**② 线索**：空前：“Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance.”（好奇心和不满足感这两种品质，把伟大的成功者和那些表现平平的人区分开来。）空后：“you need both to be great.”（要想成就伟大，这两种品质你都需要。）——both 说明前后谈论的都是“两样东西”。\n**③ 代入验证**：F 项“I have never known an excellent man who didn't have either of them.”（我从未见过哪一位杰出的人不具备这两种品质。）them 指代空前的 Two qualities；an excellent man 与 great achievers 同义复现；作者用自己多年观察（After watching how people act ... for many years）得出的结论证明两种品质的重要性，再自然地得出“两者都需要”。\n**④ 排除**：C 项“天赋最重要”与本段“两种品质决定成败”的观点矛盾；B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）讲的是行动时机，与本段话题无关。\n**结论**：第 42 空填 F，them 指代两种品质。官方答案：F。",
+          "analysis": "**① 空格位置**：第 2 段段中（倒数第二句），承接上一句提出的“两种品质”，引出后面的“You need both to be great”。\n**② 线索**：空前：“Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance.”（好奇心和不满足感这两种品质，把伟大的成功者和那些表现平平的人区分开来。）空后：“You need both to be great.”（要想成就伟大，这两种品质你都需要。）——both 说明前后谈论的都是“两样东西”。\n**③ 代入验证**：F 项“I have never known an excellent man who didn't have either of them.”（我从未见过哪一位杰出的人不具备这两种品质。）them 指代空前的 Two qualities；an excellent man 与 great achievers 同义复现；作者用自己多年观察（After watching how people act ... for many years）得出的结论证明两种品质的重要性，再自然地得出“两者都需要”。\n**④ 排除**：C 项“天赋最重要”与本段“两种品质决定成败”的观点矛盾；B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）讲的是行动时机，与本段话题无关。\n**结论**：第 42 空填 F，them 指代两种品质。官方答案：F。",
           "handout": {
             "core": "them ↔ Two qualities；excellent man ↔ great achievers；both 呼应“两种”。",
             "trap": "代词 them / both 要求前文有两样东西，第 42 空前正好有 Two qualities。",

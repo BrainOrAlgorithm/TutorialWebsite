@@ -145,3 +145,5 @@
 @font-face{font-family:"QC Song";font-weight:400 500;font-display:swap;src:url(p-song5.woff2) format("woff2");unicode-range:U+b7,U+2014,U+2018-2019,U+201c-201d,U+2026,U+3001-3002,U+3008-3011,U+3014-3015,U+ff01,U+ff08-ff09,U+ff0c,U+ff1a-ff1b,U+ff1f}
 @font-face{font-family:"QC Song";font-weight:600 700;font-display:swap;src:url(p-song7.woff2) format("woff2");unicode-range:U+b7,U+2014,U+2018-2019,U+201c-201d,U+2026,U+3001-3002,U+3008-3011,U+3014-3015,U+ff01,U+ff08-ff09,U+ff0c,U+ff1a-ff1b,U+ff1f}
 @font-face{font-family:"QC Kai";font-weight:400 700;font-display:swap;src:url(p-song4.woff2) format("woff2");unicode-range:U+b7,U+2014,U+2018-2019,U+201c-201d,U+2026,U+3001-3002,U+3008-3011,U+3014-3015,U+ff01,U+ff08-ff09,U+ff0c,U+ff1a-ff1b,U+ff1f}
+/* 英文句子里的弯引号、撇号、省略号：用窄的西文字形 */
+@font-face{font-family:"QC Inter Quote";font-weight:100 900;font-display:swap;src:url(inter-latin-normal.woff2) format("woff2");unicode-range:U+2018-201D,U+2026}
