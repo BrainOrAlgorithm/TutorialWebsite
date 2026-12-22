@@ -1,0 +1,7 @@
+W-053: 150 clips, 148 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-053: clips 150 first 148 other seed 0 left 2
+LEFT w relieve-study-stress | relieve study stress. | Next word, relieve steady stress. / Next word. Relieve steady stress. | 0.067 []
+LEFT w repeated | repeated. | Next word. / Next word. | 1.0 ['length']
