@@ -1,0 +1,60 @@
+{
+ "id": "R4-001",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "here comes ...",
+   "pos": "phr.",
+   "key": "here-comes~b7733764",
+   "text": "here comes.",
+   "ps": "hˈɪɹ kˈʌmz .",
+   "file": "audio/w/here-comes~b7733764.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "he",
+   "pos": "pron.",
+   "key": "he",
+   "text": "he.",
+   "ps": "hˈi .",
+   "file": "audio/w/he.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Maybe",
+   "pos": "adv.",
+   "key": "maybe~b338c84b",
+   "text": "Maybe.",
+   "ps": "mˈAbi .",
+   "file": "audio/w/maybe~b338c84b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Secretly",
+   "pos": "adv.",
+   "key": "secretly~a518203a",
+   "text": "Secretly.",
+   "ps": "sˈikɹətli .",
+   "file": "audio/w/secretly~a518203a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Gradually",
+   "pos": "adv.",
+   "key": "gradually~6f7ac1f2",
+   "text": "Gradually.",
+   "ps": "ɡɹˈæʤəwəli .",
+   "file": "audio/w/gradually~6f7ac1f2.opus"
+  }
+ ]
+}
