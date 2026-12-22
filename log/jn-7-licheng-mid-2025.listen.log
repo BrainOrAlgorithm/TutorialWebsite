@@ -1,0 +1,15 @@
+jn-7-licheng-mid-2025: 223 clips, 213 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-7-licheng-mid-2025: clips 223 first 213 other seed 1 left 10
+LEFT s 97839f99 | There is a bed of course. | There is a bet, of course. / There is a bet, of course. | 0.067 []
+LEFT s 14d690d5 | Mike: Look! | Mike's look. / Mike's look. | 0.167 []
+LEFT s 79c54381 | Open time: 9 a.m. to 5 p.m. Sunday, October 20th. | Open Time, 9 a.m. to 5 p.m. Sunday, Oct. 20. / Open time, 9 a.m. to 5 p.m. Sunday, October 20. | 0.049 []
+LEFT s 57f29c1c | Tips:. | TIPSA / Tipsy | 0.25 []
+LEFT s fa89fc39 | For more information, please call us at zero one zero, four four six five seven three. | For more information, please call us at 010-446-573. / For more information, please call us at 010-446573. | 0.169 []
+LEFT s 4e6baa30 | I think I learn more from these trips than from books. | I think I learned more from these trips than from books. / I think I learned more from these trips than from books. | 0.028 []
+LEFT s f06c786d | Jason: Hi, Li Mei! What's your new school like? | Jason Hailemais, what's your new school like? / Jason Haile-May. What's your new school like? | 0.077 []
+LEFT s e46461d8 | Li Mei: The art building, because I like drawing. And next to it is a large sports field. | LeMay, the art building because I like drawing, and next to it is a large sports field. / Limay, the art building because I like drawing, and next to it is a large sports field. | 0.018 []
+LEFT s 6ee1b2ea | Li Mei: Yes. It's behind the sports field. There are all kinds of books in it and it's a great place for the book club. | LeMay, yes, it's behind the sports field. There are all kinds of books in it and it's a great place for the book club. / LeMay, yes, it's behind the sports field. There are all kinds of books in it, and it's a great place for the book club. | 0.013 []
+LEFT s b536a99d | since. | Sansa / SENSOR | 0.75 []
