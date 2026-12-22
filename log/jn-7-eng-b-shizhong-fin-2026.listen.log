@@ -1,0 +1,8 @@
+jn-7-eng-b-shizhong-fin-2026: 208 clips, 204 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN jn-7-eng-b-shizhong-fin-2026: clips 208 first 204 other seed 1 left 3
+LEFT s 5a849e6b | It's very easy.", Ms Huang. | It's very easy, Ms. Huang. / It's very easy, Ms. Huang. | 0.167 []
+LEFT s abc5db83 | B. It's a city called Ice City. | Be it's a city called I-City. / Be it's a city called i-City. | 0.05 []
+LEFT s c968d388 | Mum told me the good news after dinner. | Mom told me the good news after dinner. / Mom told me the good news after dinner. | 0.037 []
