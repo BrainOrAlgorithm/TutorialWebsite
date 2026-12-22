@@ -1,0 +1,18 @@
+jn-8-eng-b-changqing-fin-2025: 283 clips, 268 pass at once
+  seed 1: 15 tried, 1 now pass
+  seed 2: 14 tried, 1 now pass
+  seed 3: 13 tried, 0 now pass
+LISTEN jn-8-eng-b-changqing-fin-2025: clips 283 first 268 other seed 3 left 13
+LEFT s b6c24423 | Telephone: five eight eight three nine zero zero six. | Telephone 58839006 / Telephone, 588-39006. | 0.25 []
+LEFT s fecd07c7 | Telephone: five eight eight two eight one eight one. | telephone 58828181. / Telephone 58828181. | 1.308 []
+LEFT s 7c9dfc29 | Address: 8 Zhongguancun Street. | Address 8 Jungwon-Swin Street. / Address 8 Jungwanswin Street. | 0.391 []
+LEFT s 891bfe01 | Telephone: six two six three five seven one one. | telephone 626-357-11. / Telephone, 626-35711. | 0.353 []
+LEFT s d679a653 | Telephone: eight eight eight six five one two three. | telephone 888-65123. / Telephone, 888-65123. | 0.286 []
+LEFT s 24bce605 | Address: 8 Landianchang Road. | Address 8 Londian Chong Road. / Address 8 Londianchong Road. | 0.1 []
+LEFT s f9c8f761 | Ah...!" | Nah. / Nah. | 2.0 []
+LEFT s 3594feea | The team spent only $5.58 million (one seventieth of OpenAI's cost) and used 2,048 computer chips for two months. | The team spent only $5.58 million, $1.70 of OpenAI's cost, and used 2,048 computer chips for two months. / The team spent only $5.58 million, $1.70 of OpenAI's cost, and used 2,048 computer chips for two months. | 0.072 []
+LEFT s 3306dec4 | "Why?" asked the old man. | Why ask the old man? / Why ask the old man? | 0.071 []
+LEFT s 8dc3493c | The best one is about the evening when I cooked dinner for my parents. | The best one is about the evening, when I cook dinner for my parents. / The best one is about the evening, when I cook dinner for my parents. | 0.022 []
+LEFT s dd744d19 | What's the height of Qomolangma? | What's the height of Chomalangma? / What's the height of Chomolongma? | 0.1 []
+LEFT s cb0e39c6 | How high is Qomolangma? | How high is Chomolangma? / How high is Chomolongma? | 0.133 []
+LEFT s 6e4df35f | How tall is Qomolangma? | How tall is Chomalangma? / How tall is Chomolongma? | 0.125 []
