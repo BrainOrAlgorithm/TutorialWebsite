@@ -1,0 +1,12 @@
+jn-9-eng-b-licheng-mock2-2026: 239 clips, 232 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+LISTEN jn-9-eng-b-licheng-mock2-2026: clips 239 first 232 other seed 0 left 7
+LEFT s 51df1c53 | In the early 20th century, Gros Michel bananas were the most popular. | In the early 20th century, grow Mitchell bananas were the most popular. / In the early 20th century, Grow Mitchell bananas were the most popular. | 0.018 []
+LEFT s af1869df | After an old disease started spreading in the 1950s, Gros Michel bananas disappeared from supermarket shelves within ten years. | After an old disease started spreading in the 1950s, Grow Mitchell bananas disappeared from supermarket shelves within 10 years. / After an old disease started spreading in the 1950s, Gro Mitchell bananas disappeared from supermarket shelves within 10 years. | 0.01 []
+LEFT s 0cb60559 | After Gros Michel bananas nearly died out, we still had Cavendish bananas to switch to. | After Grow Mitchell Bananas nearly died out, we still had Cavendish bananas to switch to. / After Grow Mitchell bananas nearly died out, we still had Cavendish bananas to switch to. | 0.016 []
+LEFT s 0a37b36c | During the task, an AI-powered system played a key role. | During the task, an AA-powered system played a key role. / During the task, an AA-powered system played a key role. | 0.028 []
+LEFT s 85309c58 | A: Hi, Zhang Wei! You look so happy today. What happened? | Eh Hai Jong Way, you look so happy today. What happened? / Aye hi Zhang Wei, you look so happy today. What happened? | 0.031 []
+LEFT s e5098187 | B: Hi, Li Jun! I just won the first prize in the English speech contest. | Be highly June. I just won the first prize in the English speech contest. / Be highly June. I just won the first prize in the English speech contest. | 0.02 []
+LEFT s 7efb8f05 | The doctors saved him, and he is still alive today. | The doctor saved him, and he is still alive today. / The doctor saved him, and he is still alive today. | 0.029 []
