@@ -1,0 +1,141 @@
+{
+ "id": "R-095",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "which",
+   "pos": "adj. / pron.",
+   "key": "which",
+   "text": "which.",
+   "ps": "wˈɪʧ .",
+   "file": "audio/w/which.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's up",
+   "pos": "phr.",
+   "key": "what-s-up~7507bed6",
+   "text": "What's up.",
+   "ps": "wˌʌts ˈʌp .",
+   "file": "audio/w/what-s-up~7507bed6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ups and downs",
+   "pos": "",
+   "key": "ups-and-downs",
+   "text": "ups and downs.",
+   "ps": "ˈʌps ænd dˈWnz .",
+   "file": "audio/w/ups-and-downs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "too … to …",
+   "pos": "",
+   "key": "too-to~fc028416",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~fc028416.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He won the first prize in men's singles (单打) under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August.",
+   "key": "8fdcbf6f",
+   "text": "He won the first prize in men's singles under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August.",
+   "file": "audio/s/R-095/8fdcbf6f.opus",
+   "ps": "hˌi wˈʌn ðə fˈɜɹst pɹˈIz ɪn mˈɛnz sˈɪŋɡᵊlz ˈʌndəɹ fˌɔɹtˈin jˈɪɹz ˈOld æt ði ˈæsɪks tˈɛnəs ʤˈunjəɹ tˈʊɹ ɪn ɡwˌɑŋʤˈO ɪn lˈAt ˈɔɡəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+   "key": "cb352c48",
+   "text": "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+   "file": "audio/s/R-095/cb352c48.opus",
+   "ps": "hˌW lˈɔŋ dˈʌz ɪt tˈAk tə ɡɛt tə ʃˌɑndˈɔŋ mjuzˈiəm fɹʌm ʧjˌɛnfˈɔ mˈWntᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is your shirt made of cotton?",
+   "key": "5be226f6",
+   "text": "Is your shirt made of cotton?",
+   "file": "audio/s/R-095/5be226f6.opus",
+   "ps": "ˌɪz jʊɹ ʃˈɜɹt mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sleepy Teen (Level: Apprentice II · Questions: 6 · Replies: 12)",
+   "key": "62bb2121",
+   "text": "Sleepy Teen (Level: Apprentice II. Questions: 6. Replies: 12).",
+   "file": "audio/s/R-095/62bb2121.opus",
+   "ps": "slˈipi tˈin ( lˈɛvᵊl : əpɹˈɛntəs ˌIˈI . kwˈɛsʧᵊnz : sˈɪks . ɹᵻplˈIz : twˈɛlv ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He also has PE and he's good at playing basketball.",
+   "key": "3f8b78b1",
+   "text": "He also has PE and he's good at playing basketball.",
+   "file": "audio/s/R-095/3f8b78b1.opus",
+   "ps": "hˌi ˈɔlsO hæz pˌi ˈi ænd hiz ɡˈʊd æt plˈAɪŋ bˈæskətbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His kind words have never been forgotten by my family.",
+   "key": "16f567ad",
+   "text": "His kind words have never been forgotten by my family.",
+   "file": "audio/s/R-095/16f567ad.opus",
+   "ps": "hˌɪz kˈInd wˈɜɹdz hæv nˈɛvəɹ bɪn fəɹɡˈɑtᵊn bI mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lisa: Yes, it is. It's a nice photo. I like it very much.",
+   "key": "af95782f",
+   "text": "Lisa: Yes, it is. It's a nice photo. I like it very much.",
+   "file": "audio/s/R-095/af95782f.opus",
+   "ps": "lˈisə : jˈɛs , ɪt ɪz . ˌɪts ɐ nˈIs fˈOTˌO . ˌI lˈIk ɪt vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How many people are there in the photo?",
+   "key": "0cc56c0a",
+   "text": "How many people are there in the photo?",
+   "file": "audio/s/R-095/0cc56c0a.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl ɑɹ ðɛɹ ɪn ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look!",
+   "key": "ce343eb5",
+   "text": "Look!",
+   "file": "audio/s/R-095/ce343eb5.opus",
+   "ps": "lˈʊk !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bob: Was cuju popular long ago in China?",
+   "key": "2cbacde9",
+   "text": "Bob: Was cuju popular long ago in China?",
+   "file": "audio/s/R-095/2cbacde9.opus",
+   "ps": "bˈɑb : wˌʌz tsˌuʤjˈu pˈɑpjələɹ lˈɔŋ əɡˈO ɪn ʧˈInə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ruby: Well, we'll also have a \"Lucky Ring\" game. If you get three rings on the bottles, you can win a small gift.",
+   "key": "169cde6b",
+   "text": "Ruby: Well, we'll also have a \"Lucky Ring\" game. If you get three rings on the bottles, you can win a small gift.",
+   "file": "audio/s/R-095/169cde6b.opus",
+   "ps": "ɹˈubi : wˈɛl , wil ˈɔlsO hæv ɐ “ lˈʌki ɹˈɪŋ ” ɡˈAm . ˌɪf ju ɡɛt θɹˈi ɹˈɪŋz ˌɔn ðə bˈɑTəlz , ju kæn wˈɪn ɐ smˈɔl ɡˈɪft ."
+  }
+ ]
+}

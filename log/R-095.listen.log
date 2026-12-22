@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1214.22it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23333.18it/s]
+R-095: 15 clips, 10 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-095: clips 15 first 10 other seed 1 left 2
+LEFT s 8fdcbf6f | He won the first prize in men's singles under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August. | He won the first prize in men's singles, under 14 years old, at the Essex Tennis Junior Tour in Guangzhou in late August. / He won the first prize in men's singles under 14 years old at the Essex Tennis Junior Tour in Guangzhou in late August. | h iː w ʌ n ð ə f ɜː s t p ɹ aɪ z ɪ n m ɛ n s ɪ ŋ ɡ əl z ʌ n d ɚ f oːɹ t t iː n j ɜː z oʊ l d æ t i æ s ɪ k s t ɛ n ɪ s dʒ uː n j ɚ t uː ɪ n ɡ w ɑː ŋ dʒ oʊ ɪ n l eɪ t ɑː ɡ ə s t | [('mˈɛnz', 3, 'z', '-', -8.2)] 0.056 []
+LEFT s cb352c48 | How long does it take to get to Shandong Museum from Qianfo Mountain? | How long does it take to get to Shandong Museum from Chen Fa Mountain? / How long does it take to get to Shandong Museum from Qianfa Mountain? | h aʊ l ɔ ŋ d ʌ z ɪ t eɪ k t ə ɡ ɛ t ə ʃ ɑː n d ɔ ŋ m j uː z iː ə m f ɹ ʌ m tʃ æ n f ɑː m aʊ n t ə n | [('ʧjˌɛnfˈɔ', 1, 'j', 'æ', -4.8)] 0.021 []
