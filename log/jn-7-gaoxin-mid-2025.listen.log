@@ -1,0 +1,18 @@
+jn-7-gaoxin-mid-2025: 257 clips, 241 pass at once
+  seed 1: 16 tried, 1 now pass
+  seed 2: 15 tried, 1 now pass
+  seed 3: 14 tried, 1 now pass
+LISTEN jn-7-gaoxin-mid-2025: clips 257 first 241 other seed 3 left 13
+LEFT s c7c3a48f | Teddy Butler, Age: 13 . Class: 2304 . Phone number: six three five eight nine two seven . From: the UK. | Teddy Butler, age 13, class 2304, phone number 6358927, from the U.K. / Teddy Butler, age 13, class 2304, phone number 635-8927, from the UK. | 0.197 []
+LEFT s 9848406b | Leo Burns, Age: 12 . Class: 2311 . Phone number: six seven four five three five two . From: Canada. | Leo Burns, age 12, Class 2311, phone number 6745352, from Canada. / Leo Burns, age 12, class 2311, phone number 6745352 from Canada. | 0.4 []
+LEFT s 2d93e097 | Bernadette Cooper, Age: 13 . Class: 2306 . Phone number: six three four six five six four . From: the US. | Bernadette Cooper, age 13, Class 2306, phone number 6346564 from the U.S. / Bernadette Cooper, age 13, class 2306, phone number 634-6564 from the U.S. | 0.159 []
+LEFT s dbebe7d8 | Gregg Burns, Age: 14 . Class: 2305 . Phone number: six seven four five three eight two . From: China. | Greg Burns Age, 14, Class 2305, phone number 6745382, from China. / Greg Burns, age 14, class 2305, phone number 6745382, from China. | 0.37 []
+LEFT s 47e5a26e | Rose draws pictures for poor people with the pen. | Rose draws pictures for poor people with a pen. / Rose draws pictures for poor people with a pen. | 0.062 []
+LEFT s f120418e | Mrs. Wang is an English teacher in my school. | Mrs. Wong is an English teacher in my school. / Mrs. Wong is an English teacher in my school. | 0.031 []
+LEFT s 1b4e332e | The test was just for fun, why should I take the result seriously? | The test was just for fun, why should I take the results seriously? / The test was just for fun, why should I take the results seriously? | 0.023 []
+LEFT s 7203c56a | Eric: Hi, Helen! | Eric Heitelen / Eric Heithellen. | 0.182 []
+LEFT s 78e2e907 | Helen: Hi, Eric. | Helen's High Eric. / Helen's High Eric. | 0.091 []
+LEFT s 8b9bb2ff | Ms Wu is a worker in the library. | Ms. Wu is a worker in the library. / Ms. Wu is a worker in the library. | 0.115 []
+LEFT s ba8cc85f | Some letters are on the cap, G-R-E-E-N. | Some letters are on the cap, GREN. / Some letters are on the cap, GREN. | 0.038 []
+LEFT s 1047ab92 | It's Ms Wu's. | It's Ms. Woos. / It's Ms. Woo's. | 0.3 []
+LEFT s 19849b6c | You can call Ms Wu. | You can call Ms. Wu. / You can call Mizwoo. | 0.214 []
