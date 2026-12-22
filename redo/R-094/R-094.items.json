@@ -1,0 +1,144 @@
+{
+ "id": "R-094",
+ "unknown": [
+  "Hankins=hˈæŋkɪnz",
+  "Pearson=pˈɪɹsən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "what if …",
+   "pos": "",
+   "key": "what-if~840e4caa",
+   "text": "what if.",
+   "ps": "wˈʌt ɪf .",
+   "file": "audio/w/what-if~840e4caa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use ... as ...",
+   "pos": "phr.",
+   "key": "use-as~878250f4",
+   "text": "use something as something.",
+   "ps": "jˈuz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/use-as~878250f4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as much ... as ...",
+   "pos": "phr.",
+   "key": "as-much-as~d6037272",
+   "text": "as much something as something.",
+   "ps": "ˌæz mˈʌʧ sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/as-much-as~d6037272.opus"
+  },
+  {
+   "kind": "w",
+   "w": "too ... to ...",
+   "pos": "phr.",
+   "key": "too-to~9d564aba",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~9d564aba.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Wow, why?",
+   "key": "60d1f371",
+   "text": "B: Wow, why?",
+   "file": "audio/s/R-094/60d1f371.opus",
+   "ps": "bˈi : wˈW , wˌI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The panda is eating bamboo.",
+   "key": "76534e0c",
+   "text": "The panda is eating bamboo.",
+   "file": "audio/s/R-094/76534e0c.opus",
+   "ps": "ðə pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He opened his bag to show us some old photos.",
+   "key": "0eab20ef",
+   "text": "He opened his bag to show us some old photos.",
+   "file": "audio/s/R-094/0eab20ef.opus",
+   "ps": "hˌi ˈOpᵊnd hɪz bˈæɡ tə ʃˈO ˌʌs sˌʌm ˈOld fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They spent most of their weekends walking, taking photos and picking up rubbish from the Great Wall.",
+   "key": "8121b5c5",
+   "text": "They spent most of their weekends walking, taking photos and picking up rubbish from the Great Wall.",
+   "file": "audio/s/R-094/8121b5c5.opus",
+   "ps": "ðˌA spˈɛnt mˈOst ʌv ðɛɹ wˈikˌɛndz wˈɔkɪŋ , tˈAkɪŋ fˈOTˌOz ænd pˈɪkɪŋ ˌʌp ɹˈʌbɪʃ fɹʌm ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hankins and Pearson are certainly \"giraffes\".",
+   "key": "2ef8607e",
+   "text": "Hankins and Pearson are certainly \"giraffes\".",
+   "file": "audio/s/R-094/2ef8607e.opus",
+   "ps": "hˈæŋkɪnz ænd pˈɪɹsən ɑɹ sˈɜɹtᵊnli “ ʤəɹˈæfs ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A long time ago, there lived two woodcutters called Barry and Kent in a village.",
+   "key": "856c2d1f",
+   "text": "A long time ago, there lived two woodcutters called Barry and Kent in a village.",
+   "file": "audio/s/R-094/856c2d1f.opus",
+   "ps": "ɐ lˈɔŋ tˈIm əɡˈO , ðɛɹ lˈɪvd tˈu wˈʊdkˌʌTəɹz kˈɔld bˈæɹi ænd kˈɛnt ɪn ɐ vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will send you some photos after the show.",
+   "key": "cd4b8ce0",
+   "text": "I will send you some photos after the show.",
+   "file": "audio/s/R-094/cd4b8ce0.opus",
+   "ps": "ˌI wɪl sˈɛnd ju sˌʌm fˈOTˌOz ˈæftəɹ ðə ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Inside the box was an old photo.",
+   "key": "8d9289ce",
+   "text": "Inside the box was an old photo.",
+   "file": "audio/s/R-094/8d9289ce.opus",
+   "ps": "ɪnsˈId ðə bˈɑks wʌz ɐn ˈOld fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "talk",
+   "key": "142ce44f",
+   "text": "talk.",
+   "file": "audio/s/R-094/142ce44f.opus",
+   "ps": "tˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
+   "key": "39ae1bca",
+   "text": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
+   "file": "audio/s/R-094/39ae1bca.opus",
+   "ps": "lˈi mˈiŋ : ˌʌv kˈɔɹs . bˌI ðə wˈA , fˈʊtbˌɔl kˈʌmz fɹʌm ˈOld ʧˌInˈiz spˈɔɹt tsˌuʤjˈu . lˈATəɹ kˈɑmən pˈipᵊl lˈʌvd ɪt tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Weiwei: Can common families own these robots?",
+   "key": "cbd10a9b",
+   "text": "Weiwei: Can common families own these robots?",
+   "file": "audio/s/R-094/cbd10a9b.opus",
+   "ps": "wˌAwˈA : kˌæn kˈɑmən fˈæmᵊliz ˈOn ðiz ɹˈObˌɑts ?"
+  }
+ ]
+}

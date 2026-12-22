@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2302.45it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24212.84it/s]
+R-094: 15 clips, 10 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-094: clips 15 first 10 other seed 2 left 2
+LEFT s 60d1f371 | B: Wow, why? | Be wow why. | b iː w ɛ l w aɪ | [('wˈW', 1, 'W', 'ɛ', -5.5)] 0.0 []
+LEFT s 76534e0c | The panda is eating bamboo. | The panda is eating bamboo. | ð ə p æ n d ɚ ɹ ɪ z iː ɾ ɪ ŋ b æ m b uː | [('pˈændə', 4, '+', 'ɹ', -0.2)] 0.0 []
