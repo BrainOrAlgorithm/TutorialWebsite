@@ -686,16 +686,23 @@
   function startTimer() {
     stopTimerHandle();
     engineState.timerRunning = true;
+    // 锁屏、切到别的应用时浏览器会停掉或放慢定时器，所以按真实时间算：
+    // 模拟考照常走时；平时练习只计页面开着的时间
+    let last = Date.now(), saved = engineState.elapsedSec;
     engineState.timerHandle = setInterval(() => {
-      if (!engineState.paper || !engineState.timerRunning) return;
-      engineState.elapsedSec += 1;
+      const now = Date.now(), gone = Math.floor((now - last) / 1000);
+      if (!engineState.paper || !engineState.timerRunning) { last = now; return; }
+      if (gone < 1) return;
+      last += gone * 1000;
+      const before = engineState.elapsedSec;
+      engineState.elapsedSec += locked() ? gone : Math.min(gone, 2);
       updateTimerDisplays();
       if (locked()) {
-        const left = engineState.mock.min * 60 - engineState.elapsedSec;
-        if (left === 300) UI.toast("离交卷还有 5 分钟");
-        if (left <= 0) { submitFullPaper(true); return; }
+        const end = engineState.mock.min * 60, left = end - engineState.elapsedSec;
+        if (left <= 0) { engineState.elapsedSec = end; submitFullPaper(true); return; }
+        if (left <= 300 && end - before > 300) UI.toast("离交卷还有 5 分钟");
       }
-      if (engineState.elapsedSec % 15 === 0) savePaperProgress();
+      if (engineState.elapsedSec - saved >= 15) { saved = engineState.elapsedSec; savePaperProgress(); }
     }, 1000);
     updateTimerDisplays();
   }
