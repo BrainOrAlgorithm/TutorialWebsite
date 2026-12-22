@@ -1,0 +1,96 @@
+{
+ "id": "R2-007",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chew on",
+   "pos": "phr.",
+   "key": "chew-on",
+   "text": "chew on.",
+   "ps": "ʧˈu ˌɔn .",
+   "file": "audio/w/chew-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Putonghua",
+   "pos": "",
+   "key": "putonghua~97682ee2",
+   "text": "Putonghua.",
+   "ps": "pˌutˌɔŋhwˈɑ .",
+   "file": "audio/w/putonghua~97682ee2.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "*Cost: $3.50 a time",
+   "key": "0aaa3456",
+   "text": "Cost: $3.50 a time.",
+   "file": "audio/s/R2-007/0aaa3456.opus",
+   "ps": "kˈɔst :  θɹˈi dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "♡ To book your spot, please call Anna at 678-912 by 6:00 p.m. on Saturday.",
+   "key": "27d5e43b",
+   "text": "To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday.",
+   "file": "audio/s/R2-007/27d5e43b.opus",
+   "ps": "tə bˈʊk jʊɹ spˈɑt , plˈiz kˈɔl ˈænə æt sˈɪks sˈɛvən ˈAt , nˈIn wˈʌn tˈu bI sˈɪks pˌiˈɛm ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Enjoying flowers In spring, many flowers are blooming.",
+   "key": "4dd4676c",
+   "text": "Enjoying flowers. In spring, many flowers are blooming.",
+   "file": "audio/s/R2-007/4dd4676c.opus",
+   "ps": "ɛnʤˈYɪŋ flˈWəɹz . ɪn spɹˈɪŋ , mˈɛni flˈWəɹz ɑɹ blˈumɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Liu Mei: Good morning!",
+   "key": "6a48ebba",
+   "text": "Liu Mei: Good morning!",
+   "file": "audio/s/R2-007/6a48ebba.opus",
+   "ps": "ljˈO mˈA : ɡˈʊd mˈɔɹnɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Bring them home.\"",
+   "key": "9258ba86",
+   "text": "\"Bring them home.\"",
+   "file": "audio/s/R2-007/9258ba86.opus",
+   "ps": "“ bɹˈɪŋ ðˌɛm hˈOm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
+   "key": "b7a1d5d6",
+   "text": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
+   "file": "audio/s/R2-007/b7a1d5d6.opus",
+   "ps": "bəfˈɔɹ ðˈɪs , mˈOst smˈɑɹt kˈɑɹz ˌɔn ðə mˈɑɹkət hæd lˈɛvᵊl tˈu ( ˈɛl tˈu ) dɹˈIvɪŋ əsˈɪstᵊns sˈɪstəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I am Li Hua.",
+   "key": "e22d4a4b",
+   "text": "I am Li Hua.",
+   "file": "audio/s/R2-007/e22d4a4b.opus",
+   "ps": "ˌI ɐm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My name is Wang Hua.",
+   "key": "fe78e1b7",
+   "text": "My name is Wang Hua.",
+   "file": "audio/s/R2-007/fe78e1b7.opus",
+   "ps": "mˌI nˈAm ɪz wˈɑŋ hwˈɑ ."
+  }
+ ]
+}
