@@ -1,0 +1,144 @@
+{
+ "id": "R-092",
+ "unknown": [
+  "TikTok=tˈɪk tˈɑk",
+  "cafés=kæfˈAz"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drawing program",
+   "pos": "",
+   "key": "drawing-program",
+   "text": "drawing program.",
+   "ps": "dɹˈɔɪŋ pɹˈOɡɹˌæm .",
+   "file": "audio/w/drawing-program.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Who",
+   "pos": "pron.",
+   "key": "who~8d80552f",
+   "text": "Who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who~8d80552f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the former residence of Li Qingzhao",
+   "pos": "",
+   "key": "the-former-residence-of-li-qingzhao~5735b00c",
+   "text": "the former residence of Li Qingzhao.",
+   "ps": "ðə fˈɔɹməɹ ɹˈɛzədᵊns ʌv lˈi ʧˌiŋʤˈW .",
+   "file": "audio/w/the-former-residence-of-li-qingzhao~5735b00c.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, the company has already used Xiaomo in museums, tourist centres and cafés.",
+   "key": "76ed9e0c",
+   "text": "Today, the company has already used Xiaomo in museums, tourist centres and cafés.",
+   "file": "audio/s/R-092/76ed9e0c.opus",
+   "ps": "tədˈA , ðə kˈʌmpᵊni hæz ˌɔlɹˈɛdi jˈuzd ʃjˌWmˈɔ ɪn mjuzˈiəmz , tˈʊɹɪst sˈɛntəɹz ænd kæfˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The second era, \"adolescence (青春期)\", lasts from nine to 32.",
+   "key": "8f58c018",
+   "text": "The second era, \"adolescence\", lasts from nine to 32.",
+   "file": "audio/s/R-092/8f58c018.opus",
+   "ps": "ðə sˈɛkənd ˈɛɹə , “ ˌædᵊlˈɛsᵊns ” , lˈæsts fɹʌm nˈIn tə θˈɜɹTi tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you're taking a professional headshot or a photo where you need to look serious, try to sit or stand so your face is turned toward the brightest light in the room.",
+   "key": "e44082fc",
+   "text": "When you're taking a professional headshot or a photo where you need to look serious, try to sit or stand so your face is turned toward the brightest light in the room.",
+   "file": "audio/s/R-092/e44082fc.opus",
+   "ps": "wˌɛn jʊɹ tˈAkɪŋ ɐ pɹəfˈɛʃᵊnəl hˈɛdʃˌɑt ɔɹ ɐ fˈOTˌO wˌɛɹ ju nˈid tə lˈʊk sˈɪɹiəs , tɹˈI tə sˈɪt ɔɹ stˈænd sˌO jʊɹ fˈAs ɪz tˈɜɹnd tˈɔɹd ðə bɹˈITᵻst lˈIt ɪn ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To add more interest to a photo, try taking it from different angles.",
+   "key": "1cd2e3a3",
+   "text": "To add more interest to a photo, try taking it from different angles.",
+   "file": "audio/s/R-092/1cd2e3a3.opus",
+   "ps": "tʊ ˈæd mˈɔɹ ˈɪntɹəst tə ɐ fˈOTˌO , tɹˈI tˈAkɪŋ ɪt fɹʌm dˈɪfəɹənt ˈæŋɡᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are six people in the photo.",
+   "key": "d2074784",
+   "text": "There are six people in the photo.",
+   "file": "audio/s/R-092/d2074784.opus",
+   "ps": "ðˌɛɹ ɑɹ sˈɪks pˈipᵊl ɪn ðə fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and shares tips for adult learners.",
+   "key": "2809b6f8",
+   "text": "Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and shares tips for adult learners.",
+   "file": "audio/s/R-092/2809b6f8.opus",
+   "ps": "tədˈA , kˈɑɹlOs hæz ˈOvəɹ tˈu hˈʌndɹəd fˈɪfti θˈWzᵊnd fˈɑlOəɹz ˌɔn tˈɪk tˈɑk , wˌɛɹ hi pˈOsts lˈIv bˈʊk ɹˈidɪŋz ænd ʃˈɛɹz tˈɪps fɔɹ ədˈʌlt lˈɜɹnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because of too much fishing, almost 90 percent of the worldwide population of large fish—the ones we usually eat—has disappeared.",
+   "key": "ae2115b4",
+   "text": "Because of too much fishing, almost 90 percent of the worldwide population of large fish, the ones we usually eat, has disappeared.",
+   "file": "audio/s/R-092/ae2115b4.opus",
+   "ps": "bəkˈʌz ʌv tˈu mˈʌʧ fˈɪʃɪŋ , ˈɔlmOst nˈInti pəɹsˈɛnt ʌv ðə wˈɜɹᵊldwˌId pˌɑpjəlˈAʃən ʌv lˈɑɹʤ fˈɪʃ , ðə wˈʌnz wi jˈuʒəwəli ˈit , hæz dˌɪsəpˈɪɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Actors are needed for the following roles:",
+   "key": "68ecac82",
+   "text": "Actors are needed for the following roles.",
+   "file": "audio/s/R-092/68ecac82.opus",
+   "ps": "ˈæktəɹz ɑɹ nˈidᵻd fɔɹ ðə fˈɑlOɪŋ ɹˈOlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack",
+   "key": "953363ba",
+   "text": "Jack.",
+   "file": "audio/s/R-092/953363ba.opus",
+   "ps": "ʤˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Waiter: OK. Which would you like with your meal, rice or mantou?",
+   "key": "874490ca",
+   "text": "Waiter: OK. Which would you like with your meal, rice or mantou?",
+   "file": "audio/s/R-092/874490ca.opus",
+   "ps": "wˈATəɹ : ˌOkˈA . wˌɪʧ wʊd ju lˈIk wɪð jʊɹ mˈil , ɹˈIs ɔɹ mˌɑntˈO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Teacher: Mrs. Wang | Tel: 120-3541268",
+   "key": "0dfb64ac",
+   "text": "Teacher: Mrs. Wang . Telephone: one two zero, three five four one two six eight.",
+   "file": "audio/s/R-092/0dfb64ac.opus",
+   "ps": "tˈiʧəɹ : mˈɪsɪz wˈɑŋ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , θɹˈi fˈIv fˈɔɹ wˈʌn tˈu sˈɪks ˈAt ."
+  }
+ ]
+}
