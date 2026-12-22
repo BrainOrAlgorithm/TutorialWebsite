@@ -4848,7 +4848,7 @@ window.JINAN_PAPERS.push({
       "score": 25,
       "visualId": "eng9a_jx_mid_26_writing_forum",
       "passage": "交换生 Jason 来到中国后，在学习中华优秀传统文化时，接触到孔子 (Confucius) 的思想，他在校园论坛上发布了一则帖子。假如你是李华，请根据帖子上的内容进行回复。\n\n【校园论坛原帖内容】\nHey! It's Jason. The ancient great thinker, Confucius had a great influence on his followers' ways of learning, thinking and behaving. I'd like to know who influences you most in your life. How did the person help you, guide you, or improve you? And how did you feel when you became better? Would you like to share a story with me?\n\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\nHey! Jason. It's Li Hua from Jinan. ________________________________________________\n____________________________________________________________________________________",
-      "modelEssay": "Hey! Jason. It's Li Hua from Jinan. I'm glad you're learning about Confucius! The person who influences me most is my English teacher.\n\nLast year, I failed several English tests and almost lost heart. Seeing my sadness, she didn't blame me. Instead, she patiently guided me to analyze my mistakes and form good study habits, such as taking notes and reviewing daily. She also reminded me to think deeply while learning, just as Confucius taught. Whenever I faced difficulties, her warm encouragement gave me courage to keep going.\n\nWith her help, my English improved greatly. When I became better, I felt confident, proud, and truly thankful. She taught me not only how to study wisely, but also how to face challenges bravely. What about you?",
+      "modelEssay": "Hey! Jason. It's Li Hua from Jinan. I'm glad you're learning about Confucius! The person who influences me most is my English teacher.\n\nLast year, I failed several English tests and almost lost heart. Seeing my sadness, she didn't blame me. Instead, she patiently helped me find my mistakes and form good habits, such as taking notes. She also reminded me to think deeply while learning, just as Confucius taught. Whenever I faced difficulties, her encouragement gave me the courage to keep going.\n\nWith her help, my English improved greatly. When I became better, I felt proud and thankful. She taught me not only how to study but also how to face challenges bravely. What about you?",
       "translation": [
         {
           "para": 1,
@@ -4865,19 +4865,30 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's Li Hua from Jinan.",
-          "zh": "我是来自济南的李华。",
+          "zh": "我是济南的李华。",
           "words": []
         },
         {
           "para": 1,
           "en": "I'm glad you're learning about Confucius!",
           "zh": "很高兴你正在了解孔子！",
-          "words": []
+          "words": [
+            {
+              "w": "glad",
+              "pos": "adj.",
+              "zh": "高兴的"
+            },
+            {
+              "w": "learn about",
+              "pos": "phr.",
+              "zh": "了解"
+            }
+          ]
         },
         {
           "para": 1,
           "en": "The person who influences me most is my English teacher.",
-          "zh": "对我影响最深的人是我的英语老师。",
+          "zh": "对我影响最大的人是我的英语老师。",
           "words": [
             {
               "w": "influence",
@@ -4889,66 +4900,101 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last year, I failed several English tests and almost lost heart.",
-          "zh": "去年，我有好几次英语考试不及格，几乎灰心丧气。",
+          "zh": "去年，我有好几次英语考试没及格，几乎灰心了。",
           "words": [
+            {
+              "w": "fail",
+              "pos": "v.",
+              "zh": "不及格；失败"
+            },
+            {
+              "w": "several",
+              "pos": "adj.",
+              "zh": "好几个"
+            },
             {
               "w": "lose heart",
               "pos": "phr.",
-              "zh": "灰心；泄气"
+              "zh": "灰心"
             }
           ]
         },
         {
           "para": 2,
           "en": "Seeing my sadness, she didn't blame me.",
-          "zh": "看到我难过，她并没有责备我。",
+          "zh": "看到我难过，她没有责备我。",
           "words": [
+            {
+              "w": "sadness",
+              "pos": "n.",
+              "zh": "难过；悲伤"
+            },
             {
               "w": "blame",
               "pos": "v.",
-              "zh": "责备；指责"
+              "zh": "责备"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Instead, she patiently guided me to analyze my mistakes and form good study habits, such as taking notes and reviewing daily.",
-          "zh": "相反，她耐心地引导我分析我的错误，养成良好的学习习惯，比如记笔记和每日复习。",
+          "en": "Instead, she patiently helped me find my mistakes and form good habits, such as taking notes.",
+          "zh": "相反，她耐心地帮我找出错误，养成好习惯，比如记笔记。",
           "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反"
+            },
             {
               "w": "patiently",
               "pos": "adv.",
               "zh": "耐心地"
             },
             {
-              "w": "analyze",
-              "pos": "v.",
-              "zh": "分析"
+              "w": "form a habit",
+              "pos": "phr.",
+              "zh": "养成习惯"
             },
             {
-              "w": "form good habits",
+              "w": "take notes",
               "pos": "phr.",
-              "zh": "养成好习惯"
+              "zh": "记笔记"
             }
           ]
         },
         {
           "para": 2,
           "en": "She also reminded me to think deeply while learning, just as Confucius taught.",
-          "zh": "她还提醒我在学习时要深入思考，正如孔子所教导的那样。",
+          "zh": "她还提醒我学习时要深入思考，正像孔子教导的那样。",
           "words": [
             {
-              "w": "remind sb. to do sth.",
+              "w": "remind sb. to do",
               "pos": "phr.",
-              "zh": "提醒某人做某事"
+              "zh": "提醒某人做"
+            },
+            {
+              "w": "deeply",
+              "pos": "adv.",
+              "zh": "深入地"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Whenever I faced difficulties, her warm encouragement gave me courage to keep going.",
-          "zh": "每当我遇到困难，她温暖的鼓励总能给我继续前行的勇气。",
+          "en": "Whenever I faced difficulties, her encouragement gave me the courage to keep going.",
+          "zh": "每当我遇到困难，她的鼓励都给了我坚持下去的勇气。",
           "words": [
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "每当"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
             {
               "w": "encouragement",
               "pos": "n.",
@@ -4964,18 +5010,29 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "With her help, my English improved greatly.",
-          "zh": "在她的帮助下，我的英语水平大幅提高。",
-          "words": []
+          "zh": "在她的帮助下，我的英语进步很大。",
+          "words": [
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "进步；提高"
+            },
+            {
+              "w": "greatly",
+              "pos": "adv.",
+              "zh": "大大地"
+            }
+          ]
         },
         {
           "para": 3,
-          "en": "When I became better, I felt confident, proud, and truly thankful.",
-          "zh": "当我变得更好时，我感到自信、自豪，也由衷地感激。",
+          "en": "When I became better, I felt proud and thankful.",
+          "zh": "当我变得更好时，我感到自豪，也很感激。",
           "words": [
             {
-              "w": "confident",
+              "w": "proud",
               "pos": "adj.",
-              "zh": "自信的"
+              "zh": "自豪的"
             },
             {
               "w": "thankful",
@@ -4986,18 +5043,23 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She taught me not only how to study wisely, but also how to face challenges bravely.",
-          "zh": "她不仅教会了我如何明智地学习，更教会了我如何勇敢地直面挑战。",
+          "en": "She taught me not only how to study but also how to face challenges bravely.",
+          "zh": "她不仅教会了我怎样学习，还教会了我怎样勇敢地面对挑战。",
           "words": [
             {
-              "w": "not only... but also...",
+              "w": "not only … but also …",
               "pos": "phr.",
-              "zh": "不仅……而且……"
+              "zh": "不仅……还……"
             },
             {
               "w": "challenge",
               "pos": "n.",
               "zh": "挑战"
+            },
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
             }
           ]
         },
@@ -5005,7 +5067,13 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "What about you?",
           "zh": "你呢？",
-          "words": []
+          "words": [
+            {
+              "w": "What about …?",
+              "pos": "phr.",
+              "zh": "……呢？"
+            }
+          ]
         }
       ],
       "handout": {
@@ -5024,6 +5092,313 @@ window.JINAN_PAPERS.push({
           "face challenges bravely 勇敢面对挑战"
         ],
         "tips": "审题三大避坑提醒：① 给定开头 `Hey! Jason. It's Li Hua from Jinan.` 后直接顺承开篇，不要另起一封书信写 Dear Jason 或落款 Yours, Li Hua（这是一则校园论坛回帖！）；② 记叙过去发生的故事务必全程保持**一般过去时**，谈当今影响或感悟切回**一般现在时**，切忌时态乱跳；③ 严格遵守要求 3，不得出现真实校名与真实人名！"
+      },
+      "writingGuide": {
+        "task": {
+          "genre": "论坛回帖：回答 Jason 的问题，讲一个自己的故事",
+          "audience": "交换生 Jason（杰森），还有看这个论坛的同学。语气友好，像在和他聊天",
+          "person": "讲自己用 I（我）；说影响自己的人，第二次起用 she 或 he",
+          "tense": "讲去年发生的故事用一般过去时；说“谁对我影响最大”用一般现在时，因为现在还是这样",
+          "wordLimit": "100 词左右。按 90 到 110 词写最稳妥。题目给的开头不算",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Hey! Jason. It's Li Hua from Jinan."
+          ],
+          "points": [
+            {
+              "point": "回应帖子",
+              "quote": "I'm glad you're learning about Confucius!"
+            },
+            {
+              "point": "回答第 1 问：谁对你影响最大",
+              "quote": "The person who influences me most is my English teacher."
+            },
+            {
+              "point": "故事的开头：遇到了什么困难",
+              "quote": "Last year, I failed several English tests and almost lost heart."
+            },
+            {
+              "point": "回答第 2 问：这个人怎样帮助、引导你",
+              "quote": [
+                "Seeing my sadness, she didn't blame me.",
+                "Instead, she patiently helped me find my mistakes and form good habits, such as taking notes.",
+                "She also reminded me to think deeply while learning, just as Confucius taught.",
+                "Whenever I faced difficulties, her encouragement gave me the courage to keep going."
+              ]
+            },
+            {
+              "point": "结果：有了什么进步",
+              "quote": "With her help, my English improved greatly."
+            },
+            {
+              "point": "回答第 3 问：变得更好时有什么感受",
+              "quote": "When I became better, I felt proud and thankful."
+            },
+            {
+              "point": "说一说学到了什么，再问问 Jason",
+              "quote": [
+                "She taught me not only how to study but also how to face challenges bravely.",
+                "What about you?"
+              ]
+            }
+          ],
+          "notes": [
+            "Jason 的帖子里一共问了四件事：谁影响你最大，他怎样帮助你，你变得更好时有什么感受，愿不愿意讲一个故事。每一问都要回答。",
+            "这是论坛回帖，不是写信。不要写 Dear Jason，也不要写落款。",
+            "题目说不能写真实姓名，所以写 my English teacher（我的英语老师），不写老师叫什么。",
+            "影响你的人也可以换成爷爷、妈妈、教练。还是按“困难、帮助、进步、感受”的顺序写。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（约 16 词）",
+            "content": "回应 Jason 1 句，说出对自己影响最大的人 1 句。",
+            "purpose": "第一时间回答帖子里最重要的问题：是谁。"
+          },
+          {
+            "part": "第 2 段 · 故事（约 60 词）",
+            "content": "遇到的困难 1 句，老师的反应 1 句，怎样帮助 3 句。",
+            "purpose": "回答“怎样帮助你、引导你”。有困难，有帮助，故事才完整。"
+          },
+          {
+            "part": "第 3 段 · 进步、感受、结尾（约 34 词）",
+            "content": "进步 1 句，感受 1 句，学到了什么 1 句，反问 1 句。",
+            "purpose": "回答“变得更好时有什么感受”，最后把话题交给 Jason。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "审题：把帖子里的问号圈出来",
+            "detail": "帖子里的问句就是要点。who（谁），How did the person help you（怎样帮助你），how did you feel（有什么感受），share a story（讲一个故事）。在旁边用中文写上自己的答案，再动笔。",
+            "why": "回帖就是回答问题。漏掉一问，就少一个要点。"
+          },
+          {
+            "title": "开头：先回应，再说出这个人",
+            "detail": "第一句说很高兴他在了解孔子，接上他帖子里说的事。第二句里 who influences me most（对我影响最大的）用来说明 The person（这个人）是谁。The person 是一个人，所以 influences 后面有 s，后面用 is。",
+            "write": [
+              "I'm glad you're learning about Confucius!",
+              "The person who influences me most is my English teacher."
+            ],
+            "why": "一开头就回答了 Jason 最想知道的事，看的人马上知道下面要讲谁。"
+          },
+          {
+            "title": "故事的开头：写遇到的困难",
+            "detail": "Last year（去年）说明是过去的事，动词用过去式 failed 和 lost。lose heart 是“灰心”。almost（几乎）说明差一点就放弃了，但是没有。",
+            "write": "Last year, I failed several English tests and almost lost heart.",
+            "why": "先写困难，后面老师的帮助才显得重要。"
+          },
+          {
+            "title": "写老师怎样帮助你",
+            "detail": "第一句的 Seeing（看到）说的是老师看到，和后面的 she（她）是同一个人，所以可以这样写。Instead（相反）说明她没有责备，而是做了别的事。help me 后面用动词原形 find 和 form。such as（比如）后面举一个例子。",
+            "write": [
+              "Seeing my sadness, she didn't blame me.",
+              "Instead, she patiently helped me find my mistakes and form good habits, such as taking notes."
+            ],
+            "why": "写出具体做了什么，比只写 She helped me a lot（她帮了我很多）有说服力。"
+          },
+          {
+            "title": "把孔子写进来，再写鼓励",
+            "detail": "remind sb. to do 是“提醒某人做某事”。just as Confucius taught 是“正像孔子教导的那样”。孔子说过学习和思考要在一起，这里正好用上。Whenever 是“每当”，后面跟一句完整的话。",
+            "write": [
+              "She also reminded me to think deeply while learning, just as Confucius taught.",
+              "Whenever I faced difficulties, her encouragement gave me the courage to keep going."
+            ],
+            "why": "Jason 的帖子是从孔子说起的。把孔子写进自己的故事，回帖就和原帖连得很紧。"
+          },
+          {
+            "title": "写进步和感受",
+            "detail": "With her help 是“在她的帮助下”。improve（进步）用副词 greatly（大大地）说明进步有多大。第二句用了帖子里的话 became better（变得更好），felt 后面跟形容词 proud（自豪的）和 thankful（感激的）。",
+            "write": [
+              "With her help, my English improved greatly.",
+              "When I became better, I felt proud and thankful."
+            ],
+            "why": "用帖子里的词来回答，看的人一眼就知道你在回答哪一问。"
+          },
+          {
+            "title": "结尾：学到了什么，再反问一句",
+            "detail": "not only … but also … 是“不仅……还……”，后面的两部分样子要一样，都是 how to 加动词原形。最后问 What about you?（你呢？）。",
+            "write": [
+              "She taught me not only how to study but also how to face challenges bravely.",
+              "What about you?"
+            ],
+            "why": "从学英语说到面对挑战，意思更深一层。最后反问一句，很像真的论坛聊天。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "要点写全了",
+            "detail": "帖子里问的人、帮助、故事、感受，每一样都回答了。"
+          },
+          {
+            "aspect": "故事完整",
+            "detail": "有困难，有帮助，有进步，有感受，前后说得通。"
+          },
+          {
+            "aspect": "句子有变化",
+            "detail": "用了 who、When、Whenever 连起来的长句，也有 What about you? 这样的短句。"
+          },
+          {
+            "aspect": "时态没有错",
+            "detail": "讲去年的故事全部用过去式；说谁影响最大，用现在时。"
+          },
+          {
+            "aspect": "和原帖连得紧",
+            "detail": "提到了孔子，也用上了帖子里的 influences 和 became better。"
+          },
+          {
+            "aspect": "词数合适",
+            "detail": "正文 110 词，在 90 到 110 词之间。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The person who influence me most is my English teacher.",
+            "right": "The person who influences me most is my English teacher.",
+            "why": "The person（这个人）只有一个，influence 后面要加 s。"
+          },
+          {
+            "wrong": "Last year, I fail several English tests.",
+            "right": "Last year, I failed several English tests.",
+            "why": "Last year（去年）是过去的时间，要用过去式 failed。"
+          },
+          {
+            "wrong": "She reminded me think deeply.",
+            "right": "She reminded me to think deeply.",
+            "why": "“提醒某人做某事”是 remind sb. to do，to 不能少。"
+          },
+          {
+            "wrong": "With her help, my English improved great.",
+            "right": "With her help, my English improved greatly.",
+            "why": "说明 improved（进步）进步了多少，要用副词 greatly。"
+          },
+          {
+            "wrong": "She taught me not only how to study but also face challenges.",
+            "right": "She taught me not only how to study but also how to face challenges.",
+            "why": "not only 和 but also 后面的样子要一样，都用 how to。"
+          },
+          {
+            "wrong": "Dear Jason, … Yours, Li Hua",
+            "right": "Hey! Jason. It's Li Hua from Jinan.",
+            "why": "这是论坛回帖，开头题目已经给了，不用写信的格式。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "influence",
+            "pos": "v.",
+            "zh": "影响",
+            "inEssay": "influences me most",
+            "inEssayZh": "对我影响最大"
+          },
+          {
+            "w": "lose heart",
+            "pos": "phr.",
+            "zh": "灰心",
+            "inEssay": "lost heart",
+            "inEssayZh": "灰心了"
+          },
+          {
+            "w": "blame",
+            "pos": "v.",
+            "zh": "责备",
+            "inEssay": "didn't blame me",
+            "inEssayZh": "没有责备我"
+          },
+          {
+            "w": "form good habits",
+            "pos": "phr.",
+            "zh": "养成好习惯",
+            "inEssay": "form good habits",
+            "inEssayZh": "养成好习惯"
+          },
+          {
+            "w": "take notes",
+            "pos": "phr.",
+            "zh": "记笔记",
+            "inEssay": "taking notes",
+            "inEssayZh": "记笔记"
+          },
+          {
+            "w": "remind sb. to do",
+            "pos": "phr.",
+            "zh": "提醒某人做",
+            "inEssay": "reminded me to think deeply",
+            "inEssayZh": "提醒我学习时要深入思考"
+          },
+          {
+            "w": "encouragement",
+            "pos": "n.",
+            "zh": "鼓励",
+            "inEssay": "her encouragement",
+            "inEssayZh": "她的鼓励"
+          },
+          {
+            "w": "keep going",
+            "pos": "phr.",
+            "zh": "坚持下去",
+            "inEssay": "keep going",
+            "inEssayZh": "坚持下去"
+          },
+          {
+            "w": "with one's help",
+            "pos": "phr.",
+            "zh": "在某人的帮助下",
+            "inEssay": "With her help",
+            "inEssayZh": "在她的帮助下"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的",
+            "inEssay": "proud and thankful",
+            "inEssayZh": "感到自豪，也很感激"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……还……",
+            "inEssay": "not only how to study but also how to face challenges",
+            "inEssayZh": "不仅教会了我怎样学习，还教会了我怎样"
+          },
+          {
+            "w": "face challenges",
+            "pos": "phr.",
+            "zh": "面对挑战",
+            "inEssay": "face challenges bravely",
+            "inEssayZh": "勇敢地面对挑战"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The person who influences me most is my English teacher.",
+            "zh": "对我影响最大的人是我的英语老师。",
+            "pattern": "The person who influences me most is + 人",
+            "note": "换一个说法：The person who influences me most is my grandfather.（对我影响最大的人是我的爷爷。）"
+          },
+          {
+            "en": "Seeing my sadness, she didn't blame me.",
+            "zh": "看到我难过，她没有责备我。",
+            "pattern": "Seeing …, 主语 + 动词过去式 …",
+            "note": "Seeing 的人和后面的主语要是同一个人。换一个说法：Seeing the rain, Dad drove me to school.（看到下雨，爸爸开车送我去上学。）"
+          },
+          {
+            "en": "Whenever I faced difficulties, her encouragement gave me the courage to keep going.",
+            "zh": "每当我遇到困难，她的鼓励都给了我坚持下去的勇气。",
+            "pattern": "Whenever + 句子, …",
+            "note": "换一个说法：Whenever I feel sad, I listen to music.（每当我难过，我就听音乐。）"
+          },
+          {
+            "en": "She taught me not only how to study but also how to face challenges bravely.",
+            "zh": "她不仅教会了我怎样学习，还教会了我怎样勇敢地面对挑战。",
+            "pattern": "… not only how to do … but also how to do …",
+            "note": "换一个说法：Dad taught me not only how to swim but also how to stay safe.（爸爸不仅教会了我怎样游泳，还教会了我怎样保证安全。）"
+          }
+        ],
+        "officialNote": "原来的范文正文有 118 词，比“100 词左右”多了一些。这里删去了可以不要的词，现在是 110 词。",
+        "wordCount": "正文 110 词（不含已给出的开头）"
       }
     }
   ]

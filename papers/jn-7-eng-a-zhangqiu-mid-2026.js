@@ -4221,7 +4221,7 @@ window.JINAN_PAPERS.push({
       "score": 25,
       "visualId": "eng7a_zq_mid_26_writing_mindmap",
       "passage": "假设你是 Henry，你是一名中学生，请你根据图中所提供的信息，写一篇英语短文向你的外国朋友介绍一下自己。\n\n**思维导图六大要点**：`Name` · `Age` · `School` · `Hobby` · `Family` · `Room`\n\n要求：\n1. 内容包含图中所有信息，可适当拓展，80 词左右；\n2. 文中不得透露个人真实姓名及学校信息。",
-      "modelEssay": "Hello! My name is Henry, and I am thirteen years old. I am a student in Class 1, Grade 7. My school is big and modern, with a nice library and a large sports field.\n\nI have a warm family of four: my parents, my little sister and me. We often spend happy time together. My favourite hobbies are reading books and playing the guitar.\n\nAt home, my room is very tidy. My books are in the bookcase, and my schoolbag is on the desk. Would you like to be my friend?",
+      "modelEssay": "Hello! My name is Henry, and I am thirteen years old. I am a student in Class 1, Grade 7. My school is big and modern, and it has a large sports field.\n\nThere are four people in my family: my parents, my little sister and me. We often have fun together. My hobbies are reading and playing the guitar.\n\nAt home, my room is very tidy. My books are in the bookcase, and my schoolbag is on the desk. Would you like to be my friend?",
       "translation": [
         {
           "para": 1,
@@ -4233,23 +4233,35 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "My name is Henry, and I am thirteen years old.",
           "zh": "我叫亨利，今年十三岁。",
-          "words": []
+          "words": [
+            {
+              "w": "… years old",
+              "pos": "phr.",
+              "zh": "……岁"
+            }
+          ]
         },
         {
           "para": 1,
           "en": "I am a student in Class 1, Grade 7.",
           "zh": "我是七年级一班的一名学生。",
-          "words": []
+          "words": [
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级"
+            }
+          ]
         },
         {
           "para": 1,
-          "en": "My school is big and modern, with a nice library and a large sports field.",
-          "zh": "我的学校又大又现代，有一座不错的图书馆和一个大运动场。",
+          "en": "My school is big and modern, and it has a large sports field.",
+          "zh": "我的学校又大又现代，还有一个大运动场。",
           "words": [
             {
               "w": "modern",
               "pos": "adj.",
-              "zh": "现代化的"
+              "zh": "现代的"
             },
             {
               "w": "sports field",
@@ -4260,33 +4272,48 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I have a warm family of four: my parents, my little sister and me.",
-          "zh": "我有一个温暖的四口之家：我的父母、我的小妹妹和我。",
+          "en": "There are four people in my family: my parents, my little sister and me.",
+          "zh": "我家有四口人：我的父母、我的小妹妹和我。",
           "words": [
             {
-              "w": "a warm family of four",
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲或母亲"
+            },
+            {
+              "w": "little sister",
               "pos": "phr.",
-              "zh": "温暖的四口之家"
+              "zh": "妹妹"
             }
           ]
         },
         {
           "para": 2,
-          "en": "We often spend happy time together.",
-          "zh": "我们经常一起度过快乐的时光。",
+          "en": "We often have fun together.",
+          "zh": "我们经常一起玩得很开心。",
           "words": [
             {
-              "w": "spend ... together",
+              "w": "have fun",
               "pos": "phr.",
-              "zh": "一起度过……"
+              "zh": "玩得开心"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
             }
           ]
         },
         {
           "para": 2,
-          "en": "My favourite hobbies are reading books and playing the guitar.",
-          "zh": "我最喜欢的爱好是看书和弹吉他。",
+          "en": "My hobbies are reading and playing the guitar.",
+          "zh": "我的爱好是看书和弹吉他。",
           "words": [
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            },
             {
               "w": "play the guitar",
               "pos": "phr.",
@@ -4314,19 +4341,24 @@ window.JINAN_PAPERS.push({
             {
               "w": "bookcase",
               "pos": "n.",
-              "zh": "书架；书柜"
+              "zh": "书柜"
+            },
+            {
+              "w": "schoolbag",
+              "pos": "n.",
+              "zh": "书包"
             }
           ]
         },
         {
           "para": 3,
           "en": "Would you like to be my friend?",
-          "zh": "你愿意成为我的朋友吗？",
+          "zh": "你愿意做我的朋友吗？",
           "words": [
             {
-              "w": "Would you like to do sth.?",
+              "w": "would like to do",
               "pos": "phr.",
-              "zh": "你愿意/想要做某事吗？"
+              "zh": "愿意做；想要做"
             }
           ]
         }
@@ -4348,6 +4380,286 @@ window.JINAN_PAPERS.push({
           "Would you like to be my friend? 你愿意成为我的朋友吗？"
         ],
         "tips": "考场避坑三连查：① **六要点打钩核验**：写完务必逐一核对 Name / Age / School / Hobby / Family / Room 是否全部落地，漏写任意一个（尤其是最容易被忽略的 Room！）都可能掉档；② **严守第一人称与一般现在时**：姓名必须写题目指定的 Henry，绝不能写出自己的真实姓名或真实学校全称；③ **细节零失误**：play the guitar 乐器前必加 the，hobby 复数改 y 为 i 加 es（hobbies），介词 in the bookcase / on the desk 准确无误！"
+      },
+      "writingGuide": {
+        "task": {
+          "genre": "自我介绍：按图上的六个词介绍自己",
+          "audience": "外国朋友。他还不认识你，要写得清楚、友好",
+          "person": "说自己用 I（我）和 my（我的）；说全家人用 We（我们）",
+          "tense": "全部用一般现在时，因为说的都是现在的情况",
+          "wordLimit": "80 词左右。按 72 到 88 词写最稳妥",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "Name（姓名）和 Age（年龄）",
+              "quote": "My name is Henry, and I am thirteen years old."
+            },
+            {
+              "point": "School（学校）",
+              "quote": [
+                "I am a student in Class 1, Grade 7.",
+                "My school is big and modern, and it has a large sports field."
+              ]
+            },
+            {
+              "point": "Family（家庭）",
+              "quote": [
+                "There are four people in my family: my parents, my little sister and me.",
+                "We often have fun together."
+              ]
+            },
+            {
+              "point": "Hobby（爱好）",
+              "quote": "My hobbies are reading and playing the guitar."
+            },
+            {
+              "point": "Room（房间）",
+              "quote": [
+                "At home, my room is very tidy.",
+                "My books are in the bookcase, and my schoolbag is on the desk."
+              ]
+            },
+            {
+              "point": "友好地结尾：请他做朋友",
+              "quote": "Would you like to be my friend?"
+            }
+          ],
+          "notes": [
+            "图上有六个词：Name、Age、School、Hobby、Family、Room。六个都要写到，写完一个打一个勾。",
+            "最容易漏掉的是 Room（房间）。",
+            "题目说不能写真实姓名和学校，所以名字用 Henry，学校只说大不大、有什么，不写校名。",
+            "题目说可以适当拓展。每个词除了说“是什么”，再多说一点就够了。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 姓名、年龄、学校（约 33 词）",
+            "content": "打招呼 1 句，姓名和年龄 1 句，班级 1 句，学校 1 句。",
+            "purpose": "先说最基本的事，让对方知道你是谁。"
+          },
+          {
+            "part": "第 2 段 · 家庭、爱好（约 27 词）",
+            "content": "家里有谁 1 句，一家人怎么样 1 句，爱好 1 句。",
+            "purpose": "从自己说到家人，再说到喜欢做的事。"
+          },
+          {
+            "part": "第 3 段 · 房间和结尾（约 27 词）",
+            "content": "房间怎么样 1 句，东西放在哪里 1 句，请他做朋友 1 句。",
+            "purpose": "写完最后一个要点，再友好地结尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "审题：给六个词排个顺序",
+            "detail": "图上的六个词没有先后。先把关系近的放在一起：姓名、年龄、学校一段，家庭、爱好一段，房间一段。这样正好三段。",
+            "why": "排好顺序再写，不会东一句西一句，也不会漏掉哪个词。"
+          },
+          {
+            "title": "打招呼，说姓名和年龄",
+            "detail": "先说 Hello!（你好！）。“我十三岁”用 am，不用 have：I am thirteen years old。years 要加 s，因为不止一岁。两句话用 and 连成一句。",
+            "write": [
+              "Hello!",
+              "My name is Henry, and I am thirteen years old."
+            ],
+            "why": "一句话写完两个要点，省下词数写后面的内容。"
+          },
+          {
+            "title": "写学校",
+            "detail": "先说自己在哪个班：in Class 1, Grade 7，英语里先说班，再说年级，和中文相反。再说学校的样子。it（它）指的是 My school（我的学校），it has 是“它有”。",
+            "write": [
+              "I am a student in Class 1, Grade 7.",
+              "My school is big and modern, and it has a large sports field."
+            ],
+            "why": "只说大不大、有什么，不写校名，就符合题目的要求。"
+          },
+          {
+            "title": "写家庭",
+            "detail": "“我家有四口人”用 There are four people in my family。冒号后面把人一个一个列出来，最后一个前面加 and。have fun 是“玩得开心”。",
+            "write": [
+              "There are four people in my family: my parents, my little sister and me.",
+              "We often have fun together."
+            ],
+            "why": "先说几口人，再说一家人在一起很开心，家庭这个要点就写清楚了。"
+          },
+          {
+            "title": "写爱好",
+            "detail": "爱好不止一个，hobby 要变成 hobbies，把 y 变成 i 再加 es，动词用 are。后面的 read、play 都要加 ing。弹乐器要加 the：play the guitar。",
+            "write": "My hobbies are reading and playing the guitar.",
+            "why": "这一句能看出单词变化写得对不对，是得分的地方。"
+          },
+          {
+            "title": "写房间",
+            "detail": "先说整体：tidy（整洁的）。再说东西在哪里：在柜子里用 in，在桌子上面用 on。",
+            "write": [
+              "At home, my room is very tidy.",
+              "My books are in the bookcase, and my schoolbag is on the desk."
+            ],
+            "why": "Room 是最容易漏的要点。说清两样东西放在哪里，就证明房间真的很整洁。"
+          },
+          {
+            "title": "结尾：请对方做朋友",
+            "detail": "Would you like to 是“你愿意……吗”，后面用动词原形 be。这是问句，最后用问号。",
+            "write": "Would you like to be my friend?",
+            "why": "题目说是写给外国朋友的。最后问他一句，介绍就有了回应，很友好。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "要点写全了",
+            "detail": "六个词都写到了，每个词都多说了一点。"
+          },
+          {
+            "aspect": "段落清楚",
+            "detail": "三段各说各的事，看的人很容易看明白。"
+          },
+          {
+            "aspect": "语法没有错",
+            "detail": "全文用一般现在时，I am、There are、My hobbies are 都用对了。"
+          },
+          {
+            "aspect": "句子有变化",
+            "detail": "有陈述的句子，也有问句，长句和短句都有。"
+          },
+          {
+            "aspect": "符合要求",
+            "detail": "用的是 Henry 这个名字，没有写出校名。"
+          },
+          {
+            "aspect": "词数合适",
+            "detail": "全文 87 词，在 72 到 88 词之间。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I have thirteen years old.",
+            "right": "I am thirteen years old.",
+            "why": "英语说几岁用 am、is、are，不用 have（有）。"
+          },
+          {
+            "wrong": "I am a student in Grade 7, Class 1.",
+            "right": "I am a student in Class 1, Grade 7.",
+            "why": "英语先说小的，再说大的，所以班在前，年级在后。"
+          },
+          {
+            "wrong": "There is four people in my family.",
+            "right": "There are four people in my family.",
+            "why": "four people（四个人）不止一个，用 are。"
+          },
+          {
+            "wrong": "My hobbys are read and play the guitar.",
+            "right": "My hobbies are reading and playing the guitar.",
+            "why": "hobby 的复数是 hobbies。are 后面说爱好是什么，动词要加 ing。"
+          },
+          {
+            "wrong": "I like playing guitar.",
+            "right": "I like playing the guitar.",
+            "why": "弹乐器，乐器前面要加 the。"
+          },
+          {
+            "wrong": "My books are on the bookcase.",
+            "right": "My books are in the bookcase.",
+            "why": "书放在柜子里面，用 in。on 是在上面。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "… years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "inEssay": "thirteen years old",
+            "inEssayZh": "十三岁"
+          },
+          {
+            "w": "Class 1, Grade 7",
+            "pos": "phr.",
+            "zh": "七年级一班",
+            "inEssay": "in Class 1, Grade 7",
+            "inEssayZh": "七年级一班"
+          },
+          {
+            "w": "modern",
+            "pos": "adj.",
+            "zh": "现代的",
+            "inEssay": "big and modern",
+            "inEssayZh": "又大又现代"
+          },
+          {
+            "w": "There are … in …",
+            "pos": "phr.",
+            "zh": "在……有……",
+            "inEssay": "There are four people in my family",
+            "inEssayZh": "我家有四口人"
+          },
+          {
+            "w": "have fun",
+            "pos": "phr.",
+            "zh": "玩得开心",
+            "inEssay": "have fun together",
+            "inEssayZh": "一起玩得很开心"
+          },
+          {
+            "w": "hobby",
+            "pos": "n.",
+            "zh": "爱好",
+            "note": "复数是 hobbies",
+            "inEssay": "My hobbies",
+            "inEssayZh": "我的爱好"
+          },
+          {
+            "w": "play the guitar",
+            "pos": "phr.",
+            "zh": "弹吉他",
+            "inEssay": "playing the guitar",
+            "inEssayZh": "弹吉他"
+          },
+          {
+            "w": "tidy",
+            "pos": "adj.",
+            "zh": "整洁的",
+            "inEssay": "very tidy",
+            "inEssayZh": "非常整洁"
+          },
+          {
+            "w": "in the bookcase",
+            "pos": "phr.",
+            "zh": "在书柜里",
+            "inEssay": "in the bookcase",
+            "inEssayZh": "在书柜里"
+          },
+          {
+            "w": "would like to do",
+            "pos": "phr.",
+            "zh": "愿意做；想要做",
+            "inEssay": "Would you like to be",
+            "inEssayZh": "你愿意做"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "There are four people in my family: my parents, my little sister and me.",
+            "zh": "我家有四口人：我的父母、我的小妹妹和我。",
+            "pattern": "There are + 数字 + people in my family: …",
+            "note": "冒号后面列出每个人。换一个说法：There are three people in my family: my parents and me.（我家有三口人：我的父母和我。）"
+          },
+          {
+            "en": "My hobbies are reading and playing the guitar.",
+            "zh": "我的爱好是看书和弹吉他。",
+            "pattern": "My hobbies are + 动词 -ing + and + 动词 -ing",
+            "note": "换一个说法：My hobbies are swimming and drawing.（我的爱好是游泳和画画。）"
+          },
+          {
+            "en": "My books are in the bookcase, and my schoolbag is on the desk.",
+            "zh": "我的书在书柜里，我的书包在书桌上。",
+            "pattern": "东西 + is / are + in / on + 地方, and 东西 + is / are + in / on + 地方",
+            "note": "一个用 is，几个用 are。换一个说法：My shoes are under the bed, and my hat is on the chair.（我的鞋在床下面，我的帽子在椅子上。）"
+          }
+        ],
+        "officialNote": "原来的范文有 92 词，比“80 词左右”多了一些，spend happy time 这个说法也不自然。这里改成了 have fun（玩得开心），现在全文 87 词。",
+        "wordCount": "全文 87 词"
       }
     }
   ]

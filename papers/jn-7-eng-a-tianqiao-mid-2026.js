@@ -4438,7 +4438,7 @@ window.JINAN_PAPERS.push({
       "score": 25,
       "visualId": "eng7a_tq_mid_26_writing_map",
       "passage": "假定你是来自英国的 Jack，本学期随父母转学到中国的晨兴学校（Chenxing School），请根据所给校园平面图提示，给远在英国的好朋友 Matt 写一封电子邮件，介绍你的新学校以及你的校园生活。内容包括：\n1. 介绍校园主要场所及其位置；\n2. 简单说说你的校园感受。\n\n注意：\n1. 词数 80 词左右，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等个人信息。\n\nDear Matt,\n\nHow's it going? _____________________________________________________________\n_____________________________________________________________________________\n\nYours,\nJack",
-      "modelEssay": "Dear Matt,\n\nHow's it going? I'm happy to tell you about my new school, Chenxing Middle School.\n\nThe gym is next to the school gate. On the right of the gym is the dining hall, and the food there is delicious. In the middle of the school is a large sports field. Behind it is our classroom building. The library is on the left of the classroom building, and I often read books there.\n\nMy teachers and classmates are very friendly. I feel happy and really love my new school life here! Write to me soon.\n\nYours,\nJack",
+      "modelEssay": "Dear Matt,\n\nHow's it going? Let me tell you about my new school, Chenxing Middle School.\n\nThe gym is next to the school gate. On the right of the gym is the dining hall, and the food there is delicious. In the middle of the school is a large sports field. Behind it is our classroom building. The library is on the left of the classroom building, and I often read books there.\n\nMy teachers and classmates are friendly. I feel happy and love my new school life! Write to me soon.\n\nYours,\nJack",
       "translation": [
         {
           "para": 1,
@@ -4460,13 +4460,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm happy to tell you about my new school, Chenxing Middle School.",
-          "zh": "我很高兴向你介绍我的新学校——晨兴中学。",
+          "en": "Let me tell you about my new school, Chenxing Middle School.",
+          "zh": "让我给你介绍我的新学校，晨兴中学。",
           "words": [
             {
               "w": "tell sb. about sth.",
               "pos": "phr.",
-              "zh": "向某人介绍/讲述某事"
+              "zh": "向某人介绍某事"
             }
           ]
         },
@@ -4476,16 +4476,26 @@ window.JINAN_PAPERS.push({
           "zh": "体育馆紧挨着校门。",
           "words": [
             {
+              "w": "gym",
+              "pos": "n.",
+              "zh": "体育馆"
+            },
+            {
               "w": "next to",
               "pos": "phr.",
-              "zh": "紧邻；在……近旁"
+              "zh": "紧挨着"
+            },
+            {
+              "w": "gate",
+              "pos": "n.",
+              "zh": "大门"
             }
           ]
         },
         {
           "para": 3,
           "en": "On the right of the gym is the dining hall, and the food there is delicious.",
-          "zh": "体育馆右边是食堂，那里的饭菜很美味。",
+          "zh": "体育馆的右边是食堂，那里的饭菜很好吃。",
           "words": [
             {
               "w": "on the right of",
@@ -4494,15 +4504,20 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "dining hall",
-              "pos": "n.",
-              "zh": "食堂；餐厅"
+              "pos": "phr.",
+              "zh": "食堂"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "好吃的"
             }
           ]
         },
         {
           "para": 3,
           "en": "In the middle of the school is a large sports field.",
-          "zh": "学校正中央是一个大运动场。",
+          "zh": "学校的中间是一个大运动场。",
           "words": [
             {
               "w": "in the middle of",
@@ -4511,7 +4526,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "sports field",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "运动场"
             }
           ]
@@ -4519,12 +4534,17 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Behind it is our classroom building.",
-          "zh": "在它后面是我们的教学楼。",
+          "zh": "运动场的后面是我们的教学楼。",
           "words": [
             {
-              "w": "classroom building",
+              "w": "behind",
+              "pos": "prep.",
+              "zh": "在……后面"
+            },
+            {
+              "w": "building",
               "pos": "n.",
-              "zh": "教学楼"
+              "zh": "楼；建筑物"
             }
           ]
         },
@@ -4534,6 +4554,11 @@ window.JINAN_PAPERS.push({
           "zh": "图书馆在教学楼的左边，我经常在那里看书。",
           "words": [
             {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            },
+            {
               "w": "on the left of",
               "pos": "phr.",
               "zh": "在……左边"
@@ -4542,8 +4567,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "My teachers and classmates are very friendly.",
-          "zh": "我的老师和同学们都非常友好。",
+          "en": "My teachers and classmates are friendly.",
+          "zh": "我的老师和同学们都很友好。",
           "words": [
             {
               "w": "friendly",
@@ -4554,26 +4579,43 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I feel happy and really love my new school life here!",
-          "zh": "我在这里感到很开心，也非常热爱我的新校园生活！",
-          "words": []
+          "en": "I feel happy and love my new school life!",
+          "zh": "我感到很开心，也喜欢我的新校园生活！",
+          "words": [
+            {
+              "w": "school life",
+              "pos": "phr.",
+              "zh": "校园生活"
+            }
+          ]
         },
         {
           "para": 4,
           "en": "Write to me soon.",
-          "zh": "快给我回信吧。",
+          "zh": "快给我写信吧。",
           "words": [
             {
-              "w": "write to sb.",
+              "w": "write to",
               "pos": "phr.",
-              "zh": "给某人写信"
+              "zh": "给……写信"
+            },
+            {
+              "w": "soon",
+              "pos": "adv.",
+              "zh": "很快"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Yours, Jack",
-          "zh": "你的朋友，杰克",
+          "en": "Yours,",
+          "zh": "你的朋友，",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Jack",
+          "zh": "杰克",
           "words": []
         }
       ],
@@ -4593,6 +4635,286 @@ window.JINAN_PAPERS.push({
           "dining hall / school gate 食堂 / 校门"
         ],
         "tips": "考场三大提分避坑提醒：① **方位必须严格核对平面图**（Dining Hall 在 Gym 右侧，Library 在 Classroom Building 左侧，切忌左右写反！）；② **注意人称与时态**：以第一人称 I、一般现在时为主，开头 `Dear Matt, How's it going?` 与落款 `Yours, Jack` 已在答题卡给出，正文中无需重复抄写；③ **切忌出现真实校名与人名**，严格使用题目给定的 Chenxing Middle School / Jack / Matt！"
+      },
+      "writingGuide": {
+        "task": {
+          "genre": "电子邮件：给好朋友介绍自己的新学校",
+          "audience": "在英国的好朋友 Matt（马特）。像朋友聊天一样写，亲切自然",
+          "person": "说自己用 I（我）和 my（我的）；说学校里的地方，用这个地方的名字作主语",
+          "tense": "全部用一般现在时，因为学校现在就是这个样子",
+          "wordLimit": "80 词左右。按 72 到 88 词写最稳妥。开头的称呼、第一句问候和最后的落款不算",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "Dear Matt,",
+            "How's it going?",
+            "Yours, Jack"
+          ],
+          "points": [
+            {
+              "point": "说明写信要做什么：介绍新学校",
+              "quote": "Let me tell you about my new school, Chenxing Middle School."
+            },
+            {
+              "point": "场所①：校门、体育馆、食堂",
+              "quote": [
+                "The gym is next to the school gate.",
+                "On the right of the gym is the dining hall, and the food there is delicious."
+              ]
+            },
+            {
+              "point": "场所②：运动场、教学楼",
+              "quote": [
+                "In the middle of the school is a large sports field.",
+                "Behind it is our classroom building."
+              ]
+            },
+            {
+              "point": "场所③：图书馆",
+              "quote": "The library is on the left of the classroom building, and I often read books there."
+            },
+            {
+              "point": "校园感受",
+              "quote": [
+                "My teachers and classmates are friendly.",
+                "I feel happy and love my new school life!"
+              ]
+            },
+            {
+              "point": "结尾：请朋友回信",
+              "quote": "Write to me soon."
+            }
+          ],
+          "notes": [
+            "图上一共有六个地方：School Gate（校门）、Gym（体育馆）、Dining Hall（食堂）、Sports Field（运动场）、Classroom Building（教学楼）、Library（图书馆）。六个都要写到。",
+            "题目要写两样：场所和位置，还有校园感受。只写场所，就少一部分内容分。",
+            "左右要看图：食堂在体育馆右边，图书馆在教学楼左边。写反了会扣分。",
+            "校名用题目给的晨兴学校，图上写的是 Chenxing Middle School，照着抄。不要写自己真实的学校。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（约 11 词）",
+            "content": "题目已经给了问候，接着用 1 句话说要介绍新学校。",
+            "purpose": "让 Matt 马上知道这封信要说什么。"
+          },
+          {
+            "part": "第 2 段 · 场所和位置（约 57 词）",
+            "content": "从校门开始，先写前面的体育馆和食堂，再写中间的运动场，最后写后面的教学楼和图书馆。",
+            "purpose": "完成第 1 个任务。按从前到后的顺序写，不会漏，也不会乱。"
+          },
+          {
+            "part": "第 3 段 · 感受和结尾（约 19 词）",
+            "content": "老师同学怎么样 1 句，自己的感受 1 句，请他回信 1 句。",
+            "purpose": "完成第 2 个任务，最后像一封真正的信那样收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "审题：先在图上标顺序",
+            "detail": "拿笔在图上给六个地方标上 1 到 6：校门、体育馆、食堂、运动场、教学楼、图书馆。这就是从前面走到后面的顺序。写的时候一个一个往下写，写完一个打一个勾。",
+            "why": "场所多，最容易漏写。先标好顺序，要点就不会少。"
+          },
+          {
+            "title": "开头：一句话说要做什么",
+            "detail": "题目已经给了 How's it going?（近来可好？），所以直接说正事。Let me（让我）后面用动词原形 tell。tell sb. about sth. 是“向某人介绍某事”。",
+            "write": "Let me tell you about my new school, Chenxing Middle School.",
+            "why": "一句话就引出后面要写的学校，不绕弯子。"
+          },
+          {
+            "title": "从校门写起：体育馆和食堂",
+            "detail": "next to 是“紧挨着”。第二句把 On the right of the gym（在体育馆的右边）放在最前面，后面直接跟 is，再说是什么地方。这样写，位置说得最清楚。再加一句食堂的饭好吃，内容就不干巴。",
+            "write": [
+              "The gym is next to the school gate.",
+              "On the right of the gym is the dining hall, and the food there is delicious."
+            ],
+            "why": "从大门开始写，就像带着朋友走进学校。加一个小细节，读起来更真实。"
+          },
+          {
+            "title": "写中间和后面：运动场、教学楼",
+            "detail": "In the middle of 是“在……中间”。Behind it 里的 it（它）指的是上一句的 a large sports field（一个大运动场）。教学楼在运动场后面，图上看得很清楚。",
+            "write": [
+              "In the middle of the school is a large sports field.",
+              "Behind it is our classroom building."
+            ],
+            "why": "用 it 指上一句说过的地方，两句话就连起来了，也不用重复写运动场。"
+          },
+          {
+            "title": "写图书馆，再说自己在那里做什么",
+            "detail": "on the left of 是“在……左边”。逗号后面的 there（那里）指的是图书馆。often（经常）放在动词 read 前面。",
+            "write": "The library is on the left of the classroom building, and I often read books there.",
+            "why": "题目还要介绍“校园生活”。说一件自己常做的事，这个要点就写到了。"
+          },
+          {
+            "title": "写感受",
+            "detail": "friendly 虽然以 ly 结尾，但它是形容词“友好的”，放在 are 后面。feel 后面跟形容词 happy（开心的），不用 happily。",
+            "write": [
+              "My teachers and classmates are friendly.",
+              "I feel happy and love my new school life!"
+            ],
+            "why": "先说人，再说心情，感受就有了原因，不是只喊一句“我很开心”。"
+          },
+          {
+            "title": "结尾：请朋友回信",
+            "detail": "write to sb. 是“给某人写信”，to 不能少。",
+            "write": "Write to me soon.",
+            "why": "写信的结尾都会这样说，读起来像真的在和朋友通信。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "要点写全了",
+            "detail": "图上六个地方全部写到，位置都和图一样，感受也写了两句。"
+          },
+          {
+            "aspect": "顺序清楚",
+            "detail": "从校门走到后面的教学楼，看信的人能在脑子里画出这张图。"
+          },
+          {
+            "aspect": "句子有变化",
+            "detail": "有时先说地方再说位置，有时先说位置再说地方，不是每句都用 There is。"
+          },
+          {
+            "aspect": "有自己的生活",
+            "detail": "写了食堂的饭好吃、常去图书馆看书，不只是报地名。"
+          },
+          {
+            "aspect": "语法没有错",
+            "detail": "全文都用一般现在时，表示位置的短语也没有用错。"
+          },
+          {
+            "aspect": "词数合适",
+            "detail": "正文 87 词，在 72 到 88 词之间。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The gym is next the school gate.",
+            "right": "The gym is next to the school gate.",
+            "why": "next to 是一个整体，to 不能少。"
+          },
+          {
+            "wrong": "In the right of the gym is the dining hall.",
+            "right": "On the right of the gym is the dining hall.",
+            "why": "说左边、右边用 on，说中间才用 in。"
+          },
+          {
+            "wrong": "Behind the sports field are our classroom building.",
+            "right": "Behind the sports field is our classroom building.",
+            "why": "教学楼只有一座，用 is。要看 is 后面说的是几个。"
+          },
+          {
+            "wrong": "I often reads books there.",
+            "right": "I often read books there.",
+            "why": "主语是 I（我），动词不加 s。"
+          },
+          {
+            "wrong": "I feel happily.",
+            "right": "I feel happy.",
+            "why": "feel（感到）后面用形容词。"
+          },
+          {
+            "wrong": "Write me to soon.",
+            "right": "Write to me soon.",
+            "why": "“给某人写信”是 write to sb.，to 放在人的前面。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "tell sb. about sth.",
+            "pos": "phr.",
+            "zh": "向某人介绍某事",
+            "inEssay": "tell you about my new school",
+            "inEssayZh": "给你介绍我的新学校"
+          },
+          {
+            "w": "next to",
+            "pos": "phr.",
+            "zh": "紧挨着",
+            "inEssay": "next to the school gate",
+            "inEssayZh": "紧挨着校门"
+          },
+          {
+            "w": "on the right of",
+            "pos": "phr.",
+            "zh": "在……右边",
+            "inEssay": "On the right of the gym",
+            "inEssayZh": "体育馆的右边"
+          },
+          {
+            "w": "in the middle of",
+            "pos": "phr.",
+            "zh": "在……中间",
+            "inEssay": "In the middle of the school",
+            "inEssayZh": "学校的中间"
+          },
+          {
+            "w": "behind",
+            "pos": "prep.",
+            "zh": "在……后面",
+            "inEssay": "Behind it",
+            "inEssayZh": "运动场的后面"
+          },
+          {
+            "w": "on the left of",
+            "pos": "phr.",
+            "zh": "在……左边",
+            "inEssay": "on the left of the classroom building",
+            "inEssayZh": "在教学楼的左边"
+          },
+          {
+            "w": "dining hall",
+            "pos": "phr.",
+            "zh": "食堂",
+            "inEssay": "the dining hall",
+            "inEssayZh": "食堂"
+          },
+          {
+            "w": "sports field",
+            "pos": "phr.",
+            "zh": "运动场",
+            "inEssay": "a large sports field",
+            "inEssayZh": "一个大运动场"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "inEssay": "friendly",
+            "inEssayZh": "很友好"
+          },
+          {
+            "w": "write to",
+            "pos": "phr.",
+            "zh": "给……写信",
+            "inEssay": "Write to me",
+            "inEssayZh": "给我写信"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "On the right of the gym is the dining hall, and the food there is delicious.",
+            "zh": "体育馆的右边是食堂，那里的饭菜很好吃。",
+            "pattern": "On the right of + 地方 + is + 另一个地方",
+            "note": "把位置放在最前面，后面直接跟 is。换一个说法：On the left of the park is a small shop.（公园的左边是一家小商店。）"
+          },
+          {
+            "en": "In the middle of the school is a large sports field.",
+            "zh": "学校的中间是一个大运动场。",
+            "pattern": "In the middle of + 地方 + is + 东西",
+            "note": "换一个说法：In the middle of the room is a round table.（房间的中间是一张圆桌。）"
+          },
+          {
+            "en": "The library is on the left of the classroom building, and I often read books there.",
+            "zh": "图书馆在教学楼的左边，我经常在那里看书。",
+            "pattern": "地方 + is on the left of + 另一个地方, and I often + 动词 + there",
+            "note": "先说位置，再说自己在那里做什么。换一个说法：The park is on the left of my home, and I often run there.（公园在我家的左边，我经常在那里跑步。）"
+          }
+        ],
+        "officialNote": "原来的范文正文有 91 词，比“80 词左右”多了一些。这里删去了几个可以不要的词，现在是 87 词。",
+        "wordCount": "正文 87 词（不含已给出的开头和落款）"
       }
     }
   ]
