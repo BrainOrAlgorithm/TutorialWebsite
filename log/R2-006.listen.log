@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 503.76it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24836.74it/s]
+R2-006: 10 clips, 3 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 1 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+  seed L0: 6 tried, 3 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN R2-006: clips 10 first 3 other seed 6 left 2
+LEFT s 65355b2e | In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Aoyu is considered a symbol of good luck. | In Lingnan culture, southern China, including Guangdong, Guangxi, and Hainan, Ao Yu is considered a symbol of good luck. | ɪ n l iː n ɑː n k ʌ l tʃ ɚ s ʌ ð ɚ n tʃ aɪ n ɐ ɪ ŋ k l uː d ɪ ŋ ɡ w a ŋ d oʊ ŋ ɡ w a ŋ ʃ iː æ n d h aɪ n ɑː n aʊ j uː ɪ z k ə n s ɪ d ɚ d ɐ s ɪ m b əl ʌ v ɡ ʊ d l ʌ k | [('lˌiŋnˈɑn', 2, 'ŋ', '-', -4.9)] 0.0 []
+LEFT s dfc02169 | Chen Jie: Sure! | Chenjia, sure. / Chenjia sure | tʃ a n dʒ j a ʃ uː | [('ʤjˈɛ', 2, 'ɛ', 'a', -5.0)] 0.25 []

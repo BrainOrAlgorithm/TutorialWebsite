@@ -1,0 +1,96 @@
+{
+ "id": "R2-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chew",
+   "pos": "",
+   "key": "chew",
+   "text": "chew.",
+   "ps": "ʧˈu .",
+   "file": "audio/w/chew.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pen pal",
+   "pos": "",
+   "key": "pen-pal",
+   "text": "pen pal.",
+   "ps": "pˈɛn pˈæl .",
+   "file": "audio/w/pen-pal.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, I remember again.",
+   "key": "0997fbd9",
+   "text": "Now, I remember again.",
+   "file": "audio/s/R2-006/0997fbd9.opus",
+   "ps": "nˈW , ˌI ɹəmˈɛmbəɹ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou.",
+   "key": "2793f2bd",
+   "text": "Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou.",
+   "file": "audio/s/R2-006/2793f2bd.opus",
+   "ps": "ˌɪts ˈOpᵊnɪŋ sˈɛɹəmˌOni wʌz hˈɛld æt ðə ɡwɑŋdˈʊŋ əlˈɪmpɪk spˈɔɹts sˈɛntəɹ ɪn ɡwˌɑŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Be a nice person You're not the only one in nature, so please be nice to other visitors.",
+   "key": "4d4e89e2",
+   "text": "Be a nice person. You're not the only one in nature, so please be nice to other visitors.",
+   "file": "audio/s/R2-006/4d4e89e2.opus",
+   "ps": "bˌi ɐ nˈIs pˈɜɹsᵊn . jˌʊɹ nˌɑt ði ˈOnli wˈʌn ɪn nˈAʧəɹ , sˌO plˈiz bi nˈIs tʊ ˈʌðəɹ vˈɪzəTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Lingnan culture — southern China, including Guangdong, Guangxi and Hainan — Aoyu is considered a symbol of good luck.",
+   "key": "65355b2e",
+   "text": "In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Aoyu is considered a symbol of good luck.",
+   "file": "audio/s/R2-006/65355b2e.opus",
+   "ps": "ɪn lˌiŋnˈɑn kˈʌlʧəɹ , sˈʌðəɹn ʧˈInə , ɪnklˈudɪŋ ɡwɑŋdˈʊŋ , ɡwˌɑŋʃˈi ænd hˌInˈɑn , ˌWjˈu ɪz kənsˈɪdəɹd ɐ sˈɪmbᵊl ʌv ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Put it into a bottle with olive (橄榄) oil.",
+   "key": "9057d245",
+   "text": "Put it into a bottle with olive oil.",
+   "file": "audio/s/R2-006/9057d245.opus",
+   "ps": "pˌʊt ɪt ˈɪntu ɐ bˈɑTəl wɪð ˈɑləv ˈYl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He finds his keys are not in his schoolbag.",
+   "key": "b4630308",
+   "text": "He finds his keys are not in his schoolbag.",
+   "file": "audio/s/R2-006/b4630308.opus",
+   "ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hɪz skˈulbæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chen Jie: Sure!",
+   "key": "dfc02169",
+   "text": "Chen Jie: Sure!",
+   "file": "audio/s/R2-006/dfc02169.opus",
+   "ps": "ʧˈən ʤjˈɛ : ʃˈʊɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bob: That's amazing. Shall we play together after class?",
+   "key": "fbbaf6b1",
+   "text": "Bob: That's amazing. Shall we play together after class?",
+   "file": "audio/s/R2-006/fbbaf6b1.opus",
+   "ps": "bˈɑb : ðˈæts əmˈAzɪŋ . ʃˌæl wi plˈA təɡˈɛðəɹ ˈæftəɹ klˈæs ?"
+  }
+ ]
+}
