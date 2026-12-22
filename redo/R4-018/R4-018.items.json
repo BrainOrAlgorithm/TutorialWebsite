@@ -1,0 +1,51 @@
+{
+ "id": "R4-018",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Their",
+   "pos": "pron.",
+   "key": "their~71b8ae07",
+   "text": "Their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their~71b8ae07.opus"
+  },
+  {
+   "kind": "w",
+   "w": "They",
+   "pos": "pron.",
+   "key": "they~584f211f",
+   "text": "They.",
+   "ps": "ðˈA .",
+   "file": "audio/w/they~584f211f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Especially",
+   "pos": "adv.",
+   "key": "especially~5826c4c4",
+   "text": "Especially.",
+   "ps": "əspˈɛʃəli .",
+   "file": "audio/w/especially~5826c4c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "By",
+   "pos": "prep.",
+   "key": "by~53ddadb4",
+   "text": "By.",
+   "ps": "bˈI .",
+   "file": "audio/w/by~53ddadb4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Simply",
+   "pos": "adv.",
+   "key": "simply~9f33941b",
+   "text": "Simply.",
+   "ps": "sˈɪmpli .",
+   "file": "audio/w/simply~9f33941b.opus"
+  }
+ ]
+}
