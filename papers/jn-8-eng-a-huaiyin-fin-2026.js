@@ -4261,7 +4261,8 @@ window.JINAN_PAPERS.push({
             "She went to the park with her grandpa and grandma.",
             "Ella went to the park with her grandpa and grandma.",
             "She went to the park with her grandfather and grandmother.",
-            "Ella went to the park with her grandfather and grandmother."
+            "Ella went to the park with her grandfather and grandmother.",
+            "She went with her grandparents."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时（Who did... go with?）",
@@ -4273,7 +4274,65 @@ window.JINAN_PAPERS.push({
               "go to the park 去公园",
               "grandparents 祖父母"
             ]
-          }
+          },
+          "sit": {
+            "en": "She went to the park with her grandparents.",
+            "zh": "她和爷爷奶奶一起去了公园。",
+            "see": "图印得太黑，只能大致看出有树和人影，左上角写着 Ella。官方答案说的是 grandparents（爷爷奶奶）。",
+            "ask": "A 问 Who did Ella go to the park with last weekend?（Ella 上周末和谁一起去的公园？）Who … with 问的是“和谁一起”，所以 B 要说出一起去的人：她的爷爷奶奶。\nA 用了 did 和 last weekend（上周末），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Ella。Ella 是女孩，所以用 She。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go to 是“去（某个地方）”。go 的过去式是 went，这个词要单独记。"
+              ],
+              [
+                "the park",
+                "公园",
+                "park 是“公园”。说的就是 A 句里的那个公园，所以用 the。"
+              ],
+              [
+                "with her grandparents",
+                "和爷爷奶奶一起",
+                "with 是“和……一起”。her 是“她的”，指 Ella 的，中文里可以不说。grandparents 是“爷爷奶奶”，也可以指外公外婆，因为是两个人，所以后面有 s。"
+              ]
+            ],
+            "also": [
+              [
+                "She went there with her grandparents.",
+                "there（那里）本身就有“到那里”的意思，代替 to the park（到公园），所以 there 前面不加 to"
+              ],
+              [
+                "Ella went to the park with her grandpa and grandma.",
+                "直接写名字，把 grandparents 分开写成 grandpa（爷爷）和 grandma（奶奶）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了把 go（去）变成 went；把 with her（和她的……一起）写成 with she。“她的”用 her，不用 she（她）。",
+            "k": "回答和谁一起去：主语 + went to + 地方 + with + 人",
+            "w": [
+              [
+                "grandparents",
+                "n.",
+                "（外）祖父母；爷爷奶奶"
+              ],
+              [
+                "with",
+                "prep.",
+                "和……一起"
+              ],
+              [
+                "last weekend",
+                "phr.",
+                "上周末"
+              ]
+            ]
+          },
+          "stemZh": "A：Ella 上周末和谁一起去的公园？\nB：______"
         },
         {
           "id": "77",
@@ -4306,7 +4365,70 @@ window.JINAN_PAPERS.push({
               "sweep the floor 扫地",
               "make the bed 整理床铺"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please sweep the floor?",
+            "zh": "请你扫一下地，可以吗？",
+            "see": "图印得很不清楚，看不出人在做什么。官方答案说的是 sweep the floor（扫地）。",
+            "ask": "B 回答 Sorry, I have to make the bed（对不起，我得整理床铺）。先说 Sorry，再说自己有别的家务，说明 A 在请 B 做一件家务，B 没有答应。这件家务要看图来定，官方答案是扫地。\n客气地请别人做事，用 Could you please … ? 来问。",
+            "parts": [
+              [
+                "Could",
+                "可以吗",
+                "Could you … ? 是“你可以……吗”，用来客气地请人帮忙。用 Could 比用 Can 更客气，这里说的不是过去的事。"
+              ],
+              [
+                "you",
+                "你",
+                "请对方做事，用 you（你）。问句里 Could 放在 you 前面。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 和动词中间，说话更客气。不写也对。"
+              ],
+              [
+                "sweep",
+                "扫一下",
+                "sweep 是“扫”。前面有 Could you please，所以用原形，不加 s，也不加 to。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面；地板”。sweep the floor 是“扫地”，floor 前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you sweep the floor?",
+                "用 Can 代替 Could，也对，客气程度低一点"
+              ],
+              [
+                "Could you please help me sweep the floor?",
+                "help me 是“帮我”，后面的 sweep 也用原形"
+              ]
+            ],
+            "e": "不要把 make the bed（整理床铺）写进问句。那是 B 自己要做的事，A 请 B 做的是另一件事。也不要写成 Could you please to sweep，please（请）后面直接写动词原形。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "make the bed",
+                "phr.",
+                "整理床铺；铺床"
+              ],
+              [
+                "have to",
+                "phr.",
+                "不得不；得（做某事）"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：对不起，我得整理床铺。"
         },
         {
           "id": "78",
@@ -4322,7 +4444,9 @@ window.JINAN_PAPERS.push({
             "We should cut the tomatoes into pieces.",
             "We should chop up the tomatoes.",
             "We should chop the tomatoes.",
-            "We should slice the tomatoes."
+            "We should slice the tomatoes.",
+            "Cut up the tomatoes.",
+            "Cut them up."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 烹饪指令与情态动词 should",
@@ -4334,7 +4458,60 @@ window.JINAN_PAPERS.push({
               "cut up 切碎",
               "cut... into pieces 把……切成块/片"
             ]
-          }
+          },
+          "sit": {
+            "en": "We should cut up the tomatoes.",
+            "zh": "我们应该把西红柿切碎。",
+            "see": "图印得太黑，看不清细节。A 句里已经说了是 tomatoes（西红柿），官方答案说的是把西红柿切碎。",
+            "ask": "A 问 What should we do with the tomatoes?（我们应该怎么处理这些西红柿？）B 要说出怎么做：把西红柿切碎。\nA 用了 should we（我们应该），所以 B 用 We should（我们应该）来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），回答时也用 We 开头。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，后面的动词用原形。"
+              ],
+              [
+                "cut up",
+                "切碎",
+                "cut 是“切”，cut up 是“切碎；切成小块”。前面有 should，所以 cut 用原形。"
+              ],
+              [
+                "the tomatoes",
+                "把西红柿",
+                "tomato 是“西红柿”，不止一个时加 es，写成 tomatoes。说的就是 A 句里的那些西红柿，所以用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "We should cut them up.",
+                "them（它们）代替 the tomatoes（西红柿）。用 them 时，要放在 cut 和 up 中间"
+              ],
+              [
+                "We should cut the tomatoes into pieces.",
+                "cut … into pieces 是“把……切成块”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 cut up them，用 them（它们）时只能写 cut them up；把 tomatoes（西红柿）写成 tomatos，少了 e。",
+            "k": "说应该怎么做：主语 + should + 动词原形 + 其他",
+            "w": [
+              [
+                "cut up",
+                "phr.",
+                "切碎；切成小块"
+              ],
+              [
+                "tomato",
+                "n.",
+                "西红柿（复数 tomatoes）"
+              ]
+            ]
+          },
+          "stemZh": "A：我们应该怎么处理这些西红柿？\nB：______。"
         },
         {
           "id": "79",
@@ -4349,7 +4526,9 @@ window.JINAN_PAPERS.push({
             "He wants to be a firefighter.",
             "He wants to be a firefighter when he grows up.",
             "Steve wants to be a firefighter.",
-            "Steve wants to be a firefighter when he grows up."
+            "Steve wants to be a firefighter when he grows up.",
+            "He wants to become a fireman.",
+            "He wants to become a firefighter."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 谈论未来职业（一般现在时三单）",
@@ -4361,7 +4540,60 @@ window.JINAN_PAPERS.push({
               "fireman / firefighter 消防员",
               "grow up 长大"
             ]
-          }
+          },
+          "sit": {
+            "en": "He wants to be a fireman.",
+            "zh": "他想当消防员。",
+            "see": "图里有一个人，戴着头盔，穿着厚厚的工作服，拿着灭火器往前喷。旁边写着 Steve。",
+            "ask": "A 问 What does Steve want to be when he grows up?（Steve 长大后想当什么？）B 要说出一种职业，看图可以知道是消防员。\nA 用的是 does … want，说的是现在的想法，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Steve。A 句里也用 he 来指 Steve。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to be 是“想成为；想当”，后面接职业。主语 He 只有一个人，所以 want 后面要加 s，写成 wants。to 后面的 be 用原形。"
+              ],
+              [
+                "a fireman",
+                "消防员",
+                "fire 是“火”，fireman 是“消防员”。一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He wants to be a firefighter.",
+                "firefighter 也是“消防员”，男女都可以用"
+              ],
+              [
+                "Steve wants to be a fireman when he grows up.",
+                "直接写名字，再加上 when he grows up（他长大后）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want（想要）加 s；漏掉 be，写成 He wants to a fireman。“想当什么”是 want to be，be 不能少。",
+            "k": "说想当什么：主语 + want(s) to be + a / an + 职业",
+            "w": [
+              [
+                "fireman",
+                "n.",
+                "消防员"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为；想当"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          },
+          "stemZh": "A：Steve 长大后想当什么？\nB：______。"
         },
         {
           "id": "80",
@@ -4392,7 +4624,70 @@ window.JINAN_PAPERS.push({
               "prediction 预测",
               "be like 像……样子"
             ]
-          }
+          },
+          "sit": {
+            "en": "What will the future be like?",
+            "zh": "未来会是什么样子？",
+            "see": "图里是密密麻麻的一大群人。图印得比较黑，只能看出人很多。",
+            "ask": "B 回答 There will be more people in cities in the future（未来城市里会有更多的人）。B 在说未来的样子，所以 A 问的是“未来会是什么样子”。\nB 用了 will（会）和 in the future（在未来），说的是以后的事，所以 A 也用 will 来问。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What … be like 是一个固定搭配，意思是“……是什么样子”。What 放在最前面。"
+              ],
+              [
+                "will",
+                "会",
+                "说以后的事，用 will（会）。变成问句时，will 放到 the future 前面。"
+              ],
+              [
+                "the future",
+                "未来",
+                "future 是“未来”，前面要加 the。"
+              ],
+              [
+                "be",
+                "是",
+                "be 就是“是”。will（会）后面的动词用原形，所以用 be，不用 is。"
+              ],
+              [
+                "like",
+                "样子",
+                "这里的 like 是“像”，不是“喜欢”。它和前面的 What、be 合起来，就是“是什么样子”。"
+              ]
+            ],
+            "also": [
+              [
+                "What will cities be like in the future?",
+                "cities 是“城市”，直接问未来的城市是什么样子"
+              ],
+              [
+                "What is your prediction about the future?",
+                "prediction 是“预测”，意思是“你对未来有什么预测？”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 be，写成 What will the future like?；写成 What will the future is like?，will（会）后面要用原形 be。",
+            "k": "问以后是什么样子：What will + 主语 + be like?",
+            "w": [
+              [
+                "future",
+                "n.",
+                "未来；将来"
+              ],
+              [
+                "in the future",
+                "phr.",
+                "在未来；在将来"
+              ],
+              [
+                "be like",
+                "phr.",
+                "是……样子；像……"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：未来城市里会有更多的人。"
         }
       ]
     },

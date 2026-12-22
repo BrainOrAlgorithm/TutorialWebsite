@@ -5180,6 +5180,52 @@ window.JINAN_PAPERS.push({
               "anywhere adv. 任何地方",
               "interesting adj. 有趣的"
             ]
+          },
+          "sit": {
+            "en": "Did you go anywhere interesting?",
+            "zh": "你有没有去任何有趣的地方？",
+            "ask": "先找谁、做什么：“你”是 you，“去”是 go。\n“有没有去”问的是已经过去的事，用一般过去时（说过去的事）。这是问句，所以用 Did 开头。",
+            "parts": [
+              [
+                "Did you",
+                "你有没有",
+                "问过去做没做某事，把 Did 放在 you（你）前面。Did 已经说明是过去的事。"
+              ],
+              [
+                "go",
+                "去",
+                "go 是“去”。前面有了 Did，后面的动词用原形，所以写 go，不写 went（去了）。"
+              ],
+              [
+                "anywhere interesting",
+                "任何有趣的地方",
+                "anywhere 是“任何地方”，一个词就把“任何”和“地方”都说了。interesting 是“有趣的”，和 anywhere 这类词连用时，要放在 anywhere 后面，和中文的顺序相反。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you go to any interesting places?",
+                "换成 any interesting places（任何有趣的地方）。places 是普通的名词，所以 go 后面要加 to，interesting 放在 places 前面"
+              ],
+              [
+                "Have you been anywhere interesting?",
+                "Have you been … 问的是“到现在为止去过没有”。been 是 be 的过去分词（跟在 have 后面用的形式），在这里表示“去过”"
+              ]
+            ],
+            "e": "常见的错有三个：写成 Did you went，Did 后面的动词要用原形 go；写成 interesting anywhere，顺序反了；写成 go to anywhere，anywhere 前面不加 to。",
+            "k": "问过去去没去：Did you go + anywhere + 形容词?",
+            "w": [
+              [
+                "anywhere",
+                "adv.",
+                "任何地方"
+              ],
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ]
+            ]
           }
         },
         {
@@ -5200,6 +5246,58 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "get up 起床",
               "earlier adv. 更早地"
+            ]
+          },
+          "sit": {
+            "en": "Tom always gets up earlier than me.",
+            "zh": "Tom 总是起床比我更早。",
+            "ask": "先找谁、做什么：Tom 起床。再看怎么比：比我更早。\n“总是”说的是经常这样，所以用一般现在时。",
+            "parts": [
+              [
+                "Tom always",
+                "Tom 总是",
+                "always 是“总是”，放在 gets up（起床）这样的动作前面。"
+              ],
+              [
+                "gets up",
+                "起床",
+                "get up 是“起床”。Tom 只有一个人，说的又是经常做的事，所以 get 后面要加 s，写成 gets。"
+              ],
+              [
+                "earlier",
+                "更早",
+                "early 是“早”。“更早”要变成 earlier：把 y 改成 i，再加 er。这种表示“更……”的形式叫比较级。"
+              ],
+              [
+                "than me",
+                "比我",
+                "than 是“比”，后面接拿来比的人。中文把“比我”放在“更早”前面，英文放在 earlier 后面。than 后面的“我”写 me。"
+              ]
+            ],
+            "also": [
+              [
+                "Tom always gets up earlier than I do.",
+                "than 后面写成 I do 也对，do 代替 get up（起床），意思是“比我起得早”"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 get 加 s，写成 Tom always get up；写成 more early，early 的“更早”是 earlier，不用 more。",
+            "k": "比谁做得更怎么样：主语 + 动词 + 比较级 + than + 人",
+            "w": [
+              [
+                "get up",
+                "phr.",
+                "起床"
+              ],
+              [
+                "early",
+                "adv.",
+                "早"
+              ],
+              [
+                "always",
+                "adv.",
+                "总是"
+              ]
             ]
           }
         },
@@ -5223,6 +5321,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "so ... that ... 如此……以至于……",
               "notice v. 注意到"
+            ]
+          },
+          "sit": {
+            "en": "We were so happy that we didn't notice the time.",
+            "zh": "我们太开心了，以至于没有留意到时间。",
+            "ask": "先看整句的意思：前半句说“我们太开心了”，后半句说结果“没有留意到时间”。“太……以至于……”用 so … that …。\n“没有留意到”说的是已经发生的事，所以前后两半都用一般过去时（说过去的事）。",
+            "parts": [
+              [
+                "We were",
+                "我们",
+                "happy（开心的）是形容词，前面要有 be 动词。We（我们）配 are，说过去的事，are 要变成 were。"
+              ],
+              [
+                "so happy",
+                "太开心了",
+                "so 在这里是“太、这么”，放在形容词 happy（开心的）前面。"
+              ],
+              [
+                "that",
+                "以至于",
+                "so … that … 是固定搭配，意思是“太……以至于……”。that 后面写结果，要写一个完整的句子。"
+              ],
+              [
+                "we didn't notice",
+                "没有留意到",
+                "notice 是“注意到、留意到”。说过去没有做，用 didn't + 动词原形。中文后半句省掉了“我们”，英文要把 we 写出来。"
+              ],
+              [
+                "the time",
+                "时间",
+                "time 是“时间”。这里说的是当时的时间，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "We were too happy to notice the time.",
+                "too … to … 是固定搭配，意思是“太……而不能……”。这个搭配里已经有“没能”的意思，所以 to 后面直接写 notice，不用再写 didn't"
+              ],
+              [
+                "We were so happy that we didn't pay attention to the time.",
+                "pay attention to 也是“注意、留意”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 We were too happy that …，too 要和 to 搭配，so 才和 that 搭配；写成 didn't noticed，didn't 后面的动词要用原形 notice。",
+            "k": "太……以至于……：主语 + was / were + so + 形容词 + that + 完整的句子",
+            "w": [
+              [
+                "notice",
+                "v.",
+                "注意到；留意到"
+              ],
+              [
+                "so … that …",
+                "phr.",
+                "太……以至于……"
+              ]
             ]
           }
         },
@@ -5250,6 +5404,56 @@ window.JINAN_PAPERS.push({
               "sweep the floor 扫地",
               "Could you please ...? 请你……好吗？"
             ]
+          },
+          "sit": {
+            "en": "Could you please sweep the floor?",
+            "zh": "请你扫一下地好吗？",
+            "ask": "先看说话的目的：“请你……好吗？”是客气地请别人做事，用 Could you please … ?\n再找做什么：扫地，是 sweep the floor。",
+            "parts": [
+              [
+                "Could you please",
+                "请你",
+                "Could you please … ? 是“请你……好吗？”，中文的“请你”和“好吗”都在里面了。用 Could 不是说过去的事，是为了更客气。please 是“请”。"
+              ],
+              [
+                "sweep",
+                "扫一下",
+                "sweep 是“扫”。Could you please 后面的动词用原形，所以直接写 sweep。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面、地板”。说的是屋里的这块地，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you please sweep the floor?",
+                "用 Can 也对，没有 Could 那么客气"
+              ],
+              [
+                "Would you please sweep the floor?",
+                "用 Would 开头也是客气地请人做事"
+              ],
+              [
+                "Would you mind sweeping the floor?",
+                "Would you mind … ? 是“你介意……吗？”，mind 后面的动词要加 -ing，写成 sweeping"
+              ]
+            ],
+            "e": "不要写成 Could you please to sweep 或 Could you please sweeping。前面有 Could，后面的动词用原形 sweep，不加 to，也不加 -ing。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "sweep",
+                "v.",
+                "扫；打扫"
+              ],
+              [
+                "floor",
+                "n.",
+                "地面；地板"
+              ]
+            ]
           }
         },
         {
@@ -5273,6 +5477,62 @@ window.JINAN_PAPERS.push({
               "hair n. 头发",
               "shorter adj. 更短的"
             ]
+          },
+          "sit": {
+            "en": "Emma's hair is shorter than Ella's.",
+            "zh": "Emma 的头发比 Ella 的要更短。",
+            "ask": "先找拿什么和什么比：Emma 的头发和 Ella 的头发比，比的是长短。\n说的是现在的样子，用一般现在时。",
+            "parts": [
+              [
+                "Emma's hair",
+                "Emma 的头发",
+                "人名后面加 's，表示“谁的”，Emma's 就是“Emma 的”。hair 是“头发”。"
+              ],
+              [
+                "is shorter",
+                "要更短",
+                "hair 指整头头发，不能一个一个数，所以用 is。short 是“短的”，“更短”是在后面加 er，写成 shorter。这种表示“更……”的形式叫比较级。中文的“要”只是加强语气，不用另外写。"
+              ],
+              [
+                "than",
+                "比",
+                "than 是“比”，放在 shorter（更短）后面，再接拿来比的东西。"
+              ],
+              [
+                "Ella's",
+                "Ella 的",
+                "Ella's 就是 Ella's hair（Ella 的头发）。前面已经说过 hair（头发），这里可以省掉，但是 's 不能省。"
+              ]
+            ],
+            "also": [
+              [
+                "Emma's hair is shorter than Ella's hair.",
+                "把 hair 再写一遍，也对"
+              ],
+              [
+                "Emma has shorter hair than Ella.",
+                "主语换成 Emma 这个人，意思是“Emma 的头发比 Ella 短”。这时是人和人比，Ella 后面不加 's"
+              ]
+            ],
+            "e": "不要写成 Emma's hair is shorter than Ella。这样就成了拿“头发”和“Ella 这个人”比，要写 Ella's。也不要写成 more shorter，shorter 本身就是“更短”。",
+            "k": "比两个人的东西：A's + 东西 + is + 比较级 + than + B's",
+            "w": [
+              [
+                "hair",
+                "n.",
+                "头发"
+              ],
+              [
+                "short",
+                "adj.",
+                "短的"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ]
+            ]
           }
         },
         {
@@ -5295,6 +5555,57 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "wonderful adj. 美妙的",
               "experience n. 经历"
+            ]
+          },
+          "sit": {
+            "en": "What a wonderful experience I had!",
+            "zh": "我拥有了一次多么美妙的经历啊！",
+            "ask": "“多么……啊”是在感叹。感叹的中心是名词“经历”，所以用 What 开头。\n“拥有了”说的是已经过去的事，所以动词用过去式 had。",
+            "parts": [
+              [
+                "What a",
+                "一次多么",
+                "What 在这里是“多么”。experience（经历）是一次一次能数的，这里是一次，所以要加 a。a 后面紧跟的 wonderful 开头读的不是元音，所以用 a，不用 an。"
+              ],
+              [
+                "wonderful",
+                "美妙的",
+                "wonderful 是“美妙的、极好的”，是形容词，放在 experience（经历）前面。"
+              ],
+              [
+                "experience",
+                "经历",
+                "experience 是“经历”，是名词。这里只有一次，后面不加 s。"
+              ],
+              [
+                "I had",
+                "我拥有了",
+                "have（有）的过去式是 had。中文把“我拥有了”放在最前面，英文要放到最后，顺序还是先 I 后 had。"
+              ]
+            ],
+            "also": [
+              [
+                "What a great experience I had!",
+                "great 也是“极好的”"
+              ],
+              [
+                "What an amazing experience I had!",
+                "amazing 是“令人惊叹的”，开头读元音，所以前面用 an"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 a，写成 What wonderful experience；写成 How a wonderful experience，How 后面直接跟形容词，不跟 a；把最后写成 had I，这不是问句，要写 I had。",
+            "k": "感叹一个东西：What a / an + 形容词 + 名词 + 主语 + 动词!",
+            "w": [
+              [
+                "experience",
+                "n.",
+                "经历"
+              ],
+              [
+                "wonderful",
+                "adj.",
+                "美妙的；极好的"
+              ]
             ]
           }
         },
@@ -5322,6 +5633,67 @@ window.JINAN_PAPERS.push({
               "goodness n. 善良；美德",
               "culture n. 文化"
             ]
+          },
+          "sit": {
+            "en": "It is a symbol of goodness in Chinese culture.",
+            "zh": "它在中国文化中是美德的象征。",
+            "ask": "先找主干：它是象征。再看是什么的象征：美德的象征。最后看在哪里：在中国文化中。\n说的是一直都这样的事，用一般现在时。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It 是“它”。题目没有说“它”是什么东西，照着写 It 就行。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 It 只有一个，所以“是”用 is。"
+              ],
+              [
+                "a symbol of",
+                "的象征",
+                "symbol 是“象征”，能一个一个数，前面加 a。a symbol of … 是“……的象征”，of 后面写象征的内容。"
+              ],
+              [
+                "goodness",
+                "美德",
+                "goodness 是“美德、善良”，是名词，由 good（好的）加 ness 变来。它不能一个一个数，所以不加 a，也不加 s。"
+              ],
+              [
+                "in Chinese culture",
+                "在中国文化中",
+                "in 是“在……中”。Chinese 是“中国的”，第一个字母要大写。culture 是“文化”。中文把这一块放在中间，英文放在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "It is a symbol of virtue in Chinese culture.",
+                "virtue 也是“美德”"
+              ],
+              [
+                "It symbolizes goodness in Chinese culture.",
+                "symbolize 是动词“象征”，这时不用 is。主语 It 只有一个，所以后面加 s"
+              ]
+            ],
+            "e": "常见的错有两个：写成 China culture，“中国的”要用 Chinese；漏掉 symbol 前面的 a，写成 It is symbol of goodness。",
+            "k": "是……的象征：主语 + is + a symbol of + 名词",
+            "w": [
+              [
+                "symbol",
+                "n.",
+                "象征"
+              ],
+              [
+                "goodness",
+                "n.",
+                "美德；善良"
+              ],
+              [
+                "culture",
+                "n.",
+                "文化"
+              ]
+            ]
           }
         },
         {
@@ -5346,6 +5718,48 @@ window.JINAN_PAPERS.push({
               "as ... as 和……一样",
               "hard-working adj. 勤奋的"
             ]
+          },
+          "sit": {
+            "en": "I am as hard-working as Linda.",
+            "zh": "我和 Linda 一样努力。",
+            "ask": "先看是怎么比的：我和 Linda 一样，没有谁更努力。“和……一样……”用 as … as …。\n说的是平时的情况，用一般现在时。",
+            "parts": [
+              [
+                "I am",
+                "我",
+                "hard-working（努力的）是形容词，前面要有 be 动词。I（我）配 am。"
+              ],
+              [
+                "as hard-working",
+                "一样努力",
+                "as … as … 是固定搭配，两个 as 合起来是“和……一样……”。hard-working 是“努力的、勤奋的”，夹在两个 as 中间，用原来的样子，不变成“更……”的形式。"
+              ],
+              [
+                "as Linda",
+                "和 Linda",
+                "这是第二个 as，后面写拿来比的人。中文的“和”在这里就用这个 as 表示，不用再写 and 或 with。"
+              ]
+            ],
+            "also": [
+              [
+                "I work as hard as Linda.",
+                "用动词 work（工作、学习）来说。work 是动作，前面不加 am。hard 在这里是“努力地”，说明怎么做"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 am，写成 I as hard-working as Linda；写成 I am as hard as Linda，hard 直接放在 am 后面，意思会变成“硬的、严厉的”，“努力的”要写 hard-working。",
+            "k": "和谁一样：主语 + be 动词 + as + 形容词 + as + 人",
+            "w": [
+              [
+                "hard-working",
+                "adj.",
+                "努力的；勤奋的"
+              ],
+              [
+                "as … as …",
+                "phr.",
+                "和……一样……"
+              ]
+            ]
           }
         },
         {
@@ -5356,7 +5770,9 @@ window.JINAN_PAPERS.push({
             "The blue whale is the largest animal in the world.",
             "The blue whale is the biggest animal in the world.",
             "Blue whales are the largest animals in the world.",
-            "Blue whales are the biggest animals in the world."
+            "Blue whales are the biggest animals in the world.",
+            "The blue whale is the world's largest animal.",
+            "The blue whale is the world's biggest animal."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 形容词最高级（the largest ... in the world）",
@@ -5367,6 +5783,67 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "blue whale 蓝鲸",
               "largest adj. 最大的"
+            ]
+          },
+          "sit": {
+            "en": "The blue whale is the largest animal in the world.",
+            "zh": "蓝鲸是世界上最大的动物。",
+            "ask": "先找主干：蓝鲸是动物。再看是什么样的动物：世界上最大的。\n说的是一直都对的事实，用一般现在时。",
+            "parts": [
+              [
+                "The blue whale",
+                "蓝鲸",
+                "blue 是“蓝色的”，whale 是“鲸”。这里用“the + 不加 s 的动物名”来代表蓝鲸这一类动物。"
+              ],
+              [
+                "is",
+                "是",
+                "The blue whale 后面没有 s，按一个来算，所以用 is。"
+              ],
+              [
+                "the largest",
+                "最大的",
+                "large 是“大的”。说“最大的”，一般在后面加 est。large 本来就以 e 结尾，所以只加 st，写成 largest。表示“最……的”，前面要加 the。"
+              ],
+              [
+                "animal",
+                "动物",
+                "animal 是“动物”。前面说的是 The blue whale，按一个来算，所以 animal 不加 s。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”，说明在多大的范围里比。中文放在前面，英文放在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "The blue whale is the biggest animal in the world.",
+                "big 也是“大的”，“最大的”是 biggest，要多写一个 g"
+              ],
+              [
+                "Blue whales are the largest animals in the world.",
+                "用复数 Blue whales 说这一类动物，后面的 is 要换成 are，animal 要换成 animals"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 largest 前面的 the；前后数量对不上，写成 The blue whale is the largest animals。",
+            "k": "在某个范围里最……：主语 + is + the + 形容词加 est（以 e 结尾的加 st）+ 名词 + in + 范围",
+            "w": [
+              [
+                "blue whale",
+                "phr.",
+                "蓝鲸"
+              ],
+              [
+                "large",
+                "adj.",
+                "大的"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ]
             ]
           }
         },
@@ -5393,6 +5870,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "nod v. 点头",
               "with tears in one's eyes 眼里含着泪水"
+            ]
+          },
+          "sit": {
+            "en": "Mom nodded with tears in her eyes.",
+            "zh": "妈妈点了点头，眼里含着泪水。",
+            "ask": "先找谁、做什么：妈妈点头。“眼里含着泪水”说的是点头时的样子。\n“点了点头”是已经发生的事，所以动词用过去式。",
+            "parts": [
+              [
+                "Mom",
+                "妈妈",
+                "Mom 是“妈妈”。这里把它当称呼用，第一个字母大写。"
+              ],
+              [
+                "nodded",
+                "点了点头",
+                "nod 是“点头”，一个词就够了。变过去式时，先多写一个 d，再加 ed，写成 nodded。"
+              ],
+              [
+                "with tears",
+                "含着泪水",
+                "with 在这里是“带着”，说明点头时是什么样子。tear 是“眼泪”，眼泪不止一滴，所以加 s。"
+              ],
+              [
+                "in her eyes",
+                "眼里",
+                "in 是“在……里”。her（她的）指妈妈的。眼睛有两只，所以 eye（眼睛）后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Mom nodded her head with tears in her eyes.",
+                "nod her head 也是“点头”，head 是“头”"
+              ],
+              [
+                "My mother nodded with tears in her eyes.",
+                "My mother 是“我的妈妈”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 noded，少了一个 d；写成 Mom nodded her eyes have tears，一句话里有了两个动词，中间又没有连起来。用 with 就能把后半句接上。",
+            "k": "做某事时带着什么样子：主语 + 动词 + with + 名词 + in + 地方",
+            "w": [
+              [
+                "nod",
+                "v.",
+                "点头"
+              ],
+              [
+                "tear",
+                "n.",
+                "眼泪；泪水"
+              ],
+              [
+                "with tears in one's eyes",
+                "phr.",
+                "眼里含着泪水（one's 要换成 her、his 等）"
+              ]
             ]
           }
         }

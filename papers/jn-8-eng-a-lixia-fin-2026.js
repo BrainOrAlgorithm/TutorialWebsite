@@ -4920,7 +4920,70 @@ window.JINAN_PAPERS.push({
               "do/finish one's homework 做/完成作业",
               "have to 不得不"
             ]
-          }
+          },
+          "sit": {
+            "en": "I have to finish my homework first.",
+            "zh": "我得先写完作业。",
+            "see": "图里有一个男孩坐在桌子前，低着头写字，旁边放着一摞书。",
+            "ask": "A 问 Could you help me clean the windows?（你能帮我擦窗户吗？）B 说 Sorry, mum（对不起，妈妈），没有答应，所以空格要说明原因。\n看图可以知道，原因是要写作业：我得先写完作业。\n说的是现在要做的事，用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 说自己的事，用 I（我）开头。B 就是 A 句里的 Peter。"
+              ],
+              [
+                "have to",
+                "得",
+                "have to 是“不得不；得”，后面接动词原形。主语是 I（我），所以用 have，不用 has。"
+              ],
+              [
+                "finish",
+                "写完",
+                "finish 是“完成”，finish my homework 就是“写完作业”。前面有 have to，所以用原形。"
+              ],
+              [
+                "my homework",
+                "作业",
+                "homework 是“作业”，后面不加 s。my 是“我的”，中文里可以不说。"
+              ],
+              [
+                "first",
+                "先",
+                "first 是“首先；先”，放在句子最后。意思是先写完作业，再做别的事。"
+              ]
+            ],
+            "also": [
+              [
+                "I must do my homework first.",
+                "must 是“一定要”，后面也接动词原形；do my homework 是“做作业”"
+              ],
+              [
+                "I am doing my homework.",
+                "说自己正在做作业，用 am + doing"
+              ]
+            ],
+            "e": "不要写成 I have to finished my homework，have to（得）后面用动词原形 finish（完成）。也不要把 homework（作业）写成 homeworks。",
+            "k": "说不得不做的事：主语 + have / has to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "不得不；得（做某事）"
+              ],
+              [
+                "finish",
+                "v.",
+                "完成；做完"
+              ],
+              [
+                "homework",
+                "n.",
+                "作业（后面不加 s）"
+              ]
+            ]
+          },
+          "stemZh": "A：Peter，你能帮我擦窗户吗？\nB：对不起，妈妈。______"
         },
         {
           "id": "77",
@@ -4957,7 +5020,65 @@ window.JINAN_PAPERS.push({
               "warmer adj. 更暖和的",
               "average temperature 平均气温"
             ]
-          }
+          },
+          "sit": {
+            "en": "Is Kunming warmer than Jinan in February",
+            "zh": "昆明 2 月份比济南暖和吗",
+            "see": "图里是一个表格，写着两个城市 2 月的平均气温：济南（Jinan）4℃，昆明（Kunming）13℃。昆明更暖和。",
+            "ask": "B 回答 Yes, it is（是的），说明 A 是用 Is 开头来问的。\nB 又说全家打算 2 月去 there（那里）度假。there 和 it 指同一个城市，表格里更暖和的是昆明，所以 A 问的是昆明。\n两个城市比气温，用比较级，也就是“更……”的形式，后面接 than（比）。",
+            "parts": [
+              [
+                "Is Kunming",
+                "昆明",
+                "变成问句时，Is 放到主语 Kunming（昆明）前面。B 用 it is 回答，正好对得上。"
+              ],
+              [
+                "warmer",
+                "暖和",
+                "warm 是“暖和的”。两个城市比，在后面加 er，写成 warmer，意思是“更暖和”。"
+              ],
+              [
+                "than Jinan",
+                "比济南",
+                "than 是“比”，后面写被比的城市。"
+              ],
+              [
+                "in February",
+                "2 月份",
+                "February 是“2 月”，第一个字母要大写。说“在几月”，前面用 in。"
+              ]
+            ],
+            "also": [
+              [
+                "Is Kunming warmer than Jinan",
+                "不写 in February，B 句里已经有 2 月了"
+              ],
+              [
+                "Is the temperature in Kunming higher than that in Jinan in February",
+                "问的是气温。气温用 higher（更高）来比，that 代替 the temperature（气温）"
+              ]
+            ],
+            "e": "不要写成 Is Jinan colder than Kunming。这样 B 的 it 和 there 就变成指济南，和去暖和的地方度假对不上。也不要写成 more warm，warm（暖和的）直接加 er。空格后面还有逗号和 Mary，所以这里不用写问号。",
+            "k": "问两个地方谁更……：Is + A + 比较级（“更……”的形式） + than + B?",
+            "w": [
+              [
+                "warm",
+                "adj.",
+                "暖和的；温暖的"
+              ],
+              [
+                "February",
+                "n.",
+                "2 月"
+              ],
+              [
+                "temperature",
+                "n.",
+                "温度；气温"
+              ]
+            ]
+          },
+          "stemZh": "A：______，Mary？\nB：是的。所以我们家打算 2 月去那里度假。"
         },
         {
           "id": "78",
@@ -5000,7 +5121,65 @@ window.JINAN_PAPERS.push({
               "be going to do sth. 打算做某事",
               "take art lessons/classes 上美术课"
             ]
-          }
+          },
+          "sit": {
+            "en": "He is going to take art lessons.",
+            "zh": "他打算上美术课。",
+            "see": "图里是一间美术教室。一位女老师在黑板上画人像，几个学生站在旁边，有的手里拿着画板。",
+            "ask": "A 问 How is your brother going to be an artist?（你哥哥打算怎样成为艺术家？）How（怎样）问的是办法，所以 B 要说他打算做什么。看图可以知道是上美术课。\nA 用了 is … going to（打算），所以 B 也用 is going to 来回答。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 your brother（你哥哥）。"
+              ],
+              [
+                "is going to",
+                "打算",
+                "be going to 是“打算（做某事）”，说的是以后的计划，后面接动词原形。主语是 He，所以用 is。"
+              ],
+              [
+                "take",
+                "上",
+                "take lessons 是“上课”，take 在这里是“上（课）”。前面有 is going to，所以用原形。"
+              ],
+              [
+                "art lessons",
+                "美术课",
+                "art 是“美术；艺术”，lesson 是“课”。要上的课不止一节，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He is going to have art classes.",
+                "have 和 take 都可以接课；class 也是“课”，不止一节时加 es"
+              ],
+              [
+                "He is going to take more art lessons.",
+                "more 是“更多的”，意思是多上一些美术课"
+              ]
+            ],
+            "e": "不要写成 He is going to be an artist。A 问的是怎样才能当艺术家，要回答办法。也不要写成 He going to take，is 不能少。",
+            "k": "说打算怎么做：主语 + is going to + 动词原形 + 其他",
+            "w": [
+              [
+                "take art lessons",
+                "phr.",
+                "上美术课"
+              ],
+              [
+                "be going to",
+                "phr.",
+                "打算（做某事）"
+              ],
+              [
+                "artist",
+                "n.",
+                "艺术家；画家"
+              ]
+            ]
+          },
+          "stemZh": "A：你好，Wang Hua。你哥哥打算怎样成为艺术家？\nB：______"
         },
         {
           "id": "79",
@@ -5039,7 +5218,60 @@ window.JINAN_PAPERS.push({
               "concert n. 音乐会",
               "enjoy oneself 玩得开心"
             ]
-          }
+          },
+          "sit": {
+            "en": "When did the concert start?",
+            "zh": "音乐会是什么时候开始的？",
+            "see": "图里是一个音乐厅，中间有一个人在指挥，很多人坐着演奏乐器，是一场音乐会。",
+            "ask": "B 回答 It started at 7:00 p.m.（它是晚上 7 点开始的）。It（它）指图里的音乐会，7:00 p.m. 是时间，所以 A 问的是“音乐会什么时候开始的”。\nB 用了过去式 started（开始），说的是过去的事，所以 A 要用 did 来问。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "问时间用 When（什么时候），放在最前面。"
+              ],
+              [
+                "did the concert",
+                "音乐会",
+                "concert 是“音乐会”。问过去的事，把 did 放到 the concert 前面。did 只表示这是过去的事，中文里没有单独的词。"
+              ],
+              [
+                "start",
+                "开始",
+                "start 是“开始”。前面已经有 did 表示过去，所以 start 用原形，不用 started。"
+              ]
+            ],
+            "also": [
+              [
+                "What time did the concert start?",
+                "What time 是“几点”，B 回答的是 7 点，也对得上"
+              ],
+              [
+                "When was the concert?",
+                "不用 start，直接问音乐会是什么时候。was 是 is 的过去式"
+              ]
+            ],
+            "e": "常见的错有两个：写成 When did the concert started?，有了 did，后面就要用原形 start（开始）；写成 When the concert started?，漏掉了 did。",
+            "k": "问过去什么时候做：When did + 主语 + 动词原形?",
+            "w": [
+              [
+                "concert",
+                "n.",
+                "音乐会；演唱会"
+              ],
+              [
+                "start",
+                "v.",
+                "开始"
+              ],
+              [
+                "enjoy oneself",
+                "phr.",
+                "玩得开心"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它是晚上 7 点开始的。我们玩得非常开心。"
         },
         {
           "id": "80",
@@ -5073,7 +5305,9 @@ window.JINAN_PAPERS.push({
             "You can communicate with her face to face if you argue with your best friend.",
             "A face-to-face talk works.",
             "A face-to-face talk works best.",
-            "A face-to-face talk is the best."
+            "A face-to-face talk is the best.",
+            "You should talk with your friend face to face.",
+            "You should talk to your friend face to face."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 提建议句型（should / could / can + face to face）",
@@ -5086,7 +5320,65 @@ window.JINAN_PAPERS.push({
               "face to face 面对面地",
               "communicate with sb. 与某人沟通"
             ]
-          }
+          },
+          "sit": {
+            "en": "You should talk with her face to face.",
+            "zh": "你应该面对面和她谈一谈。",
+            "see": "图里有两个扎着马尾辫的女孩，面对面站着，看着对方。",
+            "ask": "A 问 What should I do if I argue with my best friend?（如果我和最好的朋友吵架了，我该怎么办？）B 要给 A 出一个主意。看图可以知道，是两个人面对面谈一谈。\nA 用了 should I（我应该），所以 B 用 You should（你应该）来回答。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 问的是 I（我），B 对 A 说话，要换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "给别人出主意，用 should（应该），后面的动词用原形。"
+              ],
+              [
+                "talk with her",
+                "和她谈一谈",
+                "talk with 是“和……谈话”，with 不能少。her（她）指 A 最好的朋友，图里是女孩，所以用 her，不用 him（他）。"
+              ],
+              [
+                "face to face",
+                "面对面",
+                "face 是“脸”，face to face 是“面对面”，是一个固定搭配，放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "You could talk to her face to face.",
+                "could 是“可以”，语气更轻；talk to 和 talk with 意思一样"
+              ],
+              [
+                "You should talk with her face to face if you argue with your best friend.",
+                "把 if（如果）后面的情况也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 with，写成 talk her；把 her（她）写成 she。放在 with 后面的“她”要用 her。",
+            "k": "给别人出主意：You should + 动词原形 + 其他",
+            "w": [
+              [
+                "face to face",
+                "phr.",
+                "面对面"
+              ],
+              [
+                "talk with",
+                "phr.",
+                "和……谈话"
+              ],
+              [
+                "argue with",
+                "phr.",
+                "和……争吵"
+              ]
+            ]
+          },
+          "stemZh": "A：Smith 先生，如果我和最好的朋友吵架了，我该怎么办？\nB：______"
         }
       ]
     },

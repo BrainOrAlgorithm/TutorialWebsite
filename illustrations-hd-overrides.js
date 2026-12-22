@@ -7719,4 +7719,8 @@
   setImg('eng9a_jx_mid_26_read_c',        'assets/exams/eng9a-jx-mid-2026/read_c.png',        '阅读理解C篇插图：mosquito（蚊子）与中国激光灭蚊设备 Chinese device（设备）示意图', 260);
   setImg('eng9a_jx_mid_26_cloze',         'assets/exams/eng9a-jx-mid-2026/cloze.png',         '完形填空插图：Marties 手绘的四格自我画像（水果、笑脸、苹果派与一碗热鸡汤）', 190);
   setImg('eng9a_jx_mid_26_writing_forum', 'assets/exams/eng9a-jx-mid-2026/writing_forum.png', '书面表达校园论坛原帖截图框：交换生 Jason 关于孔子与人生榜样的发帖及李华回复框', 600);
+
+  // 市中区 2026 二模英语第 78、80 题：换成合集里更清楚的那一版（卷面分数、路线图地名看得清）
+  setImg('eng9b_sz_ym2_26_q78', 'assets/exams/eng9-zk26/em_sz_78.png', '第78题情景运用配图', 280);
+  setImg('eng9b_sz_ym2_26_q80', 'assets/exams/eng9-zk26/em_sz_80.png', '第80题情景运用配图', 280);
 })();

@@ -4055,11 +4055,12 @@ window.JINAN_PAPERS.push({
               "precious adj. 珍贵的",
               "treasure n. 瑰宝；珍宝"
             ]
-          }
+          },
+          "stemZh": "书法是中国最珍贵的文化______ (treasure) 之一，有着几千年的悠久历史。"
         },
         {
           "id": "67",
-          "stem": "Many ancient scholars spent their whole lives ______ (master) this art form...",
+          "stem": "Many ancient scholars spent their whole lives ______ (master) this art form, which shows the beauty of Chinese characters and the wisdom of our ancestors.",
           "answer": "mastering",
           "accept": [
             "mastering"
@@ -4075,11 +4076,12 @@ window.JINAN_PAPERS.push({
               "master v. 掌握；精通",
               "ancestor n. 祖先"
             ]
-          }
+          },
+          "stemZh": "许多古代学者花了整整一生来______ (master) 这种艺术形式，它展现了汉字的美和我们祖先的智慧。"
         },
         {
           "id": "68",
-          "stem": "Every year, at the ______ (begin) of September, a calligraphy festival is held in Xi'an...",
+          "stem": "Every year, at the ______ (begin) of September, a calligraphy festival is held in Xi'an, a city with rich cultural heritage.",
           "answer": "beginning",
           "accept": [
             "beginning"
@@ -4094,7 +4096,8 @@ window.JINAN_PAPERS.push({
               "at the beginning of 在……之初",
               "cultural heritage 文化遗产"
             ]
-          }
+          },
+          "stemZh": "每年九月______ (begin)，西安这座有着丰富文化遗产的城市都会举办一个书法节。"
         },
         {
           "id": "69",
@@ -4113,7 +4116,8 @@ window.JINAN_PAPERS.push({
               "gather v. 聚集",
               "calligrapher n. 书法家"
             ]
-          }
+          },
+          "stemZh": "来自全国各地的年轻学习者聚集在那里，向著名的书法家______ (learn)。"
         },
         {
           "id": "70",
@@ -4132,7 +4136,8 @@ window.JINAN_PAPERS.push({
               "correctly adv. 正确地",
               "classic works 经典作品"
             ]
-          }
+          },
+          "stemZh": "他们练习______ (correct) 握毛笔和认真地临摹经典作品。"
         },
         {
           "id": "71",
@@ -4151,7 +4156,8 @@ window.JINAN_PAPERS.push({
               "writing brush 毛笔",
               "control the amount of 控制……的量"
             ]
-          }
+          },
+          "stemZh": "______ (artist) 最喜欢的工具之一，是用动物毛做的毛笔。"
         },
         {
           "id": "72",
@@ -4170,7 +4176,8 @@ window.JINAN_PAPERS.push({
               "on display 展出；陈列",
               "be impressed by 对……印象深刻"
             ]
-          }
+          },
+          "stemZh": "展出的______ (work) 给我们留下了深刻的印象，尤其是那些唐代的作品。"
         },
         {
           "id": "73",
@@ -4191,7 +4198,8 @@ window.JINAN_PAPERS.push({
               "teaching n. 教诲；学说（常用复数）",
               "generation n. 一代人"
             ]
-          }
+          },
+          "stemZh": "一位讲解员告诉我们，一位著名书法家的教导______ (influence) 一代又一代的学习者。"
         },
         {
           "id": "74",
@@ -4209,7 +4217,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "traditional adj. 传统的"
             ]
-          }
+          },
+          "stemZh": "如今，更多的年轻人开始爱上这门______ (tradition) 艺术。"
         },
         {
           "id": "75",
@@ -4229,7 +4238,8 @@ window.JINAN_PAPERS.push({
               "pass on 传承",
               "inspiration n. 灵感"
             ]
-          }
+          },
+          "stemZh": "一些学校甚至在自己的课程______加入书法课，来传承传统文化。"
         }
       ],
       "translation": [

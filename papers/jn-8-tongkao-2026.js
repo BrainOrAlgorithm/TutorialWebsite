@@ -5368,8 +5368,40 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "What are you reading?",
-            "What're you reading?"
-          ]
+            "What're you reading?",
+            "What are you reading now?"
+          ],
+          "sit": {
+            "en": "What are you reading?",
+            "zh": "你正在读什么？",
+            "ask": "先看问什么：“读什么”，问的是读的东西，用 What（什么）开头。\n“正在”说明动作现在还在做，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”。中文的“什么”在最后，英文要放到最前面。"
+              ],
+              [
+                "are you",
+                "你",
+                "you（你）配 are。这是问句，所以 are 放到 you 前面。"
+              ],
+              [
+                "reading",
+                "正在读",
+                "read 是“读”。正在做，所以加 ing，写成 reading，和前面的 are 合起来表示“正在读”。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 are，写成 What you reading；写成 What do you read，那是问“你平时读什么”，没有“正在”的意思。",
+            "k": "问正在做什么：What + are + you + 动词 -ing?",
+            "w": [
+              [
+                "read",
+                "v.",
+                "读；阅读"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5389,7 +5421,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "How long will people live?",
             "How long are people going to live?"
-          ]
+          ],
+          "sit": {
+            "en": "How long will people live?",
+            "zh": "人们将会活多久？",
+            "ask": "先看问什么：“多久”问的是一段时间有多长，用 How long 开头。\n“将会”说的是以后的事，用一般将来时：will + 动词原形。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "How long 问时间有多长，是“多久、多长时间”。中文的“多久”在最后，英文要放到最前面。"
+              ],
+              [
+                "will",
+                "将会",
+                "will 是“将会”。这是问句，所以 will 放到 people（人们）前面。"
+              ],
+              [
+                "people",
+                "人们",
+                "people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "live",
+                "活",
+                "live 在这里是“活、生存”。前面有 will，所以用原形 live，不加 s，也不加 -ing。"
+              ]
+            ],
+            "also": [
+              [
+                "How long are people going to live?",
+                "用 be going to（将要）说以后的事。people 是复数，所以用 are，放到 people 前面"
+              ]
+            ],
+            "e": "常见的错有两个：顺序写成 How long people will live，这是问句，will 要放到 people 前面；写成 How often，那是问“多久一次”，不是问活多长时间。",
+            "k": "问以后会持续多久：How long + will + 主语 + 动词原形?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "live",
+                "v.",
+                "活；生存"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5417,8 +5496,55 @@ window.JINAN_PAPERS.push({
             "What a nice life it is!",
             "What a good life it is!",
             "What a wonderful life!",
-            "What a beautiful life!"
-          ]
+            "What a beautiful life!",
+            "What a great life it is!"
+          ],
+          "sit": {
+            "en": "How wonderful life is!",
+            "zh": "生活多么美好啊！",
+            "ask": "“多么……啊”是在感叹。感叹的中心是形容词“美好”，所以用 How 开头。\n说的是对生活的看法，用一般现在时。",
+            "parts": [
+              [
+                "How",
+                "多么",
+                "How 在感叹时是“多么”，后面直接跟形容词。"
+              ],
+              [
+                "wonderful",
+                "美好",
+                "wonderful 是“美好的、极好的”，紧跟在 How 后面。"
+              ],
+              [
+                "life is",
+                "生活",
+                "life 是“生活”。这里泛指生活，不是一个一个数的东西，前面不加 a，也不加 the，后面用 is。中文没有“是”字，英文里 is 不能少。感叹句不是问句，所以先写 life，再写 is。"
+              ]
+            ],
+            "also": [
+              [
+                "How beautiful life is!",
+                "beautiful 在这里也是“美好的”"
+              ],
+              [
+                "What a wonderful life it is!",
+                "换成 What 开头，后面要跟 a + 形容词 + 名词。a wonderful life 是“一种美好的生活”，life 前面有了 wonderful，就要加 a。最后的 it（它）指的就是 life（生活）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How wonderful is life，感叹句里 is 要放在 life 后面；写成 How a wonderful life，How 后面直接跟形容词，用 What 才跟 a。",
+            "k": "感叹怎么样：How + 形容词 + 主语 + is!",
+            "w": [
+              [
+                "life",
+                "n.",
+                "生活"
+              ],
+              [
+                "wonderful",
+                "adj.",
+                "美好的；极好的"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5450,7 +5576,53 @@ window.JINAN_PAPERS.push({
             "I'm going to pick you up at 7:15.",
             "I am going to pick you up at a quarter past seven.",
             "I'm going to pick you up at a quarter past seven."
-          ]
+          ],
+          "sit": {
+            "en": "I will pick you up at 7:15.",
+            "zh": "我将在七点十五接你。",
+            "ask": "先找谁、做什么：我接你。再看什么时候：七点十五。\n“将”说的是以后的事，用一般将来时：will + 动词原形。",
+            "parts": [
+              [
+                "I will",
+                "我将",
+                "will 是“将、会”，放在动词前面。"
+              ],
+              [
+                "pick you up",
+                "接你",
+                "pick up 是“（开车或过去）接某人”。you（你）是代词（代替人名的词），接的人用代词来说时，要夹在 pick 和 up 中间。前面有 will，所以 pick 用原形。"
+              ],
+              [
+                "at 7:15",
+                "在七点十五",
+                "说“在几点几分”，前面用 at。中文把时间放在“接你”前面，英文放在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I will pick you up at a quarter past seven.",
+                "a quarter 是“一刻钟”，也就是 15 分钟，past 是“过”。七点过一刻就是七点十五"
+              ],
+              [
+                "I will pick you up at seven fifteen.",
+                "把时间写成英文单词，先写几点，再写几分"
+              ]
+            ],
+            "e": "常见的错有两个：写成 pick up you，you 要放在 pick 和 up 中间；时间前面用了 in 或 on，具体的几点几分前面要用 at。",
+            "k": "将在几点接某人：主语 + will + pick + 人 + up + at + 时间",
+            "w": [
+              [
+                "pick up",
+                "phr.",
+                "接（某人）"
+              ],
+              [
+                "quarter",
+                "n.",
+                "一刻钟；15 分钟"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -5472,7 +5644,58 @@ window.JINAN_PAPERS.push({
             "Thanks to her, I love to cook.",
             "I love cooking thanks to her.",
             "I love to cook thanks to her."
-          ]
+          ],
+          "sit": {
+            "en": "Thanks to her, I love cooking.",
+            "zh": "多亏了她，我爱烹饪。",
+            "ask": "先看整句的意思：前半句说原因“多亏了她”，后半句说“我爱烹饪”。\n“我爱烹饪”说的是现在的喜好，用一般现在时。",
+            "parts": [
+              [
+                "Thanks to",
+                "多亏了",
+                "thanks to 是固定搭配，意思是“多亏了”。thanks 后面的 s 不能少，to 也不能换成别的词。"
+              ],
+              [
+                "her",
+                "她",
+                "to 后面的“她”用 her，不用 she。she 用在动词前面，说“她做什么”“她怎么样”。这一块说完要加逗号。"
+              ],
+              [
+                "I love",
+                "我爱",
+                "love 是“爱、很喜欢”。主语是 I（我），所以 love 后面不加 s。"
+              ],
+              [
+                "cooking",
+                "烹饪",
+                "cook 是“做饭”。love 后面接喜欢做的事，动词加 ing，写成 cooking，就是“做饭这件事”。"
+              ]
+            ],
+            "also": [
+              [
+                "Thanks to her, I love to cook.",
+                "love 后面也可以接 to + 动词原形，写成 to cook"
+              ],
+              [
+                "I love cooking thanks to her.",
+                "把“多亏了她”放到后面，中间不用逗号"
+              ]
+            ],
+            "e": "常见的错有三个：写成 Thank to her，少了 s；写成 Thanks for her，thanks for 是“因为……而感谢”，不是“多亏了”；写成 I love cook，love 后面要用 cooking 或 to cook。",
+            "k": "多亏了某人：Thanks to + 人, + 完整的句子",
+            "w": [
+              [
+                "thanks to",
+                "phr.",
+                "多亏；幸亏"
+              ],
+              [
+                "cooking",
+                "n.",
+                "烹饪；做饭"
+              ]
+            ]
+          }
         },
         {
           "num": 81,
@@ -5496,8 +5719,66 @@ window.JINAN_PAPERS.push({
             "There'll be more people in the city.",
             "There'll be more people in cities.",
             "There are going to be more people in the city.",
-            "There are going to be more people in cities."
-          ]
+            "There are going to be more people in cities.",
+            "There are going to be more people in the cities.",
+            "There'll be more people in the cities."
+          ],
+          "sit": {
+            "en": "There will be more people in the city.",
+            "zh": "城市里将会有更多人。",
+            "ask": "先看说什么：某个地方有某些人，“某地有……”用 There be 这个句子。\n“将会”说的是以后的事，所以要加 will，写成 There will be。",
+            "parts": [
+              [
+                "There will be",
+                "将会有",
+                "There is / are … 是“（某处）有……”。说以后的事，前面加 will，will 后面用原形，is / are 就要变回 be。这里的 There 不指“那里”。"
+              ],
+              [
+                "more",
+                "更多",
+                "many（许多）变成“更多”，是 more。它不是加 er，要单独记。"
+              ],
+              [
+                "people",
+                "人",
+                "people 是“人”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "in the city",
+                "城市里",
+                "in 是“在……里”，city 是“城市”。city 是一座一座能数的，不能光写 city，这里前面加 the。中文把地点放在最前面，英文放在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "There will be more people in cities.",
+                "cities 是 city 的复数，泛指各个城市，前面不用加 the"
+              ],
+              [
+                "There are going to be more people in the city.",
+                "用 be going to（将要）说以后的事。people 是复数，所以用 are"
+              ]
+            ],
+            "e": "不要写成 There will have more people。中文里虽然有“有”字，但是“某地有”用的是 There be，不能再用 have（有）。也不要写成 There will are，will 后面要用原形 be。",
+            "k": "某地将会有……：There will be + 名词 + in + 地点",
+            "w": [
+              [
+                "there will be",
+                "phr.",
+                "（某处）将会有"
+              ],
+              [
+                "more",
+                "adj.",
+                "更多的"
+              ],
+              [
+                "city",
+                "n.",
+                "城市"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -5520,7 +5801,58 @@ window.JINAN_PAPERS.push({
             "Are you going to read more?",
             "Are you planning to read more books?",
             "Do you plan to read more books?"
-          ]
+          ],
+          "sit": {
+            "en": "Are you going to read more books?",
+            "zh": "你打算要多读一点书吗？",
+            "ask": "先找谁、做什么：你读书，而且要多读一点。\n“打算”说的是计划好以后要做的事，用 be going to + 动词原形。句子最后有“吗”，是问句，所以 Are 放到最前面。",
+            "parts": [
+              [
+                "Are you going to",
+                "你打算要",
+                "be going to 是“打算、将要”。you（你）配 are，变成问句时，Are 放到 you 前面。"
+              ],
+              [
+                "read",
+                "读",
+                "read 是“读”。going to 后面的动词用原形，所以直接写 read。"
+              ],
+              [
+                "more",
+                "多",
+                "more 是“更多的”，放在 books（书）前面。中文的“多读一点”就是读更多，用 more 就够了，“一点”不用另外写。"
+              ],
+              [
+                "books",
+                "书",
+                "book 是“书”，能一本一本数。more（更多的）说明不止一本，所以加 s，写成 books。"
+              ]
+            ],
+            "also": [
+              [
+                "Are you going to do more reading?",
+                "do more reading 是“多做一些阅读”，这里的 reading 是名词“阅读”"
+              ],
+              [
+                "Do you plan to read more books?",
+                "plan to 也是“打算”。plan 是一般的动词，所以问句用 Do 开头"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 to，写成 Are you going read；写成 Do you going to，going to 要和 Are 搭配；写成 more book，书不止一本，要加 s。",
+            "k": "问打不打算做：Are you going to + 动词原形 …?",
+            "w": [
+              [
+                "be going to",
+                "phr.",
+                "打算；将要"
+              ],
+              [
+                "more",
+                "adj.",
+                "更多的"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -5540,7 +5872,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "Most resolutions have one thing in common.",
             "Most of the resolutions have one thing in common."
-          ]
+          ],
+          "sit": {
+            "en": "Most resolutions have one thing in common.",
+            "zh": "大多数决心都有一个共同点。",
+            "ask": "先找主干：大多数决心有一个共同点。“有……共同点”用 have … in common。\n说的是一般情况，用一般现在时。",
+            "parts": [
+              [
+                "Most resolutions",
+                "大多数决心",
+                "most 是“大多数的”，直接放在名词前面。resolution 是“决心”。大多数就不止一个，所以加 s，写成 resolutions。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。主语 resolutions 是复数，所以用 have，不用 has。"
+              ],
+              [
+                "one thing in common",
+                "一个共同点",
+                "one thing 是“一件事”，in common 是“共同的”。have … in common 是固定搭配，意思是“有……共同点”，数量写在 have 和 in common 中间。"
+              ]
+            ],
+            "also": [
+              [
+                "Most of the resolutions have one thing in common.",
+                "most of the + 复数名词，是“这些……中的大多数”，of 后面要有 the"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Most resolution has，“大多数”是复数，要写 resolutions have；漏掉 in，写成 one thing common，in common 两个词要连在一起用。",
+            "k": "有一个共同点：主语 + have + one thing in common",
+            "w": [
+              [
+                "resolution",
+                "n.",
+                "决心"
+              ],
+              [
+                "have … in common",
+                "phr.",
+                "有……共同点"
+              ],
+              [
+                "most",
+                "adj.",
+                "大多数的"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -5562,8 +5941,70 @@ window.JINAN_PAPERS.push({
             "Listen carefully and show interest in other people.",
             "Listen carefully and show your interest in others.",
             "Listen carefully and show an interest in others.",
-            "Listen carefully and show an interest in other people."
-          ]
+            "Listen carefully and show an interest in other people.",
+            "Listen carefully and show your interest in other people."
+          ],
+          "sit": {
+            "en": "Listen carefully and show interest in others.",
+            "zh": "认真倾听，并且表现出对他人的兴趣。",
+            "ask": "先看说话的目的：句子里没有说“谁”，是在给别人提建议，所以直接用动词原形开头。\n一共有两个动作：倾听、表现出兴趣。中间用 and（并且）连起来，两个动词都用原形。",
+            "parts": [
+              [
+                "Listen carefully",
+                "认真倾听",
+                "listen 是“听”。carefully 是“认真地”，说明怎么听，放在 listen 后面，和中文顺序相反。"
+              ],
+              [
+                "and",
+                "并且",
+                "and 是“并且、和”，把两个动作连起来。"
+              ],
+              [
+                "show",
+                "表现出",
+                "show 是“表现出”。它和 Listen 一样是在提建议，所以也用原形。"
+              ],
+              [
+                "interest",
+                "的兴趣",
+                "interest 是名词“兴趣”。中文把“兴趣”放在最后，英文先写 interest，再写对谁有兴趣。"
+              ],
+              [
+                "in others",
+                "对他人",
+                "interest in … 是固定搭配，意思是“对……的兴趣”，这里的 in 就是中文的“对”。others 是“别人、他人”，等于 other people，所以 others 后面不再加 people。"
+              ]
+            ],
+            "also": [
+              [
+                "Listen carefully and show interest in other people.",
+                "other people 也是“他人”，这时 other 后面不加 s"
+              ],
+              [
+                "Listen carefully and show an interest in others.",
+                "interest 前面加上 an 也对"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Listen careful，careful 是形容词“认真的”，说明动作怎么做要用 carefully；写成 show interested in，show 后面要用名词 interest，不用形容词 interested（感兴趣的）。",
+            "k": "给人提建议：动词原形 … and 动词原形 …；对……表现出兴趣：show interest in + 人或事",
+            "w": [
+              [
+                "carefully",
+                "adv.",
+                "认真地；仔细地"
+              ],
+              [
+                "show interest in",
+                "phr.",
+                "对……表现出兴趣"
+              ],
+              [
+                "others",
+                "pron.",
+                "别人；他人"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -5591,8 +6032,71 @@ window.JINAN_PAPERS.push({
             "I will try all the delicious local food if I go there.",
             "I'll try all the delicious local food if I go there.",
             "If I go there, I will taste all the tasty local food.",
-            "If I go there, I'll try all the tasty local food."
-          ]
+            "If I go there, I'll try all the tasty local food.",
+            "If I go there, I'll taste all the tasty local food.",
+            "If I go there, I will try all the tasty local food."
+          ],
+          "sit": {
+            "en": "If I go there, I will taste all the delicious local food.",
+            "zh": "如果我去那里，我会品尝所有可口的当地美食。",
+            "ask": "先看整句的意思：前半句说条件“如果我去那里”，后半句说以后会做什么“我会品尝……”。\n以后的事，在 if（如果）这半句里用一般现在时，另外半句用 will + 动词原形。",
+            "parts": [
+              [
+                "If I go there",
+                "如果我去那里",
+                "if 是“如果”。去那里虽然是以后的事，但是 if 后面用一般现在时，所以写 go，不写 will go。there 是“那里”，题目没有说具体是哪里。go（去）和 there 连用时，中间不加 to。"
+              ],
+              [
+                "I will taste",
+                "我会品尝",
+                "will 是“会、将”，说以后的事。taste 是“品尝”，前面有 will，所以用原形。"
+              ],
+              [
+                "all the",
+                "所有",
+                "all 是“所有的”，要放在 the 前面，写成 all the。"
+              ],
+              [
+                "delicious",
+                "可口的",
+                "delicious 是“可口的、美味的”，放在 food（食物）前面。"
+              ],
+              [
+                "local food",
+                "当地美食",
+                "local 是“当地的”，food 是“食物”。前面已经有 delicious（可口的），所以“美食”写 food 就够了。food 在这里是食物的总称，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I will taste all the delicious local food if I go there.",
+                "把“如果我去那里”放到后面，中间不用逗号"
+              ],
+              [
+                "If I go there, I will try all the delicious local food.",
+                "try 在这里是“尝一尝”"
+              ]
+            ],
+            "e": "常见的错有三个：写成 If I will go there，if 后面不用 will；写成 go to there，there 前面不加 to；写成 the all，all 要放在 the 前面。",
+            "k": "如果……就会……：If + 主语 + 动词的一般现在时, 主语 + will + 动词原形",
+            "w": [
+              [
+                "taste",
+                "v.",
+                "品尝"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "可口的；美味的"
+              ],
+              [
+                "local",
+                "adj.",
+                "当地的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

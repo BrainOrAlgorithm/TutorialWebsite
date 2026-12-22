@@ -5242,8 +5242,62 @@ window.JINAN_PAPERS.push({
             "We need one teaspoon.",
             "We need a teaspoon.",
             "We need one spoon.",
-            "We need a spoon."
-          ]
+            "We need a spoon.",
+            "We only need a teaspoon of butter.",
+            "We only need one spoon of butter."
+          ],
+          "sit": {
+            "en": "We need one teaspoon of butter.",
+            "zh": "我们需要一茶匙黄油。",
+            "see": "图里是一把勺子，勺子里放着一小块东西。A 说的是 butter（黄油），所以这一小块就是黄油。",
+            "ask": "A 问 How much butter do we need?（我们需要多少黄油？）How much（多少）问的是数量，所以 B 要回答多少黄油。看图可以知道：一勺。\nA 用的是 do we need，是一般现在时，所以 B 也用一般现在时，写 We need。",
+            "parts": [
+              [
+                "We need",
+                "我们需要",
+                "need 是“需要”。A 问的是 we（我们），回答时还用 We。主语是“我们”，所以 need 后面不加 s。"
+              ],
+              [
+                "one teaspoon of",
+                "一茶匙",
+                "teaspoon 是“茶匙、小勺”。黄油不能一个一个数，要用“一勺”来说有多少：数量 + of + 东西。of 不能少。只有一勺，所以 teaspoon 后面不加 s。"
+              ],
+              [
+                "butter",
+                "黄油",
+                "butter 是“黄油”，不能一个一个数，所以后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We need a spoon of butter.",
+                "spoon 是“勺子”，不分大小，图里就是一把勺子，这样写也对"
+              ],
+              [
+                "We need one tablespoon of butter.",
+                "tablespoon 是“汤匙、大勺”，图里看不出勺子有多大，写它也算对"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 of，写成 one teaspoon butter；写成 one butter 或 butters，黄油不能一个一个数，要说“一勺黄油”。",
+            "k": "回答需要多少：We need + 数量 + of + 东西",
+            "w": [
+              [
+                "teaspoon",
+                "n.",
+                "茶匙；小勺"
+              ],
+              [
+                "butter",
+                "n.",
+                "黄油"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5274,8 +5328,60 @@ window.JINAN_PAPERS.push({
             "I'm going to be a photographer when I grow up.",
             "I am going to be a photographer when I grow up.",
             "I want to be a good photographer.",
-            "I hope to be a photographer."
-          ]
+            "I hope to be a photographer.",
+            "When I grow up, I want to be a photographer."
+          ],
+          "sit": {
+            "en": "I want to be a photographer.",
+            "zh": "我想成为一名摄影师。",
+            "see": "图里有一个戴帽子的人，双手拿着相机，眼睛对着相机，正在拍照。",
+            "ask": "A 问 What do you want to be when you grow up?（你长大后想做什么？）问的是职业。看图可以知道：是拍照的人，也就是摄影师。\nA 用的是 do you want to be，是一般现在时，所以 B 回答 I want to be。",
+            "parts": [
+              [
+                "I want",
+                "我想",
+                "want 是“想要”。A 问 you（你），B 说自己，所以用 I（我）。主语是 I，want 后面不加 s。"
+              ],
+              [
+                "to be",
+                "成为",
+                "want 后面再接动词，要用 to + 动词原形。be 在这里是“成为、当”。"
+              ],
+              [
+                "a photographer",
+                "一名摄影师",
+                "photographer 是“摄影师”，由 photograph（拍照）加 er 变来，er 在这里表示做这件事的人。说一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I want to become a photographer.",
+                "become 也是“成为”"
+              ],
+              [
+                "I would like to be a photographer.",
+                "would like to 也是“想要”，说起来更客气"
+              ],
+              [
+                "I'm going to be a photographer.",
+                "be going to 是“打算”，意思是“我打算当摄影师”"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 a，写成 I want to be photographer；写成 a photograph，photograph 前面加 a 是“一张照片”，不是人；漏掉 to，写成 I want be。",
+            "k": "回答想当什么：I want to be + a / an + 职业",
+            "w": [
+              [
+                "photographer",
+                "n.",
+                "摄影师"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5307,7 +5413,64 @@ window.JINAN_PAPERS.push({
             "How are you going to become a fireman?",
             "What are you going to do if you want to be a firefighter?",
             "What are you going to do if you want to become a firefighter?"
-          ]
+          ],
+          "sit": {
+            "en": "What are you going to do to be a firefighter?",
+            "zh": "为了当一名消防员，你打算做什么？",
+            "see": "图里有一个戴着头盔的消防员，手里拿着水管，正对着火喷水。",
+            "ask": "B 回答 I am going to exercise every day.（我打算每天锻炼。）说的是打算做的事，所以 A 问的是“你打算做什么”。\n图里是消防员，说明每天锻炼是为了当消防员，要把这个意思写进问句里。\nB 用的是 am going to（打算），所以 A 也用 be going to 来问。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，问的是做什么事，放在最前面。"
+              ],
+              [
+                "are you going to do",
+                "你打算做",
+                "be going to 是“打算”，后面接动词原形 do（做）。B 说 I am，A 问对方，要换成 you（你），配 are。这是问句，所以 are 放到 you 前面。"
+              ],
+              [
+                "to be",
+                "为了当",
+                "这个 to 是“为了”，后面用动词原形。be 在这里是“当、成为”。"
+              ],
+              [
+                "a firefighter",
+                "一名消防员",
+                "firefighter 是“消防员”，fire 是“火”，fighter 是“战斗的人”。说一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How are you going to be a firefighter?",
+                "How 是“怎样”，问的是“你打算怎样当上消防员”。用了 How，就不用再写 do"
+              ],
+              [
+                "What are you going to do to become a firefighter?",
+                "become 也是“成为”"
+              ]
+            ],
+            "e": "常见的错有两个：只写 What are you going to do，没有写到图里的消防员；漏掉第二个 to，写成 do be a firefighter。这句话里有两个 to，第一个属于 be going to（打算），第二个是“为了”。",
+            "k": "问为了当什么打算做什么：What are you going to do to be + a / an + 职业?",
+            "w": [
+              [
+                "firefighter",
+                "n.",
+                "消防员"
+              ],
+              [
+                "be going to",
+                "phr.",
+                "打算；将要"
+              ],
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5351,7 +5514,69 @@ window.JINAN_PAPERS.push({
             "Would you help me put the photo on the wall?",
             "Can you help me put this photo on the wall?",
             "Could you help me put this photo on the wall?"
-          ]
+          ],
+          "sit": {
+            "en": "Can you help me put the photo on the wall?",
+            "zh": "你能帮我把照片挂到墙上吗？",
+            "see": "图里有一个大人和一个孩子，两个人一起扶着一个相框往墙上挂。相框里是一张人的照片。",
+            "ask": "B 回答 Sure!（当然可以！）说明 A 在请 B 帮忙。请人帮忙，可以用 Can you help me … ?（你能帮我……吗？）\n看图可以知道要帮什么忙：把照片挂到墙上。",
+            "parts": [
+              [
+                "Can you",
+                "你能",
+                "Can 是“能”。这是问句，所以 Can 放到 you（你）前面。"
+              ],
+              [
+                "help me",
+                "帮我",
+                "help 是“帮助”。前面有 Can，所以用原形。help 后面的“我”用 me，不用 I。"
+              ],
+              [
+                "put",
+                "挂",
+                "put 是“放”，put … on the wall 是“把……放到墙上”，也就是“挂到墙上”。help + 人，后面的动词用原形。"
+              ],
+              [
+                "the photo",
+                "把照片",
+                "photo 是“照片”。说的是图里的这张照片，前面加 the。"
+              ],
+              [
+                "on the wall",
+                "到墙上",
+                "wall 是“墙”。照片贴着墙的表面，用 on（在……上面）。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you help me hang the photo on the wall?",
+                "把 put 换成 hang，hang 就是“挂”"
+              ],
+              [
+                "Can you help me put up the picture?",
+                "put up 在这里是“挂起来”，后面可以不写 on the wall。picture 是“图片、照片”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 help me putting，help + 人，后面的动词用原形 put；写成 in the wall，照片在墙的表面上，要用 on。",
+            "k": "请人帮忙做事：Can you help me + 动词原形 …?",
+            "w": [
+              [
+                "photo",
+                "n.",
+                "照片"
+              ],
+              [
+                "wall",
+                "n.",
+                "墙"
+              ],
+              [
+                "put … on the wall",
+                "phr.",
+                "把……挂到墙上"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

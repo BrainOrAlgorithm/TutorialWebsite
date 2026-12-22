@@ -7111,7 +7111,11 @@ window.JINAN_PAPERS.push({
             "You should bring some flowers to your friend.",
             "You should bring your friend some flowers.",
             "You can bring a bunch of flowers.",
-            "You should bring some flowers for your friend."
+            "You should bring some flowers for your friend.",
+            "You can bring flowers.",
+            "You should take a bunch of flowers.",
+            "You should take flowers.",
+            "You can take some flowers."
           ],
           "score": 2,
           "visual": "eng8b_gx_fin_2026_q76",
@@ -7126,7 +7130,64 @@ window.JINAN_PAPERS.push({
               "visit a friend 拜访朋友"
             ]
           },
-          "stemZh": "— 我去拜访朋友时应该带什么？\n— ______。"
+          "stemZh": "— 我去拜访朋友时应该带什么？\n— ______。",
+          "sit": {
+            "en": "You should bring some flowers.",
+            "zh": "你应该带一些花。",
+            "see": "图里是一大束花。",
+            "ask": "第一个人问 What should I bring when I visit a friend?（我去拜访朋友时应该带什么？）What（什么）问的是东西，看图可以知道是花。\n问句用了 should（应该），是在请对方给建议，所以回答也用 should + 动词原形（动词原来的样子，不加任何东西）。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "问的人说 I（我），回答时是对他说话，所以换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给建议。不管主语是谁，它的样子都不变。"
+              ],
+              [
+                "bring",
+                "带",
+                "bring 是“带来”。它前面有 should，所以用原形。"
+              ],
+              [
+                "some flowers",
+                "一些花",
+                "some 是“一些”。flower（花）可以一朵一朵地数，一些花不止一朵，所以后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "You should bring a bunch of flowers.",
+                "a bunch of 是“一束”，和图也对得上"
+              ],
+              [
+                "You can bring some flowers.",
+                "can 是“可以”，也能用来给建议"
+              ]
+            ],
+            "e": "常见的错有两个：照抄问句，写成 I should bring，忘了把 I 换成 You；写成 some flower，忘了加 s。",
+            "k": "给建议：You should + 动词原形 + 东西",
+            "w": [
+              [
+                "bring",
+                "v.",
+                "带来"
+              ],
+              [
+                "visit",
+                "v.",
+                "拜访；参观"
+              ],
+              [
+                "a bunch of",
+                "phr.",
+                "一束；一串"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7152,7 +7213,9 @@ window.JINAN_PAPERS.push({
             "I can sort rubbish into different bins.",
             "I can put rubbish into the right bins.",
             "I can put waste into the right bins.",
-            "I can do waste sorting."
+            "I can do waste sorting.",
+            "I can sort the trash.",
+            "I can sort waste as a volunteer."
           ],
           "score": 2,
           "visual": "eng8b_gx_fin_2026_q77",
@@ -7168,7 +7231,64 @@ window.JINAN_PAPERS.push({
               "volunteer n. 志愿者"
             ]
           },
-          "stemZh": "— 作为一名志愿者，你能做什么？\n— ______。"
+          "stemZh": "— 作为一名志愿者，你能做什么？\n— ______。",
+          "sit": {
+            "en": "I can sort waste.",
+            "zh": "我能给垃圾分类。",
+            "see": "图印得比较黑。能看出一排贴着标签的大箱子，箱子上面堆满了东西，画的是垃圾分类。",
+            "ask": "第一个人问 What can you do as a volunteer?（作为一名志愿者，你能做什么？）空格要说自己能做的一件事，看图可以知道是给垃圾分类。\n问句用了 can（能），所以回答也用 can + 动词原形（动词原来的样子，不加任何东西）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "问的是 you（你），回答说自己，所以换成 I（我）。"
+              ],
+              [
+                "can",
+                "能",
+                "can 是“能”。问句用 can，回答也用 can。"
+              ],
+              [
+                "sort",
+                "分类",
+                "sort 是“把……分类”，就是把东西一类一类地分开。前面有 can，所以用原形。"
+              ],
+              [
+                "waste",
+                "垃圾",
+                "waste 在这里是名词（表示人或事物的词），意思是“垃圾；废物”。这里不能一个一个数，后面不加 s，前面也不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I can sort rubbish.",
+                "rubbish 也是“垃圾”"
+              ],
+              [
+                "I can help sort waste.",
+                "help sort 是“帮忙分类”，help 后面直接接动词原形"
+              ]
+            ],
+            "e": "不要写成 I can sorting waste 或 I can to sort waste。can 后面直接接动词原形，不加 ing，也不加 to。",
+            "k": "说自己能做什么：I can + 动词原形 + 东西",
+            "w": [
+              [
+                "sort",
+                "v.",
+                "把……分类"
+              ],
+              [
+                "waste",
+                "n.",
+                "垃圾；废物"
+              ],
+              [
+                "volunteer",
+                "n.",
+                "志愿者"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7183,7 +7303,10 @@ window.JINAN_PAPERS.push({
             "Has he read Hemingway's The Old Man and the Sea yet?",
             "Has he read Hemingway's The Old Man and the Sea?",
             "Has he read the book The Old Man and the Sea yet?",
-            "Has he read the book The Old Man and the Sea?"
+            "Has he read the book The Old Man and the Sea?",
+            "Has he finished reading The Old Man and the Sea yet?",
+            "Has he finished reading The Old Man and the Sea?",
+            "Has he bought The Old Man and the Sea yet?"
           ],
           "score": 2,
           "visual": "eng8b_gx_fin_2026_q78",
@@ -7198,7 +7321,64 @@ window.JINAN_PAPERS.push({
               "borrow ... from ... 从……借……"
             ]
           },
-          "stemZh": "— ______？\n— 没有，但他已经从图书馆把它借来了。"
+          "stemZh": "— ______？\n— 没有，但他已经从图书馆把它借来了。",
+          "sit": {
+            "en": "Has he read The Old Man and the Sea yet?",
+            "zh": "他已经读过《老人与海》了吗？",
+            "see": "图里是一本书的封面，上面写着书名 The Old Man and the Sea（《老人与海》）和作者 HEMINGWAY（海明威），还画着一条大鱼。",
+            "ask": "第二个人回答 No, but he has already borrowed it from the library（没有，但他已经从图书馆把它借来了）。it（它）指图里的书。书借来了，前面却说“没有”，可以想到问的是“他读过没有”。\n回答里用了 has borrowed，所以问句也用 has：Has he + 过去分词（跟在 has 后面的动词形式）。",
+            "parts": [
+              [
+                "Has he",
+                "他",
+                "回答里说的是 he（他），所以问的也是 he。he 只有一个人，用 has，不用 have。变成问句时，has 放到 he 前面。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，读音变成和 red（红色）一样。"
+              ],
+              [
+                "The Old Man and the Sea",
+                "《老人与海》",
+                "old man 是“老人”，sea 是“海”。图上的书名全是大写字母，写在句子里时，The、Old、Man、Sea 只要第一个字母大写，and 和中间的 the 全用小写。"
+              ],
+              [
+                "yet",
+                "已经",
+                "yet 在问句里是“已经”，放在句子最后。不写 yet，句子也对。"
+              ]
+            ],
+            "also": [
+              [
+                "Has he read The Old Man and the Sea?",
+                "不写 yet 也可以"
+              ],
+              [
+                "Has he ever read The Old Man and the Sea?",
+                "ever 是“曾经”，放在 he 和 read 中间"
+              ]
+            ],
+            "e": "不要写成 Have he read。he 只有一个人，要用 Has。书名里两个 the 都不能漏，每个词的拼写都要和图上一样。",
+            "k": "问他做过没有：Has he + 过去分词 … yet?",
+            "w": [
+              [
+                "yet",
+                "adv.",
+                "已经（用在问句里）；还（用在“没有”的句子里）"
+              ],
+              [
+                "borrow",
+                "v.",
+                "借来"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7218,7 +7398,10 @@ window.JINAN_PAPERS.push({
             "They usually shake hands when they meet.",
             "They shake hands to say hello.",
             "They are supposed to shake hands.",
-            "They usually shake hands to greet each other."
+            "They usually shake hands to greet each other.",
+            "They often greet each other by shaking hands.",
+            "People in the US usually shake hands.",
+            "People in the US often shake hands."
           ],
           "score": 2,
           "visual": "eng8b_gx_fin_2026_q79",
@@ -7233,7 +7416,59 @@ window.JINAN_PAPERS.push({
               "each other 互相"
             ]
           },
-          "stemZh": "— 在美国，人们怎样互相打招呼？\n— ______。"
+          "stemZh": "— 在美国，人们怎样互相打招呼？\n— ______。",
+          "sit": {
+            "en": "They shake hands.",
+            "zh": "他们握手。",
+            "see": "图里有两个男人，正在握手。",
+            "ask": "第一个人问 How do people in the US greet each other?（在美国，人们怎样互相打招呼？）How（怎样）问的是打招呼的方式，看图可以知道是握手。\n问句用的是 do，说的是平时的习惯，所以回答用一般现在时（说平时情况用的形式）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替问句里的 people in the US（美国人）。people 是“人们”，不止一个人，所以用 They。"
+              ],
+              [
+                "shake",
+                "握",
+                "shake 本来是“摇动”，和 hands 连用时是“握”。主语 They 不止一个人，所以 shake 用原形，不加 s。"
+              ],
+              [
+                "hands",
+                "手",
+                "握手要两个人的手，不止一只，所以 hand 后面加 s。shake hands 是一个整体，意思是“握手”。"
+              ]
+            ],
+            "also": [
+              [
+                "They usually shake hands.",
+                "usually 是“通常”，放在 shake 前面"
+              ],
+              [
+                "They greet each other by shaking hands.",
+                "by + 动词的 -ing 形式，是“通过做……”，这里说用握手来打招呼"
+              ]
+            ],
+            "e": "不要写成 They shake hand，hand 后面要加 s。也不要只写 By shaking hands，题目要求写完整的句子，要有主语 They 和动词 shake。",
+            "k": "说平时怎样做：They + 动词原形 + 东西",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "greet",
+                "v.",
+                "和……打招呼；问候"
+              ],
+              [
+                "each other",
+                "phr.",
+                "互相"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7264,7 +7499,59 @@ window.JINAN_PAPERS.push({
               "for three years 三年了"
             ]
           },
-          "stemZh": "— ______？\n— 三年了。"
+          "stemZh": "— ______？\n— 三年了。",
+          "sit": {
+            "en": "How long has Ella been an English teacher?",
+            "zh": "埃拉当英语老师多久了？",
+            "see": "图里有一个人站在黑板前，黑板上写着 ABC，图的右下角写着名字 Ella（埃拉）。",
+            "ask": "第二个人回答 For three years（三年了），是一段时间，所以问的是“多久了”，用 How long 开头。\n看图可以知道，埃拉站在写着 ABC 的黑板前，她是英语老师。所以问“埃拉当英语老师多久了”。\n从过去一直当到现在，用 has been。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "How long 是“多久”。回答是 for + 一段时间，就用 How long 来问。"
+              ],
+              [
+                "has Ella",
+                "埃拉",
+                "Ella 只有一个人，用 has，不用 have。变成问句时，has 放到 Ella 前面。人名第一个字母要大写。"
+              ],
+              [
+                "been",
+                "当",
+                "been 是 be（是）的过去分词（跟在 has 后面的动词形式）。has been 表示“从过去到现在一直是”，这里就是“一直当”。"
+              ],
+              [
+                "an English teacher",
+                "英语老师",
+                "English teacher 是“英语老师”。English 开头的音是元音，所以前面用 an，不用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Ella worked as an English teacher?",
+                "work as 是“做……工作”，worked 是过去分词"
+              ],
+              [
+                "How long has Ella taught English?",
+                "taught 是 teach（教）的过去分词，问的是教英语多久了"
+              ]
+            ],
+            "e": "不要写成 How long has Ella become an English teacher? become（成为）是一下子就完成的事，不能持续三年，要用 been。也不要写成 a English teacher，要用 an。",
+            "k": "问多久了：How long has + 人 + been + 职业?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "English teacher",
+                "phr.",
+                "英语老师"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

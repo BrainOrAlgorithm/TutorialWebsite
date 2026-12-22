@@ -6157,7 +6157,54 @@ window.JINAN_PAPERS.push({
             "I practiced the flute last night.",
             "I practised the flute last night."
           ],
-          "stemZh": "A: 你昨天晚上做了什么？\nB: ______。"
+          "stemZh": "A: 你昨天晚上做了什么？\nB: ______。",
+          "sit": {
+            "en": "I played the flute.",
+            "zh": "我吹了笛子。",
+            "see": "图里有一个扎着两个辫子的女孩，双手横拿着一支笛子，正在吹。",
+            "ask": "A 问 What did you do last night?（你昨天晚上做了什么？）B 要说出自己做的一件事，看图可以知道是吹笛子。\nA 用了 did 和 last night（昨天晚上），说的是已经过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）开头。"
+              ],
+              [
+                "played",
+                "吹了",
+                "play 后面接乐器，是“演奏”，吹笛子、弹钢琴都用 play。说的是昨天晚上的事，用过去式，在后面加 ed，写成 played。"
+              ],
+              [
+                "the flute",
+                "笛子",
+                "flute 是“笛子”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I played the flute last night.",
+                "把 last night（昨天晚上）也写出来"
+              ],
+              [
+                "I practiced playing the flute.",
+                "practice 是“练习”，意思是“我练习了吹笛子”。practice 后面的动词要加 ing"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I play the flute，忘了把 play（演奏）变成过去式 played；漏掉 flute（笛子）前面的 the。",
+            "k": "回答过去做了什么：主语 + 动词的过去式；play the + 乐器",
+            "w": [
+              [
+                "play the flute",
+                "phr.",
+                "吹笛子"
+              ],
+              [
+                "last night",
+                "phr.",
+                "昨天晚上"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -6190,7 +6237,54 @@ window.JINAN_PAPERS.push({
             "Who runs fastest in the race?",
             "Who runs the fastest in the race?"
           ],
-          "stemZh": "A: ______？\nB: 是 Mike。"
+          "stemZh": "A: ______？\nB: 是 Mike。",
+          "sit": {
+            "en": "Who runs the fastest?",
+            "zh": "谁跑得最快？",
+            "see": "图里有三个男孩在跑道上，上面写着各人用的时间：Mike 8.5S，Tony 8.8S，Jack 9.2S。Mike 用的时间最短，所以他跑得最快。",
+            "ask": "B 回答 Mike does（是 Mike），说的是一个人，所以 A 问的是“谁”，用 Who 开头。\n图里比的是三个人跑步的快慢，Mike 是第一，所以 A 问的是“谁跑得最快”。\nB 用 does 代替 runs the fastest（跑得最快），说明 A 用的是一般现在时，也就是说现在或平时的情况。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "问“谁”用 Who。Who 在这里就是做动作的人，后面直接接动词，不用再加 does。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。用 Who 问“谁做某事”时，把 Who 当成一个人，所以 run 后面加 s，写成 runs。"
+              ],
+              [
+                "the fastest",
+                "最快",
+                "fast 是“快”。三个人比，说“最快”，在 fast 后面加 est，写成 fastest，前面可以加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Who runs fastest?",
+                "fastest 在这里说的是“跑”得怎么样，前面的 the 可以不写"
+              ],
+              [
+                "Who runs the fastest of the three?",
+                "of the three 是“三个人当中”"
+              ]
+            ],
+            "e": "不要写成 Who is the fastest? 用 is 问，就要用 Mike is 回答，和 B 的 Mike does 对不上。也不要写成 Who run the fastest?，忘了给 run（跑）加 s。",
+            "k": "问谁做得最……：Who + 动词加 s + (the) + fastest 这样的“最……”形式?",
+            "w": [
+              [
+                "fast",
+                "adv.",
+                "快地；快"
+              ],
+              [
+                "run",
+                "v.",
+                "跑"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -6225,7 +6319,59 @@ window.JINAN_PAPERS.push({
             "Zhang Hua is more outgoing than Li Kai.",
             "Li Kai is shorter and quieter than Zhang Hua."
           ],
-          "stemZh": "A: Li Kai 和 Zhang Hua 有什么不同？\nB: ______。"
+          "stemZh": "A: Li Kai 和 Zhang Hua 有什么不同？\nB: ______。",
+          "sit": {
+            "en": "Li Kai is shorter than Zhang Hua.",
+            "zh": "Li Kai 比 Zhang Hua 矮。",
+            "see": "图里有两个男孩。左边是 Zhang Hua，个子高一些，笑着挥手。右边是 Li Kai，个子矮一些，表情很平静。",
+            "ask": "A 问 How is Li Kai different from Zhang Hua?（Li Kai 和 Zhang Hua 有什么不同？）B 要说出 Li Kai 不一样的地方，看图最明显的是个子矮一些。\n两个人比，用比较级，也就是“更……”的形式，后面接 than（比）。\nA 用的是 is，说的是现在的样子，所以 B 也用 is。",
+            "parts": [
+              [
+                "Li Kai",
+                "Li Kai",
+                "A 问的是 Li Kai，所以用 Li Kai 开头，也可以用 He（他）代替。"
+              ],
+              [
+                "is shorter",
+                "矮",
+                "short 是“矮”。两个人比，在后面加 er，写成 shorter，意思是“更矮”。shorter 是形容词，也就是说明人或东西怎么样的词，前面要有 is。"
+              ],
+              [
+                "than Zhang Hua",
+                "比 Zhang Hua",
+                "than 是“比”，后面写被比的那个人。英文里“比某人”放在句子后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Li Kai is quieter than Zhang Hua.",
+                "quieter 是“更安静”，从两个人的表情来比"
+              ],
+              [
+                "Li Kai is not as tall as Zhang Hua.",
+                "not as tall as 是“没有……高”，中间用 tall 的原形，不加 er"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 Li Kai shorter than Zhang Hua；写成 more short。short（矮）这样的短词直接加 er，不用 more。",
+            "k": "两个人比：A + is + 比较级（“更……”的形式） + than + B",
+            "w": [
+              [
+                "short",
+                "adj.",
+                "矮的；短的"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "be different from",
+                "phr.",
+                "和……不同"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -6255,7 +6401,64 @@ window.JINAN_PAPERS.push({
             "Could you help me feed the fish?",
             "Can you help me feed the fish?"
           ],
-          "stemZh": "A: ______？\nB: 好的，妈妈。我马上去做。"
+          "stemZh": "A: ______？\nB: 好的，妈妈。我马上去做。",
+          "sit": {
+            "en": "Could you please feed the fish?",
+            "zh": "请你喂一下鱼，可以吗？",
+            "see": "图里有一个鱼缸，里面有一条鱼。一只手正在往鱼缸里放鱼食。",
+            "ask": "B 回答 Sure, Mum（好的，妈妈），说明 A 是妈妈，她在请孩子做一件事。看图可以知道，这件事是喂鱼。\nB 又说 I'll do it at once（我马上去做），it 指的就是喂鱼这件事。\n客气地请别人做事，用 Could you please … ? 来问。",
+            "parts": [
+              [
+                "Could",
+                "可以吗",
+                "Could you … ? 是“你可以……吗”，用来客气地请人帮忙。用 Could 比用 Can 更客气，这里说的不是过去的事。"
+              ],
+              [
+                "you",
+                "你",
+                "妈妈对孩子说话，用 you（你）。问句里 Could 放在 you 前面。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 和动词中间，说话更客气。不写也对。"
+              ],
+              [
+                "feed",
+                "喂一下",
+                "feed 是“喂”。前面有 Could you please，后面的动词用原形，不加 s，也不加 to。"
+              ],
+              [
+                "the fish",
+                "鱼",
+                "fish 是“鱼”，一条和多条常常都写成 fish。家里养的鱼，两个人都知道是哪些，所以前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you feed the fish?",
+                "用 Can 代替 Could，也对，客气程度低一点"
+              ],
+              [
+                "Could you please help me feed the fish?",
+                "help me 是“帮我”，后面的动词 feed 也用原形"
+              ]
+            ],
+            "e": "不要写成 Could you please to feed the fish?，please（请）后面直接写动词原形。也不要只写 Feed the fish，空格后面是问号，要写成问句。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "feed",
+                "v.",
+                "喂；喂养"
+              ],
+              [
+                "at once",
+                "phr.",
+                "马上；立刻"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -6287,7 +6490,59 @@ window.JINAN_PAPERS.push({
             "Did you try any special food?",
             "Did you have any special food?"
           ],
-          "stemZh": "A: ______？\nB: 是的。我尝了汽锅鸡汤。"
+          "stemZh": "A: ______？\nB: 是的。我尝了汽锅鸡汤。",
+          "sit": {
+            "en": "Did you eat anything special?",
+            "zh": "你吃了什么特别的东西吗？",
+            "see": "图里是一锅汤，旁边写着“特别的”三个字，提示要用上 special（特别的）。",
+            "ask": "B 回答 Yes, I did（是的，我吃了）。用 did 回答，说明 A 是用 Did 开头来问的，问的是过去的事。\nB 又说 I tasted the steamed chicken soup（我尝了汽锅鸡汤），说的是吃的东西。图里提示“特别的”，所以 A 问的是“有没有吃什么特别的东西”。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问“你过去做了某事吗”，用 Did you … ?。B 用 I did 回答，正好对得上。"
+              ],
+              [
+                "eat",
+                "吃了",
+                "eat 是“吃”。前面已经有 Did 表示过去，所以 eat 用原形，不用过去式 ate。"
+              ],
+              [
+                "anything special",
+                "什么特别的东西",
+                "anything 是“任何东西；什么东西”，常用在问句里。special 是“特别的”。说明 anything 的词要放在它后面，所以是 anything special。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you taste anything special?",
+                "taste 是“尝”，和 B 用的 tasted 是同一个词"
+              ],
+              [
+                "Did you eat any special food?",
+                "food 是“食物”。这时 special 放在 food 前面"
+              ]
+            ],
+            "e": "常见的错有两个：写成 special anything，顺序反了；写成 Did you ate，有了 Did，后面的动词就要用原形 eat（吃）。",
+            "k": "问过去有没有做：Did you + 动词原形 + anything + 形容词?",
+            "w": [
+              [
+                "anything",
+                "pron.",
+                "任何东西；什么东西（常用在问句里）"
+              ],
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ],
+              [
+                "taste",
+                "v.",
+                "尝；品尝"
+              ]
+            ]
+          }
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用语法正确、意思完整的句子提问或应答。"

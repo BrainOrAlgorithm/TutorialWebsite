@@ -157,7 +157,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Taste: They make the food taste good.",
-          "zh": "口感：他们让食物尝起来美味可口。",
+          "zh": "味道：他们让食物尝起来美味可口。",
           "grammar": [
             {
               "g": "使役动词·make",
@@ -170,7 +170,7 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "heading": true,
           "en": "Facts About Animal-based Food",
-          "zh": "关于动物性食物的常识"
+          "zh": "关于动物性食物的事实"
         },
         {
           "para": 4,
@@ -246,6 +246,13 @@ window.JINAN_PAPERS.push({
               "yogurt 酸奶",
               "cheese 奶酪"
             ]
+          },
+          "stemZh": "下列哪一项是动物性食物？",
+          "optionsZh": {
+            "A": "苹果和鸡蛋。",
+            "B": "鸡肉和牛奶。",
+            "C": "米饭和鱼。",
+            "D": "面包和鸡蛋。"
           }
         },
         {
@@ -280,6 +287,13 @@ window.JINAN_PAPERS.push({
               "energy 能量",
               "important 重要的"
             ]
+          },
+          "stemZh": "关于动物性食物，文章说了几个好处？",
+          "optionsZh": {
+            "A": "一个。",
+            "B": "两个。",
+            "C": "三个。",
+            "D": "四个。"
           }
         },
         {
@@ -315,6 +329,13 @@ window.JINAN_PAPERS.push({
               "nutrient 营养物",
               "advise 建议"
             ]
+          },
+          "stemZh": "食品科学家为动物性食物做什么？",
+          "optionsZh": {
+            "A": "他在农场给动物喂更好的食物。",
+            "B": "他教人们如何烹制美味的肉。",
+            "C": "他确保食物干净且健康。",
+            "D": "他建议人们吃动物性食物。"
           }
         },
         {
@@ -349,6 +370,13 @@ window.JINAN_PAPERS.push({
               "be made into 被制成",
               "energy 能量"
             ]
+          },
+          "stemZh": "关于动物性食物，下列哪一项是事实？",
+          "optionsZh": {
+            "A": "鸡蛋能帮助我们变得强壮。",
+            "B": "来自不同动物的肉可以有相同的味道。",
+            "C": "牛奶在被制成奶酪之前，常常先被制成酸奶。",
+            "D": "动物性食物几乎不为我们提供能量。"
           }
         },
         {
@@ -383,6 +411,13 @@ window.JINAN_PAPERS.push({
               "importance 重要性",
               "fact 事实；常识"
             ]
+          },
+          "stemZh": "下列哪一项是全文的最佳标题？",
+          "optionsZh": {
+            "A": "好笑的食物故事",
+            "B": "如何烹制动物性食物",
+            "C": "动物性食物：它的重要性和相关事实",
+            "D": "动物性食物：好还是坏？"
           }
         }
       ]
@@ -435,7 +470,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When he was a teenager in Yuyao Xiaodong Central School, Wang Xingxing used the leftover things at home to make handicrafts like model cars, ships and airplanes.",
-          "zh": "在余姚晓东中心学校读中学时，王兴兴就用家里剩下的边角料制作模型汽车、轮船和飞机等手工艺品。",
+          "zh": "十几岁在余姚晓东中心学校读书时，王兴兴就用家里剩下的东西制作汽车、轮船和飞机模型等手工艺品。",
           "words": [
             {
               "w": "leftover",
@@ -459,7 +494,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When he was at Zhejiang Sci-Tech University, he made his first desktop humanoid robot with just over 200 yuan.",
-          "zh": "在浙江理工大学就读期间，他仅花费两百多元就做出了自己的第一台台式人形机器人。",
+          "zh": "在浙江理工大学就读期间，他花费两百元出头就做出了自己的第一台台式人形机器人。",
           "words": [
             {
               "w": "humanoid",
@@ -475,7 +510,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "postgraduate",
-              "pos": "n./adj.",
+              "pos": "adj.",
               "zh": "研究生的"
             },
             {
@@ -500,7 +535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2016, he started Hangzhou Unitree Robotics Company and soon the company made some four-legged robots like Laikago, Aliengo and A1.",
-          "zh": "2016年，他创办了杭州宇树科技公司，很快公司就推出了 Laikago、Aliengo 和 A1 等多款四足机器人。",
+          "zh": "2016年，他创办了杭州宇树科技公司，很快公司就制造了 Laikago、Aliengo 和 A1 等一些四足机器人。",
           "words": [
             {
               "w": "four-legged",
@@ -524,7 +559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2022, 109 Go1 robots were put together to look like the words \"Winter Olympics\" and appeared at the start of the Winter Olympics in Beijing.",
-          "zh": "2022年，109台 Go1 机器人列队拼出“冬奥会”字样，亮相北京冬奥会开幕式。",
+          "zh": "2022年，109台 Go1 机器人列队拼出“冬奥会”字样，并在北京冬奥会开幕时亮相。",
           "grammar": [
             {
               "g": "一般过去时被动语态",
@@ -536,7 +571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On June 28, 2024, his company made a video to show what their new robot dog, B2-W, could do.",
-          "zh": "2024年6月28日，他的公司发布了一段视频，展示新款机器狗 B2-W 的强大本领。",
+          "zh": "2024年6月28日，他的公司制作了一段视频，展示新款机器狗 B2-W 能做什么。",
           "grammar": [
             {
               "g": "宾语从句·what",
@@ -554,7 +589,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Because of this, more people started to know about the robot dog and the company.",
-          "zh": "正因如此，越来越多人开始了解这款机器狗和这家公司。",
+          "zh": "正因如此，更多的人开始了解这款机器狗和这家公司。",
           "words": [
             {
               "w": "because of",
@@ -608,7 +643,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We are looking forward to seeing him climbing over another higher mountain.",
-          "zh": "我们期待看到他攀越下一座更高的山峰。",
+          "zh": "我们期待看到他攀越又一座更高的山峰。",
           "words": [
             {
               "w": "look forward to",
@@ -659,6 +694,13 @@ window.JINAN_PAPERS.push({
               "exposition 说明文",
               "argumentation 议论文"
             ]
+          },
+          "stemZh": "这篇文章属于哪种文体？",
+          "optionsZh": {
+            "A": "一篇议论文",
+            "B": "一篇说明文",
+            "C": "一篇记叙文",
+            "D": "一篇科普文"
           }
         },
         {
@@ -693,6 +735,13 @@ window.JINAN_PAPERS.push({
               "leftover 剩下的",
               "handicraft 手工艺品"
             ]
+          },
+          "stemZh": "他什么时候对制作东西感兴趣？",
+          "optionsZh": {
+            "A": "他在余姚晓东中心学校的时候。",
+            "B": "他在上海大学的时候。",
+            "C": "他在浙江理工大学的时候。",
+            "D": "他在宇树科技公司的时候。"
           }
         },
         {
@@ -727,7 +776,8 @@ window.JINAN_PAPERS.push({
               "mention 提及",
               "robot dog 机器狗"
             ]
-          }
+          },
+          "stemZh": "这篇文章中提到了多少款机器人？"
         },
         {
           "id": "29",
@@ -761,6 +811,13 @@ window.JINAN_PAPERS.push({
               "idol 偶像",
               "common 普通的"
             ]
+          },
+          "stemZh": "从这篇文章中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "他没有做自己想做的事情。",
+            "B": "他的父母都是村民，但很富有。",
+            "C": "他的机器人在法国巴黎的奥运会上亮相了。",
+            "D": "许多年轻人会把他视为自己的偶像，并向他学习。"
           }
         },
         {
@@ -795,6 +852,13 @@ window.JINAN_PAPERS.push({
               "success story 成功故事",
               "development 发展"
             ]
+          },
+          "stemZh": "这篇文章的主旨是什么？",
+          "optionsZh": {
+            "A": "中国机器狗的巨大发展。",
+            "B": "对不同种类机器人的介绍。",
+            "C": "王兴兴的生平和成功故事。",
+            "D": "如何制作有用的手工艺品和机器人。"
           }
         }
       ]
@@ -905,7 +969,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The light is not bright, but it makes the dark forest warm and dreamy.",
-          "zh": "那光线并不刺眼，却让幽暗的森林显得温暖而梦幻。",
+          "zh": "那光线并不明亮，却让幽暗的森林显得温暖而梦幻。",
           "words": [
             {
               "w": "dreamy",
@@ -952,7 +1016,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In this way, glowing mushrooms can grow in more new areas.",
-          "zh": "通过这种方式，夜光蘑菇便能在更多新区域生长繁殖。",
+          "zh": "通过这种方式，夜光蘑菇便能在更多新区域生长。",
           "words": [
             {
               "w": "in this way",
@@ -1001,7 +1065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It is one of the most surprising wonders of nature.",
-          "zh": "它是大自然最令人惊喜的奇观之一。",
+          "zh": "它是大自然最令人惊奇的奇观之一。",
           "words": [],
           "grammar": [
             {
@@ -1014,7 +1078,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Nature hides lots of little wonders everywhere.",
-          "zh": "大自然在处处隐藏着许多小小的奇迹。",
+          "zh": "大自然处处隐藏着许多小小的奇观。",
           "words": []
         },
         {
@@ -1065,6 +1129,13 @@ window.JINAN_PAPERS.push({
               "forest 森林",
               "desert 沙漠"
             ]
+          },
+          "stemZh": "夜光蘑菇主要生长在哪里？",
+          "optionsZh": {
+            "A": "在干燥的沙漠里。",
+            "B": "在潮湿温暖的森林中。",
+            "C": "在大河附近。",
+            "D": "在高山上。"
           }
         },
         {
@@ -1099,6 +1170,13 @@ window.JINAN_PAPERS.push({
               "give out 发出（光、热）",
               "soft 柔和的"
             ]
+          },
+          "stemZh": "夜光蘑菇散发出什么颜色的光？",
+          "optionsZh": {
+            "A": "柔和的蓝绿色。",
+            "B": "明亮的红色。",
+            "C": "深紫色。",
+            "D": "白色。"
           }
         },
         {
@@ -1133,7 +1211,8 @@ window.JINAN_PAPERS.push({
               "spore 孢子",
               "in this way 用这种方式"
             ]
-          }
+          },
+          "stemZh": "画线单词“spores”最有可能的意思是______。"
         },
         {
           "id": "34",
@@ -1167,6 +1246,13 @@ window.JINAN_PAPERS.push({
               "dangerous 危险的",
               "common 常见的"
             ]
+          },
+          "stemZh": "根据文章，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "夜光蘑菇非常危险。",
+            "B": "这种蘑菇的光非常明亮。",
+            "C": "昆虫帮助夜光蘑菇在新的地方生长。",
+            "D": "夜光蘑菇始终是白色的。"
           }
         },
         {
@@ -1201,6 +1287,13 @@ window.JINAN_PAPERS.push({
               "wonder 奇观；奇迹",
               "magic 神奇；魔力"
             ]
+          },
+          "stemZh": "这篇文章的主旨是什么？",
+          "optionsZh": {
+            "A": "如何保护不同的森林",
+            "B": "夜光蘑菇的特殊神奇之处——大自然的一个奇观",
+            "C": "世界上各种各样奇怪的植物",
+            "D": "为什么所有植物都能在黑暗的地方生存"
           }
         }
       ]
@@ -1269,7 +1362,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When you sleep, your body gets busy fixing itself.",
-          "zh": "当你入睡时，你的身体便忙着自我修复。",
+          "zh": "当你睡觉时，你的身体便忙着自我修复。",
           "words": [
             {
               "w": "be/get busy doing",
@@ -1328,7 +1421,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For kids and teenagers, sleep plays an important role in their growth.",
-          "zh": "对儿童和青少年而言，睡眠在成长发育中起着至关重要的作用。",
+          "zh": "对儿童和青少年而言，睡眠在成长发育中起着重要的作用。",
           "words": [
             {
               "w": "play an important role in",
@@ -1340,7 +1433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A study shows that not getting enough sleep can cause children to be shorter.",
-          "zh": "一项研究表明，睡眠不足会导致孩子个子偏矮。",
+          "zh": "一项研究表明，睡眠不足可能会导致孩子长得更矮。",
           "grammar": [
             {
               "g": "动词搭配·cause sb. to do",
@@ -1369,7 +1462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The more growth hormones it makes, the taller you will grow.",
-          "zh": "它分泌的生长激素越多，你就会长得越高。",
+          "zh": "它产生的生长激素越多，你就会长得越高。",
           "words": [],
           "grammar": [
             {
@@ -1394,13 +1487,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When you sleep, your brain doesn't stop working.",
-          "zh": "当你入睡时，你的大脑并没有停止运转。",
+          "zh": "当你睡觉时，你的大脑并没有停止运转。",
           "words": []
         },
         {
           "para": 3,
           "en": "Instead, it does different activities, especially during a time called REM (Rapid Eye Movement) sleep.",
-          "zh": "相反，它会进行各种不同的活动，尤其是在被称为 REM（快速眼动周期）睡眠的阶段。",
+          "zh": "相反，它会进行各种不同的活动，尤其是在被称为 REM（快速眼动）睡眠的阶段。",
           "words": [
             {
               "w": "instead",
@@ -1412,7 +1505,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "During this time, your brain goes over what you learned in the day.",
-          "zh": "在这段时间里，大脑会复习巩固你白天学过的内容。",
+          "zh": "在这段时间里，大脑会复习你白天学过的内容。",
           "words": [
             {
               "w": "go over",
@@ -1430,19 +1523,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If you read a book or practice a speech before bed, your brain can remember the information more easily.",
-          "zh": "如果你睡前看书或练习演讲，大脑就能更轻松地记住这些内容。",
+          "zh": "如果你睡前看书或练习演讲，大脑就能更轻松地记住这些信息。",
           "words": []
         },
         {
           "para": 3,
           "en": "That's a smart way to study!",
-          "zh": "这可真是个聪明的办法！",
+          "zh": "这是一个聪明的学习方法！",
           "words": []
         },
         {
           "para": 4,
           "en": "The science of sleep shows its importance to your body and mind.",
-          "zh": "睡眠科学向我们展示了它对身心的重要意义。",
+          "zh": "睡眠科学表明了睡眠对你身心的重要意义。",
           "words": []
         },
         {
@@ -1497,6 +1590,13 @@ window.JINAN_PAPERS.push({
               "construction site 建筑工地",
               "typical 典型的"
             ]
+          },
+          "stemZh": "作者是怎样解释身体在睡眠期间如何自我修复的？",
+          "optionsZh": {
+            "A": "通过讲一个有趣的故事。",
+            "B": "通过把一个事物比作另一个事物。",
+            "C": "通过分享一些个人观点。",
+            "D": "通过展示一些典型的例子。"
           }
         },
         {
@@ -1531,7 +1631,8 @@ window.JINAN_PAPERS.push({
               "release v. 释放；分泌",
               "growth hormone 生长激素"
             ]
-          }
+          },
+          "stemZh": "第3段中画线单词“releases”的中文意思可能是什么？"
         },
         {
           "id": "38",
@@ -1565,6 +1666,13 @@ window.JINAN_PAPERS.push({
               "go over 复习；仔细检查",
               "before bed 睡前"
             ]
+          },
+          "stemZh": "下列哪一项能帮助你把新的英语单词记得更牢？",
+          "optionsZh": {
+            "A": "白天只复习它们一次。",
+            "B": "一醒来就学习它们。",
+            "C": "学习它们之前吃点东西。",
+            "D": "睡前读一读它们并写下来。"
           }
         },
         {
@@ -1603,7 +1711,8 @@ window.JINAN_PAPERS.push({
               "structure 结构",
               "progress 进程；进步"
             ]
-          }
+          },
+          "stemZh": "下列哪一项展示了这篇文章的结构？（①=第1段，……）"
         },
         {
           "id": "40",
@@ -1637,6 +1746,13 @@ window.JINAN_PAPERS.push({
               "explain 解释；阐明",
               "realize 意识到"
             ]
+          },
+          "stemZh": "作者为什么写这篇文章？",
+          "optionsZh": {
+            "A": "为了介绍一个重要的节日。",
+            "B": "为了说明睡眠的重要性。",
+            "C": "为了展示拥有健康身体的方法。",
+            "D": "为了就如何睡个好觉提出建议。"
           }
         }
       ]
@@ -1656,31 +1772,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Hobbies also keep you from being bored."
+          "text": "Hobbies also keep you from being bored.",
+          "zh": "爱好还能让你免于无聊。"
         },
         {
           "key": "B",
-          "text": "So why don't you find a hobby from now on?"
+          "text": "So why don't you find a hobby from now on?",
+          "zh": "那么何不从现在起找一个爱好呢？"
         },
         {
           "key": "C",
-          "text": "Even something as simple as cooking can be fun."
+          "text": "Even something as simple as cooking can be fun.",
+          "zh": "甚至像做饭这样简单的事情也能充满乐趣。"
         },
         {
           "key": "D",
-          "text": "A hobby is something you enjoy doing in your free time."
+          "text": "A hobby is something you enjoy doing in your free time.",
+          "zh": "爱好就是你在空闲时间喜欢做的事情。"
         },
         {
           "key": "E",
-          "text": "A hobby helps you find someone with the same interest."
+          "text": "A hobby helps you find someone with the same interest.",
+          "zh": "爱好能帮助你找到有相同兴趣的人。"
         },
         {
           "key": "F",
-          "text": "A hobby offers you some topics to talk about with others."
+          "text": "A hobby offers you some topics to talk about with others.",
+          "zh": "爱好能为你提供一些与他人交流的话题。"
         },
         {
           "key": "G",
-          "text": "They won't cost much and you can get a lot of fun from them."
+          "text": "They won't cost much and you can get a lot of fun from them.",
+          "zh": "它们不会花很多钱，而且你能从中获得许多乐趣。"
         }
       ],
       "translation": [
@@ -1729,7 +1852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[42|A hobby offers you some topics to talk about with others.]]",
-          "zh": "爱好能为你提供与他人交流的话题。",
+          "zh": "爱好能为你提供一些与他人交流的话题。",
           "words": [
             {
               "w": "topic",
@@ -1747,7 +1870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You can share your favorite songs with classmates.",
-          "zh": "你可以和同学分享喜欢的歌曲。",
+          "zh": "你可以和同学分享你最喜欢的歌曲。",
           "words": []
         },
         {
@@ -1783,7 +1906,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "By doing that, you turn a small interest into lively conversations successfully.",
-          "zh": "通过这样做，你成功地将一个小兴趣转化成了生动愉快的交谈。",
+          "zh": "通过这样做，你成功地将一个小兴趣转化成了生动的交谈。",
           "words": [
             {
               "w": "lively",
@@ -1813,7 +1936,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Painting a picture, for example, lets you focus on mixing colors and creating shapes and makes time fly faster.",
-          "zh": "比如画画能让你专注调色与构形，让时光飞逝。",
+          "zh": "比如画画能让你专注于调配颜色和创作图形，还能让时间过得更快。",
           "words": [
             {
               "w": "focus on",
@@ -1837,7 +1960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It gives you a sense of achievement.",
-          "zh": "它带给你满满的成就感。",
+          "zh": "它带给你一种成就感。",
           "words": [
             {
               "w": "a sense of achievement",
@@ -1867,7 +1990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A hobby makes your life colorful in many ways.",
-          "zh": "爱好从方方面面让你的生活多姿多彩。",
+          "zh": "爱好在许多方面让你的生活多姿多彩。",
           "words": []
         },
         {
@@ -1879,7 +2002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Start small, and you'll soon see how much brighter life can be.",
-          "zh": "从小事开始，你很快就会发现生活能变得多么明媚灿烂。",
+          "zh": "从小事开始，你很快就会发现生活可以变得明媚得多。",
           "words": [],
           "grammar": [
             {
@@ -2071,7 +2194,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "A: Great! I'm excited to make a difference.",
-          "zh": "A：太棒了！能为他们带来改变，我感到非常兴奋。",
+          "zh": "A：太棒了！能为他们带来改变，我很兴奋。",
           "words": [
             {
               "w": "make a difference",
@@ -2118,6 +2241,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the coming weekend 即将到来的周末"
             ]
+          },
+          "optionsZh": {
+            "A": "你这个周末有空吗？",
+            "B": "你愿意和我一起去吗？",
+            "C": "你知道它在哪里吗？",
+            "D": "我应该带一些零食吗？"
           }
         },
         {
@@ -2151,6 +2280,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "much too 太……（修饰形容词/副词）"
             ]
+          },
+          "optionsZh": {
+            "A": "我们什么时候见面？",
+            "B": "我们在那儿能做些什么来帮忙呢？",
+            "C": "它离这儿有多远？",
+            "D": "有多少人会去那儿？"
           }
         },
         {
@@ -2185,6 +2320,12 @@ window.JINAN_PAPERS.push({
               "homemade 自制的",
               "prepare 准备"
             ]
+          },
+          "optionsZh": {
+            "A": "我们能去参加聚会吗？",
+            "B": "你上额外的课程了吗？",
+            "C": "我们要准备什么特别的东西吗？",
+            "D": "你总是这么忙吗？"
           }
         },
         {
@@ -2219,6 +2360,12 @@ window.JINAN_PAPERS.push({
               "helper 帮手",
               "care 照顾；关怀"
             ]
+          },
+          "optionsZh": {
+            "A": "我可以叫上一些同学来帮我们吗？",
+            "B": "你会给他们买一些零食吗？",
+            "C": "我们需要先给敬老院打电话吗？",
+            "D": "给他们唱歌怎么样？"
           }
         },
         {
@@ -2252,6 +2399,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "make a difference 有影响；起重要作用"
             ]
+          },
+          "optionsZh": {
+            "A": "我们还应该准备些什么？",
+            "B": "我们什么时候、在哪里见面呢？",
+            "C": "他们为什么喜欢它？",
+            "D": "我们会在那儿待多久？"
           }
         }
       ]
@@ -2288,7 +2441,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 0,
           "en": "The question sounded [[51|simple]], so everyone got ready to answer right away.",
-          "zh": "这个问题听起来很简单，所以每个人都立刻准备好举手回答。",
+          "zh": "这个问题听起来很简单，所以每个人都准备好立刻回答。",
           "words": [
             {
               "w": "right away",
@@ -2329,13 +2482,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Soon, all the other students began to give similar answers.",
-          "zh": "很快，其他所有学生都纷纷给出了类似的答案。",
+          "zh": "很快，其他所有学生都开始给出类似的答案。",
           "words": []
         },
         {
           "para": 1,
           "en": "Finally, Mr. Smith gave a [[54|different]] answer to the question himself.",
-          "zh": "最后，史密斯先生自己给出了一个与众不同的回答。",
+          "zh": "最后，史密斯先生自己给出了一个不同的答案。",
           "words": []
         },
         {
@@ -2359,7 +2512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The class was quiet [[57|because]] no one gave this answer.",
-          "zh": "全班鸦雀无声，因为没人想到这个答案。",
+          "zh": "全班很安静，因为没人给出这个答案。",
           "words": []
         },
         {
@@ -2376,14 +2529,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "If our car has no brakes, how fast can we [[59|drive]] it?\"",
-          "zh": "如果汽车没有刹车，我们敢把车开多快呢？”",
+          "en": "If our car has no brakes, how fast can we [[59|drive]] it?",
+          "zh": "如果汽车没有刹车，我们能把车开多快呢？",
           "words": []
         },
         {
           "para": 1,
-          "en": "The brakes in our car give us [[60|courage]] to drive it faster and reach the place where we are going.",
-          "zh": "车里的刹车赋予了我们勇气，让我们敢把车开得更快并抵达目的地。",
+          "en": "The brakes in our car give us [[60|courage]] to drive it faster and reach the place where we are going.\"",
+          "zh": "车里的刹车赋予了我们勇气，让我们敢把车开得更快并抵达目的地。”",
           "words": [
             {
               "w": "courage",
@@ -2401,8 +2554,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mr. Smith smiled and went on saying, \"Similarly, there are many such brakes in our [[61|life]], which stop us.\"",
-          "zh": "史密斯先生微笑着继续说道：“同样，我们的生活中也有许多这样让我们停下脚步的‘刹车’。”",
+          "en": "Mr. Smith smiled and went on saying, \"Similarly, there are many such brakes in our [[61|life]], which stop us.",
+          "zh": "史密斯先生微笑着继续说道：“同样，我们的生活中也有许多这样让我们停下脚步的‘刹车’。",
           "words": [
             {
               "w": "similarly",
@@ -2452,7 +2605,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Should we be thankful for the 'brakes' in life or just see them as something that stops our work and study?\"",
-          "zh": "我们是应该感恩生活中的‘刹车’，还是只把它们看作阻碍工作与学习的绊脚石呢？”",
+          "zh": "我们是应该感恩生活中的‘刹车’，还是只把它们看作阻碍我们工作与学习的东西呢？”",
           "words": [
             {
               "w": "be thankful for",
@@ -2464,7 +2617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This short story gave the students a [[65|new]] way to look at life.",
-          "zh": "这则小故事给了学生们一种看待人生的全新视角。",
+          "zh": "这则小故事给了学生们一种看待生活的新方式。",
           "words": []
         }
       ],
@@ -2501,6 +2654,12 @@ window.JINAN_PAPERS.push({
               "simple 简单的",
               "right away 立刻；马上"
             ]
+          },
+          "optionsZh": {
+            "A": "简单的",
+            "B": "困难的",
+            "C": "无聊的",
+            "D": "奇怪的"
           }
         },
         {
@@ -2534,6 +2693,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "stand—stood 站立"
             ]
+          },
+          "optionsZh": {
+            "A": "吃（eat up 吃光）",
+            "B": "站（stand up 站起来）",
+            "C": "醒（wake up 醒来）",
+            "D": "成长（grow up 长大）"
           }
         },
         {
@@ -2568,6 +2733,12 @@ window.JINAN_PAPERS.push({
               "avoid 避免",
               "accident 事故"
             ]
+          },
+          "optionsZh": {
+            "A": "避免",
+            "B": "制造",
+            "C": "隐藏",
+            "D": "检查"
           }
         },
         {
@@ -2602,6 +2773,12 @@ window.JINAN_PAPERS.push({
               "similar 相似的",
               "different 不同的"
             ]
+          },
+          "optionsZh": {
+            "A": "错误的",
+            "B": "快速的",
+            "C": "礼貌的",
+            "D": "不同的"
           }
         },
         {
@@ -2635,6 +2812,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "serve 服务；端上"
             ]
+          },
+          "optionsZh": {
+            "A": "服务",
+            "B": "学习",
+            "C": "回答",
+            "D": "找到"
           }
         },
         {
@@ -2669,6 +2852,12 @@ window.JINAN_PAPERS.push({
               "surprise v. 使惊讶",
               "pleased 高兴的"
             ]
+          },
+          "optionsZh": {
+            "A": "使……担心",
+            "B": "使……吃惊",
+            "C": "使……高兴",
+            "D": "鼓励"
           }
         },
         {
@@ -2703,6 +2892,12 @@ window.JINAN_PAPERS.push({
               "unless 除非",
               "although 尽管"
             ]
+          },
+          "optionsZh": {
+            "A": "除非",
+            "B": "在……之前",
+            "C": "虽然",
+            "D": "因为"
           }
         },
         {
@@ -2738,6 +2933,12 @@ window.JINAN_PAPERS.push({
               "put off 推迟",
               "turn down 拒绝；调小"
             ]
+          },
+          "optionsZh": {
+            "A": "推迟它",
+            "B": "把它找出来",
+            "C": "仔细想一想它",
+            "D": "拒绝它"
           }
         },
         {
@@ -2771,6 +2972,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "repair 修理"
             ]
+          },
+          "optionsZh": {
+            "A": "清洗",
+            "B": "开（车）",
+            "C": "修理",
+            "D": "推"
           }
         },
         {
@@ -2804,6 +3011,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "courage n. 勇气"
             ]
+          },
+          "optionsZh": {
+            "A": "运气",
+            "B": "时间",
+            "C": "建议",
+            "D": "勇气"
           }
         },
         {
@@ -2837,6 +3050,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "similarly 同样地"
             ]
+          },
+          "optionsZh": {
+            "A": "汽车",
+            "B": "生活",
+            "C": "学校",
+            "D": "梦想"
           }
         },
         {
@@ -2870,6 +3089,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "step back 退后一步"
             ]
+          },
+          "optionsZh": {
+            "A": "停下来",
+            "B": "见面",
+            "C": "工作",
+            "D": "开车"
           }
         },
         {
@@ -2904,6 +3129,12 @@ window.JINAN_PAPERS.push({
               "move forward 向前迈进",
               "refuse 拒绝"
             ]
+          },
+          "optionsZh": {
+            "A": "跟随",
+            "B": "命令",
+            "C": "帮助",
+            "D": "拒绝"
           }
         },
         {
@@ -2938,6 +3169,12 @@ window.JINAN_PAPERS.push({
               "safely 安全地",
               "wisely 明智地"
             ]
+          },
+          "optionsZh": {
+            "A": "安全地",
+            "B": "安静地",
+            "C": "自由地",
+            "D": "明智地"
           }
         },
         {
@@ -2972,6 +3209,12 @@ window.JINAN_PAPERS.push({
               "be thankful for 感激……",
               "look at life 看待人生"
             ]
+          },
+          "optionsZh": {
+            "A": "愚蠢的",
+            "B": "严格的",
+            "C": "相同的",
+            "D": "新的"
           }
         }
       ]
@@ -2991,7 +3234,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 0,
           "en": "Health is the key to a happy life.",
-          "zh": "健康是幸福生活的钥匙。",
+          "zh": "健康是幸福生活的关键。",
           "words": []
         },
         {
@@ -3014,7 +3257,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 0,
           "en": "These [[67|illnesses]] can make us feel terrible and even miss school or work, [[68|so]] it's important to know how to stay healthy.",
-          "zh": "这些疾病会让我们感觉难受，甚至耽误上学或工作，因此懂得如何保持健康非常重要。",
+          "zh": "这些疾病会让我们感觉难受，甚至耽误上学或工作，因此懂得如何保持健康很重要。",
           "words": [
             {
               "w": "illness",
@@ -3062,7 +3305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It makes our bodies strong.",
-          "zh": "它能让我们的身体更强壮。",
+          "zh": "它能让我们的身体变得强壮。",
           "words": []
         },
         {
@@ -3104,7 +3347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The doctor may give us a check [[74|to find]] out the problem.",
-          "zh": "医生可能会给我们做检查以查明病因。",
+          "zh": "医生可能会给我们做检查以查明问题所在。",
           "words": [],
           "grammar": [
             {
@@ -3168,7 +3411,8 @@ window.JINAN_PAPERS.push({
               "suffer from 遭受……病痛",
               "flu season 流感季"
             ]
-          }
+          },
+          "stemZh": "但有时，我们在流感季节可能会______ (suffer) 感冒和发烧。"
         },
         {
           "id": "67",
@@ -3186,7 +3430,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "illness n. 疾病"
             ]
-          }
+          },
+          "stemZh": "这些______ (ill) 会让我们感觉难受，甚至耽误上学或工作……"
         },
         {
           "id": "68",
@@ -3204,7 +3449,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "miss school 缺课；耽误上学"
             ]
-          }
+          },
+          "stemZh": "这些疾病会让我们感觉难受，甚至耽误上学或工作，______懂得如何保持健康很重要。"
         },
         {
           "id": "69",
@@ -3222,7 +3468,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "avoid doing sth. 避免做某事"
             ]
-          }
+          },
+          "stemZh": "首先，我们应尽量避免______ (get) 病。"
         },
         {
           "id": "70",
@@ -3240,7 +3487,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "especially adv. 尤其；特别"
             ]
-          }
+          },
+          "stemZh": "我们可以通过勤洗手做到这一点，______ (especial) 是在饭前。"
         },
         {
           "id": "71",
@@ -3259,7 +3507,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "fourth 第四"
             ]
-          }
+          },
+          "stemZh": "______ (four)，睡好觉。"
         },
         {
           "id": "72",
@@ -3277,7 +3526,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "easily adv. 容易地"
             ]
-          }
+          },
+          "stemZh": "睡眠不好会让我们疲惫且______ (easy) 生病。"
         },
         {
           "id": "73",
@@ -3295,7 +3545,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in a panic 惊慌失措；陷入恐慌"
             ]
-          }
+          },
+          "stemZh": "如果我们真的生病了，不要______恐慌。"
         },
         {
           "id": "74",
@@ -3315,7 +3566,8 @@ window.JINAN_PAPERS.push({
               "find out 查明；弄清楚",
               "give sb. a check 给某人做检查"
             ]
-          }
+          },
+          "stemZh": "医生可能会给我们做检查______ (find) 问题所在。"
         },
         {
           "id": "75",
@@ -3334,7 +3586,8 @@ window.JINAN_PAPERS.push({
               "get better 康复；好转",
               "stay positive 保持乐观积极"
             ]
-          }
+          },
+          "stemZh": "愉悦的心境能帮我们更快______ (good) 起来。"
         }
       ]
     },
@@ -3370,7 +3623,8 @@ window.JINAN_PAPERS.push({
               "be up to 正在做；忙于",
               "do calligraphy 练书法"
             ]
-          }
+          },
+          "stemZh": "A：埃里克在忙什么？\nB：____________________________________________。"
         },
         {
           "id": "77",
@@ -3404,7 +3658,8 @@ window.JINAN_PAPERS.push({
               "fall down from 从……跌落",
               "hurt oneself 弄伤自己"
             ]
-          }
+          },
+          "stemZh": "A：你是怎么弄伤自己的？\nB：____________________________________________。"
         },
         {
           "id": "78",
@@ -3444,7 +3699,8 @@ window.JINAN_PAPERS.push({
               "face-to-face adj. 面对面的",
               "face to face adv. 面对面地"
             ]
-          }
+          },
+          "stemZh": "A：如果劳拉在家里遇到问题，她可以做什么？\nB：____________________________________________。"
         },
         {
           "id": "79",
@@ -3474,7 +3730,8 @@ window.JINAN_PAPERS.push({
               "see a dentist 看牙医",
               "get an X-ray 拍 X 光片"
             ]
-          }
+          },
+          "stemZh": "A：我牙疼。我应该怎么办？\nB：____________________________________________。"
         },
         {
           "id": "80",
@@ -3540,7 +3797,8 @@ window.JINAN_PAPERS.push({
               "square kilometre 平方公里",
               "in size 在面积/大小上"
             ]
-          }
+          },
+          "stemZh": "A：撒哈拉沙漠有多大？\nB：____________________________________________。"
         }
       ]
     },
@@ -3575,7 +3833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If you are planning a trip this summer vacation, Mingshui Ancient City is a must-visit place that will surely amaze you.",
-          "zh": "如果你正在计划这个暑假的旅行，明水古城是一处必游胜地，定会令你惊艳。",
+          "zh": "如果你正在计划这个暑假的旅行，明水古城是一处必游胜地，定会令你惊叹。",
           "words": [
             {
               "w": "must-visit",
@@ -3611,7 +3869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
-          "zh": "漫步在百脉泉与墨泉之畔，你可以聆听泉水欢快喷涌之声，即便在炎炎夏日也能倍感清凉。",
+          "zh": "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便在炎炎夏日也能感到清凉。",
           "words": [
             {
               "w": "bubbling",
@@ -3659,7 +3917,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "What's more, you can take a peaceful boat ride along the stone streets, taste delicious local snacks, and watch wonderful lantern shows at night.",
-          "zh": "此外，你还可以沿着青石街巷惬意乘船游览、品尝地道章丘美食，夜晚更能欣赏璀璨夺目的花灯秀。",
+          "zh": "此外，你还可以沿着石板街来一次宁静的乘船之旅，品尝美味的当地小吃，晚上还能观赏精彩的花灯秀。",
           "words": [
             {
               "w": "what's more",
@@ -3676,7 +3934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Come and visit Mingshui Ancient City this summer!",
-          "zh": "今年夏天，欢迎走进明水古城！",
+          "zh": "今年夏天，来游览明水古城吧！",
           "words": []
         },
         {
@@ -3700,7 +3958,14 @@ window.JINAN_PAPERS.push({
           "person": "第一/第二人称结合（My hometown... / You can...）",
           "tense": "以一般现在时为主，结尾热情邀约可用祈使句/一般将来时",
           "wordLimit": "120 词左右，严禁出现真实姓名和学校名称",
-          "score": ["第一档（21–25 分）：要点齐全，能正确表达自己的看法，句子通顺、有变化，书写工整，语法错误在 3 处以内，字数符合要求。", "第二档（16–20 分）：要点基本齐全，句子通顺、有变化，书写工整，语法错误 4–6 处，字数符合要求。", "第三档（11–15 分）：要点基本齐全，句子还算通顺，书写较工整，语法错误较多，字数基本符合。", "第四档（6–10 分）：要点不全，句子不够通顺，语法错误较多，字数不足。", "第五档（5 分以下）：明显漏掉要点，或者写了无关内容，错误多到影响理解。", "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"],
+          "score": [
+            "第一档（21–25 分）：要点齐全，能正确表达自己的看法，句子通顺、有变化，书写工整，语法错误在 3 处以内，字数符合要求。",
+            "第二档（16–20 分）：要点基本齐全，句子通顺、有变化，书写工整，语法错误 4–6 处，字数符合要求。",
+            "第三档（11–15 分）：要点基本齐全，句子还算通顺，书写较工整，语法错误较多，字数基本符合。",
+            "第四档（6–10 分）：要点不全，句子不够通顺，语法错误较多，字数不足。",
+            "第五档（5 分以下）：明显漏掉要点，或者写了无关内容，错误多到影响理解。",
+            "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"
+          ],
           "points": [
             "二选一明确锁定景区（切忌两处都写得蜻蜓点水）：明水古城（Mingshui Ancient City）或朱家峪景区（Zhujiayu Village）",
             "完整覆盖所选景区思维导图全部提示词：明水古城须写清【泉水】、【李清照故居】并自主拓展【……】（如摇橹船、古街美食、夜间花灯/打铁花等）；朱家峪须写清【历史悠久的村落】、【石头房子等】并自主拓展【……】（如古石桥古道、民俗文化与宁静田园风光等）",
@@ -3724,7 +3989,7 @@ window.JINAN_PAPERS.push({
         "keyVocab": [
           {
             "w": "be widely known as",
-            "zh": "广为人知地被称为……"
+            "zh": "被广泛称为……；素有……的美誉"
           },
           {
             "w": "a must-visit place",
@@ -3756,13 +4021,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
-            "zh": "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便炎夏也觉清凉。",
+            "zh": "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便在炎炎夏日也能感到清凉。",
             "pattern": "Doing..., you can... even on hot summer days",
             "note": "融听觉与触觉于一体，巧妙呼应“暑假旅游季”避暑纳凉卖点！"
           },
           {
             "en": "If you choose Zhujiayu Village: Built over 600 years ago, Zhujiayu Village is famous for its well-kept stone houses, stone roads and quiet bridges, which make visitors feel like stepping back into ancient times.",
-            "zh": "【选写朱家峪备用高分句】建于600多年前的朱家峪以保存完好的石头房子、石板路与古石桥闻名，令游客宛如穿越回古代。",
+            "zh": "【选写朱家峪备用高分句】建于600多年前的朱家峪以保存完好的石头房子、石板路与幽静的桥梁闻名，令游客宛如穿越回古代。",
             "pattern": "Built over... years ago, ... is famous for..., which make visitors feel like doing...",
             "note": "若考场选写朱家峪，可直接套用此句覆盖“历史悠久的村落 + 石头房子等”双核心要点！"
           }

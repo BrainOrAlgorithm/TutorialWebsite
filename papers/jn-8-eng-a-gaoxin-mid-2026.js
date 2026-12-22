@@ -4483,7 +4483,60 @@ window.JINAN_PAPERS.push({
               "elephant 大象",
               "sheep 绵羊"
             ]
-          }
+          },
+          "sit": {
+            "en": "Which animal is the heaviest",
+            "zh": "哪种动物最重",
+            "see": "图里有三种动物，下面写着体重：大象 5000 kg（千克），绵羊 50 kg，猴子 10 kg。大象最重。",
+            "ask": "空格后面给了三种动物：the elephant（大象）、the sheep（绵羊）、the monkey（猴子），是让 B 从里面选一个，所以用 Which（哪一个）来问。\n图里写的是体重，B 选了 The elephant（大象），所以 A 问的是“哪种动物最重”。",
+            "parts": [
+              [
+                "Which animal",
+                "哪种动物",
+                "给出几个让人选时，用 Which（哪一个）来问，后面接 animal（动物），就是“哪种动物”。"
+              ],
+              [
+                "is",
+                "",
+                "heavy（重的）是形容词，也就是说明人或东西怎么样的词，前面要有 is。中文说“最重”，不用把“是”说出来。"
+              ],
+              [
+                "the heaviest",
+                "最重",
+                "heavy 是“重的”。三种动物比，说“最重”，要用“最……”的形式：把 y 换成 i，再加 est，写成 heaviest，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Which is the heaviest",
+                "不写 animal，只用 Which（哪一个）也可以"
+              ],
+              [
+                "Which animal is the heaviest of the three",
+                "of the three 是“三个当中”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 heavier，它是“更重”，用来比两个，这里有三种动物；写成 heavyest，忘了把 y 换成 i。空格后面还有逗号和三种动物，所以这里不用写问号。",
+            "k": "三个里面选一个：Which + 名词 + is the + 表示“最……”的形容词, A, B, or C?",
+            "w": [
+              [
+                "heavy",
+                "adj.",
+                "重的"
+              ],
+              [
+                "which",
+                "pron. & adj.",
+                "哪一个；哪些"
+              ],
+              [
+                "sheep",
+                "n.",
+                "绵羊（一只和多只都写成 sheep）"
+              ]
+            ]
+          },
+          "stemZh": "A：______，大象、绵羊还是猴子？\nB：大象。"
         },
         {
           "id": "77",
@@ -4535,7 +4588,8 @@ window.JINAN_PAPERS.push({
             "Could you please put up the pictures?",
             "Could you please put up the photos?",
             "Could I put up the pictures?",
-            "Could I put up the photos?"
+            "Could I put up the photos?",
+            "Could you please hang the photos on the wall?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉请求/许可句型（Could you please / Could I hang up...?）",
@@ -4547,7 +4601,70 @@ window.JINAN_PAPERS.push({
               "hang up photos 挂照片",
               "of course 当然"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please hang up the photos?",
+            "zh": "请你把照片挂起来，可以吗？",
+            "see": "图里有一个孩子，正在把一个相框挂到墙上。墙上已经挂了好几个相框。",
+            "ask": "B 回答 Of course（当然可以），说明 A 在请 B 做一件事，B 答应了。看图可以知道，这件事是挂照片。\n客气地请别人做事，用 Could you please … ? 来问。",
+            "parts": [
+              [
+                "Could",
+                "可以吗",
+                "Could you … ? 是“你可以……吗”，用来客气地请人帮忙。用 Could 比用 Can 更客气，这里说的不是过去的事。"
+              ],
+              [
+                "you",
+                "你",
+                "请对方做事，用 you（你）。问句里 Could 放在 you 前面。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 和动词中间，说话更客气。不写也对。"
+              ],
+              [
+                "hang up",
+                "挂起来",
+                "hang 是“挂”，hang up 是“把……挂起来”。前面有 Could you please，所以 hang 用原形。"
+              ],
+              [
+                "the photos",
+                "把照片",
+                "photo 是“照片”。图里的照片不止一张，所以加 s，写成 photos。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you hang up the pictures?",
+                "pictures 是“图画；照片”，也符合图"
+              ],
+              [
+                "Can you hang up the photo?",
+                "用 Can 也对；只说正在挂的那一张，photo 不加 s"
+              ]
+            ],
+            "e": "不要写成 photoes，photo（照片）变成不止一张时，只加 s。也不要写成 Could you please hanging up，please（请）后面用动词原形 hang（挂）。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "hang up",
+                "phr.",
+                "把……挂起来"
+              ],
+              [
+                "photo",
+                "n.",
+                "照片（复数 photos）"
+              ],
+              [
+                "of course",
+                "phr.",
+                "当然"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：当然可以。"
         },
         {
           "id": "78",
@@ -4574,7 +4691,55 @@ window.JINAN_PAPERS.push({
               "sweep the floor 扫地",
               "sweep → swept（过去式）"
             ]
-          }
+          },
+          "sit": {
+            "en": "He swept the floor.",
+            "zh": "他扫了地。",
+            "see": "图里有一个男孩，双手拿着扫帚在扫地。地上有一些垃圾，旁边放着簸箕。",
+            "ask": "A 问 What did Jim do yesterday?（Jim 昨天做了什么？）B 要说出 Jim 做的一件事，看图可以知道是扫地。\nA 用了 did 和 yesterday（昨天），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Jim。Jim 是男孩，所以用 He。"
+              ],
+              [
+                "swept",
+                "扫了",
+                "sweep 是“扫”，过去式是 swept，这个词要单独记，不能加 ed。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面；地板”。sweep the floor 是“扫地”，floor 前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Jim swept the floor yesterday.",
+                "不用 He，直接写名字，再加上 yesterday（昨天）"
+              ],
+              [
+                "He cleaned the floor.",
+                "clean 是“打扫；弄干净”，过去式加 ed，写成 cleaned"
+              ]
+            ],
+            "e": "不要写成 He sweeped the floor。sweep（扫）的过去式是 swept。也不要写成 He sweeps the floor，A 问的是昨天的事。",
+            "k": "回答过去做了什么：主语 + 动词的过去式 + 其他",
+            "w": [
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "sweep",
+                "v.",
+                "扫（过去式 swept）"
+              ]
+            ]
+          },
+          "stemZh": "A：Jim 昨天做了什么？\nB：______"
         },
         {
           "id": "79",
@@ -4595,7 +4760,10 @@ window.JINAN_PAPERS.push({
             "We need to cut up the carrots.",
             "We need to cut them up.",
             "You should cut up the carrots.",
-            "You should cut them up."
+            "You should cut them up.",
+            "We should cut the carrots.",
+            "We should cut the carrots into pieces.",
+            "We should cut them into pieces."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 烹饪指令与动副短语（cut up）",
@@ -4607,7 +4775,65 @@ window.JINAN_PAPERS.push({
               "cut up 切碎",
               "do with 处理；处置"
             ]
-          }
+          },
+          "sit": {
+            "en": "We should cut up the carrots.",
+            "zh": "我们应该把胡萝卜切碎。",
+            "see": "图里有一个女孩，面前是一块大案板，她正在案板上切菜。案板上的东西印得不太清楚，A 句里说了是 carrots（胡萝卜）。",
+            "ask": "A 问 What should we do with the carrots?（我们应该怎么处理这些胡萝卜？）看图可以知道，要把胡萝卜切碎。\nA 用了 should we（我们应该），所以 B 用 We should（我们应该）来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），回答时也用 We 开头。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，后面的动词用原形。"
+              ],
+              [
+                "cut up",
+                "切碎",
+                "cut 是“切”，cut up 是“切碎；切成小块”。前面有 should，所以 cut 用原形。"
+              ],
+              [
+                "the carrots",
+                "把胡萝卜",
+                "carrot 是“胡萝卜”，不止一根，所以加 s。说的就是 A 句里的那些胡萝卜，所以用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "We should cut them up.",
+                "them（它们）代替 the carrots（胡萝卜）。用 them 时，要放在 cut 和 up 中间"
+              ],
+              [
+                "Cut up the carrots.",
+                "直接用动词原形开头，告诉对方怎么做"
+              ]
+            ],
+            "e": "不要写成 We should cut up them。用 them（它们）时，只能放在 cut 和 up 中间，写成 cut them up。也不要写成 should cutting，should（应该）后面用动词原形。",
+            "k": "说应该怎么做：主语 + should + 动词原形 + 其他",
+            "w": [
+              [
+                "cut up",
+                "phr.",
+                "切碎；切成小块"
+              ],
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ],
+              [
+                "should",
+                "modal v.",
+                "应该"
+              ]
+            ]
+          },
+          "stemZh": "A：我们应该怎么处理这些胡萝卜？\nB：______"
         },
         {
           "id": "80",
@@ -4661,7 +4887,65 @@ window.JINAN_PAPERS.push({
               "running race 赛跑",
               "run faster than 比……跑得快"
             ]
-          }
+          },
+          "sit": {
+            "en": "Sam runs faster than Tom.",
+            "zh": "Sam 跑得比 Tom 快。",
+            "see": "图里有两个男孩在赛跑，都朝左边跑。Sam 在前面，Tom 在后面。",
+            "ask": "A 问 Is Tom the winner of the running race?（Tom 是赛跑的冠军吗？）B 说 No, he isn't（不，他不是），空格要接着说明原因。\n看图可以知道，Sam 跑在 Tom 前面，所以写“Sam 跑得比 Tom 快”。两个人比，用比较级，也就是“更……”的形式，后面接 than（比）。\nA 用的是 Is，说的是现在的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "Sam",
+                "Sam",
+                "跑得更快的是 Sam，所以用 Sam 开头。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。主语 Sam 只有一个人，用一般现在时，run 后面要加 s。"
+              ],
+              [
+                "faster",
+                "快",
+                "fast 是“快”。两个人比，在后面加 er，写成 faster，意思是“更快”。"
+              ],
+              [
+                "than Tom",
+                "比 Tom",
+                "than 是“比”，后面写被比的人。英文里“比某人”放在句子后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Sam is the winner.",
+                "直接说 Sam 是冠军，winner 是“获胜的人”"
+              ],
+              [
+                "Sam ran faster than Tom.",
+                "ran 是 run（跑）的过去式，说的是已经跑完的那场比赛"
+              ]
+            ],
+            "e": "不要写成 Tom runs faster than Sam。B 已经说 Tom 不是冠军，跑得快的是 Sam。也不要写成 more faster，faster 已经是“更快”，前面不用再加 more。",
+            "k": "比谁做得更……：A + 动词 + 比较级（“更……”的形式） + than + B",
+            "w": [
+              [
+                "winner",
+                "n.",
+                "获胜的人；冠军"
+              ],
+              [
+                "fast",
+                "adv.",
+                "快地；快"
+              ],
+              [
+                "running race",
+                "phr.",
+                "赛跑"
+              ]
+            ]
+          },
+          "stemZh": "A：Tom 是赛跑的冠军吗？\nB：不，他不是。______。"
         }
       ]
     },

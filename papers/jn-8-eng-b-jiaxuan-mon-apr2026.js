@@ -5565,7 +5565,6 @@ window.JINAN_PAPERS.push({
           "answer": "I play the flute to relax.",
           "accept": [
             "I play the flute to relax.",
-            "I play the flute to relax myself.",
             "I play the flute in order to relax.",
             "I play the flute for relaxation.",
             "I relax by playing the flute."

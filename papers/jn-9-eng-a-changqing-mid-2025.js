@@ -4281,7 +4281,8 @@ window.JINAN_PAPERS.push({
               "folk art form 民间艺术形式",
               "perform v. 表演"
             ]
-          }
+          },
+          "stemZh": "它可以由一群人______单独一个人表演。"
         },
         {
           "id": "47",
@@ -4300,7 +4301,8 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "musical instrument 乐器"
             ]
-          }
+          },
+          "stemZh": "表演者手里拿着一副或两副竹制拍板——一种______ (tradition) 中国乐器，用当地的方言讲故事。"
         },
         {
           "id": "48",
@@ -4319,7 +4321,8 @@ window.JINAN_PAPERS.push({
               "by doing sth. 通过做某事",
               "follower 粉丝；关注者"
             ]
-          }
+          },
+          "stemZh": "最近，Liu Jiming 和 Wan Yifu 通过______ (use) 快板制作并分享了三个短视频。"
         },
         {
           "id": "49",
@@ -4338,7 +4341,8 @@ window.JINAN_PAPERS.push({
               "awareness 意识",
               "drunken driving 酒驾"
             ]
-          }
+          },
+          "stemZh": "______ (they) 一些作品是关于醉酒驾驶的危险和食品安全的。"
         },
         {
           "id": "50",
@@ -4357,7 +4361,8 @@ window.JINAN_PAPERS.push({
               "show respect to 向……表达敬意",
               "make contributions 做出贡献"
             ]
-          }
+          },
+          "stemZh": "他们还写______ (story)，向作出贡献的人表示敬意，比如交通警察。"
         },
         {
           "id": "51",
@@ -4375,7 +4380,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "without difficulty 毫不费力地"
             ]
-          }
+          },
+          "stemZh": "据 Liu 和 Wan 说，人们可以毫无困难地______ (understand) 快板作品。"
         },
         {
           "id": "52",
@@ -4393,7 +4399,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be close to 贴近；接近"
             ]
-          }
+          },
+          "stemZh": "快板作品中讲的故事贴近人们的日常生活。"
         },
         {
           "id": "53",
@@ -4412,7 +4419,8 @@ window.JINAN_PAPERS.push({
               "begin to do sth. 开始做某事",
               "art form 艺术形式"
             ]
-          }
+          },
+          "stemZh": "年轻人和老年人都开始______ (know) 这种艺术形式的美。"
         },
         {
           "id": "54",
@@ -4431,7 +4439,8 @@ window.JINAN_PAPERS.push({
               "richness 丰富性；多彩内涵",
               "share something in common 有共同之处"
             ]
-          }
+          },
+          "stemZh": "它们都展现了中国传统文化的美和丰富，所以应该让更多的人知道它们，让它们走进更多的地区。"
         },
         {
           "id": "55",
@@ -4451,7 +4460,8 @@ window.JINAN_PAPERS.push({
               "play an active role 发挥积极作用",
               "be alive with the times 与时俱进焕发生机"
             ]
-          }
+          },
+          "stemZh": "______ (luck)，通过互联网，像 Liu 和 Wan 这样继续分享快板作品的新表演者正在发挥积极的作用。"
         }
       ],
       "translation": [

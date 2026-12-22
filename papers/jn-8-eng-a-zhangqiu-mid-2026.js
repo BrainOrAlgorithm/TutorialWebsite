@@ -4617,7 +4617,9 @@ window.JINAN_PAPERS.push({
             "Yes, I went to the Great Wall.",
             "Yes, I visited the Great Wall.",
             "Yes, I went to the Great Wall on my holiday.",
-            "Yes, I visited the Great Wall on my holiday."
+            "Yes, I visited the Great Wall on my holiday.",
+            "I went to the Great Wall during my holiday.",
+            "I went to visit the Great Wall."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时（假期游览名胜）",
@@ -4629,7 +4631,60 @@ window.JINAN_PAPERS.push({
               "the Great Wall 长城",
               "on one's holiday 在某人假期期间"
             ]
-          }
+          },
+          "sit": {
+            "en": "I went to the Great Wall.",
+            "zh": "我去了长城。",
+            "see": "图里是连绵的山，山上有一道长长的城墙和城楼，是长城。",
+            "ask": "A 问 Jim（吉姆）假期有没有去什么有意思的地方。B 已经说了 Yes（是的），空格要接着说去了哪里。看图可以知道是长城。\nA 用了 did，说的是过去的事，所以 B 的动词要用过去式（说过去的事时，动词要变成的形式）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。表示“我”的 I 放在哪里都要大写。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go（去）的过去式是 went，这个词要单独记。后面接地点时要加 to：go to + 地点，是“去某地”。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "长城的英文名字就是 the Great Wall。前面要有 the，Great 和 Wall 的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "I visited the Great Wall.",
+                "visited 是 visit（参观）的过去式，后面直接接地点，不加 to"
+              ],
+              [
+                "I went to the Great Wall on my holiday.",
+                "加上 on my holiday（在我的假期里），说得更完整"
+              ]
+            ],
+            "e": "不要写成 I go to the Great Wall。假期已经过去了，要用过去式 went。用 went 时不要漏掉 to；用 visited 时，后面又不能加 to。",
+            "k": "说过去去了哪里：主语 + went to + 地点",
+            "w": [
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ],
+              [
+                "go to",
+                "phr.",
+                "去（某地）"
+              ],
+              [
+                "interesting",
+                "adj.",
+                "有意思的"
+              ]
+            ]
+          },
+          "stemZh": "A：吉姆，你假期去了什么有意思的地方吗？\nB：是的，______"
         },
         {
           "id": "77",
@@ -4654,7 +4709,9 @@ window.JINAN_PAPERS.push({
             "Would you please take out the rubbish?",
             "Would you please take out the trash?",
             "Please take out the rubbish.",
-            "Please take out the trash."
+            "Please take out the trash.",
+            "Could you please take the rubbish out?",
+            "Could you take the rubbish out?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 礼貌请求做家务（Could you please...?）",
@@ -4666,7 +4723,70 @@ window.JINAN_PAPERS.push({
               "take out the rubbish 倒垃圾",
               "at once 立刻；马上"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please take out the rubbish?",
+            "zh": "请你把垃圾拿出去，可以吗？",
+            "see": "图里有一个男孩，手里提着一袋垃圾，旁边是一个垃圾桶。",
+            "ask": "B 回答 OK, Mum. I will do it at once.（好的，妈妈。我马上就去做。）说明 A 是妈妈，她在请孩子做一件事。\n看图可以知道，这件事是把垃圾拿出去倒掉。\n客气地请人做事，用 Could you please + 动词原形（动词原来的样子，不加任何东西）。",
+            "parts": [
+              [
+                "Could",
+                "可以",
+                "could 在这里不是说过去的事，而是“可以……吗”，比 can 更客气。问句里把它放在最前面。"
+              ],
+              [
+                "you",
+                "你",
+                "妈妈对孩子说话，用 you（你）。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 后面，语气更客气。"
+              ],
+              [
+                "take out",
+                "拿出去",
+                "take 是“拿”，out 是“出去”，合起来是“拿出去”。前面有 Could you，所以 take 用原形。"
+              ],
+              [
+                "the rubbish",
+                "垃圾",
+                "rubbish 是“垃圾”，不能一个一个数，后面不加 s。说的是家里的那袋垃圾，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you please take out the rubbish?",
+                "用 can 也对，只是没有 could 那么客气"
+              ],
+              [
+                "Could you please take out the trash?",
+                "trash 也是“垃圾”，是美国人常用的说法"
+              ]
+            ],
+            "e": "不要写成 Could you please to take out the rubbish? Could you please 后面直接接动词原形，不加 to。也不要漏掉 out，take the rubbish 只是“拿垃圾”，没有“拿出去”的意思。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "take out",
+                "phr.",
+                "把……拿出去"
+              ],
+              [
+                "rubbish",
+                "n.",
+                "垃圾"
+              ],
+              [
+                "at once",
+                "phr.",
+                "马上；立刻"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：好的，妈妈。我马上就去做。"
         },
         {
           "id": "78",
@@ -4687,7 +4807,11 @@ window.JINAN_PAPERS.push({
             "No, she isn't. She is shorter than Bob.",
             "No, she isn't. Amy is shorter than Bob.",
             "No, she isn't. Bob is taller than Amy.",
-            "No, she isn't. Bob is taller than her."
+            "No, she isn't. Bob is taller than her.",
+            "She is shorter than him.",
+            "She's shorter than him.",
+            "She isn't so tall as Bob.",
+            "She is not so tall as Bob."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 形容词比较级（shorter than / taller than）",
@@ -4699,7 +4823,65 @@ window.JINAN_PAPERS.push({
               "as tall as 和……一样高",
               "shorter than 比……矮"
             ]
-          }
+          },
+          "sit": {
+            "en": "She is shorter than Bob.",
+            "zh": "她比鲍勃矮。",
+            "see": "图里左边是鲍勃，右边是埃米，中间有一根竖着的柱子。鲍勃高，埃米矮。",
+            "ask": "A 问 Is Amy as tall as Bob?（埃米和鲍勃一样高吗？）B 已经说了 No, she isn't（不，不一样高），空格要接着说谁高谁矮。\n看图可以知道，埃米比鲍勃矮。\nA 用的是 is，说的是现在的情况，所以 B 也用 is。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）指 Amy（埃米）。"
+              ],
+              [
+                "is",
+                "",
+                "shorter（更矮的）是形容词（说人或东西什么样的词），不是动词，所以前面要有 is。中文里不用说出来。"
+              ],
+              [
+                "shorter",
+                "矮",
+                "short 是“矮的”。两个人比，要说“更矮”，就在后面加 er，写成 shorter。"
+              ],
+              [
+                "than Bob",
+                "比鲍勃",
+                "than 是“比”，后面写拿来比的那个人。"
+              ]
+            ],
+            "also": [
+              [
+                "Bob is taller than Amy.",
+                "换成鲍勃开头，taller 是“更高的”"
+              ],
+              [
+                "She isn't as tall as Bob.",
+                "not as tall as 是“没有……高”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She is short than Bob，忘了加 er；写成 She is more shorter than Bob，多了 more。short 加了 er 就是“更矮”，前面不能再加 more。",
+            "k": "两个人比：A + is + 形容词加 er + than + B（short、tall 这样的短词才加 er）",
+            "w": [
+              [
+                "short",
+                "adj.",
+                "矮的；短的"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "as tall as",
+                "phr.",
+                "和……一样高"
+              ]
+            ]
+          },
+          "stemZh": "A：埃米和鲍勃一样高吗？\nB：不，不一样高。______"
         },
         {
           "id": "79",
@@ -4742,7 +4924,65 @@ window.JINAN_PAPERS.push({
               "weigh as much as 重达……",
               "on earth 在地球上"
             ]
-          }
+          },
+          "sit": {
+            "en": "It's the largest animal in the world.",
+            "zh": "它是世界上最大的动物。",
+            "see": "图里是一头鲸，也就是 A 说的蓝鲸。",
+            "ask": "A 问 What's amazing about the blue whale?（蓝鲸有什么令人惊奇的地方？）空格要说出它特别在哪里。\nB 后面说 It can weigh as much as 200 tons（它可以重达 200 吨），说明它特别大，所以写“它是世界上最大的动物”。\n说的是一直都这样的事实，用一般现在时（说事实和平时情况用的形式），所以用 is。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）指 the blue whale（蓝鲸）。"
+              ],
+              [
+                "the largest",
+                "最大的",
+                "large 是“大的”。和所有的动物比，要说“最大的”，在后面加 est。large 本来就有 e，只加 st，写成 largest。“最……的”前面要加 the。"
+              ],
+              [
+                "animal",
+                "动物",
+                "animal 是“动物”。It 说的是蓝鲸这一种动物，所以 animal 不加 s。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”，说明是在多大的范围里比。"
+              ]
+            ],
+            "also": [
+              [
+                "It's the biggest animal in the world.",
+                "big 变成“最大的”，要多写一个 g，再加 est"
+              ],
+              [
+                "It's the heaviest animal in the world.",
+                "heaviest 是“最重的”，由 heavy（重的）把 y 改成 i 再加 est 得来，和后面说的 200 吨也对得上"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 It's largest animal；写成 the most large。large 是很短的词，变成“最大的”直接加 st，不能用 most。",
+            "k": "说最怎么样：主语 + is + the + 形容词加 est + 名词 + in the world（large、big 这样的短词才加 est）",
+            "w": [
+              [
+                "large",
+                "adj.",
+                "大的"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ],
+              [
+                "weigh",
+                "v.",
+                "重（多少）；称重量"
+              ]
+            ]
+          },
+          "stemZh": "A：蓝鲸有什么令人惊奇的地方？\nB：______ 它可以重达 200 吨。"
         },
         {
           "id": "80",
@@ -4782,7 +5022,8 @@ window.JINAN_PAPERS.push({
             "How wonderful the cake is!",
             "How wonderful the cake is",
             "How delicious the cake is!",
-            "How delicious the cake is"
+            "How delicious the cake is",
+            "What a pretty cake!"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 感叹句（What a + adj. + n. / How + adj. + the n. + is!）",
@@ -4794,7 +5035,55 @@ window.JINAN_PAPERS.push({
               "make sth. for sb. 为某人制作某物",
               "I'm glad you like it. 很高兴你喜欢它。"
             ]
-          }
+          },
+          "sit": {
+            "en": "What a beautiful cake!",
+            "zh": "多么漂亮的蛋糕啊！",
+            "see": "图里是一个大蛋糕，上面有很多装饰。",
+            "ask": "空格后面是感叹号，A 接着说 Thank you for making it for me（谢谢你为我做了它）。it（它）指图里的蛋糕。\nB 说 I'm glad you like it（你喜欢它，我很高兴），说明 A 在夸这个蛋糕。\n夸一样东西，用感叹句（表示赞叹的句子）：What a + 形容词 + 名词。形容词是说人或东西什么样的词。",
+            "parts": [
+              [
+                "What a",
+                "多么",
+                "What 放在句子最前面，表示“多么……”。cake 是一个蛋糕，所以要加 a。"
+              ],
+              [
+                "beautiful",
+                "漂亮的",
+                "beautiful 是“漂亮的”，放在 cake 前面，说明是什么样的蛋糕。它开头的音不是元音，所以前面用 a，不用 an。"
+              ],
+              [
+                "cake",
+                "蛋糕",
+                "cake 是“蛋糕”，就是被夸的东西。"
+              ]
+            ],
+            "also": [
+              [
+                "What a beautiful cake it is!",
+                "后面加上 it is，意思一样"
+              ],
+              [
+                "What a nice cake!",
+                "nice 是“好的；好看的”，更简单"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 What beautiful cake；把 What 换成 How，写成 How a beautiful cake。用 How 时，后面直接接形容词，再写“什么东西 + is”：How beautiful the cake is!（这个蛋糕多漂亮啊！）",
+            "k": "夸一样东西：What a + 形容词 + 名词!",
+            "w": [
+              [
+                "beautiful",
+                "adj.",
+                "漂亮的；美丽的"
+              ],
+              [
+                "glad",
+                "adj.",
+                "高兴的"
+              ]
+            ]
+          },
+          "stemZh": "A：______！谢谢你为我做了它。\nB：你喜欢它，我很高兴。"
         }
       ]
     },

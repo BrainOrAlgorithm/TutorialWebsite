@@ -4128,7 +4128,8 @@ window.JINAN_PAPERS.push({
               "talent show 才艺表演",
               "lose oneself in 沉浸于"
             ]
-          }
+          },
+          "stemZh": "伊桑决定______ (join)，但很快他就开始担心。"
         },
         {
           "id": "67",
@@ -4148,7 +4149,8 @@ window.JINAN_PAPERS.push({
               "compare... with... 把……与……比较",
               "weigh on 压在……心头"
             ]
-          }
+          },
+          "stemZh": "他把自己______其他乐手作比较，并开始怀疑自己的技巧。"
         },
         {
           "id": "68",
@@ -4168,11 +4170,12 @@ window.JINAN_PAPERS.push({
               "troubled adj. 苦恼的；忧虑的",
               "self-doubt 自我怀疑"
             ]
-          }
+          },
+          "stemZh": "伊桑的爷爷注意到伊桑______ (trouble)。"
         },
         {
           "id": "69",
-          "stem": "\"I once dreamed of being a painter, ______ self-doubt held me back,\" he said,",
+          "stem": "\"I once dreamed of being a painter, ______ self-doubt held me back,\" he said, \"I went to see (70) ______ old artist, who told me to paint a picture in front of a crowd.",
           "answer": "but",
           "accept": [
             "but"
@@ -4187,11 +4190,12 @@ window.JINAN_PAPERS.push({
               "hold sb. back 阻碍某人前进",
               "dream of 梦想"
             ]
-          }
+          },
+          "stemZh": "“我曾经梦想成为一名画家，______自我怀疑阻碍了我，”他说，“我去见了（70）______老艺术家，他让我在一群人面前画一幅画。"
         },
         {
           "id": "70",
-          "stem": "\"I went to see ______ old artist, who told me to paint a picture in front of a crowd.",
+          "stem": "\"I once dreamed of being a painter, (69) ______ self-doubt held me back,\" he said, \"I went to see ______ old artist, who told me to paint a picture in front of a crowd.",
           "answer": "an",
           "accept": [
             "an"
@@ -4206,7 +4210,8 @@ window.JINAN_PAPERS.push({
               "artist 艺术家",
               "in front of a crowd 在众人面前"
             ]
-          }
+          },
+          "stemZh": "“我曾经梦想成为一名画家，（69）______自我怀疑阻碍了我，”他说，“我去见了______老艺术家，他让我在一群人面前画一幅画。"
         },
         {
           "id": "71",
@@ -4224,7 +4229,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "worry about 担心"
             ]
-          }
+          },
+          "stemZh": "那位艺术家微笑着说：“不要担心别人想______。"
         },
         {
           "id": "72",
@@ -4243,7 +4249,8 @@ window.JINAN_PAPERS.push({
               "come from 源于；来自",
               "take shape 成形"
             ]
-          }
+          },
+          "stemZh": "真正的美______ (come) 自真实，而不是来自完美。”"
         },
         {
           "id": "73",
@@ -4262,7 +4269,8 @@ window.JINAN_PAPERS.push({
               "stage 舞台",
               "like never before 前所未有地"
             ]
-          }
+          },
+          "stemZh": "受到爷爷的故事启发，伊桑______ (brave) 走上舞台，以从来没有过的状态弹奏起来。"
         },
         {
           "id": "74",
@@ -4281,7 +4289,8 @@ window.JINAN_PAPERS.push({
               "feel like 感觉像",
               "winner 获胜者；赢家"
             ]
-          }
+          },
+          "stemZh": "伊桑没有在才艺表演中获胜，但他觉得自己像一个______ (win)。"
         },
         {
           "id": "75",
@@ -4300,7 +4309,8 @@ window.JINAN_PAPERS.push({
               "prize 奖品",
               "journey 旅程"
             ]
-          }
+          },
+          "stemZh": "真正的奖品是旅程______ (it)。"
         }
       ],
       "translation": [

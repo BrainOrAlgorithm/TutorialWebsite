@@ -6116,7 +6116,6 @@ window.JINAN_PAPERS.push({
           "answer": "Teamwork is the key to a successful rescue.",
           "accept": [
             "Teamwork is the key to a successful rescue.",
-            "Team work is the key to a successful rescue.",
             "Teamwork is key to a successful rescue.",
             "Teamwork is the key to successful rescue.",
             "Teamwork is the key to successful rescues.",

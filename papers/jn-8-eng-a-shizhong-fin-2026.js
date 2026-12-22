@@ -7171,7 +7171,64 @@ window.JINAN_PAPERS.push({
               "be good at 擅长"
             ]
           },
-          "stemZh": "A：______？\nB：是的。Emma 擅长跑步。"
+          "stemZh": "A：______？\nB：是的。Emma 擅长跑步。",
+          "sit": {
+            "en": "Does Emma run faster than Ella?",
+            "zh": "Emma 跑得比 Ella 快吗？",
+            "see": "图里有两个女孩在跑步，Emma 跑在前面，Ella 跑在后面。",
+            "ask": "B 先回答 Yes（是的），说明 A 问的是“是不是”。B 又说 Emma is good at running（Emma 擅长跑步），说的是跑步。\n图里 Emma 跑在 Ella 前面，所以 A 问的是“Emma 跑得比 Ella 快吗”。\n两个人比，用比较级，也就是“更……”的形式，后面接 than（比）。",
+            "parts": [
+              [
+                "Does Emma",
+                "Emma",
+                "问平时的情况，用一般现在时。主语 Emma 只有一个人，所以把 Does 放在最前面，表示“……吗”。"
+              ],
+              [
+                "run",
+                "跑得",
+                "run 是“跑”。前面已经有 Does，所以 run 用原形，不加 s。"
+              ],
+              [
+                "faster",
+                "快",
+                "fast 是“快”。两个人比，在后面加 er，写成 faster，意思是“更快”。"
+              ],
+              [
+                "than Ella",
+                "比 Ella",
+                "than 是“比”，后面写被比的人。"
+              ]
+            ],
+            "also": [
+              [
+                "Is Emma faster than Ella?",
+                "不用 run，直接问 Emma 是不是更快，这时用 Is 开头"
+              ],
+              [
+                "Is Emma better at running than Ella?",
+                "be good at 是“擅长”，good 的比较级是 better，意思是“更擅长跑步”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Does Emma runs，有了 Does，run（跑）就不加 s；写成 Is Emma run faster，Is 后面不能直接用 run。",
+            "k": "问谁做得更……：Does + A + 动词原形 + 比较级（“更……”的形式） + than + B?",
+            "w": [
+              [
+                "fast",
+                "adv.",
+                "快地；快"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "be good at",
+                "phr.",
+                "擅长……"
+              ]
+            ]
+          }
         },
         {
           "id": "82",
@@ -7180,7 +7237,6 @@ window.JINAN_PAPERS.push({
           "accept": [
             "He wants to be an athlete.",
             "He wants to be a sportsman.",
-            "He wants to be a sports man.",
             "He wants to be a champion.",
             "He wants to become an athlete.",
             "He wants to become a sportsman.",
@@ -7207,7 +7263,59 @@ window.JINAN_PAPERS.push({
               "grow up 长大"
             ]
           },
-          "stemZh": "A：Li Wei 长大后想当什么？\nB：______。"
+          "stemZh": "A：Li Wei 长大后想当什么？\nB：______。",
+          "sit": {
+            "en": "He wants to be an athlete.",
+            "zh": "他想当运动员。",
+            "see": "图里有一个穿着运动背心的年轻人，面带微笑，手里拿着挂在脖子上的奖牌。",
+            "ask": "A 问 What does Li Wei want to be when he grows up?（Li Wei 长大后想当什么？）B 要说出一种职业。看运动背心和奖牌可以知道是运动员。\nA 用的是 does … want，说的是现在的想法，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Li Wei。A 句里也用 he 来指 Li Wei。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to be 是“想成为；想当”，后面接职业。主语 He 只有一个人，所以 want 后面要加 s，写成 wants。to 后面的 be 用原形。"
+              ],
+              [
+                "an athlete",
+                "运动员",
+                "athlete 是“运动员”。它的读音以元音开头，所以前面用 an，不用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He wants to be a sportsman.",
+                "sportsman 也是“运动员”，前面用 a"
+              ],
+              [
+                "He wants to become a champion.",
+                "become 是“成为”，champion 是“冠军”，图里有奖牌，也说得通"
+              ]
+            ],
+            "e": "常见的错有两个：写成 a athlete，athlete（运动员）前面要用 an；忘了给 want（想要）加 s。",
+            "k": "说想当什么：主语 + want(s) to be + a / an + 职业",
+            "w": [
+              [
+                "athlete",
+                "n.",
+                "运动员"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为；想当"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "id": "83",
@@ -7235,7 +7343,64 @@ window.JINAN_PAPERS.push({
               "milk n. 牛奶"
             ]
           },
-          "stemZh": "A：______？\nB：我们需要半杯。"
+          "stemZh": "A：______？\nB：我们需要半杯。",
+          "sit": {
+            "en": "How much milk do we need?",
+            "zh": "我们需要多少牛奶？",
+            "see": "图里有一盒牛奶，盒子上画着一头奶牛。旁边有一个杯子，里面倒了一些牛奶。",
+            "ask": "B 回答 We need half a cup of it（我们需要半杯）。half a cup（半杯）是一个量，所以 A 问的是“需要多少”。it（它）指图里的牛奶。\n牛奶不能一个一个数，问“多少”用 How much。\nB 用了 need（需要），说的是现在的情况，用一般现在时，所以 A 用 do 来问。",
+            "parts": [
+              [
+                "How much",
+                "多少",
+                "问不能一个一个数的东西有多少，用 How much。能数的东西才用 How many。"
+              ],
+              [
+                "milk",
+                "牛奶",
+                "milk 是“牛奶”，不能数，后面不加 s。它要紧跟在 How much 后面。"
+              ],
+              [
+                "do we",
+                "我们",
+                "变成问句时，把 do 放到 we（我们）前面。主语是 we，所以用 do，不用 does。"
+              ],
+              [
+                "need",
+                "需要",
+                "need 是“需要”，前面有 do，用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How many cups of milk do we need?",
+                "cups（杯）可以数，所以用 How many，问“需要几杯牛奶”"
+              ],
+              [
+                "How much milk do you need?",
+                "you 是“你们”，问对方需要多少，B 也可以用 We 回答"
+              ]
+            ],
+            "e": "不要写成 How many milk。milk（牛奶）不能数，要用 How much。也不要写成 How much milk we need?，漏掉了 do。",
+            "k": "问不能数的东西要多少：How much + 名词 + do / does + 主语 + need?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少（后面接不能数的名词）"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ],
+              [
+                "half a cup of",
+                "phr.",
+                "半杯……"
+              ]
+            ]
+          }
         },
         {
           "id": "84",
@@ -7250,7 +7415,8 @@ window.JINAN_PAPERS.push({
             "Will there be more people in the world in 50 years?",
             "Will there be more people on the earth in 50 years?",
             "Will there be more and more people in 50 years?",
-            "Will there be more people in 50 years than now?"
+            "Will there be more people in 50 years than now?",
+            "Will there be more people on earth in 50 years?"
           ],
           "score": 2,
           "visual": "sz_g8a_fin_2026_q84",
@@ -7265,7 +7431,54 @@ window.JINAN_PAPERS.push({
               "live longer 活得更久"
             ]
           },
-          "stemZh": "A：______？\nB：是的，会有的。人们会活得更久。"
+          "stemZh": "A：______？\nB：是的，会有的。人们会活得更久。",
+          "sit": {
+            "en": "Will there be more people in 50 years?",
+            "zh": "50 年后会有更多的人吗？",
+            "see": "图的上半部分写着 Now（现在），有 7 个人站成一排。下半部分写着 In 50 years（50 年后），人围成一大圈，比上面多得多。",
+            "ask": "B 回答 Yes, there will（是的，会有的），说明 A 是用 Will there be 开头来问的，问的是“会不会有”。\n图里 50 年后的人比现在多，所以 A 问的是“50 年后会有更多的人吗”。\n说的是以后的事，所以用 will（会）。",
+            "parts": [
+              [
+                "Will there be",
+                "会有",
+                "There will be … 是“将会有……”。变成问句时，Will 放到 there 前面。will 后面的动词用原形，所以用 be。"
+              ],
+              [
+                "more people",
+                "更多的人",
+                "more 是“更多的”。people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "in 50 years",
+                "50 年后",
+                "in + 一段时间，是“……以后”，用来说将来的事。图里已经写了 In 50 years，写在句子后面时，in 用小写。"
+              ]
+            ],
+            "also": [
+              [
+                "Will there be more people in the world in 50 years?",
+                "加上 in the world（在世界上），说得更清楚"
+              ],
+              [
+                "Will there be more people 50 years from now?",
+                "50 years from now 是“从现在起 50 年后”"
+              ]
+            ],
+            "e": "不要写成 Will there have more people。说“某处会有……”用 there be，不用 have（有）。也不要写成 after 50 years，说从现在算起的“50 年后”用 in 50 years。",
+            "k": "问以后会不会有：Will there be + 名词 + in + 一段时间?",
+            "w": [
+              [
+                "in 50 years",
+                "phr.",
+                "50 年后"
+              ],
+              [
+                "more",
+                "adj.",
+                "更多的"
+              ]
+            ]
+          }
         },
         {
           "id": "85",
@@ -7283,7 +7496,8 @@ window.JINAN_PAPERS.push({
             "I will play badminton this weekend.",
             "I'll play badminton this weekend.",
             "I'm playing badminton this weekend.",
-            "I am playing badminton this weekend."
+            "I am playing badminton this weekend.",
+            "I plan to play badminton."
           ],
           "score": 2,
           "visual": "sz_g8a_fin_2026_q85",
@@ -7298,7 +7512,54 @@ window.JINAN_PAPERS.push({
               "this weekend 这个周末"
             ]
           },
-          "stemZh": "A：John，这个周末你打算做什么？\nB：______。"
+          "stemZh": "A：John，这个周末你打算做什么？\nB：______。",
+          "sit": {
+            "en": "I am going to play badminton.",
+            "zh": "我打算打羽毛球。",
+            "see": "图里有一只羽毛球拍和一个羽毛球。",
+            "ask": "A 问 What are you going to do this weekend, John?（John，这个周末你打算做什么？）B 要说出打算做的事，看图可以知道是打羽毛球。\nA 用了 are you going to（你打算），所以 B 用 I am going to（我打算）来回答。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）开头。B 就是 John。"
+              ],
+              [
+                "am going to",
+                "打算",
+                "be going to 是“打算（做某事）”，说的是以后的计划，后面接动词原形。主语是 I，所以用 am。"
+              ],
+              [
+                "play badminton",
+                "打羽毛球",
+                "play 后面接球类，是“打（球）”。badminton 是“羽毛球运动”，球类前面不加 the。前面有 going to，所以 play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "I will play badminton this weekend.",
+                "will 是“会；将要”，后面接动词原形；this weekend 是“这个周末”"
+              ],
+              [
+                "I am going to play badminton with my friends.",
+                "with my friends 是“和我的朋友一起”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 play the badminton，球类前面不加 the，乐器前面才加；漏掉 am，写成 I going to play badminton。",
+            "k": "说打算做什么：主语 + am / is / are going to + 动词原形；play + 球类",
+            "w": [
+              [
+                "play badminton",
+                "phr.",
+                "打羽毛球"
+              ],
+              [
+                "be going to",
+                "phr.",
+                "打算（做某事）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

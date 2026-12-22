@@ -7032,7 +7032,54 @@ window.JINAN_PAPERS.push({
               "What's the matter? 怎么了？"
             ]
           },
-          "stemZh": "A：______？\nB：我头疼。"
+          "stemZh": "A：______？\nB：我头疼。",
+          "sit": {
+            "en": "What's wrong with you?",
+            "zh": "你怎么了？",
+            "see": "图里有一个女孩坐在桌前，两只手抱着头，看起来很难受。桌上放着一本打开的书。",
+            "ask": "B 回答 I have a headache（我头疼），说的是自己哪里不舒服，所以 A 问的是“你怎么了”。\nB 说的是现在的情况，所以 A 用 is（What's 就是 What is）。",
+            "parts": [
+              [
+                "What's wrong",
+                "怎么了",
+                "What's 是 What is 的缩写。wrong 是“不对的；有毛病的”。What's wrong? 合起来就是“怎么了？”"
+              ],
+              [
+                "with you",
+                "你",
+                "with 后面写问的是谁。A 问的是对方，所以用 you（你）。What's wrong with + 人? 是一个整体，意思是“某人怎么了？”"
+              ]
+            ],
+            "also": [
+              [
+                "What's the matter with you?",
+                "matter 是“麻烦事”，前面要加 the"
+              ],
+              [
+                "What's wrong?",
+                "不写 with you 也可以，当面问就知道问的是对方"
+              ]
+            ],
+            "e": "两种问法不要混在一起。wrong 前面不加 the，不能写 What's the wrong with you?；matter 前面要加 the，不能写 What's matter with you?",
+            "k": "问人怎么了：What's wrong with + 人? 或 What's the matter with + 人?",
+            "w": [
+              [
+                "wrong",
+                "adj.",
+                "不对的；有毛病的"
+              ],
+              [
+                "What's the matter?",
+                "phr.",
+                "怎么了？"
+              ],
+              [
+                "headache",
+                "n.",
+                "头疼"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7057,7 +7104,8 @@ window.JINAN_PAPERS.push({
             "People in China greet others by shaking hands.",
             "Chinese people shake hands.",
             "Chinese people shake hands with each other.",
-            "Chinese people greet others by shaking hands."
+            "Chinese people greet others by shaking hands.",
+            "They often greet others by shaking hands."
           ],
           "score": 2,
           "visual": "eng8b_hy_fin_2026_q77",
@@ -7072,7 +7120,59 @@ window.JINAN_PAPERS.push({
               "each other 互相"
             ]
           },
-          "stemZh": "A：在中国，人们怎样和别人打招呼？\nB：______。"
+          "stemZh": "A：在中国，人们怎样和别人打招呼？\nB：______。",
+          "sit": {
+            "en": "They shake hands with each other.",
+            "zh": "他们互相握手。",
+            "see": "图里有两个男人面对面站着，正在握手。",
+            "ask": "A 问 How do people in China greet others?（在中国，人们怎样和别人打招呼？）How（怎样）问的是打招呼的方式，看图可以知道是握手。\nA 用的是 do，说的是平时的习惯，所以 B 用一般现在时（说平时情况用的形式）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people in China（中国人）。people 是“人们”，不止一个人，所以用 They。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake hands 是一个整体，意思是“握手”。握手要两个人的手，所以 hand 后面加 s。主语 They 不止一个人，所以 shake 用原形，不加 s。"
+              ],
+              [
+                "with each other",
+                "互相",
+                "each other 是“互相；彼此”。“和某人握手”是 shake hands with + 人，所以前面要有 with。"
+              ]
+            ],
+            "also": [
+              [
+                "They shake hands.",
+                "不写 with each other，句子也完整"
+              ],
+              [
+                "They greet others by shaking hands.",
+                "by + 动词的 -ing 形式，是“通过做……”，这里说用握手来打招呼"
+              ]
+            ],
+            "e": "常见的错有两个：写成 shake hand，漏掉 s；写成 shake hands each other，漏掉 with。",
+            "k": "和某人握手：shake hands with + 人",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "each other",
+                "phr.",
+                "互相；彼此"
+              ],
+              [
+                "greet",
+                "v.",
+                "和……打招呼；问候"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7091,7 +7191,10 @@ window.JINAN_PAPERS.push({
             "The boy was watching television.",
             "He was watching a TV show.",
             "He was watching TV programs.",
-            "He was watching TV programmes."
+            "He was watching TV programmes.",
+            "The boy was watching TV at that time.",
+            "The boy was watching TV then.",
+            "He was watching TV at home."
           ],
           "score": 2,
           "visual": "eng8b_hy_fin_2026_q78",
@@ -7105,7 +7208,59 @@ window.JINAN_PAPERS.push({
               "was doing 过去进行时"
             ]
           },
-          "stemZh": "A：昨天下午 6 点，那个男孩正在做什么？\nB：______。"
+          "stemZh": "A：昨天下午 6 点，那个男孩正在做什么？\nB：______。",
+          "sit": {
+            "en": "He was watching TV.",
+            "zh": "他正在看电视。",
+            "see": "图里有一个男孩背对着我们，坐在电视机前面。墙上有一个钟，时间是 6 点整。",
+            "ask": "A 问 What was the boy doing at 6 p.m. yesterday?（昨天下午 6 点，那个男孩正在做什么？）看图可以知道，他在看电视。\nA 用了 was doing，还说了昨天下午 6 点，问的是过去那个时候正在做的事。\n所以 B 用 was + 动词的 -ing 形式来回答。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 the boy（那个男孩）。"
+              ],
+              [
+                "was",
+                "正在",
+                "was 是 is 的过去式（说过去的事时用的形式）。was 后面接 watching，表示“过去那个时候正在做”。He 只有一个人，用 was，不用 were。"
+              ],
+              [
+                "watching",
+                "看",
+                "watch 是“看”，后面加 ing，写成 watching。"
+              ],
+              [
+                "TV",
+                "电视",
+                "TV 是“电视”，两个字母都大写。watch TV（看电视）中间不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "The boy was watching TV.",
+                "不用 He，直接写 The boy（那个男孩）"
+              ],
+              [
+                "He was watching TV at 6 p.m. yesterday.",
+                "把时间也写上，说得更完整"
+              ]
+            ],
+            "e": "不要写成 He is watching TV。时间是 yesterday（昨天），要把 is 换成 was。也不要漏掉 was，写成 He watching TV。",
+            "k": "过去那个时候正在做：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "watch TV",
+                "phr.",
+                "看电视"
+              ],
+              [
+                "yesterday",
+                "adv.",
+                "昨天"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7126,7 +7281,8 @@ window.JINAN_PAPERS.push({
             "We usually plant trees.",
             "I plant trees with my friends.",
             "I plant trees with my classmates.",
-            "I plant trees with others."
+            "I plant trees with others.",
+            "I often help plant trees."
           ],
           "score": 2,
           "visual": "eng8b_hy_fin_2026_q79",
@@ -7141,7 +7297,59 @@ window.JINAN_PAPERS.push({
               "as prep. 作为"
             ]
           },
-          "stemZh": "A：作为一名志愿者，你做些什么？\nB：______。"
+          "stemZh": "A：作为一名志愿者，你做些什么？\nB：______。",
+          "sit": {
+            "en": "I plant trees.",
+            "zh": "我种树。",
+            "see": "图里有几个孩子围着一棵小树，有的站着，有的蹲着，正在种树。",
+            "ask": "A 问 What do you do as a volunteer?（作为一名志愿者，你做些什么？）空格要说自己做的事，看图可以知道是种树。\nA 用的是 do you do，问的是平时做的事，所以 B 用一般现在时（说平时情况用的形式）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以换成 I（我）。"
+              ],
+              [
+                "plant",
+                "种",
+                "plant 在这里是动词（表示做什么的词），意思是“种”。主语是 I，说的是平时，所以用原形，不加 s。"
+              ],
+              [
+                "trees",
+                "树",
+                "tree 是“树”。种的树不止一棵，所以后面加 s。plant trees 就是“种树”。"
+              ]
+            ],
+            "also": [
+              [
+                "We plant trees.",
+                "you 也可以是“你们”，图里是几个人，用 We（我们）也对"
+              ],
+              [
+                "I help plant trees.",
+                "help plant 是“帮忙种”，help 后面直接接动词原形"
+              ]
+            ],
+            "e": "不要写成 I am plant trees。plant 本身就是动词，前面不加 am。也不要写成 I plant tree，树不止一棵，要加 s。",
+            "k": "说平时做什么：I + 动词原形 + 东西",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "plant trees",
+                "phr.",
+                "种树"
+              ],
+              [
+                "volunteer",
+                "n.",
+                "志愿者"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7157,7 +7365,9 @@ window.JINAN_PAPERS.push({
             "Have you ever read Journey to the West before?",
             "Have you read Journey to the West before?",
             "Have you ever read \"Journey to the West\"?",
-            "Have you read \"Journey to the West\"?"
+            "Have you read \"Journey to the West\"?",
+            "Have you read Journey to the West yet?",
+            "Have you finished reading Journey to the West?"
           ],
           "score": 2,
           "visual": "eng8b_hy_fin_2026_q80",
@@ -7172,7 +7382,64 @@ window.JINAN_PAPERS.push({
               "novel n. 小说"
             ]
           },
-          "stemZh": "A：______？\nB：是的，有过。它是一部经典小说。"
+          "stemZh": "A：______？\nB：是的，有过。它是一部经典小说。",
+          "sit": {
+            "en": "Have you ever read Journey to the West?",
+            "zh": "你曾经读过《西游记》吗？",
+            "see": "图里是一本书的封面，上面写着 Journey to the West（《西游记》），下面有几个人和一匹马的背影。",
+            "ask": "B 回答 Yes, I have（是的，有过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“你做过没有”。\nB 又说 It's a classic novel（它是一部经典小说）。It（它）指图里的书，所以问的是“你读过《西游记》吗”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（跟在 have 后面的动词形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和 read 中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，读音变成和 red（红色）一样。"
+              ],
+              [
+                "Journey to the West",
+                "《西游记》",
+                "journey 是“旅行”，west 是“西方”，合起来是书名。照着图抄，Journey 和 West 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read Journey to the West?",
+                "不写 ever 也可以"
+              ],
+              [
+                "Have you ever read the novel Journey to the West?",
+                "书名前面加上 the novel（这部小说）"
+              ]
+            ],
+            "e": "不要写成 Did you read Journey to the West? 用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。书名里的 to 和 the 也不要漏掉。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "journey",
+                "n.",
+                "旅行；旅程"
+              ],
+              [
+                "novel",
+                "n.",
+                "小说"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -56,7 +56,64 @@ window.JINAN_PAPERS.push({
             "How much are your gloves?",
             "How much did the gloves cost?",
             "How much did you pay for the gloves?"
-          ]
+          ],
+          "sit": {
+            "en": "How much are the gloves?",
+            "zh": "这副手套多少钱？",
+            "see": "图里是一副手套。",
+            "ask": "B 回答 30 yuan.（30 元。）是价钱，所以 A 问的是“多少钱”，用 How much 开头。\nB 又说 They feel soft.（它们摸起来很柔软。）They（它们）指的就是图里的手套。\n问现在卖多少钱，用一般现在时。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "How much 用来问价钱，是“多少钱”，放在句子最前面。"
+              ],
+              [
+                "are",
+                "",
+                "are 是 be 的一种形式，中文里不用说出来。gloves（手套）是复数，所以用 are，不用 is。变成问句时，are 放到 the gloves 前面。"
+              ],
+              [
+                "the gloves",
+                "这副手套",
+                "glove 是“一只手套”，一副有两只，所以加 s，写成 gloves。前面加 the，指图里的这副。"
+              ]
+            ],
+            "also": [
+              [
+                "How much do the gloves cost?",
+                "cost 是“值（多少钱）”，用 cost 来问时，the gloves 前面要加 do"
+              ],
+              [
+                "What's the price of the gloves?",
+                "price 是“价格”，问的是“手套的价格是多少”"
+              ],
+              [
+                "How much are these gloves?",
+                "用 these（这些）代替 the"
+              ]
+            ],
+            "e": "不要写成 How much is the gloves? gloves 是复数，要用 are。也不要用 How many 开头，How many 问的是有几个，不是多少钱。",
+            "k": "问价钱：How much are + 复数名词?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "glove",
+                "n.",
+                "手套"
+              ],
+              [
+                "soft",
+                "adj.",
+                "柔软的"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：30 元。它们摸起来很柔软。"
         },
         {
           "num": 77,
@@ -118,7 +175,69 @@ window.JINAN_PAPERS.push({
             "I bought carnations for her.",
             "I bought carnations for my mom on her birthday.",
             "I bought her carnations."
-          ]
+          ],
+          "sit": {
+            "en": "I bought some flowers for my mom on her birthday.",
+            "zh": "妈妈生日那天，我给妈妈买了一些花。",
+            "see": "图里是一束花。",
+            "ask": "A 问 Did you buy anything special for your mom on her birthday?（你妈妈生日那天，你给她买了什么特别的东西吗？）B 先说 Yes, I did.（是的，我买了。）空格要说买了什么，看图是花。\nA 用了 Did，说的是过去的事，所以 B 用一般过去时，动词写成过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "bought",
+                "买了",
+                "buy（买）的过去式是 bought，这个词要单独记。事情已经发生，所以用过去式。"
+              ],
+              [
+                "some flowers",
+                "一些花",
+                "some 是“一些”。花不止一朵，所以 flower 后面加 s。"
+              ],
+              [
+                "for my mom",
+                "给妈妈",
+                "buy … for + 人，是“给某人买……”。A 说的是 your mom（你的妈妈），B 说自己的妈妈，要换成 my mom（我的妈妈），中文里可以只说“妈妈”。"
+              ],
+              [
+                "on her birthday",
+                "妈妈生日那天",
+                "birthday 是“生日”。说“在某一天”，前面用 on。her 是“她的”，指妈妈的。英文里把这一块放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I bought some flowers.",
+                "只说买了什么，也是完整的句子"
+              ],
+              [
+                "I bought her flowers.",
+                "buy + 人 + 东西，中间不用 for"
+              ],
+              [
+                "I bought flowers for her.",
+                "用 her（她）代替 my mom，也没有写 some"
+              ]
+            ],
+            "e": "不要写成 I buy some flowers，也不要写成 buyed。A 用 Did 问过去的事，buy 的过去式是 bought。也不要漏掉 flowers 后面的 s。",
+            "k": "说给谁买了什么：主语 + bought + 东西 + for + 人",
+            "w": [
+              [
+                "buy … for …",
+                "phr.",
+                "给……买……（过去式 bought）"
+              ],
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ]
+            ]
+          },
+          "stemZh": "A：你妈妈生日那天，你给她买了什么特别的东西吗？\nB：是的，我买了。______。"
         },
         {
           "num": 78,
@@ -187,7 +306,69 @@ window.JINAN_PAPERS.push({
             "Will the robots read storybooks for children?",
             "Will robots read kids books?",
             "Will robots read children books?"
-          ]
+          ],
+          "sit": {
+            "en": "Will robots read stories to children?",
+            "zh": "机器人会给孩子们读故事吗？",
+            "see": "图里有一个机器人拿着打开的书，几个孩子坐在地上围着它听。",
+            "ask": "B 回答 Yes, they will.（是的，它们会的。）用 will 回答，说明 A 是用 Will 开头来问的，问的是将来会不会。\nthey（它们）不止一个，指的是机器人，所以 A 句里要写复数 robots。\nB 又说 They are sure to offer parents great help in the future.（它们将来一定会给父母们提供很大的帮助。）看图，机器人帮忙做的事是给孩子们读故事。",
+            "parts": [
+              [
+                "Will",
+                "会",
+                "will 是“会；将要”，说将来的事。变成问句时，Will 放到最前面。"
+              ],
+              [
+                "robots",
+                "机器人",
+                "robot 是“机器人”。这里说的是很多机器人，所以加 s，B 才用 they（它们）来代替。"
+              ],
+              [
+                "read stories",
+                "读故事",
+                "read 是“读”，前面有 Will，所以用原形。story（故事）变复数时，把 y 改成 i 再加 es，写成 stories。"
+              ],
+              [
+                "to children",
+                "给孩子们",
+                "read … to + 人，是“给某人读……”。child（孩子）的复数是 children，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Will robots read books to children?",
+                "read books 是“读书”"
+              ],
+              [
+                "Will robots read stories to kids?",
+                "kids 也是“孩子们”"
+              ],
+              [
+                "Will robots read books to children in the future?",
+                "多加了 in the future（将来）"
+              ]
+            ],
+            "e": "不要写成 Do robots read stories to children? 用 Do 问，就要用 do 回答，和 B 的 Yes, they will 对不上。也不要把 children 写成 childrens，children 本身就是复数。",
+            "k": "问将来会不会：Will + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "read … to …",
+                "phr.",
+                "给……读……"
+              ],
+              [
+                "offer",
+                "v.",
+                "提供"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，它们会的。它们将来一定会给父母们提供很大的帮助。"
         },
         {
           "num": 79,
@@ -246,7 +427,65 @@ window.JINAN_PAPERS.push({
             "That machine is used for sweeping the floors.",
             "That machine is used to clean the floors.",
             "That machine is used for cleaning the floors."
-          ]
+          ],
+          "sit": {
+            "en": "It's used to sweep the floor.",
+            "zh": "它是用来扫地的。",
+            "see": "图里是一台圆形的机器，机器的上方写着“扫地机器人”。",
+            "ask": "A 问 What's the use of that machine?（那台机器有什么用途？）B 要说出它是用来做什么的。\n图里写着“扫地机器人”，用途就是扫地。\n机器的用途一直是这样，所以用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 that machine（那台机器）。"
+              ],
+              [
+                "used to",
+                "用来",
+                "used 是 use（使用）的过去分词，放在 is 后面，表示“被使用”。机器是被人用的，所以用 is used，is 在前面的 It's 里。整个搭配是 is used to + 动词原形，“被用来做某事”。"
+              ],
+              [
+                "sweep",
+                "扫",
+                "sweep 是“扫”。这里的 to 后面接动词原形，所以不加 -ing。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面；地板”。sweep the floor 就是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "It's used for sweeping the floor.",
+                "for 后面的动词要加 -ing"
+              ],
+              [
+                "It's used to clean the floor.",
+                "clean 是“打扫干净”"
+              ]
+            ],
+            "e": "不要漏掉 is，写成 It used to sweep the floor，那是“它过去常常扫地”的意思。也不要写成 It's used to sweeping the floor，说用途时，to 后面用原形，for 后面才加 -ing。",
+            "k": "说用途：It's used to + 动词原形；It's used for + 动词 -ing",
+            "w": [
+              [
+                "be used to do",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "use",
+                "n.",
+                "用途"
+              ]
+            ]
+          },
+          "stemZh": "A：那台机器有什么用途？\nB：______。"
         },
         {
           "num": 80,
@@ -290,7 +529,59 @@ window.JINAN_PAPERS.push({
             "I was fixing my bicycle then.",
             "I was mending my bike at that time.",
             "I was mending my bike then."
-          ]
+          ],
+          "sit": {
+            "en": "I was fixing my bike.",
+            "zh": "我正在修我的自行车。",
+            "see": "图里有一个男孩蹲在自行车的后轮旁边，正在修车。",
+            "ask": "A 说 I called you at 7 last night and you didn't pick up.（昨晚 7 点我给你打了电话，你没有接。）B 要解释为什么没接，就是说那时正在做什么。看图，是在修自行车。\n昨晚 7 点是过去的一个时间，说那时正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 说的是自己，用 I（我）。"
+              ],
+              [
+                "was fixing",
+                "正在修",
+                "fix 是“修理”，加 -ing 写成 fixing。说过去那个时候正在做，前面要有 was 或 were，主语是 I，所以用 was。"
+              ],
+              [
+                "my bike",
+                "我的自行车",
+                "bike 是“自行车”。my 是“我的”，放在 bike 前面，就不再加 a 或 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was mending my bike.",
+                "mend 也是“修理”"
+              ],
+              [
+                "I was fixing up my bike.",
+                "fix up 也是“修理”"
+              ],
+              [
+                "I was fixing the bike.",
+                "用 the bike，指图里的那辆自行车"
+              ]
+            ],
+            "e": "不要写成 I am fixing my bike。昨晚 7 点是过去，am 要换成 was。也不要写成 I fixed my bike，这句是说修过车了，没有说出 7 点那时正忙着修。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing",
+            "w": [
+              [
+                "fix",
+                "v.",
+                "修理"
+              ],
+              [
+                "pick up",
+                "phr.",
+                "接（电话）"
+              ]
+            ]
+          },
+          "stemZh": "A：嗨，Peter。昨晚 7 点我给你打了电话，你没有接。\nB：哦。______。"
         }
       ],
       "handout": {
@@ -407,8 +698,66 @@ window.JINAN_PAPERS.push({
             "You got full marks.",
             "You got an A.",
             "You got 100 points.",
-            "You got a 100 on the math test."
-          ]
+            "You got a 100 on the math test.",
+            "You got a high score."
+          ],
+          "sit": {
+            "en": "You got a high score.",
+            "zh": "你得了高分。",
+            "see": "图里有一个学生坐在教室里，一只手举着一张卷子，卷子上写着 138，另一只手握着拳头，笑得很开心。",
+            "ask": "A 问李老师，自己昨天的数学考试考得怎么样。B 就是李老师，他说 Congratulations（恭喜你），说明考得很好。图里的卷子上写着 138，分数很高，所以空格要说出这个好成绩。\n考试是昨天的事，A 也用了 did，所以 B 用一般过去时，动词写成过去式。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "老师对着学生说话，用 You（你）。"
+              ],
+              [
+                "got",
+                "得了",
+                "get（得到）的过去式是 got。成绩已经得到了，所以用过去式。"
+              ],
+              [
+                "a high score",
+                "高分",
+                "high 是“高的”，score 是“分数”。“得高分”是 get a high score，high 前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You did well.",
+                "do well 是“考得好”，did 是 do 的过去式"
+              ],
+              [
+                "You got a good grade.",
+                "grade 是“成绩”，good grade 是“好成绩”"
+              ],
+              [
+                "You passed the exam.",
+                "pass 是“通过”，说考试及格了"
+              ]
+            ],
+            "e": "不要写成 You get a high score。考试是昨天的事，要用过去式 got。用 did 来写的时候，写 You did well，不要写成 You did good。",
+            "k": "说考得好：You got a + high / good + score；You did well.",
+            "w": [
+              [
+                "score",
+                "n.",
+                "分数"
+              ],
+              [
+                "get a high score",
+                "phr.",
+                "得高分"
+              ],
+              [
+                "congratulations",
+                "n.",
+                "祝贺；恭喜"
+              ]
+            ]
+          },
+          "stemZh": "A: 李老师，您能告诉我昨天的数学考试我考得怎么样吗？\nB: 恭喜你，星宇！______"
         },
         {
           "num": 79,
@@ -477,8 +826,67 @@ window.JINAN_PAPERS.push({
             "How long does it take to get to the Shandong Museum from Qianfo Mountain?",
             "How long will it take to get from Qianfo Mountain to Shandong Museum?",
             "How long does it take to get to Shandong Museum?",
-            "How long does it take to get to the Shandong Museum?"
-          ]
+            "How long does it take to get to the Shandong Museum?",
+            "How long does it take from Qianfo Mountain to Shandong Museum?"
+          ],
+          "sit": {
+            "en": "How long does it take from Qianfo Mountain to Shandong Museum?",
+            "zh": "从千佛山到山东博物馆需要多长时间？",
+            "see": "图里是一张出行路线图。上面的地点是千佛山，最下面的地点是山东博物馆。左边有走路和坐车的小图标。",
+            "ask": "B 回答 It takes about 24 minutes in total.（总共大约需要 24 分钟。）是花的时间，所以 A 问的是“需要多长时间”，用 How long 开头。\n看图，是从千佛山到山东博物馆的路线，所以把起点和终点写进去。\nB 用的 takes（花费）是一般现在时，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "How long",
+                "多长时间",
+                "How long 是“多长时间”，放在句子最前面。"
+              ],
+              [
+                "does it take",
+                "需要",
+                "take 在这里是“花费（时间）”。英文里说花多少时间，常用 it 和 take 连在一起，这个 it 不指具体的东西，中文里不用说出来。问句在 it 前面加了 does，所以 take 用原形，不加 s。"
+              ],
+              [
+                "from Qianfo Mountain",
+                "从千佛山",
+                "from 是“从”，后面写起点。Mountain 是“山”。这是一个地方的名字，所以 Qianfo 和 Mountain 开头都要大写。"
+              ],
+              [
+                "to Shandong Museum",
+                "到山东博物馆",
+                "to 是“到”，后面写终点。museum 是“博物馆”。from … to … 是“从……到……”。"
+              ]
+            ],
+            "also": [
+              [
+                "How long does it take to get from Qianfo Mountain to Shandong Museum?",
+                "多了 to get，说“从千佛山到达山东博物馆”"
+              ],
+              [
+                "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+                "先说终点，再说起点"
+              ]
+            ],
+            "e": "不要用 How far 开头，How far 问的是有多远，B 回答的是时间。也不要写成 How long does it takes，前面有 does，take 就用原形。",
+            "k": "问路上花多长时间：How long does it take from + 起点 + to + 终点?",
+            "w": [
+              [
+                "take",
+                "v.",
+                "花费（时间）"
+              ],
+              [
+                "from … to …",
+                "phr.",
+                "从……到……"
+              ],
+              [
+                "in total",
+                "phr.",
+                "总共"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 总共大约需要 24 分钟。"
         }
       ],
       "handout": {
@@ -541,7 +949,59 @@ window.JINAN_PAPERS.push({
             "What kind of music does Lily enjoy?",
             "What music does she like?",
             "What type of music does she like?"
-          ]
+          ],
+          "sit": {
+            "en": "What kind of music does Lily like?",
+            "zh": "Lily 喜欢哪种音乐？",
+            "see": "图里有一个女孩穿着舞裙，正在跳舞。图的右下角写着 Lily，是她的名字。",
+            "ask": "B 说 She likes music that she can dance to.（她喜欢能跟着跳舞的音乐。）说的是一类音乐，所以 A 要问“喜欢哪种音乐”。\nB 句里的 She（她）指图里的 Lily，所以 A 问的是 Lily。\nB 用的 likes（喜欢）是一般现在时，说的是平时的喜好，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "What kind of music",
+                "哪种音乐",
+                "kind 是“种类”，What kind of … 是“哪一种……”，后面接名词 music（音乐）。要问的内容放在句子最前面。"
+              ],
+              [
+                "does Lily",
+                "Lily",
+                "句子里的动词是 like（喜欢），用一般现在时来问，要在 Lily 前面加 does。Lily 是一个人，可以换成 she（她），所以用 does，不用 do。does 只用来帮助提问，中文里没有对应的字。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "前面已经有 does，like（喜欢）就用原形，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What music does Lily like?",
+                "省掉 kind of，直接问“什么音乐”"
+              ],
+              [
+                "What kind of music does Lily enjoy?",
+                "enjoy 也是“喜欢”"
+              ],
+              [
+                "What kind of music does she like?",
+                "用 she（她）代替 Lily"
+              ]
+            ],
+            "e": "不要写成 What kind of music does Lily likes? 前面有 does，like 后面就不再加 s。也不要漏掉 does，写成 What kind of music Lily likes?",
+            "k": "问喜欢哪一种：What kind of + 名词 + does + 一个人 + like?",
+            "w": [
+              [
+                "kind",
+                "n.",
+                "种类"
+              ],
+              [
+                "dance to",
+                "phr.",
+                "跟着（音乐）跳舞"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：她喜欢能跟着跳舞的音乐。"
         },
         {
           "num": 77,
@@ -564,7 +1024,55 @@ window.JINAN_PAPERS.push({
             "That is a sweater.",
             "It's a sweater in English.",
             "It is a sweater in English."
-          ]
+          ],
+          "sit": {
+            "en": "It's a sweater.",
+            "zh": "它是一件毛衣。",
+            "see": "图里是一件高领的长袖毛衣，胸前有条纹。",
+            "ask": "A 问 What's that in English?（那个用英语怎么说？）B 要说出图里这样东西的英文名称。\n图里是一件毛衣。A 用 What's（是什么）来问，B 就用“它是……”来回答，用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 that（那个）。It 只有一个，所以用 is。"
+              ],
+              [
+                "a",
+                "一件",
+                "毛衣只有一件，前面要加 a（一件）。sweater 开头读的是辅音，所以用 a，不用 an。"
+              ],
+              [
+                "sweater",
+                "毛衣",
+                "sweater 是“毛衣”。只有一件，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "It is a sweater.",
+                "不缩写也可以"
+              ],
+              [
+                "That's a sweater.",
+                "用 That（那个）开头，意思差不多"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 It's sweater；拼错单词，把 sweater 写成 sweeter。sweeter 是“更甜的”，中间是 ee；sweater（毛衣）中间是 ea。",
+            "k": "回答“这是什么”：It's + a / an + 一样东西",
+            "w": [
+              [
+                "sweater",
+                "n.",
+                "毛衣"
+              ],
+              [
+                "in English",
+                "phr.",
+                "用英语"
+              ]
+            ]
+          },
+          "stemZh": "A：嗨，Grace！那个用英语怎么说？\nB：______。"
         },
         {
           "num": 78,
@@ -607,7 +1115,55 @@ window.JINAN_PAPERS.push({
             "I have to do housework after dinner.",
             "I've got to wash the dishes.",
             "I have got to wash the dishes."
-          ]
+          ],
+          "sit": {
+            "en": "I have to wash the dishes.",
+            "zh": "我得洗碗。",
+            "see": "图里有一个女孩站在水池前，手伸进水池里洗东西。水池里有泡沫，旁边有水龙头。",
+            "ask": "A 问 Would you like to see a film with me after dinner?（晚饭后你想和我一起看场电影吗？）B 先说 Sorry（对不起），说明去不了，空格要说去不了的理由。\n时间是晚饭后，图里的女孩又在水池前洗东西，所以理由是要洗碗。\n“得做某事”用 have to + 动词原形。",
+            "parts": [
+              [
+                "I have to",
+                "我得",
+                "have to 是“不得不；得”，表示这件事非做不可。主语是 I（我），所以用 have，不用 has。"
+              ],
+              [
+                "wash",
+                "洗",
+                "wash 是“洗”。have to 后面的动词用原形，所以不加 -ing，也不加 -ed。"
+              ],
+              [
+                "the dishes",
+                "碗",
+                "dish 是“盘子”，复数加 es，写成 dishes。the dishes 指饭后要洗的碗和盘子，wash the dishes 就是“洗碗”。"
+              ]
+            ],
+            "also": [
+              [
+                "I have to do the dishes.",
+                "do the dishes 也是“洗碗”"
+              ],
+              [
+                "I have to do some housework.",
+                "housework 是“家务”，不直接说洗碗，说要做家务"
+              ]
+            ],
+            "e": "不要写成 I have to washing the dishes。have to 后面用动词原形 wash。也不要写成 I am washing the dishes，A 问的是晚饭后的安排，不是现在正在做什么。",
+            "k": "说去不了的理由：Sorry, I have to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "不得不；得"
+              ],
+              [
+                "wash the dishes",
+                "phr.",
+                "洗碗"
+              ]
+            ]
+          },
+          "stemZh": "A：晚饭后你想和我一起看场电影吗？\nB：对不起，______。"
         },
         {
           "num": 79,
@@ -632,7 +1188,55 @@ window.JINAN_PAPERS.push({
             "I was playing tennis at the time.",
             "I was playing tennis outside.",
             "I was playing tennis when it started to rain."
-          ]
+          ],
+          "sit": {
+            "en": "I was playing tennis.",
+            "zh": "我正在打网球。",
+            "see": "图里有一个女孩，一只手拿着网球拍，另一只手伸向上方的球，正在打网球。",
+            "ask": "A 问 What were you doing when it rained?（下雨的时候你正在做什么？）B 要说出那时正在做的事，看图是打网球。\nA 用了 were you doing（你正在做），问的是过去那个时候正在做什么，所以 B 也用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "was playing",
+                "正在打",
+                "play 后面接球类，是“打”。说过去某个时候正在做，用 was / were + -ing。主语是 I，所以用 was，play 加 -ing 写成 playing。"
+              ],
+              [
+                "tennis",
+                "网球",
+                "tennis 是“网球”。play 后面接球类时，中间不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing tennis at that time.",
+                "加上 at that time（那时）"
+              ],
+              [
+                "I was playing tennis when it rained.",
+                "把“下雨的时候”也说出来"
+              ]
+            ],
+            "e": "不要写成 I am playing tennis。下雨是过去的事，am 要换成 was。也不要写成 I was play tennis，was 后面的 play 要加 -ing。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing；play + 球类",
+            "w": [
+              [
+                "play tennis",
+                "phr.",
+                "打网球"
+              ],
+              [
+                "tennis",
+                "n.",
+                "网球"
+              ]
+            ]
+          },
+          "stemZh": "A：下雨的时候你正在做什么？\nB：______。"
         },
         {
           "num": 80,
@@ -660,7 +1264,64 @@ window.JINAN_PAPERS.push({
             "How long have you been teaching?",
             "How long has she been teaching?",
             "How long has the woman been a teacher?"
-          ]
+          ],
+          "sit": {
+            "en": "How long have you been a teacher?",
+            "zh": "你当老师多久了？",
+            "see": "图里有一位女士，胸前拿着书，抬起一只手，像在讲课，是一位老师。",
+            "ask": "B 回答 Since 2016.（从 2016 年到现在。）说的是从什么时候一直到现在，所以 A 问的是“多久了”，用 How long 开头。\n图里是一位老师，所以问的是“当老师多久了”。\n从过去一直到现在，用现在完成时：have / has + 过去分词（动词和 have、has 连用时的形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "How long 是“多久”，问一件事持续了多长时间。B 用 Since 2016 回答，正好对得上。"
+              ],
+              [
+                "have you",
+                "你",
+                "现在完成时变成问句时，have 放到 you（你）前面。"
+              ],
+              [
+                "been",
+                "当",
+                "been 是 be（是）的过去分词，前面有 have，所以用 been。“是老师”就是“当老师”。"
+              ],
+              [
+                "a teacher",
+                "老师",
+                "teacher 是“老师”。说一个人是老师，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has she been a teacher?",
+                "向别人问图里的老师，用 she（她），have 要换成 has"
+              ],
+              [
+                "How long have you worked as a teacher?",
+                "work as 是“做……工作”，worked 是过去分词"
+              ],
+              [
+                "How long have you been teaching?",
+                "teach 是“教书”，have been teaching 表示从过去一直教到现在"
+              ]
+            ],
+            "e": "不要写成 When did you become a teacher? 这样问的是哪一年开始当的，回答要用 In 2016，和 B 的 Since 2016 对不上。也不要漏掉 been，写成 How long have you a teacher?",
+            "k": "问持续了多久：How long have / has + 人 + 过去分词 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "since",
+                "prep.",
+                "自从……（一直到现在）"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：从 2016 年到现在。"
         }
       ],
       "handout": {
@@ -728,7 +1389,55 @@ window.JINAN_PAPERS.push({
             "Do you have a table tennis racket?",
             "Do you have a table tennis racket with you?",
             "Do you have a table tennis paddle with you?"
-          ]
+          ],
+          "sit": {
+            "en": "Do you have a ping-pong bat?",
+            "zh": "你有乒乓球拍吗？",
+            "see": "图里是一只乒乓球拍。",
+            "ask": "B 回答 Yes, I do（是的，我有）。用 do 回答，说明 A 是用 Do you 开头来问的。\nB 又说 It's in my schoolbag（它在我的书包里），It（它）指图里的乒乓球拍，所以 A 问的是“你有乒乓球拍吗”。\n问的是现在有没有，B 也用了 do，所以用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "Do you",
+                "你",
+                "主语（句子说的是谁）是 you（你），动词是 have（有）。这样的句子变成问句，要在最前面加 Do。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。前面有 Do，have 用原形（词典里的写法），不用变。"
+              ],
+              [
+                "a ping-pong bat",
+                "乒乓球拍",
+                "ping-pong 是“乒乓球”，bat 是“球拍”。这里说一只球拍，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Do you have a ping-pong bat with you?",
+                "多了 with you，问的是“你身上带着乒乓球拍吗”"
+              ],
+              [
+                "Do you have a ping-pong racket?",
+                "racket 也是“球拍”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Are you have a ping-pong bat?，句子里已经有动词 have（有），问句要用 Do 开头，不用 Are；漏掉 ping-pong bat（乒乓球拍）前面的 a。",
+            "k": "问对方有没有某物：Do you have + a + 东西?",
+            "w": [
+              [
+                "ping-pong bat",
+                "phr.",
+                "乒乓球拍"
+              ],
+              [
+                "schoolbag",
+                "n.",
+                "书包"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 是的。它在我的书包里。"
         },
         {
           "num": 77,
@@ -769,7 +1478,55 @@ window.JINAN_PAPERS.push({
             "Is there a toy shop in this building?",
             "Is there a toy shop around here?",
             "Is there a toy shop nearby?"
-          ]
+          ],
+          "sit": {
+            "en": "Is there a toy store in the mall?",
+            "zh": "商场里有玩具店吗？",
+            "see": "图里是一家玩具店，招牌上写着 Toys（玩具），门口坐着一只很大的玩具熊。旁边还有别的店，像是在商场里。",
+            "ask": "B 回答 Yes, there is（是的，有）。用 there is 回答，说明 A 是用 Is there 开头来问的，问的是“某处有没有某物”。\nB 又说 It's on the third floor（它在三楼），It（它）指图里的玩具店。图里的店像是在商场里，所以 A 问的是“商场里有玩具店吗”。\nB 用的是 is，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“（某处）有……”。变成问句时，is 放到 there 前面，写成 Is there。"
+              ],
+              [
+                "a toy store",
+                "玩具店",
+                "toy 是“玩具”，store 是“商店”，合起来是“玩具店”。问的是一家店，前面加 a，动词用 is。"
+              ],
+              [
+                "in the mall",
+                "商场里",
+                "in 是“在……里”，mall 是“商场”。地点放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Is there a toy store in this building?",
+                "把地点换成 this building（这栋楼）"
+              ],
+              [
+                "Is there a toy store here?",
+                "把地点换成 here（这里），here 前面不加 in"
+              ]
+            ],
+            "e": "不要写成 Does there have a toy store in the mall?，说“某处有某物”用 there is，不用 have（有）。也不要漏掉 toy store（玩具店）前面的 a。",
+            "k": "问某处有没有某物：Is there a + 东西 + 地点?",
+            "w": [
+              [
+                "toy store",
+                "phr.",
+                "玩具店"
+              ],
+              [
+                "mall",
+                "n.",
+                "商场；购物中心"
+              ]
+            ]
+          },
+          "stemZh": "A: 打扰一下。______？\nB: 是的，有。它在三楼。"
         },
         {
           "num": 78,
@@ -807,7 +1564,55 @@ window.JINAN_PAPERS.push({
             "Tom was ice-skating when it began to rain.",
             "He was skating on the ice when it began to rain.",
             "Tom was skating on the ice when it began to rain."
-          ]
+          ],
+          "sit": {
+            "en": "He was ice skating.",
+            "zh": "他当时正在滑冰。",
+            "see": "图里的人穿着冰鞋，在冰面上滑冰，旁边写着名字 Tom（汤姆）。",
+            "ask": "A 问 What was Tom doing when it began to rain?（开始下雨的时候，汤姆正在做什么？）B 要说出汤姆那时正在做的事，看图可以知道是滑冰。\nA 用了 was … doing，说的是过去某个时候正在做的事，所以 B 也用过去进行时：was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "was 是 is 的过去式（说过去的事用的形式）。说的是下雨那时候的事，所以用 was。主语 He 只有一个人，不用 were。"
+              ],
+              [
+                "ice skating",
+                "滑冰",
+                "ice 是“冰”，skate 是“滑冰”，ice skate 合起来也是“滑冰”。前面有 was，表示正在做，所以 skate 去掉结尾的 e，加 ing，写成 skating。"
+              ]
+            ],
+            "also": [
+              [
+                "He was skating.",
+                "省掉 ice，skate 本身就有“滑冰”的意思"
+              ],
+              [
+                "He was skating when it began to rain.",
+                "把“开始下雨的时候”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He is ice skating，is 说的是现在，A 问的是过去；漏掉 was，写成 He ice skating。",
+            "k": "过去某个时候正在做：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "ice skate",
+                "phr.",
+                "滑冰"
+              ],
+              [
+                "begin",
+                "v.",
+                "开始（过去式 began）"
+              ]
+            ]
+          },
+          "stemZh": "A: 开始下雨的时候，Tom 正在做什么？\nB: ______。"
         },
         {
           "num": 79,
@@ -841,7 +1646,60 @@ window.JINAN_PAPERS.push({
             "Have you visited Quancheng Park before?",
             "Have you visited the Quancheng Park?",
             "Have you visited the Quancheng Park before?"
-          ]
+          ],
+          "sit": {
+            "en": "Have you ever been to Quancheng Park?",
+            "zh": "你曾经去过泉城公园吗？",
+            "see": "图里是一座公园的大门，上面写着“泉城公园”四个字。",
+            "ask": "B 回答 Yes, I have（是的，我去过）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你做过某事没有”。\nB 又说 It is really beautiful!（它真的很漂亮！）It（它）指图里的泉城公园，所以 A 问的是“你去过泉城公园吗”。\n问到现在为止有没有去过，用现在完成时：have + 动词的过去分词（动词的一种形式，可以和 have、was 连用）。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。have been to + 地方，是“去过某地”，人已经回来了。"
+              ],
+              [
+                "Quancheng Park",
+                "泉城公园",
+                "泉城用拼音 Quancheng，公园是 Park。这是一个公园的名字，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you been to Quancheng Park?",
+                "省掉 ever，意思一样"
+              ],
+              [
+                "Have you ever visited Quancheng Park?",
+                "visited 是 visit（参观）的过去分词，后面不加 to"
+              ]
+            ],
+            "e": "不要写成 Have you ever gone to Quancheng Park?，have gone to 是“去了那里，还没回来”，问“去过没有”要用 have been to。",
+            "k": "问去过没有：Have you ever been to + 地方?",
+            "w": [
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 是的。它真的很漂亮！"
         },
         {
           "num": 80,
@@ -875,7 +1733,64 @@ window.JINAN_PAPERS.push({
             "It is Xu Beihong's painting.",
             "It is a painting of horses by Xu Beihong.",
             "It's a painting of horses by Xu Beihong."
-          ]
+          ],
+          "sit": {
+            "en": "It was painted by Xu Beihong.",
+            "zh": "它是徐悲鸿画的。",
+            "see": "图里是一幅画，画着好几匹马，右下角写着 by Xu Beihong（徐悲鸿画的）。",
+            "ask": "A 问 What do you know about the painting?（关于这幅画，你知道些什么？）图上写着作者的名字，所以 B 可以说这幅画是谁画的。\n画早就画好了，说的是过去的事，所以动词要用过去的形式。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替 A 句里的 the painting（这幅画）。"
+              ],
+              [
+                "was painted",
+                "画的",
+                "paint 是“用颜料画”，过去分词是 painted。画是被人画出来的，所以用 was + 过去分词，表示“被画”。It 只有一个，又是过去的事，所以用 was。"
+              ],
+              [
+                "by Xu Beihong",
+                "徐悲鸿",
+                "by 是“由、被”，后面写画画的人。中国人名用拼音，姓 Xu 和名 Beihong 分开写，第一个字母都大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Xu Beihong painted it.",
+                "把人放在前面，意思是“徐悲鸿画了它”，这时不用 was"
+              ],
+              [
+                "It was drawn by Xu Beihong.",
+                "drawn 是 draw（画）的过去分词"
+              ],
+              [
+                "It's a painting by Xu Beihong.",
+                "意思是“它是徐悲鸿的一幅画”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 was，写成 It painted by Xu Beihong，It painted 的意思就成了“这幅画自己在画画”；写成 It was paint by Xu Beihong，was 后面要用过去分词 painted。",
+            "k": "说某物是谁做的：东西 + was + 过去分词 + by + 人",
+            "w": [
+              [
+                "paint",
+                "v.",
+                "（用颜料）画"
+              ],
+              [
+                "painting",
+                "n.",
+                "画"
+              ],
+              [
+                "by",
+                "prep.",
+                "由；被"
+              ]
+            ]
+          },
+          "stemZh": "A: 关于这幅画，你知道些什么？\nB: ______。"
         }
       ],
       "handout": {
@@ -942,7 +1857,59 @@ window.JINAN_PAPERS.push({
             "He goes to work at 8:00.",
             "He goes to work at eight o'clock.",
             "He goes to work at eight."
-          ]
+          ],
+          "sit": {
+            "en": "He goes to work at 7:00.",
+            "zh": "他 7 点去上班。",
+            "see": "图里是一个钟，短针指着 7，长针指着 12，时间是 7 点整。",
+            "ask": "A 问 When does Paul go to work?（保罗什么时候去上班？）When（什么时候）问的是时间，看图可以知道是 7 点。\nA 用的是 does，说的是每天都这样，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Paul（保罗）。"
+              ],
+              [
+                "goes to work",
+                "去上班",
+                "go to work 是固定搭配，意思是“去上班”，work 前面不加 the。主语 He 只有一个人，所以 go 后面要加 es，写成 goes。"
+              ],
+              [
+                "at 7:00",
+                "7 点",
+                "说“在几点”，前面用 at。7:00 也可以写成 seven o'clock。"
+              ]
+            ],
+            "also": [
+              [
+                "He goes to work at seven o'clock.",
+                "把 7:00 写成单词"
+              ],
+              [
+                "Paul goes to work at 7:00.",
+                "不用 He，直接写名字"
+              ],
+              [
+                "He usually goes to work at 7:00.",
+                "加上 usually（通常），放在 goes 前面"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 He go to work，主语 He 只有一个人，要写 goes。二是写成 in 7:00 或 on 7:00，说几点用 at。",
+            "k": "回答时间：主语 + 动词 + at + 几点",
+            "w": [
+              [
+                "go to work",
+                "phr.",
+                "去上班"
+              ],
+              [
+                "o'clock",
+                "adv.",
+                "……点钟"
+              ]
+            ]
+          },
+          "stemZh": "A: 保罗什么时候去上班？\nB: ______。"
         },
         {
           "num": 77,
@@ -970,7 +1937,64 @@ window.JINAN_PAPERS.push({
             "How many trees have the students planted since last year?",
             "How many trees have the kids planted?",
             "How many trees have the students planted?"
-          ]
+          ],
+          "sit": {
+            "en": "How many trees have they planted since last year?",
+            "zh": "从去年到现在，他们种了多少棵树？",
+            "see": "图里有几个孩子在种树，有人扶着小树，有人拿着铁锹。",
+            "ask": "B 回答 About 500 trees（大约 500 棵树），是一个数量，所以 A 问的是“多少棵树”，用 How many trees 开头。\nB 又说 since last year（从去年到现在），这段时间一直算到现在，所以用现在完成时：have + 过去分词（动词的一种变化，跟在 have 后面用）。\n图里是几个孩子在种树，所以 A 问的是“他们种了多少棵树”。",
+            "parts": [
+              [
+                "How many trees",
+                "多少棵树",
+                "问能一个一个数的东西有多少，用 How many。后面的名词用复数，所以 tree（树）要加 s。"
+              ],
+              [
+                "have they planted",
+                "他们种了",
+                "plant 是“种”，planted 是它的过去分词。they（他们）指图里种树的孩子。变成问句时，have 放到 they 前面。"
+              ],
+              [
+                "since last year",
+                "从去年到现在",
+                "since 是“自从”，last year 是“去年”。since + 过去的时间，说的是从那时一直到现在。"
+              ]
+            ],
+            "also": [
+              [
+                "How many trees have you planted since last year?",
+                "把 they（他们）换成 you（你们），问的是 B 和同伴们种了多少"
+              ],
+              [
+                "How many trees have been planted since last year?",
+                "不说是谁种的。have been planted 是“被种下”，整句的意思是“从去年到现在，有多少棵树被种下了”"
+              ],
+              [
+                "How many trees have the students planted?",
+                "the students 是“学生们”，省掉了 since last year"
+              ]
+            ],
+            "e": "不要写成 How many trees did they plant since last year? since last year 要一直算到现在，用 have … planted，不用 did。也不要忘了给 tree 加 s。",
+            "k": "问到现在做了多少：How many + 复数名词 + have they + 过去分词 …?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "since",
+                "prep.",
+                "自从"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 从去年到现在，大约 500 棵树。"
         },
         {
           "num": 78,
@@ -994,7 +2018,70 @@ window.JINAN_PAPERS.push({
             "What are you going to do on Mother's Day?",
             "What are you going to do for your mother on Mother's Day?",
             "What are you going to do for your mom on Mother's Day?"
-          ]
+          ],
+          "sit": {
+            "en": "What will you do for your mother on Mother's Day?",
+            "zh": "母亲节那天你会为你妈妈做什么？",
+            "see": "图里是一位妈妈和一个孩子靠在一起，左上角写着“母亲节快乐”。",
+            "ask": "B 回答 I'll cook a delicious meal for my mother（我会为我妈妈做一顿美味的饭菜），说的是要做的事，所以 A 问的是“你会做什么”，用 What 开头。\nI'll 是 I will（我会）的缩写，说的是将来的事，所以 A 也用 will 来提问。\n图里写着“母亲节快乐”，所以 A 问的是在母亲节做什么。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问做什么事，用 What 开头。"
+              ],
+              [
+                "will you",
+                "你会",
+                "will 是“会；将要”，说的是将来的事。变成问句时，will 放到 you 前面。"
+              ],
+              [
+                "do",
+                "做",
+                "do 是“做”。前面有 will，所以用原形（动词没有变化的样子）。"
+              ],
+              [
+                "for your mother",
+                "为你妈妈",
+                "for 是“为；给”。B 说的是 my mother（我妈妈），A 问对方，要把 my（我的）换成 your（你的）。"
+              ],
+              [
+                "on Mother's Day",
+                "母亲节那天",
+                "Mother's Day 是“母亲节”，两个词的第一个字母都要大写，Mother 后面有 's。说在某一天，前面用 on。"
+              ]
+            ],
+            "also": [
+              [
+                "What are you going to do on Mother's Day?",
+                "be going to 是“打算”，也说将来的事"
+              ],
+              [
+                "How will you celebrate Mother's Day?",
+                "celebrate 是“庆祝”，意思是“你会怎么庆祝母亲节”"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 in Mother's Day，母亲节是具体的一天，前面用 on。二是把 Mother's Day 写成 mother day，漏了 's，也忘了大写。",
+            "k": "问在某天会做什么：What will you do + on + 某一天?",
+            "w": [
+              [
+                "Mother's Day",
+                "n.",
+                "母亲节"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ],
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 我会为我妈妈做一顿美味的饭菜。"
         },
         {
           "num": 79,
@@ -1022,7 +2109,59 @@ window.JINAN_PAPERS.push({
             "He had a high fever.",
             "Because Eric had a fever.",
             "Eric had a fever."
-          ]
+          ],
+          "sit": {
+            "en": "Because he had a fever.",
+            "zh": "因为他发烧了。",
+            "see": "图里有一个男孩闭着眼睛躺在床上，额头上敷着毛巾，盖着被子，看起来很不舒服。",
+            "ask": "A 问 Why didn't Eric go to school yesterday?（埃里克昨天为什么没去上学？）Why（为什么）问的是原因，看图可以知道：他生病了，躺在床上。答案写的是发烧，只写生病也可以。\nA 用了 didn't 和 yesterday（昨天），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Why（为什么）问原因，常用 Because（因为）来回答。"
+              ],
+              [
+                "he",
+                "他",
+                "he（他）代替 A 句里的 Eric（埃里克）。"
+              ],
+              [
+                "had a fever",
+                "发烧了",
+                "fever 是“发烧”，have a fever 是固定搭配，fever 前面要加 a。说的是昨天的事，所以 have 用过去式 had。"
+              ]
+            ],
+            "also": [
+              [
+                "Because he was sick.",
+                "sick 是“生病的”，前面用 was（is 的过去式）"
+              ],
+              [
+                "Because he had a high fever.",
+                "加上 high（高的），意思是“发高烧”"
+              ],
+              [
+                "He had a fever.",
+                "省掉 Because，直接说原因"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 Because he has a fever，说的是昨天的事，要用过去式 had。二是漏掉 a，写成 he had fever。",
+            "k": "说过去得了病：主语 + had a + fever（发烧）/ cold（感冒）/ cough（咳嗽）",
+            "w": [
+              [
+                "have a fever",
+                "phr.",
+                "发烧"
+              ],
+              [
+                "sick",
+                "adj.",
+                "生病的"
+              ]
+            ]
+          },
+          "stemZh": "A: 埃里克昨天为什么没去上学？\nB: ______。"
         },
         {
           "num": 80,
@@ -1044,7 +2183,69 @@ window.JINAN_PAPERS.push({
             "Is this shirt made of cotton?",
             "Is that shirt made of cotton?",
             "Is your shirt made of cotton?"
-          ]
+          ],
+          "sit": {
+            "en": "Is the shirt made of cotton?",
+            "zh": "这件衬衫是棉做的吗？",
+            "see": "图里是一件长袖衬衫，右上角写着“100%棉”。",
+            "ask": "B 回答 Yes, it is（是的），用的是 is，所以 A 用 Is 开头来问。it（它）就是图里的衬衫。\n图上写着“100%棉”，B 又说 It feels soft（它摸起来很柔软），所以 A 问的是衬衫是不是棉做的。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "衬衫只有一件，所以用 is。变成问句时，Is 放到最前面。"
+              ],
+              [
+                "the shirt",
+                "这件衬衫",
+                "shirt 是“衬衫”。两个人都知道说的是哪一件，所以前面用 the。"
+              ],
+              [
+                "made of",
+                "做的",
+                "made 是 make（做）的过去分词，这里和 is 连用，表示“被做成”。be made of + 材料，是“用……做的”。做好以后还能看出是什么材料，就用 of。"
+              ],
+              [
+                "cotton",
+                "棉",
+                "cotton 是“棉；棉布”，是材料，不能一个一个数，前面不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Is your shirt made of cotton?",
+                "the 换成 your（你的）"
+              ],
+              [
+                "Is the shirt made of 100% cotton?",
+                "加上图里写的 100%"
+              ],
+              [
+                "Is it made of cotton?",
+                "用 it（它）代替衬衫"
+              ]
+            ],
+            "e": "不要写成 Does the shirt made of cotton? B 用 it is 回答，所以 A 要用 Is 来问。也不要写成 Is the shirt make of cotton?，make（做）在这里要用过去分词 made。",
+            "k": "问是什么材料做的：Is + 东西 + made of + 材料?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "用……做的（能看出材料）"
+              ],
+              [
+                "cotton",
+                "n.",
+                "棉；棉布"
+              ],
+              [
+                "shirt",
+                "n.",
+                "衬衫"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 是的。它摸起来很柔软。"
         }
       ],
       "handout": {
@@ -1113,7 +2314,60 @@ window.JINAN_PAPERS.push({
             "Sarah wants to become an English teacher.",
             "Her dream is to be an English teacher.",
             "She wants to be a teacher of English."
-          ]
+          ],
+          "sit": {
+            "en": "She wants to be an English teacher.",
+            "zh": "她想当一名英语老师。",
+            "see": "图里有一位女老师站在黑板前，手指着黑板上的 A B C。",
+            "ask": "A 问 What does Sarah want to be when she grows up?（Sarah 长大后想做什么？）问的是职业，所以 B 要说想当什么。\n图里的老师在教 A B C，教的是英语，所以写“英语老师”。\nA 用的是 does … want，是一般现在时（说现在或平时的情况），所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Sarah，不用再说一遍名字。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to be 是“想当”，后面接职业。主语 She 只有一个人，所以 want 后面要加 s，写成 wants。to 后面用原形 be。"
+              ],
+              [
+                "an English teacher",
+                "一名英语老师",
+                "English 是“英语”，第一个字母要大写。teacher 是“老师”。说“一名”，前面要加 a 或 an，English 开头读元音，所以用 an。"
+              ]
+            ],
+            "also": [
+              [
+                "She wants to be a teacher.",
+                "只说“老师”。teacher 开头读的不是元音，所以前面用 a"
+              ],
+              [
+                "She wants to become an English teacher.",
+                "become 是“成为”，代替 be"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 She want to be；把 an 写成 a，写成 a English teacher。",
+            "k": "说长大想当什么：主语 + want / wants to be + a / an + 职业",
+            "w": [
+              [
+                "want to be",
+                "phr.",
+                "想当；想成为"
+              ],
+              [
+                "teacher",
+                "n.",
+                "老师"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          },
+          "stemZh": "A: Sarah 长大后想做什么？\nB: ______。"
         },
         {
           "num": 77,
@@ -1151,7 +2405,50 @@ window.JINAN_PAPERS.push({
             "look, what's the matter with Henry?",
             "look, what is wrong with Henry?",
             "look, what is the matter with Henry?"
-          ]
+          ],
+          "sit": {
+            "en": "what happened to Henry?",
+            "zh": "Henry 怎么了？",
+            "see": "图里有一个男孩拄着双拐，一条腿上缠着厚厚的绷带，样子很难过。旁边写着他的名字 Henry（亨利）。",
+            "ask": "B 回答 He hurt his leg while playing football（他踢足球时伤了腿），说的是出了什么事，所以 A 问的是“怎么了”。\n图里写着名字 Henry，B 说的 He（他）就是 Henry，所以 A 问的是“Henry 怎么了”。\nHe 后面的 hurt（伤了）没有加 s，说明它是过去式（说已经发生的事），所以 A 也用过去式。",
+            "parts": [
+              [
+                "what happened",
+                "怎么了",
+                "what 是“什么”，happen 是“发生”。事情已经发生了，所以用过去式 happened。合起来是“发生了什么事”，也就是“怎么了”。what 在这里是主语，后面直接接 happened，不用加 did。"
+              ],
+              [
+                "to Henry",
+                "Henry",
+                "说事情发生在谁身上，用 happen to + 人，to 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "what's wrong with Henry?",
+                "wrong 是“不对劲的”，后面用 with，不用 to"
+              ],
+              [
+                "what's the matter with Henry?",
+                "matter 是“麻烦事”，前面要加 the，后面用 with"
+              ]
+            ],
+            "e": "不要写成 what did Henry happen? happen（发生）的主语是事情，不是人，人要放在 to 后面。空格前面已经有 Look 和逗号，所以 what 的第一个字母不用大写。",
+            "k": "问某人出了什么事：What happened to + 人?",
+            "w": [
+              [
+                "happen",
+                "v.",
+                "发生"
+              ],
+              [
+                "hurt",
+                "v.",
+                "使受伤（过去式也是 hurt）"
+              ]
+            ]
+          },
+          "stemZh": "A: 看，______？\nB: 他踢足球时伤了腿。"
         },
         {
           "num": 78,
@@ -1187,7 +2484,50 @@ window.JINAN_PAPERS.push({
             "They went picnicking.",
             "The family had a picnic.",
             "The family had a picnic last weekend."
-          ]
+          ],
+          "sit": {
+            "en": "They had a picnic.",
+            "zh": "他们野餐了。",
+            "see": "图里有几个人在树旁的草地上，围着一块铺开的布，那里有篮子、瓶子和吃的，旁边还有一个球。",
+            "ask": "A 问 What did they do last weekend?（他们上周末做了什么？）B 要说他们做的事，看图可以知道是野餐。\nA 用了 did，又说 last weekend（上周末），是已经发生的事，所以 B 的动词要用过去式（说过去的事用的形式）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "A 问的是 they（他们），回答时还用 They，放在句子开头，第一个字母大写。"
+              ],
+              [
+                "had a picnic",
+                "野餐了",
+                "have a picnic 是固定搭配，意思是“野餐”。这是上周末的事，所以 have 要变成过去式 had。picnic 前面的 a 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "They went for a picnic.",
+                "go for a picnic 是“去野餐”，go 的过去式是 went"
+              ],
+              [
+                "They had a picnic in the park.",
+                "多说了地点 in the park（在公园里）"
+              ]
+            ],
+            "e": "不要写成 They have a picnic。这是上周末的事，要用过去式 had。也不要写成 They did a picnic。“野餐”用的动词是 have，不是 do。",
+            "k": "回答过去做了什么：主语 + 动词过去式",
+            "w": [
+              [
+                "have a picnic",
+                "phr.",
+                "野餐（过去式 had a picnic）"
+              ],
+              [
+                "weekend",
+                "n.",
+                "周末"
+              ]
+            ]
+          },
+          "stemZh": "A: 他们上周末做了什么？\nB: ______。"
         },
         {
           "num": 79,
@@ -1214,7 +2554,60 @@ window.JINAN_PAPERS.push({
             "How often does she practise playing the piano?",
             "How often does the girl practice the piano?",
             "How often does the girl practise the piano?"
-          ]
+          ],
+          "sit": {
+            "en": "How often does she play the piano?",
+            "zh": "她多久弹一次钢琴？",
+            "see": "图里有一个女孩坐在钢琴前弹钢琴，旁边画着音符。",
+            "ask": "B 回答 Every day（每天），说的是多久做一次，所以 A 用 How often（多久一次）开头。\n看图可以知道，问的是弹钢琴这件事。B 说的 She（她）就是图里的女孩。\nB 用的是 thinks（认为），是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "often 是“经常”，How often 合起来问“多久一次”。Every day（每天）说的就是多久一次，所以用 How often 来问。"
+              ],
+              [
+                "does she",
+                "她",
+                "she（她）指图里的女孩。她只有一个人，所以一般现在时变成问句，在 she 前面加 does，不加 do。"
+              ],
+              [
+                "play the piano",
+                "弹一次钢琴",
+                "play 后面接乐器，是“弹、拉”，乐器前面要加 the。前面有了 does，play 就用原形。“一次”的意思在 How often 里，英文不用另外写。"
+              ]
+            ],
+            "also": [
+              [
+                "How often does the girl play the piano?",
+                "不用 she，写 the girl（这个女孩）"
+              ],
+              [
+                "How often does she practice playing the piano?",
+                "practice 是“练习”，后面的动词要写成 -ing 形式"
+              ]
+            ],
+            "e": "不要写成 How often does she plays the piano? 前面有了 does，play 就不再加 s。也不要用 How long 来问。How long 问的是“多长时间”，和 Every day（每天）对不上。",
+            "k": "问多久一次：How often + do / does + 主语 + 动词原形?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "relaxed",
+                "adj.",
+                "放松的"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 每天。她认为音乐让她感到放松。"
         },
         {
           "num": 80,
@@ -1287,7 +2680,70 @@ window.JINAN_PAPERS.push({
             "Do you know where the school canteen is?",
             "Could you please tell me the way to the dining hall?",
             "Could you please tell me the way to the canteen?"
-          ]
+          ],
+          "sit": {
+            "en": "Could you please tell me where the dining hall is?",
+            "zh": "请问你能告诉我餐厅在哪里吗？",
+            "see": "图里是一座楼，大门上方写着“餐厅”两个字。",
+            "ask": "B 先说 Sure（当然可以），这是在答应别人的请求，所以 A 要客气地请 B 帮忙，用 Could you please 开头。\nB 又说 It's behind the school library（它在学校图书馆后面），说的是位置。It（它）就是图里的餐厅，所以 A 问的是“餐厅在哪里”。\n问的是餐厅现在的位置，所以后半句用 is。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "Could you …? 是“你能……吗？”，比 Can you …? 更客气。please 是“请”，放在 you 后面。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”，后面直接接人。前面有 Could，所以 tell 用原形。"
+              ],
+              [
+                "where",
+                "哪里",
+                "where 是“哪里”，放在后半句的最前面。"
+              ],
+              [
+                "the dining hall",
+                "餐厅",
+                "dining hall 是“餐厅、食堂”。说的就是图里这一个，所以前面加 the。"
+              ],
+              [
+                "is",
+                "在",
+                "is 在这里是“在”。前面已经用 Could you 提问了，后半句就按平常的顺序，先写地方，再写 is。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you tell me where the canteen is?",
+                "canteen 是“食堂”。不写 please 也可以"
+              ],
+              [
+                "Could you please tell me where the restaurant is?",
+                "restaurant 是“餐馆、餐厅”"
+              ]
+            ],
+            "e": "不要写成 Could you please tell me where is the dining hall? 前面有了 Could you tell me，is 就要放到 the dining hall 后面。也不要只写 Where is the dining hall?，这样和 B 说的 Sure（当然可以）对不上。",
+            "k": "客气地问地方在哪里：Could you please tell me where + 地方 + is?",
+            "w": [
+              [
+                "dining hall",
+                "phr.",
+                "餐厅；食堂"
+              ],
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 当然可以。它在学校图书馆后面。"
         }
       ],
       "handout": {
@@ -1354,7 +2810,60 @@ window.JINAN_PAPERS.push({
             "It's on 1st June.",
             "It is on 1st June.",
             "Children's Day is on the first of June."
-          ]
+          ],
+          "sit": {
+            "en": "It's on June 1st.",
+            "zh": "儿童节在 6 月 1 日。",
+            "see": "图里写着“6月1号”，下面写着“儿童节快乐”。",
+            "ask": "A 问 When is Children's Day?（儿童节是什么时候？）When（什么时候）问的是时间，所以 B 要说出日期。图里写着 6 月 1 号。\n儿童节每年都在这一天，A 用的是 is，所以 B 也用 is，是一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "It's",
+                "儿童节",
+                "It's 是 It is 的缩写。A 句里已经说过 Children's Day（儿童节），回答时用 It（它）代替。it 后面用 is。"
+              ],
+              [
+                "on",
+                "在",
+                "说“在某一天”，前面用 on。"
+              ],
+              [
+                "June 1st",
+                "6 月 1 日",
+                "June 是“六月”，第一个字母要大写。英文先写月份，再写几号。1st 是 first（第一）的简写，几号要用“第几”来说。"
+              ]
+            ],
+            "also": [
+              [
+                "It's on June first.",
+                "把 1st 写成单词 first"
+              ],
+              [
+                "It's on the first of June.",
+                "先说几号，再说月份，中间用 of"
+              ]
+            ],
+            "e": "不要写成 It's in June 1st。只说在哪个月，用 in，例如 in June（在六月）。说到具体哪一天，要用 on。June 的第一个字母也不能小写。",
+            "k": "回答日期：It's on + 月份 + 几号",
+            "w": [
+              [
+                "June",
+                "n.",
+                "六月"
+              ],
+              [
+                "Children's Day",
+                "phr.",
+                "儿童节"
+              ],
+              [
+                "on",
+                "prep.",
+                "在（某一天）"
+              ]
+            ]
+          },
+          "stemZh": "A：儿童节是什么时候？\nB：______。"
         },
         {
           "num": 77,
@@ -1376,7 +2885,55 @@ window.JINAN_PAPERS.push({
             "Can Tom play football?",
             "Can Tom play soccer well?",
             "Can Tom play football well?"
-          ]
+          ],
+          "sit": {
+            "en": "Can Tom play football?",
+            "zh": "Tom 会踢足球吗？",
+            "see": "图里有一个男孩正在踢足球，右下角写着他的名字 Tom（汤姆）。",
+            "ask": "B 回答 Yes, he can（是的，他会）。用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 又说 It's his favorite ball game（这是他最喜欢的球类运动）。It（这）指的就是图里的足球，所以 A 问的是“会踢足球吗”。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。变成问句时，can 放到 Tom 前面。不管主语是谁，can 都不变。"
+              ],
+              [
+                "Tom",
+                "Tom",
+                "B 说的 he（他）就是图里的 Tom。A 先开口，要说出名字，B 才知道问的是谁。"
+              ],
+              [
+                "play football",
+                "踢足球",
+                "football 是“足球”。play 后面接球类时，前面不加 the。前面有 Can，所以 play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Can Tom play soccer?",
+                "soccer 也是“足球”，是美式说法"
+              ],
+              [
+                "Can Tom play football well?",
+                "多了 well（好），问“踢得好吗”"
+              ]
+            ],
+            "e": "不要写成 Can Tom plays football? 有了 Can，play 就用原形。也不要写成 Does Tom play football? 用 Does 问，就要用 does 回答，和 B 的 Yes, he can 对不上。",
+            "k": "问会不会做某事：Can + 主语 + 动词原形?",
+            "w": [
+              [
+                "play football",
+                "phr.",
+                "踢足球"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，他会。这是他最喜欢的球类运动。"
         },
         {
           "num": 78,
@@ -1398,7 +2955,61 @@ window.JINAN_PAPERS.push({
             "How many cups of milk do you need?",
             "How many glasses of milk do you want?",
             "How many cups of milk do you want?"
-          ]
+          ],
+          "sit": {
+            "en": "How many cups of milk do you need?",
+            "zh": "你需要多少杯牛奶？",
+            "see": "图里是一杯牛奶，旁边写着“牛奶”两个字。",
+            "ask": "B 回答 I need one（我需要一个），说的是数量，所以 A 问的是“多少”。\n图里是一杯牛奶，B 说的 one（一个）就是“一杯”，所以 A 问的是“多少杯牛奶”。\nB 用的是 need，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How many",
+                "多少",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数。这里数的是杯子。"
+              ],
+              [
+                "cups of",
+                "杯",
+                "cup 是“杯子”，a cup of 是“一杯……”。前面是 How many，所以 cup 要加 s，写成 cups。"
+              ],
+              [
+                "milk",
+                "牛奶",
+                "milk 是“牛奶”，不能一个一个数，所以后面不加 s。"
+              ],
+              [
+                "do you need",
+                "你需要",
+                "need 是“需要”。B 说的是 I（我），A 问对方，要换成 you（你）。变成问句时，在 you 前面加 do，need 还用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How many glasses of milk do you need?",
+                "glass 是“玻璃杯”，图里的就是玻璃杯。glass 的复数是 glasses"
+              ]
+            ],
+            "e": "不要写成 How many milk do you need? milk（牛奶）不能一个一个数，能数的是杯子，所以 How many 后面要写 cups of milk。cup 后面的 s 也不能丢。",
+            "k": "问多少杯：How many cups of + 喝的东西 + do + 主语 + need?",
+            "w": [
+              [
+                "cup",
+                "n.",
+                "杯子；一杯"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：我需要一个。"
         },
         {
           "num": 79,
@@ -1436,7 +3047,55 @@ window.JINAN_PAPERS.push({
             "I went on a picnic.",
             "I went on a picnic there.",
             "I went on a picnic in the park."
-          ]
+          ],
+          "sit": {
+            "en": "I had a picnic in the city park.",
+            "zh": "我在城市公园野餐了。",
+            "see": "图里有一个女孩坐在公园的草地上，身下铺着布，旁边放着篮子和吃的。",
+            "ask": "A 问 Did you camp in the city park?（你在城市公园露营了吗？）B 先回答 Not really（其实没有）。空格要接着说自己实际做了什么，看图可以知道：是野餐。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式（说过去的事用的形式）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "had a picnic",
+                "野餐了",
+                "have a picnic 是固定搭配，意思是“野餐”。这是过去的事，所以 have 要变成过去式 had。picnic 前面的 a 不能丢。"
+              ],
+              [
+                "in the city park",
+                "在城市公园",
+                "in 是“在……里”。A 句里说的就是 the city park（城市公园），照着写就可以。英文里地点常放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I went for a picnic in the city park.",
+                "go for a picnic 是“去野餐”，go 的过去式是 went"
+              ],
+              [
+                "I had a picnic there.",
+                "there（那里）指 A 说的城市公园"
+              ]
+            ],
+            "e": "不要写成 I have a picnic in the city park。A 问的是过去的事（did），要用过去式 had。也不要漏掉 a，写成 had picnic。",
+            "k": "说过去在哪里做了什么：主语 + 动词过去式 + in + 地方",
+            "w": [
+              [
+                "have a picnic",
+                "phr.",
+                "野餐（过去式 had a picnic）"
+              ],
+              [
+                "camp",
+                "v.",
+                "露营"
+              ]
+            ]
+          },
+          "stemZh": "A：你在城市公园露营了吗？\nB：其实没有。______。"
         },
         {
           "num": 80,
@@ -1470,7 +3129,60 @@ window.JINAN_PAPERS.push({
             "What is the height of Thousand Buddha Mountain?",
             "How high is Qianfoshan Mountain?",
             "How high is the Thousand Buddha Mountain?"
-          ]
+          ],
+          "sit": {
+            "en": "How high is Qianfo Mountain?",
+            "zh": "千佛山有多高？",
+            "see": "图里是一座山，山上写着“千佛山”，旁边有一条竖线标着山的高度。",
+            "ask": "B 回答 It's 285 meters high（它高 285 米），说的是高度，所以 A 用 How high（多高）开头。\n图里的山上写着“千佛山”，B 说的 It（它）就是千佛山，所以 A 问的是“千佛山有多高”。\nB 用的是 is，是一般现在时（说现在或平时的情况），所以 A 也用 is。",
+            "parts": [
+              [
+                "How high",
+                "多高",
+                "how 是“多么”，high 是“高的”，合起来问“多高”。B 说的是 meters high（……米高），所以问的时候也用 high。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有多高”，英文用 is，不用 has。变成问句时，is 放到山的名字前面。"
+              ],
+              [
+                "Qianfo Mountain",
+                "千佛山",
+                "mountain 是“山”。这是一座山的名字，所以两个词的第一个字母都要大写，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How high is the mountain?",
+                "不写名字，用 the mountain（这座山）"
+              ],
+              [
+                "How high is Qianfo Hill?",
+                "hill 是“小山”，也可以用来说千佛山"
+              ]
+            ],
+            "e": "不要写成 How high has Qianfo Mountain? 中文里的“有”在这里不是“拥有”，英文要用 is。也不要写成 How high Qianfo Mountain is? 这是问句，is 要放到前面。",
+            "k": "问高度：How high is + 山或楼?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "mountain",
+                "n.",
+                "山"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它高 285 米。"
         }
       ],
       "handout": {
@@ -1534,7 +3246,60 @@ window.JINAN_PAPERS.push({
             "Helen likes eating noodles for breakfast.",
             "Helen likes to eat noodles for breakfast.",
             "Helen likes having noodles for breakfast."
-          ]
+          ],
+          "sit": {
+            "en": "She likes noodles for breakfast.",
+            "zh": "她早餐喜欢吃面条。",
+            "see": "图里是一份面条。",
+            "ask": "A 问 What does Helen like for breakfast?（Helen 早餐喜欢吃什么？）What（什么）问的是吃的东西，看图可以知道是面条。\nA 用的是 does … like，说的是平时的习惯，所以 B 也用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Helen。"
+              ],
+              [
+                "likes",
+                "喜欢吃",
+                "like 是“喜欢”。主语 She 只有一个人，所以动词后面要加 s，写成 likes。后面接的是食物，所以中文说“喜欢吃”。"
+              ],
+              [
+                "noodles",
+                "面条",
+                "noodle 是“面条”。一份面里有很多根，所以平时都用复数 noodles。"
+              ],
+              [
+                "for breakfast",
+                "早餐",
+                "breakfast 是“早餐”。for breakfast 是固定搭配，意思是“早餐吃……”，breakfast 前面不加 the。英文里它放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "She likes noodles.",
+                "省掉 for breakfast，A 句里已经说过了"
+              ],
+              [
+                "She likes eating noodles for breakfast.",
+                "like doing 是“喜欢做某事”，eat（吃）要写成 eating"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 like 加 s，写成 She like noodles；漏掉 noodles 后面的 s。",
+            "k": "说三餐喜欢吃什么：主语 + like / likes + 食物 + for breakfast / lunch / dinner",
+            "w": [
+              [
+                "noodle",
+                "n.",
+                "面条（常用复数 noodles）"
+              ],
+              [
+                "breakfast",
+                "n.",
+                "早餐"
+              ]
+            ]
+          },
+          "stemZh": "A: Helen 早餐喜欢吃什么？\nB: ______。"
         },
         {
           "num": 77,
@@ -1571,7 +3336,65 @@ window.JINAN_PAPERS.push({
             "Are there any robots in people's homes?",
             "Are there any robots helping with housework in people's homes?",
             "Are there any robots doing housework in people's homes?"
-          ]
+          ],
+          "sit": {
+            "en": "Are there any robots helping in people's homes?",
+            "zh": "有机器人在人们家里帮忙吗？",
+            "see": "图里有一个带轮子的机器人，它在屋子里。",
+            "ask": "B 回答 Yes, there are（是的，有），说明 A 是用 Are there 开头来问的，问的是“有没有”。\nB 又说 And there will be more helping in people's homes（而且将来会有更多在人们家里帮忙的）。more（更多）指更多的机器人，图里画的就是机器人。\n所以 A 问的是：现在有没有机器人在人们家里帮忙。",
+            "parts": [
+              [
+                "Are there any",
+                "有",
+                "There are … 是“有……”。变成问句时，are 放到 there 前面。any 是“任何、一些”，常用在问句里。"
+              ],
+              [
+                "robots",
+                "机器人",
+                "robot 是“机器人”。前面用的是 Are there any，所以要用复数，加 s。"
+              ],
+              [
+                "helping",
+                "帮忙",
+                "help 是“帮忙”。前面已经有动词 Are 了，再说机器人在做什么，要写成 helping。B 句里也是 helping。"
+              ],
+              [
+                "in people's homes",
+                "在人们家里",
+                "people's 是“人们的”，在 people 后面加 's。home 是“家”，这里说的是很多人的家，所以用复数 homes。"
+              ]
+            ],
+            "also": [
+              [
+                "Are there any robots that help in people's homes?",
+                "用 that help 说明是什么样的机器人，这时 help 不加 ing"
+              ],
+              [
+                "Are there any robots in people's homes?",
+                "省掉 helping，只问人们家里有没有机器人"
+              ]
+            ],
+            "e": "不要写成 Are there any robots help in people's homes? 句子里已经有 Are 了，help 要写成 helping。也不要用 Is there 开头，B 是用 are 回答的，robots 也是复数。",
+            "k": "问有没有谁在做某事：Are there any + 复数名词 + 动词 -ing …?",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "help",
+                "v.",
+                "帮忙；帮助"
+              ],
+              [
+                "home",
+                "n.",
+                "家"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 是的，有。而且将来会有更多在人们家里帮忙的。"
         },
         {
           "num": 78,
@@ -1604,7 +3427,65 @@ window.JINAN_PAPERS.push({
             "How long has Ms. Gao been your teacher?",
             "How long has Ms. Gao taught you?",
             "How long has Ms. Gao been teaching you?"
-          ]
+          ],
+          "sit": {
+            "en": "How long has Ms. Gao been a teacher at your school?",
+            "zh": "高老师在你们学校当老师多久了？",
+            "see": "图里有一位戴眼镜的女老师，站在教室的黑板前。",
+            "ask": "B 回答 For one year（一年了），说的是一段时间，所以 A 用 How long（多久）开头。\nB 又说 Ms. Gao came to our school last year（高老师是去年来我们学校的）。看图可以知道她是老师，所以 A 问的是她当老师多久了。\n她从去年到现在一直在这所学校当老师，所以用现在完成时：has / have + 过去分词（和 has、have 搭配用的动词形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "long 是“长的”，How long 问的是“多长时间”。回答是 For one year（一年）这样的一段时间，就用它来问。"
+              ],
+              [
+                "has Ms. Gao",
+                "高老师",
+                "Ms. 是“女士”，这里用来称呼女老师。高老师只有一个人，所以用 has，不用 have。变成问句时，has 放到 Ms. Gao 前面。"
+              ],
+              [
+                "been a teacher",
+                "当老师",
+                "be a teacher 是“当老师”。be 的过去分词是 been，和前面的 has 配在一起，表示从过去一直到现在。"
+              ],
+              [
+                "at your school",
+                "在你们学校",
+                "B 说的是 our school（我们学校），A 问对方，要把 our 换成 your（你们的）。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Ms. Gao taught at your school?",
+                "taught 是 teach（教书）的过去分词"
+              ],
+              [
+                "How long has Ms. Gao been at your school?",
+                "省掉 a teacher，问“高老师在你们学校多久了”"
+              ]
+            ],
+            "e": "不要写成 How long has Ms. Gao come to your school? come（来）是一下子就完成的动作，英文里不能用 How long（多久）来问，所以要换成 been。也不要用 When 来问。When 问的是哪个时候，For one year（一年）说的是多长时间。",
+            "k": "问做了多久：How long has / have + 主语 + 过去分词 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "be",
+                "v.",
+                "是；当（过去分词 been）"
+              ],
+              [
+                "last year",
+                "phr.",
+                "去年"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 一年了。高老师是去年来我们学校的。"
         },
         {
           "num": 79,
@@ -1647,7 +3528,65 @@ window.JINAN_PAPERS.push({
             "You could give her a scarf.",
             "You can buy her a scarf as a birthday gift.",
             "Why not buy a scarf for her?"
-          ]
+          ],
+          "sit": {
+            "en": "You can buy her a scarf.",
+            "zh": "你可以给她买一条围巾。",
+            "see": "图里是一条围巾，一头卷着，另一头摊开。",
+            "ask": "A 想给妈妈准备 a birthday gift（一份生日礼物），又问 Can you give me some advice?（你能给我一些建议吗？）B 回答 Sure（当然可以），所以空格要给一个建议。\n看图可以知道，建议的礼物是围巾。\n给建议可以用 You can（你可以）+ 动词原形（动词不加任何东西的样子）。",
+            "parts": [
+              [
+                "You can",
+                "你可以",
+                "A 说的是 I（我），B 对 A 说话，用 You（你）。can 在这里是“可以”，后面接动词原形。"
+              ],
+              [
+                "buy",
+                "买",
+                "buy 是“买”。前面有 can，所以用原形。"
+              ],
+              [
+                "her",
+                "给她",
+                "her（她）指 A 的妈妈。buy + 人 + 东西，是“给某人买某物”，人在前面，中间不加 for。放在动词后面，要用 her，不用 she。"
+              ],
+              [
+                "a scarf",
+                "一条围巾",
+                "scarf 是“围巾”。说一条，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You can buy a scarf for her.",
+                "东西在前面，人在后面，中间就要加 for"
+              ],
+              [
+                "You should buy her a scarf.",
+                "should 是“应该”，也可以用来给建议"
+              ]
+            ],
+            "e": "不要写成 You can buy she a scarf。放在动词 buy 后面，“她”要用 her。也不要写成 You can buy a scarf her。东西在前面时，人的前面要加 for。",
+            "k": "建议给某人买什么：You can buy + 人 + 东西",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "gift",
+                "n.",
+                "礼物"
+              ],
+              [
+                "advice",
+                "n.",
+                "建议"
+              ]
+            ]
+          },
+          "stemZh": "A: 我想给我妈妈准备一份生日礼物。你能给我一些建议吗？\nB: 当然可以。______。"
         },
         {
           "num": 80,
@@ -1683,7 +3622,65 @@ window.JINAN_PAPERS.push({
             "What's this knife for?",
             "What do people use the knife for?",
             "What are knives used for?"
-          ]
+          ],
+          "sit": {
+            "en": "What is the knife used for?",
+            "zh": "这把刀是用来做什么的？",
+            "see": "图里有一把刀，旁边有几块切下来的东西。",
+            "ask": "B 回答 For cutting up fruit and vegetables（用来切碎水果和蔬菜），说的是用处，所以 A 问的是“用来做什么”。\n图里是一把刀，所以 A 问的是这把刀的用处。\n说的是刀平时的用处，所以用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”，放在句子最前面，问的是用处。"
+              ],
+              [
+                "is",
+                "是",
+                "只有一把刀，所以用 is。变成问句时，is 放到 the knife 前面。"
+              ],
+              [
+                "the knife",
+                "这把刀",
+                "knife 是“刀”，第一个字母 k 不发音。说的就是图里这一把，所以前面加 the。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "use 是“用”，used 是它的过去分词（这里和 is 搭配，表示“被用”的动词形式）。be used for 是固定搭配，意思是“被用来做……”。刀是被人用的，所以写成 is … used。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the knife for?",
+                "省掉 used，意思一样"
+              ],
+              [
+                "What can the knife be used for?",
+                "多了 can（能），问“能用来做什么”，can 后面用 be"
+              ]
+            ],
+            "e": "不要漏掉最后的 for，写成 What is the knife used? B 是用 For 开头回答的，问句里也要有 for。也不要写成 What does the knife use for? 刀不会自己用东西，它是被人用的。",
+            "k": "问东西的用处：What is + 东西 + used for?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "knife",
+                "n.",
+                "刀"
+              ],
+              [
+                "cut up",
+                "phr.",
+                "切碎"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 用来切碎水果和蔬菜。"
         }
       ],
       "handout": {
@@ -1756,7 +3753,60 @@ window.JINAN_PAPERS.push({
             "Carrots are my favourite.",
             "My favorite is carrots.",
             "My favourite is carrots."
-          ]
+          ],
+          "sit": {
+            "en": "My favorite vegetable is carrots.",
+            "zh": "我最喜欢的蔬菜是胡萝卜。",
+            "see": "图里有几根胡萝卜。",
+            "ask": "A 问 What's your favorite vegetable?（你最喜欢的蔬菜是什么？）B 要说出一种蔬菜，看图可以知道是胡萝卜。\nA 用的是 What's，也就是 What is，说的是现在的情况，所以 B 也用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "My favorite vegetable",
+                "我最喜欢的蔬菜",
+                "A 问的是 your（你的），B 回答时换成 My（我的）。favorite 是“最喜欢的”，本身就有“最”的意思，前面不再加 most。vegetable 是“蔬菜”。"
+              ],
+              [
+                "is",
+                "是",
+                "主语（句子说的是什么）My favorite vegetable（我最喜欢的蔬菜）说的是一种蔬菜，所以用 is。"
+              ],
+              [
+                "carrots",
+                "胡萝卜",
+                "carrot 是“胡萝卜”。说的是这一类蔬菜，不是某一根，所以加 s，写成 carrots。"
+              ]
+            ],
+            "also": [
+              [
+                "I like carrots best.",
+                "like … best 是“最喜欢……”"
+              ],
+              [
+                "Carrots are my favorite vegetable.",
+                "把胡萝卜放在前面，主语 Carrots 是复数，所以用 are"
+              ]
+            ],
+            "e": "常见的错有两个：carrot 不加 s，写成 is carrot，胡萝卜能一根一根数，不能什么都不加、只写 carrot；写成 My favorite vegetable are carrots，动词要跟着前面的 vegetable（蔬菜）走，用 is。",
+            "k": "说最喜欢的东西：My favorite + 名词 + is + 东西",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "vegetable",
+                "n.",
+                "蔬菜"
+              ],
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ]
+            ]
+          },
+          "stemZh": "A: 你最喜欢的蔬菜是什么？\nB: ______。"
         },
         {
           "num": 77,
@@ -1787,7 +3837,64 @@ window.JINAN_PAPERS.push({
             "What is the weather going to be like?",
             "What will tomorrow's weather be like?",
             "How will tomorrow's weather be?"
-          ]
+          ],
+          "sit": {
+            "en": "What will the weather be like?",
+            "zh": "天气会怎么样？",
+            "see": "图里有云，云下面在下雨。",
+            "ask": "A 先说 It's hot these days（这些天很热），说的是天气。B 回答 It will be rainy tomorrow（明天会下雨），说的也是天气，所以空格问的是“天气会怎么样”。\nB 用了 will（会、将要），说的是明天，还没有到，所以 A 也用 will 来问。",
+            "parts": [
+              [
+                "What",
+                "怎么样",
+                "What 和句子最后的 like 连在一起用，What … like 是“……怎么样”。"
+              ],
+              [
+                "will",
+                "会",
+                "will 是“会、将要”，说以后的事。问句里 will 放在主语前面。"
+              ],
+              [
+                "the weather",
+                "天气",
+                "weather 是“天气”。说的是当地的天气，两个人都知道，所以前面用 the。"
+              ],
+              [
+                "be like",
+                "",
+                "like 在这里是“像”，不是“喜欢”，和前面的 What 合起来问“怎么样”。will 后面用动词原形（词典里的写法），is 的原形是 be，所以写 be like。"
+              ]
+            ],
+            "also": [
+              [
+                "What will the weather be like tomorrow?",
+                "多了 tomorrow（明天）"
+              ],
+              [
+                "How will the weather be tomorrow?",
+                "用 How（怎么样）来问，最后就不写 like"
+              ],
+              [
+                "What's the weather going to be like?",
+                "be going to 也表示以后的事"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How will the weather be like?，用了 How 就不写 like，用了 What 才写 like；写成 What is the weather like?，这句话问的是现在的天气，和 B 的 will 对不上。",
+            "k": "问以后的天气：What will the weather be like + 时间?",
+            "w": [
+              [
+                "weather",
+                "n.",
+                "天气"
+              ],
+              [
+                "rainy",
+                "adj.",
+                "下雨的；多雨的"
+              ]
+            ]
+          },
+          "stemZh": "A: 这些天很热。______？\nB: 明天会下雨。"
         },
         {
           "num": 78,
@@ -1812,7 +3919,65 @@ window.JINAN_PAPERS.push({
             "Who did you travel to Xueye Lake with?",
             "Who did you go to Xueye Lake with last weekend?",
             "Who went to Xueye Lake with you last weekend?"
-          ]
+          ],
+          "sit": {
+            "en": "Who did you go to Xueye Lake with?",
+            "zh": "你和谁一起去了雪野湖？",
+            "see": "图里是湖边的风景，右下角写着“雪野湖”。",
+            "ask": "B 回答 I went there with my family（我和家人一起去了那里），说的是和谁一起去的，所以 A 问的是“和谁”，用 Who（谁）开头。\nthere（那里）指图里的雪野湖，A 的问句里要把这个地名写出来。\nB 用了 went，它是 go（去）的过去式，说明是过去的事，A 问的时候要用 did。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "Who 是“谁”，用来问人，放在句子最前面。"
+              ],
+              [
+                "did you",
+                "你",
+                "问过去的事，用 did，放在主语 you 前面。B 说的是 I（我），A 问对方，用 you（你）。"
+              ],
+              [
+                "go to",
+                "去了",
+                "go to + 地方，是“去某地”。前面已经有 did 表示过去，所以 go 用原形。"
+              ],
+              [
+                "Xueye Lake",
+                "雪野湖",
+                "雪野用拼音 Xueye，湖是 Lake。这是地名，两个词的第一个字母都要大写。"
+              ],
+              [
+                "with",
+                "和",
+                "with 是“和……一起”。with 后面本来要写人，现在人变成了 Who，放到了最前面，with 就留在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Who went to Xueye Lake with you?",
+                "意思是“谁和你一起去了雪野湖”，这时 Who 是主语，不用 did，直接用 went"
+              ],
+              [
+                "With whom did you go to Xueye Lake?",
+                "把 with 也放到最前面，这时 Who 要写成 whom"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 with，写成 Who did you go to Xueye Lake?，就没有“和谁一起”的意思了；写成 Who did you went to，用了 did，后面要用原形 go。",
+            "k": "问和谁一起去：Who did you go to + 地方 + with?",
+            "w": [
+              [
+                "with",
+                "prep.",
+                "和……一起"
+              ],
+              [
+                "lake",
+                "n.",
+                "湖"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 我和家人一起去了那里。"
         },
         {
           "num": 79,
@@ -1941,7 +4106,60 @@ window.JINAN_PAPERS.push({
             "will you please hang up the picture?",
             "will you help me to hang up the photo?",
             "will you help me to put up the photo?"
-          ]
+          ],
+          "sit": {
+            "en": "Could you help me put up the photo?",
+            "zh": "你能帮我把照片挂起来吗？",
+            "see": "图里一个男孩正把一个相框往墙上挂，旁边有一位女士，手伸向男孩那边。",
+            "ask": "B 回答 Sure, mom. I'm coming（好的，妈妈，我这就来）。说明 A 是妈妈，她在请 Tom（汤姆）帮忙。\n看图可以知道，要帮的忙是把照片挂到墙上。\n客气地请人帮忙，用 Could you + 动词原形。这里的 could 表示客气，说的不是过去的事。",
+            "parts": [
+              [
+                "Could you",
+                "你能",
+                "Could you …? 是“你能……吗”，用来客气地请别人做事。"
+              ],
+              [
+                "help me",
+                "帮我",
+                "help 是“帮助”。Could you 后面用动词原形，所以写 help。说话的是妈妈自己，帮的是“我”，help 后面用 me，不用 I。"
+              ],
+              [
+                "put up",
+                "挂起来",
+                "put up 是固定搭配，这里是“挂起、张贴”。help me 后面直接用动词原形 put，写 to put up 也对。"
+              ],
+              [
+                "the photo",
+                "照片",
+                "photo 是“照片”。说的是图里的那一张，前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please help me hang up the photo?",
+                "多了 please（请），hang up 也是“挂起来”"
+              ],
+              [
+                "Could you help me hang the photo on the wall?",
+                "hang … on the wall 是“把……挂在墙上”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 help me putting up，help me（帮我）后面不能用 putting，要用动词原形 put；空格前面是 Tom 和逗号，句子还没有结束，所以写进空格时 could 的 c 要小写。",
+            "k": "客气地请人帮忙：Could you help me + 动词原形 …?",
+            "w": [
+              [
+                "put up",
+                "phr.",
+                "挂起；张贴"
+              ],
+              [
+                "photo",
+                "n.",
+                "照片"
+              ]
+            ]
+          },
+          "stemZh": "A: Tom，______？\nB: 好的，妈妈。我这就来。"
         },
         {
           "num": 80,
@@ -1994,7 +4212,70 @@ window.JINAN_PAPERS.push({
             "I join it because I want to protect the earth.",
             "I join the club because I want to protect the earth.",
             "Because I want to protect the world."
-          ]
+          ],
+          "sit": {
+            "en": "Because I want to help protect the earth.",
+            "zh": "因为我想帮忙保护地球。",
+            "see": "图里有一个地球，上面和下面各有一只手护着它。",
+            "ask": "A 问 Why do you join the environment club?（你为什么加入环保社团？）Why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n图里两只手护着地球，说明原因是想保护地球。\nA 用的是 do，说的是现在的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Because 是“因为”，用来回答 Why（为什么）。后面要接一个完整的句子。"
+              ],
+              [
+                "I want to",
+                "我想",
+                "A 问的是 you（你），B 回答时用 I（我）。want to + 动词原形，是“想做某事”。"
+              ],
+              [
+                "help",
+                "帮忙",
+                "help 是“帮忙、帮助”。前面有 want to，所以用原形。"
+              ],
+              [
+                "protect",
+                "保护",
+                "protect 是“保护”。help 后面可以直接接动词原形，所以写 protect。"
+              ],
+              [
+                "the earth",
+                "地球",
+                "earth 是“地球”。地球只有一个，前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Because I want to help save the earth.",
+                "save 是“拯救”"
+              ],
+              [
+                "Because I want to help protect our planet.",
+                "planet 是“行星”，our planet（我们的星球）指的就是地球"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 I want help protect，want（想）后面接动词时要有 to；写成 Because of I want to，because of 后面不能接句子，这里只用 Because。",
+            "k": "回答原因：Because I want to + 动词原形",
+            "w": [
+              [
+                "protect",
+                "v.",
+                "保护"
+              ],
+              [
+                "the earth",
+                "phr.",
+                "地球"
+              ],
+              [
+                "environment",
+                "n.",
+                "环境"
+              ]
+            ]
+          },
+          "stemZh": "A: 你为什么加入环保社团？\nB: ______。"
         }
       ],
       "handout": {
@@ -2058,7 +4339,59 @@ window.JINAN_PAPERS.push({
             "What is the colour of the sweater?",
             "What's the color of your sweater?",
             "What is the color of your sweater?"
-          ]
+          ],
+          "sit": {
+            "en": "What color is the sweater?",
+            "zh": "这件毛衣是什么颜色的？",
+            "see": "图里是一件长袖毛衣。",
+            "ask": "B 回答 It's blue.（它是蓝色的。）说的是颜色，所以 A 问的是“什么颜色”，用 What color 开头。\nIt（它）指图里的毛衣。\nB 用的是 is，说的是现在的样子，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What color",
+                "什么颜色",
+                "color 是“颜色”，What color 是“什么颜色”。这两个词要连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "毛衣只有一件，所以用 is。变成问句时，is 放到 the sweater 前面。"
+              ],
+              [
+                "the sweater",
+                "这件毛衣",
+                "sweater 是“毛衣”。前面加 the，指图里的这件。"
+              ]
+            ],
+            "also": [
+              [
+                "What color is your sweater?",
+                "your 是“你的”，问对方的毛衣"
+              ],
+              [
+                "What's the color of the sweater?",
+                "the color of … 是“……的颜色”"
+              ],
+              [
+                "What colour is the sweater?",
+                "colour 是英国的拼写，意思一样"
+              ]
+            ],
+            "e": "不要把 color 和 What 分开，写成 What is color the sweater? 也不要写成 What color are the sweater?，毛衣只有一件，要用 is。",
+            "k": "问颜色：What color is + 一样东西?",
+            "w": [
+              [
+                "color",
+                "n.",
+                "颜色"
+              ],
+              [
+                "sweater",
+                "n.",
+                "毛衣"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？ / B: 它是蓝色的。"
         },
         {
           "num": 77,
@@ -2093,7 +4426,69 @@ window.JINAN_PAPERS.push({
             "Mike rode a bike to school.",
             "Mike got to school by bike.",
             "Mike went to school by bike."
-          ]
+          ],
+          "sit": {
+            "en": "He rode his bike to school.",
+            "zh": "他是骑自行车去学校的。",
+            "see": "图里有一个背着书包的男孩正在骑自行车。",
+            "ask": "A 问 How did Mike get to school yesterday?（Mike 昨天是怎么去学校的？）How（怎样）问的是去的方式，看图可以知道是骑自行车。\nA 用了 did 和 yesterday（昨天），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Mike。"
+              ],
+              [
+                "rode",
+                "骑",
+                "ride（骑）的过去式是 rode，这个词要单独记。"
+              ],
+              [
+                "his bike",
+                "自行车",
+                "bike 是“自行车”。his 是“他的”，说的是 Mike 自己的车，中文里可以不说。英文里 bike 前面要有 his、a 或 the，不能什么都不加。"
+              ],
+              [
+                "to school",
+                "去学校",
+                "to 是“到；去”。去上学用 to school，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He went to school by bike.",
+                "by bike 是“骑自行车”，went 是 go（去）的过去式"
+              ],
+              [
+                "He got to school by bike.",
+                "get to 是“到达”，got 是 get 的过去式"
+              ],
+              [
+                "He rode a bike to school.",
+                "a bike 是“一辆自行车”"
+              ]
+            ],
+            "e": "不要写成 He rides his bike to school。昨天的事要用过去式 rode。用 by 的时候，写 by bike，不要写成 by his bike 或 by a bike。",
+            "k": "说怎么去的：主语 + rode + 车 + to + 地方；went to + 地方 + by bike",
+            "w": [
+              [
+                "ride",
+                "v.",
+                "骑（过去式 rode）"
+              ],
+              [
+                "by bike",
+                "phr.",
+                "骑自行车"
+              ],
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ]
+            ]
+          },
+          "stemZh": "A: Mike 昨天是怎么去学校的？ / B: ______。"
         },
         {
           "num": 78,
@@ -2115,7 +4510,55 @@ window.JINAN_PAPERS.push({
             "What does she look like?",
             "What kind of hair does Mary have?",
             "What kind of hair does she have?"
-          ]
+          ],
+          "sit": {
+            "en": "What does Mary look like?",
+            "zh": "Mary 长什么样子？",
+            "see": "图里有一个女孩，头发又长又直。右上角写着她的名字 Mary。",
+            "ask": "B 回答 She has long straight hair.（她留着长长的直发。）说的是外表，所以 A 问的是“长什么样子”。\nShe（她）指图里的 Mary。\nB 用的 has（有）是一般现在时，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "What",
+                "什么样子",
+                "What 和后面的 look like 连起来用，问“长什么样子”。What 放在句子最前面。"
+              ],
+              [
+                "does Mary",
+                "Mary",
+                "句子里的动词是 look（看起来），用一般现在时来问，要在 Mary 前面加 does。Mary 是一个人，可以换成 she（她），所以用 does，不用 do。does 只用来帮助提问，中文里没有对应的字。"
+              ],
+              [
+                "look like",
+                "长",
+                "look like 是“看起来像……”，和 What 一起用来问人的长相。前面有 does，所以 look 用原形，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What does she look like?",
+                "用 she（她）代替 Mary"
+              ],
+              [
+                "What kind of hair does Mary have?",
+                "只问头发，问的是“留着什么样的头发”"
+              ]
+            ],
+            "e": "不要写成 What is Mary like? 这句多用来问性格，不是专门问长相。也不要写成 What does Mary looks like?，前面有 does，look 就用原形。",
+            "k": "问长相：What does + 一个人 + look like?",
+            "w": [
+              [
+                "look like",
+                "phr.",
+                "看起来像；长得……"
+              ],
+              [
+                "straight",
+                "adj.",
+                "直的"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？ / B: 她留着长长的直发。"
         },
         {
           "num": 79,
@@ -2153,7 +4596,69 @@ window.JINAN_PAPERS.push({
             "Sam runs faster than he does.",
             "Sam runs faster than Tom does.",
             "Sam's the winner."
-          ]
+          ],
+          "sit": {
+            "en": "Sam runs faster than him.",
+            "zh": "Sam 跑得比他快。",
+            "see": "图里有两个男孩在跑步，都朝左边跑。标着 Sam 的男孩在前面，标着 Tom 的男孩在后面。",
+            "ask": "A 问 Is Tom the winner of the running race?（Tom 是这场赛跑的获胜者吗？）B 说 No, he isn't.（不，他不是。）空格要说明为什么不是。\n看图，Sam 跑在 Tom 前面，所以说“Sam 跑得比他快”。\n两个人比较，用比较级（表示“更……”的形式）加 than（比）。A 用的是 Is，B 也用一般现在时。",
+            "parts": [
+              [
+                "Sam",
+                "Sam",
+                "跑在前面的是 Sam，所以用 Sam 开头。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。Sam 是一个人，说的是“他”，一般现在时的动词后面要加 s。"
+              ],
+              [
+                "faster",
+                "快",
+                "fast 是“快”，加 er 写成 faster，是“更快”。"
+              ],
+              [
+                "than him",
+                "比他",
+                "than 是“比”，放在比较的人前面。him（他）指 Tom。he（他）放到 than 后面，平时多写成 him。"
+              ]
+            ],
+            "also": [
+              [
+                "Sam is faster than him.",
+                "用 is faster，说“Sam 比他更快”"
+              ],
+              [
+                "Sam runs faster than Tom.",
+                "不用 him，直接写名字 Tom"
+              ],
+              [
+                "Sam runs faster than he does.",
+                "than 后面写成 he does，does 代替 runs"
+              ]
+            ],
+            "e": "不要写成 Sam runs more faster than him。faster 已经是“更快”，前面不能再加 more（更）。也不要把两个人写反，跑在前面的是 Sam。",
+            "k": "两个人比较：A + 动词 + 比较级 + than + B",
+            "w": [
+              [
+                "fast",
+                "adv.",
+                "快地（比较级 faster）"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "winner",
+                "n.",
+                "获胜者"
+              ]
+            ]
+          },
+          "stemZh": "A: Tom 是这场赛跑的获胜者吗？ / B: 不，他不是。______。"
         },
         {
           "num": 80,
@@ -2184,7 +4689,69 @@ window.JINAN_PAPERS.push({
             "I was playing the piano at that moment.",
             "I was playing the piano at 4:00 yesterday afternoon.",
             "I didn't notice it because I was playing the piano."
-          ]
+          ],
+          "sit": {
+            "en": "I was playing the piano at that time.",
+            "zh": "那时我正在弹钢琴。",
+            "see": "图里有一个女孩坐在凳子上，双手放在琴键上，正在弹钢琴。",
+            "ask": "A 说昨天下午 4:00 雨下得很大，又问 Did you notice it?（你注意到了吗？）B 说 Really?（真的吗？）说明 B 没有注意到下雨，空格要说 B 那时正在做什么。\n看图，是在弹钢琴。\n昨天下午 4:00 是过去的一个时间，说那时正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "was playing",
+                "正在弹",
+                "play 后面接乐器，是“演奏”，这里就是“弹”。说过去那个时候正在做，用 was + playing。主语是 I，所以用 was。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "piano 是“钢琴”。play 后面接乐器时，乐器前面要加 the。"
+              ],
+              [
+                "at that time",
+                "那时",
+                "at that time 是“在那时”，指昨天下午 4:00。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing the piano.",
+                "不写 at that time 也可以"
+              ],
+              [
+                "I was practicing the piano at that time.",
+                "practice 是“练习”，说正在练钢琴"
+              ],
+              [
+                "I was playing the piano at 4:00 yesterday afternoon.",
+                "把具体时间说出来"
+              ]
+            ],
+            "e": "不要写成 I am playing the piano at that time。昨天的事是过去，am 要换成 was。也不要漏掉 piano 前面的 the。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing + at that time",
+            "w": [
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "at that time",
+                "phr.",
+                "在那时"
+              ],
+              [
+                "notice",
+                "v.",
+                "注意到"
+              ]
+            ]
+          },
+          "stemZh": "A: 昨天下午 4:00 雨下得很大。你注意到了吗？ / B: 真的吗？______。"
         }
       ],
       "handout": {
@@ -2240,7 +4807,50 @@ window.JINAN_PAPERS.push({
             "They are on the couch.",
             "They're on the couch.",
             "The books are on the couch."
-          ]
+          ],
+          "sit": {
+            "en": "They are on the sofa.",
+            "zh": "它们在沙发上。",
+            "see": "图里是一张沙发，沙发上放着几本书。",
+            "ask": "A 问 Where are the books?（书在哪里？）B 要说出书的位置。看图，书在沙发上。\nA 用的是 are，问的是现在在哪里，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "A 句里已经说过 the books（这些书），回答时用 They（它们）代替。书不止一本，所以不用 It（它）。"
+              ],
+              [
+                "are",
+                "在",
+                "are 是 be 的一种形式，后面接地点时是“在”。主语 They 是复数，所以用 are。"
+              ],
+              [
+                "on the sofa",
+                "沙发上",
+                "on 是“在……上面”，书放在沙发的面上，所以用 on。sofa 是“沙发”，前面加 the，指图里的这张。"
+              ]
+            ],
+            "also": [
+              [
+                "The books are on the sofa.",
+                "不用 They，直接写 The books"
+              ],
+              [
+                "They are on the couch.",
+                "couch 也是“沙发”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 It is on the sofa，书有好几本，要用 They are；只写 On the sofa，题目要写一个完整的句子，不能少了主语和 are。",
+            "k": "回答在哪里：They are + on / in / under + 地方",
+            "w": [
+              [
+                "sofa",
+                "n.",
+                "沙发"
+              ]
+            ]
+          },
+          "stemZh": "A：书在哪里？\nB：______。"
         },
         {
           "num": 77,
@@ -2282,7 +4892,69 @@ window.JINAN_PAPERS.push({
             "Did you switch the light off before you left the room?",
             "Did you switch the lights off when you left the room?",
             "Did you switch the lights off before you left the room?"
-          ]
+          ],
+          "sit": {
+            "en": "Did you turn off the light?",
+            "zh": "你关灯了吗？",
+            "see": "图里有一根手指按着墙上的开关，旁边画着一个灯泡，灯泡上打了叉，意思是把灯关掉。",
+            "ask": "B 回答 Yes, I did.（是的，我做了。）用 did 回答，说明 A 是用 Did 开头来问的，问的是过去做没做。\nB 又说 It can save electricity.（这样能省电。）看图，省电的办法就是关灯。",
+            "parts": [
+              [
+                "Did",
+                "了吗",
+                "问过去做了没有，把 Did 放在句子最前面。B 用 did 回答，正好对得上。"
+              ],
+              [
+                "you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "turn off",
+                "关",
+                "turn off 是“关掉（灯、电器）”。前面已经有 Did，所以 turn 用原形，不写 turned。"
+              ],
+              [
+                "the light",
+                "灯",
+                "light 是“灯”。前面加 the，指两个人都知道的那盏灯。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you turn the light off?",
+                "off 也可以放到 the light 后面"
+              ],
+              [
+                "Did you turn off the lights?",
+                "lights 是复数，指不止一盏灯"
+              ],
+              [
+                "Did you turn off the light when you left the room?",
+                "多说了“你离开房间的时候”"
+              ]
+            ],
+            "e": "不要写成 Did you turned off the light? 前面有 Did，turn 就用原形。也不要写成 turn on，turn on 是“打开”，意思正好相反。",
+            "k": "问过去做了没有：Did you + 动词原形 …?",
+            "w": [
+              [
+                "turn off",
+                "phr.",
+                "关掉（灯、电器）"
+              ],
+              [
+                "save",
+                "v.",
+                "节约"
+              ],
+              [
+                "electricity",
+                "n.",
+                "电"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，我做了。这样能省电。"
         },
         {
           "num": 78,
@@ -2307,7 +4979,65 @@ window.JINAN_PAPERS.push({
             "He will be a pilot.",
             "He'll be a pilot.",
             "Dave will be a pilot."
-          ]
+          ],
+          "sit": {
+            "en": "He is going to be a pilot.",
+            "zh": "他打算当飞行员。",
+            "see": "图里是一架飞机，左上角写着名字 Dave。",
+            "ask": "A 问 Is Dave going to be a cook?（Dave 打算当厨师吗？）B 说 No（不是），空格要说出 Dave 打算当什么。\n图里画的是飞机，对应的职业是飞行员。\nA 用 be going to 问以后的打算，所以 B 也用 be going to 来回答。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Dave。"
+              ],
+              [
+                "is going to",
+                "打算",
+                "be going to 是“打算；将要”，说以后的事。主语 He 是一个人，所以 be 写成 is。"
+              ],
+              [
+                "be",
+                "当",
+                "be 在这里是“当；成为”。going to 后面用动词原形，所以写 be，不写 is。"
+              ],
+              [
+                "a pilot",
+                "飞行员",
+                "pilot 是“飞行员”。说一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He will be a pilot.",
+                "will 也表示将来，后面同样接 be"
+              ],
+              [
+                "Dave is going to be a pilot.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "最容易漏掉 be，写成 He is going to a pilot。说以后的打算时，going to 后面要有动词，“当飞行员”是 be a pilot。也不要漏掉 pilot 前面的 a。",
+            "k": "说以后打算当什么：主语 + is going to be + a / an + 职业",
+            "w": [
+              [
+                "pilot",
+                "n.",
+                "飞行员"
+              ],
+              [
+                "be going to",
+                "phr.",
+                "打算；将要"
+              ],
+              [
+                "cook",
+                "n.",
+                "厨师"
+              ]
+            ]
+          },
+          "stemZh": "A：Dave 打算当厨师吗？\nB：不是。______。"
         },
         {
           "num": 79,
@@ -2337,7 +5067,69 @@ window.JINAN_PAPERS.push({
             "How long has she learned the violin?",
             "How long has she learnt the violin?",
             "How long has she been learning the violin?"
-          ]
+          ],
+          "sit": {
+            "en": "How long has Lin Hui played the violin?",
+            "zh": "Lin Hui 拉小提琴多久了？",
+            "see": "图里有一个女孩在拉小提琴，旁边写着她的名字 Lin Hui。",
+            "ask": "B 回答 For 6 years.（6 年了。）是一段时间，所以 A 问的是“多久了”，用 How long 开头。\nB 又说 She is in the school music club now.（她现在在学校的音乐俱乐部里。）She（她）指图里的 Lin Hui，她在拉小提琴。\n从 6 年前一直拉到现在，用现在完成时：has + 过去分词（动词和 have、has 连用时的形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "How long 是“多久”，问一件事持续了多长时间。B 用 For 6 years 回答，正好对得上。"
+              ],
+              [
+                "has Lin Hui",
+                "Lin Hui",
+                "现在完成时变成问句时，has 放到人的前面。Lin Hui 是一个人，所以用 has，不用 have。"
+              ],
+              [
+                "played",
+                "拉",
+                "play 后面接乐器，是“演奏”，这里就是“拉”。前面有 has，所以用过去分词 played。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Lin Hui been playing the violin?",
+                "has been playing 强调从过去一直拉到现在"
+              ],
+              [
+                "How long has Lin Hui learned the violin?",
+                "learned 是 learn（学）的过去分词，问学了多久"
+              ],
+              [
+                "How long has she played the violin?",
+                "用 she（她）代替 Lin Hui"
+              ]
+            ],
+            "e": "不要写成 How long did Lin Hui play the violin? 用 did 问，是说以前拉过一段时间，没有说到现在。B 说的是到现在已经 6 年了，所以用 has played。也不要漏掉 violin 前面的 the。",
+            "k": "问持续了多久：How long has + 一个人 + 过去分词 …?",
+            "w": [
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ],
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：6 年了。她现在在学校的音乐俱乐部里。"
         },
         {
           "num": 80,
@@ -2376,7 +5168,69 @@ window.JINAN_PAPERS.push({
             "You're supposed to knock on the door first.",
             "You're supposed to knock at the door.",
             "You're supposed to knock at the door first."
-          ]
+          ],
+          "sit": {
+            "en": "We are supposed to knock on the door.",
+            "zh": "我们应该敲门。",
+            "see": "图里有一个扎着马尾的学生站在门前，抬起一只手，正要敲门。",
+            "ask": "A 问 What are we supposed to do before entering Mr. Green's office?（进入 Green 先生的办公室之前，我们应该做什么？）B 要说出应该做的事。看图，是敲门。\nA 用 are we supposed to do（我们应该做）来问，B 用同样的说法回答：把 We 放回 are 前面，再把 do（做）换成“敲门”。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），B 也是其中一个，所以用 We（我们）回答。"
+              ],
+              [
+                "are supposed to",
+                "应该",
+                "be supposed to 是“应该”，后面接动词原形。主语 We 是复数，所以 be 写成 are。"
+              ],
+              [
+                "knock on",
+                "敲",
+                "knock 是“敲”，敲门时后面要加 on，整个搭配是 knock on the door。前面是 to，所以 knock 用原形。"
+              ],
+              [
+                "the door",
+                "门",
+                "door 是“门”。前面加 the，指办公室的那扇门。"
+              ]
+            ],
+            "also": [
+              [
+                "You are supposed to knock on the door.",
+                "B 对着 A 说“你们应该”，主语换成 You"
+              ],
+              [
+                "You are supposed to knock at the door.",
+                "knock at the door 也是“敲门”"
+              ],
+              [
+                "We are supposed to knock on the door first.",
+                "多加了 first（先）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 on，写成 knock the door；漏掉 are，写成 We supposed to knock on the door。",
+            "k": "说应该做什么：主语 + am / is / are supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to",
+                "phr.",
+                "应该"
+              ],
+              [
+                "knock on the door",
+                "phr.",
+                "敲门"
+              ],
+              [
+                "enter",
+                "v.",
+                "进入"
+              ]
+            ]
+          },
+          "stemZh": "A：进入 Green 先生的办公室之前，我们应该做什么？\nB：______。"
         }
       ],
       "handout": {
@@ -2449,7 +5303,64 @@ window.JINAN_PAPERS.push({
             "I like summer because I can eat ice cream.",
             "I like it because I can eat ice cream.",
             "Because we can eat ice cream in summer."
-          ]
+          ],
+          "sit": {
+            "en": "Because I can eat ice cream.",
+            "zh": "因为我能吃冰淇淋。",
+            "see": "图里有一个女孩趴在桌边，手里拿着冰淇淋。",
+            "ask": "A 问 Why do you like summer?（你为什么喜欢夏天？）Why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n看图可以知道，原因是能吃冰淇淋。\nA 用的是 do … like，说的是平时的情况，所以 B 也说平时的情况，用 can（能）+ 动词原形（词典里的写法）。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Because 是“因为”，用来回答 Why（为什么）。后面要接一个完整的句子，有主语（句子说的是谁），也有动词。"
+              ],
+              [
+                "I can",
+                "我能",
+                "A 问的是 you（你），B 回答时换成 I（我）。can 是“能、可以”。"
+              ],
+              [
+                "eat",
+                "吃",
+                "can 后面的动词用原形，所以写 eat，不加 s，也不加 ing。"
+              ],
+              [
+                "ice cream",
+                "冰淇淋",
+                "ice cream 是“冰淇淋”。这里说的是这种食物，不去数有几个，所以前面不加 an，后面也不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Because I can have ice cream.",
+                "have 也有“吃”的意思"
+              ],
+              [
+                "Because I like eating ice cream.",
+                "意思是“因为我喜欢吃冰淇淋”，like 后面用 eating，也可以用 to eat"
+              ],
+              [
+                "Because I can eat lots of ice cream.",
+                "多了 lots of（很多）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉主语，写成 Because can eat ice cream；写成 I can eating ice cream，can 后面要用动词原形 eat。",
+            "k": "回答原因：Because + 主语 + can + 动词原形",
+            "w": [
+              [
+                "because",
+                "conj.",
+                "因为"
+              ],
+              [
+                "ice cream",
+                "n.",
+                "冰淇淋"
+              ]
+            ]
+          },
+          "stemZh": "A: 你为什么喜欢夏天？\nB: ______。"
         },
         {
           "num": 77,
@@ -2485,7 +5396,60 @@ window.JINAN_PAPERS.push({
             "He'd like to be an architect.",
             "He wants to be an engineer in the future.",
             "He wants to be an architect in the future."
-          ]
+          ],
+          "sit": {
+            "en": "He wants to be an engineer.",
+            "zh": "他想当一名工程师。",
+            "see": "图里的人戴着安全帽，站在工地上看图纸，身后有塔吊和高楼。",
+            "ask": "A 问 What does Bob want to be when he grows up?（鲍勃长大后想当什么？）问的是职业，看图可以知道是工程师。\nA 用的是 does … want，说的是现在的想法，所以 B 也用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Bob（鲍勃）。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to + 动词原形，是“想做某事”。want to be 是“想当”，后面接职业。主语 He 只有一个人，所以 want 后面要加 s；to 后面的 be 用原形。"
+              ],
+              [
+                "an engineer",
+                "一名工程师",
+                "engineer 是“工程师”。说一个人的职业，前面要加 a 或 an。用 a 还是 an 要看读音，engineer 开头读 /e/，是元音，所以用 an。"
+              ]
+            ],
+            "also": [
+              [
+                "He wants to be an architect.",
+                "architect 是“建筑师”，也符合图，前面同样用 an"
+              ],
+              [
+                "He wants to become an engineer.",
+                "become 是“成为”，和 be 意思差不多"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 He want to be；把 an engineer 写成 a engineer。",
+            "k": "说想当什么：He / She wants to be + a / an + 职业",
+            "w": [
+              [
+                "engineer",
+                "n.",
+                "工程师"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          },
+          "stemZh": "A: Bob 长大后想当什么？\nB: ______。"
         },
         {
           "num": 78,
@@ -2526,7 +5490,55 @@ window.JINAN_PAPERS.push({
             "We'll celebrate it by making zongzi.",
             "My family will make zongzi.",
             "My family will make zongzi together."
-          ]
+          ],
+          "sit": {
+            "en": "We will make zongzi.",
+            "zh": "我们会包粽子。",
+            "see": "图里一家人围在桌边，低着头，手里都在包东西，桌上放着碗。",
+            "ask": "A 问 How will your family celebrate the Dragon Boat Festival?（你们家将怎样庆祝端午节？）B 要说出打算做的事。端午节一家人围着桌子动手，是在包粽子。\nA 用了 will（会、将要），说的是以后的事，所以 B 也用 will + 动词原形。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 your family（你们家），B 说自己一家人，所以用 We（我们）。"
+              ],
+              [
+                "will",
+                "会",
+                "will 是“会、将要”，说以后的事。不管主语是谁，will 都不变。"
+              ],
+              [
+                "make zongzi",
+                "包粽子",
+                "“包粽子”就是做粽子，用 make（做）。will 后面用动词原形，所以写 make。粽子可以直接用拼音 zongzi，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We'll make zongzi together.",
+                "多了 together（一起）"
+              ],
+              [
+                "We will make rice dumplings.",
+                "rice dumplings 也可以指“粽子”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 will，写成 We make zongzi，和 A 问的以后的事对不上；写成 We will making zongzi，will 后面要用动词原形 make。",
+            "k": "说以后要做的事：We will + 动词原形",
+            "w": [
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ],
+              [
+                "the Dragon Boat Festival",
+                "phr.",
+                "端午节"
+              ]
+            ]
+          },
+          "stemZh": "A: 你们家将怎样庆祝端午节？\nB: ______。"
         },
         {
           "num": 79,
@@ -2561,7 +5573,69 @@ window.JINAN_PAPERS.push({
             "Which is the biggest of the four lakes?",
             "Which lake is the largest of the four?",
             "Which lake is the biggest of the four?"
-          ]
+          ],
+          "sit": {
+            "en": "Which is the largest lake in China?",
+            "zh": "中国最大的湖是哪个？",
+            "see": "图里比较了四个湖的面积。青海湖是 4340 平方千米，另外三个湖是 2933、2432 和 2425，青海湖最大。",
+            "ask": "B 回答 Qinghai Lake（青海湖），说出的是一个湖，所以 A 问的是“哪个湖”，用 Which（哪个）开头。\nB 接着说了面积，图里又拿四个湖来比，青海湖的数字最大。青海湖是中国最大的湖，所以 A 问的是“中国最大的湖是哪个”。\n说的是事实，用一般现在时（说现在的情况或事实）。",
+            "parts": [
+              [
+                "Which",
+                "哪个",
+                "Which 是“哪个”，用来从几个里面问出一个。"
+              ],
+              [
+                "is",
+                "是",
+                "问的是一个湖，所以用 is。问句里 is 紧跟在 Which 后面。"
+              ],
+              [
+                "the largest lake",
+                "最大的湖",
+                "large 是“大的”。三个或三个以上放在一起比，说“最大的”，就在 large 后面加 st，写成 largest（这种表示“最……”的形式叫最高级），前面要加 the。lake 是“湖”。"
+              ],
+              [
+                "in China",
+                "中国",
+                "in China 是“在中国”，说明是在哪个范围里比。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the largest lake in China?",
+                "用 What（什么）开头也可以"
+              ],
+              [
+                "Which lake is the largest in China?",
+                "把 lake 放到 Which 后面，意思是“哪个湖最大”"
+              ],
+              [
+                "Which is the biggest lake in China?",
+                "biggest 是 big（大的）的最高级，要多写一个 g，再加 est"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 largest（最大的）前面的 the；写成 the most large lake，large 的最高级是在后面加 st，写成 largest，不用 most。",
+            "k": "问哪个最……：Which is the + 形容词最高级 + 名词 + in + 地方?",
+            "w": [
+              [
+                "large",
+                "adj.",
+                "大的（最高级 largest）"
+              ],
+              [
+                "lake",
+                "n.",
+                "湖"
+              ],
+              [
+                "area",
+                "n.",
+                "面积"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 青海湖。它的面积是 4,340 平方千米。"
         },
         {
           "num": 80,
@@ -2595,7 +5669,65 @@ window.JINAN_PAPERS.push({
             "When was the tree planted by your father?",
             "How long ago did your father plant this tree?",
             "How long ago was this tree planted?"
-          ]
+          ],
+          "sit": {
+            "en": "When did your father plant the tree?",
+            "zh": "你爸爸是什么时候种这棵树的？",
+            "see": "图里有一座房子，房子前面有一棵大树。",
+            "ask": "B 回答 15 years ago（15 年前），是一个时间，所以 A 问的是“什么时候”，用 When 开头。\nB 又说 My father planted it when I was born（我出生的时候，我爸爸种下了它），it（它）指图里的树，所以 A 问的是“你爸爸什么时候种的树”。\nB 用了 planted，它是 plant（种）的过去式，说明是过去的事，A 问的时候要用 did。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，用来问时间，放在句子最前面。"
+              ],
+              [
+                "did your father",
+                "你爸爸",
+                "问过去的事，用 did，放在主语前面。B 说的是 my father（我爸爸），A 问对方，要换成 your father（你爸爸）。"
+              ],
+              [
+                "plant",
+                "种",
+                "plant 在这里是动词，意思是“种（植物）”。前面已经有 did 表示过去，所以 plant 用原形，不加 ed。"
+              ],
+              [
+                "the tree",
+                "这棵树",
+                "tree 是“树”。说的是图里的那一棵，两个人都知道，所以前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the tree planted?",
+                "意思是“这棵树是什么时候种的”，树是被种的，用 was + 过去分词 planted"
+              ],
+              [
+                "When did your father plant this tree?",
+                "the 换成 this（这）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 When did your father planted the tree?，用了 did，后面的动词要变回原形 plant；把 your father（你爸爸）写成 my father（我爸爸），那是 B 的说法。",
+            "k": "问过去做某事的时间：When did + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种植"
+              ],
+              [
+                "be born",
+                "phr.",
+                "出生"
+              ],
+              [
+                "ago",
+                "adv.",
+                "以前"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 15 年前。我出生的时候，我爸爸种下了它。"
         }
       ],
       "handout": {
@@ -2863,7 +5995,60 @@ window.JINAN_PAPERS.push({
             "How do you like the news show?",
             "What do you think of CCTV news?",
             "What do you think of the CCTV news?"
-          ]
+          ],
+          "sit": {
+            "en": "What do you think of the news?",
+            "zh": "你觉得新闻怎么样？",
+            "see": "图里是电视上的新闻节目，画面上方有 CCTV 的字样，桌子后面坐着两位主持人。",
+            "ask": "B 回答 I don't mind it（我不介意它），意思是“还可以，不讨厌”，说的是自己的看法，所以 A 问的是“觉得怎么样”。\n图里是电视新闻，B 说的 it（它）就是新闻，所以 A 问的是对新闻的看法。\nB 用的是 don't，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "怎么样",
+                "what 是“什么”，放在句子最前面，和后面的 think of 配在一起，问“觉得怎么样”。"
+              ],
+              [
+                "do you think of",
+                "你觉得",
+                "think 是“想、认为”。What do you think of …? 是固定搭配，用来问别人的看法。B 说的是 I（我），A 问对方，用 you（你），前面加 do。"
+              ],
+              [
+                "the news",
+                "新闻",
+                "news 是“新闻”。说的就是图里电视上的新闻，所以前面加 the。news 最后有 s，却不是复数，所以 B 用 it 来代替它。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you like the news?",
+                "用 How … like 来问，也是“觉得怎么样”"
+              ],
+              [
+                "What do you think about the news?",
+                "of 换成 about（关于），意思差不多"
+              ]
+            ],
+            "e": "不要写成 How do you think of the news? 用 think of，开头就要用 What。想用 How 开头，后面要换成 like，写成 How do you like the news?",
+            "k": "问看法：What do you think of + 东西?",
+            "w": [
+              [
+                "think of",
+                "phr.",
+                "认为；对……有看法"
+              ],
+              [
+                "news",
+                "n.",
+                "新闻"
+              ],
+              [
+                "mind",
+                "v.",
+                "介意"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：我不介意它。"
         },
         {
           "num": 78,
@@ -2914,7 +6099,65 @@ window.JINAN_PAPERS.push({
             "I will join the science club.",
             "I'll join the science club.",
             "I want to join the science club because I like science."
-          ]
+          ],
+          "sit": {
+            "en": "I want to join the science club.",
+            "zh": "我想加入科学社团。",
+            "see": "图里有一个男孩，一只手抱着一本书，另一只手举着一根带灯泡的小棒。他身后的桌子上有试管，旁边还画着磁铁。",
+            "ask": "A 问 What club do you want to join?（你想加入什么社团？）所以 B 要说出社团的名字。图里的试管、磁铁和灯泡都和科学有关，所以写“科学社团”。\nA 用的是 do you want，是一般现在时（说现在或平时的情况），所以 B 也用一般现在时，照着 want to join 来回答。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "want to",
+                "想",
+                "want to 是“想要”，后面接动词原形。主语是 I，所以 want 不加 s。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”，后面直接接社团，中间不加 in 或 to。前面是 want to，所以 join 用原形。"
+              ],
+              [
+                "the science club",
+                "科学社团",
+                "science 是“科学”，club 是“社团、俱乐部”。说的是学校里的那个科学社团，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I would like to join the science club.",
+                "would like to 也是“想要”，说得更客气"
+              ],
+              [
+                "I want to be in the science club.",
+                "be in 是“在……里”，意思是“成为科学社团的一员”"
+              ]
+            ],
+            "e": "不要写成 I want join the science club。want 后面接动词时，中间要有 to。也不要只写 The science club。题目要求写句子，所以要有主语 I 和动词 want。",
+            "k": "说想加入什么社团：I want to join the + 社团名",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "science",
+                "n.",
+                "科学"
+              ],
+              [
+                "club",
+                "n.",
+                "社团；俱乐部"
+              ]
+            ]
+          },
+          "stemZh": "A：你想加入什么社团？\nB：______。"
         },
         {
           "num": 80,
@@ -2938,7 +6181,60 @@ window.JINAN_PAPERS.push({
             "Could you tell me what Carla looks like?",
             "Do you know what Carla looks like?",
             "Can you tell me what she looks like?"
-          ]
+          ],
+          "sit": {
+            "en": "What does Carla look like?",
+            "zh": "Carla 长什么样？",
+            "see": "图里有一个长头发的女孩，戴着眼镜，右下角的牌子上写着她的名字 Carla（卡拉）。",
+            "ask": "B 回答 She has long hair and wears glasses（她留着长发，戴着眼镜），说的是长相，所以 A 问的是“长什么样”。\n图里写着名字 Carla，B 说的 She（她）就是 Carla，所以 A 问的是“Carla 长什么样”。\nB 用的是 has 和 wears，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么样",
+                "what 是“什么”，放在句子最前面，和后面的 look like 配在一起，问“长什么样”。"
+              ],
+              [
+                "does Carla",
+                "Carla",
+                "Carla 只有一个人，所以一般现在时变成问句，在 Carla 前面加 does，不加 do。名字的第一个字母要大写。"
+              ],
+              [
+                "look like",
+                "长",
+                "look like 是固定搭配，意思是“看起来像”，问长相时用它。前面有了 does，look 就用原形。这里的 like 是“像”，不是“喜欢”。"
+              ]
+            ],
+            "also": [
+              [
+                "What does she look like?",
+                "不写名字，用 she（她）。图里有名字，写 Carla 更清楚"
+              ],
+              [
+                "Can you tell me what Carla looks like?",
+                "后半句里没有 does，所以 look 要加 s"
+              ]
+            ],
+            "e": "不要写成 What does Carla looks like? 前面有了 does，look 就不再加 s。也不要写成 How does Carla look like? 用了 look like，开头就要用 What，不用 How。",
+            "k": "问长相：What do / does + 人 + look like?",
+            "w": [
+              [
+                "look like",
+                "phr.",
+                "看起来像；长得像"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿；戴"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：她留着长发，戴着眼镜。"
         }
       ],
       "handout": {

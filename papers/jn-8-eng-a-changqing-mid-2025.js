@@ -4646,8 +4646,6 @@ window.JINAN_PAPERS.push({
             "I climbed a mountain",
             "I climbed mountains.",
             "I climbed mountains",
-            "I went to mountains.",
-            "I went to mountains",
             "I went to climb the mountains.",
             "I went to climb the mountains",
             "I went to climb mountains.",
@@ -4657,7 +4655,8 @@ window.JINAN_PAPERS.push({
             "I climbed the mountains on holiday.",
             "I climbed the mountains on holiday",
             "I went mountain climbing.",
-            "I went mountain climbing"
+            "I went mountain climbing",
+            "I went climbing in the mountains."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时描述假期去向（Where did you go...? — I went to / climbed the mountains.）",
@@ -4670,7 +4669,60 @@ window.JINAN_PAPERS.push({
               "climb the mountains 爬山",
               "on holiday 在度假"
             ]
-          }
+          },
+          "sit": {
+            "en": "I went to the mountains.",
+            "zh": "我去了山里。",
+            "see": "图里有一个人，双手抓着陡峭的岩石，正在往山上爬。",
+            "ask": "A 问 Where did you go on holiday?（你假期去了哪里？）Where（哪里）问的是地方，所以 B 要说出一个地方，看图可以知道是山里。\nA 用了 did，说的是已经过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）开头。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go to 是“去（某个地方）”。go 的过去式是 went，这个词要单独记。"
+              ],
+              [
+                "the mountains",
+                "山里",
+                "mountain 是“山”。go to the mountains 是“去山里”，山不止一座，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I climbed the mountains.",
+                "climb 是“爬”，过去式加 ed，写成 climbed，直接说爬了山"
+              ],
+              [
+                "I went to the mountains on holiday.",
+                "把 on holiday（假期里）也写出来"
+              ]
+            ],
+            "e": "不要写成 I go to the mountains。A 问的是过去的事（did），要把 go（去）变成过去式 went。也不要写成 I did went to，went 已经表示过去，前面不用再加 did。",
+            "k": "回答去了哪里：主语 + went to + 地方",
+            "w": [
+              [
+                "mountain",
+                "n.",
+                "山；高山"
+              ],
+              [
+                "climb",
+                "v.",
+                "爬；攀登"
+              ],
+              [
+                "on holiday",
+                "phr.",
+                "在度假；在假期里"
+              ]
+            ]
+          },
+          "stemZh": "A：你假期去了哪里？\nB：______。"
         },
         {
           "id": "77",
@@ -4713,7 +4765,70 @@ window.JINAN_PAPERS.push({
               "water the plants/flowers 给植物/花浇水",
               "at once 立刻；马上"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please water the plants?",
+            "zh": "请你给植物浇水，可以吗？",
+            "see": "图里有一个女孩在阳台上，手里提着水壶，正在给花盆里的植物浇水。",
+            "ask": "B 回答 Sure. I'll do it at once（当然可以，我马上去做），说明 A 在请 B 做一件事。看图可以知道，这件事是浇花。\n客气地请别人做事，用 Could you please … ? 来问。",
+            "parts": [
+              [
+                "Could",
+                "可以吗",
+                "Could you … ? 是“你可以……吗”，用来客气地请人帮忙。用 Could 比用 Can 更客气，这里说的不是过去的事。"
+              ],
+              [
+                "you",
+                "你",
+                "请对方做事，用 you（你）。问句里 Could 放在 you 前面。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 和动词中间，说话更客气。不写也对。"
+              ],
+              [
+                "water",
+                "浇水",
+                "water 作名词是“水”，在这里是动词，意思是“给……浇水”。前面有 Could you please，所以用原形。"
+              ],
+              [
+                "the plants",
+                "给植物",
+                "plant 是“植物”。图里的植物不止一盆，所以加 s。water 后面直接写浇的东西，不用再加 to。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you water the flowers?",
+                "flowers 是“花”，浇花、浇植物都可以"
+              ],
+              [
+                "Could you please help me water the plants?",
+                "help me 是“帮我”，后面的 water 也用原形"
+              ]
+            ],
+            "e": "不要写成 Could you please watering the plants?，please（请）后面用动词原形。也不要写成 water to the plants，water（给……浇水）后面直接写浇的东西，不加 to。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "water",
+                "v.",
+                "给……浇水"
+              ],
+              [
+                "plant",
+                "n.",
+                "植物"
+              ],
+              [
+                "at once",
+                "phr.",
+                "马上；立刻"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：当然可以。我马上去做。"
         },
         {
           "id": "78",
@@ -4747,7 +4862,55 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "go to a/the summer camp 去参加夏令营"
             ]
-          }
+          },
+          "sit": {
+            "en": "Did Tom go to a summer camp?",
+            "zh": "Tom 去夏令营了吗？",
+            "see": "图里有几个孩子在户外的草地上，有的在跑，有的坐在树下，后面有树和帐篷。一个正在跑的男孩头顶上写着 Tom，右上角写着“夏令营”。",
+            "ask": "B 回答 Yes, he went there last week（是的，他上周去了那里）。he（他）指图里的 Tom，there（那里）指夏令营，所以 A 问的是“Tom 去夏令营了吗”。\nB 用 Yes（是的）来回答，又用了 went（去）和 last week（上周），说的是过去的事，所以 A 要用 Did 开头来问。",
+            "parts": [
+              [
+                "Did Tom",
+                "Tom",
+                "问“某人过去做了某事吗”，把 Did 放在最前面，后面写人名。中文里的“了吗”就是由 Did 表示的。"
+              ],
+              [
+                "go to",
+                "去",
+                "go to 是“去（某个地方）”。前面已经有 Did 表示过去，所以 go 用原形，不用过去式 went。"
+              ],
+              [
+                "a summer camp",
+                "夏令营",
+                "summer 是“夏天”，camp 是“营地”，合起来是“夏令营”。这里说一个夏令营，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Did Tom go to the summer camp?",
+                "用 the，说的是两个人都知道的那个夏令营"
+              ],
+              [
+                "Did Tom join a summer camp?",
+                "join 是“参加”，后面直接接活动，不加 to"
+              ]
+            ],
+            "e": "不要写成 Did Tom went to a summer camp? 有了 Did，后面的动词就要用原形 go（去）。也不要写成 Did he go，A 是先问的人，要把名字 Tom 说出来。",
+            "k": "问过去有没有做：Did + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "summer camp",
+                "phr.",
+                "夏令营"
+              ],
+              [
+                "last week",
+                "phr.",
+                "上周"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，他上周去了那里。"
         },
         {
           "id": "79",
@@ -4770,11 +4933,7 @@ window.JINAN_PAPERS.push({
             "Emma doesn't run as fast as Tina.",
             "Emma doesn't run as fast as Tina",
             "Emma doesn't run so fast as Tina.",
-            "Emma doesn't run so fast as Tina",
-            "Emma runs not as fast as Tina.",
-            "Emma runs not as fast as Tina",
-            "Emma runs not so fast as Tina.",
-            "Emma runs not so fast as Tina"
+            "Emma doesn't run so fast as Tina"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 副词比较级与同级比较否定（run faster than / more slowly than / not as fast as）",
@@ -4787,7 +4946,65 @@ window.JINAN_PAPERS.push({
               "run faster than 比……跑得快",
               "more slowly 更慢地"
             ]
-          }
+          },
+          "sit": {
+            "en": "Tina runs faster than Emma.",
+            "zh": "Tina 比 Emma 跑得快。",
+            "see": "图里有两个女孩在跑道上赛跑。Tina 在前面，已经碰到了终点的带子；Emma 在她后面。",
+            "ask": "A 问 How is Tina different from Emma?（Tina 和 Emma 有什么不同？）看图可以知道，两个人的不同是跑步的快慢，Tina 跑得更快。\n两个人比，用比较级，也就是“更……”的形式，后面接 than（比）。\nA 用的是 is，说的是平时的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "Tina",
+                "Tina",
+                "A 问的是 Tina，所以用 Tina 开头，也可以用 She（她）代替。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。主语 Tina 只有一个人，用一般现在时，run 后面要加 s。"
+              ],
+              [
+                "faster",
+                "快",
+                "fast 是“快”。两个人比，在后面加 er，写成 faster，意思是“更快”。"
+              ],
+              [
+                "than Emma",
+                "比 Emma",
+                "than 是“比”，后面写被比的人。英文里“比某人”放在句子后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Tina is faster than Emma.",
+                "不用 runs，直接说 Tina“更快”，这时要用 is"
+              ],
+              [
+                "Emma runs more slowly than Tina.",
+                "反过来说 Emma 跑得更慢。slowly 是“慢慢地”，前面加 more 表示“更”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 runs more fast，fast（快）直接加 er，不用 more；写成 Tina is run faster，is 和 run 不能这样放在一起。",
+            "k": "比谁做得更……：A + 动词 + 比较级（“更……”的形式） + than + B",
+            "w": [
+              [
+                "fast",
+                "adv.",
+                "快地；快"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "be different from",
+                "phr.",
+                "和……不同"
+              ]
+            ]
+          },
+          "stemZh": "A：Tina 和 Emma 有什么不同？\nB：______。"
         },
         {
           "id": "80",
@@ -4861,7 +5078,65 @@ window.JINAN_PAPERS.push({
               "on earth 在地球上",
               "largest / biggest / heaviest 最大的/最重的"
             ]
-          }
+          },
+          "sit": {
+            "en": "The blue whale is the largest animal in the world.",
+            "zh": "蓝鲸是世界上最大的动物。",
+            "see": "图里有一头鲸跃出海面，上面写着“世界之最”。",
+            "ask": "A 问 What's amazing about the blue whale?（蓝鲸有什么令人惊奇的地方？）图上写着“世界之最”，所以 B 要说它在世界上“最”怎么样：蓝鲸是世界上最大的动物。\n说的是一直都对的事实，用一般现在时。",
+            "parts": [
+              [
+                "The blue whale",
+                "蓝鲸",
+                "blue 是“蓝色的”，whale 是“鲸”，合起来是“蓝鲸”。前面加 The，表示蓝鲸这一种动物。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 The blue whale 在这里当成一种动物，只算一个，所以用 is。"
+              ],
+              [
+                "the largest animal",
+                "最大的动物",
+                "large 是“大的”。说“最大的”，要用“最……”的形式。large 本来就以 e 结尾，只加 st，写成 largest，前面要加 the。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "world 是“世界”。说“在世界上”用 in the world，放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "The blue whale is the biggest animal in the world.",
+                "biggest 也是“最大的”。big 要先多写一个 g，再加 est"
+              ],
+              [
+                "The blue whale is the heaviest animal on earth.",
+                "heaviest 是“最重的”，on earth 是“在地球上”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 largest（最大的）前面的 the；写成 most large。large（大的）直接加 st，不用 most。",
+            "k": "说世界之最：主语 + is + the + 表示“最……”的形容词 + 名词 + in the world",
+            "w": [
+              [
+                "blue whale",
+                "phr.",
+                "蓝鲸"
+              ],
+              [
+                "large",
+                "adj.",
+                "大的"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ]
+            ]
+          },
+          "stemZh": "A：蓝鲸有什么令人惊奇的地方？\nB：______。"
         }
       ]
     },

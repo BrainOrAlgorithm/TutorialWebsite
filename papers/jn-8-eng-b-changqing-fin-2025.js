@@ -5721,7 +5721,12 @@ window.JINAN_PAPERS.push({
             "Can you please do the dishes?",
             "Can you do the dishes?",
             "Can you wash the dishes?",
-            "Would you please do the dishes?"
+            "Would you please do the dishes?",
+            "Can you please wash the dishes?",
+            "Would you please wash the dishes?",
+            "Could you help me do the dishes?",
+            "Could you please help me do the dishes?",
+            "Could you help me wash the dishes?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉请求做家务（Could you please do the dishes?）",
@@ -5733,7 +5738,60 @@ window.JINAN_PAPERS.push({
               "do the dishes / wash the dishes 洗碗",
               "Could you please...? 请你……好吗？"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please do the dishes?",
+            "zh": "请你洗碗，可以吗？",
+            "see": "图里是一个水池，水龙头开着，水里泡着几个盘子。",
+            "ask": "B 回答 Yes, sure（好的，当然可以），这是答应别人的话，说明 A 在请 B 做一件事。\n看图可以知道，这件事是洗碗。\n客气地请人做事，用 Could you please + 动词原形（动词原来的样子，不加任何东西）。",
+            "parts": [
+              [
+                "Could",
+                "可以",
+                "could 在这里不是说过去的事，而是“可以……吗”，比 can 更客气。问句里把它放在最前面。"
+              ],
+              [
+                "you",
+                "你",
+                "A 对 B 说话，用 you（你）。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 后面，语气更客气。"
+              ],
+              [
+                "do the dishes",
+                "洗碗",
+                "do the dishes 是一个整体，意思是“洗碗；洗餐具”。dish 是“盘子”，要洗的不止一个，后面加 es，写成 dishes。前面有 Could you，所以 do 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please wash the dishes?",
+                "wash 是“洗”，wash the dishes 也是“洗碗”"
+              ],
+              [
+                "Can you do the dishes?",
+                "用 can 也对，只是没有 could 那么客气"
+              ]
+            ],
+            "e": "不要写成 Could you please to do the dishes? Could you please 后面直接接动词原形，不加 to。dishes 也不要写成 dish，这个搭配里用复数（表示不止一个）。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "do the dishes",
+                "phr.",
+                "洗碗；洗餐具"
+              ],
+              [
+                "sure",
+                "adv.",
+                "当然"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：好的，当然可以。"
         },
         {
           "id": "77",
@@ -5744,7 +5802,11 @@ window.JINAN_PAPERS.push({
             "What's the height of Qomolangma?",
             "What is the height of Qomolangma?",
             "How high is Qomolangma?",
-            "How tall is Qomolangma?"
+            "How tall is Qomolangma?",
+            "What's the height of Mount Qomolangma?",
+            "What is the height of Mount Qomolangma?",
+            "How high is Mount Qomolangma?",
+            "How tall is Mount Qomolangma?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问山峰高度（How high / What's the height of）",
@@ -5757,7 +5819,60 @@ window.JINAN_PAPERS.push({
               "height n. 高度",
               "how high 多高"
             ]
-          }
+          },
+          "sit": {
+            "en": "What's the height of Qomolangma?",
+            "zh": "珠穆朗玛峰的高度是多少？",
+            "see": "图里是一座雪山，下面写着 Qomolangma（珠穆朗玛峰）。",
+            "ask": "B 回答 It's 8848.86 meters high（它高 8848.86 米），是一个高度，所以 A 问的是“高度是多少”。\nIt（它）指图里的 Qomolangma（珠穆朗玛峰），问句里要把这个名字写出来。\nB 用的是 is（It's 就是 It is），说的是事实，所以 A 也用 is。",
+            "parts": [
+              [
+                "What's",
+                "是多少",
+                "What's 是 What is 的缩写。问高度、长度是多少，可以用 What's the …?"
+              ],
+              [
+                "the height",
+                "高度",
+                "height 是名词（表示人或事物的词），意思是“高度”。它和 high（高的）意思有关，但拼写不一样。前面要加 the。"
+              ],
+              [
+                "of Qomolangma",
+                "珠穆朗玛峰的",
+                "of 是“……的”。英文里先说“高度”，再用 of 说是谁的高度，和中文的顺序相反。山的名字第一个字母要大写，拼写照着图抄。"
+              ]
+            ],
+            "also": [
+              [
+                "How high is Qomolangma?",
+                "How high 是“多高”，用这个词时就不用 height"
+              ],
+              [
+                "How tall is Qomolangma?",
+                "How tall 也是“多高”"
+              ]
+            ],
+            "e": "不要写成 What's the high of Qomolangma? the 和 of 中间要用名词 height（高度），不能用 high（高的）。想用 high，就写 How high is Qomolangma?（珠穆朗玛峰有多高？）",
+            "k": "问高度：What's the height of + 名称? 或 How high is + 名称?",
+            "w": [
+              [
+                "height",
+                "n.",
+                "高度"
+              ],
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它高 8848.86 米。"
         },
         {
           "id": "78",
@@ -5768,7 +5883,11 @@ window.JINAN_PAPERS.push({
             "Have you read Treasure Island?",
             "Have you ever read Treasure Island?",
             "Have you read Treasure Island yet?",
-            "Have you read the book Treasure Island?"
+            "Have you read the book Treasure Island?",
+            "Have you ever read the book Treasure Island?",
+            "Have you read the book Treasure Island yet?",
+            "Have you read Treasure Island before?",
+            "Have you finished reading Treasure Island?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you read...?）",
@@ -5780,7 +5899,60 @@ window.JINAN_PAPERS.push({
               "Treasure Island 《金银岛》",
               "have read 读过"
             ]
-          }
+          },
+          "sit": {
+            "en": "Have you read Treasure Island?",
+            "zh": "你读过《金银岛》吗？",
+            "see": "图里是一本书，封面上写着 Treasure Island 和中文书名“金银岛”。",
+            "ask": "B 回答 Yes, I have（是的，有过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“你做过没有”。\n图里是一本书，对书做的事是“读”，所以问“你读过《金银岛》吗”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（跟在 have 后面的动词形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，读音变成和 red（红色）一样。前面有 Have you，所以表示“读过”。"
+              ],
+              [
+                "Treasure Island",
+                "《金银岛》",
+                "这是书名，照着图抄。两个词的第一个字母都要大写。英文没有书名号，直接写名字就行。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever read Treasure Island?",
+                "ever 是“曾经”，放在 you 和 read 中间"
+              ],
+              [
+                "Have you read Treasure Island yet?",
+                "yet 在问句里是“已经”，放在句子最后"
+              ]
+            ],
+            "e": "不要写成 Did you read Treasure Island? 用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。read 的过去分词也不能写成 readed。",
+            "k": "问有没有做过：Have you + 过去分词 …?",
+            "w": [
+              [
+                "read",
+                "v.",
+                "读（过去式、过去分词都是 read）"
+              ],
+              [
+                "treasure",
+                "n.",
+                "珍宝；财富"
+              ],
+              [
+                "island",
+                "n.",
+                "岛"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，有过。"
         },
         {
           "id": "79",
@@ -5806,7 +5978,60 @@ window.JINAN_PAPERS.push({
               "have/has been to 去过某地（已回）",
               "Henan Museum 河南博物馆"
             ]
-          }
+          },
+          "sit": {
+            "en": "He has gone to Henan Museum.",
+            "zh": "他去了河南博物馆。",
+            "see": "图里是一座博物馆，上面写着馆名，英文是 Henan Museum（河南博物馆）。",
+            "ask": "A 问 Where is Tom?（汤姆在哪里？）空格要说他去了哪里，看图可以知道是河南博物馆。\nB 接着说 He will be back in two hours（他两小时后回来），说明汤姆现在还没回来。\n“去了某地，还没回来”，用 has gone to + 地点。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。"
+              ],
+              [
+                "has gone to",
+                "去了",
+                "go（去）的过去分词（跟在 have 或 has 后面的动词形式）是 gone。主语 He 只有一个人，所以用 has，不用 have。has gone to 表示“去了，现在人还不在这里”。"
+              ],
+              [
+                "Henan Museum",
+                "河南博物馆",
+                "museum 是“博物馆”。这是馆名，照着图抄，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "He has gone to the Henan Museum.",
+                "馆名前面加 the 也可以"
+              ],
+              [
+                "Tom has gone to Henan Museum.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "不要写成 He has been to Henan Museum。has been to 是“去过，已经回来了”，可是 B 说汤姆两小时后才回来，人还在外面，所以要用 has gone to。",
+            "k": "去了还没回来：主语 + has / have gone to + 地点",
+            "w": [
+              [
+                "have gone to",
+                "phr.",
+                "去了（某地，还没回来）"
+              ],
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ],
+              [
+                "be back",
+                "phr.",
+                "回来"
+              ]
+            ]
+          },
+          "stemZh": "A：汤姆在哪里？\nB：______。他两小时后回来。"
         },
         {
           "id": "80",
@@ -5820,7 +6045,8 @@ window.JINAN_PAPERS.push({
             "I've had it for two years.",
             "I have had this bike since two years ago.",
             "I have had it since two years ago.",
-            "For two years."
+            "I've had this bike since two years ago.",
+            "I've had it since two years ago."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时延续性动词与时间段表达（have had + for two years）",
@@ -5833,7 +6059,60 @@ window.JINAN_PAPERS.push({
               "for + 时间段 持续……时间",
               "since two years ago 自两年前以来"
             ]
-          }
+          },
+          "sit": {
+            "en": "I have had this bike for two years.",
+            "zh": "我有这辆自行车两年了。",
+            "see": "图里是一辆红色的自行车，下面写着“两年”。",
+            "ask": "A 问 How long have you had this bike?（这辆自行车你有多久了？）How long（多久）问的是一段时间，看图可以知道是两年。\nA 用的是 have had，说的是从过去一直到现在，所以 B 也用 have had。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，要换成 I（我）。"
+              ],
+              [
+                "have had",
+                "有",
+                "had 是 have（有）的过去分词（跟在 have 后面的动词形式）。前一个 have 和 had 合起来，表示“从过去一直有到现在”。主语是 I，所以用 have，不用 has。"
+              ],
+              [
+                "this bike",
+                "这辆自行车",
+                "this 是“这”，bike 是“自行车”。也可以用 it（它）代替。"
+              ],
+              [
+                "for two years",
+                "两年了",
+                "for + 一段时间，表示“有多长时间了”。两年不止一年，year 后面要加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I have had it for two years.",
+                "用 it（它）代替 this bike，更简短"
+              ],
+              [
+                "I have had this bike since two years ago.",
+                "since 后面接从什么时候开始，two years ago 是“两年前”"
+              ]
+            ],
+            "e": "不要写成 I have bought this bike for two years。buy（买）是一下子就做完的事，不能持续两年，要换成 had（有）。也不要只写 For two years，题目要求写完整的句子，要有 I have had。",
+            "k": "说有多久了：主语 + have / has had + 东西 + for + 一段时间",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "for two years",
+                "phr.",
+                "有两年了"
+              ]
+            ]
+          },
+          "stemZh": "A：这辆自行车你有多久了？\nB：______。"
         }
       ]
     },
