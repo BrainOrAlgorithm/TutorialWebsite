@@ -1,10 +1,11 @@
-# 泉城题库 · 在 GitHub 的机器上录制英语发音。推送到 claude/audio-run 分支就会运行，不需要任何人看着。
+# 泉城题库 · 在 GitHub 的机器上录制英语发音。把 claude/audio-run 分支里的 RECORD 文件改一下推送上去就会运行，不需要任何人看着。
 # 每台机器先重录 81 段已有音频，和原版逐字节对比；有一个字节不同，这台机器就不录。
 # 每一段录好后由识别模型听、查杂声，不过关的自动重录；过关的放到 claude/audio-out 分支。说明见 README.md。
 name: 录制发音
 on:
   push:
     branches: [claude/audio-run]
+    paths: [RECORD]          # 改了 RECORD 这个文件才重新录音
 permissions:
   contents: write
 concurrency:

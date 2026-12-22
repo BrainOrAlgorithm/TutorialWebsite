@@ -18,4 +18,7 @@ retry "$E/venv/bin/python" -c "
 from faster_whisper.utils import download_model
 print(download_model('Systran/faster-whisper-small.en', revision='d1d751a5f8271d482d14ca55d9e2deeebbae577f'))
 print(download_model('Systran/faster-whisper-medium.en', revision='a29b04bd15381511a9af671baec01072039215e3'))"
+retry "$E/venv/bin/python" -c "
+from huggingface_hub import snapshot_download
+print(snapshot_download('facebook/wav2vec2-lv-60-espeak-cv-ft', revision='ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4', allow_patterns=['config.json', 'vocab.json', 'pytorch_model.bin']))"
 touch "$E/ok"; du -sh "$E"

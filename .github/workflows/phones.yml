@@ -1,0 +1,39 @@
+# 泉城题库 · 逐个音素核对全部录音（只检查，不录音，不要求机器型号）。改 PHONES 这个文件并推送就会运行，结果在 claude/audio-out 的 ph/。
+name: 逐音素核对
+on:
+  push:
+    branches: [claude/audio-run]
+    paths: [PHONES]
+permissions:
+  contents: write
+concurrency:
+  group: audio-phones
+  cancel-in-progress: true
+jobs:
+  setup:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+  phones:
+    needs: setup
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+      - run: bash phones.sh ${{ matrix.part }} 20
+        env:
+          GH_TOKEN: ${{ github.token }}
