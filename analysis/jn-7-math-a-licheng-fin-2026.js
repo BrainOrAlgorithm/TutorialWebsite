@@ -2,7 +2,7 @@
 (window.QC_ANA = window.QC_ANA || {})["jn-7-math-a-licheng-fin-2026"] = { q: {
 "1": { answer: "C",
   keys: [
-    { q: "从正面看", m: "站在图中箭头所指的“正面”向前看，只看得出每一列有几层，看不出小正方体是靠前还是靠后。", at: [[1, "从左到右三列的层数依次是 1，2，1"]] },
+    { q: "从正面看", m: "站在图中写着“正面”的位置，顺着箭头的方向看，只看得出每一列有几层，看不出小正方体是靠前还是靠后。", at: [[1, "从左到右三列的层数依次是 1，2，1"]] },
     { goal: true, q: "得到的平面图形", m: "先数出每一列有几层，再找层数相同的图。" }],
   knowledge: [{ name: "从正面看几何体", content: "从正面看，几何体从左到右有几列，图形就有几列；每一列最高有几层，图形的这一列就有几个正方形。" }],
   idea: "从左到右一列一列地数，每一列有几层，就画几个正方形。",
@@ -51,7 +51,7 @@
     { key: "A", correct: false, reason: "$x^2\\cdot x^3=x^{2+3}=x^5$。把指数相乘就会错得 $x^6$。" },
     { key: "B", correct: false, reason: "$(3a^2)^2=3^2\\cdot(a^2)^2=9a^4$。把 $3^2$ 算成 $3\\times2$ 就会错得 $6a^4$。" },
     { key: "C", correct: true, reason: "两项是同类项，系数相减得 $0$。" },
-    { key: "D", correct: false, reason: "$x^3+2x^3=3x^3$。合并同类项时指数不变，不能把两个 $3$ 相加。" }],
+    { key: "D", correct: false, reason: "$x^3+2x^3=3x^3$。合并同类项时指数不变，不能把两个指数 $3$ 相加得 $6$。" }],
   pitfalls: ["看到 $a^2b$ 和 $ba^2$ 的字母顺序不同，就以为不是同类项，漏选 C。"],
   summary: "先分清是相乘、乘方还是加减，再选法则，不同运算的指数处理方法不同。" },
 
@@ -89,14 +89,14 @@
   idea: "先用商的符号判断原点是否在两点之间，再用和的符号判断原点靠近哪一点。",
   steps: [
     { title: "判断原点在不在两点之间", work: ["$\\because\\dfrac{a}{b}<0$", "$\\therefore a$，$b$ 一正一负（两数相除，异号得负）", "$\\because$ 点 $B$ 在点 $A$ 的左边", "$\\therefore b<0<a$（数轴上左边的数小于右边的数）", "$\\therefore$ 原点 $O$ 在 $A$，$B$ 两点之间"], why: "正数在原点右边，负数在原点左边，所以知道两个数的正负，就知道原点在哪一段。" },
-    { title: "判断原点靠近哪一点", work: ["$\\because a+b<0$", "$\\therefore |b|>|a|$（异号两数相加，和的符号与绝对值较大的加数相同）", "$\\therefore OB>OA$（绝对值表示到原点的距离）", "$\\therefore$ 原点 $O$ 靠近点 $A$"], why: "“靠近”比的是距离，距离就是绝对值，所以要比较 $|a|$ 和 $|b|$。" }],
+    { title: "判断原点靠近哪一点", work: ["$\\because a+b<0$", "$\\therefore |b|>|a|$（异号两数相加，和的符号与绝对值较大的加数相同；和是负数，所以负数 $b$ 的绝对值较大）", "$\\therefore OB>OA$（绝对值表示到原点的距离）", "$\\therefore$ 原点 $O$ 靠近点 $A$"], why: "“靠近”比的是距离，距离就是绝对值，所以要比较 $|a|$ 和 $|b|$。" }],
   crux: 2,
   end: [2, "$\\therefore$ 原点 $O$ 靠近点 $A$"],
   options: [
     { key: "A", correct: false, reason: "原点在点 $A$ 的右边时，$a$，$b$ 都是负数，商是正数，和 $\\dfrac{a}{b}<0$ 矛盾。" },
     { key: "B", correct: true, reason: "原点在两点之间，满足商为负；靠近点 $A$，满足和为负。" },
     { key: "C", correct: false, reason: "原点在点 $B$ 的左边时，$a$，$b$ 都是正数，商是正数，和 $\\dfrac{a}{b}<0$ 矛盾。" },
-    { key: "D", correct: false, reason: "原点靠近点 $B$ 时，$|a|>|b|$，$a+b$ 是正数，和 $a+b<0$ 矛盾。" }],
+    { key: "D", correct: false, reason: "原点在两点之间且靠近点 $B$ 时，$|a|>|b|$，又因为 $a$ 是正数，所以 $a+b$ 是正数，和 $a+b<0$ 矛盾。" }],
   check: "取 $a=1$，$b=-3$ 试一试：$a+b=-2<0$，$\\dfrac{a}{b}=-\\dfrac{1}{3}<0$，两个条件都满足。点 $A$ 到原点的距离是 $1$，点 $B$ 到原点的距离是 $3$，原点确实靠近点 $A$。",
   pitfalls: ["看到 $a+b<0$ 就以为 $a$，$b$ 都是负数，错选 A。还要用 $\\dfrac{a}{b}<0$ 判断出两个数一正一负。"],
   summary: "看商的符号判断两数同号还是异号，看和的符号判断哪个数的绝对值大。" },
@@ -152,20 +152,20 @@
     { q: "错误", m: "要选说错的那一项，不是选说对的。", at: [[3, "$\\therefore\\angle DAE\\ne\\angle EAC$"]] },
     { goal: true, q: "下列结论", m: "先弄清作图得到了什么，再逐个判断结论。" }],
   knowledge: [
-    { name: "作一个角等于已知角", content: "先以已知角的顶点为圆心作弧，再用同样的半径在新顶点处作弧，最后截取同样的弧端点距离，就得到相等的角。" },
+    { name: "作一个角等于已知角", content: "先以已知角的顶点为圆心作弧，和角的两边交于两点。再以新的顶点为圆心、用同样的半径作弧，和新角的一边交于一点。最后以这个交点为圆心、用前面两个交点的距离为半径作弧，两段弧相交。从新的顶点向两段弧的交点作射线，就得到相等的角。" },
     { name: "平行线的判定和性质", content: "同位角相等，两直线平行；两直线平行，内错角相等。" },
     { name: "等角对等边", content: "一个三角形中有两个角相等，这两个角所对的边也相等。" }],
   idea: "先由作图得到 $\\angle DAE=\\angle B$，再推出平行，最后用平行得到 $\\angle EAC=\\angle C$。剩下的 B 项用 $AB>AC$ 判断。",
   steps: [
-    { title: "由作图得到相等的角", work: ["由作图步骤可知：$AP=BM=BN=AQ$，$PQ=MN$", "$\\therefore\\angle DAE=\\angle B$（作一个角等于已知角）"], why: "三次作弧用了相同的半径和相同的距离 $MN$，这正是作等角的方法。" },
-    { title: "由等角得到平行", work: ["$\\because\\angle DAE=\\angle B$", "$\\therefore AE\\parallel BC$（同位角相等，两直线平行）", "$\\therefore\\angle EAC=\\angle C$（两直线平行，内错角相等）"], why: "$\\angle DAE$ 和 $\\angle B$ 都在直线 $BD$ 的同一侧，位置相同，是同位角。" },
+    { title: "由作图得到相等的角", work: ["由作图步骤可知：$AP=BM=BN=AQ$，$PQ=MN$", "$\\therefore\\angle DAE=\\angle B$（作一个角等于已知角）"], why: "第①步和第②步作弧的半径都是 $BM$，第③步作弧的半径是 $MN$，这正是“作一个角等于已知角”的画法。" },
+    { title: "由等角得到平行", work: ["$\\because\\angle DAE=\\angle B$", "$\\therefore AE\\parallel BC$（同位角相等，两直线平行）", "$\\therefore\\angle EAC=\\angle C$（两直线平行，内错角相等）"], why: "$\\angle DAE$ 和 $\\angle B$ 都在直线 $BD$ 的右侧，又分别在直线 $AE$ 和直线 $BC$ 的上方，位置相同，是同位角。" },
     { title: "判断 ∠DAE 和 ∠EAC 是否相等", work: ["假设 $\\angle DAE=\\angle EAC$", "由前两步 $\\angle DAE=\\angle B$，$\\angle EAC=\\angle C$，得 $\\angle B=\\angle C$", "那么 $AB=AC$（等角对等边）", "$\\because AB>AC$，和 $AB=AC$ 矛盾", "$\\therefore\\angle DAE\\ne\\angle EAC$"], why: "题目特意给出 $AB>AC$，提醒我们 $\\angle B$ 和 $\\angle C$ 不相等。" }],
   crux: 1,
   end: [3, "$\\therefore\\angle DAE\\ne\\angle EAC$"],
   options: [
     { key: "A", correct: true, reason: "作图作的就是和 $\\angle B$ 相等的角。" },
     { key: "B", correct: false, reason: "只有 $AB=AC$ 时这两个角才相等，但题目给的是 $AB>AC$。" },
-    { key: "C", correct: true, reason: "同位角 $\\angle DAE$ 和 $\\angle B$ 相等，所以两直线平行。" },
+    { key: "C", correct: true, reason: "同位角 $\\angle DAE$ 和 $\\angle B$ 相等，所以 $AE\\parallel BC$。" },
     { key: "D", correct: true, reason: "$\\angle EAC$ 和 $\\angle C$ 是平行线 $AE$，$BC$ 被 $AC$ 所截得到的内错角。" }],
   pitfalls: ["把作图看成“作 $\\angle DAC$ 的平分线”，以为 $\\angle DAE=\\angle EAC$ 正确。本题的弧是从 $\\angle B$ 搬过来的，不是平分角。"],
   summary: "遇到尺规作图题，先看清圆心、半径，认出作的是哪一种基本图形，再推结论。" },
@@ -185,9 +185,9 @@
   crux: 1,
   end: [2, "$(27-x)+x+(15-x)+10=50$"],
   options: [
-    { key: "A", correct: false, reason: "重叠的 $x$ 人已经多算了一次，这里又加一次；不参加的 $10$ 人应该加，不应该减。" },
+    { key: "A", correct: false, reason: "重叠的 $x$ 人在 $27$ 和 $15$ 里已经各算了一次，应该减去 $x$，这里却又加上 $x$；两种竞赛都不参加的 $10$ 人应该加，不应该减。" },
     { key: "B", correct: false, reason: "漏加了两种竞赛都参加的 $x$ 人。" },
-    { key: "C", correct: false, reason: "$27$ 和 $15$ 里已经包含 $x$ 人，应该减去 $x$，不应该再加；$10$ 人也应该加。" },
+    { key: "C", correct: false, reason: "$27$ 和 $15$ 里已经包含 $x$ 人，应该减去 $x$，不应该再加；两种竞赛都不参加的 $10$ 人应该加，不应该减。" },
     { key: "D", correct: true, reason: "四部分各算一次，和图完全对应。" }],
   check: "解方程：$52-x=50$，$x=2$。代回四部分：$25+2+13+10=50$，正好是全班人数。",
   pitfalls: ["写了 $(27-x)$ 和 $(15-x)$ 以后，忘记把重叠的 $x$ 人加回来，错选 B。"],
@@ -196,7 +196,7 @@
 "10": { answer: "B",
   keys: [
     { q: "标注 1，2 的正方形边长分别为 x，y", m: "正方形的四条边相等，从 1 号、2 号出发，就能一个一个写出旁边正方形的边长。", at: [[1, "3 号的边长：$x+y$"]] },
-    { q: "10 个大小不同的正方形", src: "题干和题图", m: "正方形之间没有空隙也没有重叠，靠在一起的边长可以相加减。", at: [[3, "10 号的边长：$(4y-x)-x-(x+y)=3y-3x$"]] },
+    { q: "10 个大小不同的正方形", src: "题干和题图", m: "正方形之间没有空隙也没有重叠，靠在一起的边长可以相加减。", at: [[3, "10 号的边长：$(4y-x)-x-(x+y)=4y-x-x-x-y=3y-3x$"]] },
     { q: "y - x = 1", m: "$x$，$y$ 各是多少不用求，只要把 10 号的边长写成 $y-x$ 的倍数。", at: [[4, "$3y-3x=3(y-x)=3\\times1=3$"]] },
     { goal: true, q: "第 10 个正方形的面积", m: "先求 10 号的边长，再平方。" }],
   knowledge: [
@@ -204,9 +204,9 @@
     { name: "整体代入", content: "把式子改写成已知式子 $y-x$ 的倍数，再把 $y-x$ 的值代入。" }],
   idea: "按 3 号、4 号、5 号、6 号、7 号、10 号的顺序，用 $x$，$y$ 表示每个正方形的边长，最后把 $y-x=1$ 代入。",
   steps: [
-    { title: "表示 3 号、4 号、5 号的边长", work: ["3 号的左边靠着 1 号和 2 号，3 号的边长：$x+y$", "4 号的上边靠着 2 号和 3 号，4 号的边长：$y+(x+y)=x+2y$", "5 号的右边靠着 2 号和 4 号，5 号的边长：$y+(x+2y)=x+3y$"], why: "只知道 1 号和 2 号的边长，所以先找一条边正好等于 1 号与 2 号边长之和的正方形。" },
-    { title: "表示 6 号和 7 号的边长", work: ["1 号和 2 号的右边对齐，所以 1 号的左边比 2 号的左边靠右 $(y-x)$", "6 号的右边靠着 1 号，5 号的右边靠着 2 号，所以 6 号比 5 号宽 $(y-x)$", "6 号的边长：$(x+3y)+(y-x)=4y$", "6 号的右边靠着 7 号和 1 号，7 号的边长：$4y-x$"], why: "6 号和 5 号的左边都在大长方形的左边上，右边却没有对齐，差的正好是 2 号与 1 号的边长之差。" },
-    { title: "表示 10 号的边长", work: ["7 号的下边靠着 1 号、3 号和 10 号", "10 号的边长：$(4y-x)-x-(x+y)=3y-3x$"], why: "10 号很小，直接看不出边长，但 7 号下边的长已经知道，减去 1 号和 3 号的边长就剩下 10 号的边长。" },
+    { title: "表示 3 号、4 号、5 号的边长", work: ["3 号的左边正好被 1 号和 2 号占满，3 号的边长：$x+y$", "4 号的上边正好被 2 号和 3 号占满，4 号的边长：$y+(x+y)=x+2y$", "5 号的右边正好被 2 号和 4 号占满，5 号的边长：$y+(x+2y)=x+3y$"], why: "只知道 1 号和 2 号的边长，所以先找一条边正好等于 1 号与 2 号边长之和的正方形。" },
+    { title: "表示 6 号和 7 号的边长", work: ["1 号在 2 号的上面，1 号和 2 号的右边对齐，1 号的边长比 2 号少 $(y-x)$，所以 1 号的左边比 2 号的左边靠右 $(y-x)$", "6 号的右边靠着 1 号，5 号的右边靠着 2 号，所以 6 号比 5 号宽 $(y-x)$", "6 号的边长：$(x+3y)+(y-x)=4y$", "6 号的右边正好被 7 号和 1 号占满，用 6 号的边长减去 1 号的边长，得 7 号的边长：$4y-x$"], why: "6 号和 5 号的左边都在大长方形的左边上，右边却没有对齐，差的正好是 2 号与 1 号的边长之差。" },
+    { title: "表示 10 号的边长", work: ["7 号的下边正好被 1 号、3 号和 10 号占满", "10 号的边长：$(4y-x)-x-(x+y)=4y-x-x-x-y=3y-3x$"], why: "10 号很小，直接看不出边长，但 7 号下边的长已经知道，减去 1 号和 3 号的边长就剩下 10 号的边长。" },
     { title: "代入求面积", work: ["$\\because y-x=1$", "$\\therefore$ 10 号的边长为 $3y-3x=3(y-x)=3\\times1=3$", "$\\therefore$ 10 号的面积为 $3^2=9$"], why: "边长 $3y-3x$ 可以写成 $3(y-x)$，正好用上 $y-x=1$。" }],
   crux: 3,
   end: [4, "$3^2=9$"],
@@ -234,7 +234,7 @@
 "12": { answer: "$35$",
   keys: [
     { q: "直线 a // b", m: "平行线被三角板左边的直角边所截，同位角相等，可以把 $\\angle1$ 搬到直线 $b$ 上。", at: [[1, "$\\because a\\parallel b$"]] },
-    { q: "直角顶点放在直线 b 上", m: "三角板的 $90^\\circ$ 角和它两旁的两个角在直线 $b$ 的上方，合起来是平角 $180^\\circ$。", at: [[2, "$\\angle3+90^\\circ+\\angle2=180^\\circ$"]] },
+    { q: "直角顶点放在直线 b 上", m: "三角板的 $90^\\circ$ 角和左右两旁的角都在直线 $b$ 的上方，合起来是平角 $180^\\circ$。", at: [[2, "$\\angle3+90^\\circ+\\angle2=180^\\circ$"]] },
     { q: "∠1 = 55°", m: "通过平行线，直线 $b$ 上就有一个角也是 $55^\\circ$。", at: [[1, "$\\therefore\\angle3=\\angle1=55^\\circ$"]] },
     { goal: true, q: "∠2 的度数", m: "用平角 $180^\\circ$ 减去另外两个角。" }],
   knowledge: [
@@ -263,7 +263,7 @@
 
 "14": { answer: "$13$",
   keys: [
-    { q: "长为 22 cm", m: "图 1 中第三个图形，从尖顶到底边的总长仍是 $22$ cm。", at: [[1, "$22-4=18$"]] },
+    { q: "长为 22 cm", m: "图 1 第三个图形里，纸的上端折成了尖顶，尖顶就是原来上边的中点，所以尖顶到底边的长仍是 $22$ cm。", at: [[1, "$22-4=18$"]] },
     { q: "AB 为 4 cm", m: "尖顶向下折以后落在点 $A$，点 $A$ 离底边 $4$ cm。", at: [[1, "$22-4=18$"], [2, "$9+4=13$"]] },
     { q: "折叠过程如图 1 所示", src: "题干和题图", m: "把尖顶折到点 $A$，折痕正好在尖顶和点 $A$ 的正中间。", at: [[1, "$18\\div2=9$"]] },
     { goal: true, q: "a 的值", m: "$a$ 是飞机的全长，等于尖顶折下来以后，折痕到底边的长。" }],
@@ -271,7 +271,7 @@
   idea: "先求尖顶到点 $A$ 的长，取一半就是折下来的长，再求折痕到底边的长。",
   steps: [
     { title: "求折下来的长度", work: ["折叠前，尖顶到底边的长是 $22$ cm，点 $A$ 到底边的长是 $4$ cm", "尖顶到点 $A$ 的长：$22-4=18$（cm）", "折痕在尖顶和点 $A$ 的正中间，折下来的长：$18\\div2=9$（cm）"], why: "图 1 第三个图形里的箭头表示尖顶折到点 $A$，所以尖顶和点 $A$ 是折叠前后重合的两个点。" },
-    { title: "求飞机的长 a", work: ["折痕到点 $A$ 的长是 $9$ cm，点 $A$ 到底边的长是 $4$ cm", "折痕到底边的长：$9+4=13$（cm）", "后面几次折叠没有改变从折痕到底边的长，所以 $a=13$"], why: "后面先折两个上角，再左右对折，折痕中点成为机头，底边成为机尾，所以机头到机尾的长就是折痕到底边的长。" }],
+    { title: "求飞机的长 a", work: ["折痕到点 $A$ 的长是 $9$ cm，点 $A$ 到底边的长是 $4$ cm", "折痕到底边的长：$9+4=13$（cm）", "后面几次折叠没有改变从折痕到底边的长，所以 $a=13$"], why: "后面先把两个上角折到中间，再把露出的小尖角向上折，最后左右对折。折痕的中点成为机头，底边成为机尾，所以机头到机尾的长就是折痕到底边的长。" }],
   crux: 1,
   end: [2, "$a=13$"],
   check: "从总长减去折下来的长：$22-9=13$（cm），结果相同。",
@@ -303,8 +303,8 @@
 "16": { answer: "（1）$-4$；（2）$5$；（3）$1$；（4）$2ab-b^2+3$",
   keys: [
     { q: "(1/9 - 1/6 - 1/18) × 36", m: "$36$ 是 $9$，$6$，$18$ 的公倍数，用乘法分配律可以约掉分母，不用通分。", at: [[1, "$=\\dfrac{1}{9}\\times36-\\dfrac{1}{6}\\times36-\\dfrac{1}{18}\\times36$"]] },
-    { q: "-1²⁰²⁶", m: "负号不在括号里，只有 $1$ 乘方，结果是 $-1$。", at: [[2, "$-1^{2026}=-1$"]] },
-    { q: "(-5)⁰ + (1/3)⁻¹", m: "不等于 $0$ 的数的 $0$ 次幂是 $1$；一个数的 $-1$ 次幂是这个数的倒数。", at: [[2, "$(-5)^0=1$"], [2, "$\\left(\\dfrac{1}{3}\\right)^{-1}=3$"]] },
+    { q: "-1²⁰²⁶", m: "负号不在括号里，只有 $1$ 乘方，结果是 $-1$。", at: [[2, "$-1^{2026}=-1$（只有 $1$ 乘方，负号不乘方）"]] },
+    { q: "(-5)⁰ + (1/3)⁻¹", m: "不等于 $0$ 的数的 $0$ 次幂是 $1$；一个数的 $-1$ 次幂是这个数的倒数。", at: [[2, "$(-5)^0=1$"], [2, "$\\left(\\dfrac{1}{3}\\right)^{-1}=1\\div\\dfrac{1}{3}=3$"]] },
     { q: "124 × 122", m: "$124$ 比 $123$ 多 $1$，$122$ 比 $123$ 少 $1$，可以用平方差公式。", at: [[3, "$=123^2-(123+1)\\times(123-1)$"]] },
     { q: "÷ 2ab", m: "多项式除以单项式，括号里的三项都要除以 $2ab$。", at: [[4, "$=4a^2b^2\\div2ab-2ab^3\\div2ab+6ab\\div2ab$"]] },
     { goal: true, q: "计算或化简", m: "每一小题先选好公式或运算律，再动手算。" }],
@@ -315,7 +315,7 @@
   idea: "（1）用乘法分配律；（2）先把四个部分各自算出来再相加；（3）用平方差公式；（4）逐项相除。",
   steps: [
     { title: "第（1）题：用乘法分配律", work: ["原式$=\\left(\\dfrac{1}{9}-\\dfrac{1}{6}-\\dfrac{1}{18}\\right)\\times36$", "$=\\dfrac{1}{9}\\times36-\\dfrac{1}{6}\\times36-\\dfrac{1}{18}\\times36$", "$=4-6-2$", "$=-4$"], why: "$36$ 能被三个分母整除，分别相乘后全是整数。" },
-    { title: "第（2）题：先分别算出四个部分", work: ["$-1^{2026}=-1$", "$|-2|=2$", "$(-5)^0=1$", "$\\left(\\dfrac{1}{3}\\right)^{-1}=3$", "原式$=-1+2+1+3$", "$=5$"], why: "四个部分用的法则各不相同，先分开算，符号不容易错。" },
+    { title: "第（2）题：先分别算出四个部分", work: ["$-1^{2026}=-1$（只有 $1$ 乘方，负号不乘方）", "$|-2|=2$", "$(-5)^0=1$", "$\\left(\\dfrac{1}{3}\\right)^{-1}=1\\div\\dfrac{1}{3}=3$", "原式$=-1+2+1+3$", "$=5$"], why: "四个部分用的法则各不相同，先分开算，符号不容易错。" },
     { title: "第（3）题：用平方差公式", work: ["原式$=123^2-124\\times122$", "$=123^2-(123+1)\\times(123-1)$", "$=123^2-(123^2-1^2)$（平方差公式）", "$=123^2-123^2+1$（去括号，括号前是减号，括号里各项变号）", "$=1$"], why: "直接算 $123^2$ 数很大，而 $124$ 和 $122$ 正好在 $123$ 的两边，各差 $1$。" },
     { title: "第（4）题：每一项都除以 2ab", work: ["原式$=(4a^2b^2-2ab^3+6ab)\\div2ab$", "$=4a^2b^2\\div2ab-2ab^3\\div2ab+6ab\\div2ab$", "$=2ab-b^2+3$"], why: "除法也可以分给括号里的每一项，每一项再按系数、同底数幂分别相除。" }],
   crux: 3,
@@ -347,9 +347,9 @@
   keys: [
     { q: "(x - 3y)²", m: "用完全平方公式展开，得三项，中间一项是 $-6xy$。", at: [[1, "$(x-3y)^2=x^2-6xy+9y^2$"]] },
     { q: "(x - y)(x + y)", m: "用平方差公式展开。$(x-y)(x+y)$ 的前面是减号，展开后要先加括号。", at: [[1, "$(x-y)(x+y)=x^2-y^2$"], [2, "$=(x^2-6xy+9y^2-x^2+y^2)\\div2y$"]] },
-    { q: "÷ 2y", m: "中括号里化简完，每一项都要除以 $2y$。", at: [[3, "$=-6xy\\div2y+10y^2\\div2y$"]] },
+    { q: "÷ 2y", m: "中括号里化简完，每一项都要除以 $2y$。", at: [[3, "原式$=-6xy\\div2y+10y^2\\div2y$"]] },
     { q: "x = 2，y = 1", m: "化到最简以后再代入，计算最少。", at: [[4, "当 $x=2$，$y=1$ 时"]] },
-    { goal: true, q: "先化简再求值", m: "必须先写出化简过程，再代数。" }],
+    { goal: true, q: "先化简再求值", m: "必须先写出化简过程，再代入数值。" }],
   knowledge: [
     { name: "完全平方公式", content: "$(a-b)^2=a^2-2ab+b^2$，展开后是三项。" },
     { name: "平方差公式", content: "$(a+b)(a-b)=a^2-b^2$，两个括号里一项相同、一项相反时使用。" },
@@ -358,13 +358,13 @@
   steps: [
     { title: "用乘法公式展开", work: ["$(x-3y)^2=x^2-6xy+9y^2$（完全平方公式）", "$(x-y)(x+y)=x^2-y^2$（平方差公式）"], why: "一个是差的平方，一个是和与差相乘，正好各对应一个公式。" },
     { title: "去括号，合并同类项", work: ["原式$=[x^2-6xy+9y^2-(x^2-y^2)]\\div2y$", "$=(x^2-6xy+9y^2-x^2+y^2)\\div2y$", "$=(-6xy+10y^2)\\div2y$"], why: "$(x^2-y^2)$ 前面是减号，去括号时 $x^2$ 变成 $-x^2$，$-y^2$ 变成 $+y^2$。" },
-    { title: "每一项除以 2y", work: ["$=-6xy\\div2y+10y^2\\div2y$", "$=-3x+5y$"], why: "$-6xy$ 和 $10y^2$ 都含有 $2y$，除完就没有分母了。" },
+    { title: "每一项除以 2y", work: ["原式$=-6xy\\div2y+10y^2\\div2y$", "$=-3x+5y$"], why: "$-6xy$ 和 $10y^2$ 都含有 $2y$，除完就没有分母了。" },
     { title: "代入求值", work: ["当 $x=2$，$y=1$ 时", "原式$=-3\\times2+5\\times1$", "$=-6+5$", "$=-1$"], why: "式子已经最简，这时代入最省事。" }],
   crux: 2,
   end: [4, "$=-1$"],
   check: "把 $x=2$，$y=1$ 直接代入原式：$[(2-3)^2-(2-1)\\times(2+1)]\\div2=(1-3)\\div2=-1$，结果相同。",
   pitfalls: ["去括号时只变第一项的符号，写成 $-x^2-y^2$，结果会变成 $-3x+4y$。", "把 $(x-3y)^2$ 写成 $x^2-9y^2$，漏掉中间的 $-6xy$。"],
-  summary: "化简求值先用公式展开，减号后面的式子加括号，合并并除完以后再代数。" },
+  summary: "化简求值先用公式展开，减号后面的式子加括号，合并同类项、做完除法以后再代入数值。" },
 
 "19": { answer: "（1）$80$；$18^\\circ$；（2）“重视”的有 $24$ 人，补全的条形统计图见图解；（3）$180$ 人",
   keys: [
@@ -395,7 +395,7 @@
     { q: "∠AOC 与 ∠BOC 互余", m: "互余就是两个角的和等于 $90^\\circ$。", at: [[1, "$\\therefore\\angle AOC+\\angle BOC=90^\\circ$"]] },
     { q: "∠AOC = 2∠BOC", m: "$\\angle BOC$ 是 $\\angle AOC$ 的一半，代进去就只剩一个未知的角。", at: [[1, "$\\therefore\\angle AOC+\\dfrac{1}{2}\\angle AOC=90^\\circ$"]] },
     { q: "过点 O 作射线 OE", m: "没有说射线 $OE$ 在 $OA$ 的哪一侧，所以两侧都要考虑。", at: [[3, "射线 $OE$ 在 $OA$ 的左侧"], [4, "射线 $OE$ 在 $OA$ 的左侧"]] },
-    { q: "∠AOE = 40°", m: "$40^\\circ$ 小于 $60^\\circ$。$OE$ 在 $OC$ 这一侧时，在 $\\angle AOC$ 内部，用减法；在另一侧时用加法。", at: [[2, "$\\therefore\\angle COE=\\angle AOC-\\angle AOE=60^\\circ-40^\\circ=20^\\circ$"], [3, "$\\therefore\\angle COE=\\angle AOC+\\angle AOE=60^\\circ+40^\\circ=100^\\circ$"]] },
+    { q: "∠AOE = 40°", m: "$40^\\circ$ 比 $\\angle AOC$ 的度数 $60^\\circ$ 小。$OE$ 和 $OC$ 在 $OA$ 的同一侧时，$OE$ 在 $\\angle AOC$ 的内部，用减法；$OE$ 在 $OA$ 的另一侧时，用加法。", at: [[2, "$\\therefore\\angle COE=\\angle AOC-\\angle AOE=60^\\circ-40^\\circ=20^\\circ$"], [3, "$\\therefore\\angle COE=\\angle AOC+\\angle AOE=60^\\circ+40^\\circ=100^\\circ$"]] },
     { q: "0° < α < 90°", m: "$\\alpha$ 可能比 $60^\\circ$ 小，也可能比 $60^\\circ$ 大，$OE$ 可能越过 $OC$。", at: [[4, "$\\alpha>60^\\circ$"], [4, "$\\alpha\\le60^\\circ$"]] },
     { goal: true, q: "用含 α 的代数式表示", m: "按射线 $OE$ 的位置分类，每种位置写一个式子。" }],
   knowledge: [
@@ -406,7 +406,7 @@
     { title: "求 ∠AOC", work: ["$\\because\\angle AOC$ 与 $\\angle BOC$ 互余", "$\\therefore\\angle AOC+\\angle BOC=90^\\circ$（余角的定义）", "$\\because\\angle AOC=2\\angle BOC$，即 $\\angle BOC=\\dfrac{1}{2}\\angle AOC$", "$\\therefore\\angle AOC+\\dfrac{1}{2}\\angle AOC=90^\\circ$", "$\\dfrac{3}{2}\\angle AOC=90^\\circ$", "$\\angle AOC=60^\\circ$"], why: "两个角的和与倍数关系都知道，把一个角用另一个角表示，就能求出来。" },
     { title: "（1）① OE 在 ∠AOC 内部", work: ["$\\because\\angle AOE=40^\\circ$，$40^\\circ<60^\\circ$，$OE$ 在 $\\angle AOC$ 内部", "$\\therefore\\angle COE=\\angle AOC-\\angle AOE=60^\\circ-40^\\circ=20^\\circ$", "所以三个空依次填 $90$，$60$，$20$"], why: "题目的图 2 中，$OE$ 和 $OC$ 在 $OA$ 的同一侧，所以用大角减小角。" },
     { title: "（1）② OE 在 OA 的另一侧", work: ["射线 $OE$ 在 $OA$ 的左侧（第一幅图解中红色虚线）", "$\\therefore\\angle COE=\\angle AOC+\\angle AOE=60^\\circ+40^\\circ=100^\\circ$"], why: "条件只给了 $\\angle AOE$ 的大小，没有给方向。以 $OA$ 为一边画 $40^\\circ$ 的角，右侧能画一个，左侧也能画一个。" },
-    { title: "（2）按 OE 的位置分类", work: ["射线 $OE$ 在 $OA$ 的左侧时：$\\angle COE=\\angle AOC+\\angle AOE=60^\\circ+\\alpha$", "射线 $OE$ 在 $OA$ 的右侧，且 $\\alpha\\le60^\\circ$ 时，$OE$ 没有越过 $OC$：$\\angle COE=\\angle AOC-\\angle AOE=60^\\circ-\\alpha$", "射线 $OE$ 在 $OA$ 的右侧，且 $\\alpha>60^\\circ$ 时，$OE$ 越过了 $OC$：$\\angle COE=\\angle AOE-\\angle AOC=\\alpha-60^\\circ$", "$\\therefore\\angle COE=60^\\circ+\\alpha$ 或 $60^\\circ-\\alpha$ 或 $\\alpha-60^\\circ$"], why: "$\\angle COE$ 不能是负数，所以右侧还要比较 $\\alpha$ 和 $60^\\circ$ 的大小，用大角减小角。" }],
+    { title: "（2）按 OE 的位置分类", work: ["射线 $OE$ 在 $OA$ 的左侧时（第二幅图解①）：$\\angle COE=\\angle AOC+\\angle AOE=60^\\circ+\\alpha$", "射线 $OE$ 在 $OA$ 的右侧，且 $\\alpha\\le60^\\circ$ 时，$OE$ 没有越过 $OC$（第二幅图解②）：$\\angle COE=\\angle AOC-\\angle AOE=60^\\circ-\\alpha$", "射线 $OE$ 在 $OA$ 的右侧，且 $\\alpha>60^\\circ$ 时，$OE$ 越过了 $OC$（第二幅图解③）：$\\angle COE=\\angle AOE-\\angle AOC=\\alpha-60^\\circ$", "$\\therefore\\angle COE=60^\\circ+\\alpha$ 或 $60^\\circ-\\alpha$ 或 $\\alpha-60^\\circ$"], why: "$\\angle COE$ 不能是负数，所以右侧还要比较 $\\alpha$ 和 $60^\\circ$ 的大小，用大角减小角。" }],
   crux: 3,
   end: [4, "$\\therefore\\angle COE=60^\\circ+\\alpha$ 或 $60^\\circ-\\alpha$ 或 $\\alpha-60^\\circ$"],
   figures: [
@@ -429,7 +429,7 @@
   steps: [
     { title: "（1）设未知数，列方程", work: ["设一共去了 $x$ 个成人，则学生有 $(15-x)$ 个", "成人票共 $120x$ 元", "学生票每张 $120\\times0.5=60$（元），共 $60(15-x)$ 元", "$120x+60(15-x)=1500$"], why: "成人票的钱加学生票的钱等于总钱数 $1500$ 元，这是题目里的相等关系。" },
     { title: "（1）解方程", work: ["去括号：$120x+900-60x=1500$", "移项：$120x-60x=1500-900$", "合并同类项：$60x=600$", "系数化为 $1$：$x=10$", "学生人数：$15-10=5$（个）", "答：一共去了 $10$ 个成人，$5$ 个学生。"], why: "求出 $x$ 只得到成人的人数，还要用 $15$ 减去成人的人数得到学生的人数。" },
-    { title: "（2）比较两种买法", work: ["按 $16$ 人买团体票：$16\\times120\\times0.7=1344$（元）", "$\\because1344<1500$", "$1500-1344=156$（元）", "答：买 $16$ 张团体票更省钱，可以省 $156$ 元。"], why: "人数是 $15$，离团体票的 $16$ 人只差 $1$ 人，所以想到多买 $1$ 张，换取每张票都打 $7$ 折。" }],
+    { title: "（2）比较两种买法", work: ["爸爸说的买法（成人票和学生票分开买）：$1500$ 元", "买 $16$ 张团体票：$16\\times120\\times0.7=1344$（元）", "$\\because1344<1500$", "$1500-1344=156$（元）", "答：买 $16$ 张团体票更省钱，可以省 $156$ 元。"], why: "人数是 $15$，离团体票的 $16$ 人只差 $1$ 人，所以想到多买 $1$ 张，换取每张票都打 $7$ 折。" }],
   crux: 3,
   end: [3, "$16\\times120\\times0.7=1344$"],
   check: "第（1）问代回验算：$10\\times120+5\\times60=1500$（元），和爸爸说的总钱数相同。",
@@ -438,7 +438,7 @@
 
 "22": { answer: "（1）$212$；（2）$\\angle EFG=60^\\circ$",
   keys: [
-    { q: "工作篮底部与支撑平台平行", m: "两条平行线之间有一个拐点，过拐点再作一条平行线，就能用平行线的性质。", at: [[1, "$\\therefore PQ\\parallel$ 工作篮底部"]] },
+    { q: "工作篮底部与支撑平台平行", m: "工作篮和支撑平台之间的支架在 $\\angle2$ 的顶点处拐弯，这样的点叫拐点。过拐点再作一条平行线，就能用平行线的性质。", at: [[1, "$\\therefore PQ\\parallel$ 工作篮底部"]] },
     { q: "∠1 = 32°", m: "通过内错角，把 $\\angle1$ 搬到 $\\angle2$ 里面。", at: [[2, "$\\therefore\\angle5=\\angle1=32^\\circ$"]] },
     { q: "底部支架 AB 与吊线 FG 平行", m: "过点 $E$ 作 $AB$ 的平行线，它也和 $FG$ 平行。", at: [[3, "$\\therefore EH\\parallel FG$"]] },
     { q: "锐角 α = 15°", m: "$\\alpha$ 就是 $\\angle CBA$，用同位角搬到点 $E$ 处。", at: [[4, "$\\therefore\\angle CEH=\\angle CBA=15^\\circ$"]] },
@@ -447,12 +447,12 @@
   knowledge: [
     { name: "平行线的性质", content: "两直线平行，同位角相等，内错角相等，同旁内角互补。" },
     { name: "平行于同一条直线的两条直线平行", content: "若 $a\\parallel c$，$b\\parallel c$，则 $a\\parallel b$。用来说明新作的线和另一条线也平行。" }],
-  idea: "两小问都是平行线中间有拐点，都过拐点作一条平行线，把要求的角分开，再用平行线的性质求角。",
+  idea: "两小问都是两条平行线之间有拐点（折线拐弯处的点），都过拐点作一条平行线，把要求的角分开，再用平行线的性质求角。",
   steps: [
     { title: "（1）过 ∠2 的顶点作平行线", work: ["把 $\\angle2$ 的顶点记为 $P$，过点 $P$ 向左作 $PQ\\parallel$ 支撑平台（第一幅图解中红色虚线）", "$\\because$ 工作篮底部 $\\parallel$ 支撑平台", "$\\therefore PQ\\parallel$ 工作篮底部（平行于同一条直线的两条直线平行）", "$PQ$ 把 $\\angle2$ 分成上面的 $\\angle4$ 和下面的 $\\angle5$"], why: "$\\angle1$，$\\angle2$，$\\angle3$ 不在同一条截线上，不能直接用平行线的性质，所以要在拐点处添一条平行线。" },
     { title: "（1）求 ∠2 + ∠3", work: ["$\\because PQ\\parallel$ 支撑平台", "$\\therefore\\angle5=\\angle1=32^\\circ$（两直线平行，内错角相等）", "$\\because PQ\\parallel$ 工作篮底部", "$\\therefore\\angle4+\\angle3=180^\\circ$（两直线平行，同旁内角互补）", "$\\therefore\\angle2+\\angle3=\\angle5+\\angle4+\\angle3=32^\\circ+180^\\circ=212^\\circ$"], why: "$\\angle2$ 分成两部分后，下面的部分和 $\\angle1$ 有关，上面的部分和 $\\angle3$ 有关。" },
     { title: "（2）过点 E 作平行线", work: ["过点 $E$ 向下作 $EH\\parallel AB$（第二幅图解中红色虚线）", "$\\because AB\\parallel FG$", "$\\therefore EH\\parallel FG$（平行于同一条直线的两条直线平行）"], why: "点 $E$ 是平行线 $AB$ 和 $FG$ 之间的拐点，所以和第（1）问一样，过拐点作平行线。" },
-    { title: "（2）求 ∠HEF", work: ["$\\because EH\\parallel AB$", "$\\therefore\\angle CEH=\\angle CBA=15^\\circ$（两直线平行，同位角相等）", "$\\because$ 点 $C$，$E$，$D$ 在同一条直线上，$\\angle DEF=45^\\circ$", "$\\therefore\\angle CEH+\\angle HEF+\\angle DEF=180^\\circ$（平角的定义）", "$\\angle HEF=180^\\circ-\\angle CEH-\\angle DEF=180^\\circ-15^\\circ-45^\\circ=120^\\circ$"], why: "点 $E$ 在直线 $CD$ 上，点 $E$ 右侧的三个角合起来是平角，知道两个就能求第三个。" },
+    { title: "（2）求 ∠HEF", work: ["$\\because EH\\parallel AB$", "$\\therefore\\angle CEH=\\angle CBA=15^\\circ$（两直线平行，同位角相等）", "$\\because$ 点 $C$，$E$，$D$ 在同一条直线上，$\\angle DEF=45^\\circ$", "$\\therefore\\angle CEH+\\angle HEF+\\angle DEF=180^\\circ$（平角的定义）", "$\\angle HEF=180^\\circ-\\angle CEH-\\angle DEF=180^\\circ-15^\\circ-45^\\circ=120^\\circ$"], why: "点 $E$ 在直线 $CD$ 上，以 $E$ 为顶点、在直线 $CD$ 右侧的三个角合起来是平角，知道两个就能求第三个。" },
     { title: "（2）求 ∠EFG", work: ["$\\because EH\\parallel FG$", "$\\therefore\\angle HEF+\\angle EFG=180^\\circ$（两直线平行，同旁内角互补）", "$\\angle EFG=180^\\circ-120^\\circ$", "$\\angle EFG=60^\\circ$"], why: "$\\angle HEF$ 和 $\\angle EFG$ 夹在平行线 $EH$，$FG$ 之间，在截线 $EF$ 的同一侧，是同旁内角。" }],
   crux: 1,
   end: [5, "$\\angle EFG=60^\\circ$"],
@@ -473,7 +473,7 @@
   knowledge: [
     { name: "完全平方公式的变形", content: "$a^2+b^2=(a+b)^2-2ab$，$a^2+b^2=(a-b)^2+2ab$。和（或差）、积、平方和，知道两个就能求第三个。" },
     { name: "直角三角形的面积", content: "直角三角形的面积等于两条直角边乘积的一半。" }],
-  idea: "三个小问都是用完全平方公式。（1）用差和积求平方和；（2）先设两个字母，变成第（1）问的样子；（3）用和与平方和求积，再求面积。",
+  idea: "三个小问都用完全平方公式。（1）用差和积求平方和；（2）先设两个字母，变成第（1）问的样子；（3）用和与平方和求积，再求面积。",
   steps: [
     { title: "（1）由差和积求平方和", work: ["$\\because m-n=4$，$mn=2$", "$\\therefore(m-n)^2=4^2=16$，$2mn=2\\times2=4$", "$\\because(m-n)^2=m^2-2mn+n^2$（完全平方公式）", "$\\therefore m^2-4+n^2=16$", "$\\therefore m^2+n^2=20$"], why: "例题已知的是和，这里已知的是差，所以改用差的完全平方公式。" },
     { title: "（2）设字母，转成第（1）问", work: ["设 $9-x=a$，$6-x=b$，则 $ab=2$", "$a-b=(9-x)-(6-x)=9-x-6+x=3$", "$a^2+b^2=(a-b)^2+2ab$（完全平方公式变形）", "$=3^2+2\\times2$", "$=13$", "$\\therefore(9-x)^2+(6-x)^2=13$"], why: "两个括号里都是减 $x$，相减时 $x$ 正好消去，所以差是一个确定的数，不用求 $x$。" },
@@ -501,9 +501,9 @@
     { title: "（1）① 求点 B' 表示的数", work: ["点 $B$ 在点 $A$ 右边时，点 $B$ 表示的数：$4+3=7$", "点 $B'$ 表示的数：$7\\times2+(-2)=12$", "点 $B$ 在点 $A$ 左边时，点 $B$ 表示的数：$4-3=1$", "点 $B'$ 表示的数：$1\\times2+(-2)=0$", "$\\therefore$ 点 $B'$ 表示的数为 $12$ 或 $0$"], why: "$AB=3$ 只说了距离，没有说点 $B$ 在哪一边，所以分两种情况。" },
     { title: "（1）② 求点 C 表示的数", work: ["设点 $C$ 表示的数为 $c$", "点 $C'$ 表示的数：$c\\times2+(-2)=2c-2$", "$\\because$ 点 $C'$ 与点 $C$ 重合", "$\\therefore2c-2=c$", "移项：$2c-c=2$", "合并同类项：$c=2$", "$\\therefore$ 点 $C$ 表示的数为 $2$"], why: "点 $C$ 是未知的，设成 $c$ 以后，重合这个条件就变成了一个方程。" },
     { title: "（2）用 k 表示 O' 和 M'", work: ["点 $O'$ 表示的数：$0\\times2+k=k$", "点 $M'$ 表示的数：$3\\times2+k=6+k$", "线段 $O'M'$ 的长：$(6+k)-k=6$", "线段 $OM$ 的长：$3-0=3$"], why: "要求重叠的长度，先要知道两条线段的端点在哪里。$O'M'$ 比 $OM$ 长，$k$ 变化时 $O'M'$ 整条左右移动。" },
-    { title: "（2）情况一：盖住 OM 的右边一段", work: ["点 $O'$ 在点 $O$ 和点 $M$ 之间，重叠部分是从点 $O'$ 到点 $M$", "$3-k=2$", "$k=1$", "这时 $O'$ 为 $1$，$M'$ 为 $7$，重叠部分从 $1$ 到 $3$，长为 $2$，符合题意"], why: "$OM$ 长 $3$，重叠只有 $2$，说明 $OM$ 有一端露在外面。先看左端 $O$ 露在外面的情况。" },
-    { title: "（2）情况二：盖住 OM 的左边一段", work: ["点 $M'$ 在点 $O$ 和点 $M$ 之间，重叠部分是从点 $O$ 到点 $M'$", "$(6+k)-0=2$", "$k=-4$", "这时 $O'$ 为 $-4$，$M'$ 为 $2$，重叠部分从 $0$ 到 $2$，长为 $2$，符合题意", "$\\therefore k$ 的值为 $1$ 或 $-4$"], why: "再看右端 $M$ 露在外面的情况。两种情况都算完，答案才完整。" }],
-  crux: 4,
+    { title: "（2）情况一：盖住 OM 的右边一段", work: ["点 $O'$ 在点 $O$ 和点 $M$ 之间，重叠部分是从点 $O'$ 到点 $M$", "$3-k=2$（点 $M$ 表示的数减去点 $O'$ 表示的数）", "$k=1$", "这时 $O'$ 为 $1$，$M'$ 为 $7$，重叠部分从 $1$ 到 $3$，长为 $2$，符合题意"], why: "$O'M'$ 长 $6$，比 $OM$ 长，不会整条落在 $OM$ 里面。$OM$ 长 $3$，重叠部分只长 $2$，说明 $OM$ 有一端没有被 $O'M'$ 盖住。先看左端点 $O$ 没有被盖住的情况。" },
+    { title: "（2）情况二：盖住 OM 的左边一段", work: ["点 $M'$ 在点 $O$ 和点 $M$ 之间，重叠部分是从点 $O$ 到点 $M'$", "$(6+k)-0=2$（点 $M'$ 表示的数减去点 $O$ 表示的数）", "$k=-4$", "这时 $O'$ 为 $-4$，$M'$ 为 $2$，重叠部分从 $0$ 到 $2$，长为 $2$，符合题意", "$\\therefore k$ 的值为 $1$ 或 $-4$"], why: "再看右端点 $M$ 没有被盖住的情况。两种情况都算完，答案才完整。" }],
+  crux: 5,
   end: [6, "$\\therefore k$ 的值为 $1$ 或 $-4$"],
   figures: [{ svg: "<svg viewBox='0 0 460 232' xmlns='http://www.w3.org/2000/svg'><rect x='197' y='48' width='64' height='22' fill='#16a34a' fill-opacity='0.18'/><line x1='11.4' y1='70' x2='441' y2='70' stroke='#1f2937' stroke-width='1.6'/><path d='M448 70L439.5 66.9L439.5 73.1Z' fill='#1f2937'/><line x1='37' y1='70' x2='37' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='37' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−4</text><line x1='69' y1='70' x2='69' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='69' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−3</text><line x1='101' y1='70' x2='101' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='101' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−2</text><line x1='133' y1='70' x2='133' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='133' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−1</text><line x1='165' y1='70' x2='165' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='165' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>0</text><line x1='197' y1='70' x2='197' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='197' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>1</text><line x1='229' y1='70' x2='229' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='229' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>2</text><line x1='261' y1='70' x2='261' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='261' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>3</text><line x1='293' y1='70' x2='293' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='293' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>4</text><line x1='325' y1='70' x2='325' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='325' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>5</text><line x1='357' y1='70' x2='357' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='357' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>6</text><line x1='389' y1='70' x2='389' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='389' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>7</text><line x1='421' y1='70' x2='421' y2='65' stroke='#1f2937' stroke-width='1.2'/><text x='421' y='87' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>8</text><line x1='165' y1='70' x2='261' y2='70' stroke='#2563eb' stroke-width='3.2'/><circle cx='165' cy='70' r='3' fill='#2563eb'/><circle cx='261' cy='70' r='3' fill='#2563eb'/><line x1='197' y1='48' x2='389' y2='48' stroke='#e11d48' stroke-width='1.8' stroke-dasharray='6 4'/><line x1='197' y1='48' x2='197' y2='70' stroke='#e11d48' stroke-width='1'/><line x1='389' y1='48' x2='389' y2='70' stroke='#e11d48' stroke-width='1'/><circle cx='197' cy='48' r='3' fill='#e11d48'/><circle cx='389' cy='48' r='3' fill='#e11d48'/><text x='165' y='106.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb' text-anchor='middle'>O</text><text x='261' y='106.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb' text-anchor='middle'>M</text><text x='197' y='39.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#e11d48' text-anchor='middle'>O'</text><text x='389' y='39.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#e11d48' text-anchor='middle'>M'</text><text x='8' y='22.6' font-family='sans-serif' font-size='13' fill='#1f2937' text-anchor='start'>k = 1</text><rect x='165' y='168' width='64' height='22' fill='#16a34a' fill-opacity='0.18'/><line x1='11.4' y1='190' x2='441' y2='190' stroke='#1f2937' stroke-width='1.6'/><path d='M448 190L439.5 186.9L439.5 193.1Z' fill='#1f2937'/><line x1='37' y1='190' x2='37' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='37' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−4</text><line x1='69' y1='190' x2='69' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='69' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−3</text><line x1='101' y1='190' x2='101' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='101' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−2</text><line x1='133' y1='190' x2='133' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='133' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>−1</text><line x1='165' y1='190' x2='165' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='165' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>0</text><line x1='197' y1='190' x2='197' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='197' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>1</text><line x1='229' y1='190' x2='229' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='229' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>2</text><line x1='261' y1='190' x2='261' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='261' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>3</text><line x1='293' y1='190' x2='293' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='293' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>4</text><line x1='325' y1='190' x2='325' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='325' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>5</text><line x1='357' y1='190' x2='357' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='357' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>6</text><line x1='389' y1='190' x2='389' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='389' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>7</text><line x1='421' y1='190' x2='421' y2='185' stroke='#1f2937' stroke-width='1.2'/><text x='421' y='207' font-family='Times New Roman, serif' font-size='12' fill='#1f2937' text-anchor='middle'>8</text><line x1='165' y1='190' x2='261' y2='190' stroke='#2563eb' stroke-width='3.2'/><circle cx='165' cy='190' r='3' fill='#2563eb'/><circle cx='261' cy='190' r='3' fill='#2563eb'/><line x1='37' y1='168' x2='229' y2='168' stroke='#e11d48' stroke-width='1.8' stroke-dasharray='6 4'/><line x1='37' y1='168' x2='37' y2='190' stroke='#e11d48' stroke-width='1'/><line x1='229' y1='168' x2='229' y2='190' stroke='#e11d48' stroke-width='1'/><circle cx='37' cy='168' r='3' fill='#e11d48'/><circle cx='229' cy='168' r='3' fill='#e11d48'/><text x='165' y='226.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb' text-anchor='middle'>O</text><text x='261' y='226.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb' text-anchor='middle'>M</text><text x='37' y='159.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#e11d48' text-anchor='middle'>O'</text><text x='229' y='159.3' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#e11d48' text-anchor='middle'>M'</text><text x='8' y='142.6' font-family='sans-serif' font-size='13' fill='#1f2937' text-anchor='start'>k = −4</text></svg>", caption: "第（2）问的两种情况：上面 k = 1，下面 k = −4。", legend: [{ color: "#2563eb", style: "solid", label: "线段 OM，从 0 到 3" }, { color: "#e11d48", style: "dash", label: "线段 O'M'，长为 6" }, { color: "#16a34a", style: "fill", label: "重叠部分，长为 2" }] }],
   pitfalls: ["求点 $B'$ 时只考虑点 $B$ 在右边，漏掉 $0$。只给距离时，左右两边都要算。", "第（2）问只写 $k=1$，漏掉 $k=-4$。$O'M'$ 可以从右边盖住 $OM$，也可以从左边盖住 $OM$。"],

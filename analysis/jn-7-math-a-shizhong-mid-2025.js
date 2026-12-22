@@ -42,7 +42,7 @@
   knowledge: [{ name: "科学记数法", content: "把一个大于 $10$ 的数写成 $a\\times10^{n}$ 的形式，其中 $1\\le a<10$，$n$ 是正整数。$n$ 等于原数的整数位数减 $1$，也就是小数点向左移动的位数。" }],
   idea: "先定 $a$，再数位数定 $n$。",
   steps: [
-    { title: "确定 $a$", work: ["$\\because1\\le a<10$（科学记数法的规定）", "$\\therefore$ 小数点要点在 $1$ 和 $9$ 之间，$a=1.92$"], why: "先把 $a$ 定下来，A、B 两项就能排除。" },
+    { title: "确定 $a$", work: ["$\\because1\\le a<10$（科学记数法的规定）", "$\\therefore$ 小数点要点在数字 $1$ 和数字 $9$ 之间，$a=1.92$"], why: "先把 $a$ 定下来，A、B 两项就能排除。" },
     { title: "确定 $n$", work: ["$1920000000$ 是 $10$ 位整数", "$n=10-1=9$（$n$ 等于整数位数减 $1$）", "$1920000000=1.92\\times10^{9}$"], why: "C、D 两项只差在指数上，所以位数要数准。" }],
   crux: 2,
   end: [2, "$1920000000=1.92\\times10^{9}$"],
@@ -52,7 +52,7 @@
     { key: "C", correct: true, reason: "$1.92$ 在 $1$ 和 $10$ 之间，指数 $9$ 也正确。" },
     { key: "D", correct: false, reason: "$1.92\\times10^{8}=192000000$，比原数少一个 $0$。" }],
   pitfalls: ["数 $1920000000$ 末尾有 $7$ 个 $0$，就把指数写成 $7$。指数看的是小数点移动了几位，不是末尾有几个 $0$。"],
-  summary: "科学记数法分两步：$a$ 取 $1$ 到 $10$ 之间的数，$n$ 等于整数位数减 $1$。" },
+  summary: "科学记数法分两步：$a$ 要大于或等于 $1$ 并且小于 $10$，$n$ 等于整数位数减 $1$。" },
 
 "4": { answer: "A",
   keys: [
@@ -62,12 +62,12 @@
   idea: "三角形有三条直的边。逐个想一想，能不能切出三条直边。",
   steps: [
     { title: "找能截出三角形的几何体", work: ["长方体：切掉一个角，截面是三角形", "三棱柱：平行于底面切，截面是三角形", "圆锥：从顶点竖直切到底面，截面是三角形"], why: "能找到一种切法，就说明这个几何体可以，不用把所有切法都想完。" },
-    { title: "看圆柱", work: ["竖直切圆柱，截面是长方形", "平行于底面切圆柱，截面是圆", "斜着切圆柱，截面的边上有曲线", "$\\therefore$ 圆柱不能截出三角形"], why: "圆柱没有尖的顶点，侧面又是曲面，切不出三条直边围成的图形。" }],
+    { title: "看圆柱", work: ["竖直切圆柱，截面是长方形", "平行于底面切圆柱，截面是圆", "斜着切圆柱，截面的边上有曲线", "$\\therefore$ 圆柱不能截出三角形"], why: "圆柱只有上、下两个平的面，侧面是曲面。从侧面要切出直边，只能竖直切，这时截面是长方形，所以切不出只有三条直边的图形。" }],
   crux: 2,
   end: [2, "圆柱不能截出三角形"],
   options: [
     { key: "A", correct: false, reason: "圆柱的截面可以是圆、长方形，或者边上有曲线的图形，没有三角形。" },
-    { key: "B", correct: true, reason: "长方体切掉一个角，刀经过三个面，得到三条直边。" },
+    { key: "B", correct: true, reason: "长方体切掉一个角，刀经过这个角旁边的三个面，得到三条直边。" },
     { key: "C", correct: true, reason: "三棱柱的底面就是三角形，平行于底面切，截面和底面一样。" },
     { key: "D", correct: true, reason: "圆锥从顶点竖直切下去，得到两条相等的斜边和底面上的一条线段，围成三角形。" }],
   pitfalls: ["以为长方体的面都是长方形，截面就一定是四边形。切掉长方体的一个角，截面是三角形。"],
@@ -85,7 +85,7 @@
   options: [
     { key: "A", correct: false, reason: "$-3a-3a=(-3-3)a=-6a$。等于 $0$ 的是 $-3a+3a$。" },
     { key: "B", correct: true, reason: "字母顺序不同也是同类项，系数 $5-1=4$。" },
-    { key: "C", correct: false, reason: "$4a^{2}$ 中 $a$ 的指数是 $2$，$a$ 的指数是 $1$，不是同类项，不能相减。" },
+    { key: "C", correct: false, reason: "前一项 $4a^{2}$ 中 $a$ 的指数是 $2$，后一项 $a$ 的指数是 $1$，指数不同，不是同类项，不能合并。" },
     { key: "D", correct: false, reason: "$a^{2}b$ 和 $3ab^{2}$ 中，$a$ 的指数不同，$b$ 的指数也不同，不是同类项，不能合并。" }],
   check: "取 $a=2$，$b=3$：左边 $5\\times2\\times3-3\\times2=24$，右边 $4\\times2\\times3=24$，左右相等。",
   pitfalls: ["看到 $a^{2}b$ 和 $ab^{2}$ 都有 $a$、$b$、$2$，就当成同类项。要逐个字母比较指数。"],
@@ -99,7 +99,7 @@
   idea: "让“落”不动，当作正方体的下面，其余各面依次折起来，看“荷”折到哪里，谁在对面。",
   steps: [
     { title: "折“花”和“日”", work: ["把“落”放在下面", "“花”在“落”的左边，折起来是左面", "“日”在“落”的右边，折起来是右面"], why: "“落”两边都连着面，选它做底最容易想象。" },
-    { title: "折“荷”“红”“酣”", work: ["“荷”连在“花”的上方，折起来是后面", "“红”连在“日”的下方，折起来是前面", "“酣”连在“红”的旁边，折起来是上面"], why: "展开图里往上的一侧折到后面，往下的一侧折到前面。" },
+    { title: "折“荷”“红”“酣”", work: ["“荷”连在“花”的上方，折起来是后面", "“红”连在“日”的下方，折起来是前面", "“酣”连在“红”的右边，“红”立起来以后，“酣”再折一次，盖在上面"], why: "展开图里往上的一侧折到后面，往下的一侧折到前面。" },
     { title: "找相对面", work: ["$\\because$ “荷”在后面，“红”在前面", "$\\therefore$ 与“荷”相对的字是“红”（后面和前面相对）"], why: "前和后、左和右、上和下，各是一对相对面。" }],
   crux: 2,
   end: [3, "与“荷”相对的字是“红”"],
@@ -128,13 +128,13 @@
     { key: "B", correct: false, reason: "$\\pi$ 是数，所以系数是 $\\dfrac{\\pi}{5}$，不是 $\\dfrac{1}{5}$。" },
     { key: "C", correct: true, reason: "常数项带着前面的负号，是 $-1$。" },
     { key: "D", correct: false, reason: "最高次的项是 $x^{2}$，次数是 $2$，应叫二次二项式。把指数 $2$ 和 $1$ 相加才会错得“三次”。" }],
-  pitfalls: ["把 $\\pi$ 当成字母，系数就会漏掉 $\\pi$。", "求多项式的次数时把各项的次数加起来。多项式的次数只看最高的那一项。"],
+  pitfalls: ["把 $\\pi$ 当成字母，系数就会漏掉 $\\pi$。", "求多项式的次数时把各项的次数加起来。多项式的次数只看次数最高的那一项。"],
   summary: "系数找数字（含 $\\pi$ 和符号），单项式的次数把字母指数相加，多项式的次数取各项里最高的。" },
 
 "8": { answer: "D",
   keys: [
     { q: "在数轴上对应点的位置", m: "从左到右是 $a$，$b$，$0$，$c$，右边的数大于左边的数。", at: [[1, "$a<b<0<c$"]] },
-    { q: "b 到 0 的距离比 c 到 0 的距离远", src: "题图", m: "点到 $0$ 的距离就是绝对值，所以能比较 $|b|$ 和 $|c|$。", at: [[1, "$|b|>|c|$"]] },
+    { q: "b 离 0 比 c 离 0 远", src: "题图", m: "点到 $0$ 的距离就是绝对值，所以能比较 $|b|$ 和 $|c|$。", at: [[1, "$|b|>|c|$"]] },
     { q: "错误", m: "要选说错的那一项。", at: [[2, "D 项错误"]] }],
   knowledge: [
     { name: "数轴比较大小", content: "数轴上右边的点表示的数总比左边的点表示的数大。" },
@@ -149,7 +149,7 @@
     { key: "A", correct: true, reason: "$b$ 在 $a$ 的右边，$b$ 比 $a$ 大，大数减小数得正数。" },
     { key: "B", correct: true, reason: "$b$ 是负数，$c$ 是正数，$b$ 的绝对值更大，相加时取 $b$ 的负号，所以和小于 $0$。" },
     { key: "C", correct: true, reason: "$a$ 和 $b$ 都在 $0$ 的左边，都是负数，负数乘负数得正数。" },
-    { key: "D", correct: false, reason: "只看到 $b<c$，就以为 $|b|<|c|$。图上 $b$ 离 $0$ 比 $c$ 离 $0$ 远，绝对值更大。" }],
+    { key: "D", correct: false, reason: "只看到 $b<c$，就以为 $|b|<|c|$。图上 $b$ 离 $0$ 比 $c$ 离 $0$ 远，所以 $b$ 的绝对值更大。" }],
   check: "取一组符合图的数：$a=-6$，$b=-3$，$c=2$。$b-a=3$，$b+c=-1$，$ab=18$，A、B、C 都成立；$|b|=3$，$|c|=2$，D 不成立。",
   pitfalls: ["题目要选“错误”的结论，验完 A 是对的就直接选 A，会丢分。先把“错误”两个字圈出来。"],
   summary: "数轴题先写出各数的大小顺序和离 $0$ 的远近，再按加、减、乘的符号法则逐项判断。" },
@@ -162,7 +162,7 @@
   knowledge: [{ name: "循环规律", content: "如果结果每隔几个就重复一遍，就用序号除以一组的个数：没有余数，是一组里的最后一个；余几，就是一组里的第几个。" }],
   idea: "先算出前几次的结果，看从哪里开始重复，再用 $30$ 除以一组的个数。",
   steps: [
-    { title: "算出前几次的结果", work: ["第 1 次：$24$ 是偶数，$\\dfrac{1}{2}\\times24=12$", "第 2 次：$12$ 是偶数，$\\dfrac{1}{2}\\times12=6$", "第 3 次：$6$ 是偶数，$\\dfrac{1}{2}\\times6=3$", "第 4 次：$3$ 是奇数，$3\\times3+3=12$"], why: "第 4 次又得到 $12$，和第 1 次一样，后面就会照样重复。" },
+    { title: "算出前几次的结果", work: ["第 1 次：$24$ 是偶数，$\\dfrac{1}{2}\\times24=12$", "第 2 次：输入第 1 次的结果 $12$，$12$ 是偶数，$\\dfrac{1}{2}\\times12=6$", "第 3 次：输入 $6$，$6$ 是偶数，$\\dfrac{1}{2}\\times6=3$", "第 4 次：输入 $3$，$3$ 是奇数，$3\\times3+3=12$"], why: "第 4 次又得到 $12$，和第 1 次一样，后面就会照样重复。" },
     { title: "用循环规律找第 30 次", work: ["输出结果按 $12$，$6$，$3$ 循环，每 $3$ 个一组", "$30\\div3=10$，没有余数", "$\\therefore$ 第 30 次是第 $10$ 组的最后一个数 $3$"], why: "没有余数，说明第 30 次正好在一组的末尾。" }],
   crux: 1,
   end: [2, "第 30 次是第 $10$ 组的最后一个数 $3$"],
@@ -213,7 +213,7 @@
 "12": { answer: "<",
   keys: [
     { q: "比较大小", m: "两个数都是负数，要先比较绝对值，绝对值大的反而小。", at: [[2, "两个负数，绝对值大的反而小"]] }],
-  knowledge: [{ name: "两个负数比较大小", content: "先求两个负数的绝对值，绝对值大的那个负数反而小。在数轴上，它离 $0$ 更远，也就更靠左。" }],
+  knowledge: [{ name: "两个负数比较大小", content: "先求两个负数的绝对值，绝对值大的那个负数反而小。在数轴上，绝对值大的负数离 $0$ 更远，也就更靠左。" }],
   idea: "先去掉负号比绝对值，再把结论反过来。",
   steps: [
     { title: "比较绝对值", work: ["$|-1|=1$，$\\left|-\\dfrac{1}{3}\\right|=\\dfrac{1}{3}$（负数的绝对值是它的相反数）", "$1>\\dfrac{1}{3}$"], why: "正数的大小容易比，所以先转成绝对值。" },
@@ -229,10 +229,10 @@
     { q: "−3xᵐy", m: "$y$ 右上角没有写数，指数是 $1$，不是 $0$。", at: [[2, "$y$ 的指数是 $1$"]] },
     { goal: true, q: "m − n 的值", m: "先分别求 $m$ 和 $n$，再相减。" }],
   knowledge: [{ name: "同类项", content: "所含字母相同，并且相同字母的指数也相同的项，叫同类项。同类项和前面的系数没有关系。" }],
-  idea: "$x$ 的指数和 $x$ 的指数相等，求 $m$；$y$ 的指数和 $y$ 的指数相等，求 $n$。",
+  idea: "两个单项式里 $x$ 的指数相等，由此求 $m$；$y$ 的指数也相等，由此求 $n$；最后算 $m-n$。",
   steps: [
     { title: "比较 $x$ 的指数", work: ["$\\because-3x^{m}y$ 与 $4x^{2}y^{n-2}$ 是同类项", "$\\therefore m=2$（同类项中 $x$ 的指数相同）"], why: "系数 $-3$ 和 $4$ 不用管，只看字母的指数。" },
-    { title: "比较 $y$ 的指数", work: ["$-3x^{m}y$ 中 $y$ 的指数是 $1$，$4x^{2}y^{n-2}$ 中 $y$ 的指数是 $n-2$", "$\\therefore n-2=1$（同类项中 $y$ 的指数相同）", "$n=1+2=3$"], why: "$y$ 就是 $y^{1}$，把 $1$ 补出来就能列式。" },
+    { title: "比较 $y$ 的指数", work: ["$-3x^{m}y$ 中 $y$ 的指数是 $1$，$4x^{2}y^{n-2}$ 中 $y$ 的指数是 $n-2$", "$\\therefore n-2=1$（同类项中 $y$ 的指数相同）", "$n=1+2=3$（等式两边都加 $2$）"], why: "$y$ 就是 $y^{1}$，把 $1$ 补出来就能列式。" },
     { title: "求 $m-n$", work: ["$m-n=2-3=-1$（把 $m=2$，$n=3$ 代入）"], why: "$2$ 减 $3$ 不够减，结果是负数。" }],
   crux: 2,
   end: [3, "$m-n=2-3=-1$"],
@@ -258,7 +258,7 @@
 
 "15": { answer: "$1516$",
   keys: [
-    { q: "任意三个相邻格子中所填整数之和都相等", m: "相邻两组三个数有两个是公共的，所以隔两格的数相同，数字每 $3$ 个重复一遍。", at: [[1, "$\\because5+a+b=a+b+x$"], [1, "$\\because a+b+x=b+x+1$"]] },
+    { q: "任意三个相邻格子中所填整数之和都相等", m: "第 1～3 格和第 2～4 格都包含第 2、3 格，和又相等，所以第 1 格等于第 4 格。照这样往后推，数字每 $3$ 个重复一遍。", at: [[1, "$\\because5+a+b=a+b+x$"], [1, "$\\because a+b+x=b+x+1$"]] },
     { q: "第 5 格是 1，第 9 格是 −2", src: "题图（表格）", m: "用这两个数求出字母 $a$ 和 $b$。", at: [[1, "$\\therefore a=1$"], [2, "第 9 格是第 $3$ 组的第三个数"]] },
     { q: "前 m 个格子中所填整数之和为 2025", m: "看 $2025$ 里有几个完整的组，再看最后多出几个格子。", at: [[3, "$4k+5=2025$"]] }],
   knowledge: [{ name: "循环数列的和", content: "数字每 $3$ 个重复一遍时，先求一组的和，再把前 $m$ 个数分成“若干个完整的组”和“多出来的几个数”两部分。多出来的个数可能是 $0$，$1$，$2$，三种情况都要试。" }],
@@ -278,15 +278,15 @@
   keys: [
     { q: "由 10 个相同的小正方体组成", m: "数完每一格的个数后加起来，应该正好是 $10$，可以查出漏掉的（被挡住的）正方体。", at: [[1, "$3+1+2+2+1+1=10$"]] },
     { q: "从正面、左面和上面看到的形状图", m: "正面和左面看每一列最高有几层，上面看哪些位置有正方体。", at: [[2, "每一列最高的层数"], [3, "每一排最高的层数"], [4, "哪些位置放了小正方体"]] }],
-  knowledge: [{ name: "从三个方向看由小正方体搭成的几何体", content: "从正面看，每一列画这一列最高的层数；从左面看，每一列画那一排最高的层数，最后面的一排在最左边；从上面看，只画哪些位置有正方体，不管有几层。" }],
+  knowledge: [{ name: "从三个方向看由小正方体搭成的几何体", content: "从正面看，每一列画这一列最高的层数；从左面看，图上从左到右的每一列，依次对应从后到前的每一排，画这一排最高的层数；从上面看，只画哪些位置有正方体，不管有几层。" }],
   idea: "先在“从上面看”的格子里标出每一格叠了几个，再由这些数得到正面和左面的形状。",
   steps: [
-    { title: "数出每个位置叠了几个", work: ["后排从左到右：$3$ 个，$1$ 个，$2$ 个", "中排从左到右：$2$ 个，$1$ 个", "前排只有最左边 $1$ 个", "$3+1+2+2+1+1=10$（个），和题目说的 $10$ 个一致"], why: "后排中间那一个大部分被挡住，加起来等于 $10$ 才能确定没有漏。" },
+    { title: "数出每个位置叠了几个", work: ["离我们最近的是前排，最远的是后排", "后排从左到右：$3$ 个，$1$ 个，$2$ 个", "中排从左到右：$2$ 个，$1$ 个", "前排只有最左边 $1$ 个", "$3+1+2+2+1+1=10$（个），和题目说的 $10$ 个一致"], why: "后排中间那一个大部分被挡住，加起来等于 $10$ 才能确定没有漏。图解第一幅图的格子里写的就是这些个数。" },
     { title: "画从正面看的图", work: ["正面看，画出每一列最高的层数", "左列最高 $3$ 层，中列最高 $1$ 层，右列最高 $2$ 层", "从左到右画 $3$，$1$，$2$ 个小正方形，底部对齐"], why: "前后重叠的正方体，从正面看只看到最高的那一堆。" },
     { title: "画从左面看的图", work: ["站在左边看，后排在左手边，前排在右手边", "画出每一排最高的层数：后排 $3$ 层，中排 $2$ 层，前排 $1$ 层", "从左到右画 $3$，$2$，$1$ 个小正方形，底部对齐"], why: "方向最容易弄反，先想好自己站在哪里，再定左右。" },
-    { title: "画从上面看的图", work: ["只看哪些位置放了小正方体", "后排 $3$ 格，中排 $2$ 格，前排 $1$ 格", "从上到下画 $3$，$2$，$1$ 个小正方形，都靠左对齐"], why: "从上面看不出高度，一个位置叠几个都只画一格。" }],
+    { title: "画从上面看的图", work: ["只看哪些位置放了小正方体", "后排 $3$ 格，中排 $2$ 格，前排 $1$ 格", "从上到下画 $3$，$2$，$1$ 个小正方形，都靠左对齐", "画好的三幅图（见图解第二幅图）：正面 $3$，$1$，$2$；左面 $3$，$2$，$1$；上面 $3$，$2$，$1$"], why: "从上面看不出高度，一个位置叠几个都只画一格。" }],
   crux: 1,
-  end: [1, "$3+1+2+2+1+1=10$"],
+  end: [4, "正面 $3$，$1$，$2$；左面 $3$，$2$，$1$；上面 $3$，$2$，$1$"],
   figures: [
     { svg: '<svg viewBox="0 0 360 175" xmlns="http://www.w3.org/2000/svg"><text x="116.0" y="54.0" text-anchor="end" fill="#1f2937" font-family="sans-serif" font-size="13">后排</text><rect x="130.0" y="30.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="149.0" y="55.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">3</text><rect x="168.0" y="30.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="187.0" y="55.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">1</text><rect x="206.0" y="30.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="225.0" y="55.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">2</text><text x="116.0" y="92.0" text-anchor="end" fill="#1f2937" font-family="sans-serif" font-size="13">中排</text><rect x="130.0" y="68.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="149.0" y="93.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">2</text><rect x="168.0" y="68.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="187.0" y="93.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">1</text><text x="116.0" y="130.0" text-anchor="end" fill="#1f2937" font-family="sans-serif" font-size="13">前排</text><rect x="130.0" y="106.0" width="38" height="38" fill="#2563eb" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.6"/><text x="149.0" y="131.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="17">1</text><text x="149.0" y="21.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">左列</text><text x="187.0" y="21.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">中列</text><text x="225.0" y="21.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">右列</text><text x="187.0" y="166.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">正面在这一边</text></svg>', caption: "从上面看，每个格子里的数表示这个位置叠了几个小正方体（分析用，答题时不写数字）", legend: [{ color: "#2563eb", style: "fill", label: "放了小正方体的位置" }] },
     { svg: '<svg viewBox="0 0 400 126" xmlns="http://www.w3.org/2000/svg"><line x1="14.0" y1="14.0" x2="14.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="41.0" y1="14.0" x2="41.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="68.0" y1="14.0" x2="68.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="95.0" y1="14.0" x2="95.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="122.0" y1="14.0" x2="122.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="14.0" y1="14.0" x2="122.0" y2="14.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="14.0" y1="41.0" x2="122.0" y2="41.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="14.0" y1="68.0" x2="122.0" y2="68.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="14.0" y1="95.0" x2="122.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><rect x="14.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="14.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="14.0" y="14.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="41.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="68.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="68.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><text x="68.0" y="117.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">从正面看</text><line x1="146.0" y1="14.0" x2="146.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="173.0" y1="14.0" x2="173.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="200.0" y1="14.0" x2="200.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="227.0" y1="14.0" x2="227.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="254.0" y1="14.0" x2="254.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="146.0" y1="14.0" x2="254.0" y2="14.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="146.0" y1="41.0" x2="254.0" y2="41.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="146.0" y1="68.0" x2="254.0" y2="68.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="146.0" y1="95.0" x2="254.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><rect x="146.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="146.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="146.0" y="14.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="173.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="173.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="200.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><text x="200.0" y="117.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">从左面看</text><line x1="278.0" y1="14.0" x2="278.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="305.0" y1="14.0" x2="305.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="332.0" y1="14.0" x2="332.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="359.0" y1="14.0" x2="359.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="386.0" y1="14.0" x2="386.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="278.0" y1="14.0" x2="386.0" y2="14.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="278.0" y1="41.0" x2="386.0" y2="41.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="278.0" y1="68.0" x2="386.0" y2="68.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><line x1="278.0" y1="95.0" x2="386.0" y2="95.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/><rect x="278.0" y="14.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="305.0" y="14.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="332.0" y="14.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="278.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="305.0" y="41.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><rect x="278.0" y="68.0" width="27" height="27" fill="#1f2937" fill-opacity="0.08" stroke="#1f2937" stroke-width="1.6"/><text x="332.0" y="117.0" text-anchor="middle" fill="#1f2937" font-family="sans-serif" font-size="13">从上面看</text></svg>', caption: "答案：从三个方向看到的形状图", legend: [{ color: "#1f2937", style: "solid", label: "要画的小正方形，每条边都画实线" }] }],
@@ -296,7 +296,7 @@
 "17(1)": { answer: "$-18$",
   keys: [
     { q: "− (−8)", m: "减去一个负数，等于加上它的相反数。", at: [[1, "$=-15+8-11$"]] },
-    { q: "+ (−11)", m: "加上一个负数，等于减去它的绝对值。", at: [[1, "$=-15+8-11$"]] }],
+    { q: "+ (−11)", m: "加上 $-11$，就是减去 $11$。", at: [[1, "$=-15+8-11$"]] }],
   knowledge: [{ name: "有理数减法法则", content: "减去一个数，等于加上这个数的相反数：$a-b=a+(-b)$。" }],
   idea: "先去掉括号，再从左往右算。",
   steps: [
@@ -318,10 +318,10 @@
   steps: [
     { title: "除法变乘法", work: ["$\\left(-\\dfrac{1}{4}\\right)\\times\\left(-\\dfrac{3}{5}\\right)\\div\\left(-\\dfrac{9}{4}\\right)$", "$=\\left(-\\dfrac{1}{4}\\right)\\times\\left(-\\dfrac{3}{5}\\right)$ $\\times\\left(-\\dfrac{4}{9}\\right)$（除以一个数等于乘它的倒数）"], why: "全部变成乘法以后，才能一起约分。" },
     { title: "定符号", work: ["$=-\\left(\\dfrac{1}{4}\\times\\dfrac{3}{5}\\times\\dfrac{4}{9}\\right)$（有 $3$ 个负数，积为负）"], why: "先把符号定下来，后面只算正数，不容易错。" },
-    { title: "约分", work: ["$=-\\dfrac{1\\times3\\times4}{4\\times5\\times9}$（分子乘分子，分母乘分母）", "$=-\\dfrac{1}{15}$（分子、分母的 $4$ 约去，$3$ 和 $9$ 约成 $1$ 和 $3$）"], why: "先约分再乘，数字小。" }],
+    { title: "约分", work: ["$=-\\dfrac{1\\times3\\times4}{4\\times5\\times9}$（分子乘分子，分母乘分母）", "$=-\\dfrac{1}{15}$（分子、分母的 $4$ 约去，$3$ 和 $9$ 约成 $1$ 和 $3$，分母剩下 $5\\times3=15$）"], why: "先约分再乘，数字小。" }],
   crux: 1,
   end: [3, "$=-\\dfrac{1}{15}$"],
-  pitfalls: ["把除法变成乘法时只改了运算符号，没有把 $\\dfrac{9}{4}$ 倒过来。", "取倒数时把负号也去掉，结果会错得 $\\dfrac{1}{15}$。"],
+  pitfalls: ["把除法变成乘法时只改了运算符号，没有把 $\\dfrac{9}{4}$ 倒过来，会错得 $-\\dfrac{27}{80}$。", "取倒数时把负号也去掉，结果会错得 $\\dfrac{1}{15}$。"],
   summary: "乘除混合运算：除法变乘法，数负号的个数定符号，再约分。" },
 
 "17(3)": { answer: "$13$",
@@ -350,7 +350,7 @@
     { name: "乘方的符号", content: "$-a^{n}$ 是 $a^{n}$ 的相反数，$(-a)^{n}$ 是 $n$ 个 $-a$ 相乘。负数的偶数次幂是正数，奇数次幂是负数。" }],
   idea: "先把三个乘方算出来，再算中括号，然后算乘除，最后算加减。",
   steps: [
-    { title: "算乘方", work: ["$-3^{2}=-9$（$2$ 只管 $3$，不管负号）", "$(-1)^{4}=1$（负数的偶数次幂是正数）", "$(-2)^{3}=-8$（负数的奇数次幂是负数）", "原式 $=-9+3\\times1-9\\div[1-(-8)]$"], why: "三个乘方的负号位置不同，分开算最稳妥。" },
+    { title: "算乘方", work: ["$-3^{2}=-9$（指数 $2$ 只管 $3$，不管前面的负号）", "$(-1)^{4}=1$（负数的偶数次幂是正数）", "$(-2)^{3}=-8$（负数的奇数次幂是负数）", "原式 $=-9+3\\times1-9\\div[1-(-8)]$"], why: "三个乘方的负号位置不同，分开算最稳妥。" },
     { title: "算中括号里面", work: ["$1-(-8)=1+8=9$（减去 $-8$ 等于加 $8$）", "原式 $=-9+3\\times1-9\\div9$"], why: "除数是整个中括号，要先算成一个数。" },
     { title: "算乘除，再算加减", work: ["$=-9+3-1$（$3\\times1=3$，$9\\div9=1$）", "$=-7$（$-9+3=-6$，$-6-1=-7$）"], why: "乘除做完，只剩加减，从左往右算。" }],
   crux: 1,
@@ -437,7 +437,7 @@
   knowledge: [{ name: "非负数的和为 0", content: "任何数的绝对值和平方都大于或等于 $0$。几个这样的数相加等于 $0$，每一个都必须等于 $0$。" }],
   idea: "先由等式求出 $h$ 和 $r$，再求 $a$，最后代入第 (1) 问的式子。",
   steps: [
-    { title: "求 $h$ 和 $r$", work: ["$\\because|h-12|\\ge0$，$(r-4)^{2}\\ge0$（绝对值和平方都不是负数），且它们的和是 $0$", "$\\therefore h-12=0$，$r-4=0$（非负数的和为 $0$，每个都为 $0$）", "$\\therefore h=12$，$r=4$"], why: "一个等式里有两个未知数，一般求不出来，看到“绝对值加平方等于 $0$”就要想到非负数。" },
+    { title: "求 $h$ 和 $r$", work: ["$\\because|h-12|\\ge0$，$(r-4)^{2}\\ge0$（绝对值和平方都不是负数），而且 $|h-12|$ 与 $(r-4)^{2}$ 的和是 $0$", "$\\therefore h-12=0$，$r-4=0$（非负数的和为 $0$，每个都为 $0$）", "$\\therefore h=12$，$r=4$"], why: "一个等式里有两个未知数，一般求不出来，看到“绝对值加平方等于 $0$”就要想到非负数。" },
     { title: "求 $a$", work: ["$a=5r=5\\times4=20$（代入 $r=4$）"], why: "面积公式里还缺 $a$，题目给了 $a$ 和 $r$ 的关系。" },
     { title: "求 $S$", work: ["$S=\\dfrac{1}{2}ah-\\dfrac{1}{2}\\pi r^{2}$（第 (1) 问的结论）", "$S=\\dfrac{1}{2}\\times20\\times12-\\dfrac{1}{2}\\pi\\times4^{2}$（代入 $a=20$，$h=12$，$r=4$）", "$S=120-8\\pi$（$\\dfrac{1}{2}\\times20\\times12=120$，$\\dfrac{1}{2}\\times16=8$）"], why: "先写公式，再代数，最后计算，步骤清楚不丢分。" }],
   crux: 1,
@@ -469,7 +469,7 @@
   idea: "先把表里七个数加起来，再加上 $7$ 天的标准路程。",
   steps: [
     { title: "求七天和标准的差的总和", work: ["$(-8)+(-12)+(-16)+0+22+31+33$", "$=-36+86$（负数加负数：$8+12+16=36$；正数加正数：$22+31+33=86$）", "$=50$（km）"], why: "正数、负数分开加，再合在一起，不容易错。" },
-    { title: "求总路程", work: ["$50\\times7+50=350+50=400$（km）（标准路程 $50\\times7$，再加上多出的 $50$）"], why: "差的总和是 $+50$，说明七天合起来比标准多走了 $50$ km。" }],
+    { title: "求总路程", work: ["$50\\times7+50=350+50=400$（km）（标准路程 $50\\times7$，再加上多出的 $50$）", "答：小明家的新能源汽车这七天一共行驶了 $400$ km。"], why: "差的总和是 $+50$，说明七天合起来比标准多走了 $50$ km。" }],
   crux: 2,
   end: [2, "$50\\times7+50=350+50=400$"],
   check: "把每天实际路程加起来：$42+38+34+50+72+81+83=400$（km）。",
@@ -492,7 +492,7 @@
   crux: 1,
   end: [4, "$154-33.6=120.4$"],
   check: "先求每 $100$ km 省多少：$5.5\\times7-15\\times0.56=38.5-8.4=30.1$（元），$4$ 个 $100$ km 省 $30.1\\times4=120.4$（元）。",
-  pitfalls: ["忘了用量是“每 $100$ km”的，直接用 $400\\times5.5$，结果大了 $100$ 倍。"],
+  pitfalls: ["忘了用量是“每 $100$ km”的，直接用 $400\\times5.5$ 算用油量，得到的数是正确用油量的 $100$ 倍。"],
   summary: "费用问题：先求用量，再乘单价，两种方案分别算完再比较。" },
 
 "22(1)": { answer: "$(1500+250a)$；$(900+300a)$",
@@ -547,7 +547,7 @@
   keys: [
     { q: "n 个连续偶数相加", m: "$n$ 是加数的个数，对应表格的第一列。", at: [[1, "有 $n$ 个加数时"]] },
     { q: "2 + 4 + 6 + 8 + 10 = 30 = 5 × 6", src: "题图（表格）", m: "和等于个数乘“个数加 $1$”。", at: [[1, "后一个因数比个数大 $1$"]] }],
-  knowledge: [{ name: "用字母表示规律", content: "从 $2$ 开始的 $n$ 个连续偶数的和：$2+4+6+\\cdots+2n=n(n+1)$。" }],
+  knowledge: [{ name: "用字母表示规律", content: "从 $2$ 开始，第 $1$ 个偶数是 $2$，第 $2$ 个是 $4$，第 $n$ 个是 $2n$。这 $n$ 个偶数的和是 $2+4+6+\\cdots+2n=n(n+1)$。" }],
   idea: "把第 (1) 问找到的规律用 $n$ 写出来。",
   steps: [{ title: "写出一般的式子", work: ["表格每一行的和，都是两个数相乘，前一个因数等于个数，后一个因数比个数大 $1$", "$\\therefore$ 有 $n$ 个加数时，$S=n(n+1)$"], why: "把具体的 $1$，$2$，$3$ 换成字母 $n$，就得到对任何个数都能用的式子。" }],
   end: [1, "$S=n(n+1)$"],
@@ -563,7 +563,7 @@
   knowledge: [{ name: "从 2 开始的连续偶数的和", content: "$2+4+6+\\cdots+2n=n(n+1)$，$n$ 是加数的个数，等于最后一个偶数除以 $2$。只有从 $2$ 开始才能直接用。" }],
   idea: "第 ① 题先求加数的个数，再用公式。第 ② 题用“从 $2$ 加到 $200$”减去“从 $2$ 加到 $100$”。",
   steps: [
-    { title: "计算 ①", work: ["$\\because200\\div2=100$，$\\therefore$ 从 $2$ 到 $200$ 有 $100$ 个偶数", "$2+4+6+\\cdots+200=100\\times101=10100$（把 $n=100$ 代入 $n(n+1)$）"], why: "公式里的 $n$ 是个数，不是最后一个数，所以先求个数。" },
+    { title: "计算 ①", work: ["$\\because200\\div2=100$，$\\therefore$ 从 $2$ 到 $200$ 有 $100$ 个偶数（从 $2$ 开始的第 $n$ 个偶数是 $2n$，所以用 $200$ 除以 $2$）", "$2+4+6+\\cdots+200=100\\times101=10100$（把 $n=100$ 代入 $n(n+1)$）"], why: "公式里的 $n$ 是个数，不是最后一个数，所以先求个数。" },
     { title: "把 ② 变成两个能用公式的和", work: ["$102+104+106+\\cdots+200$", "$=$ $(2+4+\\cdots+200)-(2+4+\\cdots+100)$（多加的 $2$ 到 $100$ 要减掉）"], why: "公式要求从 $2$ 开始，$102$ 前面缺的是 $2$ 到 $100$，先补上再减掉，结果不变。" },
     { title: "计算 ②", work: ["$\\because100\\div2=50$，$\\therefore$ 从 $2$ 到 $100$ 有 $50$ 个偶数", "$2+4+6+\\cdots+100=50\\times51=2550$（把 $n=50$ 代入 $n(n+1)$）", "$102+104+106+\\cdots+200=10100-2550=7550$（第 ① 题的结果减去 $2550$）"], why: "第 ① 题刚算出从 $2$ 加到 $200$ 的和，直接拿来用。" }],
   crux: 2,
@@ -597,7 +597,7 @@
   steps: [
     { title: "① 求最小的和", work: ["所取的 $3$ 个整数为 $1$，$2$，$3$ 时和最小，$1+2+3=6$"], why: "三个不同的数，每个都取最小的，和就最小。" },
     { title: "① 求最大的和", work: ["所取的 $3$ 个整数为 $n$，$n-1$，$n-2$ 时和最大", "$n+(n-1)+(n-2)=3n-3$（合并同类项）"], why: "最大的数是 $n$，往前数一个是 $n-1$，再往前是 $n-2$。" },
-    { title: "① 数有几种结果", work: ["每次把其中一个数换成比它大 $1$ 的数，和就增加 $1$，所以从 $6$ 到 $3n-3$ 的每个整数都能取到", "$(3n-3)-6+1$（最大减最小再加 $1$）", "$=3n-8$", "答：这 $3$ 个整数之和共有 $(3n-8)$ 种不同的结果。"], why: "和第 (1) 问一样，和是连续整数，数两头之间有几个整数。" },
+    { title: "① 数有几种结果", work: ["从 $1$，$2$，$3$ 开始，每次只把其中一个数加 $1$（三个数仍然不同），和就增加 $1$，一直换到 $n-2$，$n-1$，$n$，所以从 $6$ 到 $3n-3$ 的每个整数都能取到", "$(3n-3)-6+1$（最大减最小再加 $1$）", "$=3n-8$", "答：这 $3$ 个整数之和共有 $(3n-8)$ 种不同的结果。"], why: "和第 (1) 问一样，和是连续整数，数两头之间有几个整数。" },
     { title: "② 代入 $n=100$", work: ["$3\\times100-8=292$（种）（把 $n=100$ 代入 $3n-8$）"], why: "奖券面值是 $1$ 到 $100$，抽 $3$ 张就是从 $1$ 到 $100$ 里取 $3$ 个不同的整数。" }],
   crux: 2,
   end: [4, "$3\\times100-8=292$"],
@@ -615,8 +615,8 @@
   idea: "仍然先求最小的和与最大的和，用 $n$ 表示种数，再让它等于 $121$。",
   steps: [
     { title: "求最小的和", work: ["所取的 $5$ 个整数为 $3$，$4$，$5$，$6$，$7$ 时和最小，$3+4+5+6+7=25$"], why: "这组数从 $3$ 开始，最小的五个数是 $3$ 到 $7$。" },
-    { title: "求最大的和", work: ["所取的 $5$ 个整数为 $n$，$n-1$，$n-2$，$n-3$，$n-4$ 时和最大", "$n+(n-1)+(n-2)+(n-3)+(n-4)=5n-10$（$1+2+3+4=10$）"], why: "五个数最多减到 $4$，因为 $n$ 自己也算一个。" },
-    { title: "列方程", work: ["和从 $25$ 到 $5n-10$ 是连续整数", "$\\therefore(5n-10)-25+1=121$（最大减最小再加 $1$，等于 $121$ 种）"], why: "题目给了种数，把种数的式子和 $121$ 用等号连起来。" },
+    { title: "求最大的和", work: ["所取的 $5$ 个整数为 $n$，$n-1$，$n-2$，$n-3$，$n-4$ 时和最大", "$n+(n-1)+(n-2)+(n-3)+(n-4)=5n-10$（$1+2+3+4=10$）"], why: "从 $n$ 往前数五个数，$n$ 自己是第一个，所以第五个是 $n-4$。" },
+    { title: "列方程", work: ["和第 (2) 问一样，每次只把一个数加 $1$，和就增加 $1$，所以从 $25$ 到 $5n-10$ 的每个整数都能取到", "$\\therefore(5n-10)-25+1=121$（最大减最小再加 $1$，等于 $121$ 种）"], why: "题目给了种数，把种数的式子和 $121$ 用等号连起来。" },
     { title: "解方程", work: ["$5n-34=121$（合并：$-10-25+1=-34$）", "$5n=121+34$（移项）", "$5n=155$（合并）", "$n=31$（系数化为 $1$，两边都除以 $5$）"], why: "一步只做一件事，符号不容易错。" }],
   crux: 3,
   end: [4, "$n=31$"],
@@ -648,7 +648,7 @@
   idea: "先用起点加路程写出点 $P$ 表示的数。再看 $PO=5$ 时，点 $P$ 可能在原点左边，也可能在右边，分别求时间。",
   steps: [
     { title: "① 表示点 $P$", work: ["$t$ 秒走 $3t$ 个单位长度（路程 $=$ 速度 $\\times$ 时间）", "点 $P$ 从 $-10$ 向右走，表示的数为 $-10+3t$"], why: "正方向是向右，数会变大，所以用加法。" },
-    { title: "② 找出 $PO=5$ 时点 $P$ 的位置", work: ["$\\because PO=5$，点 $O$ 是原点", "$\\therefore$ 点 $P$ 表示的数是 $-5$ 或 $5$"], why: "距离不分方向，原点左右两边各有一个位置（图中红色虚线和蓝色虚线）。" },
+    { title: "② 找出 $PO=5$ 时点 $P$ 的位置", work: ["$\\because PO=5$，点 $O$ 是原点", "$\\therefore$ 点 $P$ 表示的数是 $-5$ 或 $5$"], why: "距离不分方向，原点左右两边各有一个位置：图解里红色虚线标的是左边的位置，蓝色虚线标的是右边的位置。" },
     { title: "② 点 $P$ 在原点左边", work: ["$-10+3t=-5$（点 $P$ 表示 $-5$）", "$3t=-5+10$（移项）", "$3t=5$（合并）", "$t=\\dfrac{5}{3}$（系数化为 $1$）"], why: "点 $P$ 向右走，先到 $-5$，所以这种情况先出现。" },
     { title: "② 点 $P$ 在原点右边", work: ["$-10+3t=5$（点 $P$ 表示 $5$）", "$3t=5+10$（移项）", "$3t=15$（合并）", "$t=5$（系数化为 $1$）", "综上，$t=\\dfrac{5}{3}$ 或 $t=5$"], why: "点 $P$ 经过原点后继续向右，会再一次离原点 $5$ 个单位长度。" }],
   crux: 2,
@@ -667,16 +667,16 @@
     { q: "MQ = 2MP", m: "用 $x$ 表示出 $MQ$ 和 $MP$ 就能列方程；点 $M$ 可能在点 $P$ 右边，也可能在左边。", at: [[4, "$7x=2(22-8x)$"], [5, "$7x=2(8x-22)$"]] },
     { goal: true, q: "追上点 Q 后再经过几秒", m: "时间从追上的那一刻开始算，不是从出发开始算。" }],
   knowledge: [
-    { name: "追及问题", content: "同方向运动时，追上所用的时间 $=$ 开始时相距的路程 $\\div$ 两者的速度差。" },
+    { name: "追及问题", content: "同方向运动时，追上所用的时间 $=$ 开始时相距的路程 $\\div$（快的速度 $-$ 慢的速度）。" },
     { name: "数轴上两点间的距离", content: "用右边的点表示的数减左边的点表示的数。不知道谁在右边时，要分情况。" }],
   idea: "先求点 $M$ 追上点 $Q$ 的时刻和三个点的位置。再设追上后经过 $x$ 秒，用 $x$ 表示三个点，按点 $M$ 在点 $P$ 的右边或左边列两个方程。",
   steps: [
-    { title: "求追上时三个点的位置", work: ["出发时点 $M$ 和点 $Q$ 相距 $14-8=6$ 个单位长度", "追上用的时间：$6\\div(5-2)=2$（秒）（相距的路程除以速度差）", "此时点 $M$、点 $Q$ 都在 $14+2\\times2=18$ 处（点 $Q$ 从 $14$ 走了 $2$ 秒）", "此时点 $P$ 在 $-10+3\\times2=-4$ 处（把 $t=2$ 代入 $-10+3t$）"], why: "题目从追上的时刻开始计时，所以先把这一刻三个点的位置定下来。" },
+    { title: "求追上时三个点的位置", work: ["出发时点 $M$ 和点 $Q$ 相距 $14-8=6$ 个单位长度", "追上用的时间：$6\\div(5-2)=2$（秒）（相距的路程除以速度差，点 $M$ 每秒走 $5$，点 $Q$ 每秒走 $2$）", "此时点 $M$、点 $Q$ 都在 $14+2\\times2=18$ 处（点 $Q$ 从 $14$ 走了 $2$ 秒）", "此时点 $P$ 在 $-10+3\\times2=-4$ 处（把 $t=2$ 代入 $-10+3t$）"], why: "题目从追上的时刻开始计时，所以先把这一刻三个点的位置定下来。" },
     { title: "表示再经过 $x$ 秒后的位置", work: ["设点 $M$ 追上点 $Q$ 后再经过 $x$ 秒，$MQ=2MP$", "点 $M$ 向左走，表示的数为 $18-5x$", "点 $Q$ 向右走，表示的数为 $18+2x$", "点 $P$ 向右走，表示的数为 $-4+3x$"], why: "向左用减，向右用加，起点都用刚求出的 $18$ 和 $-4$。" },
     { title: "表示 $MQ$", work: ["点 $Q$ 一直在点 $M$ 的右边", "$MQ=(18+2x)-(18-5x)$（右边的数减左边的数）", "$MQ=7x$（去括号，合并）"], why: "两个点从同一处向相反方向走，每秒离开 $5+2=7$ 个单位长度。" },
-    { title: "情况一：点 $M$ 在点 $P$ 右边", work: ["$MP=(18-5x)-(-4+3x)=22-8x$（右边的数减左边的数）", "$7x=2(22-8x)$（$MQ=2MP$）", "$7x=44-16x$（去括号）", "$7x+16x=44$（移项）", "$23x=44$（合并）", "$x=\\dfrac{44}{23}$（系数化为 $1$）"], why: "刚追上时点 $M$ 在 $18$，点 $P$ 在 $-4$，点 $M$ 在右边，所以先有这种情况。" },
-    { title: "情况二：点 $M$ 在点 $P$ 左边", work: ["$MP=(-4+3x)-(18-5x)=8x-22$（右边的数减左边的数）", "$7x=2(8x-22)$（$MQ=2MP$）", "$7x=16x-44$（去括号）", "$7x-16x=-44$（移项）", "$-9x=-44$（合并）", "$x=\\dfrac{44}{9}$（系数化为 $1$）"], why: "点 $M$ 向左、点 $P$ 向右，两个点相遇后会错开，左右位置就换了。" },
-    { title: "检查两种情况能不能出现", work: ["点 $M$ 和点 $P$ 相遇时，$22-8x=0$，$x=\\dfrac{11}{4}$", "$\\dfrac{44}{23}<2$，在相遇之前，点 $M$ 在点 $P$ 右边，符合情况一", "$\\dfrac{44}{9}>4$，在相遇之后，点 $M$ 在点 $P$ 左边，符合情况二", "答：点 $M$ 追上点 $Q$ 后再经过 $\\dfrac{44}{23}$ 秒或 $\\dfrac{44}{9}$ 秒，$MQ=2MP$。"], why: "列方程时先假设了左右位置，求出 $x$ 后要看假设是不是真的成立。" }],
+    { title: "情况一：点 $M$ 在点 $P$ 右边", work: ["$MP=(18-5x)-(-4+3x)=22-8x$（右边的数减左边的数）", "$7x=2(22-8x)$（$MQ=2MP$）", "$7x=44-16x$（去括号）", "$7x+16x=44$（移项）", "$23x=44$（合并）", "$x=\\dfrac{44}{23}$（系数化为 $1$）"], why: "刚追上时点 $M$ 在 $18$，点 $P$ 在 $-4$，点 $M$ 在右边，所以先有这种情况。位置见图解里“情况一”那一行。" },
+    { title: "情况二：点 $M$ 在点 $P$ 左边", work: ["$MP=(-4+3x)-(18-5x)=8x-22$（右边的数减左边的数）", "$7x=2(8x-22)$（$MQ=2MP$）", "$7x=16x-44$（去括号）", "$7x-16x=-44$（移项）", "$-9x=-44$（合并）", "$x=\\dfrac{44}{9}$（系数化为 $1$）"], why: "点 $M$ 向左、点 $P$ 向右，两个点相遇后会错开，左右位置就换了。位置见图解里“情况二”那一行。" },
+    { title: "检查两种情况能不能出现", work: ["点 $M$ 和点 $P$ 相遇时，$22-8x=0$，$x=\\dfrac{11}{4}$", "$\\dfrac{44}{23}<2<\\dfrac{11}{4}$，在相遇之前，点 $M$ 在点 $P$ 右边，符合情况一", "$\\dfrac{44}{9}>4>\\dfrac{11}{4}$，在相遇之后，点 $M$ 在点 $P$ 左边，符合情况二", "答：点 $M$ 追上点 $Q$ 后再经过 $\\dfrac{44}{23}$ 秒或 $\\dfrac{44}{9}$ 秒，$MQ=2MP$。"], why: "列方程时先假设了左右位置，求出 $x$ 后要看假设是不是真的成立。" }],
   crux: 2,
   end: [6, "$\\dfrac{44}{23}$ 秒或 $\\dfrac{44}{9}$ 秒"],
   figures: [{ svg: '<svg viewBox="0 0 440 272" xmlns="http://www.w3.org/2000/svg"><line x1="51.0" y1="40.0" x2="414.8" y2="40.0" stroke="#1f2937" stroke-width="1.6"/><path d="M420.8 40.0 l-9 -4 v8 z" fill="#1f2937"/><text x="6.0" y="38.0" text-anchor="start" fill="#1f2937" font-family="sans-serif" font-size="13">追上时</text><line x1="154.2" y1="36.0" x2="154.2" y2="44.0" stroke="#1f2937" stroke-width="1.6"/><text x="154.2" y="59.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="13">0</text><circle cx="119.8" cy="40.0" r="3.2" fill="#1f2937"/><text x="119.8" y="60.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">P</text><circle cx="309.0" cy="40.0" r="3.2" fill="#1f2937"/><text x="309.0" y="60.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">M(Q)</text><text x="119.8" y="28.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="13">−4</text><text x="309.0" y="28.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="13">18</text><line x1="51.0" y1="130.0" x2="414.8" y2="130.0" stroke="#1f2937" stroke-width="1.6"/><path d="M420.8 130.0 l-9 -4 v8 z" fill="#1f2937"/><text x="6.0" y="128.0" text-anchor="start" fill="#1f2937" font-family="sans-serif" font-size="13">情况一</text><line x1="154.2" y1="126.0" x2="154.2" y2="134.0" stroke="#1f2937" stroke-width="1.6"/><text x="154.2" y="149.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="13">0</text><circle cx="169.2" cy="130.0" r="3.2" fill="#1f2937"/><text x="169.2" y="150.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">P</text><circle cx="226.7" cy="130.0" r="3.2" fill="#1f2937"/><text x="226.7" y="150.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">M</text><circle cx="341.9" cy="130.0" r="3.2" fill="#1f2937"/><text x="341.9" y="150.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">Q</text><line x1="169.2" y1="104.0" x2="226.7" y2="104.0" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="169.2" y1="100.0" x2="169.2" y2="125.0" stroke="#e11d48" stroke-width="1"/><line x1="226.7" y1="100.0" x2="226.7" y2="125.0" stroke="#e11d48" stroke-width="1"/><text x="197.9" y="98.0" text-anchor="middle" fill="#e11d48" font-family="Times New Roman, serif" font-style="italic" font-size="14">MP</text><line x1="226.7" y1="104.0" x2="341.9" y2="104.0" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="226.7" y1="100.0" x2="226.7" y2="125.0" stroke="#2563eb" stroke-width="1"/><line x1="341.9" y1="100.0" x2="341.9" y2="125.0" stroke="#2563eb" stroke-width="1"/><text x="284.3" y="98.0" text-anchor="middle" fill="#2563eb" font-family="Times New Roman, serif" font-style="italic" font-size="14">MQ</text><line x1="51.0" y1="240.0" x2="414.8" y2="240.0" stroke="#1f2937" stroke-width="1.6"/><path d="M420.8 240.0 l-9 -4 v8 z" fill="#1f2937"/><text x="6.0" y="238.0" text-anchor="start" fill="#1f2937" font-family="sans-serif" font-size="13">情况二</text><line x1="154.2" y1="236.0" x2="154.2" y2="244.0" stroke="#1f2937" stroke-width="1.6"/><text x="154.2" y="259.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-size="13">0</text><circle cx="245.9" cy="240.0" r="3.2" fill="#1f2937"/><text x="245.9" y="260.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">P</text><circle cx="98.8" cy="240.0" r="3.2" fill="#1f2937"/><text x="98.8" y="260.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">M</text><circle cx="393.1" cy="240.0" r="3.2" fill="#1f2937"/><text x="393.1" y="260.0" text-anchor="middle" fill="#1f2937" font-family="Times New Roman, serif" font-style="italic" font-size="16">Q</text><line x1="98.8" y1="218.0" x2="245.9" y2="218.0" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="98.8" y1="214.0" x2="98.8" y2="235.0" stroke="#e11d48" stroke-width="1"/><line x1="245.9" y1="214.0" x2="245.9" y2="235.0" stroke="#e11d48" stroke-width="1"/><text x="172.4" y="212.0" text-anchor="middle" fill="#e11d48" font-family="Times New Roman, serif" font-style="italic" font-size="14">MP</text><line x1="98.8" y1="190.0" x2="393.1" y2="190.0" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="98.8" y1="186.0" x2="98.8" y2="235.0" stroke="#2563eb" stroke-width="1"/><line x1="393.1" y1="186.0" x2="393.1" y2="235.0" stroke="#2563eb" stroke-width="1"/><text x="245.9" y="184.0" text-anchor="middle" fill="#2563eb" font-family="Times New Roman, serif" font-style="italic" font-size="14">MQ</text></svg>', caption: "点 $M$ 追上点 $Q$ 的时刻，以及 $MQ=2MP$ 的两种情况", legend: [{ color: "#e11d48", style: "dash", label: "MP" }, { color: "#2563eb", style: "dash", label: "MQ，长度是 MP 的 2 倍" }] }],

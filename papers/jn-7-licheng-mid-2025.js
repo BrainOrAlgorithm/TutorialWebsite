@@ -3788,7 +3788,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He likes it very much, [[35|so]] he wants to wear this jacket to school every day.",
-          "zh": "他非常喜欢这件夹克，所以他想每天都穿着它去上学。",
+          "zh": "他非常喜欢它，所以他想每天都穿着这件夹克去上学。",
           "words": [
             {
               "w": "so",

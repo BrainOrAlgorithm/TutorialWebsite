@@ -33,7 +33,7 @@
   m: [
     ["题目|this text","讲的就是",1,"4 Most Popular Clubs","标题写着 4 Most Popular Clubs（最受欢迎的四大社团）。标题告诉我们，整篇短文讲的就是这四个社团。","这篇短文","最受欢迎的四大社团"],
     ["A|introduce","开头就在介绍",2,"Here come 4 most popular clubs","第一句说“最受欢迎的四大社团来啦”。这是在把四个社团介绍给大家。","介绍","最受欢迎的四大社团来啦"],
-    ["A|introduce","介绍了这些",7,"to 10-16 members from grades 7 to 12, and will meet once weekly","每个社团都写了做什么、招哪些年级、招多少人、每周活动几次。把这些情况告诉大家，就是“介绍”。","介绍","面向 7 至 12 年级招收 10～16 名成员，每周活动一次"] ],
+    ["A|introduce","介绍了这些",7,"to 10-16 members from grades 7 to 12, and will meet once weekly","这一句写的是瑜伽社：招哪些年级、招多少人、每周活动几次。另外三个社团也都这样写了。把这些情况告诉大家，就是“介绍”。","介绍","面向 7 至 12 年级招收 10～16 名成员，每周活动一次"] ],
   l: "标题、第一句和后面每一段，都在讲四个社团是什么样的，所以选 A：为了介绍。",
   w: {
     A: "全文把四个社团的活动、人数、年级和次数一个一个写出来，就是在介绍。",
@@ -126,11 +126,11 @@
     C: "和原文的 cheap and easy to work with（便宜，而且容易加工）意思一样。",
     D: "原文没有说纤维素便于使用。Wei 说的理由是便宜和容易加工，没有说环保。" },
   k: "细节理解：找选纤维素的原因",
-  e: "容易错选 A 或 B，因为原文有 strong（结实的）和 easy to change shapes（容易改变形状）。但它们说的是做好的新材料，不是纤维素。" },
+  e: "容易错选 A 或 B，因为原文有 strong（结实的）和 easy to change shapes（容易改变形状）。但它们说的是做好的新材料，不是纤维素本身。" },
 "10": {
   ask: "问的是：第 4 段主要讲新型机器人的哪一方面。这一段只有两句话，看两句话都在说什么。",
   m: [
-    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是前面说的、Wei 和 Zhang 用新材料做出来的机器人。它的部件埋进坑里，不到八周就几乎完全消失了。","新型机器人","这样的机器人"],
+    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是前面说的、Wei 和 Zhang 用新材料做出来的机器人。这种机器人的两个部件埋进坑里，不到八周就几乎完全消失了。","新型机器人","这样的机器人"],
     ["A|future","从这里看出",18,"expect","expect 是“期望”，下一句的 hope 是“希望”。期望和希望的事都还没有发生，说的是未来。","未来","期望"],
     ["A|uses","第一种用途",18,"deal with dangerous waste","第一句说，这样的机器人可以被用来处理危险废弃物。这是它的一种用途。","用途","处理危险废弃物"],
     ["A|uses","第二种用途",19,"aid doctors in operations","第二句说，希望它能在手术中协助医生。这是它的另一种用途。","用途","在手术中协助医生"] ],
@@ -165,10 +165,10 @@
     ["题目|the topic","正题在这里",4,"influenced by the food photos that their friends post on social media","到了第 2 段，作者才说正题：人们会受到朋友发布的美食照片的影响。前面吃饭先拍照的情景，就是为了引出它。","话题","受到朋友在社交媒体上发布的美食照片的影响"] ],
   l: "作者先写了吃饭以前先拍照的情景，再说美食照片的影响，所以选 D：通过描述一个情景。",
   w: {
-    A: "讲故事要有人物，还要有事情的经过。第 1 段没有这些，只写了大家吃饭时常见的样子。",
+    A: "讲故事要写谁经历了什么事，还要有事情的经过。第 1 段没有这样写，只写了大家吃饭时常见的样子。",
     B: "原文有 The fact that…（……这件事），但作者只说这种现象很常见，没有解释它为什么会这样。",
     C: "第 1 段说的是现在很常见的现象，没有拿某一个人或某一件事来当例子。",
-    D: "第一句写的就是饭菜上桌、大家拿出手机的情景。" },
+    D: "第一句写的就是饭菜端上餐桌、手机准备就绪的情景。" },
   k: "写作方法：看开头怎样引出话题",
   e: "容易错选 B，因为原文里有 fact（事实）这个词。但作者是在写一个常见的情景，没有解释原因。" },
 "13": {
@@ -323,14 +323,14 @@
 "22": {
   z: "学习",
   m: [
-    ["____","和教育有关",2,"the field of education","第 1 段第一句说，妈妈以前在教育行业工作。她没有彻底离开教育，在家里做的也应该是和教育有关的事，那就是学习。","","教育行业"],
+    ["____","和教育有关",2,"the field of education","第 1 段第一句说，妈妈正式离开了教育行业，可见她以前做的是教育工作。她没有彻底离开教育，所以她还在做的，也应该是和教育有关的事，那就是学习。","","教育行业"],
     ["Instead","接着上一句说",3,"stepped away from it","Instead 是“相反”。上一句说她从未彻底远离 it，这个 it 指的就是教育。本句就要说她还在做的、和教育有关的事。","相反","远离教育"],
     ["____","后面又说到",19,"taught me","最后一段说，这么多年来妈妈 taught me（让我明白，也就是教会我）。可见她一直在教“我”，说的就是学习的事。","","让我明白"] ],
   l: "妈妈做过教育工作，她想让孩子觉得学习有乐趣，所以选 learning（学习）。",
   r: "learning 是名词，由动词 learn 加 ing 变来，作 turn 的宾语。turn … into … 是“把……变成……”。",
   w: {
     A: ["n.","learning habits 学习习惯","Games can make learning easy and fun for young children.","游戏能让小孩子的{学习}变得轻松有趣。","学习和教育是一类事，把学习变得有乐趣，前后连得上。"],
-    B: ["n.","enjoy reading 喜欢阅读","Reading before bed was my favorite time with Mom.","睡前{阅读}是我和妈妈在一起最喜欢的时光。","文章没有说到读书。阅读只是学习的一种，说得太小了。"],
+    B: ["n.","enjoy reading 喜欢阅读","Reading before bed was my favorite thing to do with Mom.","睡前{阅读}是我最喜欢和妈妈一起做的事。","文章没有说到读书。阅读只是学习的一种，说得太小了。"],
     C: ["n.","playing games 玩游戏","Playing with friends is a happy part of childhood.","和朋友{玩耍}是童年里快乐的一部分。","玩耍本来就有乐趣，不用妈妈努力去变，和教育也没有关系。"],
     D: ["n.","working hours 工作时间","Working in a school brought my mother great joy.","在学校{工作}给妈妈带来了很大的快乐。","本句说的是“我”小时候的日常生活，小孩子不用工作。"] },
   k: "名词辨析：和 education 有关的词",
@@ -383,7 +383,7 @@
 "26": {
   z: "度过了",
   m: [
-    ["that napkin note","指的是",7,"a warm note from Mom","that napkin note（那张餐巾纸便条），指的是前面说的、妈妈写的那张温馨便条。上一句写了便条上的话，让“我”觉得温暖。","那张餐巾纸便条","温馨便条"],
+    ["that napkin note","指的是",7,"a warm note","that napkin note（那张餐巾纸便条），指的是前面说的、妈妈写的那张温馨便条。上一句写了便条上的话：妈妈爱“我”，“我”是世界上最棒的。","那张餐巾纸便条","温馨便条"],
     ["____","原来心里不安",5,"anxiety","第 2 段第一句说，这一天“我”心里有 anxiety（焦虑）。有焦虑的一天不容易过，所以要说“度过”。","","焦虑"],
     ["____","结果很好",9,"smoothly","smoothly 是“顺利地”。说明这一天的结果很好，所以不能选 messed up（搞砸）。","","顺利地"] ],
   l: "心里焦虑的一天，靠着便条顺利地过完了，所以选 got through（度过）。",
@@ -413,7 +413,7 @@
   z: "看法",
   m: [
     ["____","固定搭配",12,"of the world","views of the world 是“对世界的看法”。后面有 of the world，前面用 views（看法）正合适。","","对世界的"],
-    ["____","前后对比",12,"one thing remained unchanged","本句先说“我”变了的事，再说有一件事始终没变。人上了大学，对世界的看法会变，放在变了的事里很通顺。","","有一件事始终没变"] ],
+    ["____","前后对比",12,"one thing remained unchanged","本句先说“我”变了的事，再说有一件事始终没变。人上了大学，对世界的看法可能会变，放在变了的事里很通顺。","","有一件事始终没变"] ],
   l: "后面有 of the world，“对世界的看法”最通顺，所以选 views（看法）。",
   r: "views 是可数名词 view 的复数，作 changed 的宾语。对世界的看法有很多，所以用复数，view 直接加 s。",
   w: {
@@ -492,7 +492,7 @@
     A: ["n.","a glass of water 一杯水","She drank some water and then opened her bag.","她喝了点{水}，然后打开了包。","读便条的时候，脸上不会流下水来。说流泪要用 tears。"],
     B: ["n.","in tears 流着泪","There were tears in her eyes when we said goodbye.","我们道别时，她眼里含着{泪水}。","看完鼓励的话，泪水顺着脸颊流下来，意思通顺。"],
     C: ["n.","in a sweat 出一身汗","Sweat ran down his face after the long race.","长跑比赛后，{汗水}从他脸上流下来。","出汗是因为热或者累，妈妈只是在看便条。"],
-    D: ["n.","in the rain 在雨中","Raindrops fell on the window while I was reading.","我看书的时候，{雨滴}落在窗户上。","文章没有说下雨，妈妈脸上不会有雨滴。"] },
+    D: ["n.","big raindrops 大颗的雨滴","Raindrops fell on the window while I was reading.","我看书的时候，{雨滴}落在窗户上。","文章没有说下雨，妈妈脸上不会有雨滴。"] },
   k: "名词辨析：顺着脸颊滚落的东西",
   e: "容易错选 C，因为汗水也会从脸上流下来。但妈妈是在读鼓励的话，流下来的是眼泪。" },
 "34": {
@@ -504,9 +504,9 @@
   l: "“我”想告诉妈妈、又没有说出口的意思，就是 message，所以选 message（心意）。",
   r: "message 是可数名词，作 understood（读懂了）的宾语，前面有 my unspoken 修饰。它常见的意思是“信息”，这里是“想传达的意思、心意”。",
   w: {
-    A: ["n.","keep a secret 保守秘密","Please keep this secret between you and me.","请为我们俩保守这个{秘密}。","秘密是不想让人知道的事，可“我”很想让妈妈明白这份鼓励。"],
+    A: ["n.","keep a secret 保守秘密","Please keep this secret between you and me.","请保守这个{秘密}，只让你我两个人知道。","秘密是不想让人知道的事，可“我”很想让妈妈明白这份鼓励。"],
     B: ["n.","a dream of… ……的梦想","Her dream of becoming a teacher came true at last.","她当老师的{梦想}终于实现了。","文章没有说“我”有什么梦想，重返校园是妈妈的事。"],
-    C: ["n.","leave a message 留言","The message of the story is that love never ends.","这个故事{想传达的意思}是，爱不会停止。","“没有说出口的心意”，就是“我”对妈妈的鼓励，意思通顺。"],
+    C: ["n.","leave a message 留言","The message of the story is that love never ends.","这个故事{想传达的意思}是，爱永远不会停止。","“没有说出口的心意”，就是“我”对妈妈的鼓励，意思通顺。"],
     D: ["n.","give a speech 做演讲","She gave a short speech at the school meeting.","她在学校大会上做了一个简短的{演讲}。","演讲是要说出来的，和 unspoken（没有说出口的）相反。"] },
   k: "名词辨析：unspoken message",
   e: "容易错选 A，因为没有说出口就像是秘密。但“我”是想让妈妈明白的，不是要瞒着她。" },
@@ -521,7 +521,7 @@
   w: {
     A: ["n.","a famous writer 著名作家","The writer wrote a book about her school days.","那位{作家}写了一本关于自己学生时代的书。","妈妈只是写便条，文章没有说她写书。"],
     B: ["n.","a basketball coach 篮球教练","Our coach taught us to play basketball after school.","放学后，我们的{教练}教我们打篮球。","教练教的多是体育，文章没有说到体育。"],
-    C: ["n.","a TV host 电视节目主持人","The host welcomed everyone to the school talent show.","{主持人}欢迎大家来到学校才艺表演。","文章没有说妈妈主持过节目，也没有说她招待客人。"],
+    C: ["n.","a TV host 电视节目主持人","The host welcomed everyone to the school talent show.","{主持人}欢迎大家来看学校的才艺表演。","文章没有说妈妈主持过节目，也没有说她招待客人。"],
     D: ["n.","a kindergarten teacher 幼儿园老师","My first teacher was always kind and patient with us.","我的第一位{老师}对我们总是又亲切又有耐心。","下一句说她教会了“我”，前面也说到教育和教育学位，都对得上。"] },
   k: "名词辨析：看下一句的 taught me",
   e: "容易错选 A，因为妈妈写了很多便条。但全文讲的是教育，下一句也说她教会了“我”。" },

@@ -20,7 +20,7 @@ const FIG = {
     { key: "B", correct: false, reason: "右边 $a(a+1)+1$ 最后一步是加 $1$，整个式子是和，不是乘积。" },
     { key: "C", correct: false, reason: "从左到右是把乘积 $(a+b)(a-b)$ 乘开成 $a^2-b^2$，这是整式乘法，方向正好相反。" },
     { key: "D", correct: false, reason: "从左到右是把乘积 $a(a+b)$ 乘开成 $a^2+ab$，这也是整式乘法。" }],
-  pitfalls: ["看到 B 的右边有括号就选 B。右边只有一部分是乘积，后面还加了 $1$，不是因式分解。"],
+  pitfalls: ["看到 B 的右边有括号就选 B。B 的左边分解因式应是 $a^2+2a+1=(a+1)^2$，这样整个右边才是乘积。"],
   summary: "判断因式分解：右边是乘积，乘开又等于左边，两条都满足才算。" },
 "2": {
   answer: "B",
@@ -39,12 +39,12 @@ const FIG = {
   summary: "分式有意义，令分母不等于 $0$。" },
 "3": {
   answer: "C",
-  knowledge: [{ name: "公因式的找法", content: "系数取各项系数的最大公因数；字母取各项都有的字母，并且取它的最低次数。把这两部分乘起来，就是应提取的公因式。" }],
+  knowledge: [{ name: "公因式的找法", content: "公因式是多项式的每一项都有的因式。找公因式时，系数取各项系数的最大公因数；字母取每一项都有的字母，次数取这个字母在各项中最低的次数。把这两部分乘起来，就是应提取的公因式。" }],
   keys: [
     { q: "2m² + 8mn", m: "这个多项式有两项：$2m^2$ 和 $8mn$，要找两项都有的部分。", at: [[1, "两项是 $2m^2$ 和 $8mn$"]] },
     { goal: true, q: "应提取的公因式", m: "要把两项都有的部分全部提出来，不能只提一部分。" }],
   idea: "先找系数的最大公因数，再找两项都有的字母，最后乘起来。",
-  steps: [{ title: "分别看系数和字母", work: ["两项是 $2m^2$ 和 $8mn$", "系数：$2$ 和 $8$ 的最大公因数是 $2$", "字母：两项都有 $m$，$m$ 的最低次数是 $1$，取 $m$", "$\\therefore$ 公因式是 $2m$"], why: "“应提取的公因式”要提得干净，所以系数和字母都要看。" }],
+  steps: [{ title: "分别看系数和字母", work: ["两项是 $2m^2$ 和 $8mn$", "系数：$2$ 和 $8$ 的最大公因数是 $2$", "字母：两项都有 $m$，$m$ 在 $2m^2$ 里是 $2$ 次，在 $8mn$ 里是 $1$ 次，取最低的 $1$ 次，就是 $m$", "$\\therefore$ 公因式是 $2m$"], why: "“应提取的公因式”要提得干净，所以系数和字母都要看。" }],
   options: [
     { key: "A", correct: false, reason: "只看了系数，漏了两项都有的字母 $m$。" },
     { key: "B", correct: false, reason: "只看了字母，漏了系数的最大公因数 $2$。" },
@@ -56,7 +56,7 @@ const FIG = {
   answer: "A",
   knowledge: [{ name: "分式的基本性质", content: "分式的分子和分母同时**乘（或除以）同一个不等于 0 的整式**，分式的值不变。同时加上或减去同一个数，分式的值一般会变。" }],
   keys: [
-    { q: "一定相等", m: "字母取什么数都要相等。只要能举出一组数不相等，这一项就不能选。", at: [["C", "$a=2$，$b=1$，$c=1$"], ["D", "$a=3$，$b=2$，$c=1$"]] }],
+    { q: "一定相等", m: "字母取什么数都要相等。只要能举出一组数不相等，这一项就不能选。", at: [["B", "不能说一定相等"], ["C", "$a=2$，$b=1$，$c=1$"], ["D", "$a=3$，$b=2$，$c=1$"]] }],
   idea: "看每一项是由 $\\dfrac{b}{a}$ 的分子、分母同时做了什么运算得到的，再用分式的基本性质判断。",
   steps: [{ title: "把 A 约分", work: ["$\\dfrac{2b}{2a}=\\dfrac{2b\\div 2}{2a\\div 2}=\\dfrac{b}{a}$（分子、分母同时除以 $2$，$2$ 不等于 $0$）"], why: "分式变形只允许同乘、同除，而且乘或除以的数不能是 $0$，所以先看是不是乘除，再看会不会是 $0$。" }],
   options: [
@@ -86,7 +86,7 @@ const FIG = {
     { key: "B", correct: false, reason: "$80^\\circ+60^\\circ=140^\\circ$，不是 $180^\\circ$，$\\angle D$ 与 $\\angle C$ 就不互补了。" },
     { key: "C", correct: false, reason: "$100^\\circ+60^\\circ=160^\\circ$，不是 $180^\\circ$，$\\angle D$ 与 $\\angle C$ 就不互补了。" },
     { key: "D", correct: true, reason: "$120^\\circ+60^\\circ=180^\\circ$，$\\angle D$ 与 $\\angle C$ 互补。" }],
-  pitfalls: ["以为 $\\angle D$ 与 $\\angle B$ 是对角，所以相等，错选 A。对角相等是平行四边形的性质，梯形没有。"],
+  pitfalls: ["看到 $\\angle D$ 与 $\\angle B$ 是对角，就以为 $\\angle D=\\angle B=60^\\circ$，错选 A。对角相等是平行四边形的性质，梯形没有。"],
   summary: "等腰梯形求角：同一底边上的角相等，同一条腰两端的角互补。" },
 "6": {
   answer: "D",
@@ -96,19 +96,19 @@ const FIG = {
   keys: [
     { q: "平行四边形 ABCD", m: "$AD\\parallel BC$，能得到相等的内错角；$BC=AD$，能求出 $BC$。", at: [[1, "$\\because AD\\parallel BC$（平行四边形的对边平行）"], [2, "$\\because BC=AD=4$（平行四边形的对边相等）"]] },
     { q: "∠BAD 的平分线交 BC 于点 E", m: "$AE$ 把 $\\angle BAD$ 分成相等的两个角：$\\angle BAE=\\angle DAE$。", at: [[1, "$\\because AE$ 平分 $\\angle BAD$"]] },
-    { q: "AB = 3，AD = 4", m: "$AB$ 用来得到 $BE$，$AD$ 用来得到 $BC$。", at: [[1, "$\\therefore BE=AB=3$（等角对等边）"], [2, "$\\because BC=AD=4$（平行四边形的对边相等）"]] },
+    { q: "AB = 3，AD = 4", m: "$AB$ 用来得到 $BE$，$AD$ 用来得到 $BC$。", at: [[1, "$\\therefore BE=AB=3$（在 $\\triangle ABE$ 中，等角对等边）"], [2, "$\\because BC=AD=4$（平行四边形的对边相等）"]] },
     { goal: true, q: "EC 的长", m: "$EC=BC-BE$，要先求出 $BC$ 和 $BE$。" }],
   idea: "$EC$ 是 $BC$ 去掉 $BE$ 剩下的一段。先用角平分线和平行线求出 $BE$，再用 $BC$ 减去 $BE$。",
   steps: [
-    { title: "证明 $BE=AB$", work: ["$\\because AE$ 平分 $\\angle BAD$", "$\\therefore\\angle BAE=\\angle DAE$（角平分线的定义）", "$\\because AD\\parallel BC$（平行四边形的对边平行）", "$\\therefore\\angle DAE=\\angle BEA$（两直线平行，内错角相等）", "$\\therefore\\angle BAE=\\angle BEA$", "$\\therefore BE=AB=3$（等角对等边）"], why: "角平分线和平行线同时出现，常常能得到一个等腰三角形，这里是 $\\triangle ABE$。" },
+    { title: "证明 $BE=AB$", work: ["$\\because AE$ 平分 $\\angle BAD$", "$\\therefore\\angle BAE=\\angle DAE$（角平分线的定义）", "$\\because AD\\parallel BC$（平行四边形的对边平行）", "$\\therefore\\angle DAE=\\angle BEA$（两直线平行，内错角相等）", "$\\therefore\\angle BAE=\\angle BEA$（都等于 $\\angle DAE$）", "$\\therefore BE=AB=3$（在 $\\triangle ABE$ 中，等角对等边）"], why: "角平分线和平行线同时出现，常常能得到一个等腰三角形，这里是 $\\triangle ABE$。" },
     { title: "求 $EC$", work: ["$\\because BC=AD=4$（平行四边形的对边相等）", "$\\therefore EC=BC-BE=4-3=1$"], why: "点 $E$ 在线段 $BC$ 上，所以 $BC=BE+EC$。" }],
   crux: 1, end: [2, "$\\therefore EC=BC-BE=4-3=1$"],
   options: [
     { key: "A", correct: false, reason: "$4$ 是整条 $BC$ 的长，没有减去 $BE$。" },
     { key: "B", correct: false, reason: "$3$ 是 $BE$ 的长，不是 $EC$ 的长。" },
-    { key: "C", correct: false, reason: "把点 $E$ 当成了 $BC$ 的中点，题目没有这个条件。" },
+    { key: "C", correct: false, reason: "把点 $E$ 当成了 $BC$ 的中点，算成 $4\\div 2=2$。题目没有说 $E$ 是中点。" },
     { key: "D", correct: true, reason: "$BC=4$，$BE=3$，相差 $1$。" }],
-  pitfalls: ["求出 $BE=3$ 就去选 B。要看清问的是 $EC$，还要再减一次。"],
+  pitfalls: ["找错相等的边，写成 $AE=AB$。在 $\\triangle ABE$ 里，$\\angle BEA$ 对的边是 $AB$，$\\angle BAE$ 对的边是 $BE$，所以相等的是 $AB$ 和 $BE$。"],
   summary: "平行四边形里有角平分线，就去找等腰三角形。" },
 "7": {
   answer: "C",
@@ -117,7 +117,7 @@ const FIG = {
     { q: "菱形", m: "想一想菱形的边、对角线、对称性各有什么性质。", at: [["A", "菱形的四条边"], ["B", "菱形的对角线"], ["D", "菱形是轴对称图形"]] },
     { q: "不一定具有", m: "要找的是：有些菱形有、有些菱形没有的性质。", at: [["C", "不是所有菱形都有"]] }],
   idea: "把四个选项和菱形的性质逐条对照，找出不是每个菱形都有的一条。",
-  steps: [{ title: "举一个对角线不相等的菱形", work: ["画一个边长为 $2$、有一个角是 $60^\\circ$ 的菱形", "短对角线把菱形分成两个等边三角形，所以短对角线长 $2$", "长对角线的一半是 $\\sqrt{2^2-1^2}=\\sqrt{3}$（勾股定理），所以长对角线长 $2\\sqrt{3}$", "$2\\ne 2\\sqrt{3}$，这个菱形的对角线不相等"], why: "要说明“不一定”，举出一个没有这条性质的菱形就够了。" }],
+  steps: [{ title: "举一个对角线不相等的菱形", work: ["画一个边长为 $2$、有一个角是 $60^\\circ$ 的菱形", "短对角线把菱形分成两个等边三角形，所以短对角线长 $2$", "两条对角线互相垂直平分，短对角线的一半是 $2\\div 2=1$，边长 $2$ 是斜边，所以长对角线的一半是 $\\sqrt{2^2-1^2}=\\sqrt{3}$（勾股定理），长对角线长 $2\\sqrt{3}$", "$2\\ne 2\\sqrt{3}$，这个菱形的对角线不相等"], why: "要说明“不一定”，举出一个没有这条性质的菱形就够了。" }],
   options: [
     { key: "A", correct: true, reason: "菱形的四条边都相等，每个菱形都有这条性质。" },
     { key: "B", correct: true, reason: "菱形的对角线互相垂直，每个菱形都有这条性质。" },
@@ -149,7 +149,7 @@ const FIG = {
 "9": {
   answer: "A",
   knowledge: [
-    { name: "除式的求法", content: "被除式 $\\div$ 除式 $=$ 商，所以除式 $=$ 被除式 $\\div$ 商。" },
+    { name: "除式的求法", content: "被除式（除号前面的式子）$\\div$ 除式（除号后面的式子）$=$ 商（除得的结果），所以除式 $=$ 被除式 $\\div$ 商。" },
     { name: "分式的除法", content: "除以一个分式，等于乘这个分式的倒数（分子、分母交换位置）。乘之前先分解因式，再约分。" }],
   keys: [
     { q: "除号后面的式子污染", m: "被污染的是除式，除式等于被除式除以商。", at: [[1, "被污染的式子 $=\\dfrac{4-x^2}{3x^2-2xy}\\div\\dfrac{x+2}{3x-2y}$"]] },
@@ -159,14 +159,14 @@ const FIG = {
   steps: [
     { title: "列出求除式的算式", work: ["被污染的式子 $=\\dfrac{4-x^2}{3x^2-2xy}\\div\\dfrac{x+2}{3x-2y}$"], why: "和整数除法一样：$6\\div 2=3$，要求除数 $2$，就用 $6\\div 3$。" },
     { title: "变成乘法，分解因式", work: ["$=\\dfrac{4-x^2}{3x^2-2xy}\\cdot\\dfrac{3x-2y}{x+2}$（除以一个分式，等于乘它的倒数）", "$=\\dfrac{(2+x)(2-x)}{x(3x-2y)}\\cdot\\dfrac{3x-2y}{x+2}$（分子用平方差公式，分母提公因式 $x$）"], why: "约分只能约去相乘的因式，所以要先把分子、分母都写成乘积。" },
-    { title: "约分", work: ["$=\\dfrac{2-x}{x}$（约去 $x+2$ 和 $3x-2y$）"], why: "$2+x$ 与 $x+2$ 是同一个数，可以约去。" }],
+    { title: "约分", work: ["$=\\dfrac{2-x}{x}$（约去 $x+2$ 和 $3x-2y$）"], why: "$2+x$ 就是 $x+2$（加法交换位置，和不变），所以能约去。" }],
   crux: 1, end: [3, "$=\\dfrac{2-x}{x}$（约去 $x+2$ 和 $3x-2y$）"],
   options: [
     { key: "A", correct: true, reason: "取 $x=1$，$y=1$ 检验：被除式是 $3$，商是 $3$，除式应是 $1$；$\\dfrac{2-x}{x}=1$，对得上。" },
     { key: "B", correct: false, reason: "把 $4-x^2$ 错分解成 $(x+2)(x-2)$，符号反了。$(x+2)(x-2)$ 等于 $x^2-4$。" },
     { key: "C", correct: false, reason: "取 $x=1$，$y=1$ 时，除式应是 $1$，而 $\\dfrac{2}{x+2}=\\dfrac{2}{3}$，对不上。" },
     { key: "D", correct: false, reason: "取 $x=1$，$y=1$ 时，除式应是 $1$，而 $\\dfrac{x+1}{2x-1}=2$，对不上。" }],
-  pitfalls: ["把被除式和商相乘。求除式要用除法，只有求被除式时才用“商乘除式”。", "分解 $4-x^2$ 时把前后写反，得到相反的符号，错选 B。"],
+  pitfalls: ["把被除式和商相乘。求除式要用除法，只有求被除式时才用“商乘除式”。", "第 2 步把 $\\div$ 改成了乘号，却忘了把除号后面的分式上下颠倒。改乘号和颠倒要同时做。"],
   summary: "求除式，用被除式除以商；分式乘除先分解因式，再约分。" },
 "10": {
   answer: "D",
@@ -182,10 +182,10 @@ const FIG = {
     { goal: true, q: "其中正确的结论是", m: "四个结论逐个判断，每个都要有理由。" }],
   idea: "先用两个垂直证明 $\\angle BHE=\\angle C$，得到①。再证明 $\\triangle BEH\\cong\\triangle DEC$，得到②。然后算③里两个角的大小，最后用②和勾股定理判断④。",
   steps: [
-    { title: "判断①：$\\angle A=\\angle BHE$", work: ["$\\because DE\\perp BC$", "$\\therefore\\angle BHE+\\angle HBE=90^\\circ$（$\\triangle BHE$ 是直角三角形，两个锐角互余）", "$\\because BF\\perp CD$", "$\\therefore\\angle C+\\angle FBC=90^\\circ$（$\\triangle BCF$ 是直角三角形，两个锐角互余）", "$\\because\\angle HBE$ 与 $\\angle FBC$ 是同一个角", "$\\therefore\\angle BHE=\\angle C$（同角的余角相等）", "$\\because\\angle A=\\angle C$（平行四边形的对角相等）", "$\\therefore\\angle A=\\angle BHE$，①正确"], why: "$\\angle A$ 和 $\\angle BHE$ 离得远，先把 $\\angle A$ 换成 $\\angle C$，$\\angle C$ 和 $\\angle BHE$ 都在直角三角形里。" },
+    { title: "判断①：$\\angle A=\\angle BHE$", work: ["$\\because DE\\perp BC$", "$\\therefore\\angle BHE+\\angle HBE=90^\\circ$（点 $H$ 在 $DE$ 上，所以 $\\triangle BHE$ 是直角三角形，两个锐角互余）", "$\\because BF\\perp CD$", "$\\therefore\\angle C+\\angle FBC=90^\\circ$（$\\triangle BCF$ 是直角三角形，两个锐角互余）", "$\\because\\angle HBE$ 与 $\\angle FBC$ 是同一个角", "$\\therefore\\angle BHE=\\angle C$（同角的余角相等）", "$\\because\\angle A=\\angle C$（平行四边形的对角相等）", "$\\therefore\\angle A=\\angle BHE$，①正确"], why: "$\\angle A$ 和 $\\angle BHE$ 离得远，先把 $\\angle A$ 换成 $\\angle C$，$\\angle C$ 和 $\\angle BHE$ 都在直角三角形里。" },
     { title: "判断②：$AB=BH$", work: ["$\\because\\angle DBC=45^\\circ$，$\\angle BED=90^\\circ$", "$\\therefore\\angle BDE=180^\\circ-90^\\circ-45^\\circ=45^\\circ$（三角形内角和）", "$\\therefore BE=DE$（等角对等边）", "在 $\\triangle BEH$ 和 $\\triangle DEC$ 中", "$\\angle BHE=\\angle C$（第 1 步已证）", "$\\angle BEH=\\angle DEC=90^\\circ$", "$BE=DE$", "$\\therefore\\triangle BEH\\cong\\triangle DEC$（AAS）", "$\\therefore BH=DC$（全等三角形的对应边相等）", "$\\because AB=DC$（平行四边形的对边相等）", "$\\therefore AB=BH$，②正确"], why: "$AB$ 和 $BH$ 不在同一个三角形里。把 $AB$ 换成 $DC$ 后，$DC$ 和 $BH$ 分别在 $\\triangle DEC$ 和 $\\triangle BEH$ 里，证明全等就行。" },
-    { title: "判断③：$\\angle BHD=\\angle BDG$", work: ["$\\because AD\\parallel BC$（平行四边形的对边平行）", "$\\therefore\\angle ADB=\\angle DBC=45^\\circ$（两直线平行，内错角相等）", "$\\therefore\\angle BDG=180^\\circ-45^\\circ=135^\\circ$（点 $A$、$D$、$G$ 在一条直线上）", "$\\angle BHD=\\angle BED+\\angle HBE=90^\\circ+\\angle HBE$（三角形的外角等于不相邻的两个内角的和）", "$\\because BF$ 在 $\\angle DBC$ 的内部", "$\\therefore\\angle HBE<45^\\circ$", "$\\therefore\\angle BHD<135^\\circ$，$\\angle BHD\\ne\\angle BDG$，③错误"], why: "两个角看上去都是钝角，不能靠眼睛判断，要分别算出大小再比较。" },
-    { title: "判断④：$BH^2+BG^2=AG^2$", work: ["$\\because AB\\parallel CD$，$BF\\perp CD$", "$\\therefore BF\\perp AB$（一条直线垂直于两条平行线中的一条，也垂直于另一条）", "$\\therefore\\angle ABG=90^\\circ$", "$\\therefore AB^2+BG^2=AG^2$（在 $\\triangle ABG$ 中用勾股定理）", "$\\because AB=BH$（第 2 步已证）", "$\\therefore BH^2+BG^2=AG^2$，④正确", "正确的是①②④"], why: "式子里有三个平方，想到勾股定理。$BG$、$AG$ 都在 $\\triangle ABG$ 里，$BH$ 可以换成 $AB$。" }],
+    { title: "判断③：$\\angle BHD=\\angle BDG$", work: ["$\\because AD\\parallel BC$（平行四边形的对边平行）", "$\\therefore\\angle ADB=\\angle DBC=45^\\circ$（两直线平行，内错角相等）", "$\\therefore\\angle BDG=180^\\circ-45^\\circ=135^\\circ$（点 $A$、$D$、$G$ 在一条直线上）", "$\\angle BHD=\\angle BED+\\angle HBE=90^\\circ+\\angle HBE$（$\\angle BHD$ 是 $\\triangle BEH$ 的外角，等于和 $\\angle BHD$ 不相邻的两个内角的和）", "$\\because BF$ 在 $\\angle DBC$ 的内部", "$\\therefore\\angle HBE<45^\\circ$", "$\\therefore\\angle BHD<135^\\circ$，$\\angle BHD\\ne\\angle BDG$，③错误"], why: "由 $45^\\circ$ 能算出 $\\angle BDG=135^\\circ$，只要再看 $\\angle BHD$ 能不能等于 $135^\\circ$。" },
+    { title: "判断④：$BH^2+BG^2=AG^2$", work: ["$\\because AB\\parallel CD$，$BF\\perp CD$", "$\\therefore BF\\perp AB$（一条直线垂直于两条平行线中的一条，也垂直于另一条）", "$\\therefore\\angle ABG=90^\\circ$（点 $G$ 在射线 $BF$ 上）", "$\\therefore AB^2+BG^2=AG^2$（在 $\\triangle ABG$ 中用勾股定理）", "$\\because AB=BH$（第 2 步已证）", "$\\therefore BH^2+BG^2=AG^2$，④正确", "正确的是①②④"], why: "式子里有三个平方，想到勾股定理。$BG$、$AG$ 都在 $\\triangle ABG$ 里，$BH$ 可以换成 $AB$。" }],
   crux: 2, end: [4, "正确的是①②④"],
   options: [
     { key: "A", correct: false, reason: "③错误，不能选进来；④正确，漏掉了。" },
@@ -241,7 +241,7 @@ const FIG = {
     { title: "整体代入", work: ["$\\because m-n=2mn$", "$\\therefore\\dfrac{m-n}{mn}=\\dfrac{2mn}{mn}=2$（约去 $mn$）"], why: "一个条件求不出 $m$、$n$ 两个数，但可以把 $m-n$ 当成一个整体来换。" }],
   crux: 1, end: [2, "$\\therefore\\dfrac{m-n}{mn}=\\dfrac{2mn}{mn}=2$（约去 $mn$）"],
   check: "取 $m=-1$，$n=1$：$m-n=-2$，$2mn=-2$，满足条件。这时 $\\dfrac{1}{n}-\\dfrac{1}{m}=1-(-1)=2$，结果相同。",
-  pitfalls: ["通分时把分子写反，写成 $\\dfrac{n-m}{mn}$，得到 $-2$。$\\dfrac{1}{n}$ 的分子、分母要同乘 $m$，所以它变成 $\\dfrac{m}{mn}$。"],
+  pitfalls: ["通分时把分子写反，写成 $\\dfrac{n-m}{mn}$，得到 $-2$。$\\dfrac{1}{n}$ 的分子、分母要同乘 $m$，变成 $\\dfrac{m}{mn}$，所以 $m$ 在前面。"],
   summary: "已知一个关系式求分式的值：先通分，再整体代入。" },
 "15": {
   answer: "$120$",
@@ -266,7 +266,7 @@ const FIG = {
   knowledge: [
     { name: "等边三角形的判定", content: "有一个角是 $60^\\circ$ 的等腰三角形是等边三角形。" },
     { name: "全等三角形的判定（SAS）", content: "两边和它们的夹角分别相等的两个三角形全等。有公共顶点的两个等边三角形，常能用它找出一对全等三角形。" },
-    { name: "点到直线的距离", content: "从直线外一点向直线作垂线，直线上的点离垂足越远，它到这一点的距离越大。" }],
+    { name: "点到直线的距离", content: "从直线外一点 $C$ 向直线作垂线，垂线与直线的交点叫垂足。直线上的点离垂足越远，到点 $C$ 的距离越大。" }],
   keys: [
     { q: "边长为 2，∠B = 60°", m: "有 $60^\\circ$ 角，容易造出等边三角形。", at: [[1, "$\\because\\angle B=60^\\circ$，$BE=BM$"], [4, "$\\because AB=BC=2$，$\\angle B=60^\\circ$"]] },
     { q: "点 E 为 BC 边的中点", m: "$BE$ 是 $BC$ 的一半，等于 $1$。", at: [[1, "$\\because E$ 是 $BC$ 的中点"]] },
@@ -276,8 +276,8 @@ const FIG = {
   idea: "点 $G$ 跟着点 $F$ 动，先找出 $G$ 走的路线。取 $AB$ 的中点 $M$，用全等证明 $G$ 只在过 $M$ 且平行于 $BC$ 的一条线段上动。离点 $C$ 最远的位置一定在这条线段的端点。",
   steps: [
     { title: "取 $AB$ 的中点 $M$，得到等边三角形 $BEM$", work: ["取 $AB$ 的中点 $M$，连接 $EM$（图中绿色虚线）", "$\\because E$ 是 $BC$ 的中点", "$\\therefore BE=\\dfrac{1}{2}BC=\\dfrac{1}{2}\\times 2=1$", "$\\because M$ 是 $AB$ 的中点", "$\\therefore BM=\\dfrac{1}{2}AB=\\dfrac{1}{2}\\times 2=1$", "$\\because\\angle B=60^\\circ$，$BE=BM$", "$\\therefore\\triangle BEM$ 是等边三角形（有一个角是 $60^\\circ$ 的等腰三角形是等边三角形）", "$\\therefore EB=EM$，$\\angle BEM=60^\\circ$"], why: "已经有一个以 $E$ 为顶点的等边三角形 $EFG$，再造一个以 $E$ 为顶点的等边三角形，就能找到全等。" },
-    { title: "证明 $\\triangle BEF\\cong\\triangle MEG$", work: ["$\\because\\triangle EFG$ 是等边三角形", "$\\therefore EF=EG$，$\\angle FEG=60^\\circ$", "$\\therefore\\angle BEM=\\angle FEG$（都是 $60^\\circ$）", "图中 $\\angle BEF=\\angle BEM+\\angle MEF$，$\\angle MEG=\\angle FEG+\\angle MEF$", "$\\therefore\\angle BEF=\\angle MEG$（点 $F$ 在 $M$ 的下方时，把两个“加”都改成“减”，结论一样）", "在 $\\triangle BEF$ 和 $\\triangle MEG$ 中，$EB=EM$，$\\angle BEF=\\angle MEG$，$EF=EG$", "$\\therefore\\triangle BEF\\cong\\triangle MEG$（SAS）", "$\\therefore BF=MG$，$\\angle EMG=\\angle B=60^\\circ$（全等三角形的对应边、对应角相等）"], why: "要知道 $G$ 怎样动，就要把 $G$ 和 $F$ 联系起来。全等把 $BF$ 换成了 $MG$。" },
-    { title: "找出点 $G$ 走的路线", work: ["$\\because\\angle EMG=60^\\circ$，$\\angle BEM=60^\\circ$", "$\\therefore\\angle EMG=\\angle BEM$", "$\\therefore MG\\parallel BC$（内错角相等，两直线平行）", "点 $F$ 从 $B$ 走到 $A$，$BF$ 从 $0$ 变到 $2$，所以 $MG$ 也从 $0$ 变到 $2$", "$\\therefore$ 点 $G$ 从 $M$ 出发，沿平行于 $BC$ 的方向向右走到 $N$，$MN=2$（图中红色虚线）"], why: "$MG$ 的方向不变，只有长度在变，所以 $G$ 走的是一条线段。" },
+    { title: "证明 $\\triangle BEF\\cong\\triangle MEG$", work: ["$\\because\\triangle EFG$ 是等边三角形", "$\\therefore EF=EG$，$\\angle FEG=60^\\circ$", "$\\therefore\\angle BEM=\\angle FEG$（都是 $60^\\circ$）", "图中点 $F$ 在 $M$、$A$ 之间，$\\angle BEF=\\angle BEM+\\angle MEF$，$\\angle MEG=\\angle FEG+\\angle MEF$", "$\\therefore\\angle BEF=\\angle MEG$（点 $F$ 在 $B$、$M$ 之间时，把两个“加”都改成“减”，结论一样）", "在 $\\triangle BEF$ 和 $\\triangle MEG$ 中，$EB=EM$，$\\angle BEF=\\angle MEG$，$EF=EG$", "$\\therefore\\triangle BEF\\cong\\triangle MEG$（SAS）", "$\\therefore BF=MG$，$\\angle EMG=\\angle B=60^\\circ$（全等三角形的对应边、对应角相等）"], why: "要知道 $G$ 怎样动，就要把 $G$ 和 $F$ 联系起来。全等把 $BF$ 换成了 $MG$。" },
+    { title: "找出点 $G$ 走的路线", work: ["$\\because\\angle EMG=60^\\circ$，$\\angle BEM=60^\\circ$", "$\\therefore\\angle EMG=\\angle BEM$", "$\\therefore MG\\parallel BC$（内错角相等，两直线平行）", "点 $F$ 从 $B$ 走到 $A$，$BF$ 从 $0$ 变到 $2$，所以 $MG$ 也从 $0$ 变到 $2$", "点 $F$ 在点 $B$ 时，等边三角形 $EFG$ 就是 $\\triangle EBM$，所以这时点 $G$ 就在点 $M$", "$\\therefore$ 点 $G$ 从 $M$ 出发，沿平行于 $BC$ 的方向向右走到 $N$，$MN=2$（图中红色虚线）"], why: "$MG$ 的方向不变，只有长度在变，所以 $G$ 走的是一条线段。" },
     { title: "比较线段 $MN$ 的两个端点到 $C$ 的距离", work: ["从点 $C$ 向 $MN$ 作垂线，$G$ 离垂足越远，$CG$ 越长，所以 $CG$ 最长时 $G$ 在端点 $M$ 或 $N$", "连接 $AC$（图中灰色虚线）、$CM$（图中蓝色虚线）", "$\\because AB=BC=2$，$\\angle B=60^\\circ$", "$\\therefore\\triangle ABC$ 是等边三角形", "$\\because M$ 是 $AB$ 的中点", "$\\therefore CM\\perp AB$（等边三角形一边上的中线也是这边上的高）", "$\\therefore CM=\\sqrt{BC^2-BM^2}=\\sqrt{2^2-1^2}=\\sqrt{3}$（在 $\\triangle BCM$ 中用勾股定理）", "$\\because MN\\parallel BC$，$MN=BC=2$", "$\\therefore$ 四边形 $BCNM$ 是平行四边形（一组对边平行且相等）", "$\\therefore CN=BM=1$（平行四边形的对边相等）", "$\\because\\sqrt{3}>1$", "$\\therefore CG$ 的最大值是 $\\sqrt{3}$，这时 $G$ 在点 $M$，$F$ 在点 $B$"], why: "线段上离一个点最远的位置在端点，所以只要算两个端点，再比大小。" }],
   crux: 3, end: [4, "$\\therefore CG$ 的最大值是 $\\sqrt{3}$，这时 $G$ 在点 $M$，$F$ 在点 $B$"],
   figures: [{ svg: FIG.q16, caption: "点 F 在 AB 上动时，点 G 在线段 MN 上动", legend: [
@@ -299,29 +299,29 @@ const FIG = {
   idea: "先提公因式 $a$，再看括号里能不能用公式。",
   steps: [
     { title: "提公因式 $a$", work: ["$ax^2-6ax+9a=a(x^2-6x+9)$"], why: "三项 $ax^2$、$-6ax$、$9a$ 都含有 $a$。" },
-    { title: "用完全平方公式", work: ["$x^2-6x+9=x^2-2\\cdot x\\cdot 3+3^2=(x-3)^2$（完全平方公式）", "$\\therefore$ 原式 $=a(x-3)^2$"], why: "括号里有三项，$9$ 是 $3$ 的平方，$6x$ 正好是 $x$ 与 $3$ 乘积的 $2$ 倍。" }],
+    { title: "用完全平方公式", work: ["$x^2-6x+9=x^2-2\\cdot x\\cdot 3+3^2=(x-3)^2$（完全平方公式，公式里的 $a$ 换成 $x$，$b$ 换成 $3$，和题目里的字母 $a$ 无关）", "$\\therefore$ 原式 $=a(x-3)^2$"], why: "括号里有三项，$9$ 是 $3$ 的平方，$6x$ 正好是 $x$ 与 $3$ 乘积的 $2$ 倍。" }],
   crux: 1, end: [2, "$\\therefore$ 原式 $=a(x-3)^2$"],
   pitfalls: ["只提出 $a$ 就停下，写成 $a(x^2-6x+9)$。括号里还能分解，没有分解完会扣分。", "写成 $(x-3)^2$，把提出来的 $a$ 丢了。"],
   summary: "因式分解：先提公因式，再用公式，最后检查还能不能再分。" },
 "18": {
   answer: "$x=-\\dfrac{1}{2}$",
-  knowledge: [{ name: "分式方程的解法", content: "方程两边同乘最简公分母，化成整式方程，解出 $x$。最后**必须检验**：把 $x$ 代入最简公分母，不等于 $0$ 才是原方程的解。" }],
+  knowledge: [{ name: "分式方程的解法", content: "方程两边同乘最简公分母（能把每个分母都约掉的最简单的式子），化成整式方程（分母里没有未知数的方程），解出 $x$。最后**必须检验**：把 $x$ 代入最简公分母，不等于 $0$ 才是原方程的解。" }],
   keys: [
     { q: "1 / (x + 1) + 1 = 3 / [2(x + 1)]", m: "分母是 $x+1$ 和 $2(x+1)$，最简公分母是 $2(x+1)$。", at: [[1, "方程两边同乘最简公分母 $2(x+1)$"]] },
     { goal: true, q: "解方程", m: "分式方程求出 $x$ 后还要检验。" }],
   idea: "先去分母，变成一元一次方程，解出 $x$，再检验。",
   steps: [
-    { title: "去分母", work: ["方程两边同乘最简公分母 $2(x+1)$", "$2+2(x+1)=3$"], why: "左边的 $1$ 没有分母，也要乘 $2(x+1)$，方程两边才仍然相等。" },
+    { title: "去分母", work: ["方程两边同乘最简公分母 $2(x+1)$", "左边两项：$\\dfrac{1}{x+1}\\times 2(x+1)=2$，$1\\times 2(x+1)=2(x+1)$", "右边：$\\dfrac{3}{2(x+1)}\\times 2(x+1)=3$", "$\\therefore 2+2(x+1)=3$"], why: "左边的 $1$ 没有分母，也要乘 $2(x+1)$，方程两边才仍然相等。" },
     { title: "解整式方程", work: ["去括号：$2+2x+2=3$", "移项：$2x=3-2-2$", "合并：$2x=-1$", "系数化为 $1$：$x=-\\dfrac{1}{2}$"], why: "去掉分母后就是一元一次方程，按平常的步骤解。" },
-    { title: "检验", work: ["当 $x=-\\dfrac{1}{2}$ 时，$2(x+1)=2\\times\\dfrac{1}{2}=1\\ne 0$", "$\\therefore$ 原方程的解是 $x=-\\dfrac{1}{2}$"], why: "去分母时乘的 $2(x+1)$ 如果是 $0$，求出的 $x$ 就不能用，所以一定要检验。" }],
+    { title: "检验", work: ["当 $x=-\\dfrac{1}{2}$ 时，$x+1=-\\dfrac{1}{2}+1=\\dfrac{1}{2}$，$2(x+1)=2\\times\\dfrac{1}{2}=1\\ne 0$", "$\\therefore$ 原方程的解是 $x=-\\dfrac{1}{2}$"], why: "去分母时乘的 $2(x+1)$ 如果是 $0$，求出的 $x$ 就不能用，所以一定要检验。" }],
   crux: 1, end: [3, "$\\therefore$ 原方程的解是 $x=-\\dfrac{1}{2}$"],
-  check: "代回原方程：左边 $=\\dfrac{1}{x+1}+1=2+1=3$，右边 $=\\dfrac{3}{2(x+1)}=\\dfrac{3}{1}=3$，左右相等。",
+  check: "代回原方程，这时 $x+1=\\dfrac{1}{2}$：左边 $=\\dfrac{1}{x+1}+1=2+1=3$，右边 $=\\dfrac{3}{2(x+1)}=\\dfrac{3}{1}=3$，左右相等。",
   pitfalls: ["去分母时单独的 $1$ 忘了乘，写成 $2+1=3$。每一项都要乘 $2(x+1)$。", "没有写检验就结束，会丢步骤分。"],
   summary: "解分式方程：去分母（每一项都乘），解整式方程，检验。" },
 "19": {
   answer: "$\\dfrac{a+5}{a-2}$，当 $a=1$ 时，原式 $=-6$",
   knowledge: [
-    { name: "分式的混合运算", content: "先算乘除，再算加减。除以一个整式，等于乘它的倒数。" },
+    { name: "分式的混合运算", content: "先算乘除，再算加减。除以一个整式，等于乘这个整式的倒数。" },
     { name: "约分", content: "先把分子、分母分解因式，再约去相同的因式。" }],
   keys: [
     { q: "÷ (a + 2)", m: "除以 $a+2$，等于乘 $\\dfrac{1}{a+2}$。", at: [[1, "$\\dfrac{3a+6}{a-2}\\div(a+2)=\\dfrac{3(a+2)}{a-2}\\cdot\\dfrac{1}{a+2}$"]] },
@@ -365,7 +365,7 @@ const FIG = {
     { goal: true, q: "求证：DE = DF", m: "$DE$ 在 $\\triangle ADE$ 里，$DF$ 在 $\\triangle CDF$ 里，证明这两个三角形全等。" }],
   idea: "要证的 $DE$、$DF$ 分别在 $\\triangle ADE$ 和 $\\triangle CDF$ 里。先找出三组相等的条件，再证全等。",
   steps: [
-    { title: "找出相等的边和角", work: ["$\\because$ 四边形 $ABCD$ 是菱形", "$\\therefore AB=BC$，$AD=CD$，$\\angle A=\\angle C$（菱形的四条边相等，对角相等）", "$\\because E$、$F$ 分别是 $AB$、$BC$ 的中点", "$\\therefore AE=\\dfrac{1}{2}AB$，$CF=\\dfrac{1}{2}BC$", "$\\therefore AE=CF$"], why: "$AE$ 和 $CF$ 是两条相等的边的一半，所以也相等。" },
+    { title: "找出相等的边和角", work: ["$\\because$ 四边形 $ABCD$ 是菱形", "$\\therefore AB=BC$，$AD=CD$，$\\angle A=\\angle C$（菱形的四条边相等，对角相等）", "$\\because E$、$F$ 分别是 $AB$、$BC$ 的中点", "$\\therefore AE=\\dfrac{1}{2}AB$，$CF=\\dfrac{1}{2}BC$", "$\\therefore AE=CF$（$AB=BC$，两条相等的边的一半也相等）"], why: "菱形直接给出了 $AD=CD$ 和 $\\angle A=\\angle C$，证全等还差一组边，就用两个中点去找 $AE=CF$。" },
     { title: "证明全等", work: ["在 $\\triangle ADE$ 和 $\\triangle CDF$ 中", "$AD=CD$", "$\\angle A=\\angle C$", "$AE=CF$", "$\\therefore\\triangle ADE\\cong\\triangle CDF$（SAS）", "$\\therefore DE=DF$（全等三角形的对应边相等）"], why: "$\\angle A$ 夹在 $AD$、$AE$ 之间，$\\angle C$ 夹在 $CD$、$CF$ 之间，正好是“两边和夹角”。" }],
   crux: 1, end: [2, "$\\therefore DE=DF$（全等三角形的对应边相等）"],
   pitfalls: ["直接写 $AE=CF$，不说明理由，会扣分。要先写 $AB=BC$，再写它们的一半相等。"],
@@ -398,17 +398,17 @@ const FIG = {
     { name: "列不等式解应用题", content: "“不超过”就是“小于或等于”，用 $\\le$。求出范围后，再按实际意义取整数。" }],
   keys: [
     { q: "单价多 200 元", m: "设 B 型单价为 $x$ 元，A 型单价就是 $(x+200)$ 元。", at: [[1, "设 B 型机器人模型的单价是 $x$ 元，则 A 型机器人模型的单价是 $(x+200)$ 元"]] },
-    { q: "用 2000 元购买 A 型机器人模型和用 1200 元购买 B 型机器人模型的数量相同", m: "这是列方程的等量关系：两种的台数相等。", at: [[1, "$\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$"]] },
+    { q: "用 2000 元购买 A 型机器人模型和用 1200 元购买 B 型机器人模型的数量相同", m: "这是列方程的等量关系：两种机器人模型的台数相等。", at: [[1, "$\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$"]] },
     { q: "共 40 台", m: "设 A 型买 $a$ 台，B 型就是 $(40-a)$ 台。", at: [[3, "设购买 A 型机器人模型 $a$ 台，则购买 B 型机器人模型 $(40-a)$ 台"]] },
     { q: "总费用预算不超过 15000 元", m: "总费用 $\\le 15000$，用来列不等式。", at: [[3, "$500a+300(40-a)\\le 15000$"]] },
     { q: "A 型机器人模型尽可能的多", m: "在允许的范围里，$a$ 取最大的整数。", at: [[4, "$\\because a$ 是整数，并且要尽可能大"]] },
     { goal: true, q: "求满足条件的购买方案", m: "要写出 A 型、B 型各买几台。" }],
   idea: "第（1）问用“数量相同”列分式方程。第（2）问用“总费用不超过 $15000$ 元”列不等式，求出 A 型最多能买几台。",
   steps: [
-    { title: "（1）设未知数，列方程", work: ["设 B 型机器人模型的单价是 $x$ 元，则 A 型机器人模型的单价是 $(x+200)$ 元", "$2000$ 元能买 A 型 $\\dfrac{2000}{x+200}$ 台，$1200$ 元能买 B 型 $\\dfrac{1200}{x}$ 台", "$\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$"], why: "题目给了总价，又说数量相同，就把两种的数量都用“总价 $\\div$ 单价”表示出来。" },
-    { title: "（1）解方程并检验", work: ["两边同乘 $x(x+200)$：$2000x=1200(x+200)$", "去括号：$2000x=1200x+240000$", "移项、合并：$800x=240000$", "系数化为 $1$：$x=300$", "检验：当 $x=300$ 时，$x(x+200)\\ne 0$，所以 $x=300$ 是原方程的解", "A 型的单价：$300+200=500$（元）", "答：A 型机器人模型的单价是 $500$ 元，B 型机器人模型的单价是 $300$ 元"], why: "分式方程必须检验。设的是 B 型，最后别忘了把 A 型的单价也求出来。" },
-    { title: "（2）设未知数，列不等式", work: ["设购买 A 型机器人模型 $a$ 台，则购买 B 型机器人模型 $(40-a)$ 台", "$500a+300(40-a)\\le 15000$"], why: "$500a$ 是买 A 型的钱，$300(40-a)$ 是买 B 型的钱，加起来不能超过 $15000$ 元。" },
-    { title: "（2）解不等式，取最大整数", work: ["去括号：$500a+12000-300a\\le 15000$", "移项、合并：$200a\\le 3000$", "系数化为 $1$：$a\\le 15$", "$\\because a$ 是整数，并且要尽可能大", "$\\therefore a=15$（图中红色实心点）", "B 型：$40-15=25$（台）", "答：购买 A 型机器人模型 $15$ 台，B 型机器人模型 $25$ 台"], why: "$a\\le 15$ 包含 $15$，所以最多可以买 $15$ 台 A 型。" }],
+    { title: "（1）设未知数，列方程", work: ["设 B 型机器人模型的单价是 $x$ 元，则 A 型机器人模型的单价是 $(x+200)$ 元", "$2000$ 元能买 A 型 $\\dfrac{2000}{x+200}$ 台，$1200$ 元能买 B 型 $\\dfrac{1200}{x}$ 台", "数量相同，所以 $\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$"], why: "题目给了总价，又说数量相同，就把两种的数量都用“总价 $\\div$ 单价”表示出来。" },
+    { title: "（1）解方程并检验", work: ["两边同乘 $x(x+200)$：$2000x=1200(x+200)$", "去括号：$2000x=1200x+240000$", "移项：$2000x-1200x=240000$", "合并：$800x=240000$", "系数化为 $1$：$x=300$", "检验：当 $x=300$ 时，$x(x+200)\\ne 0$，所以 $x=300$ 是原方程的解", "A 型的单价：$300+200=500$（元）", "答：A 型机器人模型的单价是 $500$ 元，B 型机器人模型的单价是 $300$ 元"], why: "分式方程必须检验。设的是 B 型，最后别忘了把 A 型的单价也求出来。" },
+    { title: "（2）设未知数，列不等式", work: ["设购买 A 型机器人模型 $a$ 台，则购买 B 型机器人模型 $(40-a)$ 台", "总费用不超过 $15000$ 元，所以 $500a+300(40-a)\\le 15000$"], why: "$500a$ 是买 A 型的钱，$300(40-a)$ 是买 B 型的钱，加起来不能超过 $15000$ 元。" },
+    { title: "（2）解不等式，取最大整数", work: ["去括号：$500a+12000-300a\\le 15000$", "移项：$500a-300a\\le 15000-12000$", "合并：$200a\\le 3000$", "系数化为 $1$：$a\\le 15$", "$\\because a$ 是整数，并且要尽可能大", "$\\therefore a=15$（图中红色实心点）", "B 型：$40-15=25$（台）", "答：购买 A 型机器人模型 $15$ 台，B 型机器人模型 $25$ 台"], why: "$a\\le 15$ 包含 $15$，所以最多可以买 $15$ 台 A 型。" }],
   crux: 1, end: [4, "答：购买 A 型机器人模型 $15$ 台，B 型机器人模型 $25$ 台"],
   check: "第（2）问：买 $15$ 台 A 型、$25$ 台 B 型，要 $500\\times 15+300\\times 25=15000$ 元，刚好够。多买一台 A 型，要 $500\\times 16+300\\times 24=15200$ 元，超过了预算。",
   figures: [{ svg: FIG.q23, caption: "第（2）问：a ≤ 15 在数轴上的表示", legend: [{ color: R, style: "solid", label: "$a\\le 15$：实心点表示能取到 $15$，$a$ 最大是 $15$" }] }],
@@ -418,21 +418,21 @@ const FIG = {
   answer: "（1）① 否；② 是；（2）$n=\\dfrac{7}{9}$；（3）$m=-2$ 或 $m=-3$",
   knowledge: [
     { name: "新定义题的做法", content: "先读懂定义，再把题目给的数或式子代进定义里。本题的定义是：方程 $\\dfrac{a}{x}+1=b$ 的解正好是 $x=\\dfrac{1}{a+b}$。" },
-    { name: "方程的解", content: "使方程左右两边相等的未知数的值。知道了解，就可以把它代回方程，求方程里的其他字母。" },
+    { name: "方程的解", content: "使方程左右两边相等的未知数的值。已经知道方程的解时，可以把这个解代回方程，求方程里的其他字母。" },
     { name: "分式的值为整数", content: "把分式写成“整式 $+\\dfrac{\\text{常数}}{\\text{分母}}$”，分母必须能整除这个常数。" }],
   keys: [
     { q: "的解是 x = 1 / (a + b) 成立", m: "这是定义的核心：把 $x=\\dfrac{1}{a+b}$ 代回方程，方程要成立。", at: [[2, "$\\dfrac{1}{a+b}=\\dfrac{1}{3+(-5)}=-\\dfrac{1}{2}$，和求出的解相同"], [3, "$\\therefore$ 方程的解是 $x=\\dfrac{1}{a+b}=\\dfrac{1}{8}$"], [4, "$\\therefore$ 方程的解是 $x=\\dfrac{1}{a+b}=\\dfrac{1}{m}$"]] },
     { q: "数对 [n，8 - n]", m: "$a=n$，$b=8-n$，相加时 $n$ 消掉了，和是 $8$。", at: [[3, "$a=n$，$b=8-n$，$a+b=n+8-n=8$"]] },
     { q: "数对 [m - k，k]", m: "$a=m-k$，$b=k$，相加时 $k$ 消掉了，和是 $m$。", at: [[4, "$a=m-k$，$b=k$，$a+b=m-k+k=m$"]] },
-    { q: "m ≠ -1 且 m ≠ 0，k ≠ 1", m: "求出 $m$ 以后，要用它去掉不能取的值。", at: [[4, "$\\because m\\ne -1$"], [6, "$\\because m\\ne 0$"], [6, "$\\because k\\ne 1$"]] },
+    { q: "m ≠ -1 且 m ≠ 0，k ≠ 1", m: "$m\\ne -1$ 保证 $m+1$ 不是 $0$，可以作除数；求出 $m$ 以后，再用 $m\\ne 0$ 和 $k\\ne 1$ 去掉不能取的值。", at: [[4, "$\\because m\\ne -1$"], [6, "$\\because m\\ne 0$"], [6, "$\\because k\\ne 1$"]] },
     { q: "当 k 为整数时，求整数 m 的值", m: "$k$ 和 $m$ 都是整数，$\\dfrac{2}{m+1}$ 也要是整数。", at: [[5, "$\\because k$、$m$ 都是整数"]] }],
   idea: "三个小问都用同一个办法：先求 $a+b$，得到解 $x=\\dfrac{1}{a+b}$，再代回方程。第（3）问代入后把 $k$ 用 $m$ 表示，再由“$k$ 是整数”找 $m$。",
   steps: [
-    { title: "（1）① 判断 $[1,1]$", work: ["把 $a=1$，$b=1$ 代入方程：$\\dfrac{1}{x}+1=1$", "移项：$\\dfrac{1}{x}=0$", "分子是 $1$，分式的值不可能是 $0$，所以方程无解", "$\\therefore[1,1]$ 不是“关联数对”，填“否”"], why: "按定义，方程要有解，而且解要等于 $\\dfrac{1}{a+b}$。先解方程看有没有解。" },
-    { title: "（1）② 判断 $[3,-5]$", work: ["把 $a=3$，$b=-5$ 代入方程：$\\dfrac{3}{x}+1=-5$", "移项：$\\dfrac{3}{x}=-6$", "两边同乘 $x$：$3=-6x$", "$\\therefore x=-\\dfrac{1}{2}$（$x\\ne 0$，是原方程的解）", "$\\dfrac{1}{a+b}=\\dfrac{1}{3+(-5)}=-\\dfrac{1}{2}$，和求出的解相同", "$\\therefore[3,-5]$ 是“关联数对”，填“是”"], why: "先解方程求出 $x$，再算 $\\dfrac{1}{a+b}$，比较两个结果。" },
-    { title: "（2）求 $n$", work: ["$a=n$，$b=8-n$，$a+b=n+8-n=8$", "$\\therefore$ 方程的解是 $x=\\dfrac{1}{a+b}=\\dfrac{1}{8}$", "把 $a=n$，$b=8-n$，$x=\\dfrac{1}{8}$ 代入 $\\dfrac{a}{x}+1=b$", "$\\because n\\div\\dfrac{1}{8}=8n$", "$\\therefore 8n+1=8-n$", "移项、合并：$9n=7$", "系数化为 $1$：$n=\\dfrac{7}{9}$"], why: "已经知道数对是“关联数对”，就可以直接写出解 $x=\\dfrac{1}{8}$，代回方程求 $n$。" },
+    { title: "（1）① 判断 $[1,1]$", work: ["把 $a=1$，$b=1$ 代入方程：$\\dfrac{1}{x}+1=1$", "移项：$\\dfrac{1}{x}=1-1=0$", "分子是 $1$，分式的值不可能是 $0$，所以方程无解", "$\\therefore[1,1]$ 不是“关联数对”，填“否”"], why: "按定义，方程要有解，而且解要等于 $\\dfrac{1}{a+b}$。先解方程看有没有解。" },
+    { title: "（1）② 判断 $[3,-5]$", work: ["把 $a=3$，$b=-5$ 代入方程：$\\dfrac{3}{x}+1=-5$", "移项：$\\dfrac{3}{x}=-5-1=-6$", "两边同乘 $x$：$3=-6x$", "$\\therefore x=-\\dfrac{1}{2}$（$x\\ne 0$，是原方程的解）", "$\\dfrac{1}{a+b}=\\dfrac{1}{3+(-5)}=-\\dfrac{1}{2}$，和求出的解相同", "$\\therefore[3,-5]$ 是“关联数对”，填“是”"], why: "先解方程求出 $x$，再算 $\\dfrac{1}{a+b}$，比较两个结果。" },
+    { title: "（2）求 $n$", work: ["$a=n$，$b=8-n$，$a+b=n+8-n=8$", "$\\therefore$ 方程的解是 $x=\\dfrac{1}{a+b}=\\dfrac{1}{8}$", "把 $a=n$，$b=8-n$，$x=\\dfrac{1}{8}$ 代入 $\\dfrac{a}{x}+1=b$", "$\\because n\\div\\dfrac{1}{8}=8n$", "$\\therefore 8n+1=8-n$", "移项：$8n+n=8-1$", "合并：$9n=7$", "系数化为 $1$：$n=\\dfrac{7}{9}$"], why: "已经知道数对是“关联数对”，就可以直接写出解 $x=\\dfrac{1}{8}$，代回方程求 $n$。" },
     { title: "（3）用 $m$ 表示 $k$", work: ["$a=m-k$，$b=k$，$a+b=m-k+k=m$", "$\\therefore$ 方程的解是 $x=\\dfrac{1}{a+b}=\\dfrac{1}{m}$", "把 $a=m-k$，$b=k$，$x=\\dfrac{1}{m}$ 代入 $\\dfrac{a}{x}+1=b$", "$m(m-k)+1=k$（除以 $\\dfrac{1}{m}$，等于乘 $m$）", "去括号：$m^2-mk+1=k$", "移项：$m^2+1=mk+k$", "右边提公因式 $k$：$m^2+1=k(m+1)$", "$\\because m\\ne -1$", "$\\therefore m+1\\ne 0$，两边同除以 $m+1$：$k=\\dfrac{m^2+1}{m+1}$"], why: "条件是“$k$ 为整数”，所以要把 $k$ 单独放在等号一边，才能看出 $m$ 取什么数时 $k$ 是整数。" },
-    { title: "（3）由 $k$ 是整数求 $m$", work: ["$m^2+1=(m^2-1)+2=(m+1)(m-1)+2$", "$\\therefore k=\\dfrac{(m+1)(m-1)+2}{m+1}=m-1+\\dfrac{2}{m+1}$", "$\\because k$、$m$ 都是整数", "$\\therefore\\dfrac{2}{m+1}$ 是整数", "$\\therefore m+1$ 只能是 $1$、$-1$、$2$、$-2$（$2$ 只能被这四个整数整除）", "$\\therefore m=0$ 或 $m=-2$ 或 $m=1$ 或 $m=-3$"], why: "分子、分母都有 $m$，看不出何时是整数。把分子凑出 $m+1$，分出一个整式，剩下的 $\\dfrac{2}{m+1}$ 就好判断了。" },
+    { title: "（3）由 $k$ 是整数求 $m$", work: ["$m^2+1=(m^2-1)+2=(m+1)(m-1)+2$", "$\\therefore k=\\dfrac{(m+1)(m-1)+2}{m+1}=m-1+\\dfrac{2}{m+1}$", "$\\because k$、$m$ 都是整数", "$\\therefore\\dfrac{2}{m+1}=k-(m-1)$ 也是整数（整数减整数，结果还是整数）", "$\\therefore m+1$ 只能是 $1$、$-1$、$2$、$-2$（$2$ 只能被这四个整数整除）", "$\\therefore m=0$ 或 $m=-2$ 或 $m=1$ 或 $m=-3$"], why: "分子、分母都有 $m$，看不出何时是整数。把分子凑出 $m+1$，分出一个整式，剩下的 $\\dfrac{2}{m+1}$ 就好判断了。" },
     { title: "（3）去掉不符合条件的值", work: ["$\\because m\\ne 0$", "$\\therefore m=0$ 不能要", "当 $m=1$ 时，$k=\\dfrac{1^2+1}{1+1}=1$", "$\\because k\\ne 1$", "$\\therefore m=1$ 不能要", "当 $m=-2$ 时，$k=\\dfrac{(-2)^2+1}{-2+1}=-5$，符合条件", "当 $m=-3$ 时，$k=\\dfrac{(-3)^2+1}{-3+1}=-5$，符合条件", "$\\therefore m=-2$ 或 $m=-3$"], why: "题目在括号里给了三个“不等于”，求出的每个 $m$ 都要检查，还要把对应的 $k$ 算出来看。" }],
   crux: 4, end: [6, "$\\therefore m=-2$ 或 $m=-3$"],
   check: "第（3）问：$m=-2$，$k=-5$ 时，数对 $[m-k,k]$ 是 $[3,-5]$；$m=-3$，$k=-5$ 时，数对是 $[2,-5]$。这正好是题目里出现过的两个“关联数对”。",
@@ -447,16 +447,16 @@ const FIG = {
   keys: [
     { q: "OA = 4", m: "点 $A$ 在 $y$ 轴的正半轴上，$A(0,4)$。", at: [[1, "$\\because OA=4$"], [3, "把 $A(0,4)$ 代入：$b=4$"]] },
     { q: "AD = 6", m: "$AD$ 平行于 $x$ 轴，点 $D$ 在点 $A$ 右边 $6$ 个单位；$BC$ 也等于 $6$。", at: [[1, "$\\because AD\\parallel BC$，$AD=6$"], [2, "$\\therefore BC=AD=6$（平行四边形的对边相等）"], [6, "$\\therefore FG\\parallel AD$，$FG=AD=6$（平行四边形的对边平行且相等）"]] },
-    { q: "OB = 3", m: "$OC=BC-OB$，用来求点 $C$。", at: [[2, "$\\therefore OC=BC-OB=6-3=3$"]] },
+    { q: "OB = 3", m: "$OC=BC-OB$，用来求点 $C$。", at: [[2, "$\\therefore OC=BC-OB=6-3=3$（点 $O$ 在线段 $BC$ 上）"]] },
     { q: "点 C 是线段 OE 的中点", m: "$OE$ 是 $OC$ 的 $2$ 倍，用来求点 $E$。", at: [[2, "$\\therefore OE=2OC=2\\times 3=6$（$C$ 是 $OE$ 的中点）"]] },
     { q: "直线 AE 交线段 OD 于点 F", m: "点 $F$ 是直线 $AE$ 和直线 $OD$ 的交点，联立求坐标。", at: [[4, "点 $F$ 是直线 $AE$ 与直线 $OD$ 的交点"]] },
     { q: "以 A、D、F、G 为顶点的四边形", m: "没有说四个顶点的顺序，所以 $AD$ 可能是对角线，也可能是边，要分类。", at: [[5, "当 $AD$ 是对角线时"], [6, "当 $AD$ 是边时"]] }],
   idea: "第（1）问由线段长写坐标。第（2）问用 $A$、$E$ 两点求表达式。第（3）问先求出点 $F$，再按“$AD$ 是对角线”和“$AD$ 是边”分两类找 $G$。",
   steps: [
-    { title: "（1）求点 $D$", work: ["$\\because OA=4$", "$\\therefore A(0,4)$", "$\\because AD\\parallel BC$，$AD=6$", "$\\therefore$ 点 $D$ 与点 $A$ 一样高，在点 $A$ 右边 $6$ 个单位", "$\\therefore D(6,4)$"], why: "$BC$ 在 $x$ 轴上，$AD$ 平行于 $BC$，所以 $AD$ 平行于 $x$ 轴，$A$、$D$ 的纵坐标相同。" },
-    { title: "（1）求点 $E$", work: ["$\\because$ 四边形 $ABCD$ 是平行四边形", "$\\therefore BC=AD=6$（平行四边形的对边相等）", "$\\therefore OC=BC-OB=6-3=3$", "$\\therefore OE=2OC=2\\times 3=6$（$C$ 是 $OE$ 的中点）", "$\\therefore E(6,0)$"], why: "点 $E$ 在 $x$ 轴上，求出 $OE$ 的长就知道坐标。$OE$ 要靠 $OC$，$OC$ 要靠 $BC$。" },
+    { title: "（1）求点 $D$", work: ["$\\because OA=4$", "$\\therefore A(0,4)$（点 $A$ 在 $y$ 轴的正半轴上）", "$\\because AD\\parallel BC$，$AD=6$", "$\\therefore$ 点 $D$ 与点 $A$ 一样高，在点 $A$ 右边 $6$ 个单位", "$\\therefore D(6,4)$"], why: "$BC$ 在 $x$ 轴上，$AD$ 平行于 $BC$，所以 $AD$ 平行于 $x$ 轴，$A$、$D$ 的纵坐标相同。" },
+    { title: "（1）求点 $E$", work: ["$\\because$ 四边形 $ABCD$ 是平行四边形", "$\\therefore BC=AD=6$（平行四边形的对边相等）", "$\\therefore OC=BC-OB=6-3=3$（点 $O$ 在线段 $BC$ 上）", "$\\therefore OE=2OC=2\\times 3=6$（$C$ 是 $OE$ 的中点）", "$\\therefore E(6,0)$（点 $E$ 在原点右边）"], why: "点 $E$ 在 $x$ 轴上，求出 $OE$ 的长就知道坐标。$OE$ 要靠 $OC$，$OC$ 要靠 $BC$。" },
     { title: "（2）求直线 $AE$ 的表达式", work: ["设直线 $AE$ 的表达式为 $y=kx+b$", "把 $A(0,4)$ 代入：$b=4$", "把 $E(6,0)$ 代入：$6k+4=0$", "移项：$6k=-4$", "系数化为 $1$：$k=-\\dfrac{2}{3}$", "$\\therefore$ 直线 $AE$ 的表达式为 $y=-\\dfrac{2}{3}x+4$"], why: "知道直线上两个点的坐标，就用待定系数法。" },
-    { title: "（3）求点 $F$", work: ["设直线 $OD$ 的表达式为 $y=mx$（直线过原点）", "把 $D(6,4)$ 代入：$6m=4$，$m=\\dfrac{2}{3}$", "$\\therefore$ 直线 $OD$ 的表达式为 $y=\\dfrac{2}{3}x$", "点 $F$ 是直线 $AE$ 与直线 $OD$ 的交点", "$\\therefore\\dfrac{2}{3}x=-\\dfrac{2}{3}x+4$", "移项、合并：$\\dfrac{4}{3}x=4$", "系数化为 $1$：$x=3$", "把 $x=3$ 代入 $y=\\dfrac{2}{3}x$：$y=2$", "$\\therefore F(3,2)$"], why: "$A$、$D$ 的坐标已经知道，还差点 $F$。三个点都知道了，才能找第四个点 $G$。" },
+    { title: "（3）求点 $F$", work: ["设直线 $OD$ 的表达式为 $y=mx$（直线过原点）", "把 $D(6,4)$ 代入：$6m=4$，$m=\\dfrac{2}{3}$", "$\\therefore$ 直线 $OD$ 的表达式为 $y=\\dfrac{2}{3}x$", "点 $F$ 是直线 $AE$ 与直线 $OD$ 的交点", "$\\therefore\\dfrac{2}{3}x=-\\dfrac{2}{3}x+4$", "移项：$\\dfrac{2}{3}x+\\dfrac{2}{3}x=4$", "合并：$\\dfrac{4}{3}x=4$", "系数化为 $1$：$x=3$", "把 $x=3$ 代入 $y=\\dfrac{2}{3}x$：$y=2$", "$\\therefore F(3,2)$"], why: "$A$、$D$ 的坐标已经知道，还差点 $F$。三个点都知道了，才能找第四个点 $G$。" },
     { title: "（3）第一类：$AD$ 是对角线", work: ["当 $AD$ 是对角线时，另一条对角线是 $FG$", "$AD$ 的中点是 $(3,4)$（$A(0,4)$、$D(6,4)$ 的正中间）", "$\\therefore FG$ 的中点也是 $(3,4)$（平行四边形的对角线互相平分）", "$F(3,2)$ 在 $(3,4)$ 的正下方 $2$ 个单位", "$\\therefore G$ 在 $(3,4)$ 的正上方 $2$ 个单位", "$\\therefore G(3,6)$（图中红色的 $G_1$）"], why: "对角线互相平分，所以 $F$ 和 $G$ 到中点 $(3,4)$ 的距离相等，方向相反。" },
     { title: "（3）第二类：$AD$ 是边", work: ["当 $AD$ 是边时，$FG$ 是 $AD$ 的对边", "$\\therefore FG\\parallel AD$，$FG=AD=6$（平行四边形的对边平行且相等）", "$\\therefore$ 点 $G$ 和 $F(3,2)$ 一样高，纵坐标是 $2$", "$G$ 在 $F$ 左边 $6$ 个单位：$3-6=-3$，$G(-3,2)$（图中蓝色的 $G_2$）", "$G$ 在 $F$ 右边 $6$ 个单位：$3+6=9$，$G(9,2)$（图中绿色的 $G_3$）", "$\\therefore$ 存在，点 $G$ 的坐标为 $(3,6)$ 或 $(-3,2)$ 或 $(9,2)$"], why: "$AD$ 平行于 $x$ 轴，所以把点 $F$ 向左、向右各平移 $6$ 个单位，就得到 $G$。" }],
   crux: 5, end: [6, "$\\therefore$ 存在，点 $G$ 的坐标为 $(3,6)$ 或 $(-3,2)$ 或 $(9,2)$"],
@@ -475,7 +475,7 @@ const FIG = {
     { name: "等腰直角三角形", content: "两个锐角都是 $45^\\circ$，两条直角边相等，斜边是直角边的 $\\sqrt{2}$ 倍。" }],
   keys: [
     { q: "将 △ADE 沿 AE 折叠", m: "$AD=AD_1$，$DE=D_1E$，$\\angle DAE=\\angle D_1AE$，$\\angle AED=\\angle AED_1$，$\\angle D=\\angle AD_1E$。", at: [[1, "$\\therefore\\angle DAE=\\angle D_1AE$，$\\angle AD_1E=\\angle D=60^\\circ$（折叠前后对应角相等）"], [2, "$\\because D_1E=DE$，$\\angle AED_1=\\angle AED$（折叠前后对应边、对应角相等）"], [4, "$\\because AD_1=AD=4$，$\\angle D_1AE=\\angle DAE=45^\\circ$（折叠前后对应边、对应角相等）"]] },
-    { q: "∠ABC = 60°", m: "平行四边形的对角相等，$\\angle D$ 也是 $60^\\circ$；邻角互补，$\\angle DAB=120^\\circ$。", at: [[1, "$\\therefore\\angle D=\\angle ABC=60^\\circ$（平行四边形的对角相等）"]] },
+    { q: "∠ABC = 60°", m: "平行四边形的对角相等，$\\angle D$ 也是 $60^\\circ$；邻角互补，$\\angle DAB=120^\\circ$。这两个角用在第（1）问；第（3）问算 $D_1H$ 时用不到 $60^\\circ$。", at: [[1, "$\\therefore\\angle D=\\angle ABC=60^\\circ$（平行四边形的对角相等）"]] },
     { q: "点 D₁ 恰好落在 AB 边上", m: "$\\angle DAE$ 与 $\\angle D_1AE$ 合起来正好是 $\\angle DAB$。", at: [[1, "$\\because$ 点 $D_1$ 在 $AB$ 上"]] },
     { q: "点 E、F 为 CD 边的三等分点", m: "$DE=EF=FC$，每段都是 $CD$ 的三分之一。", at: [[2, "$\\because E$、$F$ 是 $CD$ 的三等分点"], [3, "$\\because EF=\\dfrac{1}{3}CD$，$CD=AB$"]] },
     { q: "∠DAE = 45°", m: "折叠后又有一个 $45^\\circ$，合起来 $\\angle DAD_1=90^\\circ$。", at: [[4, "$\\because AD_1=AD=4$，$\\angle D_1AE=\\angle DAE=45^\\circ$（折叠前后对应边、对应角相等）"]] },
@@ -484,10 +484,10 @@ const FIG = {
   idea: "三个小问都从折叠得到相等的边和角。第（2）问先证明 $AE\\parallel FG$，得到平行四边形 $AEFG$。第（3）问延长 $AD_1$ 交 $BC$ 于点 $M$，在直角三角形 $D_1MH$ 里求 $D_1H$。",
   steps: [
     { title: "（1）求 $\\angle AED_1$", work: ["$\\because$ 四边形 $ABCD$ 是平行四边形，$\\angle ABC=60^\\circ$", "$\\therefore\\angle D=\\angle ABC=60^\\circ$（平行四边形的对角相等）", "$\\angle DAB=180^\\circ-60^\\circ=120^\\circ$（$AD\\parallel BC$，同旁内角互补）", "$\\because\\triangle ADE$ 沿 $AE$ 折叠得到 $\\triangle AD_1E$", "$\\therefore\\angle DAE=\\angle D_1AE$，$\\angle AD_1E=\\angle D=60^\\circ$（折叠前后对应角相等）", "$\\because$ 点 $D_1$ 在 $AB$ 上", "$\\therefore\\angle D_1AE=\\dfrac{1}{2}\\angle DAB=\\dfrac{1}{2}\\times 120^\\circ=60^\\circ$", "$\\therefore\\angle AED_1=180^\\circ-60^\\circ-60^\\circ=60^\\circ$（$\\triangle AD_1E$ 的内角和是 $180^\\circ$）"], why: "$\\angle AED_1$ 在 $\\triangle AD_1E$ 里，求出另外两个角就行。" },
-    { title: "（2）证明 $AE\\parallel FG$", work: ["$\\because E$、$F$ 是 $CD$ 的三等分点", "$\\therefore DE=EF=FC$", "$\\because D_1E=DE$，$\\angle AED_1=\\angle AED$（折叠前后对应边、对应角相等）", "$\\therefore D_1E=EF$", "$\\therefore\\angle EFD_1=\\angle ED_1F$（等边对等角）", "$\\because\\angle DED_1=\\angle EFD_1+\\angle ED_1F$（$\\angle DED_1$ 是 $\\triangle D_1EF$ 的外角）", "$\\therefore\\angle DED_1=2\\angle EFD_1$", "$\\because\\angle DED_1=\\angle AED+\\angle AED_1=2\\angle AED$", "$\\therefore\\angle AED=\\angle EFD_1$", "$\\therefore AE\\parallel FG$（同位角相等，两直线平行）"], why: "$\\angle DED_1$ 有两种算法：从折叠看是 $2\\angle AED$，从外角看是 $2\\angle EFD_1$。两种结果相等，就得到一对同位角相等。" },
+    { title: "（2）证明 $AE\\parallel FG$", work: ["$\\because E$、$F$ 是 $CD$ 的三等分点", "$\\therefore DE=EF=FC$", "$\\because D_1E=DE$，$\\angle AED_1=\\angle AED$（折叠前后对应边、对应角相等）", "$\\therefore D_1E=EF$", "$\\therefore\\angle EFD_1=\\angle ED_1F$（在 $\\triangle D_1EF$ 中，等边对等角）", "$\\because\\angle DED_1=\\angle EFD_1+\\angle ED_1F$（$\\angle DED_1$ 是 $\\triangle D_1EF$ 的外角）", "$\\therefore\\angle DED_1=2\\angle EFD_1$", "$\\because\\angle DED_1=\\angle AED+\\angle AED_1=2\\angle AED$", "$\\therefore\\angle AED=\\angle EFD_1$（两个角的 $2$ 倍都等于 $\\angle DED_1$）", "$\\therefore AE\\parallel FG$（同位角相等，两直线平行）"], why: "$\\angle DED_1$ 有两种算法：从折叠看是 $2\\angle AED$，从外角看是 $2\\angle EFD_1$。两种结果相等，就得到一对同位角相等。" },
     { title: "（2）求 $AG$ 与 $BG$ 的关系", work: ["$\\because AB\\parallel CD$（平行四边形的对边平行），$AE\\parallel FG$", "$\\therefore$ 四边形 $AEFG$ 是平行四边形（两组对边分别平行）", "$\\therefore AG=EF$（平行四边形的对边相等）", "$\\because EF=\\dfrac{1}{3}CD$，$CD=AB$", "$\\therefore AG=\\dfrac{1}{3}AB$", "$\\therefore BG=AB-AG=\\dfrac{2}{3}AB$", "$\\therefore BG=2AG$"], why: "$AG$ 在 $AB$ 上，$EF$ 在 $CD$ 上。平行四边形把 $AG$ 换成 $EF$，三等分点的条件就能用了。" },
     { title: "（3）证明 $\\angle DAD_1=90^\\circ$", work: ["$\\because AD_1=AD=4$，$\\angle D_1AE=\\angle DAE=45^\\circ$（折叠前后对应边、对应角相等）", "$\\therefore\\angle DAD_1=45^\\circ+45^\\circ=90^\\circ$", "$\\therefore\\triangle ADD_1$ 是等腰直角三角形", "$\\therefore\\angle ADD_1=45^\\circ$（图中左边的绿色小弧）"], why: "看到 $45^\\circ$ 又有折叠，就把两个 $45^\\circ$ 合起来，得到直角。" },
-    { title: "（3）延长 $AD_1$ 交 $BC$ 于点 $M$，求 $D_1M$", work: ["延长 $AD_1$ 交 $BC$ 于点 $M$（图中红色虚线是 $D_1M$）", "$\\because AD\\parallel BC$，$AM\\perp AD$", "$\\therefore AM\\perp BC$", "$\\therefore AM$ 是平行四边形 $ABCD$ 的边 $AD$ 上的高", "$\\therefore AM=24\\div 4=6$（平行四边形的面积 $=$ 底 $\\times$ 高）", "$\\therefore D_1M=AM-AD_1=6-4=2$"], why: "面积和 $AD$ 都知道，就能求高。$AD_1$ 正好垂直于 $AD$，延长它就是高。" },
+    { title: "（3）延长 $AD_1$ 交 $BC$ 于点 $M$，求 $D_1M$", work: ["延长 $AD_1$ 交 $BC$ 于点 $M$（图中红色虚线是 $D_1M$）", "$\\because\\angle DAD_1=90^\\circ$（第 4 步已证），点 $M$ 在 $AD_1$ 的延长线上", "$\\therefore AM\\perp AD$", "$\\because AD\\parallel BC$", "$\\therefore AM\\perp BC$（一条直线垂直于两条平行线中的一条，也垂直于另一条）", "$\\therefore AM$ 是平行四边形 $ABCD$ 的边 $AD$ 上的高", "$\\therefore AM=24\\div 4=6$（平行四边形的面积 $=$ 底 $\\times$ 高）", "$\\therefore D_1M=AM-AD_1=6-4=2$"], why: "面积和 $AD$ 都知道，就能求高。$AD_1$ 正好垂直于 $AD$，延长 $AD_1$ 到 $BC$，$AM$ 就是高。" },
     { title: "（3）在 $\\triangle D_1MH$ 中求 $D_1H$", work: ["$\\because AD\\parallel BC$", "$\\therefore\\angle D_1HM=\\angle ADD_1=45^\\circ$（两直线平行，内错角相等；图中右边的绿色小弧）", "$\\because\\angle D_1MH=90^\\circ$（$AM\\perp BC$）", "$\\therefore\\angle HD_1M=180^\\circ-90^\\circ-45^\\circ=45^\\circ$（三角形内角和）", "$\\therefore MH=D_1M=2$（等角对等边）", "$\\therefore D_1H=\\sqrt{D_1M^2+MH^2}=\\sqrt{2^2+2^2}=2\\sqrt{2}$（勾股定理）"], why: "$\\triangle D_1MH$ 有一个直角和一个 $45^\\circ$ 的角，知道一条直角边就能求斜边。" }],
   crux: 5, end: [6, "$\\therefore D_1H=\\sqrt{D_1M^2+MH^2}=\\sqrt{2^2+2^2}=2\\sqrt{2}$（勾股定理）"],
   figures: [{ svg: FIG.q26, caption: "第（3）问：延长 AD₁ 交 BC 于点 M", legend: [
@@ -495,7 +495,7 @@ const FIG = {
     { color: B, style: "fill", label: "$\\triangle ADD_1$：等腰直角三角形，直角边长 $4$" },
     { color: R, style: "fill", label: "$\\triangle D_1MH$：等腰直角三角形，直角边长 $2$" },
     { color: G, style: "mark", label: "$\\angle ADD_1$ 和 $\\angle D_1HM$ 都是 $45^\\circ$" }] }],
-  pitfalls: ["第（2）问只写结论 $BG=2AG$，没有证明 $AE\\parallel FG$，说理部分不得分。", "第（3）问把 $24\\div 4=6$ 当成 $AB$ 的长。$6$ 是 $AD$ 与 $BC$ 之间的距离，不是边长。"],
+  pitfalls: ["第（2）问只写结论 $BG=2AG$，没有证明 $AE\\parallel FG$，会丢说理的分。", "第（3）问把 $24\\div 4=6$ 当成 $AB$ 的长。$6$ 是 $AD$ 与 $BC$ 之间的距离，不是边长。"],
   summary: "折叠题先写出相等的边和角；求线段长时，把它放进直角三角形里。" },
 } };
 })();

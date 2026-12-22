@@ -184,7 +184,7 @@ window.JINAN_PAPERS.push({
               "fun adj. 有趣的"
             ]
           },
-          "stemZh": "“妈妈，幼儿园______什么？会好玩吗？”",
+          "stemZh": "“妈妈，幼儿园是什么______？会好玩吗？”",
           "optionsZh": {
             "A": "擅长",
             "B": "迟到；赶不上（be late for school 上学迟到）",
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
               "show off 炫耀"
             ]
           },
-          "stemZh": "“要我带你______参观一下我们的教室吗？”",
+          "stemZh": "“我带你______一下我们的教室好吗？”",
           "optionsZh": {
             "A": "四处；到处（show sb. around 带某人参观）",
             "B": "越过；在……上方",
@@ -1021,7 +1021,7 @@ window.JINAN_PAPERS.push({
               "happily adv. 开心地"
             ]
           },
-          "stemZh": "在路上，Frank 开始背诵英语单词。______Robert 只是开心地唱着歌。",
+          "stemZh": "在路上，Frank 开始朗诵英语单词。______Robert 只是开心地唱着歌。",
           "optionsZh": {
             "A": "但是",
             "B": "所以",
@@ -1400,7 +1400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On their way, Frank begins to recite (朗诵) English words.",
-          "zh": "在路上，Frank 开始背诵英语单词。",
+          "zh": "在路上，Frank 开始朗诵英语单词。",
           "words": [
             {
               "w": "on one's way",
@@ -1410,7 +1410,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "recite",
               "pos": "v.",
-              "zh": "背诵；朗诵"
+              "zh": "朗诵；背诵"
             }
           ]
         },

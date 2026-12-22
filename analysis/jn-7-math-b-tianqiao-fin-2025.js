@@ -56,7 +56,7 @@
 "4": { answer: "D",
   knowledge: [{ name: "三角形的三边关系", content: "三角形任意两边的和大于第三边，任意两边的差小于第三边。知道两边，求第三边的范围时用。" }],
   keys: [
-    { q: "OA = 16m，OB = 12m", m: "$OA$、$OB$、$AB$ 是 $\\triangle OAB$ 的三条边，知道两条就能求第三条 $AB$ 的范围。", at: [[1, "$16-12<AB<16+12$"]] },
+    { q: "OA = 16m，OB = 12m", m: "$OA$、$OB$、$AB$ 是 $\\triangle OAB$ 的三条边，知道两条就能求第三条 $AB$ 的范围。", at: [[1, "$\\therefore 16-12<AB<16+12$"]] },
     { q: "不可能", m: "要选的是不在范围里的那个数。", at: [[1, "30 不在 4 和 28 之间"]] }],
   idea: "用三角形的三边关系求出 $AB$ 的范围，再看哪个选项不在范围里。",
   steps: [{ title: "求 AB 的范围", work: ["在 $\\triangle OAB$ 中，$OA=16$，$OB=12$。", "$\\therefore 16-12<AB<16+12$（三角形的三边关系）", "$\\therefore 4<AB<28$（单位：m）", "30 不在 4 和 28 之间，所以 $AB$ 不可能是 30m。"], why: "图中没有直角，不能算出 $AB$ 的准确长度，只能求范围，所以想到三边关系。" }],
@@ -113,8 +113,8 @@
   knowledge: [{ name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方：$a^2+b^2=c^2$，其中 $c$ 是斜边。在直角三角形中知道两边、求第三边时用。" }],
   keys: [
     { q: "垂直于地面", m: "没倒的那一段木杆和地面成直角，图中的三角形是直角三角形。", at: [[1, "没倒的一段与地面垂直"]] },
-    { q: "离地面 3m 处折断", m: "没倒的那一段长 3m，它是一条直角边，也是木杆的一部分。", at: [[1, "$c^2=3^2+4^2=25$"], [2, "$3+5=8$"]] },
-    { q: "距离木杆底端 4m", m: "地面上的这一段长 4m，是另一条直角边。", at: [[1, "$c^2=3^2+4^2=25$"]] },
+    { q: "离地面 3m 处折断", m: "没倒的那一段长 3m，它是一条直角边，也是木杆的一部分。", at: [[1, "$\\therefore c^2=3^2+4^2=25$"], [2, "$3+5=8$"]] },
+    { q: "距离木杆底端 4m", m: "地面上的这一段长 4m，是另一条直角边。", at: [[1, "$\\therefore c^2=3^2+4^2=25$"]] },
     { goal: true, q: "在折断前的高度", m: "折断前的高度等于没倒的一段加上倒下的一段。" }],
   idea: "先用勾股定理求倒下的那一段的长，再加上没倒的 3m。",
   steps: [
@@ -135,15 +135,15 @@
     { name: "三角形内角和定理", content: "三角形三个内角的和等于 $180^\\circ$。知道两个角求第三个角时用。" }],
   keys: [
     { q: "AB ∥ CD", m: "有平行线，$\\angle ABC$ 和 $\\angle BCD$ 是内错角，它们相等。", at: [[2, "$\\because AB\\parallel CD$"]] },
-    { q: "∠ABE = 125°", m: "点 $E$、$B$、$C$ 在一条直线上，$\\angle ABE$ 和 $\\angle ABC$ 合成一个平角。", at: [[1, "$\\angle ABC=180^\\circ-\\angle ABE=180^\\circ-125^\\circ=55^\\circ$"]] },
-    { q: "∠ADC = 50°", m: "它就是 $\\triangle COD$ 里的 $\\angle D$。", at: [[3, "$\\angle COD=180^\\circ-55^\\circ-50^\\circ=75^\\circ$"]] },
+    { q: "∠ABE = 125°", m: "点 $E$、$B$、$C$ 在一条直线上，$\\angle ABE$ 和 $\\angle ABC$ 合成一个平角。", at: [[1, "$\\therefore\\angle ABC=180^\\circ-\\angle ABE=180^\\circ-125^\\circ=55^\\circ$"]] },
+    { q: "∠ADC = 50°", m: "它就是 $\\triangle COD$ 里的 $\\angle D$。", at: [[3, "$\\therefore\\angle COD=180^\\circ-55^\\circ-50^\\circ=75^\\circ$"]] },
     { goal: true, q: "∠COD 的度数", m: "$\\angle COD$ 在 $\\triangle COD$ 里，先求出这个三角形的另外两个角。" }],
   idea: "$\\angle COD$ 在 $\\triangle COD$ 里，已经知道 $\\angle ADC$，只差 $\\angle BCD$。先由平角求 $\\angle ABC$，再由平行线换成 $\\angle BCD$。",
   steps: [
     { title: "由平角求 ∠ABC", work: ["$\\because$ 点 $E$、$B$、$C$ 在同一条直线上", "$\\therefore\\angle ABC=180^\\circ-\\angle ABE=180^\\circ-125^\\circ=55^\\circ$（平角的定义）"], why: "已知的 $\\angle ABE$ 在三角形外面，先把它换成三角形里面的角。" },
     { title: "由平行线求 ∠BCD", work: ["$\\because AB\\parallel CD$", "$\\therefore\\angle BCD=\\angle ABC=55^\\circ$（两直线平行，内错角相等）"], why: "$\\angle ABC$ 和 $\\angle BCD$ 分别在 $BC$ 的两旁，夹在 $AB$ 和 $CD$ 之间，是一对内错角。" },
     { title: "在 △COD 中求 ∠COD", work: ["在 $\\triangle COD$ 中，$\\angle OCD=55^\\circ$，$\\angle ODC=\\angle ADC=50^\\circ$。", "$\\therefore\\angle COD=180^\\circ-55^\\circ-50^\\circ=75^\\circ$（三角形内角和定理）"], why: "三角形里知道两个角，就能求第三个角。" }],
-  crux: 2, end: [3, "$\\angle COD=180^\\circ-55^\\circ-50^\\circ=75^\\circ$"],
+  crux: 2, end: [3, "$\\therefore\\angle COD=180^\\circ-55^\\circ-50^\\circ=75^\\circ$"],
   options: [
     { key: "A", correct: false, reason: "若是 $70^\\circ$，$\\triangle COD$ 三个角的和是 $55^\\circ+50^\\circ+70^\\circ=175^\\circ$，不是 $180^\\circ$。" },
     { key: "B", correct: true, reason: "三个角 $55^\\circ$、$50^\\circ$、$75^\\circ$ 的和正好是 $180^\\circ$。" },
@@ -158,8 +158,8 @@
     { name: "三角形的外角", content: "三角形的一个外角等于和它不相邻的两个内角的和。" },
     { name: "等角对等边", content: "一个三角形里有两个角相等，这两个角所对的边也相等。" }],
   keys: [
-    { q: "∠MON = 30°", m: "它和等边三角形的 $60^\\circ$ 角相差 $30^\\circ$，能得到等腰三角形。", at: [[1, "$\\angle OB_1A_1=60^\\circ-30^\\circ=30^\\circ$"]] },
-    { q: "均为等边三角形", m: "每个三角形的角都是 $60^\\circ$，三条边都相等。", at: [[1, "$\\angle B_1A_1A_2=60^\\circ$"], [2, "$OA_2=OA_1+A_1A_2=2+2=4$"]] },
+    { q: "∠MON = 30°", m: "它和等边三角形的 $60^\\circ$ 角相差 $30^\\circ$，能得到等腰三角形。", at: [[1, "$\\therefore\\angle OB_1A_1=60^\\circ-30^\\circ=30^\\circ$"]] },
+    { q: "均为等边三角形", m: "每个三角形的角都是 $60^\\circ$，三条边都相等。", at: [[1, "$\\therefore\\angle B_1A_1A_2=60^\\circ$"], [2, "$\\therefore OA_2=OA_1+A_1A_2=2+2=4$"]] },
     { q: "OA₁ = 2", m: "第 1 个等边三角形的边长就等于 $OA_1$。", at: [[1, "$\\therefore A_1B_1=OA_1=2$"]] },
     { goal: true, q: "△A₆B₆A₇ 的边长", m: "这是第 6 个等边三角形，先找每个三角形的边长和前一个有什么关系。" }],
   idea: "先求第 1 个三角形的边长，再求第 2 个，看出边长每次变成原来的几倍，最后推到第 6 个。",
@@ -182,12 +182,12 @@
     { name: "三角形面积", content: "三角形面积 $=\\dfrac12\\times$ 底 $\\times$ 高。本题以 $AB$ 为底，高是点 $E$ 到 $AB$ 的距离。" }],
   keys: [
     { q: "1 厘米/秒", m: "每秒走 1 厘米，所以走了几秒就是走了几厘米。", at: [[1, "$BC=1\\times2=2$"], [1, "$CD=1\\times(5-2)=3$"]] },
-    { q: "B→C→D→A", m: "点 $E$ 先走 $BC$，再走 $CD$，最后走 $DA$，正好对应图象的上升、水平、下降三段。", at: [[1, "图②中 $0\\sim2$ 秒是上升段"], [2, "点 $E$ 在 $BC$ 上时"], [2, "点 $E$ 在 $DA$ 上时"]] },
+    { q: "B→C→D→A", m: "点 $E$ 先走 $BC$，再走 $CD$，最后走 $DA$，正好对应图象的上升、水平、下降三段。", at: [[1, "图②中 0～2 秒是上升段"], [2, "点 $E$ 在 $BC$ 上时"], [2, "点 $E$ 在 $DA$ 上时"]] },
     { q: "2，5，7", src: "题图②的横轴", m: "2、5、7 秒时，点 $E$ 分别走到 $C$、$D$、$A$。", at: [[1, "$CD=1\\times(5-2)=3$"], [2, "$AE=7-t$"]] },
     { q: "错误", m: "要选的是说错的那一项。", at: [[2, "“$t=6$ 秒”漏掉了 $t=1$ 秒"]] }],
   idea: "先从图②的转折点求出长方形的长和宽，判断 A、B、C；再求 $S=1.5$ 时的所有 $t$，判断 D。",
   steps: [
-    { title: "由图象求长和宽", work: ["图②中 $0\\sim2$ 秒是上升段，点 $E$ 从 $B$ 走到 $C$，$BC=1\\times2=2$（厘米）。", "$2\\sim5$ 秒是水平段，点 $E$ 从 $C$ 走到 $D$，$CD=1\\times(5-2)=3$（厘米）。", "$\\because$ 四边形 $ABCD$ 是长方形", "$\\therefore AB=CD=3$（厘米）（长方形的对边相等）"], why: "$\\triangle ABE$ 的底 $AB$ 不变，点 $E$ 在 $CD$ 上时高也不变，所以面积不变的水平段就是在走 $CD$。" },
+    { title: "由图象求长和宽", work: ["图②中 0～2 秒是上升段，点 $E$ 从 $B$ 走到 $C$，$BC=1\\times2=2$（厘米）。", "2～5 秒是水平段，点 $E$ 从 $C$ 走到 $D$，$CD=1\\times(5-2)=3$（厘米）。", "$\\because$ 四边形 $ABCD$ 是长方形", "$\\therefore AB=CD=3$（厘米）（长方形的对边相等）"], why: "$\\triangle ABE$ 的底 $AB$ 不变，点 $E$ 在 $CD$ 上时高也不变，所以面积不变的水平段就是在走 $CD$。" },
     { title: "求 S＝1.5 时的 t", work: ["$S=1.5$ 比最大面积 $\\dfrac12\\times3\\times2=3$ 小，所以点 $E$ 不在 $CD$ 上，只可能在 $BC$ 或 $DA$ 上。", "点 $E$ 在 $BC$ 上时，高 $BE=t$，$\\dfrac12\\times3\\times t=1.5$，解得 $t=1$。", "点 $E$ 在 $DA$ 上时，高 $AE=7-t$，$\\dfrac12\\times3\\times(7-t)=1.5$，解得 $t=6$。", "所以 $S=1.5$ 时 $t=1$ 或 $t=6$，选项 D 只写“$t=6$ 秒”漏掉了 $t=1$ 秒。"], why: "图解中的红色虚线 $S=1.5$ 和图象有两个交点，说明有两个时刻面积都是 1.5。" }],
   crux: 2, end: [2, "$t=1$ 或 $t=6$"],
   options: [
@@ -201,7 +201,7 @@
 
 "11": { answer: "$x^2+2x$",
   knowledge: [{ name: "单项式乘多项式", content: "用单项式去乘多项式的每一项，再把所得的积相加：$a(b+c)=ab+ac$。" }],
-  keys: [{ q: "x(x + 2)", m: "括号外面的 $x$ 要分别乘括号里的 $x$ 和 $2$。", at: [[1, "$x\\cdot x+x\\cdot2$"]] }],
+  keys: [{ q: "x(x + 2)", m: "括号外面的 $x$ 要分别乘括号里的 $x$ 和 $2$。", at: [[1, "$=x\\cdot x+x\\cdot2$"]] }],
   idea: "用括号外的 $x$ 分别乘括号里的两项，再相加。",
   steps: [{ title: "去括号", work: ["$x(x+2)$", "$=x\\cdot x+x\\cdot2$", "$=x^2+2x$"], why: "这是单项式乘多项式，每一项都要乘到。" }],
   end: [1, "$=x^2+2x$"],
@@ -224,14 +224,14 @@
 "13": { answer: "$y=45-6x$",
   knowledge: [{ name: "用关系式表示变量之间的关系", content: "把一个变量用含另一个变量的式子写出来。本题的数量关系是：余油量 $=$ 原有油量 $-$ 用掉的油量。" }],
   keys: [
-    { q: "油箱中有油 45 升", m: "这是开始时的油量，从 45 里往下减。", at: [[2, "$y=45-6x$"]] },
+    { q: "油箱中有油 45 升", m: "这是开始时的油量，从 45 里往下减。", at: [[2, "$\\therefore y=45-6x$"]] },
     { q: "每小时耗油 6 升", m: "行驶 $x$ 小时，用掉 $x$ 个 6 升。", at: [[1, "$6x$"]] },
     { goal: true, q: "余油量 y（升）与行驶时间 x（小时）的关系式", m: "写成 $y=$ 含 $x$ 的式子。" }],
   idea: "先写出 $x$ 小时用掉多少升油，再从 45 升里减去。",
   steps: [
     { title: "求 x 小时用掉的油", work: ["每小时用 6 升，$x$ 小时用掉 $6x$ 升。"], why: "用掉的油和行驶时间有关，先用 $x$ 表示它。" },
     { title: "写余油量", work: ["余油量 $=$ 原有油量 $-$ 用掉的油量", "$\\therefore y=45-6x$"], why: "油越用越少，所以用减法。" }],
-  crux: 1, end: [2, "$y=45-6x$"],
+  crux: 1, end: [2, "$\\therefore y=45-6x$"],
   check: "行驶 1 小时，$y=45-6\\times1=39$；45 升用掉 6 升正好剩 39 升。",
   pitfalls: ["写成 $y=6x$，这是用掉的油量，不是剩下的油量。"],
   summary: "求剩余量：剩余 $=$ 原有 $-$ 每小时用量 $\\times$ 时间。" },
@@ -241,15 +241,15 @@
     { name: "折叠的性质", content: "折叠前后的两个图形全等，对应角相等，对应边相等。" },
     { name: "三角形内角和定理", content: "三角形三个内角的和等于 $180^\\circ$。" }],
   keys: [
-    { q: "点 B，C 均落在边 BC 上一点 G 处", m: "$\\angle B$ 折过去就是 $\\angle MGN$，$\\angle C$ 折过去就是 $\\angle EGF$。", at: [[1, "$\\angle MGN=\\angle B$"], [1, "$\\angle EGF=\\angle C$"], [3, "$\\because$ 点 $G$ 在边 $BC$ 上"]] },
-    { q: "∠A = 80°", m: "由内角和能求出 $\\angle B+\\angle C$，不用分别求出这两个角。", at: [[2, "$\\angle B+\\angle C=180^\\circ-80^\\circ=100^\\circ$"]] },
+    { q: "点 B，C 均落在边 BC 上一点 G 处", m: "$\\angle B$ 折过去就是 $\\angle MGN$，$\\angle C$ 折过去就是 $\\angle EGF$。", at: [[1, "$\\therefore\\angle MGN=\\angle B$"], [1, "$\\therefore\\angle EGF=\\angle C$"], [3, "$\\because$ 点 $G$ 在边 $BC$ 上"]] },
+    { q: "∠A = 80°", m: "由内角和能求出 $\\angle B+\\angle C$，不用分别求出这两个角。", at: [[2, "$\\therefore\\angle B+\\angle C=180^\\circ-80^\\circ=100^\\circ$"]] },
     { goal: true, q: "∠MGE", m: "在点 $G$ 处，$\\angle MGE$ 和 $\\angle MGN$、$\\angle EGF$ 合成一个平角。" }],
   idea: "点 $G$ 处有三个角合成平角。其中两个由折叠等于 $\\angle B$ 和 $\\angle C$，所以只要求出 $\\angle B+\\angle C$。",
   steps: [
     { title: "由折叠得到相等的角", work: ["$\\because$ 沿 $MN$ 折叠，点 $B$ 落在点 $G$ 处", "$\\therefore\\angle MGN=\\angle B$（折叠前后对应角相等）", "$\\because$ 沿 $EF$ 折叠，点 $C$ 落在点 $G$ 处", "$\\therefore\\angle EGF=\\angle C$（折叠前后对应角相等）"], why: "题目说了折叠，先找折过去以后重合的角。" },
     { title: "求 ∠B＋∠C", work: ["在 $\\triangle ABC$ 中，$\\angle A=80^\\circ$。", "$\\therefore\\angle B+\\angle C=180^\\circ-80^\\circ=100^\\circ$（三角形内角和定理）"], why: "单独求不出 $\\angle B$ 和 $\\angle C$，但是它们的和可以求。" },
     { title: "在点 G 处用平角", work: ["$\\because$ 点 $G$ 在边 $BC$ 上", "$\\therefore\\angle MGN+\\angle MGE+\\angle EGF=180^\\circ$（平角的定义）", "$\\therefore\\angle MGE=180^\\circ-(\\angle B+\\angle C)=180^\\circ-100^\\circ=80^\\circ$"], why: "要求的 $\\angle MGE$ 就夹在两个折过来的角中间。" }],
-  crux: 1, end: [3, "$\\angle MGE=180^\\circ-(\\angle B+\\angle C)=180^\\circ-100^\\circ=80^\\circ$"],
+  crux: 1, end: [3, "$\\therefore\\angle MGE=180^\\circ-(\\angle B+\\angle C)=180^\\circ-100^\\circ=80^\\circ$"],
   pitfalls: ["以为 $\\angle B=\\angle C=50^\\circ$。题目没有说 $AB=AC$，只能用 $\\angle B+\\angle C=100^\\circ$。"],
   summary: "折叠求角：折过去的角和原来的角相等，再用平角或内角和把几个角加在一起算。" },
 
@@ -261,7 +261,7 @@
   keys: [
     { q: "∠ABC = 90°", m: "$AB\\perp BC$，把 $\\triangle ABE$ 沿 $AB$ 翻到左边，就得到一个等腰三角形。", at: [[1, "$\\because\\angle ABC=90^\\circ$"]] },
     { q: "AC = AD", m: "这是一组现成的相等的边，可以用来证全等。", at: [[2, "$AC=AD$"], [5, "$\\because AC=AD$"]] },
-    { q: "∠CAD = 2∠BAE", m: "题目给的是 2 倍角，要想办法作出一个等于 $2\\angle BAE$ 的角。", at: [[1, "$\\angle FAE=2\\angle BAE=\\angle CAD$"], [4, "$\\angle APD=180^\\circ-2\\angle BAE-(90^\\circ-\\angle BAC)$"]] },
+    { q: "∠CAD = 2∠BAE", m: "题目给的是 2 倍角，要想办法作出一个等于 $2\\angle BAE$ 的角。", at: [[1, "$\\therefore\\angle FAE=2\\angle BAE=\\angle CAD$"], [4, "$\\therefore\\angle APD=180^\\circ-2\\angle BAE-(90^\\circ-\\angle BAC)$"]] },
     { q: "若 CD ∥ AB", m: "这个条件只在判断 ④ 时才能用。", at: [[5, "$\\because CD\\parallel AB$"]] },
     { goal: true, q: "其中正确结论的序号", m: "四个结论逐个判断，把对的序号都写上。" }],
   idea: "延长 $CB$ 到点 $F$，使 $BF=BE$，作出等于 $2\\angle BAE$ 的角 $\\angle FAE$，再证 $\\triangle AFC\\cong\\triangle AED$。由全等判断 ① 和 ③，再用角的计算判断 ② 和 ④。",
@@ -304,8 +304,8 @@
   keys: [
     { q: "先化简，后求值", m: "要先把式子化到最简，再代入数，不能一开始就代。", at: [[3, "$=6x-9$"]] },
     { q: "(x + 3)(x − 3)", m: "一个加 3，一个减 3，符合平方差公式。", at: [[1, "$(x+3)(x-3)=x^2-3^2=x^2-9$"]] },
-    { q: "− (x³ − 6x²) ÷ x", m: "除完以后有两项，前面是减号，去括号时两项都要变号。", at: [[2, "$(x^3-6x^2)\\div x=x^2-6x$"], [3, "$=x^2-9-x^2+6x$"]] },
-    { q: "x = 2", m: "代入化简后的式子。", at: [[4, "$6\\times2-9$"]] }],
+    { q: "− (x³ − 6x²) ÷ x", m: "除完以后有两项，前面是减号，去括号时两项都要变号。", at: [[2, "$\\therefore(x^3-6x^2)\\div x=x^2-6x$"], [3, "$=x^2-9-x^2+6x$"]] },
+    { q: "x = 2", m: "代入化简后的式子。", at: [[4, "$=6\\times2-9=12-9=3$"]] }],
   idea: "先用平方差公式算乘法，再算除法，然后去括号、合并同类项，最后代入 $x=2$。",
   steps: [
     { title: "算乘法", work: ["$(x+3)(x-3)=x^2-3^2=x^2-9$（平方差公式）"], why: "两个括号里都有 $x$，一个是 $+3$，一个是 $-3$，正好能用平方差公式。" },
@@ -390,24 +390,24 @@
 "21(1)": { answer: "$21.7$ 米",
   knowledge: [{ name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方。知道斜边和一条直角边，求另一条直角边时，用斜边的平方减去直角边的平方。" }],
   keys: [
-    { q: "BC 的长为 15 米", m: "$BC$ 是水平的，$AD$ 是竖直的，$BC$ 是直角三角形 $ABC$ 的一条直角边。", at: [[1, "$AC^2=AB^2-BC^2=25^2-15^2=400$"]] },
-    { q: "风筝线 AB 的长为 25 米", m: "$AB$ 对着直角 $\\angle ACB$，是斜边。", at: [[1, "$AC^2=AB^2-BC^2=25^2-15^2=400$"]] },
-    { q: "手到地面的距离为 1.7 米", m: "手和点 $C$ 一样高，所以 $CD=1.7$ 米。", at: [[2, "$CD=1.7$"]] },
+    { q: "BC 的长为 15 米", m: "$BC$ 是水平的，$AD$ 是竖直的，$BC$ 是直角三角形 $ABC$ 的一条直角边。", at: [[1, "$\\therefore AC^2=AB^2-BC^2=25^2-15^2=400$"]] },
+    { q: "风筝线 AB 的长为 25 米", m: "$AB$ 对着直角 $\\angle ACB$，是斜边。", at: [[1, "$\\therefore AC^2=AB^2-BC^2=25^2-15^2=400$"]] },
+    { q: "手到地面的距离为 1.7 米", m: "手和点 $C$ 一样高，所以 $CD=1.7$ 米。", at: [[2, "$\\therefore CD=1.7$"]] },
     { goal: true, q: "风筝离地面的垂直高度 AD", m: "$AD$ 分成 $AC$ 和 $CD$ 两段，分别求出来再相加。" }],
   idea: "$AD=AC+CD$。$CD$ 就是手到地面的距离，$AC$ 用勾股定理求。",
   steps: [
     { title: "在直角三角形 ABC 中求 AC", work: ["由图可知 $\\angle ACB=90^\\circ$。", "$\\therefore AC^2=AB^2-BC^2=25^2-15^2=400$（勾股定理）", "$\\because 20^2=400$，$AC>0$", "$\\therefore AC=20$（米）"], why: "图上 $C$ 处标了直角，又知道斜边 $AB$ 和直角边 $BC$，所以用勾股定理。" },
     { title: "加上手到地面的距离", work: ["$\\because BC$ 是水平的，手到地面的距离是 1.7 米", "$\\therefore CD=1.7$（米）", "$\\therefore AD=AC+CD=20+1.7=21.7$（米）", "答：风筝离地面的垂直高度 $AD$ 是 21.7 米。"], why: "$AC$ 只是风筝比手高出的部分，离地面的高度还要加上手的高度。" }],
-  crux: 1, end: [2, "$AD=AC+CD=20+1.7=21.7$"],
+  crux: 1, end: [2, "$\\therefore AD=AC+CD=20+1.7=21.7$"],
   pitfalls: ["求出 $AC=20$ 就当成最后答案，忘了加手到地面的 1.7 米。", "把 $AB$ 当成直角边，算成 $25^2+15^2$。$AB$ 对着直角，是斜边。"],
   summary: "实际问题里求高度：先在直角三角形中用勾股定理求出一段，再看要不要加上人的高度。" },
 
 "21(2)": { answer: "回收 8 米的风筝线",
   knowledge: [{ name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方。知道两条直角边，可以求斜边。" }],
   keys: [
-    { q: "沿 AD 方向下降了 12 米", m: "风筝从点 $A$ 竖直向下移动 12 米，高出手的部分 $AC$ 少了 12 米。", at: [[1, "$A'C=AC-AA'=20-12=8$"]] },
-    { q: "BC 的长度保持不变", m: "$BC$ 还是 15 米，直角三角形的这条直角边没有变。", at: [[2, "$A'B^2=A'C^2+BC^2=8^2+15^2=289$"]] },
-    { q: "$AC=20$ 米，$AB=25$ 米", src: "第 (1) 问的结论和大题干", m: "$AC$ 用来求下降后的高度，$AB$ 是原来的线长。", at: [[1, "$A'C=AC-AA'=20-12=8$"], [3, "$25-17=8$"]] },
+    { q: "沿 AD 方向下降了 12 米", m: "风筝从点 $A$ 竖直向下移动 12 米，高出手的部分 $AC$ 少了 12 米。", at: [[1, "$\\therefore A'C=AC-AA'=20-12=8$"]] },
+    { q: "BC 的长度保持不变", m: "$BC$ 还是 15 米，直角三角形的这条直角边没有变。", at: [[2, "$\\therefore A'B^2=A'C^2+BC^2=8^2+15^2=289$"]] },
+    { q: "$AC=20$ 米，$AB=25$ 米", src: "第 (1) 问的结论和大题干", m: "$AC$ 用来求下降后的高度，$AB$ 是原来的线长。", at: [[1, "$\\therefore A'C=AC-AA'=20-12=8$"], [3, "$25-17=8$"]] },
     { goal: true, q: "要回收多少米的风筝线", m: "回收的长度等于原来的线长减去下降后的线长。" }],
   idea: "先求风筝下降后比手高多少，再用勾股定理求下降后的线长，最后用原来的 25 米去减。",
   steps: [
@@ -518,7 +518,7 @@
   crux: 1, end: [4, "$4.5$ 分钟或 $7$ 分钟或 $\\dfrac{38}{3}$ 分钟"],
   pitfalls: ["把 600 米当成距出发地的距离，直接看图得到 8～12 分钟。题目说的是距派送点 600 米。", "只写一个答案。小李走过去、折回来、再走过去，三次经过同一个地方。"],
   summary: "已知距离求时间：在图象上画一条水平线，有几个交点就有几个答案。",
-  figures: [{ svg: "<svg viewBox=\"0 0 420 262\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"62\" y1=\"222\" x2=\"400\" y2=\"222\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"404,222 395,218.5 395,225.5\" fill=\"#1f2937\"/><line x1=\"62\" y1=\"222\" x2=\"62\" y2=\"20\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"62,16 58.5,25 65.5,25\" fill=\"#1f2937\"/><line x1=\"62\" y1=\"222\" x2=\"197\" y2=\"72\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"197\" y1=\"72\" x2=\"242\" y2=\"147\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"242\" y1=\"147\" x2=\"332\" y2=\"147\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"332\" y1=\"147\" x2=\"377\" y2=\"34.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"109.5\" x2=\"390.5\" y2=\"109.5\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"163.2\" y1=\"109.5\" x2=\"163.2\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"219.5\" y1=\"109.5\" x2=\"219.5\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"347\" y1=\"109.5\" x2=\"347\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><circle cx=\"163.2\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"219.5\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"347\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><text x=\"54\" y=\"152\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">600</text><text x=\"54\" y=\"114.5\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#e11d48\">900</text><text x=\"54\" y=\"77\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">1200</text><text x=\"54\" y=\"39.5\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">1500</text><text x=\"107\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">2</text><text x=\"242\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">8</text><text x=\"332\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">12</text><text x=\"381\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">14</text><text x=\"195\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">6</text><text x=\"163.2\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">①</text><text x=\"219.5\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">②</text><text x=\"348\" y=\"256\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">③</text><text x=\"53\" y=\"236\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">0</text><text x=\"390\" y=\"256\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1f2937\">时间/分钟</text><text x=\"70\" y=\"22\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#1f2937\">距出发地距离/米</text></svg>", caption: "距出发地 900 米的水平线与图象有 3 个交点", legend: [{ color: "#e11d48", style: "dash", label: "距出发地 900 米" }, { color: "#2563eb", style: "mark", label: "三个时刻：① 4.5，② 7，③ 38/3（分钟）" }] }] },
+  figures: [{ svg: "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"62\" y1=\"222\" x2=\"412\" y2=\"222\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"416,222 407,218.5 407,225.5\" fill=\"#1f2937\"/><line x1=\"62\" y1=\"222\" x2=\"62\" y2=\"20\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"62,16 58.5,25 65.5,25\" fill=\"#1f2937\"/><line x1=\"62\" y1=\"222\" x2=\"206\" y2=\"72\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"72\" x2=\"254\" y2=\"147\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"254\" y1=\"147\" x2=\"350\" y2=\"147\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"350\" y1=\"147\" x2=\"398\" y2=\"34.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"109.5\" x2=\"412.4\" y2=\"109.5\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"109.5\" x2=\"170\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"230\" y1=\"109.5\" x2=\"230\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"366\" y1=\"109.5\" x2=\"366\" y2=\"222\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><circle cx=\"170\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"230\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"366\" cy=\"109.5\" r=\"4\" fill=\"#2563eb\"/><text x=\"54\" y=\"152\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">600</text><text x=\"54\" y=\"114.5\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#e11d48\">900</text><text x=\"54\" y=\"77\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">1200</text><text x=\"54\" y=\"39.5\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#1f2937\">1500</text><text x=\"110\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">2</text><text x=\"254\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">8</text><text x=\"346\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">12</text><text x=\"402\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">14</text><text x=\"204\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">6</text><text x=\"170\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">①</text><text x=\"230\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">②</text><text x=\"368\" y=\"239\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2563eb\">③</text><text x=\"53\" y=\"236\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">0</text><text x=\"422\" y=\"227\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#1f2937\">时间/分钟</text><text x=\"70\" y=\"22\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#1f2937\">距出发地距离/米</text></svg>", caption: "距出发地 900 米的水平线与图象有 3 个交点", legend: [{ color: "#e11d48", style: "dash", label: "距出发地 900 米" }, { color: "#2563eb", style: "mark", label: "三个时刻：① 4.5，② 7，③ 38/3（分钟）" }] }] },
 
 "24(1)": { answer: "20；25",
   knowledge: [
@@ -544,7 +544,7 @@
     { name: "直角三角形的性质", content: "直角三角形的两个锐角互余，也就是和为 $90^\\circ$。" }],
   keys: [
     { q: "点 F 在线段 AD 上", m: "$\\angle FDE$ 和 $\\angle ADB$ 是同一个角。", at: [[2, "$\\angle FDE$ 就是 $\\angle ADB$"]] },
-    { q: "AD 为 ∠BAC 的角平分线", src: "大题干", m: "$\\angle DAC$ 是 $\\angle BAC$ 的一半。", at: [[1, "$\\angle DAC=\\dfrac12\\angle BAC=\\dfrac12(180^\\circ-\\angle B-\\angle C)$"]] },
+    { q: "AD 为 ∠BAC 的角平分线", src: "大题干", m: "$\\angle DAC$ 是 $\\angle BAC$ 的一半。", at: [[1, "$\\therefore\\angle DAC=\\dfrac12\\angle BAC=\\dfrac12(180^\\circ-\\angle B-\\angle C)$"]] },
     { q: "过点 F 向边 BC 作垂线", src: "大题干", m: "$\\triangle DEF$ 是直角三角形，$\\angle DFE$ 和 $\\angle FDE$ 互余。", at: [[2, "$\\because FE\\perp BC$"]] },
     { goal: true, q: "数量关系", m: "用 $\\angle B$、$\\angle C$ 表示 $\\angle DFE$。" }],
   idea: "$\\angle DFE$ 在直角三角形 $DEF$ 里，和 $\\angle FDE$ 互余。先用 $\\angle B$、$\\angle C$ 表示 $\\angle ADB$，再用 $90^\\circ$ 去减。",
@@ -600,7 +600,7 @@
   keys: [
     { q: "△ACE ≌ △BCD", src: "第 (1) 问的结论", m: "$AE$ 可以换成 $BD$，$\\angle A$ 可以换成 $\\angle CBD$。", at: [[1, "$\\because\\triangle ACE\\cong\\triangle BCD$"]] },
     { q: "AC = BC，∠ACB = 90°", src: "大题干", m: "$\\angle A$ 和 $\\angle ABC$ 都是 $45^\\circ$。", at: [[1, "$\\therefore\\angle A=\\angle ABC=45^\\circ$"]] },
-    { q: "∠DCE = 90°，CD = CE", src: "大题干", m: "在 $\\triangle CED$ 中用勾股定理，$DE^2$ 就等于 $2CE^2$。", at: [[3, "$DE^2=CD^2+CE^2=2CE^2$"]] },
+    { q: "∠DCE = 90°，CD = CE", src: "大题干", m: "在 $\\triangle CED$ 中用勾股定理，$DE^2$ 就等于 $2CE^2$。", at: [[3, "$\\therefore DE^2=CD^2+CE^2=2CE^2$"]] },
     { goal: true, q: "AE² + BE² = 2CE²", m: "左边是两个平方的和，右边 $2CE^2$ 就是 $DE^2$，要找一个以 $DE$ 为斜边的直角三角形。" }],
   idea: "把 $AE$ 换成 $BD$，证明 $\\angle DBE=90^\\circ$，在直角三角形 $DBE$ 中用勾股定理得到 $DE^2$，再在 $\\triangle CED$ 中把 $DE^2$ 换成 $2CE^2$。",
   steps: [
@@ -611,26 +611,29 @@
   pitfalls: ["看图就写 $BD\\perp AE$，没有证明。要先由全等得到 $\\angle CBD=45^\\circ$，再加上 $\\angle ABC=45^\\circ$。"],
   summary: "要证线段平方的和：用全等把线段换到同一个直角三角形里，再用勾股定理。" },
 
-"25(3)": { answer: "$13$ 或 $5$",
+"25(3)": { answer: "$13$ 或 $9$ 或 $5$ 或 $1$",
   knowledge: [
     { name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方。" },
     { name: "等腰三角形三线合一", content: "等腰三角形底边上的中线，也是底边上的高。" },
-    { name: "分类讨论", content: "题目只说点在直线上，没有说在哪一侧时，每一种位置都要算。" }],
+    { name: "全等三角形的判定与性质", content: "两边和它们的夹角分别相等，两个三角形全等（SAS）；全等后对应边、对应角相等。" }],
   keys: [
-    { q: "点 E 是直线 AB 上一点", m: "点 $E$ 可能在 $AB$ 的延长线上，也可能在 $BA$ 的延长线上，有两种情况。", at: [[3, "点 $E$ 在 $AB$ 的延长线上时"], [4, "点 $E$ 在 $BA$ 的延长线上时"]] },
-    { q: "其它条件不变", m: "仍有 $AC=BC$，$CD=CE$，两个直角，第 (1) 问的全等还能用。", at: [[3, "$BD=AE=3$"], [4, "$\\therefore\\triangle ACE\\cong\\triangle BCD$"]] },
+    { q: "点 E 是直线 AB 上一点", m: "点 $E$ 可能在 $AB$ 的延长线上，也可能在 $BA$ 的延长线上，有两种位置。", at: [[2, "点 $E$ 有两种位置"]] },
+    { q: "以 CE 为腰作等腰直角三角形 △CED", src: "大题干", m: "没有说点 $D$ 在直线 $CE$ 的哪一侧，两侧都能作，所以每个点 $E$ 对应两个点 $D$。", at: [[2, "点 $D$ 可以在直线 $CE$ 的任意一侧"]] },
     { q: "AC² = 2", m: "在等腰直角三角形 $ABC$ 中能求出 $AB=2$。", at: [[1, "$\\therefore AB^2=AC^2+BC^2=2+2=4$"]] },
-    { q: "CD² = 5", m: "$CE=CD$，所以 $CE^2=5$，用来求点 $E$ 的位置。", at: [[2, "$\\because CE^2=CD^2=5$"]] },
-    { goal: true, q: "AD² 的值", m: "$AD$ 是直角三角形 $ABD$ 的斜边，求出 $AB$ 和 $BD$ 就行。" }],
-  idea: "$\\angle ABD=90^\\circ$，所以 $AD^2=AB^2+BD^2$，而 $BD=AE$。先求 $AB$，再求点 $E$ 到 $AB$ 中点的距离，然后分两种情况求 $AE$。",
+    { q: "CD² = 5", m: "$CE=CD$，所以 $CE^2=5$，用来求点 $E$ 的位置。", at: [[2, "$\\because CE^2=CD^2=5$，$\\angle CME=90^\\circ$"]] },
+    { goal: true, q: "AD² 的值", m: "点 $E$ 有两种位置，每种位置又有两个点 $D$，一共要算 4 次。" }],
+  idea: "先求 $AB$，再求点 $E$ 到 $AB$ 中点的距离，得到两种位置的 $AE$ 和 $BE$。然后对每个点 $E$，按点 $D$ 的两种位置，用全等把 $BD$ 或 $AD$ 换成 $AE$ 或 $BE$。",
   steps: [
-    { title: "求 AB 和高 CM", work: ["$\\because\\angle ACB=90^\\circ$，$BC=AC$，$AC^2=2$", "$\\therefore AB^2=AC^2+BC^2=2+2=4$（勾股定理）", "$\\therefore AB=2$", "取 $AB$ 的中点 $M$，连接 $CM$（图中红色虚线），则 $AM=BM=1$。", "$\\because AC=BC$，$M$ 是 $AB$ 的中点", "$\\therefore CM\\perp AB$（等腰三角形三线合一）", "$\\therefore CM^2=AC^2-AM^2=2-1=1$（勾股定理）"], why: "点 $E$ 在直线 $AB$ 上，已知 $CE$ 的长，作出点 $C$ 到 $AB$ 的垂线段，就能用勾股定理求 $E$ 的位置。" },
-    { title: "求 ME", work: ["$\\because CE^2=CD^2=5$，$\\angle CME=90^\\circ$", "$\\therefore ME^2=CE^2-CM^2=5-1=4$（勾股定理）", "$\\therefore ME=2$", "$\\because ME=2$，$AM=BM=1$，$2>1$", "$\\therefore$ 点 $E$ 在线段 $AB$ 的外面，左边、右边各有一个位置。"], why: "$ME$ 比 $AM$ 长，说明点 $E$ 不会在线段 $AB$ 上，只有两种情况。" },
-    { title: "情况一：E 在 AB 的延长线上", work: ["点 $E$ 在 $AB$ 的延长线上时（图甲），$AE=AM+ME=1+2=3$。", "由第 (1) 问的全等，$BD=AE=3$。", "由第 (2) 问，$\\angle ABD=90^\\circ$。", "$\\therefore AD^2=AB^2+BD^2=4+3^2=13$（勾股定理）"], why: "这就是第 (1)、(2) 问的图形，已经证过的结论直接用。" },
-    { title: "情况二：E 在 BA 的延长线上", work: ["点 $E$ 在 $BA$ 的延长线上时（图乙），$AE=ME-AM=2-1=1$。", "$\\because\\angle ACE=\\angle DCE-\\angle ACD=90^\\circ-\\angle ACD$，$\\angle BCD=\\angle ACB-\\angle ACD=90^\\circ-\\angle ACD$", "$\\therefore\\angle ACE=\\angle BCD$", "又 $\\because AC=BC$，$CE=CD$", "$\\therefore\\triangle ACE\\cong\\triangle BCD$（SAS）", "$\\therefore BD=AE=1$，$\\angle CBD=\\angle CAE=180^\\circ-45^\\circ=135^\\circ$（全等三角形的对应边、对应角相等）", "$\\therefore\\angle ABD=\\angle CBD-\\angle ABC=135^\\circ-45^\\circ=90^\\circ$", "$\\therefore AD^2=AB^2+BD^2=4+1^2=5$（勾股定理）"], why: "图形变了，要重新确认全等和直角。这次两个直角都减去公共角 $\\angle ACD$。" },
-    { title: "写出结果", work: ["$AD^2$ 的值是 $13$ 或 $5$。"], why: "两种位置都符合题意，两个答案都要写。" }],
-  crux: 2, end: [5, "$13$ 或 $5$"],
-  pitfalls: ["只按图 2 算出 13，漏掉点 $E$ 在 $BA$ 延长线上的情况，少写一个答案 5。"],
-  summary: "看到“直线上一点”就要分两侧讨论；第 (1) 问的全等和直角换了位置仍然成立，但要重新说明。",
-  figures: [{ svg: "<svg viewBox=\"0 0 460 275\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"31,210 139,210 139,48\" fill=\"#2563eb\" fill-opacity=\"0.13\"/><line x1=\"31\" y1=\"210\" x2=\"193\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"31\" y1=\"210\" x2=\"85\" y2=\"156\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"156\" x2=\"139\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"156\" x2=\"193\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"156\" x2=\"139\" y2=\"48\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"139\" y1=\"48\" x2=\"193\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"139\" y1=\"210\" x2=\"139\" y2=\"48\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"31\" y1=\"210\" x2=\"139\" y2=\"48\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"85\" y1=\"156\" x2=\"85\" y2=\"210\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M92 210L92 203L85 203\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M132 210L132 203L139 203\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"85\" y=\"227\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">M</text><text x=\"23\" y=\"226\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"139\" y=\"227\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"74\" y=\"153\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"201\" y=\"226\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"139\" y=\"41\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"112\" y=\"262\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图甲：E 在 AB 的延长线上</text><polygon points=\"321,130 429,130 429,184\" fill=\"#2563eb\" fill-opacity=\"0.13\"/><line x1=\"267\" y1=\"130\" x2=\"429\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"321\" y1=\"130\" x2=\"375\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"375\" y1=\"76\" x2=\"429\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"375\" y1=\"76\" x2=\"267\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"375\" y1=\"76\" x2=\"429\" y2=\"184\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"429\" y1=\"184\" x2=\"267\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"429\" y1=\"130\" x2=\"429\" y2=\"184\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"321\" y1=\"130\" x2=\"429\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"375\" y1=\"76\" x2=\"375\" y2=\"130\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M368 130L368 123L375 123\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M422 130L422 137L429 137\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"372\" y=\"147\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">M</text><text x=\"316\" y=\"147\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"440\" y=\"134\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"375\" y=\"68\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"259\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"439\" y=\"198\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"345\" y=\"262\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图乙：E 在 BA 的延长线上</text></svg>", caption: "点 E 在直线 AB 上的两种位置", legend: [{ color: "#e11d48", style: "dash", label: "AB 边上的高 CM" }, { color: "#2563eb", style: "dash", label: "要求的 AD" }, { color: "#2563eb", style: "fill", label: "直角三角形 ABD" }] }] }
+    { title: "求 AB 和高 CM", work: ["$\\because\\angle ACB=90^\\circ$，$BC=AC$，$AC^2=2$", "$\\therefore AB^2=AC^2+BC^2=2+2=4$（勾股定理）", "$\\therefore AB=2$", "取 $AB$ 的中点 $M$，连接 $CM$（图甲中绿色虚线），则 $AM=BM=1$。", "$\\because AC=BC$，$M$ 是 $AB$ 的中点", "$\\therefore CM\\perp AB$（等腰三角形三线合一）", "$\\therefore CM^2=AC^2-AM^2=2-1=1$（勾股定理）"], why: "点 $E$ 在直线 $AB$ 上，$CE$ 的长已知，作出点 $C$ 到 $AB$ 的垂线段，就能用勾股定理求点 $E$ 的位置。" },
+    { title: "求 ME，确定 E 和 D 的位置", work: ["$\\because CE^2=CD^2=5$，$\\angle CME=90^\\circ$", "$\\therefore ME^2=CE^2-CM^2=5-1=4$（勾股定理）", "$\\therefore ME=2$，比 $AM=BM=1$ 长，所以点 $E$ 在线段 $AB$ 的外面，点 $E$ 有两种位置。", "点 $E$ 在 $AB$ 的延长线上：$AE=ME+AM=2+1=3$，$BE=ME-BM=2-1=1$。", "点 $E$ 在 $BA$ 的延长线上：$AE=ME-AM=2-1=1$，$BE=ME+BM=2+1=3$。", "点 $D$ 可以在直线 $CE$ 的任意一侧，所以一共有 4 种图形（图甲、图乙、图丙、图丁）。"], why: "题目说“直线 $AB$ 上一点”，又没有说点 $D$ 在哪一侧，两处都要分情况。" },
+    { title: "图甲：E 在 AB 的延长线上，D 在 AB 上方", work: ["这就是第 (1)、(2) 问的图形，$\\triangle ACE\\cong\\triangle BCD$，$\\angle ABD=90^\\circ$。", "$\\therefore BD=AE=3$（全等三角形的对应边相等）", "$\\therefore AD^2=AB^2+BD^2=4+3^2=13$（勾股定理）"], why: "$AD$ 是直角三角形 $ABD$ 的斜边，两条直角边 $AB$、$BD$ 都知道。" },
+    { title: "图乙：E 在 AB 的延长线上，D 在 AB 下方", work: ["$\\because\\angle ACD=\\angle ACB-\\angle BCD=90^\\circ-\\angle BCD$，$\\angle BCE=\\angle DCE-\\angle BCD=90^\\circ-\\angle BCD$", "$\\therefore\\angle ACD=\\angle BCE$", "又 $\\because AC=BC$，$CD=CE$", "$\\therefore\\triangle ACD\\cong\\triangle BCE$（SAS）", "$\\therefore AD=BE=1$（全等三角形的对应边相等）", "$\\therefore AD^2=1^2=1$"], why: "$AC=BC$、$CD=CE$ 仍然成立，这次 $AD$ 所在的 $\\triangle ACD$ 和 $\\triangle BCE$ 全等，可以直接求 $AD$。" },
+    { title: "图丙：E 在 BA 的延长线上，D 在 AB 下方", work: ["$\\because\\angle ACE=\\angle DCE-\\angle ACD=90^\\circ-\\angle ACD$，$\\angle BCD=\\angle ACB-\\angle ACD=90^\\circ-\\angle ACD$", "$\\therefore\\angle ACE=\\angle BCD$", "又 $\\because AC=BC$，$CE=CD$", "$\\therefore\\triangle ACE\\cong\\triangle BCD$（SAS）", "$\\therefore BD=AE=1$，$\\angle CBD=\\angle CAE$（全等三角形的对应边、对应角相等）", "$\\because\\angle CAB=\\angle ABC=45^\\circ$（等腰直角三角形的底角是 $45^\\circ$）", "$\\therefore\\angle CAE=180^\\circ-45^\\circ=135^\\circ$（平角的定义）", "$\\therefore\\angle ABD=\\angle CBD-\\angle ABC=135^\\circ-45^\\circ=90^\\circ$", "$\\therefore AD^2=AB^2+BD^2=4+1^2=5$（勾股定理）"], why: "和图甲一样，证出 $\\angle ABD=90^\\circ$，再用勾股定理。图形变了，全等和直角要重新说明。" },
+    { title: "图丁：E 在 BA 的延长线上，D 在 AB 上方", work: ["$\\because\\angle ACD=\\angle DCE+\\angle ACE=90^\\circ+\\angle ACE$，$\\angle BCE=\\angle ACB+\\angle ACE=90^\\circ+\\angle ACE$", "$\\therefore\\angle ACD=\\angle BCE$", "又 $\\because AC=BC$，$CD=CE$", "$\\therefore\\triangle ACD\\cong\\triangle BCE$（SAS）", "$\\therefore AD=BE=3$（全等三角形的对应边相等）", "$\\therefore AD^2=3^2=9$"], why: "和图乙一样，$AD$ 可以直接换成 $BE$。" },
+    { title: "写出结果", work: ["$AD^2$ 的值是 $13$ 或 $9$ 或 $5$ 或 $1$。"], why: "4 种图形都符合题目的文字条件，4 个值都要写。" }],
+  crux: 2, end: [7, "$13$ 或 $9$ 或 $5$ 或 $1$"],
+  pitfalls: ["只按图 2 算出 13，漏掉点 $E$ 在 $BA$ 延长线上的情况。", "只想到点 $E$ 有两种位置，没想到点 $D$ 也有两种位置，只写出 13 和 5，漏掉 9 和 1。"],
+  summary: "条件里只说“在直线上”“以某条线段为腰作三角形”，没有说在哪一侧，就要把每一侧都画出来分别计算。",
+  stemIssue: "题目没有写明点 $D$ 在直线 $CE$ 的哪一侧，图 2 只画出了其中一种。按文字条件两侧都能作，所以有 4 个值；如果点 $D$ 只取图甲、图丙这样能使 $\\triangle ACE\\cong\\triangle BCD$ 的位置，就只有 13 和 5。",
+  figures: [{ svg: "<svg viewBox=\"0 0 460 474\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"35,190 89,136 197,190\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"143,190 89,136 143,28\" fill=\"#2563eb\" fill-opacity=\"0.15\"/><line x1=\"35\" y1=\"190\" x2=\"197\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"35\" y1=\"190\" x2=\"89\" y2=\"136\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"89\" y1=\"136\" x2=\"143\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"89\" y1=\"136\" x2=\"197\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"89\" y1=\"136\" x2=\"143\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"28\" x2=\"197\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"190\" x2=\"143\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M136 190L136 183L143 183\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"89\" y1=\"136\" x2=\"89\" y2=\"190\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M95 190L95 184L89 184\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"89\" y=\"207\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16a34a\">M</text><path d=\"M96.2 139.6L99.7 132.4L92.6 128.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"35\" y1=\"190\" x2=\"143\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"27\" y=\"206\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"143\" y=\"207\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"79\" y=\"168\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"205\" y=\"206\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"143\" y=\"21\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"116\" y=\"228\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图甲：AD²＝13</text><polygon points=\"363,130 309,76 417,130\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"255,130 309,76 255,184\" fill=\"#2563eb\" fill-opacity=\"0.15\"/><line x1=\"255\" y1=\"130\" x2=\"417\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"130\" x2=\"309\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"309\" y1=\"76\" x2=\"363\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"309\" y1=\"76\" x2=\"417\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"309\" y1=\"76\" x2=\"255\" y2=\"184\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"184\" x2=\"417\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M316.2 79.6L312.6 86.7L305.4 83.2\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"255\" y1=\"130\" x2=\"255\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"245\" y=\"134\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"375\" y=\"126\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"309\" y=\"69\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"426\" y=\"144\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"246\" y=\"198\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"336\" y=\"228\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图乙：AD²＝1</text><polygon points=\"89,365 143,311 35,365\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"197,365 143,311 197,419\" fill=\"#2563eb\" fill-opacity=\"0.15\"/><line x1=\"35\" y1=\"365\" x2=\"197\" y2=\"365\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"89\" y1=\"365\" x2=\"143\" y2=\"311\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"311\" x2=\"197\" y2=\"365\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"311\" x2=\"35\" y2=\"365\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"311\" x2=\"197\" y2=\"419\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"197\" y1=\"419\" x2=\"35\" y2=\"365\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"197\" y1=\"365\" x2=\"197\" y2=\"419\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M190 365L190 372L197 372\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M135.8 314.6L139.4 321.7L146.6 318.2\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"89\" y1=\"365\" x2=\"197\" y2=\"419\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"77\" y=\"361\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"208\" y=\"369\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"143\" y=\"303\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"26\" y=\"379\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"207\" y=\"433\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"116\" y=\"463\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图丙：AD²＝5</text><polygon points=\"417,425 363,371 255,425\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"309,425 363,371 309,263\" fill=\"#2563eb\" fill-opacity=\"0.15\"/><line x1=\"255\" y1=\"425\" x2=\"417\" y2=\"425\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"309\" y1=\"425\" x2=\"363\" y2=\"371\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"363\" y1=\"371\" x2=\"417\" y2=\"425\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"363\" y1=\"371\" x2=\"255\" y2=\"425\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"363\" y1=\"371\" x2=\"309\" y2=\"263\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"309\" y1=\"263\" x2=\"255\" y2=\"425\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M355.8 374.6L352.3 367.4L359.4 363.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"309\" y1=\"425\" x2=\"309\" y2=\"263\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"312\" y=\"442\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"425\" y=\"441\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"372\" y=\"365\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"247\" y=\"441\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"309\" y=\"256\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"336\" y=\"463\" font-family=\"Times New Roman, SimSun, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图丁：AD²＝9</text></svg>", caption: "点 E 有两种位置，每种位置对应两个点 D", legend: [{ color: "#2563eb", style: "dash", label: "要求的 AD" }, { color: "#e11d48", style: "fill", label: "全等的一对三角形中含点 E 的一个" }, { color: "#2563eb", style: "fill", label: "全等的一对三角形中含点 D 的一个" }, { color: "#16a34a", style: "dash", label: "AB 边上的高 CM" }] }] }
 } };

@@ -3,7 +3,7 @@
 "1": { answer: "A",
   keys: [
     { q: "益实一斗（增加1斗）记为 +1", m: "“增加”用“$+$”号表示，后面的数字是增加的斗数。", at: [[1, "增加 1 斗记为 $+1$"]] },
-    { q: "损实七斗（减少7斗）", m: "“减少”和“增加”意义相反，要用“$-$”号；数字写减少的斗数 7。", at: [[1, "减少 7 斗记为 $-7$"]] }],
+    { q: "损实七斗（减少7斗）", m: "“减少”和“增加”意义相反，要用“$-$”号；数字写减少的斗数 7。", at: [[1, "所以“减少”用“$-$”号"]] }],
   knowledge: [{ name: "用正负数表示相反意义的量", content: "“增加”和“减少”、“收入”和“支出”都是意义相反的量。规定其中一个用正数表示，另一个就用负数表示。" }],
   idea: "先由“增加记为正”定出“减少”用什么符号，再看减少了几斗。",
   steps: [
@@ -41,7 +41,7 @@
   idea: "先确定 $a$，再数小数点移了几位，得到 10 的指数。",
   steps: [
     { title: "确定 $a$", work: ["$a$ 要大于或等于 1、小于 10，所以小数点放在 7 和 2 之间。", "$a=7.2$"], why: "科学记数法对 $a$ 的大小有规定，先把 $a$ 定下来，才知道小数点移到哪里。" },
-    { title: "数小数点移动的位数", work: ["从 $0.000072$ 到 $7.2$，小数点向右移了 5 位", "所以 10 的指数是 $-5$（原数小于 1，指数是负数）", "$0.000072=7.2\\times10^{-5}$"], why: "小数点右移 5 位，数变大了 $10^5$ 倍，所以要乘 $10^{-5}$ 才等于原数。" }],
+    { title: "数小数点移动的位数", work: ["从 $0.000072$ 到 $7.2$，小数点向右移了 5 位", "所以 10 的指数是 $-5$（原数小于 1，指数是负数）", "$0.000072=7.2\\times10^{-5}$"], why: "小数点右移 5 位，得到的 $7.2$ 是原数的 $10^5$ 倍，所以 $7.2$ 要乘 $10^{-5}$ 才等于原数。" }],
   crux: 2, end: [2, "$0.000072=7.2\\times10^{-5}$"],
   options: [
     { key: "A", correct: false, reason: "$7.2\\times10^{-6}=0.0000072$，多移了一位，比原数小。" },
@@ -72,12 +72,12 @@
 
 "5": { answer: "A",
   keys: [
-    { q: "适合普查", m: "普查要把每一个对象都查到。对象少、查的时候不会弄坏东西，才适合普查。", at: [[1, "只有 A 的对象少，而且检查视力不会弄坏东西，适合普查。"]] }],
+    { q: "适合普查", m: "普查要把每一个对象都查到。对象少、查的时候不会弄坏东西，才适合普查。", at: [[1, "对象少，而且检查视力不会弄坏东西"]] }],
   knowledge: [{ name: "普查和抽样调查", content: "普查是对全部对象进行调查，适合对象少、容易查、结果要求准确的情况。对象太多，或者调查会损坏物品时，用抽样调查，只查其中一部分。" }],
   idea: "对每一项问两个问题：对象多不多？查的时候会不会把东西弄坏？",
   steps: [
     { title: "用两个问题逐项判断", work: ["B 和 D 的对象太多，不能一个一个全查到，适合抽样调查。", "C 要把灯用坏才能知道寿命，适合抽样调查。", "只有 A 的对象少，而且检查视力不会弄坏东西，适合普查。"], why: "普查要一个不漏，对象太多或者会弄坏东西时就做不到。" }],
-  end: [1, "A"],
+  end: [1, "适合普查"],
   options: [
     { key: "A", correct: true, reason: "一个班只有几十人，每位同学都能查到。" },
     { key: "B", correct: false, reason: "河里的鱼数量很多，不可能一条一条全部捞出来查。" },
@@ -90,7 +90,7 @@
   keys: [
     { q: "a² + a²", src: "选项 A", m: "中间是加号，这是合并同类项，指数不变。", at: [["A", "$a^2+a^2=2a^2$"]] },
     { q: "(-a²)⁵", src: "选项 B", m: "括号里有负号，5 个负数相乘，结果是负数。", at: [["B", "$(-a^2)^5=-a^{10}$"]] },
-    { q: "a³b³ = (ab)³", src: "选项 C", m: "$a$ 和 $b$ 的指数都是 3，可以把积的乘方倒过来用。", at: [[1, "$a^3b^3=(ab)^3$"]] },
+    { q: "a³b³ = (ab)³", src: "选项 C", m: "$a$ 和 $b$ 的指数都是 3，可以把积的乘方倒过来用。", at: [[1, "$(ab)^3=a^3b^3$"]] },
     { q: "a³·a²", src: "选项 D", m: "中间是乘号，底数都是 $a$，指数要相加。", at: [["D", "$a^3\\cdot a^2=a^{3+2}=a^5$"]] }],
   knowledge: [
     { name: "合并同类项", content: "把系数相加，字母和字母的指数都不变。遇到同类项相加减时用。" },
@@ -174,7 +174,7 @@
 
 "10": { answer: "D",
   keys: [
-    { q: "由黑色和白色的小圆点按一定的规律排列", m: "黑点和白点合起来正好排成长方形，黑点数等于总点数减白点数。", at: [[3, "黑点：$209-45=164$（个）"]] },
+    { q: "由黑色和白色的小圆点按一定的规律排列", m: "黑点和白点合起来正好排成长方形，黑点数等于总点数减白点数。", at: [[1, "合在一起是长方形"], [3, "总点数：$11\\times19=209$（个）"]] },
     { q: "图形②中有 8 个黑色小圆点，图形③中有 17 个黑色小圆点", m: "可以用来检验找到的规律对不对。", at: [[2, "图形③：黑点 $20-3=17$（个），和题目相同"]] },
     { goal: true, q: "图形⑩中黑色小圆点的个数", m: "把规律里的序号换成 10。" }],
   knowledge: [{ name: "找图形规律", content: "把每个图形的数量和图形的序号对应起来，写出含序号 $n$ 的式子，再把要求的序号代入。" }],
@@ -196,12 +196,12 @@
 "11": { answer: "48.5",
   keys: [
     { q: "30′", m: "“′”读作“分”，60′ 等于 1°，所以分换成度要除以 60。", at: [[1, "$30\\div60=0.5$"]] },
-    { q: "48°", m: "48 已经是度，不用换，最后和换好的部分相加。", at: [[1, "$48^\\circ+0.5^\\circ=48.5^\\circ$"]] }],
+    { q: "48°", m: "48 已经是度，不用换，最后和换好的部分相加。", at: [[1, "$48^\\circ30'=48^\\circ+0.5^\\circ$"]] }],
   knowledge: [{ name: "度和分的换算", content: "$1^\\circ=60'$。分换成度，除以 60；度换成分，乘 60。" }],
   idea: "48° 不动，只把 30′ 换成度，再加起来。",
   steps: [
-    { title: "把 30′ 换成度，再相加", work: ["$30\\div60=0.5$，所以 $30'=0.5^\\circ$（$60'=1^\\circ$）", "$48^\\circ+0.5^\\circ=48.5^\\circ$"], why: "要写成只用度作单位，就要把“分”换成“度”。" }],
-  end: [1, "$48^\\circ+0.5^\\circ=48.5^\\circ$"],
+    { title: "把 30′ 换成度，再相加", work: ["$30\\div60=0.5$，所以 $30'=0.5^\\circ$（$60'=1^\\circ$）", "$48^\\circ30'=48^\\circ+0.5^\\circ$", "$=48.5^\\circ$"], why: "要写成只用度作单位，就要把“分”换成“度”。" }],
+  end: [1, "$=48.5^\\circ$"],
   pitfalls: ["写成 48.3 或 48.30。度和分之间是 60 进制，不能把 30 直接放到小数点后面。"],
   summary: "分换成度除以 60，换好后和原来的度数相加。" },
 
@@ -219,16 +219,16 @@
 "13": { answer: "$\\dfrac{1}{2026}$",
   keys: [
     { q: "同类项", m: "两个单项式里 $a$ 的指数相同，$b$ 的指数也相同。", at: [[1, "$\\because$ 两个单项式是同类项（已知）"]] },
-    { q: "9baᵐ⁺ⁿ", m: "$b$ 的右上角没有写指数，指数是 1；$a$ 的指数是 $m+n$。", at: [[1, "$\\therefore n+2=1$（$b$ 的指数相同，$9ba^{m+n}$ 中 $b$ 的指数是 1）"], [2, "$\\because m+n=2025$（$a$ 的指数相同）"]] },
-    { q: "-3a²⁰²⁵bⁿ⁺²", m: "$a$ 的指数是 2025，$b$ 的指数是 $n+2$。", at: [[1, "$\\therefore n+2=1$（$b$ 的指数相同，$9ba^{m+n}$ 中 $b$ 的指数是 1）"], [2, "$\\because m+n=2025$（$a$ 的指数相同）"]] },
+    { q: "9baᵐ⁺ⁿ", m: "$b$ 的右上角没有写指数，指数是 1；$a$ 的指数是 $m+n$。", at: [[1, "$9ba^{m+n}$ 中 $b$ 的指数是 1"], [2, "$9ba^{m+n}$ 中 $a$ 的指数是 $m+n$"]] },
+    { q: "-3a²⁰²⁵bⁿ⁺²", m: "$a$ 的指数是 2025，$b$ 的指数是 $n+2$。", at: [[1, "$-3a^{2025}b^{n+2}$ 中 $b$ 的指数是 $n+2$"], [2, "$-3a^{2025}b^{n+2}$ 中 $a$ 的指数是 2025"]] },
     { goal: true, q: "mⁿ", m: "$n$ 是负数，要用负整数指数幂来算。" }],
   knowledge: [
     { name: "同类项", content: "所含字母相同，并且相同字母的指数也相同的项，叫做同类项。和系数、字母的先后顺序无关。" },
     { name: "负整数指数幂", content: "$a^{-p}=\\dfrac{1}{a^p}$（$a\\ne0$，$p$ 是正整数）。指数是负数时用。" }],
   idea: "先由 $b$ 的指数相同求 $n$，再由 $a$ 的指数相同求 $m$，最后算 $m^n$。",
   steps: [
-    { title: "由 $b$ 的指数求 $n$", work: ["$\\because$ 两个单项式是同类项（已知）", "$\\therefore n+2=1$（$b$ 的指数相同，$9ba^{m+n}$ 中 $b$ 的指数是 1）", "移项，得 $n=1-2$", "$n=-1$"], why: "$b$ 的指数里只有 $n$ 一个字母，先求 $n$ 最方便。" },
-    { title: "由 $a$ 的指数求 $m$", work: ["$\\because m+n=2025$（$a$ 的指数相同）", "把 $n=-1$ 代入，得 $m-1=2025$", "移项，得 $m=2025+1$", "$m=2026$"], why: "$n$ 已经求出来了，代入后只剩 $m$ 一个未知数。" },
+    { title: "由 $b$ 的指数求 $n$", work: ["$\\because$ 两个单项式是同类项（已知）", "$-3a^{2025}b^{n+2}$ 中 $b$ 的指数是 $n+2$，$9ba^{m+n}$ 中 $b$ 的指数是 1", "$\\therefore n+2=1$（同类项中相同字母的指数相同）", "移项，得 $n=1-2$", "$n=-1$"], why: "$b$ 的指数里只有 $n$ 一个字母，先求 $n$ 最方便。" },
+    { title: "由 $a$ 的指数求 $m$", work: ["$-3a^{2025}b^{n+2}$ 中 $a$ 的指数是 2025，$9ba^{m+n}$ 中 $a$ 的指数是 $m+n$", "$\\therefore m+n=2025$（同类项中相同字母的指数相同）", "把 $n=-1$ 代入，得 $m-1=2025$", "移项，得 $m=2025+1$", "$m=2026$"], why: "$n$ 已经求出来了，代入后只剩 $m$ 一个未知数。" },
     { title: "算 $m^n$", work: ["$m^n=2026^{-1}=\\dfrac{1}{2026}$（$a^{-p}=\\dfrac{1}{a^p}$）"], why: "指数是 $-1$，就是取底数 2026 的倒数。" }],
   crux: 1, end: [3, "$m^n=2026^{-1}=\\dfrac{1}{2026}$"],
   pitfalls: ["以为 $b$ 没写指数就是 0，得到 $n=-2$。字母没写指数时，指数是 1。", "把 $2026^{-1}$ 算成 $-2026$。负指数表示取倒数，不是变成负数。"],
@@ -374,14 +374,14 @@
 
 "22": { answer: "(1) 选择方案二更省钱（方案一 1120 元，方案二 1116 元）；(2) 2 班有 36 人",
   keys: [
-    { q: "八折优惠", src: "题图表格的方案一", m: "每个人都付票价的 80%，也就是乘 0.8。", at: [[1, "方案一：$40\\times0.8\\times35=1120$（元）"], [3, "方案一付 $40\\times0.8y=32y$（元）"]] },
-    { q: "4人免票，其他人九折优惠", src: "题图表格的方案二", m: "付钱的人数是总人数减 4，每人付票价的 90%，也就是乘 0.9。", at: [[1, "方案二：付钱的有 $35-4=31$（人），$40\\times0.9\\times31=1116$（元）"], [3, "方案二付 $40\\times0.9(y-4)=36(y-4)$（元）"]] },
-    { q: "1 班有 35 名学生", m: "人数知道了，两种方案都能直接算出钱数，再比较。", at: [[1, "方案一：$40\\times0.8\\times35=1120$（元）"]] },
+    { q: "八折优惠", src: "题图表格的方案一", m: "每个人都付票价的 80%，也就是乘 0.8。", at: [[1, "方案一：每人付 $40\\times0.8=32$（元）"], [3, "方案一付 $40\\times0.8y=32y$（元）"]] },
+    { q: "4人免票，其他人九折优惠", src: "题图表格的方案二", m: "付钱的人数是总人数减 4，每人付票价的 90%，也就是乘 0.9。", at: [[1, "方案二：每人付 $40\\times0.9=36$（元）"], [1, "4 人免票，付钱的有 $35-4=31$（人）"], [3, "方案二付 $40\\times0.9(y-4)=36(y-4)$（元）"]] },
+    { q: "1 班有 35 名学生", m: "人数知道了，两种方案都能直接算出钱数，再比较。", at: [[1, "35 人共付 $32\\times35=1120$（元）"]] },
     { q: "无论选择哪种方案付的钱是一样多", m: "这是等量关系：方案一的钱数等于方案二的钱数。", at: [[3, "$32y=36(y-4)$（两种方案付的钱一样多）"]] }],
   knowledge: [{ name: "打折问题", content: "打几折，就是按原价的十分之几付钱。八折乘 0.8，九折乘 0.9。总价等于每人付的钱乘付钱的人数。" }],
   idea: "第 (1) 问分别算出两种方案的钱数，再比较。第 (2) 问设人数，让两种方案的钱数相等，列方程。",
   steps: [
-    { title: "(1) 算出两种方案的钱数", work: ["方案一：$40\\times0.8\\times35=1120$（元）", "方案二：付钱的有 $35-4=31$（人），$40\\times0.9\\times31=1116$（元）"], why: "要知道哪个省钱，就把两种方案各要多少钱算出来。" },
+    { title: "(1) 算出两种方案的钱数", work: ["方案一：每人付 $40\\times0.8=32$（元）", "35 人共付 $32\\times35=1120$（元）", "方案二：每人付 $40\\times0.9=36$（元）", "4 人免票，付钱的有 $35-4=31$（人）", "31 人共付 $36\\times31=1116$（元）"], why: "要知道哪个省钱，就把两种方案各要多少钱算出来。" },
     { title: "(1) 比较", work: ["$\\because 1116<1120$", "$\\therefore$ 选择方案二更省钱"], why: "钱数少的方案更省钱。" },
     { title: "(2) 设人数，列方程", work: ["设 2 班有 $y$ 人", "方案一付 $40\\times0.8y=32y$（元）", "方案二付 $40\\times0.9(y-4)=36(y-4)$（元）", "$32y=36(y-4)$（两种方案付的钱一样多）"], why: "“一样多”就是相等，把两种方案的钱数都用 $y$ 表示，中间写等号。" },
     { title: "(2) 解方程", work: ["去括号，得 $32y=36y-144$", "移项，得 $32y-36y=-144$", "合并同类项，得 $-4y=-144$", "系数化为 1，得 $y=36$（两边都除以 $-4$）", "$36>30$，符合“30 人以上”", "答：2 班有 36 人。"], why: "求出人数以后，要看是不是超过 30 人，因为超过 30 人才能买团体票。" }],
@@ -392,7 +392,7 @@
 
 "23": { answer: "(1) $m=4$；(2) $n=35$，条形统计图补上“1 部”14 人、“2 部”6 人（见图解）；(3) $90$；(4) 大约 160 人",
   keys: [
-    { q: "“4 部”的长方形高 8", src: "题图的条形统计图", m: "读完 4 部的有 8 人，和表格里数出的 4 的个数比较，就能知道 $m$。", at: [[1, "条形统计图中“4 部”有 8 人，表格里还差 $8-7=1$（个）"], [4, "$800\\times\\dfrac{8}{40}=160$（人）"]] },
+    { q: "“4 部”的长方形高 8", src: "题图的条形统计图", m: "读完 4 部的有 8 人，和表格里数出的 4 的个数比较，就能知道 $m$。", at: [[1, "条形统计图中“4 部”有 8 人，表格里还差 $8-7=1$（个）"], [4, "读完 4 部的人占调查人数的 $\\dfrac{8}{40}$"]] },
     { q: "表格 4 行，每行 10 个数", src: "题图的数据表", m: "每个数代表一名学生，由此知道一共调查了多少人。", at: [[1, "调查的总人数是 $4\\times10=40$（人）"]] },
     { q: "“3 部”所在扇形的圆心角", m: "整个圆是 $360^\\circ$，用 $360^\\circ$ 乘读完 3 部的人所占的比例。", at: [[3, "$360^\\circ\\times\\dfrac{10}{40}=90^\\circ$"]] },
     { q: "七年级学生共有 800 人", m: "用调查中读完 4 部的人所占的比例，去乘 800。", at: [[4, "$800\\times\\dfrac{8}{40}=160$（人）"]] }],
@@ -405,7 +405,7 @@
     { title: "(2) 求 $n$，补全条形统计图", work: ["表格四行中 1 的个数依次是 2、3、3、6，读完 1 部的有 $2+3+3+6=14$（人）", "表格四行中 2 的个数依次是 2、3、1、0，读完 2 部的有 $2+3+1+0=6$（人）", "$14\\div40\\times100\\%=35\\%$，所以 $n=35$", "补图：“1 部”的长方形画到 14，“2 部”的长方形画到 6（图解中的红色长方形）"], why: "扇形统计图中“1 部”写着 $n\\%$，所以用读完 1 部的人数除以总人数。" },
     { title: "(3) 求“3 部”的圆心角", work: ["条形统计图中“3 部”有 10 人", "$360^\\circ\\times\\dfrac{10}{40}=90^\\circ$"], why: "圆心角占 $360^\\circ$ 的几分之几，和这部分人占总人数的几分之几相同。" },
     { title: "(4) 估计读完 4 部的人数", work: ["读完 4 部的人占调查人数的 $\\dfrac{8}{40}$", "$800\\times\\dfrac{8}{40}=160$（人）", "答：七年级大约有 160 人读完 4 部必读名著。"], why: "没有调查全部 800 人，所以用 40 人中的比例来估计。" }],
-  crux: 1, end: [4, "$800\\times\\dfrac{8}{40}=160$（人）"],
+  crux: 1, end: [4, "七年级大约有 160 人读完 4 部必读名著"],
   check: "把五种情况的人数加起来：$2+14+6+10+8=40$（人），正好等于调查的总人数，说明没有数漏。",
   figures: [{ svg: "<svg viewBox=\"0 0 420 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"188\" x2=\"365\" y2=\"188\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"192.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">2</text><line x1=\"45\" y1=\"166\" x2=\"365\" y2=\"166\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"170.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">4</text><line x1=\"45\" y1=\"144\" x2=\"365\" y2=\"144\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"148.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">6</text><line x1=\"45\" y1=\"122\" x2=\"365\" y2=\"122\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"126.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">8</text><line x1=\"45\" y1=\"100\" x2=\"365\" y2=\"100\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"104.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">10</text><line x1=\"45\" y1=\"78\" x2=\"365\" y2=\"78\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"82.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">12</text><line x1=\"45\" y1=\"56\" x2=\"365\" y2=\"56\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"60.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">14</text><line x1=\"45\" y1=\"34\" x2=\"365\" y2=\"34\" stroke=\"#9ca3af\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"38.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">16</text><text x=\"32\" y=\"214.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">0</text><rect x=\"58\" y=\"188\" width=\"34\" height=\"22\" fill=\"#9ca3af\" fill-opacity=\"0.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"75\" y=\"182.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2</text><text x=\"75\" y=\"229.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">0部</text><rect x=\"120\" y=\"56\" width=\"34\" height=\"154\" fill=\"#e11d48\" fill-opacity=\"0.18\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"137\" y=\"50.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">14</text><text x=\"137\" y=\"229.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">1部</text><rect x=\"182\" y=\"144\" width=\"34\" height=\"66\" fill=\"#e11d48\" fill-opacity=\"0.18\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"199\" y=\"138.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">6</text><text x=\"199\" y=\"229.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2部</text><rect x=\"244\" y=\"100\" width=\"34\" height=\"110\" fill=\"#9ca3af\" fill-opacity=\"0.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"261\" y=\"94.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">10</text><text x=\"261\" y=\"229.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">3部</text><rect x=\"306\" y=\"122\" width=\"34\" height=\"88\" fill=\"#9ca3af\" fill-opacity=\"0.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"323\" y=\"116.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">8</text><text x=\"323\" y=\"229.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">4部</text><line x1=\"45\" y1=\"210\" x2=\"385\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"210\" x2=\"45\" y2=\"16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M385 206 L393 210 L385 214 Z\" fill=\"#1f2937\"/><path d=\"M41 18 L45 9 L49 18 Z\" fill=\"#1f2937\"/><text x=\"68\" y=\"18.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">人数</text><text x=\"392\" y=\"230.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#1f2937\">数量</text></svg>", caption: "补全后的条形统计图", legend: [{ color: "#e11d48", style: "fill", label: "补上的长方形：1 部 14 人，2 部 6 人" }, { color: "#9ca3af", style: "fill", label: "原图已有的长方形" }] }],
   pitfalls: ["数表格时漏数或重复数。一行一行地数，数完把五个人数加起来，看是不是 40。", "$n$ 写成 $35\\%$。扇形统计图里已经有百分号，$n$ 只填 35。"],
@@ -436,7 +436,7 @@
     { svg: "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 140 L141 140 A34 34 0 0 1 166.2 107.2 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M141 140 A34 34 0 0 1 166.2 107.2\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L166.2 107.2 A34 34 0 0 1 204.4 123 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M166.2 107.2 A34 34 0 0 1 204.4 123\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L250.3 119.8 A78 78 0 0 1 253 140 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M250.3 119.8 A78 78 0 0 1 253 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"133.7\" y=\"112.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#e11d48\">75°</text><text x=\"194.9\" y=\"96.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#e11d48\">75°</text><text x=\"288\" y=\"133.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">15°</text><line x1=\"30\" y1=\"140\" x2=\"370\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"322.2\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"55\" x2=\"322.2\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"149.1\" y2=\"43.4\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"140\" x2=\"271.6\" y2=\"114.1\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"149.1\" y1=\"43.4\" x2=\"271.6\" y2=\"114.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 140 L313.2 131 L322.2 131\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M172.7 131.3 L181.4 129 L183.7 137.7\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"145.2\" y=\"34.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"290.1\" y=\"109.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"55.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"175\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 1：(2) ① $OA$ 平分 $\\angle MOD$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle MOA=\\angle AOD=75^\\circ$" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC=15^\\circ$" }] },
     { svg: "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 140 L147.8 127.3 A30 30 0 0 1 201 125 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M147.8 127.3 A30 30 0 0 1 201 125\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L196.1 94.7 A50 50 0 0 1 225 140 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M196.1 94.7 A50 50 0 0 1 225 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M175 140 L206.3 72.9 A74 74 0 0 1 239.1 103 Z\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><path d=\"M206.3 72.9 A74 74 0 0 1 239.1 103\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"140\" x2=\"370\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"322.2\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"55\" x2=\"322.2\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"84.4\" y2=\"97.7\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"140\" x2=\"217.3\" y2=\"49.4\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"84.4\" y1=\"97.7\" x2=\"217.3\" y2=\"49.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 140 L313.2 131 L322.2 131\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M166.8 136.2 L170.6 128 L178.8 131.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"70.8\" y=\"96.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"223.6\" y=\"41.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"55.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"175\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 2：(2) ② 情况一，$\\angle BOD\\le90^\\circ$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle AOD$" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC$" }, { color: "#16a34a", style: "fill", label: "$\\angle BOD$" }] },
     { svg: "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 125 L199.2 111 A28 28 0 0 1 158.9 147.9 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M199.2 111 A28 28 0 0 1 158.9 147.9\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 125 L137.3 98.6 A46 46 0 0 1 221 125 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M137.3 98.6 A46 46 0 0 1 221 125\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M175 125 L120.9 87.1 A66 66 0 0 1 232.2 92 Z\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><path d=\"M120.9 87.1 A66 66 0 0 1 232.2 92\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"125\" x2=\"370\" y2=\"125\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"125\" x2=\"322.2\" y2=\"40\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"40\" x2=\"322.2\" y2=\"125\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"125\" x2=\"117.6\" y2=\"206.9\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"125\" x2=\"93.1\" y2=\"67.6\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"117.6\" y1=\"206.9\" x2=\"93.1\" y2=\"67.6\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 125 L313.2 116 L322.2 116\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M169.8 132.4 L162.5 127.2 L167.6 119.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"109\" y=\"224.6\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"80.8\" y=\"64.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"40.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"179\" y=\"174.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"130.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"130.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 3：(2) ② 情况二，$\\angle BOD>90^\\circ$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle AOD$（不经过 $OB$ 的那一侧）" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC$" }, { color: "#16a34a", style: "fill", label: "$\\angle BOD$" }] }],
-  pitfalls: ["② 只照着图 3 写出 $\\angle AOD-\\angle BOC=60^\\circ$，漏掉 $OA$ 转到直线 $MN$ 下方的情况。", "情况二还写 $\\angle AOD=90^\\circ+\\angle BOD$，得到超过 $180^\\circ$ 的角。这时要用 $360^\\circ$ 减。"],
+  pitfalls: ["② 只照着图 3 写出 $\\angle AOD-\\angle BOC=60^\\circ$，漏掉 $OA$ 转到直线 $MN$ 下方的情况。", "情况二还写 $\\angle AOD=90^\\circ+\\angle BOD$，得到的度数超过 $180^\\circ$。这时 $\\angle AOD$ 要用 $360^\\circ$ 减去 $90^\\circ+\\angle BOD$。"],
   summary: "旋转中两个角都在变时，把两个角都用同一个角表示，再相加或相减消掉它；转一周的题要检查角会不会超过 $180^\\circ$。" },
 
 "25": { answer: "(1) 是；(2) $t=3$ 或 $t=4.5$ 或 $t=6$；(3) 点 $C$ 是线段 $BM$ 的“二倍点”，理由见步骤",

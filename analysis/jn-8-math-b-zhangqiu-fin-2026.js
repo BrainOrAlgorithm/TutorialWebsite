@@ -17,18 +17,18 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   answer: "C",
   knowledge: [
     { name: "轴对称图形", content: "沿一条直线对折，直线两旁的部分能完全重合的图形。判断时先找这条折痕（对称轴）。" },
-    { name: "中心对称图形", content: "绕一个点旋转 $180^\\circ$ 后，能与原来的图形完全重合的图形。判断时想象把图倒过来看，样子变不变。" }],
+    { name: "中心对称图形", content: "绕一个点旋转 $180^\\circ$ 后，能与原来的图形完全重合的图形。判断时想象把试卷转半圈再看，图的样子变不变。" }],
   keys: [
     { q: "既是轴对称图形又是中心对称图形", m: "两个条件要同时满足，少一个都不行。", at: [[2, "两条都满足"]] },
     { goal: true, q: "下面图标", m: "对四个图标各做两次检查：能不能对折重合，倒过来样子变不变。" }],
   idea: "先用“对折”检查一遍，留下轴对称图形；再把留下的图标倒过来看，样子不变的才是答案。",
   steps: [
     { title: "用对折检查", work: ["A、B 找不到能使两旁重合的折痕，不是轴对称图形。", "C、D 沿正中间的竖直线对折，左右两旁能重合，是轴对称图形。"], why: "先查轴对称，能一次去掉两个图标。" },
-    { title: "把 C、D 旋转 $180^\\circ$ 再检查", work: ["C 旋转 $180^\\circ$ 后，十字和四周的弧线都与原图重合，是中心对称图形。", "D 旋转 $180^\\circ$ 后，喷泉的水柱朝下，与原图不重合，不是中心对称图形。", "两条都满足的只有 C。"], why: "旋转 $180^\\circ$ 就是把图上下倒过来，看上面和下面是不是一样。" }],
+    { title: "把 C、D 旋转 $180^\\circ$ 再检查", work: ["C 旋转 $180^\\circ$ 后，十字和四周的弧线都与原图重合，是中心对称图形。", "D 旋转 $180^\\circ$ 后，喷泉的水柱朝下，与原图不重合，不是中心对称图形。", "两条都满足的只有 C。"], why: "旋转 $180^\\circ$ 就是把试卷转半圈再看，图和原来一模一样，才是中心对称图形。" }],
   crux: 2, end: [2, "两条都满足的只有 C。"],
   options: [
     { key: "A", correct: false, reason: "圆里面左、右两边的笔画不同，找不到对称轴。" },
-    { key: "B", correct: false, reason: "圆环里弧线的缺口和短竖线，对折后对不上，找不到对称轴。" },
+    { key: "B", correct: false, reason: "圆环里的弧线和短线，左右对折对不上，上下对折也对不上，找不到对称轴。" },
     { key: "C", correct: true, reason: "左右对折能重合，倒过来样子也不变。" },
     { key: "D", correct: false, reason: "只满足左右对折重合；上面是水柱、下面是底座，倒过来就不一样了。" }],
   pitfalls: ["看到 D 左右对称就选 D，忘了题目还要求是中心对称图形。"],
@@ -44,23 +44,24 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { title: "看右边，再乘开检验", work: ["逐项看右边是不是整式的积，只有 D 符合。", "$-(a-1)^2=-(a^2-2a+1)$（完全平方公式）", "$-(a^2-2a+1)=-a^2+2a-1$，与 D 的左边相同。"], why: "因式分解和整式乘法方向相反，所以把右边乘开，就能检验分解得对不对。" }],
   end: [1, "只有 D 符合"],
   options: [
-    { key: "A", correct: false, reason: "右边 $a^2-ab+a$ 是几项相加减，不是乘积。这是把积乘开，叫整式乘法。" },
+    { key: "A", correct: false, reason: "右边 $a^2-ab+a$ 是几项相加减，不是乘积。左边才是乘积，从左到右和因式分解的方向相反。" },
     { key: "B", correct: false, reason: "右边最后还要加 $3$，整个式子是和，不是乘积。" },
-    { key: "C", correct: false, reason: "右边有 $\\dfrac{1}{a}$，分母里有字母，它不是整式。" },
+    { key: "C", correct: false, reason: "右边的因式 $2+\\dfrac{1}{a}$ 里，$\\dfrac{1}{a}$ 的分母有字母，所以这个因式不是整式。" },
     { key: "D", correct: true, reason: "右边是 $-1$ 与 $(a-1)^2$ 相乘，每个因式都是整式。" }],
   pitfalls: ["看到右边有括号就选。B 的右边虽然有括号，但括号外还有“$+3$”，不是乘积。"],
-  summary: "判断因式分解，看右边是不是整式的积，再乘开检验。" },
+  summary: "判断因式分解，看右边是不是整式的积，再乘开检验。",
+  stemIssue: "选项 A 的等式本身不成立：$a(a-b-1)$ 乘开是 $a^2-ab-a$，最后一项是 $-a$，题目里写成了 $+a$。A 的右边不是乘积，所以不影响选 D。" },
 "3": {
   answer: "A",
   knowledge: [{ name: "一元二次方程根的判别式", content: "方程 $ax^2+bx+c=0$（$a\\ne0$）的判别式是 $\\Delta=b^2-4ac$。$\\Delta>0$ 时有两个不相等的实数根，$\\Delta=0$ 时有两个相等的实数根，$\\Delta<0$ 时没有实数根。题目说到根的个数时用它。" }],
   keys: [
-    { q: "2x² - 4x + a = 0", m: "二次项系数是 $2$，一次项系数是 $-4$，常数项是 $a$，代入 $b^2-4ac$。", at: [[1, "$\\Delta=(-4)^2-4\\times2\\times a$"]] },
+    { q: "2x² - 4x + a = 0", m: "二次项系数是 $2$，一次项系数是 $-4$，常数项是题目里的字母 $a$，把它们代入判别式。", at: [[1, "$\\Delta=(-4)^2-4\\times2\\times a$"]] },
     { q: "有两个不相等的实数根", m: "说明判别式 $\\Delta>0$，不能等于 $0$。", at: [[2, "$16-8a>0$"]] },
     { goal: true, q: "a 的取值范围", m: "列出关于 $a$ 的不等式，再解出来。" }],
   idea: "先算出判别式 $\\Delta$，再由根的情况列出关于 $a$ 的不等式。",
   steps: [
-    { title: "算判别式", work: ["$\\Delta=(-4)^2-4\\times2\\times a$", "$\\Delta=16-8a$"], why: "题目说的是根的个数，判断根的个数要用判别式。" },
-    { title: "列不等式并求解", work: ["$\\because$ 方程有两个不相等的实数根", "$\\therefore\\Delta>0$（一元二次方程根的判别式）", "$16-8a>0$", "移项，得 $-8a>-16$", "两边同除以 $-8$，得 $a<2$（不等式两边除以同一个负数，不等号的方向改变）"], why: "“不相等”三个字告诉我们 $\\Delta$ 大于 $0$，不包括等于 $0$。" }],
+    { title: "算判别式", work: ["判别式 $\\Delta=b^2-4ac$ 里：二次项系数是 $2$，一次项系数 $b=-4$，常数项 $c$ 就是题目里的字母 $a$", "$\\Delta=(-4)^2-4\\times2\\times a$", "$\\Delta=16-8a$"], why: "题目说的是根的个数，判断根的个数要用判别式。" },
+    { title: "列不等式并求解", work: ["$\\because$ 方程有两个不相等的实数根", "$\\therefore\\Delta>0$（一元二次方程根的判别式），即", "$16-8a>0$", "移项，得 $-8a>-16$", "两边同除以 $-8$，得 $a<2$（不等式两边除以同一个负数，不等号的方向改变）"], why: "“不相等”三个字告诉我们 $\\Delta$ 大于 $0$，不包括等于 $0$。" }],
   crux: 2, end: [2, "$a<2$"],
   options: [
     { key: "A", correct: true, reason: "由 $16-8a>0$ 解得的就是 $a<2$。" },
@@ -134,11 +135,11 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { key: "C", correct: false, reason: "约分时约错了因式。应约去 $x+2$，剩下的是 $x-2$。" },
     { key: "D", correct: false, reason: "只写了相加后的分子 $x+2$，把分母丢了。" }],
   check: "取 $x=3$ 代入原式：$\\dfrac{1}{5}+\\dfrac{4}{5}=1$；代入 $\\dfrac{1}{x-2}$ 也得 $1$，两边相等。",
-  pitfalls: ["把分式计算当成解方程，两边去分母，会得到 D 这样没有分母的结果。"],
+  pitfalls: ["把分式计算当成解方程，乘公分母把分母去掉，会得到 D 这样没有分母的结果。"],
   summary: "分式加法：先分解分母，再通分相加，最后约分。" },
 "7": {
   answer: "D",
-  knowledge: [{ name: "分式方程的增根", content: "增根是去分母后整式方程的根，但它使原方程的分母等于 $0$。已知有增根求字母的值：先由分母为 $0$ 找出增根，再代入整式方程。" }],
+  knowledge: [{ name: "分式方程的增根", content: "增根是去分母后所得整式方程的根，代入原方程却使分母等于 $0$。已知有增根求字母的值：先由分母为 $0$ 找出增根，再代入整式方程。" }],
   keys: [
     { q: "7/(x - 2) + 3 = m/(2 - x)", m: "$2-x$ 是 $x-2$ 的相反数，两边同乘 $x-2$ 时右边得 $-m$。", at: [[1, "$7+3(x-2)=-m$"]] },
     { q: "有增根", m: "增根使分母 $x-2=0$，所以增根是 $x=2$。", at: [[2, "$\\therefore x-2=0$"]] },
@@ -187,7 +188,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { name: "等高的三角形", content: "两个三角形的高相同，面积的比等于底的比。底在同一条直线上、顶点相同时用。" }],
   keys: [
     { q: "两弧交于点 P，连接 AP 并延长交 BC 于点 D", m: "这是作角平分线的方法，说明 $AD$ 平分 $\\angle BAC$。", at: [[1, "$AD$ 平分 $\\angle BAC$"]] },
-    { q: "∠C = 90°，∠B = 30°", m: "能求出 $\\angle BAC=60^\\circ$，它的一半正好是 $30^\\circ$。", at: [[1, "$\\angle BAC=180^\\circ-90^\\circ-30^\\circ=60^\\circ$"], [2, "$\\angle C=90^\\circ$，$\\angle CAD=30^\\circ$"]] },
+    { q: "∠C = 90°，∠B = 30°", m: "能求出 $\\angle BAC=60^\\circ$，$\\angle BAC$ 的一半正好是 $30^\\circ$。", at: [[1, "$\\angle BAC=180^\\circ-90^\\circ-30^\\circ=60^\\circ$"], [2, "$\\angle C=90^\\circ$，$\\angle CAD=30^\\circ$"]] },
     { q: "△ACD 的面积为 6", m: "$\\triangle ABD$ 与 $\\triangle ACD$ 的高相同，知道底的比就能求面积。", at: [[3, "$\\therefore S_{\\triangle ABD}=2S_{\\triangle ACD}=2\\times6=12$"]] },
     { goal: true, q: "△ABD 的面积", m: "先找出 $BD$ 是 $CD$ 的几倍。" }],
   idea: "先由作图知道 $AD$ 是角平分线，求出两个 $30^\\circ$ 角；再求 $BD$ 与 $CD$ 的倍数关系，最后换成面积的倍数。",
@@ -219,8 +220,8 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   steps: [
     { title: "作辅助线，找相等的角", work: ["连接 $BD$（图中蓝色虚线），在 $BD$ 上取点 $F$，使 $BF=BA=8$，连接 $FP$（图中红色虚线）。", "由旋转得 $BE=BP$，$\\angle PBE=45^\\circ$", "$\\because$ 四边形 $ABCD$ 是正方形，$\\therefore\\angle ABD=45^\\circ$（正方形的对角线平分一组对角）", "$\\angle ABE=\\angle PBE-\\angle ABP=45^\\circ-\\angle ABP$", "$\\angle FBP=\\angle ABD-\\angle ABP=45^\\circ-\\angle ABP$", "$\\therefore\\angle ABE=\\angle FBP$"], why: "旋转角是 $45^\\circ$，正方形的对角线与边也成 $45^\\circ$，所以想到连接 $BD$。" },
     { title: "证全等，把 $AE$ 换成 $FP$", work: ["在 $\\triangle ABE$ 和 $\\triangle FBP$ 中，$AB=FB$，$\\angle ABE=\\angle FBP$，$BE=BP$", "$\\therefore\\triangle ABE\\cong\\triangle FBP$（SAS）", "$\\therefore AE=FP$（全等三角形的对应边相等）"], why: "$F$ 是不动的点，$FP$ 比 $AE$ 好研究。" },
-    { title: "确定 $FP$ 何时最短", work: ["$\\because$ 点 $F$ 不动，点 $P$ 在 $AD$ 上运动", "$\\therefore$ 当 $FP\\perp AD$ 时，$FP$ 最短（垂线段最短）", "此时点 $P$ 在图中点 $H$ 的位置，$FH\\perp AD$（图中绿色虚线）。"], why: "求定点到一条直线的最短距离，就作垂线段。" },
-    { title: "求 $FH$", work: ["在 $\\mathrm{Rt}\\triangle ABD$ 中，$BD=\\sqrt{8^2+8^2}=8\\sqrt2$（勾股定理）", "$FD=BD-BF=8\\sqrt2-8$", "$\\because\\angle FHD=90^\\circ$，$\\angle ADB=45^\\circ$，$\\therefore\\triangle FHD$ 是等腰直角三角形，$FH=HD$", "$\\therefore FD=\\sqrt{FH^2+HD^2}=\\sqrt2FH$（勾股定理）", "$\\therefore FH=\\dfrac{FD}{\\sqrt2}=\\dfrac{8\\sqrt2-8}{\\sqrt2}=8-4\\sqrt2$", "$\\therefore AE$ 的最小值是 $8-4\\sqrt2$"], why: "$\\angle ADB=45^\\circ$，作垂线后出现等腰直角三角形，知道斜边就能求直角边。" }],
+    { title: "确定 $FP$ 何时最短", work: ["$\\because$ 点 $F$ 不动，点 $P$ 在 $AD$ 上运动", "$\\therefore$ 当 $FP\\perp AD$ 时，$FP$ 最短（垂线段最短）", "此时点 $P$ 在图中点 $H$ 的位置，$H$ 在边 $AD$ 上，$FH\\perp AD$（图中绿色虚线）。"], why: "求定点到一条直线的最短距离，就作垂线段。" },
+    { title: "求 $FH$", work: ["在 $\\mathrm{Rt}\\triangle ABD$ 中，$BD=\\sqrt{8^2+8^2}=8\\sqrt2$（勾股定理）", "$FD=BD-BF=8\\sqrt2-8$", "$\\because\\angle FHD=90^\\circ$，$\\angle ADB=45^\\circ$，$\\therefore\\triangle FHD$ 是等腰直角三角形，$FH=HD$", "$\\therefore FD=\\sqrt{FH^2+HD^2}=\\sqrt2FH$（勾股定理）", "$\\therefore FH=\\dfrac{FD}{\\sqrt2}=\\dfrac{8\\sqrt2-8}{\\sqrt2}$", "分子、分母同乘 $\\sqrt2$，得 $FH=\\dfrac{16-8\\sqrt2}{2}=8-4\\sqrt2$", "$\\therefore AE$ 的最小值是 $8-4\\sqrt2$"], why: "$\\angle ADB=45^\\circ$，作垂线后出现等腰直角三角形，知道斜边就能求直角边。" }],
   crux: 1, end: [4, "$\\therefore AE$ 的最小值是 $8-4\\sqrt2$"],
   options: [
     { key: "A", correct: false, reason: "最小值 $8-4\\sqrt2\\approx2.34$，比 $4$ 小，$AE$ 还能更短。" },
@@ -243,7 +244,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   idea: "先从 $1080^\\circ$ 里减去外角和，得到内角和；再用内角和公式列方程求边数。",
   steps: [
     { title: "求内角和", work: ["多边形的外角和是 $360^\\circ$", "内角和是 $1080^\\circ-360^\\circ=720^\\circ$"], why: "公式里只有内角和，所以先把外角和去掉。" },
-    { title: "求边数", work: ["设这个多边形是 $n$ 边形", "$(n-2)\\times180=720$（多边形内角和公式）", "$n-2=4$", "$n=6$", "这个多边形是六边形。"], why: "内角和随边数变化，由内角和就能求出边数。" }],
+    { title: "求边数", work: ["设这个多边形是 $n$ 边形", "$(n-2)\\times180=720$（多边形内角和公式）", "两边同除以 $180$，得 $n-2=4$", "$n=6$", "这个多边形是六边形。"], why: "内角和随边数变化，由内角和就能求出边数。" }],
   crux: 1, end: [2, "$n=6$"],
   pitfalls: ["直接列 $(n-2)\\times180=1080$，会算出八边形。$1080^\\circ$ 里还包含 $360^\\circ$ 的外角和。"],
   summary: "先减去 $360^\\circ$ 的外角和，再用内角和公式求边数。" },
@@ -252,7 +253,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   knowledge: [{ name: "平移与坐标", content: "图形平移时，每个点移动的方向和距离都相同。向右移几个单位，横坐标就加几；向上移几个单位，纵坐标就加几。" }],
   keys: [
     { q: "B(1, -2)", m: "平移前的点，和点 $D$ 比较就知道怎样移动。", at: [[1, "$5-1=4$"], [1, "$0-(-2)=2$"]] },
-    { q: "点 B 的对应点是 D(5, 0)", m: "这一对对应点告诉我们平移的方向和距离。", at: [[1, "$5-1=4$"], [1, "$0-(-2)=2$"]] },
+    { q: "点 B 的对应点是 D(5, 0)", m: "这一对对应点告诉我们平移的方向和距离。", at: [[1, "从 $B(1,-2)$ 到 $D(5,0)$"]] },
     { q: "点 A(-3, 2)", m: "点 $A$ 按同样的规律移动，就得到点 $C$。", at: [[2, "$-3+4=1$"], [2, "$2+2=4$"]] },
     { goal: true, q: "点 A 的对应点 C 的坐标", m: "先找平移规律，再用到点 $A$ 上。" }],
   idea: "先由 $B$ 到 $D$ 找出横、纵坐标各加了多少，再给点 $A$ 的坐标加上同样的数。",
@@ -271,7 +272,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { goal: true, q: "m 的值", m: "代入后解关于 $m$ 的一元一次方程。" }],
   idea: "把已知的根代入方程，就得到只含 $m$ 的方程。",
   steps: [
-    { title: "代入并求解", work: ["把 $x=-2$ 代入方程，得", "$(-2)^2+m\\times(-2)-6=0$", "$4-2m-6=0$", "移项、合并，得 $-2m=2$", "两边同除以 $-2$，得 $m=-1$"], why: "根的意思就是代入后等式成立。" }],
+    { title: "代入并求解", work: ["把 $x=-2$ 代入方程，得", "$(-2)^2+m\\times(-2)-6=0$", "$4-2m-6=0$", "移项，得 $-2m=6-4$", "合并，得 $-2m=2$", "两边同除以 $-2$，得 $m=-1$"], why: "根的意思就是代入后等式成立。" }],
   end: [1, "$m=-1$"],
   check: "$m=-1$ 时方程是 $x^2-x-6=0$，分解得 $(x-3)(x+2)=0$，根是 $3$ 和 $-2$，确实有一个根是 $-2$。",
   pitfalls: ["$(-2)^2$ 算成 $-4$，会得到 $m=-5$。负数的平方是正数。"],
@@ -286,9 +287,9 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   idea: "先求交点 $A$ 的横坐标，它是分界点；再看图，判断交点的哪一边是 $y=-2x+2$ 在下方。",
   steps: [
     { title: "求交点的横坐标", work: ["$\\because$ 点 $A(m,4)$ 在直线 $y=-2x+2$ 上", "$\\therefore 4=-2m+2$", "移项，得 $2m=2-4$", "$2m=-2$", "$m=-1$"], why: "两条直线在交点处一样高，左右两边的高低会交换，所以要先知道交点在哪里。" },
-    { title: "看图写解集", work: ["在点 $A(-1,4)$ 的右边，直线 $y=-2x+2$ 在直线 $y=kx+b$ 的下方", "$\\therefore$ 不等式的解集是 $x>-1$（图中红色部分）"], why: "函数值小，图象就在下方；“右边”对应 $x$ 比 $-1$ 大。" }],
+    { title: "看图写解集", work: ["在点 $A(-1,4)$ 的右边，直线 $y=-2x+2$ 在直线 $y=kx+b$ 的下方", "$\\therefore$ 不等式的解集是 $x>-1$（图中 $x$ 轴上的红色粗线）"], why: "函数值小，图象就在下方；“右边”对应 $x$ 比 $-1$ 大。" }],
   crux: 2, end: [2, "$x>-1$"],
-  check: "取 $x=0$ 试一试：$-2\\times0+2=2$；直线 $y=kx+b$ 从 $A(-1,4)$ 向右上升，$x=0$ 时函数值大于 $4$。$2$ 比它小，不等式成立，而 $0$ 确实大于 $-1$。",
+  check: "取 $x=0$ 试一试：$-2\\times0+2=2$；直线 $y=kx+b$ 从 $A(-1,4)$ 向右上升，$x=0$ 时函数值大于 $4$。$2$ 小于这个函数值，不等式成立，而 $0$ 确实大于 $-1$。",
   figures: [{ svg: FIG14, caption: "交点 A 的右边，直线 y = −2x + 2 在下方", legend: [
     { color: B, style: "dash", label: "从交点 A 向 x 轴作垂线，得到分界点 −1" }, { color: R, style: "solid", label: "x 轴上的解集 x > −1，空心点表示不包括 −1" }, { color: R, style: "fill", label: "y = −2x + 2 在下方的区域" }] }],
   pitfalls: ["把点 $A$ 的纵坐标 $4$ 当成分界，写成 $x>4$。解集说的是 $x$，要用横坐标。", "不看图就写 $x<-1$。要先看清哪条直线在下方。"],
@@ -307,9 +308,9 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { goal: true, q: "FH 的长", m: "设 $FH=x$，在 $\\mathrm{Rt}\\triangle ADH$ 中列方程。" }],
   idea: "先连接 $EH$，证明 $FH=CH$。再设 $FH=x$，把 $\\mathrm{Rt}\\triangle ADH$ 的三边都表示出来，用勾股定理列方程。",
   steps: [
-    { title: "找出相等的边和直角", work: ["$\\because\\triangle ABE$ 折叠得到 $\\triangle AFE$", "$\\therefore EF=BE$，$AF=AB=3$，$\\angle AFE=\\angle B=90^\\circ$（折叠的性质）", "$\\because E$ 是 $BC$ 的中点，$\\therefore BE=EC$", "$\\therefore EF=EC$", "$\\because A$、$F$、$H$ 在一条直线上，$\\therefore\\angle EFH=180^\\circ-90^\\circ=90^\\circ$"], why: "折叠会给出相等的边和角，先把它们都写出来。" },
+    { title: "找出相等的边和直角", work: ["$\\because$ 四边形 $ABCD$ 是矩形，$\\therefore\\angle B=\\angle C=\\angle D=90^\\circ$（矩形的四个角都是直角）", "$\\because\\triangle ABE$ 折叠得到 $\\triangle AFE$", "$\\therefore EF=BE$，$AF=AB=3$，$\\angle AFE=\\angle B=90^\\circ$（折叠的性质）", "$\\because E$ 是 $BC$ 的中点，$\\therefore BE=EC$", "$\\therefore EF=EC$", "$\\because A$、$F$、$H$ 在一条直线上，$\\therefore\\angle EFH=180^\\circ-90^\\circ=90^\\circ$（平角的定义）"], why: "折叠会给出相等的边和角，先把它们都写出来。" },
     { title: "证明 $FH=CH$", work: ["连接 $EH$（图中红色虚线）。", "在 $\\mathrm{Rt}\\triangle EFH$ 和 $\\mathrm{Rt}\\triangle ECH$ 中，$\\angle EFH=\\angle C=90^\\circ$，$EH=EH$，$EF=EC$", "$\\therefore\\mathrm{Rt}\\triangle EFH\\cong\\mathrm{Rt}\\triangle ECH$（HL）", "$\\therefore FH=CH$（全等三角形的对应边相等）"], why: "$EF=EC$，又各有一个直角，连接 $EH$ 就有了公共的斜边。" },
-    { title: "设未知数，用勾股定理", work: ["设 $FH=x$，则 $CH=x$", "$AH=AF+FH=3+x$", "$\\because$ 四边形 $ABCD$ 是矩形，$\\therefore CD=AB=3$（矩形的对边相等），$\\angle D=90^\\circ$", "$DH=CD-CH=3-x$", "在 $\\mathrm{Rt}\\triangle ADH$ 中，$AD^2+DH^2=AH^2$（勾股定理）", "$4^2+(3-x)^2=(3+x)^2$", "$16+9-6x+x^2=9+6x+x^2$", "移项、合并，得 $12x=16$", "$x=\\dfrac43$，即 $FH=\\dfrac43$"], why: "$\\mathrm{Rt}\\triangle ADH$ 的三边都能用 $x$ 表示，所以能列方程。" }],
+    { title: "设未知数，用勾股定理", work: ["设 $FH=x$，则 $CH=x$", "$AH=AF+FH=3+x$", "$\\because$ 四边形 $ABCD$ 是矩形，$\\therefore CD=AB=3$（矩形的对边相等）", "$DH=CD-CH=3-x$", "在 $\\mathrm{Rt}\\triangle ADH$ 中，$AD^2+DH^2=AH^2$（勾股定理）", "$4^2+(3-x)^2=(3+x)^2$", "$16+9-6x+x^2=9+6x+x^2$", "两边同减去 $9$ 和 $x^2$，得 $16-6x=6x$", "两边同加 $6x$，得 $16=12x$", "两边同除以 $12$，得 $x=\\dfrac43$，即 $FH=\\dfrac43$"], why: "$\\mathrm{Rt}\\triangle ADH$ 的三边都能用 $x$ 表示，所以能列方程。" }],
   crux: 2, end: [3, "$FH=\\dfrac43$"],
   check: "$x=\\dfrac43$ 时，$DH=3-\\dfrac43=\\dfrac53$，$AH=3+\\dfrac43=\\dfrac{13}{3}$。三边 $4$、$\\dfrac53$、$\\dfrac{13}{3}$ 都乘 $3$ 是 $12$、$5$、$13$，而 $5^2+12^2=13^2$，符合勾股定理。",
   figures: [{ svg: FIG15, caption: "连接 EH，两个直角三角形全等，FH = CH = x", legend: [
@@ -339,7 +340,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { name: "解一元一次不等式组", content: "分别解出每个不等式，再在数轴上找公共部分。" },
     { name: "不等式的性质", content: "不等式两边同乘或同除以一个负数，不等号的方向要改变。" }],
   keys: [
-    { q: "3x - 2 < 0", m: "解出 $x$ 的上限。没有等号，数轴上画空心点。", at: [[1, "$3x<2$"]] },
+    { q: "3x - 2 < 0", m: "解出 $x$ 要小于哪个数。没有等号，数轴上画空心点。", at: [[1, "$3x<2$"]] },
     { q: "(2x - 1)/3 ≤ 1 + (5x + 1)/2", m: "分母是 $3$ 和 $2$，两边同乘 $6$；单独的 $1$ 也要乘 $6$。", at: [[2, "$2(2x-1)\\leqslant6+3(5x+1)$"]] },
     { q: "整数解", m: "从解集里只挑整数。", at: [[4, "整数有 $-1$，$0$"]] },
     { goal: true, q: "写出它的所有整数解", m: "先求解集，再一个一个写出整数，不能漏掉 $0$。" }],
@@ -394,13 +395,13 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
 "20": {
   answer: "（1）原方程无解；（2）$x_1=3+2\\sqrt2$，$x_2=3-2\\sqrt2$",
   knowledge: [
-    { name: "解分式方程", content: "两边同乘最简公分母，化成整式方程；求出的根必须代入最简公分母检验，为 $0$ 就是增根，要舍去。" },
+    { name: "解分式方程", content: "两边同乘最简公分母，化成整式方程；求出的根必须代入最简公分母检验，如果最简公分母等于 $0$，这个根就是增根，要舍去。" },
     { name: "配方法", content: "二次项系数是 $1$ 时，把常数项移到右边，两边同加一次项系数一半的平方，左边就成了完全平方式。左边不能直接分解因式时用。" }],
   keys: [
     { q: "1/(x - 3) + 3 = (x - 4)/(3 - x)", m: "$3-x=-(x-3)$，两边同乘 $x-3$ 时，右边要变号；单独的 $3$ 也要乘。", at: [[1, "$1+3(x-3)=-(x-4)$"]] },
     { q: "x² - 6x + 1 = 0", m: "一次项系数是 $-6$，一半是 $-3$，平方是 $9$，用配方法。", at: [[3, "$x^2-6x+9=-1+9$"]] },
     { goal: true, q: "解方程", m: "第（1）题求出 $x$ 后一定要检验。" }],
-  idea: "第（1）题去分母化成整式方程，解出后检验。第（2）题左边不能用整数分解，用配方法。",
+  idea: "第（1）题去分母化成整式方程，解出后检验。第（2）题找不到积是 $1$、和是 $-6$ 的两个整数，左边不好分解因式，所以用配方法。",
   steps: [
     { title: "第（1）题：去分母，解整式方程", work: ["$\\because 3-x=-(x-3)$，$\\therefore$ 方程两边同乘 $x-3$，得", "$1+3(x-3)=-(x-4)$", "去括号，得 $1+3x-9=-x+4$", "移项，得 $3x+x=4-1+9$", "合并同类项，得 $4x=12$", "系数化为 $1$，得 $x=3$"], why: "两个分母只差一个负号，公分母取 $x-3$ 就够了。" },
     { title: "第（1）题：检验", work: ["当 $x=3$ 时，$x-3=3-3=0$", "$\\therefore x=3$ 是增根，应舍去", "$\\therefore$ 原方程无解"], why: "去分母时两边乘了含 $x$ 的式子，可能产生使分母为 $0$ 的根，所以必须检验。" },
@@ -415,7 +416,7 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   knowledge: [
     { name: "平移与坐标", content: "图形上每个点移动的方向和距离都相同。平移的距离等于一对对应点之间的距离。" },
     { name: "绕原点顺时针旋转 $90^\\circ$", content: "点 $(x,y)$ 绕原点顺时针旋转 $90^\\circ$ 后变成 $(y,-x)$。横、纵坐标交换，再把新的纵坐标变号。" },
-    { name: "旋转中心", content: "旋转中心到每一对对应点的距离相等，所以它在每对对应点连线的垂直平分线上。找两对对应点就能确定它。" }],
+    { name: "旋转中心", content: "旋转中心到每一对对应点的距离相等，所以旋转中心在每对对应点连线的垂直平分线上。用两对对应点就能确定旋转中心的位置。" }],
   keys: [
     { q: "A(-4, 0)，B(0, 1)，C(-2, 3)", m: "三个顶点的坐标，平移和旋转都从这里出发。", at: [[1, "$B(0,1)\\to B_1(5,-2)$"], [3, "$A(-4,0)\\to A_2(0,4)$"]] },
     { q: "点 A 的对应点 A₁ 的坐标为 (1, -3)", m: "比较 $A$ 和 $A_1$，得到平移规律和平移的距离。", at: [[1, "从 $A(-4,0)$ 到 $A_1(1,-3)$"], [2, "$AA_1=\\sqrt{5^2+3^2}=\\sqrt{34}$"]] },
@@ -424,16 +425,16 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
     { goal: true, q: "旋转中心点 P 的坐标", m: "用两对对应点，分别求出 $P$ 的纵坐标和横坐标。" }],
   idea: "画图前先算出每个顶点的新坐标，再描点连线。求点 $P$ 时，先选连线竖直的一对对应点 $C_2$、$C_1$，再用 $A_2$、$A_1$。",
   steps: [
-    { title: "第（1）问：求平移后的顶点并画图", work: ["从 $A(-4,0)$ 到 $A_1(1,-3)$：横坐标加 $1-(-4)=5$，纵坐标减 $0-(-3)=3$", "$B(0,1)\\to B_1(5,-2)$", "$C(-2,3)\\to C_1(3,0)$", "描出 $A_1$、$B_1$、$C_1$，顺次连接，得到 $\\triangle A_1B_1C_1$（第一幅图中蓝色三角形）。"], why: "只有点 $A$ 的对应点已知，由它找出规律，再用到 $B$ 和 $C$。" },
+    { title: "第（1）问：求平移后的顶点并画图", work: ["从 $A(-4,0)$ 到 $A_1(1,-3)$：横坐标加 $1-(-4)=5$，纵坐标减 $0-(-3)=3$", "$B(0,1)\\to B_1(5,-2)$（$0+5=5$，$1-3=-2$）", "$C(-2,3)\\to C_1(3,0)$（$-2+5=3$，$3-3=0$）", "描出 $A_1$、$B_1$、$C_1$，顺次连接，得到 $\\triangle A_1B_1C_1$（第一幅图中蓝色三角形）。"], why: "只有点 $A$ 的对应点已知，由它找出规律，再用到 $B$ 和 $C$。" },
     { title: "第（1）问：求平移的距离", work: ["线段 $AC$ 平移的距离等于 $AA_1$ 的长（第一幅图中绿色虚线）", "$A$ 到 $A_1$ 横向相差 $5$，纵向相差 $3$", "$AA_1=\\sqrt{5^2+3^2}=\\sqrt{34}$（勾股定理）"], why: "横着走 $5$、竖着走 $3$，正好是直角三角形的两条直角边，$AA_1$ 是斜边。" },
-    { title: "第（2）问：求旋转后的顶点并画图", work: ["绕原点顺时针旋转 $90^\\circ$，$(x,y)\\to(y,-x)$", "$A(-4,0)\\to A_2(0,4)$", "$B(0,1)\\to B_2(1,0)$", "$C(-2,3)\\to C_2(3,2)$", "描出 $A_2$、$B_2$、$C_2$，顺次连接，得到 $\\triangle A_2B_2C_2$（第一幅图中红色三角形）。"], why: "三个顶点的位置定了，三角形就定了。" },
+    { title: "第（2）问：求旋转后的顶点并画图", work: ["绕原点顺时针旋转 $90^\\circ$，$(x,y)\\to(y,-x)$", "$A(-4,0)\\to A_2(0,4)$（$A$ 的横坐标是 $-4$，变号得 $4$）", "$B(0,1)\\to B_2(1,0)$（$B$ 的横坐标是 $0$，变号还是 $0$）", "$C(-2,3)\\to C_2(3,2)$（$C$ 的横坐标是 $-2$，变号得 $2$）", "描出 $A_2$、$B_2$、$C_2$，顺次连接，得到 $\\triangle A_2B_2C_2$（第一幅图中红色三角形）。"], why: "三个顶点的位置定了，三角形就定了。" },
     { title: "第（3）问：求点 $P$ 的纵坐标", work: ["$\\because P$ 是旋转中心，$C_2$ 的对应点是 $C_1$", "$\\therefore PC_2=PC_1$（对应点到旋转中心的距离相等）", "$\\therefore P$ 在 $C_2C_1$ 的垂直平分线上（到线段两端距离相等的点，在线段的垂直平分线上）", "$C_2(3,2)$ 和 $C_1(3,0)$ 的横坐标相同，$C_2C_1$ 是竖直的，中点是 $(3,1)$", "$\\therefore$ 垂直平分线是直线 $y=1$（第二幅图中绿色虚线），点 $P$ 的纵坐标是 $1$"], why: "$C_2C_1$ 是竖直的线段，它的垂直平分线是水平线，最容易写出来。" },
-    { title: "第（3）问：求点 $P$ 的横坐标", work: ["设 $P(x,1)$", "$\\because A_2$ 的对应点是 $A_1$，$\\therefore PA_2=PA_1$（对应点到旋转中心的距离相等）", "$A_2(0,4)$，$PA_2^2=x^2+(4-1)^2=x^2+9$（勾股定理）", "$A_1(1,-3)$，$PA_1^2=(x-1)^2+(1+3)^2=x^2-2x+17$（勾股定理）", "$x^2+9=x^2-2x+17$", "$2x=8$", "$x=4$", "$\\therefore P(4,1)$"], why: "纵坐标已经知道，只差横坐标，再用一对对应点列方程。" }],
+    { title: "第（3）问：求点 $P$ 的横坐标", work: ["设 $P(x,1)$", "$\\because A_2$ 的对应点是 $A_1$，$\\therefore PA_2=PA_1$（对应点到旋转中心的距离相等）", "$A_2(0,4)$，$PA_2^2=x^2+(4-1)^2=x^2+9$（勾股定理）", "$A_1(1,-3)$，$PA_1^2=(x-1)^2+[1-(-3)]^2=x^2-2x+17$（勾股定理）", "$x^2+9=x^2-2x+17$", "两边同减去 $x^2$，得 $9=-2x+17$", "移项，得 $2x=17-9$", "合并，得 $2x=8$", "$x=4$", "$\\therefore P(4,1)$"], why: "纵坐标已经知道，只差横坐标，再用一对对应点列方程。" }],
   crux: 4, end: [5, "$\\therefore P(4,1)$"],
   check: "用没有用过的 $B_2(1,0)$ 和 $B_1(5,-2)$ 检验：$PB_2^2=(4-1)^2+(1-0)^2=10$，$PB_1^2=(5-4)^2+(-2-1)^2=10$，两个距离相等。",
   figures: [
     { svg: FIG21A, caption: "第（1）（2）问：平移后的三角形和旋转后的三角形", legend: [
-      { color: K, style: "solid", label: "原来的 △ABC" }, { color: B, style: "solid", label: "平移后的 △A₁B₁C₁" }, { color: R, style: "solid", label: "绕原点顺时针旋转 90° 后的 △A₂B₂C₂" }, { color: G, style: "dash", label: "AA₁，它的长就是平移的距离 √34" }] },
+      { color: K, style: "solid", label: "原来的 △ABC" }, { color: B, style: "solid", label: "平移后的 △A₁B₁C₁" }, { color: R, style: "solid", label: "绕原点顺时针旋转 90° 后的 △A₂B₂C₂" }, { color: G, style: "dash", label: "线段 AA₁ 的长就是平移的距离 √34" }] },
     { svg: FIG21B, caption: "第（3）问：点 P 到每对对应点的距离相等", legend: [
       { color: G, style: "dash", label: "C₂C₁ 的垂直平分线 y = 1，点 P 在这条线上" }, { color: K, style: "dash", label: "PA₂ 与 PA₁，长度相等" }] }],
   pitfalls: ["把顺时针转成逆时针，$A_2$ 会画到 $(0,-4)$。$A$ 在 $x$ 轴的左边，顺时针转 $90^\\circ$ 应到 $y$ 轴的上方。", "求平移的距离时写 $5+3=8$。平移的距离是 $A$ 到 $A_1$ 的直线距离，要用勾股定理。"],
@@ -452,8 +453,8 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   idea: "第（1）问用“甲的数量是乙的数量的 $2$ 倍”列分式方程。第（2）问设甲买 $m$ 台，先求 $m$ 的范围，再写出总费用的函数，由增减性找最小值。",
   steps: [
     { title: "第（1）问：设未知数，列方程", work: ["设甲种机器人的单价是 $x$ 万元，则乙种机器人的单价是 $(x+5)$ 万元", "$1200$ 万元能买甲 $\\dfrac{1200}{x}$ 台，$650$ 万元能买乙 $\\dfrac{650}{x+5}$ 台", "$\\dfrac{1200}{x}=2\\times\\dfrac{650}{x+5}$"], why: "题目给了总价和数量的倍数关系，所以用“总价 $\\div$ 单价”表示数量。" },
-    { title: "第（1）问：解方程并检验", work: ["两边同乘 $x(x+5)$，得 $1200(x+5)=1300x$", "去括号，得 $1200x+6000=1300x$", "移项、合并，得 $100x=6000$", "$x=60$", "检验：当 $x=60$ 时，$x(x+5)=60\\times65\\ne0$，$\\therefore x=60$ 是原方程的根", "乙的单价是 $60+5=65$（万元）", "答：甲种机器人的单价是 $60$ 万元，乙种机器人的单价是 $65$ 万元。"], why: "分式方程要检验，应用题最后还要把乙的单价也算出来。" },
-    { title: "第（2）问：求甲的台数范围", work: ["设购进甲种机器人 $m$ 台，则购进乙种机器人 $(40-m)$ 台", "由题意，得 $m\\leqslant2(40-m)$", "去括号，得 $m\\leqslant80-2m$", "移项、合并，得 $3m\\leqslant80$", "$m\\leqslant\\dfrac{80}{3}$，即 $m\\leqslant26\\frac23$"], why: "费用最少受台数限制，先要知道 $m$ 最多能取多少。" },
+    { title: "第（1）问：解方程并检验", work: ["两边同乘 $x(x+5)$，得 $1200(x+5)=2\\times650x$", "即 $1200(x+5)=1300x$", "去括号，得 $1200x+6000=1300x$", "移项，得 $1200x-1300x=-6000$", "合并，得 $-100x=-6000$", "系数化为 $1$，得 $x=60$", "检验：当 $x=60$ 时，$x(x+5)=60\\times65\\ne0$，$\\therefore x=60$ 是原方程的根", "乙的单价是 $60+5=65$（万元）", "答：甲种机器人的单价是 $60$ 万元，乙种机器人的单价是 $65$ 万元。"], why: "分式方程要检验，应用题最后还要把乙的单价也算出来。" },
+    { title: "第（2）问：求甲的台数范围", work: ["设购进甲种机器人 $m$ 台，则购进乙种机器人 $(40-m)$ 台", "由题意，得 $m\\leqslant2(40-m)$", "去括号，得 $m\\leqslant80-2m$", "移项，得 $m+2m\\leqslant80$", "合并，得 $3m\\leqslant80$", "系数化为 $1$，得 $m\\leqslant\\dfrac{80}{3}$，即 $m\\leqslant26\\frac23$"], why: "费用最少受台数限制，先要知道 $m$ 最多能取多少。" },
     { title: "第（2）问：写费用函数，求最小值", work: ["设总费用为 $W$ 万元", "$W=60m+65(40-m)$", "$W=60m+2600-65m$", "$W=-5m+2600$", "$\\because-5<0$，$\\therefore W$ 随 $m$ 的增大而减小（一次函数的增减性）", "$\\because m$ 是整数，且 $m\\leqslant26\\frac23$，$\\therefore m$ 最大取 $26$", "当 $m=26$ 时，$W=-5\\times26+2600=2470$", "答：购进甲种机器人 $26$ 台时花费最少，最少费用是 $2470$ 万元。"], why: "甲比乙便宜，甲买得越多越省钱，所以让 $m$ 尽量大。" }],
   crux: 4, end: [4, "$W=-5\\times26+2600=2470$"],
   check: "（1）$1200\\div60=20$（台），$650\\div65=10$（台），$20$ 是 $10$ 的 $2$ 倍。（2）甲 $26$ 台、乙 $14$ 台，$26$ 不超过 $14\\times2=28$；若甲 $27$ 台、乙 $13$ 台，$27$ 超过了 $13\\times2=26$，不行。",
@@ -499,19 +500,19 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   idea: "三个中点给出两条中位线，把 $PM$、$PN$ 换成 $AE$、$BD$ 的一半。旋转后用全等证明 $AE=BD$，再算角。第（3）问用同一对全等三角形证 $\\angle AEB=90^\\circ$，$EN$ 就是斜边上的中线。",
   steps: [
     { title: "用中位线表示 $PM$、$PN$（图 1、图 2 都能用）", work: ["在 $\\triangle ADE$ 中，$P$ 是 $AD$ 的中点，$M$ 是 $DE$ 的中点", "$\\therefore PM\\parallel AE$，$PM=\\dfrac12AE$（三角形的中位线定理）", "在 $\\triangle ABD$ 中，$P$ 是 $AD$ 的中点，$N$ 是 $AB$ 的中点", "$\\therefore PN\\parallel BD$，$PN=\\dfrac12BD$（三角形的中位线定理）"], why: "看到三个中点，就找以它们为中点的两个三角形。" },
-    { title: "第（1）问：图 1 中的关系", work: ["$\\because CA=CB$，$CE=CD$", "$\\therefore CA-CE=CB-CD$，即 $AE=BD$", "$\\because PM=\\dfrac12AE$，$PN=\\dfrac12BD$，$\\therefore PM=PN$", "$\\because\\angle ACB=90^\\circ$，$\\therefore AC\\perp BC$", "$\\because PM\\parallel AC$，$PN\\parallel BC$，$\\therefore PM\\perp PN$（分别平行于两条互相垂直的直线，也互相垂直）"], why: "图 1 中 $AE$ 在 $AC$ 上，$BD$ 在 $BC$ 上，长度和方向都容易看出来。" },
+    { title: "第（1）问：图 1 中的关系", work: ["$\\because CA=CB$，$CE=CD$", "$\\therefore CA-CE=CB-CD$，即 $AE=BD$", "$\\because PM=\\dfrac12AE$，$PN=\\dfrac12BD$，$\\therefore PM=PN$", "$\\because\\angle ACB=90^\\circ$，$\\therefore AC\\perp BC$", "$\\because PM\\parallel AE$，$AE$ 在 $AC$ 上，$\\therefore PM\\parallel AC$", "$\\because PN\\parallel BD$，$BD$ 在 $BC$ 上，$\\therefore PN\\parallel BC$", "$\\therefore PM\\perp PN$（分别平行于两条互相垂直的直线，也互相垂直）"], why: "要比较 $PM$ 和 $PN$，只要比较 $AE$ 和 $BD$；图 1 中这两条线段的长度和方向都容易看出来。" },
     { title: "第（2）问：证明 $AE=BD$", work: ["$\\because\\angle ACB=\\angle DCE=90^\\circ$", "$\\therefore\\angle ACE=90^\\circ-\\angle ACD$，$\\angle BCD=90^\\circ-\\angle ACD$", "$\\therefore\\angle ACE=\\angle BCD$（同角的余角相等）", "在 $\\triangle ACE$ 和 $\\triangle BCD$ 中，$CA=CB$，$\\angle ACE=\\angle BCD$，$CE=CD$", "$\\therefore\\triangle ACE\\cong\\triangle BCD$（SAS）", "$\\therefore AE=BD$，$\\angle CAE=\\angle CBD$（全等三角形的对应边、对应角相等）"], why: "旋转后 $AE$、$BD$ 不在三角形的边上了，要用全等来证明相等。" },
     { title: "第（2）问：证明 $PM=PN$", work: ["$\\because PM=\\dfrac12AE$，$PN=\\dfrac12BD$，$AE=BD$", "$\\therefore PM=PN$"], why: "第 1 步的中位线结论在图 2 中仍然成立。" },
     { title: "第（2）问：证明 $\\angle MPN=90^\\circ$", work: ["$\\because PM\\parallel AE$，$\\therefore\\angle MPD=\\angle EAD$（两直线平行，同位角相等）", "$\\because PN\\parallel BD$，$\\therefore\\angle PNA=\\angle DBA$（两直线平行，同位角相等）", "$\\because\\angle DPN$ 是 $\\triangle APN$ 的外角", "$\\therefore\\angle DPN=\\angle DAB+\\angle PNA=\\angle DAB+\\angle DBA$（三角形的外角等于与它不相邻的两个内角的和）", "$\\therefore\\angle MPN=\\angle MPD+\\angle DPN=\\angle EAD+\\angle DAB+\\angle DBA=\\angle EAB+\\angle DBA$", "$\\because\\triangle ABC$ 是等腰直角三角形，$\\therefore\\angle CAB=\\angle CBA=45^\\circ$", "$\\therefore\\angle EAB=45^\\circ+\\angle CAE$，$\\angle DBA=45^\\circ-\\angle CBD$", "$\\because\\angle CAE=\\angle CBD$", "$\\therefore\\angle MPN=45^\\circ+45^\\circ=90^\\circ$", "$\\because PM=PN$，$\\therefore\\triangle PMN$ 是等腰直角三角形"], why: "$\\angle MPN$ 不好直接求，用平行线把它换到 $\\angle EAB$ 和 $\\angle DBA$ 上，多出的角和少掉的角正好抵消。" },
     { title: "第（3）问：准备条件", work: ["连接 $AE$（图中红色虚线）和 $EN$（图中绿色虚线）。", "$CB$ 绕点 $C$ 逆时针旋转 $90^\\circ$ 到 $CA$，$CD$ 绕点 $C$ 逆时针旋转 $90^\\circ$ 到 $CE$", "$\\therefore\\triangle BCD$ 绕点 $C$ 逆时针旋转 $90^\\circ$ 得到 $\\triangle ACE$，无论 $\\triangle CDE$ 转到哪里都是这样", "$\\therefore\\triangle ACE\\cong\\triangle BCD$（旋转前后的图形全等）", "$\\therefore AE=BD=4\\sqrt2$，$\\angle AEC=\\angle BDC$（全等三角形的对应边、对应角相等）", "在 $\\mathrm{Rt}\\triangle CDE$ 中，$CE=CD=2$，$DE=\\sqrt{2^2+2^2}=2\\sqrt2$（勾股定理），$\\angle CDE=\\angle CED=45^\\circ$", "$BD=4\\sqrt2$ 比 $DE=2\\sqrt2$ 长，点 $B$ 不会在 $D$、$E$ 之间，所以分两种情况。", "下面证明 $\\angle AEB=90^\\circ$。$N$ 是斜边 $AB$ 的中点，就有 $EN=\\dfrac12AB$（直角三角形斜边上的中线等于斜边的一半）。"], why: "$N$ 是 $AB$ 的中点，想到斜边上的中线，所以去证 $\\triangle ABE$ 是直角三角形。" },
-    { title: "第（3）问：点 $D$ 在 $B$、$E$ 之间", work: ["$\\angle BDC=180^\\circ-\\angle CDE=180^\\circ-45^\\circ=135^\\circ$（平角的定义）", "$\\therefore\\angle AEC=\\angle BDC=135^\\circ$", "$\\therefore\\angle AEB=\\angle AEC-\\angle CED=135^\\circ-45^\\circ=90^\\circ$", "$BE=BD+DE=4\\sqrt2+2\\sqrt2=6\\sqrt2$", "$AB=\\sqrt{AE^2+BE^2}=\\sqrt{32+72}=\\sqrt{104}=2\\sqrt{26}$（勾股定理）", "$\\therefore EN=\\dfrac12AB=\\sqrt{26}$"], why: "$D$ 在中间，$BE$ 是 $BD$ 与 $DE$ 的和。" },
-    { title: "第（3）问：点 $E$ 在 $B$、$D$ 之间", work: ["$\\angle BDC=\\angle CDE=45^\\circ$（点 $E$ 在 $BD$ 上，这两个角是同一个角）", "$\\therefore\\angle AEC=\\angle BDC=45^\\circ$", "$\\therefore\\angle AED=\\angle AEC+\\angle CED=45^\\circ+45^\\circ=90^\\circ$", "$\\therefore\\angle AEB=180^\\circ-90^\\circ=90^\\circ$（平角的定义）", "$BE=BD-DE=4\\sqrt2-2\\sqrt2=2\\sqrt2$", "$AB=\\sqrt{AE^2+BE^2}=\\sqrt{32+8}=\\sqrt{40}=2\\sqrt{10}$（勾股定理）", "$\\therefore EN=\\dfrac12AB=\\sqrt{10}$", "综上，$EN$ 的长是 $\\sqrt{26}$ 或 $\\sqrt{10}$。"], why: "$E$ 在中间，$BE$ 是 $BD$ 与 $DE$ 的差。两种情况算出的 $AB$ 不同，题目没有给出 $AB$ 的长，所以两种都成立。" }],
+    { title: "第（3）问：点 $D$ 在 $B$、$E$ 之间", work: ["看第一幅图，点 $D$ 在线段 $BE$ 上，射线 $ED$ 在 $\\angle AEC$ 的内部", "$\\angle BDC=180^\\circ-\\angle CDE=180^\\circ-45^\\circ=135^\\circ$（平角的定义）", "$\\therefore\\angle AEC=\\angle BDC=135^\\circ$", "$\\therefore\\angle AEB=\\angle AEC-\\angle CED=135^\\circ-45^\\circ=90^\\circ$", "$BE=BD+DE=4\\sqrt2+2\\sqrt2=6\\sqrt2$", "$AB=\\sqrt{AE^2+BE^2}=\\sqrt{32+72}=\\sqrt{104}=2\\sqrt{26}$（勾股定理）", "$\\therefore EN=\\dfrac12AB=\\sqrt{26}$"], why: "$D$ 在中间，$BE$ 是 $BD$ 与 $DE$ 的和。" },
+    { title: "第（3）问：点 $E$ 在 $B$、$D$ 之间", work: ["看第二幅图，点 $E$ 在线段 $BD$ 上，射线 $EC$ 在 $\\angle AED$ 的内部", "$\\angle BDC=\\angle CDE=45^\\circ$（点 $E$ 在 $BD$ 上，这两个角是同一个角）", "$\\therefore\\angle AEC=\\angle BDC=45^\\circ$", "$\\therefore\\angle AED=\\angle AEC+\\angle CED=45^\\circ+45^\\circ=90^\\circ$", "$\\therefore\\angle AEB=180^\\circ-90^\\circ=90^\\circ$（平角的定义）", "$BE=BD-DE=4\\sqrt2-2\\sqrt2=2\\sqrt2$", "$AB=\\sqrt{AE^2+BE^2}=\\sqrt{32+8}=\\sqrt{40}=2\\sqrt{10}$（勾股定理）", "$\\therefore EN=\\dfrac12AB=\\sqrt{10}$", "综上，$EN$ 的长是 $\\sqrt{26}$ 或 $\\sqrt{10}$。"], why: "$E$ 在中间，$BE$ 是 $BD$ 与 $DE$ 的差。两种情况算出的 $AB$ 不同，题目没有给出 $AB$ 的长，所以两种都成立。" }],
   crux: 3, end: [8, "$EN$ 的长是 $\\sqrt{26}$ 或 $\\sqrt{10}$"],
   figures: [
     { svg: FIG24A, caption: "第（3）问第一种情况：点 D 在 B、E 之间，EN = √26", legend: [
-      { color: B, style: "dash", label: "连接的 BD，它和 DE 在同一条直线上，BE = 6√2" }, { color: R, style: "dash", label: "连接的 AE，AE = BD = 4√2，AE ⊥ BE" }, { color: G, style: "dash", label: "EN，Rt△ABE 斜边上的中线" }, { color: B, style: "fill", label: "Rt△ABE" }] },
+      { color: B, style: "dash", label: "连接的 BD（与 DE 在同一条直线上），BE = 6√2" }, { color: R, style: "dash", label: "连接的 AE，AE = BD = 4√2，AE ⊥ BE" }, { color: G, style: "dash", label: "EN，Rt△ABE 斜边上的中线" }, { color: B, style: "fill", label: "Rt△ABE" }] },
     { svg: FIG24B, caption: "第（3）问第二种情况：点 E 在 B、D 之间，EN = √10", legend: [
-      { color: B, style: "dash", label: "连接的 BE，它和 DE 在同一条直线上，BE = 2√2" }, { color: R, style: "dash", label: "连接的 AE，AE = BD = 4√2，AE ⊥ BE" }, { color: G, style: "dash", label: "EN，Rt△ABE 斜边上的中线" }, { color: B, style: "fill", label: "Rt△ABE" }] }],
+      { color: B, style: "dash", label: "连接的 BE（与 DE 在同一条直线上），BE = 2√2" }, { color: R, style: "dash", label: "连接的 AE，AE = BD = 4√2，AE ⊥ BE" }, { color: G, style: "dash", label: "EN，Rt△ABE 斜边上的中线" }, { color: B, style: "fill", label: "Rt△ABE" }] }],
   pitfalls: ["第（3）问只画一种位置，漏掉另一个答案。三点共线时要看哪个点在中间。", "第（2）问只证 $PM=PN$ 就下结论。还要证 $\\angle MPN=90^\\circ$，才是等腰直角三角形。"],
   summary: "多个中点找中位线，两个等腰直角三角形共直角顶点找全等，三点共线要分类。" },
 "25": {
@@ -531,8 +532,8 @@ const R = "#e11d48", B = "#2563eb", G = "#16a34a", K = "#1f2937";
   steps: [
     { title: "第（1）问：求 $b$", work: ["$\\because$ 点 $M$ 在直线 $y=x$ 上，横坐标是 $2$，$\\therefore M(2,2)$", "把 $M(2,2)$ 代入 $y=-\\dfrac12x+b$，得 $2=-\\dfrac12\\times2+b$", "$2=-1+b$", "$b=3$", "$\\therefore$ 直线 $AB$ 的表达式是 $y=-\\dfrac12x+3$"], why: "$M$ 是两条直线的交点，两个表达式都满足，先用没有未知字母的 $y=x$。" },
     { title: "第（1）问：求点 $A$", work: ["令 $y=0$，得 $-\\dfrac12x+3=0$", "$-\\dfrac12x=-3$", "$x=6$", "$\\therefore A(6,0)$"], why: "$A$ 在 $x$ 轴上，纵坐标是 $0$。" },
-    { title: "第（2）问：表示 $OB$ 和 $CD$", work: ["令 $x=0$，得 $y=3$，$\\therefore B(0,3)$，$OB=3$", "$\\because PC\\perp x$ 轴，$P(a,0)$，$\\therefore$ 点 $C$、$D$ 的横坐标都是 $a$", "$\\therefore C\\left(a,-\\dfrac12a+3\\right)$，$D(a,a)$", "$\\because a>2$，$\\therefore$ 点 $D$ 在点 $C$ 的上方", "$CD=a-\\left(-\\dfrac12a+3\\right)=\\dfrac32a-3$"], why: "$CD$ 是竖直线段，用上面点的纵坐标减下面点的纵坐标。" },
-    { title: "第（2）问：列方程求 $a$", work: ["$\\because OB=2CD$，$OB=3$，$\\therefore 3=2CD$", "$3=2\\left(\\dfrac32a-3\\right)$", "去括号，得 $3=3a-6$", "移项，得 $3a=9$", "$a=3$，符合 $a>2$"], why: "$OB$ 和 $CD$ 都表示出来了，代入等量关系就是一元一次方程。" },
+    { title: "第（2）问：表示 $OB$ 和 $CD$", work: ["在 $y=-\\dfrac12x+3$ 中，令 $x=0$，得 $y=3$，$\\therefore B(0,3)$，$OB=3$", "$\\because PC\\perp x$ 轴，$P(a,0)$，$\\therefore$ 点 $C$、$D$ 的横坐标都是 $a$", "$\\therefore C\\left(a,-\\dfrac12a+3\\right)$，$D(a,a)$", "$\\because a>2$，$\\therefore$ 点 $P$ 在交点 $M$ 的右边，这时直线 $y=x$ 在上方，点 $D$ 在点 $C$ 的上方", "$CD=a-\\left(-\\dfrac12a+3\\right)=a+\\dfrac12a-3=\\dfrac32a-3$"], why: "$CD$ 是竖直线段，用上面点的纵坐标减下面点的纵坐标。" },
+    { title: "第（2）问：列方程求 $a$", work: ["$\\because OB=2CD$，$OB=3$，$\\therefore 3=2CD$", "$3=2\\left(\\dfrac32a-3\\right)$", "去括号，得 $3=3a-6$", "移项，得 $3a=3+6$", "合并，得 $3a=9$", "系数化为 $1$，得 $a=3$，符合 $a>2$"], why: "$OB$ 和 $CD$ 都表示出来了，代入等量关系就是一元一次方程。" },
     { title: "第（3）问：分三种情况求 $Q$", work: ["由前两问，$A(6,0)$，$B(0,3)$，$P(3,0)$，$AP=6-3=3$。以哪条线段为对角线，分三种情况。", "① $AB$ 是对角线（图中红色）：$BQ_1\\parallel PA$，$BQ_1=PA=3$。从 $P$ 到 $A$ 向右 $3$，所以从 $B(0,3)$ 向右 $3$，得 $Q_1(3,3)$", "② $AP$ 是对角线（图中蓝色）：$PQ_2\\parallel BA$，$PQ_2=BA$。从 $B$ 到 $A$ 向右 $6$、向下 $3$，所以从 $P(3,0)$ 向右 $6$、向下 $3$，得 $Q_2(9,-3)$", "③ $BP$ 是对角线（图中绿色）：$BQ_3\\parallel AP$，$BQ_3=AP=3$。从 $A$ 到 $P$ 向左 $3$，所以从 $B(0,3)$ 向左 $3$，得 $Q_3(-3,3)$", "$\\therefore$ 点 $Q$ 的坐标是 $(3,3)$ 或 $(9,-3)$ 或 $(-3,3)$"], why: "平行四边形的对边平行且相等，从一条边的起点到终点怎样走，对边也怎样走。" }],
   crux: 5, end: [5, "点 $Q$ 的坐标是 $(3,3)$ 或 $(9,-3)$ 或 $(-3,3)$"],
   check: "第（2）问把 $a=3$ 代回去：$D(3,3)$，$C\\left(3,\\dfrac32\\right)$，$CD=3-\\dfrac32=\\dfrac32$，$2CD=3$，正好等于 $OB$。",

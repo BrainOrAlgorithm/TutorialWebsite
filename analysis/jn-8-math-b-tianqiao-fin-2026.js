@@ -72,7 +72,7 @@
  "keys": [
   {
    "q": "a < b",
-   "m": "四个选项都是把 $a<b$ 的两边做同样的运算得到的。",
+   "m": "四个选项都是对 $a<b$ 的两边做同样的运算，要检查的是运算后不等号的方向写得对不对。",
    "at": [
     [
      1,
@@ -147,7 +147,7 @@
   },
   {
    "q": "因式分解",
-   "m": "右边必须是几个整式相乘，不能以加减结尾。",
+   "m": "右边必须是几个整式相乘，不能是几项相加减。",
    "at": [
     [
      1,
@@ -291,7 +291,7 @@
   }
  ],
  "pitfalls": [
-  "把左右、上下弄反：向左去改纵坐标，得 $(-5,4)$，就误判为第二象限。"
+  "把横、纵坐标弄反：向左平移却把纵坐标减 2，向下平移却把横坐标减 8，得到 $(-5,4)$，误判为第二象限，误选 B。"
  ],
  "summary": "左减右加改横坐标，下减上加改纵坐标，再看正负定象限。"
 },
@@ -608,7 +608,7 @@
  "pitfalls": [
   "把交点的纵坐标 $-2$ 当成分界线。解集说的是 $x$ 的范围，要用横坐标 3。"
  ],
- "summary": "看图解不等式：交点的横坐标定分界，谁大就找谁在上方的那一侧。",
+ "summary": "看图解不等式：交点的横坐标定分界，哪个式子大，就找这个式子的直线在上方的那一侧。",
  "figures": [
   {
    "svg": "<svg viewBox=\"0 0 381 368\" role=\"img\" aria-label=\"两条直线的交点把图分成左右两部分\"><polygon points=\"199.6,342.2 354.6,342.2 354.6,32.2 199.6,32.2\" fill=\"#e11d48\" fill-opacity=\"0.08\"/><line x1=\"32.2\" y1=\"156.2\" x2=\"354.6\" y2=\"156.2\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><polygon points=\"354.6,156.2 345.6,159.7 345.6,152.7\" fill=\"#1f2937\"/><line x1=\"106.6\" y1=\"342.2\" x2=\"106.6\" y2=\"26.0\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><polygon points=\"106.6,26.0 110.1,35.0 103.1,35.0\" fill=\"#1f2937\"/><line x1=\"88.0\" y1=\"329.8\" x2=\"199.6\" y2=\"218.2\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"199.6\" y1=\"218.2\" x2=\"354.6\" y2=\"63.2\" stroke=\"#e11d48\" stroke-width=\"3\"/><line x1=\"38.4\" y1=\"57.0\" x2=\"311.2\" y2=\"329.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"199.6\" y1=\"342.2\" x2=\"199.6\" y2=\"32.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"106.6\" y1=\"218.2\" x2=\"199.6\" y2=\"218.2\" stroke=\"#1f2937\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><circle cx=\"199.6\" cy=\"218.2\" r=\"3.4\" fill=\"#1f2937\"/><text x=\"356.6\" y=\"175.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"93.6\" y=\"34.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><text x=\"208.6\" y=\"150.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"93.6\" y=\"223.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">-2</text><text x=\"95.6\" y=\"173.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">O</text><text x=\"271.6\" y=\"83.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = kx + b</text><text x=\"251.2\" y=\"336.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = mx + n</text></svg>",
@@ -745,7 +745,7 @@
   {
    "key": "A",
    "correct": false,
-   "reason": "$3\\sqrt3=\\sqrt{27}$，要求 $DF^2=27-16=11$，而 $DF$ 是 2，对不上。"
+   "reason": "如果 $AF=3\\sqrt3$，那么 $DF^2=AF^2-AD^2=27-16=11$，而 $DF=2$，$DF^2=4$，对不上。"
   },
   {
    "key": "B",
@@ -883,9 +883,10 @@
     "又 $\\because$ $ED=EF$（旋转前后线段相等），$EH=EG$",
     "$\\therefore\\triangle EHD\\cong\\triangle EGF$（SAS）",
     "$\\therefore\\angle EGF=\\angle EHD=90^\\circ$（全等三角形的对应角相等）",
+    "上面是点 $D$ 在点 $H$ 左边的情况。点 $D$ 在点 $H$ 右边时，$\\angle DEH$ 和 $\\angle FEG$ 都等于 $90^\\circ-\\angle DEG$，还是相等，仍然得到 $\\angle EGF=90^\\circ$；点 $D$ 与点 $H$ 重合时，点 $F$ 就是点 $G$",
     "点 $E$、$G$ 不动，所以点 $D$ 在直线 $BC$ 上运动时，点 $F$ 总在过点 $G$ 且垂直于 $EG$ 的直线 $l$ 上（图中绿色虚线）"
    ],
-   "why": "$ED$ 旋转 $90^\\circ$ 得 $EF$，那就让垂线段 $EH$ 也旋转 $90^\\circ$ 得 $EG$，配成全等。点 $D$ 在点 $H$ 右边时，两个直角都减去 $\\angle DEG$，结论一样。"
+   "why": "$ED$ 旋转 $90^\\circ$ 得 $EF$，那就让垂线段 $EH$ 也旋转 $90^\\circ$ 得 $EG$，配成全等。"
   },
   {
    "title": "找 $AF$ 最短的位置",
@@ -1104,7 +1105,7 @@
   {
    "title": "写出第二批",
    "work": [
-    "第二批受益学生是第一批的 $(1+x)$ 倍：$10(1+x)$ 万人次"
+    "增长率是 $x$，第二批比第一批多 $10x$ 万人次，所以第二批是 $10+10x$ 万人次，也就是 $10(1+x)$ 万人次"
    ]
   },
   {
@@ -1120,7 +1121,7 @@
   2,
   "$10(1+x)^2=14.4$"
  ],
- "check": "解这个方程，得 $(1+x)^2=1.44$，$x=0.2$。增长率是 $20\\%$ 时，三批依次是 10、12、14.4 万人次，和题意相符。",
+ "check": "解这个方程，得 $(1+x)^2=1.44$，因为 $1+x>0$，所以 $1+x=1.2$，$x=0.2$。增长率是 $20\\%$ 时，三批依次是 10、12、14.4 万人次，和题意相符。",
  "pitfalls": [
   "写成 $10(1+2x)=14.4$。第二次增长是在第二批的基础上算的，要再乘一次 $(1+x)$。",
   "看到“第三批”就写成 3 次方。从第一批到第三批只增长了两次。"
@@ -1200,7 +1201,7 @@
    "title": "求 $\\triangle OCD$ 的面积",
    "work": [
     "$S_{\\triangle BCD}=\\dfrac12BC\\cdot CD=\\dfrac12\\times8\\times6=24$",
-    "$\\because O$ 是 $BD$ 的中点",
+    "$\\because O$ 是 $BD$ 的中点，$\\therefore CO$ 是 $\\triangle BCD$ 的中线",
     "$\\therefore S_{\\triangle OCD}=\\dfrac12S_{\\triangle BCD}=\\dfrac12\\times24=12$（中线把三角形分成面积相等的两部分）"
    ]
   },
@@ -1224,7 +1225,7 @@
  "pitfalls": [
   "想分别求 $PE$ 和 $PF$。点 $P$ 的位置没有给定，两条线段各自的长度求不出来，只能求和。"
  ],
- "summary": "求两条垂线段的和，就连接公共点，把大三角形拆成两个小三角形，用面积列式。",
+ "summary": "求两条垂线段的和，就从两条垂线段的公共端点向三角形的顶点连线，把大三角形拆成两个小三角形，用面积列式。",
  "figures": [
   {
    "svg": "<svg viewBox=\"0 0 360 284\" role=\"img\" aria-label=\"连接 OP 把三角形 OCD 分成两个三角形\"><polygon points=\"180,142 332,161.0 332,28\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"180,142 332,161.0 332,256\" fill=\"#2563eb\" fill-opacity=\"0.14\"/><polygon points=\"28,28 28,256 332,256 332,28\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"28\" y1=\"28\" x2=\"332\" y2=\"256\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"256\" x2=\"332\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"332\" y1=\"161.0\" x2=\"268.2\" y2=\"75.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"332\" y1=\"161.0\" x2=\"286.4\" y2=\"221.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"142\" x2=\"332\" y2=\"161.0\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><polyline points=\"261.0,81.3 266.4,88.5 273.6,83.1\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><polyline points=\"279.2,216.4 284.6,209.2 291.8,214.6\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"15\" y=\"27\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">A</text><text x=\"15\" y=\"269\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">B</text><text x=\"345\" y=\"269\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">C</text><text x=\"345\" y=\"27\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">D</text><text x=\"164\" y=\"147\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">O</text><text x=\"346\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">P</text><text x=\"260.2\" y=\"69.9\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">E</text><text x=\"278.4\" y=\"238.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">F</text></svg>",
@@ -1356,7 +1357,7 @@
  ],
  "check": "$CF=\\dfrac18$ 时，$B'F=\\dfrac78$。$CF^2+CB'^2=\\dfrac{1}{64}+\\dfrac{48}{64}=\\dfrac{49}{64}$，正好等于 $\\left(\\dfrac78\\right)^2$。",
  "pitfalls": [
-  "没有发现 $\\angle B'CF=90^\\circ$，找不到能列方程的直角三角形。看到 $60^\\circ$ 角和中点，先连接等边三角形的中线。"
+  "没有发现 $\\angle B'CF=90^\\circ$，找不到能列方程的直角三角形。看到 $\\angle D=60^\\circ$ 和 $AD$ 的中点 $B'$，就连接 $AC$ 得到等边三角形 $ACD$，再连接中线 $CB'$。"
  ],
  "summary": "折叠求线段长：把要求的线段设为 $x$，用折叠得到的相等线段，在直角三角形里用勾股定理列方程。",
  "figures": [
@@ -1446,7 +1447,7 @@
   {
    "title": "找公共部分，写整数解",
    "work": [
-    "由 $x\\le0$ 和 $x>-3$，得不等式组的解集是 $-3<x\\le0$",
+    "在数轴上画出 $x\\le0$（蓝线）和 $x>-3$（绿线），公共部分（图中粉色区域）是 $-3<x\\le0$，这就是不等式组的解集",
     "所有整数解是 $-2$，$-1$，$0$"
    ],
    "why": "$x>-3$ 没有等号，$-3$ 取不到；$x\\le0$ 有等号，$0$ 能取到。"
@@ -1535,7 +1536,7 @@
    "m": "顺序不能反，先化成最简，再代数。"
   }
  ],
- "idea": "先算括号，再把除式分解因式并约分，接着除法变乘法，最后代入。",
+ "idea": "先算括号，再把除号后面的分式（叫做除式）分解因式并约分，接着除法变乘法，最后代入。",
  "steps": [
   {
    "title": "算括号里的加法",
@@ -1739,6 +1740,7 @@
    "work": [
     "$\\because AD=BC$，$AG=CH$",
     "$\\therefore AD-AG=BC-CH$（等式的性质）",
+    "$\\because AD-AG=DG$，$BC-CH=BH$（点 $G$ 在 $AD$ 上，点 $H$ 在 $BC$ 上）",
     "$\\therefore DG=BH$"
    ]
   }
@@ -1755,7 +1757,7 @@
  "summary": "证明两条线段相等：先看这两条线段是不是“相等的整体减去相等的部分”，再用全等证明那部分相等。"
 },
 "20": {
- "answer": "（1）画图见下图，平移距离为 $\\sqrt{34}$；（2）画图见下图；（3）$P(4,1)$",
+ "answer": "（1）画图见下图，$A_1(1,-3)$，$B_1(5,-2)$，$C_1(3,0)$，平移距离为 $\\sqrt{34}$；（2）画图见下图，$A_2(0,4)$，$B_2(1,0)$，$C_2(3,2)$；（3）$P(4,1)$",
  "knowledge": [
   {
    "name": "平移的性质",
@@ -1816,7 +1818,7 @@
    ]
   }
  ],
- "idea": "（1）由 $A\\to A_1$ 找平移规律；（2）用旋转的坐标规律求点；（3）找两组对应点连线的垂直平分线的交点。",
+ "idea": "（1）由 $A\\to A_1$ 找平移规律；（2）用旋转的坐标规律求点；（3）点 $P$ 到每组对应点的距离相等，用 $C_2$、$C_1$ 求点 $P$ 的纵坐标，再用 $B_2$、$B_1$ 求点 $P$ 的横坐标。",
  "steps": [
   {
    "title": "（1）画 $\\triangle A_1B_1C_1$",
@@ -1859,7 +1861,8 @@
    "title": "（3）由 $B_2$、$B_1$ 求点 $P$ 的横坐标",
    "work": [
     "$\\because$ $PB_2=PB_1$，$B_2(1,0)$，$B_1(5,-2)$",
-    "$\\therefore(p-1)^2+(1-0)^2=(p-5)^2+(1+2)^2$（勾股定理）",
+    "点 $P(p,1)$ 和 $B_2$ 的横坐标的差是 $p-1$，纵坐标的差是 $1-0=1$；点 $P$ 和 $B_1$ 的横坐标的差是 $p-5$，纵坐标的差是 $1-(-2)=3$",
+    "$\\therefore(p-1)^2+1^2=(p-5)^2+3^2$（勾股定理）",
     "去括号，得 $p^2-2p+1+1=p^2-10p+25+9$",
     "移项、合并，得 $8p=32$",
     "系数化为 1，得 $p=4$",
@@ -1960,7 +1963,7 @@
   },
   {
    "q": "四边形 ABQP 是矩形",
-   "m": "只要 $AP=BQ$。",
+   "m": "$AP\\parallel BQ$ 和 $\\angle B=90^\\circ$ 已经有了，只差 $AP=BQ$。",
    "at": [
     [
      2,
@@ -1970,7 +1973,7 @@
   },
   {
    "q": "四边形 AQCP 是菱形",
-   "m": "只要 $AQ=CQ$。",
+   "m": "四边形 $AQCP$ 已经是平行四边形，只差一组邻边相等，用 $AQ=CQ$。",
    "at": [
     [
      4,
@@ -1997,9 +2000,9 @@
     "$\\therefore$ 当 $AP=BQ$ 时，四边形 $ABQP$ 是平行四边形（一组对边平行且相等）",
     "又 $\\because\\angle B=90^\\circ$",
     "$\\therefore$ 这时四边形 $ABQP$ 是矩形（有一个角是直角的平行四边形是矩形）",
-    "$8-t=t$",
-    "$2t=8$",
-    "$t=4$"
+    "由 $AP=BQ$，得 $8-t=t$",
+    "移项、合并，得 $2t=8$",
+    "系数化为 1，得 $t=4$"
    ]
   },
   {
@@ -2018,11 +2021,11 @@
     "当 $AQ=CQ$ 时，四边形 $AQCP$ 是菱形（有一组邻边相等的平行四边形是菱形）",
     "在 $\\mathrm{Rt}\\triangle ABQ$ 中，$AB=4$，$BQ=t$",
     "$\\therefore AQ^2=AB^2+BQ^2=16+t^2$（勾股定理）",
-    "由 $AQ^2=CQ^2$，得 $16+t^2=(8-t)^2$",
+    "$\\because AQ=CQ$，$CQ=8-t$，$\\therefore AQ^2=CQ^2$，即 $16+t^2=(8-t)^2$",
     "去括号，得 $16+t^2=64-16t+t^2$",
     "移项、合并，得 $16t=48$",
     "系数化为 1，得 $t=3$",
-    "$t=4$ 和 $t=3$ 都在 $0\\le t\\le8$ 内，符合题意"
+    "点 $P$、$Q$ 都走 8 cm，速度是 1 cm/s，所以 $0\\le t\\le8$。$t=4$ 和 $t=3$ 都在这个范围内，符合题意"
    ]
   }
  ],
@@ -2119,7 +2122,7 @@
   {
    "title": "（2）解方程求进价",
    "work": [
-    "$\\dfrac{2000}{x}=\\dfrac{1200}{x-20}$",
+    "用解法一的方程，$x$ 表示甲种商品每件的进价：$\\dfrac{2000}{x}=\\dfrac{1200}{x-20}$",
     "两边同乘 $x(x-20)$，得 $2000(x-20)=1200x$",
     "去括号，得 $2000x-40000=1200x$",
     "移项、合并，得 $800x=40000$",
@@ -2133,7 +2136,7 @@
    "title": "（3）求甲商品件数的范围",
    "work": [
     "设购进甲种商品 $a$ 件，则购进乙种商品 $(40-a)$ 件",
-    "$50a+30(40-a)\\le1420$（总进价不超过 1420 元）",
+    "$50a+30(40-a)\\le1420$（甲每件进价 50 元，乙每件进价 30 元，总进价不超过 1420 元）",
     "去括号，得 $50a+1200-30a\\le1420$",
     "移项、合并，得 $20a\\le220$",
     "两边除以 20，得 $a\\le11$"
@@ -2143,7 +2146,8 @@
    "title": "（3）求最大利润",
    "work": [
     "甲种商品每件利润：$80-50=30$（元），乙种商品每件利润：$45-30=15$（元）",
-    "$W=30a+15(40-a)$",
+    "总利润等于两种商品的利润相加：$W=30a+15(40-a)$",
+    "$=30a+600-15a$",
     "$=15a+600$",
     "$\\because15>0$",
     "$\\therefore W$ 随 $a$ 的增大而增大（一次函数的增减性）",
@@ -2171,7 +2175,7 @@
  "knowledge": [
   {
    "name": "配方法",
-   "content": "$x^2+2px+p^2=(x+p)^2$。先看一次项系数，取一半再平方，就凑成完全平方。"
+   "content": "$x^2+2px+p^2=(x+p)^2$。二次项系数是 1 时，先把一次项系数取一半，再平方，加上这个数就凑成完全平方。"
   },
   {
    "name": "平方的非负性",
@@ -2246,7 +2250,8 @@
     "和 $(a-m)^2+n^2$ 对照，得 $m=4$，$n^2=9$",
     "$\\therefore n=3$ 或 $n=-3$（平方等于 9 的数有两个）",
     "$\\therefore mn=4\\times3=12$ 或 $mn=4\\times(-3)=-12$，即 $mn=\\pm12$"
-   ]
+   ],
+   "why": "一次项系数 $-8$ 的一半是 $-4$，$(-4)^2=16$，所以把 25 拆成 $16+9$。"
   },
   {
    "title": "（3）配成两个平方，求 $k$",
@@ -2259,7 +2264,7 @@
     "$\\therefore M$ 是两个整数的平方和，$M$ 是“和谐数”",
     "所以符合条件的一个 $k$ 值是 9"
    ],
-   "why": "$4ab=2\\cdot a\\cdot2b$，要和 $a^2$ 配方就需要 $(2b)^2=4b^2$，所以从 $5b^2$ 里拆出 $4b^2$。"
+   "why": "$4ab=2\\cdot a\\cdot2b$，要和 $a^2$ 配方就需要 $(2b)^2=4b^2$，所以从 $5b^2$ 里拆出 $4b^2$。$b^2-6b$ 要加 9 才能配成 $(b-3)^2$，加了 9 就要再减 9，式子的值才不变。"
   },
   {
    "title": "（4）求 $y-x$ 的最小值",
@@ -2271,7 +2276,8 @@
     "$\\because(x-3)^2\\ge0$（平方的非负性）",
     "$\\therefore(x-3)^2+1\\ge1$",
     "$\\therefore$ 当 $x-3=0$，即 $x=3$ 时，$y-x$ 取得最小值 1"
-   ]
+   ],
+   "why": "一次项系数 $-6$ 的一半是 $-3$，$(-3)^2=9$，所以把 10 拆成 $9+1$。"
   }
  ],
  "crux": 3,
@@ -2387,11 +2393,11 @@
   {
    "title": "（2）作等腰直角三角形，求点 $F$",
    "work": [
-    "令 $y=0$，由 $\\dfrac12x+1=0$ 得 $x=-2$，所以 $D(-2,0)$",
+    "点 $D$ 是 $l_1$ 与 $x$ 轴的交点。在 $y=\\dfrac12x+1$ 中令 $y=0$，得 $\\dfrac12x+1=0$，$x=-2$，所以 $D(-2,0)$",
     "在 $CD$ 上方作 $CF\\perp CD$，使 $CF=CD$（图中红色虚线），连接 $DF$，则 $\\triangle CDF$ 是等腰直角三角形，$\\angle CDF=45^\\circ$",
     "过点 $C$ 作 $x$ 轴的垂线，垂足是 $M(2,0)$；过点 $F$ 作 $FN\\perp MC$，交 $MC$ 的延长线于点 $N$（图中绿色虚线）",
     "$\\because\\angle DCF=90^\\circ$",
-    "$\\therefore\\angle DCM+\\angle FCN=90^\\circ$（平角是 $180^\\circ$）",
+    "$\\therefore\\angle DCM+\\angle FCN=180^\\circ-90^\\circ=90^\\circ$（点 $M$、$C$、$N$ 在同一条直线上，平角是 $180^\\circ$）",
     "$\\because\\angle DCM+\\angle CDM=90^\\circ$（直角三角形的两个锐角互余）",
     "$\\therefore\\angle CDM=\\angle FCN$（同角的余角相等）",
     "又 $\\because\\angle DMC=\\angle CNF=90^\\circ$，$CD=FC$",
@@ -2424,6 +2430,7 @@
     "移项、合并，得 $2x=14$，$x=7$",
     "把 $x=7$ 代入 $l_2$，得 $y=-7+4=-3$",
     "$\\therefore E_2(7,-3)$",
+    "$-\\dfrac12$ 和 7 都大于 $-2$，点 $E_1$、$E_2$ 和点 $F$、$F'$ 一样，都在点 $D$ 的右侧，所以 $\\angle CDE$ 是 $45^\\circ$，不是 $135^\\circ$",
     "综上，存在点 $E$，坐标是 $(7,-3)$ 或 $\\left(-\\dfrac12,\\dfrac92\\right)$"
    ]
   },
@@ -2615,7 +2622,7 @@
   {
    "title": "（2）证明 $CG=\\dfrac12BD$",
    "work": [
-    "$\\because$ $AC=CF$，$G$ 是 $AE$ 的中点",
+    "$\\because$ $AC=CF$，点 $C$ 在 $AF$ 上，$\\therefore C$ 是 $AF$ 的中点；又 $G$ 是 $AE$ 的中点",
     "$\\therefore CG$ 是 $\\triangle AEF$ 的中位线（连接两边中点的线段）",
     "$\\therefore CG=\\dfrac12EF$（三角形的中位线定理）",
     "$\\because EF=BD$",
@@ -2645,7 +2652,7 @@
     "$\\because AF=$ $AC+CF=8+15=23$",
     "$\\therefore AH=\\dfrac12AF=\\dfrac{23}{2}$",
     "$\\therefore CH=AH-AC=\\dfrac{23}{2}-8=\\dfrac72$",
-    "点 $H$ 不动，$\\angle AHG$ 总是 $30^\\circ$，所以点 $G$ 总在一条固定的直线 $HG$ 上"
+    "点 $A$、$F$ 不动，所以 $AF$ 的中点 $H$ 也不动；$\\angle AHG$ 总是 $30^\\circ$，所以点 $G$ 总在一条固定的直线 $HG$ 上"
    ],
    "why": "已经有中点 $G$，再取中点 $H$，就能用中位线把 $30^\\circ$ 角移到点 $H$ 处。"
   },
@@ -2659,7 +2666,7 @@
     "$\\therefore$ 点 $G$ 到达点 $K$ 时，$CG$ 最短",
     "这时 $GH=\\sqrt{CH^2-CK^2}=\\sqrt{\\dfrac{49}{4}-\\dfrac{49}{16}}=\\dfrac{7\\sqrt3}{4}$（勾股定理），$BD=2GH=\\dfrac{7\\sqrt3}{2}\\approx6.06$",
     "$\\because AB>BC-AC=15-8=7$（三角形两边之差小于第三边）",
-    "$\\therefore BD<AB$，点 $D$ 在线段 $AB$ 上，能取到",
+    "$\\therefore BD<AB$，这样的点 $D$ 在线段 $AB$ 上，所以点 $G$ 能到达点 $K$",
     "$\\therefore$ $CG$ 的最小值是 $\\dfrac74$"
    ]
   }

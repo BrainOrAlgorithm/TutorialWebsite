@@ -74,7 +74,7 @@
   knowledge: [{ name: "列代数式", content: "总价 $=$ 单价 $\\times$ 数量。有几种票，就分别算出每种票的总价，再相加。" }],
   idea: "先分别算成人和学生各付多少元，再相加。",
   steps: [
-    { title: "分别算两种票的总价", work: ["成人：每张 $40$ 元，$x$ 张，共 $40x$ 元", "学生：每张 $20$ 元，$y$ 张，共 $20y$ 元"], why: "两种票的单价不同，不能放在一起乘。" },
+    { title: "分别算两种票的总价", work: ["成人 $x$ 名，要买 $x$ 张成人票，每张 $40$ 元，共 $40x$ 元", "学生 $y$ 名，要买 $y$ 张学生票，每张 $20$ 元，共 $20y$ 元"], why: "两种票的单价不同，不能放在一起乘。" },
     { title: "相加", work: ["门票一共 $(40x+20y)$ 元"], why: "$40x$ 和 $20y$ 的字母不同，不是同类项，不能再合并。" }],
   crux: 1, end: [2, "$(40x+20y)$"],
   options: [
@@ -98,7 +98,7 @@
   idea: "每个选项都先判断两项是不是同类项，是同类项的再算系数。",
   steps: [
     { title: "是同类项的，合并系数", work: ["A：$-y^{2}-y^{2}=(-1-1)y^{2}=-2y^{2}$", "C：$5xy-2xy=(5-2)xy=3xy$"], why: "A、C 里两项的字母和指数都相同，可以合并。" },
-    { title: "不是同类项的，不能合并", work: ["B：$x^{2}$ 与 $x^{3}$ 的指数不同，不能合并", "D：$4a^{2}b$ 与 $2a^{2}$ 的字母不同，不能合并"], why: "B、D 的右边只剩一项，说明它们做了合并，所以要检查能不能合并。" }],
+    { title: "不是同类项的，不能合并", work: ["B：$x^{2}$ 与 $x^{3}$ 的指数不同，不能合并", "D：$4a^{2}b$ 与 $2a^{2}$ 的字母不同，不能合并"], why: "选项 B、D 的等号右边都只剩一项，说明这两个选项把左边的两项合并了，所以要检查能不能合并。" }],
   crux: 2, end: [1, "$5xy-2xy=(5-2)xy=3xy$"],
   options: [
     { key: "A", correct: false, reason: "把第二项前面的“$-$”看成了“$+$”，才会得到 $0$。" },
@@ -132,13 +132,13 @@
 "8": { answer: "B",
   keys: [
     { q: "错误", m: "要找的是说错了的那一句，说得对的不选。", at: [["idea", "找出说错的一句"]] },
-    { q: "(m²n)/5 不是整式", src: "选项 B", m: "分母是数字 $5$，没有字母，它就是 $\\dfrac{1}{5}$ 乘 $m^{2}n$。", at: [[1, "$\\dfrac{m^{2}n}{5}=\\dfrac{1}{5}m^{2}n$"]] }],
+    { q: "(m²n)/5 不是整式", src: "选项 B", m: "分母 $5$ 是数字，不是字母，所以这个式子可以写成 $\\dfrac{1}{5}$ 乘 $m^{2}n$。", at: [[1, "$\\dfrac{m^{2}n}{5}=\\dfrac{1}{5}m^{2}n$"]] }],
   knowledge: [
     { name: "单项式", content: "数与字母的乘积叫单项式，单独一个数或一个字母也是单项式。所有字母的指数和叫单项式的次数。" },
     { name: "多项式", content: "几个单项式的和叫多项式。有几个单项式就是几项式，次数最高的项的次数就是多项式的次数。" },
     { name: "整式", content: "单项式和多项式统称整式。分母里有字母的式子不是整式；分母只是数字的，可以是整式。" }],
   idea: "用单项式、多项式、整式的定义逐项判断，找出说错的一句。",
-  steps: [{ title: "判断 $\\dfrac{m^{2}n}{5}$ 是不是整式", work: ["$\\dfrac{m^{2}n}{5}=\\dfrac{1}{5}m^{2}n$", "它是数 $\\dfrac{1}{5}$ 与字母的乘积，是单项式，所以是整式"], why: "除以 $5$ 就是乘 $\\dfrac{1}{5}$，改写以后就能看出它是单项式。" }],
+  steps: [{ title: "判断 $\\dfrac{m^{2}n}{5}$ 是不是整式", work: ["$\\dfrac{m^{2}n}{5}=\\dfrac{1}{5}m^{2}n$", "$\\dfrac{1}{5}m^{2}n$ 是数 $\\dfrac{1}{5}$ 与字母的乘积，是单项式；单项式都是整式，所以 $\\dfrac{m^{2}n}{5}$ 是整式"], why: "除以 $5$ 就是乘 $\\dfrac{1}{5}$，改写以后就能看出 $\\dfrac{m^{2}n}{5}$ 是单项式。" }],
   options: [
     { key: "A", correct: true, reason: "$7y^{2}$ 是数 $7$ 与字母 $y$、$y$ 的乘积，是单项式，说得对。" },
     { key: "B", correct: false, reason: "看到分数线就以为不是整式，说错了。要看分母里有没有字母。" },
@@ -175,11 +175,11 @@
     { q: "向左转 + 向后转 = 向右转", m: "$3$ 和 $2$ 合起来得 $1$，正好用来求 $b$ 和 $c$。", at: [[3, "所以 $b=1$"], [3, "所以 $c=1$"]] },
     { q: "说法错误", m: "要选的是写错了的那一个。", at: [["idea", "找出写错的一个"]] }],
   knowledge: [{ name: "读懂新的规定", content: "题目给出新的“加法”时，按题目规定的意思算，不能按普通加法算。这里的“$+$”表示连续做两个口令。" }],
-  idea: "看每个字母在表里的哪一行、哪一列，把两个数字换成口令，连续做一遍，找出写错的一个。",
+  idea: "看每个字母在表里的哪一行、哪一列，把这一行最左边的数字和这一列最上边的数字换成口令，连续做一遍，找出写错的一个。",
   steps: [
     { title: "弄清数字代表的口令", work: ["$0$ 立正，$1$ 向右转，$2$ 向后转，$3$ 向左转"], why: "表里只有数字，换成口令才知道怎样相加。" },
-    { title: "求 $a$", work: ["$a$ 在“$3$”这一行、“$1$”这一列，表示向左转 $+$ 向右转", "先向左转，再向右转，回到原来的方向，就是立正，所以 $a=0$"], why: "题目已经告诉我们“向右转 + 向左转 = 立正”，两个口令交换先后，结果一样。" },
-    { title: "求 $b$、$c$、$d$", work: ["$b$ 在“$3$”行“$2$”列：向左转 $+$ 向后转 $=$ 向右转，所以 $b=1$", "$c$ 在“$2$”行“$3$”列：向后转 $+$ 向左转 $=$ 向右转，所以 $c=1$", "$d$ 在“$2$”行“$1$”列：向后转 $+$ 向右转 $=$ 向左转，所以 $d=3$"], why: "用同样的办法把另外三个也算出来，确认只有一个写错。" }],
+    { title: "求 $a$", work: ["$a$ 所在的行，最左边写着 $3$；$a$ 所在的列，最上边写着 $1$，所以 $a$ 表示向左转 $+$ 向右转", "先向左转，再向右转，回到原来的方向，就是立正，所以 $a=0$"], why: "题目已经告诉我们“向右转 + 向左转 = 立正”，两个口令交换先后，结果一样。" },
+    { title: "求 $b$、$c$、$d$", work: ["$b$ 在“$3$”行“$2$”列：向左转 $+$ 向后转 $=$ 向右转（题目给的例子），所以 $b=1$", "$c$ 在“$2$”行“$3$”列：向后转 $+$ 向左转 $=$ 向右转（和 $b$ 的两个口令一样，只是交换了先后），所以 $c=1$", "$d$ 在“$2$”行“$1$”列：向后转 $+$ 向右转。向后转等于向右转 $2$ 次，再向右转 $1$ 次，一共向右转 $3$ 次，和向左转 $1$ 次朝的方向相同，所以 $d=3$"], why: "用同样的办法把另外三个也算出来，确认只有一个写错。" }],
   crux: 2, end: [2, "所以 $a=0$"],
   options: [
     { key: "A", correct: false, reason: "$a$ 应该是 $0$。写成 $2$ 就变成“向后转”了。" },
@@ -266,7 +266,7 @@
   knowledge: [{ name: "找数字规律", content: "先看同一个图形里几个数之间的关系，再用另外几个图形检验，都成立才是规律。" }],
   idea: "先找出左、右两个数的关系，再找出下面的数怎样由左、右两个数算出来。",
   steps: [
-    { title: "找规律", work: ["右边的数比左边的数大 $1$", "$1^{2}+2^{2}=5$", "$2^{2}+3^{2}=13$", "$3^{2}+4^{2}=25$", "下面的数等于左、右两个数的平方和"], why: "$25$ 是 $9$ 与 $16$ 的和，$9$ 是 $3$ 的平方，$16$ 是 $4$ 的平方，由此想到平方和。" },
+    { title: "找规律", work: ["右边的数比左边的数大 $1$", "第一个三角形：$1^{2}+2^{2}=5$", "第二个三角形：$2^{2}+3^{2}=13$", "第三个三角形：$3^{2}+4^{2}=25$", "规律：左边的数的平方，加上右边的数的平方，等于下面的数"], why: "看第三个三角形：$25$ 是 $9$ 与 $16$ 的和，$9$ 是 $3$ 的平方，$16$ 是 $4$ 的平方，由此想到把左、右两个数分别平方，再相加。" },
     { title: "用到最后一个三角形", work: ["右边的数：$6+1=7$", "$y=6^{2}+7^{2}=36+49=85$"], why: "右边的数没有写出来，要先按规律补上。" }],
   crux: 1, end: [2, "$y=6^{2}+7^{2}=36+49=85$"],
   check: "换一个规律验证：前三个三角形里，下面的数也等于左右两数乘积的 $2$ 倍加 $1$，如 $2\\times3\\times4+1=25$。最后一个是 $2\\times6\\times7+1=85$，结果一样。",
@@ -332,13 +332,13 @@
     { q: "从左面看", src: "20 题图 2 的第二个图", m: "从左到右依次是后排、中排、前排，最高分别是 $1$、$1$、$3$ 层。", at: [[4, "后排、中排最高都是 $1$ 层"]] },
     { q: "从正面看", src: "20 题图 2 的第一个图", m: "从左到右三列，最高分别是 $3$、$1$、$2$ 层。", at: [[5, "左列最高 $3$ 层"], [5, "右列最高 $2$ 层"]] }],
   knowledge: [
-    { name: "从三个方向看几何体", content: "从正面看能知道每一列最高几层；从左面看能知道每一排最高几层；从上面看能知道最底层哪些位置有小正方体。" },
+    { name: "从三个方向看几何体", content: "从左到右数叫列，从前到后数叫排。从正面看能知道每一列最高几层；从左面看能知道每一排最高几层；从上面看能知道最底层哪些位置有小正方体。" },
     { name: "由三个图求小正方体的个数", content: "在从上面看到的图里，给每个位置写上这个位置叠了几个小正方体，再把这些数相加。" }],
   idea: "第（1）问数每一列最高几层，照着画。第（2）问在“从上面看”的图里，给每个位置填上层数，最后相加。",
   steps: [
     { title: "第（1）问：从正面看", work: ["从左到右三列，最高分别是 $2$、$1$、$1$ 层", "所以依次画 $2$ 个、$1$ 个、$1$ 个小正方形，底边对齐"], why: "前面多出来的一个小正方体在中间一列，中间一列还是 $1$ 层高，所以不多画。" },
     { title: "第（1）问：从左面看", work: ["几何体有前、后两排，后排最高 $2$ 层，前排最高 $1$ 层", "左边一列画 $2$ 个，右边一列画 $1$ 个"], why: "站在左边看，后排在自己的左手边，前排在自己的右手边。" },
-    { title: "第（2）问：看最底层有几个位置", work: ["从上面看，后排只有右列 $1$ 个位置", "中排有左列、右列 $2$ 个位置", "前排有左、中、右 $3$ 个位置", "一共 $6$ 个位置"], why: "每个位置上至少有 $1$ 个小正方体，先把位置找全，才不会漏数。" },
+    { title: "第（2）问：看最底层有几个位置", work: ["在“从上面看”的图里，最上面一行是后排，中间一行是中排，最下面一行是前排", "后排只有右列 $1$ 个位置", "中排有左列、右列 $2$ 个位置", "前排有左、中、右 $3$ 个位置", "一共 $6$ 个位置"], why: "每个位置上至少有 $1$ 个小正方体，先把位置找全，才不会漏数。" },
     { title: "用“从左面看”填后排和中排", work: ["后排、中排最高都是 $1$ 层，所以后排的 $1$ 个位置和中排的 $2$ 个位置都填 $1$"], why: "最高只有 $1$ 层，这些位置就只能是 $1$，马上能定下来。" },
     { title: "用“从正面看”填前排", work: ["左列最高 $3$ 层，左列的中排是 $1$，所以左列的前排填 $3$", "中列最高 $1$ 层，中列只有前排，填 $1$", "右列最高 $2$ 层，右列的后排、中排都是 $1$，所以右列的前排填 $2$"], why: "每一列的最高层数一定出现在这一列的某个位置，后排和中排都不够高，就只能是前排。" },
     { title: "相加", work: ["后排 $1$，中排 $1+1=2$，前排 $3+1+2=6$", "$1+2+6=9$，所以有 $9$ 个小正方体"], why: "每个位置上的数就是那里叠了几个，加起来就是总数。" }],
@@ -353,7 +353,7 @@
   keys: [
     { q: "上部是个半圆", m: "半圆的直径就是正方形的上边，长 $2a$，所以半径是 $a$。", at: [[1, "$\\dfrac{1}{2}\\times\\pi\\times a^{2}=\\dfrac{\\pi}{2}a^{2}$"], [3, "$\\dfrac{1}{2}\\times2\\pi a=\\pi a$"]] },
     { q: "边长相同的四个小正方形", m: "两个小正方形并排，大正方形的边长是 $2a$。", at: [[1, "$4\\times a^{2}=4a^{2}$"], [2, "$6\\times2a=12a$"]] },
-    { q: "窗框（即图中实线部分）的总长", m: "图中每一条实线都要算，里面的线也要算，不只是外面一圈。", at: [[2, "横线 $3$ 条，竖线 $3$ 条"], [3, "半圆里面有 $3$ 条半径"]] },
+    { q: "窗框（即图中实线部分）的总长", m: "图中每一条实线都要算，里面的线也要算，不只是外面一圈。", at: [[2, "横线 $3$ 条"], [2, "竖线 $3$ 条"], [3, "半圆里面有 $3$ 条半径"]] },
     { q: "a = 1/2", m: "代入第（1）问的面积公式。", at: [[4, "$\\left(4+\\dfrac{\\pi}{2}\\right)\\times\\left(\\dfrac{1}{2}\\right)^{2}$"]] },
     { q: "每平方米 80 元", m: "玻璃的花费等于面积乘 $80$。", at: [[5, "$80\\times\\left(1+\\dfrac{\\pi}{8}\\right)=80+10\\pi$"]] },
     { q: "结果保留 π", m: "不用把 $\\pi$ 换成 $3.14$。", at: [[5, "$80\\times\\left(1+\\dfrac{\\pi}{8}\\right)=80+10\\pi$"]] }],
@@ -363,10 +363,10 @@
   idea: "面积等于四个小正方形加一个半圆。窗框总长把线分成三类来数：横线和竖线、半圆里的半径、弧线。",
   steps: [
     { title: "第（1）问：求窗户的面积", work: ["四个小正方形：$4\\times a^{2}=4a^{2}$", "半圆的半径是 $2a\\div2=a$，半圆的面积：$\\dfrac{1}{2}\\times\\pi\\times a^{2}=\\dfrac{\\pi}{2}a^{2}$", "窗户的面积：$4a^{2}+\\dfrac{\\pi}{2}a^{2}=\\left(4+\\dfrac{\\pi}{2}\\right)a^{2}$（$\\text{m}^{2}$）"], why: "窗户由两种会算面积的图形拼成，分开算再相加。" },
-    { title: "第（1）问：数正方形部分的线", work: ["横线 $3$ 条，竖线 $3$ 条，每条长 $2a$（图中蓝线和黑线）", "$6\\times2a=12a$"], why: "相邻小正方形共用一条边，按整条线来数，就不会重复。" },
-    { title: "第（1）问：数半圆部分的线，再相加", work: ["半圆里面有 $3$ 条半径，每条长 $a$（图中绿线），共 $3a$", "半圆的弧长：$\\dfrac{1}{2}\\times2\\pi a=\\pi a$（图中红线）", "窗框的总长：$12a+3a+\\pi a=(15+\\pi)a$（$\\text{m}$）"], why: "半圆下面的直径就是正方形最上面的横线，上一步已经算过，这里不能再算。" },
-    { title: "第（2）问：求玻璃的面积", work: ["把 $a=\\dfrac{1}{2}$ 代入：$\\left(4+\\dfrac{\\pi}{2}\\right)\\times\\left(\\dfrac{1}{2}\\right)^{2}$", "$=\\left(4+\\dfrac{\\pi}{2}\\right)\\times\\dfrac{1}{4}$", "$=1+\\dfrac{\\pi}{8}$（$\\text{m}^{2}$）"], why: "玻璃按平方米收费，所以用第（1）问的面积，不用窗框的长度。" },
-    { title: "第（2）问：求花费", work: ["$80\\times\\left(1+\\dfrac{\\pi}{8}\\right)=80+10\\pi$（元）"], why: "单价乘面积就是总价，$80$ 要乘括号里的每一项。" }],
+    { title: "第（1）问：数正方形部分的线", work: ["横线 $3$ 条（图解中的蓝线），竖线 $3$ 条（图解中的黑线），每条长 $2a$", "$6\\times2a=12a$"], why: "相邻小正方形共用一条边，按整条线来数，就不会重复。" },
+    { title: "第（1）问：数半圆部分的线，再相加", work: ["半圆里面有 $3$ 条半径，每条长 $a$（图解中的绿线），共 $3a$", "半圆的弧长：$\\dfrac{1}{2}\\times2\\pi a=\\pi a$（图解中的红线）", "窗框的总长：$12a+3a+\\pi a=(15+\\pi)a$（$\\text{m}$）"], why: "半圆下面的直径就是正方形最上面的横线，上一步已经算过，这里不能再算。" },
+    { title: "第（2）问：求玻璃的面积", work: ["把 $a=\\dfrac{1}{2}$ 代入：$\\left(4+\\dfrac{\\pi}{2}\\right)\\times\\left(\\dfrac{1}{2}\\right)^{2}$", "$=\\left(4+\\dfrac{\\pi}{2}\\right)\\times\\dfrac{1}{4}$", "$=4\\times\\dfrac{1}{4}+\\dfrac{\\pi}{2}\\times\\dfrac{1}{4}$", "$=1+\\dfrac{\\pi}{8}$（$\\text{m}^{2}$）"], why: "玻璃按平方米收费，所以用第（1）问的面积，不用窗框的长度。" },
+    { title: "第（2）问：求花费", work: ["$80\\times\\left(1+\\dfrac{\\pi}{8}\\right)=80+10\\pi$（元）"], why: "单价乘面积就是总价。$80$ 要乘括号里的每一项：$80\\times1=80$，$80\\times\\dfrac{\\pi}{8}=10\\pi$。" }],
   crux: 3, end: [5, "$80\\times\\left(1+\\dfrac{\\pi}{8}\\right)=80+10\\pi$"],
   figures: [{ svg: '<svg viewBox="0 0 380 268" xmlns="http://www.w3.org/2000/svg"><line x1="118" y1="92" x2="118" y2="236" stroke="#1f2937" stroke-width="2.4"/><line x1="190" y1="92" x2="190" y2="236" stroke="#1f2937" stroke-width="2.4"/><line x1="262" y1="92" x2="262" y2="236" stroke="#1f2937" stroke-width="2.4"/><line x1="118" y1="92" x2="262" y2="92" stroke="#2563eb" stroke-width="2.4"/><line x1="118" y1="164" x2="262" y2="164" stroke="#2563eb" stroke-width="2.4"/><line x1="118" y1="236" x2="262" y2="236" stroke="#2563eb" stroke-width="2.4"/><line x1="190" y1="92" x2="240.9" y2="41.1" stroke="#16a34a" stroke-width="2.4"/><line x1="190" y1="92" x2="190" y2="20" stroke="#16a34a" stroke-width="2.4"/><line x1="190" y1="92" x2="139.1" y2="41.1" stroke="#16a34a" stroke-width="2.4"/><path d="M118 92 A72 72 0 0 1 262 92" fill="none" stroke="#e11d48" stroke-width="2.6"/><text x="278" y="133" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#1f2937">a</text><text x="278" y="205" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#1f2937">a</text><text x="154" y="256" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#1f2937">a</text><text x="226" y="256" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#1f2937">a</text><text x="200" y="50" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#16a34a">a</text></svg>', caption: "把窗框的线分类来数", legend: [{ color: "#2563eb", style: "solid", label: "横线 $3$ 条，每条 $2a$" }, { color: "#1f2937", style: "solid", label: "竖线 $3$ 条，每条 $2a$" }, { color: "#16a34a", style: "solid", label: "半圆里的半径 $3$ 条，每条 $a$" }, { color: "#e11d48", style: "solid", label: "半圆的弧，长 $\\pi a$" }] }],
   pitfalls: ["把半圆的直径又算一遍，总长多出 $2a$，错得 $(17+\\pi)a$。这条线就是正方形最上面的横线。", "把半圆的半径当成 $2a$。$2a$ 是直径，半径是 $a$。"],
@@ -375,14 +375,14 @@
 "22": { answer: "（1）停在起点基站北侧，距离起点 $29$ 米；（2）$3.42$ 度",
   keys: [
     { q: "向北为正方向、向南为负方向", m: "把七个数相加，结果是正数就在北侧，是负数就在南侧。", at: [[2, "$29>0$，所以机器人停在起点基站北侧"]] },
-    { q: "测试结束时", m: "要把七个阶段的数据带着符号全部加起来。", at: [[1, "$28-16+42-25+18-30+12$"]] },
+    { q: "测试结束时", m: "要把七个阶段的数据带着符号全部加起来。", at: [[1, "$(+28)+(-16)+(+42)+(-25)+(+18)+(-30)+(+12)$"]] },
     { q: "每移动 1 米耗电 0.02 度", m: "向北走、向南走都耗电，所以要用走过的总路程。", at: [[3, "$|+28|+|-16|+|+42|+|-25|+|+18|+|-30|+|+12|$"], [4, "$171\\times0.02=3.42$"]] }],
   knowledge: [
     { name: "正数和负数的意义", content: "正数和负数可以表示相反的方向。所有数据相加，得到最后的位置。" },
     { name: "绝对值与路程", content: "每次移动的路程是这次数据的绝对值。总路程等于各个数据的绝对值的和。" }],
   idea: "第（1）问求位置，把数据直接相加。第（2）问求总路程，把数据的绝对值相加，再乘 $0.02$。",
   steps: [
-    { title: "第（1）问：把七个数据相加", work: ["$28-16+42-25+18-30+12$", "$=(28+42+18+12)-(16+25+30)$", "$=100-71$", "$=29$"], why: "正数放一起，负数放一起，算起来简单，也不容易弄错符号。" },
+    { title: "第（1）问：把七个数据相加", work: ["$(+28)+(-16)+(+42)+(-25)+(+18)+(-30)+(+12)$", "$=28-16+42-25+18-30+12$（加上 $-16$ 就是减去 $16$，另外两个负数也这样写）", "$=(28+42+18+12)-(16+25+30)$", "$=100-71$", "$=29$"], why: "正数放一起，负数放一起，算起来简单，也不容易弄错符号。" },
     { title: "第（1）问：说明位置", work: ["$29>0$，所以机器人停在起点基站北侧，距离起点 $29$ 米"], why: "题目规定向北为正，结果的符号告诉我们方向，绝对值告诉我们距离。" },
     { title: "第（2）问：求总路程", work: ["$|+28|+|-16|+|+42|+|-25|+|+18|+|-30|+|+12|$", "$=28+16+42+25+18+30+12$", "$=171$（米）"], why: "往回走也要耗电，路程不会抵消，所以每个数都取绝对值。" },
     { title: "第（2）问：求耗电量", work: ["$171\\times0.02=3.42$（度）"], why: "每米耗电 $0.02$ 度，走了 $171$ 米，就用乘法。" }],
@@ -415,16 +415,16 @@
     { q: "无盖的正方体纸盒", m: "少了一个盖，只要 $5$ 个面，而且折起来不能重叠。", at: [[1, "$6-1=5$"]] },
     { q: "底面上的字", m: "底面没有相对的面，因为和底面相对的盖没有了。", at: [[2, "底面是“环”"]] },
     { q: "边长为 20 cm 的正方形", m: "原来的边长是 $20$ cm，剪掉两头后剩下的才是纸盒的底边。", at: [[4, "$20-5-5=10$"]] },
-    { q: "四角各剪去一个边长为 5 cm 的小正方形", m: "剪去的正方形边长 $5$ cm 就是纸盒的高。", at: [[3, "从每个角量出 $5$ cm"], [4, "纸盒的高是 $5$ cm"]] },
+    { q: "四角各剪去一个边长为 5 cm 的小正方形", m: "剪去的正方形边长 $5$ cm 就是纸盒的高。", at: [[3, "沿两条边各量出 $5$ cm"], [4, "纸盒的高是 $5$ cm"]] },
     { q: "用实线表示裁剪线，虚线表示折痕", m: "剪开的地方画实线，折起来的地方画虚线，不能画反。", at: [[3, "画成实线"], [3, "画成虚线"]] }],
   knowledge: [
-    { name: "正方体的展开图", content: "正方体有 $6$ 个面，无盖正方体有 $5$ 个面。展开图里有“田”字形，或者一行有 $5$ 个面，折起来都会重叠。" },
+    { name: "正方体的展开图", content: "正方体有 $6$ 个面，无盖正方体有 $5$ 个面。展开图里有“田”字形，或者一行有 $5$ 个面，都折不成无盖正方体。" },
     { name: "长方体的体积", content: "长方体的体积 $=$ 长 $\\times$ 宽 $\\times$ 高。" }],
   idea: "前两问想象折起来的样子，先定哪个面做底面，再看其余四个面能不能围成一圈。第（3）问先求纸盒的长、宽、高，再求体积。",
   steps: [
-    { title: "第（1）问：逐个判断", work: ["无盖正方体纸盒的面数：$6-1=5$", "A 有四个面拼成“田”字形，折起来有两个面重叠", "B 只有 $4$ 个面，少一个面", "D 有 $5$ 个面排成一行，折起来第 $5$ 个面和第 $1$ 个面重叠", "C 有 $5$ 个面，把图解中的 ② 当底面，①、③、④、⑤ 正好围成一圈侧面，所以选 C"], why: "先数面数，再看会不会重叠，两样都合格才行。" },
+    { title: "第（1）问：逐个判断", work: ["无盖正方体纸盒的面数：$6-1=5$", "A 有四个面拼成“田”字形，这四个面围着同一个点，而正方体的每个顶点处只有 $3$ 个面，所以折不成", "B 只有 $4$ 个面，少一个面", "D 有 $5$ 个面排成一行，折起来第 $5$ 个面和第 $1$ 个面重叠", "C 有 $5$ 个面，把图解中的 ② 当底面，折起来 ① 在左面，③ 在前面，④ 在右面，⑤ 在后面，正好围成一圈侧面，所以选 C"], why: "先看是不是正好 $5$ 个面，再看能不能折成盒子，两样都合格才行。" },
     { title: "第（2）问：找底面", work: ["“保、小、卫、士”排成一行，折起来围成一圈，是四个侧面", "只剩“环”，它连在“保”的上边，所以底面是“环”"], why: "$4$ 个面连成一行时正好围成一圈，剩下的一个面就是底面。" },
-    { title: "第（3）问 ①：画裁剪线和折痕", work: ["从每个角量出 $5$ cm，在四个角各画一个边长 $5$ cm 的小正方形", "小正方形在纸里面的两条边要剪开，画成实线（图中红线）", "中间边长 $10$ cm 的正方形的四条边要折起来，画成虚线（图中蓝线）"], why: "剪掉四个角以后，四边剩下的长方形向上折，就是纸盒的四个侧面，折的地方是底面的四条边。" },
+    { title: "第（3）问 ①：画裁剪线和折痕", work: ["从大正方形的每个顶点出发，沿两条边各量出 $5$ cm，在四个角各画一个边长 $5$ cm 的小正方形", "小正方形在纸里面的两条边要剪开，画成实线（图解中的红线）", "中间边长 $10$ cm 的正方形的四条边要折起来，画成虚线（图解中的蓝线）"], why: "剪掉四个角以后，四边剩下的长方形向上折，就是纸盒的四个侧面，折的地方是底面的四条边。" },
     { title: "第（3）问 ②：求体积", work: ["底面的边长：$20-5-5=10$（$\\text{cm}$）", "纸盒的高是 $5$ cm", "体积：$10\\times10\\times5=500$（$\\text{cm}^{3}$）"], why: "每条边的两头各剪去 $5$ cm，所以要减两次；折起来的部分宽 $5$ cm，所以高是 $5$ cm。" }],
   crux: 4, end: [4, "$10\\times10\\times5=500$"],
   figures: [
@@ -435,8 +435,8 @@
 
 "25": { answer: "（1）得正，并把绝对值相加；得负，并用较大的绝对值减去较小的绝对值（绝对值相等时得 $0$）；仍得这个数；（2）① $30$，② $-8$；（3）$a+b=-200$",
   keys: [
-    { q: "(-4) ※ (-6) = 10，(+9) ※ (+5) = 14", m: "两个负数、两个正数，结果都是正数，而且都是绝对值的和。", at: [[1, "$4+6=10$"], [1, "$9+5=14$"]] },
-    { q: "(-2) ※ (+10) = -8，(-16) ※ (+7) = -9，(+23) ※ (-10) = -13", m: "一正一负，结果都是负数，而且都是大绝对值减小绝对值。", at: [[2, "$10-2=8$，$16-7=9$，$23-10=13$"]] },
+    { q: "(-4) ※ (-6) = 10，(+9) ※ (+5) = 14", m: "第一个式子是两个负数，第二个式子是两个正数，结果都是正数，而且正好等于两个数的绝对值相加。", at: [[1, "$4+6=10$"], [1, "$9+5=14$"]] },
+    { q: "(-2) ※ (+10) = -8，(-16) ※ (+7) = -9，(+23) ※ (-10) = -13", m: "每个式子里的两个数都是一正一负，结果都是负数，结果的绝对值等于较大的绝对值减去较小的绝对值。", at: [[2, "$10-2=8$，$16-7=9$，$23-10=13$"]] },
     { q: "0 ※ (-12) = -12，(+7) ※ 0 = 7", m: "和 $0$ 运算，结果还是另一个数。", at: [[3, "仍得这个数"]] },
     { q: "-1 ※ a = 100", m: "结果是正数，说明 $a$ 和 $-1$ 同号，$a$ 是负数。", at: [[5, "$1+|a|=100$"]] },
     { q: "1 ※ b = -100", m: "结果是负数，说明 $b$ 和 $1$ 异号，$b$ 是负数。", at: [[6, "$|b|-1=100$"]] }],
@@ -450,7 +450,7 @@
     { title: "第（1）问：含有 $0$", work: ["$0$ ※ $(-12)=-12$，$(+7)$ ※ $0=7$", "法则：$0$ 与任何数进行 ※ 运算，仍得这个数"], why: "两个例子里，结果都和不是 $0$ 的那个数一样。" },
     { title: "第（2）问：用法则计算", work: ["① $-8$ 和 $-22$ 同号，得正，绝对值相加：$(-8)$ ※ $(-22)=8+22=30$", "② 先算中括号里的：$0$ ※ $(-1)=-1$", "$+9$ 和 $-1$ 异号，得负，绝对值相减：$(+9)$ ※ $(-1)=-(9-1)=-8$"], why: "每次先判断是同号、异号还是含 $0$，再选对应的法则。" },
     { title: "第（3）问：求 $a$", work: ["$-1$ ※ $a=100$，结果是正数，所以 $a$ 与 $-1$ 同号，$a$ 是负数（同号得正）", "$1+|a|=100$（同号，把绝对值相加）", "$|a|=99$", "$a$ 是负数，所以 $a=-99$"], why: "异号得负或得 $0$，$-1$ 与 $0$ 运算得 $-1$，都不会得 $100$，只剩同号。" },
-    { title: "第（3）问：求 $b$，再求和", work: ["$1$ ※ $b=-100$，结果是负数，所以 $b$ 与 $1$ 异号，$b$ 是负数（异号得负）", "$|b|-1=100$（异号，用较大的绝对值减去较小的绝对值）", "$|b|=101$", "$b$ 是负数，所以 $b=-101$", "$a+b=-99+(-101)=-200$"], why: "两个绝对值相差 $100$，而 $1$ 的绝对值只有 $1$，所以较大的是 $|b|$。最后的 $a+b$ 是普通加法。" }],
+    { title: "第（3）问：求 $b$，再求和", work: ["$1$ ※ $b=-100$，结果是负数，所以 $b$ 与 $1$ 异号，$b$ 是负数（异号得负）", "$|b|-1=100$（异号，用较大的绝对值减去较小的绝对值）", "$|b|=101$", "$b$ 是负数，所以 $b=-101$", "$a+b=-99+(-101)=-200$"], why: "同号得正，$1$ 与 $0$ 运算得 $1$，都不会得 $-100$，只剩异号。$1$ 和 $b$ 的绝对值相差 $100$，而 $1$ 的绝对值只有 $1$，所以较大的是 $|b|$。最后的 $a+b$ 是普通加法。" }],
   crux: 5, end: [6, "$a+b=-99+(-101)=-200$"],
   check: "代回去验：$-1$ 与 $-99$ 同号，得 $1+99=100$；$1$ 与 $-101$ 异号，得 $-(101-1)=-100$。都和题目一样。",
   pitfalls: ["把 ※ 当成加法，算成 $(-8)$ ※ $(-22)=-30$。※ 运算同号得正。", "求出 $|a|=99$ 后写成 $a=99$。$99$ 与 $-1$ 异号，结果会是负数，不符合题目。"],
@@ -461,19 +461,19 @@
     { q: "如图 1 所示进行排列", m: "从图上数出每行有 $8$ 个数，下面一行的数比正上方的数大 $8$。", at: [[1, "$2021=8\\times252+5$"], [2, "$B=x+8\\times3=x+24$"]] },
     { q: "框住 16 个数", m: "方框是 $4$ 行 $4$ 列，从第一行到第四行要向下走 $3$ 行，从第一列到第四列要向右走 $3$ 列。", at: [[2, "$B=x+8\\times3=x+24$"], [2, "$D=x+3$"]] },
     { q: "是否为定值", m: "定值就是方框移到哪里，结果都是同一个数。化简后没有字母，就是定值。", at: [[3, "$=-6$"], [6, "不是定值"]] },
-    { q: "奇数取其相反数，偶数不变", m: "奇数前面加负号，偶数照写，所以先要判断一个数是奇数还是偶数。", at: [[4, "$n$ 是奇数时，这个数是奇数，要变成相反数"], [5, "$A=-x$"]] }],
+    { q: "奇数取其相反数，偶数不变", m: "奇数前面加负号，偶数照写，所以先要判断一个数是奇数还是偶数。", at: [[4, "$n$ 是奇数时，$8(m-1)+n$ 是奇数，要变成相反数"], [5, "$A=-x$"]] }],
   knowledge: [
     { name: "数表中的规律", content: "每行有 $8$ 个数时，第 $m$ 行第 $n$ 列的数是 $8(m-1)+n$：前面有 $(m-1)$ 整行，共 $8(m-1)$ 个数，再数 $n$ 个。" },
     { name: "用 $(-1)^{n}$ 表示符号", content: "$n$ 是奇数时 $(-1)^{n}=-1$，$n$ 是偶数时 $(-1)^{n}=1$。" },
     { name: "整式的加减", content: "减去一个多项式时要加括号；去括号时，括号里每一项的符号都要改变。" }],
   idea: "先弄清每行 $8$ 个数。前两问把 $B$、$C$、$D$ 都用 $x$ 表示再化简。第（3）问先看出奇数都在奇数列，再按左上角在奇数列还是偶数列分两种情况。",
   steps: [
-    { title: "第（1）问：求 $2021$ 的位置", work: ["每行 $8$ 个数，用 $2021$ 除以 $8$，商是 $252$，余数是 $5$，即 $2021=8\\times252+5$", "前 $252$ 行排满，还多 $5$ 个数", "所以 $2021$ 在第 $253$ 行第 $5$ 列"], why: "每 $8$ 个数换一行，所以用除法：商是排满的行数，余数是下一行的第几个。" },
+    { title: "第（1）问：求 $2021$ 的位置", work: ["每行 $8$ 个数，用 $2021$ 除以 $8$，商是 $252$，余数是 $5$，即 $2021=8\\times252+5$", "前 $252$ 行排满，还多 $5$ 个数", "这 $5$ 个数排在下一行，$252+1=253$，所以 $2021$ 在第 $253$ 行第 $5$ 列"], why: "每 $8$ 个数换一行，所以用除法：商是排满的行数，余数是下一行的第几个。" },
     { title: "第（2）问：用 $x$ 表示 $B$、$C$、$D$", work: ["$B$ 在 $A$ 的下面 $3$ 行，每向下一行加 $8$：$B=x+8\\times3=x+24$", "$D$ 在 $A$ 的右边 $3$ 列，每向右一列加 $1$：$D=x+3$", "$C$ 在 $B$ 的右边 $3$ 列：$C=x+24+3=x+27$"], why: "$A$ 是起点，看另外三个角要从 $A$ 向下、向右走几格。" },
-    { title: "第（2）问：化简 $A+B-C-D$", work: ["$A+B-C-D=x+(x+24)-(x+27)-(x+3)$", "$=x+x+24-x-27-x-3$", "$=-6$", "结果里没有 $x$，所以 $A+B-C-D$ 是定值，定值为 $-6$"], why: "是不是定值，就看化简后还有没有字母 $x$。" },
-    { title: "第（3）问 ①：写出 $w$", work: ["取相反数以前，第 $m$ 行第 $n$ 列的数是 $8(m-1)+n$", "$8(m-1)$ 是偶数，所以这个数的奇偶和 $n$ 相同", "$n$ 是奇数时，这个数是奇数，要变成相反数：$w=-[8(m-1)+n]$", "$n$ 是偶数时，这个数是偶数，不变：$w=8(m-1)+n$", "合成一个式子：$w=(-1)^{n}[8(m-1)+n]$"], why: "$n$ 是奇数时要乘 $-1$，$n$ 是偶数时要乘 $1$，正好可以用 $(-1)^{n}$ 表示。" },
-    { title: "第（3）问 ②：左上角在奇数列", work: ["设取相反数以前，方框左上角的数是 $x$，另外三个角是 $x+24$、$x+27$、$x+3$", "$x$ 在奇数列，$x$ 是奇数，$x+24$ 也是奇数，都要变号：$A=-x$，$B=-(x+24)$", "$x+27$ 和 $x+3$ 是偶数，不变：$C=x+27$，$D=x+3$", "$A+B-C-D=-x-(x+24)-(x+27)-(x+3)=-4x-54$"], why: "奇数要变号，偶数不变，所以要先知道四个角上的数是奇数还是偶数。" },
-    { title: "第（3）问 ②：左上角在偶数列，再下结论", work: ["$x$ 和 $x+24$ 是偶数，不变：$A=x$，$B=x+24$", "$x+27$ 和 $x+3$ 是奇数，都要变号：$C=-(x+27)$，$D=-(x+3)$", "$A+B-C-D=x+(x+24)+(x+27)+(x+3)=4x+54$", "两种情况的结果里都有 $x$，$x$ 改变，结果也改变", "例如 $x=1$ 时结果是 $-4\\times1-54=-58$，$x=2$ 时结果是 $4\\times2+54=62$", "所以 $A+B-C-D$ 不是定值"], why: "化简后还有字母，说明结果跟方框的位置有关；再举两个不同的结果，理由就更清楚。" }],
+    { title: "第（2）问：化简 $A+B-C-D$", work: ["$A+B-C-D=x+(x+24)-(x+27)-(x+3)$", "$=x+x+24-x-27-x-3$", "$=(x+x-x-x)+(24-27-3)$", "$=-6$", "结果里没有 $x$，所以 $A+B-C-D$ 是定值，定值为 $-6$"], why: "是不是定值，就看化简后还有没有字母 $x$。" },
+    { title: "第（3）问 ①：写出 $w$", work: ["取相反数以前，第 $m$ 行第 $n$ 列的数是 $8(m-1)+n$", "$8(m-1)$ 是偶数，所以 $8(m-1)+n$ 是奇数还是偶数，由 $n$ 决定", "$n$ 是奇数时，$8(m-1)+n$ 是奇数，要变成相反数：$w=-[8(m-1)+n]$", "$n$ 是偶数时，$8(m-1)+n$ 是偶数，不变：$w=8(m-1)+n$", "合成一个式子：$w=(-1)^{n}[8(m-1)+n]$"], why: "$n$ 是奇数时要乘 $-1$，$n$ 是偶数时要乘 $1$，正好可以用 $(-1)^{n}$ 表示。" },
+    { title: "第（3）问 ②：左上角在奇数列", work: ["设取相反数以前，方框左上角的数是 $x$，另外三个角是 $x+24$、$x+27$、$x+3$", "$x$ 在奇数列，$x$ 是奇数，$x+24$ 也是奇数（奇数加偶数得奇数），都要变号：$A=-x$，$B=-(x+24)$", "$x+27$ 和 $x+3$ 是偶数（奇数加奇数得偶数），不变：$C=x+27$，$D=x+3$", "$A+B-C-D=-x-(x+24)-(x+27)-(x+3)$", "$=-x-x-24-x-27-x-3$", "$=-4x-54$"], why: "奇数要变号，偶数不变，所以要先知道四个角上的数是奇数还是偶数。" },
+    { title: "第（3）问 ②：左上角在偶数列，再下结论", work: ["$x$ 在偶数列，$x$ 是偶数，$x+24$ 也是偶数（偶数加偶数得偶数），不变：$A=x$，$B=x+24$", "$x+27$ 和 $x+3$ 是奇数（偶数加奇数得奇数），都要变号：$C=-(x+27)$，$D=-(x+3)$", "$A+B-C-D=x+(x+24)-[-(x+27)]-[-(x+3)]$", "$=x+(x+24)+(x+27)+(x+3)$（减去一个数，等于加上这个数的相反数）", "$=4x+54$", "两种情况的结果里都有 $x$，$x$ 改变，结果也改变", "例如 $x=1$ 时结果是 $-4\\times1-54=-58$，$x=2$ 时结果是 $4\\times2+54=62$", "所以 $A+B-C-D$ 不是定值"], why: "化简后还有字母，说明结果跟方框的位置有关；再举两个不同的结果，理由就更清楚。" }],
   crux: 4, end: [6, "不是定值"],
   figures: [{ svg: '<svg viewBox="0 0 410 370" xmlns="http://www.w3.org/2000/svg"><text x="20" y="14" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#2563eb" font-weight="700">方框左上角在第 1 列（奇数列）</text><rect x="22" y="45" width="178" height="111" stroke="#2563eb" stroke-width="2.2" fill="none"/><rect x="24" y="48" width="36" height="22" stroke="none" stroke-width="0" fill="#2563eb" fill-opacity="0.18"/><text x="42" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−1</text><text x="88" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">2</text><text x="134" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−3</text><rect x="162" y="48" width="36" height="22" stroke="none" stroke-width="0" fill="#2563eb" fill-opacity="0.18"/><text x="180" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">4</text><text x="226" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−5</text><text x="272" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">6</text><text x="318" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−7</text><text x="364" y="64" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">8</text><text x="42" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−9</text><text x="88" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">10</text><text x="134" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−11</text><text x="180" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">12</text><text x="226" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−13</text><text x="272" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">14</text><text x="318" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−15</text><text x="364" y="92" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">16</text><text x="42" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−17</text><text x="88" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">18</text><text x="134" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−19</text><text x="180" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">20</text><text x="226" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−21</text><text x="272" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">22</text><text x="318" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−23</text><text x="364" y="120" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">24</text><rect x="24" y="132" width="36" height="22" stroke="none" stroke-width="0" fill="#2563eb" fill-opacity="0.18"/><text x="42" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−25</text><text x="88" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">26</text><text x="134" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−27</text><rect x="162" y="132" width="36" height="22" stroke="none" stroke-width="0" fill="#2563eb" fill-opacity="0.18"/><text x="180" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">28</text><text x="226" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−29</text><text x="272" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">30</text><text x="318" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−31</text><text x="364" y="148" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">32</text><text x="42" y="40" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#2563eb">A</text><text x="42" y="173" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#2563eb">B</text><text x="180" y="173" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#2563eb">C</text><text x="180" y="40" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#2563eb">D</text><text x="20" y="198" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#16a34a" font-weight="700">方框左上角在第 2 列（偶数列）</text><rect x="68" y="229" width="178" height="111" stroke="#16a34a" stroke-width="2.2" fill="none"/><text x="42" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−1</text><rect x="70" y="232" width="36" height="22" stroke="none" stroke-width="0" fill="#16a34a" fill-opacity="0.18"/><text x="88" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">2</text><text x="134" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−3</text><text x="180" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">4</text><rect x="208" y="232" width="36" height="22" stroke="none" stroke-width="0" fill="#16a34a" fill-opacity="0.18"/><text x="226" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−5</text><text x="272" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">6</text><text x="318" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−7</text><text x="364" y="248" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">8</text><text x="42" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−9</text><text x="88" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">10</text><text x="134" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−11</text><text x="180" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">12</text><text x="226" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−13</text><text x="272" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">14</text><text x="318" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−15</text><text x="364" y="276" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">16</text><text x="42" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−17</text><text x="88" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">18</text><text x="134" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−19</text><text x="180" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">20</text><text x="226" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−21</text><text x="272" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">22</text><text x="318" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−23</text><text x="364" y="304" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">24</text><text x="42" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−25</text><rect x="70" y="316" width="36" height="22" stroke="none" stroke-width="0" fill="#16a34a" fill-opacity="0.18"/><text x="88" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">26</text><text x="134" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−27</text><text x="180" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">28</text><rect x="208" y="316" width="36" height="22" stroke="none" stroke-width="0" fill="#16a34a" fill-opacity="0.18"/><text x="226" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−29</text><text x="272" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">30</text><text x="318" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#e11d48">−31</text><text x="364" y="332" font-family="Times New Roman, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2937">32</text><text x="88" y="224" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#16a34a">A</text><text x="88" y="357" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#16a34a">B</text><text x="226" y="357" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#16a34a">C</text><text x="226" y="224" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle" fill="#16a34a">D</text></svg>', caption: "第（3）问：奇数取相反数以后的前 $4$ 行，方框放在两个不同的位置", legend: [{ color: "#e11d48", style: "mark", label: "红色数字：奇数变成了相反数，都在奇数列" }, { color: "#2563eb", style: "solid", label: "左上角在第 $1$ 列：$A+B-C-D=-1-25-28-4=-58$" }, { color: "#16a34a", style: "solid", label: "左上角在第 $2$ 列：$A+B-C-D=2+26+29+5=62$" }] }],
   check: "用图 1 里的数验第（2）问：方框左上角放在 $1$ 时，$A=1$，$B=25$，$C=28$，$D=4$，$1+25-28-4=-6$，对得上。",

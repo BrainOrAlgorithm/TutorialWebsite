@@ -258,7 +258,7 @@
 "125": {
   z: "但是",
   m: [
-    ["just sings happily","做法不一样",8,"begins to recite","上一句说，Frank begins to recite（开始背诵）英语单词。本句说，Robert just sings happily（只是开心地唱着歌）。一个在学，一个没有学，所以用“但是”。","只是开心地唱着歌","开始背诵"] ],
+    ["just sings happily","做法不一样",8,"begins to recite","上一句说，Frank begins to recite（开始朗诵）英语单词。本句说，Robert just sings happily（只是开心地唱着歌）。一个在学，一个没有学，所以用“但是”。","只是开心地唱着歌","开始朗诵"] ],
   l: "一个在背单词，一个只是唱歌，做法不一样，用“但是”连接，所以选 But。",
   r: "But 是连词，连接前后两句话，说明后面的情况和前面不一样。它在句子开头，所以 B 要大写。",
   w: {
@@ -466,7 +466,7 @@
   z: "因为",
   m: [
     ["favourite","原因是",3,"interesting","空格前面说，语文是他 favourite（最喜欢的）科目。空格后面说，他觉得语文 interesting（有趣）。因为有趣，所以最喜欢，空格后面说的是原因。","最喜欢的","有趣"],
-    ["it","指的是",3,"Chinese","后半句的 it（它），指的是前半句的 Chinese（语文）。前后说的是同一个科目。","语文#2","语文"] ],
+    ["it is","指的是",3,"Chinese","后半句 it is 里的 it（它），指的是前半句的 Chinese（语文）。前后说的是同一个科目。","语文#2","语文"] ],
   l: "前面是结果，后面是原因，要用“因为”连接，所以填 because。填 since 或 as 也可以。",
   r: "because 是连词，连接前后两个完整的句子，后面接原因。注意：because 和 so 不能在一句话里同时用。",
   k: "连词：后面是原因用 because",
