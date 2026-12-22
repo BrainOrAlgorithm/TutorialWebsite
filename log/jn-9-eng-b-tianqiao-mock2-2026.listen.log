@@ -1,0 +1,10 @@
+jn-9-eng-b-tianqiao-mock2-2026: 239 clips, 232 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 1 now pass
+LISTEN jn-9-eng-b-tianqiao-mock2-2026: clips 239 first 232 other seed 2 left 5
+LEFT s 7f025edb | To sign up, please email Ms Li at Sally at sina dot com. | To sign up, please email Ms. Lee at sally at sina.com. / To sign up, please email Ms. Lee at sally at sina dot com. | 0.077 []
+LEFT s 7c3c52dd | Jiang Yongqi is a folk artist from Yantai, Shandong. | Jiang Yunqi is a folk artist from Yentai, Shandong. / Jiang Yunqi is a folk artist from Yantai, Shandong. | 0.028 []
+LEFT s 27157c58 | Have you ever been to Quancheng Park? | Have you ever been to Quenchung Park? / Have you ever been to Chunchung Park? | 0.16 []
+LEFT s 966d4e40 | Have you been to Quancheng Park? | Have you been to Quenchung Park? / Have you been to Chunchung Park? | 0.19 []
+LEFT s b09b9ccd | Have you ever visited Quancheng Park? | Have you ever visited Quenchung Park? / Have you ever visited Chunchung Park? | 0.148 []

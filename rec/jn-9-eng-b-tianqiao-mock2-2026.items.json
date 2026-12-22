@@ -1,0 +1,2160 @@
+{
+ "id": "jn-9-eng-b-tianqiao-mock2-2026",
+ "unknown": [
+  "TikTok=tˈɪk tˈɑk",
+  "sina=sˈinə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Enjoy Spring, Enjoy Sports!",
+   "key": "e3e128ea",
+   "text": "Enjoy Spring, Enjoy Sports!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e3e128ea.opus",
+   "ps": "ɪnʤˈY spɹˈɪŋ , ɪnʤˈY spˈɔɹts !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Spring is here, and it's time to get active!",
+   "key": "db7a91f1",
+   "text": "Spring is here, and it's time to get active!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/db7a91f1.opus",
+   "ps": "spɹˈɪŋ ɪz hˈɪɹ , ænd ɪts tˈIm tə ɡɛt ˈæktɪv !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Join our school's Spring Sports Day on Friday, May 15th, from 8:00 a.m. to about 4:00 p.m. on the playground.",
+   "key": "f092eb38",
+   "text": "Join our school's Spring Sports Day on Friday, May 15th, from eight a.m. to about four p.m. on the playground.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f092eb38.opus",
+   "ps": "ʤˈYn ˌWəɹ skˈulz spɹˈɪŋ spˈɔɹts dˈA ˌɔn fɹˈIdˌA , mˈA fˌɪftˈinθ , fɹʌm ˈAt ˌAˈɛm tʊ əbˈWt fˈɔɹ pˌiˈɛm ˌɔn ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Who can join?",
+   "key": "3784cb68",
+   "text": "Who can join?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3784cb68.opus",
+   "ps": "hˌu kæn ʤˈYn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ All students and teachers.",
+   "key": "e622e625",
+   "text": "All students and teachers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e622e625.opus",
+   "ps": "ˈɔl stˈudᵊnts ænd tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ Parents are welcome to cheer us on.",
+   "key": "c790e284",
+   "text": "Parents are welcome to cheer us on.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c790e284.opus",
+   "ps": "pˈɛɹᵊnts ɑɹ wˈɛlkəm tə ʧˈɪɹ ˌʌs ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Events",
+   "key": "003420a4",
+   "text": "Events.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/003420a4.opus",
+   "ps": "əvˈɛnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ Track: 200m, 400m, 800m, the 4×100-metre relay (接力), the teacher-student relay race.",
+   "key": "eb50435a",
+   "text": "Track: 200 meters, 400 meters, 800 meters, the 4 by 100-metre relay, the teacher-student relay race.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/eb50435a.opus",
+   "ps": "tɹˈæk : tˈu hˈʌndɹəd mˈiTəɹz , fˈɔɹ hˈʌndɹəd mˈiTəɹz , ˈAt hˈʌndɹəd mˈiTəɹz , ðə fˈɔɹ bI wˈʌn hˈʌndɹəd mˈiTəɹ ɹˈilˌA , ðə tˌiʧəɹstˈudᵊnt ɹˈilˌA ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ Field: long jump, high jump, shot put.",
+   "key": "97128b9f",
+   "text": "Field: long jump, high jump, shot put.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/97128b9f.opus",
+   "ps": "fˈild : lˈɔŋ ʤˈʌmp , hˈI ʤˈʌmp , ʃˈɑt pˌʊt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ Fun Games: tug-of-war, three-legged race.",
+   "key": "13145681",
+   "text": "Fun Games: tug-of-war, three-legged race.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/13145681.opus",
+   "ps": "fˈʌn ɡˈAmz : tˈʌɡʌvwˈɔɹ , θɹˌilˈɛɡɪd ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Tips",
+   "key": "edd82e1b",
+   "text": "Tips.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/edd82e1b.opus",
+   "ps": "tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "① Wear sports clothes and running shoes.",
+   "key": "0c29c95a",
+   "text": "Wear sports clothes and running shoes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0c29c95a.opus",
+   "ps": "wˈɛɹ spˈɔɹts klˈOðz ænd ɹˈʌnɪŋ ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "② Bring water bottles and sun hats.",
+   "key": "6396bafa",
+   "text": "Bring water bottles and sun hats.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6396bafa.opus",
+   "ps": "bɹˈɪŋ wˈɔTəɹ bˈɑTəlz ænd sˈʌn hˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "③ No snacks are allowed on the field.",
+   "key": "74d4dd7a",
+   "text": "No snacks are allowed on the field.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/74d4dd7a.opus",
+   "ps": "nˈO snˈæks ɑɹ əlˈWd ˌɔn ðə fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Sign-up",
+   "key": "89ad35de",
+   "text": "Sign-up.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/89ad35de.opus",
+   "ps": "sˈInˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ We need 10 school photographers and 4 reporters to record the exciting moments.",
+   "key": "f10ed18d",
+   "text": "We need 10 school photographers and 4 reporters to record the exciting moments.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f10ed18d.opus",
+   "ps": "wˌi nˈid tˈɛn skˈul fətˈɑɡɹəfəɹz ænd fˈɔɹ ɹəpˈɔɹTəɹz tə ɹəkˈɔɹd ði ɪksˈITɪŋ mˈOmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "To sign up, please email Ms Li at Sally@sina.com.",
+   "key": "7f025edb",
+   "text": "To sign up, please email Ms Li at Sally at sina dot com.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7f025edb.opus",
+   "ps": "tə sˈIn ˌʌp , plˈiz ˈimˌAl mˈɪz lˈi æt sˈæli æt sˈinə dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "★ Come to the Student Union Office by May 7th to join in the sports events.",
+   "key": "c28651f4",
+   "text": "Come to the Student Union Office by May 7th to join in the sports events.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c28651f4.opus",
+   "ps": "kˈʌm tə ðə stˈudᵊnt jˈunjən ˈɔfəs bI mˈA sˈɛvənθ tə ʤˈYn ɪn ðə spˈɔɹts əvˈɛnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Follow the rules, stay safe, and get ready for the wonderful day!",
+   "key": "c7bc02b7",
+   "text": "Follow the rules, stay safe, and get ready for the wonderful day!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c7bc02b7.opus",
+   "ps": "fˈɑlO ðə ɹˈulz , stˈA sˈAf , ænd ɡɛt ɹˈɛdi fɔɹ ðə wˈʌndəɹfᵊl dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Jiang Yongqi is a folk artist from Yantai, Shandong.",
+   "key": "7c3c52dd",
+   "text": "Jiang Yongqi is a folk artist from Yantai, Shandong.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7c3c52dd.opus",
+   "ps": "ʤjˈɑŋ jˌʊŋʧˈi ɪz ɐ fˈOk ˈɑɹTɪst fɹʌm jˌɛntˈI , ʃˌɑndˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He is widely known as \"Grandpa Jiang\".",
+   "key": "6d1aa635",
+   "text": "He is widely known as \"Grandpa Jiang\".",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6d1aa635.opus",
+   "ps": "hˌi ɪz wˈIdli nˈOn æz “ ɡɹˈændpˌɑ ʤjˈɑŋ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He has taught himself English for over 40 years and can communicate with foreigners naturally.",
+   "key": "6495fd7c",
+   "text": "He has taught himself English for over 40 years and can communicate with foreigners naturally.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6495fd7c.opus",
+   "ps": "hˌi hæz tˈɔt hɪmsˈɛlf ˈɪŋɡlɪʃ fɔɹ ˈOvəɹ fˈɔɹTi jˈɪɹz ænd kæn kəmjˈunəkˌAt wɪð fˈɔɹənəɹz nˈæʧəɹəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "His life story fully shows the spirit of \"never too old to learn\".",
+   "key": "886f98ef",
+   "text": "His life story fully shows the spirit of \"never too old to learn\".",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/886f98ef.opus",
+   "ps": "hˌɪz lˈIf stˈɔɹi fˈʊli ʃˈOz ðə spˈɪɹət ʌv “ nˈɛvəɹ tˈu ˈOld tə lˈɜɹn ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Born in 1958, Jiang only finished primary school and later worked as a carpenter (木匠).",
+   "key": "a0461611",
+   "text": "Born in 1958, Jiang only finished primary school and later worked as a carpenter.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a0461611.opus",
+   "ps": "bˈɔɹn ɪn nˌIntˈin fˈɪfti ˈAt , ʤjˈɑŋ ˈOnli fˈɪnəʃt pɹˈImˌɛɹi skˈul ænd lˈATəɹ wˈɜɹkt æz ɐ kˈɑɹpəntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "In 1978, he decided to learn English by himself.",
+   "key": "ed9f414e",
+   "text": "In 1978, he decided to learn English by himself.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ed9f414e.opus",
+   "ps": "ɪn nˌIntˈin sˈɛvənti ˈAt , hi dəsˈIdᵻd tə lˈɜɹn ˈɪŋɡlɪʃ bI hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "At that time, he couldn't afford textbooks, so he studied by listening to English on an old radio.",
+   "key": "ebafe2de",
+   "text": "At that time, he couldn't afford textbooks, so he studied by listening to English on an old radio.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ebafe2de.opus",
+   "ps": "ˌæt ðˈæt tˈIm , hi kˌʊdᵊnt əfˈɔɹd tˈɛkstbˌʊks , sˌO hi stˈʌdid bI lˈɪsənɪŋ tʊ ˈɪŋɡlɪʃ ˌɔn ɐn ˈOld ɹˈAdiO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He made a strict plan, which pushed him to learn 10 new words every day.",
+   "key": "e02aa59c",
+   "text": "He made a strict plan, which pushed him to learn 10 new words every day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e02aa59c.opus",
+   "ps": "hˌi mˌAd ɐ stɹˈɪkt plˈæn , wˌɪʧ pˈʊʃt hˌɪm tə lˈɜɹn tˈɛn nˈu wˈɜɹdz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He wrote words on a small blackboard opposite his bed.",
+   "key": "ad43e88c",
+   "text": "He wrote words on a small blackboard opposite his bed.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ad43e88c.opus",
+   "ps": "hˌi ɹˈOt wˈɜɹdz ˌɔn ɐ smˈɔl blˈækbˌɔɹd ˈɑpəzət hɪz bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He reviewed them whenever he passed by.",
+   "key": "b2000f35",
+   "text": "He reviewed them whenever he passed by.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b2000f35.opus",
+   "ps": "hˌi ɹəvjˈud ðˌɛm wənˈɛvəɹ hi pˈæst bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Through years of hard work, he mastered over 6,000 English words.",
+   "key": "891c92e6",
+   "text": "Through years of hard work, he mastered over 6,000 English words.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/891c92e6.opus",
+   "ps": "θɹˌu jˈɪɹz ʌv hˈɑɹd wˈɜɹk , hi mˈæstəɹd ˈOvəɹ sˈɪks θˈWzᵊnd ˈɪŋɡlɪʃ wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "In the 1980s, Jiang got a chance to work as a translator for foreign guests.",
+   "key": "74eeb9ff",
+   "text": "In the 1980s, Jiang got a chance to work as a translator for foreign guests.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/74eeb9ff.opus",
+   "ps": "ɪn ðə nˌIntˈin ˈATiz , ʤjˈɑŋ ɡɑt ɐ ʧˈæns tə wˈɜɹk æz ɐ tɹˈænzlˌATəɹ fɔɹ fˈɔɹən ɡˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "This made him decide to become a tour guide.",
+   "key": "cfed78c1",
+   "text": "This made him decide to become a tour guide.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/cfed78c1.opus",
+   "ps": "ðˌɪs mˌAd hˌɪm dəsˈId tə bəkˈʌm ɐ tˈʊɹ ɡˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He got tour guide knowledge on his own and soon became excellent.",
+   "key": "a0a76710",
+   "text": "He got tour guide knowledge on his own and soon became excellent.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a0a76710.opus",
+   "ps": "hˌi ɡɑt tˈʊɹ ɡˈId nˈɑləʤ ˌɔn hɪz ˈOn ænd sˈun bəkˈAm ˈɛksᵊlənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Due to health problems, Jiang retired (退休).",
+   "key": "132c3403",
+   "text": "Due to health problems, Jiang retired.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/132c3403.opus",
+   "ps": "dˈu tə hˈɛlθ pɹˈɑbləmz , ʤjˈɑŋ ɹətˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "But he didn't stop learning.",
+   "key": "858303a1",
+   "text": "But he didn't stop learning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/858303a1.opus",
+   "ps": "bˌʌt hi dˈɪdᵊnt stˈɑp lˈɜɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He set up a stall (货摊) at Yantai Mountain, making beautiful artworks by hand.",
+   "key": "21a3f930",
+   "text": "He set up a stall at Yantai Mountain, making beautiful artworks by hand.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/21a3f930.opus",
+   "ps": "hˌi sˈɛt ˌʌp ɐ stˈɔl æt jˌɛntˈI mˈWntᵊn , mˈAkɪŋ bjˈuTəfəl ˈɑɹtwˌɜɹks bI hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He still keeps learning English and often communicates with foreign visitors.",
+   "key": "1e761c94",
+   "text": "He still keeps learning English and often communicates with foreign visitors.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/1e761c94.opus",
+   "ps": "hˌi stˈɪl kˈips lˈɜɹnɪŋ ˈɪŋɡlɪʃ ænd ˈɔfᵊn kəmjˈunəkˌAts wɪð fˈɔɹən vˈɪzəTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Since 2018, he has been sharing his daily life on short video platforms (平台) to introduce Yantai.",
+   "key": "6517a2f0",
+   "text": "Since 2018, he has been sharing his daily life on short video platforms to introduce Yantai.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6517a2f0.opus",
+   "ps": "sˈɪns twˈɛnti ˌAtˈin , hi hæz bɪn ʃˈɛɹɪŋ hɪz dˈAli lˈIf ˌɔn ʃˈɔɹt vˈɪdiO plˈætfˌɔɹmz tʊ ˌɪntɹədˈus jˌɛntˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "By now, he has got more than one million fans.",
+   "key": "c6f0efd1",
+   "text": "By now, he has got more than one million fans.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c6f0efd1.opus",
+   "ps": "bˌI nˈW , hi hæz ɡɑt mˈɔɹ ðən wˈʌn mˈɪljᵊn fˈænz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "\"I take such a strong responsibility to let more and more foreign visitors learn about my beautiful country,\" Jiang said.",
+   "key": "2138f62c",
+   "text": "\"I take such a strong responsibility to let more and more foreign visitors learn about my beautiful country,\" Jiang said.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/2138f62c.opus",
+   "ps": "“ ˌI tˈAk sˈʌʧ ɐ stɹˈɔŋ ɹəspˌɑnsəbˈɪləTi tə lˈɛt mˈɔɹ ænd mˈɔɹ fˈɔɹən vˈɪzəTəɹz lˈɜɹn əbˈWt mI bjˈuTəfəl kˈʌntɹi , ” ʤjˈɑŋ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Among all traditional Chinese operas, types of facial makeup in Peking Opera have developed into the most systematic one.",
+   "key": "37a329af",
+   "text": "Among all traditional Chinese operas, types of facial makeup in Peking Opera have developed into the most systematic one.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/37a329af.opus",
+   "ps": "əmˈʌŋ ˈɔl tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑpəɹəz , tˈIps ʌv fˈAʃᵊl mˈAkʌp ɪn pˌikˈɪŋ ˈɑpəɹə hæv dəvˈɛləpt ˈɪntu ðə mˈOst sˌɪstəmˈæTɪk wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Different colors are used to show different characters, but at first, only three colors were used: red, white and black.",
+   "key": "ab6430c6",
+   "text": "Different colors are used to show different characters, but at first, only three colors were used: red, white and black.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ab6430c6.opus",
+   "ps": "dˈɪfəɹənt kˈʌləɹz ɑɹ jˈuzd tə ʃˈO dˈɪfəɹənt kˈɛɹəktəɹz , bˌʌt æt fˈɜɹst , ˈOnli θɹˈi kˈʌləɹz wɜɹ jˈuzd : ɹˈɛd , wˈIt ænd blˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Red is usually used to show that a role is honest and loyal (忠诚的).",
+   "key": "30a1cbe4",
+   "text": "Red is usually used to show that a role is honest and loyal.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/30a1cbe4.opus",
+   "ps": "ɹˈɛd ɪz jˈuʒəwəli jˈuzd tə ʃˈO ðæt ɐ ɹˈOl ɪz ˈɑnəst ænd lˈYᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "In fact, the red was just to show the color of people's skin at first.",
+   "key": "cafdd7a5",
+   "text": "In fact, the red was just to show the color of people's skin at first.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/cafdd7a5.opus",
+   "ps": "ɪn fˈækt , ðə ɹˈɛd wʌz ʤˈʌst tə ʃˈO ðə kˈʌləɹ ʌv pˈipᵊlz skˈɪn æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Because many roles use red and black to show they're very brave and honest, red slowly has another meaning.",
+   "key": "c7b71756",
+   "text": "Because many roles use red and black to show they're very brave and honest, red slowly has another meaning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c7b71756.opus",
+   "ps": "bəkˈʌz mˈɛni ɹˈOlz jˈuz ɹˈɛd ænd blˈæk tə ʃˈO ðɛɹ vˈɛɹi bɹˈAv ænd ˈɑnəst , ɹˈɛd slˈOli hæz ənˈʌðəɹ mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "A typical \"red full face\" is Guan Yu, known for his loyalty to his emperor, Liu Bei.",
+   "key": "19ddd25d",
+   "text": "A typical \"red full face\" is Guan Yu, known for his loyalty to his emperor, Liu Bei.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/19ddd25d.opus",
+   "ps": "ɐ tˈɪpəkᵊl “ ɹˈɛd fˈʊl fˈAs ” ɪz ɡwˈɑn jˈu , nˈOn fɔɹ hɪz lˈYᵊlti tə hɪz ˈɛmpəɹəɹ , ljˈO bˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "The role with the white face commonly seen on the stage is bad in human nature.",
+   "key": "cd569e3a",
+   "text": "The role with the white face commonly seen on the stage is bad in human nature.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/cd569e3a.opus",
+   "ps": "ðə ɹˈOl wɪð ðə wˈIt fˈAs kˈɑmənli sˈin ˌɔn ðə stˈAʤ ɪz bˈæd ɪn hjˈumən nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Typical characters are Cao Cao, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+   "key": "d7722620",
+   "text": "Typical characters are Cao Cao, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d7722620.opus",
+   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ɑɹ tsˈW tsˈW , hˌu wʌz pˈWəɹfᵊl bˌʌt kɹˈuᵊl ɪn ðə tˈIm ʌv ðə θɹˈi kˈɪŋdəmz , ænd ʧˈin hwˈA , hˌu pˌʊt ðə nˈæʃənᵊl hˈɪɹO jwˈɛ fˈA tə dˈɛθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "The black face shows either a rude and brave character or a fair and selfless personality.",
+   "key": "bd4b4c90",
+   "text": "The black face shows either a rude and brave character or a fair and selfless personality.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/bd4b4c90.opus",
+   "ps": "ðə blˈæk fˈAs ʃˈOz ˈiðəɹ ɐ ɹˈud ænd bɹˈAv kˈɛɹəktəɹ ɔɹ ɐ fˈɛɹ ænd sˈɛlfləs pˌɜɹsᵊnˈæləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Typical characters of the former (前者) are Zhang Fei with a black cross butterfly face of Romance of the Three Kingdoms and Li Kui of Water Margin.",
+   "key": "07360eb8",
+   "text": "Typical characters of the former are Zhang Fei with a black cross butterfly face of Romance of the Three Kingdoms and Li Kui of Water Margin.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/07360eb8.opus",
+   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ʌv ðə fˈɔɹməɹ ɑɹ ʤˈɑŋ fˈA wɪð ɐ blˈæk kɹˈɔs bˈʌTəɹflˌI fˈAs ʌv ɹOmˈæns ʌv ðə θɹˈi kˈɪŋdəmz ænd lˈi kwˈA ʌv wˈɔTəɹ mˈɑɹʤən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "And a typical character of the latter is Bao Zheng, a fearless and fair official of the Song dynasty.",
+   "key": "b1cb6317",
+   "text": "And a typical character of the latter is Bao Zheng, a fearless and fair official of the Song dynasty.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b1cb6317.opus",
+   "ps": "ˌænd ɐ tˈɪpəkᵊl kˈɛɹəktəɹ ʌv ðə lˈæTəɹ ɪz bˈW ʤˈəŋ , ɐ fˈɪɹləs ænd fˈɛɹ əfˈɪʃᵊl ʌv ðə sˈɔŋ dˈInəsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Later, other colors are added, such as purple, symbolizing fairness; yellow used for soldiers, representing bravery; blue, showing a character has a strong personality and is very calculating (攻于心计的).",
+   "key": "e0f301e8",
+   "text": "Later, other colors are added, such as purple, symbolizing fairness; yellow used for soldiers, representing bravery; blue, showing a character has a strong personality and is very calculating.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e0f301e8.opus",
+   "ps": "lˈATəɹ , ˈʌðəɹ kˈʌləɹz ɑɹ ˈædᵻd , sˈʌʧ æz pˈɜɹpᵊl , sˈɪmbᵊlˌIzɪŋ fˈɛɹnəs ; jˈɛlO jˈuzd fɔɹ sˈOlʤəɹz , ɹˌɛpɹᵻzˈɛntɪŋ bɹˈAvəɹi ; blˈu , ʃˈOɪŋ ɐ kˈɛɹəktəɹ hæz ɐ stɹˈɔŋ pˌɜɹsᵊnˈæləTi ænd ɪz vˈɛɹi kˈælkjəlˌATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "People can clearly tell the difference between the nobility (贵族) and the common people, or between good and evil.",
+   "key": "aa8a86dd",
+   "text": "People can clearly tell the difference between the nobility and the common people, or between good and evil.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/aa8a86dd.opus",
+   "ps": "pˈipᵊl kæn klˈɪɹli tˈɛl ðə dˈɪfəɹəns bətwˈin ðə nObˈɪləTi ænd ðə kˈɑmən pˈipᵊl , ɔɹ bətwˈin ɡˈʊd ænd ˈivᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "There are a number of animals that glow (发光) in some way—including several kinds of insects and fish.",
+   "key": "b884bfe5",
+   "text": "There are a number of animals that glow in some way, including several kinds of insects and fish.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b884bfe5.opus",
+   "ps": "ðˌɛɹ ɑɹ ɐ nˈʌmbəɹ ʌv ˈænəmᵊlz ðæt ɡlˈO ɪn sˌʌm wˈA , ɪnklˈudɪŋ sˈɛvəɹəl kˈIndz ʌv ˈɪnsˌɛkts ænd fˈɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Some kinds of mushrooms glow, too.",
+   "key": "c0594785",
+   "text": "Some kinds of mushrooms glow, too.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c0594785.opus",
+   "ps": "sˌʌm kˈIndz ʌv mˈʌʃɹˌumz ɡlˈO , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But plants don't glow.",
+   "key": "54f77de5",
+   "text": "But plants don't glow.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/54f77de5.opus",
+   "ps": "bˌʌt plˈænts dˈOnt ɡlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Now, scientists are working to change that and trying to make plants glow.",
+   "key": "f973a463",
+   "text": "Now, scientists are working to change that and trying to make plants glow.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f973a463.opus",
+   "ps": "nˈW , sˈIəntɪsts ɑɹ wˈɜɹkɪŋ tə ʧˈAnʤ ðˈæt ænd tɹˈIɪŋ tə mˌAk plˈænts ɡlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "When a living thing gives off a glow, it's called bioluminescence (生物发光).",
+   "key": "7d1e9717",
+   "text": "When a living thing gives off a glow, it's called bioluminescence.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7d1e9717.opus",
+   "ps": "wˌɛn ɐ lˈɪvɪŋ θˈɪŋ ɡˈɪvz ˈɔf ɐ ɡlˈO , ɪts kˈɔld bˌIəlˌumənˈɛsᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Fireflies are a well-known example of bioluminescence.",
+   "key": "52d67a21",
+   "text": "Fireflies are a well-known example of bioluminescence.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/52d67a21.opus",
+   "ps": "fˈIəɹflˌIz ɑɹ ɐ wˌɛlnˈOn ɪɡzˈæmpəl ʌv bˌIəlˌumənˈɛsᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Though less well-known, many mushrooms are also bioluminescent.",
+   "key": "ee04f239",
+   "text": "Though less well-known, many mushrooms are also bioluminescent.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ee04f239.opus",
+   "ps": "ðˌO lˈɛs wˌɛlnˈOn , mˈɛni mˈʌʃɹˌumz ɑɹ ˈɔlsO bˌIəlˌumənˈɛsᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Fireflies and other bioluminescent creatures light up thanks to chemicals inside their bodies.",
+   "key": "be429cb4",
+   "text": "Fireflies and other bioluminescent creatures light up thanks to chemicals inside their bodies.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/be429cb4.opus",
+   "ps": "fˈIəɹflˌIz ænd ˈʌðəɹ bˌIəlˌumənˈɛsᵊnt kɹˈiʧəɹz lˈIt ˌʌp θˈæŋks tə kˈɛməkᵊlz ɪnsˈId ðɛɹ bˈɑdiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "These chemicals are known as luciferins (荧光素).",
+   "key": "29e82ce5",
+   "text": "These chemicals are known as luciferins.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/29e82ce5.opus",
+   "ps": "ðˌiz kˈɛməkᵊlz ɑɹ nˈOn æz lusˈɪfəɹənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Plants don't naturally have luciferins, so there are no naturally bioluminescent plants.",
+   "key": "70522f05",
+   "text": "Plants don't naturally have luciferins, so there are no naturally bioluminescent plants.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/70522f05.opus",
+   "ps": "plˈænts dˈOnt nˈæʧəɹəli hæv lusˈɪfəɹənz , sˌO ðɛɹ ɑɹ nˈO nˈæʧəɹəli bˌIəlˌumənˈɛsᵊnt plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But that hasn't stopped scientists from trying to create them.",
+   "key": "37d4000e",
+   "text": "But that hasn't stopped scientists from trying to create them.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/37d4000e.opus",
+   "ps": "bˌʌt ðˈæt hˈæzᵊnt stˈɑpt sˈIəntɪsts fɹʌm tɹˈIɪŋ tə kɹiˈAt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In the past, scientists have created glowing plants by adding DNA from the glowing bacteria (细菌).",
+   "key": "46a4cc65",
+   "text": "In the past, scientists have created glowing plants by adding DNA from the glowing bacteria.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/46a4cc65.opus",
+   "ps": "ɪn ðə pˈæst , sˈIəntɪsts hæv kɹiˈATᵻd ɡlˈOɪŋ plˈænts bI ˈædɪŋ dˌiˌɛnˈA fɹʌm ðə ɡlˈOɪŋ bˌæktˈɪɹiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But the glowing effect was weak, probably because of the huge differences between simple bacteria and plants.",
+   "key": "2e432286",
+   "text": "But the glowing effect was weak, probably because of the huge differences between simple bacteria and plants.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/2e432286.opus",
+   "ps": "bˌʌt ðə ɡlˈOɪŋ əfˈɛkt wʌz wˈik , pɹˈɑbəbli bəkˈʌz ʌv ðə hjˈuʤ dˈɪfəɹənsᵻz bətwˈin sˈɪmpəl bˌæktˈɪɹiə ænd plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Scientists have also created glowing plants by adding luciferins to plants.",
+   "key": "e1f955cd",
+   "text": "Scientists have also created glowing plants by adding luciferins to plants.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e1f955cd.opus",
+   "ps": "sˈIəntɪsts hæv ˈɔlsO kɹiˈATᵻd ɡlˈOɪŋ plˈænts bI ˈædɪŋ lusˈɪfəɹənz tə plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But it only works as long as the chemicals last.",
+   "key": "4c1453f7",
+   "text": "But it only works as long as the chemicals last.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/4c1453f7.opus",
+   "ps": "bˌʌt ɪt ˈOnli wˈɜɹks æz lˈɔŋ æz ðə kˈɛməkᵊlz lˈæst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In 2017, a team at MIT was able to cause plants to glow for about four hours.",
+   "key": "5cf1f9e1",
+   "text": "In 2017, a team at MIT was able to cause plants to glow for about four hours.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5cf1f9e1.opus",
+   "ps": "ɪn twˈɛnti sˌɛvəntˈin , ɐ tˈim æt ˌɛmˌItˈi wʌz ˈAbᵊl tə kˈɔz plˈænts tə ɡlˈO fɔɹ əbˈWt fˈɔɹ ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Now, researchers have come up with a new method of creating glowing plants which lasts as long as the plant is alive.",
+   "key": "64418227",
+   "text": "Now, researchers have come up with a new method of creating glowing plants which lasts as long as the plant is alive.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/64418227.opus",
+   "ps": "nˈW , ɹəsˈɜɹʧəɹz hæv kˈʌm ˌʌp wɪð ɐ nˈu mˈɛθəd ʌv kɹiˈATɪŋ ɡlˈOɪŋ plˈænts wˌɪʧ lˈæsts æz lˈɔŋ æz ðə plˈænt ɪz əlˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Though mushrooms and plants grow very differently, the scientists focused on an acid (酸) that is found in both of them.",
+   "key": "872043f8",
+   "text": "Though mushrooms and plants grow very differently, the scientists focused on an acid that is found in both of them.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/872043f8.opus",
+   "ps": "ðˌO mˈʌʃɹˌumz ænd plˈænts ɡɹˈO vˈɛɹi dˈɪfəɹəntli , ðə sˈIəntɪsts fˈOkəst ˌɔn ɐn ˈæsəd ðæt ɪz fˈWnd ɪn bˈOθ ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.",
+   "key": "179bcde3",
+   "text": "By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/179bcde3.opus",
+   "ps": "bˌI ˈædɪŋ sˈɜɹtn pˈɑɹts ʌv ðə dˌiˌɛnˈA fɹʌm ɡlˈOɪŋ mˈʌʃɹˌumz tə təbˈækO plˈænts , ðə sˈIəntɪsts wɜɹ ˈAbᵊl tə kɹiˈAt plˈænts ðæt kʊd mˌAk ðɛɹ ˈOn lusˈɪfəɹənz jˈuzɪŋ ðɪs ˈæsəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The glowing came from all parts of the plant.",
+   "key": "3d4a86c7",
+   "text": "The glowing came from all parts of the plant.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3d4a86c7.opus",
+   "ps": "ðə ɡlˈOɪŋ kˈAm fɹʌm ˈɔl pˈɑɹts ʌv ðə plˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The scientists report that the greenish light was about 10 times brighter than in earlier glowing plants.",
+   "key": "ec6a99d3",
+   "text": "The scientists report that the greenish light was about 10 times brighter than in earlier glowing plants.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ec6a99d3.opus",
+   "ps": "ðə sˈIəntɪsts ɹəpˈɔɹt ðæt ðə ɡɹˈinɪʃ lˈIt wʌz əbˈWt tˈɛn tˈImz bɹˈITəɹ ðən ɪn ˈɜɹliəɹ ɡlˈOɪŋ plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The glow was strong enough to be easily recorded with a common camera, but it didn't influence the health of the plants.",
+   "key": "885b60bf",
+   "text": "The glow was strong enough to be easily recorded with a common camera, but it didn't influence the health of the plants.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/885b60bf.opus",
+   "ps": "ðə ɡlˈO wʌz stɹˈɔŋ ɪnˈʌf tə bi ˈizᵊli ɹəkˈɔɹdᵻd wɪð ɐ kˈɑmən kˈæməɹə , bˌʌt ɪt dˈɪdᵊnt ˈɪnflʊəns ðə hˈɛlθ ʌv ðə plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Do you remember playing the \"I Spy\" game on long car rides as a kid?",
+   "key": "ec3ab376",
+   "text": "Do you remember playing the \"I Spy\" game on long car rides as a kid?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ec3ab376.opus",
+   "ps": "dˈu ju ɹəmˈɛmbəɹ plˈAɪŋ ði “ ˌI spˈI ” ɡˈAm ˌɔn lˈɔŋ kˈɑɹ ɹˈIdz æz ɐ kˈɪd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "A color walk is very similar.",
+   "key": "95bfb225",
+   "text": "A color walk is very similar.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/95bfb225.opus",
+   "ps": "ɐ kˈʌləɹ wˈɔk ɪz vˈɛɹi sˈɪmᵊləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You pick a color and then look for things in that color while you walk.",
+   "key": "64e6b5ba",
+   "text": "You pick a color and then look for things in that color while you walk.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/64e6b5ba.opus",
+   "ps": "jˌu pˈɪk ɐ kˈʌləɹ ænd ðˈɛn lˈʊk fɔɹ θˈɪŋz ɪn ðˈæt kˈʌləɹ wˌIl ju wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "This popular activity is a kind of walking meditation (冥想).",
+   "key": "e95153d5",
+   "text": "This popular activity is a kind of walking meditation.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e95153d5.opus",
+   "ps": "ðˌɪs pˈɑpjələɹ æktˈɪvəTi ɪz ɐ kˈInd ʌv wˈɔkɪŋ mˌɛdətˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It is also very hot on TikTok with millions of views.",
+   "key": "e502e605",
+   "text": "It is also very hot on TikTok with millions of views.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e502e605.opus",
+   "ps": "ˌɪt ɪz ˈɔlsO vˈɛɹi hˈɑt ˌɔn tˈɪk tˈɑk wɪð mˈɪljənz ʌv vjˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "There are many benefits of walking meditation.",
+   "key": "51a6773a",
+   "text": "There are many benefits of walking meditation.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/51a6773a.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni bˈɛnəfɪts ʌv wˈɔkɪŋ mˌɛdətˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Many adults do not get enough exercise.",
+   "key": "688b661f",
+   "text": "Many adults do not get enough exercise.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/688b661f.opus",
+   "ps": "mˈɛni ədˈʌlts dˈu nˌɑt ɡɛt ɪnˈʌf ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Taking a 30-minute walk five times a week is good for your health.",
+   "key": "09ef463f",
+   "text": "Taking a 30-minute walk five times a week is good for your health.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/09ef463f.opus",
+   "ps": "tˈAkɪŋ ɐ θˈɜɹTi mˈɪnət wˈɔk fˈIv tˈImz ɐ wˈik ɪz ɡˈʊd fɔɹ jʊɹ hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Walking can lower blood pressure, reduce the risk of heart disease, and help you sleep better.",
+   "key": "064f3579",
+   "text": "Walking can lower blood pressure, reduce the risk of heart disease, and help you sleep better.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/064f3579.opus",
+   "ps": "wˈɔkɪŋ kæn lˈOəɹ blˈʌd pɹˈɛʃəɹ , ɹədˈus ðə ɹˈɪsk ʌv hˈɑɹt dəzˈiz , ænd hˈɛlp ju slˈip bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It can also make you feel less tired and get sick less often.",
+   "key": "92e88a33",
+   "text": "It can also make you feel less tired and get sick less often.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/92e88a33.opus",
+   "ps": "ˌɪt kæn ˈɔlsO mˌAk ju fˈil lˈɛs tˈIəɹd ænd ɡɛt sˈɪk lˈɛs ˈɔfᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "A 2018 study found that a 10-minute brisk (轻快的), meditative walk can reduce stress and improve mood.",
+   "key": "d9dcba2d",
+   "text": "A 2018 study found that a 10-minute brisk, meditative walk can reduce stress and improve mood.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d9dcba2d.opus",
+   "ps": "ɐ twˈɛnti ˌAtˈin stˈʌdi fˈWnd ðæt ɐ tˈɛn mˈɪnət bɹˈɪsk , mˈɛdətˌATɪv wˈɔk kæn ɹədˈus stɹˈɛs ænd ɪmpɹˈuv mˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Another study in 2022 showed that walking in nature helps with anxiety and depression.",
+   "key": "9162f325",
+   "text": "Another study in 2022 showed that walking in nature helps with anxiety and depression.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9162f325.opus",
+   "ps": "ənˈʌðəɹ stˈʌdi ɪn twˈɛnti twˈɛnti tˈu ʃˈOd ðæt wˈɔkɪŋ ɪn nˈAʧəɹ hˈɛlps wɪð æŋzˈIəTi ænd dəpɹˈɛʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "For some people, sitting meditation is very difficult.",
+   "key": "4d115d01",
+   "text": "For some people, sitting meditation is very difficult.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/4d115d01.opus",
+   "ps": "fˌɔɹ sˌʌm pˈipᵊl , sˈɪTɪŋ mˌɛdətˈAʃən ɪz vˈɛɹi dˈɪfəkəlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "They may feel bored or restless.",
+   "key": "9c8b5696",
+   "text": "They may feel bored or restless.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9c8b5696.opus",
+   "ps": "ðˌA mˈA fˈil bˈɔɹd ɔɹ ɹˈɛstləs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "A walking meditation is easier because you move your body and focus on a simple task.",
+   "key": "b1e8421d",
+   "text": "A walking meditation is easier because you move your body and focus on a simple task.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b1e8421d.opus",
+   "ps": "ɐ wˈɔkɪŋ mˌɛdətˈAʃən ɪz ˈiziəɹ bəkˈʌz ju mˈuv jʊɹ bˈɑdi ænd fˈOkəs ˌɔn ɐ sˈɪmpəl tˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "A color walk keeps you in the present moment.",
+   "key": "8c6193be",
+   "text": "A color walk keeps you in the present moment.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8c6193be.opus",
+   "ps": "ɐ kˈʌləɹ wˈɔk kˈips ju ɪn ðə pɹˈɛzᵊnt mˈOmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "This is especially helpful for people who often feel worried or keep thinking about problems.",
+   "key": "6bba67c1",
+   "text": "This is especially helpful for people who often feel worried or keep thinking about problems.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6bba67c1.opus",
+   "ps": "ðˌɪs ɪz əspˈɛʃəli hˈɛlpfᵊl fɔɹ pˈipᵊl hˌu ˈɔfᵊn fˈil wˈɜɹid ɔɹ kˈip θˈɪŋkɪŋ əbˈWt pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Looking for colors around you stops you from thinking about stress.",
+   "key": "cd7f4342",
+   "text": "Looking for colors around you stops you from thinking about stress.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/cd7f4342.opus",
+   "ps": "lˈʊkɪŋ fɔɹ kˈʌləɹz əɹˈWnd ju stˈɑps ju fɹʌm θˈɪŋkɪŋ əbˈWt stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "So how can we take a color walk?",
+   "key": "8b30dc5a",
+   "text": "So how can we take a color walk?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8b30dc5a.opus",
+   "ps": "sˌO hˌW kæn wi tˈAk ɐ kˈʌləɹ wˈɔk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "First, go outside without music or podcasts.",
+   "key": "a764e3cd",
+   "text": "First, go outside without music or podcasts.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a764e3cd.opus",
+   "ps": "fˈɜɹst , ɡˌO ˌWtsˈId wɪðˈWt mjˈuzɪk ɔɹ pˈɑdkˌæsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Focus on what you see, hear, and smell around you.",
+   "key": "d1686e64",
+   "text": "Focus on what you see, hear, and smell around you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d1686e64.opus",
+   "ps": "fˈOkəs ˌɔn wˌʌt ju sˈi , hˈɪɹ , ænd smˈɛl əɹˈWnd ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Second, pick one color, such as red, blue, yellow, or green.",
+   "key": "9d9999e1",
+   "text": "Second, pick one color, such as red, blue, yellow, or green.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9d9999e1.opus",
+   "ps": "sˈɛkənd , pˈɪk wˈʌn kˈʌləɹ , sˈʌʧ æz ɹˈɛd , blˈu , jˈɛlO , ɔɹ ɡɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Then look for different shades (色调) of that color.",
+   "key": "7b987e6f",
+   "text": "Then look for different shades of that color.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7b987e6f.opus",
+   "ps": "ðˈɛn lˈʊk fɔɹ dˈɪfəɹənt ʃˈAdz ʌv ðˈæt kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "For example, if you choose green, you might see grass, tree leaves, a green car, or someone's green backpack.",
+   "key": "9b53fac7",
+   "text": "For example, if you choose green, you might see grass, tree leaves, a green car, or someone's green backpack.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9b53fac7.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪf ju ʧˈuz ɡɹˈin , ju mˌIt sˈi ɡɹˈæs , tɹˈi lˈivz , ɐ ɡɹˈin kˈɑɹ , ɔɹ sˈʌmwˌʌnz ɡɹˈin bˈækpˌæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Enjoy finding each thing.",
+   "key": "17c9afa8",
+   "text": "Enjoy finding each thing.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/17c9afa8.opus",
+   "ps": "ɪnʤˈY fˈIndɪŋ ˈiʧ θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You can change colors every 10 minutes or walk with a friend.",
+   "key": "87ab436e",
+   "text": "You can change colors every 10 minutes or walk with a friend.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/87ab436e.opus",
+   "ps": "jˌu kæn ʧˈAnʤ kˈʌləɹz ˈɛvəɹi tˈɛn mˈɪnəts ɔɹ wˈɔk wɪð ɐ fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "There is no wrong way to do it.",
+   "key": "b92c8b6f",
+   "text": "There is no wrong way to do it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b92c8b6f.opus",
+   "ps": "ðˌɛɹ ɪz nˈO ɹˈɔŋ wˈA tə dˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "The most important thing is to get outside, exercise, and practice mindfulness.",
+   "key": "b383b9df",
+   "text": "The most important thing is to get outside, exercise, and practice mindfulness.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b383b9df.opus",
+   "ps": "ðə mˈOst ɪmpˈɔɹtᵊnt θˈɪŋ ɪz tə ɡɛt ˌWtsˈId , ˈɛksəɹsˌIz , ænd pɹˈæktəs mˈIndfᵊlnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: Excuse me!",
+   "key": "b59a24e7",
+   "text": "David: Excuse me!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b59a24e7.opus",
+   "ps": "dˈAvəd : ɪkskjˈuz mˌi !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: Yes. What can I do for you?",
+   "key": "ca3f9523",
+   "text": "Guide: Yes. What can I do for you?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ca3f9523.opus",
+   "ps": "ɡˈId : jˈɛs . wˌʌt kæn ˌI dˈu fɔɹ ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: I have a question. Look, what are these?",
+   "key": "3d1f98e8",
+   "text": "David: I have a question. Look, what are these?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3d1f98e8.opus",
+   "ps": "dˈAvəd : ˌI hæv ɐ kwˈɛsʧᵊn . lˈʊk , wˌʌt ɑɹ ðˈiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: Oh, they are ancient Chinese toothbrushes.",
+   "key": "862a8865",
+   "text": "Guide: Oh, they are ancient Chinese toothbrushes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/862a8865.opus",
+   "ps": "ɡˈId : ˈO , ðA ɑɹ ˈAnʧənt ʧˌInˈiz tˈuθbɹˌʌʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: Wow! When were they invented?",
+   "key": "384161d0",
+   "text": "David: Wow! When were they invented?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/384161d0.opus",
+   "ps": "dˈAvəd : wˈW ! wˌɛn wɜɹ ðA ɪnvˈɛntᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: The oldest one is from the Tang Dynasty of China.",
+   "key": "ab95b500",
+   "text": "Guide: The oldest one is from the Tang Dynasty of China.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ab95b500.opus",
+   "ps": "ɡˈId : ði ˈOldᵻst wˈʌn ɪz fɹʌm ðə tˈɑŋ dˈInəsti ʌv ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: Were they already widely used at that time?",
+   "key": "bbb2620d",
+   "text": "David: Were they already widely used at that time?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/bbb2620d.opus",
+   "ps": "dˈAvəd : wˌɜɹ ðA ˌɔlɹˈɛdi wˈIdli jˈuzd æt ðˈæt tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: Not really. They didn't get popular until the Song Dynasty.",
+   "key": "dbb816ae",
+   "text": "Guide: Not really. They didn't get popular until the Song Dynasty.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/dbb816ae.opus",
+   "ps": "ɡˈId : nˌɑt ɹˈiᵊli . ðˌA dˈɪdᵊnt ɡɛt pˈɑpjələɹ ˌʌntˈɪl ðə sˈʊŋ dˈInəsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: And what were the old toothbrushes made of?",
+   "key": "0993520c",
+   "text": "David: And what were the old toothbrushes made of?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0993520c.opus",
+   "ps": "dˈAvəd : ˌænd wˌʌt wɜɹ ði ˈOld tˈuθbɹˌʌʃᵻz mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: The handles (牙刷柄) were made of bone or bamboo.",
+   "key": "44445882",
+   "text": "Guide: The handles were made of bone or bamboo.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/44445882.opus",
+   "ps": "ɡˈId : ðə hˈændəlz wɜɹ mˌAd ʌv bˈOn ɔɹ bˌæmbˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: Fantastic! Did they spread abroad later?",
+   "key": "8a2e866b",
+   "text": "David: Fantastic! Did they spread abroad later?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8a2e866b.opus",
+   "ps": "dˈAvəd : fæntˈæstɪk ! dˈɪd ðA spɹˈɛd əbɹˈɔd lˈATəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "key": "5bdf07b3",
+   "text": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5bdf07b3.opus",
+   "ps": "ɡˈId : jˈɛs . ðˌA ɹˈiʧt jˈʊɹəp θɹu ðə mˈɛɹətˌIm sˈɪlk ɹˈOd ɪn ðə fˌɪftˈinθ sˈɛnʧəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "David: What an amazing invention! Thank you so much.",
+   "key": "b724472a",
+   "text": "David: What an amazing invention! Thank you so much.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b724472a.opus",
+   "ps": "dˈAvəd : wˌʌt ɐn əmˈAzɪŋ ɪnvˈɛnʃən ! θˈæŋk ju sˌO mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Guide: My pleasure.",
+   "key": "b8a0c6bc",
+   "text": "Guide: My pleasure.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b8a0c6bc.opus",
+   "ps": "ɡˈId : mˌI plˈɛʒəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Near a desert village lived James, a wealthy yet unhappy young businessman.",
+   "key": "1dcbce39",
+   "text": "Near a desert village lived James, a wealthy yet unhappy young businessman.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/1dcbce39.opus",
+   "ps": "nˌɪɹ ɐ dˈɛzəɹt vˈɪlɪʤ lˈɪvd ʤˈAmz , ɐ wˈɛlθi jˈɛt ˌʌnhˈæpi jˈʌŋ bˈɪznəsmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Though successful, he was often troubled by endless challenges.",
+   "key": "873440ac",
+   "text": "Though successful, he was often troubled by endless challenges.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/873440ac.opus",
+   "ps": "ðˌO səksˈɛsfᵊl , hi wʌz ˈɔfᵊn tɹˈʌbᵊld bI ˈɛndləs ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "One day, a wise old man arrived with 100 camels, known for solving any trouble.",
+   "key": "9e59354b",
+   "text": "One day, a wise old man arrived with 100 camels, known for solving any trouble.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9e59354b.opus",
+   "ps": "wˈʌn dˈA , ɐ wˈIz ˈOld mˈæn əɹˈIvd wɪð wˈʌn hˈʌndɹəd kˈæmᵊlz , nˈOn fɔɹ sˈɑlvɪŋ ˈɛni tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James poured out his worries and begged for a way to make them disappear.",
+   "key": "3162cf55",
+   "text": "James poured out his worries and begged for a way to make them disappear.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3162cf55.opus",
+   "ps": "ʤˈAmz pˈɔɹd ˈWt hɪz wˈɜɹiz ænd bˈɛɡd fɔɹ ɐ wˈA tə mˌAk ðˌɛm dˌɪsəpˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man promised an answer the next day, but first asked James to watch over the camels for the night and make sure all of them sat down to rest before he slept.",
+   "key": "d5918fd5",
+   "text": "The old man promised an answer the next day, but first asked James to watch over the camels for the night and make sure all of them sat down to rest before he slept.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d5918fd5.opus",
+   "ps": "ði ˈOld mˈæn pɹˈɑməst ɐn ˈænsəɹ ðə nˈɛkst dˈA , bˌʌt fˈɜɹst ˈæskt ʤˈAmz tə wˈɑʧ ˈOvəɹ ðə kˈæmᵊlz fɔɹ ðə nˈIt ænd mˌAk ʃˈʊɹ ˈɔl ʌv ðˌɛm sˈæt dˌWn tə ɹˈɛst bəfˈɔɹ hi slˈɛpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The next morning, the old man asked James how his night went.",
+   "key": "35da2605",
+   "text": "The next morning, the old man asked James how his night went.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/35da2605.opus",
+   "ps": "ðə nˈɛkst mˈɔɹnɪŋ , ði ˈOld mˈæn ˈæskt ʤˈAmz hˌW hɪz nˈIt wˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James said sadly, \"I didn't sleep at all.",
+   "key": "22e3c367",
+   "text": "James said sadly, \"I didn't sleep at all.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/22e3c367.opus",
+   "ps": "ʤˈAmz sˈɛd sˈædli , “ ˌI dˈɪdᵊnt slˈip æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "No matter how hard I tried, I couldn't get all the camels to sit together.",
+   "key": "8e06c50a",
+   "text": "No matter how hard I tried, I couldn't get all the camels to sit together.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8e06c50a.opus",
+   "ps": "nˈO mˈæTəɹ hˌW hˈɑɹd ˌI tɹˈId , ˌI kˌʊdᵊnt ɡɛt ˈɔl ðə kˈæmᵊlz tə sˈɪt təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Even if I managed to get some camels to sit on one side, a few others would stand on the other side.\"",
+   "key": "85d1b4ab",
+   "text": "Even if I managed to get some camels to sit on one side, a few others would stand on the other side.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/85d1b4ab.opus",
+   "ps": "ˈivən ɪf ˌI mˈænɪʤd tə ɡɛt sˌʌm kˈæmᵊlz tə sˈɪt ˌɔn wˈʌn sˈId , ɐ fjˈu ˈʌðəɹz wʊd stˈænd ˌɔn ði ˈʌðəɹ sˈId . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"That's true.",
+   "key": "7404b190",
+   "text": "\"That's true.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7404b190.opus",
+   "ps": "“ ðˈæts tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "As you may have noticed last night, some camels sat down on their own, while others required some effort, and yet many camels did not sit even after great effort.",
+   "key": "b2e39ba6",
+   "text": "As you may have noticed last night, some camels sat down on their own, while others required some effort, and yet many camels did not sit even after great effort.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b2e39ba6.opus",
+   "ps": "ˌæz ju mˈA hæv nˈOTəst lˈæst nˈIt , sˌʌm kˈæmᵊlz sˈæt dˌWn ˌɔn ðɛɹ ˈOn , wˌIl ˈʌðəɹz ɹəkwˈIəɹd sˌʌm ˈɛfəɹt , ænd jˈɛt mˈɛni kˈæmᵊlz dˈɪd nˌɑt sˈɪt ˈivən ˈæftəɹ ɡɹˈAt ˈɛfəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "However, if you had come back later, you would have seen that some of the camels, even though they didn't sit at first, finally sat down on their own,\" the old man said.",
+   "key": "0a286457",
+   "text": "However, if you had come back later, you would have seen that some of the camels, even though they didn't sit at first, finally sat down on their own,\" the old man said.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0a286457.opus",
+   "ps": "hWˈɛvəɹ , ɪf ju hæd kˈʌm bˈæk lˈATəɹ , ju wʊd hæv sˈin ðæt sˌʌm ʌv ðə kˈæmᵊlz , ˈivən ðˌO ðA dˈɪdᵊnt sˈɪt æt fˈɜɹst , fˈInᵊli sˈæt dˌWn ˌɔn ðɛɹ ˈOn , ” ði ˈOld mˈæn sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James nodded.",
+   "key": "0fd492cb",
+   "text": "James nodded.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0fd492cb.opus",
+   "ps": "ʤˈAmz nˈɑdᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man continued, \"Problems are just like camels—some problems get solved by themselves, some get solved when you put in some effort, and some do not get solved even after you have tried your best.",
+   "key": "bf397776",
+   "text": "The old man continued, \"Problems are just like camels, some problems get solved by themselves, some get solved when you put in some effort, and some do not get solved even after you have tried your best.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/bf397776.opus",
+   "ps": "ði ˈOld mˈæn kəntˈɪnjud , “ pɹˈɑbləmz ɑɹ ʤˈʌst lˈIk kˈæmᵊlz , sˌʌm pɹˈɑbləmz ɡɛt sˈɑlvd bI ðəmsˈɛlvz , sˌʌm ɡɛt sˈɑlvd wˌɛn ju pˌʊt ˈɪn sˌʌm ˈɛfəɹt , ænd sˌʌm dˈu nˌɑt ɡɛt sˈɑlvd ˈivən ˈæftəɹ ju hæv tɹˈId jʊɹ bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Leave such problems to time.",
+   "key": "adb1e7b3",
+   "text": "Leave such problems to time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/adb1e7b3.opus",
+   "ps": "lˈiv sˈʌʧ pɹˈɑbləmz tə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "At the right time, these problems will come to an end themselves.\"",
+   "key": "9e374442",
+   "text": "At the right time, these problems will come to an end themselves.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9e374442.opus",
+   "ps": "ˌæt ðə ɹˈIt tˈIm , ðiz pɹˈɑbləmz wɪl kˈʌm tə ɐn ˈɛnd ðəmsˈɛlvz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James felt a sense of understanding.",
+   "key": "e0f6745a",
+   "text": "James felt a sense of understanding.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e0f6745a.opus",
+   "ps": "ʤˈAmz fˈɛlt ɐ sˈɛns ʌv ˌʌndəɹstˈændɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It completely changed the way he faced life's challenges.",
+   "key": "6be9d340",
+   "text": "It completely changed the way he faced life's challenges.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6be9d340.opus",
+   "ps": "ˌɪt kəmplˈitli ʧˈAnʤd ðə wˈA hi fˈAst lˈIfs ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Li Weiqi, a 24-year-old man working in Shenzhen, is smart with his money.",
+   "key": "3090610e",
+   "text": "Li Weiqi, a 24-year-old man working in Shenzhen, is smart with his money.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3090610e.opus",
+   "ps": "lˈi wˌAʧˈi , ɐ twˈɛnti fˈɔɹ jˈɪɹ ˈOld mˈæn wˈɜɹkɪŋ ɪn ʃˌɛnʤˈɛn , ɪz smˈɑɹt wɪð hɪz mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "When he eats out after work, he seldom pays full price.",
+   "key": "16e22f08",
+   "text": "When he eats out after work, he seldom pays full price.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/16e22f08.opus",
+   "ps": "wˌɛn hi ˈits ˈWt ˈæftəɹ wˈɜɹk , hi sˈɛldəm pˈAz fˈʊl pɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "He always uses apps to get discounts (折扣).",
+   "key": "8ad6fe3d",
+   "text": "He always uses apps to get discounts.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8ad6fe3d.opus",
+   "ps": "hˌi ˈɔlwˌAz jˈuzᵻz ˈæps tə ɡɛt dˈɪskˌWnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Last week, he needed an e-bike to go to work, but new ones cost too much.",
+   "key": "c8baefbc",
+   "text": "Last week, he needed an e-bike to go to work, but new ones cost too much.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c8baefbc.opus",
+   "ps": "lˈæst wˈik , hi nˈidᵻd ɐn ˈibˌIk tə ɡˌO tə wˈɜɹk , bˌʌt nˈu wˈʌnz kˈɔst tˈu mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "He ended up buying a nice used e-bike on Xianyu—it only cost a quarter of the new one's price.",
+   "key": "b703f0be",
+   "text": "He ended up buying a nice used e-bike on Xianyu, it only cost a quarter of the new one's price.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b703f0be.opus",
+   "ps": "hˌi ˈɛndᵻd ˌʌp bˈIɪŋ ɐ nˈIs jˈuzd ˈibˌIk ˌɔn ʃjˌɛnjˈu , ɪt ˈOnli kˈɔst ɐ kwˈɔɹTəɹ ʌv ðə nˈu wˈʌnz pɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Li is not alone.",
+   "key": "04b42be6",
+   "text": "Li is not alone.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/04b42be6.opus",
+   "ps": "lˈi ɪz nˌɑt əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "More and more young people like him are choosing to be smart spenders and this trend (趋势) is growing stronger now.",
+   "key": "a78c44ea",
+   "text": "More and more young people like him are choosing to be smart spenders and this trend is growing stronger now.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a78c44ea.opus",
+   "ps": "mˈɔɹ ænd mˈɔɹ jˈʌŋ pˈipᵊl lˈIk hˌɪm ɑɹ ʧˈuzɪŋ tə bi smˈɑɹt spˈɛndəɹz ænd ðɪs tɹˈɛnd ɪz ɡɹˈOɪŋ stɹˈɔŋɡəɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Buying second-hand things is their first money-saving secret.",
+   "key": "62daede5",
+   "text": "Buying second-hand things is their first money-saving secret.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/62daede5.opus",
+   "ps": "bˈIɪŋ sˈɛkəndhˌænd θˈɪŋz ɪz ðɛɹ fˈɜɹst mˌʌnisˈAvɪŋ sˈikɹət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "On platforms, they can find almost anything in good condition at much lower prices.",
+   "key": "dbc7b745",
+   "text": "On platforms, they can find almost anything in good condition at much lower prices.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/dbc7b745.opus",
+   "ps": "ˌɔn plˈætfˌɔɹmz , ðA kæn fˈInd ˈɔlmOst ˈɛniθˌɪŋ ɪn ɡˈʊd kəndˈɪʃən æt mˈʌʧ lˈOəɹ pɹˈIsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "This not only saves money, but it's also good for the environment.",
+   "key": "ccbea237",
+   "text": "This not only saves money, but it's also good for the environment.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ccbea237.opus",
+   "ps": "ðˌɪs nˌɑt ˈOnli sˈAvz mˈʌni , bˌʌt ɪts ˈɔlsO ɡˈʊd fɔɹ ði ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Their second secret is looking for discounts.",
+   "key": "d44b9947",
+   "text": "Their second secret is looking for discounts.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d44b9947.opus",
+   "ps": "ðˌɛɹ sˈɛkənd sˈikɹət ɪz lˈʊkɪŋ fɔɹ dˈɪskˌWnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They are good at using apps to find discounts on food, clothes, daily services and more.",
+   "key": "25bb2799",
+   "text": "They are good at using apps to find discounts on food, clothes, daily services and more.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/25bb2799.opus",
+   "ps": "ðˌA ɑɹ ɡˈʊd æt jˈuzɪŋ ˈæps tə fˈInd dˈɪskˌWnts ˌɔn fˈud , klˈOðz , dˈAli sˈɜɹvəsᵻz ænd mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They often scan QR codes for cash rewards or wait for big sales on different platforms.",
+   "key": "0903cf6c",
+   "text": "They often scan QR codes for cash rewards or wait for big sales on different platforms.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0903cf6c.opus",
+   "ps": "ðˌA ˈɔfᵊn skˈæn kjˌuˈɑɹ kˈOdz fɔɹ kˈæʃ ɹəwˈɔɹdz ɔɹ wˈAt fɔɹ bˈɪɡ sˈAlz ˌɔn dˈɪfəɹənt plˈætfˌɔɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Why do they do this?",
+   "key": "a4969a8c",
+   "text": "Why do they do this?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a4969a8c.opus",
+   "ps": "wˌI dˈu ðA dˈu ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They want to use the saved money to do more important things, for example, learning new skills, traveling, or even saving for their future.",
+   "key": "73efee2f",
+   "text": "They want to use the saved money to do more important things, for example, learning new skills, traveling, or even saving for their future.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/73efee2f.opus",
+   "ps": "ðˌA wˈɑnt tə jˈuz ðə sˈAvd mˈʌni tə dˈu mˈɔɹ ɪmpˈɔɹtᵊnt θˈɪŋz , fɔɹ ɪɡzˈæmpəl , lˈɜɹnɪŋ nˈu skˈɪlz , tɹˈævᵊlɪŋ , ɔɹ ˈivən sˈAvɪŋ fɔɹ ðɛɹ fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "For these young people, being careful with money isn't being mean.",
+   "key": "02424360",
+   "text": "For these young people, being careful with money isn't being mean.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/02424360.opus",
+   "ps": "fˌɔɹ ðiz jˈʌŋ pˈipᵊl , bˈiɪŋ kˈɛɹfᵊl wɪð mˈʌni ˈɪzᵊnt bˈiɪŋ mˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "It's about making smart choices to live a better life.",
+   "key": "f2fa7637",
+   "text": "It's about making smart choices to live a better life.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f2fa7637.opus",
+   "ps": "ˌɪts əbˈWt mˈAkɪŋ smˈɑɹt ʧˈYsᵻz tə lˈɪv ɐ bˈɛTəɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Make It a Good Day",
+   "key": "f0691aa6",
+   "text": "Make It a Good Day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f0691aa6.opus",
+   "ps": "mˌAk ˌɪt ɐ ɡˈʊd dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Good time management is important.",
+   "key": "6fc7d2f0",
+   "text": "Good time management is important.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6fc7d2f0.opus",
+   "ps": "ɡˈʊd tˈIm mˈænɪʤmənt ɪz ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "It helps us finish tasks on time and stay away from stress.",
+   "key": "c01c23e3",
+   "text": "It helps us finish tasks on time and stay away from stress.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c01c23e3.opus",
+   "ps": "ˌɪt hˈɛlps ˌʌs fˈɪnəʃ tˈæsks ˌɔn tˈIm ænd stˈA əwˈA fɹʌm stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Without a plan, we may easily waste time.",
+   "key": "3b7f637c",
+   "text": "Without a plan, we may easily waste time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3b7f637c.opus",
+   "ps": "wɪðˈWt ɐ plˈæn , wi mˈA ˈizᵊli wˈAst tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "I plan my day carefully.",
+   "key": "3a231870",
+   "text": "I plan my day carefully.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3a231870.opus",
+   "ps": "ˌI plˈæn mI dˈA kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned.",
+   "key": "2933a37f",
+   "text": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/2933a37f.opus",
+   "ps": "fˌɔɹ mI bɹˈAn , ˌI ɹəvjˈu mI lˈɛsənz fɔɹ ɐn ˈWəɹ ˈæftəɹ skˈul , bəkˈʌz ðɪs hˈɛlps mˌi ɹəmˈɛmbəɹ wˌʌt ˌI hæv lˈɜɹnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "For my body, I play basketball for half an hour before dinner to keep fit.",
+   "key": "178e6aab",
+   "text": "For my body, I play basketball for half an hour before dinner to keep fit.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/178e6aab.opus",
+   "ps": "fˌɔɹ mI bˈɑdi , ˌI plˈA bˈæskətbˌɔl fɔɹ hˈæf ɐn ˈWəɹ bəfˈɔɹ dˈɪnəɹ tə kˈip fˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Here are two tips for you.",
+   "key": "0608ab7f",
+   "text": "Here are two tips for you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0608ab7f.opus",
+   "ps": "hˈɪɹ ɑɹ tˈu tˈɪps fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "First, make a to-do list every morning.",
+   "key": "49ee94b2",
+   "text": "First, make a to-do list every morning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/49ee94b2.opus",
+   "ps": "fˈɜɹst , mˌAk ɐ tədˈu lˈɪst ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Second, put away your phone while studying so that you can focus on your work.",
+   "key": "518184be",
+   "text": "Second, put away your phone while studying so that you can focus on your work.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/518184be.opus",
+   "ps": "sˈɛkənd , pˌʊt əwˈA jʊɹ fˈOn wˌIl stˈʌdiɪŋ sˌO ðæt ju kæn fˈOkəs ˌɔn jʊɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7",
+   "en": "Let's make every day a good day!",
+   "key": "23505d52",
+   "text": "Let's make every day a good day!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/23505d52.opus",
+   "ps": "lˈɛts mˌAk ˈɛvəɹi dˈA ɐ ɡˈʊd dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Be careful when you ride a camel for the first time.",
+   "key": "ae611bf9",
+   "text": "Be careful when you ride a camel for the first time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ae611bf9.opus",
+   "ps": "bˌi kˈɛɹfᵊl wˌɛn ju ɹˈId ɐ kˈæmᵊl fɔɹ ðə fˈɜɹst tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man's advice was really helpful to the young man.",
+   "key": "6b16b375",
+   "text": "The old man's advice was really helpful to the young man.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6b16b375.opus",
+   "ps": "ði ˈOld mˈænz ədvˈIs wʌz ɹˈiᵊli hˈɛlpfᵊl tə ðə jˈʌŋ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James was thankful for the old man's kind words.",
+   "key": "240d7875",
+   "text": "James was thankful for the old man's kind words.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/240d7875.opus",
+   "ps": "ʤˈAmz wʌz θˈæŋkfᵊl fɔɹ ði ˈOld mˈænz kˈInd wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She became a successful businesswoman before the age of thirty.",
+   "key": "14071439",
+   "text": "She became a successful businesswoman before the age of thirty.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/14071439.opus",
+   "ps": "ʃˌi bəkˈAm ɐ səksˈɛsfᵊl bˈɪznəswˌʊmən bəfˈɔɹ ði ˈAʤ ʌv θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You can ask the old man any question you like.",
+   "key": "b7d8cf75",
+   "text": "You can ask the old man any question you like.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b7d8cf75.opus",
+   "ps": "jˌu kæn ˈæsk ði ˈOld mˈæn ˈɛni kwˈɛsʧᵊn ju lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The young man had some trouble with his business.",
+   "key": "9c6d2978",
+   "text": "The young man had some trouble with his business.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9c6d2978.opus",
+   "ps": "ðə jˈʌŋ mˈæn hæd sˌʌm tɹˈʌbᵊl wɪð hɪz bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There wasn't much water left in the desert village.",
+   "key": "06211887",
+   "text": "There wasn't much water left in the desert village.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/06211887.opus",
+   "ps": "ðˌɛɹ wˈʌzᵊnt mˈʌʧ wˈɔTəɹ lˈɛft ɪn ðə dˈɛzəɹt vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "None of the camels wanted to walk any further.",
+   "key": "f7fe7717",
+   "text": "None of the camels wanted to walk any further.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f7fe7717.opus",
+   "ps": "nˈʌn ʌv ðə kˈæmᵊlz wˈɑntᵻd tə wˈɔk ˈɛni fˈɜɹðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I disagree with you about the best way to travel.",
+   "key": "71705649",
+   "text": "I disagree with you about the best way to travel.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/71705649.opus",
+   "ps": "ˌI dˌɪsəɡɹˈi wɪð ju əbˈWt ðə bˈɛst wˈA tə tɹˈævᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The stars disappear when the sun comes up over the desert.",
+   "key": "02e14323",
+   "text": "The stars disappear when the sun comes up over the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/02e14323.opus",
+   "ps": "ðə stˈɑɹz dˌɪsəpˈɪɹ wˌɛn ðə sˈʌn kˈʌmz ˌʌp ˈOvəɹ ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Many people dislike walking in the hot desert.",
+   "key": "a3918aed",
+   "text": "Many people dislike walking in the hot desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a3918aed.opus",
+   "ps": "mˈɛni pˈipᵊl dɪslˈIk wˈɔkɪŋ ɪn ðə hˈɑt dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Travelers sometimes discover small villages in the desert.",
+   "key": "f09b5f6d",
+   "text": "Travelers sometimes discover small villages in the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f09b5f6d.opus",
+   "ps": "tɹˈævᵊləɹz sˈʌmtˌImz dəskˈʌvəɹ smˈɔl vˈɪlɪʤᵻz ɪn ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The night was cold, so we sat close to the fire.",
+   "key": "9b0d64c9",
+   "text": "The night was cold, so we sat close to the fire.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9b0d64c9.opus",
+   "ps": "ðə nˈIt wʌz kˈOld , sˌO wi sˈæt klˈOs tə ðə fˈIəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The camel looked tired, but it kept walking.",
+   "key": "fdb3b89d",
+   "text": "The camel looked tired, but it kept walking.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/fdb3b89d.opus",
+   "ps": "ðə kˈæmᵊl lˈʊkt tˈIəɹd , bˌʌt ɪt kˈɛpt wˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We can walk or ride a camel to the village.",
+   "key": "ca323d44",
+   "text": "We can walk or ride a camel to the village.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ca323d44.opus",
+   "ps": "wˌi kæn wˈɔk ɔɹ ɹˈId ɐ kˈæmᵊl tə ðə vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He couldn't sleep because the camels were too noisy.",
+   "key": "09d21842",
+   "text": "He couldn't sleep because the camels were too noisy.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/09d21842.opus",
+   "ps": "hˌi kˌʊdᵊnt slˈip bəkˈʌz ðə kˈæmᵊlz wɜɹ tˈu nˈYzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Nobody knows when the old man will come back.",
+   "key": "8d0b95eb",
+   "text": "Nobody knows when the old man will come back.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8d0b95eb.opus",
+   "ps": "nˈObˌɑdi nˈOz wˌɛn ði ˈOld mˈæn wɪl kˈʌm bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "James didn't know what the old man wanted.",
+   "key": "d9152b95",
+   "text": "James didn't know what the old man wanted.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d9152b95.opus",
+   "ps": "ʤˈAmz dˈɪdᵊnt nˈO wˌʌt ði ˈOld mˈæn wˈɑntᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She asked me how my trip to the desert went.",
+   "key": "ab7c6739",
+   "text": "She asked me how my trip to the desert went.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ab7c6739.opus",
+   "ps": "ʃˌi ˈæskt mˌi hˌW mI tɹˈɪp tə ðə dˈɛzəɹt wˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I wonder why camels can live without much water.",
+   "key": "d1e9c938",
+   "text": "I wonder why camels can live without much water.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d1e9c938.opus",
+   "ps": "ˌI wˈʌndəɹ wˌI kˈæmᵊlz kæn lˈɪv wɪðˈWt mˈʌʧ wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You mustn't leave the camels alone at night.",
+   "key": "fa964459",
+   "text": "You mustn't leave the camels alone at night.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/fa964459.opus",
+   "ps": "jˌu mˈʌsᵊnt lˈiv ðə kˈæmᵊlz əlˈOn æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The tired camel wouldn't take another step.",
+   "key": "f9bd6c52",
+   "text": "The tired camel wouldn't take another step.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f9bd6c52.opus",
+   "ps": "ðə tˈIəɹd kˈæmᵊl wˈʊdᵊnt tˈAk ənˈʌðəɹ stˈɛp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I couldn't fall asleep because of the strong wind.",
+   "key": "8d9938a6",
+   "text": "I couldn't fall asleep because of the strong wind.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8d9938a6.opus",
+   "ps": "ˌI kˌʊdᵊnt fˈɔl əslˈip bəkˈʌz ʌv ðə stɹˈɔŋ wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You shouldn't worry about small problems all day.",
+   "key": "687fa616",
+   "text": "You shouldn't worry about small problems all day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/687fa616.opus",
+   "ps": "jˌu ʃˈʊdᵊnt wˈɜɹi əbˈWt smˈɔl pɹˈɑbləmz ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We climb the sand hills to watch the sunrise.",
+   "key": "73e2c22b",
+   "text": "We climb the sand hills to watch the sunrise.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/73e2c22b.opus",
+   "ps": "wˌi klˈIm ðə sˈænd hˈɪlz tə wˈɑʧ ðə sˈʌnɹˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Camels can stand in the hot sun for hours.",
+   "key": "5c14f779",
+   "text": "Camels can stand in the hot sun for hours.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5c14f779.opus",
+   "ps": "kˈæmᵊlz kæn stˈænd ɪn ðə hˈɑt sˈʌn fɔɹ ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The travelers sleep in tents when night comes.",
+   "key": "294f4bdb",
+   "text": "The travelers sleep in tents when night comes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/294f4bdb.opus",
+   "ps": "ðə tɹˈævᵊləɹz slˈip ɪn tˈɛnts wˌɛn nˈIt kˈʌmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Camels drink a lot of water before a long trip.",
+   "key": "6cc134cf",
+   "text": "Camels drink a lot of water before a long trip.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6cc134cf.opus",
+   "ps": "kˈæmᵊlz dɹˈɪŋk ɐ lˈɑt ʌv wˈɔTəɹ bəfˈɔɹ ɐ lˈɔŋ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is true that some problems take time to solve.",
+   "key": "913d1945",
+   "text": "It is true that some problems take time to solve.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/913d1945.opus",
+   "ps": "ˌɪt ɪz tɹˈu ðæt sˌʌm pɹˈɑbləmz tˈAk tˈIm tə sˈɑlv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man gave him a special gift that day.",
+   "key": "0a846e69",
+   "text": "The old man gave him a special gift that day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/0a846e69.opus",
+   "ps": "ði ˈOld mˈæn ɡˈAv hˌɪm ɐ spˈɛʃᵊl ɡˈɪft ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Lack of water is a serious problem in this village.",
+   "key": "cf19b70d",
+   "text": "Lack of water is a serious problem in this village.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/cf19b70d.opus",
+   "ps": "lˈæk ʌv wˈɔTəɹ ɪz ɐ sˈɪɹiəs pɹˈɑbləm ɪn ðɪs vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Walking alone in the desert at night is scary.",
+   "key": "fd65c07f",
+   "text": "Walking alone in the desert at night is scary.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/fd65c07f.opus",
+   "ps": "wˈɔkɪŋ əlˈOn ɪn ðə dˈɛzəɹt æt nˈIt ɪz skˈɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It takes a lot of effort to cross the desert.",
+   "key": "98455718",
+   "text": "It takes a lot of effort to cross the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/98455718.opus",
+   "ps": "ˌɪt tˈAks ɐ lˈɑt ʌv ˈɛfəɹt tə kɹˈɔs ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My brother has a talent for training animals.",
+   "key": "8b4b3900",
+   "text": "My brother has a talent for training animals.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8b4b3900.opus",
+   "ps": "mˌI bɹˈʌðəɹ hæz ɐ tˈælənt fɔɹ tɹˈAnɪŋ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The food in this hotel is of a high standard.",
+   "key": "e2f73f5a",
+   "text": "The food in this hotel is of a high standard.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e2f73f5a.opus",
+   "ps": "ðə fˈud ɪn ðɪs hOtˈɛl ɪz ʌv ɐ hˈI stˈændəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The children got ice cream as a special treat.",
+   "key": "b9e4046a",
+   "text": "The children got ice cream as a special treat.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b9e4046a.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ɡɑt ˈIs kɹˈim æz ɐ spˈɛʃᵊl tɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Though the trip was hard, everyone felt happy.",
+   "key": "524e34cc",
+   "text": "Though the trip was hard, everyone felt happy.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/524e34cc.opus",
+   "ps": "ðˌO ðə tɹˈɪp wʌz hˈɑɹd , ˈɛvɹiwən fˈɛlt hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "If you are patient, the camels will follow you.",
+   "key": "7cf094bc",
+   "text": "If you are patient, the camels will follow you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7cf094bc.opus",
+   "ps": "ˌɪf ju ɑɹ pˈAʃənt , ðə kˈæmᵊlz wɪl fˈɑlO ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He waited until all the camels sat down.",
+   "key": "099e3b83",
+   "text": "He waited until all the camels sat down.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/099e3b83.opus",
+   "ps": "hˌi wˈATᵻd ˌʌntˈɪl ˈɔl ðə kˈæmᵊlz sˈæt dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man drank tea while James was talking.",
+   "key": "c1066633",
+   "text": "The old man drank tea while James was talking.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c1066633.opus",
+   "ps": "ði ˈOld mˈæn dɹˈæŋk tˈi wˌIl ʤˈAmz wʌz tˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The two brothers argued about money all evening.",
+   "key": "d0e20dd3",
+   "text": "The two brothers argued about money all evening.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d0e20dd3.opus",
+   "ps": "ðə tˈu bɹˈʌðəɹz ˈɑɹɡjud əbˈWt mˈʌni ˈɔl ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The young man bowed to his teacher and left.",
+   "key": "9f0e2268",
+   "text": "The young man bowed to his teacher and left.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9f0e2268.opus",
+   "ps": "ðə jˈʌŋ mˈæn bˈOd tə hɪz tˈiʧəɹ ænd lˈɛft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She nodded and said the plan was good.",
+   "key": "d1ae2725",
+   "text": "She nodded and said the plan was good.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d1ae2725.opus",
+   "ps": "ʃˌi nˈɑdᵻd ænd sˈɛd ðə plˈæn wʌz ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man shook his head and said nothing.",
+   "key": "871f6fbc",
+   "text": "The old man shook his head and said nothing.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/871f6fbc.opus",
+   "ps": "ði ˈOld mˈæn ʃˈʊk hɪz hˈɛd ænd sˈɛd nˈʌθɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Deserts are hot during the day but cold at night.",
+   "key": "5e3cd498",
+   "text": "Deserts are hot during the day but cold at night.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5e3cd498.opus",
+   "ps": "dˈɛzəɹts ɑɹ hˈɑt dˈʊɹɪŋ ðə dˈA bˌʌt kˈOld æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Camels carry heavy bags across the sand.",
+   "key": "69cd356d",
+   "text": "Camels carry heavy bags across the sand.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/69cd356d.opus",
+   "ps": "kˈæmᵊlz kˈɛɹi hˈɛvi bˈæɡz əkɹˈɔs ðə sˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The farmer keeps fifty sheep near the river.",
+   "key": "58c4b357",
+   "text": "The farmer keeps fifty sheep near the river.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/58c4b357.opus",
+   "ps": "ðə fˈɑɹməɹ kˈips fˈɪfti ʃˈip nˌɪɹ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Humans and camels have worked together for thousands of years.",
+   "key": "dad7bab8",
+   "text": "Humans and camels have worked together for thousands of years.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/dad7bab8.opus",
+   "ps": "hjˈumənz ænd kˈæmᵊlz hæv wˈɜɹkt təɡˈɛðəɹ fɔɹ θˈWzᵊndz ʌv jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Add some salt to the soup before you eat it.",
+   "key": "d0edf088",
+   "text": "Add some salt to the soup before you eat it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d0edf088.opus",
+   "ps": "ˈæd sˌʌm sˈɔlt tə ðə sˈup bəfˈɔɹ ju ˈit ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Pass the water bottle to your friend, please.",
+   "key": "31fd71d0",
+   "text": "Pass the water bottle to your friend, please.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/31fd71d0.opus",
+   "ps": "pˈæs ðə wˈɔTəɹ bˈɑTəl tə jʊɹ fɹˈɛnd , plˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Lend your map to the travelers for a day.",
+   "key": "c2ae9a63",
+   "text": "Lend your map to the travelers for a day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/c2ae9a63.opus",
+   "ps": "lˈɛnd jʊɹ mˈæp tə ðə tɹˈævᵊləɹz fɔɹ ɐ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Leave the hard work to the strong young men.",
+   "key": "ffd43a5a",
+   "text": "Leave the hard work to the strong young men.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/ffd43a5a.opus",
+   "ps": "lˈiv ðə hˈɑɹd wˈɜɹk tə ðə stɹˈɔŋ jˈʌŋ mˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The door opened by itself in the strong wind.",
+   "key": "d591f21e",
+   "text": "The door opened by itself in the strong wind.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d591f21e.opus",
+   "ps": "ðə dˈɔɹ ˈOpᵊnd bI ɪtsˈɛlf ɪn ðə stɹˈɔŋ wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Children, please look after yourselves during the trip.",
+   "key": "6a85a6ff",
+   "text": "Children, please look after yourselves during the trip.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/6a85a6ff.opus",
+   "ps": "ʧˈɪldɹᵊn , plˈiz lˈʊk ˈæftəɹ jɔɹsˈɛlvz dˈʊɹɪŋ ðə tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The travelers made dinner by themselves that night.",
+   "key": "b63a9233",
+   "text": "The travelers made dinner by themselves that night.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b63a9233.opus",
+   "ps": "ðə tɹˈævᵊləɹz mˌAd dˈɪnəɹ bI ðəmsˈɛlvz ðˈæt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We should believe in ourselves when life is hard.",
+   "key": "2ff99bce",
+   "text": "We should believe in ourselves when life is hard.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/2ff99bce.opus",
+   "ps": "wˌi ʃˌʊd bəlˈiv ɪn Wɹsˈɛlvz wˌɛn lˈIf ɪz hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Many visitors come to enjoy the beauty of the desert.",
+   "key": "183962c3",
+   "text": "Many visitors come to enjoy the beauty of the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/183962c3.opus",
+   "ps": "mˈɛni vˈɪzəTəɹz kˈʌm tʊ ɪnʤˈY ðə bjˈuTi ʌv ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Life gives us many chances to learn new things.",
+   "key": "d92f34f9",
+   "text": "Life gives us many chances to learn new things.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d92f34f9.opus",
+   "ps": "lˈIf ɡˈɪvz ˌʌs mˈɛni ʧˈænsᵻz tə lˈɜɹn nˈu θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They found some old treasure under the sand.",
+   "key": "d0599084",
+   "text": "They found some old treasure under the sand.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/d0599084.opus",
+   "ps": "ðˌA fˈWnd sˌʌm ˈOld tɹˈɛʒəɹ ˈʌndəɹ ðə sˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She faced many challenges when she started her business.",
+   "key": "81057a13",
+   "text": "She faced many challenges when she started her business.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/81057a13.opus",
+   "ps": "ʃˌi fˈAst mˈɛni ʧˈælənʤᵻz wˌɛn ʃi stˈɑɹTᵻd hɜɹ bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Do you have a ping-pong bat?",
+   "key": "56a2a027",
+   "text": "Do you have a ping-pong bat?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/56a2a027.opus",
+   "ps": "dˈu ju hæv ɐ pˈɪŋpˌɔŋ bˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Do you have a ping-pong bat with you?",
+   "key": "9c905c62",
+   "text": "Do you have a ping-pong bat with you?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/9c905c62.opus",
+   "ps": "dˈu ju hæv ɐ pˈɪŋpˌɔŋ bˈæt wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Do you have a ping-pong racket?",
+   "key": "f0e8e5a2",
+   "text": "Do you have a ping-pong racket?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f0e8e5a2.opus",
+   "ps": "dˈu ju hæv ɐ pˈɪŋpˌɔŋ ɹˈækət ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Is there a toy store in the mall?",
+   "key": "217e7d14",
+   "text": "Is there a toy store in the mall?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/217e7d14.opus",
+   "ps": "ˌɪz ðɛɹ ɐ tˈY stˈɔɹ ɪn ðə mˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Is there a toy store in this building?",
+   "key": "f7c6e83d",
+   "text": "Is there a toy store in this building?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/f7c6e83d.opus",
+   "ps": "ˌɪz ðɛɹ ɐ tˈY stˈɔɹ ɪn ðɪs bˈɪldɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Is there a toy store here?",
+   "key": "e4b31962",
+   "text": "Is there a toy store here?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e4b31962.opus",
+   "ps": "ˌɪz ðɛɹ ɐ tˈY stˈɔɹ hˈɪɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "He was ice skating.",
+   "key": "a49dea65",
+   "text": "He was ice skating.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a49dea65.opus",
+   "ps": "hˌi wʌz ˈIs skˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "He was skating.",
+   "key": "a0207a00",
+   "text": "He was skating.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/a0207a00.opus",
+   "ps": "hˌi wʌz skˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "He was skating when it began to rain.",
+   "key": "e5e6351b",
+   "text": "He was skating when it began to rain.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/e5e6351b.opus",
+   "ps": "hˌi wʌz skˈATɪŋ wˌɛn ɪt bəɡˈæn tə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Have you ever been to Quancheng Park?",
+   "key": "27157c58",
+   "text": "Have you ever been to Quancheng Park?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/27157c58.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə ʧwˌɛnʧˈəŋ pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Have you been to Quancheng Park?",
+   "key": "966d4e40",
+   "text": "Have you been to Quancheng Park?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/966d4e40.opus",
+   "ps": "hˌæv ju bɪn tə ʧwˌɛnʧˈəŋ pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Have you ever visited Quancheng Park?",
+   "key": "b09b9ccd",
+   "text": "Have you ever visited Quancheng Park?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b09b9ccd.opus",
+   "ps": "hˌæv ju ˈɛvəɹ vˈɪzɪTᵻd ʧwˌɛnʧˈəŋ pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "It was painted by Xu Beihong.",
+   "key": "8a288bc0",
+   "text": "It was painted by Xu Beihong.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/8a288bc0.opus",
+   "ps": "ˌɪt wʌz pˈAntᵻd bI ʃjˈu bˌAhˈʊŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "Xu Beihong painted it.",
+   "key": "5a7e782c",
+   "text": "Xu Beihong painted it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5a7e782c.opus",
+   "ps": "ʃjˈu bˌAhˈʊŋ pˈAntᵻd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "It was drawn by Xu Beihong.",
+   "key": "b06b089f",
+   "text": "It was drawn by Xu Beihong.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b06b089f.opus",
+   "ps": "ˌɪt wʌz dɹˈɔn bI ʃjˈu bˌAhˈʊŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6",
+   "en": "It's a painting by Xu Beihong.",
+   "key": "5e8b87dd",
+   "text": "It's a painting by Xu Beihong.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/5e8b87dd.opus",
+   "ps": "ˌɪts ɐ pˈAntɪŋ bI ʃjˈu bˌAhˈʊŋ ."
+  }
+ ]
+}
