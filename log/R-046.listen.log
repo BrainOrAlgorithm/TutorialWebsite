@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2336.23it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 39621.80it/s]
+R-046: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-046: clips 16 first 9 other seed 3 left 3
+LEFT w kung-fu | kung fu. | Next word, kung fu. / Next word, kung fu. | k ɔ ŋ f ø l | [('fˈu', 1, 'u', 'ø', -4.6)] 0.0 []
+LEFT s ab1006eb | B: Thank you. Goodbye. | Bees, thank you, goodbye. / Be thank you, goodbye. | b iː z θ ɛ ŋ k uː ɡ ə d b aɪ | [('bˈi', 1, '+', 'z', -0.1)] 0.0 []
+LEFT s a59d625d | Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory. | Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory. | ɹ ɪ s ɜː tʃ ɚ z f ɹ ʌ m ɛ m aɪ t iː f aʊ n d ð æ t s ɪ ŋ ɪ ŋ ɪ n ɐ k w aɪ ɚ m eɪ ɹ ᵻ d uː s l oʊ n l i n ə s æ n d ɪ ŋ k ɹ iː s ɪ n t ɹ ə s t ɪ n l aɪ f ɐ m ʌ ŋ d aɪ v ɜː s oʊ l d ɚ ɹ ɐ d ɔ l t s ɪ ŋ k l uː d ɪ ŋ ð oʊ z w ɪ ð ɑː l t aɪ m ɚ z d ɪ z iː z h uː l ɑː s t s ʌ m m ɛ m ɚ ɹ i | [('dəvˈɜɹs', 1, 'ə', 'aɪ', -5.4)] 0.0 []

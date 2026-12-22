@@ -1,0 +1,150 @@
+{
+ "id": "R-046",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "kung fu",
+   "pos": "",
+   "key": "kung-fu",
+   "text": "kung fu.",
+   "ps": "kˈʊŋ fˈu .",
+   "file": "audio/w/kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "button",
+   "pos": "",
+   "key": "button",
+   "text": "button.",
+   "ps": "bˈʌtᵊn .",
+   "file": "audio/w/button.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put down",
+   "pos": "",
+   "key": "put-down",
+   "text": "put down.",
+   "ps": "pˌʊt dˈWn .",
+   "file": "audio/w/put-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "iced drink",
+   "pos": "",
+   "key": "iced-drink",
+   "text": "iced drink.",
+   "ps": "ˈIst dɹˈɪŋk .",
+   "file": "audio/w/iced-drink.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you. Goodbye.",
+   "key": "ab1006eb",
+   "text": "B: Thank you. Goodbye.",
+   "file": "audio/s/R-046/ab1006eb.opus",
+   "ps": "bˈi : θˈæŋk ju . ɡˌʊdbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
+   "key": "a59d625d",
+   "text": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
+   "file": "audio/s/R-046/a59d625d.opus",
+   "ps": "ɹəsˈɜɹʧəɹz fɹʌm ˌɛmˌItˈi fˈWnd ðæt sˈɪŋɪŋ ɪn ɐ kwˈIəɹ mˈA ɹədˈus lˈOnlinəs ænd ɪnkɹˈis ˈɪntɹəst ɪn lˈIf əmˈʌŋ dəvˈɜɹs ˈOldəɹ ədˈʌlts , ɪnklˈudɪŋ ðOz wɪð ˈɑltshˌIməɹz dəzˈiz hˌu lˈɔst sˌʌm mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+   "key": "0b2ed033",
+   "text": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+   "file": "audio/s/R-046/0b2ed033.opus",
+   "ps": "ˌIm ɹˈITɪŋ tə tˈɛl ju sˈʌmθˌɪŋ əbˈWt ðə fˈOTˌOz tˈITᵊld “ ʧˈæmpiənz hˈænd ɪn hˈænd ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Inside the kindergarten, there are many kinds of plants in a small garden.",
+   "key": "319f6fc7",
+   "text": "Inside the kindergarten, there are many kinds of plants in a small garden.",
+   "file": "audio/s/R-046/319f6fc7.opus",
+   "ps": "ɪnsˈId ðə kˈɪndəɹɡˌɑɹtᵊn , ðɛɹ ɑɹ mˈɛni kˈIndz ʌv plˈænts ɪn ɐ smˈɔl ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we first learn a new skill, certain areas of the brain are highly active, which makes the brain build new connections — the start of a memory.",
+   "key": "61c48944",
+   "text": "When we first learn a new skill, certain areas of the brain are highly active, which makes the brain build new connections, the start of a memory.",
+   "file": "audio/s/R-046/61c48944.opus",
+   "ps": "wˌɛn wi fˈɜɹst lˈɜɹn ɐ nˈu skˈɪl , sˈɜɹtᵊn ˈɛɹiəz ʌv ðə bɹˈAn ɑɹ hˈIli ˈæktɪv , wˌɪʧ mˌAks ðə bɹˈAn bˈɪld nˈu kənˈɛkʃənz , ðə stˈɑɹt ʌv ɐ mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"To train the AI, we had to take many photos from different angles (角度) so it has a better rate of accuracy,\" said one of the students who built the AI system.",
+   "key": "439def09",
+   "text": "\"To train the AI, we had to take many photos from different angles so it has a better rate of accuracy,\" said one of the students who built the AI system.",
+   "file": "audio/s/R-046/439def09.opus",
+   "ps": "“ tə tɹˈAn ði ˈAˌI , wi hæd tə tˈAk mˈɛni fˈOTˌOz fɹʌm dˈɪfəɹənt ˈæŋɡᵊlz sˌO ɪt hæz ɐ bˈɛTəɹ ɹˈAt ʌv ˈækjəɹəsi , ” sˈɛd wˈʌn ʌv ðə stˈudᵊnts hˌu bˈɪlt ði ˈAˌI sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Luckily, there are a few quick tricks that can help you feel more confident in any photo.",
+   "key": "dae9b857",
+   "text": "Luckily, there are a few quick tricks that can help you feel more confident in any photo.",
+   "file": "audio/s/R-046/dae9b857.opus",
+   "ps": "lˈʌkəli , ðɛɹ ɑɹ ɐ fjˈu kwˈɪk tɹˈɪks ðæt kæn hˈɛlp ju fˈil mˈɔɹ kˈɑnfədᵊnt ɪn ˈɛni fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【14:00—15:30 · Sugar Painting】Find out the amazing art of sugar painting!",
+   "key": "39ad32f5",
+   "text": "two p.m. to three thirty p.m. . Sugar Painting. Find out the amazing art of sugar painting!",
+   "file": "audio/s/R-046/39ad32f5.opus",
+   "ps": "tˈu pˌiˈɛm tə θɹˈi θˈɜɹTi pˌiˈɛm . ʃˈʊɡəɹ pˈAntɪŋ . fˈInd ˈWt ði əmˈAzɪŋ ˈɑɹt ʌv ʃˈʊɡəɹ pˈAntɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We planned to play badminton after PE class.",
+   "key": "c40e4141",
+   "text": "We planned to play badminton after PE class.",
+   "file": "audio/s/R-046/c40e4141.opus",
+   "ps": "wˌi plˈænd tə plˈA bˈædmˌɪntᵊn ˈæftəɹ pˌi ˈi klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Notices】",
+   "key": "4b9e01d3",
+   "text": "Notices.",
+   "file": "audio/s/R-046/4b9e01d3.opus",
+   "ps": "nˈOTəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We planned to visit our grandparents during the winter vacation.",
+   "key": "8e9d9330",
+   "text": "We planned to visit our grandparents during the winter vacation.",
+   "file": "audio/s/R-046/8e9d9330.opus",
+   "ps": "wˌi plˈænd tə vˈɪzət ˌWəɹ ɡɹˈændpˌɛɹənts dˈʊɹɪŋ ðə wˈɪntəɹ vAkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is that wallet Helen's?",
+   "key": "1f5d19cc",
+   "text": "Is that wallet Helen's?",
+   "file": "audio/s/R-046/1f5d19cc.opus",
+   "ps": "ˌɪz ðˈæt wˈɑlət hˈɛlənz ?"
+  }
+ ]
+}
