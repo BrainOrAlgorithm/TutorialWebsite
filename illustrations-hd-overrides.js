@@ -527,10 +527,10 @@
   // 2026.6.25 槐荫区七下英语期末
   setImg(['jn-7-eng-b-huaiyin-fin-2026-q22'], 'assets/exams/eng7b-hy-fin-2026/q22.jpg?v=3', 'Sai Weng Lost His Horse', 520);
   setImg(['jn-7-eng-b-huaiyin-fin-2026-q76'], 'assets/exams/eng7b-hy-fin-2026/q76.jpg?v=4', 'No running in hallway');
-  setImg(['jn-7-eng-b-huaiyin-fin-2026-q77'], 'assets/exams/eng7b-hy-fin-2026/q77.jpg?v=4', 'Plate of strawberries');
-  setImg(['jn-7-eng-b-huaiyin-fin-2026-q78'], 'assets/exams/eng7b-hy-fin-2026/q78.jpg?v=4', 'Flying a kite');
-  setImg(['jn-7-eng-b-huaiyin-fin-2026-q79'], 'assets/exams/eng7b-hy-fin-2026/q79.jpg?v=4', 'Crying sad face');
-  setImg(['jn-7-eng-b-huaiyin-fin-2026-q80'], 'assets/exams/eng7b-hy-fin-2026/q80.jpg?v=4', 'Playing chess with robot');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q77'], 'assets/exams/eng7b-hy-fin-2026/q77_trim.jpg?v=5', 'Plate of strawberries');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q78'], 'assets/exams/eng7b-hy-fin-2026/q78_trim.jpg?v=5', 'Flying a kite');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q79'], 'assets/exams/eng7b-hy-fin-2026/q79_trim.jpg?v=5', 'Crying sad face');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q80'], 'assets/exams/eng7b-hy-fin-2026/q80_trim.jpg?v=5', 'Playing chess with robot');
 
   // 2026 历下七上数学 Q2 & 2026 章丘九上物理 Q3 & 2026.11 槐荫八上语文 Q14
   setImg(['math7-lx-fin-q2'], 'assets/exams/math7-lx-q2.jpg', '临沭柳编旋转体', 520);
