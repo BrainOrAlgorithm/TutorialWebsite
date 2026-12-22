@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1340.75it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25266.17it/s]
+R-036: 16 clips, 10 pass at once
+  seed 1: 6 tried, 1 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 1 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-036: clips 16 first 10 other seed 4 left 1
+LEFT s f7a5b8c5 | Tom: Thank you. I will have a try. | Toms, thank you. I will have a try. / Tom, thank you, I will have a try. | t ɑː m z θ ɛ ŋ k j uː aɪ w ʊ l h æ v ɐ t ɹ aɪ | [('tˈɑm', 2, '+', 'z', -0.2)] 0.0 []

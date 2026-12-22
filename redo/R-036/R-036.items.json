@@ -1,0 +1,153 @@
+{
+ "id": "R-036",
+ "unknown": [
+  "citymuseum=sˌɪTɪmjuzˈiəm",
+  "volunteerjob=vˌɑləntˈɪɹʤɑb"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "forgotten",
+   "pos": "v.",
+   "key": "forgotten",
+   "text": "forgotten.",
+   "ps": "fəɹɡˈɑtᵊn .",
+   "file": "audio/w/forgotten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is",
+   "pos": "",
+   "key": "is",
+   "text": "is.",
+   "ps": "ˈɪz .",
+   "file": "audio/w/is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go on",
+   "pos": "",
+   "key": "go-on",
+   "text": "go on.",
+   "ps": "ɡˌO ˈɔn .",
+   "file": "audio/w/go-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "given name",
+   "pos": "",
+   "key": "given-name",
+   "text": "given name.",
+   "ps": "ɡˈɪvən nˈAm .",
+   "file": "audio/w/given-name.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom's school is big and modern.",
+   "key": "e1ea4d2d",
+   "text": "Tom's school is big and modern.",
+   "file": "audio/s/R-036/e1ea4d2d.opus",
+   "ps": "tˈɑmz skˈul ɪz bˈɪɡ ænd mˈɑdəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Thank you. I will have a try.",
+   "key": "f7a5b8c5",
+   "text": "Tom: Thank you. I will have a try.",
+   "file": "audio/s/R-036/f7a5b8c5.opus",
+   "ps": "tˈɑm : θˈæŋk ju . ˌI wɪl hæv ɐ tɹˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "W: Let me have a look. Wow, this is a really nice photo.",
+   "key": "921cf40d",
+   "text": "W: Let me have a look. Wow, this is a really nice photo.",
+   "file": "audio/s/R-036/921cf40d.opus",
+   "ps": "dˈʌbᵊlju : lˈɛt mˌi hæv ɐ lˈʊk . wˈW , ðɪs ɪz ɐ ɹˈiᵊli nˈIs fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chinese courses · Chinese cultural courses · Educational trips",
+   "key": "e88d91e6",
+   "text": "Chinese courses. Chinese cultural courses. Educational trips.",
+   "file": "audio/s/R-036/e88d91e6.opus",
+   "ps": "ʧˌInˈiz kˈɔɹsᵻz . ʧˌInˈiz kˈʌlʧəɹəl kˈɔɹsᵻz . ˌɛʤəkˈAʃᵊnəl tɹˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nick: It’s a photo of my family.",
+   "key": "f0c33a0b",
+   "text": "Nick: It’s a photo of my family.",
+   "file": "audio/s/R-036/f0c33a0b.opus",
+   "ps": "nˈɪk : ˌɪts ɐ fˈOTˌO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【How do I know whether I am overweight?】",
+   "key": "acf17ed6",
+   "text": "How do I know whether I am overweight?",
+   "file": "audio/s/R-036/acf17ed6.opus",
+   "ps": "hˌW dˈu ˌI nˈO wˈɛðəɹ ˌI ɐm ˌOvəɹwˈAt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And they're certainly smooth.",
+   "key": "017d5945",
+   "text": "And they're certainly smooth.",
+   "file": "audio/s/R-036/017d5945.opus",
+   "ps": "ˌænd ðɛɹ sˈɜɹtᵊnli smˈuð ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are the results and some opinions:",
+   "key": "43028ad0",
+   "text": "Here are the results and some opinions.",
+   "file": "audio/s/R-036/43028ad0.opus",
+   "ps": "hˈɪɹ ɑɹ ðə ɹəzˈʌlts ænd sˌʌm əpˈɪnjᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scientists scanned the brains of about 4,000 people — from babies to 90-year-olds.",
+   "key": "4a18b57c",
+   "text": "Scientists scanned the brains of about 4,000 people, from babies to 90-year-olds.",
+   "file": "audio/s/R-036/4a18b57c.opus",
+   "ps": "sˈIəntɪsts skˈænd ðə bɹˈAnz ʌv əbˈWt fˈɔɹ θˈWzᵊnd pˈipᵊl , fɹʌm bˈAbiz tə nˈInti jˈɪɹ ˈOldz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Listen-speak-listen-speak-listen.",
+   "key": "7bb916be",
+   "text": "Listen-speak-listen-speak-listen.",
+   "file": "audio/s/R-036/7bb916be.opus",
+   "ps": "lˈɪsᵊnspˌiklˈɪsᵊnspˌiklˈɪsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Email: citymuseum@volunteerjob.lkj",
+   "key": "33c05e00",
+   "text": "Email: citymuseum at volunteerjob dot LKJ.",
+   "file": "audio/s/R-036/33c05e00.opus",
+   "ps": "ˈimˌAl : sˌɪTɪmjuzˈiəm æt vˌɑləntˈɪɹʤɑb dˈɑt ˌɛlkˌAʤˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“No eye-deer!” he said proudly.",
+   "key": "64580506",
+   "text": "“No eye-deer!” he said proudly.",
+   "file": "audio/s/R-036/64580506.opus",
+   "ps": "“ nˈO ˌIdˈɪɹ ! ” hi sˈɛd pɹˈWdli ."
+  }
+ ]
+}
