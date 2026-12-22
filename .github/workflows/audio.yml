@@ -1,0 +1,44 @@
+# 泉城题库 · 在 GitHub 的机器上录制英语发音。推送到 claude/audio-run 分支就会运行，不需要任何人看着。
+# 每台机器先重录 81 段已有音频，和原版逐字节对比；有一个字节不同，这台机器就不录。
+# 录好并用 Whisper 校对过的音频放到 claude/audio-out 分支。说明见 README.md。
+name: 录制发音
+on:
+  push:
+    branches: [claude/audio-run]
+permissions:
+  contents: write
+concurrency:
+  group: audio-run
+  cancel-in-progress: true
+jobs:
+  setup:
+    runs-on: ubuntu-24.04
+    outputs:
+      workers: ${{ steps.w.outputs.workers }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - id: w
+        run: echo "workers=$(cat workers.json)" >> "$GITHUB_OUTPUT"
+      - run: bash setup.sh
+  record:
+    needs: setup
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: ${{ fromJson(needs.setup.outputs.workers) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+      - run: bash worker.sh ${{ matrix.worker }}
+        env:
+          GH_TOKEN: ${{ github.token }}
