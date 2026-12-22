@@ -1,0 +1,2159 @@
+{
+ "id": "W-028",
+ "unknown": [
+  "grandchildren=ɡɹˈændʧɪldɹən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "go well",
+   "pos": "phr.",
+   "key": "go-well",
+   "text": "go well.",
+   "ps": "ɡˌO wˈɛl .",
+   "file": "audio/w/go-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go well",
+   "pos": "",
+   "key": "go-well",
+   "text": "go well.",
+   "ps": "ɡˌO wˈɛl .",
+   "file": "audio/w/go-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go well with",
+   "pos": "phr.",
+   "key": "go-well-with",
+   "text": "go well with.",
+   "ps": "ɡˌO wˈɛl wɪð .",
+   "file": "audio/w/go-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go well with",
+   "pos": "",
+   "key": "go-well-with",
+   "text": "go well with.",
+   "ps": "ɡˌO wˈɛl wɪð .",
+   "file": "audio/w/go-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go window-shopping",
+   "pos": "phr.",
+   "key": "go-window-shopping~11c7ee80",
+   "text": "go window-shopping.",
+   "ps": "ɡˌO wˈɪndOʃˌɑpɪŋ .",
+   "file": "audio/w/go-window-shopping~11c7ee80.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go with",
+   "pos": "phr.",
+   "key": "go-with",
+   "text": "go with.",
+   "ps": "ɡˌO wɪð .",
+   "file": "audio/w/go-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go with",
+   "pos": "",
+   "key": "go-with",
+   "text": "go with.",
+   "ps": "ɡˌO wɪð .",
+   "file": "audio/w/go-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go without",
+   "pos": "phr.",
+   "key": "go-without",
+   "text": "go without.",
+   "ps": "ɡˌO wɪðˈWt .",
+   "file": "audio/w/go-without.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go without",
+   "pos": "",
+   "key": "go-without",
+   "text": "go without.",
+   "ps": "ɡˌO wɪðˈWt .",
+   "file": "audio/w/go-without.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go wrong",
+   "pos": "phr.",
+   "key": "go-wrong",
+   "text": "go wrong.",
+   "ps": "ɡˌO ɹˈɔŋ .",
+   "file": "audio/w/go-wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go wrong",
+   "pos": "",
+   "key": "go-wrong",
+   "text": "go wrong.",
+   "ps": "ɡˌO ɹˈɔŋ .",
+   "file": "audio/w/go-wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goal",
+   "pos": "n.",
+   "key": "goal",
+   "text": "goal.",
+   "ps": "ɡˈOl .",
+   "file": "audio/w/goal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goal",
+   "pos": "",
+   "key": "goal",
+   "text": "goal.",
+   "ps": "ɡˈOl .",
+   "file": "audio/w/goal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goals",
+   "pos": "n.",
+   "key": "goals",
+   "text": "goals.",
+   "ps": "ɡˈOlz .",
+   "file": "audio/w/goals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goat",
+   "pos": "n.",
+   "key": "goat",
+   "text": "goat.",
+   "ps": "ɡˈOt .",
+   "file": "audio/w/goat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "god",
+   "pos": "n.",
+   "key": "god",
+   "text": "god.",
+   "ps": "ɡˈɑd .",
+   "file": "audio/w/god.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goes",
+   "pos": "v.",
+   "key": "goes",
+   "text": "goes.",
+   "ps": "ɡˈOz .",
+   "file": "audio/w/goes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goes",
+   "pos": "",
+   "key": "goes",
+   "text": "goes.",
+   "ps": "ɡˈOz .",
+   "file": "audio/w/goes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goes fishing",
+   "pos": "v. phr.",
+   "key": "goes-fishing",
+   "text": "goes fishing.",
+   "ps": "ɡˈOz fˈɪʃɪŋ .",
+   "file": "audio/w/goes-fishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goes shopping",
+   "pos": "v. phr.",
+   "key": "goes-shopping",
+   "text": "goes shopping.",
+   "ps": "ɡˈOz ʃˈɑpɪŋ .",
+   "file": "audio/w/goes-shopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold",
+   "pos": "n.",
+   "key": "gold",
+   "text": "gold.",
+   "ps": "ɡˈOld .",
+   "file": "audio/w/gold.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold ingot",
+   "pos": "phr.",
+   "key": "gold-ingot",
+   "text": "gold ingot.",
+   "ps": "ɡˈOld ˈɪŋɡət .",
+   "file": "audio/w/gold-ingot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold medal",
+   "pos": "phr.",
+   "key": "gold-medal",
+   "text": "gold medal.",
+   "ps": "ɡˈOld mˈɛdᵊl .",
+   "file": "audio/w/gold-medal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold medal",
+   "pos": "n.",
+   "key": "gold-medal",
+   "text": "gold medal.",
+   "ps": "ɡˈOld mˈɛdᵊl .",
+   "file": "audio/w/gold-medal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold medal winner",
+   "pos": "",
+   "key": "gold-medal-winner",
+   "text": "gold medal winner.",
+   "ps": "ɡˈOld mˈɛdᵊl wˈɪnəɹ .",
+   "file": "audio/w/gold-medal-winner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gold medal winner",
+   "pos": "phr.",
+   "key": "gold-medal-winner",
+   "text": "gold medal winner.",
+   "ps": "ɡˈOld mˈɛdᵊl wˈɪnəɹ .",
+   "file": "audio/w/gold-medal-winner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golden",
+   "pos": "adj.",
+   "key": "golden",
+   "text": "golden.",
+   "ps": "ɡˈOldən .",
+   "file": "audio/w/golden.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golden",
+   "pos": "",
+   "key": "golden",
+   "text": "golden.",
+   "ps": "ɡˈOldən .",
+   "file": "audio/w/golden.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golden age",
+   "pos": "phr.",
+   "key": "golden-age",
+   "text": "golden age.",
+   "ps": "ɡˈOldən ˈAʤ .",
+   "file": "audio/w/golden-age.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golden age",
+   "pos": "",
+   "key": "golden-age",
+   "text": "golden age.",
+   "ps": "ɡˈOldən ˈAʤ .",
+   "file": "audio/w/golden-age.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golden sunlight",
+   "pos": "",
+   "key": "golden-sunlight",
+   "text": "golden sunlight.",
+   "ps": "ɡˈOldən sˈʌnlˌIt .",
+   "file": "audio/w/golden-sunlight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "golf",
+   "pos": "n.",
+   "key": "golf",
+   "text": "golf.",
+   "ps": "ɡˈɔlf .",
+   "file": "audio/w/golf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gone",
+   "pos": "adj.",
+   "key": "gone",
+   "text": "gone.",
+   "ps": "ɡˈɔn .",
+   "file": "audio/w/gone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Gongbao chicken",
+   "pos": "phr.",
+   "key": "gongbao-chicken~7409f18d",
+   "text": "Gongbao chicken.",
+   "ps": "ɡˌʊŋbˈW ʧˈɪkən .",
+   "file": "audio/w/gongbao-chicken~7409f18d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Gongbao chicken",
+   "pos": "",
+   "key": "gongbao-chicken~7409f18d",
+   "text": "Gongbao chicken.",
+   "ps": "ɡˌʊŋbˈW ʧˈɪkən .",
+   "file": "audio/w/gongbao-chicken~7409f18d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "n.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good at",
+   "pos": "adj. phr.",
+   "key": "good-at",
+   "text": "good at.",
+   "ps": "ɡˈʊd æt .",
+   "file": "audio/w/good-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good enough",
+   "pos": "phr.",
+   "key": "good-enough",
+   "text": "good enough.",
+   "ps": "ɡˈʊd ɪnˈʌf .",
+   "file": "audio/w/good-enough.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Good for you!",
+   "pos": "phr.",
+   "key": "good-for-you~df325717",
+   "text": "Good for you!",
+   "ps": "ɡˈʊd fɔɹ ju !",
+   "file": "audio/w/good-for-you~df325717.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Good for you!",
+   "pos": "",
+   "key": "good-for-you~df325717",
+   "text": "Good for you!",
+   "ps": "ɡˈʊd fɔɹ ju !",
+   "file": "audio/w/good-for-you~df325717.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good job",
+   "pos": "phr.",
+   "key": "good-job",
+   "text": "good job.",
+   "ps": "ɡˈʊd ʤˈɑb .",
+   "file": "audio/w/good-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Good job!",
+   "pos": "phr.",
+   "key": "good-job~9b27c35e",
+   "text": "Good job!",
+   "ps": "ɡˈʊd ʤˈɑb !",
+   "file": "audio/w/good-job~9b27c35e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Good job!",
+   "pos": "",
+   "key": "good-job~9b27c35e",
+   "text": "Good job!",
+   "ps": "ɡˈʊd ʤˈɑb !",
+   "file": "audio/w/good-job~9b27c35e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good luck",
+   "pos": "phr.",
+   "key": "good-luck",
+   "text": "good luck.",
+   "ps": "ɡˈʊd lˈʌk .",
+   "file": "audio/w/good-luck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good luck",
+   "pos": "",
+   "key": "good-luck",
+   "text": "good luck.",
+   "ps": "ɡˈʊd lˈʌk .",
+   "file": "audio/w/good-luck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good name",
+   "pos": "phr.",
+   "key": "good-name",
+   "text": "good name.",
+   "ps": "ɡˈʊd nˈAm .",
+   "file": "audio/w/good-name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good old days",
+   "pos": "phr.",
+   "key": "good-old-days",
+   "text": "good old days.",
+   "ps": "ɡˈʊd ˈOld dˈAz .",
+   "file": "audio/w/good-old-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good point",
+   "pos": "n.",
+   "key": "good-point",
+   "text": "good point.",
+   "ps": "ɡˈʊd pˈYnt .",
+   "file": "audio/w/good-point.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good wishes",
+   "pos": "",
+   "key": "good-wishes",
+   "text": "good wishes.",
+   "ps": "ɡˈʊd wˈɪʃᵻz .",
+   "file": "audio/w/good-wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good wishes",
+   "pos": "phr.",
+   "key": "good-wishes",
+   "text": "good wishes.",
+   "ps": "ɡˈʊd wˈɪʃᵻz .",
+   "file": "audio/w/good-wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goodbye party",
+   "pos": "n.",
+   "key": "goodbye-party",
+   "text": "goodbye party.",
+   "ps": "ɡˌʊdbˈI pˈɑɹTi .",
+   "file": "audio/w/goodbye-party.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goodness",
+   "pos": "n.",
+   "key": "goodness",
+   "text": "goodness.",
+   "ps": "ɡˈʊdnəs .",
+   "file": "audio/w/goodness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goodness",
+   "pos": "",
+   "key": "goodness",
+   "text": "goodness.",
+   "ps": "ɡˈʊdnəs .",
+   "file": "audio/w/goodness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goods",
+   "pos": "n.",
+   "key": "goods",
+   "text": "goods.",
+   "ps": "ɡˈʊdz .",
+   "file": "audio/w/goods.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goose",
+   "pos": "",
+   "key": "goose",
+   "text": "goose.",
+   "ps": "ɡˈus .",
+   "file": "audio/w/goose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goose",
+   "pos": "n.",
+   "key": "goose",
+   "text": "goose.",
+   "ps": "ɡˈus .",
+   "file": "audio/w/goose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gossip",
+   "pos": "v.",
+   "key": "gossip",
+   "text": "gossip.",
+   "ps": "ɡˈɑsəp .",
+   "file": "audio/w/gossip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gossip",
+   "pos": "",
+   "key": "gossip",
+   "text": "gossip.",
+   "ps": "ɡˈɑsəp .",
+   "file": "audio/w/gossip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got",
+   "pos": "v.",
+   "key": "got",
+   "text": "got.",
+   "ps": "ɡˈɑt .",
+   "file": "audio/w/got.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Got it.",
+   "pos": "phr.",
+   "key": "got-it~bfd77f0c",
+   "text": "Got it.",
+   "ps": "ɡˌɑt ɪt .",
+   "file": "audio/w/got-it~bfd77f0c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got off",
+   "pos": "v. phr.",
+   "key": "got-off",
+   "text": "got off.",
+   "ps": "ɡɑt ˈɔf .",
+   "file": "audio/w/got-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got over",
+   "pos": "v. phr.",
+   "key": "got-over",
+   "text": "got over.",
+   "ps": "ɡɑt ˈOvəɹ .",
+   "file": "audio/w/got-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got through",
+   "pos": "v. phr.",
+   "key": "got-through",
+   "text": "got through.",
+   "ps": "ɡɑt θɹˈu .",
+   "file": "audio/w/got-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got up",
+   "pos": "v. phr.",
+   "key": "got-up",
+   "text": "got up.",
+   "ps": "ɡɑt ˌʌp .",
+   "file": "audio/w/got-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gourd",
+   "pos": "n.",
+   "key": "gourd",
+   "text": "gourd.",
+   "ps": "ɡˈɔɹd .",
+   "file": "audio/w/gourd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gourd",
+   "pos": "",
+   "key": "gourd",
+   "text": "gourd.",
+   "ps": "ɡˈɔɹd .",
+   "file": "audio/w/gourd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "government",
+   "pos": "n.",
+   "key": "government",
+   "text": "government.",
+   "ps": "ɡˈʌvəɹnmənt .",
+   "file": "audio/w/government.opus"
+  },
+  {
+   "kind": "w",
+   "w": "government",
+   "pos": "",
+   "key": "government",
+   "text": "government.",
+   "ps": "ɡˈʌvəɹnmənt .",
+   "file": "audio/w/government.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gown",
+   "pos": "n.",
+   "key": "gown",
+   "text": "gown.",
+   "ps": "ɡˈWn .",
+   "file": "audio/w/gown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gown",
+   "pos": "",
+   "key": "gown",
+   "text": "gown.",
+   "ps": "ɡˈWn .",
+   "file": "audio/w/gown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graceful",
+   "pos": "adj.",
+   "key": "graceful",
+   "text": "graceful.",
+   "ps": "ɡɹˈAsfəl .",
+   "file": "audio/w/graceful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graceful",
+   "pos": "",
+   "key": "graceful",
+   "text": "graceful.",
+   "ps": "ɡɹˈAsfəl .",
+   "file": "audio/w/graceful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gracefully",
+   "pos": "adv.",
+   "key": "gracefully",
+   "text": "gracefully.",
+   "ps": "ɡɹˈAsfəli .",
+   "file": "audio/w/gracefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gracefully",
+   "pos": "",
+   "key": "gracefully",
+   "text": "gracefully.",
+   "ps": "ɡɹˈAsfəli .",
+   "file": "audio/w/gracefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grade",
+   "pos": "n.",
+   "key": "grade",
+   "text": "grade.",
+   "ps": "ɡɹˈAd .",
+   "file": "audio/w/grade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grade",
+   "pos": "",
+   "key": "grade",
+   "text": "grade.",
+   "ps": "ɡɹˈAd .",
+   "file": "audio/w/grade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grade",
+   "pos": "v.",
+   "key": "grade",
+   "text": "grade.",
+   "ps": "ɡɹˈAd .",
+   "file": "audio/w/grade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grader",
+   "pos": "n.",
+   "key": "grader",
+   "text": "grader.",
+   "ps": "ɡɹˈAdəɹ .",
+   "file": "audio/w/grader.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gradual",
+   "pos": "adj.",
+   "key": "gradual",
+   "text": "gradual.",
+   "ps": "ɡɹˈæʤəwəl .",
+   "file": "audio/w/gradual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gradually",
+   "pos": "adv.",
+   "key": "gradually",
+   "text": "gradually.",
+   "ps": "ɡɹˈæʤəwəli .",
+   "file": "audio/w/gradually.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gradually",
+   "pos": "",
+   "key": "gradually",
+   "text": "gradually.",
+   "ps": "ɡɹˈæʤəwəli .",
+   "file": "audio/w/gradually.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduate",
+   "pos": "v.",
+   "key": "graduate_v",
+   "text": "graduate.",
+   "ps": "ɡɹˈæʤʊˌAt .",
+   "file": "audio/w/graduate_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduate from",
+   "pos": "phr.",
+   "key": "graduate-from",
+   "text": "graduate from.",
+   "ps": "ɡɹˈæʤəwˌAt fɹʌm .",
+   "file": "audio/w/graduate-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduate from",
+   "pos": "",
+   "key": "graduate-from",
+   "text": "graduate from.",
+   "ps": "ɡɹˈæʤəwˌAt fɹʌm .",
+   "file": "audio/w/graduate-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduated",
+   "pos": "v.",
+   "key": "graduated",
+   "text": "graduated.",
+   "ps": "ɡɹˈæʤʊˌATᵻd .",
+   "file": "audio/w/graduated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduation",
+   "pos": "n.",
+   "key": "graduation",
+   "text": "graduation.",
+   "ps": "ɡɹˌæʤʊˈAʃən .",
+   "file": "audio/w/graduation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduation",
+   "pos": "",
+   "key": "graduation",
+   "text": "graduation.",
+   "ps": "ɡɹˌæʤʊˈAʃən .",
+   "file": "audio/w/graduation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduation ceremony",
+   "pos": "phr.",
+   "key": "graduation-ceremony",
+   "text": "graduation ceremony.",
+   "ps": "ɡɹˌæʤʊˈAʃən sˈɛɹəmˌOni .",
+   "file": "audio/w/graduation-ceremony.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduation paper",
+   "pos": "phr.",
+   "key": "graduation-paper",
+   "text": "graduation paper.",
+   "ps": "ɡɹˌæʤʊˈAʃən pˈApəɹ .",
+   "file": "audio/w/graduation-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grain",
+   "pos": "n.",
+   "key": "grain",
+   "text": "grain.",
+   "ps": "ɡɹˈAn .",
+   "file": "audio/w/grain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grain",
+   "pos": "",
+   "key": "grain",
+   "text": "grain.",
+   "ps": "ɡɹˈAn .",
+   "file": "audio/w/grain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gram",
+   "pos": "n.",
+   "key": "gram",
+   "text": "gram.",
+   "ps": "ɡɹˈæm .",
+   "file": "audio/w/gram.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grammar",
+   "pos": "n.",
+   "key": "grammar",
+   "text": "grammar.",
+   "ps": "ɡɹˈæməɹ .",
+   "file": "audio/w/grammar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grammar",
+   "pos": "",
+   "key": "grammar",
+   "text": "grammar.",
+   "ps": "ɡɹˈæməɹ .",
+   "file": "audio/w/grammar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grammar mistake",
+   "pos": "",
+   "key": "grammar-mistake",
+   "text": "grammar mistake.",
+   "ps": "ɡɹˈæməɹ məstˈAk .",
+   "file": "audio/w/grammar-mistake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grand",
+   "pos": "adj.",
+   "key": "grand",
+   "text": "grand.",
+   "ps": "ɡɹˈænd .",
+   "file": "audio/w/grand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandchild",
+   "pos": "n.",
+   "key": "grandchild",
+   "text": "grandchild.",
+   "ps": "ɡɹˈændʧˌIld .",
+   "file": "audio/w/grandchild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandchildren",
+   "pos": "",
+   "key": "grandchildren",
+   "text": "grandchildren.",
+   "ps": "ɡɹˈændʧɪldɹən .",
+   "file": "audio/w/grandchildren.opus"
+  },
+  {
+   "kind": "w",
+   "w": "granddaughter",
+   "pos": "n.",
+   "key": "granddaughter",
+   "text": "granddaughter.",
+   "ps": "ɡɹˈændˌɔTəɹ .",
+   "file": "audio/w/granddaughter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandeur",
+   "pos": "n.",
+   "key": "grandeur",
+   "text": "grandeur.",
+   "ps": "ɡɹˈænʤəɹ .",
+   "file": "audio/w/grandeur.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandeur",
+   "pos": "",
+   "key": "grandeur",
+   "text": "grandeur.",
+   "ps": "ɡɹˈænʤəɹ .",
+   "file": "audio/w/grandeur.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandfather",
+   "pos": "",
+   "key": "grandfather",
+   "text": "grandfather.",
+   "ps": "ɡɹˈændfˌɑðəɹ .",
+   "file": "audio/w/grandfather.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandfather",
+   "pos": "n.",
+   "key": "grandfather",
+   "text": "grandfather.",
+   "ps": "ɡɹˈændfˌɑðəɹ .",
+   "file": "audio/w/grandfather.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandkid",
+   "pos": "n.",
+   "key": "grandkid",
+   "text": "grandkid.",
+   "ps": "ɡɹˈændkˌɪd .",
+   "file": "audio/w/grandkid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandma",
+   "pos": "n.",
+   "key": "grandma",
+   "text": "grandma.",
+   "ps": "ɡɹˈændmˌɑ .",
+   "file": "audio/w/grandma.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandmother",
+   "pos": "n.",
+   "key": "grandmother",
+   "text": "grandmother.",
+   "ps": "ɡɹˈændmˌʌðəɹ .",
+   "file": "audio/w/grandmother.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandmother",
+   "pos": "",
+   "key": "grandmother",
+   "text": "grandmother.",
+   "ps": "ɡɹˈændmˌʌðəɹ .",
+   "file": "audio/w/grandmother.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandpa",
+   "pos": "n.",
+   "key": "grandpa",
+   "text": "grandpa.",
+   "ps": "ɡɹˈændpˌɑ .",
+   "file": "audio/w/grandpa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandparent",
+   "pos": "",
+   "key": "grandparent",
+   "text": "grandparent.",
+   "ps": "ɡɹˈændpˌɛɹənt .",
+   "file": "audio/w/grandparent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandparent",
+   "pos": "n.",
+   "key": "grandparent",
+   "text": "grandparent.",
+   "ps": "ɡɹˈændpˌɛɹənt .",
+   "file": "audio/w/grandparent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandparents",
+   "pos": "n.",
+   "key": "grandparents",
+   "text": "grandparents.",
+   "ps": "ɡɹˈændpˌɛɹənts .",
+   "file": "audio/w/grandparents.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandparents'",
+   "pos": "",
+   "key": "grandparents~ca06257f",
+   "text": "grandparents'.",
+   "ps": "ɡɹˈændpˌɛɹənts ” .",
+   "file": "audio/w/grandparents~ca06257f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandparents",
+   "pos": "",
+   "key": "grandparents",
+   "text": "grandparents.",
+   "ps": "ɡɹˈændpˌɛɹənts .",
+   "file": "audio/w/grandparents.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grandson",
+   "pos": "n.",
+   "key": "grandson",
+   "text": "grandson.",
+   "ps": "ɡɹˈændsˌʌn .",
+   "file": "audio/w/grandson.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grape",
+   "pos": "n.",
+   "key": "grape",
+   "text": "grape.",
+   "ps": "ɡɹˈAp .",
+   "file": "audio/w/grape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grape",
+   "pos": "",
+   "key": "grape",
+   "text": "grape.",
+   "ps": "ɡɹˈAp .",
+   "file": "audio/w/grape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grapes",
+   "pos": "n.",
+   "key": "grapes",
+   "text": "grapes.",
+   "ps": "ɡɹˈAps .",
+   "file": "audio/w/grapes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graph",
+   "pos": "n.",
+   "key": "graph",
+   "text": "graph.",
+   "ps": "ɡɹˈæf .",
+   "file": "audio/w/graph.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grasp",
+   "pos": "v.",
+   "key": "grasp",
+   "text": "grasp.",
+   "ps": "ɡɹˈæsp .",
+   "file": "audio/w/grasp.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grasp",
+   "pos": "",
+   "key": "grasp",
+   "text": "grasp.",
+   "ps": "ɡɹˈæsp .",
+   "file": "audio/w/grasp.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grass",
+   "pos": "n.",
+   "key": "grass",
+   "text": "grass.",
+   "ps": "ɡɹˈæs .",
+   "file": "audio/w/grass.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grass",
+   "pos": "",
+   "key": "grass",
+   "text": "grass.",
+   "ps": "ɡɹˈæs .",
+   "file": "audio/w/grass.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grassland",
+   "pos": "n.",
+   "key": "grassland",
+   "text": "grassland.",
+   "ps": "ɡɹˈæslˌænd .",
+   "file": "audio/w/grassland.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grateful",
+   "pos": "adj.",
+   "key": "grateful",
+   "text": "grateful.",
+   "ps": "ɡɹˈAtfᵊl .",
+   "file": "audio/w/grateful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grateful",
+   "pos": "",
+   "key": "grateful",
+   "text": "grateful.",
+   "ps": "ɡɹˈAtfᵊl .",
+   "file": "audio/w/grateful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graveyard",
+   "pos": "n.",
+   "key": "graveyard",
+   "text": "graveyard.",
+   "ps": "ɡɹˈAvjˌɑɹd .",
+   "file": "audio/w/graveyard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graveyard",
+   "pos": "",
+   "key": "graveyard",
+   "text": "graveyard.",
+   "ps": "ɡɹˈAvjˌɑɹd .",
+   "file": "audio/w/graveyard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gray",
+   "pos": "adj.",
+   "key": "gray",
+   "text": "gray.",
+   "ps": "ɡɹˈA .",
+   "file": "audio/w/gray.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grazing",
+   "pos": "n.",
+   "key": "grazing",
+   "text": "grazing.",
+   "ps": "ɡɹˈAzɪŋ .",
+   "file": "audio/w/grazing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grazing",
+   "pos": "",
+   "key": "grazing",
+   "text": "grazing.",
+   "ps": "ɡɹˈAzɪŋ .",
+   "file": "audio/w/grazing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great",
+   "pos": "adj.",
+   "key": "great",
+   "text": "great.",
+   "ps": "ɡɹˈAt .",
+   "file": "audio/w/great.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great",
+   "pos": "",
+   "key": "great",
+   "text": "great.",
+   "ps": "ɡɹˈAt .",
+   "file": "audio/w/great.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great-aunt",
+   "pos": "n.",
+   "key": "great-aunt~4cfd982d",
+   "text": "great-aunt.",
+   "ps": "ɡɹˌATˈænt .",
+   "file": "audio/w/great-aunt~4cfd982d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great-aunt",
+   "pos": "",
+   "key": "great-aunt~4cfd982d",
+   "text": "great-aunt.",
+   "ps": "ɡɹˌATˈænt .",
+   "file": "audio/w/great-aunt~4cfd982d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great fun",
+   "pos": "phr.",
+   "key": "great-fun",
+   "text": "great fun.",
+   "ps": "ɡɹˈAt fˈʌn .",
+   "file": "audio/w/great-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great fun",
+   "pos": "",
+   "key": "great-fun",
+   "text": "great fun.",
+   "ps": "ɡɹˈAt fˈʌn .",
+   "file": "audio/w/great-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great-grandparent",
+   "pos": "n.",
+   "key": "great-grandparent~60223291",
+   "text": "great-grandparent.",
+   "ps": "ɡɹˌAtɡɹˈændpˌɛɹᵊnt .",
+   "file": "audio/w/great-grandparent~60223291.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great-grandparent",
+   "pos": "",
+   "key": "great-grandparent~60223291",
+   "text": "great-grandparent.",
+   "ps": "ɡɹˌAtɡɹˈændpˌɛɹᵊnt .",
+   "file": "audio/w/great-grandparent~60223291.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Great job!",
+   "pos": "phr.",
+   "key": "great-job~97c462c4",
+   "text": "Great job!",
+   "ps": "ɡɹˈAt ʤˈɑb !",
+   "file": "audio/w/great-job~97c462c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Greater Bay Area",
+   "pos": "phr.",
+   "key": "greater-bay-area~c834bb82",
+   "text": "Greater Bay Area.",
+   "ps": "ɡɹˈATəɹ bˈA ˈɛɹiə .",
+   "file": "audio/w/greater-bay-area~c834bb82.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Greater Bay Area",
+   "pos": "",
+   "key": "greater-bay-area~c834bb82",
+   "text": "Greater Bay Area.",
+   "ps": "ɡɹˈATəɹ bˈA ˈɛɹiə .",
+   "file": "audio/w/greater-bay-area~c834bb82.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greatly",
+   "pos": "adv.",
+   "key": "greatly",
+   "text": "greatly.",
+   "ps": "ɡɹˈAtli .",
+   "file": "audio/w/greatly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "green",
+   "pos": "adj.",
+   "key": "green",
+   "text": "green.",
+   "ps": "ɡɹˈin .",
+   "file": "audio/w/green.opus"
+  },
+  {
+   "kind": "w",
+   "w": "green",
+   "pos": "v.",
+   "key": "green",
+   "text": "green.",
+   "ps": "ɡɹˈin .",
+   "file": "audio/w/green.opus"
+  },
+  {
+   "kind": "w",
+   "w": "green tourism",
+   "pos": "phr.",
+   "key": "green-tourism",
+   "text": "green tourism.",
+   "ps": "ɡɹˈin tˈʊɹˌɪzəm .",
+   "file": "audio/w/green-tourism.opus"
+  },
+  {
+   "kind": "w",
+   "w": "green transportation",
+   "pos": "phr.",
+   "key": "green-transportation",
+   "text": "green transportation.",
+   "ps": "ɡɹˈin tɹˌænspəɹtˈAʃən .",
+   "file": "audio/w/green-transportation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "green transportation",
+   "pos": "",
+   "key": "green-transportation",
+   "text": "green transportation.",
+   "ps": "ɡɹˈin tɹˌænspəɹtˈAʃən .",
+   "file": "audio/w/green-transportation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greener",
+   "pos": "adj.",
+   "key": "greener",
+   "text": "greener.",
+   "ps": "ɡɹˈinəɹ .",
+   "file": "audio/w/greener.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenery",
+   "pos": "n.",
+   "key": "greenery",
+   "text": "greenery.",
+   "ps": "ɡɹˈinəɹi .",
+   "file": "audio/w/greenery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenery",
+   "pos": "",
+   "key": "greenery",
+   "text": "greenery.",
+   "ps": "ɡɹˈinəɹi .",
+   "file": "audio/w/greenery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse",
+   "pos": "n.",
+   "key": "greenhouse",
+   "text": "greenhouse.",
+   "ps": "ɡɹˈinhˌWs .",
+   "file": "audio/w/greenhouse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse",
+   "pos": "",
+   "key": "greenhouse",
+   "text": "greenhouse.",
+   "ps": "ɡɹˈinhˌWs .",
+   "file": "audio/w/greenhouse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse effect",
+   "pos": "phr.",
+   "key": "greenhouse-effect",
+   "text": "greenhouse effect.",
+   "ps": "ɡɹˈinhˌWs əfˈɛkt .",
+   "file": "audio/w/greenhouse-effect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse effect",
+   "pos": "",
+   "key": "greenhouse-effect",
+   "text": "greenhouse effect.",
+   "ps": "ɡɹˈinhˌWs əfˈɛkt .",
+   "file": "audio/w/greenhouse-effect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse gas",
+   "pos": "n.",
+   "key": "greenhouse-gas",
+   "text": "greenhouse gas.",
+   "ps": "ɡɹˈinhˌWs ɡˈæs .",
+   "file": "audio/w/greenhouse-gas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse gas",
+   "pos": "",
+   "key": "greenhouse-gas",
+   "text": "greenhouse gas.",
+   "ps": "ɡɹˈinhˌWs ɡˈæs .",
+   "file": "audio/w/greenhouse-gas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenhouse gas",
+   "pos": "phr.",
+   "key": "greenhouse-gas",
+   "text": "greenhouse gas.",
+   "ps": "ɡɹˈinhˌWs ɡˈæs .",
+   "file": "audio/w/greenhouse-gas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greening",
+   "pos": "n.",
+   "key": "greening",
+   "text": "greening.",
+   "ps": "ɡɹˈinɪŋ .",
+   "file": "audio/w/greening.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greenish",
+   "pos": "adj.",
+   "key": "greenish",
+   "text": "greenish.",
+   "ps": "ɡɹˈinɪʃ .",
+   "file": "audio/w/greenish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greens",
+   "pos": "n.",
+   "key": "greens",
+   "text": "greens.",
+   "ps": "ɡɹˈinz .",
+   "file": "audio/w/greens.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greet",
+   "pos": "v.",
+   "key": "greet",
+   "text": "greet.",
+   "ps": "ɡɹˈit .",
+   "file": "audio/w/greet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greet",
+   "pos": "",
+   "key": "greet",
+   "text": "greet.",
+   "ps": "ɡɹˈit .",
+   "file": "audio/w/greet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greeting",
+   "pos": "n.",
+   "key": "greeting",
+   "text": "greeting.",
+   "ps": "ɡɹˈiTɪŋ .",
+   "file": "audio/w/greeting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greeting",
+   "pos": "v.",
+   "key": "greeting",
+   "text": "greeting.",
+   "ps": "ɡɹˈiTɪŋ .",
+   "file": "audio/w/greeting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greeting card",
+   "pos": "n.",
+   "key": "greeting-card",
+   "text": "greeting card.",
+   "ps": "ɡɹˈiTɪŋ kˈɑɹd .",
+   "file": "audio/w/greeting-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greeting card",
+   "pos": "",
+   "key": "greeting-card",
+   "text": "greeting card.",
+   "ps": "ɡɹˈiTɪŋ kˈɑɹd .",
+   "file": "audio/w/greeting-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greetings card",
+   "pos": "phr.",
+   "key": "greetings-card",
+   "text": "greetings card.",
+   "ps": "ɡɹˈiTɪŋz kˈɑɹd .",
+   "file": "audio/w/greetings-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greets",
+   "pos": "",
+   "key": "greets",
+   "text": "greets.",
+   "ps": "ɡɹˈits .",
+   "file": "audio/w/greets.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grew",
+   "pos": "v.",
+   "key": "grew",
+   "text": "grew.",
+   "ps": "ɡɹˈu .",
+   "file": "audio/w/grew.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grew up",
+   "pos": "v. phr.",
+   "key": "grew-up",
+   "text": "grew up.",
+   "ps": "ɡɹˈu ˌʌp .",
+   "file": "audio/w/grew-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grey",
+   "pos": "adj.",
+   "key": "grey",
+   "text": "grey.",
+   "ps": "ɡɹˈA .",
+   "file": "audio/w/grey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grid",
+   "pos": "n.",
+   "key": "grid",
+   "text": "grid.",
+   "ps": "ɡɹˈɪd .",
+   "file": "audio/w/grid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grill",
+   "pos": "v.",
+   "key": "grill",
+   "text": "grill.",
+   "ps": "ɡɹˈɪl .",
+   "file": "audio/w/grill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grilled",
+   "pos": "adj.",
+   "key": "grilled",
+   "text": "grilled.",
+   "ps": "ɡɹˈɪld .",
+   "file": "audio/w/grilled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grilled",
+   "pos": "",
+   "key": "grilled",
+   "text": "grilled.",
+   "ps": "ɡɹˈɪld .",
+   "file": "audio/w/grilled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grocery store",
+   "pos": "phr.",
+   "key": "grocery-store",
+   "text": "grocery store.",
+   "ps": "ɡɹˈOsəɹi stˈɔɹ .",
+   "file": "audio/w/grocery-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "groove",
+   "pos": "n.",
+   "key": "groove",
+   "text": "groove.",
+   "ps": "ɡɹˈuv .",
+   "file": "audio/w/groove.opus"
+  },
+  {
+   "kind": "w",
+   "w": "groove",
+   "pos": "",
+   "key": "groove",
+   "text": "groove.",
+   "ps": "ɡɹˈuv .",
+   "file": "audio/w/groove.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ground",
+   "pos": "n.",
+   "key": "ground",
+   "text": "ground.",
+   "ps": "ɡɹˈWnd .",
+   "file": "audio/w/ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ground",
+   "pos": "",
+   "key": "ground",
+   "text": "ground.",
+   "ps": "ɡɹˈWnd .",
+   "file": "audio/w/ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "groundbreaking",
+   "pos": "adj.",
+   "key": "groundbreaking",
+   "text": "groundbreaking.",
+   "ps": "ɡɹˈWndbɹˌAkɪŋ .",
+   "file": "audio/w/groundbreaking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group",
+   "pos": "n.",
+   "key": "group",
+   "text": "group.",
+   "ps": "ɡɹˈup .",
+   "file": "audio/w/group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group",
+   "pos": "v.",
+   "key": "group",
+   "text": "group.",
+   "ps": "ɡɹˈup .",
+   "file": "audio/w/group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group activity",
+   "pos": "",
+   "key": "group-activity",
+   "text": "group activity.",
+   "ps": "ɡɹˈup æktˈɪvəTi .",
+   "file": "audio/w/group-activity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group activity",
+   "pos": "n.",
+   "key": "group-activity",
+   "text": "group activity.",
+   "ps": "ɡɹˈup æktˈɪvəTi .",
+   "file": "audio/w/group-activity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group dinner",
+   "pos": "n.",
+   "key": "group-dinner",
+   "text": "group dinner.",
+   "ps": "ɡɹˈup dˈɪnəɹ .",
+   "file": "audio/w/group-dinner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group project",
+   "pos": "phr.",
+   "key": "group-project",
+   "text": "group project.",
+   "ps": "ɡɹˈup pɹˈɑʤˌɛkt .",
+   "file": "audio/w/group-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group project",
+   "pos": "",
+   "key": "group-project",
+   "text": "group project.",
+   "ps": "ɡɹˈup pɹˈɑʤˌɛkt .",
+   "file": "audio/w/group-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group project",
+   "pos": "n.",
+   "key": "group-project",
+   "text": "group project.",
+   "ps": "ɡɹˈup pɹˈɑʤˌɛkt .",
+   "file": "audio/w/group-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group work",
+   "pos": "phr.",
+   "key": "group-work",
+   "text": "group work.",
+   "ps": "ɡɹˈup wˈɜɹk .",
+   "file": "audio/w/group-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "groupthink",
+   "pos": "n.",
+   "key": "groupthink",
+   "text": "groupthink.",
+   "ps": "ɡɹˈupθˌɪŋk .",
+   "file": "audio/w/groupthink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow",
+   "pos": "v.",
+   "key": "grow",
+   "text": "grow.",
+   "ps": "ɡɹˈO .",
+   "file": "audio/w/grow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow",
+   "pos": "",
+   "key": "grow",
+   "text": "grow.",
+   "ps": "ɡɹˈO .",
+   "file": "audio/w/grow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow flowers",
+   "pos": "",
+   "key": "grow-flowers",
+   "text": "grow flowers.",
+   "ps": "ɡɹˈO flˈWəɹz .",
+   "file": "audio/w/grow-flowers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow flowers",
+   "pos": "phr.",
+   "key": "grow-flowers",
+   "text": "grow flowers.",
+   "ps": "ɡɹˈO flˈWəɹz .",
+   "file": "audio/w/grow-flowers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow interested in",
+   "pos": "phr.",
+   "key": "grow-interested-in",
+   "text": "grow interested in.",
+   "ps": "ɡɹˈO ˈɪntɹəstᵻd ˈɪn .",
+   "file": "audio/w/grow-interested-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow into",
+   "pos": "phr.",
+   "key": "grow-into",
+   "text": "grow into.",
+   "ps": "ɡɹˈO ˈɪntu .",
+   "file": "audio/w/grow-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow into",
+   "pos": "",
+   "key": "grow-into",
+   "text": "grow into.",
+   "ps": "ɡɹˈO ˈɪntu .",
+   "file": "audio/w/grow-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow stronger",
+   "pos": "phr.",
+   "key": "grow-stronger",
+   "text": "grow stronger.",
+   "ps": "ɡɹˈO stɹˈɔŋɡəɹ .",
+   "file": "audio/w/grow-stronger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "phr.",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "v. phr.",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grower",
+   "pos": "n.",
+   "key": "grower",
+   "text": "grower.",
+   "ps": "ɡɹˈOəɹ .",
+   "file": "audio/w/grower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growing",
+   "pos": "adj.",
+   "key": "growing",
+   "text": "growing.",
+   "ps": "ɡɹˈOɪŋ .",
+   "file": "audio/w/growing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growing",
+   "pos": "v.",
+   "key": "growing",
+   "text": "growing.",
+   "ps": "ɡɹˈOɪŋ .",
+   "file": "audio/w/growing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grown-up",
+   "pos": "n.",
+   "key": "grown-up~63874816",
+   "text": "grown-up.",
+   "ps": "ɡɹˈOnˌʌp .",
+   "file": "audio/w/grown-up~63874816.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grown-up",
+   "pos": "adj.",
+   "key": "grown-up~63874816",
+   "text": "grown-up.",
+   "ps": "ɡɹˈOnˌʌp .",
+   "file": "audio/w/grown-up~63874816.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grown-up",
+   "pos": "",
+   "key": "grown-up~63874816",
+   "text": "grown-up.",
+   "ps": "ɡɹˈOnˌʌp .",
+   "file": "audio/w/grown-up~63874816.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grows",
+   "pos": "v.",
+   "key": "grows",
+   "text": "grows.",
+   "ps": "ɡɹˈOz .",
+   "file": "audio/w/grows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growth",
+   "pos": "n.",
+   "key": "growth",
+   "text": "growth.",
+   "ps": "ɡɹˈOθ .",
+   "file": "audio/w/growth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growth",
+   "pos": "",
+   "key": "growth",
+   "text": "growth.",
+   "ps": "ɡɹˈOθ .",
+   "file": "audio/w/growth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growth hormone",
+   "pos": "n.",
+   "key": "growth-hormone",
+   "text": "growth hormone.",
+   "ps": "ɡɹˈOθ hˈɔɹmˌOn .",
+   "file": "audio/w/growth-hormone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growth mindset",
+   "pos": "n.",
+   "key": "growth-mindset",
+   "text": "growth mindset.",
+   "ps": "ɡɹˈOθ mˈIndsˌɛt .",
+   "file": "audio/w/growth-mindset.opus"
+  },
+  {
+   "kind": "w",
+   "w": "growth mindset",
+   "pos": "",
+   "key": "growth-mindset",
+   "text": "growth mindset.",
+   "ps": "ɡɹˈOθ mˈIndsˌɛt .",
+   "file": "audio/w/growth-mindset.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guard",
+   "pos": "v.",
+   "key": "guard",
+   "text": "guard.",
+   "ps": "ɡˈɑɹd .",
+   "file": "audio/w/guard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guard",
+   "pos": "n.",
+   "key": "guard",
+   "text": "guard.",
+   "ps": "ɡˈɑɹd .",
+   "file": "audio/w/guard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guard",
+   "pos": "",
+   "key": "guard",
+   "text": "guard.",
+   "ps": "ɡˈɑɹd .",
+   "file": "audio/w/guard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guardian",
+   "pos": "n.",
+   "key": "guardian",
+   "text": "guardian.",
+   "ps": "ɡˈɑɹdiən .",
+   "file": "audio/w/guardian.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guardian",
+   "pos": "",
+   "key": "guardian",
+   "text": "guardian.",
+   "ps": "ɡˈɑɹdiən .",
+   "file": "audio/w/guardian.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guess",
+   "pos": "v.",
+   "key": "guess",
+   "text": "guess.",
+   "ps": "ɡˈɛs .",
+   "file": "audio/w/guess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guess what",
+   "pos": "phr.",
+   "key": "guess-what",
+   "text": "guess what.",
+   "ps": "ɡˈɛs wˌʌt .",
+   "file": "audio/w/guess-what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guess what",
+   "pos": "",
+   "key": "guess-what",
+   "text": "guess what.",
+   "ps": "ɡˈɛs wˌʌt .",
+   "file": "audio/w/guess-what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Guess what?",
+   "pos": "phr.",
+   "key": "guess-what~5ba92df9",
+   "text": "Guess what?",
+   "ps": "ɡˈɛs wˌʌt ?",
+   "file": "audio/w/guess-what~5ba92df9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Guess what?",
+   "pos": "",
+   "key": "guess-what~5ba92df9",
+   "text": "Guess what?",
+   "ps": "ɡˈɛs wˌʌt ?",
+   "file": "audio/w/guess-what~5ba92df9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guessed",
+   "pos": "v.",
+   "key": "guessed",
+   "text": "guessed.",
+   "ps": "ɡˈɛst .",
+   "file": "audio/w/guessed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guest",
+   "pos": "n.",
+   "key": "guest",
+   "text": "guest.",
+   "ps": "ɡˈɛst .",
+   "file": "audio/w/guest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guests",
+   "pos": "n.",
+   "key": "guests",
+   "text": "guests.",
+   "ps": "ɡˈɛsts .",
+   "file": "audio/w/guests.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guidance",
+   "pos": "n.",
+   "key": "guidance",
+   "text": "guidance.",
+   "ps": "ɡˈIdəns .",
+   "file": "audio/w/guidance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guidance",
+   "pos": "",
+   "key": "guidance",
+   "text": "guidance.",
+   "ps": "ɡˈIdəns .",
+   "file": "audio/w/guidance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide",
+   "pos": "v.",
+   "key": "guide",
+   "text": "guide.",
+   "ps": "ɡˈId .",
+   "file": "audio/w/guide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide",
+   "pos": "n.",
+   "key": "guide",
+   "text": "guide.",
+   "ps": "ɡˈId .",
+   "file": "audio/w/guide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide",
+   "pos": "",
+   "key": "guide",
+   "text": "guide.",
+   "ps": "ɡˈId .",
+   "file": "audio/w/guide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide dog",
+   "pos": "phr.",
+   "key": "guide-dog",
+   "text": "guide dog.",
+   "ps": "ɡˈId dˈɔɡ .",
+   "file": "audio/w/guide-dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide dog",
+   "pos": "",
+   "key": "guide-dog",
+   "text": "guide dog.",
+   "ps": "ɡˈId dˈɔɡ .",
+   "file": "audio/w/guide-dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide dog",
+   "pos": "n.",
+   "key": "guide-dog",
+   "text": "guide dog.",
+   "ps": "ɡˈId dˈɔɡ .",
+   "file": "audio/w/guide-dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guide sb. to do sth.",
+   "pos": "",
+   "key": "guide-sb-to-do-sth~04de7815",
+   "text": "guide somebody to do something.",
+   "ps": "ɡˈId sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/guide-sb-to-do-sth~04de7815.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guideline",
+   "pos": "n.",
+   "key": "guideline",
+   "text": "guideline.",
+   "ps": "ɡˈIdlˌIn .",
+   "file": "audio/w/guideline.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guideline",
+   "pos": "",
+   "key": "guideline",
+   "text": "guideline.",
+   "ps": "ɡˈIdlˌIn .",
+   "file": "audio/w/guideline.opus"
+  }
+ ]
+}
