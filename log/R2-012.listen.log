@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1567.57it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 50437.76it/s]
+R2-012: 10 clips, 5 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+  seed L0: 5 tried, 3 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN R2-012: clips 10 first 5 other seed 5 left 2
+LEFT s 76534e0c | The panda is eating bamboo. | The panda is eating bamboo. | ð ə p æ n d ɚ ɹ ɪ z iː ɾ ɪ ŋ b æ m b uː | [('pˈændə', 4, '+', 'ɹ', -0.2)] 0.0 []
+LEFT s a3c83a30 | Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you. | Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you. | n ɛ k s t aɪ m j uː p ɪ k ʌ p j ɚ b ʊ k j uː w l f iː l w ɔːɹ m æ n d dʒ oɪ f əl w ɪ θ j ɔːɹ ɹ oʊ n d iː aɪ w aɪ b ʊ m ɑːɹ k b ɪ s aɪ d j uː | [('bˈʊkmˌɑɹk', 2, 'k', '-', -5.9)] 0.0 []

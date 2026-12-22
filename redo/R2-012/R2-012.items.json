@@ -1,0 +1,96 @@
+{
+ "id": "R2-012",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "AM",
+   "pos": "adv.",
+   "key": "am~1fd50d13",
+   "text": "AM.",
+   "ps": "ˌAˈɛm .",
+   "file": "audio/w/am~1fd50d13.opus"
+  },
+  {
+   "kind": "w",
+   "w": "environmental",
+   "pos": "",
+   "key": "environmental",
+   "text": "environmental.",
+   "ps": "ɪnvˌIɹᵊnmˈɛntᵊl .",
+   "file": "audio/w/environmental.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shook",
+   "pos": "v.",
+   "key": "shook",
+   "text": "shook.",
+   "ps": "ʃˈʊk .",
+   "file": "audio/w/shook.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But how to help them?",
+   "key": "108a0441",
+   "text": "But how to help them?",
+   "file": "audio/s/R2-012/108a0441.opus",
+   "ps": "bˌʌt hˌW tə hˈɛlp ðˌɛm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hall II: Tea Art Location: On the right side of the first floor.",
+   "key": "2f5a036d",
+   "text": "Hall two: Tea Art. Location: On the right side of the first floor.",
+   "file": "audio/s/R2-012/2f5a036d.opus",
+   "ps": "hˈɔl tˈu : tˈi ˈɑɹt . lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə fˈɜɹst flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Welcome to China's Art Museum Are you interested in Chinese intangible cultural heritage (非物质文化遗产)?",
+   "key": "56277a39",
+   "text": "Welcome to China's Art Museum. Are you interested in Chinese intangible cultural heritage?",
+   "file": "audio/s/R2-012/56277a39.opus",
+   "ps": "wˈɛlkəm tə ʧˈInəz ˈɑɹt mjuzˈiəm . ˌɑɹ ju ˈɪntɹəstᵻd ɪn ʧˌInˈiz ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The panda is eating bamboo.",
+   "key": "76534e0c",
+   "text": "The panda is eating bamboo.",
+   "file": "audio/s/R2-012/76534e0c.opus",
+   "ps": "ðə pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
+   "key": "a3c83a30",
+   "text": "Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
+   "file": "audio/s/R2-012/a3c83a30.opus",
+   "ps": "nˈɛkst tˈIm ju pˈɪk ˌʌp jʊɹ bˈʊk , ju wɪl fˈil wˈɔɹm ænd ʤˈYfəl wɪð jʊɹ ˈOn dˌiˌIwˈI bˈʊkmˌɑɹk bəsˈId ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the first morning, heavy rain poured down.",
+   "key": "c46e05bb",
+   "text": "On the first morning, heavy rain poured down.",
+   "file": "audio/s/R2-012/c46e05bb.opus",
+   "ps": "ˌɔn ðə fˈɜɹst mˈɔɹnɪŋ , hˈɛvi ɹˈAn pˈɔɹd dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "(At home)",
+   "key": "e7e77b60",
+   "text": "(At home).",
+   "file": "audio/s/R2-012/e7e77b60.opus",
+   "ps": "( ˌæt hˈOm ) ."
+  }
+ ]
+}
