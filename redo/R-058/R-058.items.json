@@ -1,0 +1,152 @@
+{
+ "id": "R-058",
+ "unknown": [
+  "happymail=hˈæpɪmˌAl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "palm",
+   "pos": "n.",
+   "key": "palm",
+   "text": "palm.",
+   "ps": "pˈɑlm .",
+   "file": "audio/w/palm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to—got to",
+   "pos": "",
+   "key": "get-to-got-to~cc0bb139",
+   "text": "get to—got to.",
+   "ps": "ɡɛt tu — ɡˈɑt tu .",
+   "file": "audio/w/get-to-got-to~cc0bb139.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so could they",
+   "pos": "phr.",
+   "key": "so-could-they",
+   "text": "so could they.",
+   "ps": "sˈO kʊd ðA .",
+   "file": "audio/w/so-could-they.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mere",
+   "pos": "adj.",
+   "key": "mere",
+   "text": "mere.",
+   "ps": "mˈɪɹ .",
+   "file": "audio/w/mere.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No fire in forests Camping is a good way to have fun in nature.",
+   "key": "5d1573ed",
+   "text": "No fire in forests Camping is a good way to have fun in nature.",
+   "file": "audio/s/R-058/5d1573ed.opus",
+   "ps": "nˈO fˈIəɹ ɪn fˈɔɹəsts kˈæmpɪŋ ɪz ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Good morning, everyone!",
+   "key": "ed0ff4d4",
+   "text": "Good morning, everyone!",
+   "file": "audio/s/R-058/ed0ff4d4.opus",
+   "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · The Pace of Bamboo and Growth",
+   "key": "5c9efc02",
+   "text": "Cloze. The Pace of Bamboo and Growth.",
+   "file": "audio/s/R-058/5c9efc02.opus",
+   "ps": "klˈOz . ðə pˈAs ʌv bˌæmbˈu ænd ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever eaten zongzi?",
+   "key": "7cbce8ab",
+   "text": "Have you ever eaten zongzi?",
+   "file": "audio/s/R-058/7cbce8ab.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ˈitᵊn dzˌʊŋdzˈə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you help me hang the photo on the wall?",
+   "key": "d4705aa4",
+   "text": "Could you help me hang the photo on the wall?",
+   "file": "audio/s/R-058/d4705aa4.opus",
+   "ps": "kˌʊd ju hˈɛlp mˌi hˈæŋ ðə fˈOTˌO ˌɔn ðə wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: I know! The athletes looked super strong and confident.",
+   "key": "7d731d4d",
+   "text": "Mark: I know! The athletes looked super strong and confident.",
+   "file": "audio/s/R-058/7d731d4d.opus",
+   "ps": "mˈɑɹk : ˌI nˈO ! ði ˈæθlˌits lˈʊkt sˈupəɹ stɹˈɔŋ ænd kˈɑnfədᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jane: It's a photo, my family photo.",
+   "key": "4a92edcb",
+   "text": "Jane: It's a photo, my family photo.",
+   "file": "audio/s/R-058/4a92edcb.opus",
+   "ps": "ʤˈAn : ˌɪts ɐ fˈOTˌO , mI fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If it is sunny tomorrow, we will take photos outside.",
+   "key": "4d5a5eba",
+   "text": "If it is sunny tomorrow, we will take photos outside.",
+   "file": "audio/s/R-058/4d5a5eba.opus",
+   "ps": "ˌɪf ɪt ɪz sˈʌni təmˈɑɹO , wi wɪl tˈAk fˈOTˌOz ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Sarah, 14 · 6 hours ago】I used to be a real couch potato.",
+   "key": "9b9e00b3",
+   "text": "Sarah, 14. 6 hours ago. I used to be a real couch potato.",
+   "file": "audio/s/R-058/9b9e00b3.opus",
+   "ps": "sˈɛɹə , fˌɔɹtˈin . sˈɪks ˈWəɹz əɡˈO . ˌI jˈust tə bi ɐ ɹˈiᵊl kˈWʧ pətˈATO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Email Mr Wang at wang@happymail or call him at 0416-3139955 for more information.",
+   "key": "bd654445",
+   "text": "Email Mr Wang at wang at happymail or call him at zero four one six, three one three nine nine five five for more information.",
+   "file": "audio/s/R-058/bd654445.opus",
+   "ps": "ˈimˌAl mˈɪstəɹ wˈɑŋ æt wˈɑŋ æt hˈæpɪmˌAl ɔɹ kˈɔl hˌɪm æt zˈɪɹO fˈɔɹ wˈʌn sˈɪks , θɹˈi wˈʌn θɹˈi nˈIn nˈIn fˈIv fˈIv fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For: All Grade 7–9 students in our school",
+   "key": "d675dc34",
+   "text": "For: All Grade 7 to 9 students in our school.",
+   "file": "audio/s/R-058/d675dc34.opus",
+   "ps": "fˌɔɹ : ˈɔl ɡɹˈAd sˈɛvən tə nˈIn stˈudᵊnts ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To make them swim fast, the researchers increased the speed of the water current.",
+   "key": "8a71309c",
+   "text": "To make them swim fast, the researchers increased the speed of the water current.",
+   "file": "audio/s/R-058/8a71309c.opus",
+   "ps": "tə mˌAk ðˌɛm swˈɪm fˈæst , ðə ɹəsˈɜɹʧəɹz ɪnkɹˈist ðə spˈid ʌv ðə wˈɔTəɹ kˈɜɹənt ."
+  }
+ ]
+}
