@@ -1,0 +1,2181 @@
+{
+ "id": "jn-9-en-huaiyin-2026",
+ "unknown": [
+  "Ann=ˈæn",
+  "Ronald=ɹˈɑnᵊld",
+  "Sakolsky=sækˈɑlski",
+  "Sci-Tech=sˈItˈɛk",
+  "Unitree=jˈunɪtɹˌi"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "An AED (Automated External Defibrillator 自动体外除颤器) is a small, smart machine that can help save a person's life during a heart emergency.",
+   "key": "1b4a5b67",
+   "text": "An AED (Automated External Defibrillator) is a small, smart machine that can help save a person's life during a heart emergency.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1b4a5b67.opus",
+   "ps": "ɐn ˌAˌidˈi ( ˈɔTəmˌATᵻd ɪkstˈɜɹnᵊl dəfˈɪbɹəlˌATəɹ ) ɪz ɐ smˈɔl , smˈɑɹt məʃˈin ðæt kæn hˈɛlp sˈAv ɐ pˈɜɹsᵊnz lˈIf dˈʊɹɪŋ ɐ hˈɑɹt əmˈɜɹʤənsi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "It is used when someone's heart suddenly stops beating normally.",
+   "key": "ce6c0c48",
+   "text": "It is used when someone's heart suddenly stops beating normally.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ce6c0c48.opus",
+   "ps": "ˌɪt ɪz jˈuzd wˌɛn sˈʌmwˌʌnz hˈɑɹt sˈʌdᵊnli stˈɑps bˈiTɪŋ nˈɔɹməli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "How Does an AED Work?",
+   "key": "3686c21d",
+   "text": "How Does an AED Work?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3686c21d.opus",
+   "ps": "hˌW dˈʌz ɐn ˌAˌidˈi wˈɜɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "1. Stick two sticky pads on the person's chest (胸膛).",
+   "key": "cc33b796",
+   "text": "Stick two sticky pads on the person's chest.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/cc33b796.opus",
+   "ps": "stˈɪk tˈu stˈɪki pˈædz ˌɔn ðə pˈɜɹsᵊnz ʧˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "• Place one pad onto the upper-right chest.",
+   "key": "218f00ec",
+   "text": "Place one pad onto the upper-right chest.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/218f00ec.opus",
+   "ps": "plˈAs wˈʌn pˈæd ˈɑntˌu ði ˌʌpəɹɹˈIt ʧˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Place the other onto the lower-left chest.",
+   "key": "e6b0867e",
+   "text": "Place the other onto the lower-left chest.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e6b0867e.opus",
+   "ps": "plˈAs ði ˈʌðəɹ ˈɑntˌu ðə lˈOəɹlˌɛft ʧˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "• Connect the pads to the AED.",
+   "key": "939fc96a",
+   "text": "Connect the pads to the AED.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/939fc96a.opus",
+   "ps": "kənˈɛkt ðə pˈædz tə ði ˌAˌidˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "• Don't touch the patient!",
+   "key": "0dd82347",
+   "text": "Don't touch the patient!",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0dd82347.opus",
+   "ps": "dˈOnt tˈʌʧ ðə pˈAʃənt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Wait for the result of the examination.",
+   "key": "0b23766a",
+   "text": "Wait for the result of the examination.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0b23766a.opus",
+   "ps": "wˈAt fɔɹ ðə ɹəzˈʌlt ʌv ði ɪɡzˌæmənˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "• Give CPR (心肺复苏) if needed.",
+   "key": "fd6eea51",
+   "text": "Give CPR if needed.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/fd6eea51.opus",
+   "ps": "ɡˈɪv sˌipˌiˈɑɹ ɪf nˈidᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "2. Follow its voice instructions like \"Stand clear\" or \"Press the button to shock (电击).\"",
+   "key": "dfdc4f47",
+   "text": "Follow its voice instructions like \"Stand clear\" or \"Press the button to shock.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/dfdc4f47.opus",
+   "ps": "fˈɑlO ɪts vˈYs ɪnstɹˈʌkʃənz lˈIk “ stˈænd klˈɪɹ ” ɔɹ “ pɹˈɛs ðə bˈʌtn tə ʃˈɑk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "This tells you exactly what to do.",
+   "key": "4c15eeec",
+   "text": "This tells you exactly what to do.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/4c15eeec.opus",
+   "ps": "ðˌɪs tˈɛlz ju ɪɡzˈæktli wˌʌt tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "3. If the heart is in danger, press a button to give a safe electric shock.",
+   "key": "696be005",
+   "text": "If the heart is in danger, press a button to give a safe electric shock.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/696be005.opus",
+   "ps": "ˌɪf ðə hˈɑɹt ɪz ɪn dˈAnʤəɹ , pɹˈɛs ɐ bˈʌtn tə ɡˈɪv ɐ sˈAf əlˈɛktɹɪk ʃˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "This can help the heart start beating normally again.",
+   "key": "b0468dcb",
+   "text": "This can help the heart start beating normally again.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/b0468dcb.opus",
+   "ps": "ðˌɪs kæn hˈɛlp ðə hˈɑɹt stˈɑɹt bˈiTɪŋ nˈɔɹməli əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Where Can You Find AEDs?",
+   "key": "45f2a414",
+   "text": "Where Can You Find AEDs?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/45f2a414.opus",
+   "ps": "wˌɛɹ kˌæn jˌu fˈInd ˌAˌidˈiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "You can find AEDs in many public places like schools, bus stations, shopping centers, gyms, and airports.",
+   "key": "93c7784f",
+   "text": "You can find AEDs in many public places like schools, bus stations, shopping centers, gyms, and airports.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/93c7784f.opus",
+   "ps": "jˌu kæn fˈInd ˌAˌidˈiz ɪn mˈɛni pˈʌblɪk plˈAsᵻz lˈIk skˈulz , bˈʌs stˈAʃənz , ʃˈɑpɪŋ sˈɛntəɹz , ʤˈɪmz , ænd ˈɛɹpˌɔɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "They are often in red or green boxes with a clear sign.",
+   "key": "8febec3d",
+   "text": "They are often in red or green boxes with a clear sign.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8febec3d.opus",
+   "ps": "ðˌA ɑɹ ˈɔfᵊn ɪn ɹˈɛd ɔɹ ɡɹˈin bˈɑksᵻz wɪð ɐ klˈɪɹ sˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "If an AED is not around, send someone to get one and give CPR while waiting.",
+   "key": "27573b6f",
+   "text": "If an AED is not around, send someone to get one and give CPR while waiting.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/27573b6f.opus",
+   "ps": "ˌɪf ɐn ˌAˌidˈi ɪz nˌɑt əɹˈWnd , sˈɛnd sˈʌmwˌʌn tə ɡɛt wˈʌn ænd ɡˈɪv sˌipˌiˈɑɹ wˌIl wˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Don't forget to call 120 for help.",
+   "key": "db5ed8d0",
+   "text": "Don't forget to call 120 for help.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/db5ed8d0.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə kˈɔl wˈʌn hˈʌndɹəd twˈɛnti fɔɹ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "AEDs are simple, safe, and can save lives.",
+   "key": "611e4b6a",
+   "text": "AEDs are simple, safe, and can save lives.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/611e4b6a.opus",
+   "ps": "ˌAˌidˈiz ɑɹ sˈɪmpəl , sˈAf , ænd kæn sˈAv lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "By learning what they are and where to find them, you can help someone in need.",
+   "key": "d23abc19",
+   "text": "By learning what they are and where to find them, you can help someone in need.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d23abc19.opus",
+   "ps": "bˌI lˈɜɹnɪŋ wˌʌt ðA ɑɹ ænd wˌɛɹ tə fˈInd ðˌɛm , ju kæn hˈɛlp sˈʌmwˌʌn ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Rick used to be a child who never dared to express his true thoughts.",
+   "key": "4d4e0deb",
+   "text": "Rick used to be a child who never dared to express his true thoughts.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/4d4e0deb.opus",
+   "ps": "ɹˈɪk jˈust tə bi ɐ ʧˈIld hˌu nˈɛvəɹ dˈɛɹd tʊ ɪkspɹˈɛs hɪz tɹˈu θˈɔts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He always agreed with everything his friends said.",
+   "key": "3a3c8db8",
+   "text": "He always agreed with everything his friends said.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3a3c8db8.opus",
+   "ps": "hˌi ˈɔlwˌAz əɡɹˈid wɪð ˈɛvəɹiθˌɪŋ hɪz fɹˈɛndz sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "One day, he and his friends were discussing whether middle school students should bring their phones to school.",
+   "key": "1f80a982",
+   "text": "One day, he and his friends were discussing whether middle school students should bring their phones to school.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1f80a982.opus",
+   "ps": "wˈʌn dˈA , hi ænd hɪz fɹˈɛndz wɜɹ dɪskˈʌsɪŋ wˈɛðəɹ mˈɪdᵊl skˈul stˈudᵊnts ʃˌʊd bɹˈɪŋ ðɛɹ fˈOnz tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "His friends all thought they should, but Rick didn't agree.",
+   "key": "551fe143",
+   "text": "His friends all thought they should, but Rick didn't agree.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/551fe143.opus",
+   "ps": "hˌɪz fɹˈɛndz ˈɔl θˈɔt ðA ʃˌʊd , bˌʌt ɹˈɪk dˈɪdᵊnt əɡɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "However, because he didn't have the courage to speak out his mind, he chose to agree with them.",
+   "key": "27f7cd14",
+   "text": "However, because he didn't have the courage to speak out his mind, he chose to agree with them.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/27f7cd14.opus",
+   "ps": "hWˈɛvəɹ , bəkˈʌz hi dˈɪdᵊnt hæv ðə kˈɜɹɪʤ tə spˈik ˈWt hɪz mˈInd , hi ʧˈOz tʊ əɡɹˈi wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "But he knew that always going against his own will to agree with others made him feel very uncomfortable.",
+   "key": "29d7126d",
+   "text": "But he knew that always going against his own will to agree with others made him feel very uncomfortable.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/29d7126d.opus",
+   "ps": "bˌʌt hi nˈu ðæt ˈɔlwˌAz ɡˈOɪŋ əɡˈɛnst hɪz ˈOn wɪl tʊ əɡɹˈi wɪð ˈʌðəɹz mˌAd hˌɪm fˈil vˈɛɹi ˌʌnkˈʌmfəɹTəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "So he told his mum about this.",
+   "key": "2b9bbb45",
+   "text": "So he told his mum about this.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/2b9bbb45.opus",
+   "ps": "sˌO hi tˈOld hɪz mˈʌm əbˈWt ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "\"I just can't tell people what I really think or want. It's too difficult for me,\" said Rick.",
+   "key": "10cf5d48",
+   "text": "\"I just can't tell people what I really think or want. It's too difficult for me,\" said Rick.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/10cf5d48.opus",
+   "ps": "“ ˌI ʤˈʌst kˈænt tˈɛl pˈipᵊl wˌʌt ˌI ɹˈiᵊli θˈɪŋk ɔɹ wˈɑnt . ˌɪts tˈu dˈɪfəkəlt fɔɹ mˌi , ” sˈɛd ɹˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "\"You can't or you don't want to?\" Mum asked patiently.",
+   "key": "c27a7f4c",
+   "text": "\"You can't or you don't want to?\" Mum asked patiently.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c27a7f4c.opus",
+   "ps": "“ jˌu kˈænt ɔɹ ju dˈOnt wˈɑnt tu ? ” mˈʌm ˈæskt pˈAʃᵊntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "\"I guess I don't want to. I'm afraid of being different,\" answered Rick.",
+   "key": "d681f528",
+   "text": "\"I guess I don't want to. I'm afraid of being different,\" answered Rick.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d681f528.opus",
+   "ps": "“ ˌI ɡˈɛs ˌI dˈOnt wˈɑnt tu . ˌIm əfɹˈAd ʌv bˈiɪŋ dˈɪfəɹənt , ” ˈænsəɹd ɹˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "His mum smiled and handed him a famous book, The Analects of Confucius (《论语》).",
+   "key": "7e013f0e",
+   "text": "His mum smiled and handed him a famous book, The Analects of Confucius.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7e013f0e.opus",
+   "ps": "hˌɪz mˈʌm smˈIld ænd hˈændᵻd hˌɪm ɐ fˈAməs bˈʊk , ði ˈænᵊlˌɛkts ʌv kənfjˈuʃəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Rick knew the book but he didn't know what his mum meant.",
+   "key": "f88f124e",
+   "text": "Rick knew the book but he didn't know what his mum meant.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f88f124e.opus",
+   "ps": "ɹˈɪk nˈu ðə bˈʊk bˌʌt hi dˈɪdᵊnt nˈO wˌʌt hɪz mˈʌm mˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "However, he started reading the book every night before bed.",
+   "key": "d37fb102",
+   "text": "However, he started reading the book every night before bed.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d37fb102.opus",
+   "ps": "hWˈɛvəɹ , hi stˈɑɹTᵻd ɹˈidɪŋ ðə bˈʊk ˈɛvəɹi nˈIt bəfˈɔɹ bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "One day, he read the phrase, \"Gentlemen have peace but disagree; petty people (小人) agree but have no peace.\"",
+   "key": "11e6c2ed",
+   "text": "One day, he read the phrase, \"Gentlemen have peace but disagree; petty people agree but have no peace.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/11e6c2ed.opus",
+   "ps": "wˈʌn dˈA , hi ɹˈɛd ðə fɹˈAz , “ ʤˈɛntəlmɛn hæv pˈis bˌʌt dˌɪsəɡɹˈi ; pˈɛTi pˈipᵊl əɡɹˈi bˌʌt hæv nˈO pˈis . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He didn't understand it, so he asked his mum.",
+   "key": "a6a823c9",
+   "text": "He didn't understand it, so he asked his mum.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a6a823c9.opus",
+   "ps": "hˌi dˈɪdᵊnt ˌʌndəɹstˈænd ɪt , sˌO hi ˈæskt hɪz mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "\"It means gentlemen achieve harmony (和谐), but they don't just blindly agree with others.",
+   "key": "cee23b22",
+   "text": "\"It means gentlemen achieve harmony, but they don't just blindly agree with others.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/cee23b22.opus",
+   "ps": "“ ˌɪt mˈinz ʤˈɛntəlmɛn əʧˈiv hˈɑɹməni , bˌʌt ðA dˈOnt ʤˈʌst blˈIndli əɡɹˈi wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "They have their own ideas, and they can tell the truth bravely.",
+   "key": "6cbbf026",
+   "text": "They have their own ideas, and they can tell the truth bravely.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/6cbbf026.opus",
+   "ps": "ðˌA hæv ðɛɹ ˈOn Idˈiəz , ænd ðA kæn tˈɛl ðə tɹˈuθ bɹˈAvli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Petty people agree easily, but they don't achieve true harmony in their hearts.\" His mum explained.",
+   "key": "17446286",
+   "text": "Petty people agree easily, but they don't achieve true harmony in their hearts.\" His mum explained.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/17446286.opus",
+   "ps": "pˈɛTi pˈipᵊl əɡɹˈi ˈizᵊli , bˌʌt ðA dˈOnt əʧˈiv tɹˈu hˈɑɹməni ɪn ðɛɹ hˈɑɹts . ” hˌɪz mˈʌm ɪksplˈAnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Suddenly, Rick was inspired and realized that having different ideas was not a bad thing at all.",
+   "key": "9b7a384b",
+   "text": "Suddenly, Rick was inspired and realized that having different ideas was not a bad thing at all.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9b7a384b.opus",
+   "ps": "sˈʌdᵊnli , ɹˈɪk wʌz ɪnspˈIəɹd ænd ɹˈiəlˌIzd ðæt hˈævɪŋ dˈɪfəɹənt Idˈiəz wʌz nˌɑt ɐ bˈæd θˈɪŋ æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He was very thankful for the book.",
+   "key": "ce9aa0a1",
+   "text": "He was very thankful for the book.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ce9aa0a1.opus",
+   "ps": "hˌi wʌz vˈɛɹi θˈæŋkfᵊl fɔɹ ðə bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He decided to be brave enough to express his own thoughts.",
+   "key": "49e71773",
+   "text": "He decided to be brave enough to express his own thoughts.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/49e71773.opus",
+   "ps": "hˌi dəsˈIdᵻd tə bi bɹˈAv ɪnˈʌf tʊ ɪkspɹˈɛs hɪz ˈOn θˈɔts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He did as he said.",
+   "key": "e344a171",
+   "text": "He did as he said.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e344a171.opus",
+   "ps": "hˌi dˈɪd æz hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "From then on, he was no longer afraid to speak his mind.",
+   "key": "131edc1b",
+   "text": "From then on, he was no longer afraid to speak his mind.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/131edc1b.opus",
+   "ps": "fɹˌʌm ðˈɛn ˌɔn , hi wʌz nˈO lˈɔŋɡəɹ əfɹˈAd tə spˈik hɪz mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "To his surprise, he found that the friendship had become even stronger!",
+   "key": "b48f2b91",
+   "text": "To his surprise, he found that the friendship had become even stronger!",
+   "file": "audio/s/jn-9-en-huaiyin-2026/b48f2b91.opus",
+   "ps": "tə hɪz səɹpɹˈIz , hi fˈWnd ðæt ðə fɹˈɛndʃˌɪp hæd bəkˈʌm ˈivən stɹˈɔŋɡəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
+   "key": "ba22af4f",
+   "text": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ba22af4f.opus",
+   "ps": "bˈæk ɪn nˌIntˈin nˈIndi nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ ɹˈɑnᵊld sækˈɑlski wʌz dˈipli tˈʌʧt bI jˈin jˌuʤˈənz hˈɑɹd wˈɜɹk ˌɔn dˈɛzəɹt ɡɹˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "So he raised 5,000 dollars to support her work in the Mu Us Desert.",
+   "key": "9bf0089b",
+   "text": "So he raised 5,000 dollars to support her work in the Mu Us Desert.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9bf0089b.opus",
+   "ps": "sˌO hi ɹˈAzd fˈIv θˈWzᵊnd dˈɑləɹz tə səpˈɔɹt hɜɹ wˈɜɹk ɪn ðə mjˈu ˌʌs dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The two lost contact after donation.",
+   "key": "07d47eea",
+   "text": "The two lost contact after donation.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/07d47eea.opus",
+   "ps": "ðə tˈu lˈɔst kˈɑntækt ˈæftəɹ dOnˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "But Yin never forgot his help.",
+   "key": "74d7c7a2",
+   "text": "But Yin never forgot his help.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/74d7c7a2.opus",
+   "ps": "bˌʌt jˈin nˈɛvəɹ fəɹɡˈɑt hɪz hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Today, that 5,000-dollar donation has finally grown into over 50,000 trees.",
+   "key": "44e253d7",
+   "text": "Today, that 5,000-dollar donation has finally grown into over 50,000 trees.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/44e253d7.opus",
+   "ps": "tədˈA , ðæt fˈIv θˈWzᵊnd dˈɑləɹ dOnˈAʃən hæz fˈInᵊli ɡɹˈOn ˈɪntu ˈOvəɹ fˈɪfti θˈWzᵊnd tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The desert has turned into thick woods, where wild animals come back and sandstorms are well controlled.",
+   "key": "e78da932",
+   "text": "The desert has turned into thick woods, where wild animals come back and sandstorms are well controlled.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e78da932.opus",
+   "ps": "ðə dˈɛzəɹt hæz tˈɜɹnd ˈɪntu θˈɪk wˈʊdz , wˌɛɹ wˈIld ˈænəmᵊlz kˈʌm bˈæk ænd sˈændstˌɔɹmz ɑɹ wˈɛl kəntɹˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself.",
+   "key": "1f5d1b73",
+   "text": "Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1f5d1b73.opus",
+   "ps": "mˈɪsɪŋ ðə kˈInd fˈɔɹən fɹˈɛnd ˈɔl ðə tˈIm , jˈin mˌAd ɐ pˈʌblɪk vˈɪdiO ænd ɪnvˈITᵻd sækˈɑlski tə sˈi ðə fˈɔɹəst fɔɹ hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The video spread quickly online.",
+   "key": "241279bd",
+   "text": "The video spread quickly online.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/241279bd.opus",
+   "ps": "ðə vˈɪdiO spɹˈɛd kwˈɪkli ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "An online user wrote, \"You give me a drop of water, I return a sea. You plant a single tree, I give back a spring.\"",
+   "key": "dae62a22",
+   "text": "An online user wrote, \"You give me a drop of water, I return a sea. You plant a single tree, I give back a spring.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/dae62a22.opus",
+   "ps": "ɐn ˌɑnlˈIn jˈuzəɹ ɹˈOt , “ jˌu ɡˈɪv mˌi ɐ dɹˈɑp ʌv wˈɔTəɹ , ˌI ɹətˈɜɹn ɐ sˈi . jˌu plˈænt ɐ sˈɪŋɡᵊl tɹˈi , ˌI ɡˈɪv bˈæk ɐ spɹˈɪŋ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "With people's help, they talked through a video call within 48 hours.",
+   "key": "5ae2e24b",
+   "text": "With people's help, they talked through a video call within 48 hours.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5ae2e24b.opus",
+   "ps": "wˌɪð pˈipᵊlz hˈɛlp , ðA tˈɔkt θɹu ɐ vˈɪdiO kˈɔl wɪðˈɪn fˈɔɹTi ˈAt ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Learning his small kindness created such great changes, Sakolsky felt greatly surprised and excited.",
+   "key": "33e989ee",
+   "text": "Learning his small kindness created such great changes, Sakolsky felt greatly surprised and excited.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/33e989ee.opus",
+   "ps": "lˈɜɹnɪŋ hɪz smˈɔl kˈIndnəs kɹiˈATᵻd sˈʌʧ ɡɹˈAt ʧˈAnʤᵻz , sækˈɑlski fˈɛlt ɡɹˈAtli səɹpɹˈIzd ænd ɪksˈITᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Sakolsky has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home.",
+   "key": "2bfe0ba5",
+   "text": "Sakolsky has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/2bfe0ba5.opus",
+   "ps": "sækˈɑlski hæz ˈɔlwˌAz lˈʌvd ʧˌInˈiz kˈʌlʧəɹ ænd kˈɛpt ʃˈɛɹɪŋ wˌʌt hi lˈɜɹnt ɪn ʧˈInə wɪð hɪz stˈudᵊnts ˈæftəɹ ɹᵻtˈɜɹnɪŋ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "He gladly accepted Yin's invitation and hoped to plant trees together in person.",
+   "key": "49782abb",
+   "text": "He gladly accepted Yin's invitation and hoped to plant trees together in person.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/49782abb.opus",
+   "ps": "hˌi ɡlˈædli æksˈɛptᵻd jˈinz ˌɪnvətˈAʃən ænd hˈOpt tə plˈænt tɹˈiz təɡˈɛðəɹ ɪn pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "This moving story attracts wide attention online.",
+   "key": "d232d464",
+   "text": "This moving story attracts wide attention online.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d232d464.opus",
+   "ps": "ðˌɪs mˈuvɪŋ stˈɔɹi ətɹˈækts wˈId ətˈɛnʧən ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "More international friends have joined the tree-planting activity to make the earth greener.",
+   "key": "f7c25956",
+   "text": "More international friends have joined the tree-planting activity to make the earth greener.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f7c25956.opus",
+   "ps": "mˈɔɹ ˌɪntəɹnˈæʃᵊnəl fɹˈɛndz hæv ʤˈYnd ðə tɹˌiplˈæntɪŋ æktˈɪvəTi tə mˌAk ði ˈɜɹθ ɡɹˈinəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The lasting friendship and joint efforts fully show that all humans share one common home, and that kindness will always take root and grow strong.",
+   "key": "1b67dffc",
+   "text": "The lasting friendship and joint efforts fully show that all humans share one common home, and that kindness will always take root and grow strong.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1b67dffc.opus",
+   "ps": "ðə lˈæstɪŋ fɹˈɛndʃˌɪp ænd ʤˈYnt ˈɛfəɹts fˈʊli ʃˈO ðæt ˈɔl hjˈumənz ʃˈɛɹ wˈʌn kˈɑmən hˈOm , ænd ðˈæt kˈIndnəs wɪl ˈɔlwˌAz tˈAk ɹˈut ænd ɡɹˈO stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Many English learners like to write long sentences in their compositions (作文).",
+   "key": "613e6dca",
+   "text": "Many English learners like to write long sentences in their compositions.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/613e6dca.opus",
+   "ps": "mˈɛni ˈɪŋɡlɪʃ lˈɜɹnəɹz lˈIk tə ɹˈIt lˈɔŋ sˈɛntᵊnsᵻz ɪn ðɛɹ kˌɑmpəzˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "They want to impress others by showing off their rich vocabulary and perfect grammar skills.",
+   "key": "0cf8d558",
+   "text": "They want to impress others by showing off their rich vocabulary and perfect grammar skills.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0cf8d558.opus",
+   "ps": "ðˌA wˈɑnt tʊ ɪmpɹˈɛs ˈʌðəɹz bI ʃˈOɪŋ ˈɔf ðɛɹ ɹˈɪʧ vOkˈæbjəlˌɛɹi ænd pˈɜɹfəkt ɡɹˈæməɹ skˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "But remember, \"wordy\" sentences, or sentences that are unnecessarily long, can stop readers from understanding their real meaning.",
+   "key": "8d8571cc",
+   "text": "But remember, \"wordy\" sentences, or sentences that are unnecessarily long, can stop readers from understanding their real meaning.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8d8571cc.opus",
+   "ps": "bˌʌt ɹəmˈɛmbəɹ , “ wˈɜɹdi ” sˈɛntᵊnsᵻz , ɔɹ sˈɛntᵊnsᵻz ðæt ɑɹ ˌʌnnˌɛsəsˈɛɹəli lˈɔŋ , kæn stˈɑp ɹˈidəɹz fɹʌm ˌʌndəɹstˈændɪŋ ðɛɹ ɹˈiᵊl mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+   "key": "5891d8d3",
+   "text": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5891d8d3.opus",
+   "ps": "ɪn ɐ wˌɛlɹˈɪtn sˈɛntᵊns , ˈɛvəɹi wˈɜɹd ʃˌʊd sˈɜɹv ɐ pˈɜɹpəs ænd bi ɪn ðə ɹˈIt plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Let's look at an example of a wordy sentence: \"There is currently a lively, ongoing debate (辩论) among many university teachers and other experts who study human nature, during which arguments are being presented about what it means that so many young people who live in our society today are so interested in stories about superheroes.\"",
+   "key": "fd4e24ed",
+   "text": "Let's look at an example of a wordy sentence: \"There is currently a lively, ongoing debate among many university teachers and other experts who study human nature, during which arguments are being presented about what it means that so many young people who live in our society today are so interested in stories about superheroes.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/fd4e24ed.opus",
+   "ps": "lˈɛts lˈʊk æt ɐn ɪɡzˈæmpəl ʌv ɐ wˈɜɹdi sˈɛntᵊns : “ ðˌɛɹ ɪz kˈɜɹəntli ɐ lˈIvli , ˈɔnɡˌOɪŋ dəbˈAt əmˈʌŋ mˈɛni jˌunəvˈɜɹsəTi tˈiʧəɹz ænd ˈʌðəɹ ˈɛkspˌɜɹts hˌu stˈʌdi hjˈumən nˈAʧəɹ , dˈʊɹɪŋ wˌɪʧ ˈɑɹɡjəmənts ɑɹ bˈiɪŋ pɹizˈɛntᵻd əbˈWt wˌʌt ɪt mˈinz ðæt sˌO mˈɛni jˈʌŋ pˈipᵊl hˌu lˈɪv ɪn ˌWəɹ səsˈIəTi tədˈA ɑɹ sˌO ˈɪntɹəstᵻd ɪn stˈɔɹiz əbˈWt sˈupəɹhˌɪɹOz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Can you easily understand this 46-word sentence?",
+   "key": "44833a8a",
+   "text": "Can you easily understand this 46-word sentence?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/44833a8a.opus",
+   "ps": "kˌæn ju ˈizᵊli ˌʌndəɹstˈænd ðɪs fˈɔɹTi sˈɪks wˈɜɹd sˈɛntᵊns ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Well, you're not alone if you can't.",
+   "key": "5587bc0b",
+   "text": "Well, you're not alone if you can't.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5587bc0b.opus",
+   "ps": "wˈɛl , jʊɹ nˌɑt əlˈOn ɪf ju kˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "In one interview, researchers found that only 25 percent of people could easily understand it.",
+   "key": "66cbca1a",
+   "text": "In one interview, researchers found that only 25 percent of people could easily understand it.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/66cbca1a.opus",
+   "ps": "ɪn wˈʌn ˈɪntəɹvjˌu , ɹəsˈɜɹʧəɹz fˈWnd ðæt ˈOnli twˈɛnti fˈIv pəɹsˈɛnt ʌv pˈipᵊl kʊd ˈizᵊli ˌʌndəɹstˈænd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Most readers felt confused after reading it once.",
+   "key": "7cc6513c",
+   "text": "Most readers felt confused after reading it once.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7cc6513c.opus",
+   "ps": "mˈOst ɹˈidəɹz fˈɛlt kənfjˈuzd ˈæftəɹ ɹˈidɪŋ ɪt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "What if we rewrite this sentence to be more direct?",
+   "key": "41f39fb0",
+   "text": "What if we rewrite this sentence to be more direct?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/41f39fb0.opus",
+   "ps": "wˌʌt ɪf wi ɹiɹˈIt ðɪs sˈɛntᵊns tə bi mˈɔɹ dəɹˈɛkt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Now, contrast the 46-word sentence with this much simpler one: \"University teachers are discussing why young people like superhero stories.\"",
+   "key": "01efdcfc",
+   "text": "Now, contrast the 46-word sentence with this much simpler one: \"University teachers are discussing why young people like superhero stories.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/01efdcfc.opus",
+   "ps": "nˈW , kəntɹˈæst ðə fˈɔɹTi sˈɪks wˈɜɹd sˈɛntᵊns wɪð ðɪs mˈʌʧ sˈɪmpᵊləɹ wˈʌn : “ jˌunəvˈɜɹsəTi tˈiʧəɹz ɑɹ dɪskˈʌsɪŋ wˌI jˈʌŋ pˈipᵊl lˈIk sˈupəɹhˌɪɹO stˈɔɹiz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "See? It is much easier to understand and it still expresses exactly the same main point.",
+   "key": "cca59e59",
+   "text": "See? It is much easier to understand and it still expresses exactly the same main point.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/cca59e59.opus",
+   "ps": "sˈi ? ˌɪt ɪz mˈʌʧ ˈiziəɹ tʊ ˌʌndəɹstˈænd ænd ɪt stˈɪl ɪkspɹˈɛsᵻz ɪɡzˈæktli ðə sˈAm mˈAn pˈYnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Here are three useful tips to help you avoid wordy sentences in your writing.",
+   "key": "d0da8f1a",
+   "text": "Here are three useful tips to help you avoid wordy sentences in your writing.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d0da8f1a.opus",
+   "ps": "hˈɪɹ ɑɹ θɹˈi jˈusfᵊl tˈɪps tə hˈɛlp ju əvˈYd wˈɜɹdi sˈɛntᵊnsᵻz ɪn jʊɹ ɹˈITɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Tip 1: Use active voice instead of passive voice (被动语态).",
+   "key": "5d1acc30",
+   "text": "Tip 1: Use active voice instead of passive voice.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5d1acc30.opus",
+   "ps": "tˈɪp wˈʌn : jˈuz ˈæktɪv vˈYs ɪnstˈɛd ʌv pˈæsɪv vˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "For example, say \"The family bought a new car.\" instead of \"A new car was bought by the family.\"",
+   "key": "2c334750",
+   "text": "For example, say \"The family bought a new car.\" instead of \"A new car was bought by the family.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/2c334750.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , sˈA “ ðə fˈæmᵊli bˈɔt ɐ nˈu kˈɑɹ . ” ɪnstˈɛd ʌv “ ɐ nˈu kˈɑɹ wʌz bˈɔt bI ðə fˈæmᵊli . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Tip 2: Avoid long, wordy phrases.",
+   "key": "18ab5116",
+   "text": "Tip 2: Avoid long, wordy phrases.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/18ab5116.opus",
+   "ps": "tˈɪp tˈu : əvˈYd lˈɔŋ , wˈɜɹdi fɹˈAzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Instead of using the four-word phrase \"as a matter of fact\", just use the short form \"in fact\".",
+   "key": "c5959a2f",
+   "text": "Instead of using the four-word phrase \"as a matter of fact\", just use the short form \"in fact\".",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c5959a2f.opus",
+   "ps": "ɪnstˈɛd ʌv jˈuzɪŋ ðə fˌɔɹwˈɜɹd fɹˈAz “ æz ɐ mˈæTəɹ ʌv fˈækt ” , ʤˈʌst jˈuz ðə ʃˈɔɹt fˈɔɹm “ ɪn fˈækt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Tip 3: Put short sentences together when possible.",
+   "key": "ff7a4853",
+   "text": "Tip 3: Put short sentences together when possible.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ff7a4853.opus",
+   "ps": "tˈɪp θɹˈi : pˌʊt ʃˈɔɹt sˈɛntᵊnsᵻz təɡˈɛðəɹ wˌɛn pˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "For example, instead of writing \"Ann likes the book, and her best friend Mary likes it too,\" say \"Both Ann and her best friend Mary like the book.\"",
+   "key": "5b86ae1f",
+   "text": "For example, instead of writing \"Ann likes the book, and her best friend Mary likes it too,\" say \"Both Ann and her best friend Mary like the book.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5b86ae1f.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪnstˈɛd ʌv ɹˈITɪŋ “ ˈæn lˈIks ðə bˈʊk , ænd hɜɹ bˈɛst fɹˈɛnd mˈɛɹi lˈIks ɪt tˈu , ” sˈA “ bˈOθ ˈæn ænd hɜɹ bˈɛst fɹˈɛnd mˈɛɹi lˈIk ðə bˈʊk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "By following these simple but helpful tips, you can make your writing clearer and more enjoyable for your readers.",
+   "key": "bc1ac694",
+   "text": "By following these simple but helpful tips, you can make your writing clearer and more enjoyable for your readers.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/bc1ac694.opus",
+   "ps": "bˌI fˈɑlOɪŋ ðiz sˈɪmpəl bˌʌt hˈɛlpfᵊl tˈɪps , ju kæn mˌAk jʊɹ ɹˈITɪŋ klˈɪɹəɹ ænd mˈɔɹ ɪnʤˈYəbᵊl fɔɹ jʊɹ ɹˈidəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "For many people around the world, the third Sunday in June is a day to honour their fathers.",
+   "key": "9d9a2dbd",
+   "text": "For many people around the world, the third Sunday in June is a day to honour their fathers.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9d9a2dbd.opus",
+   "ps": "fˌɔɹ mˈɛni pˈipᵊl əɹˈWnd ðə wˈɜɹld , ðə θˈɜɹd sˈʌndˌA ɪn ʤˈun ɪz ɐ dˈA tʊ ˈɑnəɹ ðɛɹ fˈɑðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It is Father's Day, a day to recognize the important role fathers play in the family.",
+   "key": "3dd06ec0",
+   "text": "It is Father's Day, a day to recognize the important role fathers play in the family.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3dd06ec0.opus",
+   "ps": "ˌɪt ɪz fˈɑðəɹz dˈA , ɐ dˈA tə ɹˈɛkəɡnˌIz ði ɪmpˈɔɹtᵊnt ɹˈOl fˈɑðəɹz plˈA ɪn ðə fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "People celebrate it in many different and interesting ways.",
+   "key": "862aaeda",
+   "text": "People celebrate it in many different and interesting ways.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/862aaeda.opus",
+   "ps": "pˈipᵊl sˈɛləbɹˌAt ɪt ɪn mˈɛni dˈɪfəɹənt ænd ˈɪntɹəstɪŋ wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "For example, some people give their fathers gifts, while others cook a special meal for them.",
+   "key": "38967a86",
+   "text": "For example, some people give their fathers gifts, while others cook a special meal for them.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/38967a86.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , sˌʌm pˈipᵊl ɡˈɪv ðɛɹ fˈɑðəɹz ɡˈɪfts , wˌIl ˈʌðəɹz kˈʊk ɐ spˈɛʃᵊl mˈil fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In recent years, more and more people have started to take Father's Day seriously.",
+   "key": "f5ba10b5",
+   "text": "In recent years, more and more people have started to take Father's Day seriously.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f5ba10b5.opus",
+   "ps": "ɪn ɹˈisᵊnt jˈɪɹz , mˈɔɹ ænd mˈɔɹ pˈipᵊl hæv stˈɑɹTᵻd tə tˈAk fˈɑðəɹz dˈA sˈɪɹiəsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Father is just as important to a child as mother is.",
+   "key": "08975ef2",
+   "text": "Father is just as important to a child as mother is.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/08975ef2.opus",
+   "ps": "fˈɑðəɹ ɪz ʤˈʌst æz ɪmpˈɔɹtᵊnt tə ɐ ʧˈIld æz mˈʌðəɹ ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Children depend on their fathers for their physical and emotional health.",
+   "key": "ef19a6bf",
+   "text": "Children depend on their fathers for their physical and emotional health.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ef19a6bf.opus",
+   "ps": "ʧˈɪldɹᵊn dəpˈɛnd ˌɔn ðɛɹ fˈɑðəɹz fɔɹ ðɛɹ fˈɪzəkᵊl ænd əmˈOʃᵊnəl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "What's more, fathers teach children important lessons and set good examples for them.",
+   "key": "fbc9ac3e",
+   "text": "What's more, fathers teach children important lessons and set good examples for them.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/fbc9ac3e.opus",
+   "ps": "wˌʌts mˈɔɹ , fˈɑðəɹz tˈiʧ ʧˈɪldɹᵊn ɪmpˈɔɹtᵊnt lˈɛsənz ænd sˈɛt ɡˈʊd ɪɡzˈæmpəlz fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Fathers' love and care can make a big difference to children's growth.",
+   "key": "d373d3c6",
+   "text": "Fathers' love and care can make a big difference to children's growth.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d373d3c6.opus",
+   "ps": "fˈɑðəɹz lˈʌv ænd kˈɛɹ kæn mˌAk ɐ bˈɪɡ dˈɪfəɹəns tə ʧˈɪldɹᵊnz ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Father is also a hero in his child's eyes.",
+   "key": "134b1720",
+   "text": "Father is also a hero in his child's eyes.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/134b1720.opus",
+   "ps": "fˈɑðəɹ ɪz ˈɔlsO ɐ hˈɪɹO ɪn hɪz ʧˈIldz ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "For daughters, father is the first man they look up to.",
+   "key": "f320613b",
+   "text": "For daughters, father is the first man they look up to.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f320613b.opus",
+   "ps": "fˌɔɹ dˈɔTəɹz , fˈɑðəɹ ɪz ðə fˈɜɹst mˈæn ðA lˈʊk ˌʌp tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "While for sons, father is an inspiring person and the strongest man in their lives.",
+   "key": "6233179e",
+   "text": "While for sons, father is an inspiring person and the strongest man in their lives.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/6233179e.opus",
+   "ps": "wˌIl fɔɹ sˈʌnz , fˈɑðəɹ ɪz ɐn ɪnspˈIəɹɪŋ pˈɜɹsᵊn ænd ðə stɹˈɔŋɡᵻst mˈæn ɪn ðɛɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In a word, fathers play an important part in shaping their children's lives.",
+   "key": "23a91507",
+   "text": "In a word, fathers play an important part in shaping their children's lives.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/23a91507.opus",
+   "ps": "ɪn ɐ wˈɜɹd , fˈɑðəɹz plˈA ɐn ɪmpˈɔɹtᵊnt pˈɑɹt ɪn ʃˈApɪŋ ðɛɹ ʧˈɪldɹᵊnz lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "A woman came up with the idea of Father's Day.",
+   "key": "1172d6e8",
+   "text": "A woman came up with the idea of Father's Day.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1172d6e8.opus",
+   "ps": "ɐ wˈʊmən kˈAm ˌʌp wɪð ði Idˈiə ʌv fˈɑðəɹz dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "She wanted a special day to honour her father, who raised six children alone after his wife died.",
+   "key": "d7e6eec8",
+   "text": "She wanted a special day to honour her father, who raised six children alone after his wife died.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d7e6eec8.opus",
+   "ps": "ʃˌi wˈɑntᵻd ɐ spˈɛʃᵊl dˈA tʊ ˈɑnəɹ hɜɹ fˈɑðəɹ , hˌu ɹˈAzd sˈɪks ʧˈɪldɹᵊn əlˈOn ˈæftəɹ hɪz wˈIf dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Life was quite hard for the poor family, but her father never gave up.",
+   "key": "1b2acaeb",
+   "text": "Life was quite hard for the poor family, but her father never gave up.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1b2acaeb.opus",
+   "ps": "lˈIf wʌz kwˈIt hˈɑɹd fɔɹ ðə pˈʊɹ fˈæmᵊli , bˌʌt hɜɹ fˈɑðəɹ nˈɛvəɹ ɡˈAv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "She understood how much her father had done for them.",
+   "key": "f5ca7094",
+   "text": "She understood how much her father had done for them.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f5ca7094.opus",
+   "ps": "ʃˌi ˌʌndəɹstˈʊd hˌW mˈʌʧ hɜɹ fˈɑðəɹ hæd dˈʌn fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "She believed that fathers should also be honoured for their hard work and love.",
+   "key": "c446c974",
+   "text": "She believed that fathers should also be honoured for their hard work and love.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c446c974.opus",
+   "ps": "ʃˌi bəlˈivd ðæt fˈɑðəɹz ʃˌʊd ˈɔlsO bi ˈɑnəɹd fɔɹ ðɛɹ hˈɑɹd wˈɜɹk ænd lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "The first Father's Day was celebrated in 1910.",
+   "key": "6c55ace0",
+   "text": "The first Father's Day was celebrated in 1910.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/6c55ace0.opus",
+   "ps": "ðə fˈɜɹst fˈɑðəɹz dˈA wʌz sˈɛləbɹˌATᵻd ɪn nˌIntˈin tˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Later, it became a national holiday in the United States.",
+   "key": "46b40745",
+   "text": "Later, it became a national holiday in the United States.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/46b40745.opus",
+   "ps": "lˈATəɹ , ɪt bəkˈAm ɐ nˈæʃənᵊl hˈɑlədˌA ɪn ðə junˈITᵻd stˈAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "People soon began to celebrate it in other countries, too.",
+   "key": "8b5ca644",
+   "text": "People soon began to celebrate it in other countries, too.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8b5ca644.opus",
+   "ps": "pˈipᵊl sˈun bəɡˈæn tə sˈɛləbɹˌAt ɪt ɪn ˈʌðəɹ kˈʌntɹiz , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Father's Day is more than a celebration.",
+   "key": "670b5cf8",
+   "text": "Father's Day is more than a celebration.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/670b5cf8.opus",
+   "ps": "fˈɑðəɹz dˈA ɪz mˈɔɹ ðən ɐ sˌɛləbɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It is a day to remember the love and hard work fathers give, and to think about the role they play in our lives.",
+   "key": "7dbc811d",
+   "text": "It is a day to remember the love and hard work fathers give, and to think about the role they play in our lives.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7dbc811d.opus",
+   "ps": "ˌɪt ɪz ɐ dˈA tə ɹəmˈɛmbəɹ ðə lˈʌv ænd hˈɑɹd wˈɜɹk fˈɑðəɹz ɡˈɪv , ænd tə θˈɪŋk əbˈWt ðə ɹˈOl ðA plˈA ɪn ˌWəɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "So it is important to show our love and thanks on that day.",
+   "key": "b776e0f2",
+   "text": "So it is important to show our love and thanks on that day.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/b776e0f2.opus",
+   "ps": "sˌO ɪt ɪz ɪmpˈɔɹtᵊnt tə ʃˈO ˌWəɹ lˈʌv ænd θˈæŋks ˌɔn ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "(Wang Tao and Sun Lin are talking about China's space technology after school.)",
+   "key": "02cf4adb",
+   "text": "(Wang Tao and Sun Lin are talking about China's space technology after school.).",
+   "file": "audio/s/jn-9-en-huaiyin-2026/02cf4adb.opus",
+   "ps": "( wˈɑŋ tˈW ænd swˈən lˈin ɑɹ tˈɔkɪŋ əbˈWt ʧˈInəz spˈAs tɛknˈɑləʤi ˈæftəɹ skˈul . ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: Hey, Sun Lin. What did you do last weekend?",
+   "key": "d4377f54",
+   "text": "Wang Tao: Hey, Sun Lin. What did you do last weekend?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d4377f54.opus",
+   "ps": "wˈɑŋ tˈW : hˈA , swˈən lˈin . wˌʌt dˈɪd ju dˈu lˈæst wˈikˌɛnd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: I visited the space museum. I've learned a lot about China's space technology there. It's developing so fast!",
+   "key": "f7c76c61",
+   "text": "Sun Lin: I visited the space museum. I've learned a lot about China's space technology there. It's developing so fast!",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f7c76c61.opus",
+   "ps": "swˈən lˈin : ˌI vˈɪzɪTᵻd ðə spˈAs mjuzˈiəm . ˌIv lˈɜɹnd ɐ lˈɑt əbˈWt ʧˈInəz spˈAs tɛknˈɑləʤi ðˈɛɹ . ˌɪts dəvˈɛləpɪŋ sˌO fˈæst !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: That's true. China has achieved a lot in space missions.",
+   "key": "665a2f0b",
+   "text": "Wang Tao: That's true. China has achieved a lot in space missions.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/665a2f0b.opus",
+   "ps": "wˈɑŋ tˈW : ðˈæts tɹˈu . ʧˈInə hæz əʧˈivd ɐ lˈɑt ɪn spˈAs mˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: Over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes.",
+   "key": "30994ed5",
+   "text": "Sun Lin: Over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/30994ed5.opus",
+   "ps": "swˈən lˈin : ˈOvəɹ ðə jˈɪɹz , ɹəsˈɜɹʧəɹz ænd ˈæstɹənˌɔts hæv wˈɜɹkt hˈɑɹd tʊ əʧˈiv wˌʌt wi hæv tədˈA . ðˌA ɑɹ ˌWəɹ hˈɪɹOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: I agree. And I feel proud of them and our country.",
+   "key": "0ce122dd",
+   "text": "Wang Tao: I agree. And I feel proud of them and our country.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0ce122dd.opus",
+   "ps": "wˈɑŋ tˈW : ˌI əɡɹˈi . ˌænd ˌI fˈil pɹˈWd ʌv ðˌɛm ænd ˌWəɹ kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: So do I. How many astronauts have been to space?",
+   "key": "cb61c4cd",
+   "text": "Sun Lin: So do I. How many astronauts have been to space?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/cb61c4cd.opus",
+   "ps": "swˈən lˈin : sˌO dˈu ˈI hˌW mˈɛni ˈæstɹənˌɔts hæv bɪn tə spˈAs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: I know over 30 Chinese astronauts have travelled to space.",
+   "key": "de19b310",
+   "text": "Wang Tao: I know over 30 Chinese astronauts have travelled to space.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/de19b310.opus",
+   "ps": "wˈɑŋ tˈW : ˌI nˈO ˈOvəɹ θˈɜɹTi ʧˌInˈiz ˈæstɹənˌɔts hæv tɹˈævəld tə spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: Who do you admire the most?",
+   "key": "3c70cba3",
+   "text": "Sun Lin: Who do you admire the most?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3c70cba3.opus",
+   "ps": "swˈən lˈin : hˌu dˈu ju ədmˈIəɹ ðə mˈOst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: I admire Liu Yang the most. She is the first Chinese woman to go into space. What about you?",
+   "key": "34eb8b06",
+   "text": "Wang Tao: I admire Liu Yang the most. She is the first Chinese woman to go into space. What about you?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/34eb8b06.opus",
+   "ps": "wˈɑŋ tˈW : ˌI ədmˈIəɹ ljˈO jˈɑŋ ðə mˈOst . ʃˌi ɪz ðə fˈɜɹst ʧˌInˈiz wˈʊmən tə ɡˌO ˈɪntu spˈAs . wˌʌt əbˈWt ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: Nie Haisheng is my favourite astronaut. He has been to space three times.",
+   "key": "3aa5237b",
+   "text": "Sun Lin: Nie Haisheng is my favourite astronaut. He has been to space three times.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3aa5237b.opus",
+   "ps": "swˈən lˈin : njˈɛ hˌIʃˈəŋ ɪz mI fˈAvəɹət ˈæstɹənˌɔt . hˌi hæz bɪn tə spˈAs θɹˈi tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Wang Tao: He is so great! Do you want to be an astronaut in the future?",
+   "key": "e7d38365",
+   "text": "Wang Tao: He is so great! Do you want to be an astronaut in the future?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e7d38365.opus",
+   "ps": "wˈɑŋ tˈW : hˌi ɪz sˌO ɡɹˈAt ! dˈu ju wˈɑnt tə bi ɐn ˈæstɹənˌɔt ɪn ðə fjˈuʧəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Sun Lin: Yes, I do. I know it's really hard, but if I work hard, nothing is impossible.",
+   "key": "98c11373",
+   "text": "Sun Lin: Yes, I do. I know it's really hard, but if I work hard, nothing is impossible.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/98c11373.opus",
+   "ps": "swˈən lˈin : jˈɛs , ˌI dˈu . ˌI nˈO ɪts ɹˈiᵊli hˈɑɹd , bˌʌt ɪf ˌI wˈɜɹk hˈɑɹd , nˈʌθɪŋ ɪz ɪmpˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was a mysterious shop called \"Time Bank\".",
+   "key": "209cf899",
+   "text": "There was a mysterious shop called \"Time Bank\".",
+   "file": "audio/s/jn-9-en-huaiyin-2026/209cf899.opus",
+   "ps": "ðˌɛɹ wʌz ɐ məstˈɪɹiəs ʃˈɑp kˈɔld “ tˈIm bˈæŋk ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The owner said that he could exchange something for time with customers.",
+   "key": "07d658d3",
+   "text": "The owner said that he could exchange something for time with customers.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/07d658d3.opus",
+   "ps": "ði ˈOnəɹ sˈɛd ðæt hi kʊd ɪksʧˈAnʤ sˈʌmθˌɪŋ fɔɹ tˈIm wɪð kˈʌstəməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One day, a young man named Tom walked into the shop, curious about the owner's business.",
+   "key": "3fac7a25",
+   "text": "One day, a young man named Tom walked into the shop, curious about the owner's business.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3fac7a25.opus",
+   "ps": "wˈʌn dˈA , ɐ jˈʌŋ mˈæn nˈAmd tˈɑm wˈɔkt ˈɪntu ðə ʃˈɑp , kjˈʊɹiəs əbˈWt ði ˈOnəɹz bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom asked, \"Can I exchange time for money?\"",
+   "key": "0eae700c",
+   "text": "Tom asked, \"Can I exchange time for money?\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0eae700c.opus",
+   "ps": "tˈɑm ˈæskt , “ kˌæn ˌI ɪksʧˈAnʤ tˈIm fɔɹ mˈʌni ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The owner smiled and answered, \"Certainly, but you must give me a period of your youth.\"",
+   "key": "5138ba6b",
+   "text": "The owner smiled and answered, \"Certainly, but you must give me a period of your youth.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5138ba6b.opus",
+   "ps": "ði ˈOnəɹ smˈIld ænd ˈænsəɹd , “ sˈɜɹtnli , bˌʌt ju mˈʌst ɡˈɪv mˌi ɐ pˈɪɹiəd ʌv jʊɹ jˈuθ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Without a second thought, Tom decided to exchange his lonely childhood—those days with no friends but only books—for money.",
+   "key": "23ff8a2e",
+   "text": "Without a second thought, Tom decided to exchange his lonely childhood, those days with no friends but only books, for money.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/23ff8a2e.opus",
+   "ps": "wɪðˈWt ɐ sˈɛkənd θˈɔt , tˈɑm dəsˈIdᵻd tʊ ɪksʧˈAnʤ hɪz lˈOnli ʧˈIldhˌʊd , ðOz dˈAz wɪð nˈO fɹˈɛndz bˌʌt ˈOnli bˈʊks , fɔɹ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After making the deal with the owner, Tom got much money.",
+   "key": "cd6b3312",
+   "text": "After making the deal with the owner, Tom got much money.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/cd6b3312.opus",
+   "ps": "ˈæftəɹ mˈAkɪŋ ðə dˈil wɪð ði ˈOnəɹ , tˈɑm ɡɑt mˈʌʧ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Years went by, his career was more successful than before, but his life started to be filled with strange emptiness.",
+   "key": "b6eda262",
+   "text": "Years went by, his career was more successful than before, but his life started to be filled with strange emptiness.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/b6eda262.opus",
+   "ps": "jˈɪɹz wˈɛnt bˈI , hɪz kəɹˈɪɹ wʌz mˈɔɹ səksˈɛsfᵊl ðən bəfˈɔɹ , bˌʌt hɪz lˈIf stˈɑɹTᵻd tə bi fˈɪld wɪð stɹˈAnʤ ˈɛmptinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared, even his own image in the photos was unclear.",
+   "key": "e72c0e1c",
+   "text": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared, even his own image in the photos was unclear.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e72c0e1c.opus",
+   "ps": "ˌɔn ɐ kwˈIət nˈIt , æz hi lˈʊkt θɹu ɐn ˈOld fˈOTO ˈælbəm , hi ɹˈiəlˌIzd ˈɔl mˈɛməɹiz əbˈWt hɪz ʧˈIldhˌʊd hæd dˌɪsəpˈɪɹd , ˈivən hɪz ˈOn ˈɪmɪʤ ɪn ðə fˈOTOz wʌz ˌʌnklˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, he understood the childhood he spent alone was such valuable time for him to learn to be independent and strong.",
+   "key": "903ae6db",
+   "text": "Suddenly, he understood the childhood he spent alone was such valuable time for him to learn to be independent and strong.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/903ae6db.opus",
+   "ps": "sˈʌdᵊnli , hi ˌʌndəɹstˈʊd ðə ʧˈIldhˌʊd hi spˈɛnt əlˈOn wʌz sˈʌʧ vˈæljəwəbᵊl tˈIm fɔɹ hˌɪm tə lˈɜɹn tə bi ˌɪndəpˈɛndənt ænd stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Scared, Tom rushed back to the \"Time Bank\" and asked the owner to stop the deal.",
+   "key": "0a10d033",
+   "text": "Scared, Tom rushed back to the \"Time Bank\" and asked the owner to stop the deal.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0a10d033.opus",
+   "ps": "skˈɛɹd , tˈɑm ɹˈʌʃt bˈæk tə ðə “ tˈIm bˈæŋk ” ænd ˈæskt ði ˈOnəɹ tə stˈɑp ðə dˈil ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The owner said, \"I can return your time, but you must give up everything you have now.\"",
+   "key": "ec47e8d8",
+   "text": "The owner said, \"I can return your time, but you must give up everything you have now.\"",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ec47e8d8.opus",
+   "ps": "ði ˈOnəɹ sˈɛd , “ ˌI kæn ɹətˈɜɹn jʊɹ tˈIm , bˌʌt ju mˈʌst ɡˈɪv ˌʌp ˈɛvəɹiθˌɪŋ ju hæv nˈW . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He agreed without thinking twice.",
+   "key": "0916d3d4",
+   "text": "He agreed without thinking twice.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0916d3d4.opus",
+   "ps": "hˌi əɡɹˈid wɪðˈWt θˈɪŋkɪŋ twˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although he lost all his money and the achievements of years of hard work, he didn't regret.",
+   "key": "f3493cc5",
+   "text": "Although he lost all his money and the achievements of years of hard work, he didn't regret.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f3493cc5.opus",
+   "ps": "ɔlðˈO hi lˈɔst ˈɔl hɪz mˈʌni ænd ði əʧˈivmᵊnts ʌv jˈɪɹz ʌv hˈɑɹd wˈɜɹk , hi dˈɪdᵊnt ɹəɡɹˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then something unexpected happened.",
+   "key": "288629e4",
+   "text": "Then something unexpected happened.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/288629e4.opus",
+   "ps": "ðˈɛn sˈʌmθˌɪŋ ˌʌnəkspˈɛktᵻd hˈæpənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He could recall his childhood clearly.",
+   "key": "72f779d8",
+   "text": "He could recall his childhood clearly.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/72f779d8.opus",
+   "ps": "hˌi kʊd ɹəkˈɔl hɪz ʧˈIldhˌʊd klˈɪɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At that moment, he felt a sense of peace.",
+   "key": "952303eb",
+   "text": "At that moment, he felt a sense of peace.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/952303eb.opus",
+   "ps": "ˌæt ðˈæt mˈOmᵊnt , hi fˈɛlt ɐ sˈɛns ʌv pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The most valuable things in life aren't material wealth, but the time we spend and the memories we keep.",
+   "key": "78eecbe1",
+   "text": "The most valuable things in life aren't material wealth, but the time we spend and the memories we keep.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/78eecbe1.opus",
+   "ps": "ðə mˈOst vˈæljəwəbᵊl θˈɪŋz ɪn lˈIf ˌɑɹnt mətˈɪɹiəl wˈɛlθ , bˌʌt ðə tˈIm wi spˈɛnd ænd ðə mˈɛməɹiz wi kˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Never trade our precious time for short-term wealth.",
+   "key": "eda7559d",
+   "text": "Never trade our precious time for short-term wealth.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/eda7559d.opus",
+   "ps": "nˈɛvəɹ tɹˈAd ˌWəɹ pɹˈɛʃəs tˈIm fɔɹ ʃˈɔɹttˌɜɹm wˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Wang Xingxing, a young man from Zhejiang, is known for his work in robotics.",
+   "key": "adc81098",
+   "text": "Wang Xingxing, a young man from Zhejiang, is known for his work in robotics.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/adc81098.opus",
+   "ps": "wˈɑŋ ʃˌiŋʃˈiŋ , ɐ jˈʌŋ mˈæn fɹʌm ʤˌʌʤiˈɑŋ , ɪz nˈOn fɔɹ hɪz wˈɜɹk ɪn ɹObˈɑTɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "He was born in a poor family in Yuyao.",
+   "key": "8a95fbc6",
+   "text": "He was born in a poor family in Yuyao.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8a95fbc6.opus",
+   "ps": "hˌi wʌz bˈɔɹn ɪn ɐ pˈʊɹ fˈæmᵊli ɪn jˌujˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Although his family was not rich, he still had a big dream.",
+   "key": "d110887b",
+   "text": "Although his family was not rich, he still had a big dream.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d110887b.opus",
+   "ps": "ɔlðˈO hɪz fˈæmᵊli wʌz nˌɑt ɹˈɪʧ , hi stˈɪl hæd ɐ bˈɪɡ dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "When he was a middle school student, he greatly amazed his teachers by using old things at home to build model cars and ships.",
+   "key": "df25e556",
+   "text": "When he was a middle school student, he greatly amazed his teachers by using old things at home to build model cars and ships.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/df25e556.opus",
+   "ps": "wˌɛn hi wʌz ɐ mˈɪdᵊl skˈul stˈudᵊnt , hi ɡɹˈAtli əmˈAzd hɪz tˈiʧəɹz bI jˈuzɪŋ ˈOld θˈɪŋz æt hˈOm tə bˈɪld mˈɑdᵊl kˈɑɹz ænd ʃˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "He studied at Zhejiang Sci-Tech University, where he showed the qualities of a great scientist.",
+   "key": "a366c04e",
+   "text": "He studied at Zhejiang Sci-Tech University, where he showed the qualities of a great scientist.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a366c04e.opus",
+   "ps": "hˌi stˈʌdid æt ʤˌʌʤiˈɑŋ sˈItˈɛk jˌunəvˈɜɹsəTi , wˌɛɹ hi ʃˈOd ðə kwˈɑləTiz ʌv ɐ ɡɹˈAt sˈIəntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "In 2015, while studying for a master's degree (学位) at Shanghai University, he created the XDog and won a prize for it.",
+   "key": "d8cdb68f",
+   "text": "In 2015, while studying for a master's degree at Shanghai University, he created the XDog and won a prize for it.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d8cdb68f.opus",
+   "ps": "ɪn twˈɛnti fˌɪftˈin , wˌIl stˈʌdiɪŋ fɔɹ ɐ mˈæstəɹz dəɡɹˈi æt ʃæŋhˈI jˌunəvˈɜɹsəTi , hi kɹiˈATᵻd ði ˈɛksdˌɔɡ ænd wˈʌn ɐ pɹˈIz fɔɹ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "His inventions are changing many people's lives.",
+   "key": "c4a94906",
+   "text": "His inventions are changing many people's lives.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c4a94906.opus",
+   "ps": "hˌɪz ɪnvˈɛnʃənz ɑɹ ʧˈAnʤɪŋ mˈɛni pˈipᵊlz lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "In 2016, Wang founded the Unitree Robotics Company.",
+   "key": "4ce68074",
+   "text": "In 2016, Wang founded the Unitree Robotics Company.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/4ce68074.opus",
+   "ps": "ɪn twˈɛnti sˌɪkstˈin , wˈɑŋ fˈWndᵻd ðə jˈunɪtɹˌi ɹObˈɑTɪks kˈʌmpᵊni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "The company soon became famous.",
+   "key": "35c30670",
+   "text": "The company soon became famous.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/35c30670.opus",
+   "ps": "ðə kˈʌmpᵊni sˈun bəkˈAm fˈAməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "It won many prizes for making four-legged robots.",
+   "key": "3d70424a",
+   "text": "It won many prizes for making four-legged robots.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/3d70424a.opus",
+   "ps": "ˌɪt wˈʌn mˈɛni pɹˈIzᵻz fɔɹ mˈAkɪŋ fˌɔɹlˈɛɡɪd ɹˈObˌɑts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "In 2021, its robot \"Benben\" appeared on the Spring Festival Gala (春晚), and a G1 robot also showed up at the Beijing Winter Olympics in 2022.",
+   "key": "7cd6e5a2",
+   "text": "In 2021, its robot \"Benben\" appeared on the Spring Festival Gala, and a G1 robot also showed up at the Beijing Winter Olympics in 2022.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7cd6e5a2.opus",
+   "ps": "ɪn twˈɛnti twˈɛnti wˈʌn , ɪts ɹˈObˌɑt “ bˌənbˈən ” əpˈɪɹd ˌɔn ðə spɹˈɪŋ fˈɛstəvᵊl ɡˈAlə , ænd ɐ ʤˈi wˈʌn ɹˈObˌɑt ˈɔlsO ʃˈOd ˌʌp æt ðə bˌAʤˈɪŋ wˈɪntəɹ əlˈɪmpɪks ɪn twˈɛnti twˈɛnti tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Wang believes that young people can achieve their dreams if they never give up.",
+   "key": "0d33891d",
+   "text": "Wang believes that young people can achieve their dreams if they never give up.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0d33891d.opus",
+   "ps": "wˈɑŋ bəlˈivz ðæt jˈʌŋ pˈipᵊl kæn əʧˈiv ðɛɹ dɹˈimz ɪf ðA nˈɛvəɹ ɡˈɪv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "It is of great importance that young people should think carefully to learn from him as looking back on his hard experiences.",
+   "key": "aa64487c",
+   "text": "It is of great importance that young people should think carefully to learn from him as looking back on his hard experiences.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/aa64487c.opus",
+   "ps": "ˌɪt ɪz ʌv ɡɹˈAt ɪmpˈɔɹtᵊns ðæt jˈʌŋ pˈipᵊl ʃˌʊd θˈɪŋk kˈɛɹfᵊli tə lˈɜɹn fɹʌm hˌɪm æz lˈʊkɪŋ bˈæk ˌɔn hɪz hˈɑɹd ɪkspˈɪɹiənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "In December 2024, his company made a video to show what the new robot dog B2-W could do.",
+   "key": "1a3093be",
+   "text": "In December 2024, his company made a video to show what the new robot dog B2-W could do.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1a3093be.opus",
+   "ps": "ɪn disˈɛmbəɹ twˈɛnti twˈɛnti fˈɔɹ , hɪz kˈʌmpᵊni mˌAd ɐ vˈɪdiO tə ʃˈO wˌʌt ðə nˈu ɹˈObˌɑt dˈɔɡ bˈi tˈu dˈʌbᵊlju kʊd dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Many famous people shared this video on social media.",
+   "key": "27d5673c",
+   "text": "Many famous people shared this video on social media.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/27d5673c.opus",
+   "ps": "mˈɛni fˈAməs pˈipᵊl ʃˈɛɹd ðɪs vˈɪdiO ˌɔn sˈOʃᵊl mˈidiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "As a result, more people started to know about the robot dog and the company.",
+   "key": "55a6f1d1",
+   "text": "As a result, more people started to know about the robot dog and the company.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/55a6f1d1.opus",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , mˈɔɹ pˈipᵊl stˈɑɹTᵻd tə nˈO əbˈWt ðə ɹˈObˌɑt dˈɔɡ ænd ðə kˈʌmpᵊni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Over the past few years, Wang's company has made great progress.",
+   "key": "8e0c4b25",
+   "text": "Over the past few years, Wang's company has made great progress.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8e0c4b25.opus",
+   "ps": "ˈOvəɹ ðə pˈæst fjˈu jˈɪɹz , wˈɑŋz kˈʌmpᵊni hæz mˌAd ɡɹˈAt pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Today, he is an idol to many people, and we are looking forward to seeing him climbing over a higher mountain.",
+   "key": "02a251ba",
+   "text": "Today, he is an idol to many people, and we are looking forward to seeing him climbing over a higher mountain.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/02a251ba.opus",
+   "ps": "tədˈA , hi ɪz ɐn ˈIdᵊl tə mˈɛni pˈipᵊl , ænd wi ɑɹ lˈʊkɪŋ fˈɔɹwəɹd tə sˈiɪŋ hˌɪm klˈImɪŋ ˈOvəɹ ɐ hˈIəɹ mˈWntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+   "key": "8fc1ecca",
+   "text": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8fc1ecca.opus",
+   "ps": "sˈɪns ˌI ˈɛntəɹd ɡɹˈAd nˈIn , mI ˈæTətˌud tˈɔɹdz lˈɜɹnɪŋ hæz ʧˈAnʤd ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I used to study only because my parents and teachers asked me to.",
+   "key": "7b60e329",
+   "text": "I used to study only because my parents and teachers asked me to.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7b60e329.opus",
+   "ps": "ˌI jˈust tə stˈʌdi ˈOnli bəkˈʌz mI pˈɛɹᵊnts ænd tˈiʧəɹz ˈæskt mˌi tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+   "key": "103dbee2",
+   "text": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/103dbee2.opus",
+   "ps": "nˈW ˌI ɹˈiəlˌIz ðæt lˈɜɹnɪŋ ɪz mI ˈOn ɹəspˌɑnsəbˈɪləTi , sˌO ˌI stˈʌdi ˈæktəvli ænd fˈAs dˈɪfəkəltiz bɹˈAvli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I have also formed some good habits.",
+   "key": "0c494eb2",
+   "text": "I have also formed some good habits.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0c494eb2.opus",
+   "ps": "ˌI hæv ˈɔlsO fˈɔɹmd sˌʌm ɡˈʊd hˈæbəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, I preview lessons before class and take careful notes in class.",
+   "key": "9bdbf182",
+   "text": "First, I preview lessons before class and take careful notes in class.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9bdbf182.opus",
+   "ps": "fˈɜɹst , ˌI pɹˈivjˌu lˈɛsənz bəfˈɔɹ klˈæs ænd tˈAk kˈɛɹfᵊl nˈOts ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, I keep a mistake notebook, which I review every weekend.",
+   "key": "4f9cce33",
+   "text": "Second, I keep a mistake notebook, which I review every weekend.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/4f9cce33.opus",
+   "ps": "sˈɛkənd , ˌI kˈip ɐ məstˈAk nˈOtbˌʊk , wˌɪʧ ˌI ɹəvjˈu ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Besides, I often discuss hard problems with my classmates.",
+   "key": "f6fa81f8",
+   "text": "Besides, I often discuss hard problems with my classmates.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f6fa81f8.opus",
+   "ps": "bəsˈIdz , ˌI ˈɔfᵊn dəskˈʌs hˈɑɹd pɹˈɑbləmz wɪð mI klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let's take charge of our own learning and become active learners!",
+   "key": "2259549b",
+   "text": "Let's take charge of our own learning and become active learners!",
+   "file": "audio/s/jn-9-en-huaiyin-2026/2259549b.opus",
+   "ps": "lˈɛts tˈAk ʧˈɑɹʤ ʌv ˌWəɹ ˈOn lˈɜɹnɪŋ ænd bəkˈʌm ˈæktɪv lˈɜɹnəɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "The more actively we learn, the more progress we will make.",
+   "key": "75f15f8f",
+   "text": "The more actively we learn, the more progress we will make.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/75f15f8f.opus",
+   "ps": "ðə mˈɔɹ ˈæktəvli wi lˈɜɹn , ðə mˈɔɹ pɹˈɑɡɹəs wi wɪl mˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The owner always says hello to his customers with a smile.",
+   "key": "aafe9703",
+   "text": "The owner always says hello to his customers with a smile.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/aafe9703.opus",
+   "ps": "ði ˈOnəɹ ˈɔlwˌAz sˈɛz həlˈO tə hɪz kˈʌstəməɹz wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students come to this small shop after school.",
+   "key": "8a60d4c2",
+   "text": "Many students come to this small shop after school.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8a60d4c2.opus",
+   "ps": "mˈɛni stˈudᵊnts kˈʌm tə ðɪs smˈɔl ʃˈɑp ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Two reporters asked the owner about his strange business.",
+   "key": "b43feb22",
+   "text": "Two reporters asked the owner about his strange business.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/b43feb22.opus",
+   "ps": "tˈu ɹəpˈɔɹTəɹz ˈæskt ði ˈOnəɹ əbˈWt hɪz stɹˈAnʤ bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The scientists are studying how our memory works.",
+   "key": "73d54b51",
+   "text": "The scientists are studying how our memory works.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/73d54b51.opus",
+   "ps": "ðə sˈIəntɪsts ɑɹ stˈʌdiɪŋ hˌW ˌWəɹ mˈɛməɹi wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father looked serious when we talked about money.",
+   "key": "1eb17ef5",
+   "text": "My father looked serious when we talked about money.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1eb17ef5.opus",
+   "ps": "mˌI fˈɑðəɹ lˈʊkt sˈɪɹiəs wˌɛn wi tˈɔkt əbˈWt mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather is still active in many local clubs.",
+   "key": "91762717",
+   "text": "My grandfather is still active in many local clubs.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/91762717.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ ɪz stˈɪl ˈæktɪv ɪn mˈɛni lˈOkəl klˈʌbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Little children are always curious about the world around them.",
+   "key": "14681394",
+   "text": "Little children are always curious about the world around them.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/14681394.opus",
+   "ps": "lˈɪTᵊl ʧˈɪldɹᵊn ɑɹ ˈɔlwˌAz kjˈʊɹiəs əbˈWt ðə wˈɜɹld əɹˈWnd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old clock in the window looked very attractive.",
+   "key": "f7146cec",
+   "text": "The old clock in the window looked very attractive.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/f7146cec.opus",
+   "ps": "ði ˈOld klˈɑk ɪn ðə wˈɪndO lˈʊkt vˈɛɹi ətɹˈæktɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She spent her youth in a small village by the sea.",
+   "key": "df31d1d1",
+   "text": "She spent her youth in a small village by the sea.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/df31d1d1.opus",
+   "ps": "ʃˌi spˈɛnt hɜɹ jˈuθ ɪn ɐ smˈɔl vˈɪlɪʤ bI ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He started his own business at the age of thirty.",
+   "key": "9bf182f7",
+   "text": "He started his own business at the age of thirty.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9bf182f7.opus",
+   "ps": "hˌi stˈɑɹTᵻd hɪz ˈOn bˈɪznəs æt ði ˈAʤ ʌv θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Music helps me relax after a day of hard study.",
+   "key": "8e4b990a",
+   "text": "Music helps me relax after a day of hard study.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8e4b990a.opus",
+   "ps": "mjˈuzɪk hˈɛlps mˌi ɹəlˈæks ˈæftəɹ ɐ dˈA ʌv hˈɑɹd stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You need to work hard now for a better future.",
+   "key": "bdd54840",
+   "text": "You need to work hard now for a better future.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/bdd54840.opus",
+   "ps": "jˌu nˈid tə wˈɜɹk hˈɑɹd nˈW fɔɹ ɐ bˈɛTəɹ fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The brave girl jumped into the river to save the dog.",
+   "key": "9c19d47b",
+   "text": "The brave girl jumped into the river to save the dog.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9c19d47b.opus",
+   "ps": "ðə bɹˈAv ɡˈɜɹl ʤˈʌmpt ˈɪntu ðə ɹˈɪvəɹ tə sˈAv ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The lonely boy often talked to his toys at night.",
+   "key": "353be065",
+   "text": "The lonely boy often talked to his toys at night.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/353be065.opus",
+   "ps": "ðə lˈOnli bˈY ˈɔfᵊn tˈɔkt tə hɪz tˈYz æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She feels free when she rides her bike by the lake.",
+   "key": "e3755c12",
+   "text": "She feels free when she rides her bike by the lake.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e3755c12.opus",
+   "ps": "ʃˌi fˈilz fɹˈi wˌɛn ʃi ɹˈIdz hɜɹ bˈIk bI ðə lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They had a rough winter without enough food or wood.",
+   "key": "0855b9f3",
+   "text": "They had a rough winter without enough food or wood.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0855b9f3.opus",
+   "ps": "ðˌA hæd ɐ ɹˈʌf wˈɪntəɹ wɪðˈWt ɪnˈʌf fˈud ɔɹ wˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This song was very popular when my parents were young.",
+   "key": "c87c300e",
+   "text": "This song was very popular when my parents were young.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c87c300e.opus",
+   "ps": "ðˌɪs sˈɔŋ wʌz vˈɛɹi pˈɑpjələɹ wˌɛn mI pˈɛɹᵊnts wɜɹ jˈʌŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The doctor was hopeful about the old man's health.",
+   "key": "794ce632",
+   "text": "The doctor was hopeful about the old man's health.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/794ce632.opus",
+   "ps": "ðə dˈɑktəɹ wʌz hˈOpfᵊl əbˈWt ði ˈOld mˈænz hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Your advice was really helpful when I changed jobs last year.",
+   "key": "11163166",
+   "text": "Your advice was really helpful when I changed jobs last year.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/11163166.opus",
+   "ps": "jˌʊɹ ədvˈIs wʌz ɹˈiᵊli hˈɛlpfᵊl wˌɛn ˌI ʧˈAnʤd ʤˈɑbz lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He became a successful writer after years of hard work.",
+   "key": "49e5896c",
+   "text": "He became a successful writer after years of hard work.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/49e5896c.opus",
+   "ps": "hˌi bəkˈAm ɐ səksˈɛsfᵊl ɹˈITəɹ ˈæftəɹ jˈɪɹz ʌv hˈɑɹd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little cat was in danger on the busy road.",
+   "key": "43299c08",
+   "text": "The little cat was in danger on the busy road.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/43299c08.opus",
+   "ps": "ðə lˈɪTᵊl kˈæt wʌz ɪn dˈAnʤəɹ ˌɔn ðə bˈɪzi ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Money could not fill the emptiness in his heart.",
+   "key": "a5a66f06",
+   "text": "Money could not fill the emptiness in his heart.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a5a66f06.opus",
+   "ps": "mˈʌni kʊd nˌɑt fˈɪl ði ˈɛmptinəs ɪn hɪz hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To my surprise, the old shop was still open at midnight.",
+   "key": "0dcefadb",
+   "text": "To my surprise, the old shop was still open at midnight.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0dcefadb.opus",
+   "ps": "tə mI səɹpɹˈIz , ði ˈOld ʃˈɑp wʌz stˈɪl ˈOpᵊn æt mˈɪdnˌIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His face turned red with shame after he told a lie.",
+   "key": "440b7646",
+   "text": "His face turned red with shame after he told a lie.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/440b7646.opus",
+   "ps": "hˌɪz fˈAs tˈɜɹnd ɹˈɛd wɪð ʃˈAm ˈæftəɹ hi tˈOld ɐ lˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She cut up some old newspapers to make paper flowers.",
+   "key": "e58c9700",
+   "text": "She cut up some old newspapers to make paper flowers.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e58c9700.opus",
+   "ps": "ʃˌi kˈʌt ˌʌp sˌʌm ˈOld nˈuzpˌApəɹz tə mˌAk pˈApəɹ flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Both of the boys took after their grandfather in looks.",
+   "key": "8e995f97",
+   "text": "Both of the boys took after their grandfather in looks.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8e995f97.opus",
+   "ps": "bˈOθ ʌv ðə bˈYz tˈʊk ˈæftəɹ ðɛɹ ɡɹˈændfˌɑðəɹ ɪn lˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She dropped out of the race because her foot hurt.",
+   "key": "258afb34",
+   "text": "She dropped out of the race because her foot hurt.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/258afb34.opus",
+   "ps": "ʃˌi dɹˈɑpt ˈWt ʌv ðə ɹˈAs bəkˈʌz hɜɹ fˈʊt hˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I looked through my old diaries on a rainy afternoon.",
+   "key": "0f0a4b9e",
+   "text": "I looked through my old diaries on a rainy afternoon.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0f0a4b9e.opus",
+   "ps": "ˌI lˈʊkt θɹu mI ˈOld dˈIəɹiz ˌɔn ɐ ɹˈAni ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Normally, the shop closes at six in the evening.",
+   "key": "47260d00",
+   "text": "Normally, the shop closes at six in the evening.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/47260d00.opus",
+   "ps": "nˈɔɹməli , ðə ʃˈɑp klˈOzᵻz æt sˈɪks ɪn ði ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Recently, I have found some old photos at home.",
+   "key": "e2212a6a",
+   "text": "Recently, I have found some old photos at home.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e2212a6a.opus",
+   "ps": "ɹˈisᵊntli , ˌI hæv fˈWnd sˌʌm ˈOld fˈOTOz æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, the lights went out and everyone stopped talking.",
+   "key": "75dc8644",
+   "text": "Suddenly, the lights went out and everyone stopped talking.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/75dc8644.opus",
+   "ps": "sˈʌdᵊnli , ðə lˈIts wˈɛnt ˈWt ænd ˈɛvɹiwən stˈɑpt tˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Secretly, she saved some money for her mother's birthday gift.",
+   "key": "2c3a55df",
+   "text": "Secretly, she saved some money for her mother's birthday gift.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/2c3a55df.opus",
+   "ps": "sˈikɹətli , ʃi sˈAvd sˌʌm mˈʌni fɔɹ hɜɹ mˈʌðəɹz bˈɜɹθdˌA ɡˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is convenient to take a bus to the old town.",
+   "key": "1468bf0d",
+   "text": "It is convenient to take a bus to the old town.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1468bf0d.opus",
+   "ps": "ˌɪt ɪz kənvˈinjənt tə tˈAk ɐ bˈʌs tə ði ˈOld tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Living away from home made her more independent.",
+   "key": "5c10d03a",
+   "text": "Living away from home made her more independent.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5c10d03a.opus",
+   "ps": "lˈɪvɪŋ əwˈA fɹʌm hˈOm mˌAd hɜɹ mˈɔɹ ˌɪndəpˈɛndənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is necessary to write down how you use your money.",
+   "key": "1f21b520",
+   "text": "It is necessary to write down how you use your money.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1f21b520.opus",
+   "ps": "ˌɪt ɪz nˈɛsəsˌɛɹi tə ɹˈIt dˌWn hˌW ju jˈuz jʊɹ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He proudly showed us his completed model ship.",
+   "key": "beca044b",
+   "text": "He proudly showed us his completed model ship.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/beca044b.opus",
+   "ps": "hˌi pɹˈWdli ʃˈOd ˌʌs hɪz kəmplˈiTᵻd mˈɑdᵊl ʃˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We made a plan for the weekend at breakfast.",
+   "key": "291151ef",
+   "text": "We made a plan for the weekend at breakfast.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/291151ef.opus",
+   "ps": "wˌi mˌAd ɐ plˈæn fɔɹ ðə wˈikˌɛnd æt bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This is the best way to remember new words.",
+   "key": "c4dcda38",
+   "text": "This is the best way to remember new words.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c4dcda38.opus",
+   "ps": "ðˌɪs ɪz ðə bˈɛst wˈA tə ɹəmˈɛmbəɹ nˈu wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He kept his promise and came home before dark.",
+   "key": "ad512654",
+   "text": "He kept his promise and came home before dark.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ad512654.opus",
+   "ps": "hˌi kˈɛpt hɪz pɹˈɑməs ænd kˈAm hˈOm bəfˈɔɹ dˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two men shook hands after they made the deal.",
+   "key": "55281064",
+   "text": "The two men shook hands after they made the deal.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/55281064.opus",
+   "ps": "ðə tˈu mˈɛn ʃˈʊk hˈændz ˈæftəɹ ðA mˌAd ðə dˈil ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, money cannot buy back the time we lost.",
+   "key": "9c2131e5",
+   "text": "However, money cannot buy back the time we lost.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/9c2131e5.opus",
+   "ps": "hWˈɛvəɹ , mˈʌni kənˈɑt bˈI bˈæk ðə tˈIm wi lˈɔst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Unless you leave now, you will miss the last bus.",
+   "key": "33343dc5",
+   "text": "Unless you leave now, you will miss the last bus.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/33343dc5.opus",
+   "ps": "ənlˈɛs ju lˈiv nˈW , ju wɪl mˈɪs ðə lˈæst bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Until she came home, nobody touched the birthday cake.",
+   "key": "7775b629",
+   "text": "Until she came home, nobody touched the birthday cake.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7775b629.opus",
+   "ps": "ˌʌntˈɪl ʃi kˈAm hˈOm , nˈObˌɑdi tˈʌʧt ðə bˈɜɹθdˌA kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although he was poor, he often helped his neighbours.",
+   "key": "01e1d57e",
+   "text": "Although he was poor, he often helped his neighbours.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/01e1d57e.opus",
+   "ps": "ɔlðˈO hi wʌz pˈʊɹ , hi ˈɔfᵊn hˈɛlpt hɪz nˈAbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can still recall my first day at school.",
+   "key": "d7136bcc",
+   "text": "I can still recall my first day at school.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d7136bcc.opus",
+   "ps": "ˌI kæn stˈɪl ɹəkˈɔl mI fˈɜɹst dˈA æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You may discover something new in this old town.",
+   "key": "e1305394",
+   "text": "You may discover something new in this old town.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e1305394.opus",
+   "ps": "jˌu mˈA dəskˈʌvəɹ sˈʌmθˌɪŋ nˈu ɪn ðɪs ˈOld tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can create our own future with hard work.",
+   "key": "5511a056",
+   "text": "We can create our own future with hard work.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5511a056.opus",
+   "ps": "wˌi kæn kɹiˈAt ˌWəɹ ˈOn fjˈuʧəɹ wɪð hˈɑɹd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You should accept his help and say thank you.",
+   "key": "e3e99249",
+   "text": "You should accept his help and say thank you.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e3e99249.opus",
+   "ps": "jˌu ʃˌʊd æksˈɛpt hɪz hˈɛlp ænd sˈA θˈæŋk ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She looked at her finished picture with pride.",
+   "key": "49472b1f",
+   "text": "She looked at her finished picture with pride.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/49472b1f.opus",
+   "ps": "ʃˌi lˈʊkt æt hɜɹ fˈɪnəʃt pˈɪkʧəɹ wɪð pɹˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A walk by the lake always brings me peace.",
+   "key": "1f500e60",
+   "text": "A walk by the lake always brings me peace.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1f500e60.opus",
+   "ps": "ɐ wˈɔk bI ðə lˈAk ˈɔlwˌAz bɹˈɪŋz mˌi pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her teacher's words gave her confidence before the match.",
+   "key": "d2284e8e",
+   "text": "Her teacher's words gave her confidence before the match.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/d2284e8e.opus",
+   "ps": "hˌɜɹ tˈiʧəɹz wˈɜɹdz ɡˈAv hɜɹ kˈɑnfədᵊns bəfˈɔɹ ðə mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone likes him because he has a sense of humour.",
+   "key": "01238c9b",
+   "text": "Everyone likes him because he has a sense of humour.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/01238c9b.opus",
+   "ps": "ˈɛvɹiwən lˈIks hˌɪm bəkˈʌz hi hæz ɐ sˈɛns ʌv hjˈuməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I will never sell my grandfather's old watch.",
+   "key": "0d55c076",
+   "text": "I will never sell my grandfather's old watch.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/0d55c076.opus",
+   "ps": "ˌI wɪl nˈɛvəɹ sˈɛl mI ɡɹˈændfˌɑðəɹz ˈOld wˈɑʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't waste your time on things you don't like.",
+   "key": "c8fcb423",
+   "text": "Don't waste your time on things you don't like.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/c8fcb423.opus",
+   "ps": "dˈOnt wˈAst jʊɹ tˈIm ˌɔn θˈɪŋz ju dˈOnt lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We spend every summer with our grandparents in the village.",
+   "key": "ce9bbcd8",
+   "text": "We spend every summer with our grandparents in the village.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ce9bbcd8.opus",
+   "ps": "wˌi spˈɛnd ˈɛvəɹi sˈʌməɹ wɪð ˌWəɹ ɡɹˈændpˌɛɹənts ɪn ðə vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You should avoid making the same mistake again.",
+   "key": "a8b28a2c",
+   "text": "You should avoid making the same mistake again.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a8b28a2c.opus",
+   "ps": "jˌu ʃˌʊd əvˈYd mˈAkɪŋ ðə sˈAm məstˈAk əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I would never trade my health for money.",
+   "key": "8d084f2c",
+   "text": "I would never trade my health for money.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/8d084f2c.opus",
+   "ps": "ˌI wʊd nˈɛvəɹ tɹˈAd mI hˈɛlθ fɔɹ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I save some money for new books every month.",
+   "key": "a0a906b1",
+   "text": "I save some money for new books every month.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a0a906b1.opus",
+   "ps": "ˌI sˈAv sˌʌm mˈʌni fɔɹ nˈu bˈʊks ˈɛvəɹi mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody can change the past, but we can learn from it.",
+   "key": "e68e500d",
+   "text": "Nobody can change the past, but we can learn from it.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/e68e500d.opus",
+   "ps": "nˈObˌɑdi kæn ʧˈAnʤ ðə pˈæst , bˌʌt wi kæn lˈɜɹn fɹʌm ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please take an umbrella with you this morning.",
+   "key": "950cf3e0",
+   "text": "Please take an umbrella with you this morning.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/950cf3e0.opus",
+   "ps": "plˈiz tˈAk ɐn ˌʌmbɹˈɛlə wɪð ju ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How do you study for a test?",
+   "key": "fe055309",
+   "text": "How do you study for a test?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/fe055309.opus",
+   "ps": "hˌW dˈu ju stˈʌdi fɔɹ ɐ tˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How do you prepare for exams?",
+   "key": "880d0e0a",
+   "text": "How do you prepare for exams?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/880d0e0a.opus",
+   "ps": "hˌW dˈu ju pɹipˈɛɹ fɔɹ ɪɡzˈæmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How do you study?",
+   "key": "ea75f7d1",
+   "text": "How do you study?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/ea75f7d1.opus",
+   "ps": "hˌW dˈu ju stˈʌdi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How do you study English?",
+   "key": "627a41f1",
+   "text": "How do you study English?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/627a41f1.opus",
+   "ps": "hˌW dˈu ju stˈʌdi ˈɪŋɡlɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We can take notes.",
+   "key": "5bb2d033",
+   "text": "We can take notes.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5bb2d033.opus",
+   "ps": "wˌi kæn tˈAk nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We can improve our memory by taking notes.",
+   "key": "5d2a2144",
+   "text": "We can improve our memory by taking notes.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/5d2a2144.opus",
+   "ps": "wˌi kæn ɪmpɹˈuv ˌWəɹ mˈɛməɹi bI tˈAkɪŋ nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We can take notes and make mind maps.",
+   "key": "a867645b",
+   "text": "We can take notes and make mind maps.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/a867645b.opus",
+   "ps": "wˌi kæn tˈAk nˈOts ænd mˌAk mˈInd mˈæps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Shiji?",
+   "key": "72cd952c",
+   "text": "Have you ever read Shiji?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/72cd952c.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ʃˌɜɹʤˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read the book Shiji?",
+   "key": "7a233970",
+   "text": "Have you read the book Shiji?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/7a233970.opus",
+   "ps": "hˌæv ju ɹˈɛd ðə bˈʊk ʃˌɜɹʤˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Records of the Grand Historian?",
+   "key": "64e7c446",
+   "text": "Have you ever read Records of the Grand Historian?",
+   "file": "audio/s/jn-9-en-huaiyin-2026/64e7c446.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ɹˈɛkəɹdz ʌv ðə ɡɹˈænd hɪstˈɔɹiən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "There used to be no trees on it.",
+   "key": "fa9d6bd2",
+   "text": "There used to be no trees on it.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/fa9d6bd2.opus",
+   "ps": "ðˌɛɹ jˈust tə bi nˈO tɹˈiz ˌɔn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The mountain used to be bare.",
+   "key": "453df040",
+   "text": "The mountain used to be bare.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/453df040.opus",
+   "ps": "ðə mˈWntᵊn jˈust tə bi bˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It used to have no trees.",
+   "key": "871580c4",
+   "text": "It used to have no trees.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/871580c4.opus",
+   "ps": "ˌɪt jˈust tə hæv nˈO tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "There used to be few trees on it.",
+   "key": "57e50ce1",
+   "text": "There used to be few trees on it.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/57e50ce1.opus",
+   "ps": "ðˌɛɹ jˈust tə bi fjˈu tɹˈiz ˌɔn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He developed hybrid rice.",
+   "key": "4f5811d1",
+   "text": "He developed hybrid rice.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/4f5811d1.opus",
+   "ps": "hˌi dəvˈɛləpt hˈIbɹˌɪd ɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He spent his whole life developing hybrid rice.",
+   "key": "794477db",
+   "text": "He spent his whole life developing hybrid rice.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/794477db.opus",
+   "ps": "hˌi spˈɛnt hɪz hˈOl lˈIf dəvˈɛləpɪŋ hˈIbɹˌɪd ɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He worked hard to develop hybrid rice.",
+   "key": "1891fe18",
+   "text": "He worked hard to develop hybrid rice.",
+   "file": "audio/s/jn-9-en-huaiyin-2026/1891fe18.opus",
+   "ps": "hˌi wˈɜɹkt hˈɑɹd tə dəvˈɛləp hˈIbɹˌɪd ɹˈIs ."
+  }
+ ]
+}

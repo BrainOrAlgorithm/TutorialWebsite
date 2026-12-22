@@ -1,0 +1,21 @@
+jn-9-en-huaiyin-2026: 241 clips, 224 pass at once
+  seed 1: 17 tried, 1 now pass
+  seed 2: 16 tried, 0 now pass
+  seed 3: 16 tried, 0 now pass
+LISTEN jn-9-en-huaiyin-2026: clips 241 first 224 other seed 3 left 16
+LEFT s 2b9bbb45 | So he told his mum about this. | So he told his mom about this. / So he told his mom about this. | 0.048 []
+LEFT s ba22af4f | Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening. | Back in 1999, an American exchange teacher, Ronald Sakolsky, was deeply touched by Yee Yoo Jin's hard work on desert greening. / Back in 1999, an American exchange teacher, Ronald Sakalski, was deeply touched by Yin Yu-jen's hard work on desert greening. | 0.031 []
+LEFT s 9bf0089b | So he raised 5,000 dollars to support her work in the Mu Us Desert. | so he raised $5,000 to support her work in the Muos desert. / So he raised $5,000 to support her work in the Meu-Us desert. | 0.019 []
+LEFT s 74d7c7a2 | But Yin never forgot his help. | But Yeen never forgot his help. / but Yi never forgot his help. | 0.042 []
+LEFT s 44e253d7 | Today, that 5,000-dollar donation has finally grown into over 50,000 trees. | Today, that $5,000 donation has finally grown into over 50,000 trees. / Today, that $5,000 donation has finally grown into over 50,000 trees. | 0.016 []
+LEFT s 1f5d1b73 | Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself. | Missing the kind foreign friend all the time, Yeen made a public video and invited Sakolsky to see the forest for himself. / Missing the kind foreign friend all the time, Yeen made a public video and invited Sakalski to see the forest for himself. | 0.023 []
+LEFT s 2bfe0ba5 | Sakolsky has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home. | Sakolsky has always loved Chinese culture and kept sharing what he learned in China with his students after returning home. / Sakalski has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home. | 0.011 []
+LEFT s 49782abb | He gladly accepted Yin's invitation and hoped to plant trees together in person. | He gladly accepted Yean's invitation and hoped to plant trees together in person. / He gladly accepted Yeen's invitation and hoped to plant trees together in person. | 0.016 []
+LEFT s 7cc6513c | Most readers felt confused after reading it once. | Most readers felt confused after reading at once. / Most readers felt confused after reading at once. | 0.026 []
+LEFT s 30994ed5 | Sun Lin: Over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes. | Swen Lean, over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes. / Swen Lien, over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes. | 0.038 []
+LEFT s cb61c4cd | Sun Lin: So do I. How many astronauts have been to space? | Swen Lean, so do I how many astronauts have been to space. / Swen lien, so do I how many astronauts have been to space. | 0.079 []
+LEFT s 3c70cba3 | Sun Lin: Who do you admire the most? | Swen Lean, who do you admire the most? / Swen Lien, who do you admire the most? | 0.125 []
+LEFT s 98c11373 | Sun Lin: Yes, I do. I know it's really hard, but if I work hard, nothing is impossible. | Swen Lean, yes, I do. I know it's really hard, but if I work hard, nothing is impossible. / Swenleen, yes I do. I know it's really hard, but if I work hard, nothing is impossible. | 0.055 []
+LEFT s adc81098 | Wang Xingxing, a young man from Zhejiang, is known for his work in robotics. | Wang Xingxin, a young man from Zhejiang, is known for his work in robotics. / Wang Xingxin, a young man from Zhejiang, is known for his work in robotics. | 0.019 []
+LEFT s 72cd952c | Have you ever read Shiji? | Have you ever read Shurji? / Have you ever read Shurji? | 0.125 []
+LEFT s 7a233970 | Have you read the book Shiji? | Have you read the book Shurji? / Have you read the book Shirdi? | 0.176 []
