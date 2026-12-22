@@ -1,0 +1,15 @@
+jn-9-en-zhangqiu-oct-2026: 239 clips, 228 pass at once
+  seed 1: 11 tried, 1 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-9-en-zhangqiu-oct-2026: clips 239 first 228 other seed 1 left 10
+LEFT s 962fae47 | Chinese Zhusuan (2013). | Chinese Jusuan 2013 / CHINESE JUSWAN, 2013 | 0.417 []
+LEFT s fe78afef | Zhusuan was invented by Liu Hong of the Eastern Han Dynasty. | Jusuan was invented by Liu Hong of the Eastern Han Dynasty. / Jusuan was invented by Liu Hong of the Eastern Han dynasty. | 0.043 []
+LEFT s 3c691d27 | On December 4th, 2024, China's application for the Spring Festival was officially included in the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. | On December 4, 2024, China's application for the Spring Festival was officially included in the UNESCO representative list of the intangible cultural heritage of humanity. / On December 4, 2024, China's application for the Spring Festival was officially included in the UNESCO representative list of the intangible cultural heritage of humanity. | 0.007 []
+LEFT s 5575b4a4 | The magic, from the deep rainforest of Yunnan, is called Dai Medicine. | The magic from the deep rainforest of Yunnan is called dimedicine. / The magic from the deep rain forest of Yunnan is called dimedicine. | 0.065 []
+LEFT s 54fb05bd | Dai Medicine includes many special treatments. | Diamedicine includes many special treatments. / Diamedicine includes many special treatments. | 0.091 []
+LEFT s e19b5a4e | Cloze · Thomas Edison and the Light Bulb. | Close Thomas Edison and the light bulb. / Close Thomas Edison and the light bulb. | 0.037 []
+LEFT s 9041c2a9 | Yang Xiuping, who has turned 50, is from a village in Tongren, Guizhou. | Yang Xiaoping, who has turned 50, is from a village in Tongren, Guizhou. / Yang Xiaoping, who has turned 50, is from a village in Tongren, Guizhou. | 0.059 []
+LEFT s 1f3c6d03 | Why do you admire Qian Xuesen? | Why do you admire Chen Shui-sen? / Why do you admire Chen Xuesen? | 0.143 []
+LEFT s f534b415 | Why do people respect Qian Xuesen? | Why do people respect Chen Shui-sen? / Why do people respect Chen Shue-sen? | 0.25 []
+LEFT s 2bb981e2 | Why is Qian Xuesen famous? | Why is Chen Schwesen famous? / Why is Chen Shusen famous? | 0.278 []
