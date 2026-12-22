@@ -1,0 +1,96 @@
+{
+ "id": "R2-009",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "all along",
+   "pos": "phr.",
+   "key": "all-along",
+   "text": "all along.",
+   "ps": "ˈɔl əlˈɔŋ .",
+   "file": "audio/w/all-along.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cleanness",
+   "pos": "n.",
+   "key": "cleanness",
+   "text": "cleanness.",
+   "ps": "klˈinnəs .",
+   "file": "audio/w/cleanness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shall",
+   "pos": "",
+   "key": "shall",
+   "text": "shall.",
+   "ps": "ʃˈæl .",
+   "file": "audio/w/shall.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They don't break her window from then on!",
+   "key": "0d502844",
+   "text": "They don't break her window from then on!",
+   "file": "audio/s/R2-009/0d502844.opus",
+   "ps": "ðˌA dˈOnt bɹˈAk hɜɹ wˈɪndO fɹʌm ðˈɛn ˌɔn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Max says, looking at the birds.",
+   "key": "2af9f088",
+   "text": "Max says, looking at the birds.",
+   "file": "audio/s/R2-009/2af9f088.opus",
+   "ps": "mˈæks sˈɛz , lˈʊkɪŋ æt ðə bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• First aid (急救): 33.90%",
+   "key": "506ac669",
+   "text": "First aid: 33.90%.",
+   "file": "audio/s/R2-009/506ac669.opus",
+   "ps": "fˈɜɹst ˈAd : θˈɜɹTi θɹˈi pYnt nˈIn pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Chapter 14, they find the entrance to the Earth's centre.",
+   "key": "6fd6bdd3",
+   "text": "In Chapter 14, they find the entrance to the Earth's centre.",
+   "file": "audio/s/R2-009/6fd6bdd3.opus",
+   "ps": "ɪn ʧˈæptəɹ fˌɔɹtˈin , ðA fˈInd ði ˈɛntɹəns tə ði ˈɜɹθs sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All his anger died away and he rushed towards his home.",
+   "key": "97443c07",
+   "text": "All his anger died away and he rushed towards his home.",
+   "file": "audio/s/R2-009/97443c07.opus",
+   "ps": "ˈɔl hɪz ˈæŋɡəɹ dˈId əwˈA ænd hi ɹˈʌʃt tˈɔɹdz hɪz hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Helen: You're welcome.",
+   "key": "c0ceb6d4",
+   "text": "Helen: You're welcome.",
+   "file": "audio/s/R2-009/c0ceb6d4.opus",
+   "ps": "hˈɛlən : jˌʊɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mrs Goines says.",
+   "key": "e377acbe",
+   "text": "Mrs Goines says.",
+   "file": "audio/s/R2-009/e377acbe.opus",
+   "ps": "mˈɪsɪz ɡˈYnz sˈɛz ."
+  }
+ ]
+}
