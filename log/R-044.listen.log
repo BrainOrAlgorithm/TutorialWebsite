@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2350.63it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 29027.27it/s]
+R-044: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 1 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-044: clips 16 first 10 other seed 3 left 2
+LEFT w joy | joy. | Next word, joy. / Next word, joy. | dʒ uɨ | [('ʤˈY', 1, 'Y', 'uɨ', -4.3)] 0.0 []
+LEFT s 9ac9290c | Liu said the hardest part of training is teaching dogs something called "smart disobedience". | Leo said the hardest part of training is teaching dogs something called smart disobedience. / Leo said the hardest part of training is teaching dogs something called smart disobedience. | l i oʊ s æ d ð ə h ɑːɹ d ɪ s t p ɑːɹ ɾ ʌ v t ɹ eɪ n ɪ ŋ ɪ z t iː tʃ ɪ ŋ d ɑː ɡ s ʌ m θ ɪ ŋ k ɔː l d s m ɑːɹ t d ɪ s ə b iː d i ə n s | [('dˈɔɡz', 3, 'z', '-', -8.2)] 0.031 []

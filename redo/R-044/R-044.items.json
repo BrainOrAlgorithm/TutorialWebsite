@@ -1,0 +1,150 @@
+{
+ "id": "R-044",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "joy",
+   "pos": "",
+   "key": "joy",
+   "text": "joy.",
+   "ps": "ʤˈY .",
+   "file": "audio/w/joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see ... as ...",
+   "pos": "phr.",
+   "key": "see-as~44b120d8",
+   "text": "see something as something.",
+   "ps": "sˈi sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-as~44b120d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "an",
+   "pos": "",
+   "key": "an",
+   "text": "an.",
+   "ps": "ˈæn .",
+   "file": "audio/w/an.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Hungary",
+   "pos": "n.",
+   "key": "hungary~d1845e81",
+   "text": "Hungary.",
+   "ps": "hˈʌŋɡəɹi .",
+   "file": "audio/w/hungary~d1845e81.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Children have a lot of energy after a good night's sleep.",
+   "key": "60d2ac76",
+   "text": "Children have a lot of energy after a good night's sleep.",
+   "file": "audio/s/R-044/60d2ac76.opus",
+   "ps": "ʧˈɪldɹᵊn hæv ɐ lˈɑt ʌv ˈɛnəɹʤi ˈæftəɹ ɐ ɡˈʊd nˈIts slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Liu said the hardest part of training is teaching dogs something called \"smart disobedience\".",
+   "key": "9ac9290c",
+   "text": "Liu said the hardest part of training is teaching dogs something called \"smart disobedience\".",
+   "file": "audio/s/R-044/9ac9290c.opus",
+   "ps": "ljˈO sˈɛd ðə hˈɑɹdɪst pˈɑɹt ʌv tɹˈAnɪŋ ɪz tˈiʧɪŋ dˈɔɡz sˈʌmθˌɪŋ kˈɔld “ smˈɑɹt dˌɪsəbˈidiəns ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I hope my friend likes to take photos, just like me.",
+   "key": "04fffed6",
+   "text": "I hope my friend likes to take photos, just like me.",
+   "file": "audio/s/R-044/04fffed6.opus",
+   "ps": "ˌI hˈOp mI fɹˈɛnd lˈIks tə tˈAk fˈOTˌOz , ʤˈʌst lˈIk mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+   "key": "93a7a1b2",
+   "text": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+   "file": "audio/s/R-044/93a7a1b2.opus",
+   "ps": "pˈɔɹ ðə mˈɪksʧəɹ ˈɑntˌu ɐ θˈɪn pˈis ʌv kˈɑtᵊn klˈɔθ ˌɔn tˈɑp ʌv ɐ dˈɑɹk bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You must finish your drawing before class ends.",
+   "key": "4a5068a8",
+   "text": "You must finish your drawing before class ends.",
+   "file": "audio/s/R-044/4a5068a8.opus",
+   "ps": "jˌu mˈʌst fˈɪnəʃ jʊɹ dɹˈɔɪŋ bəfˈɔɹ klˈæs ˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like to share my drawings with my friends.",
+   "key": "042f9f39",
+   "text": "I like to share my drawings with my friends.",
+   "file": "audio/s/R-044/042f9f39.opus",
+   "ps": "ˌI lˈIk tə ʃˈɛɹ mI dɹˈɔɪŋz wɪð mI fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wherever I travel, I always carry my family photo.",
+   "key": "4696ec23",
+   "text": "Wherever I travel, I always carry my family photo.",
+   "file": "audio/s/R-044/4696ec23.opus",
+   "ps": "wəɹˈɛvəɹ ˌI tɹˈævᵊl , ˌI ˈɔlwˌAz kˈɛɹi mI fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By whom was this photo taken?",
+   "key": "e9a03946",
+   "text": "By whom was this photo taken?",
+   "file": "audio/s/R-044/e9a03946.opus",
+   "ps": "bˌI hˈum wʌz ðɪs fˈOTˌO tˈAkən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He wrote his name on the back of the photo.",
+   "key": "895b494f",
+   "text": "He wrote his name on the back of the photo.",
+   "file": "audio/s/R-044/895b494f.opus",
+   "ps": "hˌi ɹˈOt hɪz nˈAm ˌɔn ðə bˈæk ʌv ðə fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【lacrosse】",
+   "key": "4148a234",
+   "text": "lacrosse.",
+   "file": "audio/s/R-044/4148a234.opus",
+   "ps": "ləkɹˈɔs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I checked the video again before showing it to them.",
+   "key": "c36d69cd",
+   "text": "I checked the video again before showing it to them.",
+   "file": "audio/s/R-044/c36d69cd.opus",
+   "ps": "ˌI ʧˈɛkt ðə vˈɪdiO əɡˈɛn bəfˈɔɹ ʃˈOɪŋ ɪt tə ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These pictures clearly recorded the cruel facts of the Japanese army's invasion (入侵) of China during World War II.",
+   "key": "ee7d8a97",
+   "text": "These pictures clearly recorded the cruel facts of the Japanese army's invasion of China during World War two.",
+   "file": "audio/s/R-044/ee7d8a97.opus",
+   "ps": "ðˌiz pˈɪkʧəɹz klˈɪɹli ɹəkˈɔɹdᵻd ðə kɹˈuᵊl fˈækts ʌv ðə ʤˌæpənˈiz ˈɑɹmiz ɪnvˈAʒən ʌv ʧˈInə dˈʊɹɪŋ wˈɜɹld wˈɔɹ tˈu ."
+  }
+ ]
+}
