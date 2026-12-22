@@ -7,7 +7,7 @@ fs.mkdirSync(out, { recursive: true });
 const ctx = { window: { JINAN_PAPERS: [] }, console }; vm.createContext(ctx);
 for (const f of [`papers/${id}.js`, mode === "review" && fs.existsSync(path.join(ROOT, `analysis/${id}.js`)) ? `analysis/${id}.js` : ""]) if (f) vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), ctx);
 const P = ctx.window.JINAN_PAPERS.find((p) => p.id === id), A = (ctx.window.QC_ANA || {})[id] || { q: Object.fromEntries(P.sections.flatMap((s) => (s.questions || []).map((q) => [`${s.id}|${q.num}`, q.solution]))) };
-const txt = (t) => String([].concat(t || "").join("\n")).replace(/<br\s*\/?>/g, "\n").replace(/<svg[\s\S]*?<\/svg>/g, "[图]").replace(/<img[^>]*>/g, "[图]").replace(/<(?!\/?(?:u|sup|sub|kai)\b)[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/[ \t]{3,}/g, "  ").replace(/_{4,}/g, "____").replace(/\n{2,}/g, "\n").trim();
+const txt = (t) => String([].concat(t || "").join("\n")).replace(/<br\s*\/?>/g, "\n").replace(/<svg[\s\S]*?<\/svg>/g, "[图]").replace(/<img[^>]*>/g, "[图]").replace(/<\/?(?!(?:u|sup|sub|kai)\b)[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, "").replace(/&nbsp;/g, " ").replace(/[ \t]{3,}/g, "  ").replace(/_{4,}/g, "____").replace(/\n{2,}/g, "\n").trim();
 const opt = (o, i) => (typeof o === "string" ? txt(o) : `${o.key || o.label || o.letter || "ABCDEFGH"[i]}. ${txt(o.text || o.content || o.value || o.body || "")}`);
 const nums = {}; P.sections.forEach((s) => (s.questions || []).forEach((q) => { nums[q.num] = (nums[q.num] || 0) + 1; }));
 const keyOf = (s, q) => (nums[q.num] > 1 ? `${s.id}|${q.num}` : String(q.num));

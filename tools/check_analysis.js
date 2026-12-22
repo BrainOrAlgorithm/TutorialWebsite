@@ -24,7 +24,7 @@ function keyErr(num, q, x, cn) {
   if (x.end && !(S[x.end[0] - 1] && [].concat(S[x.end[0] - 1].work || []).some((y) => whole(String(y), x.end[1])))) e.push(`${num} 结果 end 找不到：${x.end[1]}`);
   return e;
 }
-const strip = (t) => String(t).replace(/<sup>.*?<\/sup>/g, "").replace(/<[^>]+>/g, "").replace(/[\s\u3000①-⑳“”‘’'",，。：；、！？!?;:.…（）()《》\-—|]/g, "");
+const strip = (t) => String(t).replace(/<sup>.*?<\/sup>/g, "").replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, "").replace(/[\s\u3000①-⑳“”‘’'",，。：；、！？!?;:.…（）()《》\-—|]/g, "");
 const katex = require(path.join(ROOT, "vendor/katex/katex.min.js"));
 // 把 $…$ 里只含数字的算式重算一遍；带字母的跳过
 function value(t) {

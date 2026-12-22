@@ -2774,7 +2774,7 @@
   setImg(['math9-lc-ym2-q2-c'], 'assets/exams/math9-lc-ym2-2026/q2_c.png', '第2题选项C：正方体立体图', 110);
   setImg(['math9-lc-ym2-q2-d'], 'assets/exams/math9-lc-ym2-2026/q2_d.png', '第2题选项D：直三棱柱立体图', 105);
   setImg(['math9-lc-ym2-q5-a'], 'assets/exams/math9-lc-ym2-2026/q5_a.png', '第5题选项A：围棋子轴对称非中心对称图形', 120);
-  setImg(['math9-lc-ym2-q5-b'], 'assets/exams/math9-lc-ym2-2026/q5_b.png', '第5题选项B：围棋子非对称摆放图形', 120);
+  setImg(['math9-lc-ym2-q5-b'], 'assets/exams/math9-lc-ym2-2026/q5_b.png', '第5题选项B：围棋子中心对称摆放图形', 120);
   setImg(['math9-lc-ym2-q5-c'], 'assets/exams/math9-lc-ym2-2026/q5_c.png', '第5题选项C：四角灰子中心白子双重对称围棋图', 120);
   setImg(['math9-lc-ym2-q5-d'], 'assets/exams/math9-lc-ym2-2026/q5_d.png', '第5题选项D：围棋子非对称摆放图形', 120);
   setImg(['math9-lc-ym2-q9'], 'assets/exams/math9-lc-ym2-2026/q9.png', '第9题图：△ABC角平分线BP与尺规作垂线CQ交AB于E图', 280);

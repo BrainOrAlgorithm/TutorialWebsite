@@ -61,8 +61,11 @@
     try {
       const h = window.katex.renderToString(tex, { output: "mathml", throwOnError: true, strict: "ignore", macros: { "\\cong": "\\mathrel{\\text{≌}}", "\\sim": "\\mathrel{\\text{∽}}" } });
       const d = new DOMParser().parseFromString(h, "text/html").querySelector("math");
-      const lead = /^\s*(?:=|≠|≈|<|>|≤|≥)/.test(d.querySelector("mrow") ? d.querySelector("mrow").textContent : "") ? mt("\u200b", "text") : ""; // 以等号开头的一行：前面垫一个零宽字符，别的软件打开也不会把等号认成别的符号
-      return `<m:oMath>${lead}${omml(d)}</m:oMath>`;
+      const body = d.querySelector("mrow") ? d.querySelector("mrow").textContent.replace(/[\s\u200b\u2061-\u2064]/g, "") : "";
+      if (/^[=≠≈<>≤≥+−×÷±·]$/.test(body)) return run(body, {}); // 只有一个运算符（夹在汉字中间）：当普通文字写
+      const edge = (re) => (re.test(body) ? mt("\u200b", "text") : ""), tail = edge(/[=≠≈<>≤≥+−×÷±·]$/);
+      const lead = edge(/^[=≠≈<>≤≥×÷·]/); // 以运算符开头或结尾的一行：垫一个零宽字符，别的软件打开也不会把等号认成别的符号
+      return `<m:oMath>${lead}${omml(d)}${tail}</m:oMath>`;
     } catch { return run(tex, {}); }
   }
 

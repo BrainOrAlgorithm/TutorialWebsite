@@ -76,7 +76,7 @@
   ask: "问的是：这位父亲是做什么工作的。What does … do 问的是工作。先在第 1 段找到说爸爸工作的那句话。",
   m: [
     ["题目|the father","就是这个人",2,"my father","这句话是儿子说的。话里的 my father（我爸爸），就是题目里的 the father（这位父亲）。","这位父亲","我爸爸"],
-    ["B|A gardener","做的就是这些事",2,"watering and feeding plants for people","watering 是“浇水”，feeding plants 是“给植物施肥”。靠帮别人照料植物来赚钱的人，就是 gardener（园丁）。","园丁","给别人给植物浇水施肥"] ],
+    ["B|A gardener","做的就是这些事",2,"watering and feeding plants for people","watering 是“浇水”，feeding plants 是“给植物施肥”。靠帮别人照料植物来赚钱的人，就是 gardener（园丁）。","园丁","帮别人给植物浇水施肥"] ],
   l: "父亲靠帮别人给植物浇水施肥赚钱，这是园丁的工作，所以选 B。",
   w: {
     A: "原文没有说做饭，只说他给植物浇水施肥（watering and feeding plants）。",

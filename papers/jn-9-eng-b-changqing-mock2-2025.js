@@ -1151,7 +1151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The young boy replied, \"My rich classmates laughed at me. They said that my father is just a worker who only lives on the money from watering and feeding plants for people.\"",
-          "zh": "小男孩回答说：“我那些有钱的同学嘲笑我。他们说我爸爸只是个工人，只靠给别人给植物浇水施肥赚钱维生。”",
+          "zh": "小男孩回答说：“我那些有钱的同学嘲笑我。他们说我爸爸只是个工人，只靠帮别人给植物浇水施肥赚钱维生。”",
           "words": [
             {
               "w": "reply",
@@ -4310,7 +4310,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Luan's heroic act [[70|deeply]] moved people in Beijing and beyond. Many people visited his restaurant [[71|to remember]] the hero and support his business.",
-          "zh": "栾留伟的英勇义举深深打动了北京乃至全国人民。许多人来到他的餐馆缅怀英雄、支持他的生意。",
+          "zh": "栾留伟的英勇义举深深打动了北京和北京以外的人们。许多人来到他的餐馆缅怀英雄、支持他的生意。",
           "words": [
             {
               "w": "heroic",

@@ -323,7 +323,7 @@
     if (!src) return "";
     const isMath = subject === "数学" || subject === "物理" || subject === "化学";
     let open = false, prev = "";
-    const segs = src.split(/(<[^>]+>|\$\$?[^$]+\$\$?|_{2,}\d*_*|\[\[\d+\|)/);
+    const segs = src.split(/(<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>|\$\$?[^$]+\$\$?|_{2,}\d*_*|\[\[\d+\|)/);
     return segs.map((seg, i) => {
       if (i % 2) { if (seg[0] !== "<") prev = "x"; return seg; }
       let t = seg.replace(RE_HAN_COMMA, (m, a, b) => a + FULL[b]).replace(RE_HAN_PAREN, "$1（$2）").replace(RE_HAN_DOTS, (m, a) => (a || "") + "……").replace(/\.{3}(?!\.)/g, "…").replace(/(\S)\s?--+\s?(?=\S)/g, "$1—");

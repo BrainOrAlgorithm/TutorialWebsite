@@ -10,7 +10,7 @@ const run = (f) => vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), 
 run("data/index.js"); run("paper-core.js");
 const P = ctx.QC_INDEX.papers, C = ctx.QCCore;
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const plain = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/\*\*/g, "").replace(/\$/g, "").replace(/_{3,}/g, "____").replace(/\s+/g, " ").trim();
+const plain = (s) => String(s || "").replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, "").replace(/\*\*/g, "").replace(/\$/g, "").replace(/_{3,}/g, "____").replace(/\s+/g, " ").trim();
 const head = (title, desc, url, up) => `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}" /><link rel="canonical" href="${url}" />

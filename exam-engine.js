@@ -99,9 +99,10 @@
         t = t.replace(/(^|[^\w√)\]²³⁴°′π.\/⁰¹⁻])(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(\d*√\d+|\d{1,4}[a-z]?[²³⁴]?|[a-zπ][²³⁴]?))\/(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(√\d+|\d{1,4}))(?![\w√(\/²³⁴π]|\.\d)/g, (m, a, n1, n2, d1, d2) => (n2 && d2 && +n2 > 1900 && +d2 <= 31 ? m : `${a}\u0001${n1 || n2}\u0002${d1 || d2}\u0003`));
       }
       if (sub === "数学") {
-        t = t.replace(/(^|[^A-Za-z])([A-Z]{1,5}|[a-z])(?![A-Za-z])/g, (m, a, v, off, all) => {
+        t = t.replace(/(^|[^A-Za-z])([A-Z]{1,5}|[a-z]|[abckmnt][xy]|xy|a[bcdmnt]|b[acmnt]|c[ab]|k[ab]|mn)(?![A-Za-z])/g, (m, a, v, off, all) => {
           const rest = all.slice(off + m.length), before = all.slice(0, off + a.length);
           if (NOT_VAR.has(v)) return m;
+          if (/^(?:a[mnt]|[bm]y)$/.test(v) && !/[=+\-−–×<>＜＞≤≥≠^²³(（]\s*\d*$/.test(before) && !/^\s*[=+\-−–²³<>＜＞≤≥≠]/.test(rest)) return m; // kx、ab 这类字母相乘也排斜体；am、by 等像单词的，旁边有运算符号才算。cm、km 是单位，不在名单里
           if (optTalk && /^[A-D]$/.test(v)) return m;
           if (/^[A-H]$/.test(v) && (/(?:选|项|答案|答)[：:\s]*$/.test(before) || /^\s*(?:[.．、]|选?项|正确|错误|符合|不符|[：:])/.test(rest))) return m;
           if (/^[mgstlhkL]$/.test(v) && /\d\s?$/.test(before) && !/^\s*[\d²³+\-−=×÷<>≤≥),，]/.test(rest)) return m;
@@ -808,7 +809,7 @@
     }
     stopSpeech();
     const cleaned = String(rawText || "")
-      .replace(/<[^>]+>/g, " ")
+      .replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, " ")
       .replace(/_{2,}\d+_{2,}/g, " blank ")
       .replace(/\b\d+\.\s*_{3,}/g, " blank ")
       .replace(/\(\d+\)\s*_{3,}/g, " blank ")
@@ -2252,7 +2253,7 @@
   // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
   let docxLoading = null;
   function loadDocx() {
-    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=3"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=4"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
     return Promise.all([docxLoading, loadKatex()]);
   }
   const docPic = (id, w) => {

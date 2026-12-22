@@ -1,7 +1,7 @@
 /* 检查 papers/*.js 的题面：题干和输入提示里有没有把答案写出来，有没有口号式用语。
    用法：node tools/check_papers.js */
 const fs = require("fs"), path = require("path"), vm = require("vm"), DIR = path.join(__dirname, "..", "papers");
-const clean = (t) => String(t).replace(/<[^>]+>/g, "").replace(/[\s_*$（）()\[\]，。、；：“”"'？！,;:?!]/g, "").toLowerCase();
+const clean = (t) => String(t).replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, "").replace(/[\s_*$（）()\[\]，。、；：“”"'？！,;:?!]/g, "").toLowerCase();
 let bad = 0; const say = (...a) => { bad++; console.log(...a); };
 for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith(".js"))) {
   const src = fs.readFileSync(path.join(DIR, f), "utf8"), ctx = { window: { JINAN_PAPERS: [] }, console }; vm.createContext(ctx); vm.runInContext(src, ctx);

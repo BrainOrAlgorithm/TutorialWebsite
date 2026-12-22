@@ -100,10 +100,10 @@
   crux: 2,
   end: [2, "“开口向下”是错的，选 C"],
   options: [
-    { key: "A", correct: false, reason: "这句话是对的，不选。顶点是 $(h,k)$，也就是 $(1,2)$。" },
-    { key: "B", correct: false, reason: "这句话是对的，不选。对称轴是直线 $x=h$，也就是直线 $x=1$。" },
-    { key: "C", correct: true, reason: "这句话是错的，题目要选错的，所以选它。" },
-    { key: "D", correct: false, reason: "这句话是对的，不选。$x<1$ 是对称轴的左边，开口向上时，左边的图象从左到右往下走。" }],
+    { key: "A", correct: true, reason: "这句话是对的，不选。顶点是 $(h,k)$，也就是 $(1,2)$。" },
+    { key: "B", correct: true, reason: "这句话是对的，不选。对称轴是直线 $x=h$，也就是直线 $x=1$。" },
+    { key: "C", correct: false, reason: "这句话是错的，题目要选错的，所以选它。" },
+    { key: "D", correct: true, reason: "这句话是对的，不选。$x<1$ 是对称轴的左边，开口向上时，左边的图象从左到右往下走。" }],
   pitfalls: ["没有看到“不正确”，看见 A 说得对就选了 A。", "把顶点横坐标的符号读反，写成 $(-1,2)$，会误以为 A 是错的。"],
   summary: "遇到顶点式，先写出 $a$、$h$、$k$，再依次看开口、顶点、对称轴、增减性。" },
 
@@ -193,10 +193,10 @@
   crux: 3,
   end: [3, "$\\therefore AD>DF$，选项 C 的式子不成立"],
   options: [
-    { key: "A", correct: false, reason: "这个式子成立，不选。在 $AG$ 上，短段 $AD$ 比长段 $DG$，等于长段 $DG$ 比全长 $AG$。" },
-    { key: "B", correct: false, reason: "这个式子成立，不选。左边 $\\dfrac{AC}{AB}$ 是长段比全长，右边 $\\dfrac{AL}{BL}$ 是短段比长段，这两个比相等。" },
-    { key: "C", correct: true, reason: "这个式子不成立，题目要选错误的，所以选它。要让这个式子成立，必须 $AD=DF$，但是靠端点的 $AD$ 比中间的 $DF$ 长。" },
-    { key: "D", correct: false, reason: "这个式子成立，不选。在 $KG$ 上，短段 $CK$ 比长段 $CG$，等于长段 $CG$ 比全长 $KG$。" }],
+    { key: "A", correct: true, reason: "这个式子成立，不选。在 $AG$ 上，短段 $AD$ 比长段 $DG$，等于长段 $DG$ 比全长 $AG$。" },
+    { key: "B", correct: true, reason: "这个式子成立，不选。左边 $\\dfrac{AC}{AB}$ 是长段比全长，右边 $\\dfrac{AL}{BL}$ 是短段比长段，这两个比相等。" },
+    { key: "C", correct: false, reason: "这个式子不成立，题目要选错误的，所以选它。要让这个式子成立，必须 $AD=DF$，但是靠端点的 $AD$ 比中间的 $DF$ 长。" },
+    { key: "D", correct: true, reason: "这个式子成立，不选。在 $KG$ 上，短段 $CK$ 比长段 $CG$，等于长段 $CG$ 比全长 $KG$。" }],
   pitfalls: ["看到四个式子都像黄金分割，就不去看分子分母是哪条线段。C 的两个分母都是 $AF$，和“短比长等于长比全长”的样子不同。"],
   summary: "判断黄金分割的比例式，先在图上找出全长、长段、短段，再看是不是“短段比长段等于长段比全长”。" },
 
