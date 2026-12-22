@@ -1,0 +1,12 @@
+AMD EPYC 9V45 96-Core Processor
+  FAIL s/tts-selftest/83f44ac5.mp3: sha256 c59acdc9a90c17b5e118a4520741ade021e771af8cdfe3284ad1bc91428b2fde expected c2426dbe2ebbc73ae6690c8d07293e1017bf5b6167b395fbf1cd1567ad113c21
+  FAIL s/tts-selftest/a53c068d.mp3: sha256 ccf52e9c4223ba165717081109d97a51497eeeaad753a3bf0772ee2a83bf5292 expected 8c770eda4e4f4b6f910e75154ddf519021555b75ca63697c5ae34408075fd860
+  FAIL s/tts-selftest/a5c83622.mp3: sha256 b8ab04b360540aa93c8c0a1c03ed79a2f239aa103f01f3c2427139d32bb78ccd expected 431273f2dfd9ccac5d2d626695244e01ec980f6bb214a4c84e100e19eeb83881
+  FAIL w/accept.mp3: sha256 164512ad93a37dc75b84bd7f2d8f4cc275e23ebad10c7cca206cd31e8ab913cb expected 68dce9887fe2bc507c56d20c193f87b73958cafb451cb27a7f53362aff268e1d
+  FAIL w/competition.mp3: sha256 11d1e3e0a5b5e275c3e9dbb7cb5e0435012ac9d48ebe5a2a913ea9760fbee5d3 expected 167254099d65c1daeb172d8d8f7a8c6f223913323c883772e561bb51c119a412
+  FAIL w/record.mp3: sha256 8a672f78b39c9b63ea8332ddecc384a0a4c5bd089e072bac5d942df3fcb0e177 expected ca676c3b633616dbe4563877b2076aea4f8b0144489b7d81f338cc9a09ecb840
+  FAIL w/record_n.mp3: sha256 cb1f897428bfe2ab87f1b76c1e09f7933a130ad814bac9e710bf12df1d82dbb1 expected None
+  FAIL w/record_v.mp3: sha256 None expected 4db837ef90c4569a6351b25bd73a72700411492175ee5a4badcb3de6706a8bea
+  FAIL w/take-part-in.mp3: sha256 2bc053b23bb2456906a9a57bbec036df58c6f9eeb1fa245301aabd12d3363b9a expected cbe50301d2558a592a2b102c1b3a1f5a9b2ceb03e84c0a98a61a0e5e7ee65d50
+SELFTEST FAILED — do not generate audio for the site on this machine (README §7)
+CHECK same 0/81, different or extra: 81 ['s/gh-check/03109371.mp3', 's/gh-check/0d06fbdb.mp3', 's/gh-check/0e4c8d5f.mp3', 's/gh-check/11535df3.mp3', 's/gh-check/12a481ee.mp3', 's/gh-check/15348be8.mp3', 's/gh-check/1a16cd70.mp3', 's/gh-check/33eff7e9.mp3', 's/gh-check/36bb2a36.mp3', 's/gh-check/447f08a8.mp3']
