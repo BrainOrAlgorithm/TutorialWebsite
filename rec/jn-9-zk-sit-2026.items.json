@@ -1,0 +1,1997 @@
+{
+ "id": "jn-9-zk-sit-2026",
+ "unknown": [
+  "bookshop=bˈʊkʃɑp"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "You can sit here.",
+   "key": "5ec414e6",
+   "text": "You can sit here.",
+   "file": "audio/s/jn-9-zk-sit-2026/5ec414e6.opus",
+   "ps": "jˌu kæn sˈɪt hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "You can take my seat.",
+   "key": "b3cde71c",
+   "text": "You can take my seat.",
+   "file": "audio/s/jn-9-zk-sit-2026/b3cde71c.opus",
+   "ps": "jˌu kæn tˈAk mI sˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "Please sit here.",
+   "key": "52976a93",
+   "text": "Please sit here.",
+   "file": "audio/s/jn-9-zk-sit-2026/52976a93.opus",
+   "ps": "plˈiz sˈɪt hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "How heavy is the elephant?",
+   "key": "61aa2b2f",
+   "text": "How heavy is the elephant?",
+   "file": "audio/s/jn-9-zk-sit-2026/61aa2b2f.opus",
+   "ps": "hˌW hˈɛvi ɪz ði ˈɛləfənt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "What's the weight of the elephant?",
+   "key": "d11d70da",
+   "text": "What's the weight of the elephant?",
+   "file": "audio/s/jn-9-zk-sit-2026/d11d70da.opus",
+   "ps": "wˌʌts ðə wˈAt ʌv ði ˈɛləfənt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "How much does the elephant weigh?",
+   "key": "50321096",
+   "text": "How much does the elephant weigh?",
+   "file": "audio/s/jn-9-zk-sit-2026/50321096.opus",
+   "ps": "hˌW mˈʌʧ dˈʌz ði ˈɛləfənt wˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "She is making a lantern.",
+   "key": "58c21f0f",
+   "text": "She is making a lantern.",
+   "file": "audio/s/jn-9-zk-sit-2026/58c21f0f.opus",
+   "ps": "ʃˌi ɪz mˈAkɪŋ ɐ lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "Lucy is making a lantern.",
+   "key": "acd9ff6a",
+   "text": "Lucy is making a lantern.",
+   "file": "audio/s/jn-9-zk-sit-2026/acd9ff6a.opus",
+   "ps": "lˈusi ɪz mˈAkɪŋ ɐ lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "She is making a red lantern.",
+   "key": "6d1d7432",
+   "text": "She is making a red lantern.",
+   "file": "audio/s/jn-9-zk-sit-2026/6d1d7432.opus",
+   "ps": "ʃˌi ɪz mˈAkɪŋ ɐ ɹˈɛd lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "I fed the ducks.",
+   "key": "f5e77434",
+   "text": "I fed the ducks.",
+   "file": "audio/s/jn-9-zk-sit-2026/f5e77434.opus",
+   "ps": "ˌI fˈɛd ðə dˈʌks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "I fed two ducks.",
+   "key": "f45b96f3",
+   "text": "I fed two ducks.",
+   "file": "audio/s/jn-9-zk-sit-2026/f45b96f3.opus",
+   "ps": "ˌI fˈɛd tˈu dˈʌks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "I gave the ducks some food.",
+   "key": "c0d2e6ba",
+   "text": "I gave the ducks some food.",
+   "file": "audio/s/jn-9-zk-sit-2026/c0d2e6ba.opus",
+   "ps": "ˌI ɡˈAv ðə dˈʌks sˌʌm fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "Will you watch the dragon boat races?",
+   "key": "4cd7644c",
+   "text": "Will you watch the dragon boat races?",
+   "file": "audio/s/jn-9-zk-sit-2026/4cd7644c.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "Will you watch the dragon boat races tomorrow?",
+   "key": "314d1627",
+   "text": "Will you watch the dragon boat races tomorrow?",
+   "file": "audio/s/jn-9-zk-sit-2026/314d1627.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk26",
+   "en": "Will you watch the dragon boat races on TV?",
+   "key": "5bf68ed7",
+   "text": "Will you watch the dragon boat races on TV?",
+   "file": "audio/s/jn-9-zk-sit-2026/5bf68ed7.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz ˌɔn tˌivˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "It begins at 8:00.",
+   "key": "8ea39ba7",
+   "text": "It begins at eight o'clock.",
+   "file": "audio/s/jn-9-zk-sit-2026/8ea39ba7.opus",
+   "ps": "ˌɪt bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "It begins at eight o'clock.",
+   "key": "a87cf1be",
+   "text": "It begins at eight o'clock.",
+   "file": "audio/s/jn-9-zk-sit-2026/a87cf1be.opus",
+   "ps": "ˌɪt bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "The school begins at 8:00.",
+   "key": "1961786f",
+   "text": "The school begins at eight o'clock.",
+   "file": "audio/s/jn-9-zk-sit-2026/1961786f.opus",
+   "ps": "ðə skˈul bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "How many people are there in your family?",
+   "key": "9da05b94",
+   "text": "How many people are there in your family?",
+   "file": "audio/s/jn-9-zk-sit-2026/9da05b94.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl ɑɹ ðɛɹ ɪn jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "How many people are in your family?",
+   "key": "a73f8ab6",
+   "text": "How many people are in your family?",
+   "file": "audio/s/jn-9-zk-sit-2026/a73f8ab6.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl ɑɹ ɪn jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "How many people does your family have?",
+   "key": "2cd6d0de",
+   "text": "How many people does your family have?",
+   "file": "audio/s/jn-9-zk-sit-2026/2cd6d0de.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl dˈʌz jʊɹ fˈæmᵊli hˈæv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "She is playing the erhu.",
+   "key": "b8590e74",
+   "text": "She is playing the erhu.",
+   "file": "audio/s/jn-9-zk-sit-2026/b8590e74.opus",
+   "ps": "ʃˌi ɪz plˈAɪŋ ði əɹhˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "Chen Jie is playing the erhu.",
+   "key": "8d06d128",
+   "text": "Chen Jie is playing the erhu.",
+   "file": "audio/s/jn-9-zk-sit-2026/8d06d128.opus",
+   "ps": "ʧˈən ʤjˈɛ ɪz plˈAɪŋ ði əɹhˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "She is playing the erhu there.",
+   "key": "2497e3f2",
+   "text": "She is playing the erhu there.",
+   "file": "audio/s/jn-9-zk-sit-2026/2497e3f2.opus",
+   "ps": "ʃˌi ɪz plˈAɪŋ ði əɹhˈu ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "He took the subway.",
+   "key": "6549f44b",
+   "text": "He took the subway.",
+   "file": "audio/s/jn-9-zk-sit-2026/6549f44b.opus",
+   "ps": "hˌi tˈʊk ðə sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "He got there by subway.",
+   "key": "b03bbee2",
+   "text": "He got there by subway.",
+   "file": "audio/s/jn-9-zk-sit-2026/b03bbee2.opus",
+   "ps": "hˌi ɡɑt ðɛɹ bI sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "He took the subway to the theater.",
+   "key": "c5b7c10c",
+   "text": "He took the subway to the theater.",
+   "file": "audio/s/jn-9-zk-sit-2026/c5b7c10c.opus",
+   "ps": "hˌi tˈʊk ðə sˈʌbwˌA tə ðə θˈiəTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "Have you ever seen lion dances?",
+   "key": "46cad126",
+   "text": "Have you ever seen lion dances?",
+   "file": "audio/s/jn-9-zk-sit-2026/46cad126.opus",
+   "ps": "hˌæv ju ˈɛvəɹ sˈin lˈIən dˈænsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "Have you ever watched lion dances?",
+   "key": "a7341559",
+   "text": "Have you ever watched lion dances?",
+   "file": "audio/s/jn-9-zk-sit-2026/a7341559.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈɑʧt lˈIən dˈænsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk25",
+   "en": "Have you ever seen a lion dance?",
+   "key": "7bf1bc2e",
+   "text": "Have you ever seen a lion dance?",
+   "file": "audio/s/jn-9-zk-sit-2026/7bf1bc2e.opus",
+   "ps": "hˌæv ju ˈɛvəɹ sˈin ɐ lˈIən dˈæns ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "She can see the Oriental Pearl TV Tower.",
+   "key": "a07f3b8e",
+   "text": "She can see the Oriental Pearl TV Tower.",
+   "file": "audio/s/jn-9-zk-sit-2026/a07f3b8e.opus",
+   "ps": "ʃˌi kæn sˈi ði ˌɔɹiˈɛntᵊl pˈɜɹl tˌivˈi tˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Sally can see the Oriental Pearl Tower.",
+   "key": "8da54897",
+   "text": "Sally can see the Oriental Pearl Tower.",
+   "file": "audio/s/jn-9-zk-sit-2026/8da54897.opus",
+   "ps": "sˈæli kæn sˈi ði ˌɔɹiˈɛntᵊl pˈɜɹl tˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "She can see a tall TV tower.",
+   "key": "37a4c8a9",
+   "text": "She can see a tall TV tower.",
+   "file": "audio/s/jn-9-zk-sit-2026/37a4c8a9.opus",
+   "ps": "ʃˌi kæn sˈi ɐ tˈɔl tˌivˈi tˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "I was painting.",
+   "key": "541584f3",
+   "text": "I was painting.",
+   "file": "audio/s/jn-9-zk-sit-2026/541584f3.opus",
+   "ps": "ˌI wʌz pˈAntɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "I was painting a picture.",
+   "key": "d66d3020",
+   "text": "I was painting a picture.",
+   "file": "audio/s/jn-9-zk-sit-2026/d66d3020.opus",
+   "ps": "ˌI wʌz pˈAntɪŋ ɐ pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "I was drawing.",
+   "key": "0742112b",
+   "text": "I was drawing.",
+   "file": "audio/s/jn-9-zk-sit-2026/0742112b.opus",
+   "ps": "ˌI wʌz dɹˈYŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Why do you like reading English magazines?",
+   "key": "a072fbc0",
+   "text": "Why do you like reading English magazines?",
+   "file": "audio/s/jn-9-zk-sit-2026/a072fbc0.opus",
+   "ps": "wˌI dˈu ju lˈIk ɹˈidɪŋ ˈɪŋɡlɪʃ mˈæɡəzˌinz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Why do you enjoy reading English magazines?",
+   "key": "0d908c4a",
+   "text": "Why do you enjoy reading English magazines?",
+   "file": "audio/s/jn-9-zk-sit-2026/0d908c4a.opus",
+   "ps": "wˌI dˈu ju ɪnʤˈY ɹˈidɪŋ ˈɪŋɡlɪʃ mˈæɡəzˌinz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Why do you like to read English magazines?",
+   "key": "680c96ad",
+   "text": "Why do you like to read English magazines?",
+   "file": "audio/s/jn-9-zk-sit-2026/680c96ad.opus",
+   "ps": "wˌI dˈu ju lˈIk tə ɹˈid ˈɪŋɡlɪʃ mˈæɡəzˌinz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Why do you read English magazines?",
+   "key": "5486b4a5",
+   "text": "Why do you read English magazines?",
+   "file": "audio/s/jn-9-zk-sit-2026/5486b4a5.opus",
+   "ps": "wˌI dˈu ju ɹˈid ˈɪŋɡlɪʃ mˈæɡəzˌinz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Do you have lunch at school?",
+   "key": "5a811aad",
+   "text": "Do you have lunch at school?",
+   "file": "audio/s/jn-9-zk-sit-2026/5a811aad.opus",
+   "ps": "dˈu ju hæv lˈʌnʧ æt skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Do you eat lunch at school?",
+   "key": "f2e9354f",
+   "text": "Do you eat lunch at school?",
+   "file": "audio/s/jn-9-zk-sit-2026/f2e9354f.opus",
+   "ps": "dˈu ju ˈit lˈʌnʧ æt skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Do you have lunch in the school dining hall?",
+   "key": "41cda518",
+   "text": "Do you have lunch in the school dining hall?",
+   "file": "audio/s/jn-9-zk-sit-2026/41cda518.opus",
+   "ps": "dˈu ju hæv lˈʌnʧ ɪn ðə skˈul dˈInɪŋ hˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Who did you go to the old people's home with?",
+   "key": "73ba1d61",
+   "text": "Who did you go to the old people's home with?",
+   "file": "audio/s/jn-9-zk-sit-2026/73ba1d61.opus",
+   "ps": "hˌu dˈɪd ju ɡˌO tə ði ˈOld pˈipᵊlz hˈOm wɪð ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Who did you go to the nursing home with?",
+   "key": "ad933af3",
+   "text": "Who did you go to the nursing home with?",
+   "file": "audio/s/jn-9-zk-sit-2026/ad933af3.opus",
+   "ps": "hˌu dˈɪd ju ɡˌO tə ðə nˈɜɹsɪŋ hˈOm wɪð ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "Who went to the old people's home with you?",
+   "key": "308085ae",
+   "text": "Who went to the old people's home with you?",
+   "file": "audio/s/jn-9-zk-sit-2026/308085ae.opus",
+   "ps": "hˌu wˈɛnt tə ði ˈOld pˈipᵊlz hˈOm wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk24",
+   "en": "With whom did you go to the old people's home?",
+   "key": "64d49ea0",
+   "text": "With whom did you go to the old people's home?",
+   "file": "audio/s/jn-9-zk-sit-2026/64d49ea0.opus",
+   "ps": "wˌɪð hˈum dˈɪd ju ɡˌO tə ði ˈOld pˈipᵊlz hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "He is a doctor.",
+   "key": "800446b2",
+   "text": "He is a doctor.",
+   "file": "audio/s/jn-9-zk-sit-2026/800446b2.opus",
+   "ps": "hˌi ɪz ɐ dˈɑktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "My brother is a doctor.",
+   "key": "551ad7d3",
+   "text": "My brother is a doctor.",
+   "file": "audio/s/jn-9-zk-sit-2026/551ad7d3.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɪz ɐ dˈɑktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "He works as a doctor.",
+   "key": "a2208bd4",
+   "text": "He works as a doctor.",
+   "file": "audio/s/jn-9-zk-sit-2026/a2208bd4.opus",
+   "ps": "hˌi wˈɜɹks æz ɐ dˈɑktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "She is climbing a mountain.",
+   "key": "554f3fde",
+   "text": "She is climbing a mountain.",
+   "file": "audio/s/jn-9-zk-sit-2026/554f3fde.opus",
+   "ps": "ʃˌi ɪz klˈImɪŋ ɐ mˈWntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "She is climbing.",
+   "key": "6c686fc8",
+   "text": "She is climbing.",
+   "file": "audio/s/jn-9-zk-sit-2026/6c686fc8.opus",
+   "ps": "ʃˌi ɪz klˈImɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "She is climbing mountains.",
+   "key": "e2720810",
+   "text": "She is climbing mountains.",
+   "file": "audio/s/jn-9-zk-sit-2026/e2720810.opus",
+   "ps": "ʃˌi ɪz klˈImɪŋ mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "She is climbing a rock.",
+   "key": "52dd1944",
+   "text": "She is climbing a rock.",
+   "file": "audio/s/jn-9-zk-sit-2026/52dd1944.opus",
+   "ps": "ʃˌi ɪz klˈImɪŋ ɐ ɹˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "How far is it from the school to the bookstore?",
+   "key": "497e41fd",
+   "text": "How far is it from the school to the bookstore?",
+   "file": "audio/s/jn-9-zk-sit-2026/497e41fd.opus",
+   "ps": "hˌW fˈɑɹ ɪz ɪt fɹʌm ðə skˈul tə ðə bˈʊkstˌɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "How far is the bookstore from the school?",
+   "key": "c397b8e5",
+   "text": "How far is the bookstore from the school?",
+   "file": "audio/s/jn-9-zk-sit-2026/c397b8e5.opus",
+   "ps": "hˌW fˈɑɹ ɪz ðə bˈʊkstˌɔɹ fɹʌm ðə skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "How far is it from your school to the bookshop?",
+   "key": "184e5bca",
+   "text": "How far is it from your school to the bookshop?",
+   "file": "audio/s/jn-9-zk-sit-2026/184e5bca.opus",
+   "ps": "hˌW fˈɑɹ ɪz ɪt fɹʌm jʊɹ skˈul tə ðə bˈʊkʃɑp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Have you ever eaten zongzi?",
+   "key": "7cbce8ab",
+   "text": "Have you ever eaten zongzi?",
+   "file": "audio/s/jn-9-zk-sit-2026/7cbce8ab.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ˈitn dzˌʊŋdzˈə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Have you ever tried zongzi?",
+   "key": "a86d8166",
+   "text": "Have you ever tried zongzi?",
+   "file": "audio/s/jn-9-zk-sit-2026/a86d8166.opus",
+   "ps": "hˌæv ju ˈɛvəɹ tɹˈId dzˌʊŋdzˈə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Have you ever had zongzi?",
+   "key": "674d1f5f",
+   "text": "Have you ever had zongzi?",
+   "file": "audio/s/jn-9-zk-sit-2026/674d1f5f.opus",
+   "ps": "hˌæv ju ˈɛvəɹ hæd dzˌʊŋdzˈə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Have you eaten zongzi before?",
+   "key": "886ba3ee",
+   "text": "Have you eaten zongzi before?",
+   "file": "audio/s/jn-9-zk-sit-2026/886ba3ee.opus",
+   "ps": "hˌæv ju ˈitn dzˌʊŋdzˈə bəfˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Where were the 2024 Olympics held?",
+   "key": "6de83f46",
+   "text": "Where were the 2024 Olympics held?",
+   "file": "audio/s/jn-9-zk-sit-2026/6de83f46.opus",
+   "ps": "wˌɛɹ wɜɹ ðə twˈɛnti twˈɛnti fˈɔɹ əlˈɪmpɪks hˈɛld ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Where did the 2024 Olympics take place?",
+   "key": "64600aab",
+   "text": "Where did the 2024 Olympics take place?",
+   "file": "audio/s/jn-9-zk-sit-2026/64600aab.opus",
+   "ps": "wˌɛɹ dˈɪd ðə twˈɛnti twˈɛnti fˈɔɹ əlˈɪmpɪks tˈAk plˈAs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk23",
+   "en": "Where will the 2024 Olympics be held?",
+   "key": "f475b54c",
+   "text": "Where will the 2024 Olympics be held?",
+   "file": "audio/s/jn-9-zk-sit-2026/f475b54c.opus",
+   "ps": "wˌɛɹ wɪl ðə twˈɛnti twˈɛnti fˈɔɹ əlˈɪmpɪks bi hˈɛld ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "What color is the notebook?",
+   "key": "668017c1",
+   "text": "What color is the notebook?",
+   "file": "audio/s/jn-9-zk-sit-2026/668017c1.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðə nˈOtbˌʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "What colour is the notebook?",
+   "key": "1f17d762",
+   "text": "What colour is the notebook?",
+   "file": "audio/s/jn-9-zk-sit-2026/1f17d762.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðə nˈOtbˌʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "What color is your notebook?",
+   "key": "f04c2d41",
+   "text": "What color is your notebook?",
+   "file": "audio/s/jn-9-zk-sit-2026/f04c2d41.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz jʊɹ nˈOtbˌʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "What's the color of the notebook?",
+   "key": "fb23b9f7",
+   "text": "What's the color of the notebook?",
+   "file": "audio/s/jn-9-zk-sit-2026/fb23b9f7.opus",
+   "ps": "wˌʌts ðə kˈʌləɹ ʌv ðə nˈOtbˌʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "I often go fishing.",
+   "key": "d0c2bc62",
+   "text": "I often go fishing.",
+   "file": "audio/s/jn-9-zk-sit-2026/d0c2bc62.opus",
+   "ps": "ˌI ˈɔfᵊn ɡˌO fˈɪʃɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "I usually go fishing on weekends.",
+   "key": "1fb4cae8",
+   "text": "I usually go fishing on weekends.",
+   "file": "audio/s/jn-9-zk-sit-2026/1fb4cae8.opus",
+   "ps": "ˌI jˈuʒəwəli ɡˌO fˈɪʃɪŋ ˌɔn wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "I often go fishing by the lake.",
+   "key": "44208629",
+   "text": "I often go fishing by the lake.",
+   "file": "audio/s/jn-9-zk-sit-2026/44208629.opus",
+   "ps": "ˌI ˈɔfᵊn ɡˌO fˈɪʃɪŋ bI ðə lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "Which cup is yours?",
+   "key": "3ad4c13b",
+   "text": "Which cup is yours?",
+   "file": "audio/s/jn-9-zk-sit-2026/3ad4c13b.opus",
+   "ps": "wˌɪʧ kˈʌp ɪz jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "Which one is yours?",
+   "key": "f3890727",
+   "text": "Which one is yours?",
+   "file": "audio/s/jn-9-zk-sit-2026/f3890727.opus",
+   "ps": "wˌɪʧ wˈʌn ɪz jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "Which of the two cups is yours?",
+   "key": "0fb84626",
+   "text": "Which of the two cups is yours?",
+   "file": "audio/s/jn-9-zk-sit-2026/0fb84626.opus",
+   "ps": "wˌɪʧ ʌv ðə tˈu kˈʌps ɪz jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "Which one is your cup?",
+   "key": "d015ea52",
+   "text": "Which one is your cup?",
+   "file": "audio/s/jn-9-zk-sit-2026/d015ea52.opus",
+   "ps": "wˌɪʧ wˈʌn ɪz jʊɹ kˈʌp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "I came to school with Lily.",
+   "key": "da0653b1",
+   "text": "I came to school with Lily.",
+   "file": "audio/s/jn-9-zk-sit-2026/da0653b1.opus",
+   "ps": "ˌI kˈAm tə skˈul wɪð lˈɪli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "I walked to school with Lily.",
+   "key": "1ea7908b",
+   "text": "I walked to school with Lily.",
+   "file": "audio/s/jn-9-zk-sit-2026/1ea7908b.opus",
+   "ps": "ˌI wˈɔkt tə skˈul wɪð lˈɪli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "Lily and I came to school together.",
+   "key": "054094fc",
+   "text": "Lily and I came to school together.",
+   "file": "audio/s/jn-9-zk-sit-2026/054094fc.opus",
+   "ps": "lˈɪli ænd ˌI kˈAm tə skˈul təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "When did you go to the amusement park?",
+   "key": "8dd021c3",
+   "text": "When did you go to the amusement park?",
+   "file": "audio/s/jn-9-zk-sit-2026/8dd021c3.opus",
+   "ps": "wˌɛn dˈɪd ju ɡˌO tə ði əmjˈuzmənt pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-zk22",
+   "en": "When did you visit the amusement park?",
+   "key": "398eb46f",
+   "text": "When did you visit the amusement park?",
+   "file": "audio/s/jn-9-zk-sit-2026/398eb46f.opus",
+   "ps": "wˌɛn dˈɪd ju vˈɪzət ði əmjˈuzmənt pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "He lost his school ID card in the library.",
+   "key": "c52babca",
+   "text": "He lost his school ID card in the library.",
+   "file": "audio/s/jn-9-zk-sit-2026/c52babca.opus",
+   "ps": "hˌi lˈɔst hɪz skˈul ˌIdˈi kˈɑɹd ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "He lost it in the library.",
+   "key": "7cde416a",
+   "text": "He lost it in the library.",
+   "file": "audio/s/jn-9-zk-sit-2026/7cde416a.opus",
+   "ps": "hˌi lˈɔst ɪt ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "Bob lost his school ID card at the library.",
+   "key": "8e91debe",
+   "text": "Bob lost his school ID card at the library.",
+   "file": "audio/s/jn-9-zk-sit-2026/8e91debe.opus",
+   "ps": "bˈɑb lˈɔst hɪz skˈul ˌIdˈi kˈɑɹd æt ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "We can take the subway.",
+   "key": "9110cfc8",
+   "text": "We can take the subway.",
+   "file": "audio/s/jn-9-zk-sit-2026/9110cfc8.opus",
+   "ps": "wˌi kæn tˈAk ðə sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "We can travel by subway.",
+   "key": "ab00ec9b",
+   "text": "We can travel by subway.",
+   "file": "audio/s/jn-9-zk-sit-2026/ab00ec9b.opus",
+   "ps": "wˌi kæn tɹˈævᵊl bI sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "You can take the metro.",
+   "key": "5dc93203",
+   "text": "You can take the metro.",
+   "file": "audio/s/jn-9-zk-sit-2026/5dc93203.opus",
+   "ps": "jˌu kæn tˈAk ðə mˈɛtɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "Have you planted trees yet?",
+   "key": "723c7334",
+   "text": "Have you planted trees yet?",
+   "file": "audio/s/jn-9-zk-sit-2026/723c7334.opus",
+   "ps": "hˌæv ju plˈæntᵻd tɹˈiz jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "Have you planted any trees yet?",
+   "key": "83a97046",
+   "text": "Have you planted any trees yet?",
+   "file": "audio/s/jn-9-zk-sit-2026/83a97046.opus",
+   "ps": "hˌæv ju plˈæntᵻd ˈɛni tɹˈiz jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "Have you planted a tree yet?",
+   "key": "002f9abc",
+   "text": "Have you planted a tree yet?",
+   "file": "audio/s/jn-9-zk-sit-2026/002f9abc.opus",
+   "ps": "hˌæv ju plˈæntᵻd ɐ tɹˈi jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "She was painting a horse.",
+   "key": "9c7626a4",
+   "text": "She was painting a horse.",
+   "file": "audio/s/jn-9-zk-sit-2026/9c7626a4.opus",
+   "ps": "ʃˌi wʌz pˈAntɪŋ ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "She was drawing a horse.",
+   "key": "33c060b2",
+   "text": "She was drawing a horse.",
+   "file": "audio/s/jn-9-zk-sit-2026/33c060b2.opus",
+   "ps": "ʃˌi wʌz dɹˈYŋ ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "She was painting a picture of a horse.",
+   "key": "d4cc97a2",
+   "text": "She was painting a picture of a horse.",
+   "file": "audio/s/jn-9-zk-sit-2026/d4cc97a2.opus",
+   "ps": "ʃˌi wʌz pˈAntɪŋ ɐ pˈɪkʧəɹ ʌv ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "When was the Great Wall built?",
+   "key": "a97c516b",
+   "text": "When was the Great Wall built?",
+   "file": "audio/s/jn-9-zk-sit-2026/a97c516b.opus",
+   "ps": "wˌɛn wʌz ðə ɡɹˈAt wˈɔl bˈɪlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "When did people build the Great Wall?",
+   "key": "9552ba48",
+   "text": "When did people build the Great Wall?",
+   "file": "audio/s/jn-9-zk-sit-2026/9552ba48.opus",
+   "ps": "wˌɛn dˈɪd pˈipᵊl bˈɪld ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lx",
+   "en": "When did people start to build the Great Wall?",
+   "key": "01e344eb",
+   "text": "When did people start to build the Great Wall?",
+   "file": "audio/s/jn-9-zk-sit-2026/01e344eb.opus",
+   "ps": "wˌɛn dˈɪd pˈipᵊl stˈɑɹt tə bˈɪld ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "It will be rainy on Saturday.",
+   "key": "e8e26baa",
+   "text": "It will be rainy on Saturday.",
+   "file": "audio/s/jn-9-zk-sit-2026/e8e26baa.opus",
+   "ps": "ˌɪt wɪl bi ɹˈAni ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "It will rain on Saturday.",
+   "key": "395b4278",
+   "text": "It will rain on Saturday.",
+   "file": "audio/s/jn-9-zk-sit-2026/395b4278.opus",
+   "ps": "ˌɪt wɪl ɹˈAn ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "It's going to rain on Saturday.",
+   "key": "4787d961",
+   "text": "It's going to rain on Saturday.",
+   "file": "audio/s/jn-9-zk-sit-2026/4787d961.opus",
+   "ps": "ˌɪts ɡˈOɪŋ tə ɹˈAn ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "It's sweeping the floor.",
+   "key": "6b8ca20b",
+   "text": "It's sweeping the floor.",
+   "file": "audio/s/jn-9-zk-sit-2026/6b8ca20b.opus",
+   "ps": "ˌɪts swˈipɪŋ ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "The robot is sweeping the floor.",
+   "key": "f707f7d9",
+   "text": "The robot is sweeping the floor.",
+   "file": "audio/s/jn-9-zk-sit-2026/f707f7d9.opus",
+   "ps": "ðə ɹˈObˌɑt ɪz swˈipɪŋ ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "It's cleaning the floor.",
+   "key": "13efacca",
+   "text": "It's cleaning the floor.",
+   "file": "audio/s/jn-9-zk-sit-2026/13efacca.opus",
+   "ps": "ˌɪts klˈinɪŋ ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "When is the movie?",
+   "key": "6222aeb5",
+   "text": "When is the movie?",
+   "file": "audio/s/jn-9-zk-sit-2026/6222aeb5.opus",
+   "ps": "wˌɛn ɪz ðə mˈuvi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "What time is the movie?",
+   "key": "88e28370",
+   "text": "What time is the movie?",
+   "file": "audio/s/jn-9-zk-sit-2026/88e28370.opus",
+   "ps": "wˌʌt tˈIm ɪz ðə mˈuvi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "When does the movie start?",
+   "key": "ad77aeca",
+   "text": "When does the movie start?",
+   "file": "audio/s/jn-9-zk-sit-2026/ad77aeca.opus",
+   "ps": "wˌɛn dˈʌz ðə mˈuvi stˈɑɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "When was the fridge invented?",
+   "key": "31982dee",
+   "text": "When was the fridge invented?",
+   "file": "audio/s/jn-9-zk-sit-2026/31982dee.opus",
+   "ps": "wˌɛn wʌz ðə fɹˈɪʤ ɪnvˈɛntᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "When was the refrigerator invented?",
+   "key": "a1598edd",
+   "text": "When was the refrigerator invented?",
+   "file": "audio/s/jn-9-zk-sit-2026/a1598edd.opus",
+   "ps": "wˌɛn wʌz ðə ɹəfɹˈɪʤəɹˌATəɹ ɪnvˈɛntᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "When were fridges invented?",
+   "key": "f0672f42",
+   "text": "When were fridges invented?",
+   "file": "audio/s/jn-9-zk-sit-2026/f0672f42.opus",
+   "ps": "wˌɛn wɜɹ fɹˈɪʤᵻz ɪnvˈɛntᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "Have you taken your passport with you?",
+   "key": "27e82dac",
+   "text": "Have you taken your passport with you?",
+   "file": "audio/s/jn-9-zk-sit-2026/27e82dac.opus",
+   "ps": "hˌæv ju tˈAkən jʊɹ pˈæspˌɔɹt wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "Have you brought your passport with you?",
+   "key": "ada88766",
+   "text": "Have you brought your passport with you?",
+   "file": "audio/s/jn-9-zk-sit-2026/ada88766.opus",
+   "ps": "hˌæv ju bɹˈɔt jʊɹ pˈæspˌɔɹt wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sz",
+   "en": "Have you packed your passport?",
+   "key": "81750408",
+   "text": "Have you packed your passport?",
+   "file": "audio/s/jn-9-zk-sit-2026/81750408.opus",
+   "ps": "hˌæv ju pˈækt jʊɹ pˈæspˌɔɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "I have a stomachache.",
+   "key": "bc4a65b3",
+   "text": "I have a stomachache.",
+   "file": "audio/s/jn-9-zk-sit-2026/bc4a65b3.opus",
+   "ps": "ˌI hæv ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "My stomach hurts.",
+   "key": "8afbf69a",
+   "text": "My stomach hurts.",
+   "file": "audio/s/jn-9-zk-sit-2026/8afbf69a.opus",
+   "ps": "mˌI stˈʌmək hˈɜɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "I've got a stomachache.",
+   "key": "a6d4adb7",
+   "text": "I've got a stomachache.",
+   "file": "audio/s/jn-9-zk-sit-2026/a6d4adb7.opus",
+   "ps": "ˌIv ɡɑt ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "It was rainy.",
+   "key": "a5a82fee",
+   "text": "It was rainy.",
+   "file": "audio/s/jn-9-zk-sit-2026/a5a82fee.opus",
+   "ps": "ˌɪt wʌz ɹˈAni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "It rained.",
+   "key": "2aa123e3",
+   "text": "It rained.",
+   "file": "audio/s/jn-9-zk-sit-2026/2aa123e3.opus",
+   "ps": "ˌɪt ɹˈAnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "It was raining.",
+   "key": "98e8dc0f",
+   "text": "It was raining.",
+   "file": "audio/s/jn-9-zk-sit-2026/98e8dc0f.opus",
+   "ps": "ˌɪt wʌz ɹˈAnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "Whose football is this?",
+   "key": "7942fe4d",
+   "text": "Whose football is this?",
+   "file": "audio/s/jn-9-zk-sit-2026/7942fe4d.opus",
+   "ps": "hˌuz fˈʊtbˌɔl ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "Whose soccer ball is this?",
+   "key": "0b060310",
+   "text": "Whose soccer ball is this?",
+   "file": "audio/s/jn-9-zk-sit-2026/0b060310.opus",
+   "ps": "hˌuz sˈɑkəɹ bˈɔl ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "Whose football is that?",
+   "key": "e03ae036",
+   "text": "Whose football is that?",
+   "file": "audio/s/jn-9-zk-sit-2026/e03ae036.opus",
+   "ps": "hˌuz fˈʊtbˌɔl ɪz ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "His favourite subject is geography.",
+   "key": "6eb0f80c",
+   "text": "His favourite subject is geography.",
+   "file": "audio/s/jn-9-zk-sit-2026/6eb0f80c.opus",
+   "ps": "hˌɪz fˈAvəɹət sˈʌbʤɛkt ɪz ʤiˈɑɡɹəfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "It's geography.",
+   "key": "45e57a5e",
+   "text": "It's geography.",
+   "file": "audio/s/jn-9-zk-sit-2026/45e57a5e.opus",
+   "ps": "ˌɪts ʤiˈɑɡɹəfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "My brother's favourite subject is geography.",
+   "key": "8a3c03fc",
+   "text": "My brother's favourite subject is geography.",
+   "file": "audio/s/jn-9-zk-sit-2026/8a3c03fc.opus",
+   "ps": "mˌI bɹˈʌðəɹz fˈAvəɹət sˈʌbʤɛkt ɪz ʤiˈɑɡɹəfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "Have you ever been to the Great Wall?",
+   "key": "45b867e0",
+   "text": "Have you ever been to the Great Wall?",
+   "file": "audio/s/jn-9-zk-sit-2026/45b867e0.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-lc",
+   "en": "Have you been to the Great Wall?",
+   "key": "1d5cda78",
+   "text": "Have you been to the Great Wall?",
+   "file": "audio/s/jn-9-zk-sit-2026/1d5cda78.opus",
+   "ps": "hˌæv ju bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "Would you like some bananas?",
+   "key": "0a18f81b",
+   "text": "Would you like some bananas?",
+   "file": "audio/s/jn-9-zk-sit-2026/0a18f81b.opus",
+   "ps": "wˌʊd ju lˈIk sˌʌm bənˈænəz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "Would you like a banana?",
+   "key": "14630dc9",
+   "text": "Would you like a banana?",
+   "file": "audio/s/jn-9-zk-sit-2026/14630dc9.opus",
+   "ps": "wˌʊd ju lˈIk ɐ bənˈænə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "Would you like to eat some bananas?",
+   "key": "eba82ddc",
+   "text": "Would you like to eat some bananas?",
+   "file": "audio/s/jn-9-zk-sit-2026/eba82ddc.opus",
+   "ps": "wˌʊd ju lˈIk tʊ ˈit sˌʌm bənˈænəz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "Do you like bananas?",
+   "key": "c6d8ae29",
+   "text": "Do you like bananas?",
+   "file": "audio/s/jn-9-zk-sit-2026/c6d8ae29.opus",
+   "ps": "dˈu ju lˈIk bənˈænəz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I went to the Tea Museum.",
+   "key": "c4214578",
+   "text": "I went to the Tea Museum.",
+   "file": "audio/s/jn-9-zk-sit-2026/c4214578.opus",
+   "ps": "ˌI wˈɛnt tə ðə tˈi mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "We went to the Tea Museum.",
+   "key": "6079f39d",
+   "text": "We went to the Tea Museum.",
+   "file": "audio/s/jn-9-zk-sit-2026/6079f39d.opus",
+   "ps": "wˌi wˈɛnt tə ðə tˈi mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I visited the Tea Museum.",
+   "key": "ca580b25",
+   "text": "I visited the Tea Museum.",
+   "file": "audio/s/jn-9-zk-sit-2026/ca580b25.opus",
+   "ps": "ˌI vˈɪzɪTᵻd ðə tˈi mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I went to the Tea Museum with my classmates.",
+   "key": "7f336db8",
+   "text": "I went to the Tea Museum with my classmates.",
+   "file": "audio/s/jn-9-zk-sit-2026/7f336db8.opus",
+   "ps": "ˌI wˈɛnt tə ðə tˈi mjuzˈiəm wɪð mI klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "How often do you visit your grandparents?",
+   "key": "b3b4f7c5",
+   "text": "How often do you visit your grandparents?",
+   "file": "audio/s/jn-9-zk-sit-2026/b3b4f7c5.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju vˈɪzət jʊɹ ɡɹˈændpˌɛɹənts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "How often do you go to see your grandparents?",
+   "key": "104b7be0",
+   "text": "How often do you go to see your grandparents?",
+   "file": "audio/s/jn-9-zk-sit-2026/104b7be0.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju ɡˌO tə sˈi jʊɹ ɡɹˈændpˌɛɹənts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "How often do you go to your grandparents' home?",
+   "key": "d5b8f551",
+   "text": "How often do you go to your grandparents' home?",
+   "file": "audio/s/jn-9-zk-sit-2026/d5b8f551.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju ɡˌO tə jʊɹ ɡɹˈændpˌɛɹənts hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "How often do you visit your grandpa and grandma?",
+   "key": "45ef2212",
+   "text": "How often do you visit your grandpa and grandma?",
+   "file": "audio/s/jn-9-zk-sit-2026/45ef2212.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju vˈɪzət jʊɹ ɡɹˈændpˌɑ ænd ɡɹˈændmˌɑ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I have had it for two years.",
+   "key": "2522cc0b",
+   "text": "I have had it for two years.",
+   "file": "audio/s/jn-9-zk-sit-2026/2522cc0b.opus",
+   "ps": "ˌI hæv hæd ɪt fɔɹ tˈu jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I have had the dog for two years.",
+   "key": "3e48cf15",
+   "text": "I have had the dog for two years.",
+   "file": "audio/s/jn-9-zk-sit-2026/3e48cf15.opus",
+   "ps": "ˌI hæv hæd ðə dˈɔɡ fɔɹ tˈu jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "I have kept it for two years.",
+   "key": "c11ffa4e",
+   "text": "I have kept it for two years.",
+   "file": "audio/s/jn-9-zk-sit-2026/c11ffa4e.opus",
+   "ps": "ˌI hæv kˈɛpt ɪt fɔɹ tˈu jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "When was the Jinan Yellow River Bridge built?",
+   "key": "9609e113",
+   "text": "When was the Jinan Yellow River Bridge built?",
+   "file": "audio/s/jn-9-zk-sit-2026/9609e113.opus",
+   "ps": "wˌɛn wʌz ðə ʤˌinˈɑn jˈɛlO ɹˈɪvəɹ bɹˈɪʤ bˈɪlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "When was the bridge built?",
+   "key": "2fabe985",
+   "text": "When was the bridge built?",
+   "file": "audio/s/jn-9-zk-sit-2026/2fabe985.opus",
+   "ps": "wˌɛn wʌz ðə bɹˈɪʤ bˈɪlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "When did people build the Jinan Yellow River Bridge?",
+   "key": "8b4e507e",
+   "text": "When did people build the Jinan Yellow River Bridge?",
+   "file": "audio/s/jn-9-zk-sit-2026/8b4e507e.opus",
+   "ps": "wˌɛn dˈɪd pˈipᵊl bˈɪld ðə ʤˌinˈɑn jˈɛlO ɹˈɪvəɹ bɹˈɪʤ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-tq",
+   "en": "When was the Jinan Yellow River Bridge completed?",
+   "key": "2e5a321c",
+   "text": "When was the Jinan Yellow River Bridge completed?",
+   "file": "audio/s/jn-9-zk-sit-2026/2e5a321c.opus",
+   "ps": "wˌɛn wʌz ðə ʤˌinˈɑn jˈɛlO ɹˈɪvəɹ bɹˈɪʤ kəmplˈiTᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I go to school by bus.",
+   "key": "51b3105a",
+   "text": "I go to school by bus.",
+   "file": "audio/s/jn-9-zk-sit-2026/51b3105a.opus",
+   "ps": "ˌI ɡˌO tə skˈul bI bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I take the bus to school.",
+   "key": "57e344d1",
+   "text": "I take the bus to school.",
+   "file": "audio/s/jn-9-zk-sit-2026/57e344d1.opus",
+   "ps": "ˌI tˈAk ðə bˈʌs tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I usually go to school by bus.",
+   "key": "c3887c11",
+   "text": "I usually go to school by bus.",
+   "file": "audio/s/jn-9-zk-sit-2026/c3887c11.opus",
+   "ps": "ˌI jˈuʒəwəli ɡˌO tə skˈul bI bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "What does Lucy look like?",
+   "key": "c3dd8af6",
+   "text": "What does Lucy look like?",
+   "file": "audio/s/jn-9-zk-sit-2026/c3dd8af6.opus",
+   "ps": "wˌʌt dˈʌz lˈusi lˈʊk lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "What kind of hair does Lucy have?",
+   "key": "e42ad39f",
+   "text": "What kind of hair does Lucy have?",
+   "file": "audio/s/jn-9-zk-sit-2026/e42ad39f.opus",
+   "ps": "wˌʌt kˈInd ʌv hˈɛɹ dˈʌz lˈusi hˈæv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "Can you tell me what Lucy looks like?",
+   "key": "6fa3ea1c",
+   "text": "Can you tell me what Lucy looks like?",
+   "file": "audio/s/jn-9-zk-sit-2026/6fa3ea1c.opus",
+   "ps": "kˌæn ju tˈɛl mˌi wˌʌt lˈusi lˈʊks lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "She should see a dentist.",
+   "key": "e740f16b",
+   "text": "She should see a dentist.",
+   "file": "audio/s/jn-9-zk-sit-2026/e740f16b.opus",
+   "ps": "ʃˌi ʃˌʊd sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "She should go to the dentist.",
+   "key": "0af2908f",
+   "text": "She should go to the dentist.",
+   "file": "audio/s/jn-9-zk-sit-2026/0af2908f.opus",
+   "ps": "ʃˌi ʃˌʊd ɡˌO tə ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "She should see a dentist right away.",
+   "key": "3a4f0b1d",
+   "text": "She should see a dentist right away.",
+   "file": "audio/s/jn-9-zk-sit-2026/3a4f0b1d.opus",
+   "ps": "ʃˌi ʃˌʊd sˈi ɐ dˈɛntɪst ɹˈIt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I was walking my dog.",
+   "key": "b48732bc",
+   "text": "I was walking my dog.",
+   "file": "audio/s/jn-9-zk-sit-2026/b48732bc.opus",
+   "ps": "ˌI wʌz wˈɔkɪŋ mI dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I was walking the dog.",
+   "key": "10899bcb",
+   "text": "I was walking the dog.",
+   "file": "audio/s/jn-9-zk-sit-2026/10899bcb.opus",
+   "ps": "ˌI wʌz wˈɔkɪŋ ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "I was taking my dog for a walk.",
+   "key": "9d5a7348",
+   "text": "I was taking my dog for a walk.",
+   "file": "audio/s/jn-9-zk-sit-2026/9d5a7348.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ mI dˈɔɡ fɔɹ ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "Who wrote the poem?",
+   "key": "5b86ab9d",
+   "text": "Who wrote the poem?",
+   "file": "audio/s/jn-9-zk-sit-2026/5b86ab9d.opus",
+   "ps": "hˌu ɹˈOt ðə pˈOəm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "Who was the poem written by?",
+   "key": "5905c095",
+   "text": "Who was the poem written by?",
+   "file": "audio/s/jn-9-zk-sit-2026/5905c095.opus",
+   "ps": "hˌu wʌz ðə pˈOəm ɹˈɪtn bˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-hy",
+   "en": "Who is the writer of this poem?",
+   "key": "422e0832",
+   "text": "Who is the writer of this poem?",
+   "file": "audio/s/jn-9-zk-sit-2026/422e0832.opus",
+   "ps": "hˌu ɪz ðə ɹˈITəɹ ʌv ðɪs pˈOəm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "It is an umbrella.",
+   "key": "6bcb5aa9",
+   "text": "It is an umbrella.",
+   "file": "audio/s/jn-9-zk-sit-2026/6bcb5aa9.opus",
+   "ps": "ˌɪt ɪz ɐn ˌʌmbɹˈɛlə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "This is an umbrella.",
+   "key": "1ba1e0f8",
+   "text": "This is an umbrella.",
+   "file": "audio/s/jn-9-zk-sit-2026/1ba1e0f8.opus",
+   "ps": "ðˌɪs ɪz ɐn ˌʌmbɹˈɛlə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "I flew a kite.",
+   "key": "db9bf46e",
+   "text": "I flew a kite.",
+   "file": "audio/s/jn-9-zk-sit-2026/db9bf46e.opus",
+   "ps": "ˌI flˈu ɐ kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "I flew kites.",
+   "key": "20470924",
+   "text": "I flew kites.",
+   "file": "audio/s/jn-9-zk-sit-2026/20470924.opus",
+   "ps": "ˌI flˈu kˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "I flew a kite last weekend.",
+   "key": "05a883b9",
+   "text": "I flew a kite last weekend.",
+   "file": "audio/s/jn-9-zk-sit-2026/05a883b9.opus",
+   "ps": "ˌI flˈu ɐ kˈIt lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Why does she like koalas?",
+   "key": "77ca9abb",
+   "text": "Why does she like koalas?",
+   "file": "audio/s/jn-9-zk-sit-2026/77ca9abb.opus",
+   "ps": "wˌI dˈʌz ʃi lˈIk kOˈɑləz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Why does she love koalas?",
+   "key": "ad91d048",
+   "text": "Why does she love koalas?",
+   "file": "audio/s/jn-9-zk-sit-2026/ad91d048.opus",
+   "ps": "wˌI dˈʌz ʃi lˈʌv kOˈɑləz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Why does she like the koalas?",
+   "key": "eadf2950",
+   "text": "Why does she like the koalas?",
+   "file": "audio/s/jn-9-zk-sit-2026/eadf2950.opus",
+   "ps": "wˌI dˈʌz ʃi lˈIk ðə kOˈɑləz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Because I was playing the violin.",
+   "key": "21332051",
+   "text": "Because I was playing the violin.",
+   "file": "audio/s/jn-9-zk-sit-2026/21332051.opus",
+   "ps": "bəkˈʌz ˌI wʌz plˈAɪŋ ðə vˌIəlˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "I was playing the violin.",
+   "key": "006ecf15",
+   "text": "I was playing the violin.",
+   "file": "audio/s/jn-9-zk-sit-2026/006ecf15.opus",
+   "ps": "ˌI wʌz plˈAɪŋ ðə vˌIəlˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Because I was playing the violin at eight last night.",
+   "key": "3ac493b1",
+   "text": "Because I was playing the violin at eight last night.",
+   "file": "audio/s/jn-9-zk-sit-2026/3ac493b1.opus",
+   "ps": "bəkˈʌz ˌI wʌz plˈAɪŋ ðə vˌIəlˈɪn æt ˈAt lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Has he ever been to an amusement park?",
+   "key": "1c1d5ed4",
+   "text": "Has he ever been to an amusement park?",
+   "file": "audio/s/jn-9-zk-sit-2026/1c1d5ed4.opus",
+   "ps": "hˌæz hi ˈɛvəɹ bɪn tə ɐn əmjˈuzmənt pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Has he ever visited an amusement park?",
+   "key": "55aeb54b",
+   "text": "Has he ever visited an amusement park?",
+   "file": "audio/s/jn-9-zk-sit-2026/55aeb54b.opus",
+   "ps": "hˌæz hi ˈɛvəɹ vˈɪzɪTᵻd ɐn əmjˈuzmənt pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-gx",
+   "en": "Has he been to the amusement park?",
+   "key": "68cbbd1a",
+   "text": "Has he been to the amusement park?",
+   "file": "audio/s/jn-9-zk-sit-2026/68cbbd1a.opus",
+   "ps": "hˌæz hi bɪn tə ði əmjˈuzmənt pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How much are these socks?",
+   "key": "be00593f",
+   "text": "How much are these socks?",
+   "file": "audio/s/jn-9-zk-sit-2026/be00593f.opus",
+   "ps": "hˌW mˈʌʧ ɑɹ ðiz sˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How much do these socks cost?",
+   "key": "d413f17b",
+   "text": "How much do these socks cost?",
+   "file": "audio/s/jn-9-zk-sit-2026/d413f17b.opus",
+   "ps": "hˌW mˈʌʧ dˈu ðiz sˈɑks kˈɔst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "What's the price of these socks?",
+   "key": "fd6bb393",
+   "text": "What's the price of these socks?",
+   "file": "audio/s/jn-9-zk-sit-2026/fd6bb393.opus",
+   "ps": "wˌʌts ðə pɹˈIs ʌv ðiz sˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "She is cooking.",
+   "key": "42032e5b",
+   "text": "She is cooking.",
+   "file": "audio/s/jn-9-zk-sit-2026/42032e5b.opus",
+   "ps": "ʃˌi ɪz kˈʊkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "She is cooking dinner.",
+   "key": "e443b019",
+   "text": "She is cooking dinner.",
+   "file": "audio/s/jn-9-zk-sit-2026/e443b019.opus",
+   "ps": "ʃˌi ɪz kˈʊkɪŋ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "She is making dinner.",
+   "key": "e9b34c5e",
+   "text": "She is making dinner.",
+   "file": "audio/s/jn-9-zk-sit-2026/e9b34c5e.opus",
+   "ps": "ʃˌi ɪz mˈAkɪŋ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "Did you use to wear glasses?",
+   "key": "9d73756b",
+   "text": "Did you use to wear glasses?",
+   "file": "audio/s/jn-9-zk-sit-2026/9d73756b.opus",
+   "ps": "dˈɪd ju jˈus tə wˈɛɹ ɡlˈæsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "Did you wear glasses before?",
+   "key": "20ccf264",
+   "text": "Did you wear glasses before?",
+   "file": "audio/s/jn-9-zk-sit-2026/20ccf264.opus",
+   "ps": "dˈɪd ju wˈɛɹ ɡlˈæsᵻz bəfˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "Did you wear glasses in the past?",
+   "key": "cffb4e55",
+   "text": "Did you wear glasses in the past?",
+   "file": "audio/s/jn-9-zk-sit-2026/cffb4e55.opus",
+   "ps": "dˈɪd ju wˈɛɹ ɡlˈæsᵻz ɪn ðə pˈæst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "What is the app used for?",
+   "key": "ae4f1e72",
+   "text": "What is the app used for?",
+   "file": "audio/s/jn-9-zk-sit-2026/ae4f1e72.opus",
+   "ps": "wˌʌt ɪz ði ˈæp jˈuzd fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "What is the app for?",
+   "key": "cd0a9da7",
+   "text": "What is the app for?",
+   "file": "audio/s/jn-9-zk-sit-2026/cd0a9da7.opus",
+   "ps": "wˌʌt ɪz ði ˈæp fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How long have you had the scarf?",
+   "key": "bf5897ea",
+   "text": "How long have you had the scarf?",
+   "file": "audio/s/jn-9-zk-sit-2026/bf5897ea.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðə skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How long have you had this scarf?",
+   "key": "8daa1aa1",
+   "text": "How long have you had this scarf?",
+   "file": "audio/s/jn-9-zk-sit-2026/8daa1aa1.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðɪs skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How long have you kept the scarf?",
+   "key": "ec69ccdd",
+   "text": "How long have you kept the scarf?",
+   "file": "audio/s/jn-9-zk-sit-2026/ec69ccdd.opus",
+   "ps": "hˌW lˈɔŋ hæv ju kˈɛpt ðə skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-zq",
+   "en": "How long have you owned the scarf?",
+   "key": "700eab9a",
+   "text": "How long have you owned the scarf?",
+   "file": "audio/s/jn-9-zk-sit-2026/700eab9a.opus",
+   "ps": "hˌW lˈɔŋ hæv ju ˈOnd ðə skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I have a toothache.",
+   "key": "05627472",
+   "text": "I have a toothache.",
+   "file": "audio/s/jn-9-zk-sit-2026/05627472.opus",
+   "ps": "ˌI hæv ɐ tˈuθˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I have a bad toothache.",
+   "key": "25e8be0b",
+   "text": "I have a bad toothache.",
+   "file": "audio/s/jn-9-zk-sit-2026/25e8be0b.opus",
+   "ps": "ˌI hæv ɐ bˈæd tˈuθˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "My tooth hurts.",
+   "key": "17f3409f",
+   "text": "My tooth hurts.",
+   "file": "audio/s/jn-9-zk-sit-2026/17f3409f.opus",
+   "ps": "mˌI tˈuθ hˈɜɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "My teeth hurt.",
+   "key": "d8ed4160",
+   "text": "My teeth hurt.",
+   "file": "audio/s/jn-9-zk-sit-2026/d8ed4160.opus",
+   "ps": "mˌI tˈiθ hˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "Is the shirt made of cotton?",
+   "key": "e4d49ad8",
+   "text": "Is the shirt made of cotton?",
+   "file": "audio/s/jn-9-zk-sit-2026/e4d49ad8.opus",
+   "ps": "ˌɪz ðə ʃˈɜɹt mˌAd ʌv kˈɑtn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "Is this shirt made of cotton?",
+   "key": "b17ac3c9",
+   "text": "Is this shirt made of cotton?",
+   "file": "audio/s/jn-9-zk-sit-2026/b17ac3c9.opus",
+   "ps": "ˌɪz ðɪs ʃˈɜɹt mˌAd ʌv kˈɑtn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "Is your shirt made of cotton?",
+   "key": "5be226f6",
+   "text": "Is your shirt made of cotton?",
+   "file": "audio/s/jn-9-zk-sit-2026/5be226f6.opus",
+   "ps": "ˌɪz jʊɹ ʃˈɜɹt mˌAd ʌv kˈɑtn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "What was she doing?",
+   "key": "862767c0",
+   "text": "What was she doing?",
+   "file": "audio/s/jn-9-zk-sit-2026/862767c0.opus",
+   "ps": "wˌʌt wʌz ʃi dˈuɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "What was the girl doing?",
+   "key": "2ebb2c53",
+   "text": "What was the girl doing?",
+   "file": "audio/s/jn-9-zk-sit-2026/2ebb2c53.opus",
+   "ps": "wˌʌt wʌz ðə ɡˈɜɹl dˈuɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "What was she doing at that time?",
+   "key": "55a328b7",
+   "text": "What was she doing at that time?",
+   "file": "audio/s/jn-9-zk-sit-2026/55a328b7.opus",
+   "ps": "wˌʌt wʌz ʃi dˈuɪŋ æt ðˈæt tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "What was she doing when the rainstorm came?",
+   "key": "824470de",
+   "text": "What was she doing when the rainstorm came?",
+   "file": "audio/s/jn-9-zk-sit-2026/824470de.opus",
+   "ps": "wˌʌt wʌz ʃi dˈuɪŋ wˌɛn ðə ɹˈAnstˌɔɹm kˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I went there by plane.",
+   "key": "4e89df07",
+   "text": "I went there by plane.",
+   "file": "audio/s/jn-9-zk-sit-2026/4e89df07.opus",
+   "ps": "ˌI wˈɛnt ðɛɹ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I went to Changsha by plane.",
+   "key": "bc07377b",
+   "text": "I went to Changsha by plane.",
+   "file": "audio/s/jn-9-zk-sit-2026/bc07377b.opus",
+   "ps": "ˌI wˈɛnt tə ʧˌæŋʃˈɑ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I got there by air.",
+   "key": "ca5480e5",
+   "text": "I got there by air.",
+   "file": "audio/s/jn-9-zk-sit-2026/ca5480e5.opus",
+   "ps": "ˌI ɡɑt ðɛɹ bI ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "I took a plane.",
+   "key": "51c47a10",
+   "text": "I took a plane.",
+   "file": "audio/s/jn-9-zk-sit-2026/51c47a10.opus",
+   "ps": "ˌI tˈʊk ɐ plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "They set off firecrackers.",
+   "key": "4525f5de",
+   "text": "They set off firecrackers.",
+   "file": "audio/s/jn-9-zk-sit-2026/4525f5de.opus",
+   "ps": "ðˌA sˈɛt ˈɔf fˈIəɹkɹˌækəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "People set off firecrackers.",
+   "key": "018214df",
+   "text": "People set off firecrackers.",
+   "file": "audio/s/jn-9-zk-sit-2026/018214df.opus",
+   "ps": "pˈipᵊl sˈɛt ˈɔf fˈIəɹkɹˌækəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "They let off firecrackers.",
+   "key": "acb61b97",
+   "text": "They let off firecrackers.",
+   "file": "audio/s/jn-9-zk-sit-2026/acb61b97.opus",
+   "ps": "ðˌA lˈɛt ˈɔf fˈIəɹkɹˌækəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-py",
+   "en": "They light firecrackers.",
+   "key": "f232117b",
+   "text": "They light firecrackers.",
+   "file": "audio/s/jn-9-zk-sit-2026/f232117b.opus",
+   "ps": "ðˌA lˈIt fˈIəɹkɹˌækəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "How often do you go to the movies?",
+   "key": "2134cd37",
+   "text": "How often do you go to the movies?",
+   "file": "audio/s/jn-9-zk-sit-2026/2134cd37.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju ɡˌO tə ðə mˈuviz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "How often do you go to the cinema?",
+   "key": "eb278bc1",
+   "text": "How often do you go to the cinema?",
+   "file": "audio/s/jn-9-zk-sit-2026/eb278bc1.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju ɡˌO tə ðə sˈɪnəmə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "How often do you watch movies?",
+   "key": "57462234",
+   "text": "How often do you watch movies?",
+   "file": "audio/s/jn-9-zk-sit-2026/57462234.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju wˈɑʧ mˈuviz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "Does Binbin have to wear a school uniform?",
+   "key": "e3948136",
+   "text": "Does Binbin have to wear a school uniform?",
+   "file": "audio/s/jn-9-zk-sit-2026/e3948136.opus",
+   "ps": "dˈʌz bˌinbˈin hæv tə wˈɛɹ ɐ skˈul jˈunəfˌɔɹm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "Does Binbin have to wear his school uniform?",
+   "key": "6ae45c8d",
+   "text": "Does Binbin have to wear his school uniform?",
+   "file": "audio/s/jn-9-zk-sit-2026/6ae45c8d.opus",
+   "ps": "dˈʌz bˌinbˈin hæv tə wˈɛɹ hɪz skˈul jˈunəfˌɔɹm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "Does he have to wear a school uniform?",
+   "key": "44b9c3f1",
+   "text": "Does he have to wear a school uniform?",
+   "file": "audio/s/jn-9-zk-sit-2026/44b9c3f1.opus",
+   "ps": "dˈʌz hi hæv tə wˈɛɹ ɐ skˈul jˈunəfˌɔɹm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "He is washing his car.",
+   "key": "b4f3d071",
+   "text": "He is washing his car.",
+   "file": "audio/s/jn-9-zk-sit-2026/b4f3d071.opus",
+   "ps": "hˌi ɪz wˈɔʃɪŋ hɪz kˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "He is washing the car outside.",
+   "key": "b2c68eed",
+   "text": "He is washing the car outside.",
+   "file": "audio/s/jn-9-zk-sit-2026/b2c68eed.opus",
+   "ps": "hˌi ɪz wˈɔʃɪŋ ðə kˈɑɹ ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "He is cleaning his car.",
+   "key": "5c0b2edf",
+   "text": "He is cleaning his car.",
+   "file": "audio/s/jn-9-zk-sit-2026/5c0b2edf.opus",
+   "ps": "hˌi ɪz klˈinɪŋ hɪz kˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "I was talking on the phone.",
+   "key": "c477ed8f",
+   "text": "I was talking on the phone.",
+   "file": "audio/s/jn-9-zk-sit-2026/c477ed8f.opus",
+   "ps": "ˌI wʌz tˈɔkɪŋ ˌɔn ðə fˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "I was making a phone call.",
+   "key": "44a4bb63",
+   "text": "I was making a phone call.",
+   "file": "audio/s/jn-9-zk-sit-2026/44a4bb63.opus",
+   "ps": "ˌI wʌz mˈAkɪŋ ɐ fˈOn kˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "I was on the phone.",
+   "key": "aecbd46d",
+   "text": "I was on the phone.",
+   "file": "audio/s/jn-9-zk-sit-2026/aecbd46d.opus",
+   "ps": "ˌI wʌz ˌɔn ðə fˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "The grass was cut yesterday.",
+   "key": "45ecd7e3",
+   "text": "The grass was cut yesterday.",
+   "file": "audio/s/jn-9-zk-sit-2026/45ecd7e3.opus",
+   "ps": "ðə ɡɹˈæs wʌz kˈʌt jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "Someone cut the grass yesterday.",
+   "key": "0c9a5d5c",
+   "text": "Someone cut the grass yesterday.",
+   "file": "audio/s/jn-9-zk-sit-2026/0c9a5d5c.opus",
+   "ps": "sˈʌmwˌʌn kˈʌt ðə ɡɹˈæs jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-ym-sh",
+   "en": "The grass was mowed yesterday.",
+   "key": "24ed816f",
+   "text": "The grass was mowed yesterday.",
+   "file": "audio/s/jn-9-zk-sit-2026/24ed816f.opus",
+   "ps": "ðə ɡɹˈæs wʌz mˈOd jˈɛstəɹdˌA ."
+  }
+ ]
+}

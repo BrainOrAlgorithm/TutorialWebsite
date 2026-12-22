@@ -1,0 +1,16 @@
+jn-9-zk-sit-2026: 221 clips, 209 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 1 now pass
+LISTEN jn-9-zk-sit-2026: clips 221 first 209 other seed 2 left 11
+LEFT s 8d06d128 | Chen Jie is playing the erhu. | Chen Jia is playing the Erhu. / Chen jazz playing the or who? | 0.167 []
+LEFT s 7cbce8ab | Have you ever eaten zongzi? | Have you ever eaten zonza? / Have you ever eaten Zunza? | 0.176 []
+LEFT s a86d8166 | Have you ever tried zongzi? | Have you ever tried ZUNZA? / Have you ever tried Zunza? | 0.167 []
+LEFT s 674d1f5f | Have you ever had zongzi? | Have you ever had Zonza? / Have you ever had Zunzi? | 0.118 []
+LEFT s 886ba3ee | Have you eaten zongzi before? | Have you eaten Zonza before? / Have you eaten Zonza before? | 0.111 []
+LEFT s 9609e113 | When was the Jinan Yellow River Bridge built? | When was the Genon Yellow River Bridge built? / When was the Genon Yellow River Bridge built? | 0.033 []
+LEFT s 8b4e507e | When did people build the Jinan Yellow River Bridge? | When did people build the Genon Yellow River Bridge? / When did people build the Genome Yellow River Bridge? | 0.059 []
+LEFT s 2e5a321c | When was the Jinan Yellow River Bridge completed? | When was the Genon, Yellow River Bridge completed? / When was the Genon Yellow River Bridge completed? | 0.029 []
+LEFT s 9d73756b | Did you use to wear glasses? | Did you used to wear glasses? / Did you used to wear glasses? | 0.053 []
+LEFT s e3948136 | Does Binbin have to wear a school uniform? | Does Bean Bean have to wear a school uniform? / Does Bean Bean have to wear a school uniform? | 0.067 []
+LEFT s 6ae45c8d | Does Binbin have to wear his school uniform? | Does Bean Bean have to wear his school uniform? / Does Bean Bean have to wear his school uniform? | 0.062 []
