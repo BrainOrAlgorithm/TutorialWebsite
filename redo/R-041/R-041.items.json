@@ -1,0 +1,150 @@
+{
+ "id": "R-041",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "ill",
+   "pos": "adj.",
+   "key": "ill",
+   "text": "ill.",
+   "ps": "ˈɪl .",
+   "file": "audio/w/ill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at",
+   "pos": "",
+   "key": "at",
+   "text": "at.",
+   "ps": "ˈæt .",
+   "file": "audio/w/at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than",
+   "pos": "conj.",
+   "key": "than",
+   "text": "than.",
+   "ps": "ðˈæn .",
+   "file": "audio/w/than.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have strengths in",
+   "pos": "phr.",
+   "key": "have-strengths-in",
+   "text": "have strengths in.",
+   "ps": "hæv stɹˈɛŋθs ˈɪn .",
+   "file": "audio/w/have-strengths-in.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, Gongming Yi saw a cow on the farm.",
+   "key": "a540a120",
+   "text": "One day, Gongming Yi saw a cow on the farm.",
+   "file": "audio/s/R-041/a540a120.opus",
+   "ps": "wˈʌn dˈA , ɡˌʊŋmˈiŋ jˈi sˈɔ ɐ kˈW ˌɔn ðə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Sounds interesting. What time shall we meet?",
+   "key": "c3cd0f2e",
+   "text": "Tom: Sounds interesting. What time shall we meet?",
+   "file": "audio/s/R-041/c3cd0f2e.opus",
+   "ps": "tˈɑm : sˈWndz ˈɪntɹəstɪŋ . wˌʌt tˈIm ʃˌæl wi mˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you help me hang the photo on the wall?",
+   "key": "9df37c37",
+   "text": "Can you help me hang the photo on the wall?",
+   "file": "audio/s/R-041/9df37c37.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi hˈæŋ ðə fˈOTˌO ˌɔn ðə wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Also, a smiling photo is not the only good photo.",
+   "key": "2111e933",
+   "text": "Also, a smiling photo is not the only good photo.",
+   "file": "audio/s/R-041/2111e933.opus",
+   "ps": "ˈɔlsO , ɐ smˈIlɪŋ fˈOTˌO ɪz nˌɑt ði ˈOnli ɡˈʊd fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Say \"Hello, Carlos.\"",
+   "key": "c7e30662",
+   "text": "Say \"Hello, Carlos.\"",
+   "file": "audio/s/R-041/c7e30662.opus",
+   "ps": "sˈA “ həlˈO , kˈɑɹlOs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But drawing is not a good way to have fun in nature.",
+   "key": "d0cfb432",
+   "text": "But drawing is not a good way to have fun in nature.",
+   "file": "audio/s/R-041/d0cfb432.opus",
+   "ps": "bˌʌt dɹˈɔɪŋ ɪz nˌɑt ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Spain, studies on peach trees showed the system to be 90% correct in flower counts, which is much better than the 30% to 50% mistakes made by humans, according to researchers.",
+   "key": "9fbee261",
+   "text": "In Spain, studies on peach trees showed the system to be 90% correct in flower counts, which is much better than the 30% to 50% mistakes made by humans, according to researchers.",
+   "file": "audio/s/R-041/9fbee261.opus",
+   "ps": "ɪn spˈAn , stˈʌdiz ˌɔn pˈiʧ tɹˈiz ʃˈOd ðə sˈɪstəm tə bi nˈInti pəɹsˈɛnt kəɹˈɛkt ɪn flˈWəɹ kˈWnts , wˌɪʧ ɪz mˈʌʧ bˈɛTəɹ ðən ðə θˈɜɹTi pəɹsˈɛnt tə fˈɪfti pəɹsˈɛnt məstˈAks mˌAd bI hjˈumənz , əkˈɔɹdɪŋ tə ɹəsˈɜɹʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She showed me some photos of her trip.",
+   "key": "e8ce2263",
+   "text": "She showed me some photos of her trip.",
+   "file": "audio/s/R-041/e8ce2263.opus",
+   "ps": "ʃˌi ʃˈOd mˌi sˌʌm fˈOTˌOz ʌv hɜɹ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who we want:",
+   "key": "ca247e85",
+   "text": "Who we want.",
+   "file": "audio/s/R-041/ca247e85.opus",
+   "ps": "hˌu wi wˈɑnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Photography",
+   "key": "f7926338",
+   "text": "Photography.",
+   "file": "audio/s/R-041/f7926338.opus",
+   "ps": "fətˈɑɡɹəfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy felt nervous about talking to the policemen.",
+   "key": "ecbab97c",
+   "text": "The boy felt nervous about talking to the policemen.",
+   "file": "audio/s/R-041/ecbab97c.opus",
+   "ps": "ðə bˈY fˈɛlt nˈɜɹvəs əbˈWt tˈɔkɪŋ tə ðə pəlˈismɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Warning (If it cannot work well): Don't take it apart by yourself. / Ask your parents or teachers for help. / Call the service hotline: 400-880-5678.",
+   "key": "69e585ac",
+   "text": "Warning (If it cannot work well): Don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline: four zero zero, eight eight zero, five six seven eight.",
+   "file": "audio/s/R-041/69e585ac.opus",
+   "ps": "wˈɔɹnɪŋ ( ˌɪf ɪt kənˈɑt wˈɜɹk wˈɛl  : dˈOnt tˈAk ɪt əpˈɑɹt bI jəɹsˈɛlf . ˈæsk jʊɹ pˈɛɹᵊnts ɔɹ tˈiʧəɹz fɔɹ hˈɛlp . kˈɔl ðə sˈɜɹvəs hˈɑtlˌIn : fˈɔɹ zˈɪɹO zˈɪɹO , ˈAt ˈAt zˈɪɹO , fˈIv sˈɪks sˈɛvən ˈAt ."
+  }
+ ]
+}
