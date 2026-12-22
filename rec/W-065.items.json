@@ -1,0 +1,2139 @@
+{
+ "id": "W-065",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "That sounds good.",
+   "pos": "",
+   "key": "that-sounds-good~18f271f9",
+   "text": "That sounds good.",
+   "ps": "ðˈæt sˈWndz ɡˈʊd .",
+   "file": "audio/w/that-sounds-good~18f271f9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that way",
+   "pos": "phr.",
+   "key": "that-way",
+   "text": "that way.",
+   "ps": "ðˈæt wˈA .",
+   "file": "audio/w/that-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the",
+   "pos": "art.",
+   "key": "the",
+   "text": "the.",
+   "ps": "ðə .",
+   "file": "audio/w/the.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the",
+   "pos": "",
+   "key": "the",
+   "text": "the.",
+   "ps": "ðə .",
+   "file": "audio/w/the.opus"
+  },
+  {
+   "kind": "w",
+   "w": "The Analects of Confucius",
+   "pos": "n.",
+   "key": "the-analects-of-confucius~cc168039",
+   "text": "The Analects of Confucius.",
+   "ps": "ði ˈænᵊlˌɛkts ʌv kənfjˈuʃəs .",
+   "file": "audio/w/the-analects-of-confucius~cc168039.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the answer to ...",
+   "pos": "phr.",
+   "key": "the-answer-to~5276a7b9",
+   "text": "the answer to something.",
+   "ps": "ði ˈænsəɹ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-answer-to~5276a7b9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the answer to ... ……",
+   "pos": "",
+   "key": "the-answer-to~8490ab9b",
+   "text": "the answer to something.",
+   "ps": "ði ˈænsəɹ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-answer-to~8490ab9b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Atlantic Ocean",
+   "pos": "phr.",
+   "key": "the-atlantic-ocean~b5341b46",
+   "text": "the Atlantic Ocean.",
+   "ps": "ði ətlˈæntɪk ˈOʃən .",
+   "file": "audio/w/the-atlantic-ocean~b5341b46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best",
+   "pos": "phr.",
+   "key": "the-best",
+   "text": "the best.",
+   "ps": "ðə bˈɛst .",
+   "file": "audio/w/the-best.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best",
+   "pos": "",
+   "key": "the-best",
+   "text": "the best.",
+   "ps": "ðə bˈɛst .",
+   "file": "audio/w/the-best.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best possible",
+   "pos": "phr.",
+   "key": "the-best-possible",
+   "text": "the best possible.",
+   "ps": "ðə bˈɛst pˈɑsəbᵊl .",
+   "file": "audio/w/the-best-possible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best version of oneself",
+   "pos": "",
+   "key": "the-best-version-of-oneself",
+   "text": "the best version of oneself.",
+   "ps": "ðə bˈɛst vˈɜɹʒən ʌv wˌʌnsˈɛlf .",
+   "file": "audio/w/the-best-version-of-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best way to do",
+   "pos": "phr.",
+   "key": "the-best-way-to-do",
+   "text": "the best way to do.",
+   "ps": "ðə bˈɛst wˈA tə dˈu .",
+   "file": "audio/w/the-best-way-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best way to do sth.",
+   "pos": "phr.",
+   "key": "the-best-way-to-do-sth~2906e3dc",
+   "text": "the best way to do something.",
+   "ps": "ðə bˈɛst wˈA tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-best-way-to-do-sth~2906e3dc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the best way to do sth.",
+   "pos": "",
+   "key": "the-best-way-to-do-sth~2906e3dc",
+   "text": "the best way to do something.",
+   "ps": "ðə bˈɛst wˈA tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-best-way-to-do-sth~2906e3dc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the bigger ..., the less ...",
+   "pos": "phr.",
+   "key": "the-bigger-the-less~ca0ce3c4",
+   "text": "the bigger, the less.",
+   "ps": "ðə bˈɪɡəɹ , ðə lˈɛs .",
+   "file": "audio/w/the-bigger-the-less~ca0ce3c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Broken Bridge",
+   "pos": "n.",
+   "key": "the-broken-bridge~068b412a",
+   "text": "the Broken Bridge.",
+   "ps": "ðə bɹˈOkən bɹˈɪʤ .",
+   "file": "audio/w/the-broken-bridge~068b412a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the busier ..., the richer ...",
+   "pos": "phr.",
+   "key": "the-busier-the-richer~a4acc486",
+   "text": "the busier, the richer.",
+   "ps": "ðə bˈɪziəɹ , ðə ɹˈɪʧəɹ .",
+   "file": "audio/w/the-busier-the-richer~a4acc486.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Chinese",
+   "pos": "phr.",
+   "key": "the-chinese~6be6bc77",
+   "text": "the Chinese.",
+   "ps": "ðə ʧˌInˈiz .",
+   "file": "audio/w/the-chinese~6be6bc77.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the City of Springs",
+   "pos": "",
+   "key": "the-city-of-springs~07d8c9ce",
+   "text": "the City of Springs.",
+   "ps": "ðə sˈɪTi ʌv spɹˈɪŋz .",
+   "file": "audio/w/the-city-of-springs~07d8c9ce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the City of Springs",
+   "pos": "phr.",
+   "key": "the-city-of-springs~07d8c9ce",
+   "text": "the City of Springs.",
+   "ps": "ðə sˈɪTi ʌv spɹˈɪŋz .",
+   "file": "audio/w/the-city-of-springs~07d8c9ce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the clearer ..., the better ...",
+   "pos": "phr.",
+   "key": "the-clearer-the-better~f0222e7d",
+   "text": "the clearer, the better.",
+   "ps": "ðə klˈɪɹəɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-clearer-the-better~f0222e7d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the day after tomorrow",
+   "pos": "",
+   "key": "the-day-after-tomorrow",
+   "text": "the day after tomorrow.",
+   "ps": "ðə dˈA ˈæftəɹ təmˈɑɹO .",
+   "file": "audio/w/the-day-after-tomorrow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the deepest point",
+   "pos": "",
+   "key": "the-deepest-point",
+   "text": "the deepest point.",
+   "ps": "ðə dˈipɪst pˈYnt .",
+   "file": "audio/w/the-deepest-point.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the disabled",
+   "pos": "phr.",
+   "key": "the-disabled",
+   "text": "the disabled.",
+   "ps": "ðə dəsˈAbəld .",
+   "file": "audio/w/the-disabled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the disabled",
+   "pos": "",
+   "key": "the-disabled",
+   "text": "the disabled.",
+   "ps": "ðə dəsˈAbəld .",
+   "file": "audio/w/the-disabled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the door to",
+   "pos": "phr.",
+   "key": "the-door-to",
+   "text": "the door to.",
+   "ps": "ðə dˈɔɹ tu .",
+   "file": "audio/w/the-door-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the door to ...",
+   "pos": "phr.",
+   "key": "the-door-to~285fd923",
+   "text": "the door to.",
+   "ps": "ðə dˈɔɹ tu .",
+   "file": "audio/w/the-door-to~285fd923.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the \"Double Reduction\" Policy “",
+   "pos": "",
+   "key": "the-double-reduction-policy~fd42c41c",
+   "text": "the \"Double Reduction\" Policy “.",
+   "ps": "ðə “ dˈʌbᵊl ɹədˈʌkʃən ” pˈɑləsi ” .",
+   "file": "audio/w/the-double-reduction-policy~fd42c41c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Dragon Boat Festival",
+   "pos": "phr.",
+   "key": "the-dragon-boat-festival~62cfdc81",
+   "text": "the Dragon Boat Festival.",
+   "ps": "ðə dɹˈæɡən bˈOt fˈɛstəvᵊl .",
+   "file": "audio/w/the-dragon-boat-festival~62cfdc81.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Dragon Boat Festival",
+   "pos": "",
+   "key": "the-dragon-boat-festival~62cfdc81",
+   "text": "the Dragon Boat Festival.",
+   "ps": "ðə dɹˈæɡən bˈOt fˈɛstəvᵊl .",
+   "file": "audio/w/the-dragon-boat-festival~62cfdc81.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the early 1900s",
+   "pos": "phr.",
+   "key": "the-early-1900s",
+   "text": "the early 1900s.",
+   "ps": "ði ˈɜɹli nˌIntˈin hˈʌndɹədz .",
+   "file": "audio/w/the-early-1900s.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Earth",
+   "pos": "n.",
+   "key": "the-earth~bebec050",
+   "text": "the Earth.",
+   "ps": "ði ˈɜɹθ .",
+   "file": "audio/w/the-earth~bebec050.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the earth",
+   "pos": "phr.",
+   "key": "the-earth",
+   "text": "the earth.",
+   "ps": "ði ˈɜɹθ .",
+   "file": "audio/w/the-earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the elderly",
+   "pos": "phr.",
+   "key": "the-elderly",
+   "text": "the elderly.",
+   "ps": "ði ˈɛldəɹli .",
+   "file": "audio/w/the-elderly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the elderly",
+   "pos": "",
+   "key": "the-elderly",
+   "text": "the elderly.",
+   "ps": "ði ˈɛldəɹli .",
+   "file": "audio/w/the-elderly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the elderly",
+   "pos": "n.",
+   "key": "the-elderly",
+   "text": "the elderly.",
+   "ps": "ði ˈɛldəɹli .",
+   "file": "audio/w/the-elderly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the first time",
+   "pos": "phr.",
+   "key": "the-first-time",
+   "text": "the first time.",
+   "ps": "ðə fˈɜɹst tˈIm .",
+   "file": "audio/w/the-first-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the first time that ...",
+   "pos": "phr.",
+   "key": "the-first-time-that~3c5d098a",
+   "text": "the first time that.",
+   "ps": "ðə fˈɜɹst tˈIm ðˈæt .",
+   "file": "audio/w/the-first-time-that~3c5d098a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the first ... to do",
+   "pos": "phr.",
+   "key": "the-first-to-do~42a0dac2",
+   "text": "the first something to do.",
+   "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/the-first-to-do~42a0dac2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the first ... to do sth",
+   "pos": "phr.",
+   "key": "the-first-to-do-sth~0342b84b",
+   "text": "the first something to do something.",
+   "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-first-to-do-sth~0342b84b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the food chain",
+   "pos": "phr.",
+   "key": "the-food-chain",
+   "text": "the food chain.",
+   "ps": "ðə fˈud ʧˈAn .",
+   "file": "audio/w/the-food-chain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the food chain",
+   "pos": "",
+   "key": "the-food-chain",
+   "text": "the food chain.",
+   "ps": "ðə fˈud ʧˈAn .",
+   "file": "audio/w/the-food-chain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the former",
+   "pos": "n.",
+   "key": "the-former",
+   "text": "the former.",
+   "ps": "ðə fˈɔɹməɹ .",
+   "file": "audio/w/the-former.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the former residence of Li Qingzhao",
+   "pos": "",
+   "key": "the-former-residence-of-li-qingzhao~5735b00c",
+   "text": "the former residence of Li Qingzhao.",
+   "ps": "ðə fˈɔɹməɹ ɹˈɛzədᵊns ʌv lˈi ʧˌiŋʤˈW .",
+   "file": "audio/w/the-former-residence-of-li-qingzhao~5735b00c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the former / the latter",
+   "pos": "",
+   "key": "the-former-the-latter~98f581a5",
+   "text": "the former or the latter.",
+   "ps": "ðə fˈɔɹməɹ ɔɹ ðə lˈæTəɹ .",
+   "file": "audio/w/the-former-the-latter~98f581a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the future",
+   "pos": "n.",
+   "key": "the-future",
+   "text": "the future.",
+   "ps": "ðə fjˈuʧəɹ .",
+   "file": "audio/w/the-future.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Great Wall",
+   "pos": "n.",
+   "key": "the-great-wall~51fc245f",
+   "text": "the Great Wall.",
+   "ps": "ðə ɡɹˈAt wˈɔl .",
+   "file": "audio/w/the-great-wall~51fc245f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Great Wall",
+   "pos": "phr.",
+   "key": "the-great-wall~51fc245f",
+   "text": "the Great Wall.",
+   "ps": "ðə ɡɹˈAt wˈɔl .",
+   "file": "audio/w/the-great-wall~51fc245f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Great Wall",
+   "pos": "",
+   "key": "the-great-wall~51fc245f",
+   "text": "the Great Wall.",
+   "ps": "ðə ɡɹˈAt wˈɔl .",
+   "file": "audio/w/the-great-wall~51fc245f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the height of ……",
+   "pos": "",
+   "key": "the-height-of~3661bd30",
+   "text": "the height of.",
+   "ps": "ðə hˈIt ʌv .",
+   "file": "audio/w/the-height-of~3661bd30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the highest ... in the world",
+   "pos": "",
+   "key": "the-highest-in-the-world~07fbafd2",
+   "text": "the highest something in the world.",
+   "ps": "ðə hˈIᵻst sˈʌmθˌɪŋ ɪn ðə wˈɜɹld .",
+   "file": "audio/w/the-highest-in-the-world~07fbafd2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Himalayas",
+   "pos": "",
+   "key": "the-himalayas~32f3a725",
+   "text": "the Himalayas.",
+   "ps": "ðə hˌɪməlˈAəz .",
+   "file": "audio/w/the-himalayas~32f3a725.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the importance of ……",
+   "pos": "",
+   "key": "the-importance-of~e12e0345",
+   "text": "the importance of.",
+   "ps": "ði ɪmpˈɔɹtᵊns ʌv .",
+   "file": "audio/w/the-importance-of~e12e0345.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the International Festival of Springs",
+   "pos": "",
+   "key": "the-international-festival-of-springs~43595183",
+   "text": "the International Festival of Springs.",
+   "ps": "ði ˌɪntəɹnˈæʃᵊnəl fˈɛstəvᵊl ʌv spɹˈɪŋz .",
+   "file": "audio/w/the-international-festival-of-springs~43595183.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Internet",
+   "pos": "n.",
+   "key": "the-internet~cc8df481",
+   "text": "the Internet.",
+   "ps": "ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/the-internet~cc8df481.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to ...",
+   "pos": "phr.",
+   "key": "the-key-to~e7f168ae",
+   "text": "the key to.",
+   "ps": "ðə kˈi tu .",
+   "file": "audio/w/the-key-to~e7f168ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to ……",
+   "pos": "",
+   "key": "the-key-to~e966db40",
+   "text": "the key to.",
+   "ps": "ðə kˈi tu .",
+   "file": "audio/w/the-key-to~e966db40.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to",
+   "pos": "phr.",
+   "key": "the-key-to",
+   "text": "the key to.",
+   "ps": "ðə kˈi tu .",
+   "file": "audio/w/the-key-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to …",
+   "pos": "phr.",
+   "key": "the-key-to~f75a0d14",
+   "text": "the key to.",
+   "ps": "ðə kˈi tu .",
+   "file": "audio/w/the-key-to~f75a0d14.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to doing",
+   "pos": "",
+   "key": "the-key-to-doing",
+   "text": "the key to doing.",
+   "ps": "ðə kˈi tə dˈuɪŋ .",
+   "file": "audio/w/the-key-to-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to doing sth.",
+   "pos": "phr.",
+   "key": "the-key-to-doing-sth~038c92e8",
+   "text": "the key to doing something.",
+   "ps": "ðə kˈi tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-key-to-doing-sth~038c92e8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to (doing) sth.",
+   "pos": "phr.",
+   "key": "the-key-to-doing-sth~1df29357",
+   "text": "the key to doing something.",
+   "ps": "ðə kˈi tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-key-to-doing-sth~1df29357.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the key to success",
+   "pos": "",
+   "key": "the-key-to-success",
+   "text": "the key to success.",
+   "ps": "ðə kˈi tə səksˈɛs .",
+   "file": "audio/w/the-key-to-success.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the king of flowers",
+   "pos": "",
+   "key": "the-king-of-flowers",
+   "text": "the king of flowers.",
+   "ps": "ðə kˈɪŋ ʌv flˈWəɹz .",
+   "file": "audio/w/the-king-of-flowers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the largest lake",
+   "pos": "",
+   "key": "the-largest-lake",
+   "text": "the largest lake.",
+   "ps": "ðə lˈɑɹʤᵻst lˈAk .",
+   "file": "audio/w/the-largest-lake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the last minute",
+   "pos": "phr.",
+   "key": "the-last-minute",
+   "text": "the last minute.",
+   "ps": "ðə lˈæst mˈɪnət .",
+   "file": "audio/w/the-last-minute.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the latter",
+   "pos": "n.",
+   "key": "the-latter",
+   "text": "the latter.",
+   "ps": "ðə lˈæTəɹ .",
+   "file": "audio/w/the-latter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "The Little Prince",
+   "pos": "",
+   "key": "the-little-prince~42731179",
+   "text": "The Little Prince.",
+   "ps": "ðə lˈɪTᵊl pɹˈɪns .",
+   "file": "audio/w/the-little-prince~42731179.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the long jump",
+   "pos": "phr.",
+   "key": "the-long-jump",
+   "text": "the long jump.",
+   "ps": "ðə lˈɔŋ ʤˈʌmp .",
+   "file": "audio/w/the-long-jump.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the long jump",
+   "pos": "",
+   "key": "the-long-jump",
+   "text": "the long jump.",
+   "ps": "ðə lˈɔŋ ʤˈʌmp .",
+   "file": "audio/w/the-long-jump.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the longer ..., the more ...",
+   "pos": "phr.",
+   "key": "the-longer-the-more~969cbcf1",
+   "text": "the longer, the more.",
+   "ps": "ðə lˈɔŋɡəɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-longer-the-more~969cbcf1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the longest",
+   "pos": "",
+   "key": "the-longest",
+   "text": "the longest.",
+   "ps": "ðə lˈɔŋɡᵻst .",
+   "file": "audio/w/the-longest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Maritime Silk Road",
+   "pos": "n.",
+   "key": "the-maritime-silk-road~89375ebb",
+   "text": "the Maritime Silk Road.",
+   "ps": "ðə mˈɛɹətˌIm sˈɪlk ɹˈOd .",
+   "file": "audio/w/the-maritime-silk-road~89375ebb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Maritime Silk Road",
+   "pos": "",
+   "key": "the-maritime-silk-road~89375ebb",
+   "text": "the Maritime Silk Road.",
+   "ps": "ðə mˈɛɹətˌIm sˈɪlk ɹˈOd .",
+   "file": "audio/w/the-maritime-silk-road~89375ebb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Mid-Autumn Festival",
+   "pos": "n.",
+   "key": "the-mid-autumn-festival~b7a0d025",
+   "text": "the Mid-Autumn Festival.",
+   "ps": "ðə mˌɪdˈɔTəm fˈɛstəvᵊl .",
+   "file": "audio/w/the-mid-autumn-festival~b7a0d025.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Middle East",
+   "pos": "phr.",
+   "key": "the-middle-east~8835126e",
+   "text": "the Middle East.",
+   "ps": "ðə mˈɪdᵊl ˈist .",
+   "file": "audio/w/the-middle-east~8835126e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Milky Way",
+   "pos": "phr.",
+   "key": "the-milky-way~252a45dd",
+   "text": "the Milky Way.",
+   "ps": "ðə mˈɪlki wˈA .",
+   "file": "audio/w/the-milky-way~252a45dd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Milky Way",
+   "pos": "",
+   "key": "the-milky-way~252a45dd",
+   "text": "the Milky Way.",
+   "ps": "ðə mˈɪlki wˈA .",
+   "file": "audio/w/the-milky-way~252a45dd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the minute",
+   "pos": "phr.",
+   "key": "the-minute",
+   "text": "the minute.",
+   "ps": "ðə mˈɪnət .",
+   "file": "audio/w/the-minute.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the moment",
+   "pos": "conj.",
+   "key": "the-moment",
+   "text": "the moment.",
+   "ps": "ðə mˈOmᵊnt .",
+   "file": "audio/w/the-moment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Monkey King",
+   "pos": "phr.",
+   "key": "the-monkey-king~74dbe5a4",
+   "text": "the Monkey King.",
+   "ps": "ðə mˈʌŋki kˈɪŋ .",
+   "file": "audio/w/the-monkey-king~74dbe5a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the ...",
+   "pos": "phr.",
+   "key": "the-more-the~5b196d24",
+   "text": "the more something, the something.",
+   "ps": "ðə mˈɔɹ sˈʌmθˌɪŋ , ðə sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-more-the~5b196d24.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more, the better",
+   "pos": "phr.",
+   "key": "the-more-the-better~a5677e1a",
+   "text": "the more, the better.",
+   "ps": "ðə mˈɔɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-more-the-better~a5677e1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the better ...",
+   "pos": "phr.",
+   "key": "the-more-the-better~1f33f64e",
+   "text": "the more, the better.",
+   "ps": "ðə mˈɔɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-more-the-better~1f33f64e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more, the better",
+   "pos": "",
+   "key": "the-more-the-better~a5677e1a",
+   "text": "the more, the better.",
+   "ps": "ðə mˈɔɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-more-the-better~a5677e1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more …, the better …",
+   "pos": "phr.",
+   "key": "the-more-the-better~1ac061a2",
+   "text": "the more, the better.",
+   "ps": "ðə mˈɔɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-more-the-better~1ac061a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more …, the better …",
+   "pos": "",
+   "key": "the-more-the-better~1ac061a2",
+   "text": "the more, the better.",
+   "ps": "ðə mˈɔɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-more-the-better~1ac061a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the deeper ...",
+   "pos": "phr.",
+   "key": "the-more-the-deeper~f4eb3705",
+   "text": "the more, the deeper.",
+   "ps": "ðə mˈɔɹ , ðə dˈipəɹ .",
+   "file": "audio/w/the-more-the-deeper~f4eb3705.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the further ...",
+   "pos": "phr.",
+   "key": "the-more-the-further~aede2716",
+   "text": "the more, the further.",
+   "ps": "ðə mˈɔɹ , ðə fˈɜɹðəɹ .",
+   "file": "audio/w/the-more-the-further~aede2716.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the more ...",
+   "pos": "phr.",
+   "key": "the-more-the-more~3d41eeb9",
+   "text": "the more, the more.",
+   "ps": "ðə mˈɔɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-more-the-more~3d41eeb9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the more ...",
+   "pos": "",
+   "key": "the-more-the-more~3d41eeb9",
+   "text": "the more, the more.",
+   "ps": "ðə mˈɔɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-more-the-more~3d41eeb9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more … the more …",
+   "pos": "phr.",
+   "key": "the-more-the-more~ac738e07",
+   "text": "the more, the more.",
+   "ps": "ðə mˈɔɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-more-the-more~ac738e07.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the stronger ...",
+   "pos": "phr.",
+   "key": "the-more-the-stronger~3060e7c4",
+   "text": "the more, the stronger.",
+   "ps": "ðə mˈɔɹ , ðə stɹˈɔŋɡəɹ .",
+   "file": "audio/w/the-more-the-stronger~3060e7c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the most",
+   "pos": "phr.",
+   "key": "the-most",
+   "text": "the most.",
+   "ps": "ðə mˈOst .",
+   "file": "audio/w/the-most.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the most + adj.",
+   "pos": "phr.",
+   "key": "the-most-adj~9171e263",
+   "text": "the most.",
+   "ps": "ðə mˈOst .",
+   "file": "audio/w/the-most-adj~9171e263.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the most important",
+   "pos": "phr.",
+   "key": "the-most-important",
+   "text": "the most important.",
+   "ps": "ðə mˈOst ɪmpˈɔɹtᵊnt .",
+   "file": "audio/w/the-most-important.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the most important thing",
+   "pos": "phr.",
+   "key": "the-most-important-thing",
+   "text": "the most important thing.",
+   "ps": "ðə mˈOst ɪmpˈɔɹtᵊnt θˈɪŋ .",
+   "file": "audio/w/the-most-important-thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the National Day",
+   "pos": "phr.",
+   "key": "the-national-day~ad2581b4",
+   "text": "the National Day.",
+   "ps": "ðə nˈæʃənᵊl dˈA .",
+   "file": "audio/w/the-national-day~ad2581b4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the next day",
+   "pos": "phr.",
+   "key": "the-next-day",
+   "text": "the next day.",
+   "ps": "ðə nˈɛkst dˈA .",
+   "file": "audio/w/the-next-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the next day",
+   "pos": "",
+   "key": "the-next-day",
+   "text": "the next day.",
+   "ps": "ðə nˈɛkst dˈA .",
+   "file": "audio/w/the-next-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the next morning",
+   "pos": "phr.",
+   "key": "the-next-morning",
+   "text": "the next morning.",
+   "ps": "ðə nˈɛkst mˈɔɹnɪŋ .",
+   "file": "audio/w/the-next-morning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the next time",
+   "pos": "phr.",
+   "key": "the-next-time",
+   "text": "the next time.",
+   "ps": "ðə nˈɛkst tˈIm .",
+   "file": "audio/w/the-next-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the next year",
+   "pos": "phr.",
+   "key": "the-next-year",
+   "text": "the next year.",
+   "ps": "ðə nˈɛkst jˈɪɹ .",
+   "file": "audio/w/the-next-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the night before",
+   "pos": "phr.",
+   "key": "the-night-before",
+   "text": "the night before.",
+   "ps": "ðə nˈIt bəfˈɔɹ .",
+   "file": "audio/w/the-night-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the North Atlantic",
+   "pos": "n.",
+   "key": "the-north-atlantic~eb98d11d",
+   "text": "the North Atlantic.",
+   "ps": "ðə nˈɔɹθ ətlˈæntɪk .",
+   "file": "audio/w/the-north-atlantic~eb98d11d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the number of",
+   "pos": "phr.",
+   "key": "the-number-of",
+   "text": "the number of.",
+   "ps": "ðə nˈʌmbəɹ ʌv .",
+   "file": "audio/w/the-number-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the number of ……",
+   "pos": "",
+   "key": "the-number-of~d9b91a86",
+   "text": "the number of.",
+   "ps": "ðə nˈʌmbəɹ ʌv .",
+   "file": "audio/w/the-number-of~d9b91a86.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the old",
+   "pos": "phr.",
+   "key": "the-old",
+   "text": "the old.",
+   "ps": "ði ˈOld .",
+   "file": "audio/w/the-old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the old",
+   "pos": "",
+   "key": "the-old",
+   "text": "the old.",
+   "ps": "ði ˈOld .",
+   "file": "audio/w/the-old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the old people's home",
+   "pos": "phr.",
+   "key": "the-old-people-s-home~91bb39c9",
+   "text": "the old people's home.",
+   "ps": "ði ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/the-old-people-s-home~91bb39c9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Olympics",
+   "pos": "phr.",
+   "key": "the-olympics~3d597670",
+   "text": "the Olympics.",
+   "ps": "ði əlˈɪmpɪks .",
+   "file": "audio/w/the-olympics~3d597670.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Olympics",
+   "pos": "",
+   "key": "the-olympics~3d597670",
+   "text": "the Olympics.",
+   "ps": "ði əlˈɪmpɪks .",
+   "file": "audio/w/the-olympics~3d597670.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the only",
+   "pos": "phr.",
+   "key": "the-only",
+   "text": "the only.",
+   "ps": "ði ˈOnli .",
+   "file": "audio/w/the-only.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the only one",
+   "pos": "phr.",
+   "key": "the-only-one",
+   "text": "the only one.",
+   "ps": "ði ˈOnli wˈʌn .",
+   "file": "audio/w/the-only-one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the only thing",
+   "pos": "phr.",
+   "key": "the-only-thing",
+   "text": "the only thing.",
+   "ps": "ði ˈOnli θˈɪŋ .",
+   "file": "audio/w/the-only-thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the only thing",
+   "pos": "",
+   "key": "the-only-thing",
+   "text": "the only thing.",
+   "ps": "ði ˈOnli θˈɪŋ .",
+   "file": "audio/w/the-only-thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the only way to do sth",
+   "pos": "phr.",
+   "key": "the-only-way-to-do-sth",
+   "text": "the only way to do something.",
+   "ps": "ði ˈOnli wˈA tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-only-way-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Oriental Pearl TV Tower",
+   "pos": "",
+   "key": "the-oriental-pearl-tv-tower~e2339773",
+   "text": "the Oriental Pearl TV Tower.",
+   "ps": "ði ˌɔɹiˈɛntᵊl pˈɜɹl tˌivˈi tˈWəɹ .",
+   "file": "audio/w/the-oriental-pearl-tv-tower~e2339773.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the other",
+   "pos": "pron.",
+   "key": "the-other",
+   "text": "the other.",
+   "ps": "ði ˈʌðəɹ .",
+   "file": "audio/w/the-other.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the other",
+   "pos": "phr.",
+   "key": "the-other",
+   "text": "the other.",
+   "ps": "ði ˈʌðəɹ .",
+   "file": "audio/w/the-other.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the other",
+   "pos": "adj.",
+   "key": "the-other",
+   "text": "the other.",
+   "ps": "ði ˈʌðəɹ .",
+   "file": "audio/w/the-other.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the other side",
+   "pos": "phr.",
+   "key": "the-other-side",
+   "text": "the other side.",
+   "ps": "ði ˈʌðəɹ sˈId .",
+   "file": "audio/w/the-other-side.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the other way",
+   "pos": "phr.",
+   "key": "the-other-way",
+   "text": "the other way.",
+   "ps": "ði ˈʌðəɹ wˈA .",
+   "file": "audio/w/the-other-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the others",
+   "pos": "phr.",
+   "key": "the-others",
+   "text": "the others.",
+   "ps": "ði ˈʌðəɹz .",
+   "file": "audio/w/the-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the others",
+   "pos": "",
+   "key": "the-others",
+   "text": "the others.",
+   "ps": "ði ˈʌðəɹz .",
+   "file": "audio/w/the-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the others",
+   "pos": "pron.",
+   "key": "the-others",
+   "text": "the others.",
+   "ps": "ði ˈʌðəɹz .",
+   "file": "audio/w/the-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the outside world",
+   "pos": "phr.",
+   "key": "the-outside-world",
+   "text": "the outside world.",
+   "ps": "ði ˌWtsˈId wˈɜɹld .",
+   "file": "audio/w/the-outside-world.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Pacific Ocean",
+   "pos": "phr.",
+   "key": "the-pacific-ocean~dea258a9",
+   "text": "the Pacific Ocean.",
+   "ps": "ðə pəsˈɪfɪk ˈOʃən .",
+   "file": "audio/w/the-pacific-ocean~dea258a9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Pacific Ocean",
+   "pos": "n.",
+   "key": "the-pacific-ocean~dea258a9",
+   "text": "the Pacific Ocean.",
+   "ps": "ðə pəsˈɪfɪk ˈOʃən .",
+   "file": "audio/w/the-pacific-ocean~dea258a9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the past",
+   "pos": "",
+   "key": "the-past",
+   "text": "the past.",
+   "ps": "ðə pˈæst .",
+   "file": "audio/w/the-past.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the past",
+   "pos": "n.",
+   "key": "the-past",
+   "text": "the past.",
+   "ps": "ðə pˈæst .",
+   "file": "audio/w/the-past.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the poor",
+   "pos": "phr.",
+   "key": "the-poor",
+   "text": "the poor.",
+   "ps": "ðə pˈʊɹ .",
+   "file": "audio/w/the-poor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the poor",
+   "pos": "",
+   "key": "the-poor",
+   "text": "the poor.",
+   "ps": "ðə pˈʊɹ .",
+   "file": "audio/w/the-poor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the power of teamwork",
+   "pos": "phr.",
+   "key": "the-power-of-teamwork",
+   "text": "the power of teamwork.",
+   "ps": "ðə pˈWəɹ ʌv tˈimwˌɜɹk .",
+   "file": "audio/w/the-power-of-teamwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the public",
+   "pos": "phr.",
+   "key": "the-public",
+   "text": "the public.",
+   "ps": "ðə pˈʌblɪk .",
+   "file": "audio/w/the-public.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the public",
+   "pos": "n.",
+   "key": "the-public",
+   "text": "the public.",
+   "ps": "ðə pˈʌblɪk .",
+   "file": "audio/w/the-public.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the reason for ……",
+   "pos": "",
+   "key": "the-reason-for~4b91c2a5",
+   "text": "the reason for.",
+   "ps": "ðə ɹˈizᵊn fɔɹ .",
+   "file": "audio/w/the-reason-for~4b91c2a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the reason for …",
+   "pos": "phr.",
+   "key": "the-reason-for~f57e1e7b",
+   "text": "the reason for.",
+   "ps": "ðə ɹˈizᵊn fɔɹ .",
+   "file": "audio/w/the-reason-for~f57e1e7b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the reason why ... is that ...",
+   "pos": "phr.",
+   "key": "the-reason-why-is-that~30e7499b",
+   "text": "the reason why something is that something.",
+   "ps": "ðə ɹˈizᵊn wˌI sˈʌmθˌɪŋ ɪz ðˈæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-reason-why-is-that~30e7499b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the rest",
+   "pos": "phr.",
+   "key": "the-rest",
+   "text": "the rest.",
+   "ps": "ðə ɹˈɛst .",
+   "file": "audio/w/the-rest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the rest of",
+   "pos": "phr.",
+   "key": "the-rest-of",
+   "text": "the rest of.",
+   "ps": "ðə ɹˈɛst ʌv .",
+   "file": "audio/w/the-rest-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the rest of ……",
+   "pos": "",
+   "key": "the-rest-of~18b1f305",
+   "text": "the rest of.",
+   "ps": "ðə ɹˈɛst ʌv .",
+   "file": "audio/w/the-rest-of~18b1f305.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the rest of",
+   "pos": "",
+   "key": "the-rest-of",
+   "text": "the rest of.",
+   "ps": "ðə ɹˈɛst ʌv .",
+   "file": "audio/w/the-rest-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Robot Club",
+   "pos": "phr.",
+   "key": "the-robot-club~e458fc68",
+   "text": "the Robot Club.",
+   "ps": "ðə ɹˈObˌɑt klˈʌb .",
+   "file": "audio/w/the-robot-club~e458fc68.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the root of ……",
+   "pos": "",
+   "key": "the-root-of~5b2ddf87",
+   "text": "the root of.",
+   "ps": "ðə ɹˈut ʌv .",
+   "file": "audio/w/the-root-of~5b2ddf87.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the root of …",
+   "pos": "phr.",
+   "key": "the-root-of~8d61dd81",
+   "text": "the root of.",
+   "ps": "ðə ɹˈut ʌv .",
+   "file": "audio/w/the-root-of~8d61dd81.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Sahara",
+   "pos": "",
+   "key": "the-sahara~8d1b135a",
+   "text": "the Sahara.",
+   "ps": "ðə səhˈɛɹə .",
+   "file": "audio/w/the-sahara~8d1b135a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same",
+   "pos": "phr.",
+   "key": "the-same",
+   "text": "the same.",
+   "ps": "ðə sˈAm .",
+   "file": "audio/w/the-same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same",
+   "pos": "",
+   "key": "the-same",
+   "text": "the same.",
+   "ps": "ðə sˈAm .",
+   "file": "audio/w/the-same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same age as",
+   "pos": "",
+   "key": "the-same-age-as",
+   "text": "the same age as.",
+   "ps": "ðə sˈAm ˈAʤ æz .",
+   "file": "audio/w/the-same-age-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same ... as ...",
+   "pos": "phr.",
+   "key": "the-same-as~9e19953a",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~9e19953a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same ... as ...",
+   "pos": "",
+   "key": "the-same-as~9e19953a",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~9e19953a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same … as",
+   "pos": "phr.",
+   "key": "the-same-as~2f9a378e",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~2f9a378e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same as",
+   "pos": "phr.",
+   "key": "the-same-as",
+   "text": "the same as.",
+   "ps": "ðə sˈAm æz .",
+   "file": "audio/w/the-same-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same as",
+   "pos": "",
+   "key": "the-same-as",
+   "text": "the same as.",
+   "ps": "ðə sˈAm æz .",
+   "file": "audio/w/the-same-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same ... as",
+   "pos": "phr.",
+   "key": "the-same-as~450e5d6c",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~450e5d6c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same is true for ...",
+   "pos": "phr.",
+   "key": "the-same-is-true-for~a0b12e73",
+   "text": "the same is true for.",
+   "ps": "ðə sˈAm ɪz tɹˈu fɔɹ .",
+   "file": "audio/w/the-same-is-true-for~a0b12e73.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same kind of",
+   "pos": "phr.",
+   "key": "the-same-kind-of",
+   "text": "the same kind of.",
+   "ps": "ðə sˈAm kˈInd ʌv .",
+   "file": "audio/w/the-same-kind-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same problem",
+   "pos": "",
+   "key": "the-same-problem",
+   "text": "the same problem.",
+   "ps": "ðə sˈAm pɹˈɑbləm .",
+   "file": "audio/w/the-same-problem.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same problem",
+   "pos": "phr.",
+   "key": "the-same-problem",
+   "text": "the same problem.",
+   "ps": "ðə sˈAm pɹˈɑbləm .",
+   "file": "audio/w/the-same-problem.opus"
+  },
+  {
+   "kind": "w",
+   "w": "The same to you.",
+   "pos": "",
+   "key": "the-same-to-you~12a0625a",
+   "text": "The same to you.",
+   "ps": "ðə sˈAm tə ju .",
+   "file": "audio/w/the-same-to-you~12a0625a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the sea of clouds",
+   "pos": "phr.",
+   "key": "the-sea-of-clouds",
+   "text": "the sea of clouds.",
+   "ps": "ðə sˈi ʌv klˈWdz .",
+   "file": "audio/w/the-sea-of-clouds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Sea of Clouds",
+   "pos": "",
+   "key": "the-sea-of-clouds~4b48478a",
+   "text": "the Sea of Clouds.",
+   "ps": "ðə sˈi ʌv klˈWdz .",
+   "file": "audio/w/the-sea-of-clouds~4b48478a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the secret to",
+   "pos": "phr.",
+   "key": "the-secret-to",
+   "text": "the secret to.",
+   "ps": "ðə sˈikɹət tu .",
+   "file": "audio/w/the-secret-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the secret to ……",
+   "pos": "",
+   "key": "the-secret-to~efbf1d33",
+   "text": "the secret to.",
+   "ps": "ðə sˈikɹət tu .",
+   "file": "audio/w/the-secret-to~efbf1d33.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Silk Road",
+   "pos": "phr.",
+   "key": "the-silk-road~af783799",
+   "text": "the Silk Road.",
+   "ps": "ðə sˈɪlk ɹˈOd .",
+   "file": "audio/w/the-silk-road~af783799.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Silk Road",
+   "pos": "",
+   "key": "the-silk-road~af783799",
+   "text": "the Silk Road.",
+   "ps": "ðə sˈɪlk ɹˈOd .",
+   "file": "audio/w/the-silk-road~af783799.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the smell of ink",
+   "pos": "",
+   "key": "the-smell-of-ink",
+   "text": "the smell of ink.",
+   "ps": "ðə smˈɛl ʌv ˈɪŋk .",
+   "file": "audio/w/the-smell-of-ink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Smiths",
+   "pos": "phr.",
+   "key": "the-smiths~7008f97c",
+   "text": "the Smiths.",
+   "ps": "ðə smˈɪθs .",
+   "file": "audio/w/the-smiths~7008f97c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Smiths",
+   "pos": "",
+   "key": "the-smiths~7008f97c",
+   "text": "the Smiths.",
+   "ps": "ðə smˈɪθs .",
+   "file": "audio/w/the-smiths~7008f97c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Sports and Food Festival",
+   "pos": "",
+   "key": "the-sports-and-food-festival~637eb6c2",
+   "text": "the Sports and Food Festival.",
+   "ps": "ðə spˈɔɹts ænd fˈud fˈɛstəvᵊl .",
+   "file": "audio/w/the-sports-and-food-festival~637eb6c2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Spring Festival",
+   "pos": "phr.",
+   "key": "the-spring-festival~7107354f",
+   "text": "the Spring Festival.",
+   "ps": "ðə spɹˈɪŋ fˈɛstəvᵊl .",
+   "file": "audio/w/the-spring-festival~7107354f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the tables turn",
+   "pos": "phr.",
+   "key": "the-tables-turn",
+   "text": "the tables turn.",
+   "ps": "ðə tˈAbᵊlz tˈɜɹn .",
+   "file": "audio/w/the-tables-turn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the tables turn",
+   "pos": "",
+   "key": "the-tables-turn",
+   "text": "the tables turn.",
+   "ps": "ðə tˈAbᵊlz tˈɜɹn .",
+   "file": "audio/w/the-tables-turn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the talk of",
+   "pos": "phr.",
+   "key": "the-talk-of",
+   "text": "the talk of.",
+   "ps": "ðə tˈɔk ʌv .",
+   "file": "audio/w/the-talk-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the tallest",
+   "pos": "",
+   "key": "the-tallest",
+   "text": "the tallest.",
+   "ps": "ðə tˈɔlɪst .",
+   "file": "audio/w/the-tallest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the taste of home",
+   "pos": "",
+   "key": "the-taste-of-home",
+   "text": "the taste of home.",
+   "ps": "ðə tˈAst ʌv hˈOm .",
+   "file": "audio/w/the-taste-of-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the taste of home",
+   "pos": "phr.",
+   "key": "the-taste-of-home",
+   "text": "the taste of home.",
+   "ps": "ðə tˈAst ʌv hˈOm .",
+   "file": "audio/w/the-taste-of-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the + 比较级 ..., the + 比较级 ...",
+   "pos": "phr.",
+   "key": "the-the~cf986f71",
+   "text": "the, comparative something, the, comparative something.",
+   "ps": "ðə , kəmpˈɛɹəTɪv sˈʌmθˌɪŋ , ðə , kəmpˈɛɹəTɪv sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-the~cf986f71.opus"
+  },
+  {
+   "kind": "w",
+   "w": "The Three-Body Problem",
+   "pos": "",
+   "key": "the-three-body-problem~7dcca2c0",
+   "text": "The Three-Body Problem.",
+   "ps": "ðə θɹˌibˈɑdi pɹˈɑbləm .",
+   "file": "audio/w/the-three-body-problem~7dcca2c0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Three Kingdoms",
+   "pos": "n.",
+   "key": "the-three-kingdoms~de9cc26e",
+   "text": "the Three Kingdoms.",
+   "ps": "ðə θɹˈi kˈɪŋdəmz .",
+   "file": "audio/w/the-three-kingdoms~de9cc26e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the times",
+   "pos": "phr.",
+   "key": "the-times",
+   "text": "the times.",
+   "ps": "ðə tˈImz .",
+   "file": "audio/w/the-times.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the true meaning of …",
+   "pos": "phr.",
+   "key": "the-true-meaning-of~7d946b68",
+   "text": "the true meaning of.",
+   "ps": "ðə tɹˈu mˈinɪŋ ʌv .",
+   "file": "audio/w/the-true-meaning-of~7d946b68.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the true meaning of home",
+   "pos": "",
+   "key": "the-true-meaning-of-home",
+   "text": "the true meaning of home.",
+   "ps": "ðə tɹˈu mˈinɪŋ ʌv hˈOm .",
+   "file": "audio/w/the-true-meaning-of-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the UK",
+   "pos": "n.",
+   "key": "the-uk~23081ea8",
+   "text": "the UK.",
+   "ps": "ðə jˌukˈA .",
+   "file": "audio/w/the-uk~23081ea8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the UK",
+   "pos": "",
+   "key": "the-uk~23081ea8",
+   "text": "the UK.",
+   "ps": "ðə jˌukˈA .",
+   "file": "audio/w/the-uk~23081ea8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the UK",
+   "pos": "phr.",
+   "key": "the-uk~23081ea8",
+   "text": "the UK.",
+   "ps": "ðə jˌukˈA .",
+   "file": "audio/w/the-uk~23081ea8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the United States",
+   "pos": "phr.",
+   "key": "the-united-states~1aca2303",
+   "text": "the United States.",
+   "ps": "ðə junˈITᵻd stˈAts .",
+   "file": "audio/w/the-united-states~1aca2303.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the unknown",
+   "pos": "phr.",
+   "key": "the-unknown",
+   "text": "the unknown.",
+   "ps": "ði ˌʌnnˈOn .",
+   "file": "audio/w/the-unknown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the ups and downs",
+   "pos": "phr.",
+   "key": "the-ups-and-downs",
+   "text": "the ups and downs.",
+   "ps": "ði ˌʌps ænd dˌWnz .",
+   "file": "audio/w/the-ups-and-downs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the ups and downs",
+   "pos": "",
+   "key": "the-ups-and-downs",
+   "text": "the ups and downs.",
+   "ps": "ði ˌʌps ænd dˌWnz .",
+   "file": "audio/w/the-ups-and-downs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the US",
+   "pos": "n.",
+   "key": "the-us~0b07f8e0",
+   "text": "the US.",
+   "ps": "ðə jˌuˈɛs .",
+   "file": "audio/w/the-us~0b07f8e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the US",
+   "pos": "",
+   "key": "the-us~0b07f8e0",
+   "text": "the US.",
+   "ps": "ðə jˌuˈɛs .",
+   "file": "audio/w/the-us~0b07f8e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the US",
+   "pos": "phr.",
+   "key": "the-us~0b07f8e0",
+   "text": "the US.",
+   "ps": "ðə jˌuˈɛs .",
+   "file": "audio/w/the-us~0b07f8e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the very next",
+   "pos": "phr.",
+   "key": "the-very-next",
+   "text": "the very next.",
+   "ps": "ðə vˈɛɹi nˈɛkst .",
+   "file": "audio/w/the-very-next.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Warring States Period",
+   "pos": "phr.",
+   "key": "the-warring-states-period~19d6f613",
+   "text": "the Warring States Period.",
+   "ps": "ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd .",
+   "file": "audio/w/the-warring-states-period~19d6f613.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Warring States Period",
+   "pos": "",
+   "key": "the-warring-states-period~19d6f613",
+   "text": "the Warring States Period.",
+   "ps": "ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd .",
+   "file": "audio/w/the-warring-states-period~19d6f613.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Water Festival",
+   "pos": "",
+   "key": "the-water-festival~e45b2191",
+   "text": "the Water Festival.",
+   "ps": "ðə wˈɔTəɹ fˈɛstəvᵊl .",
+   "file": "audio/w/the-water-festival~e45b2191.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way",
+   "pos": "phr.",
+   "key": "the-way",
+   "text": "the way.",
+   "ps": "ðə wˈA .",
+   "file": "audio/w/the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way out",
+   "pos": "phr.",
+   "key": "the-way-out",
+   "text": "the way out.",
+   "ps": "ðə wˈA ˈWt .",
+   "file": "audio/w/the-way-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way out",
+   "pos": "",
+   "key": "the-way-out",
+   "text": "the way out.",
+   "ps": "ðə wˈA ˈWt .",
+   "file": "audio/w/the-way-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way (that) sb do sth",
+   "pos": "phr.",
+   "key": "the-way-that-sb-do-sth~cdcaf5ae",
+   "text": "the way that somebody do something.",
+   "ps": "ðə wˈA ðæt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-way-that-sb-do-sth~cdcaf5ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way to",
+   "pos": "phr.",
+   "key": "the-way-to",
+   "text": "the way to.",
+   "ps": "ðə wˈA tu .",
+   "file": "audio/w/the-way-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way to do sth",
+   "pos": "phr.",
+   "key": "the-way-to-do-sth",
+   "text": "the way to do something.",
+   "ps": "ðə wˈA tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-way-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way to go",
+   "pos": "phr.",
+   "key": "the-way-to-go",
+   "text": "the way to go.",
+   "ps": "ðə wˈA tə ɡˌO .",
+   "file": "audio/w/the-way-to-go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way we learn",
+   "pos": "phr.",
+   "key": "the-way-we-learn",
+   "text": "the way we learn.",
+   "ps": "ðə wˈA wi lˈɜɹn .",
+   "file": "audio/w/the-way-we-learn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way we learn",
+   "pos": "",
+   "key": "the-way-we-learn",
+   "text": "the way we learn.",
+   "ps": "ðə wˈA wi lˈɜɹn .",
+   "file": "audio/w/the-way-we-learn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way we live",
+   "pos": "phr.",
+   "key": "the-way-we-live",
+   "text": "the way we live.",
+   "ps": "ðə wˈA wi lˈɪv .",
+   "file": "audio/w/the-way-we-live.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the West",
+   "pos": "n.",
+   "key": "the-west~9b2abfa3",
+   "text": "the West.",
+   "ps": "ðə wˈɛst .",
+   "file": "audio/w/the-west~9b2abfa3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the whole world",
+   "pos": "phr.",
+   "key": "the-whole-world",
+   "text": "the whole world.",
+   "ps": "ðə hˈOl wˈɜɹld .",
+   "file": "audio/w/the-whole-world.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the wild",
+   "pos": "n.",
+   "key": "the-wild",
+   "text": "the wild.",
+   "ps": "ðə wˈIld .",
+   "file": "audio/w/the-wild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the wild",
+   "pos": "phr.",
+   "key": "the-wild",
+   "text": "the wild.",
+   "ps": "ðə wˈIld .",
+   "file": "audio/w/the-wild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the wild",
+   "pos": "",
+   "key": "the-wild",
+   "text": "the wild.",
+   "ps": "ðə wˈIld .",
+   "file": "audio/w/the-wild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Winter Olympics",
+   "pos": "phr.",
+   "key": "the-winter-olympics~f885632f",
+   "text": "the Winter Olympics.",
+   "ps": "ðə wˈɪntəɹ əlˈɪmpɪks .",
+   "file": "audio/w/the-winter-olympics~f885632f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the word",
+   "pos": "phr.",
+   "key": "the-word",
+   "text": "the word.",
+   "ps": "ðə wˈɜɹd .",
+   "file": "audio/w/the-word.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the World Games",
+   "pos": "n.",
+   "key": "the-world-games~e15aa613",
+   "text": "the World Games.",
+   "ps": "ðə wˈɜɹld ɡˈAmz .",
+   "file": "audio/w/the-world-games~e15aa613.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the worst",
+   "pos": "phr.",
+   "key": "the-worst",
+   "text": "the worst.",
+   "ps": "ðə wˈɜɹst .",
+   "file": "audio/w/the-worst.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Yangtze River",
+   "pos": "phr.",
+   "key": "the-yangtze-river~699127ec",
+   "text": "the Yangtze River.",
+   "ps": "ðə jˈɑŋktsi ɹˈɪvəɹ .",
+   "file": "audio/w/the-yangtze-river~699127ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Yangtze River",
+   "pos": "",
+   "key": "the-yangtze-river~699127ec",
+   "text": "the Yangtze River.",
+   "ps": "ðə jˈɑŋktsi ɹˈɪvəɹ .",
+   "file": "audio/w/the-yangtze-river~699127ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Yellow River",
+   "pos": "n.",
+   "key": "the-yellow-river~49a9798e",
+   "text": "the Yellow River.",
+   "ps": "ðə jˈɛlO ɹˈɪvəɹ .",
+   "file": "audio/w/the-yellow-river~49a9798e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Yellow River",
+   "pos": "",
+   "key": "the-yellow-river~49a9798e",
+   "text": "the Yellow River.",
+   "ps": "ðə jˈɛlO ɹˈɪvəɹ .",
+   "file": "audio/w/the-yellow-river~49a9798e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Yellow River",
+   "pos": "phr.",
+   "key": "the-yellow-river~49a9798e",
+   "text": "the Yellow River.",
+   "ps": "ðə jˈɛlO ɹˈɪvəɹ .",
+   "file": "audio/w/the-yellow-river~49a9798e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the young",
+   "pos": "phr.",
+   "key": "the-young",
+   "text": "the young.",
+   "ps": "ðə jˈʌŋ .",
+   "file": "audio/w/the-young.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theater",
+   "pos": "",
+   "key": "theater",
+   "text": "theater.",
+   "ps": "θˈiəTəɹ .",
+   "file": "audio/w/theater.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theater",
+   "pos": "n.",
+   "key": "theater",
+   "text": "theater.",
+   "ps": "θˈiəTəɹ .",
+   "file": "audio/w/theater.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theatre",
+   "pos": "n.",
+   "key": "theatre",
+   "text": "theatre.",
+   "ps": "θˈiəTəɹ .",
+   "file": "audio/w/theatre.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theatre",
+   "pos": "",
+   "key": "theatre",
+   "text": "theatre.",
+   "ps": "θˈiəTəɹ .",
+   "file": "audio/w/theatre.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "pron.",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theirs",
+   "pos": "pron.",
+   "key": "theirs",
+   "text": "theirs.",
+   "ps": "ðˈɛɹz .",
+   "file": "audio/w/theirs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theirs",
+   "pos": "",
+   "key": "theirs",
+   "text": "theirs.",
+   "ps": "ðˈɛɹz .",
+   "file": "audio/w/theirs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "pron.",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˌɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˌɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theme",
+   "pos": "n.",
+   "key": "theme",
+   "text": "theme.",
+   "ps": "θˈim .",
+   "file": "audio/w/theme.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theme",
+   "pos": "",
+   "key": "theme",
+   "text": "theme.",
+   "ps": "θˈim .",
+   "file": "audio/w/theme.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theme park",
+   "pos": "phr.",
+   "key": "theme-park",
+   "text": "theme park.",
+   "ps": "θˈim pˈɑɹk .",
+   "file": "audio/w/theme-park.opus"
+  }
+ ]
+}
