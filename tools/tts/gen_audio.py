@@ -93,8 +93,10 @@ def fnv8(s):
 
 def clip_seed(kind, key):
     """Each clip gets its own fixed random seed, derived from its file key (README §6).
-    A clip that did not pass the listening check with seed 0 uses seed number n (alt_seeds.json); "L<n>": seed n and another lead-in, see synth_lead()."""
-    n = ALT.get(kind + ":" + key, 0)
+    A clip that did not pass the listening check with seed 0 uses seed number n (alt_seeds.json); "L<n>": seed n and another lead-in, see synth_lead();
+    "<n>E<ms>": the same, and the sound is faded out from <ms> on, see fade_end()."""
+    n = str(ALT.get(kind + ":" + key, 0)).split("E")[0]
+    n = "" if n == "0" else n
     return int(fnv8(kind + ":" + key + (f"#{n}" if n else "")), 16)
 
 def word_slug(w):
@@ -412,6 +414,14 @@ def finish(a, pad_s, thr_db=-45):
     pre, post = int(pad_s[0] * SR) - (on - s), int(pad_s[1] * SR) - (e - off)
     return np.concatenate([np.zeros(max(0, pre)), x, np.zeros(max(0, post))]).astype(np.float32)
 
+def fade_end(a, alt, pad):
+    """alt "<n>E<ms>": a final n can end with an audible release ("learn(d)."); the finished clip is faded out within 20 ms from <ms> on, then pad seconds of silence."""
+    m = re.search(r"E(\d+)$", str(alt))
+    if not m: return a
+    t, f = int(m[1]) * SR // 1000, SR // 50
+    a = np.concatenate([a[:t + f], np.zeros(int(pad * SR), np.float32)]); a[t:t + f] *= np.linspace(1, 0, f, dtype=np.float32)
+    return a
+
 def encode(a, path, kbps):
     """Opus: at 32-48 kbps hardly distinguishable from the model's own waveform (PESQ 4.45-4.55 of 4.64; the MP3 setting used before: 3.7)."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -665,7 +675,7 @@ def main():
                 print("CHANGED W", key, "|", text, "|", prev.get(items[-1]["file"], (None, None))[1], "->", ps, flush=True); continue
             lead = str(ALT.get("w:" + key, "")).startswith("L")
             a = synth_lead(toks_w, LEAD2, SPEED_WORD, clip_seed("w", key)) if lead else synth_word(all_w, SPEED_WORD, clip_seed("w", key))
-            encode(finish(a, (0.08, 0.15)), path, 48)
+            encode(fade_end(finish(a, (0.08, 0.15)), ALT.get("w:" + key), 0.15), path, 48)
             print("W", key, "|", text, "|", ps, flush=True)
     # ---- sentences (per paper)
     if do_s:
@@ -689,7 +699,7 @@ def main():
                 print("CHANGED S", key, "|", text, "\n   old:", prev.get(items[-1]["file"]), "\n   new:", ps, flush=True); continue
             if str(ALT.get("s:" + key, "")).startswith("L"): a = synth_lead(toks_s, LEAD2 if one else LEAD, SPEED_SENT, clip_seed("s", key))
             else: a = synth_word(all_s, SPEED_SENT, clip_seed("s", key)) if one else synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
-            encode(finish(a, (0.06, 0.18)), path, 32)
+            encode(fade_end(finish(a, (0.06, 0.18)), ALT.get("s:" + key), 0.18), path, 32)
             print("S", key, "|", text, flush=True)
     os.makedirs(RECORDS, exist_ok=True)
     print("UNKNOWN TOKENS:", sorted(set(unknown)))
