@@ -1,0 +1,21 @@
+jn-7-eng-b-lixia-mid-2026: 290 clips, 274 pass at once
+  seed 1: 16 tried, 0 now pass
+  seed 2: 16 tried, 0 now pass
+  seed 3: 16 tried, 0 now pass
+LISTEN jn-7-eng-b-lixia-mid-2026: clips 290 first 274 other seed 1 left 16
+LEFT s 45e44820 | But things are not easy for Dafen these years. | But things are not easy for Dauphin these years. / But things are not easy for Dauphin these years. | 0.033 []
+LEFT s 3c3dd2fa | Dafen used to have over 1,800 workshops, but many of them have closed over the years. | Dauphin used to have over 1,800 workshops, but many of them have closed over the years. / Dauphin used to have over 1,800 workshops, but many of them have closed over the years. | 0.014 []
+LEFT s c8cc353d | Or will it be forgotten? | Or will it be for gods? / Or will it be forgot? | 0.062 []
+LEFT s 908f52cf | Afternoon Nap, by Wang Anshi (Song Dynasty). | Afternoon Nap by Wang Anshir Sung Dynasty / Afternoon Nap, by Wang Anshur, Song Dynasty. | 0.065 []
+LEFT s 86292047 | The poem describes that Wang Anshi was woken up from his nap by a bird. | The poem describes that Wang Anshir was woken up from his nap by a bird. / The poem describes that Wang Anshu was woken up from his nap by a bird. | 0.019 []
+LEFT s d030d96d | Mum: I'd like Beijing roast duck. What about you, Lisa? | Mom, I'd like Beijing roast duck. What about you, Lisa? / Mom, I'd like Beijing roast duck. What about you, Lisa? | 0.03 []
+LEFT s 416a034f | Lisa: Yes, a glass of orange juice. And you, Mum? | Lisa, yes, a glass of orange juice. And you, Mom. / Lisa, yes, a glass of orange juice. And you, Mom. | 0.034 []
+LEFT s 340bece1 | Mum: I'd like a cup of green tea. Tea goes well with meat. | Mom, I'd like a cup of green tea. Tea goes well with meat. / Mom, I'd like a cup of green tea. Tea goes well with meat. | 0.029 []
+LEFT s 874490ca | Waiter: OK. Which would you like with your meal, rice or mantou? | Waiter okay. Which would you like with your meal, rice, or manto? / Waiter OK. Which would you like with your meal, rice or Monto? | 0.053 []
+LEFT s 64804014 | Lisa: Rice, please. Can I have ice-cream after dinner, Mum? | Lisa, rice please. Can I have ice cream after dinner, mom? / Lisa Rice, please. Can I have ice cream after dinner, Mom? | 0.027 []
+LEFT s 40c7aff4 | Mum: I'm afraid not. It's too cold for you. | Mom, I'm afraid not. It's too cold for you. / Mom, I'm afraid not. It's too cold for you. | 0.037 []
+LEFT s 26a7f670 | Waiter: OK. So Beijing roast duck, Gongbao chicken, orange juice, green tea, rice and yogurt. | Waiter okay. So Beijing roast duck, gung bao chicken, orange juice, green tea, rice, and yogurt. / Waiter OK. So Beijing roast duck, gumbao chicken, orange juice, green tea, rice, and yogurt. | 0.035 []
+LEFT s 2bfeee8e | Mum: That's right. Do you have anything with tofu? | Mom, that's right. Do you have anything with tofu? / Mom, that's right. Do you have anything with tofu? | 0.033 []
+LEFT s 93ada307 | Waiter: Yes, we have Mapo tofu. It's delicious. Mum: OK. I'll get that. Waiter: Wait a minute. Have a good meal! | Waiter, yes, we have Mapa Tofu. It's delicious. Mum, okay, I'll get that. Waiter, wait a minute. Have a good meal. / Waiter, yes, we have Mapa Tofu. It's delicious. Mum, OK, I'll get that. Waiter, wait a minute. Have a good meal. | 0.014 []
+LEFT s ef5253cd | Mum cooks healthy food for us every weekend. | Mom cooks healthy food for us every weekend. / Mom cooks healthy food for us every weekend. | 0.032 []
+LEFT s 69b48e11 | Mum is worried because my brother is ill. | Mom is worried because my brother is ill. / Mom is worried because my brother is ill. | 0.037 []
