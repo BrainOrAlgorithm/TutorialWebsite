@@ -1,0 +1,7 @@
+W-005: 156 clips, 154 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-005: clips 156 first 154 other seed 0 left 2
+LEFT w baduanjin | baduanjin. | Next word, baduan jin. / Next word, Badwanjean. | 0.0 []
+LEFT w banks | banks. | Next word, banks. / Next Word Banks | 0.0 ['blip']
