@@ -1,0 +1,141 @@
+{
+ "id": "R-096",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to one’s surprise",
+   "pos": "phr.",
+   "key": "to-one-s-surprise~d304b281",
+   "text": "to one’s surprise.",
+   "ps": "tə wˈʌnz səɹpɹˈIz .",
+   "file": "audio/w/to-one-s-surprise~d304b281.opus"
+  },
+  {
+   "kind": "w",
+   "w": "assign",
+   "pos": "",
+   "key": "assign",
+   "text": "assign.",
+   "ps": "əsˈIn .",
+   "file": "audio/w/assign.opus"
+  },
+  {
+   "kind": "w",
+   "w": "try / tried to do sth.",
+   "pos": "phr.",
+   "key": "try-tried-to-do-sth~7f144982",
+   "text": "try or tried to do something.",
+   "ps": "tɹˈI ɔɹ tɹˈId tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/try-tried-to-do-sth~7f144982.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The 2025 book continues the story of this same boy.",
+   "key": "cbd1f125",
+   "text": "The 2025 book continues the story of this same boy.",
+   "file": "audio/s/R-096/cbd1f125.opus",
+   "ps": "ðə twˈɛnti twˈɛnti fˈIv bˈʊk kəntˈɪnjuz ðə stˈɔɹi ʌv ðɪs sˈAm bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tips",
+   "key": "edd82e1b",
+   "text": "Tips.",
+   "file": "audio/s/R-096/edd82e1b.opus",
+   "ps": "tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He walked up to them and said, \"Hi, would you like an instant photo?\"",
+   "key": "85d61793",
+   "text": "He walked up to them and said, \"Hi, would you like an instant photo?\"",
+   "file": "audio/s/R-096/85d61793.opus",
+   "ps": "hˌi wˈɔkt ˌʌp tə ðˌɛm ænd sˈɛd , “ hˈI , wʊd ju lˈIk ɐn ˈɪnstᵊnt fˈOTˌO ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, I've found many old photos of Mum, Dad, David, me and my first dog Coco.",
+   "key": "a8d101e1",
+   "text": "Recently, I've found many old photos of Mum, Dad, David, me and my first dog Coco.",
+   "file": "audio/s/R-096/a8d101e1.opus",
+   "ps": "ɹˈisᵊntli , ˌIv fˈWnd mˈɛni ˈOld fˈOTˌOz ʌv mˈʌm , dˈæd , dˈAvəd , mˌi ænd mI fˈɜɹst dˈɔɡ kˈOkˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage B · My Big and Modern School",
+   "key": "66823a84",
+   "text": "Passage B. My Big and Modern School.",
+   "file": "audio/s/R-096/66823a84.opus",
+   "ps": "pˈæsɪʤ bˈi mˌI bˈɪɡ ænd mˈɑdəɹn skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their conversation often starts with “Have you eaten?” instead.",
+   "key": "ced266a6",
+   "text": "Their conversation often starts with “Have you eaten?” instead.",
+   "file": "audio/s/R-096/ced266a6.opus",
+   "ps": "ðˌɛɹ kˌɑnvəɹsˈAʃən ˈɔfᵊn stˈɑɹts wɪð “ hˌæv ju ˈitᵊn ? ” ɪnstˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like drawing very much.",
+   "key": "835317c2",
+   "text": "I like drawing very much.",
+   "file": "audio/s/R-096/835317c2.opus",
+   "ps": "ˌI lˈIk dɹˈɔɪŋ vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My brother posted some photos of our trip last night.",
+   "key": "47d5cef7",
+   "text": "My brother posted some photos of our trip last night.",
+   "file": "audio/s/R-096/47d5cef7.opus",
+   "ps": "mˌI bɹˈʌðəɹ pˈOstᵻd sˌʌm fˈOTˌOz ʌv ˌWəɹ tɹˈɪp lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why?",
+   "key": "50d99212",
+   "text": "Why?",
+   "file": "audio/s/R-096/50d99212.opus",
+   "ps": "wˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rose draws pictures for poor people with the pen.",
+   "key": "47e5a26e",
+   "text": "Rose draws pictures for poor people with the pen.",
+   "file": "audio/s/R-096/47e5a26e.opus",
+   "ps": "ɹˈOz dɹˈɔz pˈɪkʧəɹz fɔɹ pˈʊɹ pˈipᵊl wɪð ðə pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: Sure! See you then!",
+   "key": "7e7faa35",
+   "text": "Mike: Sure! See you then!",
+   "file": "audio/s/R-096/7e7faa35.opus",
+   "ps": "mˈIk : ʃˈʊɹ ! sˈi ju ðˈɛn !"
+  }
+ ]
+}
