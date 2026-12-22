@@ -1,0 +1,154 @@
+{
+ "id": "R-047",
+ "unknown": [
+  "loc=lˈɑk",
+  "smartest=smˈɑɹTɪst",
+  "wileylibrary=wˈIlɪlˌɪbɹɛɹi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "loyal",
+   "pos": "",
+   "key": "loyal",
+   "text": "loyal.",
+   "ps": "lˈYᵊl .",
+   "file": "audio/w/loyal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What",
+   "pos": "adj.",
+   "key": "what~0815494f",
+   "text": "What.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what~0815494f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve one's speaking",
+   "pos": "",
+   "key": "improve-one-s-speaking~dad6a279",
+   "text": "improve one's speaking.",
+   "ps": "ɪmpɹˈuv wˈʌnz spˈikɪŋ .",
+   "file": "audio/w/improve-one-s-speaking~dad6a279.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Adult: $15",
+   "key": "df6bf3b1",
+   "text": "Adult: $15.",
+   "file": "audio/s/R-047/df6bf3b1.opus",
+   "ps": "ədˈʌlt :  fˌɪftˈin dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hey!",
+   "key": "058292d4",
+   "text": "Hey!",
+   "file": "audio/s/R-047/058292d4.opus",
+   "ps": "hˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This means you need to move around, taking photos from different sides, from above or from below.",
+   "key": "9e80151c",
+   "text": "This means you need to move around, taking photos from different sides, from above or from below.",
+   "file": "audio/s/R-047/9e80151c.opus",
+   "ps": "ðˌɪs mˈinz ju nˈid tə mˈuv əɹˈWnd , tˈAkɪŋ fˈOTˌOz fɹʌm dˈɪfəɹənt sˈIdz , fɹʌm əbˈʌv ɔɹ fɹʌm bəlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who was the poem written by?",
+   "key": "5905c095",
+   "text": "Who was the poem written by?",
+   "file": "audio/s/R-047/5905c095.opus",
+   "ps": "hˌu wʌz ðə pˈOəm ɹˈɪtᵊn bˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Zhang Xiaoyu, 28: \"I love taking photos from the observation carriage. The large windows are perfect for pictures.\"",
+   "key": "a5a3479b",
+   "text": "Zhang Xiaoyu, 28: \"I love taking photos from the observation carriage. The large windows are perfect for pictures.\"",
+   "file": "audio/s/R-047/a5a3479b.opus",
+   "ps": "ʤˈɑŋ ʃjˌWjˈu , twˈɛnti ˈAt : “ ˌI lˈʌv tˈAkɪŋ fˈOTˌOz fɹʌm ði ˌɑbzəɹvˈAʃən kˈɛɹɪʤ . ðə lˈɑɹʤ wˈɪndOz ɑɹ pˈɜɹfəkt fɔɹ pˈɪkʧəɹz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lily showed me her photos of the Great Wall.",
+   "key": "edf7dc4a",
+   "text": "Lily showed me her photos of the Great Wall.",
+   "file": "audio/s/R-047/edf7dc4a.opus",
+   "ps": "lˈɪli ʃˈOd mˌi hɜɹ fˈOTˌOz ʌv ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · A Garden of Personal Growth",
+   "key": "c4493ef3",
+   "text": "Cloze. A Garden of Personal Growth.",
+   "file": "audio/s/R-047/c4493ef3.opus",
+   "ps": "klˈOz . ɐ ɡˈɑɹdən ʌv pˈɜɹsᵊnəl ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two other walking robots stood beside it, but Toddler was the smartest.",
+   "key": "bfbb1cb5",
+   "text": "Two other walking robots stood beside it, but Toddler was the smartest.",
+   "file": "audio/s/R-047/bfbb1cb5.opus",
+   "ps": "tˈu ˈʌðəɹ wˈɔkɪŋ ɹˈObˌɑts stˈʊd bəsˈId ɪt , bˌʌt tˈɑdləɹ wʌz ðə smˈɑɹTɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I started feeding the kittens, walking the older dogs that nobody wanted, and cleaning their cages (笼子) with care and joy.",
+   "key": "19883c73",
+   "text": "I started feeding the kittens, walking the older dogs that nobody wanted, and cleaning their cages with care and joy.",
+   "file": "audio/s/R-047/19883c73.opus",
+   "ps": "ˌI stˈɑɹTᵻd fˈidɪŋ ðə kˈɪtᵊnz , wˈɔkɪŋ ði ˈOldəɹ dˈɔɡz ðæt nˈObˌɑdi wˈɑntᵻd , ænd klˈinɪŋ ðɛɹ kˈAʤᵻz wɪð kˈɛɹ ænd ʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It said she loved me and I was the best kindergartener in the world.",
+   "key": "4e524cb4",
+   "text": "It said she loved me and I was the best kindergartener in the world.",
+   "file": "audio/s/R-047/4e524cb4.opus",
+   "ps": "ˌɪt sˈɛd ʃi lˈʌvd mˌi ænd ˌI wʌz ðə bˈɛst kˈɪndəɹɡˌɑɹtnəɹ ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "#33 Main Road, Texas | 781-935-0148 | wileylibrary@loc.edu",
+   "key": "9f66265b",
+   "text": "number 33 Main Road, Texas . seven eight one, nine three five, zero one four eight . wileylibrary at loc dot EDU.",
+   "file": "audio/s/R-047/9f66265b.opus",
+   "ps": "nˈʌmbəɹ θˈɜɹTi θɹˈi mˈAn ɹˈOd , tˈɛksəs . sˈɛvən ˈAt wˈʌn , nˈIn θɹˈi fˈIv , zˈɪɹO wˈʌn fˈɔɹ ˈAt . wˈIlɪlˌɪbɹɛɹi æt lˈɑk dˈɑt ˌidˌijˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You passed the exam.",
+   "key": "5bef824c",
+   "text": "You passed the exam.",
+   "file": "audio/s/R-047/5bef824c.opus",
+   "ps": "jˌu pˈæst ði ɪɡzˈæm ."
+  }
+ ]
+}
