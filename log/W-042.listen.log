@@ -1,0 +1,7 @@
+W-042: 153 clips, 149 pass at once
+  seed 1: 4 tried, 2 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-042: clips 153 first 149 other seed 2 left 2
+LEFT w mount-huangshan~15efa54f | Mount Huangshan. | Next word, Mount Huangshan. / Next word, Mount Hwangshan. | 0.0 []
+LEFT w mount-qomolangma~522e5f40 | Mount Qomolangma. | Next word, Mount Chomolangma. / Next word, Mount Chomolongma. | 0.077 []
