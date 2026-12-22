@@ -1,0 +1,15 @@
+jn-9-en-shizhong-2026: 255 clips, 245 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-9-en-shizhong-2026: clips 255 first 245 other seed 0 left 10
+LEFT s d64788ae | Rose . Pu'er tea . Mushroom . Eggplant . Ginseng . Olive . Chilli. | Rose-poor tea, mushroom, eggplant, ginseng, olive, chili / Rose Puerh tea, mushroom, eggplant, ginseng, olive, chili. | 0.056 []
+LEFT s 451c5528 | So he put tea leaves into small silk bags instead. | so we put tea leaves into small silk bags instead. / So we put tea leaves into small silk bags instead. | 0.029 []
+LEFT s 66bf4bcd | Professor Hinze Hogendoorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience. | Professor Hinzahogendorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience. / Professor Hinza Hoogendorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience. | 0.018 []
+LEFT s 2032ff72 | From the experiment, we learn that memory shapes our habits. | From the experiment, we learned that memory shapes our habits. / From the experiment, we learned that memory shapes our habits. | 0.022 []
+LEFT s 64524411 | The picture looked simple, but it took her three hours. | The picture looks simple, but it took her three hours. / The picture looks simple, but it took her three hours. | 0.028 []
+LEFT s 12384ef4 | I guessed that the animal in the drawing was a cat. | I guess that the animal in the drawing was a cat. / I guess that the animal in the drawing was a cat. | 0.033 []
+LEFT s 1eb47c10 | The students actively answered the teacher's questions. | The students actively answer the teacher's questions. / the students actively answer the teacher's questions. | 0.027 []
+LEFT s 10cb3534 | Did you use to take the bus? | Did you used to take the bus? / Did you used to take the bus? | 0.056 []
+LEFT s ea02f521 | Did you use to take the bus to school? | Did you used to take the bus to school? / Did you used to take the bus to school? | 0.042 []
+LEFT s 7754f6b4 | Did you use to go to school by bus? | Did you used to go to school by bus? / Did you used to go to school by bus? | 0.043 []
