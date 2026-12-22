@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1153.44it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24377.47it/s]
+R-061: 16 clips, 7 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+  seed 4: 9 tried, 0 now pass
+  seed 5: 9 tried, 0 now pass
+  seed 6: 9 tried, 0 now pass
+  seed 7: 9 tried, 0 now pass
+  seed 8: 9 tried, 0 now pass
+LISTEN R-061: clips 16 first 7 other seed 2 left 2
+LEFT s 7203c56a | Eric: Hi, Helen! | Eric Heitelen / Eric Heithellen. | ɛ ɹ ɪ k h aɪ s h ɛ l ə n | [('hˈI', 1, '+', 's', -0.3)] 0.182 []
+LEFT s 6fa8c409 | "See this?" | I see this. / See this. | a s iː ð a s | [('ðˈɪs', 1, 'ɪ', 'a', -5.5), ('^', 0, '+', 'a', -0.7)] 0.0 []

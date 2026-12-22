@@ -1,0 +1,154 @@
+{
+ "id": "R-061",
+ "unknown": [
+  "Dereck=dˈɛɹɛk",
+  "Eric=ˈɛɹɪk",
+  "Tengger=tˈɛŋəɹ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "photo",
+   "pos": "",
+   "key": "photo",
+   "text": "photo.",
+   "ps": "fˈOTˌO .",
+   "file": "audio/w/photo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for",
+   "pos": "phr.",
+   "key": "be-for",
+   "text": "be for.",
+   "ps": "bi fˈɔɹ .",
+   "file": "audio/w/be-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made for",
+   "pos": "phr.",
+   "key": "be-made-for",
+   "text": "be made for.",
+   "ps": "bi mˈAd fɔɹ .",
+   "file": "audio/w/be-made-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "o'clock",
+   "pos": "adv.",
+   "key": "o-clock~5fc7021f",
+   "text": "o'clock.",
+   "ps": "əklˈɑk .",
+   "file": "audio/w/o-clock~5fc7021f.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eric: Hi, Helen!",
+   "key": "7203c56a",
+   "text": "Eric: Hi, Helen!",
+   "file": "audio/s/R-061/7203c56a.opus",
+   "ps": "ˈɛɹɪk : hˈI , hˈɛlən !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"See this?\"",
+   "key": "6fa8c409",
+   "text": "\"See this?\"",
+   "file": "audio/s/R-061/6fa8c409.opus",
+   "ps": "“ sˈi ðˈɪs ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dereck ran to press the classroom's emergency call button (按钮) and, along with other students, quickly told the office that their teacher was choking.",
+   "key": "5aad1533",
+   "text": "Dereck ran to press the classroom's emergency call button and, along with other students, quickly told the office that their teacher was choking.",
+   "file": "audio/s/R-061/5aad1533.opus",
+   "ps": "dˈɛɹɛk ɹˈæn tə pɹˈɛs ðə klˈæsɹˌumz əmˈɜɹʤənsi kˈɔl bˈʌtᵊn ænd , əlˈɔŋ wɪð ˈʌðəɹ stˈudᵊnts , kwˈɪkli tˈOld ði ˈɔfəs ðæt ðɛɹ tˈiʧəɹ wʌz ʧˈOkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mama looked at the photo and smiled.",
+   "key": "7a5a1f82",
+   "text": "Mama looked at the photo and smiled.",
+   "file": "audio/s/R-061/7a5a1f82.opus",
+   "ps": "mˈɑmə lˈʊkt æt ðə fˈOTˌO ænd smˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They will certainly be thankful if you just allow them to \"talk it out\", though.",
+   "key": "4a70d914",
+   "text": "They will certainly be thankful if you just allow them to \"talk it out\", though.",
+   "file": "audio/s/R-061/4a70d914.opus",
+   "ps": "ðˌA wɪl sˈɜɹtᵊnli bi θˈæŋkfᵊl ɪf ju ʤˈʌst əlˈW ðˌɛm tə “ tˈɔk ɪt ˈWt ” , ðˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What we do:",
+   "key": "cdc5b67c",
+   "text": "What we do.",
+   "file": "audio/s/R-061/cdc5b67c.opus",
+   "ps": "wˌʌt wi dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This old photo is very special to my grandpa.",
+   "key": "8af49a3f",
+   "text": "This old photo is very special to my grandpa.",
+   "file": "audio/s/R-061/8af49a3f.opus",
+   "ps": "ðˌɪs ˈOld fˈOTˌO ɪz vˈɛɹi spˈɛʃᵊl tə mI ɡɹˈændpˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Tengger(腾格里) Desert Nature Camp",
+   "key": "52de021c",
+   "text": "Passage A. Tengger Desert Nature Camp.",
+   "file": "audio/s/R-061/52de021c.opus",
+   "ps": "pˈæsɪʤ ˈA tˈɛŋəɹ dˈɛzəɹt nˈAʧəɹ kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She looked for her old photos in the box.",
+   "key": "3c899f30",
+   "text": "She looked for her old photos in the box.",
+   "file": "audio/s/R-061/3c899f30.opus",
+   "ps": "ʃˌi lˈʊkt fɔɹ hɜɹ ˈOld fˈOTˌOz ɪn ðə bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fun in After-school Clubs",
+   "key": "c547737b",
+   "text": "Fun in After-school Clubs.",
+   "file": "audio/s/R-061/c547737b.opus",
+   "ps": "fˈʌn ɪn ˈæftəɹskˌul klˈʌbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The little bird hurt its wing in the storm.",
+   "key": "83b59b64",
+   "text": "The little bird hurt its wing in the storm.",
+   "file": "audio/s/R-061/83b59b64.opus",
+   "ps": "ðə lˈɪTᵊl bˈɜɹd hˈɜɹt ɪts wˈɪŋ ɪn ðə stˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But week after week, the fisherman kept coming back.",
+   "key": "b8f514b6",
+   "text": "But week after week, the fisherman kept coming back.",
+   "file": "audio/s/R-061/b8f514b6.opus",
+   "ps": "bˌʌt wˈik ˈæftəɹ wˈik , ðə fˈɪʃəɹmən kˈɛpt kˈʌmɪŋ bˈæk ."
+  }
+ ]
+}
