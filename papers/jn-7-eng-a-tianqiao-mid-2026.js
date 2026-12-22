@@ -3516,7 +3516,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "I come (66)________ the UK.",
+          "stem": "I come ______ the UK.",
           "answer": "from",
           "accept": [
             "from"
@@ -3532,11 +3532,11 @@ window.JINAN_PAPERS.push({
               "the UK 英国"
             ]
           },
-          "stemZh": "我来(66)______英国。"
+          "stemZh": "我来______英国。"
         },
         {
           "id": "67",
-          "stem": "I'm having a (67)________ (wonder) time in China!",
+          "stem": "I'm having a ______ (wonder) time in China!",
           "answer": "wonderful",
           "accept": [
             "wonderful"
@@ -3552,11 +3552,11 @@ window.JINAN_PAPERS.push({
               "have a wonderful time 玩得开心"
             ]
           },
-          "stemZh": "我在中国玩得(67)______ (wonder)！"
+          "stemZh": "我在中国玩得______ (wonder)！"
         },
         {
           "id": "68",
-          "stem": "Chen Jie (68)________ I will go to a museum tomorrow.",
+          "stem": "Chen Jie ______ I will go to a museum tomorrow.",
           "answer": "and",
           "accept": [
             "and"
@@ -3571,11 +3571,11 @@ window.JINAN_PAPERS.push({
               "go to a museum 去博物馆"
             ]
           },
-          "stemZh": "陈洁(68)______我明天要去博物馆。"
+          "stemZh": "陈洁______我明天要去博物馆。"
         },
         {
           "id": "69",
-          "stem": "There is (69)________ exciting show about the Chinese calendar (日历).",
+          "stem": "There is ______ exciting show about the Chinese calendar (日历).",
           "answer": "an",
           "accept": [
             "an"
@@ -3591,11 +3591,11 @@ window.JINAN_PAPERS.push({
               "show n. 展览；演出"
             ]
           },
-          "stemZh": "那里有(69)______关于中国历法的精彩展览。"
+          "stemZh": "那里有______关于中国历法的精彩展览。"
         },
         {
           "id": "70",
-          "stem": "For example, today (70)________ (be) 23 July.",
+          "stem": "For example, today ______ (be) 23 July.",
           "answer": "is",
           "accept": [
             "is"
@@ -3611,11 +3611,11 @@ window.JINAN_PAPERS.push({
               "calendar n. 日历"
             ]
           },
-          "stemZh": "例如，今天(70)______ (be) 7月23日。"
+          "stemZh": "例如，今天______ (be)7月23日。"
         },
         {
           "id": "71",
-          "stem": "Hot weather (71)________ (come) with Dashu.",
+          "stem": "Hot weather ______ (come) with Dashu.",
           "answer": "comes",
           "accept": [
             "comes"
@@ -3631,11 +3631,11 @@ window.JINAN_PAPERS.push({
               "come with 伴随……而来"
             ]
           },
-          "stemZh": "炎热的天气伴随着大暑而(71)______ (come)。"
+          "stemZh": "炎热的天气伴随着大暑而______ (come)。"
         },
         {
           "id": "72",
-          "stem": "It is (72)________ (she) favourite season too.",
+          "stem": "It is ______ (she) favourite season too.",
           "answer": "her",
           "accept": [
             "her"
@@ -3650,11 +3650,11 @@ window.JINAN_PAPERS.push({
               "favourite season 最喜欢的季节"
             ]
           },
-          "stemZh": "这也是(72)______ (she) 最喜欢的季节。"
+          "stemZh": "这也是______ (she) 最喜欢的季节。"
         },
         {
           "id": "73",
-          "stem": "There are some important (73)________ (holiday) in autumn.",
+          "stem": "There are some important ______ (holiday) in autumn.",
           "answer": "holidays",
           "accept": [
             "holidays"
@@ -3670,11 +3670,11 @@ window.JINAN_PAPERS.push({
               "holiday n. 节日；假期"
             ]
           },
-          "stemZh": "秋天有一些重要的(73)______ (holiday)。"
+          "stemZh": "秋天有一些重要的______ (holiday)。"
         },
         {
           "id": "74",
-          "stem": "(74)________ (China) National Day is on October 1st.",
+          "stem": "______ (China) National Day is on October 1st.",
           "answer": "China's",
           "accept": [
             "China's",
@@ -3691,11 +3691,11 @@ window.JINAN_PAPERS.push({
               "October 1st 十月一日"
             ]
           },
-          "stemZh": "(74)______ (China) 国庆节在10月1日。"
+          "stemZh": "______ (China) 国庆节在10月1日。"
         },
         {
           "id": "75",
-          "stem": "I hope (希望) I can (75)________ (visit) Beijing again in autumn and enjoy those great days.",
+          "stem": "I hope (希望) I can ______ (visit) Beijing again in autumn and enjoy those great days.",
           "answer": "visit",
           "accept": [
             "visit"
@@ -3711,7 +3711,7 @@ window.JINAN_PAPERS.push({
               "visit v. 参观；游览"
             ]
           },
-          "stemZh": "我希望秋天能再次(75)______ (visit) 北京，享受那些美好的日子。"
+          "stemZh": "我希望秋天能再次______ (visit) 北京，享受那些美好的日子。"
         }
       ]
     },

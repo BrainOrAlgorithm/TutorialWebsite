@@ -35,7 +35,7 @@
   w: {
     A: ["v.","come back 回来；come to school 来学校","Spring comes and the flowers open in the school garden.","春天{到来}，学校花园里的花开了。","新学期很快到来，和下一句的准备回学校连得上。"],
     B: ["v.","go to school 去上学；go home 回家","Brother Bear goes to school with his friends every day.","熊哥哥每天和朋友们一起{去}上学。","goes 是“离开、去”。爸爸才问哥哥准备好了没有，新学期还没开始，不能说它离开。"],
-    C: ["v.","stop doing sth. 停止做某事","The school bus stops in front of our house.","校车{停}在我们家门前。","新学期“停止”，和下一句的准备回学校意思相反。"] },
+    C: ["v.","stop doing sth. 停止做某事","The school bus stops in front of our house.","校车{停}在我们家门前。","“新学期停止”说不通。下一句爸爸问哥哥准备好回学校没有，说明新学期就要来了。"] },
   k: "动词辨析：新学期到来",
   e: "容易错选 B，因为 come 和 go 常常放在一起学。comes 是“来”，goes 是“去”，新学期是“来”。" },
 "4": {
@@ -68,7 +68,7 @@
 "6": {
   z: "样的",
   m: [
-    ["____","固定搭配",11,"what is","What is … like? 是固定的问法，意思是“……是什么样的”。句子开头有 what is（是什么），后面就用 like。","","是什么"],
+    ["____","固定搭配",11,"what is","What is … like? 是固定的问法，意思是“……是什么样的”。空格前面有 what is（是什么），后面就用 like。","","是什么"],
     ["____","也在问怎么样",12,"be fun","下一句问会不会 be fun（好玩）。妹妹是想知道幼儿园怎么样。","","好玩"],
     ["12|it","指的是",11,"kindergarten","“会好玩吗”这句里的 it（它），指的是本句的 kindergarten（幼儿园）。两句话问的都是幼儿园。","","幼儿园"] ],
   l: "妹妹在问“幼儿园是什么样的”，用 What is … like?，所以选 like。",
@@ -96,7 +96,7 @@
   z: "参观",
   m: [
     ["show you","固定搭配",18,"our classroom","show sb. around 是固定的说法，意思是“带某人参观”。前面是 show you（带你），后面是要参观的地方 our classroom（我们的教室）。","带你","我们的教室"],
-    ["____","后面用了这个词",19,"looks around","下一句说，妹妹 looks around（环顾四周），就是在看教室。这里也用了 around 这个词。","","环顾四周"] ],
+    ["____","后面用了这个词",19,"looks around","下一句说，妹妹 looks around（环顾四周），就是在看教室。下一句里用的也是 around 这个词。","","环顾四周"] ],
   l: "老师要带妹妹参观教室，用 show you around，所以选 around。",
   r: "around 在这里是介词，意思是“四处、到处”，后面接 our classroom。show you around our classroom 就是带你在教室里到处看看。",
   w: {
@@ -216,7 +216,7 @@
 "122": {
   z: "带着",
   m: [
-    ["____","固定搭配",5,"outside","take … outside 是固定的说法，意思是“带……到外面去”。空格后面正好是 his dog outside。","","出去"],
+    ["____","固定搭配",5,"outside","take … outside 是固定的说法，意思是“带……到外面去”。空格后面正好是 his dog outside（他的狗、到外面）。","","出去"],
     ["____","为了去做这件事",5,"have a run","前半句 Robert 说，要和狗去 have a run（跑步）。所以他说完就把狗带出去了。","","去跑步"] ],
   l: "Robert 要和狗去跑步，就带着狗出去了，所以选 takes（带）。",
   r: "takes 是谓语动词，和前面的 answers（回答）并列，主语都是 Robert。这里用一般现在时，主语是单数，take 后面加 s。",
@@ -271,8 +271,8 @@
 "126": {
   z: "篮球",
   m: [
-    ["____","就是这项运动",13,"plays basketball","后面说，Frank 读完英语，就去 plays basketball（打篮球）。朋友们叫大家一起玩的，就是篮球。","","打篮球"],
-    ["13|them","指的是",10,"some friends","后面说 Frank 和 them（他们）一起打篮球。them 指的就是本句里的 some friends（几个朋友）。","他们","几个朋友"],
+    ["____","就是这项运动",13,"plays basketball","后面说，Frank 读完英语，就和他们一起 plays basketball（打篮球）。朋友们叫大家一起打的，就是篮球。","","打篮球"],
+    ["13|them","指的是",10,"some friends","后面说 Frank 和 them（他们）一起打篮球。them 指的是去打球的人：本句里的 some friends（几个朋友），还有跟着去的 Robert。","他们","几个朋友"],
     ["____","后面又说了一次",20,"the basketball game","第 4 段 Frank 又说到了 the basketball game（篮球比赛），说的还是篮球。","","篮球比赛"] ],
   l: "后面两次都说到打篮球，所以选 basketball（篮球）。",
   r: "basketball 是名词，作动词 play（打）的宾语。球类运动前面不加 the，直接说 play basketball。",
@@ -400,7 +400,7 @@
 "375": {
   ask: "问的是：第 4 段画线的 insight 是什么意思。不认识这个词没关系，先看它前面的那一句说了什么。",
   m: [
-    ["13|the insight","指的是",12,"know how tiring their parents' work is","insight 前面有 the（这种），说明它指的是前面刚说过的事。前一句说的是，知道父母的工作有多累。所以 insight 就是“明白了父母有多累”。","这种领悟","知道父母的工作有多累"],
+    ["13|the insight","指的是",12,"know how tiring their parents' work is","insight 前面有 the（这种），说明它指的是前面刚说过的事。前一句说，许多孩子以为自己会知道父母的工作有多累。所以 insight 说的就是“明白父母有多累”这件事。","这种领悟","知道父母的工作有多累"],
     ["A|领悟","意思相近",11,"understand their parents better","第 4 段第 1 句说，做家务能帮助孩子更好地理解父母。整段讲的就是理解父母，“领悟”就是明白、理解的意思。","","更好地理解父母"] ],
   l: "insight 指的是明白父母的工作有多累，也就是“领悟”，所以选 A。",
   w: {
@@ -413,21 +413,21 @@
   ask: "问的是：孩子帮忙做家务，能得到什么。题目里有 a、b、c、d 四样，要一样一样回原文去找。",
   m: [
     ["题目|life skills","就是这个词",6,"life skills","第 2 段说，做家务能教会孩子有用的 life skills（生活技能）。所以 a 是对的。","生活技能","生活技能"],
-    ["题目|independence","同一个词变来的",8,"independent","第 3 段说，孩子做家务时能学会 independent（独立的）。independence（独立）就是由它变来的名词。所以 b 是对的。","独立","独立自主"],
+    ["题目|independence","同一个词变来的",8,"independent","第 3 段说，孩子做家务时能学会 be independent（独立自主）。题目里的 independence（独立），就是由 independent 变来的名词。所以 b 是对的。","独立","独立自主"],
     ["题目|a better understanding from parents","方向正好相反",11,"kids understand their parents better","第 4 段说的是孩子更好地理解父母。c 说的是“来自父母的理解”，也就是父母理解孩子，说反了。所以 c 是错的。","来自父母的更好的理解","孩子更好地理解父母"],
     ["题目|planning skills","就是这个词",16,"planning skills","第 5 段说，这有助于孩子提高 planning skills（规划能力）。所以 d 是对的。","规划能力","规划能力"] ],
   l: "a、b、d 都能在原文里找到，只有 c 说反了，所以选 B。",
   w: {
-    A: "里面有 c，c 是错的。原文是 kids understand their parents better（孩子更好地理解父母），不是父母理解孩子。它还漏掉了 d。",
+    A: "里面有 c，c 是错的。原文是 kids understand their parents better（孩子更好地理解父母），不是父母理解孩子。A 还漏掉了 d，原文说做家务能提高 planning skills（规划能力）。",
     B: "生活技能在第 2 段，独立在第 3 段，规划能力在第 5 段，三样原文都说了。",
-    C: "里面有 c，c 把谁理解谁说反了。它还漏掉了 b，原文说孩子能学会 independent（独立自主）。" },
+    C: "里面有 c，c 把谁理解谁说反了。C 还漏掉了 b，原文说孩子能学会 independent（独立自主）。" },
   k: "细节理解：四样东西逐个核对",
   e: "容易以为 c 也对，因为原文也说到理解和父母。要看清是谁理解谁：原文是孩子理解父母。" },
 "377": {
   ask: "问的是：哪一幅图画对了这篇短文的结构。先弄清 6 段各在做什么，再看图里的段号是怎样连的。",
   m: [
     ["题目|structure","第 1 段说看法",5,"My answer is yes","看结构，先看第 1 段。作者在这里说 My answer is yes（我的回答是肯定的），这是全文的看法。所以第 1 段单独放在最前面。","结构","我的回答是肯定的"],
-    ["5|my reasons","四段各说一个",6,"First","第 2 段用 First（首先）开头，第 3 段用 Second（其次），第 4 段用 Third（第三），第 5 段用 Lastly（最后）。四段各说一个理由，地位一样，要并排放。","我的理由","首先"],
+    ["5|my reasons","四段各说一个",6,"First","第 2 段用 First（首先）开头，第 3 段用 Second（其次），第 4 段用 Third（第三），第 5 段用 Lastly（最后）。四段做的事一样，都是说一个理由，所以要并排放。","我的理由","首先"],
     ["5|my reasons","理由到这里为止",14,"Lastly","第 5 段的 Lastly（最后）告诉我们，这是最后一个理由。所以第 6 段不是理由，不能和这四段并排放。","我的理由","最后"],
     ["C|结构图 C","第 6 段是总结",19,"Doing housework helps children grow up","第 6 段说，做家务能帮助孩子成长。这是在总结全文，所以第 6 段单独放在最后面。","","做家务能帮助孩子成长"] ],
   l: "第 1 段说看法，第 2 到第 5 段并排说四个理由，第 6 段总结，和图 C 一样，所以选 C。",
@@ -465,7 +465,7 @@
   ask: "这一空没有给词，要自己想。先看空格前后是不是两句完整的话，再看这两句话是什么关系。",
   z: "因为",
   m: [
-    ["subject","后面在说原因",3,"interesting","空格前面说，他最喜欢的科目是语文。空格后面说，他觉得语文很有趣（interesting）。因为有趣，所以喜欢，后面是原因。","科目","有趣"],
+    ["favourite","原因是",3,"interesting","空格前面说，语文是他 favourite（最喜欢的）科目。空格后面说，他觉得语文 interesting（有趣）。因为有趣，所以最喜欢，空格后面说的是原因。","最喜欢的","有趣"],
     ["it","指的是",3,"Chinese","后半句的 it（它），指的是前半句的 Chinese（语文）。前后说的是同一个科目。","语文#2","语文"] ],
   l: "前面是结果，后面是原因，要用“因为”连接，所以填 because。填 since 或 as 也可以。",
   r: "because 是连词，连接前后两个完整的句子，后面接原因。注意：because 和 so 不能在一句话里同时用。",
@@ -492,22 +492,22 @@
   k: "固定搭配：in class",
   e: "容易写成小写的 in。空格在句子开头，要写成 In。也不要写成 on class。" },
 "431": {
-  ask: "括号里给的是动词 talk（谈论）。要做的事：先看主语是一个人还是多个人，再看全文用什么时态。",
+  ask: "括号里给的是动词 talk（谈论）。要做的事：先看主语是一个人还是多个人，再看下一句用的是什么时态。",
   z: "谈到了",
   m: [
     ["____","主语是一个人",5,"teacher","主语是 George's Chinese teacher（George 的语文老师）。teacher 后面没有 s，说明只有一位老师。","","老师"],
-    ["____","时态一样",6,"wants","下一句用的是 wants（希望），是一般现在时。整篇故事都用一般现在时来讲，所以本句也一样。","","希望"] ],
+    ["____","时态一样",6,"wants","下一句用的是 wants（希望），是一般现在时。这个故事是用一般现在时讲的，所以本句也一样。","","希望"] ],
   l: "主语是一位老师，又是一般现在时，动词要加 s，所以填 talks（谈到）。",
   r: "talks 是谓语动词，主语是 George's Chinese teacher。一般现在时里，主语是“他、她、它”这样的单数，动词要加 s：talk 变成 talks。",
   k: "一般现在时：主语是单数，动词加 s",
-  e: "容易照抄 talk，忘了加 s。也不要看到译文里的“谈到了”就写 talked，全文用的是一般现在时。" },
+  e: "容易照抄 talk，忘了加 s。也不要看到译文里的“谈到了”就写 talked，这个故事是用一般现在时讲的。" },
 "432": {
   ask: "括号里给的是名词 story（故事）。要做的事：看写出来的故事是一个还是多个，决定用单数还是复数。",
   z: "故事",
   m: [
     ["____","写的人不止一个",6,"students","写故事的是老师的 students（学生们）。学生有很多，写出来的故事也不止一个，所以用复数。","","学生们"],
     ["____","前面没有 a",6,"write","空格紧跟在 write（写）后面，中间没有 a（一个）。story 是可数名词，前面没有 a，就要用复数。","","写"],
-    ["for it","指的是",5,"a writing competition","for it 里的 it（它）指的是上一句的 a writing competition（一场写作比赛）。老师希望学生们为这场比赛写故事。","这次比赛","一场写作比赛"] ],
+    ["for it","指的是",5,"a writing competition","for it 里的 it（它）指的是上一句的 a writing competition（一场写作比赛）。老师希望学生们为这场比赛写故事。","为这次比赛","一场写作比赛"] ],
   l: "很多学生写很多故事，前面又没有 a，要用复数，所以填 stories（故事）。",
   r: "stories 是可数名词 story 的复数，作动词 write（写）的宾语。story 以“辅音字母 + y”结尾，变 y 为 i 再加 es。",
   k: "名词复数：变 y 为 i 再加 es",
@@ -526,8 +526,7 @@
   ask: "括号里给的是动词 excite（使激动）。要做的事：看空格后面的名词是人还是东西，决定用 ing 结尾还是 ed 结尾。",
   z: "激动人心的",
   m: [
-    ["____","修饰的是",8,"story","空格后面是 story（故事），这一空要说明是什么样的故事。故事是东西，说它“让人激动”，用 exciting。","","故事"],
-    ["____","开头是元音",8,"an","空格前面用的是 an（一个），说明这一空开头的音是元音。exciting 开头是元音，正好对得上。","","一个"] ],
+    ["____","修饰的是",8,"story","空格后面是 story（故事），这一空要说明是什么样的故事。故事是东西，说它“让人激动”，用 exciting。","","故事"] ],
   l: "故事是让人激动的东西，所以填 exciting（激动人心的）。",
   r: "exciting 是形容词，放在名词 story 前面，说明故事的特点。excite 以 e 结尾，去掉 e 再加 ing。",
   k: "形容词辨析：exciting 和 excited",
@@ -541,7 +540,7 @@
   l: "主语是一位老师，又是一般现在时，动词要加 s，所以填 tells（告诉）。",
   r: "tells 是谓语动词，主语是 the teacher。一般现在时里，主语是“他、她、它”这样的单数，动词要加 s：tell 变成 tells。",
   k: "一般现在时：主语是单数，动词加 s",
-  e: "容易填过去式 told，因为看到了 After a week（一周后）。但后半句是 wins，全文也用一般现在时。" },
+  e: "容易填过去式 told，因为看到了 After a week（一周后）。但后半句是 wins（获胜了），这个故事是用一般现在时讲的。" },
 "436": {
   ask: "括号里给的是 he（他）。要做的事：看空格是在动词前面还是后面，决定用 he、him 还是 his。",
   z: "他",
@@ -549,7 +548,7 @@
     ["____","放在动词后面",10,"ask","空格在动词 ask（问）后面，说的是被问的人。放在动词后面的“他”，要用 him，不用 he。","","问"],
     ["____","指的是",10,"George","这个“他”指的是句子开头的 George。同学们想写好故事，问的就是 George。","","George"] ],
   l: "空格在动词 ask 后面，“他”要用 him，所以填 him。",
-  r: "him 是人称代词，作动词 ask 的宾语，也就是被问的人。he 只能放在动词前面作主语，放在动词后面要变成 him。",
+  r: "him 是人称代词，作动词 ask 的宾语，也就是被问的人。he 用来作主语，he 放在动词 ask 后面作宾语时，要变成 him。",
   k: "人称代词：动词后面用 him",
   e: "容易照抄 he，或者填 his。his 是“他的”，后面要接名词，可这里后面是 how to write（怎样写）。" },
 "437": {
@@ -600,7 +599,7 @@
     ["____","说明的是",15,"the club","空格在 is 后面，说的是 the club（这个俱乐部）怎么样。要说明一样东西怎么样，就用形容词。","","这个俱乐部"],
     ["____","从这里能看出来",16,"show their thanks","下一句说，同学们向 George 表达了谢意（show their thanks）。他们感谢 George，说明俱乐部是有用的，不是没用的。","","表达了谢意"] ],
   l: "is 后面要用形容词，同学们又很感谢 George，所以填 useful（有用的）。",
-  r: "useful 是形容词，放在 is 后面，说明 the club 怎么样。use 后面直接加 ful，就变成“有用的”。",
+  r: "useful 是形容词，放在 is 后面，说明 the club（这个俱乐部）怎么样。use 后面直接加 ful，就变成“有用的”。",
   k: "名词变形容词：加 ful",
   e: "容易拼成 usefull，后面其实只有一个 l。也不要填 useless（没用的），意思正好相反。" },
 zw: {
@@ -632,7 +631,7 @@ zw: {
   "sec-reading|2|ask sb to do sth": "要求孩子帮忙做家务",
   "sec-reading|2|spend + 时间 + doing sth": "花更多的时间学习",
   "sec-reading|3|teach sb to do sth": "教孩子做家务",
-  "sec-reading|8|learn to do sth": "学会",
+  "sec-reading|8|learn to do sth": "学会有责任心、独立自主",
   "sec-reading|10|turn to sb for help": "向父母求助",
   "sec-reading|11|help sb do sth": "帮助孩子更好地理解父母",
   "sec-reading|12|tiring": "累",
