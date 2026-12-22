@@ -1,0 +1,1 @@
+QCData.vis({"eng8b_lc_mid_2026_survival_5panels":"<img src=\"assets/exams/eng8b-lc-mid-2026/survival_5panels.png?v=uhd6\" width=\"1380\" height=\"820\" alt=\"Survival Skills 五联原卷插图\" loading=\"lazy\" decoding=\"async\">"},{});

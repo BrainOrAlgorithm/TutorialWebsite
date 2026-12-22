@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_tq_ym1_26_q4_charts":"<img src=\"assets/exams/cn9b-tq-ym1-2026/q4_drone_charts.png?v=uhd6\" width=\"858\" height=\"267\" alt=\"第4题双柱状图：2020-2025年全球民用无人机市场规模预测趋势图与2020-2025年中国民用无人机市场规模预测趋势图（单位：亿元）\" loading=\"lazy\" decoding=\"async\">"},{});

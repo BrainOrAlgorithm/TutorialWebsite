@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_gx_mid_26_m3_survey":"<img src=\"assets/exams/cn9a-gx-mid-2026/m3_survey_charts.png?v=uhd6\" width=\"981\" height=\"431\" alt=\"材料三图：青年对长征精神的“认知、意愿、践行与障碍归因”调研数据（维度一认知程度、维度二情感意愿、维度三践行频率、维度四障碍归因）\" loading=\"lazy\" decoding=\"async\">"},{});

@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_gx_ym2_26_q24_li_shuowen":"<img src=\"assets/exams/cn9b-gx-ym2-2026/q24_li_shuowen.png?v=uhd6\" width=\"228\" height=\"323\" alt=\"第24题作文配图：“立”字在《说文解字》（中华书局1985年影印本）里的解释（“立，住也。从大立一之上。”）\" loading=\"lazy\" decoding=\"async\">"},{});

@@ -1,0 +1,55 @@
+/**
+ * 泉城题库 · 试卷按需加载
+ * 首页只有 data/index.js 里的卡片信息；打开、导出或练习某套试卷时，才加载它的题目（papers/）和配图（data/vis/）。
+ */
+(function () {
+  const IDX = window.QC_INDEX || { papers: [], questions: 0, visuals: 0 };
+  const byId = new Map(), pending = new Map();
+  const early = window.JINAN_PAPERS || [];
+  window.JINAN_ILLUSTRATIONS = window.JINAN_ILLUSTRATIONS || {};
+  const MAP = (window.JINAN_PAPER_VISUAL_MAP = window.JINAN_PAPER_VISUAL_MAP || { sections: {}, questions: {}, options: {}, answers: {} });
+  const list = (window.JINAN_PAPERS = IDX.papers.slice());
+  list.forEach((p) => byId.set(p.id, p));
+  let extra = 0;
+  // 试卷文件用 window.JINAN_PAPERS.push(...) 登记：已在索引里的补进原卡片对象，索引里没有的按新试卷追加
+  const take = (p) => {
+    if (!p || !p.id) return;
+    const stub = byId.get(p.id);
+    if (!stub) { byId.set(p.id, p); Array.prototype.push.call(list, p); p._full = true; p._extra = true; extra++; return; }
+    if (stub._full) return;
+    Object.keys(p).forEach((k) => { if (!(k in stub)) stub[k] = p[k]; });
+    stub._full = true;
+  };
+  list.push = function () { for (const p of arguments) take(p); return list.length; };
+  early.forEach(take);
+
+  function script(src) {
+    return new Promise((ok, fail) => {
+      const s = document.createElement("script");
+      s.src = src; s.async = true; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); fail(new Error("加载失败：" + src)); };
+      document.head.appendChild(s);
+    });
+  }
+  function load(id) {
+    const p = byId.get(id);
+    if (!p) return Promise.reject(new Error("没有找到这套试卷"));
+    if (p._full && (p._ready || p._extra)) { window.QCCore.normalizePaper(p); return Promise.resolve(p); }
+    if (pending.has(id)) return pending.get(id);
+    const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null])
+      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; window.QCCore.normalizePaper(p); pending.delete(id); return p; })
+      .catch((e) => { pending.delete(id); throw e; });
+    pending.set(id, job);
+    return job;
+  }
+  let bankJob = null;
+  window.QCData = {
+    index: IDX, load, get: (id) => byId.get(id),
+    vis(ill, map) {
+      Object.assign(window.JINAN_ILLUSTRATIONS, ill);
+      Object.keys(map || {}).forEach((k) => { MAP[k] = Object.assign(MAP[k] || {}, map[k]); });
+    },
+    bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
+    // 直接用 <script> 引入、还没写进索引的新试卷：补加载总配图文件，保证照常可用
+    ready: () => (extra ? ["illustrations-g7.js", "illustrations-g8.js", "illustrations-g9.js", "illustrations-phy9.js", "illustrations-zk-sit.js", "illustrations-hd-overrides.js"].reduce((j, f) => j.then(() => script(f)), Promise.resolve()).then(() => { list.forEach((p) => { if (p._extra) window.QCCore.normalizePaper(p); }); }).catch(() => {}) : Promise.resolve())
+  };
+})();

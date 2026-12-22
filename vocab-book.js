@@ -44,14 +44,7 @@
   }
   function uid() { return "v" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
   function bridge() { return window.QuanchengBridge || null; }
-  function toast(msg) { const b = bridge(); if (b && b.showToast) b.showToast(msg); }
-  function loggedIn() { const b = bridge(); return Boolean(b && b.getUser && b.getUser()); }
-  function requireLogin() {
-    if (loggedIn()) return true;
-    toast("请先使用手机号登录，再使用单词本");
-    const b = bridge(); if (b && b.openAuthModal) b.openAuthModal();
-    return false;
-  }
+  function toast(msg) { window.QCUI.toast(msg); }
   function bookById(id) { return store.books.find((b) => b.id === id) || null; }
   function papers() { return window.JINAN_PAPERS || []; }
   function paperById(id) { return papers().find((p) => p.id === id) || null; }
@@ -65,10 +58,11 @@
   // 例句里高亮这个词（短语取其中的实词；词形变化按前缀匹配）
   const STOP = new Set(["be", "do", "sth", "sb", "one's", "oneself", "the", "a", "an", "to", "of", "in", "on", "at", "for", "with", "and", "or", "sth.", "sb."]);
   function highlight(sentence, w) {
+    sentence = String(sentence || "").replace(/'/g, "’"); // 显示用弯撇号
     const text = esc(sentence);
     const word = String(w || "").trim();
     if (!word) return text;
-    const exact = new RegExp("(^|[^A-Za-z])(" + word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z])", "i");
+    const exact = new RegExp("(^|[^A-Za-z])(" + word.replace(/'/g, "’").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z])", "i");
     if (exact.test(sentence)) return text.replace(exact, "$1<mark>$2</mark>");
     // 词形变化：fall over → fell over，take part in → took part in，pick up → picked it up
     const src = String(sentence || "");
@@ -100,21 +94,15 @@
 
   // ==================== 词典（取自全站试卷的逐句翻译生词与作文词汇） ====================
   let dict = null;
-  function buildDict() {
-    dict = new Map();
-    const add = (w, pos, zh) => {
-      const k = normKey(w);
-      if (!k || !zh) return;
-      const cur = dict.get(k);
-      if (cur) cur.n += 1; else dict.set(k, { w, pos: pos || "", zh, n: 1 });
-    };
-    papers().forEach((p) => {
-      (p.sections || []).forEach((sec) => {
-        (sec.translation || []).forEach((it) => (it.words || []).forEach((x) => add(x.w, x.pos, x.zh)));
-        const g = sec.writingGuide;
-        if (g && Array.isArray(g.keyVocab)) g.keyVocab.forEach((x) => add(x.w, x.pos, x.zh));
-      });
-    });
+  let dictJob = null;
+  function ensureDict() {
+    return dictJob || (dictJob = new Promise((ok) => {
+      const sc = document.createElement("script");
+      sc.src = "data/dict.js?v=" + ((window.QC_INDEX || {}).built || "1");
+      sc.onload = () => { dict = new Map(Object.entries(window.QC_DICT || {}).map(([k, v]) => [k, { w: v[0] || k, pos: v[1], zh: v[2] }])); ok(); };
+      sc.onerror = () => { dictJob = null; ok(); };
+      document.head.appendChild(sc);
+    }));
   }
   const IRREG = { went: "go", gone: "go", fell: "fall", fallen: "fall", took: "take", taken: "take", made: "make", gave: "give", given: "give", saw: "see", seen: "see", ate: "eat", eaten: "eat", got: "get", came: "come", ran: "run", sat: "sit", stood: "stand", told: "tell", said: "say", found: "find", felt: "feel", kept: "keep", left: "leave", lost: "lose", met: "meet", paid: "pay", sent: "send", spent: "spend", thought: "think", taught: "teach", brought: "bring", bought: "buy", caught: "catch", built: "build", held: "hold", heard: "hear", knew: "know", known: "know", wrote: "write", written: "write", began: "begin", begun: "begin", broke: "break", broken: "break", chose: "choose", chosen: "choose", drove: "drive", flew: "fly", grew: "grow", hid: "hide", led: "lead", meant: "mean", rode: "ride", rose: "rise", sang: "sing", slept: "sleep", spoke: "speak", stole: "steal", swam: "swim", threw: "throw", understood: "understand", woke: "wake", won: "win", wore: "wear", better: "good", best: "good", worse: "bad", worst: "bad", children: "child", men: "man", women: "woman", feet: "foot", teeth: "tooth", mice: "mouse", was: "be", were: "be", is: "be", are: "be", been: "be", did: "do", does: "do", done: "do", had: "have", has: "have" };
   function lemmas(w) {
@@ -133,7 +121,7 @@
     return Array.from(new Set(out.filter(Boolean)));
   }
   function lookup(w) {
-    if (!dict) buildDict();
+    if (!dict) return null;
     for (const k of lemmas(w)) { const hit = dict.get(k); if (hit) return hit; }
     return null;
   }
@@ -216,12 +204,7 @@
   }
   function updateBadges() {
     const n = store.entries.length;
-    ["vocabCountBadge", "mobileVocabCount"].forEach((id) => {
-      const node = document.getElementById(id);
-      if (!node) return;
-      node.textContent = n ? String(n) : "";
-      node.classList.toggle("hidden", !n && id === "vocabCountBadge");
-    });
+    if (n !== updateBadges.n) { updateBadges.n = n; window.dispatchEvent(new Event("qc-vocab")); }
   }
 
   // ==================== 弹出菜单（选择单词本 / 管理 / 划词加入） ====================
@@ -302,8 +285,8 @@
       <div class="vb-pop-word"><b>${esc(payload.w)}</b> ${esc(payload.zh || "")}</div>
       <div class="vb-pop-in">${ids.map((id) => { const b = bookById(id); return b ? `<span>《${esc(b.name)}》<button type="button" class="vb-pop-link" data-vb-remove="${esc(id)}">移出</button></span>` : ""; }).join("")}</div>
       <div class="vb-pop-actions">
-        <button type="button" class="btn btn-outline btn-xs" data-vb-also>也加入其他单词本</button>
-        <button type="button" class="btn btn-outline btn-xs" data-vb-goto>打开单词本</button>
+        <button type="button" class="btn btn-xs" data-vb-also>也加入其他单词本</button>
+        <button type="button" class="btn btn-xs" data-vb-goto>打开单词本</button>
       </div>`;
     pop.addEventListener("click", (e) => {
       const rm = e.target.closest("[data-vb-remove]");
@@ -319,7 +302,6 @@
     if (!btn) return;
     e.preventDefault();
     e.stopPropagation();
-    if (!requireLogin()) return;
     const payload = payloadFromButton(btn);
     const rect = btn.getBoundingClientRect();
     if (isSaved(payload.w)) { openSavedMenu(rect, payload); return; }
@@ -327,7 +309,7 @@
       const b = store.books[0];
       addEntry(payload, b.id);
       syncButtons(payload.w);
-      toast(`已加入《${b.name}》 · 可在顶部「单词本」里背诵`);
+      toast(`已加入《${b.name}》`);
       return;
     }
     openBookMenu(rect, payload, "加入哪个单词本？", () => syncButtons(payload.w));
@@ -409,9 +391,10 @@
       selBtn.style.left = (rect.left + window.scrollX + rect.width / 2) + "px";
       selBtn.style.top = (rect.top + window.scrollY - 40) + "px";
       selBtn.addEventListener("mousedown", (e) => e.preventDefault());
-      selBtn.addEventListener("click", (e) => {
+      ensureDict();
+      selBtn.addEventListener("click", async (e) => {
         e.preventDefault();
-        if (!requireLogin()) { hideSelBtn(); return; }
+        await ensureDict();
         const payload = selectionPayload(range, text);
         hideSelBtn();
         if (!payload) return;
@@ -434,7 +417,7 @@
       ${payload.ex && payload.ex.en ? `<div class="vb-pop-ex">${highlight(payload.ex.en, payload.w)}${payload.ex.zh ? `<div class="vb-pop-exzh">${esc(payload.ex.zh)}</div>` : ""}</div>` : ""}
       <label class="vb-pop-label">放进</label>
       <select class="vb-pop-select" data-vb-bookselect>${store.books.map((b) => `<option value="${esc(b.id)}"${b.id === sug ? " selected" : ""}>${esc(b.name)}</option>`).join("")}</select>
-      <div class="vb-pop-actions"><button type="button" class="btn btn-primary btn-xs" data-vb-confirm>加入</button><button type="button" class="btn btn-outline btn-xs" data-vb-cancel>取消</button></div>`;
+      <div class="vb-pop-actions"><button type="button" class="btn btn-primary btn-xs" data-vb-confirm>加入</button><button type="button" class="btn btn-xs" data-vb-cancel>取消</button></div>`;
     pop.addEventListener("click", (e) => {
       if (e.target.closest("[data-vb-cancel]")) { closePop(); return; }
       if (e.target.closest("[data-vb-confirm]")) {
@@ -505,7 +488,7 @@
         ${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}
         ${x.wzh && x.wzh !== e.zh ? `<div class="vb-ex-wzh">本处释义：${esc(x.wzh)}</div>` : ""}
         ${x.paperId ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span>
-          <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}">回到原文 →</button></div>` : ""}
+          <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}">回到原文</button></div>` : ""}
       </div>`;
     return `
       <article class="vb-card${e.status === "known" ? " is-known" : ""}" data-vb-id="${esc(e.id)}">
@@ -516,17 +499,16 @@
             ${e.status === "known" ? `<span class="vb-tag vb-tag-ok">已掌握</span>` : e.wrong ? `<span class="vb-tag vb-tag-warn">不认识 ${e.wrong} 次</span>` : ""}
           </div>
           <div class="vb-card-actions">
-            <button type="button" class="btn btn-outline btn-xs" data-vb-known="${esc(e.id)}">${e.status === "known" ? "标为未掌握" : "标为已掌握"}</button>
+            <button type="button" class="btn btn-xs" data-vb-known="${esc(e.id)}">${e.status === "known" ? "标为未掌握" : "标为已掌握"}</button>
             <select class="vb-move" data-vb-move="${esc(e.id)}" title="移到其他单词本">
               ${store.books.map((b) => `<option value="${esc(b.id)}"${b.id === e.bookId ? " selected" : ""}>${b.id === e.bookId ? "所在：" : "移到："}${esc(b.name)}</option>`).join("")}
             </select>
-            <button type="button" class="vb-icon-btn vb-del" data-vb-del="${esc(e.id)}" title="从单词本删除" aria-label="删除">✕</button>
+            <button type="button" class="vb-icon-btn vb-del" data-vb-del="${esc(e.id)}" title="从单词本删除" aria-label="删除 ${esc(e.w)}">${window.QuanchengExamEngine.ICO.x}</button>
           </div>
         </div>
         <div class="vb-mean"><span class="vb-mean-k">释义</span>${esc(e.zh || "（未填写释义）")}</div>
         ${ex ? exHTML(ex) : ""}
         ${more.length ? `<details class="vb-more"><summary>另见 ${more.length} 处例句</summary>${more.map(exHTML).join("")}</details>` : ""}
-        ${ui.bookId === "all" && book ? `<div class="vb-in-book">在《${esc(book.name)}》</div>` : ""}
       </article>`;
   }
 
@@ -541,26 +523,12 @@
     const scope = entriesOf(ui.bookId);
     const todo = scope.filter((e) => e.status !== "known").length;
     root.innerHTML = `
-      <section class="vb-head-card">
-        <div class="vb-head-left">
-          <div class="vb-emblem" aria-hidden="true">
-            <svg viewBox="0 0 36 36" fill="none"><rect x="6" y="4" width="24" height="28" rx="4" fill="#eef3fc" stroke="#0b4cc2" stroke-width="2.2"/><path d="M11 4v28" stroke="#9db8ea" stroke-width="2"/><path d="M15.5 13h10M15.5 18h8M15.5 23h6" stroke="#0b4cc2" stroke-width="2.2" stroke-linecap="round"/></svg>
-          </div>
-          <div>
-            <h2>我的单词本</h2>
-            <p>共 ${all.length} 个单词 · ${store.books.length} 个单词本 · 已掌握 ${known} 个。做题时点生词旁的「+」，或在原文里划选单词，就能加入单词本；每个词都保留本页释义、原文例句和出处，可一键回到原文。</p>
-          </div>
-        </div>
-        <div class="vb-head-actions">
-          <button type="button" class="btn btn-primary btn-sm" data-vb-review ${scope.length ? "" : "disabled"}>开始背单词${scope.length ? `（${todo || scope.length} 个）` : ""}</button>
-          <button type="button" class="btn btn-outline btn-sm" data-vb-export ${scope.length ? "" : "disabled"}>导出单词表 (.doc)</button>
-        </div>
-      </section>
-
+      <div class="page-t"><div><h1>单词本</h1><p>${all.length ? `一共 ${all.length} 个单词，已掌握 ${known} 个。` : "做英语题时，点生词旁边的加号，或者在原文里划选单词，就会收到这里。释义、原句和出自哪套试卷都会一起记下来。"}</p></div>
+        ${scope.length ? `<div class="acts"><button type="button" class="btn btn-primary" data-vb-review>背单词（${todo || scope.length} 个）</button><button type="button" class="btn" data-vb-export>${window.QuanchengExamEngine.ICO.down}下载 Word</button></div>` : ""}</div>
       <div class="vb-books">
-        <button type="button" class="pill${ui.bookId === "all" ? " active" : ""}" data-vb-book="all">全部单词 <span class="vb-n">${all.length}</span></button>
+        <button type="button" class="pill${ui.bookId === "all" ? " active" : ""}" data-vb-book="all">全部 <span class="vb-n">${all.length}</span></button>
         ${store.books.map((b) => `<button type="button" class="pill${ui.bookId === b.id ? " active" : ""}" data-vb-book="${esc(b.id)}">${esc(b.name)} <span class="vb-n">${entriesOf(b.id).length}</span></button>`).join("")}
-        <button type="button" class="pill vb-new-pill" data-vb-newbook>＋ 新建单词本</button>
+        <button type="button" class="pill vb-new-pill" data-vb-newbook>新建单词本</button>
       </div>
       <div class="vb-newbook-row hidden" data-vb-newrow>
         <input type="text" maxlength="20" placeholder="单词本名称，如：八年级单词本" data-vb-newinput />
@@ -584,8 +552,8 @@
       </div>
 
       ${list.length ? `<div class="vb-list">${list.map(cardHTML).join("")}</div>` : `
-        <div class="vb-empty">
-          ${all.length ? "没有符合条件的单词。" : `<b>单词本还是空的</b><br>打开任意一套英语试卷 → 点「解析」或「逐句翻译」→ 在生词旁点「+」；也可以在原文里直接划选一个单词。`}
+        <div class="empty">
+          ${all.length ? "<h3>没有符合条件的单词</h3><p>换个条件，或者清空搜索看看。</p>" : `<h3>单词本还是空的</h3><p>打开一套英语试卷，点“逐句翻译”，在生词旁边点加号。</p><a class="btn btn-primary" href="#/?s=英语">去做英语试卷</a>`}
         </div>`}`;
   }
 
@@ -620,18 +588,19 @@
     if (t.closest("[data-vb-newok]")) { const i = root.querySelector("[data-vb-newinput]"); const b = createBook(i && i.value); if (!b) { toast("请输入单词本名称"); return; } ui.bookId = b.id; toast(`已新建《${b.name}》`); render(); return; }
     if (t.closest("[data-vb-rename]")) {
       const b = bookById(ui.bookId); if (!b) return;
-      const n = window.prompt("新的单词本名称", b.name);
-      if (n && n.trim()) { b.name = n.trim().slice(0, 20); save(); render(); }
+      window.QCUI.confirm({ title: "给单词本改个名字", input: b.name, ok: "保存" }).then((n) => { if (n && String(n).trim()) { b.name = String(n).trim().slice(0, 20); save(); render(); } });
       return;
     }
     if (t.closest("[data-vb-delbook]")) {
       const b = bookById(ui.bookId); if (!b) return;
       const n = entriesOf(b.id).length;
-      if (!window.confirm(`删除《${b.name}》？其中的 ${n} 个单词也会一起删除。`)) return;
-      store.books = store.books.filter((x) => x.id !== b.id);
-      store.entries = store.entries.filter((x) => x.bookId !== b.id);
-      if (store.lastBook === b.id) store.lastBook = store.books[0].id;
-      ui.bookId = "all"; save(); render(); toast("单词本已删除");
+      window.QCUI.confirm({ title: `删除《${b.name}》？`, body: n ? `里面的 ${n} 个单词也会一起删除，不能恢复。` : "", ok: "删除", danger: true }).then((yes) => {
+        if (!yes) return;
+        store.books = store.books.filter((x) => x.id !== b.id);
+        store.entries = store.entries.filter((x) => x.bookId !== b.id);
+        if (store.lastBook === b.id) store.lastBook = store.books[0].id;
+        ui.bookId = "all"; save(); render(); toast("单词本已删除");
+      });
       return;
     }
     const known = t.closest("[data-vb-known]");
@@ -711,13 +680,13 @@
     if (rv.i >= rv.queue.length) {
       m.innerHTML = `
         <div class="vb-rv-card">
-          <div class="vb-rv-top"><span>${esc(book)} · 本轮完成</span><button type="button" class="vb-icon-btn" data-rv-close aria-label="关闭">✕</button></div>
+          <div class="vb-rv-top"><span>${esc(book)} · 本轮完成</span><button type="button" class="vb-icon-btn" data-rv-close aria-label="关闭">${window.QuanchengExamEngine.ICO.x}</button></div>
           <div class="vb-rv-done">
             <div class="vb-rv-big">${rv.ok.length} / ${rv.queue.length}</div>
-            <p>认识 ${rv.ok.length} 个，不认识 ${rv.no.length} 个。${rv.no.length ? "把不认识的再过一遍，记得更牢。" : "全部认识，太棒了！"}</p>
+            <p>认识 ${rv.ok.length} 个，不认识 ${rv.no.length} 个。${rv.no.length ? "把不认识的再过一遍，记得更牢。" : "全部认识。"}</p>
             <div class="vb-rv-actions">
               ${rv.no.length ? `<button type="button" class="btn btn-primary" data-rv-again>再背 ${rv.no.length} 个不认识的</button>` : ""}
-              <button type="button" class="btn btn-outline" data-rv-close>回到单词本</button>
+              <button type="button" class="btn" data-rv-close>回到单词本</button>
             </div>
           </div>
         </div>`;
@@ -728,7 +697,7 @@
     const x = e.examples[0] || {};
     m.innerHTML = `
       <div class="vb-rv-card">
-        <div class="vb-rv-top"><span>${esc(book)} · 第 ${rv.i + 1} / ${rv.queue.length} 个</span><button type="button" class="vb-icon-btn" data-rv-close aria-label="关闭">✕</button></div>
+        <div class="vb-rv-top"><span>${esc(book)} · 第 ${rv.i + 1} / ${rv.queue.length} 个</span><button type="button" class="vb-icon-btn" data-rv-close aria-label="关闭">${window.QuanchengExamEngine.ICO.x}</button></div>
         <div class="vb-rv-progress"><span style="width:${Math.round((rv.i / rv.queue.length) * 100)}%"></span></div>
         <div class="vb-rv-word">${esc(e.w)} ${sayWordHTML(e, "vb-say-word vb-say-big")}</div>
         ${e.pos ? `<div class="vb-rv-pos">${esc(e.pos)}</div>` : ""}
@@ -737,11 +706,11 @@
           ${x.en ? `<div class="vb-rv-ex">${highlight(x.en, e.w)}${saySentHTML(x)}${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}</div>` : ""}
           ${x.paperTitle ? `<div class="vb-rv-src">来自：${esc(x.paperTitle)}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</div>` : ""}
           <div class="vb-rv-actions">
-            <button type="button" class="btn btn-outline vb-rv-no" data-rv-no>不认识</button>
+            <button type="button" class="btn vb-rv-no" data-rv-no>不认识</button>
             <button type="button" class="btn btn-primary vb-rv-ok" data-rv-ok>认识</button>
           </div>` : `
           ${x.en ? `<div class="vb-rv-ex vb-rv-hint">${highlight(x.en, e.w)}${saySentHTML(x)}</div>` : ""}
-          <div class="vb-rv-actions"><button type="button" class="btn btn-primary" data-rv-show>想一想，再看释义</button></div>`}
+          <div class="vb-rv-actions"><button type="button" class="btn btn-primary" data-rv-show>看释义</button></div>`}
         <div class="vb-rv-keys">快捷键：空格 = 看释义，← 不认识，→ 认识</div>
       </div>`;
   }

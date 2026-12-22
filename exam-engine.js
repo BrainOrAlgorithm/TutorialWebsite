@@ -1,7 +1,7 @@
 /**
- * 泉城题库 2.0 旗舰引擎 · Exam Studio Pro
- * 功能：桌面端左文右题分栏阅读 + 实时答题卡侧栏 + 专注计时器 + 护眼纸质/暗夜主题 + 字号调节
- *       英文原文/范文听读 + 疑难标记 + 单大题即时核对 + 跨卷自动错题本 + 3模式印刷级 Word(.doc)导出（含2x高清PNG插图）
+ * 泉城题库 · 做题引擎
+ * 试卷页（左文右题、答题卡、计时与模拟考试）、批改与自评、逐题解析、逐句翻译、整篇连读、错题收集、Word 导出。
+ * 每次操作只更新被点到的那一题，不重画整页。
  */
 (function () {
   const PROGRESS_PREFIX = "quancheng_paper_prog_v1_";
@@ -27,11 +27,12 @@
 
   const defaultPrefs = {
     splitView: true,
-    splitRatio: 52,
+    splitRatio: 50,
     sheetCollapsed: false,
     theme: "light", // light | paper | dark
     fontSize: 17,
-    fontFamily: "sans", // sans | serif | kai
+    fontFamily: "sans", // 数理等科正文：sans | serif | kai
+    enFontFamily: "serif", // 英语英文：serif | sans
     cnFontFamily: "exam" // exam (1:1 语文原卷体: 题干宋体+选文楷体+标题黑体) | serif | kai | sans
   };
 
@@ -46,6 +47,9 @@
     wrongOnly: false,
     showAllHandouts: false,
     openQuestionKeys: new Set(),
+    closedKeys: new Set(),
+    selfMarks: {},
+    mock: null,
     transMode: {},
     openEssaySections: new Set(),
     collapsedHandouts: new Set(),
@@ -56,32 +60,44 @@
     elapsedSec: 0,
     timerRunning: false,
     timerHandle: null,
-    mobileSheetOpen: false,
     exportPaperId: null,
-    zoomSpotlight: null,
     prefs: Object.assign({}, defaultPrefs, loadJSON(PREFS_KEY, {}))
   };
 
+  const UI = window.QCUI;
   function getBridge() {
-    return window.QuanchengBridge || {
-      getUser: () => null,
-      openAuthModal: () => {},
-      showToast: (msg) => console.log(msg),
-      isPaperFav: () => false,
-      toggleFavPaper: () => false,
-      onExamClosed: () => {},
-      onProgressChanged: () => {},
-      onWrongBookChanged: () => {}
-    };
+    return window.QuanchengBridge || { isPaperFav: () => false, toggleFavPaper: () => false, onExamClosed: () => {}, onProgressChanged: () => {}, onWrongBookChanged: () => {} };
   }
+  // 模拟考试交卷前：不显示任何解析、翻译和答案
+  const locked = () => Boolean(engineState.mock && !engineState.submitted);
 
-  function isLoggedIn() {
-    return Boolean(getBridge().getUser());
-  }
+  const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle } = window.QCCore;
 
-  function isSectionUnlocked(sectionIdx) {
-    // 前两大题默认开放解析与名师讲义供立即体验；第3大题及以后手机号免费登录解锁
-    return sectionIdx < 2 || isLoggedIn();
+  let docMode = false; // 正在生成 Word 时为 true：公式保持一行，不用网页专用的分数与斜体
+  const subjectNow = () => (engineState.paper && engineState.paper.subject) || "";
+  const typo = (s, sub) => typoRaw(s, sub || subjectNow());
+
+  // 数学、物理题干里的简单分数写成上下结构，变量与点名用数学斜体，与解析里的公式和印刷试卷保持一致
+  const NOT_VAR = new Set(["SAS", "ASA", "AAS", "SSS", "HL", "SSA", "AAA", "SA", "AA", "PK", "AI", "APP", "NBA", "CBA", "VR", "GPS", "KTV", "ETC", "PC", "DNA", "PM", "AM", "AQI"]);
+  function mathy(html) {
+    const sub = subjectNow();
+    if (docMode || (sub !== "数学" && sub !== "物理")) return html;
+    return html.split(/(<[^>]+>|&[a-z#0-9]+;)/).map((t, i) => {
+      if (i % 2 || !t) return t;
+      if (sub === "数学") {
+        t = t.replace(/(^|[^\w√)\]²³⁴°′π.\/⁰¹⁻])(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(\d*√\d+|\d{1,4}[a-z]?|[a-zπ]))\/(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(√\d+|\d{1,4}))(?![\w√(\/²³⁴π]|\.\d)/g, (m, a, n1, n2, d1, d2) => (n2 && d2 && +n2 > 1900 && +d2 <= 31 ? m : `${a}\u0001${n1 || n2}\u0002${d1 || d2}\u0003`));
+      }
+      if (sub === "数学") {
+        t = t.replace(/(^|[^A-Za-z])([A-Z]{1,5}|[a-z])(?![A-Za-z])/g, (m, a, v, off, all) => {
+          const rest = all.slice(off + m.length), before = all.slice(0, off + a.length);
+          if (NOT_VAR.has(v)) return m;
+          if (/^[A-H]$/.test(v) && (/(?:选|项|答案|答)[：:\s]*$/.test(before) || /^\s*(?:[.．、]|选?项|正确|错误|符合|不符|[：:])/.test(rest))) return m;
+          if (/^[mgstlhkL]$/.test(v) && /\d\s?$/.test(before) && !/^\s*[\d²³+\-−=×÷<>≤≥),，]/.test(rest)) return m;
+          return `${a}\u0004${v}\u0005`;
+        });
+      }
+      return t.replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>");
+    }).join("");
   }
 
   function escapeHTML(str) {
@@ -102,7 +118,10 @@
   }
 
   function renderRichText(str) {
-    let safe = escapeHTML(str);
+    return mathy(richText(str));
+  }
+  function richText(str) {
+    let safe = escapeHTML(typo(str));
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
     safe = safe.replace(/&lt;dot&gt;([\s\S]*?)&lt;\/dot&gt;/gi, '<span class="qc-dot">$1</span>');
     safe = safe.replace(/&lt;span\s+class=&quot;qc-dot&quot;&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="qc-dot">$1</span>');
@@ -125,7 +144,7 @@
     safe = safe.replace(/&lt;sup&gt;([\s\S]*?)&lt;\/sup&gt;/gi, "<sup>$1</sup>");
     safe = safe.replace(/&lt;sub&gt;([\s\S]*?)&lt;\/sub&gt;/gi, "<sub>$1</sub>");
     safe = safe.replace(/&lt;br\s*\/?&gt;/gi, "<br>");
-    safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    safe = safe.replace(/\*\*([\s\S]+?)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "");
     // 将 Markdown 管道表格块原生渲染为出版级边框 HTML 表格
     if (safe.indexOf("|") !== -1) {
       const lines = safe.split("\n");
@@ -143,9 +162,9 @@
             bodyRows.push(parseCells(lines[i]));
             i++;
           }
-          const ths = headers.map((h) => `<th style="border:1px solid #cbd5e1;background:#f8fafc;padding:6px 10px;text-align:center;font-weight:600;color:#0f172a;">${h}</th>`).join("");
-          const trs = bodyRows.map((row) => `<tr>${row.map((c) => `<td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:center;color:#1e293b;">${c}</td>`).join("")}</tr>`).join("");
-          out.push(`<div class="qc-md-table-wrap" style="overflow-x:auto;margin:10px 0;"><table class="qc-md-table" style="border-collapse:collapse;width:auto;min-width:60%;max-width:100%;font-size:0.92em;background:#ffffff;border:1.5px solid #94a3b8;"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
+          const ths = headers.map((h) => `<th>${h}</th>`).join("");
+          const trs = bodyRows.map((row) => `<tr>${row.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("");
+          out.push(`<div class="qc-md-table-wrap"><table class="qc-md-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
         } else {
           out.push(lines[i]);
           i++;
@@ -178,7 +197,7 @@
   // ==================== 数学逐题精解：KaTeX 公式 + 知识点 + 分步讲解 + 彩色辅助线图 ====================
   // 文本中的 $…$ / $$…$$ 先输出为占位 <span class="mx">，插入页面后由 typesetMath 按需加载 KaTeX 排版。
   function renderMathText(str) {
-    const s = String(str == null ? "" : str);
+    const s = typo(str == null ? "" : str, subjectNow() || "数学");
     return s.split(/(\$\$[\s\S]+?\$\$|\$[^$]+?\$)/).map((part) => {
       if (/^\$\$[\s\S]+\$\$$/.test(part)) {
         const tex = part.slice(2, -2);
@@ -188,7 +207,7 @@
         const tex = part.slice(1, -1);
         return `<span class="mx" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`;
       }
-      return escapeHTML(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+      return mathy(escapeHTML(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "").replace(/\n/g, "<br>"));
     }).join("");
   }
 
@@ -222,9 +241,27 @@
           });
         } catch (e) { /* 保留原始文本 */ }
         el.classList.add("mx-done");
+        // 公式后面的标点跟着公式走，不会单独掉到下一行开头
+        const nx = el.nextSibling, m = nx && nx.nodeType === 3 && nx.data.match(/^[，。：；、！？）”》,;:)]+/), bs = m && el.querySelectorAll(".katex-html > .base");
+        if (bs && bs.length) { const t = document.createElement("span"); t.className = "mx-p"; t.textContent = m[0]; bs[bs.length - 1].appendChild(t); nx.data = nx.data.slice(m[0].length); }
       });
+      markWide(els);
     }).catch(() => {});
   }
+  // 一行放不下的长公式自己左右滑动，不把页面撑宽（先统一量，再统一改，避免反复排版）
+  function markWide(els) {
+    const wide = [];
+    els.forEach((el) => {
+      if (el.classList.contains("mx-display")) return;
+      const k = el.querySelector(".katex:not(.is-wide)"), box = el.closest("p, dd, dt, li, h5, .ms-line, .x-stem, .x-opt-t, .x-ans, div");
+      if (!k || !box) return;
+      const lim = box.getBoundingClientRect().right + 1;
+      if ([...k.querySelectorAll(".base")].some((x) => x.getBoundingClientRect().right > lim)) wide.push(k);
+    });
+    wide.forEach((k) => k.classList.add("is-wide"));
+  }
+  // 公式字体到位后宽度会变，再量一次
+  if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", () => markWide(document.querySelectorAll(".mx-done")));
   let mxFrame = 0;
   function scheduleTypeset() {
     if (mxFrame) return;
@@ -254,45 +291,58 @@
     const s = q && q.solution;
     if (!s) return "";
     const T = renderMathText;
-    const list = (arr) => (Array.isArray(arr) ? arr : []).filter(Boolean);
-    const kn = list(s.knowledge).map((k) => `
-      <li class="ms-kn"><span class="ms-kn-name">${T(k.name)}</span><span class="ms-kn-body">${T(k.content)}</span></li>`).join("");
+    const list = (arr) => (Array.isArray(arr) ? arr : arr ? [arr] : []).filter(Boolean);
+    const row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : "");
+    const ul = (arr) => (list(arr).length === 1 ? `<p>${T(list(arr)[0])}</p>` : list(arr).length ? `<ul class="x-ul">${list(arr).map((x) => `<li>${T(x)}</li>`).join("")}</ul>` : "");
+    const kn = list(s.knowledge).map((k) => `<div><dt>${T(k.name)}</dt><dd>${T(k.content)}</dd></div>`).join("");
     const figs = list(s.figures).map((f) => `
       <figure class="ms-fig">
-        <div class="ms-fig-svg" data-zoom-sol data-zoom-title="第 ${escapeHTML(q.num)} 题解题图（可放大、拖动查看）" title="点击放大查看解题图">${sanitizeSolutionSvg(f.svg)}</div>
-        ${list(f.legend).length ? `<ul class="ms-legend">${list(f.legend).map((l) => `
-          <li><span class="ms-swatch ms-sw-${escapeHTML(l.style || "dash")}" style="--c:${escapeHTML(/^#[0-9a-f]{3,8}$/i.test(l.color || "") ? l.color : "#e11d48")}"></span><span>${T(l.label)}</span></li>`).join("")}
-        </ul>` : ""}
-        ${f.caption ? `<figcaption class="ms-fig-cap">${T(f.caption)}</figcaption>` : ""}
+        <button type="button" class="ms-fig-svg" data-zoom-sol="1" data-zoom-title="第 ${escapeHTML(q.num)} 题解题图" aria-label="放大查看解题图">${sanitizeSolutionSvg(f.svg)}</button>
+        ${list(f.legend).length || f.caption ? `<figcaption>${list(f.legend).length ? `<ul class="ms-legend">${list(f.legend).map((l) => `<li><span class="ms-swatch ms-sw-${escapeHTML(l.style || "dash")}" style="--c:${escapeHTML(/^#[0-9a-f]{3,8}$/i.test(l.color || "") ? l.color : "#e11d48")}"></span><span>${T(l.label)}</span></li>`).join("")}</ul>` : ""}${f.caption ? `<p>${T(f.caption)}</p>` : ""}</figcaption>` : ""}
       </figure>`).join("");
-    const opts = list(s.options).map((o) => `
-      <li class="ms-opt ${o.correct ? "is-right" : "is-wrong"}">
-        <span class="ms-opt-key">${escapeHTML(o.key)}</span>
-        <span class="ms-opt-mark">${o.correct ? "✓ 正确" : "✗ 错误"}</span>
-        <span class="ms-opt-why">${T(o.reason)}</span>
-      </li>`).join("");
+    const opts = list(s.options).map((o) => `<li class="${o.correct ? "ok" : "bad"}"><b>${escapeHTML(o.key)}</b><i>${o.correct ? ICO.check : ICO.cross}<span class="sr">${o.correct ? "正确" : "错误"}</span></i><div>${T(o.reason)}</div></li>`).join("");
     const steps = list(s.steps).map((st, i) => `
-      <li class="ms-step">
-        <div class="ms-step-head"><span class="ms-step-no">${i + 1}</span><span class="ms-step-title">${T(st.title)}</span></div>
-        <div class="ms-step-work">${list(st.work).map((w) => `<div class="ms-line">${T(w)}</div>`).join("")}</div>
-        ${st.why ? `<div class="ms-step-why"><span class="ms-why-tag">为什么</span><span>${T(st.why)}</span></div>` : ""}
-      </li>`).join("");
-    const bullets = (arr) => `<ul class="ms-list">${list(arr).map((x) => `<li>${T(x)}</li>`).join("")}</ul>`;
+      <li><b class="ms-no">${i + 1}</b><div>
+        <h5>${T(st.title)}</h5>
+        ${list(st.work).map((w) => `<div class="ms-line">${T(w)}</div>`).join("")}
+        ${st.why ? `<p class="ms-why"><span>依据</span>${T(st.why)}</p>` : ""}
+      </div></li>`).join("");
     return `
       <div class="math-sol">
-        ${s.stemIssue ? `<div class="ms-note ms-note-stem"><strong>题目说明：</strong>${T(s.stemIssue)}</div>` : ""}
-        ${s.answerCheck === "official_wrong" && s.answerNote ? `<div class="ms-note ms-note-ans"><strong>答案勘误：</strong>${T(s.answerNote)}</div>` : ""}
-        ${kn ? `<section class="ms-sec ms-sec-kn"><h5 class="ms-h"><span class="ms-h-ic">知</span>涉及知识点</h5><ol class="ms-kns">${kn}</ol></section>` : ""}
-        ${s.idea ? `<section class="ms-sec ms-sec-idea"><h5 class="ms-h"><span class="ms-h-ic">思</span>解题思路</h5><p class="ms-p">${T(s.idea)}</p></section>` : ""}
-        ${figs ? `<section class="ms-sec ms-sec-fig"><h5 class="ms-h"><span class="ms-h-ic">图</span>解题图（彩色为新添辅助线 / 标记）</h5>${figs}</section>` : ""}
-        ${opts ? `<section class="ms-sec ms-sec-opts"><h5 class="ms-h"><span class="ms-h-ic">判</span>逐项判断</h5><ul class="ms-opts">${opts}</ul></section>` : ""}
-        ${steps ? `<section class="ms-sec ms-sec-steps"><h5 class="ms-h"><span class="ms-h-ic">解</span>详细步骤</h5><ol class="ms-steps">${steps}</ol></section>` : ""}
-        ${s.check ? `<section class="ms-sec ms-sec-check"><h5 class="ms-h"><span class="ms-h-ic">验</span>检验</h5><p class="ms-p">${T(s.check)}</p></section>` : ""}
-        ${list(s.scoring).length ? `<section class="ms-sec ms-sec-score"><h5 class="ms-h"><span class="ms-h-ic">分</span>官方评分要点</h5>${bullets(s.scoring)}</section>` : ""}
-        ${list(s.pitfalls).length ? `<section class="ms-sec ms-sec-pit"><h5 class="ms-h"><span class="ms-h-ic">!</span>易错点</h5>${bullets(s.pitfalls)}</section>` : ""}
-        ${s.summary ? `<section class="ms-sec ms-sec-sum"><h5 class="ms-h"><span class="ms-h-ic">结</span>方法总结</h5><p class="ms-p">${T(s.summary)}</p></section>` : ""}
+        ${s.stemIssue ? row("题目说明", `<p>${T(s.stemIssue)}</p>`, "is-note") : ""}
+        ${s.answerCheck === "official_wrong" && s.answerNote ? row("答案勘误", `<p>${T(s.answerNote)}</p>`, "is-note") : ""}
+        ${kn ? row("知识点", `<dl class="ms-kn">${kn}</dl>`) : ""}
+        ${row("思路", s.idea ? `<p>${T(s.idea)}</p>` : "")}
+        ${figs ? row("图解", figs, "is-fig") : ""}
+        ${opts ? row("逐项看", `<ul class="ms-opts">${opts}</ul>`) : ""}
+        ${steps ? row("解答", `<ol class="ms-steps">${steps}</ol>`, "is-steps") : ""}
+        ${row("检验", s.check ? `<p>${T(s.check)}</p>` : "")}
+        ${row("评分", ul(s.scoring))}
+        ${row("易错", ul(s.pitfalls), "is-trap")}
+        ${row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp")}
       </div>`;
   }
+
+  // ==================== 图标 ====================
+  const svgI = (d, w) => `<svg class="i" viewBox="0 0 24 24" width="${w || 18}" height="${w || 18}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const ICO = {
+    back: svgI('<path d="M15 5l-7 7 7 7"/>', 20),
+    check: svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 16),
+    cross: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 16),
+    star: svgI('<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/>', 18),
+    flag: svgI('<path d="M6 21V4m0 0h11l-2.4 4L17 12H6"/>', 15),
+    sheet: svgI('<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>', 20),
+    book: svgI('<path d="M12 6.5C10.4 5 8 4.5 4 4.5v13.6c4 0 6.4.6 8 2 1.6-1.4 4-2 8-2V4.5c-4 0-6.4.5-8 2zM12 6.5v13.6"/>', 20),
+    down: svgI('<path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/>', 18),
+    text: svgI('<path d="M3 19L8.5 5h1L15 19M5 14.5h8M15.5 19l3-8h.8l2.7 8M16.7 16.5h4.300"/>', 20),
+    clock: svgI('<circle cx="12" cy="12.5" r="7.5"/><path d="M12 8.5v4l2.6 1.6"/>', 16),
+    pause: svgI('<path d="M9 6v12M15 6v12"/>', 15),
+    play: svgI('<path d="M8 5.5v13l10.5-6.5z"/>', 15),
+    zoom: svgI('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/>', 15),
+    chev: svgI('<path d="M7 10l5 5 5-5"/>', 15),
+    sound: svgI('<path d="M5 9.5v5h3.200L13 18.5v-13L8.200 9.5zM16.5 9a4.200 4.200 0 010 6"/>', 16),
+    x: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 20)
+  };
 
   function qKey(secId, num) {
     return `${secId}__${num}`;
@@ -302,675 +352,56 @@
     const s = Math.max(0, Math.floor(sec || 0));
     const mm = String(Math.floor(s / 60)).padStart(2, "0");
     const ss = String(s % 60).padStart(2, "0");
-    return `${mm}:${ss}`;
-  }
-
-  // ==================== 卷源出处档案 & 多格式套卷统一规范化引擎 ====================
-  const PAPER_PROVENANCE_FALLBACK = {
-    "jn-7-en-huaiyin-2026": { sourceOrg: "济南市槐荫区教研室", examDate: "2026年1月 · 七上期末统考", examType: "区统考期末" },
-    "jn-7-en-tianqiao-2026": { sourceOrg: "济南市天桥区教研室", examDate: "2026年1月 · 七上期末统考", examType: "区统考期末" },
-    "jn-7-en-tongkao-2026": { sourceOrg: "济南高新区教研室", examDate: "2026年1月 · 七上期末统考", examType: "区统考期末" },
-    "jn-7-en-suyang-2026": { sourceOrg: "济南市章丘区教研室", examDate: "2026年1月 · 七上素养发展评估", examType: "区统考期末" },
-    "jn-7-en-homework-2026": { sourceOrg: "济南市初中英语教研精选汇编", examDate: "2026年11月 · 七上专项作业精编", examType: "名校专项卷" },
-    "jn-8-en-tianqiao-2026": { sourceOrg: "济南市天桥区教研室", examDate: "2026年1月 · 八上期末统考", examType: "区统考期末" },
-    "jn-8-en-zhangqiu-2026": { sourceOrg: "济南市章丘区教研室", examDate: "2026年1月 · 八上期末统考", examType: "区统考期末" },
-    "jn-8-en-tongkao-2026": { sourceOrg: "济南市东南片区联合教研组", examDate: "2026年1月 · 八上期末质量检测", examType: "片区统考期末" }
-  };
-
-  function getPaperProvenance(paper) {
-    if (!paper) return { district: "济南市", sourceOrg: "济南教研真题", examDate: "", examType: "真题套卷", year: "2026" };
-    const fb = PAPER_PROVENANCE_FALLBACK[paper.id] || {};
-    const district = paper.district === "济南统考" ? "济南市统考" : (paper.district || "济南市统考");
-    const year = String(paper.year || "2026");
-    const sourceOrg = paper.sourceOrg || fb.sourceOrg || (district === "济南市统考" ? "济南市教育教学研究院" : `济南市${district}教研室`);
-    const examDate = paper.examDate || fb.examDate || `${year}年 · ${paper.term || "学业检测"}`;
-    const examType = paper.examType || fb.examType || (/中考/.test(paper.title || "") ? "中考真题" : /期中/.test(paper.term || paper.title || "") ? "期中真题" : /期末/.test(paper.term || paper.title || "") ? "期末真题" : "同步真题");
-    return { district, sourceOrg, examDate, examType, year };
-  }
-
-  function normalizeAllPapers() {
-    window.JINAN_PAPERS = window.JINAN_PAPERS || [];
-    if (Array.isArray(window.JINAN_EXAMS) && window.JINAN_EXAMS.length) {
-      const seenIds = new Set(window.JINAN_PAPERS.map((p) => p && p.id));
-      window.JINAN_EXAMS.forEach((p) => {
-        if (p && p.id && !seenIds.has(p.id)) {
-          window.JINAN_PAPERS.push(p);
-          seenIds.add(p.id);
-        }
-      });
-    }
-
-    window.JINAN_PAPERS.forEach((paper) => {
-      if (!paper || paper._normalized) return;
-      paper._normalized = true;
-
-      if (paper.district === "济南统考") paper.district = "济南市统考";
-      paper.year = String(paper.year || "2026");
-
-      if (!paper.stage) {
-        paper.stage = /^高/.test(paper.grade || "") ? "gaokao" : "zhongkao";
-      }
-      if (!paper.stageLabel) {
-        paper.stageLabel = paper.stage === "gaokao" ? "济南高考 · 高中" : "济南中考 · 初中";
-      }
-
-      const prov = getPaperProvenance(paper);
-      paper.district = prov.district;
-      paper.sourceOrg = prov.sourceOrg;
-      paper.examDate = prov.examDate;
-      paper.examType = prov.examType;
-
-      if (!paper.summary) {
-        paper.summary = paper.sourceNote || "";
-      }
-      if (!paper.examTime) {
-        if (paper.duration) {
-          paper.examTime = `笔试 ${paper.duration} 分钟${paper.totalScore ? `（满分 ${paper.totalScore} 分）` : ""}`;
-        } else if (paper.totalScore) {
-          paper.examTime = `笔试满分 ${paper.totalScore} 分`;
-        } else {
-          paper.examTime = "标准笔试时间";
-        }
-      }
-      if (!paper.shortTitle) {
-        paper.shortTitle = `${paper.year}${paper.district}${paper.grade}${paper.subject}`;
-      }
-
-      (paper.sections || []).forEach((sec) => {
-        if (!sec) return;
-        if (sec.type === "sentence" || sec.type === "short" || sec.type === "blank") sec.type = "fill";
-        else if (sec.type === "multi") sec.type = "multi_mcq";
-        else if (sec.type === "seven_five" || sec.type === "gapfill") sec.type = "gap75";
-        else if (sec.type === "essay") sec.type = "writing";
-        else if (sec.type === "mcq" && (/完形/.test(sec.title || "") || /cloze/i.test(sec.id || ""))) {
-          sec.type = "cloze";
-        }
-
-        if (!sec.instruction && sec.subtitle) {
-          sec.instruction = sec.subtitle;
-        }
-        if (!sec.visualId && sec.passageVisual) {
-          sec.visualId = sec.passageVisual;
-        }
-
-        if (Array.isArray(sec.passage)) {
-          const joined = sec.passage.filter((p) => p !== null && p !== undefined && String(p).trim() !== "").join("\n\n");
-          if (sec.passageTitle && joined && !joined.startsWith(sec.passageTitle) && !joined.startsWith(`**${sec.passageTitle}**`)) {
-            sec.passage = `**${sec.passageTitle}**\n\n${joined}`;
-          } else {
-            sec.passage = joined;
-          }
-        }
-
-        if (!sec.optionBank && Array.isArray(sec.sharedOptions) && sec.sharedOptions.length > 0) {
-          sec.optionBank = sec.sharedOptions.map((o) => {
-            if (typeof o === "string") return o;
-            return `${o.key}. ${o.text || ""}`.trim();
-          });
-        }
-
-        const qList = sec.questions || [];
-        if (sec.type === "writing" && qList.length > 0) {
-          const q0 = qList[0];
-          if (!sec.passage && q0.stem) sec.passage = q0.stem;
-          if (!sec.modelEssay) sec.modelEssay = q0.sampleAnswer || q0.answer || "";
-          if (!sec.visualId && (q0.visual || q0.imageId)) sec.visualId = q0.visual || q0.imageId;
-          if (!sec.handout && (q0.handout || q0.analysis || q0.knowledgePoint)) {
-            const corePts = [];
-            if (q0.analysis) corePts.push(q0.analysis);
-            if (q0.handout && q0.handout.core && q0.handout.core !== q0.analysis) corePts.push(q0.handout.core);
-            const trapText = q0.handout && q0.handout.trap && !/^无[。.]?$/.test(String(q0.handout.trap).trim()) ? q0.handout.trap : "";
-            sec.handout = {
-              title: `${q0.knowledgePoint || getShortSectionTitle(sec.title)} · 写作名师讲义`,
-              corePoints: corePts,
-              vocabulary: (q0.handout && Array.isArray(q0.handout.vocab)) ? q0.handout.vocab : [],
-              tips: trapText
-            };
-          }
-          return;
-        }
-
-        const secCorePoints = [];
-        const secVocabSet = new Set();
-        const secTraps = [];
-
-        qList.forEach((q) => {
-          if (!q) return;
-          if (q.num === undefined || q.num === null || q.num === "") {
-            q.num = q.id;
-          }
-          if (!q.imageId && q.visual) {
-            q.imageId = q.visual;
-          }
-          if (!q.keyPoint && q.knowledgePoint) {
-            q.keyPoint = q.knowledgePoint;
-          }
-
-          // 去除题干开头与题号徽章重复的编号（如 "21. "）
-          if (typeof q.stem === "string" && q.num !== undefined && q.num !== null) {
-            const escNum = String(q.num).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-            const stripped = q.stem.replace(new RegExp(`^\\s*${escNum}\\s*[.、．:：]\\s*`), "").trim();
-            if (stripped) {
-              q.stem = stripped;
-            } else if (/^\s*\d+\s*[.、．:：]?\s*$/.test(q.stem)) {
-              q.stem = sec.type === "gap75"
-                ? `请选择填入第 ${q.num} 空的最佳选项：`
-                : sec.type === "cloze"
-                ? `请选择填入第 ${q.num} 空的最佳词汇：`
-                : `请完成第 ${q.num} 题：`;
-            }
-          }
-
-          // 合并 accept 同义答案数组至 "|" 分隔字符串
-          if (Array.isArray(q.accept) && q.accept.length > 0) {
-            const merged = [];
-            const seen = new Set();
-            const pushAns = (s) => {
-              const t = String(s || "").trim();
-              if (t && !seen.has(t)) {
-                seen.add(t);
-                merged.push(t);
-              }
-            };
-            String(q.answer || "").split("|").forEach(pushAns);
-            q.accept.forEach(pushAns);
-            q.answer = merged.join("|");
-          }
-
-          // 规范化对象选项 [{ key, text, visual }] -> "A. text" 并保留 _optionVisuals
-          if (Array.isArray(q.options) && q.options.some((o) => o && typeof o === "object")) {
-            const optVisuals = {};
-            q.options = q.options.map((o) => {
-              if (typeof o === "string") return o;
-              const k = String(o.key || "").trim().toUpperCase();
-              if (o.visual) optVisuals[k] = o.visual;
-              return `${k}. ${o.text || ""}`.trim();
-            });
-            if (Object.keys(optVisuals).length > 0) {
-              q._optionVisuals = optVisuals;
-            }
-          }
-
-          // 还原选句 / 匹配题：按共享选项池长度生成精确字母按钮（5选5 / 6选5 / 7选5）
-          if (sec.type === "gap75" && (!q.options || q.options.length === 0) && Array.isArray(sec.optionBank) && sec.optionBank.length > 0) {
-            q.options = sec.optionBank.map((o) => getOptionLetter(o)).filter(Boolean);
-          }
-
-          // 汇集逐题 handout（core / trap / vocab）用于题下提示与大题讲义自动合成
-          if (q.handout && typeof q.handout === "object") {
-            const coreStr = String(q.handout.core || "").trim();
-            const trapStr = String(q.handout.trap || "").trim();
-            const validTrap = trapStr && !/^无[。.]?$/.test(trapStr);
-            if (validTrap && q.keyPoint && !String(q.keyPoint).includes(trapStr)) {
-              q.keyPoint = `${q.keyPoint} ｜ 避坑：${trapStr}`;
-            } else if (validTrap && !q.keyPoint) {
-              q.keyPoint = `避坑：${trapStr}`;
-            }
-            if (coreStr && secCorePoints.length < 7) {
-              secCorePoints.push(`第${q.num}题 · ${coreStr}`);
-            }
-            if (validTrap && secTraps.length < 3) {
-              secTraps.push(`第${q.num}题：${trapStr}`);
-            }
-            if (Array.isArray(q.handout.vocab)) {
-              q.handout.vocab.forEach((v) => {
-                const tv = String(v || "").trim();
-                if (tv && secVocabSet.size < 16) secVocabSet.add(tv);
-              });
-            }
-          }
-        });
-
-        // 若大题尚无独立 sec.handout，从逐题讲义自动聚合为规范名师讲义卡
-        if (!sec.handout && (secCorePoints.length > 0 || secVocabSet.size > 0 || secTraps.length > 0)) {
-          sec.handout = {
-            title: `${getShortSectionTitle(sec.title)} · 核心考点与高频词块讲义`,
-            corePoints: secCorePoints,
-            vocabulary: Array.from(secVocabSet),
-            tips: secTraps.join("；")
-          };
-        }
-      });
-    });
+    const hh = Math.floor(s / 3600);
+    return hh ? `${hh}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${ss}` : `${mm}:${ss}`;
   }
 
   // ==================== 视觉配图 & 结构图映射 ====================
-  function getSectionVisualId(paper, sec) {
-    if (sec.visualId) return sec.visualId;
-    if (sec.passageVisual) return sec.passageVisual;
-    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.sections;
-    return map ? map[`${paper.id}::${sec.id}`] || "" : "";
-  }
-
-  function getQuestionVisualId(paper, sec, q) {
-    if (q.imageId) return q.imageId;
-    if (q.visual) return q.visual;
-    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.questions;
-    return map ? map[`${paper.id}::${sec.id}::${q.num}`] || "" : "";
-  }
-
-  function getOptionVisualMap(paper, sec, q) {
-    if (q && q._optionVisuals && Object.keys(q._optionVisuals).length > 0) return q._optionVisuals;
-    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.options;
-    return map ? map[`${paper.id}::${sec.id}::${q.num}`] || null : null;
-  }
-
-  function getAnswerVisualId(paper, sec, q) {
-    if (q.answerVisual) return q.answerVisual;
-    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.answers;
-    return map ? map[`${paper.id}::${sec.id}::${q.num}`] || "" : "";
-  }
-
-  function getIllustrationSVG(id) {
-    if (!id || !window.JINAN_ILLUSTRATIONS) return "";
-    return window.JINAN_ILLUSTRATIONS[id] || "";
-  }
-
   function stripPictureSpoiler(stem) {
     return String(stem || "").replace(/^【图片情景：[^】]+】\s*/u, "");
   }
 
-  // ==================== 聚光灯 · 可拖拽悬浮对照看图引擎 ====================
-  const zoomFloatState = {
-    inited: false,
-    scale: 1,
-    baseWidth: 0
-  };
-
-  function updateZoomPctUI() {
-    const pctBtn = document.getElementById("imgZoomPctBtn");
-    if (pctBtn) pctBtn.textContent = `${Math.round(zoomFloatState.scale * 100)}%`;
-  }
-
-  window.__zoomStep = function (delta) {
-    const body = document.getElementById("imgZoomBody");
-    const el = body && body.firstElementChild;
-    if (!el) return;
-    if (delta === 0) {
-      zoomFloatState.scale = 1;
-      zoomFloatState.baseWidth = 0;
-      body.classList.remove("is-zoomed");
-      el.style.removeProperty("width");
-      el.style.removeProperty("max-width");
-      el.style.removeProperty("max-height");
-      updateZoomPctUI();
-      return;
-    }
-    if (!zoomFloatState.baseWidth) {
-      const rect = el.getBoundingClientRect();
-      zoomFloatState.baseWidth = Math.max(rect.width || 520, 260);
-    }
-    zoomFloatState.scale = Math.min(3, Math.max(0.5, +(zoomFloatState.scale + delta).toFixed(2)));
-    body.classList.add("is-zoomed");
-    el.style.setProperty("width", `${Math.round(zoomFloatState.baseWidth * zoomFloatState.scale)}px`, "important");
-    el.style.setProperty("max-width", "none", "important");
-    el.style.setProperty("max-height", "none", "important");
-    updateZoomPctUI();
-  };
-
-  function clampFloatingPanel(panel) {
-    if (!panel || panel.classList.contains("hidden")) return;
-    const vw = window.innerWidth;
-    const vh = window.innerHeight;
-    const rect = panel.getBoundingClientRect();
-    const minVisibleX = Math.min(160, rect.width);
-    const minLeft = -(rect.width - minVisibleX);
-    const maxLeft = vw - minVisibleX;
-    const minTop = 8;
-    const maxTop = Math.max(8, vh - 52);
-    const nextLeft = Math.min(maxLeft, Math.max(minLeft, rect.left));
-    const nextTop = Math.min(maxTop, Math.max(minTop, rect.top));
-    panel.style.left = `${Math.round(nextLeft)}px`;
-    panel.style.top = `${Math.round(nextTop)}px`;
-  }
-
-  function initFloatingZoomControls() {
-    if (zoomFloatState.inited) return;
-    const panel = document.getElementById("imgZoomModal");
-    const header = document.getElementById("imgZoomDragHeader");
-    const body = document.getElementById("imgZoomBody");
-    const resizer = document.getElementById("imgZoomResizer");
-    if (!panel || !header || !body) return;
-    zoomFloatState.inited = true;
-
-    const startPanelDrag = (e) => {
-      if (e.button !== 0) return;
-      if (e.target.closest("button")) return;
-      e.preventDefault();
-      const startX = e.clientX;
-      const startY = e.clientY;
-      const rect = panel.getBoundingClientRect();
-      const origLeft = rect.left;
-      const origTop = rect.top;
-      panel.classList.add("is-dragging");
-      document.body.classList.add("is-img-dragging");
-
-      const onMove = (ev) => {
-        const vw = window.innerWidth;
-        const vh = window.innerHeight;
-        const curRect = panel.getBoundingClientRect();
-        const minVisibleX = Math.min(160, curRect.width);
-        const rawLeft = origLeft + (ev.clientX - startX);
-        const rawTop = origTop + (ev.clientY - startY);
-        const clampedLeft = Math.min(vw - minVisibleX, Math.max(-(curRect.width - minVisibleX), rawLeft));
-        const clampedTop = Math.min(Math.max(8, vh - 52), Math.max(8, rawTop));
-        panel.style.left = `${Math.round(clampedLeft)}px`;
-        panel.style.top = `${Math.round(clampedTop)}px`;
-      };
-
-      const onUp = () => {
-        panel.classList.remove("is-dragging");
-        document.body.classList.remove("is-img-dragging");
-        window.removeEventListener("pointermove", onMove);
-        window.removeEventListener("pointerup", onUp);
-        window.removeEventListener("pointercancel", onUp);
-      };
-
-      window.addEventListener("pointermove", onMove);
-      window.addEventListener("pointerup", onUp);
-      window.addEventListener("pointercancel", onUp);
-    };
-
-    header.addEventListener("pointerdown", startPanelDrag);
-
-    // 未放大时按住图片本身亦可直接四周自由拖动浮窗；放大后拖动图片用于平移浏览细节
-    body.addEventListener("pointerdown", (e) => {
-      if (e.button !== 0) return;
-      if (!body.classList.contains("is-zoomed")) {
-        startPanelDrag(e);
-        return;
-      }
-      e.preventDefault();
-      const startX = e.clientX;
-      const startY = e.clientY;
-      const startScrollL = body.scrollLeft;
-      const startScrollT = body.scrollTop;
-      body.classList.add("is-panning");
-      const onMove = (ev) => {
-        body.scrollLeft = startScrollL - (ev.clientX - startX);
-        body.scrollTop = startScrollT - (ev.clientY - startY);
-      };
-      const onUp = () => {
-        body.classList.remove("is-panning");
-        window.removeEventListener("pointermove", onMove);
-        window.removeEventListener("pointerup", onUp);
-        window.removeEventListener("pointercancel", onUp);
-      };
-      window.addEventListener("pointermove", onMove);
-      window.addEventListener("pointerup", onUp);
-      window.addEventListener("pointercancel", onUp);
-    });
-
-    // 右下角自由缩放浮窗宽高
-    if (resizer) {
-      resizer.addEventListener("pointerdown", (e) => {
-        if (e.button !== 0) return;
-        e.preventDefault();
-        e.stopPropagation();
-        const startX = e.clientX;
-        const startY = e.clientY;
-        const rect = panel.getBoundingClientRect();
-        const bodyRect = body.getBoundingClientRect();
-        const startW = rect.width;
-        const startH = rect.height;
-        panel.classList.add("is-resizing");
-
-        const onMove = (ev) => {
-          const vw = window.innerWidth;
-          const vh = window.innerHeight;
-          const nextW = Math.min(vw - 24, Math.max(320, Math.round(startW + (ev.clientX - startX))));
-          const nextH = Math.min(vh - 24, Math.max(240, Math.round(startH + (ev.clientY - startY))));
-          const bodyAvailH = Math.max(150, nextH - 84);
-          panel.style.width = `${nextW}px`;
-          panel.style.height = `${nextH}px`;
-          body.style.maxHeight = "none";
-          body.style.setProperty("--zoom-img-max-h", `${Math.max(140, bodyAvailH - 28)}px`);
-          if (!body.classList.contains("is-zoomed")) {
-            zoomFloatState.baseWidth = 0;
-          }
-        };
-
-        const onUp = () => {
-          panel.classList.remove("is-resizing");
-          window.removeEventListener("pointermove", onMove);
-          window.removeEventListener("pointerup", onUp);
-          window.removeEventListener("pointercancel", onUp);
-        };
-
-        window.addEventListener("pointermove", onMove);
-        window.addEventListener("pointerup", onUp);
-        window.addEventListener("pointercancel", onUp);
+  // ==================== 看大图 ====================
+  const Z = { s: 1, x: 0, y: 0, pts: new Map() };
+  function zoomApply() { const el = document.querySelector("#imgZoom .z-in"); if (el) el.style.transform = `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; }
+  function zoomBy(f) { Z.s = Math.min(6, Math.max(1, Z.s * f)); if (Z.s === 1) Z.x = Z.y = 0; zoomApply(); }
+  function openZoomModal(visualId, title, trigger, raw) {
+    const html = raw || getIllustrationSVG(visualId);
+    if (!html) return;
+    let box = document.getElementById("imgZoom");
+    if (!box) {
+      box = document.createElement("div");
+      box.id = "imgZoom"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "查看大图");
+      box.innerHTML = `<div class="z-bar"><b></b><button type="button" class="x-ic" data-z="out" aria-label="缩小">−</button><button type="button" class="x-ic" data-z="in" aria-label="放大">+</button><button type="button" class="x-ic" data-z="x" aria-label="关闭">${ICO.x}</button></div><div class="z-st"><div class="z-in"></div></div>`;
+      document.body.appendChild(box);
+      box.addEventListener("click", (e) => { const b = e.target.closest("[data-z]"); if (b) { b.dataset.z === "x" ? closeZoomModal() : zoomBy(b.dataset.z === "in" ? 1.4 : 1 / 1.4); return; } if (e.target.classList.contains("z-st") && !Z.moved) closeZoomModal(); });
+      const st = box.querySelector(".z-st");
+      st.addEventListener("wheel", (e) => { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1.12 : 1 / 1.12); }, { passive: false });
+      st.addEventListener("dblclick", () => { if (Z.s > 1) { Z.s = 1; Z.x = Z.y = 0; zoomApply(); } else zoomBy(2.2); });
+      st.addEventListener("pointerdown", (e) => { Z.pts.set(e.pointerId, [e.clientX, e.clientY]); Z.moved = false; st.setPointerCapture(e.pointerId); });
+      st.addEventListener("pointermove", (e) => {
+        const p = Z.pts.get(e.pointerId); if (!p) return;
+        if (Z.pts.size === 2) { const o = [...Z.pts.entries()].find(([id]) => id !== e.pointerId)[1]; const d0 = Math.hypot(p[0] - o[0], p[1] - o[1]), d1 = Math.hypot(e.clientX - o[0], e.clientY - o[1]); if (d0) zoomBy(d1 / d0); Z.moved = true; }
+        else if (Z.s > 1) { Z.x += e.clientX - p[0]; Z.y += e.clientY - p[1]; zoomApply(); Z.moved = true; }
+        Z.pts.set(e.pointerId, [e.clientX, e.clientY]);
       });
+      ["pointerup", "pointercancel"].forEach((n) => st.addEventListener(n, (e) => Z.pts.delete(e.pointerId)));
     }
-
-    // 支持 Ctrl + 滚轮缩放图片
-    body.addEventListener("wheel", (e) => {
-      if (!e.ctrlKey) return;
-      e.preventDefault();
-      window.__zoomStep(e.deltaY < 0 ? 0.25 : -0.25);
-    }, { passive: false });
-
-    window.addEventListener("resize", () => clampFloatingPanel(panel));
+    box.querySelector(".z-bar b").textContent = title || "配图";
+    box.querySelector(".z-in").innerHTML = html.replace(/loading="lazy"/g, "");
+    Object.assign(Z, { s: 1, x: 0, y: 0, back: trigger || null }); zoomApply();
+    box.hidden = false;
+    document.body.classList.add("no-scroll");
+    box.querySelector('[data-z="x"]').focus({ preventScroll: true });
   }
-
-  function extractBaseQNum(qNumStr) {
-    const m = String(qNumStr || "").trim().match(/^(\d+)/);
-    return m ? m[1] : "";
-  }
-
-  function computeSpotlightTargets(triggerEl) {
-    if (!triggerEl || !triggerEl.closest) return null;
-
-    const qCard = triggerEl.closest(".exam-q-card[data-qcard-key]");
-    if (qCard) {
-      const fullKey = qCard.dataset.qcardKey || "";
-      const sepIdx = fullKey.indexOf("__");
-      const secId = sepIdx >= 0 ? fullKey.slice(0, sepIdx) : "";
-      const qNum = sepIdx >= 0 ? fullKey.slice(sepIdx + 2) : "";
-      const baseNum = extractBaseQNum(qNum);
-      const keys = [fullKey];
-
-      // 若属于含小题的综合大题（如 19(1)/19(2)/19(3)），自动将同一大题下全部关联小题一并清晰高亮
-      const secEl = qCard.closest(".exam-section-card");
-      if (secEl && baseNum) {
-        const subRe = new RegExp(`^${baseNum}(?:\\s*[(\\[（①-⑩.\\-]|$)`);
-        secEl.querySelectorAll(".exam-q-card[data-qcard-key]").forEach((card) => {
-          const k = card.dataset.qcardKey || "";
-          if (!k || keys.includes(k)) return;
-          const idx = k.indexOf("__");
-          const s = idx >= 0 ? k.slice(0, idx) : "";
-          const n = idx >= 0 ? k.slice(idx + 2) : "";
-          if (s === secId && subRe.test(String(n).trim())) {
-            keys.push(k);
-          }
-        });
-      }
-      return { type: "qcards", keys, primaryKey: fullKey };
-    }
-
-    const secCard = triggerEl.closest(".exam-section-card[data-sec-id]");
-    if (secCard) {
-      return { type: "section", secId: secCard.dataset.secId };
-    }
-
-    const wbCard = triggerEl.closest(".wb-card");
-    if (wbCard) {
-      return { type: "element", el: wbCard };
-    }
-
-    const modalCard = triggerEl.closest("#questionModal .modal-card");
-    if (modalCard) {
-      return { type: "element", el: modalCard };
-    }
-
-    return null;
-  }
-
-  function applyZoomSpotlight() {
-    document.querySelectorAll(".is-zoom-spotlight").forEach((el) => el.classList.remove("is-zoom-spotlight"));
-    const modal = document.getElementById("imgZoomModal");
-    const backdrop = document.getElementById("imgSpotlightBackdrop");
-    if (!modal || modal.classList.contains("hidden")) {
-      if (backdrop) backdrop.classList.add("hidden");
-      document.body.classList.remove("img-spotlight-active");
-      return null;
-    }
-
-    if (backdrop) backdrop.classList.remove("hidden");
-    document.body.classList.add("img-spotlight-active");
-
-    const sp = engineState.zoomSpotlight;
-    if (!sp) return null;
-
-    let primaryEl = null;
-    if (sp.type === "qcards" && Array.isArray(sp.keys)) {
-      sp.keys.forEach((k) => {
-        const el = document.getElementById(`qcard_${k}`);
-        if (el) {
-          el.classList.add("is-zoom-spotlight");
-          if (k === sp.primaryKey || !primaryEl) primaryEl = el;
-        }
-      });
-    } else if (sp.type === "section" && sp.secId) {
-      const el = document.getElementById(`sec_${sp.secId}`);
-      if (el) {
-        el.classList.add("is-zoom-spotlight");
-        primaryEl = el;
-      }
-    } else if (sp.type === "element" && sp.el && document.body.contains(sp.el)) {
-      sp.el.classList.add("is-zoom-spotlight");
-      primaryEl = sp.el;
-    }
-    return primaryEl;
-  }
-
-  function clearZoomSpotlight() {
-    engineState.zoomSpotlight = null;
-    document.querySelectorAll(".is-zoom-spotlight").forEach((el) => el.classList.remove("is-zoom-spotlight"));
-    const backdrop = document.getElementById("imgSpotlightBackdrop");
-    if (backdrop) backdrop.classList.add("hidden");
-    document.body.classList.remove("img-spotlight-active");
-  }
-
-  function positionFloatingZoomPanel(primaryEl) {
-    const panel = document.getElementById("imgZoomModal");
-    const body = document.getElementById("imgZoomBody");
-    if (!panel || !body) return;
-
-    const vw = window.innerWidth;
-    const vh = window.innerHeight;
-    const isMobile = vw <= 768;
-    const panelW = isMobile ? Math.round(vw * 0.94) : Math.min(760, Math.max(480, Math.round(vw * 0.46)));
-    const maxBodyH = isMobile ? Math.min(Math.round(vh * 0.42), 340) : Math.min(Math.round(vh * 0.46), 460);
-
-    panel.style.width = `${panelW}px`;
-    panel.style.height = "";
-    body.style.height = "";
-    body.style.maxHeight = `${maxBodyH}px`;
-    body.style.removeProperty("--zoom-img-max-h");
-
-    // 汇总全部高亮关联题目的可视包围框（例如 19(1)+19(2)+19(3)），优先在零遮挡的空位停靠
-    const pad = isMobile ? 10 : 20;
-    const rect = panel.getBoundingClientRect();
-    const estH = Math.min(Math.max(rect.height || 340, 230), vh - pad * 2);
-
-    let left = Math.round((vw - panelW) / 2);
-    let top = Math.max(pad, Math.round(vh - estH - pad));
-
-    const spotEls = Array.from(document.querySelectorAll(".is-zoom-spotlight"));
-    const refEl = primaryEl || spotEls[0];
-
-    if (refEl) {
-      const pr = refEl.getBoundingClientRect();
-      let unionTop = pr.top;
-      let unionBottom = pr.bottom;
-      let unionLeft = pr.left;
-      let unionRight = pr.right;
-      spotEls.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        if (r.bottom > 0 && r.top < vh) {
-          unionTop = Math.min(unionTop, r.top);
-          unionBottom = Math.max(unionBottom, r.bottom);
-          unionLeft = Math.min(unionLeft, r.left);
-          unionRight = Math.max(unionRight, r.right);
-        }
-      });
-
-      const spaceBelowAll = vh - unionBottom;
-      const spaceAboveAll = unionTop;
-      const spaceRightAll = vw - unionRight;
-      const spaceBelowPrimary = vh - pr.bottom;
-      const spaceAbovePrimary = pr.top;
-
-      if (spaceBelowAll >= estH + 20) {
-        // 全部关联小题下方空间充足：零遮挡停靠在下方
-        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(unionLeft + (unionRight - unionLeft - panelW) / 2)));
-        top = Math.round(unionBottom + 14);
-      } else if (spaceAboveAll >= estH + 20) {
-        // 全部关联小题上方空间充足：零遮挡停靠在上方
-        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(unionLeft + (unionRight - unionLeft - panelW) / 2)));
-        top = Math.max(pad, Math.round(unionTop - estH - 14));
-      } else if (!isMobile && spaceRightAll >= panelW + 24) {
-        // 题目右侧有完整空位：零遮挡停靠右侧
-        left = Math.min(vw - panelW - pad, Math.round(unionRight + 16));
-        top = Math.min(vh - estH - pad, Math.max(pad, Math.round(unionTop)));
-      } else if (spaceBelowPrimary >= Math.min(estH + 16, 260)) {
-        // 至少完全避让当前点击的主小题题干，停靠于主小题正下方
-        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(pr.left + (pr.width - panelW) / 2)));
-        top = Math.min(vh - estH - pad, Math.round(pr.bottom + 14));
-      } else if (spaceAbovePrimary >= Math.min(estH + 16, 260)) {
-        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(pr.left + (pr.width - panelW) / 2)));
-        top = Math.max(pad, Math.round(pr.top - estH - 14));
-      } else {
-        // 兜底：右下角停靠（覆盖在虚化的答题卡区域），方便随时拖拽到任意角落
-        left = Math.max(pad, vw - panelW - pad);
-        top = Math.max(pad, vh - estH - pad);
-      }
-    }
-
-    panel.style.left = `${left}px`;
-    panel.style.top = `${top}px`;
-  }
-
-  function openZoomModal(visualId, title, triggerEl, rawHTML) {
-    const svg = rawHTML || getIllustrationSVG(visualId);
-    const modal = document.getElementById("imgZoomModal");
-    const body = document.getElementById("imgZoomBody");
-    const heading = document.getElementById("imgZoomTitle");
-    if (!svg || !modal || !body) return;
-
-    initFloatingZoomControls();
-    const wasAlreadyOpen = !modal.classList.contains("hidden");
-
-    if (heading) heading.textContent = title || "试题插图高清放大查看";
-    body.classList.remove("is-zoomed");
-    body.innerHTML = svg;
-    modal.classList.remove("hidden");
-
-    engineState.zoomSpotlight = computeSpotlightTargets(triggerEl);
-    const primaryEl = applyZoomSpotlight();
-
-    window.__zoomStep(0);
-    if (!wasAlreadyOpen) {
-      positionFloatingZoomPanel(primaryEl);
-      // 图片异步加载完成后再微调防越界
-      const img = body.querySelector("img");
-      if (img && !img.complete) {
-        img.addEventListener("load", () => positionFloatingZoomPanel(primaryEl), { once: true });
-      }
-    }
-  }
-
   function closeZoomModal() {
-    const modal = document.getElementById("imgZoomModal");
-    const body = document.getElementById("imgZoomBody");
-    if (modal) modal.classList.add("hidden");
-    if (body) body.classList.remove("is-zoomed");
-    zoomFloatState.scale = 1;
-    zoomFloatState.baseWidth = 0;
-    updateZoomPctUI();
-    clearZoomSpotlight();
+    const box = document.getElementById("imgZoom");
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    document.body.classList.remove("no-scroll");
+    if (Z.back && Z.back.isConnected) { const f = Z.back.matches("button") ? Z.back : Z.back.querySelector("button"); if (f) f.focus({ preventScroll: true }); }
   }
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeZoomModal(); });
 
   function svgToPngDataURL(svgStr) {
     return new Promise((resolve) => {
@@ -1020,17 +451,20 @@
   }
 
   function savePaperProgress() {
-    if (!engineState.paper) return;
+    if (!engineState.paper || engineState.paper.virtual) return;
     const stats = computePaperStats(engineState.paper, engineState.answers);
     const payload = {
       answers: engineState.answers,
       essays: engineState.essays,
+      selfMarks: engineState.selfMarks,
+      mock: engineState.mock,
       flags: Array.from(engineState.flags),
       checkedSections: Array.from(engineState.checkedSections),
       elapsedSec: engineState.elapsedSec,
       submitted: engineState.submitted,
       answeredCount: stats.answered,
       totalCount: stats.total,
+      gradableCount: stats.gradable,
       correctCount: stats.correct,
       updatedAt: Date.now()
     };
@@ -1057,54 +491,35 @@
     saveWrongBook([]);
   }
 
-  function recordWrongQuestions(paper, onlySecId) {
-    const list = getWrongBook();
-    const map = new Map(list.map((it) => [it.id, it]));
-    let added = 0;
-
+  // 收错题：只收做了但没做对的题（空着的不算错题）；错题本里已有的题这次做对了，标成“已掌握”
+  function recordWrongQuestions(paper, onlySecId, onlyNum) {
+    const map = new Map(getWrongBook().map((it) => [it.id, it]));
+    let added = 0, touched = false;
     (paper.sections || []).forEach((sec) => {
-      if (sec.type === "writing" || !sec.questions) return;
-      if (onlySecId && sec.id !== onlySecId) return;
-      sec.questions.forEach((q) => {
-        if (q.mode === "draw" || isAnswerPending(q)) return;
-        const key = qKey(sec.id, q.num);
-        const userVal = String(engineState.answers[key] || "").trim();
+      if (sec.type === "writing" || (onlySecId && sec.id !== onlySecId)) return;
+      (sec.questions || []).forEach((q) => {
+        if (onlyNum !== undefined && q.num !== onlyNum) return;
+        const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
         const res = evaluateQuestion(sec, q, userVal);
-        const wid = `${paper.id}::${sec.id}::${q.num}`;
-        if (!res.correct) {
-          const existing = map.get(wid);
-          map.set(wid, {
-            id: wid,
-            paperId: paper.id,
-            paperTitle: paper.shortTitle || paper.title,
-            grade: paper.grade,
-            subject: paper.subject,
-            district: paper.district,
-            year: paper.year,
-            secId: sec.id,
-            secTitle: getShortSectionTitle(sec.title),
-            secType: sec.type,
-            qNum: q.num,
-            stem: q.stem,
-            options: q.options || [],
-            answer: q.answer,
-            analysis: q.analysis || "",
-            keyPoint: q.keyPoint || "",
-            userWrongAnswer: userVal || "（未作答）",
-            visualId: getQuestionVisualId(paper, sec, q),
-            optionVisuals: getOptionVisualMap(paper, sec, q),
-            wrongCount: existing ? (existing.wrongCount || 1) + 1 : 1,
-            addedAt: Date.now()
-          });
-          added += 1;
-        }
+        if (res.pending || !res.answered) return;
+        const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
+        const src = window.QCData.get(f.paperId) || paper;
+        const id = `${f.paperId}::${f.secId}::${f.num}`, old = map.get(id);
+        if (res.correct) { if (old && !old.ok) { old.ok = true; old.okAt = Date.now(); touched = true; } return; }
+        map.set(id, {
+          id, paperId: f.paperId, paperTitle: src.shortTitle || src.title, grade: src.grade, subject: src.subject, district: src.district, year: src.year,
+          secId: f.secId, secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title), secType: sec.type, qNum: f.num,
+          stem: q.stem, options: q.options || [], answer: q.answer, analysis: q.analysis || "", keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
+          topic: window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "",
+          userWrongAnswer: userVal || (res.partial ? "自评：对了一部分" : "自评：没做对"),
+          visualId: getQuestionVisualId(q.from ? src : paper, sec, q), optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q),
+          // 先核对大题、再交卷，是同一次作答，不重复计数
+          wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && old.userWrongAnswer === (userVal || old.userWrongAnswer) && Date.now() - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1), addedAt: Date.now(), ok: false
+        });
+        added += 1;
       });
     });
-
-    if (added > 0) {
-      const sorted = Array.from(map.values()).sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0));
-      saveWrongBook(sorted);
-    }
+    if (added || touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
     return added;
   }
 
@@ -1140,30 +555,24 @@
     return Array.from(new Set(chars)).sort();
   }
 
-  function getOptionLetter(optStr) {
-    const m = String(optStr || "").trim().match(/^([A-Za-z])(?:\s*[.、:：]|\s|$)/);
-    return m ? m[1].toUpperCase() : String(optStr || "").trim().toUpperCase();
-  }
-
-  function getOptionBody(optStr) {
-    return String(optStr || "").trim().replace(/^[A-Za-z]\s*[.、:：]\s*/, "");
-  }
-
   // 原卷优先模式：暂未附官方答案的题目标记为「官方答案待补录」——可正常作答与导出原卷，但绝不误判对错、不进错题本
   function isAnswerPending(q) {
     if (!q) return false;
     if (q.answerPending) return true;
-    if (q.mode === "draw") return false;
     return String(q.answer == null ? "" : q.answer).trim() === "";
   }
 
-  function evaluateQuestion(sec, q, userVal) {
+  // ctx：导出其他试卷时传入该卷自己的 { paper, marks }；平时用当前打开的试卷
+  function evaluateQuestion(sec, q, userVal, ctx) {
     const raw = String(userVal || "").trim();
-    if (q.mode === "draw") {
-      return { answered: Boolean(raw), correct: true, isDrawing: true, caseHint: false };
-    }
+    const paper = (ctx && ctx.paper) || engineState.paper;
     if (isAnswerPending(q)) {
       return { answered: Boolean(raw), correct: false, pending: true, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
+    }
+    if (q._subj === undefined) q._subj = q.mode === "draw" || Boolean(paper && window.QCTopics && window.QCTopics.isSubjective(paper, sec, q));
+    if (q._subj) {
+      const m = ((ctx && ctx.marks) || engineState.selfMarks)[qKey(sec.id, q.num)], pts = q.points || 4;
+      return { answered: Boolean(raw || m), self: true, pending: !m, correct: m === "right", partial: m === "half", partialPts: m === "right" ? pts : m === "half" ? Math.round(pts / 2) : 0, maxPts: pts, caseHint: false };
     }
     if (!raw) return { answered: false, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
 
@@ -1193,7 +602,7 @@
       if (accepted.some((ans) => ans.replace(/\s+/g, "").toLowerCase() === userCompact)) return { answered: true, correct: true, caseHint: false };
       // 句子型答案：忽略句中标点（逗号、句号、问号、引号等）的差异，撇号仍需一致（it's ≠ its）
       // 仅用于英语卷（数学/物理等数值答案中的小数点、冒号不可忽略）
-      const isEnglishPaper = engineState.paper && /英语|english/i.test(String(engineState.paper.subject || ""));
+      const isEnglishPaper = paper && /英语|english/i.test(String(paper.subject || ""));
       const userLoose = isEnglishPaper ? looseFillPunct(userNorm) : "";
       if (userLoose && accepted.some((ans) => looseFillPunct(ans) === userLoose)) return { answered: true, correct: true, caseHint: false };
       return { answered: true, correct: false, caseHint: false };
@@ -1208,40 +617,6 @@
     return engineState.submitted || engineState.checkedSections.has(secId);
   }
 
-  function getPaperMetaCounts(paper) {
-    let qCount = 0;
-    let writingCount = 0;
-    let handoutCount = 0;
-    const visualIds = new Set();
-
-    (paper.sections || []).forEach((sec) => {
-      const sv = getSectionVisualId(paper, sec);
-      if (sv && getIllustrationSVG(sv)) visualIds.add(sv);
-      if (sec.type === "writing") {
-        writingCount += 1;
-      } else {
-        (sec.questions || []).forEach((q) => {
-          qCount += 1;
-          const qv = getQuestionVisualId(paper, sec, q);
-          if (qv && getIllustrationSVG(qv)) visualIds.add(qv);
-          const av = getAnswerVisualId(paper, sec, q);
-          if (av && getIllustrationSVG(av)) visualIds.add(av);
-          const ov = getOptionVisualMap(paper, sec, q);
-          if (ov) Object.values(ov).forEach((id) => { if (getIllustrationSVG(id)) visualIds.add(id); });
-        });
-      }
-      if (sec.handout) handoutCount += 1;
-    });
-
-    return {
-      sectionCount: (paper.sections || []).length,
-      qCount,
-      writingCount,
-      handoutCount,
-      visualCount: visualIds.size
-    };
-  }
-
   function computePaperStats(paper, answersMap) {
     let total = 0;
     let answered = 0;
@@ -1251,7 +626,6 @@
     (paper.sections || []).forEach((sec) => {
       if (sec.type === "writing" || !sec.questions) return;
       sec.questions.forEach((q) => {
-        if (q.mode === "draw") return;
         total += 1;
         const val = answersMap[qKey(sec.id, q.num)];
         const res = evaluateQuestion(sec, q, val);
@@ -1276,38 +650,17 @@
     return tokens ? tokens.length : 0;
   }
 
-  function getShortSectionTitle(title) {
-    const clean = String(title || "").replace(/（[^）]*）/g, "").trim();
-    const parts = clean.split("·").map((s) => s.trim()).filter(Boolean);
-    if (parts.length >= 2) {
-      const tail = parts[parts.length - 1].replace(/^第[一二三四五六七八九十]+节\s*/, "").trim();
-      if (tail) return tail;
-    }
-    return parts[0] || clean;
-  }
-
-  function getSectionTypeLabel(type) {
-    const map = {
-      mcq: "单项选择",
-      multi_mcq: "多项选择",
-      gap75: "还原选句 / 匹配",
-      cloze: "完形填空",
-      fill: "填空 / 计算表达",
-      writing: "书面表达"
-    };
-    return map[type] || "综合题";
-  }
-
   // 同义答案较多时（如情景运用整句的多种写法）只列出前 3 种，其余以“等 N 种写法”概括
   const MAX_SHOWN_ALT_ANSWERS = 3;
 
   function formatDisplayAnswer(ansStr) {
+    const same = (x) => normalizeFillAnswer(x).replace(/\s+/g, "").replace(/[，；、]/g, ",").replace(/[−–—]/g, "-").toLowerCase();
     const parts = String(ansStr || "").split("|").map((s) => s.trim()).filter(Boolean);
-    if (parts.length <= 1) return escapeHTML(ansStr || "");
-    const alts = parts.slice(1);
-    const shown = alts.slice(0, MAX_SHOWN_ALT_ANSWERS).map(escapeHTML).join(" / ");
-    const more = alts.length > MAX_SHOWN_ALT_ANSWERS ? ` 等，共 ${parts.length} 种写法均判对` : "";
-    return `${escapeHTML(parts[0])} <span class="alt-ans-note">（同义可接受：${shown}${more}）</span>`;
+    if (parts.length <= 1) return renderRichText(parts[0] || "");
+    const seen = new Set([same(parts[0])]);
+    const alts = parts.slice(1).filter((x) => { const k = same(x); if (seen.has(k)) return false; seen.add(k); return true; });
+    if (!alts.length || subjectNow() === "数学" || subjectNow() === "物理") return renderRichText(parts[0]);
+    return `${renderRichText(parts[0])}<span class="alt-ans-note">也可以写：${alts.slice(0, MAX_SHOWN_ALT_ANSWERS).map((x) => renderRichText(x)).join("；")}${alts.length > MAX_SHOWN_ALT_ANSWERS ? ` 等 ${alts.length} 种` : ""}</span>`;
   }
 
   // 纯文本版（Word 导出用）：同样只列前几种同义写法
@@ -1318,14 +671,14 @@
   }
 
   // ==================== 专注计时器 ====================
+  function timerText() {
+    const m = engineState.mock && !engineState.submitted ? engineState.mock.min * 60 - engineState.elapsedSec : engineState.elapsedSec;
+    return formatTimer(Math.max(0, m));
+  }
   function updateTimerDisplays() {
-    const text = formatTimer(engineState.elapsedSec);
-    document.querySelectorAll("[data-timer-text]").forEach((el) => {
-      el.textContent = text;
-    });
-    document.querySelectorAll("[data-timer-toggle]").forEach((btn) => {
-      btn.textContent = engineState.timerRunning ? "⏸ 暂停" : "▶ 继续";
-    });
+    const left = locked() ? engineState.mock.min * 60 - engineState.elapsedSec : Infinity;
+    document.querySelectorAll("[data-timer-text]").forEach((el) => { el.textContent = timerText(); });
+    document.querySelectorAll(".x-time").forEach((b) => { b.classList.toggle("is-paused", !engineState.timerRunning && !engineState.submitted); b.classList.toggle("is-low", left <= 300); });
   }
 
   function startTimer() {
@@ -1335,6 +688,11 @@
       if (!engineState.paper || !engineState.timerRunning) return;
       engineState.elapsedSec += 1;
       updateTimerDisplays();
+      if (locked()) {
+        const left = engineState.mock.min * 60 - engineState.elapsedSec;
+        if (left === 300) UI.toast("离交卷还有 5 分钟");
+        if (left <= 0) { submitFullPaper(true); return; }
+      }
       if (engineState.elapsedSec % 15 === 0) savePaperProgress();
     }, 1000);
     updateTimerDisplays();
@@ -1358,13 +716,6 @@
     }
   }
 
-  function resetTimer() {
-    engineState.elapsedSec = 0;
-    savePaperProgress();
-    updateTimerDisplays();
-    getBridge().showToast("计时器已归零");
-  }
-
   // ==================== 英文原文与范文语音朗读 ====================
   function stopSpeech() {
     engineState.readAll = null;
@@ -1375,14 +726,14 @@
     engineState.speakingKey = null;
     document.querySelectorAll(".tr-sent.is-reading").forEach((el) => el.classList.remove("is-reading"));
     document.querySelectorAll("[data-speak-key]").forEach((btn) => {
-      btn.textContent = btn.dataset.speakLabel || "朗读";
-      btn.classList.remove("active");
+      btn.innerHTML = `${ICO.sound}${escapeHTML(btn.dataset.speakLabel || "朗读")}`;
+      btn.classList.remove("on");
     });
   }
 
   function toggleSpeakText(key, rawText, btnEl) {
     if (!("speechSynthesis" in window)) {
-      getBridge().showToast("当前浏览器暂不支持语音朗读，建议使用 Chrome / Edge / Safari");
+      UI.toast("当前浏览器暂不支持语音朗读，建议使用 Chrome / Edge / Safari");
       return;
     }
     if (engineState.speakingKey === key) {
@@ -1406,8 +757,8 @@
     utter.onstart = () => {
       engineState.speakingKey = key;
       if (btnEl) {
-        btnEl.textContent = "⏹ 停止朗读";
-        btnEl.classList.add("active");
+        btnEl.innerHTML = `${ICO.pause}停止朗读`;
+        btnEl.classList.add("on");
       }
     };
     utter.onend = () => { if (engineState.speakingKey === key) stopSpeech(); };
@@ -1415,7 +766,7 @@
     window.speechSynthesis.speak(utter);
   }
 
-  // ==================== 逐句对照翻译（属于解析内容：与解析同样的登录解锁规则） ====================
+  // ==================== 逐句对照翻译 ====================
   function hasTranslation(sec) {
     return Boolean(sec && Array.isArray(sec.translation) && sec.translation.length);
   }
@@ -1429,6 +780,7 @@
   // 自动展开：点开本大题任一小题的解析 / 全卷解析 / 本大题已核对。
   // 有空的大题（完形、七选五、填空）在核对前不随单题解析自动展开，避免提前看到其它空的答案。
   function isTranslationOn(sec) {
+    if (locked()) return false;
     const mode = engineState.transMode[sec.id];
     if (mode === "on") return true;
     if (mode === "off") return false;
@@ -1443,10 +795,10 @@
   }
 
   function renderTransEnglish(str) {
-    let safe = escapeHTML(str);
+    let safe = escapeHTML(typo(str, "英语"));
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
     safe = safe.replace(/\[\[(\d+)\|([^\]]+?)\]\]/g, '<span class="tr-fill"><span class="tr-fill-num">$1</span>$2</span>');
-    safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    safe = safe.replace(/\*\*([\s\S]+?)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "");
     return safe;
   }
 
@@ -1466,7 +818,7 @@
     const vb = window.QuanchengVocab;
     const saved = Boolean(vb && vb.isSaved && vb.isSaved(word));
     const tip = saved ? "已在单词本中（点击管理）" : "加入单词本";
-    return `<button type="button" class="vb-add${saved ? " is-saved" : ""}" data-vb-add="1" data-vb-w="${escapeHTML(word)}" data-vb-pos="${escapeHTML(pos || "")}" data-vb-zh="${escapeHTML(zh || "")}" data-vb-en="${escapeHTML(vbCleanEn(en))}" data-vb-enzh="${escapeHTML(enzh || "")}" data-vb-sec="${escapeHTML(sec.id)}"${find ? ' data-vb-find="1"' : ""} title="${tip}" aria-label="${tip}">${saved ? "✓" : "+"}</button>`;
+    return `<button type="button" class="vb-add${saved ? " is-saved" : ""}" data-vb-add="1" data-vb-w="${escapeHTML(word)}" data-vb-pos="${escapeHTML(pos || "")}" data-vb-zh="${escapeHTML(zh || "")}" data-vb-en="${escapeHTML(vbCleanEn(en))}" data-vb-enzh="${escapeHTML(enzh || "")}" data-vb-sec="${escapeHTML(sec.id)}"${find ? ' data-vb-find="1"' : ""} title="${tip}" aria-label="${escapeHTML(word)}：${tip}">${saved ? "✓" : "+"}</button>`;
   }
 
   // “word 释义”式的讲义词条拆成英文与中文
@@ -1495,7 +847,7 @@
     return `<div class="tr-gram">${G.map((p) => {
       const parts = String(p.g || "").split("·");
       const name = parts[0].trim(), sub = parts.slice(1).join("·").trim();
-      return `<div class="tr-g"><span class="tr-g-tag">${escapeHTML(name)}${sub ? `<em>${escapeHTML(sub)}</em>` : ""}</span><span class="tr-g-part">${escapeHTML(p.part || "")}</span><span class="tr-g-note">${escapeHTML(p.note || "")}</span></div>`;
+      return `<div class="tr-g"><span class="tr-g-tag">${escapeHTML(name)}${sub ? `<em>${escapeHTML(sub)}</em>` : ""}</span><span class="tr-g-part">${escapeHTML(typo(p.part || "", "英语"))}</span><span class="tr-g-note">${escapeHTML(typo(p.note || "", "英语"))}</span></div>`;
     }).join("")}</div>`;
   }
 
@@ -1517,7 +869,7 @@
     const rows = [...map.entries()].sort((a, b) => b[1].length - a[1].length);
     return `
       <details class="tr-gram-sum">
-        <summary>本篇语法汇总 · ${map.size} 类语法点，共 ${total} 处<span class="tr-gs-hint">点句子可跳回原句</span></summary>
+        <summary>本篇语法汇总<span class="tr-gs-hint">${map.size} 类，共 ${total} 处，点一下跳到原句</span></summary>
         <div class="tr-gs-list">${rows.map(([name, arr]) => `
           <div class="tr-gs-row"><span class="tr-g-tag">${escapeHTML(name)}</span><span class="tr-gs-count">${arr.length} 处</span>
             <span class="tr-gs-parts">${arr.map((x) => `<button type="button" class="tr-gs-jump" data-gram-jump="${escapeHTML(sec.id)}|${x.i}">${escapeHTML(x.part)}</button>`).join("")}</span></div>`).join("")}
@@ -1549,7 +901,7 @@
           return `
             <div class="tr-sent${item.heading ? " tr-heading" : ""}" data-tr-sec="${escapeHTML(sec.id)}" data-tr-i="${i}">
               <div class="tr-en">${renderTransEnglish(item.en)}${saySentHTML(item.en)}</div>
-              ${item.zh ? `<div class="tr-zh">${escapeHTML(item.zh)}</div>` : ""}
+              ${item.zh ? `<div class="tr-zh">${escapeHTML(typo(item.zh)).replace(/\*\*/g, "")}</div>` : ""}
               ${renderGrammarHTML(item)}
               ${words}
             </div>`;
@@ -1575,18 +927,18 @@
   }
 
   function readAllBtnHTML(sec, secIdx) {
-    if (!isSectionUnlocked(secIdx) || !readAllItems(sec)) return "";
+    if (locked() || !readAllItems(sec)) return "";
     const key = `readall_${sec.id}`;
     const spoiler = sec.type !== "writing" && sectionHasBlanks(sec) && !isSectionGraded(sec.id) && !engineState.showAllHandouts;
     const label = spoiler ? "整篇连读（含答案）" : "整篇连读";
     const on = engineState.speakingKey === key;
-    return `<button type="button" class="btn btn-outline btn-xs read-all-btn ${on ? "active" : ""}" data-read-all="${escapeHTML(sec.id)}" data-speak-key="${escapeHTML(key)}" data-speak-label="${label}" title="用本站录音从第一句连续读到最后一句，当前句在逐句翻译中高亮">${on ? "⏹ 停止连读" : label}</button>`;
+    return `<button type="button" class="x-tool read-all-btn ${on ? "on" : ""}" data-read-all="${escapeHTML(sec.id)}" data-speak-key="${escapeHTML(key)}" data-speak-label="${label}" title="从第一句连续读到最后一句，读到哪句亮哪句">${on ? `${ICO.pause}停止连读` : `${ICO.sound}${label}`}</button>`;
   }
 
   function grammarToggleHTML(sec) {
     if (!sectionHasGrammar(sec)) return "";
     const on = engineState.prefs.showGrammar !== false;
-    return `<button type="button" class="btn btn-outline btn-xs gram-toggle ${on ? "active" : ""}" data-toggle-gram="1" title="显示或隐藏每句下面的语法点">${on ? "语法点 ✓" : "语法点"}</button>`;
+    return `<button type="button" class="x-tool gram-toggle ${on ? "on" : ""}" data-toggle-gram="1" title="显示或隐藏每句下面的语法点">语法点</button>`;
   }
 
   function inViewport(el) {
@@ -1598,8 +950,8 @@
     const ra = engineState.readAll;
     document.querySelectorAll("[data-read-all]").forEach((btn) => {
       const on = ra && btn.dataset.speakKey === ra.key;
-      btn.textContent = on ? `⏹ 停止连读 ${ra.i + 1}/${ra.n}` : (btn.dataset.speakLabel || "整篇连读");
-      btn.classList.toggle("active", Boolean(on));
+      btn.innerHTML = on ? `${ICO.pause}停止连读 ${ra.i + 1}/${ra.n}` : `${ICO.sound}${escapeHTML(btn.dataset.speakLabel || "整篇连读")}`;
+      btn.classList.toggle("on", Boolean(on));
     });
     const prev = document.querySelector(".tr-sent.is-reading");
     const wasVisible = prev ? inViewport(prev) : false;
@@ -1637,13 +989,9 @@
   }
 
   function renderTransToggleHTML(sec, secIdx, on) {
-    if (!hasTranslation(sec) || sec.type === "writing") return "";
-    if (!isSectionUnlocked(secIdx)) {
-      return `<button type="button" class="btn btn-outline btn-xs" data-exam-login="1" title="登录后查看逐句对照翻译与生词">逐句翻译 · 登录查看</button>`;
-    }
+    if (!hasTranslation(sec) || sec.type === "writing" || locked()) return "";
     const spoiler = !on && sectionHasBlanks(sec) && !isSectionGraded(sec.id) && !engineState.showAllHandouts;
-    const label = on ? "收起翻译" : spoiler ? "逐句翻译（含答案）" : "逐句翻译";
-    return `<button type="button" class="btn btn-outline btn-xs tr-toggle ${on ? "active" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${label}</button>`;
+    return `<button type="button" class="x-tool tr-toggle ${on ? "on" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${on ? "只看原文" : spoiler ? "逐句翻译（含答案）" : "逐句翻译"}</button>`;
   }
 
   // ==================== 渲染原文（含语音听读工具条与联动空格） ====================
@@ -1651,11 +999,11 @@
     if (!sec.passage) {
       // 阅读材料只有图片（海报、表格、流程图等）时，仍提供图中文字的逐句对照翻译
       if (sec.type === "writing" || !hasTranslation(sec)) return "";
-      const imgTransOn = isSectionUnlocked(secIdx) && isTranslationOn(sec);
+      const imgTransOn = isTranslationOn(sec);
       return `
       <div class="exam-passage-shell${imgTransOn ? " is-bilingual" : ""}">
         <div class="passage-toolbar">
-          <span class="passage-bar-label">${imgTransOn ? "图中文字 · 逐句对照翻译" : "图片阅读材料"}</span>
+          <span class="passage-bar-label">${imgTransOn ? "图中文字对照" : "看图阅读"}</span>
           <div class="passage-bar-actions">
             ${renderTransToggleHTML(sec, secIdx, imgTransOn)}
             ${imgTransOn ? grammarToggleHTML(sec) : ""}
@@ -1664,7 +1012,7 @@
         </div>
         ${imgTransOn
           ? `<div class="exam-passage exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
-          : `<div class="exam-passage passage-img-note">本篇阅读材料为图片，请结合题目配图作答；点击「逐句翻译」可查看图中全部文字的中英对照。</div>`}
+          : `<div class="exam-passage passage-img-note">这篇阅读材料是图片，看上面的图作答。做完后点“逐句翻译”，可以看图中全部文字的中英对照。</div>`}
       </div>
     `;
     }
@@ -1694,24 +1042,25 @@
 
       if (secGraded) {
         const res = evaluateQuestion(sec, q, userVal);
-        cls += res.correct ? " is-correct" : " is-wrong";
+        if (!res.pending) cls += res.correct ? " is-correct" : " is-wrong";
       }
 
       const content = displayVal
-        ? `<span class="blank-num">${numStr}</span><span class="blank-val">${escapeHTML(displayVal)}</span>`
-        : `<span class="blank-num">${numStr}</span><span class="blank-placeholder">______</span>`;
+        ? `<span class="blank-num">${numStr}</span><span class="blank-val">${escapeHTML(typo(displayVal))}</span>`
+        : `<span class="blank-num">${numStr}</span><span class="blank-placeholder"></span>`;
 
       return `<button type="button" class="${cls}" data-jump-q="${escapeHTML(key)}" title="点击跳转到第 ${numStr} 题">${content}</button>`;
     }
 
-    let html = renderRichText(sec.passage);
+    let html = paras(renderRichText(sec.passage));
     html = html.replace(/_{2,}(\d+)_{2,}/g, (m, numStr) => buildInlineBlankBtn(numStr, m));
     html = html.replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, (m, lead, numStr) => `${lead}${buildInlineBlankBtn(numStr, m)}`);
     html = html.replace(/\((\d+)\)\s*_{3,}/g, (m, numStr) => buildInlineBlankBtn(numStr, m));
 
+    const isEn = subjectNow() === "英语";
     const speakKey = `passage_${sec.id}`;
     const isSpeaking = engineState.speakingKey === speakKey;
-    const transOn = sec.type !== "writing" && hasTranslation(sec) && isSectionUnlocked(secIdx) && isTranslationOn(sec);
+    const transOn = sec.type !== "writing" && hasTranslation(sec) && isTranslationOn(sec);
     const pStyleCls = sec.passageStyle ? ` qc-pstyle-${escapeHTML(sec.passageStyle)}` : "";
     const bodyHTML = transOn
       ? `<div class="exam-passage exam-passage-bilingual${pStyleCls}">${renderTranslationHTML(sec)}</div>`
@@ -1719,17 +1068,11 @@
     return `
       <div class="exam-passage-shell${transOn ? " is-bilingual" : ""}">
         <div class="passage-toolbar">
-          <span class="passage-bar-label">${transOn ? "原文 · 逐句对照翻译" : "原文精读材料"}</span>
+          <span class="passage-bar-label">${transOn ? "逐句对照" : isEn ? "原文" : "选文"}</span>
           <div class="passage-bar-actions">
             ${renderTransToggleHTML(sec, secIdx, transOn)}
             ${transOn ? grammarToggleHTML(sec) : ""}
-            ${readAllBtnHTML(sec, secIdx) || `<button
-              type="button"
-              class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
-              data-speak-key="${escapeHTML(speakKey)}"
-              data-speak-passage="${escapeHTML(sec.id)}"
-              data-speak-label="听读原文"
-            >${isSpeaking ? "⏹ 停止朗读" : "听读原文"}</button>`}
+            ${readAllBtnHTML(sec, secIdx) || (isEn && !locked() ? `<button type="button" class="x-tool ${isSpeaking ? "on" : ""}" data-speak-key="${escapeHTML(speakKey)}" data-speak-passage="${escapeHTML(sec.id)}" data-speak-label="听原文">${isSpeaking ? `${ICO.pause}停止朗读` : `${ICO.sound}听原文`}</button>` : "")}
           </div>
         </div>
         ${bodyHTML}
@@ -1737,7 +1080,17 @@
     `;
   }
 
-  // ==================== 渲染单道题（支持看图情景图 + 选项矢量结构图 + 疑难标记） ====================
+  // 空行分段：语文按试卷习惯首行缩进两字，其他学科段间留小空隙
+  function paras(html) {
+    if (!/(?:<br\s*\/?>\s*){2,}/.test(html)) return html;
+    const cn = subjectNow() === "语文" && !/<(?:center|kai|p|div|table)\b|class="qc-/.test(html);
+    const l = html.split(/(?:<br\s*\/?>\s*){2,}/).filter((x) => x.trim());
+    if (!cn) return l.join('<span class="pg"></span>');
+    const t = l.length > 1 && l[0].replace(/<[^>]+>/g, "").length < 26 && !/[。！？；]$/.test(l[0]) ? `<p class="pt">${l.shift().replace(/<br\s*\/?>/g, "<br>")}</p>` : "";
+    return t + l.map((x) => `<p class="pi">${x}</p>`).join("");
+  }
+
+  // ==================== 题目 ====================
   // 无录音原文的听力题：只给原卷答案，不展示解析与讲义
   function isListeningNoScript(sec) {
     if (!sec) return false;
@@ -1746,409 +1099,206 @@
   }
 
   function renderOptionZh(zhMap, letter) {
-    if (!zhMap || typeof zhMap !== "object") return "";
-    const zh = zhMap[letter];
+    const zh = zhMap && typeof zhMap === "object" ? zhMap[letter] : "";
     return zh ? `<span class="opt-zh">${escapeHTML(String(zh))}</span>` : "";
+  }
+
+  // 解析是否展开：手动收起 > 手动展开 > 全部展开 > 批改后只自动展开没做对的题。模拟考试交卷前一律不显示。
+  function isAnaOpen(sec, key, res) {
+    if (engineState.mock && !engineState.submitted) return false;
+    if (engineState.closedKeys.has(key)) return false;
+    if (engineState.openQuestionKeys.has(key) || engineState.showAllHandouts) return true;
+    return isSectionGraded(sec.id) && !res.correct;
+  }
+
+  function figRatio(html) {
+    const m = html.match(/<img[^>]*?width="(\d+)" height="(\d+)"/);
+    if (m) return +m[1] / +m[2];
+    const v = html.match(/viewBox="[\d.\s-]*?([\d.]+)\s+([\d.]+)"/);
+    return v ? +v[1] / +v[2] : 0;
+  }
+  function figWidth(html, max) {
+    const m = html.match(/<img[^>]*?width="(\d+)"/);
+    return m ? Math.min(max, Math.max(120, Math.round(+m[1] / 1.6))) : max;
+  }
+
+  function renderFigure(id, title, kind) {
+    const html = getIllustrationSVG(id);
+    if (!html) return "";
+    const r = figRatio(html);
+    // 横长图放在题干下面占满宽度；方图、竖图放在题干右侧，和纸质试卷一致
+    const wide = kind === "answer" || kind === "section" || !r || r >= 1.75;
+    const w = figWidth(html, kind === "section" ? 760 : wide ? (r > 3 ? 760 : 600) : r < 0.8 ? 220 : 280);
+    return `<figure class="x-fig ${wide ? "is-wide" : "is-side"}" style="--fw:${w}px" data-zoom-svg="${escapeHTML(id)}" data-zoom-title="${escapeHTML(title)}"><div class="x-fig-in">${html}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${ICO.zoom}</button></figure>`;
+  }
+
+  // 选项排成 4 / 2 / 1 列：按最长选项的显示宽度决定，绝不出现 3+1 的孤行
+  function optCols(opts) {
+    if (opts.length !== 4 && opts.length !== 2) return opts.length === 3 ? 3 : 1;
+    const w = Math.max(...opts.map((o) => [...getOptionBody(o).replace(/<[^>]+>/g, "").replace(/\$/g, "")].reduce((n, c) => n + (c.charCodeAt(0) > 0x2e80 ? 1 : 0.55), 0)));
+    return w <= 8.5 && opts.length === 4 ? 4 : w <= 20 ? 2 : 1;
+  }
+
+  // 解析正文：每一步单独成行、步骤名对齐在左侧；逐个选项的判断排成“逐项看”；短横线开头的排成列表
+  const RE_STEP = /^(?:\*\*)?\s*([①-⑳])\s*(?:\*\*)?\s*([^：:*\n，。（(]{1,8}?)\s*(?:\*\*)?\s*[：:]\s*(?:\*\*)?\s*([\s\S]*)$/;
+  const RE_NAME = /^(?:\*\*\s*([^*：:\n，。]{2,12}?)\s*[：:]?\s*\*\*\s*[：:]?|【([^】\n]{2,18})】\s*[：:]?|(官方答案|参考答案|评分标准|易错提醒|易错点|注意|点评|小结|总结|解析|分析|证明|解|答)\s*[：:])\s*([\s\S]+)$/;
+  const RE_OPT = /^(?:[-•·]\s*)?(?:\*\*)?\s*([A-G])\s*(?:选?项)?\s*[（(]?\s*(正确|错误|符合题意|不符合题意|不正确|不符合|符合|对|错|[✓✔√✗✘×])\s*[）)]?\s*(?:\*\*)?\s*[：:，,。—-]*\s*(?:\*\*)?\s*([\s\S]*)$/;
+  function renderAnalysis(text, answer) {
+    const lines = String(text || "").replace(/(^|\n|[。；])\s*(?:\*\*)?(?:官方|参考)答案(?:\*\*)?[：:]\s*(?:\*\*)?([^\n]{1,60}?)(?:\*\*)?[。.]?\s*(?=\n|$)/g, (m, a, b) => (b.replace(/\s/g, "") === String(answer || "").split("|")[0].replace(/\s|[。.]$/g, "") ? a : m))
+      // “A 错误：……；B 正确：……”写在一段里的，拆成每项一行
+      .replace(/([；;。])\s*(?=(?:\*\*)?[A-G]\s*(?:选?项)?\s*(?:正确|错误|不正确|对|错)\s*(?:\*\*)?\s*[：:，,])/g, "$1\n").split(/\n+/).map((x) => x.trim()).filter(Boolean);
+    const blocks = [], last = () => blocks[blocks.length - 1];
+    lines.forEach((ln) => {
+      const m = ln.match(RE_STEP);
+      if (m) return blocks.push({ k: m[2], t: [m[3]] });
+      const o = ln.match(RE_OPT);
+      if (o) { if (!last() || !last().o) blocks.push({ o: [] }); return last().o.push([o[1], !/错|不|[✗✘×]/.test(o[2]), o[3]]); }
+      const b = ln.match(/^[-•·]\s+([\s\S]*)$/);
+      if (b) { if (!last() || last().no || last().o) blocks.push({ t: [] }); return last().t.push({ li: b[1] }); }
+      const h = ln.match(RE_NAME);
+      if (h) return blocks.push({ k: h[1] || h[2] || h[3], t: [h[4]] });
+      const n = lines.length > 1 && ln.match(/^([①-⑳]|[（(]\d+[）)])\s*([\s\S]*)$/);
+      if (n) return blocks.push({ no: n[1].replace("(", "（").replace(")", "）"), t: [n[2]] });
+      if (blocks.length && (last().k || last().no)) return last().t.push(ln);
+      blocks.push({ t: [ln] });
+    });
+    const body = (t) => t.map((x, i) => (x.li !== undefined ? `${i && t[i - 1].li !== undefined ? "" : '<ul class="x-ul">'}<li>${renderRichText(x.li)}</li>${t[i + 1] && t[i + 1].li !== undefined ? "" : "</ul>"}` : `<p>${renderRichText(x)}</p>`)).join("");
+    return blocks.map((b) => {
+      if (b.o) return `<div class="x-step"><b class="x-lab">逐项看</b><div><ul class="ms-opts">${b.o.map(([l, ok, t]) => `<li class="${ok ? "ok" : "bad"}"><b>${l}</b><i>${ok ? ICO.check : ICO.cross}<span class="sr">${ok ? "正确" : "错误"}</span></i><div>${t ? renderRichText(t) : ok ? "正确" : "错误"}</div></li>`).join("")}</ul></div></div>`;
+      if (b.k) return `<div class="x-step ${b.k.length > 4 ? "is-long" : ""} ${/易错|注意/.test(b.k) ? "is-trap" : ""}"><b class="x-lab">${escapeHTML(b.k)}</b><div>${body(b.t)}</div></div>`;
+      if (b.no) return `<div class="x-step is-no"><b class="x-lab">${escapeHTML(b.no)}</b><div>${body(b.t)}</div></div>`;
+      return `<div class="x-para">${body(b.t)}</div>`;
+    }).join("");
+  }
+
+  function renderControl(sec, q, key, userVal, res, showZh) {
+    const graded = isSectionGraded(sec.id) && !res.pending;
+    const optZh = showZh && q.optionsZh && typeof q.optionsZh === "object" ? q.optionsZh : null;
+    const optVis = getOptionVisualMap(engineState.paper, sec, q);
+    const opts = Array.isArray(q.options) ? q.options : [];
+    const disabled = engineState.submitted ? " disabled" : "";
+
+    if (q.mode === "draw" || res.self) {
+      const mark = engineState.selfMarks[key];
+      const seen = isAnaOpen(sec, key, res);
+      const btn = (v, t) => `<button type="button" class="x-self-b is-${v} ${mark === v ? "on" : ""}" data-self="${escapeHTML(key)}" data-self-v="${v}">${t}</button>`;
+      return `
+        ${q.mode === "draw" ? '<p class="x-hint">在草稿纸上作图，再打开解析对照参考图。</p>' : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="在草稿纸上写出过程，也可以把关键步骤或结果记在这里"${disabled}>${escapeHTML(userVal)}</textarea>`}
+        ${engineState.mock && !engineState.submitted ? "" : seen || mark ? `<div class="x-self"><span>对照答案，给自己判一下：</span>${btn("right", "做对了")}${btn("half", "对了一部分")}${btn("wrong", "没做对")}</div>` : ""}`;
+    }
+    if (sec.type === "gap75") {
+      const letters = (opts.length ? opts : ["A", "B", "C", "D", "E", "F", "G"]).map(getOptionLetter);
+      const ans = getOptionLetter(q.answer);
+      return `<div class="x-pills" role="radiogroup">${letters.map((l) => {
+        const on = userVal === l;
+        return `<button type="button" role="radio" aria-checked="${on}" class="x-pill ${on ? "on" : ""} ${graded ? (l === ans ? "ok" : on ? "bad" : "") : ""}" data-choose-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(l)}"${disabled}>${escapeHTML(l)}</button>`;
+      }).join("")}</div>`;
+    }
+    if (!opts.length) {
+      const long = String(q.answer || "").split("|")[0].length > 24;
+      return `<div class="x-fill"><input type="text" class="${graded ? (res.correct ? "ok" : "bad") : ""} ${long ? "is-long" : ""}" data-fill-q="${escapeHTML(key)}" value="${escapeHTML(userVal)}" placeholder="${escapeHTML(q.placeholder || "填写答案，按回车到下一题")}" autocomplete="off" autocapitalize="off" spellcheck="false"${disabled} />${graded && res.caseHint ? `<p class="x-hint">拼写正确，注意大小写：${escapeHTML(String(q.answer).split("|")[0])}</p>` : ""}</div>`;
+    }
+    const multi = sec.type === "multi_mcq";
+    const picked = new Set(multi ? parseMultiLetters(userVal) : userVal ? [getOptionLetter(userVal)] : []);
+    const right = new Set(multi ? parseMultiLetters(q.answer) : [getOptionLetter(q.answer)]);
+    const cols = optVis ? (opts.length === 4 ? 4 : opts.length) : optCols(opts);
+    return `
+      ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
+      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o) => {
+        const l = getOptionLetter(o), on = picked.has(l), ok = right.has(l);
+        const st = graded ? (ok ? (on || !multi ? "ok" : "miss") : on ? "bad" : "") : "";
+        const pic = optVis && optVis[l] ? getIllustrationSVG(optVis[l]) : "";
+        return `<button type="button" ${multi ? "" : 'role="radio"'} aria-${multi ? "pressed" : "checked"}="${on}" class="x-opt ${on ? "on" : ""} ${st}" ${multi ? `data-toggle-multi-q="${escapeHTML(key)}"` : `data-choose-q="${escapeHTML(key)}"`} data-choose-val="${escapeHTML(l)}"${disabled}>
+          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
+      }).join("")}</div>`;
+  }
+
+  function renderAnswerPanel(sec, q, key, res) {
+    const listenOnly = isListeningNoScript(sec);
+    const pend = isAnswerPending(q);
+    const userVal = String(engineState.answers[key] || "").trim();
+    const ansVis = getAnswerVisualId(engineState.paper, sec, q);
+    const row = (k, body, cls) => `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>`;
+    const kp = String(q.keyPoint || "").trim(), core = String(q.core || "").trim();
+    const vocab = q.handout && Array.isArray(q.handout.vocab) ? q.handout.vocab.filter(Boolean) : [];
+    const more = listenOnly || q.solution ? "" : [
+      kp && !String(q.analysis || "").includes(kp) ? row("考点", `<p>${renderRichText(kp)}</p>`, "is-kp") : "",
+      core && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
+      q.trap && !kp.includes(q.trap) ? row("易错", `<p>${renderRichText(q.trap)}</p>`, "is-trap") : "",
+      vocab.length && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
+    ].join("");
+    const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
+    return `
+      <div class="x-ana">
+        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
+        ${pend && !listenOnly ? '<p class="x-para">这道题的官方答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
+        ${ansVis ? `<div class="x-ansfig"><b class="x-lab">参考作图</b>${renderFigure(ansVis, `第 ${q.num} 题 · 参考作图`, "answer")}</div>` : ""}
+        ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
+        ${q.analysis && !listenOnly && !q.solution ? renderAnalysis(q.analysis, q.answer) : ""}
+        ${more}
+      </div>`;
   }
 
   function renderQuestionCardHTML(sec, secIdx, q) {
     const key = qKey(sec.id, q.num);
     const userVal = engineState.answers[key] || "";
     const res = evaluateQuestion(sec, q, userVal);
-    const secGraded = isSectionGraded(sec.id);
-    const unlocked = isSectionUnlocked(secIdx);
+    const graded = isSectionGraded(sec.id);
     const flagged = engineState.flags.has(key);
-    const drawerVisible = secGraded || engineState.showAllHandouts || engineState.openQuestionKeys.has(key);
-    // 打开解析后，题干和选项下方显示精准中文意思
-    const showZh = drawerVisible && unlocked;
-    const optZh = showZh && q.optionsZh && typeof q.optionsZh === "object" ? q.optionsZh : null;
-    const stemZhHTML = showZh && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
+    if (engineState.submitted && engineState.wrongOnly && (res.correct || res.pending)) return "";
+    const open = isAnaOpen(sec, key, res);
     const listenOnly = isListeningNoScript(sec);
-
-    if (engineState.submitted && engineState.wrongOnly && (res.correct || res.pending)) {
-      return "";
+    const hideAna = engineState.mock && !engineState.submitted;
+    let st = "", badge = "";
+    if (graded) {
+      if (res.self && res.pending) badge = '<span class="x-st is-wait">看答案后自评</span>';
+      else if (res.pending) badge = '<span class="x-st is-wait">答案待补录</span>';
+      else if (res.correct) { st = "is-ok"; badge = `<span class="x-st is-ok">${ICO.check}正确</span>`; }
+      else if (res.partial) { st = "is-part"; badge = `<span class="x-st is-part">${res.self ? "部分正确" : `漏选，得 ${res.partialPts} 分`}</span>`; }
+      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}错误</span>`; }
+      else { st = "is-none"; badge = '<span class="x-st is-none">未作答</span>'; }
     }
-
-    let cardStateClass = "";
-    let statusBadge = "";
-    if (q.mode === "draw") {
-      statusBadge = `<span class="q-status-badge status-draw">作图自测</span>`;
-    } else if (secGraded && res.pending) {
-      cardStateClass = res.answered ? "q-answered" : "";
-      statusBadge = `<span class="q-status-badge status-pending">⏳ 官方答案待补录</span>`;
-    } else if (secGraded) {
-      if (res.correct) {
-        cardStateClass = "q-graded-correct";
-        statusBadge = sec.type === "multi_mcq"
-          ? `<span class="q-status-badge status-ok">全对 (+${res.maxPts}分)</span>`
-          : `<span class="q-status-badge status-ok">正确</span>`;
-      } else if (res.partial) {
-        cardStateClass = "q-graded-partial";
-        statusBadge = `<span class="q-status-badge status-partial">漏选 (+${res.partialPts}分)</span>`;
-      } else if (res.answered) {
-        cardStateClass = "q-graded-wrong";
-        statusBadge = sec.type === "multi_mcq"
-          ? `<span class="q-status-badge status-err">错选 (0分)</span>`
-          : `<span class="q-status-badge status-err">错题</span>`;
-      } else {
-        cardStateClass = "q-graded-empty";
-        statusBadge = `<span class="q-status-badge status-empty">未答</span>`;
-      }
-    } else if (res.answered) {
-      cardStateClass = "q-answered";
-    }
-    if (flagged) cardStateClass += " q-flagged";
-
-    // 交互答题控件
-    const optVisualMap = getOptionVisualMap(engineState.paper, sec, q);
-    const isPhysics = engineState.paper && engineState.paper.subject === "物理";
-    let controlHTML = "";
-
-    if (q.mode === "draw") {
-      const drawTip = isPhysics
-        ? "请先在草稿纸上规范完成电路作图/连线，完成后展开右侧解析核对官方标准作图与得分要点。"
-        : "本题为主观/作图题，请先在草稿纸上规范作答，完成后点击右侧按钮核对官方参考答案与得分要点。";
-      const drawBtn = isPhysics
-        ? (drawerVisible ? "收起官方作图" : "核对官方参考作图")
-        : (drawerVisible ? "收起参考答案" : "核对参考答案与评分要点");
-      controlHTML = `
-        <div class="draw-q-box">
-          <span class="draw-q-tip">${drawTip}</span>
-          <button type="button" class="btn btn-outline btn-xs" data-toggle-q-ana="${escapeHTML(key)}">
-            ${drawBtn}
-          </button>
-        </div>
-      `;
-    } else if (sec.type === "gap75") {
-      const opts = q.options || ["A", "B", "C", "D", "E", "F", "G"];
-      controlHTML = `
-        <div class="gap-pills-row">
-          ${opts.map((opt) => {
-            const letter = getOptionLetter(opt);
-            const selected = userVal === letter;
-            let optCls = "gap-pill-btn";
-            if (selected) optCls += " selected";
-            if (secGraded && !res.pending) {
-              const ansLetter = getOptionLetter(q.answer);
-              if (letter === ansLetter) optCls += " opt-correct";
-              else if (selected) optCls += " opt-wrong";
-            }
-            return `<button type="button" class="${optCls}" data-choose-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">${escapeHTML(letter)}</button>`;
-          }).join("")}
-        </div>
-      `;
-    } else if (sec.type === "fill" || ((sec.type === "mcq" || sec.type === "cloze") && (!Array.isArray(q.options) || q.options.length === 0))) {
-      let inputCls = "fill-answer-input";
-      if (secGraded && !res.pending) {
-        inputCls += res.correct ? " input-correct" : " input-wrong";
-      }
-      const isEnglish = !engineState.paper || !engineState.paper.subject || /英语|English/i.test(engineState.paper.subject);
-      const placeholderText = q.placeholder || (isPhysics ? "输入物理答案（按 Enter 自动跳至下一空）..." : (isEnglish ? "输入英文答案（按 Enter 自动跳至下一空）..." : "输入本题答案（按 Enter 自动跳至下一空）..."));
-      controlHTML = `
-        <div class="fill-input-wrap">
-          <input
-            type="text"
-            class="${inputCls}"
-            data-fill-q="${escapeHTML(key)}"
-            value="${escapeHTML(userVal)}"
-            placeholder="${escapeHTML(placeholderText)}"
-            autocomplete="off"
-            spellcheck="false"
-          />
-          ${secGraded && res.caseHint ? `<div class="case-hint">拼写正确，考场请注意句首或专有名词大小写（参考：${escapeHTML(String(q.answer).split("|")[0])}）。</div>` : ""}
-        </div>
-      `;
-    } else if (sec.type === "multi_mcq") {
-      const opts = q.options || [];
-      const userSet = new Set(parseMultiLetters(userVal));
-      const ansSet = new Set(parseMultiLetters(q.answer));
-      controlHTML = `
-        <div class="multi-hint-row">
-          <span class="multi-q-badge">多项选择</span>
-          <span class="multi-rule-text">至少选 2 项 · 全对得4分 · 漏选无错得2–3分 · 错选0分</span>
-          ${userSet.size > 0 ? `<span class="multi-picked-pill">已选：${Array.from(userSet).sort().join("")}</span>` : ""}
-        </div>
-        <div class="mcq-options-grid">
-          ${opts.map((opt) => {
-            const letter = getOptionLetter(opt);
-            const selected = userSet.has(letter);
-            let optCls = "mcq-opt-btn mcq-multi-btn";
-            let missedTag = "";
-            if (selected) optCls += " selected";
-            if (secGraded && !res.pending) {
-              if (ansSet.has(letter) && selected) optCls += " opt-correct";
-              else if (ansSet.has(letter) && !selected) {
-                optCls += " opt-missed";
-                missedTag = `<span class="missed-tag">漏选</span>`;
-              } else if (!ansSet.has(letter) && selected) optCls += " opt-wrong";
-            }
-            return `
-              <button type="button" class="${optCls}" data-toggle-multi-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">
-                <span class="mcq-opt-dot is-multi">${selected ? "✓" : escapeHTML(letter)}</span>
-                <span class="mcq-opt-text"><strong>${escapeHTML(letter)}.</strong> ${renderRichText(getOptionBody(opt))} ${missedTag}${renderOptionZh(optZh, letter)}</span>
-              </button>
-            `;
-          }).join("")}
-        </div>
-      `;
-    } else {
-      const opts = q.options || [];
-      const hasOptDiagrams = Boolean(optVisualMap);
-      const isCompact = !hasOptDiagrams && opts.length === 4 && opts.every((o) => String(o).replace(/<[^>]+>/g, "").length <= 22);
-      const gridCls = hasOptDiagrams
-        ? `mcq-options-grid opt-diagram-grid cols-${Math.min(opts.length, 4)}`
-        : `mcq-options-grid ${isCompact ? "compact-4" : ""}`;
-
-      controlHTML = `
-        <div class="${gridCls}">
-          ${opts.map((opt) => {
-            const letter = getOptionLetter(opt);
-            const selected = getOptionLetter(userVal) === letter && Boolean(userVal);
-            let optCls = hasOptDiagrams ? "mcq-opt-btn mcq-opt-diagram-btn" : "mcq-opt-btn";
-            if (selected) optCls += " selected";
-            if (secGraded && !res.pending) {
-              const ansLetter = getOptionLetter(q.answer);
-              if (letter === ansLetter) optCls += " opt-correct";
-              else if (selected) optCls += " opt-wrong";
-            }
-            const optSvgId = optVisualMap ? optVisualMap[letter] : "";
-            const optSvg = optSvgId ? getIllustrationSVG(optSvgId) : "";
-            if (optSvg) {
-              return `
-                <button type="button" class="${optCls}" data-choose-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">
-                  <span class="mcq-opt-dot">${escapeHTML(letter)}</span>
-                  <div class="opt-svg-diagram">${optSvg}</div>
-                </button>
-              `;
-            }
-            return `
-              <button type="button" class="${optCls}" data-choose-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">
-                <span class="mcq-opt-dot">${escapeHTML(letter)}</span>
-                <span class="mcq-opt-text">${renderRichText(getOptionBody(opt))}${renderOptionZh(optZh, letter)}</span>
-              </button>
-            `;
-          }).join("")}
-        </div>
-      `;
-    }
-
-    // 题下解析与迷你考点讲义（支持官方作图答案 SVG！）
-    const ansVisId = getAnswerVisualId(engineState.paper, sec, q);
-    const ansVisSVG = getIllustrationSVG(ansVisId);
-    let drawerHTML = "";
-    if (drawerVisible) {
-      if (unlocked) {
-        drawerHTML = `
-          <div class="q-analysis-drawer">
-            <div class="q-ans-row">
-              <span class="q-ans-label">${listenOnly ? "原卷答案" : "参考答案"}</span>
-              ${res.pending
-                ? `<span class="q-ans-val q-ans-pending">⏳ 官方答案待补录</span>`
-                : (q.solution && q.solution.answer
-                  ? `<span class="q-ans-val q-ans-math">${renderMathText(q.solution.answer)}</span>`
-                  : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`)}
-              ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">已自动收录至错题本</span>` : ""}
-            </div>
-            ${res.pending && listenOnly ? `
-              <div class="q-detail-row q-pending-row">
-                <span class="q-detail-tag tag-pending">说明</span>
-                <p class="q-detail-text">原卷未附听力录音与听力答案，本题不计分、不计入错题本。</p>
-              </div>
-            ` : ""}
-            ${res.pending && !listenOnly ? `
-              <div class="q-detail-row q-pending-row">
-                <span class="q-detail-tag tag-pending">说明</span>
-                <p class="q-detail-text">本套试卷暂未附官方参考答案。为确保答案绝对准确，本题答案将经名师逐题精算核验后统一补录；当前可正常作答、保存进度与导出原卷，本题暂不计分、不计入错题本。</p>
-              </div>
-            ` : ""}
-            ${ansVisSVG ? `
-              <div class="q-answer-figure-wrap">
-                <span class="q-detail-tag tag-ansfig">官方参考作图</span>
-                <figure class="q-answer-figure" data-zoom-svg="${escapeHTML(ansVisId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题标准作图与辅助线解析" title="点击放大核对官方标准作图">
-                  <div class="exam-q-svg-wrap">${ansVisSVG}</div>
-                  <figcaption class="exam-q-figcaption">点击放大核对官方标准作图 / 辅助线解析</figcaption>
-                </figure>
-              </div>
-            ` : ""}
-            ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
-            ${q.analysis && !listenOnly && !q.solution ? `
-              <div class="q-detail-row">
-                <span class="q-detail-tag tag-ana">逐题精析</span>
-                <p class="q-detail-text">${renderRichText(q.analysis)}</p>
-              </div>
-            ` : ""}
-            ${q.keyPoint && !listenOnly && !q.solution ? `
-              <div class="q-detail-row q-keypoint-row">
-                <span class="q-detail-tag tag-kp">考点讲义</span>
-                <p class="q-detail-text">${renderRichText(q.keyPoint)}</p>
-              </div>
-            ` : ""}
-          </div>
-        `;
-      } else {
-        drawerHTML = `
-          <div class="q-analysis-drawer q-drawer-locked">
-            <span>手机号免费登录后解锁本题逐题精析与核心考点讲义</span>
-            <button type="button" class="btn btn-primary btn-xs" data-exam-login="1">立即登录解锁</button>
-          </div>
-        `;
-      }
-    }
-
-    const headToolsHTML = `
-      <div class="exam-q-head-right">
-        ${statusBadge}
-        <button type="button" class="btn-q-flag ${flagged ? "active" : ""}" data-flag-q="${escapeHTML(key)}" title="${flagged ? "取消疑难标记" : "标记为疑难题以便复查"}">
-          ${flagged ? "★ 存疑" : "☆ 标记"}
-        </button>
-        <button type="button" class="btn-q-toggle ${drawerVisible ? "open" : ""}" data-toggle-q-ana="${escapeHTML(key)}">
-          ${listenOnly ? (drawerVisible ? "收起答案" : "答案") : (drawerVisible ? "收起解析" : "解析")}
-        </button>
-      </div>
-    `;
-
-    const visualId = getQuestionVisualId(engineState.paper, sec, q);
-    const visualSVG = getIllustrationSVG(visualId);
-    const displayStem = visualSVG ? stripPictureSpoiler(q.stem) : q.stem;
-
-    if (visualSVG && (q.wideVisual || optVisualMap)) {
-      return `
-        <div class="exam-q-card exam-q-has-pic ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
-          <div class="exam-q-head">
-            <div class="exam-q-stem-wrap">
-              <span class="exam-q-num">${escapeHTML(q.num)}</span>
-              <div class="exam-q-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
-            </div>
-            ${headToolsHTML}
-          </div>
-          <figure class="exam-q-wide-figure" data-zoom-svg="${escapeHTML(visualId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题高清图示" title="点击放大查看高清图示">
-            <div class="exam-q-svg-wrap">${visualSVG}</div>
-            <figcaption class="exam-q-figcaption">点击放大查看原卷高清图示</figcaption>
-          </figure>
-          ${controlHTML}
-          ${drawerHTML}
-        </div>
-      `;
-    }
-
-    if (visualSVG) {
-      const picBadgeLabel = isPhysics ? "物理图示题" : sec.type === "fill" ? "看图情境题" : "配图试题";
-      return `
-        <div class="exam-q-card exam-q-has-pic ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
-          <div class="exam-q-head">
-            <div class="exam-q-stem-wrap">
-              <span class="exam-q-num">${escapeHTML(q.num)}</span>
-              <span class="pic-q-badge">${picBadgeLabel}</span>
-            </div>
-            ${headToolsHTML}
-          </div>
-          <div class="exam-q-pic-layout">
-            <figure class="exam-q-figure" data-zoom-svg="${escapeHTML(visualId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题高清配图" title="点击放大查看高清插图">
-              <div class="exam-q-svg-wrap">${visualSVG}</div>
-              <figcaption class="exam-q-figcaption">点击放大查看配图</figcaption>
-            </figure>
-            <div class="exam-q-pic-right">
-              <div class="exam-q-stem exam-q-dialogue-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
-              ${controlHTML}
-            </div>
-          </div>
-          ${drawerHTML}
-        </div>
-      `;
-    }
-
+    const visId = getQuestionVisualId(engineState.paper, sec, q);
+    const fig = visId ? renderFigure(visId, `第 ${q.num} 题配图`) : "";
+    const side = fig.includes("is-side");
+    const stem = renderRichText(fig ? stripPictureSpoiler(q.stem) : q.stem);
+    const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
+    const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
     return `
-      <div class="exam-q-card ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
-        <div class="exam-q-head">
-          <div class="exam-q-stem-wrap">
-            <span class="exam-q-num">${escapeHTML(q.num)}</span>
-            <div class="exam-q-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
+      <article class="exam-q-card x-q ${st} ${flagged ? "is-flag" : ""}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
+        <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
+        <div class="x-q-b">
+          <div class="${side ? "x-side" : ""}">
+            <div class="x-side-m"><div class="x-stem">${stem}${zh}</div>${side ? "" : fig}${renderControl(sec, q, key, userVal, res, open)}</div>
+            ${side ? fig : ""}
           </div>
-          ${headToolsHTML}
+          <div class="x-q-f">
+            ${hideAna ? "" : `<button type="button" class="x-link ${open ? "on" : ""}" data-toggle-q-ana="${escapeHTML(key)}" aria-expanded="${open}">${open ? `收起${listenOnly ? "答案" : "解析"}` : `查看${listenOnly ? "答案" : "解析"}`}${ICO.chev}</button>`}
+            <button type="button" class="x-link is-q ${flagged ? "flag" : ""}" data-flag-q="${escapeHTML(key)}" aria-pressed="${flagged}">${ICO.flag}${flagged ? "已标记" : "标记"}</button>
+            ${src}${badge}
+          </div>
+          ${open ? renderAnswerPanel(sec, q, key, res) : ""}
         </div>
-        ${controlHTML}
-        ${drawerHTML}
-      </div>
-    `;
+      </article>`;
   }
 
-  // ==================== 渲染大题专属名师讲义 ====================
-  function isHandoutRevealed(sec) {
-    return sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
-  }
-
-  function renderSectionHandoutHTML(sec, secIdx) {
-    if (!sec.handout || isListeningNoScript(sec)) return "";
+  // ==================== 本大题讲义（只展示专门编写的讲义；由逐题考点汇总出来的不再重复显示） ====================
+  function renderSectionHandoutHTML(sec) {
     const h = sec.handout;
-    const unlocked = isSectionUnlocked(secIdx);
-    // 讲义含解题提示：作答中的大题默认收起，核对本大题 / 交卷 / 打开全卷解析后自动展开（写作讲义始终展开）。
-    // peekedHandouts：判分前手动展开的大题；collapsedHandouts：判分后手动收起的大题。
-    const handoutRevealed = isHandoutRevealed(sec);
-    const isCollapsed = handoutRevealed ? engineState.collapsedHandouts.has(sec.id) : !engineState.peekedHandouts.has(sec.id);
-    const earlyHint = isCollapsed && !handoutRevealed;
-    // 讲义标题常点出文章主旨，收起状态下只显示通用标题
-    const handoutTitle = earlyHint ? "本大题名师讲义" : (h.title || "本大题名师讲义");
-
-    let bodyHTML = "";
-    if (!isCollapsed) {
-      if (unlocked) {
-        const coreList = (h.corePoints || []).map((pt) => `<li>${renderRichText(pt)}</li>`).join("");
-        const vocabPills = (h.vocabulary || []).map((v) => {
-          const sp = vbSplitVocab(v);
-          return `<span class="handout-vocab-pill">${escapeHTML(v)}${sp ? vbBtnHTML(sec, sp.w, sp.pos, sp.zh, "", "", true) : ""}</span>`;
-        }).join("");
-        bodyHTML = `
-          <div class="handout-body">
-            ${coreList ? `
-              <div class="handout-block">
-                <div class="handout-block-title">核心考点与语法精讲</div>
-                <ul class="handout-core-list">${coreList}</ul>
-              </div>
-            ` : ""}
-            ${vocabPills ? `
-              <div class="handout-block">
-                <div class="handout-block-title">${engineState.paper && engineState.paper.subject === "物理" ? "本题核心公式与物理关键词" : "本题高频词块与必背表达"}</div>
-                <div class="handout-vocab-grid">${vocabPills}</div>
-              </div>
-            ` : ""}
-            ${h.tips ? `
-              <div class="handout-tips-box">
-                <span class="handout-tips-label">考场提分与避坑技巧：</span>
-                <span>${renderRichText(h.tips)}</span>
-              </div>
-            ` : ""}
-          </div>
-        `;
-      } else {
-        bodyHTML = `
-          <div class="handout-locked-box">
-            <div class="handout-locked-info">
-              <span class="lock-mini"></span>
-              <div>
-                <strong>手机号登录后免费解锁《${escapeHTML(h.title)}》</strong>
-                <p>含核心考点精讲、高频词块表与避坑指南，同时开放全卷名师讲义版 Word 导出。</p>
-              </div>
-            </div>
-            <button type="button" class="btn btn-primary btn-sm" data-exam-login="1">手机号登录解锁</button>
-          </div>
-        `;
-      }
-    }
-
+    if (!h || h.auto || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
+    const revealed = sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
+    const open = revealed ? !engineState.collapsedHandouts.has(sec.id) : engineState.peekedHandouts.has(sec.id);
+    const core = (h.corePoints || []).filter(Boolean), voc = (h.vocabulary || []).filter(Boolean);
+    if (!core.length && !voc.length && !h.tips) return "";
     return `
-      <div class="section-handout-card">
-        <div class="handout-header" data-toggle-handout="${escapeHTML(sec.id)}">
-          <div class="handout-header-left">
-            <span class="handout-badge">专属名师讲义</span>
-            <h4 class="handout-title">${escapeHTML(handoutTitle)}</h4>
-          </div>
-          <button type="button" class="handout-collapse-btn">
-            ${earlyHint ? "含解题提示 · 核对后自动展开 ▾" : (isCollapsed ? "展开讲义 ▾" : "收起讲义 ▴")}
-          </button>
-        </div>
-        ${bodyHTML}
-      </div>
-    `;
+      <section class="x-hand ${open ? "open" : ""}">
+        <button type="button" class="x-hand-h" data-toggle-handout="${escapeHTML(sec.id)}" aria-expanded="${open}"><b>本大题讲义</b><span>${open ? escapeHTML(typo(h.title || "")) : revealed ? "考点、词块与技巧" : "含解题提示，建议做完再看"}</span>${ICO.chev}</button>
+        ${open ? `<div class="x-hand-b">
+          ${core.length ? `<ul class="x-ul">${core.map((p) => `<li>${renderRichText(p)}</li>`).join("")}</ul>` : ""}
+          ${voc.length ? `<div class="tr-words">${voc.map((v) => { const sp = vbSplitVocab(v); return `<span class="tr-word">${sp ? `<b>${escapeHTML(sp.w)}</b>${sp.pos ? `<i>${escapeHTML(sp.pos)}</i>` : ""}${escapeHTML(sp.zh)}${sayWordHTML(sp.w, sp.pos)}${vbBtnHTML(sec, sp.w, sp.pos, sp.zh, "", "", true)}` : escapeHTML(v)}</span>`; }).join("")}</div>` : ""}
+          ${h.tips ? `<div class="x-step is-trap"><b class="x-lab">技巧</b><div><p>${renderRichText(h.tips)}</p></div></div>` : ""}
+        </div>` : ""}
+      </section>`;
   }
 
   // ==================== 渲染写作大题 ====================
@@ -2304,7 +1454,7 @@
     const g = sec.writingGuide;
     if (!g || typeof g !== "object") return "";
     const t = g.task || {};
-    let h = `<div class="ans-block"><p class="ans-title">【满分写作思路】</p>`;
+    let h = `<div class="ans-block"><p class="ans-title">【写作思路】</p>`;
     const facts = [["文体", t.genre], ["写作对象", t.audience], ["人称", t.person], ["时态", t.tense], ["词数", t.wordLimit]].filter((f) => f[1]);
     if (facts.length) h += `<p>${facts.map((f) => `<strong>${f[0]}：</strong>${wgText(f[1])}`).join("；")}</p>`;
     const pts = wgList(t.points);
@@ -2320,1149 +1470,608 @@
     return h + `</div>`;
   }
 
+  const essayCount = (t) => (subjectNow() === "语文" ? `${String(t || "").replace(/\s+/g, "").length} 字` : `${countEnglishWords(t)} 词`);
+
   function renderWritingBodyHTML(sec, secIdx) {
     const essayText = engineState.essays[sec.id] || "";
-    const isChineseEssay = engineState.paper && engineState.paper.subject === "语文";
-    const wordCount = isChineseEssay ? essayText.replace(/\s+/g, "").length : countEnglishWords(essayText);
-    const unlocked = isSectionUnlocked(secIdx);
-    const showModel = engineState.submitted || engineState.showAllHandouts || engineState.openEssaySections.has(sec.id);
-
-    let modelHTML = "";
-    if (showModel) {
-      if (unlocked) {
-        const speakKey = `essay_${sec.id}`;
-        const isSpeaking = engineState.speakingKey === speakKey;
-        const essayTrOn = hasTranslation(sec) && isTranslationOn(sec);
-        const essayTrBtn = hasTranslation(sec)
-          ? `<button type="button" class="btn btn-outline btn-xs tr-toggle ${essayTrOn ? "active" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${essayTrOn ? "只看英文" : "逐句翻译"}</button>`
-          : "";
-        modelHTML = `
+    const cn = subjectNow() === "语文";
+    const hasModel = Boolean(String(sec.modelEssay || "").trim() || sec.writingGuide);
+    const show = !locked() && hasModel && (engineState.submitted || engineState.showAllHandouts || engineState.openEssaySections.has(sec.id));
+    let model = "";
+    if (show) {
+      const speakKey = `essay_${sec.id}`, isSpeaking = engineState.speakingKey === speakKey;
+      const trOn = hasTranslation(sec) && isTranslationOn(sec);
+      model = `
           <div class="model-essay-card">
-            <div class="model-essay-head">
-              <span>满分参考范文（Model Essay）${sec.writingGuide && sec.writingGuide.wordCount ? `<span class="model-essay-wc">${escapeHTML(String(sec.writingGuide.wordCount))}</span>` : ""}</span>
-              <span class="model-essay-actions">${essayTrBtn}${essayTrOn ? grammarToggleHTML(sec) : ""}
-              ${readAllBtnHTML(sec, 0) || `<button
-                type="button"
-                class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
-                data-speak-key="${escapeHTML(speakKey)}"
-                data-speak-essay="${escapeHTML(sec.id)}"
-                data-speak-label="朗读范文"
-              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button>`}</span>
-            </div>
-            ${essayTrOn
-              ? `<div class="model-essay-body exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
-              : `<div class="model-essay-body">${renderRichText(sec.modelEssay || "")}</div>`}
+            <div class="passage-toolbar"><span class="passage-bar-label">参考范文${sec.writingGuide && sec.writingGuide.wordCount ? `<small>${escapeHTML(String(sec.writingGuide.wordCount))}</small>` : ""}</span>
+              <div class="passage-bar-actions">${hasTranslation(sec) ? `<button type="button" class="x-tool tr-toggle ${trOn ? "on" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${trOn ? "只看英文" : "逐句翻译"}</button>` : ""}${trOn ? grammarToggleHTML(sec) : ""}${readAllBtnHTML(sec, 0) || (cn ? "" : `<button type="button" class="x-tool ${isSpeaking ? "on" : ""}" data-speak-key="${escapeHTML(speakKey)}" data-speak-essay="${escapeHTML(sec.id)}" data-speak-label="听范文">${isSpeaking ? `${ICO.pause}停止朗读` : `${ICO.sound}听范文`}</button>`)}</div></div>
+            <div class="model-essay-body ${trOn ? "exam-passage-bilingual" : "exam-passage"}">${trOn ? renderTranslationHTML(sec) : paras(renderRichText(sec.modelEssay || ""))}</div>
           </div>
-          ${renderWritingGuideHTML(sec)}
-        `;
-      } else {
-        modelHTML = `
-          <div class="q-analysis-drawer q-drawer-locked">
-            <span>手机号登录后免费查看满分范文并支持在线听读</span>
-            <button type="button" class="btn btn-primary btn-xs" data-exam-login="1">立即登录解锁</button>
-          </div>
-        `;
-      }
+          ${renderWritingGuideHTML(sec)}`;
     }
-
     return `
       <div class="writing-workspace">
-        <div class="writing-box-bar">
-          <span class="writing-label">在线作文答题纸（实时自动保存草稿）</span>
-          <span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${isChineseEssay ? `当前字数：<strong>${wordCount}</strong> 字` : `当前英文词数：<strong>${wordCount}</strong> 词`}</span>
-        </div>
-        <textarea
-          class="writing-textarea"
-          rows="9"
-          data-essay-sec="${escapeHTML(sec.id)}"
-          placeholder="${isChineseEssay ? "在这里开始中文作文写作，写完后可对照高分范文与讲义自查润色..." : "在这里开始英文写作，写完后可对照高分范文与写作讲义自查润色..."}"
-        >${escapeHTML(essayText)}</textarea>
-        <div class="writing-actions">
-          <button type="button" class="btn btn-outline btn-sm" data-toggle-essay="${escapeHTML(sec.id)}">
-            ${showModel ? (sec.writingGuide ? "收起范文与写作思路" : "收起高分范文") : (sec.writingGuide ? "查看满分范文 · 写作思路 · 翻译" : "查看高分范文与听读")}
-          </button>
-        </div>
-        ${modelHTML}
-      </div>
-    `;
+        <textarea class="x-area writing-textarea" rows="10" data-essay-sec="${escapeHTML(sec.id)}" aria-label="作文答题区" placeholder="在这里写作文，会自动保存草稿"${engineState.submitted ? "" : ""}>${escapeHTML(essayText)}</textarea>
+        <div class="writing-actions"><span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${essayCount(essayText)}</span>${hasModel && !locked() && !engineState.submitted && !engineState.showAllHandouts ? `<button type="button" class="btn" data-toggle-essay="${escapeHTML(sec.id)}">${show ? "收起范文" : sec.writingGuide ? "看范文和写作思路" : "看参考范文"}</button>` : ""}</div>
+        ${model}
+      </div>`;
   }
 
-  // ==================== 渲染整个大题卡片（含桌面端左文右题分栏阅读！） ====================
+  // 大题标题里“（本题共10小题，每小题4分……）”拆成副标题，标题只留“一、选择题”
+  function splitSecTitle(sec) {
+    const t = String(sec.title || "");
+    const m = t.match(/^(.{2,40}?)\s*[（(]((?:[^（）()]|[（(][^（）()]*[）)])*(?:题|分|选|作答|步骤)(?:[^（）()]|[（(][^（）()]*[）)])*)[）)]\s*$/);
+    const note = m ? m[2].replace(/^本(?:大)?题/, "").trim() : "";
+    const ins = String(sec.instruction || "").trim();
+    return { title: m ? m[1] : t, note: ins && note && ins.includes(note.slice(0, 10)) ? "" : note, ins };
+  }
+
+  function renderOptionBank(sec) {
+    if (!sec.optionBank || !sec.optionBank.length) return "";
+    const qs = sec.questions || [];
+    const open = isSectionGraded(sec.id) || (engineState.showAllHandouts && !engineState.mock) || qs.some((q) => engineState.openQuestionKeys.has(qKey(sec.id, q.num)));
+    let zh = null;
+    if (open && Array.isArray(sec.sharedOptions)) sec.sharedOptions.forEach((o) => { if (o && o.key && o.zh) (zh = zh || {})[o.key] = o.zh; });
+    const used = new Map();
+    qs.forEach((q) => { const v = engineState.answers[qKey(sec.id, q.num)]; if (v) used.set(getOptionLetter(v), q.num); });
+    return `<div class="x-bank" data-bank="${escapeHTML(sec.id)}">${sec.optionBank.map((o) => { const l = getOptionLetter(o); return `<div class="${used.has(l) ? "used" : ""}"><b>${escapeHTML(l)}</b><span>${renderRichText(getOptionBody(o))}${renderOptionZh(zh, l)}</span>${used.has(l) ? `<i>第 ${escapeHTML(String(used.get(l)))} 题</i>` : ""}</div>`; }).join("")}</div>`;
+  }
+
+  function secProgress(sec) {
+    const qs = sec.questions || [];
+    if (sec.type === "writing") return (engineState.essays[sec.id] || "").trim() ? "已写草稿" : "";
+    let a = 0, c = 0;
+    qs.forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (r.answered) a++; if (r.correct) c++; });
+    return isSectionGraded(sec.id) ? `答对 ${c}/${qs.length}` : `${a}/${qs.length}`;
+  }
+
+  // 本大题里有没有能自动批改的题（全是自评题时不显示“核对本大题”）
+  const secHasAuto = (sec) => (sec.questions || []).some((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); return !r.self && !isAnswerPending(q); });
+
   function renderSectionCardHTML(sec, secIdx) {
-    const qList = sec.questions || [];
-    let secAnswered = 0;
-    let secCorrect = 0;
-    qList.forEach((q) => {
-      const res = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
-      if (res.answered) secAnswered += 1;
-      if (res.correct) secCorrect += 1;
-    });
-
-    const secGraded = isSectionGraded(sec.id);
-
-    let questionsHTML = "";
+    const qs = sec.questions || [];
+    const graded = isSectionGraded(sec.id);
+    let body = "";
     if (sec.type === "writing") {
       if (engineState.submitted && engineState.wrongOnly) return "";
-      questionsHTML = renderWritingBodyHTML(sec, secIdx);
+      body = renderWritingBodyHTML(sec, secIdx);
     } else {
-      const renderedCards = qList.map((q) => renderQuestionCardHTML(sec, secIdx, q)).filter(Boolean);
-      if (engineState.submitted && engineState.wrongOnly && renderedCards.length === 0) return "";
-      questionsHTML = `<div class="exam-questions-list">${renderedCards.join("")}</div>`;
+      const cards = qs.map((q) => renderQuestionCardHTML(sec, secIdx, q)).filter(Boolean);
+      if (engineState.submitted && engineState.wrongOnly && !cards.length) return "";
+      body = `<div class="exam-questions-list">${cards.join("")}</div>`;
     }
-
-    let optionBankHTML = "";
-    if (sec.optionBank && sec.optionBank.length > 0) {
-      let bankZh = null;
-      const bankAnaOpen = isSectionGraded(sec.id) || engineState.showAllHandouts
-        || qList.some((q) => engineState.openQuestionKeys.has(qKey(sec.id, q.num)));
-      if (bankAnaOpen && isSectionUnlocked(secIdx) && Array.isArray(sec.sharedOptions)) {
-        sec.sharedOptions.forEach((o) => {
-          if (o && typeof o === "object" && o.key && o.zh) {
-            bankZh = bankZh || {};
-            bankZh[o.key] = o.zh;
-          }
-        });
-      }
-      const usedLetters = new Set();
-      qList.forEach((q) => {
-        const v = engineState.answers[qKey(sec.id, q.num)];
-        if (v) usedLetters.add(getOptionLetter(v));
-      });
-      optionBankHTML = `
-        <div class="option-bank-box">
-          <div class="option-bank-title">备选选项池（已选选项自动标记）</div>
-          <div class="option-bank-list">
-            ${sec.optionBank.map((item) => {
-              const letter = getOptionLetter(item);
-              const used = usedLetters.has(letter);
-              return `<div class="option-bank-item ${used ? "is-used" : ""}">${renderRichText(item)}${used ? `<span class="used-tag">已选</span>` : ""}${renderOptionZh(bankZh, letter)}</div>`;
-            }).join("")}
-          </div>
-        </div>
-      `;
-    }
-
-    const secVisualId = getSectionVisualId(engineState.paper, sec);
-    const secVisualSVG = getIllustrationSVG(secVisualId);
-    const secVisualHTML = secVisualSVG
-      ? `
-        <figure class="exam-sec-figure" data-zoom-svg="${escapeHTML(secVisualId)}" data-zoom-title="${escapeHTML(getShortSectionTitle(sec.title))} · 高清配图" title="点击放大查看高清图表">
-          <div class="exam-sec-svg-wrap">${secVisualSVG}</div>
-          <figcaption class="exam-q-figcaption">配套原卷图表 · 思维导图（点击放大查看）</figcaption>
-        </figure>
-      `
-      : "";
-
-    const passageHTML = renderPassageHTML(sec, secIdx);
-    const canSplit = Boolean(sec.passage && sec.type !== "writing" && qList.length > 0);
-    const useSplit = canSplit && engineState.prefs.splitView;
-
-    const mainContentHTML = useSplit
-      ? `
-        <div class="exam-split-grid">
-          <div class="exam-split-left">
-            ${secVisualHTML}
-            ${passageHTML}
-            ${optionBankHTML}
-          </div>
-          <div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左文与右题宽度" title="按住左右拖动自由调节宽度 · 双击还原默认比例">
-            <span class="split-resizer-grip" aria-hidden="true"></span>
-            <span class="split-resizer-tip" aria-hidden="true"></span>
-          </div>
-          <div class="exam-split-right">
-            ${questionsHTML}
-          </div>
-        </div>
-      `
-      : `
-        ${secVisualHTML}
-        ${passageHTML}
-        ${optionBankHTML}
-        ${questionsHTML}
-      `;
-
-    const secProgressText = sec.type === "writing"
-      ? (engineState.essays[sec.id] && engineState.essays[sec.id].trim() ? "已写草稿" : "主观写作")
-      : secGraded
-      ? `答对 ${secCorrect}/${qList.length}`
-      : `已答 ${secAnswered}/${qList.length}`;
-
-    const checkBtnHTML = sec.type !== "writing" && !engineState.submitted
-      ? `<button type="button" class="btn-sec-check ${secGraded ? "checked" : ""}" data-check-sec="${escapeHTML(sec.id)}">${secGraded ? "本题已核对" : "✓ 核对本大题"}</button>`
-      : "";
-
+    const visId = getSectionVisualId(engineState.paper, sec);
+    const secFig = visId ? renderFigure(visId, `${getShortSectionTitle(sec.title)} · 配图`, "section") : "";
+    const passage = `<div data-passage="${escapeHTML(sec.id)}">${renderPassageHTML(sec, secIdx)}</div>`;
+    const split = Boolean((sec.passage || (secFig && qs.length > 1)) && sec.type !== "writing" && qs.length) && engineState.prefs.splitView;
+    const t = splitSecTitle(sec);
+    const idx = engineState.paper.sections.indexOf(sec), prev = engineState.paper.sections[idx - 1], next = engineState.paper.sections[idx + 1];
+    const single = engineState.activeSectionId !== "all";
     return `
-      <section class="exam-section-card ${useSplit ? "is-split-section" : ""}" id="sec_${escapeHTML(sec.id)}" data-sec-id="${escapeHTML(sec.id)}">
-        <div class="exam-section-header">
-          <div class="exam-section-title-wrap">
-            <span class="sec-type-badge">${getSectionTypeLabel(sec.type)}</span>
-            <h3 class="exam-section-title">${escapeHTML(sec.title)}</h3>
-          </div>
-          <div class="exam-section-header-right">
-            <span class="exam-section-prog ${secGraded ? "prog-graded" : ""}">${secProgressText}</span>
-            ${checkBtnHTML}
-          </div>
-        </div>
-
-        ${sec.instruction ? `<div class="exam-instruction">${renderRichText(sec.instruction)}</div>` : ""}
-        ${mainContentHTML}
-        ${renderSectionHandoutHTML(sec, secIdx)}
-      </section>
-    `;
+      <section class="exam-section-card ${split ? "is-split" : ""}" id="sec_${escapeHTML(sec.id)}" data-sec-id="${escapeHTML(sec.id)}">
+        <header class="x-sec-h">
+          <div><h2>${escapeHTML(typo(t.title))}</h2>${t.note || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
+          <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
+        </header>
+        ${split ? `<div class="exam-split-grid"><div class="exam-split-left">${secFig}${passage}${renderOptionBank(sec)}</div><div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
+        ${renderSectionHandoutHTML(sec)}
+        ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
+      </section>`;
   }
 
-  // ==================== 渲染实时答题卡矩阵（桌面侧栏 & 手机抽屉共用） ====================
+  // ==================== 答题卡 ====================
   function renderAnswerSheetInnerHTML(paper, stats) {
-    const pct = stats.total > 0 ? Math.round((stats.answered / stats.total) * 100) : 0;
-    const flagCount = engineState.flags.size;
-
-    const groupsHTML = (paper.sections || []).map((sec) => {
-      if (sec.type === "writing") {
-        const hasDraft = Boolean(engineState.essays[sec.id] && engineState.essays[sec.id].trim());
-        return `
-          <div class="sheet-group">
-            <div class="sheet-group-title">${escapeHTML(getShortSectionTitle(sec.title))}</div>
-            <button type="button" class="sheet-essay-btn ${hasDraft ? "answered" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">
-              ${hasDraft ? "作文草稿已保存" : "前往书面表达"}
-            </button>
-          </div>
-        `;
-      }
-      const secGraded = isSectionGraded(sec.id);
-      const btns = (sec.questions || []).map((q) => {
-        const key = qKey(sec.id, q.num);
-        const val = engineState.answers[key] || "";
-        const res = evaluateQuestion(sec, q, val);
-        const flagged = engineState.flags.has(key);
-        let cls = "sheet-num-btn";
-        if (q.mode === "draw") {
-          cls += " is-draw";
-        } else if (secGraded && res.pending) {
-          cls += res.answered ? " is-answered is-pending" : " is-pending";
-        } else if (secGraded) {
-          cls += res.correct ? " is-ok" : res.partial ? " is-partial" : " is-err";
-        } else if (res.answered) {
-          cls += " is-answered";
-        }
-        if (flagged) cls += " is-flagged";
-        const subMap = { "1": "①", "2": "②", "3": "③", "4": "④", "5": "⑤", "6": "⑥" };
-        const shortNum = String(q.num).replace(/\(([^)]+)\)/, (_, s) => subMap[s] || "." + s);
-        return `<button type="button" class="${cls}" data-sheet-jump="${escapeHTML(sec.id)}::${escapeHTML(key)}" title="第 ${escapeHTML(q.num)} 题">${escapeHTML(shortNum)}</button>`;
-      }).join("");
-
-      return `
-        <div class="sheet-group">
-          <div class="sheet-group-title">${escapeHTML(getShortSectionTitle(sec.title))}</div>
-          <div class="sheet-num-grid">${btns}</div>
-        </div>
-      `;
+    const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥" };
+    const groups = paper.sections.map((sec) => {
+      const name = escapeHTML(getShortSectionTitle(sec.title));
+      if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w ${(engineState.essays[sec.id] || "").trim() ? "on" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">${(engineState.essays[sec.id] || "").trim() ? "已写草稿" : "去写作"}</button></div>`;
+      const graded = isSectionGraded(sec.id);
+      return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => String(q.num).replace(/[()（）]/g, "").length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
+        const key = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, engineState.answers[key]);
+        const c = graded && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
+        const n = String(q.num).replace(/\(([^)]+)\)/, (_, s) => sub[s] || "." + s);
+        return `<button type="button" class="${c} ${engineState.flags.has(key) ? "flag" : ""}" data-sheet-jump="${escapeHTML(sec.id)}::${escapeHTML(key)}" aria-label="第 ${escapeHTML(q.num)} 题">${escapeHTML(n)}</button>`;
+      }).join("")}</div></div>`;
     }).join("");
-
+    const graded = engineState.submitted || engineState.checkedSections.size;
+    const pct = stats.total ? Math.round((stats.answered / stats.total) * 100) : 0;
     return `
-      <div class="sheet-progress-card">
-        <div class="sheet-prog-top">
-          <span>作答进度 <strong>${stats.answered}/${stats.total}</strong></span>
-          <span class="sheet-pct">${pct}%</span>
-        </div>
-        <div class="sheet-prog-track"><div class="sheet-prog-fill" style="width:${pct}%"></div></div>
-        <div class="sheet-timer-row">
-          <span class="sheet-timer-val"><strong data-timer-text>${formatTimer(engineState.elapsedSec)}</strong></span>
-          <div class="sheet-timer-btns">
-            <button type="button" class="mini-chip-btn" data-timer-toggle>${engineState.timerRunning ? "⏸ 暂停" : "▶ 继续"}</button>
-            <button type="button" class="mini-chip-btn" data-timer-reset>归零</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="sheet-prefs-bar">
-        <button type="button" class="pref-chip ${engineState.prefs.splitView ? "active" : ""} hide-mobile-flex" data-pref-split title="阅读、完形开启左右双栏对照">
-          ◫ ${engineState.prefs.splitView ? "左文右题" : "上下通栏"}
-        </button>
-        <button type="button" class="pref-chip ${engineState.prefs.theme === "paper" ? "active" : ""}" data-pref-theme="paper" title="切换护眼纸质背景">护眼</button>
-        <button type="button" class="pref-chip ${engineState.prefs.theme === "dark" ? "active" : ""}" data-pref-theme="dark" title="切换暗夜护眼模式">暗色</button>
-        <div class="pref-font-group" role="group" aria-label="自由调节正文字号">
-          <button type="button" class="pref-chip" data-pref-font="-1" title="缩小字号（最小 14px）">A-</button>
-          <button type="button" class="pref-chip pref-font-val" data-pref-font-reset="1" title="点击还原默认 17px 字号" data-font-size-val>${Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17))}px</button>
-          <button type="button" class="pref-chip" data-pref-font="1" title="放大字号（最大 24px）">A+</button>
-        </div>
-        ${paper.subject === "语文"
-          ? `<div class="pref-family-group is-4col" role="group" aria-label="语文试卷字体切换">
-              <button type="button" class="pref-chip ${(engineState.prefs.cnFontFamily || "exam") === "exam" ? "active" : ""}" data-pref-family="exam" title="1:1 语文原卷体（题干宋体 + 选文楷体 + 标题黑体）">原卷</button>
-              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="全卷宋体（经典印刷感）">宋体</button>
-              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="全卷楷体（温润阅读感）">楷体</button>
-              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "sans" ? "active" : ""}" data-pref-family="sans" title="全卷清朗屏显黑体">黑体</button>
-            </div>`
-          : `<div class="pref-family-group" role="group" aria-label="正文字体切换">
-              <button type="button" class="pref-chip ${(engineState.prefs.fontFamily || "sans") === "sans" ? "active" : ""}" data-pref-family="sans" title="MiSans 清朗屏显黑体">黑体</button>
-              <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="思源宋体（真题印刷感）">宋体</button>
-              <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="霞鹜文楷温润阅读体">文楷</button>
-            </div>`}
-      </div>
-
-      <div class="sheet-legend">
-        <span><i class="lg-dot lg-ans"></i>已答</span>
-        <span><i class="lg-dot lg-ok"></i>正确</span>
-        <span><i class="lg-dot lg-err"></i>错题</span>
-        <span><i class="lg-dot lg-flag"></i>存疑(${flagCount})</span>
-      </div>
-
-      <div class="sheet-groups-scroll">${groupsHTML}</div>
-
-      <div class="sheet-footer-btns">
-        ${!engineState.submitted
-          ? `<button type="button" class="btn btn-primary btn-block btn-sm" data-exam-submit="1">✓ 交卷自动批改</button>`
-          : `<button type="button" class="btn btn-outline btn-block btn-sm" data-exam-retry="1">清空重做本卷</button>`}
-        <button type="button" class="btn btn-outline btn-block btn-sm" data-open-export="1">导出 Word 试卷 · 讲义</button>
-      </div>
-    `;
+      <div class="x-sheet-p"><span>已答 <b>${stats.answered}</b> / ${stats.total}</span>${engineState.flags.size ? `<span>标记 <b>${engineState.flags.size}</b></span>` : ""}</div>
+      <div class="x-track"><i style="width:${pct}%"></i></div>
+      <div class="x-sheet-g">${groups}</div>
+      <div class="x-legend">${graded ? '<span class="ok">正确</span><span class="bad">错误</span><span class="none">未答</span>' : '<span class="on">已答</span><span>未答</span>'}<span class="flag">标记</span></div>`;
   }
 
-  // ==================== 渲染整个刷题工作台 ====================
+  // ==================== 显示设置（字号 / 字体 / 背景 / 分栏）====================
+  function renderDisplayPanel(paper) {
+    const p = engineState.prefs, size = Math.min(22, Math.max(15, Number(p.fontSize) || 17));
+    const fonts = paper.subject === "语文" ? [["exam", "试卷体"], ["serif", "宋体"], ["kai", "楷体"], ["sans", "黑体"]] : paper.subject === "英语" ? [["serif", "衬线体"], ["sans", "黑体"]] : [["sans", "黑体"], ["serif", "宋体"], ["kai", "楷体"]];
+    const cur = currentFont(paper);
+    const isFav = getBridge().isPaperFav(paper.id);
+    return `
+      <div class="x-disp-r"><h4>字号</h4><div class="x-size"><button type="button" data-pref-font="-1" aria-label="缩小字号">A</button><input type="range" min="15" max="22" step="1" value="${size}" data-pref-range aria-label="正文字号" /><button type="button" class="big" data-pref-font="1" aria-label="放大字号">A</button></div></div>
+      <div class="x-disp-r"><h4>${paper.subject === "英语" ? "英文字体" : "正文字体"}</h4><div class="x-seg">${fonts.map(([v, t]) => `<button type="button" class="f-${v} ${cur === v ? "on" : ""}" data-pref-family="${v}">${t}</button>`).join("")}</div></div>
+      <div class="x-disp-r"><h4>背景</h4><div class="x-seg x-themes">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="t-${v} ${(p.theme || "light") === v ? "on" : ""}" data-pref-theme="${v}">${t}</button>`).join("")}</div></div>
+      <div class="x-disp-r hide-m"><h4>阅读题布局</h4><div class="x-seg"><button type="button" class="${p.splitView ? "on" : ""}" data-pref-split="1">左文右题</button><button type="button" class="${p.splitView ? "" : "on"}" data-pref-split="0">上下排列</button></div></div>
+      ${paper.virtual ? "" : `<div class="x-disp-a only-m"><button type="button" class="btn" data-open-export="1">${ICO.down}下载试卷</button><button type="button" class="btn" data-fav-paper="1">${ICO.star}${isFav ? "取消收藏" : "收藏试卷"}</button></div>`}`;
+  }
+  function currentFont(paper) {
+    const p = engineState.prefs;
+    if (paper.subject === "语文") return p.cnFontFamily || "exam";
+    if (paper.subject === "英语") return p.enFontFamily || "serif";
+    return p.fontFamily || "sans";
+  }
+
+  // ==================== 交卷后的报告 ====================
+  function renderReport(paper, stats) {
+    const T = window.QCTopics;
+    const rows = new Map();
+    let self = 0, blank = 0;
+    paper.sections.forEach((sec) => {
+      if (sec.type === "writing") return;
+      (sec.questions || []).forEach((q) => {
+        const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
+        if (r.self && r.pending) self++;
+        if (r.pending) return;
+        if (!r.answered) blank++;
+        const t = T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title);
+        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0, first: null }).get(t);
+        x.n++; if (r.correct) x.ok++; else if (!x.first) x.first = `${sec.id}::${qKey(sec.id, q.num)}`;
+      });
+    });
+    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
+    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const wrong = stats.gradable - stats.correct;
+    const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
+    const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
+    const canDrill = (t) => !["听力", "作文"].includes(t);
+    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题需要对照答案自己判断。展开每题的解析后，点“做对了”或“没做对”，这里就会算出正确率。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    return `
+      <section class="x-report">
+        <div class="x-rep-top">
+          <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
+          <div class="x-rep-t">
+            <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
+            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有作答，按未得分计算` : ""}${self ? `，还有 ${self} 道解答题等你对照答案自评` : ""}。${wrong ? `${wrong - blank > 0 ? "答错的题已收进错题本，" : ""}下面已展开没做对的题的解析。` : ""}</p>
+            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
+          </div>
+        </div>
+        ${list.length > 1 ? `<div class="x-rep-g">
+          <div><h3>${paper.subject === "英语" || paper.subject === "语文" ? "各题型得分" : "各知识点得分"}</h3><ul class="x-bars">${list.map((x) => `<li><span>${escapeHTML(x.t)}</span><i class="${x.ok === x.n ? "ok" : x.ok / x.n < 0.6 ? "low" : ""}"><u style="width:${Math.max(3, Math.round((x.ok / x.n) * 100))}%"></u></i><b>${x.ok}/${x.n}</b></li>`).join("")}</ul></div>
+          ${weak.length ? `<div><h3>最该补的${weak.length > 1 ? ` ${weak.length} 项` : "一项"}</h3><ol class="x-weak">${weak.map((x) => `<li><div><b>${escapeHTML(x.t)}</b><span>${x.n} 题对了 ${x.ok} 题</span></div><div class="x-weak-a">${x.first ? `<button type="button" class="x-link" data-sheet-jump="${escapeHTML(x.first)}">看错题</button>` : ""}${canDrill(x.t) ? `<button type="button" class="btn btn-sm" data-drill="${escapeHTML(x.t)}">练同类题</button>` : ""}</div></li>`).join("")}</ol></div>` : ""}
+        </div>` : ""}
+      </section>`;
+  }
+
+  // ==================== 整页 ====================
+  const paperMinutes = (paper) => Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
+
+  function applyRootPrefs(root, paper) {
+    root.dataset.subject = paper.subject || "";
+    root.dataset.font = currentFont(paper);
+    root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
+    root.style.setProperty("--fs", `${Math.min(22, Math.max(15, Number(engineState.prefs.fontSize) || 17))}px`);
+    root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, Number(engineState.prefs.splitRatio) || 50))}%`);
+    root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
+    root.classList.toggle("is-mock", Boolean(engineState.mock && !engineState.submitted));
+    document.documentElement.dataset.theme = engineState.prefs.theme || "light";
+  }
+
+  function progressText(stats) {
+    if (engineState.submitted) return stats.gradable ? `答对 ${stats.correct}/${stats.gradable}` : `已答 ${stats.answered}/${stats.total}`;
+    return `已答 ${stats.answered}/${stats.total}`;
+  }
+
   function renderExamWorkspace() {
     const root = document.getElementById("examWorkspace");
     const paper = engineState.paper;
     if (!root || !paper) return;
-
     const stats = computePaperStats(paper, engineState.answers);
-    const counts = getPaperMetaCounts(paper);
     const prov = getPaperProvenance(paper);
+    const counts = getPaperMetaCounts(paper);
     const isFav = getBridge().isPaperFav(paper.id);
-    const logged = isLoggedIn();
-
-    // 应用护眼主题、阅读字体、自由字号、宽屏答题卡状态与可拖拽分栏比例
-    const curFontSize = Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17));
-    const curSplitRatio = Math.min(68, Math.max(32, Number(engineState.prefs.splitRatio) || 52));
-    root.dataset.theme = engineState.prefs.theme || "light";
-    root.dataset.subject = paper.subject || "";
-    root.dataset.font = paper.subject === "语文"
-      ? (engineState.prefs.cnFontFamily || "exam")
-      : (engineState.prefs.fontFamily || "sans");
-    root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
-    root.style.setProperty("--exam-font-size", `${curFontSize}px`);
-    root.style.setProperty("--exam-split-left", `${curSplitRatio}%`);
-
-    const sectionsToRender = paper.sections
-      .map((sec, idx) => ({ sec, idx }))
-      .filter(({ sec }) => engineState.activeSectionId === "all" || sec.id === engineState.activeSectionId);
-
-    const renderedSectionsHTML = sectionsToRender
-      .map(({ sec, idx }) => renderSectionCardHTML(sec, idx))
-      .filter(Boolean)
-      .join("");
-
-    let resultBannerHTML = "";
-    if (engineState.submitted && stats.gradable === 0) {
-      resultBannerHTML = `
-        <div class="exam-result-banner result-pending">
-          <div class="result-score-circle">
-            <span class="result-pct">${stats.answered}</span>
-            <span class="result-sub">已作答</span>
-          </div>
-          <div class="result-info">
-            <h3>已交卷保存：共作答 <strong>${stats.answered}</strong> / ${stats.total} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
-            <p>本套试卷暂未附官方参考答案，为确保绝对准确，答案将经名师逐题精算核验后统一补录。您的作答已保存，补录后可直接核对批改。</p>
-            <div class="result-actions">
-              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">清空重做</button>
-            </div>
-          </div>
-        </div>
-      `;
-    } else if (engineState.submitted) {
-      let comment = "错题已自动沉淀至【我的错题本】，建议逐题复盘名师讲义彻底吃透！";
-      if (stats.accuracy >= 90) comment = "表现惊艳！稳居济南期末顶尖梯队，复查细节稳拿满分！";
-      else if (stats.accuracy >= 75) comment = "基础扎实！重点复习错题下方的考点讲义即可快速冲刺高分段！";
-      else if (stats.accuracy >= 60) comment = "已经达标！建议点击“只看错题”或导出专属错题 Word 讲义集中突破！";
-      if (stats.pending > 0) comment += `（另有 ${stats.pending} 题官方答案待补录，暂不计分。）`;
-      const wrongTotal = stats.gradable - stats.correct;
-
-      resultBannerHTML = `
-        <div class="exam-result-banner">
-          <div class="result-score-circle">
-            <span class="result-pct">${stats.accuracy}%</span>
-            <span class="result-sub">正确率</span>
-          </div>
-          <div class="result-info">
-            <h3>自动批改完成：答对 <strong>${stats.correct}</strong> / ${stats.gradable} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
-            <p>${comment}</p>
-            <div class="result-actions">
-              <button type="button" class="btn ${engineState.wrongOnly ? "btn-primary" : "btn-outline"} btn-sm" id="examWrongOnlyBtn">
-                ${engineState.wrongOnly ? "查看全卷" : `只看错题 (${wrongTotal})`}
-              </button>
-              ${wrongTotal > 0 ? `<button type="button" class="btn btn-outline btn-sm" id="examDlWrongBtn">导出错题巩固卷(.doc)</button>` : ""}
-              <button type="button" class="btn btn-primary btn-sm" id="examBannerDownloadFullBtn">导出全卷讲义版(.doc)</button>
-              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">清空重做</button>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    const tabsHTML = `
-      <button type="button" class="sec-jump-pill ${engineState.activeSectionId === "all" ? "active" : ""}" data-sec-tab="all">
-        全卷 (${paper.sections.length}大题)
-      </button>
-      ${paper.sections.map((sec) => {
-        const qs = sec.questions || [];
-        let done = 0;
-        qs.forEach((q) => {
-          if (String(engineState.answers[qKey(sec.id, q.num)] || "").trim()) done += 1;
-        });
-        const badge = sec.type === "writing" ? "写作" : `${done}/${qs.length}`;
-        return `
-          <button type="button" class="sec-jump-pill ${engineState.activeSectionId === sec.id ? "active" : ""}" data-sec-tab="${escapeHTML(sec.id)}">
-            ${escapeHTML(getShortSectionTitle(sec.title))} <span class="sec-jump-cnt">${badge}</span>
-          </button>
-        `;
-      }).join("")}
-    `;
-
-    const sheetInnerHTML = renderAnswerSheetInnerHTML(paper, stats);
+    const mins = paperMinutes(paper);
+    const S = engineState;
+    applyRootPrefs(root, paper);
+    const shown = paper.sections.map((sec, idx) => ({ sec, idx })).filter(({ sec }) => S.activeSectionId === "all" || sec.id === S.activeSectionId);
+    const secHTML = shown.map(({ sec, idx }) => renderSectionCardHTML(sec, idx)).filter(Boolean).join("");
+    const sheet = renderAnswerSheetInnerHTML(paper, stats);
+    const disp = renderDisplayPanel(paper);
+    const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.title))}<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i></button>`).join("")}`;
+    const time = `<button type="button" class="x-time" data-timer-toggle title="${S.mock && !S.submitted ? "模拟考试剩余时间" : "点击暂停或继续计时"}"${S.mock || S.submitted ? " disabled" : ""}>${ICO.clock}<span data-timer-text>${timerText()}</span></button>`;
+    const metaBits = [paper.virtual ? "" : prov.sourceOrg, paper.virtual ? "" : prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${paper.totalScore} 分` : "", `${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
 
     root.innerHTML = `
-      <!-- 顶部吸顶工作栏（桌面丰富 / 手机极简50px单行！） -->
-      <div class="exam-sticky-bar">
-        <div class="exam-studio-wrap exam-sticky-inner">
-          <div class="exam-sticky-left">
-            <button type="button" class="btn btn-outline btn-xs" id="examBackBtn">← 返回</button>
-            <div class="exam-sticky-title-box">
-              <div class="exam-sticky-title">${escapeHTML(paper.shortTitle || paper.title)}</div>
-              <div class="exam-sticky-prog">
-                ${engineState.submitted
-                  ? (stats.gradable === 0
-                    ? `已交卷 ${stats.answered}/${stats.total}（答案待补录）`
-                    : `正确 ${stats.correct}/${stats.gradable}（${stats.accuracy}%）`)
-                  : `已答 ${stats.answered}/${stats.total} 题`}
-                · <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="exam-sticky-actions hide-mobile">
-            <div class="sticky-font-ctl" role="group" aria-label="快速调节字号">
-              <button type="button" class="sticky-ctl-btn" data-pref-font="-1" title="缩小字号（最小 14px）">A-</button>
-              <button type="button" class="sticky-ctl-val" data-pref-font-reset="1" title="点击还原默认 17px 字号" data-font-size-val>${curFontSize}px</button>
-              <button type="button" class="sticky-ctl-btn" data-pref-font="1" title="放大字号（最大 24px）">A+</button>
-            </div>
-            <button type="button" class="btn btn-outline btn-sm ${engineState.prefs.sheetCollapsed ? "btn-sheet-expand" : ""}" data-toggle-sheet-rail="1" title="收起或展开右侧答题卡，自由切换宽幕视野">
-              <span data-sheet-toggle-label>${engineState.prefs.sheetCollapsed ? "⇤ 展开答题卡" : "收起答题卡 ⇥"}</span>
-            </button>
-            ${!engineState.submitted
-              ? `<button type="button" class="btn btn-primary btn-sm" data-exam-submit="1">✓ 交卷批改</button>`
-              : `<button type="button" class="btn btn-outline btn-sm" data-exam-retry="1">重做</button>`}
-            <button type="button" class="btn btn-outline btn-sm ${engineState.showAllHandouts ? "active" : ""}" data-toggle-all-ana="1">
-              ${engineState.showAllHandouts ? "收起全卷解析" : "全卷解析讲义"}
-            </button>
-            <button type="button" class="btn btn-outline btn-sm" data-open-export="1">导出 Word · PDF</button>
-            <button type="button" class="btn btn-outline btn-sm" id="examTopFavBtn">${isFav ? "★ 已收藏" : "☆ 收藏"}</button>
-          </div>
-
-          <button type="button" class="btn btn-outline btn-xs show-mobile-only" data-open-sheet="1">
-            答题卡 ${stats.answered}/${stats.total}
-          </button>
+      <div class="x-bar"><div class="x-wrap">
+        <button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>
+        <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
+        ${time}
+        <div class="x-bar-r">
+          ${S.mock && !S.submitted ? "" : `<button type="button" class="btn ${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${S.showAllHandouts ? "收起全部解析" : "展开全部解析"}</button>`}
+          <div class="x-pop-w"><button type="button" class="btn" data-pop="disp" aria-expanded="false">${ICO.text}显示</button><div class="x-pop" data-pop-box="disp" hidden>${disp}</div></div>
+          ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button><button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}
+          ${S.submitted ? '<button type="button" class="btn" data-exam-retry="1">重做</button>' : '<button type="button" class="btn btn-primary" data-exam-submit="1">交卷批改</button>'}
         </div>
-      </div>
-
-      <!-- 主工作区：左侧大题内容 + 右侧固定答题卡侧栏 -->
-      <div class="exam-studio-wrap exam-studio-grid">
-        <div class="exam-main-col">
-          <header class="exam-paper-header">
-            <div class="exam-paper-badges">
-              <span class="tag tag-subject tag-subj-${escapeHTML(paper.subject)}">${escapeHTML(paper.subject)}</span>
-              <span class="tag tag-grade">${escapeHTML(paper.grade)} · ${escapeHTML(paper.term)}</span>
-              <span class="tag tag-district">${escapeHTML(paper.district)}</span>
-              <span class="tag tag-year">${escapeHTML(paper.year)}</span>
-            </div>
-            <h1 class="exam-paper-title" title="${escapeHTML(paper.title)}">${escapeHTML(cleanPaperTitle(paper.title))}</h1>
-            <div class="exam-meta-line">
-              <span>${escapeHTML(prov.sourceOrg)}</span>
-              <span class="meta-opt">${escapeHTML(prov.examDate || `${prov.year}年`)}</span>
-              <span title="${escapeHTML(paper.examTime)}">${escapeHTML(String(paper.examTime || "").replace(/（[^）]*）/g, "").trim())}</span>
-              <span>${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 作文` : ""}</span>
-              ${counts.handoutCount ? `<span class="meta-opt">${counts.handoutCount} 份讲义</span>` : ""}
-              ${counts.visualCount > 0 ? `<span class="meta-opt">${counts.visualCount} 幅原卷插图</span>` : ""}
-            </div>
-            ${paper.summary ? `
-              <details class="exam-summary-fold">
-                <summary>试卷简介</summary>
-                <p class="exam-paper-summary">${escapeHTML(paper.summary)}</p>
-              </details>
-            ` : ""}
-            ${!logged ? `
-              <div class="exam-guest-tip">
-                <span>可免费作答、自动批改、导出原卷；前两大题的解析可直接查看。</span>
-                <button type="button" class="btn-link" data-exam-login="1">登录后查看全部解析</button>
-              </div>
-            ` : ""}
+      </div></div>
+      <div class="x-wrap x-grid">
+        <main class="x-main">
+          <header class="x-head">
+            <h1>${escapeHTML(typo(cleanPaperTitle(paper.title)))}</h1>
+            <p>${metaBits.map((b) => `<span>${escapeHTML(b)}</span>`).join("")}</p>
+            ${!S.submitted && !paper.virtual && mins && !S.mock && !stats.answered ? `<div class="x-mode"><button type="button" class="btn" data-start-mock="1">${ICO.clock}按考试时间模拟（${mins} 分钟）</button><span>倒计时，交卷前不显示解析。直接往下做就是普通练习，随时能看解析。</span></div>` : ""}
           </header>
-
-          ${resultBannerHTML}
-
-          <nav class="exam-section-tabs" aria-label="大题导航">
-            ${tabsHTML}
-          </nav>
-
-          <div class="exam-sections-wrap">
-            ${renderedSectionsHTML || `
-              <div class="empty-state">
-                <div class="empty-icon"></div>
-                <h3>太棒了，当前视图下没有错题！</h3>
-                <p>全部客观题与填空题均已答对，点击下方可查看全卷讲义进一步巩固。</p>
-                <button type="button" class="btn btn-primary" id="examShowAllAfterEmptyBtn">查看全部题目与讲义</button>
-              </div>
-            `}
-          </div>
-
-          <div class="exam-footer-actions">
-            ${!engineState.submitted
-              ? `<button type="button" class="btn btn-primary" data-exam-submit="1">✓ 提交全卷并自动批改</button>`
-              : `<button type="button" class="btn btn-outline" data-exam-retry="1">清空重做本卷</button>`}
-            <button type="button" class="btn btn-outline" data-open-export="1">导出印刷级 Word · PDF</button>
-          </div>
-        </div>
-
-        <!-- 桌面端固定右侧答题卡面板 -->
-        <aside class="exam-sheet-sidebar" aria-label="实时答题卡">
-          <div class="sheet-sidebar-header">
-            <span>实时答题卡</span>
-            <button type="button" class="sheet-collapse-btn" data-toggle-sheet-rail="1" title="收起右侧答题卡，获得更宽阔的刷题视野">收起 ⇥</button>
-          </div>
-          ${sheetInnerHTML}
-        </aside>
+          ${S.submitted ? renderReport(paper, stats) : ""}
+          <nav class="x-tabs" aria-label="题型">${tabs}</nav>
+          <div class="exam-sections-wrap">${secHTML || '<div class="empty"><h3>这里没有错题</h3><button type="button" class="btn btn-primary" data-wrong-only="1">查看全卷</button></div>'}</div>
+          <footer class="x-end">${S.submitted ? '<button type="button" class="btn" data-scroll-top="1">回到成绩报告</button>' : `<button type="button" class="btn btn-primary btn-lg" data-exam-submit="1">交卷批改</button>`}</footer>
+        </main>
+        <aside class="x-side-sheet" aria-label="答题卡"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-toggle-sheet-rail="1" aria-label="收起答题卡">${ICO.x}</button></div><div data-sheet>${sheet}</div></aside>
+        <button type="button" class="x-sheet-open btn" data-toggle-sheet-rail="1">${ICO.sheet}答题卡</button>
       </div>
-
-      <!-- 手机端底部单手快捷悬浮工具栏 -->
-      <div class="mobile-exam-dock">
-        <button type="button" class="dock-btn" data-open-sheet="1">
-          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>答题卡</span>
-        </button>
-        <button type="button" class="dock-btn ${engineState.showAllHandouts ? "active" : ""}" data-toggle-all-ana="1">
-          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span><span>${engineState.showAllHandouts ? "收起解析" : "全卷解析"}</span>
-        </button>
-        <button type="button" class="dock-btn" data-open-export="1">
-          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span><span>导出Word</span>
-        </button>
-        ${!engineState.submitted
-          ? `<button type="button" class="dock-btn dock-primary" data-exam-submit="1"><span class="dock-ico">✓</span><span>交卷批改</span></button>`
-          : `<button type="button" class="dock-btn dock-primary" data-exam-retry="1"><span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><span>重新刷题</span></button>`}
+      <div class="x-dock">
+        <button type="button" data-open-sheet="sheet">${ICO.sheet}<span data-dock-prog>${stats.answered}/${stats.total}</span></button>
+        ${S.mock && !S.submitted ? "" : `<button type="button" class="${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${ICO.book}<span>${S.showAllHandouts ? "收起解析" : "全部解析"}</span></button>`}
+        <button type="button" data-open-sheet="disp">${ICO.text}<span>显示</span></button>
+        ${S.submitted ? '<button type="button" class="pri" data-exam-retry="1">重做</button>' : '<button type="button" class="pri" data-exam-submit="1">交卷批改</button>'}
       </div>
-
-      <!-- 手机端底部滑出式答题卡抽屉 -->
-      <div class="mobile-sheet-backdrop ${engineState.mobileSheetOpen ? "" : "hidden"}" id="mobileSheetBackdrop">
-        <div class="mobile-sheet-drawer">
-          <div class="mobile-sheet-head">
-            <h3>答题卡与护眼设置</h3>
-            <button type="button" class="modal-close" data-close-sheet="1" aria-label="关闭">&times;</button>
-          </div>
-          <div class="mobile-sheet-body">
-            ${sheetInnerHTML}
-          </div>
-        </div>
-      </div>
-    `;
-
+      <div class="x-drawer" data-drawer="sheet" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div><div data-sheet>${sheet}</div></div></div>
+      <div class="x-drawer" data-drawer="disp" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>显示与下载</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div>${disp}</div></div>`;
     bindExamWorkspaceEvents(root);
-    if (engineState.zoomSpotlight) applyZoomSpotlight();
-    root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
-    if (engineState.readAll) updateReadAllUI();
+    if (S.readAll) updateReadAllUI();
   }
 
-  // ==================== 跳转与事件绑定 ====================
-  function jumpToQuestion(secId, key) {
-    engineState.mobileSheetOpen = false;
-    if (engineState.activeSectionId !== "all" && engineState.activeSectionId !== secId) {
-      engineState.activeSectionId = secId;
-      renderExamWorkspace();
-    } else {
-      const bd = document.getElementById("mobileSheetBackdrop");
-      if (bd) bd.classList.add("hidden");
+  // ==================== 局部更新：点哪题只更新哪题，不重画整页 ====================
+  const findQ = (key) => {
+    for (let i = 0; i < engineState.paper.sections.length; i++) {
+      const sec = engineState.paper.sections[i];
+      const q = (sec.questions || []).find((x) => qKey(sec.id, x.num) === key);
+      if (q) return { sec, i, q };
     }
-    setTimeout(() => {
-      const card = document.getElementById(`qcard_${key}`) || document.getElementById(`sec_${secId}`);
-      if (card) {
-        card.scrollIntoView({ behavior: "smooth", block: "center" });
-        card.classList.add("q-highlight-flash");
-        setTimeout(() => card.classList.remove("q-highlight-flash"), 900);
-        const input = card.querySelector("input");
-        if (input) input.focus({ preventScroll: true });
-      }
-    }, 40);
+    return null;
+  };
+  // 更新时让用户正在看的那个元素保持在屏幕原来的位置
+  function keepPlace(el, fn) {
+    const host = el && (el.id ? el : el.closest("[id]"));
+    const id = host && host.id !== "examWorkspace" ? host.id : "";
+    const top = id ? host.getBoundingClientRect().top : 0;
+    fn();
+    const now = id && document.getElementById(id);
+    if (now) { const d = now.getBoundingClientRect().top - top; if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "instant" }); }
+  }
+  function firstVisibleCard() {
+    return [...document.querySelectorAll("#examWorkspace .x-q")].find((c) => { const r = c.getBoundingClientRect(); return r.bottom > 120 && r.top < window.innerHeight; }) || null;
+  }
+  function patchChrome() {
+    const root = document.getElementById("examWorkspace"), paper = engineState.paper;
+    const stats = computePaperStats(paper, engineState.answers);
+    const html = renderAnswerSheetInnerHTML(paper, stats);
+    root.querySelectorAll("[data-sheet]").forEach((n) => { const g = n.querySelector(".x-sheet-g"), y = g ? g.scrollTop : 0; n.innerHTML = html; const g2 = n.querySelector(".x-sheet-g"); if (g2) g2.scrollTop = y; });
+    root.querySelectorAll("[data-sec-prog]").forEach((n) => { const sec = paper.sections.find((s) => s.id === n.dataset.secProg); if (sec) n.textContent = secProgress(sec); });
+    root.querySelectorAll(".exam-sticky-prog").forEach((n) => { n.textContent = progressText(stats); });
+    root.querySelectorAll("[data-dock-prog]").forEach((n) => { n.textContent = `${stats.answered}/${stats.total}`; });
+  }
+  function patchQuestion(key, opt) {
+    const hit = findQ(key), node = document.getElementById(`qcard_${key}`);
+    if (!hit || !node) { renderExamWorkspace(); return; }
+    const focusIn = node.contains(document.activeElement) ? document.activeElement : null;
+    const val = focusIn && (focusIn.dataset.chooseVal || focusIn.dataset.selfV), act = focusIn && Object.keys(focusIn.dataset)[0];
+    keepPlace(node, () => {
+      node.outerHTML = renderQuestionCardHTML(hit.sec, hit.i, hit.q);
+      if (!opt || opt.passage !== false) patchPassage(hit.sec, hit.i);
+    });
+    if (act) { const n = document.getElementById(`qcard_${key}`); const attr = act.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase()); const f = n && [...n.querySelectorAll(`[data-${attr}]`)].find((b) => !val || b.dataset.chooseVal === val || b.dataset.selfV === val); if (f) f.focus({ preventScroll: true }); }
+    patchChrome();
+  }
+  function patchPassage(sec, i) {
+    const root = document.getElementById("examWorkspace");
+    const box = root.querySelector(`[data-passage="${CSS.escape(sec.id)}"]`);
+    if (box) { const html = renderPassageHTML(sec, i); if (box._h !== html) { box.innerHTML = html; box._h = html; } }
+    const bank = root.querySelector(`[data-bank="${CSS.escape(sec.id)}"]`);
+    if (bank) bank.outerHTML = renderOptionBank(sec);
+  }
+  function patchSection(secId, anchor) {
+    const i = engineState.paper.sections.findIndex((s) => s.id === secId), node = document.getElementById(`sec_${secId}`);
+    if (i < 0 || !node) { renderExamWorkspace(); return; }
+    keepPlace(anchor || node, () => { node.outerHTML = renderSectionCardHTML(engineState.paper.sections[i], i); });
+    patchChrome();
   }
 
-  function submitFullPaper() {
+  // ==================== 跳转与操作 ====================
+  function scrollToEl(el, flash) {
+    if (!el) return;
+    const bar = document.querySelector("#examWorkspace .x-bar");
+    const off = (bar ? bar.offsetHeight : 56) + 14;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - off), behavior: "smooth" });
+    if (flash) { el.classList.remove("q-highlight-flash"); void el.offsetWidth; el.classList.add("q-highlight-flash"); setTimeout(() => el.classList.remove("q-highlight-flash"), 1400); }
+  }
+  function closeOverlays() {
+    document.querySelectorAll("#examWorkspace .x-drawer").forEach((d) => { d.hidden = true; });
+    document.querySelectorAll("#examWorkspace .x-pop").forEach((d) => { d.hidden = true; });
+    document.querySelectorAll("#examWorkspace [data-pop]").forEach((d) => d.setAttribute("aria-expanded", "false"));
+    document.body.classList.remove("no-scroll");
+  }
+  function jumpToQuestion(secId, key) {
+    closeOverlays();
+    let need = engineState.activeSectionId !== "all" && engineState.activeSectionId !== secId;
+    if (need) engineState.activeSectionId = secId;
+    if (engineState.wrongOnly && key && !document.getElementById(`qcard_${key}`)) { engineState.wrongOnly = false; need = true; }
+    if (need) renderExamWorkspace();
+    requestAnimationFrame(() => {
+      const card = (key && document.getElementById(`qcard_${key}`)) || document.getElementById(`sec_${secId}`);
+      scrollToEl(card, Boolean(key));
+      const input = key && card && window.matchMedia("(pointer:fine)").matches && card.querySelector("input:not([disabled])");
+      if (input) input.focus({ preventScroll: true });
+    });
+  }
+
+  async function submitFullPaper(auto) {
+    const paper = engineState.paper;
+    const before = computePaperStats(paper, engineState.answers);
+    const left = before.total - before.answered;
+    if (!auto && left > 0) {
+      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即批改并显示解析。没有作答的题按未得分计算，但不会放进错题本。", ok: "交卷批改", cancel: "继续作答" });
+      if (!ok) return;
+    }
     engineState.submitted = true;
-    engineState.showAllHandouts = true;
-    engineState.mobileSheetOpen = false;
+    engineState.mock = null;
+    engineState.showAllHandouts = false;
+    engineState.closedKeys.clear();
+    engineState.openQuestionKeys.clear();
+    engineState.activeSectionId = "all";
     engineState.timerRunning = false;
     stopTimerHandle();
-    const wrongAdded = recordWrongQuestions(engineState.paper);
+    stopSpeech();
+    recordWrongQuestions(paper);
     savePaperProgress();
+    closeOverlays();
     renderExamWorkspace();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    const stats = computePaperStats(engineState.paper, engineState.answers);
-    if (stats.gradable === 0) {
-      getBridge().showToast(`已交卷并保存作答（${stats.answered}/${stats.total}）！本卷官方答案待补录，补录后可直接核对批改`);
-      return;
-    }
-    const extra = wrongAdded > 0 ? `，${wrongAdded} 道错题已自动加入错题本` : "，全对太棒了";
-    const pendingNote = stats.pending > 0 ? `（另有 ${stats.pending} 题官方答案待补录，暂不计分）` : "";
-    getBridge().showToast(`批改完成！正确率 ${stats.accuracy}%（${stats.correct}/${stats.gradable}）${extra}${pendingNote}`);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (auto) UI.toast("考试时间到，已自动交卷");
   }
 
-  function retryFullPaper() {
+  async function retryFullPaper() {
+    const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
+    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "已填的答案和用时会清空，作文草稿和错题本会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
     stopSpeech();
-    engineState.answers = {};
-    engineState.submitted = false;
-    engineState.wrongOnly = false;
-    engineState.checkedSections.clear();
-    engineState.openQuestionKeys.clear();
-    engineState.transMode = {};
-    engineState.mobileSheetOpen = false;
-    engineState.elapsedSec = 0;
+    Object.assign(engineState, { answers: {}, selfMarks: {}, submitted: false, wrongOnly: false, mock: null, showAllHandouts: false, transMode: {}, elapsedSec: 0, activeSectionId: "all" });
+    [engineState.checkedSections, engineState.openQuestionKeys, engineState.closedKeys, engineState.flags].forEach((x) => x.clear());
     savePaperProgress();
     renderExamWorkspace();
     startTimer();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    getBridge().showToast("已清空作答记录并重新开始计时");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function startMock() {
+    engineState.mock = { min: paperMinutes(engineState.paper) };
+    engineState.elapsedSec = 0;
+    engineState.showAllHandouts = false;
+    engineState.openQuestionKeys.clear();
+    engineState.transMode = {};
+    savePaperProgress();
+    renderExamWorkspace();
+    startTimer();
+    UI.toast(`模拟考试开始，共 ${engineState.mock.min} 分钟，时间到会自动交卷`);
+  }
+
+  function afterAnswer(key) {
+    savePaperProgress();
+    patchQuestion(key);
   }
 
   function bindExamWorkspaceEvents(root) {
-    const backBtn = root.querySelector("#examBackBtn");
-    if (backBtn) backBtn.addEventListener("click", closePaper);
-
-    const topFav = root.querySelector("#examTopFavBtn");
-    if (topFav) {
-      topFav.addEventListener("click", () => {
-        getBridge().toggleFavPaper(engineState.paper.id);
-        renderExamWorkspace();
-      });
-    }
-
-    const wrongOnlyBtn = root.querySelector("#examWrongOnlyBtn");
-    if (wrongOnlyBtn) {
-      wrongOnlyBtn.addEventListener("click", () => {
-        engineState.wrongOnly = !engineState.wrongOnly;
-        renderExamWorkspace();
-      });
-    }
-
-    const dlWrongBtn = root.querySelector("#examDlWrongBtn");
-    if (dlWrongBtn) {
-      dlWrongBtn.addEventListener("click", () => downloadPaperWord(engineState.paper, "wrong"));
-    }
-
-    const bannerFullBtn = root.querySelector("#examBannerDownloadFullBtn");
-    if (bannerFullBtn) {
-      bannerFullBtn.addEventListener("click", () => downloadPaperWord(engineState.paper, "full"));
-    }
-
-    const retryBtn = root.querySelector("#examRetryBtn");
-    if (retryBtn) retryBtn.addEventListener("click", retryFullPaper);
-
-    const showAllEmpty = root.querySelector("#examShowAllAfterEmptyBtn");
-    if (showAllEmpty) {
-      showAllEmpty.addEventListener("click", () => {
-        engineState.wrongOnly = false;
-        renderExamWorkspace();
-      });
-    }
-
+    const set = engineState;
+    const actions = {
+      startMock: () => startMock(),
+      examSubmit: () => submitFullPaper(),
+      examRetry: () => retryFullPaper(),
+      scrollTop: () => window.scrollTo({ top: 0, behavior: "smooth" }),
+      wrongOnly: () => { set.wrongOnly = !set.wrongOnly; renderExamWorkspace(); scrollToEl(root.querySelector(".x-tabs")); },
+      dlWrong: () => downloadPaperWord(set.paper, "wrong"),
+      drill: (v) => window.QCPractice && window.QCPractice.start({ subject: set.paper.subject, grade: set.paper.grade, topic: v.startsWith("阅读 · ") ? "阅读理解" : v, exclude: set.paper.id }),
+      gotoSrc: (v) => { const [p, s, q] = v.split("::"); openPaper(p, s, q); },
+      favPaper: () => { getBridge().toggleFavPaper(set.paper.id); const y = window.scrollY; renderExamWorkspace(); window.scrollTo({ top: y, behavior: "instant" }); },
+      openExport: () => { closeOverlays(); openExportModal(set.paper.id); },
+      closeSheet: () => closeOverlays(),
+      openSheet: (v) => { root.querySelector(`[data-drawer="${v}"]`).hidden = false; document.body.classList.add("no-scroll"); },
+      pop: (v, b) => { const box = root.querySelector(`[data-pop-box="${v}"]`), open = box.hidden; closeOverlays(); box.hidden = !open; b.setAttribute("aria-expanded", String(open)); },
+      toggleAllAna: () => { set.showAllHandouts = !set.showAllHandouts; set.closedKeys.clear(); if (!set.showAllHandouts) set.openQuestionKeys.clear(); keepPlace(firstVisibleCard(), renderExamWorkspace); },
+      timerToggle: () => toggleTimer(),
+      toggleSheetRail: () => { set.prefs.sheetCollapsed = !set.prefs.sheetCollapsed; savePrefs(); keepPlace(firstVisibleCard(), () => applyRootPrefs(root, set.paper)); },
+      prefSplit: (v) => { set.prefs.splitView = v === "1"; savePrefs(); keepPlace(firstVisibleCard(), renderExamWorkspace); },
+      prefTheme: (v) => { set.prefs.theme = v; savePrefs(); syncDisplay(); },
+      prefFamily: (v) => { const k = set.paper.subject === "语文" ? "cnFontFamily" : set.paper.subject === "英语" ? "enFontFamily" : "fontFamily"; set.prefs[k] = v; savePrefs(); syncDisplay(); },
+      prefFont: (v) => setSize((Number(set.prefs.fontSize) || 17) + Number(v)),
+      checkSec: (v, b) => {
+        if (set.checkedSections.has(v)) set.checkedSections.delete(v);
+        else {
+          const sec = set.paper.sections.find((s) => s.id === v), qs = sec.questions || [];
+          const done = qs.filter((q) => String(set.answers[qKey(v, q.num)] || "").trim() || set.selfMarks[qKey(v, q.num)]).length;
+          if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
+          set.checkedSections.add(v);
+          const n = recordWrongQuestions(set.paper, v);
+          UI.toast(n ? `已核对，${n} 道错题收进错题本` : "已核对");
+        }
+        savePaperProgress();
+        patchSection(v);
+      },
+      sheetJump: (v) => { const [s, k] = v.split("::"); jumpToQuestion(s, k); },
+      sheetSec: (v) => jumpToQuestion(v, ""),
+      secTab: (v) => { closeOverlays(); set.activeSectionId = v; renderExamWorkspace(); const t = root.querySelector(".x-tabs"); const on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - 40; if (window.scrollY > t.offsetTop - 60) scrollToEl(t); },
+      flagQ: (v) => { set.flags.has(v) ? set.flags.delete(v) : set.flags.add(v); savePaperProgress(); patchQuestion(v, { passage: false }); },
+      toggleMultiQ: (v, b) => { const cur = new Set(parseMultiLetters(set.answers[v])), l = b.dataset.chooseVal; cur.has(l) ? cur.delete(l) : cur.add(l); set.answers[v] = [...cur].sort().join(""); afterAnswer(v); },
+      chooseQ: (v, b) => { const l = b.dataset.chooseVal; set.answers[v] = set.answers[v] === l ? "" : l; afterAnswer(v); },
+      self: (v, b) => {
+        set.selfMarks[v] = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
+        const hit = findQ(v); set.openQuestionKeys.add(v); set.closedKeys.delete(v);
+        if (set.selfMarks[v] && set.selfMarks[v] !== "right") recordWrongQuestions(set.paper, hit.sec.id, hit.q.num);
+        afterAnswer(v);
+        const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
+      },
+      toggleQAna: (v) => { const hit = findQ(v); if (!hit) return; const open = isAnaOpen(hit.sec, v, evaluateQuestion(hit.sec, hit.q, set.answers[v])); if (open) { set.closedKeys.add(v); set.openQuestionKeys.delete(v); } else { set.closedKeys.delete(v); set.openQuestionKeys.add(v); } patchQuestion(v); },
+      readAll: (v, b) => startReadAll(v, b),
+      toggleGram: () => { set.prefs.showGrammar = set.prefs.showGrammar === false; savePrefs(); root.classList.toggle("hide-gram", set.prefs.showGrammar === false); root.querySelectorAll("[data-toggle-gram]").forEach((b) => { b.classList.toggle("on", set.prefs.showGrammar !== false); }); },
+      gramJump: (v) => { const [sid, si] = v.split("|"); const el = [...root.querySelectorAll(".tr-sent[data-tr-i]")].find((x) => x.dataset.trSec === sid && x.dataset.trI === si); if (el) { el.scrollIntoView({ block: "center", behavior: "smooth" }); el.classList.remove("vb-flash"); void el.offsetWidth; el.classList.add("vb-flash"); } },
+      toggleTrans: (v) => { const i = set.paper.sections.findIndex((x) => x.id === v), sec = set.paper.sections[i]; if (!sec) return; set.transMode[v] = isTranslationOn(sec) ? "off" : "on"; sec.type === "writing" ? patchSection(v) : patchPassage(sec, i); },
+      jumpQ: (v) => jumpToQuestion(v.slice(0, v.lastIndexOf("__")), v),
+      toggleHandout: (v) => { const sec = set.paper.sections.find((x) => x.id === v); const revealed = sec.type === "writing" || set.showAllHandouts || isSectionGraded(v); const s = revealed ? set.collapsedHandouts : set.peekedHandouts; s.has(v) ? s.delete(v) : s.add(v); patchSection(v); },
+      toggleEssay: (v) => { set.openEssaySections.has(v) ? set.openEssaySections.delete(v) : set.openEssaySections.add(v); patchSection(v); },
+      speakPassage: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.passage) toggleSpeakText(b.dataset.speakKey, s.passage, b); },
+      speakEssay: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.modelEssay) toggleSpeakText(b.dataset.speakKey, s.modelEssay, b); },
+      zoomSol: (v, b) => openZoomModal("", b.dataset.zoomTitle, b, b.innerHTML),
+      zoomSvg: (v, b) => openZoomModal(v, b.dataset.zoomTitle, b)
+    };
+    // data-xxx 属性名 → 动作；按最内层元素优先
+    const names = Object.keys(actions), sel = names.map((n) => `[data-${n.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase())}]`).join(",");
     root.onclick = (e) => {
-      if (e.target && e.target.id === "mobileSheetBackdrop") {
-        engineState.mobileSheetOpen = false;
-        e.target.classList.add("hidden");
-        return;
-      }
-
-      const closeSheet = e.target.closest("[data-close-sheet]");
-      if (closeSheet) {
-        engineState.mobileSheetOpen = false;
-        const bd = document.getElementById("mobileSheetBackdrop");
-        if (bd) bd.classList.add("hidden");
-        return;
-      }
-
-      const openSheet = e.target.closest("[data-open-sheet]");
-      if (openSheet) {
-        engineState.mobileSheetOpen = true;
-        const bd = document.getElementById("mobileSheetBackdrop");
-        if (bd) bd.classList.remove("hidden");
-        return;
-      }
-
-      const openExport = e.target.closest("[data-open-export]");
-      if (openExport) {
-        engineState.mobileSheetOpen = false;
-        const bd = document.getElementById("mobileSheetBackdrop");
-        if (bd) bd.classList.add("hidden");
-        openExportModal(engineState.paper.id);
-        return;
-      }
-
-      const submitBtn = e.target.closest("[data-exam-submit]");
-      if (submitBtn) {
-        submitFullPaper();
-        return;
-      }
-
-      const retryTrigger = e.target.closest("[data-exam-retry]");
-      if (retryTrigger) {
-        retryFullPaper();
-        return;
-      }
-
-      const toggleAllAna = e.target.closest("[data-toggle-all-ana]");
-      if (toggleAllAna) {
-        engineState.showAllHandouts = !engineState.showAllHandouts;
-        renderExamWorkspace();
-        return;
-      }
-
-      const zoomSol = e.target.closest("[data-zoom-sol]");
-      if (zoomSol) {
-        openZoomModal("", zoomSol.dataset.zoomTitle, zoomSol, zoomSol.innerHTML);
-        return;
-      }
-
-      const zoomEl = e.target.closest("[data-zoom-svg]");
-      if (zoomEl) {
-        openZoomModal(zoomEl.dataset.zoomSvg, zoomEl.dataset.zoomTitle, zoomEl);
-        return;
-      }
-
-      const loginBtn = e.target.closest("[data-exam-login]");
-      if (loginBtn) {
-        getBridge().openAuthModal();
-        return;
-      }
-
-      const timerToggle = e.target.closest("[data-timer-toggle]");
-      if (timerToggle) {
-        toggleTimer();
-        return;
-      }
-
-      const timerReset = e.target.closest("[data-timer-reset]");
-      if (timerReset) {
-        resetTimer();
-        return;
-      }
-
-      const prefSplit = e.target.closest("[data-pref-split]");
-      if (prefSplit) {
-        engineState.prefs.splitView = !engineState.prefs.splitView;
-        savePrefs();
-        renderExamWorkspace();
-        return;
-      }
-
-      const prefTheme = e.target.closest("[data-pref-theme]");
-      if (prefTheme) {
-        const targetTheme = prefTheme.dataset.prefTheme;
-        engineState.prefs.theme = engineState.prefs.theme === targetTheme ? "light" : targetTheme;
-        savePrefs();
-        renderExamWorkspace();
-        return;
-      }
-
-      const prefFamily = e.target.closest("[data-pref-family]");
-      if (prefFamily) {
-        const fam = prefFamily.dataset.prefFamily || "sans";
-        if (engineState.paper && engineState.paper.subject === "语文") {
-          engineState.prefs.cnFontFamily = fam;
-        } else {
-          engineState.prefs.fontFamily = fam;
-        }
-        savePrefs();
-        root.dataset.font = fam;
-        root.querySelectorAll("[data-pref-family]").forEach((b) => {
-          b.classList.toggle("active", b.dataset.prefFamily === fam);
-        });
-        const names = {
-          exam: "1:1 语文原卷体（题干宋体 + 选文楷体 + 标题黑体）",
-          sans: "清朗黑体",
-          serif: "书香宋体（真题印刷感）",
-          kai: "温润楷体（护眼教辅感）"
-        };
-        getBridge().showToast(`已切换至「${names[fam] || fam}」排版`);
-        return;
-      }
-
-      const prefFontReset = e.target.closest("[data-pref-font-reset]");
-      if (prefFontReset) {
-        engineState.prefs.fontSize = 17;
-        savePrefs();
-        root.style.setProperty("--exam-font-size", "17px");
-        root.querySelectorAll("[data-font-size-val]").forEach((el) => { el.textContent = "17px"; });
-        getBridge().showToast("正文字号已还原为默认 17px");
-        return;
-      }
-
-      const prefFont = e.target.closest("[data-pref-font]");
-      if (prefFont) {
-        const delta = Number(prefFont.dataset.prefFont) || 0;
-        const cur = Number(engineState.prefs.fontSize) || 17;
-        const next = Math.min(24, Math.max(14, cur + delta));
-        engineState.prefs.fontSize = next;
-        savePrefs();
-        root.style.setProperty("--exam-font-size", `${next}px`);
-        root.querySelectorAll("[data-font-size-val]").forEach((el) => { el.textContent = `${next}px`; });
-        getBridge().showToast(`正文字号已调整为 ${next}px（支持 14–24px 自由缩放）`);
-        return;
-      }
-
-      const toggleSheetRail = e.target.closest("[data-toggle-sheet-rail]");
-      if (toggleSheetRail) {
-        engineState.prefs.sheetCollapsed = !engineState.prefs.sheetCollapsed;
-        savePrefs();
-        root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
-        root.querySelectorAll("[data-sheet-toggle-label]").forEach((el) => {
-          el.textContent = engineState.prefs.sheetCollapsed ? "⇤ 展开答题卡" : "收起答题卡 ⇥";
-        });
-        root.querySelectorAll("[data-toggle-sheet-rail]").forEach((btn) => {
-          if (btn.classList.contains("btn")) {
-            btn.classList.toggle("btn-sheet-expand", engineState.prefs.sheetCollapsed);
-          }
-        });
-        getBridge().showToast(engineState.prefs.sheetCollapsed ? "已收起答题卡，进入超宽沉浸刷题视野" : "已展开右侧实时答题卡");
-        return;
-      }
-
-      const checkSecBtn = e.target.closest("[data-check-sec]");
-      if (checkSecBtn) {
-        const secId = checkSecBtn.dataset.checkSec;
-        if (engineState.checkedSections.has(secId)) {
-          engineState.checkedSections.delete(secId);
-        } else {
-          engineState.checkedSections.add(secId);
-          const wrongAdded = recordWrongQuestions(engineState.paper, secId);
-          const secObj = (engineState.paper.sections || []).find((s) => s.id === secId);
-          const secQs = secObj && secObj.questions ? secObj.questions.filter((q) => q.mode !== "draw") : [];
-          const secPending = secQs.filter((q) => isAnswerPending(q)).length;
-          if (secQs.length > 0 && secPending === secQs.length) {
-            getBridge().showToast("本大题官方答案待补录，作答已保存，补录后可直接核对");
-          } else if (wrongAdded > 0) {
-            getBridge().showToast(`本大题核对完成，${wrongAdded} 道错题已自动收录至错题本`);
-          } else {
-            getBridge().showToast(secPending > 0 ? `本大题已核对题目全部答对（${secPending} 题答案待补录）` : "太棒了！本大题全部答对！");
-          }
-        }
-        savePaperProgress();
-        renderExamWorkspace();
-        return;
-      }
-
-      const sheetJump = e.target.closest("[data-sheet-jump]");
-      if (sheetJump) {
-        const [secId, key] = sheetJump.dataset.sheetJump.split("::");
-        jumpToQuestion(secId, key);
-        return;
-      }
-
-      const sheetSec = e.target.closest("[data-sheet-sec]");
-      if (sheetSec) {
-        const secId = sheetSec.dataset.sheetSec;
-        jumpToQuestion(secId, "");
-        return;
-      }
-
-      const secTab = e.target.closest("[data-sec-tab]");
-      if (secTab) {
-        engineState.activeSectionId = secTab.dataset.secTab;
-        renderExamWorkspace();
-        return;
-      }
-
-      const flagBtn = e.target.closest("[data-flag-q]");
-      if (flagBtn) {
-        const key = flagBtn.dataset.flagQ;
-        if (engineState.flags.has(key)) engineState.flags.delete(key);
-        else engineState.flags.add(key);
-        savePaperProgress();
-        renderExamWorkspace();
-        return;
-      }
-
-      const multiBtn = e.target.closest("[data-toggle-multi-q]");
-      if (multiBtn) {
-        const key = multiBtn.dataset.toggleMultiQ;
-        const letter = multiBtn.dataset.chooseVal;
-        const cur = new Set(parseMultiLetters(engineState.answers[key]));
-        if (cur.has(letter)) cur.delete(letter);
-        else cur.add(letter);
-        engineState.answers[key] = Array.from(cur).sort().join("");
-        savePaperProgress();
-        renderExamWorkspace();
-        return;
-      }
-
-      const chooseBtn = e.target.closest("[data-choose-q]");
-      if (chooseBtn) {
-        const key = chooseBtn.dataset.chooseQ;
-        const val = chooseBtn.dataset.chooseVal;
-        engineState.answers[key] = val;
-        savePaperProgress();
-        renderExamWorkspace();
-        return;
-      }
-
-      const readAllBtn = e.target.closest("[data-read-all]");
-      if (readAllBtn) {
-        startReadAll(readAllBtn.dataset.readAll, readAllBtn);
-        return;
-      }
-
-      const gramToggle = e.target.closest("[data-toggle-gram]");
-      if (gramToggle) {
-        engineState.prefs.showGrammar = engineState.prefs.showGrammar === false;
-        savePrefs();
-        renderExamWorkspace();
-        return;
-      }
-
-      const gramJump = e.target.closest("[data-gram-jump]");
-      if (gramJump) {
-        const [sid, si] = String(gramJump.dataset.gramJump).split("|");
-        const el = [...root.querySelectorAll(".tr-sent[data-tr-i]")].find((x) => x.dataset.trSec === sid && x.dataset.trI === si);
-        if (el) {
-          el.scrollIntoView({ block: "center", behavior: "smooth" });
-          el.classList.remove("vb-flash"); void el.offsetWidth; el.classList.add("vb-flash");
-        }
-        return;
-      }
-
-      const transBtn = e.target.closest("[data-toggle-trans]");
-      if (transBtn) {
-        const secId = transBtn.dataset.toggleTrans;
-        const sec = (engineState.paper && engineState.paper.sections || []).find((x) => x.id === secId);
-        if (sec) {
-          engineState.transMode[secId] = isTranslationOn(sec) ? "off" : "on";
-          renderExamWorkspace();
-        }
-        return;
-      }
-
-      const toggleQBtn = e.target.closest("[data-toggle-q-ana]");
-      if (toggleQBtn) {
-        const key = toggleQBtn.dataset.toggleQAna;
-        if (engineState.openQuestionKeys.has(key)) engineState.openQuestionKeys.delete(key);
-        else engineState.openQuestionKeys.add(key);
-        renderExamWorkspace();
-        return;
-      }
-
-      const jumpBlank = e.target.closest("[data-jump-q]");
-      if (jumpBlank) {
-        const key = jumpBlank.dataset.jumpQ;
-        const secId = key.split("__")[0];
-        jumpToQuestion(secId, key);
-        return;
-      }
-
-      const handoutHeader = e.target.closest("[data-toggle-handout]");
-      if (handoutHeader) {
-        const secId = handoutHeader.dataset.toggleHandout;
-        const hSec = ((engineState.paper && engineState.paper.sections) || []).find((x) => x && x.id === secId);
-        const hSet = hSec && !isHandoutRevealed(hSec) ? engineState.peekedHandouts : engineState.collapsedHandouts;
-        if (hSet.has(secId)) hSet.delete(secId);
-        else hSet.add(secId);
-        renderExamWorkspace();
-        return;
-      }
-
-      const toggleEssayBtn = e.target.closest("[data-toggle-essay]");
-      if (toggleEssayBtn) {
-        const secId = toggleEssayBtn.dataset.toggleEssay;
-        if (engineState.openEssaySections.has(secId)) engineState.openEssaySections.delete(secId);
-        else engineState.openEssaySections.add(secId);
-        renderExamWorkspace();
-        return;
-      }
-
-      const speakPassageBtn = e.target.closest("[data-speak-passage]");
-      if (speakPassageBtn) {
-        const secId = speakPassageBtn.dataset.speakPassage;
-        const sec = engineState.paper.sections.find((s) => s.id === secId);
-        if (sec && sec.passage) {
-          toggleSpeakText(speakPassageBtn.dataset.speakKey, sec.passage, speakPassageBtn);
-        }
-        return;
-      }
-
-      const speakEssayBtn = e.target.closest("[data-speak-essay]");
-      if (speakEssayBtn) {
-        const secId = speakEssayBtn.dataset.speakEssay;
-        const sec = engineState.paper.sections.find((s) => s.id === secId);
-        if (sec && sec.modelEssay) {
-          toggleSpeakText(speakEssayBtn.dataset.speakKey, sec.modelEssay, speakEssayBtn);
-        }
-      }
+      if (e.target.id === "examBackBtn" || e.target.closest("#examBackBtn")) { getBridge().leaveExam ? getBridge().leaveExam() : closePaper(); return; }
+      if (e.target.classList.contains("x-drawer")) { closeOverlays(); return; }
+      const b = e.target.closest(sel);
+      if (!b || !root.contains(b)) { if (!e.target.closest(".x-pop")) root.querySelectorAll(".x-pop:not([hidden])").forEach(() => closeOverlays()); return; }
+      const n = names.find((x) => x in b.dataset);
+      if (b.disabled) return;
+      if (n !== "pop" && !b.closest(".x-pop") && root.querySelector(".x-pop:not([hidden])")) closeOverlays();
+      actions[n](b.dataset[n], b);
     };
-
+    const setSize = (n) => { set.prefs.fontSize = Math.min(22, Math.max(15, n)); savePrefs(); keepPlace(firstVisibleCard(), () => { root.style.setProperty("--fs", `${set.prefs.fontSize}px`); }); root.querySelectorAll("[data-pref-range]").forEach((r) => { r.value = set.prefs.fontSize; }); };
+    const syncDisplay = () => {
+      applyRootPrefs(root, set.paper);
+      root.querySelectorAll("[data-pref-theme]").forEach((b) => b.classList.toggle("on", b.dataset.prefTheme === (set.prefs.theme || "light")));
+      root.querySelectorAll("[data-pref-family]").forEach((b) => b.classList.toggle("on", b.dataset.prefFamily === currentFont(set.paper)));
+    };
     root.oninput = (e) => {
-      const fillInput = e.target.closest("[data-fill-q]");
-      if (fillInput) {
-        const key = fillInput.dataset.fillQ;
-        engineState.answers[key] = fillInput.value;
-        savePaperProgress();
-        const val = fillInput.value.trim();
-        const blankBtn = root.querySelector(`[data-jump-q="${CSS.escape(key)}"]`);
-        if (blankBtn) {
-          const num = key.split("__")[1];
-          blankBtn.classList.toggle("filled", Boolean(val));
-          blankBtn.innerHTML = val
-            ? `<span class="blank-num">${escapeHTML(num)}</span><span class="blank-val">${escapeHTML(val)}</span>`
-            : `<span class="blank-num">${escapeHTML(num)}</span><span class="blank-placeholder">______</span>`;
-        }
-        // 同步答题卡按钮与顶部计数，无需整页重绘
-        const stats = computePaperStats(engineState.paper, engineState.answers);
-        root.querySelectorAll(`[data-sheet-jump$="::${CSS.escape(key)}"]`).forEach((b) => {
-          b.classList.toggle("is-answered", Boolean(val));
-        });
-        const progEl = root.querySelector(".exam-sticky-prog");
-        if (progEl && !engineState.submitted) {
-          progEl.innerHTML = `已答 ${stats.answered}/${stats.total} 题 · <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>`;
-        }
+      const range = e.target.closest("[data-pref-range]");
+      if (range) { setSize(Number(range.value)); return; }
+      const fill = e.target.closest("[data-fill-q]");
+      if (fill) {
+        const key = fill.dataset.fillQ;
+        set.answers[key] = fill.value;
+        const val = fill.value.trim();
+        const blank = root.querySelector(`[data-jump-q="${CSS.escape(key)}"]`);
+        if (blank) { blank.classList.toggle("filled", Boolean(val)); const v = blank.querySelector(".blank-val"); if (v) v.textContent = val; }
+        clearTimeout(set._saveT);
+        set._saveT = setTimeout(() => { if (set.paper) { savePaperProgress(); patchChrome(); } }, 350);
         return;
       }
-
-      const essayArea = e.target.closest("[data-essay-sec]");
-      if (essayArea) {
-        const secId = essayArea.dataset.essaySec;
-        engineState.essays[secId] = essayArea.value;
-        savePaperProgress();
-        const wcEl = document.getElementById(`wc_${secId}`);
-        if (wcEl) {
-          const isCn = engineState.paper && engineState.paper.subject === "语文";
-          wcEl.innerHTML = isCn
-            ? `当前字数：<strong>${essayArea.value.replace(/\s+/g, "").length}</strong> 字`
-            : `当前英文词数：<strong>${countEnglishWords(essayArea.value)}</strong> 词`;
-        }
+      const essay = e.target.closest("[data-essay-sec]");
+      if (essay) {
+        const id = essay.dataset.essaySec;
+        set.essays[id] = essay.value;
+        const wc = document.getElementById(`wc_${id}`);
+        if (wc) wc.textContent = essayCount(essay.value);
+        clearTimeout(set._saveT);
+        set._saveT = setTimeout(() => { if (set.paper) savePaperProgress(); }, 350);
       }
     };
-
-    // 填空题按 Enter 自动跳到下一道填空题
     root.onkeydown = (e) => {
-      if (e.key === "Enter" && e.target && e.target.matches("[data-fill-q]")) {
+      if (e.key === "Enter" && e.target.matches("input[data-fill-q]") && !e.isComposing) {
         e.preventDefault();
-        const inputs = Array.from(root.querySelectorAll("[data-fill-q]"));
-        const idx = inputs.indexOf(e.target);
-        if (idx >= 0 && idx + 1 < inputs.length) {
-          inputs[idx + 1].focus();
-          inputs[idx + 1].scrollIntoView({ behavior: "smooth", block: "center" });
-        }
+        const all = [...root.querySelectorAll("input[data-fill-q]")], nx = all[all.indexOf(e.target) + 1];
+        if (nx) { nx.focus({ preventScroll: true }); nx.scrollIntoView({ behavior: "smooth", block: "center" }); } else e.target.blur();
       }
+      if (e.key === "Escape") closeOverlays();
     };
-
-    // 左文右题分栏自由拖拽调宽（32%–68% 实时 60fps 缩放，双击还原默认 52%）
     root.onpointerdown = (e) => {
       const handle = e.target.closest("[data-split-resizer]");
       if (!handle || e.button !== 0) return;
-      const grid = handle.closest(".exam-split-grid");
-      if (!grid) return;
-      e.preventDefault();
-      const rect = grid.getBoundingClientRect();
+      const grid = handle.closest(".exam-split-grid"), rect = grid.getBoundingClientRect();
       if (rect.width < 400) return;
-
-      handle.classList.add("is-dragging");
-      document.body.classList.add("is-split-resizing");
+      e.preventDefault();
+      handle.classList.add("is-dragging"); document.body.classList.add("is-split-resizing");
+      let ratio = Number(set.prefs.splitRatio) || 50;
       const tip = handle.querySelector(".split-resizer-tip");
-
-      let latestRatio = Number(engineState.prefs.splitRatio) || 52;
-      const updateFromX = (clientX) => {
-        const rawPct = ((clientX - rect.left) / rect.width) * 100;
-        const clamped = Math.round(Math.min(68, Math.max(32, rawPct)) * 10) / 10;
-        latestRatio = clamped;
-        root.style.setProperty("--exam-split-left", `${clamped}%`);
-        if (tip) tip.textContent = `${Math.round(clamped)}% · ${Math.round(100 - clamped)}%`;
-      };
-
-      updateFromX(e.clientX);
-      try { handle.setPointerCapture(e.pointerId); } catch {}
-
-      const onMove = (ev) => updateFromX(ev.clientX);
-      const onUp = () => {
-        handle.classList.remove("is-dragging");
-        document.body.classList.remove("is-split-resizing");
-        window.removeEventListener("pointermove", onMove);
-        window.removeEventListener("pointerup", onUp);
-        window.removeEventListener("pointercancel", onUp);
-        engineState.prefs.splitRatio = latestRatio;
-        savePrefs();
-      };
-      window.addEventListener("pointermove", onMove);
-      window.addEventListener("pointerup", onUp);
-      window.addEventListener("pointercancel", onUp);
+      const move = (x) => { ratio = Math.round(Math.min(66, Math.max(34, ((x - rect.left) / rect.width) * 100)) * 10) / 10; root.style.setProperty("--exam-split-left", `${ratio}%`); if (tip) tip.textContent = `${Math.round(ratio)}%`; };
+      const onMove = (ev) => move(ev.clientX);
+      const onUp = () => { handle.classList.remove("is-dragging"); document.body.classList.remove("is-split-resizing"); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerup", onUp); window.removeEventListener("pointercancel", onUp); set.prefs.splitRatio = ratio; savePrefs(); };
+      window.addEventListener("pointermove", onMove); window.addEventListener("pointerup", onUp); window.addEventListener("pointercancel", onUp);
     };
-
-    root.ondblclick = (e) => {
-      const handle = e.target.closest("[data-split-resizer]");
-      if (!handle) return;
-      engineState.prefs.splitRatio = 52;
-      savePrefs();
-      root.style.setProperty("--exam-split-left", "52%");
-      getBridge().showToast("已还原左文右题默认宽度（52% · 48%）");
-    };
+    root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.setProperty("--exam-split-left", "50%"); } };
   }
 
-  // ==================== 打开 / 关闭工作台 ====================
-  function openPaper(paperId, targetSecId, targetQNum) {
-    const papers = window.JINAN_PAPERS || [];
-    const paper = papers.find((p) => p.id === paperId);
-    if (!paper) return;
-
+  // ==================== 打开 / 关闭试卷 ====================
+  function enterPaper(paper, targetSecId, targetQNum, saved) {
     stopSpeech();
     stopTimerHandle();
-    const saved = loadPaperProgress(paperId);
-    engineState.paper = paper;
-    engineState.activeSectionId = targetSecId || "all";
-    engineState.answers = saved && saved.answers ? { ...saved.answers } : {};
-    engineState.essays = saved && saved.essays ? { ...saved.essays } : {};
-    engineState.flags = new Set(saved && Array.isArray(saved.flags) ? saved.flags : []);
-    engineState.checkedSections = new Set(saved && Array.isArray(saved.checkedSections) ? saved.checkedSections : []);
-    engineState.elapsedSec = saved && typeof saved.elapsedSec === "number" ? saved.elapsedSec : 0;
-    engineState.submitted = Boolean(saved && saved.submitted);
-    engineState.wrongOnly = false;
-    engineState.showAllHandouts = engineState.submitted;
-    engineState.openQuestionKeys = new Set();
-    engineState.transMode = {};
-    engineState.openEssaySections = new Set();
-    engineState.collapsedHandouts = new Set();
-    engineState.peekedHandouts = new Set();
-    engineState.mobileSheetOpen = false;
-
+    const S = engineState;
+    S.paper = paper;
+    S.activeSectionId = "all";
+    S.answers = saved && saved.answers ? { ...saved.answers } : {};
+    S.essays = saved && saved.essays ? { ...saved.essays } : {};
+    S.selfMarks = saved && saved.selfMarks ? { ...saved.selfMarks } : {};
+    S.flags = new Set((saved && saved.flags) || []);
+    S.checkedSections = new Set((saved && saved.checkedSections) || []);
+    S.elapsedSec = saved && typeof saved.elapsedSec === "number" ? saved.elapsedSec : 0;
+    S.submitted = Boolean(saved && saved.submitted);
+    S.mock = saved && saved.mock && !S.submitted ? saved.mock : null;
+    Object.assign(S, { wrongOnly: false, showAllHandouts: false, openQuestionKeys: new Set(), closedKeys: new Set(), transMode: {}, openEssaySections: new Set(), collapsedHandouts: new Set(), peekedHandouts: new Set() });
     document.body.classList.add("exam-mode-active");
-    const root = document.getElementById("examWorkspace");
-    if (root) root.classList.remove("hidden");
-
+    document.getElementById("examWorkspace").classList.remove("hidden");
     renderExamWorkspace();
-    if (!engineState.submitted) startTimer();
-
-    if (targetSecId && targetQNum !== undefined && targetQNum !== null) {
-      jumpToQuestion(targetSecId, qKey(targetSecId, targetQNum));
-    } else {
-      window.scrollTo({ top: 0, behavior: "instant" });
-    }
+    if (!S.submitted) startTimer();
+    if (targetSecId && targetQNum !== undefined && targetQNum !== null && targetQNum !== "") jumpToQuestion(targetSecId, qKey(targetSecId, targetQNum));
+    else if (targetSecId) jumpToQuestion(targetSecId, "");
+    else window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  function closePaper() {
+  let openTicket = 0;
+  async function openPaper(paperId, targetSecId, targetQNum) {
+    const root = document.getElementById("examWorkspace");
+    const stub = window.QCData.get(paperId);
+    if (!stub) { UI.toast("没有找到这套试卷，可能已经改名或下架"); return false; }
+    if (!(stub._full && (stub._ready || stub._extra))) {
+      if (engineState.paper) closePaper(true);
+      document.body.classList.add("exam-mode-active");
+      root.classList.remove("hidden");
+      root.innerHTML = `<div class="x-load"><i></i><p>正在打开「${escapeHTML(stub.shortTitle || stub.title)}」</p></div>`;
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+    const ticket = ++openTicket; // 放在 closePaper 之后：关闭旧试卷会让更早的打开请求作废
+    try {
+      const paper = await window.QCData.load(paperId);
+      if (ticket !== openTicket) return false;
+      if (engineState.paper && engineState.paper !== paper) savePaperProgress();
+      enterPaper(paper, targetSecId, targetQNum, loadPaperProgress(paperId));
+      if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
+      return true;
+    } catch (e) {
+      if (ticket !== openTicket) return false;
+      console.error(e);
+      root.innerHTML = `<div class="x-load"><p>试卷没有加载出来，请检查网络。</p><button type="button" class="btn btn-primary" id="xRetry">重新加载</button> <button type="button" class="btn" id="xLeave">返回</button></div>`;
+      root.querySelector("#xRetry").onclick = () => openPaper(paperId, targetSecId, targetQNum);
+      root.querySelector("#xLeave").onclick = () => (getBridge().leaveExam ? getBridge().leaveExam() : closePaper());
+      return false;
+    }
+  }
+  // 临时组成的练习卷（按知识点练习、错题重做）：不保存进度，错题记回原试卷
+  function openVirtual(paper) {
+    openTicket++;
+    if (engineState.paper) savePaperProgress();
+    enterPaper(paper, "", null, null);
+    if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
+  }
+
+  function closePaper(silent) {
+    openTicket++;
     closeZoomModal();
     stopSpeech();
     stopTimerHandle();
     engineState.timerRunning = false;
     if (engineState.paper) savePaperProgress();
     engineState.paper = null;
-    engineState.mobileSheetOpen = false;
-    document.body.classList.remove("exam-mode-active");
+    document.body.classList.remove("exam-mode-active", "no-scroll");
     const root = document.getElementById("examWorkspace");
-    if (root) {
-      root.classList.add("hidden");
-      root.innerHTML = "";
-    }
-    getBridge().onExamClosed();
+    if (root) { root.classList.add("hidden"); root.innerHTML = ""; }
+    if (silent !== true) getBridge().onExamClosed();
   }
 
+  document.addEventListener("visibilitychange", () => {
+    if (!engineState.paper || engineState.submitted || engineState.mock) return;
+    if (document.hidden) { engineState._wasRunning = engineState.timerRunning; if (engineState.timerRunning) { engineState.timerRunning = false; stopTimerHandle(); savePaperProgress(); } }
+    else if (engineState._wasRunning) startTimer();
+  });
+  window.addEventListener("pagehide", () => { if (engineState.paper) savePaperProgress(); });
+
   function refreshIfOpen() {
-    if (engineState.paper) renderExamWorkspace();
+    if (engineState.paper) keepPlace(firstVisibleCard(), renderExamWorkspace);
   }
 
   function getCurrentPaper() {
@@ -3470,19 +2079,19 @@
   }
 
   // 单词本“回到原文”：打开试卷 → 展开该大题的逐句翻译（作文则展开范文）→ 滚动并高亮例句
-  function openPaperAt(paperId, secId, sentenceEn) {
-    openPaper(paperId);
+  async function openPaperAt(paperId, secId, sentenceEn) {
+    if (!(await openPaper(paperId))) return;
     const paper = engineState.paper;
     if (!paper || paper.id !== paperId) return;
     const secIdx = (paper.sections || []).findIndex((x) => x.id === secId);
     const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
-    if (sec && isSectionUnlocked(secIdx)) {
+    if (sec) {
       if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
       else if (hasTranslation(sec)) engineState.transMode[sec.id] = "on";
       else if (sec.handout) engineState.peekedHandouts.add(sec.id);
       renderExamWorkspace();
     }
-    const norm = (t) => String(t || "").replace(/\s+/g, " ").trim().toLowerCase();
+    const norm = (t) => String(t || "").replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim().toLowerCase();
     setTimeout(() => {
       const secEl = document.getElementById(`sec_${secId}`);
       if (!secEl) return;
@@ -3503,25 +2112,21 @@
     }, 120);
   }
 
-  // ==================== 导出模式选择弹窗 ====================
+  // ==================== 下载试卷 ====================
   function openExportModal(paperId) {
-    const paper = (window.JINAN_PAPERS || []).find((p) => p.id === paperId) || engineState.paper;
+    const paper = window.QCData.get(paperId) || engineState.paper;
     if (!paper) return;
     engineState.exportPaperId = paper.id;
     const modal = document.getElementById("exportModal");
     const sub = document.getElementById("exportModalSubtitle");
     const wrongBtn = document.getElementById("exportWrongBtn");
-    if (!modal) {
-      downloadPaperWord(paper, "blank");
-      return;
-    }
-    if (sub) sub.textContent = `${paper.title}（全部配图自动转高清 2x PNG 嵌入）`;
+    if (sub) sub.textContent = cleanPaperTitle(paper.title);
     if (wrongBtn) {
       const prog = loadPaperProgress(paper.id);
-      const hasWrong = Boolean(prog && prog.submitted && prog.correctCount < prog.totalCount);
-      wrongBtn.classList.toggle("hidden", !hasWrong);
+      wrongBtn.classList.toggle("hidden", !(prog && prog.submitted && prog.correctCount < (prog.gradableCount === undefined ? prog.totalCount : prog.gradableCount)));
     }
     modal.classList.remove("hidden");
+    const first = modal.querySelector("[data-export-mode]"); if (first) first.focus({ preventScroll: true });
   }
 
   function closeExportModal() {
@@ -3533,7 +2138,7 @@
   async function rasterizeVisualIds(idSet) {
     const pngMap = {};
     if (idSet.size === 0) return pngMap;
-    getBridge().showToast(`正在将 ${idSet.size} 幅高清插图嵌入 Word 文档，请稍候...`);
+    UI.toast(`正在生成 Word，共 ${idSet.size} 幅配图，请稍等`);
     await Promise.all(
       Array.from(idSet).map(async (id) => {
         const svg = getIllustrationSVG(id);
@@ -3573,10 +2178,37 @@
     return `<table class="opt-tbl" cellspacing="0" cellpadding="0">${rows.join("")}</table>`;
   }
 
+  // Word 里没有公式排版：把解答步骤中的 LaTeX 转成普通文字写法
+  function texToText(t) {
+    let s = String(t || "");
+    const R = [[/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, "($1)/($2)"], [/\\sqrt\[3\]\{([^{}]*)\}/g, "∛($1)"], [/\\sqrt\{([^{}]*)\}/g, "√($1)"], [/\\(?:text|mathrm|mathbf|operatorname|boxed|overline)\{([^{}]*)\}/g, "$1"], [/\^\{?\\circ\}?/g, "°"]];
+    for (let k = 0; k < 4; k++) R.forEach(([a, b]) => { s = s.replace(a, b); });
+    const sup = { 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹", "-": "⁻", "+": "⁺", n: "ⁿ" };
+    s = s.replace(/\^\{([\d+\-n]+)\}|\^([\dn])/g, (m, a, b) => [...(a || b)].map((c) => sup[c]).join("")).replace(/_\{?([\w]+)\}?/g, "$1").replace(/\^\{([^{}]*)\}/g, "^($1)").replace(/\^\\prime|\\prime/g, "′");
+    const M = { times: "×", div: "÷", cdot: "·", pm: "±", mp: "∓", leq: "≤", le: "≤", leqslant: "≤", geq: "≥", ge: "≥", geqslant: "≥", neq: "≠", ne: "≠", approx: "≈", angle: "∠", triangle: "△", perp: "⊥", parallel: "∥", cong: "≌", sim: "∽", therefore: "∴", because: "∵", pi: "π", alpha: "α", beta: "β", theta: "θ", odot: "⊙", Rightarrow: "⇒", rightarrow: "→", to: "→", Leftrightarrow: "⇔", infty: "∞", Delta: "Δ", rho: "ρ", eta: "η", Omega: "Ω", ldots: "…", cdots: "…", dots: "…", quad: " ", qquad: "  ", sin: "sin", cos: "cos", tan: "tan" };
+    return s.replace(/\\begin\{[^}]*\}(?:\{[^}]*\})?|\\end\{[^}]*\}|\\(?:left|right|displaystyle|big|Big)\b/g, "").replace(/\\([A-Za-z]+)/g, (m, w) => (w in M ? M[w] : w)).replace(/\\\\/g, "；").replace(/\\[,;:!\s]/g, " ").replace(/\\([{}%])/g, "$1").replace(/[{}&]/g, "").replace(/\(([\w√π²³.]+)\)\/\(([\w√π²³.]+)\)/g, "$1/$2").replace(/√\((\w)\)/g, "√$1").replace(/\s+/g, " ").trim();
+  }
+  const docText = (t) => escapeHTML(String(t || "").replace(/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, (m, a, b) => texToText(a || b))).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  function docSolutionHTML(q) {
+    const s = q.solution;
+    if (!s) return "";
+    const arr = (v) => (Array.isArray(v) ? v : v ? [v] : []).filter(Boolean);
+    return [
+      arr(s.knowledge).length ? `<p><strong>【知识点】</strong>${arr(s.knowledge).map((k) => `${docText(k.name)}：${docText(k.content)}`).join("；")}</p>` : "",
+      s.idea ? `<p><strong>【思路】</strong>${docText(s.idea)}</p>` : "",
+      arr(s.options).map((o) => `<p>${escapeHTML(o.key)}（${o.correct ? "正确" : "错误"}）${docText(o.reason)}</p>`).join(""),
+      arr(s.steps).length ? `<p><strong>【解答】</strong></p>${arr(s.steps).map((st, i) => `<p>${i + 1}. <strong>${docText(st.title)}</strong></p>${arr(st.work).map((w) => `<p style="margin-left:14pt;">${docText(w)}</p>`).join("")}${st.why ? `<p style="margin-left:14pt;color:#64748b;">依据：${docText(st.why)}</p>` : ""}`).join("")}` : "",
+      arr(s.pitfalls).length ? `<p><strong>【易错】</strong>${arr(s.pitfalls).map(docText).join("；")}</p>` : ""
+    ].join("");
+  }
+
   function buildPrintGradeWordCSS() {
     return `
       @page { size: A4; margin: 1.9cm 2.1cm; }
       body { font-family: "SimSun", "宋体", "Times New Roman", serif; font-size: 10.5pt; line-height: 1.68; color: #0f172a; }
+      .qc-md-table { border-collapse: collapse; margin: 4pt 0; }
+      .qc-md-table th, .qc-md-table td { border: 0.75pt solid #334155; padding: 3pt 7pt; text-align: center; }
+      .alt-ans-note { color: #64748b; }
       .qc-dot { font-weight: bold; text-emphasis: filled dot; text-emphasis-position: under; border-bottom: 1.5pt dotted #0f172a; }
       .qc-wavy { text-decoration: underline wavy #0f172a; }
       .qc-udouble { text-decoration: underline double #0f172a; }
@@ -3632,11 +2264,12 @@
     `;
   }
 
-  function buildWordHTML(paper, mode, pngMap, answersMap) {
+  function buildWordHTML(paper, mode, pngMap, answersMap, marks) {
+    const ctx = { paper, marks: marks || {} };
     const isFull = mode === "full";
     const isWrong = mode === "wrong";
     const showAns = isFull || isWrong;
-    const modeLabel = isWrong ? "专属错题巩固讲义版" : isFull ? "完整答案解析与名师讲义版" : "标准印刷原卷版";
+    const modeLabel = isWrong ? "错题" : isFull ? "含答案解析" : "原卷";
     const docTitle = `${paper.title}（${modeLabel}）`;
 
     // 卷头评分表（原卷版专属，尽显济南正规统考风范）
@@ -3665,7 +2298,7 @@
       let qList = sec.questions || [];
       if (isWrong) {
         if (sec.type === "writing") return "";
-        qList = qList.filter((q) => !isAnswerPending(q) && !evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)]).correct);
+        qList = qList.filter((q) => { const r = evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)], ctx); return !r.pending && !r.correct; });
         if (qList.length === 0) return "";
       }
 
@@ -3691,7 +2324,7 @@
         if (!isFull) {
           body += `<div>${"<p class='wline'>&nbsp;</p>".repeat(12)}</div>`;
         } else if (sec.modelEssay) {
-          body += `<div class="ans-block"><p class="ans-title">【满分参考范文】</p><p>${renderRichText(sec.modelEssay)}</p></div>`;
+          body += `<div class="ans-block"><p class="ans-title">【参考范文】</p><p>${renderRichText(sec.modelEssay)}</p></div>`;
           body += renderWritingGuidePrintHTML(sec);
         }
       } else {
@@ -3743,8 +2376,10 @@
                 ${isWrong ? `<p class="wrong-tag">【你的作答】${escapeHTML(uVal || "未作答")}</p>` : ""}
                 <p><strong>【参考答案】</strong>${escapeHTML(ansText)}</p>
                 ${hasAnsImg ? `<p class="doc-img-wrap" style="text-align:left;"><img src="${pngMap[ansVisId].src}" width="260" alt="第${escapeHTML(q.num)}题参考作图" /></p>` : ""}
-                ${q.analysis && !isListeningNoScript(sec) ? `<p><strong>【逐题精析】</strong>${renderRichText(q.analysis)}</p>` : ""}
-                ${q.keyPoint && !isListeningNoScript(sec) ? `<p><strong>【核心考点】</strong>${renderRichText(q.keyPoint)}</p>` : ""}
+                ${q.analysis && !q.solution && !isListeningNoScript(sec) ? `<p><strong>【解析】</strong>${renderRichText(q.analysis)}</p>` : ""}
+                ${docSolutionHTML(q)}
+                ${q.keyPoint && !isListeningNoScript(sec) ? `<p><strong>【考点】</strong>${renderRichText(q.keyPoint)}</p>` : ""}
+                ${q.trap && !isListeningNoScript(sec) ? `<p><strong>【易错】</strong>${renderRichText(q.trap)}</p>` : ""}
               </div>
             `;
           }
@@ -3770,10 +2405,10 @@
         const h = sec.handout;
         body += `
           <div class="handout-doc-box">
-            <p class="handout-doc-title">★ 专属名师讲义：${escapeHTML(h.title)}</p>
-            ${(h.corePoints || []).length ? `<p><strong>核心考点精讲：</strong></p><ul>${h.corePoints.map((pt) => `<li>${renderRichText(pt)}</li>`).join("")}</ul>` : ""}
-            ${(h.vocabulary || []).length ? `<p><strong>高频必背词块：</strong>${h.vocabulary.map(escapeHTML).join("；")}</p>` : ""}
-            ${h.tips ? `<p><strong>考场提分技巧：</strong>${renderRichText(h.tips)}</p>` : ""}
+            <p class="handout-doc-title">本大题讲义：${escapeHTML(h.title)}</p>
+            ${(h.corePoints || []).length ? `<p><strong>考点：</strong></p><ul>${h.corePoints.map((pt) => `<li>${renderRichText(pt)}</li>`).join("")}</ul>` : ""}
+            ${(h.vocabulary || []).length ? `<p><strong>词块：</strong>${h.vocabulary.map(escapeHTML).join("；")}</p>` : ""}
+            ${h.tips ? `<p><strong>技巧：</strong>${renderRichText(h.tips)}</p>` : ""}
           </div>
         `;
       }
@@ -3792,14 +2427,14 @@
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
       <body${paper.subject === "语文" ? ' class="doc-chinese"' : ""}>
-        <p class="secret-mark">${isWrong ? "泉城题库 · 个人错题精编巩固卷" : `绝密★启用前 · ${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
+        <p class="secret-mark">${isWrong ? "泉城题库 · 错题" : `${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
         <h1>${escapeHTML(paper.title)}</h1>
         <p class="sub-meta">地区：${escapeHTML(prov.district)} ｜ 出处：${escapeHTML(prov.sourceOrg)} ｜ ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
         <p class="sub-meta">${escapeHTML(paper.grade)} ${escapeHTML(paper.term)} · ${escapeHTML(paper.subject)} · ${escapeHTML(paper.examTime)}</p>
         <p class="student-line">学校：______________ &nbsp;&nbsp; 班级：__________ &nbsp;&nbsp; 姓名：__________ &nbsp;&nbsp; 考号：____________</p>
         ${scoreTableHTML}
         ${sectionsHTML}
-        <p class="footer-note">由「泉城题库 · 济南中高考全科题库与名师讲义平台」出版级排版导出（BrainOrAlgorithm/TutorialWebsite）</p>
+        <p class="footer-note">泉城题库 · brainoralgorithm.github.io/TutorialWebsite</p>
       </body>
       </html>
     `;
@@ -3820,21 +2455,13 @@
   }
 
   async function downloadPaperWord(paperOrId, mode) {
-    const paper = typeof paperOrId === "string"
-      ? (window.JINAN_PAPERS || []).find((p) => p.id === paperOrId)
-      : paperOrId;
-    if (!paper) return;
-
-    if (mode === "full" && !isLoggedIn()) {
-      getBridge().showToast("请先使用手机号登录后导出「完整解析+名师讲义版」Word");
-      getBridge().openAuthModal();
-      return;
-    }
-
-    const saved = loadPaperProgress(paper.id);
-    const answersMap = engineState.paper && engineState.paper.id === paper.id
-      ? engineState.answers
-      : (saved && saved.answers ? saved.answers : {});
+    const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
+    let paper = engineState.paper && engineState.paper.id === pid ? engineState.paper : null;
+    if (!paper) { try { paper = await window.QCData.load(pid); } catch { UI.toast("试卷没有加载出来，请检查网络后再试"); return; } }
+    const cur = engineState.paper && engineState.paper.id === paper.id;
+    const saved = cur ? null : loadPaperProgress(paper.id);
+    const answersMap = cur ? engineState.answers : (saved && saved.answers) || {};
+    const marks = cur ? engineState.selfMarks : (saved && saved.selfMarks) || {};
 
     const visualIds = new Set();
     (paper.sections || []).forEach((sec) => {
@@ -3853,19 +2480,20 @@
     });
 
     const pngMap = await rasterizeVisualIds(visualIds);
-    const html = buildWordHTML(paper, mode, pngMap, answersMap);
-    const suffix = mode === "wrong" ? "（个人错题巩固讲义版）" : mode === "full" ? "（含解析与名师讲义版）" : "（标准印刷原卷版）";
+    docMode = true;
+    let html = "";
+    try { html = buildWordHTML(paper, mode, pngMap, answersMap, marks); } finally { docMode = false; }
+    const suffix = mode === "wrong" ? "（错题）" : mode === "full" ? "（含答案解析）" : "（原卷）";
     triggerDocDownload(html, `${paper.title}${suffix}.doc`);
     closeExportModal();
-    getBridge().showToast(`已导出：${paper.shortTitle || paper.title}${suffix}.doc`);
+    UI.toast(`已下载：${paper.shortTitle || paper.title}${suffix}`);
   }
 
   async function downloadWrongBookWord(items) {
     const list = Array.isArray(items) && items.length ? items : getWrongBook();
-    if (!list.length) {
-      getBridge().showToast("当前错题本为空，刷题交卷后会自动收录错题");
-      return;
-    }
+    if (!list.length) { UI.toast("错题本还是空的"); return; }
+    // 配图存在各自的试卷里，先把用到的试卷加载进来
+    await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).catch(() => null)));
     const visualIds = new Set();
     list.forEach((it) => {
       if (it.visualId && getIllustrationSVG(it.visualId)) visualIds.add(it.visualId);
@@ -3873,6 +2501,7 @@
     });
     const pngMap = await rasterizeVisualIds(visualIds);
 
+    docMode = true;
     const itemsHTML = list.map((it, idx) => {
       const hasImg = Boolean(it.visualId && pngMap[it.visualId] && pngMap[it.visualId].src);
       const cleanStem = hasImg ? stripPictureSpoiler(it.stem) : it.stem;
@@ -3883,14 +2512,15 @@
           <p class="q-stem">${renderRichText(cleanStem)}</p>
           ${it.options && it.options.length ? buildOptionTableHTML({ type: it.secType }, { options: it.options }, it.optionVisuals, pngMap) : ""}
           <div class="ans-block">
-            <p class="wrong-tag">【曾错答案】${escapeHTML(it.userWrongAnswer || "未作答")}（累计出错 ${it.wrongCount || 1} 次）</p>
+            <p class="wrong-tag">【上次作答】${escapeHTML(it.userWrongAnswer || "未作答")}（错过 ${it.wrongCount || 1} 次）</p>
             <p><strong>【正确答案】</strong>${escapeHTML(formatPlainAnswer(it.answer))}</p>
-            ${it.analysis ? `<p><strong>【逐题精析】</strong>${renderRichText(it.analysis)}</p>` : ""}
-            ${it.keyPoint ? `<p><strong>【核心考点】</strong>${renderRichText(it.keyPoint)}</p>` : ""}
+            ${it.analysis ? `<p><strong>【解析】</strong>${renderRichText(it.analysis)}</p>` : ""}
+            ${it.keyPoint ? `<p><strong>【考点】</strong>${renderRichText(it.keyPoint)}</p>` : ""}
           </div>
         </div>
       `;
     }).join("");
+    docMode = false;
 
     const html = `
       <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -3898,75 +2528,45 @@
             xmlns="http://www.w3.org/TR/REC-html40">
       <head>
         <meta charset="utf-8" />
-        <title>泉城题库 · 个人错题精编讲义</title>
+        <title>泉城题库 · 错题本</title>
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
-      <body${paper.subject === "语文" ? ' class="doc-chinese"' : ""}>
-        <p class="secret-mark">泉城题库 · 个人专属错题攻克手册</p>
-        <h1>个人高频错题精编讲义（共 ${list.length} 题）</h1>
-        <p class="sub-meta">自动归集自济南市 2026 真题套卷 · 含原卷高清配图、逐题精析与核心考点</p>
+      <body>
+                <h1>错题本（共 ${list.length} 题）</h1>
         ${itemsHTML}
-        <p class="footer-note">由「泉城题库」导出 · 坚持清零每一道错题，中高考必胜！</p>
+        <p class="footer-note">泉城题库 · brainoralgorithm.github.io/TutorialWebsite</p>
       </body>
       </html>
     `;
-    triggerDocDownload(html, `泉城题库_个人错题精编讲义（共${list.length}题）.doc`);
-    getBridge().showToast(`已导出个人错题讲义（共 ${list.length} 题）`);
+    triggerDocDownload(html, `错题本（${list.length} 题）.doc`);
+    UI.toast(`已下载错题本，共 ${list.length} 题`);
   }
 
-  // ==================== 全局弹窗监听（悬浮看图关闭 & Word导出选择） ====================
+  // ==================== 下载弹窗 ====================
   document.addEventListener("click", (e) => {
-    if (!e.target) return;
-    if (e.target.closest && e.target.closest("#closeImgZoomModal")) {
-      closeZoomModal();
-    }
-    if (e.target.id === "closeExportModal" || e.target.id === "exportModal") {
-      closeExportModal();
-    }
-    const expAction = e.target.closest("[data-export-mode]");
-    if (expAction) {
-      const mode = expAction.dataset.exportMode;
-      if (mode === "print") {
-        closeExportModal();
-        setTimeout(() => window.print(), 120);
-      } else {
-        downloadPaperWord(engineState.exportPaperId || engineState.paper, mode);
-      }
-    }
+    if (!e.target || !e.target.closest) return;
+    if (e.target.closest("#closeExportModal") || e.target.id === "exportModal") closeExportModal();
+    const b = e.target.closest("[data-export-mode]");
+    if (b) { closeExportModal(); downloadPaperWord(engineState.exportPaperId || engineState.paper, b.dataset.exportMode); }
   });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeExportModal(); });
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeZoomModal();
-      closeExportModal();
-      if (engineState.mobileSheetOpen) {
-        engineState.mobileSheetOpen = false;
-        const bd = document.getElementById("mobileSheetBackdrop");
-        if (bd) bd.classList.add("hidden");
-      }
-    }
-  });
-
-  // 自动规范化全部已加载套卷（兼容所有新老真题字段与卷源档案）
-  normalizeAllPapers();
+  document.documentElement.dataset.theme = engineState.prefs.theme || "light";
+  function renderAnswerFor(paperId, secId, num) {
+    const p = window.QCData.get(paperId), sec = p && (p.sections || []).find((x) => x.id === secId), q = sec && (sec.questions || []).find((x) => String(x.num) === String(num));
+    if (!q) return "";
+    const keep = engineState.paper;
+    engineState.paper = p;
+    try { return renderAnswerPanel(sec, q, `__view_${secId}_${num}`, { self: false, pending: true }); } finally { engineState.paper = keep; }
+  }
 
   window.QuanchengExamEngine = {
-    normalizeAllPapers,
-    getPaperProvenance,
-    openPaper,
-    closePaper,
-    refreshIfOpen,
-    getCurrentPaper,
-    openPaperAt,
-    downloadPaperWord,
-    downloadWrongBookWord,
-    openExportModal,
-    getPaperMetaCounts,
-    loadPaperProgress,
-    getWrongBook,
-    removeWrongItem,
-    clearWrongBook,
-    getIllustrationSVG,
-    openZoomModal
+    renderAnswerFor,
+    getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
+    downloadPaperWord, downloadWrongBookWord, openExportModal, getPaperMetaCounts, loadPaperProgress,
+    getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, getIllustrationSVG, openZoomModal,
+    renderRichText, cleanPaperTitle, ICO,
+    getPrefs: () => engineState.prefs,
+    setPref: (k, v) => { engineState.prefs[k] = v; savePrefs(); document.documentElement.dataset.theme = engineState.prefs.theme || "light"; }
   };
 })();

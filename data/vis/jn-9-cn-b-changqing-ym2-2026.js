@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_cq_ym2_26_q5_carbon_cycle":"<img src=\"assets/exams/cn9b-cq-ym2-2026/q5_carbon_cycle.png?v=uhd6\" width=\"294\" height=\"208\" alt=\"第5题图：自然界碳循环系统示意图（大气中的碳、光合作用与有机碳、动植物呼吸作用、生物遗体排泄物分解、化石燃料、汽车工厂排放）\" loading=\"lazy\" decoding=\"async\">"},{});

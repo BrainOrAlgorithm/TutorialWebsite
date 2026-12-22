@@ -1,1726 +1,395 @@
+/**
+ * 泉城题库 · 首页与各栏目
+ * 试卷（筛选、搜索）、专项练习、错题本、单词本、我的（收藏、记录、设置、备份）。
+ * 每个页面都有自己的网址（#/、#/practice、#/wrong、#/vocab、#/me、#/p/<试卷>/<大题>/<题号>），返回键和收藏网址都有效。
+ */
 (function () {
-  const STORAGE_USER_KEY = "quancheng_user_v2";
-  const STORAGE_FAV_P_KEY = "quancheng_fav_p_v2";
-  const STORAGE_FAV_Q_KEY = "quancheng_fav_q_v2";
-  const STORAGE_FAV_TB_KEY = "quancheng_fav_tb_v2";
+  const E = window.QuanchengExamEngine, D = window.QCData, UI = window.QCUI, T = window.QCTopics, C = window.QCCore;
+  const PAPERS = window.JINAN_PAPERS;
+  const KEY = { fav: "quancheng_fav_p_v2", user: "quancheng_user_pref_v1", old: "quancheng_user_v2", prog: "quancheng_paper_prog_v1_", wrong: "quancheng_wrong_book_v1", prefs: "quancheng_exam_prefs_v1", vocab: "quancheng_vocab_v1" };
+  const PAGE = 40;
+  const view = document.getElementById("view"), vocabView = document.getElementById("vocabView");
+  const $ = (s, r) => (r || document).querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const load = (k, f) => { try { const v = JSON.parse(localStorage.getItem(k)); return v === null ? f : v; } catch { return f; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { UI.toast("浏览器存储空间满了，这次没有保存上"); } };
+  const svg = (d, w) => `<svg viewBox="0 0 24 24" width="${w || 22}" height="${w || 22}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const SEARCH = svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', 20);
 
-  if (window.QuanchengExamEngine && window.QuanchengExamEngine.normalizeAllPapers) {
-    window.QuanchengExamEngine.normalizeAllPapers();
+  // ==================== 试卷信息 ====================
+  const GRADES = ["七年级", "八年级", "九年级", "高一", "高二", "高三"];
+  const SUBJECTS = ["数学", "英语", "语文", "物理", "化学", "历史", "地理", "生物"];
+  const TYPES = [["mid", "期中"], ["final", "期末"], ["mock", "一模二模"], ["zk", "中考真题"], ["other", "月考和单元"]];
+  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "莱芜区", "济阳区", "钢城区", "商河县", "平阴县", "济南市统考"];
+  const districtsOf = (p) => (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => { const v = String(d).trim(); return v === "济南市" || v === "济南统考" ? "济南市统考" : v; }).filter(Boolean);
+  function typeOf(p) {
+    const s = `${p.title} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
+    if (/中考真题|中考.{0,6}官方真题|年济南(?:市)?中考|年济南市.{0,8}中考(?:真题|试)/.test(s) && !/[一二三]模|模拟|适应/.test(s)) return "zk";
+    if (/[一二三]模|模拟|学业水平|适应性|中考|复习诊断/.test(s)) return "mock";
+    if (/期末/.test(s)) return "final";
+    if (/期中/.test(s)) return "mid";
+    return "other";
   }
-
-  const papers = window.JINAN_PAPERS || [];
-  const baseQuestions = window.JINAN_QUESTIONS || [];
-  const textbooks = window.JINAN_TEXTBOOKS || [];
-
-  // 自动从 2026 真实套卷中提炼代表性看图情境题、结构题与压轴题注入“单题精选”，确保筛选 2026 年内容同样丰富！
-  function buildCombinedQuestions() {
-    const featured = [];
-    const visMap = window.JINAN_PAPER_VISUAL_MAP || { questions: {} };
-    papers.forEach((p) => {
-      (p.sections || []).forEach((sec) => {
-        if (sec.type === "writing" || !sec.questions || !sec.questions.length) return;
-        const picks = [];
-        if (sec.id === "sec-situation" || sec.id === "sec-zk26") {
-          picks.push(...sec.questions.slice(0, 2));
-        } else if (sec.id === "sec-reading-c" || sec.id === "sec-read-c" || sec.id === "sec-reading") {
-          const structQ = sec.questions.find((q) => /structure|organized|picture/i.test(q.stem || ""));
-          if (structQ) picks.push(structQ);
-        } else if (sec.id === "sec-translation") {
-          picks.push(sec.questions[0], sec.questions[sec.questions.length - 1]);
-        } else if (sec.id === "sec-multi") {
-          picks.push(...sec.questions.slice(2, 5));
-        } else if (sec.id === "sec-single" && p.subject === "物理") {
-          picks.push(sec.questions[7], sec.questions[8]);
-        }
-        picks.filter(Boolean).forEach((q) => {
-          const visId = q.imageId || q.visual || (visMap.questions ? visMap.questions[`${p.id}::${sec.id}::${q.num}`] || "" : "");
-          const cleanStem = String(q.stem || "").replace(/^【图片情景：[^】]+】\s*/u, "");
-          featured.push({
-            id: `fp_${p.id}_${sec.id}_${q.num}`,
-            paperId: p.id,
-            secId: sec.id,
-            qNum: q.num,
-            visualId: visId,
-            stage: p.stage,
-            stageLabel: p.stageLabel,
-            grade: p.grade,
-            subject: p.subject,
-            year: p.year,
-            district: p.district,
-            difficulty: sec.id === "sec-situation" ? "中等" : "压轴",
-            knowledgePoint: (q.keyPoint || sec.title).slice(0, 28),
-            title: `${p.year}年济南${p.district}${p.grade}${p.subject}真题 · 第${q.num}题${visId ? "（含原卷配图）" : ""}`,
-            content: cleanStem,
-            options: q.options || [],
-            answer: String(q.answer || "").split("|").join(" / "),
-            analysis: `${q.analysis || ""}${q.keyPoint ? `\n【核心考点】${q.keyPoint}` : ""}`
-          });
-        });
-      });
+  // 考试时间：examDate / 标题里的年月
+  function monthOf(p) {
+    const m = `${p.examDate || ""} ${p.title}`.match(/(20\d\d)\s*[年.\-/]\s*(\d{1,2})(?!\d)/);
+    if (m && +m[2] >= 1 && +m[2] <= 12) return +m[1] * 100 + +m[2];
+    const y = +p.year || 2000, s = `${p.examDate || ""} ${p.term || ""} ${p.title}`;
+    return y * 100 + (/中考真题/.test(s) ? 6 : /二模/.test(s) ? 5 : /一模/.test(s) ? 4 : /下.*期末|期末.*下/.test(s) ? 7 : /下.*期中|期中.*下/.test(s) ? 4 : /期末/.test(s) ? 1 : /期中/.test(s) ? 11 : 6);
+  }
+  // 列表标题：去掉年月（已按月份分组）和“真题卷”之类的尾巴，学期写全
+  function rowTitle(p) {
+    let t = E.cleanPaperTitle(p.title).replace(/^(?:20\d\d)\s*(?:年\s*\d{1,2}\s*月|[.]\d{1,2})\s*/, "").replace(/（上）|\(上\)/g, "上学期").replace(/（下）|\(下\)/g, "下学期").replace(/学期上册|上册学期/g, "上学期");
+    t = t.replace(/^20\d\d\s*年?\s*(?=济南|.{2}[区县])/, "").replace(/[（(](?:20\d\d[-—]20\d\d\s*学年|20\d\d[.年]\d{1,2}(?:[.月]\d{0,2}日?)?|20\d\d)[）)]/g, "");
+    t = t.replace(/(?:真题卷|试题卷|真题|试题|试卷)(?=（|$)/, "").replace(/^济南市(?=.{2,3}[区县])/, "").trim();
+    return C.typo(t.length < 5 ? E.cleanPaperTitle(p.title) : t);
+  }
+  const meta = new Map();
+  function info(p) {
+    let m = meta.get(p.id);
+    if (m) return m;
+    const dm = monthOf(p), y = Math.floor(dm / 100), mo = dm % 100;
+    m = { month: dm, type: typeOf(p), ds: districtsOf(p), title: rowTitle(p) };
+    const g = p.grade, gi = GRADES.indexOf(g), num = ["7", "8", "9"][gi] || "", cn = ["七", "八", "九"][gi] || g, cz = ["初一", "初二", "初三"][gi] || g;
+    const down = mo >= 2 && mo <= 7, term = down ? "下" : "上", yy = String(y).slice(2);
+    const base = [p.title, p.shortTitle, p.schoolYear, p.sourceOrg, p.examDate, p.examType, p.term, p.subject, g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
+    m.hay = base + " " + base.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
+    meta.set(p.id, m);
+    return m;
+  }
+  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
+  function matches(hay, kw) {
+    const norm = kw.toLowerCase().replace(/([789])(?=年级|上|下)/g, (m) => ({ 7: "七", 8: "八", 9: "九" }[m])).replace(/初中|真题|试题|试卷|卷子/g, " ");
+    return norm.split(/[\s,，、+/]+/).filter(Boolean).every((tk) => {
+      if (hay.includes(tk)) return true;
+      const c = tk.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
+      if (c && hay.includes(c)) return true;
+      const parts = c.match(WORDS);
+      return Boolean(parts && parts.length && parts.join("").length >= c.replace(/[区县市的]/g, "").length - 1 && parts.every((x) => hay.includes(x)));
     });
-    return [...featured, ...baseQuestions];
   }
 
-  const questions = buildCombinedQuestions();
+  // ==================== 状态 ====================
+  const old = load(KEY.old, null);
+  const me = Object.assign({ grade: (old && GRADES.includes(old.grade) && old.grade) || "", district: "" }, load(KEY.user, {}));
+  let favs = new Set((load(KEY.fav, []) || []).map(String));
+  const F = { q: "", grade: me.grade || "", subject: "", type: "", district: me.district || "", year: "", sort: "new", n: PAGE };
+  const W = { subject: "", show: "todo", n: 30, open: new Set() };
+  const R = { subject: "数学", grade: me.grade || "九年级", size: 10 };
+  const progOf = (id) => load(KEY.prog + id, null);
+  const started = (g) => g && ((g.answeredCount || 0) > 0 || g.submitted);
+  const pct = (g) => { const n = g.gradableCount === undefined ? g.totalCount : g.gradableCount; return n ? Math.round(((g.correctCount || 0) / n) * 100) : null; };
 
-  const state = {
-    view: "papers", // papers | wrongbook | questions | textbooks | favorites
-    search: "",
-    // 套卷筛选
-    pCategory: "all", // all | mock | final | mid | monthly
-    pStage: "all",
-    pGrade: "all",
-    pSubject: "all",
-    pYear: "all",
-    pDistrict: "all",
-    pSort: "default",
-    pViewMode: "grid", // grid | list
-    // 错题本筛选
-    wbGrade: "all",
-    // 单题筛选
-    qStage: "all",
-    qGrade: "all",
-    qSubject: "all",
-    qYear: "all",
-    qDistrict: "all",
-    qDifficulty: "all",
-    // 教材筛选
-    tbStage: "all",
-    tbGrade: "all",
-    tbSubject: "all",
-    tbTerm: "all",
-    tbEdition: "all",
-    // 用户与收藏
-    user: loadJSON(STORAGE_USER_KEY, null),
-    favPapers: loadJSON(STORAGE_FAV_P_KEY, []),
-    favQuestions: loadJSON(STORAGE_FAV_Q_KEY, []),
-    favTextbooks: loadJSON(STORAGE_FAV_TB_KEY, []),
-    // 弹窗状态
-    activeQuestionId: null,
-    activeTextbookId: null,
-    activeChapterIdx: 0,
-    readerFontSize: 17,
-    eyeCare: false,
-    // 教材朗读状态
-    isSpeaking: false,
-    isPaused: false,
-    htmlAudio: null,
-    // 验证码
-    generatedCode: null,
-    codeCountdown: 0,
-    countdownTimer: null
+  // ==================== 试卷列表 ====================
+  function status(p) {
+    const g = progOf(p.id);
+    if (!started(g)) return '<span class="st"></span>';
+    if (g.submitted) { const v = pct(g); return v === null ? '<span class="st">已做完</span>' : `<span class="st"><b>${v}%</b>正确率</span>`; }
+    return `<span class="st going"><b>${g.answeredCount}/${g.totalCount}</b>做到这里</span>`;
+  }
+  function row(p) {
+    const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
+    const tags = [f.includes("s") ? "分步解答" : "", f.includes("t") ? "逐句翻译" : "", f.includes("p") ? "部分答案待补" : ""].filter(Boolean);
+    return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
+      <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
+        <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((t) => `<em>${t}</em>`).join("")}</p></div>
+      <div class="pst">${status(p)}<button type="button" class="x-ic" data-dl="${esc(p.id)}" aria-label="下载《${esc(m.title)}》" title="下载 Word">${E.ICO.down}</button><button type="button" class="x-ic ${fav ? "fav" : ""}" data-fav="${esc(p.id)}" aria-pressed="${fav}" aria-label="${fav ? "取消收藏" : "收藏"}《${esc(m.title)}》" title="${fav ? "取消收藏" : "收藏"}">${E.ICO.star}</button></div></li>`;
+  }
+  const pass = (p, skip) => {
+    const m = info(p);
+    return (skip === "grade" || !F.grade || p.grade === F.grade) && (skip === "subject" || !F.subject || p.subject === F.subject) && (skip === "type" || !F.type || m.type === F.type)
+      && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || (F.year === "old" ? Math.floor(m.month / 100) < 2025 : Math.floor(m.month / 100) === +F.year)) && (!F.q.trim() || matches(m.hay, F.q.trim()));
   };
+  function filtered() {
+    const l = PAPERS.filter((p) => pass(p));
+    const gi = (p) => GRADES.indexOf(p.grade), si = (p) => SUBJECTS.indexOf(p.subject);
+    return l.sort((a, b) => (F.sort === "old" ? info(a).month - info(b).month : info(b).month - info(a).month) || gi(b) - gi(a) || si(a) - si(b) || info(a).title.localeCompare(info(b).title, "zh"));
+  }
+  function listHTML() {
+    const list = filtered();
+    if (!list.length) return `<div class="lhead"><span>没有符合条件的试卷</span></div><div class="empty"><h3>换个条件试试</h3><p>可以只留一两个条件，或者换个说法搜索，比如“历下 八下 物理”。</p><button type="button" class="btn btn-primary" data-reset>清空条件</button></div>`;
+    const groups = [];
+    list.slice(0, F.n).forEach((p) => { const m = info(p).month; if (!groups.length || groups[groups.length - 1].m !== m) groups.push({ m, l: [] }); groups[groups.length - 1].l.push(p); });
+    const any = F.q.trim() || F.grade || F.subject || F.type || F.district || F.year;
+    return `<div class="lhead"><span><b>${list.length}</b> 套试卷${any ? '<button type="button" class="btn-link" data-reset>清空条件</button>' : ""}</span><select data-sort aria-label="排序"><option value="new"${F.sort === "new" ? " selected" : ""}>最新在前</option><option value="old"${F.sort === "old" ? " selected" : ""}>最早在前</option></select></div>
+      ${groups.map((g) => `<h2 class="month">${Math.floor(g.m / 100)} 年 ${g.m % 100} 月</h2><ul class="plist">${g.l.map(row).join("")}</ul>`).join("")}
+      ${list.length > F.n ? `<div class="more"><button type="button" class="btn btn-lg" data-more>再看 ${Math.min(PAGE, list.length - F.n)} 套</button></div>` : ""}`;
+  }
+  function filterHTML() {
+    const cnt = (k, v) => PAPERS.reduce((n, p) => { const m = info(p); if (!pass(p, k)) return n; const y = Math.floor(m.month / 100); return n + (k === "grade" ? p.grade === v : k === "subject" ? p.subject === v : k === "type" ? m.type === v : k === "district" ? m.ds.includes(v) : v === "old" ? y < 2025 : y === +v); }, 0);
+    const years = [...new Set(PAPERS.map((p) => Math.floor(info(p).month / 100)))].filter((y) => y >= 2025).sort((a, b) => b - a).map((y) => [String(y), String(y)]);
+    const rowF = (k, name, opts, ext) => `<div class="frow ${ext ? "ext" : ""}"><span>${name}</span><div class="fopts" role="group" aria-label="${name}"><button type="button" class="${F[k] ? "" : "on"}" data-f="${k}" data-v="">全部</button>${opts.map(([v, t]) => { const n = cnt(k, v); return `<button type="button" class="${F[k] === v ? "on" : n ? "" : "none"}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${F[k] === v}" title="${n} 套">${esc(t)}</button>`; }).join("")}</div></div>`;
+    const has = (arr, get) => arr.filter((v) => PAPERS.some((p) => get(p) === v || (Array.isArray(get(p)) && get(p).includes(v)))).map((v) => [v, v]);
+    const ext = [F.type, F.district, F.year].filter(Boolean).length;
+    return rowF("grade", "年级", has(GRADES, (p) => p.grade)) + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", [...years, ["old", "更早"]], 1)
+      + `<button type="button" class="btn-link f-more only-m" data-fmore>${E.ICO.chev}考试、地区、年份${ext ? `（已选 ${ext}）` : ""}</button>`;
+  }
+  function going() {
+    const l = [];
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(KEY.prog)) { const p = D.get(k.slice(KEY.prog.length)), g = load(k, null); if (p && g && !g.submitted && g.answeredCount > 0) l.push([p, g]); } }
+    return l.sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0)).slice(0, 3);
+  }
+  function drawPapers() {
+    const g = going();
+    view.innerHTML = `<h1 class="sr">济南初中真题</h1>
+      <div class="search">${SEARCH}<input type="search" id="q" value="${esc(F.q)}" placeholder="搜试卷，比如：历下 八下 物理 期中" autocomplete="off" enterkeyhint="search" aria-label="搜索试卷" /><button type="button" class="x-ic ${F.q ? "" : "hidden"}" data-clearq aria-label="清空搜索">${E.ICO.x}</button></div>
+      <div class="filters" id="filters">${filterHTML()}</div>
+      ${g.length ? `<section id="going"><h2 class="sec-h">接着做</h2><div class="cont">${g.map(([p, x]) => `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${Math.round((x.answeredCount / x.totalCount) * 100)}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}<em>继续</em></span></a>`).join("")}</div></section>` : ""}
+      <div id="list">${listHTML()}</div>`;
+  }
+  const refreshList = (filters) => { const l = $("#list"); if (!l) return; if (filters !== false) { const f = $("#filters"), pos = [...f.querySelectorAll(".fopts")].map((x) => x.scrollLeft); f.innerHTML = filterHTML(); f.querySelectorAll(".fopts").forEach((x, i) => { x.scrollLeft = pos[i]; }); } l.innerHTML = listHTML(); };
 
-  function loadJSON(key, fallback) {
-    try {
-      const raw = localStorage.getItem(key);
-      return raw ? JSON.parse(raw) : fallback;
-    } catch {
-      return fallback;
-    }
+  // ==================== 专项练习 ====================
+  let bank = null;
+  async function drawPractice() {
+    view.innerHTML = `<div class="page-t"><div><h1>专项练习</h1><p>题目都来自本站真题，随机抽取，优先出你没做过的。做错的会收进错题本。</p></div></div><div id="pr"><div class="x-load"><i></i></div></div>`;
+    if (!bank) { try { bank = await D.bank(); } catch { $("#pr").innerHTML = '<div class="empty"><h3>练习目录没有加载出来</h3><button type="button" class="btn btn-primary" data-retry-pr>重新加载</button></div>'; return; } }
+    if (!$("#pr")) return;
+    const units = {};
+    const en = (s) => s === "英语";
+    bank.r.forEach((r) => { const p = D.get(bank.p[r[0]]); if (p && p.subject === R.subject && p.grade === R.grade) units[bank.t[r[3]]] = (units[bank.t[r[3]]] || 0) + 1; });
+    const subs = SUBJECTS.filter((s) => ["数学", "物理", "英语", "语文", "化学"].includes(s));
+    const G = R.subject === "数学" ? T.MATH : R.subject === "物理" ? T.PHYS : null;
+    const groups = [];
+    if (G) G.forEach(([t, g]) => { if (!units[t]) return; let x = groups.find((y) => y.g === g); if (!x) groups.push((x = { g, l: [] })); x.l.push(t); });
+    else groups.push({ g: "", l: Object.keys(units).sort((a, b) => units[b] - units[a]) });
+    const seg = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${String(R[k]) === String(v) ? "on" : ""}" data-r="${k}" data-v="${v}">${t}</button>`).join("")}</div>`;
+    $("#pr").innerHTML = `<div class="filters">
+        <div class="frow"><span>学科</span>${seg("subject", subs.map((s) => [s, s]))}</div>
+        <div class="frow"><span>年级</span>${seg("grade", GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)).map((g) => [g, g]))}</div>
+        ${en(R.subject) ? "" : `<div class="frow"><span>题数</span>${seg("size", [[5, "5 题"], [10, "10 题"], [20, "20 题"]])}</div>`}</div>
+      ${groups.some((g) => g.l.length) ? `<div class="panel">${groups.map((g) => `<div class="tg">${g.g ? `<h3>${esc(g.g)}</h3>` : ""}<div class="topics">${g.l.map((t) => `<button type="button" data-topic="${esc(t)}">${esc(t)}<i>${units[t]} ${en(R.subject) ? "篇" : "题"}</i></button>`).join("")}</div></div>`).join("")}</div>` : '<div class="empty"><h3>这个年级暂时没有这一科的题</h3><p>换个年级看看。</p></div>'}`;
   }
 
-  function saveJSON(key, val) {
-    if (val === null) localStorage.removeItem(key);
-    else localStorage.setItem(key, JSON.stringify(val));
-  }
-
-  // 卡片展示用标题：去掉“（含官方参考答案与1:1超清配图）”等宣传后缀与冗余的“济南市”前缀，完整标题保留在 title 提示中
-  const DISTRICT_RE = "(?:历下|市中|槐荫|天桥|历城|长清|章丘|济阳|莱芜|钢城|高新|平阴|商河|南部山区)";
-  function cleanCardTitle(raw) {
-    let t = String(raw || "");
-    t = t.replace(/[（(][^（）()]*(?:含|配图|插图|答案|超清|全彩|精析|讲义|高清)[^（）()]*[）)]/g, "");
-    t = t.replace(new RegExp("济南市(?=" + DISTRICT_RE + ")", "g"), "");
-    return t.replace(/\s{2,}/g, " ").trim() || String(raw || "");
-  }
-
-  function escapeHTML(str) {
-    return String(str ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
-  }
-
-  const el = {
-    navTabs: document.querySelectorAll(".nav-tab[data-view]"),
-    mobileStageBtns: document.querySelectorAll(".mobile-stage-btn[data-view]"),
-    brandHome: document.getElementById("brandHome"),
-    papersView: document.getElementById("papersView"),
-    wrongbookView: document.getElementById("wrongbookView"),
-    questionsView: document.getElementById("questionsView"),
-    textbooksView: document.getElementById("textbooksView"),
-    favoritesView: document.getElementById("favoritesView"),
-    favCountBadge: document.getElementById("favCountBadge"),
-    mobileFavCount: document.getElementById("mobileFavCount"),
-    wrongCountBadge: document.getElementById("wrongCountBadge"),
-    mobileWrongCount: document.getElementById("mobileWrongCount"),
-    statPapers: document.getElementById("statPapers"),
-    statQuestions: document.getElementById("statQuestions"),
-    statVisuals: document.getElementById("statVisuals"),
-    statTextbooks: document.getElementById("statTextbooks"),
-    searchInput: document.getElementById("searchInput"),
-    clearSearchBtn: document.getElementById("clearSearchBtn"),
-    searchGoBtn: document.getElementById("searchGoBtn"),
-    heroHotRow: document.getElementById("heroHotRow"),
-    // 套卷
-    pCategoryStrip: document.getElementById("pCategoryStrip"),
-    mobileFilterToggle: document.getElementById("mobileFilterToggle"),
-    mobileFilterLabel: document.getElementById("mobileFilterLabel"),
-    paperFilterRail: document.getElementById("paperFilterRail"),
-    pRailResetBtn: document.getElementById("pRailResetBtn"),
-    pStageFilters: document.getElementById("pStageFilters"),
-    pGradeFilters: document.getElementById("pGradeFilters"),
-    pSubjectFilters: document.getElementById("pSubjectFilters"),
-    pDistrictPills: document.getElementById("pDistrictPills"),
-    pYearPills: document.getElementById("pYearPills"),
-    pYearFilter: document.getElementById("pYearFilter"),
-    pDistrictFilter: document.getElementById("pDistrictFilter"),
-    pSortFilter: document.getElementById("pSortFilter"),
-    viewGridBtn: document.getElementById("viewGridBtn"),
-    viewListBtn: document.getElementById("viewListBtn"),
-    pActiveChipsRow: document.getElementById("pActiveChipsRow"),
-    pActiveChipsList: document.getElementById("pActiveChipsList"),
-    pResultsCountText: document.getElementById("pResultsCountText"),
-    pResetFiltersBtn: document.getElementById("pResetFiltersBtn"),
-    paperGrid: document.getElementById("paperGrid"),
-    pEmptyState: document.getElementById("pEmptyState"),
-    pEmptyResetBtn: document.getElementById("pEmptyResetBtn"),
-    // 错题本
-    wbSummaryText: document.getElementById("wbSummaryText"),
-    wbExportWordBtn: document.getElementById("wbExportWordBtn"),
-    wbClearAllBtn: document.getElementById("wbClearAllBtn"),
-    wbGradeFilters: document.getElementById("wbGradeFilters"),
-    wrongbookList: document.getElementById("wrongbookList"),
-    wbEmptyState: document.getElementById("wbEmptyState"),
-    wbGoPracticeBtn: document.getElementById("wbGoPracticeBtn"),
-    // 用户
-    authBtn: document.getElementById("authBtn"),
-    userPill: document.getElementById("userPill"),
-    userAvatar: document.getElementById("userAvatar"),
-    userPhoneText: document.getElementById("userPhoneText"),
-    logoutBtn: document.getElementById("logoutBtn"),
-    // 单题
-    qStageFilters: document.getElementById("qStageFilters"),
-    qGradeFilters: document.getElementById("qGradeFilters"),
-    qSubjectFilters: document.getElementById("qSubjectFilters"),
-    yearFilter: document.getElementById("yearFilter"),
-    districtFilter: document.getElementById("districtFilter"),
-    difficultyFilter: document.getElementById("difficultyFilter"),
-    resultsCountText: document.getElementById("resultsCountText"),
-    resetFiltersBtn: document.getElementById("resetFiltersBtn"),
-    questionGrid: document.getElementById("questionGrid"),
-    emptyState: document.getElementById("emptyState"),
-    emptyResetBtn: document.getElementById("emptyResetBtn"),
-    // 教材
-    tbStageFilters: document.getElementById("tbStageFilters"),
-    tbGradeFilters: document.getElementById("tbGradeFilters"),
-    tbSubjectFilters: document.getElementById("tbSubjectFilters"),
-    tbTermFilter: document.getElementById("tbTermFilter"),
-    tbEditionFilter: document.getElementById("tbEditionFilter"),
-    tbResultsCountText: document.getElementById("tbResultsCountText"),
-    tbResetFiltersBtn: document.getElementById("tbResetFiltersBtn"),
-    textbookGrid: document.getElementById("textbookGrid"),
-    tbEmptyState: document.getElementById("tbEmptyState"),
-    tbEmptyResetBtn: document.getElementById("tbEmptyResetBtn"),
-    // 收藏
-    favPaperGrid: document.getElementById("favPaperGrid"),
-    favPCountText: document.getElementById("favPCountText"),
-    favPEmpty: document.getElementById("favPEmpty"),
-    favTextbookGrid: document.getElementById("favTextbookGrid"),
-    favQuestionGrid: document.getElementById("favQuestionGrid"),
-    favTbCountText: document.getElementById("favTbCountText"),
-    favQCountText: document.getElementById("favQCountText"),
-    favTbEmpty: document.getElementById("favTbEmpty"),
-    favQEmpty: document.getElementById("favQEmpty"),
-    // 题目弹窗
-    questionModal: document.getElementById("questionModal"),
-    closeQuestionModal: document.getElementById("closeQuestionModal"),
-    modalDoneBtn: document.getElementById("modalDoneBtn"),
-    modalGotoPaperBtn: document.getElementById("modalGotoPaperBtn"),
-    modalBadges: document.getElementById("modalBadges"),
-    modalTitle: document.getElementById("modalTitle"),
-    modalMeta: document.getElementById("modalMeta"),
-    modalVisualBox: document.getElementById("modalVisualBox"),
-    modalContent: document.getElementById("modalContent"),
-    modalOptions: document.getElementById("modalOptions"),
-    answerLocked: document.getElementById("answerLocked"),
-    answerUnlocked: document.getElementById("answerUnlocked"),
-    unlockLoginBtn: document.getElementById("unlockLoginBtn"),
-    modalAnswerText: document.getElementById("modalAnswerText"),
-    modalAnalysisText: document.getElementById("modalAnalysisText"),
-    modalFavBtn: document.getElementById("modalFavBtn"),
-    // 教材阅读器弹窗
-    textbookModal: document.getElementById("textbookModal"),
-    closeTextbookModal: document.getElementById("closeTextbookModal"),
-    tbModalTitle: document.getElementById("tbModalTitle"),
-    tbModalSubtitle: document.getElementById("tbModalSubtitle"),
-    tbFavBtn: document.getElementById("tbFavBtn"),
-    readerChapterList: document.getElementById("readerChapterList"),
-    readerMain: document.getElementById("readerMain"),
-    audioPlayBtn: document.getElementById("audioPlayBtn"),
-    audioPauseBtn: document.getElementById("audioPauseBtn"),
-    audioStopBtn: document.getElementById("audioStopBtn"),
-    audioDot: document.getElementById("audioDot"),
-    audioStatusText: document.getElementById("audioStatusText"),
-    audioSpeedSelect: document.getElementById("audioSpeedSelect"),
-    fontDecBtn: document.getElementById("fontDecBtn"),
-    fontIncBtn: document.getElementById("fontIncBtn"),
-    eyeCareBtn: document.getElementById("eyeCareBtn"),
-    chapterTitle: document.getElementById("chapterTitle"),
-    chapterMeta: document.getElementById("chapterMeta"),
-    chapterLocked: document.getElementById("chapterLocked"),
-    chapterUnlockBtn: document.getElementById("chapterUnlockBtn"),
-    chapterUnlockedArea: document.getElementById("chapterUnlockedArea"),
-    chapterText: document.getElementById("chapterText"),
-    chapterNotes: document.getElementById("chapterNotes"),
-    // 登录弹窗
-    authModal: document.getElementById("authModal"),
-    closeAuthModal: document.getElementById("closeAuthModal"),
-    authForm: document.getElementById("authForm"),
-    phoneInput: document.getElementById("phoneInput"),
-    phoneError: document.getElementById("phoneError"),
-    codeInput: document.getElementById("codeInput"),
-    codeError: document.getElementById("codeError"),
-    codeHint: document.getElementById("codeHint"),
-    sendCodeBtn: document.getElementById("sendCodeBtn"),
-    gradeSelectInput: document.getElementById("gradeSelectInput"),
-    nicknameInput: document.getElementById("nicknameInput"),
-    toast: document.getElementById("toast")
-  };
-
-  function showToast(msg) {
-    el.toast.textContent = msg;
-    el.toast.classList.remove("hidden");
-    clearTimeout(showToast._timer);
-    showToast._timer = setTimeout(() => el.toast.classList.add("hidden"), 2600);
-  }
-
-  function maskPhone(phone) {
-    return phone.replace(/^(\d{3})\d{4}(\d{4})$/, "$1****$2");
-  }
-
-  function updateFavCounts() {
-    const total = state.favPapers.length + state.favQuestions.length + state.favTextbooks.length;
-    el.favCountBadge.textContent = total;
-    el.mobileFavCount.textContent = total;
-  }
-
-  function updateWrongBadge() {
-    const count = window.QuanchengExamEngine ? window.QuanchengExamEngine.getWrongBook().length : 0;
-    if (el.wrongCountBadge) {
-      el.wrongCountBadge.textContent = count;
-      el.wrongCountBadge.classList.toggle("hidden", count === 0);
-    }
-    if (el.mobileWrongCount) {
-      el.mobileWrongCount.textContent = count > 0 ? String(count) : "";
-    }
-  }
-
-  function renderAuthUI() {
-    if (state.user) {
-      el.authBtn.classList.add("hidden");
-      el.userPill.classList.remove("hidden");
-      const baseName = state.user.nickname || maskPhone(state.user.phone);
-      const label = state.user.grade ? `${baseName} · ${state.user.grade}` : baseName;
-      el.userPhoneText.textContent = label;
-      el.userAvatar.textContent = baseName.slice(0, 1);
-    } else {
-      el.authBtn.classList.remove("hidden");
-      el.userPill.classList.add("hidden");
-    }
-
-    if (state.activeQuestionId) renderModalAnswerState(state.activeQuestionId);
-    if (state.activeTextbookId) renderActiveChapter();
-    if (window.QuanchengExamEngine) window.QuanchengExamEngine.refreshIfOpen();
-  }
-
-  function setUser(user) {
-    state.user = user;
-    saveJSON(STORAGE_USER_KEY, user);
-    renderAuthUI();
-  }
-
-  // ==================== 视图切换 ====================
-  function setView(view) {
-    if (window.QuanchengExamEngine && document.body.classList.contains("exam-mode-active")) {
-      window.QuanchengExamEngine.closePaper();
-    }
-    state.view = view;
-    el.navTabs.forEach((b) => b.classList.toggle("active", b.dataset.view === view));
-    el.mobileStageBtns.forEach((b) => b.classList.toggle("active", b.dataset.view === view));
-
-    el.papersView.classList.toggle("hidden", view !== "papers");
-    el.wrongbookView.classList.toggle("hidden", view !== "wrongbook");
-    el.questionsView.classList.toggle("hidden", view !== "questions");
-    el.textbooksView.classList.toggle("hidden", view !== "textbooks");
-    el.favoritesView.classList.toggle("hidden", view !== "favorites");
-    const vocabView = document.getElementById("vocabView");
-    if (vocabView) vocabView.classList.toggle("hidden", view !== "vocab");
-    if (view === "vocab" && window.QuanchengVocab) window.QuanchengVocab.render();
-
-    if (view === "papers") renderPapers();
-    if (view === "wrongbook") renderWrongBook();
-    if (view === "questions") renderQuestions();
-    if (view === "textbooks") renderTextbooks();
-    if (view === "favorites") renderFavoritesView();
-  }
-
-  function syncGradePillsVisibility(container, selectedStage, currentGrade, attrName, onResetGrade) {
-    const pills = container.querySelectorAll(`[${attrName}]`);
-    let activeStillVisible = currentGrade === "all";
-    pills.forEach((pill) => {
-      const gradeStage = pill.dataset.gradeStage;
-      if (!gradeStage) return;
-      const shouldHide = selectedStage !== "all" && gradeStage !== selectedStage;
-      pill.classList.toggle("hidden", shouldHide);
-      if (!shouldHide && pill.getAttribute(attrName) === currentGrade) activeStillVisible = true;
-    });
-    if (!activeStillVisible) {
-      onResetGrade();
-      pills.forEach((p) => p.classList.toggle("active", p.getAttribute(attrName) === "all"));
-    }
-  }
-
-  // ==================== 真题套卷渲染 ====================
-  function buildPaperCardHTML(p) {
-    const isFav = state.favPapers.includes(p.id);
-    const engine = window.QuanchengExamEngine;
-    const counts = engine ? engine.getPaperMetaCounts(p) : { sectionCount: 0, qCount: 0, writingCount: 0, handoutCount: 0, visualCount: 0 };
-    const prov = engine && engine.getPaperProvenance ? engine.getPaperProvenance(p) : {
-      district: p.district || "济南市统考",
-      sourceOrg: p.sourceOrg || "",
-      examDate: p.examDate || "",
-      examType: p.examType || "真题卷",
-      year: p.year || "2026"
+  const baseNum = (n) => String(n).match(/^\d+/)?.[0] || String(n);
+  // 把若干道题组成一份临时练习卷。want：[{ paperId, secId, num }]；num 为空表示整篇（英语阅读、完形等）
+  async function buildVirtual(title, want, opt) {
+    const ids = [...new Set(want.map((w) => w.paperId))];
+    await Promise.all(ids.map((id) => D.load(id).catch(() => null)));
+    const secs = [], loose = {}, used = new Set();
+    let no = 0;
+    const clone = (p, s, q) => {
+      no += 1;
+      const c = Object.assign({}, q, { num: String(no), from: { paperId: p.id, secId: s.id, num: q.num, title: p.shortTitle || p.title, secTitle: s.title } });
+      const v = C.getQuestionVisualId(p, s, q), a = C.getAnswerVisualId(p, s, q), o = C.getOptionVisualMap(p, s, q);
+      if (v) c.imageId = v; if (a) c.answerVisual = a; if (o) c._optionVisuals = o;
+      return c;
     };
-    const prog = engine ? engine.loadPaperProgress(p.id) : null;
+    want.forEach((w) => {
+      const p = D.get(w.paperId), s = p && (p.sections || []).find((x) => x.id === w.secId);
+      if (!s) return;
+      const whole = s.passage || s.optionBank || C.getSectionVisualId(p, s) || w.num === "" || p.subject === "英语";
+      const qs = (s.questions || []).filter((q) => q.mode !== "draw" && String(q.answer || "").trim());
+      if (whole) {
+        const k = `${p.id}|${s.id}`;
+        if (used.has(k)) return; used.add(k);
+        const pick = opt && opt.only ? qs.filter((q) => want.some((x) => x.paperId === p.id && x.secId === s.id && String(x.num) === String(q.num))) : qs;
+        if (!pick.length) return;
+        const map = {}, qq = pick.map((q) => { const c = clone(p, s, q); map[String(q.num)] = c.num; return c; });
+        const re = (t) => (typeof t === "string" ? t.replace(/_{2,}(\d+)_{2,}/g, (m, n) => (map[n] ? `__${map[n]}__` : opt && opt.only ? "______" : m)).replace(/\((\d+)\)(\s*_{3,})/g, (m, n, r) => (map[n] ? `(${map[n]})${r}` : m)).replace(/(^|\s)(\d+)\.(\s*_{3,})/g, (m, a, n, r) => (map[n] ? `${a}${map[n]}.${r}` : m)) : t);
+        secs.push(Object.assign({}, s, { id: `v${secs.length}`, title: C.getShortSectionTitle(s.title), instruction: "", questions: qq, passage: re(s.passage), visualId: C.getSectionVisualId(p, s) || undefined, translation: opt && opt.only && Object.keys(map).length < qs.length ? null : (s.translation || []).map((x) => Object.assign({}, x, { en: String(x.en || "").replace(/\[\[(\d+)\|/g, (m, n) => (map[n] ? `[[${map[n]}|` : m)) })), handout: null }));
+        return;
+      }
+      // 理科大题的 (1)(2)(3) 小问要连着题干一起出
+      const b = baseNum(w.num), fam = qs.filter((q) => baseNum(q.num) === b), k = `${p.id}|${s.id}|${b}`;
+      if (used.has(k) || !fam.length) return; used.add(k);
+      const type = T.isSubjective(p, s, fam[0]) ? "solve" : s.type;
+      const box = (loose[type] = loose[type] || { type: s.type, l: [] });
+      fam.forEach((q) => box.l.push([p, s, q]));
+    });
+    const NAME = { mcq: "选择题", multi_mcq: "多选题", fill: "填空题", solve: "解答题" };
+    ["mcq", "multi_mcq", "fill", "solve", ...Object.keys(loose).filter((x) => !NAME[x])].forEach((t) => {
+      if (!loose[t]) return;
+      secs.push({ id: `v${secs.length}`, title: NAME[t] || "练习", type: loose[t].type, questions: loose[t].l.map(([p, s, q]) => clone(p, s, q)) });
+    });
+    if (!secs.length) return null;
+    const first = D.get(want[0].paperId);
+    return { id: "practice", virtual: true, title, shortTitle: title, subject: first.subject, grade: first.grade, sections: secs, _normalized: true };
+  }
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  let virtual = null;
+  async function startPractice({ subject, grade, topic, exclude, size }) {
+    try { bank = bank || (await D.bank()); } catch { UI.toast("练习目录没有加载出来，请检查网络"); return; }
+    const all = bank.r.filter((r) => { const p = D.get(bank.p[r[0]]); return p && p.subject === subject && bank.t[r[3]] === topic && p.id !== exclude; });
+    const same = all.filter((r) => D.get(bank.p[r[0]]).grade === grade);
+    const pool = same.length >= 5 || subject === "英语" && same.length ? same : all;
+    if (!pool.length) { UI.toast("题库里暂时没有同类题"); return; }
+    const seen = new Set(load("quancheng_practice_seen_v1", []));
+    const id = (r) => `${bank.p[r[0]]}|${r[1]}|${r[2]}`;
+    const done = {}; const isDone = (r) => { const p = bank.p[r[0]]; if (!(p in done)) { const g = progOf(p); done[p] = Boolean(g && g.submitted); } return done[p] || seen.has(id(r)); };
+    const fresh = shuffle(pool.filter((r) => !isDone(r))), rest = shuffle(pool.filter(isDone));
+    const want = [...fresh, ...rest].slice(0, subject === "英语" ? (topic === "阅读理解" ? 2 : 1) : size || 10);
+    save("quancheng_practice_seen_v1", [...new Set([...want.map(id), ...seen])].slice(0, 3000));
+    const slow = setTimeout(() => UI.toast("正在抽题"), 600);
+    virtual = await buildVirtual(topic, want.map((r) => ({ paperId: bank.p[r[0]], secId: r[1], num: r[2] })));
+    clearTimeout(slow);
+    if (!virtual) { UI.toast("题目没有加载出来，请检查网络后再试"); return; }
+    if (location.hash === "#/do") E.openVirtual(virtual); else go("#/do");
+  }
+  window.QCPractice = { start: startPractice };
 
-    let progHTML = "";
-    if (prog && prog.totalCount > 0 && (prog.submitted || prog.answeredCount > 0)) {
-      const donePct = prog.submitted
-        ? Math.round((prog.correctCount / prog.totalCount) * 100)
-        : Math.round((prog.answeredCount / prog.totalCount) * 100);
-      const pillCls = prog.submitted ? "prog-done" : "prog-doing";
-      const label = prog.submitted
-        ? `已批改 · 正确率 ${donePct}%（${prog.correctCount}/${prog.totalCount}）`
-        : `进行中 · 已答 ${prog.answeredCount}/${prog.totalCount} 题`;
-      progHTML = `
-        <div class="paper-prog-block">
-          <div class="paper-prog-row">
-            <span class="paper-prog-pill ${pillCls}">${label}</span>
-          </div>
-          <div class="paper-mini-track">
-            <div class="paper-mini-fill ${pillCls}" style="width:${donePct}%"></div>
-          </div>
-        </div>
-      `;
+  // ==================== 错题本 ====================
+  const wrongList = () => E.getWrongBook().filter((w) => (!W.subject || w.subject === W.subject) && (W.show === "all" || (W.show === "ok") === Boolean(w.ok)));
+  function drawWrong() {
+    const all = E.getWrongBook(), todo = all.filter((w) => !w.ok), list = wrongList();
+    const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
+    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，以后可以在这里重做。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
+    view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。重做时做对了，会自动移到“已掌握”。</p></div>
+        <div class="acts">${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
+      <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", "没掌握"], ["ok", "已掌握"], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
+      ${subs.length > 1 ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部</button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>` : ""}</div>
+      ${list.length ? `<div class="plist">${list.slice(0, W.n).map(wrongCard).join("")}</div>${list.length > W.n ? '<div class="more"><button type="button" class="btn btn-lg" data-w-more>再看 30 题</button></div>' : ""}
+      <div class="more"><button type="button" class="btn-link" data-w-clear>清空错题本</button></div>` : '<div class="empty"><h3>这里没有题</h3><p>换个状态或学科看看。</p></div>'}`;
+    fillPics(list.slice(0, W.n));
+  }
+  function wrongCard(w) {
+    const open = W.open.has(w.id), o = w.options || [];
+    const rt = (t) => E.renderRichText(t);
+    return `<article class="wb" data-wid="${esc(w.id)}"><div class="wb-h" data-subject="${esc(w.subject || "")}"><b>${esc(w.subject || "")}${w.topic ? ` · ${esc(w.topic)}` : ""}</b><a href="#/p/${esc(w.paperId)}/${esc(w.secId)}/${encodeURIComponent(w.qNum)}">${esc(w.paperTitle || "")} 第 ${esc(w.qNum)} 题</a>${(w.wrongCount || 1) > 1 ? `<span>错过 ${w.wrongCount} 次</span>` : ""}</div>
+      <div class="x-stem ${open ? "" : "clamp"}">${rt(w.stem || "")}</div><div class="wpic" data-pic="${esc(w.visualId || "")}"></div>
+      ${o.length ? `<div class="wb-opts">${o.map((x) => `<span>${rt(x)}</span>`).join("")}</div>` : ""}
+      ${open ? E.renderAnswerFor(w.paperId, w.secId, w.qNum) || `<div class="x-ana"><div class="x-ans"><span>答案</span><strong>${rt(String(w.answer || "").split("|")[0])}</strong></div>${w.analysis ? `<div class="x-para"><p>${rt(w.analysis)}</p></div>` : ""}</div>` : ""}
+      ${open && w.userWrongAnswer ? `<p class="wb-mine">上次作答：${esc(w.userWrongAnswer)}</p>` : ""}
+      <div class="wb-a"><button type="button" class="x-link ${open ? "on" : ""}" data-w-open="${esc(w.id)}">${open ? "收起解析" : "查看解析"}${E.ICO.chev}</button><button type="button" class="x-link is-q" data-w-ok="${esc(w.id)}">${w.ok ? "改回没掌握" : "标为已掌握"}</button><button type="button" class="x-link is-q" data-w-del="${esc(w.id)}">移除</button></div></article>`;
+  }
+  async function fillPics(items) {
+    for (const w of items) {
+      if (!w.visualId) continue;
+      if (!E.getIllustrationSVG(w.visualId)) await D.load(w.paperId).catch(() => null);
+      const box = document.querySelector(`[data-wid="${CSS.escape(w.id)}"] .wpic`);
+      const h = E.getIllustrationSVG(w.visualId);
+      if (box && h && !box.firstChild) box.innerHTML = `<div class="x-fig" style="width:min(100%,420px)" data-wzoom="${esc(w.visualId)}"><div class="x-fig-in">${h}</div></div>`;
     }
-
-    const subjKey = normSubject(p.subject) || "其他";
-    const gradeLabel = normGrade(p.grade) || p.grade || "";
-    const distLabel = normDistrict(p.district) || p.district || "";
-    const metaOrg = prov.sourceOrg || distLabel || "济南市统考";
-    const metaType = prov.examType || p.term || "真题卷";
-    const shortTime = (p.examTime || "").replace(/（[^）]*）/g, "").trim();
-
-    return `
-      <article class="paper-card" data-pid="${escapeHTML(p.id)}" data-subject="${escapeHTML(subjKey)}">
-        <div class="paper-card-main">
-          <div class="paper-card-top">
-            <div class="card-tags">
-              <span class="tag tag-subject tag-subj-${escapeHTML(subjKey)}">${escapeHTML(subjKey)}</span>
-              <span class="tag tag-year">${escapeHTML(p.year)}</span>
-              <span class="tag tag-grade">${escapeHTML(gradeLabel)}</span>
-              <span class="tag tag-district">${escapeHTML(distLabel)}</span>
-            </div>
-            <button class="card-fav-btn ${isFav ? "active" : ""}" data-fav-p="${escapeHTML(p.id)}" title="${isFav ? "取消收藏" : "收藏本套试卷"}" aria-label="收藏本套试卷">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="${isFav ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><polygon points="12 2.8 14.9 8.7 21.4 9.6 16.7 14.2 17.8 20.6 12 17.6 6.2 20.6 7.3 14.2 2.6 9.6 9.1 8.7 12 2.8"/></svg>
-            </button>
-          </div>
-
-          <h3 class="paper-card-title" title="${escapeHTML(p.title)}">${escapeHTML(cleanCardTitle(p.title))}</h3>
-
-          <div class="paper-provenance-row" aria-label="卷源出处">
-            <span class="prov-chip prov-org">${escapeHTML(metaOrg)}</span>
-            <span class="prov-sep">·</span>
-            <span class="prov-chip prov-type">${escapeHTML(metaType)}</span>
-          </div>
-
-          <p class="paper-card-summary">${escapeHTML(p.summary)}</p>
-        </div>
-
-        <div class="paper-card-bottom">
-          <div class="paper-card-metrics">
-            <div class="metrics-left">
-              <span><strong>${counts.qCount}</strong> 题${counts.writingCount ? ` + ${counts.writingCount} 作文` : ""}</span>
-              <span class="metric-dot">·</span>
-              <span><strong>${counts.handoutCount}</strong> 份讲义</span>
-              ${shortTime ? `<span class="metric-dot">·</span><span>${escapeHTML(shortTime)}</span>` : ""}
-            </div>
-            ${counts.visualCount > 0 ? `<span class="tag tag-visual" title="含 ${counts.visualCount} 幅原卷超清配图"><i class="tag-spark" aria-hidden="true"></i>${counts.visualCount}图</span>` : ""}
-          </div>
-
-          ${progHTML}
-
-          <div class="paper-card-actions">
-            <button type="button" class="btn btn-sm paper-open-btn" data-open-paper="${escapeHTML(p.id)}">
-              <span>开始刷题</span>
-              <svg class="open-btn-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
-            </button>
-            <div class="paper-dl-group">
-              <button type="button" class="btn btn-ghost btn-xs" data-dl-blank="${escapeHTML(p.id)}" title="下载标准印刷原卷 Word (.doc)">
-                原卷
-              </button>
-              <button type="button" class="btn btn-ghost btn-xs" data-dl-full="${escapeHTML(p.id)}" title="下载名师精析讲义版 Word (.doc)">
-                讲义
-              </button>
-              <button type="button" class="btn btn-ghost btn-xs btn-icon-only" data-open-export="${escapeHTML(p.id)}" title="更多导出格式" aria-label="更多导出格式">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </article>
-    `;
   }
 
-  // ==================== 套卷元信息归一化与智能推荐排序 ====================
-  function normGrade(g) {
-    const s = String(g || "").trim();
-    if (/^七|^7/.test(s)) return "七年级";
-    if (/^八|^8/.test(s)) return "八年级";
-    if (/^九|^9/.test(s)) return "九年级";
-    if (/^高一/.test(s)) return "高一";
-    if (/^高二/.test(s)) return "高二";
-    if (/^高三/.test(s)) return "高三";
-    return s;
+  // ==================== 我的 ====================
+  function drawMe() {
+    const done = [], fv = [...favs].map(D.get).filter(Boolean);
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(KEY.prog)) { const p = D.get(k.slice(KEY.prog.length)), g = load(k, null); if (p && started(g)) done.push([p, g]); } }
+    done.sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
+    const sub = done.filter((x) => x[1].submitted), ans = done.reduce((n, x) => n + (x[1].answeredCount || 0), 0);
+    const cor = sub.reduce((n, x) => n + (x[1].correctCount || 0), 0), tot = sub.reduce((n, x) => n + (x[1].gradableCount === undefined ? x[1].totalCount || 0 : x[1].gradableCount), 0);
+    const min = Math.round(done.reduce((n, x) => n + (x[1].elapsedSec || 0), 0) / 60), pf = E.getPrefs();
+    const opt = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${(me[k] || "") === v ? "on" : ""}" data-me="${k}" data-v="${esc(v)}">${esc(t)}</button>`).join("")}</div>`;
+    view.innerHTML = `<div class="page-t"><h1>我的</h1></div>
+      <div class="stats"><div><b>${sub.length}</b><span>做完的试卷</span></div><div><b>${ans.toLocaleString("en-US")}</b><span>答过的题</span></div><div><b>${tot ? Math.round((cor / tot) * 100) + "%" : "暂无"}</b><span>总正确率</span></div><div><b>${min >= 60 ? `${Math.floor(min / 60)} 小时 ${min % 60} 分` : `${min} 分钟`}</b><span>累计用时</span></div></div>
+      <h2 class="sec-h">收藏的试卷<small>${fv.length ? `${fv.length} 套` : ""}</small></h2>
+      ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
+      ${done.length ? `<h2 class="sec-h">最近做过</h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
+      <h2 class="sec-h" id="set">设置</h2><div class="panel">
+        <div class="setr"><span>我的年级</span>${opt("grade", [["", "不限"], ...GRADES.slice(0, 3).map((g) => [g, g]), ["高一", "高一"]])}</div>
+        <div class="setr"><span>我的地区</span>${opt("district", [["", "不限"], ...DISTRICTS.filter((d) => PAPERS.some((p) => info(p).ds.includes(d))).map((d) => [d, d])])}</div>
+        <div class="setr"><span>背景</span><div class="fopts">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="${(pf.theme || "light") === v ? "on" : ""}" data-theme-set="${v}">${t}</button>`).join("")}</div></div>
+        <div class="setr"><span>备份</span><div><button type="button" class="btn" data-backup>${E.ICO.down}导出备份</button><button type="button" class="btn" data-restore>导入备份</button><p>作答、错题、单词和收藏只存在这台设备的浏览器里，清理浏览器数据会丢失。换设备或清理前，先导出一份。</p></div></div></div>`;
   }
-
-  function normSubject(s) {
-    const v = String(s || "").trim();
-    if (/^english$/i.test(v)) return "英语";
-    if (/^math$/i.test(v)) return "数学";
-    if (/^physics$/i.test(v)) return "物理";
-    if (/道法|政治/.test(v)) return "道法/政治";
-    return v;
+  const backupKeys = () => { const l = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("quancheng_") && k !== KEY.old) l.push(k); } return l; };
+  function backup() {
+    const o = {}; backupKeys().forEach((k) => { o[k] = localStorage.getItem(k); });
+    const a = document.createElement("a"), d = new Date();
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: "quancheng", v: 1, at: d.toISOString(), data: o })], { type: "application/json" }));
+    a.download = `泉城题库备份-${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}.json`;
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    UI.toast("备份已下载");
   }
-
-  function normDistrict(d) {
-    const v = String(d || "").trim();
-    if (v === "济南市" || v === "济南统考") return "济南市统考";
-    return v;
-  }
-
-  function getDistrictList(item) {
-    if (item && Array.isArray(item.districts) && item.districts.length) {
-      return item.districts.map(normDistrict).filter(Boolean);
-    }
-    const raw = String((item && item.district) || "").trim();
-    if (!raw) return [];
-    const parts = raw.split(/[\/、&＆·，,]+/).map(normDistrict).filter(Boolean);
-    return parts.length ? parts : [normDistrict(raw)];
-  }
-
-  function getPaperCategory(p) {
-    const comb = `${p.title || ""} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
-    if (/一模|二模|三模|中考|模拟|学业水平|适应/.test(comb)) return "mock";
-    if (/期末/.test(comb)) return "final";
-    if (/期中/.test(comb)) return "mid";
-    return "monthly";
-  }
-
-  const CATEGORY_LABELS = {
-    all: "全部真题",
-    mock: "中考一二模",
-    final: "期末统考",
-    mid: "期中质量卷",
-    monthly: "名校月考/专项"
-  };
-
-  function getSmartRecommendedOrder(list) {
-    const engine = window.QuanchengExamEngine;
-    const scorePaper = (p) => {
-      let s = 0;
-      const yr = Number(p.year) || 2020;
-      s += (yr - 2018) * 18;
-      const cat = getPaperCategory(p);
-      if (cat === "mock") s += 26;
-      else if (cat === "final") s += 20;
-      else if (cat === "mid") s += 15;
-      else s += 8;
-      const g = normGrade(p.grade);
-      if (g === "九年级") s += 10;
-      else if (g === "八年级") s += 8;
-      else if (g === "七年级") s += 5;
-      const counts = engine ? engine.getPaperMetaCounts(p) : { visualCount: 0, qCount: 0 };
-      if (counts.visualCount >= 8) s += 12;
-      else if (counts.visualCount > 0) s += 6;
-      if (/^2026/.test(String(p.examDate || p.title || ""))) s += 8;
-      return s;
+  function restore() {
+    const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
+    inp.onchange = async () => {
+      let b = null;
+      try { b = JSON.parse(await inp.files[0].text()); } catch { /* 下面统一提示 */ }
+      const ks = b && b.app === "quancheng" && b.data ? Object.keys(b.data).filter((k) => k.startsWith("quancheng_") && typeof b.data[k] === "string") : [];
+      if (!ks.length) { UI.toast("这不是泉城题库的备份文件"); return; }
+      const n = ks.filter((k) => k.startsWith(KEY.prog)).length;
+      if (!(await UI.confirm({ title: "导入这份备份？", body: `备份时间 ${String(b.at || "").slice(0, 10)}，有 ${n} 套试卷的作答记录。同一套试卷，以及错题本、单词本和收藏，会换成备份里的内容。`, ok: "导入", cancel: "取消" }))) return;
+      try { ks.forEach((k) => localStorage.setItem(k, b.data[k])); } catch { UI.toast("存储空间不够，没有全部导入"); return; }
+      location.reload();
     };
-
-    // 按学科分组后轮询交错排布，确保首屏呈现数学/物理/英语/语文多学科蓝金旗舰矩阵
-    const buckets = { 数学: [], 物理: [], 英语: [], 语文: [], 其他: [] };
-    [...list]
-      .sort((a, b) => scorePaper(b) - scorePaper(a))
-      .forEach((p) => {
-        const k = normSubject(p.subject);
-        if (buckets[k]) buckets[k].push(p);
-        else buckets.其他.push(p);
-      });
-
-    const out = [];
-    const cycle = ["数学", "物理", "英语", "数学", "物理", "英语", "语文", "其他"];
-    let guard = list.length + 10;
-    while (out.length < list.length && guard-- > 0) {
-      let added = false;
-      for (const key of cycle) {
-        if (buckets[key].length) {
-          out.push(buckets[key].shift());
-          added = true;
-        }
-      }
-      if (!added) break;
-    }
-    return out;
+    inp.click();
   }
 
-  function hydrateSidebarCounts() {
-    const catCnt = { all: papers.length, mock: 0, final: 0, mid: 0, monthly: 0 };
-    const subjCnt = { all: papers.length };
-    const gradeCnt = { all: papers.length };
-    const distCnt = {};
-
-    papers.forEach((p) => {
-      const cat = getPaperCategory(p);
-      catCnt[cat] = (catCnt[cat] || 0) + 1;
-      const s = normSubject(p.subject);
-      subjCnt[s] = (subjCnt[s] || 0) + 1;
-      const g = normGrade(p.grade);
-      gradeCnt[g] = (gradeCnt[g] || 0) + 1;
-      getDistrictList(p).forEach((d) => {
-        distCnt[d] = (distCnt[d] || 0) + 1;
-      });
-    });
-
-    document.querySelectorAll("[data-cat-cnt]").forEach((node) => {
-      node.textContent = catCnt[node.dataset.catCnt] || 0;
-    });
-    document.querySelectorAll("[data-subj-cnt]").forEach((node) => {
-      const n = subjCnt[node.dataset.subjCnt] || 0;
-      node.textContent = n;
-      const btn = node.closest("button");
-      if (btn && node.dataset.subjCnt !== "all") btn.classList.toggle("is-empty-opt", n === 0);
-    });
-    document.querySelectorAll("[data-grade-cnt]").forEach((node) => {
-      const n = gradeCnt[node.dataset.gradeCnt] || 0;
-      node.textContent = n;
-      const btn = node.closest("button");
-      if (btn && node.dataset.gradeCnt !== "all") btn.classList.toggle("is-empty-opt", n === 0);
-    });
-    document.querySelectorAll("[data-dist-cnt]").forEach((node) => {
-      const n = distCnt[node.dataset.distCnt] || 0;
-      node.textContent = n;
-      const btn = node.closest("button");
-      if (btn) btn.classList.toggle("is-empty-opt", n === 0);
-    });
+  // ==================== 导航与网址 ====================
+  const NAV = [["#/", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'], ["#/practice", "专项练习", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'], ["#/wrong", "错题本", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'], ["#/vocab", "单词本", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'], ["#/me", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']];
+  let base = "#/";
+  function drawNav() {
+    const w = E.getWrongBook().filter((x) => !x.ok).length, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0;
+    $("#nav").innerHTML = NAV.map(([h, t, d]) => { const n = h === "#/wrong" ? w : h === "#/vocab" ? v : 0; return `<a href="${h}" class="${base === h ? "on" : ""}"${base === h ? ' aria-current="page"' : ""}>${svg(d, 23)}${t}${n ? `<i>${n > 999 ? "999+" : n}</i>` : ""}</a>`; }).join("");
+    $("#prefChip").innerHTML = `${[me.grade, me.district].filter(Boolean).join(" · ") || "选年级和地区"}${E.ICO.chev}`;
   }
-
-  function syncPaperFilterUI() {
-    if (el.pCategoryStrip) {
-      el.pCategoryStrip.querySelectorAll(".track-card").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pCat === state.pCategory);
-      });
-    }
-    if (el.pSubjectFilters) {
-      el.pSubjectFilters.querySelectorAll("[data-p-subject]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pSubject === state.pSubject);
-      });
-    }
-    if (el.pStageFilters) {
-      el.pStageFilters.querySelectorAll("[data-p-stage]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pStage === state.pStage);
-      });
-    }
-    if (el.pGradeFilters) {
-      syncGradePillsVisibility(el.pGradeFilters, state.pStage, state.pGrade, "data-p-grade", () => { state.pGrade = "all"; });
-      el.pGradeFilters.querySelectorAll("[data-p-grade]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pGrade === state.pGrade);
-      });
-    }
-    if (el.pDistrictPills) {
-      el.pDistrictPills.querySelectorAll("[data-p-dist]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pDist === state.pDistrict);
-      });
-    }
-    if (el.pDistrictFilter) {
-      el.pDistrictFilter.value = state.pDistrict;
-    }
-    if (el.pYearPills) {
-      el.pYearPills.querySelectorAll("[data-p-year]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.pYear === state.pYear);
-      });
-    }
-    if (el.pYearFilter) {
-      el.pYearFilter.value = state.pYear;
-    }
-    if (el.pSortFilter) {
-      el.pSortFilter.value = state.pSort;
-    }
-    if (el.paperGrid) {
-      el.paperGrid.classList.toggle("view-list", state.pViewMode === "list");
-    }
-    if (el.viewGridBtn) el.viewGridBtn.classList.toggle("active", state.pViewMode === "grid");
-    if (el.viewListBtn) el.viewListBtn.classList.toggle("active", state.pViewMode === "list");
+  const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
+  const scrollAt = {};
+  let cur = null, internal = 0;
+  function route() {
+    const h = location.hash || "#/", parts = h.slice(2).split("?")[0].split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
+    if (cur && !cur.startsWith("#/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
+    const from = cur; cur = h;
+    if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
+    if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
+    if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
+    base = { practice: "#/practice", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    if (h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
+    const voc = base === "#/vocab";
+    view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
+    drawNav();
+    ({ "#/": drawPapers, "#/practice": drawPractice, "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    document.title = base === "#/" ? TITLE : `${NAV.find((n) => n[0] === base)[1]} - 泉城题库`;
+    const y = from && (from.startsWith("#/p/") || from === "#/do") ? scrollAt[h] || 0 : 0;
+    requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
+  const TITLE = document.title;
+  window.addEventListener("hashchange", () => { internal++; route(); });
 
-  function renderActivePaperChips() {
-    const chips = [];
-    if (state.pCategory !== "all") chips.push({ key: "pCategory", label: `考季：${CATEGORY_LABELS[state.pCategory] || state.pCategory}` });
-    if (state.pSubject !== "all") chips.push({ key: "pSubject", label: `学科：${state.pSubject}` });
-    if (state.pStage !== "all") chips.push({ key: "pStage", label: `学段：${state.pStage === "zhongkao" ? "初中" : "高中"}` });
-    if (state.pGrade !== "all") chips.push({ key: "pGrade", label: `年级：${state.pGrade}` });
-    if (state.pDistrict !== "all") chips.push({ key: "pDistrict", label: `区县：${state.pDistrict}` });
-    if (state.pYear !== "all") chips.push({ key: "pYear", label: `年份：${state.pYear === "earlier" ? "2023及更早" : state.pYear + "年"}` });
-    if (state.search.trim()) chips.push({ key: "search", label: `搜索：${state.search.trim()}` });
-
-    const hasAny = chips.length > 0;
-    if (el.pActiveChipsRow) el.pActiveChipsRow.classList.toggle("hidden", !hasAny);
-    if (el.pResetFiltersBtn) el.pResetFiltersBtn.classList.toggle("hidden", !hasAny);
-    if (el.pRailResetBtn) el.pRailResetBtn.classList.toggle("hidden", !hasAny);
-
-    if (el.pActiveChipsList) {
-      el.pActiveChipsList.innerHTML = chips
-        .map((c) => `<button type="button" class="active-filter-chip" data-clear-filter="${escapeHTML(c.key)}">${escapeHTML(c.label)} <span>×</span></button>`)
-        .join("");
-    }
-    if (el.mobileFilterLabel) {
-      el.mobileFilterLabel.textContent = hasAny
-        ? `已选 ${chips.length} 项：${chips.slice(0, 2).map((c) => c.label.split("：")[1]).join(" · ")}${chips.length > 2 ? " …" : ""}`
-        : "筛选学科 · 年级 · 济南区县 · 年份";
-    }
-  }
-
-  function renderPapers() {
-    const gradeOrder = { "七年级": 1, "八年级": 2, "九年级": 3, "高一": 4, "高二": 5, "高三": 6 };
-    let list = papers.filter((p) => {
-      if (state.pCategory !== "all" && getPaperCategory(p) !== state.pCategory) return false;
-      if (state.pStage !== "all" && p.stage !== state.pStage) return false;
-      if (state.pGrade !== "all" && normGrade(p.grade) !== state.pGrade) return false;
-      if (state.pSubject !== "all" && normSubject(p.subject) !== state.pSubject) return false;
-      if (state.pYear !== "all") {
-        if (state.pYear === "earlier") {
-          if (Number(p.year) > 2023) return false;
-        } else if (String(p.year) !== state.pYear) {
-          return false;
-        }
-      }
-      if (state.pDistrict !== "all" && !getDistrictList(p).includes(state.pDistrict)) return false;
-      if (state.search.trim()) {
-        const rawKw = state.search.trim().toLowerCase()
-          .replace(/7年级/g, "七年级").replace(/8年级/g, "八年级").replace(/9年级/g, "九年级")
-          .replace(/7上/g, "七上").replace(/7下/g, "七下")
-          .replace(/8上/g, "八上").replace(/8下/g, "八下")
-          .replace(/9上/g, "九上").replace(/9下/g, "九下");
-        const secText = (p.sections || []).map((s) => `${s.title} ${s.handout ? s.handout.title : ""}`).join(" ");
-        const tagsText = Array.isArray(p.tags) ? p.tags.join(" ") : "";
-        const baseInfo = `${p.title} ${p.shortTitle} ${p.schoolYear || ""} ${p.sourceOrg || ""} ${p.examDate || ""} ${p.examType || ""} ${p.grade} ${p.term} ${p.subject} ${p.district} ${p.year} ${p.summary} ${tagsText}`;
-        // 自动补充常用简称别名（七上/七下/八上/八下/九上/九下/初一/初二/初三 + 去“区/县”简写 + 年月短格式），确保模糊/精准搜索 100% 命中
-        const distShorts = getDistrictList(p).map((d) => d.replace(/[区县]$/, ""));
-        const distShort = distShorts[0] || "";
-        const isLower = /[七八九]下|下学期|下册|（下）|\(下\)|(?:20)?2[456]\.0?[3456]|[3456]月|一模|二模|三模|中考|适应/.test(baseInfo);
-        const isUpper = !isLower && /[七八九]上|上学期|上册|（上）|\(上\)|(?:20)?2[456]\.(0?9|10|11|12|0?1)|(9|10|11|12|1)月|期中|期末/.test(baseInfo);
-        const gShort = p.grade === "七年级" ? "七" : p.grade === "八年级" ? "八" : p.grade === "九年级" ? "九" : p.grade;
-        const cShort = p.grade === "七年级" ? "初一" : p.grade === "八年级" ? "初二" : p.grade === "九年级" ? "初三" : p.grade;
-        const semTag = isLower ? "下" : isUpper ? "上" : "";
-        // 自动注入年月全格式别名（2026.06 / 2026.6 / 26.06 / 26.6 / 2026年6月），确保简写日期如“26.6”“25.11”100% 命中
-        const dateAliases = [];
-        const dmRe = /(?:^|[^\d])(?:20)?(2[3-9])[.年](0?[1-9]|1[0-2])(?=$|[^\d])|(?:^|[^\d])20(2[3-9])-(0?[1-9]|1[0-2])(?=$|[^\d])/g;
-        let dm;
-        while ((dm = dmRe.exec(baseInfo)) !== null) {
-          const yy = dm[1] || dm[3];
-          const mNum = String(Number(dm[2] || dm[4]));
-          const mm = mNum.padStart(2, "0");
-          dateAliases.push(`20${yy}.${mm}`, `20${yy}.${mNum}`, `${yy}.${mm}`, `${yy}.${mNum}`, `20${yy}年${mNum}月`, `20${yy}年${mm}月`, `${yy}年${mNum}月`);
-        }
-        if (p.year && /^\d{4}$/.test(String(p.year))) {
-          dateAliases.push(`${String(p.year).slice(-2)}年`);
-        }
-        const alias = [
-          ...distShorts,
-          cShort,
-          semTag ? `${gShort}${semTag}` : "",
-          semTag ? `${cShort}${semTag}` : "",
-          semTag ? `${p.grade}${semTag}` : "",
-          ...distShorts.map((ds) => (semTag ? `${ds}${gShort}${semTag}` : "")),
-          ...distShorts.map((ds) => `${ds}${p.grade}`),
-          ...distShorts.map((ds) => `${ds}${p.subject}`),
-          semTag ? `${gShort}${semTag}${p.subject}` : "",
-          ...distShorts.map((ds) => `${p.year}${ds}${gShort}${semTag}${p.subject}`),
-          ...dateAliases
-        ].filter(Boolean).join(" ");
-        const hay = `${baseInfo} ${alias} ${secText}`.toLowerCase();
-        const hayCompact = hay.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
-        // 支持空格多词组合搜索，也支持连续词如“槐荫七下英语”“天桥7上期中”“25.11历城七上”“26.6市中八下”智能切词与去冗余后缀模糊匹配
-        const rawTokens = rawKw.split(/[\s,，、+/]+/).filter(Boolean);
-        const matchToken = (s) => {
-          if (!s) return true;
-          if (hay.includes(s) || hayCompact.includes(s)) return true;
-          const dmTok = s.match(/^(?:20)?(2[3-9])\.(\d{1,2})$/);
-          if (dmTok) {
-            const yy = dmTok[1];
-            const mNum = String(Number(dmTok[2]));
-            const mm = mNum.padStart(2, "0");
-            return [`${yy}.${mNum}`, `${yy}.${mm}`, `20${yy}.${mm}`, `20${yy}年${mNum}月`].some((v) => hay.includes(v) || hayCompact.includes(v));
-          }
-          const uTok = s.match(/^(?:u|unit)(\d{1,2})$/);
-          if (uTok) {
-            const un = String(Number(uTok[1]));
-            return [`u${un}`, `unit${un}`, `unit ${un}`, `第${un}单元`].some((v) => hay.includes(v) || hayCompact.includes(v));
-          }
-          return false;
-        };
-        const allHit = rawTokens.every((tk) => {
-          if (matchToken(tk)) return true;
-          const tkClean = tk.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
-          if (tkClean && matchToken(tkClean)) return true;
-          // 连续短语智能拆解（含区县/名校/年级学期/学科/考次/年月）
-          const sub = tkClean.match(/东城逸家|东南片区|东南|历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|逸家|泉景|济南|七年级|八年级|九年级|七上|七下|八上|八下|九上|九下|初一上|初一下|初二上|初二下|初三上|初三下|初一|初二|初三|高一|高二|高三|上学期|下学期|上册|下册|英语|数学|物理|语文|化学|生物|地理|历史|道法|政治|期中|期末|模拟一|模拟二|模拟三|一模|二模|三模|模拟|适应性|适应|中考|月考|统考|单元|情景运用|情景|作文|u\d+|(?:20)?2[3-9]\.\d{1,2}|202\d|(?:1[0-2]|0?[1-9])月/g);
-          if (sub && sub.length >= 2) {
-            return sub.every((s) => matchToken(s));
-          }
-          // 兜底：剥离“区/县/市/年/真题/试题/试卷/卷”后再试一次
-          const stripped = tkClean.replace(/(真题卷|试题卷|测试卷|真题|试题|试卷|卷|区|县|市)/g, "");
-          if (stripped && stripped !== tkClean && matchToken(stripped)) return true;
-          return false;
-        });
-        if (!allHit) return false;
-      }
-      return true;
-    });
-
-    if (state.pSort === "default") {
-      list = getSmartRecommendedOrder(list);
-    } else if (state.pSort === "year_desc") {
-      list = [...list].sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
-    } else if (state.pSort === "grade_asc") {
-      list = [...list].sort((a, b) => (gradeOrder[normGrade(a.grade)] || 9) - (gradeOrder[normGrade(b.grade)] || 9));
-    } else if (state.pSort === "grade_desc") {
-      list = [...list].sort((a, b) => (gradeOrder[normGrade(b.grade)] || 0) - (gradeOrder[normGrade(a.grade)] || 0));
-    } else if (state.pSort === "q_desc" && window.QuanchengExamEngine) {
-      list = [...list].sort((a, b) => window.QuanchengExamEngine.getPaperMetaCounts(b).qCount - window.QuanchengExamEngine.getPaperMetaCounts(a).qCount);
-    }
-
-    const matchedQ = list.reduce((sum, p) => {
-      const c = window.QuanchengExamEngine ? window.QuanchengExamEngine.getPaperMetaCounts(p) : { qCount: 0, writingCount: 0 };
-      return sum + c.qCount + c.writingCount;
-    }, 0);
-    el.pResultsCountText.innerHTML = `共筛选出 <strong>${list.length}</strong> 套济南真题 · 含 <strong>${matchedQ.toLocaleString("en-US")}</strong> 道精析题`;
-    syncPaperFilterUI();
-    renderActivePaperChips();
-
-    if (list.length === 0) {
-      el.paperGrid.innerHTML = "";
-      el.pEmptyState.classList.remove("hidden");
-      return;
-    }
-    el.pEmptyState.classList.add("hidden");
-    el.paperGrid.innerHTML = list.map(buildPaperCardHTML).join("");
-  }
-
-  function resetPaperFilters() {
-    state.pCategory = "all";
-    state.pStage = "all";
-    state.pGrade = "all";
-    state.pSubject = "all";
-    state.pYear = "all";
-    state.pDistrict = "all";
-    state.pSort = "default";
-    state.search = "";
-    el.searchInput.value = "";
-    el.clearSearchBtn.classList.add("hidden");
-    renderPapers();
-  }
-
-  function toggleFavPaper(id) {
-    if (!state.user) {
-      showToast("请先使用手机号登录后再收藏真题套卷");
-      openAuthModal();
-      return false;
-    }
-    const idx = state.favPapers.indexOf(id);
-    if (idx >= 0) {
-      state.favPapers.splice(idx, 1);
-      showToast("已取消收藏本套试卷");
-    } else {
-      state.favPapers.push(id);
-      showToast("试卷已加入我的收藏");
-    }
-    saveJSON(STORAGE_FAV_P_KEY, state.favPapers);
-    updateFavCounts();
-    if (state.view === "papers") renderPapers();
-    if (state.view === "favorites") renderFavoritesView();
-    return state.favPapers.includes(id);
-  }
-
-  // ==================== 智能错题本渲染 ====================
-  function renderWrongBook() {
-    const engine = window.QuanchengExamEngine;
-    const all = engine ? engine.getWrongBook() : [];
-    const list = all.filter((it) => {
-      if (state.wbGrade !== "all" && it.grade !== state.wbGrade) return false;
-      if (state.search.trim()) {
-        const kw = state.search.trim().toLowerCase();
-        const hay = `${it.paperTitle} ${it.secTitle} ${it.stem} ${it.analysis} ${it.keyPoint} ${it.district}`.toLowerCase();
-        if (!hay.includes(kw)) return false;
-      }
-      return true;
-    });
-
-    el.wbSummaryText.textContent = all.length > 0
-      ? `累计收录 ${all.length} 道待攻克错题（当前筛选 ${list.length} 题），支持回到原卷定位重做或一键导出个人错题 Word 讲义。`
-      : "在任意真题套卷中交卷批改或核对大题后，答错与未答的题目将自动沉淀于此，保留原卷插图与名师精析。";
-
-    if (list.length === 0) {
-      el.wrongbookList.innerHTML = "";
-      el.wbEmptyState.classList.remove("hidden");
-      return;
-    }
-
-    el.wbEmptyState.classList.add("hidden");
-    el.wrongbookList.innerHTML = list.map((it) => {
-      const svg = it.visualId && engine ? engine.getIllustrationSVG(it.visualId) : "";
-      const cleanStem = svg ? String(it.stem || "").replace(/^【图片情景：[^】]+】\s*/u, "") : it.stem;
-      return `
-        <article class="wb-card" data-wb-id="${escapeHTML(it.id)}">
-          <div class="wb-card-top">
-            <div class="card-tags">
-              <span class="tag tag-year">${escapeHTML(it.year)}年</span>
-              <span class="tag tag-grade">${escapeHTML(it.grade)}</span>
-              <span class="tag tag-district">${escapeHTML(it.district)}</span>
-              <span class="tag tag-wrong-cnt">错 ${it.wrongCount || 1} 次</span>
-            </div>
-            <span class="wb-source">${escapeHTML(it.paperTitle)} · ${escapeHTML(it.secTitle)} · 第 ${escapeHTML(it.qNum)} 题</span>
-          </div>
-
-          <div class="wb-card-body ${svg ? "has-pic" : ""}">
-            ${svg ? `
-              <figure class="wb-figure" data-wb-zoom="${escapeHTML(it.visualId)}" data-wb-zoom-title="错题配图 · 第 ${escapeHTML(it.qNum)} 题">
-                ${svg}
-              </figure>
-            ` : ""}
-            <div class="wb-content-right">
-              <div class="wb-stem">${escapeHTML(cleanStem).replace(/\n/g, "<br>")}</div>
-              <div class="wb-compare-row">
-                <span class="wb-wrong-ans">曾答：${escapeHTML(it.userWrongAnswer || "未作答")}</span>
-                <span class="wb-right-ans">正解：${escapeHTML(String(it.answer || "").split("|").join(" / "))}</span>
-              </div>
-              ${it.analysis ? `<div class="wb-analysis"><strong>精析：</strong>${escapeHTML(it.analysis)}</div>` : ""}
-              ${it.keyPoint ? `<div class="wb-keypoint"><strong>考点：</strong>${escapeHTML(it.keyPoint)}</div>` : ""}
-            </div>
-          </div>
-
-          <div class="wb-card-actions">
-            <button type="button" class="btn btn-outline btn-xs" data-wb-goto="${escapeHTML(it.paperId)}::${escapeHTML(it.secId)}::${escapeHTML(it.qNum)}">
-              回到原卷定位本题
-            </button>
-            <button type="button" class="btn btn-primary btn-xs" data-wb-mastered="${escapeHTML(it.id)}">
-              已掌握，移出错题本
-            </button>
-          </div>
-        </article>
-      `;
-    }).join("");
-  }
-
-  // ==================== 单题精选渲染 ====================
-  function buildQuestionCardHTML(q) {
-    const isFav = state.favQuestions.includes(q.id);
-    return `
-      <article class="question-card" data-qid="${escapeHTML(q.id)}">
-        <div>
-          <div class="card-top">
-            <div class="card-tags">
-              <span class="tag tag-year">${escapeHTML(q.year)}年</span>
-              <span class="tag tag-grade">${escapeHTML(q.grade)}</span>
-              <span class="tag tag-subject">${escapeHTML(q.subject)}</span>
-              <span class="tag tag-diff-${escapeHTML(q.difficulty)}">${escapeHTML(q.difficulty)}</span>
-            </div>
-            <button class="card-fav-btn ${isFav ? "active" : ""}" data-fav-q="${escapeHTML(q.id)}" title="收藏试题">
-              ${isFav ? "★" : "☆"}
-            </button>
-          </div>
-          <h3 class="card-title">${escapeHTML(q.title)}</h3>
-          <p class="card-excerpt">${escapeHTML(q.content)}</p>
-        </div>
-        <div class="card-footer">
-          <span>${escapeHTML(q.district)} · ${escapeHTML(q.knowledgePoint)}</span>
-          <span class="card-action">查看精析 →</span>
-        </div>
-      </article>
-    `;
-  }
-
-  function renderQuestions() {
-    const list = questions.filter((q) => {
-      if (state.qStage !== "all" && q.stage !== state.qStage) return false;
-      if (state.qGrade !== "all" && q.grade !== state.qGrade) return false;
-      if (state.qSubject !== "all" && q.subject !== state.qSubject) return false;
-      if (state.qYear !== "all" && String(q.year) !== state.qYear) return false;
-      if (state.qDistrict !== "all" && !getDistrictList(q).includes(state.qDistrict)) return false;
-      if (state.qDifficulty !== "all" && q.difficulty !== state.qDifficulty) return false;
-      if (state.search.trim()) {
-        const kw = state.search.trim().toLowerCase();
-        const hay = `${q.title} ${q.content} ${q.grade} ${q.subject} ${q.district} ${q.knowledgePoint} ${q.year}`.toLowerCase();
-        if (!hay.includes(kw)) return false;
-      }
-      return true;
-    });
-
-    el.resultsCountText.textContent = `共找到 ${list.length} 道济南精选试题`;
-    const hasFilter =
-      state.qStage !== "all" || state.qGrade !== "all" || state.qSubject !== "all" ||
-      state.qYear !== "all" || state.qDistrict !== "all" || state.qDifficulty !== "all" || state.search.trim() !== "";
-    el.resetFiltersBtn.classList.toggle("hidden", !hasFilter);
-
-    if (list.length === 0) {
-      el.questionGrid.innerHTML = "";
-      el.emptyState.classList.remove("hidden");
-      return;
-    }
-    el.emptyState.classList.add("hidden");
-    el.questionGrid.innerHTML = list.map(buildQuestionCardHTML).join("");
-  }
-
-  function resetQuestionFilters() {
-    state.qStage = "all"; state.qGrade = "all"; state.qSubject = "all";
-    state.qYear = "all"; state.qDistrict = "all"; state.qDifficulty = "all";
-    state.search = "";
-    el.searchInput.value = "";
-    el.clearSearchBtn.classList.add("hidden");
-    el.yearFilter.value = "all"; el.districtFilter.value = "all"; el.difficultyFilter.value = "all";
-    el.qStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.stage === "all"));
-    el.qGradeFilters.querySelectorAll(".pill").forEach((p) => { p.classList.remove("hidden"); p.classList.toggle("active", p.dataset.grade === "all"); });
-    el.qSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.subject === "all"));
-    renderQuestions();
-  }
-
-  // ==================== 电子教材渲染 ====================
-  function buildTextbookCardHTML(tb) {
-    const isFav = state.favTextbooks.includes(tb.id);
-    return `
-      <article class="textbook-card" data-tbid="${escapeHTML(tb.id)}">
-        <div class="book-cover" data-color="${escapeHTML(tb.color || "blue")}">
-          <div class="book-cover-top">
-            <span class="book-edition">${escapeHTML(tb.edition)}</span>
-            <span class="book-audio-badge">在线听读</span>
-          </div>
-          <div class="book-cover-main">
-            <div class="book-cover-grade">${escapeHTML(tb.grade)} · ${escapeHTML(tb.term)}</div>
-            <div class="book-cover-subject">${escapeHTML(tb.subject)}</div>
-          </div>
-        </div>
-        <div class="book-body">
-          <div>
-            <h3 class="book-title">${escapeHTML(tb.title)}</h3>
-            <p class="book-meta">${escapeHTML(tb.jinanNote)} · 共 ${tb.chapters.length} 节课文</p>
-          </div>
-          <div class="book-actions">
-            <button class="card-fav-btn ${isFav ? "active" : ""}" data-fav-tb="${escapeHTML(tb.id)}" title="加入书架">
-              ${isFav ? "★ 书架" : "☆ 书架"}
-            </button>
-            <div class="book-action-group">
-              <button class="btn btn-outline btn-xs" data-open-tb="${escapeHTML(tb.id)}">在线阅读</button>
-              <button class="btn btn-primary btn-xs" data-listen-tb="${escapeHTML(tb.id)}">听读</button>
-            </div>
-          </div>
-        </div>
-      </article>
-    `;
-  }
-
-  function renderTextbooks() {
-    const list = textbooks.filter((tb) => {
-      if (state.tbStage !== "all" && tb.stage !== state.tbStage) return false;
-      if (state.tbGrade !== "all" && tb.grade !== state.tbGrade) return false;
-      if (state.tbSubject !== "all" && tb.subject !== state.tbSubject) return false;
-      if (state.tbTerm !== "all" && tb.term !== state.tbTerm) return false;
-      if (state.tbEdition !== "all" && tb.edition !== state.tbEdition) return false;
-      if (state.search.trim()) {
-        const kw = state.search.trim().toLowerCase();
-        const chText = tb.chapters.map((c) => `${c.unit} ${c.title}`).join(" ");
-        const hay = `${tb.title} ${tb.grade} ${tb.term} ${tb.subject} ${tb.edition} ${tb.jinanNote} ${chText}`.toLowerCase();
-        if (!hay.includes(kw)) return false;
-      }
-      return true;
-    });
-
-    el.tbResultsCountText.textContent = `共找到 ${list.length} 册同步电子教材（支持在线阅读与语音听读）`;
-    const hasFilter =
-      state.tbStage !== "all" || state.tbGrade !== "all" || state.tbSubject !== "all" ||
-      state.tbTerm !== "all" || state.tbEdition !== "all" || state.search.trim() !== "";
-    el.tbResetFiltersBtn.classList.toggle("hidden", !hasFilter);
-
-    if (list.length === 0) {
-      el.textbookGrid.innerHTML = "";
-      el.tbEmptyState.classList.remove("hidden");
-      return;
-    }
-    el.tbEmptyState.classList.add("hidden");
-    el.textbookGrid.innerHTML = list.map(buildTextbookCardHTML).join("");
-  }
-
-  function resetTextbookFilters() {
-    state.tbStage = "all"; state.tbGrade = "all"; state.tbSubject = "all";
-    state.tbTerm = "all"; state.tbEdition = "all"; state.search = "";
-    el.searchInput.value = "";
-    el.clearSearchBtn.classList.add("hidden");
-    el.tbTermFilter.value = "all"; el.tbEditionFilter.value = "all";
-    el.tbStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.tbStage === "all"));
-    el.tbGradeFilters.querySelectorAll(".pill").forEach((p) => { p.classList.remove("hidden"); p.classList.toggle("active", p.dataset.tbGrade === "all"); });
-    el.tbSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.tbSubject === "all"));
-    renderTextbooks();
-  }
-
-  // ==================== 收藏页渲染 ====================
-  function renderFavoritesView() {
-    const favPs = papers.filter((p) => state.favPapers.includes(p.id));
-    const favTbs = textbooks.filter((tb) => state.favTextbooks.includes(tb.id));
-    const favQs = questions.filter((q) => state.favQuestions.includes(q.id));
-
-    el.favPCountText.textContent = `${favPs.length} 套`;
-    el.favTbCountText.textContent = `${favTbs.length} 册`;
-    el.favQCountText.textContent = `${favQs.length} 题`;
-
-    el.favPEmpty.classList.toggle("hidden", favPs.length > 0);
-    el.favPaperGrid.innerHTML = favPs.map(buildPaperCardHTML).join("");
-
-    el.favTbEmpty.classList.toggle("hidden", favTbs.length > 0);
-    el.favTextbookGrid.innerHTML = favTbs.map(buildTextbookCardHTML).join("");
-
-    el.favQEmpty.classList.toggle("hidden", favQs.length > 0);
-    el.favQuestionGrid.innerHTML = favQs.map(buildQuestionCardHTML).join("");
-  }
-
-  function toggleFavQuestion(id) {
-    if (!state.user) { showToast("请先使用手机号登录后再收藏试题"); openAuthModal(); return; }
-    const idx = state.favQuestions.indexOf(id);
-    if (idx >= 0) { state.favQuestions.splice(idx, 1); showToast("已取消试题收藏"); }
-    else { state.favQuestions.push(id); showToast("试题收藏成功"); }
-    saveJSON(STORAGE_FAV_Q_KEY, state.favQuestions);
-    updateFavCounts();
-    if (state.view === "questions") renderQuestions();
-    if (state.view === "favorites") renderFavoritesView();
-    if (state.activeQuestionId === id) {
-      el.modalFavBtn.textContent = state.favQuestions.includes(id) ? "★ 已收藏" : "☆ 收藏本题";
-    }
-  }
-
-  function toggleFavTextbook(id) {
-    if (!state.user) { showToast("请先使用手机号登录后再加入书架"); openAuthModal(); return; }
-    const idx = state.favTextbooks.indexOf(id);
-    if (idx >= 0) { state.favTextbooks.splice(idx, 1); showToast("已移出书架"); }
-    else { state.favTextbooks.push(id); showToast("已加入我的书架"); }
-    saveJSON(STORAGE_FAV_TB_KEY, state.favTextbooks);
-    updateFavCounts();
-    if (state.view === "textbooks") renderTextbooks();
-    if (state.view === "favorites") renderFavoritesView();
-    if (state.activeTextbookId === id) {
-      el.tbFavBtn.textContent = state.favTextbooks.includes(id) ? "★ 已在书架" : "☆ 加入书架";
-    }
-  }
-
-  // ==================== 题目详情弹窗 ====================
-  function openQuestionModal(id) {
-    const q = questions.find((item) => item.id === id);
-    if (!q) return;
-    state.activeQuestionId = id;
-
-    el.modalBadges.innerHTML = `
-      <span class="tag tag-year">${escapeHTML(q.year)}年</span>
-      <span class="tag tag-stage">${escapeHTML(q.stageLabel)}</span>
-      <span class="tag tag-grade">${escapeHTML(q.grade)}</span>
-      <span class="tag tag-subject">${escapeHTML(q.subject)}</span>
-      <span class="tag tag-diff-${escapeHTML(q.difficulty)}">${escapeHTML(q.difficulty)}</span>
-    `;
-    el.modalTitle.textContent = q.title;
-    el.modalMeta.textContent = `${q.year}年 · ${q.district} · 考点：${q.knowledgePoint}`;
-    el.modalContent.textContent = q.content;
-
-    const svg = q.visualId && window.QuanchengExamEngine ? window.QuanchengExamEngine.getIllustrationSVG(q.visualId) : "";
-    if (svg && el.modalVisualBox) {
-      el.modalVisualBox.innerHTML = svg;
-      el.modalVisualBox.classList.remove("hidden");
-    } else if (el.modalVisualBox) {
-      el.modalVisualBox.innerHTML = "";
-      el.modalVisualBox.classList.add("hidden");
-    }
-
-    if (q.options && q.options.length > 0) {
-      el.modalOptions.classList.remove("hidden");
-      el.modalOptions.innerHTML = q.options.map((opt) => `<div class="option-item">${escapeHTML(opt)}</div>`).join("");
-    } else {
-      el.modalOptions.classList.add("hidden");
-      el.modalOptions.innerHTML = "";
-    }
-
-    if (el.modalGotoPaperBtn) {
-      el.modalGotoPaperBtn.classList.toggle("hidden", !q.paperId);
-    }
-
-    renderModalAnswerState(id);
-    el.modalFavBtn.textContent = state.favQuestions.includes(id) ? "★ 已收藏" : "☆ 收藏本题";
-    el.questionModal.classList.remove("hidden");
-  }
-
-  function renderModalAnswerState(id) {
-    const q = questions.find((item) => item.id === id);
-    if (!q) return;
-    if (state.user) {
-      el.answerLocked.classList.add("hidden");
-      el.answerUnlocked.classList.remove("hidden");
-      el.modalAnswerText.textContent = `参考答案：${q.answer}`;
-      el.modalAnalysisText.textContent = q.analysis;
-    } else {
-      el.answerLocked.classList.remove("hidden");
-      el.answerUnlocked.classList.add("hidden");
-    }
-  }
-
-  // ==================== 电子教材阅读与在线听读 ====================
-  function stopAudio() {
-    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-    if (state.htmlAudio) {
-      state.htmlAudio.pause();
-      state.htmlAudio.currentTime = 0;
-      state.htmlAudio = null;
-    }
-    state.isSpeaking = false;
-    state.isPaused = false;
-    updateAudioControlsUI("点击“在线听读”即可朗读当前课文");
-  }
-
-  function updateAudioControlsUI(statusText) {
-    el.audioStatusText.textContent = statusText;
-    el.audioDot.classList.toggle("playing", state.isSpeaking && !state.isPaused);
-    el.audioPlayBtn.classList.toggle("hidden", state.isSpeaking && !state.isPaused);
-    el.audioPlayBtn.textContent = state.isPaused ? "▶ 继续听读" : "▶ 在线听读";
-    el.audioPauseBtn.classList.toggle("hidden", !state.isSpeaking || state.isPaused);
-  }
-
-  function playCurrentChapterAudio() {
-    const tb = textbooks.find((b) => b.id === state.activeTextbookId);
-    if (!tb) return;
-    const ch = tb.chapters[state.activeChapterIdx];
-    if (!ch) return;
-
-    if (state.activeChapterIdx > 0 && !state.user) {
-      showToast("请先使用手机号登录解锁本节听读");
-      openAuthModal();
-      return;
-    }
-    const rate = parseFloat(el.audioSpeedSelect.value) || 1;
-    if (ch.audioUrl) {
-      if (state.isPaused && state.htmlAudio) {
-        state.htmlAudio.playbackRate = rate;
-        state.htmlAudio.play();
-        state.isPaused = false;
-        state.isSpeaking = true;
-        updateAudioControlsUI(`正在播放课文原声：${ch.title}`);
-        return;
-      }
-      stopAudio();
-      const audio = new Audio(ch.audioUrl);
-      audio.playbackRate = rate;
-      state.htmlAudio = audio;
-      audio.onended = () => stopAudio();
-      audio.onerror = () => {
-        showToast("音频加载失败，已自动切换为 AI 语音朗读");
-        speakWithTTS(ch, rate);
-      };
-      audio.play();
-      state.isSpeaking = true;
-      state.isPaused = false;
-      updateAudioControlsUI(`正在播放课文原声：${ch.title}`);
-      return;
-    }
-    if (state.isPaused && "speechSynthesis" in window) {
-      window.speechSynthesis.resume();
-      state.isPaused = false;
-      updateAudioControlsUI(`正在朗读：${ch.title}（${rate}x）`);
-      return;
-    }
-    speakWithTTS(ch, rate);
-  }
-
-  function speakWithTTS(ch, rate) {
-    if (!("speechSynthesis" in window)) {
-      showToast("当前浏览器暂不支持内置语音朗读");
-      return;
-    }
-    stopAudio();
-    const utter = new SpeechSynthesisUtterance(`${ch.title}。${ch.content}`);
-    utter.lang = ch.lang || "zh-CN";
-    utter.rate = rate;
-    utter.onstart = () => { state.isSpeaking = true; state.isPaused = false; updateAudioControlsUI(`正在朗读：${ch.title}（${rate}x）`); };
-    utter.onend = () => { state.isSpeaking = false; state.isPaused = false; updateAudioControlsUI("本课朗读已完成，可切换下一课"); };
-    utter.onerror = () => { state.isSpeaking = false; state.isPaused = false; updateAudioControlsUI("朗读已停止"); };
-    window.speechSynthesis.speak(utter);
-  }
-
-  function pauseAudio() {
-    if (state.htmlAudio && !state.htmlAudio.paused) {
-      state.htmlAudio.pause();
-      state.isPaused = true;
-      updateAudioControlsUI("已暂停播放");
-      return;
-    }
-    if ("speechSynthesis" in window && state.isSpeaking) {
-      window.speechSynthesis.pause();
-      state.isPaused = true;
-      updateAudioControlsUI("已暂停朗读");
-    }
-  }
-
-  function openTextbookModal(id, autoListen) {
-    const tb = textbooks.find((b) => b.id === id);
-    if (!tb) return;
-    stopAudio();
-    state.activeTextbookId = id;
-    state.activeChapterIdx = 0;
-
-    el.tbModalTitle.textContent = tb.title;
-    el.tbModalSubtitle.textContent = `${tb.grade} · ${tb.term} · ${tb.edition} · ${tb.jinanNote}`;
-    el.tbFavBtn.textContent = state.favTextbooks.includes(id) ? "★ 已在书架" : "☆ 加入书架";
-
-    renderChapterSidebar(tb);
-    renderActiveChapter();
-    el.textbookModal.classList.remove("hidden");
-    if (autoListen) setTimeout(() => playCurrentChapterAudio(), 150);
-  }
-
-  function renderChapterSidebar(tb) {
-    el.readerChapterList.innerHTML = tb.chapters.map((ch, idx) => {
-      const isLocked = idx > 0 && !state.user;
-      const badge = idx === 0
-        ? `<span class="chapter-free-tag">试读/听</span>`
-        : isLocked ? `<span class="chapter-lock-tag">需登录</span>` : `<span class="chapter-free-tag">已解锁</span>`;
-      return `
-        <button class="chapter-nav-item ${idx === state.activeChapterIdx ? "active" : ""}" data-ch-idx="${idx}">
-          <div class="chapter-nav-top"><span>${escapeHTML(ch.unit)}</span>${badge}</div>
-          <div class="chapter-nav-title">${escapeHTML(ch.title)}</div>
-        </button>
-      `;
-    }).join("");
-  }
-
-  function renderActiveChapter() {
-    const tb = textbooks.find((b) => b.id === state.activeTextbookId);
-    if (!tb) return;
-    const ch = tb.chapters[state.activeChapterIdx];
-    if (!ch) return;
-
-    renderChapterSidebar(tb);
-    el.chapterTitle.textContent = ch.title;
-    el.chapterMeta.textContent = `${ch.unit} · 朗读语种：${ch.lang === "en-US" ? "英语（标准）" : "中文普通话"}`;
-    el.chapterText.style.fontSize = `${state.readerFontSize}px`;
-
-    const isLocked = state.activeChapterIdx > 0 && !state.user;
-    el.chapterLocked.classList.toggle("hidden", !isLocked);
-    el.chapterUnlockedArea.classList.toggle("hidden", isLocked);
-    if (!isLocked) {
-      el.chapterText.textContent = ch.content;
-      el.chapterNotes.textContent = ch.notes || "本课笔记整理中。";
-    }
-  }
-
-  // ==================== 手机号注册 / 登录 ====================
-  function openAuthModal() {
-    el.phoneError.classList.add("hidden");
-    el.codeError.classList.add("hidden");
-    el.authModal.classList.remove("hidden");
-  }
-
-  function closeAuthModal() {
-    el.authModal.classList.add("hidden");
-  }
-
-  // ==================== 事件绑定 ====================
-  el.navTabs.forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
-  el.mobileStageBtns.forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
-  el.brandHome.addEventListener("click", (e) => { e.preventDefault(); setView("papers"); });
-
-  el.searchInput.addEventListener("input", (e) => {
-    state.search = e.target.value;
-    el.clearSearchBtn.classList.toggle("hidden", !state.search.trim());
-    if (state.view === "papers") renderPapers();
-    if (state.view === "wrongbook") renderWrongBook();
-    if (state.view === "questions") renderQuestions();
-    if (state.view === "textbooks") renderTextbooks();
-  });
-  el.clearSearchBtn.addEventListener("click", () => {
-    state.search = "";
-    el.searchInput.value = "";
-    el.clearSearchBtn.classList.add("hidden");
-    if (state.view === "papers") renderPapers();
-    if (state.view === "wrongbook") renderWrongBook();
-    if (state.view === "questions") renderQuestions();
-    if (state.view === "textbooks") renderTextbooks();
-  });
-
-  if (el.searchGoBtn) {
-    el.searchGoBtn.addEventListener("click", () => {
-      state.search = el.searchInput.value;
-      el.clearSearchBtn.classList.toggle("hidden", !state.search.trim());
-      if (state.view === "papers") renderPapers();
-      if (state.view === "wrongbook") renderWrongBook();
-      if (state.view === "questions") renderQuestions();
-      if (state.view === "textbooks") renderTextbooks();
-    });
-  }
-  if (el.heroHotRow) {
-    el.heroHotRow.addEventListener("click", (e) => {
-      const chip = e.target.closest("[data-hot-kw]");
-      if (!chip) return;
-      const kw = chip.dataset.hotKw || "";
-      state.search = kw;
-      el.searchInput.value = kw;
-      el.clearSearchBtn.classList.toggle("hidden", !kw.trim());
-      if (state.view !== "papers") setView("papers");
-      else renderPapers();
-    });
-  }
-
-  // 考季直通车 & 侧边精密筛选栏
-  if (el.pCategoryStrip) {
-    el.pCategoryStrip.addEventListener("click", (e) => {
-      const card = e.target.closest("[data-p-cat]");
-      if (!card) return;
-      state.pCategory = card.dataset.pCat;
-      renderPapers();
-    });
-  }
-  if (el.mobileFilterToggle && el.paperFilterRail) {
-    el.mobileFilterToggle.addEventListener("click", () => {
-      const isOpen = el.paperFilterRail.classList.toggle("mobile-open");
-      el.mobileFilterToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-  }
-  el.pStageFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest("[data-p-stage]"); if (!pill) return;
-    state.pStage = pill.dataset.pStage;
-    renderPapers();
-  });
-  el.pGradeFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest("[data-p-grade]"); if (!pill) return;
-    state.pGrade = pill.dataset.pGrade;
-    renderPapers();
-  });
-  el.pSubjectFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest("[data-p-subject]"); if (!pill) return;
-    state.pSubject = pill.dataset.pSubject;
-    renderPapers();
-  });
-  if (el.pDistrictPills) {
-    el.pDistrictPills.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-p-dist]"); if (!btn) return;
-      state.pDistrict = btn.dataset.pDist;
-      renderPapers();
-    });
-  }
-  if (el.pYearPills) {
-    el.pYearPills.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-p-year]"); if (!btn) return;
-      state.pYear = btn.dataset.pYear;
-      renderPapers();
-    });
-  }
-  el.pYearFilter.addEventListener("change", (e) => { state.pYear = e.target.value; renderPapers(); });
-  el.pDistrictFilter.addEventListener("change", (e) => { state.pDistrict = e.target.value; renderPapers(); });
-  if (el.pSortFilter) el.pSortFilter.addEventListener("change", (e) => { state.pSort = e.target.value; renderPapers(); });
-  if (el.viewGridBtn) el.viewGridBtn.addEventListener("click", () => { state.pViewMode = "grid"; syncPaperFilterUI(); });
-  if (el.viewListBtn) el.viewListBtn.addEventListener("click", () => { state.pViewMode = "list"; syncPaperFilterUI(); });
-  if (el.pActiveChipsList) {
-    el.pActiveChipsList.addEventListener("click", (e) => {
-      const chip = e.target.closest("[data-clear-filter]");
-      if (!chip) return;
-      const k = chip.dataset.clearFilter;
-      if (k === "search") {
-        state.search = "";
-        el.searchInput.value = "";
-        el.clearSearchBtn.classList.add("hidden");
-      } else if (k in state) {
-        state[k] = "all";
-      }
-      renderPapers();
-    });
-  }
-  if (el.pRailResetBtn) el.pRailResetBtn.addEventListener("click", resetPaperFilters);
-  el.pResetFiltersBtn.addEventListener("click", resetPaperFilters);
-  el.pEmptyResetBtn.addEventListener("click", resetPaperFilters);
-
-  function handlePaperGridClick(e) {
-    const favBtn = e.target.closest("[data-fav-p]");
-    if (favBtn) { e.stopPropagation(); toggleFavPaper(favBtn.dataset.favP); return; }
-    const dlBlank = e.target.closest("[data-dl-blank]");
-    if (dlBlank) { e.stopPropagation(); if (window.QuanchengExamEngine) window.QuanchengExamEngine.downloadPaperWord(dlBlank.dataset.dlBlank, "blank"); return; }
-    const dlFull = e.target.closest("[data-dl-full]");
-    if (dlFull) { e.stopPropagation(); if (window.QuanchengExamEngine) window.QuanchengExamEngine.downloadPaperWord(dlFull.dataset.dlFull, "full"); return; }
-    const expBtn = e.target.closest("[data-open-export]");
-    if (expBtn) { e.stopPropagation(); if (window.QuanchengExamEngine) window.QuanchengExamEngine.openExportModal(expBtn.dataset.openExport); return; }
-    const openBtn = e.target.closest("[data-open-paper]");
-    if (openBtn) { e.stopPropagation(); if (window.QuanchengExamEngine) window.QuanchengExamEngine.openPaper(openBtn.dataset.openPaper); return; }
-    const card = e.target.closest("[data-pid]");
-    if (card && window.QuanchengExamEngine) window.QuanchengExamEngine.openPaper(card.dataset.pid);
-  }
-  el.paperGrid.addEventListener("click", handlePaperGridClick);
-  el.favPaperGrid.addEventListener("click", handlePaperGridClick);
-
-  // 错题本事件
-  if (el.wbGradeFilters) {
-    el.wbGradeFilters.addEventListener("click", (e) => {
-      const pill = e.target.closest(".pill"); if (!pill) return;
-      state.wbGrade = pill.dataset.wbGrade;
-      el.wbGradeFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-      pill.classList.add("active");
-      renderWrongBook();
-    });
-  }
-  if (el.wbExportWordBtn) {
-    el.wbExportWordBtn.addEventListener("click", () => {
-      if (window.QuanchengExamEngine) window.QuanchengExamEngine.downloadWrongBookWord();
-    });
-  }
-  if (el.wbClearAllBtn) {
-    el.wbClearAllBtn.addEventListener("click", () => {
-      if (window.QuanchengExamEngine) {
-        window.QuanchengExamEngine.clearWrongBook();
-        renderWrongBook();
-        showToast("已清空错题本");
-      }
-    });
-  }
-  if (el.wbGoPracticeBtn) {
-    el.wbGoPracticeBtn.addEventListener("click", () => setView("papers"));
-  }
-  if (el.wrongbookList) {
-    el.wrongbookList.addEventListener("click", (e) => {
-      const zoom = e.target.closest("[data-wb-zoom]");
-      if (zoom && window.QuanchengExamEngine) {
-        window.QuanchengExamEngine.openZoomModal(zoom.dataset.wbZoom, zoom.dataset.wbZoomTitle, zoom);
-        return;
-      }
-      const goBtn = e.target.closest("[data-wb-goto]");
-      if (goBtn && window.QuanchengExamEngine) {
-        const [pid, sid, qnum] = goBtn.dataset.wbGoto.split("::");
-        window.QuanchengExamEngine.openPaper(pid, sid, qnum);
-        return;
-      }
-      const masterBtn = e.target.closest("[data-wb-mastered]");
-      if (masterBtn && window.QuanchengExamEngine) {
-        window.QuanchengExamEngine.removeWrongItem(masterBtn.dataset.wbMastered);
-        renderWrongBook();
-        showToast("太棒了！已将该题移出错题本");
-      }
-    });
-  }
-
-  // 单题筛选
-  el.qStageFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.qStage = pill.dataset.stage;
-    el.qStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    syncGradePillsVisibility(el.qGradeFilters, state.qStage, state.qGrade, "data-grade", () => { state.qGrade = "all"; });
-    renderQuestions();
-  });
-  el.qGradeFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.qGrade = pill.dataset.grade;
-    el.qGradeFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    renderQuestions();
-  });
-  el.qSubjectFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.qSubject = pill.dataset.subject;
-    el.qSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    renderQuestions();
-  });
-  el.yearFilter.addEventListener("change", (e) => { state.qYear = e.target.value; renderQuestions(); });
-  el.districtFilter.addEventListener("change", (e) => { state.qDistrict = e.target.value; renderQuestions(); });
-  el.difficultyFilter.addEventListener("change", (e) => { state.qDifficulty = e.target.value; renderQuestions(); });
-  el.resetFiltersBtn.addEventListener("click", resetQuestionFilters);
-  el.emptyResetBtn.addEventListener("click", resetQuestionFilters);
-
-  // 教材筛选
-  el.tbStageFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.tbStage = pill.dataset.tbStage;
-    el.tbStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    syncGradePillsVisibility(el.tbGradeFilters, state.tbStage, state.tbGrade, "data-tb-grade", () => { state.tbGrade = "all"; });
-    renderTextbooks();
-  });
-  el.tbGradeFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.tbGrade = pill.dataset.tbGrade;
-    el.tbGradeFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    renderTextbooks();
-  });
-  el.tbSubjectFilters.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill"); if (!pill) return;
-    state.tbSubject = pill.dataset.tbSubject;
-    el.tbSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    pill.classList.add("active");
-    renderTextbooks();
-  });
-  el.tbTermFilter.addEventListener("change", (e) => { state.tbTerm = e.target.value; renderTextbooks(); });
-  el.tbEditionFilter.addEventListener("change", (e) => { state.tbEdition = e.target.value; renderTextbooks(); });
-  el.tbResetFiltersBtn.addEventListener("click", resetTextbookFilters);
-  el.tbEmptyResetBtn.addEventListener("click", resetTextbookFilters);
-
-  function handleQuestionGridClick(e) {
-    const favBtn = e.target.closest("[data-fav-q]");
-    if (favBtn) { e.stopPropagation(); toggleFavQuestion(favBtn.dataset.favQ); return; }
-    const card = e.target.closest("[data-qid]");
-    if (card) openQuestionModal(card.dataset.qid);
-  }
-  el.questionGrid.addEventListener("click", handleQuestionGridClick);
-  el.favQuestionGrid.addEventListener("click", handleQuestionGridClick);
-
-  function handleTextbookGridClick(e) {
-    const favBtn = e.target.closest("[data-fav-tb]");
-    if (favBtn) { e.stopPropagation(); toggleFavTextbook(favBtn.dataset.favTb); return; }
-    const listenBtn = e.target.closest("[data-listen-tb]");
-    if (listenBtn) { e.stopPropagation(); openTextbookModal(listenBtn.dataset.listenTb, true); return; }
-    const openBtn = e.target.closest("[data-open-tb]");
-    if (openBtn) { e.stopPropagation(); openTextbookModal(openBtn.dataset.openTb, false); return; }
-    const card = e.target.closest("[data-tbid]");
-    if (card) openTextbookModal(card.dataset.tbid, false);
-  }
-  el.textbookGrid.addEventListener("click", handleTextbookGridClick);
-  el.favTextbookGrid.addEventListener("click", handleTextbookGridClick);
-
-  // 题目弹窗
-  el.closeQuestionModal.addEventListener("click", () => { el.questionModal.classList.add("hidden"); state.activeQuestionId = null; });
-  el.modalDoneBtn.addEventListener("click", () => { el.questionModal.classList.add("hidden"); state.activeQuestionId = null; });
-  el.modalFavBtn.addEventListener("click", () => { if (state.activeQuestionId) toggleFavQuestion(state.activeQuestionId); });
-  el.unlockLoginBtn.addEventListener("click", openAuthModal);
-  if (el.modalGotoPaperBtn) {
-    el.modalGotoPaperBtn.addEventListener("click", () => {
-      const q = questions.find((item) => item.id === state.activeQuestionId);
-      if (q && q.paperId && window.QuanchengExamEngine) {
-        el.questionModal.classList.add("hidden");
-        window.QuanchengExamEngine.openPaper(q.paperId, q.secId, q.qNum);
-      }
-    });
-  }
-
-  // 教材弹窗
-  el.closeTextbookModal.addEventListener("click", () => { stopAudio(); el.textbookModal.classList.add("hidden"); state.activeTextbookId = null; });
-  el.tbFavBtn.addEventListener("click", () => { if (state.activeTextbookId) toggleFavTextbook(state.activeTextbookId); });
-  el.readerChapterList.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-ch-idx]"); if (!btn) return;
-    stopAudio(); state.activeChapterIdx = Number(btn.dataset.chIdx); renderActiveChapter();
-  });
-  el.chapterUnlockBtn.addEventListener("click", openAuthModal);
-  el.audioPlayBtn.addEventListener("click", playCurrentChapterAudio);
-  el.audioPauseBtn.addEventListener("click", pauseAudio);
-  el.audioStopBtn.addEventListener("click", stopAudio);
-  el.audioSpeedSelect.addEventListener("change", () => { if (state.isSpeaking && !state.isPaused) playCurrentChapterAudio(); });
-  el.fontDecBtn.addEventListener("click", () => { state.readerFontSize = Math.max(14, state.readerFontSize - 2); el.chapterText.style.fontSize = `${state.readerFontSize}px`; });
-  el.fontIncBtn.addEventListener("click", () => { state.readerFontSize = Math.min(24, state.readerFontSize + 2); el.chapterText.style.fontSize = `${state.readerFontSize}px`; });
-  el.eyeCareBtn.addEventListener("click", () => { state.eyeCare = !state.eyeCare; el.readerMain.classList.toggle("eyecare", state.eyeCare); el.eyeCareBtn.classList.toggle("active", state.eyeCare); });
-
-  // 登录/登出
-  el.authBtn.addEventListener("click", openAuthModal);
-  el.closeAuthModal.addEventListener("click", closeAuthModal);
-  el.logoutBtn.addEventListener("click", () => { stopAudio(); setUser(null); showToast("已退出登录"); });
-
-  el.sendCodeBtn.addEventListener("click", () => {
-    const phone = el.phoneInput.value.trim();
-    if (!/^1[3-9]\d{9}$/.test(phone)) { el.phoneError.classList.remove("hidden"); return; }
-    el.phoneError.classList.add("hidden");
-    const code = String(Math.floor(100000 + Math.random() * 900000));
-    state.generatedCode = code;
-    el.codeInput.value = code;
-    el.codeHint.textContent = `演示验证码：${code}（已自动为您填入）`;
-    showToast(`验证码已发送并自动填入：${code}`);
-
-    state.codeCountdown = 60;
-    el.sendCodeBtn.disabled = true;
-    el.sendCodeBtn.textContent = `${state.codeCountdown}s 后重发`;
-    clearInterval(state.countdownTimer);
-    state.countdownTimer = setInterval(() => {
-      state.codeCountdown -= 1;
-      if (state.codeCountdown <= 0) {
-        clearInterval(state.countdownTimer);
-        el.sendCodeBtn.disabled = false;
-        el.sendCodeBtn.textContent = "获取验证码";
-      } else {
-        el.sendCodeBtn.textContent = `${state.codeCountdown}s 后重发`;
-      }
-    }, 1000);
-  });
-
-  el.authForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const phone = el.phoneInput.value.trim();
-    const code = el.codeInput.value.trim();
-    const nickname = el.nicknameInput.value.trim();
-    const grade = el.gradeSelectInput.value;
-    if (!/^1[3-9]\d{9}$/.test(phone)) { el.phoneError.classList.remove("hidden"); return; }
-    el.phoneError.classList.add("hidden");
-    if (!state.generatedCode || code !== state.generatedCode) { el.codeError.classList.remove("hidden"); return; }
-    el.codeError.classList.add("hidden");
-    setUser({ phone, nickname, grade, loginAt: Date.now() });
-    closeAuthModal();
-    showToast("登录成功，已解锁全部解析讲义与电子教材！");
-  });
-
-  // 桥接接口
   window.QuanchengBridge = {
-    getUser: () => state.user,
-    openAuthModal,
-    showToast,
-    isPaperFav: (id) => state.favPapers.includes(id),
-    toggleFavPaper,
-    setView,
-    onExamClosed: () => {
-      updateWrongBadge();
-      if (state.view === "vocab" && window.QuanchengVocab) window.QuanchengVocab.render();
-      if (state.view === "papers") renderPapers();
-      if (state.view === "wrongbook") renderWrongBook();
-      if (state.view === "favorites") renderFavoritesView();
-    },
-    onProgressChanged: () => {
-      if (state.view === "papers") renderPapers();
-    },
-    onWrongBookChanged: () => {
-      updateWrongBadge();
-      if (state.view === "wrongbook") renderWrongBook();
-    }
+    isPaperFav: (id) => favs.has(String(id)),
+    toggleFavPaper: (id) => { id = String(id); const on = !favs.has(id); on ? favs.add(id) : favs.delete(id); save(KEY.fav, [...favs]); UI.toast(on ? "已收藏，在“我的”里可以找到" : "已取消收藏"); return on; },
+    showToast: UI.toast,
+    setView: (v) => go(v === "vocab" ? "#/vocab" : "#/"),
+    onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 泉城题库`; const h = `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
+    onExamClosed: () => {}, onProgressChanged: () => {}, onWrongBookChanged: () => drawNav(),
+    leaveExam: () => { if (internal > 0) { internal = 0; const back = base; history.back(); setTimeout(() => { if (/^#\/(p\/|do)/.test(location.hash)) go(back); }, 250); } else go("#/"); }
   };
 
-  // 初始化统计与首屏
-  const paperTotalQ = papers.reduce((sum, p) => {
-    const c = window.QuanchengExamEngine ? window.QuanchengExamEngine.getPaperMetaCounts(p) : { qCount: 0, writingCount: 0 };
-    return sum + c.qCount + c.writingCount;
-  }, 0);
-  const totalVisuals = Object.keys(window.JINAN_ILLUSTRATIONS || {}).length;
-  if (el.statPapers) el.statPapers.textContent = papers.length.toLocaleString("en-US");
-  if (el.statQuestions) el.statQuestions.textContent = (baseQuestions.length + paperTotalQ).toLocaleString("en-US");
-  if (el.statVisuals) el.statVisuals.textContent = totalVisuals.toLocaleString("en-US");
-  if (el.statTextbooks) el.statTextbooks.textContent = textbooks.length.toLocaleString("en-US");
+  // ==================== 操作 ====================
+  let qT = 0;
+  document.addEventListener("input", (e) => { if (e.target.id === "q") { F.q = e.target.value; F.n = PAGE; $("[data-clearq]").classList.toggle("hidden", !F.q); clearTimeout(qT); qT = setTimeout(() => { refreshList(); const g = $("#going"); if (g) g.hidden = Boolean(F.q); }, 140); } });
+  document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.id === "q") e.target.blur(); if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && $("#q")) { e.preventDefault(); $("#q").focus(); } });
+  document.addEventListener("change", (e) => { if (e.target.matches("[data-sort]")) { F.sort = e.target.value; F.n = PAGE; refreshList(false); } });
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("button, [data-wzoom]");
+    if (!b || $("#examWorkspace").contains(b)) return;
+    const d = b.dataset;
+    if (b.id === "prefChip") { go("#/me"); requestAnimationFrame(() => requestAnimationFrame(() => $("#set") && $("#set").scrollIntoView({ block: "start" }))); return; }
+    if ("dl" in d) return E.openExportModal(d.dl);
+    if ("fav" in d) { const on = window.QuanchengBridge.toggleFavPaper(d.fav); b.classList.toggle("fav", on); b.setAttribute("aria-pressed", on); return; }
+    if ("f" in d) { F[d.f] = F[d.f] === d.v ? "" : d.v; F.n = PAGE; return refreshList(); }
+    if ("fmore" in d) return b.closest(".filters").classList.toggle("open");
+    if ("reset" in d) { Object.assign(F, { q: "", grade: "", subject: "", type: "", district: "", year: "", n: PAGE }); $("#q").value = ""; $("[data-clearq]").classList.add("hidden"); return refreshList(); }
+    if ("clearq" in d) { F.q = ""; $("#q").value = ""; b.classList.add("hidden"); refreshList(); return $("#q").focus(); }
+    if ("more" in d) { const y = window.scrollY; F.n += PAGE; refreshList(false); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("r" in d) { R[d.r] = d.r === "size" ? +d.v : d.v; if (d.r === "subject" && !PAPERS.some((p) => p.grade === R.grade && p.subject === R.subject)) R.grade = GRADES.find((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)); return drawPractice(); }
+    if ("retryPr" in d) return drawPractice();
+    if ("topic" in d) return startPractice({ subject: R.subject, grade: R.grade, topic: d.topic, size: R.size });
+    if ("w" in d) { W[d.w] = d.v; W.n = 30; return drawWrong(); }
+    if ("wMore" in d) { W.n += 30; const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("wOpen" in d) { W.open.has(d.wOpen) ? W.open.delete(d.wOpen) : W.open.add(d.wOpen); const w = E.getWrongBook().find((x) => x.id === d.wOpen), c = b.closest(".wb"); if (w && W.open.has(d.wOpen)) await D.load(w.paperId).catch(() => null); if (w && c.isConnected) { c.outerHTML = wrongCard(w); fillPics([w]); } return; }
+    if ("wOk" in d) { const l = E.getWrongBook(), w = l.find((x) => x.id === d.wOk); if (w) { w.ok = !w.ok; E.saveWrongBook(l); const y = window.scrollY; drawWrong(); window.scrollTo({ top: y, behavior: "instant" }); } return; }
+    if ("wDel" in d) { E.removeWrongItem(d.wDel); const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("wDoc" in d) return E.downloadWrongBookWord(wrongList());
+    if ("wClear" in d) { if (await UI.confirm({ title: "清空错题本？", body: "所有错题记录都会删除，不能恢复。需要的话，先到“我的”里导出备份。", ok: "全部删除", cancel: "取消", danger: true })) { E.clearWrongBook(); drawWrong(); } return; }
+    if ("wRedo" in d) {
+      const l = wrongList().slice(0, 20), sub = l[0].subject, same = l.filter((w) => w.subject === sub);
+      const slow = setTimeout(() => UI.toast("正在准备题目"), 600);
+      virtual = await buildVirtual(`${sub}错题重做`, same.map((w) => ({ paperId: w.paperId, secId: w.secId, num: w.qNum })), { only: true });
+      clearTimeout(slow);
+      if (!virtual) return UI.toast("这些题对应的试卷没有加载出来，请检查网络后再试");
+      return go("#/do");
+    }
+    if ("wzoom" in d) return E.openZoomModal(d.wzoom, "题目配图", b);
+    if ("me" in d) { me[d.me] = d.v; save(KEY.user, me); F[d.me] = d.v; if (d.me === "grade" && d.v) R.grade = d.v; const y = window.scrollY; drawMe(); drawNav(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("themeSet" in d) { E.setPref("theme", d.themeSet); const y = window.scrollY; drawMe(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("backup" in d) return backup();
+    if ("restore" in d) return restore();
+  });
+  // 单词本数量变化时更新导航上的数字
+  window.addEventListener("qc-vocab", drawNav);
 
-  hydrateSidebarCounts();
-  renderAuthUI();
-  updateFavCounts();
-  updateWrongBadge();
-  renderPapers();
+  D.ready().then(route);
 })();

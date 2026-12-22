@@ -1,0 +1,1 @@
+QCData.vis({"eng7a_lc_mid_26_read_b":"<img src=\"assets/exams/eng7a-lc-mid-2026/read_b.png?v=uhd6\" width=\"1202\" height=\"603\" alt=\"阅读理解B篇：七年级校园旅行计划（Trip A / Trip B）图文表\" loading=\"lazy\" decoding=\"async\">"},{});

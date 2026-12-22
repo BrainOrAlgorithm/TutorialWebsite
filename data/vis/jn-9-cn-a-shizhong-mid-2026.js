@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_sz_mid_26_q19_table":"<img src=\"assets/exams/cn9a-sz-mid-2026/q19_arg_table.png?v=uhd6\" width=\"843\" height=\"179\" alt=\"第19题图：材料三“论证思路”（引论—本论—结论、中心论点与分论点、论证方法）结构梳理表\" loading=\"lazy\" decoding=\"async\">"},{});
