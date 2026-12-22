@@ -1,0 +1,153 @@
+{
+ "id": "R-051",
+ "unknown": [
+  "Altrup=ˈɔltɹʌp",
+  "Maren=mˈæɹən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "must-see",
+   "pos": "adj.",
+   "key": "must-see~3b2227a2",
+   "text": "must-see.",
+   "ps": "mˈʌstsˌi .",
+   "file": "audio/w/must-see~3b2227a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinks",
+   "pos": "v.",
+   "key": "thinks",
+   "text": "thinks.",
+   "ps": "θˈiŋks .",
+   "file": "audio/w/thinks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kinds",
+   "pos": "n.",
+   "key": "kinds",
+   "text": "kinds.",
+   "ps": "kˈIndz .",
+   "file": "audio/w/kinds.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It took Lily 20 minutes to finish drawing the rainbow.",
+   "key": "53ca4e6f",
+   "text": "It took Lily 20 minutes to finish drawing the rainbow.",
+   "file": "audio/s/R-051/53ca4e6f.opus",
+   "ps": "ˌɪt tˈʊk lˈɪli twˈɛnti mˈɪnəts tə fˈɪnəʃ dɹˈɔɪŋ ðə ɹˈAnbˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My plan was simply to make Roy smile on his special day, so I didn't sign (署名) the card.",
+   "key": "af87422c",
+   "text": "My plan was simply to make Roy smile on his special day, so I didn't sign the card.",
+   "file": "audio/s/R-051/af87422c.opus",
+   "ps": "mˌI plˈæn wʌz sˈɪmpli tə mˌAk ɹˈY smˈIl ˌɔn hɪz spˈɛʃᵊl dˈA , sˌO ˌI dˈɪdᵊnt sˈIn ðə kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another study made by Common Sense Media showed that 97% of kids use their phones at school.",
+   "key": "a625c075",
+   "text": "Another study made by Common Sense Media showed that 97% of kids use their phones at school.",
+   "file": "audio/s/R-051/a625c075.opus",
+   "ps": "ənˈʌðəɹ stˈʌdi mˌAd bI kˈɑmən sˈɛns mˈidiə ʃˈOd ðæt nˈInti sˈɛvən pəɹsˈɛnt ʌv kˈɪdz jˈuz ðɛɹ fˈOnz æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have a passion for drawing.",
+   "key": "3d116795",
+   "text": "I have a passion for drawing.",
+   "file": "audio/s/R-051/3d116795.opus",
+   "ps": "ˌI hæv ɐ pˈæʃən fɔɹ dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So he told his son to go out and take photos.",
+   "key": "e9a82d47",
+   "text": "So he told his son to go out and take photos.",
+   "file": "audio/s/R-051/e9a82d47.opus",
+   "ps": "sˌO hi tˈOld hɪz sˈʌn tə ɡˌO ˈWt ænd tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides its beauty, the dandelion is also famous for its strong ability to survive (生存).",
+   "key": "fe396aad",
+   "text": "Besides its beauty, the dandelion is also famous for its strong ability to survive.",
+   "file": "audio/s/R-051/fe396aad.opus",
+   "ps": "bəsˈIdz ɪts bjˈuTi , ðə dˈændəlˌIən ɪz ˈɔlsO fˈAməs fɔɹ ɪts stɹˈɔŋ əbˈɪləTi tə səɹvˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maren Altrup, 14, Kenya · 1 hour ago",
+   "key": "efac8fba",
+   "text": "Maren Altrup, 14, Kenya. 1 hour ago.",
+   "file": "audio/s/R-051/efac8fba.opus",
+   "ps": "mˈæɹən ˈɔltɹʌp , fˌɔɹtˈin , kˈɛnjə . wˈʌn ˈWəɹ əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New research from Aston University has found that people are indeed influenced by the food photos that their friends post on social media.",
+   "key": "779a306c",
+   "text": "New research from Aston University has found that people are indeed influenced by the food photos that their friends post on social media.",
+   "file": "audio/s/R-051/779a306c.opus",
+   "ps": "nˈu ɹˈisˌɜɹʧ fɹʌm ˈæstən jˌunəvˈɜɹsəTi hæz fˈWnd ðæt pˈipᵊl ɑɹ ɪndˈid ˈɪnflʊənst bI ðə fˈud fˈOTˌOz ðæt ðɛɹ fɹˈɛndz pˈOst ˌɔn sˈOʃᵊl mˈidiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "October 9th, Lower Reaches:",
+   "key": "1a1e0d98",
+   "text": "October 9th, Lower Reaches.",
+   "file": "audio/s/R-051/1a1e0d98.opus",
+   "ps": "ɑktˈObəɹ nˈInθ , lˈOəɹ ɹˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: That should be enough. And what snacks should we get?",
+   "key": "4413e549",
+   "text": "A: That should be enough. And what snacks should we get?",
+   "file": "audio/s/R-051/4413e549.opus",
+   "ps": "ˈA : ðˈæt ʃˌʊd bi ɪnˈʌf . ˌænd wˌʌt snˈæks ʃˌʊd wi ɡˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I could only mumble(嘟囔) my name in a low voice, then rushed to my seat, with my face turning red from nervousness.",
+   "key": "e2a1c66f",
+   "text": "I could only mumble my name in a low voice, then rushed to my seat, with my face turning red from nervousness.",
+   "file": "audio/s/R-051/e2a1c66f.opus",
+   "ps": "ˌI kʊd ˈOnli mˈʌmbᵊl mI nˈAm ɪn ɐ lˈO vˈYs , ðˈɛn ɹˈʌʃt tə mI sˈit , wɪð mI fˈAs tˈɜɹnɪŋ ɹˈɛd fɹʌm nˈɜɹvəsnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The travel app Mafengwo has started an \"AI Local Guide\" programme.",
+   "key": "9600b974",
+   "text": "The travel app Mafengwo has started an \"AI Local Guide\" programme.",
+   "file": "audio/s/R-051/9600b974.opus",
+   "ps": "ðə tɹˈævᵊl ˈæp mˌɑfˌəŋwˈɔ hæz stˈɑɹTᵻd ɐn “ ˈAˌI lˈOkəl ɡˈId ” pɹˈOɡɹˌæm ."
+  }
+ ]
+}
