@@ -1,0 +1,161 @@
+{
+ "id": "R-001",
+ "unknown": [
+  "hometown=hˈOmtWn"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "AM",
+   "pos": "adv.",
+   "key": "am~1fd50d13",
+   "text": "AM.",
+   "ps": "ˌAˈɛm .",
+   "file": "audio/w/am~1fd50d13.opus"
+  },
+  {
+   "kind": "w",
+   "w": "not",
+   "pos": "adv.",
+   "key": "not",
+   "text": "not.",
+   "ps": "nˈɑt .",
+   "file": "audio/w/not.opus"
+  },
+  {
+   "kind": "w",
+   "w": "describe ... as ...",
+   "pos": "phr.",
+   "key": "describe-as~0b4240d0",
+   "text": "describe something as something.",
+   "ps": "dəskɹˈIb sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/describe-as~0b4240d0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made in",
+   "pos": "",
+   "key": "be-made-in",
+   "text": "be made in.",
+   "ps": "bi mˌAd ˈɪn .",
+   "file": "audio/w/be-made-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "via",
+   "pos": "prep.",
+   "key": "via",
+   "text": "via.",
+   "ps": "vˈIə .",
+   "file": "audio/w/via.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "*Cost: $3.50 a time",
+   "key": "0aaa3456",
+   "text": "Cost: $3.50 a time.",
+   "file": "audio/s/R-001/0aaa3456.opus",
+   "ps": "kˈɔst :  θɹˈi dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But in my hometown in Fujian, there is a special kind of tea that is not drunk from a cup at all—it is eaten.",
+   "key": "720b19da",
+   "text": "But in my hometown in Fujian, there is a special kind of tea that is not drunk from a cup at all, it is eaten.",
+   "file": "audio/s/R-001/720b19da.opus",
+   "ps": "bˌʌt ɪn mI hˈOmtWn ɪn fˌuʤjˈɛn , ðɛɹ ɪz ɐ spˈɛʃᵊl kˈInd ʌv tˈi ðæt ɪz nˌɑt dɹˈʌŋk fɹʌm ɐ kˈʌp æt ˈɔl , ɪt ɪz ˈitᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the way, we sang English songs and chatted happily, making the two-hour drive seem much shorter than expected.",
+   "key": "49e029b2",
+   "text": "On the way, we sang English songs and chatted happily, making the two-hour drive seem much shorter than expected.",
+   "file": "audio/s/R-001/49e029b2.opus",
+   "ps": "ˌɔn ðə wˈA , wi sˈæŋ ˈɪŋɡlɪʃ sˈɔŋz ænd ʧˈæTᵻd hˈæpəli , mˈAkɪŋ ðə tˌuˈWəɹ dɹˈIv sˈim mˈʌʧ ʃˈɔɹTəɹ ðən ɪkspˈɛktᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Get out and explore what inspires you during your photo shoot.",
+   "key": "55ce36f2",
+   "text": "Get out and explore what inspires you during your photo shoot.",
+   "file": "audio/s/R-001/55ce36f2.opus",
+   "ps": "ɡˌɛt ˈWt ænd ɪksplˈɔɹ wˌʌt ɪnspˈIəɹz ju dˈʊɹɪŋ jʊɹ fˈOTˌO ʃˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Completing the Dialogue · Chinese Calligraphy & Paper Cutting",
+   "key": "feea3f04",
+   "text": "Completing the Dialogue. Chinese Calligraphy and Paper Cutting.",
+   "file": "audio/s/R-001/feea3f04.opus",
+   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . ʧˌInˈiz kəlˈɪɡɹəfi ænd pˈApəɹ kˈʌTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although some people offered him a lot of money for the album and even threatened (威胁) him online, he refused all of them without hesitation.",
+   "key": "bc582fab",
+   "text": "Although some people offered him a lot of money for the album and even threatened him online, he refused all of them without hesitation.",
+   "file": "audio/s/R-001/bc582fab.opus",
+   "ps": "ɔlðˈO sˌʌm pˈipᵊl ˈɔfəɹd hˌɪm ɐ lˈɑt ʌv mˈʌni fɔɹ ði ˈælbəm ænd ˈivən θɹˈɛtᵊnd hˌɪm ˌɑnlˈIn , hi ɹəfjˈuzd ˈɔl ʌv ðˌɛm wɪðˈWt hˌɛzətˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· Open to 9th–12th graders.",
+   "key": "a2d6cd92",
+   "text": "Open to 9th to 12th graders.",
+   "file": "audio/s/R-001/a2d6cd92.opus",
+   "ps": "ˈOpᵊn tə nˈInθ tə twˈɛlfθ ɡɹˈAdəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are the gloves made of cotton?",
+   "key": "41cc8056",
+   "text": "Are the gloves made of cotton?",
+   "file": "audio/s/R-001/41cc8056.opus",
+   "ps": "ˌɑɹ ðə ɡlˈʌvz mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He seldom posts photos of himself online.",
+   "key": "2bd3b490",
+   "text": "He seldom posts photos of himself online.",
+   "file": "audio/s/R-001/2bd3b490.opus",
+   "ps": "hˌi sˈɛldəm pˈOsts fˈOTˌOz ʌv hɪmsˈɛlf ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Really?\"",
+   "key": "298c7673",
+   "text": "\"Really?\"",
+   "file": "audio/s/R-001/298c7673.opus",
+   "ps": "“ ɹˈiᵊli ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think I learn more from these trips than from books.",
+   "key": "4e6baa30",
+   "text": "I think I learn more from these trips than from books.",
+   "file": "audio/s/R-001/4e6baa30.opus",
+   "ps": "ˌI θˈɪŋk ˌI lˈɜɹn mˈɔɹ fɹʌm ðiz tɹˈɪps ðən fɹʌm bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In return, they received treasures such as spices (香料), gold and silver from the West.",
+   "key": "2124041b",
+   "text": "In return, they received treasures such as spices, gold and silver from the West.",
+   "file": "audio/s/R-001/2124041b.opus",
+   "ps": "ɪn ɹətˈɜɹn , ðA ɹəsˈivd tɹˈɛʒəɹz sˈʌʧ æz spˈIsᵻz , ɡˈOld ænd sˈɪlvəɹ fɹʌm ðə wˈɛst ."
+  }
+ ]
+}

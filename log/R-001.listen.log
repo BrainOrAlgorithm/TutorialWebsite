@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2298.25it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 32845.47it/s]
+R-001: 17 clips, 10 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 1 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 1 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-001: clips 17 first 10 other seed 4 left 2
+LEFT w am~1fd50d13 | AM. | Next word, AM. / Next word, A-M. | eː ʔ a m | [('ˌAˈɛm', 1, 'ɛ', 'a', -5.3)] 0.0 []
+LEFT s 0aaa3456 | Cost: $3.50 a time. | cost $3.50 a time. | k ɑː s t θ ɹ iː d ɑː l ɚ z æ n d f ɪ f t i s ɛ n s ɐ t aɪ m | [] 0.0 ['length']
