@@ -1,0 +1,152 @@
+{
+ "id": "R-038",
+ "unknown": [
+  "Vicky=vˈɪki"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "handwritten",
+   "pos": "adj.",
+   "key": "handwritten",
+   "text": "handwritten.",
+   "ps": "hˌændɹˈɪtᵊn .",
+   "file": "audio/w/handwritten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How are you?",
+   "pos": "",
+   "key": "how-are-you~73b95561",
+   "text": "How are you?",
+   "ps": "hˈW ɑɹ ju ?",
+   "file": "audio/w/how-are-you~73b95561.opus"
+  },
+  {
+   "kind": "w",
+   "w": "his",
+   "pos": "pron.",
+   "key": "his",
+   "text": "his.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Gongbao chicken",
+   "pos": "",
+   "key": "gongbao-chicken~7409f18d",
+   "text": "Gongbao chicken.",
+   "ps": "ɡˌʊŋbˈW ʧˈɪkən .",
+   "file": "audio/w/gongbao-chicken~7409f18d.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hi!",
+   "key": "325d0001",
+   "text": "Hi!",
+   "file": "audio/s/R-038/325d0001.opus",
+   "ps": "hˈI !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why do you admire Qian Xuesen?",
+   "key": "1f3c6d03",
+   "text": "Why do you admire Qian Xuesen?",
+   "file": "audio/s/R-038/1f3c6d03.opus",
+   "ps": "wˌI dˈu ju ədmˈIəɹ ʧjˈɛn ʃwˌɛsˈən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lisa's Family Photo",
+   "key": "95467158",
+   "text": "Lisa's Family Photo.",
+   "file": "audio/s/R-038/95467158.opus",
+   "ps": "lˈisəz fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is the shirt made of cotton?",
+   "key": "e4d49ad8",
+   "text": "Is the shirt made of cotton?",
+   "file": "audio/s/R-038/e4d49ad8.opus",
+   "ps": "ˌɪz ðə ʃˈɜɹt mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was good at doing business and sold four photos for 58 yuan instead of 60 yuan!",
+   "key": "cc7bdca6",
+   "text": "He was good at doing business and sold four photos for 58 yuan instead of 60 yuan!",
+   "file": "audio/s/R-038/cc7bdca6.opus",
+   "ps": "hˌi wʌz ɡˈʊd æt dˈuɪŋ bˈɪznəs ænd sˈOld fˈɔɹ fˈOTˌOz fɔɹ fˈɪfti ˈAt juˈɑn ɪnstˈɛd ʌv sˈɪksti juˈɑn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Hong was born in 1991 in Guilin, Guangxi.",
+   "key": "23b1b4bd",
+   "text": "Wang Hong was born in 1991 in Guilin, Guangxi.",
+   "file": "audio/s/R-038/23b1b4bd.opus",
+   "ps": "wˈɑŋ hˈʊŋ wʌz bˈɔɹn ɪn nˌIntˈin nˈInti wˈʌn ɪn ɡwˌAlˈɪn , ɡwˌɑŋʃˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He showed me a photo of his little dog.",
+   "key": "15a95a10",
+   "text": "He showed me a photo of his little dog.",
+   "file": "audio/s/R-038/15a95a10.opus",
+   "ps": "hˌi ʃˈOd mˌi ɐ fˈOTˌO ʌv hɪz lˈɪTᵊl dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next to the world map is our photo wall.",
+   "key": "c840d754",
+   "text": "Next to the world map is our photo wall.",
+   "file": "audio/s/R-038/c840d754.opus",
+   "ps": "nˈɛkst tə ðə wˈɜɹld mˈæp ɪz ˌWəɹ fˈOTˌO wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Cool! Can you share the photos with me?",
+   "key": "0af01efe",
+   "text": "Anna: Cool! Can you share the photos with me?",
+   "file": "audio/s/R-038/0af01efe.opus",
+   "ps": "ˈænə : kˈul ! kˌæn ju ʃˈɛɹ ðə fˈOTˌOz wɪð mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Events",
+   "key": "003420a4",
+   "text": "Events.",
+   "file": "audio/s/R-038/003420a4.opus",
+   "ps": "əvˈɛnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call Vicky at 6783-4521",
+   "key": "2348a41f",
+   "text": "Call Vicky at six seven eight three, four five two one.",
+   "file": "audio/s/R-038/2348a41f.opus",
+   "ps": "kˈɔl vˈɪki æt sˈɪks sˈɛvən ˈAt θɹˈi , fˈɔɹ fˈIv tˈu wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We'll take you to the police station.",
+   "key": "cf9006ec",
+   "text": "We'll take you to the police station.",
+   "file": "audio/s/R-038/cf9006ec.opus",
+   "ps": "wˌil tˈAk ju tə ðə pəlˈis stˈAʃən ."
+  }
+ ]
+}
