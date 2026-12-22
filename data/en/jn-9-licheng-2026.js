@@ -63,16 +63,16 @@
     ["D|online","网上留言的样子",5,"1 hour ago","每条回复前面都写着名字、年龄和多久以前发的，如 1 hour ago（1 小时前）。网上的留言常常是这个样子。","网上","1 小时前"] ],
   l: "有人提问，四个人回复，还写着发出的时间，这是网上的讨论，所以选 D。",
   w: {
-    A: "旅游指南介绍景点和路线。原文没有说旅游，只说怎样安排忙碌的一天。",
+    A: "旅游指南介绍景点和路线。原文没有说旅游，只说怎样平衡好忙碌的一天。",
     B: "科学教科书讲科学知识。原文没有讲科学知识，只有四个人说自己的做法。",
-    C: "烹饪书讲怎样做菜。原文没有说做菜，只说怎样安排忙碌的一天。",
+    C: "烹饪书讲怎样做菜。原文没有说做菜，只说怎样平衡好忙碌的一天。",
     D: "有人提问，有人回复，还写着 1 hour ago（1 小时前）这样的时间，和网上讨论的样子一致。" },
   k: "文章出处：看文章的样子",
   e: "容易错选 B，因为文章里说到了功课和学习，但它是一个人问、几个人答，不是课本的写法。" },
 "26": {
   ask: "问的是：王发为什么用竹背篓背球拍。先在第 1 段找 because（因为），再看王发自己说的话。",
   m: [
-    ["5|it","指的是",4,"the basket","第 1 段说王发用 it（它）来装球拍。it 指的是上一句的 the basket（这个背篓）。","它","这个背篓"],
+    ["5|it","指的是",4,"the basket","第 1 段说王发用 it（它）来背球拍。it 指的是上一句的 the basket（这个背篓）。","它","这个背篓"],
     ["题目|Why","原因在这里",5,"a common farming tool in his hometown","题目问 Why（为什么）。这一句在 because（因为）后面说出了原因：背篓是他家乡常见的农具。","为什么","他家乡常见的农具"],
     ["B|show his hometown","意思相同",6,"show where I came from","王发说，他想让大家看到自己来自哪里。他来自的地方，就是他的家乡。","展示自己的家乡","让大家看到我来自哪里"] ],
   l: "背篓是家乡的农具，王发想让大家看到自己来自哪里，也就是展示家乡，所以选 B。",
@@ -131,7 +131,7 @@
     ["A|Bamboo Basket","就是这个东西",1,"bamboo basket","文章第一句就说，王发用竹背篓背着球拍的照片引起了关注。竹背篓是全文开头写的东西。","竹背篓","竹背篓"],
     ["A|Bamboo Basket","最后又写到它",16,"bamboo basket","文章最后一句又写到竹背篓，说它提醒王发不忘自己的根。开头和结尾都有它，它就很重要。","竹背篓","竹背篓"],
     ["A|Tennis Dream","说的就是",15,"set his sights on a professional tennis career","第 5 段说，夺冠以后，王发把目标定在了职业网球生涯上。这就是他的“网球梦”。","网球梦","把目标定在了职业网球生涯上"] ],
-  l: "全文写王发学网球的经历和目标，开头结尾都写竹背篓，所以标题选 A：竹背篓里的网球梦。",
+  l: "全文写王发学网球的经历和目标，开头结尾都写竹背篓，所以标题选 A：带着竹背篓的网球梦。",
   w: {
     A: "“竹背篓”和“网球梦”合起来，说出了全文写的人和事。",
     B: "广州的比赛只在第 1 段说到，不是全文的内容。原文也没有说这场比赛很热门。",
@@ -171,7 +171,7 @@
   ask: "问的是：联合国教科文组织的认可带来了什么结果。先在第 3 段找到 recognition（认可）这个词，它后面就是结果。",
   m: [
     ["题目|UNESCO recognition","就是这个词",10,"This recognition","题目里的 recognition 是“认可”。这一句开头的 This recognition（这一认可）说的就是它，后面写的是结果。","联合国教科文组织的认可","这一认可"],
-    ["10|This recognition","指的是",9,"added Mongolian traditional throat singing to","This（这一）指的是上一句说的事：联合国教科文组织把蒙古族传统呼麦列入了名录。","这一认可","将蒙古族传统呼麦列入了"],
+    ["10|This recognition","指的是",9,"added Mongolian traditional throat singing to","This（这一）指的是上一句说的事：联合国教科文组织把蒙古族传统喉音唱法（呼麦）列入了名录。","这一认可","将蒙古族传统喉音唱法（即呼麦）列入了"],
     ["C|made more people notice","意思相同",10,"draw greater attention","notice 是“注意到”，attention 是“关注”。得到更多关注，就是有更多的人注意到它。","让更多的人注意到了","得到了更多关注"],
     ["C|throat singing","说的是同一样",10,"the tradition","the tradition（这项传统），指的是上一句的 throat singing。它是“喉音唱法”，也就是呼麦。","喉音唱法","这项传统"] ],
   l: "这一认可让呼麦得到了更多关注，也就是更多的人注意到了它，所以选 C。",
@@ -191,7 +191,7 @@
   l: "《哪吒2》是一个例子，用来说明呼麦接触到了更广泛的观众，所以选 D。",
   w: {
     A: "原文没有拿电影和音乐会作比较，只说呼麦通过电影和电视节目接触到了更广泛的观众。",
-    B: "原文没有说呼麦难学，只说现在越来越多的年轻人在学（more young people are learning）。",
+    B: "原文没有说呼麦难学，只说现在有更多的年轻人在学（more young people are learning）。",
     C: "联合国教科文组织（UNESCO）是第 3 段的内容。这个例子在第 4 段，说明的是呼麦接触到了更广泛的观众。",
     D: "和例子前面那一句的 reached wider audiences（接触到了更广泛的观众）一致。" },
   k: "写作意图：例子用来说明什么",
@@ -199,7 +199,7 @@
 "35": {
   ask: "问的是：作者怎样看呼麦的未来。看第 4 段写的是好事还是坏事，特别是最后一句。",
   m: [
-    ["B|Hopeful","好的变化",12,"more young people are learning the technique","第 4 段说，如今越来越多的年轻人在学呼麦。有人接着学，呼麦就能传下去。","充满希望的","越来越多的年轻人在学习这门技艺"],
+    ["B|Hopeful","好的变化",12,"more young people are learning the technique","第 4 段说，如今有更多的年轻人在学呼麦。有人接着学，呼麦就能传下去。","充满希望的","有更多的年轻人在学习这门技艺"],
     ["16|they","指的是",15,"Some young musicians","最后一句的 they（他们），指的是上一句的 Some young musicians（一些年轻音乐人）。","他们","一些年轻音乐人"],
     ["B|Hopeful","说的是好事",16,"giving this ancient art fresh life","最后一句说，年轻音乐人为这门古老的艺术注入新的生命力。作者写的是好事，说明他觉得未来有希望。","充满希望的","为这门古老的艺术注入新的生命力"] ],
   l: "年轻人在学，古老的艺术有了新的生命力，说明作者对未来充满希望，所以选 B。",
@@ -209,7 +209,7 @@
     C: "原文没有写怀疑的话。作者说年轻音乐人正在帮助呼麦与新一代人建立联系。",
     D: "原文没有写惊讶的话。第 4 段写的是呼麦现在的好变化，作者看到的是希望。" },
   k: "作者的态度：看最后一段",
-  e: "容易错选 A，因为第 4 段开头说以前主要是老歌手在唱，但 however（然而）后面说现在年轻人也在学。" },
+  e: "容易错选 A，因为第 4 段开头说以前主要是年长歌手在唱，但 however（然而）后面说现在年轻人也在学。" },
 "36": {
   ask: "问的是：作者为什么在第 1 段写画线的这几句话。先看这几句写了什么，再看后面接着讲什么。",
   m: [
@@ -244,7 +244,7 @@
     ["题目|Pay attention to speech content","意思相同",12,"focus on your content","第 2 段说，要专注于你要讲的内容。focus on 和 pay attention to 都是“把注意力放在……上”，所以 ① 对。","关注演讲内容","专注于你要讲的内容"],
     ["题目|Visit the speech place early","意思相同",18,"Visiting the place ahead of time","ahead of time 是“提前”，early 在这里也是“提前”。第 3 段说提前去场地会觉得熟悉，所以 ② 对。","提前去演讲场地","提前去一趟演讲的场地"],
     ["题目|Avoid watching the audience","意思相反",21,"make eye contact with them","第 4 段说，要和 them（他们）进行眼神交流。them 指观众里面孔友善的人。这样做就要看着观众，所以 ③ 错。","避免看观众","和他们进行眼神交流"],
-    ["题目|Use proper hand movements","意思相同",23,"using natural hand gestures","gestures 是“手势”，也就是手部动作。第 4 段说自然的手势能让身体释放压力，所以 ④ 对。","使用恰当的手部动作","使用自然的手势"] ],
+    ["题目|Use proper hand movements","意思相同",23,"using natural hand gestures","gestures 是“手势”，也就是手部动作。第 4 段说自然的手势能让身体减轻压力，所以 ④ 对。","使用恰当的手部动作","使用自然的手势"] ],
   l: "①②④ 都是原文说的好办法，③ 和原文相反，所以选 B。",
   w: {
     A: "里面有 ③ 避免看观众。原文说要和观众眼神交流（make eye contact），正好相反。它还漏掉了 ④。",
@@ -301,7 +301,7 @@
   e: "容易错选 G，因为它也有 filters（滤镜）。但 G 说的是应该怎样做，要放到第 4 段，和 should not（不应该）那一句连在一起。" },
 "42": {
   ask: "这一空在第 2 段中间。上一句说许多人害怕原相机，要选的句子得接着说这些人怎么样。",
-  z: "他们甚至不愿让别人给自己拍照",
+  z: "他们甚至避免让别人给自己拍照",
   m: [
     ["C|They","指的是",6,"many people","C 选项开头的 They（他们），指的是上一句的 many people（许多人）。","他们","许多人"],
     ["C|avoid having their photos taken by others","更进一步",6,"fear the normal camera","上一句说他们害怕原相机。因为害怕，他们 even（甚至）不让别人给自己拍照，比害怕又进了一步。","避免让别人给自己拍照","害怕原相机"] ],
@@ -499,17 +499,17 @@
   r: "carelessly 是副词，修饰动词 worked（干活），说明他是怎样干活的。形容词 careless（马虎的）后面加 ly，变成副词。",
   w: {
     A: ["adv.","shine brightly 明亮地照耀","The sun shone brightly on the little garden that morning.","那天早上，阳光{明亮地}照在小菜园上。","brightly 多用来说光亮，说不出干活用不用心。"],
-    B: ["adv.","walk slowly 慢慢地走","The old man walked slowly across the field.","那位老人{慢慢地}走过田野。","Tom 想赶快干完，回去玩足球，不会慢慢地干。"],
+    B: ["adv.","walk slowly 慢慢地走","The old man walked slowly across the field.","那位老人{慢慢地}走过田野。","Tom 想把活干完，回去玩足球，不会慢慢地干。"],
     C: ["adv.","play happily 开心地玩","The children played happily in the park all afternoon.","孩子们整个下午都在公园里{开心地}玩。","Tom 觉得种菜是苦差事，干活时不会开心。"],
     D: ["adv.","do sth. carelessly 马虎地做某事","He did his homework carelessly and made many mistakes.","他{马虎地}做作业，出了很多错。","坑挖太深、忘记浇水，都是干活马虎的表现。"] },
   k: "副词辨析：看下一句的表现",
-  e: "容易错选 B，因为不愿意干活的人常常慢吞吞，但 Tom 想赶快干完去玩足球。" },
+  e: "容易错选 B，因为不愿意干活的人常常慢吞吞，但 Tom 想把活干完，回去玩足球。" },
 "55": {
   z: "没",
   m: [
     ["____","后面接的是",11,"much thought","thought 在这里是名词“思考”，much thought 是“很多思考”。前面加上“没有”，就是“没怎么多想”。","","怎么多想"],
     ["____","同一类的做法",11,"forgot to water them","本句说了三件事：坑挖得太深，丢种子，忘记浇水。第一件和第三件都是不用心，中间这一件也是不用心，所以是“没有多想”。","","忘记给它们浇水"],
-    ["____","原因在上一句",10,"wanted to finish it","上一句说他只想赶快干完。急着干完，丢种子的时候就不会多想。","","只想赶快干完"] ],
+    ["____","原因在上一句",10,"wanted to finish it","上一句说他想把活干完，回去玩足球。心里想着玩，丢种子的时候就不会多想。","","想把活干完"] ],
   l: "Tom 干活马虎，丢种子时没有多想，所以选 without（没有）。",
   r: "without 是介词，意思是“没有”，后面接名词 thought（思考）。without much thought 说明他是怎样丢种子的。",
   w: {
@@ -624,7 +624,7 @@
   m: [
     ["____","同一个词变来的",16,"patient","第 4 段妈妈说过 You need to be patient（你要有耐心）。patient 是形容词“有耐心的”，patience 是名词“耐心”。","","有耐心"],
     ["____","后面又说了一次",29,"patient","第 8 段又说，要做好任何事，都需要 be patient（有耐心）。这也说明妈妈讲的就是耐心。","","有耐心"],
-    ["good things","指的是",25,"the first tomato turned red","good things（好的结果），指的是第 7 段开头说的事：第一个西红柿变红了。","好的结果","第一个西红柿变红了"] ],
+    ["good things","指的是",25,"the first tomato turned red","good things（美好的事物），指的是第 7 段开头说的事：第一个西红柿变红了。","美好的事物","第一个西红柿变红了"] ],
   l: "妈妈前面让 Tom 有耐心，现在有了好结果，所以选 Patience（耐心）。",
   r: "Patience 是不可数名词，作主语，所以动词 brings 后面有 s。它是后半段引号里的第一个词，试卷把 P 写成了大写。",
   w: {
@@ -651,7 +651,7 @@
   z: "种",
   m: [
     ["This idea","指的是",30,"your hard work will pay off one day","This idea（这个道理），指的是上一句说的：努力总有一天会得到回报。","这个道理","你的努力总有一天会得到回报"],
-    ["____","用了同样的比方",32,"a garden of personal growth","下一句说，这里是一个让他成长的园地。园地是种东西的地方，所以道理也像种子一样“种”在心里。","","一个让他成长的园地"] ],
+    ["____","用了同样的比方",32,"a garden of personal growth","下一句说，这里是一片个人成长的园地。园地是种东西的地方，所以道理也像种子一样“种”在心里。","","一片个人成长的园地"] ],
   l: "道理像种子一样种在心里，和种菜、园地对得上，所以选 planted（种）。",
   r: "planted 是动词 plant 的过去分词，直接加 ed。前面有 was，“was + 过去分词”表示“被……”，主语 This idea（这个道理）是被种在心里的。",
   w: {
@@ -685,7 +685,7 @@
   m: [
     ["____","前面的词在提示",8,"even","even 在这里是“更加”，后面要接“更……”这样的词。所以 hard 要变成“更艰难的”。","","更加"],
     ["____","说的是",8,"life","made life … 是“让生活变得……”，后面要接形容词。hard 本身就是形容词，不用变成别的词。","","生活"],
-    ["____","和原来比",7,"tough and dry","上一句说，那片土地本来就环境恶劣、十分干旱。沙尘暴让生活比原来还难，所以是在作比较。","","环境恶劣、十分干旱"] ],
+    ["____","和原来比",7,"tough and dry","上一句说，那片土地本来就环境恶劣、干旱。沙尘暴让生活比原来还难，所以是在作比较。","","环境恶劣、干旱"] ],
   l: "even 后面接“更……”，沙尘暴让生活比原来更难，所以填 harder（更艰难的）。",
   r: "harder 是形容词 hard 的比较级，放在 made life 后面，说明生活变得怎么样。hard 很短，只有一个音节，直接加 er，不说 more hard。",
   k: "形容词比较级：even + 比较级",
@@ -694,7 +694,7 @@
   ask: "这一空没有给词，要自己想。空格前后是两句完整的话，要看这两句话的意思是相同还是相反。",
   z: "但",
   m: [
-    ["did not have enough money and tools","转折",9,"continued to plant trees","前半句说他们没有足够的钱和工具，种树很难。后半句说他们还是坚持种树。前后意思相反，中间要用“但是”。","没有足够的钱和工具","仍坚持种树"],
+    ["did not have enough money and tools","转折",9,"continued to plant trees","前半句说他们没有足够的钱和工具，种树很难。后半句说他们还是继续种树。前后意思相反，中间要用“但是”。","没有足够的钱和工具","继续种树"],
     ["they","指的是",9,"Yin and her husband","后半句的 they（他们），指的是前半句的 Yin and her husband（殷玉珍和丈夫）。两边都是完整的句子，所以中间要用连词。","他们","殷玉珍和丈夫"] ],
   l: "没有钱和工具，却还在种树，前后意思相反，所以填 but（但是）。",
   r: "but 是连词，连接前后两个完整的句子，表示“但是”。however 也有“然而”的意思，但它是副词，不能只用逗号把两个句子连起来。",
@@ -761,7 +761,7 @@
   k: "现在完成时：变化的结果现在还在",
   e: "容易填 turned，因为看到了前面的 was，但 was 说的是以前的样子，这一空说的是到现在已经变绿。" },
 zw: {
-  "sec-read-a|1|balance": "安排好",
+  "sec-read-a|1|balance": "平衡",
   "sec-read-a|2|enough": "够用",
   "sec-read-a|3|guy": "你们",
   "sec-read-a|7|learn to do sth": "学会了",
@@ -776,7 +776,7 @@ zw: {
   "sec-read-b|2|member": "",
   "sec-read-b|2|province": "省",
   "sec-read-b|3|match": "赛",
-  "sec-read-b|5|carry": "装",
+  "sec-read-b|5|carry": "背#1",
   "sec-read-b|6|show": "让大家看到",
   "sec-read-b|7|pick": "选中了",
   "sec-read-b|11|player": "球员",
@@ -788,7 +788,7 @@ zw: {
   "sec-read-b|16|roots": "根",
   "sec-read-c|2|throat": "喉",
   "sec-read-c|3|blow": "吹",
-  "sec-read-c|3|flow": "奔流",
+  "sec-read-c|3|flow": "流",
   "sec-read-c|5|pass ... to ...": "代代相传",
   "sec-read-c|6|be inspired by": "获得灵感",
   "sec-read-c|6|century": "几百年",
@@ -818,7 +818,7 @@ zw: {
   "sec-7c5|5|edited": "修图",
   "sec-7c5|6|come to do": "开始",
   "sec-7c5|6|normal": "原",
-  "sec-7c5|7|avoid doing": "不愿",
+  "sec-7c5|7|avoid doing": "避免",
   "sec-7c5|7|have sth done": "让别人给自己拍照",
   "sec-7c5|8|spend time on": "花太多时间",
   "sec-7c5|8|image": "图片",
@@ -849,6 +849,7 @@ zw: {
   "sec-cloze|4|sunny": "阳光明媚",
   "sec-cloze|4|ask sb to do sth": "让他",
   "sec-cloze|4|plant": "种",
+  "sec-cloze|6|be different from": "大不相同",
   "sec-cloze|8|sigh": "叹了口气",
   "sec-cloze|8|agree to do sth": "同意",
   "sec-cloze|10|get back to": "回去",
@@ -873,7 +874,7 @@ zw: {
   "sec-grammar|4|need to do sth": "需要",
   "sec-grammar|5|work as": "当",
   "sec-grammar|6|sandy": "沙",
-  "sec-grammar|9|continue to do sth": "仍坚持",
+  "sec-grammar|9|continue to do sth": "继续",
   "sec-grammar|10|be moved by": "打动",
   "sec-grammar|15|return to": "回到了",
   "sec-grammar|16|want sb to do sth": "希望",
@@ -886,7 +887,7 @@ zw: {
   "sec-writing|4|meter": "米",
   "sec-writing|5|teach sb. how to do": "教我如何",
   "sec-writing|5|encourage sb. to do": "鼓励我",
-  "sec-writing|5|farther": "多",
+  "sec-writing|5|farther": "更远",
   "sec-writing|6|race": "",
   "sec-writing|7|learn to do": "学会了",
   "sec-writing|10|be thankful to sb.": "感激",

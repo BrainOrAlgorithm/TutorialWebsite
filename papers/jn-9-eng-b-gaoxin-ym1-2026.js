@@ -1443,7 +1443,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者写这篇文章的目的是什么？",
           "optionsZh": {
-            "A": "为了展示磁铁的用法。",
+            "A": "为了展示磁铁的用途。",
             "B": "为了讲述一些关于磁铁的事实。",
             "C": "为了解释磁铁的优点。",
             "D": "为了描述磁铁的重要性。"
@@ -3713,11 +3713,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "more than 不仅仅是"
             ]
-          }
+          },
+          "stemZh": "马______ (be) 中国人重要的朋友。"
         },
         {
           "id": "67",
-          "stem": "They helped farmers work in ______ fields...",
+          "stem": "They helped farmers work in ______ fields and soldiers fight in wars, making them very valuable.",
           "answer": "the",
           "accept": [
             "the"
@@ -3731,11 +3732,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in the fields 在田野里"
             ]
-          }
+          },
+          "stemZh": "它们帮助农民在田里（in ______ fields）干活，帮助士兵在战争中作战，这让它们非常宝贵。"
         },
         {
           "id": "68",
-          "stem": "Chinese people ______ (create) many idioms (习语) about horses and used them...",
+          "stem": "Chinese people ______ (create) many idioms (习语) about horses and used them to tell short stories or give advice.",
           "answer": "created",
           "accept": [
             "created"
@@ -3749,11 +3751,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "idiom 习语；成语"
             ]
-          }
+          },
+          "stemZh": "中国人______ (create) 许多关于马的习语，并用它们来讲小故事或者提出建议。"
         },
         {
           "id": "69",
-          "stem": "Chinese parents often use it ______ (encourage) their children...",
+          "stem": "Chinese parents often use it ______ (encourage) their children to work hard and hold on to their dreams.",
           "answer": "to encourage",
           "accept": [
             "to encourage"
@@ -3767,11 +3770,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "hold on to 坚持"
             ]
-          }
+          },
+          "stemZh": "中国父母常常用它______ (encourage) 孩子努力，坚持自己的梦想。"
         },
         {
           "id": "70",
-          "stem": "...when they start new ______ (project) or take important tests.",
+          "stem": "People say it to friends when they start new ______ (project) or take important tests.",
           "answer": "projects",
           "accept": [
             "projects"
@@ -3786,11 +3790,12 @@ window.JINAN_PAPERS.push({
               "blessing 祝福",
               "immediately 立刻；马上"
             ]
-          }
+          },
+          "stemZh": "人们在朋友开始新______ (project) 或者参加重要考试时，对他们说这句话。"
         },
         {
           "id": "71",
-          "stem": "This saying reminds ______ (we) that...",
+          "stem": "This saying reminds ______ (we) that having talent isn't enough—you need someone who believes in you (72) ______ gives you chances.",
           "answer": "us",
           "accept": [
             "us"
@@ -3804,11 +3809,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "remind sb. that... 提醒某人……"
             ]
-          }
+          },
+          "stemZh": "这句俗语提醒______ (we)，有才能是不够的——你需要一个相信你（72）______给你机会的人。"
         },
         {
           "id": "72",
-          "stem": "...someone who believes in you ______ gives you chances.",
+          "stem": "This saying reminds (71) ______ (we) that having talent isn't enough—you need someone who believes in you ______ gives you chances.",
           "answer": "and",
           "accept": [
             "and"
@@ -3822,7 +3828,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "believe in 信任"
             ]
-          }
+          },
+          "stemZh": "这句俗语提醒（71）______ (we)，有才能是不够的——你需要一个相信你______给你机会的人。"
         },
         {
           "id": "73",
@@ -3841,7 +3848,8 @@ window.JINAN_PAPERS.push({
               "sculpture 雕塑",
               "jump off the paper 跃然纸上"
             ]
-          }
+          },
+          "stemZh": "著名画家徐悲鸿特别擅长（be good ______）画马。"
         },
         {
           "id": "74",
@@ -3860,11 +3868,12 @@ window.JINAN_PAPERS.push({
               "Chinese zodiac 中国生肖",
               "be considered 被认为"
             ]
-          }
+          },
+          "stemZh": "______ (consider) 生肖中的马年是幸运的。"
         },
         {
           "id": "75",
-          "stem": "...believed to be energetic, ______ (friend), and hardworking...",
+          "stem": "People born in horse years are believed to be energetic, ______ (friend), and hardworking—just like the fantastic horses that have influenced Chinese culture greatly for centuries.",
           "answer": "friendly",
           "accept": [
             "friendly"
@@ -3879,7 +3888,8 @@ window.JINAN_PAPERS.push({
               "energetic 精力充沛的",
               "hardworking 勤奋的"
             ]
-          }
+          },
+          "stemZh": "人们相信，在马年出生的人精力充沛、______ (friend)、勤劳——就像几个世纪以来极大地影响了中国文化的那些出色的马一样。"
         }
       ],
       "translation": [
@@ -3910,13 +3920,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Horses (66) ______ (be) important friends to Chinese people.",
+          "en": "Horses [[66|are]] important friends to Chinese people.",
           "zh": "马是中国人重要的朋友。",
           "words": []
         },
         {
           "para": 1,
-          "en": "They helped farmers work in (67) ______ fields and soldiers fight in wars, making them very valuable.",
+          "en": "They helped farmers work in [[67|the]] fields and soldiers fight in wars, making them very valuable.",
           "zh": "它们帮助农民在田里干活，帮助士兵在战争中作战，这让它们非常宝贵。",
           "words": [
             {
@@ -3943,7 +3953,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Chinese people (68) ______ (create) many idioms (习语) about horses and used them to tell short stories or give advice.",
+          "en": "Chinese people [[68|created]] many idioms (习语) about horses and used them to tell short stories or give advice.",
           "zh": "中国人创造了许多关于马的习语，并用它们来讲小故事或者提出建议。",
           "words": [
             {
@@ -3994,7 +4004,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Chinese parents often use it (69) ______ (encourage) their children to work hard and hold on to their dreams.",
+          "en": "Chinese parents often use it [[69|to encourage]] their children to work hard and hold on to their dreams.",
           "zh": "中国父母常常用它来鼓励孩子努力，坚持自己的梦想。",
           "words": [
             {
@@ -4038,7 +4048,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "People say it to friends when they start new (70) ______ (project) or take important tests.",
+          "en": "People say it to friends when they start new [[70|projects]] or take important tests.",
           "zh": "人们在朋友开始新项目或者参加重要考试时，对他们说这句话。",
           "words": [
             {
@@ -4094,7 +4104,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "This saying reminds (71) ______ (we) that having talent isn't enough—you need someone who believes in you (72) ______ gives you chances.",
+          "en": "This saying reminds [[71|us]] that having talent isn't enough—you need someone who believes in you [[72|and]] gives you chances.",
           "zh": "这句俗语提醒我们，有才能是不够的——你需要一个相信你并且给你机会的人。",
           "words": [
             {
@@ -4138,7 +4148,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The famous painter Xu Beihong was especially good (73) ______ painting horses.",
+          "en": "The famous painter Xu Beihong was especially good [[73|at]] painting horses.",
           "zh": "著名画家徐悲鸿特别擅长画马。",
           "words": [
             {
@@ -4173,7 +4183,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "The year of the horse in the Chinese zodiac (生肖) (74) ______ (consider) lucky.",
+          "en": "The year of the horse in the Chinese zodiac (生肖) [[74|is considered]] lucky.",
           "zh": "人们认为生肖中的马年是幸运的。",
           "words": [
             {
@@ -4195,7 +4205,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "People born in horse years are believed to be energetic, (75) ______ (friend), and hardworking—just like the fantastic horses that have influenced Chinese culture greatly for centuries.",
+          "en": "People born in horse years are believed to be energetic, [[75|friendly]], and hardworking—just like the fantastic horses that have influenced Chinese culture greatly for centuries.",
           "zh": "人们相信，在马年出生的人精力充沛、友好、勤劳——就像几个世纪以来极大地影响了中国文化的那些出色的马一样。",
           "words": [
             {
@@ -4247,7 +4257,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "umbrella 雨伞"
             ]
-          }
+          },
+          "stemZh": "A：这是什么？\nB：______。"
         },
         {
           "id": "77",
@@ -4269,7 +4280,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "fly a kite / fly kites 放风筝"
             ]
-          }
+          },
+          "stemZh": "A：你上周末做了什么？\nB：______。"
         },
         {
           "id": "78",
@@ -4290,7 +4302,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "koala 考拉；树袋熊"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：因为她觉得它们很可爱。"
         },
         {
           "id": "79",
@@ -4312,7 +4325,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "play the violin 拉小提琴"
             ]
-          }
+          },
+          "stemZh": "A：莉莉，昨晚八点你为什么没接我的电话？\nB：______。"
         },
         {
           "id": "80",
@@ -4339,7 +4353,8 @@ window.JINAN_PAPERS.push({
               "amusement park 游乐园",
               "have been to 去过（已回）"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。他去年去那里参观过。"
         }
       ]
     },

@@ -1344,7 +1344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We enjoyed the fresh air and would live in the hotel room for another two days.",
-          "zh": "我们尽情享受着新鲜的空气，并且打算在旅馆房间里再住两天。",
+          "zh": "我们享受着新鲜的空气，并且打算在旅馆房间里再住两天。",
           "words": [
             {
               "w": "fresh",
@@ -1532,7 +1532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He told me not to worry because a hurricane is just a big storm.",
-          "zh": "他让我别担心，因为飓风只不过是一场大风暴。",
+          "zh": "他让我别担心，因为飓风只不过是一场大的暴风雨。",
           "words": [
             {
               "w": "tell sb not to do sth",
@@ -1554,7 +1554,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "原因状语从句·because",
               "part": "because a hurricane is just a big storm",
-              "note": "because 引导原因状语从句。主句是过去时，但“飓风只是一场大风暴”是客观事实，从句用一般现在时 is。"
+              "note": "because 引导原因状语从句。主句是过去时，但“飓风只是一场大的暴风雨”是客观事实，从句用一般现在时 is。"
             }
           ]
         },
@@ -1693,7 +1693,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I was so <u>startled</u> that I held my dad's hand.",
-          "zh": "我吓了一大跳，紧紧抓住了爸爸的手。",
+          "zh": "我吓了一大跳，于是抓住了爸爸的手。",
           "words": [
             {
               "w": "so ... that ...",
@@ -1829,7 +1829,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 信息来源（区分两件事）",
-          "analysis": "**① 读题**：细节理解题。题干关键词 learn what a hurricane is——注意问的是“从哪里知道飓风是什么”，而不是“从哪里知道飓风要来了”。\n**② 定位**：第 2 段：“But then I looked at my phone and saw on the news that a hurricane was coming.”（我看了看手机，从新闻上得知一场飓风就要来了。）“I asked my dad what a hurricane is ... He told me not to worry because a hurricane is just a big storm.”（我问爸爸飓风是什么……他让我别担心，因为飓风只不过是一场大风暴。）\n**③ 推理**：手机新闻只告诉作者“飓风要来了”（a hurricane was coming）；作者接着问爸爸 what a hurricane is，爸爸解释 a hurricane is just a big storm → 作者是从父亲那里知道飓风是什么的，选 C。\n**④ 排除**：A 项 From his phone——手机上得知的是“飓风要来”的消息，不是飓风的含义，偷换了题干的问题；B 项 newspaper（报纸）、D 项 computer（电脑）文中都没有提到，无中生有。\n**结论**：作者从父亲那里了解到飓风是什么。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。题干关键词 learn what a hurricane is——注意问的是“从哪里知道飓风是什么”，而不是“从哪里知道飓风要来了”。\n**② 定位**：第 2 段：“But then I looked at my phone and saw on the news that a hurricane was coming.”（我看了看手机，从新闻上得知一场飓风就要来了。）“I asked my dad what a hurricane is ... He told me not to worry because a hurricane is just a big storm.”（我问爸爸飓风是什么……他让我别担心，因为飓风只不过是一场大的暴风雨。）\n**③ 推理**：手机新闻只告诉作者“飓风要来了”（a hurricane was coming）；作者接着问爸爸 what a hurricane is，爸爸解释 a hurricane is just a big storm → 作者是从父亲那里知道飓风是什么的，选 C。\n**④ 排除**：A 项 From his phone——手机上得知的是“飓风要来”的消息，不是飓风的含义，偷换了题干的问题；B 项 newspaper（报纸）、D 项 computer（电脑）文中都没有提到，无中生有。\n**结论**：作者从父亲那里了解到飓风是什么。官方答案：C。",
           "handout": {
             "core": "区分“得知飓风要来”（手机新闻）与“知道飓风是什么”（爸爸解释）。",
             "trap": "A 项 phone 在原文中出现过，但对应的是另一件事，属于偷换概念。",
@@ -2021,7 +2021,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "B篇 记叙文 · 旅馆里的飓风之夜解题讲义",
         "corePoints": [
-          "故事线：上山徒步、住旅馆 → 清晨暴风雨把作者吵醒 → 手机新闻得知飓风将至 → 傍晚所有客人躲进餐厅 → 夜里突然一片漆黑 → 早晨风暴结束、平安无事。",
+          "故事线：上山徒步、住旅馆 → 清晨暴风雨把作者吵醒 → 手机新闻得知飓风将至 → 傍晚所有客人躲进餐厅 → 夜里突然一片漆黑 → 早晨暴风雨结束、平安无事。",
           "细节题要看清问的是哪件事：从手机得知“飓风要来”，从爸爸那里知道“飓风是什么”（26）。",
           "地点题按时间线定位：白天待在房间，傍晚转移到餐厅并一直待到早晨（27）。",
           "词义猜测（28）：利用情境（突然漆黑）+ 结果（抓住爸爸的手）推断 startled ≈ afraid。",
@@ -2301,7 +2301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One day, however, they saw a homeless man looking for a place to keep warm and they decided that they should \"stick their necks out\" and give him some help.",
-          "zh": "然而有一天，他们看到一个无家可归的男人在找地方取暖，于是他们决定应该“伸出脖子”，给他一些帮助。",
+          "zh": "然而有一天，他们看到一个无家可归的男人在找地方取暖，于是他们决定要“伸出脖子”，给他一些帮助。",
           "words": [
             {
               "w": "homeless",
@@ -3028,7 +3028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As we all know, people who run a short distance very fast use a lot of oxygen.",
-          "zh": "众所周知，快速跑完一小段距离的人会消耗大量氧气。",
+          "zh": "众所周知，非常快地跑完一小段距离的人会消耗大量氧气。",
           "words": [
             {
               "w": "as we all know",
@@ -4001,7 +4001,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If everyone does a little, our world will become much more beautiful.",
-          "zh": "如果每个人都出一点力，我们的世界就会变得更加美丽。",
+          "zh": "如果每个人都出一点力，我们的世界就会变得美丽得多。",
           "words": [
             {
               "w": "a little",
@@ -4098,7 +4098,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 结尾段总结（呼应全文）",
-          "analysis": "**① 空格位置**：第 5 段（结尾段）段中，位于“保护环境并不是一项困难的任务”和“如果每个人都出一点力……”之间，是全文的总结性建议。\n**② 线索**：空前：“Protecting the environment is not a difficult task.”（保护环境并不是一项困难的任务。）空后：“If everyone does a little, our world will become much more beautiful.”（如果每个人都出一点力，我们的世界就会变得更加美丽。）——not difficult 和 a little 都指向“从小事做起”。\n**③ 代入验证**：C 项“We can start with small things around us.”（我们可以从身边的小事做起。）连读：保护环境并不难——我们可以从身边的小事做起——如果每个人都出一点力，世界就会更美丽。small things 与 a little、not difficult 意思一致，也呼应全文所举的自带购物袋、关水龙头、关灯等小事。\n**④ 排除**：D 项讲“很多人在尽力保护环境”，与空前“并不难”、空后“每个人都出一点力”都衔接不上；E 项与环保主题相反，是明显的干扰项。\n**结论**：第 45 空总结全文：从身边小事做起。官方答案：C。",
+          "analysis": "**① 空格位置**：第 5 段（结尾段）段中，位于“保护环境并不是一项困难的任务”和“如果每个人都出一点力……”之间，是全文的总结性建议。\n**② 线索**：空前：“Protecting the environment is not a difficult task.”（保护环境并不是一项困难的任务。）空后：“If everyone does a little, our world will become much more beautiful.”（如果每个人都出一点力，我们的世界就会变得美丽得多。）——not difficult 和 a little 都指向“从小事做起”。\n**③ 代入验证**：C 项“We can start with small things around us.”（我们可以从身边的小事做起。）连读：保护环境并不难——我们可以从身边的小事做起——如果每个人都出一点力，世界就会美丽得多。small things 与 a little、not difficult 意思一致，也呼应全文所举的自带购物袋、关水龙头、关灯等小事。\n**④ 排除**：D 项讲“很多人在尽力保护环境”，与空前“并不难”、空后“每个人都出一点力”都衔接不上；E 项与环保主题相反，是明显的干扰项。\n**结论**：第 45 空总结全文：从身边小事做起。官方答案：C。",
           "handout": {
             "core": "not difficult + a little → small things：从身边小事做起。",
             "trap": "结尾段的空格要与全文主题一致，E 项与主题相反。",
@@ -4277,7 +4277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Lucy: Perfect! [[49|When do you meet?]]",
-          "zh": "Lucy：太好了！你们什么时候碰面活动？",
+          "zh": "Lucy：太好了！你们什么时候碰面？",
           "words": [
             {
               "w": "perfect",
@@ -4485,7 +4485,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语反推疑问词（When）",
-          "analysis": "**① 空格位置**：对话第 7 轮，是 Lucy 的问句。\n**② 线索**：空后 Tom 回答：“We meet at 4:30 every Monday to Friday.”（我们每周一到周五 4:30 碰面。）——答语给出的是时间（at 4:30、every Monday to Friday），所以问句应该问“什么时候”。\n**③ 代入验证**：B 项“When do you meet?”（你们什么时候碰面？）连读：“太好了！你们什么时候碰面活动？”——“我们每周一到周五 4:30 碰面。”When 对应时间，meet 原词复现。\n**④ 排除**：A 项“Where do you meet?”问地点，答语中没有地点；C 项“How do you go there?”问交通方式；D 项“How many people are there?”问人数，都与答语不对应。A、B 两项只差一个疑问词，关键看答语给出的是时间还是地点。\n**结论**：Lucy 问俱乐部的活动时间。官方答案：B。",
+          "analysis": "**① 空格位置**：对话第 7 轮，是 Lucy 的问句。\n**② 线索**：空后 Tom 回答：“We meet at 4:30 every Monday to Friday.”（我们每周一到周五 4:30 碰面。）——答语给出的是时间（at 4:30、every Monday to Friday），所以问句应该问“什么时候”。\n**③ 代入验证**：B 项“When do you meet?”（你们什么时候碰面？）连读：“太好了！你们什么时候碰面？”——“我们每周一到周五 4:30 碰面。”When 对应时间，meet 原词复现。\n**④ 排除**：A 项“Where do you meet?”问地点，答语中没有地点；C 项“How do you go there?”问交通方式；D 项“How many people are there?”问人数，都与答语不对应。A、B 两项只差一个疑问词，关键看答语给出的是时间还是地点。\n**结论**：Lucy 问俱乐部的活动时间。官方答案：B。",
           "handout": {
             "core": "答语 at 4:30 every Monday to Friday 是时间 → When。",
             "trap": "A 项 Where 与 B 项只差一个疑问词，要看答语给的是时间还是地点。",
@@ -4845,7 +4845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At first, I walked fast and full of energy, but after half an hour, my legs felt heavy and I wanted to [[58|give up]].",
-          "zh": "起初，我走得很快，浑身是劲；可是半小时后，我的双腿变得沉重，我想放弃了。",
+          "zh": "起初，我走得很快，浑身是劲；可是半小时后，我感到双腿沉重，我想放弃了。",
           "words": [
             {
               "w": "full of energy",
@@ -5115,7 +5115,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We helped the classmates who fell behind, which made our friendship much stronger.",
-          "zh": "我们帮助掉队的同学，这让我们的友谊更加深厚了。",
+          "zh": "我们帮助掉队的同学，这让我们的友谊深厚了许多。",
           "words": [
             {
               "w": "fall behind",
@@ -5556,7 +5556,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词短语辨析 · give up",
-          "analysis": "**① 语境**：起初作者走得很快、精力充沛，但半小时后双腿发沉，想要……；就在这时同桌来鼓励作者，于是“I kept moving forward”（我继续向前）。\n**② 空格要求**：want to 后接动词原形；空格的意思要与后文 kept moving forward 形成对比——先是想停下来，在鼓励下又坚持了下来。结尾的 perseverance（坚持不懈）也呼应“不放弃”。\n**③ 逐项辨析**：A. give up 放弃——腿累了想放弃，正是后文需要同桌鼓励的原因；B. give in 屈服；让步——一般指向对手或压力让步（give in to sb. / sth.），不用来表示“不想爬了”；C. give away 赠送；泄露——与爬长城无关；D. give out 分发；耗尽——“I wanted to give out”不能表示“我想停下来”。只有 A 符合。\n**④ 代入验证**：At first, I walked fast and full of energy, but after half an hour, my legs felt heavy and I wanted to give up.（起初，我走得很快，浑身是劲；可是半小时后，我的双腿变得沉重，我想放弃了。）\n**结论**：填 give up（放弃）。官方答案：A。",
+          "analysis": "**① 语境**：起初作者走得很快、精力充沛，但半小时后双腿发沉，想要……；就在这时同桌来鼓励作者，于是“I kept moving forward”（我继续向前）。\n**② 空格要求**：want to 后接动词原形；空格的意思要与后文 kept moving forward 形成对比——先是想停下来，在鼓励下又坚持了下来。结尾的 perseverance（坚持不懈）也呼应“不放弃”。\n**③ 逐项辨析**：A. give up 放弃——腿累了想放弃，正是后文需要同桌鼓励的原因；B. give in 屈服；让步——一般指向对手或压力让步（give in to sb. / sth.），不用来表示“不想爬了”；C. give away 赠送；泄露——与爬长城无关；D. give out 分发；耗尽——“I wanted to give out”不能表示“我想停下来”。只有 A 符合。\n**④ 代入验证**：At first, I walked fast and full of energy, but after half an hour, my legs felt heavy and I wanted to give up.（起初，我走得很快，浑身是劲；可是半小时后，我感到双腿沉重，我想放弃了。）\n**结论**：填 give up（放弃）。官方答案：A。",
           "handout": {
             "core": "想 give up ↔ 后文 kept moving forward、perseverance。",
             "trap": "give in 是“向……屈服”，give out 是“分发；耗尽”，都不是“放弃”。",
@@ -5567,7 +5567,7 @@ window.JINAN_PAPERS.push({
               "give out 分发；耗尽"
             ]
           },
-          "stemZh": "第 58 空：……我的双腿变得沉重，我想______。",
+          "stemZh": "第 58 空：……我感到双腿沉重，我想______。",
           "optionsZh": {
             "A": "放弃",
             "B": "屈服；让步",
@@ -5736,7 +5736,7 @@ window.JINAN_PAPERS.push({
               "enemy n. 敌人"
             ]
           },
-          "stemZh": "第 62 空：……它建于两千多年前，用来保卫国家______外来的敌人。",
+          "stemZh": "第 62 空：……它建于两千多年前，用来保卫国家______外敌。",
           "optionsZh": {
             "A": "在……旁边",
             "B": "反对；抵御；防备",
@@ -6196,7 +6196,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And even today it [[73|is considered]] as a good example of harmonious (和谐的) beauty between architecture (建筑设计) and nature.",
-          "zh": "即使在今天，它仍被看作建筑与自然和谐之美的一个好例子。",
+          "zh": "而且即使在今天，它仍被看作建筑与自然和谐之美的一个好例子。",
           "words": [
             {
               "w": "be considered as",
@@ -6230,7 +6230,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Poems and [[74|stories]] of old days helped to make a connection between the bridge and love.",
-          "zh": "昔日的诗歌和故事让这座桥和爱情联系在了一起。",
+          "zh": "昔日的诗歌和故事帮着把这座桥和爱情联系在了一起。",
           "words": [
             {
               "w": "poem",
@@ -6315,7 +6315,8 @@ window.JINAN_PAPERS.push({
               "natural adj. 自然的",
               "its pron. 它的"
             ]
-          }
+          },
+          "stemZh": "第 66 空：它以______ (it) 自然美景和桥梁而闻名。"
         },
         {
           "id": "67",
@@ -6335,7 +6336,8 @@ window.JINAN_PAPERS.push({
               "famous adj. 著名的",
               "of all ... 在所有……之中"
             ]
-          }
+          },
+          "stemZh": "第 67 空：据说在西湖上所有的桥中，断桥是______ (famous) 的。"
         },
         {
           "id": "68",
@@ -6355,7 +6357,8 @@ window.JINAN_PAPERS.push({
               "mean v. 意味着",
               "broken adj. 断了的；破损的"
             ]
-          }
+          },
+          "stemZh": "第 68 空：______，“断桥”这个名字并不意味着这座桥是断的。"
         },
         {
           "id": "69",
@@ -6375,7 +6378,8 @@ window.JINAN_PAPERS.push({
               "lead to 通向",
               "close to 靠近"
             ]
-          }
+          },
+          "stemZh": "第 69 空：人们之所以这样给它命名，是因为它______ (mark) 通往孤山的那条路的尽头……"
         },
         {
           "id": "70",
@@ -6396,7 +6400,8 @@ window.JINAN_PAPERS.push({
               "dynasty n. 朝代",
               "have done 现在完成时"
             ]
-          }
+          },
+          "stemZh": "第 70 空：而且从唐朝（618—907）起，人们就______ (use) 这个名字。"
         },
         {
           "id": "71",
@@ -6416,7 +6421,8 @@ window.JINAN_PAPERS.push({
               "beauty n. 美；美景",
               "would 过去常常（表习惯）"
             ]
-          }
+          },
+          "stemZh": "第 71 空：他们通常会在冬天来到西湖，______ (enjoy) 断桥之美。"
         },
         {
           "id": "72",
@@ -6436,7 +6442,8 @@ window.JINAN_PAPERS.push({
               "scene n. 景色；场景",
               "lingering adj. 残留的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：……“断桥残雪”这幅美丽的画面一直是______人们津津乐道的景致。"
         },
         {
           "id": "73",
@@ -6447,7 +6454,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词 · 一般现在时的被动语态",
-          "analysis": "**① 句子结构**：主语 it 指“断桥残雪”这一景致，空格作谓语，后接 as a good example of ...（作为……的好例子）。\n**② 判断形式**：语态——景致是“被人们看作”好例子，主语是动作的承受者，用被动语态 be + 过去分词（be considered as 被认为是）；时态——even today（即使在今天）说的是现在的情况，用一般现在时；主谓一致——it 是第三人称单数，be 用 is。\n**③ 得出答案**：consider → 过去分词 considered → 一般现在时被动语态 is considered。\n**④ 代入验证**：And even today it is considered as a good example of harmonious beauty between architecture and nature.（即使在今天，它仍被看作建筑与自然和谐之美的一个好例子。）\n**结论**：官方答案：is considered。",
+          "analysis": "**① 句子结构**：主语 it 指“断桥残雪”这一景致，空格作谓语，后接 as a good example of ...（作为……的好例子）。\n**② 判断形式**：语态——景致是“被人们看作”好例子，主语是动作的承受者，用被动语态 be + 过去分词（be considered as 被认为是）；时态——even today（即使在今天）说的是现在的情况，用一般现在时；主谓一致——it 是第三人称单数，be 用 is。\n**③ 得出答案**：consider → 过去分词 considered → 一般现在时被动语态 is considered。\n**④ 代入验证**：And even today it is considered as a good example of harmonious beauty between architecture and nature.（而且即使在今天，它仍被看作建筑与自然和谐之美的一个好例子。）\n**结论**：官方答案：is considered。",
           "handout": {
             "core": "主语是动作承受者 → 被动语态；even today → 一般现在时：is considered。",
             "trap": "不要漏掉 be 动词，也不要写成 was considered（时间是 today）。",
@@ -6456,7 +6463,8 @@ window.JINAN_PAPERS.push({
               "harmonious adj. 和谐的",
               "architecture n. 建筑"
             ]
-          }
+          },
+          "stemZh": "第 73 空：而且即使在今天，它仍______ (consider) 建筑与自然和谐之美的一个好例子。"
         },
         {
           "id": "74",
@@ -6467,7 +6475,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "名词 · 可数名词复数（y → ies）",
-          "analysis": "**① 句子结构**：Poems and ___ of old days 是句子的主语，谓语是 helped。空格与 Poems 由 and 并列。\n**② 判断形式**：story 是可数名词，与复数名词 Poems 并列，表示“过去的（许多）诗歌和故事”，泛指多个，用复数；story 以“辅音字母 + y”结尾，变 y 为 i 再加 -es。\n**③ 得出答案**：story → stories（可数名词复数）。\n**④ 代入验证**：Poems and stories of old days helped to make a connection between the bridge and love.（昔日的诗歌和故事让这座桥和爱情联系在了一起。）\n**结论**：官方答案：stories。",
+          "analysis": "**① 句子结构**：Poems and ___ of old days 是句子的主语，谓语是 helped。空格与 Poems 由 and 并列。\n**② 判断形式**：story 是可数名词，与复数名词 Poems 并列，表示“过去的（许多）诗歌和故事”，泛指多个，用复数；story 以“辅音字母 + y”结尾，变 y 为 i 再加 -es。\n**③ 得出答案**：story → stories（可数名词复数）。\n**④ 代入验证**：Poems and stories of old days helped to make a connection between the bridge and love.（昔日的诗歌和故事帮着把这座桥和爱情联系在了一起。）\n**结论**：官方答案：stories。",
           "handout": {
             "core": "与复数 Poems 并列，泛指多个 → stories。",
             "trap": "辅音字母 + y 结尾的名词变复数：变 y 为 i 加 -es，不要写成 storys。",
@@ -6476,7 +6484,8 @@ window.JINAN_PAPERS.push({
               "poem n. 诗歌",
               "make a connection 建立联系"
             ]
-          }
+          },
+          "stemZh": "第 74 空：昔日的诗歌和______ (story) 帮着把这座桥和爱情联系在了一起。"
         },
         {
           "id": "75",
@@ -6496,7 +6505,8 @@ window.JINAN_PAPERS.push({
               "culture n. 文化",
               "on the bridge 在桥上"
             ]
-          }
+          },
+          "stemZh": "第 75 空：……白蛇与许仙______断桥相会的故事，使断桥成为中国文化中爱情的重要象征。"
         }
       ],
       "handout": {
@@ -6565,7 +6575,8 @@ window.JINAN_PAPERS.push({
               "pair n. 双；对",
               "How much ...? 多少钱"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：两双三美元。"
         },
         {
           "id": "77",
@@ -6609,7 +6620,8 @@ window.JINAN_PAPERS.push({
               "cook v. 做饭；烹饪",
               "dinner n. 晚饭"
             ]
-          }
+          },
+          "stemZh": "A：爸爸，我妈妈在哪儿？\nB：在厨房里。______。"
         },
         {
           "id": "78",
@@ -6639,7 +6651,8 @@ window.JINAN_PAPERS.push({
               "used to do 过去常常做",
               "these days 现在；目前"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，我没有。这些天我戴着它们。"
         },
         {
           "id": "79",
@@ -6677,7 +6690,8 @@ window.JINAN_PAPERS.push({
               "be used for 被用来做……",
               "suggestion n. 建议"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：用来帮助我们获得有用的建议。"
         },
         {
           "id": "80",
@@ -6708,7 +6722,8 @@ window.JINAN_PAPERS.push({
               "How long 多长时间",
               "gift n. 礼物"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：两年了。这是我妈妈送的生日礼物。"
         }
       ],
       "handout": {
@@ -6973,14 +6988,14 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "深夜",
             "inEssay": "played games late at night",
-            "inEssayZh": "玩游戏玩到深夜"
+            "inEssayZh": "在深夜玩游戏"
           },
           {
             "w": "sleepy",
             "pos": "adj.",
             "zh": "困倦的；想睡的",
             "inEssay": "I felt sleepy in class",
-            "inEssayZh": "我上课时总犯困"
+            "inEssayZh": "我上课时犯困"
           },
           {
             "w": "grade",
@@ -7067,7 +7082,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I often played games late at night, so I felt sleepy in class and my grades dropped.",
-            "zh": "我常常玩游戏玩到深夜，所以上课时总犯困，成绩也下降了。",
+            "zh": "我常常在深夜玩游戏，所以上课时犯困，成绩也下降了。",
             "pattern": "原因, so + 结果 1 and 结果 2.",
             "note": "把问题的后果写具体。迁移：I didn't get along with my classmates, so I felt lonely and didn't want to talk."
           },
@@ -7168,7 +7183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I often played games late at night, so I felt sleepy in class and my grades dropped.",
-          "zh": "我常常玩游戏玩到深夜，所以上课时总犯困，成绩也下降了。",
+          "zh": "我常常在深夜玩游戏，所以上课时犯困，成绩也下降了。",
           "words": [
             {
               "w": "late at night",
@@ -7195,7 +7210,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "并列句·so",
               "part": "so I felt sleepy in class and my grades dropped",
-              "note": "so 连接表示结果的并列分句：前面“常玩到深夜”是原因，后面“上课犯困、成绩下降”是结果。so 和 because 不能在同一句中连用。"
+              "note": "so 连接表示结果的并列分句：前面“常常在深夜玩游戏”是原因，后面“上课犯困、成绩下降”是结果。so 和 because 不能在同一句中连用。"
             }
           ]
         },

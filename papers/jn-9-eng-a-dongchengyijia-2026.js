@@ -1265,7 +1265,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When his plane landed in Beijing, he was shocked by the size of the city and the number of people.",
-          "zh": "当他乘坐的飞机降落在北京时，这座城市之大、人口之多让他大为震惊。",
+          "zh": "当他乘坐的飞机降落在北京时，这座城市之大、人口之多让他感到震惊。",
           "words": [
             {
               "w": "land",
@@ -1360,7 +1360,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.",
-          "zh": "看到街道在短短几个月内就建起新楼、焕然一新，他意识到自己以前对中国的看法是错误的。",
+          "zh": "看到街道在短短几个月内就重建起来、盖起了新楼，他意识到自己以前对中国的看法是错误的。",
           "words": [
             {
               "w": "rebuild",
@@ -1455,7 +1455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He found that people here were very knowledgeable and often enjoyed talking about interesting topics.",
-          "zh": "他发现这里的人知识渊博，而且常常喜欢聊一些有趣的话题。",
+          "zh": "他发现这里的人知识非常渊博，而且常常喜欢聊一些有趣的话题。",
           "words": [
             {
               "w": "knowledgeable",
@@ -1506,7 +1506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Back in America, he had been a bit quiet, but living in China helped him become much more outgoing.",
-          "zh": "以前在美国时，他有点内向，但在中国的生活让他变得外向多了。",
+          "zh": "以前在美国时，他有点文静，但在中国的生活帮助他变得外向多了。",
           "words": [
             {
               "w": "a bit",
@@ -1545,7 +1545,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It was like he discovered a new, more confident part of himself.",
-          "zh": "就好像他发现了一个全新的、更加自信的自己。",
+          "zh": "就好像他发现了自己新的、更加自信的一面。",
           "words": [
             {
               "w": "discover",
@@ -1562,7 +1562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now, 16 years later, China is Connor's home.",
-          "zh": "如今，16 年过去了，中国已经成了 Connor 的家。",
+          "zh": "如今，16 年过去了，中国就是 Connor 的家。",
           "words": []
         },
         {
@@ -1580,7 +1580,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His life in China taught him it's important to experience things himself instead of believing stereotypes (刻板印象).",
-          "zh": "在中国的生活让他懂得：亲身去经历事情很重要，而不是相信刻板印象。",
+          "zh": "在中国的生活让他懂得：亲身去经历事情，而不是相信刻板印象，这很重要。",
           "words": [
             {
               "w": "experience",
@@ -1732,7 +1732,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（made him realize）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干几乎是原文的复现：What made Connor realize his old ideas about China were wrong → 找含 made him realize his old ideas ... were wrong 的句子及其上文。\n**② 定位**：第 2 段：“However, he soon found that Beijing was lively, full of energy, bright lights and non-stop change. Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.”（然而他很快发现北京生机勃勃，充满活力，灯火璀璨，变化从不停歇。看到街道在短短几个月内就建起新楼、焕然一新，他意识到自己以前对中国的看法是错的。）\n**③ 推理**：让他改变看法的是亲眼看到的北京：城市之大、人口之多、充满活力、灯火璀璨、几个月就建起新楼 → 这些都是北京的真实情况 = D 项 The real situation in Beijing。第 1 段的 the reality（现实）与 the real situation 也是同义呼应。\n**④ 排除**：A 项当地人友好、C 项人们谈论的话题都出自第 3 段，是他逐渐适应以后的发现，不是让他意识到旧观念错误的原因，张冠李戴；B 项传统中国食物文中没有提到，无中生有。\n**结论**：北京的真实面貌让他意识到旧观念是错的。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干几乎是原文的复现：What made Connor realize his old ideas about China were wrong → 找含 made him realize his old ideas ... were wrong 的句子及其上文。\n**② 定位**：第 2 段：“However, he soon found that Beijing was lively, full of energy, bright lights and non-stop change. Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.”（然而他很快发现北京生机勃勃，充满活力，灯火璀璨，变化从不停歇。看到街道在短短几个月内就重建起来、盖起了新楼，他意识到自己以前对中国的看法是错的。）\n**③ 推理**：让他改变看法的是亲眼看到的北京：城市之大、人口之多、充满活力、灯火璀璨、几个月就重建起来、盖起了新楼 → 这些都是北京的真实情况 = D 项 The real situation in Beijing。第 1 段的 the reality（现实）与 the real situation 也是同义呼应。\n**④ 排除**：A 项当地人友好、C 项人们谈论的话题都出自第 3 段，是他逐渐适应以后的发现，不是让他意识到旧观念错误的原因，张冠李戴；B 项传统中国食物文中没有提到，无中生有。\n**结论**：北京的真实面貌让他意识到旧观念是错的。官方答案：D。",
           "handout": {
             "core": "Seeing streets rebuilt ... made him realize → 北京的真实情况。",
             "trap": "A、C 两项是第 3 段适应阶段的内容，不是改变看法的原因。",
@@ -1818,10 +1818,10 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节判断 · 人物信息正误",
-          "analysis": "**① 读题**：细节判断题。题干 What can we learn about Connor? 没有明确的定位词，需要把四个选项逐一回到原文核对。\n**② 定位**：第 4 段第 1 句：“Now, 16 years later, China is Connor's home.”（如今，16 年过去了，中国已经成了 Connor 的家。）\n**③ 推理**：原文 China is Connor's home = C 项 He considers China to be his home（他把中国当作自己的家）。结尾“For Connor, China is where he truly grew up.”（对 Connor 来说，中国是他真正成长的地方）也能佐证。\n**④ 排除**：A 项说 16 年前他就很了解中国，而第 1 段说他当时和许多西方人一样，以为中国生活节奏慢、街道安静，第 2 段又说 his old ideas about China were wrong，与原文相反；B 项说他一点汉语都不会，第 3 段明确写了 He learned Chinese，与原文相反；D 项说他在美国时很外向，原文是“Back in America, he had been a bit quiet”，到中国后才变得 much more outgoing，正好说反。\n**结论**：官方答案：C。",
+          "analysis": "**① 读题**：细节判断题。题干 What can we learn about Connor? 没有明确的定位词，需要把四个选项逐一回到原文核对。\n**② 定位**：第 4 段第 1 句：“Now, 16 years later, China is Connor's home.”（如今，16 年过去了，中国就是 Connor 的家。）\n**③ 推理**：原文 China is Connor's home = C 项 He considers China to be his home（他把中国当作自己的家）。结尾“For Connor, China is where he truly grew up.”（对 Connor 来说，中国是他真正成长的地方）也能佐证。\n**④ 排除**：A 项说 16 年前他就很了解中国，而第 1 段说他当时和许多西方人一样，以为中国生活节奏慢、街道安静，第 2 段又说 his old ideas about China were wrong，与原文相反；B 项说他一点汉语都不会，第 3 段明确写了 He learned Chinese，与原文相反；D 项说他在美国时很外向，原文是“Back in America, he had been a bit quiet”，到中国后才变得 much more outgoing，正好说反。\n**结论**：官方答案：C。",
           "handout": {
             "core": "China is Connor's home = He considers China to be his home。",
-            "trap": "D 项把“过去内向、现在外向”说反了。",
+            "trap": "D 项把“过去文静、现在外向”说反了。",
             "vocab": [
               "consider v. 认为；把……看作",
               "outgoing adj. 外向的",
@@ -1991,7 +1991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In China, farmers and scientists are using new ideas to grow more food and, very importantly, to waste less.",
-          "zh": "在中国，农民和科学家正在运用新方法种出更多粮食，而且非常重要的是，减少浪费。",
+          "zh": "在中国，农民和科学家正在运用新想法种出更多粮食，而且非常重要的是，减少浪费。",
           "words": [
             {
               "w": "scientist",
@@ -2013,7 +2013,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动词不定式·目的状语",
               "part": "to grow more food … to waste less",
-              "note": "两个不定式 to grow more food 和 to waste less 由 and 连接，作目的状语，说明使用新方法的目的；very importantly 是插入语。"
+              "note": "两个不定式 to grow more food 和 to waste less 由 and 连接，作目的状语，说明运用新想法的目的；very importantly 是插入语。"
             }
           ]
         },
@@ -2234,7 +2234,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Their special machines can take off the coat very carefully.",
-          "zh": "他们的专用机器能非常精细地去掉这层外皮。",
+          "zh": "他们的专用机器能非常小心地去掉这层外皮。",
           "words": [
             {
               "w": "machine",
@@ -2314,7 +2314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "These new ideas show that farming is not just about working in the fields.",
-          "zh": "这些新做法表明，农业不仅仅是在田里干活。",
+          "zh": "这些新想法表明，农业不仅仅是在田里干活。",
           "words": [
             {
               "w": "not just",
@@ -2357,7 +2357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well.",
-          "zh": "如果我们在种植、储存和加工粮食的方式上更聪明一些，就能确保每一粒粮食都得到充分利用。",
+          "zh": "如果我们用聪明的方式种植、储存和加工粮食，就能确保每一粒粮食都得到充分利用。",
           "words": [
             {
               "w": "grain",
@@ -2518,7 +2518,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 例证的作用",
-          "analysis": "**① 读题**：推理判断题。问从“专用机器”这个例子可以推断出什么 → 定位第 3 段机器给稻谷去皮的例子。\n**② 定位**：第 3 段：“Their special machines can take off the coat very carefully. This method wastes less rice and can produce 32 kilograms more rice for every ton.”（他们的专用机器能非常精细地去掉这层外皮。这种方法浪费的大米更少，每吨能多出 32 千克大米。）\n**③ 推理**：wastes less rice（浪费更少的大米）+ 每吨多出 32 千克 → 新的去皮方法减少了粮食浪费 = D 项 The new method of peeling rice leads to less food waste（lead to 导致）。\n**④ 排除**：A 项“褐色外皮其实完全没用”——原文只说这层皮需要去掉，没有评价它有没有用，completely useless 说法绝对，无中生有；B 项“削苹果和给稻谷去皮用同样的技术”——“It is like peeling an apple perfectly”只是打比方帮助理解，不是说技术相同；C 项“中国公司产米世界第一”——文中只说一家中国公司找到了新方法，没有任何世界范围的比较。\n**结论**：新的稻谷去皮方法减少了粮食浪费。官方答案：D。",
+          "analysis": "**① 读题**：推理判断题。问从“专用机器”这个例子可以推断出什么 → 定位第 3 段机器给稻谷去皮的例子。\n**② 定位**：第 3 段：“Their special machines can take off the coat very carefully. This method wastes less rice and can produce 32 kilograms more rice for every ton.”（他们的专用机器能非常小心地去掉这层外皮。这种方法浪费的大米更少，每吨能多出 32 千克大米。）\n**③ 推理**：wastes less rice（浪费更少的大米）+ 每吨多出 32 千克 → 新的去皮方法减少了粮食浪费 = D 项 The new method of peeling rice leads to less food waste（lead to 导致）。\n**④ 排除**：A 项“褐色外皮其实完全没用”——原文只说这层皮需要去掉，没有评价它有没有用，completely useless 说法绝对，无中生有；B 项“削苹果和给稻谷去皮用同样的技术”——“It is like peeling an apple perfectly”只是打比方帮助理解，不是说技术相同；C 项“中国公司产米世界第一”——文中只说一家中国公司找到了新方法，没有任何世界范围的比较。\n**结论**：新的稻谷去皮方法减少了粮食浪费。官方答案：D。",
           "handout": {
             "core": "wastes less rice + 32 kilograms more → less food waste。",
             "trap": "比喻句 It is like peeling an apple 只是打比方，不能当作事实。",
@@ -2561,7 +2561,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "观点态度 · 作者对农业科技的看法",
-          "analysis": "**① 读题**：观点态度题。问作者如何看待在农业中使用科技 → 梳理全文提到的科技用途，再看最后一段的总结。\n**② 定位**：第 2 段讲储存（AI 系统看守粮仓），第 3 段讲加工（机器给稻谷去皮）；最后一段：“If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well.”（如果我们在种植、储存和加工粮食的方式上更聪明一些，就能确保每一粒粮食都得到充分利用。）\n**③ 推理**：科技既用于储存（keep），也用于加工（prepare），作者还把 grow、keep、prepare 三个环节并列 → 作者认为科技在农业的多个环节都有帮助 = C 项 It helps in many farming steps。\n**④ 排除**：A 项“只在储存环节起作用”——第 3 段讲的是加工环节，only 以偏概全；B 项“对农民来说成本太高”——文中没有谈成本，无中生有；D 项“弊大于利”——全文对科技持肯定态度（smarter and better、a great way），与原文相反。\n**结论**：作者认为科技在农业的多个环节都有帮助。官方答案：C。",
+          "analysis": "**① 读题**：观点态度题。问作者如何看待在农业中使用科技 → 梳理全文提到的科技用途，再看最后一段的总结。\n**② 定位**：第 2 段讲储存（AI 系统看守粮仓），第 3 段讲加工（机器给稻谷去皮）；最后一段：“If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well.”（如果我们用聪明的方式种植、储存和加工粮食，就能确保每一粒粮食都得到充分利用。）\n**③ 推理**：科技既用于储存（keep），也用于加工（prepare），作者还把 grow、keep、prepare 三个环节并列 → 作者认为科技在农业的多个环节都有帮助 = C 项 It helps in many farming steps。\n**④ 排除**：A 项“只在储存环节起作用”——第 3 段讲的是加工环节，only 以偏概全；B 项“对农民来说成本太高”——文中没有谈成本，无中生有；D 项“弊大于利”——全文对科技持肯定态度（smarter and better、a great way），与原文相反。\n**结论**：作者认为科技在农业的多个环节都有帮助。官方答案：C。",
           "handout": {
             "core": "储存 + 加工两个例子，grow, keep, and prepare 并列 → 多个环节都有帮助。",
             "trap": "A 项的 only 以偏概全，忽略了第 3 段的加工环节。",
@@ -2626,7 +2626,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "C篇 科技让农业更聪明 · 说明文结构与主旨讲义",
         "corePoints": [
-          "结构：设问引入（食物如何来到盘中）→ 中心（科技让农业更好：多产粮、少浪费）→ 例 1 储存：AI 系统 24 小时看守粮仓、发现问题就报警 → 例 2 加工：机器精细去皮，每吨多出 32 千克米 → 总结（种、储、加工都靠科技，让每粒粮物尽其用）。",
+          "结构：设问引入（食物如何来到盘中）→ 中心（科技让农业更好：多产粮、少浪费）→ 例 1 储存：AI 系统 24 小时看守粮仓、发现问题就报警 → 例 2 加工：机器小心地去皮，每吨多出 32 千克米 → 总结（种、储、加工都靠科技，让每粒粮物尽其用）。",
           "写作手法题：开头提问的目的是引起读者兴趣、引出话题。",
           "推理题依据原文数据和结论（wastes less rice / 32 kilograms more）；比喻句（It is like peeling an apple）只是帮助理解，不能当作事实。",
           "态度题看作者是否全面肯定：grow, keep, and prepare 三个环节并列 → 多个环节都有帮助；only、most、completely 等绝对词要警惕。",
@@ -2966,7 +2966,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They found that birds in towns or cities, which have lots of light pollution, sing for an average of 50 minutes longer every day.",
-          "zh": "他们发现，在光污染严重的城镇里，鸟儿平均每天多唱 50 分钟。",
+          "zh": "他们发现，在光污染严重的城镇或城市里，鸟儿平均每天多唱 50 分钟。",
           "words": [
             {
               "w": "average",
@@ -3491,7 +3491,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Playing with soft balls can always make cats really happy.",
-          "zh": "玩软软的小球总能让猫非常开心。"
+          "zh": "玩柔软的球总能让猫非常开心。"
         },
         {
           "key": "G",
@@ -3537,7 +3537,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Most cats fight or look unhappy.",
-          "zh": "大多数猫会挣扎反抗，或者看起来很不开心。",
+          "zh": "大多数猫会挣扎反抗，或者看起来不开心。",
           "words": [
             {
               "w": "fight",
@@ -3888,7 +3888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|When whiskers get wet, cats might not sense movements.]]",
-          "zh": "胡须一旦湿了，猫可能就感觉不到周围的动静。",
+          "zh": "胡须湿了的时候，猫可能就感觉不到周围的动静了。",
           "words": [
             {
               "w": "sense",
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "C. Is it actually a good idea to try to wash a cat too often?",
-          "zh": "（多余选项）想要过于频繁地给猫洗澡，真的是个好主意吗？",
+          "zh": "（多余选项）试图过于频繁地给猫洗澡，真的是个好主意吗？",
           "words": [
             {
               "w": "actually",
@@ -4028,7 +4028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "F. Playing with soft balls can always make cats really happy.",
-          "zh": "（多余选项）玩软软的小球总能让猫非常开心。",
+          "zh": "（多余选项）玩柔软的球总能让猫非常开心。",
           "words": [
             {
               "w": "soft",
@@ -4045,7 +4045,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾设问、引出下文",
-          "analysis": "**① 空格位置**：第 1 段段尾，承上启下：既要承接“视频里大多数猫洗澡时挣扎、不开心”的现象，又要引出后文对原因的分析。\n**② 线索**：空前：“Most cats fight or look unhappy.”（大多数猫会挣扎反抗，或者看起来很不开心。）空后第 2 段开头：“Evolution may be the first reason.”（进化可能是第一个原因。）——the first reason 说明前面必须先提出一个“为什么”的问题；第 3、4 段又分别讲湿身影响感官、影响平衡，都是“猫为什么不喜欢水”的原因。\n**③ 代入验证**：E 项“Have you ever wondered why most cats don't like water?”（你有没有想过，为什么大多数猫不喜欢水呢？）由现象提出问题，下一段用 the first reason 开始回答，衔接自然；most cats 也与空前的 Most cats 原词复现。\n**④ 排除**：C 项也是问句，但问的是“经常给猫洗澡是不是个好主意”，它引出的是建议而不是原因，与 the first reason 接不上；B、D、G 都只是某一个具体原因，不能放在原因分析之前作总起。\n**结论**：官方答案：E。",
+          "analysis": "**① 空格位置**：第 1 段段尾，承上启下：既要承接“视频里大多数猫洗澡时挣扎、不开心”的现象，又要引出后文对原因的分析。\n**② 线索**：空前：“Most cats fight or look unhappy.”（大多数猫会挣扎反抗，或者看起来不开心。）空后第 2 段开头：“Evolution may be the first reason.”（进化可能是第一个原因。）——the first reason 说明前面必须先提出一个“为什么”的问题；第 3、4 段又分别讲湿身影响感官、影响平衡，都是“猫为什么不喜欢水”的原因。\n**③ 代入验证**：E 项“Have you ever wondered why most cats don't like water?”（你有没有想过，为什么大多数猫不喜欢水呢？）由现象提出问题，下一段用 the first reason 开始回答，衔接自然；most cats 也与空前的 Most cats 原词复现。\n**④ 排除**：C 项也是问句，但问的是“经常给猫洗澡是不是个好主意”，它引出的是建议而不是原因，与 the first reason 接不上；B、D、G 都只是某一个具体原因，不能放在原因分析之前作总起。\n**结论**：官方答案：E。",
           "handout": {
             "core": "下文 the first reason → 空格提出“为什么”的问题。",
             "trap": "C 项同为问句，但问的是“该不该常洗”，引不出原因。",
@@ -4098,7 +4098,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾补充（关键词 whiskers 复现）",
-          "analysis": "**① 空格位置**：第 4 段段尾，对上一句“胡须的作用”作补充，并照应段首“弄湿会影响平衡”。\n**② 线索**：段首：“On the other hand, getting wet may throw off a cat's balance.”（另一方面，弄湿身体可能会让猫失去平衡。）空前：“For example, whiskers help cats explore their surroundings and find their way.”（例如，胡须帮助猫探索周围环境、找到方向。）——whiskers 是关键词，空格应说明“胡须湿了会怎样”。\n**③ 代入验证**：G 项“When whiskers get wet, cats might not sense movements.”（胡须一旦湿了，猫可能就感觉不到周围的动静。）whiskers 原词复现，get wet 与段首 getting wet 呼应：胡须的作用 → 湿了就失灵 → 影响平衡和行动，逻辑完整。\n**④ 排除**：B 项也含 wet 和 senses，但它说的是“也会影响感官”，是第 3 段的段首概括句，不能解释胡须；F 项讲玩软球让猫开心，与湿身无关，是干扰项。\n**结论**：官方答案：G。",
+          "analysis": "**① 空格位置**：第 4 段段尾，对上一句“胡须的作用”作补充，并照应段首“弄湿会影响平衡”。\n**② 线索**：段首：“On the other hand, getting wet may throw off a cat's balance.”（另一方面，弄湿身体可能会让猫失去平衡。）空前：“For example, whiskers help cats explore their surroundings and find their way.”（例如，胡须帮助猫探索周围环境、找到方向。）——whiskers 是关键词，空格应说明“胡须湿了会怎样”。\n**③ 代入验证**：G 项“When whiskers get wet, cats might not sense movements.”（胡须湿了的时候，猫可能就感觉不到周围的动静了。）whiskers 原词复现，get wet 与段首 getting wet 呼应：胡须的作用 → 湿了就失灵 → 影响平衡和行动，逻辑完整。\n**④ 排除**：B 项也含 wet 和 senses，但它说的是“也会影响感官”，是第 3 段的段首概括句，不能解释胡须；F 项讲玩软球让猫开心，与湿身无关，是干扰项。\n**结论**：官方答案：G。",
           "handout": {
             "core": "whiskers 原词复现 + get wet 呼应段首 getting wet。",
             "trap": "B 项同样有 wet，但它概括的是第 3 段的感官（嗅觉）问题。",
@@ -4211,7 +4211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Weiwei: Of course! A new home robot named \"Lingbao\" can understand your feelings.",
-          "zh": "Weiwei：当然有！一款名叫 Lingbao 的新型家用机器人能理解你的情绪。",
+          "zh": "Weiwei：当然有！一款名叫 Lingbao 的新型家用机器人能理解你的感受。",
           "words": [
             {
               "w": "of course",
@@ -4373,7 +4373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Mark: It is a challenge, but it's getting better.",
-          "zh": "Mark：这还是个挑战，不过情况正在变好。",
+          "zh": "Mark：这是个挑战，但情况正在变好。",
           "words": [
             {
               "w": "challenge",
@@ -4392,7 +4392,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Weiwei: It seems robots will be our helpful partners in the future.",
-          "zh": "Weiwei：看来机器人将来会成为我们得力的伙伴。",
+          "zh": "Weiwei：看来机器人将来会成为对我们有帮助的伙伴。",
           "words": [
             {
               "w": "it seems ...",
@@ -4473,7 +4473,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语 Of course 反推一般疑问句",
-          "analysis": "**① 空格位置**：对话第 2 轮，是 Mark 的问句。Weiwei 刚说机器人展今天开幕，Mark 接着发问。\n**② 线索**：空后 Weiwei 回答：“Of course! A new home robot named 'Lingbao' can understand your feelings.”（当然有！一款名叫 Lingbao 的新型家用机器人能理解你的情绪。）——Of course 说明空格是一般疑问句；答句介绍了一种“新的”机器人，说明 Mark 问的是“有没有新机器人”。\n**③ 代入验证**：A 项“Are there any new kinds of robots?”（有什么新型机器人吗？）连读：“真的吗？有新型机器人吗？”——“当然有！一款新的家用机器人能理解你的情绪。”问句的 new 与答句的 new home robot 对应，问答衔接自然。\n**④ 排除**：D 项问“这个机器人能帮忙做家务吗”，此时还没有提到具体哪个机器人，the robot 无所指，而且答句讲的是理解情绪而不是做家务；B 项 May you pay for the machine? 表达不地道、语义不通，也与答句无关；C 项问对方是否看过那部电影，与机器人展无关。\n**结论**：官方答案：A。",
+          "analysis": "**① 空格位置**：对话第 2 轮，是 Mark 的问句。Weiwei 刚说机器人展今天开幕，Mark 接着发问。\n**② 线索**：空后 Weiwei 回答：“Of course! A new home robot named 'Lingbao' can understand your feelings.”（当然有！一款名叫 Lingbao 的新型家用机器人能理解你的感受。）——Of course 说明空格是一般疑问句；答句介绍了一种“新的”机器人，说明 Mark 问的是“有没有新机器人”。\n**③ 代入验证**：A 项“Are there any new kinds of robots?”（有什么新型机器人吗？）连读：“真的吗？有新型机器人吗？”——“当然有！一款新的家用机器人能理解你的感受。”问句的 new 与答句的 new home robot 对应，问答衔接自然。\n**④ 排除**：D 项问“这个机器人能帮忙做家务吗”，此时还没有提到具体哪个机器人，the robot 无所指，而且答句讲的是理解感受而不是做家务；B 项 May you pay for the machine? 表达不地道、语义不通，也与答句无关；C 项问对方是否看过那部电影，与机器人展无关。\n**结论**：官方答案：A。",
           "handout": {
             "core": "Of course! + 介绍一种新机器人 → 问“有新型机器人吗”。",
             "trap": "D 项的 the robot 在前文没有出现过，答句也没说做家务。",
@@ -4515,7 +4515,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "补全对话 · 表达惊叹",
-          "analysis": "**① 空格位置**：对话第 4 轮开头，是 Mark 听到“机器人能理解人的情绪”之后的第一反应。\n**② 线索**：空前：“A new home robot ... can understand your feelings.”（一款新型家用机器人能理解你的情绪。）空后：“Can even a machine understand our feelings? How does it do that?”（连机器都能理解我们的感受吗？它是怎么做到的？）——even 和连续追问说明 Mark 感到惊奇、很感兴趣。\n**③ 代入验证**：D 项“That sounds amazing!”（听起来太神奇了！）连读：机器人能理解你的情绪。——太神奇了！连机器都能理解我们的感受吗？它是怎么做到的？先表惊叹，再追问细节，语气连贯。\n**④ 排除**：A 项 That's all right! 用于回应道歉或感谢（没关系）；B 项 Enjoy yourself! 意为“玩得开心”，用于祝愿；C 项 What a funny joke! 把对方的话当成玩笑，与后面认真追问“它是怎么做到的”矛盾。\n**结论**：官方答案：D。",
+          "analysis": "**① 空格位置**：对话第 4 轮开头，是 Mark 听到“机器人能理解人的感受”之后的第一反应。\n**② 线索**：空前：“A new home robot ... can understand your feelings.”（一款新型家用机器人能理解你的感受。）空后：“Can even a machine understand our feelings? How does it do that?”（连机器都能理解我们的感受吗？它是怎么做到的？）——even 和连续追问说明 Mark 感到惊奇、很感兴趣。\n**③ 代入验证**：D 项“That sounds amazing!”（听起来太神奇了！）连读：机器人能理解你的感受。——太神奇了！连机器都能理解我们的感受吗？它是怎么做到的？先表惊叹，再追问细节，语气连贯。\n**④ 排除**：A 项 That's all right! 用于回应道歉或感谢（没关系）；B 项 Enjoy yourself! 意为“玩得开心”，用于祝愿；C 项 What a funny joke! 把对方的话当成玩笑，与后面认真追问“它是怎么做到的”矛盾。\n**结论**：官方答案：D。",
           "handout": {
             "core": "听到新奇的事 → That sounds amazing! 再追问 How does it do that?",
             "trap": "C 项把对方的话当成玩笑，与后面的认真追问不符。",
@@ -4599,7 +4599,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语内容反推问句",
-          "analysis": "**① 空格位置**：Weiwei 的问句，Mark 随后作答。\n**② 线索**：空后 Mark 回答：“It is a challenge, but it's getting better.”（这还是个挑战，不过情况正在变好。）——回答不是简单的 yes / no，而是“有难度，但在改善”，说明问的是一件目前还不太容易实现的事；再往后 Weiwei 说“It seems robots will be our helpful partners in the future.”（看来机器人将来会成为我们得力的伙伴），说明话题是机器人走进普通人的生活。\n**③ 代入验证**：B 项“Can common families own these robots?”（普通家庭能拥有这些机器人吗？）连读：普通家庭能拥有这些机器人吗？——这还是个挑战，不过情况正在变好。——看来机器人将来会成为我们的好伙伴。问答与后文都衔接。\n**④ 排除**：A 项是邀请对方一起出去玩，应回答 Sure / Sorry 之类；C 项问拍照是否容易，与机器人话题无关；D 项问机器人能否和人下棋，属于突然另起的新话题，前文讲的是机器人走进家庭、帮助病人，后文说它们将成为生活中的好伙伴，D 与上下文都接不上。\n**结论**：官方答案：B。",
+          "analysis": "**① 空格位置**：Weiwei 的问句，Mark 随后作答。\n**② 线索**：空后 Mark 回答：“It is a challenge, but it's getting better.”（这是个挑战，但情况正在变好。）——回答不是简单的 yes / no，而是“有难度，但在改善”，说明问的是一件目前还不太容易实现的事；再往后 Weiwei 说“It seems robots will be our helpful partners in the future.”（看来机器人将来会成为对我们有帮助的伙伴），说明话题是机器人走进普通人的生活。\n**③ 代入验证**：B 项“Can common families own these robots?”（普通家庭能拥有这些机器人吗？）连读：普通家庭能拥有这些机器人吗？——这是个挑战，但情况正在变好。——看来机器人将来会成为我们的好伙伴。问答与后文都衔接。\n**④ 排除**：A 项是邀请对方一起出去玩，应回答 Sure / Sorry 之类；C 项问拍照是否容易，与机器人话题无关；D 项问机器人能否和人下棋，属于突然另起的新话题，前文讲的是机器人走进家庭、帮助病人，后文说它们将成为生活中的好伙伴，D 与上下文都接不上。\n**结论**：官方答案：B。",
           "handout": {
             "core": "It is a challenge, but it's getting better → 问一件目前还不容易实现的事。",
             "trap": "D 项虽然也和机器人有关，但与“帮助生活、成为伙伴”的话题脱节。",
@@ -4641,7 +4641,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "补全对话 · 表示赞同",
-          "analysis": "**① 空格位置**：对话最后一轮，Mark 回应 Weiwei 的观点。\n**② 线索**：空前：“It seems robots will be our helpful partners in the future.”（看来机器人将来会成为我们得力的伙伴。）——这是表达观点的陈述句，需要表态；空后：“Let's go and see the future for ourselves!”（我们亲自去看看未来吧！）——语气积极，说明 Mark 赞同。\n**③ 代入验证**：D 项“I agree with you.”（我同意你的看法。）连读：看来机器人将来会成为我们的好伙伴。——我同意。我们亲自去看看未来吧！表态与后面的积极提议一致。\n**④ 排除**：A 项 See you then（到时见）用于告别，而两人马上要一起去看展；B 项 I hope not（但愿不会）表示否定，与后文的积极态度矛盾；C 项 I'm not sure（我不确定）语气犹豫，与“我们亲自去看看未来吧”的兴奋语气不符。\n**结论**：官方答案：D。",
+          "analysis": "**① 空格位置**：对话最后一轮，Mark 回应 Weiwei 的观点。\n**② 线索**：空前：“It seems robots will be our helpful partners in the future.”（看来机器人将来会成为对我们有帮助的伙伴。）——这是表达观点的陈述句，需要表态；空后：“Let's go and see the future for ourselves!”（我们亲自去看看未来吧！）——语气积极，说明 Mark 赞同。\n**③ 代入验证**：D 项“I agree with you.”（我同意你的看法。）连读：看来机器人将来会成为我们的好伙伴。——我同意。我们亲自去看看未来吧！表态与后面的积极提议一致。\n**④ 排除**：A 项 See you then（到时见）用于告别，而两人马上要一起去看展；B 项 I hope not（但愿不会）表示否定，与后文的积极态度矛盾；C 项 I'm not sure（我不确定）语气犹豫，与“我们亲自去看看未来吧”的兴奋语气不符。\n**结论**：官方答案：D。",
           "handout": {
             "core": "对方发表观点 + 后文积极提议 → 表示赞同。",
             "trap": "See you then 是告别语，而两人接下来要一起去。",
@@ -4726,7 +4726,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On that day his father took him to the Children's Activity Centre and said he could choose any [[51|course]] that interested him.",
-          "zh": "那天，爸爸带他去了少年儿童活动中心，说他可以选择任何一门他感兴趣的课程。",
+          "zh": "那天，爸爸带他去了儿童活动中心，说他可以选择任何一门他感兴趣的课程。",
           "words": [
             {
               "w": "activity",
@@ -4867,7 +4867,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That hobby [[54|lasted]] a week.",
-          "zh": "那个爱好只持续了一个星期。",
+          "zh": "那个爱好持续了一个星期。",
           "words": [
             {
               "w": "last",
@@ -4898,7 +4898,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Those paints were now under his bed, still [[55|unopened]].",
-          "zh": "那些颜料如今还在他的床底下，一直都没拆开过。",
+          "zh": "那些颜料这时放在他的床底下，仍然没有拆开。",
           "words": [
             {
               "w": "unopened",
@@ -5243,7 +5243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Now Lin is an adult and [[65|runs]] a successful restaurant.",
-          "zh": "如今 Lin 已经长大成人，经营着一家很成功的餐馆。",
+          "zh": "如今 Lin 已经长大成人，经营着一家成功的餐馆。",
           "words": [
             {
               "w": "adult",
@@ -5317,7 +5317,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · course（后文原词复现）",
-          "analysis": "**① 语境**：十一岁生日那天，爸爸带 Lin 去少年儿童活动中心，说他可以选择任何一样他感兴趣的“______”，唯一的要求是至少学一年。\n**② 空格要求**：空格是名词，作 choose 的宾语，而且要能“学一年”（study it for at least one year）。后文“he continued looking down the noticeboard for other courses”“The next course to catch his eye was 'Cooking'”两次出现 course，是原词复现线索。\n**③ 逐项辨析**：A. course 课程——在活动中心里可以选、可以学一年，与后文 other courses 呼应；B. book 书——不会说“学一本书一年”，后文可选的是 Photography、Cooking 这样的课程；C. game 游戏——与“学习、承诺坚持一年”不符；D. notice 通知——通知是用来看的，不是用来学的，后文的 noticeboard 是干扰。只有 A 符合。\n**④ 代入验证**：... said he could choose any course that interested him.（……说他可以选择任何一门他感兴趣的课程。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：十一岁生日那天，爸爸带 Lin 去儿童活动中心，说他可以选择任何一样他感兴趣的“______”，唯一的要求是至少学一年。\n**② 空格要求**：空格是名词，作 choose 的宾语，而且要能“学一年”（study it for at least one year）。后文“he continued looking down the noticeboard for other courses”“The next course to catch his eye was 'Cooking'”两次出现 course，是原词复现线索。\n**③ 逐项辨析**：A. course 课程——在活动中心里可以选、可以学一年，与后文 other courses 呼应；B. book 书——不会说“学一本书一年”，后文可选的是 Photography、Cooking 这样的课程；C. game 游戏——与“学习、承诺坚持一年”不符；D. notice 通知——通知是用来看的，不是用来学的，后文的 noticeboard 是干扰。只有 A 符合。\n**④ 代入验证**：... said he could choose any course that interested him.（……说他可以选择任何一门他感兴趣的课程。）\n**结论**：官方答案：A。",
           "handout": {
             "core": "后文 other courses / The next course 原词复现 → course。",
             "trap": "D 项 notice 与后文 noticeboard 形近，但通知不能“学一年”。",
@@ -5443,7 +5443,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · last + 时间段",
-          "analysis": "**① 语境**：妈妈曾给他一袋邮票鼓励他集邮，结果“那个爱好______了一个星期”。\n**② 空格要求**：空格是谓语动词（过去式），主语是 That hobby，后面直接接时间段 a week，需要“持续（多长时间）”的意思；这是对上文“没有一个爱好坚持超过一两周”的举例。\n**③ 逐项辨析**：A. cost 花费——主语通常是物，宾语是金钱或代价，“爱好花费了一周”不是本意；B. ended 结束——end 后面不能直接接时间段，要说 ended after a week；C. lasted 持续——last + 时间段，“持续了一周”；D. spent 花费——主语必须是人（sb. spends time ...），不能是 hobby。只有 C 符合。\n**④ 代入验证**：His mum once gave him a bag of stamps to encourage stamp collecting. That hobby lasted a week.（妈妈曾经给了他一袋邮票，鼓励他集邮。那个爱好只持续了一个星期。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：妈妈曾给他一袋邮票鼓励他集邮，结果“那个爱好______了一个星期”。\n**② 空格要求**：空格是谓语动词（过去式），主语是 That hobby，后面直接接时间段 a week，需要“持续（多长时间）”的意思；这是对上文“没有一个爱好坚持超过一两周”的举例。\n**③ 逐项辨析**：A. cost 花费——主语通常是物，宾语是金钱或代价，“爱好花费了一周”不是本意；B. ended 结束——end 后面不能直接接时间段，要说 ended after a week；C. lasted 持续——last + 时间段，“持续了一周”；D. spent 花费——主语必须是人（sb. spends time ...），不能是 hobby。只有 C 符合。\n**④ 代入验证**：His mum once gave him a bag of stamps to encourage stamp collecting. That hobby lasted a week.（妈妈曾经给了他一袋邮票，鼓励他集邮。那个爱好持续了一个星期。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "sth. lasts + 时间段 = 持续多久。",
             "trap": "spend 的主语必须是人；end 后不能直接跟时间段。",
@@ -5485,7 +5485,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · unopened（语境推断）",
-          "analysis": "**① 语境**：后来爸爸给他买了些颜料，“那些颜料如今还在他床底下，仍然______”。这是又一个“爱好没坚持下来”的例子。\n**② 空格要求**：空格是形容词，跟在 still 后作补充说明，描述颜料的状态；要能体现他根本没用过这些颜料。\n**③ 逐项辨析**：A. broken 破损的——颜料一般不说“坏了”，也体现不出“没用过”；B. empty 空的——空了说明已经用完，与“没兴趣”矛盾；C. lost 丢失的——原文说颜料就在床底下，位置很清楚，并没有丢；D. unopened 未打开的——颜料一直没拆开，说明他根本没画过，正好印证兴趣没能维持。只有 D 符合。\n**④ 代入验证**：Then his father got him some paints. Those paints were now under his bed, still unopened.（后来爸爸给他买了一些颜料。那些颜料如今还在他的床底下，一直都没拆开过。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：后来爸爸给他买了些颜料，“那些颜料这时放在他的床底下，仍然______”。这是又一个“爱好没坚持下来”的例子。\n**② 空格要求**：空格是形容词，跟在 still 后作补充说明，描述颜料的状态；要能体现他根本没用过这些颜料。\n**③ 逐项辨析**：A. broken 破损的——颜料一般不说“坏了”，也体现不出“没用过”；B. empty 空的——空了说明已经用完，与“没兴趣”矛盾；C. lost 丢失的——原文说颜料就在床底下，位置很清楚，并没有丢；D. unopened 未打开的——颜料一直没拆开，说明他根本没画过，正好印证兴趣没能维持。只有 D 符合。\n**④ 代入验证**：Then his father got him some paints. Those paints were now under his bed, still unopened.（后来爸爸给他买了一些颜料。那些颜料这时放在他的床底下，仍然没有拆开。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "颜料“还没拆开”→ 根本没用过 → 爱好没坚持。",
             "trap": "empty（空的）意味着用完了，与“没兴趣”正好相反。",
@@ -5495,7 +5495,7 @@ window.JINAN_PAPERS.push({
               "empty adj. 空的"
             ]
           },
-          "stemZh": "第 55 空：那些颜料如今还在他的床底下，仍然______。",
+          "stemZh": "第 55 空：那些颜料这时放在他的床底下，仍然______。",
           "optionsZh": {
             "A": "破的；坏了的",
             "B": "空的",
@@ -5621,9 +5621,9 @@ window.JINAN_PAPERS.push({
               "cost v. 花费"
             ]
           },
-          "stemZh": "第 58 空：虽然 Lin 家并不穷，但他们______不富裕，而且一台相机要花很多钱。",
+          "stemZh": "第 58 空：虽然 Lin 家并不穷，但______不富裕，而一台相机要花很多钱。",
           "optionsZh": {
-            "A": "也；太（用于肯定句）",
+            "A": "也（用于肯定句）；太",
             "B": "也（用于否定句句末）",
             "C": "也；而且",
             "D": "也不；两者都不"
@@ -5996,7 +5996,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Playing was his greatest joy.",
-          "zh": "弹琴是他最大的乐趣。",
+          "zh": "弹吉他是他最大的乐趣。",
           "words": [
             {
               "w": "joy",
@@ -6008,7 +6008,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动名词·作主语",
               "part": "Playing was",
-              "note": "动名词 Playing 作主语，表示“弹琴这件事”，谓语用单数 was。"
+              "note": "动名词 Playing 作主语，表示“弹吉他这件事”，谓语用单数 was。"
             },
             {
               "g": "最高级",
@@ -6453,7 +6453,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He learned that success isn't just about winning a prize—it's about enjoying what you love to do.",
-          "zh": "他明白了，成功不只是赢得奖项——更在于享受做自己热爱的事。",
+          "zh": "他明白了，成功不只是赢得奖品——更在于享受做自己热爱的事。",
           "words": [
             {
               "w": "success",
@@ -6482,7 +6482,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The true prize is the journey [[75|itself]].",
-          "zh": "真正的奖赏就是这段历程本身。",
+          "zh": "真正的奖品就是这段历程本身。",
           "words": [
             {
               "w": "journey",
@@ -6523,7 +6523,8 @@ window.JINAN_PAPERS.push({
               "join v. 参加；加入",
               "talent show 才艺表演"
             ]
-          }
+          },
+          "stemZh": "第 66 空：Ethan 决定______ (join)，但很快他就开始担心起来。"
         },
         {
           "id": "67",
@@ -6544,7 +6545,8 @@ window.JINAN_PAPERS.push({
               "musician n. 音乐家",
               "question v. 怀疑"
             ]
-          }
+          },
+          "stemZh": "第 67 空：他拿自己______其他音乐人比较，开始怀疑自己的技艺。"
         },
         {
           "id": "68",
@@ -6564,7 +6566,8 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "worry v. 担心"
             ]
-          }
+          },
+          "stemZh": "第 68 空：Ethan 的爷爷注意到 Ethan ______麻烦。"
         },
         {
           "id": "69",
@@ -6585,7 +6588,8 @@ window.JINAN_PAPERS.push({
               "self-doubt n. 自我怀疑",
               "hold sb back 阻碍某人"
             ]
-          }
+          },
+          "stemZh": "第 69 空：“我曾经梦想成为一名画家，______自我怀疑让我止步不前，”他说。"
         },
         {
           "id": "70",
@@ -6605,7 +6609,8 @@ window.JINAN_PAPERS.push({
               "in front of 在……前面",
               "crowd n. 人群"
             ]
-          }
+          },
+          "stemZh": "第 70 空：我去拜访了______老画家，他让我当着一群人的面画一幅画。"
         },
         {
           "id": "71",
@@ -6624,7 +6629,8 @@ window.JINAN_PAPERS.push({
               "worry about 担心",
               "think v. 想；认为"
             ]
-          }
+          },
+          "stemZh": "第 71 空：别担心别人______想。"
         },
         {
           "id": "72",
@@ -6644,7 +6650,8 @@ window.JINAN_PAPERS.push({
               "come from 来自",
               "perfect adj. 完美的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：真正的美______ (come) 自真实，而不是完美。"
         },
         {
           "id": "73",
@@ -6664,7 +6671,8 @@ window.JINAN_PAPERS.push({
               "bravely adv. 勇敢地",
               "stage n. 舞台"
             ]
-          }
+          },
+          "stemZh": "第 73 空：Ethan ______ (brave) 走上舞台，演奏得前所未有地出色。"
         },
         {
           "id": "74",
@@ -6684,7 +6692,8 @@ window.JINAN_PAPERS.push({
               "winner n. 获胜者；赢家",
               "feel like 感觉像"
             ]
-          }
+          },
+          "stemZh": "第 74 空：Ethan 没有赢得才艺表演比赛，但他觉得自己像个______ (win)。"
         },
         {
           "id": "75",
@@ -6695,16 +6704,17 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 反身代词（itself 表强调）",
-          "analysis": "**① 句子结构**：The true prize is the journey ______ (it). 主系表结构：主语 The true prize，系动词 is，表语 the journey；空格紧跟在 the journey 之后，起强调作用。\n**② 判断形式**：在名词后面表示“……本身”，要用反身代词作同位语。journey 是单数、指物，it 对应的反身代词是 itself。\n**③ 得出答案**：it → itself（反身代词，强调“这段历程本身”）。\n**④ 代入验证**：The true prize is the journey itself.（真正的奖赏就是这段历程本身。）\n**结论**：官方答案：itself。",
+          "analysis": "**① 句子结构**：The true prize is the journey ______ (it). 主系表结构：主语 The true prize，系动词 is，表语 the journey；空格紧跟在 the journey 之后，起强调作用。\n**② 判断形式**：在名词后面表示“……本身”，要用反身代词作同位语。journey 是单数、指物，it 对应的反身代词是 itself。\n**③ 得出答案**：it → itself（反身代词，强调“这段历程本身”）。\n**④ 代入验证**：The true prize is the journey itself.（真正的奖品就是这段历程本身。）\n**结论**：官方答案：itself。",
           "handout": {
             "core": "名词 + 反身代词 = ……本身（the journey itself）。",
             "trap": "不要填物主代词 its；表示“本身”要用 itself。",
             "vocab": [
               "journey n. 旅程；历程",
               "itself pron. 它本身",
-              "prize n. 奖品；奖赏"
+              "prize n. 奖品；奖项"
             ]
-          }
+          },
+          "stemZh": "第 75 空：真正的奖品就是这段历程______ (it)。"
         }
       ],
       "handout": {
@@ -6779,7 +6789,8 @@ window.JINAN_PAPERS.push({
               "keep a diary 写日记",
               "by doing sth 通过做某事"
             ]
-          }
+          },
+          "stemZh": "A: 你是怎样提高英语的？\nB: ______。"
         },
         {
           "id": "77",
@@ -6814,7 +6825,8 @@ window.JINAN_PAPERS.push({
               "bookstore n. 书店",
               "the way to ... 去……的路"
             ]
-          }
+          },
+          "stemZh": "A: 打扰一下，______？(新华书店)\nB: 当然。你可以坐公交车去那里。"
         },
         {
           "id": "78",
@@ -6843,7 +6855,8 @@ window.JINAN_PAPERS.push({
               "admire v. 钦佩；欣赏",
               "the most 最"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 我最钦佩袁隆平。"
         },
         {
           "id": "79",
@@ -6880,7 +6893,8 @@ window.JINAN_PAPERS.push({
               "ride a bike 骑自行车",
               "take the subway 乘地铁"
             ]
-          }
+          },
+          "stemZh": "A: Teng Fei 怎样去学校？(骑自行车 vs 坐地铁)\nB: ______。但现在他坐地铁。"
         },
         {
           "id": "80",
@@ -6917,7 +6931,8 @@ window.JINAN_PAPERS.push({
               "had better do 最好做",
               "shopping list 购物清单"
             ]
-          }
+          },
+          "stemZh": "A: 他妈妈给了他什么建议？(你最好带着购物清单)\nB: ______。"
         }
       ],
       "handout": {
@@ -7210,7 +7225,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "跟着某人读；跟读",
             "inEssay": "repeated them after the actors",
-            "inEssayZh": "跟着演员跟读这些句子"
+            "inEssayZh": "跟着演员重复这些句子"
           },
           {
             "w": "most of",
@@ -7476,7 +7491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I also wrote down useful sentences and repeated them after the actors.",
-          "zh": "我还把有用的句子记下来，并跟着演员跟读。",
+          "zh": "我还把有用的句子记下来，并跟着演员重复这些句子。",
           "words": [
             {
               "w": "write down",

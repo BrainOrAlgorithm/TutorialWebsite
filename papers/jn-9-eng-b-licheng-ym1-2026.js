@@ -4377,11 +4377,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "get up 起床"
             ]
-          }
+          },
+          "stemZh": "但是今天他6:30就起床了，______ (make) 一个大蛋糕。"
         },
         {
           "id": "67",
-          "stem": "After that, he helped his grandparents clean ______ (they) room...",
+          "stem": "After that, he helped his grandparents clean ______ (they) room, because today was his grandpa's (68) ______ (seventy-two) birthday.",
           "answer": "their",
           "accept": [
             "their"
@@ -4393,11 +4394,12 @@ window.JINAN_PAPERS.push({
             "core": "空后有名词 room → 形物代 their。",
             "trap": "无。",
             "vocab": []
-          }
+          },
+          "stemZh": "在那之后，他帮爷爷奶奶打扫了______ (they) 房间，因为今天是他爷爷的（68）______ (seventy-two) 生日。"
         },
         {
           "id": "68",
-          "stem": "...because today was his grandpa's ______ (seventy-two) birthday.",
+          "stem": "After that, he helped his grandparents clean (67) ______ (they) room, because today was his grandpa's ______ (seventy-two) birthday.",
           "answer": "72nd",
           "accept": [
             "72nd",
@@ -4412,7 +4414,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "birthday 生日"
             ]
-          }
+          },
+          "stemZh": "在那之后，他帮爷爷奶奶打扫了（67）______ (they) 房间，因为今天是他爷爷的______ (seventy-two) 生日。"
         },
         {
           "id": "69",
@@ -4430,11 +4433,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "Beijing Opera 京剧"
             ]
-          }
+          },
+          "stemZh": "汤姆还给爷爷______ (buy) 两张关于京剧的CD。"
         },
         {
           "id": "70",
-          "stem": "He thought Beijing Opera was ______ (interesting) than other music...",
+          "stem": "He thought Beijing Opera was ______ (interesting) than other music for his grandpa, so he spent a long time choosing them.",
           "answer": "more interesting",
           "accept": [
             "more interesting"
@@ -4448,11 +4452,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "spend time doing sth. 花时间做某事"
             ]
-          }
+          },
+          "stemZh": "他认为对爷爷来说，京剧比其他音乐______ (interesting)，所以他花了很长时间挑选这些CD。"
         },
         {
           "id": "71",
-          "stem": "...the house was filled with ______ (warm) and the smell of delicious food.",
+          "stem": "When Tom returned home at noon, the house was filled with ______ (warm) and the smell of delicious food.",
           "answer": "warmth",
           "accept": [
             "warmth"
@@ -4467,7 +4472,8 @@ window.JINAN_PAPERS.push({
               "be filled with 充满",
               "warmth 温暖"
             ]
-          }
+          },
+          "stemZh": "汤姆中午回到家时，屋子里充满了______ (warm) 和美味食物的香味。"
         },
         {
           "id": "72",
@@ -4485,7 +4491,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "birthday noodles 长寿面"
             ]
-          }
+          },
+          "stemZh": "他妈妈正在厨房里______他奶奶一起做生日面条。"
         },
         {
           "id": "73",
@@ -4501,7 +4508,8 @@ window.JINAN_PAPERS.push({
             "core": "修饰动词用副词；happy → happily（改 y 为 i 加 ly）。",
             "trap": "切勿漏改 y 写成 happyly。",
             "vocab": []
-          }
+          },
+          "stemZh": "她们正______ (happy) 笑着、聊着。"
         },
         {
           "id": "74",
@@ -4520,7 +4528,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "blow out 吹灭"
             ]
-          }
+          },
+          "stemZh": "蜡烛______ (blow) 灭了。"
         },
         {
           "id": "75",
@@ -4538,7 +4547,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "make sb. happy 让某人开心"
             ]
-          }
+          },
+          "stemZh": "他有点累，但是非常高兴，______他能让爷爷奶奶高兴。"
         }
       ],
       "translation": [
@@ -4787,7 +4797,8 @@ window.JINAN_PAPERS.push({
               "What's the matter with...? ……怎么了？",
               "have a stomachache 胃痛；肚子痛"
             ]
-          }
+          },
+          "stemZh": "A：汤姆，你怎么了？\nB：______。"
         },
         {
           "id": "77",
@@ -4812,7 +4823,8 @@ window.JINAN_PAPERS.push({
               "rainy 多雨的",
               "with joy 开心地"
             ]
-          }
+          },
+          "stemZh": "A：昨天天气怎么样？\nB：______。所以，我在雨中开心地玩。"
         },
         {
           "id": "78",
@@ -4839,7 +4851,8 @@ window.JINAN_PAPERS.push({
               "whose 谁的",
               "football / soccer ball 足球"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它一定是莉莉的。她真的很喜欢运动。"
         },
         {
           "id": "79",
@@ -4864,7 +4877,8 @@ window.JINAN_PAPERS.push({
               "favourite / favorite 最喜爱的",
               "geography 地理"
             ]
-          }
+          },
+          "stemZh": "A：你哥哥（或弟弟）最喜欢的科目是什么？\nB：______。"
         },
         {
           "id": "80",
@@ -4885,7 +4899,8 @@ window.JINAN_PAPERS.push({
               "have been to 去过（已回）",
               "the Great Wall 万里长城"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。我去年去了那里。"
         }
       ]
     },
@@ -5153,6 +5168,7 @@ window.JINAN_PAPERS.push({
           "person": "介绍自己用第一人称 I；对游客说话用 you 或者用祈使句；号召大家一起做用 we；写泉水用 the springs / they / them",
           "tense": "以一般现在时为主（are, need, come from）；泉水节快到了用 is coming；If 句里用一般现在时，主句用一般将来时（If we all take action, the springs will stay …）",
           "wordLimit": "100 词左右，开头已给出，不计入总词数（落款试卷也已给出，同样不算）。“左右”按 90–110 词把握",
+          "score": ["第一档（21–25 分）：要点齐全，语法错误在 3 处以内，句子通顺、有变化，字数达标。", "第二档（16–20 分）：要点基本齐全，语法错误 4–6 处。", "第三档（11–15 分）：语法错误较多，但意思基本清楚。", "第四档（6–10 分）和第五档（5 分以下）：漏掉的要点多，或者影响理解。", "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"],
           "limit": [
             90,
             110

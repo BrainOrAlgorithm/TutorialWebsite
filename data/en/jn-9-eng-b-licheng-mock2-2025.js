@@ -30,10 +30,10 @@
 "23": {
   ask: "问的是：黑猩猩宝宝出了什么问题。到第 2 段去找写它样子的那几句。",
   m: [
-    ["题目|What was wrong","先说不对劲",7,"in a strange state","What was wrong 是问“怎么了”。第 2 段说，作者发现这只黑猩猩 in a strange state（样子有些奇怪）。到底怪在哪里，要看它的下一句。","怎么了","样子有些奇怪"],
+    ["题目|What was wrong","先说不对劲",7,"in a strange state","What was wrong 是问“怎么了”。第 2 段说，作者发现这只黑猩猩 in a strange state（处于一种奇怪的状态）。到底怪在哪里，要看它的下一句。","怎么了","处于一种奇怪的状态"],
     ["8|It","指的是",7,"the chimpanzee","下一句开头的 It（它），指的就是这一句里的 the chimpanzee（这只黑猩猩）。","它","这只黑猩猩"],
     ["A|seemed to have a broken arm","意思相同",8,"seemed as if it had a broken arm","这一句说，它看上去好像断了一条胳膊。seemed as if 和 seemed to 都是“看上去好像”，两个说法意思一样。","好像断了一条胳膊","看上去好像断了一条胳膊"] ],
-  l: "黑猩猩宝宝样子奇怪，是因为它好像断了一条胳膊，所以选 A。",
+  l: "黑猩猩宝宝状态奇怪，是因为它好像断了一条胳膊，所以选 A。",
   w: {
     A: "和原文的 seemed as if it had a broken arm（看上去好像断了一条胳膊）意思一样。",
     B: "原文没有说它迷路。第 2 段说它后来走到了另一只黑猩猩身边，作者认为那是它的妈妈。",
@@ -129,7 +129,7 @@
 "30": {
   ask: "问的是：写这篇文字主要是为了什么。不能只看一句，要看全文主要在讲什么，是用什么口气讲的。",
   m: [
-    ["D|the activities","讲的就是这些",2,"plenty of activities","开头说图书馆有 plenty of activities（丰富多彩的活动）。后面用四栏介绍了四项活动，占了文章的大部分。","活动","丰富多彩的活动"],
+    ["D|the activities","讲的就是这些",2,"plenty of activities","开头说图书馆有 plenty of activities（许多活动）。后面用四栏介绍了四项活动，占了文章的大部分。","活动","许多活动"],
     ["D|take part in","意思相同",18,"join us","“创客空间”这一栏说 join us（和我们一起参加）。take part in 也是“参加”。","参加","和我们一起参加"],
     ["D|encourage","是在邀请大家",30,"Come along","“英语会话小组”这一栏说 Come along（快来）。这是邀请人的话，也就是在鼓励大家来参加。","鼓励","快来"] ],
   l: "全文大部分在介绍活动，又一次次请大家来参加，所以目的是鼓励人们参加图书馆的活动，选 D。",
@@ -152,7 +152,7 @@
     A: "第 1 段开头说，笑能帮助人类建立亲密关系（build close relationships）。但这只是开头，后面主要讲动物。",
     B: "动物玩耍时发出的声音只是第 4 段的内容，不是整篇文章的内容。",
     C: "第 1 段提出这个问题，后面几段用狗、猿等动物来说明。",
-    D: "第 2 段只说狗可能是想 deal with stress（缓解压力），没有讲用笑来减压的方法。" },
+    D: "第 2 段只说狗可能是想 deal with stress（应对压力），没有讲用笑来减压的方法。" },
   k: "文章大意：看开头提出的问题",
   e: "容易错选 A 或 B。A 只和文章开头有关，B 只是第 4 段的内容，都不能说全整篇文章。" },
 "32": {
@@ -201,7 +201,7 @@
 "35": {
   ask: "问的是：科学家下一步可能研究什么。看最后一段，找出科学家还不确定的事。",
   m: [
-    ["B|animal teasing","最后一段在问",18,"animals teasing","第 5 段问：animals teasing（动物逗弄同伴）的目的是什么？B 选项说的 animal teasing（动物的逗弄行为）就是这件事。","动物的逗弄行为","动物逗弄同伴"],
+    ["B|animal teasing","最后一段在问",18,"animals teasing","第 5 段问：animals teasing（动物做出逗弄行为）的目的是什么？B 选项说的 animal teasing（动物的逗弄行为）就是这件事。","动物的逗弄行为","动物做出逗弄行为"],
     ["B|helps build relationships","就是这个作用",19,"humor helps break the ice and build relationships","Laumer 说，对人类来说，幽默有助于打破僵局、建立关系。B 选项里的作用就是从这里来的。","有助于建立关系","幽默有助于打破僵局、建立关系"],
     ["20|it","指的是",19,"humor helps break the ice and build relationships","Laumer 的下一句说 not sure if it’s same（不确定是否也是如此）。这里的 it（它），指的就是“幽默有助于建立关系”这件事。Laumer 是说，还不确定动物是不是也这样。","","幽默有助于打破僵局、建立关系"],
     ["B|Whether","还没有答案",20,"not sure","Laumer 说科学家们 not sure（还不确定），但有可能。还不确定的事，就是下一步可能要研究的事。","是否","还不确定"] ],
@@ -280,7 +280,7 @@
     ["B|leadership qualities","后面又说到",13,"teamwork, organization, management and building trust","第 5 段又说，宠物帮助人们培养团队合作、组织、管理、建立信任这些技能。当领导也用得上这些。","领导素质","团队合作、组织、管理以及建立信任"] ],
   l: "专家们认为宠物能帮人培养当领导需要的技能，这就是原因之一，所以选 B。",
   w: {
-    A: "第 5 段把宠物比作 quiet teachers（默默无闻的老师），教的是团队合作这类技能，不是正规教育。",
+    A: "第 5 段把宠物比作 quiet teachers（安静的老师），教的是团队合作这类技能，不是正规教育。",
     B: "和第 2 段的 help build skills needed for leadership（有助于培养领导力所需的技能）意思一样。",
     C: "第 4 段说，79% 的人认为养宠物的人 work harder（工作更努力），没有说工作时间更长。",
     D: "原文没有说赚钱，只说宠物帮助人们培养技能。" },
@@ -290,7 +290,7 @@
   ask: "这一空在第 1 段的最后。先看这一段前面在说什么，再看哪一句能接着往下说。",
   z: "那是因为英国的天气总是变化无常",
   m: [
-    ["B|That","指的是",1,"talk about the weather a lot","B 选项开头的 That（那），指的是本段第一句说的事：英国人很爱谈论天气。because 是“因为”，后面说的就是这件事的原因。","那","很爱谈论天气"],
+    ["B|That","指的是",1,"talk about the weather a lot","B 选项开头的 That（那），指的是本段第一句说的事：英国人经常谈论天气。because 是“因为”，后面说的就是这件事的原因。","那","经常谈论天气"],
     ["B|Britain’s","说的都是英国",1,"British people","第 1 段从头到尾讲的都是 British people（英国人）。B 选项说的也是英国的天气，话题没有变。","英国","英国人"],
     ["B|always changing","天气不一样",3,"Goodness, it’s cold","上一句举了两句打招呼的话。一句是 Lovely day（天气真好），一句是 it’s cold（好冷啊）。天气时好时冷，就是“变化无常”。","总是变化无常","天哪，好冷啊"] ],
   l: "前面说英国人很爱谈天气，这里说原因：英国的天气总在变，所以填 B。",
@@ -362,11 +362,11 @@
   e: "容易错选 G，因为 A 和 G 都有 Food（食物），但后面讲的是时间，只有 A 说到了时间。" },
 "45": {
   ask: "这一空是第 6 段的第一句。下一句用 So（所以）开头，说这种聊天不难习惯，这一空要说出为什么不难。",
-  z: "在这里，食物就像英国的天气一样，是很常见的话题",
+  z: "在这里，食物就像英国的天气一样，是很常见的（话题）",
   m: [
     ["____","引出结果",22,"it shouldn’t be too hard","下一句用 So（所以）开头，说习惯这种聊天应该都不会太难。这是结果，所以这一空要写原因。","","应该都不会太难"],
     ["22|this kind of chat","指的是",17,"talk about food","下一句的 this kind of chat（这种聊天方式），指的是第 4 段说的 talk about food（谈论食物）。所以这一空也要说到食物。","这种聊天方式","谈论食物"],
-    ["G|the weather in Britain","英国人常聊它",1,"talk about the weather a lot","第 1 段说英国人很爱谈论天气。G 选项说，在中国，食物这个话题也一样常见。英国人本来就常聊天气，改成聊食物也不难习惯。","英国的天气","很爱谈论天气"],
+    ["G|the weather in Britain","英国人常聊它",1,"talk about the weather a lot","第 1 段说英国人经常谈论天气。G 选项说，在中国，食物这个话题也一样常见。英国人本来就常聊天气，改成聊食物也不难习惯。","英国的天气","经常谈论天气"],
     ["G|here","指的是",23,"in China","here 是“在这里”。第 6 段后面说到有人在中国待过一段时间，所以“这里”指的是中国。","在这里","在中国"] ],
   l: "聊食物就像聊天气一样平常，所以不难习惯，填 G。",
   w: {
@@ -409,12 +409,12 @@
   e: "容易错选 A，因为约人出去总要问时间，但这里 Jenny 回答的是做什么。时间到后面才问。" },
 "48": {
   ask: "这一空是 A 说的问句，Jenny 在下一句先回答 Yes，再说了两样东西。看这两样东西和哪一个问句有关。",
-  z: "我们需要准备些什么特别的东西吗",
+  z: "我们应该准备些什么特别的东西吗",
   m: [
-    ["____","下一句的回答",6,"Yes","下一句先回答 Yes（要的）。所以这一空的问句，要能用“要”或者“不要”来回答。","","要的"],
+    ["____","下一句的回答",6,"Yes","下一句先回答 Yes（是的）。所以这一空的问句，要能用“是”或者“不是”来回答。","","是的"],
     ["C|anything special","指的就是这些",6,"homemade cookies","Jenny 说可以带 homemade cookies（自制的饼干）。这就是“特别的东西”。","什么特别的东西","自制的饼干"],
     ["C|prepare","要提前做的事",6,"draw cards","Jenny 又说可以 draw cards（画些卡片）。做饼干、画卡片都要提前做好，这就是“准备”。","准备","画些卡片"] ],
-  l: "回答的是带饼干、画卡片，问的就是“需要准备些什么特别的东西吗”，所以选 C。",
+  l: "回答的是带饼干、画卡片，问的就是“应该准备些什么特别的东西吗”，所以选 C。",
   w: {
     A: "问“能不能去参加聚会”，可他们要去的是敬老院，不是聚会。",
     B: "问“有没有上额外的课”，和去敬老院没有关系。",
@@ -426,7 +426,7 @@
   ask: "这一空是 A 说的问句，Jenny 在下一句回答。注意她后半句里的 More helpers（帮手越多）。",
   z: "我可以叫一些同学来帮我们吗",
   m: [
-    ["____","下一句的回答",8,"Of course","下一句 Jenny 说 Of course（当然可以）。别人问“我可以……吗”，同意时就这样回答。","","当然可以"],
+    ["____","下一句的回答",8,"Of course","下一句 Jenny 说 Of course（当然）。别人问“我可以……吗”，同意时就这样回答。","","当然"],
     ["A|some classmates to help us","说的就是他们",8,"More helpers","Jenny 接着说 More helpers（帮手越多），照顾得就越周到。叫同学来帮忙，帮手就更多了。","一些同学来帮我们","帮手越多"] ],
   l: "Jenny 说帮手越多越好，说明 A 想多叫一些人来帮忙，所以选 A。",
   w: {
@@ -463,7 +463,7 @@
     A: ["adj.","be happy to do sth. 高兴做某事","My wife looked happy when I came home with some flowers.","我带着花回到家时，妻子看起来很{高兴}。","她要是高兴，作者就不用逗她开心了，意思正好相反。"],
     B: ["adj.","be careless with… 对……粗心","He is careless and often forgets to lock the door.","他很{粗心}，常常忘记锁门。","原文没有说妻子粗心。刚吵完架，说的应该是她的心情。"],
     C: ["adj.","feel hungry 觉得饿","The children were hungry after playing games all afternoon.","孩子们玩了一下午游戏，都{饿}了。","饿了要吃东西，讲笑话没有用，和吵架也没有关系。"],
-    D: ["adj.","be disappointed with… 对……失望","She was disappointed because nobody came to her party.","没有人来参加她的聚会，她很{失望}。","吵架后心里失望，正好对应第 4 段的 disappointment（失望）。"] },
+    D: ["adj.","be disappointed with… 对……失望","She was disappointed because nobody came to her party.","因为没有人来参加她的聚会，她很{失望}。","吵架后心里失望，正好对应第 4 段的 disappointment（失望）。"] },
   k: "形容词辨析：看后文的 disappointment",
   e: "容易错选 A，因为看到了 cheer up（高兴起来），但那是作者的希望，不是妻子现在的心情。" },
 "52": {
@@ -541,13 +541,13 @@
 "57": {
   z: "试一试",
   m: [
-    ["this small victory","指的是",6,"couldn’t help laughing","this small victory（这次小小的成功），指的是第 4 段说的事：妻子听了笑话，忍不住笑了起来。","这次小小的成功","忍不住笑了起来"],
+    ["this small victory","指的是",6,"couldn’t help laughing","this small victory（这次小小的胜利），指的是第 4 段说的事：妻子听了笑话，忍不住笑了起来。","这次小小的胜利","忍不住笑了起来"],
     ["____","做的就是这件事",9,"told my joke to a workmate","下一句说，第二天作者把这个笑话讲给一位同事听。他想在工作的地方试试这个笑话。","","把这个笑话讲给了一位同事听"],
     ["____","后面又在试",12,"tried it on","第 5 段后面说，他又 tried it on（把这个笑话讲给）别的人听。it 指的就是这个笑话，tried 就是 try 的过去式。","","把这个笑话讲给"] ],
   l: "逗笑了妻子，作者想在工作的地方也试一试，have a try 就是“试一试”，所以选 try。",
   r: "try 在这里是可数名词，放在 have a 后面。have a try 是固定说法，意思是“试一试”。前面有 a，所以用单数。",
   w: {
-    A: ["n.","have a try 试一试","This game looks fun, so I want to have a try.","这个游戏看起来很有趣，我想{试一试}。","作者后来真的把笑话讲给同事听，这就是在试一试。"],
+    A: ["n.","have a try 试一试","This game looks fun, so I want to have a try.","这个游戏看起来很有趣，所以我想{试一试}。","作者后来真的把笑话讲给同事听，这就是在试一试。"],
     B: ["n.","have a look at… 看一看……","Can I have a look at your new phone?","我能{看一看}你的新手机吗？","作者去工作的地方是讲笑话，不是看什么东西。"],
     C: ["n.","pay a visit to… 拜访……","My first visit to the museum was full of surprises.","我第一次{参观}那家博物馆时，处处都是惊喜。","作者本来就在那里工作，不用去参观。"],
     D: ["n.","the point of… ……的要点","The main point of his story is that we should be kind.","他这个故事的主要{观点}是：我们应该善良待人。","have a point 是“说得有道理”，和讲笑话没有关系。"] },
@@ -559,7 +559,7 @@
     ["He","指的是",9,"a workmate","本句的 He（他），指的是上一句里的 a workmate（一位同事）。他就是第一个听笑话的同事。","他","一位同事"],
     ["____","看他的动作",10,"rolling (翻) his eyes","后半句说他只是 rolling his eyes（翻了个白眼）。听完笑话翻白眼，说明他觉得没意思，态度冷淡。","","翻了个白眼"],
     ["____","说明没成功",11,"didn’t give up","下一句说，作者 didn’t give up（没有放弃）。作者说自己没有放弃，说明这一次没有成功，同事的反应不好。","","没有放弃"] ],
-  l: "同事翻了个白眼，反应很冷淡，所以选 coldly（冷淡地）。",
+  l: "同事翻了个白眼，表现得很冷淡，所以选 coldly（冷淡地）。",
   r: "coldly 是副词，修饰动词 acted（表现），说明他是怎样表现的。形容词 cold 后面直接加 ly。",
   w: {
     A: ["adv.","look at sb. coldly 冷冷地看着某人","The woman answered my question coldly and walked away.","那位女士{冷淡地}回答了我的问题，然后走开了。","翻白眼就是冷淡的样子，前后对得上。"],
@@ -633,7 +633,7 @@
   r: "pleased 是形容词，和 surprised（惊讶的）用 but 连在一起，说明 I（我）的心情。说人感到高兴，用 pleased。",
   w: {
     A: ["adj.","be pleased to do sth. 高兴做某事","I was pleased to hear from my old friend again.","再次收到老朋友的消息，我很{高兴}。","作者笑了，心情是高兴的，前后一致。"],
-    B: ["adj.","be angry with sb. 生某人的气","She was angry with me because I was late again.","我又迟到了，她很{生气}。","作者笑了，说明他没有生气。"],
+    B: ["adj.","be angry with sb. 生某人的气","She was angry with me because I was late again.","因为我又迟到了，她对我很{生气}。","作者笑了，说明他没有生气。"],
     C: ["adj.","be lucky to do sth. 很幸运能做某事","You are lucky to have such a funny friend.","你有这么风趣的朋友，真{幸运}。","这里说的是听到笑话时的心情，不是运气好不好。"],
     D: ["adj.","be busy with… 忙于……","The kitchen is always busy on Friday evenings.","每到周五晚上，厨房总是很{忙}。","第 6 段说这时是 a short break（短暂的休息时间），作者并不忙。"] },
   k: "形容词辨析：看 smiled 的心情",
@@ -657,7 +657,7 @@
   z: "更温暖",
   m: [
     ["____","并列的内容",23,"more human","and（和）后面是 more human（更有人情味）。这是好的方面，所以这一空也要填好的方面。","","更有人情味"],
-    ["____","下一句也在说好",24,"the best medicine","下一句说，笑是 the best medicine（一剂良药）。可见作者觉得幽默和笑能让人心里舒服。","","一剂良药"] ],
+    ["____","下一句也在说好",24,"the best medicine","下一句说，笑是 the best medicine（最好的药）。可见作者觉得幽默和笑能让人心里舒服。","","最好的药"] ],
   l: "幽默让平常的时刻更有人情味，也就更温暖，所以选 warmer（更温暖的）。",
   r: "warmer 是形容词 warm 的比较级，放在 something 后面修饰它，和 more human 并列。warm 是短词，直接加 er。",
   w: {
@@ -693,7 +693,7 @@
   m: [
     ["____","后面常接进行时",6,"While","While 是“当……的时候”，后面常接正在进行的动作。这里说的是正在放风筝的时候，所以用“be 动词 + 动词 ing”。","","的时候"],
     ["that","指的是",5,"flying them","本句的 that（那件事），指的是上一句里的 flying them（放风筝）。放风筝会持续一段时间，用“正在做”正合适。","风筝","放起风筝来"],
-    ["____","时间要一致",6,"jumped up and down","后半句的 jumped（跳）是过去式，说的是过去的事。所以 be 动词也要用过去的形式。","","上蹿下跳"] ],
+    ["____","时间要一致",6,"jumped up and down","后半句的 jumped（跳）是过去式，说的是过去的事。所以 be 动词也要用过去的形式。","","蹦蹦跳跳"] ],
   l: "说的是过去那段时间正在做的事，主语 we 是复数，所以填 were doing。",
   r: "were doing 是 While 这半句的谓语，主语是 we。过去进行时是“was / were + 动词 ing”。we 是复数，用 were；do 直接加 ing。",
   k: "过去进行时：while + 正在做的事",
@@ -771,7 +771,7 @@
   e: "容易填 calls，但今天不会自己去叫，是被人叫；也不要写成 was called，这里说的是现在。" },
 zw: {
   "sec-1-g0|2|as planned": "按计划",
-  "sec-1-g0|7|state": "样子",
+  "sec-1-g0|7|state": "状态",
   "sec-1-g0|8|seem as if": "看上去好像",
   "sec-1-g0|9|leaf": "叶",
   "sec-1-g0|9|put ... around ...": "包了起来",
@@ -782,12 +782,12 @@ zw: {
   "sec-1-g0|16|turn over": "翻了个身",
   "sec-1-g0|18|land": "落进了",
   "sec-1-g0|18|hole": "洞",
-  "sec-1-g1|2|plenty of": "丰富多彩的",
+  "sec-1-g1|2|plenty of": "许多",
   "sec-1-g1|10|closed": "闭馆",
   "sec-1-g1|13|experience": "感受",
   "sec-1-g2|1|laughter": "笑",
   "sec-1-g2|2|make sb laugh": "逗别人笑",
-  "sec-1-g2|8|deal with": "缓解",
+  "sec-1-g2|8|deal with": "应对",
   "sec-1-g2|9|ape": "猿",
   "sec-1-g2|10|surprise": "吃一惊",
   "sec-1-g2|12|what about": "呢",
@@ -837,8 +837,8 @@ zw: {
   "sec-4|6|disappear": "一扫而空",
   "sec-4|7|condition": "气氛",
   "sec-4|7|die away": "慢慢消散",
-  "sec-4|8|victory": "成功",
-  "sec-4|10|act": "反应",
+  "sec-4|8|victory": "胜利",
+  "sec-4|10|act": "表现",
   "sec-4|12|try sth on sb": "讲给",
   "sec-4|13|the others": "其他人",
   "sec-4|16|think about": "琢磨着",

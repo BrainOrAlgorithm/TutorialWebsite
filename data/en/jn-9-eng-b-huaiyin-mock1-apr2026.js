@@ -171,7 +171,7 @@
 "33": {
   ask: "问的是：第 5 段主要讲了什么。先读第 5 段每一句的关键词，看它先说什么，后说什么。",
   m: [
-    ["C|Problems","意思相同",17,"challenges","第 5 段第一句说，非遗列车仍面临一些 challenges（挑战）。车厢空间小，乘客每一站都要上下车，这些就是问题。","问题","挑战"],
+    ["C|Problems","意思相同",17,"challenges","第 5 段第一句说，非遗列车仍面临一些 challenges（挑战）。车厢空间小，每一站都有乘客上下车，这些就是问题。","问题","挑战"],
     ["C|solutions","意思相同",18,"some ways are coming up","第 5 段第二句说，一些办法出现了，比如文化角和二维码。solutions 是“解决办法”，说的就是这些。","解决办法","一些办法应运而生"],
     ["19|These","指的是",18,"cultural corners","第 5 段最后一句的 These（这些办法），指的是上一句说的文化角和二维码。这一句接着说，这些办法怎样帮助乘客。","这些办法","文化角"] ],
   l: "第 5 段先说有什么问题，再说用什么办法解决，所以选 C：问题和解决办法。",
@@ -356,7 +356,7 @@
   e: "容易错选 C，因为它也说到坚持锻炼，但这一段说的是什么时候容易停下来。" },
 "45": {
   ask: "这一空是第 5 段的最后一句，要给整段话做一个总结。先看第 5 段一直在说什么：是锻炼多久，还是做什么运动。",
-  z: "所以，说到要让锻炼发挥最大的效果，你选择什么样的运动真的很重要",
+  z: "所以，说到要让锻炼发挥最大的效果，你选择什么真的很重要",
   m: [
     ["F|what you choose","说的就是这个",20,"real sports, rather than only light activities","第 5 段告诉大家：要参加真正的体育运动，不能只做轻松的活动。这就是在说该选什么运动。","你选择什么","真正的体育运动，而不只是做些轻松的活动"],
     ["F|getting the most out of exercise","说的是同一件事",21,"bring all the benefits mentioned above","第 5 段说，强度适当的运动能带来上面提到的所有好处。得到了所有好处，就是让锻炼发挥了最大的效果。","让锻炼发挥最大的效果","带来上面提到的所有好处"],
@@ -448,13 +448,13 @@
   z: "夫妇",
   m: [
     ["____","就是这两个人",3,"The wife","下一句说到 The wife（妻子）和 the husband（丈夫）。一个妻子加一个丈夫，就是一对夫妇。","","妻子"],
-    ["____","说明有两个人",2,"between themselves","between themselves 是“他们两人之间”。能在两人之间说话，就不会只有一个人。","","两人之间"],
+    ["____","说明有两个人",2,"between themselves","between themselves 是“他们彼此之间”。能在彼此之间说话，就不会只有一个人。","","彼此之间"],
     ["____","后面又说到他们",20,"this couple","第 8 段说，this couple（这对夫妇）手牵着手离去。this（这）指的就是这里的两个人，用的也是同一个词。","","这对夫妇"] ],
   l: "有妻子，有丈夫，后面又叫他们“这对夫妇”，所以选 couple（夫妇）。",
   r: "couple 是名词，和前面的 A young 一起作主语，谓语动词是 talked（说话）。a couple 是“一对”，说的就是两个人，所以后面不用加 s。",
   w: {
     A: ["n.","a young lady 一位年轻的女士","A lady in a red dress was looking at the flowers.","一位穿红裙子的{女士}正在看花。","lady 只是一位女士。下一句有妻子和丈夫两个人。"],
-    B: ["n.","an old man 一位老人","The man in the black hat is my history teacher.","戴黑帽子的那个{男人}是我的历史老师。","man 只是一个男人，不能“两人之间说个不停”。"],
+    B: ["n.","an old man 一位老人","The man in the black hat is my history teacher.","戴黑帽子的那个{男人}是我的历史老师。","man 只是一个男人，不能“彼此之间说个不停”。"],
     C: ["n.","a young couple 一对年轻夫妇","The old couple walk in the park every evening.","那对老{夫妇}每天傍晚都在公园散步。","下一句有 The wife（妻子）和 the husband（丈夫），正好是一对夫妇。"],
     D: ["n.","a group of students 一群学生","A group of students came to the museum yesterday.","昨天，一{群}学生来到了博物馆。","group 说的是一群人。这里只有妻子和丈夫两个人。"] },
   k: "名词辨析：看后面的妻子和丈夫",
@@ -462,7 +462,7 @@
 "52": {
   z: "而",
   m: [
-    ["The wife was doing all the talk","意思相反",3,"the husband kept silent all the time","前半句说，一直是妻子在说话。后半句说，丈夫始终保持沉默。一个一直说，一个不说，前后相反。","一直是妻子在说话","丈夫却始终保持沉默"] ],
+    ["The wife was doing all the talk","意思相反",3,"the husband kept silent all the time","前半句说，全是妻子在说话。后半句说，丈夫始终保持沉默。一个一直说，一个不说，前后相反。","全是妻子在说话","丈夫却始终保持沉默"] ],
   l: "一个一直说，一个一直不说，前后意思相反，所以选 but（而、但是）。",
   r: "but 是连词，连接前后两个完整的句子，说明后面的意思和前面相反。",
   w: {
@@ -497,7 +497,7 @@
   w: {
     A: ["v.","draw a picture 画一幅画","The children are drawing flowers in the art room.","孩子们正在美术室里{画}花。","作者是来参观的，原文没有说她在画画。"],
     B: ["v.","read a book 读书","I found an old letter while reading this book.","我{读}这本书的时候，发现了一封旧信。","read 是“读”，读的是书、报纸这样有字的东西。看画不用 read。"],
-    C: ["v.","buy sth. for sb. 给某人买某物","My aunt is buying some gifts for us now.","阿姨现在正给我们{买}礼物。","原文没有说作者要买画，她是来参观美术馆的。"],
+    C: ["v.","buy sth. for sb. 给某人买某物","My aunt is buying some gifts for us now.","阿姨现在正给我们{买}一些礼物。","原文没有说作者要买画，她是来参观美术馆的。"],
     D: ["v.","enjoy the view 欣赏景色","We sat by the lake, enjoying the beautiful view.","我们坐在湖边，{欣赏}着美丽的景色。","在美术馆里看画，就是欣赏画作。"] },
   k: "动词辨析：在美术馆里做什么",
   e: "容易错选 C，因为第 4 段说到 the gift shop（礼品店），但这里说的是看画的时候，作者还没有到礼品店。" },
@@ -592,7 +592,7 @@
   m: [
     ["____","就是这个词",20,"describing paintings","第 8 段说，年轻妻子向一个失去视力的人 describing paintings（描述画作）。说的是同一件事，用的也是同一个词。","","描述画作"],
     ["____","这样做的结果",19,"see them in his head","后面说，这样丈夫就能在脑海里看到这些画。them（它们）指的是本句的 the paintings（画作）。丈夫眼睛看不见，要听人讲，脑海里才会有画面。","","在脑海里看到这些画"],
-    ["____","前面就在做这件事",3,"The wife was doing all the talk","第 2 段说，一直是妻子在说话。读到这里就明白了，她是在给丈夫讲画。","","一直是妻子在说话"] ],
+    ["____","前面就在做这件事",3,"The wife was doing all the talk","第 2 段说，全是妻子在说话。读到这里就明白了，她是在给丈夫讲画。","","全是妻子在说话"] ],
   l: "丈夫看不见，妻子把画讲给他听，他才能在脑海里看到，所以选 describes（描述）。",
   r: "describes 是谓语动词，主语是 His wife（他的妻子）。说的是经常做的事，用一般现在时。主语是一个人，动词后面加 s，describe 变成 describes。",
   w: {
@@ -699,7 +699,7 @@
     ["____","不止一个人讲",9,"My uncles","My uncles（叔叔们）后面有 s，说明不止一位叔叔。每个人讲自己的经历，合起来就不止一个。","","叔叔们"],
     ["their own","指的是",9,"My uncles","their own 是“他们自己的”。their（他们的）指的就是前面的 My uncles（叔叔们）。","他们自己的","叔叔们"] ],
   l: "好几位叔叔讲各自的经历，经历不止一个，要用复数，所以填 stories（经历）。",
-  r: "stories 是可数名词的复数，是动词 shared（讲起了）的宾语。story 以“辅音字母 + y”结尾，变 y 为 i 再加 es。",
+  r: "stories 是可数名词的复数，是动词 shared（分享了）的宾语。story 以“辅音字母 + y”结尾，变 y 为 i 再加 es。",
   k: "名词复数：好几个人的经历",
   e: "容易照抄 story，忘了叔叔不止一位；也不要写成 storys，要变 y 为 i 再加 es。" },
 "70": {
@@ -708,7 +708,7 @@
   m: [
     ["____","说明时间",10,"That night","That night 是“那天晚上”，说的是过去的事。过去的事用一般过去时，动词要用过去式。","","那天晚上"],
     ["That night","指的是",6,"that rainy Sunday","“那天”指的是第 2 段前面说的 that rainy Sunday（那个下雨的星期天）。","那天晚上","那个下雨的星期天"],
-    ["____","时态一样",9,"shared","上一句的 shared（讲起了）用的是过去式。本句接着讲同一天的事，也要用过去式。","","讲起了"] ],
+    ["____","时态一样",9,"shared","上一句的 shared（分享了）用的是过去式。本句接着讲同一天的事，也要用过去式。","","分享了"] ],
   l: "说的是过去那天晚上的事，要用过去式，所以填 felt（感受到了）。",
   r: "felt 是谓语动词，主语是 I。feel 的过去式不加 ed，直接变成 felt，要单独记住。",
   k: "一般过去时：feel 变成 felt",
@@ -757,9 +757,9 @@
   e: "容易直接填 gather，但句子里已经有谓语动词 find（觉得）了，gather 前面要加 to。" },
 "75": {
   ask: "括号里给的是 we（我们）。要做的事：看空格后面是不是名词，再决定用 we、us、our 还是 ours。",
-  z: "各自的",
+  z: "我们的",
   m: [
-    ["____","后面是名词",15,"days","空格后面是名词 days，在这里指这些天的生活。名词前面要说明是“谁的”，用 our（我们的）。","","生活"],
+    ["____","后面是名词",15,"days","空格后面是名词 days，在这里指日常生活。名词前面要说明是“谁的”，用 our（我们的）。","","生活"],
     ["____","说的是这些人",15,"family","前面说的是一家人聚在一起，“我”也在里面。所以聊的是“我们的”生活。","","一家人"] ],
   l: "名词 days 前面要说“我们的”，所以填 our（我们的）。",
   r: "our 是“我们的”，放在名词 days 前面，说明是谁的生活。we 和 us 都是“我们”，不能放在名词前面表示“我们的”。",
@@ -778,7 +778,7 @@ zw: {
   "sec-1-g0|17|drink": "饮",
   "sec-1-g0|17|like": "如",
   "sec-1-g0|18|avoid doing sth": "避免",
-  "sec-1-g0|19|favorite": "中意的",
+  "sec-1-g0|19|favorite": "最喜欢的",
   "sec-1-g1|3|dream": "梦寐以求",
   "sec-1-g1|4|call out": "念出",
   "sec-1-g1|4|turn cold": "凉了",
@@ -787,8 +787,8 @@ zw: {
   "sec-1-g1|11|in a new way": "换一种眼光",
   "sec-1-g1|13|nod": "点了点头",
   "sec-1-g1|13|make a decision to do sth": "决定",
-  "sec-1-g1|14|go on": "慢慢过去",
-  "sec-1-g1|14|grow interested in": "想去",
+  "sec-1-g1|14|go on": "一天天过去",
+  "sec-1-g1|14|grow interested in": "感兴趣",
   "sec-1-g1|15|enjoy doing sth": "喜欢",
   "sec-1-g1|16|make an effort to do sth": "努力",
   "sec-1-g1|17|care to do sth": "愿意",

@@ -280,7 +280,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "How Do You Balance Your Busy Day?",
-          "zh": "你是如何安排好忙碌的一天的？",
+          "zh": "你是如何平衡好忙碌的一天的？",
           "words": [
             {
               "w": "balance",
@@ -440,7 +440,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The rest feels easier.",
-          "zh": "剩下的事做起来就感觉容易多了。",
+          "zh": "剩下的事做起来就感觉更容易了。",
           "words": [
             {
               "w": "the rest",
@@ -459,7 +459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "【Emma, 13 · 3 hours ago】My problem is that I get distracted (分心的) easily by video games.",
-          "zh": "【Emma，13 岁 · 3 小时前】我的问题是很容易被电子游戏分心。",
+          "zh": "【Emma，13 岁 · 3 小时前】我的问题是很容易因为电子游戏而分心。",
           "words": [
             {
               "w": "problem",
@@ -567,7 +567,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You know, I would just lie on the sofa after school, watch TV for hours, and put off my homework until late at night.",
-          "zh": "你知道的，我放学后就躺在沙发上，一看电视就是好几个小时，还把作业一直拖到深夜才做。",
+          "zh": "你知道的，我那时放学后就躺在沙发上，一看电视就是好几个小时，还把作业一直拖到深夜才做。",
           "words": [
             {
               "w": "lie",
@@ -790,7 +790,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（because 句 + 人物原话）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干问王发为什么用竹背篓装网球拍 → 找原文中说明原因的 because 句和他本人说的话。\n**② 定位**：第 1 段第 5、6 句：“Wang used it to carry his rackets because it was a common farming tool in his hometown. ‘I wanted to show where I came from,’ he said.”（王发用它装球拍，因为背篓是他家乡常见的农具。“我想让大家看到我来自哪里。”他说。）\n**③ 推理**：背篓是家乡常见的农具 + 他想 show where I came from（展示自己从哪里来）→ 用背篓是为了展示自己的家乡。原文 show where I came from = 选项 B show his hometown。\n**④ 排除**：A. 原文是“an audience from Yunnan gave him the basket”，背篓是一位云南观众送的，不是教练（coach）送的，张冠李戴；C. 原文没有说背篓能多装球拍，无中生有；D. 背篓是别人送的，文中没提“容易买到”，无中生有。\n**结论**：他想借背篓展示自己的家乡。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问王发为什么用竹背篓背网球拍 → 找原文中说明原因的 because 句和他本人说的话。\n**② 定位**：第 1 段第 5、6 句：“Wang used it to carry his rackets because it was a common farming tool in his hometown. ‘I wanted to show where I came from,’ he said.”（王发用它来背球拍，因为背篓是他家乡常见的农具。“我想让大家看到我来自哪里。”他说。）\n**③ 推理**：背篓是家乡常见的农具 + 他想 show where I came from（展示自己从哪里来）→ 用背篓是为了展示自己的家乡。原文 show where I came from = 选项 B show his hometown。\n**④ 排除**：A. 原文是“an audience from Yunnan gave him the basket”，背篓是一位云南观众送的，不是教练（coach）送的，张冠李戴；C. 原文没有说背篓能多装球拍，无中生有；D. 背篓是别人送的，文中没提“容易买到”，无中生有。\n**结论**：他想借背篓展示自己的家乡。官方答案：B。",
           "handout": {
             "core": "show where I came from = show his hometown（展示自己的家乡）。",
             "trap": "A 项把“一位云南观众（an audience from Yunnan）”偷换成了“教练（coach）”。",
@@ -970,7 +970,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇短文的最佳标题是哪一项？",
           "optionsZh": {
-            "A": "竹背篓里的网球梦",
+            "A": "带着竹背篓的网球梦",
             "B": "广州的一场热门网球赛",
             "C": "成为优秀网球运动员的方法",
             "D": "为乡村孩子提供的免费训练"
@@ -1009,7 +1009,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Photos of a young tennis player carrying his rackets in a bamboo basket have drawn wide attention online.",
-          "zh": "一位小网球运动员用竹背篓背着球拍的照片在网上引起了广泛关注。",
+          "zh": "一位年轻的网球运动员用竹背篓背着球拍的照片在网上引起了广泛关注。",
           "words": [
             {
               "w": "racket",
@@ -1118,7 +1118,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Wang used it to carry his rackets because it was a common farming tool in his hometown.",
-          "zh": "王发用它来装球拍，因为背篓是他家乡常见的农具。",
+          "zh": "王发用它来背球拍，因为背篓是他家乡常见的农具。",
           "words": [
             {
               "w": "carry",
@@ -1579,7 +1579,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "关于呼麦，我们可以推断出什么？",
           "optionsZh": {
-            "A": "它源于蒙古的城市生活。",
+            "A": "它源于蒙古国的城市生活。",
             "B": "它的声音从大自然中获得灵感。",
             "C": "比起草原，它更喜欢河流。",
             "D": "它与文化毫无关系。"
@@ -1609,7 +1609,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 结果（draw greater attention = make more people notice）",
-          "analysis": "**① 读题**：细节理解（结果）题。题干关键词是 UNESCO recognition 和 result → 定位第 3 段讲联合国教科文组织的部分，找这一认可带来的影响。\n**② 定位**：第 3 段第 2 句：“This recognition helped draw greater attention to the tradition and encouraged efforts to protect and pass it on.”（这一认可让这项传统得到了更多关注，也推动了人们保护和传承它的努力。）\n**③ 推理**：This recognition 指上一句“列入《人类非物质文化遗产代表作名录》”。原文 draw greater attention to the tradition（引起对这一传统更多的关注）= 选项 C made more people notice throat singing（让更多人注意到呼麦）：greater attention = more people notice，the tradition = throat singing。\n**④ 排除**：A. 阻止人们学习呼麦——原文说 encouraged efforts to protect and pass it on（推动保护和传承），与原文相反；B. 把呼麦和爵士乐、电子音乐结合，是第 4 段年轻音乐人做的事，不是申遗带来的结果，张冠李戴；D. 《哪吒2》用到呼麦是第 4 段的例子，与 UNESCO 的认可没有因果关系，文中也没说它变成了电影歌曲。\n**结论**：这一认可让更多人关注呼麦。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（结果）题。题干关键词是 UNESCO recognition 和 result → 定位第 3 段讲联合国教科文组织的部分，找这一认可带来的影响。\n**② 定位**：第 3 段第 2 句：“This recognition helped draw greater attention to the tradition and encouraged efforts to protect and pass it on.”（这一认可帮助这项传统得到了更多关注，也推动了人们保护和传承它的努力。）\n**③ 推理**：This recognition 指上一句“列入《人类非物质文化遗产代表作名录》”。原文 draw greater attention to the tradition（引起对这一传统更多的关注）= 选项 C made more people notice throat singing（让更多人注意到呼麦）：greater attention = more people notice，the tradition = throat singing。\n**④ 排除**：A. 阻止人们学习呼麦——原文说 encouraged efforts to protect and pass it on（推动保护和传承），与原文相反；B. 把呼麦和爵士乐、电子音乐结合，是第 4 段年轻音乐人做的事，不是申遗带来的结果，张冠李戴；D. 《哪吒2》用到呼麦是第 4 段的例子，与 UNESCO 的认可没有因果关系，文中也没说它变成了电影歌曲。\n**结论**：这一认可让更多人关注呼麦。官方答案：C。",
           "handout": {
             "core": "draw greater attention to = make more people notice（引起更多人关注）。",
             "trap": "B、D 的内容出自第 4 段，与第 3 段的“认可”没有因果关系。",
@@ -1817,7 +1817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The sounds are compared to the wind blowing across the grasslands or water flowing down a river.",
-          "zh": "这些声音被比作吹过草原的风，或是顺着河道奔流而下的水。",
+          "zh": "这些声音被比作吹过草原的风，或是顺着河道往下流的水。",
           "words": [
             {
               "w": "compare ... to ...",
@@ -1919,7 +1919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Its sounds are inspired by nature and reflect the close relationship between Mongolian people and the grasslands where they have lived for centuries.",
-          "zh": "它的声音从大自然中获得灵感，反映了蒙古族人民与他们世世代代生活了几百年的草原之间的密切关系。",
+          "zh": "它的声音从大自然中获得灵感，反映了蒙古族人民与他们生活了几百年的草原之间的密切关系。",
           "words": [
             {
               "w": "be inspired by",
@@ -2004,7 +2004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In 2009, UNESCO (联合国教科文组织) added Mongolian traditional throat singing to the Representative List of the Intangible Cultural Heritage of Humanity (人类非物质文化遗产代表作名录).",
-          "zh": "2009 年，联合国教科文组织将蒙古族传统呼麦列入了《人类非物质文化遗产代表作名录》。",
+          "zh": "2009 年，联合国教科文组织将蒙古族传统喉音唱法（即呼麦）列入了《人类非物质文化遗产代表作名录》。",
           "words": [
             {
               "w": "add ... to ...",
@@ -2026,7 +2026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This recognition helped draw greater attention to the tradition and encouraged efforts to protect and pass it on.",
-          "zh": "这一认可让这项传统得到了更多关注，也推动了人们保护和传承它的努力。",
+          "zh": "这一认可帮助这项传统得到了更多关注，也推动了人们保护和传承它的努力。",
           "words": [
             {
               "w": "recognition",
@@ -2080,7 +2080,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For a long time, khoomei was mainly performed by experienced older singers.",
-          "zh": "很长一段时间里，呼麦主要由经验丰富的老歌手演唱。",
+          "zh": "很长一段时间里，呼麦主要由经验丰富的年长歌手演唱。",
           "words": [
             {
               "w": "mainly",
@@ -2109,7 +2109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Today, however, more young people are learning the technique and finding new ways to present it.",
-          "zh": "然而如今，越来越多的年轻人在学习这门技艺，并寻找新的方式来呈现它。",
+          "zh": "然而如今，有更多的年轻人在学习这门技艺，并寻找新的方式来呈现它。",
           "words": [
             {
               "w": "present",
@@ -3097,7 +3097,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Meanwhile, using natural hand gestures (手势) not only helps you express your ideas clearly, but also gives your body a way to reduce pressure.",
-          "zh": "同时，使用自然的手势不仅能帮你清楚地表达想法，还能让你的身体有一个释放压力的途径。",
+          "zh": "同时，使用自然的手势不仅能帮你清楚地表达想法，还能让你的身体有一个减轻压力的途径。",
           "words": [
             {
               "w": "meanwhile",
@@ -3418,7 +3418,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段中递进（They 指代 + even 递进）",
-          "analysis": "**① 空格位置**：第 2 段段中，紧跟在“很多人开始害怕原相机”之后，是对这一现象的进一步描述。\n**② 线索**：空前句：“However, many people have come to fear the normal camera.”（然而，许多人已经开始害怕原相机了。）空后句转入专家的警告（Experts warn that ...），分析原因和危害。所以空格句应继续描写“害怕原相机”的具体表现。\n**③ 代入验证**：C 项“They even avoid having their photos taken by others.”（他们甚至不愿让别人给自己拍照。）They 指代前句的 many people；even（甚至）表示递进：害怕原相机 → 甚至不让别人给自己拍照，程度更进一步。这也呼应了第 1 段开头的 refused to take photos。连读通顺。\n**④ 排除**：A 项“事实上，它不会让任何人变丑”是在纠正误解，属于第 3 段的内容，放在这里会打断“描述现象”的思路；E 项“很多人花大量时间在户外拍照”与“害怕拍照”意思相反；B 项讲自信，与本段话题不符。\n**结论**：第 42 空用 They ... even 承接并递进。官方答案：C。",
+          "analysis": "**① 空格位置**：第 2 段段中，紧跟在“很多人开始害怕原相机”之后，是对这一现象的进一步描述。\n**② 线索**：空前句：“However, many people have come to fear the normal camera.”（然而，许多人已经开始害怕原相机了。）空后句转入专家的警告（Experts warn that ...），分析原因和危害。所以空格句应继续描写“害怕原相机”的具体表现。\n**③ 代入验证**：C 项“They even avoid having their photos taken by others.”（他们甚至避免让别人给自己拍照。）They 指代前句的 many people；even（甚至）表示递进：害怕原相机 → 甚至不让别人给自己拍照，程度更进一步。这也呼应了第 1 段开头的 refused to take photos。连读通顺。\n**④ 排除**：A 项“事实上，它不会让任何人变丑”是在纠正误解，属于第 3 段的内容，放在这里会打断“描述现象”的思路；E 项“很多人花大量时间在户外拍照”与“害怕拍照”意思相反；B 项讲自信，与本段话题不符。\n**结论**：第 42 空用 They ... even 承接并递进。官方答案：C。",
           "handout": {
             "core": "They = many people；even（甚至）构成递进：害怕原相机 → 甚至不让别人拍。",
             "trap": "E 项“花很多时间拍照”与“害怕拍照”相反。",
@@ -3531,7 +3531,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Have you ever refused to take photos because you were afraid of your face without filters (滤镜)?",
-          "zh": "你有没有因为害怕自己不加滤镜的脸而拒绝拍照？",
+          "zh": "你是否曾经因为害怕自己不加滤镜的脸而拒绝拍照？",
           "words": [
             {
               "w": "refuse",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|They even avoid having their photos taken by others.]]",
-          "zh": "他们甚至不愿让别人给自己拍照。",
+          "zh": "他们甚至避免让别人给自己拍照。",
           "words": [
             {
               "w": "avoid doing",
@@ -4347,9 +4347,9 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出第 47 空的最佳答案（Benjamin：听起来很简单。______）：",
           "optionsZh": {
-            "A": "您的书包是什么颜色的？",
+            "A": "您那时的书包是什么颜色的？",
             "B": "那时候学生们是怎么去上学的？",
-            "C": "您的英语书在哪里？",
+            "C": "您的英语书那时在哪里？",
             "D": "您每天早上几点起床？"
           }
         },
@@ -4429,7 +4429,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出第 49 空的最佳答案（Benjamin：我明白了。______）：",
           "optionsZh": {
-            "A": "谁教孩子们英语？",
+            "A": "那时谁教孩子们英语？",
             "B": "孩子们那时什么时候出去玩？",
             "C": "孩子们那时在哪里做运动？",
             "D": "以前孩子们空闲的时候都做些什么？"
@@ -4875,7 +4875,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · 原词复现（soccer）",
-          "analysis": "**① 语境**：本句解释 Tom 为什么不高兴：在他看来，园艺全是苦差事，和……的兴奋刺激完全不同。\n**② 空格要求**：the excitement of 后接名词，指 Tom 喜欢的、让他兴奋的活动。前文两次出现 soccer：“running across the soccer field”“enjoyed playing soccer very much”，后文还有“get back to his soccer ball”。\n**③ 逐项辨析**：A. volleyball 排球、B. basketball 篮球、D. tennis 网球——文中都没有提到；C. soccer 足球——与前文 soccer field、playing soccer 原词复现，构成“园艺（辛苦）↔ 足球（刺激）”的对比。只有 C 符合。\n**④ 代入验证**：...so different from the excitement of soccer.（……和踢足球的兴奋刺激完全不同。）\n**结论**：填 soccer（足球）。官方答案：C。",
+          "analysis": "**① 语境**：本句解释 Tom 为什么不高兴：在他看来，园艺全是苦差事，和……带来的兴奋刺激大不相同。\n**② 空格要求**：the excitement of 后接名词，指 Tom 喜欢的、让他兴奋的活动。前文两次出现 soccer：“running across the soccer field”“enjoyed playing soccer very much”，后文还有“get back to his soccer ball”。\n**③ 逐项辨析**：A. volleyball 排球、B. basketball 篮球、D. tennis 网球——文中都没有提到；C. soccer 足球——与前文 soccer field、playing soccer 原词复现，构成“园艺（辛苦）↔ 足球（刺激）”的对比。只有 C 符合。\n**④ 代入验证**：...so different from the excitement of soccer.（……和足球带来的兴奋刺激大不相同。）\n**结论**：填 soccer（足球）。官方答案：C。",
           "handout": {
             "core": "同一段原词复现（soccer field / playing soccer → soccer）。",
             "trap": "不要凭印象选其他球类，必须以文中出现的 soccer 为准。",
@@ -4884,7 +4884,7 @@ window.JINAN_PAPERS.push({
               "gardening n. 园艺"
             ]
           },
-          "stemZh": "第 52 空：在他看来，园艺全是苦差事——和______的兴奋刺激完全不同。",
+          "stemZh": "第 52 空：在他看来，园艺全是苦差事——和______带来的兴奋刺激大不相同。",
           "optionsZh": {
             "A": "排球",
             "B": "篮球",
@@ -4957,7 +4957,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "副词辨析 · 根据后文例证推断（carelessly）",
-          "analysis": "**① 语境**：Tom 开始种菜，但一心想快点干完回去踢球；下一句列出了他干活时犯的一连串错误。\n**② 空格要求**：修饰 worked 的副词，说明他干活的态度。后句是例证：“dug the holes too deep, dropped in the seeds without much thought, and often forgot to water them”（坑挖太深、随手丢种子、常忘浇水）→ 干活马虎、不认真。第 6 段“read the instructions ... carefully”（仔细阅读说明）与此形成对比。\n**③ 逐项辨析**：A. brightly 明亮地——不能形容干活的态度；B. slowly 慢慢地——他急着干完回去踢球，不是慢；C. happily 开心地——他本来就不情愿种菜，与前文矛盾；D. carelessly 粗心地——与后句的一连串错误相符，也与后文 carefully 形成对比。只有 D 符合。\n**④ 代入验证**：Tom worked carelessly and wanted to finish it and get back to his soccer ball.（Tom 干活很马虎，只想赶快干完，好回去玩他的足球。）\n**结论**：填 carelessly（粗心地）。官方答案：D。",
+          "analysis": "**① 语境**：Tom 开始种菜，但一心想把活干完回去踢球；下一句列出了他干活时犯的一连串错误。\n**② 空格要求**：修饰 worked 的副词，说明他干活的态度。后句是例证：“dug the holes too deep, dropped in the seeds without much thought, and often forgot to water them”（坑挖太深、随手丢种子、常忘浇水）→ 干活马虎、不认真。第 6 段“read the instructions ... carefully”（仔细阅读说明）与此形成对比。\n**③ 逐项辨析**：A. brightly 明亮地——不能形容干活的态度；B. slowly 慢慢地——他急着干完回去踢球，不是慢；C. happily 开心地——他本来就不情愿种菜，与前文矛盾；D. carelessly 粗心地——与后句的一连串错误相符，也与后文 carefully 形成对比。只有 D 符合。\n**④ 代入验证**：Tom worked carelessly and wanted to finish it and get back to his soccer ball.（Tom 干活很马虎，想把活干完，好回去玩他的足球。）\n**结论**：填 carelessly（粗心地）。官方答案：D。",
           "handout": {
             "core": "dug too deep + without much thought + forgot to water → carelessly；与后文 carefully 对比。",
             "trap": "他急着回去踢球，所以不是 slowly；不情愿种菜，所以不是 happily。",
@@ -4966,7 +4966,7 @@ window.JINAN_PAPERS.push({
               "get back to 回到"
             ]
           },
-          "stemZh": "第 54 空：Tom 干活很______，只想赶快干完，好回去玩他的足球。",
+          "stemZh": "第 54 空：Tom 干活很______，想把活干完，好回去玩他的足球。",
           "optionsZh": {
             "A": "明亮地；欢快地",
             "B": "缓慢地",
@@ -5328,7 +5328,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "名词辨析 · 主题词复现（patient → Patience）",
-          "analysis": "**① 语境**：几周后第一个西红柿红了，Tom 摘下来和家人分享。妈妈笑着总结：“你瞧，……会带来好的结果。”\n**② 空格要求**：名词，作句子主语，是妈妈对整件事的总结。前文妈妈说过“Seeds take time ... You need to be patient.”，下一段总结又说“you need to be patient”→ 主题词是 patient 的名词形式 patience。\n**③ 逐项辨析**：A. Luck 运气——西红柿是 Tom 耐心照料的结果，不是靠运气；B. Money 金钱——与种菜过程无关；C. Courage 勇气——文中没有需要勇气的情节；D. Patience 耐心——与妈妈前面说的 You need to be patient 前后呼应。只有 D 符合。\n**④ 代入验证**：“You see,” his mother smiled, “Patience brings good things.”（“你瞧，”妈妈微笑着说，“耐心会带来好的结果。”）\n**结论**：填 Patience（耐心）。官方答案：D。",
+          "analysis": "**① 语境**：几周后第一个西红柿红了，Tom 摘下来和家人分享。妈妈笑着总结：“你瞧，……会带来美好的事物。”\n**② 空格要求**：名词，作句子主语，是妈妈对整件事的总结。前文妈妈说过“Seeds take time ... You need to be patient.”，下一段总结又说“you need to be patient”→ 主题词是 patient 的名词形式 patience。\n**③ 逐项辨析**：A. Luck 运气——西红柿是 Tom 耐心照料的结果，不是靠运气；B. Money 金钱——与种菜过程无关；C. Courage 勇气——文中没有需要勇气的情节；D. Patience 耐心——与妈妈前面说的 You need to be patient 前后呼应。只有 D 符合。\n**④ 代入验证**：“You see,” his mother smiled, “Patience brings good things.”（“你瞧，”妈妈微笑着说，“耐心会带来美好的事物。”）\n**结论**：填 Patience（耐心）。官方答案：D。",
           "handout": {
             "core": "前文 You need to be patient → 后文 Patience brings good things，主题词复现。",
             "trap": "Luck 看似合理，但文中强调的是坚持和耐心，不是运气。",
@@ -5337,7 +5337,7 @@ window.JINAN_PAPERS.push({
               "patient adj. 有耐心的"
             ]
           },
-          "stemZh": "第 63 空：“你瞧，”妈妈微笑着说，“______会带来好的结果。”",
+          "stemZh": "第 63 空：“你瞧，”妈妈微笑着说，“______会带来美好的事物。”",
           "optionsZh": {
             "A": "运气",
             "B": "金钱",
@@ -5569,7 +5569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To him, gardening was all hard work—so different from the excitement of [[52|soccer]].",
-          "zh": "在他看来，园艺全是苦差事——和踢足球的兴奋刺激完全不同。",
+          "zh": "在他看来，园艺全是苦差事——和足球带来的兴奋刺激大不相同。",
           "words": [
             {
               "w": "gardening",
@@ -5649,7 +5649,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tom worked [[54|carelessly]] and wanted to finish it and get back to his soccer ball.",
-          "zh": "Tom 干活很马虎，只想赶快干完，好回去玩他的足球。",
+          "zh": "Tom 干活很马虎，想把活干完，好回去玩他的足球。",
           "words": [
             {
               "w": "carelessly",
@@ -6065,7 +6065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"You see,\" his mother smiled, \"[[63|Patience]] brings good things.\"",
-          "zh": "“你瞧，”妈妈微笑着说，“耐心会带来好的结果。”",
+          "zh": "“你瞧，”妈妈微笑着说，“耐心会带来美好的事物。”",
           "words": [
             {
               "w": "patience",
@@ -6174,7 +6174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "It was more than a vegetable garden; it was a garden of personal growth.",
-          "zh": "它不只是一个菜园，更是一个让他成长的园地。",
+          "zh": "它不只是一个菜园，更是一片个人成长的园地。",
           "words": [
             {
               "w": "more than",
@@ -6223,7 +6223,8 @@ window.JINAN_PAPERS.push({
               "need to do sth. 需要做某事",
               "go back 回到"
             ]
-          }
+          },
+          "stemZh": "第 66 空：要了解这个故事，我们需要______ (go) 回到 26 年前。"
         },
         {
           "id": "67",
@@ -6234,7 +6235,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 介词（be covered with）",
-          "analysis": "**① 句子结构**：主干是 the land was tough and dry（那片土地环境恶劣、十分干旱）；逗号后的 covered ______ sand 是过去分词短语作伴随状语，补充说明土地的样子。空格处缺介词。\n**② 判断形式**：本空没有提示词，根据搭配填介词。be covered with ...（被……覆盖）是固定搭配，省去 be 后 covered with sand 意为“覆盖着沙子”。\n**③ 得出答案**：covered + with + sand → with。\n**④ 代入验证**：At that time, the land was tough and dry, covered with sand.（那时，那片土地环境恶劣、十分干旱，到处覆盖着沙子。）\n**结论**：官方答案：with。",
+          "analysis": "**① 句子结构**：主干是 the land was tough and dry（那片土地环境恶劣、干旱）；逗号后的 covered ______ sand 是过去分词短语作伴随状语，补充说明土地的样子。空格处缺介词。\n**② 判断形式**：本空没有提示词，根据搭配填介词。be covered with ...（被……覆盖）是固定搭配，省去 be 后 covered with sand 意为“覆盖着沙子”。\n**③ 得出答案**：covered + with + sand → with。\n**④ 代入验证**：At that time, the land was tough and dry, covered with sand.（那时，那片土地环境恶劣、干旱，上面覆盖着沙子。）\n**结论**：官方答案：with。",
           "handout": {
             "core": "be covered with 被……覆盖（covered with sand 过去分词短语作状语）。",
             "trap": "不要误填 by 或 in。",
@@ -6242,7 +6243,8 @@ window.JINAN_PAPERS.push({
               "be covered with 被……覆盖",
               "tough adj. 艰苦的；恶劣的"
             ]
-          }
+          },
+          "stemZh": "第 67 空：那时，那片土地环境恶劣、干旱，上面覆盖着______沙子。"
         },
         {
           "id": "68",
@@ -6261,7 +6263,8 @@ window.JINAN_PAPERS.push({
               "sandstorm n. 沙尘暴",
               "make sth. + adj. 使某物……"
             ]
-          }
+          },
+          "stemZh": "第 68 空：沙尘暴让生活变得更加______ (hard)。"
         },
         {
           "id": "69",
@@ -6272,7 +6275,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 并列连词（转折 but）",
-          "analysis": "**① 句子结构**：逗号前是完整的句子 Yin and her husband did not have enough money and tools，逗号后也是完整的句子 they continued to plant trees。空格在两个分句之间，需要连词。\n**② 判断形式**：本空没有提示词，看两个分句的逻辑关系：前句“没有足够的钱和工具”，后句“他们仍坚持种树”，意思相反，是转折关系。连接两个并列分句表示转折用并列连词 but；however 是副词，不能用逗号直接连接两个句子。\n**③ 得出答案**：转折 + 连接两个并列分句 → but。\n**④ 代入验证**：Yin and her husband did not have enough money and tools, but they continued to plant trees.（殷玉珍和丈夫没有足够的钱和工具，但他们仍坚持种树。）\n**结论**：官方答案：but。",
+          "analysis": "**① 句子结构**：逗号前是完整的句子 Yin and her husband did not have enough money and tools，逗号后也是完整的句子 they continued to plant trees。空格在两个分句之间，需要连词。\n**② 判断形式**：本空没有提示词，看两个分句的逻辑关系：前句“没有足够的钱和工具”，后句“他们继续种树”，意思相反，是转折关系。连接两个并列分句表示转折用并列连词 but；however 是副词，不能用逗号直接连接两个句子。\n**③ 得出答案**：转折 + 连接两个并列分句 → but。\n**④ 代入验证**：Yin and her husband did not have enough money and tools, but they continued to plant trees.（殷玉珍和丈夫没有足够的钱和工具，但他们继续种树。）\n**结论**：官方答案：but。",
           "handout": {
             "core": "逗号连接两个完整分句、语意转折 → 并列连词 but。",
             "trap": "however 是副词，不能用逗号直接连接两个完整的句子。",
@@ -6280,7 +6283,8 @@ window.JINAN_PAPERS.push({
               "continue to do sth. 继续做某事",
               "tool n. 工具"
             ]
-          }
+          },
+          "stemZh": "第 69 空：殷玉珍和丈夫没有足够的钱和工具，______他们继续种树。"
         },
         {
           "id": "70",
@@ -6299,7 +6303,8 @@ window.JINAN_PAPERS.push({
               "be moved by 被……感动",
               "deeply adv. 深深地"
             ]
-          }
+          },
+          "stemZh": "第 70 空：Sakorsky 被她的故事______ (deep) 打动了。"
         },
         {
           "id": "71",
@@ -6318,7 +6323,8 @@ window.JINAN_PAPERS.push({
               "himself pron. 他自己；他亲自",
               "for the first time 第一次"
             ]
-          }
+          },
+          "stemZh": "第 71 空：后来，他______ (he) 去了那片沙漠，第一次见到了殷玉珍，两人一起种下了一棵树。"
         },
         {
           "id": "72",
@@ -6337,7 +6343,8 @@ window.JINAN_PAPERS.push({
               "desert n. 沙漠",
               "change v. 变化"
             ]
-          }
+          },
+          "stemZh": "第 72 空：她希望他能回来看看______沙漠发生了怎样的变化。"
         },
         {
           "id": "73",
@@ -6356,7 +6363,8 @@ window.JINAN_PAPERS.push({
               "join the search 加入寻找",
               "finally adv. 最终"
             ]
-          }
+          },
+          "stemZh": "第 73 空：许多人加入了寻找的行列，最终 Sakorsky ______ (find)。"
         },
         {
           "id": "74",
@@ -6375,7 +6383,8 @@ window.JINAN_PAPERS.push({
               "hug v. 拥抱",
               "out of excitement 出于激动"
             ]
-          }
+          },
+          "stemZh": "第 74 空：他们相互______ (hug)，都激动得哭了。"
         },
         {
           "id": "75",
@@ -6395,7 +6404,8 @@ window.JINAN_PAPERS.push({
               "barren adj. 贫瘠的",
               "joint efforts 共同努力"
             ]
-          }
+          },
+          "stemZh": "第 75 空：那片曾经干旱贫瘠的土地，______ (turn) 成一片绿色的海洋。"
         }
       ],
       "handout": {
@@ -6581,7 +6591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At that time, the land was tough and dry, covered [[67|with]] sand.",
-          "zh": "那时，那片土地环境恶劣、十分干旱，到处覆盖着沙子。",
+          "zh": "那时，那片土地环境恶劣、干旱，上面覆盖着沙子。",
           "words": [
             {
               "w": "at that time",
@@ -6639,7 +6649,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Yin and her husband did not have enough money and tools, [[69|but]] they continued to plant trees.",
-          "zh": "殷玉珍和丈夫没有足够的钱和工具，但他们仍坚持种树。",
+          "zh": "殷玉珍和丈夫没有足够的钱和工具，但他们继续种树。",
           "words": [
             {
               "w": "husband",
@@ -6661,7 +6671,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "并列句·but",
               "part": "but they continued to plant trees",
-              "note": "第 69 空：前后两个分句意思相反（没钱没工具 vs 坚持种树），用并列连词 but 表示转折。continue to do 意为“继续做某事”。"
+              "note": "第 69 空：前后两个分句意思相反（没钱没工具 vs 继续种树），用并列连词 but 表示转折。continue to do 意为“继续做某事”。"
             }
           ]
         },
@@ -6779,7 +6789,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Although Sakorsky returned to the United States, Yin still remembered her American friend.",
-          "zh": "虽然 Sakorsky 回到了美国，但殷玉珍一直记着这位美国朋友。",
+          "zh": "虽然 Sakorsky 回到了美国，但殷玉珍仍然记得她的美国朋友。",
           "words": [
             {
               "w": "although",
@@ -7427,7 +7437,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
-          "zh": "老师教我如何正确地呼吸，并鼓励我每天都多跑一点。",
+          "zh": "老师教我如何正确地呼吸，并鼓励我每天都跑得更远一些。",
           "words": [
             {
               "w": "teach sb. how to do",
@@ -7748,7 +7758,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "写“以前”和“老师怎么帮”：used to 对比 + 两个动词结构",
-            "detail": "先用 used to do 写过去的情况：I used to get out of breath after running only 400 meters.（get out of breath 上气不接下气；only 400 米就喘，说明以前很弱）。接着写老师的帮助，而且帮助要“对症”：喘不上气，就教呼吸——taught me how to breathe properly；体力差，就鼓励每天多跑一点——encouraged me to run farther every day。teach sb. how to do 和 encourage sb. to do 是两个常用动词结构，都用一般过去时，因为是过去发生的事。注意动词 breathe（呼吸）结尾有 e，名词才是 breath。",
+            "detail": "先用 used to do 写过去的情况：I used to get out of breath after running only 400 meters.（get out of breath 上气不接下气；only 400 米就喘，说明以前很弱）。接着写老师的帮助，而且帮助要“对症”：喘不上气，就教呼吸——taught me how to breathe properly；体力差，就鼓励每天跑得更远一些——encouraged me to run farther every day。teach sb. how to do 和 encourage sb. to do 是两个常用动词结构，都用一般过去时，因为是过去发生的事。注意动词 breathe（呼吸）结尾有 e，名词才是 breath。",
             "write": [
               "I used to get out of breath after running only 400 meters.",
               "My teacher taught me how to breathe properly and encouraged me to run farther every day."
@@ -7908,7 +7918,7 @@ window.JINAN_PAPERS.push({
             "zh": "鼓励某人做某事",
             "note": "名词 encouragement",
             "inEssay": "encouraged me to run farther every day",
-            "inEssayZh": "鼓励我每天都多跑一点"
+            "inEssayZh": "鼓励我每天都跑得更远一些"
           },
           {
             "w": "go jogging",
@@ -7997,7 +8007,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
-            "zh": "老师教我如何正确地呼吸，并鼓励我每天都多跑一点。",
+            "zh": "老师教我如何正确地呼吸，并鼓励我每天都跑得更远一些。",
             "pattern": "sb. taught me how to do … and encouraged me to do …",
             "note": "两个“动词 + 宾语 + 不定式”结构连用，把“帮助”写具体。迁移：My mother taught me how to cook and encouraged me to help with housework."
           },

@@ -1423,7 +1423,7 @@
   // ==================== 本大题讲义（只展示专门编写的讲义；由逐题考点汇总出来的不再重复显示） ====================
   function renderSectionHandoutHTML(sec) {
     const h = sec.handout;
-    if (!h || h.auto || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
+    if (!h || h.auto || sec.writingGuide || (sec.questions || []).some((q) => q.enx) || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
     const revealed = sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
     const open = revealed ? !engineState.collapsedHandouts.has(sec.id) : engineState.peekedHandouts.has(sec.id);
     const core = (h.corePoints || []).filter(Boolean), voc = (h.vocabulary || []).filter(Boolean);
@@ -1485,6 +1485,7 @@
               return `<li><div class="wg-point">${wgText(pt.point)}</div>${quotes.length ? `<div class="wg-quote">${quotes.map((q) => `<div>${wgText(q)}</div>`).join("")}</div>` : ""}</li>`;
             }).join("")}</ol>` : ""}
           ${notes.length ? `<div class="wg-sub">特别注意</div><ul class="wg-notes">${notes.map((n) => `<li>${wgText(n)}</li>`).join("")}</ul>` : ""}
+          ${wgList(t.score).length ? `<div class="wg-sub">评分标准</div><ul class="wg-notes">${wgList(t.score).map((n) => `<li>${wgText(n)}</li>`).join("")}</ul>` : ""}
         </section>`);
     }
 
@@ -2366,7 +2367,7 @@
     if (isFull && sec.passage && window.QCCn && paper.subject === "语文" && sec.type !== "writing") h = docQuotes(sec, paper.sections.indexOf(sec), h);
     const tr = isFull ? arr1(sec.translation).filter((t) => t && t.en) : [];
     if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => { const L = wordLines(it); return `<p>${lineCls(L.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${lineCls(L.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w, k) => `<u class="l${(k % 6) + 1}">${escapeHTML(w.w)}</u>${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`; }).join("")}</div>`;
-    const k = !blank && !qs.some((q) => q.solution) && sec.handout;
+    const k = !blank && !sec.writingGuide && !qs.some((q) => q.solution) && !(paper.sections || []).some((x) => arr1(x.questions).some((q) => q.enx)) && sec.handout;
     if (k) h += `<div class="handout-doc-box"><p class="handout-doc-title">本大题讲义　${escapeHTML(k.title)}</p>${arr1(k.corePoints).map((x) => `<p>· ${renderRichText(x)}</p>`).join("")}${arr1(k.vocabulary).length ? `<p><b>词块</b>　${k.vocabulary.map(escapeHTML).join("；")}</p>` : ""}${k.tips ? `<p><b>技巧</b>　${renderRichText(k.tips)}</p>` : ""}</div>`;
     return h;
   }

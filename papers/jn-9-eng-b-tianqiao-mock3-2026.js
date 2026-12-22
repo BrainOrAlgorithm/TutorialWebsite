@@ -406,7 +406,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Taking Care of a Bird",
-          "zh": "如何照顾一只鸟",
+          "zh": "照顾一只鸟",
           "words": [
             {
               "w": "take care of",
@@ -924,12 +924,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every time the Chinese New Year holiday comes to a close, many people across China pack their bags and head out on a journey full of fresh hopes.",
-          "zh": "每当春节假期接近尾声，全国各地的许多人都会收拾行囊，踏上满怀新希望的旅程。",
+          "zh": "每当春节假期结束，全国各地的许多人都会收拾行囊，踏上满怀新希望的旅程。",
           "words": [
             {
               "w": "come to a close",
               "pos": "phr.",
-              "zh": "结束；接近尾声"
+              "zh": "结束"
             },
             {
               "w": "across",
@@ -968,7 +968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In 2026, I chose to drive back to Beijing after the holiday, which provided me with the chance to join the yearly \"trunk (后备箱) -filling competition\" that took place at the end of the Spring Festival.",
-          "zh": "2026 年，假期结束后我选择开车回北京，这让我有机会参加了一年一度、在春节假期尾声上演的“后备箱塞满大赛”。",
+          "zh": "2026 年，假期结束后我选择开车回北京，这让我有机会参加一年一度、在春节假期尾声上演的“后备箱塞满大赛”。",
           "words": [
             {
               "w": "provide sb with sth",
@@ -1318,7 +1318,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Driving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness.",
-          "zh": "开着后备箱里装满自家食物的车往回走，我禁不住涌起一股深深的感激之情。",
+          "zh": "开着后备箱里装满自家做的食物的车往回走，我禁不住涌起一股深深的感激之情。",
           "words": [
             {
               "w": "couldn't help but do",
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "作者的父母在后备箱里装了什么？",
           "optionsZh": {
             "A": "各种各样的食物。",
-            "B": "一袋袋五颜六色的衣服。",
+            "B": "用五颜六色的袋子装着的衣服。",
             "C": "当地的玩具和书。",
             "D": "来自北京的蔬菜。"
           }
@@ -1529,7 +1529,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 人物情感",
-          "analysis": "**① 读题**：细节理解（情感）题。问作者开着装满东西的车返程时有什么感受 → 找最后一段 Driving back with a trunk full of ... 的句子，看表示感受的词。\n**② 定位**：最后一段第 1 句：“Driving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness.”（开着后备箱里装满自家食物的车往回走，我禁不住涌起一股深深的感激之情。）\n**③ 推理**：题干 driving back with a full trunk = 原文 Driving back with a trunk full of homemade foods；感受词 thankfulness（感激，名词）→ 形容词 thankful = 选项 B Thankful。下一句说这些东西是“pieces of home, signs of love”（家的一部分、爱的象征），说明作者感激的是家人的爱。\n**④ 排除**：A 项 Special（特别的）不是描述心情的词，原文也没有这样说；C 项 Nervous（紧张的）、D 项 Careful（小心的）文中都没有依据，也与全文温暖、感恩的情感基调不符。\n**结论**：作者心怀感激。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（情感）题。问作者开着装满东西的车返程时有什么感受 → 找最后一段 Driving back with a trunk full of ... 的句子，看表示感受的词。\n**② 定位**：最后一段第 1 句：“Driving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness.”（开着后备箱里装满自家做的食物的车往回走，我禁不住涌起一股深深的感激之情。）\n**③ 推理**：题干 driving back with a full trunk = 原文 Driving back with a trunk full of homemade foods；感受词 thankfulness（感激，名词）→ 形容词 thankful = 选项 B Thankful。下一句说这些东西是“pieces of home, signs of love”（家的一部分、爱的象征），说明作者感激的是家人的爱。\n**④ 排除**：A 项 Special（特别的）不是描述心情的词，原文也没有这样说；C 项 Nervous（紧张的）、D 项 Careful（小心的）文中都没有依据，也与全文温暖、感恩的情感基调不符。\n**结论**：作者心怀感激。官方答案：B。",
           "handout": {
             "core": "情感题找情感名词并转换词性：thankfulness → thankful。",
             "trap": "couldn't help but feel 意为“禁不住感到”，后面的名词就是答案所在。",
@@ -1829,7 +1829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To help reduce the growing problem of electronic waste and cut down on unnecessary phone replacements, the European Union (EU) officially passed a groundbreaking law requiring all mobile phone companies to make phone batteries easily removable and simple for users to change by 2027.",
-          "zh": "为了帮助缓解日益严重的电子垃圾问题、减少不必要的换机，欧盟正式通过了一项开创性的法律，要求所有手机公司在 2027 年之前让手机电池便于拆卸，方便用户自行更换。",
+          "zh": "为了帮助缓解日益严重的电子垃圾问题、减少不必要的换机，欧盟正式通过了一项开创性的法律，要求所有手机公司最迟到 2027 年让手机电池便于拆卸，方便用户自行更换。",
           "words": [
             {
               "w": "reduce",
@@ -2074,7 +2074,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Experts also strongly warn that you shouldn't use cheap chargers, because they are usually poorly made and may easily overheat your phone, even causing safety risks.",
-          "zh": "专家们还郑重警告，不要使用廉价的充电器，因为它们通常做工粗糙，很容易让手机过热，甚至带来安全隐患。",
+          "zh": "专家们还郑重警告，不要使用廉价的充电器，因为它们通常做工粗糙，可能很容易让手机过热，甚至带来安全隐患。",
           "words": [
             {
               "w": "expert",
@@ -2237,7 +2237,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "段落大意 · 第 2 段主旨",
-          "analysis": "**① 读题**：段落主旨题。概括第 2 段讲了什么 → 通读第 2 段，理清各句之间的逻辑关系，找能覆盖全段的选项。\n**② 定位**：第 2 段：锂离子电池只能充约 500 次（第 1 句）→ 大多数手机电池不易更换（第 2 句）→ 电池坏了很多人就买新手机，“which creates waste”（这就产生了垃圾，第 3 句）→ “the European Union (EU) officially passed a groundbreaking law ...”（欧盟正式通过了一项开创性的法律，要求 2027 年前让手机电池便于拆卸和更换，第 4 句）。\n**③ 推理**：前三句说明问题——电池寿命有限且难以更换 → 只好换手机 → 产生电子垃圾；最后一句说明应对办法——欧盟的新法律。合起来就是“电池带来的垃圾问题 + 相关的新规定”= 选项 D Battery waste and new related rules。\n**④ 排除**：A 项 The popularity of smartphones（智能手机的普及）——是第 1 段的背景（over 4 billion people own a smartphone）。B 项 The history of lithium-ion batteries（锂电池的历史）——第 2 段没有讲锂电池的发展历史，无中生有。C 项 Lithium-ion batteries and charges——只概括了第 1 句（last for about 500 charges），漏掉了垃圾问题和新法律，以偏概全。\n**结论**：第 2 段讲电池带来的垃圾问题和欧盟的相关新规。官方答案：D。",
+          "analysis": "**① 读题**：段落主旨题。概括第 2 段讲了什么 → 通读第 2 段，理清各句之间的逻辑关系，找能覆盖全段的选项。\n**② 定位**：第 2 段：锂离子电池只能充约 500 次（第 1 句）→ 大多数手机电池不易更换（第 2 句）→ 电池坏了很多人就买新手机，“which creates waste”（这就产生了垃圾，第 3 句）→ “the European Union (EU) officially passed a groundbreaking law ...”（欧盟正式通过了一项开创性的法律，要求最迟到 2027 年让手机电池便于拆卸和更换，第 4 句）。\n**③ 推理**：前三句说明问题——电池寿命有限且难以更换 → 只好换手机 → 产生电子垃圾；最后一句说明应对办法——欧盟的新法律。合起来就是“电池带来的垃圾问题 + 相关的新规定”= 选项 D Battery waste and new related rules。\n**④ 排除**：A 项 The popularity of smartphones（智能手机的普及）——是第 1 段的背景（over 4 billion people own a smartphone）。B 项 The history of lithium-ion batteries（锂电池的历史）——第 2 段没有讲锂电池的发展历史，无中生有。C 项 Lithium-ion batteries and charges——只概括了第 1 句（last for about 500 charges），漏掉了垃圾问题和新法律，以偏概全。\n**结论**：第 2 段讲电池带来的垃圾问题和欧盟的相关新规。官方答案：D。",
           "handout": {
             "core": "段落主旨 = 问题（电池难换 → 产生垃圾）+ 对策（欧盟新法律）。",
             "trap": "C 项只概括了第 1 句，以偏概全。",
@@ -2457,7 +2457,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Although it looks vulgar (庸俗的), it's cheap indeed with good quality.",
-          "zh": "虽然它看起来有些俗气，但它确实便宜，质量又好。",
+          "zh": "虽然它看起来俗气，但它确实便宜，质量又好。",
           "words": [
             {
               "w": "although",
@@ -2491,7 +2491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It has been said that life without an \"electric three-wheeler\" ride on a winding road is not beautiful enough.",
-          "zh": "有人说，人生要是没在蜿蜒的小路上坐过一回“电动三轮车”，就不够美好。",
+          "zh": "有人说，人生要是没在蜿蜒的道路上坐过一回“电动三轮车”，就不够美好。",
           "words": [
             {
               "w": "it has been said that",
@@ -2634,7 +2634,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.",
-          "zh": "许多人向这位博主的父亲（即上文的公公）讨要购买链接，它也成了一件无与伦比的抢手货。",
+          "zh": "许多人向这位博主的父亲（即上文的公公）讨要购买链接，它已经成了这样一件无与伦比的东西。",
           "words": [
             {
               "w": "ask sb for sth",
@@ -2761,7 +2761,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Short videos help foreigners enjoy its charm (魅力), but its rapid sales growth abroad doesn't only depend on short videos.",
-          "zh": "短视频让外国人领略到了它的魅力，但它在海外销量的快速增长并不仅仅依靠短视频。",
+          "zh": "短视频帮助外国人领略它的魅力，但它在海外销量的快速增长并不仅仅依靠短视频。",
           "words": [
             {
               "w": "charm",
@@ -3025,7 +3025,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（让步句的重心）",
-          "analysis": "**① 读题**：细节理解（原因）题。问电动三轮车为什么在农村受欢迎 → 找第 1 段写它在 countryside 受欢迎以及它有什么特点的句子。\n**② 定位**：第 1 段第 1、2 句：“As we all know, the \"electric three-wheeler\" is quite popular in the countryside. Although it looks vulgar (庸俗的), it's cheap indeed with good quality.”（众所周知，“电动三轮车”在农村相当受欢迎。虽然它看起来有些俗气，但它确实便宜，质量又好。）\n**③ 推理**：Although 引导让步，后半句才是重点：cheap（便宜的）= inexpensive（不贵的）；with good quality（质量好）= of good quality → 选项 D It is inexpensive and of good quality。\n**④ 排除**：A 项 It can run very fast on roads——文中没有提到速度，无中生有。B 项 It looks beautiful and easy to drive——原文说 it looks vulgar（看起来俗气），与“好看”相反。C 项 It is good for the environment——文中没有提到环保，无中生有。\n**结论**：电动三轮车价格便宜、质量好。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（原因）题。问电动三轮车为什么在农村受欢迎 → 找第 1 段写它在 countryside 受欢迎以及它有什么特点的句子。\n**② 定位**：第 1 段第 1、2 句：“As we all know, the \"electric three-wheeler\" is quite popular in the countryside. Although it looks vulgar (庸俗的), it's cheap indeed with good quality.”（众所周知，“电动三轮车”在农村相当受欢迎。虽然它看起来俗气，但它确实便宜，质量又好。）\n**③ 推理**：Although 引导让步，后半句才是重点：cheap（便宜的）= inexpensive（不贵的）；with good quality（质量好）= of good quality → 选项 D It is inexpensive and of good quality。\n**④ 排除**：A 项 It can run very fast on roads——文中没有提到速度，无中生有。B 项 It looks beautiful and easy to drive——原文说 it looks vulgar（看起来俗气），与“好看”相反。C 项 It is good for the environment——文中没有提到环保，无中生有。\n**结论**：电动三轮车价格便宜、质量好。官方答案：D。",
           "handout": {
             "core": "Although ..., it's cheap indeed with good quality：让步句重点在后半句；cheap = inexpensive。",
             "trap": "B 项“好看”与原文 looks vulgar（看起来俗气）相反。",
@@ -3068,7 +3068,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 段落作用（举例论证）",
-          "analysis": "**① 读题**：段落作用题。问第 2 段的目的 → 先看第 1 段末句怎样引出第 2 段，再看第 2 段内容最后落在哪里。\n**② 定位**：第 1 段末句：“Not long ago, it even became popular in other countries.”（不久前，它甚至在其他国家也火了起来。）第 2 段讲美国一位视频博主从中国订购了一辆电动三轮车送给公公，段末说：“Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.”（许多人向博主的父亲讨要购买链接，它成了无与伦比的抢手货。）\n**③ 推理**：第 1 段末句提出观点“在国外也火了”→ 第 2 段用博主的具体经历 + “许多人要购买链接”来证明这一观点 → 本段的目的是展示电动三轮车在国外受欢迎 = 选项 B To show electric three-wheelers' popularity abroad。\n**④ 排除**：A 项 To introduce a personal story of a video blogger——博主的故事只是手段（例子），证明“在国外受欢迎”才是目的，混淆了“内容”与“目的”。C 项 To explain how to buy electric three-wheelers online——文中只提到有人要购买链接，并没有讲怎样网购。D 项 To prove that foreign people dislike Chinese products——许多人抢着要链接，与“不喜欢”正好相反。\n**结论**：第 2 段用博主的例子说明电动三轮车在国外很受欢迎。官方答案：B。",
+          "analysis": "**① 读题**：段落作用题。问第 2 段的目的 → 先看第 1 段末句怎样引出第 2 段，再看第 2 段内容最后落在哪里。\n**② 定位**：第 1 段末句：“Not long ago, it even became popular in other countries.”（不久前，它甚至在其他国家也火了起来。）第 2 段讲美国一位视频博主从中国订购了一辆电动三轮车送给公公，段末说：“Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.”（许多人向博主的父亲讨要购买链接，它已经成了这样一件无与伦比的东西。）\n**③ 推理**：第 1 段末句提出观点“在国外也火了”→ 第 2 段用博主的具体经历 + “许多人要购买链接”来证明这一观点 → 本段的目的是展示电动三轮车在国外受欢迎 = 选项 B To show electric three-wheelers' popularity abroad。\n**④ 排除**：A 项 To introduce a personal story of a video blogger——博主的故事只是手段（例子），证明“在国外受欢迎”才是目的，混淆了“内容”与“目的”。C 项 To explain how to buy electric three-wheelers online——文中只提到有人要购买链接，并没有讲怎样网购。D 项 To prove that foreign people dislike Chinese products——许多人抢着要链接，与“不喜欢”正好相反。\n**结论**：第 2 段用博主的例子说明电动三轮车在国外很受欢迎。官方答案：B。",
           "handout": {
             "core": "例子是手段，证明观点才是目的：第 2 段的例子证明“在国外也火了”。",
             "trap": "A 项只说出了本段的“内容”（博主的故事），没有说出“目的”。",
@@ -3265,7 +3265,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Don't just recreate the same shoot all the time.",
-          "zh": "不要总是重复拍同样的画面。"
+          "zh": "不要总是只重复拍同样的画面。"
         },
         {
           "key": "D",
@@ -3292,7 +3292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Everyone wants to look great in pictures, but it can sometimes be a little hard to know what will make you look your best.",
-          "zh": "每个人都想在照片里显得好看，但有时候很难知道怎样才能拍出自己最好的样子。",
+          "zh": "每个人都想在照片里显得好看，但有时候有点难弄清怎样才能拍出自己最好的样子。",
           "words": [
             {
               "w": "look great",
@@ -3321,7 +3321,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Luckily, there are a few quick tricks that can help you feel more confident in any photo.",
-          "zh": "幸运的是，有几个简单易学的小窍门，可以让你在任何照片里都更加自信。",
+          "zh": "幸运的是，有几个快捷的小窍门，可以帮助你在任何照片里都感到更加自信。",
           "words": [
             {
               "w": "luckily",
@@ -3500,7 +3500,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "heading": true,
           "en": "Looking great in selfies (自拍)",
-          "zh": "让自拍也好看",
+          "zh": "在自拍中显得好看",
           "words": [
             {
               "w": "selfie",
@@ -3556,7 +3556,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "That will give you a wide-eyed, fresh look that's picture-perfect.",
-          "zh": "这会让你看起来双眼圆睁、清新有神，拍出来非常完美。",
+          "zh": "这会让你看起来眼睛睁得大大的、清新有神，拍出来非常完美。",
           "words": [
             {
               "w": "wide-eyed",
@@ -3614,7 +3614,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[44|Don't just recreate the same shoot all the time.]]",
-          "zh": "不要总是重复拍同样的画面。",
+          "zh": "不要总是只重复拍同样的画面。",
           "words": [
             {
               "w": "recreate",
@@ -3658,7 +3658,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "That way, every selfie will offer something new to the viewer—and it's a great way to keep record of your favorite experiences, too!",
-          "zh": "这样一来，每张自拍都能给观看的人带来新鲜感——而且这也是记录你最喜爱的经历的好方法！",
+          "zh": "这样一来，每张自拍都能给观看的人带来一些新的东西——而且这也是记录你最喜爱的经历的好方法！",
           "words": [
             {
               "w": "offer",
@@ -3918,7 +3918,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 段中句（动作顺序 + 指代效果）",
-          "analysis": "**① 空格位置**：第 43 空位于“自拍”部分第 1 段的段中，夹在两句话之间：前一句是一个动作，后一句是这些动作带来的效果，空格起承上启下的作用。\n**② 线索**：空前：“Hold the camera lightly above your eye level.”（把相机举到稍高于视线的位置。）空后：“That will give you a wide-eyed, fresh look that's picture-perfect.”（这会让你看起来双眼圆睁、清新有神，非常上镜。）That 要指代一个能产生 wide-eyed（睁大眼睛）效果的动作。\n**③ 代入验证**：F 项“Then, look up into the camera, and lift your eyebrows lightly.”（然后，抬眼看向镜头，并微微扬起眉毛。）Then 承接空前“举起相机”这一步；相机高于视线，所以要 look up（向上看）；抬眼、扬眉 → 眼睛自然睁大 → 后句 That will give you a wide-eyed ... look。连读：把相机举到稍高于视线处，然后抬眼看镜头、微微扬起眉毛，这会让你双眼有神、非常上镜。\n**④ 排除**：B 项“深呼吸放松”与 wide-eyed 的效果无关，而且是第 42 空的答案；C 项讲“不要总重复同样的拍摄”，与举相机、眼睛的动作无关，它应放在下一段 Instead 句之前；G 项是户外拍摄部分的内容。\n**结论**：Then 承接动作，look up / lift your eyebrows 对应 wide-eyed。官方答案：F。",
+          "analysis": "**① 空格位置**：第 43 空位于“自拍”部分第 1 段的段中，夹在两句话之间：前一句是一个动作，后一句是这些动作带来的效果，空格起承上启下的作用。\n**② 线索**：空前：“Hold the camera lightly above your eye level.”（把相机举到稍高于视线的位置。）空后：“That will give you a wide-eyed, fresh look that's picture-perfect.”（这会让你看起来眼睛睁得大大的、清新有神，非常上镜。）That 要指代一个能产生 wide-eyed（睁大眼睛）效果的动作。\n**③ 代入验证**：F 项“Then, look up into the camera, and lift your eyebrows lightly.”（然后，抬眼看向镜头，并微微扬起眉毛。）Then 承接空前“举起相机”这一步；相机高于视线，所以要 look up（向上看）；抬眼、扬眉 → 眼睛自然睁大 → 后句 That will give you a wide-eyed ... look。连读：把相机举到稍高于视线处，然后抬眼看镜头、微微扬起眉毛，这会让你双眼有神、非常上镜。\n**④ 排除**：B 项“深呼吸放松”与 wide-eyed 的效果无关，而且是第 42 空的答案；C 项讲“不要总重复同样的拍摄”，与举相机、眼睛的动作无关，它应放在下一段 Instead 句之前；G 项是户外拍摄部分的内容。\n**结论**：Then 承接动作，look up / lift your eyebrows 对应 wide-eyed。官方答案：F。",
           "handout": {
             "core": "camera above your eye level → look up；lift your eyebrows → wide-eyed。",
             "trap": "七选五中以 Then 开头的句子，前面必须有一个可以接着做的动作。",
@@ -3937,7 +3937,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段中句（Don't ... Instead ... 对照）",
-          "analysis": "**① 空格位置**：第 44 空位于“自拍”部分第 2 段的段中，承接首句“找有趣的背景”，又引出后面以 Instead 开头的句子。\n**② 线索**：空前：“Look for interesting backgrounds to include in your selfies.”（寻找有趣的背景放进你的自拍里。）空后：“Instead, take selfies in a wide variety of different places ...”（相反，要在各种各样不同的地方自拍……）Instead（相反，作为替代）说明空格句是一个“不要做……”的说法，并且意思与 a wide variety of different places（各种不同的地方）相对。\n**③ 代入验证**：C 项“Don't just recreate the same shoot all the time.”（不要总是重复拍同样的画面。）Don't ... → Instead, ... 构成“不要……而要……”；the same shoot（同样的拍摄）↔ a wide variety of different places（各种不同的地方）形成对照；后文 every selfie will offer something new to the viewer（每张自拍都能给人新鲜感）也与“不重复”呼应。\n**④ 排除**：D 项“Good light is not necessary for beautiful photos.”虽然也是否定说法，但讲的是光线，与 Instead 后面的“换地方、拍背景”对不上；G 项讲探索灵感，不能与 Instead 构成“不要……而要……”的对照；E 项是引出建议的总起句，放在段中不合适。\n**结论**：Don't ... Instead ... 构成对照，第 44 空填 C。官方答案：C。",
+          "analysis": "**① 空格位置**：第 44 空位于“自拍”部分第 2 段的段中，承接首句“找有趣的背景”，又引出后面以 Instead 开头的句子。\n**② 线索**：空前：“Look for interesting backgrounds to include in your selfies.”（寻找有趣的背景放进你的自拍里。）空后：“Instead, take selfies in a wide variety of different places ...”（相反，要在各种各样不同的地方自拍……）Instead（相反，作为替代）说明空格句是一个“不要做……”的说法，并且意思与 a wide variety of different places（各种不同的地方）相对。\n**③ 代入验证**：C 项“Don't just recreate the same shoot all the time.”（不要总是只重复拍同样的画面。）Don't ... → Instead, ... 构成“不要……而要……”；the same shoot（同样的拍摄）↔ a wide variety of different places（各种不同的地方）形成对照；后文 every selfie will offer something new to the viewer（每张自拍都能给观看的人带来一些新的东西）也与“不重复”呼应。\n**④ 排除**：D 项“Good light is not necessary for beautiful photos.”虽然也是否定说法，但讲的是光线，与 Instead 后面的“换地方、拍背景”对不上；G 项讲探索灵感，不能与 Instead 构成“不要……而要……”的对照；E 项是引出建议的总起句，放在段中不合适。\n**结论**：Don't ... Instead ... 构成对照，第 44 空填 C。官方答案：C。",
           "handout": {
             "core": "Instead 前常是否定句：Don't just recreate the same shoot ... Instead, take selfies in ... different places。",
             "trap": "D 项也带否定意义，但话题是光线，与空后的“不同地方”不对应。",
@@ -4201,7 +4201,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 根据答语反推问句（Which 选择）",
-          "analysis": "**① 空格位置**：对话第 3 句，是 Mr Li 的话。Linda 刚说想参加晚间美术班，空格是 Mr Li 接着提出的问题，下一句是 Linda 的回答。\n**② 线索**：空前：“I want to join your evening art class.”（我想参加你们的晚间美术班。）空后答语：“The Chinese painting class. I really love Chinese painting.”（中国画班。我非常喜欢中国画。）——答语是从几门美术课中说出具体“哪一门”，所以问句要问“选哪个”。\n**③ 代入验证**：B 项“Which do you want to take?”（你想上哪一门？）Which 用于在一定范围内进行选择，take 在这里是“上（课）、选修”。连读：“太好了！你想上哪一门？”——“中国画课，我非常喜欢中国画。”问答对应。\n**④ 排除**：A 项“Who did you meet?”问遇见了谁，应回答人；C 项“How often do you exercise?”问锻炼的频率，应回答 every day 之类；D 项“When did you come back?”问回来的时间。三者都与“The Chinese painting class.”对不上，也与报名美术班的情境无关。\n**结论**：答语是“哪一门课”，问句用 Which。官方答案：B。",
+          "analysis": "**① 空格位置**：对话第 3 句，是 Mr Li 的话。Linda 刚说想参加晚间美术班，空格是 Mr Li 接着提出的问题，下一句是 Linda 的回答。\n**② 线索**：空前：“I want to join your evening art class.”（我想参加你们的晚间美术班。）空后答语：“The Chinese painting class. I really love Chinese painting.”（中国画班。我非常喜欢中国画。）——答语是从几门美术课中说出具体“哪一门”，所以问句要问“选哪个”。\n**③ 代入验证**：B 项“Which do you want to take?”（你想上哪一门课？）Which 用于在一定范围内进行选择，take 在这里是“上（课）、选修”。连读：“太好了！你想上哪一门课？”——“中国画课，我非常喜欢中国画。”问答对应。\n**④ 排除**：A 项“Who did you meet?”问遇见了谁，应回答人；C 项“How often do you exercise?”问锻炼的频率，应回答 every day 之类；D 项“When did you come back?”问回来的时间。三者都与“The Chinese painting class.”对不上，也与报名美术班的情境无关。\n**结论**：答语是“哪一门课”，问句用 Which。官方答案：B。",
           "handout": {
             "core": "答语说出具体某一门课 → Which do you want to take?",
             "trap": "take 在这里是“上（课）”，不是“拿走”。",
@@ -4214,7 +4214,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 46 空：李先生：太好了！______ ／ Linda：中国画课。我非常喜欢中国画。",
           "optionsZh": {
             "A": "你遇见了谁？",
-            "B": "你想上哪一门？",
+            "B": "你想上哪一门课？",
             "C": "你多久锻炼一次？",
             "D": "你什么时候回来的？"
           }
@@ -4914,7 +4914,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"The whole crowd was [[65|jumping]].",
-          "zh": "“全场的人都在欢跳。",
+          "zh": "“全场的人都在跳跃。",
           "words": [
             {
               "w": "whole",
@@ -5574,7 +5574,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · jumping（情绪的动作表现）",
-          "analysis": "**① 语境**：Luke 投篮命中，全场观众爆发出欢呼。他对记者说：整个体育馆都在喊他的名字，所有人都在______，他们都疯狂了。\n**② 空格要求**：空格与 was 构成过去进行时，描述观众当时的动作。下一句 They were going crazy（他们都疯狂了）和前文 shouted in wild cheers（疯狂地欢呼）说明观众极度兴奋，空格应是兴奋时的动作。\n**③ 逐项辨析**：A. hiding 躲藏——与兴奋欢呼相反；B. leaving 离开——观众正为他欢呼，不会离场；C. jumping 跳跃——兴奋得跳起来，与 going crazy、wild cheers 一致；D. practicing 练习——练习的是球员，不是观众。只有 C 符合。\n**④ 代入验证**：The whole crowd was jumping. They were going crazy.（全场的人都在欢跳。他们都疯狂了。）\n**结论**：观众兴奋得跳起来。官方答案：C。",
+          "analysis": "**① 语境**：Luke 投篮命中，全场观众爆发出欢呼。他对记者说：整个体育馆都在喊他的名字，所有人都在______，他们都疯狂了。\n**② 空格要求**：空格与 was 构成过去进行时，描述观众当时的动作。下一句 They were going crazy（他们都疯狂了）和前文 shouted in wild cheers（疯狂地欢呼）说明观众极度兴奋，空格应是兴奋时的动作。\n**③ 逐项辨析**：A. hiding 躲藏——与兴奋欢呼相反；B. leaving 离开——观众正为他欢呼，不会离场；C. jumping 跳跃——兴奋得跳起来，与 going crazy、wild cheers 一致；D. practicing 练习——练习的是球员，不是观众。只有 C 符合。\n**④ 代入验证**：The whole crowd was jumping. They were going crazy.（全场的人都在跳跃。他们都疯狂了。）\n**结论**：观众兴奋得跳起来。官方答案：C。",
           "handout": {
             "core": "wild cheers + going crazy → 兴奋得 jumping。",
             "trap": "practicing 是球员的动作，主语 the whole crowd（全场观众）不会在练习。",
@@ -5654,7 +5654,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As he [[66|does]] so, he often stops to talk to the people picnicking beside the water or to watch the birds catch fish in the [[67|river's]] clear water.",
-          "zh": "他边走边常常停下来，和在水边野餐的人们聊天，或者看鸟儿在清澈的江水中捕鱼。",
+          "zh": "他这样做的时候，常常停下来，和在水边野餐的人们聊天，或者看鸟儿在清澈的江水中捕鱼。",
           "words": [
             {
               "w": "stop to do",
@@ -5749,7 +5749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "His job is to walk along the river and make sure that no one [[69|is fishing]] in it or polluting it.",
-          "zh": "他的工作是沿着江边巡走，确保没有人在江里捕鱼或污染江水。",
+          "zh": "他的工作是沿着江边走，确保没有人在江里捕鱼或污染江水。",
           "words": [
             {
               "w": "make sure",
@@ -5872,7 +5872,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fishermen were also catching too many fish.",
-          "zh": "渔民们捕的鱼也太多了。",
+          "zh": "此外，渔民们捕的鱼太多了。",
           "words": [
             {
               "w": "catch",
@@ -6087,7 +6087,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般现在时第三人称单数",
-          "analysis": "**① 句子结构**：As he ______ so 是状语从句（As 意为“当……时；在……的过程中”），he 是从句主语，空格作从句的谓语；do so（这样做）指代上一句的 walks 15 kilometres along the Yangtze River（沿着长江走 15 公里）。主句是 he often stops to talk ...。\n**② 判断形式**：时态——第 1 句 Every morning ... walks 和主句 often stops 都是一般现在时，表示经常性、习惯性的动作，从句也用一般现在时；主谓一致——从句主语 he 是第三人称单数，谓语动词要用三单形式。\n**③ 得出答案**：do → does（以 o 结尾的动词，第三人称单数加 -es：do → does，go → goes）。\n**④ 代入验证**：As he does so, he often stops to talk to the people picnicking beside the water ...（他边走边常常停下来，和在水边野餐的人们聊天……）\n**结论**：官方答案：does。",
+          "analysis": "**① 句子结构**：As he ______ so 是状语从句（As 意为“当……时；在……的过程中”），he 是从句主语，空格作从句的谓语；do so（这样做）指代上一句的 walks 15 kilometres along the Yangtze River（沿着长江走 15 公里）。主句是 he often stops to talk ...。\n**② 判断形式**：时态——第 1 句 Every morning ... walks 和主句 often stops 都是一般现在时，表示经常性、习惯性的动作，从句也用一般现在时；主谓一致——从句主语 he 是第三人称单数，谓语动词要用三单形式。\n**③ 得出答案**：do → does（以 o 结尾的动词，第三人称单数加 -es：do → does，go → goes）。\n**④ 代入验证**：As he does so, he often stops to talk to the people picnicking beside the water ...（他这样做的时候，常常停下来，和在水边野餐的人们聊天……）\n**结论**：官方答案：does。",
           "handout": {
             "core": "every morning / often → 一般现在时；主语 he → does。",
             "trap": "do 的三单是 does，不是 dos；也不要受 walks 影响写成过去式。",
@@ -6096,7 +6096,8 @@ window.JINAN_PAPERS.push({
               "picnic v. 野餐",
               "along prep. 沿着"
             ]
-          }
+          },
+          "stemZh": "第 66 空：他这样______ (do) 的时候，常常停下来，和在水边野餐的人们聊天……"
         },
         {
           "id": "67",
@@ -6116,7 +6117,8 @@ window.JINAN_PAPERS.push({
               "catch fish 捕鱼",
               "'s 名词所有格"
             ]
-          }
+          },
+          "stemZh": "第 67 空：……看鸟儿在清澈的______ (river) 水中捕鱼。"
         },
         {
           "id": "68",
@@ -6136,7 +6138,8 @@ window.JINAN_PAPERS.push({
               "be out for exercise 出门锻炼",
               "while conj. 虽然"
             ]
-          }
+          },
+          "stemZh": "第 68 空：虽然有人可能会以为他只是出门锻炼，但他______ (actual) 是在工作。"
         },
         {
           "id": "69",
@@ -6147,7 +6150,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 现在进行时（与 polluting 并列）",
-          "analysis": "**① 句子结构**：make sure that ... 中 that 引导宾语从句，从句主语是 no one，空格作从句的谓语；or 连接两个并列成分：______ (fish) in it 与 polluting it。\n**② 判断形式**：并列结构——or 后面是 polluting（现在分词），前一项也应是 -ing 形式，二者共用一个 be 动词，构成现在进行时 is fishing ... or polluting ...，表示“没有人正在江里捕鱼或污染江水”；主谓一致——no one 作主语，谓语用单数，be 动词用 is；时态——这一段用一般现在时描述陈先生现在的工作，所以用 is 而不是 was。\n**③ 得出答案**：fish → is fishing（is + 现在分词，与 polluting 并列）。\n**④ 代入验证**：His job is to walk along the river and make sure that no one is fishing in it or polluting it.（他的工作是沿着江边巡走，确保没有人在江里捕鱼或污染江水。）\n**结论**：官方答案：is fishing。",
+          "analysis": "**① 句子结构**：make sure that ... 中 that 引导宾语从句，从句主语是 no one，空格作从句的谓语；or 连接两个并列成分：______ (fish) in it 与 polluting it。\n**② 判断形式**：并列结构——or 后面是 polluting（现在分词），前一项也应是 -ing 形式，二者共用一个 be 动词，构成现在进行时 is fishing ... or polluting ...，表示“没有人正在江里捕鱼或污染江水”；主谓一致——no one 作主语，谓语用单数，be 动词用 is；时态——这一段用一般现在时描述陈先生现在的工作，所以用 is 而不是 was。\n**③ 得出答案**：fish → is fishing（is + 现在分词，与 polluting 并列）。\n**④ 代入验证**：His job is to walk along the river and make sure that no one is fishing in it or polluting it.（他的工作是沿着江边走，确保没有人在江里捕鱼或污染江水。）\n**结论**：官方答案：is fishing。",
           "handout": {
             "core": "or 后是 polluting → 前面也用 -ing，共用 is：is fishing ... or polluting。",
             "trap": "no one 作主语谓语用单数 is；只填 fishing 会缺少 be 动词，填 fishes 则与 polluting 不并列。",
@@ -6156,7 +6159,8 @@ window.JINAN_PAPERS.push({
               "pollute v. 污染",
               "no one 没有人"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他的工作是沿着江边走，确保没有人在江里______ (fish) 或污染江水。"
         },
         {
           "id": "70",
@@ -6176,7 +6180,8 @@ window.JINAN_PAPERS.push({
               "fisherman n. 渔民",
               "bank n. 河岸"
             ]
-          }
+          },
+          "stemZh": "第 70 空：他在长江岸边长大，以前和______ (he) 父亲一样，是一名渔民。"
         },
         {
           "id": "71",
@@ -6196,7 +6201,8 @@ window.JINAN_PAPERS.push({
               "factory n. 工厂",
               "because of 因为"
             ]
-          }
+          },
+          "stemZh": "第 71 空：……由于______工厂和家庭的废物。"
         },
         {
           "id": "72",
@@ -6216,7 +6222,8 @@ window.JINAN_PAPERS.push({
               "a number of 许多",
               "drop v. 下降；减少"
             ]
-          }
+          },
+          "stemZh": "第 72 空：结果，江中鱼类和植物的______数量在迅速下降。"
         },
         {
           "id": "73",
@@ -6236,7 +6243,8 @@ window.JINAN_PAPERS.push({
               "deal with 处理；应对",
               "too late 太晚"
             ]
-          }
+          },
+          "stemZh": "第 73 空：政府在为时已晚______采取了行动来解决这个问题。"
         },
         {
           "id": "74",
@@ -6256,7 +6264,8 @@ window.JINAN_PAPERS.push({
               "wastewater n. 废水；污水",
               "centre n. 中心"
             ]
-          }
+          },
+          "stemZh": "第 74 空：人们新______ (build) 了一批废物处理中心，在废水流入江中之前对其进行净化。"
         },
         {
           "id": "75",
@@ -6276,7 +6285,8 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "be given 被给予"
             ]
-          }
+          },
+          "stemZh": "第 75 空：陈先生和其他渔民被安排了新的工作，成为______ (protect) 长江的守护者。"
         }
       ],
       "handout": {
@@ -6350,7 +6360,8 @@ window.JINAN_PAPERS.push({
               "because conj. 因为",
               "summer n. 夏天"
             ]
-          }
+          },
+          "stemZh": "A: 你为什么喜欢夏天？\nB: ______。"
         },
         {
           "id": "77",
@@ -6386,7 +6397,8 @@ window.JINAN_PAPERS.push({
               "architect n. 建筑师",
               "grow up 长大"
             ]
-          }
+          },
+          "stemZh": "A: Bob 长大后想当什么？\nB: ______。"
         },
         {
           "id": "78",
@@ -6426,7 +6438,8 @@ window.JINAN_PAPERS.push({
               "make zongzi 包粽子",
               "celebrate v. 庆祝"
             ]
-          }
+          },
+          "stemZh": "A: 你们家将怎样庆祝端午节？\nB: ______。"
         },
         {
           "id": "79",
@@ -6463,7 +6476,8 @@ window.JINAN_PAPERS.push({
               "square kilometer 平方千米",
               "cover an area of 占地面积为"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 青海湖。它的面积是 4,340 平方千米。"
         },
         {
           "id": "80",
@@ -6497,7 +6511,8 @@ window.JINAN_PAPERS.push({
               "ago adv. 以前",
               "be born 出生"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 15 年前。我出生的时候，我爸爸种下了它。"
         }
       ],
       "handout": {
@@ -7039,7 +7054,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt so proud.",
-          "zh": "我感到无比自豪。",
+          "zh": "我感到非常自豪。",
           "words": [
             {
               "w": "proud",

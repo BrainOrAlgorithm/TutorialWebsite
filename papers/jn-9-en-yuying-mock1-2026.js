@@ -121,7 +121,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "男子发现它时，它已经死了。",
             "B": "它自己爬上了楼。",
-            "C": "它可能来自附近的海里。",
+            "C": "它很可能来自附近的海里。",
             "D": "台风来之前，它一直被这名男子养着。"
           }
         },
@@ -167,7 +167,7 @@ window.JINAN_PAPERS.push({
             "D. A weaker typhoon can still cause problems."
           ],
           "answer": "D",
-          "analysis": "**① 读题**：推理判断题。问从最后一段能推断出什么 → 读最后一段，重点看 However 之后的内容。\n**② 定位**：最后一段：“After making landfall, Dolphin gradually became weaker. However, its effects did not disappear immediately. Heavy rain continued in many areas, and rivers and streets could still be dangerous.”（登陆之后，“海豚”逐渐减弱。然而，它的影响并没有立刻消失。许多地区暴雨持续，河流和街道仍可能存在危险。）\n**③ 推理**：信息 1：台风 gradually became weaker（逐渐减弱）+ 信息 2：However, its effects did not disappear immediately（影响没有立刻消失），而且暴雨持续、河流和街道仍有危险 → 结论：台风减弱后依然会带来麻烦 = D 项 A weaker typhoon can still cause problems（减弱的台风仍会造成问题）。\n**④ 排除**：A 项“台风一登陆人们就可以放松了”——与“影响没有立刻消失、仍有危险”相反。B 项“台风减弱时暴雨总会停止”——原文 Heavy rain continued（暴雨持续），与原文相反，always 也过于绝对。C 项“只要下雨人们就应该离开家”——原文没有这样的建议，whenever 以偏概全。\n**结论**：减弱后的台风仍可能造成危害。官方答案：D。",
+          "analysis": "**① 读题**：推理判断题。问从最后一段能推断出什么 → 读最后一段，重点看 However 之后的内容。\n**② 定位**：最后一段：“After making landfall, Dolphin gradually became weaker. However, its effects did not disappear immediately. Heavy rain continued in many areas, and rivers and streets could still be dangerous.”（登陆之后，“海豚”逐渐减弱。然而，它的影响并没有立刻消失。许多地区暴雨持续，河流和街道仍可能存在危险。）\n**③ 推理**：信息 1：台风 gradually became weaker（逐渐减弱）+ 信息 2：However, its effects did not disappear immediately（影响没有立刻消失），而且暴雨持续、河流和街道仍有危险 → 结论：台风减弱后依然会带来麻烦 = D 项 A weaker typhoon can still cause problems（减弱了的台风仍然可能造成问题）。\n**④ 排除**：A 项“台风一登陆人们就可以放松了”——与“影响没有立刻消失、仍有危险”相反。B 项“台风减弱时暴雨总会停止”——原文 Heavy rain continued（暴雨持续），与原文相反，always 也过于绝对。C 项“只要下雨人们就应该离开家”——原文没有这样的建议，whenever 以偏概全。\n**结论**：减弱后的台风仍可能造成危害。官方答案：D。",
           "knowledgePoint": "推理判断 · 段落推断（However 后的转折信息）",
           "handout": {
             "core": "推理题抓转折：became weaker + However, its effects did not disappear → 仍会带来问题。",
@@ -184,7 +184,7 @@ window.JINAN_PAPERS.push({
             "A": "台风一登陆，人们就可以放松了。",
             "B": "台风减弱时，暴雨总会停止。",
             "C": "每当下雨时，人们都应该离开家。",
-            "D": "减弱了的台风仍然会造成问题。"
+            "D": "减弱了的台风仍然可能造成问题。"
           }
         }
       ],
@@ -321,7 +321,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, the sea was especially frightening.",
-          "zh": "比如，大海变得格外吓人。",
+          "zh": "比如，大海格外吓人。",
           "words": [
             {
               "w": "especially",
@@ -476,7 +476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The man later took it down and cooked it.",
-          "zh": "这名男子后来把它取了下来，做成菜吃了。",
+          "zh": "这名男子后来把它取了下来，做成了菜。",
           "words": [
             {
               "w": "take down",
@@ -493,7 +493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Although the story about the octopus sounds funny, it also shows how dangerous strong typhoon winds can be—a small sea animal was carried all the way to a fourth-floor window.",
-          "zh": "虽然这个关于章鱼的故事听起来很好笑，但它也说明了台风的强风有多么危险——一只小小的海洋动物竟然被一路带到了四楼的窗户上。",
+          "zh": "虽然这个关于章鱼的故事听起来很好笑，但它也说明了台风的强风有多么危险——一只小小的海洋动物被一路带到了四楼的窗户上。",
           "words": [
             {
               "w": "although",
@@ -2040,7 +2040,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Although Wang Hong is a famous mathematician, she lives a balanced life.",
-          "zh": "虽然王虹是一位著名的数学家，但她过着劳逸结合、张弛有度的生活。",
+          "zh": "虽然王虹是一位著名的数学家，但她过着平衡的生活。",
           "words": [
             {
               "w": "balanced",
@@ -2110,7 +2110,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She often does sports and takes breaks when meeting hard problems.",
-          "zh": "遇到难题时，她常常去运动，或者休息一会儿。",
+          "zh": "遇到难题时，她常常去运动，也会休息一会儿。",
           "words": [
             {
               "w": "do sports",
@@ -2278,7 +2278,7 @@ window.JINAN_PAPERS.push({
             "D. They have no ability to drive away harmful oxygen."
           ],
           "answer": "A",
-          "analysis": "**① 读题**：细节理解题。问珊瑚面临什么困难 → 第 3 段列举了珊瑚的各种适应方式，找段尾 But 引出的转折句。\n**② 定位**：第 3 段末句：“But all these adaptations can protect themselves only to some degree.”（但所有这些适应方式都只能在一定程度上保护它们自己。）\n**③ 推理**：only to some degree（只在一定程度上）→ 这些适应方式不能完全保护珊瑚 → 珊瑚无法完全适应热浪 = A 项 They cannot completely adapt to heat waves（它们不能完全适应热浪）。\n**④ 排除**：B 项“不能改变自身的新陈代谢”——原文“Certain baby corals change their own metabolisms in order to fight the warming waters.”（某些幼年珊瑚会改变自身的新陈代谢），与原文相反。C 项“没有能力游到较冷的水域”——原文“Swimming to cooler waters is not a good choice for corals”是说这样做“不是好选择”（会让它们更容易受气候变化的伤害），并不是说没有这个能力。D 项“没有能力赶走有害的氧气”——原文说有些珊瑚能用细小的绒毛把过多的有害氧气“扇”走，与原文相反。\n**结论**：珊瑚的困难在于无法完全适应热浪。官方答案：A。",
+          "analysis": "**① 读题**：细节理解题。问珊瑚面临什么困难 → 第 3 段列举了珊瑚的各种适应方式，找段尾 But 引出的转折句。\n**② 定位**：第 3 段末句：“But all these adaptations can protect themselves only to some degree.”（但所有这些适应方式都只能在一定程度上保护珊瑚自己。）\n**③ 推理**：only to some degree（只在一定程度上）→ 这些适应方式不能完全保护珊瑚 → 珊瑚无法完全适应热浪 = A 项 They cannot completely adapt to heat waves（它们不能完全适应热浪）。\n**④ 排除**：B 项“不能改变自身的新陈代谢”——原文“Certain baby corals change their own metabolisms in order to fight the warming waters.”（某些幼年珊瑚会改变自身的新陈代谢），与原文相反。C 项“没有能力游到较冷的水域”——原文“Swimming to cooler waters is not a good choice for corals”是说这样做“不是好选择”（会让它们更容易受气候变化的伤害），并不是说没有这个能力。D 项“没有能力赶走有害的氧气”——原文说有些珊瑚能用细小的绒毛把过多的有害氧气“扇”走，与原文相反。\n**结论**：珊瑚的困难在于无法完全适应热浪。官方答案：A。",
           "knowledgePoint": "细节理解 · 转折句（only to some degree）",
           "handout": {
             "core": "段尾 But + only to some degree = 不能完全（cannot completely）。",
@@ -2771,7 +2771,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But all these adaptations can protect themselves only to some degree.",
-          "zh": "但所有这些适应方式都只能在一定程度上保护它们自己。",
+          "zh": "但所有这些适应方式都只能在一定程度上保护珊瑚自己。",
           "words": [
             {
               "w": "adaptation",
@@ -2987,7 +2987,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "F",
-          "analysis": "**① 空格位置**：第 1 段段中，夹在“列举语言的各种用途”和“说明语言最日常的用途”之间，起承上启下的作用。\n**② 线索**：空前：“We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things.”（我们用它来聊天、玩游戏、讲笑话、求助，以及做成千上万件其他的事情。）空后：“The everyday use of language is to have conversations with each other.”（语言最日常的用途就是彼此交谈。）→ 空格句应对前面列举的这些事情作总结，并扣住 language 这个话题。\n**③ 代入验证**：F 项“None of these could happen without language.”（没有语言，这些事情都不可能发生。）these 回指前句列举的聊天、玩游戏、讲笑话、求助等事情；without language 强调语言的作用，再顺势引出下一句“语言最日常的用途是交谈”。连读：我们用语言来聊天、玩游戏、讲笑话、求助……没有语言，这些都不可能发生。语言最日常的用途就是彼此交谈。衔接自然。\n**④ 排除**：G 项“我们已经学会了语言中所有的发音”——讲发音，与“语言的用途”无关。A 项“我们必须学习规则”、D 项“轮流说话不是天生就会的”——“学习交谈”“轮流说话”的话题从第 2、3 段才开始，放在这里过早。E 项“每个人对它都有话要说”——放在这里 it 最多只能指 language，但“人人都对语言有话要说”既不能总结前面列举的各种用途，也引不出后句“语言最日常的用途是交谈”。\n**结论**：第 41 空总结前文列举的语言用途。官方答案：F。",
+          "analysis": "**① 空格位置**：第 1 段段中，夹在“列举语言的各种用途”和“说明语言的日常用途”之间，起承上启下的作用。\n**② 线索**：空前：“We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things.”（我们用它来聊天、玩游戏、讲笑话、求助，以及做成千上万件其他的事情。）空后：“The everyday use of language is to have conversations with each other.”（语言的日常用途就是彼此交谈。）→ 空格句应对前面列举的这些事情作总结，并扣住 language 这个话题。\n**③ 代入验证**：F 项“None of these could happen without language.”（没有语言，这些事情都不可能发生。）these 回指前句列举的聊天、玩游戏、讲笑话、求助等事情；without language 强调语言的作用，再顺势引出下一句“语言的日常用途是交谈”。连读：我们用语言来聊天、玩游戏、讲笑话、求助……没有语言，这些都不可能发生。语言的日常用途就是彼此交谈。衔接自然。\n**④ 排除**：G 项“我们已经学会了语言中所有的发音”——讲发音，与“语言的用途”无关。A 项“我们（当初）必须学习规则”、D 项“轮流说话不是天生就会的”——“学习交谈”“轮流说话”的话题从第 2、3 段才开始，放在这里过早。E 项“每个人对它都有话要说”——放在这里 it 最多只能指 language，但“人人都对语言有话要说”既不能总结前面列举的各种用途，也引不出后句“语言的日常用途是交谈”。\n**结论**：第 41 空总结前文列举的语言用途。官方答案：F。",
           "knowledgePoint": "七选五 · 段中总结句（these 回指前文列举）",
           "handout": {
             "core": "these 回指前文列举的多件事情；空格句承上（总结用途）启下（引出 language 的日常用途）。",
@@ -3014,7 +3014,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "A",
-          "analysis": "**① 空格位置**：第 2 段段尾，紧跟在“We had to learn how to do it.”之后，既要补充本段，又要引出第 3 段。\n**② 线索**：空前：“Having a conversation seems like the most natural thing in the world. ... But it wasn't always that way. We had to learn how to do it.”（交谈似乎是世界上最自然不过的事……但过去并不一直是这样。我们必须学习怎样交谈。）空后（第 3 段首句）：“What's the most basic rule of having a successful conversation?”（成功交谈最基本的规则是什么？）→ 空格句应继续说“学习”，并为下文的 rule 做铺垫。\n**③ 代入验证**：A 项“We had to learn rules.”（我们必须学习规则。）与前句 We had to learn how to do it 句式平行、时态一致（都用 had to），具体说明要学的是“规则”；第 3 段首句 the most basic rule 正好复现 rule。连读：我们必须学习怎样交谈，必须学习规则。那么，成功交谈最基本的规则是什么？衔接紧密。\n**④ 排除**：D 项“Turn-taking doesn't come naturally.”（轮流说话不是天生就会的）——“轮流说话”到第 3 段才提出（We take turns），放在这里显得突兀，它应是第 5 段的总起句。G 项“我们已经学会了语言中所有的发音”——讲发音，与“学习交谈”无关，也引不出下文的 rule。\n**结论**：第 42 空承接“学习交谈”，引出下文的 rule。官方答案：A。",
+          "analysis": "**① 空格位置**：第 2 段段尾，紧跟在“We had to learn how to do it.”之后，既要补充本段，又要引出第 3 段。\n**② 线索**：空前：“Having a conversation seems like the most natural thing in the world. ... But it wasn't always that way. We had to learn how to do it.”（交谈似乎是世界上最自然不过的事……但过去并不一直是这样。我们必须学习怎样交谈。）空后（第 3 段首句）：“What's the most basic rule of having a successful conversation?”（成功交谈最基本的规则是什么？）→ 空格句应继续说“学习”，并为下文的 rule 做铺垫。\n**③ 代入验证**：A 项“We had to learn rules.”（我们（当初）必须学习规则。）与前句 We had to learn how to do it 句式平行、时态一致（都用 had to），具体说明要学的是“规则”；第 3 段首句 the most basic rule 正好复现 rule。连读：我们必须学习怎样交谈，必须学习规则。那么，成功交谈最基本的规则是什么？衔接紧密。\n**④ 排除**：D 项“Turn-taking doesn't come naturally.”（轮流说话不是天生就会的）——“轮流说话”到第 3 段才提出（We take turns），放在这里显得突兀，它应是第 5 段的总起句。G 项“我们已经学会了语言中所有的发音”——讲发音，与“学习交谈”无关，也引不出下文的 rule。\n**结论**：第 42 空承接“学习交谈”，引出下文的 rule。官方答案：A。",
           "knowledgePoint": "七选五 · 段尾句（句式平行 + 下段关键词 rule 复现）",
           "handout": {
             "core": "段尾句要承上启下：与前句句式平行（had to learn），并引出下段首句的关键词 rule。",
@@ -3067,7 +3067,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "E",
-          "analysis": "**① 空格位置**：第 4 段段中，在“设想四个人聊电影”之后、“每个人都要有机会发言”之前。\n**② 线索**：空前：“Imagine you're in the street talking to three other people about the latest film Dear You.”（想象一下，你在街上和另外三个人聊着最新的电影《Dear You》。）空后：“If it's going to be a successful conversation, then all four of you need to get the chance to have your say.”（如果要让这次交谈成功，那么你们四个人都需要有机会发表自己的意见。）→ 空格句应指向“电影”这个话题，并引出“每个人都想发言”。\n**③ 代入验证**：E 项“Everyone has got something to say about it.”（每个人对它都有话要说。）it 指代前句的 the latest film Dear You；everyone 对应后句 all four of you，something to say 对应 have your say。连读：你们四人在聊最新的电影，每个人对它都有话要说；要让交谈成功，四个人都需要有发言的机会。逻辑通顺。\n**④ 排除**：C 项“有些人总是插话”——与本段“让每个人都有机会说”的设想不衔接，后文 If that happens, everyone's happy 也没有回应插话。B 项“我们不会同时说话”——与“每个人对电影都有话要说”的情境无关，且它是第 43 空的答案。\n**结论**：第 44 空用 it 指代电影，引出“人人都想发言”。官方答案：E。",
+          "analysis": "**① 空格位置**：第 4 段段中，在“设想四个人聊电影”之后、“每个人都要有机会发言”之前。\n**② 线索**：空前：“Imagine you're in the street talking to three other people about the latest film Dear You.”（想象一下，你在街上和另外三个人聊着最新的电影《给阿嬷的情书》（Dear You）。）空后：“If it's going to be a successful conversation, then all four of you need to get the chance to have your say.”（如果要让这次交谈成功，那么你们四个人都需要有机会发表自己的意见。）→ 空格句应指向“电影”这个话题，并引出“每个人都想发言”。\n**③ 代入验证**：E 项“Everyone has got something to say about it.”（每个人对它都有话要说。）it 指代前句的 the latest film Dear You；everyone 对应后句 all four of you，something to say 对应 have your say。连读：你们四人在聊最新的电影，每个人对它都有话要说；要让交谈成功，四个人都需要有发言的机会。逻辑通顺。\n**④ 排除**：C 项“有些人总是插话”——与本段“让每个人都有机会说”的设想不衔接，后文 If that happens, everyone's happy 也没有回应插话。B 项“我们不会同时说话”——与“每个人对电影都有话要说”的情境无关，且它是第 43 空的答案。\n**结论**：第 44 空用 it 指代电影，引出“人人都想发言”。官方答案：E。",
           "knowledgePoint": "七选五 · 代词指代（it = the film）",
           "handout": {
             "core": "代词 it 回指前句的 the latest film；everyone、something to say 与后句 all four of you、have your say 对应。",
@@ -3093,7 +3093,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "D",
-          "analysis": "**① 空格位置**：第 5 段段首，是本段的总起句，引出“婴儿很早就开始学习轮流交流”的内容。\n**② 线索**：空后：“We have to learn how to do it. And babies start that learning process very early on, during the first year of life.”（我们必须学习怎样做到这一点。婴儿在出生后的第一年里就很早开始了这个学习过程。）下文描写婴儿与妈妈“听—说—听—说”轮流交流。→ 空格句要提出一件“需要学习”的事，后句的 it 要能指代它，而本段讲的正是轮流说话。\n**③ 代入验证**：D 项“Turn-taking doesn't come naturally.”（轮流说话并不是与生俱来的。）后句的 it 指代 turn-taking；“不是天生就会”→“所以我们必须学习”→“婴儿很早就开始学”，层层递进。连读：轮流说话并不是与生俱来的，我们必须学习怎样做到这一点。婴儿在一岁以内就开始了这个学习过程。衔接自然。\n**④ 排除**：A 项“We had to learn rules.”（我们必须学习规则）——与空后 We have to learn how to do it 意思重复，不能作总起句，而且它是第 42 空的答案。G 项“我们已经学会了语言中所有的发音”——讲发音，与本段“轮流听和说”无关。C 项“有些人总是插话”——与“婴儿学习轮流交流”不衔接。\n**结论**：第 45 空总起全段，提出“轮流说话需要后天学习”。官方答案：D。",
+          "analysis": "**① 空格位置**：第 5 段段首，是本段的总起句，引出“婴儿很早就开始学习轮流交流”的内容。\n**② 线索**：空后：“We have to learn how to do it. And babies start that learning process very early on, during the first year of life.”（我们必须学习怎样做到这一点。婴儿在出生后的第一年里就很早开始了这个学习过程。）下文描写婴儿与妈妈“听—说—听—说”轮流交流。→ 空格句要提出一件“需要学习”的事，后句的 it 要能指代它，而本段讲的正是轮流说话。\n**③ 代入验证**：D 项“Turn-taking doesn't come naturally.”（轮流说话并不是与生俱来的。）后句的 it 指代 turn-taking；“不是天生就会”→“所以我们必须学习”→“婴儿很早就开始学”，层层递进。连读：轮流说话并不是与生俱来的，我们必须学习怎样做到这一点。婴儿在一岁以内就开始了这个学习过程。衔接自然。\n**④ 排除**：A 项“We had to learn rules.”（我们（当初）必须学习规则）——与空后 We have to learn how to do it 意思重复，不能作总起句，而且它是第 42 空的答案。G 项“我们已经学会了语言中所有的发音”——讲发音，与本段“轮流听和说”无关。C 项“有些人总是插话”——与“婴儿学习轮流交流”不衔接。\n**结论**：第 45 空总起全段，提出“轮流说话需要后天学习”。官方答案：D。",
           "knowledgePoint": "七选五 · 段首总起句（it 回指 turn-taking）",
           "handout": {
             "core": "段首句要统领全段：本段讲婴儿学习“听—说—听”的轮流交流 → Turn-taking doesn't come naturally。",
@@ -3111,7 +3111,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "七选五 · 交谈中的轮流规则解题讲义",
         "corePoints": [
-          "文章脉络：语言最主要的用途是交谈（第 1 段）→ 交谈需要学习（第 2 段）→ 最基本的规则是轮流说话（第 3 段）→ 多人交谈时尤其重要（第 4 段）→ 轮流说话要从婴儿期开始学习（第 5 段）。",
+          "文章脉络：语言的主要用途是交谈（第 1 段）→ 交谈需要学习（第 2 段）→ 最基本的规则是轮流说话（第 3 段）→ 多人交谈时尤其重要（第 4 段）→ 轮流说话要从婴儿期开始学习（第 5 段）。",
           "指代线索：these（41 回指前文列举的事情）、it（44 回指电影，45 空后的 it 回指 turn-taking）。",
           "复现线索：42 空的 rules 与下段首句 the most basic rule 呼应；43 空的 at the same time 与空后 speaking together 对照。",
           "位置作用：段首句统领全段（45），段尾句承上启下（42），段中句解释或总结（41、43、44）。",
@@ -3140,7 +3140,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We use language for all kinds of reasons, but the major one is to talk to each other.",
-          "zh": "我们使用语言的原因多种多样，但最主要的原因是彼此交谈。",
+          "zh": "我们使用语言的原因多种多样，但主要的原因是彼此交谈。",
           "words": [
             {
               "w": "all kinds of",
@@ -3227,7 +3227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The everyday use of language is to have conversations with each other.",
-          "zh": "语言最日常的用途就是彼此交谈。",
+          "zh": "语言的日常用途就是彼此交谈。",
           "words": [
             {
               "w": "everyday",
@@ -3318,7 +3318,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|We had to learn rules.]]",
-          "zh": "我们必须学习规则。",
+          "zh": "我们（当初）必须学习规则。",
           "words": [
             {
               "w": "rule",
@@ -3461,7 +3461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Imagine you're in the street talking to three other people about the latest film Dear You.",
-          "zh": "想象一下，你正在街上和另外三个人聊着最新的电影《Dear You》。",
+          "zh": "想象一下，你正在街上和另外三个人聊着最新的电影《给阿嬷的情书》（Dear You）。",
           "words": [
             {
               "w": "imagine",
@@ -3532,7 +3532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If that doesn't happen, you can end up feeling quite mad.",
-          "zh": "如果做不到，你最后可能会感到非常恼火。",
+          "zh": "如果做不到，你最后可能会感到相当恼火。",
           "words": [
             {
               "w": "end up doing",
@@ -3681,7 +3681,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "We had to learn rules.",
-          "zh": "我们必须学习规则。"
+          "zh": "我们（当初）必须学习规则。"
         },
         {
           "key": "B",
@@ -4140,10 +4140,10 @@ window.JINAN_PAPERS.push({
             "D. curiosity"
           ],
           "answer": "A",
-          "analysis": "**① 语境**：第 1 段：中国传统音乐长久以来打动人心，让它焕发活力、传承下去是青少年的使命；16 岁的江西少年李明“with great ___”投身于这项事业。\n**② 空格要求**：空格是名词，与 great 构成 with great + n.，描述李明投身传承事业时的状态；devotes himself to（全身心投入）提示这是一种积极、强烈的情感，下文他钻研音乐制作、组建乐队、教更小的学生，处处体现这种热情。\n**③ 逐项辨析**：A. passion 热情、激情——with great passion（满怀热情）与 devote oneself to 相配；B. pressure 压力——“带着巨大压力投身”与积极的语境不符；C. doubt 怀疑——心存怀疑就不会全身心投入，与 devotes himself to 矛盾；D. curiosity 好奇心——好奇只是想了解，不足以说明把传承当作使命全情投入。只有 A 符合。\n**④ 代入验证**：Li Ming, a 16-year-old Jiangxi teen, devotes himself to this with great passion.（16 岁的江西少年李明满怀热情地投身于这项事业。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：第 1 段：中国传统音乐长久以来打动人心，让它焕发活力、传承下去是青少年的使命；16 岁的江西少年李明“with great ___”投身于这项事业。\n**② 空格要求**：空格是名词，与 great 构成 with great + n.，描述李明投身传承事业时的状态；devotes himself to（全身心投入）提示这是一种积极、强烈的情感，下文他努力掌握音乐制作、组建乐队、教更小的学生，处处体现这种热情。\n**③ 逐项辨析**：A. passion 热情、激情——with great passion（怀着极大的热情）与 devote oneself to 相配；B. pressure 压力——“带着巨大压力投身”与积极的语境不符；C. doubt 怀疑——心存怀疑就不会全身心投入，与 devotes himself to 矛盾；D. curiosity 好奇心——好奇只是想了解，不足以说明把传承当作使命全情投入。只有 A 符合。\n**④ 代入验证**：Li Ming, a 16-year-old Jiangxi teen, devotes himself to this with great passion.（16 岁的江西少年李明怀着极大的热情投身于这项事业。）\n**结论**：官方答案：A。",
           "knowledgePoint": "名词辨析 · with great passion",
           "handout": {
-            "core": "devote oneself to ... with great passion 满怀热情地投身于……",
+            "core": "devote oneself to ... with great passion 怀着极大的热情投身于……",
             "trap": "D 项 curiosity 虽是褒义，但只是“好奇”，配不上 devote oneself to 和 mission。",
             "vocab": [
               "passion n. 热情",
@@ -4260,7 +4260,7 @@ window.JINAN_PAPERS.push({
             "D. mistakes"
           ],
           "answer": "A",
-          "analysis": "**① 语境**：李明利用周末钻研音乐制作，研究它们（传统音乐和流行音乐）的 ___，以便在两者之间取得平衡。\n**② 空格要求**：空格是名词复数，作 studying 的宾语；目的是 to balance them（平衡二者）——要平衡两种音乐，先要弄清各自的“特点”。\n**③ 逐项辨析**：A. features 特点、特征——了解各自特点才能平衡融合；B. problems 问题——研究“问题”与“平衡二者”没有直接联系；C. secrets 秘密——两种音乐风格谈不上“秘密”；D. mistakes 错误——音乐风格无所谓“错误”。只有 A 符合。\n**④ 代入验证**：He spent weekends mastering music production, studying their features to balance them.（他利用周末钻研音乐制作，研究两种音乐各自的特点，以便平衡二者。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：李明利用周末努力掌握音乐制作，研究它们（传统音乐和流行音乐）的 ___，以便在两者之间取得平衡。\n**② 空格要求**：空格是名词复数，作 studying 的宾语；目的是 to balance them（平衡二者）——要平衡两种音乐，先要弄清各自的“特点”。\n**③ 逐项辨析**：A. features 特点、特征——了解各自特点才能平衡融合；B. problems 问题——研究“问题”与“平衡二者”没有直接联系；C. secrets 秘密——两种音乐风格谈不上“秘密”；D. mistakes 错误——音乐风格无所谓“错误”。只有 A 符合。\n**④ 代入验证**：He spent weekends mastering music production, studying their features to balance them.（他利用周末努力掌握音乐制作，研究两种音乐各自的特点，以便平衡二者。）\n**结论**：官方答案：A。",
           "knowledgePoint": "名词辨析 · feature 特点",
           "handout": {
             "core": "study their features to balance them：了解特点是平衡融合的前提。",
@@ -4271,7 +4271,7 @@ window.JINAN_PAPERS.push({
               "master v. 掌握；精通"
             ]
           },
-          "stemZh": "第 55 空：他利用周末钻研音乐制作，研究它们的______，以便在二者之间取得平衡。",
+          "stemZh": "第 55 空：他利用周末努力掌握音乐制作，研究它们的______，以便在二者之间取得平衡。",
           "optionsZh": {
             "A": "特点；特征（feature 的复数）",
             "B": "问题（problem 的复数）",
@@ -4290,7 +4290,7 @@ window.JINAN_PAPERS.push({
             "D. no"
           ],
           "answer": "B",
-          "analysis": "**① 语境**：起初，___ 困难出现了：传统音乐人认为他的想法太激进，流行乐迷则怀疑这种融合。\n**② 空格要求**：空格是形容词，修饰 difficulty；冒号后具体解释困难——来自传统音乐人和流行乐迷两方面的质疑，说明困难很大；下一句开头的 But（但是李明根据反馈调整作品）也说明他是在很大的困难面前坚持下来的。\n**③ 逐项辨析**：A. slight 轻微的、C. little 几乎没有的、D. no 没有的——都与冒号后“两方面都不认可”的事实矛盾（注意 little difficulty 表示“几乎没有困难”）；B. great 巨大的——与冒号后的解释一致。只有 B 符合。\n**④ 代入验证**：At first, great difficulty came: traditional musicians thought his ideas radical, and pop fans doubted the blend.（起初，巨大的困难来了：传统音乐人认为他的想法太激进，流行乐迷则对这种融合心存怀疑。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：起初，___ 困难出现了：传统音乐人认为他的想法激进，流行乐迷则怀疑这种融合。\n**② 空格要求**：空格是形容词，修饰 difficulty；冒号后具体解释困难——来自传统音乐人和流行乐迷两方面的质疑，说明困难很大；下一句开头的 But（但是李明根据反馈调整作品）也说明他是在很大的困难面前坚持下来的。\n**③ 逐项辨析**：A. slight 轻微的、C. little 几乎没有的、D. no 没有的——都与冒号后“两方面都不认可”的事实矛盾（注意 little difficulty 表示“几乎没有困难”）；B. great 巨大的——与冒号后的解释一致。只有 B 符合。\n**④ 代入验证**：At first, great difficulty came: traditional musicians thought his ideas radical, and pop fans doubted the blend.（起初，巨大的困难来了：传统音乐人认为他的想法激进，流行乐迷则对这种融合心存怀疑。）\n**结论**：官方答案：B。",
           "knowledgePoint": "形容词辨析 · great difficulty（冒号后解释）",
           "handout": {
             "core": "冒号后是对空格的具体解释：两方面都质疑 → 困难很大。",
@@ -4301,7 +4301,7 @@ window.JINAN_PAPERS.push({
               "blend n. 融合"
             ]
           },
-          "stemZh": "第 56 空：起初，______困难来了：传统音乐人认为他的想法太激进，流行乐迷则对这种融合心存怀疑。",
+          "stemZh": "第 56 空：起初，______困难来了：传统音乐人认为他的想法激进，流行乐迷则对这种融合心存怀疑。",
           "optionsZh": {
             "A": "轻微的；细小的",
             "B": "巨大的；很大的",
@@ -4680,7 +4680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Li Ming, a 16-year-old Jiangxi teen, devotes himself to this with great [[51|passion]].",
-          "zh": "16 岁的江西少年李明满怀热情地投身于这项事业。",
+          "zh": "16 岁的江西少年李明怀着极大的热情投身于这项事业。",
           "words": [
             {
               "w": "devote oneself to",
@@ -4838,7 +4838,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He spent weekends mastering music production, studying their [[55|features]] to balance them.",
-          "zh": "他利用周末钻研音乐制作，研究两种音乐各自的特点，以便在二者之间取得平衡。",
+          "zh": "他利用周末努力掌握音乐制作，研究两种音乐各自的特点，以便在二者之间取得平衡。",
           "words": [
             {
               "w": "master",
@@ -4877,7 +4877,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At first, [[56|great]] difficulty came: traditional musicians thought his ideas radical (激进的), and pop fans doubted the blend.",
-          "zh": "起初，巨大的困难来了：传统音乐人认为他的想法太激进，流行乐迷则对这种融合心存怀疑。",
+          "zh": "起初，巨大的困难来了：传统音乐人认为他的想法激进，流行乐迷则对这种融合心存怀疑。",
           "words": [
             {
               "w": "difficulty",
@@ -5297,7 +5297,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "an"
-          ]
+          ],
+          "stemZh": "第 66 空：大多数人以为徐福只是______普通的厨师。"
         },
         {
           "num": 67,
@@ -5318,7 +5319,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "organized",
             "organised"
-          ]
+          ],
+          "stemZh": "第 67 空：然而，他细心又______ (organize)。"
         },
         {
           "num": 68,
@@ -5337,7 +5339,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "was directed"
-          ]
+          ],
+          "stemZh": "第 68 空：这部电影由文牧野______ (direct)。"
         },
         {
           "num": 69,
@@ -5357,7 +5360,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to pay"
-          ]
+          ],
+          "stemZh": "第 69 空：______ (pay) 家里沉重的债务，徐福去了一个饱受战乱的地区。"
         },
         {
           "num": 70,
@@ -5377,7 +5381,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "breaks"
-          ]
+          ],
+          "stemZh": "第 70 空：战争______ (break) 后，他渐渐把精力转向帮助当地的贫困儿童。"
         },
         {
           "num": 71,
@@ -5397,7 +5402,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "with"
-          ]
+          ],
+          "stemZh": "第 71 空：在影片中，龙餐馆成了无家可归者的安全之所，为他们提供______食物和基本的尊重。"
         },
         {
           "num": 72,
@@ -5417,7 +5423,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "strongly"
-          ]
+          ],
+          "stemZh": "第 72 空：这部电影______ (strong) 展现了普通人的力量……"
         },
         {
           "num": 73,
@@ -5436,14 +5443,15 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "heroes"
-          ]
+          ],
+          "stemZh": "第 73 空：……普通人的力量，而非伟大______ (hero) 的力量。"
         },
         {
           "num": 74,
           "score": 1.5,
           "stem": "第 74 空：This movie is ______ (much) than just fun.",
           "answer": "more",
-          "analysis": "**① 句子结构**：主干是 This movie is ___ than just fun，空格作表语的一部分，后面有 than。\n**② 判断形式**：than 是比较级的标志词，much 的比较级是不规则变化 more（much → more → most）；more than 意为“不仅仅是；超过”。\n**③ 得出答案**：much → more（不规则比较级）。\n**④ 代入验证**：This movie is more than just fun.（这部电影不只是好看有趣而已。）\n**结论**：官方答案：more。",
+          "analysis": "**① 句子结构**：主干是 This movie is ___ than just fun，空格作表语的一部分，后面有 than。\n**② 判断形式**：than 是比较级的标志词，much 的比较级是不规则变化 more（much → more → most）；more than 意为“不仅仅是；超过”。\n**③ 得出答案**：much → more（不规则比较级）。\n**④ 代入验证**：This movie is more than just fun.（这部电影不只是有趣而已。）\n**结论**：官方答案：more。",
           "knowledgePoint": "阅读填空 · 比较级（more than 不仅仅）",
           "handout": {
             "core": "看到 than 就用比较级；more than 不仅仅。",
@@ -5455,14 +5463,15 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "more"
-          ]
+          ],
+          "stemZh": "第 74 空：这部电影______ (much) 只是有趣而已。"
         },
         {
           "num": 75,
           "score": 1.5,
           "stem": "第 75 空：It shows real-world human-related problems and ______ (win) high praise around the world so far.",
           "answer": "has won",
-          "analysis": "**① 句子结构**：主语 It（这部电影）后有两个由 and 连接的谓语：shows real-world human-related problems 和 ___ high praise，空格作第二个谓语。\n**② 判断形式**：时态：句末时间状语 so far（到目前为止）是现在完成时的标志，用 have / has + 过去分词；主谓一致：主语 It 是第三人称单数，用 has；win 的过去分词是 won（win - won - won）。\n**③ 得出答案**：win → has won（现在完成时，第三人称单数）。\n**④ 代入验证**：It shows real-world human-related problems and has won high praise around the world so far.（它展现了现实世界中与人息息相关的问题，到目前为止已在世界各地赢得了高度赞誉。）\n**结论**：官方答案：has won。",
+          "analysis": "**① 句子结构**：主语 It（这部电影）后有两个由 and 连接的谓语：shows real-world human-related problems 和 ___ high praise，空格作第二个谓语。\n**② 判断形式**：时态：句末时间状语 so far（到目前为止）是现在完成时的标志，用 have / has + 过去分词；主谓一致：主语 It 是第三人称单数，用 has；win 的过去分词是 won（win - won - won）。\n**③ 得出答案**：win → has won（现在完成时，第三人称单数）。\n**④ 代入验证**：It shows real-world human-related problems and has won high praise around the world so far.（它展现了现实世界中与人相关的问题，到目前为止已在世界各地赢得了高度赞誉。）\n**结论**：官方答案：has won。",
           "knowledgePoint": "阅读填空 · 现在完成时（so far → has won）",
           "handout": {
             "core": "so far / since / already / yet 等是现在完成时的标志词。",
@@ -5475,7 +5484,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "has won"
-          ]
+          ],
+          "stemZh": "第 75 空：它展现了现实世界中与人相关的问题，到目前为止在世界各地______ (win) 高度赞誉。"
         }
       ],
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
@@ -5661,7 +5671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It tells the story of Xu Fu, a cook played by Shen Teng coming from Northeast China.",
-          "zh": "影片讲述了徐福的故事——一位由沈腾饰演、来自中国东北的厨师。",
+          "zh": "影片讲述了徐福的故事，他是一位来自中国东北的厨师，由沈腾饰演。",
           "words": [
             {
               "w": "play",
@@ -5916,7 +5926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "This movie is [[74|more]] than just fun.",
-          "zh": "这部电影不只是好看有趣而已。",
+          "zh": "这部电影不只是有趣而已。",
           "words": [
             {
               "w": "more than",
@@ -5964,7 +5974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It shows real-world human-related problems and [[75|has won]] high praise around the world so far.",
-          "zh": "它展现了现实世界中与人息息相关的问题，到目前为止已在世界各地赢得了高度赞誉。",
+          "zh": "它展现了现实世界中与人相关的问题，到目前为止已在世界各地赢得了高度赞誉。",
           "words": [
             {
               "w": "real-world",
@@ -6029,7 +6039,8 @@ window.JINAN_PAPERS.push({
             "Did you use to have coffee every morning?",
             "Did you use to drink a cup of coffee in the morning?",
             "Did you use to drink coffee?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：是的，我过去常常这样。但现在我习惯早上喝茶了。"
         },
         {
           "num": 77,
@@ -6062,7 +6073,8 @@ window.JINAN_PAPERS.push({
             "It is teaching others.",
             "It's by teaching others.",
             "It is by teaching others."
-          ]
+          ],
+          "stemZh": "A：他最喜欢的学习方式是什么？\nB：______。"
         },
         {
           "num": 78,
@@ -6092,7 +6104,8 @@ window.JINAN_PAPERS.push({
             "We should look the new words up in a dictionary.",
             "I should use a dictionary to look them up.",
             "We should use a dictionary to look them up."
-          ]
+          ],
+          "stemZh": "A：阅读时遇到生词，你应该怎么做？\nB：______。"
         },
         {
           "num": 79,
@@ -6120,7 +6133,8 @@ window.JINAN_PAPERS.push({
             "In what year was the camera invented?",
             "What year was the camera invented?",
             "When did people invent the camera?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：在 1826 年。"
         },
         {
           "num": 80,
@@ -6146,7 +6160,8 @@ window.JINAN_PAPERS.push({
             "Is the machine used to make noodles?",
             "Is it used to make noodles?",
             "Is this machine used to make noodles?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：是的。我经常用它来做一些当早餐。"
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分",

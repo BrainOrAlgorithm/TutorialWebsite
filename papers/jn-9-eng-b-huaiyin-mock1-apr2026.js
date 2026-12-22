@@ -1075,7 +1075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Come and buy your favorite bottles for your children!",
-          "zh": "快来为您的孩子选购您中意的水杯吧！",
+          "zh": "快来为您的孩子选购您最喜欢的水杯吧！",
           "words": [
             {
               "w": "favorite",
@@ -1252,7 +1252,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了避免火灾。",
             "B": "为了省钱。",
-            "C": "为了保持它干净。",
+            "C": "为了让它保持干净。",
             "D": "为了身体健康。"
           }
         },
@@ -1280,7 +1280,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 读者对象",
-          "analysis": "**① 读题**：推理判断题（文章写给谁看）。要看作者用 you / your 称呼的是谁，再结合文末的号召句判断。\n**② 定位**：首段：“Our Eco-Friendly Student Water Bottle is perfect for kids! It is designed for middle school students ... They can use it for drinking water ...”（我们的环保学生水杯非常适合孩子们使用！它是专为中学生设计的……他们可以用它来装饮用水……）文末：“Come and buy your favorite bottles for your children!”（快来为您的孩子选购您中意的水杯吧！）\n**③ 推理**：推理链：文中用第三人称 kids / middle school students / They 来指水杯的使用者（学生）+ 文末直接对读者说“为你的孩子（your children）买水杯” → 读者 you 是孩子的家长 → 选项 B Parents。也就是说，学生是水杯的使用者，家长才是这篇产品广告的读者。\n**④ 排除**：D 项 Students、A 项 Teenagers——学生（青少年）是产品的使用者，文中用 They 来指他们，而不是用 you 直接对他们说话，而且他们也不会“为自己的孩子”买水杯；C 项 Scientists（科学家）——文中虽提到 passed safety tests（通过了安全检测），但这只是产品卖点，与科学家无关。\n**结论**：这篇产品介绍是写给家长看的。官方答案：B。",
+          "analysis": "**① 读题**：推理判断题（文章写给谁看）。要看作者用 you / your 称呼的是谁，再结合文末的号召句判断。\n**② 定位**：首段：“Our Eco-Friendly Student Water Bottle is perfect for kids! It is designed for middle school students ... They can use it for drinking water ...”（我们的环保学生水杯非常适合孩子们使用！它是专为中学生设计的……他们可以用它来装饮用水……）文末：“Come and buy your favorite bottles for your children!”（快来为您的孩子选购您最喜欢的水杯吧！）\n**③ 推理**：推理链：文中用第三人称 kids / middle school students / They 来指水杯的使用者（学生）+ 文末直接对读者说“为你的孩子（your children）买水杯” → 读者 you 是孩子的家长 → 选项 B Parents。也就是说，学生是水杯的使用者，家长才是这篇产品广告的读者。\n**④ 排除**：D 项 Students、A 项 Teenagers——学生（青少年）是产品的使用者，文中用 They 来指他们，而不是用 you 直接对他们说话，而且他们也不会“为自己的孩子”买水杯；C 项 Scientists（科学家）——文中虽提到 passed safety tests（通过了安全检测），但这只是产品卖点，与科学家无关。\n**结论**：这篇产品介绍是写给家长看的。官方答案：B。",
           "handout": {
             "core": "读者对象题看“you 是谁”：for your children → 读者是家长。",
             "trap": "使用者（学生）≠ 读者（家长），不要因为文中多次提到 students 就选 D。",
@@ -1680,7 +1680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As the week went on, I grew sincerely interested in learning something about them.",
-          "zh": "随着这一周慢慢过去，我开始真心地想去了解他们。",
+          "zh": "随着这一周一天天过去，我变得真心感兴趣，想去了解他们的一些事。",
           "words": [
             {
               "w": "go on",
@@ -1743,7 +1743,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer.",
-          "zh": "事实上，Mauro 一直在努力学习英语；Juliette 戴帽子是出于健康原因；Rachel 梦想成为一名时装设计师。",
+          "zh": "事实上，Mauro 当时正在努力学习英语；Juliette 戴帽子是出于健康原因；Rachel 梦想成为一名时装设计师。",
           "words": [
             {
               "w": "in fact",
@@ -1892,7 +1892,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 任务内容（冒号后的解释）",
-          "analysis": "**① 读题**：细节理解题。题干问 Mrs. Bartlett 想让全班做什么 → 找她“宣布（announced）”任务的句子，在第 1 段。\n**② 定位**：第 1 段第 1 句：“In my ninth-grade world history class, Mrs. Bartlett announced a group project: creating a newspaper about the culture we were studying.”（在九年级的世界历史课上，Bartlett 老师宣布了一项小组任务：围绕我们正在学习的那种文化制作一份报纸。）\n**③ 推理**：冒号后面是对 a group project 的具体解释：原文 creating a newspaper（制作一份报纸）= 选项 C Make a newspaper（create 与 make 同义替换）。\n**④ 排除**：A 项 Create a project——project 只是“任务”的统称，冒号后面才是具体要做的事，“创建一个项目”没有说出任务内容，表述不准确；B 项 Learn about teamwork（学习团队合作）——文中没有说老师的要求是学习团队合作，无中生有；D 项 Write down friends' names（写下朋友的名字）——这只是分组前的一个步骤，不是老师要求完成的任务本身，以偏概全。\n**结论**：老师要求全班分组制作一份报纸。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。题干问 Mrs. Bartlett 想让全班做什么 → 找她“宣布（announced）”任务的句子，在第 1 段。\n**② 定位**：第 1 段第 1 句：“In my ninth-grade world history class, Mrs. Bartlett announced a group project: creating a newspaper about the culture we were studying.”（在九年级的世界历史课上，Bartlett 老师宣布了一项小组任务：围绕我们正在学习的那种文化制作一份报纸。）\n**③ 推理**：冒号后面是对 a group project 的具体解释：原文 creating a newspaper（制作一份报纸）= 选项 C Make a newspaper（create 与 make 同义替换）。\n**④ 排除**：A 项 Create a project——project 只是“任务”的统称，冒号后面才是具体要做的事，“创建一项任务”没有说出任务内容，表述不准确；B 项 Learn about teamwork（学习团队合作）——文中没有说老师的要求是学习团队合作，无中生有；D 项 Write down friends' names（写下朋友的名字）——这只是分组前的一个步骤，不是老师要求完成的任务本身，以偏概全。\n**结论**：老师要求全班分组制作一份报纸。官方答案：C。",
           "handout": {
             "core": "冒号后面是对前文的具体解释：a group project: creating a newspaper。",
             "trap": "A 项只重复了笼统的 project，D 项只是分组时的一个步骤。",
@@ -1904,7 +1904,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "Bartlett 老师想让全班同学做什么？",
           "optionsZh": {
-            "A": "创建一个项目。",
+            "A": "创建一项任务。",
             "B": "学习团队合作。",
             "C": "制作一份报纸。",
             "D": "写下朋友的名字。"
@@ -2019,7 +2019,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 文章寓意（谚语）",
-          "analysis": "**① 读题**：推理判断（寓意）题。题干问从文中能学到什么 → 对比 Karina 对组员“前后不同的认识”，再选出意思一致的谚语。\n**② 定位**：第 2 段对三人的印象：“the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange”（一个几乎从不说英语的男孩，一个上课总戴着帽子的女孩，还有一个大家都觉得很古怪的女孩）。第 4 段了解之后：“In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer. They weren't strangers at all—just people no one had cared to understand.”（事实上，Mauro 一直在努力学英语；Juliette 戴帽子是出于健康原因；Rachel 梦想成为一名时装设计师。他们根本不是什么陌生人——只是一些从来没有人愿意去了解的人罢了。）末段：“I was given a chance to see other people in a new light.”\n**③ 推理**：推理链：大家只凭表面印象（不说英语、戴帽子、古怪）给三人贴标签 + 真正了解后才发现他们各有原因和梦想 + 结尾感悟“用新的眼光看待别人” → 不能只凭外表评判一个人 = 选项 D Don't judge a book by its cover（不要以貌取人；直译“不要根据封面评判一本书”）。\n**④ 排除**：A 项 Practice makes perfect（熟能生巧）——文中没有反复练习的内容；B 项 A friend is easier to lose than to find（失友容易交友难）——文章不是讲失去朋友；C 项 Many hands make light work（人多好办事）——虽然文中有小组合作，但文章的重点不是“人多力量大”，而是改变对他人的看法，偏离主旨。\n**结论**：本文告诉我们不要以貌取人。官方答案：D。",
+          "analysis": "**① 读题**：推理判断（寓意）题。题干问从文中能学到什么 → 对比 Karina 对组员“前后不同的认识”，再选出意思一致的谚语。\n**② 定位**：第 2 段对三人的印象：“the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange”（一个几乎从不说英语的男孩，一个上课总戴着帽子的女孩，还有一个大家都觉得很古怪的女孩）。第 4 段了解之后：“In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer. They weren't strangers at all—just people no one had cared to understand.”（事实上，Mauro 当时正在努力学英语；Juliette 戴帽子是出于健康原因；Rachel 梦想成为一名时装设计师。他们根本不是什么陌生人——只是一些从来没有人愿意去了解的人罢了。）末段：“I was given a chance to see other people in a new light.”\n**③ 推理**：推理链：大家只凭表面印象（不说英语、戴帽子、古怪）给三人贴标签 + 真正了解后才发现他们各有原因和梦想 + 结尾感悟“用新的眼光看待别人” → 不能只凭外表评判一个人 = 选项 D Don't judge a book by its cover（不要以貌取人；直译“不要根据封面评判一本书”）。\n**④ 排除**：A 项 Practice makes perfect（熟能生巧）——文中没有反复练习的内容；B 项 A friend is easier to lose than to find（失友容易交友难）——文章不是讲失去朋友；C 项 Many hands make light work（人多好办事）——虽然文中有小组合作，但文章的重点不是“人多力量大”，而是改变对他人的看法，偏离主旨。\n**结论**：本文告诉我们不要以貌取人。官方答案：D。",
           "handout": {
             "core": "寓意题对比“前后认识”：表面印象 → 真实情况 → Don't judge a book by its cover。",
             "trap": "C 项与“小组任务”字面相关，但没有抓住“改变对他人看法”的主题。",
@@ -2469,7 +2469,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
-          "zh": "北京师范大学的 Xiao Fang 教授赞同 Gulayier 对非遗列车这一新用途的看法。",
+          "zh": "北京师范大学的 Xiao Fang 教授赞同 Gulayier 对非遗列车新用途的看法。",
           "words": [
             {
               "w": "professor",
@@ -2569,7 +2569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "However, the ICH train journeys still have challenges, including the small space on trains and passengers getting on and off at each station.",
-          "zh": "然而，非遗列车之旅仍面临一些挑战，包括车厢空间狭小，以及乘客每到一站都要上下车。",
+          "zh": "然而，非遗列车之旅仍面临一些挑战，包括车厢空间狭小，以及每到一站都有乘客上下车。",
           "words": [
             {
               "w": "journey",
@@ -2824,7 +2824,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "篇章结构 · 段落大意",
-          "analysis": "**① 读题**：段落大意题。题干问第 5 段讲了什么 → 读第 5 段，理清各句之间的逻辑关系，尤其注意逻辑词。\n**② 定位**：第 5 段：“However, the ICH train journeys still have challenges, including the small space on trains and passengers getting on and off at each station. So some ways are coming up: cultural corners show traditional arts, and QR codes(二维码) connect to more online information.”（然而，非遗列车之旅仍面临一些挑战，包括车厢空间狭小，以及乘客每到一站都要上下车。于是一些办法应运而生：文化角展示传统艺术，二维码则链接到更多的线上信息。）\n**③ 推理**：第 1 句 challenges（挑战：空间小、乘客频繁上下车）= Problems（问题）；第 2 句 So some ways are coming up（于是出现了一些办法：文化角、二维码）= Solutions（解决办法）；第 3 句说明这些办法的效果。全段是“问题 + 解决办法” = 选项 C Problems and solutions。\n**④ 排除**：A 项 Reasons and results（原因和结果）——本段没有分析原因；B 项 Future and dreams（未来和梦想）——本段讲的是当前的困难和应对办法；D 项 Advantages and influence（优点和影响）——优点在第 4 段（another advantage），第 5 段以 However 开头，恰恰转向了不足，与原文相反。\n**结论**：第 5 段讲非遗列车面临的问题及解决办法。官方答案：C。",
+          "analysis": "**① 读题**：段落大意题。题干问第 5 段讲了什么 → 读第 5 段，理清各句之间的逻辑关系，尤其注意逻辑词。\n**② 定位**：第 5 段：“However, the ICH train journeys still have challenges, including the small space on trains and passengers getting on and off at each station. So some ways are coming up: cultural corners show traditional arts, and QR codes(二维码) connect to more online information.”（然而，非遗列车之旅仍面临一些挑战，包括车厢空间狭小，以及每到一站都有乘客上下车。于是一些办法应运而生：文化角展示传统艺术，二维码则链接到更多的线上信息。）\n**③ 推理**：第 1 句 challenges（挑战：空间小、乘客频繁上下车）= Problems（问题）；第 2 句 So some ways are coming up（于是出现了一些办法：文化角、二维码）= Solutions（解决办法）；第 3 句说明这些办法的效果。全段是“问题 + 解决办法” = 选项 C Problems and solutions。\n**④ 排除**：A 项 Reasons and results（原因和结果）——本段没有分析原因；B 项 Future and dreams（未来和梦想）——本段讲的是当前的困难和应对办法；D 项 Advantages and influence（优点和影响）——优点在第 4 段（another advantage），第 5 段以 However 开头，恰恰转向了不足，与原文相反。\n**结论**：第 5 段讲非遗列车面临的问题及解决办法。官方答案：C。",
           "handout": {
             "core": "challenges = problems；some ways are coming up = solutions。",
             "trap": "D 项“优点”是第 4 段的内容，第 5 段以 However 转折，转向困难。",
@@ -2839,7 +2839,7 @@ window.JINAN_PAPERS.push({
             "A": "原因和结果。",
             "B": "未来和梦想。",
             "C": "问题和解决办法。",
-            "D": "优势和影响。"
+            "D": "好处和影响。"
           }
         },
         {
@@ -3126,7 +3126,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The new map, named the Migratory Connectivity in the Ocean (MiCO), collects data(数据) and makes it easier for scientists to see where sea animals may follow these ways.",
-          "zh": "这幅新地图名为“海洋迁徙连通性”（MiCO），它收集数据，让科学家更容易看清海洋动物可能沿着这些通道去往哪里。",
+          "zh": "这幅新地图名为“海洋迁徙连通性”（MiCO），它收集数据，让科学家更容易看清海洋动物可能在哪些地方沿着这些通道前行。",
           "words": [
             {
               "w": "name",
@@ -3606,7 +3606,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 概念（MiCO 是什么）",
-          "analysis": "**① 读题**：细节理解题。题干问 MiCO 是什么 → 找介绍 MiCO 的第 2、3 段，注意名词前后的修饰成分。\n**② 定位**：第 2 段：“To find out the routes that sea animals often take, some scientists ... have now created a special map that shows the ways connecting ocean habitats(栖息地).”（为了弄清海洋动物常走的路线，……科学家绘制出了一幅特殊的地图，展示了连接各个海洋栖息地的通道。）第 3 段：“The new map, named the Migratory Connectivity in the Ocean (MiCO), ... makes it easier for scientists to see where sea animals may follow these ways.”（这幅新地图名为 MiCO……让科学家更容易看清海洋动物可能沿着这些通道去往哪里。）\n**③ 推理**：The new map, named ... (MiCO) → MiCO 是一幅地图；绘制它是为了 find out the routes（找出迁徙路线），它展示的是 the ways connecting ocean habitats（连接栖息地的通道，也就是迁徙路线）→ 选项 A A map of migration routes（一幅迁徙路线图）。\n**④ 排除**：C 项 A map of sea animals' habitats（海洋动物栖息地地图）——原文是 the ways connecting habitats，地图展示的是“连接栖息地的路线”，不是栖息地本身，偷换概念；B 项 A report about climate changes——关于气候变化的是第 5 段提到的联合国报告（a UN report），不是 MiCO，张冠李戴；D 项 A data about finding sea animals——MiCO 记录的是动物的迁徙路线，并不是用来“寻找海洋动物”的，而且 data 是不可数名词，本身也不能说 a data。\n**结论**：MiCO 是一幅海洋动物迁徙路线图。官方答案：A。",
+          "analysis": "**① 读题**：细节理解题。题干问 MiCO 是什么 → 找介绍 MiCO 的第 2、3 段，注意名词前后的修饰成分。\n**② 定位**：第 2 段：“To find out the routes that sea animals often take, some scientists ... have now created a special map that shows the ways connecting ocean habitats(栖息地).”（为了弄清海洋动物常走的路线，……科学家绘制出了一幅特殊的地图，展示了连接各个海洋栖息地的通道。）第 3 段：“The new map, named the Migratory Connectivity in the Ocean (MiCO), ... makes it easier for scientists to see where sea animals may follow these ways.”（这幅新地图名为 MiCO……让科学家更容易看清海洋动物可能在哪些地方沿着这些通道前行。）\n**③ 推理**：The new map, named ... (MiCO) → MiCO 是一幅地图；绘制它是为了 find out the routes（找出迁徙路线），它展示的是 the ways connecting ocean habitats（连接栖息地的通道，也就是迁徙路线）→ 选项 A A map of migration routes（一幅迁徙路线图）。\n**④ 排除**：C 项 A map of sea animals' habitats（海洋动物栖息地地图）——原文是 the ways connecting habitats，地图展示的是“连接栖息地的路线”，不是栖息地本身，偷换概念；B 项 A report about climate changes——关于气候变化的是第 5 段提到的联合国报告（a UN report），不是 MiCO，张冠李戴；D 项 A data about finding sea animals——MiCO 记录的是动物的迁徙路线，并不是用来“寻找海洋动物”的，而且 data 是不可数名词，本身也不能说 a data。\n**结论**：MiCO 是一幅海洋动物迁徙路线图。官方答案：A。",
           "handout": {
             "core": "the ways connecting ocean habitats = migration routes。",
             "trap": "C 项只抓住 habitats 一词，忽略了 connecting（连接），把“路线图”偷换成“栖息地图”。",
@@ -4478,7 +4478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|So when it comes to getting the most out of exercise, what you choose really matters.]]",
-          "zh": "所以，说到要让锻炼发挥最大的效果，你选择什么样的运动真的很重要。",
+          "zh": "所以，说到要让锻炼发挥最大的效果，你选择什么真的很重要。",
           "words": [
             {
               "w": "when it comes to",
@@ -4651,7 +4651,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾句（总结 + 首尾呼应）",
-          "analysis": "**① 空格位置**：第 5 段段尾，是对本段“应该怎样锻炼”的总结。\n**② 线索**：本段：“So how should we exercise? The answer is to take part in real sports, rather than only light activities. Sports with proper strength(力量) can bring all the benefits mentioned above. They also help us feel more confident and improve our self-respect.”（那么，我们应该怎样锻炼呢？答案是参加真正的体育运动，而不只是做些轻松的活动……）→ 本段的核心是“选择真正的运动，而不是轻松的活动”，即运动方式的选择很重要；末段 choose the way that fits you best 也与“选择”呼应。\n**③ 代入验证**：F 项“So when it comes to getting the most out of exercise, what you choose really matters.”（所以，说到要让锻炼发挥最大的效果，你选择什么样的运动真的很重要。）So 表总结；what you choose（你的选择）呼应本段的 real sports rather than only light activities；getting the most out of exercise（让锻炼发挥最大效果）呼应 can bring all the benefits。作为段尾总结句非常贴切。\n**④ 排除**：C 项“What matters most is how long you can keep exercising.”（最重要的是能坚持锻炼多久）——本段讨论的是“做什么运动”（运动的种类和强度），而不是“锻炼多长时间”，与本段内容不符，是最具迷惑性的干扰项；B 项（和朋友一起锻炼更好）——文中没有提到朋友，无中生有。\n**结论**：第 45 空填 F，总结“选择什么运动很重要”。官方答案：F。",
+          "analysis": "**① 空格位置**：第 5 段段尾，是对本段“应该怎样锻炼”的总结。\n**② 线索**：本段：“So how should we exercise? The answer is to take part in real sports, rather than only light activities. Sports with proper strength(力量) can bring all the benefits mentioned above. They also help us feel more confident and improve our self-respect.”（那么，我们应该怎样锻炼呢？答案是参加真正的体育运动，而不只是做些轻松的活动……）→ 本段的核心是“选择真正的运动，而不是轻松的活动”，即运动方式的选择很重要；末段 choose the way that fits you best 也与“选择”呼应。\n**③ 代入验证**：F 项“So when it comes to getting the most out of exercise, what you choose really matters.”（所以，说到要让锻炼发挥最大的效果，你选择什么真的很重要。）So 表总结；what you choose（你的选择）呼应本段的 real sports rather than only light activities；getting the most out of exercise（让锻炼发挥最大效果）呼应 can bring all the benefits。作为段尾总结句非常贴切。\n**④ 排除**：C 项“What matters most is how long you can keep exercising.”（最重要的是能坚持锻炼多久）——本段讨论的是“做什么运动”（运动的种类和强度），而不是“锻炼多长时间”，与本段内容不符，是最具迷惑性的干扰项；B 项（和朋友一起锻炼更好）——文中没有提到朋友，无中生有。\n**结论**：第 45 空填 F，总结“选择什么运动很重要”。官方答案：F。",
           "handout": {
             "core": "段尾句总结本段：real sports rather than light activities → what you choose really matters。",
             "trap": "C 项与 F 项都含 matters，但 C 讲时长（how long），本段讲的是选择（what）。",
@@ -5221,7 +5221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A young [[51|couple]] ahead of me talked non-stop between themselves.",
-          "zh": "走在我前面的一对年轻夫妇两人之间说个不停。",
+          "zh": "走在我前面的一对年轻夫妇彼此之间说个不停。",
           "words": [
             {
               "w": "couple",
@@ -5243,7 +5243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The wife was doing all the talk, [[52|but]] the husband kept silent all the time.",
-          "zh": "一直是妻子在说话，而丈夫却始终保持沉默。",
+          "zh": "全是妻子在说话，而丈夫却始终保持沉默。",
           "words": [
             {
               "w": "wife",
@@ -5432,7 +5432,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"Most of us would [[57|give up]] if we were blind at such a young age.",
-          "zh": "“如果我们在这么年轻的时候就失明了，大多数人都会放弃。",
+          "zh": "“如果我们在这么年轻的时候就失明了，我们大多数人都会放弃。",
           "words": [
             {
               "w": "give up",
@@ -5466,7 +5466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But he made a promise that his life wouldn't [[58|change]].",
-          "zh": "可他许下承诺：自己的生活不会因此改变。",
+          "zh": "可他许下承诺：自己的生活不会改变。",
           "words": [
             {
               "w": "make a promise",
@@ -5825,7 +5825,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · couple（夫妻）",
-          "analysis": "**① 语境**：作者在美术馆里，走在她前面的人一直在说话；下一句随即提到 The wife（妻子）和 the husband（丈夫）。\n**② 空格要求**：空格是名词，受 A young 修饰；后面的 talked non-stop between themselves（两人之间说个不停）和下一句的 The wife ... the husband ... 说明这是“一对夫妻”；后文 this couple walk away hand in hand 也原词复现。\n**③ 逐项辨析**：A. lady 女士——只是一个人，不能 between themselves，也与后文的 husband 矛盾；B. man 男人——同样只是一个人；C. couple 夫妻；一对——与后文的 wife、husband 对应，并在倒数第二段复现 this couple；D. group 群；组——指一群人，而后文只有夫妻两人。只有 C 符合。\n**④ 代入验证**：A young couple ahead of me talked non-stop between themselves.（走在我前面的一对年轻夫妇两人之间说个不停。）\n**结论**：填 couple，与后文的 wife、husband 和 this couple 呼应。官方答案：C。",
+          "analysis": "**① 语境**：作者在美术馆里，走在她前面的人一直在说话；下一句随即提到 The wife（妻子）和 the husband（丈夫）。\n**② 空格要求**：空格是名词，受 A young 修饰；后面的 talked non-stop between themselves（彼此之间说个不停）和下一句的 The wife ... the husband ... 说明这是“一对夫妻”；后文 this couple walk away hand in hand 也原词复现。\n**③ 逐项辨析**：A. lady 女士——只是一个人，不能 between themselves，也与后文的 husband 矛盾；B. man 男人——同样只是一个人；C. couple 夫妻；一对——与后文的 wife、husband 对应，并在倒数第二段复现 this couple；D. group 群；组——指一群人，而后文只有夫妻两人。只有 C 符合。\n**④ 代入验证**：A young couple ahead of me talked non-stop between themselves.（走在我前面的一对年轻夫妇彼此之间说个不停。）\n**结论**：填 couple，与后文的 wife、husband 和 this couple 呼应。官方答案：C。",
           "handout": {
             "core": "后文 The wife ... the husband ... + this couple 原词复现 → couple。",
             "trap": "between themselves 至少要两个人，lady 和 man 都只是一个人。",
@@ -5867,7 +5867,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "连词辨析 · 转折对比（but）",
-          "analysis": "**① 语境**：这对夫妇中，妻子一直在说话，丈夫则始终一言不发。\n**② 空格要求**：空格连接两个分句：The wife was doing all the talk（话全是妻子在说）和 the husband kept silent all the time（丈夫始终沉默）。两句意思相对（说个不停 ↔ 一言不发），是转折 / 对比关系。\n**③ 逐项辨析**：A. so 所以——表结果，“妻子说话，所以丈夫沉默”因果不成立；B. but 但是；而——表转折对比，与“说 ↔ 不说”相符；C. for 因为——表原因，逻辑不通；D. because 因为——同样表原因，“妻子说话是因为丈夫沉默”不合语境。只有 B 符合。\n**④ 代入验证**：The wife was doing all the talk, but the husband kept silent all the time.（一直是妻子在说话，而丈夫却始终保持沉默。）\n**结论**：前后对比，用 but。官方答案：B。",
+          "analysis": "**① 语境**：这对夫妇中，妻子一直在说话，丈夫则始终一言不发。\n**② 空格要求**：空格连接两个分句：The wife was doing all the talk（全是妻子在说话）和 the husband kept silent all the time（丈夫始终沉默）。两句意思相对（说个不停 ↔ 一言不发），是转折 / 对比关系。\n**③ 逐项辨析**：A. so 所以——表结果，“妻子说话，所以丈夫沉默”因果不成立；B. but 但是；而——表转折对比，与“说 ↔ 不说”相符；C. for 因为——表原因，逻辑不通；D. because 因为——同样表原因，“妻子说话是因为丈夫沉默”不合语境。只有 B 符合。\n**④ 代入验证**：The wife was doing all the talk, but the husband kept silent all the time.（全是妻子在说话，而丈夫却始终保持沉默。）\n**结论**：前后对比，用 but。官方答案：B。",
           "handout": {
             "core": "doing all the talk ↔ kept silent，前后相反 → but。",
             "trap": "so / for / because 都表因果，本句是对比关系。",
@@ -5877,7 +5877,7 @@ window.JINAN_PAPERS.push({
               "silent adj. 沉默的"
             ]
           },
-          "stemZh": "第 52 空：一直是妻子在说话，______丈夫始终保持沉默。",
+          "stemZh": "第 52 空：全是妻子在说话，______丈夫始终保持沉默。",
           "optionsZh": {
             "A": "所以",
             "B": "但是；而",
@@ -6005,7 +6005,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 55 空：每次听到她在跟丈夫说话，我都______走开。",
           "optionsZh": {
-            "A": "迅速地；快地",
+            "A": "迅速地；很快地",
             "B": "慢慢地",
             "C": "高兴地",
             "D": "小心地；仔细地"
@@ -6077,7 +6077,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词短语辨析 · give up",
-          "analysis": "**① 语境**：店员说那个男人很勇敢，接着用“大多数人会怎样”来作对比：如果我们这么年轻就失明了，大多数人会……；但他许诺自己的生活不会改变。\n**② 空格要求**：空格是动词短语，与下一句 But he made a promise that his life wouldn't change 构成转折对比：大多数人会“放弃”，而他没有放弃——这正好解释了店员为什么说 He's a brave man（他是个勇敢的人）。\n**③ 逐项辨析**：A. fall down 摔倒——只是字面动作，与“失明后的人生态度”无关；B. give up 放弃——与 brave 和后文的 But 转折形成对比；C. lose weight 减肥——与语境无关；D. give away 赠送；泄露——与语境无关。只有 B 符合。\n**④ 代入验证**：\"Most of us would give up if we were blind at such a young age.\"（“如果我们在这么年轻的时候就失明了，大多数人都会放弃。”）\n**结论**：大多数人会放弃，他却没有，体现了他的勇敢。官方答案：B。",
+          "analysis": "**① 语境**：店员说那个男人很勇敢，接着用“大多数人会怎样”来作对比：如果我们这么年轻就失明了，大多数人会……；但他许诺自己的生活不会改变。\n**② 空格要求**：空格是动词短语，与下一句 But he made a promise that his life wouldn't change 构成转折对比：大多数人会“放弃”，而他没有放弃——这正好解释了店员为什么说 He's a brave man（他是个勇敢的人）。\n**③ 逐项辨析**：A. fall down 摔倒——只是字面动作，与“失明后的人生态度”无关；B. give up 放弃——与 brave 和后文的 But 转折形成对比；C. lose weight 减肥——与语境无关；D. give away 赠送；泄露——与语境无关。只有 B 符合。\n**④ 代入验证**：\"Most of us would give up if we were blind at such a young age.\"（“如果我们在这么年轻的时候就失明了，我们大多数人都会放弃。”）\n**结论**：大多数人会放弃，他却没有，体现了他的勇敢。官方答案：B。",
           "handout": {
             "core": "brave + But 转折 → 大多数人会 give up。",
             "trap": "give up（放弃）与 give away（赠送）形近，注意区分。",
@@ -6119,7 +6119,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · 原词复现（change）",
-          "analysis": "**① 语境**：大多数人失明后会放弃，可这个男人许下承诺，他的生活不会……；接着说他和妻子还像以前一样（as before）来看画展。\n**② 空格要求**：空格是动词原形（wouldn't 之后），表示失明后生活“不会改变”。下一句 as before（像以前一样）说明生活照旧；倒数第二段 the courage of a husband who would not allow blindness to change his life 原词复现 change。\n**③ 逐项辨析**：A. change 改变——与 as before 及后文的 to change his life 呼应；B. start 开始——“生活不会开始”不合逻辑；C. end 结束——“生活不会结束”与下文 as before（一切照旧）衔接不上，也没有原文依据；D. happen 发生——life wouldn't happen 不合逻辑。只有 A 符合。\n**④ 代入验证**：But he made a promise that his life wouldn't change.（可他许下承诺：自己的生活不会因此改变。）\n**结论**：与后文 change his life 原词复现，填 change。官方答案：A。",
+          "analysis": "**① 语境**：大多数人失明后会放弃，可这个男人许下承诺，他的生活不会……；接着说他和妻子还像以前一样（as before）来看画展。\n**② 空格要求**：空格是动词原形（wouldn't 之后），表示失明后生活“不会改变”。下一句 as before（像以前一样）说明生活照旧；倒数第二段 the courage of a husband who would not allow blindness to change his life 原词复现 change。\n**③ 逐项辨析**：A. change 改变——与 as before 及后文的 to change his life 呼应；B. start 开始——“生活不会开始”不合逻辑；C. end 结束——“生活不会结束”与下文 as before（一切照旧）衔接不上，也没有原文依据；D. happen 发生——life wouldn't happen 不合逻辑。只有 A 符合。\n**④ 代入验证**：But he made a promise that his life wouldn't change.（可他许下承诺：自己的生活不会改变。）\n**结论**：与后文 change his life 原词复现，填 change。官方答案：A。",
           "handout": {
             "core": "后文 would not allow blindness to change his life 原词复现 → change。",
             "trap": "C 项 end 看似说得通，但与 as before（一切照旧）衔接不上，也没有原文依据。",
@@ -6174,7 +6174,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 59 空：所以，他和妻子还像以前一样，______有新的画展就会来看。",
           "optionsZh": {
             "A": "无论什么",
-            "B": "无论如何；然而",
+            "B": "无论多么；无论怎样；然而",
             "C": "无论何时；每当",
             "D": "无论谁"
           }
@@ -6496,7 +6496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Since I was a little boy, my mom has always told us that we must have family dinners at least once a week.",
-          "zh": "从我还是个小男孩起，妈妈就一直告诉我们，每周至少要吃一次家庭聚餐。",
+          "zh": "从我还是个小男孩起，妈妈就一直告诉我们，我们每周必须至少有一次家庭聚餐。",
           "words": [
             {
               "w": "since",
@@ -6685,7 +6685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At dinner, everyone listened to me quietly and patiently, then they tried to give me warm advice.",
-          "zh": "吃饭时，大家都安静而耐心地听我倾诉，然后努力给我一些暖心的建议。",
+          "zh": "吃饭时，大家都安静而耐心地听我说，然后努力给我一些暖心的建议。",
           "words": [
             {
               "w": "quietly",
@@ -6719,7 +6719,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My uncles shared their own embarrassing [[69|stories]], while my cousins patted my shoulder gently, encouraging me to keep trying.",
-          "zh": "叔叔们讲起了他们自己的尴尬经历，而表兄弟姐妹们则轻轻地拍着我的肩膀，鼓励我继续努力。",
+          "zh": "叔叔们分享了他们自己的尴尬经历，而堂（表）兄弟姐妹们则轻轻地拍着我的肩膀，鼓励我继续努力。",
           "words": [
             {
               "w": "embarrassing",
@@ -6911,7 +6911,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now I find it wonderful [[74|to gather]] as a family and talk about [[75|our]] days after a busy week.",
-          "zh": "现在我觉得，在忙碌了一周之后，一家人聚在一起聊聊各自的生活，真是太美好了。",
+          "zh": "现在我觉得，在忙碌了一周之后，一家人聚在一起聊聊我们的日常生活，真是太美好了。",
           "words": [
             {
               "w": "find it + adj. + to do sth",
@@ -6986,7 +6986,8 @@ window.JINAN_PAPERS.push({
               "cook v. 烹饪",
               "bring v. 带来（过去分词 brought）"
             ]
-          }
+          },
+          "stemZh": "第 66 空：所以每到星期天，一顿丰盛的饭菜______ (cook) 一整个上午，然后被送到奶奶家。"
         },
         {
           "id": "67",
@@ -7006,7 +7007,8 @@ window.JINAN_PAPERS.push({
               "on + 具体某一天 在某天",
               "change v. 改变"
             ]
-          }
+          },
+          "stemZh": "第 67 空：然而，______那个下雨的星期天，一切都改变了。"
         },
         {
           "id": "68",
@@ -7026,7 +7028,8 @@ window.JINAN_PAPERS.push({
               "upset adj. 沮丧的",
               "important adj. 重要的"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我在学校______重要的考试中没及格，这让我非常沮丧。"
         },
         {
           "id": "69",
@@ -7037,7 +7040,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 可数名词复数（y → ies）",
-          "analysis": "**① 句子结构**：My uncles shared their own embarrassing ___ (story), while my cousins patted my shoulder gently ... 前一分句主语是 My uncles，谓语是 shared，空格与 their own embarrassing 一起构成名词短语，作 shared 的宾语。\n**② 判断形式**：story 是可数名词；主语 My uncles 是复数（不止一位叔叔），their own（他们各自的）经历也不止一个 → 用复数。\n**③ 得出答案**：story → stories（以“辅音字母 + y”结尾的名词，变 y 为 i 再加 -es）。\n**④ 代入验证**：My uncles shared their own embarrassing stories, while my cousins patted my shoulder gently, encouraging me to keep trying.（叔叔们讲起了他们自己的尴尬经历，而表兄弟姐妹们则轻轻地拍着我的肩膀，鼓励我继续努力。）\n**结论**：官方答案：stories。",
+          "analysis": "**① 句子结构**：My uncles shared their own embarrassing ___ (story), while my cousins patted my shoulder gently ... 前一分句主语是 My uncles，谓语是 shared，空格与 their own embarrassing 一起构成名词短语，作 shared 的宾语。\n**② 判断形式**：story 是可数名词；主语 My uncles 是复数（不止一位叔叔），their own（他们各自的）经历也不止一个 → 用复数。\n**③ 得出答案**：story → stories（以“辅音字母 + y”结尾的名词，变 y 为 i 再加 -es）。\n**④ 代入验证**：My uncles shared their own embarrassing stories, while my cousins patted my shoulder gently, encouraging me to keep trying.（叔叔们分享了他们自己的尴尬经历，而堂（表）兄弟姐妹们则轻轻地拍着我的肩膀，鼓励我继续努力。）\n**结论**：官方答案：stories。",
           "handout": {
             "core": "辅音字母 + y 结尾的名词复数：变 y 为 i 加 es（story → stories）。",
             "trap": "不要写成 storys；判断复数的依据是 uncles 和 their。",
@@ -7046,7 +7049,8 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "story n. 故事；经历"
             ]
-          }
+          },
+          "stemZh": "第 69 空：叔叔们分享了他们自己的尴尬______ (story)，而堂（表）兄弟姐妹们则轻轻地拍着我的肩膀，鼓励我继续努力。"
         },
         {
           "id": "70",
@@ -7066,7 +7070,8 @@ window.JINAN_PAPERS.push({
               "silent adj. 无声的",
               "feel v. 感受到（felt）"
             ]
-          }
+          },
+          "stemZh": "第 70 空：那天晚上，坐在温暖的灯光下，我______ (feel) 家人深沉而无声的爱。"
         },
         {
           "id": "71",
@@ -7086,7 +7091,8 @@ window.JINAN_PAPERS.push({
               "deeply adv. 深入地；深深地",
               "not ... but ... 不是……而是……"
             ]
-          }
+          },
+          "stemZh": "第 71 空：家庭聚餐的意义不在于美味的食物或有趣的活动，而在于它是一个让我们彼此______ (deep) 交流的机会。"
         },
         {
           "id": "72",
@@ -7106,7 +7112,8 @@ window.JINAN_PAPERS.push({
               "bring sb closer 使某人更亲近",
               "brought（bring 的过去式、过去分词）"
             ]
-          }
+          },
+          "stemZh": "第 72 空：这个传统______ (bring) 我们变得更亲近了。"
         },
         {
           "id": "73",
@@ -7126,7 +7133,8 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物",
               "actually adv. 实际上"
             ]
-          }
+          },
+          "stemZh": "第 73 空：实际上，它是我人生中______ (valuable) 的礼物。"
         },
         {
           "id": "74",
@@ -7137,7 +7145,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 动词不定式（find it + adj. + to do）",
-          "analysis": "**① 句子结构**：Now I find it wonderful ___ (gather) as a family and talk about ___ days after a busy week. 主语 I，谓语 find，it 是形式宾语，wonderful 是宾语补足语，真正的宾语是空格开始的动作（gather ... and talk about ...）。\n**② 判断形式**：find it + 形容词 + to do sth（觉得做某事……）是固定句型：it 作形式宾语，真正的宾语用动词不定式放在后面；后面并列的 talk 是省略了 to 的不定式。\n**③ 得出答案**：gather → to gather（动词不定式作真正的宾语）。\n**④ 代入验证**：Now I find it wonderful to gather as a family and talk about our days after a busy week.（现在我觉得，在忙碌了一周之后，一家人聚在一起聊聊各自的生活，真是太美好了。）\n**结论**：官方答案：to gather。",
+          "analysis": "**① 句子结构**：Now I find it wonderful ___ (gather) as a family and talk about ___ days after a busy week. 主语 I，谓语 find，it 是形式宾语，wonderful 是宾语补足语，真正的宾语是空格开始的动作（gather ... and talk about ...）。\n**② 判断形式**：find it + 形容词 + to do sth（觉得做某事……）是固定句型：it 作形式宾语，真正的宾语用动词不定式放在后面；后面并列的 talk 是省略了 to 的不定式。\n**③ 得出答案**：gather → to gather（动词不定式作真正的宾语）。\n**④ 代入验证**：Now I find it wonderful to gather as a family and talk about our days after a busy week.（现在我觉得，在忙碌了一周之后，一家人聚在一起聊聊我们的日常生活，真是太美好了。）\n**结论**：官方答案：to gather。",
           "handout": {
             "core": "find it + adj. + to do sth：it 是形式宾语，真正的宾语是 to do。",
             "trap": "不要只填 gather 或 gathering；与 and talk 并列的是不定式 to gather ... and (to) talk。",
@@ -7146,7 +7154,8 @@ window.JINAN_PAPERS.push({
               "as a family 全家一起",
               "find it + adj. + to do sth 觉得做某事……"
             ]
-          }
+          },
+          "stemZh": "第 74 空：现在我觉得，在忙碌了一周之后，一家人______ (gather) 聊聊我们的日常生活，真是太美好了。"
         },
         {
           "id": "75",
@@ -7157,7 +7166,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 形容词性物主代词",
-          "analysis": "**① 句子结构**：... and talk about ___ (we) days after a busy week. 空格位于名词 days 之前，作定语修饰 days；整个名词短语作介词 about 的宾语。\n**② 判断形式**：名词前作定语的人称代词要用形容词性物主代词；we 的形容词性物主代词是 our（我们的）。our days 指“我们（这一周）的生活”，与前面的 as a family（一家人）对应。\n**③ 得出答案**：we → our（形容词性物主代词，后接名词）。\n**④ 代入验证**：Now I find it wonderful to gather as a family and talk about our days after a busy week.（……在忙碌了一周之后，一家人聚在一起聊聊各自的生活……）\n**结论**：官方答案：our。",
+          "analysis": "**① 句子结构**：... and talk about ___ (we) days after a busy week. 空格位于名词 days 之前，作定语修饰 days；整个名词短语作介词 about 的宾语。\n**② 判断形式**：名词前作定语的人称代词要用形容词性物主代词；we 的形容词性物主代词是 our（我们的）。our days 指“我们（这一周）的生活”，与前面的 as a family（一家人）对应。\n**③ 得出答案**：we → our（形容词性物主代词，后接名词）。\n**④ 代入验证**：Now I find it wonderful to gather as a family and talk about our days after a busy week.（……在忙碌了一周之后，一家人聚在一起聊聊我们的日常生活……）\n**结论**：官方答案：our。",
           "handout": {
             "core": "名词前用形容词性物主代词：we → our + days。",
             "trap": "ours 是名词性物主代词，后面不能再接名词；us 是宾格，不能修饰名词。",
@@ -7166,7 +7175,8 @@ window.JINAN_PAPERS.push({
               "after a busy week 忙碌了一周之后",
               "our 我们的"
             ]
-          }
+          },
+          "stemZh": "第 75 空：现在我觉得，在忙碌了一周之后，一家人聚在一起聊聊______ (we) 日常生活，真是太美好了。"
         }
       ],
       "handout": {
@@ -7237,7 +7247,8 @@ window.JINAN_PAPERS.push({
               "take the bus 乘公交车",
               "go to school 去上学"
             ]
-          }
+          },
+          "stemZh": "A：你怎么去上学？\nB：______。"
         },
         {
           "id": "77",
@@ -7261,7 +7272,8 @@ window.JINAN_PAPERS.push({
               "short straight hair 短直发",
               "What does sb look like? 某人长什么样？"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：她留着短直发。"
         },
         {
           "id": "78",
@@ -7293,7 +7305,8 @@ window.JINAN_PAPERS.push({
               "dentist n. 牙医",
               "see a dentist 看牙医"
             ]
-          }
+          },
+          "stemZh": "A：Judy 牙疼。她应该怎么做？\nB：______。"
         },
         {
           "id": "79",
@@ -7327,7 +7340,8 @@ window.JINAN_PAPERS.push({
               "take the dog for a walk 带狗去散步",
               "at 8:00 p.m. yesterday 昨晚八点"
             ]
-          }
+          },
+          "stemZh": "A：昨天晚上 8 点你在哪里？\nB：在公园里。______。"
         },
         {
           "id": "80",
@@ -7362,7 +7376,8 @@ window.JINAN_PAPERS.push({
               "write v. 写（write–wrote–written）",
               "writer n. 作者"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：李清照。"
         }
       ],
       "handout": {

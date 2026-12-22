@@ -20,7 +20,7 @@
   m: [
     ["题目|a 5-story building","就在这一句里",6,"the height of a 5-story building","这一句的 height 是“高度”。作者说的不是楼房本身，而是“有五层楼那么高”。","一栋五层楼","有一栋五层楼那么高"],
     ["B|the height of the waves","说的就是",6,"huge waves reached about 15 meters high","五层楼前面说的是巨浪：海浪大约有 15 米高。只说 15 米，读者可能想不出有多高。换成五层楼，一下子就明白了。","海浪的高度","巨浪高达约 15 米"],
-    ["B|the height of the waves","先说海很吓人",5,"especially frightening","前一句说大海变得格外吓人（especially frightening）。接着写海浪差不多有五层楼那么高，就是为了让读者知道有多吓人。","海浪的高度","格外吓人"] ],
+    ["B|the height of the waves","先说海很吓人",5,"especially frightening","前一句说大海格外吓人（especially frightening）。接着写海浪差不多有五层楼那么高，就是为了让读者知道有多吓人。","海浪的高度","格外吓人"] ],
   l: "作者用大家熟悉的五层楼来说海浪有多高，是为了帮读者想象海浪的高度，所以选 B。",
   w: {
     A: "原文没有讲楼房怎样建，只是借五层楼来说海浪有多高。",
@@ -33,9 +33,9 @@
   ask: "问的是：关于这只章鱼，哪一句说得对。在第 2 段找到写章鱼的几句，把四个选项一个一个核对。",
   m: [
     ["C|the nearby sea","就是这个地方",9,"the nearby sea","这一句说，强风把章鱼从 the nearby sea（附近的海里）卷了起来。C 选项用的是同样的词。","附近的海里","附近的海里"],
-    ["C|probably","意思相近",9,"It is believed that","It is believed that 是“人们认为”。这是人们的推测，不是百分之百确定，所以选项里用 probably（可能）。","可能","人们认为"],
+    ["C|probably","意思相近",9,"It is believed that","It is believed that 是“人们认为”。这是人们的推测，不是百分之百确定，所以选项里用 probably（很可能）。","很可能","人们认为"],
     ["9|carried it","it 指的是",8,"The octopus","carried it 是“带着它”。这里的 it（它），指的是前一句开头的 The octopus（这只章鱼）。前面 picked it up（把它卷起来）里的 it，指的也是这只章鱼。","带着它","这只章鱼"] ],
-  l: "人们认为，章鱼是被强风从附近的海里卷上来的，所以选 C：它可能来自附近的海里。",
+  l: "人们认为，章鱼是被强风从附近的海里卷上来的，所以选 C：它很可能来自附近的海里。",
   w: {
     A: "原文说 The octopus was still alive（这只章鱼还活着），和“已经死了”正好相反。",
     B: "原文说是强风（the strong winds）把它带到窗户上的，不是它自己爬上去的。",
@@ -62,9 +62,9 @@
   m: [
     ["D|A weaker typhoon","说的就是",15,"gradually became weaker","最后一段第一句说，台风登陆以后逐渐减弱（gradually became weaker）。D 选项的 A weaker typhoon（减弱了的台风）说的就是它。","减弱了的台风","逐渐减弱"],
     ["16|its","指的是",15,"Dolphin","However（然而）这一句里有 its（它的），指的是上一句里的 Dolphin（海豚），也就是这个台风。its effects 就是“台风的影响”。","它的","“海豚”"],
-    ["D|can still cause problems","意思一致",16,"did not disappear immediately","However（然而）后面说，台风的影响并没有马上消失。影响还在，也就是还会造成问题。","仍然会造成问题","并没有马上消失"],
-    ["D|can still cause problems","具体的危险",17,"could still be dangerous","最后一句说，许多地区还在下暴雨，河流和街道仍可能有危险。这些就是减弱以后还会有的问题。","仍然会造成问题","仍可能存在危险"] ],
-  l: "台风减弱了，但影响没有马上消失，还可能有危险，所以选 D：减弱了的台风仍然会造成问题。",
+    ["D|can still cause problems","意思一致",16,"did not disappear immediately","However（然而）后面说，台风的影响并没有马上消失。影响还在，也就是还可能造成问题。","仍然可能造成问题","并没有马上消失"],
+    ["D|can still cause problems","具体的危险",17,"could still be dangerous","最后一句说，许多地区还在下暴雨，河流和街道仍可能有危险。这些就是减弱以后还会有的问题。","仍然可能造成问题","仍可能存在危险"] ],
+  l: "台风减弱了，但影响没有马上消失，还可能有危险，所以选 D：减弱了的台风仍然可能造成问题。",
   w: {
     A: "原文说登陆以后影响没有马上消失，河流和街道仍可能有危险，所以不能马上放松。",
     B: "原文说 Heavy rain continued（暴雨持续），和“暴雨总会停止”相反。",
@@ -192,13 +192,13 @@
   m: [
     ["题目|what she said","就是这句话",19,"Rest when you are tired","引号里的话就是王虹说的。她说 Rest when you are tired（累了就休息），有精力时再学习。","王虹说的话","累了就休息"],
     ["B|rest is important","意思一致",18,"won't learn well if they push themselves to study all the time","前一句说，她认为一直逼着自己学习是学不好的。不能一直学，就是说休息也很重要。","休息很重要","如果人们一直逼着自己学习，是学不好的"],
-    ["B|rest is important","她也这样做",20,"takes breaks","后一句说，遇到难题时，她常常去运动，或者休息一会儿（takes breaks）。她自己就是这样做的。","休息很重要","休息一会儿"] ],
+    ["B|rest is important","她也这样做",20,"takes breaks","后一句说，遇到难题时，她常常去运动，也会休息一会儿（takes breaks）。她自己就是这样做的。","休息很重要","休息一会儿"] ],
   l: "她说累了就休息，自己遇到难题时也常常休息，说明她认为休息很重要，所以选 B。",
   w: {
     A: "原文说一直逼着自己学习是学不好的（won't learn well），和“学得更久总会成功”相反。",
     B: "和她说的 Rest when you are tired（累了就休息）意思一致。",
     C: "原文没有说她从不觉得累。她说 Rest when you are tired（累了就休息），可见她认为人学习时会累。",
-    D: "原文说她常常去运动，或者休息一会儿，不是把所有空闲时间都用来想数学。" },
+    D: "原文说她常常去运动，也会休息一会儿，不是把所有空闲时间都用来想数学。" },
   k: "推断看法：看人物说的话",
   e: "容易错选 A 或 D，以为大数学家一定一直在学习，但她说的正好是累了就要休息。" },
 "35": {
@@ -249,7 +249,7 @@
 "38": {
   ask: "问的是：珊瑚遇到了什么困难。第 3 段讲了珊瑚的几种适应办法，要看这一段最后 But（但）后面的话。",
   m: [
-    ["A|cannot completely adapt","意思相同",12,"can protect themselves only to some degree","only to some degree 是“只在一定程度上”。这些办法只能保护它们一部分，也就是不能完全适应。","不能完全适应","只能在一定程度上保护它们自己"],
+    ["A|cannot completely adapt","意思相同",12,"can protect themselves only to some degree","only to some degree 是“只在一定程度上”。这些办法只能在一定程度上保护珊瑚，也就是不能完全适应。","不能完全适应","只能在一定程度上保护珊瑚自己"],
     ["12|all these adaptations","其中一种是",11,"change their own metabolisms","all these adaptations（所有这些适应方式），指这一段前面说的几种办法。改变自身的新陈代谢（change their own metabolisms）就是其中一种。","所有这些适应方式","改变自身的新陈代谢"],
     ["12|But","转折",8,"able to adapt","这一段前面说，珊瑚是能够适应（able to adapt）的。最后用 But（但）一转，说这些办法不够用。困难就在 But 的后面。","但","能够适应"] ],
   l: "珊瑚有办法适应，但只能在一定程度上保护自己，所以选 A：它们不能完全适应热浪。",
@@ -295,10 +295,10 @@
   m: [
     ["F|these","指的是",2,"have a chat, play a game, tell jokes, ask for help","F 选项里的 these（这些事情），指的就是上一句列出的事：聊天、玩游戏、讲笑话、求助。","这些事情","聊天、玩游戏、讲笑话、求助"],
     ["2|it","指的是",1,"language","上一句说 We use it（我们用它）做这些事。it（它）指的是文章第一句里的 language（语言）。没有它，这些事就做不成。","它","语言"],
-    ["F|language","接着讲语言",4,"The everyday use of language","下一句说到 The everyday use of language（语言最日常的用途）。F 选项最后也是 language（语言），前后都在讲语言。","语言","语言最日常的用途"] ],
+    ["F|language","接着讲语言",4,"The everyday use of language","下一句说到 The everyday use of language（语言的日常用途）。F 选项最后也是 language（语言），前后都在讲语言。","语言","语言的日常用途"] ],
   l: "“这些事情”接上一句的聊天、玩游戏等，“语言”接下一句，所以填 F：没有语言，这些事情都不可能发生。",
   w: {
-    A: "“我们必须学习规则”，第 1 段还没有讲到学习。它填在第 2 段的第 42 空。",
+    A: "“我们（当初）必须学习规则”，第 1 段还没有讲到学习。它填在第 2 段的第 42 空。",
     B: "“我们不会同时说话”，第 1 段还没有讲怎样轮流说话。它填在第 3 段的第 43 空。",
     C: "“有些人总是插嘴”，和这一段讲的语言用途没有关系，是多出来的选项。",
     D: "“轮流说话并不是与生俱来的”，第 1 段还没有讲轮流说话。它填在第 5 段的第 45 空。",
@@ -309,12 +309,12 @@
   e: "容易错选 G，因为它也有 language（语言），但它讲的是发音，和上一句列出的事连不上。" },
 "42": {
   ask: "这一空是第 2 段的最后一句。上一句说我们要学习，下一句问到“规则”，要选的句子得把两边连起来。",
-  z: "我们必须学习规则",
+  z: "我们（当初）必须学习规则",
   m: [
     ["A|rules","就是这个词",10,"the most basic rule","下一句问：最基本的规则（the most basic rule）是什么？这里先说要学规则，下一句才好接着问是哪一条规则。","规则","最基本的规则"],
     ["A|had to learn","就是这几个词",8,"had to learn","上一句说 We had to learn how to do it（我们不得不去学习怎样交谈）。A 选项也用 had to learn，接着说要学的是什么。","必须学习","不得不去学习"],
     ["8|do it","指的是",5,"Having a conversation","上一句的 do it（做这件事），指的是这一段第一句说的 Having a conversation（交谈）。所以这里要学的，是交谈的规则。","交谈","交谈"] ],
-  l: "上一句说要学习交谈，下一句问最基本的规则，所以填 A：我们必须学习规则。",
+  l: "上一句说要学习交谈，下一句问最基本的规则，所以填 A：我们（当初）必须学习规则。",
   w: {
     A: "had to learn（必须学习）接上一句，rules（规则）接下一句，两边都连得上。",
     B: "“我们不会同时说话”是一条具体的规则，要等第 3 段讲轮流说话时再说。它填在第 43 空。",
@@ -334,7 +334,7 @@
     ["B|don't speak at the same time","意思相反",14,"a lot of people speaking together","下一句说，在争吵时，有时会听到很多人同时在说话。这是特别的情况，正好和平时的“不同时说话”相反。","不会同时说话","很多人同时在说话"] ],
   l: "前面说轮流说，后面说争吵时有时会一起说，那是特别的情况。平时正好相反，所以填 B：我们不会同时说话。",
   w: {
-    A: "“我们必须学习规则”是第 2 段的内容，填在第 42 空。这里已经在讲具体的规则了。",
+    A: "“我们（当初）必须学习规则”是第 2 段的内容，填在第 42 空。这里已经在讲具体的规则了。",
     B: "接着解释 take turns（轮流），又和下一句的 speaking together（一起说话）相反。",
     C: "“有些人总是插嘴”，和前面说的“轮流说话”相反。always（总是）也和下一句的 sometimes（有时）对不上。",
     D: "“轮流说话并不是与生俱来的”讲的是要学习，这一段讲的是怎样轮流。它填在第 45 空。",
@@ -347,12 +347,12 @@
   ask: "这一空在第 4 段中间。上一句说你和三个人在聊一部电影，下一句说四个人都要有机会说话。看选项里的 it 能指什么。",
   z: "每个人对它都有话要说",
   m: [
-    ["E|it","指的是",17,"the latest film Dear You","E 选项里的 it（它），指的是上一句里的 the latest film Dear You（最新的电影《Dear You》）。大家对这部电影都有话要说。","它","最新的电影《Dear You》"],
+    ["E|it","指的是",17,"the latest film Dear You","E 选项里的 it（它），指的是上一句里的 the latest film Dear You（最新的电影《给阿嬷的情书》（Dear You））。大家对这部电影都有话要说。","它","最新的电影《给阿嬷的情书》（Dear You）"],
     ["E|Everyone","指的是",19,"all four of you","下一句说到 all four of you（你们四个人）。E 选项的 Everyone（每个人），指的就是正在聊天的这四个人。","每个人","你们四个人"],
     ["E|has got something to say","意思连得上",19,"have your say","have your say 是“发表自己的看法”。因为每个人都有话要说，所以下一句才说，要让每个人都有机会说。","有话要说","发表自己的看法"] ],
   l: "it 指电影，每个人都想说，下一句才说每个人都要有机会说，所以填 E。",
   w: {
-    A: "“我们必须学习规则”，和上一句的聊电影连不上。它填在第 2 段的第 42 空。",
+    A: "“我们（当初）必须学习规则”，和上一句的聊电影连不上。它填在第 2 段的第 42 空。",
     B: "“我们不会同时说话”没有说到电影，也没有说到每个人都想说。它填在第 3 段的第 43 空。",
     C: "“有些人总是插嘴”，后面没有再说插嘴的事，只说要让四个人都有机会说。它是多出来的选项。",
     D: "“轮流说话并不是与生俱来的”讲的是要学习，这里正在说聊电影的例子。它填在第 45 空。",
@@ -370,7 +370,7 @@
     ["D|Turn-taking","就是这个样子",26,"Listen – speak","这一段后面讲婴儿和妈妈怎样交流：听、说、听、说、听。一个说，一个听，再换过来，这就是轮流说话。","轮流说话","听—说"] ],
   l: "不是天生就会，所以必须学习，it 指的就是轮流说话，所以填 D。",
   w: {
-    A: "“我们必须学习规则”，和下一句的“我们必须学习怎样做到这一点”重复了。它填在第 42 空。",
+    A: "“我们（当初）必须学习规则”，和下一句的“我们必须学习怎样做到这一点”重复了。它填在第 42 空。",
     B: "“我们不会同时说话”没有说到要学习。它是在解释“轮流”，填在第 3 段的第 43 空。",
     C: "“有些人总是插嘴”，下一句却说我们必须学习怎样做到。插嘴不用学，前后连不上，是多出来的选项。",
     D: "Turn-taking（轮流说话）就是下一句的 it，“不是天生就会”又引出“必须学习”。",
@@ -453,12 +453,12 @@
 "51": {
   z: "热情",
   m: [
-    ["devotes himself to","他是这样做的",8,"spent weekends mastering music production","devote oneself to 是“投身于、全力去做”。第 3 段说，李明利用周末钻研音乐制作。肯花周末的时间去做，说明他对这件事很有热情。","投身于","利用周末钻研音乐制作"],
+    ["devotes himself to","他是这样做的",8,"spent weekends mastering music production","devote oneself to 是“投身于、全力去做”。第 3 段说，李明利用周末努力掌握音乐制作。肯花周末的时间去做，说明他对这件事很有热情。","投身于","利用周末努力掌握音乐制作"],
     ["this","指的是",2,"passing it on with new vitality","本句的 this（这项事业），指的是上一句说的事：给传统音乐带来新的活力，把它传承下去。上一句的 it 指 Traditional Chinese music（中国传统音乐）。","这项事业","让它焕发新的活力并传承下去"] ],
   l: "全力去做一件自己看重的事，靠的是“热情”，所以选 passion（热情）。",
-  r: "passion 是名词，放在介词 with 后面，前面有形容词 great 修饰。with great passion 是“满怀热情地”，说明他是怎样投身这件事的。",
+  r: "passion 是名词，放在介词 with 后面，前面有形容词 great 修饰。with great passion 是“怀着极大的热情”，说明他是怎样投身这件事的。",
   w: {
-    A: ["n.","with great passion 满怀热情；have a passion for… 热爱……","She sings folk songs with great passion every weekend.","她每个周末都满怀{热情}地唱民歌。","“满怀热情地投身于这项事业”，和 devotes himself to（投身于）连得上。"],
+    A: ["n.","with great passion 满怀热情；have a passion for… 热爱……","She sings folk songs with great passion every weekend.","她每个周末都满怀{热情}地唱民歌。","“怀着极大的热情投身于这项事业”，和 devotes himself to（投身于）连得上。"],
     B: ["n.","under pressure 在压力下","He listens to soft music when he is under pressure.","有{压力}的时候，他会听轻柔的音乐。","文章没有说李明有很大的压力，只说他全力去做这件事。"],
     C: ["n.","without doubt 毫无疑问","The old musician looked at me with doubt in his eyes.","老音乐家看着我，眼里带着{怀疑}。","心里怀疑的人，不会全力去做这件事，和 devotes himself to（投身于）相反。"],
     D: ["n.","out of curiosity 出于好奇","Out of curiosity, the boy touched the strings of the guzheng.","出于{好奇}，男孩摸了摸古筝的琴弦。","好奇只是想知道是什么样的。李明是全力去做这件事，好奇心不够说明这一点。"] },
@@ -526,7 +526,7 @@
 "56": {
   z: "巨大的",
   m: [
-    ["____","后面在解释",9,"traditional musicians thought his ideas radical","冒号后面在说是什么困难。第一个：传统音乐人认为他的想法太激进，不认可他。","","传统音乐人认为他的想法太激进"],
+    ["____","后面在解释",9,"traditional musicians thought his ideas radical","冒号后面在说是什么困难。第一个：传统音乐人认为他的想法激进，不认可他。","","传统音乐人认为他的想法激进"],
     ["____","后面在解释",9,"pop fans doubted the blend","第二个：流行乐迷也怀疑这种融合。两边的人都不认可，说明困难很大。","","流行乐迷则对这种融合心存怀疑"],
     ["____","后来改了作品",10,"adjusted his works","下一句说，李明根据反馈调整了自己的作品。要回头去改作品，说明遇到的困难不小。","","调整了自己的作品"] ],
   l: "两边的人都不认可他，困难很大，所以选 great（巨大的）。",
@@ -541,7 +541,7 @@
 "57": {
   z: "根据",
   m: [
-    ["the feedback","指的是",9,"doubted the blend","feedback 是“反馈”，也就是别人听完以后的意见。它指上一句说的：传统音乐人觉得太激进，流行乐迷怀疑这种融合。","反馈","对这种融合心存怀疑"],
+    ["the feedback","指的是",9,"doubted the blend","feedback 是“反馈”，也就是别人听完以后的意见。它指上一句说的：传统音乐人觉得他的想法激进，流行乐迷怀疑这种融合。","反馈","对这种融合心存怀疑"],
     ["adjusted his works","后来的结果",13,"went viral quickly","adjusted 是“调整”。李明听了意见，再去改作品。第 4 段说，他后来发布的作品很快就走红了，可见照着意见改是有用的。","调整了自己的作品","很快就在网上走红了"] ],
   l: "听了别人的意见再改作品，就是“根据”反馈来调整，所以选 according to。",
   r: "according to 是介词短语，后面接名词 the feedback（反馈），说明李明是照着什么来调整作品的。",
@@ -758,7 +758,7 @@
   z: "不只",
   m: [
     ["____","提示用比较级",15,"than","空格后面有 than（比）。看到 than，前面就要用“更……”这样的词。much 的“更多”是 more。","",""],
-    ["____","还有别的作用",16,"think about war","下一句说，电影鼓励观众从普通人的视角去思考战争。所以这部电影不只是好看有趣，还能让人思考。","","思考战争"] ],
+    ["____","还有别的作用",16,"think about war","下一句说，电影鼓励观众从普通人的视角去思考战争。所以这部电影不只是有趣，还能让人思考。","","思考战争"] ],
   l: "后面有 than，much 要变成比较级 more。more than 是“不只是”，所以填 more。",
   r: "more 是 much 的比较级，放在 is 后面。这个变化不规则，要记住：much 变成 more，再变成 most。more than just 是“不只是”。",
   k: "比较级：much 变 more",
@@ -786,7 +786,7 @@ zw: {
   "sec-reading-a|6|story": "层",
   "sec-reading-a|9|pick up": "卷了起来",
   "sec-reading-a|9|land": "落在了",
-  "sec-reading-a|10|cook": "做成菜",
+  "sec-reading-a|10|cook": "做成了菜",
   "sec-reading-a|14|emergency": "应急",
   "sec-reading-a|15|weak": "减弱",
   "sec-reading-b|1|popular": "喜爱的",
@@ -815,7 +815,7 @@ zw: {
   "sec-reading-c|5|congress": "大会",
   "sec-reading-c|9|journey": "求学之路",
   "sec-reading-c|15|together with": "合作",
-  "sec-reading-c|17|balanced": "劳逸结合、张弛有度",
+  "sec-reading-c|17|balanced": "平衡",
   "sec-reading-c|18|push oneself to do sth": "逼着自己学习",
   "sec-reading-c|22|congratulate sb on sth": "祝贺",
   "sec-reading-c|22|shine": "大放异彩",
@@ -854,7 +854,7 @@ zw: {
   "sec-cloze|1|touch": "打动",
   "sec-cloze|7|determined": "决心",
   "sec-cloze|7|mix ... with ...": "融合在一起",
-  "sec-cloze|8|master": "钻研",
+  "sec-cloze|8|master": "掌握",
   "sec-cloze|13|go viral": "走红",
   "sec-cloze|14|encourage": "受到鼓舞",
   "sec-cloze|15|praise": "赞誉",

@@ -7,7 +7,7 @@
     ["B|A smart machine","意思相同",1,"smart machine","这一句说，AED 是一种小巧的 smart machine（智能的机器）。B 选项用的就是这两个词。","一台智能的机器","智能的机器"] ],
   l: "第一句说 AED 是一种小巧、智能的机器，所以选 B：一台智能的机器。",
   w: {
-    A: "原文说 AED 通常放在 red or green boxes（红色或绿色的箱子）里。箱子是用来放 AED 的，不是 AED 本身。",
+    A: "原文说 AED 常常放在 red or green boxes（红色或绿色的箱子）里。箱子是用来放 AED 的，不是 AED 本身。",
     B: "和第一句的 a small, smart machine（一种小巧、智能的机器）一致。",
     C: "原文说 AED 是 machine（机器），不是玩具。原文的 Give CPR if needed（如有需要，进行心肺复苏）是让人去做，不是让 AED 去做。",
     D: "原文没有说 AED 是药，只说它是机器，能给出 a safe electric shock（一次安全的电击）。" },
@@ -326,12 +326,12 @@
   e: "容易错选 D，因为它也在说父亲在家庭里重不重要。但这一段第一句就说父亲和母亲同样重要。" },
 "43": {
   ask: "这一空是第 3 段的第一句。下一句开头是 She（她），要选的句子里得先说出“她”是谁。",
-  z: "是一位女士提出了设立父亲节的想法",
+  z: "一位女士提出了设立父亲节的想法",
   m: [
     ["B|A woman","下一句用它代替",15,"She","下一句开头的 She（她），指的就是本句的 A woman（一位女士）。前面两段没有说到哪一位女士，所以要在这里先说出来。","一位女士","她"],
     ["B|the idea of Father's Day","具体就是",15,"a special day to honour her father","下一句说，她想要一个特别的日子来向父亲致敬。这正是设立父亲节的想法。","设立父亲节的想法","一个特别的日子来向父亲致敬"],
     ["B|A woman","说的还是她",18,"She","这一段后面又说 She believed（她认为），She（她）还是指这位女士。整段都在讲她的想法和后来的事。","一位女士","她"] ],
-  l: "下一句开头就说 She（她），所以本句要先说出她是谁。这里填 B：是一位女士提出了设立父亲节的想法。",
+  l: "下一句开头就说 She（她），所以本句要先说出她是谁。这里填 B：一位女士提出了设立父亲节的想法。",
   w: {
     A: "填了它，下一句的 She（她）就不知道指谁了。它填在这一段后面的第 44 空。",
     B: "A woman（一位女士）正好就是下一句的 She（她）。",
@@ -348,7 +348,7 @@
   m: [
     ["____","先后顺序",20,"Later","下一句开头的 Later 是“后来”。这说明本句讲的是更早的事，1910 年的第一个父亲节正好更早。","","后来"],
     ["A|Father's Day","下一句用它代替",20,"it","下一句说，it（它）成为了美国的全国性节日。成为节日的，就是本句里的 Father's Day（父亲节）。","父亲节","它"],
-    ["A|first","先有这个想法",18,"fathers should also be honoured for their hard work and love","上一句说，那位女士认为父亲们也应该受到尊敬。先有了这个想法，才有第一个父亲节。","第一个","父亲们的辛勤付出和爱也应该受到尊敬"] ],
+    ["A|first","先有这个想法",18,"fathers should also be honoured for their hard work and love","上一句说，那位女士认为父亲们也应该受到尊敬。先有了这个想法，才有第一个父亲节。","第一个","父亲们也应该因为他们的辛勤付出和爱而受到尊敬"] ],
   l: "先有想法，再有第一个父亲节，后来成为全国性节日，顺序对得上，所以填 A。",
   w: {
     A: "in 1910（在 1910 年）和下一句的 Later（后来）一先一后，正好连得上。",
@@ -362,7 +362,7 @@
   e: "容易错选 C，因为下一句也有 the United States（美国）。但后面又说其他国家也庆祝，only（只）就错了。" },
 "45": {
   ask: "这一空是全文的最后一句。上一句说父亲节是一个什么样的日子，这里要说出结论：我们应该怎么做。",
-  z: "所以，在那一天表达我们对父亲的爱和感谢是很重要的",
+  z: "所以，在那一天表达我们的爱和感谢是很重要的",
   m: [
     ["F|that day","指的是",22,"Father's Day","F 选项里的 that day（那一天），指的是最后一段第一句说的 Father's Day（父亲节）。","那一天","父亲节"],
     ["F|love and thanks","因为有这些",23,"the love and hard work fathers give","上一句说到父亲给予的爱与辛劳。父亲为我们付出了这些，我们就要向他们表达爱和感谢。","爱和感谢","父亲给予的爱与辛劳"],
@@ -411,7 +411,7 @@
   e: "容易错选 A，因为它也在说太空。但 Wang Tao 接着说为他们骄傲，前面要先称赞这些人。" },
 "48": {
   ask: "这一空是 Sun Lin 说的问句，Wang Tao 在下一句回答。看 Wang Tao 回答了什么，就知道 Sun Lin 问了什么。",
-  z: "有多少名航天员去过太空了",
+  z: "有多少名航天员去过太空",
   m: [
     ["B|How many astronauts","下一句的回答",8,"over 30 Chinese astronauts","How many 是“多少”，问的是数量。下一句回答 over 30（30 多名），说的正是数量。","多少名航天员","30 多名中国航天员"],
     ["B|have been to space","意思相同",8,"have travelled to space","have been to 是“去过”，have travelled to 在这里也是“去过”。问的和答的是同一件事。","去过太空","去过太空"] ],
@@ -504,7 +504,7 @@
   l: "没有朋友，独自一人，就是孤独，所以选 lonely（孤独的）。",
   r: "lonely 是形容词，修饰后面的名词 childhood（童年）。注意它虽然以 ly 结尾，但不是副词。",
   w: {
-    A: ["adj.","be brave enough to do sth. 足够勇敢去做某事","The brave girl jumped into the river to save the dog.","那个{勇敢的}女孩跳进河里去救小狗。","原文没有说 Tom 小时候勇敢，只说他没有朋友、只有书本。"],
+    A: ["adj.","be brave enough to do sth. 足够勇敢去做某事","The brave girl jumped into the river to save the dog.","那个{勇敢的}女孩跳进河里去救那只狗。","原文没有说 Tom 小时候勇敢，只说他没有朋友、只有书本。"],
     B: ["adj.","feel lonely 感到孤独","The lonely boy often talked to his toys at night.","那个{孤独的}男孩晚上常常和玩具说话。","没有朋友、只有书本，正好说明童年是孤独的。"],
     C: ["adj.","be free to do sth. 可以自由地做某事","She feels free when she rides her bike by the lake.","在湖边骑车时，她感到很{自由}。","没有朋友、只有书本，说的是孤独，不是自由。"],
     D: ["adj.","a rough time 一段艰难的日子","They had a rough winter without enough food or wood.","没有足够的食物和木柴，他们度过了一个{艰难的}冬天。","原文没有说他小时候日子艰难，只说他没有朋友。"] },
@@ -702,9 +702,9 @@
   e: "容易照抄 science，或者写成复数 scientists。这里说的是一个人，前面有 a，要用单数 scientist。" },
 "69": {
   ask: "括号里给的是动词 win（赢得）。要做的事：看它和前面哪个动词并列，说的是什么时候的事。",
-  z: "获",
+  z: "获得了",
   m: [
-    ["____","和它并列",6,"created","and（并且）连接两个动作：他研制出了 XDog，又获了奖。created 是过去式，所以 win 也要用过去式。","","研制出了"],
+    ["____","和它并列",6,"created","and（并且）连接两个动作：他研制出了 XDog，又获得了一个奖项。created 是过去式，所以 win 也要用过去式。","","研制出了"],
     ["____","说明时间",6,"In 2015","In 2015（2015 年）是过去的时间，所以这句话用一般过去时。","","2015 年"] ],
   l: "过去的事，又和 created 并列，所以填过去式 won（赢得）。",
   r: "won 是谓语动词，主语是 he，和 created 并列。讲过去的事，用一般过去时。win 变过去式不加 ed，直接变成 won。",
@@ -857,7 +857,8 @@ zw: {
   "sec-writing|1|towards": "对",
   "sec-writing|2|used to": "以前",
   "sec-writing|2|ask sb. to do sth.": "要求",
-  "sec-writing|6|keep": "准备了",
+  "sec-fill|6|win a prize": "获得了一个奖项",
+  "sec-writing|6|keep": "记",
   "sec-writing|8|take charge of": "掌控",
   "sec-writing|9|make progress": "取得的进步" }
 };

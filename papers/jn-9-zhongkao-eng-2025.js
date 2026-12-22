@@ -4127,7 +4127,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "66. Many of ________ (they) have a long history...",
+          "stem": "Many of ______ (they) have a long history, and (67) ______ (believe) to share similarities with modern sports.",
           "answer": "them",
           "accept": [
             "them"
@@ -4141,11 +4141,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "ancient 古代的"
             ]
-          }
+          },
+          "stemZh": "______ (they) 中的许多有着悠久的历史，（67）______ (believe) 它们和现代体育运动有相似之处。"
         },
         {
           "id": "67",
-          "stem": "67. ...and ________ (believe) to share similarities with modern sports.",
+          "stem": "Many of (66) ______ (they) have a long history, and ______ (believe) to share similarities with modern sports.",
           "answer": "are believed",
           "accept": [
             "are believed"
@@ -4159,11 +4160,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "share similarities with 与……有相似之处"
             ]
-          }
+          },
+          "stemZh": "（66）______ (they) 中的许多有着悠久的历史，______ (believe) 它们和现代体育运动有相似之处。"
         },
         {
           "id": "68",
-          "stem": "68. One sport that dates back (追溯) to the Warring States period ________ (be) Cuju.",
+          "stem": "One sport that dates back (追溯) to the Warring States period ______ (be) Cuju.",
           "answer": "is",
           "accept": [
             "is"
@@ -4178,11 +4180,12 @@ window.JINAN_PAPERS.push({
               "date back to 追溯到",
               "Warring States period 战国时期"
             ]
-          }
+          },
+          "stemZh": "有一项可以追溯到战国时期的体育运动，______ (be) 蹴鞠。"
         },
         {
           "id": "69",
-          "stem": "69. Even emperors that time were Cuju ________ (fan)...",
+          "stem": "Even emperors that time were Cuju ______ (fan), who not only liked watching Cuju games, but also tried their footwork on the playground.",
           "answer": "fans",
           "accept": [
             "fans"
@@ -4197,11 +4200,12 @@ window.JINAN_PAPERS.push({
               "emperor 皇帝",
               "footwork 脚法/步法"
             ]
-          }
+          },
+          "stemZh": "就连当时的皇帝们也是蹴鞠______ (fan)，他们不仅喜欢观看蹴鞠比赛，还会在球场上试试自己的脚法。"
         },
         {
           "id": "70",
-          "stem": "70. ...two teams of six players competed ________ (score) goals...",
+          "stem": "In Cuju games, two teams of six players competed ______ (score) goals by kicking a ball into the net—does that sound familiar (熟悉的)?",
           "answer": "to score",
           "accept": [
             "to score"
@@ -4216,11 +4220,12 @@ window.JINAN_PAPERS.push({
               "compete 竞争；比赛",
               "score goals 进球得分"
             ]
-          }
+          },
+          "stemZh": "在蹴鞠比赛中，两支各有六名球员的队伍互相竞争，把球踢进网里______ (score)——这听起来熟悉吗？"
         },
         {
           "id": "71",
-          "stem": "71. ________ 2004, FIFA recognized Cuju as the earliest form of soccer...",
+          "stem": "______ 2004, FIFA recognized Cuju as the earliest form of soccer, which made Chinese people (72) ______ (pride).",
           "answer": "In",
           "accept": [
             "In"
@@ -4234,11 +4239,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "recognize ... as 承认/认定……为"
             ]
-          }
+          },
+          "stemZh": "______ 2004 年，国际足联承认蹴鞠是足球最早的形式，这让中国人感到（72）______ (pride)。"
         },
         {
           "id": "72",
-          "stem": "72. ...which made Chinese people ________ (pride).",
+          "stem": "(71) ______ 2004, FIFA recognized Cuju as the earliest form of soccer, which made Chinese people ______ (pride).",
           "answer": "proud",
           "accept": [
             "proud"
@@ -4253,11 +4259,12 @@ window.JINAN_PAPERS.push({
               "pride n. 自豪",
               "proud adj. 自豪的"
             ]
-          }
+          },
+          "stemZh": "（71）______ 2004 年，国际足联承认蹴鞠是足球最早的形式，这让中国人感到______ (pride)。"
         },
         {
           "id": "73",
-          "stem": "73. And at that time, even women and children ________ (enjoy) playing Cuju...",
+          "stem": "And at that time, even women and children ______ (enjoy) playing Cuju, which we can see from some paintings, reflecting the (74) ______ (popular) of Cuju as a form of amusement in China's history.",
           "answer": "enjoyed",
           "accept": [
             "enjoyed"
@@ -4271,11 +4278,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "focus on 专注于"
             ]
-          }
+          },
+          "stemZh": "而且在那时，甚至妇女和儿童也______ (enjoy) 玩蹴鞠，这一点我们可以从一些画中看出来，这些画反映了蹴鞠在中国历史上作为一种娱乐形式（74）______ (popular)。"
         },
         {
           "id": "74",
-          "stem": "74. ...reflecting the ________ (popular) of Cuju as a form of amusement...",
+          "stem": "And at that time, even women and children (73) ______ (enjoy) playing Cuju, which we can see from some paintings, reflecting the ______ (popular) of Cuju as a form of amusement in China's history.",
           "answer": "popularity",
           "accept": [
             "popularity"
@@ -4290,11 +4298,12 @@ window.JINAN_PAPERS.push({
               "popularity 普及；流行",
               "amusement 娱乐消遣"
             ]
-          }
+          },
+          "stemZh": "而且在那时，甚至妇女和儿童也（73）______ (enjoy) 玩蹴鞠，这一点我们可以从一些画中看出来，这些画反映了蹴鞠在中国历史上作为一种娱乐形式______ (popular)。"
         },
         {
           "id": "75",
-          "stem": "75. Like sports around ________ world...",
+          "stem": "Like sports around ______ world, traditional Chinese sports such as martial arts, dragon boat racing and Cuju, developed from practical needs in daily life, production or military training, while also shaping different cultural qualities.",
           "answer": "the",
           "accept": [
             "the"
@@ -4309,7 +4318,8 @@ window.JINAN_PAPERS.push({
               "martial arts 武术",
               "practical 实际的"
             ]
-          }
+          },
+          "stemZh": "和世界各地（around ______ world）的体育运动一样，武术、赛龙舟和蹴鞠等中国传统体育运动，是从日常生活、生产或者军事训练的实际需要中发展出来的，同时也塑造了不同的文化品质。"
         }
       ],
       "translation": [
@@ -4618,7 +4628,8 @@ window.JINAN_PAPERS.push({
               "o'clock ……点钟",
               "begin 开始"
             ]
-          }
+          },
+          "stemZh": "A：学校几点开始上课？\nB：______。"
         },
         {
           "id": "77",
@@ -4640,7 +4651,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "how many 多少（接可数名词复数）"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：六个。我爱我的大家庭。"
         },
         {
           "id": "78",
@@ -4663,7 +4675,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "play the erhu 拉二胡"
             ]
-          }
+          },
+          "stemZh": "A：陈洁在哪里？\nB：在音乐教室。______。"
         },
         {
           "id": "79",
@@ -4694,7 +4707,8 @@ window.JINAN_PAPERS.push({
               "by subway 乘地铁",
               "take the subway 乘地铁"
             ]
-          }
+          },
+          "stemZh": "A：埃里克是怎么到剧院的？\nB：______。"
         },
         {
           "id": "80",
@@ -4721,14 +4735,15 @@ window.JINAN_PAPERS.push({
               "lion dance 舞狮",
               "fantastic 极好的；精彩的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。它们棒极了！"
         }
       ]
     },
     {
       "id": "sec-writing",
       "title": "第四部分 写作 · 第二节 作文（《Enjoy Sports, Keep Fit!》青少年体育运动主题论坛发言）",
-      "subtitle": "满分25分，词数100左右（含官方参考范文与讲义）",
+      "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
       "visualId": "eng9_zk_25_writing_mindmap",
       "passage": "假定你是李华，你校英语社团发起了关于“激励青少年进行体育运动”的主题论坛活动。请你根据思维导图做出两种最佳选择，并用英语写一篇文章，发表在论坛上。内容包括：\n1. 你的选择；\n2. 陈述理由；\n3. 发出倡议。\n\n注意：\n1. 词数 100 左右，题目已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n参考词汇：encouraging 激励人的\n\n**Enjoy Sports, Keep Fit!**",

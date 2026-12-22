@@ -687,7 +687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Your new English e-dictionary is a helpful tool for your English learning.",
-          "zh": "你们新拿到的英语电子词典是英语学习的好帮手。",
+          "zh": "你们的新英语电子词典是对你们学习英语有帮助的工具。",
           "words": [
             {
               "w": "e-dictionary",
@@ -1440,7 +1440,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The well kept silent, just giving clean and fresh water to the farmer's family day after day.",
-          "zh": "水井一直保持沉默，只是日复一日地为农夫一家提供干净、清新的水。",
+          "zh": "水井一直保持沉默，只是日复一日地为农夫一家提供干净、新鲜的水。",
           "words": [
             {
               "w": "keep silent",
@@ -1998,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And it's easy to see why—being part of the in-crowd does have its advantages.",
-          "zh": "原因不难理解——成为受欢迎的小圈子中的一员确实有它的好处。",
+          "zh": "而且，原因不难理解——成为受欢迎的小圈子中的一员确实有它的好处。",
           "words": [
             {
               "w": "in-crowd",
@@ -2387,7 +2387,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Over time, businesses used \"cool\" to sell many products, from clothes and cars to phones and perfumes.",
-          "zh": "随着时间的推移，商家开始用“cool”推销各种商品，从衣服、汽车到手机、香水。",
+          "zh": "随着时间的推移，商家用“cool”来推销许多商品，从衣服、汽车到手机、香水。",
           "words": [
             {
               "w": "over time",
@@ -2832,7 +2832,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇短文合适的标题是什么？",
           "optionsZh": {
-            "A": "成为酷人的秘诀",
+            "A": "成为一个酷的人的秘诀",
             "B": "爵士乐文化与表示“酷”的词语",
             "C": "“酷”的历史与含义",
             "D": "《蒙娜丽莎》的酷故事"
@@ -2900,7 +2900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They are talking about rules such as limiting or stopping tourist ships.",
-          "zh": "它们正在讨论一些规定，比如限制甚至叫停旅游船。",
+          "zh": "它们正在讨论一些规定，比如限制或者叫停旅游船。",
           "words": [
             {
               "w": "such as",
@@ -2922,7 +2922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But a new group of countries are ready to welcome more international visitors.",
-          "zh": "但是，一批新的国家正准备迎接更多的国际游客。",
+          "zh": "但是，新的一批国家已经准备好迎接更多的国际游客。",
           "words": [
             {
               "w": "be ready to do",
@@ -2944,7 +2944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Countries in Africa, South America, and Asia are taking different steps: they are developing airports, relaxing visa (签证) rules, and starting special activities to attract visitors.",
-          "zh": "非洲、南美洲和亚洲的国家正在采取不同的措施：它们在发展机场、放宽签证规定，并开展特色活动来吸引游客。",
+          "zh": "非洲、南美洲和亚洲的国家正在采取不同的措施：它们在建设机场、放宽签证规定，并开展特别的活动来吸引游客。",
           "words": [
             {
               "w": "take steps",
@@ -2954,7 +2954,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "develop",
               "pos": "v.",
-              "zh": "发展；开发"
+              "zh": "发展；开发；建设"
             },
             {
               "w": "relax",
@@ -2981,7 +2981,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动词不定式·目的状语",
               "part": "to attract visitors",
-              "note": "不定式 to attract visitors 作目的状语，说明开展特色活动的目的。"
+              "note": "不定式 to attract visitors 作目的状语，说明开展特别的活动的目的。"
             }
           ]
         },
@@ -3095,7 +3095,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One such country is Namibia.",
-          "zh": "纳米比亚就是这样一个国家。",
+          "zh": "纳米比亚就是这样一个（正在向游客敞开大门的）国家。",
           "words": [
             {
               "w": "such",
@@ -3243,7 +3243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The Namibia Tourism Board has also started a travel activity to attract visitors from Asia, the Middle East, and North America.",
-          "zh": "纳米比亚旅游局还开展了一项旅游推广活动，以吸引来自亚洲、中东和北美的游客。",
+          "zh": "纳米比亚旅游局还开展了一项旅游活动，以吸引来自亚洲、中东和北美的游客。",
           "words": [
             {
               "w": "board",
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（知名城市讨论限制规则）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干中的 such rules 指代原文中的规则 → 回第 1 段找 rules 以及它前面交代的背景。\n**② 定位**：第 1 段第 1–2 句：“In 2026, many well-known cities are dealing with over-tourism. They are talking about rules such as limiting or stopping tourist ships.”（2026 年，许多知名城市正在应对过度旅游的问题。它们正在讨论一些规定，比如限制甚至叫停旅游船。）\n**③ 推理**：题干 famous cities = 原文 well-known cities，They 就指这些城市。它们 are dealing with over-tourism（正在应对过度旅游），所以讨论限制游船的规定 → 目的是解决过度旅游的问题 = 选项 A To solve the problem of over-tourism。\n**④ 排除**：B 项 To develop local economy quickly 和 C 项 To create more new jobs——经济和就业是第 2 段说明旅游业重要性的内容，不是这些城市制定限制规则的原因，张冠李戴。D 项 To attract more foreign visitors——限制游船是为了“减少”游客；“ready to welcome more international visitors”说的是 a new group of countries（一批新的国家），与这些城市正好相反。\n**结论**：这些城市讨论限制规则是为了解决过度旅游问题。官方答案：A。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干中的 such rules 指代原文中的规则 → 回第 1 段找 rules 以及它前面交代的背景。\n**② 定位**：第 1 段第 1–2 句：“In 2026, many well-known cities are dealing with over-tourism. They are talking about rules such as limiting or stopping tourist ships.”（2026 年，许多知名城市正在应对过度旅游的问题。它们正在讨论一些规定，比如限制或者叫停旅游船。）\n**③ 推理**：题干 famous cities = 原文 well-known cities，They 就指这些城市。它们 are dealing with over-tourism（正在应对过度旅游），所以讨论限制游船的规定 → 目的是解决过度旅游的问题 = 选项 A To solve the problem of over-tourism。\n**④ 排除**：B 项 To develop local economy quickly 和 C 项 To create more new jobs——经济和就业是第 2 段说明旅游业重要性的内容，不是这些城市制定限制规则的原因，张冠李戴。D 项 To attract more foreign visitors——限制游船是为了“减少”游客；“ready to welcome more international visitors”说的是 a new group of countries（新的一批国家），与这些城市正好相反。\n**结论**：这些城市讨论限制规则是为了解决过度旅游问题。官方答案：A。",
           "handout": {
             "core": "well-known cities ... dealing with over-tourism → 讨论限制规则是为了解决过度旅游。",
             "trap": "D 项“吸引更多外国游客”是新兴国家的做法，与这些城市相反。",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "主旨大意 · 全文中心",
-          "analysis": "**① 读题**：主旨大意题。题干问全文主要讲什么 → 看各段内容的重心，尤其是结尾段的总结句。\n**② 定位**：末段：“In conclusion, as the tourism changes slowly, countries like Namibia are becoming as exciting new places, offering unique experiences while also focusing on environmentally friendly growth.”（总之……像纳米比亚这样的国家正在成为令人兴奋的新目的地，它们既提供独特的体验，也注重环境友好型的发展。）\n**③ 推理**：第 1、2 段是背景（过度旅游与新兴旅游国家、旅游业的重要性）；第 3–5 段都写纳米比亚：投资旅游设施和道路、开展推广活动、发展绿色旅游和以社区为基础的野生动物管理、提供独特体验；末段总结“独特体验 + 环保发展”。→ 全文核心是纳米比亚以恰当（兼顾体验与环保）的方式发展旅游业 = 选项 B Namibia develops its tourism in a proper way。\n**④ 排除**：A 项 Tourism is worth spending more money——纳米比亚投入资金只是第 3 段的一个细节，以偏概全。C 项 Tourism brings both wealth and trouble to Namibia——文中没有写旅游给纳米比亚带来麻烦，过度旅游的问题属于第 1 段的知名城市，张冠李戴。D 项 The other African countries should copy Namibia's way——原文没有号召其他非洲国家照搬，Kyte 只是建议游客把纳米比亚之旅和邻国游览结合起来，无中生有。\n**结论**：全文主要讲纳米比亚以恰当的方式发展旅游业。官方答案：B。",
+          "analysis": "**① 读题**：主旨大意题。题干问全文主要讲什么 → 看各段内容的重心，尤其是结尾段的总结句。\n**② 定位**：末段：“In conclusion, as the tourism changes slowly, countries like Namibia are becoming as exciting new places, offering unique experiences while also focusing on environmentally friendly growth.”（总之……像纳米比亚这样的国家正在成为令人兴奋的新目的地，它们既提供独特的体验，也注重环境友好型的发展。）\n**③ 推理**：第 1、2 段是背景（过度旅游与新兴旅游国家、旅游业的重要性）；第 3–5 段都写纳米比亚：投资旅游设施和道路、开展旅游活动、发展绿色旅游和以社区为基础的野生动物管理、提供独特体验；末段总结“独特体验 + 环保发展”。→ 全文核心是纳米比亚以恰当（兼顾体验与环保）的方式发展旅游业 = 选项 B Namibia develops its tourism in a proper way。\n**④ 排除**：A 项 Tourism is worth spending more money——纳米比亚投入资金只是第 3 段的一个细节，以偏概全。C 项 Tourism brings both wealth and trouble to Namibia——文中没有写旅游给纳米比亚带来麻烦，过度旅游的问题属于第 1 段的知名城市，张冠李戴。D 项 The other African countries should copy Namibia's way——原文没有号召其他非洲国家照搬，Kyte 只是建议游客把纳米比亚之旅和邻国游览结合起来，无中生有。\n**结论**：全文主要讲纳米比亚以恰当的方式发展旅游业。官方答案：B。",
           "handout": {
             "core": "主旨看末段 In conclusion：unique experiences + environmentally friendly growth → 发展方式恰当。",
             "trap": "C 项把知名城市的“过度旅游”问题安到了纳米比亚身上。",
@@ -3815,7 +3815,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "D篇 说明文 · 纳米比亚旅游业解题讲义",
         "corePoints": [
-          "结构：背景（知名城市过度旅游 vs. 新兴国家欢迎游客）→ 旅游业的重要性（数据）→ 例子纳米比亚（投资设施、推广活动）→ 优势（观赏野生动物、绿色旅游、暗夜星空、航空便利）→ 总结（独特体验 + 环保发展）。",
+          "结构：背景（知名城市过度旅游 vs. 新兴国家欢迎游客）→ 旅游业的重要性（数据）→ 例子纳米比亚（投资设施、开展旅游活动）→ 优势（观赏野生动物、绿色旅游、暗夜星空、航空便利）→ 总结（独特体验 + 环保发展）。",
           "代词和指代要还原：such rules（第 36 题）、One such country（指向游客敞开大门的国家）、This（指保护区模式）。",
           "推理题把选项拆成两个要素分别找依据：quiet nature ↔ least populated / less crowded；star-filled sky ↔ Dark Sky Reserve / the Milky Way。",
           "引语题注意“谁说的”：Joanna Reeve 讲观赏野生动物，Jarrod Kyte 讲需求增长、航空和线路建议，不要张冠李戴。",
@@ -4498,7 +4498,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A low grade or simple bad words can make them doubt their own value for a long time.",
-          "zh": "一次低分或几句简单的批评，就可能让他们在很长一段时间里怀疑自身的价值。",
+          "zh": "一次低分或简单几句不好听的话，就可能让他们在很长一段时间里怀疑自身的价值。",
           "words": [
             {
               "w": "grade",
@@ -4856,7 +4856,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Kitty: OK, I got it. [[47|What other rules are there?]]",
-          "zh": "Kitty：好的，我明白了。还有什么别的规定吗？",
+          "zh": "Kitty：好的，我明白了。还有哪些别的规定？",
           "words": [
             {
               "w": "I got it.",
@@ -5107,7 +5107,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "补全对话 · 根据答语反推问句（other rules）",
-          "analysis": "**① 空格位置**：对话第 5 轮，是 Kitty 的话；空后是 Nora 的回答，可以根据答语反推问句。\n**② 线索**：空前 Nora：“Every member must read one book every month. That's one of our rules.”（每个会员每个月必须读一本书。这是我们的规定之一。）Kitty：“OK, I got it.”（好的，我明白了。）空后 Nora：“Well, everyone has to take part in our discussions.”（嗯，每个人都必须参加我们的讨论。）——one of our rules 暗示还有别的规定；答语 everyone has to ...（每个人都必须……）正是另一条规定。\n**③ 代入验证**：A 项“What other rules are there?”（还有什么别的规定吗？）other rules 承接 one of our rules，答语正好补充第二条规定。连读：“这是我们的规定之一。”——“好的，我明白了。还有什么别的规定吗？”——“嗯，每个人都必须参加我们的讨论。”\n**④ 排除**：B 项问 Where（在哪里举办活动），应回答地点；C 项“Do you teach others to read?”和 D 项“Do you need to write after reading?”都是一般疑问句，应以 Yes / No 作答，而且答语讲的是“参加讨论”，与“教别人读书”“读后写作”都不对应。\n**结论**：答语是另一条规定，问句问“还有什么别的规定”。官方答案：A。",
+          "analysis": "**① 空格位置**：对话第 5 轮，是 Kitty 的话；空后是 Nora 的回答，可以根据答语反推问句。\n**② 线索**：空前 Nora：“Every member must read one book every month. That's one of our rules.”（每个会员每个月必须读一本书。这是我们的规定之一。）Kitty：“OK, I got it.”（好的，我明白了。）空后 Nora：“Well, everyone has to take part in our discussions.”（嗯，每个人都必须参加我们的讨论。）——one of our rules 暗示还有别的规定；答语 everyone has to ...（每个人都必须……）正是另一条规定。\n**③ 代入验证**：A 项“What other rules are there?”（还有哪些别的规定？）other rules 承接 one of our rules，答语正好补充第二条规定。连读：“这是我们的规定之一。”——“好的，我明白了。还有哪些别的规定？”——“嗯，每个人都必须参加我们的讨论。”\n**④ 排除**：B 项问 Where（在哪里举办活动），应回答地点；C 项“Do you teach others to read?”和 D 项“Do you need to write after reading?”都是一般疑问句，应以 Yes / No 作答，而且答语讲的是“参加讨论”，与“教别人读书”“读后写作”都不对应。\n**结论**：答语是另一条规定，问句问“还有哪些别的规定”。官方答案：A。",
           "handout": {
             "core": "one of our rules → What other rules ...?；答语 everyone has to ... 是第二条规定。",
             "trap": "C、D 是一般疑问句，答语没有 Yes / No，排除。",
@@ -5119,7 +5119,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 47 处：Kitty：好的，我明白了。______\nNora：嗯，每个人都必须参加我们的讨论。",
           "optionsZh": {
-            "A": "还有什么别的规定吗？",
+            "A": "还有哪些别的规定？",
             "B": "你们在哪里举办活动？",
             "C": "你们教别人阅读吗？",
             "D": "你们读完书后需要写东西吗？"
@@ -5355,7 +5355,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I had made great efforts to write when I came home at night [[52|after]] a long day at work, but my body and mind were actually too tired.",
-          "zh": "我曾努力在工作了漫长的一天、晚上回到家后坚持写作，但实际上我的身体和大脑都太累了。",
+          "zh": "在工作了漫长的一天之后，晚上回到家时，我曾付出很大的努力去写作，但实际上我的身体和大脑都太累了。",
           "words": [
             {
               "w": "make efforts to do sth",
@@ -5637,7 +5637,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My success may sound like a typical overnight story, but in reality it was far from [[60|sudden]].",
-          "zh": "我的成功听起来也许像一个典型的“一夜成名”的故事，但实际上它绝非一蹴而就。",
+          "zh": "我的成功听起来也许像一个典型的“一夜成名”的故事，但实际上它绝非突然得来。",
           "words": [
             {
               "w": "success",
@@ -5909,7 +5909,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "介词辨析 · 时间先后（after）",
-          "analysis": "**① 语境**：作者还在当律师时，曾努力在晚上回家后坚持写作，但身体和大脑都太累了。\n**② 空格要求**：介词，连接 came home at night 和 a long day at work（漫长的一天工作），表示两件事的先后关系；后文 too tired（太累了）说明他是先工作了一整天，再回家写作。\n**③ 逐项辨析**：A. as 作为——as a long day at work 说不通；B. after 在……之后——工作一整天之后晚上回家，符合时间顺序，也解释了为什么 too tired；C. for 为了——“为了漫长的一天工作而回家”不合逻辑；D. before 在……之前——晚上回家发生在一天工作“之前”，与常理和 too tired 都矛盾。只有 B 符合。\n**④ 代入验证**：I had made great efforts to write when I came home at night after a long day at work.（我曾努力在工作了漫长的一天、晚上回到家后坚持写作。）\n**结论**：填 after。官方答案：B。",
+          "analysis": "**① 语境**：作者还在当律师时，曾付出很大的努力，在晚上回家后写作，但身体和大脑都太累了。\n**② 空格要求**：介词，连接 came home at night 和 a long day at work（漫长的一天工作），表示两件事的先后关系；后文 too tired（太累了）说明他是先工作了一整天，再回家写作。\n**③ 逐项辨析**：A. as 作为——as a long day at work 说不通；B. after 在……之后——工作一整天之后晚上回家，符合时间顺序，也解释了为什么 too tired；C. for 为了——“为了漫长的一天工作而回家”不合逻辑；D. before 在……之前——晚上回家发生在一天工作“之前”，与常理和 too tired 都矛盾。只有 B 符合。\n**④ 代入验证**：I had made great efforts to write when I came home at night after a long day at work.（在工作了漫长的一天之后，晚上回到家时，我曾付出很大的努力去写作。）\n**结论**：填 after。官方答案：B。",
           "handout": {
             "core": "after a long day at work 忙碌了一整天之后；与后文 too tired 呼应。",
             "trap": "D 项 before 与“晚上回家”“太累了”在时间和逻辑上都矛盾。",
@@ -5919,7 +5919,7 @@ window.JINAN_PAPERS.push({
               "tired adj. 疲惫的"
             ]
           },
-          "stemZh": "第 52 空：我曾努力在晚上回家时写作，那是在单位忙了漫长的一天______",
+          "stemZh": "第 52 空：在工作了漫长的一天______，晚上回到家时，我曾付出很大的努力去写作",
           "optionsZh": {
             "A": "当……时；作为；因为",
             "B": "在……之后",
@@ -6003,7 +6003,7 @@ window.JINAN_PAPERS.push({
               "strictly adv. 严格地"
             ]
           },
-          "stemZh": "第 54 空：早上 7 点半，我在厨房的餐桌前坐下，定下了一个______，并严格要求自己遵守它。",
+          "stemZh": "第 54 空：早上 7 点半，我在厨房的餐桌前坐下，做了一个______，并严格要求自己遵守它。",
           "optionsZh": {
             "A": "决心；决定",
             "B": "错误",
@@ -6129,7 +6129,7 @@ window.JINAN_PAPERS.push({
               "short story 短篇小说"
             ]
           },
-          "stemZh": "第 57 空：在成为全职作家的第一年里，我______卖出了两篇短篇小说。",
+          "stemZh": "第 57 空：在成为全职作家的第一年里，我______卖出两篇短篇小说。",
           "optionsZh": {
             "A": "想要（want 的过去式）",
             "B": "提出；主动提供（offer 的过去式）",
@@ -6246,9 +6246,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 转折与同义（overnight ↔ sudden）",
-          "analysis": "**① 语境**：作者的成功听起来像“一夜成名”，但实际上……下文列举了被拒 30 次、一部小说写了四年、18 年后才真正突破等事实。\n**② 空格要求**：far from 后接形容词（或名词），意为“远非……”；but 表转折，空格词要与 overnight（一夜之间的）意思相近，被 far from 否定后，表示“绝不是一夜之间”。\n**③ 逐项辨析**：A. danger 危险——“远非危险”与上下文无关；B. wealth 财富——文中没有谈钱，far from wealth 与 overnight story 构不成转折；C. sudden 突然的——overnight ≈ sudden，far from sudden 意为“绝非一蹴而就”，与后文的长年努力相符；D. doubt 怀疑——far from doubt 不合逻辑。只有 C 符合。\n**④ 代入验证**：My success may sound like a typical overnight story, but in reality it was far from sudden.（我的成功听起来也许像一个典型的“一夜成名”的故事，但实际上它绝非一蹴而就。）\n**结论**：填 sudden。官方答案：C。",
+          "analysis": "**① 语境**：作者的成功听起来像“一夜成名”，但实际上……下文列举了被拒 30 次、一部小说写了四年、18 年后才真正突破等事实。\n**② 空格要求**：far from 后接形容词（或名词），意为“远非……”；but 表转折，空格词要与 overnight（一夜之间的）意思相近，被 far from 否定后，表示“绝不是一夜之间”。\n**③ 逐项辨析**：A. danger 危险——“远非危险”与上下文无关；B. wealth 财富——文中没有谈钱，far from wealth 与 overnight story 构不成转折；C. sudden 突然的——overnight ≈ sudden，far from sudden 意为“绝非突然得来”，与后文的长年努力相符；D. doubt 怀疑——far from doubt 不合逻辑。只有 C 符合。\n**④ 代入验证**：My success may sound like a typical overnight story, but in reality it was far from sudden.（我的成功听起来也许像一个典型的“一夜成名”的故事，但实际上它绝非突然得来。）\n**结论**：填 sudden。官方答案：C。",
           "handout": {
-            "core": "overnight（一夜之间的）≈ sudden；but ... far from sudden 表示“绝非一蹴而就”。",
+            "core": "overnight（一夜之间的）≈ sudden；but ... far from sudden 表示“绝非突然得来”。",
             "trap": "B 项 wealth：文中讲的是成功来得慢，不是有没有钱。",
             "vocab": [
               "overnight adj. 一夜之间的",
@@ -6289,7 +6289,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · 被动语态与语境（refused）",
-          "analysis": "**① 语境**：作者在证明自己的成功“绝非一蹴而就”，列举的都是艰难的经历。\n**② 空格要求**：was + 过去分词构成被动语态，表示他（的稿件）被怎样对待了 at least 30 times（至少 30 次）；要体现“挫折、艰难”。\n**③ 逐项辨析**：A. refused 拒绝——每发表一篇都至少被拒绝 30 次，体现成功之难；B. cheated 欺骗——“被骗 30 次”与投稿发表无关；C. accepted 接受——被接受 30 次就不是挫折了，与 far from sudden 矛盾，而且发表一篇小说也不需要被接受 30 次；D. praised 表扬——同样体现不出艰难。只有 A 符合。\n**④ 代入验证**：After I quit my job, for every story I published, I was refused at least 30 times.（辞职以后，我每发表一篇小说，都至少被拒绝过 30 次。）\n**结论**：填 refused。官方答案：A。",
+          "analysis": "**① 语境**：作者在证明自己的成功“绝非突然得来”，列举的都是艰难的经历。\n**② 空格要求**：was + 过去分词构成被动语态，表示他（的稿件）被怎样对待了 at least 30 times（至少 30 次）；要体现“挫折、艰难”。\n**③ 逐项辨析**：A. refused 拒绝——每发表一篇都至少被拒绝 30 次，体现成功之难；B. cheated 欺骗——“被骗 30 次”与投稿发表无关；C. accepted 接受——被接受 30 次就不是挫折了，与 far from sudden 矛盾，而且发表一篇小说也不需要被接受 30 次；D. praised 表扬——同样体现不出艰难。只有 A 符合。\n**④ 代入验证**：After I quit my job, for every story I published, I was refused at least 30 times.（辞职以后，我每发表一篇小说，都至少被拒绝过 30 次。）\n**结论**：填 refused。官方答案：A。",
           "handout": {
             "core": "上文 far from sudden → 列举挫折：被拒绝至少 30 次。",
             "trap": "C、D 两项是正面的经历，体现不出“成功来之不易”。",
@@ -6467,7 +6467,7 @@ window.JINAN_PAPERS.push({
               "give up 放弃"
             ]
           },
-          "stemZh": "第 65 空：有时候天赋并不是你与生俱来的东西，______ 是经过 20 年默默努力、永不放弃之后才显现出来的了不起的东西。",
+          "stemZh": "第 65 空：有时候天赋并不是你与生俱来的东西，______经过 20 年默默努力、永不放弃之后才显现出来的了不起的东西。",
           "optionsZh": {
             "A": "所以",
             "B": "但是；而是",
@@ -6630,7 +6630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This forces me to think again and make wiser choices.",
-          "zh": "这会促使我重新思考，做出更明智的选择。",
+          "zh": "这会迫使我重新思考，做出更明智的选择。",
           "words": [
             {
               "w": "force sb to do sth",
@@ -6695,7 +6695,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I also ask AI to help with job descriptions.",
-          "zh": "我还会请 AI 帮忙写职位描述。",
+          "zh": "我还会请 AI 在职位描述方面帮忙。",
           "words": [
             {
               "w": "help with",
@@ -6746,7 +6746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many questions [[70|were asked]] by AI until a good self-introduction finished.",
-          "zh": "AI 一连提了许多问题，直到一段出色的自我介绍完成为止。",
+          "zh": "许多问题由 AI 提出，直到一段好的自我介绍完成为止。",
           "words": [
             {
               "w": "until",
@@ -7024,7 +7024,8 @@ window.JINAN_PAPERS.push({
               "share sth with sb 和某人分享某物",
               "tip n. 窍门"
             ]
-          }
+          },
+          "stemZh": "第 66 空：现在我想和大家______ (share) 我的一些小窍门。"
         },
         {
           "id": "67",
@@ -7043,7 +7044,8 @@ window.JINAN_PAPERS.push({
               "different kinds of 不同种类的",
               "article n. 文章"
             ]
-          }
+          },
+          "stemZh": "第 67 空：我会让 AI 给我写出三种或五种不同______ (kind) 的文章。"
         },
         {
           "id": "68",
@@ -7062,7 +7064,8 @@ window.JINAN_PAPERS.push({
               "provide sb with sth 为某人提供某物",
               "example n. 例子"
             ]
-          }
+          },
+          "stemZh": "第 68 空：第二，我常常给 AI 提供______一些例子。"
         },
         {
           "id": "69",
@@ -7082,7 +7085,8 @@ window.JINAN_PAPERS.push({
               "practice v. 练习",
               "look for a job 找工作"
             ]
-          }
+          },
+          "stemZh": "第 69 空：我请 AI 陪我练习了______面试。"
         },
         {
           "id": "70",
@@ -7093,7 +7097,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般过去时的被动语态",
-          "analysis": "**① 句子结构**：主语是 Many questions（许多问题），空格作谓语；by AI 表示动作的执行者。\n**② 判断形式**：语态——问题是“被 AI 提出的”，句中有 by AI，用被动语态 be + 过去分词；时态——本句承接上一句的 Last year（去年），讲的是过去的事，用一般过去时；数——主语 questions 是复数，be 用 were。\n**③ 得出答案**：ask → were asked（一般过去时被动语态：were + 过去分词）。\n**④ 代入验证**：Many questions were asked by AI until a good self-introduction finished.（AI 一连提了许多问题，直到一段出色的自我介绍完成为止。）\n**结论**：官方答案：were asked。",
+          "analysis": "**① 句子结构**：主语是 Many questions（许多问题），空格作谓语；by AI 表示动作的执行者。\n**② 判断形式**：语态——问题是“被 AI 提出的”，句中有 by AI，用被动语态 be + 过去分词；时态——本句承接上一句的 Last year（去年），讲的是过去的事，用一般过去时；数——主语 questions 是复数，be 用 were。\n**③ 得出答案**：ask → were asked（一般过去时被动语态：were + 过去分词）。\n**④ 代入验证**：Many questions were asked by AI until a good self-introduction finished.（许多问题由 AI 提出，直到一段好的自我介绍完成为止。）\n**结论**：官方答案：were asked。",
           "handout": {
             "core": "主语是动作承受者 + by AI → 被动；Last year → 过去时；questions 复数 → were asked。",
             "trap": "主语是复数 questions，不要写成 was asked；也不要漏掉 be 动词只写 asked。",
@@ -7101,7 +7105,8 @@ window.JINAN_PAPERS.push({
               "self-introduction n. 自我介绍",
               "until conj. 直到……为止"
             ]
-          }
+          },
+          "stemZh": "第 70 空：许多问题由 AI ______ (ask)，直到一段好的自我介绍完成为止。"
         },
         {
           "id": "71",
@@ -7121,7 +7126,8 @@ window.JINAN_PAPERS.push({
               "performance n. 表现",
               "clear adj. 清楚的"
             ]
-          }
+          },
+          "stemZh": "第 71 空：我明白了：我给 AI 的问题越清楚，它的表现就会越______ (good)。"
         },
         {
           "id": "72",
@@ -7142,7 +7148,8 @@ window.JINAN_PAPERS.push({
               "work well 效果好",
               "brainstorm v. 头脑风暴"
             ]
-          }
+          },
+          "stemZh": "第 72 空：这意味着，______我给 AI 布置有不止一个答案的任务，比如提建议或头脑风暴，角色扮演就能发挥很好的作用。"
         },
         {
           "id": "73",
@@ -7162,7 +7169,8 @@ window.JINAN_PAPERS.push({
               "correct adj. 准确的",
               "comfortable adj. 舒服的"
             ]
-          }
+          },
+          "stemZh": "第 73 空：说“请”和“谢谢”也许不会______ (let) AI 变得更准确，……"
         },
         {
           "id": "74",
@@ -7182,7 +7190,8 @@ window.JINAN_PAPERS.push({
               "all in all 总而言之",
               "convenient adj. 方便的"
             ]
-          }
+          },
+          "stemZh": "第 74 空：总而言之，到目前为止，AI ______ (make) 我的生活和工作简单、方便了许多。"
         },
         {
           "id": "75",
@@ -7202,7 +7211,8 @@ window.JINAN_PAPERS.push({
               "heavily adv. 在很大程度上",
               "solve v. 解决"
             ]
-          }
+          },
+          "stemZh": "第 75 空：我已经______ (heavy) 依赖 AI 来安排时间……"
         }
       ],
       "handout": {
@@ -7273,7 +7283,8 @@ window.JINAN_PAPERS.push({
               "price n. 价格",
               "feel soft 摸起来柔软"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：30 元。它们摸起来很柔软。"
         },
         {
           "id": "77",
@@ -7328,7 +7339,8 @@ window.JINAN_PAPERS.push({
               "flower n. 花",
               "buy sth for sb / buy sb sth 给某人买某物"
             ]
-          }
+          },
+          "stemZh": "A：你妈妈生日那天，你给她买了什么特别的东西吗？\nB：是的，我买了。______。"
         },
         {
           "id": "78",
@@ -7388,7 +7400,8 @@ window.JINAN_PAPERS.push({
               "read stories to children 给孩子读故事",
               "be sure to do 一定会做"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，它们会的。它们将来一定会给父母们提供很大的帮助。"
         },
         {
           "id": "79",
@@ -7446,7 +7459,8 @@ window.JINAN_PAPERS.push({
               "be used for doing 被用来做",
               "sweep the floor 扫地"
             ]
-          }
+          },
+          "stemZh": "A：那台机器有什么用途？\nB：______。"
         },
         {
           "id": "80",
@@ -7488,7 +7502,8 @@ window.JINAN_PAPERS.push({
               "fix / repair / mend 修理",
               "bike / bicycle 自行车"
             ]
-          }
+          },
+          "stemZh": "A：嗨，Peter。昨晚 7 点我给你打了电话，你没有接。\nB：哦。______。"
         }
       ],
       "handout": {
@@ -7607,7 +7622,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第四步：写出选择——让家风真正“起作用”",
-            "detail": "用 But 转折：I remembered that honesty comes first in my family（我想起在我们家诚实永远放在第一位），that 引导宾语从句，从句里说的是一直不变的家风，可以用一般现在时 comes first。再用 so 引出行动：I told my father the truth。这一句把第 1 段的家风和故事扣在一起——不是“偶然说了实话”，而是“因为家风才说实话”。",
+            "detail": "用 But 转折：I remembered that honesty comes first in my family（我想起在我们家诚实是放在第一位的），that 引导宾语从句，从句里说的是一直不变的家风，可以用一般现在时 comes first。再用 so 引出行动：I told my father the truth。这一句把第 1 段的家风和故事扣在一起——不是“偶然说了实话”，而是“因为家风才说实话”。",
             "write": "But I remembered that honesty comes first in my family, so I told my father the truth.",
             "why": "这是全文的关键句：家风影响了“我”的选择，正是要点 2“践行家风”的核心。"
           },
@@ -7745,7 +7760,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "放在首位；最重要",
             "inEssay": "honesty comes first in my family",
-            "inEssayZh": "在我们家诚实永远放在第一位"
+            "inEssayZh": "在我们家诚实是放在第一位的"
           },
           {
             "w": "tell sb. the truth",
@@ -7829,7 +7844,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "But I remembered that honesty comes first in my family, so I told my father the truth.",
-            "zh": "但我想起在我们家诚实永远放在第一位，于是我把实情告诉了爸爸。",
+            "zh": "但我想起在我们家诚实是放在第一位的，于是我把实情告诉了爸爸。",
             "pattern": "But I remembered that …, so I …",
             "note": "写“想起某个道理而改变做法”，让价值观在故事中起作用。迁移：But I remembered that a promise is a promise, so I went to help him."
           },
@@ -7952,7 +7967,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But I remembered that honesty comes first in my family, so I told my father the truth.",
-          "zh": "但我想起在我们家诚实永远放在第一位，于是我把实情告诉了爸爸。",
+          "zh": "但我想起在我们家诚实是放在第一位的，于是我把实情告诉了爸爸。",
           "words": [
             {
               "w": "remember",

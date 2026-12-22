@@ -740,7 +740,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 孩子们的求助方式",
-          "analysis": "**① 读题**：细节理解题。题干问“妈妈生病时，Peter、Roberta 和 Phyllis 是怎样设法获得帮助的”，要找孩子们求助的具体做法。\n**② 定位**：第 2 段：“\"Please read this,\" Phyllis said, and put a letter into his hand.”（“请读一读这个。”Phyllis 说着，把一封信塞到他手里。）第 3 段：“It was from Peter.”（信是 Peter 写的。）第 5 段：“The letter was signed by Peter, Roberta and Phyllis.”（信的署名是三个孩子。）\n**③ 推理**：三个孩子写了一封信（署名是三个人）→ 由 Phyllis 在车站递给火车上的老绅士 → 信中请他买齐清单上的东西（Please get all the things on this list）→ 求助方式 = 选项 D By writing a letter to the old gentleman（给老绅士写信）。\n**④ 排除**：A 项“去见站长”——信中只是请老绅士把东西交给站长（give them to the station master），站长只负责转交，孩子们并没有向站长求助；B 项“在车站等爸爸”——信中说 Father is away, and we do not know where he lives，他们根本不知道爸爸在哪里；C 项“找一位更好的医生”——文中只说医生要求给妈妈一些特别的东西，没有另找医生。\n**结论**：孩子们是通过给老绅士写信来求助的。官方答案：D。",
+          "analysis": "**① 读题**：细节理解题。题干问“妈妈生病时，Peter、Roberta 和 Phyllis 是怎样设法获得帮助的”，要找孩子们求助的具体做法。\n**② 定位**：第 2 段：“\"Please read this,\" Phyllis said, and put a letter into his hand.”（“请读一读这个。”Phyllis 说着，把一封信放到了他手里。）第 3 段：“It was from Peter.”（信是 Peter 写的。）第 5 段：“The letter was signed by Peter, Roberta and Phyllis.”（信的署名是三个孩子。）\n**③ 推理**：三个孩子写了一封信（署名是三个人）→ 由 Phyllis 在车站递给火车上的老绅士 → 信中请他买齐清单上的东西（Please get all the things on this list）→ 求助方式 = 选项 D By writing a letter to the old gentleman（给老绅士写信）。\n**④ 排除**：A 项“去见站长”——信中只是请老绅士把东西交给站长（give them to the station master），站长只负责转交，孩子们并没有向站长求助；B 项“在车站等爸爸”——信中说 Father is away, and we do not know where he lives，他们根本不知道爸爸在哪里；C 项“找一位更好的医生”——文中只说医生要求给妈妈一些特别的东西，没有另找医生。\n**结论**：孩子们是通过给老绅士写信来求助的。官方答案：D。",
           "handout": {
             "core": "抓住故事中推动情节的关键动作：写信 → 递信 → 收到包裹。",
             "trap": "A 项 station master 在信中出现过，但他只是转交物品的人，不是求助对象。",
@@ -1037,7 +1037,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Please read this,\" Phyllis said, and put a letter into his hand.",
-          "zh": "“请读一读这个。”Phyllis 说着，把一封信塞到了他手里。",
+          "zh": "“请读一读这个。”Phyllis 说着，把一封信放到了他手里。",
           "words": [
             {
               "w": "put ... into ...",
@@ -1459,7 +1459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "\"The important thing is for Mother to feel better.\"",
-          "zh": "“最重要的是让妈妈好起来。”",
+          "zh": "“重要的是让妈妈好起来。”",
           "words": [
             {
               "w": "feel better",
@@ -1520,7 +1520,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "写作手法 · 开篇方式（对比引入）",
-          "analysis": "**① 读题**：写作手法题。问作者怎样开始这篇文章 → 看第 1 段开头几句用了什么方法。\n**② 定位**：第 1 段前两句：“Foreigners like growing flowers in the garden and enjoy the nice smell in spring. However, Chinese people prefer growing vegetables and get a harvest in autumn.”（外国人喜欢在花园里种花，在春天享受花香。然而，中国人更喜欢种菜，在秋天收获果实。）\n**③ 推理**：第 1 句写外国人种花，第 2 句用 However（然而）转到中国人种菜——把两种不同的事实放在一起对比，从而引出中国人的“种菜基因” → 选项 D By comparing different facts（通过对比不同的事实）。\n**④ 排除**：A 项“列举数字”——开头没有数字（750 kg 在第 4 段）；B 项“提出问题”——第 1 段没有问句；C 项“讲笑话”——第 1 段没有笑话。\n**结论**：文章用中外对比的方式开篇。官方答案：D。",
+          "analysis": "**① 读题**：写作手法题。问作者怎样开始这篇文章 → 看第 1 段开头几句用了什么方法。\n**② 定位**：第 1 段前两句：“Foreigners like growing flowers in the garden and enjoy the nice smell in spring. However, Chinese people prefer growing vegetables and get a harvest in autumn.”（外国人喜欢在花园里种花，在春天享受花的芬芳。然而，中国人更喜欢种菜，在秋天获得收成。）\n**③ 推理**：第 1 句写外国人种花，第 2 句用 However（然而）转到中国人种菜——把两种不同的事实放在一起对比，从而引出中国人的“种菜基因” → 选项 D By comparing different facts（通过对比不同的事实）。\n**④ 排除**：A 项“列举数字”——开头没有数字（750 kg 在第 4 段）；B 项“提出问题”——第 1 段没有问句；C 项“讲笑话”——第 1 段没有笑话。\n**结论**：文章用中外对比的方式开篇。官方答案：D。",
           "handout": {
             "core": "开篇方式题看第 1 段：A ..., However, B ... → 对比；有问号 → 提问；有数据 → 列数字。",
             "trap": "750 kg 是第 4 段的数字，不是开头的写法，不能选 A。",
@@ -1576,7 +1576,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "中国人有丰富的务农经验。",
             "B": "中国人已经在火星上种了土豆。",
-            "C": "中国士兵在岛礁上收获了 750 千克蔬菜。",
+            "C": "中国士兵在岛屿上收获了 750 千克蔬菜。",
             "D": "耶鲁大学的中国家长把长满杂草的荒地变成了菜地。"
           }
         },
@@ -1608,7 +1608,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "篇章结构 · 总—分—总",
-          "analysis": "**① 读题**：篇章结构题。先概括每段大意，再找出段落之间的关系，最后与四幅结构图比对。\n**② 定位**：第 1 段：“It is said that there is a \"vegetable gene\" in every Chinese person.”——提出中国人有“种菜基因”（总起）；第 2 段：耶鲁大学的中国家长把杂草地变成菜地；第 3 段：中国工人在非洲教当地人种地；第 4 段：南海岛礁的士兵在沙滩上收获 750 千克蔬菜；第 5 段：“Chinese people have grown vegetables all over the world”——总结，并展望在火星种土豆。\n**③ 推理**：第 2、3、4 段是三个并列的例子（美国、非洲、南海岛礁），共同说明第 1 段的观点；第 5 段把三个例子归结为“种到了世界各地” → 结构为 ① →（②③④ 并列）→ ⑤，即“总—分—总”。图 D：① 在最上方，向下分出 ②③④，再汇合到 ⑤，正好符合。\n**④ 排除**：图 A：①②③④ 并列后汇合到 ⑤，把总起的第 1 段错当成了分述；图 B：① 分出 ②③④⑤，把总结段 ⑤ 错当成了并列的例子（“总—分”结构）；图 C：①② 和 ③④ 两组汇合到 ⑤，与本文段落关系不符。\n**结论**：本文是“总—分—总”结构，对应图 D。官方答案：D。",
+          "analysis": "**① 读题**：篇章结构题。先概括每段大意，再找出段落之间的关系，最后与四幅结构图比对。\n**② 定位**：第 1 段：“It is said that there is a \"vegetable gene\" in every Chinese person.”——提出中国人有“种菜基因”（总起）；第 2 段：耶鲁大学的中国家长把杂草地变成菜地；第 3 段：中国工人在非洲教当地人种地；第 4 段：南海岛屿的士兵在沙滩上收获 750 千克蔬菜；第 5 段：“Chinese people have grown vegetables all over the world”——总结，并展望在火星种土豆。\n**③ 推理**：第 2、3、4 段是三个并列的例子（美国、非洲、南海岛屿），共同说明第 1 段的观点；第 5 段把三个例子归结为“种到了世界各地” → 结构为 ① →（②③④ 并列）→ ⑤，即“总—分—总”。图 D：① 在最上方，向下分出 ②③④，再汇合到 ⑤，正好符合。\n**④ 排除**：图 A：①②③④ 并列后汇合到 ⑤，把总起的第 1 段错当成了分述；图 B：① 分出 ②③④⑤，把总结段 ⑤ 错当成了并列的例子（“总—分”结构）；图 C：①② 和 ③④ 两组汇合到 ⑤，与本文段落关系不符。\n**结论**：本文是“总—分—总”结构，对应图 D。官方答案：D。",
           "handout": {
             "core": "先给每段写一个关键词（总起 / 美国 / 非洲 / 南海 / 全球），再看哪些段落是并列关系。",
             "trap": "第 5 段是对全文的总结，不是第四个例子，错把它当成分述会误选 B。",
@@ -1644,7 +1644,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "标题归纳 · 覆盖全文中心",
-          "analysis": "**① 读题**：标题归纳题。最佳标题要覆盖全文中心，不能只概括某一段。\n**② 定位**：第 1 段提出中国人有“vegetable gene”；第 2—4 段写中国人在美国、非洲、南海岛礁种菜；第 5 段总结：“Chinese people have grown vegetables all over the world, from Europe to Africa.”（中国人已经把蔬菜种到了世界各地，从欧洲到非洲。）\n**③ 推理**：全文中心 = 中国人的“种菜基因”（第 1 段）+ 种菜种到了世界各地（第 2—5 段）→ 选项 A The \"Vegetable Gene\" Goes Global（“种菜基因”走向全球）：go global（走向全球）= 原文 all over the world。\n**④ 排除**：B 项 Farming Skills of the Chinese People（中国人的种植技术）——文章没有具体介绍种植技术，也没有体现“走向世界”；C 项 Fresh Vegetables on Sandy Beaches（沙滩上的新鲜蔬菜）——只是第 4 段的内容，以偏概全；D 项 Chinese Workers Live Better in Africa（中国工人在非洲生活得更好）——第 3 段说的是中国工人帮助非洲人，不是自己生活得更好，与原文不符。\n**结论**：最能概括全文的标题是 A。官方答案：A。",
+          "analysis": "**① 读题**：标题归纳题。最佳标题要覆盖全文中心，不能只概括某一段。\n**② 定位**：第 1 段提出中国人有“vegetable gene”；第 2—4 段写中国人在美国、非洲、南海岛屿种菜；第 5 段总结：“Chinese people have grown vegetables all over the world, from Europe to Africa.”（中国人已经把蔬菜种到了世界各地，从欧洲到非洲。）\n**③ 推理**：全文中心 = 中国人的“种菜基因”（第 1 段）+ 种菜种到了世界各地（第 2—5 段）→ 选项 A The \"Vegetable Gene\" Goes Global（“种菜基因”走向全球）：go global（走向全球）= 原文 all over the world。\n**④ 排除**：B 项 Farming Skills of the Chinese People（中国人的种植技术）——文章没有具体介绍种植技术，也没有体现“走向世界”；C 项 Fresh Vegetables on Sandy Beaches（沙滩上的新鲜蔬菜）——只是第 4 段的内容，以偏概全；D 项 Chinese Workers Live Better in Africa（中国工人在非洲生活得更好）——第 3 段说的是中国工人帮助非洲人，不是自己生活得更好，与原文不符。\n**结论**：最能概括全文的标题是 A。官方答案：A。",
           "handout": {
             "core": "标题 = 核心话题（vegetable gene）+ 全文主线（all over the world → goes global）。",
             "trap": "C 项只对应一个例子，属于以偏概全。",
@@ -1708,7 +1708,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "C篇 中国人与种菜 · 说明文结构、标题与态度讲义",
         "corePoints": [
-          "全文结构：第 1 段对比引入（外国人种花 vs. 中国人种菜），提出“种菜基因” → 第 2—4 段三个并列例子（耶鲁大学、非洲、南海岛礁）→ 第 5 段总结并展望（世界各地 → 火星），是典型的“总—分—总”。",
+          "全文结构：第 1 段对比引入（外国人种花 vs. 中国人种菜），提出“种菜基因” → 第 2—4 段三个并列例子（耶鲁大学、非洲、南海岛屿）→ 第 5 段总结并展望（世界各地 → 火星），是典型的“总—分—总”。",
           "结构图题：先给每段写关键词，再判断哪些段落并列；总结段不能当成分述。",
           "NOT 题：区分事实（已经发生）与展望（Perhaps ... will ...），选项改了时态就可能变成“非事实”。",
           "标题题：覆盖全文（vegetable gene + all over the world），排除只对应一段的选项。",
@@ -1754,7 +1754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, Chinese people prefer growing vegetables and get a harvest in autumn.",
-          "zh": "然而，中国人更喜欢种菜，在秋天收获果实。",
+          "zh": "然而，中国人更喜欢种菜，在秋天获得收成。",
           "words": [
             {
               "w": "however",
@@ -1914,7 +1914,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To help change the situation, these Chinese parents worked together and finally turned weeds into vegetables.",
-          "zh": "为了改变这种状况，这些中国家长齐心协力，最终把长满杂草的荒地变成了菜地。",
+          "zh": "为了帮助改变这种状况，这些中国家长齐心协力，最终把长满杂草的荒地变成了菜地。",
           "words": [
             {
               "w": "situation",
@@ -2049,7 +2049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All kinds of fruits and vegetables have been grown in Africa, and many local families now eat fresh greens they have never had before.",
-          "zh": "各种各样的水果和蔬菜已经在非洲种了出来，许多当地家庭现在吃上了他们以前从未吃过的新鲜蔬菜。",
+          "zh": "各种各样的水果和蔬菜已经在非洲种了出来，许多当地家庭现在吃上了他们以前从未吃过的新鲜的绿叶蔬菜。",
           "words": [
             {
               "w": "all kinds of",
@@ -2083,7 +2083,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The soldiers (士兵) on the islands of the South China Sea also tried to make a vegetable garden.",
-          "zh": "南海岛礁上的士兵们也尝试开辟一个菜园。",
+          "zh": "南海岛屿上的士兵们也尝试开辟一个菜园。",
           "words": [
             {
               "w": "soldier",
@@ -2983,7 +2983,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "We had to learn rules.",
-          "zh": "我们必须学习规则。"
+          "zh": "我们当初必须学习规则。"
         },
         {
           "key": "B",
@@ -3040,7 +3040,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾承上启下（rule 复现）",
-          "analysis": "**① 空格位置**：第 2 段段尾，承上启下：既要接上句“We had to learn how to do it.”，又要引出第 3 段的话题“规则”。\n**② 线索**：空前句：“But it wasn't always that way. We had to learn how to do it.”（但情况并非一直如此。我们当初必须学习怎样交谈。）空后（第 3 段首句）：“What's the most basic rule of having a successful conversation?”（成功交谈最基本的规则是什么？）——rule 是下一段的关键词。\n**③ 代入验证**：A 项“We had to learn rules.”（我们必须学习规则。）与前句 We had to learn ... 句式一致，进一步说明要学什么；rules 又与下段首句 the most basic rule 原词复现。连读：我们当初必须学习怎样交谈。我们必须学习规则。成功交谈最基本的规则是什么？衔接自然。\n**④ 排除**：D 项“Turn-taking doesn't come naturally.”虽然也有“不是天生就会”的意思，但没有提到 rule，引不出下段的“规则”；而且“轮流说话”这条规则要到第 3 段才被引出，D 项放在第 5 段段首（第 45 空）更合适。\n**结论**：A 项承上（learn）启下（rule）。官方答案：A。",
+          "analysis": "**① 空格位置**：第 2 段段尾，承上启下：既要接上句“We had to learn how to do it.”，又要引出第 3 段的话题“规则”。\n**② 线索**：空前句：“But it wasn't always that way. We had to learn how to do it.”（但情况并非一直如此。我们当初必须学习怎样交谈。）空后（第 3 段首句）：“What's the most basic rule of having a successful conversation?”（成功交谈最基本的规则是什么？）——rule 是下一段的关键词。\n**③ 代入验证**：A 项“We had to learn rules.”（我们当初必须学习规则。）与前句 We had to learn ... 句式一致，进一步说明要学什么；rules 又与下段首句 the most basic rule 原词复现。连读：我们当初必须学习怎样交谈。我们当初必须学习规则。成功交谈最基本的规则是什么？衔接自然。\n**④ 排除**：D 项“Turn-taking doesn't come naturally.”虽然也有“不是天生就会”的意思，但没有提到 rule，引不出下段的“规则”；而且“轮流说话”这条规则要到第 3 段才被引出，D 项放在第 5 段段首（第 45 空）更合适。\n**结论**：A 项承上（learn）启下（rule）。官方答案：A。",
           "handout": {
             "core": "段尾空要兼顾下一段首句：rules ↔ the most basic rule 原词复现。",
             "trap": "D 项与前句意思相近，但不能引出下段的 rule，留给第 45 空。",
@@ -3074,7 +3074,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 场景衔接（it 指代 + say 复现）",
-          "analysis": "**① 空格位置**：第 4 段段中，在设想的场景之后，引出“每个人都需要有发言机会”。\n**② 线索**：空前句：“Imagine: you're in the street talking to three other people about the latest film Dear You.”（想象一下：你在街上和另外三个人聊着最新的电影 Dear You。）空后句：“If it's going to be a successful conversation, then all four of you need to get the chance to have your say.”（如果要让这次交谈成功，你们四个人都需要有机会发表自己的看法。）\n**③ 代入验证**：E 项“Everyone has got something to say about it.”（每个人对它都有话要说。）it 指前句的电影 Dear You；something to say 与后句 have your say 呼应：正因为每个人都有话要说，所以四个人都需要发言的机会。连读通顺。\n**④ 排除**：C 项“Some people are always cutting in.”（总有人插话）——设想的场景里还没有人插话，后句讲的是“每个人都需要发言机会”，C 与之衔接不上，而且没有与电影呼应的内容；B 项已用于第 43 空。\n**结论**：E 项中 it 指电影，say 与后文 have your say 呼应。官方答案：E。",
+          "analysis": "**① 空格位置**：第 4 段段中，在设想的场景之后，引出“每个人都需要有发言机会”。\n**② 线索**：空前句：“Imagine: you're in the street talking to three other people about the latest film Dear You.”（想象一下：你在街上和另外三个人聊着最新的电影《给阿嬷的情书》（Dear You）。）空后句：“If it's going to be a successful conversation, then all four of you need to get the chance to have your say.”（如果要让这次交谈成功，你们四个人都需要有机会发表自己的看法。）\n**③ 代入验证**：E 项“Everyone has got something to say about it.”（每个人对它都有话要说。）it 指前句的电影 Dear You；something to say 与后句 have your say 呼应：正因为每个人都有话要说，所以四个人都需要发言的机会。连读通顺。\n**④ 排除**：C 项“Some people are always cutting in.”（总有人插话）——设想的场景里还没有人插话，后句讲的是“每个人都需要发言机会”，C 与之衔接不上，而且没有与电影呼应的内容；B 项已用于第 43 空。\n**结论**：E 项中 it 指电影，say 与后文 have your say 呼应。官方答案：E。",
           "handout": {
             "core": "代词 it 指前句的电影；something to say ↔ have your say 关键词复现。",
             "trap": "C 项 cutting in 看似与对话有关，但与“四个人都要有机会发言”衔接不上。",
@@ -3153,7 +3153,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We use language for all kinds of reasons, but the major one is to talk to each other.",
-          "zh": "我们出于各种各样的原因使用语言，但最主要的原因是彼此交谈。",
+          "zh": "我们出于各种各样的原因使用语言，但主要的原因是彼此交谈。",
           "words": [
             {
               "w": "language",
@@ -3331,7 +3331,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|We had to learn rules.]]",
-          "zh": "我们必须学习规则。",
+          "zh": "我们当初必须学习规则。",
           "words": [
             {
               "w": "rule",
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Imagine: you're in the street talking to three other people about the latest film Dear You.",
-          "zh": "想象一下：你在街上和另外三个人聊着最新的电影 Dear You。",
+          "zh": "想象一下：你在街上和另外三个人聊着最新的电影《给阿嬷的情书》（Dear You）。",
           "words": [
             {
               "w": "imagine",
@@ -3602,7 +3602,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "They hear their mother talking… they coo or babble… the mother replies… they coo or babble again… the mother replies again.",
-          "zh": "他们听到妈妈说话……就咿咿呀呀地出声……妈妈回应……他们又咿咿呀呀……妈妈再回应。",
+          "zh": "他们听到妈妈说话……就发出咕咕声或咿咿呀呀的声音……妈妈回应……他们又发出咕咕声或咿咿呀呀的声音……妈妈再回应。",
           "words": [
             {
               "w": "coo",
@@ -4451,7 +4451,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词短语辨析 · look at",
-          "analysis": "**① 语境**：妈妈把“我”领进房间，一边指着墙（墙上是“我”的画）一边说话，接着说“你擅长画画”。\n**② 空格要求**：空格是动词短语，位于祈使句句首；要与 pointed to my walls（指着墙）这一动作配合，让“我”注意墙上的画。\n**③ 逐项辨析**：A. Look at 看——妈妈指着墙让“我”看看自己的画，从而引出“你擅长画画”；B. Look for 寻找——画就在墙上，不需要寻找；C. Give out 分发——不合语境；D. Give away 赠送——妈妈并不是让“我”把画送人。只有 A 符合。\n**④ 代入验证**：\"Look at all your paintings,\" Mom said, as she pointed to my walls.（“看看你画的这些画。”妈妈一边指着墙一边说。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：妈妈把“我”领进房间，一边指着墙（墙上是“我”的画）一边说话，接着说“你擅长画画”。\n**② 空格要求**：空格是动词短语，位于祈使句句首；要与 pointed to my walls（指着墙）这一动作配合，让“我”注意墙上的画。\n**③ 逐项辨析**：A. Look at 看——妈妈指着墙让“我”看看自己的画，从而引出“你擅长画画”；B. Look for 寻找——画就在墙上，不需要寻找；C. Give out 分发——不合语境；D. Give away 赠送——妈妈并不是让“我”把画送人。只有 A 符合。\n**④ 代入验证**：\"Look at all your paintings,\" Mom said, as she pointed to my walls.（“看看你画的所有这些画。”妈妈一边指着我房间的墙一边说。）\n**结论**：官方答案：A。",
           "handout": {
             "core": "pointed to my walls（指着墙）→ Look at（看）。",
             "trap": "look for 强调“找”的过程，画就在眼前，不用找。",
@@ -4461,7 +4461,7 @@ window.JINAN_PAPERS.push({
               "painting n. 画；绘画作品"
             ]
           },
-          "stemZh": "第 56 空：“______你画的这些画。”妈妈一边指着我房间的墙一边说。",
+          "stemZh": "第 56 空：“______你画的所有这些画。”妈妈一边指着我房间的墙一边说。",
           "optionsZh": {
             "A": "看",
             "B": "寻找",
@@ -4703,7 +4703,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "形容词辨析 · be pleased with",
-          "analysis": "**① 语境**：舞台（布景）看起来非常棒，“我”对自己完成的所有工作感到……\n**② 空格要求**：空格是形容词，与 with 搭配；so ... that ... 表示前因后果：舞台很棒 → “我”很满意。\n**③ 逐项辨析**：A. pleased 满意的——be pleased with 对……满意，舞台很棒所以满意；B. bored 厌倦的——与“舞台很棒”的结果相反；C. busy 忙碌的——be busy with 忙于，但工作已经做完（I'd done 是过去完成时），演出当晚不再忙于布景；D. patient 耐心的——be patient with 多用于“对人有耐心”，不合语境。只有 A 符合。\n**④ 代入验证**：The stage looked so great that I was very pleased with all the work that I'd done.（舞台看起来棒极了，我对自己所做的一切工作都非常满意。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：舞台（布景）看起来非常棒，“我”对自己完成的所有工作感到……\n**② 空格要求**：空格是形容词，与 with 搭配；so ... that ... 表示前因后果：舞台很棒 → “我”很满意。\n**③ 逐项辨析**：A. pleased 满意的——be pleased with 对……满意，舞台很棒所以满意；B. bored 厌倦的——与“舞台很棒”的结果相反；C. busy 忙碌的——be busy with 忙于，但工作已经做完（I'd done 是过去完成时），演出当晚不再忙于布景；D. patient 耐心的——be patient with 多用于“对人有耐心”，不合语境。只有 A 符合。\n**④ 代入验证**：The stage looked so great that I was very pleased with all the work that I'd done.（舞台看起来棒极了，所以我对自己所做的一切工作都非常满意。）\n**结论**：官方答案：A。",
           "handout": {
             "core": "The stage looked so great → be pleased with（对……满意）。",
             "trap": "busy 也能和 with 搭配，但 I'd done 说明工作已经完成。",
@@ -4713,7 +4713,7 @@ window.JINAN_PAPERS.push({
               "be busy with 忙于"
             ]
           },
-          "stemZh": "第 62 空：舞台看起来棒极了，我对自己所做的一切工作都非常______。",
+          "stemZh": "第 62 空：舞台看起来棒极了，所以我对自己所做的一切工作都非常______。",
           "optionsZh": {
             "A": "满意的；高兴的",
             "B": "厌倦的",
@@ -4829,7 +4829,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 情感（be proud to do sth）",
-          "analysis": "**① 语境**：“我”看到观众席里的妈妈正微笑着鼓掌，想到妈妈看到“我”站在台上一定很……，“我”也因此很开心。\n**② 空格要求**：空格是形容词，构成 be + adj. + to do 结构，表达妈妈看到孩子上台时的感受；线索 smiling and clapping（微笑、鼓掌）和 I was happy to know that（我很开心）说明是积极的情感。\n**③ 逐项辨析**：A. effective 有效的——形容方法、措施，不形容人的情感；B. nervous 紧张的——妈妈在微笑鼓掌，并不紧张；C. proud 自豪的——孩子凭自己的特长被请上台接受掌声，妈妈自然感到自豪，be proud to do sth；D. tired 疲倦的——与微笑鼓掌不符。只有 C 符合。\n**④ 代入验证**：I thought she was proud to see me on stage.（我想，看到我站在舞台上，她一定很自豪。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：“我”看到观众席里的妈妈正微笑着鼓掌，想到妈妈看到“我”站在台上一定很……，“我”也因此很开心。\n**② 空格要求**：空格是形容词，构成 be + adj. + to do 结构，表达妈妈看到孩子上台时的感受；线索 smiling and clapping（微笑、鼓掌）和 I was happy to know that（我很开心）说明是积极的情感。\n**③ 逐项辨析**：A. effective 有效的——形容方法、措施，不形容人的情感；B. nervous 紧张的——妈妈在微笑鼓掌，并不紧张；C. proud 自豪的——孩子凭自己的特长被请上台接受掌声，妈妈自然感到自豪，be proud to do sth；D. tired 疲倦的——与微笑鼓掌不符。只有 C 符合。\n**④ 代入验证**：I thought she was proud to see me on stage.（我想，看到我站在舞台上，她感到很自豪。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "smiling and clapping + see me on stage → proud（自豪的）。",
             "trap": "nervous 是前文“我”自己的担心，不是此时妈妈的感受。",
@@ -5164,7 +5164,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"[[56|Look at]] all your paintings,\" Mom said, as she pointed to my walls.",
-          "zh": "“看看你画的这些画。”妈妈一边指着我房间的墙一边说。",
+          "zh": "“看看你画的所有这些画。”妈妈一边指着我房间的墙一边说。",
           "words": [
             {
               "w": "look at",
@@ -5347,7 +5347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "The stage looked so great that I was very [[62|pleased]] with all the work that I'd done.",
-          "zh": "舞台看起来棒极了，我对自己所做的一切工作都非常满意。",
+          "zh": "舞台看起来棒极了，所以我对自己所做的一切工作都非常满意。",
           "words": [
             {
               "w": "so ... that ...",
@@ -5398,7 +5398,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "As I walked away backstage, Ms. Lopez came up to me and said, \"On stage, Dion!\"",
-          "zh": "我正要往后台走去时，Lopez 老师走到我面前说：“Dion，上台来！”",
+          "zh": "我正往后台走去时，Lopez 老师走到我面前说：“Dion，上台来！”",
           "words": [
             {
               "w": "backstage",
@@ -5478,7 +5478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "I thought she was [[65|proud]] to see me on stage.",
-          "zh": "我想，看到我站在舞台上，她一定很自豪。",
+          "zh": "我想，看到我站在舞台上，她感到很自豪。",
           "words": [
             {
               "w": "be proud to do sth",
@@ -5497,7 +5497,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "And I was happy to know that.",
-          "zh": "知道这一点，我很开心。",
+          "zh": "而知道这一点，我很开心。",
           "words": []
         }
       ]
@@ -5525,7 +5525,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般现在时被动（be seen as）",
-          "analysis": "**① 句子结构**：主语是 Huang Xuhua，空格是谓语动词，as a national hero 说明“被看作什么”；句首 As one of the greatest pioneers ... 是状语（作为……之一）。\n**② 判断形式**：语态：黄旭华是“被人们看作”民族英雄，主语是动作的承受者，用被动语态 be seen as（被视为）。时态：这是人们至今公认的评价（末句 The hero will live on in our hearts），陈述现在的客观事实用一般现在时。主语 Huang Xuhua 是第三人称单数，be 用 is。\n**③ 得出答案**：see → 过去分词 seen → 一般现在时被动语态 is seen。\n**④ 代入验证**：As one of the greatest pioneers in developing China's first nuclear submarine, Huang Xuhua is seen as a national hero.（作为研制中国第一艘核潜艇最伟大的先驱之一，黄旭华被视为民族英雄。）\n**结论**：官方答案：is seen。",
+          "analysis": "**① 句子结构**：主语是 Huang Xuhua，空格是谓语动词，as a national hero 说明“被看作什么”；句首 As one of the greatest pioneers ... 是状语（作为……之一）。\n**② 判断形式**：语态：黄旭华是“被人们看作”民族英雄，主语是动作的承受者，用被动语态 be seen as（被视为）。时态：这是人们至今公认的评价（末句 The hero will live on in our hearts），陈述现在的客观事实用一般现在时。主语 Huang Xuhua 是第三人称单数，be 用 is。\n**③ 得出答案**：see → 过去分词 seen → 一般现在时被动语态 is seen。\n**④ 代入验证**：As one of the greatest pioneers in developing China's first nuclear submarine, Huang Xuhua is seen as a national hero.（作为研制中国第一艘核潜艇最伟大的开拓者之一，黄旭华被视为民族英雄。）\n**结论**：官方答案：is seen。",
           "handout": {
             "core": "主语是动作承受者 → 被动 be done；评价至今有效 → 一般现在时 is seen。",
             "trap": "不要填主动形式 sees，也不要因为他已经去世就填 was seen：“被视为英雄”是现在仍然成立的评价。",
@@ -5534,7 +5534,8 @@ window.JINAN_PAPERS.push({
               "pioneer n. 先驱",
               "national hero 民族英雄"
             ]
-          }
+          },
+          "stemZh": "第 66 空：作为研制中国第一艘核潜艇最伟大的开拓者之一，黄旭华______ (see) 为民族英雄。"
         },
         {
           "id": "67",
@@ -5553,7 +5554,8 @@ window.JINAN_PAPERS.push({
               "unluckily adv. 不幸地",
               "leave us 离开我们（委婉表示去世）"
             ]
-          }
+          },
+          "stemZh": "第 67 空：不幸的是，他______ 2025 年 2 月 6 日离开了我们。"
         },
         {
           "id": "68",
@@ -5573,7 +5575,8 @@ window.JINAN_PAPERS.push({
               "push sb to do sth 促使某人做某事",
               "childhood n. 童年"
             ]
-          }
+          },
+          "stemZh": "第 68 空：这些悲伤的______ (memory) 促使他努力学习。"
         },
         {
           "id": "69",
@@ -5593,7 +5596,8 @@ window.JINAN_PAPERS.push({
               "protect v. 保护；保卫",
               "nation n. 国家"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他想用自己的知识______ (protect) 国家。"
         },
         {
           "id": "70",
@@ -5613,7 +5617,8 @@ window.JINAN_PAPERS.push({
               "accept v. 接受",
               "challenging adj. 有挑战性的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：20 世纪 50 年代，……黄旭华______ (brave) 接受了这项任务。"
         },
         {
           "id": "71",
@@ -5633,7 +5638,8 @@ window.JINAN_PAPERS.push({
               "devoted adj. 全心全意的",
               "own v. 拥有"
             ]
-          }
+          },
+          "stemZh": "第 71 空：中国人拥有这样一位全身心奉献的科学家，是一件______ (inspire) 的事。"
         },
         {
           "id": "72",
@@ -5655,7 +5661,8 @@ window.JINAN_PAPERS.push({
               "keep ... from doing 使……不做某事",
               "cut off 切断"
             ]
-          }
+          },
+          "stemZh": "第 72 空：为了不让______任务被外界知道，他和整个团队切断了与外界的联系，甚至与家人也断了联系。"
         },
         {
           "id": "73",
@@ -5675,7 +5682,8 @@ window.JINAN_PAPERS.push({
               "protect oneself 保护自己",
               "manage to do sth 设法做成某事"
             ]
-          }
+          },
+          "stemZh": "第 73 空：我们终于拥有了如此强大的武器来保护______ (we)。"
         },
         {
           "id": "74",
@@ -5687,7 +5695,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 让步状语从句（Although / Though）",
-          "analysis": "**① 句子结构**：逗号前后是两个完整的句子（Huang had many achievements / he still continued his exploration ...），中间没有连词，空格需要一个连词来引导前面的从句。\n**② 判断形式**：逻辑关系：“取得了许多成就”与“仍然继续探索、没有止步”是让步关系（虽然……但仍然……），后句的 still 是明显标志。表让步用 although / though；英语中 although / though 不能与 but 连用，本句后半没有 but，正好用 although。空格在句首，首字母大写。\n**③ 得出答案**：让步状语从句 → Although（Though 也正确）。\n**④ 代入验证**：Although Huang had many achievements, he still continued his exploration in the scientific world instead of stopping.（虽然黄旭华取得了许多成就，但他并没有止步，而是继续在科学世界里探索。）\n**结论**：官方答案：Although（Though 亦可）。",
+          "analysis": "**① 句子结构**：逗号前后是两个完整的句子（Huang had many achievements / he still continued his exploration ...），中间没有连词，空格需要一个连词来引导前面的从句。\n**② 判断形式**：逻辑关系：“取得了许多成就”与“仍然继续探索、没有停下来”是让步关系（虽然……但仍然……），后句的 still 是明显标志。表让步用 although / though；英语中 although / though 不能与 but 连用，本句后半没有 but，正好用 although。空格在句首，首字母大写。\n**③ 得出答案**：让步状语从句 → Although（Though 也正确）。\n**④ 代入验证**：Although Huang had many achievements, he still continued his exploration in the scientific world instead of stopping.（虽然黄旭华取得了许多成就，他仍然继续在科学世界里探索，而不是停下来。）\n**结论**：官方答案：Although（Though 亦可）。",
           "handout": {
             "core": "两个分句之间缺连词 + 意思相反相让 + 后句有 still → Although / Though。",
             "trap": "不要填 But：although 和 but 不能同时使用，而且空格在从句开头。",
@@ -5696,7 +5704,8 @@ window.JINAN_PAPERS.push({
               "exploration n. 探索",
               "instead of 而不是"
             ]
-          }
+          },
+          "stemZh": "第 74 空：______黄旭华取得了许多成就，他仍然继续在科学世界里探索，而不是停下来。"
         },
         {
           "id": "75",
@@ -5716,7 +5725,8 @@ window.JINAN_PAPERS.push({
               "medal n. 奖章；勋章",
               "live on 永存"
             ]
-          }
+          },
+          "stemZh": "第 75 空：黄旭华的辛勤付出为他______ (win) 2019 年的“共和国勋章”。"
         }
       ],
       "handout": {
@@ -5769,7 +5779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As one of the greatest pioneers in developing China's first nuclear submarine (核潜艇), Huang Xuhua [[66|is seen]] as a national hero.",
-          "zh": "作为研制中国第一艘核潜艇最伟大的先驱之一，黄旭华被视为民族英雄。",
+          "zh": "作为研制中国第一艘核潜艇最伟大的开拓者之一，黄旭华被视为民族英雄。",
           "words": [
             {
               "w": "develop",
@@ -6196,7 +6206,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[74|Although]] Huang had many achievements, he still continued his exploration in the scientific world instead of stopping.",
-          "zh": "虽然黄旭华取得了许多成就，但他并没有止步，而是继续在科学世界里探索。",
+          "zh": "虽然黄旭华取得了许多成就，他仍然继续在科学世界里探索，而不是停下来。",
           "words": [
             {
               "w": "although",
@@ -6357,7 +6367,8 @@ window.JINAN_PAPERS.push({
               "How long ...? 多长时间",
               "for three years 三年之久"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 我拥有它已经三年了。"
         },
         {
           "id": "77",
@@ -6391,7 +6402,8 @@ window.JINAN_PAPERS.push({
               "flashcard n. 抽认卡",
               "by doing sth 通过做某事"
             ]
-          }
+          },
+          "stemZh": "A: Cathy 是怎样学习英语的？\nB: ______。"
         },
         {
           "id": "78",
@@ -6424,7 +6436,8 @@ window.JINAN_PAPERS.push({
               "at 7 o'clock last night 昨晚 7 点",
               "was / were doing 过去进行时"
             ]
-          }
+          },
+          "stemZh": "A: 昨晚 7 点 Frank 正在做什么？\nB: ______。"
         },
         {
           "id": "79",
@@ -6465,7 +6478,8 @@ window.JINAN_PAPERS.push({
               "turn left 向左转",
               "the way to ... 去……的路"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 当然可以。直走，然后左转。你会看到它的。"
         },
         {
           "id": "80",
@@ -6493,7 +6507,8 @@ window.JINAN_PAPERS.push({
               "be used for 被用于……",
               "be used to do 被用来做……"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它们被用来帮助人们看得更清楚。"
         }
       ],
       "handout": {
@@ -6644,7 +6659,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, I keep a mistake notebook.",
-          "zh": "第一，我准备了一个错题本。",
+          "zh": "第一，我坚持整理错题本。",
           "words": [
             {
               "w": "mistake notebook",
@@ -7040,9 +7055,9 @@ window.JINAN_PAPERS.push({
             "w": "mistake notebook",
             "pos": "n.",
             "zh": "错题本",
-            "note": "keep a mistake notebook 准备一个错题本",
+            "note": "keep a mistake notebook 整理错题本",
             "inEssay": "I keep a mistake notebook",
-            "inEssayZh": "我准备了一个错题本"
+            "inEssayZh": "我坚持整理错题本"
           },
           {
             "w": "whenever",

@@ -4419,7 +4419,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "valuable adj. 宝贵的；有价值的"
             ]
-          }
+          },
+          "stemZh": "这种神奇的布，也就是“丝绸”，如此______ (value)，以至于人们把它叫作“中国的黄金”。"
         },
         {
           "id": "67",
@@ -4437,7 +4438,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "build a link 架起桥梁/纽带"
             ]
-          }
+          },
+          "stemZh": "它被带到了西方国家，因为一条特别的路在中国和西方之间______ (build) 联系。"
         },
         {
           "id": "68",
@@ -4456,7 +4458,8 @@ window.JINAN_PAPERS.push({
               "officer n. 官员；军官",
               "Central Asia 中亚"
             ]
-          }
+          },
+          "stemZh": "在汉朝，一位勇敢的______ (office) 张骞向西旅行，最远到了中亚，并把丝绸带到了那里。"
         },
         {
           "id": "69",
@@ -4474,7 +4477,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in return 作为回报"
             ]
-          }
+          },
+          "stemZh": "随着岁月流逝，丝绸变得如此重要，以至于从中国到欧洲的贸易之路得到了______ (it) 名字——丝绸之路。"
         },
         {
           "id": "70",
@@ -4492,7 +4496,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "not only... but also... 不仅……而且……"
             ]
-          }
+          },
+          "stemZh": "丝绸之路不仅是一条贸易线路，它______成了分享思想、技术和文化的一种途径。"
         },
         {
           "id": "71",
@@ -4510,7 +4515,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "learn from 向……学习"
             ]
-          }
+          },
+          "stemZh": "最重要的是，丝绸之路帮助不同的文化互相学习（learn ______ each other）。"
         },
         {
           "id": "72",
@@ -4528,7 +4534,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "ancient adj. 古老的"
             ]
-          }
+          },
+          "stemZh": "艺术、音乐，甚至语言，都沿着这条古老的道路______ (share)。"
         },
         {
           "id": "73",
@@ -4547,7 +4554,8 @@ window.JINAN_PAPERS.push({
               "civilization n. 文明",
               "combine v. 结合；融合"
             ]
-          }
+          },
+          "stemZh": "它也让来自不同地区的人们一起______ (work)，在沿途创造出灿烂的文明。"
         },
         {
           "id": "74",
@@ -4565,7 +4573,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "teach sb. a lesson 给某人上一课/教训"
             ]
-          }
+          },
+          "stemZh": "丝绸之路的故事给我们上了关于联系的______课。"
         },
         {
           "id": "75",
@@ -4584,7 +4593,8 @@ window.JINAN_PAPERS.push({
               "widely adv. 广泛地",
               "cross-cultural adj. 跨文化的"
             ]
-          }
+          },
+          "stemZh": "它向我们展示了贸易怎样能让人们一直______ (wide) 交流，并增进跨文化的理解。"
         }
       ],
       "translation": [
@@ -4931,7 +4941,8 @@ window.JINAN_PAPERS.push({
               "used to do sth. 过去常常/曾经……",
               "long hair 长发"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。不过现在她的头发是短的。"
         },
         {
           "id": "77",
@@ -4967,7 +4978,8 @@ window.JINAN_PAPERS.push({
               "suit n. 西装；套装",
               "graduation ceremony 毕业典礼"
             ]
-          }
+          },
+          "stemZh": "A：毕业典礼我应该穿什么？\nB：______。"
         },
         {
           "id": "78",
@@ -5027,7 +5039,8 @@ window.JINAN_PAPERS.push({
               "bin / dustbin 垃圾桶",
               "responsible adj. 有责任心的"
             ]
-          }
+          },
+          "stemZh": "A：看！______。\nB：说到保持学校干净，他真是很负责。"
         },
         {
           "id": "79",
@@ -5056,7 +5069,8 @@ window.JINAN_PAPERS.push({
               "key n. 钥匙（复数 keys）",
               "must be 一定是（表肯定推测）"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它们一定是玛丽的。她现在正在找自己的。"
         },
         {
           "id": "80",
@@ -5079,7 +5093,8 @@ window.JINAN_PAPERS.push({
               "chopsticks n. 筷子（常用复数）",
               "be made of 由……制成（看得出原材料）"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：木头。它们在我们的日常生活中很常见。"
         }
       ]
     },

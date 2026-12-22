@@ -173,7 +173,7 @@
   m: [
     ["4|in every Chinese person","第一个例子",6,"at Yale University in the USA","第 1 段先说总的看法：据说每个中国人身上都有“种菜基因”。第 2 段就举例子：中国学生的家长在美国耶鲁大学种过菜。","每个中国人身上","在美国耶鲁大学"],
     ["4|in every Chinese person","第二个例子",12,"taught Africans how to farm","第 3 段举了另一个例子：中国工人在非洲教当地人种地。它和第 2 段是同一类的。","每个中国人身上","教非洲人如何种地"],
-    ["4|in every Chinese person","第三个例子",14,"The soldiers (士兵) on the islands of the South China Sea","第 4 段又举了一个例子：南海岛礁上的士兵们种菜。所以 ②③④ 是并排的三个例子。","每个中国人身上","南海岛礁上的士兵们"],
+    ["4|in every Chinese person","第三个例子",14,"The soldiers (士兵) on the islands of the South China Sea","第 4 段又举了一个例子：南海岛屿上的士兵们种菜。所以 ②③④ 是并排的三个例子。","每个中国人身上","南海岛屿上的士兵们"],
     ["4|in every Chinese person","最后合起来说",17,"all over the world","第 5 段说中国人把蔬菜种到了世界各地。这是把前面的例子合起来说，不是第四个例子。","每个中国人身上","世界各地"] ],
   l: "① 先说总的看法，②③④ 是并排的三个例子，⑤ 最后总结，所以选 D。",
   w: {
@@ -291,7 +291,7 @@
     ["F|language","后面还在讲",5,"The everyday use of language","下一句说语言在日常生活中的用途。F 选项里也有 language（语言），和前后两句都连得上。","语言","语言在日常生活中的用途"] ],
   l: "上一句列出了用语言做的事，F 说没有语言这些事都不可能发生，正好接上，所以填 F。",
   w: {
-    A: "“我们必须学习规则”，这一段没有说到 rules（规则）。它填在第 42 空。",
+    A: "“我们当初必须学习规则”，这一段没有说到 rules（规则）。它填在第 42 空。",
     B: "“我们不会同时说话”讲的是怎样轮流说话，这里还没有讲到。它填在第 43 空。",
     C: "“有些人总是插话”，这一段讲的是语言能做什么，没有说到插话，是多出来的选项。",
     D: "“轮流说话并不是与生俱来的”，这里还没有讲到轮流说话。它填在第 45 空。",
@@ -302,12 +302,12 @@
   e: "容易错选 G，因为它也有 language（语言）这个词，但它讲的是发音，不是用语言做的事。" },
 "42": {
   ask: "这一空是第 2 段的最后一句。上一句说必须学习怎样交谈，下一段马上就问规则。要选的句子得把这两处连起来。",
-  z: "我们必须学习规则",
+  z: "我们当初必须学习规则",
   m: [
     ["A|had to learn","说法一样",9,"had to learn","上一句说 We had to learn（我们必须学习）怎样交谈。A 选项也说 had to learn，接着告诉我们要学的是什么。","必须学习","必须学习"],
     ["9|do it","指的是",6,"Having a conversation","上一句里的 do it（做这件事），指的是这一段开头说的 Having a conversation（交谈）。所以要学的是交谈的规则。","交谈","交谈"],
     ["A|rules","就是这个词",11,"rule","下一句问：成功交谈最基本的 rule（规则）是什么？前面要先说到规则，这里才能接着问。","规则","规则"] ],
-  l: "上一句说要学习，下一句问规则是什么，所以填 A：我们必须学习规则。",
+  l: "上一句说要学习，下一句问规则是什么，所以填 A：我们当初必须学习规则。",
   w: {
     A: "learn（学习）接上一句，rules（规则）接下一句，两边都连得上。",
     B: "“我们不会同时说话”是一条具体的做法，要放在讲了轮流说话以后。它填在第 43 空。",
@@ -327,7 +327,7 @@
     ["B|don't speak at the same time","意思相反",15,"a lot of people speaking together","下一句说争吵时，有时确实会很多人一起说话。do sometimes（有时确实）说明这是例外，平时不是这样。","不会同时说话","很多人一起说话"] ],
   l: "平时轮流说，不会同时说；只有争吵时才有时一起说。所以填 B。",
   w: {
-    A: "“我们必须学习规则”要放在问规则是什么的前面。它填在第 42 空。",
+    A: "“我们当初必须学习规则”要放在问规则是什么的前面。它填在第 42 空。",
     B: "和前面的轮流说话意思一致，又和下一句的一起说话正好相反。",
     C: "always 是“总是”。总是插话，就不是轮流说话了，和前面说的规则相反，是多出来的选项。",
     D: "这一段讲的是规则是什么，还没有讲轮流说话是不是天生就会。它填在第 45 空。",
@@ -345,7 +345,7 @@
     ["E|has got something to say","意思接得上",20,"have your say","have your say 是“发表自己的看法”。因为每个人都有话要说，所以每个人都要有机会说。","有话要说","发表自己的看法"] ],
   l: "it 指电影，每个人都有话要说，所以四个人都要有机会说，填 E。",
   w: {
-    A: "“我们必须学习规则”和聊电影连不上。它填在第 42 空。",
+    A: "“我们当初必须学习规则”和聊电影连不上。它填在第 42 空。",
     B: "“我们不会同时说话”没有说到电影，它是在解释轮流说话。它填在第 43 空。",
     C: "上一句只说四个人在聊电影，没有说有人插话。它是多出来的选项。",
     D: "“轮流说话并不是与生俱来的”和聊电影连不上。它填在第 45 空。",
@@ -523,7 +523,7 @@
   z: "看看",
   m: [
     ["____","手指着那里",17,"pointed to my walls","妈妈一边说话，一边指着房间的墙，“我”的画就在那里。用手指着，就是让“我”去看。","","指着我房间的墙"],
-    ["all your paintings","引出夸奖的话",18,"good at painting","妈妈让“我”看墙上的画，下一句就夸“我”擅长画画。她是看着这些画说的，所以这一空是让“我”看画。","你画的这些画","擅长画画"] ],
+    ["all your paintings","引出夸奖的话",18,"good at painting","妈妈让“我”看墙上的画，下一句就夸“我”擅长画画。她是看着这些画说的，所以这一空是让“我”看画。","你画的所有这些画","擅长画画"] ],
   l: "妈妈指着墙，让“我”看自己的画，所以选 Look at（看）。",
   r: "Look at 是动词短语，放在句子开头，是在让对方做一件事。这样的句子没有主语，动词用原形。",
   w: {
@@ -742,8 +742,8 @@
   ask: "这一空没有给词，要自己想。先看逗号前后是不是两句完整的话，再看这两句话是什么关系。",
   z: "虽然",
   m: [
-    ["Huang had many achievements","前后有转折",16,"still continued his exploration in the scientific world","前半句说他已经取得了许多成就。后半句说他 still（仍然）继续探索。有了成就却没有停下来，这就是“虽然……但是……”。","黄旭华取得了许多成就","继续在科学世界里探索"],
-    ["____","后面也在提示",16,"instead of stopping","instead of stopping 是“并没有止步”，也就是没有停下来。取得了成就，却没有停下来，前后意思转了个弯。","","并没有止步"] ],
+    ["Huang had many achievements","前后有转折",16,"still continued his exploration in the scientific world","前半句说他已经取得了许多成就。后半句说他 still（仍然）继续探索。有了成就却没有停下来，这就是“虽然……但是……”。","黄旭华取得了许多成就","仍然继续在科学世界里探索"],
+    ["____","后面也在提示",16,"instead of stopping","instead of stopping 是“而不是停下来”。取得了成就，却没有停下来，前后意思转了个弯。","","而不是停下来"] ],
   l: "前后是“虽然……但是……”的关系，空格在前半句开头，所以填 Although 或 Though（虽然）。",
   r: "Although 是连词，意思是“虽然”，放在前半句的开头，连接逗号前后的两句话。它在句首，第一个字母要大写。",
   k: "连词 Although：虽然……但是……",
@@ -772,7 +772,7 @@ zw: {
   "sec-read-a|17|both ... and ...": "既会说汉语又会说英语",
   "sec-read-b|3|towards": "朝",
   "sec-read-b|4|lean out of": "把身子探出",
-  "sec-read-b|5|put ... into ...": "塞到了",
+  "sec-read-b|5|put ... into ...": "放到了",
   "sec-read-b|6|leave": "驶离了",
   "sec-read-b|11|ill": "病了",
   "sec-read-b|12|afford": "买不起",
@@ -791,8 +791,8 @@ zw: {
   "sec-read-c|9|cabbage": "大白菜",
   "sec-read-c|12|as well as": "还",
   "sec-read-c|12|build": "修",
-  "sec-read-c|13|greens": "蔬菜#2",
-  "sec-read-c|14|island": "岛礁",
+  "sec-read-c|13|greens": "绿叶蔬菜",
+  "sec-read-c|14|island": "岛屿",
   "sec-read-c|15|impossible": "无法进行",
   "sec-read-c|16|sandy": "沙",
   "sec-read-c|16|beach": "滩",
@@ -812,7 +812,7 @@ zw: {
   "sec-7c5|19|have got": "有",
   "sec-7c5|22|end up doing sth": "最后",
   "sec-7c5|23|come naturally": "与生俱来",
-  "sec-7c5|26|coo": "出声",
+  "sec-7c5|26|coo": "咕咕声",
   "sec-7c5|26|babble": "咿咿呀呀",
   "sec-7c5|29|as well as": "还要",
   "sec-dialogue|1|What's up?": "怎么了",
@@ -836,7 +836,7 @@ zw: {
   "sec-cloze|22|wonderful": "太棒了",
   "sec-cloze|23|be sure that ...": "相信",
   "sec-cloze|24|side": "一侧",
-  "sec-cloze|25|so ... that ...": "极了",
+  "sec-cloze|25|so ... that ...": "极了，所以",
   "sec-cloze|26|excellent": "非常精彩",
   "sec-cloze|28|follow": "跟着",
   "sec-cloze|28|onto": "上",
@@ -849,7 +849,7 @@ zw: {
   "sec-grammar|10|keep ... from doing sth": "不让",
   "sec-grammar|12|spend ... doing sth": "",
   "sec-grammar|13|manage to do sth": "成功",
-  "sec-grammar|16|instead of": "并没有",
+  "sec-grammar|16|instead of": "而不是",
   "sec-grammar|18|win sb sth": "赢得了",
   "sec-grammar|19|live on": "永远活在",
   "sec-writing|6|avoid doing sth.": "避免",

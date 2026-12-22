@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
             "D. A kind of medicine."
           ],
           "answer": "B",
-          "analysis": "**① 读题**：细节理解题。题干问“关于 AED 我们能知道什么”，四个选项都在说 AED“是什么东西” → 回到文章开头找给 AED 下定义的句子。\n**② 定位**：第 1 段第 1 句：“An AED ... is a small, smart machine that can help save a person's life during a heart emergency.”（AED 是一种小巧、智能的机器，在心脏突发急症时能帮助挽救人的生命。）\n**③ 推理**：“A is B”是典型的定义句，is 后面的 a small, smart machine 就是 AED 的本质，与选项 B A smart machine（一台智能机器）原词对应；machine 意为“机器”，smart 意为“智能的”。\n**④ 排除**：A 项 A safe box——原文“They are often in red or green boxes”说的是 AED 通常放在红色或绿色的箱子里，箱子只是存放它的地方；safe 在末段是形容 AED 本身安全，张冠李戴。C 项 A toy to do CPR——AED 是急救设备，不是玩具；CPR（心肺复苏）是施救者做的（“Give CPR if needed.”），无中生有。D 项 A kind of medicine——AED 是通过电击帮助心脏恢复跳动（“give a safe electric shock”），不是药物，与原文不符。\n**结论**：AED 是一种小巧的智能机器。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。题干问“关于 AED 我们能知道什么”，四个选项都在说 AED“是什么东西” → 回到文章开头找给 AED 下定义的句子。\n**② 定位**：第 1 段第 1 句：“An AED ... is a small, smart machine that can help save a person's life during a heart emergency.”（AED 是一种小巧、智能的机器，在心脏突发急症时能帮助挽救人的生命。）\n**③ 推理**：“A is B”是典型的定义句，is 后面的 a small, smart machine 就是 AED 的本质，与选项 B A smart machine（一台智能机器）原词对应；machine 意为“机器”，smart 意为“智能的”。\n**④ 排除**：A 项 A safe box——原文“They are often in red or green boxes”说的是 AED 常常放在红色或绿色的箱子里，箱子只是存放它的地方；safe 在末段是形容 AED 本身安全，张冠李戴。C 项 A toy to do CPR——AED 是急救设备，不是玩具；CPR（心肺复苏）是施救者做的（“Give CPR if needed.”），无中生有。D 项 A kind of medicine——AED 是通过电击帮助心脏恢复跳动（“give a safe electric shock”），不是药物，与原文不符。\n**结论**：AED 是一种小巧的智能机器。官方答案：B。",
           "knowledgePoint": "细节理解 · AED 的定义（is a small, smart machine）",
           "handout": {
             "core": "定义句 An AED is a small, smart machine → 直接对应 B。",
@@ -579,7 +579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are often in red or green boxes with a clear sign.",
-          "zh": "它们通常放在带有醒目标志的红色或绿色箱子里。",
+          "zh": "它们常常放在带有醒目标志的红色或绿色箱子里。",
           "words": [
             {
               "w": "clear",
@@ -654,7 +654,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "AEDs are simple, safe, and can save lives.",
-          "zh": "AED 操作简单、安全可靠，而且能挽救生命。",
+          "zh": "AED 操作简单、安全，而且能挽救生命。",
           "words": [
             {
               "w": "simple",
@@ -667,9 +667,9 @@ window.JINAN_PAPERS.push({
               "zh": "安全的"
             },
             {
-              "w": "lives",
+              "w": "life",
               "pos": "n.",
-              "zh": "生命（life 的复数）"
+              "zh": "生命（复数 lives）"
             }
           ]
         },
@@ -899,7 +899,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "used to do sth",
               "pos": "phr.",
-              "zh": "过去常常（现在已不再）"
+              "zh": "过去……；过去常常……（现在已不再）"
             },
             {
               "w": "dare to do sth",
@@ -1068,7 +1068,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I just can't tell people what I really think or want. It's too difficult for me,\" said Rick.",
-          "zh": "“我就是没法告诉别人我真正的想法或者我想要什么。这对我来说太难了。”Rick 说。",
+          "zh": "“我就是没法告诉别人我真正的想法或者我真正想要什么。这对我来说太难了。”Rick 说。",
           "words": [
             {
               "w": "difficult",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "关于 Ronald Sakolsky，我们可以了解到什么？",
           "optionsZh": {
-            "A": "他在美国当护林员。",
+            "A": "他曾在美国当护林员。",
             "B": "他一直和殷玉珍保持着联系。",
             "C": "他对自己小小的帮助带来的巨大成果感到惊讶。",
             "D": "他 1999 年在毛乌素沙漠种了几千棵树。"
@@ -2063,7 +2063,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The lasting friendship and joint efforts fully show that all humans share one common home, and that kindness will always take root and grow strong.",
-          "zh": "这份持久的友谊和共同的努力充分表明：全人类共有同一个家园，善意终将生根发芽、茁壮成长。",
+          "zh": "这份持久的友谊和共同的努力充分表明：全人类共有同一个家园，善意总会生根发芽、茁壮成长。",
           "words": [
             {
               "w": "lasting",
@@ -2593,7 +2593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "See? It is much easier to understand and it still expresses exactly the same main point.",
-          "zh": "看到了吗？它要容易理解得多，而且仍然准确地表达了完全相同的要点。",
+          "zh": "看到了吗？它要容易理解得多，而且仍然表达了完全相同的要点。",
           "words": [
             {
               "w": "express",
@@ -2693,7 +2693,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Instead of using the four-word phrase \"as a matter of fact\", just use the short form \"in fact\".",
-          "zh": "不要用由四个单词组成的短语“as a matter of fact”（事实上），只用简短的形式“in fact”就可以了。",
+          "zh": "不要用由五个单词组成的短语“as a matter of fact”（事实上），只用简短的形式“in fact”就可以了。",
           "words": [
             {
               "w": "as a matter of fact",
@@ -2872,7 +2872,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "B",
-          "analysis": "**① 空格位置**：第 3 段段首，是本段的总起句。本段讲的是父亲节的由来：一位女儿想向父亲致敬 → 第一个父亲节 → 成为美国全国性节日 → 传到其他国家。\n**② 线索**：空后：“She wanted a special day to honour her father, who raised six children alone after his wife died.”（她想要一个特别的日子来向父亲致敬……）She 是人称代词，必须在前面找到它指代的女性；而前两段都没有出现任何具体的女性，所以空格句必须先引出“她”。\n**③ 代入验证**：B 项“A woman came up with the idea of Father's Day.”（是一位女士提出了设立父亲节的想法。）A woman 正是后句 She 的先行词；came up with the idea（提出想法）也自然引出后文她为什么想设立这个节日。连读：一位女士提出了设立父亲节的想法。她想要一个特别的日子来向父亲致敬……衔接自然。\n**④ 排除**：A 项“The first Father's Day was celebrated in 1910.”也属于“由来”的话题，但放在段首，后句的 She 就没有指代对象了；E 项虽然提到 daughters，但讲的是父亲在女儿心中的形象，属于第 2 段的话题，而且 daughters 是复数，不能用 She 指代。\n**结论**：第 43 空填 B，为后文的 She 提供先行词。官方答案：B。",
+          "analysis": "**① 空格位置**：第 3 段段首，是本段的总起句。本段讲的是父亲节的由来：一位女儿想向父亲致敬 → 第一个父亲节 → 成为美国全国性节日 → 传到其他国家。\n**② 线索**：空后：“She wanted a special day to honour her father, who raised six children alone after his wife died.”（她想要一个特别的日子来向父亲致敬……）She 是人称代词，必须在前面找到它指代的女性；而前两段都没有出现任何具体的女性，所以空格句必须先引出“她”。\n**③ 代入验证**：B 项“A woman came up with the idea of Father's Day.”（一位女士提出了设立父亲节的想法。）A woman 正是后句 She 的先行词；came up with the idea（提出想法）也自然引出后文她为什么想设立这个节日。连读：一位女士提出了设立父亲节的想法。她想要一个特别的日子来向父亲致敬……衔接自然。\n**④ 排除**：A 项“The first Father's Day was celebrated in 1910.”也属于“由来”的话题，但放在段首，后句的 She 就没有指代对象了；E 项虽然提到 daughters，但讲的是父亲在女儿心中的形象，属于第 2 段的话题，而且 daughters 是复数，不能用 She 指代。\n**结论**：第 43 空填 B，为后文的 She 提供先行词。官方答案：B。",
           "knowledgePoint": "七选五 · 段首句（为代词 She 提供先行词）",
           "handout": {
             "core": "空后出现 She，空格句必须先交代一位女性：A woman → She。",
@@ -2897,7 +2897,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "A",
-          "analysis": "**① 空格位置**：第 3 段中后部，承上启下：上文讲那位女士想设立父亲节的原因，下文讲父亲节后来成为美国全国性节日、又传到其他国家。\n**② 线索**：空前：“She believed that fathers should also be honoured for their hard work and love.”（她认为父亲们的辛勤付出和爱也应该受到尊敬。）空后：“Later, it became a national holiday in the United States.”（后来，它成为了美国的全国性节日。）Later（后来）说明空格里应有一个“更早”的时间节点，it 也需要指代“父亲节”。按时间顺序：有了想法 → 第一次庆祝 → 后来成为全国性节日 → 传到其他国家。\n**③ 代入验证**：A 项“The first Father's Day was celebrated in 1910.”（第一个父亲节是在 1910 年庆祝的。）连读：她认为父亲也应该受到尊敬。第一个父亲节在 1910 年得到了庆祝。后来，它成为了美国的全国性节日。in 1910 与 Later 构成时间先后，后句的 it 指的就是父亲节。\n**④ 排除**：C 项“Father's Day is only celebrated in the United States.”（父亲节只在美国庆祝）与后文“People soon began to celebrate it in other countries, too.”以及第 1 段“For many people around the world”相矛盾；F 项 So ... on that day 是全文的总结与倡议，放在叙述由来的段落中间不合适。\n**结论**：第 44 空填 A，衔接“想法 → 1910 年首次庆祝 → 后来成为全国性节日”。官方答案：A。",
+          "analysis": "**① 空格位置**：第 3 段中后部，承上启下：上文讲那位女士想设立父亲节的原因，下文讲父亲节后来成为美国全国性节日、又传到其他国家。\n**② 线索**：空前：“She believed that fathers should also be honoured for their hard work and love.”（她认为父亲们也应该因为他们的辛勤付出和爱而受到尊敬。）空后：“Later, it became a national holiday in the United States.”（后来，它成为了美国的全国性节日。）Later（后来）说明空格里应有一个“更早”的时间节点，it 也需要指代“父亲节”。按时间顺序：有了想法 → 第一次庆祝 → 后来成为全国性节日 → 传到其他国家。\n**③ 代入验证**：A 项“The first Father's Day was celebrated in 1910.”（第一个父亲节是在 1910 年庆祝的。）连读：她认为父亲也应该受到尊敬。第一个父亲节在 1910 年得到了庆祝。后来，它成为了美国的全国性节日。in 1910 与 Later 构成时间先后，后句的 it 指的就是父亲节。\n**④ 排除**：C 项“Father's Day is only celebrated in the United States.”（父亲节只在美国庆祝）与后文“People soon began to celebrate it in other countries, too.”以及第 1 段“For many people around the world”相矛盾；F 项 So ... on that day 是全文的总结与倡议，放在叙述由来的段落中间不合适。\n**结论**：第 44 空填 A，衔接“想法 → 1910 年首次庆祝 → 后来成为全国性节日”。官方答案：A。",
           "knowledgePoint": "七选五 · 段中承上启下（时间顺序 in 1910 → Later）",
           "handout": {
             "core": "Later 前面要有更早的时间点：in 1910 → Later。",
@@ -3276,7 +3276,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|A woman came up with the idea of Father's Day.]]",
-          "zh": "是一位女士提出了设立父亲节的想法。",
+          "zh": "一位女士提出了设立父亲节的想法。",
           "words": [
             {
               "w": "come up with",
@@ -3342,7 +3342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She believed that fathers should also be honoured for their hard work and love.",
-          "zh": "她认为父亲们的辛勤付出和爱也应该受到尊敬。",
+          "zh": "她认为父亲们也应该因为他们的辛勤付出和爱而受到尊敬。",
           "words": [
             {
               "w": "believe",
@@ -3450,7 +3450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|So it is important to show our love and thanks on that day.]]",
-          "zh": "所以，在那一天表达我们对父亲的爱和感谢是很重要的。",
+          "zh": "所以，在那一天表达我们的爱和感谢是很重要的。",
           "words": [
             {
               "w": "show",
@@ -3555,7 +3555,7 @@ window.JINAN_PAPERS.push({
             "D. They never need training."
           ],
           "answer": "B",
-          "analysis": "**① 空格位置**：Sun Lin 这一轮话的后半部分，前面刚说完科研人员和航天员的辛勤付出，空格是对他们的评价；下一轮 Wang Tao 表示赞同。\n**② 线索**：空前：“Over the years, researchers and astronauts have worked hard to achieve what we have today.”（这些年来，科研人员和航天员辛勤工作，才取得了今天的成就。）空后：“I agree. And I feel proud of them and our country.”（我同意。我为他们和我们的国家感到骄傲。）——I agree 说明空格是一个观点；them 指 researchers and astronauts，所以空格应是对这些人的正面评价。\n**③ 代入验证**：B 项“They are our heroes.”（他们是我们的英雄。）They 指科研人员和航天员。连读：他们辛勤工作取得了今天的成就，他们是我们的英雄。——我同意，我为他们感到骄傲。评价、赞同、自豪前后照应。\n**④ 排除**：A 项 Space travel is popular（太空旅行很流行）——与前文“辛勤付出”无关，也引不出 proud of them；C 项 There are stars in space（太空中有星星）——常识性陈述，与语境无关；D 项 They never need training（他们从不需要训练）——与 have worked hard 相矛盾，也不符合事实。\n**结论**：第 47 处填 B。官方答案：B。",
+          "analysis": "**① 空格位置**：Sun Lin 这一轮话的后半部分，前面刚说完科研人员和航天员的辛勤付出，空格是对他们的评价；下一轮 Wang Tao 表示赞同。\n**② 线索**：空前：“Over the years, researchers and astronauts have worked hard to achieve what we have today.”（这些年来，科研人员和航天员辛勤工作，才取得了今天的成就。）空后：“I agree. And I feel proud of them and our country.”（我同意。而且，我为他们和我们的祖国感到骄傲。）——I agree 说明空格是一个观点；them 指 researchers and astronauts，所以空格应是对这些人的正面评价。\n**③ 代入验证**：B 项“They are our heroes.”（他们是我们的英雄。）They 指科研人员和航天员。连读：他们辛勤工作取得了今天的成就，他们是我们的英雄。——我同意，我为他们感到骄傲。评价、赞同、自豪前后照应。\n**④ 排除**：A 项 Space travel is popular（太空旅行很流行）——与前文“辛勤付出”无关，也引不出 proud of them；C 项 There are stars in space（太空中有星星）——常识性陈述，与语境无关；D 项 They never need training（他们从不需要训练）——与 have worked hard 相矛盾，也不符合事实。\n**结论**：第 47 处填 B。官方答案：B。",
           "knowledgePoint": "补全对话 · 评价句（与 I agree / proud of them 照应）",
           "handout": {
             "core": "空后 I agree + proud of them → 空格是对“他们”的正面评价。",
@@ -3583,7 +3583,7 @@ window.JINAN_PAPERS.push({
             "D. How do astronauts eat in space?"
           ],
           "answer": "B",
-          "analysis": "**① 空格位置**：Sun Lin 说完“So do I.”（我也是。）之后，空格是一个问句，下一轮由 Wang Tao 回答。\n**② 线索**：空后答句：“I know over 30 Chinese astronauts have travelled to space.”（我知道已经有 30 多名中国航天员去过太空。）——答句的核心信息是数量 over 30，而且用的是现在完成时 have travelled，所以问句要问“有多少名航天员去过太空”。\n**③ 代入验证**：B 项“How many astronauts have been to space?”（有多少名航天员去过太空了？）How many 问数量，对应 over 30；have been to 与 have travelled to 同为现在完成时。问答完全对应。\n**④ 排除**：A 项 Where do astronauts live?（航天员住在哪里？）——应回答地点；C 项 When will we go to Mars?（我们什么时候去火星？）——应回答时间；D 项 How do astronauts eat in space?（航天员在太空中怎样吃饭？）——应回答方式。三项都与“30 多名”这个数量回答不符。\n**结论**：第 48 处填 B。官方答案：B。",
+          "analysis": "**① 空格位置**：Sun Lin 说完“So do I.”（我也是。）之后，空格是一个问句，下一轮由 Wang Tao 回答。\n**② 线索**：空后答句：“I know over 30 Chinese astronauts have travelled to space.”（我知道已经有 30 多名中国航天员去过太空。）——答句的核心信息是数量 over 30，而且用的是现在完成时 have travelled，所以问句要问“有多少名航天员去过太空”。\n**③ 代入验证**：B 项“How many astronauts have been to space?”（有多少名航天员去过太空？）How many 问数量，对应 over 30；have been to 与 have travelled to 同为现在完成时。问答完全对应。\n**④ 排除**：A 项 Where do astronauts live?（航天员住在哪里？）——应回答地点；C 项 When will we go to Mars?（我们什么时候去火星？）——应回答时间；D 项 How do astronauts eat in space?（航天员在太空中怎样吃饭？）——应回答方式。三项都与“30 多名”这个数量回答不符。\n**结论**：第 48 处填 B。官方答案：B。",
           "knowledgePoint": "补全对话 · 问句（How many 问数量）",
           "handout": {
             "core": "答句给出数量（over 30）→ 问句用 How many。",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Wang Tao: I agree. And I feel proud of them and our country.",
-          "zh": "Wang Tao：我同意。我为他们和我们的祖国感到骄傲。",
+          "zh": "Wang Tao：我同意。而且，我为他们和我们的祖国感到骄傲。",
           "words": [
             {
               "w": "feel proud of",
@@ -3804,7 +3804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Sun Lin: So do I. [[48|How many astronauts have been to space?]]",
-          "zh": "Sun Lin：我也是。有多少名航天员去过太空了？",
+          "zh": "Sun Lin：我也是。有多少名航天员去过太空？",
           "words": [
             {
               "w": "So do I.",
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
             "D. scientists"
           ],
           "answer": "A",
-          "analysis": "**① 语境**：开篇介绍一家叫“时间银行”的神秘商店，店主说他可以和某些人做“用东西换时间”的交易。\n**② 空格要求**：空格是介词 with 的宾语，表示店主和“谁”做交易。线索：上句 shop（商店）、本句 owner（店主），下文 Tom 走进店里谈交易——交易对象是进店的人。\n**③ 逐项辨析**：A. customers 顾客；B. students 学生；C. reporters 记者；D. scientists 科学家。商店店主做生意的对象是顾客，Tom 正是走进店里的一位顾客；学生、记者、科学家只是某一类职业或身份，与“商店”无关。只有 A 符合。\n**④ 代入验证**：The owner said that he could exchange something for time with customers.（店主说，他可以和顾客做交易，用某些东西换取他们的时间。）\n**结论**：shop / owner → customers。官方答案：A。",
+          "analysis": "**① 语境**：开篇介绍一家叫“时间银行”的神秘商店，店主说他可以和某些人做“用东西换时间”的交易。\n**② 空格要求**：空格是介词 with 的宾语，表示店主和“谁”做交易。线索：上句 shop（商店）、本句 owner（店主），下文 Tom 走进店里谈交易——交易对象是进店的人。\n**③ 逐项辨析**：A. customers 顾客；B. students 学生；C. reporters 记者；D. scientists 科学家。商店店主做生意的对象是顾客，Tom 正是走进店里的一位顾客；学生、记者、科学家只是某一类职业或身份，与“商店”无关。只有 A 符合。\n**④ 代入验证**：The owner said that he could exchange something for time with customers.（店主说，他可以和顾客做交易，用某些东西换取时间。）\n**结论**：shop / owner → customers。官方答案：A。",
           "knowledgePoint": "名词辨析 · customers（商店与顾客）",
           "handout": {
             "core": "shop、owner 提示交易对象是 customers（顾客）。",
@@ -4037,7 +4037,7 @@ window.JINAN_PAPERS.push({
             "D. future"
           ],
           "answer": "A",
-          "analysis": "**① 语境**：Tom 问能不能用时间换钱，店主说可以，但他必须交出自己人生中的“一段”时光；下一段 Tom 就决定拿自己的童年（childhood）去换钱。\n**② 空格要求**：空格是名词，作 your 修饰的中心词，与 a period of（一段……）搭配，指人生中的一段时期。线索：下文 exchange his lonely childhood for money——交出去的是“童年”，属于年少时光。\n**③ 逐项辨析**：A. youth 青春，年轻时期；B. business 生意；C. study 学习；D. future 未来。a period of your youth（你青春中的一段时光）能涵盖下文的 childhood；business、study 不是人生的“时间段”；future 指将来，而 Tom 交出去的童年是过去的时光，与下文矛盾。只有 A 符合。\n**④ 代入验证**：\"Certainly, but you must give me a period of your youth.\"（“当然可以，但你必须给我你青春中的一段时光。”）\n**结论**：下文 childhood 提示 youth。官方答案：A。",
+          "analysis": "**① 语境**：Tom 问能不能用时间换钱，店主说可以，但他必须交出自己人生中的“一段”时光；下一段 Tom 就决定拿自己的童年（childhood）去换钱。\n**② 空格要求**：空格是名词，作 your 修饰的中心词，与 a period of（一段……）搭配，指人生中的一段时期。线索：下文 exchange his lonely childhood for money——交出去的是“童年”，属于年少时光。\n**③ 逐项辨析**：A. youth 青春，年轻时期；B. business 生意；C. study 学习；D. future 未来。a period of your youth（你青春中的一段时光）能涵盖下文的 childhood；business、study 不是人生的“时间段”；future 指将来，而 Tom 交出去的童年是过去的时光，与下文矛盾。只有 A 符合。\n**④ 代入验证**：\"Certainly, but you must give me a period of your youth.\"（“当然可以，但你必须把你青春中的一段时光给我。”）\n**结论**：下文 childhood 提示 youth。官方答案：A。",
           "knowledgePoint": "名词辨析 · youth（与下文 childhood 呼应）",
           "handout": {
             "core": "a period of your youth 与下文 childhood 呼应。",
@@ -4095,7 +4095,7 @@ window.JINAN_PAPERS.push({
             "D. successful"
           ],
           "answer": "D",
-          "analysis": "**① 语境**：Tom 用童年换来了很多钱。几年过去，他的事业比以前更好了，但（but）生活却开始被一种奇怪的感觉填满。\n**② 空格要求**：空格是形容词，与 more ... than before 构成比较级，描述 career（事业）。线索：前文 got much money（得到很多钱），后面用 but 转折引出不好的感受，说明空格应是正面意思；下文还提到 the achievements of years of hard work（多年奋斗的成就）。\n**③ 逐项辨析**：A. popular 受欢迎的；B. hopeful 充满希望的；C. helpful 有帮助的；D. successful 成功的。形容“事业”最常用 successful（a successful career 成功的事业），并与后文的 achievements（成就）呼应；popular、hopeful、helpful 一般不用来描述事业的发展。只有 D 符合。\n**④ 代入验证**：Years went by, his career was more successful than before, ...（几年过去了，他的事业比以前更成功了……）\n**结论**：career + achievements → successful。官方答案：D。",
+          "analysis": "**① 语境**：Tom 用童年换来了很多钱。多年过去，他的事业比以前更好了，但（but）生活却开始被一种奇怪的感觉填满。\n**② 空格要求**：空格是形容词，与 more ... than before 构成比较级，描述 career（事业）。线索：前文 got much money（得到很多钱），后面用 but 转折引出不好的感受，说明空格应是正面意思；下文还提到 the achievements of years of hard work（多年奋斗的成就）。\n**③ 逐项辨析**：A. popular 受欢迎的；B. hopeful 充满希望的；C. helpful 有帮助的；D. successful 成功的。形容“事业”最常用 successful（a successful career 成功的事业），并与后文的 achievements（成就）呼应；popular、hopeful、helpful 一般不用来描述事业的发展。只有 D 符合。\n**④ 代入验证**：Years went by, his career was more successful than before, ...（多年过去了，他的事业比以前更成功了……）\n**结论**：career + achievements → successful。官方答案：D。",
           "knowledgePoint": "形容词辨析 · successful（career 的搭配与 but 转折）",
           "handout": {
             "core": "a successful career 成功的事业；与后文 achievements 呼应。",
@@ -4106,7 +4106,7 @@ window.JINAN_PAPERS.push({
               "achievement n. 成就"
             ]
           },
-          "stemZh": "第 55 空：几年过去了，他的事业比以前更______了，但他的生活却开始被一种奇怪的空虚感填满。",
+          "stemZh": "第 55 空：多年过去了，他的事业比以前更______了，但他的生活却开始被一种奇怪的空虚感填满。",
           "optionsZh": {
             "A": "受欢迎的；流行的",
             "B": "充满希望的",
@@ -4222,12 +4222,12 @@ window.JINAN_PAPERS.push({
               "necessary adj. 必要的"
             ]
           },
-          "stemZh": "第 59 空：……是他学会______和坚强的一段多么宝贵的时光。",
+          "stemZh": "第 59 空：……是他学会______与坚强的一段多么宝贵的时光。",
           "optionsZh": {
             "A": "方便的",
             "B": "独立的",
             "C": "必要的；必需的",
-            "D": "完成的；完整的"
+            "D": "完成的"
           }
         },
         {
@@ -4327,7 +4327,7 @@ window.JINAN_PAPERS.push({
             "D. humour"
           ],
           "answer": "B",
-          "analysis": "**① 语境**：Tom 放弃了金钱和成就，换回了童年记忆，并不后悔；就在那一刻，他心里产生了一种感觉。\n**② 空格要求**：空格是名词，与 a sense of（一种……感）搭配，表达他此刻的感受。线索：前文他的生活充满 emptiness（空虚），后来又 scared（害怕）；现在记忆回来了，he didn't regret（不后悔）——心里踏实下来，感受应是正面的、与“空虚、害怕”相反的。\n**③ 逐项辨析**：A. pride 自豪；B. peace 平静，安宁；C. confidence 自信；D. humour 幽默。找回记忆后不再空虚、害怕，最自然的感受是“内心平静”；他刚刚失去了全部财富和成就，谈不上自豪或自信；幽默与情境无关。只有 B 符合。\n**④ 代入验证**：At that moment, he felt a sense of peace.（在那一刻，他感到一种内心的平静。）\n**结论**：emptiness / scared → a sense of peace。官方答案：B。",
+          "analysis": "**① 语境**：Tom 放弃了金钱和成就，换回了童年记忆，并不后悔；就在那一刻，他心里产生了一种感觉。\n**② 空格要求**：空格是名词，与 a sense of（一种……感）搭配，表达他此刻的感受。线索：前文他的生活充满 emptiness（空虚），后来又 scared（害怕）；现在记忆回来了，he didn't regret（不后悔）——心里踏实下来，感受应是正面的、与“空虚、害怕”相反的。\n**③ 逐项辨析**：A. pride 自豪；B. peace 平静，安宁；C. confidence 自信；D. humour 幽默。找回记忆后不再空虚、害怕，最自然的感受是“内心平静”；他刚刚失去了全部财富和成就，谈不上自豪或自信；幽默与情境无关。只有 B 符合。\n**④ 代入验证**：At that moment, he felt a sense of peace.（在那一刻，他感到一种平静。）\n**结论**：emptiness / scared → a sense of peace。官方答案：B。",
           "knowledgePoint": "名词辨析 · peace（内心平静）",
           "handout": {
             "core": "情感线：emptiness（空虚）→ scared（害怕）→ peace（平静）。",
@@ -4338,7 +4338,7 @@ window.JINAN_PAPERS.push({
               "pride n. 自豪"
             ]
           },
-          "stemZh": "第 63 空：在那一刻，他感到一种______感。",
+          "stemZh": "第 63 空：在那一刻，他感到一种______。",
           "optionsZh": {
             "A": "骄傲；自豪",
             "B": "平静；和平",
@@ -4396,7 +4396,7 @@ window.JINAN_PAPERS.push({
               "short-term adj. 短期的"
             ]
           },
-          "stemZh": "第 65 空：永远不要用我们宝贵的时间去______短期的财富。",
+          "stemZh": "第 65 空：永远不要拿我们宝贵的时间去______短期的财富。",
           "optionsZh": {
             "A": "交换；交易",
             "B": "节省；保存",
@@ -4461,7 +4461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The owner said that he could exchange something for time with [[51|customers]].",
-          "zh": "店主说，他可以和顾客做交易，用某些东西换取他们的时间。",
+          "zh": "店主说，他可以和顾客做交易，用某些东西换取时间。",
           "words": [
             {
               "w": "owner",
@@ -4530,7 +4530,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The owner smiled and answered, \"Certainly, but you must give me a period of your [[53|youth]].\"",
-          "zh": "店主笑着回答：“当然可以，但你必须给我你青春中的一段时光。”",
+          "zh": "店主笑着回答：“当然可以，但你必须把你青春中的一段时光给我。”",
           "words": [
             {
               "w": "certainly",
@@ -4610,7 +4610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Years went by, his career was more [[55|successful]] than before, but his life started to be filled with strange [[56|emptiness]].",
-          "zh": "几年过去了，他的事业比以前更成功了，但他的生活却开始被一种奇怪的空虚感填满。",
+          "zh": "多年过去了，他的事业比以前更成功了，但他的生活却开始被一种奇怪的空虚感填满。",
           "words": [
             {
               "w": "go by",
@@ -4884,7 +4884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At that moment, he felt a sense of [[63|peace]].",
-          "zh": "在那一刻，他感到一种内心的平静。",
+          "zh": "在那一刻，他感到一种平静。",
           "words": [
             {
               "w": "at that moment",
@@ -4996,7 +4996,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "a"
-          ]
+          ],
+          "stemZh": "第 66 空：虽然家境并不富裕，他仍然怀有______远大的梦想。"
         },
         {
           "num": 67,
@@ -5015,7 +5016,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "greatly"
-          ]
+          ],
+          "stemZh": "第 67 空：上中学时，他就用家里的旧东西制作模型汽车和模型船，让老师们______ (great) 惊叹。"
         },
         {
           "num": 68,
@@ -5034,13 +5036,14 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "scientist"
-          ]
+          ],
+          "stemZh": "第 68 空：他就读于浙江理工大学，在那里他展现出了一位杰出______ (science) 的素质。"
         },
         {
           "num": 69,
           "stem": "第 69 空：In 2015, while studying for a master's degree at Shanghai University, he created the XDog and ______ (win) a prize for it.",
           "answer": "won",
-          "analysis": "**① 句子结构**：主句主干是 he created the XDog and ______ a prize（他研制出了 XDog，并……一个奖项）。and 连接两个并列谓语，空格作第二个谓语动词。\n**② 判断形式**：时间状语 In 2015 表示过去；与 and 前面的谓语 created（一般过去时）并列，时态应保持一致，也用一般过去时。win 是不规则动词。\n**③ 得出答案**：win → 过去式 won（win-won-won）。\n**④ 代入验证**：In 2015, while studying for a master's degree at Shanghai University, he created the XDog and won a prize for it.（2015 年，在上海大学攻读硕士学位期间，他研制出了 XDog 机器狗，并因此获奖。）\n**结论**：官方答案：won。",
+          "analysis": "**① 句子结构**：主句主干是 he created the XDog and ______ a prize（他研制出了 XDog，并……一个奖项）。and 连接两个并列谓语，空格作第二个谓语动词。\n**② 判断形式**：时间状语 In 2015 表示过去；与 and 前面的谓语 created（一般过去时）并列，时态应保持一致，也用一般过去时。win 是不规则动词。\n**③ 得出答案**：win → 过去式 won（win-won-won）。\n**④ 代入验证**：In 2015, while studying for a master's degree at Shanghai University, he created the XDog and won a prize for it.（2015 年，在上海大学攻读硕士学位期间，他研制出了 XDog 机器狗，并因此获得了一个奖项。）\n**结论**：官方答案：won。",
           "knowledgePoint": "阅读填空 · 一般过去时（and 连接并列谓语）",
           "handout": {
             "core": "and 连接并列谓语，时态一致：created and won。",
@@ -5053,7 +5056,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "won"
-          ]
+          ],
+          "stemZh": "第 69 空：2015 年，在上海大学攻读硕士学位期间，他研制出了 XDog 机器狗，并因此______ (win) 一个奖项。"
         },
         {
           "num": 70,
@@ -5071,7 +5075,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "lives"
-          ]
+          ],
+          "stemZh": "第 70 空：他的发明正在改变许多人的______ (life)。"
         },
         {
           "num": 71,
@@ -5089,7 +5094,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "their"
-          ]
+          ],
+          "stemZh": "第 71 空：王兴兴相信，只要永不放弃，年轻人就能实现______ (they) 梦想。"
         },
         {
           "num": 72,
@@ -5108,7 +5114,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to learn"
-          ]
+          ],
+          "stemZh": "第 72 空：年轻人在回顾他艰辛的经历时，应当认真思考，向他______ (learn)，这一点非常重要。"
         },
         {
           "num": 73,
@@ -5127,7 +5134,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "what"
-          ]
+          ],
+          "stemZh": "第 73 空：2024 年 12 月，他的公司制作了一段视频，展示新款机器狗 B2-W 能做______。"
         },
         {
           "num": 74,
@@ -5145,7 +5153,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "has made"
-          ]
+          ],
+          "stemZh": "第 74 空：在过去的几年里，王兴兴的公司______ (make) 巨大的进步。"
         },
         {
           "num": 75,
@@ -5164,7 +5173,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "higher"
-          ]
+          ],
+          "stemZh": "第 75 空：如今，他是许多人心中的偶像，我们期待看到他翻越一座______ (high) 山峰。"
         }
       ],
       "handout": {
@@ -5347,7 +5357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2015, while studying for a master's degree (学位) at Shanghai University, he created the XDog and [[69|won]] a prize for it.",
-          "zh": "2015 年，在上海大学攻读硕士学位期间，他研制出了 XDog 机器狗，并因此获奖。",
+          "zh": "2015 年，在上海大学攻读硕士学位期间，他研制出了 XDog 机器狗，并因此获得了一个奖项。",
           "words": [
             {
               "w": "master's degree",
@@ -5389,9 +5399,9 @@ window.JINAN_PAPERS.push({
               "zh": "发明"
             },
             {
-              "w": "lives",
+              "w": "life",
               "pos": "n.",
-              "zh": "生活（life 的复数）"
+              "zh": "生活（复数 lives）"
             }
           ],
           "grammar": [
@@ -5717,7 +5727,8 @@ window.JINAN_PAPERS.push({
             "How do you improve your English?",
             "How can we learn English well?",
             "How can we study better?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 通过小组合作。"
         },
         {
           "num": 77,
@@ -5750,7 +5761,8 @@ window.JINAN_PAPERS.push({
             "You can improve your memory by taking notes.",
             "Taking notes can help us improve our memory.",
             "Taking notes can help improve our memory."
-          ]
+          ],
+          "stemZh": "A: 我们可以做些什么来提高我们的记忆力？\nB: ______。"
         },
         {
           "num": 78,
@@ -5782,7 +5794,8 @@ window.JINAN_PAPERS.push({
             "Have you ever read The Records of the Grand Historian?",
             "Have you ever read Historical Records?",
             "Have you ever read The Historical Records?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 是的，有过。我认为司马迁写出它，真是了不起。"
         },
         {
           "num": 79,
@@ -5818,7 +5831,8 @@ window.JINAN_PAPERS.push({
             "In the past there were no trees on it.",
             "It was bare before.",
             "It was bare in the past."
-          ]
+          ],
+          "stemZh": "A: 这座山变化很大。______。\nB: 但是现在它被树木覆盖着。"
         },
         {
           "num": 80,
@@ -5853,7 +5867,8 @@ window.JINAN_PAPERS.push({
             "He is known as the Father of Hybrid Rice.",
             "He is called the Father of Hybrid Rice.",
             "He is the Father of Hybrid Rice."
-          ]
+          ],
+          "stemZh": "A: 谁最能激励你？\nB: 袁隆平。______。"
         }
       ],
       "handout": {
@@ -6069,7 +6084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Second, I keep a mistake notebook, which I review every weekend.",
-          "zh": "第二，我准备了一个错题本，每个周末都拿出来复习。",
+          "zh": "第二，我记错题本，每个周末都拿出来复习。",
           "words": [
             {
               "w": "keep",
@@ -6260,7 +6275,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "写习惯 ②：Second 用 which 定语从句，Besides 收尾",
-            "detail": "第二条写错题本：Second, I keep a mistake notebook, which I review every weekend. keep a notebook 意为“备有一个本子”；逗号后的 which 引导非限制性定语从句，补充说明这个本子怎么用（每个周末复习），一句话说清两件事。第三条用 Besides（此外）：I often discuss hard problems with my classmates.（discuss sth. with sb. 和某人讨论某事，discuss 后面直接接宾语，不加 about）。",
+            "detail": "第二条写错题本：Second, I keep a mistake notebook, which I review every weekend. keep a notebook 意为“记一个本子”；逗号后的 which 引导非限制性定语从句，补充说明这个本子怎么用（每个周末复习），一句话说清两件事。第三条用 Besides（此外）：I often discuss hard problems with my classmates.（discuss sth. with sb. 和某人讨论某事，discuss 后面直接接宾语，不加 about）。",
             "write": [
               "Second, I keep a mistake notebook, which I review every weekend.",
               "Besides, I often discuss hard problems with my classmates."
@@ -6426,7 +6441,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "错题本",
             "inEssay": "I keep a mistake notebook",
-            "inEssayZh": "我准备了一个错题本"
+            "inEssayZh": "我记错题本"
           },
           {
             "w": "review",
@@ -6482,7 +6497,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Second, I keep a mistake notebook, which I review every weekend.",
-            "zh": "第二，我准备了一个错题本，每个周末都拿出来复习。",
+            "zh": "第二，我记错题本，每个周末都拿出来复习。",
             "pattern": "…, which + 主语 + 谓语 …（which 引导非限制性定语从句）",
             "note": "在介绍方法时补充说明“怎么用”。迁移：I have a small word book, which I read every morning."
           },

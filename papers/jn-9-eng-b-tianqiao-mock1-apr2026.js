@@ -846,7 +846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "• Don't have plastic straws (吸管) in drinks.",
-          "zh": "• 喝饮料时不用塑料吸管。",
+          "zh": "• 喝饮料时不要用塑料吸管。",
           "words": [
             {
               "w": "straw",
@@ -984,7 +984,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Fish and sea animals get hurt and die.",
-          "zh": "鱼类和海洋动物因此受伤、死亡。",
+          "zh": "鱼类和海洋动物受伤、死亡。",
           "words": [
             {
               "w": "get hurt",
@@ -1109,7 +1109,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 数量（逐条计数）",
-          "analysis": "**① 读题**：细节理解（数量）题。问“我们可以通过几种方式帮助终结塑料污染”→ 找 What Can We Do?（我们能做些什么？）部分，数一数列出了几条做法。\n**② 定位**：What Can We Do? 部分：“There are lots of things we can do to help:”（我们可以做很多事情来提供帮助：）后面用圆点列出：“Don't have plastic straws (吸管) in drinks.”“Fill up a water bottle, don't buy a new one.”“Say no to plastic shopping bags.”\n**③ 推理**：逐条数：① 喝饮料时不用塑料吸管；② 把自己的水瓶装满水，不买新的；③ 拒绝使用塑料购物袋 → 一共三条 = 选项 A Three。\n**④ 排除**：B、C、D 三项都多于文中列出的条数。易错点：第 2 条“Fill up a water bottle, don't buy a new one.”是同一种做法（用自己的水瓶代替买瓶装水）的正反两种说法，不能拆成两条；lots of things 只是笼统的说法，不是具体数字；▲ 处是结尾标语，不是具体做法。\n**结论**：文中列出了三种做法。官方答案：A。",
+          "analysis": "**① 读题**：细节理解（数量）题。问“我们可以通过几种方式帮助终结塑料污染”→ 找 What Can We Do?（我们能做些什么？）部分，数一数列出了几条做法。\n**② 定位**：What Can We Do? 部分：“There are lots of things we can do to help:”（我们可以做很多事情来提供帮助：）后面用圆点列出：“Don't have plastic straws (吸管) in drinks.”“Fill up a water bottle, don't buy a new one.”“Say no to plastic shopping bags.”\n**③ 推理**：逐条数：① 喝饮料时不要用塑料吸管；② 把自己的水瓶装满水，不买新的；③ 拒绝使用塑料购物袋 → 一共三条 = 选项 A Three。\n**④ 排除**：B、C、D 三项都多于文中列出的条数。易错点：第 2 条“Fill up a water bottle, don't buy a new one.”是同一种做法（用自己的水瓶代替买瓶装水）的正反两种说法，不能拆成两条；lots of things 只是笼统的说法，不是具体数字；▲ 处是结尾标语，不是具体做法。\n**结论**：文中列出了三种做法。官方答案：A。",
           "handout": {
             "core": "数量题：圆点（•）列出的条目逐条数，一个圆点算一条。",
             "trap": "第 2 条中的 Fill up ... 和 don't buy ... 说的是同一件事，不要数成两条。",
@@ -1341,7 +1341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's huge, and I have no idea how long it would take to dig it out.",
-          "zh": "它太大了，我都不知道要花多长时间才能把它挖出来。",
+          "zh": "它非常大，我都不知道要花多长时间才能把它挖出来。",
           "words": [
             {
               "w": "huge",
@@ -1484,7 +1484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That rock is really heavy.",
-          "zh": "那块石头太重了。",
+          "zh": "那块石头真的很重。",
           "words": [
             {
               "w": "heavy",
@@ -1863,7 +1863,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（人物的想法 thought）",
-          "analysis": "**① 读题**：细节理解（原因）题。先弄清人物：the girl's father 是第 2 段长大后自己当了父亲的“那个男孩”（the boy grew up ... became a father himself），不是第 1 段的父亲。问他为什么没能把石头移走 → 找第 2 段他回答女儿的话。\n**② 定位**：第 2 段：“No way! That rock is really heavy. If it could be moved, it would have been gone when I was a kid.”（不行！那块石头太重了。要是能搬得动，早在我小时候它就不在那儿了。）\n**③ 推理**：推理链：really heavy（太重）+ 他小时候石头都没被搬走 → 他认定这块石头又大又重、根本搬不动，所以连试都没试 = 选项 C He thought it was too huge（他认为石头太大了）。注意 thought（认为）：第 3 段“The rock wasn't as big as they had thought.”（石头并没有他们原先以为的那么大），说明“太大”只是他的想法，并不是事实。\n**④ 排除**：A 项 It taught him to be careful——“it's better to just be careful around it”是第 1 段他的父亲（女孩的爷爷）说的应对办法，不是他移不走石头的原因，张冠李戴；B 项 It reminded him of his father——文中只说石头从爷爷那一辈起就在那儿，没有说石头让他想起父亲，无中生有；D 项 He didn't have enough tools——文中没有提到工具不够，女孩只用一把锄头就把石头挖了出来。\n**结论**：父亲没能移走石头，是因为他认为石头太大太重。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（原因）题。先弄清人物：the girl's father 是第 2 段长大后自己当了父亲的“那个男孩”（the boy grew up ... became a father himself），不是第 1 段的父亲。问他为什么没能把石头移走 → 找第 2 段他回答女儿的话。\n**② 定位**：第 2 段：“No way! That rock is really heavy. If it could be moved, it would have been gone when I was a kid.”（不行！那块石头真的很重。要是能搬得动，早在我小时候它就不在那儿了。）\n**③ 推理**：推理链：really heavy（太重）+ 他小时候石头都没被搬走 → 他认定这块石头又大又重、根本搬不动，所以连试都没试 = 选项 C He thought it was too huge（他认为石头太大了）。注意 thought（认为）：第 3 段“The rock wasn't as big as they had thought.”（石头并没有他们原先以为的那么大），说明“太大”只是他的想法，并不是事实。\n**④ 排除**：A 项 It taught him to be careful——“it's better to just be careful around it”是第 1 段他的父亲（女孩的爷爷）说的应对办法，不是他移不走石头的原因，张冠李戴；B 项 It reminded him of his father——文中只说石头从爷爷那一辈起就在那儿，没有说石头让他想起父亲，无中生有；D 项 He didn't have enough tools——文中没有提到工具不够，女孩只用一把锄头就把石头挖了出来。\n**结论**：父亲没能移走石头，是因为他认为石头太大太重。官方答案：C。",
           "handout": {
             "core": "No way! That rock is really heavy. → 他认为石头太大太重。",
             "trap": "分清两代父亲：be careful around it 是爷爷说的话，不是女孩父亲的理由。",
@@ -2090,7 +2090,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "By telling the AI app about his travel plans, he received a week-long plan made just for him covering transportation, places of interest and hotel information.",
-          "zh": "他把自己的旅行打算告诉 AI 应用后，收到了一份专门为他定制的为期一周的行程，内容涵盖交通、名胜古迹和酒店信息。",
+          "zh": "他把自己的旅行打算告诉 AI 应用后，收到了一份专门为他定制的为期一周的旅行计划，内容涵盖交通、名胜古迹和酒店信息。",
           "words": [
             {
               "w": "receive",
@@ -2127,12 +2127,12 @@ window.JINAN_PAPERS.push({
             {
               "g": "过去分词·作后置定语",
               "part": "made just for him",
-              "note": "过去分词短语 made just for him 修饰 plan，相当于 which was made just for him，表示被动：行程是“被专门为他定制的”。"
+              "note": "过去分词短语 made just for him 修饰 plan，相当于 which was made just for him，表示被动：旅行计划是“被专门为他定制的”。"
             },
             {
               "g": "现在分词·作后置定语",
               "part": "covering transportation, places of interest and hotel information",
-              "note": "现在分词短语 covering … 也修饰 plan，相当于 which covered …，表示主动：行程“涵盖”交通、景点和酒店信息。"
+              "note": "现在分词短语 covering … 也修饰 plan，相当于 which covered …，表示主动：旅行计划“涵盖”交通、名胜古迹和酒店信息。"
             }
           ]
         },
@@ -2215,7 +2215,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"This AI plan surprised me,\" Wu said.",
-          "zh": "“这个 AI 行程让我很惊喜，”Wu Hongbo 说。",
+          "zh": "“这个 AI 计划让我很惊讶，”Wu Hongbo 说。",
           "words": [
             {
               "w": "surprise",
@@ -2278,7 +2278,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As travelers look for trips that fit their personal interests, AI \"digital (电子的) guides\" are helping to make travel planning faster and of higher quality.",
-          "zh": "随着旅行者寻求符合个人兴趣的旅行，AI“电子导游”正在让旅行规划变得更快、质量更高。",
+          "zh": "随着旅行者寻求符合个人兴趣的旅行，AI“电子导游”正在帮助旅行规划变得更快、质量更高。",
           "words": [
             {
               "w": "look for",
@@ -2327,7 +2327,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On Chinese social media (媒体), plans such as \"DeepSeek's five-day trip to Shandong\" and \"AI's two-day trip to Chengdu\" are becoming very popular.",
-          "zh": "在中国的社交媒体上，诸如“DeepSeek 规划的山东五日游”“AI 规划的成都两日游”之类的行程正变得非常受欢迎。",
+          "zh": "在中国的社交媒体上，诸如“DeepSeek 规划的山东五日游”“AI 规划的成都两日游”之类的旅行计划正变得非常受欢迎。",
           "words": [
             {
               "w": "social media",
@@ -2400,7 +2400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It tells visitors the history, culture and special features of the places of interest.",
-          "zh": "它会给游客讲解景点的历史、文化和特色。",
+          "zh": "它会给游客讲解名胜古迹的历史、文化和特色。",
           "words": [
             {
               "w": "culture",
@@ -2504,7 +2504,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The travel app Mafengwo has started an \"AI Local Guide\" programme.",
-          "zh": "旅行应用马蜂窝启动了一个“AI 本地向导”项目。",
+          "zh": "旅行应用马蜂窝启动了一个“AI 本地导游”项目。",
           "words": [
             {
               "w": "local",
@@ -2521,7 +2521,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It asks local people who have lived there for over five years to train the AI, giving each guide its own local style.",
-          "zh": "它请在当地生活了五年以上的本地人来训练 AI，让每位 AI 向导都有自己的地方风格。",
+          "zh": "它请在当地生活了五年以上的本地人来训练 AI，让每位 AI 导游都有自己的地方风格。",
           "words": [
             {
               "w": "ask sb to do sth",
@@ -2702,7 +2702,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（surprised ≈ shocked）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干 shocked（感到惊讶）对应原文的 surprised → 找 Wu Hongbo 说“这个 AI 计划让我惊讶”的句子，看他接着给出的理由。\n**② 定位**：第 2 段：“\"This AI plan surprised me,\" Wu said. \"The recommendations perfectly matched my taste, deepening my understanding of Shanxi.\"”（“这个 AI 行程让我很惊喜，”Wu Hongbo 说，“它的推荐完全符合我的喜好，还加深了我对山西的了解。”）\n**③ 推理**：题干 shocked ≈ 原文 surprised；原文 perfectly matched my taste（完全符合我的喜好）= 选项 B fit his interests perfectly（完全符合他的兴趣）。同段前文也印证：他是武侠小说迷，一直梦想去雁门关，而 AI 恰好推荐了雁门关。\n**④ 排除**：A 项 lowered his travel cost（降低了旅行费用）、C 项 shortened his travel time（缩短了旅行时间）——文中都没有提到；第 3 段的 faster 指“做旅行计划更快”，不是旅行时间缩短，无中生有。D 项 covered all tourist hotspots（涵盖所有热门景点）——原文说推荐的是适合他的文化景点和当地美食，并没有说“所有热门景点”，过于绝对。\n**结论**：Wu Hongbo 惊讶是因为 AI 的推荐完全符合他的兴趣。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干 shocked（感到惊讶）对应原文的 surprised → 找 Wu Hongbo 说“这个 AI 计划让我惊讶”的句子，看他接着给出的理由。\n**② 定位**：第 2 段：“\"This AI plan surprised me,\" Wu said. \"The recommendations perfectly matched my taste, deepening my understanding of Shanxi.\"”（“这个 AI 计划让我很惊讶，”Wu Hongbo 说，“它的推荐完全符合我的喜好，还加深了我对山西的了解。”）\n**③ 推理**：题干 shocked ≈ 原文 surprised；原文 perfectly matched my taste（完全符合我的喜好）= 选项 B fit his interests perfectly（完全符合他的兴趣）。同段前文也印证：他是武侠小说迷，一直梦想去雁门关，而 AI 恰好推荐了雁门关。\n**④ 排除**：A 项 lowered his travel cost（降低了旅行费用）、C 项 shortened his travel time（缩短了旅行时间）——文中都没有提到；第 3 段的 faster 指“做旅行计划更快”，不是旅行时间缩短，无中生有。D 项 covered all tourist hotspots（涵盖所有热门景点）——原文说推荐的是适合他的文化景点和当地美食，并没有说“所有热门景点”，过于绝对。\n**结论**：Wu Hongbo 惊讶是因为 AI 的推荐完全符合他的兴趣。官方答案：B。",
           "handout": {
             "core": "matched my taste = fit his interests（同义替换）。",
             "trap": "D 项 all 过于绝对；C 项把“规划更快”偷换成“旅行时间更短”。",
@@ -2745,7 +2745,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 代词指代（that）",
-          "analysis": "**① 读题**：代词指代题。问第 2 段划线词 that 指代什么 → 在 that 前面的句子中找它能替代的内容，再代回原句检验。\n**② 定位**：第 2 段第 1–2 句：“As a martial arts (武术) novel fan, Wu had long dreamed of visiting Yanmen Pass, a part of the Great Wall featured in his favorite stories. The app recommended just <u>that</u>, alongside other cool cultural spots and local dishes.”（作为一名武侠小说迷，Wu Hongbo 一直梦想着去雁门关——那是他最喜欢的故事里出现过的一段长城。这款应用恰恰推荐了这一项，此外还推荐了其他很棒的文化景点和当地美食。）\n**③ 推理**：that 是指示代词，指代上一句中的内容。recommended（推荐）的宾语应是一个旅行项目；上一句的核心是 dreamed of visiting Yanmen Pass（梦想去雁门关）→ that = visiting Yanmen Pass。代入验证：The app recommended just visiting Yanmen Pass, alongside other cool cultural spots ...（应用恰恰推荐了游览雁门关，同时还推荐了其他文化景点）——后面的 other cool cultural spots（其他景点）说明前面推荐的也是一处景点；just（恰恰、正是）强调 AI 推荐的正是他梦想去的地方，所以他说“This AI plan surprised me”。\n**④ 排除**：A 项 A week-long travel plan（为期一周的行程）——这是第 1 段 AI 给出的整个计划，不是计划中推荐的某一项，代入后成了“应用推荐了一个行程，还推荐了其他景点”，不合逻辑；B 项 Martial arts novel（武侠小说）——应用推荐的是景点，不是小说；D 项 Using the AI app——“应用推荐了使用这款应用”，逻辑不通。\n**结论**：that 指代“去雁门关游览”。官方答案：C。",
+          "analysis": "**① 读题**：代词指代题。问第 2 段划线词 that 指代什么 → 在 that 前面的句子中找它能替代的内容，再代回原句检验。\n**② 定位**：第 2 段第 1–2 句：“As a martial arts (武术) novel fan, Wu had long dreamed of visiting Yanmen Pass, a part of the Great Wall featured in his favorite stories. The app recommended just <u>that</u>, alongside other cool cultural spots and local dishes.”（作为一名武侠小说迷，Wu Hongbo 一直梦想着去雁门关——那是他最喜欢的故事里出现过的一段长城。这款应用恰恰推荐了这一项，此外还推荐了其他很棒的文化景点和当地美食。）\n**③ 推理**：that 是指示代词，指代上一句中的内容。recommended（推荐）的宾语应是一个旅行项目；上一句的核心是 dreamed of visiting Yanmen Pass（梦想去雁门关）→ that = visiting Yanmen Pass。代入验证：The app recommended just visiting Yanmen Pass, alongside other cool cultural spots ...（应用恰恰推荐了游览雁门关，同时还推荐了其他文化景点）——后面的 other cool cultural spots（其他景点）说明前面推荐的也是一处景点；just（恰恰、正是）强调 AI 推荐的正是他梦想去的地方，所以他说“This AI plan surprised me”。\n**④ 排除**：A 项 A week-long travel plan（为期一周的旅行计划）——这是第 1 段 AI 给出的整个计划，不是计划中推荐的某一项，代入后成了“应用推荐了一份旅行计划，还推荐了其他景点”，不合逻辑；B 项 Martial arts novel（武侠小说）——应用推荐的是景点，不是小说；D 项 Using the AI app——“应用推荐了使用这款应用”，逻辑不通。\n**结论**：that 指代“去雁门关游览”。官方答案：C。",
           "handout": {
             "core": "指代题：在前文找对象 → 代回原句检验。",
             "trap": "A 项是整份旅行计划，不是计划里被推荐的具体内容。",
@@ -2788,7 +2788,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 方式方法（train the AI）",
-          "analysis": "**① 读题**：细节理解（方式）题。问 Mafengwo（马蜂窝）怎样训练它的 AI 导游 → 找第 4 段 Mafengwo 和 train 所在的句子。\n**② 定位**：第 4 段：“The travel app Mafengwo has started an \"AI Local Guide\" programme. It asks local people who have lived there for over five years to train the AI, giving each guide its own local style.”（旅行应用马蜂窝启动了一个“AI 本地向导”项目。它请在当地生活了五年以上的本地人来训练 AI，让每位 AI 向导都有自己的地方风格。）\n**③ 推理**：asks local people who have lived there for over five years to train the AI（请在当地住了五年以上的人训练 AI）→ 这些人熟悉当地的吃喝玩乐，AI 学的是他们的经验和知识 = 选项 D By using local people's wisdom（借助当地人的智慧）。后一句的例子也印证了这一点：福建的 AI 推荐卖姜母鸭的小饭馆，贵州的 AI 帮人找到最好吃的辣味美食——这正是“本地人才知道”的经验。\n**④ 排除**：A 项 By collecting tourists' reviews（收集游客评价）——训练 AI 的是当地人，不是游客，张冠李戴；B 项 By inviting travel experts to help（邀请旅游专家帮忙）——原文强调的是“在当地生活五年以上的人”，没有说是专家；C 项 By studying historical travel data（研究历史旅游数据）——文中没有提到数据，无中生有。\n**结论**：马蜂窝借助当地人的智慧来训练 AI 导游。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（方式）题。问 Mafengwo（马蜂窝）怎样训练它的 AI 导游 → 找第 4 段 Mafengwo 和 train 所在的句子。\n**② 定位**：第 4 段：“The travel app Mafengwo has started an \"AI Local Guide\" programme. It asks local people who have lived there for over five years to train the AI, giving each guide its own local style.”（旅行应用马蜂窝启动了一个“AI 本地导游”项目。它请在当地生活了五年以上的本地人来训练 AI，让每位 AI 导游都有自己的地方风格。）\n**③ 推理**：asks local people who have lived there for over five years to train the AI（请在当地住了五年以上的人训练 AI）→ 这些人熟悉当地的吃喝玩乐，AI 学的是他们的经验和知识 = 选项 D By using local people's wisdom（借助当地人的智慧）。后一句的例子也印证了这一点：福建的 AI 推荐卖姜母鸭的小饭馆，贵州的 AI 帮人找到最好吃的辣味美食——这正是“本地人才知道”的经验。\n**④ 排除**：A 项 By collecting tourists' reviews（收集游客评价）——训练 AI 的是当地人，不是游客，张冠李戴；B 项 By inviting travel experts to help（邀请旅游专家帮忙）——原文强调的是“在当地生活五年以上的人”，没有说是专家；C 项 By studying historical travel data（研究历史旅游数据）——文中没有提到数据，无中生有。\n**结论**：马蜂窝借助当地人的智慧来训练 AI 导游。官方答案：D。",
           "handout": {
             "core": "local people who have lived there for over five years → local people's wisdom。",
             "trap": "A 项 tourists 与原文 local people 是两类人，张冠李戴。",
@@ -2799,7 +2799,7 @@ window.JINAN_PAPERS.push({
               "style n. 风格"
             ]
           },
-          "stemZh": "马蜂窝是如何训练它的 AI 向导的？",
+          "stemZh": "马蜂窝是如何训练它的 AI 导游的？",
           "optionsZh": {
             "A": "通过收集游客的评价。",
             "B": "通过邀请旅游专家帮忙。",
@@ -2874,7 +2874,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨大意 · 全文中心",
-          "analysis": "**① 读题**：主旨大意题。问文章主要讲什么 → 概括各段要点，选能覆盖全文的选项。\n**② 定位**：第 1–2 段：Wu Hongbo 用 AI 规划山西之旅，“This AI plan surprised me”；第 3 段：“AI \"digital guides\" are helping to make travel planning faster and of higher quality.”（AI“电子导游”正在让旅行规划更快、质量更高）；第 4 段：Liu Xilei 用豆包当导游，马蜂窝请当地人训练 AI；第 5 段：AI 导游将与人工导游一起提供“better and more personal travel services”（更好、更个性化的旅行服务）。\n**③ 推理**：两个游客的事例 + AI 让规划更快更好、旅途中实时讲解 + 平台让 AI 更有本地特色 + 专家展望更个性化的服务 → 全文中心：AI 让旅行变得更轻松、更个性化 = 选项 D AI helps make travel easier and more personal。\n**④ 排除**：A 项 How to use AI chatbots in daily life——文章只讲旅行，不讲日常生活，范围扩大；B 项 Where to find AI chatbots in travel——文章没有介绍去哪里找 AI 聊天机器人，无中生有；C 项 AI travel plans are popular on social media——只是第 3 段的一个细节，以偏概全。\n**结论**：文章主要讲 AI 让旅行更轻松、更个性化。官方答案：D。",
+          "analysis": "**① 读题**：主旨大意题。问文章主要讲什么 → 概括各段要点，选能覆盖全文的选项。\n**② 定位**：第 1–2 段：Wu Hongbo 用 AI 规划山西之旅，“This AI plan surprised me”；第 3 段：“AI \"digital guides\" are helping to make travel planning faster and of higher quality.”（AI“电子导游”正在帮助旅行规划变得更快、质量更高）；第 4 段：Liu Xilei 用豆包当导游，马蜂窝请当地人训练 AI；第 5 段：AI 导游将与人工导游一起提供“better and more personal travel services”（更好、更个性化的旅行服务）。\n**③ 推理**：两个游客的事例 + AI 让规划更快更好、旅途中实时讲解 + 平台让 AI 更有本地特色 + 专家展望更个性化的服务 → 全文中心：AI 有助于让旅行变得更轻松、更个性化 = 选项 D AI helps make travel easier and more personal。\n**④ 排除**：A 项 How to use AI chatbots in daily life——文章只讲旅行，不讲日常生活，范围扩大；B 项 Where to find AI chatbots in travel——文章没有介绍去哪里找 AI 聊天机器人，无中生有；C 项 AI travel plans are popular on social media——只是第 3 段的一个细节，以偏概全。\n**结论**：文章主要讲 AI 有助于让旅行变得更轻松、更个性化。官方答案：D。",
           "handout": {
             "core": "主旨题：各段要点串起来，选覆盖全文的那一项。",
             "trap": "C 项是原文的真实细节，但只出现在第 3 段，不能概括全文。",
@@ -2890,14 +2890,14 @@ window.JINAN_PAPERS.push({
             "A": "如何在日常生活中使用 AI 聊天机器人。",
             "B": "旅行中去哪里找 AI 聊天机器人。",
             "C": "AI 旅行计划在社交媒体上很受欢迎。",
-            "D": "AI 让旅行变得更轻松、更个性化。"
+            "D": "AI 有助于让旅行变得更轻松、更个性化。"
           }
         }
       ],
       "handout": {
         "title": "C篇 AI 导游 · 新闻报道类说明文讲义",
         "corePoints": [
-          "结构：人物事例 1（Wu Hongbo 用 AI 规划山西之旅）→ 现象（AI“电子导游”让规划更快更好、社交媒体流行 AI 行程、旅途实时讲解）→ 人物事例 2（Liu Xilei 用豆包游晋祠）→ 平台做法（马蜂窝请当地人训练 AI）→ 人物观点（AI 与人工导游合作）。",
+          "结构：人物事例 1（Wu Hongbo 用 AI 规划山西之旅）→ 现象（AI“电子导游”让规划更快更好、社交媒体流行 AI 旅行计划、旅途实时讲解）→ 人物事例 2（Liu Xilei 用豆包游晋祠）→ 平台做法（马蜂窝请当地人训练 AI）→ 人物观点（AI 与人工导游合作）。",
           "代词指代题：在前文找 that 能替换的内容，再代回原句检验（that = visiting Yanmen Pass）。",
           "观点题：一段里有两个人发言时，先看清 said 后面是谁（Sun Yunlei 与 Li Xinjian）。",
           "同义替换：surprised ≈ shocked；matched my taste = fit his interests；local people who have lived there for over five years → local people's wisdom；work with ≠ compete with。",
@@ -3127,7 +3127,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "a large number of",
               "pos": "phr.",
-              "zh": "大量的；许多的"
+              "zh": "大量的；许多的（原文是 the large number of，指“……的数量之多”）"
             },
             {
               "w": "participant",
@@ -3314,7 +3314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This could explain why people feel better at the start of the day and worse later on.",
-          "zh": "这就可以解释为什么人们在一天开始的时候感觉更好，而之后感觉更差。",
+          "zh": "这或许能解释为什么人们在一天开始的时候感觉更好，而之后感觉更差。",
           "words": [
             {
               "w": "explain",
@@ -3343,7 +3343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Other factors (因素) can also influence our mood.",
-          "zh": "其他因素也会影响我们的情绪。",
+          "zh": "其他因素也会影响我们的心情。",
           "words": [
             {
               "w": "factor",
@@ -3431,7 +3431,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Seasons influence our mood as well — people feel happier and less worried in spring, summer and autumn compared to winter.",
-          "zh": "季节也会影响我们的情绪——与冬天相比，人们在春、夏、秋三季感觉更快乐，忧虑也更少。",
+          "zh": "季节也会影响我们的心情——与冬天相比，人们在春、夏、秋三季感觉更快乐，忧虑也更少。",
           "words": [
             {
               "w": "season",
@@ -3470,7 +3470,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, the time of day still influences our mood, no matter the season.",
-          "zh": "不过，无论在哪个季节，一天中的不同时段仍然会影响我们的情绪。",
+          "zh": "不过，无论在哪个季节，一天中的不同时段仍然会影响我们的心情。",
           "words": [
             {
               "w": "no matter",
@@ -3574,7 +3574,7 @@ window.JINAN_PAPERS.push({
             "A": "它在伦敦持续了不到一年。",
             "B": "它向 5 万名成年人收集了信息。",
             "C": "它表明人们在周五晚上感觉最差。",
-            "D": "它研究了 100 万名成年人的情绪变化。"
+            "D": "它研究了 100 万名成年人的心情变化。"
           }
         },
         {
@@ -3644,7 +3644,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "段落大意 · 主题句 + 下段反推",
-          "analysis": "**① 读题**：段落大意题。问第 3 段主要讲什么 → 找段首主题句和段尾总结句，看全段围绕什么展开。\n**② 定位**：第 3 段首句：“Scientists believe our body's biological clock plays a big role in this.”（科学家认为，我们身体的生物钟在其中起了很大的作用。）末句：“This could explain why people feel better at the start of the day and worse later on.”（这就可以解释为什么人们在一天开始时感觉更好，之后感觉更差。）\n**③ 推理**：推理链：in this 指上一段的发现（心情早上好、晚上差）+ 生物钟“also influences our mood”+ 控制情绪的皮质醇早上最高、晚上下降 + 末句 This could explain why ... → 本段在说明“是什么造成了人们一天中的情绪变化”= 选项 C What influences people's mood changes。第 4 段开头“Other factors (因素) can also influence our mood.”中的 Other（其他）也反推出：第 3 段讲的正是影响情绪的一个因素（生物钟）。\n**④ 排除**：A 项 How social activities improve people's health——社交生活在第 4 段才提到，讲的也是对情绪的影响，不是改善健康，张冠李戴；B 项 Why cortisol, a hormone controls emotions——本段只说皮质醇是一种控制情绪的激素，并没有解释它“为什么”能控制情绪，而且皮质醇只是本段用来说明生物钟作用的一个细节，以偏概全；D 项 How the researchers do the study on feelings——研究过程在第 2 段，不在第 3 段。\n**结论**：第 3 段讲的是影响人们情绪变化的原因。官方答案：C。",
+          "analysis": "**① 读题**：段落大意题。问第 3 段主要讲什么 → 找段首主题句和段尾总结句，看全段围绕什么展开。\n**② 定位**：第 3 段首句：“Scientists believe our body's biological clock plays a big role in this.”（科学家认为，我们身体的生物钟在其中起了很大的作用。）末句：“This could explain why people feel better at the start of the day and worse later on.”（这或许能解释为什么人们在一天开始时感觉更好，之后感觉更差。）\n**③ 推理**：推理链：in this 指上一段的发现（心情早上好、晚上差）+ 生物钟“also influences our mood”+ 控制情绪的皮质醇早上最高、晚上下降 + 末句 This could explain why ... → 本段在说明“是什么造成了人们一天中的心情变化”= 选项 C What influences people's mood changes。第 4 段开头“Other factors (因素) can also influence our mood.”中的 Other（其他）也反推出：第 3 段讲的正是影响心情的一个因素（生物钟）。\n**④ 排除**：A 项 How social activities improve people's health——社交生活在第 4 段才提到，讲的也是对心情的影响，不是改善健康，张冠李戴；B 项 Why cortisol, a hormone controls emotions——本段只说皮质醇是一种控制情绪的激素，并没有解释它“为什么”能控制情绪，而且皮质醇只是本段用来说明生物钟作用的一个细节，以偏概全；D 项 How the researchers do the study on feelings——研究过程在第 2 段，不在第 3 段。\n**结论**：第 3 段讲的是影响人们心情变化的原因。官方答案：C。",
           "handout": {
             "core": "段落大意：首句（plays a big role）+ 尾句（This could explain why ...）。",
             "trap": "B 项只抓住段中的一个细节（皮质醇），而且“为什么控制情绪”文中没有解释。",
@@ -3659,8 +3659,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "社交活动如何改善人们的健康。",
             "B": "为什么皮质醇这种激素能控制情绪。",
-            "C": "是什么影响了人们的情绪变化。",
-            "D": "研究人员如何开展关于情绪的研究。"
+            "C": "是什么影响了人们的心情变化。",
+            "D": "研究人员如何开展关于感受的研究。"
           }
         },
         {
@@ -3687,7 +3687,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "篇章结构 · 段落展开方式（For example）",
-          "analysis": "**① 读题**：篇章结构题。问作者怎样展开第 4 段 → 看段首观点句后面接了什么内容，找标志词。\n**② 定位**：第 4 段：“Other factors (因素) can also influence our mood. For example, our daily routines, work and social lives change between weekdays and weekends, and that can influence how we feel.”（其他因素也会影响我们的情绪。例如，我们的日常作息、工作和社交生活在工作日和周末之间有所不同，这会影响我们的感受。）后面又写：“Seasons influence our mood as well ...”（季节也会影响我们的情绪……）\n**③ 推理**：段首提出观点“其他因素也会影响情绪”→ 用 For example 引出第一个例子（工作日与周末的生活变化，并用研究结果证明）→ 用 as well 补充第二个例子（季节）→ 本段通过举例展开 = 选项 B By giving examples。For example 是最直接的标志词。\n**④ 排除**：A 项 By listing numbers——本段没有列数据，数字集中在第 2 段（1 million、50,000）；C 项 By asking questions——本段没有提问，问句出现在第 1 段开头“Have you ever had a bad day ...?”；D 项 By telling stories——本段没有讲故事。\n**结论**：第 4 段通过举例展开。官方答案：B。",
+          "analysis": "**① 读题**：篇章结构题。问作者怎样展开第 4 段 → 看段首观点句后面接了什么内容，找标志词。\n**② 定位**：第 4 段：“Other factors (因素) can also influence our mood. For example, our daily routines, work and social lives change between weekdays and weekends, and that can influence how we feel.”（其他因素也会影响我们的心情。例如，我们的日常作息、工作和社交生活在工作日和周末之间有所不同，这会影响我们的感受。）后面又写：“Seasons influence our mood as well ...”（季节也会影响我们的心情……）\n**③ 推理**：段首提出观点“其他因素也会影响心情”→ 用 For example 引出第一个例子（工作日与周末的生活变化，并用研究结果证明）→ 用 as well 补充第二个例子（季节）→ 本段通过举例展开 = 选项 B By giving examples。For example 是最直接的标志词。\n**④ 排除**：A 项 By listing numbers——本段没有列数据，数字集中在第 2 段（1 million、50,000）；C 项 By asking questions——本段没有提问，问句出现在第 1 段开头“Have you ever had a bad day ...?”；D 项 By telling stories——本段没有讲故事。\n**结论**：第 4 段通过举例展开。官方答案：B。",
           "handout": {
             "core": "For example / such as → 举例；as well → 补充另一个例子。",
             "trap": "本段提到星期几，但那是例子里的内容，不是“列数字”。",
@@ -3730,7 +3730,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、扣住中心，不能只对应某一段。\n**② 定位**：第 1 段：“\"You'll feel better in the morning\"? Well, science says that might actually be true!”（“到了早上你就会感觉好些”？嗯，科学表明，这话可能真的没错！）第 2 段：研究发现人们“generally feel better in the morning and worse at night”；第 3 段：“This could explain why people feel better at the start of the day ...”；第 4 段虽讲其他因素，但仍强调“the time of day still influences our mood”。\n**③ 推理**：推理链：现象（早上感觉更好，第 1、2 段）+ 原因（生物钟、皮质醇，第 3 段）+ 再次强调一天中的时段始终影响情绪（第 4 段）→ 中心是“为什么早上让人更快乐”= 选项 A Rise and Shine: Why Mornings Make You Happier。Rise and shine 是叫人起床的常用语（“该起床啦”），扣住 morning；Why 对应第 3 段的原因解释。\n**④ 排除**：B 项 Happy Days: How Weekdays Influence Our Feelings——工作日与周末的影响只是第 4 段的一个例子，以偏概全；C 项 Warm Seasons: Why We Feel Better in Spring——季节也只是第 4 段的一个例子，而且原文说春、夏、秋都比冬天好，不只是春天；D 项 Nighttime Worries: How to Sleep Well Every Day——全文没有讲怎样睡好觉，无中生有。\n**结论**：最佳标题是“为什么早晨让你更快乐”。官方答案：A。",
+          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、扣住中心，不能只对应某一段。\n**② 定位**：第 1 段：“\"You'll feel better in the morning\"? Well, science says that might actually be true!”（“到了早上你就会感觉好些”？嗯，科学表明，这话可能真的没错！）第 2 段：研究发现人们“generally feel better in the morning and worse at night”；第 3 段：“This could explain why people feel better at the start of the day ...”；第 4 段虽讲其他因素，但仍强调“the time of day still influences our mood”。\n**③ 推理**：推理链：现象（早上感觉更好，第 1、2 段）+ 原因（生物钟、皮质醇，第 3 段）+ 再次强调一天中的时段始终影响心情（第 4 段）→ 中心是“为什么早上让人更快乐”= 选项 A Rise and Shine: Why Mornings Make You Happier。Rise and shine 是叫人起床的常用语（“该起床啦”），扣住 morning；Why 对应第 3 段的原因解释。\n**④ 排除**：B 项 Happy Days: How Weekdays Influence Our Feelings——工作日与周末的影响只是第 4 段的一个例子，以偏概全；C 项 Warm Seasons: Why We Feel Better in Spring——季节也只是第 4 段的一个例子，而且原文说春、夏、秋都比冬天好，不只是春天；D 项 Nighttime Worries: How to Sleep Well Every Day——全文没有讲怎样睡好觉，无中生有。\n**结论**：最佳标题是“为什么早晨让你更快乐”。官方答案：A。",
           "handout": {
             "core": "标题 = 覆盖全文的中心（早上更快乐 + 原因）。",
             "trap": "B、C 都只对应第 4 段的例子，是以偏概全。",
@@ -3756,7 +3756,7 @@ window.JINAN_PAPERS.push({
           "结构：第 1 段引出话题（“You'll feel better in the morning”有科学依据）→ 第 2 段研究与发现（5 万人、近 100 万份回复、两年；早上最好、午夜最低）→ 第 3 段原因（生物钟、皮质醇早高晚低）→ 第 4 段其他因素（工作日与周末、季节，举例展开）→ 第 5 段意义（夜间应提供更多心理支持）。",
           "数字细节题：分清“人数 5 万”和“回复数近 100 万”、“两年”和“不到一年”，偷换数字和对象是最常见的陷阱。",
           "词义猜测：借助转折词 But、同段线索（highest → lowest point）和下文同义词（drops），推出 decreased = dropped。",
-          "段落大意：看段首主题句和段尾总结句；下一段的 Other factors 也能反推出上一段讲的是影响情绪的一个因素。",
+          "段落大意：看段首主题句和段尾总结句；下一段的 Other factors 也能反推出上一段讲的是影响心情的一个因素。",
           "段落展开方式：For example → 举例；数据 → 列数字；问句 → 提问；人物经历 → 讲故事。",
           "标题题：覆盖全文 + 扣住中心（早上更快乐 + 原因），只对应第 4 段的 B、C 是以偏概全。"
         ],
@@ -4098,7 +4098,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After all, it is easier to remember a summary than every word in a passage.",
-          "zh": "毕竟，记住一个摘要要比记住一篇文章里的每个字容易。",
+          "zh": "毕竟，记住一个摘要要比记住一篇文章里的每个词容易。",
           "words": [
             {
               "w": "after all",
@@ -4125,7 +4125,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "比较级·than",
               "part": "easier to remember a summary than every word in a passage",
-              "note": "比较的是“记摘要”和“记每个字”，than 后省略了 to remember。easy 变比较级时变 y 为 i 加 -er。"
+              "note": "比较的是“记摘要”和“记每个词”，than 后省略了 to remember。easy 变比较级时变 y 为 i 加 -er。"
             }
           ]
         },
@@ -4472,7 +4472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Healthy food and drink will help your brain work much better.",
-          "zh": "健康的饮食会让你的大脑运转得好得多。",
+          "zh": "健康的饮食会帮助你的大脑运转得好得多。",
           "words": [
             {
               "w": "much",
@@ -4554,7 +4554,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 顺序词 First → Second 与指代",
-          "analysis": "**① 空格位置**：第 3 段段中。本段用 First 开头列举记忆方法，空格位于第一个方法（集中注意力、记笔记）之后，应引出第二个方法。\n**② 线索**：空前：“First, pay attention. ... After all, it is easier to remember a summary than every word in a passage.”（第一，要集中注意力……毕竟，记住一个摘要要比记住一篇文章里的每个字容易。）——First 提示后面会有 Second；空后：“It means the more you review what you learn, the more likely you will remember it.”（这意味着你复习所学的东西越多，就越有可能记住它。）——It means 中的 It 要指代空格里提出的某个说法，而且内容要能被解释为“复习得越多，记得越牢”。\n**③ 代入验证**：A 项“Second, remember an important rule—use it or lose it.”（第二，记住一条重要的规则——用进废退，不用就会忘。）Second 承接空前的 First；use it or lose it 正是空后 It means ... 所解释的那条规则：用得越多（review more）就越能记住（remember）。连读：……毕竟，记住摘要比记住每个字容易。第二，记住一条重要的规则——用进废退。这意味着你复习得越多，就越有可能记住。逻辑完整。\n**④ 排除**：D 项“You can also review by discussing with others or by teaching others.”虽然也讲复习，但 also（也）要求前文已经讲过一种复习方式，而空前还没有出现 review；而且空后 It means 解释的应是“一条规则”，D 项只是一种做法，不需要再用 It means 去解释。\n**结论**：第 42 空填 A，引出第二个方法。官方答案：A。",
+          "analysis": "**① 空格位置**：第 3 段段中。本段用 First 开头列举记忆方法，空格位于第一个方法（集中注意力、记笔记）之后，应引出第二个方法。\n**② 线索**：空前：“First, pay attention. ... After all, it is easier to remember a summary than every word in a passage.”（第一，要集中注意力……毕竟，记住一个摘要要比记住一篇文章里的每个词容易。）——First 提示后面会有 Second；空后：“It means the more you review what you learn, the more likely you will remember it.”（这意味着你复习所学的东西越多，就越有可能记住它。）——It means 中的 It 要指代空格里提出的某个说法，而且内容要能被解释为“复习得越多，记得越牢”。\n**③ 代入验证**：A 项“Second, remember an important rule—use it or lose it.”（第二，记住一条重要的规则——用进废退，不用就会忘。）Second 承接空前的 First；use it or lose it 正是空后 It means ... 所解释的那条规则：用得越多（review more）就越能记住（remember）。连读：……毕竟，记住摘要比记住每个词容易。第二，记住一条重要的规则——用进废退。这意味着你复习得越多，就越有可能记住。逻辑完整。\n**④ 排除**：D 项“You can also review by discussing with others or by teaching others.”虽然也讲复习，但 also（也）要求前文已经讲过一种复习方式，而空前还没有出现 review；而且空后 It means 解释的应是“一条规则”，D 项只是一种做法，不需要再用 It means 去解释。\n**结论**：第 42 空填 A，引出第二个方法。官方答案：A。",
           "handout": {
             "core": "First → Second；It means 解释的就是 use it or lose it 这条规则。",
             "trap": "D 项中的 also 要求前面已经提到过复习，不能放在第一次提到复习的位置。",
@@ -5188,7 +5188,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Volunteering can bring surprising changes and shape who we are.",
-          "zh": "志愿服务能带来令人惊喜的变化，并塑造我们成为什么样的人。",
+          "zh": "志愿服务能带来令人惊讶的变化，并塑造我们成为什么样的人。",
           "words": [
             {
               "w": "volunteer",
@@ -5558,7 +5558,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One week later, I met a small black cat [[60|with]] a broken paw (爪子).",
-          "zh": "一周后，我遇到了一只爪子受了伤的小黑猫。",
+          "zh": "一周后，我遇到了一只爪子骨折的小黑猫。",
           "words": [
             {
               "w": "broken",
@@ -5580,7 +5580,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "过去分词·作前置定语",
               "part": "a broken paw",
-              "note": "broken 是 break 的过去分词，放在名词前作定语，表示被动或完成：“受了伤的”爪子。"
+              "note": "broken 是 break 的过去分词，放在名词前作定语，表示被动或完成：“骨折的”爪子。"
             }
           ]
         },
@@ -5626,7 +5626,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After two weeks, she finally climbed onto my lap and purred, which touched my [[62|heart]] deeply.",
-          "zh": "两周后，它终于爬上了我的腿，发出满足的呼噜声，这深深地打动了我的心。",
+          "zh": "两周后，它终于爬上了我的腿，发出呼噜声，这深深地打动了我的心。",
           "words": [
             {
               "w": "climb",
@@ -5826,7 +5826,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · happen to sb",
-          "analysis": "**① 语境**：文章开头说：“Volunteering can bring surprising changes and shape who we are.”（志愿服务能带来令人惊喜的变化，并塑造我们成为什么样的人。）接着作者说“这正是我身上……的事”，引出自己的亲身经历。\n**② 空格要求**：空格在 what 引导的表语从句中作谓语，what 作从句主语；后面接 to me，构成 sth happens to sb（某事发生在某人身上）；全文叙述过去的经历，用一般过去时。\n**③ 逐项辨析**：A. happened 发生——happen to sb 某事发生在某人身上，符合；B. agreed 同意——agree to sth 同意（建议、计划），主语应是人，what agreed to me 说不通；C. replied 回答——reply to sb 回复某人，主语也应是人；D. led 引导；导致——what led to me（导致了我）不合逻辑。只有 A 符合。\n**④ 代入验证**：This is exactly what happened to me.（这正是发生在我身上的事。）\n**结论**：填 happened（happen to sb 发生在某人身上）。官方答案：A。",
+          "analysis": "**① 语境**：文章开头说：“Volunteering can bring surprising changes and shape who we are.”（志愿服务能带来令人惊讶的变化，并塑造我们成为什么样的人。）接着作者说“这正是我身上……的事”，引出自己的亲身经历。\n**② 空格要求**：空格在 what 引导的表语从句中作谓语，what 作从句主语；后面接 to me，构成 sth happens to sb（某事发生在某人身上）；全文叙述过去的经历，用一般过去时。\n**③ 逐项辨析**：A. happened 发生——happen to sb 某事发生在某人身上，符合；B. agreed 同意——agree to sth 同意（建议、计划），主语应是人，what agreed to me 说不通；C. replied 回答——reply to sb 回复某人，主语也应是人；D. led 引导；导致——what led to me（导致了我）不合逻辑。只有 A 符合。\n**④ 代入验证**：This is exactly what happened to me.（这正是发生在我身上的事。）\n**结论**：填 happened（happen to sb 发生在某人身上）。官方答案：A。",
           "handout": {
             "core": "sth happens to sb 某事发生在某人身上（主语是事，不是人）。",
             "trap": "agree to / reply to / lead to 后面都能接 to，但主语和意思都对不上。",
@@ -6206,7 +6206,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "介词辨析 · with 表示“带有”",
-          "analysis": "**① 语境**：一周后，作者遇到了一只“……一只受伤的爪子”的小黑猫，后文说它很害羞，躲在角落里。\n**② 空格要求**：空格是介词，“介词 + a broken paw”作后置定语修饰 a small black cat，表示猫所具有的特征；表示“带有、长着”用 with。\n**③ 逐项辨析**：A. in 在……里面；穿着——a cat in a broken paw 说不通；B. with 带有——a cat with a broken paw 一只爪子受了伤的猫，符合；C. on 在……上——不能表示“具有某种特征”；D. by 通过；在……旁边——不合语境。只有 B 符合。\n**④ 代入验证**：One week later, I met a small black cat with a broken paw (爪子).（一周后，我遇到了一只爪子受了伤的小黑猫。）\n**结论**：填 with（带有）。官方答案：B。",
+          "analysis": "**① 语境**：一周后，作者遇到了一只“……一只骨折的爪子”的小黑猫，后文说它很害羞，躲在角落里。\n**② 空格要求**：空格是介词，“介词 + a broken paw”作后置定语修饰 a small black cat，表示猫所具有的特征；表示“带有、长着”用 with。\n**③ 逐项辨析**：A. in 在……里面；穿着——a cat in a broken paw 说不通；B. with 带有——a cat with a broken paw 一只爪子骨折的猫，符合；C. on 在……上——不能表示“具有某种特征”；D. by 通过；在……旁边——不合语境。只有 B 符合。\n**④ 代入验证**：One week later, I met a small black cat with a broken paw (爪子).（一周后，我遇到了一只爪子骨折的小黑猫。）\n**结论**：填 with（带有）。官方答案：B。",
           "handout": {
             "core": "名词 + with + 名词：表示“带有……的”（a cat with a broken paw）。",
             "trap": "in 表示“穿着（衣服）”，如 a girl in red，不能用于身体部位的特征。",
@@ -6216,7 +6216,7 @@ window.JINAN_PAPERS.push({
               "broken adj. 受伤的；骨折的"
             ]
           },
-          "stemZh": "第 60 空：一周后，我遇到了一只小黑猫，它______一只受了伤的爪子。",
+          "stemZh": "第 60 空：一周后，我遇到了一只小黑猫，它______一只骨折的爪子。",
           "optionsZh": {
             "A": "在……里；穿着",
             "B": "带有；有",
@@ -6291,7 +6291,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · touch one's heart",
-          "analysis": "**① 语境**：两周后，小猫终于爬上作者的腿，发出满足的呼噜声，这深深地打动了作者的“……”。\n**② 空格要求**：空格是名词，与 touched my ___ deeply 搭配；touch 在这里意为“感动”，touch one's heart 意为“打动某人的心”；deeply（深深地）修饰的也是情感上的感动。\n**③ 逐项辨析**：A. face 脸；B. heart 心——touch one's heart 打动某人的心，符合；C. hand 手；D. back 后背——小猫爬上的是腿（lap），而且 deeply 表示情感上的深深感动，只能与 heart 搭配。只有 B 符合。\n**④ 代入验证**：After two weeks, she finally climbed onto my lap and purred, which touched my heart deeply.（两周后，它终于爬上了我的腿，发出满足的呼噜声，这深深地打动了我的心。）\n**结论**：填 heart（心）。官方答案：B。",
+          "analysis": "**① 语境**：两周后，小猫终于爬上作者的腿，发出呼噜声，这深深地打动了作者的“……”。\n**② 空格要求**：空格是名词，与 touched my ___ deeply 搭配；touch 在这里意为“感动”，touch one's heart 意为“打动某人的心”；deeply（深深地）修饰的也是情感上的感动。\n**③ 逐项辨析**：A. face 脸；B. heart 心——touch one's heart 打动某人的心，符合；C. hand 手；D. back 后背——小猫爬上的是腿（lap），而且 deeply 表示情感上的深深感动，只能与 heart 搭配。只有 B 符合。\n**④ 代入验证**：After two weeks, she finally climbed onto my lap and purred, which touched my heart deeply.（两周后，它终于爬上了我的腿，发出呼噜声，这深深地打动了我的心。）\n**结论**：填 heart（心）。官方答案：B。",
           "handout": {
             "core": "touch one's heart deeply 深深打动某人的心。",
             "trap": "touch 有“触摸”和“感动”两个意思，deeply 提示这里是“感动”。",
@@ -6598,7 +6598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To her surprise, she got many different [[69|gifts]] on Chinese Teachers' Day.",
-          "zh": "令她惊喜的是，她在中国的教师节收到了许多各种各样的礼物。",
+          "zh": "令她惊讶的是，她在中国的教师节收到了许多不同的礼物。",
           "words": [
             {
               "w": "to one's surprise",
@@ -6878,7 +6878,8 @@ window.JINAN_PAPERS.push({
               "development n. 发展",
               "relation n. 关系"
             ]
-          }
+          },
+          "stemZh": "……越来越多的中国学生开始学习俄语，______去俄罗斯留学做准备。"
         },
         {
           "id": "67",
@@ -6898,7 +6899,8 @@ window.JINAN_PAPERS.push({
               "teach v. 教（teaches, taught）",
               "high school 高中"
             ]
-          }
+          },
+          "stemZh": "她在中国吉林的一所高中______ (teach) 俄语。"
         },
         {
           "id": "68",
@@ -6917,7 +6919,8 @@ window.JINAN_PAPERS.push({
               "during the past year 在过去的一年里",
               "become v. 成为（became, become）"
             ]
-          }
+          },
+          "stemZh": "在过去的一年里，Tanya 和她的学生们______ (become) 好朋友。"
         },
         {
           "id": "69",
@@ -6928,7 +6931,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "名词 · 可数名词复数",
-          "analysis": "**① 句子结构**：主干是 she got many different ___ on Chinese Teachers' Day；空格是 got 的宾语中心词，前面有 many different 修饰。\n**② 判断形式**：gift（礼物）是可数名词；many（许多）修饰可数名词复数，所以要用复数形式。\n**③ 得出答案**：gift → gifts（可数名词复数，直接加 -s）。\n**④ 代入验证**：To her surprise, she got many different gifts on Chinese Teachers' Day.（令她惊喜的是，她在中国的教师节收到了许多各种各样的礼物。）\n**结论**：官方答案：gifts。",
+          "analysis": "**① 句子结构**：主干是 she got many different ___ on Chinese Teachers' Day；空格是 got 的宾语中心词，前面有 many different 修饰。\n**② 判断形式**：gift（礼物）是可数名词；many（许多）修饰可数名词复数，所以要用复数形式。\n**③ 得出答案**：gift → gifts（可数名词复数，直接加 -s）。\n**④ 代入验证**：To her surprise, she got many different gifts on Chinese Teachers' Day.（令她惊讶的是，她在中国的教师节收到了许多不同的礼物。）\n**结论**：官方答案：gifts。",
           "handout": {
             "core": "many + 可数名词复数。",
             "trap": "different 是形容词，不影响名词的单复数，看 many 就要用复数。",
@@ -6937,7 +6940,8 @@ window.JINAN_PAPERS.push({
               "to one's surprise 令某人惊讶的是",
               "Teachers' Day 教师节"
             ]
-          }
+          },
+          "stemZh": "令她惊讶的是，她在中国的教师节收到了许多不同的______ (gift)。"
         },
         {
           "id": "70",
@@ -6957,7 +6961,8 @@ window.JINAN_PAPERS.push({
               "such adj. 如此的；这样的",
               "interesting adj. 有趣的"
             ]
-          }
+          },
+          "stemZh": "这是她第一次在这个国家有如此______有趣的经历。"
         },
         {
           "id": "71",
@@ -6977,7 +6982,8 @@ window.JINAN_PAPERS.push({
               "be kind to 对……友好",
               "people n. 人们"
             ]
-          }
+          },
+          "stemZh": "“在中国______ (be) 很多会说俄语的人，他们对我很友好。”"
         },
         {
           "id": "72",
@@ -6997,7 +7003,8 @@ window.JINAN_PAPERS.push({
               "mobile payment 移动支付",
               "enjoy v. 喜爱；享受"
             ]
-          }
+          },
+          "stemZh": "她也很喜欢中国菜，并且对使用移动支付很______ (interest)。"
         },
         {
           "id": "73",
@@ -7017,7 +7024,8 @@ window.JINAN_PAPERS.push({
               "visit v. 参观；拜访",
               "Russian n. 俄罗斯人；俄语"
             ]
-          }
+          },
+          "stemZh": "“对许多俄罗斯人来说，中国是一个伟大的国家。所以我经常邀请他们来中国______ (visit)。”"
         },
         {
           "id": "74",
@@ -7037,7 +7045,8 @@ window.JINAN_PAPERS.push({
               "bridge n. 桥梁",
               "connect v. 连接"
             ]
-          }
+          },
+          "stemZh": "Tanya 把______ (she) 看作连接中国和俄罗斯的一座桥梁。"
         },
         {
           "id": "75",
@@ -7056,7 +7065,8 @@ window.JINAN_PAPERS.push({
               "however adv. 然而；不过",
               "set up 建立；建造"
             ]
-          }
+          },
+          "stemZh": "______，她认为自己“只是一座小桥，还需要建起更多的大桥”。"
         }
       ],
       "handout": {
@@ -7131,7 +7141,8 @@ window.JINAN_PAPERS.push({
               "Would you like ...? 你想要……吗？",
               "fruit n. 水果"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 当然。我喜爱所有的水果。"
         },
         {
           "id": "77",
@@ -7167,7 +7178,8 @@ window.JINAN_PAPERS.push({
               "school trip 学校组织的出游",
               "have fun 玩得开心"
             ]
-          }
+          },
+          "stemZh": "A: Tom，你在学校组织的旅行中玩得开心吗？\nB: 是的，爸爸。______。"
         },
         {
           "id": "78",
@@ -7198,7 +7210,8 @@ window.JINAN_PAPERS.push({
               "once a week 一周一次",
               "grandparents n. 祖父母；外祖父母"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 一周一次。我每周六都去那里。"
         },
         {
           "id": "79",
@@ -7234,7 +7247,8 @@ window.JINAN_PAPERS.push({
               "since prep. 自从",
               "keep v. 饲养；保留"
             ]
-          }
+          },
+          "stemZh": "A: Anne，你养这只狗多久了？\nB: 从 2024 年 4 月开始。______。"
         },
         {
           "id": "80",
@@ -7262,7 +7276,8 @@ window.JINAN_PAPERS.push({
               "build v. 建造（built, built）",
               "Asia n. 亚洲"
             ]
-          }
+          },
+          "stemZh": "A: 真酷！______？\nB: 在 1982 年。它是当时亚洲最大的一座。"
         }
       ],
       "handout": {
@@ -7542,7 +7557,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "sign autographs",
             "pos": "phr.",
-            "zh": "签名（为别人签亲笔名）",
+            "zh": "签名（为别人亲笔签名）",
             "note": "autograph n. 亲笔签名；sign v. 签名",
             "inEssay": "sign autographs for us",
             "inEssayZh": "为我们签名"
@@ -7612,7 +7627,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It will be held on April 23rd, which is also World Book Day.",
-            "zh": "活动将在 4 月 23 日举行，这一天也正好是世界读书日。",
+            "zh": "活动将在 4 月 23 日举行，这一天也是世界读书日。",
             "pattern": "活动 + will be held + on 日期, which is (also) …（将来时被动 + 非限制性定语从句）",
             "note": "交代活动时间时顺便补一句它的意义。迁移：The party will be held on June 1st, which is also Children's Day."
           },
@@ -7677,7 +7692,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It will be held on April 23rd, which is also World Book Day.",
-          "zh": "活动将在 4 月 23 日举行，这一天也正好是世界读书日。",
+          "zh": "活动将在 4 月 23 日举行，这一天也是世界读书日。",
           "words": [
             {
               "w": "hold",

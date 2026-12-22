@@ -664,7 +664,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "B篇 · 校园场地改造说明文 · 段落主旨与语境猜词讲义",
         "corePoints": [
-          "文章结构：第 1 段总述（改造项目取得好效果）→ 第 2 段最常见的做法（多种树）→ 第 3 段其他做法（菜地、果园）→ 第 4 段成功的原因（学生参与）。",
+          "文章结构：第 1 段总述（改造项目取得好效果）→ 第 2 段最常见的做法（种更多的树）→ 第 3 段其他做法（菜地、果园）→ 第 4 段成功的原因（学生参与）。",
           "段落主旨题（第 6 题）：抓中心句 The projects have achieved good results.，后面的 Some… some… others… 都是对它的展开；只概括其中一项的选项是以偏概全。",
           "句子还原（第 8 题）：空后有 For example，空格就是被举例说明的概括句；they 要能指代空格里的主语，other possibilities 与上一段 the most common practice 形成承接。",
           "原因题（第 9 题）：直接找 The reason behind the success is that…，再把后文 survey / vote on / feed back on 概括成“学生的意见受到重视”。",
@@ -712,7 +712,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 1 段主要讲了什么？",
           "optionsZh": {
-            "A": "这些项目的成果。",
+            "A": "这些项目的效果。",
             "B": "学习的重要性。",
             "C": "活动空间的好处。",
             "D": "一些学校的历史。"
@@ -728,7 +728,7 @@ window.JINAN_PAPERS.push({
             "D. The school raises more money."
           ],
           "answer": "B",
-          "analysis": "**① 读题**：细节理解题。问第 2 段中，操场周围多种树之后会发生什么 → 在第 2 段找种树带来的结果。\n**② 定位**：第 2 段：“Trees provide cooler spaces in summer. They also bring birds and insects. Students, therefore, would like to go to the playground more often. And they become more connected to nature.”（树木在夏天提供更凉爽的空间，还会引来鸟儿和昆虫。因此学生们更愿意常去操场，而且他们与大自然的联系更紧密了。）\n**③ 推理**：同义替换：原文 become more connected to nature（与自然联系更紧密）= 选项 B get closer to nature（更亲近自然）。\n**④ 排除**：A 项学校变得更干净——文中只说更凉爽（cooler），没说更干净（cleaner），无中生有。C 项学生喂鸟和昆虫——原文是树木“引来”鸟和昆虫（bring birds and insects），学生只是“listen to birds singing”，没有喂它们，偷换动作。D 项学校筹到更多钱——文中没有提到钱，无中生有。\n**结论**：多种树让学生更亲近自然。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。问第 2 段中，操场周围种更多的树之后会发生什么 → 在第 2 段找种树带来的结果。\n**② 定位**：第 2 段：“Trees provide cooler spaces in summer. They also bring birds and insects. Students, therefore, would like to go to the playground more often. And they become more connected to nature.”（树木在夏天提供更凉爽的空间，还会引来鸟儿和昆虫。因此学生们愿意更经常地去操场，而且他们与大自然的联系更紧密了。）\n**③ 推理**：同义替换：原文 become more connected to nature（与自然联系更紧密）= 选项 B get closer to nature（更亲近自然）。\n**④ 排除**：A 项学校变得更干净——文中只说更凉爽（cooler），没说更干净（cleaner），无中生有。C 项学生喂鸟和昆虫——原文是树木“引来”鸟和昆虫（bring birds and insects），学生只是“listen to birds singing”，没有喂它们，偷换动作。D 项学校筹到更多钱——文中没有提到钱，无中生有。\n**结论**：种更多的树让学生更亲近自然。官方答案：B。",
           "knowledgePoint": "细节理解 · 结果（同义替换 connected to nature）",
           "handout": {
             "core": "become more connected to nature = get closer to nature。",
@@ -757,7 +757,7 @@ window.JINAN_PAPERS.push({
             "D. The changes make teachers happier."
           ],
           "answer": "C",
-          "analysis": "**① 空格位置**：▲ 位于第 3 段段首，是本段的主题句，既要概括本段内容，又要和第 2 段衔接。\n**② 线索**：第 2 段首句：“The most common practice of the schools is planting more trees around the playground.”（学校最常见的做法是在操场周围多种树。）空后：“For example, they turn some of the school grounds into vegetable fields or fruit gardens.”（例如，他们把部分校园场地改造成菜地或果园。）——For example 说明空格是被举例说明的概括句；they 需要指代空格中的复数主语（学校）；菜地、果园是“种树”以外的新做法。\n**③ 代入验证**：C 项“Some schools explore other possibilities.”（有些学校在探索其他的可能性。）Some schools 正好被 they 指代；other possibilities（其他可能性）承接第 2 段的“最常见的做法”，引出菜地、果园等“其他”改造方式。连读：有些学校在探索其他的可能性。例如，他们把部分校园场地改造成菜地或果园……衔接自然。\n**④ 排除**：A 项“有些学校拒绝改变”——与全文“学校纷纷改造场地”相反，也引不出后面的改造例子。B 项“这些改变让学校变得更大”——改造只是改变场地用途，文中没有说面积变大。D 项“这些改变让老师更开心”——本段讲的是学生种菜、收获，与老师无关。\n**结论**：段首用 C 项概括“探索其他做法”，后文举例说明。官方答案：C。",
+          "analysis": "**① 空格位置**：▲ 位于第 3 段段首，是本段的主题句，既要概括本段内容，又要和第 2 段衔接。\n**② 线索**：第 2 段首句：“The most common practice of the schools is planting more trees around the playground.”（学校最常见的做法是在操场周围种更多的树。）空后：“For example, they turn some of the school grounds into vegetable fields or fruit gardens.”（例如，他们把部分校园场地改造成菜地或果园。）——For example 说明空格是被举例说明的概括句；they 需要指代空格中的复数主语（学校）；菜地、果园是“种树”以外的新做法。\n**③ 代入验证**：C 项“Some schools explore other possibilities.”（有些学校在探索其他的可能性。）Some schools 正好被 they 指代；other possibilities（其他可能性）承接第 2 段的“最常见的做法”，引出菜地、果园等“其他”改造方式。连读：有些学校在探索其他的可能性。例如，他们把部分校园场地改造成菜地或果园……衔接自然。\n**④ 排除**：A 项“有些学校拒绝改变”——与全文“学校纷纷改造场地”相反，也引不出后面的改造例子。B 项“这些改变让学校变得更大”——改造只是改变场地用途，文中没有说面积变大。D 项“这些改变让老师更开心”——本段讲的是学生种菜、收获，与老师无关。\n**结论**：段首用 C 项概括“探索其他做法”，后文举例说明。官方答案：C。",
           "knowledgePoint": "句子还原 · 段首概括句（For example 之前）",
           "handout": {
             "core": "For example 前是概括句；they 回指 Some schools；other 承接上段的 most common practice。",
@@ -953,7 +953,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The most common practice of the schools is planting more trees around the playground.",
-          "zh": "学校最常见的做法是在操场周围多种树。",
+          "zh": "学校最常见的做法是在操场周围种更多的树。",
           "words": [
             {
               "w": "common",
@@ -1011,7 +1011,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Students, therefore, would like to go to the playground more often.",
-          "zh": "因此，学生们更愿意经常去操场了。",
+          "zh": "因此，学生们愿意更经常地去操场了。",
           "words": [
             {
               "w": "therefore",
@@ -1076,7 +1076,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Students can listen to birds singing while reading there.",
-          "zh": "学生们在那里读书时，能听到鸟儿歌唱。",
+          "zh": "学生们在那里读书时，可以听鸟儿歌唱。",
           "words": [
             {
               "w": "while",
@@ -1088,7 +1088,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "感官动词·listen to sb. doing",
               "part": "listen to birds singing",
-              "note": "listen to + 宾语 + doing，现在分词 singing 作宾补，表示动作正在进行（听到鸟儿正在唱歌）；listen to sb. do 则表示听到动作的全过程。"
+              "note": "listen to + 宾语 + doing，现在分词 singing 作宾补，表示动作正在进行（听鸟儿正在唱歌）；listen to sb. do 则表示听到动作的全过程。"
             },
             {
               "g": "省略句·while doing",
@@ -3487,7 +3487,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Just read for a short period every day.",
-          "zh": "每天只读一小段时间就好。"
+          "zh": "每天只读一小段时间就可以了。"
         },
         {
           "key": "B",
@@ -4075,7 +4075,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 34 空：这一坚定的信念______数千次实验，其中大多数都以失败告终。",
           "optionsZh": {
-            "A": "导致；通向（lead to 的过去式）",
+            "A": "导致；促成（lead to 的过去式）",
             "B": "寻找（look for 的过去式）",
             "C": "支持；维护（stand up for 的过去式）",
             "D": "放弃（give up 的过去式）"
@@ -4091,7 +4091,7 @@ window.JINAN_PAPERS.push({
             "D. forgot"
           ],
           "answer": "B",
-          "analysis": "**① 语境**：数千次实验大多失败了；本句说他没有把这些失败看作浪费时间，而是把它们当作离成功更近一步的台阶。\n**② 空格要求**：空格是谓语动词，与后面的 as 构成“______ them as steps closer to success”；Instead of seeing these as a waste of time（而不是把它们看成浪费时间）提示前后是“不这样看，而是那样看”，所以空格的意思要接近 see… as，且态度积极。\n**③ 逐项辨析**：A. refused 拒绝；C. avoided 避免；D. forgot 忘记——三者都是消极的，与“当作离成功更近的台阶”的积极态度矛盾，也不能与 as 搭配表示“看作”；B. accepted 接受——accept… as… 意为“把……当作……来接受”，与 see… as… 对应，符合。\n**④ 代入验证**：Instead of seeing these as a waste of time, he accepted them as steps closer to success.（他没有把这些失败看作浪费时间，而是把它们当作离成功更近一步的台阶。）\n**结论**：accept… as… 与 see… as… 对应。官方答案：B。",
+          "analysis": "**① 语境**：数千次实验大多失败了；本句说他没有把这些实验看作浪费时间，而是接受它们，把它们当作离成功更近一步的台阶。\n**② 空格要求**：空格是谓语动词，与后面的 as 构成“______ them as steps closer to success”；Instead of seeing these as a waste of time（而不是把它们看成浪费时间）提示前后是“不这样看，而是那样看”，所以空格的意思要接近 see… as，且态度积极。\n**③ 逐项辨析**：A. refused 拒绝；C. avoided 避免；D. forgot 忘记——三者都是消极的，与“当作离成功更近的台阶”的积极态度矛盾，也不能与 as 搭配表示“看作”；B. accepted 接受——accept… as… 意为“把……当作……来接受”，与 see… as… 对应，符合。\n**④ 代入验证**：Instead of seeing these as a waste of time, he accepted them as steps closer to success.（他没有把这些实验看作浪费时间，而是接受它们，把它们当作离成功更近一步的台阶。）\n**结论**：accept… as… 与 see… as… 对应。官方答案：B。",
           "knowledgePoint": "动词辨析 · accept … as",
           "handout": {
             "core": "Instead of seeing… as…, he accepted… as…：不这样看，而是那样看。",
@@ -4102,7 +4102,7 @@ window.JINAN_PAPERS.push({
               "accept… as 把……当作"
             ]
           },
-          "stemZh": "第 35 空：他没有把这些看作浪费时间，而是把它们作为离成功更近的一步步台阶来______。",
+          "stemZh": "第 35 空：他没有把这些实验看作浪费时间，而是______它们，把它们当作离成功更近一步的台阶。",
           "optionsZh": {
             "A": "拒绝（refuse 的过去式）",
             "B": "接受；认可（accept 的过去式）",
@@ -4221,7 +4221,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 39 空：他______改进自己的设计，让每一个版本都比上一个好一点。",
           "optionsZh": {
             "A": "突然地",
-            "B": "仔细地；认真地",
+            "B": "仔细地；细心地",
             "C": "迅速地；快速地",
             "D": "最后；终于"
           }
@@ -4657,7 +4657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Instead of seeing these as a waste of time, he [[35|accepted]] them as steps closer to success.",
-          "zh": "他没有把这些失败看作浪费时间，而是把它们当作离成功更近一步的台阶。",
+          "zh": "他没有把这些实验看作浪费时间，而是接受它们，把它们当作离成功更近一步的台阶。",
           "words": [
             {
               "w": "instead of",
@@ -4854,7 +4854,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Finally, [[40|after]] countless tests, they found that a carbonized bamboo filament could [[41|last]] for over 1,200 hours.",
-          "zh": "最终，在无数次测试之后，他们发现用碳化竹丝做的灯丝可以持续使用 1200 多个小时。",
+          "zh": "最终，在无数次测试之后，他们发现碳化竹丝做的灯丝可以持续使用 1200 多个小时。",
           "words": [
             {
               "w": "countless",
@@ -5112,7 +5112,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "has developed",
             "has been developing"
-          ]
+          ],
+          "stemZh": "第 46 空：在过去的四十年里，我们的国家______ (develop) 迅速。"
         },
         {
           "num": 47,
@@ -5130,7 +5131,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "a"
-          ]
+          ],
+          "stemZh": "第 47 空：Yang Xiuping 已经年满 50 岁，她来自贵州铜仁的______村庄。"
         },
         {
           "num": 48,
@@ -5148,7 +5150,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "playing"
-          ]
+          ],
+          "stemZh": "第 48 空：她的童年是在青山里______ (play)、每天帮父母干农活中度过的。"
         },
         {
           "num": 49,
@@ -5166,7 +5169,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "memories"
-          ]
+          ],
+          "stemZh": "第 49 空：她有许多甜蜜的童年______ (memory)，但那时她家的生活并不容易。"
         },
         {
           "num": 50,
@@ -5184,7 +5188,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "her"
-          ]
+          ],
+          "stemZh": "第 50 空：1993 年，Yang 离开了______ (she) 村子，去了广东深圳。"
         },
         {
           "num": 51,
@@ -5203,7 +5208,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to"
-          ]
+          ],
+          "stemZh": "第 51 空：大约七年前，她回______家乡，创办了自己的第一家公司。"
         },
         {
           "num": 52,
@@ -5222,7 +5228,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "When"
-          ]
+          ],
+          "stemZh": "第 52 空：______她刚开始在这所学校教书，学校周围只有农田。"
         },
         {
           "num": 53,
@@ -5241,7 +5248,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "live"
-          ]
+          ],
+          "stemZh": "第 53 空：过去人们______ (live) 在又旧又挤的房子里，共用厨房和厕所。"
         },
         {
           "num": 54,
@@ -5259,7 +5267,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "personal"
-          ]
+          ],
+          "stemZh": "第 54 空：他们几乎没有______ (person) 空间。"
         },
         {
           "num": 55,
@@ -5278,7 +5287,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "will be",
             "is going to be"
-          ]
+          ],
+          "stemZh": "第 55 空：我相信我们的生活______ (be) 越来越好。"
         }
       ],
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
@@ -5747,7 +5757,8 @@ window.JINAN_PAPERS.push({
             "What's the length of this tunnel?",
             "How many meters long is the tunnel?",
             "How many metres long is the tunnel?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 它是 1500 米。"
         },
         {
           "num": 57,
@@ -5775,7 +5786,8 @@ window.JINAN_PAPERS.push({
             "People used to go to work in big cities.",
             "They used to go to the big cities to work.",
             "People used to go to the big cities to work."
-          ]
+          ],
+          "stemZh": "A: 人们过去常常做什么？\nB: ______。"
         },
         {
           "num": 58,
@@ -5804,7 +5816,8 @@ window.JINAN_PAPERS.push({
             "Why is Qian Xuesen famous?",
             "Why is Qian Xuesen so famous?",
             "Why do you think Qian Xuesen is great?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 因为他是中国航天事业的一位伟大先驱。"
         },
         {
           "num": 59,
@@ -5833,7 +5846,8 @@ window.JINAN_PAPERS.push({
             "I learn them by making flashcards.",
             "I make word cards to learn new words.",
             "I learn new words by making cards."
-          ]
+          ],
+          "stemZh": "A: 你是怎样学习新单词的？\nB: ______。"
         },
         {
           "num": 60,
@@ -5861,7 +5875,8 @@ window.JINAN_PAPERS.push({
             "Has Frank planted trees before?",
             "Has Frank planted a tree yet?",
             "Has Frank already planted a tree?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 是的，他做过。他非常关心环境保护。"
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分。根据图片和对话情境，用完整的句子提问或应答。"

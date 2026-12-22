@@ -819,7 +819,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I saw that the chimpanzee was in a strange state.",
-          "zh": "我发现这只黑猩猩的样子有些奇怪。",
+          "zh": "我发现这只黑猩猩处于一种奇怪的状态。",
           "words": [
             {
               "w": "strange",
@@ -978,7 +978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I was standing on a crocodile (鳄鱼)!",
-          "zh": "我竟然站在一条鳄鱼身上！",
+          "zh": "我正站在一条鳄鱼身上！",
           "words": [
             {
               "w": "crocodile",
@@ -1406,7 +1406,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The Sunshine Library provides all kinds of services, as well as plenty of activities.",
-          "zh": "阳光图书馆提供各种各样的服务，还有丰富多彩的活动。",
+          "zh": "阳光图书馆提供各种各样的服务，还有许多活动。",
           "words": [
             {
               "w": "provide",
@@ -1697,7 +1697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Learn how to make your to-do list, track (跟踪) your habits, or just be creative.",
-          "zh": "来学习如何制定待办事项清单、追踪自己的习惯，或者只是尽情发挥创造力。",
+          "zh": "来学习如何制定待办事项清单、追踪自己的习惯，或者只是发挥创造力。",
           "words": [
             {
               "w": "to-do list",
@@ -2340,7 +2340,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His research shows dogs just want to have fun or deal with stress.",
-          "zh": "他的研究表明，狗这样做只是想找点乐子，或者缓解压力。",
+          "zh": "他的研究表明，狗这样做只是想找点乐子，或者应对压力。",
           "words": [
             {
               "w": "research",
@@ -2586,7 +2586,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "What would be the purpose of animals teasing?",
-          "zh": "动物逗弄同伴的目的又会是什么呢？",
+          "zh": "动物做出逗弄行为的目的又会是什么呢？",
           "words": [
             {
               "w": "purpose",
@@ -3100,7 +3100,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Brian Garish, president of Banfield, stressed how important pets are in shaping people’s lives: “From taking care of pets as children to having them as adult friends, pets help form who we are and how we connect with others.”",
-          "zh": "Banfield 的总裁 Brian Garish 强调了宠物在塑造人们的生活方面有多么重要：“从小时候照顾宠物，到成年后把它们当作朋友，宠物帮助塑造了我们是什么样的人，以及我们如何与他人相处。”",
+          "zh": "Banfield 的总裁 Brian Garish 强调了宠物在塑造人们的生活方面有多么重要：“从小时候照顾宠物，到成年后把它们当作朋友，宠物帮助塑造了我们是什么样的人，以及我们如何与他人建立联系。”",
           "words": [
             {
               "w": "president",
@@ -3149,7 +3149,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The study also found that people who get pets later in life still gain work-related benefits.",
-          "zh": "这项研究还发现，那些在人生较晚阶段才养宠物的人，同样能在工作方面获益。",
+          "zh": "这项研究还发现，那些在人生较晚阶段才养宠物的人，仍然能在工作方面获益。",
           "words": [
             {
               "w": "gain",
@@ -3373,7 +3373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Instead, they show pets act as quiet teachers, helping people grow skills like teamwork, organization, management and building trust.",
-          "zh": "相反，结果表明宠物就像默默无闻的老师，帮助人们培养团队合作、组织、管理以及建立信任等技能。",
+          "zh": "相反，结果表明宠物就像安静的老师，帮助人们培养团队合作、组织、管理以及建立信任等技能。",
           "words": [
             {
               "w": "instead",
@@ -3407,7 +3407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Whether through childhood memories or adult friendships, pets seem to offer a special way to move forward in your job—showing that pets might be the best helpers in building a career.",
-          "zh": "无论是通过童年的回忆，还是成年后的友谊，宠物似乎都为你在工作中不断进步提供了一条特别的途径——这表明宠物可能是成就一番事业的最佳帮手。",
+          "zh": "无论是通过童年的回忆，还是成年后的友谊，宠物似乎都为你在工作中取得进步提供了一条特别的途径——这表明宠物可能是成就一番事业的最佳帮手。",
           "words": [
             {
               "w": "whether ... or ...",
@@ -3732,7 +3732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "British people talk about the weather a lot—even when they’re not actually talking about weather itself.",
-          "zh": "英国人很爱谈论天气——即使他们实际上并不是在谈论天气本身。",
+          "zh": "英国人经常谈论天气——即使他们实际上并不是在谈论天气本身。",
           "words": [
             {
               "w": "talk about",
@@ -4172,7 +4172,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[45|Food is common here as the weather in Britain.]]",
-          "zh": "在这里，食物就像英国的天气一样，是很常见的话题。",
+          "zh": "在这里，食物就像英国的天气一样，是很常见的（话题）。",
           "words": [
             {
               "w": "common",
@@ -4208,7 +4208,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The question is, what will British people think when someone has spent time in China, then goes home and can’t stop discussing their eating habits?",
-          "zh": "问题是，如果有人在中国待过一段时间后回到家，就停不下来地谈论自己的饮食习惯，英国人会怎么想呢？",
+          "zh": "问题是，如果有人在中国待过一段时间后回到自己的国家，就停不下来地谈论自己的饮食习惯，英国人会怎么想呢？",
           "words": [
             {
               "w": "can’t stop doing",
@@ -4509,7 +4509,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: You are so kind. [[48|Should we prepare anything special?]]",
-          "zh": "A：你真善良。我们需要准备些什么特别的东西吗？",
+          "zh": "A：你真善良。我们应该准备些什么特别的东西吗？",
           "words": [
             {
               "w": "prepare",
@@ -4533,7 +4533,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "B: Yes! We could bring some homemade cookies or draw cards for them.",
-          "zh": "B：要的！我们可以带一些自制的饼干，或者给他们画些卡片。",
+          "zh": "B：是的！我们可以带一些自制的饼干，或者给他们画些卡片。",
           "words": [
             {
               "w": "homemade",
@@ -4581,7 +4581,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: Of course. More helpers mean better care.",
-          "zh": "B：当然可以。帮手越多，照顾得就越周到。",
+          "zh": "B：当然。帮手越多，照顾得就越周到。",
           "words": [
             {
               "w": "helper",
@@ -4799,7 +4799,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我们可以去参加聚会吗？",
             "B": "你上额外的课了吗？",
-            "C": "我们需要准备些什么特别的东西吗？",
+            "C": "我们应该准备些什么特别的东西吗？",
             "D": "你总是这么忙吗？"
           }
         },
@@ -5037,7 +5037,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For a moment, there was silence.",
-          "zh": "有那么一会儿，屋里一片沉默。",
+          "zh": "有那么一会儿，一片沉默。",
           "words": [
             {
               "w": "for a moment",
@@ -5132,7 +5132,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Encouraged by this small victory, I decided to have a [[57|try]] at work.",
-          "zh": "这次小小的成功鼓舞了我，我决定在工作的地方也试一试。",
+          "zh": "这次小小的胜利鼓舞了我，我决定在工作的地方也试一试。",
           "words": [
             {
               "w": "encourage",
@@ -5185,7 +5185,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He acted [[58|coldly]], just rolling (翻) his eyes.",
-          "zh": "他反应很冷淡，只是翻了个白眼。",
+          "zh": "他表现得很冷淡，只是翻了个白眼。",
           "words": [
             {
               "w": "act",
@@ -5298,7 +5298,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Then, a week later, during a short [[61|break]] between lunch and dinner service, the same young waiter came to me.",
-          "zh": "后来，一周之后，在午餐和晚餐营业之间短暂的休息时间里，那个年轻的服务员来找我。",
+          "zh": "后来，一周之后，在午餐和晚餐营业之间短暂的休息时间里，之前那个年轻的服务员来找我。",
           "words": [
             {
               "w": "break",
@@ -5315,7 +5315,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "“Hey,” he said, thinking about something in his mind.",
-          "zh": "“嘿，”他说道，似乎心里在琢磨着什么。",
+          "zh": "“嘿，”他说道，心里在琢磨着什么。",
           "words": [
             {
               "w": "think about",
@@ -5356,7 +5356,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "I smiled, surprised but [[63|pleased]].",
-          "zh": "我笑了，既惊讶又高兴。",
+          "zh": "我笑了，感到惊讶，但也很高兴。",
           "words": [
             {
               "w": "surprised",
@@ -5503,7 +5503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Laughter, I realized, wasn’t just about telling the perfect joke, but the best medicine.",
-          "zh": "我意识到，笑并不只是讲一个完美的笑话那么简单，它更是一剂良药。",
+          "zh": "我意识到，笑并不只是讲一个完美的笑话那么简单，它更是最好的药。",
           "words": [
             {
               "w": "laughter",
@@ -5822,7 +5822,7 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓舞"
             ]
           },
-          "stemZh": "第 57 空：这次小小的成功鼓舞了我，我决定在工作的地方也______一下。",
+          "stemZh": "第 57 空：这次小小的胜利鼓舞了我，我决定在工作的地方也______一下。",
           "optionsZh": {
             "A": "尝试（have a try 试一试）",
             "B": "看（have a look 看一看）",
@@ -5990,7 +5990,7 @@ window.JINAN_PAPERS.push({
               "between ... and ... 在……之间"
             ]
           },
-          "stemZh": "第 61 空：后来，一周之后，在午餐和晚餐营业之间短暂的______里，那个年轻的服务员来找我。",
+          "stemZh": "第 61 空：后来，一周之后，在午餐和晚餐营业之间短暂的______里，之前那个年轻的服务员来找我。",
           "optionsZh": {
             "A": "夏天",
             "B": "休息；间歇",
@@ -6321,12 +6321,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "While we [[68|were doing]] that, Alice jumped up and down and I knew she was truly having great fun.",
-          "zh": "我们放风筝的时候，Alice 高兴得上蹿下跳，我知道她是真的玩得很开心。",
+          "zh": "我们放风筝的时候，Alice 蹦蹦跳跳，我知道她是真的玩得很开心。",
           "words": [
             {
               "w": "jump up and down",
               "pos": "phr.",
-              "zh": "上蹿下跳；跳上跳下"
+              "zh": "蹦蹦跳跳；跳上跳下"
             },
             {
               "w": "truly",
@@ -6492,7 +6492,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some people think that making a lot of money makes them have a nice day.",
-          "zh": "有些人认为，赚很多钱才能让他们过上美好的一天。",
+          "zh": "有些人认为，赚很多钱能让他们过上美好的一天。",
           "words": [
             {
               "w": "make money",
@@ -6709,7 +6709,8 @@ window.JINAN_PAPERS.push({
               "six-year-old adj. 六岁的",
               "with prep. 和……一起"
             ]
-          }
+          },
+          "stemZh": "第 66 空：早上，我姑姑______她六岁的女儿 Alice 来到我家。"
         },
         {
           "id": "67",
@@ -6729,7 +6730,8 @@ window.JINAN_PAPERS.push({
               "fly a kite 放风筝",
               "start doing sth. 开始做某事"
             ]
-          }
+          },
+          "stemZh": "第 67 空：在那里，我们买了两只风筝，开始放起______ (they) 来。"
         },
         {
           "id": "68",
@@ -6749,7 +6751,8 @@ window.JINAN_PAPERS.push({
               "jump up and down 上蹿下跳",
               "have great fun 玩得开心"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我们______ (do) 那件事（放风筝）的时候，Alice 蹦蹦跳跳……"
         },
         {
           "id": "69",
@@ -6769,7 +6772,8 @@ window.JINAN_PAPERS.push({
               "bench n. 长椅",
               "look up at 抬头看"
             ]
-          }
+          },
+          "stemZh": "第 69 空：后来，我们在一张长椅上______ (sit) 下，Alice 抬头看着我……"
         },
         {
           "id": "70",
@@ -6788,7 +6792,8 @@ window.JINAN_PAPERS.push({
               "What a ...! 多么……啊！",
               "great adj. 美好的；极好的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：Alice 抬头看着我说：“今天真是美好的______天啊！”"
         },
         {
           "id": "71",
@@ -6808,7 +6813,8 @@ window.JINAN_PAPERS.push({
               "adult n. 成年人",
               "make plans 制订计划"
             ]
-          }
+          },
+          "stemZh": "第 71 空：______成年人，我们常常为了过上美好的一天而______ (careful) 制订计划。"
         },
         {
           "id": "72",
@@ -6827,7 +6833,8 @@ window.JINAN_PAPERS.push({
               "carefully adv. 仔细地",
               "in order to 为了"
             ]
-          }
+          },
+          "stemZh": "第 72 空：作为成年人，我们常常为了过上美好的一天而______ (careful) 制订计划。"
         },
         {
           "id": "73",
@@ -6846,7 +6853,8 @@ window.JINAN_PAPERS.push({
               "child n. 孩子（复数 children）",
               "like prep. 像"
             ]
-          }
+          },
+          "stemZh": "第 73 空：我认为我们应该更像______ (child) 一些。"
         },
         {
           "id": "74",
@@ -6865,7 +6873,8 @@ window.JINAN_PAPERS.push({
               "think about 考虑",
               "happen v. 发生"
             ]
-          }
+          },
+          "stemZh": "第 74 空：他们既不考虑钱，______不考虑明天会发生什么。"
         },
         {
           "id": "75",
@@ -6885,7 +6894,8 @@ window.JINAN_PAPERS.push({
               "present n. 现在；礼物",
               "gift n. 礼物"
             ]
-          }
+          },
+          "stemZh": "第 75 空：今天是一份礼物。这就是为什么今天______ (call) present（这个词既指“现在”，又指“礼物”）。"
         }
       ],
       "handout": {
@@ -6953,7 +6963,8 @@ window.JINAN_PAPERS.push({
               "forest n. 森林",
               "under the trees 在树下"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，有。"
         },
         {
           "id": "77",
@@ -6988,7 +6999,8 @@ window.JINAN_PAPERS.push({
               "What do you think of ...? 你认为……怎么样？",
               "don’t mind 不介意"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我不介意它。"
         },
         {
           "id": "78",
@@ -7017,7 +7029,8 @@ window.JINAN_PAPERS.push({
               "medium adj. 中等的",
               "bowl n. 碗"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我想要一份中号的。"
         },
         {
           "id": "79",
@@ -7047,7 +7060,8 @@ window.JINAN_PAPERS.push({
               "club n. 俱乐部",
               "science n. 科学"
             ]
-          }
+          },
+          "stemZh": "A：你想加入什么社团？\nB：______。"
         },
         {
           "id": "80",
@@ -7073,7 +7087,8 @@ window.JINAN_PAPERS.push({
               "long hair 长发",
               "wear glasses 戴眼镜"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：她留着长发，戴着眼镜。"
         }
       ],
       "handout": {
@@ -7411,7 +7426,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
-            "zh": "沿着河边走着，我们尽情享受着清新的空气和美丽的风景。",
+            "zh": "沿着河边走着，我们享受着清新的空气和美丽的风景。",
             "pattern": "现在分词短语（作状语）, 主句",
             "note": "分词的逻辑主语必须与主句主语一致。迁移：Climbing to the top of the mountain, we saw the whole city."
           },
@@ -7505,7 +7520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
-          "zh": "沿着河边走着，我们尽情享受着清新的空气和美丽的风景。",
+          "zh": "沿着河边走着，我们享受着清新的空气和美丽的风景。",
           "words": [
             {
               "w": "enjoy",
@@ -7534,7 +7549,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On the way, our teacher told us stories about our Mother River.",
-          "zh": "一路上，老师给我们讲了许多关于母亲河的故事。",
+          "zh": "一路上，老师给我们讲了关于母亲河的故事。",
           "words": [
             {
               "w": "on the way",
