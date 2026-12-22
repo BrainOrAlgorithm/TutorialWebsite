@@ -1,0 +1,150 @@
+{
+ "id": "R-065",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Putonghua",
+   "pos": "",
+   "key": "putonghua~97682ee2",
+   "text": "Putonghua.",
+   "ps": "pˌutˌɔŋhwˈɑ .",
+   "file": "audio/w/putonghua~97682ee2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as … as …",
+   "pos": "phr.",
+   "key": "as-as~aa4488b3",
+   "text": "as something as something.",
+   "ps": "ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/as-as~aa4488b3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Where",
+   "pos": "adv.",
+   "key": "where~91dad0f8",
+   "text": "Where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where~91dad0f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play the erhu",
+   "pos": "",
+   "key": "play-the-erhu",
+   "text": "play the erhu.",
+   "ps": "plˈA ði əɹhˈu .",
+   "file": "audio/w/play-the-erhu.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eyes says, \"I am the best.",
+   "key": "497a472d",
+   "text": "Eyes says, \"I am the best.",
+   "file": "audio/s/R-065/497a472d.opus",
+   "ps": "ˈIz sˈɛz , “ ˌI ɐm ðə bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Flora, the fast snail",
+   "key": "381b802f",
+   "text": "Flora, the fast snail.",
+   "file": "audio/s/R-065/381b802f.opus",
+   "ps": "flˈɔɹə , ðə fˈæst snˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then we eat the cake and take a happy photo in our house.",
+   "key": "4f51ef43",
+   "text": "Then we eat the cake and take a happy photo in our house.",
+   "file": "audio/s/R-065/4f51ef43.opus",
+   "ps": "ðˈɛn wi ˈit ðə kˈAk ænd tˈAk ɐ hˈæpi fˈOTˌO ɪn ˌWəɹ hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "D · Genes Make You YOU",
+   "key": "30512c02",
+   "text": "D. Genes Make You YOU.",
+   "file": "audio/s/R-065/30512c02.opus",
+   "ps": "dˈi ʤˈinz mˌAk jˌu jˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has two buttons (按钮)—blue for cold water and red for hot water.",
+   "key": "0ef34125",
+   "text": "It has two buttons, blue for cold water and red for hot water.",
+   "file": "audio/s/R-065/0ef34125.opus",
+   "ps": "ˌɪt hæz tˈu bˈʌtᵊnz , blˈu fɔɹ kˈOld wˈɔTəɹ ænd ɹˈɛd fɔɹ hˈɑt wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· It is open to 7th–9th graders and will start on July 10.",
+   "key": "0f606d7e",
+   "text": "It is open to 7th to 9th graders and will start on July 10.",
+   "file": "audio/s/R-065/0f606d7e.opus",
+   "ps": "ˌɪt ɪz ˈOpᵊn tə sˈɛvənθ tə nˈInθ ɡɹˈAdəɹz ænd wɪl stˈɑɹt ˌɔn ʤəlˈI tˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Notice:",
+   "key": "c31601f1",
+   "text": "Notice.",
+   "file": "audio/s/R-065/c31601f1.opus",
+   "ps": "nˈOTəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a photo of my family on the desk.",
+   "key": "373ec42e",
+   "text": "There is a photo of my family on the desk.",
+   "file": "audio/s/R-065/373ec42e.opus",
+   "ps": "ðˌɛɹ ɪz ɐ fˈOTˌO ʌv mI fˈæmᵊli ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/R-065/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children opened their gifts with big smiles.",
+   "key": "2054f8ca",
+   "text": "The children opened their gifts with big smiles.",
+   "file": "audio/s/R-065/2054f8ca.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ˈOpᵊnd ðɛɹ ɡˈɪfts wɪð bˈɪɡ smˈIlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Teamwork in a Community Service Activity",
+   "key": "a01e0ad6",
+   "text": "Teamwork in a Community Service Activity.",
+   "file": "audio/s/R-065/a01e0ad6.opus",
+   "ps": "tˈimwˌɜɹk ɪn ɐ kəmjˈunəTi sˈɜɹvəs æktˈɪvəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Khoomei has a long history in Central Asia and is practiced in parts of China, Mongolia (蒙古), and Russia.",
+   "key": "742f64a5",
+   "text": "Khoomei has a long history in Central Asia and is practiced in parts of China, Mongolia, and Russia.",
+   "file": "audio/s/R-065/742f64a5.opus",
+   "ps": "hˈumA hæz ɐ lˈɔŋ hˈɪstəɹi ɪn sˈɛntɹəl ˈAʒə ænd ɪz pɹˈæktəst ɪn pˈɑɹts ʌv ʧˈInə , mɑŋɡˈOljə , ænd ɹˈʌʃə ."
+  }
+ ]
+}
