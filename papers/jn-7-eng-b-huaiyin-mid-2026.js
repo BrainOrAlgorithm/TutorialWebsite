@@ -974,7 +974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can learn about amazing fruits and vegetables of different colors, make your own rainbow salad, and taste rainbow food.",
-          "zh": "你可以了解各种颜色的神奇果蔬，亲手做一份属于自己的彩虹沙拉，还能品尝彩虹美食。",
+          "zh": "你可以了解令人惊叹的、各种颜色的水果和蔬菜，亲手做一份属于自己的彩虹沙拉，还能品尝彩虹美食。",
           "words": [
             {
               "w": "learn about",
@@ -1347,7 +1347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When you see a [Sign 3], you must not turn left, but go straight (直行) or turn right instead.",
-          "zh": "当你看到标志 3 时，你不能向左转，而应该直行或者向右转。",
+          "zh": "当你看到标志 3 时，你一定不能向左转，而要直行或者向右转。",
           "words": [
             {
               "w": "turn left",
@@ -1797,7 +1797,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Digby is a small American horse.",
-          "zh": "Digby 是一匹来自美国的小型马。",
+          "zh": "Digby 是一匹小型的美国马。",
           "words": [
             {
               "w": "American",
@@ -1921,7 +1921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Digby is not small at all.",
-          "zh": "Digby 其实一点儿也不小。",
+          "zh": "Digby 一点儿也不小。",
           "words": [
             {
               "w": "not ... at all",
@@ -2311,7 +2311,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "We should go to bed early instead of watching TV too late.",
-          "zh": "我们应该早点睡觉，而不是看电视看到很晚。"
+          "zh": "我们应该早点睡觉，而不是看电视看到太晚。"
         },
         {
           "key": "C",
@@ -2814,7 +2814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Later, it may help old people and doctors.",
-          "zh": "将来，它也许还能帮助老年人和医生。",
+          "zh": "将来，它也许能帮助老年人和医生。",
           "words": [
             {
               "w": "later",
@@ -3331,7 +3331,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: Sir, may I take your order?",
-          "zh": "A：先生，现在可以为您点餐了吗？",
+          "zh": "A：先生，可以为您点餐了吗？",
           "words": [
             {
               "w": "take one's order",
@@ -3770,13 +3770,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And she loves it very much.",
-          "zh": "她非常喜爱这个花瓶。",
+          "zh": "而且她非常喜爱这个花瓶。",
           "words": []
         },
         {
           "para": 1,
           "en": "She wants to [[53|paint]] her bedroom the same color as the vase.",
-          "zh": "她想把卧室刷成和花瓶一样的颜色。",
+          "zh": "她想把她的卧室刷成和花瓶一样的颜色。",
           "words": [
             {
               "w": "paint",
@@ -3854,7 +3854,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And he [[55|succeeds]].",
-          "zh": "他也确实成功了。",
+          "zh": "而且他成功了。",
           "words": [
             {
               "w": "succeed",
@@ -4035,7 +4035,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 54 空：……但没有一个人调得足够______，能让这位女士满意。",
           "optionsZh": {
             "A": "容易地",
-            "B": "接近的；近的（come close 接近，差一点做到）",
+            "B": "接近的；近的",
             "C": "迅速地",
             "D": "附近的；在……附近"
           }
@@ -4074,7 +4074,7 @@ window.JINAN_PAPERS.push({
               "result n. 结果"
             ]
           },
-          "stemZh": "第 55 空：他看起来非常自信，说自己能把颜色调准。而他也______了。",
+          "stemZh": "第 55 空：他看起来非常自信，说自己能把颜色调准。而且他______了。",
           "optionsZh": {
             "A": "成功（succeed 的第三人称单数）",
             "B": "完成；结束（finish 的第三人称单数）",
@@ -4242,7 +4242,7 @@ window.JINAN_PAPERS.push({
               "get sth. to do 使某物做某事"
             ]
           },
-          "stemZh": "第 59 空：“爸爸，您______让那些墙和花瓶配得那么完美的？”",
+          "stemZh": "第 59 空：“爸爸，您是______让那些墙和花瓶配得那么完美的？”",
           "optionsZh": {
             "A": "怎样；如何",
             "B": "谁",
@@ -4346,7 +4346,8 @@ window.JINAN_PAPERS.push({
               "forest n. 森林",
               "many kinds of 许多种类的"
             ]
-          }
+          },
+          "stemZh": "许多种动物生活在______ (森林) 里。"
         },
         {
           "id": "62",
@@ -4367,7 +4368,8 @@ window.JINAN_PAPERS.push({
               "work on 致力于",
               "make it 成功；做到"
             ]
-          }
+          },
+          "stemZh": "你应该设定一个______ (目标)，并为它努力，直到你做到为止。"
         },
         {
           "id": "63",
@@ -4387,7 +4389,8 @@ window.JINAN_PAPERS.push({
               "a cup of 一杯",
               "afternoon tea 下午茶"
             ]
-          }
+          },
+          "stemZh": "我妈妈喜欢用______ (甜的) 面包配一杯咖啡当下午茶。"
         },
         {
           "id": "64",
@@ -4407,7 +4410,8 @@ window.JINAN_PAPERS.push({
               "between prep. 在……之间",
               "like ... best 最喜欢……"
             ]
-          }
+          },
+          "stemZh": "______ (在……之中) 这三个故事，我最喜欢第一个。"
         },
         {
           "id": "65",
@@ -4427,7 +4431,8 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "ourselves pron. 我们自己"
             ]
-          }
+          },
+          "stemZh": "我们的年龄______ (足够地) 大了，能照顾自己了。"
         },
         {
           "id": "66",
@@ -4446,7 +4451,8 @@ window.JINAN_PAPERS.push({
               "too many 太多（修饰可数名词复数）",
               "sweet things 甜食"
             ]
-          }
+          },
+          "stemZh": "不要______ (eat) 太多甜的东西。"
         },
         {
           "id": "67",
@@ -4466,7 +4472,8 @@ window.JINAN_PAPERS.push({
               "floor n. 楼层",
               "the third floor 三楼"
             ]
-          }
+          },
+          "stemZh": "我们的教室在二楼，而______ (their) 在三楼。"
         },
         {
           "id": "68",
@@ -4486,7 +4493,8 @@ window.JINAN_PAPERS.push({
               "without prep. 没有",
               "breakfast n. 早餐"
             ]
-          }
+          },
+          "stemZh": "琳达经常不吃早饭就______ (hurry) 去学校。"
         },
         {
           "id": "69",
@@ -4506,7 +4514,8 @@ window.JINAN_PAPERS.push({
               "improve v. 改善；提高",
               "eating habit 饮食习惯"
             ]
-          }
+          },
+          "stemZh": "______ (improve) 我们的饮食习惯非常重要。"
         },
         {
           "id": "70",
@@ -4525,7 +4534,8 @@ window.JINAN_PAPERS.push({
               "dish n. 菜肴；盘子",
               "look great 看起来很棒"
             ]
-          }
+          },
+          "stemZh": "中国的______ (dish) 总是看起来很棒。"
         },
         {
           "id": "71",
@@ -4545,7 +4555,8 @@ window.JINAN_PAPERS.push({
               "be friendly to sb. 对某人友好",
               "kind adj. 和蔼的；善良的"
             ]
-          }
+          },
+          "stemZh": "我们的老师对我们既和善又______ (friend)。"
         }
       ],
       "handout": {
@@ -5421,7 +5432,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Fourth, we can't eat or drink there, and we have to keep the hall clean.",
-            "zh": "第四，我们不能在那里吃东西或喝饮料，而且必须保持礼堂干净。",
+            "zh": "第四，我们不能在那里吃东西或喝东西，而且必须保持礼堂干净。",
             "pattern": "We can't do A or B, and we have to …",
             "note": "一否一肯，把“不能做”和“必须做”放在一句里。迁移：We can't run or shout in the hallways, and we have to be quiet."
           },
@@ -5451,7 +5462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading.",
-          "zh": "刘教授将来我校做一场关于如何选择经典读物的讲座，我们对此感到非常激动。",
+          "zh": "刘教授将到我校做一场关于如何选择经典读物的讲座，我们对此感到非常激动。",
           "words": [
             {
               "w": "excited",
@@ -5575,7 +5586,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fourth, we can't eat or drink there, and we have to keep the hall clean.",
-          "zh": "第四，我们不能在那里吃东西或喝饮料，而且必须保持礼堂干净。",
+          "zh": "第四，我们不能在那里吃东西或喝东西，而且必须保持礼堂干净。",
           "words": [
             {
               "w": "have to",

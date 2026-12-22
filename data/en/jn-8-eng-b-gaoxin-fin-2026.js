@@ -6,7 +6,7 @@
     ["题目|responsibility","就在这一栏里",5,"Responsibilities","题目里的 responsibility 是“职责”，就是该做的事。海报上正好有一栏叫 Responsibilities（职责），只看这一栏就行。","职责","职责"],
     ["A|Chatting with the elderly","意思相同",6,"Chat with the elderly","职责第 1 条说，要和老人聊天。A 选项说的就是这件事，所以 A 提到了。","和老人聊天","和老人聊天"],
     ["B|Helping the elderly read","意思相同",7,"Help them read","职责第 2 条说，帮助他们读报纸或书。them（他们）指的是第 1 条里的 the elderly（老人），所以 B 也提到了。","帮助老人阅读","帮助他们读"],
-    ["D|Organizing small activities","意思相同",8,"Organize small activities","职责第 3 条说，要组织下棋、唱歌之类的小型活动。D 选项说的就是这件事，所以 D 也提到了。","组织小型活动","组织下棋、唱歌之类的小型活动"] ],
+    ["D|Organizing small activities","意思相同",8,"Organize small activities like chess games or singing","职责第 3 条说，要组织下棋、唱歌之类的小型活动。D 选项说的就是这件事，所以 D 也提到了。","组织小型活动","组织下棋、唱歌之类的小型活动"] ],
   l: "职责一共三条，正好是 A、B、D。只有“给老人做饭”找不到，所以选 C。",
   w: {
     A: "职责第 1 条写了 Chat with the elderly（和老人聊天），提到了，所以不选。",
@@ -45,7 +45,7 @@
   k: "细节理解：把人物和要求对照",
   e: "容易错选 B，因为看到了 patient（有耐心的），却没有注意前面多了 im，意思变成了“没有耐心的”。" },
 "24": {
-  ask: "问的是：想当志愿者，要用什么方法报名。海报的联系方式常常写在最后，所以看第 5 段。",
+  ask: "问的是：想当志愿者，要用什么方法报名。海报的联系方式常常写在最后，所以看最后一段。",
   m: [
     ["题目|apply for","想报名的人看这里",17,"If you are interested","apply for 是“申请”。这一句开头说“如果你感兴趣”，后面就告诉你怎样联系，也就是怎样申请。","申请","如果你感兴趣"],
     ["B|calling","第一种方法",17,"call Ms. Li at 0531-5566789","原文说，请拨打这个号码联系李女士。call 在这里是“打电话”，和 B 选项的 calling 是同一个词。","打电话","拨打 0531-5566789 联系李女士"],
@@ -80,7 +80,7 @@
     ["B|like a failure","意思相同",4,"like a complete failure","第 2 段是 Stella 自己说的话，话里的 I（我）就是 Stella。她觉得自己是个彻底的失败者，和 B 选项的后半句一致。","自己是个失败者","自己是个彻底的失败者"] ],
   l: "她伤心欲绝，又觉得自己是个失败者，两点都和 B 对得上，所以选 B。",
   w: {
-    A: "原文说 all my hard work had been for nothing（我所有的努力都白费了），她没有感到自豪。",
+    A: "她说 I thought all my hard work had been for nothing（我以为自己所有的努力都白费了），没有说感到自豪。",
     B: "和原文的 heartbroken（伤心欲绝）、like a complete failure（自己是个彻底的失败者）都一致。",
     C: "原文只说 I didn't want to show my face at school（我都不想在学校露面了），没有说要转学。",
     D: "原文没有说庆祝。第 3 段说她待在房间里，refusing to talk to anyone（不肯和任何人说话）。" },
@@ -91,8 +91,8 @@
   m: [
     ["题目|learn","意思相同",12,"discovered","题目里的 learn 在这里是“了解到”。原文的 discovered 是“发现”，它后面写的就是 Stella 从书里知道的事。","了解到","发现"],
     ["C|many rejections","意思相同",12,"rejected (拒绝) by twelve publishers","rejection 是“拒绝”，由动词 reject 变来。罗琳被十二家出版社拒绝过，这就是“多次拒绝”。","多次拒绝","被十二家出版社拒绝"],
-    ["C|before success","就是这件事之前",12,"one finally agreed to publish her first book","one（一家）指的是一家出版社。终于有一家同意出版她的第一本书，这就是她的成功。那些拒绝都发生在这以前。","在成功之前","有一家同意出版她的第一本书"],
-    ["D|gave up","其实没有发生",13,"had given up","这一句用 If（如果）开头，说的是没有发生的事：如果她当时放弃了，世界就不会认识哈利·波特。可见她并没有放弃，D 不对。","放弃了","放弃了"] ],
+    ["C|before success","就是这件事之前",12,"one finally agreed to publish her first book","one（一家）指的是一家出版社。终于有一家同意出版她的第一本书，这就是她的成功。那些拒绝都发生在这以前。","在成功之前","终于有一家同意出版她的第一本书"],
+    ["D|gave up","其实没有发生",13,"had given up","这一句用 If（如果）开头，说的是没有发生的事：如果罗琳当时放弃了，世界就不会认识哈利·波特。可见罗琳并没有放弃，D 不对。","放弃了","放弃了"] ],
   l: "罗琳先被十二家出版社拒绝，后来才有一家同意出书，所以选 C。",
   w: {
     A: "原文说她先 been rejected by twelve publishers（被十二家出版社拒绝），不是一下子就出名的。",
@@ -125,12 +125,12 @@
     ["D|resilience","就是这个意思",20,"get back up","get back up 是“重新站起来”。失败以后还能站起来，这就是“韧性”的意思。","韧性","重新站起来"] ],
   l: "开头她很失望，最后她有了韧性，不再怕失败，所以选 D。",
   w: {
-    A: "躲在房间里（stayed in her room）是第 3 段中间的事。最后她说再也不怕失败了，不是在躲藏。",
+    A: "她待在房间里（stayed in her room）是第 3 段写的事，不是最后的态度。最后她说再也不怕失败了，没有躲藏。",
     B: "她一开始没有接受失败，而是伤心、生自己的气（angry at herself）。最后她说再也不怕失败了，不是愤怒。",
     C: "她一开始是 heartbroken（伤心欲绝），不是骄傲。最后她相信自己能站起来，不是怀疑自己。",
     D: "开头分数低于期望，她很失望。最后她有了 resilience（韧性），前后都对得上。" },
   k: "推断变化：对比开头和结尾",
-  e: "容易错选 A，因为她真的在房间里躲了两个星期，但那是中间的事，不是最后的态度。" },
+  e: "容易错选 A，因为她在房间里待了两个星期，像是躲了起来。但那是第 3 段的事，不是最后的态度。" },
 "30": {
   ask: "问的是：哪一个最适合当标题。标题要说出整篇文章想告诉我们的道理。先找第 5 段里 Stella 明白了什么。",
   m: [
@@ -138,10 +138,10 @@
     ["B|Part of Success","意思相同",15,"part of the journey to success","Stella 明白了，失败是通往成功之路的一部分。B 选项说“失败是成功的一部分”，讲的是同一个道理。","成功的一部分","通往成功之路的一部分"],
     ["B|Failure","罗琳也失败过",12,"rejected (拒绝) by twelve publishers","罗琳被十二家出版社拒绝，后来才出了书。她的故事也说明，成功以前会有失败。","失败","被十二家出版社拒绝"],
     ["B|Failure","最后还在说失败",19,"not afraid to fail anymore","文章最后，Stella 说自己再也不怕失败了。从开头到结尾，讲的都是怎样看待失败。","失败","再也不怕失败了"] ],
-  l: "Stella 和罗琳的故事都说明，失败是通往成功的一部分，所以选 B。",
+  l: "Stella 和罗琳的故事都说明，失败是通往成功之路的一部分，所以选 B。",
   w: {
     A: "糟糕的考试只是文章的开头，后面还讲了罗琳的故事和 Stella 的改变。",
-    B: "和第 5 段的 part of the journey to success（通往成功之路的一部分）一致，也能管住全文。",
+    B: "和第 5 段的 part of the journey to success（通往成功之路的一部分）一致，整篇文章讲的都是这个道理。",
     C: "罗琳只在第 4 段出现，她的故事是用来帮助 Stella 的。文章主要写的是 Stella。",
     D: "原文只有第 5 段的一句说到怎样学习。更重要的是她有了 resilience（韧性），不是成绩。" },
   k: "选标题：找全文想说的道理",
@@ -152,7 +152,7 @@
     ["题目|busy life","意思相同",4,"a busy world","题目说“忙碌的生活”，原文说“一个忙碌的世界”，说的都是我们平时很忙。答案就在这一句里。","忙碌的生活","一个忙碌的世界"],
     ["题目|usually","意思相同",4,"often","usually 是“通常”，often 是“常常”，说的都是平时经常这样做。","通常","常常"],
     ["A|focus only on some things","意思相同",4,"focus on certain things and miss the rest","certain things 就是“某些事情”。miss the rest 是“漏掉其余的部分”，也就是只看到了一部分，和 A 选项的 only（只）对得上。","只关注某些事情","只关注某些事情，而漏掉了其余的部分"],
-    ["B|listen to others fully","意思相反",5,"do not truly pay attention","第 5 句说，我们常常没有真正留意别人在说什么。B 选项说会完整地倾听，正好相反。","完整地倾听别人说话","没有真正留意"] ],
+    ["B|listen to others fully","意思相反",5,"do not truly pay attention","第 2 段接着说，我们常常没有真正留意别人在说什么。B 选项说会完整地倾听，正好相反。","完整地倾听别人说话","没有真正留意"] ],
   l: "我们常常只关注某些事情，漏掉其余的部分，所以选 A。",
   w: {
     A: "和原文的 focus on certain things and miss the rest（只关注某些事情，而漏掉了其余的部分）一致。",
@@ -172,7 +172,7 @@
   w: {
     A: "点头（nodding）和微笑（smiling）是第 6 段说的回应办法，不是第一步。原文也没有说要一直这样做。",
     B: "原文说 Try not to plan what you will say next（尽量不要盘算自己接下来要说什么），正好相反。",
-    C: "和原文的 stop thinking about your phone（不再想着你的手机）、清空想法一致。",
+    C: "和原文的 stop thinking about your phone（不再想着你的手机）、clear your mind of your own thoughts（把自己的各种想法从脑中清空）一致。",
     D: "留意肢体语言是第 6 段说的 Another way（另一个方法），不是第一步。" },
   k: "细节理解：找第一步",
   e: "容易错选 D，因为原文真的说了要留意肢体语言，但那是另一个方法，不是第一步。" },
@@ -204,7 +204,7 @@
     C: "原文说要 stop thinking about your phone（不再想着你的手机），看手机不会帮你更好地倾听。",
     D: "原文说别人会 want to share their thoughts with us（愿意和我们分享他们的想法），正好相反。" },
   k: "判断正误：把选项和原文核对",
-  e: "容易错选 A，因为它和原文只差一个 not（不）。原文是“不仅仅是”，选项变成了“只需要”。" },
+  e: "容易错选 A，因为它和原文都有 only，却漏看了原文的 not（不）。原文是“不仅仅是”，选项变成了“只需要”。" },
 "35": {
   ask: "问的是：作者写这篇短文主要想做什么。不能只看一句，要看每一段都在讲什么。",
   m: [
@@ -237,37 +237,37 @@
 "37": {
   ask: "问的是：看到有人鞋上拖着卫生纸，中国人会怎么做。第 4 段写的是美国人，第 5 段写的才是中国人，要看第 5 段。",
   m: [
-    ["题目|toilet paper trailing from shoes","就是这件事",13,"toilet paper stuck to his shoe","trailing from 是“拖在……后面”，stuck to 是“粘在……上”。说的都是鞋上粘了卫生纸。","鞋上拖着卫生纸","鞋上粘着一片卫生纸"],
-    ["17|They","指的是",16,"some of my Chinese friends","第 17 句的 They（他们），指的是上一句里作者的一些中国朋友。所以这里写的是中国人的做法。","他们","我的一些中国朋友"],
+    ["题目|toilet paper trailing from shoes","就是这件事",13,"toilet paper stuck to his shoe","trailing from 是“拖在……后面”，stuck to 是“粘在……上”。说的都是鞋上粘了卫生纸。","鞋上拖着卫生纸","他的鞋上粘着一片卫生纸"],
+    ["17|They","指的是",16,"some of my Chinese friends","第 5 段第二句的 They（他们），指的是上一句里作者的一些中国朋友。所以这里写的是中国人的做法。","他们","我的一些中国朋友"],
     ["B|Let him notice the problem","意思相同",17,"let the older gentleman find the problem on his own","notice 是“注意到”，find 是“发现”。on his own 是“自己”，就是让那位先生自己去发现问题。","让他自己注意到这个问题","让那位年长的先生自己发现问题"] ],
   l: "作者的一些中国朋友会选择不提这件事，让那位先生自己发现问题，所以选 B。",
   w: {
     A: "原文没有说嘲笑他，只说会选择不提这件事（choose not to mention it）。",
     B: "和原文的 let the older gentleman find the problem on his own（让那位年长的先生自己发现问题）一致。",
-    C: "马上告诉他实情是第 4 段写的美国人的做法（quietly tell him the truth），不是中国人的。",
+    C: "把实情告诉他是第 4 段写的美国人的做法（quietly tell him the truth，悄悄告诉他实情），不是中国人的。",
     D: "原文没有说当众帮他取下来。中国朋友会选择不提这件事，这样可以使他免于当众难堪（public embarrassment）。" },
   k: "细节理解：分清中国和美国的做法",
   e: "容易错选 C，因为原文真的写了告诉他实情，但那是 In the US（在美国）的做法。" },
 "38": {
   ask: "问的是：第 2 段里的单词 individualism 是什么意思。不认识没关系，看下一句怎样解释它，就能猜出来。",
   m: [
-    ["5|People there","指的是哪里的人",4,"American culture","there（那里）指的是美国。第 5 句写美国人怎么做，就是在解释上一句说的美国文化。","那里的人","美国文化"],
-    ["4|individualism","后面在解释",5,"focus on personal views","第 5 句说，那里的人注重个人的观点。personal 是“个人的”，所以 individualism 和“个人”有关。","个人主义","注重个人的观点"],
-    ["4|directness","后面在解释",5,"speak their mind","directness 是“直率”，对应的是“有话直说”。上一句两个词，这一句两件事，正好一个对一个。","直率","有话直说"],
-    ["A|集体主义","说的是中国",6,"living peacefully as a whole","第 6 句用 In comparison（相比之下）开头，转过来说中国文化。as a whole 是“作为一个整体”，这才和“集体”有关。","","作为一个整体和睦相处"] ],
-  l: "后一句说美国人注重个人的观点，所以 individualism 是“个人主义”，选 D。",
+    ["5|People there","指的是哪里的人",4,"American culture","there（那里）指的是美国。这一句写美国人怎么做，就是在解释上一句说的美国文化。","那里的人","美国文化"],
+    ["4|individualism","后面在解释",5,"focus on personal views","下一句说，那里的人注重个人的观点。personal 是“个人的”，所以 individualism 和“个人”有关。","个人主义","注重个人的观点"],
+    ["4|directness","后面在解释",5,"speak their mind","directness 是“直率”，对应的是下一句的“有话直说”。美国文化那一句有两个词，下一句写了两件事，正好一个对一个。","直率","有话直说"],
+    ["A|集体主义","说的是中国",6,"living peacefully as a whole","第 2 段用 In comparison（相比之下）开头的那一句，转过来说中国文化。as a whole 是“作为一个整体”，这才和“集体”有关。","","作为一个整体和睦相处"] ],
+  l: "下一句说美国人注重个人的观点，所以 individualism 是“个人主义”，选 D。",
   w: {
-    A: "“集体”和第 6 句的 as a whole（作为一个整体）有关，那说的是中国文化，不是美国文化。",
-    B: "原文把它和 directness（直率）放在一起说。直率就是有话直说，和“委婉含蓄”正好相反。",
+    A: "“集体”和 as a whole（作为一个整体）有关，那一句说的是中国文化，不是美国文化。",
+    B: "原文把 individualism 和 directness（直率）放在一起说。直率就是有话直说，和“委婉含蓄”正好相反。",
     C: "原文没有说依赖他人，只说那里的人 focus on personal views（注重个人的观点）。",
-    D: "和后一句的 focus on personal views（注重个人的观点）对得上。单词里的 individual 就是“个人的”。" },
+    D: "和下一句的 focus on personal views（注重个人的观点）对得上。单词里的 individual 就是“个人的”。" },
   k: "猜词义：看下一句的解释",
   e: "容易错选 A，因为第 2 段也说到了“整体”，但那是在 In comparison（相比之下）后面，说的是中国。" },
 "39": {
   ask: "问的是：哪一句说得对。四个选项说的是四件不同的事，要一句一句回到文章里核对。",
   m: [
     ["B|direct opinions","很看重这一点",4,"directness","第 2 段第一句说，美国文化重视 directness（直率）。看重直率，就能接受直接说出来的意见。","直接的意见","直率"],
-    ["B|accept","还会称赞",8,"praise you for giving direct advice to your boss","在美国，你直接向老板提建议，合作伙伴可能会称赞你。既然会称赞，就说明他们能接受。","接受","因为你直接向老板提建议而称赞你"],
+    ["B|accept","还会称赞",8,"praise you for giving direct advice to your boss","在美国，你直接向老板提建议，合作伙伴可能会称赞你。既然可能会称赞，就说明他们能接受。","接受","因为你直接向老板提建议而称赞你"],
     ["A|public honesty","意思相反",9,"avoid being too direct","第 3 段说，在中国避免过于直接会更得体。可见中国人不看重当众把话全说出来。","当众的坦诚","避免过于直接"],
     ["D|useless","意思相反",18,"save him from public embarrassment","第 5 段说，让那位先生自己发现问题，可以使他免于当众难堪。这就是在保全他的面子，可见保全面子在日常生活中有用。","毫无用处","使他免于当众难堪"] ],
   l: "美国文化重视直率，直接提建议还可能受到称赞，所以选 B。",
@@ -287,14 +287,14 @@
     ["A|different cultures","最后又说到",19,"in China and Western countries","最后一段说，要了解“保全面子”在中国和西方国家的不同含义。这和第 1 段说的是同一件事。","不同文化","在中国和西方国家"] ],
   l: "开头、中间、最后讲的都是中西方文化里的“保全面子”，所以选 A。",
   w: {
-    A: "第 1 段提出这个话题，最后一段又说到它，中间的例子也在讲它，能管住全文。",
+    A: "第 1 段提出这个话题，最后一段又说到它，中间的例子也在讲它，整篇文章说的都是这件事。",
     B: "原文只有第 2 段说到美国文化重视直率（directness），这只是一小部分。",
     C: "美国的会议只是第 3 段里的一个例子，不是整篇文章的内容。",
     D: "原文只有第 1 段的一句说 it is hard for Westerners to fully understand it（西方人很难完全理解它），后面没有一直讲他们的困惑。" },
   k: "主旨大意：看开头和结尾",
   e: "容易错选 D，因为第 1 段说西方人很难理解，但那只是一句话，全文比较的是两种文化的做法。" },
 "41": {
-  ask: "这一空在第 1 段中间。上一句说人们害怕读经典名著，下一句说“如果你不想错过它”。要选的句子得说出，经典名著有什么值得不错过的东西。",
+  ask: "这一空在第 1 段中间。上一句说人们害怕读经典名著，下一句说“如果你不想错过它”。要选的句子得说出，经典名著里有什么好东西，让人不想错过。",
   z: "但经典名著里有对你的思考有益的信息",
   m: [
     ["F|But","转折",2,"a fear of reading a classic book","上一句说，很多人害怕读经典名著，这是不好的一面。F 选项用 But（但）一转，说出经典名著好的一面。","但","害怕读经典名著"],
@@ -302,12 +302,12 @@
     ["F|useful information","所以不想错过",4,"don't want to miss","信息有益，人们才不想错过。所以这一句放在这里，和下一句连得上。","有益的信息","不想错过"] ],
   l: "前面说害怕，后面说不想错过，中间要说经典名著的好处，所以填 F。",
   w: {
-    A: "they（他们）在这里没有说清是谁，下一句的 it（它）也找不到指什么。它填在第 2 段的第 42 空。",
+    A: "上一句没有说到是哪些人，they（他们）不知道指谁。下一句的 it（它）也找不到指什么。这个选项填在第 2 段的第 42 空。",
     B: "“为自己选择合适的经典名著”是第 3 段讲的内容，填在第 43 空。",
     C: "“只选篇幅短的”没有说出经典名著的好处，接不上“不想错过它”。它是多出来的选项。",
     D: "“保持希望，带着热爱去读”是一个建议，可这一段还没有开始讲建议。它填在第 4 段的第 44 空。",
     E: "“读篇幅较短的”是第 5 段讲的内容，填在第 45 空。",
-    F: "用 But（但）转到经典名著的好处，下一句的 it（它）也有了着落。",
+    F: "用 But（但）转到经典名著的好处。下一句的 it（它）指的就是这里的 useful information（有益的信息）。",
     G: "第 2 段说要 Be a reader first（先成为一名读者），再读经典名著，和这个选项相反。它是多出来的选项。" },
   k: "七选五：看 But 和下一句的 it",
   e: "容易错选 G，因为它也在夸经典名著，但第 2 段的看法和它正好相反，下一句的 it（它）也接不上。" },
@@ -317,7 +317,7 @@
   m: [
     ["A|they","指的是",7,"Some people","A 选项里的 they（他们），指的是上一句开头的 Some people（有些人），也就是一开始就读经典名著的那些人。","他们","有些人"],
     ["A|lose interest","接着的结果",7,"cannot get into them","get into 在这里是“读得进去”，them（它们）指经典名著。一本书读不进去，过两天就没有兴趣了。","失去了兴趣","读不进去"],
-    ["G|Starting with classics","意思相反",5,"Be a reader first","第 2 段第一句说，先成为一名读者。它不赞成一开始就读经典名著，所以 G 不能放在这一段。","从经典名著开始读","先成为一名读者"] ],
+    ["G|Starting with classics","意思相反",5,"Be a reader first","第 2 段第一句说，先成为一名读者。这一段觉得，已经是读者了再读经典名著会更好，所以 G 不能放在这一段。","从经典名著开始读","先成为一名读者"] ],
   l: "读不进去，过两天就没兴趣了，“他们”也接得上“有些人”，所以填 A。",
   w: {
     A: "they（他们）指上一句的 Some people（有些人），读不进去和失去兴趣也连得上。",
@@ -330,11 +330,11 @@
   k: "七选五：看 they 指谁",
   e: "容易错选 G，因为它和上一句都说到“从经典名著开始读”，但上一句说这样读不进去，G 却说这样最好。" },
 "43": {
-  ask: "这一空是第 3 段的第一句。先看别的段第一句是怎么写的，再看这一段后面讲了什么，选一句能管住全段的话。",
+  ask: "这一空是第 3 段的第一句。先看别的段第一句是怎么写的，再看这一段后面讲了什么，选一句能说出整段意思的话。",
   z: "为自己选择合适的经典名著",
   m: [
     ["B|the right classic","意思相同",12,"which classics work for you","下一句说，你需要知道哪些经典名著适合你。work for you 在这里是“适合你”，适合你的就是合适的。","合适的经典名著","哪些经典名著适合你"],
-    ["B|Choose","由这个词变来",13,"different choices","choice 是名词“选择”，choose 是动词“选择”。这一段说不同的人有不同的选择，讲的就是怎样选。","选择","不同的选择"],
+    ["B|Choose","意思相同",13,"different choices","choice 是名词“选择”，choose 是动词“选择”。这一段说不同的人有不同的选择，讲的就是怎样选。","选择","不同的选择"],
     ["____","开头写法一样",5,"Be a reader first","第 2 段第一句是一个短短的建议，用动词开头，告诉你要做什么。第 4、5 段的第一句也是短短的建议。所以这一空也要填一个短短的建议。","","先成为一名读者"] ],
   l: "这一段讲的是哪些书适合自己，所以第一句填 B：为自己选择合适的经典名著。",
   w: {
@@ -345,7 +345,7 @@
     E: "它用 So（所以）开头，前面要有原因，不能放在一段的第一句。它填在第 45 空。",
     F: "它用 But（但）开头，要接着前面的话转过来说，不能放在这里。它填在第 41 空。",
     G: "这一段讲的是选哪一本，不是先读什么。这句话是多出来的选项。" },
-  k: "七选五：段落第一句要概括全段",
+  k: "七选五：第一句说出整段的意思",
   e: "容易错选 C，因为它也有 choose（选），但它说的是只选短的，这一段说的是选适合自己的。" },
 "44": {
   ask: "这一空是第 4 段的最后一句。这一段第一句说“不要害怕”，中间说真心喜爱就能读懂。要选的句子得把这两点合起来。",
@@ -366,7 +366,7 @@
   k: "七选五：最后一句回到第一句",
   e: "容易错选 E，因为它也有 hopeful（充满希望），但它说的是 shorter classics（篇幅较短的经典名著），那是第 5 段的内容。" },
 "45": {
-  ask: "这一空在第 5 段中间。前面说经典名著太长、读得慢，让人害怕。下一句说不必读完大部头。要选的句子得说出解决的办法。",
+  ask: "这一空在第 5 段中间。前面说许多经典名著很长，让人害怕，语言还会让阅读变慢。下一句说不必读完大部头。要选的句子得说出解决的办法。",
   z: "所以，读篇幅较短的经典名著能让你充满希望",
   m: [
     ["E|shorter classics","就是这个建议",21,"short classics","第 5 段第一句叫大家读篇幅短的经典名著。E 选项说读篇幅较短的，讲的是同一件事。","篇幅较短的经典名著","篇幅短的经典名著"],
@@ -392,7 +392,7 @@
     ["B|Where","回答的地点",2,"at the Shandong Museum","B 选项用 Where（哪儿）问地点。下一句 Tengfei 回答说在山东博物馆，正好说的是地点。","哪儿","在山东博物馆"] ],
   l: "几天没见，回答的又是在山东博物馆，所以问的是“你最近去哪儿了”，选 B。",
   w: {
-    A: "问“怎么去博物馆”，要回答坐什么车。Tengfei 回答的是在哪里、做什么。",
+    A: "问“怎么去博物馆”，要回答坐车还是走路。Tengfei 回答的是在哪里、做什么。",
     B: "问的是最近去了哪儿，Tengfei 回答在山东博物馆做志愿者，前后连得上。",
     C: "问的是平时周末做什么，和“有几天没见到你了”连不上。",
     D: "问“以前参观过博物馆吗”，要用 Yes 或 No 回答，Tengfei 没有这样回答。" },
@@ -403,7 +403,7 @@
   z: "那里非常令人惊叹",
   m: [
     ["____","回答的是",3,"What's it like there","上一句 Yaming 问：那里怎么样？所以这一空要说出 Tengfei 对那里的感觉。","","那里怎么样"],
-    ["A|It","指的是",2,"the Shandong Museum","A 选项里的 It（它），指的是 Tengfei 前面说的 the Shandong Museum（山东博物馆）。","那里","山东博物馆"],
+    ["A|It","指的是",2,"the Shandong Museum","A 选项里的 It（它，译文里说成“那里”），指的是 Tengfei 前面说的 the Shandong Museum（山东博物馆）。","那里","山东博物馆"],
     ["A|amazing","后面说出理由",4,"has a long history and many ancient treasures","后面说，博物馆历史悠久，有许多古代珍宝。这些都是好的地方，所以前面也要说夸它的话。","令人惊叹","历史悠久，有许多古代珍宝"] ],
   l: "后面都在夸博物馆，所以先说“那里非常令人惊叹”，选 A。",
   w: {
@@ -431,7 +431,7 @@
   ask: "这一空是 Yaming（A）问 Tengfei（B）的一句话。看 Tengfei 在下一句怎样回答，就知道 Yaming 问了什么。",
   z: "你在那里学到很多东西吗",
   m: [
-    ["____","下一句的回答",8,"Sure","下一句 Tengfei 说 Sure（当然）。只有问“是不是、有没有”的问句，才能这样回答。","","当然"],
+    ["____","下一句的回答",8,"Sure","下一句 Tengfei 说 Sure（当然）。像“是不是、有没有”这样的问句，才用 Sure（当然）回答。","","当然"],
     ["D|learn a lot","就是这个词",8,"learn a lot","Tengfei 接着说，我学到了很多历史知识。回答里用了 learn a lot，问句里用的也是它。","学到很多东西","学到了很多"],
     ["D|there","指的是",2,"at the Shandong Museum","D 选项里的 there（那里），指的是 Tengfei 前面说的在山东博物馆。","那里","在山东博物馆"] ],
   l: "Tengfei 回答“当然，我学到了很多”，所以 Yaming 问的是“你在那里学到很多东西吗”，选 D。",
@@ -479,7 +479,7 @@
   l: "后面说到的是普通百姓，所以选 ordinary（普通的）。",
   r: "ordinary 是形容词，放在名词 people（百姓）前面，说明是什么样的百姓。",
   w: {
-    A: ["adj.","be lucky to do sth. 有幸做某事","The lucky girl got a new coat from the king.","那个{幸运的}女孩从国王那里得到了一件新外套。","后面说百姓没有柴火、冻得发抖，他们并不幸运。"],
+    A: ["adj.","be lucky to do sth. 有幸做某事","The lucky girl got a new coat from the king.","那个{幸运的}女孩从国王那里得到了一件新外套。","后面说许多人家的柴火快用完了，大家冻得发抖，他们并不幸运。"],
     B: ["adj.","ordinary people 普通人","Ordinary people in the village lived a hard life then.","那时村里的{普通}百姓过着艰苦的生活。","和后面的 common people（普通百姓）意思一样。"],
     C: ["adj.","a hidden place 隐蔽的地方","The soldiers found some hidden food under the old house.","士兵们在老房子下面发现了一些{藏起来的}食物。","“隐藏的百姓”说不通，文章也没有说百姓躲起来。"],
     D: ["adj.","an elderly woman 一位老年妇女","The boy carried firewood for his elderly neighbor that winter.","那年冬天，男孩帮{年老的}邻居搬柴火。","国王帮的是每户人家，不只是老人，这个词的范围太小。"] },
@@ -497,7 +497,7 @@
     A: ["n.","a high / low temperature 高温／低温","The temperature fell quickly after the sun went down.","太阳下山后，{气温}很快就降了下来。","气温低，人才会冻得发抖，和前面的寒冷天气对得上。"],
     B: ["n.","the sound of thunder 雷声","The loud thunder woke the children up last night.","昨晚响亮的{雷声}把孩子们吵醒了。","前面说的是下大雪、天气冷，没有说打雷。"],
     C: ["n.","have a talent for… 有……的天赋","The young soldier has a talent for telling stories.","这位年轻的士兵有讲故事的{天赋}。","人发抖是因为冷，和有没有天赋没有关系。"],
-    D: ["n.","reach the standard 达到标准","This coat does not reach the standard for winter clothes.","这件外套达不到冬衣的{标准}。","“低标准”不会让人发抖，和天气冷也没有关系。"] },
+    D: ["n.","meet the standard 达到标准","This coat does not meet the standard for winter clothes.","这件外套达不到冬衣的{标准}。","“低标准”不会让人发抖，和天气冷也没有关系。"] },
   k: "名词辨析：看发抖的原因",
   e: "容易错选 D，因为 low standard（低标准）也说得通，但标准低不会让人冻得发抖。" },
 "54": {
@@ -539,7 +539,7 @@
   r: "kept 是谓语动词，主语是 He（他），指国王。讲的是过去的事，用一般过去时。keep 的变化不规则，过去式是 kept。后面的动词要加 ing。",
   w: {
     A: ["v.","keep doing sth. 一直做某事","He kept asking how the poor families were.","他{一直}在问贫困家庭的情况怎么样。","一直在想怎样帮助百姓，和他放心不下的样子一致。"],
-    B: ["v.","remember doing sth. 记得做过某事","She remembered meeting the kind king many years ago.","她{记得}多年前见过那位善良的国王。","remember thinking 是“记得以前想过”，可国王是现在正在想办法。"],
+    B: ["v.","remember doing sth. 记得做过某事","She remembered meeting the kind king many years ago.","她{记得}多年前见过那位善良的国王。","remember thinking 是“记得以前想过”，可国王当时正在想办法。"],
     C: ["v.","enjoy doing sth. 喜欢做某事","The children enjoyed playing in the snow after school.","孩子们{喜欢}放学后在雪地里玩。","百姓在受苦，国王是在担心他们，不是喜欢想这件事。"],
     D: ["v.","consider doing sth. 考虑做某事","The king considered giving every family some firewood.","国王{考虑}给每户人家一些柴火。","consider 就是“考虑”，后面又接“想”，意思重复了。"] },
   k: "动词辨析：keep doing 一直做",
@@ -592,16 +592,16 @@
   z: "一个#2",
   m: [
     ["____","固定搭配",17,"one after","one after another 是“一个接一个地”。看到 one after，后面就填 another。","","一个接"],
-    ["They","指的是",16,"the local people","本句的 They（他们），指的是上一句里的 the local people（当地百姓）。百姓有很多人，不是两个人，所以不能用 the other。","他们","当地百姓"] ],
+    ["They","指的是",16,"the local people","本句的 They（他们），指的是上一句里的 the local people（当地百姓）。百姓有很多人，不是两个人，所以这里不选 the other。","他们","当地百姓"] ],
   l: "“一个接一个地”固定说 one after another，所以选 another。",
   r: "another 是代词，意思是“又一个”。one after another 要整个记住，放在句子里说明百姓是怎样称赞国王的。",
   w: {
     A: ["adj.","other people 其他人（后面接名词）","The king thought about other people before himself.","国王先想到{别的}人，然后才想到自己。","other 后面要接名词，不能单独放在 one after 后面。"],
-    B: ["pron.","one… the other… 一个……另一个……","He has two coats. One is old, and the other is new.","他有两件外套，一件是旧的，{另一件}是新的。","the other 用在只有两个的时候，可百姓有很多人。"],
+    B: ["pron.","one… the other… 一个……另一个……","He has two coats. One is old, and the other is new.","他有两件外套，一件是旧的，{另一件}是新的。","the other 常用来说两个里的另一个，可百姓有很多人。这里要记的固定搭配是 one after another。"],
     C: ["pron.","help others 帮助别人","Kind people are always ready to help others.","善良的人总是乐意帮助{别人}。","英语里没有 one after others 这个说法。"],
     D: ["pron.","one after another 一个接一个地","The children finished one cup of tea and asked for another.","孩子们喝完一杯茶，又要了{另一杯}。","one after another 是固定搭配，正好是“一个接一个地”。"] },
   k: "固定搭配：one after another",
-  e: "容易错选 B，因为 one… the other… 很眼熟，但它只用在两个人或两样东西里，这里是很多百姓。" },
+  e: "容易错选 B，因为 one… the other… 很眼熟，但它常用来说两个人或两样东西，这里是很多百姓。" },
 "61": {
   z: "急",
   m: [
@@ -620,7 +620,7 @@
 "62": {
   z: "行为",
   m: [
-    ["____","说的就是这件事",21,"giving support","空格后面的 of 说明是什么样的……。giving support 是“给予支持”，这是人做的一件事，所以是一种“行为”。","","给予支持"],
+    ["____","说的就是这件事",21,"giving support","空格后面的 of giving support 是“给予支持的”。给予支持是人做的一件事，所以是一种“行为”。","","给予支持"],
     ["it","指的是",20,"offering timely help","本句的 it（它），指的是上一句里的 offering timely help（及时给予帮助），也就是“雪中送炭”这个说法。","它","及时给予帮助"],
     ["____","后面的例子",21,"sending firewood","后面用 just like（就像）举例：给人送去柴火。送柴火也是一种行为。","","送去柴火"] ],
   l: "给予支持、送去柴火，都是人做的事，所以选 behavior（行为）。",
@@ -636,7 +636,7 @@
   z: "送去",
   m: [
     ["____","就是前面这件事",15,"offered warm clothes and firewood","第 4 段说，国王的士兵们给每户人家送去了暖和的衣服和柴火。这里的柴火也应该是“送去”的。","","送去了暖和的衣服和柴火"],
-    ["____","和它是一类事",21,"giving support to others","just like 是“就像”，前后要是同一类事。前面说给别人支持，后面就要说给别人送柴火。","","给予支持"] ],
+    ["____","说的是同一类事",21,"giving support","just like 是“就像”，前后要是同一类事。前面说给别人支持，后面就要说给别人送柴火。","","给予支持"] ],
   l: "给别人支持，就像给别人送柴火，所以选 sending（送）。",
   r: "sending 由动词 send（送）加 ing 变来。前面的 like（像）在这里是介词，后面的动词要加 ing。firewood（柴火）是送的东西。",
   w: {
@@ -715,12 +715,12 @@
   l: "在全世界范围里比，要说“最好的”，所以填 best。",
   r: "best 是形容词 good 的最高级，修饰名词 dishes。good 的变化不规则：good（好），better（更好），best（最好）。",
   k: "形容词最高级：the … in the world",
-  e: "容易写成 better 或 goodest。better 是“更好的”，只用在两样东西里比；goodest 这个词不存在。" },
+  e: "容易写成 better 或 goodest。better 是“更好的”，用来比较两样东西；goodest 这个词不存在。" },
 "70": {
   ask: "括号里给的是动词 make（做）。要做的事：看前面的 how，想一想“如何做”应该怎么说。",
   z: "做",
   m: [
-    ["____","已经有谓语动词",9,"learnt","主语是 she（她），谓语动词是 has learnt（已经学会了）。一句话里已经有了谓语动词，make 就不能再直接放进去。","","学会了"],
+    ["____","已经有谓语动词",9,"learnt","主语是 she（她，就是 Viola），谓语动词是 has learnt（已经学会了）。一句话里已经有了谓语动词，make 就不能再直接放进去。","","学会了"],
     ["____","固定搭配",9,"how","“如何做某事”固定说 how to do sth.。how 后面没有说谁来做，直接就是空格，所以前面要加 to。","","如何"],
     ["____","做的东西",9,"some special dishes","空格后面是 some special dishes（几道特色菜），这是要做的东西。连起来就是“如何做几道特色菜”。","","几道特色菜"] ],
   l: "“如何做”要说 how to make，所以填 to make。",
@@ -736,7 +736,7 @@
     ["____","时态一样",11,"like","下一句用的是 like（喜欢），是一般现在时。本句说的也是平时的情况，所以也用一般现在时。","","喜欢"] ],
   l: "种菜是一件事，说的又是平时的情况，所以填 is。",
   r: "is 是谓语动词，主语是 growing vegetables。动词加 ing 作主语，说的是一件事，谓语用单数。一般现在时里，单数用 is。",
-  k: "主谓一致：动词 ing 作主语用单数",
+  k: "动词 ing 作主语，谓语动词用单数",
   e: "容易填 are，因为空格前面就是复数 vegetables（蔬菜）。但主语是“种菜”这件事，不是蔬菜。" },
 "72": {
   ask: "括号里给的是代词 they（他们）。要做的事：看空格后面是什么词，决定 they 要变成什么样子。",
@@ -862,7 +862,7 @@ zw: {
   "sec-5|3|deeply": "",
   "sec-5|4|be new to sb.": "陌生",
   "sec-5|4|different": "不相同",
-  "sec-5|6|as soon as": "一尝到",
+  "sec-5|6|as soon as": "一#1",
   "sec-5|6|dish": "菜#1",
   "sec-5|6|type": "种",
   "sec-5|8|prepare": "做",

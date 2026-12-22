@@ -4540,7 +4540,70 @@ window.JINAN_PAPERS.push({
               "eraser n. 橡皮",
               "pencil n. 铅笔"
             ]
-          }
+          },
+          "sit": {
+            "en": "I have two pencils and an eraser in my pencil box.",
+            "zh": "我的铅笔盒里有两支铅笔和一块橡皮。",
+            "see": "图里是一个拉开的笔袋，里面有几支细长的笔和一块橡皮。",
+            "ask": "A 问 What do you have in your pencil box?（你的铅笔盒里有什么？）所以 B 要说出里面的东西：铅笔和橡皮。\n图里的笔有几支画得不太清楚，参考答案写的是两支铅笔，这里就按两支来写。\nA 用的是 do … have，说的是现在有什么，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I have",
+                "有",
+                "have 是“有”。A 问的是 you（你），B 说自己，用 I（我）。主语是 I，所以 have 用原形。"
+              ],
+              [
+                "two pencils",
+                "两支铅笔",
+                "pencil 是“铅笔”。two 是“两”，不止一支，所以后面要加 s，写成 pencils。"
+              ],
+              [
+                "and",
+                "和",
+                "and 是“和”，把两样东西连起来。"
+              ],
+              [
+                "an eraser",
+                "一块橡皮",
+                "eraser 是“橡皮”。这个词开头读的是元音（像 a、e、i、o、u 这类音），所以“一块”用 an，不用 a。"
+              ],
+              [
+                "in my pencil box",
+                "我的铅笔盒里",
+                "“在……里”用 in。A 说的是 your（你的），B 说自己的，要换成 my（我的）。"
+              ]
+            ],
+            "also": [
+              [
+                "I have two pencils and an eraser.",
+                "不再说一遍地点也可以"
+              ],
+              [
+                "There are two pencils and an eraser in it.",
+                "There are … 是“（某处）有……”，it（它）代替 my pencil box（我的铅笔盒）"
+              ]
+            ],
+            "e": "常见的错有三个：把 an eraser 写成 a eraser；忘了给 pencil 加 s，写成 two pencil；照抄 A 句里的 your，写成 in your pencil box，说自己的要用 my。",
+            "k": "说自己有什么：I have + 东西 + in my + 装东西的地方",
+            "w": [
+              [
+                "pencil",
+                "n.",
+                "铅笔"
+              ],
+              [
+                "eraser",
+                "n.",
+                "橡皮"
+              ],
+              [
+                "pencil box",
+                "phr.",
+                "铅笔盒"
+              ]
+            ]
+          },
+          "stemZh": "A：你的铅笔盒里有什么？\nB：______。"
         },
         {
           "id": "77",
@@ -4561,7 +4624,56 @@ window.JINAN_PAPERS.push({
               "sheep n. 绵羊（单复同形）",
               "How many ...? 多少……？"
             ]
-          }
+          },
+          "sit": {
+            "en": "How many sheep does he have?",
+            "zh": "他有多少只绵羊？",
+            "see": "图里上方有 4 只绵羊，下方有一群鸭子一类的家禽，比 4 只多。",
+            "ask": "B 回答 He has 4（他有 4 个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\n图里正好有 4 只的是绵羊，所以 A 问的是绵羊。\nB 用了 has（有），说的是现在有几只，所以 A 用一般现在时；问的是 he（他），所以用 does 来问。",
+            "parts": [
+              [
+                "How many",
+                "多少只",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数（表示不止一个）。"
+              ],
+              [
+                "sheep",
+                "绵羊",
+                "sheep 是“绵羊”。这个词很特别，一只是 sheep，很多只还是 sheep，后面不加 s。"
+              ],
+              [
+                "does he",
+                "他",
+                "have 是动词，变成问句要请 do 来帮忙。he（他）只有一个人，所以 do 变成 does，放在 he 前面。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。前面已经有 does，所以用原形 have，不用 has。"
+              ]
+            ],
+            "also": [
+              [
+                "How many sheep has he got?",
+                "has got 也是“有”，问的时候把 has 放到 he 前面"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How many sheeps，sheep 表示很多只时也不加 s；写成 does he has，前面有 does，后面要用原形 have。",
+            "k": "问某人有多少：How many + 复数名词 + does he / she have?",
+            "w": [
+              [
+                "sheep",
+                "n.",
+                "绵羊（一只、多只写法一样）"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：他有 4 个。"
         },
         {
           "id": "78",
@@ -4592,7 +4704,70 @@ window.JINAN_PAPERS.push({
               "desk drawer 课桌抽屉",
               "things n. 东西"
             ]
-          }
+          },
+          "sit": {
+            "en": "I put my things in the desk drawer.",
+            "zh": "我把我的东西放在书桌抽屉里。",
+            "see": "图里是一张课桌，桌面下面有一个放东西的抽屉，里面放着书本。",
+            "ask": "A 问 Where do you put your things?（你把你的东西放在哪里？）所以 B 要回答一个地方。图里的东西放在桌面下面的抽屉里。\nA 用的是 do … put，说的是平时的习惯，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "put",
+                "放在",
+                "put 是“放”。主语是 I（我），所以用原形，不加 s。"
+              ],
+              [
+                "my things",
+                "我的东西",
+                "thing 是“东西”，不止一件，所以加 s，写成 things。A 说的是 your（你的），B 说自己的，要换成 my（我的）。"
+              ],
+              [
+                "in",
+                "里",
+                "in 是“在……里面”。东西在抽屉里面，所以用 in，不用 on（在……上面）。"
+              ],
+              [
+                "the desk drawer",
+                "书桌抽屉",
+                "desk 是“书桌”，drawer 是“抽屉”。说的是图里的这一个，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I put them in the desk drawer.",
+                "them（它们）代替 my things（我的东西）"
+              ],
+              [
+                "I put my things in my desk.",
+                "只说 in my desk（在我的书桌里），不提抽屉"
+              ]
+            ],
+            "e": "常见的错有两个：把 in 写成 on，on the desk 是“在桌面上”，和图对不上；照抄 A 句里的 your，写成 I put your things，说自己的东西要用 my。",
+            "k": "说把东西放在哪里：I put + 东西 + in + 地方",
+            "w": [
+              [
+                "put",
+                "v.",
+                "放"
+              ],
+              [
+                "drawer",
+                "n.",
+                "抽屉"
+              ],
+              [
+                "thing",
+                "n.",
+                "东西"
+              ]
+            ]
+          },
+          "stemZh": "A：你把你的东西放在哪里？\nB：______。"
         },
         {
           "id": "79",
@@ -4619,7 +4794,70 @@ window.JINAN_PAPERS.push({
               "student center 学生中心",
               "sports field 运动场"
             ]
-          }
+          },
+          "sit": {
+            "en": "It is between the library and the sports field.",
+            "zh": "它在图书馆和运动场中间。",
+            "see": "图里是一张校园地图，左边写着 Library（图书馆），中间写着 Student Center（学生中心），右边写着 Sports Field（运动场）。",
+            "ask": "A 问 Where is the student center?（学生中心在哪里？）所以 B 要回答位置。\n看图可以知道，学生中心的左边是图书馆，右边是运动场，它在这两个地方中间。\nA 用了 is，说的是现在的位置，所以 B 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "It is",
+                "它在",
+                "It（它）代替 A 句里的 the student center（学生中心）。is 后面接地点，表示“在”。"
+              ],
+              [
+                "between",
+                "中间",
+                "between 是“在……中间”，用在两个东西之间。固定搭配是 between A and B（在 A 和 B 中间）。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”，图上写着这个词，可以照着拼。说的是地图上的那一座，前面加 the。"
+              ],
+              [
+                "and",
+                "和",
+                "between 后面的两个地方，用 and（和）连起来。"
+              ],
+              [
+                "the sports field",
+                "运动场",
+                "sports 是“体育运动”，field 是“场地”，合起来是“运动场”。前面也要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It is between the sports field and the library.",
+                "两个地方换一下顺序，意思一样"
+              ],
+              [
+                "The student center is between the library and the sports field.",
+                "不用 It，直接写 The student center（学生中心）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 It is，只写 Between the library and the sports field，这样不是完整的句子；把 sports field 写成 sport field，这里的 sports 要带 s。",
+            "k": "说位置：主语 + is + between A and B",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……中间"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "sports field",
+                "phr.",
+                "运动场"
+              ]
+            ]
+          },
+          "stemZh": "A：学生中心在哪里？\nB：______。"
         },
         {
           "id": "80",
@@ -4641,7 +4879,51 @@ window.JINAN_PAPERS.push({
               "beautiful adj. 美丽的",
               "kind adj. 和蔼的"
             ]
-          }
+          },
+          "sit": {
+            "en": "What is Ms. Gao like?",
+            "zh": "高老师是什么样的人？",
+            "see": "图里有一位女老师站在黑板前，手里拿着文件夹，头上方写着 Ms. Gao（高老师）。",
+            "ask": "B 回答 She is beautiful and kind（她又漂亮又和蔼），说的是一个人的特点，所以 A 问的是“什么样的人”。\nB 说的 She（她）就是图里的 Ms. Gao（高老师），所以 A 要把这个称呼写出来。\nB 用了 is，说的是现在的情况，所以 A 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "What is",
+                "是什么",
+                "what 是“什么”，放在句子最前面。只问高老师一个人，所以用 is。"
+              ],
+              [
+                "Ms. Gao",
+                "高老师",
+                "Ms. 是对女士的称呼，后面接姓。英文里叫老师不说 Teacher Gao，女老师可以叫 Ms. Gao。M 和 G 都要大写。"
+              ],
+              [
+                "like",
+                "样的人",
+                "这里的 like 不是“喜欢”，是“像”。What is … like? 是固定搭配，问人时意思是“……是什么样的人”，like 放在句子最后。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 What does Ms. Gao look like。look like 只问长相，B 还说了 kind（和蔼的），这是性格，所以要用 What is … like 来问。也不要漏掉最后的 like。",
+            "k": "问人怎么样：What is + 人 + like?",
+            "w": [
+              [
+                "What is … like?",
+                "phr.",
+                "……是什么样的（人）？"
+              ],
+              [
+                "kind",
+                "adj.",
+                "和蔼的；善良的"
+              ],
+              [
+                "beautiful",
+                "adj.",
+                "漂亮的"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：她又漂亮又和蔼。"
         }
       ],
       "handout": {

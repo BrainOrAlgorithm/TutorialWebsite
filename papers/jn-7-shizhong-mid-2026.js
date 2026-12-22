@@ -446,7 +446,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "是什么让这种蛋挞受欢迎？",
           "optionsZh": {
-            "A": "它美味的口感。",
+            "A": "它可口的味道。",
             "B": "它的大尺寸。",
             "C": "它漂亮的外观。",
             "D": "它悠久的历史。"
@@ -825,7 +825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If a big family gets together, it will be fun because everyone can share it.",
-          "zh": "如果一大家人聚在一起，大家都可以分着吃，那会很有趣。",
+          "zh": "如果一大家人聚在一起，那会很有趣，因为大家都可以分着吃。",
           "words": [
             {
               "w": "get together",
@@ -1264,7 +1264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Mrs White: Take classes, do some shopping.",
-          "zh": "White 太太：上课、购物。",
+          "zh": "White 太太：听课、购物。",
           "words": [
             {
               "w": "take classes",
@@ -1594,7 +1594,7 @@ window.JINAN_PAPERS.push({
             "A": "李老师。",
             "B": "他的同学们。",
             "C": "其他班长。",
-            "D": "新同学。"
+            "D": "新学生。"
           }
         }
       ],
@@ -1899,7 +1899,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It makes our class feel like a family, and that's why it's my favourite part of our classroom!",
-          "zh": "它让我们班感觉像一个大家庭，这就是它成为我在教室里最喜欢的地方的原因！",
+          "zh": "它让我们班感觉像一家人，这就是为什么它是我们教室里我最喜欢的部分！",
           "words": [
             {
               "w": "feel like",
@@ -2236,7 +2236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|What do kids do in different countries?]]",
-          "zh": "不同国家的孩子们都会做些什么呢？",
+          "zh": "不同国家的孩子们都做些什么呢？",
           "words": [
             {
               "w": "kid",
@@ -2326,7 +2326,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Usually they go to parks or go to places like forests, mountains or rivers to learn more outside of school.",
-          "zh": "他们通常去公园，或者去森林、山川、河流这样的地方，在校外学到更多东西。",
+          "zh": "他们通常去公园，或者去森林、大山、河流这样的地方，在校外学到更多东西。",
           "words": [
             {
               "w": "forest",
@@ -2980,7 +2980,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr Lee: [[54|Of course you can!]]",
-          "zh": "Lee 老师：当然可以！",
+          "zh": "Lee 老师：你当然可以！",
           "words": [
             {
               "w": "of course",
@@ -3080,7 +3080,7 @@ window.JINAN_PAPERS.push({
               "activity 活动"
             ]
           },
-          "stemZh": "第 56 空：这里有许多______活动可供你享受。",
+          "stemZh": "第 56 空：那里有许多______活动可供你享受。",
           "optionsZh": {
             "A": "页（page 的复数）",
             "B": "东西；事情（thing 的复数）",
@@ -3121,7 +3121,7 @@ window.JINAN_PAPERS.push({
               "join 参加；加入"
             ]
           },
-          "stemZh": "第 57 空：来自______学校的学生们都来参加它。",
+          "stemZh": "第 57 空：来自______学校的学生们都来参加这次活动。",
           "optionsZh": {
             "A": "不同的",
             "B": "著名的",
@@ -3163,7 +3163,7 @@ window.JINAN_PAPERS.push({
               "waste paper 废纸"
             ]
           },
-          "stemZh": "第 58 空：他们用旧盒子和废纸给人们讲述______拯救地球的故事。",
+          "stemZh": "第 58 空：他们用旧盒子和废纸向人们讲述______拯救地球的故事。",
           "optionsZh": {
             "A": "为了；给",
             "B": "和；用",
@@ -3206,8 +3206,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 59 空：为了做出这些漂亮的作品，一些学生放学后______很多时间练习。",
           "optionsZh": {
-            "A": "花费（时间）；拿",
-            "B": "花费（时间或金钱，常用 spend time doing）",
+            "A": "（某事）花费（时间）；拿",
+            "B": "（人）花费（时间或金钱）",
             "C": "（某物）花费（金钱）；价值为",
             "D": "使用；用"
           }
@@ -3251,7 +3251,7 @@ window.JINAN_PAPERS.push({
             "A": "只；仅仅",
             "B": "只是；刚刚",
             "C": "也；还",
-            "D": "仍然；还"
+            "D": "仍然；依旧"
           }
         },
         {
@@ -3288,7 +3288,7 @@ window.JINAN_PAPERS.push({
               "fresh 新鲜的"
             ]
           },
-          "stemZh": "第 61 空：附近的一个小集市挤满了人，他们可以______鲜榨橙汁、剪纸，甚至旧玩具。",
+          "stemZh": "第 61 空：附近的一个小集市挤满了人，人们可以______鲜榨橙汁、剪纸，甚至还有旧玩具。",
           "optionsZh": {
             "A": "使用",
             "B": "喝",
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "甚至",
             "B": "真正地；确实",
-            "C": "不（not only 不仅仅）",
+            "C": "不",
             "D": "从不；绝不"
           }
         }
@@ -3547,7 +3547,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There are many [[56|kinds]] of activities you can enjoy.",
-          "zh": "那里有许多种活动可供你参与和享受。",
+          "zh": "那里有许多种活动可供你享受。",
           "words": [
             {
               "w": "many kinds of",
@@ -3749,7 +3749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most importantly, they learn that [[64|helping]] makes the world a warmer place.",
-          "zh": "最重要的是，他们懂得了帮助他人能让世界变得更温暖。",
+          "zh": "最重要的是，他们懂得了帮助他人能让世界变成一个更温暖的地方。",
           "words": [
             {
               "w": "most importantly",
@@ -3850,7 +3850,8 @@ window.JINAN_PAPERS.push({
               "let sb. do sth. 让某人做某事",
               "yard 院子"
             ]
-          }
+          },
+          "stemZh": "让我______ /kaʊnt/ 院子里的兔子。"
         },
         {
           "id": "67",
@@ -3870,7 +3871,8 @@ window.JINAN_PAPERS.push({
               "office 办公室",
               "on the second floor 在二楼"
             ]
-          }
+          },
+          "stemZh": "老师们的办公室在第二______ /flɔː/。"
         },
         {
           "id": "68",
@@ -3889,7 +3891,8 @@ window.JINAN_PAPERS.push({
               "circle 圆圈",
               "in a circle 围成一圈"
             ]
-          }
+          },
+          "stemZh": "在我们的英语课上，我们把课桌摆成一个______ /'sɜːkl/。"
         },
         {
           "id": "69",
@@ -3908,7 +3911,8 @@ window.JINAN_PAPERS.push({
               "play with 和……一起玩",
               "cute 可爱的"
             ]
-          }
+          },
+          "stemZh": "这些小鸭子很可爱。我喜欢和______ (they) 一起玩。"
         },
         {
           "id": "70",
@@ -3928,7 +3932,8 @@ window.JINAN_PAPERS.push({
               "aunt 阿姨；姑姑",
               "middle school 中学"
             ]
-          }
+          },
+          "stemZh": "我阿姨在一所中学______ (teach) 英语。"
         },
         {
           "id": "71",
@@ -3947,7 +3952,8 @@ window.JINAN_PAPERS.push({
               "orange 橙色的",
               "bookcase 书柜"
             ]
-          }
+          },
+          "stemZh": "里面有______橙色的床、一个书柜和一张长书桌。"
         },
         {
           "id": "72",
@@ -3967,7 +3973,8 @@ window.JINAN_PAPERS.push({
               "schoolbag 书包",
               "desk 书桌"
             ]
-          }
+          },
+          "stemZh": "我的书包在书桌______。（结合卧室图方位）"
         },
         {
           "id": "73",
@@ -3986,7 +3993,8 @@ window.JINAN_PAPERS.push({
               "bottle 瓶子",
               "be on the desk 在书桌上"
             ]
-          }
+          },
+          "stemZh": "一个蓝色的瓶子和几本书______ (be) 在书桌上。"
         },
         {
           "id": "74",
@@ -4006,7 +4014,8 @@ window.JINAN_PAPERS.push({
               "after school 放学后",
               "watch TV 看电视"
             ]
-          }
+          },
+          "stemZh": "放学后我不喜欢看电视，______我喜欢读书。"
         },
         {
           "id": "75",
@@ -4026,7 +4035,8 @@ window.JINAN_PAPERS.push({
               "favorite 最喜欢的",
               "of course 当然"
             ]
-          }
+          },
+          "stemZh": "书里我最喜欢的角色是______呢？哈哈，当然是哈利·波特！"
         }
       ],
       "handout": {
@@ -4123,7 +4133,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A blue bottle and some books [[73|are]] on the desk.",
-          "zh": "一个蓝色的水瓶和几本书放在书桌上。",
+          "zh": "一个蓝色的瓶子和几本书放在书桌上。",
           "words": [
             {
               "w": "bottle",
@@ -4248,6 +4258,68 @@ window.JINAN_PAPERS.push({
               "favourite 最喜欢的",
               "sport 运动"
             ]
+          },
+          "stemZh": "A: 你最喜欢的运动是什么？\nB: ______。",
+          "sit": {
+            "en": "My favourite sport is tennis.",
+            "zh": "我最喜欢的运动是网球。",
+            "see": "图里有一只网球拍和一个网球。",
+            "ask": "A 问 What's your favourite sport?（你最喜欢的运动是什么？）所以 B 要回答一项运动，看图可以知道是网球。\nA 用的 What's 是 What is 的缩写，说的是平时的喜好，所以 B 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "My",
+                "我",
+                "A 问的是 your（你的），B 说自己，要换成 my（我的）。"
+              ],
+              [
+                "favourite sport",
+                "最喜欢的运动",
+                "favourite 是“最喜欢的”，sport 是“运动”。这里只说一项运动，sport 后面不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "主语是 My favourite sport（我最喜欢的运动），只有一项，所以用 is。"
+              ],
+              [
+                "tennis",
+                "网球",
+                "tennis 是“网球”。球类运动的名称前面不加 a，也不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It's tennis.",
+                "It（它）代替 my favourite sport（我最喜欢的运动）"
+              ],
+              [
+                "I like tennis best.",
+                "like … best 是“最喜欢……”"
+              ],
+              [
+                "Tennis is my favourite sport.",
+                "把 Tennis（网球）放到前面说"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 A 句里的 your，写成 Your favourite sport，B 说的是自己，要用 My；只写一个词 Tennis，题目要写的是完整的句子。",
+            "k": "说最喜欢什么：My favourite + 名词 + is + 具体的东西",
+            "w": [
+              [
+                "favourite",
+                "adj.",
+                "最喜欢的（美国写法是 favorite）"
+              ],
+              [
+                "sport",
+                "n.",
+                "运动"
+              ],
+              [
+                "tennis",
+                "n.",
+                "网球"
+              ]
+            ]
           }
         },
         {
@@ -4277,6 +4349,68 @@ window.JINAN_PAPERS.push({
               "How many 多少",
               "family 家庭",
               "photo 照片"
+            ]
+          },
+          "stemZh": "A: ______？\nB: 有七个。",
+          "sit": {
+            "en": "How many people are there in your family?",
+            "zh": "你家里有多少人？",
+            "see": "图里是一家人的合影，有大人，也有孩子。",
+            "ask": "B 回答 There are seven（有七个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\n图里是一家人的合影，所以 A 问的是对方家里有多少人。\nB 用了 There are（有），说的是现在的情况，所以 A 用一般现在时，写 are there。",
+            "parts": [
+              [
+                "How many",
+                "多少",
+                "问能一个一个数的人或东西有多少，用 How many，后面的名词用复数（表示不止一个）。"
+              ],
+              [
+                "people",
+                "人",
+                "people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "are there",
+                "有",
+                "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。people 是复数，所以用 are，不用 is。"
+              ],
+              [
+                "in your family",
+                "你家里",
+                "family 是“家”。问对方的家，用 your（你的）。“在……里”用 in。"
+              ]
+            ],
+            "also": [
+              [
+                "How many people are in your family?",
+                "省掉 there，意思一样"
+              ],
+              [
+                "How many people are there in the photo?",
+                "in the photo 是“在照片里”"
+              ],
+              [
+                "How many members are there in your family?",
+                "member 是“成员”，要用复数 members"
+              ]
+            ],
+            "e": "不要写成 How many people is there。people 虽然没有 s，却是复数，动词用 are。也不要写成 How much people，人能一个一个数，要用 many。",
+            "k": "问数量：How many + 复数名词 + are there + 地点?",
+            "w": [
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ],
+              [
+                "people",
+                "n.",
+                "人；人们"
+              ],
+              [
+                "family",
+                "n.",
+                "家；家庭"
+              ]
             ]
           }
         },
@@ -4308,6 +4442,54 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cap 帽子；棒球帽",
               "Jimmy's Jimmy 的（名词所有格）"
+            ]
+          },
+          "stemZh": "A: ______？\nB: 不，它不是 Jimmy 的。它是 Mike 的。",
+          "sit": {
+            "en": "Is this Jimmy's cap?",
+            "zh": "这是吉米的帽子吗？",
+            "see": "图里是一顶棒球帽。",
+            "ask": "B 用 No（不）开头回答，说明 A 问的是“是不是”。B 接着说的是 it is，所以 A 的问句把 Is 放在最前面。\nB 说 it's not Jimmy's（它不是吉米的），it（它）指图里的帽子，所以 A 问的是：这是吉米的帽子吗？\nB 的 it's 是 it is 的缩写，说的是现在的情况，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "帽子只有一顶，所以用 is。问“是不是”，Is 要放在句子最前面。"
+              ],
+              [
+                "this",
+                "这",
+                "this 是“这、这个”，指图里的这顶帽子。"
+              ],
+              [
+                "Jimmy's",
+                "吉米的",
+                "人名后面加 's，表示“……的”。Jimmy 是“吉米”，Jimmy's 就是“吉米的”。"
+              ],
+              [
+                "cap",
+                "帽子",
+                "cap 是前面有帽檐的帽子。前面已经有 Jimmy's（吉米的），就不再加 a 或 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Is this cap Jimmy's?",
+                "先说 this cap（这顶帽子），再问是不是吉米的"
+              ],
+              [
+                "Is it Jimmy's hat?",
+                "it 是“它”，hat 也是“帽子”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 's，写成 Jimmy cap，这样就没有“……的”的意思了；用 Whose（谁的）来问，B 是用 No 回答的，所以 A 问的只能是“是不是”。",
+            "k": "问东西是不是某人的：Is this + 人名's + 名词?",
+            "w": [
+              [
+                "cap",
+                "n.",
+                "（有帽檐的）帽子"
+              ]
             ]
           }
         },
@@ -4341,6 +4523,59 @@ window.JINAN_PAPERS.push({
               "come from 来自",
               "country 国家"
             ]
+          },
+          "stemZh": "A: ______？\nB: 他来自美国。",
+          "sit": {
+            "en": "Where is Sam Smith from?",
+            "zh": "萨姆·史密斯来自哪里？",
+            "see": "图里是一张身份卡（ID Card），上面有一个男孩的头像，写着 Name: Sam Smith（姓名：萨姆·史密斯），Country: the US（国家：美国）。",
+            "ask": "B 回答 He's from the US（他来自美国），说的是从哪里来，所以 A 问的是“来自哪里”，用 Where 开头。\nB 说的 He（他）就是卡片上的 Sam Smith，所以 A 要把这个名字写出来。\nB 的 He's 是 He is 的缩写，所以 A 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "Where",
+                "哪里",
+                "where 是“哪里”，问地点时放在句子最前面。"
+              ],
+              [
+                "is",
+                "",
+                "“来自”是 be from，这里的 be 要变成 is，因为只说 Sam Smith 一个人。问句里 is 放到名字前面。"
+              ],
+              [
+                "Sam Smith",
+                "萨姆·史密斯",
+                "这是卡片上写的名字。人名的每个词，第一个字母都要大写。"
+              ],
+              [
+                "from",
+                "来自",
+                "from 是“从……来”，和前面的 is 合起来是“来自”。变成问句后，from 留在句子最后，不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "Where does Sam Smith come from?",
+                "come from 也是“来自”，这时用 does 来问，come 用原形"
+              ],
+              [
+                "What country is Sam Smith from?",
+                "What country 是“什么国家”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 from，写成 Where is Sam Smith，这就变成问“萨姆·史密斯在哪里”了；把两种说法混在一起，写成 Where does Sam Smith from，用 does 时后面要有动词 come。",
+            "k": "问来自哪里：Where + is + 人 + from?",
+            "w": [
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "country",
+                "n.",
+                "国家"
+              ]
+            ]
           }
         },
         {
@@ -4371,6 +4606,59 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "usually 通常",
               "on Sunday 在星期天"
+            ]
+          },
+          "stemZh": "A: Lily 星期天通常做什么？\nB: ______。",
+          "sit": {
+            "en": "She usually plays the guitar.",
+            "zh": "她通常弹吉他。",
+            "see": "图里有一个女孩坐在窗边，正在弹吉他。",
+            "ask": "A 问 What does Lily usually do on Sunday?（莉莉星期天通常做什么？）所以 B 要说她做的事，看图可以知道是弹吉他。\nA 用了 does 和 usually（通常），说的是经常做的事，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lily（莉莉）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 plays 前面。A 问的时候用了这个词，回答时也带上。"
+              ],
+              [
+                "plays",
+                "弹",
+                "play 后面接乐器，是“弹、演奏”。主语 She 是“她”，只有一个人，所以动词后面要加 s，写成 plays。"
+              ],
+              [
+                "the guitar",
+                "吉他",
+                "guitar 是“吉他”。说弹钢琴、弹吉他、打鼓时，乐器名称前面要加 the，所以写 play the guitar。"
+              ]
+            ],
+            "also": [
+              [
+                "She usually plays the guitar on Sundays.",
+                "补上时间，on Sundays 是“在每个星期天”"
+              ],
+              [
+                "Lily usually plays the guitar.",
+                "不用 She，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 play 加 s，写成 She usually play；看到图里正在弹，就写成 She is playing the guitar，A 问的是“通常做什么”，不是“正在做什么”。",
+            "k": "说某人通常做什么：She / He + usually + 动词加 s 或 es；play the + 乐器",
+            "w": [
+              [
+                "play the guitar",
+                "phr.",
+                "弹吉他"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
             ]
           }
         }
@@ -4530,7 +4818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Her favourite thing is a blue pencil box with a cat on it.",
-          "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只小猫。",
+          "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只猫。",
           "words": [
             {
               "w": "thing",
@@ -4708,7 +4996,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 2 段 · 喜好（2 句）",
-            "content": "喜欢的颜色 → 喜欢的物品（蓝色的小猫铅笔盒）。",
+            "content": "喜欢的颜色 → 喜欢的物品（印着一只猫的蓝色铅笔盒）。",
             "purpose": "颜色和物品前后呼应（blue → a blue pencil box），两句连成一个整体。"
           },
           {
@@ -4878,7 +5166,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "铅笔盒；文具盒",
             "inEssay": "a blue pencil box with a cat on it",
-            "inEssayZh": "一个上面印着小猫的蓝色铅笔盒"
+            "inEssayZh": "一个上面印着一只猫的蓝色铅笔盒"
           },
           {
             "w": "in one's free time",
@@ -4948,7 +5236,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Her favourite thing is a blue pencil box with a cat on it.",
-            "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只小猫。",
+            "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只猫。",
             "pattern": "Her / His favourite thing is + 物品 + with … on it.",
             "note": "用介词短语把物品写具体。迁移：His favourite thing is a red schoolbag with a panda on it."
           },

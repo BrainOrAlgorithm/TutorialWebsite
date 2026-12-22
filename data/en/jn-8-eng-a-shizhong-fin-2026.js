@@ -5,7 +5,7 @@
   m: [
     ["题目|Paul's mother","指的是",9,"My mother","第 2 段是 Paul 写的，所以 My mother（我妈妈）就是 Paul 的妈妈。这一句和下一句都在介绍她。","Paul 的妈妈","我妈妈"],
     ["B|A nurse","在这里工作",9,"works in a hospital","原文没有直接写 nurse（护士），要自己推出来。第一个线索是：她在医院工作。","一名护士","在一家医院工作"],
-    ["10|She","指的是",9,"My mother","下一句开头的 She（她），指的是上一句里的 My mother（我妈妈）。所以下一句说的还是 Paul 的妈妈。","她","我妈妈"],
+    ["10|She","指的是",9,"My mother","这一句开头的 She（她），指的是上一句里的 My mother（我妈妈）。所以照顾那些老人的，就是 Paul 的妈妈。","她","我妈妈"],
     ["B|A nurse","做的事",10,"takes care of the old people","第二个线索是：她照顾那些老人。在医院工作，又照顾人，四个选项里只有护士对得上。","一名护士","照顾那些老人"] ],
   l: "妈妈在医院工作，又照顾老人，这是护士做的事，所以选 B：一名护士。",
   w: {
@@ -49,13 +49,13 @@
   m: [
     ["题目|interested in Chinese culture","意思相近",31,"interested in China","题目说对中国文化感兴趣，这一句说对中国感兴趣。文化是中国的一部分，所以就看这一句是谁说的。","对中国文化感兴趣","对中国感兴趣"],
     ["31|I'd like to","说话的人是",26,"Li Yue","I'd like to 是“我很愿意”。这句话在第 5 段，第 5 段是 Li Yue 写的，所以“我”就是 Li Yue。","我很愿意","Li Yue"],
-    ["31|my country","指的是",28,"China","Li Yue 住在深圳，这一句说深圳是中国的一座大城市。所以她说的 my country（我们国家）就是中国。","我们国家","中国"] ],
+    ["31|my country","指的是",28,"China","Li Yue 住在深圳，这一句说深圳是中国的一座大城市。所以 Li Yue 说的 my country（我们国家）就是中国。","我们国家","中国"] ],
   l: "Li Yue 愿意给对中国感兴趣的人讲中国的事，最适合 Helen，所以选 D。",
   w: {
     A: "Paul 住在澳大利亚，说的是家人和读书（I love reading），没有说到中国。",
     B: "Tom 来自新加坡，说的是家人和运动，没有说到中国。",
     C: "Emma 住在英国，只是这些天在中国游学。她自己还想交一个中国朋友，没有说能给别人讲中国。",
-    D: "原文说，如果你对中国感兴趣，她很愿意给你讲讲我们国家的许多事情，正好适合 Helen。" },
+    D: "Li Yue 说，如果你对中国感兴趣，很愿意给你讲讲我们国家的许多事情。这正好适合 Helen。" },
   k: "推断：给人物找合适的朋友",
   e: "容易错选 C，因为 Emma 现在人在中国，但她是来游学的英国学生，不是愿意介绍中国的人。" },
 "25": {
@@ -95,7 +95,7 @@
     ["C|wrote a wish list","说的是同一件事",10,"wrote down our wish list for the next holiday","wish list 是“愿望清单”。这一句说，他们在信的里面写下了愿望清单，和 C 选项的后半句一样。","写了一份愿望清单","写下了下一个假期的愿望清单"] ],
   l: "他们在正面画了画，在里面写了愿望清单，所以选 C。",
   w: {
-    A: "做饼干（making cookies）只是画里的样子和愿望清单里的事，他们没有把真的饼干放进信里。",
+    A: "做饼干（making cookies）只是画里的样子和愿望清单里的事。原文没有说把真的饼干放进信里。",
     B: "他们写的是 our wish list for the next holiday（下一个假期的愿望清单），不是关于假期的故事。",
     C: "和原文的 drew a picture（画了一幅画）、wrote down our wish list（写下愿望清单）都对得上。",
     D: "原文说 took out lots of markers（拿出了很多记号笔），没有说把笔放进信里。" },
@@ -119,8 +119,8 @@
   ask: "问的是：写给 Peter 的那封信，有什么和别的信不一样的地方。到第 3 段去找，看信做成了什么样，要怎样才能读。",
   m: [
     ["题目|the letter to Peter","就是这封信",11,"wrote a letter to our cousin Peter","第 3 段第一句说，他们给表兄弟 Peter 写了一封信。题目问的就是这封信。","写给 Peter 的那封信","给表兄弟 Peter 写了一封信"],
-    ["13|pieces","指的是",11,"large pieces","便条里说的拼图 pieces（碎片），就是这封信剪成的那几大块。信变成了拼图。","碎片","几大块"],
-    ["C|finished a puzzle","说的是同一件事",13,"together","便条说，he（他，指 Peter）要把碎片拼到一起。全部拼到一起，就是拼完了拼图。","拼完拼图","拼到一起"],
+    ["C|puzzle","是这样来的",11,"cut it up into large pieces","第 3 段第一句说，他们把信剪成了几大块，it（它）指的就是这封信。这几大块就是便条里说的拼图碎片。","拼图","把它剪成了几大块"],
+    ["C|finished","说的是同一件事",13,"put the puzzle (拼图) pieces together","便条说，he（他，指 Peter）得把拼图碎片拼到一起。全部拼到一起，就是拼完了拼图。","拼完","把这些拼图碎片拼到一起"],
     ["C|read it","就是这件事",13,"read the letter","C 选项的 it（它）指的是这封信。要先拼好，才能读信，这就是它特别的地方。","读这封信","读这封信"] ],
   l: "信剪成了拼图，Peter 要先拼好才能读，所以选 C。",
   w: {
@@ -178,7 +178,7 @@
   ask: "问的是：如果有人进行轻断食，可能会发生什么。到第 3 段（医学奖）去找，看科学家发现了什么。",
   m: [
     ["题目|intermittent fasting","就是这种做法",15,"this kind of fasting","第 3 段前面介绍了轻断食是什么。这一句的 this kind of fasting（这种断食），指的就是轻断食。","轻断食","这种断食"],
-    ["16|In other words","把这句换个说法",15,"hair roots","上一句说，毛根里的一些特殊细胞会死亡，不太好懂。这一句用 In other words（换句话说）讲明白了结果。","换句话说","毛根"],
+    ["16|In other words","把这句换个说法",15,"special cells (细胞) in hair roots die","上一句说，毛根里的一些特殊细胞会死亡。这一句用 In other words（换句话说）换了一个好懂的说法：会脱发。","换句话说","毛根中的一些特殊细胞死亡"],
     ["16|it","指的是",15,"this kind of fasting","这一句的 it（它），指的是上一句里的 this kind of fasting（这种断食）。","它","这种断食"],
     ["C|hair loss","就是这个词",16,"hair loss","这一句说它会导致脱发。C 选项用的是同一个词。","脱发","脱发"] ],
   l: "这种断食会让毛根里的一些细胞死亡，导致脱发，所以选 C。",
@@ -223,22 +223,22 @@
   m: [
     ["题目|Värmdö island","说的就是它",5,"This island","This island（这座岛）就是 Värmdö 岛。这一句说，要快速到达那里并不容易。可以推出，往那里送餐也不容易。","Värmdö 岛","这座岛"],
     ["C|Many homes","说的是很多人",9,"87,000 people","公司负责人说，有 87,000 人（8.7 万人）享受不到送货上门。人这么多，也就是有许多家庭。","许多家庭","8.7 万人"],
-    ["C|can't get","意思相同",9,"cannot get","can't 就是 cannot 的缩写。两边说的都是得不到送上门的服务。","享受不到","享受不到"],
+    ["C|can't get","意思相同",9,"cannot get","can't 就是 cannot 的缩写。两边说的都是享受不到送上门的服务。","享受不到","享受不到"],
     ["10|They","指的是",9,"87,000 people","这一句的 They（他们），指的是上一句里的 8.7 万人。他们想点外卖，却没得选。","他们","8.7 万人"] ],
   l: "很多人想点外卖却享受不到送货上门，无人机正好能解决这个问题，所以选 C。",
   w: {
     A: "原文没有说附近没有快餐店，只说汉堡是从 a fast-food restaurant（一家快餐店）送来的。",
     B: "原文没有说他们喜欢在网上订餐，只说他们想点外卖，却 have no choice（没得选）。",
     C: "和原文的 cannot get（享受不到）、have no choice（没得选）都对得上。",
-    D: "两处都不对。原文说这座岛 near Stockholm（离斯德哥尔摩不远），还说那里住着数万人（tens of thousands of people）。" },
+    D: "“人很少”不对，原文说那里住着数万人（tens of thousands of people）。“离城市很远”也不对，原文说这座岛 near Stockholm（离斯德哥尔摩不远）。" },
   k: "细节理解：找测试的原因",
   e: "容易错选 D，因为第 3 段有 far from the city centre（远离市中心），但“人很少”和原文的数万人相反。" },
 "37": {
   ask: "问的是：无人机送餐起初有什么问题。注意 at first（起初），到第 5 段找同样的词。",
   m: [
     ["题目|at first","就是这个词",17,"At first","第 5 段这一句开头就是 At first（起初）。题目问的问题就写在它后面。","起初","起初"],
-    ["B|The food arrived cold or wet","就是这句话",17,"the food arrived cold or wet","B 选项和原文这几个词一样，说的都是食物送到时又凉或者又湿。","食物送到时是凉的或湿的","食物送到时是凉的或者湿的"],
-    ["17|At first","前后对比",18,"But now","下一句用 But now（但现在）一转，说食物送到时依然是温热的。可见起初的问题就是食物会凉。","起初","但现在"] ],
+    ["B|The food arrived cold or wet","就是这句话",17,"the food arrived cold or wet","B 选项和原文这几个词一样，说的都是食物送到时凉了或者湿了。","食物送到时是凉的或湿的","食物送到时是凉的或者湿的"],
+    ["17|At first","前后对比",18,"But now","下一句用 But now（但现在）一转，说现在食物送到时依然是温热的。可见起初食物送到时不是这样，这就是起初的问题。","起初","但现在"] ],
   l: "起初食物送到时是凉的或者湿的，所以选 B。",
   w: {
     A: "原文没有说飞得太高，只说能飞 10 分钟，行程约 10 千米。",
@@ -267,7 +267,7 @@
   m: [
     ["题目|plan","就是这个词",19,"plans","第 6 段第一句说 Aviant plans to …（Aviant 计划……）。题目问的计划就在这一句里。","计划","计划"],
     ["题目|next","就是这个词",19,"next","这里的 next 是“下一步”，说的是时间先后。它不和后面的 to 连在一起，不是“紧挨着”。","下一步","下一步"],
-    ["D|Bring the service","说的是同一件事",19,"expand the service","expand 是“扩展”。把服务扩展到一个地方，就是把服务带到那里。","把这项服务带到","把这项服务扩展到"],
+    ["D|Bring the service to","说的是同一件事",19,"expand the service","expand 是“扩展”。把服务扩展到一个地方，就是把服务带到那里。","把这项服务带到","把这项服务扩展"],
     ["D|a place in Norway","意思相同",19,"an area in Norway","place 是“地方”，area 是“地区”，说的都是挪威的一个地方。","挪威的一个地方","挪威的一个地区"] ],
   l: "Aviant 计划下一步把服务扩展到挪威的一个地区，所以选 D。",
   w: {
@@ -301,7 +301,7 @@
     ["G|tips","还有这一条",15,"Place it where you can see it","后面一共有四个小标题，每个都是一条建议。这是最后一条：把清单放在你能看到的地方。","建议","把它放在你能看到的地方"] ],
   l: "后面是四条做清单的建议，前面要先说“下面是一些建议”，所以填 G。",
   w: {
-    A: "“每个人都需要一份待办清单”只说清单有用，没有引出后面的做法，是多出来的选项。",
+    A: "“每个人都需要一份待办清单”只说人人都需要清单，没有引出后面的做法，是多出来的选项。",
     B: "“把所有事情都写下来就行”只是第一条建议里的做法，填在第 42 空。",
     C: "“把你的任务分成不同的类别”是第二条建议，填在第 43 空。",
     D: "“确保你能很容易地看到它”是最后一条建议里的话，填在第 45 空。",
@@ -333,7 +333,7 @@
   z: "把你的任务分成不同的类别",
   m: [
     ["C|different types","就像这两类",9,"a to-do list for school and a to-do list for home","第 3 段举例说，学校的事列一份清单，家里的事列一份清单。学校和家里，就是两个不同的类别。","不同的类别","一份学校的待办清单和一份家里的待办清单"],
-    ["C|Sort","意思相近",10,"separate","Sort 是“分类”，separate 是“分开的”。清单分开写，就是把任务分了类。","分成","分开的"],
+    ["C|Sort","意思相近",10,"separate","Sort … into … 是“把……分成……”，separate 是“分开的”。清单分开写，就是把任务分成了几类。","分成","分开的"],
     ["____","写法一样",11,"Make your list look nice","别的小标题都用动词开头，告诉大家去做一件事。所以这个小标题也要用动词开头。C 的开头 Sort 就是动词。","","让你的清单看起来美观"] ],
   l: "第 3 段讲的是把学校和家里的任务分开列，所以小标题填 C：把你的任务分成不同的类别。",
   w: {
@@ -365,13 +365,13 @@
   k: "七选五：举例说明小标题",
   e: "容易错选 D，因为它也说到“看”，但 D 说的是看得见，这一段说的是好看。" },
 "45": {
-  ask: "这一空在最后一个小标题下面。小标题说把清单放在能看到的地方，上一句说放进抽屉没有意义，下一句说看到清单的好处。",
+  ask: "这一空在最后一个小标题下面。小标题说把清单放在能看到的地方。上一句说，把清单放进抽屉再忘了它，做清单就没有意义。下一句说看到清单的好处。",
   z: "一定要确保你能很容易地看到它",
   m: [
     ["D|see","就是这个词",15,"see","小标题说，把它放在你能看到的地方。D 选项说的也是要能看到，用的是同一个词 see（看到）。","看到","看到"],
     ["D|it","指的是",16,"a list","D 选项里的 it（它），指的是上一句里的 a list（清单）。","它","清单#2"],
-    ["____","意思相反",16,"put it in a drawer","上一句说，把清单放进抽屉，做清单就没有意义了。放进抽屉就看不到，本句反过来说一定要看得到。","","把清单放进抽屉"],
-    ["D|see","下一句接着说",18,"seeing","下一句说，亲眼看到清单会带来动力。seeing 就是 see 加 ing，说的还是“看到”。","看到","看到"] ],
+    ["____","意思相反",16,"put it in a drawer","上一句说，把清单放进抽屉，然后忘了它，做清单就没有意义了。放进抽屉就看不到，本句反过来说一定要看得到。","","把清单放进抽屉"],
+    ["D|see","下一句接着说",18,"seeing","下一句说，亲眼看到清单能带来动力。seeing 就是 see 加 ing，说的还是“看到”。","看到","看到"] ],
   l: "清单不能放进抽屉，要放在看得到的地方，所以填 D：一定要确保你能很容易地看到它。",
   w: {
     A: "“每个人都需要一份待办清单”和清单放在哪里没有关系，是多出来的选项。",
@@ -389,7 +389,7 @@
   m: [
     ["____","下一句的回答",2,"Yes, I did","Ken 回答 Yes, I did。回答里用 did，问句就要用 Did 开头。四个选项里只有 A 用 Did 开头。","","是的，我听说了"],
     ["A|it","指的是",1,"an activity to clean up the park","A 选项里的 it，指的是 Amy 刚说的打扫公园的活动。","这件事","一场打扫公园的活动"],
-    ["____","说的也是听说",3,"Me too","Ken 反过来问 Amy 呢，Amy 说 Me too（我也是）。意思是她也听说了，和“你听说了吗”连得上。","","我也听说了"] ],
+    ["____","说的也是听说",3,"Me too","Ken 反过来问 Amy：“你呢？”Amy 说 Me too（我也听说了）。这和“你听说这件事了吗”连得上。","","我也听说了"] ],
   l: "回答是 Yes, I did，问句就要用 Did 开头，所以选 A，问对方有没有听说这件事。",
   w: {
     A: "用 Did 问，用 did 回答，前后正好对上。",
@@ -451,10 +451,10 @@
     ["____","说明原因",12,"she wants to come","Ken 刚说妹妹想来。这一空接着说她为什么想来，不能说她来不了。","","她想来"],
     ["B|She","指的是",11,"your younger sister","B 选项里的 She（她），指的是 Amy 刚问到的 your younger sister（你妹妹）。","她","你妹妹"],
     ["B|nature","和这件事有关",1,"clean up the park","这次活动是打扫公园，Amy 还打算在那里种树。喜欢大自然的人，会愿意参加这样的活动。","大自然","打扫公园"],
-    ["____","心情要一致",13,"Great","Amy 听了以后说 Great（太好了）。所以 Ken 说的一定是好消息。","","太好了"] ],
+    ["____","心情要一致",13,"Great","Amy 听了以后说 Great（太好了）。所以 Ken 说的应该是好消息，不会是妹妹来不了。","","太好了"] ],
   l: "妹妹喜欢大自然，所以想来公园，选 B：她非常喜欢大自然。",
   w: {
-    A: "too young to join us 是“太小了，不能参加”，和“她想来”前后矛盾。",
+    A: "too young to join us 是“太小了，不能和我们一起去”，和“她想来”前后矛盾。",
     B: "喜欢大自然，正好说明她为什么想来。",
     C: "“她这个周末很忙”说明她来不了，和“她想来”前后矛盾。",
     D: "打扫公园可能会弄脏自己。不喜欢弄脏自己，就和“她想来”前后矛盾。" },
@@ -463,14 +463,14 @@
 "51": {
   z: "所以",
   m: [
-    ["close to the city hospital","引出结果",2,"many nurses and doctors came in","前半句：奶茶店离市医院很近。后半句：很多护士和医生会进店。因为离得近，他们才常来。前面是原因，后面是结果。","离市医院很近","很多护士和医生会进店"] ],
+    ["close to the city hospital","引出结果",2,"many nurses and doctors came in","前半句说，奶茶店离市医院很近。后半句说，很多护士和医生会进店。因为离得近，他们才会进店。前面是原因，后面是结果。","离市医院很近","很多护士和医生会进店"] ],
   l: "前面是原因，后面是结果，中间用“所以”连接，选 so。",
   r: "so 是连词，连接前后两个完整的句子。前面是原因，后面是结果。注意：so 和 because 不能在一句话里同时用。",
   w: {
-    A: ["conj.","前后意思相反时用；不和 although 连用","The shop was small, but it was always full of people.","这家店很小，{但}总是挤满了人。","“但是”要求前后意思相反。离医院近，护士和医生常来，意思并不相反。"],
+    A: ["conj.","前后意思相反时用；不和 although 连用","The shop was small, but it was always full of people.","这家店很小，{但}总是挤满了人。","“但是”要求前后意思相反。离医院近，很多护士和医生会进店，意思并不相反。"],
     B: ["conj.","原因 + so + 结果","It was raining hard, so we stayed in the tea shop.","雨下得很大，{所以}我们待在奶茶店里。","前面是原因，后面是结果，用“所以”正合适。"],
     C: ["conj.","because + 原因；because of + 名词","I like this shop because the milk tea here is great.","我喜欢这家店，{因为}这里的奶茶很棒。","“因为”后面要接原因，可这里后面是结果，填进去因果就反了。"],
-    D: ["conj.","A or B 两样里选一样；“祈使句 + or…”表示“否则”","Would you like hot tea or cold juice this afternoon?","今天下午你想喝热茶{还是}冷果汁？","“或者”是两样里选一样，这里不是在选择。"] },
+    D: ["conj.","A or B 两样里选一样；“祈使句 + or…”表示“否则”","You can sit by the window or at the corner table.","你可以坐在窗边{或者}角落的桌子旁。","“或者”是两样里选一样，这里不是在选择。换成“否则”，意思也说不通。"] },
   k: "连词辨析：前面是原因，后面是结果",
   e: "容易错选 C。because 也能连接原因和结果，但它后面要接原因，这里空格后面是结果。" },
 "52": {
@@ -496,10 +496,10 @@
   w: {
     A: ["n.","a block of ice 一块冰；作“街区”时指两条街之间的一段","The hospital is only one block away from the shop.","医院离那家店只有一个{街区}。","a block of 说的是“一大块”东西，希望不是能切成块的东西。"],
     B: ["n.","a sense of … 一种……的感觉","Helping others gives me a sense of warmth and joy.","帮助别人让我有一种温暖又快乐的{感觉}。","a sense of hope 就是“一种希望感”，搭配正确。"],
-    C: ["n.","have a chance to do sth. 有机会做某事","I had a chance to thank the doctor in person.","我有{机会}当面感谢那位医生。","“一个希望的机会”说不通。chance 后面常接要去做的事，不接 hope。"],
+    C: ["n.","have a chance to do sth. 有机会做某事","I had a chance to thank the doctor in person.","我有{机会}当面感谢那位医生。","“一个希望的机会”说不通。chance 后面常接要去做的事，“希望”不是要去做的事。"],
     D: ["n.","What's the date today? 今天几月几日？","Please write the date at the top of the card.","请把{日期}写在卡片的最上面。","“一个希望的日期”说不通，日期和善意的话没有关系。"] },
   k: "名词搭配：a sense of …",
-  e: "容易错选 C，因为“机会”和“希望”都是好词，但英语里不说 a chance of hope。" },
+  e: "容易错选 C，因为“机会”和“希望”都是好词，但“一个希望的机会”说不通，a sense of hope 才是固定说法。" },
 "54": {
   z: "时",
   m: [
@@ -564,7 +564,7 @@
   r: "slowly 是副词，由形容词 slow 加 ly 变来，修饰动词 changed，说明是怎样变的。",
   w: {
     A: ["adv.","walk slowly 慢慢地走","The old woman walked slowly to the counter.","那位老奶奶{慢慢地}走到柜台前。","先惊讶，再微笑，分两步变化，就是慢慢地变。"],
-    B: ["adv.","will surely do sth. 一定会做某事","You will surely feel better after a good rest.","好好休息一下，你{一定}会感觉好些。","“确实变了”没有说出怎样变，和后面的“先……然后……”对不上。"],
+    B: ["adv.","也常译作“一定”：will surely do sth. 一定会做某事","You will surely feel better after a good rest.","好好休息一下，你{一定}会感觉好些。","“确实变了”没有说出怎样变，和后面的“先……然后……”对不上。"],
     C: ["adv.","win easily 轻松获胜","She answered all the questions easily and left early.","她{轻松地}回答了所有问题，早早离开了。","轻松说的是做事不费力，这里说的是表情一步一步地变。"],
     D: ["adv.","listen carefully 仔细听","Please read the note carefully before you answer it.","回复之前，请{仔细地}读一读便条。","仔细是认真去做一件事，表情变化不是认真做出来的。"] },
   k: "副词辨析：看 first 和 then",
@@ -587,14 +587,14 @@
 "60": {
   z: "害怕",
   m: [
-    ["____","心情从这里来",15,"speak","上一句里，Kate 突然说要和做饮品的女孩说几句话。她没有说要讲什么，可以推出 Lily 心里会不安。","","说几句话"],
+    ["____","心情从这里来",15,"speak","上一句里，Kate 说想和做饮品的女孩说几句话。Kate 没有说要讲什么，可以推出 Lily 心里会不安。","","说几句话"],
     ["____","前面的词在提示",16,"a little","a little 是“有点儿”。这里说的是 Lily 走上前时的心情，后面要接形容词。“有点儿害怕”正合适。","","有点儿"] ],
-  l: "客人突然要找自己说话，Lily 有点儿害怕，所以选 afraid（害怕的）。",
+  l: "客人要找自己说话，又没有说是什么事，Lily 有点儿害怕，所以选 afraid（害怕的）。",
   r: "afraid 是形容词，和 a little 一起说明 Lily 走上前时是什么心情。",
   w: {
     A: ["adj.","be serious about … 对……很认真","The doctor looked serious when he read the report.","医生看报告时表情很{严肃}。","Lily 是被客人叫过去的，没有什么事要她严肃。"],
-    B: ["adj.","keep warm 保暖；a warm smile 温暖的微笑","It was cold outside, but the shop was warm.","外面很冷，但店里很{暖和}。","“有点儿温暖”说不出 Lily 被客人叫过去时的心情。"],
-    C: ["adj.","be afraid of … 害怕……","The little girl was afraid to speak in class.","那个小女孩{害怕}在课堂上发言。","客人突然要找自己说话，有点儿害怕，合情合理。"],
+    B: ["adj.","keep warm 保暖；a warm smile 温暖的微笑","It was cold outside, but the shop was warm.","外面很冷，但店里很{温暖}。","“有点儿温暖”说不出 Lily 被客人叫过去时的心情。"],
+    C: ["adj.","be afraid of … 害怕……；be afraid to do sth. 害怕做某事","The little girl was afraid to speak in class.","那个小女孩{害怕}在课堂上发言。","客人要找自己说话，又没有说是什么事，有点儿害怕，合情合理。"],
     D: ["n.","a sense of humour 幽默感","Everyone likes his humour and his kind heart.","大家都喜欢他的{幽默}和善良的心。","humour 是名词“幽默”，这里要用形容词来说明心情。"] },
   k: "形容词辨析：说明当时的心情",
   e: "容易错选 B，因为整个故事很温暖，但这里说的是 Lily 刚被叫过去时的心情。" },
@@ -654,19 +654,19 @@
     B: ["adv.","本身就是否定，不再加 not","She never forgets to say thank you to others.","她{从不}忘记向别人说谢谢。","“从不回来”，就没有理由让人相信善意了，前后矛盾。"],
     C: ["adv.","sometimes 有时；some time 一段时间","The nurse sometimes buys a cup of tea here.","那位护士{有时}在这里买一杯茶。","“有时回来”很不肯定，和 Trust（相信）配不上。"],
     D: ["adv.","always do sth. 总是做某事","My grandmother always has a warm smile on her face.","奶奶脸上{总是}带着温暖的笑容。","“总会回来”最肯定，正好让人相信善意。"] },
-  k: "频率副词辨析：和 Trust 语气一致",
+  k: "副词辨析：和 Trust（相信）语气一致",
   e: "容易错选 A，因为“经常回来”也通顺，但前面让人去相信，后面要用最肯定的 always。" },
 "65": {
   z: "心里",
   m: [
     ["____","前后相对",25,"her hand","from … to … 是“从……到……”。便条从 Lily 的手里出发，要到达 Kate 身上的另一个地方。","","她手中"],
-    ["a stranger","指的是",3,"Kate","a stranger（一个陌生人）指的是 Kate。Lily 以前不认识她。","一个陌生人","Kate"],
+    ["a stranger","指的是",3,"Kate","a stranger（一个陌生人）指的是 Kate。陌生人就是以前不认识的人。","一个陌生人","Kate"],
     ["____","打动了她",20,"felt like a warm hand","第 3 段里，Kate 说这段留言就像一只温暖的手。可见留言温暖了她的心，所以便条是到了她“心里”。","","就像一只温暖的手"] ],
   l: "便条上的话温暖了 Kate 的心，所以是从手里传到心里，选 heart（心）。",
   r: "heart 是可数名词，放在 a stranger's（一个陌生人的）后面。说的是一个人的心，所以用单数。",
   w: {
     A: ["n.","open one's mouth 张开嘴","Open your mouth and let the doctor have a look.","张开{嘴}，让医生看一看。","便条是用来看的，不会传到嘴里。"],
-    B: ["n.","touch one's heart 打动某人的心","Her kind words touched my heart that cold evening.","那个寒冷的晚上，她善意的话触动了我的{心}。","留言温暖了 Kate 的心，和第 3 段她说的话一致。"],
+    B: ["n.","touch one's heart 打动某人的心","Her kind words touched my heart that cold evening.","那个寒冷的晚上，她善意的话打动了我的{心}。","留言温暖了 Kate 的心，和第 3 段她说的话一致。"],
     C: ["n.","use one's ears 用耳朵听","My ears were cold after the walk in the snow.","在雪地里走过以后，我的{耳朵}很冷。","便条是写出来的字，不是说出来的话，不用耳朵听。"],
     D: ["n.","close one's eyes 闭上眼睛","Close your eyes and listen to the soft music.","闭上{眼睛}，听听这轻柔的音乐。","Kate 是用眼睛看到便条的，但“传到眼睛里”没有说出她的感动。"] },
   k: "名词辨析：便条打动了人的心",
@@ -676,7 +676,7 @@
   z: "展现了",
   m: [
     ["The movie","指的是",1,"Zootopia","The movie（这部电影），指的是上一句里的 Zootopia，也就是《疯狂动物城》的第一部。","这部电影","《疯狂动物城》"],
-    ["____","说明时间",1,"In 2016","上一句说，这部电影是 2016 年的。2016 年已经过去了，所以说的是过去的事。","","2016 年"],
+    ["____","说明时间",1,"In 2016","上一句说，这部电影在 2016 年大获成功。2016 年已经过去了，所以说的是过去的事。","","2016 年"],
     ["____","时态一样",2,"had","后面用 and（和）连着另一个动词 had。had 是 have 的过去式，所以 show 也要用过去式。","","传递了"] ],
   l: "说的是过去的电影，后面的动词 had 也是过去式，所以填 showed（展现了）。",
   r: "showed 是谓语动词，主语是 The movie。讲过去的事，用一般过去时；show 直接加 ed，变成 showed。",
@@ -709,7 +709,7 @@
   m: [
     ["____","已经有谓语动词",6,"makes","这句话的主语是他们的上司，谓语动词是 makes（让）。一句话里已经有了谓语动词，fix 就不能再直接放进去。","","让"],
     ["____","参加它的目的",6,"join a special program","上司让他们参加一个特别的项目。参加是为了做什么呢？是为了解决团队合作中的问题。说“为了做什么”，用 to 加动词原形。","","参加一个特别的项目"],
-    ["____","要解决的问题",5,"their friendship isn't strong enough","上一句说，他们的友谊还不够牢固。这就是要解决的问题。","","他们的友谊还不够牢固"] ],
+    ["____","为什么要参加",5,"their friendship isn't strong enough","上一句说，他们的友谊还不够牢固。可以推出，他们合作时有问题，所以要参加项目来解决。","","他们的友谊还不够牢固"] ],
   l: "参加项目是为了解决问题，表示目的用 to 加动词原形，所以填 to fix（来解决）。",
   r: "to fix 说明参加这个项目的目的。to 后面的动词用原形，所以 fix 不加 es，也不加 ed 或 ing。",
   k: "to + 动词原形：表示目的",
@@ -841,13 +841,13 @@ zw: {
   "sec-3|10|Good for you!": "你真棒",
   "sec-3|11|bring": "带",
   "sec-3|13|gate": "门口",
-  "sec-4|2|close to": "离市医院很近",
+  "sec-4|2|close to": "很近",
   "sec-4|2|quick": "匆匆",
   "sec-4|4|order": "点了",
   "sec-4|8|stick": "贴在",
   "sec-4|8|keep ... safe": "守护我们城市的安全",
   "sec-4|11|sip": "口",
-  "sec-4|14|take a photo of": "给杯子拍了张照片",
+  "sec-4|14|take a photo of": "拍了张照片",
   "sec-4|15|speak to": "说几句话",
   "sec-4|17|place": "放在",
   "sec-4|18|shift": "班",

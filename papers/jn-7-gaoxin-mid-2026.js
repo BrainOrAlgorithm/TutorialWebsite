@@ -71,7 +71,7 @@ window.JINAN_PAPERS.push({
               "pm 下午"
             ]
           },
-          "stemZh": "人们可以享受这美好的一天多长时间？",
+          "stemZh": "这美好的一天，人们可以享受多长时间？",
           "optionsZh": {
             "A": "两个小时。",
             "B": "三个小时。",
@@ -149,7 +149,7 @@ window.JINAN_PAPERS.push({
               "enjoy v. 享受"
             ]
           },
-          "stemZh": "Linda 一家想享受所有的活动和餐饮。他们应该花多少钱？"
+          "stemZh": "Linda 一家想享受所有的活动和食物。他们应该花多少钱？"
         },
         {
           "id": "24",
@@ -295,7 +295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Place: Lake Street, Sydney",
-          "zh": "地点：悉尼湖滨街",
+          "zh": "地点：悉尼湖街",
           "words": [
             {
               "w": "place",
@@ -313,7 +313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Jumping castle (弹跳城堡) -- $2",
-          "zh": "弹跳城堡——2 美元",
+          "zh": "弹跳城堡——2 澳元",
           "words": [
             {
               "w": "jump",
@@ -330,7 +330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Face painting (面部彩绘) -- $2",
-          "zh": "面部彩绘——2 美元",
+          "zh": "面部彩绘——2 澳元",
           "words": [
             {
               "w": "face",
@@ -347,7 +347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Small animal farm -- $4",
-          "zh": "小动物农场——4 美元",
+          "zh": "小动物农场——4 澳元",
           "words": [
             {
               "w": "farm",
@@ -359,7 +359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Music from a band -- $1",
-          "zh": "乐队演奏的音乐——1 美元",
+          "zh": "乐队演奏的音乐——1 澳元",
           "words": [
             {
               "w": "band",
@@ -371,13 +371,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fun games -- $2",
-          "zh": "趣味游戏——2 美元",
+          "zh": "趣味游戏——2 澳元",
           "words": []
         },
         {
           "para": 4,
           "en": "Price: $8 for a family to enjoy all the activities; $16 for food for one family",
-          "zh": "价格：每个家庭 8 美元即可畅玩所有活动；每个家庭的餐饮费为 16 美元",
+          "zh": "价格：每个家庭 8 澳元即可畅玩所有活动；每个家庭的食物费用为 16 澳元",
           "words": [
             {
               "w": "price",
@@ -875,7 +875,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"The birds like to fly into my window because they can't see it.\"",
-          "zh": "“鸟儿总往我的窗户上撞，是因为它们看不见窗户。”",
+          "zh": "“鸟儿喜欢往我的窗户上撞，是因为它们看不见窗户。”",
           "words": [
             {
               "w": "because",
@@ -1103,7 +1103,7 @@ window.JINAN_PAPERS.push({
             "A": "感觉更快乐。",
             "B": "跑得快得多。",
             "C": "说话更大声。",
-            "D": "学会开好车。"
+            "D": "学会把车开好。"
           }
         },
         {
@@ -1237,7 +1237,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You do it when you have time, but you don't get money from doing it.",
-          "zh": "你在有空的时候做它，但你并不能从中赚到钱。",
+          "zh": "你在有空的时候做它，但你不会从中赚到钱。",
           "words": [
             {
               "w": "get money from",
@@ -1425,7 +1425,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "⑥ Driving bumper cars (开碰碰车) can be healthy.",
-          "zh": "⑥ 开碰碰车也有益健康。",
+          "zh": "⑥ 开碰碰车可以对健康有好处。",
           "words": [
             {
               "w": "drive",
@@ -2035,7 +2035,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "less",
               "pos": "adv.",
-              "zh": "更少；较少地"
+              "zh": "不那么；较少地"
             }
           ]
         },
@@ -2674,7 +2674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Be sure to keep your clothes dry and you can keep yourself warm.",
-          "zh": "一定要保持衣服干燥，这样你才能让自己保暖。",
+          "zh": "一定要保持衣服干燥，这样你就能让自己保暖。",
           "words": [
             {
               "w": "be sure to do sth.",
@@ -3592,7 +3592,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A · Visiting Grandparents' Farm",
-          "zh": "A篇 · 去祖父母的农场",
+          "zh": "A篇 · 参观祖父母的农场",
           "words": [
             {
               "w": "visit",
@@ -3862,7 +3862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They have a happy time together.",
-          "zh": "他们一起度过了一段快乐的时光。",
+          "zh": "他们在一起过得很快乐。",
           "words": [
             {
               "w": "have a happy time",
@@ -3923,7 +3923,7 @@ window.JINAN_PAPERS.push({
               "he pron. 他"
             ]
           },
-          "stemZh": "第 58 空：Chris Michaels 是一位 68 岁的老人。______什么也看不见。",
+          "stemZh": "第 58 空：Chris Michaels 是一位 68 岁的男士。______什么也看不见。",
           "optionsZh": {
             "A": "他",
             "B": "她",
@@ -4217,7 +4217,7 @@ window.JINAN_PAPERS.push({
               "not only … but also … 不仅……而且……"
             ]
           },
-          "stemZh": "第 65 空：它是一只______狗。我需要它。",
+          "stemZh": "第 65 空：它是一只______狗。而且我需要它。",
           "optionsZh": {
             "A": "大的",
             "B": "聪明的",
@@ -4257,7 +4257,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Chris Michaels is a 68-year-old man.",
-          "zh": "Chris Michaels 是一位 68 岁的老人。",
+          "zh": "Chris Michaels 是一位 68 岁的男士。",
           "words": [
             {
               "w": "68-year-old",
@@ -4423,7 +4423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And I need it.",
-          "zh": "我需要它。",
+          "zh": "而且我需要它。",
           "words": [
             {
               "w": "need",
@@ -4492,7 +4492,8 @@ window.JINAN_PAPERS.push({
               "live v. 居住",
               "countryside n. 乡村"
             ]
-          }
+          },
+          "stemZh": "第 66 空：她……______ (live) 在乡下。"
         },
         {
           "id": "67",
@@ -4511,7 +4512,8 @@ window.JINAN_PAPERS.push({
               "grandparent n. 祖父（母）",
               "her pron. 她的"
             ]
-          }
+          },
+          "stemZh": "第 67 空：……和______ (she) 祖父母一起……在乡下。"
         },
         {
           "id": "68",
@@ -4530,7 +4532,8 @@ window.JINAN_PAPERS.push({
               "husband n. 丈夫",
               "be in Beijing 在北京"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我的朋友和她丈夫______ (be) 在北京。"
         },
         {
           "id": "69",
@@ -4549,7 +4552,8 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "stay with 和……待在一起"
             ]
-          }
+          },
+          "stemZh": "第 69 空：Lucy 爱她的奶奶，大部分时间都和奶奶______ (stay) 在一起。"
         },
         {
           "id": "70",
@@ -4568,7 +4572,8 @@ window.JINAN_PAPERS.push({
               "want to do sth. 想要做某事",
               "thank v. 感谢"
             ]
-          }
+          },
+          "stemZh": "第 70 空：而且她很想______ (do) 点什么来感谢奶奶。"
         },
         {
           "id": "71",
@@ -4587,7 +4592,8 @@ window.JINAN_PAPERS.push({
               "take sth. to … 把某物带到……",
               "breakfast n. 早餐"
             ]
-          }
+          },
+          "stemZh": "第 71 空：一天早上，林女士把早餐送到______ (Lucy) 房间，……"
         },
         {
           "id": "72",
@@ -4606,7 +4612,8 @@ window.JINAN_PAPERS.push({
               "but conj. 但是",
               "granddaughter n. 孙女"
             ]
-          }
+          },
+          "stemZh": "第 72 空：……把早餐送到……房间，______她找不到孙女。"
         },
         {
           "id": "73",
@@ -4625,7 +4632,8 @@ window.JINAN_PAPERS.push({
               "kitchen n. 厨房",
               "in the kitchen 在厨房里"
             ]
-          }
+          },
+          "stemZh": "第 73 空：“Lucy，你在哪儿？”“我______厨房呢。”"
         },
         {
           "id": "74",
@@ -4644,7 +4652,8 @@ window.JINAN_PAPERS.push({
               "vegetable n. 蔬菜",
               "hamburger n. 汉堡"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……Lucy 说着，把一个夹着一些______ (vegetable) 的汉堡拿给了奶奶。"
         },
         {
           "id": "75",
@@ -4663,7 +4672,8 @@ window.JINAN_PAPERS.push({
               "What a nice girl! 多好的女孩啊！",
               "nice adj. 好的；友好的"
             ]
-          }
+          },
+          "stemZh": "第 75 空：多好的______女孩啊！"
         }
       ],
       "handout": {
@@ -4756,7 +4766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Every morning, Lucy's grandmother, Ms Lin, takes breakfast to her room.",
-          "zh": "每天早上，Lucy 的奶奶林女士都会把早餐送到她的房间。",
+          "zh": "每天早上，Lucy 的奶奶林女士都会把早餐送到 Lucy 的房间。",
           "words": [
             {
               "w": "grandmother",
@@ -4875,7 +4885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And this hamburger is made for you.",
-          "zh": "这个汉堡是给您做的。",
+          "zh": "还有，这个汉堡是给您做的。",
           "words": [
             {
               "w": "be made for",
@@ -4946,7 +4956,8 @@ window.JINAN_PAPERS.push({
               "Class 3, Grade 7 七年级三班",
               "What class are you in? 你在哪个班？"
             ]
-          }
+          },
+          "stemZh": "A: 你在哪个班？\nB: ______。"
         },
         {
           "id": "77",
@@ -4979,7 +4990,8 @@ window.JINAN_PAPERS.push({
               "on weekends 在周末",
               "grandfather n. 爷爷"
             ]
-          }
+          },
+          "stemZh": "A: Tom 周末通常做什么？\nB: ______。"
         },
         {
           "id": "78",
@@ -5003,7 +5015,8 @@ window.JINAN_PAPERS.push({
               "bookshelf n. 书架",
               "all kinds of 各种各样的"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，有。我们在里面放了各种各样的书。"
         },
         {
           "id": "79",
@@ -5036,7 +5049,8 @@ window.JINAN_PAPERS.push({
               "behind prep. 在……后面",
               "Excuse me. 打扰一下。"
             ]
-          }
+          },
+          "stemZh": "A: 打扰一下，______？\nB: 它在艺术楼后面。"
         },
         {
           "id": "80",
@@ -5066,7 +5080,8 @@ window.JINAN_PAPERS.push({
               "morning exercises 早操",
               "every day 每天"
             ]
-          }
+          },
+          "stemZh": "A: 你们每天早上做什么？\nB: ______。"
         }
       ],
       "handout": {
@@ -5350,7 +5365,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You can join us!",
-          "zh": "到时候你也可以和我们一起！",
+          "zh": "你可以加入我们！",
           "words": [
             {
               "w": "join",
@@ -5519,7 +5534,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "全家一起做的事 + 邀请 Peter",
-            "detail": "最后一项是“你和家人经常一起做的事情”，主语换成 we：On weekends, we often play ping-pong or go hiking together.——On weekends（在周末）放句首点明时间；often 放在实义动词 play 前面；or 连接两项活动；together 强调“全家一起”。写信是为了让 Peter 融入你的家庭，所以紧接着发出邀请：You can join us!（到时候你也可以和我们一起！），自然过渡到给出的结尾 Hope to see you soon!。",
+            "detail": "最后一项是“你和家人经常一起做的事情”，主语换成 we：On weekends, we often play ping-pong or go hiking together.——On weekends（在周末）放句首点明时间；often 放在实义动词 play 前面；or 连接两项活动；together 强调“全家一起”。写信是为了让 Peter 融入你的家庭，所以紧接着发出邀请：You can join us!（你可以加入我们！），自然过渡到给出的结尾 Hope to see you soon!。",
             "write": [
               "On weekends, we often play ping-pong or go hiking together.",
               "You can join us!"

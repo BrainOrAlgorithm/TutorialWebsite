@@ -1428,7 +1428,7 @@
   // ==================== 本大题讲义（只展示专门编写的讲义；由逐题考点汇总出来的不再重复显示） ====================
   function renderSectionHandoutHTML(sec) {
     const h = sec.handout;
-    if (!h || h.auto || sec.writingGuide || (sec.questions || []).some((q) => q.enx || q.sit) || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
+    if (!h || h.auto || sec.writingGuide || (sec.questions || []).some((q) => q.enx || q.sit || q.solution) || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
     const revealed = sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
     const open = revealed ? !engineState.collapsedHandouts.has(sec.id) : engineState.peekedHandouts.has(sec.id);
     const core = (h.corePoints || []).filter(Boolean), voc = (h.vocabulary || []).filter(Boolean);

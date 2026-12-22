@@ -4171,7 +4171,50 @@ window.JINAN_PAPERS.push({
             "Can you play chess",
             "Can you play chess well",
             "Can you play international chess"
-          ]
+          ],
+          "sit": {
+            "en": "Can you play chess?",
+            "zh": "你会下棋吗？",
+            "see": "图里有两个小朋友面对面坐着，中间摆着棋盘，他们正在下棋。",
+            "ask": "B 回答 Yes, I can（是的，我会）。用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 说的是 I（我），所以 A 问的是 you（你）。\nB 又说 I learn it on the Internet（我在网上学它），it（它）指的就是图里两个小朋友在做的事：下棋。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。问“会不会”，把 Can 放在句子最前面。B 用 can 回答，正好对得上。"
+              ],
+              [
+                "you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "play chess",
+                "下棋",
+                "chess 是“国际象棋”，这里就用它说下棋。play chess 是固定搭配，chess 前面不加 the。前面有 can，所以 play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you play chess well?",
+                "多了 well（好），问的是“下得好不好”"
+              ]
+            ],
+            "e": "常见的错有两个：多加 the，写成 play the chess，说下棋时 chess 前面不加 the，说弹钢琴 play the piano 时才要加；用 Do 来问，写成 Do you play chess，这样就要用 do 回答，和 B 的 Yes, I can 对不上。",
+            "k": "问会不会做某事：Can you + 动词原形 …?",
+            "w": [
+              [
+                "play chess",
+                "phr.",
+                "下棋；下国际象棋"
+              ],
+              [
+                "on the Internet",
+                "phr.",
+                "在网上"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -4197,8 +4240,62 @@ window.JINAN_PAPERS.push({
             "The dining hall is next to the library",
             "It's opposite the library",
             "It is opposite the library",
-            "The dining hall is opposite the library"
-          ]
+            "The dining hall is opposite the library",
+            "It's across the street from the library.",
+            "It is across the street from the library."
+          ],
+          "sit": {
+            "en": "It's across from the library.",
+            "zh": "它在图书馆对面。",
+            "see": "图里有一条路，路的左边是图书馆，右边是学堂餐厅。",
+            "ask": "A 问 where is the dining hall?（餐厅在哪里？）所以 B 要回答位置。\n看图可以知道，餐厅和图书馆隔着一条路，所以说“在图书馆对面”。\nA 用了 is，说的是现在的位置，所以 B 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 the dining hall（餐厅）。is 后面接地点，表示“在”。"
+              ],
+              [
+                "across from",
+                "对面",
+                "across from 是固定搭配，意思是“在……对面”，两个词要一起用。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”。说的是图里的那一座，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It's opposite the library.",
+                "opposite 一个词就是“在……对面”，后面不用再加 from"
+              ],
+              [
+                "The dining hall is across from the library.",
+                "不用 It，直接写 The dining hall（餐厅）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 from，写成 It's across the library，这样就没有“在对面”的意思了；漏掉 It's，只写 Across from the library，这样不是完整的句子。",
+            "k": "说位置：主语 + is + across from + 地方",
+            "w": [
+              [
+                "across from",
+                "phr.",
+                "在……对面"
+              ],
+              [
+                "dining hall",
+                "phr.",
+                "餐厅；食堂"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -4220,7 +4317,64 @@ window.JINAN_PAPERS.push({
             "He would like to join the cooking club",
             "He'd like to join the cooking club",
             "Peter would like to join the cooking club"
-          ]
+          ],
+          "sit": {
+            "en": "He wants to join the cooking club.",
+            "zh": "他想加入烹饪俱乐部。",
+            "see": "图里有三个人戴着厨师帽、系着围裙，正在厨房里做菜。",
+            "ask": "A 问 What club does Peter want to join?（彼得想加入什么俱乐部？）所以 B 要回答一个俱乐部。图里的人在做菜，所以是烹饪俱乐部。\nA 用的是 does … want，说的是现在的想法，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Peter（彼得）。"
+              ],
+              [
+                "wants to",
+                "想",
+                "want to do 是“想做某事”，to 后面的动词用原形。主语 He 是“他”，只有一个人，所以 want 后面要加 s，写成 wants。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”，后面直接接俱乐部的名称。前面有 to，所以用原形。"
+              ],
+              [
+                "the cooking club",
+                "烹饪俱乐部",
+                "cook 是“做饭”，加 -ing 变成 cooking，意思是“烹饪”。club 是“俱乐部”。"
+              ]
+            ],
+            "also": [
+              [
+                "He would like to join the cooking club.",
+                "would like to 也是“想要”，说得更客气。would 后面的 like 用原形，不加 s"
+              ],
+              [
+                "Peter wants to join the cooking club.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 He want to；把 cooking 写成 cook，“烹饪俱乐部”要说 the cooking club。",
+            "k": "说某人想加入什么俱乐部：He / She wants to join the + 名称 + club",
+            "w": [
+              [
+                "want to do",
+                "phr.",
+                "想做某事"
+              ],
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "cooking club",
+                "phr.",
+                "烹饪俱乐部"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -4248,7 +4402,68 @@ window.JINAN_PAPERS.push({
             "Why do you like history best",
             "Why is history your favourite subject",
             "Why is history your favorite subject"
-          ]
+          ],
+          "sit": {
+            "en": "Why do you like history?",
+            "zh": "你为什么喜欢历史？",
+            "see": "图里是一间教室，老师站在讲台旁，屏幕上写着“第九课，秦统一中国”，这是在上历史课。",
+            "ask": "B 用 Because（因为）开头，说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说 it's interesting to learn the past（了解过去很有趣），图里又在上历史课，所以 A 问的是：你为什么喜欢历史？\nB 用的是 it's，说的是平时的看法，所以 A 用一般现在时。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "why 是“为什么”，问原因时放在句子最前面。B 用 Because（因为）回答，正好对得上。"
+              ],
+              [
+                "do you",
+                "你",
+                "like 是动词，变成问句要请 do 来帮忙，放在 you（你）前面。这里的 do 只用来提问，没有“做”的意思。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 do，所以用原形。"
+              ],
+              [
+                "history",
+                "历史",
+                "history 是“历史”，也指历史这门课。科目名称前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do you like history class?",
+                "history class 是“历史课”"
+              ],
+              [
+                "Why do you love history?",
+                "love 是“热爱”，比 like 的程度深"
+              ],
+              [
+                "Why is history your favourite subject?",
+                "换成问“历史为什么是你最喜欢的科目”，这时用 is，不用 do"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 do，写成 Why you like history；把 do 写成 are，写成 Why are you like history，like 是动词，提问要用 do。",
+            "k": "问原因：Why do you + 动词原形 …?",
+            "w": [
+              [
+                "why",
+                "adv.",
+                "为什么"
+              ],
+              [
+                "history",
+                "n.",
+                "历史"
+              ],
+              [
+                "past",
+                "n.",
+                "过去"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -4275,8 +4490,71 @@ window.JINAN_PAPERS.push({
             "I usually take a family photo",
             "I take a photo with my family",
             "I take photos with my family",
-            "I usually take a photo with my family on my birthday"
-          ]
+            "I usually take a photo with my family on my birthday",
+            "I usually take a photo with my parents.",
+            "I usually take photos with my parents."
+          ],
+          "sit": {
+            "en": "I usually take a photo with my family.",
+            "zh": "我通常和家人拍一张照片。",
+            "see": "图里有一个女孩和爸爸妈妈站在一起，后面写着 Happy Birthday（生日快乐），前面有人拿着相机给他们拍照。",
+            "ask": "A 问 How do you usually celebrate your birthday, Han Lin?（韩林，你通常怎样庆祝生日？）所以 B 要说过生日时做的事，看图可以知道是和家人拍照。\nA 用了 do 和 usually（通常），说的是经常做的事，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 就是韩林，回答时说自己，用 I（我）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 take 前面。"
+              ],
+              [
+                "take a photo",
+                "拍一张照片",
+                "take a photo 是固定搭配，意思是“拍照”。主语是 I（我），所以 take 用原形，不加 s。"
+              ],
+              [
+                "with my family",
+                "和家人",
+                "with 是“和……一起”。family 在这里是“家人”，说自己的家人，前面加 my（我的）。"
+              ]
+            ],
+            "also": [
+              [
+                "I usually take photos with my family.",
+                "photos 是复数，表示拍好几张，前面不加 a"
+              ],
+              [
+                "I usually take a picture with my family.",
+                "picture 在这里也是“照片”"
+              ],
+              [
+                "I usually take a family photo.",
+                "a family photo 是“一张全家福”"
+              ]
+            ],
+            "e": "常见的错有两个：看到图里正在拍，就写成 I am taking a photo，A 问的是“通常怎样过生日”，不是“正在做什么”；把 my 写成 your，B 说的是自己的家人，要用 my。",
+            "k": "说自己通常做什么：I + usually + 动词原形；take a photo with + 人",
+            "w": [
+              [
+                "take a photo",
+                "phr.",
+                "拍照"
+              ],
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -960,7 +960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But some time later, when Lily wants to put her picture back into the box, she looks out of the window, and there really is a rainbow.",
-          "zh": "但过了一会儿，Lily 正想把画放回盒子里时，她朝窗外一看，天上真的出现了一道彩虹。",
+          "zh": "但过了一段时间，Lily 正想把画放回盒子里时，她朝窗外一看，天上真的出现了一道彩虹。",
           "words": [
             {
               "w": "some time later",
@@ -1814,7 +1814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It takes almost two years to train (训练) a good guide dog before it works with its owner (主人).",
-          "zh": "一只好的导盲犬在为主人工作之前，需要花将近两年的时间来训练。",
+          "zh": "一只好的导盲犬在和主人一起工作之前，需要花将近两年的时间来训练。",
           "words": [
             {
               "w": "almost",
@@ -1897,7 +1897,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Later, the special trainers teach them useful skills that blind people need most.",
-          "zh": "之后，专业的训练师会教给它们盲人最需要的实用技能。",
+          "zh": "之后，专门的训练师会教给它们盲人最需要的实用技能。",
           "words": [
             {
               "w": "later",
@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "People know how great guide dogs are, so more people want to join volunteer training work.",
-          "zh": "人们知道导盲犬有多么了不起，所以越来越多的人想加入志愿训练工作。",
+          "zh": "人们知道导盲犬有多么了不起，所以有更多的人想加入志愿训练工作。",
           "words": [
             {
               "w": "join",
@@ -2734,7 +2734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "No matter why earworms happen, playing songs again and again can make us unhappy.",
-          "zh": "不管“耳虫”为什么会出现，歌曲一遍遍地反复播放都会让我们不开心。",
+          "zh": "不管“耳虫”为什么会出现，歌曲一遍遍地反复播放都可能会让我们不开心。",
           "words": [
             {
               "w": "no matter why",
@@ -3030,7 +3030,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "科学家们已经知道“耳虫”为什么会出现。",
             "B": "声音固定不变的慢歌总是会变成“耳虫”。",
-            "C": "早期人类用歌曲传递有用的信息。",
+            "C": "早期人类用歌曲把有用的信息传下去。",
             "D": "人们必须做点什么，才能让“耳虫”快速消失。"
           }
         }
@@ -3112,7 +3112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Traditional (传统的) Chinese culture is the greatest treasure of our country.",
-          "zh": "中国传统文化是我们国家最宝贵的财富。",
+          "zh": "中国传统文化是我们国家最大的财富。",
           "words": [
             {
               "w": "traditional",
@@ -3156,7 +3156,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now China is famous around the world, and more foreign teenagers want to learn about Chinese culture.",
-          "zh": "如今，中国闻名世界，越来越多的外国青少年想要了解中国文化。",
+          "zh": "如今，中国闻名世界，更多的外国青少年想要了解中国文化。",
           "words": [
             {
               "w": "famous",
@@ -3183,7 +3183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, most middle school students believe that sharing traditional culture is only the job of experts (专家).",
-          "zh": "然而，大多数中学生认为，传播传统文化只是专家的工作。",
+          "zh": "然而，大多数中学生认为，分享传统文化只是专家的工作。",
           "words": [
             {
               "w": "however",
@@ -3198,7 +3198,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "share",
               "pos": "v.",
-              "zh": "分享；传播"
+              "zh": "分享"
             },
             {
               "w": "expert",
@@ -3232,7 +3232,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every student is able to share it in easy ways.",
-          "zh": "每个学生都能用简单的方式传播它。",
+          "zh": "每个学生都能用简单的方式分享传统文化。",
           "words": [
             {
               "w": "be able to do sth",
@@ -3312,7 +3312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We cannot share culture well if we know little about it ourselves.",
-          "zh": "如果我们自己都对文化知之甚少，就不能很好地传播它。",
+          "zh": "如果我们自己都对文化知之甚少，就不能很好地分享它。",
           "words": [
             {
               "w": "know little about",
@@ -3363,7 +3363,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We can share how we make paper-cutting or enjoy traditional poems there.",
-          "zh": "我们可以在那里分享我们是如何剪纸、如何欣赏传统诗词的。",
+          "zh": "我们可以在那里分享我们是如何剪纸或欣赏传统诗词的。",
           "words": [
             {
               "w": "enjoy",
@@ -3795,7 +3795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A: Wow, it is so cool! And [[48|how is the weather there?]]",
-          "zh": "A：哇，太酷了！那里的天气怎么样？",
+          "zh": "A：哇，太酷了！还有，那里的天气怎么样？",
           "words": [
             {
               "w": "cool",
@@ -3878,7 +3878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "A: That's great. [[50|Enjoy your time.]] Talk to you later.",
-          "zh": "A：太好了。祝你玩得开心。回头再聊。",
+          "zh": "A：太好了。好好享受你的时光。回头再聊。",
           "words": [
             {
               "w": "enjoy",
@@ -4169,7 +4169,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It flies and flies until it [[51|finally]] sees a little dying flower, whose face is full of [[52|smile]].",
-          "zh": "它飞呀飞，终于看到一朵快要枯死的小花，小花的脸上满是笑容。",
+          "zh": "它飞呀飞，直到它终于看到一朵快要枯死的小花，小花的脸上满是笑容。",
           "words": [
             {
               "w": "until",
@@ -4280,7 +4280,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The bird continues flying and sees a lame (瘸的) duck [[57|help]] a little duck get home.",
-          "zh": "小鸟继续飞着，看到一只瘸腿的鸭子在帮助一只小鸭子回家。",
+          "zh": "小鸟继续飞着，看到一只瘸腿的鸭子帮助一只小鸭子回家。",
           "words": [
             {
               "w": "continue doing sth",
@@ -4599,7 +4599,7 @@ window.JINAN_PAPERS.push({
               "worry n. 担心"
             ]
           },
-          "stemZh": "第 52 空：……一朵快要枯死的小花，它的脸上满是______。",
+          "stemZh": "第 52 空：……一朵快要枯死的小花，小花的脸上满是______。",
           "optionsZh": {
             "A": "担心；忧虑",
             "B": "微笑；笑容",
@@ -5208,7 +5208,8 @@ window.JINAN_PAPERS.push({
               "her 她的",
               "hers 她的（东西）"
             ]
-          }
+          },
+          "stemZh": "那些是______ (she) 新钢笔。"
         },
         {
           "id": "67",
@@ -5228,7 +5229,8 @@ window.JINAN_PAPERS.push({
               "sleep v. 睡觉",
               "bedroom n. 卧室"
             ]
-          }
+          },
+          "stemZh": "安静！宝宝在卧室里______ (sleep)。"
         },
         {
           "id": "68",
@@ -5248,7 +5250,8 @@ window.JINAN_PAPERS.push({
               "tomato n. 西红柿（复数 tomatoes）",
               "Would you like ...? 你想要……吗？"
             ]
-          }
+          },
+          "stemZh": "晚餐你想要一些______ (potato) 吗？"
         },
         {
           "id": "69",
@@ -5268,7 +5271,8 @@ window.JINAN_PAPERS.push({
               "artist n. 艺术家",
               "in the future 在将来"
             ]
-          }
+          },
+          "stemZh": "Joey 喜欢画画，并且将来想成为______艺术家。"
         },
         {
           "id": "70",
@@ -5290,7 +5294,8 @@ window.JINAN_PAPERS.push({
               "weekday n. 工作日",
               "from ... to ... 从……到……"
             ]
-          }
+          },
+          "stemZh": "这所学校每个工作日从上午 8:00 ______下午 5:00 开放。"
         },
         {
           "id": "71",
@@ -5310,7 +5315,8 @@ window.JINAN_PAPERS.push({
               "truth n. 真相",
               "with the help of 在……的帮助下"
             ]
-          }
+          },
+          "stemZh": "在老师们的帮助下，他们终于查明了______ (true)。"
         },
         {
           "id": "72",
@@ -5330,7 +5336,8 @@ window.JINAN_PAPERS.push({
               "lose – lost – lost",
               "last Sunday 上周日"
             ]
-          }
+          },
+          "stemZh": "上周日，他在公园里______ (lose) 路。"
         },
         {
           "id": "73",
@@ -5350,7 +5357,8 @@ window.JINAN_PAPERS.push({
               "travel v. 旅行",
               "countryside n. 乡村"
             ]
-          }
+          },
+          "stemZh": "他们决定去乡下______ (travel)。"
         },
         {
           "id": "74",
@@ -5372,7 +5380,8 @@ window.JINAN_PAPERS.push({
               "still adv. 仍然",
               "go for a walk 去散步"
             ]
-          }
+          },
+          "stemZh": "______外面正在下雪，他仍然带着他的狗去散步。"
         },
         {
           "id": "75",
@@ -5392,7 +5401,8 @@ window.JINAN_PAPERS.push({
               "shine v. 照耀",
               "brightly adv. 明亮地"
             ]
-          }
+          },
+          "stemZh": "暴风雨过后，太阳______ (bright) 照耀着。"
         }
       ],
       "handout": {
@@ -5839,7 +5849,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 1 段后半 · 推荐 + 三个理由（4 句，约 37 词）",
-            "content": "推荐大明湖 → 气候：天热但湖边凉快 → 风光：绿柳、荷花 → 活动：湖上划船。",
+            "content": "推荐大明湖 → 气候：天热但湖边凉快 → 风光：绿柳、荷花 → 活动：湖上乘船。",
             "purpose": "完成要点 1；一句一个理由，阅卷老师能逐项对上题目要求的“气候、风光、活动”。"
           },
           {
@@ -5879,7 +5889,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "理由三·特色活动：用 You can … 直接对 Peter 说",
-            "detail": "第三条理由写能玩什么：You can also take a boat on the lake.（你还可以在湖上划船）。用 You can … 直接对 Peter 说，像在帮他安排行程；also 表示“另外还有”，把三个理由串成一组。",
+            "detail": "第三条理由写能玩什么：You can also take a boat on the lake.（你还可以在湖上乘船游览）。用 You can … 直接对 Peter 说，像在帮他安排行程；also 表示“另外还有”，把三个理由串成一组。",
             "write": "You can also take a boat on the lake.",
             "why": "气候、风光、活动三项理由一句一项，与题目逐一对应，即使题目“两方面”的说法有出入，也不会漏点。"
           },
@@ -6040,7 +6050,7 @@ window.JINAN_PAPERS.push({
             "zh": "乘船；坐船游览",
             "note": "= take a boat ride",
             "inEssay": "You can also take a boat on the lake.",
-            "inEssayZh": "你还可以在湖上划船游览。"
+            "inEssayZh": "你还可以在湖上乘船游览。"
           },
           {
             "w": "everywhere",
@@ -6226,7 +6236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You can also take a boat on the lake.",
-          "zh": "你还可以在湖上划船游览。",
+          "zh": "你还可以在湖上乘船游览。",
           "words": [
             {
               "w": "take a boat",

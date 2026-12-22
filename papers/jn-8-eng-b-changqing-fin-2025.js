@@ -5587,8 +5587,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "This is a true story. (66) ______ young man worked in a big building. One day, while he (67) ______ (take) the lift, it suddenly stopped and he had to wait for hours. An old man who worked in the lift spoke to him, \"For 5 years, I (68) ______ (listen) to you as you ride my lift. All you talk about is money and how to make more money than before. You remind me (69) ______ bees because they never stop working.\"",
-          "zh": "这是一个真实的故事。一个年轻人在一座大楼里工作。一天，他正在乘电梯时，电梯突然停了，他不得不等了好几个小时。一位在电梯里工作的老人对他说：“5 年来，你乘我的电梯时，我一直在听你说话。你谈论的全都是钱，以及怎样比以前赚更多的钱。你让我想起蜜蜂，因为它们从不停止工作。”",
+          "en": "This is a true story.",
+          "zh": "这是一个真实的故事。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "(66) ______ young man worked in a big building.",
+          "zh": "一个年轻人在一座大楼里工作。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "One day, while he (67) ______ (take) the lift, it suddenly stopped and he had to wait for hours.",
+          "zh": "一天，他正在乘电梯时，电梯突然停了，他不得不等了好几个小时。",
           "words": [
             {
               "w": "lift",
@@ -5604,7 +5616,26 @@ window.JINAN_PAPERS.push({
               "w": "have to",
               "pos": "phr.",
               "zh": "不得不；必须"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "An old man who worked in the lift spoke to him, \"For 5 years, I (68) ______ (listen) to you as you ride my lift.",
+          "zh": "一位在电梯里工作的老人对他说：“5 年来，你乘我的电梯时，我一直在听你说话。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "All you talk about is money and how to make more money than before.",
+          "zh": "你谈论的全都是钱，以及怎样比以前赚更多的钱。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You remind me (69) ______ bees because they never stop working.\"",
+          "zh": "你让我想起蜜蜂，因为它们从不停止工作。”",
+          "words": [
             {
               "w": "remind",
               "pos": "v.",
@@ -5614,8 +5645,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The young man looked at him strangely, but the old man continued. \"Put a bee in a tall glass (70) ______ (with) a cover on it. The bee will not fly out (71) ______ it never looks up. Finally, it will die in that glass. My advice to you is—don't just be a bee.\"",
-          "zh": "年轻人奇怪地看着他，但老人继续说：“把一只蜜蜂放进一个没有盖子的高玻璃杯里。蜜蜂不会飞出来，因为它从不往上看。最后，它会死在那个玻璃杯里。我给你的建议是——不要只做一只蜜蜂。”",
+          "en": "The young man looked at him strangely, but the old man continued.",
+          "zh": "年轻人奇怪地看着他，但老人继续说：",
           "words": [
             {
               "w": "strangely",
@@ -5626,12 +5657,38 @@ window.JINAN_PAPERS.push({
               "w": "continue",
               "pos": "v.",
               "zh": "继续"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"Put a bee in a tall glass (70) ______ (with) a cover on it.",
+          "zh": "“把一只蜜蜂放进一个没有盖子的高玻璃杯里。",
+          "words": [
             {
               "w": "cover",
               "pos": "n.",
               "zh": "盖子；封面"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The bee will not fly out (71) ______ it never looks up.",
+          "zh": "蜜蜂不会飞出来，因为它从不往上看。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Finally, it will die in that glass.",
+          "zh": "最后，它会死在那个玻璃杯里。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My advice to you is—don't just be a bee.\"",
+          "zh": "我给你的建议是——不要只做一只蜜蜂。”",
+          "words": [
             {
               "w": "advice",
               "pos": "n.",
@@ -5641,8 +5698,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then they talked for hours and the young man learned a lot from the old man's (72) ______ (word). When the lift started working again, the old man asked the young man if he still wanted to go to the top floor.",
-          "zh": "然后他们聊了好几个小时，年轻人从老人的话里学到了很多。当电梯重新开始运行时，老人问年轻人是否仍然想去顶楼。",
+          "en": "Then they talked for hours and the young man learned a lot from the old man's (72) ______ (word).",
+          "zh": "然后他们聊了好几个小时，年轻人从老人的话里学到了很多。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When the lift started working again, the old man asked the young man if he still wanted to go to the top floor.",
+          "zh": "当电梯重新开始运行时，老人问年轻人是否仍然想去顶楼。",
           "words": [
             {
               "w": "work",
@@ -5663,8 +5726,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"No,\" he said. \"I'd like (73) ______ (buy) you dinner.\"",
-          "zh": "“不，”他说，“我想请你吃晚饭。”",
+          "en": "\"No,\" he said.",
+          "zh": "“不，”他说，",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"I'd like (73) ______ (buy) you dinner.\"",
+          "zh": "“我想请你吃晚饭。”",
           "words": [
             {
               "w": "would like",
@@ -5680,8 +5749,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Why?\" asked the old man. The young man put (74) ______ (he) arm around the old man and said, \"Because you just (75) ______ (teach) me a whole new opinion of the world!\"",
-          "zh": "“为什么？”老人问。年轻人用他的胳膊搂住老人，说：“因为你刚刚教给了我一种对世界的全新看法！”",
+          "en": "\"Why?\" asked the old man.",
+          "zh": "“为什么？”老人问。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The young man put (74) ______ (he) arm around the old man and said, \"Because you just (75) ______ (teach) me a whole new opinion of the world!\"",
+          "zh": "年轻人用他的胳膊搂住老人，说：“因为你刚刚教给了我一种对世界的全新看法！”",
           "words": [
             {
               "w": "put one's arm around",

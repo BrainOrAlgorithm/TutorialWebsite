@@ -497,8 +497,8 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "pink",
-              "pos": "adj.",
-              "zh": "粉色的"
+              "pos": "n.",
+              "zh": "粉色"
             }
           ]
         }
@@ -775,7 +775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But one day, they start to argue (争吵) about who is the best.",
-          "zh": "但是有一天，它们开始争论谁是最棒的。",
+          "zh": "但是有一天，它们开始为谁是最棒的而争吵。",
           "words": [
             {
               "w": "one day",
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mouth says, \"Stop! I am the best. I help Lily eat, drink, talk, and smile.\"",
-          "zh": "嘴巴说：“停！我才是最棒的。我帮 Lily 吃东西、喝水、说话和微笑。”",
+          "zh": "嘴巴说：“停！我才是最棒的。我帮 Lily 吃东西、喝东西、说话和微笑。”",
           "words": [
             {
               "w": "talk",
@@ -1073,7 +1073,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 2 段中的 \"this\" 一词指的是什么？",
           "optionsZh": {
-            "A": "跑得飞快去帮助训练员。",
+            "A": "快跑去帮助训练员。",
             "B": "认真听来找炸弹。",
             "C": "自由地进入一些地方。",
             "D": "用鼻子找出危险物品。"
@@ -1333,7 +1333,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then, I started my training.",
-          "zh": "于是，我开始了我的训练。",
+          "zh": "然后，我开始了我的训练。",
           "words": [
             {
               "w": "training",
@@ -1384,7 +1384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My short legs make me special.",
-          "zh": "我的短腿让我与众不同。",
+          "zh": "我的短腿让我变得特别。",
           "words": [
             {
               "w": "special",
@@ -1496,7 +1496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's one of my favourite parts of the job.",
-          "zh": "这是我这份工作中最喜欢的部分之一。",
+          "zh": "这是这份工作中我最喜欢的部分之一。",
           "words": [
             {
               "w": "one of",
@@ -1784,7 +1784,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Kids are often like their parents.",
-          "zh": "孩子常常很像他们的父母。",
+          "zh": "孩子常常像他们的父母。",
           "words": [
             {
               "w": "kid",
@@ -1818,7 +1818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This might be because kids learn habits from their parents in their life.",
-          "zh": "这可能是因为孩子们在生活中向父母学到了一些习惯。",
+          "zh": "这可能是因为孩子们在生活中从父母那里学到了一些习惯。",
           "words": [
             {
               "w": "habit",
@@ -1828,7 +1828,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "learn ... from ...",
               "pos": "phr.",
-              "zh": "向……学习……"
+              "zh": "从……那里学到……"
             }
           ]
         },
@@ -1931,7 +1931,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "come out",
               "pos": "phr.",
-              "zh": "显现；出来"
+              "zh": "显现；表现出来"
             }
           ]
         },
@@ -2294,7 +2294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Old Games in China",
-          "zh": "中国古代的游戏",
+          "zh": "中国的古老游戏",
           "words": [
             {
               "w": "old",
@@ -2913,12 +2913,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Tom: Yes, we do. We have a reading club in the library.",
-          "zh": "Tom：是的，我们有。我们在图书馆里有一个读书俱乐部。",
+          "zh": "Tom：是的，我们有。我们在图书馆里有一个读书社团。",
           "words": [
             {
               "w": "reading club",
               "pos": "phr.",
-              "zh": "读书俱乐部"
+              "zh": "读书社团"
             }
           ]
         },
@@ -2937,7 +2937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Tom: My favourite subject is history. I love the history stories. What about you?",
-          "zh": "Tom：我最喜欢的学科是历史。我喜欢那些历史故事。你呢？",
+          "zh": "Tom：我最喜欢的学科是历史。我喜爱那些历史故事。你呢？",
           "words": [
             {
               "w": "history",
@@ -3447,7 +3447,7 @@ window.JINAN_PAPERS.push({
               "why adv. 为什么"
             ]
           },
-          "stemZh": "第 60 空：“______她不自己来买一个呢？”",
+          "stemZh": "第 60 空：“她______不来买一个呢？”",
           "optionsZh": {
             "A": "为什么",
             "B": "谁",
@@ -3755,7 +3755,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then I find a little boy [[53|watching]] the cakes for a long time.",
-          "zh": "接着，我发现一个小男孩盯着蛋糕看了很久。",
+          "zh": "接着，我发现一个小男孩看着那些蛋糕很久了。",
           "words": [
             {
               "w": "find sb. doing sth.",
@@ -3828,17 +3828,17 @@ window.JINAN_PAPERS.push({
             {
               "w": "even",
               "pos": "adv.",
-              "zh": "甚至；即使"
-            },
-            {
-              "w": "smallest",
-              "pos": "adj.",
-              "zh": "最小的（small 的最高级）"
+              "zh": "甚至；就连"
             },
             {
               "w": "only",
               "pos": "adv.",
               "zh": "只；仅仅"
+            },
+            {
+              "w": "small",
+              "pos": "adj.",
+              "zh": "小的（smallest 是最高级）"
             }
           ]
         },
@@ -3886,7 +3886,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"[[60|Why]] doesn't she come and buy one?\"",
-          "zh": "“她为什么不自己来买一个呢？”",
+          "zh": "“她为什么不来买一个呢？”",
           "words": []
         },
         {
@@ -3963,7 +3963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Helping the boy makes me feel [[64|warm]] on this cold winter afternoon.",
-          "zh": "在这个寒冷的冬日下午，帮助这个男孩让我心里感到很温暖。",
+          "zh": "在这个寒冷的冬日下午，帮助这个男孩让我感到温暖。",
           "words": [
             {
               "w": "make sb. feel + adj.",
@@ -4028,7 +4028,8 @@ window.JINAN_PAPERS.push({
               "Canada n. 加拿大",
               "student n. 学生"
             ]
-          }
+          },
+          "stemZh": "第 66 空：我______ (be) 一名来自加拿大的学生。"
         },
         {
           "id": "67",
@@ -4047,7 +4048,8 @@ window.JINAN_PAPERS.push({
               "circle n. 圆圈",
               "orange adj. 橙色的"
             ]
-          }
+          },
+          "stemZh": "第 67 空：它是深蓝色的，上面有______橙色的圆圈。"
         },
         {
           "id": "68",
@@ -4068,7 +4070,8 @@ window.JINAN_PAPERS.push({
               "because conj. 因为",
               "favourite colour 最喜欢的颜色"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我喜欢它，______蓝色是我最喜欢的颜色。"
         },
         {
           "id": "69",
@@ -4088,7 +4091,8 @@ window.JINAN_PAPERS.push({
               "locker n. 储物柜",
               "usually adv. 通常"
             ]
-          }
+          },
+          "stemZh": "第 69 空：我在学校的时候，通常把它放______我的储物柜。"
         },
         {
           "id": "70",
@@ -4107,7 +4111,8 @@ window.JINAN_PAPERS.push({
               "whose pron. 谁的",
               "bag n. 包"
             ]
-          }
+          },
+          "stemZh": "第 70 空：那是______ (Linda) 书包。"
         },
         {
           "id": "71",
@@ -4126,7 +4131,8 @@ window.JINAN_PAPERS.push({
               "rabbit n. 兔子",
               "favourite n. 最喜爱的人或物"
             ]
-          }
+          },
+          "stemZh": "第 71 空：兔子是______ (she) 最爱。"
         },
         {
           "id": "72",
@@ -4145,7 +4151,8 @@ window.JINAN_PAPERS.push({
               "a picture of 一幅……的图画",
               "schoolbag n. 书包"
             ]
-          }
+          },
+          "stemZh": "第 72 空：她______ (have) 一个绿色的书包，上面有一幅兔子的图画。"
         },
         {
           "id": "73",
@@ -4164,7 +4171,8 @@ window.JINAN_PAPERS.push({
               "draw v. 画",
               "free adj. 空闲的"
             ]
-          }
+          },
+          "stemZh": "第 73 空：她有空的时候能______ (draw) 漂亮的图画。"
         },
         {
           "id": "74",
@@ -4183,7 +4191,8 @@ window.JINAN_PAPERS.push({
               "well adv. 好地",
               "draw v. 画"
             ]
-          }
+          },
+          "stemZh": "第 74 空：她画得非常______ (good)。"
         },
         {
           "id": "75",
@@ -4203,7 +4212,8 @@ window.JINAN_PAPERS.push({
               "way n. 方法",
               "idea n. 想法"
             ]
-          }
+          },
+          "stemZh": "第 75 空：她认为这是一个表达自己想法、结交______ (friend) 的好方法。"
         }
       ],
       "handout": {
@@ -4454,7 +4464,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "carrot n. 胡萝卜"
             ]
-          }
+          },
+          "stemZh": "A：这是什么？\nB：______。"
         },
         {
           "id": "77",
@@ -4481,7 +4492,8 @@ window.JINAN_PAPERS.push({
               "guitar n. 吉他",
               "room n. 房间"
             ]
-          }
+          },
+          "stemZh": "A：你的房间里有什么？\nB：______。"
         },
         {
           "id": "78",
@@ -4504,7 +4516,8 @@ window.JINAN_PAPERS.push({
               "How old ...? ……多大了？",
               "birthday n. 生日"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：她 12 岁。"
         },
         {
           "id": "79",
@@ -4545,7 +4558,8 @@ window.JINAN_PAPERS.push({
               "table tennis 乒乓球",
               "healthy adj. 健康的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。运动让我健康。"
         },
         {
           "id": "80",
@@ -4567,7 +4581,8 @@ window.JINAN_PAPERS.push({
               "sister n. 姐姐；妹妹",
               "family tree 家庭树"
             ]
-          }
+          },
+          "stemZh": "A：Sally 是谁？\nB：______。"
         }
       ],
       "handout": {
@@ -4713,7 +4728,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He is outgoing and often makes us laugh.",
-          "zh": "他性格外向，常常逗得我们哈哈大笑。",
+          "zh": "他性格外向，常常逗我们笑。",
           "words": [
             {
               "w": "outgoing",
@@ -4769,7 +4784,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My father likes playing basketball, and my mother loves reading and growing flowers.",
-          "zh": "爸爸喜欢打篮球，妈妈喜欢读书和养花。",
+          "zh": "爸爸喜欢打篮球，妈妈喜爱读书和养花。",
           "words": [
             {
               "w": "like doing sth.",
@@ -5114,7 +5129,7 @@ window.JINAN_PAPERS.push({
             "zh": "逗某人笑；使某人发笑",
             "note": "make sb. do sth. 让某人做某事，do 用原形",
             "inEssay": "often makes us laugh",
-            "inEssayZh": "常常逗得我们哈哈大笑"
+            "inEssayZh": "常常逗我们笑"
           },
           {
             "w": "have long hair",
@@ -5152,7 +5167,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "喜爱做某事",
             "inEssay": "my mother loves reading",
-            "inEssayZh": "我妈妈喜欢读书"
+            "inEssayZh": "我妈妈喜爱读书"
           },
           {
             "w": "grow flowers",
@@ -5209,7 +5224,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "He is outgoing and often makes us laugh.",
-            "zh": "他性格外向，常常逗得我们哈哈大笑。",
+            "zh": "他性格外向，常常逗我们笑。",
             "pattern": "sb. is + 性格形容词 + and often + 具体表现",
             "note": "性格词后面跟一个具体表现，人物立刻生动起来。迁移：My sister is helpful and often helps me with my homework."
           },
@@ -5221,7 +5236,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "My father likes playing basketball, and my mother loves reading and growing flowers.",
-            "zh": "爸爸喜欢打篮球，妈妈喜欢读书和养花。",
+            "zh": "爸爸喜欢打篮球，妈妈喜爱读书和养花。",
             "pattern": "A likes doing …, and B loves doing …",
             "note": "一句并列句写两个人的爱好，节省篇幅。迁移：My sister likes dancing, and my brother loves playing football."
           },

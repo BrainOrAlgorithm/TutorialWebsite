@@ -812,8 +812,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "After seeing that, his father asked the boy with a smile, \"Can the wind read your letter?\" The boy said, \"I don't know.",
-          "zh": "看到这件事后，他父亲微笑着问男孩：“风能读你的信吗？”男孩说：“我不知道。",
+          "en": "After seeing that, his father asked the boy with a smile, \"Can the wind read your letter?\"",
+          "zh": "看到这件事后，他父亲微笑着问男孩：“风能读你的信吗？”",
           "words": [
             {
               "w": "with a smile",
@@ -821,6 +821,12 @@ window.JINAN_PAPERS.push({
               "zh": "微笑着"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "The boy said, \"I don't know.",
+          "zh": "男孩说：“我不知道。",
+          "words": []
         },
         {
           "para": 2,
@@ -2349,8 +2355,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "When we talk about communication, we often think of talking with others. But do you know that we also talk with ourselves?",
-          "zh": "当我们谈到沟通时，我们常常想到和别人交谈。但是你知道我们也会和自己交谈吗？",
+          "en": "When we talk about communication, we often think of talking with others.",
+          "zh": "当我们谈到沟通时，我们常常想到和别人交谈。",
           "words": [
             {
               "w": "think of",
@@ -2360,15 +2366,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "But do you know that we also talk with ourselves?",
+          "zh": "但是你知道我们也会和自己交谈吗？",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "For example, your mum asks you what you would like for breakfast. Many foods come to your mind: sandwiches, bread, milk... You might ask yourself, \"Which is healthier?\" or \"Which one do I want today?\" You think quietly and decide to have sandwiches. So, before you tell your mum what you want to eat, you are talking with yourself. [[41|We call this kind of communication inner communication.]]",
-          "zh": "例如，你妈妈问你早餐想吃什么。许多食物出现在你的脑海里：三明治、面包、牛奶……你可能会问自己：“哪个更健康？”或者“我今天想要哪一个？”你静静地思考，然后决定吃三明治。所以，在你告诉妈妈你想吃什么之前，你正在和自己交谈。我们把这种沟通叫作内在沟通。",
+          "en": "For example, your mum asks you what you would like for breakfast.",
+          "zh": "例如，你妈妈问你早餐想吃什么。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Many foods come to your mind: sandwiches, bread, milk...",
+          "zh": "许多食物出现在你的脑海里：三明治、面包、牛奶……",
           "words": [
             {
               "w": "come to one's mind",
               "pos": "phr.",
               "zh": "出现在某人的脑海里"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You might ask yourself, \"Which is healthier?\" or \"Which one do I want today?\"",
+          "zh": "你可能会问自己：“哪个更健康？”或者“我今天想要哪一个？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You think quietly and decide to have sandwiches.",
+          "zh": "你静静地思考，然后决定吃三明治。",
+          "words": [
             {
               "w": "quietly",
               "pos": "adv.",
@@ -2382,9 +2413,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "So, before you tell your mum what you want to eat, you are talking with yourself.",
+          "zh": "所以，在你告诉妈妈你想吃什么之前，你正在和自己交谈。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[41|We call this kind of communication inner communication.]]",
+          "zh": "我们把这种沟通叫作内在沟通。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "There are many kinds of inner (内在的) communication in our daily lives, like reading, writing, thinking, and remembering things. It also includes planning our day, solving problems, and even imagining the future. [[42|These activities happen in our heads, and we don't say them out.]] Inner communication is just like a secret conversation happening inside us.",
-          "zh": "我们的日常生活中有许多种内在沟通，例如阅读、写作、思考和记住事情。它还包括计划我们的一天、解决问题，甚至想象未来。这些活动发生在我们的头脑里，我们不会把它们说出来。内在沟通就像一场发生在我们内心的秘密对话。",
+          "en": "There are many kinds of inner (内在的) communication in our daily lives, like reading, writing, thinking, and remembering things.",
+          "zh": "我们的日常生活中有许多种内在沟通，例如阅读、写作、思考和记住事情。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It also includes planning our day, solving problems, and even imagining the future.",
+          "zh": "它还包括计划我们的一天、解决问题，甚至想象未来。",
           "words": [
             {
               "w": "include",
@@ -2400,7 +2449,20 @@ window.JINAN_PAPERS.push({
               "w": "imagine",
               "pos": "v.",
               "zh": "想象"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|These activities happen in our heads, and we don't say them out.]]",
+          "zh": "这些活动发生在我们的头脑里，我们不会把它们说出来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Inner communication is just like a secret conversation happening inside us.",
+          "zh": "内在沟通就像一场发生在我们内心的秘密对话。",
+          "words": [
             {
               "w": "secret",
               "pos": "adj.",
@@ -2410,24 +2472,63 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Inner communication plays a role in our lives. It allows you to think about your own values and make it clear who you are. [[43|This means it makes you understand yourself better.]] When you know what you want, you can get on with yourself better. Also, inner communication helps keep an eye on your thoughts and realize your emotional state (状态). [[44|For example, you can notice your sad feelings in time.]] And then you will try to cheer up and let them go.",
-          "zh": "内在沟通在我们的生活中起着作用。它让你能够思考自己的价值观，并弄清楚你是谁。这意味着它让你更好地了解自己。当你知道自己想要什么时，你就能和自己相处得更好。另外，内在沟通有助于留意你的想法，并意识到你的情绪状态。例如，你能及时注意到自己难过的情绪。然后你会努力振作起来，放下这些情绪。",
+          "en": "Inner communication plays a role in our lives.",
+          "zh": "内在沟通在我们的生活中起着作用。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It allows you to think about your own values and make it clear who you are.",
+          "zh": "它让你能够思考自己的价值观，并弄清楚你是谁。",
           "words": [
             {
               "w": "value",
               "pos": "n.",
               "zh": "价值观；价值"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[43|This means it makes you understand yourself better.]]",
+          "zh": "这意味着它让你更好地了解自己。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When you know what you want, you can get on with yourself better.",
+          "zh": "当你知道自己想要什么时，你就能和自己相处得更好。",
+          "words": [
             {
               "w": "get on with",
               "pos": "phr.",
               "zh": "和……相处"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Also, inner communication helps keep an eye on your thoughts and realize your emotional state (状态).",
+          "zh": "另外，内在沟通有助于留意你的想法，并意识到你的情绪状态。",
+          "words": [
             {
               "w": "keep an eye on",
               "pos": "phr.",
               "zh": "留意；照看"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|For example, you can notice your sad feelings in time.]]",
+          "zh": "例如，你能及时注意到自己难过的情绪。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And then you will try to cheer up and let them go.",
+          "zh": "然后你会努力振作起来，放下这些情绪。",
+          "words": [
             {
               "w": "cheer up",
               "pos": "phr.",
@@ -2437,14 +2538,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[45|Inner communication also helps you to talk with others better.]] If you understand your thoughts better, you will put yourself in others' shoes when you talk to or listen to them. Then, you can communicate with people more easily and build good relationships with them.",
-          "zh": "内在沟通也帮助你更好地和别人交谈。如果你更好地了解自己的想法，那么当你和别人说话或者听别人说话时，你就会设身处地为他们着想。然后，你就能更轻松地和人们沟通，并和他们建立良好的关系。",
+          "en": "[[45|Inner communication also helps you to talk with others better.]]",
+          "zh": "内在沟通也帮助你更好地和别人交谈。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If you understand your thoughts better, you will put yourself in others' shoes when you talk to or listen to them.",
+          "zh": "如果你更好地了解自己的想法，那么当你和别人说话或者听别人说话时，你就会设身处地为他们着想。",
           "words": [
             {
               "w": "put yourself in others' shoes",
               "pos": "phr.",
               "zh": "设身处地为别人着想"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Then, you can communicate with people more easily and build good relationships with them.",
+          "zh": "然后，你就能更轻松地和人们沟通，并和他们建立良好的关系。",
+          "words": [
             {
               "w": "communicate with",
               "pos": "phr.",

@@ -686,7 +686,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "10:56 | Wi-Fi",
-          "zh": "（手机聊天界面）10:56 | 无线网络已连接 · 电量满格",
+          "zh": "（手机聊天界面）10:56 | 无线网络（Wi-Fi）",
           "words": [],
           "heading": true
         },
@@ -699,7 +699,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Wang Wei: I'm at the theatre in Jinan. Look! The people are performing (表演) shows about Xin Qiji, a great hero from Jinan. The actors are singing loudly and acting perfectly. They wear colorful ancient clothes.",
-          "zh": "Wang Wei：我在济南的剧院里。看！人们正在表演关于辛弃疾的节目，他是济南的一位大英雄。演员们唱得很响亮，演得非常完美。他们穿着色彩鲜艳的古装。",
+          "zh": "Wang Wei：我在济南的剧院里。看！人们正在表演关于辛弃疾的节目，他是济南的一位大英雄。演员们正在大声歌唱，表演得很完美。他们穿着色彩鲜艳的古装。",
           "words": [
             {
               "w": "theatre",
@@ -797,7 +797,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Wang Wei: Jinan is also famous for its culture, long history and local food. You can visit great places like Baotu Spring and Daming Lake. You can also try popular local snacks such as braised pork (把子肉) and oil twists (油旋).",
-          "zh": "Wang Wei：济南还以它的文化、悠久的历史和地方美食而闻名。你可以去参观趵突泉、大明湖这样的好地方。你还可以尝一尝受欢迎的当地小吃，比如把子肉和油旋。",
+          "zh": "Wang Wei：济南还以它的文化、悠久的历史和当地美食而闻名。你可以去参观趵突泉、大明湖这样的好地方。你还可以尝一尝受欢迎的当地小吃，比如把子肉和油旋。",
           "words": [
             {
               "w": "be famous for",
@@ -1787,7 +1787,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But Xu's father often let his son go out and <u>discover</u> the world.",
-          "zh": "但是徐霞客的父亲常常让儿子走出家门，去发现、探索这个世界。",
+          "zh": "但是徐霞客的父亲常常让儿子走出家门，去发现这个世界。",
           "words": [
             {
               "w": "let sb do sth",
@@ -1937,7 +1937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He kept a diary while traveling and the book The Travels of Xu Xiake is still popular today!",
-          "zh": "他在旅途中坚持写日记，而《徐霞客游记》这本书至今仍很受欢迎！",
+          "zh": "他在旅途中记日记，而《徐霞客游记》这本书至今仍很受欢迎！",
           "words": [
             {
               "w": "keep a diary",
@@ -2166,7 +2166,7 @@ window.JINAN_PAPERS.push({
             "A": "徐霞客最喜欢的日记。",
             "B": "徐霞客了不起的父母。",
             "C": "徐霞客的生平故事。",
-            "D": "徐霞客的著名作品。"
+            "D": "徐霞客那本著名的书。"
           }
         }
       ],
@@ -2445,7 +2445,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Are you feeling good, tired or unhappy today?",
-          "zh": "你今天感觉是好、疲惫，还是不开心呢？",
+          "zh": "你今天是感觉很好、很累，还是不开心呢？",
           "words": [
             {
               "w": "tired",
@@ -2801,7 +2801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|Many people would like to listen to him.]]",
-          "zh": "许多人都喜欢听他弹琴。",
+          "zh": "许多人都愿意听他弹琴。",
           "words": [
             {
               "w": "would like to do sth",
@@ -2920,7 +2920,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He thought the music he played could be too difficult for the cow.",
-          "zh": "他以为自己弹的音乐对这头牛来说可能太难了。",
+          "zh": "他觉得自己弹的音乐对这头牛来说可能太难了。",
           "words": [
             {
               "w": "difficult",
@@ -2944,7 +2944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|But after playing for a long time, the cow still didn't look at him.]]",
-          "zh": "可是弹了很长时间以后，那头牛仍然没有看他一眼。",
+          "zh": "可是弹了很长时间以后，那头牛仍然没有看他。",
           "words": [
             {
               "w": "for a long time",
@@ -2961,7 +2961,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Gongming Yi felt unhappy.",
-          "zh": "公明仪很不开心。",
+          "zh": "公明仪感到不开心。",
           "words": []
         },
         {
@@ -3059,7 +3059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Second, if you talk to a wrong listener, you are wasting time.",
-          "zh": "第二，如果你找错了倾听的对象，你就是在浪费时间。",
+          "zh": "第二，如果你说话时找错了听众，你就是在浪费时间。",
           "words": [
             {
               "w": "listener",
@@ -3659,7 +3659,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "treat",
               "pos": "n.",
-              "zh": "难得的乐事；款待"
+              "zh": "难得的享受；款待"
             }
           ]
         },
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We [[53|picked up]] the watermelon quickly, sat with our legs hanging on the dock (码头) and bent (弯曲) a little so the [[54|juice]] wouldn't get on our clothes.",
-          "zh": "我们赶紧拿起西瓜，坐在码头上，两条腿悬空垂着，身子微微前倾，这样西瓜汁就不会滴到衣服上。",
+          "zh": "我们迅速拿起西瓜，坐在码头上，两条腿悬空垂着，身子微微前倾，这样西瓜汁就不会弄到我们的衣服上。",
           "words": [
             {
               "w": "pick up",
@@ -3827,7 +3827,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Bernie worked hard, but he also took time to enjoy life with friends and ate only the [[58|heart]] of the watermelon.",
-          "zh": "Bernie 工作很努力，但他也会花时间和朋友们一起享受生活，而且只吃西瓜最中间的瓜心。",
+          "zh": "Bernie 工作很努力，但他也会花时间和朋友们一起享受生活，而且只吃西瓜的瓜心。",
           "words": [
             {
               "w": "take time to do sth",
@@ -3905,7 +3905,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[61|If]] you didn't take time to sit on the dock, hang your legs, and share small happy moments with others, work might be taking over your [[62|life]].",
-          "zh": "如果你不花时间坐在码头上、悬着双腿、和别人分享那些小小的快乐时光，那么工作也许正在占据你的生活。",
+          "zh": "如果你不花时间坐在码头上、悬着双腿、和别人分享小小的快乐时光，那么工作也许正在占据你的生活。",
           "words": [
             {
               "w": "share ... with ...",
@@ -3944,7 +3944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I was too busy trying to make money and [[64|succeed]].",
-          "zh": "我太忙了，忙着赚钱、忙着追求成功。",
+          "zh": "我太忙了，忙着努力赚钱、取得成功。",
           "words": [
             {
               "w": "be busy doing sth",
@@ -3990,7 +3990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "That's the center of the watermelon.",
-          "zh": "那（享受生活）才是西瓜的瓜心。",
+          "zh": "那（享受生活）就是西瓜的瓜心。",
           "words": []
         },
         {
@@ -4002,7 +4002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Now, I am truly [[65|rich]].",
-          "zh": "现在，我才真正富有了。",
+          "zh": "现在，我真正富有了。",
           "words": [
             {
               "w": "truly",
@@ -4132,7 +4132,7 @@ window.JINAN_PAPERS.push({
               "put up 举起；张贴"
             ]
           },
-          "stemZh": "第 53 空：我们迅速______西瓜，坐在码头上，两腿悬空垂着……",
+          "stemZh": "第 53 空：我们迅速______西瓜，坐在码头上，两条腿悬空垂着……",
           "optionsZh": {
             "A": "切碎；切开（cut up 的过去式）",
             "B": "打扫干净（clean up 的过去式）",
@@ -4218,7 +4218,7 @@ window.JINAN_PAPERS.push({
               "throw away 扔掉"
             ]
           },
-          "stemZh": "第 55 空：我们只吃最好的部分——______、多汁、没有籽的红色瓜心……",
+          "stemZh": "第 55 空：我们只吃最好的部分——______、多汁的、没有籽的红色瓜心……",
           "optionsZh": {
             "A": "甜的",
             "B": "软的",
@@ -4260,7 +4260,7 @@ window.JINAN_PAPERS.push({
               "rich adj. 富有的"
             ]
           },
-          "stemZh": "第 56 空：起初，我以为这就是我父亲认为他富有的______。",
+          "stemZh": "第 56 空：起初，我以为那就是我父亲认为他富有的______。",
           "optionsZh": {
             "A": "何时；……的时候",
             "B": "如何；……的方式",
@@ -4302,7 +4302,7 @@ window.JINAN_PAPERS.push({
               "enjoy life 享受生活"
             ]
           },
-          "stemZh": "第 57 空：但后来，我______了——因为他懂得如何享受生活。",
+          "stemZh": "第 57 空：但后来我______了——那是因为他懂得如何享受生活。",
           "optionsZh": {
             "A": "想；认为（think 的过去式）",
             "B": "明白；理解（understand 的过去式）",
@@ -4596,7 +4596,7 @@ window.JINAN_PAPERS.push({
               "be busy doing sth 忙于做某事"
             ]
           },
-          "stemZh": "第 64 空：我太忙了，忙着赚钱和______。",
+          "stemZh": "第 64 空：我太忙了，忙着努力赚钱、______。",
           "optionsZh": {
             "A": "放松",
             "B": "成功",
@@ -4638,7 +4638,7 @@ window.JINAN_PAPERS.push({
               "powerful adj. 强大的"
             ]
           },
-          "stemZh": "第 65 空：现在，我才真正______。",
+          "stemZh": "第 65 空：现在，我真正______了。",
           "optionsZh": {
             "A": "强大的；有权势的",
             "B": "富有的",
@@ -4775,7 +4775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If you keep jogging, you don't have to go without meals to be slim.",
-          "zh": "如果你坚持慢跑，就不必靠不吃饭来保持苗条。",
+          "zh": "如果你坚持慢跑，就不必靠不吃饭来让身材苗条。",
           "words": [
             {
               "w": "keep doing sth",
@@ -5010,7 +5010,8 @@ window.JINAN_PAPERS.push({
               "all kinds of 各种各样的",
               "go jogging 去慢跑"
             ]
-          }
+          },
+          "stemZh": "第 66 空：每天，在各______ (kind) 的天气里，都有许多男男女女去慢跑。"
         },
         {
           "id": "67",
@@ -5030,7 +5031,8 @@ window.JINAN_PAPERS.push({
               "along prep. 沿着",
               "jog v. 慢跑"
             ]
-          }
+          },
+          "stemZh": "第 67 空：看！现在许多人沿着街道______ (jog)。"
         },
         {
           "id": "68",
@@ -5052,7 +5054,8 @@ window.JINAN_PAPERS.push({
               "exercise n. 运动；锻炼",
               "popular adj. 受欢迎的"
             ]
-          }
+          },
+          "stemZh": "第 68 空：大多数人开始慢跑，______他们认为这是一项很好的运动。"
         },
         {
           "id": "69",
@@ -5072,7 +5075,8 @@ window.JINAN_PAPERS.push({
               "heart n. 心脏",
               "help sb do sth 帮助某人做某事"
             ]
-          }
+          },
+          "stemZh": "第 69 空：慢跑能使心脏强壮，并帮助人们保持______ (health)。"
         },
         {
           "id": "70",
@@ -5091,7 +5095,8 @@ window.JINAN_PAPERS.push({
               "42-year-old 42 岁的",
               "office n. 办公室"
             ]
-          }
+          },
+          "stemZh": "第 70 空：Benny 是______ 42 岁的男士，在一间办公室工作。"
         },
         {
           "id": "71",
@@ -5111,7 +5116,8 @@ window.JINAN_PAPERS.push({
               "a few years ago 几年前",
               "fat adj. 胖的"
             ]
-          }
+          },
+          "stemZh": "第 71 空：几年前他______ (begin) 慢跑，因为他那时很胖。"
         },
         {
           "id": "72",
@@ -5131,7 +5137,8 @@ window.JINAN_PAPERS.push({
               "kilometer n. 千米；公里",
               "meter n. 米"
             ]
-          }
+          },
+          "stemZh": "第 72 空：______ (one) 他只能跑大约 500 米，但两年后，他能跑 20 多公里了。"
         },
         {
           "id": "73",
@@ -5151,7 +5158,8 @@ window.JINAN_PAPERS.push({
               "be sure to do sth 务必做某事",
               "advice n. 建议"
             ]
-          }
+          },
+          "stemZh": "第 73 空：如果你慢跑，一定要向你的医生征求______建议。"
         },
         {
           "id": "74",
@@ -5171,7 +5179,8 @@ window.JINAN_PAPERS.push({
               "a pair of 一双",
               "especially adv. 特别；专门"
             ]
-          }
+          },
+          "stemZh": "第 74 空：但是______ (have) 一双好鞋是非常重要的。"
         },
         {
           "id": "75",
@@ -5191,7 +5200,8 @@ window.JINAN_PAPERS.push({
               "hurt v. 疼痛",
               "ground n. 地面"
             ]
-          }
+          },
+          "stemZh": "第 75 空：如果不是的话，当你长时间在坚硬的地面上跑步时，______ (you) 脚可能会疼。"
         }
       ],
       "handout": {

@@ -4229,7 +4229,54 @@ window.JINAN_PAPERS.push({
             "What is the school like?",
             "What does your school look like?",
             "What does the school look like?"
-          ]
+          ],
+          "sit": {
+            "en": "What's your school like?",
+            "zh": "你的学校是什么样的？",
+            "see": "图里是一栋很大的教学楼，旁边有操场，操场上有跑道和球场。",
+            "ask": "回答的人说 It's modern and big（它又现代又大），说的是一个地方的样子，所以问的是“什么样”。\nIt（它）指图里的学校，所以问的是：你的学校是什么样的？\n回答里的 It's 是 It is 的缩写，说的是现在的样子，所以问句也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "What's",
+                "是什么",
+                "What's 是 What is 的缩写。what 是“什么”，放在句子最前面。学校只有一所，所以用 is。"
+              ],
+              [
+                "your school",
+                "你的学校",
+                "school 是“学校”。问对方的学校，前面加 your（你的）。"
+              ],
+              [
+                "like",
+                "样的",
+                "这里的 like 不是“喜欢”，是“像”。What is … like? 是固定搭配，问“……是什么样的”，like 要放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "What does your school look like?",
+                "look like 是“看起来像”，这时用 does 来问，look 用原形"
+              ],
+              [
+                "What's the school like?",
+                "the school 是“这所学校”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 like，写成 What's your school，这就变成问“你的学校是哪一所”了；把两种说法混在一起，写成 What does your school like，这就变成问“你的学校喜欢什么”了。",
+            "k": "问是什么样的：What's + 人或东西 + like?",
+            "w": [
+              [
+                "What is … like?",
+                "phr.",
+                "……是什么样的？"
+              ],
+              [
+                "modern",
+                "adj.",
+                "现代的"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -4257,7 +4304,68 @@ window.JINAN_PAPERS.push({
             "I like biology the best.",
             "I like biology most.",
             "I like biology the most."
-          ]
+          ],
+          "sit": {
+            "en": "My favourite subject is biology.",
+            "zh": "我最喜欢的科目是生物。",
+            "see": "图里是一台显微镜，旁边写着“生物”。",
+            "ask": "上一句问 What's your favourite subject?（你最喜欢的科目是什么？）所以要回答一个科目，图上写着“生物”。\n问句里的 What's 是 What is 的缩写，说的是平时的喜好，所以回答也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "My",
+                "我",
+                "问的是 your（你的），回答的人说自己，要换成 my（我的）。"
+              ],
+              [
+                "favourite subject",
+                "最喜欢的科目",
+                "favourite 是“最喜欢的”，subject 是“科目”。这里只说一个科目，subject 后面不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "主语是 My favourite subject（我最喜欢的科目），只有一个，所以用 is。"
+              ],
+              [
+                "biology",
+                "生物",
+                "biology 是“生物”这门课。科目名称前面不加 the，在句子中间第一个字母也不用大写。"
+              ]
+            ],
+            "also": [
+              [
+                "It's biology.",
+                "It（它）代替 my favourite subject（我最喜欢的科目）"
+              ],
+              [
+                "I like biology best.",
+                "like … best 是“最喜欢……”"
+              ],
+              [
+                "Biology is my favourite subject.",
+                "把 Biology（生物）放到前面说，这时 B 要大写"
+              ]
+            ],
+            "e": "常见的错有两个：照抄问句里的 your，写成 Your favourite subject，说自己要用 My；biology 拼错，可以分成 bi、o、lo、gy 四段来记，结尾是 gy。",
+            "k": "说最喜欢什么：My favourite + 名词 + is + 具体的东西",
+            "w": [
+              [
+                "biology",
+                "n.",
+                "生物（科目）"
+              ],
+              [
+                "subject",
+                "n.",
+                "科目"
+              ],
+              [
+                "favourite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -4278,7 +4386,50 @@ window.JINAN_PAPERS.push({
             "Can he play the drums",
             "Can he play the drums?",
             "Can the boy play the drums?"
-          ]
+          ],
+          "sit": {
+            "en": "Can he play the drums?",
+            "zh": "他会打鼓吗？",
+            "see": "图里有一个男孩拿着鼓槌，正在打架子鼓。",
+            "ask": "回答是 Yes, he can（是的，他会）。用 can 回答，说明问句是用 Can 开头的，问的是“会不会”。\n回答里的 he（他）就是图里的男孩。看图可以知道，问的是打鼓。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。问“会不会”，把 Can 放在句子最前面。回答用的是 can，正好对得上。"
+              ],
+              [
+                "he",
+                "他",
+                "回答里用的是 he（他），问的也是他，就是图里的男孩。"
+              ],
+              [
+                "play the drums",
+                "打鼓",
+                "drum 是“鼓”。说打鼓、弹钢琴、弹吉他时，乐器名称前面要加 the。架子鼓有好几面鼓，所以用复数 drums。前面有 can，所以 play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Can the boy play the drums?",
+                "不用 he，写 the boy（这个男孩）"
+              ]
+            ],
+            "e": "常见的错有两个：给 play 加 s，写成 Can he plays the drums，can 后面的动词要用原形；漏掉 the，写成 play drums，课本上的写法是 play the drums，考试时 the 不能少。",
+            "k": "问会不会做某事：Can + 人 + 动词原形 …?；play the + 乐器",
+            "w": [
+              [
+                "play the drums",
+                "phr.",
+                "打鼓"
+              ],
+              [
+                "drum",
+                "n.",
+                "鼓"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -4303,7 +4454,54 @@ window.JINAN_PAPERS.push({
             "How old is Lisa now?",
             "How old is she now?",
             "How old is Lisa this year?"
-          ]
+          ],
+          "sit": {
+            "en": "How old is Lisa?",
+            "zh": "莉萨多大了？",
+            "see": "图里有一个戴着生日帽的女孩，手里端着生日蛋糕，下面写着她的名字 Lisa（莉萨）。",
+            "ask": "回答是 She is twelve years old（她十二岁），说的是年龄，所以问的是“多大”，用 How old 开头。\n回答里的 She（她）就是图里的 Lisa，所以问句里写 Lisa。\n回答用了 is，说的是现在的年龄，所以问句也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "How old",
+                "多大",
+                "old 在这里说的是年龄。How old 是固定搭配，问“多大、几岁”，两个词连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "",
+                "只问 Lisa 一个人，所以用 is。中文说“多大了”，不用把“是”说出来，英文里却不能少。"
+              ],
+              [
+                "Lisa",
+                "莉萨",
+                "这是图里写的名字。人名的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "How old is she?",
+                "she 是“她”，指图里的 Lisa"
+              ],
+              [
+                "How old is the girl?",
+                "the girl 是“这个女孩”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 How old Lisa；写成 How old Lisa is，问句里 is 要放在 Lisa 前面。",
+            "k": "问年龄：How old + is + 人?",
+            "w": [
+              [
+                "how old",
+                "phr.",
+                "多大；几岁"
+              ],
+              [
+                "… years old",
+                "phr.",
+                "……岁"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -4339,7 +4537,59 @@ window.JINAN_PAPERS.push({
             "He usually brushes his teeth at 7:00.",
             "Tom usually brushes teeth at 7:00.",
             "Tom usually brushes his teeth at 7:00."
-          ]
+          ],
+          "sit": {
+            "en": "He usually brushes his teeth at 7:30.",
+            "zh": "他通常 7:30 刷牙。",
+            "see": "图里有一个男孩正在刷牙，右下角有一个钟，时间是 7:30。",
+            "ask": "上一句问 What time does Tom usually brush teeth?（汤姆通常几点刷牙？）What time 问的是几点，看图里的钟可以知道是 7:30。\n问句用了 does 和 usually（通常），说的是经常做的事，所以回答也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替问句里的 Tom（汤姆）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 brushes 前面。"
+              ],
+              [
+                "brushes his teeth",
+                "刷牙",
+                "brush 是“刷”。主语 He 是“他”，只有一个人，所以动词要变；brush 以 sh 结尾，后面加 es，写成 brushes。teeth 是“牙齿”，一颗是 tooth，多颗是 teeth。刷的是自己的牙，前面加 his（他的）。"
+              ],
+              [
+                "at 7:30",
+                "7:30",
+                "说“在几点几分”，前面用 at。"
+              ]
+            ],
+            "also": [
+              [
+                "He usually brushes his teeth at half past seven.",
+                "half past seven 是“七点半”，half 是“一半”，past 是“过了”"
+              ],
+              [
+                "Tom usually brushes his teeth at 7:30.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：照抄问句里的 brush，写成 He usually brush，回答时没有 does 了，要写成 brushes；把 teeth 写成 tooth，刷牙刷的不止一颗，要用复数 teeth。",
+            "k": "回答几点做某事：He / She + usually + 动词加 s 或 es + at + 几点",
+            "w": [
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙（one's 要换成 my、his 这类词）"
+              ],
+              [
+                "tooth",
+                "n.",
+                "牙齿（复数是 teeth）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

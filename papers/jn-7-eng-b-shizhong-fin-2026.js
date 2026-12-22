@@ -1412,7 +1412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The little horse became <u>confused</u>.",
-          "zh": "小马感到很困惑。",
+          "zh": "小马变得困惑起来。",
           "words": [
             {
               "w": "confused",
@@ -1514,7 +1514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "From that day, he learned to listen to others, but also to think for himself.",
-          "zh": "从那天起，他学会了听取别人的意见，同时也要自己动脑思考。",
+          "zh": "从那天起，他学会了听取别人的意见，但也学会了自己思考。",
           "words": [
             {
               "w": "learn to do",
@@ -1614,7 +1614,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "关于这条河，牛是怎么说的？",
           "optionsZh": {
-            "A": "河水很深。",
+            "A": "河水相当深。",
             "B": "河水有点凉。",
             "C": "河水流得很急，但很安全。",
             "D": "河水一点儿也不深。"
@@ -1780,7 +1780,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Making time to talk helps you share your feelings, news and ideas.",
-          "zh": "抽出时间聊天能帮助你分享自己的感受、新闻和想法。",
+          "zh": "抽出时间聊天能帮助你分享自己的感受、消息和想法。",
           "words": [
             {
               "w": "make time to do",
@@ -2247,7 +2247,7 @@ window.JINAN_PAPERS.push({
             "A": "在体育馆里做运动让人们更快乐。",
             "B": "和朋友一起写作业能拉近人们之间的距离。",
             "C": "一起吃饭能让人们更快乐、更亲近。",
-            "D": "看电视让人们感觉良好、兴奋。"
+            "D": "看电视能帮助人们感觉良好、感到兴奋。"
           }
         },
         {
@@ -2878,7 +2878,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "It's a city called Ice City. The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.",
-          "zh": "这是一座被称为“冰城”的城市。这里最受欢迎的地方是冰雪大世界，你可以在那里看到巨大的冰建筑和卡通形象。"
+          "zh": "这是一座被称为“冰城”的城市。这里最受欢迎的地方是冰雪大世界，你可以在那里看到大型冰建筑和卡通形象。"
         },
         {
           "key": "C",
@@ -2898,7 +2898,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "It is famous for its springs. Baotu Spring is the No.1 spring in China. You can take a boat on Daming Lake.",
-          "zh": "这里以泉水闻名。趵突泉是中国第一泉。你可以在大明湖上乘船游览。"
+          "zh": "这里以泉水闻名。趵突泉是中国第一泉。你可以在大明湖上乘船。"
         }
       ],
       "translation": [
@@ -2973,7 +2973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "45. Dora: \"I hope to take a boat on the lake.\"",
-          "zh": "45. Dora：“我希望能在湖上乘船游玩。”",
+          "zh": "45. Dora：“我希望能在湖上乘船。”",
           "words": [
             {
               "w": "hope to do",
@@ -3048,7 +3048,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.",
-          "zh": "这里最受欢迎的地方是冰雪大世界，你可以在那里看到巨大的冰建筑和卡通形象。",
+          "zh": "这里最受欢迎的地方是冰雪大世界，你可以在那里看到大型冰建筑和卡通形象。",
           "words": [
             {
               "w": "popular",
@@ -3114,7 +3114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "D. It's a very old and amazing walled city in Shanxi, China.",
-          "zh": "D. 这是中国山西一座非常古老、令人惊叹的城墙环绕的城市。",
+          "zh": "D. 这是中国山西一座非常古老、令人惊叹的有城墙的城市。",
           "words": [
             {
               "w": "walled",
@@ -3211,7 +3211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "You can take a boat on Daming Lake.",
-          "zh": "你可以在大明湖上乘船游览。",
+          "zh": "你可以在大明湖上乘船。",
           "words": []
         }
       ],
@@ -3435,7 +3435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Linda: I'm reading a story named Hua Mulan. [[48|I'm trying to know more about Chinese.]]",
-          "zh": "Linda：我正在读一个名叫《花木兰》的故事。我正努力多了解中国的语言和文化。",
+          "zh": "Linda：我正在读一个名叫《花木兰》的故事。我正努力多了解一些中文。",
           "words": [
             {
               "w": "named",
@@ -3455,7 +3455,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "Chinese",
               "pos": "n.",
-              "zh": "中文；（此处泛指）中国的语言和文化"
+              "zh": "中文；汉语"
             }
           ]
         },
@@ -3663,7 +3663,7 @@ window.JINAN_PAPERS.push({
             "A": "我想读书。",
             "B": "我喜欢在电视上看它。",
             "C": "我认为你也应该读一读。",
-            "D": "我正努力多了解中国的语言和文化。"
+            "D": "我正努力多了解一些中文。"
           }
         },
         {
@@ -3847,7 +3847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Lily would like to go outside and play [[52|football]] with her friends.",
-          "zh": "Lily 想到外面和朋友们踢足球。",
+          "zh": "Lily 想去外面和朋友们踢足球。",
           "words": [
             {
               "w": "would like to do",
@@ -4036,7 +4036,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Just then, she looked out of the window and saw a [[59|real]] rainbow in the sky.",
-          "zh": "就在这时，她朝窗外望去，看见天空中出现了一道真正的彩虹。",
+          "zh": "就在这时，她朝窗外望去，看见天空中有一道真正的彩虹。",
           "words": [
             {
               "w": "just then",
@@ -4196,7 +4196,7 @@ window.JINAN_PAPERS.push({
               "badminton n. 羽毛球"
             ]
           },
-          "stemZh": "第 52 空：Lily 想到外面和朋友们一起玩______。",
+          "stemZh": "第 52 空：Lily 想去外面和朋友们一起玩______。",
           "optionsZh": {
             "A": "网球",
             "B": "篮球",
@@ -4596,7 +4596,8 @@ window.JINAN_PAPERS.push({
               "rich adj. 富有的",
               "money n. 钱"
             ]
-          }
+          },
+          "stemZh": "拥有的钱非常少。(61 竖行，首字母 p，4字母)"
         },
         {
           "id": "62",
@@ -4616,7 +4617,8 @@ window.JINAN_PAPERS.push({
               "African adj. 非洲的",
               "neck n. 脖子"
             ]
-          }
+          },
+          "stemZh": "一种高大的非洲动物，脖子和腿都非常长。(62 竖行，首字母 g，7字母)"
         },
         {
           "id": "63",
@@ -4637,7 +4639,8 @@ window.JINAN_PAPERS.push({
               "next to 紧挨着；在……隔壁",
               "near prep. 在……附近"
             ]
-          }
+          },
+          "stemZh": "住在你隔壁或附近的人。(63 横行，首字母 n，9字母英式拼写)"
         },
         {
           "id": "64",
@@ -4657,7 +4660,8 @@ window.JINAN_PAPERS.push({
               "direction n. 方向",
               "rise v. 升起"
             ]
-          }
+          },
+          "stemZh": "太阳升起的方向。(64 横行，首字母 e，4字母)"
         },
         {
           "id": "65",
@@ -4677,7 +4681,8 @@ window.JINAN_PAPERS.push({
               "weekday n. 工作日",
               "Saturday n. 星期六"
             ]
-          }
+          },
+          "stemZh": "你不工作的星期六和星期日。(65 横行，首字母 w，7字母)"
         },
         {
           "id": "66",
@@ -4697,7 +4702,8 @@ window.JINAN_PAPERS.push({
               "try one's best to do 尽力做某事",
               "life n. 生命（复数 lives）"
             ]
-          }
+          },
+          "stemZh": "医生们尽最大努力______ /seɪv/ 人们的生命。"
         },
         {
           "id": "67",
@@ -4717,7 +4723,8 @@ window.JINAN_PAPERS.push({
               "follow v. 遵守",
               "school rules 校规"
             ]
-          }
+          },
+          "stemZh": "我______ /ˈprɒmɪs/ 遵守校规。"
         },
         {
           "id": "68",
@@ -4737,7 +4744,8 @@ window.JINAN_PAPERS.push({
               "hold v. 举办；举行",
               "plan to do 计划做某事"
             ]
-          }
+          },
+          "stemZh": "我们学校计划举办一个校园阅读______ /ˈfestɪvl/。"
         },
         {
           "id": "69",
@@ -4757,7 +4765,8 @@ window.JINAN_PAPERS.push({
               "true adj. 真实的",
               "tell the truth 说实话"
             ]
-          }
+          },
+          "stemZh": "对你身边的每个人说______ (true) 很重要。"
         },
         {
           "id": "70",
@@ -4777,7 +4786,8 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心",
               "skating n. 滑冰"
             ]
-          }
+          },
+          "stemZh": "对瑞士的大多数人来说，滑冰是冬天______ (have) 乐趣的最好方式。"
         },
         {
           "id": "71",
@@ -4797,7 +4807,8 @@ window.JINAN_PAPERS.push({
               "seat belt 安全带",
               "please 请"
             ]
-          }
+          },
+          "stemZh": "你坐在汽车里时，请______ (put) 上你的安全带。"
         },
         {
           "id": "72",
@@ -4817,7 +4828,8 @@ window.JINAN_PAPERS.push({
               "pick v. 采；摘",
               "farm n. 农场"
             ]
-          }
+          },
+          "stemZh": "我和父母计划去农场摘一些______ (strawberry)。"
         },
         {
           "id": "73",
@@ -4837,7 +4849,8 @@ window.JINAN_PAPERS.push({
               "tennis racket 网球拍",
               "purple adj. 紫色的"
             ]
-          }
+          },
+          "stemZh": "那个紫色的网球拍不是 Emma 的。______ (she) 是白色的。"
         },
         {
           "id": "74",
@@ -4857,7 +4870,8 @@ window.JINAN_PAPERS.push({
               "tired adj. 疲倦的",
               "sleepy adj. 困倦的"
             ]
-          }
+          },
+          "stemZh": "经过一个漫长而______ (tire) 的上学日，他感到困倦。"
         },
         {
           "id": "75",
@@ -4877,7 +4891,8 @@ window.JINAN_PAPERS.push({
               "last month 上个月",
               "farm n. 农场"
             ]
-          }
+          },
+          "stemZh": "上个月他们在一个农场______ (spend) 了一天。"
         }
       ],
       "handout": {

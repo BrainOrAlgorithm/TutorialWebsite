@@ -956,7 +956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"Please tree, grow big and tall so we can read under you.\"",
-          "zh": "“大树呀，请你长得又高又大，这样我们就能在你下面读书了。”",
+          "zh": "“树呀，请你长得又高又大，这样我们就能在你下面读书了。”",
           "words": [
             {
               "w": "under",
@@ -1733,7 +1733,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For them, a photo is something big and important, so they want to look serious.",
-          "zh": "对他们来说，照相是一件重大的事情，所以他们想让自己看起来严肃一些。",
+          "zh": "对他们来说，照相是一件重要的大事，所以他们想让自己看起来严肃。",
           "words": [
             {
               "w": "important",
@@ -2119,7 +2119,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They love watching little cats play or small dogs run.",
-          "zh": "他们喜欢看小猫玩耍、小狗奔跑。",
+          "zh": "他们喜欢看小猫玩耍或小狗奔跑。",
           "words": [
             {
               "w": "watch sb do sth",
@@ -2799,7 +2799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|They are not just words before a person's name.]]",
-          "zh": "姓氏不只是一个人名字前面的几个字。",
+          "zh": "姓氏不只是一个人名字前面的字。",
           "words": [
             {
               "w": "not just",
@@ -3122,7 +3122,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "They are not just words before a person's name.",
-          "zh": "它们不只是一个人名字前面的几个字。"
+          "zh": "它们不只是一个人名字前面的字。"
         },
         {
           "key": "E",
@@ -5220,7 +5220,54 @@ window.JINAN_PAPERS.push({
               "black adj. 黑色的"
             ]
           },
-          "stemZh": "A：______？\nB：它是黑色的。"
+          "stemZh": "A：______？\nB：它是黑色的。",
+          "sit": {
+            "en": "What color is the cap?",
+            "zh": "这顶帽子是什么颜色的？",
+            "see": "图里是一顶深色的棒球帽。",
+            "ask": "B 回答 It is black（它是黑色的），说的是颜色，所以 A 问的是“什么颜色”。\nB 说的 It（它）就是图里的帽子，所以 A 问的是这顶帽子。\nB 用了 is，说的是现在的样子，所以 A 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "What color",
+                "什么颜色",
+                "what 是“什么”，color 是“颜色”，合起来问“什么颜色”。这两个词要连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "帽子只有一顶，所以用 is，不用 are。问句里 is 要放在 the cap 前面。"
+              ],
+              [
+                "the cap",
+                "这顶帽子",
+                "cap 是前面有帽檐的帽子。说的就是图里这一顶，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What color is your cap?",
+                "your cap 是“你的帽子”"
+              ],
+              [
+                "What's the color of the cap?",
+                "换成“这顶帽子的颜色是什么”，the color of 是“……的颜色”"
+              ]
+            ],
+            "e": "常见的错有两个：把 is 放到最后，写成 What color the cap is，问句里 is 要放在 the cap 前面；漏掉 color，写成 What is the cap，这就变成问“帽子是什么”了。",
+            "k": "问颜色：What color + is + 一样东西?",
+            "w": [
+              [
+                "color",
+                "n.",
+                "颜色（英国写法是 colour）"
+              ],
+              [
+                "cap",
+                "n.",
+                "（有帽檐的）帽子"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -5255,7 +5302,59 @@ window.JINAN_PAPERS.push({
               "sister n. 姐姐；妹妹"
             ]
           },
-          "stemZh": "A：你姐姐（或妹妹）周末喜欢做什么？\nB：______。"
+          "stemZh": "A：你姐姐（或妹妹）周末喜欢做什么？\nB：______。",
+          "sit": {
+            "en": "She likes to play the piano.",
+            "zh": "她喜欢弹钢琴。",
+            "see": "图里有一个女孩坐在凳子上，正在弹钢琴。",
+            "ask": "A 问 What does your sister like to do on weekends?（你姐姐或妹妹周末喜欢做什么？）所以 B 要说她喜欢做的事，看图可以知道是弹钢琴。\nA 用的是 does … like，说的是平时的爱好，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 your sister（你的姐姐或妹妹）。"
+              ],
+              [
+                "likes",
+                "喜欢",
+                "原形是 like（喜欢）。主语 She 是“她”，只有一个人，所以动词后面要加 s，写成 likes。"
+              ],
+              [
+                "to play",
+                "弹",
+                "like to do 是“喜欢做某事”，to 后面的动词用原形，所以写 to play。play 后面接乐器，是“弹、演奏”。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "piano 是“钢琴”。说弹钢琴、弹吉他、打鼓时，乐器名称前面要加 the，所以写 play the piano。"
+              ]
+            ],
+            "also": [
+              [
+                "She likes playing the piano.",
+                "like 后面也可以接动词的 -ing 形式"
+              ],
+              [
+                "My sister likes to play the piano.",
+                "不用 She，直接写 My sister（我的姐姐或妹妹）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 like 加 s，写成 She like；漏掉 the，写成 play piano，课本上的写法是 play the piano，考试时 the 不能少。",
+            "k": "说某人喜欢做什么：She / He likes to + 动词原形；play the + 乐器",
+            "w": [
+              [
+                "like to do",
+                "phr.",
+                "喜欢做某事"
+              ],
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5281,7 +5380,59 @@ window.JINAN_PAPERS.push({
               "How many ...? 多少……？"
             ]
           },
-          "stemZh": "A：______？\nB：有四只。"
+          "stemZh": "A：______？\nB：有四只。",
+          "sit": {
+            "en": "How many sheep are there on the farm?",
+            "zh": "农场上有多少只绵羊？",
+            "see": "图里是一个农场，有房子和栅栏，草地上有 4 只绵羊，其中两只只露出一部分。",
+            "ask": "B 回答 There are four（有四只），是一个数量，所以 A 问的是“多少”，用 How many 开头。\n图里正好有 4 只绵羊，所以 A 问的是绵羊。\nB 用了 There are（有），说的是现在有几只，所以 A 用一般现在时，写 are there。",
+            "parts": [
+              [
+                "How many",
+                "多少只",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数（表示不止一个）。"
+              ],
+              [
+                "sheep",
+                "绵羊",
+                "sheep 是“绵羊”。这个词很特别，一只是 sheep，很多只还是 sheep，后面不加 s。"
+              ],
+              [
+                "are there",
+                "有",
+                "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。"
+              ],
+              [
+                "on the farm",
+                "农场上",
+                "farm 是“农场”。说“在农场上”，前面用 on，要写成 on the farm。"
+              ]
+            ],
+            "also": [
+              [
+                "How many sheep are there?",
+                "不写地点也可以"
+              ],
+              [
+                "How many sheep are there in the picture?",
+                "in the picture 是“在图里”"
+              ]
+            ],
+            "e": "不要写成 How many sheeps。sheep 表示很多只时也不加 s。也不要写 is there，How many 后面的名词表示不止一个，要用 are。",
+            "k": "问数量：How many + 复数名词 + are there + 地点?",
+            "w": [
+              [
+                "sheep",
+                "n.",
+                "绵羊（一只、多只写法一样）"
+              ],
+              [
+                "on the farm",
+                "phr.",
+                "在农场上"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5316,7 +5467,54 @@ window.JINAN_PAPERS.push({
               "yours pron. 你的（东西）"
             ]
           },
-          "stemZh": "A：______？\nB：不，它们不是我的。它们是 Bob 的。"
+          "stemZh": "A：______？\nB：不，它们不是我的。它们是 Bob 的。",
+          "sit": {
+            "en": "Are these ping-pong bats yours?",
+            "zh": "这些乒乓球拍是你的吗？",
+            "see": "图里有两只乒乓球拍。",
+            "ask": "B 用 No（不）开头回答，说明 A 问的是“是不是”。B 接着说的是 they are，所以 A 的问句把 Are 放在最前面。\nB 说 they are not mine（它们不是我的），they（它们）指图里的两只球拍，所以 A 问的是：这些球拍是你的吗？\nB 用了 are，说的是现在的情况，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Are",
+                "是",
+                "球拍有两只，不止一个，所以用 are，不用 is。问“是不是”，Are 要放在句子最前面。"
+              ],
+              [
+                "these ping-pong bats",
+                "这些乒乓球拍",
+                "these 是“这些”，后面的名词要用复数。bat 是“球拍”，两只就加 s，写成 bats。ping-pong 是“乒乓球”。"
+              ],
+              [
+                "yours",
+                "你的",
+                "B 说的是 mine（我的），A 问对方，就用 yours（你的）。yours 后面不再接名词。"
+              ]
+            ],
+            "also": [
+              [
+                "Are these your ping-pong bats?",
+                "your 后面要接名词，所以写 your ping-pong bats"
+              ],
+              [
+                "Are they your ping-pong bats?",
+                "they 是“它们”，指图里的球拍"
+              ]
+            ],
+            "e": "常见的错有两个：把 yours 写成 your，your 后面一定要有名词，放在句子最后要用 yours；把 bats 写成 bat，忘了加 s。",
+            "k": "问东西是不是对方的：Are these + 复数名词 + yours?",
+            "w": [
+              [
+                "ping-pong bat",
+                "phr.",
+                "乒乓球拍"
+              ],
+              [
+                "yours",
+                "pron.",
+                "你的（后面不接名词）"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5352,7 +5550,73 @@ window.JINAN_PAPERS.push({
               "between ... and ... 在……和……之间"
             ]
           },
-          "stemZh": "A：打扰一下，教学楼在哪里？\nB：______。"
+          "stemZh": "A：打扰一下，教学楼在哪里？\nB：______。",
+          "sit": {
+            "en": "It is between the library and the sports field.",
+            "zh": "它在图书馆和体育场中间。",
+            "see": "图里并排有三个地方，从左到右写着：图书馆、教学楼、体育场。",
+            "ask": "A 问 where is the teaching building?（教学楼在哪里？）所以 B 要回答位置。\n看图可以知道，教学楼的左边是图书馆，右边是体育场，它在这两个地方中间。\nA 用了 is，说的是现在的位置，所以 B 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "It is",
+                "它在",
+                "It（它）代替 A 句里的 the teaching building（教学楼）。is 后面接地点，表示“在”。"
+              ],
+              [
+                "between",
+                "中间",
+                "between 是“在……中间”，用在两个东西之间。固定搭配是 between A and B（在 A 和 B 中间）。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”。说的是学校里的那一座，前面加 the。"
+              ],
+              [
+                "and",
+                "和",
+                "between 后面的两个地方，用 and（和）连起来。"
+              ],
+              [
+                "the sports field",
+                "体育场",
+                "sports 是“体育运动”，field 是“场地”，合起来是“运动场、体育场”。前面也要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "The teaching building is between the library and the sports field.",
+                "不用 It，直接写 The teaching building（教学楼）"
+              ],
+              [
+                "It is between the library and the playground.",
+                "playground 是“操场”"
+              ],
+              [
+                "It is between the library and the stadium.",
+                "stadium 是“体育场”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 It is，只写 Between the library and the sports field，这样不是完整的句子；把 and 写成 or，between 要和 and 一起用。",
+            "k": "说位置：主语 + is + between A and B",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……中间"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "sports field",
+                "phr.",
+                "运动场；体育场"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

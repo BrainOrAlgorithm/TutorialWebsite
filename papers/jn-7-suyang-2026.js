@@ -3791,7 +3791,50 @@ window.JINAN_PAPERS.push({
             "They're geese.",
             "They are two geese.",
             "They're two geese."
-          ]
+          ],
+          "sit": {
+            "en": "They are geese.",
+            "zh": "它们是鹅。",
+            "see": "图里有两只鹅，脖子很长，头上有一个鼓起来的包。",
+            "ask": "A 问 What are these in English?（这些用英语怎么说？）所以 B 要说出图里动物的英文名称：鹅。\nA 用了 are these（这些是），说明不止一只，所以 B 用 They are 来回答。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "They（它们）代替 A 句里的 these（这些），指图里的两只鹅。"
+              ],
+              [
+                "are",
+                "是",
+                "They 表示不止一个，所以用 are，不用 is。"
+              ],
+              [
+                "geese",
+                "鹅",
+                "一只鹅是 goose。图里有两只，要用复数（表示不止一个）。goose 的复数不加 s，要把中间的 oo 改成 ee，写成 geese，这个词要单独记。"
+              ]
+            ],
+            "also": [
+              [
+                "They are two geese.",
+                "多说了数量 two（两只）"
+              ]
+            ],
+            "e": "不要写成 They are gooses。goose 的复数是 geese，不加 s。也不要写成 They are goose，图里有两只，要用复数。",
+            "k": "回答 What are these?：They are + 复数名词",
+            "w": [
+              [
+                "goose",
+                "n.",
+                "鹅（复数是 geese）"
+              ],
+              [
+                "in English",
+                "phr.",
+                "用英语"
+              ]
+            ]
+          }
         },
         {
           "num": "68(图2)",
@@ -3815,7 +3858,54 @@ window.JINAN_PAPERS.push({
             "Whose is this drum?",
             "Whose is that drum?",
             "Whose is the drum?"
-          ]
+          ],
+          "sit": {
+            "en": "Whose drum is this?",
+            "zh": "这是谁的鼓？",
+            "see": "图里是一面大鼓，放在鼓架上。",
+            "ask": "B 回答 It is my little brother's（它是我弟弟的），说的是东西属于谁，所以 A 问的是“谁的”，用 Whose 开头。\nB 说的 It（它）就是图里的鼓，所以 A 问的是：这是谁的鼓？\nB 用了 is，说的是现在的情况，所以 A 也用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "Whose drum",
+                "谁的鼓",
+                "whose 是“谁的”，drum 是“鼓”。问“谁的鼓”，这两个词连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "鼓只有一面，所以用 is。"
+              ],
+              [
+                "this",
+                "这",
+                "this 是“这、这个”，指图里的这面鼓。问句里 is 要放在 this 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose drum is it?",
+                "it 是“它”，指这面鼓"
+              ],
+              [
+                "Whose is this drum?",
+                "先问 Whose（谁的），再说 this drum（这面鼓）"
+              ]
+            ],
+            "e": "常见的错有两个：把 Whose 写成 Who's，Who's 是 Who is 的缩写，意思是“谁是”，不是“谁的”；写成 Whose drum this is，问句里 is 要放在 this 前面。",
+            "k": "问东西是谁的：Whose + 名词 + is this?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "drum",
+                "n.",
+                "鼓"
+              ]
+            ]
+          }
         },
         {
           "num": "69(图3)",
@@ -3835,7 +3925,50 @@ window.JINAN_PAPERS.push({
             "Can he play tennis",
             "Can he play tennis?",
             "Can the boy play tennis?"
-          ]
+          ],
+          "sit": {
+            "en": "Can he play tennis?",
+            "zh": "他会打网球吗？",
+            "see": "图里有一个男孩在网球场上，手里拿着网球拍。",
+            "ask": "B 回答 No, he can't（不，他不会）。用 can't 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 说的 he（他）就是图里的男孩。看图可以知道，问的是打网球。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。问“会不会”，把 Can 放在句子最前面。B 用 can't（不会）回答，正好对得上。"
+              ],
+              [
+                "he",
+                "他",
+                "B 回答时用的是 he（他），A 问的也是他，就是图里的男孩。"
+              ],
+              [
+                "play tennis",
+                "打网球",
+                "tennis 是“网球”，play 后面接球类运动，是“打”。前面有 can，所以 play 用原形，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Can the boy play tennis?",
+                "不用 he，写 the boy（这个男孩）"
+              ]
+            ],
+            "e": "常见的错有两个：给 play 加 s，写成 Can he plays tennis，can 后面的动词要用原形；多加 the，写成 play the tennis，球类运动前面不加 the。",
+            "k": "问会不会做某事：Can + 人 + 动词原形 …?",
+            "w": [
+              [
+                "play tennis",
+                "phr.",
+                "打网球"
+              ],
+              [
+                "can",
+                "v.",
+                "会；能"
+              ]
+            ]
+          }
         },
         {
           "num": "70(图4)",
@@ -3881,7 +4014,59 @@ window.JINAN_PAPERS.push({
             "Tom goes to bed at 9:00 p.m..",
             "Tom goes to bed at nine o'clock.",
             "Tom goes to bed at nine."
-          ]
+          ],
+          "sit": {
+            "en": "He usually goes to bed at 9:00 p.m.",
+            "zh": "他通常晚上 9 点上床睡觉。",
+            "see": "图里有一个男孩躺在床上睡觉，左上角写着 9:00 PM（晚上 9 点）。",
+            "ask": "A 问 What time does Tom usually go to bed?（汤姆通常几点上床睡觉？）What time 问的是几点，看图可以知道是晚上 9 点。\nA 用了 does 和 usually（通常），说的是经常做的事，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 goes 前面。"
+              ],
+              [
+                "goes to bed",
+                "上床睡觉",
+                "go to bed 是固定搭配，意思是“上床睡觉”，bed 前面不加 the。主语 He 是“他”，只有一个人，所以 go 要变，后面加 es，写成 goes。"
+              ],
+              [
+                "at 9:00 p.m.",
+                "晚上 9 点",
+                "说“在几点”，前面用 at。p.m. 表示中午 12 点以后，这里就是晚上。"
+              ]
+            ],
+            "also": [
+              [
+                "He usually goes to bed at nine o'clock.",
+                "9:00 写成 nine o'clock（九点钟）也可以"
+              ],
+              [
+                "He usually goes to bed at nine in the evening.",
+                "in the evening 是“在晚上”，这里和 9:00 p.m. 说的是同一个时间"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 A 句里的 go，写成 He usually go to bed，回答时没有 does 了，go 要写成 goes；把 at 写成 in，几点前面要用 at。",
+            "k": "回答几点做某事：He / She + usually + 动词加 s 或 es + at + 几点",
+            "w": [
+              [
+                "go to bed",
+                "phr.",
+                "上床睡觉"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
+          }
         },
         {
           "num": "71(图5)",
@@ -3906,7 +4091,59 @@ window.JINAN_PAPERS.push({
             "The pandas come from China.",
             "Pandas are from China.",
             "Pandas come from China."
-          ]
+          ],
+          "sit": {
+            "en": "They are from China.",
+            "zh": "它们来自中国。",
+            "see": "图里有一群大熊猫。",
+            "ask": "A 问 Where are the pandas from?（这些熊猫来自哪里？）所以 B 要回答一个地方。大熊猫的家乡是中国。\nA 用了 are，所以 B 也用一般现在时，动词用 are。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "They（它们）代替 A 句里的 the pandas（这些熊猫）。"
+              ],
+              [
+                "are from",
+                "来自",
+                "be from 是“来自”。They 表示不止一个，所以 be 变成 are。"
+              ],
+              [
+                "China",
+                "中国",
+                "China 是“中国”。国家的名字，第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "They come from China.",
+                "come from 也是“来自”，这时前面不用 are"
+              ],
+              [
+                "The pandas are from China.",
+                "不用 They，直接写 The pandas（这些熊猫）"
+              ]
+            ],
+            "e": "不要写成 They are come from China。are from 和 come from 都是“来自”，只能用一个，不能把 are 和 come 放在一起。",
+            "k": "回答来自哪里：They are from + 地方",
+            "w": [
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "panda",
+                "n.",
+                "熊猫"
+              ],
+              [
+                "China",
+                "n.",
+                "中国"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

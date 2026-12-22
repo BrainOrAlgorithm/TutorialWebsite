@@ -2704,8 +2704,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "We use language for all kinds of reasons, but the major one is to talk to each other. We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things. [[41|None of these could happen without language.]] The everyday use of language is to have conversations with each other.",
-          "zh": "我们使用语言有各种各样的原因，但主要的一个是彼此交谈。我们用它来聊天、玩游戏、讲笑话、寻求帮助，以及做上千件其他的事。没有语言，这些事一件都不可能发生。语言的日常用途就是彼此进行对话。",
+          "en": "We use language for all kinds of reasons, but the major one is to talk to each other.",
+          "zh": "我们使用语言有各种各样的原因，但主要的一个是彼此交谈。",
           "words": [
             {
               "w": "all kinds of",
@@ -2716,12 +2716,32 @@ window.JINAN_PAPERS.push({
               "w": "major",
               "pos": "adj.",
               "zh": "主要的；重大的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things.",
+          "zh": "我们用它来聊天、玩游戏、讲笑话、寻求帮助，以及做上千件其他的事。",
+          "words": [
             {
               "w": "have a chat",
               "pos": "phr.",
               "zh": "聊天"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|None of these could happen without language.]]",
+          "zh": "没有语言，这些事一件都不可能发生。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The everyday use of language is to have conversations with each other.",
+          "zh": "语言的日常用途就是彼此进行对话。",
+          "words": [
             {
               "w": "everyday",
               "pos": "adj.",
@@ -2731,19 +2751,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Having a conversation seems like the most natural thing in the world. We don't think twice about it now. But it wasn't always that way. We had to learn how to do it. [[42|We had to learn rules.]]",
-          "zh": "进行对话似乎是世界上最自然的事。现在我们不会对它多想。但它并不是一直都这样的。我们当时必须学习怎样做这件事。我们当时必须学习规则。",
+          "en": "Having a conversation seems like the most natural thing in the world.",
+          "zh": "进行对话似乎是世界上最自然的事。",
           "words": [
             {
               "w": "natural",
               "pos": "adj.",
               "zh": "自然的；天然的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We don't think twice about it now.",
+          "zh": "现在我们不会对它多想。",
+          "words": [
             {
               "w": "think twice",
               "pos": "phr.",
               "zh": "多想；再三考虑"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But it wasn't always that way.",
+          "zh": "但它并不是一直都这样的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We had to learn how to do it.",
+          "zh": "我们当时必须学习怎样做这件事。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[42|We had to learn rules.]]",
+          "zh": "我们当时必须学习规则。",
+          "words": [
             {
               "w": "rule",
               "pos": "n.",
@@ -2753,8 +2799,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "What's the most basic rule of having a successful conversation? We take turns. I speak and then you do and then I do and then you do. [[43|We don't speak at the same time.]] In an argument, we do sometimes hear a lot of people speaking together. But once the argument ends, everyone takes turns again.",
-          "zh": "进行一次成功的对话，最基本的规则是什么？我们轮流说话。我说，然后你说，然后我说，然后你说。我们不同时说话。在争吵中，我们有时确实会听到很多人一起说话。但是一旦争吵结束，每个人又会轮流说话。",
+          "en": "What's the most basic rule of having a successful conversation?",
+          "zh": "进行一次成功的对话，最基本的规则是什么？",
           "words": [
             {
               "w": "basic",
@@ -2765,17 +2811,50 @@ window.JINAN_PAPERS.push({
               "w": "successful",
               "pos": "adj.",
               "zh": "成功的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We take turns.",
+          "zh": "我们轮流说话。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I speak and then you do and then I do and then you do.",
+          "zh": "我说，然后你说，然后我说，然后你说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[43|We don't speak at the same time.]]",
+          "zh": "我们不同时说话。",
+          "words": [
             {
               "w": "at the same time",
               "pos": "phr.",
               "zh": "同时"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In an argument, we do sometimes hear a lot of people speaking together.",
+          "zh": "在争吵中，我们有时确实会听到很多人一起说话。",
+          "words": [
             {
               "w": "argument",
               "pos": "n.",
               "zh": "争吵；争论"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But once the argument ends, everyone takes turns again.",
+          "zh": "但是一旦争吵结束，每个人又会轮流说话。",
+          "words": [
             {
               "w": "once",
               "pos": "conj.",
@@ -2785,33 +2864,66 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This is especially important if there are several people taking part in a conversation. Imagine: you're in the street talking to three other people about the latest film **Dear You**. [[44|Everyone has got something to say about it.]] If it's going to be a successful conversation, then all four of you need to get the chance to have your say. If that happens, everyone's happy. If that doesn't happen, you can end up feeling quite mad.",
-          "zh": "如果有好几个人参加一次对话，这一点就特别重要。想象一下：你在街上，正和另外三个人谈论最新的电影《Dear You》。每个人对它都有话要说。如果想让它成为一次成功的对话，那么你们四个人都需要得到机会来发表自己的看法。如果做到了这一点，每个人都开心。如果没有做到这一点，你最后可能会感到相当生气。",
+          "en": "This is especially important if there are several people taking part in a conversation.",
+          "zh": "如果有好几个人参加一次对话，这一点就特别重要。",
           "words": [
             {
               "w": "take part in",
               "pos": "phr.",
               "zh": "参加"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Imagine: you're in the street talking to three other people about the latest film **Dear You**.",
+          "zh": "想象一下：你在街上，正和另外三个人谈论最新的电影《Dear You》。",
+          "words": [
             {
               "w": "imagine",
               "pos": "v.",
               "zh": "想象"
             },
             {
+              "w": "latest",
+              "pos": "adj.",
+              "zh": "最新的；最近的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|Everyone has got something to say about it.]]",
+          "zh": "每个人对它都有话要说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If it's going to be a successful conversation, then all four of you need to get the chance to have your say.",
+          "zh": "如果想让它成为一次成功的对话，那么你们四个人都需要得到机会来发表自己的看法。",
+          "words": [
+            {
               "w": "have one's say",
               "pos": "phr.",
               "zh": "发表自己的看法"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If that happens, everyone's happy.",
+          "zh": "如果做到了这一点，每个人都开心。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If that doesn't happen, you can end up feeling quite mad.",
+          "zh": "如果没有做到这一点，你最后可能会感到相当生气。",
+          "words": [
             {
               "w": "end up",
               "pos": "phr.",
               "zh": "最后；最终"
-            },
-            {
-              "w": "latest",
-              "pos": "adj.",
-              "zh": "最新的；最近的"
             },
             {
               "w": "mad",
@@ -2822,33 +2934,73 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[45|Turn-taking doesn't come naturally.]] We have to learn how to do it. And babies start that learning process very early on, during the first year of life. They hear their mother talking... they coo or babble... the mother replies... they coo or babble again... the mother replies again. Listen-speak-listen-speak-listen. That's the key of any conversation. We have to learn to be listeners as well as speakers.",
-          "zh": "轮流说话不是天生就会的。我们必须学习怎样做这件事。而且婴儿很早就开始了这个学习过程，就在出生后的第一年里。他们听到妈妈说话……他们发出咕咕声或咿呀声……妈妈回应……他们又发出咕咕声或咿呀声……妈妈又回应。听—说—听—说—听。这是任何对话的关键。我们不仅要学会当说话的人，也要学会当倾听的人。",
+          "en": "[[45|Turn-taking doesn't come naturally.]]",
+          "zh": "轮流说话不是天生就会的。",
           "words": [
             {
               "w": "come naturally",
               "pos": "phr.",
               "zh": "天生就会；轻而易举"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We have to learn how to do it.",
+          "zh": "我们必须学习怎样做这件事。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "And babies start that learning process very early on, during the first year of life.",
+          "zh": "而且婴儿很早就开始了这个学习过程，就在出生后的第一年里。",
+          "words": [
             {
               "w": "process",
               "pos": "n.",
               "zh": "过程"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They hear their mother talking... they coo or babble... the mother replies... they coo or babble again... the mother replies again.",
+          "zh": "他们听到妈妈说话……他们发出咕咕声或咿呀声……妈妈回应……他们又发出咕咕声或咿呀声……妈妈又回应。",
+          "words": [
             {
               "w": "reply",
               "pos": "v.",
               "zh": "回应；回答"
-            },
-            {
-              "w": "as well as",
-              "pos": "phr.",
-              "zh": "不仅……也……；和"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Listen-speak-listen-speak-listen.",
+          "zh": "听—说—听—说—听。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "That's the key of any conversation.",
+          "zh": "这是任何对话的关键。",
+          "words": [
             {
               "w": "key",
               "pos": "n.",
               "zh": "关键；钥匙"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We have to learn to be listeners as well as speakers.",
+          "zh": "我们不仅要学会当说话的人，也要学会当倾听的人。",
+          "words": [
+            {
+              "w": "as well as",
+              "pos": "phr.",
+              "zh": "不仅……也……；和"
             }
           ]
         }
