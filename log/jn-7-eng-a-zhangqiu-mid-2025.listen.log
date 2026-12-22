@@ -1,0 +1,7 @@
+jn-7-eng-a-zhangqiu-mid-2025: 234 clips, 232 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN jn-7-eng-a-zhangqiu-mid-2025: clips 234 first 232 other seed 0 left 2
+LEFT s f028e7ad | My classmates like jiaozi, baozi and Mapo tofu. | My classmates like Jiaozha, Baozi, and Mapato Fu. / My classmates like Jiaozi, Baozi, and Mapatofu. | 0.088 []
+LEFT s dcfdcbcf | Lisa: Thank you. | Elisa, thank you. / Elisa, thank you. | 0.2 []
