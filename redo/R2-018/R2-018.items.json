@@ -1,0 +1,98 @@
+{
+ "id": "R2-018",
+ "unknown": [
+  "Harriet=hˈæɹiət"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "borrowing guide",
+   "pos": "",
+   "key": "borrowing-guide",
+   "text": "borrowing guide.",
+   "ps": "bˈɑɹəwɪŋ ɡˈId .",
+   "file": "audio/w/borrowing-guide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How long ...?",
+   "pos": "",
+   "key": "how-long~09c0ea50",
+   "text": "How long?",
+   "ps": "hˌW lˈɔŋ ?",
+   "file": "audio/w/how-long~09c0ea50.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wool",
+   "pos": "",
+   "key": "wool",
+   "text": "wool.",
+   "ps": "wˈʊl .",
+   "file": "audio/w/wool.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: Look!",
+   "key": "14d690d5",
+   "text": "Mike: Look!",
+   "file": "audio/s/R2-018/14d690d5.opus",
+   "ps": "mˈIk : lˈʊk !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This dish brings back a warm memory.",
+   "key": "37a7f6ea",
+   "text": "This dish brings back a warm memory.",
+   "file": "audio/s/R2-018/37a7f6ea.opus",
+   "ps": "ðˌɪs dˈɪʃ bɹˈɪŋz bˈæk ɐ wˈɔɹm mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My memory is poor, so I write everything down.",
+   "key": "59bfdfcf",
+   "text": "My memory is poor, so I write everything down.",
+   "file": "audio/s/R2-018/59bfdfcf.opus",
+   "ps": "mˌI mˈɛməɹi ɪz pˈʊɹ , sˌO ˌI ɹˈIt ˈɛvəɹiθˌɪŋ dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead of buying one, why not make your own?",
+   "key": "83027bcd",
+   "text": "Instead of buying one, why not make your own?",
+   "file": "audio/s/R2-018/83027bcd.opus",
+   "ps": "ɪnstˈɛd ʌv bˈIɪŋ wˈʌn , wˌI nˌɑt mˌAk jʊɹ ˈOn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "UNCLE TOM'S CABIN Writer: Harriet Beecher Stowe",
+   "key": "a9fc4d87",
+   "text": "UNCLE TOM'S CABIN. Writer: Harriet Beecher Stowe.",
+   "file": "audio/s/R2-018/a9fc4d87.opus",
+   "ps": "ˈʌŋkəl tˈɑmz kˈæbən . ɹˈITəɹ : hˈæɹiət bˈiʧəɹ stˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drink: Tea, Milk",
+   "key": "d142e1d0",
+   "text": "Drink: Tea, Milk.",
+   "file": "audio/s/R2-018/d142e1d0.opus",
+   "ps": "dɹˈɪŋk : tˈi , mˈɪlk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please give the flowers some water every morning.",
+   "key": "ec1c7ad9",
+   "text": "Please give the flowers some water every morning.",
+   "file": "audio/s/R2-018/ec1c7ad9.opus",
+   "ps": "plˈiz ɡˈɪv ðə flˈWəɹz sˌʌm wˈɔTəɹ ˈɛvəɹi mˈɔɹnɪŋ ."
+  }
+ ]
+}
