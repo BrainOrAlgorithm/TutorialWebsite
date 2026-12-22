@@ -1,0 +1,143 @@
+{
+ "id": "R-087",
+ "unknown": [
+  "le=lə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Xueye Lake",
+   "pos": "",
+   "key": "xueye-lake~482c19f6",
+   "text": "Xueye Lake.",
+   "ps": "ʃwˌɛjˈɛ lˈAk .",
+   "file": "audio/w/xueye-lake~482c19f6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gets up",
+   "pos": "v. phr.",
+   "key": "gets-up",
+   "text": "gets up.",
+   "ps": "ɡɛts ˈʌp .",
+   "file": "audio/w/gets-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what an",
+   "pos": "phr.",
+   "key": "what-an",
+   "text": "what an.",
+   "ps": "wˈʌt ɐn .",
+   "file": "audio/w/what-an.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talked to",
+   "pos": "v. phr.",
+   "key": "talked-to",
+   "text": "talked to.",
+   "ps": "tˈɔkt tu .",
+   "file": "audio/w/talked-to.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"See?",
+   "key": "6ff97b2d",
+   "text": "\"See?",
+   "file": "audio/s/R-087/6ff97b2d.opus",
+   "ps": "“ sˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the task, an AI-powered system played a key role.",
+   "key": "0a37b36c",
+   "text": "During the task, an AI powered system played a key role.",
+   "file": "audio/s/R-087/0a37b36c.opus",
+   "ps": "dˈʊɹɪŋ ðə tˈæsk , ɐn ˈAˌI pˈWəɹd sˈɪstəm plˈAd ɐ kˈi ɹˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His eyes fell on the notebook:",
+   "key": "d05fb337",
+   "text": "His eyes fell on the notebook.",
+   "file": "audio/s/R-087/d05fb337.opus",
+   "ps": "hˌɪz ˈIz fˈɛl ˌɔn ðə nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After all, if we had to be bitten by a snake to learn that it's dangerous, we might learn our lesson too late.",
+   "key": "cdb2e2d8",
+   "text": "After all, if we had to be bitten by a snake to learn that it's dangerous, we might learn our lesson too late.",
+   "file": "audio/s/R-087/cdb2e2d8.opus",
+   "ps": "ˈæftəɹ ˈɔl , ɪf wi hæd tə bi bˈɪtᵊn bI ɐ snˈAk tə lˈɜɹn ðæt ɪts dˈAnʤəɹəs , wi mˌIt lˈɜɹn ˌWəɹ lˈɛsən tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The red sign means we can't take photos here.",
+   "key": "d58546ef",
+   "text": "The red sign means we can't take photos here.",
+   "file": "audio/s/R-087/d58546ef.opus",
+   "ps": "ðə ɹˈɛd sˈIn mˈinz wi kˈænt tˈAk fˈOTˌOz hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why not hang photos of your family on your room wall?",
+   "key": "098d1e3f",
+   "text": "Why not hang photos of your family on your room wall?",
+   "file": "audio/s/R-087/098d1e3f.opus",
+   "ps": "wˌI nˌɑt hˈæŋ fˈOTˌOz ʌv jʊɹ fˈæmᵊli ˌɔn jʊɹ ɹˈum wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Yeah, I know him! He's amazing. Do you want to be an athlete like him?",
+   "key": "d9f049b8",
+   "text": "A: Yeah, I know him! He's amazing. Do you want to be an athlete like him?",
+   "file": "audio/s/R-087/d9f049b8.opus",
+   "ps": "ˈA : jˈɛə , ˌI nˈO hˌɪm ! hˌiz əmˈAzɪŋ . dˈu ju wˈɑnt tə bi ɐn ˈæθlˌit lˈIk hˌɪm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My friends and I took photos on the wall.",
+   "key": "8af6d120",
+   "text": "My friends and I took photos on the wall.",
+   "file": "audio/s/R-087/8af6d120.opus",
+   "ps": "mˌI fɹˈɛndz ænd ˌI tˈʊk fˈOTˌOz ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "below",
+   "key": "9253c0f2",
+   "text": "below.",
+   "file": "audio/s/R-087/9253c0f2.opus",
+   "ps": "bəlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One evening, someone asked if I had enough to eat, and I said, “wǒ miàn bāo le!”",
+   "key": "328736fb",
+   "text": "One evening, someone asked if I had enough to eat, and I said, “wǒ miàn bāo le!”.",
+   "file": "audio/s/R-087/328736fb.opus",
+   "ps": "wˈʌn ˈivnɪŋ , sˈʌmwˌʌn ˈæskt ɪf ˌI hæd ɪnˈʌf tʊ ˈit , ænd ˌI sˈɛd , “ wˈɔ mjˈɛn bˈW lə ! ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Luckily, through the Internet, new performers who go on sharing kuaiban pieces, like Liu and Wan, are playing an active role.",
+   "key": "8cea6338",
+   "text": "Luckily, through the Internet, new performers who go on sharing kuaiban pieces, like Liu and Wan, are playing an active role.",
+   "file": "audio/s/R-087/8cea6338.opus",
+   "ps": "lˈʌkəli , θɹu ði ˈɪntəɹnˌɛt , nˈu pəɹfˈɔɹməɹz hˌu ɡˌO ˌɔn ʃˈɛɹɪŋ kwˌIbˈɑn pˈisᵻz , lˈIk ljˈO ænd wˈɑn , ɑɹ plˈAɪŋ ɐn ˈæktɪv ɹˈOl ."
+  }
+ ]
+}
