@@ -1,0 +1,141 @@
+{
+ "id": "R-099",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "the same ... as ...",
+   "pos": "",
+   "key": "the-same-as~9e19953a",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~9e19953a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "liter",
+   "pos": "n.",
+   "key": "liter",
+   "text": "liter.",
+   "ps": "lˈitəɹ .",
+   "file": "audio/w/liter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be from / come from",
+   "pos": "",
+   "key": "be-from-come-from~53bdbba9",
+   "text": "be from or come from.",
+   "ps": "bi fɹʌm ɔɹ kˈʌm fɹʌm .",
+   "file": "audio/w/be-from-come-from~53bdbba9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unless",
+   "pos": "",
+   "key": "unless",
+   "text": "unless.",
+   "ps": "ənlˈɛs .",
+   "file": "audio/w/unless.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Emma: Hello, I'm Emma.",
+   "key": "50f124da",
+   "text": "Emma: Hello, I'm Emma.",
+   "file": "audio/s/R-099/50f124da.opus",
+   "ps": "ˈɛmə : həlˈO , ˌIm ˈɛmə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We will make zongzi.",
+   "key": "79f7e196",
+   "text": "We will make zongzi.",
+   "file": "audio/s/R-099/79f7e196.opus",
+   "ps": "wˌi wɪl mˌAk dzˌʊŋdzˈə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms.",
+   "key": "e754e047",
+   "text": "Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms.",
+   "file": "audio/s/R-099/e754e047.opus",
+   "ps": "ˈiʧ hˈæt ɪz nˈInti sˈɛntəmˌiTəɹz wˈId , wˈʌn pYnt fˈIv mˈiTəɹz lˈɔŋ , ænd wˈAz əbˈWt tˈu pYnt fˈIv kˈɪləɡɹˌæmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After P.E. class, the water dispenser gets busy because everyone is in need of water.",
+   "key": "f95227d1",
+   "text": "After P.E. class, the water dispenser gets busy because everyone is in need of water.",
+   "file": "audio/s/R-099/f95227d1.opus",
+   "ps": "ˈæftəɹ pˌi ˈi klˈæs , ðə wˈɔTəɹ dəspˈɛnsəɹ ɡɛts bˈɪzi bəkˈʌz ˈɛvɹiwən ɪz ɪn nˈid ʌv wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Four Intangible Cultural Heritages of Humanity",
+   "key": "9b30c54c",
+   "text": "Passage A. Four Intangible Cultural Heritages of Humanity.",
+   "file": "audio/s/R-099/9b30c54c.opus",
+   "ps": "pˈæsɪʤ ˈA fˈɔɹ ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤᵻz ʌv hjumˈænəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Benefits (福利):",
+   "key": "4b36ddd4",
+   "text": "Benefits.",
+   "file": "audio/s/R-099/4b36ddd4.opus",
+   "ps": "bˈɛnəfɪts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Firstly, its code (代码) was 100% written by AI.",
+   "key": "e7634d1f",
+   "text": "Firstly, its code was 100% written by AI.",
+   "file": "audio/s/R-099/e7634d1f.opus",
+   "ps": "fˈɜɹstli , ɪts kˈOd wʌz wˈʌn hˈʌndɹəd pəɹsˈɛnt ɹˈɪtᵊn bI ˈAˌI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My P.E. teacher has brought great changes to me.",
+   "key": "c2299d24",
+   "text": "My P.E. teacher has brought great changes to me.",
+   "file": "audio/s/R-099/c2299d24.opus",
+   "ps": "mˌI pˌi ˈi tˈiʧəɹ hæz bɹˈɔt ɡɹˈAt ʧˈAnʤᵻz tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "till",
+   "key": "783a87ce",
+   "text": "till.",
+   "file": "audio/s/R-099/783a87ce.opus",
+   "ps": "tˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"My mom, madam.\"",
+   "key": "25e6f7dc",
+   "text": "\"My mom, madam.\"",
+   "file": "audio/s/R-099/25e6f7dc.opus",
+   "ps": "“ mˌI mˈɑm , mˈædəm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although receiving no professional art training, the brothers gradually developed a style — using ceramics, an old Chinese material, to express modern ideas and personal memories.",
+   "key": "c2e45ede",
+   "text": "Although receiving no professional art training, the brothers gradually developed a style, using ceramics, an old Chinese material, to express modern ideas and personal memories.",
+   "file": "audio/s/R-099/c2e45ede.opus",
+   "ps": "ɔlðˈO ɹᵻsˈivɪŋ nˈO pɹəfˈɛʃᵊnəl ˈɑɹt tɹˈAnɪŋ , ðə bɹˈʌðəɹz ɡɹˈæʤəwəli dəvˈɛləpt ɐ stˈIl , jˈuzɪŋ səɹˈæmɪks , ɐn ˈOld ʧˌInˈiz mətˈɪɹiəl , tʊ ɪkspɹˈɛs mˈɑdəɹn Idˈiəz ænd pˈɜɹsᵊnəl mˈɛməɹiz ."
+  }
+ ]
+}
