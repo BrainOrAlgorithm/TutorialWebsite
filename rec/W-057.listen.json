@@ -125,24 +125,27 @@
 "kind": "w",
 "key": "she~4bb89181",
 "text": "She.",
-"ps": "ʃˌi .",
+"ps": "ʃˈi .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, she.",
-"Next word, she."
+"Next word She"
 ],
+"said": "ʃ i5",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.6,
-"peak": -5.2,
-"level": -21.9,
+"dur": 0.64,
+"peak": -8.3,
+"level": -21.7,
 "head": -140.0,
-"tail": -76.5,
+"tail": -93.3,
 "floor": -140.0,
 "pause": 0.01,
-"click": 10.3,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -198,7 +201,7 @@
 "key": "shell",
 "text": "shell.",
 "ps": "ʃˈɛl .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -206,15 +209,26 @@
 "Next word, shell.",
 "Next word, shell."
 ],
+"said": "ʃ aː l",
+"diff": [
+[
+"ʃˈɛl",
+1,
+"ɛ",
+"aː",
+-4.4
+]
+],
+"weak": 4.4,
 "bad": [],
 "dur": 0.66,
-"peak": -4.9,
+"peak": -4.8,
 "level": -21.9,
 "head": -140.0,
 "tail": -85.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.0,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -582,7 +596,7 @@
 "key": "shoe",
 "text": "shoe.",
 "ps": "ʃˈu .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -590,15 +604,26 @@
 "Next word. Shoe.",
 "Next word, shoe."
 ],
+"said": "s. y5",
+"diff": [
+[
+"ʃˈu",
+1,
+"u",
+"y5",
+-4.1
+]
+],
+"weak": 4.1,
 "bad": [],
 "dur": 0.65,
-"peak": -7.2,
-"level": -21.5,
+"peak": -7.3,
+"level": -21.7,
 "head": -140.0,
-"tail": -78.3,
+"tail": -78.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.3,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -630,7 +655,7 @@
 "key": "shook",
 "text": "shook.",
 "ps": "ʃˈʊk .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -638,15 +663,26 @@
 "Next word. Shook.",
 "Next word, shook."
 ],
+"said": "ʃ a k",
+"diff": [
+[
+"ʃˈʊk",
+1,
+"ʊ",
+"a",
+-6.4
+]
+],
+"weak": 6.4,
 "bad": [],
 "dur": 0.65,
-"peak": -5.3,
+"peak": -5.7,
 "level": -21.8,
 "head": -140.0,
-"tail": -85.4,
+"tail": -85.0,
 "floor": -140.0,
 "pause": 0.07,
-"click": 17.0,
+"click": 16.6,
 "blip": 0
 },
 {
@@ -990,23 +1026,26 @@
 "key": "shore",
 "text": "shore.",
 "ps": "ʃˈɔɹ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
-"near": 0.0,
+"by": "phones",
+"near": 0.333,
 "asr": [
 "Next word, sure.",
-"Next word. Shore."
+"Next word. Sure."
 ],
+"said": "ʃ ɔːɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.69,
-"peak": -6.8,
+"peak": -7.0,
 "level": -21.8,
 "head": -140.0,
-"tail": -83.9,
+"tail": -83.5,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.7,
+"click": 13.0,
 "blip": 0
 },
 {
@@ -1301,21 +1340,24 @@
 "kind": "w",
 "key": "shorten",
 "text": "shorten.",
-"ps": "ʃˈɔɹtn .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.2,
+"ps": "ʃˈɔɹtᵊn .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word. Short.",
-"Next word, short."
+"Next word. Shorten.",
+"Next word, shorten."
 ],
+"said": "ʃ oːɹ t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.76,
-"peak": -7.6,
+"peak": -7.4,
 "level": -22.0,
 "head": -140.0,
-"tail": -83.2,
+"tail": -83.3,
 "floor": -140.0,
 "pause": 0.01,
 "click": 13.1,
@@ -1397,24 +1439,27 @@
 "kind": "w",
 "key": "should",
 "text": "should.",
-"ps": "ʃˌʊd .",
+"ps": "ʃˈʊd .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, should.",
-"Next word. Should."
+"Next word. Should.",
+"Next word, should."
 ],
+"said": "ʃ oː d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.62,
-"peak": -5.8,
-"level": -21.7,
+"dur": 0.67,
+"peak": -8.3,
+"level": -22.0,
 "head": -140.0,
-"tail": -91.0,
+"tail": -84.3,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.0,
+"click": 10.8,
 "blip": 0
 },
 {
@@ -3558,14 +3603,17 @@
 "key": "sing-better-than",
 "text": "sing better than.",
 "ps": "sˈɪŋ bˈɛTəɹ ðən .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word. Sing better then.",
 "Next word, sing better than."
 ],
+"said": "s ɪ ŋ b ɛ ɾ ɚ ð ɛ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.15,
 "peak": -7.3,
@@ -3747,7 +3795,9 @@
 }
 ],
 "alt": {
-"w:shore": 2,
-"w:shot-put": 2
+"w:shot-put": 2,
+"w:shell": 5,
+"w:shoe": 3,
+"w:shook": 6
 }
 }

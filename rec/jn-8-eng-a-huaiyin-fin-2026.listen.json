@@ -399,20 +399,24 @@
 "ps": "wˈɔTəɹ .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Water."
+"Next word. Water.",
+"Next word, water."
 ],
+"said": "w ɑː ɾ ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.77,
-"peak": -8.8,
-"level": -22.0,
-"head": -73.7,
+"dur": 0.69,
+"peak": -8.7,
+"level": -21.9,
+"head": -58.5,
 "tail": -82.0,
 "floor": -103.4,
 "pause": 0.01,
-"click": 6.6,
+"click": 14.4,
 "blip": 0
 },
 {
@@ -1385,7 +1389,7 @@
 "kind": "s",
 "key": "bb8cbc5c",
 "text": "For example, drones cannot fly near airports (because they may cause problems for planes) and must not be used to take photos of other people's houses without asking.",
-"ps": "fˌɔɹ ɪɡzˈæmpəl , dɹˈOnz kənˈɑt flˈI nˌɪɹ ˈɛɹpˌɔɹts ( bəkˈʌz ðA mˈA kˈɔz pɹˈɑbləmz fɔɹ plˈAnz ) ænd mˈʌst nˌɑt bi jˈuzd tə tˈAk fˈOTOz ʌv ˈʌðəɹ pˈipᵊlz hˈWsᵻz wɪðˈWt ˈæskɪŋ .",
+"ps": "fˌɔɹ ɪɡzˈæmpəl , dɹˈOnz kənˈɑt flˈI nˌɪɹ ˈɛɹpˌɔɹts ( bəkˈʌz ðA mˈA kˈɔz pɹˈɑbləmz fɔɹ plˈAnz ) ænd mˈʌst nˌɑt bi jˈuzd tə tˈAk fˈOTˌOz ʌv ˈʌðəɹ pˈipᵊlz hˈWsᵻz wɪðˈWt ˈæskɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1393,15 +1397,18 @@
 "asr": [
 "For example, drones cannot fly near airports because they may cause problems for planes and must not be used to take photos of other people's houses without asking."
 ],
+"said": "f ɜː ɹ ɛ ɡ z æ m p əl d ɹ oʊ n z k æ n ɑː t f l aɪ n ɪɹ ɹ ɛ p oːɹ t s b ɪ k ʌ z ð eɪ m eɪ k ɑː z p ɹ ɑː b l ə m z f ɚ p l eɪ n z æ n d m ʌ s t n ɑː t b iː j uː z t ə t eɪ k f oʊ ɾ oʊ z ʌ v ʌ ð ɚ p iː p əl z h aʊ s ᵻ z w ɪ ð aʊ t æ s k ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 10.15,
-"peak": -5.7,
+"dur": 10.3,
+"peak": -6.1,
 "level": -21.9,
-"head": -60.5,
-"tail": -85.0,
-"floor": -81.2,
-"pause": 0.45,
-"click": 36.1,
+"head": -61.0,
+"tail": -84.7,
+"floor": -82.1,
+"pause": 0.48,
+"click": 32.2,
 "blip": 0
 },
 {
@@ -2471,7 +2478,7 @@
 "kind": "s",
 "key": "d9f049b8",
 "text": "A: Yeah, I know him! He's amazing. Do you want to be an athlete like him?",
-"ps": "ˈA : jˈɛə , ˌI nˈO hˌɪm ! hˌiz əmˈAzɪŋ . dˈu ju wˈɑnt tə bi ɐn ˈæθəlˌit lˈIk hˌɪm ?",
+"ps": "ˈA : jˈɛə , ˌI nˈO hˌɪm ! hˌiz əmˈAzɪŋ . dˈu ju wˈɑnt tə bi ɐn ˈæθlˌit lˈIk hˌɪm ?",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2479,15 +2486,18 @@
 "asr": [
 "A. Yeah, I know him. He's amazing. Do you want to be an athlete like him?"
 ],
+"said": "eɪ j ɑː aɪ n oʊ h ɪ m h iː z ɐ m eɪ z ɪ ŋ d uː j uː w ʌ n t ə b iː ɐ n æ θ l iː t l aɪ k ɪ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.32,
-"peak": -3.0,
+"dur": 4.24,
+"peak": -3.2,
 "level": -22.0,
-"head": -70.3,
-"tail": -87.7,
-"floor": -87.0,
-"pause": 0.39,
-"click": 24.5,
+"head": -71.6,
+"tail": -87.5,
+"floor": -87.1,
+"pause": 0.37,
+"click": 23.6,
 "blip": 0
 },
 {
@@ -2541,23 +2551,33 @@
 "key": "60d1f371",
 "text": "B: Wow, why?",
 "ps": "bˈi : wˈW , wˌI ?",
-"ok": true,
+"ok": false,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Be while why.",
-"Be wow-y."
+"Be wow why."
 ],
+"said": "b iː w ɛ l w aɪ",
+"diff": [
+[
+"wˈW",
+1,
+"W",
+"ɛ",
+-5.5
+]
+],
+"weak": 5.5,
 "bad": [],
 "dur": 1.34,
-"peak": -8.1,
-"level": -22.0,
-"head": -68.5,
-"tail": -82.7,
-"floor": -101.5,
+"peak": -7.7,
+"level": -21.9,
+"head": -69.0,
+"tail": -83.0,
+"floor": -101.4,
 "pause": 0.12,
-"click": 16.8,
+"click": 17.6,
 "blip": 0
 },
 {
@@ -2734,17 +2754,28 @@
 "near": 0.056,
 "asr": [
 "He won the first prize in men's singles, under 14 years old, at the Essex Tennis Junior Tour in Guangzhou in late August.",
-"He won the first prize in men's singles, under 14 years old, at the Essex Tennis Junior Tour in Guangzhou in late August."
+"He won the first prize in men's singles under 14 years old at the Essex Tennis Junior Tour in Guangzhou in late August."
 ],
+"said": "h iː w ʌ n ð ə f ɜː s t p ɹ aɪ z ɪ n m ɛ n s ɪ ŋ ɡ əl z ʌ n d ɚ f oːɹ t t iː n j ɜː z oʊ l d æ t i æ s ɪ k s t ɛ n ɪ s dʒ uː n j ɚ t uː ɪ n ɡ w ɑː ŋ dʒ oʊ ɪ n l eɪ t ɑː ɡ ə s t",
+"diff": [
+[
+"mˈɛnz",
+3,
+"z",
+"-",
+-8.2
+]
+],
+"weak": 8.2,
 "bad": [],
 "dur": 7.51,
-"peak": -2.2,
-"level": -24.4,
-"head": -62.1,
-"tail": -88.5,
-"floor": -83.4,
-"pause": 0.37,
-"click": 16.2,
+"peak": -1.6,
+"level": -23.6,
+"head": -65.7,
+"tail": -89.1,
+"floor": -83.0,
+"pause": 0.36,
+"click": 17.7,
 "blip": 0
 },
 {
@@ -3216,14 +3247,17 @@
 "key": "306bd1bb",
 "text": "Good Things Jug.",
 "ps": "ɡˈʊd θˈɪŋz ʤˈʌɡ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.1,
 "asr": [
 "Good things jog.",
 "Good things jog."
 ],
+"said": "ɡ ʊ d θ ɪ ŋ z dʒ ɑː ɡ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.23,
 "peak": -7.9,
@@ -5585,6 +5619,8 @@
 }
 ],
 "alt": {
-"s:054e0628": 1
+"s:054e0628": 1,
+"s:60d1f371": 6,
+"s:8fdcbf6f": 1
 }
 }

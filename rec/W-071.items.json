@@ -1259,7 +1259,7 @@
    "pos": "adj.",
    "key": "well-written~d654c80b",
    "text": "well-written.",
-   "ps": "wˌɛlɹˈɪtn .",
+   "ps": "wˌɛlɹˈɪtᵊn .",
    "file": "audio/w/well-written~d654c80b.opus"
   },
   {
@@ -1403,7 +1403,7 @@
    "pos": "pron.",
    "key": "what~0815494f",
    "text": "What.",
-   "ps": "wˌʌt .",
+   "ps": "wˈʌt .",
    "file": "audio/w/what~0815494f.opus"
   },
   {
@@ -1412,7 +1412,7 @@
    "pos": "adj.",
    "key": "what~0815494f",
    "text": "What.",
-   "ps": "wˌʌt .",
+   "ps": "wˈʌt .",
    "file": "audio/w/what~0815494f.opus"
   },
   {
@@ -1547,7 +1547,7 @@
    "pos": "adj.",
    "key": "what-an~9c9bca4e",
    "text": "What an.",
-   "ps": "wˌʌt ɐn .",
+   "ps": "wˈʌt ɐn .",
    "file": "audio/w/what-an~9c9bca4e.opus"
   },
   {
@@ -1556,7 +1556,7 @@
    "pos": "phr.",
    "key": "what-an",
    "text": "what an.",
-   "ps": "wˌʌt ɐn .",
+   "ps": "wˈʌt ɐn .",
    "file": "audio/w/what-an.opus"
   },
   {
@@ -1682,7 +1682,7 @@
    "pos": "phr.",
    "key": "what-if",
    "text": "what if.",
-   "ps": "wˌʌt ɪf .",
+   "ps": "wˈʌt ɪf .",
    "file": "audio/w/what-if.opus"
   },
   {
@@ -1691,7 +1691,7 @@
    "pos": "",
    "key": "what-if~840e4caa",
    "text": "what if.",
-   "ps": "wˌʌt ɪf .",
+   "ps": "wˈʌt ɪf .",
    "file": "audio/w/what-if~840e4caa.opus"
   },
   {
@@ -1700,7 +1700,7 @@
    "pos": "phr.",
    "key": "what-if~dc948849",
    "text": "What if?",
-   "ps": "wˌʌt ɪf ?",
+   "ps": "wˈʌt ɪf ?",
    "file": "audio/w/what-if~dc948849.opus"
   },
   {
@@ -1709,7 +1709,7 @@
    "pos": "",
    "key": "what-if",
    "text": "what if.",
-   "ps": "wˌʌt ɪf .",
+   "ps": "wˈʌt ɪf .",
    "file": "audio/w/what-if.opus"
   },
   {
@@ -1718,7 +1718,7 @@
    "pos": "phr.",
    "key": "what-if~6af446c5",
    "text": "what if?",
-   "ps": "wˌʌt ɪf ?",
+   "ps": "wˈʌt ɪf ?",
    "file": "audio/w/what-if~6af446c5.opus"
   },
   {
@@ -1861,7 +1861,7 @@
    "w": "What’s ... like?",
    "pos": "phr.",
    "key": "what-s-like~acac49b3",
-   "text": "What’s something like?",
+   "text": "What's something like?",
    "ps": "wˌʌts sˈʌmθˌɪŋ lˈIk ?",
    "file": "audio/w/what-s-like~acac49b3.opus"
   },
@@ -2006,7 +2006,7 @@
    "pos": "phr.",
    "key": "what-s-up~7507bed6",
    "text": "What's up.",
-   "ps": "wˌʌts ˌʌp .",
+   "ps": "wˌʌts ˈʌp .",
    "file": "audio/w/what-s-up~7507bed6.opus"
   },
   {
@@ -2015,7 +2015,7 @@
    "pos": "phr.",
    "key": "what-s-up~243188cb",
    "text": "What's up?",
-   "ps": "wˌʌts ˌʌp ?",
+   "ps": "wˌʌts ˈʌp ?",
    "file": "audio/w/what-s-up~243188cb.opus"
   },
   {
@@ -2024,7 +2024,7 @@
    "pos": "",
    "key": "what-s-up~243188cb",
    "text": "What's up?",
-   "ps": "wˌʌts ˌʌp ?",
+   "ps": "wˌʌts ˈʌp ?",
    "file": "audio/w/what-s-up~243188cb.opus"
   },
   {

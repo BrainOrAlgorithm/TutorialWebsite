@@ -584,7 +584,7 @@
    "pos": "phr.",
    "key": "be-made-for",
    "text": "be made for.",
-   "ps": "bi mˌAd fɔɹ .",
+   "ps": "bi mˈAd fɔɹ .",
    "file": "audio/w/be-made-for.opus"
   },
   {
@@ -593,7 +593,7 @@
    "pos": "phr.",
    "key": "be-made-from",
    "text": "be made from.",
-   "ps": "bi mˌAd fɹʌm .",
+   "ps": "bi mˈAd fɹʌm .",
    "file": "audio/w/be-made-from.opus"
   },
   {
@@ -620,7 +620,7 @@
    "pos": "phr.",
    "key": "be-made-of",
    "text": "be made of.",
-   "ps": "bi mˌAd ʌv .",
+   "ps": "bi mˈAd ʌv .",
    "file": "audio/w/be-made-of.opus"
   },
   {
@@ -629,7 +629,7 @@
    "pos": "",
    "key": "be-made-of",
    "text": "be made of.",
-   "ps": "bi mˌAd ʌv .",
+   "ps": "bi mˈAd ʌv .",
    "file": "audio/w/be-made-of.opus"
   },
   {
@@ -656,7 +656,7 @@
    "pos": "phr.",
    "key": "be-made-up-of",
    "text": "be made up of.",
-   "ps": "bi mˌAd ˌʌp ʌv .",
+   "ps": "bi mˌAd ˈʌp ʌv .",
    "file": "audio/w/be-made-up-of.opus"
   },
   {
@@ -1907,7 +1907,7 @@
    "pos": "phr.",
    "key": "be-there-for",
    "text": "be there for.",
-   "ps": "bi ðɛɹ fɔɹ .",
+   "ps": "bi ðɛɹ fˈɔɹ .",
    "file": "audio/w/be-there-for.opus"
   },
   {
@@ -2096,7 +2096,7 @@
    "pos": "",
    "key": "be-up-to",
    "text": "be up to.",
-   "ps": "bi ˌʌp tu .",
+   "ps": "bi ˈʌp tu .",
    "file": "audio/w/be-up-to.opus"
   },
   {
@@ -2105,7 +2105,7 @@
    "pos": "phr.",
    "key": "be-up-to",
    "text": "be up to.",
-   "ps": "bi ˌʌp tu .",
+   "ps": "bi ˈʌp tu .",
    "file": "audio/w/be-up-to.opus"
   },
   {

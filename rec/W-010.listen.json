@@ -245,24 +245,27 @@
 "kind": "w",
 "key": "brighten",
 "text": "brighten.",
-"ps": "bɹˈItn .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.2,
+"ps": "bɹˈItᵊn .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word. Bright.",
-"Next word, bright."
+"Next word, Brighton.",
+"Next Word Brighton"
 ],
+"said": "b ɹ aɪ t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.67,
-"peak": -6.4,
+"dur": 0.73,
+"peak": -5.0,
 "level": -21.5,
 "head": -140.0,
-"tail": -85.2,
+"tail": -87.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 33.5,
+"click": 24.1,
 "blip": 0
 },
 {
@@ -894,14 +897,17 @@
 "key": "bring-sb-joy~0d5457b4",
 "text": "bring somebody joy.",
 "ps": "bɹˈɪŋ sˈʌmbədi ʤˈY .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "small",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word. Bring somebody joy.",
 "Next word brings somebody joy."
 ],
+"said": "b ɹ ɪ ŋ s ʌ m b ʌ d i dʒ oɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.17,
 "peak": -5.7,
@@ -1301,26 +1307,27 @@
 "kind": "w",
 "key": "broom",
 "text": "broom.",
-"ps": ".",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 1.0,
+"ps": "bɹˈum .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word.",
-"Next word."
+"Next word. Broom.",
+"Next word, broom."
 ],
-"bad": [
-"length"
-],
-"dur": 0.36,
-"peak": -2.6,
-"level": -23.2,
+"said": "b ɹ uː m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.67,
+"peak": -10.5,
+"level": -21.9,
 "head": -140.0,
-"tail": -75.2,
+"tail": -80.2,
 "floor": -140.0,
 "pause": 0.01,
-"click": 49.7,
+"click": 18.4,
 "blip": 0
 },
 {
@@ -2102,8 +2109,11 @@
 "near": 0.0,
 "asr": [
 "Next word, buildings.",
-"Next word. Buildings."
+"Next word, buildings."
 ],
+"said": "b ɪ l d ɪ ŋ z",
+"diff": [],
+"weak": 0,
 "bad": [
 "blip"
 ],
@@ -2346,6 +2356,9 @@
 "Next word, burn up.",
 "Next word, burn up."
 ],
+"said": "b ɜː n a p",
+"diff": [],
+"weak": 0,
 "bad": [
 "blip"
 ],
@@ -2514,17 +2527,20 @@
 "near": 0.0,
 "asr": [
 "Next word, bus stop.",
-"Next Word Bus Stop"
+"Next word, bus stop."
 ],
+"said": "b ʌ s t ɑː p",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.83,
-"peak": -5.6,
+"peak": -5.7,
 "level": -21.5,
 "head": -140.0,
-"tail": -85.1,
+"tail": -85.0,
 "floor": -140.0,
-"pause": 0.07,
-"click": 23.6,
+"pause": 0.06,
+"click": 25.2,
 "blip": 0
 },
 {
@@ -2532,23 +2548,34 @@
 "key": "bush",
 "text": "bush.",
 "ps": "bˈʊʃ .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, bush.",
-"Next word, Bush."
+"Next word, bush."
 ],
+"said": "b ɑ ʃ",
+"diff": [
+[
+"bˈʊʃ",
+1,
+"ʊ",
+"ɑ",
+-6.7
+]
+],
+"weak": 6.7,
 "bad": [],
 "dur": 0.63,
-"peak": -6.1,
+"peak": -6.0,
 "level": -22.0,
 "head": -140.0,
 "tail": -84.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 25.4,
+"click": 22.0,
 "blip": 0
 },
 {
@@ -2564,6 +2591,9 @@
 "Next word, busier.",
 "Next word, busier."
 ],
+"said": "b ɪ z i ɚ",
+"diff": [],
+"weak": 0,
 "bad": [
 "blip"
 ],
@@ -2773,24 +2803,27 @@
 "kind": "w",
 "key": "but",
 "text": "but.",
-"ps": "bˌʌt .",
+"ps": "bˈʌt .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, but.",
-"Next word, but"
+"Next word, BUT."
 ],
+"said": "b a t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.54,
-"peak": -7.1,
-"level": -21.7,
+"dur": 0.59,
+"peak": -7.5,
+"level": -21.8,
 "head": -140.0,
-"tail": -125.5,
+"tail": -113.4,
 "floor": -140.0,
-"pause": 0.04,
-"click": 22.5,
+"pause": 0.05,
+"click": 11.7,
 "blip": 0
 },
 {
@@ -2869,24 +2902,27 @@
 "kind": "w",
 "key": "button",
 "text": "button.",
-"ps": "bˈʌtn .",
+"ps": "bˈʌtᵊn .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, button.",
-"Next word, button."
+"Next word. Button.",
+"Next word. Button."
 ],
+"said": "b ʌ t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.74,
-"peak": -5.7,
-"level": -22.2,
+"dur": 0.61,
+"peak": -6.5,
+"level": -21.9,
 "head": -140.0,
-"tail": -106.3,
+"tail": -99.5,
 "floor": -140.0,
 "pause": 0.01,
-"click": 18.9,
+"click": 23.7,
 "blip": 0
 },
 {
@@ -2988,25 +3024,28 @@
 {
 "kind": "w",
 "key": "buy-sb-sth-buy-sth-for-sb~a8758399",
-"text": "buy somebody something = buy something for somebody.",
-"ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ ˈikwᵊlz bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
+"text": "buy somebody something, buy something for somebody.",
+"ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ , bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, by somebody, something equals by something for somebody.",
-"Next word, by somebody something equals by something for somebody."
+"Next word, buy somebody something, buy something for somebody.",
+"Next word. Buy somebody something, buy something for somebody."
 ],
+"said": "b aɪ s ʌ m b ʌ d i s ʌ m θ ɪ ŋ b aɪ s ʌ m θ ɪ ŋ f ɚ s ʌ m b ə d i",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.96,
-"peak": -4.9,
-"level": -21.7,
+"dur": 2.64,
+"peak": -5.8,
+"level": -21.8,
 "head": -140.0,
-"tail": -85.8,
-"floor": -93.1,
-"pause": 0.06,
-"click": 21.7,
+"tail": -85.0,
+"floor": -94.2,
+"pause": 0.13,
+"click": 18.4,
 "blip": 0
 },
 {
@@ -3254,14 +3293,17 @@
 "key": "by-car",
 "text": "by car.",
 "ps": "bI kˈɑɹ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, by KAR.",
 "Next Word by Car"
 ],
+"said": "b aɪ k ɑːɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.77,
 "peak": -7.4,
@@ -3550,15 +3592,26 @@
 "Next word, by one side.",
 "Next word, by one side."
 ],
+"said": "b aɪ w ʌ n s aɪ d",
+"diff": [
+[
+"wˈʌnz",
+3,
+"z",
+"-",
+-7.7
+]
+],
+"weak": 7.7,
 "bad": [],
 "dur": 1.01,
-"peak": -7.5,
-"level": -21.9,
+"peak": -6.9,
+"level": -22.0,
 "head": -140.0,
-"tail": -83.3,
+"tail": -83.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.0,
+"click": 15.1,
 "blip": 0
 },
 {
@@ -3828,6 +3881,9 @@
 ],
 "alt": {
 "w:burnt": 1,
-"w:build-habits~4283c224": 2
+"w:build-habits~4283c224": 2,
+"w:bus-stop": 3,
+"w:bush": 3,
+"w:by-one-s-side~9f5e48a5": 2
 }
 }

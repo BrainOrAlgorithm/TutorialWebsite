@@ -11,9 +11,9 @@
    "sec": "sec-read-a",
    "en": "A · Friendly Shandong · Qilu No. 1",
    "key": "31d59c6c",
-   "text": "A · Friendly Shandong · Qilu number 1.",
+   "text": "A. Friendly Shandong. Qilu number 1.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/31d59c6c.opus",
-   "ps": "ɐ  fɹˈɛndli ʃˌɑndˈɔŋ  ʧˌilˈu nˈʌmbəɹ wˈʌn ."
+   "ps": "ˈA fɹˈɛndli ʃˌɑndˈɔŋ . ʧˌilˈu nˈʌmbəɹ wˈʌn ."
   },
   {
    "kind": "s",
@@ -211,7 +211,7 @@
    "key": "a5a3479b",
    "text": "Zhang Xiaoyu, 28: \"I love taking photos from the observation carriage. The large windows are perfect for pictures.\"",
    "file": "audio/s/jn-9-shizhong-ym1-2026/a5a3479b.opus",
-   "ps": "ʤˈɑŋ ʃjˌWjˈu , twˈɛnti ˈAt : “ ˌI lˈʌv tˈAkɪŋ fˈOTOz fɹʌm ði ˌɑbzəɹvˈAʃən kˈɛɹɪʤ . ðə lˈɑɹʤ wˈɪndOz ɑɹ pˈɜɹfəkt fɔɹ pˈɪkʧəɹz . ”"
+   "ps": "ʤˈɑŋ ʃjˌWjˈu , twˈɛnti ˈAt : “ ˌI lˈʌv tˈAkɪŋ fˈOTˌOz fɹʌm ði ˌɑbzəɹvˈAʃən kˈɛɹɪʤ . ðə lˈɑɹʤ wˈɪndOz ɑɹ pˈɜɹfəkt fɔɹ pˈɪkʧəɹz . ”"
   },
   {
    "kind": "s",
@@ -517,7 +517,7 @@
    "key": "93c53a44",
    "text": "I touched her face again, the laugh lines and the kindness written all over her face.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/93c53a44.opus",
-   "ps": "ˌI tˈʌʧt hɜɹ fˈAs əɡˈɛn , ðə lˈæf lˈInz ænd ðə kˈIndnəs ɹˈɪtn ˈɔl ˈOvəɹ hɜɹ fˈAs ."
+   "ps": "ˌI tˈʌʧt hɜɹ fˈAs əɡˈɛn , ðə lˈæf lˈInz ænd ðə kˈIndnəs ɹˈɪtᵊn ˈɔl ˈOvəɹ hɜɹ fˈAs ."
   },
   {
    "kind": "s",
@@ -607,7 +607,7 @@
    "key": "02bd041a",
    "text": "They competed in football, athletics, dance, and martial arts.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/02bd041a.opus",
-   "ps": "ðˌA kəmpˈiTᵻd ɪn fˈʊtbˌɔl , æθəlˈɛTɪks , dˈæns , ænd mˈɑɹʃəl ˈɑɹts ."
+   "ps": "ðˌA kəmpˈiTᵻd ɪn fˈʊtbˌɔl , æθlˈɛTɪks , dˈæns , ænd mˈɑɹʃəl ˈɑɹts ."
   },
   {
    "kind": "s",
@@ -1343,9 +1343,9 @@
    "sec": "sec-dialogue",
    "en": "Completing the Dialogue · 2026 Qilu Spring Auto Show",
    "key": "1e100bc5",
-   "text": "Completing the Dialogue · 2026 Qilu Spring Auto Show.",
+   "text": "Completing the Dialogue. 2026 Qilu Spring Auto Show.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/1e100bc5.opus",
-   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ  twˈɛnti twˈɛnti sˈɪks ʧˌilˈu spɹˈɪŋ ˈɔTO ʃˈO ."
+   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . twˈɛnti twˈɛnti sˈɪks ʧˌilˈu spɹˈɪŋ ˈɔTO ʃˈO ."
   },
   {
    "kind": "s",
@@ -1451,9 +1451,9 @@
    "sec": "sec-cloze",
    "en": "Cloze · The Secret of Monarch Lake",
    "key": "39a76a08",
-   "text": "Cloze · The Secret of Monarch Lake.",
+   "text": "Cloze. The Secret of Monarch Lake.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/39a76a08.opus",
-   "ps": "klˈOz  ðə sˈikɹət ʌv mˈɑnəɹk lˈAk ."
+   "ps": "klˈOz . ðə sˈikɹət ʌv mˈɑnəɹk lˈAk ."
   },
   {
    "kind": "s",
@@ -1471,7 +1471,7 @@
    "key": "8d9289ce",
    "text": "Inside the box was an old photo.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/8d9289ce.opus",
-   "ps": "ɪnsˈId ðə bˈɑks wʌz ɐn ˈOld fˈOTO ."
+   "ps": "ɪnsˈId ðə bˈɑks wʌz ɐn ˈOld fˈOTˌO ."
   },
   {
    "kind": "s",
@@ -1489,7 +1489,7 @@
    "key": "bf59ee3e",
    "text": "On the back, someone had written: \"Aunt Clara at Monarch Lake, June 1925. She never wanted to leave.\"",
    "file": "audio/s/jn-9-shizhong-ym1-2026/bf59ee3e.opus",
-   "ps": "ˌɔn ðə bˈæk , sˈʌmwˌʌn hæd ɹˈɪtn : “ ˈænt klˈɛɹə æt mˈɑnəɹk lˈAk , ʤˈun nˌIntˈin twˈɛnti fˈIv . ʃˌi nˈɛvəɹ wˈɑntᵻd tə lˈiv . ”"
+   "ps": "ˌɔn ðə bˈæk , sˈʌmwˌʌn hæd ɹˈɪtᵊn : “ ˈænt klˈɛɹə æt mˈɑnəɹk lˈAk , ʤˈun nˌIntˈin twˈɛnti fˈIv . ʃˌi nˈɛvəɹ wˈɑntᵻd tə lˈiv . ”"
   },
   {
    "kind": "s",
@@ -1498,7 +1498,7 @@
    "key": "53e167f1",
    "text": "Lily showed the photo to her mother.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/53e167f1.opus",
-   "ps": "lˈɪli ʃˈOd ðə fˈOTO tə hɜɹ mˈʌðəɹ ."
+   "ps": "lˈɪli ʃˈOd ðə fˈOTˌO tə hɜɹ mˈʌðəɹ ."
   },
   {
    "kind": "s",
@@ -1579,7 +1579,7 @@
    "key": "25efe69b",
    "text": "One afternoon, Lily sat in the backyard, holding the photo and feeling disappointed, about to give up.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/25efe69b.opus",
-   "ps": "wˈʌn ˌæftəɹnˈun , lˈɪli sˈæt ɪn ðə bˌækjˈɑɹd , hˈOldɪŋ ðə fˈOTO ænd fˈilɪŋ dˌɪsəpˈYntᵻd , əbˈWt tə ɡˈɪv ˌʌp ."
+   "ps": "wˈʌn ˌæftəɹnˈun , lˈɪli sˈæt ɪn ðə bˌækjˈɑɹd , hˈOldɪŋ ðə fˈOTˌO ænd fˈilɪŋ dˌɪsəpˈYntᵻd , əbˈWt tə ɡˈɪv ˌʌp ."
   },
   {
    "kind": "s",
@@ -1660,7 +1660,7 @@
    "key": "c4f7efb8",
    "text": "Just like in the old photo, dancing above the water, were hundreds of monarch butterflies.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/c4f7efb8.opus",
-   "ps": "ʤˈʌst lˈIk ɪn ði ˈOld fˈOTO , dˈænsɪŋ əbˈʌv ðə wˈɔTəɹ , wɜɹ hˈʌndɹədz ʌv mˈɑnəɹk bˈʌTəɹflˌIz ."
+   "ps": "ʤˈʌst lˈIk ɪn ði ˈOld fˈOTˌO , dˈænsɪŋ əbˈʌv ðə wˈɔTəɹ , wɜɹ hˈʌndɹədz ʌv mˈɑnəɹk bˈʌTəɹflˌIz ."
   },
   {
    "kind": "s",
@@ -1714,7 +1714,7 @@
    "key": "f856e981",
    "text": "And the monarch butterflies, they had never forgotten.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/f856e981.opus",
-   "ps": "ˌænd ðə mˈɑnəɹk bˈʌTəɹflˌIz , ðA hæd nˈɛvəɹ fəɹɡˈɑtn ."
+   "ps": "ˌænd ðə mˈɑnəɹk bˈʌTəɹflˌIz , ðA hæd nˈɛvəɹ fəɹɡˈɑtᵊn ."
   },
   {
    "kind": "s",
@@ -2020,7 +2020,7 @@
    "key": "c55005f2",
    "text": "Grandma keeps a photo of our family on her desk.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/c55005f2.opus",
-   "ps": "ɡɹˈændmˌɑ kˈips ɐ fˈOTO ʌv ˌWəɹ fˈæmᵊli ˌɔn hɜɹ dˈɛsk ."
+   "ps": "ɡɹˈændmˌɑ kˈips ɐ fˈOTˌO ʌv ˌWəɹ fˈæmᵊli ˌɔn hɜɹ dˈɛsk ."
   },
   {
    "kind": "s",
@@ -2362,7 +2362,7 @@
    "key": "5d98035d",
    "text": "She kept the photo simply because it was beautiful.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/5d98035d.opus",
-   "ps": "ʃˌi kˈɛpt ðə fˈOTO sˈɪmpli bəkˈʌz ɪt wʌz bjˈuTəfəl ."
+   "ps": "ʃˌi kˈɛpt ðə fˈOTˌO sˈɪmpli bəkˈʌz ɪt wʌz bjˈuTəfəl ."
   },
   {
    "kind": "s",
@@ -2380,7 +2380,7 @@
    "key": "a28d0cdc",
    "text": "She took a quick look at the old photo.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/a28d0cdc.opus",
-   "ps": "ʃˌi tˈʊk ɐ kwˈɪk lˈʊk æt ði ˈOld fˈOTO ."
+   "ps": "ʃˌi tˈʊk ɐ kwˈɪk lˈʊk æt ði ˈOld fˈOTˌO ."
   },
   {
    "kind": "s",

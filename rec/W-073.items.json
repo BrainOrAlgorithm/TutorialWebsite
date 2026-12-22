@@ -304,8 +304,8 @@
    "w": "won't = will not",
    "pos": "",
    "key": "won-t-will-not~7ef3ba7c",
-   "text": "won't = will not.",
-   "ps": "wOnt ˈikwᵊlz wɪl nˌɑt .",
+   "text": "won't, will not.",
+   "ps": "wˈOnt , wɪl nˌɑt .",
    "file": "audio/w/won-t-will-not~7ef3ba7c.opus"
   },
   {
@@ -2087,7 +2087,7 @@
    "pos": "adj.",
    "key": "written",
    "text": "written.",
-   "ps": "ɹˈɪtn .",
+   "ps": "ɹˈɪtᵊn .",
    "file": "audio/w/written.opus"
   },
   {

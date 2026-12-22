@@ -496,20 +496,24 @@
 "ps": "wˈɛlkəm !",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Welcome."
+"Next word, welcome.",
+"Next Word Welcome"
 ],
+"said": "w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.86,
-"peak": -7.6,
+"dur": 0.8,
+"peak": -6.3,
 "level": -22.0,
-"head": -68.3,
-"tail": -83.2,
+"head": -59.6,
+"tail": -84.4,
 "floor": -102.4,
-"pause": 0.03,
-"click": 9.6,
+"pause": 0.05,
+"click": 10.8,
 "blip": 0
 },
 {
@@ -608,7 +612,7 @@
 "kind": "s",
 "key": "d86eb1fa",
 "text": "Our PE class will start at ten o'clock.",
-"ps": "ˌWəɹ pˌiˈi klˈæs wɪl stˈɑɹt æt tˈɛn əklˈɑk .",
+"ps": "ˌWəɹ pˌi ˈi klˈæs wɪl stˈɑɹt æt tˈɛn əklˈɑk .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -616,15 +620,18 @@
 "asr": [
 "Our PE class will start at 10 o'clock."
 ],
+"said": "ɑːɹ p iː iː k l æ s w ɪ l s t ɑːɹ ɾ ɛ t t ɛ n ə k l ɑː k",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.26,
-"peak": -5.7,
-"level": -22.0,
-"head": -63.7,
-"tail": -85.1,
-"floor": -99.7,
+"dur": 2.37,
+"peak": -5.6,
+"level": -21.8,
+"head": -62.6,
+"tail": -85.2,
+"floor": -99.6,
 "pause": 0.07,
-"click": 16.8,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -892,15 +899,18 @@
 "asr": [
 "at home."
 ],
+"said": "æ t h oʊ m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.89,
-"peak": -3.6,
+"peak": -3.0,
 "level": -22.1,
-"head": -70.3,
-"tail": -87.1,
-"floor": -102.4,
+"head": -71.7,
+"tail": -87.7,
+"floor": -102.5,
 "pause": 0.01,
-"click": 11.1,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -1907,15 +1917,18 @@
 "asr": [
 "Many schools in Shanghai, Shenzhen and Guangzhou, have prepared fun activities for students to relax during the 10-minute break."
 ],
+"said": "m ɛ n i s k uː l z ɪ n ʃ æ ŋ h aɪ ʃ ɛ n dʒ ɛ n æ n ɡ w a ŋ dʒ oʊ h ʌ v p ɹ ə p ɛɹ d f ʌ n æ k t ɪ v ɪ ɾ i z f ɜː s t uː d ə n t s t ə ɹ ᵻ l æ k s d ɜː ɹ ɪ ŋ ð ə t ɛ n m ɪ n ɪ t b ɹ eɪ k",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 7.72,
-"peak": -4.9,
-"level": -21.9,
-"head": -66.1,
-"tail": -85.9,
-"floor": -88.1,
+"peak": -5.7,
+"level": -22.0,
+"head": -65.0,
+"tail": -85.0,
+"floor": -87.9,
 "pause": 0.39,
-"click": 36.6,
+"click": 34.5,
 "blip": 0
 },
 {
@@ -3335,15 +3348,18 @@
 "asr": [
 "Tom, yeah, I will try my best."
 ],
+"said": "t ɑː m j æ aɪ w əl l t ɹ aɪ m aɪ b ɛ s t",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.16,
-"peak": -6.3,
+"peak": -5.0,
 "level": -21.9,
-"head": -62.6,
-"tail": -84.4,
+"head": -63.6,
+"tail": -85.8,
 "floor": -100.2,
 "pause": 0.09,
-"click": 15.3,
+"click": 14.8,
 "blip": 0
 },
 {
@@ -3381,15 +3397,18 @@
 "asr": [
 "Tom, good idea, see you."
 ],
+"said": "t a m ɡ ʌ r aɪ d ɨ a s iː oː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.75,
-"peak": -8.1,
-"level": -21.9,
-"head": -61.4,
-"tail": -82.7,
-"floor": -100.7,
+"peak": -7.7,
+"level": -22.0,
+"head": -60.7,
+"tail": -83.1,
+"floor": -100.8,
 "pause": 0.09,
-"click": 11.7,
+"click": 11.2,
 "blip": 0
 },
 {
@@ -4458,14 +4477,17 @@
 "key": "2054f8ca",
 "text": "The children opened their gifts with big smiles.",
 "ps": "ðə ʧˈɪldɹᵊn ˈOpᵊnd ðɛɹ ɡˈɪfts wɪð bˈɪɡ smˈIlz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.032,
 "asr": [
 "The children open their gifts with big smiles.",
 "The children open their gifts with big smiles."
 ],
+"said": "ð ə tʃ ɪ l d ɹ ə n oʊ p ə n ð ɛɹ ɡ ɪ f t s w ɪ ð b ɪ ɡ s m aɪ l z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.61,
 "peak": -7.9,
@@ -4766,15 +4788,26 @@
 "He finds his keys are not in a school bag.",
 "He finds his keys are not in a school bag."
 ],
+"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n ɐ s k uː l b æ ɡ",
+"diff": [
+[
+"hɪz",
+0,
+"h",
+"n",
+-10.8
+]
+],
+"weak": 10.8,
 "bad": [],
 "dur": 2.35,
 "peak": -5.8,
-"level": -21.8,
-"head": -64.6,
+"level": -21.7,
+"head": -64.8,
 "tail": -85.0,
-"floor": -99.7,
+"floor": -99.5,
 "pause": 0.04,
-"click": 19.1,
+"click": 24.3,
 "blip": 0
 },
 {
@@ -4919,7 +4952,7 @@
 "kind": "s",
 "key": "2e9ebe34",
 "text": "The sign says we can't take photos here.",
-"ps": "ðə sˈIn sˈɛz wi kˈænt tˈAk fˈOTOz hˈɪɹ .",
+"ps": "ðə sˈIn sˈɛz wi kˈænt tˈAk fˈOTˌOz hˈɪɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4927,15 +4960,18 @@
 "asr": [
 "The sign says we can't take photos here."
 ],
+"said": "ð ə s aɪ n s ɛ z w iː k æ n t t eɪ k f oʊ ɾ oʊ z h ɪɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.21,
-"peak": -6.9,
-"level": -21.8,
-"head": -62.9,
-"tail": -83.9,
-"floor": -99.6,
+"dur": 2.24,
+"peak": -6.0,
+"level": -21.9,
+"head": -61.9,
+"tail": -84.7,
+"floor": -99.2,
 "pause": 0.02,
-"click": 18.8,
+"click": 17.4,
 "blip": 0
 },
 {
@@ -5058,22 +5094,33 @@
 "key": "56f0390d",
 "text": "The boy in this story has a magic pen.",
 "ps": "ðə bˈY ɪn ðɪs stˈɔɹi hæz ɐ mˈæʤɪk pˈɛn .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "The boy in this story has a magic pen."
 ],
+"said": "ð ə b oːɹ ɪ n ð ɪ s t oʊ ɹ i h æ z ɐ m æ dʒ ɪ k p ɛ n",
+"diff": [
+[
+"ðɪs",
+2,
+"s",
+"-",
+-5.3
+]
+],
+"weak": 8.2,
 "bad": [],
 "dur": 2.17,
-"peak": -6.5,
+"peak": -6.2,
 "level": -21.9,
-"head": -61.6,
-"tail": -84.3,
-"floor": -99.6,
+"head": -61.7,
+"tail": -84.5,
+"floor": -100.0,
 "pause": 0.05,
-"click": 28.8,
+"click": 26.9,
 "blip": 0
 },
 {
@@ -5382,20 +5429,24 @@
 "ps": "sˈɛkənd .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Second"
+"Next word. Second.",
+"Next word. Second."
 ],
+"said": "s ɛ k ə n d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.81,
-"peak": -7.2,
-"level": -21.9,
-"head": -70.5,
-"tail": -83.5,
-"floor": -102.4,
-"pause": 0.01,
-"click": 9.2,
+"dur": 0.77,
+"peak": -3.9,
+"level": -21.5,
+"head": -68.8,
+"tail": -86.8,
+"floor": -103.4,
+"pause": 0.04,
+"click": 11.7,
 "blip": 0
 },
 {
@@ -5745,6 +5796,12 @@
 }
 ],
 "alt": {
-"s:a7d1e88f": 2
+"s:a7d1e88f": 2,
+"s:e7e77b60": 1,
+"s:746697d5": 1,
+"s:d5b10823": 2,
+"s:468f33dc": 6,
+"s:b4630308": 1,
+"s:56f0390d": 2
 }
 }

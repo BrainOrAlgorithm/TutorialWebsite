@@ -27,24 +27,27 @@
 {
 "kind": "s",
 "key": "bd00a71a",
-"text": "Ad 1 · No beauty ever uses Harsh Soap.",
-"ps": "ˈæd wˈʌn  nˈO bjˈuTi ˈɛvəɹ jˈuzᵻz hˈɑɹʃ sˈOp .",
+"text": "Ad 1. No beauty ever uses Harsh Soap.",
+"ps": "ˈæd wˈʌn . nˈO bjˈuTi ˈɛvəɹ jˈuzᵻz hˈɑɹʃ sˈOp .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Add one No Beauty Ever Uses Harsh Soap."
+"Add one. No beauty ever uses harsh soap."
 ],
+"said": "æ d w ʌ n n oʊ b j uː ɾ i ɛ v ɚ j uː z ᵻ z h ɑːɹ ʃ s oʊ p",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.46,
-"peak": -4.8,
-"level": -22.1,
-"head": -73.2,
-"tail": -85.9,
-"floor": -98.8,
-"pause": 0.1,
-"click": 18.5,
+"dur": 2.69,
+"peak": -5.0,
+"level": -22.2,
+"head": -71.3,
+"tail": -85.7,
+"floor": -99.3,
+"pause": 0.19,
+"click": 25.3,
 "blip": 0
 },
 {
@@ -189,8 +192,8 @@
 {
 "kind": "s",
 "key": "dd778864",
-"text": "Ad 2 · Pure Ice Cream.",
-"ps": "ˈæd tˈu  pjˈʊɹ ˈIs kɹˈim .",
+"text": "Ad 2. Pure Ice Cream.",
+"ps": "ˈæd tˈu . pjˈʊɹ ˈIs kɹˈim .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -198,15 +201,18 @@
 "asr": [
 "Add two pure ice cream."
 ],
+"said": "æ d t uː p j ɔːɹ ɹ aɪ s k ɹ iː m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.8,
-"peak": -6.6,
-"level": -22.0,
-"head": -60.7,
-"tail": -84.2,
-"floor": -100.7,
-"pause": 0.09,
-"click": 13.0,
+"dur": 1.83,
+"peak": -5.5,
+"level": -22.1,
+"head": -61.7,
+"tail": -85.2,
+"floor": -100.8,
+"pause": 0.11,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -469,22 +475,33 @@
 "key": "3128442e",
 "text": "Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang.",
 "ps": "ɡɹˈOɪŋ ˌʌp ɪn lwˌɔjˈɑŋ , ɐ sˈɪTi ɪn hənˈɑn pɹˈɑvᵊns nˈOn fɔɹ ɪts kˈʌlʧəɹəl ɹˈɛlɪks ænd hɪstˈɔɹəkᵊl sˈIts , ʃˈɛn ˈɔfᵊn jˈuzd hɪz kˈʌmpəs tə kˈɑɹv ʧˈɔk ˈɪntu mˈɪniəʧˌʊɹ vˈɜɹʒənz ʌv kˈʌlʧəɹəl ɹˈɛlɪks ænd ˈAnʧənt bˈɪldɪŋz hi sˈɔ ɪn hˈɪstəɹi bˈʊks ɔɹ əɹˈWnd lwˌɔjˈɑŋ .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Growing up in Luoyang, a city in Henan Province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang."
 ],
+"said": "ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɚ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n i ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɚ ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l aɪ j ɑː ŋ",
+"diff": [
+[
+"lwˌɔjˈɑŋ",
+2,
+"ɔ",
+"aɪ",
+-5.3
+]
+],
+"weak": 9.0,
 "bad": [],
 "dur": 16.48,
-"peak": -6.4,
+"peak": -6.2,
 "level": -21.9,
-"head": -72.5,
-"tail": -84.4,
-"floor": -83.2,
+"head": -71.9,
+"tail": -84.5,
+"floor": -83.4,
 "pause": 0.55,
-"click": 24.3,
+"click": 25.1,
 "blip": 0
 },
 {
@@ -652,7 +669,7 @@
 "kind": "s",
 "key": "9996b9e1",
 "text": "For example, while carving an ancient warrior, he studied a photo closely and realized that it looked a lot like Ultraman.",
-"ps": "fˌɔɹ ɪɡzˈæmpəl , wˌIl kˈɑɹvɪŋ ɐn ˈAnʧənt wˈɔɹiəɹ , hi stˈʌdid ɐ fˈOTO klˈOsli ænd ɹˈiəlˌIzd ðæt ɪt lˈʊkt ɐ lˈɑt lˈIk ˈʌltɹəmˌæn .",
+"ps": "fˌɔɹ ɪɡzˈæmpəl , wˌIl kˈɑɹvɪŋ ɐn ˈAnʧənt wˈɔɹiəɹ , hi stˈʌdid ɐ fˈOTˌO klˈOsli ænd ɹˈiəlˌIzd ðæt ɪt lˈʊkt ɐ lˈɑt lˈIk ˈʌltɹəmˌæn .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -660,15 +677,18 @@
 "asr": [
 "For example, while carving an ancient warrior, he studied a photo closely and realized that it looked a lot like Ultraman."
 ],
+"said": "f ɜː ɛ ɡ z æ m p əl w aɪ l k ɑːɹ v ɪ ŋ ɐ n eɪ n tʃ ʃ ə n t w oːɹ ɹ i ɚ h iː s t ʌ d i d ɐ f oʊ d oʊ k l oʊ s l i æ n d ɹ iː l aɪ z d ð ɛ ɾ ɪ t l ʊ k t ɐ l ɑː t l aɪ k ʌ l t ɹ ə m æ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 7.37,
-"peak": -6.8,
-"level": -21.9,
-"head": -64.2,
-"tail": -84.0,
-"floor": -84.8,
+"dur": 7.33,
+"peak": -5.9,
+"level": -22.0,
+"head": -59.5,
+"tail": -84.8,
+"floor": -84.9,
 "pause": 0.42,
-"click": 22.0,
+"click": 19.0,
 "blip": 0
 },
 {
@@ -2747,7 +2767,7 @@
 "kind": "s",
 "key": "c8ee3732",
 "text": "It was a young turtle which must have gotten separated from its parents.",
-"ps": "ˌɪt wʌz ɐ jˈʌŋ tˈɜɹTᵊl wˌɪʧ mˈʌst hæv ɡˈɑtn sˈɛpəɹˌATᵻd fɹʌm ɪts pˈɛɹᵊnts .",
+"ps": "ˌɪt wʌz ɐ jˈʌŋ tˈɜɹTᵊl wˌɪʧ mˈʌst hæv ɡˈɑtᵊn sˈɛpəɹˌATᵻd fɹʌm ɪts pˈɛɹᵊnts .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2755,15 +2775,18 @@
 "asr": [
 "It was a young turtle, which must have gotten separated from its parents."
 ],
+"said": "ɪ t w ʌ z ɐ j ʌ ŋ t ɜː ɾ əl w ɪ tʃ m ʌ s t ʌ v ɡ ɑː t ə n s ɛ p ɚ ɹ eɪ ɾ ᵻ d f ɹ ʌ m ɪ t s p ɛ ɹ ə n t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.0,
-"peak": -5.1,
+"dur": 4.03,
+"peak": -3.9,
 "level": -21.9,
-"head": -66.9,
-"tail": -85.6,
-"floor": -90.9,
+"head": -69.3,
+"tail": -86.8,
+"floor": -90.6,
 "pause": 0.33,
-"click": 30.4,
+"click": 29.3,
 "blip": 0
 },
 {
@@ -5209,7 +5232,7 @@
 "kind": "s",
 "key": "5addec71",
 "text": "They are not allowed to take photos in the museum.",
-"ps": "ðˌA ɑɹ nˌɑt əlˈWd tə tˈAk fˈOTOz ɪn ðə mjuzˈiəm .",
+"ps": "ðˌA ɑɹ nˌɑt əlˈWd tə tˈAk fˈOTˌOz ɪn ðə mjuzˈiəm .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5217,22 +5240,25 @@
 "asr": [
 "They are not allowed to take photos in the museum."
 ],
+"said": "ð eɪ ɑːɹ n ɑː t ɐ l aʊ d t ə t eɪ k f oʊ ɾ oʊ z ɪ n ð ə m j uː z iː ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.66,
-"peak": -7.8,
-"level": -22.0,
-"head": -56.4,
-"tail": -82.9,
-"floor": -94.4,
+"dur": 2.74,
+"peak": -8.1,
+"level": -22.1,
+"head": -57.7,
+"tail": -82.7,
+"floor": -94.1,
 "pause": 0.09,
-"click": 19.8,
+"click": 16.8,
 "blip": 0
 },
 {
 "kind": "s",
 "key": "9f4354e9",
 "text": "They are not allowed to take photos.",
-"ps": "ðˌA ɑɹ nˌɑt əlˈWd tə tˈAk fˈOTOz .",
+"ps": "ðˌA ɑɹ nˌɑt əlˈWd tə tˈAk fˈOTˌOz .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5240,15 +5266,18 @@
 "asr": [
 "They are not allowed to take photos."
 ],
+"said": "ð eɪ ɑːɹ n ɑː t ɐ l aʊ d t ə t eɪ k f oʊ ɾ oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.98,
-"peak": -8.7,
+"dur": 2.03,
+"peak": -8.5,
 "level": -21.9,
-"head": -58.5,
-"tail": -82.0,
-"floor": -100.7,
+"head": -62.2,
+"tail": -82.2,
+"floor": -100.1,
 "pause": 0.02,
-"click": 13.1,
+"click": 13.9,
 "blip": 0
 },
 {
@@ -5278,7 +5307,7 @@
 "kind": "s",
 "key": "50dc5704",
 "text": "People aren't allowed to take photos in the museum.",
-"ps": "pˈipᵊl ˌɑɹnt əlˈWd tə tˈAk fˈOTOz ɪn ðə mjuzˈiəm .",
+"ps": "pˈipᵊl ˌɑɹnt əlˈWd tə tˈAk fˈOTˌOz ɪn ðə mjuzˈiəm .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5286,15 +5315,18 @@
 "asr": [
 "people aren't allowed to take photos in the museum."
 ],
+"said": "p iː p əl ɑːɹ n t ɐ l aʊ d t ə t eɪ k f oʊ ɾ oʊ z ɪ n ð ə m j uː z iː ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.67,
-"peak": -6.1,
-"level": -21.9,
-"head": -65.4,
-"tail": -84.7,
-"floor": -96.0,
+"dur": 2.72,
+"peak": -5.8,
+"level": -22.0,
+"head": -66.6,
+"tail": -85.0,
+"floor": -94.7,
 "pause": 0.04,
-"click": 20.4,
+"click": 21.2,
 "blip": 0
 },
 {
@@ -5368,6 +5400,7 @@
 }
 ],
 "alt": {
-"s:a66fa31d": 3
+"s:a66fa31d": 3,
+"s:3128442e": 2
 }
 }

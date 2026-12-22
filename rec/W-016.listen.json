@@ -606,14 +606,17 @@
 "key": "crowd-into",
 "text": "crowd into.",
 "ps": "kɹˈWd ˈɪntu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "small",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word. Crowd in two.",
 "Next word, Crowden II."
 ],
+"said": "k ɹ aʊ d ɪ n t uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.95,
 "peak": -4.6,
@@ -806,15 +809,18 @@
 "Next word, cry with joy.",
 "Next word, cry with joy."
 ],
+"said": "k ɹ aɪ w ɪ ð dʒ oɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.01,
-"peak": -4.4,
-"level": -21.8,
+"peak": -4.3,
+"level": -21.7,
 "head": -140.0,
-"tail": -86.3,
+"tail": -86.4,
 "floor": -140.0,
 "pause": 0.03,
-"click": 17.3,
+"click": 16.7,
 "blip": 0
 },
 {
@@ -1902,14 +1908,17 @@
 "key": "d-like-to-do-would-like-to-do~413fd6ff",
 "text": "'d like to do, would like to do.",
 "ps": "d lˈIk tə dˈu , wʊd lˈIk tə dˈu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.056,
 "asr": [
 "Next word, like to do would like to do.",
 "Next word, like to do what like to do."
 ],
+"said": "l aɪ k t ə d uː w ʌ d l aɪ k t ə d uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.64,
 "peak": -5.1,
@@ -2381,24 +2390,27 @@
 "kind": "w",
 "key": "dandelion",
 "text": "dandelion.",
-"ps": "dˈændlˌIən .",
-"ok": false,
-"heard": false,
-"by": "small",
+"ps": "dˈændəlˌIən .",
+"ok": true,
+"heard": true,
+"by": "both",
 "near": 0.0,
 "asr": [
 "Next word, dandelion.",
-"Next Word Dandlion"
+"Next word, dandelion."
 ],
+"said": "d æ n d ɐ l aɪ ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.88,
-"peak": -8.8,
-"level": -22.0,
+"dur": 0.93,
+"peak": -9.1,
+"level": -21.8,
 "head": -140.0,
-"tail": -81.9,
+"tail": -81.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 9.6,
+"click": 12.0,
 "blip": 0
 },
 {
@@ -3651,6 +3663,7 @@
 }
 ],
 "alt": {
-"w:cricket": 2
+"w:cricket": 2,
+"w:cry-with-joy": 1
 }
 }

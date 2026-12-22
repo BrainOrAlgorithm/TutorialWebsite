@@ -211,8 +211,8 @@
 {
 "kind": "s",
 "key": "8495f025",
-"text": "If you have a first-degree burn, follow these steps:.",
-"ps": "ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps : .",
+"text": "If you have a first-degree burn, follow these steps.",
+"ps": "ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -220,15 +220,18 @@
 "asr": [
 "If you have a first-degree burn, follow these steps."
 ],
+"said": "ɪ f j uː h æ v ɐ f ɜː s t d ᵻ ɡ ɹ iː b ɜː n f ɑː l oʊ ð iː z s t ɛ p s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.81,
-"peak": -5.1,
+"peak": -5.9,
 "level": -22.0,
-"head": -65.8,
-"tail": -85.7,
+"head": -63.9,
+"tail": -84.9,
 "floor": -97.0,
-"pause": 0.17,
-"click": 29.9,
+"pause": 0.2,
+"click": 20.3,
 "blip": 0
 },
 {
@@ -376,20 +379,24 @@
 "ps": "ətˈɛnʧənz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Attentions"
+"Next word, attentions.",
+"Next word, attentions."
 ],
+"said": "ɐ t ɛ n ʃ ə n z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.01,
+"dur": 0.94,
 "peak": -5.0,
-"level": -22.1,
-"head": -70.2,
+"level": -22.2,
+"head": -65.8,
 "tail": -85.8,
-"floor": -101.8,
+"floor": -102.4,
 "pause": 0.01,
-"click": 9.2,
+"click": 8.9,
 "blip": 0
 },
 {
@@ -2747,22 +2754,33 @@
 "key": "cadf369a",
 "text": "A: Sure, I'd love to. When and where shall we meet?",
 "ps": "ˈA : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃˌæl wi mˈit ?",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "A. Sure I'd love to. When and where shall we meet?"
 ],
+"said": "eɪ ʃ ɔːɹ ɹ aɪ d l ʌ v t uː w ɛ n æ n d w ɜː ʃ ɑː l w iː m iː t",
+"diff": [
+[
+"ʃˌæl",
+1,
+"æ",
+"ɑː",
+-4.6
+]
+],
+"weak": 4.6,
 "bad": [],
 "dur": 2.89,
-"peak": -4.4,
+"peak": -3.6,
 "level": -22.0,
-"head": -71.2,
-"tail": -86.3,
-"floor": -94.8,
-"pause": 0.31,
-"click": 12.5,
+"head": -68.0,
+"tail": -88.1,
+"floor": -95.2,
+"pause": 0.3,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -4271,7 +4289,7 @@
 "kind": "s",
 "key": "8af49a3f",
 "text": "This old photo is very special to my grandpa.",
-"ps": "ðˌɪs ˈOld fˈOTO ɪz vˈɛɹi spˈɛʃᵊl tə mI ɡɹˈændpˌɑ .",
+"ps": "ðˌɪs ˈOld fˈOTˌO ɪz vˈɛɹi spˈɛʃᵊl tə mI ɡɹˈændpˌɑ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4279,15 +4297,18 @@
 "asr": [
 "This old photo is very special to my grandpa."
 ],
+"said": "ð ɪ s oʊ l d f oʊ ɾ oʊ ɪ z v ɛ ɹ i s p ɛ ʃ əl t ə m aɪ ɡ ɹ æ n d p ɑː",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.09,
-"peak": -5.4,
+"dur": 3.19,
+"peak": -4.9,
 "level": -21.8,
-"head": -63.8,
-"tail": -85.4,
-"floor": -93.0,
-"pause": 0.23,
-"click": 25.0,
+"head": -64.5,
+"tail": -85.8,
+"floor": -92.0,
+"pause": 0.26,
+"click": 28.0,
 "blip": 0
 },
 {
@@ -4963,14 +4984,17 @@
 "key": "15770598",
 "text": "The bird hurt its left wing and could not fly.",
 "ps": "ðə bˈɜɹd hˈɜɹt ɪts lˈɛft wˈɪŋ ænd kʊd nˌɑt flˈI .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.031,
 "asr": [
 "The bird heard its left wing and could not fly.",
 "The bird heard its left wing and could not fly."
 ],
+"said": "ð ə b ɜː d h ɜː d ɪ t s l ɛ f t w ɪ ŋ æ n d k ə d n ɑː t f l aɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.64,
 "peak": -6.2,
@@ -5886,6 +5910,7 @@
 "alt": {
 "s:1675f55e": 1,
 "s:54cd0052": 1,
-"s:951d09b7": 3
+"s:951d09b7": 3,
+"s:cadf369a": 3
 }
 }

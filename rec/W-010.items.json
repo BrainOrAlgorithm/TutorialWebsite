@@ -143,7 +143,7 @@
    "pos": "v.",
    "key": "brighten",
    "text": "brighten.",
-   "ps": "bɹˈItn .",
+   "ps": "bɹˈItᵊn .",
    "file": "audio/w/brighten.opus"
   },
   {
@@ -710,7 +710,7 @@
    "pos": "n.",
    "key": "broom",
    "text": "broom.",
-   "ps": ".",
+   "ps": "bɹˈum .",
    "file": "audio/w/broom.opus"
   },
   {
@@ -719,7 +719,7 @@
    "pos": "",
    "key": "broom",
    "text": "broom.",
-   "ps": ".",
+   "ps": "bɹˈum .",
    "file": "audio/w/broom.opus"
   },
   {
@@ -1538,7 +1538,7 @@
    "pos": "conj.",
    "key": "but",
    "text": "but.",
-   "ps": "bˌʌt .",
+   "ps": "bˈʌt .",
    "file": "audio/w/but.opus"
   },
   {
@@ -1547,7 +1547,7 @@
    "pos": "",
    "key": "but",
    "text": "but.",
-   "ps": "bˌʌt .",
+   "ps": "bˈʌt .",
    "file": "audio/w/but.opus"
   },
   {
@@ -1556,7 +1556,7 @@
    "pos": "prep.",
    "key": "but",
    "text": "but.",
-   "ps": "bˌʌt .",
+   "ps": "bˈʌt .",
    "file": "audio/w/but.opus"
   },
   {
@@ -1601,7 +1601,7 @@
    "pos": "n.",
    "key": "button",
    "text": "button.",
-   "ps": "bˈʌtn .",
+   "ps": "bˈʌtᵊn .",
    "file": "audio/w/button.opus"
   },
   {
@@ -1610,7 +1610,7 @@
    "pos": "",
    "key": "button",
    "text": "button.",
-   "ps": "bˈʌtn .",
+   "ps": "bˈʌtᵊn .",
    "file": "audio/w/button.opus"
   },
   {
@@ -1663,8 +1663,8 @@
    "w": "buy sb sth = buy sth for sb",
    "pos": "",
    "key": "buy-sb-sth-buy-sth-for-sb~a8758399",
-   "text": "buy somebody something = buy something for somebody.",
-   "ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ ˈikwᵊlz bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
+   "text": "buy somebody something, buy something for somebody.",
+   "ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ , bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
    "file": "audio/w/buy-sb-sth-buy-sth-for-sb~a8758399.opus"
   },
   {

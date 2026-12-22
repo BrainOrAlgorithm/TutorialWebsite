@@ -6,14 +6,17 @@
 "key": "make-zongzi",
 "text": "make zongzi.",
 "ps": "mˌAk dzˌʊŋdzˈə .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.25,
 "asr": [
 "Next word, make zonza.",
 "Next word. Make zunze."
 ],
+"said": "m ɛ k t z ɔ̃ z a",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.1,
 "peak": -7.1,
@@ -53,7 +56,7 @@
 "kind": "w",
 "key": "makes",
 "text": "makes.",
-"ps": "mˌAks .",
+"ps": "mˈAks .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -62,15 +65,18 @@
 "Next word, makes.",
 "Next word, makes."
 ],
+"said": "m eɪ k s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.69,
-"peak": -9.0,
-"level": -22.3,
+"dur": 0.74,
+"peak": -8.0,
+"level": -21.9,
 "head": -140.0,
-"tail": -99.4,
+"tail": -100.0,
 "floor": -140.0,
-"pause": 0.04,
-"click": 11.4,
+"pause": 0.06,
+"click": 13.9,
 "blip": 0
 },
 {
@@ -630,23 +636,26 @@
 "key": "mapo-tofu~95b8bb0e",
 "text": "Mapo tofu.",
 "ps": "mˌɑpˈɔ tˌOfˈu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.125,
 "asr": [
 "Next word, Mapatofu.",
 "Next word, Mapa Tofu."
 ],
+"said": "m a p a t oː f ø",
+"diff": [],
+"weak": 4.0,
 "bad": [],
 "dur": 1.08,
 "peak": -6.4,
 "level": -21.7,
 "head": -140.0,
-"tail": -84.3,
-"floor": -136.3,
+"tail": -84.4,
+"floor": -137.5,
 "pause": 0.01,
-"click": 30.2,
+"click": 31.4,
 "blip": 0
 },
 {
@@ -1469,7 +1478,7 @@
 "kind": "w",
 "key": "me",
 "text": "me.",
-"ps": "mˌi .",
+"ps": "mˈi .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -1478,15 +1487,18 @@
 "Next word, me.",
 "Next word, me."
 ],
+"said": "m iː",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.57,
-"peak": -10.3,
-"level": -21.6,
+"dur": 0.62,
+"peak": -11.4,
+"level": -22.0,
 "head": -140.0,
-"tail": -99.6,
+"tail": -102.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.1,
+"click": 11.7,
 "blip": 0
 },
 {
@@ -1950,14 +1962,17 @@
 "key": "medal",
 "text": "medal.",
 "ps": "mˈɛdᵊl .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.25,
 "asr": [
 "Next word, metal.",
 "Next word, metal."
 ],
+"said": "m ɛ d əl",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.66,
 "peak": -8.9,
@@ -2934,14 +2949,17 @@
 "key": "mere",
 "text": "mere.",
 "ps": "mˈɪɹ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.667,
 "asr": [
 "Next word, mirror.",
 "Next word, mirror."
 ],
+"said": "m iː ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.66,
 "peak": -11.6,
@@ -3102,23 +3120,34 @@
 "key": "messy",
 "text": "messy.",
 "ps": "mˈɛsi .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, messy.",
+"Next word. Messy",
 "Next word, messy."
 ],
+"said": "m a s iː",
+"diff": [
+[
+"mˈɛsi",
+1,
+"ɛ",
+"a",
+-5.9
+]
+],
+"weak": 5.9,
 "bad": [],
 "dur": 0.73,
 "peak": -4.0,
-"level": -21.9,
+"level": -21.8,
 "head": -140.0,
-"tail": -86.8,
+"tail": -86.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.6,
+"click": 14.8,
 "blip": 0
 },
 {
@@ -3626,5 +3655,8 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:mapo-tofu~95b8bb0e": 3,
+"w:messy": 1
+}
 }

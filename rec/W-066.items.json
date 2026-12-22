@@ -80,7 +80,7 @@
    "pos": "phr.",
    "key": "there-are",
    "text": "there are.",
-   "ps": "ðɛɹ ɑɹ .",
+   "ps": "ðɛɹ ˈɑɹ .",
    "file": "audio/w/there-are.opus"
   },
   {
@@ -134,7 +134,7 @@
    "pos": "phr.",
    "key": "there-is",
    "text": "there is.",
-   "ps": "ðɛɹ ɪz .",
+   "ps": "ðɛɹ ˈɪz .",
    "file": "audio/w/there-is.opus"
   },
   {
@@ -287,7 +287,7 @@
    "pos": "pron.",
    "key": "they",
    "text": "they.",
-   "ps": "ðA .",
+   "ps": "ðˈA .",
    "file": "audio/w/they.opus"
   },
   {
@@ -539,7 +539,7 @@
    "pos": "phr.",
    "key": "think-of-as~3c1f70a2",
    "text": "think of something as something.",
-   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/think-of-as~3c1f70a2.opus"
   },
   {
@@ -548,7 +548,7 @@
    "pos": "phr.",
    "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
-   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/think-of-as~f0600e44.opus"
   },
   {
@@ -557,7 +557,7 @@
    "pos": "",
    "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
-   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/think-of-as~f0600e44.opus"
   },
   {
@@ -683,7 +683,7 @@
    "pos": "v.",
    "key": "thinks",
    "text": "thinks.",
-   "ps": "θˈɪŋks .",
+   "ps": "θˈiŋks .",
    "file": "audio/w/thinks.opus"
   },
   {
@@ -728,7 +728,7 @@
    "pos": "adj.",
    "key": "thirsty",
    "text": "thirsty.",
-   "ps": ".",
+   "ps": "θˈɜɹsti .",
    "file": "audio/w/thirsty.opus"
   },
   {
@@ -764,7 +764,7 @@
    "pos": "phr.",
    "key": "this-is~a4437fbb",
    "text": "This is.",
-   "ps": "ðˌɪs ɪz .",
+   "ps": "ðˈɪs ɪz .",
    "file": "audio/w/this-is~a4437fbb.opus"
   },
   {
@@ -773,7 +773,7 @@
    "pos": "phr.",
    "key": "this-is~6b3ab179",
    "text": "This is.",
-   "ps": "ðˌɪs ɪz .",
+   "ps": "ðˈɪs ɪz .",
    "file": "audio/w/this-is~6b3ab179.opus"
   },
   {
@@ -881,7 +881,7 @@
    "pos": "phr.",
    "key": "those-who",
    "text": "those who.",
-   "ps": "ðOz hˌu .",
+   "ps": "ðOz hˈu .",
    "file": "audio/w/those-who.opus"
   },
   {
@@ -890,7 +890,7 @@
    "pos": "conj.",
    "key": "though",
    "text": "though.",
-   "ps": "ðˌO .",
+   "ps": "ðˈO .",
    "file": "audio/w/though.opus"
   },
   {
@@ -899,7 +899,7 @@
    "pos": "adv.",
    "key": "though",
    "text": "though.",
-   "ps": "ðˌO .",
+   "ps": "ðˈO .",
    "file": "audio/w/though.opus"
   },
   {
@@ -908,7 +908,7 @@
    "pos": "",
    "key": "though",
    "text": "though.",
-   "ps": "ðˌO .",
+   "ps": "ðˈO .",
    "file": "audio/w/though.opus"
   },
   {
@@ -1070,7 +1070,7 @@
    "pos": "v.",
    "key": "threaten",
    "text": "threaten.",
-   "ps": "θɹˈɛtn .",
+   "ps": "θɹˈɛtᵊn .",
    "file": "audio/w/threaten.opus"
   },
   {
@@ -2069,7 +2069,7 @@
    "pos": "prep.",
    "key": "to",
    "text": "to.",
-   "ps": "tu .",
+   "ps": "tˈu .",
    "file": "audio/w/to.opus"
   },
   {
@@ -2078,7 +2078,7 @@
    "pos": "",
    "key": "to",
    "text": "to.",
-   "ps": "tu .",
+   "ps": "tˈu .",
    "file": "audio/w/to.opus"
   },
   {

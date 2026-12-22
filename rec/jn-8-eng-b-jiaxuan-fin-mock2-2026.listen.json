@@ -4,24 +4,27 @@
 {
 "kind": "s",
 "key": "87423bc3",
-"text": "Passage A · School Notice Board.",
-"ps": "pˈæsɪʤ ˈA  skˈul nˈOTəs bˈɔɹd .",
+"text": "Passage A. School Notice Board.",
+"ps": "pˈæsɪʤ ˈA skˈul nˈOTəs bˈɔɹd .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Passage A school notice board."
+"Passage A School Notice Board."
 ],
+"said": "p æ s ɪ dʒ eɪ s k uː l n oʊ ɾ ɪ s b ɔːɹ d",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.91,
-"peak": -3.0,
-"level": -22.0,
-"head": -71.2,
+"peak": -3.1,
+"level": -22.1,
+"head": -70.2,
 "tail": -87.7,
-"floor": -99.3,
-"pause": 0.06,
-"click": 17.6,
+"floor": -100.0,
+"pause": 0.07,
+"click": 18.5,
 "blip": 0
 },
 {
@@ -880,7 +883,7 @@
 "kind": "s",
 "key": "ae2115b4",
 "text": "Because of too much fishing, almost 90 percent of the worldwide population of large fish, the ones we usually eat, has disappeared.",
-"ps": "bəkˈʌz ʌv tˈu mˈʌʧ fˈɪʃɪŋ , ˈɔlmOst nˈIndi pəɹsˈɛnt ʌv ðə wˈɜɹᵊldwˌId pˌɑpjəlˈAʃən ʌv lˈɑɹʤ fˈɪʃ , ðə wˈʌnz wi jˈuʒəwəli ˈit , hæz dˌɪsəpˈɪɹd .",
+"ps": "bəkˈʌz ʌv tˈu mˈʌʧ fˈɪʃɪŋ , ˈɔlmOst nˈInti pəɹsˈɛnt ʌv ðə wˈɜɹᵊldwˌId pˌɑpjəlˈAʃən ʌv lˈɑɹʤ fˈɪʃ , ðə wˈʌnz wi jˈuʒəwəli ˈit , hæz dˌɪsəpˈɪɹd .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -888,15 +891,18 @@
 "asr": [
 "Because of too much fishing, almost 90 percent of the worldwide population of large fish, the ones we usually eat, has disappeared."
 ],
+"said": "b ɪ k ʌ z ʌ v t uː m ʌ tʃ f ɪ ʃ ɪ ŋ ɑː l m oʊ s t n aɪ n t i p ɚ s ɛ n t ʌ v ð ə w ɜː l d w aɪ d p ɑː p j ʊ l eɪ ʃ ə n ʌ v l ɑːɹ dʒ f ɪ ʃ ð ə w ʌ n z w iː j uː ʒ ʊ l i iː t h æ z d ɪ s ə p ɪ d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 8.81,
-"peak": -6.4,
-"level": -21.9,
-"head": -69.8,
-"tail": -84.3,
-"floor": -84.6,
-"pause": 0.5,
-"click": 24.0,
+"dur": 8.84,
+"peak": -6.6,
+"level": -22.0,
+"head": -67.1,
+"tail": -84.2,
+"floor": -83.7,
+"pause": 0.49,
+"click": 21.4,
 "blip": 0
 },
 {
@@ -1504,14 +1510,17 @@
 "key": "f7237b48",
 "text": "One such location is the Xiaoxitian Temple where tourists go to the rather beautiful Daxiong Hall, a 100-square-meter building with an amazing 400-year-old sculptures.",
 "ps": "wˈʌn sˈʌʧ lOkˈAʃən ɪz ðə ʃjˌWʃˌitjˈɛn tˈɛmpᵊl wˌɛɹ tˈʊɹɪsts ɡˌO tə ðə ɹˈæðəɹ bjˈuTəfəl dˌɑʃjˈʊŋ hˈɔl , ɐ wˈʌn hˈʌndɹəd skwˈɛɹ mˈiTəɹ bˈɪldɪŋ wɪð ɐn əmˈAzɪŋ fˈɔɹ hˈʌndɹəd jˈɪɹ ˈOld skˈʌlpʧəɹz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.015,
 "asr": [
 "One such location is the Xiaoshitian Temple, where tourists go to the rather beautiful Daxiang Hall, a 100-square-meter building with an amazing 400-year-old sculptures.",
 "One such location is the Xiaoshitian Temple, where tourists go to the rather beautiful Daxiong Hall, a 100 square meter building with an amazing 400 year old sculptures."
 ],
+"said": "w ʌ n s ʌ tʃ l oʊ k eɪ ʃ ə n ɪ z ð ə ʃ aʊ ʃ i t æ n t ɛ m p əl w ɜː t ɔːɹ ɹ ɪ s t s ɡ oʊ t ə ð ə ɹ æ ð ɚ b j uː ɾ ɪ f əl d ɑː ʃ j ʌ ŋ h ɑː l ɐ w ʌ n h ʌ n d ɹ ᵻ d s k w ɛɹ m iː ɾ ɚ b ɪ l d ɪ ŋ w ɪ ð ɐ n ɐ m eɪ z ɪ ŋ f oːɹ h ʌ n d ɹ d j ɪɹ ɹ oʊ l d s k ʌ l p tʃ ɚ z",
+"diff": [],
+"weak": 3.8,
 "bad": [],
 "dur": 11.32,
 "peak": -6.2,
@@ -1711,7 +1720,7 @@
 "kind": "s",
 "key": "b887babf",
 "text": "Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast over 3,000 times.",
-"ps": "nˈɪɹli nˈIndi pəɹsˈɛnt ʌv ʧˌInˈiz pˈipᵊl wˈɑʧt ɪt æt ðə tˈIm , ænd ɪt hæz bɪn ɹibɹˈɔdkˌæst ˈOvəɹ θɹˈi θˈWzᵊnd tˈImz .",
+"ps": "nˈɪɹli nˈInti pəɹsˈɛnt ʌv ʧˌInˈiz pˈipᵊl wˈɑʧt ɪt æt ðə tˈIm , ænd ɪt hæz bɪn ɹibɹˈɔdkˌæst ˈOvəɹ θɹˈi θˈWzᵊnd tˈImz .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1719,15 +1728,18 @@
 "asr": [
 "Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast over 3,000 times."
 ],
+"said": "n ɪɹ l i n aɪ n t i p ɚ s ɛ n t ʌ v tʃ aɪ n iː z p iː p əl w ɑː tʃ t ɪ t æ ð ə t aɪ m æ n d ɪ d h ɐ z b ɪ n ɹ iː b ɹ ɑː d k æ s t oʊ v ɚ θ ɹ iː θ aʊ z ə n d t aɪ m z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 6.92,
-"peak": -5.6,
+"dur": 7.0,
+"peak": -7.2,
 "level": -21.9,
-"head": -68.6,
-"tail": -85.1,
-"floor": -81.8,
+"head": -63.9,
+"tail": -83.6,
+"floor": -80.9,
 "pause": 0.49,
-"click": 22.0,
+"click": 23.7,
 "blip": 0
 },
 {
@@ -3049,22 +3061,33 @@
 "key": "97443c07",
 "text": "All his anger died away and he rushed towards his home.",
 "ps": "ˈɔl hɪz ˈæŋɡəɹ dˈId əwˈA ænd hi ɹˈʌʃt tˈɔɹdz hɪz hˈOm .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "All his anger died away, and he rushed towards his home."
 ],
+"said": "ɑː l h ɪ z æ ŋ ɡ ɚ d aɪ d ə w eɪ æ n d h iː ɹ ʌ ʃ t w ɔːɹ d z h ɪ z h oʊ m",
+"diff": [
+[
+"tˈɔɹdz",
+0,
+"+",
+"w",
+-0.3
+]
+],
+"weak": 0.3,
 "bad": [],
 "dur": 3.24,
-"peak": -6.1,
+"peak": -5.1,
 "level": -21.9,
-"head": -67.6,
-"tail": -84.6,
+"head": -67.2,
+"tail": -85.7,
 "floor": -92.7,
-"pause": 0.28,
-"click": 18.4,
+"pause": 0.29,
+"click": 17.9,
 "blip": 0
 },
 {
@@ -3785,14 +3808,17 @@
 "key": "ecbab97c",
 "text": "The boy felt nervous about talking to the policemen.",
 "ps": "ðə bˈY fˈɛlt nˈɜɹvəs əbˈWt tˈɔkɪŋ tə ðə pəlˈismɛn .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.029,
 "asr": [
 "The boy felt nervous about talking to the policeman.",
 "The boy felt nervous about talking to the policeman."
 ],
+"said": "ð ə b oɪ f ɛ l t n ɜː v ə s ɐ b aʊ t t ɑː k ɪ ŋ t ə ð ə p ə l iː s m ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.03,
 "peak": -6.0,
@@ -4337,7 +4363,7 @@
 "kind": "s",
 "key": "15a95a10",
 "text": "He showed me a photo of his little dog.",
-"ps": "hˌi ʃˈOd mˌi ɐ fˈOTO ʌv hɪz lˈɪTᵊl dˈɔɡ .",
+"ps": "hˌi ʃˈOd mˌi ɐ fˈOTˌO ʌv hɪz lˈɪTᵊl dˈɔɡ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4345,15 +4371,18 @@
 "asr": [
 "He showed me a photo of his little dog."
 ],
+"said": "h iː ʃ oʊ d m iː ɐ f oʊ ɾ oʊ ʌ v h ɪ z l ɪ ɾ əl d ɑː ɡ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.18,
-"peak": -7.7,
-"level": -22.0,
-"head": -62.5,
-"tail": -83.1,
-"floor": -99.8,
+"dur": 2.28,
+"peak": -6.7,
+"level": -21.8,
+"head": -63.4,
+"tail": -84.1,
+"floor": -98.2,
 "pause": 0.01,
-"click": 17.6,
+"click": 13.4,
 "blip": 0
 },
 {
@@ -4843,7 +4872,7 @@
 "kind": "s",
 "key": "63008b0f",
 "text": "She thought of her grandparents when she saw the photo.",
-"ps": "ʃˌi θˈɔt ʌv hɜɹ ɡɹˈændpˌɛɹənts wˌɛn ʃi sˈɔ ðə fˈOTO .",
+"ps": "ʃˌi θˈɔt ʌv hɜɹ ɡɹˈændpˌɛɹənts wˌɛn ʃi sˈɔ ðə fˈOTˌO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4851,14 +4880,17 @@
 "asr": [
 "She thought of her grandparents when she saw the photo."
 ],
+"said": "ʃ iː θ ɑː t ʌ v h ɚ ɡ ɹ æ n d p æ ɹ ə n t s w ɛ n ʃ iː s ɑː ð ə f oʊ ɾ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.84,
-"peak": -6.7,
+"dur": 2.83,
+"peak": -6.6,
 "level": -21.9,
-"head": -65.2,
-"tail": -84.1,
-"floor": -93.0,
-"pause": 0.12,
+"head": -63.7,
+"tail": -84.2,
+"floor": -92.4,
+"pause": 0.14,
 "click": 21.2,
 "blip": 0
 },
@@ -5807,5 +5839,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:97443c07": 8
+}
 }

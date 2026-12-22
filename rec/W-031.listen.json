@@ -677,7 +677,7 @@
 "kind": "w",
 "key": "her",
 "text": "her.",
-"ps": "hˌɜɹ .",
+"ps": "hˈɜɹ .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -686,15 +686,18 @@
 "Next word, her.",
 "Next word, her."
 ],
+"said": "h o5",
+"diff": [],
+"weak": 3.2,
 "bad": [],
-"dur": 0.57,
-"peak": -5.1,
-"level": -21.9,
+"dur": 0.63,
+"peak": -7.1,
+"level": -21.5,
 "head": -140.0,
-"tail": -85.7,
+"tail": -83.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.2,
+"click": 13.3,
 "blip": 0
 },
 {
@@ -1901,7 +1904,7 @@
 "kind": "w",
 "key": "him",
 "text": "him.",
-"ps": "hˌɪm .",
+"ps": "hˈɪm .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -1910,15 +1913,18 @@
 "Next word, hymn.",
 "Next word. Him."
 ],
+"said": "h ɪ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.61,
-"peak": -8.1,
+"dur": 0.62,
+"peak": -8.8,
 "level": -21.8,
 "head": -140.0,
-"tail": -95.6,
+"tail": -82.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 8.7,
+"click": 9.1,
 "blip": 0
 },
 {
@@ -1997,7 +2003,7 @@
 "kind": "w",
 "key": "his",
 "text": "his.",
-"ps": "hˌɪz .",
+"ps": "hˈɪz .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -2006,15 +2012,18 @@
 "next word his",
 "Next word, his."
 ],
+"said": "h ɪ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.68,
-"peak": -7.7,
-"level": -22.1,
+"peak": -7.6,
+"level": -22.0,
 "head": -140.0,
-"tail": -83.0,
+"tail": -83.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 6.8,
+"click": 9.5,
 "blip": 0
 },
 {
@@ -3326,15 +3335,18 @@
 "Next word, Hong Kong.",
 "Next word, Hong Kong."
 ],
+"said": "h a5 ŋ kh ɑ5 ŋ",
+"diff": [],
+"weak": 3.7,
 "bad": [],
 "dur": 0.92,
-"peak": -7.1,
-"level": -22.0,
+"peak": -6.7,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.4,
+"tail": -84.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.4,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -3818,5 +3830,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:hong-kong~3dac1134": 2
+}
 }

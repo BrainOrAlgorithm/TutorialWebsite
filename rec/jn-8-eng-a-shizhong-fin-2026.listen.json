@@ -8,20 +8,24 @@
 "ps": "fˈɔɹəm .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Forum"
+"Next word, forum.",
+"Next word, forum."
 ],
+"said": "f oːɹ ɹ ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.79,
-"peak": -7.7,
-"level": -22.0,
-"head": -65.4,
-"tail": -83.0,
+"dur": 0.78,
+"peak": -9.1,
+"level": -21.8,
+"head": -57.1,
+"tail": -81.6,
 "floor": -103.4,
 "pause": 0.01,
-"click": 7.3,
+"click": 15.4,
 "blip": 0
 },
 {
@@ -420,22 +424,33 @@
 "key": "50f124da",
 "text": "Emma: Hello, I'm Emma.",
 "ps": "ˈɛmə : həlˈO , ˌIm ˈɛmə .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Emma. Hello, I'm Emma."
+"Emma, hello, I'm Emma."
 ],
+"said": "ɛ m ə h ə l ɔ z aɪ n s a m a",
+"diff": [
+[
+"həlˈO",
+3,
+"+",
+"z",
+-0.2
+]
+],
+"weak": 0.2,
 "bad": [],
 "dur": 1.53,
-"peak": -4.0,
-"level": -21.9,
-"head": -66.5,
-"tail": -86.7,
-"floor": -101.0,
+"peak": -4.4,
+"level": -21.8,
+"head": -64.9,
+"tail": -86.3,
+"floor": -100.9,
 "pause": 0.06,
-"click": 20.8,
+"click": 17.9,
 "blip": 0
 },
 {
@@ -1318,22 +1333,33 @@
 "key": "0f494ce3",
 "text": "They used fake leaves with force sensors to see how strong the ants are when pulling leaves.",
 "ps": "ðˌA jˈuzd fˈAk lˈivz wɪð fˈɔɹs sˈɛnsəɹz tə sˈi hˌW stɹˈɔŋ ði ˈænts ɑɹ wˌɛn pˈʊlɪŋ lˈivz .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "They used fake leaves with force sensors to see how strong the ants are when pulling leaves."
 ],
+"said": "ð eɪ j uː z d f eɪ k l iː v z w ɪ ð f oːɹ s ɛ n s ɚ z t ə s iː h aʊ s t ɹ ɑː ŋ ð ɪ i æ n t s ɑːɹ w ɛ n p ʊ l ɪ ŋ l iː v z",
+"diff": [
+[
+"fˈɔɹs",
+2,
+"s",
+"-",
+-6.5
+]
+],
+"weak": 6.5,
 "bad": [],
 "dur": 5.05,
-"peak": -6.0,
+"peak": -6.4,
 "level": -21.9,
-"head": -66.3,
-"tail": -84.7,
-"floor": -82.4,
+"head": -69.0,
+"tail": -84.4,
+"floor": -82.7,
 "pause": 0.28,
-"click": 29.0,
+"click": 26.2,
 "blip": 0
 },
 {
@@ -1455,7 +1481,7 @@
 "kind": "s",
 "key": "9d5996a7",
 "text": "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells in hair roots die.",
-"ps": "bˌʌt sˈIəntɪsts æt wˈɛslAk jˌunəvˈɜɹsəTi ɪn ʧˈInə fˈWnd ðæt ɪn mˈIs , ðɪs kˈInd ʌv fˈæstɪŋ kæn mˌAk spˈɛʃᵊl sˈɛlz ɪn hˈɛɹ ɹˈuts dˈI .",
+"ps": "bˌʌt sˈIəntɪsts æt wˈɛstlˌAk jˌunəvˈɜɹsəTi ɪn ʧˈInə fˈWnd ðæt ɪn mˈIs , ðɪs kˈInd ʌv fˈæstɪŋ kæn mˌAk spˈɛʃᵊl sˈɛlz ɪn hˈɛɹ ɹˈuts dˈI .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1463,15 +1489,18 @@
 "asr": [
 "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells in hair roots die."
 ],
+"said": "b ʌ t s aɪ ə n t ɪ s t s æ t w ɛ s t l eɪ k j uː n ɪ v ɜː s ɪ ɾ i ɪ n tʃ aɪ n ɐ f aʊ n d ð æ ɾ ɪ n m aɪ s ð ɪ s k aɪ n d ʌ v f æ s t ɪ ŋ k æ n m eɪ k s p ɛ ʃ əl s ɛ l z ɪ n h ɛ ɹ uː t s d aɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 7.99,
+"dur": 8.19,
 "peak": -3.9,
 "level": -22.0,
-"head": -70.8,
-"tail": -86.8,
-"floor": -82.1,
-"pause": 0.49,
-"click": 20.6,
+"head": -70.3,
+"tail": -86.9,
+"floor": -83.2,
+"pause": 0.48,
+"click": 23.0,
 "blip": 0
 },
 {
@@ -1548,14 +1577,17 @@
 "key": "03d4ee2f",
 "text": "Scientists in Singapore asked magicians to do this trick for jays.",
 "ps": "sˈIəntɪsts ɪn sˈɪŋəpˌɔɹ ˈæskt məʤˈɪʃənz tə dˈu ðɪs tɹˈɪk fɔɹ ʤˈAz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.021,
 "asr": [
 "Scientists in Singapore ask magicians to do this trick for jays.",
 "Scientists in Singapore ask magicians to do this trick for jays."
 ],
+"said": "s aɪ ə n t ɪ s t s ɪ n s ɪ ŋ ə p oːɹ æ s t m ə dʒ ɪ ʃ ə n z t ə d uː ð ɪ s t ɹ ɪ k f ɜː dʒ eɪ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.22,
 "peak": -2.3,
@@ -1594,23 +1626,27 @@
 "kind": "s",
 "key": "50d99212",
 "text": "Why?",
-"ps": "wˌI ?",
+"ps": "wˈI ?",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Why?"
+"Next word. Why?",
+"Next word. Why?"
 ],
+"said": "w aiɜ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.67,
-"peak": -9.7,
+"dur": 0.65,
+"peak": -8.2,
 "level": -22.1,
-"head": -68.9,
-"tail": -81.0,
+"head": -58.8,
+"tail": -82.5,
 "floor": -103.4,
 "pause": 0.01,
-"click": 7.7,
+"click": 14.5,
 "blip": 0
 },
 {
@@ -3159,7 +3195,7 @@
 "kind": "s",
 "key": "149e2d56",
 "text": "She took a photo of the cup, finished the tea, and walked back to the counter.",
-"ps": "ʃˌi tˈʊk ɐ fˈOTO ʌv ðə kˈʌp , fˈɪnəʃt ðə tˈi , ænd wˈɔkt bˈæk tə ðə kˈWntəɹ .",
+"ps": "ʃˌi tˈʊk ɐ fˈOTˌO ʌv ðə kˈʌp , fˈɪnəʃt ðə tˈi , ænd wˈɔkt bˈæk tə ðə kˈWntəɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -3167,15 +3203,18 @@
 "asr": [
 "She took a photo of the cup, finished the tea, and walked back to the counter."
 ],
+"said": "ʃ iː t ʊ k ɐ f oʊ ɾ oʊ ʌ v ð ə k ʌ p f ɪ n ɪ ʃ t ð ə t iː æ n w ɑː k t b æ k t ə ð ə k aʊ n t ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.23,
-"peak": -7.7,
-"level": -21.8,
-"head": -70.5,
-"tail": -83.0,
-"floor": -88.3,
+"dur": 4.27,
+"peak": -8.0,
+"level": -21.9,
+"head": -71.3,
+"tail": -82.7,
+"floor": -87.3,
 "pause": 0.29,
-"click": 30.3,
+"click": 29.0,
 "blip": 0
 },
 {
@@ -4608,7 +4647,7 @@
 "kind": "s",
 "key": "895b494f",
 "text": "He wrote his name on the back of the photo.",
-"ps": "hˌi ɹˈOt hɪz nˈAm ˌɔn ðə bˈæk ʌv ðə fˈOTO .",
+"ps": "hˌi ɹˈOt hɪz nˈAm ˌɔn ðə bˈæk ʌv ðə fˈOTˌO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4616,15 +4655,18 @@
 "asr": [
 "He wrote his name on the back of the photo."
 ],
+"said": "h iː ɹ oʊ t h ɪ z n eɪ m ɔ n ð ə b æ k ʌ v ð ə f oʊ ɾ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.25,
-"peak": -6.4,
+"dur": 2.3,
+"peak": -6.6,
 "level": -21.7,
-"head": -64.7,
-"tail": -84.3,
-"floor": -95.6,
-"pause": 0.03,
-"click": 17.0,
+"head": -68.9,
+"tail": -84.2,
+"floor": -98.1,
+"pause": 0.07,
+"click": 21.8,
 "blip": 0
 },
 {
@@ -5438,14 +5480,17 @@
 "key": "649505de",
 "text": "Her kind words touched my heart that cold evening.",
 "ps": "hˌɜɹ kˈInd wˈɜɹdz tˈʌʧt mI hˈɑɹt ðæt kˈOld ˈivnɪŋ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.029,
 "asr": [
 "Her kind words touch my heart that cold evening.",
 "Her kind words touch my heart that cold evening."
 ],
+"said": "h ɜː k aɪ n d w ɜː d z t ʌ tʃ t m aɪ h ɑːɹ t ð æ t k oʊ l d iː v n ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.71,
 "peak": -6.1,
@@ -5737,7 +5782,7 @@
 "kind": "s",
 "key": "df8d0471",
 "text": "He wants to be an athlete.",
-"ps": "hˌi wˈɑnts tə bi ɐn ˈæθəlˌit .",
+"ps": "hˌi wˈɑnts tə bi ɐn ˈæθlˌit .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5745,15 +5790,18 @@
 "asr": [
 "He wants to be an athlete."
 ],
+"said": "h iː w a n t s t ə b iː ɐ n æ θ l iː t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.61,
-"peak": -4.0,
+"dur": 1.54,
+"peak": -5.3,
 "level": -21.9,
-"head": -59.0,
-"tail": -86.8,
-"floor": -101.0,
-"pause": 0.04,
-"click": 20.0,
+"head": -58.7,
+"tail": -85.5,
+"floor": -101.2,
+"pause": 0.03,
+"click": 25.2,
 "blip": 0
 },
 {
@@ -6011,6 +6059,8 @@
 }
 ],
 "alt": {
-"s:12211048": 1
+"s:12211048": 1,
+"s:50f124da": 4,
+"s:0f494ce3": 5
 }
 }

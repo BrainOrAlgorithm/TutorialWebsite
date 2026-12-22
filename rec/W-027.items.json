@@ -944,7 +944,7 @@
    "pos": "v.",
    "key": "go",
    "text": "go.",
-   "ps": "ɡˌO .",
+   "ps": "ɡˈO .",
    "file": "audio/w/go.opus"
   },
   {
@@ -1259,7 +1259,7 @@
    "pos": "phr.",
    "key": "go-down",
    "text": "go down.",
-   "ps": "ɡˌO dˌWn .",
+   "ps": "ɡˌO dˈWn .",
    "file": "audio/w/go-down.opus"
   },
   {
@@ -1268,7 +1268,7 @@
    "pos": "",
    "key": "go-down",
    "text": "go down.",
-   "ps": "ɡˌO dˌWn .",
+   "ps": "ɡˌO dˈWn .",
    "file": "audio/w/go-down.opus"
   },
   {
@@ -1295,7 +1295,7 @@
    "pos": "phr.",
    "key": "go-for",
    "text": "go for.",
-   "ps": "ɡˌO fɔɹ .",
+   "ps": "ɡˈO fɔɹ .",
    "file": "audio/w/go-for.opus"
   },
   {
@@ -1511,7 +1511,7 @@
    "pos": "phr.",
    "key": "go-on",
    "text": "go on.",
-   "ps": "ɡˌO ˌɔn .",
+   "ps": "ɡˌO ˈɔn .",
    "file": "audio/w/go-on.opus"
   },
   {
@@ -1520,7 +1520,7 @@
    "pos": "",
    "key": "go-on",
    "text": "go on.",
-   "ps": "ɡˌO ˌɔn .",
+   "ps": "ɡˌO ˈɔn .",
    "file": "audio/w/go-on.opus"
   },
   {
@@ -1889,7 +1889,7 @@
    "pos": "phr.",
    "key": "go-to",
    "text": "go to.",
-   "ps": "ɡˌO tu .",
+   "ps": "ɡˈO tu .",
    "file": "audio/w/go-to.opus"
   },
   {
@@ -2114,7 +2114,7 @@
    "pos": "phr.",
    "key": "go-up",
    "text": "go up.",
-   "ps": "ɡˌO ˌʌp .",
+   "ps": "ɡˌO ˈʌp .",
    "file": "audio/w/go-up.opus"
   },
   {
@@ -2123,7 +2123,7 @@
    "pos": "",
    "key": "go-up",
    "text": "go up.",
-   "ps": "ɡˌO ˌʌp .",
+   "ps": "ɡˌO ˈʌp .",
    "file": "audio/w/go-up.opus"
   },
   {
@@ -2132,7 +2132,7 @@
    "pos": "phr.",
    "key": "go-up-to",
    "text": "go up to.",
-   "ps": "ɡˌO ˌʌp tu .",
+   "ps": "ɡˌO ˈʌp tu .",
    "file": "audio/w/go-up-to.opus"
   },
   {

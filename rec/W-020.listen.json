@@ -2934,7 +2934,7 @@
 "key": "environmental",
 "text": "environmental.",
 "ps": "ənvˌIɹənmˈɛntᵊl .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2942,15 +2942,26 @@
 "Next word, environmental.",
 "Next word, environmental."
 ],
+"said": "ɛ n v aɪ ɹ ə m ɛ n t əl",
+"diff": [
+[
+"ənvˌIɹənmˈɛntᵊl",
+6,
+"n",
+"-",
+-5.6
+]
+],
+"weak": 5.6,
 "bad": [],
 "dur": 1.08,
-"peak": -6.6,
+"peak": -6.4,
 "level": -21.8,
 "head": -140.0,
-"tail": -84.2,
+"tail": -84.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 17.4,
+"click": 15.3,
 "blip": 0
 },
 {
@@ -3150,7 +3161,7 @@
 "key": "eraser",
 "text": "eraser.",
 "ps": "əɹˈAsəɹ .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3158,6 +3169,17 @@
 "Next word, eraser.",
 "Next word, eraser."
 ],
+"said": "ɐ ɹ eɪ s ɚ",
+"diff": [
+[
+"^",
+0,
+"+",
+"ɐ",
+-0.3
+]
+],
+"weak": 0.3,
 "bad": [],
 "dur": 0.82,
 "peak": -6.4,
@@ -3174,14 +3196,17 @@
 "key": "erhu",
 "text": "erhu.",
 "ps": "əɹhˈu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.25,
 "asr": [
 "Next word, or who.",
 "Next word, or who?"
 ],
+"said": "ɚ h uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.7,
 "peak": -6.3,
@@ -3326,15 +3351,18 @@
 "Next word, essay.",
 "Next word, essay."
 ],
+"said": "a s ø",
+"diff": [],
+"weak": 4.0,
 "bad": [],
 "dur": 0.64,
 "peak": -1.6,
-"level": -23.6,
+"level": -23.7,
 "head": -140.0,
-"tail": -109.2,
+"tail": -113.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.4,
+"click": 13.2,
 "blip": 0
 },
 {
@@ -3435,6 +3463,7 @@
 }
 ],
 "alt": {
-"w:essay": 3
+"w:environmental": 2,
+"w:essay": 5
 }
 }

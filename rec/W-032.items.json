@@ -217,7 +217,7 @@
    "pos": "adv.",
    "key": "how~644e442d",
    "text": "How.",
-   "ps": "hˌW .",
+   "ps": "hˈW .",
    "file": "audio/w/how~644e442d.opus"
   },
   {
@@ -307,7 +307,7 @@
    "pos": "phr.",
    "key": "how-are-you~73b95561",
    "text": "How are you?",
-   "ps": "hˌW ɑɹ ju ?",
+   "ps": "hˈW ɑɹ ju ?",
    "file": "audio/w/how-are-you~73b95561.opus"
   },
   {
@@ -316,7 +316,7 @@
    "pos": "",
    "key": "how-are-you~73b95561",
    "text": "How are you?",
-   "ps": "hˌW ɑɹ ju ?",
+   "ps": "hˈW ɑɹ ju ?",
    "file": "audio/w/how-are-you~73b95561.opus"
   },
   {
@@ -1458,7 +1458,7 @@
    "w": "I'd love to.",
    "pos": "phr.",
    "key": "i-d-love-to~0637d940",
-   "text": "I'd love to.",
+   "text": "I’d love to.",
    "ps": "ˌId lˈʌv tu .",
    "file": "audio/w/i-d-love-to~0637d940.opus"
   },
@@ -1467,7 +1467,7 @@
    "w": "I'd love to.",
    "pos": "",
    "key": "i-d-love-to~0637d940",
-   "text": "I'd love to.",
+   "text": "I’d love to.",
    "ps": "ˌId lˈʌv tu .",
    "file": "audio/w/i-d-love-to~0637d940.opus"
   },
@@ -1522,7 +1522,7 @@
    "pos": "phr.",
    "key": "i-got-it~778524a7",
    "text": "I got it.",
-   "ps": "ˌI ɡɑt ɪt .",
+   "ps": "ˌI ɡˈɑt ɪt .",
    "file": "audio/w/i-got-it~778524a7.opus"
   },
   {
@@ -1873,7 +1873,7 @@
    "pos": "conj.",
    "key": "if",
    "text": "if.",
-   "ps": "ɪf .",
+   "ps": "ˈɪf .",
    "file": "audio/w/if.opus"
   },
   {
@@ -1882,7 +1882,7 @@
    "pos": "phr.",
    "key": "if-i-were~d32eb74c",
    "text": "if I were.",
-   "ps": "ɪf ˌI wɜɹ .",
+   "ps": "ɪf ˌI wˈɜɹ .",
    "file": "audio/w/if-i-were~d32eb74c.opus"
   },
   {
@@ -1918,7 +1918,7 @@
    "pos": "phr.",
    "key": "if-not",
    "text": "if not.",
-   "ps": "ɪf nˌɑt .",
+   "ps": "ɪf nˈɑt .",
    "file": "audio/w/if-not.opus"
   },
   {
@@ -1954,7 +1954,7 @@
    "pos": "phr.",
    "key": "if-so",
    "text": "if so.",
-   "ps": "ɪf sˌO .",
+   "ps": "ɪf sˈO .",
    "file": "audio/w/if-so.opus"
   },
   {

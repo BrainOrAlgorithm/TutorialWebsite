@@ -80,7 +80,7 @@
    "pos": "",
    "key": "to-go",
    "text": "to go.",
-   "ps": "tə ɡˌO .",
+   "ps": "tə ɡˈO .",
    "file": "audio/w/to-go.opus"
   },
   {
@@ -134,7 +134,7 @@
    "pos": "",
    "key": "to-make",
    "text": "to make.",
-   "ps": "tə mˌAk .",
+   "ps": "tə mˈAk .",
    "file": "audio/w/to-make.opus"
   },
   {
@@ -143,7 +143,7 @@
    "pos": "phr.",
    "key": "to-me",
    "text": "to me.",
-   "ps": "tə mˌi .",
+   "ps": "tə mˈi .",
    "file": "audio/w/to-me.opus"
   },
   {
@@ -187,7 +187,7 @@
    "w": "to one's surprise",
    "pos": "phr.",
    "key": "to-one-s-surprise~d304b281",
-   "text": "to one's surprise.",
+   "text": "to one’s surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
    "file": "audio/w/to-one-s-surprise~d304b281.opus"
   },
@@ -196,7 +196,7 @@
    "w": "to one's surprise",
    "pos": "",
    "key": "to-one-s-surprise~d304b281",
-   "text": "to one's surprise.",
+   "text": "to one’s surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
    "file": "audio/w/to-one-s-surprise~d304b281.opus"
   },
@@ -395,7 +395,7 @@
    "pos": "n.",
    "key": "toddler",
    "text": "toddler.",
-   "ps": "tˈɑdᵊləɹ .",
+   "ps": "tˈɑdləɹ .",
    "file": "audio/w/toddler.opus"
   },
   {
@@ -2132,7 +2132,7 @@
    "pos": "phr.",
    "key": "treat-as~db4b86f9",
    "text": "treat something as something.",
-   "ps": "tɹˈit sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "tɹˈit sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/treat-as~db4b86f9.opus"
   },
   {
@@ -2141,7 +2141,7 @@
    "pos": "",
    "key": "treat-as~db4b86f9",
    "text": "treat something as something.",
-   "ps": "tɹˈit sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "tɹˈit sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/treat-as~db4b86f9.opus"
   },
   {

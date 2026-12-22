@@ -236,14 +236,17 @@
 "key": "35c40cf5",
 "text": "Please call five seven five, two eight one nine if you come.",
 "ps": "plˈiz kˈɔl fˈIv sˈɛvən fˈIv , tˈu ˈAt wˈʌn nˈIn ɪf ju kˈʌm .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.514,
 "asr": [
 "Please call 575-2819 if you come.",
 "Please call 575-2819 if you come."
 ],
+"said": "p l iː z k ɑː l f aɪ v s ɛ v ə n f aɪ v t uː eɪ t w a n n aɪ n ɪ f j uː k a m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.51,
 "peak": -7.0,
@@ -1418,15 +1421,18 @@
 "asr": [
 "Does this sound fun?"
 ],
+"said": "d ʌ z ð ɪ s s aʊ n d f aɪ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.31,
-"peak": -6.7,
+"peak": -6.3,
 "level": -21.8,
-"head": -63.8,
-"tail": -84.0,
-"floor": -101.4,
+"head": -63.6,
+"tail": -84.4,
+"floor": -101.2,
 "pause": 0.02,
-"click": 9.1,
+"click": 8.8,
 "blip": 0
 },
 {
@@ -2561,7 +2567,7 @@
 "kind": "s",
 "key": "2bbac108",
 "text": "Flora: I have two, Anna and Mia. We all like drawing.",
-"ps": "flˈɔɹə : ˌI hæv tˈu , ˈænə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈYŋ .",
+"ps": "flˈɔɹə : ˌI hæv tˈu , ˈænə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈɔɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2569,15 +2575,18 @@
 "asr": [
 "Flora, I have two Anna and Mia. We all like drawing."
 ],
+"said": "f l oːɹ ɹ ɐ aɪ h æ v t uː æ n ə n m i ɐ w iː ɔː l aɪ k d ɹ aɪ ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.18,
-"peak": -4.4,
-"level": -22.1,
-"head": -70.2,
-"tail": -86.3,
-"floor": -93.7,
+"peak": -1.8,
+"level": -22.0,
+"head": -74.0,
+"tail": -88.9,
+"floor": -92.4,
 "pause": 0.34,
-"click": 17.7,
+"click": 17.4,
 "blip": 0
 },
 {
@@ -3000,14 +3009,17 @@
 "key": "687e6602",
 "text": "They also learn about Chinese culture through fun activities like learning kung fu and making mooncakes.",
 "ps": "ðˌA ˈɔlsO lˈɜɹn əbˈWt ʧˌInˈiz kˈʌlʧəɹ θɹu fˈʌn æktˈɪvəTiz lˈIk lˈɜɹnɪŋ kˈʊŋ fˈu ænd mˈAkɪŋ mˈuŋkAks .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.029,
 "asr": [
 "They also learn about Chinese culture through fun activities like learning kung fu and making moon kicks.",
 "They also learn about Chinese culture through fun activities like learning kung fu and making moon kicks."
 ],
+"said": "ð eɪ ɔː l s oʊ l ɜː n ɐ b aʊ t tʃ aɪ n iː z k ʌ l tʃ ɚ θ ɹ uː f ʌ n æ k t ɪ v ᵻ ɾ i z l aɪ k l ɜː n ɪ ŋ k ʊ ŋ f uː æ n d m eɪ k ɪ ŋ m ʊ ŋ k ɪ k s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 6.4,
 "peak": -3.4,
@@ -4796,7 +4808,7 @@
 "kind": "s",
 "key": "3d16811a",
 "text": "My hobbies are drawing and playing the violin.",
-"ps": "mˌI hˈɑbiz ɑɹ dɹˈYŋ ænd plˈAɪŋ ðə vˌIəlˈɪn .",
+"ps": "mˌI hˈɑbiz ɑɹ dɹˈɔɪŋ ænd plˈAɪŋ ðə vˌIəlˈɪn .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4804,15 +4816,18 @@
 "asr": [
 "My hobbies are drawing and playing the violin."
 ],
+"said": "m aɪ h ɑː b i z ɑːɹ d ɹ ɑː ɪ ŋ æ n d p l eɪ ɪ ŋ ð ə v aɪ ə l ɪ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.55,
-"peak": -5.6,
+"dur": 2.54,
+"peak": -6.9,
 "level": -21.9,
-"head": -59.6,
-"tail": -85.2,
-"floor": -95.1,
-"pause": 0.1,
-"click": 17.0,
+"head": -57.9,
+"tail": -83.8,
+"floor": -94.2,
+"pause": 0.11,
+"click": 21.0,
 "blip": 0
 },
 {
@@ -5003,7 +5018,7 @@
 "kind": "s",
 "key": "855b93c8",
 "text": "We took many photos on the last day of camp.",
-"ps": "wˌi tˈʊk mˈɛni fˈOTOz ˌɔn ðə lˈæst dˈA ʌv kˈæmp .",
+"ps": "wˌi tˈʊk mˈɛni fˈOTˌOz ˌɔn ðə lˈæst dˈA ʌv kˈæmp .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5011,15 +5026,18 @@
 "asr": [
 "We took many photos on the last day of camp."
 ],
+"said": "w iː t ʊ k m ɛ n i f oʊ ɾ oʊ z ɔ n ð ə l æ s d eɪ ʌ v k æ m p",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.45,
-"peak": -7.0,
-"level": -21.9,
-"head": -61.9,
-"tail": -83.7,
-"floor": -98.0,
-"pause": 0.04,
-"click": 20.4,
+"dur": 2.49,
+"peak": -6.0,
+"level": -21.8,
+"head": -63.4,
+"tail": -84.7,
+"floor": -97.1,
+"pause": 0.05,
+"click": 16.1,
 "blip": 0
 },
 {
@@ -5095,7 +5113,7 @@
 "kind": "s",
 "key": "c8ebc873",
 "text": "There is a photo of us on my desk.",
-"ps": "ðˌɛɹ ɪz ɐ fˈOTO ʌv ˌʌs ˌɔn mI dˈɛsk .",
+"ps": "ðˌɛɹ ɪz ɐ fˈOTˌO ʌv ˌʌs ˌɔn mI dˈɛsk .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5103,15 +5121,18 @@
 "asr": [
 "There is a photo of us on my desk."
 ],
+"said": "ð ɛ ɹ ɪ z ɐ f oʊ ɾ oʊ ʌ v ʌ s ɔ n m aɪ d ɛ s k",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.93,
-"peak": -8.3,
-"level": -21.9,
-"head": -61.9,
-"tail": -82.4,
-"floor": -100.4,
-"pause": 0.05,
-"click": 12.3,
+"dur": 1.96,
+"peak": -8.7,
+"level": -21.8,
+"head": -60.6,
+"tail": -82.0,
+"floor": -99.6,
+"pause": 0.04,
+"click": 15.5,
 "blip": 0
 },
 {
@@ -5233,7 +5254,7 @@
 "kind": "s",
 "key": "6433d46e",
 "text": "My new classmate is good at drawing.",
-"ps": "mˌI nˈu klˈæsmˌAt ɪz ɡˈʊd æt dɹˈYŋ .",
+"ps": "mˌI nˈu klˈæsmˌAt ɪz ɡˈʊd æt dɹˈɔɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5241,15 +5262,18 @@
 "asr": [
 "My new classmate is good at drawing."
 ],
+"said": "m aɪ n uː k l æ s m eɪ t ɪ z ɡ ʊ d æ t d ɹ aʊ ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.99,
-"peak": -6.1,
+"dur": 2.03,
+"peak": -6.5,
 "level": -21.9,
-"head": -60.1,
-"tail": -84.6,
-"floor": -100.7,
+"head": -61.4,
+"tail": -84.2,
+"floor": -100.0,
 "pause": 0.05,
-"click": 15.2,
+"click": 14.8,
 "blip": 0
 },
 {
@@ -5875,5 +5899,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:fd385327": 1
+}
 }

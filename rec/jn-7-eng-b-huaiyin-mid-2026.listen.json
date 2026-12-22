@@ -305,14 +305,17 @@
 "key": "7ef41eec",
 "text": "Email Li Lin at eatrainbow at happymail dot com for more information.",
 "ps": "ˈimˌAl lˈi lˈin æt ˈitɹAnbˌO æt hˈæpɪmˌAl dˈɑt kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.102,
 "asr": [
 "Email Lee Lean at eTrainbow at Happamail.com for more information.",
 "Email LeeLean at etrainbow at happimail.com for more information."
 ],
+"said": "iː m eɪ l l iː l iː n æ t iː t ɹ eɪ n b oʊ æ t h æ p ə m eɪ l d ɑː t k ɑː m f ɜː m ɔːɹ ɹ ɪ n f ɚ m eɪ ʃ ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.44,
 "peak": -5.2,
@@ -2125,7 +2128,7 @@
 "kind": "s",
 "key": "ffa1e3cf",
 "text": "I love painting because I can show my feelings by drawing pictures.",
-"ps": "ˌI lˈʌv pˈAntɪŋ bəkˈʌz ˌI kæn ʃˈO mI fˈilɪŋz bI dɹˈYŋ pˈɪkʧəɹz .",
+"ps": "ˌI lˈʌv pˈAntɪŋ bəkˈʌz ˌI kæn ʃˈO mI fˈilɪŋz bI dɹˈɔɪŋ pˈɪkʧəɹz .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2133,15 +2136,18 @@
 "asr": [
 "I love painting because I can show my feelings by drawing pictures."
 ],
+"said": "aɪ l ʌ v p eɪ n t ɪ ŋ b ɪ k ʌ z aɪ k ə n ʃ oʊ m aɪ f iː l ɪ ŋ z b aɪ d ɹ ɑː ɪ ŋ p ɪ k tʃ ɚ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.02,
-"peak": -5.6,
-"level": -21.8,
-"head": -66.3,
-"tail": -85.1,
-"floor": -90.4,
+"dur": 4.11,
+"peak": -5.8,
+"level": -21.9,
+"head": -67.6,
+"tail": -85.0,
+"floor": -92.1,
 "pause": 0.31,
-"click": 20.7,
+"click": 25.7,
 "blip": 0
 },
 {
@@ -3232,14 +3238,17 @@
 "key": "6508b070",
 "text": "She can easily find a good painter in this city.",
 "ps": "ʃˌi kæn ˈizᵊli fˈInd ɐ ɡˈʊd pˈAntəɹ ɪn ðɪs sˈɪTi .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.062,
 "asr": [
 "She can easily find a good painter in the city.",
 "she can easily find a good painter in the city."
 ],
+"said": "ʃ iː k æ n iː z ᵻ l i f aɪ n d ɐ ɡ ʊ d p eɪ n t ɚ ɹ ɪ n ð ə s ɪ ɾ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.58,
 "peak": -4.5,
@@ -3493,15 +3502,18 @@
 "asr": [
 "Children have a lot of energy after a good night's sleep."
 ],
+"said": "tʃ ɪ l d ɹ ə n h æ v ɐ l ɑː ɾ ʌ v ɛ n ɚ dʒ i æ f t ɚ ɹ ɐ ɡ ʊ d n aɪ t s l iː p",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.22,
-"peak": -4.1,
-"level": -22.0,
-"head": -66.3,
-"tail": -86.7,
-"floor": -94.5,
+"peak": -3.3,
+"level": -22.1,
+"head": -70.4,
+"tail": -87.4,
+"floor": -95.1,
 "pause": 0.25,
-"click": 17.2,
+"click": 21.5,
 "blip": 0
 },
 {
@@ -3900,23 +3912,26 @@
 "key": "b0cd3be9",
 "text": "forests.",
 "ps": "fˈɔɹəsts .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 1.0,
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"VORESTS",
-"VORISTS"
+"Next word, forests.",
+"Next Word Forests"
 ],
+"said": "f ɔːɹ ɹ ɪ s t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.91,
-"peak": -7.7,
+"dur": 0.92,
+"peak": -7.4,
 "level": -21.9,
-"head": -67.2,
-"tail": -83.1,
+"head": -55.8,
+"tail": -83.4,
 "floor": -102.4,
-"pause": 0.03,
-"click": 8.5,
+"pause": 0.05,
+"click": 8.1,
 "blip": 0
 },
 {
@@ -4496,6 +4511,7 @@
 }
 ],
 "alt": {
-"s:7ef41eec": 3
+"s:7ef41eec": 3,
+"s:60d2ac76": 2
 }
 }

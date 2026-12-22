@@ -4,24 +4,27 @@
 {
 "kind": "s",
 "key": "4364b61d",
-"text": "Passage A · Classical English Novels.",
-"ps": "pˈæsɪʤ ɐ  klˈæsəkᵊl ˈɪŋɡlɪʃ nˈɑvᵊlz .",
+"text": "Passage A. Classical English Novels.",
+"ps": "pˈæsɪʤ ˈA klˈæsəkᵊl ˈɪŋɡlɪʃ nˈɑvᵊlz .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Passage a classical English novels."
+"Passage A Classical English Novels."
 ],
+"said": "p æ s ɪ dʒ eɪ k l æ s ɪ k əl l ɪ ŋ ɡ l ɪ ʃ n ɑː v əl z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.25,
-"peak": -5.3,
-"level": -22.0,
-"head": -69.7,
-"tail": -85.5,
-"floor": -99.0,
-"pause": 0.04,
-"click": 14.4,
+"dur": 2.42,
+"peak": -5.1,
+"level": -21.9,
+"head": -67.0,
+"tail": -85.6,
+"floor": -98.9,
+"pause": 0.12,
+"click": 12.8,
 "blip": 0
 },
 {
@@ -168,23 +171,26 @@
 "key": "b23b2eb1",
 "text": "PETER PAN Writer: J.M Barrie.",
 "ps": "pˈiTəɹ pˈæn ɹˈITəɹ : ʤˌAˈɛm bˈæɹi .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.048,
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
 "asr": [
-"Peter Pan Reiter, J.M. Barrie.",
-"Peter Pan Rider, J.M. Barrie."
+"Peter Pan Rider, J.M. Barry.",
+"Peter Pan Writer, J.M. Barrie"
 ],
+"said": "p iː ɾ ɚ p æ n ɹ aɪ ɾ ɚ dʒ eɪ ɛ m b æ ɹ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.26,
-"peak": -7.8,
-"level": -22.1,
-"head": -63.7,
-"tail": -83.0,
-"floor": -100.1,
+"peak": -8.3,
+"level": -22.0,
+"head": -65.3,
+"tail": -82.4,
+"floor": -99.9,
 "pause": 0.23,
-"click": 17.1,
+"click": 19.7,
 "blip": 0
 },
 {
@@ -1305,18 +1311,29 @@
 "by": "",
 "near": 0.053,
 "asr": [
-"On the movie review website Rotten Tomatoes, najah has a rating of 88 percent.",
+"On the movie review website Rotten Tomatoes, nudgeaw has a rating of 88 percent.",
 "On the movie review website, Rotten Tomatoes, Najah has a rating of 88%."
 ],
+"said": "ɔ n ð ə m uː v i ɹ ᵻ v j uː w ɛ b s aɪ t ɹ ɑː t t ə m eɪ ɾ oʊ z n ʌ dʒ ɑː h æ z ɐ ɹ eɪ ɾ ɪ ŋ ʌ v eɪ ɾ i eɪ t p ɚ s ɛ n t",
+"diff": [
+[
+"ɹˌɑtntəmˈATOz",
+3,
+"n",
+"t",
+-5.9
+]
+],
+"weak": 5.9,
 "bad": [],
 "dur": 5.1,
-"peak": -7.0,
+"peak": -6.9,
 "level": -21.9,
-"head": -69.5,
-"tail": -83.7,
-"floor": -87.6,
+"head": -69.3,
+"tail": -83.8,
+"floor": -86.9,
 "pause": 0.39,
-"click": 16.4,
+"click": 15.5,
 "blip": 0
 },
 {
@@ -1809,22 +1826,33 @@
 "key": "b7a1d5d6",
 "text": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
 "ps": "bəfˈɔɹ ðˈɪs , mˈOst smˈɑɹt kˈɑɹz ˌɔn ðə mˈɑɹkət hæd lˈɛvᵊl tˈu ( ˈɛl tˈu ) dɹˈIvɪŋ əsˈɪstᵊns sˈɪstəmz .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Before this, most smart cars on the market had level 2, L2, driving assistance systems."
 ],
+"said": "b ᵻ f oːɹ ð ɪ s m oʊ s t s m ɑːɹ t k ɑːɹ z ɔ n ð ə m ɑːɹ k ɪ t h æ d l ɛ v əl d t uː ɛ l t uː d ɹ aɪ v ɪ ŋ ɐ s ɪ s t ə n t s ɪ s t ə m z",
+"diff": [
+[
+"əsˈɪstᵊns",
+7,
+"s",
+"n",
+-6.1
+]
+],
+"weak": 6.1,
 "bad": [],
 "dur": 5.81,
-"peak": -4.7,
+"peak": -4.8,
 "level": -22.0,
-"head": -68.4,
-"tail": -86.0,
-"floor": -85.1,
+"head": -68.9,
+"tail": -85.9,
+"floor": -85.2,
 "pause": 0.28,
-"click": 24.4,
+"click": 21.9,
 "blip": 0
 },
 {
@@ -3143,22 +3171,33 @@
 "key": "1b50f6b9",
 "text": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
 "ps": "ˌʌnlˈʌkəli , ɐ stɹˈɔŋ stˈɔɹm dəstɹˈYd hɪz ʃˈɪp , ænd ˈɔl ði ˈʌðəɹ sˈAləɹz dˈId .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Unluckily, a strong storm destroyed his ship, and all the other sailors died."
 ],
+"said": "ʌ n l ʌ k ə l i ɐ s t ɹ ɑː ŋ s t ɔːɹ m d ɪ s t ɹ oːɹ d ɐ ʃ ɪ p æ n d ɔː l ð i ʌ ð ɚ s eɪ l ɚ z d aɪ d",
+"diff": [
+[
+"hɪz",
+0,
+"h",
+"d",
+-7.2
+]
+],
+"weak": 7.2,
 "bad": [],
 "dur": 4.57,
-"peak": -5.2,
+"peak": -4.8,
 "level": -22.0,
-"head": -72.0,
-"tail": -85.5,
-"floor": -84.2,
+"head": -70.7,
+"tail": -85.9,
+"floor": -83.7,
 "pause": 0.34,
-"click": 21.3,
+"click": 20.3,
 "blip": 0
 },
 {
@@ -5350,7 +5389,7 @@
 "kind": "s",
 "key": "b9c75f8f",
 "text": "Keep this old photo in a safe place.",
-"ps": "kˈip ðɪs ˈOld fˈOTO ɪn ɐ sˈAf plˈAs .",
+"ps": "kˈip ðɪs ˈOld fˈOTˌO ɪn ɐ sˈAf plˈAs .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5358,15 +5397,18 @@
 "asr": [
 "Keep this old photo in a safe place."
 ],
+"said": "k iː p ð ɪ s oʊ l d f oʊ ɾ oʊ ɪ n ɐ s eɪ f p l eɪ s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.13,
-"peak": -7.2,
+"dur": 2.18,
+"peak": -7.1,
 "level": -21.9,
-"head": -63.7,
-"tail": -83.5,
-"floor": -99.9,
+"head": -63.6,
+"tail": -83.6,
+"floor": -100.2,
 "pause": 0.07,
-"click": 25.4,
+"click": 21.4,
 "blip": 0
 },
 {
@@ -5969,6 +6011,10 @@
 }
 ],
 "alt": {
-"s:965343e8": 3
+"s:965343e8": 3,
+"s:b23b2eb1": 4,
+"s:eb2a53b6": 1,
+"s:b7a1d5d6": 4,
+"s:1b50f6b9": 1
 }
 }

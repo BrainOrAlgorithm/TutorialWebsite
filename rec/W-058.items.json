@@ -107,7 +107,7 @@
    "pos": "n.",
    "key": "sir",
    "text": "sir.",
-   "ps": "sˌɜɹ .",
+   "ps": "sˈɜɹ .",
    "file": "audio/w/sir.opus"
   },
   {
@@ -1367,7 +1367,7 @@
    "pos": "conj.",
    "key": "so",
    "text": "so.",
-   "ps": "sˌO .",
+   "ps": "sˈO .",
    "file": "audio/w/so.opus"
   },
   {
@@ -1421,7 +1421,7 @@
    "pos": "phr.",
    "key": "so-could-they",
    "text": "so could they.",
-   "ps": "sˌO kʊd ðA .",
+   "ps": "sˈO kʊd ðA .",
    "file": "audio/w/so-could-they.opus"
   },
   {
@@ -2150,7 +2150,7 @@
    "pos": "pron.",
    "key": "some",
    "text": "some.",
-   "ps": "sˌʌm .",
+   "ps": "sˈʌm .",
    "file": "audio/w/some.opus"
   },
   {
@@ -2159,7 +2159,7 @@
    "pos": "adj.",
    "key": "some",
    "text": "some.",
-   "ps": "sˌʌm .",
+   "ps": "sˈʌm .",
    "file": "audio/w/some.opus"
   }
  ]

@@ -2121,7 +2121,7 @@
 "kind": "s",
 "key": "4a70d914",
 "text": "They will certainly be thankful if you just allow them to \"talk it out\", though.",
-"ps": "ðˌA wɪl sˈɜɹtnli bi θˈæŋkfᵊl ɪf ju ʤˈʌst əlˈW ðˌɛm tə “ tˈɔk ɪt ˈWt ” , ðˌO .",
+"ps": "ðˌA wɪl sˈɜɹtᵊnli bi θˈæŋkfᵊl ɪf ju ʤˈʌst əlˈW ðˌɛm tə “ tˈɔk ɪt ˈWt ” , ðˌO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2129,15 +2129,18 @@
 "asr": [
 "They will certainly be thankful if you just allow them to talk it out, though."
 ],
+"said": "ð eɪ w əl l s t ə n l i b i θ æ ŋ k f əl ɪ f j uː dʒ ʌ s t ɐ l aʊ ð ɛ m t ə t ɑː k ɪ ɾ aʊ t ð oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.23,
-"peak": -7.0,
-"level": -22.0,
-"head": -61.6,
-"tail": -83.8,
-"floor": -88.3,
-"pause": 0.23,
-"click": 19.6,
+"dur": 4.24,
+"peak": -6.9,
+"level": -21.9,
+"head": -58.7,
+"tail": -83.9,
+"floor": -87.7,
+"pause": 0.22,
+"click": 18.7,
 "blip": 0
 },
 {
@@ -3752,15 +3755,18 @@
 "asr": [
 "You can choose any flower you like from this shop."
 ],
+"said": "j uː k æ n tʃ uː z ɛ n i f l aʊ ɚ j uː l aɪ k f ɹ ʌ m ð ə ʃ ɑː p",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.44,
-"peak": -6.7,
-"level": -21.8,
-"head": -60.4,
-"tail": -84.0,
-"floor": -97.2,
+"peak": -7.1,
+"level": -21.9,
+"head": -60.7,
+"tail": -83.7,
+"floor": -98.0,
 "pause": 0.07,
-"click": 26.5,
+"click": 20.5,
 "blip": 0
 },
 {
@@ -4757,14 +4763,17 @@
 "key": "3f715d90",
 "text": "All the houses on this street have red doors.",
 "ps": "ˈɔl ðə hˈWsᵻz ˌɔn ðɪs stɹˈit hæv ɹˈɛd dˈɔɹz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.069,
 "asr": [
 "All the houses on the street have red doors.",
 "All the houses on the street have red doors."
 ],
+"said": "ɔː l ð ə h aʊ s ᵻ z ɔ n ð ə s t ɹ iː t h æ v ɹ ɛ d d ɔːɹ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.52,
 "peak": -6.6,
@@ -5123,5 +5132,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:deb1eee4": 3
+}
 }

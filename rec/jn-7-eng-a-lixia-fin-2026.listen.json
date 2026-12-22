@@ -100,20 +100,24 @@
 "ps": "bɹˈɛkfəst .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Breakfast"
+"Next word. Breakfast.",
+"Next word, breakfast."
 ],
+"said": "b ɹ ɛ k f ə s t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.94,
-"peak": -7.8,
-"level": -21.7,
-"head": -72.8,
-"tail": -82.9,
+"dur": 0.87,
+"peak": -4.6,
+"level": -22.0,
+"head": -58.4,
+"tail": -86.2,
 "floor": -102.5,
-"pause": 0.02,
-"click": 20.5,
+"pause": 0.03,
+"click": 17.5,
 "blip": 0
 },
 {
@@ -282,23 +286,26 @@
 "key": "35cb7c97",
 "text": "Pets.",
 "ps": "pˈɛts .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.5,
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"P.A.T.T.T.T.T",
-"Patsy"
+"Next word. Pets.",
+"Next word, pets."
 ],
+"said": "p ɛ t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.77,
-"peak": -8.6,
-"level": -22.1,
-"head": -63.7,
-"tail": -82.1,
+"dur": 0.68,
+"peak": -4.1,
+"level": -21.7,
+"head": -63.9,
+"tail": -86.7,
 "floor": -103.4,
-"pause": 0.01,
-"click": 9.4,
+"pause": 0.06,
+"click": 16.9,
 "blip": 0
 },
 {
@@ -331,20 +338,24 @@
 "ps": "vˈɪzəTəɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Visitors."
+"Next word, visitors.",
+"Next Word Visitors"
 ],
+"said": "v ɪ z ɪ ɾ ɚ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.94,
-"peak": -8.5,
+"dur": 0.89,
+"peak": -6.2,
 "level": -22.0,
-"head": -67.7,
-"tail": -82.2,
-"floor": -102.4,
+"head": -63.0,
+"tail": -84.5,
+"floor": -102.5,
 "pause": 0.01,
-"click": 7.7,
+"click": 13.3,
 "blip": 0
 },
 {
@@ -377,20 +388,24 @@
 "ps": "ˈʌðəɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Others."
+"Next word, others.",
+"Next word Others"
 ],
+"said": "ʌ ð ɚ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.81,
-"peak": -8.7,
-"level": -22.1,
-"head": -63.3,
-"tail": -82.0,
-"floor": -102.4,
+"dur": 0.71,
+"peak": -4.8,
+"level": -22.3,
+"head": -69.2,
+"tail": -86.0,
+"floor": -103.4,
 "pause": 0.01,
-"click": 7.6,
+"click": 10.2,
 "blip": 0
 },
 {
@@ -1297,7 +1312,7 @@
 "kind": "s",
 "key": "054f1f1c",
 "text": "Jamie Gates works at a housing community in Birmingham.",
-"ps": "ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋˌæm .",
+"ps": "ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋəm .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1305,15 +1320,18 @@
 "asr": [
 "Jamie Gates works at a housing community in Birmingham."
 ],
+"said": "dʒ eɪ m i ɡ eɪ t s w ɜː k s æ ɾ ɐ h aʊ z ɪ ŋ k ə m j uː n ɪ ɾ i ɪ n b ɜː m ɪ ŋ ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.24,
-"peak": -6.3,
+"dur": 3.07,
+"peak": -5.7,
 "level": -22.0,
-"head": -68.6,
-"tail": -84.5,
-"floor": -90.0,
-"pause": 0.15,
-"click": 15.9,
+"head": -67.3,
+"tail": -85.0,
+"floor": -91.7,
+"pause": 0.04,
+"click": 17.6,
 "blip": 0
 },
 {
@@ -2954,22 +2972,33 @@
 "key": "f927d0b1",
 "text": "Judy: See you then!",
 "ps": "ʤˈudi : sˈi ju ðˈɛn !",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Judy, see you then."
 ],
+"said": "dʒ uː r i s i j uː ð a n",
+"diff": [
+[
+"ðˈɛn",
+1,
+"ɛ",
+"a",
+-5.6
+]
+],
+"weak": 5.6,
 "bad": [],
 "dur": 1.48,
 "peak": -7.2,
 "level": -22.2,
-"head": -67.6,
-"tail": -83.6,
-"floor": -100.9,
+"head": -67.3,
+"tail": -83.5,
+"floor": -101.0,
 "pause": 0.07,
-"click": 11.6,
+"click": 13.4,
 "blip": 0
 },
 {
@@ -4268,22 +4297,33 @@
 "key": "407ef4b0",
 "text": "Hi, I'm Li Hua.",
 "ps": "hˈI , ˌIm lˈi hwˈɑ .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Hi, I'm Li Hua."
 ],
+"said": "h aɪ s aɪ m l iː x w ɑː",
+"diff": [
+[
+"hˈI",
+1,
+"+",
+"s",
+-0.3
+]
+],
+"weak": 0.3,
 "bad": [],
 "dur": 1.2,
-"peak": -10.4,
+"peak": -10.6,
 "level": -22.1,
-"head": -61.9,
-"tail": -80.3,
+"head": -62.0,
+"tail": -80.1,
 "floor": -101.6,
 "pause": 0.01,
-"click": 11.6,
+"click": 12.5,
 "blip": 0
 },
 {
@@ -6243,6 +6283,8 @@
 }
 ],
 "alt": {
-"s:9d8b1465": 2
+"s:9d8b1465": 2,
+"s:f927d0b1": 1,
+"s:407ef4b0": 3
 }
 }

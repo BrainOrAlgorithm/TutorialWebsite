@@ -1038,23 +1038,26 @@
 "key": "do-a-good-deed",
 "text": "do a good deed.",
 "ps": "dˈu ɐ ɡˈʊd dˈid .",
-"ok": false,
-"heard": false,
-"by": "medium",
+"ok": true,
+"heard": true,
+"by": "both",
 "near": 0.0,
 "asr": [
-"Next word, to a good deed.",
+"Next word, do a good deed.",
 "Next word. Do a good deed."
 ],
+"said": "d uː ʌ ɡ ʊ d d iː d",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.99,
-"peak": -8.6,
-"level": -22.0,
+"peak": -8.8,
+"level": -21.9,
 "head": -140.0,
-"tail": -82.1,
+"tail": -81.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 21.9,
+"click": 21.4,
 "blip": 0
 },
 {
@@ -1374,14 +1377,17 @@
 "key": "do-better-than",
 "text": "do better than.",
 "ps": "dˈu bˈɛTəɹ ðən .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word. Do better then.",
 "Next word, do better than."
 ],
+"said": "d uː b ɛ ɾ ɚ ð ɛ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.95,
 "peak": -9.7,
@@ -1662,7 +1668,7 @@
 "key": "do-kung-fu",
 "text": "do kung fu.",
 "ps": "dˈu kˈʊŋ fˈu .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -1670,6 +1676,17 @@
 "Next word, do kung fu.",
 "Next word, do kung fu."
 ],
+"said": "d uː k ɔ ŋ f ø l",
+"diff": [
+[
+"fˈu",
+1,
+"u",
+"ø",
+-4.6
+]
+],
+"weak": 4.6,
 "bad": [],
 "dur": 0.95,
 "peak": -9.2,
@@ -2774,6 +2791,9 @@
 "Next word. Don't mind.",
 "Next word, don't mind."
 ],
+"said": "d oʊ ŋ t m aɪ n d",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.87,
 "peak": -7.3,
@@ -3294,14 +3314,17 @@
 "key": "dough-figurine",
 "text": "dough figurine.",
 "ps": "dˈO fˌɪɡjəɹˈin .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, do figurine.",
 "Next word, dough figurine."
 ],
+"said": "d oʊ f ɪ ɡ j ɚ ɹ iː n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.1,
 "peak": -7.2,
@@ -3341,24 +3364,27 @@
 "kind": "w",
 "key": "down",
 "text": "down.",
-"ps": "dˌWn .",
+"ps": "dˈWn .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word. Down.",
+"Next word, down.",
 "Next word, down."
 ],
+"said": "d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.65,
-"peak": -5.8,
+"dur": 0.66,
+"peak": -5.3,
 "level": -21.7,
 "head": -140.0,
-"tail": -84.9,
+"tail": -85.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 9.0,
+"click": 17.8,
 "blip": 0
 },
 {
@@ -3846,14 +3872,17 @@
 "key": "drank",
 "text": "drank.",
 "ps": "dɹˈæŋk .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.2,
 "asr": [
 "Next word, drink.",
 "Next word, drink."
 ],
+"said": "d ɹ æ ŋ k",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.67,
 "peak": -6.3,
@@ -3891,6 +3920,7 @@
 }
 ],
 "alt": {
-"w:do-one-s-share~1e791ced": 3
+"w:do-one-s-share~1e791ced": 3,
+"w:do-a-good-deed": 5
 }
 }

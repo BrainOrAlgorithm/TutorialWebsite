@@ -126,14 +126,17 @@
 "key": "relieve-study-stress",
 "text": "relieve study stress.",
 "ps": "ɹəlˈiv stˈʌdi stɹˈɛs .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.067,
 "asr": [
 "Next word, relieve steady stress.",
 "Next word. Relieve steady stress."
 ],
+"said": "ɹ ᵻ l iː v s t ʌ d i s t ɹ ɛ s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.43,
 "peak": -6.0,
@@ -1373,26 +1376,27 @@
 "kind": "w",
 "key": "repeated",
 "text": "repeated.",
-"ps": ".",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 1.0,
+"ps": "ɹəpˈiTᵻd .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word.",
-"Next word."
+"Next word. Repeated.",
+"Next word. Repeated."
 ],
-"bad": [
-"length"
-],
-"dur": 0.35,
-"peak": -2.7,
-"level": -25.2,
+"said": "ɹ ᵻ p iː ɾ ᵻ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.81,
+"peak": -7.5,
+"level": -21.9,
 "head": -140.0,
-"tail": -81.2,
+"tail": -83.3,
 "floor": -140.0,
-"pause": 0.01,
-"click": 53.7,
+"pause": 0.02,
+"click": 17.7,
 "blip": 0
 },
 {
@@ -2944,15 +2948,18 @@
 "next word rests",
 "Next word. Rests."
 ],
+"said": "ɹ ɛ s t",
+"diff": [],
+"weak": 3.4,
 "bad": [],
-"dur": 0.75,
-"peak": -3.9,
+"dur": 0.74,
+"peak": -3.4,
 "level": -21.8,
 "head": -140.0,
-"tail": -87.7,
+"tail": -87.4,
 "floor": -140.0,
 "pause": 0.04,
-"click": 7.5,
+"click": 8.5,
 "blip": 0
 },
 {
@@ -3604,5 +3611,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:rests": 1
+}
 }

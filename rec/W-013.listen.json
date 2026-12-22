@@ -86,15 +86,18 @@
 "Next word, Chinese chess.",
 "Next word, Chinese chess."
 ],
+"said": "tʃ aɪ n iː z tʃ a s",
+"diff": [],
+"weak": 3.8,
 "bad": [],
 "dur": 1.08,
-"peak": -5.1,
+"peak": -5.6,
 "level": -21.8,
 "head": -140.0,
-"tail": -85.6,
+"tail": -85.1,
 "floor": -140.0,
-"pause": 0.03,
-"click": 14.9,
+"pause": 0.02,
+"click": 14.0,
 "blip": 0
 },
 {
@@ -606,7 +609,7 @@
 "key": "chore",
 "text": "chore.",
 "ps": "ʧˈɔɹ .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -614,15 +617,26 @@
 "Next word, chore.",
 "Next word, chore."
 ],
+"said": "tʃ u5",
+"diff": [
+[
+"ʧˈɔɹ",
+1,
+"ɔɹ",
+"u5",
+-4.5
+]
+],
+"weak": 4.5,
 "bad": [],
 "dur": 0.65,
 "peak": -8.5,
-"level": -22.0,
+"level": -21.9,
 "head": -140.0,
-"tail": -82.3,
+"tail": -82.2,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.1,
+"click": 11.8,
 "blip": 0
 },
 {
@@ -3102,14 +3116,17 @@
 "key": "cloze",
 "text": "cloze.",
 "ps": "klˈOz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.25,
 "asr": [
 "Next word, close.",
 "Next word, close."
 ],
+"said": "k l oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.78,
 "peak": -7.2,
@@ -3413,24 +3430,27 @@
 "kind": "w",
 "key": "coating",
 "text": "coating.",
-"ps": "kˈOTɪŋ .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.2,
+"ps": "kˈOtɪŋ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word, coding.",
-"Next word, coding."
+"Next word, coating.",
+"Next word, coating."
 ],
+"said": "k oʊ ɾ ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.73,
-"peak": -7.2,
-"level": -22.0,
+"dur": 0.77,
+"peak": -5.8,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.5,
+"tail": -85.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.0,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -3698,5 +3718,8 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:chinese-chess~ce87f1d8": 2,
+"w:chore": 3
+}
 }

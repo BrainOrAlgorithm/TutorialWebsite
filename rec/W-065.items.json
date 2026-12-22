@@ -26,7 +26,7 @@
    "pos": "art.",
    "key": "the",
    "text": "the.",
-   "ps": "ðə .",
+   "ps": "ðˈʌ .",
    "file": "audio/w/the.opus"
   },
   {
@@ -35,7 +35,7 @@
    "pos": "",
    "key": "the",
    "text": "the.",
-   "ps": "ðə .",
+   "ps": "ðˈʌ .",
    "file": "audio/w/the.opus"
   },
   {
@@ -1367,7 +1367,7 @@
    "pos": "phr.",
    "key": "the-same-as~9e19953a",
    "text": "the same something as something.",
-   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/the-same-as~9e19953a.opus"
   },
   {
@@ -1376,7 +1376,7 @@
    "pos": "",
    "key": "the-same-as~9e19953a",
    "text": "the same something as something.",
-   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/the-same-as~9e19953a.opus"
   },
   {
@@ -1385,7 +1385,7 @@
    "pos": "phr.",
    "key": "the-same-as~2f9a378e",
    "text": "the same something as something.",
-   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/the-same-as~2f9a378e.opus"
   },
   {
@@ -1412,7 +1412,7 @@
    "pos": "phr.",
    "key": "the-same-as~450e5d6c",
    "text": "the same something as something.",
-   "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/the-same-as~450e5d6c.opus"
   },
   {
@@ -1718,7 +1718,7 @@
    "pos": "phr.",
    "key": "the-ups-and-downs",
    "text": "the ups and downs.",
-   "ps": "ði ˌʌps ænd dˌWnz .",
+   "ps": "ði ˌʌps ænd dˈWnz .",
    "file": "audio/w/the-ups-and-downs.opus"
   },
   {
@@ -1727,7 +1727,7 @@
    "pos": "",
    "key": "the-ups-and-downs",
    "text": "the ups and downs.",
-   "ps": "ði ˌʌps ænd dˌWnz .",
+   "ps": "ði ˌʌps ænd dˈWnz .",
    "file": "audio/w/the-ups-and-downs.opus"
   },
   {
@@ -2060,7 +2060,7 @@
    "pos": "pron.",
    "key": "their",
    "text": "their.",
-   "ps": "ðɛɹ .",
+   "ps": "ðˈɛɹ .",
    "file": "audio/w/their.opus"
   },
   {
@@ -2069,7 +2069,7 @@
    "pos": "",
    "key": "their",
    "text": "their.",
-   "ps": "ðɛɹ .",
+   "ps": "ðˈɛɹ .",
    "file": "audio/w/their.opus"
   },
   {
@@ -2096,7 +2096,7 @@
    "pos": "pron.",
    "key": "them",
    "text": "them.",
-   "ps": "ðˌɛm .",
+   "ps": "ðˈɛm .",
    "file": "audio/w/them.opus"
   },
   {
@@ -2105,7 +2105,7 @@
    "pos": "",
    "key": "them",
    "text": "them.",
-   "ps": "ðˌɛm .",
+   "ps": "ðˈɛm .",
    "file": "audio/w/them.opus"
   },
   {

@@ -304,7 +304,7 @@
 "kind": "s",
 "key": "777dbc03",
 "text": "It takes 20 minutes for Lily to finish her best rainbow drawing.",
-"ps": "ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAnbˌO dɹˈYŋ .",
+"ps": "ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAnbˌO dɹˈɔɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -312,15 +312,18 @@
 "asr": [
 "It takes 20 minutes for Lily to finish her best rainbow drawing."
 ],
+"said": "ɪ t eɪ k s t w ɛ n i m n ɪ t s f ɚ l ɪ l i t ə f ɪ n ɪ ʃ h ɚ b ɛ s t ɹ eɪ n b oʊ d ɹ ɑː ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.84,
-"peak": -5.5,
-"level": -21.9,
-"head": -68.3,
-"tail": -85.3,
-"floor": -87.0,
+"dur": 3.89,
+"peak": -6.1,
+"level": -22.0,
+"head": -65.8,
+"tail": -84.7,
+"floor": -86.8,
 "pause": 0.33,
-"click": 18.1,
+"click": 18.2,
 "blip": 0
 },
 {
@@ -1318,14 +1321,17 @@
 "key": "1ccd813b",
 "text": "You can also think of the song and get an earworm when you go to the place where you first listened to it.",
 "ps": "jˌu kæn ˈɔlsO θˈɪŋk ʌv ðə sˈɔŋ ænd ɡɛt ɐn ˈɪɹwˌɜɹm wˌɛn ju ɡˌO tə ðə plˈAs wˌɛɹ ju fˈɜɹst lˈɪsᵊnd tʊ ɪt .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.015,
 "asr": [
 "You can also think of the song and get an earworm when you go to the place where you first listen to it.",
 "You can also think of the song and get an earworm when you go to the place where you first listen to it."
 ],
+"said": "j uː k ʌ n ɔː l s oʊ θ ɪ ŋ k ʌ v ð ə s ɑː ŋ æ n d ɡ ɛ ɾ ɐ n ɪ w ɜː m w ɛ n j uː ɡ oʊ t ə ð ə p l eɪ s w ɜː j uː f ɜː s t l ɪ s ə n t uː ɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 5.52,
 "peak": -4.7,
@@ -1963,14 +1969,17 @@
 "key": "fe847c13",
 "text": "First, we should learn cultural knowledge well at school.",
 "ps": "fˈɜɹst , wi ʃˌʊd lˈɜɹn kˈʌlʧəɹəl nˈɑləʤ wˈɛl æt skˈul .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.028,
 "asr": [
 "First, we should learn cultural knowledge while at school.",
 "First, we should learn cultural knowledge while at school."
 ],
+"said": "f ɜː s t w iː ʃ ə d l ɜː n k ʌ l tʃ ɚ ɹ əl n ɑː l ɪ dʒ w ɛ l æ t s k uː l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.9,
 "peak": -6.2,
@@ -2677,7 +2686,7 @@
 "key": "ab1006eb",
 "text": "B: Thank you. Goodbye.",
 "ps": "bˈi : θˈæŋk ju . ɡˌʊdbˈI .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "medium",
 "near": 0.0,
@@ -2685,6 +2694,17 @@
 "Bees, thank you, goodbye.",
 "Be thank you, goodbye."
 ],
+"said": "b iː z θ ɛ ŋ k uː ɡ ə d b aɪ",
+"diff": [
+[
+"bˈi",
+1,
+"+",
+"z",
+-0.1
+]
+],
+"weak": 0.1,
 "bad": [],
 "dur": 1.79,
 "peak": -7.3,
@@ -3322,7 +3342,7 @@
 "kind": "s",
 "key": "b7726d31",
 "text": "We saw lotus flowers everywhere and took many photos.",
-"ps": "wˌi sˈɔ lˈOTəs flˈWəɹz ˈɛvɹiwˌɛɹ ænd tˈʊk mˈɛni fˈOTOz .",
+"ps": "wˌi sˈɔ lˈOTəs flˈWəɹz ˈɛvɹiwˌɛɹ ænd tˈʊk mˈɛni fˈOTˌOz .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -3330,15 +3350,18 @@
 "asr": [
 "We saw lotus flowers everywhere and took many photos."
 ],
+"said": "w iː s ɑː l oʊ ɾ ɪ s f l aʊ ɚ z ɛ v ɹ i w ɛ æ n d t ʊ k m ɛ n i f oʊ ɾ oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.34,
-"peak": -4.9,
-"level": -22.1,
-"head": -65.3,
-"tail": -85.8,
-"floor": -98.0,
-"pause": 0.28,
-"click": 16.5,
+"dur": 3.39,
+"peak": -6.0,
+"level": -22.0,
+"head": -66.5,
+"tail": -84.7,
+"floor": -97.5,
+"pause": 0.3,
+"click": 17.6,
 "blip": 0
 },
 {
@@ -3486,20 +3509,24 @@
 "ps": "jˈɔɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Yours"
+"Next word. Yours.",
+"Next word. Yours."
 ],
+"said": "j oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -8.5,
-"level": -22.0,
-"head": -68.8,
-"tail": -82.2,
-"floor": -102.4,
+"dur": 0.81,
+"peak": -7.9,
+"level": -21.9,
+"head": -58.0,
+"tail": -82.8,
+"floor": -102.5,
 "pause": 0.01,
-"click": 8.1,
+"click": 11.0,
 "blip": 0
 },
 {
@@ -5028,20 +5055,24 @@
 "ps": "ˌʌntˈɪl .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"until"
+"Next word. Until.",
+"Next word, until."
 ],
+"said": "ʌ n t ɪ l",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.86,
-"peak": -8.4,
-"level": -22.1,
-"head": -71.7,
-"tail": -82.3,
-"floor": -102.4,
+"dur": 0.71,
+"peak": -6.9,
+"level": -21.9,
+"head": -69.6,
+"tail": -83.9,
+"floor": -103.4,
 "pause": 0.01,
-"click": 9.7,
+"click": 12.5,
 "blip": 0
 },
 {
@@ -5049,22 +5080,34 @@
 "key": "783a87ce",
 "text": "till.",
 "ps": "tˈɪl .",
-"ok": true,
+"ok": false,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"til"
+"Next word, till.",
+"Next Word Till"
 ],
+"said": "t ɛ l",
+"diff": [
+[
+"tˈɪl",
+1,
+"ɪ",
+"ɛ",
+-5.0
+]
+],
+"weak": 5.0,
 "bad": [],
-"dur": 0.71,
-"peak": -9.4,
-"level": -22.0,
-"head": -72.7,
-"tail": -81.4,
-"floor": -103.4,
+"dur": 0.59,
+"peak": -6.5,
+"level": -21.9,
+"head": -73.0,
+"tail": -84.3,
+"floor": -106.0,
 "pause": 0.01,
-"click": 7.1,
+"click": 10.0,
 "blip": 0
 },
 {
@@ -5163,23 +5206,27 @@
 "kind": "s",
 "key": "92939712",
 "text": "Though.",
-"ps": "ðˌO .",
+"ps": "ðˈO .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"though."
+"Next word, though.",
+"Next word, though."
 ],
+"said": "t ɑu5",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.66,
-"peak": -10.0,
-"level": -22.1,
-"head": -69.2,
-"tail": -80.8,
-"floor": -103.6,
+"dur": 0.59,
+"peak": -8.1,
+"level": -21.7,
+"head": -61.7,
+"tail": -82.6,
+"floor": -106.0,
 "pause": 0.01,
-"click": 5.9,
+"click": 11.4,
 "blip": 0
 },
 {
@@ -5920,6 +5967,7 @@
 }
 ],
 "alt": {
-"s:ab1006eb": 1
+"s:ab1006eb": 1,
+"s:783a87ce": 2
 }
 }

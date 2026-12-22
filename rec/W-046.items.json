@@ -494,7 +494,7 @@
    "pos": "conj.",
    "key": "or",
    "text": "or.",
-   "ps": "ɔɹ .",
+   "ps": "ˈɔɹ .",
    "file": "audio/w/or.opus"
   },
   {
@@ -989,7 +989,7 @@
    "pos": "",
    "key": "our",
    "text": "our.",
-   "ps": "ˌWəɹ .",
+   "ps": "ˈWəɹ .",
    "file": "audio/w/our.opus"
   },
   {
@@ -998,7 +998,7 @@
    "pos": "pron.",
    "key": "our",
    "text": "our.",
-   "ps": "ˌWəɹ .",
+   "ps": "ˈWəɹ .",
    "file": "audio/w/our.opus"
   },
   {
@@ -1835,7 +1835,7 @@
    "pos": "v.",
    "key": "oversee",
    "text": "oversee.",
-   "ps": ".",
+   "ps": "ˌOvəɹsˈi .",
    "file": "audio/w/oversee.opus"
   },
   {
@@ -1988,7 +1988,7 @@
    "pos": "n.",
    "key": "p-e~caebd444",
    "text": "P.E.",
-   "ps": "pˌiˈi",
+   "ps": "pˌi ˈi",
    "file": "audio/w/p-e~caebd444.opus"
   },
   {
@@ -1997,7 +1997,7 @@
    "pos": "",
    "key": "p-e-class~944c1cf4",
    "text": "P.E. class.",
-   "ps": "pˌiˈi klˈæs .",
+   "ps": "pˌi ˈi klˈæs .",
    "file": "audio/w/p-e-class~944c1cf4.opus"
   },
   {

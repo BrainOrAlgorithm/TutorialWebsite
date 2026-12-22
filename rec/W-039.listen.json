@@ -3398,15 +3398,18 @@
 "Next word, loyal.",
 "Next word, loyal."
 ],
+"said": "l ɔɨ ɐ l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.69,
-"peak": -8.5,
-"level": -22.0,
+"peak": -8.7,
+"level": -21.7,
 "head": -140.0,
-"tail": -82.3,
+"tail": -82.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.9,
+"click": 12.2,
 "blip": 0
 },
 {
@@ -3794,5 +3797,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:loyal": 2
+}
 }

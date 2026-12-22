@@ -1189,7 +1189,7 @@
    "pos": "v.",
    "key": "tells",
    "text": "tells.",
-   "ps": ".",
+   "ps": "tˈɛlz .",
    "file": "audio/w/tells.opus"
   },
   {
@@ -1639,7 +1639,7 @@
    "pos": "prep.",
    "key": "than",
    "text": "than.",
-   "ps": "ðən .",
+   "ps": "ðˈæn .",
    "file": "audio/w/than.opus"
   },
   {
@@ -1648,7 +1648,7 @@
    "pos": "conj.",
    "key": "than",
    "text": "than.",
-   "ps": "ðən .",
+   "ps": "ðˈæn .",
    "file": "audio/w/than.opus"
   },
   {
@@ -2115,7 +2115,7 @@
    "w": "That's why ...",
    "pos": "phr.",
    "key": "that-s-why~a7656902",
-   "text": "That's why.",
+   "text": "That’s why.",
    "ps": "ðˈæts wˌI .",
    "file": "audio/w/that-s-why~a7656902.opus"
   },
@@ -2124,7 +2124,7 @@
    "w": "That's why ...",
    "pos": "",
    "key": "that-s-why~a7656902",
-   "text": "That's why.",
+   "text": "That’s why.",
    "ps": "ðˈæts wˌI .",
    "file": "audio/w/that-s-why~a7656902.opus"
   },

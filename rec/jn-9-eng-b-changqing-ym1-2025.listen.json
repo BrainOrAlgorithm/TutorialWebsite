@@ -1638,7 +1638,7 @@
 "kind": "s",
 "key": "559d71fd",
 "text": "When the water becomes more acidic, it also can't absorb certain sounds.",
-"ps": "wˌɛn ðə wˈɔTəɹ bəkˈʌmz mˈɔɹ əsˈɪdɪk , ɪt ˈɔlsO kˈænt əbzˈɔɹb sˈɜɹtn sˈWndz .",
+"ps": "wˌɛn ðə wˈɔTəɹ bəkˈʌmz mˈɔɹ əsˈɪdɪk , ɪt ˈɔlsO kˈænt əbzˈɔɹb sˈɜɹtᵊn sˈWndz .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1646,15 +1646,18 @@
 "asr": [
 "When the water becomes more acidic, it also can't absorb certain sounds."
 ],
+"said": "w ɛ n ð ə w ɑː ɾ ɚ b ɪ k ʌ m z m oːɹ ɹ ɐ s ɪ ɾ ɪ k ɪ ɾ ɔː l s oʊ k æ n t ɐ b z ɔːɹ b s ɜː t ə n s aʊ n d z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.31,
-"peak": -6.0,
+"dur": 4.38,
+"peak": -4.9,
 "level": -21.9,
-"head": -61.7,
-"tail": -84.8,
-"floor": -87.7,
+"head": -62.6,
+"tail": -85.8,
+"floor": -89.2,
 "pause": 0.33,
-"click": 20.2,
+"click": 19.9,
 "blip": 0
 },
 {
@@ -5009,15 +5012,18 @@
 "asr": [
 "It sounds crazy to run outside in this storm."
 ],
+"said": "ɪ t s aʊ n d z k ɹ eɪ z i t ə ɹ ʌ n aʊ t s aɪ d ɪ n ð ə s t oːɹ m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.43,
-"peak": -6.5,
-"level": -22.0,
-"head": -61.2,
-"tail": -84.3,
-"floor": -94.1,
+"peak": -6.7,
+"level": -21.9,
+"head": -62.6,
+"tail": -84.0,
+"floor": -94.6,
 "pause": 0.04,
-"click": 13.0,
+"click": 11.4,
 "blip": 0
 },
 {
@@ -5094,14 +5100,17 @@
 "key": "b67f8b8f",
 "text": "In all, twenty students joined the running club.",
 "ps": "ɪn ˈɔl , twˈɛnti stˈudᵊnts ʤˈYnd ðə ɹˈʌnɪŋ klˈʌb .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.031,
 "asr": [
 "In all, 20 students join the Running Club.",
 "In all, 20 students join the running club."
 ],
+"said": "ɪ n ɑː l t w ɛ n i s t uː d ə n t s dʒ oɪ n ð ə ɹ ʌ n ɪ ŋ k l ʌ b",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.63,
 "peak": -7.6,
@@ -5623,5 +5632,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:45da937e": 1
+}
 }

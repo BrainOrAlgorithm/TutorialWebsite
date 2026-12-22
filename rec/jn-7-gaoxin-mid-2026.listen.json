@@ -73,24 +73,28 @@
 {
 "kind": "s",
 "key": "e96380a6",
-"text": "Activities:.",
-"ps": "æktˈɪvəTiz : .",
+"text": "Activities.",
+"ps": "æktˈɪvəTiz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"activities."
+"Next word, activities.",
+"Next word, activities."
 ],
+"said": "æ k t ɪ v ɪ ɾ i z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.07,
-"peak": -4.7,
-"level": -22.1,
-"head": -67.2,
-"tail": -86.2,
+"dur": 1.0,
+"peak": -2.2,
+"level": -23.8,
+"head": -69.6,
+"tail": -88.5,
 "floor": -101.8,
-"pause": 0.03,
-"click": 16.0,
+"pause": 0.05,
+"click": 19.3,
 "blip": 0
 },
 {
@@ -1532,15 +1536,18 @@
 "asr": [
 "Fritz thinks it's because people could change it by themselves."
 ],
+"said": "f ɹ ɪ t s θ ɪ ŋ k s ɪ t b ɪ k ʌ z p iː p əl k ə d tʃ eɪ n dʒ ɪ t b aɪ ð ə m s ɛ l v z",
+"diff": [],
+"weak": 3.8,
 "bad": [],
 "dur": 3.36,
-"peak": -6.5,
+"peak": -7.2,
 "level": -21.9,
-"head": -59.5,
-"tail": -84.2,
-"floor": -91.8,
-"pause": 0.19,
-"click": 34.3,
+"head": -57.9,
+"tail": -83.6,
+"floor": -90.7,
+"pause": 0.18,
+"click": 29.6,
 "blip": 0
 },
 {
@@ -2168,7 +2175,7 @@
 "kind": "s",
 "key": "4a92edcb",
 "text": "Jane: It's a photo, my family photo.",
-"ps": "ʤˈAn : ˌɪts ɐ fˈOTO , mI fˈæmᵊli fˈOTO .",
+"ps": "ʤˈAn : ˌɪts ɐ fˈOTˌO , mI fˈæmᵊli fˈOTˌO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2176,15 +2183,18 @@
 "asr": [
 "Jane, it's a photo my family photo."
 ],
+"said": "dʒ eɪ n ɪ s ɐ f oʊ ɾ oʊ m aɪ f æ m l i f oʊ ɾ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.44,
-"peak": -6.4,
+"dur": 2.45,
+"peak": -5.3,
 "level": -21.9,
-"head": -63.4,
-"tail": -84.3,
-"floor": -93.8,
+"head": -63.9,
+"tail": -85.5,
+"floor": -97.6,
 "pause": 0.19,
-"click": 13.3,
+"click": 11.8,
 "blip": 0
 },
 {
@@ -2443,24 +2453,27 @@
 {
 "kind": "s",
 "key": "f90b6a80",
-"text": "A · Visiting Grandparents' Farm.",
-"ps": "ɐ  vˈɪzɪTɪŋ ɡɹˈændpˌɛɹənts fˈɑɹm .",
+"text": "A. Visiting Grandparents' Farm.",
+"ps": "ˈA vˈɪzɪTɪŋ ɡɹˈændpˌɛɹənts fˈɑɹm .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"a visiting grandparent's farm."
+"A. Visiting Grandparents' Farm."
 ],
+"said": "eɪ v ɪ z ɪ ɾ ɪ ŋ ɡ ɹ æ n d p ɛ ɹ ə n t s f ɑːɹ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.83,
-"peak": -4.9,
+"dur": 1.93,
+"peak": -5.9,
 "level": -21.9,
-"head": -70.2,
-"tail": -85.8,
-"floor": -99.8,
+"head": -66.9,
+"tail": -84.9,
+"floor": -100.1,
 "pause": 0.01,
-"click": 15.6,
+"click": 20.3,
 "blip": 0
 },
 {
@@ -3922,20 +3935,24 @@
 "ps": "jˈɔɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Yours"
+"Next word. Yours.",
+"Next word. Yours."
 ],
+"said": "j oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -8.5,
-"level": -22.0,
-"head": -68.8,
-"tail": -82.2,
-"floor": -102.4,
+"dur": 0.81,
+"peak": -7.9,
+"level": -21.9,
+"head": -58.0,
+"tail": -82.8,
+"floor": -102.5,
 "pause": 0.01,
-"click": 8.1,
+"click": 11.0,
 "blip": 0
 },
 {
@@ -5733,5 +5750,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:02109f7c": 2
+}
 }

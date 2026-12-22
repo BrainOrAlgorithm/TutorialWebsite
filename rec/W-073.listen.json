@@ -556,25 +556,28 @@
 {
 "kind": "w",
 "key": "won-t-will-not~7ef3ba7c",
-"text": "won't = will not.",
-"ps": "wOnt ˈikwᵊlz wɪl nˌɑt .",
+"text": "won't, will not.",
+"ps": "wˈOnt , wɪl nˌɑt .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, won't equals will not.",
-"Next word. Won't equals will not."
+"Next word, won't will not.",
+"Next Word WON'T WILL NOT"
 ],
+"said": "w ɔ ŋ t w ɪ l n ɑː t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.47,
-"peak": -7.0,
+"dur": 1.06,
+"peak": -6.3,
 "level": -21.7,
 "head": -140.0,
-"tail": -83.7,
-"floor": -110.7,
-"pause": 0.05,
-"click": 20.6,
+"tail": -84.4,
+"floor": -140.0,
+"pause": 0.04,
+"click": 18.5,
 "blip": 0
 },
 {
@@ -870,7 +873,7 @@
 "key": "wool",
 "text": "wool.",
 "ps": "wˈʊl .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -878,15 +881,26 @@
 "Next word, wool.",
 "Next word, wool."
 ],
+"said": "w ɑː",
+"diff": [
+[
+"wˈʊl",
+1,
+"ʊ",
+"-",
+-5.6
+]
+],
+"weak": 5.6,
 "bad": [],
-"dur": 0.6,
-"peak": -6.7,
+"dur": 0.61,
+"peak": -7.0,
 "level": -21.7,
 "head": -140.0,
-"tail": -106.8,
+"tail": -105.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 17.6,
+"click": 16.9,
 "blip": 0
 },
 {
@@ -3629,7 +3643,7 @@
 "kind": "w",
 "key": "written",
 "text": "written.",
-"ps": "ɹˈɪtn .",
+"ps": "ɹˈɪtᵊn .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -3638,15 +3652,18 @@
 "Next word. Written.",
 "Next word. Written."
 ],
+"said": "ɹ ɪ t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.69,
-"peak": -7.7,
-"level": -21.8,
+"dur": 0.71,
+"peak": -7.2,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.8,
+"tail": -83.6,
 "floor": -140.0,
-"pause": 0.02,
-"click": 21.1,
+"pause": 0.01,
+"click": 14.6,
 "blip": 0
 },
 {
@@ -3746,5 +3763,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:wool": 2
+}
 }

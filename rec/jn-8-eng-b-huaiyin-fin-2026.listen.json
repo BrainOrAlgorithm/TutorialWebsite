@@ -4,24 +4,27 @@
 {
 "kind": "s",
 "key": "b86e36e9",
-"text": "Passage A · Wildfire Safety Guide.",
-"ps": "pˈæsɪʤ ˈA  wˈIldfˌIəɹ sˈAfti ɡˈId .",
+"text": "Passage A. Wildfire Safety Guide.",
+"ps": "pˈæsɪʤ ˈA wˈIldfˌIəɹ sˈAfti ɡˈId .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Passage A Wildfire Safety Guide."
+"Passage A wildfire safety guide."
 ],
+"said": "p æ s ɪ dʒ eɪ w ɛ l d f aɪ s eɪ f t i ɡ aɪ d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.22,
-"peak": -5.0,
-"level": -21.8,
-"head": -65.3,
-"tail": -85.8,
-"floor": -96.4,
-"pause": 0.03,
-"click": 12.9,
+"dur": 2.15,
+"peak": -6.3,
+"level": -22.0,
+"head": -62.6,
+"tail": -84.5,
+"floor": -97.2,
+"pause": 0.04,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -1872,7 +1875,7 @@
 "kind": "s",
 "key": "e14a464c",
 "text": "Ai Bao hands out drinking water and snacks, while Xiao Gai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places.",
-"ps": "ˈI bˈW hˈændz ˈWt dɹˈɪŋkɪŋ wˈɔTəɹ ænd snˈæks , wˌIl ʃjˈW ɡˈI sˈɜɹvz æz ɐ ɡˈId , ˈænsəɹɪŋ kwˈɛsʧᵊnz əbˈWt ðə pˈɑɹk , tˈɛlɪŋ vˈɪzəTəɹz wˌɛɹ tə tˈAk ɡˈʊd fˈOTOz , ænd ɹˌɛkəmˈɛndɪŋ fˈʌn plˈAsᵻz .",
+"ps": "ˈI bˈW hˈændz ˈWt dɹˈɪŋkɪŋ wˈɔTəɹ ænd snˈæks , wˌIl ʃjˈW ɡˈI sˈɜɹvz æz ɐ ɡˈId , ˈænsəɹɪŋ kwˈɛsʧᵊnz əbˈWt ðə pˈɑɹk , tˈɛlɪŋ vˈɪzəTəɹz wˌɛɹ tə tˈAk ɡˈʊd fˈOTˌOz , ænd ɹˌɛkəmˈɛndɪŋ fˈʌn plˈAsᵻz .",
 "ok": true,
 "heard": true,
 "by": "medium",
@@ -1881,15 +1884,18 @@
 "I bow hands out drinking water and snacks, while Xiao Guai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places.",
 "Ai Bao hands out drinking water and snacks, while Xiao Gai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places."
 ],
+"said": "aɪ b aʊ h æ n d z aʊ t d ɹ ɪ ŋ k ɪ ŋ w ɑː ɾ ɚ æ n d s n æ k s w æ l ʃ j aʊ ɡ aɪ s ɜː v z æ z ɐ ɡ aɪ d æ n s ɚ ɹ ɪ ŋ k w ɛ s tʃ ə n z ɐ b aʊ t ð ə p ɑːɹ k t ɛ l ɪ ŋ v ɪ z ɪ ɾ ɚ z w ɜː ɾ ə t eɪ k ɡ ʊ d f oʊ ɾ oʊ z æ n d ɹ ɛ k ə m ɛ n d ɪ ŋ f ʌ n p l eɪ s ᵻ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 11.67,
-"peak": -5.9,
+"dur": 11.77,
+"peak": -5.3,
 "level": -22.0,
-"head": -66.7,
-"tail": -84.8,
+"head": -69.5,
+"tail": -85.4,
 "floor": -84.9,
 "pause": 0.43,
-"click": 27.9,
+"click": 30.4,
 "blip": 0
 },
 {
@@ -1919,24 +1925,27 @@
 "kind": "s",
 "key": "93e367b7",
 "text": "The most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it.",
-"ps": "ðə mˈOst ˈIkˌɛʧɪŋ ɹˈObˌɑt ɪz ˈOli , hˌuz lˈIvli dˈæns mˈuvz ətɹˈækt ɐ ɡɹˈAt nˈʌmbəɹ ʌv vˈɪzəTəɹz ænd mˈɛni ʌv ðˌɛm kˈʌm tə tˈAk fˈOTOz wɪð ɪt .",
-"ok": false,
+"ps": "ðə mˈOst ˈIkˌɛʧɪŋ ɹˈObˌɑt ɪz ˈOli , hˌuz lˈIvli dˈæns mˈuvz ətɹˈækt ɐ ɡɹˈAt nˈʌmbəɹ ʌv vˈɪzəTəɹz ænd mˈɛni ʌv ðˌɛm kˈʌm tə tˈAk fˈOTˌOz wɪð ɪt .",
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.011,
 "asr": [
-"The most eye-catching robot is Oly, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it.",
+"The most eye-catching robot is Ollie, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it.",
 "The most eye-catching robot is Oly, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it."
 ],
+"said": "ð ə m oʊ s t aɪ k æ tʃ ɪ ŋ ɹ oʊ b ɑː t ɪ z oʊ l i h uː z l aɪ v l i d æ n s m uː v z ɐ t ɹ æ k t ɐ ɡ ɹ eɪ t n ʌ m b ɚ ɹ ʌ v ɪ z ɪ ɾ ɚ z æ n d m ɛ n i ʌ v ð ɛ m k ʌ m t ə t eɪ k f oʊ ɾ oʊ z w ɪ θ ɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 8.38,
-"peak": -4.8,
+"dur": 8.53,
+"peak": -5.2,
 "level": -22.0,
-"head": -67.2,
-"tail": -85.9,
-"floor": -84.8,
+"head": -65.6,
+"tail": -85.6,
+"floor": -85.0,
 "pause": 0.44,
-"click": 22.5,
+"click": 23.3,
 "blip": 0
 },
 {
@@ -5877,6 +5886,7 @@
 }
 ],
 "alt": {
-"s:edac9997": 3
+"s:edac9997": 3,
+"s:b86e36e9": 1
 }
 }

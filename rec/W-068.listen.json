@@ -1422,14 +1422,17 @@
 "key": "try-tried-to-do-sth~7f144982",
 "text": "try or tried to do something.",
 "ps": "tɹˈI ɔɹ tɹˈId tə dˈu sˈʌmθˌɪŋ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.053,
 "asr": [
 "Next word, try or try to do something.",
 "Next word. Try or try to do something."
 ],
+"said": "t ɹ aɪ ɔːɹ t ɹ aɪ t ə d uː s ʌ m θ ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.74,
 "peak": -5.8,
@@ -1574,15 +1577,18 @@
 "Next word, tuna.",
 "Next word, Tuna."
 ],
+"said": "th y5 n a",
+"diff": [],
+"weak": 3.6,
 "bad": [],
 "dur": 0.66,
-"peak": -8.2,
+"peak": -8.7,
 "level": -21.9,
 "head": -140.0,
-"tail": -82.5,
+"tail": -82.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.6,
+"click": 15.6,
 "blip": 0
 },
 {
@@ -2574,14 +2580,17 @@
 "key": "turned-down",
 "text": "turned down.",
 "ps": "tˈɜɹnd dˌWn .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.125,
 "asr": [
 "Next word, turn down.",
 "Next word. Turn down."
 ],
+"said": "t ɜː n d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.88,
 "peak": -6.8,
@@ -3150,14 +3159,17 @@
 "key": "two-story~af342529",
 "text": "two-story.",
 "ps": "tˌustˈɔɹi .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "small",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, two-story.",
 "Next word, to story."
 ],
+"said": "t uː s t oːɹ ɹ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.91,
 "peak": -9.3,
@@ -3770,5 +3782,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:tuna": 4
+}
 }

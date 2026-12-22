@@ -308,7 +308,7 @@
    "pos": "phr.",
    "key": "have-been-to",
    "text": "have been to.",
-   "ps": "hæv bɪn tu .",
+   "ps": "hæv bˈɪn tu .",
    "file": "audio/w/have-been-to.opus"
   },
   {
@@ -317,7 +317,7 @@
    "pos": "",
    "key": "have-been-to",
    "text": "have been to.",
-   "ps": "hæv bɪn tu .",
+   "ps": "hæv bˈɪn tu .",
    "file": "audio/w/have-been-to.opus"
   },
   {
@@ -524,7 +524,7 @@
    "pos": "phr.",
    "key": "have-gone-to",
    "text": "have gone to.",
-   "ps": "hæv ɡɔn tu .",
+   "ps": "hæv ɡˈɔn tu .",
    "file": "audio/w/have-gone-to.opus"
   },
   {
@@ -974,7 +974,7 @@
    "pos": "phr.",
    "key": "have-to",
    "text": "have to.",
-   "ps": "hæv tu .",
+   "ps": "hˈæv tu .",
    "file": "audio/w/have-to.opus"
   },
   {
@@ -983,7 +983,7 @@
    "pos": "",
    "key": "have-to",
    "text": "have to.",
-   "ps": "hæv tu .",
+   "ps": "hˈæv tu .",
    "file": "audio/w/have-to.opus"
   },
   {
@@ -1163,7 +1163,7 @@
    "pos": "pron.",
    "key": "he~5beb31d6",
    "text": "He.",
-   "ps": "hˌi .",
+   "ps": "hˈi .",
    "file": "audio/w/he~5beb31d6.opus"
   },
   {

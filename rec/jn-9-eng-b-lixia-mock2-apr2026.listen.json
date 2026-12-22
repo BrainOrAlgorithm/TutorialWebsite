@@ -259,14 +259,17 @@
 "key": "69e585ac",
 "text": "Warning (If it cannot work well): Don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline: four zero zero, eight eight zero, five six seven eight.",
 "ps": "wˈɔɹnɪŋ ( ˌɪf ɪt kənˈɑt wˈɜɹk wˈɛl  : dˈOnt tˈAk ɪt əpˈɑɹt bI jəɹsˈɛlf . ˈæsk jʊɹ pˈɛɹᵊnts ɔɹ tˈiʧəɹz fɔɹ hˈɛlp . kˈɔl ðə sˈɜɹvəs hˈɑtlˌIn : fˈɔɹ zˈɪɹO zˈɪɹO , ˈAt ˈAt zˈɪɹO , fˈIv sˈɪks sˈɛvən ˈAt .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.131,
 "asr": [
 "Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Call the Service Hotline 400-880-5678.",
 "Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline, 400-880-5678."
 ],
+"said": "w ɔːɹ n ɪ ŋ ɪ f ɪ t k ə n ɑː t w ɜː k w ɛ l d oʊ n t t eɪ k ɪ ɾ ɐ p ɑːɹ t b aɪ j ɚ s ɛ l f æ s k j ɚ p ɛ ɹ ə n t s ɔːɹ t iː tʃ ɚ z f ɜː h ɛ l p k ɑː l ð ə s ɜː v ɪ s h ɑː t l aɪ n f ɔːɹ z iː ɹ oʊ z i ɹ oʊ eɪ t eɪ t z i ɹ oʊ f aɪ v s ɪ k s ɛ v ə n eɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 11.73,
 "peak": -4.7,
@@ -2295,6 +2298,17 @@
 "Kitty him? I'm not very good at speaking in front of people. That makes me nervous.",
 "Kitty, hum, I'm not very good at speaking in front of people. That makes me nervous."
 ],
+"said": "k ɪ ɾ i h ə m aɪ m n ɑː t v ɛ ɹ i ɡ ʊ d æ t s p iː k ɪ ŋ ɪ n f ɹ ʌ n t ʌ v p iː p əl ð æ t m eɪ k s m i n ɜː v ə s",
+"diff": [
+[
+"hmm",
+1,
+"m",
+"ə",
+-7.9
+]
+],
+"weak": 7.9,
 "bad": [],
 "dur": 4.84,
 "peak": -6.6,

@@ -305,7 +305,7 @@
    "pos": "v.",
    "key": "am",
    "text": "am.",
-   "ps": "æm .",
+   "ps": "ˈæm .",
    "file": "audio/w/am.opus"
   },
   {
@@ -512,7 +512,7 @@
    "pos": "art.",
    "key": "an",
    "text": "an.",
-   "ps": "ɐn .",
+   "ps": "ˈæn .",
    "file": "audio/w/an.opus"
   },
   {
@@ -521,7 +521,7 @@
    "pos": "",
    "key": "an",
    "text": "an.",
-   "ps": "ɐn .",
+   "ps": "ˈæn .",
    "file": "audio/w/an.opus"
   },
   {
@@ -701,7 +701,7 @@
    "pos": "conj.",
    "key": "and",
    "text": "and.",
-   "ps": "ænd .",
+   "ps": "ˈænd .",
    "file": "audio/w/and.opus"
   },
   {
@@ -710,7 +710,7 @@
    "pos": "phr.",
    "key": "and-so-on",
    "text": "and so on.",
-   "ps": "ænd sˌO ˌɔn .",
+   "ps": "ænd sˌO ˈɔn .",
    "file": "audio/w/and-so-on.opus"
   },
   {
@@ -719,7 +719,7 @@
    "pos": "",
    "key": "and-so-on",
    "text": "and so on.",
-   "ps": "ænd sˌO ˌɔn .",
+   "ps": "ænd sˌO ˈɔn .",
    "file": "audio/w/and-so-on.opus"
   },
   {
@@ -1871,7 +1871,7 @@
    "pos": "v.",
    "key": "are",
    "text": "are.",
-   "ps": "ɑɹ .",
+   "ps": "ˈɑɹ .",
    "file": "audio/w/are.opus"
   },
   {
@@ -1880,7 +1880,7 @@
    "pos": "",
    "key": "are",
    "text": "are.",
-   "ps": "ɑɹ .",
+   "ps": "ˈɑɹ .",
    "file": "audio/w/are.opus"
   },
   {

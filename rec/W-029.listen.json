@@ -78,14 +78,17 @@
 "key": "guzheng",
 "text": "guzheng.",
 "ps": "ɡˌuʤˈəŋ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, Gujang.",
 "Next word, guzheng."
 ],
+"said": "ɡ uː dʒ a ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.82,
 "peak": -7.5,
@@ -1565,24 +1568,27 @@
 "kind": "w",
 "key": "handwritten",
 "text": "handwritten.",
-"ps": "hˌændɹˈɪtn .",
-"ok": false,
-"heard": false,
-"by": "small",
+"ps": "hˌændɹˈɪtᵊn .",
+"ok": true,
+"heard": true,
+"by": "both",
 "near": 0.0,
 "asr": [
-"Next word, handwritten.",
-"Next word, Handrit."
+"Next word. Handwritten.",
+"Next word, handwritten."
 ],
+"said": "h æ n d ɹ ɪ t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.88,
-"peak": -9.4,
+"dur": 0.86,
+"peak": -8.4,
 "level": -22.0,
 "head": -140.0,
-"tail": -81.4,
+"tail": -82.3,
 "floor": -140.0,
-"pause": 0.02,
-"click": 26.3,
+"pause": 0.01,
+"click": 21.8,
 "blip": 0
 },
 {
@@ -3843,7 +3849,6 @@
 }
 ],
 "alt": {
-"w:handwritten": 1,
 "w:handicraft": 2
 }
 }

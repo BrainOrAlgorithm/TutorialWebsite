@@ -106,8 +106,8 @@
    "w": "…-year-old",
    "pos": "adj.",
    "key": "year-old~39226a83",
-   "text": "...-year-old.",
-   "ps": ". . . jˌɪɹˈOld .",
+   "text": "year-old.",
+   "ps": "jˌɪɹˈOld .",
    "file": "audio/w/year-old~39226a83.opus"
   },
   {
@@ -278,7 +278,7 @@
    "pos": "pron.",
    "key": "you",
    "text": "you.",
-   "ps": "ju .",
+   "ps": "jˈu .",
    "file": "audio/w/you.opus"
   },
   {
@@ -413,7 +413,7 @@
    "pos": "pron.",
    "key": "your",
    "text": "your.",
-   "ps": "jʊɹ .",
+   "ps": "jˈʊɹ .",
    "file": "audio/w/your.opus"
   },
   {
@@ -422,7 +422,7 @@
    "pos": "",
    "key": "your",
    "text": "your.",
-   "ps": "jʊɹ .",
+   "ps": "jˈʊɹ .",
    "file": "audio/w/your.opus"
   },
   {

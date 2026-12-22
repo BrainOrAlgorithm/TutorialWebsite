@@ -96,24 +96,28 @@
 {
 "kind": "s",
 "key": "f609c616",
-"text": "Responsibilities:.",
-"ps": "ɹəspˌɑnsəbˈɪləTiz : .",
+"text": "Responsibilities.",
+"ps": "ɹəspˌɑnsəbˈɪləTiz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Responsibilities"
+"Next word, responsibilities.",
+"Next word. Responsibilities."
 ],
+"said": "ɹ ɪ s p ɑː n s ə b ɪ l ᵻ ɾ i z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.42,
-"peak": -7.3,
-"level": -22.1,
-"head": -62.1,
-"tail": -83.4,
-"floor": -101.3,
+"dur": 1.39,
+"peak": -5.4,
+"level": -21.9,
+"head": -63.7,
+"tail": -85.4,
+"floor": -101.5,
 "pause": 0.05,
-"click": 17.4,
+"click": 17.2,
 "blip": 0
 },
 {
@@ -188,24 +192,28 @@
 {
 "kind": "s",
 "key": "26990808",
-"text": "Requirements:.",
-"ps": "ɹəkwˈIəɹmᵊnts : .",
+"text": "Requirements.",
+"ps": "ɹəkwˈIəɹmᵊnts .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"requirements."
+"Next word, requirements.",
+"Next word, Requirements."
 ],
+"said": "ɹ ᵻ k w aɪ ɚ m ə n t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.09,
-"peak": -8.4,
-"level": -22.0,
-"head": -63.0,
-"tail": -82.3,
-"floor": -101.8,
+"dur": 0.98,
+"peak": -7.0,
+"level": -21.8,
+"head": -58.6,
+"tail": -83.7,
+"floor": -102.4,
 "pause": 0.01,
-"click": 6.5,
+"click": 8.9,
 "blip": 0
 },
 {
@@ -280,24 +288,28 @@
 {
 "kind": "s",
 "key": "4b36ddd4",
-"text": "Benefits:.",
-"ps": "bˈɛnəfɪts : .",
+"text": "Benefits.",
+"ps": "bˈɛnəfɪts .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Benefits"
+"Next word, benefits.",
+"Next word, benefits."
 ],
+"said": "b ɛ n ɪ f ɪ t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.0,
-"peak": -7.9,
-"level": -21.6,
-"head": -69.7,
-"tail": -82.8,
+"dur": 0.91,
+"peak": -8.2,
+"level": -21.8,
+"head": -58.7,
+"tail": -82.6,
 "floor": -102.4,
-"pause": 0.01,
-"click": 9.5,
+"pause": 0.04,
+"click": 16.6,
 "blip": 0
 },
 {
@@ -949,7 +961,7 @@
 "kind": "s",
 "key": "87052446",
 "text": "We live in a busy world, so we often focus on certain things and miss the rest.",
-"ps": "wˌi lˈɪv ɪn ɐ bˈɪzi wˈɜɹld , sˌO wi ˈɔfᵊn fˈOkəs ˌɔn sˈɜɹtn θˈɪŋz ænd mˈɪs ðə ɹˈɛst .",
+"ps": "wˌi lˈɪv ɪn ɐ bˈɪzi wˈɜɹld , sˌO wi ˈɔfᵊn fˈOkəs ˌɔn sˈɜɹtᵊn θˈɪŋz ænd mˈɪs ðə ɹˈɛst .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -957,15 +969,18 @@
 "asr": [
 "We live in a busy world, so we often focus on certain things and miss the rest."
 ],
+"said": "w iː l ɪ v ɪ n ɐ b ɪ z i w ɜː l d s oʊ w iː ɑː f t ə n f oʊ k ə s ɔ n s ɜː t ə n θ ɪ ŋ z æ n d m ɪ s ð ə ɹ ɛ s t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.67,
-"peak": -5.7,
+"dur": 4.74,
+"peak": -4.8,
 "level": -22.0,
-"head": -64.1,
-"tail": -85.0,
-"floor": -85.5,
-"pause": 0.33,
-"click": 14.4,
+"head": -64.8,
+"tail": -86.0,
+"floor": -85.4,
+"pause": 0.34,
+"click": 13.0,
 "blip": 0
 },
 {
@@ -3321,7 +3336,7 @@
 "kind": "s",
 "key": "eacaf10f",
 "text": "For example, Viola has eaten tomatoes before.",
-"ps": "fˌɔɹ ɪɡzˈæmpəl , viˈOlə hæz ˈitn təmˈATOz bəfˈɔɹ .",
+"ps": "fˌɔɹ ɪɡzˈæmpəl , viˈOlə hæz ˈitᵊn təmˈATOz bəfˈɔɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -3329,15 +3344,18 @@
 "asr": [
 "For example, Viola has eaten tomatoes before."
 ],
+"said": "f ɜː ɹ ɛ ɡ z æ m p əl v iː oʊ l ɐ h æ z iː t ə n t ə m eɪ ɾ oʊ z b ə f ɔːɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.04,
-"peak": -5.7,
-"level": -21.9,
-"head": -56.6,
-"tail": -85.0,
-"floor": -90.7,
-"pause": 0.22,
-"click": 26.8,
+"dur": 3.11,
+"peak": -6.2,
+"level": -22.0,
+"head": -57.5,
+"tail": -84.6,
+"floor": -92.2,
+"pause": 0.23,
+"click": 26.4,
 "blip": 0
 },
 {
@@ -4840,22 +4858,33 @@
 "key": "d84cbf1b",
 "text": "It has snowed a lot in our town recently.",
 "ps": "ˌɪt hæz snˈOd ɐ lˈɑt ɪn ˌWəɹ tˈWn ɹˈisᵊntli .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "It has snowed a lot in our town recently."
 ],
+"said": "ɪ ɾ ɪ z n oʊ d ɐ l ɑː t ɪ n ɑːɹ t aʊ n ɹ iː s ə n t l i",
+"diff": [
+[
+"snˈOd",
+0,
+"s",
+"-",
+-4.9
+]
+],
+"weak": 4.9,
 "bad": [],
-"dur": 2.27,
-"peak": -5.5,
-"level": -22.1,
-"head": -69.2,
-"tail": -85.2,
-"floor": -96.3,
-"pause": 0.04,
-"click": 17.7,
+"dur": 2.26,
+"peak": -5.3,
+"level": -22.0,
+"head": -67.7,
+"tail": -85.4,
+"floor": -97.3,
+"pause": 0.05,
+"click": 18.7,
 "blip": 0
 },
 {
@@ -5621,6 +5650,7 @@
 "alt": {
 "s:4648c4ca": 1,
 "s:f0dd28e3": 1,
-"s:1968ac57": 1
+"s:1968ac57": 1,
+"s:d84cbf1b": 5
 }
 }

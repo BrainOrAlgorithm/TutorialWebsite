@@ -406,7 +406,7 @@
    "pos": "",
    "key": "no-photos~ac40e9c3",
    "text": "No photos.",
-   "ps": "nˈO fˈOTOz .",
+   "ps": "nˈO fˈOTˌOz .",
    "file": "audio/w/no-photos~ac40e9c3.opus"
   },
   {
@@ -919,7 +919,7 @@
    "pos": "adv.",
    "key": "not",
    "text": "not.",
-   "ps": "nˌɑt .",
+   "ps": "nˈɑt .",
    "file": "audio/w/not.opus"
   },
   {
@@ -1009,7 +1009,7 @@
    "pos": "phr.",
    "key": "not-as-as~b5a33464",
    "text": "not as something as something.",
-   "ps": "nˌɑt æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/not-as-as~b5a33464.opus"
   },
   {
@@ -1018,7 +1018,7 @@
    "pos": "",
    "key": "not-as-as~b5a33464",
    "text": "not as something as something.",
-   "ps": "nˌɑt æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/not-as-as~b5a33464.opus"
   },
   {
@@ -1027,7 +1027,7 @@
    "pos": "phr.",
    "key": "not-as-as~c78aa962",
    "text": "not as something as something.",
-   "ps": "nˌɑt æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/not-as-as~c78aa962.opus"
   },
   {
@@ -1036,7 +1036,7 @@
    "pos": "",
    "key": "not-as-as~c78aa962",
    "text": "not as something as something.",
-   "ps": "nˌɑt æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/not-as-as~c78aa962.opus"
   },
   {
@@ -1351,7 +1351,7 @@
    "pos": "phr.",
    "key": "not-so-as~d90083d0",
    "text": "not so something as something.",
-   "ps": "nˌɑt sˌO sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "ps": "nˌɑt sˌO sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
    "file": "audio/w/not-so-as~d90083d0.opus"
   },
   {
@@ -2098,7 +2098,7 @@
    "pos": "prep.",
    "key": "of",
    "text": "of.",
-   "ps": "ʌv .",
+   "ps": "ˈʌv .",
    "file": "audio/w/of.opus"
   },
   {

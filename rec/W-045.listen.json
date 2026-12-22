@@ -389,26 +389,27 @@
 "kind": "w",
 "key": "officer",
 "text": "officer.",
-"ps": ".",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 1.0,
+"ps": "ˈɔfəsəɹ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"Next word.",
-"Next word."
+"Next word, officer.",
+"Next word, Officer."
 ],
-"bad": [
-"length"
-],
-"dur": 0.35,
-"peak": -2.6,
-"level": -24.8,
+"said": "ɑː f ɪ s ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.8,
+"peak": -4.1,
+"level": -21.3,
 "head": -140.0,
-"tail": -78.6,
+"tail": -103.5,
 "floor": -140.0,
 "pause": 0.01,
-"click": 57.8,
+"click": 11.4,
 "blip": 0
 },
 {
@@ -592,15 +593,18 @@
 "Next word, oily.",
 "Next word, Oily."
 ],
+"said": "ɔɨ l i",
+"diff": [],
+"weak": 3.9,
 "bad": [],
 "dur": 0.67,
-"peak": -8.2,
+"peak": -8.3,
 "level": -22.0,
 "head": -140.0,
-"tail": -82.7,
+"tail": -82.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 9.6,
+"click": 11.8,
 "blip": 0
 },
 {
@@ -760,6 +764,9 @@
 "Next word, old people's home.",
 "Next word, old people's home."
 ],
+"said": "oʊ l d p iː p əl z h oʊ m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.23,
 "peak": -7.0,
@@ -895,24 +902,27 @@
 "kind": "w",
 "key": "on",
 "text": "on.",
-"ps": "ˌɔn .",
+"ps": "ˈɔn .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, on.",
-"Next word, on."
+"Next word. On."
 ],
+"said": "ɑ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.62,
-"peak": -8.3,
+"dur": 0.6,
+"peak": -7.4,
 "level": -21.9,
 "head": -140.0,
-"tail": -99.2,
+"tail": -97.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 10.0,
+"click": 11.1,
 "blip": 0
 },
 {
@@ -3844,5 +3854,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:oily": 2
+}
 }

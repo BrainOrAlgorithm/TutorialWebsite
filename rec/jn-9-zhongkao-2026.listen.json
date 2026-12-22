@@ -263,20 +263,24 @@
 "ps": "pɹˈIzᵻz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Prizes"
+"Next word. Prizes.",
+"Next word, prizes."
 ],
+"said": "p ɹ aɪ z ᵻ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.89,
-"peak": -7.7,
-"level": -22.1,
-"head": -68.5,
-"tail": -83.0,
+"peak": -5.7,
+"level": -22.2,
+"head": -62.5,
+"tail": -85.0,
 "floor": -102.4,
 "pause": 0.01,
-"click": 11.5,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -378,20 +382,24 @@
 "ps": "nˈOTəsᵻz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Notices"
+"Next word, notices.",
+"Next word. Notices."
 ],
+"said": "n oʊ ɾ ɪ s ᵻ z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.95,
-"peak": -8.4,
-"level": -22.1,
-"head": -66.4,
-"tail": -82.4,
+"peak": -6.5,
+"level": -22.0,
+"head": -61.0,
+"tail": -84.2,
 "floor": -102.4,
 "pause": 0.01,
-"click": 8.3,
+"click": 11.4,
 "blip": 0
 },
 {
@@ -1804,7 +1812,7 @@
 "kind": "s",
 "key": "3cc47eb2",
 "text": "In certain situations, high temperatures can even be deadly.",
-"ps": "ɪn sˈɜɹtn sˌɪʧəwˈAʃənz , hˈI tˈɛmpɹəʧəɹz kæn ˈivən bi dˈɛdli .",
+"ps": "ɪn sˈɜɹtᵊn sˌɪʧəwˈAʃənz , hˈI tˈɛmpɹəʧəɹz kæn ˈivən bi dˈɛdli .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -1812,15 +1820,18 @@
 "asr": [
 "In certain situations, high temperatures can even be deadly."
 ],
+"said": "ɪ n s ɜː t ə n s ɪ tʃ uː eɪ ʃ ə n z h aɪ t ɛ m p ɹ tʃ ɚ z k æ n iː v ə n b iː d ɛ d l i",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.76,
-"peak": -4.5,
+"dur": 3.8,
+"peak": -4.8,
 "level": -22.0,
-"head": -71.1,
-"tail": -86.2,
-"floor": -89.6,
-"pause": 0.33,
-"click": 18.0,
+"head": -70.4,
+"tail": -86.0,
+"floor": -89.9,
+"pause": 0.35,
+"click": 14.7,
 "blip": 0
 },
 {
@@ -2704,22 +2715,33 @@
 "key": "df010514",
 "text": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
 "ps": "mˈɪz lˈi : ʃˈʊɹ . jˌu kæn tɹˈI ðɪs smˈɑɹt bˈʊk bˈɑɹəwɪŋ ænd ɹᵻtˈɜɹnɪŋ sˈɪstəm .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Ms. Lee, sure, you can try this smart book borrowing and returning system."
 ],
+"said": "m ɪ z l i ʃ uː j uː k ə n t ɹ aɪ ð ɪ s s m ɑːɹ t b ʊ k b ɑːɹ ɹ oʊ ɪ ŋ æ n d ɹ ᵻ t ɜː n ɪ ŋ s ɪ s t ə m",
+"diff": [
+[
+"bˈɑɹəwɪŋ",
+3,
+"ə",
+"oʊ",
+-4.4
+]
+],
+"weak": 4.4,
 "bad": [],
 "dur": 4.56,
-"peak": -6.4,
+"peak": -6.1,
 "level": -21.9,
-"head": -62.1,
-"tail": -84.3,
+"head": -62.8,
+"tail": -84.6,
 "floor": -86.2,
 "pause": 0.42,
-"click": 29.6,
+"click": 32.8,
 "blip": 0
 },
 {
@@ -3531,7 +3553,7 @@
 "kind": "s",
 "key": "74acb105",
 "text": "With this idea, gardens in China certainly create pleasant environments.",
-"ps": "wˌɪð ðɪs Idˈiə , ɡˈɑɹdənz ɪn ʧˈInə sˈɜɹtnli kɹiˈAt plˈɛzᵊnt ənvˈIɹənmᵊnts .",
+"ps": "wˌɪð ðɪs Idˈiə , ɡˈɑɹdənz ɪn ʧˈInə sˈɜɹtᵊnli kɹiˈAt plˈɛzᵊnt ənvˈIɹənmᵊnts .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -3539,15 +3561,18 @@
 "asr": [
 "With this idea, gardens in China certainly create pleasant environments."
 ],
+"said": "w ɪ ð ð ɪ s aɪ d iː ɐ ɡ ɑːɹ d ə n z ɪ n tʃ aɪ n ɐ s ɜː t ə l i k ɹ iː eɪ t p l ɛ z ə n t ɛ n v aɪ ɹ ə m ə n t s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.33,
-"peak": -3.7,
-"level": -22.0,
-"head": -63.1,
-"tail": -87.1,
-"floor": -90.1,
-"pause": 0.37,
-"click": 20.4,
+"peak": -4.1,
+"level": -22.1,
+"head": -62.7,
+"tail": -86.7,
+"floor": -89.8,
+"pause": 0.4,
+"click": 21.0,
 "blip": 0
 },
 {
@@ -3807,7 +3832,7 @@
 "kind": "s",
 "key": "0b2ed033",
 "text": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
-"ps": "ˌIm ɹˈITɪŋ tə tˈɛl ju sˈʌmθˌɪŋ əbˈWt ðə fˈOTOz tˈITᵊld “ ʧˈæmpiənz hˈænd ɪn hˈænd ” .",
+"ps": "ˌIm ɹˈITɪŋ tə tˈɛl ju sˈʌmθˌɪŋ əbˈWt ðə fˈOTˌOz tˈITᵊld “ ʧˈæmpiənz hˈænd ɪn hˈænd ” .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -3815,15 +3840,18 @@
 "asr": [
 "I'm writing to tell you something about the photos titled, Champions Hand in Hand."
 ],
+"said": "aɪ m ɹ aɪ ɾ ɪ ŋ t ə t ɛ l j uː s ʌ m θ ɪ ŋ ɐ b aʊ t ð ə f oʊ t oʊ z t aɪ ɾ əl d tʃ æ m p i j ə n z h æ n d ɪ n h æ n d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.69,
+"dur": 4.77,
 "peak": -5.1,
-"level": -22.0,
-"head": -69.7,
+"level": -21.9,
+"head": -67.8,
 "tail": -85.6,
-"floor": -86.0,
+"floor": -86.4,
 "pause": 0.34,
-"click": 22.6,
+"click": 17.7,
 "blip": 0
 },
 {
@@ -3946,14 +3974,17 @@
 "key": "6f0430a7",
 "text": "Supporting each other, they crossed the finishing line side by side.",
 "ps": "səpˈɔɹTɪŋ ˈiʧ ˈʌðəɹ , ðA kɹˈɔst ðə fˈɪnɪʃɪŋ lˈIn sˈId bI sˈId .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.024,
 "asr": [
 "Supporting each other, they cross the finishing line side by side.",
 "Supporting each other, they cross the finishing line side by side."
 ],
+"said": "s ə p oːɹ ɾ ɪ ŋ iː tʃ ʌ ð ɚ ð eɪ k ɹ ɑː s t ð ə f ɪ n ɪ ʃ ɪ ŋ l aɪ n s aɪ d b aɪ s aɪ d",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.73,
 "peak": -7.2,
@@ -4110,20 +4141,24 @@
 "ps": "jˈɔɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Yours"
+"Next word. Yours.",
+"Next word. Yours."
 ],
+"said": "j oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -8.5,
-"level": -22.0,
-"head": -68.8,
-"tail": -82.2,
-"floor": -102.4,
+"dur": 0.81,
+"peak": -7.9,
+"level": -21.9,
+"head": -58.0,
+"tail": -82.8,
+"floor": -102.5,
 "pause": 0.01,
-"click": 8.1,
+"click": 11.0,
 "blip": 0
 },
 {
@@ -5880,6 +5915,7 @@
 "alt": {
 "s:18621aa1": 1,
 "s:dd32d9c8": 1,
-"s:2d83d3f9": 1
+"s:2d83d3f9": 1,
+"s:df010514": 5
 }
 }

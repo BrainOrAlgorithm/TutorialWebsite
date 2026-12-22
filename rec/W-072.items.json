@@ -98,7 +98,7 @@
    "pos": "adv.",
    "key": "when~021e3a39",
    "text": "When.",
-   "ps": "wˌɛn .",
+   "ps": "wˈɛn .",
    "file": "audio/w/when~021e3a39.opus"
   },
   {
@@ -107,7 +107,7 @@
    "pos": "conj.",
    "key": "when~021e3a39",
    "text": "When.",
-   "ps": "wˌɛn .",
+   "ps": "wˈɛn .",
    "file": "audio/w/when~021e3a39.opus"
   },
   {
@@ -179,7 +179,7 @@
    "pos": "adv.",
    "key": "where~91dad0f8",
    "text": "Where.",
-   "ps": "wˌɛɹ .",
+   "ps": "wˈɛɹ .",
    "file": "audio/w/where~91dad0f8.opus"
   },
   {
@@ -278,7 +278,7 @@
    "pos": "pron.",
    "key": "which~97bc1282",
    "text": "Which.",
-   "ps": "wˌɪʧ .",
+   "ps": "wˈɪʧ .",
    "file": "audio/w/which~97bc1282.opus"
   },
   {
@@ -287,7 +287,7 @@
    "pos": "pron. & adj.",
    "key": "which",
    "text": "which.",
-   "ps": "wˌɪʧ .",
+   "ps": "wˈɪʧ .",
    "file": "audio/w/which.opus"
   },
   {
@@ -296,7 +296,7 @@
    "pos": "adj.",
    "key": "which",
    "text": "which.",
-   "ps": "wˌɪʧ .",
+   "ps": "wˈɪʧ .",
    "file": "audio/w/which.opus"
   },
   {
@@ -305,7 +305,7 @@
    "pos": "adj. / pron.",
    "key": "which",
    "text": "which.",
-   "ps": "wˌɪʧ .",
+   "ps": "wˈɪʧ .",
    "file": "audio/w/which.opus"
   },
   {
@@ -323,7 +323,7 @@
    "pos": "conj.",
    "key": "while",
    "text": "while.",
-   "ps": "wˌIl .",
+   "ps": "wˈIl .",
    "file": "audio/w/while.opus"
   },
   {
@@ -332,7 +332,7 @@
    "pos": "",
    "key": "while",
    "text": "while.",
-   "ps": "wˌIl .",
+   "ps": "wˈIl .",
    "file": "audio/w/while.opus"
   },
   {
@@ -458,7 +458,7 @@
    "pos": "pron.",
    "key": "who~8d80552f",
    "text": "Who.",
-   "ps": "hˌu .",
+   "ps": "hˈu .",
    "file": "audio/w/who~8d80552f.opus"
   },
   {
@@ -494,7 +494,7 @@
    "pos": "",
    "key": "whose",
    "text": "whose.",
-   "ps": "hˌuz .",
+   "ps": "hˈuz .",
    "file": "audio/w/whose.opus"
   },
   {
@@ -503,7 +503,7 @@
    "pos": "adj. & pron.",
    "key": "whose",
    "text": "whose.",
-   "ps": "hˌuz .",
+   "ps": "hˈuz .",
    "file": "audio/w/whose.opus"
   },
   {
@@ -512,7 +512,7 @@
    "pos": "pron.",
    "key": "whose",
    "text": "whose.",
-   "ps": "hˌuz .",
+   "ps": "hˈuz .",
    "file": "audio/w/whose.opus"
   },
   {
@@ -521,7 +521,7 @@
    "pos": "adj.",
    "key": "whose",
    "text": "whose.",
-   "ps": "hˌuz .",
+   "ps": "hˈuz .",
    "file": "audio/w/whose.opus"
   },
   {
@@ -530,7 +530,7 @@
    "pos": "",
    "key": "whose~1e85ede6",
    "text": "Whose?",
-   "ps": "hˌuz ?",
+   "ps": "hˈuz ?",
    "file": "audio/w/whose~1e85ede6.opus"
   },
   {
@@ -539,7 +539,7 @@
    "pos": "adv.",
    "key": "why~7b8038d9",
    "text": "Why.",
-   "ps": "wˌI .",
+   "ps": "wˈI .",
    "file": "audio/w/why~7b8038d9.opus"
   },
   {
@@ -620,7 +620,7 @@
    "pos": "phr.",
    "key": "why-not",
    "text": "why not.",
-   "ps": "wˌI nˌɑt .",
+   "ps": "wˌI nˈɑt .",
    "file": "audio/w/why-not.opus"
   },
   {
@@ -1538,7 +1538,7 @@
    "pos": "prep.",
    "key": "with",
    "text": "with.",
-   "ps": "wɪð .",
+   "ps": "wˈɪð .",
    "file": "audio/w/with.opus"
   },
   {
@@ -1547,7 +1547,7 @@
    "pos": "",
    "key": "with",
    "text": "with.",
-   "ps": "wɪð .",
+   "ps": "wˈɪð .",
    "file": "audio/w/with.opus"
   },
   {

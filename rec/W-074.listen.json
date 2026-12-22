@@ -6,23 +6,26 @@
 "key": "xueye-lake~482c19f6",
 "text": "Xueye Lake.",
 "ps": "ʃwˌɛjˈɛ lˈAk .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.667,
 "asr": [
 "Next word, Shueya Lake.",
-"Next word, Shwelek."
+"Next word, Schwayelake."
 ],
+"said": "ʃ w ɛ j a l eɪ k",
+"diff": [],
+"weak": 3.6,
 "bad": [],
 "dur": 0.94,
-"peak": -7.5,
-"level": -21.9,
+"peak": -7.3,
+"level": -21.8,
 "head": -140.0,
-"tail": -83.2,
+"tail": -83.5,
 "floor": -140.0,
 "pause": 0.06,
-"click": 18.2,
+"click": 17.8,
 "blip": 0
 },
 {
@@ -196,8 +199,8 @@
 {
 "kind": "w",
 "key": "year-old~39226a83",
-"text": "...-year-old.",
-"ps": ". . . jˌɪɹˈOld .",
+"text": "year-old.",
+"ps": "jˌɪɹˈOld .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -206,15 +209,18 @@
 "Next word, year old.",
 "Next word, year-old."
 ],
+"said": "j ɪɹ ɹ oʊ l d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.94,
-"peak": -7.2,
-"level": -21.7,
+"dur": 0.84,
+"peak": -8.1,
+"level": -21.8,
 "head": -140.0,
-"tail": -83.5,
+"tail": -82.7,
 "floor": -140.0,
-"pause": 0.01,
-"click": 16.7,
+"pause": 0.02,
+"click": 19.7,
 "blip": 0
 },
 {
@@ -533,7 +539,7 @@
 "kind": "w",
 "key": "you",
 "text": "you.",
-"ps": "ju .",
+"ps": "jˈu .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -542,15 +548,18 @@
 "Next word, you.",
 "Next word, you."
 ],
+"said": "j uː",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.56,
-"peak": -9.3,
-"level": -22.0,
+"dur": 0.62,
+"peak": -8.5,
+"level": -21.5,
 "head": -140.0,
-"tail": -81.5,
+"tail": -80.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.5,
+"click": 9.7,
 "blip": 0
 },
 {
@@ -797,24 +806,27 @@
 "kind": "w",
 "key": "your",
 "text": "your.",
-"ps": "jʊɹ .",
+"ps": "jˈʊɹ .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word. Your.",
-"Next word, your."
+"Next word, you're."
 ],
+"said": "j uɨ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.61,
-"peak": -7.6,
-"level": -21.4,
+"dur": 0.67,
+"peak": -9.4,
+"level": -21.7,
 "head": -140.0,
-"tail": -77.8,
+"tail": -81.3,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.2,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -870,14 +882,17 @@
 "key": "yours-sincerely~00763683",
 "text": "Yours sincerely.",
 "ps": "jˈɔɹz sɪnsˈɪɹli .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, you're sincerely.",
 "Next Word Yours Sincerely"
 ],
+"said": "j oːɹ s ɪ n s ɪ l i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.2,
 "peak": -7.3,
@@ -966,14 +981,17 @@
 "key": "yuan",
 "text": "yuan.",
 "ps": "juˈɑn .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word, you won.",
 "Next word. Yuan."
 ],
+"said": "j uː w a n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.77,
 "peak": -9.6,
@@ -1115,18 +1133,29 @@
 "by": "",
 "near": 0.2,
 "asr": [
-"Next word, zong za.",
+"Next word, Zhongzi.",
 "Next word, zunze."
 ],
+"said": "tɕ onɡ5 ts iɑ5",
+"diff": [
+[
+"dzˌʊŋdzˈə",
+6,
+"ə",
+"iɑ5",
+-8.3
+]
+],
+"weak": 12.0,
 "bad": [],
 "dur": 0.86,
-"peak": -6.7,
+"peak": -6.8,
 "level": -21.8,
 "head": -140.0,
-"tail": -83.9,
+"tail": -84.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.6,
+"click": 15.0,
 "blip": 0
 },
 {
@@ -1178,5 +1207,8 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:xueye-lake~482c19f6": 5,
+"w:zongzi": 6
+}
 }

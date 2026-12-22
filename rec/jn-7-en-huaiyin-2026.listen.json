@@ -57,8 +57,11 @@
 "by": "small",
 "near": 0.0,
 "asr": [
-"cost, $3.50 a time."
+"cost $3.50 a time."
 ],
+"said": "k ɑː s t θ ɹ iː d ɑː l ɚ z æ n d f ɪ f t i s ɛ n s ɐ t aɪ m",
+"diff": [],
+"weak": 0,
 "bad": [
 "length"
 ],
@@ -199,6 +202,9 @@
 "asr": [
 "cost, $7.50 a time."
 ],
+"said": "k ɑː s t s ɛ v ə n d ɑː l ɚ z æ n d f ɪ f t i s ɛ n t s ɐ t aɪ m",
+"diff": [],
+"weak": 0,
 "bad": [
 "length"
 ],
@@ -286,14 +292,17 @@
 "key": "81286545",
 "text": "For more information, call school office at zero two three, nine two six six, one one nine two.",
 "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl skˈul ˈɔfəs æt zˈɪɹO tˈu θɹˈi , nˈIn tˈu sˈɪks sˈɪks , wˈʌn wˈʌn nˈIn tˈu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.242,
 "asr": [
 "For more information, call school office at 023-9266-1192.",
 "For more information, call school office at 023-9266-1192."
 ],
+"said": "f ɜː m oːɹ ɹ ɪ n f ɚ m eɪ ʃ ə n k ɑː l s k uː l ɑː f ɪ s æ t z iː ɹ oʊ t uː θ ɹ i n aɪ n t uː s ɪ k s ɪ k s w ʌ n w ʌ n n aɪ n t uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 6.13,
 "peak": -4.9,
@@ -2243,7 +2252,7 @@
 "kind": "s",
 "key": "34d9df5f",
 "text": "Xiao Ming sends Lin Huan a photo of a big snowman.",
-"ps": "ʃjˈW mˈiŋ sˈɛndz lˈin hwˈɑn ɐ fˈOTO ʌv ɐ bˈɪɡ snˈOmˌæn .",
+"ps": "ʃjˈW mˈiŋ sˈɛndz lˈin hwˈɑn ɐ fˈOTˌO ʌv ɐ bˈɪɡ snˈOmˌæn .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2251,15 +2260,18 @@
 "asr": [
 "Xiaoming sends Lin Huan, a photo of a big snowman."
 ],
+"said": "ʃ j aʊ l m ɪ ŋ s ɛ n d z l iː n h w a n ɐ f oʊ ɾ oʊ ʌ v ɐ b ɪ ɡ s n oʊ m æ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.37,
-"peak": -3.9,
-"level": -21.9,
-"head": -70.0,
-"tail": -86.8,
-"floor": -91.8,
-"pause": 0.29,
-"click": 19.2,
+"dur": 3.4,
+"peak": -6.0,
+"level": -22.1,
+"head": -75.5,
+"tail": -84.7,
+"floor": -91.0,
+"pause": 0.21,
+"click": 16.5,
 "blip": 0
 },
 {
@@ -2477,14 +2489,17 @@
 "key": "759b2667",
 "text": "Riding it is very fun!",
 "ps": "ɹˈIdɪŋ ɪt ɪz vˈɛɹi fˈʌn !",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.062,
 "asr": [
 "Writing it is very fun.",
 "Writing it is very fun."
 ],
+"said": "ɹ aɪ ɾ ɪ ŋ ɪ t ɪ z v ɛ ɹ i f ʌ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.53,
 "peak": -6.1,
@@ -2708,14 +2723,17 @@
 "key": "4413e549",
 "text": "A: That should be enough. And what snacks should we get?",
 "ps": "ˈA : ðˈæt ʃˌʊd bi ɪnˈʌf . ˌænd wˌʌt snˈæks ʃˌʊd wi ɡˈɛt ?",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.031,
 "asr": [
 "A, that should be enough, and what snack should we get?",
 "A. That should be enough, and what snack should we get?"
 ],
+"said": "eɪ ð æ t ʃ ə d b iː ɪ n ʌ f æ n w ʌ t s n æ k ʃ ə d w iː ɡ ɛ t",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.13,
 "peak": -8.0,
@@ -3126,20 +3144,24 @@
 "ps": "“ ɡɹˈAt ! ”",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Great!"
+"Next word, great.",
+"Next word. Great."
 ],
+"said": "ɡ ɹ eɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -8.9,
-"level": -21.9,
-"head": -65.1,
-"tail": -81.8,
-"floor": -102.4,
-"pause": 0.01,
-"click": 9.7,
+"dur": 0.76,
+"peak": -7.1,
+"level": -22.2,
+"head": -61.3,
+"tail": -83.7,
+"floor": -103.7,
+"pause": 0.03,
+"click": 6.5,
 "blip": 0
 },
 {
@@ -3747,20 +3769,24 @@
 "ps": "jˈɔɹz .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Yours"
+"Next word. Yours.",
+"Next word. Yours."
 ],
+"said": "j oʊ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -8.5,
-"level": -22.0,
-"head": -68.8,
-"tail": -82.2,
-"floor": -102.4,
+"dur": 0.81,
+"peak": -7.9,
+"level": -21.9,
+"head": -58.0,
+"tail": -82.8,
+"floor": -102.5,
 "pause": 0.01,
-"click": 8.1,
+"click": 11.0,
 "blip": 0
 },
 {
@@ -4228,7 +4254,7 @@
 "kind": "s",
 "key": "cd4b8ce0",
 "text": "I will send you some photos after the show.",
-"ps": "ˌI wɪl sˈɛnd ju sˌʌm fˈOTOz ˈæftəɹ ðə ʃˈO .",
+"ps": "ˌI wɪl sˈɛnd ju sˌʌm fˈOTˌOz ˈæftəɹ ðə ʃˈO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4236,15 +4262,18 @@
 "asr": [
 "I will send you some photos after the show."
 ],
+"said": "aɪ w əl l s ɛ n d j uː s ʌ m f oʊ ɾ oʊ z æ f t ɚ ð ə ʃ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.26,
-"peak": -4.5,
-"level": -22.1,
-"head": -70.5,
-"tail": -86.2,
-"floor": -97.9,
+"dur": 2.33,
+"peak": -3.5,
+"level": -22.0,
+"head": -71.4,
+"tail": -88.1,
+"floor": -98.2,
 "pause": 0.02,
-"click": 17.2,
+"click": 19.8,
 "blip": 0
 },
 {
@@ -5179,15 +5208,18 @@
 "asr": [
 "It's between the sports hall and the dining hall."
 ],
+"said": "ɪ t s b ɪ t w iː n ð ə s p ɔːɹ t s h ɑː l æ n d ð ə d aɪ n ɪ ŋ h l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.57,
-"peak": -6.7,
+"peak": -6.1,
 "level": -21.9,
-"head": -65.4,
-"tail": -84.0,
-"floor": -97.5,
-"pause": 0.16,
-"click": 16.3,
+"head": -65.3,
+"tail": -84.7,
+"floor": -97.8,
+"pause": 0.15,
+"click": 15.7,
 "blip": 0
 },
 {
@@ -5376,6 +5408,7 @@
 }
 ],
 "alt": {
-"s:d7cc221e": 2
+"s:d7cc221e": 2,
+"s:d67096f9": 2
 }
 }

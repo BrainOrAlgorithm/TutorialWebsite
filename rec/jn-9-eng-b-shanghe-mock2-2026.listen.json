@@ -73,25 +73,28 @@
 {
 "kind": "s",
 "key": "534d47aa",
-"text": "Steps:.",
-"ps": "stˈɛps : .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.6,
+"text": "Steps.",
+"ps": "stˈɛps .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
 "asr": [
-"ESTAPSA",
-"Estapsa."
+"Next word. Steps.",
+"Next word. Steps."
 ],
+"said": "s t ɛ p s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.85,
-"peak": -9.0,
+"dur": 0.76,
+"peak": -5.4,
 "level": -21.9,
-"head": -61.7,
-"tail": -81.7,
-"floor": -102.4,
-"pause": 0.01,
-"click": 7.8,
+"head": -62.4,
+"tail": -85.3,
+"floor": -103.4,
+"pause": 0.05,
+"click": 9.1,
 "blip": 0
 },
 {
@@ -235,8 +238,8 @@
 {
 "kind": "s",
 "key": "37163079",
-"text": "Science Principle:.",
-"ps": "sˈIəns pɹˈɪnsəpᵊl : .",
+"text": "Science Principle.",
+"ps": "sˈIəns pɹˈɪnsəpᵊl .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -244,15 +247,18 @@
 "asr": [
 "Science Principle."
 ],
+"said": "s aɪ ə n s p ɹ ɪ n s ɪ p əl",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.33,
-"peak": -6.9,
-"level": -22.2,
-"head": -62.9,
-"tail": -83.9,
-"floor": -101.5,
-"pause": 0.05,
-"click": 28.1,
+"dur": 1.28,
+"peak": -6.2,
+"level": -22.0,
+"head": -69.7,
+"tail": -84.5,
+"floor": -101.6,
+"pause": 0.06,
+"click": 18.4,
 "blip": 0
 },
 {
@@ -327,8 +333,8 @@
 {
 "kind": "s",
 "key": "d4f284b3",
-"text": "Safety Tips:.",
-"ps": "sˈAfti tˈɪps : .",
+"text": "Safety Tips.",
+"ps": "sˈAfti tˈɪps .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -336,15 +342,18 @@
 "asr": [
 "Safety tips."
 ],
+"said": "s eɪ f t i t ɪ p s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.14,
-"peak": -5.9,
-"level": -21.6,
-"head": -67.2,
-"tail": -84.9,
+"dur": 1.09,
+"peak": -5.5,
+"level": -21.8,
+"head": -70.3,
+"tail": -85.2,
 "floor": -101.8,
-"pause": 0.02,
-"click": 10.4,
+"pause": 0.03,
+"click": 12.2,
 "blip": 0
 },
 {
@@ -1526,23 +1535,27 @@
 "kind": "s",
 "key": "50d99212",
 "text": "Why?",
-"ps": "wˌI ?",
+"ps": "wˈI ?",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Why?"
+"Next word. Why?",
+"Next word. Why?"
 ],
+"said": "w aiɜ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.67,
-"peak": -9.7,
+"dur": 0.65,
+"peak": -8.2,
 "level": -22.1,
-"head": -68.9,
-"tail": -81.0,
+"head": -58.8,
+"tail": -82.5,
 "floor": -103.4,
 "pause": 0.01,
-"click": 7.7,
+"click": 14.5,
 "blip": 0
 },
 {
@@ -3211,14 +3224,17 @@
 "key": "e2043cd8",
 "text": "He kept calling a TV station to ask for a chance to show his riding skills.",
 "ps": "hˌi kˈɛpt kˈɔlɪŋ ɐ tˌivˈi stˈAʃən tʊ ˈæsk fɔɹ ɐ ʧˈæns tə ʃˈO hɪz ɹˈIdɪŋ skˈɪlz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.019,
 "asr": [
 "He kept calling a TV station to ask for a chance to show his writing skills.",
 "He kept calling a TV station to ask for a chance to show his writing skills."
 ],
+"said": "h iː k ɛ p t k ɑː l ɪ ŋ ɐ t iː v iː s t eɪ ʃ ə n t ə æ s k f ɜː ɹ ɐ tʃ æ n s t ə ʃ oʊ h ɪ z ɹ aɪ d ɪ ŋ s k ɪ l z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.67,
 "peak": -2.1,
@@ -4547,14 +4563,17 @@
 "key": "ffacfe78",
 "text": "My brother asked me why Grandpa looked so sad.",
 "ps": "mˌI bɹˈʌðəɹ ˈæskt mˌi wˌI ɡɹˈændpˌɑ lˈʊkt sˌO sˈæd .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.031,
 "asr": [
 "My brother asked me why grandpa looks so sad.",
 "My brother asked me why grandpa looks so sad."
 ],
+"said": "m aɪ b ɹ ʌ ð ɚ æ s t m i w aɪ ɡ ɹ æ n d p ɑː l ʊ k t s oʊ s æ d",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.79,
 "peak": -3.5,
@@ -5153,15 +5172,18 @@
 "asr": [
 "We walked to the park together after lunch."
 ],
+"said": "w iː w ɑː k t ə ð ə p ɑːɹ t ə ɡ ɛ ð ɚ ɹ æ f t ɚ l ʌ n tʃ",
+"diff": [],
+"weak": 3.1,
 "bad": [],
 "dur": 2.34,
-"peak": -3.1,
-"level": -21.9,
-"head": -60.0,
-"tail": -87.7,
-"floor": -99.4,
+"peak": -4.1,
+"level": -21.8,
+"head": -59.0,
+"tail": -86.7,
+"floor": -99.1,
 "pause": 0.04,
-"click": 23.5,
+"click": 21.9,
 "blip": 0
 },
 {
@@ -5672,6 +5694,6 @@
 }
 ],
 "alt": {
-"s:534d47aa": 1
+"s:2ac34a6f": 3
 }
 }

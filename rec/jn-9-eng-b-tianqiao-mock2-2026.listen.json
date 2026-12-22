@@ -146,20 +146,24 @@
 "ps": "əvˈɛnts .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Events"
+"Next word, events.",
+"Next word, events."
 ],
+"said": "ɪ v ɛ n t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.81,
-"peak": -9.7,
-"level": -22.2,
-"head": -61.5,
-"tail": -81.0,
-"floor": -102.4,
+"dur": 0.75,
+"peak": -5.5,
+"level": -22.0,
+"head": -82.7,
+"tail": -85.3,
+"floor": -104.3,
 "pause": 0.01,
-"click": 9.2,
+"click": 9.7,
 "blip": 0
 },
 {
@@ -238,21 +242,24 @@
 "ps": "tˈɪps .",
 "ok": true,
 "heard": true,
-"by": "medium",
+"by": "both",
 "near": 0.0,
 "asr": [
-"TIPSA",
-"TIPS"
+"Next word. Tips.",
+"Next word. Tips."
 ],
+"said": "t ɪ p s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.77,
-"peak": -7.1,
-"level": -21.9,
-"head": -71.1,
-"tail": -83.6,
+"dur": 0.67,
+"peak": -5.3,
+"level": -22.1,
+"head": -59.1,
+"tail": -85.4,
 "floor": -103.4,
-"pause": 0.01,
-"click": 8.8,
+"pause": 0.04,
+"click": 8.6,
 "blip": 0
 },
 {
@@ -331,20 +338,24 @@
 "ps": "sˈInˌʌp .",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"Sign up."
+"Next word. Sign up.",
+"Next word. Sign up."
 ],
+"said": "s aɪ n a p",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.79,
-"peak": -9.4,
-"level": -22.0,
-"head": -68.3,
-"tail": -81.3,
+"dur": 0.78,
+"peak": -5.3,
+"level": -21.9,
+"head": -62.1,
+"tail": -85.5,
 "floor": -103.4,
-"pause": 0.01,
-"click": 20.4,
+"pause": 0.07,
+"click": 23.5,
 "blip": 0
 },
 {
@@ -1643,23 +1654,26 @@
 "kind": "s",
 "key": "179bcde3",
 "text": "By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.",
-"ps": "bˌI ˈædɪŋ sˈɜɹtn pˈɑɹts ʌv ðə dˌiˌɛnˈA fɹʌm ɡlˈOɪŋ mˈʌʃɹˌumz tə təbˈækO plˈænts , ðə sˈIəntɪsts wɜɹ ˈAbᵊl tə kɹiˈAt plˈænts ðæt kʊd mˌAk ðɛɹ ˈOn lusˈɪfəɹənz jˈuzɪŋ ðɪs ˈæsəd .",
+"ps": "bˌI ˈædɪŋ sˈɜɹtᵊn pˈɑɹts ʌv ðə dˌiˌɛnˈA fɹʌm ɡlˈOɪŋ mˈʌʃɹˌumz tə təbˈækO plˈænts , ðə sˈIəntɪsts wɜɹ ˈAbᵊl tə kɹiˈAt plˈænts ðæt kʊd mˌAk ðɛɹ ˈOn lusˈɪfəɹənz jˈuzɪŋ ðɪs ˈæsəd .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"by adding certain parts of the DNA from glowing mushrooms to tobacco plants. The scientists were able to create plants that could make their own luciferins using this acid."
+"By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid."
 ],
+"said": "b aɪ æ d ɪ ŋ s ɜː t ə n p ɑːɹ t s ʌ v ð ə d iː ɛ n eɪ f ɹ ʌ m ɡ l oʊ ɪ ŋ m ʌ ʃ ɹ uː m z t ə t ə b æ k oʊ p l æ n t s ð ə s aɪ ə n t ɪ s t s w ɜː ɹ eɪ b əl t ə k ɹ iː eɪ t p l æ n t s ð æ t k ə d m eɪ k ð ɛ ɹ oʊ n l uː s ɪ f ɹ ə n z j uː z ɪ ŋ ð ɪ s æ s ɪ d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 10.66,
-"peak": -1.8,
-"level": -23.6,
-"head": -76.4,
-"tail": -88.9,
-"floor": -91.5,
+"dur": 10.64,
+"peak": -2.3,
+"level": -23.7,
+"head": -73.3,
+"tail": -88.4,
+"floor": -91.1,
 "pause": 0.54,
-"click": 26.9,
+"click": 29.0,
 "blip": 0
 },
 {
@@ -2633,13 +2647,24 @@
 "key": "5bdf07b3",
 "text": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
 "ps": "ɡˈId : jˈɛs . ðˌA ɹˈiʧt jˈʊɹəp θɹu ðə mˈɛɹətˌIm sˈɪlk ɹˈOd ɪn ðə fˌɪftˈinθ sˈɛnʧəɹi .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Guide? Yes. They reached Europe through the Maritime Silk Road in the 15th century."
 ],
+"said": "ɡ aɪ d j ɛ s ð eɪ ɹ iː tʃ t j ɔːɹ ɹ ʌ p θ ɹ uː ð ə m æ ɹ ɪ t aɪ m s ɪ l k ɹ oʊ d ɪ n ð ə f ɪ f t iː n θ s ɛ n tʃ ɚ ɹ i",
+"diff": [
+[
+"jˈʊɹəp",
+1,
+"ʊ",
+"j",
+-4.6
+]
+],
+"weak": 4.6,
 "bad": [],
 "dur": 4.97,
 "peak": -7.0,
@@ -5509,7 +5534,6 @@
 }
 ],
 "alt": {
-"s:edd82e1b": 2,
 "s:dbb816ae": 3
 }
 }

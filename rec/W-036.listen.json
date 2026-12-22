@@ -2477,24 +2477,27 @@
 "kind": "w",
 "key": "kindergarten",
 "text": "kindergarten.",
-"ps": "kˈɪndəɹɡˌɑɹtn .",
+"ps": "kˈɪndəɹɡˌɑɹtᵊn .",
 "ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word. Kindergarten",
-"Next Word Kindergarten"
+"Next word, kindergarten.",
+"Next word, Kindergarten."
 ],
+"said": "k ɪ n d ɚ ɡ ɑːɹ d ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.93,
-"peak": -5.8,
-"level": -21.9,
+"dur": 0.92,
+"peak": -5.3,
+"level": -22.1,
 "head": -140.0,
-"tail": -85.0,
+"tail": -85.5,
 "floor": -140.0,
-"pause": 0.02,
-"click": 23.6,
+"pause": 0.01,
+"click": 15.9,
 "blip": 0
 },
 {
@@ -2502,14 +2505,17 @@
 "key": "kindergartener",
 "text": "kindergartener.",
 "ps": "kˈɪndəɹɡˌɑɹtnəɹ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.077,
 "asr": [
 "Next word, kindergartner.",
 "Next word. Kindergartner."
 ],
+"said": "k ɪ n d ɚ ɡ ɑːɹ d n ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.96,
 "peak": -5.0,
@@ -2574,14 +2580,17 @@
 "key": "kinds",
 "text": "kinds.",
 "ps": "kˈIndz .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "medium",
+"by": "phones",
 "near": 0.0,
 "asr": [
 "Next word. Kynes.",
 "Next word Kinds"
 ],
+"said": "k aɪ n d z",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.74,
 "peak": -7.9,
@@ -2717,7 +2726,7 @@
 "kind": "w",
 "key": "kitten",
 "text": "kitten.",
-"ps": "kˈɪtn .",
+"ps": "kˈɪtᵊn .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -2726,15 +2735,18 @@
 "Next word. Kitten.",
 "Next word, kitten."
 ],
+"said": "k ɛ r ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.69,
-"peak": -7.8,
-"level": -21.8,
+"dur": 0.68,
+"peak": -6.5,
+"level": -21.6,
 "head": -140.0,
-"tail": -83.0,
+"tail": -84.2,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.0,
+"click": 14.0,
 "blip": 0
 },
 {
@@ -3366,7 +3378,7 @@
 "key": "kung-fu",
 "text": "kung fu.",
 "ps": "kˈʊŋ fˈu .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3374,15 +3386,26 @@
 "Next word, kung fu.",
 "Next word, kung fu."
 ],
+"said": "k ɔ ŋ f ø l",
+"diff": [
+[
+"fˈu",
+1,
+"u",
+"ø",
+-4.6
+]
+],
+"weak": 4.6,
 "bad": [],
 "dur": 0.79,
-"peak": -8.0,
-"level": -21.8,
+"peak": -8.1,
+"level": -21.9,
 "head": -140.0,
 "tail": -82.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.6,
+"click": 13.2,
 "blip": 0
 },
 {
@@ -3437,7 +3460,7 @@
 "kind": "w",
 "key": "label-as~5e004d3f",
 "text": "label something as something.",
-"ps": "lˈAbəl sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+"ps": "lˈAbəl sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
 "ok": true,
 "heard": true,
 "by": "both",
@@ -3446,15 +3469,18 @@
 "Next word, label something as something.",
 "Next word. Label something as something."
 ],
+"said": "l eɪ b əl s ʌ m θ ɪ ŋ æ z s ʌ m θ ɪ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.52,
-"peak": -8.0,
+"dur": 1.59,
+"peak": -6.5,
 "level": -21.9,
 "head": -140.0,
-"tail": -82.8,
-"floor": -110.7,
+"tail": -84.2,
+"floor": -110.6,
 "pause": 0.03,
-"click": 17.9,
+"click": 18.7,
 "blip": 0
 },
 {
@@ -4034,5 +4060,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:kung-fu": 8
+}
 }

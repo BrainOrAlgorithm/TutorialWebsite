@@ -303,8 +303,8 @@
 {
 "kind": "s",
 "key": "54480932",
-"text": "Sarah Green, an expert:.",
-"ps": "sˈɛɹə ɡɹˈin , ɐn ˈɛkspˌɜɹt : .",
+"text": "Sarah Green, an expert.",
+"ps": "sˈɛɹə ɡɹˈin , ɐn ˈɛkspˌɜɹt .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -312,15 +312,18 @@
 "asr": [
 "Sarah Green, an expert."
 ],
+"said": "s ɛ ɹ ɐ ɡ ɹ iː n ɐ n ɛ k s p ɚ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.68,
-"peak": -6.7,
-"level": -22.0,
-"head": -73.7,
-"tail": -84.0,
-"floor": -100.9,
-"pause": 0.04,
-"click": 26.2,
+"dur": 1.72,
+"peak": -5.8,
+"level": -21.9,
+"head": -73.2,
+"tail": -84.9,
+"floor": -100.8,
+"pause": 0.05,
+"click": 24.7,
 "blip": 0
 },
 {
@@ -1537,15 +1540,18 @@
 "asr": [
 "Most importantly, tourists should follow visiting rules and avoid hurting the rock layers."
 ],
+"said": "m oʊ s t ɪ m p oːɹ t ə n t l i t ɔːɹ ɹ ɪ s t ʃ ə d f ɑː l oʊ v ɪ z ɪ ɾ ɪ ŋ ɹ uː l z æ n d ɐ v oɪ d h ɜː ɾ ɪ ŋ ð ə ɹ ɑː k l eɪ ɚ z",
+"diff": [],
+"weak": 6.7,
 "bad": [],
 "dur": 5.45,
-"peak": -4.5,
+"peak": -4.2,
 "level": -22.0,
-"head": -69.6,
-"tail": -86.2,
-"floor": -86.6,
+"head": -68.0,
+"tail": -86.5,
+"floor": -86.9,
 "pause": 0.38,
-"click": 19.9,
+"click": 20.8,
 "blip": 0
 },
 {
@@ -1691,14 +1697,17 @@
 "key": "dc01e308",
 "text": "The AI looked at how often speakers used gestures that matched their message.",
 "ps": "ði ˈAˌI lˈʊkt æt hˌW ˈɔfᵊn spˈikəɹz jˈuzd ʤˈɛsʧəɹz ðæt mˈæʧt ðɛɹ mˈɛsɪʤ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.042,
 "asr": [
 "The AI looked at how often speakers use gestures that match their message.",
 "The AI looked at how often speakers use gestures that match their message."
 ],
+"said": "ð i eɪ aɪ l ʊ k t æ t h aʊ ɑː f t ə n s p iː k ɚ z j uː z d dʒ ɛ s tʃ ɚ z ð æ t m æ tʃ t ð ɛ m ɛ s ɪ dʒ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.55,
 "peak": -6.0,
@@ -2933,23 +2942,27 @@
 "kind": "s",
 "key": "e89c8d70",
 "text": "\"What?",
-"ps": "“ wˌʌt ?",
+"ps": "“ wˈʌt ?",
 "ok": true,
 "heard": true,
-"by": "small",
+"by": "both",
 "near": 0.0,
 "asr": [
-"What?"
+"Next word. What?",
+"Next word. What?"
 ],
+"said": "w ʌ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.74,
-"peak": -9.3,
-"level": -21.9,
-"head": -61.7,
-"tail": -81.4,
-"floor": -103.4,
-"pause": 0.01,
-"click": 13.9,
+"dur": 0.73,
+"peak": -8.7,
+"level": -22.1,
+"head": -58.2,
+"tail": -82.0,
+"floor": -103.6,
+"pause": 0.05,
+"click": 9.2,
 "blip": 0
 },
 {
@@ -4363,7 +4376,7 @@
 "kind": "s",
 "key": "7b6e44e9",
 "text": "There was nothing in the box but an old photo.",
-"ps": "ðˌɛɹ wʌz nˈʌθɪŋ ɪn ðə bˈɑks bˌʌt ɐn ˈOld fˈOTO .",
+"ps": "ðˌɛɹ wʌz nˈʌθɪŋ ɪn ðə bˈɑks bˌʌt ɐn ˈOld fˈOTˌO .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -4371,15 +4384,18 @@
 "asr": [
 "There was nothing in the box but an old photo."
 ],
+"said": "ð ɛ w ʌ z n ʌ θ ɪ ŋ ɪ n ð ə b ɑː k s b ʌ ɾ ɐ n oʊ l d f oʊ ɾ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.49,
-"peak": -7.7,
+"dur": 2.57,
+"peak": -7.5,
 "level": -21.9,
-"head": -59.1,
-"tail": -83.0,
-"floor": -95.2,
-"pause": 0.07,
-"click": 28.2,
+"head": -58.7,
+"tail": -83.2,
+"floor": -96.0,
+"pause": 0.12,
+"click": 27.2,
 "blip": 0
 },
 {
@@ -5425,7 +5441,7 @@
 "kind": "s",
 "key": "8fad63cc",
 "text": "She was drawing.",
-"ps": "ʃˌi wʌz dɹˈYŋ .",
+"ps": "ʃˌi wʌz dɹˈɔɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -5433,15 +5449,18 @@
 "asr": [
 "She was drawing."
 ],
+"said": "ʃ iː w ʌ z d ɹ aɪ ɪ ŋ",
+"diff": [],
+"weak": 3.8,
 "bad": [],
 "dur": 1.07,
-"peak": -6.8,
+"peak": -6.5,
 "level": -22.1,
-"head": -69.5,
-"tail": -84.0,
-"floor": -101.8,
+"head": -64.0,
+"tail": -84.2,
+"floor": -102.0,
 "pause": 0.02,
-"click": 7.9,
+"click": 7.6,
 "blip": 0
 },
 {
@@ -5631,6 +5650,7 @@
 }
 ],
 "alt": {
-"s:8184bf62": 2
+"s:8184bf62": 2,
+"s:e2fe14d2": 8
 }
 }
