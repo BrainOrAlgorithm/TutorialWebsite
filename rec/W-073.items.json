@@ -1,0 +1,2157 @@
+{
+ "id": "W-073",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "without",
+   "pos": "prep.",
+   "key": "without",
+   "text": "without.",
+   "ps": "wɪðˈWt .",
+   "file": "audio/w/without.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without",
+   "pos": "",
+   "key": "without",
+   "text": "without.",
+   "ps": "wɪðˈWt .",
+   "file": "audio/w/without.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without a second thought",
+   "pos": "phr.",
+   "key": "without-a-second-thought",
+   "text": "without a second thought.",
+   "ps": "wɪðˈWt ɐ sˈɛkənd θˈɔt .",
+   "file": "audio/w/without-a-second-thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without a second thought",
+   "pos": "",
+   "key": "without-a-second-thought",
+   "text": "without a second thought.",
+   "ps": "wɪðˈWt ɐ sˈɛkənd θˈɔt .",
+   "file": "audio/w/without-a-second-thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without a word",
+   "pos": "phr.",
+   "key": "without-a-word",
+   "text": "without a word.",
+   "ps": "wɪðˈWt ɐ wˈɜɹd .",
+   "file": "audio/w/without-a-word.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without doing",
+   "pos": "phr.",
+   "key": "without-doing",
+   "text": "without doing.",
+   "ps": "wɪðˈWt dˈuɪŋ .",
+   "file": "audio/w/without-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without doing",
+   "pos": "",
+   "key": "without-doing",
+   "text": "without doing.",
+   "ps": "wɪðˈWt dˈuɪŋ .",
+   "file": "audio/w/without-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without doing sth.",
+   "pos": "phr.",
+   "key": "without-doing-sth~bfa14719",
+   "text": "without doing something.",
+   "ps": "wɪðˈWt dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/without-doing-sth~bfa14719.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without doing sth",
+   "pos": "phr.",
+   "key": "without-doing-sth",
+   "text": "without doing something.",
+   "ps": "wɪðˈWt dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/without-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without doubt",
+   "pos": "phr.",
+   "key": "without-doubt",
+   "text": "without doubt.",
+   "ps": "wɪðˈWt dˈWt .",
+   "file": "audio/w/without-doubt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without hesitation",
+   "pos": "phr.",
+   "key": "without-hesitation",
+   "text": "without hesitation.",
+   "ps": "wɪðˈWt hˌɛzətˈAʃən .",
+   "file": "audio/w/without-hesitation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without knowing it",
+   "pos": "phr.",
+   "key": "without-knowing-it",
+   "text": "without knowing it.",
+   "ps": "wɪðˈWt nˈOɪŋ ɪt .",
+   "file": "audio/w/without-knowing-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without much thought",
+   "pos": "phr.",
+   "key": "without-much-thought",
+   "text": "without much thought.",
+   "ps": "wɪðˈWt mˈʌʧ θˈɔt .",
+   "file": "audio/w/without-much-thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without much thought",
+   "pos": "",
+   "key": "without-much-thought",
+   "text": "without much thought.",
+   "ps": "wɪðˈWt mˈʌʧ θˈɔt .",
+   "file": "audio/w/without-much-thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without realizing it",
+   "pos": "phr.",
+   "key": "without-realizing-it",
+   "text": "without realizing it.",
+   "ps": "wɪðˈWt ɹˈiəlˌIzɪŋ ɪt .",
+   "file": "audio/w/without-realizing-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without sb. around",
+   "pos": "phr.",
+   "key": "without-sb-around~96c97a9f",
+   "text": "without somebody around.",
+   "ps": "wɪðˈWt sˈʌmbədi əɹˈWnd .",
+   "file": "audio/w/without-sb-around~96c97a9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without stopping",
+   "pos": "phr.",
+   "key": "without-stopping",
+   "text": "without stopping.",
+   "ps": "wɪðˈWt stˈɑpɪŋ .",
+   "file": "audio/w/without-stopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without stopping",
+   "pos": "",
+   "key": "without-stopping",
+   "text": "without stopping.",
+   "ps": "wɪðˈWt stˈɑpɪŋ .",
+   "file": "audio/w/without-stopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without success",
+   "pos": "phr.",
+   "key": "without-success",
+   "text": "without success.",
+   "ps": "wɪðˈWt səksˈɛs .",
+   "file": "audio/w/without-success.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without success",
+   "pos": "",
+   "key": "without-success",
+   "text": "without success.",
+   "ps": "wɪðˈWt səksˈɛs .",
+   "file": "audio/w/without-success.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without thinking",
+   "pos": "phr.",
+   "key": "without-thinking",
+   "text": "without thinking.",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ .",
+   "file": "audio/w/without-thinking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without thinking twice",
+   "pos": "phr.",
+   "key": "without-thinking-twice",
+   "text": "without thinking twice.",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ twˈIs .",
+   "file": "audio/w/without-thinking-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without thinking twice",
+   "pos": "",
+   "key": "without-thinking-twice",
+   "text": "without thinking twice.",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ twˈIs .",
+   "file": "audio/w/without-thinking-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without warning",
+   "pos": "phr.",
+   "key": "without-warning",
+   "text": "without warning.",
+   "ps": "wɪðˈWt wˈɔɹnɪŋ .",
+   "file": "audio/w/without-warning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without warning",
+   "pos": "",
+   "key": "without-warning",
+   "text": "without warning.",
+   "ps": "wɪðˈWt wˈɔɹnɪŋ .",
+   "file": "audio/w/without-warning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "witness",
+   "pos": "v.",
+   "key": "witness",
+   "text": "witness.",
+   "ps": "wˈɪtnəs .",
+   "file": "audio/w/witness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "witness",
+   "pos": "",
+   "key": "witness",
+   "text": "witness.",
+   "ps": "wˈɪtnəs .",
+   "file": "audio/w/witness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woke",
+   "pos": "v.",
+   "key": "woke",
+   "text": "woke.",
+   "ps": "wˈOk .",
+   "file": "audio/w/woke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wolf",
+   "pos": "n.",
+   "key": "wolf",
+   "text": "wolf.",
+   "ps": "wˈʊlf .",
+   "file": "audio/w/wolf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wolf",
+   "pos": "",
+   "key": "wolf",
+   "text": "wolf.",
+   "ps": "wˈʊlf .",
+   "file": "audio/w/wolf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wolves",
+   "pos": "",
+   "key": "wolves",
+   "text": "wolves.",
+   "ps": "wˈʊlvz .",
+   "file": "audio/w/wolves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woman",
+   "pos": "n.",
+   "key": "woman",
+   "text": "woman.",
+   "ps": "wˈʊmən .",
+   "file": "audio/w/woman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "won",
+   "pos": "v.",
+   "key": "won",
+   "text": "won.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/won.opus"
+  },
+  {
+   "kind": "w",
+   "w": "won't = will not",
+   "pos": "",
+   "key": "won-t-will-not~7ef3ba7c",
+   "text": "won't = will not.",
+   "ps": "wOnt ˈikwᵊlz wɪl nˌɑt .",
+   "file": "audio/w/won-t-will-not~7ef3ba7c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder",
+   "pos": "n.",
+   "key": "wonder",
+   "text": "wonder.",
+   "ps": "wˈʌndəɹ .",
+   "file": "audio/w/wonder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder",
+   "pos": "v.",
+   "key": "wonder",
+   "text": "wonder.",
+   "ps": "wˈʌndəɹ .",
+   "file": "audio/w/wonder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder",
+   "pos": "",
+   "key": "wonder",
+   "text": "wonder.",
+   "ps": "wˈʌndəɹ .",
+   "file": "audio/w/wonder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder if",
+   "pos": "",
+   "key": "wonder-if",
+   "text": "wonder if.",
+   "ps": "wˈʌndəɹ ɪf .",
+   "file": "audio/w/wonder-if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder whether",
+   "pos": "",
+   "key": "wonder-whether",
+   "text": "wonder whether.",
+   "ps": "wˈʌndəɹ wˈɛðəɹ .",
+   "file": "audio/w/wonder-whether.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wondered",
+   "pos": "v.",
+   "key": "wondered",
+   "text": "wondered.",
+   "ps": "wˈʌndəɹd .",
+   "file": "audio/w/wondered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonderful",
+   "pos": "adj.",
+   "key": "wonderful",
+   "text": "wonderful.",
+   "ps": "wˈʌndəɹfᵊl .",
+   "file": "audio/w/wonderful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonderful",
+   "pos": "",
+   "key": "wonderful",
+   "text": "wonderful.",
+   "ps": "wˈʌndəɹfᵊl .",
+   "file": "audio/w/wonderful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonderfully",
+   "pos": "adv.",
+   "key": "wonderfully",
+   "text": "wonderfully.",
+   "ps": "wˈʌndəɹfᵊli .",
+   "file": "audio/w/wonderfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wondering",
+   "pos": "v.",
+   "key": "wondering",
+   "text": "wondering.",
+   "ps": "wˈʌndəɹɪŋ .",
+   "file": "audio/w/wondering.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wood",
+   "pos": "n.",
+   "key": "wood",
+   "text": "wood.",
+   "ps": "wˈʊd .",
+   "file": "audio/w/wood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woodcutter",
+   "pos": "n.",
+   "key": "woodcutter",
+   "text": "woodcutter.",
+   "ps": "wˈʊdkˌʌTəɹ .",
+   "file": "audio/w/woodcutter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wooded",
+   "pos": "adj.",
+   "key": "wooded",
+   "text": "wooded.",
+   "ps": "wˈʊdᵻd .",
+   "file": "audio/w/wooded.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wooden",
+   "pos": "adj.",
+   "key": "wooden",
+   "text": "wooden.",
+   "ps": "wˈʊdᵊn .",
+   "file": "audio/w/wooden.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wooden",
+   "pos": "",
+   "key": "wooden",
+   "text": "wooden.",
+   "ps": "wˈʊdᵊn .",
+   "file": "audio/w/wooden.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woodland",
+   "pos": "n.",
+   "key": "woodland",
+   "text": "woodland.",
+   "ps": "wˈʊdlənd .",
+   "file": "audio/w/woodland.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woodland",
+   "pos": "",
+   "key": "woodland",
+   "text": "woodland.",
+   "ps": "wˈʊdlənd .",
+   "file": "audio/w/woodland.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wool",
+   "pos": "n.",
+   "key": "wool",
+   "text": "wool.",
+   "ps": "wˈʊl .",
+   "file": "audio/w/wool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wool",
+   "pos": "",
+   "key": "wool",
+   "text": "wool.",
+   "ps": "wˈʊl .",
+   "file": "audio/w/wool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word",
+   "pos": "n.",
+   "key": "word",
+   "text": "word.",
+   "ps": "wˈɜɹd .",
+   "file": "audio/w/word.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word card",
+   "pos": "phr.",
+   "key": "word-card",
+   "text": "word card.",
+   "ps": "wˈɜɹd kˈɑɹd .",
+   "file": "audio/w/word-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word card",
+   "pos": "",
+   "key": "word-card",
+   "text": "word card.",
+   "ps": "wˈɜɹd kˈɑɹd .",
+   "file": "audio/w/word-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word for word",
+   "pos": "phr.",
+   "key": "word-for-word",
+   "text": "word for word.",
+   "ps": "wˈɜɹd fɔɹ wˈɜɹd .",
+   "file": "audio/w/word-for-word.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word for word",
+   "pos": "",
+   "key": "word-for-word",
+   "text": "word for word.",
+   "ps": "wˈɜɹd fɔɹ wˈɜɹd .",
+   "file": "audio/w/word-for-word.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word game",
+   "pos": "n.",
+   "key": "word-game",
+   "text": "word game.",
+   "ps": "wˈɜɹd ɡˈAm .",
+   "file": "audio/w/word-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word game",
+   "pos": "",
+   "key": "word-game",
+   "text": "word game.",
+   "ps": "wˈɜɹd ɡˈAm .",
+   "file": "audio/w/word-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word game",
+   "pos": "phr.",
+   "key": "word-game",
+   "text": "word game.",
+   "ps": "wˈɜɹd ɡˈAm .",
+   "file": "audio/w/word-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word list",
+   "pos": "n.",
+   "key": "word-list",
+   "text": "word list.",
+   "ps": "wˈɜɹd lˈɪst .",
+   "file": "audio/w/word-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word list",
+   "pos": "phr.",
+   "key": "word-list",
+   "text": "word list.",
+   "ps": "wˈɜɹd lˈɪst .",
+   "file": "audio/w/word-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "word list",
+   "pos": "",
+   "key": "word-list",
+   "text": "word list.",
+   "ps": "wˈɜɹd lˈɪst .",
+   "file": "audio/w/word-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wordplay",
+   "pos": "n.",
+   "key": "wordplay",
+   "text": "wordplay.",
+   "ps": "wˈɜɹdplˌA .",
+   "file": "audio/w/wordplay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wordplay",
+   "pos": "",
+   "key": "wordplay",
+   "text": "wordplay.",
+   "ps": "wˈɜɹdplˌA .",
+   "file": "audio/w/wordplay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "words",
+   "pos": "n.",
+   "key": "words",
+   "text": "words.",
+   "ps": "wˈɜɹdz .",
+   "file": "audio/w/words.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wordy",
+   "pos": "adj.",
+   "key": "wordy",
+   "text": "wordy.",
+   "ps": "wˈɜɹdi .",
+   "file": "audio/w/wordy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wordy",
+   "pos": "",
+   "key": "wordy",
+   "text": "wordy.",
+   "ps": "wˈɜɹdi .",
+   "file": "audio/w/wordy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "n.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "v.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work as",
+   "pos": "phr.",
+   "key": "work-as",
+   "text": "work as.",
+   "ps": "wˈɜɹk æz .",
+   "file": "audio/w/work-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work as",
+   "pos": "",
+   "key": "work-as",
+   "text": "work as.",
+   "ps": "wˈɜɹk æz .",
+   "file": "audio/w/work-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work as a team",
+   "pos": "phr.",
+   "key": "work-as-a-team",
+   "text": "work as a team.",
+   "ps": "wˈɜɹk æz ɐ tˈim .",
+   "file": "audio/w/work-as-a-team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work as a team",
+   "pos": "",
+   "key": "work-as-a-team",
+   "text": "work as a team.",
+   "ps": "wˈɜɹk æz ɐ tˈim .",
+   "file": "audio/w/work-as-a-team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work closely together",
+   "pos": "phr.",
+   "key": "work-closely-together",
+   "text": "work closely together.",
+   "ps": "wˈɜɹk klˈOsli təɡˈɛðəɹ .",
+   "file": "audio/w/work-closely-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work closely with",
+   "pos": "",
+   "key": "work-closely-with",
+   "text": "work closely with.",
+   "ps": "wˈɜɹk klˈOsli wɪð .",
+   "file": "audio/w/work-closely-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work closely with",
+   "pos": "phr.",
+   "key": "work-closely-with",
+   "text": "work closely with.",
+   "ps": "wˈɜɹk klˈOsli wɪð .",
+   "file": "audio/w/work-closely-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work for",
+   "pos": "",
+   "key": "work-for",
+   "text": "work for.",
+   "ps": "wˈɜɹk fɔɹ .",
+   "file": "audio/w/work-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work for",
+   "pos": "phr.",
+   "key": "work-for",
+   "text": "work for.",
+   "ps": "wˈɜɹk fɔɹ .",
+   "file": "audio/w/work-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work for sb.",
+   "pos": "phr.",
+   "key": "work-for-sb~3ae24742",
+   "text": "work for somebody.",
+   "ps": "wˈɜɹk fɔɹ sˈʌmbədi .",
+   "file": "audio/w/work-for-sb~3ae24742.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work hard",
+   "pos": "phr.",
+   "key": "work-hard",
+   "text": "work hard.",
+   "ps": "wˈɜɹk hˈɑɹd .",
+   "file": "audio/w/work-hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work hard",
+   "pos": "",
+   "key": "work-hard",
+   "text": "work hard.",
+   "ps": "wˈɜɹk hˈɑɹd .",
+   "file": "audio/w/work-hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work hard for",
+   "pos": "phr.",
+   "key": "work-hard-for",
+   "text": "work hard for.",
+   "ps": "wˈɜɹk hˈɑɹd fɔɹ .",
+   "file": "audio/w/work-hard-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work hard for",
+   "pos": "",
+   "key": "work-hard-for",
+   "text": "work hard for.",
+   "ps": "wˈɜɹk hˈɑɹd fɔɹ .",
+   "file": "audio/w/work-hard-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work hard to do",
+   "pos": "phr.",
+   "key": "work-hard-to-do",
+   "text": "work hard to do.",
+   "ps": "wˈɜɹk hˈɑɹd tə dˈu .",
+   "file": "audio/w/work-hard-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work harder, and ...",
+   "pos": "phr.",
+   "key": "work-harder-and~52cacaed",
+   "text": "work harder, and.",
+   "ps": "wˈɜɹk hˈɑɹdəɹ , ænd .",
+   "file": "audio/w/work-harder-and~52cacaed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work in groups",
+   "pos": "",
+   "key": "work-in-groups",
+   "text": "work in groups.",
+   "ps": "wˈɜɹk ɪn ɡɹˈups .",
+   "file": "audio/w/work-in-groups.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work in groups",
+   "pos": "phr.",
+   "key": "work-in-groups",
+   "text": "work in groups.",
+   "ps": "wˈɜɹk ɪn ɡɹˈups .",
+   "file": "audio/w/work-in-groups.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work in teams",
+   "pos": "phr.",
+   "key": "work-in-teams",
+   "text": "work in teams.",
+   "ps": "wˈɜɹk ɪn tˈimz .",
+   "file": "audio/w/work-in-teams.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work in the garden",
+   "pos": "phr.",
+   "key": "work-in-the-garden",
+   "text": "work in the garden.",
+   "ps": "wˈɜɹk ɪn ðə ɡˈɑɹdən .",
+   "file": "audio/w/work-in-the-garden.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work like magic",
+   "pos": "phr.",
+   "key": "work-like-magic",
+   "text": "work like magic.",
+   "ps": "wˈɜɹk lˈIk mˈæʤɪk .",
+   "file": "audio/w/work-like-magic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work of art",
+   "pos": "phr.",
+   "key": "work-of-art",
+   "text": "work of art.",
+   "ps": "wˈɜɹk ʌv ˈɑɹt .",
+   "file": "audio/w/work-of-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work of art",
+   "pos": "",
+   "key": "work-of-art",
+   "text": "work of art.",
+   "ps": "wˈɜɹk ʌv ˈɑɹt .",
+   "file": "audio/w/work-of-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work of art",
+   "pos": "n.",
+   "key": "work-of-art",
+   "text": "work of art.",
+   "ps": "wˈɜɹk ʌv ˈɑɹt .",
+   "file": "audio/w/work-of-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work on",
+   "pos": "phr.",
+   "key": "work-on",
+   "text": "work on.",
+   "ps": "wˈɜɹk ˌɔn .",
+   "file": "audio/w/work-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work on",
+   "pos": "",
+   "key": "work-on",
+   "text": "work on.",
+   "ps": "wˈɜɹk ˌɔn .",
+   "file": "audio/w/work-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work on a farm",
+   "pos": "phr.",
+   "key": "work-on-a-farm",
+   "text": "work on a farm.",
+   "ps": "wˈɜɹk ˌɔn ɐ fˈɑɹm .",
+   "file": "audio/w/work-on-a-farm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work on farms",
+   "pos": "",
+   "key": "work-on-farms",
+   "text": "work on farms.",
+   "ps": "wˈɜɹk ˌɔn fˈɑɹmz .",
+   "file": "audio/w/work-on-farms.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work on problems",
+   "pos": "",
+   "key": "work-on-problems",
+   "text": "work on problems.",
+   "ps": "wˈɜɹk ˌɔn pɹˈɑbləmz .",
+   "file": "audio/w/work-on-problems.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work one's way up to",
+   "pos": "phr.",
+   "key": "work-one-s-way-up-to~c4a0e227",
+   "text": "work one's way up to.",
+   "ps": "wˈɜɹk wˈʌnz wˈA ˌʌp tu .",
+   "file": "audio/w/work-one-s-way-up-to~c4a0e227.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work out",
+   "pos": "phr.",
+   "key": "work-out",
+   "text": "work out.",
+   "ps": "wˈɜɹk ˈWt .",
+   "file": "audio/w/work-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work out",
+   "pos": "",
+   "key": "work-out",
+   "text": "work out.",
+   "ps": "wˈɜɹk ˈWt .",
+   "file": "audio/w/work-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work out",
+   "pos": "v. phr.",
+   "key": "work-out",
+   "text": "work out.",
+   "ps": "wˈɜɹk ˈWt .",
+   "file": "audio/w/work-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work-related",
+   "pos": "adj.",
+   "key": "work-related~27b1f482",
+   "text": "work-related.",
+   "ps": "wˌɜɹkɹəlˈATᵻd .",
+   "file": "audio/w/work-related~27b1f482.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work together",
+   "pos": "phr.",
+   "key": "work-together",
+   "text": "work together.",
+   "ps": "wˈɜɹk təɡˈɛðəɹ .",
+   "file": "audio/w/work-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work together",
+   "pos": "",
+   "key": "work-together",
+   "text": "work together.",
+   "ps": "wˈɜɹk təɡˈɛðəɹ .",
+   "file": "audio/w/work-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work toward",
+   "pos": "phr.",
+   "key": "work-toward",
+   "text": "work toward.",
+   "ps": "wˈɜɹk tˈɔɹd .",
+   "file": "audio/w/work-toward.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work towards",
+   "pos": "phr.",
+   "key": "work-towards",
+   "text": "work towards.",
+   "ps": "wˈɜɹk tˈɔɹdz .",
+   "file": "audio/w/work-towards.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work trip",
+   "pos": "phr.",
+   "key": "work-trip",
+   "text": "work trip.",
+   "ps": "wˈɜɹk tɹˈɪp .",
+   "file": "audio/w/work-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work well",
+   "pos": "phr.",
+   "key": "work-well",
+   "text": "work well.",
+   "ps": "wˈɜɹk wˈɛl .",
+   "file": "audio/w/work-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work with",
+   "pos": "phr.",
+   "key": "work-with",
+   "text": "work with.",
+   "ps": "wˈɜɹk wɪð .",
+   "file": "audio/w/work-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workday",
+   "pos": "n.",
+   "key": "workday",
+   "text": "workday.",
+   "ps": "wˈɜɹkdˌA .",
+   "file": "audio/w/workday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worked",
+   "pos": "v.",
+   "key": "worked",
+   "text": "worked.",
+   "ps": "wˈɜɹkt .",
+   "file": "audio/w/worked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worker",
+   "pos": "n.",
+   "key": "worker",
+   "text": "worker.",
+   "ps": "wˈɜɹkəɹ .",
+   "file": "audio/w/worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worker",
+   "pos": "",
+   "key": "worker",
+   "text": "worker.",
+   "ps": "wˈɜɹkəɹ .",
+   "file": "audio/w/worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worker bee",
+   "pos": "phr.",
+   "key": "worker-bee",
+   "text": "worker bee.",
+   "ps": "wˈɜɹkəɹ bˈi .",
+   "file": "audio/w/worker-bee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worker bee",
+   "pos": "",
+   "key": "worker-bee",
+   "text": "worker bee.",
+   "ps": "wˈɜɹkəɹ bˈi .",
+   "file": "audio/w/worker-bee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workers",
+   "pos": "n.",
+   "key": "workers",
+   "text": "workers.",
+   "ps": "wˈɜɹkəɹz .",
+   "file": "audio/w/workers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working",
+   "pos": "n.",
+   "key": "working",
+   "text": "working.",
+   "ps": "wˈɜɹkɪŋ .",
+   "file": "audio/w/working.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working",
+   "pos": "v.",
+   "key": "working",
+   "text": "working.",
+   "ps": "wˈɜɹkɪŋ .",
+   "file": "audio/w/working.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working",
+   "pos": "adj.",
+   "key": "working",
+   "text": "working.",
+   "ps": "wˈɜɹkɪŋ .",
+   "file": "audio/w/working.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working-class",
+   "pos": "adj.",
+   "key": "working-class~20274e41",
+   "text": "working-class.",
+   "ps": "wˈɜɹkɪŋklˌæs .",
+   "file": "audio/w/working-class~20274e41.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working-class",
+   "pos": "",
+   "key": "working-class~20274e41",
+   "text": "working-class.",
+   "ps": "wˈɜɹkɪŋklˌæs .",
+   "file": "audio/w/working-class~20274e41.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working out",
+   "pos": "v. phr.",
+   "key": "working-out",
+   "text": "working out.",
+   "ps": "wˈɜɹkɪŋ ˈWt .",
+   "file": "audio/w/working-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "working parents",
+   "pos": "phr.",
+   "key": "working-parents",
+   "text": "working parents.",
+   "ps": "wˈɜɹkɪŋ pˈɛɹᵊnts .",
+   "file": "audio/w/working-parents.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workmate",
+   "pos": "n.",
+   "key": "workmate",
+   "text": "workmate.",
+   "ps": "wˈɜɹkmˌAt .",
+   "file": "audio/w/workmate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "works",
+   "pos": "n.",
+   "key": "works",
+   "text": "works.",
+   "ps": "wˈɜɹks .",
+   "file": "audio/w/works.opus"
+  },
+  {
+   "kind": "w",
+   "w": "works",
+   "pos": "",
+   "key": "works",
+   "text": "works.",
+   "ps": "wˈɜɹks .",
+   "file": "audio/w/works.opus"
+  },
+  {
+   "kind": "w",
+   "w": "works of art",
+   "pos": "phr.",
+   "key": "works-of-art",
+   "text": "works of art.",
+   "ps": "wˈɜɹks ʌv ˈɑɹt .",
+   "file": "audio/w/works-of-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "works of art",
+   "pos": "",
+   "key": "works-of-art",
+   "text": "works of art.",
+   "ps": "wˈɜɹks ʌv ˈɑɹt .",
+   "file": "audio/w/works-of-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workshop",
+   "pos": "n.",
+   "key": "workshop",
+   "text": "workshop.",
+   "ps": "wˈɜɹkʃˌɑp .",
+   "file": "audio/w/workshop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workshop",
+   "pos": "",
+   "key": "workshop",
+   "text": "workshop.",
+   "ps": "wˈɜɹkʃˌɑp .",
+   "file": "audio/w/workshop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "world",
+   "pos": "n.",
+   "key": "world",
+   "text": "world.",
+   "ps": "wˈɜɹld .",
+   "file": "audio/w/world.opus"
+  },
+  {
+   "kind": "w",
+   "w": "World Book Day",
+   "pos": "phr.",
+   "key": "world-book-day~e80f401e",
+   "text": "World Book Day.",
+   "ps": "wˈɜɹld bˈʊk dˈA .",
+   "file": "audio/w/world-book-day~e80f401e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "World Book Day",
+   "pos": "",
+   "key": "world-book-day~e80f401e",
+   "text": "World Book Day.",
+   "ps": "wˈɜɹld bˈʊk dˈA .",
+   "file": "audio/w/world-book-day~e80f401e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "World Health Organization",
+   "pos": "phr.",
+   "key": "world-health-organization~cd83d026",
+   "text": "World Health Organization.",
+   "ps": "wˈɜɹld hˈɛlθ ˌɔɹɡənəzˈAʃən .",
+   "file": "audio/w/world-health-organization~cd83d026.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worldwide",
+   "pos": "adv.",
+   "key": "worldwide",
+   "text": "worldwide.",
+   "ps": "wˈɜɹᵊldwˌId .",
+   "file": "audio/w/worldwide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worldwide",
+   "pos": "adj.",
+   "key": "worldwide",
+   "text": "worldwide.",
+   "ps": "wˈɜɹᵊldwˌId .",
+   "file": "audio/w/worldwide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worn",
+   "pos": "adj.",
+   "key": "worn",
+   "text": "worn.",
+   "ps": "wˈɔɹn .",
+   "file": "audio/w/worn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worn",
+   "pos": "",
+   "key": "worn",
+   "text": "worn.",
+   "ps": "wˈɔɹn .",
+   "file": "audio/w/worn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worried",
+   "pos": "adj.",
+   "key": "worried",
+   "text": "worried.",
+   "ps": "wˈɜɹid .",
+   "file": "audio/w/worried.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worried",
+   "pos": "",
+   "key": "worried",
+   "text": "worried.",
+   "ps": "wˈɜɹid .",
+   "file": "audio/w/worried.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worried",
+   "pos": "v.",
+   "key": "worried",
+   "text": "worried.",
+   "ps": "wˈɜɹid .",
+   "file": "audio/w/worried.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worried about",
+   "pos": "v. phr.",
+   "key": "worried-about",
+   "text": "worried about.",
+   "ps": "wˈɜɹid əbˈWt .",
+   "file": "audio/w/worried-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worriedly",
+   "pos": "adv.",
+   "key": "worriedly",
+   "text": "worriedly.",
+   "ps": "wˈɜɹidli .",
+   "file": "audio/w/worriedly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worriedly",
+   "pos": "",
+   "key": "worriedly",
+   "text": "worriedly.",
+   "ps": "wˈɜɹidli .",
+   "file": "audio/w/worriedly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worries",
+   "pos": "n.",
+   "key": "worries",
+   "text": "worries.",
+   "ps": "wˈɜɹiz .",
+   "file": "audio/w/worries.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry",
+   "pos": "n.",
+   "key": "worry",
+   "text": "worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry",
+   "pos": "",
+   "key": "worry",
+   "text": "worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry",
+   "pos": "v.",
+   "key": "worry",
+   "text": "worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry about",
+   "pos": "phr.",
+   "key": "worry-about",
+   "text": "worry about.",
+   "ps": "wˈɜɹi əbˈWt .",
+   "file": "audio/w/worry-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry about",
+   "pos": "",
+   "key": "worry-about",
+   "text": "worry about.",
+   "ps": "wˈɜɹi əbˈWt .",
+   "file": "audio/w/worry-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry about",
+   "pos": "v. phr.",
+   "key": "worry-about",
+   "text": "worry about.",
+   "ps": "wˈɜɹi əbˈWt .",
+   "file": "audio/w/worry-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worrying",
+   "pos": "n.",
+   "key": "worrying",
+   "text": "worrying.",
+   "ps": "wˈɜɹiɪŋ .",
+   "file": "audio/w/worrying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worrying",
+   "pos": "adj.",
+   "key": "worrying",
+   "text": "worrying.",
+   "ps": "wˈɜɹiɪŋ .",
+   "file": "audio/w/worrying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worrying",
+   "pos": "v.",
+   "key": "worrying",
+   "text": "worrying.",
+   "ps": "wˈɜɹiɪŋ .",
+   "file": "audio/w/worrying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worrying about",
+   "pos": "v. phr.",
+   "key": "worrying-about",
+   "text": "worrying about.",
+   "ps": "wˈɜɹiɪŋ əbˈWt .",
+   "file": "audio/w/worrying-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worse",
+   "pos": "",
+   "key": "worse",
+   "text": "worse.",
+   "ps": "wˈɜɹs .",
+   "file": "audio/w/worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worse",
+   "pos": "adj.",
+   "key": "worse",
+   "text": "worse.",
+   "ps": "wˈɜɹs .",
+   "file": "audio/w/worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worse and worse",
+   "pos": "phr.",
+   "key": "worse-and-worse",
+   "text": "worse and worse.",
+   "ps": "wˈɜɹs ænd wˈɜɹs .",
+   "file": "audio/w/worse-and-worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worse and worse",
+   "pos": "",
+   "key": "worse-and-worse",
+   "text": "worse and worse.",
+   "ps": "wˈɜɹs ænd wˈɜɹs .",
+   "file": "audio/w/worse-and-worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worsen",
+   "pos": "v.",
+   "key": "worsen",
+   "text": "worsen.",
+   "ps": "wˈɜɹsᵊn .",
+   "file": "audio/w/worsen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worst",
+   "pos": "adj.",
+   "key": "worst",
+   "text": "worst.",
+   "ps": "wˈɜɹst .",
+   "file": "audio/w/worst.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worth",
+   "pos": "adj.",
+   "key": "worth",
+   "text": "worth.",
+   "ps": "wˈɜɹθ .",
+   "file": "audio/w/worth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worth",
+   "pos": "n.",
+   "key": "worth",
+   "text": "worth.",
+   "ps": "wˈɜɹθ .",
+   "file": "audio/w/worth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worth",
+   "pos": "",
+   "key": "worth",
+   "text": "worth.",
+   "ps": "wˈɜɹθ .",
+   "file": "audio/w/worth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worthwhile",
+   "pos": "",
+   "key": "worthwhile",
+   "text": "worthwhile.",
+   "ps": "wˌɜɹθhwˈIl .",
+   "file": "audio/w/worthwhile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worthwhile",
+   "pos": "adj.",
+   "key": "worthwhile",
+   "text": "worthwhile.",
+   "ps": "wˌɜɹθhwˈIl .",
+   "file": "audio/w/worthwhile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would",
+   "pos": "v.",
+   "key": "would",
+   "text": "would.",
+   "ps": "wˈʊd .",
+   "file": "audio/w/would.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would",
+   "pos": "modal v.",
+   "key": "would",
+   "text": "would.",
+   "ps": "wˈʊd .",
+   "file": "audio/w/would.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like",
+   "pos": "phr.",
+   "key": "would-like",
+   "text": "would like.",
+   "ps": "wʊd lˈIk .",
+   "file": "audio/w/would-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like",
+   "pos": "",
+   "key": "would-like",
+   "text": "would like.",
+   "ps": "wʊd lˈIk .",
+   "file": "audio/w/would-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like sb to do sth",
+   "pos": "phr.",
+   "key": "would-like-sb-to-do-sth",
+   "text": "would like somebody to do something.",
+   "ps": "wʊd lˈIk sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-like-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like sth. to be",
+   "pos": "phr.",
+   "key": "would-like-sth-to-be~7907272c",
+   "text": "would like something to be.",
+   "ps": "wʊd lˈIk sˈʌmθˌɪŋ tə bˈi .",
+   "file": "audio/w/would-like-sth-to-be~7907272c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to",
+   "pos": "phr.",
+   "key": "would-like-to",
+   "text": "would like to.",
+   "ps": "wʊd lˈIk tu .",
+   "file": "audio/w/would-like-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to",
+   "pos": "",
+   "key": "would-like-to",
+   "text": "would like to.",
+   "ps": "wʊd lˈIk tu .",
+   "file": "audio/w/would-like-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to do",
+   "pos": "phr.",
+   "key": "would-like-to-do",
+   "text": "would like to do.",
+   "ps": "wʊd lˈIk tə dˈu .",
+   "file": "audio/w/would-like-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to do",
+   "pos": "",
+   "key": "would-like-to-do",
+   "text": "would like to do.",
+   "ps": "wʊd lˈIk tə dˈu .",
+   "file": "audio/w/would-like-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to do sth.",
+   "pos": "",
+   "key": "would-like-to-do-sth~e6a1561c",
+   "text": "would like to do something.",
+   "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-like-to-do-sth~e6a1561c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to do sth.",
+   "pos": "phr.",
+   "key": "would-like-to-do-sth~e6a1561c",
+   "text": "would like to do something.",
+   "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-like-to-do-sth~e6a1561c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like to do sth",
+   "pos": "phr.",
+   "key": "would-like-to-do-sth",
+   "text": "would like to do something.",
+   "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-like-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would love to do",
+   "pos": "phr.",
+   "key": "would-love-to-do",
+   "text": "would love to do.",
+   "ps": "wʊd lˈʌv tə dˈu .",
+   "file": "audio/w/would-love-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would rather ... than ...",
+   "pos": "phr.",
+   "key": "would-rather-than~d749f627",
+   "text": "would rather something than something.",
+   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-rather-than~d749f627.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would rather ... than ...",
+   "pos": "",
+   "key": "would-rather-than~d749f627",
+   "text": "would rather something than something.",
+   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-rather-than~d749f627.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like ...?",
+   "pos": "",
+   "key": "would-you-like~2c0d98d3",
+   "text": "Would you like something?",
+   "ps": "wˌʊd ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like~2c0d98d3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would you like ...?",
+   "pos": "phr.",
+   "key": "would-you-like~14086033",
+   "text": "would you like something?",
+   "ps": "wʊd ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like~14086033.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to …?",
+   "pos": "",
+   "key": "would-you-like-to~47cff706",
+   "text": "Would you like to?",
+   "ps": "wˌʊd ju lˈIk tu ?",
+   "file": "audio/w/would-you-like-to~47cff706.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to ...?",
+   "pos": "",
+   "key": "would-you-like-to~92c21af0",
+   "text": "Would you like to?",
+   "ps": "wˌʊd ju lˈIk tu ?",
+   "file": "audio/w/would-you-like-to~92c21af0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to be my friend?",
+   "pos": "",
+   "key": "would-you-like-to-be-my-friend~08860a4d",
+   "text": "Would you like to be my friend?",
+   "ps": "wˌʊd ju lˈIk tə bi mI fɹˈɛnd ?",
+   "file": "audio/w/would-you-like-to-be-my-friend~08860a4d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to do ...?",
+   "pos": "phr.",
+   "key": "would-you-like-to-do~7ffbc095",
+   "text": "Would you like to do something?",
+   "ps": "wˌʊd ju lˈIk tə dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like-to-do~7ffbc095.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to do sth?",
+   "pos": "phr.",
+   "key": "would-you-like-to-do-sth~950688e0",
+   "text": "Would you like to do something?",
+   "ps": "wˌʊd ju lˈIk tə dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like-to-do-sth~950688e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you like to do sth.?",
+   "pos": "phr.",
+   "key": "would-you-like-to-do-sth~f8738e94",
+   "text": "Would you like to do something?",
+   "ps": "wˌʊd ju lˈIk tə dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like-to-do-sth~f8738e94.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Would you please do sth?",
+   "pos": "phr.",
+   "key": "would-you-please-do-sth~6ebfcb84",
+   "text": "Would you please do something?",
+   "ps": "wˌʊd ju plˈiz dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-please-do-sth~6ebfcb84.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wouldn't",
+   "pos": "v.",
+   "key": "wouldn-t~31e488f7",
+   "text": "wouldn't.",
+   "ps": "wˈʊdᵊnt .",
+   "file": "audio/w/wouldn-t~31e488f7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wound",
+   "pos": "n.",
+   "key": "wound",
+   "text": "wound.",
+   "ps": "wˈund .",
+   "file": "audio/w/wound.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wounds",
+   "pos": "n.",
+   "key": "wounds",
+   "text": "wounds.",
+   "ps": "wˈundz .",
+   "file": "audio/w/wounds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wow",
+   "pos": "interj.",
+   "key": "wow",
+   "text": "wow.",
+   "ps": "wˈW .",
+   "file": "audio/w/wow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrap",
+   "pos": "v.",
+   "key": "wrap",
+   "text": "wrap.",
+   "ps": "ɹˈæp .",
+   "file": "audio/w/wrap.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrapper",
+   "pos": "n.",
+   "key": "wrapper",
+   "text": "wrapper.",
+   "ps": "ɹˈæpəɹ .",
+   "file": "audio/w/wrapper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrapper",
+   "pos": "",
+   "key": "wrapper",
+   "text": "wrapper.",
+   "ps": "ɹˈæpəɹ .",
+   "file": "audio/w/wrapper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wreck",
+   "pos": "n.",
+   "key": "wreck",
+   "text": "wreck.",
+   "ps": "ɹˈɛk .",
+   "file": "audio/w/wreck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wreck",
+   "pos": "",
+   "key": "wreck",
+   "text": "wreck.",
+   "ps": "ɹˈɛk .",
+   "file": "audio/w/wreck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrinkle",
+   "pos": "n.",
+   "key": "wrinkle",
+   "text": "wrinkle.",
+   "ps": "ɹˈɪŋkᵊl .",
+   "file": "audio/w/wrinkle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrinkle",
+   "pos": "",
+   "key": "wrinkle",
+   "text": "wrinkle.",
+   "ps": "ɹˈɪŋkᵊl .",
+   "file": "audio/w/wrinkle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write",
+   "pos": "v.",
+   "key": "write",
+   "text": "write.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/write.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write about",
+   "pos": "phr.",
+   "key": "write-about",
+   "text": "write about.",
+   "ps": "ɹˈIt əbˈWt .",
+   "file": "audio/w/write-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write back",
+   "pos": "phr.",
+   "key": "write-back",
+   "text": "write back.",
+   "ps": "ɹˈIt bˈæk .",
+   "file": "audio/w/write-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write back",
+   "pos": "",
+   "key": "write-back",
+   "text": "write back.",
+   "ps": "ɹˈIt bˈæk .",
+   "file": "audio/w/write-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write down",
+   "pos": "phr.",
+   "key": "write-down",
+   "text": "write down.",
+   "ps": "ɹˈIt dˌWn .",
+   "file": "audio/w/write-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write down",
+   "pos": "",
+   "key": "write-down",
+   "text": "write down.",
+   "ps": "ɹˈIt dˌWn .",
+   "file": "audio/w/write-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write down",
+   "pos": "v. phr.",
+   "key": "write-down",
+   "text": "write down.",
+   "ps": "ɹˈIt dˌWn .",
+   "file": "audio/w/write-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write it down",
+   "pos": "",
+   "key": "write-it-down",
+   "text": "write it down.",
+   "ps": "ɹˈIt ɪt dˌWn .",
+   "file": "audio/w/write-it-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write letters to sb",
+   "pos": "phr.",
+   "key": "write-letters-to-sb",
+   "text": "write letters to somebody.",
+   "ps": "ɹˈIt lˈɛTəɹz tə sˈʌmbədi .",
+   "file": "audio/w/write-letters-to-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write … on …",
+   "pos": "phr.",
+   "key": "write-on~372f8e75",
+   "text": "write something on something.",
+   "ps": "ɹˈIt sˈʌmθˌɪŋ ˌɔn sˈʌmθˌɪŋ .",
+   "file": "audio/w/write-on~372f8e75.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write out",
+   "pos": "phr.",
+   "key": "write-out",
+   "text": "write out.",
+   "ps": "ɹˈIt ˈWt .",
+   "file": "audio/w/write-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write to",
+   "pos": "phr.",
+   "key": "write-to",
+   "text": "write to.",
+   "ps": "ɹˈIt tu .",
+   "file": "audio/w/write-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write to sb",
+   "pos": "phr.",
+   "key": "write-to-sb",
+   "text": "write to somebody.",
+   "ps": "ɹˈIt tə sˈʌmbədi .",
+   "file": "audio/w/write-to-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write to sb.",
+   "pos": "phr.",
+   "key": "write-to-sb~1309987c",
+   "text": "write to somebody.",
+   "ps": "ɹˈIt tə sˈʌmbədi .",
+   "file": "audio/w/write-to-sb~1309987c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write to sb.",
+   "pos": "",
+   "key": "write-to-sb~1309987c",
+   "text": "write to somebody.",
+   "ps": "ɹˈIt tə sˈʌmbədi .",
+   "file": "audio/w/write-to-sb~1309987c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write to sb",
+   "pos": "",
+   "key": "write-to-sb",
+   "text": "write to somebody.",
+   "ps": "ɹˈIt tə sˈʌmbədi .",
+   "file": "audio/w/write-to-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write—wrote",
+   "pos": "",
+   "key": "write-wrote~35bbb377",
+   "text": "write—wrote.",
+   "ps": "ɹˈIt — ɹˈOt .",
+   "file": "audio/w/write-wrote~35bbb377.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writer",
+   "pos": "n.",
+   "key": "writer",
+   "text": "writer.",
+   "ps": "ɹˈITəɹ .",
+   "file": "audio/w/writer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writer",
+   "pos": "",
+   "key": "writer",
+   "text": "writer.",
+   "ps": "ɹˈITəɹ .",
+   "file": "audio/w/writer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writes",
+   "pos": "v.",
+   "key": "writes",
+   "text": "writes.",
+   "ps": "ɹˈIts .",
+   "file": "audio/w/writes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing",
+   "pos": "n.",
+   "key": "writing",
+   "text": "writing.",
+   "ps": "ɹˈITɪŋ .",
+   "file": "audio/w/writing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing brush",
+   "pos": "n.",
+   "key": "writing-brush",
+   "text": "writing brush.",
+   "ps": "ɹˈITɪŋ bɹˈʌʃ .",
+   "file": "audio/w/writing-brush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing brush",
+   "pos": "",
+   "key": "writing-brush",
+   "text": "writing brush.",
+   "ps": "ɹˈITɪŋ bɹˈʌʃ .",
+   "file": "audio/w/writing-brush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing style",
+   "pos": "n.",
+   "key": "writing-style",
+   "text": "writing style.",
+   "ps": "ɹˈITɪŋ stˈIl .",
+   "file": "audio/w/writing-style.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writings",
+   "pos": "n.",
+   "key": "writings",
+   "text": "writings.",
+   "ps": "ɹˈITɪŋz .",
+   "file": "audio/w/writings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "written",
+   "pos": "adj.",
+   "key": "written",
+   "text": "written.",
+   "ps": "ɹˈɪtn .",
+   "file": "audio/w/written.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrong",
+   "pos": "adj.",
+   "key": "wrong",
+   "text": "wrong.",
+   "ps": "ɹˈɔŋ .",
+   "file": "audio/w/wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrong",
+   "pos": "adv.",
+   "key": "wrong",
+   "text": "wrong.",
+   "ps": "ɹˈɔŋ .",
+   "file": "audio/w/wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrong",
+   "pos": "n.",
+   "key": "wrong",
+   "text": "wrong.",
+   "ps": "ɹˈɔŋ .",
+   "file": "audio/w/wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrote",
+   "pos": "v.",
+   "key": "wrote",
+   "text": "wrote.",
+   "ps": "ɹˈOt .",
+   "file": "audio/w/wrote.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Wushu Performance",
+   "pos": "",
+   "key": "wushu-performance~22e99c03",
+   "text": "Wushu Performance.",
+   "ps": "wˈuʃu pəɹfˈɔɹməns .",
+   "file": "audio/w/wushu-performance~22e99c03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Wushu Performance",
+   "pos": "phr.",
+   "key": "wushu-performance~22e99c03",
+   "text": "Wushu Performance.",
+   "ps": "wˈuʃu pəɹfˈɔɹməns .",
+   "file": "audio/w/wushu-performance~22e99c03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "X-ray X",
+   "pos": "",
+   "key": "x-ray-x~203c4aaa",
+   "text": "X-ray X.",
+   "ps": "ˈɛksɹˌA ˈɛks",
+   "file": "audio/w/x-ray-x~203c4aaa.opus"
+  }
+ ]
+}
