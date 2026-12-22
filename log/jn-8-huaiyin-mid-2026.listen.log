@@ -1,0 +1,14 @@
+jn-8-huaiyin-mid-2026: 256 clips, 247 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-8-huaiyin-mid-2026: clips 256 first 247 other seed 0 left 9
+LEFT s f339fec7 | Mr Cheng, in his 30s, doesn't like making plans. | Mr. Chung, in his 30s, doesn't like making plans. / Mr. Chung, in his 30s, doesn't like making plans. | 0.026 []
+LEFT s 9e274b14 | Unlike Cheng, 22-year-old Sun is not sure of the blind box travel. | Unlike Chung, 22-year-old son is not sure of the blind box travel. / Unlike Chung, a 22-year-old son is not sure of the blind box travel. | 0.039 []
+LEFT s edd60d52 | I really don't like the feeling of losing control," says Mrs Sun. | I really don't like the feeling of losing control," says Mrs. Swen. / I really don't like the feeling of losing control," says Mrs. Swin. | 0.045 []
+LEFT s 4ebb41af | Yaming: Hi, Chen Jie. Did you do anything interesting? | Yaming Haichunjia, did you do anything interesting? / Yaming Hai Chenjia, did you do anything interesting? | 0.059 []
+LEFT s 3a816e7a | Chen Jie: Yes, I watched The Animal World last night and learnt a lot of knowledge. | Chen Jie? Yes. I watched the animal world last night and learned a lot of knowledge. / Chen Jie, yes, I watched the animal world last night and learned a lot of knowledge. | 0.02 []
+LEFT s dfc02169 | Chen Jie: Sure! | Chenjia, sure. / Chenjia sure | 0.25 []
+LEFT s 9772bd39 | Chen Jie: It's my pleasure. | Chen Jia, it's my pleasure. / Chenjia, it's my pleasure. | 0.125 []
+LEFT s 5e178cde | When Mum tasted the noodles, she gave me a sweet smile and said, "They're the best I've ever had!" | When mom tasted the noodles, she gave me a sweet smile and said, they're the best I've ever had. / When mom tasted the noodles, she gave me a sweet smile and said, they're the best I've ever had. | 0.017 []
+LEFT s 2f4b1aa5 | Four boys from our class joined the team. | Four boys from our class join the team. / Four boys from our class join the team. | 0.038 []
