@@ -1,0 +1,159 @@
+{
+ "id": "R-015",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "by one's side",
+   "pos": "phr.",
+   "key": "by-one-s-side~9f5e48a5",
+   "text": "by one's side.",
+   "ps": "bI wˈʌnz sˈId .",
+   "file": "audio/w/by-one-s-side~9f5e48a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That’s why ...",
+   "pos": "phr.",
+   "key": "that-s-why~a7656902",
+   "text": "That’s why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~a7656902.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Which",
+   "pos": "pron.",
+   "key": "which~97bc1282",
+   "text": "Which.",
+   "ps": "wˈɪʧ .",
+   "file": "audio/w/which~97bc1282.opus"
+  },
+  {
+   "kind": "w",
+   "w": "depended on",
+   "pos": "v. phr.",
+   "key": "depended-on",
+   "text": "depended on.",
+   "ps": "dəpˈɛndᵻd ˌɔn .",
+   "file": "audio/w/depended-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yuan",
+   "pos": "n.",
+   "key": "yuan",
+   "text": "yuan.",
+   "ps": "juˈɑn .",
+   "file": "audio/w/yuan.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let me count them.",
+   "key": "a64d2713",
+   "text": "Let me count them.",
+   "file": "audio/s/R-015/a64d2713.opus",
+   "ps": "lˈɛt mˌi kˈWnt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most importantly, tourists should follow visiting rules and avoid hurting the rock layers (层).",
+   "key": "e2fe14d2",
+   "text": "Most importantly, tourists should follow visiting rules and avoid hurting the rock layers.",
+   "file": "audio/s/R-015/e2fe14d2.opus",
+   "ps": "mˈOst ɪmpˈɔɹTᵊntli , tˈʊɹɪsts ʃˌʊd fˈɑlO vˈɪzɪTɪŋ ɹˈulz ænd əvˈYd hˈɜɹTɪŋ ðə ɹˈɑk lˈAəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She spent weeks searching online maps, reading local history books, and asking old neighbors.",
+   "key": "14abf7c9",
+   "text": "She spent weeks searching online maps, reading local history books, and asking old neighbors.",
+   "file": "audio/s/R-015/14abf7c9.opus",
+   "ps": "ʃˌi spˈɛnt wˈiks sˈɜɹʧɪŋ ˌɑnlˈIn mˈæps , ɹˈidɪŋ lˈOkəl hˈɪstəɹi bˈʊks , ænd ˈæskɪŋ ˈOld nˈAbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just like in the old photo, dancing above the water, were hundreds of monarch butterflies.",
+   "key": "c4f7efb8",
+   "text": "Just like in the old photo, dancing above the water, were hundreds of monarch butterflies.",
+   "file": "audio/s/R-015/c4f7efb8.opus",
+   "ps": "ʤˈʌst lˈIk ɪn ði ˈOld fˈOTˌO , dˈænsɪŋ əbˈʌv ðə wˈɔTəɹ , wɜɹ hˈʌndɹədz ʌv mˈɑnəɹk bˈʌTəɹflˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sarah Green, an expert:",
+   "key": "54480932",
+   "text": "Sarah Green, an expert.",
+   "file": "audio/s/R-015/54480932.opus",
+   "ps": "sˈɛɹə ɡɹˈin , ɐn ˈɛkspˌɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Completing the Dialogue · School Open Day",
+   "key": "98d3d985",
+   "text": "Completing the Dialogue. School Open Day.",
+   "file": "audio/s/R-015/98d3d985.opus",
+   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . skˈul ˈOpᵊn dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He pressed the button, and the door opened at once.",
+   "key": "8548d464",
+   "text": "He pressed the button, and the door opened at once.",
+   "file": "audio/s/R-015/8548d464.opus",
+   "ps": "hˌi pɹˈɛst ðə bˈʌtᵊn , ænd ðə dˈɔɹ ˈOpᵊnd æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Between 80 and 90 percent of trees are on this \"wood-wide web\".",
+   "key": "fafe7fa4",
+   "text": "Between 80 and 90 percent of trees are on this \"wood-wide web\".",
+   "file": "audio/s/R-015/fafe7fa4.opus",
+   "ps": "bətwˈin ˈATi ænd nˈInti pəɹsˈɛnt ʌv tɹˈiz ɑɹ ˌɔn ðɪs “ wˌʊdwˈId wˈɛb ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Place it a little on the left or right of your photo.",
+   "key": "2e9e6d52",
+   "text": "Place it a little on the left or right of your photo.",
+   "file": "audio/s/R-015/2e9e6d52.opus",
+   "ps": "plˈAs ɪt ɐ lˈɪTᵊl ˌɔn ðə lˈɛft ɔɹ ɹˈIt ʌv jʊɹ fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"No!\"",
+   "key": "8348d819",
+   "text": "\"No!\"",
+   "file": "audio/s/R-015/8348d819.opus",
+   "ps": "“ nˈO ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are three stores on this street.",
+   "key": "0c34d533",
+   "text": "There are three stores on this street.",
+   "file": "audio/s/R-015/0c34d533.opus",
+   "ps": "ðˌɛɹ ɑɹ θɹˈi stˈɔɹz ˌɔn ðɪs stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although he was tired, he kept riding.",
+   "key": "3eb06363",
+   "text": "Although he was tired, he kept riding.",
+   "file": "audio/s/R-015/3eb06363.opus",
+   "ps": "ɔlðˈO hi wʌz tˈIəɹd , hi kˈɛpt ɹˈIdɪŋ ."
+  }
+ ]
+}

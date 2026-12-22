@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2336.23it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 28048.91it/s]
+R-015: 17 clips, 9 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 1 now pass
+LISTEN R-015: clips 17 first 9 other seed 4 left 3
+LEFT w by-one-s-side~9f5e48a5 | by one's side. | Next word, by one side. / Next word, by one side. | b aɪ w ʌ n s aɪ d | [('wˈʌnz', 3, 'z', '-', -7.7)] 0.111 []
+LEFT s a64d2713 | Let me count them. | Let me count them. | l ɛ t m i k aʊ n t ð ɛ m z | [('ðˌɛm', 2, '+', 'z', -0.0)] 0.0 []
+LEFT s 14abf7c9 | She spent weeks searching online maps, reading local history books, and asking old neighbors. | She spent weeks searching online maps, reading local history books, and asking old neighbors. | ʃ iː s p ɛ n t w iː k s ɜː tʃ ɪ ŋ ɑː n l aɪ n m æ p s ɹ iː d ɪ ŋ l oʊ k əl h ɪ s t ɚ ɹ i b ʊ k s æ n d æ s k ɪ ŋ oʊ l d n eɪ b ɚ z | [('wˈiks', 3, 's', 'k', -4.6)] 0.0 []
