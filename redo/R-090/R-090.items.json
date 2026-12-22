@@ -1,0 +1,143 @@
+{
+ "id": "R-090",
+ "unknown": [
+  "Lila=lˈilə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "This is ...",
+   "pos": "phr.",
+   "key": "this-is~6b3ab179",
+   "text": "This is.",
+   "ps": "ðˈɪs ɪz .",
+   "file": "audio/w/this-is~6b3ab179.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sir",
+   "pos": "n.",
+   "key": "sir",
+   "text": "sir.",
+   "ps": "sˈɜɹ .",
+   "file": "audio/w/sir.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take photos of ...",
+   "pos": "",
+   "key": "take-photos-of~904bd822",
+   "text": "take photos of.",
+   "ps": "tˈAk fˈOTˌOz ʌv .",
+   "file": "audio/w/take-photos-of~904bd822.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than planned",
+   "pos": "phr.",
+   "key": "than-planned",
+   "text": "than planned.",
+   "ps": "ðən plˈænd .",
+   "file": "audio/w/than-planned.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New Year, New Me",
+   "key": "1341d0a2",
+   "text": "New Year, New Me.",
+   "file": "audio/s/R-090/1341d0a2.opus",
+   "ps": "nˈu jˈɪɹ , nˈu mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Steps:",
+   "key": "534d47aa",
+   "text": "Steps.",
+   "file": "audio/s/R-090/534d47aa.opus",
+   "ps": "stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just come to the PE office and fill in a form (表格) before this Friday.",
+   "key": "0c26b68e",
+   "text": "Just come to the PE office and fill in a form before this Friday.",
+   "file": "audio/s/R-090/0c26b68e.opus",
+   "ps": "ʤˈʌst kˈʌm tə ðə pˌi ˈi ˈɔfəs ænd fˈɪl ˈɪn ɐ fˈɔɹm bəfˈɔɹ ðɪs fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I touched her face again — the laugh lines and the kindness written all over her face.",
+   "key": "93c53a44",
+   "text": "I touched her face again, the laugh lines and the kindness written all over her face.",
+   "file": "audio/s/R-090/93c53a44.opus",
+   "ps": "ˌI tˈʌʧt hɜɹ fˈAs əɡˈɛn , ðə lˈæf lˈInz ænd ðə kˈIndnəs ɹˈɪtᵊn ˈɔl ˈOvəɹ hɜɹ fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My daughter was more understanding, although she also felt sad to part with certain toys.",
+   "key": "d4e9c790",
+   "text": "My daughter was more understanding, although she also felt sad to part with certain toys.",
+   "file": "audio/s/R-090/d4e9c790.opus",
+   "ps": "mˌI dˈɔTəɹ wʌz mˈɔɹ ˌʌndəɹstˈændɪŋ , ɔlðˈO ʃi ˈɔlsO fˈɛlt sˈæd tə pˈɑɹt wɪð sˈɜɹtᵊn tˈYz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Kindergarten near the Clouds",
+   "key": "37e82375",
+   "text": "A Kindergarten near the Clouds.",
+   "file": "audio/s/R-090/37e82375.opus",
+   "ps": "ɐ kˈɪndəɹɡˌɑɹtᵊn nˌɪɹ ðə klˈWdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If I had not read this article, I would certainly have felt sad again.",
+   "key": "f3134fd5",
+   "text": "If I had not read this article, I would certainly have felt sad again.",
+   "file": "audio/s/R-090/f3134fd5.opus",
+   "ps": "ˌɪf ˌI hæd nˌɑt ɹˈɛd ðɪs ˈɑɹTəkᵊl , ˌI wʊd sˈɜɹtᵊnli hæv fˈɛlt sˈæd əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the help of his wife, Lila, Carlos began learning to read at the age of 36.",
+   "key": "976e4e80",
+   "text": "With the help of his wife, Lila, Carlos began learning to read at the age of 36.",
+   "file": "audio/s/R-090/976e4e80.opus",
+   "ps": "wˌɪð ðə hˈɛlp ʌv hɪz wˈIf , lˈilə , kˈɑɹlOs bəɡˈæn lˈɜɹnɪŋ tə ɹˈid æt ði ˈAʤ ʌv θˈɜɹTi sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "exercises",
+   "key": "d94d3118",
+   "text": "exercises.",
+   "file": "audio/s/R-090/d94d3118.opus",
+   "ps": "ˈɛksəɹsˌIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Step by step, we finally reached the top!",
+   "key": "22768a62",
+   "text": "Step by step, we finally reached the top!",
+   "file": "audio/s/R-090/22768a62.opus",
+   "ps": "stˈɛp bI stˈɛp , wi fˈInᵊli ɹˈiʧt ðə tˈɑp !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "★ Play the erhu, guzheng & suona",
+   "key": "49fefbd7",
+   "text": "Play the erhu, guzheng and suona.",
+   "file": "audio/s/R-090/49fefbd7.opus",
+   "ps": "plˈA ði əɹhˈu , ɡˌuʤˈəŋ ænd swˌɔnˈɑ ."
+  }
+ ]
+}
