@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id": "R3-009", "title": "R3-009", "sections": [{"id": "x", "translation": [{"en": "", "words": []}, {"en": "The bread in this shop is fresh and delicious.", "words": []}, {"en": "Snow forests are facing several threats.", "words": []}]}]}];

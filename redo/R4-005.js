@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id": "R4-005", "title": "R4-005", "sections": [{"id": "x", "translation": [{"en": "", "words": [{"w": "Here is ...", "pos": "phr."}, {"w": "Before", "pos": "conj."}, {"w": "Everything", "pos": "pron."}, {"w": "Unless", "pos": "conj."}, {"w": "Regret", "pos": "n."}, {"w": "Pass", "pos": "v."}]}]}]}];
