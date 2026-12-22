@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-eng-b-zhangqiu-fin-2025",
-  title: "2025年6月济南市章丘区七年级下学期期末英语真题（含名师详解与1:1超清插图）",
+  title: "2025年6月济南市章丘区七年级下学期期末英语真题",
   shortTitle: "25.6章丘七下期末英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  summary: "完整收录《章丘区 2024—2025 学年第二学期期末考试·七年级英语试题》（2025.6）笔试全部真题（贴合2024新教材人教版七年级下册核心单元）：阅读理解A篇《爱的午餐》（失明母亲的温暖守护）、B篇《春季研学三大最佳活动》（含篇章结构四图辨析）、C篇《人工智能伙伴DeepSeek的自述》；阅读六选五《防范AI换脸网络诈骗四招》；标题匹配《文明亲近自然五条准则》；补全对话《动物园研学之旅》；完形填空《盲人老园丁与年轻画家》；词汇语法运用11题；情境运用5幅1:1原卷超清看图写话及作文《Meaningful Activities in the Dragon Boat Festival》（附原卷提示表格图、满分范文与名师讲义）。",
+  summary: "完整收录《章丘区 2024—2025 学年第二学期期末考试·七年级英语试题》（2025.6）笔试全部真题（贴合2024新教材人教版七年级下册核心单元）：阅读理解A篇《爱的午餐》（失明母亲的温暖守护）、B篇《春季研学三大最佳活动》（含篇章结构四图辨析）、C篇《人工智能伙伴DeepSeek的自述》；阅读六选五《防范AI换脸网络诈骗四招》；标题匹配《文明亲近自然五条准则》；补全对话《动物园研学之旅》；完形填空《盲人老园丁与年轻画家》；词汇语法运用11题；情境运用5幅1:1原卷看图写话及作文《Meaningful Activities in the Dragon Boat Festival》（附原卷提示表格图、满分范文与讲义）。",
   sections: [
     {
       id: "sec-read-a",
@@ -43,7 +43,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 2.5,
           knowledgePoint: "细节理解 · 原文定位与指代整合",
-          analysis: "第一段明确写到：“Usually they take food for lunch to school. Alice often has lunch with her friend Jenny. Jenny is the same with others.”（通常他们带午饭到学校吃，Alice 常和好友 Jenny 一起吃午饭，Jenny 也和大家一样。）由此可知 Jenny 通常在学校吃午饭。名师详解答案：D。",
+          analysis: "第一段明确写到：“Usually they take food for lunch to school. Alice often has lunch with her friend Jenny. Jenny is the same with others.”（通常他们带午饭到学校吃，Alice 常和好友 Jenny 一起吃午饭，Jenny 也和大家一样。）由此可知 Jenny 通常在学校吃午饭。详解答案：D。",
           handout: {
             core: "take food for lunch to school + Jenny is the same with others → At school（D）。",
             trap: "切勿误选 A：第三段只是偶发去 Jenny 家做作业、后来常帮妈妈做饭聚餐，并非“通常吃午饭的地点”。",
@@ -62,7 +62,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 2.5,
           knowledgePoint: "词义猜测 · 后句释义线索",
-          analysis: "定位第二段画线词所在句及紧跟的解释句：“Alice is surprised because she finds the woman is <u>blind</u>. She can't see anything with her eyes.”（她用眼睛什么也看不见。）后句直接解释了 blind 的词义为“失明的、看不见的”。名师详解答案：D。",
+          analysis: "定位第二段画线词所在句及紧跟的解释句：“Alice is surprised because she finds the woman is <u>blind</u>. She can't see anything with her eyes.”（她用眼睛什么也看不见。）后句直接解释了 blind 的词义为“失明的、看不见的”。详解答案：D。",
           handout: {
             core: "后句同义解释 She can't see anything with her eyes 直接锁死 blind = 失明的（D）。",
             trap: "词义猜测题务必紧盯画线词紧邻的解释句或定语从句。",
@@ -81,7 +81,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 2.5,
           knowledgePoint: "细节推理 · 排除法逐项核验",
-          analysis: "逐项核验：第一段说“Most of the students in her school are from small villages and their families are poor... Jenny is the same with others. Her food doesn't look nice.”，可知 Jenny 家境贫寒，A 项正确；文中从未说 Jenny 讨厌午饭，排除 B；午饭是 Jenny 的母亲做的，后来也是两个女孩一起帮 Jenny 妈妈做饭，排除 C；Alice 与 Jenny 是好朋友且常一起吃饭、帮妈妈做饭，排除 D。名师详解答案：A。",
+          analysis: "逐项核验：第一段说“Most of the students in her school are from small villages and their families are poor... Jenny is the same with others. Her food doesn't look nice.”，可知 Jenny 家境贫寒，A 项正确；文中从未说 Jenny 讨厌午饭，排除 B；午饭是 Jenny 的母亲做的，后来也是两个女孩一起帮 Jenny 妈妈做饭，排除 C；Alice 与 Jenny 是好朋友且常一起吃饭、帮妈妈做饭，排除 D。详解答案：A。",
           handout: {
             core: "families are poor + Jenny is the same with others → Jenny's family lives a poor life（A）。",
             trap: "注意 C 项张冠李戴，把“Jenny's mother”偷换成了“Alice's mother”。",
@@ -100,7 +100,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2.5,
           knowledgePoint: "主旨大意 · 最佳标题提炼",
-          analysis: "全文以 Jenny 看似粗糙、偶尔掉头发的“午饭”为叙事线索，到第二段揭开真相（母亲失明），第三段首句直接点明主旨：“Alice thinks Jenny's lunch is not only the lunch, but also Jenny's mother's love.”（这份午饭不仅是午饭，更是母亲沉甸甸的爱。）因此最佳标题为 B 项《爱的午餐》（Lunch of Love）。名师详解答案：B。",
+          analysis: "全文以 Jenny 看似粗糙、偶尔掉头发的“午饭”为叙事线索，到第二段揭开真相（母亲失明），第三段首句直接点明主旨：“Alice thinks Jenny's lunch is not only the lunch, but also Jenny's mother's love.”（这份午饭不仅是午饭，更是母亲沉甸甸的爱。）因此最佳标题为 B 项《爱的午餐》（Lunch of Love）。详解答案：B。",
           handout: {
             core: "尾段点题句 not only the lunch, but also Jenny's mother's love → Lunch of Love（B）。",
             trap: "A 项只提朋友、C 项范围偏移（文中未提父亲）、D 项与中心无关。",
@@ -135,7 +135,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2.5,
           knowledgePoint: "语篇补全 · 指代词线索（both）与段内语义复现",
-          analysis: "紧跟第二段“<u>　▲　</u>”后的一句是“Hiking will help you do **both**.”（徒步旅行能帮你同时做到这两件事），且本段末句进一步照应：“you can **learn a lot about the outside world** and **make your body healthier**”（既了解外部世界，又强健体魄）。只有 C 项包含并列的两个目标“see the world”（看世界）与“get some exercise”（锻炼身体），完美衔接 both！名师详解答案：C。",
+          analysis: "紧跟第二段“<u>　▲　</u>”后的一句是“Hiking will help you do **both**.”（徒步旅行能帮你同时做到这两件事），且本段末句进一步照应：“you can **learn a lot about the outside world** and **make your body healthier**”（既了解外部世界，又强健体魄）。只有 C 项包含并列的两个目标“see the world”（看世界）与“get some exercise”（锻炼身体），完美衔接 both！详解答案：C。",
           handout: {
             core: "抓住空后关键代词 do both → 对应 C 项 see the world + get some exercise，并与段末 learn about the outside world + make your body healthier 前后闭环！",
             trap: "A 项“在书店外读书”、B 项“山中鸟语花香”、D 项“买花放家里”均未紧扣徒步“增长见识 + 锻炼身体”两件事。",
@@ -154,7 +154,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2.5,
           knowledgePoint: "细节定位 · 同义替换（free eyes from books ↔ relax your eyes）",
-          analysis: "第三段开篇设问并直接给出答案：“What is the best spring activity to free students' eyes from books and homework? **Flying kites!**”（让学生的眼睛从书本和作业中解放出来的最佳春季活动是什么？放风筝！）free students' eyes from books and homework 与题干 relax your eyes 同义对应。名师详解答案：B。",
+          analysis: "第三段开篇设问并直接给出答案：“What is the best spring activity to free students' eyes from books and homework? **Flying kites!**”（让学生的眼睛从书本和作业中解放出来的最佳春季活动是什么？放风筝！）free students' eyes from books and homework 与题干 relax your eyes 同义对应。详解答案：B。",
           handout: {
             core: "free students' eyes from books and homework = relax your eyes → Flying kites（B）。",
             trap: "勿凭生活常识误选 D（doing eye exercises），文章并未提及眼保健操，阅读理解必须以原文为唯一依据！",
@@ -173,7 +173,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 2.5,
           knowledgePoint: "篇章结构图分析 · 经典“总—分—总”结构",
-          analysis: "逐段梳理全文脉络：①段描绘春景并引出话题“Here are some of the best activities for a school trip.”（总起）；②段介绍 Hiking（徒步）、③段介绍 Flying kites（放风筝）、④段介绍 Enjoying flowers（赏花），三段为并列的三大研学活动（分述）；⑤段总结升华并发出号召“Put down your phone and make a trip now!”（总收）。因此文章为经典的“①总 — ②③④并列分述 — ⑤总”结构，对应图 D。名师详解答案：D。",
+          analysis: "逐段梳理全文脉络：①段描绘春景并引出话题“Here are some of the best activities for a school trip.”（总起）；②段介绍 Hiking（徒步）、③段介绍 Flying kites（放风筝）、④段介绍 Enjoying flowers（赏花），三段为并列的三大研学活动（分述）；⑤段总结升华并发出号召“Put down your phone and make a trip now!”（总收）。因此文章为经典的“①总 — ②③④并列分述 — ⑤总”结构，对应图 D。详解答案：D。",
           handout: {
             core: "①总起引入 → ②③④三大并列春季研学活动 → ⑤总结号召出行 = 总—分—总（图 D）。",
             trap: "注意核对四个结构图：A 为①②→③④→⑤；B 为①→②→③④⑤；C 为①②③→④⑤；只有 D 是①→②③④→⑤。",
@@ -192,7 +192,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2.5,
           knowledgePoint: "主旨大意 · 首尾段中心句精准定位",
-          analysis: "首段主题句为“spring is finally here! ... Here are some of the best activities for a school trip.”，尾段再次呼应“There is no better thing to enjoy springtime than going out for a school trip.”，全文围绕“春季学校研学旅行的最佳活动”展开。A、C 项范围偏离“春季研学”，D 项“暑假”与原文“春季”完全矛盾。名师详解答案：B。",
+          analysis: "首段主题句为“spring is finally here! ... Here are some of the best activities for a school trip.”，尾段再次呼应“There is no better thing to enjoy springtime than going out for a school trip.”，全文围绕“春季学校研学旅行的最佳活动”展开。A、C 项范围偏离“春季研学”，D 项“暑假”与原文“春季”完全矛盾。详解答案：B。",
           handout: {
             core: "首段 spring + best activities for a school trip ↔ 尾段 enjoy springtime + school trip → B。",
             trap: "主旨题须紧扣两个限定关键词：spring（春季）+ school trip（学校研学）。",
@@ -227,7 +227,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2.5,
           knowledgePoint: "细节定位 · 辨析本质属性与明喻修辞",
-          analysis: "第一段首句直接亮明身份：“My name is DeepSeek, and **I'm an AI**, just like a super-smart robot friend. I live inside computers, phones and also in the internet.”（我是人工智能，就像一个超级聪明的机器人朋友；我住在电脑、手机和互联网里。）robot 仅是“like a...”的比喻说法，computer 和 phone 是它运行的载体，它的本质是 AI。名师详解答案：C。",
+          analysis: "第一段首句直接亮明身份：“My name is DeepSeek, and **I'm an AI**, just like a super-smart robot friend. I live inside computers, phones and also in the internet.”（我是人工智能，就像一个超级聪明的机器人朋友；我住在电脑、手机和互联网里。）robot 仅是“like a...”的比喻说法，computer 和 phone 是它运行的载体，它的本质是 AI。详解答案：C。",
           handout: {
             core: "首句直接定义 I'm an AI → C。",
             trap: "注意辨析“I'm an AI”与比喻“just like a super-smart robot friend”，切勿被 D 项 robot 迷惑！",
@@ -246,7 +246,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2.5,
           knowledgePoint: "细节排序 · 过程步骤精准追踪",
-          analysis: "定位第三段“How do they do it?”后的四个步骤：① “First, they **teach** me with so many stories and facts...” → **teach**；② “Second, they use magic computer tools to **help** me learn how to talk...” → **help**；③ “They also **practise** with me...” → **practise**；④ “Every time I make a mistake, they help me **get smart**.”（犯错后帮我变聪明，即不断改进提升）→ **improve**。正确流程为 teach→help→practise→improve。名师详解答案：B。",
+          analysis: "定位第三段“How do they do it?”后的四个步骤：① “First, they **teach** me with so many stories and facts...” → **teach**；② “Second, they use magic computer tools to **help** me learn how to talk...” → **help**；③ “They also **practise** with me...” → **practise**；④ “Every time I make a mistake, they help me **get smart**.”（犯错后帮我变聪明，即不断改进提升）→ **improve**。正确流程为 teach→help→practise→improve。详解答案：B。",
           handout: {
             core: "按段落顺序标出动词：First teach → Second help → also practise → help me get smart（= improve）→ B。",
             trap: "注意末尾 get smart 与选项中 improve 的同义转换。",
@@ -265,7 +265,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2.5,
           knowledgePoint: "段落主旨概括 · 逐段主题辨析",
-          analysis: "第四段连续列举了 DeepSeek 的各项本领：回答问题（answering questions）、帮你拼写名字和快速数到 100（help you spell your name or count to 100）、陪你练英语（practise English with you）、讲故事（telling stories）以及 24 小时随时待命，核心主旨正是“DeepSeek 能做什么（What can DeepSeek do?）”。其余三项分别对应第①段（A）、第⑤段（C）、第③段（D）。名师详解答案：B。",
+          analysis: "第四段连续列举了 DeepSeek 的各项本领：回答问题（answering questions）、帮你拼写名字和快速数到 100（help you spell your name or count to 100）、陪你练英语（practise English with you）、讲故事（telling stories）以及 24 小时随时待命，核心主旨正是“DeepSeek 能做什么（What can DeepSeek do?）”。其余三项分别对应第①段（A）、第⑤段（C）、第③段（D）。详解答案：B。",
           handout: {
             core: "①是什么 → ②③如何创造 → ④能做什么（can help / can practise / answering / telling）→ ⑤不能做什么（can't hug）→ B。",
             trap: "看清题干问的是 Paragraph 4，不要与第⑤段“不能拥抱你”混淆。",
@@ -284,7 +284,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2.5,
           knowledgePoint: "细节正误判断 · 逐项比对原文",
-          analysis: "逐项核验：第⑤段明确说“I can't hug you”，排除 A；第④段明确说“I never sleep”，排除 B；第④段展示 DeepSeek 不仅能解答自然问题，还能帮拼写、数数、练英语、讲故事，并说“I really love kids like you learn new things”，说明它能帮助人们学习新知识，C 项正确；D 项“only... science”过于绝对且与原文讲故事、练英语等内容相悖。名师详解答案：C。",
+          analysis: "逐项核验：第⑤段明确说“I can't hug you”，排除 A；第④段明确说“I never sleep”，排除 B；第④段展示 DeepSeek 不仅能解答自然问题，还能帮拼写、数数、练英语、讲故事，并说“I really love kids like you learn new things”，说明它能帮助人们学习新知识，C 项正确；D 项“only... science”过于绝对且与原文讲故事、练英语等内容相悖。详解答案：C。",
           handout: {
             core: "第④段拼写/数数/练英语/学习新知 → DeepSeek can help people learn new things（C）。",
             trap: "遇到含 only 的选项（如 D 项）务必高度警惕，大概率以偏概全！",
@@ -303,7 +303,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2.5,
           knowledgePoint: "写作意图判断 · 科普说明文",
-          analysis: "全文以第一人称“Hi there! My name is DeepSeek...”娓娓道来，依次向读者介绍 DeepSeek 是什么、研发团队如何打造它、它能提供哪些帮助以及它的局限，写作目的非常清晰：向读者介绍人工智能 DeepSeek。全文仅聚焦 DeepSeek 这一款 AI，并非介绍市面上多种 AI（排除 D），也并非号召读者去开发 AI（排除 B）。名师详解答案：C。",
+          analysis: "全文以第一人称“Hi there! My name is DeepSeek...”娓娓道来，依次向读者介绍 DeepSeek 是什么、研发团队如何打造它、它能提供哪些帮助以及它的局限，写作目的非常清晰：向读者介绍人工智能 DeepSeek。全文仅聚焦 DeepSeek 这一款 AI，并非介绍市面上多种 AI（排除 D），也并非号召读者去开发 AI（排除 B）。详解答案：C。",
           handout: {
             core: "开篇自我介绍 My name is DeepSeek + 全方位介绍功能与特点 → To introduce DeepSeek to readers（C）。",
             trap: "D 项“different AI”扩大了范围，文章只讲了 DeepSeek 自己。",
@@ -344,7 +344,7 @@ window.JINAN_PAPERS.push({
           answer: "F",
           score: 2,
           knowledgePoint: "六选五 · 首段设问过渡（引出下文防范措施）",
-          analysis: "首句指出当下不法分子利用“AI 换脸”实施网络诈骗（online fraud）的社会问题，下文紧接着分四条小标题给出具体识别与防范方法。第 14 空需要承上启下引出方法，F 项“So do you know how we can stop it?”（那么你知道我们如何阻止它吗？）中 it 回指 online fraud，自然引出后文四招。名师详解答案：F。",
+          analysis: "首句指出当下不法分子利用“AI 换脸”实施网络诈骗（online fraud）的社会问题，下文紧接着分四条小标题给出具体识别与防范方法。第 14 空需要承上启下引出方法，F 项“So do you know how we can stop it?”（那么你知道我们如何阻止它吗？）中 it 回指 online fraud，自然引出后文四招。详解答案：F。",
           handout: {
             core: "首句提出问题（online fraud）→ 空处设问引出对策（how we can stop it?）→ F。",
             trap: "无。",
@@ -357,7 +357,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2,
           knowledgePoint: "六选五 · 关键词原词复现（hands / face）",
-          analysis: "本段小标题为“**Move his or her hands.**”（移动他或她的手），空后解释原因：“视频通话中罪犯常用正面人脸照，因此挥手会让整张脸的照片抖动。”C 项“Move the hands in front of the face.”（在脸前挥动手）与小标题 Move hands 及后句 full face photos 紧密扣合！名师详解答案：C。",
+          analysis: "本段小标题为“**Move his or her hands.**”（移动他或她的手），空后解释原因：“视频通话中罪犯常用正面人脸照，因此挥手会让整张脸的照片抖动。”C 项“Move the hands in front of the face.”（在脸前挥动手）与小标题 Move hands 及后句 full face photos 紧密扣合！详解答案：C。",
           handout: {
             core: "小标题 Move his or her hands + 后句 moving hands make the full face photos shake → C。",
             trap: "无。",
@@ -370,7 +370,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 2,
           knowledgePoint: "六选五 · 并列小标题结构与同义复现（side to side ↔ from left to right）",
-          analysis: "观察第 16 空所在位置与格式，它是四个并列小标题中的第二个，与前后小标题“**Move his or her hands.**”“**Press his or her nose or face.**”结构完全对称！且其下方正写着“Ask the person to move his or her face side to side.”（让对方左右转动脸部），A 项“Move his or her face from left to right.”不仅句式高度对仗，而且 from left to right 与 side to side 完全同义！名师详解答案：A。",
+          analysis: "观察第 16 空所在位置与格式，它是四个并列小标题中的第二个，与前后小标题“**Move his or her hands.**”“**Press his or her nose or face.**”结构完全对称！且其下方正写着“Ask the person to move his or her face side to side.”（让对方左右转动脸部），A 项“Move his or her face from left to right.”不仅句式高度对仗，而且 from left to right 与 side to side 完全同义！详解答案：A。",
           handout: {
             core: "小标题并行结构 Move his or her... + 下句 side to side = from left to right → A。",
             trap: "切勿误选 D（jump up and down），下文讲的是转脸而非上下跳。",
@@ -383,7 +383,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2,
           knowledgePoint: "六选五 · 转折对比关系（a real person ↔ an AI-made face）",
-          analysis: "前句警官说：“当真人的鼻子或脸被按压时，鼻子或脸会改变形状（change shape）。”第 17 空处于同一段引语结尾，必然顺势对比 AI 换脸的不同表现：B 项“But an AI-made face can't do this.”（但是 AI 合成的脸做不到这一点），其中 this 指代前句的 change shape，对比精准有力！名师详解答案：B。",
+          analysis: "前句警官说：“当真人的鼻子或脸被按压时，鼻子或脸会改变形状（change shape）。”第 17 空处于同一段引语结尾，必然顺势对比 AI 换脸的不同表现：B 项“But an AI-made face can't do this.”（但是 AI 合成的脸做不到这一点），其中 this 指代前句的 change shape，对比精准有力！详解答案：B。",
           handout: {
             core: "real person will change shape ↔ But an AI-made face can't do this（B）。",
             trap: "注意引号内外的连贯性，B 项中的 this 精准回指 change shape。",
@@ -396,7 +396,7 @@ window.JINAN_PAPERS.push({
           answer: "E",
           score: 2,
           knowledgePoint: "六选五 · 代词复指（questions → them）与因果衔接",
-          analysis: "前句建议“Ask **questions** that only the two of you know.”（问只有你们两人才知道的问题），空后用“So you can make sure that the person you're talking to is real.”（这样你就能确认对方是真人）得出结论。E 项“And the real person can answer **them**.”中复数代词 them 精准回指前句的 questions，且 the real person 与后句 is real 形成因果衔接。名师详解答案：E。",
+          analysis: "前句建议“Ask **questions** that only the two of you know.”（问只有你们两人才知道的问题），空后用“So you can make sure that the person you're talking to is real.”（这样你就能确认对方是真人）得出结论。E 项“And the real person can answer **them**.”中复数代词 them 精准回指前句的 questions，且 the real person 与后句 is real 形成因果衔接。详解答案：E。",
           handout: {
             core: "questions → answer them + the real person ↔ is real → E。",
             trap: "多余干扰项为 D（jump up and down），全文未提及跳跃检测法。",
@@ -432,7 +432,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2,
           knowledgePoint: "标题匹配 · 关键词复现（litter ↔ No littering）",
-          analysis: "本段指出沙滩上的果汁盒有碍观瞻且危害环境，建议带一个小袋子把所有垃圾装进去（Put all of your **litter** in it），与 C 项“No littering”（禁止乱扔垃圾）精准匹配。名师详解答案：C。",
+          analysis: "本段指出沙滩上的果汁盒有碍观瞻且危害环境，建议带一个小袋子把所有垃圾装进去（Put all of your **litter** in it），与 C 项“No littering”（禁止乱扔垃圾）精准匹配。详解答案：C。",
           handout: {
             core: "juice boxes + Put all of your litter in it → No littering（C）。",
             trap: "无。",
@@ -445,7 +445,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2,
           knowledgePoint: "标题匹配 · 关键词原词复现（drawing / do not draw）",
-          analysis: "本段告诫游客不要在树干或岩石上乱涂乱画（do not draw on trees or rocks），不要破坏自然，直接对应 B 项“Say no to drawing”（拒绝涂画）。名师详解答案：B。",
+          analysis: "本段告诫游客不要在树干或岩石上乱涂乱画（do not draw on trees or rocks），不要破坏自然，直接对应 B 项“Say no to drawing”（拒绝涂画）。详解答案：B。",
           handout: {
             core: "Drawing... do not draw on trees or rocks → Say no to drawing（B）。",
             trap: "无。",
@@ -458,7 +458,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 2,
           knowledgePoint: "标题匹配 · 主旨意群概括（see... do not touch / don't give food）",
-          analysis: "本段讲在大自然中看到动物朋友很美好，但那是它们的家园，因此不要触摸（do not touch them）也不要投喂（don't give food to them）——即“只用眼睛欣赏即可”，对应 D 项“Just look with your eyes”。名师详解答案：D。",
+          analysis: "本段讲在大自然中看到动物朋友很美好，但那是它们的家园，因此不要触摸（do not touch them）也不要投喂（don't give food to them）——即“只用眼睛欣赏即可”，对应 D 项“Just look with your eyes”。详解答案：D。",
           handout: {
             core: "see animal friends + do not touch + don't give food → Just look with your eyes（D）。",
             trap: "本题未出现原词，须将“只看不摸不喂”准确归纳为 D 项。",
@@ -471,7 +471,7 @@ window.JINAN_PAPERS.push({
           answer: "E",
           score: 2,
           knowledgePoint: "标题匹配 · 关键词原词复现（forest / fire）",
-          analysis: "本段提醒在森林露营时切勿生火（If you're in a forest, don't make a fire. Fires can destroy forests.），直接锁定 E 项“No fire in forests”（禁止在森林中用火）。名师详解答案：E。",
+          analysis: "本段提醒在森林露营时切勿生火（If you're in a forest, don't make a fire. Fires can destroy forests.），直接锁定 E 项“No fire in forests”（禁止在森林中用火）。详解答案：E。",
           handout: {
             core: "in a forest, don't make a fire → No fire in forests（E）。",
             trap: "无。",
@@ -484,7 +484,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 2,
           knowledgePoint: "标题匹配 · 关键词原词复现（be nice to other visitors）",
-          analysis: "本段首句即点明主旨：“You're not the only one in nature, so please **be nice to** other visitors.”，并举例听音乐戴耳机、别让宠物大声吵闹，对应 A 项“Be a nice person”（做个友善有礼貌的人）。名师详解答案：A。",
+          analysis: "本段首句即点明主旨：“You're not the only one in nature, so please **be nice to** other visitors.”，并举例听音乐戴耳机、别让宠物大声吵闹，对应 A 项“Be a nice person”（做个友善有礼貌的人）。详解答案：A。",
           handout: {
             core: "please be nice to other visitors + use earphones + no loud noises → Be a nice person（A）。",
             trap: "无。",
@@ -523,7 +523,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2,
           knowledgePoint: "情景交际 · 交代研学目的地（一般过去时）",
-          analysis: "上句 Peter 询问学校研学是否愉快，Scott 肯定回答后，下句 Peter 紧接着问“How did you get **there**?”（你们怎么去那儿的？），后文还提到看到了“Pandas, lions and giraffes”，说明第 24 空 Scott 交代了研学地点——动物园（We went to the zoo.）。名师详解答案：B。",
+          analysis: "上句 Peter 询问学校研学是否愉快，Scott 肯定回答后，下句 Peter 紧接着问“How did you get **there**?”（你们怎么去那儿的？），后文还提到看到了“Pandas, lions and giraffes”，说明第 24 空 Scott 交代了研学地点——动物园（We went to the zoo.）。详解答案：B。",
           handout: {
             core: "下文 get there + Pandas, lions and giraffes → We went to the zoo.（B）。",
             trap: "注意一般过去时语境与前文 Yes, I did 的连贯性，排除 C（待在家里）和 D（在学校）。",
@@ -542,7 +542,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2,
           knowledgePoint: "情景交际 · 猜测出行方式（否定回答逻辑反推）",
-          analysis: "Scott 回答“**No**, we took the bus.”（不，我们坐公交车去的），说明 Peter 先用一般过去时一般疑问句猜测了**另一种**交通方式，且被 Scott 否定！若选 A（你们坐公交车去的吗？）就会与答语“No, we took the bus.”自相矛盾，故只能选 B（Did you ride your bikes?）。名师详解答案：B。",
+          analysis: "Scott 回答“**No**, we took the bus.”（不，我们坐公交车去的），说明 Peter 先用一般过去时一般疑问句猜测了**另一种**交通方式，且被 Scott 否定！若选 A（你们坐公交车去的吗？）就会与答语“No, we took the bus.”自相矛盾，故只能选 B（Did you ride your bikes?）。详解答案：B。",
           handout: {
             core: "答语 No, we took the bus → 问句必为猜错的其他交通方式（Did you ride your bikes? → B）。",
             trap: "高频易错陷阱是 A 项！千万不要只看到 the bus 原词就盲选，一定要看前面的 No！",
@@ -561,7 +561,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 2,
           knowledgePoint: "情景交际 · 询问所见事物（What animals did you see?）",
-          analysis: "答语直接列举了三种动物：“Pandas, lions and giraffes. They were interesting.”（大熊猫、狮子和长颈鹿，它们很有趣），且为一般过去时，可见 Peter 问的是“你们看到了什么动物？”，选 D。名师详解答案：D。",
+          analysis: "答语直接列举了三种动物：“Pandas, lions and giraffes. They were interesting.”（大熊猫、狮子和长颈鹿，它们很有趣），且为一般过去时，可见 Peter 问的是“你们看到了什么动物？”，选 D。详解答案：D。",
           handout: {
             core: "答语列举 Pandas, lions and giraffes → What animals did you see?（D）。",
             trap: "无。",
@@ -580,7 +580,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 2,
           knowledgePoint: "情景交际 · 一般疑问句（take photos）",
-          analysis: "下句 Scott 答道“**Yes**, but not many. ... It was difficult to **take photos**.”（拍了，但没拍多少张……很难拍照），明确对应一般疑问句 A 项“Did you take any photos?”。名师详解答案：A。",
+          analysis: "下句 Scott 答道“**Yes**, but not many. ... It was difficult to **take photos**.”（拍了，但没拍多少张……很难拍照），明确对应一般疑问句 A 项“Did you take any photos?”。详解答案：A。",
           handout: {
             core: "答语 Yes, but not many + take photos → Did you take any photos?（A）。",
             trap: "无。",
@@ -599,7 +599,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 2,
           knowledgePoint: "情景交际 · 因果解释（人太多导致难拍照）",
-          analysis: "第 28 空前说“拍了，但不多（not many）”，空后说“拍照很困难（It was difficult to take photos.）”，中间需要给出造成拍照困难的直接原因：C 项“There were too many people there.”（那里人太多了）合情合理，且时态同为一般过去时。名师详解答案：C。",
+          analysis: "第 28 空前说“拍了，但不多（not many）”，空后说“拍照很困难（It was difficult to take photos.）”，中间需要给出造成拍照困难的直接原因：C 项“There were too many people there.”（那里人太多了）合情合理，且时态同为一般过去时。详解答案：C。",
           handout: {
             core: "not many + difficult to take photos → 原因：There were too many people there.（C）。",
             trap: "A 项人称 her 无指代对象，D 项时态为现在时且与“难拍照”无因果关系。",
@@ -635,7 +635,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 1,
           knowledgePoint: "名词辨析 · 前文原词复现（house）",
-          analysis: "首段明确交代花种在老人“房子前面”（in front of his **house**），且空后紧接着说画家心想如果“住在那里（if he lived there）”该多好，可见年轻画家路过了这座房子（went by this house）。名师详解答案：C。",
+          analysis: "首段明确交代花种在老人“房子前面”（in front of his **house**），且空后紧接着说画家心想如果“住在那里（if he lived there）”该多好，可见年轻画家路过了这座房子（went by this house）。详解答案：C。",
           handout: {
             core: "首段 in front of his house + 后句 lived there → 原词复现锁死 house（C）。",
             trap: "无。",
@@ -654,7 +654,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 1,
           knowledgePoint: "形容词辨析 · 情感色彩匹配",
-          analysis: "画家被美丽的花朵深深吸引（attracted by them），于是心想“如果能住在这儿该多开心/幸福（how happy he could be）啊！”，情感为正向愉悦，选 A。名师详解答案：A。",
+          analysis: "画家被美丽的花朵深深吸引（attracted by them），于是心想“如果能住在这儿该多开心/幸福（how happy he could be）啊！”，情感为正向愉悦，选 A。详解答案：A。",
           handout: {
             core: "was attracted by them → 感叹住在这里该多开心（happy → A）。",
             trap: "无。",
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 1,
           knowledgePoint: "副词辨析 · 固定搭配（work hard）与前文呼应",
-          analysis: "首句交代老人“总是忙着照料屋前的花（always busy looking after the flowers... all the time）”，画家得知老人双目失明后惊讶发问：“你为什么工作得这么辛勤/努力（working so hard）？你一朵花也看不见呀！”work hard 为核心高频搭配。名师详解答案：B。",
+          analysis: "首句交代老人“总是忙着照料屋前的花（always busy looking after the flowers... all the time）”，画家得知老人双目失明后惊讶发问：“你为什么工作得这么辛勤/努力（working so hard）？你一朵花也看不见呀！”work hard 为核心高频搭配。详解答案：B。",
           handout: {
             core: "always busy looking after → work so hard（如此辛勤地劳作 → B）。",
             trap: "无。",
@@ -692,7 +692,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 1,
           knowledgePoint: "名词辨析 · 上下文职业指代（gardener → job）",
-          analysis: "前句说“I worked as a gardener for 30 years.”（我当了 30 年园丁），本句紧接“我如此热爱这份**工作**（the job），以至于退休离开岗位后仍在屋前种花。”gardener（园丁）与 leave my work 直接呼应 job。名师详解答案：D。",
+          analysis: "前句说“I worked as a gardener for 30 years.”（我当了 30 年园丁），本句紧接“我如此热爱这份**工作**（the job），以至于退休离开岗位后仍在屋前种花。”gardener（园丁）与 leave my work 直接呼应 job。详解答案：D。",
           handout: {
             core: "worked as a gardener + after I leave my work → love the job（D）。",
             trap: "无。",
@@ -711,7 +711,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 1,
           knowledgePoint: "代词辨析 · 对话人称呼应（you ↔ Me?）",
-          analysis: "紧看下一段画家的惊诧回应：“**Me?** But you don't even know me.”（我？可你甚至都不认识我呀！）由此反推，老人对画家说“最后一个原因就是**你**（you）”！名师详解答案：B。",
+          analysis: "紧看下一段画家的惊诧回应：“**Me?** But you don't even know me.”（我？可你甚至都不认识我呀！）由此反推，老人对画家说“最后一个原因就是**你**（you）”！详解答案：B。",
           handout: {
             core: "下句画家反问“Me?” → 老人说的必然是 you（B）。",
             trap: "完形填空遇到对话空，一定要往后多读一句看对方如何接话！",
@@ -730,7 +730,7 @@ window.JINAN_PAPERS.push({
           answer: "C",
           score: 1,
           knowledgePoint: "动词辨析 · 语境动作还原（stop to do 停下来去做）",
-          analysis: "老人解释道：“许多心中有爱的人路过时总会**停下脚步**来欣赏花朵（always stop to watch them），我想你就是其中之一。”既呼应前文画家路过房子走近驻足赏花的情节，又契合短语 stop to do sth.（停下来做某事）。名师详解答案：C。",
+          analysis: "老人解释道：“许多心中有爱的人路过时总会**停下脚步**来欣赏花朵（always stop to watch them），我想你就是其中之一。”既呼应前文画家路过房子走近驻足赏花的情节，又契合短语 stop to do sth.（停下来做某事）。详解答案：C。",
           handout: {
             core: "路人经过屋前 → 停下脚步欣赏花朵（stop to watch them → C）。",
             trap: "注意区分 stop to do（停下来去做另一件事）与 stop doing（停止正在做的事）。",
@@ -749,7 +749,7 @@ window.JINAN_PAPERS.push({
           answer: "D",
           score: 1,
           knowledgePoint: "动词辨析 · 动宾语义搭配（enjoy the happiness）",
-          analysis: "老人说：“与此同时，对我而言能在这儿和你聊聊天，并且一同**享受**这些花带给我们的快乐（enjoy the happiness these flowers bring us），也是一件很美好的事。”enjoy the happiness 搭配地道自然。名师详解答案：D。",
+          analysis: "老人说：“与此同时，对我而言能在这儿和你聊聊天，并且一同**享受**这些花带给我们的快乐（enjoy the happiness these flowers bring us），也是一件很美好的事。”enjoy the happiness 搭配地道自然。详解答案：D。",
           handout: {
             core: "enjoy the happiness these flowers bring us（享受花朵带给我们的快乐 → D）。",
             trap: "花朵已经“带来（bring）”快乐，所以此处重在“享受（enjoy）”而非“寻找（find）”。",
@@ -768,7 +768,7 @@ window.JINAN_PAPERS.push({
           answer: "A",
           score: 1,
           knowledgePoint: "动词辨析 · 首尾身份照应（young painter → paint）",
-          analysis: "回扣第二段伏笔：“A young **painter** who couldn't make beautiful **paintings**...”（一位画不出美丽画作的年轻画家）。受到盲人园丁的启发后，画家重拾灵感并微笑着说：“我会在心中种花，并**描绘/画出**它们的美（paint the beauty of them）。”前后照应，浑然天成！名师详解答案：A。",
+          analysis: "回扣第二段伏笔：“A young **painter** who couldn't make beautiful **paintings**...”（一位画不出美丽画作的年轻画家）。受到盲人园丁的启发后，画家重拾灵感并微笑着说：“我会在心中种花，并**描绘/画出**它们的美（paint the beauty of them）。”前后照应，浑然天成！详解答案：A。",
           handout: {
             core: "首尾照应：开头 young painter couldn't make beautiful paintings → 结尾 paint the beauty of them（A）！",
             trap: "做结尾升华题时，务必回看人物身份与开头困境，寻找首尾呼应词。",
@@ -790,7 +790,7 @@ window.JINAN_PAPERS.push({
           accept: ["respect"],
           score: 1,
           knowledgePoint: "词汇拼写 · 情态动词 should + 动词原形 respect",
-          analysis: "情态动词 should 后接动词原形，“尊重”对应的动词为 respect（respect the local customs 尊重当地风俗）。名师详解答案：respect。",
+          analysis: "情态动词 should 后接动词原形，“尊重”对应的动词为 respect（respect the local customs 尊重当地风俗）。详解答案：respect。",
           handout: {
             core: "should + 动词原形 → respect（尊重）。",
             trap: "注意拼写 r-e-s-p-e-c-t，情态动词后不加 s/ed。",
@@ -804,7 +804,7 @@ window.JINAN_PAPERS.push({
           accept: ["swimmers"],
           score: 1,
           knowledgePoint: "词汇拼写与名词复数 · swimmer → swimmers",
-          analysis: "“游泳者”为可数名词 swimmer（swim 双写 m 加 -er）；主语为复数代词 They，be 动词为 are，故须用复数形式 swimmers。名师详解答案：swimmers。",
+          analysis: "“游泳者”为可数名词 swimmer（swim 双写 m 加 -er）；主语为复数代词 They，be 动词为 are，故须用复数形式 swimmers。详解答案：swimmers。",
           handout: {
             core: "They are great + 可数名词复数 → swimmers（双写 m + er + s）。",
             trap: "两大高频丢分点：① 漏双写 m（误写 swimers）；② 漏加复数 s（误写 swimmer）！",
@@ -818,7 +818,7 @@ window.JINAN_PAPERS.push({
           accept: ["balanced"],
           score: 1,
           knowledgePoint: "词汇拼写 · 形容词 balanced（a balanced diet）",
-          analysis: "修饰名词 diet（饮食）需用形容词，“均衡的”对应 balanced，固定搭配 a balanced diet 意为“均衡饮食”。名师详解答案：balanced。",
+          analysis: "修饰名词 diet（饮食）需用形容词，“均衡的”对应 balanced，固定搭配 a balanced diet 意为“均衡饮食”。详解答案：balanced。",
           handout: {
             core: "固定高频搭配：a balanced diet（均衡的饮食）。",
             trap: "切勿漏写词尾 d 误填名词 balance！",
@@ -832,7 +832,7 @@ window.JINAN_PAPERS.push({
           accept: ["brightly"],
           score: 1,
           knowledgePoint: "词汇拼写 · 副词 brightly 修饰动词",
-          analysis: "此处修饰谓语动词 lights（照亮），须用副词形式，“明亮地”为 brightly（bright + -ly）。名师详解答案：brightly。",
+          analysis: "此处修饰谓语动词 lights（照亮），须用副词形式，“明亮地”为 brightly（bright + -ly）。详解答案：brightly。",
           handout: {
             core: "修饰动词 lights → 副词 brightly（明亮地）。",
             trap: "不要漏写后缀 -ly 填成形容词 bright。",
@@ -846,7 +846,7 @@ window.JINAN_PAPERS.push({
           accept: ["among", "amongst"],
           score: 1,
           knowledgePoint: "介词拼写 · 三者及以上“在……之中” among",
-          analysis: "表示在三者或三者以上群体（young people）之中用介词 among，common among... 意为“在……中很常见”。名师详解答案：among。",
+          analysis: "表示在三者或三者以上群体（young people）之中用介词 among，common among... 意为“在……中很常见”。详解答案：among。",
           handout: {
             core: "三者及以上“在……之中”用 among（区别于两者之间的 between）。",
             trap: "young people 指广大青少年群体，切勿误用 between。",
@@ -860,7 +860,7 @@ window.JINAN_PAPERS.push({
           accept: ["to exercise"],
           score: 2,
           knowledgePoint: "非谓语动词 · encourage sb. to do sth.",
-          analysis: "核心固定结构 encourage sb. to do sth. 意为“鼓励某人做某事”，故填动词不定式 to exercise。名师详解答案：to exercise。",
+          analysis: "核心固定结构 encourage sb. to do sth. 意为“鼓励某人做某事”，故填动词不定式 to exercise。详解答案：to exercise。",
           handout: {
             core: "encourage sb. to do sth. 鼓励某人做某事 → to exercise。",
             trap: "切勿遗漏不定式符号 to 或误改为动名词 exercising。",
@@ -874,7 +874,7 @@ window.JINAN_PAPERS.push({
           accept: ["unhappy"],
           score: 2,
           knowledgePoint: "词性转换 · 否定前缀 un- 与 make sb. + adj.",
-          analysis: "句意为“我上学迟到了，这让老师很不高兴”。“make + 宾语 + 形容词”作宾补，根据语境“迟到”应将 happy 加上否定前缀 un- 变为反义形容词 unhappy。名师详解答案：unhappy。",
+          analysis: "句意为“我上学迟到了，这让老师很不高兴”。“make + 宾语 + 形容词”作宾补，根据语境“迟到”应将 happy 加上否定前缀 un- 变为反义形容词 unhappy。详解答案：unhappy。",
           handout: {
             core: "late for school → 使老师不高兴 → happy 变反义词 unhappy（make sb. + adj.）。",
             trap: "切勿不读句意直接原样填 happy 或误填副词 happily！",
@@ -888,7 +888,7 @@ window.JINAN_PAPERS.push({
           accept: ["is shopping"],
           score: 2,
           knowledgePoint: "现在进行时 · 整点此刻动作与双写尾字母",
-          analysis: "前句“It's three o'clock in the afternoon.”明确点出当前此刻的时间点，描述此刻正在进行的动作须用现在进行时（be + V-ing）；主语 Sandy 为第三人称单数，be 动词用 is，重读闭音节动词 shop 须双写 p 加 -ing 为 shopping。名师详解答案：is shopping。",
+          analysis: "前句“It's three o'clock in the afternoon.”明确点出当前此刻的时间点，描述此刻正在进行的动作须用现在进行时（be + V-ing）；主语 Sandy 为第三人称单数，be 动词用 is，重读闭音节动词 shop 须双写 p 加 -ing 为 shopping。详解答案：is shopping。",
           handout: {
             core: "具体此刻时间（It's three o'clock）→ 现在进行时 is shopping（双写 p！）。",
             trap: "容易漏写 be 动词 is 或忘双写 p 写成 shoping！",
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
           accept: ["thoughts"],
           score: 2,
           knowledgePoint: "词性转换 · 动词 think → 可数名词复数 thoughts",
-          analysis: "形容词性物主代词 their 后须接名词作主语，且后面系动词为复数 **are**，可知主语必须为复数名词。动词 think 对应的可数名词为 thought（想法；思想），复数形式为 thoughts，意为“但她们的想法截然不同”。名师详解答案：thoughts。",
+          analysis: "形容词性物主代词 their 后须接名词作主语，且后面系动词为复数 **are**，可知主语必须为复数名词。动词 think 对应的可数名词为 thought（想法；思想），复数形式为 thoughts，意为“但她们的想法截然不同”。详解答案：thoughts。",
           handout: {
             core: "their + 名词 + are → think 转为可数名词复数 thoughts（想法）。",
             trap: "绝不可填不可数名词 thinking（无法与复数动词 are 搭配）！",
@@ -916,7 +916,7 @@ window.JINAN_PAPERS.push({
           accept: ["left"],
           score: 2,
           knowledgePoint: "一般过去时 · 不规则动词过去式（leave → left）",
-          analysis: "时间状语 this morning（今天早上）表示已经发生的过去事件，谓语动词须用一般过去时；不规则动词 leave（遗忘；落下）的过去式为 left。名师详解答案：left。",
+          analysis: "时间状语 this morning（今天早上）表示已经发生的过去事件，谓语动词须用一般过去时；不规则动词 leave（遗忘；落下）的过去式为 left。详解答案：left。",
           handout: {
             core: "this morning（过去事件）→ leave 的过去式 left（把某物遗落在某处）。",
             trap: "勿被后句“He often does this.”的一般现在时误导而填 leaves！",
@@ -930,7 +930,7 @@ window.JINAN_PAPERS.push({
           accept: ["himself"],
           score: 2,
           knowledgePoint: "代词变形 · 反身代词固定搭配（enjoy oneself）",
-          analysis: "固定短语 enjoy oneself 意为“玩得开心、过得愉快”，主语 Steven 为男性单数，人称代词 he 须变为反身代词 himself。名师详解答案：himself。",
+          analysis: "固定短语 enjoy oneself 意为“玩得开心、过得愉快”，主语 Steven 为男性单数，人称代词 he 须变为反身代词 himself。详解答案：himself。",
           handout: {
             core: "enjoy oneself（玩得开心）+ 主语 Steven → himself。",
             trap: "切勿误填宾格 him（enjoy him 意为“喜欢他”，不符合语境）。",
@@ -941,7 +941,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

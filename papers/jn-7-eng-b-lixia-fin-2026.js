@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-eng-b-lixia-fin-2026",
-  title: "2026年6月济南市历下区七年级下学期期末英语真题（含名师详解与1:1超清插图）",
+  title: "2026年6月济南市历下区七年级下学期期末英语真题",
   shortTitle: "26.6历下七下期末英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  summary: "完整收录《2026年6月济南市历下区七年级英语学情调研（期末）》笔试全部120分真题：阅读理解A篇 Greenland Wildlife Zoo 野生动物园游览海报、B篇外国友人初到中国说汉语闹出的搞笑趣事、C篇风靡青少年的“拼豆”（Perler beads / pindou）手工艺术、D篇自然录音师 Peter 用“声景”倾听大自然交响；阅读七选五“为什么童话故事总有紧张情节”；补全对话中秋佳节与《嫦娥奔月》英文剧本；完形填空小女孩 Lila 借“光滑石头”学会控制情绪；阅读填空明代大旅行家徐霞客与“中国旅游日”；情景运用5幅1:1原卷超清看图写话及《Enjoy Travel, Taste Life》旅行主题英语征文。逐题配备名师详解、核心考点讲义与满分范文。",
+  summary: "完整收录《2026年6月济南市历下区七年级英语学情调研（期末）》笔试全部120分真题：阅读理解A篇 Greenland Wildlife Zoo 野生动物园游览海报、B篇外国友人初到中国说汉语闹出的搞笑趣事、C篇风靡青少年的“拼豆”（Perler beads / pindou）手工艺术、D篇自然录音师 Peter 用“声景”倾听大自然交响；阅读七选五“为什么童话故事总有紧张情节”；补全对话中秋佳节与《嫦娥奔月》英文剧本；完形填空小女孩 Lila 借“光滑石头”学会控制情绪；阅读填空明代大旅行家徐霞客与“中国旅游日”；情景运用5幅1:1原卷看图写话及《Enjoy Travel, Taste Life》旅行主题英语征文。逐题配备详解、核心考点讲义与满分范文。",
   sections: [
     {
       id: "sec-read-a",
@@ -199,7 +199,7 @@ window.JINAN_PAPERS.push({
           analysis: "逐句梳理第二段女士的三次情绪变化：① 听到“hǎo ma nǐ?”时“looked at him in surprise”→ **Surprised**；② 听到“chī nǐ fàn le ma?”时“shot him an angry look”→ **unhappy**；③ 冲出电梯被追到街上大喊“míng tiān jiàn!”时“the woman was scared”→ **afraid**。与 C 项完全一一对应。故选 C。",
           handout: {
             core: "in surprise（Surprised）→ angry look（unhappy）→ scared（afraid）。",
-            trap: "无，按时间轴抓情绪关键词即可秒杀。",
+            trap: "无，按时间轴抓情绪关键词即可快速判断。",
             vocab: ["shoot sb. an angry look 怒视某人", "rush out 冲出", "scared 害怕的"]
           }
         },
@@ -1037,7 +1037,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

@@ -1,4 +1,4 @@
-// 2026年11月济南市天桥区八年级上学期期中英语真题 —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题名师讲义
+// 2026年11月济南市天桥区八年级上学期期中英语真题 —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题讲义
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-tianqiao-mid-2026",
@@ -20,7 +20,7 @@ window.JINAN_PAPERS.push({
     "八上期中",
     "汉译英",
     "全彩配图",
-    "名师精讲"
+    "精讲"
   ],
   "sourceNote": "原卷《2026-2027学年第一学期八年级阶段性诊断英语试题（天桥区26.11）》满分150分（含听力20分）；本在线版完整收录笔试全部130分真题（阅读A/B/C/D、七选五、补全对话、完形填空、阅读填空、汉译英10句及作文），阅读A篇 School Trip Notice 彩色海报图已按原卷1:1全彩护眼精绘还原。",
   "sections": [
@@ -2550,7 +2550,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Most painters learn it from famous teachers.",
-          "zh": "大多数画家是跟着名师学的。"
+          "zh": "大多数画家是跟着学的。"
         },
         {
           "key": "E",
@@ -2575,7 +2575,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾总起句（引出下文）",
-          "analysis": "**① 空格位置**：第 1 段段尾。后面三段分别以 First、Second、Third 开头，所以这里要起“引出下文”的作用。\n**② 线索**：空前：“Many visitors from other countries love it for its quiet and special beauty.”（许多外国游客因为它宁静而独特的美而喜爱它。）空后：第 2–4 段用 First / Second / Third 分条介绍中国画的特点（工具和墨、画中的诗与情感、自然题材）。前文的 it 都指 Chinese painting。\n**③ 代入验证**：B 项“Here are some interesting facts about it.”（下面是关于它的一些有趣的事实。）it 指中国画，Here are ... 引出后面列举的三点，与 First / Second / Third 衔接自然。连读：许多外国游客喜爱它宁静而独特的美。下面是关于它的一些有趣的事实。首先……\n**④ 排除**：F 项“Many students know a lot about Chinese paintings.”（许多学生对中国画很了解）——与前句的外国游客无关，也引不出后面的分条介绍。D 项讲画家跟名师学画，后文并没有展开这个话题。\n**结论**：段尾总起句，引出下文三点。官方答案：B。",
+          "analysis": "**① 空格位置**：第 1 段段尾。后面三段分别以 First、Second、Third 开头，所以这里要起“引出下文”的作用。\n**② 线索**：空前：“Many visitors from other countries love it for its quiet and special beauty.”（许多外国游客因为它宁静而独特的美而喜爱它。）空后：第 2–4 段用 First / Second / Third 分条介绍中国画的特点（工具和墨、画中的诗与情感、自然题材）。前文的 it 都指 Chinese painting。\n**③ 代入验证**：B 项“Here are some interesting facts about it.”（下面是关于它的一些有趣的事实。）it 指中国画，Here are ... 引出后面列举的三点，与 First / Second / Third 衔接自然。连读：许多外国游客喜爱它宁静而独特的美。下面是关于它的一些有趣的事实。首先……\n**④ 排除**：F 项“Many students know a lot about Chinese paintings.”（许多学生对中国画很了解）——与前句的外国游客无关，也引不出后面的分条介绍。D 项讲画家跟学画，后文并没有展开这个话题。\n**结论**：段尾总起句，引出下文三点。官方答案：B。",
           "handout": {
             "core": "后文 First / Second / Third 分条展开 → 段尾填总起句 Here are some interesting facts about it。",
             "trap": "F 项也提到 Chinese paintings，但讲学生很了解中国画，引不出下文。",
@@ -2643,7 +2643,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 语义补充（patient → practice）",
-          "analysis": "**① 空格位置**：最后一段段中，紧跟“学中国画需要耐心”，补充说明为什么需要耐心。\n**② 线索**：空前：“If you want to learn Chinese painting, you need to be patient (耐心的).”（如果你想学中国画，你需要有耐心。）空后：“It will open a new world and bring you a special way to enjoy the beauty around us.”（它会为你打开一个新世界……）关键词 learn 和 patient：学画为什么需要耐心？因为需要长期练习。\n**③ 代入验证**：A 项“It takes lots of practice to paint well.”（要画好需要大量的练习。）It takes ... to do sth. 意为“做某事需要……”。连读：如果你想学中国画，你需要有耐心。要画好需要大量练习。它会为你打开一个新世界……“需要耐心 → 因为要大量练习”，逻辑顺畅。\n**④ 排除**：D 项“Most painters learn it from famous teachers.”（大多数画家跟名师学画）——与“需要耐心”没有联系，而且文中没有依据。F 项“Many students know a lot about Chinese paintings.”——讲学生已经很了解中国画，与“想学就要有耐心”衔接不上。\n**结论**：用“需要大量练习”解释“需要耐心”。官方答案：A。",
+          "analysis": "**① 空格位置**：最后一段段中，紧跟“学中国画需要耐心”，补充说明为什么需要耐心。\n**② 线索**：空前：“If you want to learn Chinese painting, you need to be patient (耐心的).”（如果你想学中国画，你需要有耐心。）空后：“It will open a new world and bring you a special way to enjoy the beauty around us.”（它会为你打开一个新世界……）关键词 learn 和 patient：学画为什么需要耐心？因为需要长期练习。\n**③ 代入验证**：A 项“It takes lots of practice to paint well.”（要画好需要大量的练习。）It takes ... to do sth. 意为“做某事需要……”。连读：如果你想学中国画，你需要有耐心。要画好需要大量练习。它会为你打开一个新世界……“需要耐心 → 因为要大量练习”，逻辑顺畅。\n**④ 排除**：D 项“Most painters learn it from famous teachers.”（大多数画家跟学画）——与“需要耐心”没有联系，而且文中没有依据。F 项“Many students know a lot about Chinese paintings.”——讲学生已经很了解中国画，与“想学就要有耐心”衔接不上。\n**结论**：用“需要大量练习”解释“需要耐心”。官方答案：A。",
           "handout": {
             "core": "be patient（要有耐心）→ It takes lots of practice to paint well。",
             "trap": "D 项提到 learn，与空前 learn 字面重复，但意思与“耐心”无关。",

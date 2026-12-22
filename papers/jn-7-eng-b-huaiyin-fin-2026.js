@@ -1,7 +1,7 @@
 window.EXAM_PAPERS = window.EXAM_PAPERS || [];
 window.EXAM_PAPERS.push({
   id: "jn-7-eng-b-huaiyin-fin-2026",
-  title: "2026.06.25 济南市槐荫区七年级下学期期末英语试题（含官方答案）",
+  title: "2026.06.25 济南市槐荫区七年级下学期期末英语试题",
   subject: "english",
   grade: "7",
   term: "下学期期末",

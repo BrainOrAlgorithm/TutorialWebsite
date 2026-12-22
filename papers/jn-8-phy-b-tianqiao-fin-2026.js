@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-phy-b-tianqiao-fin-2026",
-  title: "2026年6月济南市天桥区八年级下学期期末物理真题（含官方答案）",
+  title: "2026年6月济南市天桥区八年级下学期期末物理真题",
   shortTitle: "26.6天桥八下物理期末",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   examTime: "60 分钟",
   tags: ["2026期末", "天桥区", "八年级物理", "力学与浮力", "含官方答案"],
-  summary: "完整收录2025—2026学年第二学期济南市天桥区八年级物理期末真题（10道单选+5道多选+11道非选择题，满分100分，60分钟），含20幅1:1超清原卷配图及官方参考答案逐题精析。",
+  summary: "完整收录2025—2026学年第二学期济南市天桥区八年级物理期末真题（10道单选+5道多选+11道非选择题，满分100分，60分钟），含20幅1:1原卷配图及官方参考答案逐题精析。",
   sections: [
     {
       id: "sec-mcq-single",

@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-phy-licheng-mid-2026",
-  title: "2026年11月济南市历城区八年级期中物理真题（含官方参考答案）",
+  title: "2026年11月济南市历城区八年级期中物理真题",
   shortTitle: "26.11历城八上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026—2027学年度第一学期期中质量检测·八年级物理试题（2026.11 历城区）》全卷 27 题（单选10题 + 济南特色多选5题 + 填空4题 + 光学作图2题 + 天都一号/黄岗路黄河隧道/G2660高铁计算3题 + 平面镜/故宫乾清宫点亮金匾/斜面测速实验探究3题），严格核对原卷逐字题干与官方参考答案及评分意见，配齐 1:1 原卷超清配图与数据表 39 幅。",
+  summary: "完整收录《2026—2027学年度第一学期期中质量检测·八年级物理试题（2026.11 历城区）》全卷 27 题（单选10题 + 济南特色多选5题 + 填空4题 + 光学作图2题 + 天都一号/黄岗路黄河隧道/G2660高铁计算3题 + 平面镜/故宫乾清宫点亮金匾/斜面测速实验探究3题），严格核对原卷逐字题干与官方参考答案及评分意见，配齐 1:1 原卷配图与数据表 39 幅。",
   sections: [
     {
       id: "sec-single",
@@ -265,7 +265,7 @@ window.JINAN_PAPERS.push({
       id: "sec-fill",
       title: "三、非选择题 · 填空与光学作图（第16–21题，共22分）",
       type: "blank",
-      instruction: "16–19 题为规范填空（每空2分，共16分）；20–21 题为光学作图题（每题3分，共6分）。",
+      instruction: "16–19 题为填空（每空2分，共16分）；20–21 题为光学作图题（每题3分，共6分）。",
       questions: [
         {
           num: "16(1)",
@@ -350,7 +350,7 @@ window.JINAN_PAPERS.push({
       id: "sec-calc",
       title: "三、非选择题 · 计算题（第22–24题，共18分）",
       type: "blank",
-      instruction: "规范写出已知/公式、单位换算、代入数据与作答。",
+      instruction: "",
       questions: [
         {
           num: 22,
@@ -396,7 +396,7 @@ window.JINAN_PAPERS.push({
       id: "sec-exp",
       title: "三、非选择题 · 实验探究题（第25–27题，共20分）",
       type: "blank",
-      instruction: "涵盖平面镜成像深度拓展（厚玻璃板/对称字母/平移与内倒窗）、故宫乾清宫“点亮金匾”光反射规律探究及斜面测速误差反思。",
+      instruction: "",
       questions: [
         {
           num: "25(1)",

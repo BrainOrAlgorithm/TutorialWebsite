@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-phy-lixia-mid-2026",
-  title: "2026年11月济南市历下区八年级期中物理真题（含官方参考答案）",
+  title: "2026年11月济南市历下区八年级期中物理真题",
   shortTitle: "26.11历下八上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《八年级物理学情调研（2026.11）》（济南市历下区）全卷 27 题（单选10题 + 济南特色多选5题 + 填空5题 + 光学作图2题 + 计算2题 + 斜面测速/材料降噪/主动式集光器实验探究3题），严格核对原卷逐字题干与官方参考答案及评分意见，配齐 1:1 原卷超清无水印配图与数据表 34 幅。",
+  summary: "完整收录《八年级物理学情调研（2026.11）》（济南市历下区）全卷 27 题（单选10题 + 济南特色多选5题 + 填空5题 + 光学作图2题 + 计算2题 + 斜面测速/材料降噪/主动式集光器实验探究3题），严格核对原卷逐字题干与官方参考答案及评分意见，配齐 1:1 原卷无水印配图与数据表 34 幅。",
   sections: [
     {
       id: "sec-single",
@@ -208,7 +208,7 @@ window.JINAN_PAPERS.push({
           answer: "AD",
           points: 4,
           analysis: "保持激光笔位置和入射方向不变，水面上升时：水面始终水平、法线始终竖直，因此入射角、反射角、折射角均保持不变（C 错），新反射光线始终与原反射光线平行（D 正确）。由于入射点 O 沿入射光线 MO 向右上方移动，平行平移后的反射光线在左侧水槽壁上的光点 A 向上移动（A 正确），而平行平移后的折射光线向右平移，照在左侧壁上的光点 B 向下移动（B 错）。官方答案：AD。",
-          keyPoint: "液面升降光斑移动秒杀法：水面上升 → 入射点沿 MO 右上移 → 反射光上移（A 上）、折射光右移（B 下）"
+          keyPoint: "液面升降光斑移动快解法：水面上升 → 入射点沿 MO 右上移 → 反射光上移（A 上）、折射光右移（B 下）"
         },
         {
           num: 15,
@@ -241,7 +241,7 @@ window.JINAN_PAPERS.push({
       id: "sec-fill",
       title: "三、非选择题 · 填空与光学作图（第16–22题，共26分）",
       type: "blank",
-      instruction: "16–20 题为规范填空（每空2分，共20分）；21–22 题为光学作图题（每题3分，共6分）。",
+      instruction: "16–20 题为填空（每空2分，共20分）；21–22 题为光学作图题（每题3分，共6分）。",
       questions: [
         {
           num: "16(1)",
@@ -343,7 +343,7 @@ window.JINAN_PAPERS.push({
       id: "sec-calc",
       title: "三、非选择题 · 计算题（第23–24题，共11分）",
       type: "blank",
-      instruction: "规范写出已知量、公式、单位换算及计算步骤。",
+      instruction: "",
       questions: [
         {
           num: 23,
@@ -381,7 +381,7 @@ window.JINAN_PAPERS.push({
       id: "sec-exp",
       title: "三、非选择题 · 实验探究题（第25–27题，共23分）",
       type: "blank",
-      instruction: "完整涵盖斜面测平均速度、装修材料隔音探究及绿色建筑主动式集光器光学综合探究。",
+      instruction: "",
       questions: [
         {
           num: "25(1)",

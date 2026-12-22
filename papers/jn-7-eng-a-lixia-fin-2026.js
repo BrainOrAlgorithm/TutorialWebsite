@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-eng-a-lixia-fin-2026",
-  title: "2026年1月济南市历下区七年级上学期期末英语真题（含名师详解与1:1超清插图）",
+  title: "2026年1月济南市历下区七年级上学期期末英语真题",
   shortTitle: "26.1历下七上期末英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 120,
   examTime: "笔试 120 分（原卷含听力 30 分共 150 分 / 120 分钟）",
-  summary: "完整收录《2026年1月济南市历下区七年级英语学情调研（期末）》笔试全部120分真题（保留原卷21–80题及写作编号）：阅读理解A篇 Sunshine Hotel 入住须知便签图、B篇盲人夜间提灯“助人即助己”哲理故事、C篇英国公益项目 Birthday Party Project 为无家可归儿童庆生、D篇课外活动助力大学申请（含篇章结构四选一图）；阅读七选五“保持书桌整洁的四个简单习惯”；补全对话 Judy 与 Alan 相约周末照顾可爱小白猫；完形填空8岁擦鞋童 Charlie 拾金不昧归还中奖彩票；阅读填空中华典故“程门立雪”（程颐、杨时与游酢）；情境运用5幅1:1原卷超清看图写话及《My First Term of Middle School》云图关键词英语作文。全卷逐题配备名师详解、核心考点讲义与高分范文。",
+  summary: "完整收录《2026年1月济南市历下区七年级英语学情调研（期末）》笔试全部120分真题（保留原卷21–80题及写作编号）：阅读理解A篇 Sunshine Hotel 入住须知便签图、B篇盲人夜间提灯“助人即助己”哲理故事、C篇英国公益项目 Birthday Party Project 为无家可归儿童庆生、D篇课外活动助力大学申请（含篇章结构四选一图）；阅读七选五“保持书桌整洁的四个简单习惯”；补全对话 Judy 与 Alan 相约周末照顾可爱小白猫；完形填空8岁擦鞋童 Charlie 拾金不昧归还中奖彩票；阅读填空中华典故“程门立雪”（程颐、杨时与游酢）；情境运用5幅1:1原卷看图写话及《My First Term of Middle School》云图关键词英语作文。全卷逐题配备详解、核心考点讲义与高分范文。",
   sections: [
     {
       id: "sec-read-a",
@@ -405,7 +405,7 @@ window.JINAN_PAPERS.push({
           analysis: "第二段连续使用两次举例标志词 **such as**：“There are many choices, **such as** the drama club and the book club... **such as** Future Teachers of Singapore Club.”通过列举戏剧社、读书社、新加坡未来教师社等具体社团例子来说明选择丰富，即 A 项“By giving examples.”（举例子）。故选 A。",
           handout: {
             core: "识别举例标志词 such as / for example / like → By giving examples（A）。",
-            trap: "无，看到连续两次 such as 即可秒杀。",
+            trap: "无，看到连续两次 such as 即可快速判断。",
             vocab: ["choice 选择", "drama club 戏剧社", "such as 例如"]
           }
         },
@@ -1041,7 +1041,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

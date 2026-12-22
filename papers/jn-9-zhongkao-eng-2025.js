@@ -1,12 +1,12 @@
 // 济南市 2025年九年级学业水平考试（中考）英语试题（完整笔试卷 · 含官方参考答案与满分范文）
 // 命题机构：济南市教育教学研究院 · 2025年6月中考真题
 // 100% 核对官方参考答案（21-65客观题 + 66-75阅读填空 + 76-80情景运用 + 81官方参考范文）
-// 配套全套7幅1:1原卷超清裁剪插图（阅读A图文表、情景运用Q76-Q80五图、Teenage Sports作文思维导图）
+// 配套全套7幅1:1原卷裁剪插图（阅读A图文表、情景运用Q76-Q80五图、Teenage Sports作文思维导图）
 
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-zhongkao-eng-2025",
-  title: "2025年济南市中考英语官方真题（含官方参考答案、1:1超清插图与名师精讲）",
+  title: "2025年济南市中考英语官方真题",
   shortTitle: "2025济南中考英语真题",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -22,8 +22,8 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  tags: ["2025中考真题", "官方答案核对", "AI可持续建筑", "传统蹴鞠文化", "Enjoy Sports, Keep Fit!", "超清配图", "名师精讲"],
-  summary: "完整收录《济南市2025年九年级学业水平考试·英语试题》笔试全部120分官方真题（阅读A青少年展现最佳形象三要素、B双目失明却坚强热心的外公、C婆罗洲森林猩猩野化学校、D人工智能赋能可持续建筑；七选五如何恰当给朋友提建议；补全对话校园劳动周农场与环保实践；完形填空Green Street社区花园重焕生机；阅读填空中国古代传统体育“蹴鞠”；情境运用5幅看图写话及《Enjoy Sports, Keep Fit!》青少年体育运动论坛投稿），100%核对官方参考答案与官方参考范文，配套7幅1:1原卷超清裁剪插图与逐题名师讲义。",
+  tags: ["2025中考真题", "官方答案核对", "AI可持续建筑", "传统蹴鞠文化", "Enjoy Sports, Keep Fit!", "配图", "精讲"],
+  summary: "完整收录《济南市2025年九年级学业水平考试·英语试题》笔试全部120分官方真题（阅读A青少年展现最佳形象三要素、B双目失明却坚强热心的外公、C婆罗洲森林猩猩野化学校、D人工智能赋能可持续建筑；七选五如何恰当给朋友提建议；补全对话校园劳动周农场与环保实践；完形填空Green Street社区花园重焕生机；阅读填空中国古代传统体育“蹴鞠”；情境运用5幅看图写话及《Enjoy Sports, Keep Fit!》青少年体育运动论坛投稿），100%核对官方参考答案与官方参考范文，配套7幅1:1原卷裁剪插图与逐题讲义。",
   sections: [
     {
       id: "sec-read-a",
@@ -515,7 +515,7 @@ window.JINAN_PAPERS.push({
           knowledgePoint: "七选五 · 问答精准匹配（一般疑问句 + The answer is yes）",
           analysis: "空后紧接“The answer is yes... if it's done in the right way.”，说明第 42 空必是一个一般疑问句！七个选项中唯有 C 项是一般疑问句“So is it a good idea to try to give advice at all?”，一击锁定，选 C。（官方参考答案：C）",
           handout: {
-            core: "秒杀信号词：The answer is yes → 唯一一般疑问句 C！",
+            core: "信号词：The answer is yes → 唯一一般疑问句 C！",
             trap: "无。",
             vocab: ["at all 究竟；根本"]
           }
@@ -1138,7 +1138,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（2025济南中考官方5图1:1超清还原）",
+      title: "第四部分 写作 · 第一节 情境运用（2025济南中考官方5图1:1还原）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [
@@ -1266,7 +1266,7 @@ window.JINAN_PAPERS.push({
     {
       id: "sec-writing",
       title: "第四部分 写作 · 第二节 作文（《Enjoy Sports, Keep Fit!》青少年体育运动主题论坛发言）",
-      subtitle: "满分25分，词数100左右（含官方参考范文与名师讲义）",
+      subtitle: "满分25分，词数100左右（含官方参考范文与讲义）",
       type: "writing",
       visualId: "eng9_zk_25_writing_mindmap",
       passage: "假定你是李华，你校英语社团发起了关于“激励青少年进行体育运动”的主题论坛活动。请你根据思维导图做出两种最佳选择，并用英语写一篇文章，发表在论坛上。内容包括：\n1. 你的选择；\n2. 陈述理由；\n3. 发出倡议。\n\n注意：\n1. 词数 100 左右，题目已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n参考词汇：encouraging 激励人的\n\n**Enjoy Sports, Keep Fit!**",

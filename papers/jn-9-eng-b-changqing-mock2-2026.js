@@ -1,4 +1,4 @@
-// 2026年5月济南市长清区九年级中考二模英语真题卷（2025-2026学年）—— 独立教研精解 + 逐句精译 + 11幅1:1原卷超清插图
+// 2026年5月济南市长清区九年级中考二模英语真题卷（2025-2026学年）—— 独立教研精解 + 逐句精译 + 11幅1:1原卷插图
 // 数据格式：window.JINAN_PAPERS
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市长清区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026年5月济南市长清区九年级中考二模英语真题（《九年级阶段检测 英语试题》）：涵盖听力（1–20题听前预测训练）、阅读理解4篇（A篇羽绒服选购指南与绒子结构图、B篇放风筝与释怀成长故事、C篇皮肤触觉与感受器灵敏度坐标图、D篇数字黑洞与纸质书保存价值）、阅读七选五（倒走益处）、补全对话（毕业回乡支教）、完形填空（接纳手部伤疤与自我成长）、阅读填空（陶渊明《饮酒》赏析）、情境运用（5幅看图写句原图）及作文（“双减”课间延长书信《Life during breaks》附原卷思维导图）。笔试全部61题均附独立逐题深度解析、语篇逐句中英对照精译与名师讲义。",
+  "summary": "2026年5月济南市长清区九年级中考二模英语真题（《九年级阶段检测 英语试题》）：涵盖听力（1–20题听前预测训练）、阅读理解4篇（A篇羽绒服选购指南与绒子结构图、B篇放风筝与释怀成长故事、C篇皮肤触觉与感受器灵敏度坐标图、D篇数字黑洞与纸质书保存价值）、阅读七选五（倒走益处）、补全对话（毕业回乡支教）、完形填空（接纳手部伤疤与自我成长）、阅读填空（陶渊明《饮酒》赏析）、情境运用（5幅看图写句原图）及作文（“双减”课间延长书信《Life during breaks》附原卷思维导图）。笔试全部61题均附独立逐题深度解析、语篇逐句中英对照精译与讲义。",
   "sections": [
     {
       "id": "sec-0",
@@ -1011,7 +1011,7 @@ window.JINAN_PAPERS.push({
           "analysis": "**① 构词法拆解**：否定前缀 ir-（不）+ 词根 replace（替代）+ 形容词后缀 -able（可……的）= “不可替代的”，意即独一无二、无可取代的（**Unique**）。\n**② 语境印证**：We often take touch for granted, **but** it is irreplaceable. When people lose other senses, touch often steps up to help. 转折词 but 后面必为褒义评价，A（无用的）、B（危险的）、D（不舒服的）全是贬义词，直接排除！参考答案：C。",
           "handout": {
             "core": "ir-（否定）+ replace（替代）+ -able = 不可替代的 ≈ Unique（独一无二的，选 C）。",
-            "trap": "遇到生词先判情感色彩：A/B/D 全是负向贬义词，单靠 but 转折即可秒杀 C。",
+            "trap": "遇到生词先判情感色彩：A/B/D 全是负向贬义词，单靠 but 转折即可快速判断 C。",
             "vocab": ["irreplaceable adj. 不可替代的", "unique adj. 独一无二的"]
           }
         },
@@ -1235,7 +1235,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "多细节组合筛选 · 排除张冠李戴项",
           "analysis": "**逐条核对**：\n- **① 正确**：第 3 段 We don't need special tools or technology to read them.；\n- **② 正确**：第 1 段 old books hundreds of years old 与第 3 段《本草纲目》存世 400 余年；\n- **③ 错误**：“容易损坏停止工作”是第 2 段老式电子播放器（old music players no longer work）的问题，并非纸质书特点！排除含 ③ 的 B、C、D 三项；\n- **④ 正确**：第 4、5 段 printed books remain a safe way to keep information / the safest choice。\n综上，选 A（①②④）。参考答案：A。",
           "handout": {
-            "core": "排除法秒杀：③ 属于老式播放器而非纸质书，排除 B/C/D 直接锁定 A（①②④）。",
+            "core": "排除法快速判断：③ 属于老式播放器而非纸质书，排除 B/C/D 直接锁定 A（①②④）。",
             "trap": "组合选择题先找最明显的错误项（③），往往一招排除三个干扰项。",
             "vocab": ["feature n. 特征；特点", "protect ... from 保护……免受"]
           }
@@ -2281,7 +2281,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "VII. 书面表达 · 第一节 情境运用（5幅原卷超清看图写句）",
+      "title": "VII. 书面表达 · 第一节 情境运用（5幅原卷看图写句）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "questions": [
@@ -2439,7 +2439,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "handout": {
-        "title": "情境运用 5 图 · 看图写句满分秘籍",
+        "title": "情境运用 5 图 · 看图写句方法",
         "corePoints": [
           "审图抓核心信号：76 题时钟 7:00（at 7:00）、77 题合作植树 + since last year（现在完成时）、78 题“母亲节快乐”+ I'll（一般将来时）、79 题发烧卧床 + yesterday（一般过去时）、80 题衬衫与 100%棉 + Yes, it is.（被动语态 be made of cotton）。",
           "中考五大核心时态/语态一次考齐：一般现在时三单（goes）→ 现在完成时（have planted）→ 一般将来时（will do）→ 一般过去时（had / was）→ 一般现在时被动语态（Is ... made of）。",
@@ -2607,7 +2607,7 @@ window.JINAN_PAPERS.push({
             "en": "Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.",
             "zh": "它们不仅帮助我们保持健康、增进友谊，还让我们在课堂上更加专注。",
             "pattern": "Not only + 助动词 + 主语 + 动词原形 ..., but + 主语 + also ...",
-            "note": "一档高分必杀句型，一举总结健康、友谊与学习三大益处。"
+            "note": "一档高分句型，一举总结健康、友谊与学习三大益处。"
           }
         ],
         "wordCount": "正文 116 词（不含已给开头与落款）"

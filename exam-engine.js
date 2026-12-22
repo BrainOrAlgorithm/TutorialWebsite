@@ -152,7 +152,7 @@
       const out = [];
       let i = 0;
       const isPipeRow = (ln) => /^\s*\|.+\|\s*$/.test(ln);
-      const isSepRow = (ln) => /^\s*\|[\s:\-|]+\|\s*$/.test(ln) && /-/.test(ln);
+      const isSepRow = (ln) => /^\s*\|[\s:\-—–|]+\|\s*$/.test(ln) && /[-—–]/.test(ln);   // 标点美化会把 --- 变成破折号，两种都认
       const parseCells = (ln) => ln.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
       while (i < lines.length) {
         if (i + 1 < lines.length && isPipeRow(lines[i]) && isSepRow(lines[i + 1])) {
@@ -163,8 +163,8 @@
             bodyRows.push(parseCells(lines[i]));
             i++;
           }
-          const ths = headers.map((h) => `<th>${h}</th>`).join("");
-          const trs = bodyRows.map((row) => `<tr>${row.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("");
+          const ths = headers.map((h) => { const n = h.replace(/<[^>]+>/g, "").length; return `<th${n > 5 ? ' class="w"' : ' class="s"'}>${h}</th>`; }).join("");
+          const trs = bodyRows.map((row) => `<tr>${row.map((c) => { const n = c.replace(/<[^>]+>/g, "").length; return `<td${n > 22 ? ' class="l"' : n <= 9 ? ' class="s"' : ""}>${c}</td>`; }).join("")}</tr>`).join("");
           out.push(`<div class="qc-md-table-wrap"><table class="qc-md-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
         } else {
           out.push(lines[i]);
@@ -1151,12 +1151,19 @@
       .replace(/([；;。])\s*(?=(?:\*\*)?[A-G]\s*(?:选?项)?\s*(?:正确|错误|不正确|对|错)\s*(?:\*\*)?\s*[：:，,])/g, "$1\n").split(/\n+/).map((x) => x.trim()).filter(Boolean);
     const blocks = [], last = () => blocks[blocks.length - 1];
     lines.forEach((ln) => {
+      if (/^\|.+\|$/.test(ln)) {                          // 表格的几行要连在一起才能画成表
+        const t = last() && last().t;
+        if (!t) return blocks.push({ t: [ln] });
+        return typeof t[t.length - 1] === "string" && /\|$/.test(t[t.length - 1]) && /^\|/.test(t[t.length - 1]) ? void (t[t.length - 1] += "\n" + ln) : void t.push(ln);
+      }
       const m = ln.match(RE_STEP);
       if (m) return blocks.push({ k: m[2], t: [m[3]] });
       const o = ln.match(RE_OPT);
       if (o) { if (!last() || !last().o) blocks.push({ o: [] }); return last().o.push([o[1], !/错|不|[✗✘×]/.test(o[2]), o[3]]); }
+      const cap = ln.match(/^(?:\*\*)?【([^】\n]{2,14})】\s*[：:]?(?:\*\*)?$/);   // 单独成行的小标题
+      if (cap) return /精析|详解|解析|答案/.test(cap[1]) ? undefined : void blocks.push({ k: cap[1], t: [] });
       const b = ln.match(/^[-•·]\s+([\s\S]*)$/);
-      if (b) { if (!last() || last().no || last().o) blocks.push({ t: [] }); return last().t.push({ li: b[1] }); }
+      if (b) { if (!last() || last().o) blocks.push({ t: [] }); return last().t.push({ li: b[1] }); }
       const h = ln.match(RE_NAME);
       if (h) return blocks.push({ k: h[1] || h[2] || h[3], t: [h[4]] });
       const n = lines.length > 1 && ln.match(/^([①-⑳]|[（(]\d+[）)])\s*([\s\S]*)$/);
@@ -1164,13 +1171,25 @@
       if (blocks.length && (last().k || last().no)) return last().t.push(ln);
       blocks.push({ t: [ln] });
     });
-    const body = (t) => t.map((x, i) => (x.li !== undefined ? `${i && t[i - 1].li !== undefined ? "" : '<ul class="x-ul">'}<li>${renderRichText(x.li)}</li>${t[i + 1] && t[i + 1].li !== undefined ? "" : "</ul>"}` : `<p>${renderRichText(x)}</p>`)).join("");
-    return blocks.map((b) => {
+    const body = (t) => t.map((x, i) => (x.li !== undefined ? `${i && t[i - 1].li !== undefined ? "" : '<ul class="x-ul">'}<li>${renderRichText(x.li)}</li>${t[i + 1] && t[i + 1].li !== undefined ? "" : "</ul>"}` : /^\|/.test(x) ? renderRichText(x) : `<p>${renderRichText(x)}</p>`)).join("");
+    const mixed = blocks.some((b) => b.k || b.o);         // 有文字标签时，（1）（2）也用同样宽的标签列，左边对齐
+    return blocks.filter((b) => b.o || b.t.length).map((b) => {
       if (b.o) return `<div class="x-step"><b class="x-lab">逐项看</b><div><ul class="ms-opts">${b.o.map(([l, ok, t]) => `<li class="${ok ? "ok" : "bad"}"><b>${l}</b><i>${ok ? ICO.check : ICO.cross}<span class="sr">${ok ? "正确" : "错误"}</span></i><div>${t ? renderRichText(t) : ok ? "正确" : "错误"}</div></li>`).join("")}</ul></div></div>`;
       if (b.k) return `<div class="x-step ${b.k.length > 4 ? "is-long" : ""} ${/易错|注意/.test(b.k) ? "is-trap" : ""}"><b class="x-lab">${escapeHTML(b.k)}</b><div>${body(b.t)}</div></div>`;
-      if (b.no) return `<div class="x-step is-no"><b class="x-lab">${escapeHTML(b.no)}</b><div>${body(b.t)}</div></div>`;
+      if (b.no) return `<div class="x-step ${mixed ? "" : "is-no"}"><b class="x-lab">${escapeHTML(b.no)}</b><div>${body(b.t)}</div></div>`;
       return `<div class="x-para">${body(b.t)}</div>`;
     }).join("");
+  }
+
+  // 整道题就是作图（数据里的 mode: "draw" 也用在需要自己判分的计算题上，不能只看它）
+  const onlyDraw = (q) => q.mode === "draw" && /画|作图|作出|补全|补充完整|连接|连线|标出|描|尺规|示意图|电路图|光路|改接|在图/.test(String(q.stem || "")) && !/[（(][2２][)）]|②/.test(String(q.stem || ""));
+
+  // 输入框里的提示：只说格式（几个空、要不要单位），绝不能带出答案
+  function fillHint(q) {
+    const a = String([].concat(q.answer || "")[0]).split("|")[0], n = a.split(/[；;]/).filter((x) => x.trim()).length;
+    if (n > 1) return /[（(][1-9１-９①-⑨][)）]/.test(a) ? "按小题顺序写，中间用分号隔开" : `${"零一二三四五六七八九十"[n] || n}个空，中间用分号隔开`.replace("二个", "两个");
+    if (/^[-−]?[\d.]+(?:[×x*]10\S*)?\s*(?:[a-zA-ZΩ℃%°μ]|米|秒|千克|牛|焦|元|度|分)/.test(a) && !/_{2,}\s*(?:[a-zA-ZΩ℃%°μ]|米|秒|千克|牛|焦|元|度|分)/.test(String(q.stem || ""))) return "写出结果，带单位";
+    return "填写答案，按回车到下一题";
   }
 
   function renderControl(sec, q, key, userVal, res, showZh) {
@@ -1185,7 +1204,7 @@
       const seen = isAnaOpen(sec, key, res);
       const btn = (v, t) => `<button type="button" class="x-self-b is-${v} ${mark === v ? "on" : ""}" data-self="${escapeHTML(key)}" data-self-v="${v}">${t}</button>`;
       return `
-        ${q.mode === "draw" ? '<p class="x-hint">在草稿纸上作图，再打开解析对照参考图。</p>' : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="在草稿纸上写出过程，也可以把关键步骤或结果记在这里"${disabled}>${escapeHTML(userVal)}</textarea>`}
+        ${onlyDraw(q) ? '<p class="x-hint">在草稿纸上作图，再打开解析对照参考图。</p>' : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里"}"${disabled}>${escapeHTML(userVal)}</textarea>`}
         ${engineState.mock && !engineState.submitted ? "" : seen || mark ? `<div class="x-self"><span>对照答案，给自己判一下：</span>${btn("right", "做对了")}${btn("half", "对了一部分")}${btn("wrong", "没做对")}</div>` : ""}`;
     }
     if (sec.type === "gap75") {
@@ -1198,7 +1217,7 @@
     }
     if (!opts.length) {
       const long = String(q.answer || "").split("|")[0].length > 24;
-      return `<div class="x-fill"><input type="text" class="${graded ? (res.correct ? "ok" : "bad") : ""} ${long ? "is-long" : ""}" data-fill-q="${escapeHTML(key)}" value="${escapeHTML(userVal)}" placeholder="${escapeHTML(q.placeholder || "填写答案，按回车到下一题")}" autocomplete="off" autocapitalize="off" spellcheck="false"${disabled} />${graded && res.caseHint ? `<p class="x-hint">拼写正确，注意大小写：${escapeHTML(String(q.answer).split("|")[0])}</p>` : ""}</div>`;
+      return `<div class="x-fill"><input type="text" class="${graded ? (res.correct ? "ok" : "bad") : ""} ${long ? "is-long" : ""}" data-fill-q="${escapeHTML(key)}" value="${escapeHTML(userVal)}" placeholder="${escapeHTML(fillHint(q))}" autocomplete="off" autocapitalize="off" spellcheck="false"${disabled} />${graded && res.caseHint ? `<p class="x-hint">拼写正确，注意大小写：${escapeHTML(String(q.answer).split("|")[0])}</p>` : ""}</div>`;
     }
     const multi = sec.type === "multi_mcq";
     const picked = new Set(multi ? parseMultiLetters(userVal) : userVal ? [getOptionLetter(userVal)] : []);

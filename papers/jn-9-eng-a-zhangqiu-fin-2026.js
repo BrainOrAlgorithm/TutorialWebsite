@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-eng-a-zhangqiu-fin-2026",
-  title: "2026年1月济南市章丘区九年级上学期期末英语真题（含官方答案详解与1:1超清插图）",
+  title: "2026年1月济南市章丘区九年级上学期期末英语真题",
   shortTitle: "26.1章丘九上期末英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  summary: "完整收录《2026.1 济南市章丘区九年级期末英语试卷》笔试全部120分真题：阅读A青少年三大暑期成长项目海报（绘画/领导力/工程体验）、B三亚环保志愿者李金守护海洋与水域事迹、C仿生自学习行走机器人Toddler及其未来应用、D英语语言变迁的必然性与历史争议（斯威夫特与塞缪尔·约翰逊）；七选五青少年心理健康保护多维措施；补全对话周末社区志愿保洁之约；完形填空北大学子丁文鑫15天骑行1328公里赴京报到；阅读填空济南地铁8号线贯通市区与章丘（明水古城与龙山文化遗址）；情境运用5幅1:1原卷超清配图及书信写作《Should Teenagers Be Allowed to Take After-school Interest Classes?》。逐题核对参考答案与详解讲义。",
+  summary: "完整收录《2026.1 济南市章丘区九年级期末英语试卷》笔试全部120分真题：阅读A青少年三大暑期成长项目海报（绘画/领导力/工程体验）、B三亚环保志愿者李金守护海洋与水域事迹、C仿生自学习行走机器人Toddler及其未来应用、D英语语言变迁的必然性与历史争议（斯威夫特与塞缪尔·约翰逊）；七选五青少年心理健康保护多维措施；补全对话周末社区志愿保洁之约；完形填空北大学子丁文鑫15天骑行1328公里赴京报到；阅读填空济南地铁8号线贯通市区与章丘（明水古城与龙山文化遗址）；情境运用5幅1:1原卷配图及书信写作《Should Teenagers Be Allowed to Take After-school Interest Classes?》。逐题核对参考答案与详解讲义。",
   sections: [
     {
       id: "sec-read-a",
@@ -545,7 +545,7 @@ window.JINAN_PAPERS.push({
           knowledgePoint: "七选五 · 段落序数结构（First / Second / Third / Lastly）",
           analysis: "第二段开头为 First，第四段开头为 Third，第五段开头为 Lastly，故第三段首句必为 Second！且后文紧扣“Doing sports”与“getting enough sleep”，与 D 项“Second, good sleep and exercise are closely linked to mental health.”严丝合缝。答案：D。",
           handout: {
-            core: "First → Second → Third → Lastly 序数链条秒杀，叠加 sleep / exercise 复现。",
+            core: "First → Second → Third → Lastly 序数链条快速判断，叠加 sleep / exercise 复现。",
             trap: "绝不能漏看段落结构标志词！",
             vocab: ["relieve pressure 缓解压力", "be closely linked to 与……紧密相连"]
           }
@@ -1177,7 +1177,7 @@ window.JINAN_PAPERS.push({
     {
       id: "sec-sit",
       title: "第四部分 写作 · 第一节 情境运用（看图用完整句子提问或应答）",
-      subtitle: "共5小题，每小题2分，满分10分（配有5幅1:1原卷高清原图）",
+      subtitle: "共5小题，每小题2分，满分10分（配有5幅1:1原卷原图）",
       type: "fill",
       questions: [
         {

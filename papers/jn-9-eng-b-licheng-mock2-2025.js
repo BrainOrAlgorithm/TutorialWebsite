@@ -1,9 +1,9 @@
-// 2025.05 济南历城区九年级二模英语试题（含官方答案） —— 全卷官方答案 + 逐题精析 + 大题名师讲义
+// 2025.05 济南历城区九年级二模英语试题（含官方答案） —— 全卷官方答案 + 逐题精析 + 大题讲义
 // 数据格式：window.JINAN_PAPERS（大题 id、题号与原桥接版完全一致，已保存的作答进度与错题本不受影响）
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-licheng-mock2-2025",
-  "title": "2025.05 济南历城区九年级二模英语试题（含官方答案）",
+  "title": "2025.05 济南历城区九年级二模英语试题",
   "shortTitle": "2025历城区九年级英语",
   "stage": "zhongkao",
   "grade": "九年级",

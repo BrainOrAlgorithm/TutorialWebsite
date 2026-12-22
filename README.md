@@ -52,4 +52,5 @@ python3 -m http.server 8123
 
 - `q["题号"]`：`answer` 答案；`knowledge` 只写与这道题最贴合的考点；`idea` 思路；`options` 逐项判断；`steps` 解题步骤；`scoring` 评分；`pitfalls` 易错；`summary` 方法；`figures` 图解；`stemIssue` 原卷有误时的说明。两个大题题号相同时，键写成 `大题 id|题号`。
 - `s["大题 id"]`：`translation` 文言文、古诗逐句翻译；`essay` 作文范文与逐段点评；`writingGuide` 审题、选材、构思、写法、满分理由。
+- 改过 `papers/` 后运行 `node tools/check_papers.js`：题干、输入提示里不能出现答案（例如“如 BE”正好就是答案），也不能有口号式用语。
 - 写完运行 `node tools/check_analysis.js <试卷 id>`（查漏题、答案与逐项判断是否一致、译文与原文是否对得上），再运行 `node tools/build_index.js`。

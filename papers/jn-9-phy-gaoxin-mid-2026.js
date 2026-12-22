@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-phy-gaoxin-mid-2026",
-  title: "2026年11月济南市高新区九年级上学期期中物理真题（含官方答案）",
+  title: "2026年11月济南市高新区九年级上学期期中物理真题",
   shortTitle: "26.11高新九上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026—2027学年第一学期·九年级物理参考样题（2026.11）》（济南高新区）全卷 27 题（单选10题 + 多选5题 + 填空作图6题 + 计算3题 + 实验探究3题，满分100分，60分钟），含 28 幅 1:1 超清原卷配图（含全部数据表）与官方参考答案逐题精析。",
+  summary: "完整收录《2026—2027学年第一学期·九年级物理参考样题（2026.11）》（济南高新区）全卷 27 题（单选10题 + 多选5题 + 填空作图6题 + 计算3题 + 实验探究3题，满分100分，60分钟），含 28 幅 1:1 原卷配图（含全部数据表）与官方参考答案逐题精析。",
   sections: [
     {
       id: "sec-single",
@@ -252,7 +252,7 @@ window.JINAN_PAPERS.push({
       id: "sec-fill",
       title: "三、非选择题 · 填空与电路设计作图（第16–21题，共22分）",
       type: "blank",
-      instruction: "16–19 题为规范填空（每空2分，共16分）；20–21 题为电路设计作图自测题（每题3分，共6分）。",
+      instruction: "16–19 题为填空（每空2分，共16分）；20–21 题为电路设计作图自测题（每题3分，共6分）。",
       questions: [
         {
           num: "16(1)",
@@ -338,7 +338,7 @@ window.JINAN_PAPERS.push({
       id: "sec-calc",
       title: "三、非选择题 · 计算题（第22–24题，共18分）",
       type: "blank",
-      instruction: "规范写出公式、数据代入（带单位）、计算结果与结论对比。",
+      instruction: "",
       questions: [
         {
           num: 22,
@@ -359,7 +359,7 @@ window.JINAN_PAPERS.push({
         },
         {
           num: "23(2)",
-          stem: "（2）L₁、L₂ 两端的电压分别是多少？（按顺序写，如 3.5V、2.5V）",
+          stem: "（2）L₁、L₂ 两端的电压分别是多少？（按顺序写）",
           answer: "3.5V、2.5V|3.5V，2.5V|3.5V 2.5V|3.5, 2.5",
           analysis: "【官方标准解答（2）（4分）】\n因电源电压为 6 V，串联分压必小于 6 V，故图乙电压表选 0～3 V 量程，读得 L₂ 两端电压 U₂ = 2.5 V（1分）；\n因为 L₁ 和 L₂ 串联（1分），所以 U₁ = U - U₂ = 6 V - 2.5 V = 3.5 V（2分）。",
           keyPoint: "隐藏量程判断：分压必小于总压 6 V → 排除 12.5 V，锁定 2.5 V"
@@ -398,7 +398,7 @@ window.JINAN_PAPERS.push({
       id: "sec-exp",
       title: "三、非选择题 · 实验探究题（第25–27题，共20分）",
       type: "blank",
-      instruction: "涵盖水沸腾温度与沸点对比探究、海边沙与水吸热能力探究、串联电路电压规律探究。",
+      instruction: "",
       questions: [
         {
           num: "25(1)",

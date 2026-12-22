@@ -111,7 +111,7 @@
             if (q0.handout && q0.handout.core && q0.handout.core !== q0.analysis) corePts.push(q0.handout.core);
             const trapText = q0.handout && q0.handout.trap && !/^无[。.]?$/.test(String(q0.handout.trap).trim()) ? q0.handout.trap : "";
             sec.handout = {
-              title: `${q0.knowledgePoint || getShortSectionTitle(sec.title)} · 写作名师讲义`,
+              title: `${q0.knowledgePoint || getShortSectionTitle(sec.title)} · 写作讲义`,
               corePoints: corePts,
               vocabulary: (q0.handout && Array.isArray(q0.handout.vocab)) ? q0.handout.vocab : [],
               tips: trapText
@@ -208,7 +208,7 @@
           }
         });
 
-        // 若大题尚无独立 sec.handout，从逐题讲义自动聚合为规范名师讲义卡
+        // 若大题尚无独立 sec.handout，从逐题讲义自动聚合为讲义卡
         if (!sec.handout && (secCorePoints.length > 0 || secVocabSet.size > 0 || secTraps.length > 0)) {
           sec.handout = {
             auto: true, // 由逐题讲义汇总而来：页面上已在每道题下展示，只用于 Word 讲义

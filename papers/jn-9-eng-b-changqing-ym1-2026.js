@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟；已完整收录笔试 120 分）",
-  summary: "完整收录2026年4月济南市长清区九年级阶段检测（中考一模）英语试题笔试全部120分真题（阅读A互联网时代青少年生活技能问卷调研、B迈克尔期待祖父母小屋的暑假惊喜、C中唐诗人刘禹锡《秋词》与《陋室铭》赏析、D人类天生与后天习得怕蛇的科学探究；七选五AI/AR/VR与虚拟主播赋能数字购物；补全对话“旧物新用”塑料瓶台灯制作；完形填空“白纸黑点”的哲理课堂；阅读填空橄榄球少年Nick舍赛救羊的善举；情境运用5幅看图写话及25分书面表达《I Once Beat Myself》），配齐9幅1:1原卷超清插图与逐题深度精析讲义。",
+  summary: "完整收录2026年4月济南市长清区九年级阶段检测（中考一模）英语试题笔试全部120分真题（阅读A互联网时代青少年生活技能问卷调研、B迈克尔期待祖父母小屋的暑假惊喜、C中唐诗人刘禹锡《秋词》与《陋室铭》赏析、D人类天生与后天习得怕蛇的科学探究；七选五AI/AR/VR与虚拟主播赋能数字购物；补全对话“旧物新用”塑料瓶台灯制作；完形填空“白纸黑点”的哲理课堂；阅读填空橄榄球少年Nick舍赛救羊的善举；情境运用5幅看图写话及25分书面表达《I Once Beat Myself》），配齐9幅1:1原卷插图与逐题深度精析讲义。",
   sections: [
     {
       id: "sec-read-a",
@@ -718,7 +718,7 @@ window.JINAN_PAPERS.push({
           score: 1,
           knowledgePoint: "动词用法 · ask sb. to do sth.",
           analysis: "空格后为不定式结构“them to turn the paper over”。使役动词 let 与 make 后接省 to 不定式（let/make sb. do），故排除 B、C；老师要求学生翻卷作答用 asked（要求/让）最贴合课堂指令语境，而非 invited（邀请）。参考答案：A。",
-          handout: { core: "ask sb. to do sth.（带 to 不定式）；let/make 后须省 to → 选 A。", trap: "切勿忽略空格后方的 to，直接秒杀 B、C！", vocab: ["turn ... over 把……翻过来"] }
+          handout: { core: "ask sb. to do sth.（带 to 不定式）；let/make 后须省 to → 选 A。", trap: "切勿忽略空格后方的 to，直接得出 B、C！", vocab: ["turn ... over 把……翻过来"] }
         },
         {
           id: "53",
@@ -1035,7 +1035,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

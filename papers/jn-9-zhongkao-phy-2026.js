@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-zhongkao-phy-2026",
-  title: "2026年济南市中考物理官方真题（含逐题精析、标准作图与名师讲义）",
+  title: "2026年济南市中考物理官方真题",
   shortTitle: "2026济南市中考物理真题",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026年济南市中考物理试题》全卷 27 题（单选10题 + 济南特色多选5题 + 填空4题 + 受力/电热水壶电路作图2题 + 轮船排水量/水下机器人/压力传感器握力计计算3题 + 电流与电阻/光反射角反射器/杠杆杆秤实验探究3题），配齐 18 幅 1:1 全彩超清原卷配图与逐题独立验算精析。",
+  summary: "完整收录《2026年济南市中考物理试题》全卷 27 题（单选10题 + 济南特色多选5题 + 填空4题 + 受力/电热水壶电路作图2题 + 轮船排水量/水下机器人/压力传感器握力计计算3题 + 电流与电阻/光反射角反射器/杠杆杆秤实验探究3题），配齐 18 幅 1:1 全彩原卷配图与逐题独立验算精析。",
   sections: [
     {
       id: "sec-single",
@@ -232,7 +232,7 @@ window.JINAN_PAPERS.push({
       id: "sec-fill",
       title: "三、非选择题 · 填空与规范作图（第16–21题）",
       type: "blank",
-      instruction: "16–19 题为高频综合填空；20–21 题为力学受力与电路设计规范作图题。",
+      instruction: "16–19 题为填空。",
       questions: [
         {
           num: "16(1)",
@@ -316,7 +316,7 @@ window.JINAN_PAPERS.push({
       id: "sec-calc",
       title: "三、非选择题 · 综合计算题（第22–24题）",
       type: "blank",
-      instruction: "涵盖阿基米德排水量、液体压强与功/功率、压敏电阻“握力计”电学综合三大中考必考计算模块。",
+      instruction: "",
       questions: [
         {
           num: 22,
@@ -376,7 +376,7 @@ window.JINAN_PAPERS.push({
       id: "sec-exp",
       title: "三、非选择题 · 实验探究题（第25–27题）",
       type: "blank",
-      instruction: "完整涵盖探究电流与电阻关系、光的反射定律与角反射器、杠杆平衡与双方案简易杆秤设计三大中考核心实验。",
+      instruction: "",
       questions: [
         {
           num: "25(1)",

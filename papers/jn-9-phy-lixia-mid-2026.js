@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-phy-lixia-mid-2026",
-  title: "2026年11月济南市历下区九年级上学期期中物理真题（含逐题精析）",
+  title: "2026年11月济南市历下区九年级上学期期中物理真题",
   shortTitle: "26.11历下九上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026.11济南市历下区九年级物理学情调研》全卷 27 题（单选10题 + 多选5题 + 填空作图计算9题 + 实验探究3题，满分100分，60分钟），含 27 幅 1:1 超清原卷配图与独立验算逐题精析。",
+  summary: "完整收录《2026.11济南市历下区九年级物理学情调研》全卷 27 题（单选10题 + 多选5题 + 填空作图计算9题 + 实验探究3题，满分100分，60分钟），含 27 幅 1:1 原卷配图与独立验算逐题精析。",
   sections: [
     {
       id: "sec-single",
@@ -224,7 +224,7 @@ window.JINAN_PAPERS.push({
       id: "sec-nonchoice",
       title: "三、非选择题 · 填空、作图与计算（第16–24题，共40分）",
       type: "blank",
-      instruction: "含生活静电与热机填空、两道电路规范作图以及并联电阻、汽油机热效率、滑变双电源三道综合计算。",
+      instruction: "",
       questions: [
         {
           num: "16(1)",

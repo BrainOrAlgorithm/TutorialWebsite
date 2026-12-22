@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-phy-licheng-mid-2026",
-  title: "2026年11月济南市天桥区·历城区九年级上学期期中物理真题（含官方答案）",
+  title: "2026年11月济南市天桥区·历城区九年级上学期期中物理真题",
   shortTitle: "26.11天桥/历城九上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026—2027学年度第一学期济南市天桥区、历城区九年级物理期中联考质量检测》全卷 26 题（两区共用统考卷；单选10题 + 多选5题 + 填空作图计算与实验探究11题，满分100分，60分钟），含 22 幅 1:1 超清原卷配图与官方规范评分意见逐题精析。",
+  summary: "完整收录《2026—2027学年度第一学期济南市天桥区、历城区九年级物理期中联考质量检测》全卷 26 题（两区共用统考卷；单选10题 + 多选5题 + 填空作图计算与实验探究11题，满分100分，60分钟），含 22 幅 1:1 原卷配图与官方规范评分意见逐题精析。",
   sections: [
     {
       id: "sec-single",
@@ -234,7 +234,7 @@ window.JINAN_PAPERS.push({
       id: "sec-nonchoice",
       title: "三、非选择题 · 填空、作图与计算（第16–23题，共39分）",
       type: "blank",
-      instruction: "包含物理学史、热学、电路作图以及热水器热效率、声敏电阻噪声监测、并联分流三道综合计算。",
+      instruction: "",
       questions: [
         {
           num: "16(1)",

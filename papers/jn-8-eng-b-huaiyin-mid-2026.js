@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-eng-b-huaiyin-mid-2026",
-  title: "2026年4月济南市槐荫区八年级下学期期中英语真题（含官方参考答案与1:1超清插图）",
+  title: "2026年4月济南市槐荫区八年级下学期期中英语真题",
   shortTitle: "26.4槐荫八下期中英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  summary: "完整收录《2025～2026学年度第二学期期中质量检测·八年级英语（2026.04）》（济南市槐荫区期中统考）笔试全部120分真题：阅读A烧伤急救指南（FIRST AID FOR BURNS）图文海报、B大象与细绳的成长寓言、C贵州湄潭青年陈胜坚守养老院用心关爱老人、D青少年情绪波动的脑科学成因与疏导策略；七选五“学会享受独处的珍贵价值”；补全对话熬夜练琴后的压力疏导与公园之约；完形填空大卫的生日手工风筝断尾重修记；阅读填空黄山导游查立国“云旅游”直播助力乡村振兴；情景运用5幅1:1原卷超清看图写话（滑雪放松、牙痛、海伦咳嗽喝水、济南面积、与朋友争吵）及校刊征文《What makes me happy?》。100%核对官方参考答案，配齐6幅1:1原卷超清插图与逐题名师讲义。",
+  summary: "完整收录《2025～2026学年度第二学期期中质量检测·八年级英语（2026.04）》（济南市槐荫区期中统考）笔试全部120分真题：阅读A烧伤急救指南（FIRST AID FOR BURNS）图文海报、B大象与细绳的成长寓言、C贵州湄潭青年陈胜坚守养老院用心关爱老人、D青少年情绪波动的脑科学成因与疏导策略；七选五“学会享受独处的珍贵价值”；补全对话熬夜练琴后的压力疏导与公园之约；完形填空大卫的生日手工风筝断尾重修记；阅读填空黄山导游查立国“云旅游”直播助力乡村振兴；情景运用5幅1:1原卷看图写话（滑雪放松、牙痛、海伦咳嗽喝水、济南面积、与朋友争吵）及校刊征文《What makes me happy?》。100%核对官方参考答案，配齐6幅1:1原卷插图与逐题讲义。",
   sections: [
     {
       id: "sec-read-a",
@@ -510,7 +510,7 @@ window.JINAN_PAPERS.push({
           knowledgePoint: "七选五 · 固定并列句式（Some... Others...）",
           analysis: "42 空前一句为“Some of them enjoy eating alone.”（他们中有些人喜欢独自吃饭），F 项“Others choose to watch movies alone or travel alone.”（另一些人选择独自看电影或独自旅行）与前句构成极其经典的 **Some..., Others...** 平行列举结构，且均紧扣年轻人独处生活方式。官方答案：F。",
           handout: {
-            core: "黄金标志搭配：Some of them enjoy... + Others choose to... → 秒杀 F！",
+            core: "黄金标志搭配：Some of them enjoy... + Others choose to... → 快速判断 F！",
             trap: "无。",
             vocab: ["lifestyle 生活方式", "opinion 看法；意见"]
           }
@@ -1035,7 +1035,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

@@ -1,4 +1,4 @@
-// 2026年1月济南市市中区九年级上册期末英语真题 —— 全卷官方答案 + 逐题精析 + 大题名师讲义
+// 2026年1月济南市市中区九年级上册期末英语真题 —— 全卷官方答案 + 逐题精析 + 大题讲义
 // 数据格式：window.JINAN_PAPERS（大题 id、题号与原桥接版完全一致，已保存的作答进度与错题本不受影响）
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
@@ -4554,7 +4554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Today about fifty teachers and students train there every weekend.",
-          "zh": "如今，每个周末都有大约五十名师生在那里训练。",
+          "zh": "如今，每个周末都有大约五十生在那里训练。",
           "words": [
             {
               "w": "train",

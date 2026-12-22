@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-eng-b-gaoxin-ym1-2026",
-  title: "2026年4月济南高新区九年级中考一模英语真题（含官方参考答案与1:1超清插图）",
+  title: "2026年4月济南高新区九年级中考一模英语真题",
   shortTitle: "26.4高新九年级一模英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -529,7 +529,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

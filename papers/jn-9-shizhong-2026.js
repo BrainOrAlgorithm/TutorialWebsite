@@ -1,4 +1,4 @@
-// 2026年济南市市中区九年级（上）期中英语真题卷 —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题名师讲义
+// 2026年济南市市中区九年级（上）期中英语真题卷 —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题讲义
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-en-shizhong-2026",

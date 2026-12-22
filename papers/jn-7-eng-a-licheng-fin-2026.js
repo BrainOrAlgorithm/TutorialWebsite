@@ -1,7 +1,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-eng-a-licheng-fin-2026",
-  title: "2026年1月济南市历城区七年级上学期期末英语真题（含名师详解与1:1超清插图）",
+  title: "2026年1月济南市历城区七年级上学期期末英语真题",
   shortTitle: "26.1历城七上期末英语",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 130,
   duration: 120,
   examTime: "笔试 130 分（原卷含听力 20 分共 150 分 / 120 分钟）",
-  summary: "完整收录《2025—2026学年第一学期期末质量检测·济南市历城区七年级英语试题》笔试全部130分真题（保留原卷第21–90题及写作编号）与4幅1:1纯白超清原卷插图：阅读理解A篇加拿大少年 Michael 的校园生活、B篇 Mike 的 Family Day Out 家庭出游行程环图、C篇大自然的大家庭（沙漠仙人掌与生态互助）、D篇世界各地的特色学校（英国海上帆船学校 Class Afloat 与贵州洞穴学校 Cave School）；阅读理解七选五“让周末更有意义的四条实用建议”；补全对话谈论照片中的网球新朋友 Nancy；完形填空 Eddy 与爷爷手绘“定制球鞋”的成长感悟；词汇语法填空15题紧扣七上核心词法句法；书面表达含10句七上高频句型汉译英及泉城特色英文邮件《Sports and Food Festival》（武术表演、拔河比赛、糖醋鲤鱼、羊肉串）。全卷逐题配备名师精析、核心考点讲义与满分范文。",
+  summary: "完整收录《2025—2026学年第一学期期末质量检测·济南市历城区七年级英语试题》笔试全部130分真题（保留原卷第21–90题及写作编号）与4幅1:1纯白原卷插图：阅读理解A篇加拿大少年 Michael 的校园生活、B篇 Mike 的 Family Day Out 家庭出游行程环图、C篇大自然的大家庭（沙漠仙人掌与生态互助）、D篇世界各地的特色学校（英国海上帆船学校 Class Afloat 与贵州洞穴学校 Cave School）；阅读理解七选五“让周末更有意义的四条实用建议”；补全对话谈论照片中的网球新朋友 Nancy；完形填空 Eddy 与爷爷手绘“定制球鞋”的成长感悟；词汇语法填空15题紧扣七上核心词法句法；书面表达含10句七上高频句型汉译英及泉城特色英文邮件《Sports and Food Festival》（武术表演、拔河比赛、糖醋鲤鱼、羊肉串）。全卷逐题配备解析、核心考点讲义与满分范文。",
   sections: [
     {
       id: "sec-read-a",
@@ -457,7 +457,7 @@ window.JINAN_PAPERS.push({
         { key: "G", text: "You can walk around the park or go camping in the mountains." }
       ],
       handout: {
-        title: "阅读理解七选五 · 结构位置与原词复现秒杀讲义",
+        title: "阅读理解七选五 · 结构位置与原词复现讲义",
         corePoints: [
           "【首段末句总起引出型（41题）】下文紧跟 Tip 1 / Tip 2 / Tip 3 / Tip 4 → 锁定 `Here are some helpful tips.`（B 项与下文 Tip 原词复现）。",
           "【小标题祈使句平行型（44题）】核对其他三个小标题：Make a good plan. / Raise some new skills. / Enjoy nature. 均为动词原形开头的简短祈使句，再结合本段核心词 family → 锁死 `Spend time with family.`（A 项）。",
