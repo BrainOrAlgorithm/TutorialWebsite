@@ -6985,8 +6985,7 @@ window.JINAN_PAPERS.push({
               "sweep away 扫走",
               "teamwork n. 团队合作"
             ]
-          },
-          "stemZh": "参考词汇的中文：临时地；积水；跳远"
+          }
         }
       ],
       "handout": {

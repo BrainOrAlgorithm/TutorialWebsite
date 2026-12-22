@@ -26,9 +26,18 @@ window.JINAN_PAPERS.push({
           "id": "1",
           "stem": "听录音，从每组句子中选出一个你听到的句子。每个句子读一遍。",
           "options": [
-            { "key": "A", "text": "This is my friend." },
-            { "key": "B", "text": "It must belong to Linda." },
-            { "key": "C", "text": "He likes playing soccer." }
+            {
+              "key": "A",
+              "text": "This is my friend."
+            },
+            {
+              "key": "B",
+              "text": "It must belong to Linda."
+            },
+            {
+              "key": "C",
+              "text": "He likes playing soccer."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -37,16 +46,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "先抓句首主语（This / It / He），再用核心词（friend / Linda / soccer）二次确认。",
             "trap": "belong to 意为“属于”，must belong to 表肯定推测“一定属于”。",
-            "vocab": ["belong to 属于", "play soccer 踢足球"]
+            "vocab": [
+              "belong to 属于",
+              "play soccer 踢足球"
+            ]
           }
         },
         {
           "id": "2",
           "stem": "听录音，从每组句子中选出一个你听到的句子。每个句子读一遍。",
           "options": [
-            { "key": "A", "text": "She isn't my sister." },
-            { "key": "B", "text": "I don't want to go there." },
-            { "key": "C", "text": "They won't litter anymore." }
+            {
+              "key": "A",
+              "text": "She isn't my sister."
+            },
+            {
+              "key": "B",
+              "text": "I don't want to go there."
+            },
+            {
+              "key": "C",
+              "text": "They won't litter anymore."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -55,16 +76,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "否定句辨听：人称主语 + 否定缩写（isn't / don't / won't）。",
             "trap": "not ... anymore 意为“不再……”，litter 在此处作动词“乱扔垃圾”。",
-            "vocab": ["litter v. 乱扔垃圾", "not ... anymore 不再……"]
+            "vocab": [
+              "litter v. 乱扔垃圾",
+              "not ... anymore 不再……"
+            ]
           }
         },
         {
           "id": "3",
           "stem": "听录音，从每组句子中选出一个你听到的句子。每个句子读一遍。",
           "options": [
-            { "key": "A", "text": "Can you help me?" },
-            { "key": "B", "text": "Do you have an eraser?" },
-            { "key": "C", "text": "Did they visit the Great Wall?" }
+            {
+              "key": "A",
+              "text": "Can you help me?"
+            },
+            {
+              "key": "B",
+              "text": "Do you have an eraser?"
+            },
+            {
+              "key": "C",
+              "text": "Did they visit the Great Wall?"
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -73,16 +106,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "一般疑问句紧盯开头第一词：Can / Do / Did。",
             "trap": "Do you 与 Did they 语速快时易混淆，配合宾语 eraser 与 the Great Wall 定位极稳。",
-            "vocab": ["eraser n. 橡皮", "the Great Wall 长城"]
+            "vocab": [
+              "eraser n. 橡皮",
+              "the Great Wall 长城"
+            ]
           }
         },
         {
           "id": "4",
           "stem": "听录音，从每组句子中选出一个你听到的句子。每个句子读一遍。",
           "options": [
-            { "key": "A", "text": "What a great day!" },
-            { "key": "B", "text": "What brave boys they are!" },
-            { "key": "C", "text": "How delicious the food is!" }
+            {
+              "key": "A",
+              "text": "What a great day!"
+            },
+            {
+              "key": "B",
+              "text": "What brave boys they are!"
+            },
+            {
+              "key": "C",
+              "text": "How delicious the food is!"
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -91,16 +136,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "感叹句先分 What / How，再靠中心名词 day / boys / food 锁定。",
             "trap": "A、B 同以 What 开头，不可听到 What 就仓促作答。",
-            "vocab": ["brave adj. 勇敢的", "delicious adj. 美味的"]
+            "vocab": [
+              "brave adj. 勇敢的",
+              "delicious adj. 美味的"
+            ]
           }
         },
         {
           "id": "5",
           "stem": "听录音，从每组句子中选出一个你听到的句子。每个句子读一遍。",
           "options": [
-            { "key": "A", "text": "How is it going?" },
-            { "key": "B", "text": "What made you mad?" },
-            { "key": "C", "text": "When do you usually get up?" }
+            {
+              "key": "A",
+              "text": "How is it going?"
+            },
+            {
+              "key": "B",
+              "text": "What made you mad?"
+            },
+            {
+              "key": "C",
+              "text": "When do you usually get up?"
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -109,16 +166,29 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "特殊疑问句听清句首疑问词：How / What / When。",
             "trap": "What 与 When 均以 /w/ 开头，注意元音与后文 mad / get up 区分。",
-            "vocab": ["How is it going? 近来可好？", "mad adj. 生气的；发疯的", "get up 起床"]
+            "vocab": [
+              "How is it going? 近来可好？",
+              "mad adj. 生气的；发疯的",
+              "get up 起床"
+            ]
           }
         },
         {
           "id": "6",
           "stem": "What does Jane often have for breakfast?",
           "options": [
-            { "key": "A", "text": "Noodles." },
-            { "key": "B", "text": "Eggs." },
-            { "key": "C", "text": "Hamburgers." }
+            {
+              "key": "A",
+              "text": "Noodles."
+            },
+            {
+              "key": "B",
+              "text": "Eggs."
+            },
+            {
+              "key": "C",
+              "text": "Hamburgers."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -127,16 +197,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "听清频度词 often / usually 对应的食物，防“今天吃什么”干扰。",
             "trap": "对话中可能会出现两个人的早餐或“今天偶尔吃”的干扰项。",
-            "vocab": ["noodle n. 面条", "hamburger n. 汉堡包"]
+            "vocab": [
+              "noodle n. 面条",
+              "hamburger n. 汉堡包"
+            ]
           }
         },
         {
           "id": "7",
           "stem": "What did Paul do during the spring vacation days?",
           "options": [
-            { "key": "A", "text": "Fed chickens." },
-            { "key": "B", "text": "Milked the cow." },
-            { "key": "C", "text": "Went boating." }
+            {
+              "key": "A",
+              "text": "Fed chickens."
+            },
+            {
+              "key": "B",
+              "text": "Milked the cow."
+            },
+            {
+              "key": "C",
+              "text": "Went boating."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -145,16 +227,29 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "抓过去式动词短语，分清谁做了哪项活动。",
             "trap": "fed 是 feed 的过去式，milk 作动词意为“挤奶”。",
-            "vocab": ["feed chickens 喂鸡", "milk the cow 挤牛奶", "go boating 去划船"]
+            "vocab": [
+              "feed chickens 喂鸡",
+              "milk the cow 挤牛奶",
+              "go boating 去划船"
+            ]
           }
         },
         {
           "id": "8",
           "stem": "Who will the boy go to a science fair with?",
           "options": [
-            { "key": "A", "text": "Sarah." },
-            { "key": "B", "text": "Tony." },
-            { "key": "C", "text": "Li Ming." }
+            {
+              "key": "A",
+              "text": "Sarah."
+            },
+            {
+              "key": "B",
+              "text": "Tony."
+            },
+            {
+              "key": "C",
+              "text": "Li Ming."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -163,16 +258,27 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "多人名题重点抓转折（but / however）与最终确定的人选。",
             "trap": "最先提到的人名往往因临时有事而不能同行。",
-            "vocab": ["science fair 科学展览会"]
+            "vocab": [
+              "science fair 科学展览会"
+            ]
           }
         },
         {
           "id": "9",
           "stem": "Why does the man make the telephone call?",
           "options": [
-            { "key": "A", "text": "To find a job." },
-            { "key": "B", "text": "To book a ticket." },
-            { "key": "C", "text": "To ask for information." }
+            {
+              "key": "A",
+              "text": "To find a job."
+            },
+            {
+              "key": "B",
+              "text": "To book a ticket."
+            },
+            {
+              "key": "C",
+              "text": "To ask for information."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -181,16 +287,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "通话目的听开场句型：I'm calling to ... / I'd like to know ...。",
             "trap": "book 作动词意为“预订”，不要误解为名词“书”。",
-            "vocab": ["book a ticket 订票", "ask for information 咨询信息"]
+            "vocab": [
+              "book a ticket 订票",
+              "ask for information 咨询信息"
+            ]
           }
         },
         {
           "id": "10",
           "stem": "How can the man get to the Language Club?",
           "options": [
-            { "key": "A", "text": "By bus." },
-            { "key": "B", "text": "By taxi." },
-            { "key": "C", "text": "By subway." }
+            {
+              "key": "A",
+              "text": "By bus."
+            },
+            {
+              "key": "B",
+              "text": "By taxi."
+            },
+            {
+              "key": "C",
+              "text": "By subway."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -199,16 +317,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "交通方式注意动词表达与 by 介词短语的同义对应。",
             "trap": "对话中可能对比两种交通方式（如堵车、太贵），要以最终推荐方式为准。",
-            "vocab": ["by subway 乘地铁", "Language Club 语言俱乐部"]
+            "vocab": [
+              "by subway 乘地铁",
+              "Language Club 语言俱乐部"
+            ]
           }
         },
         {
           "id": "11",
           "stem": "How many years haven't they seen each other?",
           "options": [
-            { "key": "A", "text": "3." },
-            { "key": "B", "text": "4." },
-            { "key": "C", "text": "5." }
+            {
+              "key": "A",
+              "text": "3."
+            },
+            {
+              "key": "B",
+              "text": "4."
+            },
+            {
+              "key": "C",
+              "text": "5."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -217,16 +347,27 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "长对话第一题通常落在开场寒暄句中，紧盯数字 3 / 4 / 5。",
             "trap": "若出现年份差值（如 since 2021），需快速心算年数。",
-            "vocab": ["each other 彼此；互相"]
+            "vocab": [
+              "each other 彼此；互相"
+            ]
           }
         },
         {
           "id": "12",
           "stem": "Which subject did Ms. Zhang teach?",
           "options": [
-            { "key": "A", "text": "Science." },
-            { "key": "B", "text": "Geography." },
-            { "key": "C", "text": "English." }
+            {
+              "key": "A",
+              "text": "Science."
+            },
+            {
+              "key": "B",
+              "text": "Geography."
+            },
+            {
+              "key": "C",
+              "text": "English."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -235,16 +376,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "锁定人名 Ms. Zhang，紧盯过去式 taught 后的学科名称。",
             "trap": "对话中可能提到多个学科，要分清哪一科是 Ms. Zhang 教的。",
-            "vocab": ["geography n. 地理", "science n. 科学"]
+            "vocab": [
+              "geography n. 地理",
+              "science n. 科学"
+            ]
           }
         },
         {
           "id": "13",
           "stem": "When will Paul go to the university?",
           "options": [
-            { "key": "A", "text": "Next week." },
-            { "key": "B", "text": "Next month." },
-            { "key": "C", "text": "Next year." }
+            {
+              "key": "A",
+              "text": "Next week."
+            },
+            {
+              "key": "B",
+              "text": "Next month."
+            },
+            {
+              "key": "C",
+              "text": "Next year."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -253,16 +406,27 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "时间题重点分辨 week / month / year 三个核心词。",
             "trap": "注意区分说话双方（Paul 和 Jack）各自的时间安排。",
-            "vocab": ["university n. 大学"]
+            "vocab": [
+              "university n. 大学"
+            ]
           }
         },
         {
           "id": "14",
           "stem": "What does Jack want to be?",
           "options": [
-            { "key": "A", "text": "A scientist." },
-            { "key": "B", "text": "A teacher." },
-            { "key": "C", "text": "A computer programmer." }
+            {
+              "key": "A",
+              "text": "A scientist."
+            },
+            {
+              "key": "B",
+              "text": "A teacher."
+            },
+            {
+              "key": "C",
+              "text": "A computer programmer."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -271,16 +435,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "分清 Paul 和 Jack 两人的信息，抓住 Jack 的职业理想。",
             "trap": "过去想当 A、现在想当 B 是职业理想题的经典转折点。",
-            "vocab": ["scientist n. 科学家", "computer programmer 计算机程序员"]
+            "vocab": [
+              "scientist n. 科学家",
+              "computer programmer 计算机程序员"
+            ]
           }
         },
         {
           "id": "15",
           "stem": "Where are they going now?",
           "options": [
-            { "key": "A", "text": "The classroom." },
-            { "key": "B", "text": "The playground." },
-            { "key": "C", "text": "The dining hall." }
+            {
+              "key": "A",
+              "text": "The classroom."
+            },
+            {
+              "key": "B",
+              "text": "The playground."
+            },
+            {
+              "key": "C",
+              "text": "The dining hall."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -289,16 +465,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "尾题听收尾：留意对话最后两句中的 Let's ... 提议与地点词。",
             "trap": "注意同义表达，如 have lunch / eat something 往往对应 the dining hall。",
-            "vocab": ["playground n. 操场", "dining hall 食堂；餐厅"]
+            "vocab": [
+              "playground n. 操场",
+              "dining hall 食堂；餐厅"
+            ]
           }
         },
         {
           "id": "16",
           "stem": "What does Liu Peng like to do on weekends?",
           "options": [
-            { "key": "A", "text": "Go swimming." },
-            { "key": "B", "text": "Go to the beach." },
-            { "key": "C", "text": "Ride bikes." }
+            {
+              "key": "A",
+              "text": "Go swimming."
+            },
+            {
+              "key": "B",
+              "text": "Go to the beach."
+            },
+            {
+              "key": "C",
+              "text": "Ride bikes."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -307,16 +495,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "通读 16–20 题干提前预判短文主题（净滩志愿行动），首段重点定位爱好。",
             "trap": "注意区分“周末平时喜欢做什么”和“那一天具体做了什么”。",
-            "vocab": ["on weekends 在周末", "go to the beach 去海滩"]
+            "vocab": [
+              "on weekends 在周末",
+              "go to the beach 去海滩"
+            ]
           }
         },
         {
           "id": "17",
           "stem": "When did Liu Peng and his friends go there?",
           "options": [
-            { "key": "A", "text": "Last Saturday." },
-            { "key": "B", "text": "Last Sunday." },
-            { "key": "C", "text": "This Sunday." }
+            {
+              "key": "A",
+              "text": "Last Saturday."
+            },
+            {
+              "key": "B",
+              "text": "Last Sunday."
+            },
+            {
+              "key": "C",
+              "text": "This Sunday."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -325,16 +525,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "过去时 did 配合时间状语，重点辨听 Saturday 与 Sunday。",
             "trap": "不要把平时周末的泛指与具体事件发生的日期混为一谈。",
-            "vocab": ["last Saturday 上周六", "last Sunday 上周日"]
+            "vocab": [
+              "last Saturday 上周六",
+              "last Sunday 上周日"
+            ]
           }
         },
         {
           "id": "18",
           "stem": "How did the boys feel when they saw the rubbish?",
           "options": [
-            { "key": "A", "text": "Sad." },
-            { "key": "B", "text": "Satisfied." },
-            { "key": "C", "text": "Happy." }
+            {
+              "key": "A",
+              "text": "Sad."
+            },
+            {
+              "key": "B",
+              "text": "Satisfied."
+            },
+            {
+              "key": "C",
+              "text": "Happy."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -343,16 +555,28 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "情绪题分清时间节点：saw the rubbish（看垃圾时）与 finished cleaning（清完后）。",
             "trap": "B、C 两项情绪很可能出现在净滩结束后的段落中作干扰。",
-            "vocab": ["rubbish n. 垃圾", "satisfied adj. 满意的"]
+            "vocab": [
+              "rubbish n. 垃圾",
+              "satisfied adj. 满意的"
+            ]
           }
         },
         {
           "id": "19",
           "stem": "What time did they finish cleaning the beach?",
           "options": [
-            { "key": "A", "text": "At about 10:00." },
-            { "key": "B", "text": "At about 12:00." },
-            { "key": "C", "text": "At about 12:30." }
+            {
+              "key": "A",
+              "text": "At about 10:00."
+            },
+            {
+              "key": "B",
+              "text": "At about 12:00."
+            },
+            {
+              "key": "C",
+              "text": "At about 12:30."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -361,16 +585,27 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "时刻题边听边做速记：开始时刻、耗时、结束时刻分别标清。",
             "trap": "10:00 很可能是到达或开始清理的时刻，而非 finish 的时刻。",
-            "vocab": ["finish doing sth. 完成做某事"]
+            "vocab": [
+              "finish doing sth. 完成做某事"
+            ]
           }
         },
         {
           "id": "20",
           "stem": "Where did they have lunch?",
           "options": [
-            { "key": "A", "text": "In a restaurant near the beach." },
-            { "key": "B", "text": "On the beach." },
-            { "key": "C", "text": "At home." }
+            {
+              "key": "A",
+              "text": "In a restaurant near the beach."
+            },
+            {
+              "key": "B",
+              "text": "On the beach."
+            },
+            {
+              "key": "C",
+              "text": "At home."
+            }
           ],
           "answer": "",
           "score": 1.5,
@@ -379,7 +614,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "短文末题盯紧结尾句中的 lunch 与地点介词短语。",
             "trap": "最后可能说“吃完午饭回家（went home）”，切勿把回家当成吃午饭地点。",
-            "vocab": ["restaurant n. 餐馆", "near the beach 在海滩附近"]
+            "vocab": [
+              "restaurant n. 餐馆",
+              "near the beach 在海滩附近"
+            ]
           }
         }
       ],
@@ -419,11 +657,23 @@ window.JINAN_PAPERS.push({
           "en": "Shopping for down jackets(羽绒服) in summer will save you a lot of money.",
           "zh": "在夏天购买羽绒服会为你省下很多钱。",
           "words": [
-            { "w": "down jacket", "pos": "n.", "zh": "羽绒服" },
-            { "w": "save", "pos": "v.", "zh": "节省" }
+            {
+              "w": "down jacket",
+              "pos": "n.",
+              "zh": "羽绒服"
+            },
+            {
+              "w": "save",
+              "pos": "v.",
+              "zh": "节省"
+            }
           ],
           "grammar": [
-            { "g": "动名词·作主语", "part": "Shopping for down jackets in summer", "note": "动名词短语作句子的主语，表示“夏天买羽绒服这件事”。" }
+            {
+              "g": "动名词·作主语",
+              "part": "Shopping for down jackets in summer",
+              "note": "动名词短语作句子的主语，表示“夏天买羽绒服这件事”。"
+            }
           ]
         },
         {
@@ -431,8 +681,16 @@ window.JINAN_PAPERS.push({
           "en": "The information below will help you choose down jackets of high quality.",
           "zh": "下面的信息将帮助你挑选高品质的羽绒服。",
           "words": [
-            { "w": "below", "pos": "adv.", "zh": "在下面" },
-            { "w": "high quality", "pos": "n.", "zh": "高品质" }
+            {
+              "w": "below",
+              "pos": "adv.",
+              "zh": "在下面"
+            },
+            {
+              "w": "high quality",
+              "pos": "n.",
+              "zh": "高品质"
+            }
           ]
         },
         {
@@ -440,12 +698,28 @@ window.JINAN_PAPERS.push({
           "en": "A down jacket keeps you warm by trapping air in its fluffy(毛茸茸的) filling.",
           "zh": "羽绒服通过在毛茸茸的填充物中锁住空气来为你保暖。",
           "words": [
-            { "w": "trap", "pos": "v.", "zh": "留住；锁住" },
-            { "w": "fluffy", "pos": "adj.", "zh": "毛茸茸的；蓬松的" },
-            { "w": "filling", "pos": "n.", "zh": "填充物" }
+            {
+              "w": "trap",
+              "pos": "v.",
+              "zh": "留住；锁住"
+            },
+            {
+              "w": "fluffy",
+              "pos": "adj.",
+              "zh": "毛茸茸的；蓬松的"
+            },
+            {
+              "w": "filling",
+              "pos": "n.",
+              "zh": "填充物"
+            }
           ],
           "grammar": [
-            { "g": "介词·by doing", "part": "by trapping air", "note": "by + 动名词表示方式、手段，意为“通过锁住空气”。" }
+            {
+              "g": "介词·by doing",
+              "part": "by trapping air",
+              "note": "by + 动名词表示方式、手段，意为“通过锁住空气”。"
+            }
           ]
         },
         {
@@ -453,12 +727,28 @@ window.JINAN_PAPERS.push({
           "en": "This air forms a warm layer(层) that holds in your body heat.",
           "zh": "这些空气形成一个保暖层，锁住你的体温。",
           "words": [
-            { "w": "form", "pos": "v.", "zh": "形成" },
-            { "w": "layer", "pos": "n.", "zh": "层" },
-            { "w": "body heat", "pos": "n.", "zh": "体温" }
+            {
+              "w": "form",
+              "pos": "v.",
+              "zh": "形成"
+            },
+            {
+              "w": "layer",
+              "pos": "n.",
+              "zh": "层"
+            },
+            {
+              "w": "body heat",
+              "pos": "n.",
+              "zh": "体温"
+            }
           ],
           "grammar": [
-            { "g": "定语从句·that 引导", "part": "that holds in your body heat", "note": "that 指代先行词 a warm layer，在从句中作主语，谓语用单数 holds。" }
+            {
+              "g": "定语从句·that 引导",
+              "part": "that holds in your body heat",
+              "note": "that 指代先行词 a warm layer，在从句中作主语，谓语用单数 holds。"
+            }
           ]
         },
         {
@@ -466,36 +756,92 @@ window.JINAN_PAPERS.push({
           "en": "The quality standard on the tag(标签) should be GB/T14272-2021.",
           "zh": "标签上的质量标准应当是 GB/T14272-2021。",
           "words": [
-            { "w": "standard", "pos": "n.", "zh": "标准" },
-            { "w": "tag", "pos": "n.", "zh": "标签" }
+            {
+              "w": "standard",
+              "pos": "n.",
+              "zh": "标准"
+            },
+            {
+              "w": "tag",
+              "pos": "n.",
+              "zh": "标签"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Fill weight: the total weight of the down in the jacket. With 100g or less filling: Only good for temperatures around 0℃. With more than 200g filling: Good for temperatures around -20℃.",
-          "zh": "充绒重量：衣服中羽绒的总重量。填充 100 克或以下：仅适合 0℃ 左右的气温；填充 200 克以上：适合 -20℃ 左右的气温。",
+          "en": "Fill weight: the total weight of the down in the jacket.",
+          "zh": "充绒重量：衣服中羽绒的总重量。",
           "words": [
-            { "w": "total", "pos": "adj.", "zh": "总的" },
-            { "w": "temperature", "pos": "n.", "zh": "气温；温度" }
+            {
+              "w": "total",
+              "pos": "adj.",
+              "zh": "总的"
+            }
           ]
+        },
+        {
+          "para": 3,
+          "en": "With 100g or less filling: Only good for temperatures around 0℃.",
+          "zh": "填充 100 克或以下：仅适合 0℃ 左右的气温。",
+          "words": [
+            {
+              "w": "temperature",
+              "pos": "n.",
+              "zh": "气温；温度"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With more than 200g filling: Good for temperatures around -20℃.",
+          "zh": "填充 200 克以上：适合 -20℃ 左右的气温。",
+          "words": []
         },
         {
           "para": 4,
           "en": "For most people, 75% down cluster content is enough to stay warm.",
           "zh": "对大多数人来说，75% 的绒子含量就足以保暖了。",
           "words": [
-            { "w": "content", "pos": "n.", "zh": "含量" },
-            { "w": "enough", "pos": "adj.", "zh": "足够的" }
+            {
+              "w": "content",
+              "pos": "n.",
+              "zh": "含量"
+            },
+            {
+              "w": "enough",
+              "pos": "adj.",
+              "zh": "足够的"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "Press down on the down jacket and then let go. If it quickly goes back to its original shape, it means the jacket is very fluffy and will keep you warmer.",
-          "zh": "按压羽绒服然后再松开。如果它很快恢复原来的形状，说明这件羽绒服很蓬松，也会更保暖。",
+          "en": "Press down on the down jacket and then let go.",
+          "zh": "按压羽绒服然后再松开。",
           "words": [
-            { "w": "press down", "pos": "phr.", "zh": "按压" },
-            { "w": "let go", "pos": "phr.", "zh": "松开；放手" },
-            { "w": "original", "pos": "adj.", "zh": "原来的" }
+            {
+              "w": "press down",
+              "pos": "phr.",
+              "zh": "按压"
+            },
+            {
+              "w": "let go",
+              "pos": "phr.",
+              "zh": "松开；放手"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "If it quickly goes back to its original shape, it means the jacket is very fluffy and will keep you warmer.",
+          "zh": "如果它很快恢复原来的形状，说明这件羽绒服很蓬松，也会更保暖。",
+          "words": [
+            {
+              "w": "original",
+              "pos": "adj.",
+              "zh": "原来的"
+            }
           ]
         },
         {
@@ -503,28 +849,77 @@ window.JINAN_PAPERS.push({
           "en": "A down jacket that smells bad has low-quality filling.",
           "zh": "闻起来有异味的羽绒服填充物质量较差。",
           "words": [
-            { "w": "smell", "pos": "v.", "zh": "闻起来" },
-            { "w": "low-quality", "pos": "adj.", "zh": "低质量的" }
+            {
+              "w": "smell",
+              "pos": "v.",
+              "zh": "闻起来"
+            },
+            {
+              "w": "low-quality",
+              "pos": "adj.",
+              "zh": "低质量的"
+            }
           ]
         },
         {
           "para": 7,
-          "en": "A1: No! Goose down is as warm as duck down. Goose down jackets are more expensive because geese produce less down than ducks.",
-          "zh": "答1：不是！鹅绒和鸭绒一样保暖。鹅绒服更贵是因为鹅产出的羽绒比鸭子少。",
+          "en": "A1: No!",
+          "zh": "答1：不是！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Goose down is as warm as duck down.",
+          "zh": "鹅绒和鸭绒一样保暖。",
           "words": [
-            { "w": "goose", "pos": "n.", "zh": "鹅（复数 geese）" },
-            { "w": "produce", "pos": "v.", "zh": "产出；生产" }
+            {
+              "w": "goose",
+              "pos": "n.",
+              "zh": "鹅（复数 geese）"
+            }
           ],
           "grammar": [
-            { "g": "原级比较·as ... as", "part": "as warm as", "note": "as + 形容词原级 + as 意为“和……一样……”。" }
+            {
+              "g": "原级比较·as ... as",
+              "part": "as warm as",
+              "note": "as + 形容词原级 + as 意为“和……一样……”。"
+            }
           ]
         },
         {
           "para": 7,
-          "en": "Q2: Is white duck down warmer than grey duck down? A2: No! They are both equally warm.",
-          "zh": "问2：白鸭绒比灰鸭绒更保暖吗？答2：不是！它们同样保暖。",
+          "en": "Goose down jackets are more expensive because geese produce less down than ducks.",
+          "zh": "鹅绒服更贵是因为鹅产出的羽绒比鸭子少。",
           "words": [
-            { "w": "equally", "pos": "adv.", "zh": "同样地；平等地" }
+            {
+              "w": "produce",
+              "pos": "v.",
+              "zh": "产出；生产"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Q2: Is white duck down warmer than grey duck down?",
+          "zh": "问2：白鸭绒比灰鸭绒更保暖吗？",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "A2: No!",
+          "zh": "答2：不是！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "They are both equally warm.",
+          "zh": "它们同样保暖。",
+          "words": [
+            {
+              "w": "equally",
+              "pos": "adv.",
+              "zh": "同样地；平等地"
+            }
           ]
         }
       ],
@@ -533,10 +928,22 @@ window.JINAN_PAPERS.push({
           "id": "21",
           "stem": "What percent of down cluster content does a down jacket have at least?",
           "options": [
-            { "key": "A", "text": "25%." },
-            { "key": "B", "text": "50%." },
-            { "key": "C", "text": "75%." },
-            { "key": "D", "text": "100%." }
+            {
+              "key": "A",
+              "text": "25%."
+            },
+            {
+              "key": "B",
+              "text": "50%."
+            },
+            {
+              "key": "C",
+              "text": "75%."
+            },
+            {
+              "key": "D",
+              "text": "100%."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -545,17 +952,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "at least（至少）精准对应表格中的 ≥50% → 选 B。",
             "trap": "C 项 75% 是“足够保暖的推荐值”，不是“成为羽绒服的最低门槛”。",
-            "vocab": ["at least 至少", "down cluster content 绒子含量"]
+            "vocab": [
+              "at least 至少",
+              "down cluster content 绒子含量"
+            ]
           }
         },
         {
           "id": "22",
           "stem": "Which of the following **ISN'T** necessary to check when choosing a down jacket?",
           "options": [
-            { "key": "A", "text": "The colors of down." },
-            { "key": "B", "text": "Down cluster content." },
-            { "key": "C", "text": "Smell of the filling." },
-            { "key": "D", "text": "The quality standard." }
+            {
+              "key": "A",
+              "text": "The colors of down."
+            },
+            {
+              "key": "B",
+              "text": "Down cluster content."
+            },
+            {
+              "key": "C",
+              "text": "Smell of the filling."
+            },
+            {
+              "key": "D",
+              "text": "The quality standard."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -564,17 +986,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "对照文中 ✓（必查）与 ✗（不必查）：✗ Types and colors of down → 选 A。",
             "trap": "看清题干加粗大写否定词 ISN'T，避免误选必查项 B、C、D。",
-            "vocab": ["necessary adj. 必要的", "quality standard 质量标准"]
+            "vocab": [
+              "necessary adj. 必要的",
+              "quality standard 质量标准"
+            ]
           }
         },
         {
           "id": "23",
           "stem": "If you're going to a place where the temperature is -19℃, what fill weight should you look for?",
           "options": [
-            { "key": "A", "text": "80g." },
-            { "key": "B", "text": "150g." },
-            { "key": "C", "text": "180g." },
-            { "key": "D", "text": "220g." }
+            {
+              "key": "A",
+              "text": "80g."
+            },
+            {
+              "key": "B",
+              "text": "150g."
+            },
+            {
+              "key": "C",
+              "text": "180g."
+            },
+            {
+              "key": "D",
+              "text": "220g."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -583,17 +1020,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "-19℃ ≈ -20℃ → more than 200g → 220g（D）。",
             "trap": "150g、180g 均未超过 200g，不符合 -20℃ 左右的保暖需求。",
-            "vocab": ["fill weight 充绒重量", "look for 寻找；挑选"]
+            "vocab": [
+              "fill weight 充绒重量",
+              "look for 寻找；挑选"
+            ]
           }
         },
         {
           "id": "24",
           "stem": "Which of the following sentences can be put in <u>　▲　</u>?",
           "options": [
-            { "key": "A", "text": "Is a goose down jacket always more expensive?" },
-            { "key": "B", "text": "Is goose down warmer than duck down?" },
-            { "key": "C", "text": "How to check the quality of a down jacket?" },
-            { "key": "D", "text": "Can down jackets be worn in summer?" }
+            {
+              "key": "A",
+              "text": "Is a goose down jacket always more expensive?"
+            },
+            {
+              "key": "B",
+              "text": "Is goose down warmer than duck down?"
+            },
+            {
+              "key": "C",
+              "text": "How to check the quality of a down jacket?"
+            },
+            {
+              "key": "D",
+              "text": "Can down jackets be worn in summer?"
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -602,17 +1054,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "答句“No! Goose down is as warm as duck down.” + 平行问句 Q2 → B。",
             "trap": "A 项利用后句 more expensive 设坑，但若问 A 项，回答应该是 Yes 而绝不是 No!。",
-            "vocab": ["goose down 鹅绒", "duck down 鸭绒"]
+            "vocab": [
+              "goose down 鹅绒",
+              "duck down 鸭绒"
+            ]
           }
         },
         {
           "id": "25",
           "stem": "What is the main purpose of the passage?",
           "options": [
-            { "key": "A", "text": "To tell people why down jackets can keep people warm." },
-            { "key": "B", "text": "To encourage customers to buy down jackets in summer." },
-            { "key": "C", "text": "To warn sellers not to sell fake down jackets." },
-            { "key": "D", "text": "To explain how to choose high-quality down jackets." }
+            {
+              "key": "A",
+              "text": "To tell people why down jackets can keep people warm."
+            },
+            {
+              "key": "B",
+              "text": "To encourage customers to buy down jackets in summer."
+            },
+            {
+              "key": "C",
+              "text": "To warn sellers not to sell fake down jackets."
+            },
+            {
+              "key": "D",
+              "text": "To explain how to choose high-quality down jackets."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -621,7 +1088,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "开篇主题句 help you choose down jackets of high quality → D。",
             "trap": "A、B 两项都属于“以偏概全”，仅概括了文中某一局部信息。",
-            "vocab": ["main purpose 主要目的", "fake adj. 假的"]
+            "vocab": [
+              "main purpose 主要目的",
+              "fake adj. 假的"
+            ]
           }
         }
       ],
@@ -653,11 +1123,32 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In a peaceful neighborhood, there lived a young girl named Emily. Emily was fond of flying kites. She had a collection of kites, each with its own story.",
-          "zh": "在一个宁静的社区里，住着一个名叫埃米莉的小女孩。埃米莉非常喜欢放风筝。她收藏了许多风筝，每一个都有自己的故事。",
+          "en": "In a peaceful neighborhood, there lived a young girl named Emily.",
+          "zh": "在一个宁静的社区里，住着一个名叫埃米莉的小女孩。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Emily was fond of flying kites.",
+          "zh": "埃米莉非常喜欢放风筝。",
           "words": [
-            { "w": "be fond of", "pos": "phr.", "zh": "喜爱；喜欢" },
-            { "w": "collection", "pos": "n.", "zh": "收藏品" }
+            {
+              "w": "be fond of",
+              "pos": "phr.",
+              "zh": "喜爱；喜欢"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She had a collection of kites, each with its own story.",
+          "zh": "她收藏了许多风筝，每一个都有自己的故事。",
+          "words": [
+            {
+              "w": "collection",
+              "pos": "n.",
+              "zh": "收藏品"
+            }
           ]
         },
         {
@@ -665,8 +1156,16 @@ window.JINAN_PAPERS.push({
           "en": "One sunny afternoon, Emily took her favorite kite, a colorful kite in the shape of a butterfly, to the nearby park.",
           "zh": "一个阳光明媚的下午，埃米莉带着她最心爱的风筝——一只色彩斑斓的蝴蝶形风筝——去了附近的公园。",
           "words": [
-            { "w": "in the shape of", "pos": "phr.", "zh": "呈……的形状" },
-            { "w": "nearby", "pos": "adj.", "zh": "附近的" }
+            {
+              "w": "in the shape of",
+              "pos": "phr.",
+              "zh": "呈……的形状"
+            },
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            }
           ]
         },
         {
@@ -674,21 +1173,52 @@ window.JINAN_PAPERS.push({
           "en": "The kite was valuable to her, for it was made by her father by hand.",
           "zh": "这只风筝对她来说十分珍贵，因为它是她父亲亲手制作的。",
           "words": [
-            { "w": "valuable", "pos": "adj.", "zh": "珍贵的；有价值的" },
-            { "w": "by hand", "pos": "phr.", "zh": "手工；亲手" }
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "珍贵的；有价值的"
+            },
+            {
+              "w": "by hand",
+              "pos": "phr.",
+              "zh": "手工；亲手"
+            }
           ],
           "grammar": [
-            { "g": "并列连词·for 表原因", "part": "for it was made by her father by hand", "note": "for 作并列连词放在逗号后，补充说明前文原因，意为“因为”。" }
+            {
+              "g": "并列连词·for 表原因",
+              "part": "for it was made by her father by hand",
+              "note": "for 作并列连词放在逗号后，补充说明前文原因，意为“因为”。"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "It was a beautiful sight when the kite flew high in the sky. And Emily felt a sense of happiness as she controlled the kite's movements.",
-          "zh": "风筝高飞在天空中的景象美极了。埃米莉操控着风筝的飞舞，心中涌起一阵幸福感。",
+          "en": "It was a beautiful sight when the kite flew high in the sky.",
+          "zh": "风筝高飞在天空中的景象美极了。",
           "words": [
-            { "w": "sight", "pos": "n.", "zh": "景象" },
-            { "w": "a sense of happiness", "pos": "phr.", "zh": "幸福感" },
-            { "w": "control", "pos": "v.", "zh": "控制" }
+            {
+              "w": "sight",
+              "pos": "n.",
+              "zh": "景象"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "And Emily felt a sense of happiness as she controlled the kite's movements.",
+          "zh": "埃米莉操控着风筝的飞舞，心中涌起一阵幸福感。",
+          "words": [
+            {
+              "w": "a sense of happiness",
+              "pos": "phr.",
+              "zh": "幸福感"
+            },
+            {
+              "w": "control",
+              "pos": "v.",
+              "zh": "控制"
+            }
           ]
         },
         {
@@ -696,63 +1226,166 @@ window.JINAN_PAPERS.push({
           "en": "Suddenly, an unexpected strong wind pulled the kite from her hand and the kite disappeared into the blue sky.",
           "zh": "突然，一阵意想不到的强风把风筝从她手中拽走，风筝消失在了蓝天里。",
           "words": [
-            { "w": "unexpected", "pos": "adj.", "zh": "出乎意料的" },
-            { "w": "disappear", "pos": "v.", "zh": "消失" }
+            {
+              "w": "unexpected",
+              "pos": "adj.",
+              "zh": "出乎意料的"
+            },
+            {
+              "w": "disappear",
+              "pos": "v.",
+              "zh": "消失"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "She spent hours searching for her lost kite, but it was nowhere to be found. Her eyes welled with tears, and her heart ached with loss. She couldn't understand how something so dear to her had disappeared.",
-          "zh": "她花了好几个小时寻找丢失的风筝，却怎么也找不到。她的眼里噙满了泪水，心里因失去而隐隐作痛。她不明白，如此珍视的东西怎么就这样消失了。",
+          "en": "She spent hours searching for her lost kite, but it was nowhere to be found.",
+          "zh": "她花了好几个小时寻找丢失的风筝，却怎么也找不到。",
           "words": [
-            { "w": "search for", "pos": "phr.", "zh": "寻找" },
-            { "w": "well with tears", "pos": "phr.", "zh": "热泪盈眶" },
-            { "w": "ache", "pos": "v.", "zh": "疼痛" }
+            {
+              "w": "search for",
+              "pos": "phr.",
+              "zh": "寻找"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Her eyes welled with tears, and her heart ached with loss.",
+          "zh": "她的眼里噙满了泪水，心里因失去而隐隐作痛。",
+          "words": [
+            {
+              "w": "well with tears",
+              "pos": "phr.",
+              "zh": "热泪盈眶"
+            },
+            {
+              "w": "ache",
+              "pos": "v.",
+              "zh": "疼痛"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She couldn't understand how something so dear to her had disappeared.",
+          "zh": "她不明白，如此珍视的东西怎么就这样消失了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "As days turned into weeks, Emily couldn't shake the feeling of sadness that hung over her.",
+          "zh": "几天变成了几周，埃米莉始终无法摆脱笼罩在心头的悲伤。",
+          "words": [
+            {
+              "w": "shake",
+              "pos": "v.",
+              "zh": "摆脱；消除"
+            },
+            {
+              "w": "hang over",
+              "pos": "phr.",
+              "zh": "笼罩在……上空"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "As days turned into weeks, Emily couldn't shake the feeling of sadness that hung over her. She missed her kite dearly.",
-          "zh": "几天变成了几周，埃米莉始终无法摆脱笼罩在心头的悲伤。她无比思念她的风筝。",
-          "words": [
-            { "w": "shake", "pos": "v.", "zh": "摆脱；消除" },
-            { "w": "hang over", "pos": "phr.", "zh": "笼罩在……上空" }
-          ]
+          "en": "She missed her kite dearly.",
+          "zh": "她无比思念她的风筝。",
+          "words": []
         },
         {
           "para": 4,
           "en": "To fill the emptiness left by her lost kite, Emily decided to create new memories with her family.",
           "zh": "为了填补风筝丢失留下的空虚，埃米莉决定和家人一起创造新的回忆。",
           "words": [
-            { "w": "emptiness", "pos": "n.", "zh": "空虚" },
-            { "w": "memory", "pos": "n.", "zh": "回忆" }
+            {
+              "w": "emptiness",
+              "pos": "n.",
+              "zh": "空虚"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "As time went on, Emily discovered her connection to the kite wasn't just about the physical object. It was about the memories she had created while flying it with her family. And the love and warmth they shared were more valuable than any object.",
-          "zh": "随着时间推移，埃米莉发现自己与风筝之间的羁绊并不仅仅在于这件物品本身，而在于她和家人一起放风筝时创造的回忆。而且他们分享的爱与温暖比任何物品都更珍贵。",
+          "en": "As time went on, Emily discovered her connection to the kite wasn't just about the physical object.",
+          "zh": "随着时间推移，埃米莉发现自己与风筝之间的羁绊并不仅仅在于这件物品本身。",
           "words": [
-            { "w": "connection", "pos": "n.", "zh": "联系；羁绊" },
-            { "w": "physical object", "pos": "n.", "zh": "实物；实体物件" }
+            {
+              "w": "connection",
+              "pos": "n.",
+              "zh": "联系；羁绊"
+            },
+            {
+              "w": "physical object",
+              "pos": "n.",
+              "zh": "实物；实体物件"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It was about the memories she had created while flying it with her family.",
+          "zh": "这份羁绊更在于她和家人一起放风筝时创造的回忆。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And the love and warmth they shared were more valuable than any object.",
+          "zh": "而且他们分享的爱与温暖比任何物品都更珍贵。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "One day, Emily and her family flew kites again.",
+          "zh": "有一天，埃米莉和家人又一起去放风筝了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Seeing the kites flying high in the endless sky, Emily felt relieved (释然的) about the lost kite.",
+          "zh": "看着风筝在无垠的天空中高高飞翔，埃米莉对丢失的那只风筝感到释然了。",
+          "words": [
+            {
+              "w": "endless",
+              "pos": "adj.",
+              "zh": "无尽的；无垠的"
+            },
+            {
+              "w": "relieved",
+              "pos": "adj.",
+              "zh": "释然的；放心的"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "One day, Emily and her family flew kites again. Seeing the kites flying high in the endless sky, Emily felt relieved (释然的) about the lost kite.",
-          "zh": "有一天，埃米莉和家人又一起去放风筝了。看着风筝在无垠的天空中高高飞翔，埃米莉对丢失的那只风筝感到释然了。",
-          "words": [
-            { "w": "endless", "pos": "adj.", "zh": "无尽的；无垠的" },
-            { "w": "relieved", "pos": "adj.", "zh": "释然的；放心的" }
-          ]
+          "en": "She realized that it was normal to lose something we love in our lives.",
+          "zh": "她意识到，人生中失去心爱之物是再正常不过的事。",
+          "words": []
         },
         {
           "para": 5,
-          "en": "She realized that it was normal to lose something we love in our lives. Letting go of the past could lead to new and beautiful experiences in the present.",
-          "zh": "她意识到，人生中失去心爱之物是再正常不过的事。放下过去，就可能迎来当下全新而美好的体验。",
+          "en": "Letting go of the past could lead to new and beautiful experiences in the present.",
+          "zh": "放下过去，就可能迎来当下全新而美好的体验。",
           "words": [
-            { "w": "let go of", "pos": "phr.", "zh": "放下；放手" },
-            { "w": "lead to", "pos": "phr.", "zh": "带来；通向" }
+            {
+              "w": "let go of",
+              "pos": "phr.",
+              "zh": "放下；放手"
+            },
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "带来；通向"
+            }
           ]
         }
       ],
@@ -761,10 +1394,22 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "stem": "Why was the butterfly kite special to Emily?",
           "options": [
-            { "key": "A", "text": "It was the most colorful kite." },
-            { "key": "B", "text": "It was made by her father himself." },
-            { "key": "C", "text": "It was a gift from her best friend." },
-            { "key": "D", "text": "It helped her make new friends easily." }
+            {
+              "key": "A",
+              "text": "It was the most colorful kite."
+            },
+            {
+              "key": "B",
+              "text": "It was made by her father himself."
+            },
+            {
+              "key": "C",
+              "text": "It was a gift from her best friend."
+            },
+            {
+              "key": "D",
+              "text": "It helped her make new friends easily."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -773,17 +1418,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "made by her father by hand = made by her father himself → 选 B。",
             "trap": "A 项无端添加最高级 the most colorful，属于常见程度篡改陷阱。",
-            "vocab": ["by hand 手工；亲手", "valuable adj. 珍贵的"]
+            "vocab": [
+              "by hand 手工；亲手",
+              "valuable adj. 珍贵的"
+            ]
           }
         },
         {
           "id": "27",
           "stem": "Which of the following helped Emily get out of sadness?",
           "options": [
-            { "key": "A", "text": "Finding her lost kite at last." },
-            { "key": "B", "text": "Making a new kite by herself." },
-            { "key": "C", "text": "Creating new sweet memories with family." },
-            { "key": "D", "text": "Receiving a new butterfly kite." }
+            {
+              "key": "A",
+              "text": "Finding her lost kite at last."
+            },
+            {
+              "key": "B",
+              "text": "Making a new kite by herself."
+            },
+            {
+              "key": "C",
+              "text": "Creating new sweet memories with family."
+            },
+            {
+              "key": "D",
+              "text": "Receiving a new butterfly kite."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -792,17 +1452,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "decided to create new memories with her family → 选 C。",
             "trap": "风筝最终并未被找回，故事重在内心释怀而非失而复得。",
-            "vocab": ["get out of 摆脱；走出", "emptiness n. 空虚"]
+            "vocab": [
+              "get out of 摆脱；走出",
+              "emptiness n. 空虚"
+            ]
           }
         },
         {
           "id": "28",
           "stem": "How did Emily's feelings change in the story?",
           "options": [
-            { "key": "A", "text": "Happy-sad-excited." },
-            { "key": "B", "text": "Happy-sad-relieved." },
-            { "key": "C", "text": "Surprised-sad-happy." },
-            { "key": "D", "text": "Sad-regretful-happy." }
+            {
+              "key": "A",
+              "text": "Happy-sad-excited."
+            },
+            {
+              "key": "B",
+              "text": "Happy-sad-relieved."
+            },
+            {
+              "key": "C",
+              "text": "Surprised-sad-happy."
+            },
+            {
+              "key": "D",
+              "text": "Sad-regretful-happy."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -811,17 +1486,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "原文情绪词原词对应：happiness → sadness → relieved（B）。",
             "trap": "结尾并非单纯兴奋（excited），而是经历成长后的“释然（relieved）”。",
-            "vocab": ["relieved adj. 释然的；宽慰的", "regretful adj. 后悔的"]
+            "vocab": [
+              "relieved adj. 释然的；宽慰的",
+              "regretful adj. 后悔的"
+            ]
           }
         },
         {
           "id": "29",
           "stem": "What can we infer from the passage?",
           "options": [
-            { "key": "A", "text": "Emily didn't like flying kites any more at last." },
-            { "key": "B", "text": "Emily finally understood what really mattered in life." },
-            { "key": "C", "text": "Emily thought the lost kite was meaningless." },
-            { "key": "D", "text": "Emily's family bought expensive kites to her." }
+            {
+              "key": "A",
+              "text": "Emily didn't like flying kites any more at last."
+            },
+            {
+              "key": "B",
+              "text": "Emily finally understood what really mattered in life."
+            },
+            {
+              "key": "C",
+              "text": "Emily thought the lost kite was meaningless."
+            },
+            {
+              "key": "D",
+              "text": "Emily's family bought expensive kites to her."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -830,17 +1520,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "爱与温暖比任何物件更珍贵 → 领悟人生真正重要的事物（B）。",
             "trap": "注意原文是“爱比物件更珍贵”，而非“风筝毫无意义”（排 C）。",
-            "vocab": ["matter v. 要紧；有重大影响", "meaningless adj. 毫无意义的"]
+            "vocab": [
+              "matter v. 要紧；有重大影响",
+              "meaningless adj. 毫无意义的"
+            ]
           }
         },
         {
           "id": "30",
           "stem": "What's the best title for the text?",
           "options": [
-            { "key": "A", "text": "A Lost Kite" },
-            { "key": "B", "text": "A Collection of Kites" },
-            { "key": "C", "text": "A Happy Family" },
-            { "key": "D", "text": "A Lesson in Letting Go" }
+            {
+              "key": "A",
+              "text": "A Lost Kite"
+            },
+            {
+              "key": "B",
+              "text": "A Collection of Kites"
+            },
+            {
+              "key": "C",
+              "text": "A Happy Family"
+            },
+            {
+              "key": "D",
+              "text": "A Lesson in Letting Go"
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -849,7 +1554,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "记叙文最佳标题常呼应结尾升华句：Letting go of the past → A Lesson in Letting Go（D）。",
             "trap": "A 项 A Lost Kite 仅停留在事件本身，未能概括全文“释怀与学会放下”的核心主题。",
-            "vocab": ["let go 放手；释怀", "in the present 在当下"]
+            "vocab": [
+              "let go 放手；释怀",
+              "in the present 在当下"
+            ]
           }
         }
       ],
@@ -880,80 +1588,253 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As spring arrives, the world wakes up. We feel the warm sunshine kissing our cheeks and the soft wind brushing through our hair. While enjoying the beautiful scenery, we are actually using our most powerful sense—touch.",
-          "zh": "随着春天的到来，世界苏醒了。我们感受到温暖的阳光轻吻脸颊，柔和的微风拂过发丝。在欣赏美景的同时，我们其实正在运用自己最强大的感官——触觉。",
+          "en": "As spring arrives, the world wakes up.",
+          "zh": "随着春天的到来，世界苏醒了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We feel the warm sunshine kissing our cheeks and the soft wind brushing through our hair.",
+          "zh": "我们感受到温暖的阳光轻吻脸颊，柔和的微风拂过发丝。",
           "words": [
-            { "w": "cheek", "pos": "n.", "zh": "脸颊" },
-            { "w": "scenery", "pos": "n.", "zh": "风景" },
-            { "w": "sense", "pos": "n.", "zh": "感官；感觉" }
+            {
+              "w": "cheek",
+              "pos": "n.",
+              "zh": "脸颊"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "While enjoying the beautiful scenery, we are actually using our most powerful sense—touch.",
+          "zh": "在欣赏美景的同时，我们其实正在运用自己最强大的感官——触觉。",
+          "words": [
+            {
+              "w": "scenery",
+              "pos": "n.",
+              "zh": "风景"
+            },
+            {
+              "w": "sense",
+              "pos": "n.",
+              "zh": "感官；感觉"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Our sense of touch comes from our skin, the largest organ of the human body. Unlike other organs, the skin acts as a messenger station.",
-          "zh": "我们的触觉来自皮肤——人体最大的器官。与其他器官不同，皮肤就像一个信息中转站。",
+          "en": "Our sense of touch comes from our skin, the largest organ of the human body.",
+          "zh": "我们的触觉来自皮肤——人体最大的器官。",
           "words": [
-            { "w": "organ", "pos": "n.", "zh": "器官" },
-            { "w": "act as", "pos": "phr.", "zh": "充当；起……作用" }
+            {
+              "w": "organ",
+              "pos": "n.",
+              "zh": "器官"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "It is covered with tiny receptors that work day and night. When you touch a smooth stone or a cold stream, these receptors(感受器) catch the messages and send them directly to your brain.",
-          "zh": "皮肤表面布满日夜不停工作的微小感受器。当你触碰光滑的石头或冰凉的溪水时，这些感受器会捕捉信息并将其直接传递给大脑。",
+          "en": "Unlike other organs, the skin acts as a messenger station.",
+          "zh": "与其他器官不同，皮肤就像一个信息中转站。",
           "words": [
-            { "w": "be covered with", "pos": "phr.", "zh": "布满；覆盖着" },
-            { "w": "receptor", "pos": "n.", "zh": "感受器" },
-            { "w": "directly", "pos": "adv.", "zh": "直接地" }
+            {
+              "w": "act as",
+              "pos": "phr.",
+              "zh": "充当；起……作用"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Some parts of your skin have lots of these receptors so they are very sensitive (敏感的), like your fingertips. Other parts don't have that many, so they aren't that sensitive like the skin on your arms. So we need to press harder to feel the same texture.",
-          "zh": "皮肤的某些部位拥有大量这类感受器，因此非常敏感，比如指尖；其他部位没有那么多感受器，就没那么敏感，比如手臂上的皮肤。因此我们需要更用力按压才能感受到同样的质地。",
+          "en": "It is covered with tiny receptors that work day and night.",
+          "zh": "皮肤表面布满日夜不停工作的微小感受器。",
           "words": [
-            { "w": "sensitive", "pos": "adj.", "zh": "敏感的" },
-            { "w": "fingertip", "pos": "n.", "zh": "指尖" },
-            { "w": "texture", "pos": "n.", "zh": "质地；手感" }
+            {
+              "w": "be covered with",
+              "pos": "phr.",
+              "zh": "布满；覆盖着"
+            },
+            {
+              "w": "receptor",
+              "pos": "n.",
+              "zh": "感受器"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When you touch a smooth stone or a cold stream, these receptors(感受器) catch the messages and send them directly to your brain.",
+          "zh": "当你触碰光滑的石头或冰凉的溪水时，这些感受器会捕捉信息并将其直接传递给大脑。",
+          "words": [
+            {
+              "w": "directly",
+              "pos": "adv.",
+              "zh": "直接地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some parts of your skin have lots of these receptors so they are very sensitive (敏感的), like your fingertips.",
+          "zh": "皮肤的某些部位拥有大量这类感受器，因此非常敏感，比如指尖。",
+          "words": [
+            {
+              "w": "sensitive",
+              "pos": "adj.",
+              "zh": "敏感的"
+            },
+            {
+              "w": "fingertip",
+              "pos": "n.",
+              "zh": "指尖"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Other parts don't have that many, so they aren't that sensitive like the skin on your arms.",
+          "zh": "其他部位没有那么多感受器，就没那么敏感，比如手臂上的皮肤。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "So we need to press harder to feel the same texture.",
+          "zh": "因此我们需要更用力按压才能感受到同样的质地。",
+          "words": [
+            {
+              "w": "texture",
+              "pos": "n.",
+              "zh": "质地；手感"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "As mammals, humans have fine hairs on their skin. These hairs are almost invisible to the naked eye, but they play a hidden role. They help us detect changes in the air pressure and temperature, making our sense of touch even more accurate.",
-          "zh": "作为哺乳动物，人类皮肤上长有细小的汗毛。这些汗毛肉眼几乎看不见，却发挥着隐秘的作用。它们帮助我们察觉气压和温度的变化，使我们的触觉更加精准。",
+          "en": "As mammals, humans have fine hairs on their skin.",
+          "zh": "作为哺乳动物，人类皮肤上长有细小的汗毛。",
           "words": [
-            { "w": "mammal", "pos": "n.", "zh": "哺乳动物" },
-            { "w": "invisible", "pos": "adj.", "zh": "看不见的" },
-            { "w": "detect", "pos": "v.", "zh": "察觉；探测" },
-            { "w": "accurate", "pos": "adj.", "zh": "准确的；精准的" }
+            {
+              "w": "mammal",
+              "pos": "n.",
+              "zh": "哺乳动物"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These hairs are almost invisible to the naked eye, but they play a hidden role.",
+          "zh": "这些汗毛肉眼几乎看不见，却发挥着隐秘的作用。",
+          "words": [
+            {
+              "w": "invisible",
+              "pos": "adj.",
+              "zh": "看不见的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They help us detect changes in the air pressure and temperature, making our sense of touch even more accurate.",
+          "zh": "它们帮助我们察觉气压和温度的变化，使我们的触觉更加精准。",
+          "words": [
+            {
+              "w": "detect",
+              "pos": "v.",
+              "zh": "察觉；探测"
+            },
+            {
+              "w": "accurate",
+              "pos": "adj.",
+              "zh": "准确的；精准的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "We often take touch for granted, but it is irreplaceable. When people lose other senses, touch often steps up to help.",
-          "zh": "我们常常把触觉视为理所当然，但它却是不可替代的。当人们失去其他感官时，触觉往往会挺身而出提供帮助。",
+          "en": "We often take touch for granted, but it is irreplaceable.",
+          "zh": "我们常常把触觉视为理所当然，但它却是不可替代的。",
           "words": [
-            { "w": "take ... for granted", "pos": "phr.", "zh": "把……视为理所当然" },
-            { "w": "irreplaceable", "pos": "adj.", "zh": "不可替代的" },
-            { "w": "step up", "pos": "phr.", "zh": "站出来；挺身而出" }
+            {
+              "w": "take ... for granted",
+              "pos": "phr.",
+              "zh": "把……视为理所当然"
+            },
+            {
+              "w": "irreplaceable",
+              "pos": "adj.",
+              "zh": "不可替代的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "For example, blind people use their fingertips to read Braille(盲文). They also rely on walking sticks to feel the road conditions and avoid dangers. This shows how clever the human body is, as different senses work together like a team.",
-          "zh": "例如，盲人用指尖阅读盲文，也依靠盲杖感知路况、躲避危险。这表明人体多么聪明，不同的感官就像一支团队一样协同工作。",
+          "en": "When people lose other senses, touch often steps up to help.",
+          "zh": "当人们失去其他感官时，触觉往往会挺身而出提供帮助。",
           "words": [
-            { "w": "rely on", "pos": "phr.", "zh": "依靠；依赖" },
-            { "w": "road condition", "pos": "n.", "zh": "路况" }
+            {
+              "w": "step up",
+              "pos": "phr.",
+              "zh": "站出来；挺身而出"
+            }
           ]
+        },
+        {
+          "para": 4,
+          "en": "For example, blind people use their fingertips to read Braille(盲文).",
+          "zh": "例如，盲人用指尖阅读盲文。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They also rely on walking sticks to feel the road conditions and avoid dangers.",
+          "zh": "他们也依靠盲杖感知路况、躲避危险。",
+          "words": [
+            {
+              "w": "rely on",
+              "pos": "phr.",
+              "zh": "依靠；依赖"
+            },
+            {
+              "w": "road condition",
+              "pos": "n.",
+              "zh": "路况"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This shows how clever the human body is, as different senses work together like a team.",
+          "zh": "这表明人体多么聪明，不同的感官就像一支团队一样协同工作。",
+          "words": []
         },
         {
           "para": 5,
-          "en": "Spring is a gift for all our senses. Next time you go outside, take a moment to touch the grass and the flowers. You will not only enjoy the beauty of nature but also appreciate the amazing function of your largest organ.",
-          "zh": "春天是献给我们所有感官的一份礼物。下次走出家门时，花一点时间去触摸青草和花朵吧。你不仅能欣赏大自然的美，还能体会到人体最大器官的神奇功能。",
+          "en": "Spring is a gift for all our senses.",
+          "zh": "春天是献给我们所有感官的一份礼物。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Next time you go outside, take a moment to touch the grass and the flowers.",
+          "zh": "下次走出家门时，花一点时间去触摸青草和花朵吧。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You will not only enjoy the beauty of nature but also appreciate the amazing function of your largest organ.",
+          "zh": "你不仅能欣赏大自然的美，还能体会到人体最大器官的神奇功能。",
           "words": [
-            { "w": "appreciate", "pos": "v.", "zh": "欣赏；体会" },
-            { "w": "function", "pos": "n.", "zh": "功能" }
+            {
+              "w": "appreciate",
+              "pos": "v.",
+              "zh": "欣赏；体会"
+            },
+            {
+              "w": "function",
+              "pos": "n.",
+              "zh": "功能"
+            }
           ]
         }
       ],
@@ -962,10 +1843,22 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "stem": "According to the passage, which part of the body is most sensitive to touch?",
           "options": [
-            { "key": "A", "text": "The cheek." },
-            { "key": "B", "text": "The fingertip." },
-            { "key": "C", "text": "The arm." },
-            { "key": "D", "text": "The hair." }
+            {
+              "key": "A",
+              "text": "The cheek."
+            },
+            {
+              "key": "B",
+              "text": "The fingertip."
+            },
+            {
+              "key": "C",
+              "text": "The arm."
+            },
+            {
+              "key": "D",
+              "text": "The hair."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -974,17 +1867,36 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "lots of receptors → very sensitive, like your fingertips → 选 B。",
             "trap": "手臂（arm）在文中是作为“不太敏感”的反面例子出现的。",
-            "vocab": ["fingertip n. 指尖", "sensitive adj. 敏感的"]
+            "vocab": [
+              "fingertip n. 指尖",
+              "sensitive adj. 敏感的"
+            ]
           }
         },
         {
           "id": "32",
           "stem": "Which one shows the relationship between the numbers of receptors(x) and sensitivity(y)(灵敏度)?",
           "options": [
-            { "key": "A", "text": "", "visual": "eng9b_cq_ym2_26_q32_a" },
-            { "key": "B", "text": "", "visual": "eng9b_cq_ym2_26_q32_b" },
-            { "key": "C", "text": "", "visual": "eng9b_cq_ym2_26_q32_c" },
-            { "key": "D", "text": "", "visual": "eng9b_cq_ym2_26_q32_d" }
+            {
+              "key": "A",
+              "text": "",
+              "visual": "eng9b_cq_ym2_26_q32_a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "eng9b_cq_ym2_26_q32_b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "eng9b_cq_ym2_26_q32_c"
+            },
+            {
+              "key": "D",
+              "text": "",
+              "visual": "eng9b_cq_ym2_26_q32_d"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -993,17 +1905,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "感受器越多（x↑）→ 越敏感（y↑）→ 正相关递增图像 A。",
             "trap": "跨学科图像题先看清横纵坐标含义（x = 感受器数量，y = 灵敏度），再判断增减趋势。",
-            "vocab": ["relationship n. 关系", "sensitivity n. 灵敏度"]
+            "vocab": [
+              "relationship n. 关系",
+              "sensitivity n. 灵敏度"
+            ]
           }
         },
         {
           "id": "33",
           "stem": "What does the underlined word \"<u>**irreplaceable**</u>\" in Paragraph 4 probably mean?",
           "options": [
-            { "key": "A", "text": "Useless." },
-            { "key": "B", "text": "Dangerous." },
-            { "key": "C", "text": "Unique." },
-            { "key": "D", "text": "Uncomfortable." }
+            {
+              "key": "A",
+              "text": "Useless."
+            },
+            {
+              "key": "B",
+              "text": "Dangerous."
+            },
+            {
+              "key": "C",
+              "text": "Unique."
+            },
+            {
+              "key": "D",
+              "text": "Uncomfortable."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -1012,17 +1939,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "ir-（否定）+ replace（替代）+ -able = 不可替代的 ≈ Unique（独一无二的，选 C）。",
             "trap": "遇到生词先判情感色彩：A/B/D 全是负向贬义词，单靠 but 转折即可快速判断 C。",
-            "vocab": ["irreplaceable adj. 不可替代的", "unique adj. 独一无二的"]
+            "vocab": [
+              "irreplaceable adj. 不可替代的",
+              "unique adj. 独一无二的"
+            ]
           }
         },
         {
           "id": "34",
           "stem": "Which of the following is **TRUE** according to the passage?",
           "options": [
-            { "key": "A", "text": "The skin sends messages to the brain through receptors." },
-            { "key": "B", "text": "The hairs on our skin are easy to see and very strong." },
-            { "key": "C", "text": "Blind people can only get help from their sense of hearing." },
-            { "key": "D", "text": "The skin is the smallest organ in the human body." }
+            {
+              "key": "A",
+              "text": "The skin sends messages to the brain through receptors."
+            },
+            {
+              "key": "B",
+              "text": "The hairs on our skin are easy to see and very strong."
+            },
+            {
+              "key": "C",
+              "text": "Blind people can only get help from their sense of hearing."
+            },
+            {
+              "key": "D",
+              "text": "The skin is the smallest organ in the human body."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -1031,17 +1973,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "皮肤通过感受器将信息传给大脑（A）；B/C/D 均为反义或绝对词篡改。",
             "trap": "留意干扰项中的典型反义词与绝对词：invisible→easy to see、only、largest→smallest。",
-            "vocab": ["naked eye 肉眼", "invisible adj. 看不见的"]
+            "vocab": [
+              "naked eye 肉眼",
+              "invisible adj. 看不见的"
+            ]
           }
         },
         {
           "id": "35",
           "stem": "What is the main idea of the last paragraph?",
           "options": [
-            { "key": "A", "text": "To tell us how to keep our skin healthy." },
-            { "key": "B", "text": "To encourage us to enjoy spring with senses." },
-            { "key": "C", "text": "To explain the history of Braille." },
-            { "key": "D", "text": "To compare different senses in spring." }
+            {
+              "key": "A",
+              "text": "To tell us how to keep our skin healthy."
+            },
+            {
+              "key": "B",
+              "text": "To encourage us to enjoy spring with senses."
+            },
+            {
+              "key": "C",
+              "text": "To explain the history of Braille."
+            },
+            {
+              "key": "D",
+              "text": "To compare different senses in spring."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -1050,7 +2007,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "Spring is a gift for all our senses + take a moment to touch... → 鼓励用感官享受春天（B）。",
             "trap": "切勿将前文第 4 段的盲文（Braille）张冠李戴到尾段大意中。",
-            "vocab": ["appreciate v. 欣赏；体会", "function n. 功能"]
+            "vocab": [
+              "appreciate v. 欣赏；体会",
+              "function n. 功能"
+            ]
           }
         }
       ],
@@ -1083,38 +2043,109 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Libraries around the world still keep old books hundreds of years old. But will we be able to read today's digital (数字的) books in hundreds of years? Librarians are worried.",
-          "zh": "世界各地的图书馆至今仍保存着几百年前的古籍。但几百年后，我们还能阅读今天的电子书吗？图书管理员们对此感到担忧。",
+          "en": "Libraries around the world still keep old books hundreds of years old.",
+          "zh": "世界各地的图书馆至今仍保存着几百年前的古籍。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "But will we be able to read today's digital (数字的) books in hundreds of years?",
+          "zh": "但几百年后，我们还能阅读今天的电子书吗？",
           "words": [
-            { "w": "digital", "pos": "adj.", "zh": "数字的；电子的" },
-            { "w": "librarian", "pos": "n.", "zh": "图书管理员" }
+            {
+              "w": "digital",
+              "pos": "adj.",
+              "zh": "数字的；电子的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Even now, we can't open some files (文件) from 20 or 25 years ago. Will our digital works be lost in a digital black hole? Will we face the loss of valuable information?",
-          "zh": "哪怕在今天，我们已经无法打开二十或二十五年前的一些文件了。我们的数字作品会消失在“数字黑洞”里吗？我们会面临珍贵信息的流失吗？",
+          "en": "Librarians are worried.",
+          "zh": "图书管理员们对此感到担忧。",
           "words": [
-            { "w": "file", "pos": "n.", "zh": "文件" },
-            { "w": "loss", "pos": "n.", "zh": "损失；流失" }
+            {
+              "w": "librarian",
+              "pos": "n.",
+              "zh": "图书管理员"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Even now, we can't open some files (文件) from 20 or 25 years ago.",
+          "zh": "哪怕在今天，我们已经无法打开二十或二十五年前的一些文件了。",
+          "words": [
+            {
+              "w": "file",
+              "pos": "n.",
+              "zh": "文件"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Will our digital works be lost in a digital black hole?",
+          "zh": "我们的数字作品会消失在“数字黑洞”里吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Will we face the loss of valuable information?",
+          "zh": "我们会面临珍贵信息的流失吗？",
+          "words": [
+            {
+              "w": "loss",
+              "pos": "n.",
+              "zh": "损失；流失"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Technology is changing fast. Old ways of keeping information are gone now, or they are no longer supported by new technology.",
-          "zh": "科技日新月异。过去保存信息的方式如今已经消失，或者不再受新技术支持。",
+          "en": "Technology is changing fast.",
+          "zh": "科技日新月异。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Old ways of keeping information are gone now, or they are no longer supported by new technology.",
+          "zh": "过去保存信息的方式如今已经消失，或者不再受新技术支持。",
           "words": [
-            { "w": "no longer", "pos": "phr.", "zh": "不再" },
-            { "w": "support", "pos": "v.", "zh": "支持" }
+            {
+              "w": "no longer",
+              "pos": "phr.",
+              "zh": "不再"
+            },
+            {
+              "w": "support",
+              "pos": "v.",
+              "zh": "支持"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "For example, many people used floppy discs (软盘) to save files years ago, but today few machines can open them. Also, millions of songs and music pieces were saved on tapes or CDs, but now most old music players no longer work.",
-          "zh": "例如，多年前许多人用软盘保存文件，但如今几乎没有机器能读取它们。此外，数百万首歌曲和乐曲曾保存在磁带或光盘上，可如今大多数老式音乐播放器已经无法使用了。",
+          "en": "For example, many people used floppy discs (软盘) to save files years ago, but today few machines can open them.",
+          "zh": "例如，多年前许多人用软盘保存文件，但如今几乎没有机器能读取它们。",
           "words": [
-            { "w": "floppy disc", "pos": "n.", "zh": "软盘" },
-            { "w": "tape", "pos": "n.", "zh": "磁带" }
+            {
+              "w": "floppy disc",
+              "pos": "n.",
+              "zh": "软盘"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Also, millions of songs and music pieces were saved on tapes or CDs, but now most old music players no longer work.",
+          "zh": "此外，数百万首歌曲和乐曲曾保存在磁带或光盘上，可如今大多数老式音乐播放器已经无法使用了。",
+          "words": [
+            {
+              "w": "tape",
+              "pos": "n.",
+              "zh": "磁带"
+            }
           ]
         },
         {
@@ -1122,44 +2153,135 @@ window.JINAN_PAPERS.push({
           "en": "Another problem is that websites often change or close down, and all the information on them can fall into the digital black hole.",
           "zh": "另一个问题是网站经常改版或关闭，上面的所有信息都可能掉进数字黑洞。",
           "words": [
-            { "w": "close down", "pos": "phr.", "zh": "关闭；停办" }
+            {
+              "w": "close down",
+              "pos": "phr.",
+              "zh": "关闭；停办"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Books, however, are quite easy to keep. We don't need special tools or technology to read them. If you keep them in a dry and safe place, they will stay safe for a long time.",
-          "zh": "然而，纸质书却非常容易保存。我们不需要特殊工具或技术就能阅读它们。只要把它们存放在干燥安全的地方，就能长久完好地保存下去。",
+          "en": "Books, however, are quite easy to keep.",
+          "zh": "然而，纸质书却非常容易保存。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We don't need special tools or technology to read them.",
+          "zh": "我们不需要特殊工具或技术就能阅读它们。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "If you keep them in a dry and safe place, they will stay safe for a long time.",
+          "zh": "只要把它们存放在干燥安全的地方，就能长久完好地保存下去。",
           "words": [
-            { "w": "dry", "pos": "adj.", "zh": "干燥的" }
+            {
+              "w": "dry",
+              "pos": "adj.",
+              "zh": "干燥的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Li Shizhen's great medical book Ben Cao Gang Mu came out in 1593. Amazingly, three copies from the first printing still survive today. That's not bad for a book more than 400 years old.",
-          "zh": "李时珍的伟大医学著作《本草纲目》于 1593 年问世。令人惊叹的是，初版的三个印本至今依然存世。对于一部 400 多年前的书而言，这相当了不起。",
+          "en": "Li Shizhen's great medical book Ben Cao Gang Mu came out in 1593.",
+          "zh": "李时珍的伟大医学著作《本草纲目》于 1593 年问世。",
           "words": [
-            { "w": "come out", "pos": "phr.", "zh": "出版；问世" },
-            { "w": "survive", "pos": "v.", "zh": "留存；幸存" }
+            {
+              "w": "come out",
+              "pos": "phr.",
+              "zh": "出版；问世"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Amazingly, three copies from the first printing still survive today.",
+          "zh": "令人惊叹的是，初版的三个印本至今依然存世。",
+          "words": [
+            {
+              "w": "survive",
+              "pos": "v.",
+              "zh": "留存；幸存"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That's not bad for a book more than 400 years old.",
+          "zh": "对于一部 400 多年前的书而言，这相当了不起。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Today, to some researchers, printed books remain a safe way to keep information.",
+          "zh": "如今，在一些研究者看来，纸质印刷书仍然是保存信息的安全方式。",
+          "words": [
+            {
+              "w": "remain",
+              "pos": "v.",
+              "zh": "仍然是；保持"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Today, to some researchers, printed books remain a safe way to keep information. In 2014, a professional group began to raise money to print a famous online encyclopedia into 1,000 books. This would make sure that even if digital technology fails, the knowledge can still be kept.",
-          "zh": "如今，在一些研究者看来，纸质印刷书仍然是保存信息的安全方式。2014 年，一个专业团队开始筹资，将一部著名的在线百科全书印刷成 1,000 册图书。这样即使数字技术失效，知识也能得以留存。",
+          "en": "In 2014, a professional group began to raise money to print a famous online encyclopedia into 1,000 books.",
+          "zh": "2014 年，一个专业团队开始筹资，将一部著名的在线百科全书印刷成 1,000 册图书。",
           "words": [
-            { "w": "remain", "pos": "v.", "zh": "仍然是；保持" },
-            { "w": "raise money", "pos": "phr.", "zh": "筹款" },
-            { "w": "encyclopedia", "pos": "n.", "zh": "百科全书" }
+            {
+              "w": "raise money",
+              "pos": "phr.",
+              "zh": "筹款"
+            },
+            {
+              "w": "encyclopedia",
+              "pos": "n.",
+              "zh": "百科全书"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This would make sure that even if digital technology fails, the knowledge can still be kept.",
+          "zh": "这样即使数字技术失效，知识也能得以留存。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "For now, when it comes to storing information, printed copies seem to be the safest choice.",
+          "zh": "就目前而言，说到储存信息，纸质印刷本似乎是最安全的选择。",
+          "words": [
+            {
+              "w": "when it comes to",
+              "pos": "phr.",
+              "zh": "当谈到……；说到……"
+            },
+            {
+              "w": "store",
+              "pos": "v.",
+              "zh": "储存"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "For now, when it comes to storing information, printed copies seem to be the safest choice. However, future technology might develop and provide new ways to solve the problem of the digital black hole. Time will tell.",
-          "zh": "就目前而言，说到储存信息，纸质印刷本似乎是最安全的选择。不过，未来科技也许会继续发展，为解决“数字黑洞”问题提供新办法。时间会给出答案。",
+          "en": "However, future technology might develop and provide new ways to solve the problem of the digital black hole.",
+          "zh": "不过，未来科技也许会继续发展，为解决“数字黑洞”问题提供新办法。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Time will tell.",
+          "zh": "时间会给出答案。",
           "words": [
-            { "w": "when it comes to", "pos": "phr.", "zh": "当谈到……；说到……" },
-            { "w": "store", "pos": "v.", "zh": "储存" },
-            { "w": "Time will tell.", "pos": "phr.", "zh": "时间会证明一切。" }
+            {
+              "w": "Time will tell.",
+              "pos": "phr.",
+              "zh": "时间会证明一切。"
+            }
           ]
         }
       ],
@@ -1168,10 +2290,22 @@ window.JINAN_PAPERS.push({
           "id": "36",
           "stem": "How does the writer begin the passage?",
           "options": [
-            { "key": "A", "text": "By giving examples." },
-            { "key": "B", "text": "By listing facts." },
-            { "key": "C", "text": "By making comparisons." },
-            { "key": "D", "text": "By asking questions." }
+            {
+              "key": "A",
+              "text": "By giving examples."
+            },
+            {
+              "key": "B",
+              "text": "By listing facts."
+            },
+            {
+              "key": "C",
+              "text": "By making comparisons."
+            },
+            {
+              "key": "D",
+              "text": "By asking questions."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1180,17 +2314,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "首段连续出现三个问句（Will we ...?）→ By asking questions（D）。",
             "trap": "举例（floppy discs / tapes）出现在第 2 段，并非第 1 段开篇手法。",
-            "vocab": ["make comparisons 作比较", "list facts 列举事实"]
+            "vocab": [
+              "make comparisons 作比较",
+              "list facts 列举事实"
+            ]
           }
         },
         {
           "id": "37",
           "stem": "What is Paragraph 2 mainly about?",
           "options": [
-            { "key": "A", "text": "How music players are developing." },
-            { "key": "B", "text": "How technology is changing over time." },
-            { "key": "C", "text": "Why old machines are no longer used today." },
-            { "key": "D", "text": "Why technology may cause information loss." }
+            {
+              "key": "A",
+              "text": "How music players are developing."
+            },
+            {
+              "key": "B",
+              "text": "How technology is changing over time."
+            },
+            {
+              "key": "C",
+              "text": "Why old machines are no longer used today."
+            },
+            {
+              "key": "D",
+              "text": "Why technology may cause information loss."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1199,17 +2348,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "软盘打不开 + 播放器坏掉 + 网站关停 = 解释科技更迭为何导致信息流失（D）。",
             "trap": "B 项仅停留在段首第一句，漏掉了全段真正阐述的后果——信息落入数字黑洞。",
-            "vocab": ["information loss 信息流失", "no longer 不再"]
+            "vocab": [
+              "information loss 信息流失",
+              "no longer 不再"
+            ]
           }
         },
         {
           "id": "38",
           "stem": "Why does the writer mention <i>Ben Cao Gang Mu</i>?",
           "options": [
-            { "key": "A", "text": "To discuss how printed books survive." },
-            { "key": "B", "text": "To show printed books can last long." },
-            { "key": "C", "text": "To explain ways to keep printed books." },
-            { "key": "D", "text": "To tell the history of printed book." }
+            {
+              "key": "A",
+              "text": "To discuss how printed books survive."
+            },
+            {
+              "key": "B",
+              "text": "To show printed books can last long."
+            },
+            {
+              "key": "C",
+              "text": "To explain ways to keep printed books."
+            },
+            {
+              "key": "D",
+              "text": "To tell the history of printed book."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -1218,17 +2382,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "举例目的题看例子前后的论点句：stay safe for a long time / more than 400 years old → B。",
             "trap": "文中未展开讲《本草纲目》具体用了什么修复手段保存，故不选 A、C。",
-            "vocab": ["last v. 持续；持久", "survive v. 留存；存活"]
+            "vocab": [
+              "last v. 持续；持久",
+              "survive v. 留存；存活"
+            ]
           }
         },
         {
           "id": "39",
           "stem": "According to the passage, what are the features of printed books?\n① Easy to read without special tools.\n② Can be kept well for hundreds of years.\n③ Easy to get broken and stop working.\n④ Safe to protect information from loss.",
           "options": [
-            { "key": "A", "text": "①②④" },
-            { "key": "B", "text": "①②③" },
-            { "key": "C", "text": "①③④" },
-            { "key": "D", "text": "②③④" }
+            {
+              "key": "A",
+              "text": "①②④"
+            },
+            {
+              "key": "B",
+              "text": "①②③"
+            },
+            {
+              "key": "C",
+              "text": "①③④"
+            },
+            {
+              "key": "D",
+              "text": "②③④"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -1237,17 +2416,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "排除法快速判断：③ 属于老式播放器而非纸质书，排除 B/C/D 直接锁定 A（①②④）。",
             "trap": "组合选择题先找最明显的错误项（③），往往一招排除三个干扰项。",
-            "vocab": ["feature n. 特征；特点", "protect ... from 保护……免受"]
+            "vocab": [
+              "feature n. 特征；特点",
+              "protect ... from 保护……免受"
+            ]
           }
         },
         {
           "id": "40",
           "stem": "What would the writer most probably agree with?",
           "options": [
-            { "key": "A", "text": "Libraries should keep more digital books." },
-            { "key": "B", "text": "Digital books are less valuable than printed ones." },
-            { "key": "C", "text": "Technology will soon solve the problem of the digital black hole." },
-            { "key": "D", "text": "Technology is still looking for better ways to keep information." }
+            {
+              "key": "A",
+              "text": "Libraries should keep more digital books."
+            },
+            {
+              "key": "B",
+              "text": "Digital books are less valuable than printed ones."
+            },
+            {
+              "key": "C",
+              "text": "Technology will soon solve the problem of the digital black hole."
+            },
+            {
+              "key": "D",
+              "text": "Technology is still looking for better ways to keep information."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1256,7 +2450,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "might develop + Time will tell（谨慎开放态度）→ 科技仍在探索更好方式（D）。",
             "trap": "C 项用 will soon solve 偷换原文 might develop + Time will tell，是中考高难题最经典的语气篡改坑！",
-            "vocab": ["store v. 储存", "Time will tell. 时间会给出答案。"]
+            "vocab": [
+              "store v. 储存",
+              "Time will tell. 时间会给出答案。"
+            ]
           }
         }
       ],
@@ -1287,69 +2484,251 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
       "passage": "**阅读七选五**\n\nIs there a way to quickly recall information just before taking an exam? ____41____ Scientist from the university of Rochampton in the UK said this activity can help people improve their short-term memory.\n\nResearchers asked 114 volunteers to watch a video. After watching the video, the volunteers were divided into three groups. ____42____ The second group walked 10 meters backwards. The third group stood in one place. All the groups were then asked 20 questions about what they saw in the video. The scientists found that the backward-walking group got two more answers correct on average(平均) than the other two groups.\n\nThis suggests that the link between the concepts of time and space is important on how our minds form memories. \"Time is really expressed through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail. When you walk backward, you see things from a different angle. ____43____\n\nAnd walking backward is also good for the rest of our body. ____44____ This can help us improve our fitness, according to New Scientist. Walking backward uses more energy in a short time and burns more calories(卡路里).\n\n____45____ It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US. Walking backward also keeps our spines strong, which can help to ease pain in the lower back. This might be why many old people like walking backward.",
       "sharedOptions": [
-        { "key": "A", "text": "Walking backward might help you.", "zh": "倒着走也许能帮到你。" },
-        { "key": "B", "text": "Your memory might just thank you for it.", "zh": "你的记忆力或许正会为此感谢你。" },
-        { "key": "C", "text": "One group was told to walk 10 meters forward.", "zh": "其中一组被要求向前走 10 米。" },
-        { "key": "D", "text": "Sometimes, the best way forward really is a step back.", "zh": "有时，前进的最佳方式其实是退后一步。" },
-        { "key": "E", "text": "In addition, walking backward is less stressful for our knees.", "zh": "此外，倒走对我们的膝盖压力更小。" },
-        { "key": "F", "text": "This difference helps people recall things that happened in the past.", "zh": "这种差异有助于人们回忆过去发生的事情。" },
-        { "key": "G", "text": "Compared to walking forward, walking backward is more challenging.", "zh": "与向前走相比，倒着走更具挑战性。" }
+        {
+          "key": "A",
+          "text": "Walking backward might help you.",
+          "zh": "倒着走也许能帮到你。"
+        },
+        {
+          "key": "B",
+          "text": "Your memory might just thank you for it.",
+          "zh": "你的记忆力或许正会为此感谢你。"
+        },
+        {
+          "key": "C",
+          "text": "One group was told to walk 10 meters forward.",
+          "zh": "其中一组被要求向前走 10 米。"
+        },
+        {
+          "key": "D",
+          "text": "Sometimes, the best way forward really is a step back.",
+          "zh": "有时，前进的最佳方式其实是退后一步。"
+        },
+        {
+          "key": "E",
+          "text": "In addition, walking backward is less stressful for our knees.",
+          "zh": "此外，倒走对我们的膝盖压力更小。"
+        },
+        {
+          "key": "F",
+          "text": "This difference helps people recall things that happened in the past.",
+          "zh": "这种差异有助于人们回忆过去发生的事情。"
+        },
+        {
+          "key": "G",
+          "text": "Compared to walking forward, walking backward is more challenging.",
+          "zh": "与向前走相比，倒着走更具挑战性。"
+        }
       ],
       "translation": [
         {
           "para": 1,
-          "en": "Is there a way to quickly recall information just before taking an exam? [[41|Walking backward might help you.]] Scientist from the university of Rochampton in the UK said this activity can help people improve their short-term memory.",
-          "zh": "有没有一种方法能在考试前快速回忆起知识？倒着走也许能帮到你。英国罗汉普顿大学的科学家表示，这项活动可以帮助人们提升短期记忆力。",
+          "en": "Is there a way to quickly recall information just before taking an exam?",
+          "zh": "有没有一种方法能在考试前快速回忆起知识？",
           "words": [
-            { "w": "recall", "pos": "v.", "zh": "回忆起" },
-            { "w": "short-term memory", "pos": "n.", "zh": "短期记忆" }
+            {
+              "w": "recall",
+              "pos": "v.",
+              "zh": "回忆起"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|Walking backward might help you.]]",
+          "zh": "倒着走也许能帮到你。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Scientist from the university of Rochampton in the UK said this activity can help people improve their short-term memory.",
+          "zh": "英国罗汉普顿大学的科学家表示，这项活动可以帮助人们提升短期记忆力。",
+          "words": [
+            {
+              "w": "short-term memory",
+              "pos": "n.",
+              "zh": "短期记忆"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Researchers asked 114 volunteers to watch a video. After watching the video, the volunteers were divided into three groups. [[42|One group was told to walk 10 meters forward.]] The second group walked 10 meters backwards. The third group stood in one place.",
-          "zh": "研究人员请 114 名志愿者观看一段视频。看完视频后，志愿者被分成三组。其中一组被要求向前走 10 米，第二组向后走 10 米，第三组站在原地不动。",
+          "en": "Researchers asked 114 volunteers to watch a video.",
+          "zh": "研究人员请 114 名志愿者观看一段视频。",
           "words": [
-            { "w": "volunteer", "pos": "n.", "zh": "志愿者" },
-            { "w": "be divided into", "pos": "phr.", "zh": "被分成……" }
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "All the groups were then asked 20 questions about what they saw in the video. The scientists found that the backward-walking group got two more answers correct on average(平均) than the other two groups.",
-          "zh": "随后所有小组被问及关于视频内容的 20 个问题。科学家发现，倒走组平均比另外两组多答对两道题。",
+          "en": "After watching the video, the volunteers were divided into three groups.",
+          "zh": "看完视频后，志愿者被分成三组。",
           "words": [
-            { "w": "on average", "pos": "phr.", "zh": "平均" }
+            {
+              "w": "be divided into",
+              "pos": "phr.",
+              "zh": "被分成……"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[42|One group was told to walk 10 meters forward.]]",
+          "zh": "其中一组被要求向前走 10 米。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The second group walked 10 meters backwards.",
+          "zh": "第二组向后走 10 米。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The third group stood in one place.",
+          "zh": "第三组站在原地不动。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "All the groups were then asked 20 questions about what they saw in the video.",
+          "zh": "随后所有小组被问及关于视频内容的 20 个问题。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The scientists found that the backward-walking group got two more answers correct on average(平均) than the other two groups.",
+          "zh": "科学家发现，倒走组平均比另外两组多答对两道题。",
+          "words": [
+            {
+              "w": "on average",
+              "pos": "phr.",
+              "zh": "平均"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "This suggests that the link between the concepts of time and space is important on how our minds form memories. \"Time is really expressed through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail. When you walk backward, you see things from a different angle. [[43|This difference helps people recall things that happened in the past.]]",
-          "zh": "这表明时间与空间概念之间的联系对大脑形成记忆至关重要。该研究负责人亚历山大·阿克森蒂耶维奇告诉《每日邮报》：“时间其实是通过空间来表达的。”当你倒走时，你会从不同的角度看事物。这种差异有助于人们回忆过去发生的事情。",
+          "en": "This suggests that the link between the concepts of time and space is important on how our minds form memories.",
+          "zh": "这表明时间与空间概念之间的联系对大脑形成记忆至关重要。",
           "words": [
-            { "w": "concept", "pos": "n.", "zh": "概念" },
-            { "w": "angle", "pos": "n.", "zh": "角度" }
+            {
+              "w": "concept",
+              "pos": "n.",
+              "zh": "概念"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"Time is really expressed through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail.",
+          "zh": "该研究负责人亚历山大·阿克森蒂耶维奇告诉《每日邮报》：“时间其实是通过空间来表达的。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When you walk backward, you see things from a different angle.",
+          "zh": "当你倒走时，你会从不同的角度看事物。",
+          "words": [
+            {
+              "w": "angle",
+              "pos": "n.",
+              "zh": "角度"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[43|This difference helps people recall things that happened in the past.]]",
+          "zh": "这种差异有助于人们回忆过去发生的事情。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And walking backward is also good for the rest of our body.",
+          "zh": "倒走对身体其他部位也有好处。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[44|Compared to walking forward, walking backward is more challenging.]]",
+          "zh": "与向前走相比，倒着走更具挑战性。",
+          "words": [
+            {
+              "w": "challenging",
+              "pos": "adj.",
+              "zh": "具有挑战性的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "And walking backward is also good for the rest of our body. [[44|Compared to walking forward, walking backward is more challenging.]] This can help us improve our fitness, according to New Scientist. Walking backward uses more energy in a short time and burns more calories(卡路里).",
-          "zh": "倒走对身体其他部位也有好处。与向前走相比，倒着走更具挑战性。据《新科学家》报道，这有助于提升我们的体能。倒走在短时间内消耗更多能量，燃烧更多卡路里。",
+          "en": "This can help us improve our fitness, according to New Scientist.",
+          "zh": "据《新科学家》报道，这有助于提升我们的体能。",
           "words": [
-            { "w": "challenging", "pos": "adj.", "zh": "具有挑战性的" },
-            { "w": "fitness", "pos": "n.", "zh": "健康；体能" },
-            { "w": "burn calories", "pos": "phr.", "zh": "燃烧卡路里" }
+            {
+              "w": "fitness",
+              "pos": "n.",
+              "zh": "健康；体能"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Walking backward uses more energy in a short time and burns more calories(卡路里).",
+          "zh": "倒走在短时间内消耗更多能量，燃烧更多卡路里。",
+          "words": [
+            {
+              "w": "burn calories",
+              "pos": "phr.",
+              "zh": "燃烧卡路里"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "[[45|In addition, walking backward is less stressful for our knees.]] It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US. Walking backward also keeps our spines strong, which can help to ease pain in the lower back. This might be why many old people like walking backward.",
-          "zh": "此外，倒走对我们的膝盖压力更小。美国俄勒冈大学的研究人员称，这可能对经常膝盖疼痛的人有帮助。倒走还能让我们的脊柱保持强健，有助于缓解下背部疼痛。这或许就是许多老年人喜欢倒走的原因。",
+          "en": "[[45|In addition, walking backward is less stressful for our knees.]]",
+          "zh": "此外，倒走对我们的膝盖压力更小。",
           "words": [
-            { "w": "stressful", "pos": "adj.", "zh": "有压力的" },
-            { "w": "spine", "pos": "n.", "zh": "脊柱" },
-            { "w": "ease pain", "pos": "phr.", "zh": "缓解疼痛" }
+            {
+              "w": "stressful",
+              "pos": "adj.",
+              "zh": "有压力的"
+            }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US.",
+          "zh": "美国俄勒冈大学的研究人员称，这可能对经常膝盖疼痛的人有帮助。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Walking backward also keeps our spines strong, which can help to ease pain in the lower back.",
+          "zh": "倒走还能让我们的脊柱保持强健，有助于缓解下背部疼痛。",
+          "words": [
+            {
+              "w": "spine",
+              "pos": "n.",
+              "zh": "脊柱"
+            },
+            {
+              "w": "ease pain",
+              "pos": "phr.",
+              "zh": "缓解疼痛"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "This might be why many old people like walking backward.",
+          "zh": "这或许就是许多老年人喜欢倒走的原因。",
+          "words": []
         }
       ],
       "questions": [
@@ -1363,7 +2742,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "空前问句 + 空后 this activity → 必须引出核心活动 Walking backward（A）。",
             "trap": "B 项中的 it 缺少指代对象，无法放在首次介绍“倒走”的位置。",
-            "vocab": ["recall v. 回忆", "short-term memory 短期记忆"]
+            "vocab": [
+              "recall v. 回忆",
+              "short-term memory 短期记忆"
+            ]
           }
         },
         {
@@ -1376,7 +2758,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "three groups → One group (C) + The second group + The third group。",
             "trap": "无明显干扰，结构标志极强。",
-            "vocab": ["be divided into 被分成", "forward adv. 向前"]
+            "vocab": [
+              "be divided into 被分成",
+              "forward adv. 向前"
+            ]
           }
         },
         {
@@ -1389,7 +2774,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "different（形容词）→ This difference（名词指代）+ recall 呼应记忆主题 → F。",
             "trap": "注意段末总结句要紧密承接前句关键词，切勿误选宽泛的 D 项。",
-            "vocab": ["from a different angle 从不同角度", "difference n. 差异"]
+            "vocab": [
+              "from a different angle 从不同角度",
+              "difference n. 差异"
+            ]
           }
         },
         {
@@ -1402,7 +2790,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "more challenging（G）→ This improves fitness + uses more energy + burns more calories。",
             "trap": "切勿将第 5 段的 E 项（膝盖压力小）错填到本段燃脂体能语境中。",
-            "vocab": ["compared to 与……相比", "challenging adj. 有挑战性的"]
+            "vocab": [
+              "compared to 与……相比",
+              "challenging adj. 有挑战性的"
+            ]
           }
         },
         {
@@ -1415,7 +2806,11 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "In addition（递进段首）+ knees 原词复现 + 下句 also 呼应 → E。",
             "trap": "无明显干扰，knees 一词精准锁死 E 项。",
-            "vocab": ["in addition 此外", "stressful adj. 造成压力的", "knee n. 膝盖"]
+            "vocab": [
+              "in addition 此外",
+              "stressful adj. 造成压力的",
+              "knee n. 膝盖"
+            ]
           }
         }
       ],
@@ -1450,8 +2845,16 @@ window.JINAN_PAPERS.push({
           "en": "David: Hi, Li Ming. I'm going to look for a job in Beijing after graduation. [[46|What's your plan?]]",
           "zh": "David：嗨，李明。我毕业后打算在北京找份工作。你有什么计划？",
           "words": [
-            { "w": "graduation", "pos": "n.", "zh": "毕业" },
-            { "w": "plan", "pos": "n.", "zh": "计划" }
+            {
+              "w": "graduation",
+              "pos": "n.",
+              "zh": "毕业"
+            },
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划"
+            }
           ]
         },
         {
@@ -1459,8 +2862,16 @@ window.JINAN_PAPERS.push({
           "en": "Li Ming: I'm going to return to my hometown. I'm looking forward to doing something for my hometown. I left my hometown three years ago.",
           "zh": "李明：我打算回我的家乡。我期待着能为家乡做点事。我三年前离开了家乡。",
           "words": [
-            { "w": "return to", "pos": "phr.", "zh": "返回" },
-            { "w": "look forward to doing", "pos": "phr.", "zh": "期待做某事" }
+            {
+              "w": "return to",
+              "pos": "phr.",
+              "zh": "返回"
+            },
+            {
+              "w": "look forward to doing",
+              "pos": "phr.",
+              "zh": "期待做某事"
+            }
           ]
         },
         {
@@ -1468,7 +2879,11 @@ window.JINAN_PAPERS.push({
           "en": "David: It's such a long time. Many places in our country have changed for the better these years. [[47|Has your hometown changed a lot?]]",
           "zh": "David：真是好长一段时间了。这些年我们国家很多地方都变得更好了。你的家乡变化大吗？",
           "words": [
-            { "w": "change for the better", "pos": "phr.", "zh": "变得更好" }
+            {
+              "w": "change for the better",
+              "pos": "phr.",
+              "zh": "变得更好"
+            }
           ]
         },
         {
@@ -1476,7 +2891,11 @@ window.JINAN_PAPERS.push({
           "en": "Li Ming: Yes. It has changed a lot. My mother says that many new buildings and roads have been built these years.",
           "zh": "李明：是的，变化很大。我妈妈说这些年新建了许多大楼和道路。",
           "words": [
-            { "w": "have been built", "pos": "v.", "zh": "已经被建成（现在完成时被动）" }
+            {
+              "w": "have been built",
+              "pos": "v.",
+              "zh": "已经被建成（现在完成时被动）"
+            }
           ]
         },
         {
@@ -1490,8 +2909,16 @@ window.JINAN_PAPERS.push({
           "en": "Li Ming: The government set up a new primary school. [[48|I want to be a teacher there.]]",
           "zh": "李明：政府新建了一所小学。我想去那里当一名老师。",
           "words": [
-            { "w": "set up", "pos": "phr.", "zh": "建立；设立" },
-            { "w": "primary school", "pos": "n.", "zh": "小学" }
+            {
+              "w": "set up",
+              "pos": "phr.",
+              "zh": "建立；设立"
+            },
+            {
+              "w": "primary school",
+              "pos": "n.",
+              "zh": "小学"
+            }
           ]
         },
         {
@@ -1505,7 +2932,11 @@ window.JINAN_PAPERS.push({
           "en": "Li Ming: Because I enjoy staying with kids and I want to help the kids in my hometown achieve their dreams.",
           "zh": "李明：因为我喜欢和孩子们待在一起，而且我想帮助家乡的孩子们实现梦想。",
           "words": [
-            { "w": "achieve one's dream", "pos": "phr.", "zh": "实现梦想" }
+            {
+              "w": "achieve one's dream",
+              "pos": "phr.",
+              "zh": "实现梦想"
+            }
           ]
         },
         {
@@ -1513,7 +2944,11 @@ window.JINAN_PAPERS.push({
           "en": "David: You're so great. [[50|I hope your hometown will be better and better.]]",
           "zh": "David：你真了不起。祝愿你的家乡越来越好。",
           "words": [
-            { "w": "better and better", "pos": "phr.", "zh": "越来越好" }
+            {
+              "w": "better and better",
+              "pos": "phr.",
+              "zh": "越来越好"
+            }
           ]
         },
         {
@@ -1528,10 +2963,22 @@ window.JINAN_PAPERS.push({
           "id": "46",
           "stem": "46.",
           "options": [
-            { "key": "A", "text": "What's your plan?" },
-            { "key": "B", "text": "Do you like Beijing?" },
-            { "key": "C", "text": "Where is your hometown?" },
-            { "key": "D", "text": "How about your family?" }
+            {
+              "key": "A",
+              "text": "What's your plan?"
+            },
+            {
+              "key": "B",
+              "text": "Do you like Beijing?"
+            },
+            {
+              "key": "C",
+              "text": "Where is your hometown?"
+            },
+            {
+              "key": "D",
+              "text": "How about your family?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1540,17 +2987,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "答句 I'm going to return to my hometown → 问毕业计划 What's your plan?（A）。",
             "trap": "无。",
-            "vocab": ["after graduation 毕业后", "plan n. 计划"]
+            "vocab": [
+              "after graduation 毕业后",
+              "plan n. 计划"
+            ]
           }
         },
         {
           "id": "47",
           "stem": "47.",
           "options": [
-            { "key": "A", "text": "Do you miss your friends?" },
-            { "key": "B", "text": "Has your hometown changed a lot?" },
-            { "key": "C", "text": "Is Beijing better?" },
-            { "key": "D", "text": "Will you study more?" }
+            {
+              "key": "A",
+              "text": "Do you miss your friends?"
+            },
+            {
+              "key": "B",
+              "text": "Has your hometown changed a lot?"
+            },
+            {
+              "key": "C",
+              "text": "Is Beijing better?"
+            },
+            {
+              "key": "D",
+              "text": "Will you study more?"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1559,17 +3021,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "答句 Yes. It has changed a lot. → 精确对应问句 Has your hometown changed a lot?（B）。",
             "trap": "无。",
-            "vocab": ["change a lot 变化很大"]
+            "vocab": [
+              "change a lot 变化很大"
+            ]
           }
         },
         {
           "id": "48",
           "stem": "48.",
           "options": [
-            { "key": "A", "text": "I want to be a doctor." },
-            { "key": "B", "text": "I want to be a teacher there." },
-            { "key": "C", "text": "I'll work in a factory." },
-            { "key": "D", "text": "I'm not sure yet." }
+            {
+              "key": "A",
+              "text": "I want to be a doctor."
+            },
+            {
+              "key": "B",
+              "text": "I want to be a teacher there."
+            },
+            {
+              "key": "C",
+              "text": "I'll work in a factory."
+            },
+            {
+              "key": "D",
+              "text": "I'm not sure yet."
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1578,17 +3054,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "a new primary school + staying with kids → I want to be a teacher there.（B）。",
             "trap": "无。",
-            "vocab": ["primary school 小学", "set up 建立"]
+            "vocab": [
+              "primary school 小学",
+              "set up 建立"
+            ]
           }
         },
         {
           "id": "49",
           "stem": "49.",
           "options": [
-            { "key": "A", "text": "Why do you want to be a teacher?" },
-            { "key": "B", "text": "Why do you want to be a doctor?" },
-            { "key": "C", "text": "Why do you like your hometown?" },
-            { "key": "D", "text": "Why do you want to work in the factory?" }
+            {
+              "key": "A",
+              "text": "Why do you want to be a teacher?"
+            },
+            {
+              "key": "B",
+              "text": "Why do you want to be a doctor?"
+            },
+            {
+              "key": "C",
+              "text": "Why do you like your hometown?"
+            },
+            {
+              "key": "D",
+              "text": "Why do you want to work in the factory?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1597,17 +3088,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "答句 Because I enjoy staying with kids... → 问为什么想当老师（A）。",
             "trap": "48 题与 49 题互相印证，锁定“teacher”绝不跑偏。",
-            "vocab": ["achieve one's dream 实现梦想"]
+            "vocab": [
+              "achieve one's dream 实现梦想"
+            ]
           }
         },
         {
           "id": "50",
           "stem": "50.",
           "options": [
-            { "key": "A", "text": "I hope your hometown will be better and better." },
-            { "key": "B", "text": "You should consider staying in Beijing." },
-            { "key": "C", "text": "Teaching is a very challenging job." },
-            { "key": "D", "text": "Your hometown needs more doctors." }
+            {
+              "key": "A",
+              "text": "I hope your hometown will be better and better."
+            },
+            {
+              "key": "B",
+              "text": "You should consider staying in Beijing."
+            },
+            {
+              "key": "C",
+              "text": "Teaching is a very challenging job."
+            },
+            {
+              "key": "D",
+              "text": "Your hometown needs more doctors."
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1616,7 +3121,9 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "You're so great. + Thank you! → 表达美好祝愿 A。",
             "trap": "无。",
-            "vocab": ["better and better 越来越好"]
+            "vocab": [
+              "better and better 越来越好"
+            ]
           }
         }
       ],
@@ -1645,60 +3152,196 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As a young teenager, I often hid the small scar (伤疤) on my hand, feeling uncomfortable. On photo day, I stood at the last line to hide it behind my classmate's back.",
-          "zh": "年少时，我常常遮掩手上的那道小伤疤，心里很不自在。拍集体照那天，我站在最后一排，把手藏在同学背后。",
+          "en": "As a young teenager, I often hid the small scar (伤疤) on my hand, feeling uncomfortable.",
+          "zh": "年少时，我常常遮掩手上的那道小伤疤，心里很不自在。",
           "words": [
-            { "w": "scar", "pos": "n.", "zh": "伤疤" },
-            { "w": "uncomfortable", "pos": "adj.", "zh": "不自在的；不舒服的" }
+            {
+              "w": "scar",
+              "pos": "n.",
+              "zh": "伤疤"
+            },
+            {
+              "w": "uncomfortable",
+              "pos": "adj.",
+              "zh": "不自在的；不舒服的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "In P.E. class, I volunteered to record [[51|points]] to hide it. Hiding it became a [[52|secret]] part of my life.",
-          "zh": "上体育课时，我主动要求记分来藏住它。遮掩伤疤成了我生活中隐秘的一部分。",
+          "en": "On photo day, I stood at the last line to hide it behind my classmate's back.",
+          "zh": "拍集体照那天，我站在最后一排，把手藏在同学背后。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In P.E. class, I volunteered to record [[51|points]] to hide it.",
+          "zh": "上体育课时，我主动要求记分来藏住它。",
           "words": [
-            { "w": "volunteer to do", "pos": "phr.", "zh": "主动提出做……" },
-            { "w": "record points", "pos": "phr.", "zh": "记分" },
-            { "w": "secret", "pos": "adj.", "zh": "秘密的；隐秘的" }
+            {
+              "w": "volunteer to do",
+              "pos": "phr.",
+              "zh": "主动提出做……"
+            },
+            {
+              "w": "record points",
+              "pos": "phr.",
+              "zh": "记分"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Hiding it became a [[52|secret]] part of my life.",
+          "zh": "遮掩伤疤成了我生活中隐秘的一部分。",
+          "words": [
+            {
+              "w": "secret",
+              "pos": "adj.",
+              "zh": "秘密的；隐秘的"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Things changed on a rainy afternoon. Our class made greeting [[53|cards]] for the elderly. I was asked to cut with [[54|scissors]].",
-          "zh": "一个雨天的下午，事情发生了变化。我们班为老人们制作贺卡，我被安排用剪刀剪纸。",
+          "en": "Things changed on a rainy afternoon.",
+          "zh": "一个雨天的下午，事情发生了变化。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Our class made greeting [[53|cards]] for the elderly.",
+          "zh": "我们班为老人们制作贺卡。",
           "words": [
-            { "w": "greeting card", "pos": "n.", "zh": "贺卡" },
-            { "w": "the elderly", "pos": "n.", "zh": "老年人" },
-            { "w": "scissors", "pos": "n.", "zh": "剪刀" }
+            {
+              "w": "greeting card",
+              "pos": "n.",
+              "zh": "贺卡"
+            },
+            {
+              "w": "the elderly",
+              "pos": "n.",
+              "zh": "老年人"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "I hesitated (犹豫)—I would have to show my scar. I tried to hide it, but cut my [[55|finger]] accidentally. The sudden pain made me cry out, and the sound drew the attention. I felt embarrassed, ready to pull my hand back [[56|when]] my teacher Mrs. Liu walked over.",
-          "zh": "我犹豫了——那样我就不得不露出伤疤。我试图遮掩，却不小心剪到了手指。突如其来的疼痛让我叫出了声，声音引来了大家的注意。我尴尬极了，正准备把手缩回去时，刘老师走了过来。",
+          "en": "I was asked to cut with [[54|scissors]].",
+          "zh": "我被安排用剪刀剪纸。",
           "words": [
-            { "w": "hesitate", "pos": "v.", "zh": "犹豫" },
-            { "w": "accidentally", "pos": "adv.", "zh": "意外地；不小心" },
-            { "w": "embarrassed", "pos": "adj.", "zh": "尴尬的" }
+            {
+              "w": "scissors",
+              "pos": "n.",
+              "zh": "剪刀"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I hesitated (犹豫)—I would have to show my scar.",
+          "zh": "我犹豫了——那样我就不得不露出伤疤。",
+          "words": [
+            {
+              "w": "hesitate",
+              "pos": "v.",
+              "zh": "犹豫"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I tried to hide it, but cut my [[55|finger]] accidentally.",
+          "zh": "我试图遮掩，却不小心剪到了手指。",
+          "words": [
+            {
+              "w": "accidentally",
+              "pos": "adv.",
+              "zh": "意外地；不小心"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The sudden pain made me cry out, and the sound drew the attention.",
+          "zh": "突如其来的疼痛让我叫出了声，声音引来了大家的注意。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I felt embarrassed, ready to pull my hand back [[56|when]] my teacher Mrs. Liu walked over.",
+          "zh": "我尴尬极了，正准备把手缩回去时，刘老师走了过来。",
+          "words": [
+            {
+              "w": "embarrassed",
+              "pos": "adj.",
+              "zh": "尴尬的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "It seemed she understood why I [[57|behaved]] like that. She took my hand and said softly, \"Your scar is nothing to be sorry about. It's your own [[58|mark]].\"",
-          "zh": "她似乎明白我为什么会那样举动。她牵起我的手轻声说：“你的伤疤没什么好愧疚的，它是你独有的印记。”",
+          "en": "It seemed she understood why I [[57|behaved]] like that.",
+          "zh": "她似乎明白我为什么会那样做。",
           "words": [
-            { "w": "behave", "pos": "v.", "zh": "表现；举止" },
-            { "w": "mark", "pos": "n.", "zh": "印记；记号" }
+            {
+              "w": "behave",
+              "pos": "v.",
+              "zh": "表现；举止"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "\"When you keep hiding it, you spend all your time [[59|worrying about]] what others might think. This makes you miss the [[60|chances]] to grow.\" I didn't fully believe her but I couldn't stop thinking about her words, [[61|wondering]] if I was stopping myself from growing up.",
-          "zh": "“当你一直藏着它时，你会把所有时间都花在担心别人怎么想上，这会让你错过成长的机会。”我当时并没有完全相信她，却忍不住反复琢磨她的话，思索着自己是不是真的在阻碍自己成长。",
+          "en": "She took my hand and said softly, \"Your scar is nothing to be sorry about.",
+          "zh": "她牵起我的手轻声说：“你的伤疤没什么好愧疚的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It's your own [[58|mark]].\"",
+          "zh": "它是你独有的印记。”",
           "words": [
-            { "w": "worry about", "pos": "phr.", "zh": "担心" },
-            { "w": "wonder", "pos": "v.", "zh": "想知道；琢磨" },
-            { "w": "stop sb. from doing", "pos": "phr.", "zh": "阻止某人做某事" }
+            {
+              "w": "mark",
+              "pos": "n.",
+              "zh": "印记；记号"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"When you keep hiding it, you spend all your time [[59|worrying about]] what others might think.",
+          "zh": "“当你一直藏着它时，你会把所有时间都花在担心别人怎么想上。",
+          "words": [
+            {
+              "w": "worry about",
+              "pos": "phr.",
+              "zh": "担心"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This makes you miss the [[60|chances]] to grow.\"",
+          "zh": "这会让你错过成长的机会。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I didn't fully believe her but I couldn't stop thinking about her words, [[61|wondering]] if I was stopping myself from growing up.",
+          "zh": "我当时并没有完全相信她，却忍不住反复琢磨她的话，思索着自己是不是真的在阻碍自己成长。",
+          "words": [
+            {
+              "w": "wonder",
+              "pos": "v.",
+              "zh": "想知道；琢磨"
+            },
+            {
+              "w": "stop sb. from doing",
+              "pos": "phr.",
+              "zh": "阻止某人做某事"
+            }
           ]
         },
         {
@@ -1706,28 +3349,106 @@ window.JINAN_PAPERS.push({
           "en": "Later, when we went to send cards, a grandma held my hand and [[62|praised]] my cards kindly, not noticing my scar.",
           "zh": "后来我们去送贺卡时，一位老奶奶握着我的手，亲切地夸赞了我的贺卡，根本没有在意我的伤疤。",
           "words": [
-            { "w": "praise", "pos": "v.", "zh": "夸赞；表扬" }
+            {
+              "w": "praise",
+              "pos": "v.",
+              "zh": "夸赞；表扬"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "My deskmate Lily sat beside and said, \"I used to hide my birthmark too. At first, I didn't believe anyone would [[63|accept]] it, but slowly I found no one cares.\" For the first time, I didn't feel alone. If she could stop hiding, maybe I could too. Over time, I stopped hiding it. The embarrassment disappeared, and I felt I was moving forward.",
-          "zh": "同桌莉莉坐在旁边说：“我以前也藏着我的胎记。起初我不相信有人会接受它，但慢慢地我发现根本没人在意。”我第一次不再觉得孤单。既然她能不再遮掩，也许我也可以。久而久之，我不再隐藏它，尴尬消散了，我觉得自己在向前迈进。",
+          "en": "My deskmate Lily sat beside and said, \"I used to hide my birthmark too.",
+          "zh": "同桌莉莉坐在旁边说：“我以前也藏着我的胎记。",
           "words": [
-            { "w": "birthmark", "pos": "n.", "zh": "胎记" },
-            { "w": "accept", "pos": "v.", "zh": "接受；接纳" },
-            { "w": "over time", "pos": "phr.", "zh": "随着时间推移" }
+            {
+              "w": "birthmark",
+              "pos": "n.",
+              "zh": "胎记"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "At first, I didn't believe anyone would [[63|accept]] it, but slowly I found no one cares.\"",
+          "zh": "起初我不相信有人会接受它，但慢慢地我发现根本没人在意。”",
+          "words": [
+            {
+              "w": "accept",
+              "pos": "v.",
+              "zh": "接受；接纳"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "For the first time, I didn't feel alone.",
+          "zh": "我第一次不再觉得孤单。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If she could stop hiding, maybe I could too.",
+          "zh": "既然她能不再遮掩，也许我也可以。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Over time, I stopped hiding it.",
+          "zh": "久而久之，我不再隐藏它。",
+          "words": [
+            {
+              "w": "over time",
+              "pos": "phr.",
+              "zh": "随着时间推移"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The embarrassment disappeared, and I felt I was moving forward.",
+          "zh": "尴尬消散了，我觉得自己在向前迈进。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I finally understood accepting my scar was [[64|exactly]] what growth meant.",
+          "zh": "我终于明白，接纳自己的伤疤恰恰就是成长的意义。",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "恰好；正是"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "I finally understood accepting my scar was [[64|exactly]] what growth meant. Real growth isn't about being [[65|perfect]]. It is about accepting my flaw (缺陷) and being true to myself.",
-          "zh": "我终于明白，接纳自己的伤疤恰恰就是成长的意义。真正的成长并不在于完美无缺，而在于接纳自己的缺陷、做真实的自己。",
+          "en": "Real growth isn't about being [[65|perfect]].",
+          "zh": "真正的成长并不在于完美无缺。",
           "words": [
-            { "w": "exactly", "pos": "adv.", "zh": "恰好；正是" },
-            { "w": "perfect", "pos": "adj.", "zh": "完美的" },
-            { "w": "flaw", "pos": "n.", "zh": "缺陷" },
-            { "w": "be true to oneself", "pos": "phr.", "zh": "忠于自己；做真实的自己" }
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "完美的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It is about accepting my flaw (缺陷) and being true to myself.",
+          "zh": "它在于接纳自己的缺陷、做真实的自己。",
+          "words": [
+            {
+              "w": "flaw",
+              "pos": "n.",
+              "zh": "缺陷"
+            },
+            {
+              "w": "be true to oneself",
+              "pos": "phr.",
+              "zh": "忠于自己；做真实的自己"
+            }
           ]
         }
       ],
@@ -1736,10 +3457,22 @@ window.JINAN_PAPERS.push({
           "id": "51",
           "stem": "51.",
           "options": [
-            { "key": "A", "text": "orders" },
-            { "key": "B", "text": "diaries" },
-            { "key": "C", "text": "points" },
-            { "key": "D", "text": "ideas" }
+            {
+              "key": "A",
+              "text": "orders"
+            },
+            {
+              "key": "B",
+              "text": "diaries"
+            },
+            {
+              "key": "C",
+              "text": "points"
+            },
+            {
+              "key": "D",
+              "text": "ideas"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1748,17 +3481,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "In P.E. class + record → record points（体育课记分，选 C）。",
             "trap": "无。",
-            "vocab": ["volunteer v. 自愿做", "record points 记分"]
+            "vocab": [
+              "volunteer v. 自愿做",
+              "record points 记分"
+            ]
           }
         },
         {
           "id": "52",
           "stem": "52.",
           "options": [
-            { "key": "A", "text": "secret" },
-            { "key": "B", "text": "patient" },
-            { "key": "C", "text": "colorful" },
-            { "key": "D", "text": "famous" }
+            {
+              "key": "A",
+              "text": "secret"
+            },
+            {
+              "key": "B",
+              "text": "patient"
+            },
+            {
+              "key": "C",
+              "text": "colorful"
+            },
+            {
+              "key": "D",
+              "text": "famous"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1767,17 +3515,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "Hiding it（暗中遮掩）→ a secret part of my life（隐秘的一部分，选 A）。",
             "trap": "无。",
-            "vocab": ["secret adj. 秘密的；隐秘的"]
+            "vocab": [
+              "secret adj. 秘密的；隐秘的"
+            ]
           }
         },
         {
           "id": "53",
           "stem": "53.",
           "options": [
-            { "key": "A", "text": "cards" },
-            { "key": "B", "text": "games" },
-            { "key": "C", "text": "plans" },
-            { "key": "D", "text": "tickets" }
+            {
+              "key": "A",
+              "text": "cards"
+            },
+            {
+              "key": "B",
+              "text": "games"
+            },
+            {
+              "key": "C",
+              "text": "plans"
+            },
+            {
+              "key": "D",
+              "text": "tickets"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1786,17 +3548,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "greeting cards（贺卡）+ 后文 send cards 原词复现 → A。",
             "trap": "无。",
-            "vocab": ["greeting card 贺卡", "the elderly 老年人"]
+            "vocab": [
+              "greeting card 贺卡",
+              "the elderly 老年人"
+            ]
           }
         },
         {
           "id": "54",
           "stem": "54.",
           "options": [
-            { "key": "A", "text": "forks" },
-            { "key": "B", "text": "knives" },
-            { "key": "C", "text": "sticks" },
-            { "key": "D", "text": "scissors" }
+            {
+              "key": "A",
+              "text": "forks"
+            },
+            {
+              "key": "B",
+              "text": "knives"
+            },
+            {
+              "key": "C",
+              "text": "sticks"
+            },
+            {
+              "key": "D",
+              "text": "scissors"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1805,17 +3582,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "做贺卡裁剪纸张 → cut with scissors（剪刀，选 D）。",
             "trap": "scissors 常用复数形式。",
-            "vocab": ["scissors n. 剪刀"]
+            "vocab": [
+              "scissors n. 剪刀"
+            ]
           }
         },
         {
           "id": "55",
           "stem": "55.",
           "options": [
-            { "key": "A", "text": "foot" },
-            { "key": "B", "text": "hair" },
-            { "key": "C", "text": "nose" },
-            { "key": "D", "text": "finger" }
+            {
+              "key": "A",
+              "text": "foot"
+            },
+            {
+              "key": "B",
+              "text": "hair"
+            },
+            {
+              "key": "C",
+              "text": "nose"
+            },
+            {
+              "key": "D",
+              "text": "finger"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1824,17 +3615,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "拿剪刀藏手 → 不小心剪伤手指（cut my finger，选 D）。",
             "trap": "无。",
-            "vocab": ["accidentally adv. 意外地；不小心"]
+            "vocab": [
+              "accidentally adv. 意外地；不小心"
+            ]
           }
         },
         {
           "id": "56",
           "stem": "56.",
           "options": [
-            { "key": "A", "text": "since" },
-            { "key": "B", "text": "when" },
-            { "key": "C", "text": "unless" },
-            { "key": "D", "text": "though" }
+            {
+              "key": "A",
+              "text": "since"
+            },
+            {
+              "key": "B",
+              "text": "when"
+            },
+            {
+              "key": "C",
+              "text": "unless"
+            },
+            {
+              "key": "D",
+              "text": "though"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1843,17 +3648,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "正准备缩手时老师走过来 → 时间连词 when（B）。",
             "trap": "无。",
-            "vocab": ["pull back 缩回；拉回", "walk over 走过来"]
+            "vocab": [
+              "pull back 缩回；拉回",
+              "walk over 走过来"
+            ]
           }
         },
         {
           "id": "57",
           "stem": "57.",
           "options": [
-            { "key": "A", "text": "talked" },
-            { "key": "B", "text": "danced" },
-            { "key": "C", "text": "painted" },
-            { "key": "D", "text": "behaved" }
+            {
+              "key": "A",
+              "text": "talked"
+            },
+            {
+              "key": "B",
+              "text": "danced"
+            },
+            {
+              "key": "C",
+              "text": "painted"
+            },
+            {
+              "key": "D",
+              "text": "behaved"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1862,17 +3682,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "犹豫、躲闪、尴尬缩手 → behave like that（表现得那样，选 D）。",
             "trap": "熟记高频核心词 behave（v. 举止；表现）及名词 behavior。",
-            "vocab": ["behave v. 表现；举止得体"]
+            "vocab": [
+              "behave v. 表现；举止得体"
+            ]
           }
         },
         {
           "id": "58",
           "stem": "58.",
           "options": [
-            { "key": "A", "text": "mark" },
-            { "key": "B", "text": "gold" },
-            { "key": "C", "text": "wood" },
-            { "key": "D", "text": "light" }
+            {
+              "key": "A",
+              "text": "mark"
+            },
+            {
+              "key": "B",
+              "text": "gold"
+            },
+            {
+              "key": "C",
+              "text": "wood"
+            },
+            {
+              "key": "D",
+              "text": "light"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1881,17 +3715,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "scar（伤疤）→ your own mark（独属自己的印记，选 A）。",
             "trap": "不要被抒情错觉诱选 D（light），结合上下文 scar / birthmark 可明确是 mark。",
-            "vocab": ["mark n. 印记；痕迹", "birthmark n. 胎记"]
+            "vocab": [
+              "mark n. 印记；痕迹",
+              "birthmark n. 胎记"
+            ]
           }
         },
         {
           "id": "59",
           "stem": "59.",
           "options": [
-            { "key": "A", "text": "laughing at" },
-            { "key": "B", "text": "talking about" },
-            { "key": "C", "text": "dealing with" },
-            { "key": "D", "text": "worrying about" }
+            {
+              "key": "A",
+              "text": "laughing at"
+            },
+            {
+              "key": "B",
+              "text": "talking about"
+            },
+            {
+              "key": "C",
+              "text": "dealing with"
+            },
+            {
+              "key": "D",
+              "text": "worrying about"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1900,17 +3749,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "spend all your time worrying about what others might think → 选 D。",
             "trap": "牢记 spend time doing sth. 结构。",
-            "vocab": ["worry about 担心", "deal with 处理"]
+            "vocab": [
+              "worry about 担心",
+              "deal with 处理"
+            ]
           }
         },
         {
           "id": "60",
           "stem": "60.",
           "options": [
-            { "key": "A", "text": "keys" },
-            { "key": "B", "text": "chances" },
-            { "key": "C", "text": "stories" },
-            { "key": "D", "text": "persons" }
+            {
+              "key": "A",
+              "text": "keys"
+            },
+            {
+              "key": "B",
+              "text": "chances"
+            },
+            {
+              "key": "C",
+              "text": "stories"
+            },
+            {
+              "key": "D",
+              "text": "persons"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1919,17 +3783,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "miss the chances to grow 错过成长的机会 → 选 B。",
             "trap": "无。",
-            "vocab": ["miss the chance to do 错过做某事的机会"]
+            "vocab": [
+              "miss the chance to do 错过做某事的机会"
+            ]
           }
         },
         {
           "id": "61",
           "stem": "61.",
           "options": [
-            { "key": "A", "text": "asking" },
-            { "key": "B", "text": "proving" },
-            { "key": "C", "text": "wondering" },
-            { "key": "D", "text": "explaining" }
+            {
+              "key": "A",
+              "text": "asking"
+            },
+            {
+              "key": "B",
+              "text": "proving"
+            },
+            {
+              "key": "C",
+              "text": "wondering"
+            },
+            {
+              "key": "D",
+              "text": "explaining"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1938,17 +3816,32 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "thinking about her words + if 从句 → wondering if（心里琢磨是否……，选 C）。",
             "trap": "区分 ask（向人发问）与 wonder（内心思索/纳闷），语境为独自思考，必选 wondering。",
-            "vocab": ["wonder if 琢磨是否；想知道是否", "stop ... from doing 阻止……做"]
+            "vocab": [
+              "wonder if 琢磨是否；想知道是否",
+              "stop ... from doing 阻止……做"
+            ]
           }
         },
         {
           "id": "62",
           "stem": "62.",
           "options": [
-            { "key": "A", "text": "helped" },
-            { "key": "B", "text": "pushed" },
-            { "key": "C", "text": "praised" },
-            { "key": "D", "text": "encouraged" }
+            {
+              "key": "A",
+              "text": "helped"
+            },
+            {
+              "key": "B",
+              "text": "pushed"
+            },
+            {
+              "key": "C",
+              "text": "praised"
+            },
+            {
+              "key": "D",
+              "text": "encouraged"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1957,17 +3850,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "看清宾语 my cards：只能“夸赞贺卡”（praised my cards），选 C。",
             "trap": "做动词完形一定要同时盯主语和宾语，help / encourage 均不能接 cards。",
-            "vocab": ["praise v. 夸赞；表扬"]
+            "vocab": [
+              "praise v. 夸赞；表扬"
+            ]
           }
         },
         {
           "id": "63",
           "stem": "63.",
           "options": [
-            { "key": "A", "text": "wear" },
-            { "key": "B", "text": "accept" },
-            { "key": "C", "text": "discover" },
-            { "key": "D", "text": "remember" }
+            {
+              "key": "A",
+              "text": "wear"
+            },
+            {
+              "key": "B",
+              "text": "accept"
+            },
+            {
+              "key": "C",
+              "text": "discover"
+            },
+            {
+              "key": "D",
+              "text": "remember"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1976,17 +3883,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "起初怕没人接受（accept），后来发现没人在意 + 尾段 accepting 复现 → B。",
             "trap": "切勿误选 discover：若是不信有人会发现，后文转折逻辑就断裂了。",
-            "vocab": ["accept v. 接受；接纳"]
+            "vocab": [
+              "accept v. 接受；接纳"
+            ]
           }
         },
         {
           "id": "64",
           "stem": "64.",
           "options": [
-            { "key": "A", "text": "simply" },
-            { "key": "B", "text": "luckily" },
-            { "key": "C", "text": "exactly" },
-            { "key": "D", "text": "strangely" }
+            {
+              "key": "A",
+              "text": "simply"
+            },
+            {
+              "key": "B",
+              "text": "luckily"
+            },
+            {
+              "key": "C",
+              "text": "exactly"
+            },
+            {
+              "key": "D",
+              "text": "strangely"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1995,17 +3916,31 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "was exactly what growth meant（正是成长的意义所在）→ 选 C。",
             "trap": "A 项 simply（仅仅）带有轻描淡写之意，不如 exactly（恰恰正是）贴合顿悟语气。",
-            "vocab": ["exactly adv. 恰好；正是"]
+            "vocab": [
+              "exactly adv. 恰好；正是"
+            ]
           }
         },
         {
           "id": "65",
           "stem": "65.",
           "options": [
-            { "key": "A", "text": "sweet" },
-            { "key": "B", "text": "perfect" },
-            { "key": "C", "text": "humorous" },
-            { "key": "D", "text": "fascinating" }
+            {
+              "key": "A",
+              "text": "sweet"
+            },
+            {
+              "key": "B",
+              "text": "perfect"
+            },
+            {
+              "key": "C",
+              "text": "humorous"
+            },
+            {
+              "key": "D",
+              "text": "fascinating"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2014,7 +3949,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "isn't about being perfect ↔ accepting my flaw（反义对照锁死 B）。",
             "trap": "无。",
-            "vocab": ["perfect adj. 完美的", "flaw n. 缺陷；瑕疵"]
+            "vocab": [
+              "perfect adj. 完美的",
+              "flaw n. 缺陷；瑕疵"
+            ]
           }
         }
       ],
@@ -2048,30 +3986,78 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Tao Yuanming was a well-known poet in the Eastern Jin Dynasty of China. Back then, the society was in a mess, so he decided to live [[66|a]] quiet life in the countryside.",
-          "zh": "陶渊明是中国东晋时期的著名诗人。当时社会动荡混乱，因此他决定到乡间过一种宁静的生活。",
+          "en": "Tao Yuanming was a well-known poet in the Eastern Jin Dynasty of China.",
+          "zh": "陶渊明是中国东晋时期的著名诗人。",
           "words": [
-            { "w": "well-known", "pos": "adj.", "zh": "著名的" },
-            { "w": "in a mess", "pos": "phr.", "zh": "混乱不堪" },
-            { "w": "live a ... life", "pos": "phr.", "zh": "过着……的生活" }
+            {
+              "w": "well-known",
+              "pos": "adj.",
+              "zh": "著名的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "This life change had a big influence on his poems. And \"Drinking Wine\" is one of his [[67|most famous]] poems during this period.",
-          "zh": "这一生活转变对他的诗歌产生了深远影响，而《饮酒》正是他这一时期最著名的诗篇之一。",
+          "en": "Back then, the society was in a mess, so he decided to live [[66|a]] quiet life in the countryside.",
+          "zh": "当时社会动荡混乱，因此他决定到乡间过一种宁静的生活。",
           "words": [
-            { "w": "have an influence on", "pos": "phr.", "zh": "对……有影响" },
-            { "w": "period", "pos": "n.", "zh": "时期" }
+            {
+              "w": "in a mess",
+              "pos": "phr.",
+              "zh": "混乱不堪"
+            },
+            {
+              "w": "live a ... life",
+              "pos": "phr.",
+              "zh": "过着……的生活"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This life change had a big influence on his poems.",
+          "zh": "这一生活转变对他的诗歌产生了深远影响。",
+          "words": [
+            {
+              "w": "have an influence on",
+              "pos": "phr.",
+              "zh": "对……有影响"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And \"Drinking Wine\" is one of his [[67|most famous]] poems during this period.",
+          "zh": "《饮酒》正是他这一时期最著名的诗篇之一。",
+          "words": [
+            {
+              "w": "period",
+              "pos": "n.",
+              "zh": "时期"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "The poem \"Drinking Wine\" [[68|was written]] after he left his job and started living in the countryside. Even though the political situation was not stable (稳定的), he found peace in nature.",
-          "zh": "《饮酒》写于他辞官归隐田园之后。尽管当时政局动荡不安，他却在自然之中找到了宁静。",
+          "en": "The poem \"Drinking Wine\" [[68|was written]] after he left his job and started living in the countryside.",
+          "zh": "《饮酒》写于他辞官归隐田园之后。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Even though the political situation was not stable (稳定的), he found peace in nature.",
+          "zh": "尽管当时政局动荡不安，他却在自然之中找到了宁静。",
           "words": [
-            { "w": "political", "pos": "adj.", "zh": "政治的" },
-            { "w": "stable", "pos": "adj.", "zh": "稳定的" }
+            {
+              "w": "political",
+              "pos": "adj.",
+              "zh": "政治的"
+            },
+            {
+              "w": "stable",
+              "pos": "adj.",
+              "zh": "稳定的"
+            }
           ]
         },
         {
@@ -2079,43 +4065,118 @@ window.JINAN_PAPERS.push({
           "en": "The poem shows his pleasure of living close to nature and being happy [[69|with]] a simple life.",
           "zh": "这首诗展现了他亲近自然、安于简朴生活的愉悦心境。",
           "words": [
-            { "w": "be happy with", "pos": "phr.", "zh": "对……感到满意/知足" }
+            {
+              "w": "be happy with",
+              "pos": "phr.",
+              "zh": "对……感到满意/知足"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Tao Yuanming's writing style is easy to understand. He uses simple words to show deep [[70|ideas]]. In the poem, he says he [[71|lives]] among people, but he is not bothered by the noise of people and horses.",
-          "zh": "陶渊明的诗风浅显易懂，善于用质朴的语言表达深邃的思想。诗中他写自己“结庐在人境”，却不为车马喧嚣所扰。",
+          "en": "Tao Yuanming's writing style is easy to understand.",
+          "zh": "陶渊明的诗风浅显易懂。",
           "words": [
-            { "w": "writing style", "pos": "n.", "zh": "写作风格" },
-            { "w": "bother", "pos": "v.", "zh": "打扰；烦扰" }
+            {
+              "w": "writing style",
+              "pos": "n.",
+              "zh": "写作风格"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "This shows [[72|how]] calm he is inside. He also writes about picking chrysanthemums beside the fence (栅栏) and enjoying the view of the far-away hills. These pictures in the poem show [[73|his]] inner peace and happiness.",
-          "zh": "这展现了他内心何等宁静。他还写到“采菊东篱下，悠然见南山”。诗中的这些画面流露出他内心的平和与喜悦。",
+          "en": "He uses simple words to show deep [[70|ideas]].",
+          "zh": "他善于用质朴的语言表达深邃的思想。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In the poem, he says he [[71|lives]] among people, but he is not bothered by the noise of people and horses.",
+          "zh": "诗中他写自己“结庐在人境”，却不为车马喧嚣所扰。",
           "words": [
-            { "w": "chrysanthemum", "pos": "n.", "zh": "菊花" },
-            { "w": "fence", "pos": "n.", "zh": "栅栏；篱笆" },
-            { "w": "inner peace", "pos": "n.", "zh": "内心宁静" }
+            {
+              "w": "bother",
+              "pos": "v.",
+              "zh": "打扰；烦扰"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This shows [[72|how]] calm he is inside.",
+          "zh": "这展现了他内心何等宁静。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He also writes about picking chrysanthemums beside the fence (栅栏) and enjoying the view of the far-away hills.",
+          "zh": "他还写到“采菊东篱下，悠然见南山”。",
+          "words": [
+            {
+              "w": "chrysanthemum",
+              "pos": "n.",
+              "zh": "菊花"
+            },
+            {
+              "w": "fence",
+              "pos": "n.",
+              "zh": "栅栏；篱笆"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These pictures in the poem show [[73|his]] inner peace and happiness.",
+          "zh": "诗中的这些画面流露出他内心的平和与喜悦。",
+          "words": [
+            {
+              "w": "inner peace",
+              "pos": "n.",
+              "zh": "内心宁静"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "At the end of the poem, he says he understands something important, but it's hard [[74|to put]] it into words. This makes the poem more interesting and leaves readers thinking.",
-          "zh": "在诗的结尾，他说自己领悟了真意，却难以用言语道出（“欲辨已忘言”）。这让全诗更具韵味，留给读者无限回味。",
+          "en": "At the end of the poem, he says he understands something important, but it's hard [[74|to put]] it into words.",
+          "zh": "在诗的结尾，他说自己领悟了真意，却难以用言语道出（“欲辨已忘言”）。",
           "words": [
-            { "w": "put ... into words", "pos": "phr.", "zh": "用语言表达……" }
+            {
+              "w": "put ... into words",
+              "pos": "phr.",
+              "zh": "用语言表达……"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This makes the poem more interesting and leaves readers thinking.",
+          "zh": "这让全诗更具韵味，留给读者无限回味。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "In short, \"Drinking Wine\" shows Tao Yuanming's life and thoughts.",
+          "zh": "简言之，《饮酒》展现了陶渊明的人生与思想。",
+          "words": [
+            {
+              "w": "in short",
+              "pos": "phr.",
+              "zh": "简而言之"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "In short, \"Drinking Wine\" shows Tao Yuanming's life and thoughts. It touches [[75|people's]] hearts from different times and cultures.",
-          "zh": "简言之，《饮酒》展现了陶渊明的人生与思想，打动了不同时代、不同文化背景人们的心灵。",
+          "en": "It touches [[75|people's]] hearts from different times and cultures.",
+          "zh": "它打动了不同时代、不同文化背景人们的心灵。",
           "words": [
-            { "w": "in short", "pos": "phr.", "zh": "简而言之" },
-            { "w": "touch one's heart", "pos": "phr.", "zh": "打动某人的心" }
+            {
+              "w": "touch one's heart",
+              "pos": "phr.",
+              "zh": "打动某人的心"
+            }
           ]
         }
       ],
@@ -2124,140 +4185,180 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "stem": "Back then, the society was in a mess, so he decided to live ______ quiet life in the countryside.",
           "answer": "a",
-          "accept": ["a"],
+          "accept": [
+            "a"
+          ],
           "score": 1.5,
           "knowledgePoint": "不定冠词 · live a ... life",
           "analysis": "固定搭配 live a + 形容词 + life 意为“过着一种……的生活”。quiet 以辅音音素 /k/ 开头，故填不定冠词 **a**。参考答案：a。",
           "handout": {
             "core": "live a quiet life 过宁静的生活（quiet 以辅音音素开头用 a）。",
             "trap": "切勿漏填冠词或误用 the。",
-            "vocab": ["live a ... life 过着……的生活"]
+            "vocab": [
+              "live a ... life 过着……的生活"
+            ]
           }
         },
         {
           "id": "67",
           "stem": "And \"<i>Drinking Wine</i>\" is one of his ______ (famous) poems during this period.",
           "answer": "most famous",
-          "accept": ["most famous"],
+          "accept": [
+            "most famous"
+          ],
           "score": 1.5,
           "knowledgePoint": "形容词最高级 · one of + 形容词性物主代词 + 最高级 + 复数名词",
           "analysis": "经典最高级句型 one of + his/the + 形容词最高级 + 可数名词复数（最……的……之一）。famous 为多音节形容词，最高级前加 most；空前已有物主代词 his，不再加 the，故填 **most famous**。参考答案：most famous。",
           "handout": {
             "core": "one of his + 最高级 + 复数名词 → most famous（前有 his 不再加 the！）。",
             "trap": "千万不要多写 the（one of his the most famous 为错句）。",
-            "vocab": ["one of ... ……之一"]
+            "vocab": [
+              "one of ... ……之一"
+            ]
           }
         },
         {
           "id": "68",
           "stem": "The poem \"<i>Drinking Wine</i>\" ______ (write) after he left his job and started living in the countryside.",
           "answer": "was written",
-          "accept": ["was written"],
+          "accept": [
+            "was written"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般过去时被动语态 · was written",
           "analysis": "主语 The poem \"Drinking Wine\"（单数）与动词 write 之间是被动关系（诗是“被创作”的）；结合后半句过去时 after he left ... and started ...，确定用一般过去时被动语态 **was written**。参考答案：was written。",
           "handout": {
             "core": "单数主语（诗）被创作 + 过去时间（left / started）→ was written。",
             "trap": "注意不规则变化：write → wrote → written（双写 t）。",
-            "vocab": ["leave one's job 辞职"]
+            "vocab": [
+              "leave one's job 辞职"
+            ]
           }
         },
         {
           "id": "69",
           "stem": "The poem shows his pleasure of living close to nature and being happy ______ a simple life.",
           "answer": "with",
-          "accept": ["with"],
+          "accept": [
+            "with"
+          ],
           "score": 1.5,
           "knowledgePoint": "固定介词搭配 · be happy with（对……满足/开心）",
           "analysis": "固定短语 be happy with sth. 意为“对某事物感到满足、欣慰”（同义于 be satisfied with），句意为“满足于简朴的生活”，故填 **with**。参考答案：with。",
           "handout": {
             "core": "be happy with a simple life 满足于简朴的生活。",
             "trap": "熟悉初中高频搭配 be happy with（对……满意/知足）。",
-            "vocab": ["be happy with 对……感到满意/知足"]
+            "vocab": [
+              "be happy with 对……感到满意/知足"
+            ]
           }
         },
         {
           "id": "70",
           "stem": "He uses simple words to show deep ______ (idea).",
           "answer": "ideas",
-          "accept": ["ideas"],
+          "accept": [
+            "ideas"
+          ],
           "score": 1.5,
           "knowledgePoint": "可数名词复数 · ideas",
           "analysis": "idea 为可数名词，空前无冠词或单数限定词，且与前文复数名词 simple words 形成呼应，泛指深邃的思想，故用复数 **ideas**。参考答案：ideas。",
           "handout": {
             "core": "可数名词“裸奔”用复数：simple words ↔ deep ideas。",
             "trap": "切忌直接照抄原形 idea。",
-            "vocab": ["deep ideas 深邃的思想"]
+            "vocab": [
+              "deep ideas 深邃的思想"
+            ]
           }
         },
         {
           "id": "71",
           "stem": "In the poem, he says he ______ (live) among people, but he is not bothered by the noise of people and horses.",
           "answer": "lives",
-          "accept": ["lives"],
+          "accept": [
+            "lives"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般现在时第三人称单数 · 作品内容介绍用现在时",
           "analysis": "整段介绍诗歌内容均使用一般现在时（uses / says / is not bothered / shows / writes），主语 he 为第三人称单数，故动词 live 变三单 **lives**。参考答案：lives。",
           "handout": {
             "core": "he says ... but he is not bothered（全程一般现在时）+ 主语 he → lives。",
             "trap": "陶渊明虽是古人，但描述诗歌文本内容一律遵循前后句时态（一般现在时），切勿盲填 lived！",
-            "vocab": ["be bothered by 被……打扰"]
+            "vocab": [
+              "be bothered by 被……打扰"
+            ]
           }
         },
         {
           "id": "72",
           "stem": "This shows ______ calm he is inside.",
           "answer": "how",
-          "accept": ["how"],
+          "accept": [
+            "how"
+          ],
           "score": 1.5,
           "knowledgePoint": "宾语从句与感叹结构 · how + adj. + 主语 + 谓语",
           "analysis": "动词 shows 后接宾语从句，从句紧跟形容词 calm 再接主谓 he is，构成感叹语序 how + 形容词 + 主语 + 谓语（他内心多么宁静），故填 **how**。参考答案：how。",
           "handout": {
             "core": "空后紧跟形容词 calm + 主谓 he is → 填 how（多么……）。",
             "trap": "修饰形容词/副词用 how，修饰名词才用 what。",
-            "vocab": ["calm adj. 宁静的；平静的"]
+            "vocab": [
+              "calm adj. 宁静的；平静的"
+            ]
           }
         },
         {
           "id": "73",
           "stem": "These pictures in the poem show ______ (he) inner peace and happiness.",
           "answer": "his",
-          "accept": ["his"],
+          "accept": [
+            "his"
+          ],
           "score": 1.5,
           "knowledgePoint": "形容词性物主代词 · his",
           "analysis": "空后为名词短语 inner peace and happiness（内心的平和与喜悦），须用形容词性物主代词作定语，将人称代词主格 he 变为 **his**。参考答案：his。",
           "handout": {
             "core": "修饰名词短语 inner peace and happiness → 形容词性物主代词 his。",
             "trap": "勿误填宾格 him。",
-            "vocab": ["inner peace 内心宁静"]
+            "vocab": [
+              "inner peace 内心宁静"
+            ]
           }
         },
         {
           "id": "74",
           "stem": "At the end of the poem, he says he understands something important, but it's hard ______ (put) it into words.",
           "answer": "to put",
-          "accept": ["to put"],
+          "accept": [
+            "to put"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · It is + adj. + to do sth.",
           "analysis": "固定句型 It is + adj. + to do sth.（做某事是……的），it 作形式主语，真正的主语用动词不定式，故填 **to put**。参考答案：to put。",
           "handout": {
             "core": "it's hard to do sth. 很难做某事 → to put。",
             "trap": "切勿填动名词 putting。",
-            "vocab": ["put ... into words 用语言表达"]
+            "vocab": [
+              "put ... into words 用语言表达"
+            ]
           }
         },
         {
           "id": "75",
           "stem": "It touches ______ (people) hearts from different times and cultures.",
           "answer": "people's",
-          "accept": ["people's"],
+          "accept": [
+            "people's"
+          ],
           "score": 1.5,
           "knowledgePoint": "名词所有格 · people's",
           "analysis": "句意为“它打动了不同时代和文化背景**人们的**心灵”。people 为不以 s 结尾的复数名词，其所有格形式直接加 's，填 **people's**。参考答案：people's。",
           "handout": {
             "core": "修饰名词 hearts（……的心灵）→ people's（切记加 's）。",
             "trap": "people 本身表复数，但所有格是 people's，不要漏写撇号或误写成 peoples'。",
-            "vocab": ["touch one's heart 打动某人的心"]
+            "vocab": [
+              "touch one's heart 打动某人的心"
+            ]
           }
         }
       ],
@@ -2316,7 +4417,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "时钟指向 7:00 + When does Paul go to work? → He goes to work at 7:00 / seven o'clock.",
             "trap": "易错点：① 务必写完整句子，不能只写 At 7:00；② 主语三单用 goes，切勿漏写 es！",
-            "vocab": ["go to work 去上班", "at seven o'clock 在七点整"]
+            "vocab": [
+              "go to work 去上班",
+              "at seven o'clock 在七点整"
+            ]
           }
         },
         {
@@ -2343,7 +4447,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "About 500 trees + since last year + 植树图 → How many trees have they planted since last year?",
             "trap": "遇到 since last year 务必使用现在完成时（have ... planted），不可误用一般过去时 did ... plant！",
-            "vocab": ["plant trees 植树", "since last year 自从去年以来"]
+            "vocab": [
+              "plant trees 植树",
+              "since last year 自从去年以来"
+            ]
           }
         },
         {
@@ -2370,7 +4477,10 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "“母亲节快乐”图 + I'll cook... → What will you do for your mother on Mother's Day?",
             "trap": "细节必查：① Mother's Day 首字母大写且有撇号 's；② 具体节日当天介词用 on 不用 in！",
-            "vocab": ["Mother's Day 母亲节", "celebrate v. 庆祝"]
+            "vocab": [
+              "Mother's Day 母亲节",
+              "celebrate v. 庆祝"
+            ]
           }
         },
         {
@@ -2408,7 +4518,11 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "Why didn't ... yesterday? + 发烧卧床图 → Because he had a fever. / Because he was ill.",
             "trap": "易错点：答句时态必须与 yesterday 保持一致，用过去式 had / was，不可写 has / is！",
-            "vocab": ["have a fever 发烧", "be ill / sick 生病", "have a cold 感冒"]
+            "vocab": [
+              "have a fever 发烧",
+              "be ill / sick 生病",
+              "have a cold 感冒"
+            ]
           }
         },
         {
@@ -2434,7 +4548,11 @@ window.JINAN_PAPERS.push({
           "handout": {
             "core": "衬衫 + 100%棉 + Yes, it is. → Is the/this shirt made of cotton?",
             "trap": "区分 be made of（能看出原材料：木头、棉花、玻璃等）与 be made from（看不出原材料：纸由木头造、酒由葡萄酿）；cotton 为不可数名词不加 a 或 s！",
-            "vocab": ["be made of 由……制成", "cotton n. 棉花；棉布", "shirt n. 衬衫"]
+            "vocab": [
+              "be made of 由……制成",
+              "cotton n. 棉花；棉布",
+              "shirt n. 衬衫"
+            ]
           }
         }
       ],
@@ -2472,7 +4590,10 @@ window.JINAN_PAPERS.push({
           "person": "以第一人称 I / we 为主，自然融入个人与同学的真实校园体验",
           "tense": "介绍已经实施的改革变化用【现在完成时】（has changed / have been extended / has been added）；描写日常课间活动与感受用【一般现在时】（enjoy / chat / run / bring / help）",
           "wordLimit": "词数 100 词左右（已给开头与结尾不计入总词数），正文续写控制在 100–120 词最佳",
-          "limit": [95, 125],
+          "limit": [
+            95,
+            125
+          ],
           "given": [
             "Dear Mark,",
             "I'm glad to hear from you and I'd love to tell you about my life during breaks.",
@@ -2580,15 +4701,69 @@ window.JINAN_PAPERS.push({
           }
         ],
         "keyVocab": [
-          { "w": "thanks to", "pos": "phr.", "zh": "多亏了；由于", "inEssay": "Thanks to the \"Double Reduction\" Policy,", "inEssayZh": "多亏了“双减”政策，" },
-          { "w": "extend", "pos": "v.", "zh": "延长；扩展", "inEssay": "have been extended from 10 to 15 minutes", "inEssayZh": "已经从 10 分钟延长至 15 分钟" },
-          { "w": "30-minute", "pos": "adj.", "zh": "30 分钟的", "inEssay": "a 30-minute long break", "inEssayZh": "一个 30 分钟的大课间" },
-          { "w": "outdoor activities", "pos": "n.", "zh": "户外活动", "inEssay": "enjoy colorful outdoor activities", "inEssayZh": "享受多彩的户外活动" },
-          { "w": "instead of doing", "pos": "phr.", "zh": "而不是做……", "inEssay": "instead of sitting at our desks all day", "inEssayZh": "而不是整天坐在课桌前" },
-          { "w": "stretch one's body", "pos": "phr.", "zh": "伸展身体", "inEssay": "stretch my body", "inEssayZh": "伸展身体" },
-          { "w": "rest one's eyes", "pos": "phr.", "zh": "让眼睛休息", "inEssay": "look at green trees to rest my eyes", "inEssayZh": "眺望绿树放松眼睛" },
-          { "w": "jump rope", "pos": "phr.", "zh": "跳绳", "inEssay": "jump rope, or play basketball", "inEssayZh": "跳绳或打篮球" },
-          { "w": "focused", "pos": "adj.", "zh": "专注的", "inEssay": "make us more focused in class", "inEssayZh": "让我们在课堂上更专注" }
+          {
+            "w": "thanks to",
+            "pos": "phr.",
+            "zh": "多亏了；由于",
+            "inEssay": "Thanks to the \"Double Reduction\" Policy,",
+            "inEssayZh": "多亏了“双减”政策，"
+          },
+          {
+            "w": "extend",
+            "pos": "v.",
+            "zh": "延长；扩展",
+            "inEssay": "have been extended from 10 to 15 minutes",
+            "inEssayZh": "已经从 10 分钟延长至 15 分钟"
+          },
+          {
+            "w": "30-minute",
+            "pos": "adj.",
+            "zh": "30 分钟的",
+            "inEssay": "a 30-minute long break",
+            "inEssayZh": "一个 30 分钟的大课间"
+          },
+          {
+            "w": "outdoor activities",
+            "pos": "n.",
+            "zh": "户外活动",
+            "inEssay": "enjoy colorful outdoor activities",
+            "inEssayZh": "享受多彩的户外活动"
+          },
+          {
+            "w": "instead of doing",
+            "pos": "phr.",
+            "zh": "而不是做……",
+            "inEssay": "instead of sitting at our desks all day",
+            "inEssayZh": "而不是整天坐在课桌前"
+          },
+          {
+            "w": "stretch one's body",
+            "pos": "phr.",
+            "zh": "伸展身体",
+            "inEssay": "stretch my body",
+            "inEssayZh": "伸展身体"
+          },
+          {
+            "w": "rest one's eyes",
+            "pos": "phr.",
+            "zh": "让眼睛休息",
+            "inEssay": "look at green trees to rest my eyes",
+            "inEssayZh": "眺望绿树放松眼睛"
+          },
+          {
+            "w": "jump rope",
+            "pos": "phr.",
+            "zh": "跳绳",
+            "inEssay": "jump rope, or play basketball",
+            "inEssayZh": "跳绳或打篮球"
+          },
+          {
+            "w": "focused",
+            "pos": "adj.",
+            "zh": "专注的",
+            "inEssay": "make us more focused in class",
+            "inEssayZh": "让我们在课堂上更专注"
+          }
         ],
         "keySentences": [
           {
@@ -2618,19 +4793,41 @@ window.JINAN_PAPERS.push({
           "en": "Dear Mark, I'm glad to hear from you and I'd love to tell you about my life during breaks.",
           "zh": "亲爱的马克：很高兴收到你的来信，我很乐意和你分享我的课间生活。",
           "words": [
-            { "w": "hear from", "pos": "phr.", "zh": "收到……的来信" }
+            {
+              "w": "hear from",
+              "pos": "phr.",
+              "zh": "收到……的来信"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Thanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.",
-          "zh": "多亏了“双减”政策，我们的课间时间发生了很大变化。常规课间已从 10 分钟延长至 15 分钟，每天上午还增设了一个 30 分钟的大课间。",
+          "en": "Thanks to the \"Double Reduction\" Policy, our break time has changed a lot.",
+          "zh": "多亏了“双减”政策，我们的课间时间发生了很大变化。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.",
+          "zh": "常规课间已从 10 分钟延长至 15 分钟，每天上午还增设了一个 30 分钟的大课间。",
           "words": [
-            { "w": "extend", "pos": "v.", "zh": "延长" },
-            { "w": "regular", "pos": "adj.", "zh": "常规的" }
+            {
+              "w": "extend",
+              "pos": "v.",
+              "zh": "延长"
+            },
+            {
+              "w": "regular",
+              "pos": "adj.",
+              "zh": "常规的"
+            }
           ],
           "grammar": [
-            { "g": "现在完成时被动语态", "part": "have been extended / has been added", "note": "强调政策已经落地并持续至今，单复数分别与 regular breaks（复数）和 a 30-minute long break（单数）保持一致。" }
+            {
+              "g": "现在完成时被动语态",
+              "part": "have been extended / has been added",
+              "note": "强调政策已经落地并持续至今，单复数分别与 regular breaks（复数）和 a 30-minute long break（单数）保持一致。"
+            }
           ]
         },
         {
@@ -2638,29 +4835,71 @@ window.JINAN_PAPERS.push({
           "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
           "zh": "有了更多自由时间，我们尽情享受丰富多彩的户外活动，而不是整天坐在课桌前。",
           "words": [
-            { "w": "outdoor", "pos": "adj.", "zh": "户外的" },
-            { "w": "instead of", "pos": "phr.", "zh": "而不是" }
+            {
+              "w": "outdoor",
+              "pos": "adj.",
+              "zh": "户外的"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes. During the long break, we run together on the playground, jump rope, or play basketball.",
-          "zh": "小课间时，我常常和同学聊聊天、伸展身体，或者看看绿树放松眼睛。大课间时，我们一起在操场上跑步、跳绳或者打篮球。",
+          "en": "During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes.",
+          "zh": "小课间时，我常常和同学聊聊天、伸展身体，或者看看绿树放松眼睛。",
           "words": [
-            { "w": "stretch", "pos": "v.", "zh": "伸展" },
-            { "w": "jump rope", "pos": "phr.", "zh": "跳绳" }
+            {
+              "w": "stretch",
+              "pos": "v.",
+              "zh": "伸展"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "During the long break, we run together on the playground, jump rope, or play basketball.",
+          "zh": "大课间时，我们一起在操场上跑步、跳绳或者打篮球。",
+          "words": [
+            {
+              "w": "jump rope",
+              "pos": "phr.",
+              "zh": "跳绳"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Personally, these longer breaks bring me great joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.",
-          "zh": "就我个人而言，这些变长的课间给我带来了极大的快乐和活力。它们不仅帮助我们保持健康、增进友谊，还让我们在课堂上更加专注。",
+          "en": "Personally, these longer breaks bring me great joy and energy.",
+          "zh": "就我个人而言，这些变长的课间给我带来了极大的快乐和活力。",
           "words": [
-            { "w": "personally", "pos": "adv.", "zh": "就个人而言" },
-            { "w": "focused", "pos": "adj.", "zh": "专注的" }
+            {
+              "w": "personally",
+              "pos": "adv.",
+              "zh": "就个人而言"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.",
+          "zh": "它们不仅帮助我们保持健康、增进友谊，还让我们在课堂上更加专注。",
+          "words": [
+            {
+              "w": "focused",
+              "pos": "adj.",
+              "zh": "专注的"
+            }
           ],
           "grammar": [
-            { "g": "部分倒装·Not only 句首", "part": "Not only do they help us", "note": "Not only 放在句首修饰整个分句时，主谓需部分倒装，将助动词 do 提至主语 they 之前。" }
+            {
+              "g": "部分倒装·Not only 句首",
+              "part": "Not only do they help us",
+              "note": "Not only 放在句首修饰整个分句时，主谓需部分倒装，将助动词 do 提至主语 they 之前。"
+            }
           ]
         }
       ],

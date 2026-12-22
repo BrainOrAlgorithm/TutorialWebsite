@@ -676,14 +676,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Daddy, look up the sky! What are those? They look like rabbits. Or are they flowers? Or trees?",
-          "zh": "爸爸，抬头看天空！那些是什么？它们看起来像兔子。还是花呢？还是树呢？",
+          "en": "Daddy, look up the sky!",
+          "zh": "爸爸，抬头看天空！",
           "words": [
             {
               "w": "look up",
               "pos": "phr.",
               "zh": "抬头看"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "What are those?",
+          "zh": "那些是什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They look like rabbits.",
+          "zh": "它们看起来像兔子。",
+          "words": [
             {
               "w": "look like",
               "pos": "phr.",
@@ -698,14 +711,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "No, they are all clouds. Let's do an experiment (实验) to make our own cloud!",
-          "zh": "不，它们都是云。我们来做一个实验，自己造一朵云吧！",
+          "en": "Or are they flowers?",
+          "zh": "还是花呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Or trees?",
+          "zh": "还是树呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "No, they are all clouds.",
+          "zh": "不，它们都是云。",
           "words": [
             {
               "w": "cloud",
               "pos": "n.",
               "zh": "云"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Let's do an experiment (实验) to make our own cloud!",
+          "zh": "我们来做一个实验，自己造一朵云吧！",
+          "words": [
             {
               "w": "experiment",
               "pos": "n.",
@@ -754,8 +786,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Very important! Only parents deal with matches!!!",
-          "zh": "非常重要！只能由家长来操作火柴！！！",
+          "en": "Very important!",
+          "zh": "非常重要！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Only parents deal with matches!!!",
+          "zh": "只能由家长来操作火柴！！！",
           "words": [
             {
               "w": "deal with",
@@ -766,8 +804,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "1. Turn the lid upside down and fill it with ice.",
-          "zh": "1. 把盖子倒扣过来，在里面装满冰块。",
+          "en": "1.",
+          "zh": "1.",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Turn the lid upside down and fill it with ice.",
+          "zh": "把盖子倒扣过来，在里面装满冰块。",
           "words": [
             {
               "w": "upside down",
@@ -783,8 +827,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "2. Fill the jar about 1.5 cm with very hot water.",
-          "zh": "2. 往罐子里倒入大约 1.5 厘米深的热水。",
+          "en": "2.",
+          "zh": "2.",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Fill the jar about 1.5 cm with very hot water.",
+          "zh": "往罐子里倒入大约 1.5 厘米深的很烫的水。",
           "words": [
             {
               "w": "cm",
@@ -795,19 +845,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "3. Ask your parent to light a match. Then blow out the match just above the jar. Hold the smoking stick inside. (You want smoke from the match to fill the jar).",
-          "zh": "3. 请家长点燃一根火柴，然后在罐口正上方把火柴吹灭，把冒烟的火柴棍伸进罐子里。（你需要让火柴产生的烟充满罐子。）",
+          "en": "3.",
+          "zh": "3.",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Ask your parent to light a match.",
+          "zh": "请家长点燃一根火柴。",
           "words": [
             {
               "w": "light",
               "pos": "v.",
               "zh": "点燃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then blow out the match just above the jar.",
+          "zh": "然后在罐口正上方把火柴吹灭。",
+          "words": [
             {
               "w": "blow out",
               "pos": "phr.",
               "zh": "吹灭"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Hold the smoking stick inside.",
+          "zh": "把冒烟的火柴棍伸进罐子里。",
+          "words": [
             {
               "w": "smoking",
               "pos": "adj.",
@@ -818,7 +888,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "小木棍；火柴棍"
             }
-          ],
+          ]
+        },
+        {
+          "para": 3,
+          "en": "(You want smoke from the match to fill the jar).",
+          "zh": "（你需要让火柴产生的烟充满罐子。）",
+          "words": [],
           "grammar": [
             {
               "g": "非谓语·ask/want sb./sth. to do",
@@ -829,8 +905,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "4. Quickly put the lid with ice on the jar. Cover the jar completely.",
-          "zh": "4. 迅速把装有冰块的盖子放到罐子上，把罐口完全盖住。",
+          "en": "4.",
+          "zh": "4.",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Quickly put the lid with ice on the jar.",
+          "zh": "迅速把装有冰块的盖子放到罐子上。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Cover the jar completely.",
+          "zh": "把罐口完全盖住。",
           "words": [
             {
               "w": "cover",
@@ -846,14 +934,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "5. Let the cloud form for a few minutes. Then take the lid off and meet the cloud!",
-          "zh": "5. 让云朵形成几分钟，然后把盖子拿开，迎接这朵云吧！",
+          "en": "5.",
+          "zh": "5.",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Let the cloud form for a few minutes.",
+          "zh": "等几分钟，让云朵形成。",
           "words": [
             {
               "w": "form",
               "pos": "v.",
               "zh": "形成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then take the lid off and meet the cloud!",
+          "zh": "然后把盖子拿开，迎接这朵云吧！",
+          "words": [
             {
               "w": "take ... off",
               "pos": "phr.",
@@ -863,8 +964,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Result: A real cloud comes up. But it is not round and it disappears soon.",
-          "zh": "结果：一朵真正的云飘了出来。但它并不是圆的，而且很快就会消失。",
+          "en": "Result: A real cloud comes up.",
+          "zh": "结果：一朵真正的云飘了出来。",
           "words": [
             {
               "w": "result",
@@ -875,7 +976,14 @@ window.JINAN_PAPERS.push({
               "w": "come up",
               "pos": "phr.",
               "zh": "升起；出现"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But it is not round and it disappears soon.",
+          "zh": "但它并不是圆的，而且很快就会消失。",
+          "words": [
             {
               "w": "disappear",
               "pos": "v.",
@@ -1133,14 +1241,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A father saw his son crying. He asked him, \"What's the matter?\"",
-          "zh": "一位父亲看见儿子正在哭，便问他：“怎么了？”",
+          "en": "A father saw his son crying.",
+          "zh": "一位父亲看见儿子正在哭。",
           "words": [
             {
               "w": "see sb. doing sth.",
               "pos": "phr.",
               "zh": "看见某人正在做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He asked him, \"What's the matter?\"",
+          "zh": "他问儿子：“怎么了？”",
+          "words": [
             {
               "w": "What's the matter?",
               "pos": "phr.",
@@ -1150,8 +1265,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The young boy replied, \"My rich classmates laughed at me. They said that my father is just a worker who only lives on the money from watering and feeding plants for people.\"",
-          "zh": "小男孩回答说：“我那些有钱的同学嘲笑我。他们说我爸爸只是个工人，只靠帮别人给植物浇水施肥赚钱维生。”",
+          "en": "The young boy replied, \"My rich classmates laughed at me.",
+          "zh": "小男孩回答说：“我那些有钱的同学嘲笑我。",
           "words": [
             {
               "w": "reply",
@@ -1162,7 +1277,14 @@ window.JINAN_PAPERS.push({
               "w": "laugh at",
               "pos": "phr.",
               "zh": "嘲笑"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They said that my father is just a worker who only lives on the money from watering and feeding plants for people.\"",
+          "zh": "他们说我爸爸只是个工人，只靠帮别人给植物浇水施肥赚钱维生。”",
+          "words": [
             {
               "w": "live on",
               "pos": "phr.",
@@ -1184,8 +1306,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The father was silent for a moment, and then said, \"Come with me, my son. Let's plant some flowers.\"",
-          "zh": "父亲沉默了一会儿，然后说：“跟我来，儿子。我们来种些花吧。”",
+          "en": "The father was silent for a moment, and then said, \"Come with me, my son.",
+          "zh": "父亲沉默了一会儿，然后说：“跟我来，儿子。",
           "words": [
             {
               "w": "silent",
@@ -1201,14 +1323,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He held his son's hand and walked into the garden. Then, he took out some seeds and said, \"Let's plant two flowers separately.\"",
-          "zh": "他牵着儿子的手走进花园，接着拿出一些种子说：“我们分开种两朵花吧。”",
+          "en": "Let's plant some flowers.\"",
+          "zh": "我们来种些花吧。”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He held his son's hand and walked into the garden.",
+          "zh": "他牵着儿子的手走进花园。",
           "words": [
             {
               "w": "hold",
               "pos": "v.",
               "zh": "握住；牵着（过去式 held）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then, he took out some seeds and said, \"Let's plant two flowers separately.\"",
+          "zh": "接着，他拿出一些种子说：“我们分开种两朵花吧。”",
+          "words": [
             {
               "w": "seed",
               "pos": "n.",
@@ -1223,14 +1358,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"But I use clean water from the lake, and you water yours with dirty water from the pond(池塘). We will see the results in the coming weeks and at that moment you will cheer up.\"",
-          "zh": "“不过我用湖里的清水，你用池塘里的脏水浇你的那朵。接下来的几周我们会看到结果，到那时你就会振作起来。”",
+          "en": "\"But I use clean water from the lake, and you water yours with dirty water from the pond(池塘).",
+          "zh": "“不过我用湖里的清水，你用池塘里的脏水浇你的那朵。",
           "words": [
             {
               "w": "pond",
               "pos": "n.",
               "zh": "池塘"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We will see the results in the coming weeks and at that moment you will cheer up.\"",
+          "zh": "接下来的几周我们会看到结果，到那时你就会振作起来。”",
+          "words": [
             {
               "w": "cheer up",
               "pos": "phr.",
@@ -1252,14 +1394,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It took them some days to germinate (使发芽) the flower seeds. They cared for them and watched them grow.",
-          "zh": "他们花了好几天才让花籽发芽。他们悉心照料，看着花儿成长。",
+          "en": "It took them some days to germinate (使发芽) the flower seeds.",
+          "zh": "他们花了好几天才让花籽发芽。",
           "words": [
             {
               "w": "germinate",
               "pos": "v.",
               "zh": "使发芽"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They cared for them and watched them grow.",
+          "zh": "他们悉心照料，看着花儿成长。",
+          "words": [
             {
               "w": "care for",
               "pos": "phr.",
@@ -1269,14 +1418,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Later on, they went to the garden. The father said, \"Look at the two flowers and tell me your thoughts.\"",
-          "zh": "后来，他们来到花园。父亲说：“看看这两朵花，告诉我你的想法。”",
+          "en": "Later on, they went to the garden.",
+          "zh": "后来，他们来到花园。",
           "words": [
             {
               "w": "later on",
               "pos": "phr.",
               "zh": "后来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The father said, \"Look at the two flowers and tell me your thoughts.\"",
+          "zh": "父亲说：“看看这两朵花，告诉我你的想法。”",
+          "words": [
             {
               "w": "thought",
               "pos": "n.",
@@ -1286,14 +1442,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The boy said unexpectedly, \"My flower looks healthier than yours. But you used cleaner water. How is that even possible?\"",
-          "zh": "男孩出乎意料地说：“我的花看起来比你的更健康。可你用的是更干净的水呀。这怎么可能呢？”",
+          "en": "The boy said unexpectedly, \"My flower looks healthier than yours.",
+          "zh": "男孩出乎意料地说：“我的花看起来比你的更健康。",
           "words": [
             {
               "w": "unexpectedly",
               "pos": "adv.",
               "zh": "出乎意料地；惊讶地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But you used cleaner water.",
+          "zh": "可你用的是更干净的水呀。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "How is that even possible?\"",
+          "zh": "这怎么可能呢？”",
+          "words": [
             {
               "w": "possible",
               "pos": "adj.",
@@ -1303,14 +1472,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The father smiled and said, \"That's because dirty water from the pond doesn't stop a plant from growing. Instead, it serves as organic fertilizer (有机肥料) to help the flower grow.\"",
-          "zh": "父亲微笑着说：“那是因为池塘里的脏水并不会阻止植物生长。相反，它充当了有机肥料，帮助花朵成长。”",
+          "en": "The father smiled and said, \"That's because dirty water from the pond doesn't stop a plant from growing.",
+          "zh": "父亲微笑着说：“那是因为池塘里的脏水并不会阻止植物生长。",
           "words": [
             {
               "w": "stop ... from doing",
               "pos": "phr.",
               "zh": "阻止……做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead, it serves as organic fertilizer (有机肥料) to help the flower grow.\"",
+          "zh": "相反，它充当了有机肥料，帮助花朵成长。”",
+          "words": [
             {
               "w": "serve as",
               "pos": "phr.",
@@ -1325,14 +1501,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Like dirty water, there are some people who look down upon you in your life. Always remember that there's nothing wrong with you. So don't let those bad words influence you.\"",
-          "zh": "“就像脏水一样，生活中也会有一些看不起你的人。永远记住，你没有任何问题。所以不要让那些恶语影响你。”",
+          "en": "\"Like dirty water, there are some people who look down upon you in your life.",
+          "zh": "“就像脏水一样，生活中也会有一些看不起你的人。",
           "words": [
             {
               "w": "look down upon",
               "pos": "phr.",
               "zh": "看不起；轻视"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Always remember that there's nothing wrong with you.",
+          "zh": "永远记住，你没有任何问题。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "So don't let those bad words influence you.\"",
+          "zh": "所以不要让那些恶语影响你。”",
+          "words": [
             {
               "w": "influence",
               "pos": "v.",
@@ -1364,14 +1553,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After hearing the words, the boy felt confident and said, \"Thank you, Father. From now on, I won't get upset about bad words anymore.\"",
-          "zh": "听了这番话，男孩感到自信起来，说道：“谢谢您，爸爸。从今以后，我再也不会为恶语难过了。”",
+          "en": "After hearing the words, the boy felt confident and said, \"Thank you, Father.",
+          "zh": "听了这番话，男孩感到自信起来，说道：“谢谢您，爸爸。",
           "words": [
             {
               "w": "confident",
               "pos": "adj.",
               "zh": "自信的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "From now on, I won't get upset about bad words anymore.\"",
+          "zh": "从今以后，我再也不会为恶语难过了。”",
+          "words": [
             {
               "w": "from now on",
               "pos": "phr.",
@@ -2182,8 +2378,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "BYD's NEV production has speeded up a lot in recent years. It took the company about 15 years to make the first 5 million NEVs, but its next 5 million were produced in just 15 months.",
-          "zh": "近年来，比亚迪的新能源汽车生产大大提速。公司生产前 500 万辆新能源汽车花了大约 15 年，而后 500 万辆仅用了 15 个月。",
+          "en": "BYD's NEV production has speeded up a lot in recent years.",
+          "zh": "近年来，比亚迪的新能源汽车生产大大提速。",
           "words": [
             {
               "w": "speed up",
@@ -2198,15 +2394,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "It took the company about 15 years to make the first 5 million NEVs, but its next 5 million were produced in just 15 months.",
+          "zh": "公司生产前 500 万辆新能源汽车花了大约 15 年，而后 500 万辆仅用了 15 个月。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "At a special ceremony, BYD's boss, Wang Chuanfu, said that technology is the key to their success. Wang also announced that [[37|they'll spend $13.9 billion connecting AI with cars]], making their cars smarter.",
-          "zh": "在一场特别仪式上，比亚迪掌门人王传福表示，技术是他们成功的关键。王传福还宣布，他们将投入 139 亿美元把人工智能与汽车相结合，让汽车更加智能。",
+          "en": "At a special ceremony, BYD's boss, Wang Chuanfu, said that technology is the key to their success.",
+          "zh": "在一场特别仪式上，比亚迪掌门人王传福表示，技术是他们成功的关键。",
           "words": [
             {
               "w": "ceremony",
               "pos": "n.",
               "zh": "仪式；典礼"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Wang also announced that [[37|they'll spend $13.9 billion connecting AI with cars]], making their cars smarter.",
+          "zh": "王传福还宣布，他们将投入 139 亿美元把人工智能与汽车相结合，让汽车更加智能。",
+          "words": [
             {
               "w": "announce",
               "pos": "v.",
@@ -2221,8 +2430,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "China has been focusing a lot on NEV development, because of the needs of people there. Most NEVs sold in China are bought by Chinese people.",
-          "zh": "出于国内民众的需求，中国一直高度重视新能源汽车发展。在中国销售的新能源汽车大多由中国人购买。",
+          "en": "China has been focusing a lot on NEV development, because of the needs of people there.",
+          "zh": "出于国内民众的需求，中国一直高度重视新能源汽车发展。",
           "words": [
             {
               "w": "focus on",
@@ -2235,6 +2444,12 @@ window.JINAN_PAPERS.push({
               "zh": "发展"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Most NEVs sold in China are bought by Chinese people.",
+          "zh": "在中国销售的新能源汽车大多由中国人购买。",
+          "words": []
         },
         {
           "para": 4,
@@ -2255,8 +2470,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "BYD sold over 2.7 million NEVs in the first nine months of 2024, and almost 90% of those were sold inside China. In 2023, China's car companies sold over 9 million NEVs. For the first time ever, in July 2024, NEVs sold more than gas cars in China, with 51.1% of the Chinese market.",
-          "zh": "2024 年前九个月，比亚迪售出超过 270 万辆新能源汽车，其中近 90% 销往中国国内。2023 年中国车企共售出超过 900 万辆新能源汽车。2024 年 7 月，中国新能源汽车销量有史以来首次超过燃油车，占据中国市场 51.1% 的份额。",
+          "en": "BYD sold over 2.7 million NEVs in the first nine months of 2024, and almost 90% of those were sold inside China.",
+          "zh": "2024 年前九个月，比亚迪售出超过 270 万辆新能源汽车，其中近 90% 销往中国国内。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In 2023, China's car companies sold over 9 million NEVs.",
+          "zh": "2023 年中国车企共售出超过 900 万辆新能源汽车。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For the first time ever, in July 2024, NEVs sold more than gas cars in China, with 51.1% of the Chinese market.",
+          "zh": "2024 年 7 月，中国新能源汽车销量有史以来首次超过燃油车，占据中国市场 51.1% 的份额。",
           "words": [
             {
               "w": "gas car",
@@ -2294,14 +2521,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Zhou, a car industry expert, said, \"While some places, like the EU and the US, are slowing down, it's not because they don't want NEVs. It's because they have been facing financial (财政的) challenges and other problems.\"",
-          "zh": "汽车行业专家周先生说：“虽然欧盟和美国等一些地区正在放缓，但这并不是因为他们不想要新能源汽车，而是因为他们一直面临财政挑战和其他问题。”",
+          "en": "Zhou, a car industry expert, said, \"While some places, like the EU and the US, are slowing down, it's not because they don't want NEVs.",
+          "zh": "汽车行业专家周先生说：“虽然欧盟和美国等一些地区正在放缓，但这并不是因为他们不想要新能源汽车。",
           "words": [
             {
               "w": "slow down",
               "pos": "phr.",
               "zh": "放缓；减速"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "It's because they have been facing financial (财政的) challenges and other problems.\"",
+          "zh": "这是因为他们一直面临财政挑战和其他问题。”",
+          "words": [
             {
               "w": "financial",
               "pos": "adj.",
@@ -2355,8 +2589,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "As the world tries to fight climate change, NEVs are important for reducing carbon emissions (排放). By 2030, the world needs to sell 45 million NEVs to reach carbon neutrality (碳中和) goals.",
-          "zh": "随着全球努力应对气候变化，新能源汽车对减少碳排放至关重要。到 2030 年，全球需要售出 4500 万辆新能源汽车才能实现碳中和目标。",
+          "en": "As the world tries to fight climate change, NEVs are important for reducing carbon emissions (排放).",
+          "zh": "随着全球努力应对气候变化，新能源汽车对减少碳排放至关重要。",
           "words": [
             {
               "w": "climate change",
@@ -2372,7 +2606,14 @@ window.JINAN_PAPERS.push({
               "w": "carbon emission",
               "pos": "n.",
               "zh": "碳排放"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "By 2030, the world needs to sell 45 million NEVs to reach carbon neutrality (碳中和) goals.",
+          "zh": "到 2030 年，全球需要售出 4500 万辆新能源汽车才能实现碳中和目标。",
+          "words": [
             {
               "w": "carbon neutrality",
               "pos": "n.",
@@ -2702,14 +2943,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The performance was directed by the famous Chinese director Zhang Yimou. In it, 16 robots produced by a Chinese robotics company Unitree danced along with dancers from China's Xinjiang Art Institute.",
-          "zh": "这场表演由中国著名导演张艺谋执导。节目中，16 台由中国机器人公司宇树科技生产的机器人与新疆艺术学院的舞者们同台共舞。",
+          "en": "The performance was directed by the famous Chinese director Zhang Yimou.",
+          "zh": "这场表演由中国著名导演张艺谋执导。",
           "words": [
             {
               "w": "direct",
               "pos": "v.",
               "zh": "执导"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In it, 16 robots produced by a Chinese robotics company Unitree danced along with dancers from China's Xinjiang Art Institute.",
+          "zh": "节目中，16 台由中国机器人公司宇树科技生产的机器人与新疆艺术学院的舞者们同台共舞。",
+          "words": [
             {
               "w": "robotics",
               "pos": "n.",
@@ -2785,8 +3033,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One person said, \"I was amazed by the robots' performance. They moved so gracefully and were in perfect harmony with the human dancers. It was a great combination of tradition and innovation.\"",
-          "zh": "一位观众说：“机器人的表演让我惊叹不已。它们动作如此优雅，与人类舞者完美和谐。这是传统与创新的绝佳结合。”",
+          "en": "One person said, \"I was amazed by the robots' performance.",
+          "zh": "一位观众说：“机器人的表演让我惊叹不已。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They moved so gracefully and were in perfect harmony with the human dancers.",
+          "zh": "它们动作如此优雅，与人类舞者完美和谐。",
           "words": [
             {
               "w": "gracefully",
@@ -2797,7 +3051,14 @@ window.JINAN_PAPERS.push({
               "w": "harmony",
               "pos": "n.",
               "zh": "和谐"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It was a great combination of tradition and innovation.\"",
+          "zh": "这是传统与创新的绝佳结合。”",
+          "words": [
             {
               "w": "combination",
               "pos": "n.",
@@ -2807,8 +3068,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Another person said, \"This is a sign of the future. Robots are becoming more and more capable, and it's exciting to see how they can be used in different fields, even in cultural performances.\"",
-          "zh": "另一位观众说：“这是未来的标志。机器人正变得越来越能干，看到它们能被运用到不同领域甚至文化演出中，真让人兴奋。”",
+          "en": "Another person said, \"This is a sign of the future.",
+          "zh": "另一位观众说：“这是未来的标志。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Robots are becoming more and more capable, and it's exciting to see how they can be used in different fields, even in cultural performances.\"",
+          "zh": "机器人正变得越来越能干，看到它们能被运用到不同领域甚至文化演出中，真让人兴奋。”",
           "words": [
             {
               "w": "capable",
@@ -2870,14 +3137,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"The yangko dance is a symbol of Chinese folk culture, and using robots to perform it adds a new and exciting meaning.\" It also reminds people that science and technology is developing quickly, and events like this help us imagine how humans and robots will work together in the future.",
-          "zh": "“秧歌舞是中国民间文化的象征，用机器人来表演为它增添了令人振奋的新内涵。”这也提醒人们科技正在飞速发展，此类活动帮助我们想象未来人类与机器人将如何携手合作。",
+          "en": "\"The yangko dance is a symbol of Chinese folk culture, and using robots to perform it adds a new and exciting meaning.\"",
+          "zh": "“秧歌舞是中国民间文化的象征，用机器人来表演为它增添了令人振奋的新内涵。”",
           "words": [
             {
               "w": "symbol",
               "pos": "n.",
               "zh": "象征"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It also reminds people that science and technology is developing quickly, and events like this help us imagine how humans and robots will work together in the future.",
+          "zh": "这也提醒人们科技正在飞速发展，此类活动帮助我们想象未来人类与机器人将如何携手合作。",
+          "words": [
             {
               "w": "remind",
               "pos": "v.",
@@ -3461,8 +3735,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "After seeing that, his father asked him with a smile, \"Can the wind read your note?\" Brian said, \"I don't know. I have no choice [[55|but]] to make this request.\"",
-          "zh": "父亲看到后笑着问他：“风能看懂你的纸条吗？”Brian 说：“我不知道。我别无选择，只好提出这个请求。”",
+          "en": "After seeing that, his father asked him with a smile, \"Can the wind read your note?\"",
+          "zh": "父亲看到后笑着问他：“风能看懂你的纸条吗？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Brian said, \"I don't know.",
+          "zh": "Brian 说：“我不知道。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I have no choice [[55|but]] to make this request.\"",
+          "zh": "我别无选择，只好提出这个请求。”",
           "words": [
             {
               "w": "have no choice but to do",
@@ -3478,14 +3764,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The next morning, when the little boy ran to [[56|check]] the barrels, he found that the barrels were blown here and there again. The little boy felt [[57|hopeless]] and cried.",
-          "zh": "第二天早上，小男孩跑去查看木桶，发现木桶又被吹得满地都是。小男孩感到无助绝望，哭了起来。",
+          "en": "The next morning, when the little boy ran to [[56|check]] the barrels, he found that the barrels were blown here and there again.",
+          "zh": "第二天早上，小男孩跑去查看木桶，发现木桶又被吹得满地都是。",
           "words": [
             {
               "w": "check",
               "pos": "v.",
               "zh": "检查；查看"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The little boy felt [[57|hopeless]] and cried.",
+          "zh": "小男孩感到无助绝望，哭了起来。",
+          "words": [
             {
               "w": "hopeless",
               "pos": "adj.",
@@ -3495,8 +3788,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "His father came and said kindly, \"Son, don't be sad. We may have no way to deal with the wind, but we may have ways for you, so we can have [[58|our]] own ways to beat the wind.\"",
-          "zh": "父亲走过来温和地说：“儿子，别难过。我们或许拿风没办法，但对你自己总有办法，这样我们就能用自己的方法战胜风。”",
+          "en": "His father came and said kindly, \"Son, don't be sad.",
+          "zh": "父亲走过来温和地说：“儿子，别难过。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We may have no way to deal with the wind, but we may have ways for you, so we can have [[58|our]] own ways to beat the wind.\"",
+          "zh": "我们或许拿风没办法，但对你自己总有办法，这样我们就能用自己的方法战胜风。”",
           "words": [
             {
               "w": "deal with",
@@ -3512,8 +3811,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then the little boy [[59|dried]] his tears and thought over and over. Finally, he thought of an idea. He filled the [[60|empty]] barrels with water. After that, he went home [[61|worriedly]].",
-          "zh": "于是小男孩擦干眼泪，反复思考。最后他想出了一个主意——把空木桶都装满水。之后，他心里七上八下（忧心忡忡）地回了家。",
+          "en": "Then the little boy [[59|dried]] his tears and thought over and over.",
+          "zh": "于是小男孩擦干眼泪，反复思考。",
           "words": [
             {
               "w": "dry one's tears",
@@ -3524,12 +3823,32 @@ window.JINAN_PAPERS.push({
               "w": "over and over",
               "pos": "phr.",
               "zh": "反复地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Finally, he thought of an idea.",
+          "zh": "最后他想出了一个主意。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He filled the [[60|empty]] barrels with water.",
+          "zh": "他把空木桶都装满水。",
+          "words": [
             {
               "w": "empty",
               "pos": "adj.",
               "zh": "空的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After that, he went home [[61|worriedly]].",
+          "zh": "之后，他心里七上八下（忧心忡忡）地回了家。",
+          "words": [
             {
               "w": "worriedly",
               "pos": "adv.",
@@ -3539,8 +3858,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The third morning, the little boy put on his clothes in a hurry and [[62|ran out]]. He was excited to find the barrels were placed in good order.",
-          "zh": "第三天早上，小男孩匆忙穿上衣服跑了出去。他兴奋地发现木桶整整齐齐地立在原地。",
+          "en": "The third morning, the little boy put on his clothes in a hurry and [[62|ran out]].",
+          "zh": "第三天早上，小男孩匆忙穿上衣服跑了出去。",
           "words": [
             {
               "w": "in a hurry",
@@ -3551,7 +3870,14 @@ window.JINAN_PAPERS.push({
               "w": "run out",
               "pos": "phr.",
               "zh": "跑出去"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He was excited to find the barrels were placed in good order.",
+          "zh": "他兴奋地发现木桶整整齐齐地立在原地。",
+          "words": [
             {
               "w": "in good order",
               "pos": "phr.",
@@ -3561,14 +3887,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The little boy [[63|cheered]] and told his father, \"It's a very simple way, that is, to make the barrels [[64|heavier]].\" The little boy's father smiled and nodded his head.",
-          "zh": "小男孩欢呼起来，告诉父亲：“这个方法很简单，就是让木桶变重。”父亲微笑着点了点头。",
+          "en": "The little boy [[63|cheered]] and told his father, \"It's a very simple way, that is, to make the barrels [[64|heavier]].\"",
+          "zh": "小男孩欢呼起来，告诉父亲：“这个方法很简单，就是让木桶变重。”",
           "words": [
             {
               "w": "cheer",
               "pos": "v.",
               "zh": "欢呼"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The little boy's father smiled and nodded his head.",
+          "zh": "父亲微笑着点了点头。",
+          "words": [
             {
               "w": "nod",
               "pos": "v.",
@@ -3578,8 +3911,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We can't change many things in the world, but we can change ourselves. To add the [[65|weight]] to you is the only way not to be knocked over.",
-          "zh": "世间许多事我们无法改变，但我们可以改变自己。为自己增加分量（重量），才是不被击倒的唯一办法。",
+          "en": "We can't change many things in the world, but we can change ourselves.",
+          "zh": "世间许多事我们无法改变，但我们可以改变自己。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "To add the [[65|weight]] to you is the only way not to be knocked over.",
+          "zh": "为自己增加分量（重量），才是不被击倒的唯一办法。",
           "words": [
             {
               "w": "weight",
@@ -4246,14 +4585,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Recently, a hotpot restaurant in Beijing's Haidian District has become very popular. People from the capital and other places have been coming to enjoy a meal there, as well as to pay their respects to a hero who gave [[66|his]] life to save others.",
-          "zh": "最近，北京海淀区的一家火锅店变得非常受欢迎。来自首都和外地的人们纷纷前来用餐，同时向一位舍己救人的英雄致敬。",
+          "en": "Recently, a hotpot restaurant in Beijing's Haidian District has become very popular.",
+          "zh": "最近，北京海淀区的一家火锅店变得非常受欢迎。",
           "words": [
             {
               "w": "hotpot",
               "pos": "n.",
               "zh": "火锅"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "People from the capital and other places have been coming to enjoy a meal there, as well as to pay their respects to a hero who gave [[66|his]] life to save others.",
+          "zh": "来自首都和外地的人们纷纷前来用餐，同时向一位舍己救人的英雄致敬。",
+          "words": [
             {
               "w": "pay one's respects to",
               "pos": "phr.",
@@ -4309,8 +4655,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Luan's heroic act [[70|deeply]] moved people in Beijing and beyond. Many people visited his restaurant [[71|to remember]] the hero and support his business.",
-          "zh": "栾留伟的英勇义举深深打动了北京和北京以外的人们。许多人来到他的餐馆缅怀英雄、支持他的生意。",
+          "en": "Luan's heroic act [[70|deeply]] moved people in Beijing and beyond.",
+          "zh": "栾留伟的英勇义举深深打动了北京和北京以外的人们。",
           "words": [
             {
               "w": "heroic",
@@ -4321,7 +4667,14 @@ window.JINAN_PAPERS.push({
               "w": "deeply",
               "pos": "adv.",
               "zh": "深深地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Many people visited his restaurant [[71|to remember]] the hero and support his business.",
+          "zh": "许多人来到他的餐馆缅怀英雄、支持他的生意。",
+          "words": [
             {
               "w": "support",
               "pos": "v.",
@@ -4331,8 +4684,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"This restaurant [[72|is filled]] with customers by 5 pm every day now. We come here not just for the food, but also for Luan's story,\" said one of the [[73|customers]] from Tongzhou District, who has waited for more than an hour [[74|without/before]] getting a seat.",
-          "zh": "“现在这家店每天下午 5 点就坐满了顾客。我们来这里不只是为了吃顿饭，更是为了栾留伟的故事。”一位来自通州区的顾客说，他在排到座位前（还没排到座位）已经等了一个多小时。",
+          "en": "\"This restaurant [[72|is filled]] with customers by 5 pm every day now.",
+          "zh": "“现在这家店每天下午 5 点就坐满了顾客。",
           "words": [
             {
               "w": "be filled with",
@@ -4347,15 +4700,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "We come here not just for the food, but also for Luan's story,\" said one of the [[73|customers]] from Tongzhou District, who has waited for more than an hour [[74|without/before]] getting a seat.",
+          "zh": "我们来这里不只是为了吃顿饭，更是为了栾留伟的故事。”一位来自通州区的顾客说，他在排到座位前（还没排到座位）已经等了一个多小时。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Staff members say that people start waiting as early as 9 am, hours before the 11 am opening. Some people have tried to leave extra money, but their donations are always refused.",
-          "zh": "店员说，早在上午 9 点——距离 11 点开门还有两个小时——人们就开始排队了。有些人试图多留些钱，但他们的捐款总是被婉拒。",
+          "en": "Staff members say that people start waiting as early as 9 am, hours before the 11 am opening.",
+          "zh": "店员说，早在上午 9 点——距离 11 点开门还有两个小时——人们就开始排队了。",
           "words": [
             {
               "w": "staff member",
               "pos": "n.",
               "zh": "工作人员；店员"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Some people have tried to leave extra money, but their donations are always refused.",
+          "zh": "有些人试图多留些钱，但他们的捐款总是被婉拒。",
+          "words": [
             {
               "w": "donation",
               "pos": "n.",
@@ -5176,8 +5542,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature and building a greener campus.",
-          "zh": "勤俭节约是中华民族的传统美德。节约资源在保护自然和建设更绿色校园方面起着关键作用。",
+          "en": "Being thrifty is a traditional Chinese virtue.",
+          "zh": "勤俭节约是中华民族的传统美德。",
           "words": [
             {
               "w": "thrifty",
@@ -5188,7 +5554,14 @@ window.JINAN_PAPERS.push({
               "w": "virtue",
               "pos": "n.",
               "zh": "美德"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Saving resources plays a key role in protecting nature and building a greener campus.",
+          "zh": "节约资源在保护自然和建设更绿色校园方面起着关键作用。",
+          "words": [
             {
               "w": "play a key role in",
               "pos": "phr.",
@@ -5205,8 +5578,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Therefore, I call on everyone to take action now. First, remember to turn off lights and taps before leaving.",
-          "zh": "因此，我号召大家现在就行动起来。首先，离开前记得关灯、关水龙头。",
+          "en": "Therefore, I call on everyone to take action now.",
+          "zh": "因此，我号召大家现在就行动起来。",
           "words": [
             {
               "w": "call on sb. to do",
@@ -5217,7 +5590,14 @@ window.JINAN_PAPERS.push({
               "w": "take action",
               "pos": "phr.",
               "zh": "采取行动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, remember to turn off lights and taps before leaving.",
+          "zh": "首先，离开前记得关灯、关水龙头。",
+          "words": [
             {
               "w": "turn off",
               "pos": "phr.",
@@ -5227,8 +5607,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Second, take only what we can eat so no food is wasted. Besides, write on both sides of paper.",
-          "zh": "其次，只拿我们吃得完的食物，不浪费一粒粮食。此外，纸张要正反双面使用。",
+          "en": "Second, take only what we can eat so no food is wasted.",
+          "zh": "其次，只拿我们吃得完的食物，不浪费一粒粮食。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Besides, write on both sides of paper.",
+          "zh": "此外，纸张要正反双面使用。",
           "words": [
             {
               "w": "besides",
