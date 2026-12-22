@@ -1,0 +1,2306 @@
+{
+ "id": "jn-9-zhongkao-2026",
+ "unknown": [
+  "Brian=bɹˈIən",
+  "Drewett=dɹˈuɪt",
+  "Healthline=hˈɛlθlIn",
+  "Vivian=vˈɪviən"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Welcome to the School Singing Competition",
+   "key": "14d7d5fb",
+   "text": "Welcome to the School Singing Competition.",
+   "file": "audio/s/jn-9-zhongkao-2026/14d7d5fb.opus",
+   "ps": "wˈɛlkəm tə ðə skˈul sˈɪŋɪŋ kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: Thursday, June 18th, 2026, 2:30 p.m.–5:30 p.m.",
+   "key": "18621aa1",
+   "text": "Time: Thursday, June 18th, 2026, two thirty p.m. to five thirty p.m.",
+   "file": "audio/s/jn-9-zhongkao-2026/18621aa1.opus",
+   "ps": "tˈIm : θˈɜɹzdˌA , ʤˈun ˌAtˈinθ , twˈɛnti twˈɛnti sˈɪks , tˈu θˈɜɹTi pˌiˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Concert Hall",
+   "key": "3e4ccba7",
+   "text": "Place: School Concert Hall.",
+   "file": "audio/s/jn-9-zhongkao-2026/3e4ccba7.opus",
+   "ps": "plˈAs : skˈul kˈɑnsəɹt hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "【Competition Format (形式)】",
+   "key": "d6f33f5d",
+   "text": "Competition Format.",
+   "file": "audio/s/jn-9-zhongkao-2026/d6f33f5d.opus",
+   "ps": "kˌɑmpətˈɪʃən fˈɔɹmˌæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "• Round 1: All participants (参与者) sing a short piece.",
+   "key": "291cb9c9",
+   "text": "Round 1: All participants sing a short piece.",
+   "file": "audio/s/jn-9-zhongkao-2026/291cb9c9.opus",
+   "ps": "ɹˈWnd wˈʌn : ˈɔl pɑɹtˈɪsəpᵊnts sˈɪŋ ɐ ʃˈɔɹt pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "• Round 2: Half of the performers move on to compete for the final.",
+   "key": "4e613c3b",
+   "text": "Round 2: Half of the performers move on to compete for the final.",
+   "file": "audio/s/jn-9-zhongkao-2026/4e613c3b.opus",
+   "ps": "ɹˈWnd tˈu : hˈæf ʌv ðə pəɹfˈɔɹməɹz mˈuv ˌɔn tə kəmpˈit fɔɹ ðə fˈInᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "• Round 3: The top 10 singers compete for the gold medal.",
+   "key": "c4d2f9b0",
+   "text": "Round 3: The top 10 singers compete for the gold medal.",
+   "file": "audio/s/jn-9-zhongkao-2026/c4d2f9b0.opus",
+   "ps": "ɹˈWnd θɹˈi : ðə tˈɑp tˈɛn sˈɪŋəɹz kəmpˈit fɔɹ ðə ɡˈOld mˈɛdᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "【Special Features】",
+   "key": "8dfc61ba",
+   "text": "Special Features.",
+   "file": "audio/s/jn-9-zhongkao-2026/8dfc61ba.opus",
+   "ps": "spˈɛʃᵊl fˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "1. In the first round, you should hand in your recording without showing your face.",
+   "key": "8d1a1ec5",
+   "text": "In the first round, you should hand in your recording without showing your face.",
+   "file": "audio/s/jn-9-zhongkao-2026/8d1a1ec5.opus",
+   "ps": "ɪn ðə fˈɜɹst ɹˈWnd , ju ʃˌʊd hˈænd ˈɪn jʊɹ ɹəkˈɔɹdɪŋ wɪðˈWt ʃˈOɪŋ jʊɹ fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Your voice is your only ID!",
+   "key": "987fa3d7",
+   "text": "Your voice is your only ID!",
+   "file": "audio/s/jn-9-zhongkao-2026/987fa3d7.opus",
+   "ps": "jˌʊɹ vˈYs ɪz jʊɹ ˈOnli ˌIdˈi !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "2. You may choose a classic song and sing it in your own way.",
+   "key": "470003fe",
+   "text": "You may choose a classic song and sing it in your own way.",
+   "file": "audio/s/jn-9-zhongkao-2026/470003fe.opus",
+   "ps": "jˌu mˈA ʧˈuz ɐ klˈæsɪk sˈɔŋ ænd sˈɪŋ ɪt ɪn jʊɹ ˈOn wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "【Prizes】",
+   "key": "9e2b025f",
+   "text": "Prizes.",
+   "file": "audio/s/jn-9-zhongkao-2026/9e2b025f.opus",
+   "ps": "pɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "1st Prize: A classical guitar",
+   "key": "cc81b8f9",
+   "text": "1st Prize: A classical guitar.",
+   "file": "audio/s/jn-9-zhongkao-2026/cc81b8f9.opus",
+   "ps": "fˈɜɹst pɹˈIz : ɐ klˈæsəkᵊl ɡətˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "2nd Prize: A music player",
+   "key": "724e4688",
+   "text": "2nd Prize: A music player.",
+   "file": "audio/s/jn-9-zhongkao-2026/724e4688.opus",
+   "ps": "sˈɛkənd pɹˈIz : ɐ mjˈuzɪk plˈAəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "3rd Prize: A folk music CD",
+   "key": "36402d05",
+   "text": "3rd Prize: A folk music CD.",
+   "file": "audio/s/jn-9-zhongkao-2026/36402d05.opus",
+   "ps": "θˈɜɹd pɹˈIz : ɐ fˈOk mjˈuzɪk sˌidˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "☁ All participants will get a music box.",
+   "key": "733adcdc",
+   "text": "All participants will get a music box.",
+   "file": "audio/s/jn-9-zhongkao-2026/733adcdc.opus",
+   "ps": "ˈɔl pɑɹtˈɪsəpᵊnts wɪl ɡɛt ɐ mjˈuzɪk bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "【Notices】",
+   "key": "4b9e01d3",
+   "text": "Notices.",
+   "file": "audio/s/jn-9-zhongkao-2026/4b9e01d3.opus",
+   "ps": "nˈOTəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "1. All students in Grade 7 and Grade 8 can take part.",
+   "key": "e41c6136",
+   "text": "All students in Grade 7 and Grade 8 can take part.",
+   "file": "audio/s/jn-9-zhongkao-2026/e41c6136.opus",
+   "ps": "ˈɔl stˈudᵊnts ɪn ɡɹˈAd sˈɛvən ænd ɡɹˈAd ˈAt kæn tˈAk pˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can join alone or in a group of 2–4 people.",
+   "key": "b1ad6ad6",
+   "text": "You can join alone or in a group of 2 to 4 people.",
+   "file": "audio/s/jn-9-zhongkao-2026/b1ad6ad6.opus",
+   "ps": "jˌu kæn ʤˈYn əlˈOn ɔɹ ɪn ɐ ɡɹˈup ʌv tˈu tə fˈɔɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "2. Sign up in the music room before May 30th, 2026.",
+   "key": "dd32d9c8",
+   "text": "Sign up in the music room before May 30th, 2026.",
+   "file": "audio/s/jn-9-zhongkao-2026/dd32d9c8.opus",
+   "ps": "sˈIn ˌʌp ɪn ðə mjˈuzɪk ɹˈum bəfˈɔɹ mˈA θˈɜɹTiəθ , twˈɛnti twˈɛnti sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "3. Prepare one complete song for your performance.",
+   "key": "970a462d",
+   "text": "Prepare one complete song for your performance.",
+   "file": "audio/s/jn-9-zhongkao-2026/970a462d.opus",
+   "ps": "pɹipˈɛɹ wˈʌn kəmplˈit sˈɔŋ fɔɹ jʊɹ pəɹfˈɔɹməns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "4. Wear tidy clothes and arrive 15 minutes early before the event gets started.",
+   "key": "bde4be88",
+   "text": "Wear tidy clothes and arrive 15 minutes early before the event gets started.",
+   "file": "audio/s/jn-9-zhongkao-2026/bde4be88.opus",
+   "ps": "wˈɛɹ tˈIdi klˈOðz ænd əɹˈIv fˌɪftˈin mˈɪnəts ˈɜɹli bəfˈɔɹ ði əvˈɛnt ɡɛts stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "A Different Phone Call from School",
+   "key": "8c3688db",
+   "text": "A Different Phone Call from School.",
+   "file": "audio/s/jn-9-zhongkao-2026/8c3688db.opus",
+   "ps": "ɐ dˈɪfəɹənt fˈOn kˈɔl fɹʌm skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "One afternoon in March, I received a phone call from Mrs. Miller, the head teacher of Wilson Primary School, where my son studied.",
+   "key": "1bf5c3bc",
+   "text": "One afternoon in March, I received a phone call from Mrs. Miller, the head teacher of Wilson Primary School, where my son studied.",
+   "file": "audio/s/jn-9-zhongkao-2026/1bf5c3bc.opus",
+   "ps": "wˈʌn ˌæftəɹnˈun ɪn mˈɑɹʧ , ˌI ɹəsˈivd ɐ fˈOn kˈɔl fɹʌm mˈɪsɪz mˈɪləɹ , ðə hˈɛd tˈiʧəɹ ʌv wˈɪlsᵊn pɹˈImˌɛɹi skˈul , wˌɛɹ mI sˈʌn stˈʌdid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At Wilson, Mrs. Miller was known for her strictness.",
+   "key": "e479f3a9",
+   "text": "At Wilson, Mrs. Miller was known for her strictness.",
+   "file": "audio/s/jn-9-zhongkao-2026/e479f3a9.opus",
+   "ps": "ˌæt wˈɪlsᵊn , mˈɪsɪz mˈɪləɹ wʌz nˈOn fɔɹ hɜɹ stɹˈɪktnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "For this reason, the moment I heard her name, my heart was in my mouth.",
+   "key": "a86399b3",
+   "text": "For this reason, the moment I heard her name, my heart was in my mouth.",
+   "file": "audio/s/jn-9-zhongkao-2026/a86399b3.opus",
+   "ps": "fˌɔɹ ðɪs ɹˈizᵊn , ðə mˈOmᵊnt ˌI hˈɜɹd hɜɹ nˈAm , mI hˈɑɹt wʌz ɪn mI mˈWθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "My son Brian was in fourth grade then, and he had always been a good kid.",
+   "key": "938e8101",
+   "text": "My son Brian was in fourth grade then, and he had always been a good kid.",
+   "file": "audio/s/jn-9-zhongkao-2026/938e8101.opus",
+   "ps": "mˌI sˈʌn bɹˈIən wʌz ɪn fˈɔɹθ ɡɹˈAd ðˈɛn , ænd hi hæd ˈɔlwˌAz bɪn ɐ ɡˈʊd kˈɪd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Even so, a mother's imagination still ran wild in seconds.",
+   "key": "8fcb5024",
+   "text": "Even so, a mother's imagination still ran wild in seconds.",
+   "file": "audio/s/jn-9-zhongkao-2026/8fcb5024.opus",
+   "ps": "ˈivən sˌO , ɐ mˈʌðəɹz ɪmˌæʤənˈAʃən stˈɪl ɹˈæn wˈIld ɪn sˈɛkəndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Then Mrs. Miller said calmly, \"Brian was sent to my office today.\"",
+   "key": "280dcfd1",
+   "text": "Then Mrs. Miller said calmly, \"Brian was sent to my office today.\"",
+   "file": "audio/s/jn-9-zhongkao-2026/280dcfd1.opus",
+   "ps": "ðˈɛn mˈɪsɪz mˈɪləɹ sˈɛd kˈɑmli , “ bɹˈIən wʌz sˈɛnt tə mI ˈɔfəs tədˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "My mind immediately jumped to trouble.",
+   "key": "319d7454",
+   "text": "My mind immediately jumped to trouble.",
+   "file": "audio/s/jn-9-zhongkao-2026/319d7454.opus",
+   "ps": "mˌI mˈInd ɪmˈidiətli ʤˈʌmpt tə tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "I held my breath and waited for the worst.",
+   "key": "11f08ad5",
+   "text": "I held my breath and waited for the worst.",
+   "file": "audio/s/jn-9-zhongkao-2026/11f08ad5.opus",
+   "ps": "ˌI hˈɛld mI bɹˈɛθ ænd wˈATᵻd fɔɹ ðə wˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But Mrs. Miller laughed softly, \"Well, Brian isn't in trouble. He won praise for his behavior from his class teacher, Ms. White.\"",
+   "key": "816a6df8",
+   "text": "But Mrs. Miller laughed softly, \"Well, Brian isn't in trouble. He won praise for his behavior from his class teacher, Ms. White.\"",
+   "file": "audio/s/jn-9-zhongkao-2026/816a6df8.opus",
+   "ps": "bˌʌt mˈɪsɪz mˈɪləɹ lˈæft sˈɔftli , “ wˈɛl , bɹˈIən ˈɪzᵊnt ɪn tɹˈʌbᵊl . hˌi wˈʌn pɹˈAz fɔɹ hɪz bəhˈAvjəɹ fɹʌm hɪz klˈæs tˈiʧəɹ , mˈɪz wˈIt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "I was silent for a moment.",
+   "key": "d6b0d87c",
+   "text": "I was silent for a moment.",
+   "file": "audio/s/jn-9-zhongkao-2026/d6b0d87c.opus",
+   "ps": "ˌI wʌz sˈIlənt fɔɹ ɐ mˈOmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers,\" Mrs. Miller continued.",
+   "key": "c0f29c6a",
+   "text": "\"She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers,\" Mrs. Miller continued.",
+   "file": "audio/s/jn-9-zhongkao-2026/c0f29c6a.opus",
+   "ps": "“ ʃˌi tˈOld mˌi bɹˈIən stˈAd ˈæftəɹ klˈæs tə hˈɛlp vˈɪviən , hɪz klˈæsmˌAt , klˈin ˌʌp sˌʌm spˈɪld pˈApəɹz , ” mˈɪsɪz mˈɪləɹ kəntˈɪnjud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"He's always polite and willing to help others. We felt you should know that.\"",
+   "key": "5c7a6369",
+   "text": "\"He's always polite and willing to help others. We felt you should know that.\"",
+   "file": "audio/s/jn-9-zhongkao-2026/5c7a6369.opus",
+   "ps": "“ hˌiz ˈɔlwˌAz pəlˈIt ænd wˈɪlɪŋ tə hˈɛlp ˈʌðəɹz . wˌi fˈɛlt ju ʃˌʊd nˈO ðˈæt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Her words warmed my heart.",
+   "key": "370c2e07",
+   "text": "Her words warmed my heart.",
+   "file": "audio/s/jn-9-zhongkao-2026/370c2e07.opus",
+   "ps": "hˌɜɹ wˈɜɹdz wˈɔɹmd mI hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Like many parents, I was used to hearing from school when something went wrong.",
+   "key": "706e2bdf",
+   "text": "Like many parents, I was used to hearing from school when something went wrong.",
+   "file": "audio/s/jn-9-zhongkao-2026/706e2bdf.opus",
+   "ps": "lˈIk mˈɛni pˈɛɹᵊnts , ˌI wʌz jˈust tə hˈɪɹɪŋ fɹʌm skˈul wˌɛn sˈʌmθˌɪŋ wˈɛnt ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "This time, the phone call brought me something different.",
+   "key": "b9a92c21",
+   "text": "This time, the phone call brought me something different.",
+   "file": "audio/s/jn-9-zhongkao-2026/b9a92c21.opus",
+   "ps": "ðˌɪs tˈIm , ðə fˈOn kˈɔl bɹˈɔt mˌi sˈʌmθˌɪŋ dˈɪfəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "That evening, Brian came home with a small certificate (证书) from school.",
+   "key": "51546c18",
+   "text": "That evening, Brian came home with a small certificate from school.",
+   "file": "audio/s/jn-9-zhongkao-2026/51546c18.opus",
+   "ps": "ðˈæt ˈivnɪŋ , bɹˈIən kˈAm hˈOm wɪð ɐ smˈɔl səɹtˈɪfəkət fɹʌm skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "When I asked why he had helped the student, he simply said, \"She looked upset, so I wanted to help.\"",
+   "key": "5bc69867",
+   "text": "When I asked why he had helped the student, he simply said, \"She looked upset, so I wanted to help.\"",
+   "file": "audio/s/jn-9-zhongkao-2026/5bc69867.opus",
+   "ps": "wˌɛn ˌI ˈæskt wˌI hi hæd hˈɛlpt ðə stˈudᵊnt , hi sˈɪmpli sˈɛd , “ ʃˌi lˈʊkt ˌʌpsˈɛt , sˌO ˌI wˈɑntᵻd tə hˈɛlp . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Later, I learned that Mrs. Miller had just started a family-school project to strengthen the connection between families and school.",
+   "key": "f26185e1",
+   "text": "Later, I learned that Mrs. Miller had just started a family-school project to strengthen the connection between families and school.",
+   "file": "audio/s/jn-9-zhongkao-2026/f26185e1.opus",
+   "ps": "lˈATəɹ , ˌI lˈɜɹnd ðæt mˈɪsɪz mˈɪləɹ hæd ʤˈʌst stˈɑɹTᵻd ɐ fˈæmᵊliskˌul pɹˈɑʤˌɛkt tə stɹˈɛŋθᵊn ðə kənˈɛkʃən bətwˈin fˈæmᵊliz ænd skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Teachers were encouraged to focus on students' character—kindness, helpfulness, responsibility and so on, not only their grades.",
+   "key": "7f3b23d1",
+   "text": "Teachers were encouraged to focus on students' character, kindness, helpfulness, responsibility and so on, not only their grades.",
+   "file": "audio/s/jn-9-zhongkao-2026/7f3b23d1.opus",
+   "ps": "tˈiʧəɹz wɜɹ ɪnkˈɜɹɪʤd tə fˈOkəs ˌɔn stˈudᵊnts kˈɛɹəktəɹ , kˈIndnəs , hˈɛlpfᵊlnəs , ɹəspˌɑnsəbˈɪləTi ænd sˌO ˌɔn , nˌɑt ˈOnli ðɛɹ ɡɹˈAdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Parents would receive phone calls so they could celebrate these moments together with the school.",
+   "key": "3fcea6c6",
+   "text": "Parents would receive phone calls so they could celebrate these moments together with the school.",
+   "file": "audio/s/jn-9-zhongkao-2026/3fcea6c6.opus",
+   "ps": "pˈɛɹᵊnts wʊd ɹəsˈiv fˈOn kˈɔlz sˌO ðA kʊd sˈɛləbɹˌAt ðiz mˈOmᵊnts təɡˈɛðəɹ wɪð ðə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "A kind action may seem small, but support from both family and school can gradually shape a child's future.",
+   "key": "211def40",
+   "text": "A kind action may seem small, but support from both family and school can gradually shape a child's future.",
+   "file": "audio/s/jn-9-zhongkao-2026/211def40.opus",
+   "ps": "ɐ kˈInd ˈækʃən mˈA sˈim smˈɔl , bˌʌt səpˈɔɹt fɹʌm bˈOθ fˈæmᵊli ænd skˈul kæn ɡɹˈæʤəwəli ʃˈAp ɐ ʧˈIldz fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Do you like DIY?",
+   "key": "bd6b00ed",
+   "text": "Do you like DIY?",
+   "file": "audio/s/jn-9-zhongkao-2026/bd6b00ed.opus",
+   "ps": "dˈu ju lˈIk dˌiˌIwˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Have you ever tried magazine collaging (拼贴画)?",
+   "key": "1d3a2751",
+   "text": "Have you ever tried magazine collaging?",
+   "file": "audio/s/jn-9-zhongkao-2026/1d3a2751.opus",
+   "ps": "hˌæv ju ˈɛvəɹ tɹˈId mˈæɡəzˌin kəlˈɑʒɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "There's a reason why it is making a big comeback.",
+   "key": "0629a530",
+   "text": "There's a reason why it is making a big comeback.",
+   "file": "audio/s/jn-9-zhongkao-2026/0629a530.opus",
+   "ps": "ðˌɛɹz ɐ ɹˈizᵊn wˌI ɪt ɪz mˈAkɪŋ ɐ bˈɪɡ kˈʌmbˌæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It provides an easy way to relax and make something by hand while staying away from phones and computers.",
+   "key": "f7dbd590",
+   "text": "It provides an easy way to relax and make something by hand while staying away from phones and computers.",
+   "file": "audio/s/jn-9-zhongkao-2026/f7dbd590.opus",
+   "ps": "ˌɪt pɹəvˈIdz ɐn ˈizi wˈA tə ɹəlˈæks ænd mˌAk sˈʌmθˌɪŋ bI hˈænd wˌIl stˈAɪŋ əwˈA fɹʌm fˈOnz ænd kəmpjˈuTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun.",
+   "key": "6857aa47",
+   "text": "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun.",
+   "file": "audio/s/jn-9-zhongkao-2026/6857aa47.opus",
+   "ps": "ðˌɪs ˈɑɹt fˈɔɹm , ɪnklˈudɪŋ kˈʌTɪŋ pˈɪkʧəɹz ˈWt ʌv mˈæɡəzˌinz ænd pˈʊTɪŋ ðˌɛm ˈɑntˌu ɐ pˈis ʌv pˈApəɹ , ɪz fˈʊl ʌv fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "One of the best things about magazine collaging is how easy it is to start.",
+   "key": "5cef8eed",
+   "text": "One of the best things about magazine collaging is how easy it is to start.",
+   "file": "audio/s/jn-9-zhongkao-2026/5cef8eed.opus",
+   "ps": "wˈʌn ʌv ðə bˈɛst θˈɪŋz əbˈWt mˈæɡəzˌin kəlˈɑʒɪŋ ɪz hˌW ˈizi ɪt ɪz tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
+   "key": "5b128028",
+   "text": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
+   "file": "audio/s/jn-9-zhongkao-2026/5b128028.opus",
+   "ps": "ˌʌnlˈIk ˈʌðəɹ hˈɑbiz ðæt ɹəkwˈIəɹ ɪkspˈɛnsɪv mətˈɪɹiəlz ɔɹ tɹˈAnɪŋ , ju kæn stˈɑɹt kəlˈɑʒɪŋ wɪð ʤˈʌst ɐ mˈæɡəzˌin , ɡlˈu , ænd ɐ pˈɛɹ ʌv sˈɪzəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Magazines are surely necessary materials for this hobby.",
+   "key": "9d72d4e8",
+   "text": "Magazines are surely necessary materials for this hobby.",
+   "file": "audio/s/jn-9-zhongkao-2026/9d72d4e8.opus",
+   "ps": "mˈæɡəzˌinz ɑɹ ʃˈʊɹli nˈɛsəsˌɛɹi mətˈɪɹiəlz fɔɹ ðɪs hˈɑbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "If you don't have magazines at home, find cheap or free ones at thrift stores (慈善商店).",
+   "key": "b0f86b53",
+   "text": "If you don't have magazines at home, find cheap or free ones at thrift stores.",
+   "file": "audio/s/jn-9-zhongkao-2026/b0f86b53.opus",
+   "ps": "ˌɪf ju dˈOnt hæv mˈæɡəzˌinz æt hˈOm , fˈInd ʧˈip ɔɹ fɹˈi wˈʌnz æt θɹˈɪft stˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "You can also use junk mail, stamps, and even packaging (包装).",
+   "key": "c95a2918",
+   "text": "You can also use junk mail, stamps, and even packaging.",
+   "file": "audio/s/jn-9-zhongkao-2026/c95a2918.opus",
+   "ps": "jˌu kæn ˈɔlsO jˈuz ʤˈʌŋk mˈAl , stˈæmps , ænd ˈivən pˈækəʤɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"These things can make your works more personalized,\" says Ms. Drewett, a professional collage artist.",
+   "key": "ff7352ee",
+   "text": "\"These things can make your works more personalized,\" says Ms. Drewett, a professional collage artist.",
+   "file": "audio/s/jn-9-zhongkao-2026/ff7352ee.opus",
+   "ps": "“ ðˌiz θˈɪŋz kæn mˌAk jʊɹ wˈɜɹks mˈɔɹ pˈɜɹsᵊnəlˌIzd , ” sˈɛz mˈɪz dɹˈuɪt , ɐ pɹəfˈɛʃᵊnəl kəlˈɑʒ ˈɑɹTɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Once you have materials ready to go, it's time to start cutting.",
+   "key": "00a98328",
+   "text": "Once you have materials ready to go, it's time to start cutting.",
+   "file": "audio/s/jn-9-zhongkao-2026/00a98328.opus",
+   "ps": "wˈʌns ju hæv mətˈɪɹiəlz ɹˈɛdi tə ɡˌO , ɪts tˈIm tə stˈɑɹt kˈʌTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "What you need to do is to cut out all the pictures that interest you.",
+   "key": "1a73d49a",
+   "text": "What you need to do is to cut out all the pictures that interest you.",
+   "file": "audio/s/jn-9-zhongkao-2026/1a73d49a.opus",
+   "ps": "wˌʌt ju nˈid tə dˈu ɪz tə kˈʌt ˈWt ˈɔl ðə pˈɪkʧəɹz ðæt ˈɪntɹəst ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Then consider having a theme to plan your pictures.",
+   "key": "4c637538",
+   "text": "Then consider having a theme to plan your pictures.",
+   "file": "audio/s/jn-9-zhongkao-2026/4c637538.opus",
+   "ps": "ðˈɛn kənsˈɪdəɹ hˈævɪŋ ɐ θˈim tə plˈæn jʊɹ pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Drewett says, \"We explore all kinds of themes.",
+   "key": "6749ad88",
+   "text": "Drewett says, \"We explore all kinds of themes.",
+   "file": "audio/s/jn-9-zhongkao-2026/6749ad88.opus",
+   "ps": "dɹˈuɪt sˈɛz , “ wˌi ɪksplˈɔɹ ˈɔl kˈIndz ʌv θˈimz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Sometimes we focus on flowers for fun.",
+   "key": "86874c5c",
+   "text": "Sometimes we focus on flowers for fun.",
+   "file": "audio/s/jn-9-zhongkao-2026/86874c5c.opus",
+   "ps": "sˈʌmtˌImz wi fˈOkəs ˌɔn flˈWəɹz fɔɹ fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Other times we talk about our daily life.",
+   "key": "1fd526c3",
+   "text": "Other times we talk about our daily life.",
+   "file": "audio/s/jn-9-zhongkao-2026/1fd526c3.opus",
+   "ps": "ˈʌðəɹ tˈImz wi tˈɔk əbˈWt ˌWəɹ dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "We also get ideas from art history.\"",
+   "key": "2b062141",
+   "text": "We also get ideas from art history.\"",
+   "file": "audio/s/jn-9-zhongkao-2026/2b062141.opus",
+   "ps": "wˌi ˈɔlsO ɡɛt Idˈiəz fɹʌm ˈɑɹt hˈɪstəɹi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When the pictures are well prepared, map them out on your paper.",
+   "key": "283a7b52",
+   "text": "When the pictures are well prepared, map them out on your paper.",
+   "file": "audio/s/jn-9-zhongkao-2026/283a7b52.opus",
+   "ps": "wˌɛn ðə pˈɪkʧəɹz ɑɹ wˈɛl pɹipˈɛɹd , mˈæp ðˌɛm ˈWt ˌɔn jʊɹ pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This is a fluid process and you might move things around several times.",
+   "key": "b87aeb95",
+   "text": "This is a fluid process and you might move things around several times.",
+   "file": "audio/s/jn-9-zhongkao-2026/b87aeb95.opus",
+   "ps": "ðˌɪs ɪz ɐ flˈuɪd pɹˈɑsˌɛs ænd ju mˌIt mˈuv θˈɪŋz əɹˈWnd sˈɛvəɹəl tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"I go back to my work again and again.",
+   "key": "43eafe86",
+   "text": "\"I go back to my work again and again.",
+   "file": "audio/s/jn-9-zhongkao-2026/43eafe86.opus",
+   "ps": "“ ˌI ɡˌO bˈæk tə mI wˈɜɹk əɡˈɛn ænd əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It may take a few tries to get it right.",
+   "key": "4a9358b2",
+   "text": "It may take a few tries to get it right.",
+   "file": "audio/s/jn-9-zhongkao-2026/4a9358b2.opus",
+   "ps": "ˌɪt mˈA tˈAk ɐ fjˈu tɹˈIz tə ɡɛt ɪt ɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Just follow your heart and enjoy yourself,\" as Drewett shares.",
+   "key": "77338f1f",
+   "text": "Just follow your heart and enjoy yourself,\" as Drewett shares.",
+   "file": "audio/s/jn-9-zhongkao-2026/77338f1f.opus",
+   "ps": "ʤˈʌst fˈɑlO jʊɹ hˈɑɹt ænd ɪnʤˈY jəɹsˈɛlf , ” æz dɹˈuɪt ʃˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+   "key": "32a7e211",
+   "text": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+   "file": "audio/s/jn-9-zhongkao-2026/32a7e211.opus",
+   "ps": "fˈInᵊli , wˌɛn ˈɛvəɹiθˌɪŋ lˈʊks ɡˈʊd , jˈuz ðə ɡlˈu tə stˈɪk ðˌɛm ˌɔn ðə pˈApəɹ , ænd jʊɹ wˈɜɹk ʌv ˈɑɹt kˈʌmz tə lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
+   "key": "71040a21",
+   "text": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
+   "file": "audio/s/jn-9-zhongkao-2026/71040a21.opus",
+   "ps": "mˈæɡəzˌin kəlˈɑʒɪŋ ɪz lˈɛs əbˈWt pəɹfˈɛkʃən ænd mˈɔɹ əbˈWt ɛnʤˈYɪŋ ði ˈækt ʌv mˈAkɪŋ ænd sˌɛlfɪkspɹˈɛʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.",
+   "key": "65bda345",
+   "text": "The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.",
+   "file": "audio/s/jn-9-zhongkao-2026/65bda345.opus",
+   "ps": "ðə bjˈuTi ʌv ðɪs hˈɑbi ɪz ðæt ˈɛniwˌʌn kæn kɹiˈAt ðɛɹ ˈOn wˈɜɹks wɪð ʤˈʌst ɐ fjˈu mətˈɪɹiəlz ænd ɐn ˈæktɪv ɪmˌæʤənˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Urban Heat Island Effect and Cooling Trees",
+   "key": "e37a4ef2",
+   "text": "Urban Heat Island Effect and Cooling Trees.",
+   "file": "audio/s/jn-9-zhongkao-2026/e37a4ef2.opus",
+   "ps": "ˈɜɹbən hˈit ˈIlənd əfˈɛkt ænd kˈulɪŋ tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas.",
+   "key": "cb497015",
+   "text": "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas.",
+   "file": "audio/s/jn-9-zhongkao-2026/cb497015.opus",
+   "ps": "ˌɔn ɐ hˈɑt sˈʌməɹ ˌæftəɹnˈun , sˈɪTiz ænd tˈWnz ɑɹ jˈuʒəwəli hˈɑTəɹ ðən ðə nˈɪɹbˌI kˈʌntɹisˌId ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is not just a feeling.",
+   "key": "3d66b577",
+   "text": "This is not just a feeling.",
+   "file": "audio/s/jn-9-zhongkao-2026/3d66b577.opus",
+   "ps": "ðˌɪs ɪz nˌɑt ʤˈʌst ɐ fˈilɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Some cities can be as much as 7℃ hotter.",
+   "key": "b6159c7a",
+   "text": "Some cities can be as much as 7 degrees Celsius hotter.",
+   "file": "audio/s/jn-9-zhongkao-2026/b6159c7a.opus",
+   "ps": "sˌʌm sˈɪTiz kæn bi æz mˈʌʧ æz sˈɛvən dəɡɹˈiz sˈɛlsiəs hˈɑTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Scientists call this the \"urban heat island\" effect (城市热岛效应).",
+   "key": "21516f22",
+   "text": "Scientists call this the \"urban heat island\" effect.",
+   "file": "audio/s/jn-9-zhongkao-2026/21516f22.opus",
+   "ps": "sˈIəntɪsts kˈɔl ðɪs ði “ ˈɜɹbən hˈit ˈIlənd ” əfˈɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day.",
+   "key": "8aac3190",
+   "text": "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day.",
+   "file": "audio/s/jn-9-zhongkao-2026/8aac3190.opus",
+   "ps": "ðˌɪs əfˈɛkt ɪz klˈOsli kənˈɛktᵻd wɪð ðə mətˈɪɹiəlz jˈuzd ɪn sˈɪTi bˈɪldɪŋz , wˌɪʧ jˈuʒəwəli tˈAk ˈɪn lˈɑɹʤ əmˈWnts ʌv hˈit fɹʌm sˈʌnlˌIt dˈʊɹɪŋ ðə dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air.",
+   "key": "ee460cbf",
+   "text": "Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air.",
+   "file": "audio/s/jn-9-zhongkao-2026/ee460cbf.opus",
+   "ps": "ɪnstˈɛd ʌv kˈulɪŋ kwˈɪkli ˈæftəɹ sˈʌnsˌɛt , ðiz mətˈɪɹiəlz slˈOli ɡˈɪv ˈWt ðə stˈɔɹd hˈit bˈæk ˈɪntu ði ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "As a result, cities remain warm for a lot longer.",
+   "key": "40d6700f",
+   "text": "As a result, cities remain warm for a lot longer.",
+   "file": "audio/s/jn-9-zhongkao-2026/40d6700f.opus",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , sˈɪTiz ɹəmˈAn wˈɔɹm fɔɹ ɐ lˈɑt lˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In certain situations, high temperatures can even be deadly.",
+   "key": "3cc47eb2",
+   "text": "In certain situations, high temperatures can even be deadly.",
+   "file": "audio/s/jn-9-zhongkao-2026/3cc47eb2.opus",
+   "ps": "ɪn sˈɜɹtn sˌɪʧəwˈAʃənz , hˈI tˈɛmpɹəʧəɹz kæn ˈivən bi dˈɛdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways.",
+   "key": "8c4a6787",
+   "text": "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways.",
+   "file": "audio/s/jn-9-zhongkao-2026/8c4a6787.opus",
+   "ps": "tə kˈʌt ˈɜɹbən hˈit , mˈɛni sˈɪTiz hæv tˈɜɹnd tə tɹˈiz , wˌɪʧ wˈɜɹk lˈIk nˈæʧəɹᵊl ˈɛɹ kəndˈɪʃᵊnəɹz ɪn tˈu mˈAn wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "First, they provide shade (树荫), preventing streets and buildings from heating up too much.",
+   "key": "15a7cc9d",
+   "text": "First, they provide shade, preventing streets and buildings from heating up too much.",
+   "file": "audio/s/jn-9-zhongkao-2026/15a7cc9d.opus",
+   "ps": "fˈɜɹst , ðA pɹəvˈId ʃˈAd , pɹɪvˈɛntɪŋ stɹˈits ænd bˈɪldɪŋz fɹʌm hˈiTɪŋ ˌʌp tˈu mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Second, trees cool the air through a process called transpiration—water inside the leaves enters the air, lowering temperatures nearby.",
+   "key": "ef10e713",
+   "text": "Second, trees cool the air through a process called transpiration, water inside the leaves enters the air, lowering temperatures nearby.",
+   "file": "audio/s/jn-9-zhongkao-2026/ef10e713.opus",
+   "ps": "sˈɛkənd , tɹˈiz kˈul ði ˈɛɹ θɹu ɐ pɹˈɑsˌɛs kˈɔld tɹˌænspəɹˈAʃən , wˈɔTəɹ ɪnsˈId ðə lˈivz ˈɛntəɹz ði ˈɛɹ , lˈOəɹɪŋ tˈɛmpɹəʧəɹz nˌɪɹbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "To understand how effective trees really are, researchers studied air temperature and tree cover data (数据) from nearly 9,000 cities and the findings were surprising.",
+   "key": "fc7ae3c1",
+   "text": "To understand how effective trees really are, researchers studied air temperature and tree cover data from nearly 9,000 cities and the findings were surprising.",
+   "file": "audio/s/jn-9-zhongkao-2026/fc7ae3c1.opus",
+   "ps": "tʊ ˌʌndəɹstˈænd hˌW əfˈɛktɪv tɹˈiz ɹˈiᵊli ɑɹ , ɹəsˈɜɹʧəɹz stˈʌdid ˈɛɹ tˈɛmpɹəʧəɹ ænd tɹˈi kˈʌvəɹ dˈATə fɹʌm nˈɪɹli nˈIn θˈWzᵊnd sˈɪTiz ænd ðə fˈIndɪŋz wɜɹ səɹpɹˈIzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Trees reduce the \"urban heat island\" effect by almost 50% all over the world.",
+   "key": "3d8848b4",
+   "text": "Trees reduce the \"urban heat island\" effect by almost 50% all over the world.",
+   "file": "audio/s/jn-9-zhongkao-2026/3d8848b4.opus",
+   "ps": "tɹˈiz ɹədˈus ði “ ˈɜɹbən hˈit ˈIlənd ” əfˈɛkt bI ˈɔlmOst fˈɪfti pəɹsˈɛnt ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Since cities are usually 1–3℃ hotter than nearby countryside areas, trees can lower temperatures by about 0.5–1.5℃ in many places, which can have an influence on city heat during the long hot summer.",
+   "key": "4c9c27bf",
+   "text": "Since cities are usually 1 to 3 degrees Celsius hotter than nearby countryside areas, trees can lower temperatures by about 0.5 to 1.5 degrees Celsius in many places, which can have an influence on city heat during the long hot summer.",
+   "file": "audio/s/jn-9-zhongkao-2026/4c9c27bf.opus",
+   "ps": "sˈɪns sˈɪTiz ɑɹ jˈuʒəwəli wˈʌn tə θɹˈi dəɡɹˈiz sˈɛlsiəs hˈɑTəɹ ðən nˈɪɹbˌI kˈʌntɹisˌId ˈɛɹiəz , tɹˈiz kæn lˈOəɹ tˈɛmpɹəʧəɹz bI əbˈWt zˈɪɹO pYnt fˈIv tə wˈʌn pYnt fˈIv dəɡɹˈiz sˈɛlsiəs ɪn mˈɛni plˈAsᵻz , wˌɪʧ kæn hæv ɐn ˈɪnflʊəns ˌɔn sˈɪTi hˈit dˈʊɹɪŋ ðə lˈɔŋ hˈɑt sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, scientists warn that planting trees alone cannot completely solve the problem.",
+   "key": "afd736ec",
+   "text": "However, scientists warn that planting trees alone cannot completely solve the problem.",
+   "file": "audio/s/jn-9-zhongkao-2026/afd736ec.opus",
+   "ps": "hWˈɛvəɹ , sˈIəntɪsts wˈɔɹn ðæt plˈæntɪŋ tɹˈiz əlˈOn kənˈɑt kəmplˈitli sˈɑlv ðə pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century.",
+   "key": "d994af28",
+   "text": "Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century.",
+   "file": "audio/s/jn-9-zhongkao-2026/d994af28.opus",
+   "ps": "ˈivən wɪð lˈɑɹʤ plˈæntɪŋ pɹˈɑʤˌɛkts , ˈɜɹbən tɹˈiz mˈA kˈʌt dˌWn ˈOnli ɐ bˈɪt ʌv hˈit bI ðə mˈɪdᵊl ʌv ðɪs sˈɛnʧəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Because of this, experts believe cities need more solutions.",
+   "key": "e5c21111",
+   "text": "Because of this, experts believe cities need more solutions.",
+   "file": "audio/s/jn-9-zhongkao-2026/e5c21111.opus",
+   "ps": "bəkˈʌz ʌv ðˈɪs , ˈɛkspˌɜɹts bəlˈiv sˈɪTiz nˈid mˈɔɹ səlˈuʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For example, reflective building materials can help.",
+   "key": "258da17a",
+   "text": "For example, reflective building materials can help.",
+   "file": "audio/s/jn-9-zhongkao-2026/258da17a.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɹəflˈɛktɪv bˈɪldɪŋ mətˈɪɹiəlz kæn hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "At the same time, ways of cutting greenhouse gas (气体) remain necessary.",
+   "key": "768a5eef",
+   "text": "At the same time, ways of cutting greenhouse gas remain necessary.",
+   "file": "audio/s/jn-9-zhongkao-2026/768a5eef.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , wˈAz ʌv kˈʌTɪŋ ɡɹˈinhˌWs ɡˈæs ɹəmˈAn nˈɛsəsˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Trees are powerful and valuable.",
+   "key": "db321c85",
+   "text": "Trees are powerful and valuable.",
+   "file": "audio/s/jn-9-zhongkao-2026/db321c85.opus",
+   "ps": "tɹˈiz ɑɹ pˈWəɹfᵊl ænd vˈæljəwəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They cool cities, improve air quality and make urban life more comfortable.",
+   "key": "f2160fec",
+   "text": "They cool cities, improve air quality and make urban life more comfortable.",
+   "file": "audio/s/jn-9-zhongkao-2026/f2160fec.opus",
+   "ps": "ðˌA kˈul sˈɪTiz , ɪmpɹˈuv ˈɛɹ kwˈɑləTi ænd mˌAk ˈɜɹbən lˈIf mˈɔɹ kˈʌmfəɹTəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
+   "key": "0ab5afb1",
+   "text": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
+   "file": "audio/s/jn-9-zhongkao-2026/0ab5afb1.opus",
+   "ps": "bˌʌt ɪn ɐ wˈɔɹmɪŋ wˈɜɹld , ðA wˈɜɹk bˈɛst æz pˈɑɹt ʌv ɐ lˈɑɹʤəɹ plˈæn ɹˈæðəɹ ðən æz ði ˈOnli ˈænsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "How Challenges Bring Out Meaningful Growth",
+   "key": "dfa6d8b0",
+   "text": "How Challenges Bring Out Meaningful Growth.",
+   "file": "audio/s/jn-9-zhongkao-2026/dfa6d8b0.opus",
+   "ps": "hˌW ʧˈælənʤᵻz bɹˈɪŋ ˈWt mˈinɪŋfᵊl ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Life is full of challenges, but every difficulty also creates a chance to grow and discover the strength you didn't know you had.",
+   "key": "4246ce95",
+   "text": "Life is full of challenges, but every difficulty also creates a chance to grow and discover the strength you didn't know you had.",
+   "file": "audio/s/jn-9-zhongkao-2026/4246ce95.opus",
+   "ps": "lˈIf ɪz fˈʊl ʌv ʧˈælənʤᵻz , bˌʌt ˈɛvəɹi dˈɪfəkəlti ˈɔlsO kɹiˈAts ɐ ʧˈæns tə ɡɹˈO ænd dəskˈʌvəɹ ðə stɹˈɛŋθ ju dˈɪdᵊnt nˈO ju hˌæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "So how can challenges in life bring out meaningful growth?",
+   "key": "c093c232",
+   "text": "So how can challenges in life bring out meaningful growth?",
+   "file": "audio/s/jn-9-zhongkao-2026/c093c232.opus",
+   "ps": "sˌO hˌW kæn ʧˈælənʤᵻz ɪn lˈIf bɹˈɪŋ ˈWt mˈinɪŋfᵊl ɡɹˈOθ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "By following these ways, you are sure to make it.",
+   "key": "439f97fa",
+   "text": "By following these ways, you are sure to make it.",
+   "file": "audio/s/jn-9-zhongkao-2026/439f97fa.opus",
+   "ps": "bˌI fˈɑlOɪŋ ðiz wˈAz , ju ɑɹ ʃˈʊɹ tə mˌAk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "When you're going through something hard, a strong and encouraging support system can make a big difference.",
+   "key": "e483a4cd",
+   "text": "When you're going through something hard, a strong and encouraging support system can make a big difference.",
+   "file": "audio/s/jn-9-zhongkao-2026/e483a4cd.opus",
+   "ps": "wˌɛn jʊɹ ɡˈOɪŋ θɹu sˈʌmθˌɪŋ hˈɑɹd , ɐ stɹˈɔŋ ænd ɪnkˈɜɹɪʤɪŋ səpˈɔɹt sˈɪstəm kæn mˌAk ɐ bˈɪɡ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "That is to say, asking for help from others is very important.",
+   "key": "a6c54f66",
+   "text": "That is to say, asking for help from others is very important.",
+   "file": "audio/s/jn-9-zhongkao-2026/a6c54f66.opus",
+   "ps": "ðˈæt ɪz tə sˈA , ˈæskɪŋ fɔɹ hˈɛlp fɹʌm ˈʌðəɹz ɪz vˈɛɹi ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "You can turn to your friends, family and community to get the support you need to keep moving forward.",
+   "key": "4d49986f",
+   "text": "You can turn to your friends, family and community to get the support you need to keep moving forward.",
+   "file": "audio/s/jn-9-zhongkao-2026/4d49986f.opus",
+   "ps": "jˌu kæn tˈɜɹn tə jʊɹ fɹˈɛndz , fˈæmᵊli ænd kəmjˈunəTi tə ɡɛt ðə səpˈɔɹt ju nˈid tə kˈip mˈuvɪŋ fˈɔɹwəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Acts of self-care may help you overcome challenges too.",
+   "key": "d8b4eee8",
+   "text": "Acts of self-care may help you overcome challenges too.",
+   "file": "audio/s/jn-9-zhongkao-2026/d8b4eee8.opus",
+   "ps": "ˈækts ʌv sˌɛlfkˈɛɹ mˈA hˈɛlp ju ˌOvəɹkˈʌm ʧˈælənʤᵻz tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Getting enough rest, eating well, and exercising more are helpful ways to take care of yourself during difficult moments.",
+   "key": "0c59e493",
+   "text": "Getting enough rest, eating well, and exercising more are helpful ways to take care of yourself during difficult moments.",
+   "file": "audio/s/jn-9-zhongkao-2026/0c59e493.opus",
+   "ps": "ɡˈɛTɪŋ ɪnˈʌf ɹˈɛst , ˈiTɪŋ wˈɛl , ænd ˈɛksəɹsˌIzɪŋ mˈɔɹ ɑɹ hˈɛlpfᵊl wˈAz tə tˈAk kˈɛɹ ʌv jəɹsˈɛlf dˈʊɹɪŋ dˈɪfəkəlt mˈOmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "According to Healthline, activities like mindful breathing, listening to your favorite music, or going outside to change your focus can also help you a lot.",
+   "key": "d1a948b0",
+   "text": "According to Healthline, activities like mindful breathing, listening to your favorite music, or going outside to change your focus can also help you a lot.",
+   "file": "audio/s/jn-9-zhongkao-2026/d1a948b0.opus",
+   "ps": "əkˈɔɹdɪŋ tə hˈɛlθlIn , æktˈɪvəTiz lˈIk mˈIndfᵊl bɹˈiðɪŋ , lˈɪsənɪŋ tə jʊɹ fˈAvəɹət mjˈuzɪk , ɔɹ ɡˈOɪŋ ˌWtsˈId tə ʧˈAnʤ jʊɹ fˈOkəs kæn ˈɔlsO hˈɛlp ju ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "These common acts can do wonders for your overall health.",
+   "key": "c6cbf0fc",
+   "text": "These common acts can do wonders for your overall health.",
+   "file": "audio/s/jn-9-zhongkao-2026/c6cbf0fc.opus",
+   "ps": "ðˌiz kˈɑmən ˈækts kæn dˈu wˈʌndəɹz fɔɹ jʊɹ ˈOvəɹˌɔl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Another important way is to put your heart into what you can control.",
+   "key": "22d7522e",
+   "text": "Another important way is to put your heart into what you can control.",
+   "file": "audio/s/jn-9-zhongkao-2026/22d7522e.opus",
+   "ps": "ənˈʌðəɹ ɪmpˈɔɹtᵊnt wˈA ɪz tə pˌʊt jʊɹ hˈɑɹt ˈɪntu wˌʌt ju kæn kəntɹˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "In life, it's easy to get worried about what you can't master.",
+   "key": "5d3b320b",
+   "text": "In life, it's easy to get worried about what you can't master.",
+   "file": "audio/s/jn-9-zhongkao-2026/5d3b320b.opus",
+   "ps": "ɪn lˈIf , ɪts ˈizi tə ɡɛt wˈɜɹid əbˈWt wˌʌt ju kˈænt mˈæstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "So why not focus on the things you can do?",
+   "key": "1f306df0",
+   "text": "So why not focus on the things you can do?",
+   "file": "audio/s/jn-9-zhongkao-2026/1f306df0.opus",
+   "ps": "sˌO wˌI nˌɑt fˈOkəs ˌɔn ðə θˈɪŋz ju kæn dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "That can help you keep going rather than feeling helpless.",
+   "key": "1c89ca90",
+   "text": "That can help you keep going rather than feeling helpless.",
+   "file": "audio/s/jn-9-zhongkao-2026/1c89ca90.opus",
+   "ps": "ðˈæt kæn hˈɛlp ju kˈip ɡˈOɪŋ ɹˈæðəɹ ðən fˈilɪŋ hˈɛlpləs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Think of challenges as locked doors: staring at the door won't open it, but looking for the key—through your actions—just might.",
+   "key": "af2ccaa0",
+   "text": "Think of challenges as locked doors: staring at the door won't open it, but looking for the key, through your actions, just might.",
+   "file": "audio/s/jn-9-zhongkao-2026/af2ccaa0.opus",
+   "ps": "θˈɪŋk ʌv ʧˈælənʤᵻz æz lˈɑkt dˈɔɹz : stˈɛɹɪŋ æt ðə dˈɔɹ wOnt ˈOpᵊn ɪt , bˌʌt lˈʊkɪŋ fɔɹ ðə kˈi , θɹu jʊɹ ˈækʃənz , ʤˈʌst mˌIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Your mindset (思维模式) also plays a big role in how you face challenges.",
+   "key": "d5c38de9",
+   "text": "Your mindset also plays a big role in how you face challenges.",
+   "file": "audio/s/jn-9-zhongkao-2026/d5c38de9.opus",
+   "ps": "jˌʊɹ mˈIndsˌɛt ˈɔlsO plˈAz ɐ bˈɪɡ ɹˈOl ɪn hˌW ju fˈAs ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Developing a growth mindset makes you believe that your abilities can improve through effort.",
+   "key": "f65c7e71",
+   "text": "Developing a growth mindset makes you believe that your abilities can improve through effort.",
+   "file": "audio/s/jn-9-zhongkao-2026/f65c7e71.opus",
+   "ps": "dəvˈɛləpɪŋ ɐ ɡɹˈOθ mˈIndsˌɛt mˌAks ju bəlˈiv ðæt jʊɹ əbˈɪləTiz kæn ɪmpɹˈuv θɹu ˈɛfəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "With this thinking pattern, difficulties will lead to progress.",
+   "key": "260948d2",
+   "text": "With this thinking pattern, difficulties will lead to progress.",
+   "file": "audio/s/jn-9-zhongkao-2026/260948d2.opus",
+   "ps": "wˌɪð ðɪs θˈɪŋkɪŋ pˈæTəɹn , dˈɪfəkəltiz wɪl lˈid tə pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Accept that they are a normal part of life, and you can face them more bravely and actively.",
+   "key": "bf80e833",
+   "text": "Accept that they are a normal part of life, and you can face them more bravely and actively.",
+   "file": "audio/s/jn-9-zhongkao-2026/bf80e833.opus",
+   "ps": "æksˈɛpt ðæt ðA ɑɹ ɐ nˈɔɹmᵊl pˈɑɹt ʌv lˈIf , ænd ju kæn fˈAs ðˌɛm mˈɔɹ bɹˈAvli ænd ˈæktəvli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Remember, you have the ability to overcome challenges in life.",
+   "key": "adbbcaf8",
+   "text": "Remember, you have the ability to overcome challenges in life.",
+   "file": "audio/s/jn-9-zhongkao-2026/adbbcaf8.opus",
+   "ps": "ɹəmˈɛmbəɹ , ju hæv ði əbˈɪləTi tʊ ˌOvəɹkˈʌm ʧˈælənʤᵻz ɪn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "By staying calm and focused, you can deal with even the most difficult situations with confidence and strength.",
+   "key": "ec66a9aa",
+   "text": "By staying calm and focused, you can deal with even the most difficult situations with confidence and strength.",
+   "file": "audio/s/jn-9-zhongkao-2026/ec66a9aa.opus",
+   "ps": "bˌI stˈAɪŋ kˈɑm ænd fˈOkəst , ju kæn dˈil wɪð ˈivən ðə mˈOst dˈɪfəkəlt sˌɪʧəwˈAʃənz wɪð kˈɑnfədᵊns ænd stɹˈɛŋθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David & Ms. Li at the Smart Library",
+   "key": "24a17618",
+   "text": "David and Ms. Li at the Smart Library.",
+   "file": "audio/s/jn-9-zhongkao-2026/24a17618.opus",
+   "ps": "dˈAvəd ænd mˈɪz lˈi æt ðə smˈɑɹt lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: Good morning, Ms. Li. I'd like to borrow some books, but I don't know how. Could you help me?",
+   "key": "46e2f7c9",
+   "text": "David: Good morning, Ms. Li. I'd like to borrow some books, but I don't know how. Could you help me?",
+   "file": "audio/s/jn-9-zhongkao-2026/46e2f7c9.opus",
+   "ps": "dˈAvəd : ɡˈʊd mˈɔɹnɪŋ , mˈɪz lˈi . ˌId lˈIk tə bˈɑɹO sˌʌm bˈʊks , bˌʌt ˌI dˈOnt nˈO hˌW . kˌʊd ju hˈɛlp mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "key": "df010514",
+   "text": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "file": "audio/s/jn-9-zhongkao-2026/df010514.opus",
+   "ps": "mˈɪz lˈi : ʃˈʊɹ . jˌu kæn tɹˈI ðɪs smˈɑɹt bˈʊk bˈɑɹəwɪŋ ænd ɹᵻtˈɜɹnɪŋ sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: Sounds cool! How does it work?",
+   "key": "7e9641e1",
+   "text": "David: Sounds cool! How does it work?",
+   "file": "audio/s/jn-9-zhongkao-2026/7e9641e1.opus",
+   "ps": "dˈAvəd : sˈWndz kˈul ! hˌW dˈʌz ɪt wˈɜɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Ms. Li: The robot in the self-service area can help scan (扫描) your library card and the book you'd like to borrow.",
+   "key": "205f5583",
+   "text": "Ms. Li: The robot in the self-service area can help scan your library card and the book you'd like to borrow.",
+   "file": "audio/s/jn-9-zhongkao-2026/205f5583.opus",
+   "ps": "mˈɪz lˈi : ðə ɹˈObˌɑt ɪn ðə sˌɛlfsˈɜɹvəs ˈɛɹiə kæn hˈɛlp skˈæn jʊɹ lˈIbɹˌɛɹi kˈɑɹd ænd ðə bˈʊk jud lˈIk tə bˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: Great! Then what about returning?",
+   "key": "38fcd9dc",
+   "text": "David: Great! Then what about returning?",
+   "file": "audio/s/jn-9-zhongkao-2026/38fcd9dc.opus",
+   "ps": "dˈAvəd : ɡɹˈAt ! ðˈɛn wˌʌt əbˈWt ɹᵻtˈɜɹnɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Ms. Li: Just put your book right here. And the robot can work it out for you.",
+   "key": "e54ef345",
+   "text": "Ms. Li: Just put your book right here. And the robot can work it out for you.",
+   "file": "audio/s/jn-9-zhongkao-2026/e54ef345.opus",
+   "ps": "mˈɪz lˈi : ʤˈʌst pˌʊt jʊɹ bˈʊk ɹˈIt hˈɪɹ . ˌænd ðə ɹˈObˌɑt kæn wˈɜɹk ɪt ˈWt fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: Wow, that's more convenient! By the way, can I borrow three books at a time?",
+   "key": "1671b8a5",
+   "text": "David: Wow, that's more convenient! By the way, can I borrow three books at a time?",
+   "file": "audio/s/jn-9-zhongkao-2026/1671b8a5.opus",
+   "ps": "dˈAvəd : wˈW , ðˈæts mˈɔɹ kənvˈinjənt ! bˌI ðə wˈA , kæn ˌI bˈɑɹO θɹˈi bˈʊks æt ɐ tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Ms. Li: Of course. And you can keep them for two weeks.",
+   "key": "66b3fdd7",
+   "text": "Ms. Li: Of course. And you can keep them for two weeks.",
+   "file": "audio/s/jn-9-zhongkao-2026/66b3fdd7.opus",
+   "ps": "mˈɪz lˈi : ˌʌv kˈɔɹs . ˌænd ju kæn kˈip ðˌɛm fɔɹ tˈu wˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: That should be enough for me. But what if I'm late returning?",
+   "key": "ec68c47f",
+   "text": "David: That should be enough for me. But what if I'm late returning?",
+   "file": "audio/s/jn-9-zhongkao-2026/ec68c47f.opus",
+   "ps": "dˈAvəd : ðˈæt ʃˌʊd bi ɪnˈʌf fɔɹ mˌi . bˌʌt wˌʌt ɪf ˌIm lˈAt ɹᵻtˈɜɹnɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Ms. Li: Don't worry. It won't happen. You will get a message from the system early.",
+   "key": "5785345b",
+   "text": "Ms. Li: Don't worry. It won't happen. You will get a message from the system early.",
+   "file": "audio/s/jn-9-zhongkao-2026/5785345b.opus",
+   "ps": "mˈɪz lˈi : dˈOnt wˈɜɹi . ˌɪt wOnt hˈæpən . jˌu wɪl ɡɛt ɐ mˈɛsɪʤ fɹʌm ðə sˈɪstəm ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "David: Perfect! That's really helpful!",
+   "key": "68a49faa",
+   "text": "David: Perfect! That's really helpful!",
+   "file": "audio/s/jn-9-zhongkao-2026/68a49faa.opus",
+   "ps": "dˈAvəd : pˈɜɹfəkt ! ðˈæts ɹˈiᵊli hˈɛlpfᵊl !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Being Alone Doesn't Mean Being Lonely",
+   "key": "63c04f98",
+   "text": "Being Alone Doesn't Mean Being Lonely.",
+   "file": "audio/s/jn-9-zhongkao-2026/63c04f98.opus",
+   "ps": "bˈiɪŋ əlˈOn dˈʌzᵊnt mˈin bˈiɪŋ lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When I was a child, being alone never made me afraid.",
+   "key": "4b76d5a6",
+   "text": "When I was a child, being alone never made me afraid.",
+   "file": "audio/s/jn-9-zhongkao-2026/4b76d5a6.opus",
+   "ps": "wˌɛn ˌI wʌz ɐ ʧˈIld , bˈiɪŋ əlˈOn nˈɛvəɹ mˌAd mˌi əfɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "During summer vacations, I often stayed with my grandparents in another city.",
+   "key": "55c5f10c",
+   "text": "During summer vacations, I often stayed with my grandparents in another city.",
+   "file": "audio/s/jn-9-zhongkao-2026/55c5f10c.opus",
+   "ps": "dˈʊɹɪŋ sˈʌməɹ vAkˈAʃənz , ˌI ˈɔfᵊn stˈAd wɪð mI ɡɹˈændpˌɛɹənts ɪn ənˈʌðəɹ sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To me, every corner seemed to hide a surprise.",
+   "key": "2536309e",
+   "text": "To me, every corner seemed to hide a surprise.",
+   "file": "audio/s/jn-9-zhongkao-2026/2536309e.opus",
+   "ps": "tə mˌi , ˈɛvəɹi kˈɔɹnəɹ sˈimd tə hˈId ɐ səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I enjoyed walking through quiet streets and discovering something new on my own.",
+   "key": "fbaba05b",
+   "text": "I enjoyed walking through quiet streets and discovering something new on my own.",
+   "file": "audio/s/jn-9-zhongkao-2026/fbaba05b.opus",
+   "ps": "ˌI ɪnʤˈYd wˈɔkɪŋ θɹu kwˈIət stɹˈits ænd dɪskˈʌvəɹɪŋ sˈʌmθˌɪŋ nˈu ˌɔn mI ˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At that time, nothing was better than spending time alone.",
+   "key": "e5fb2e45",
+   "text": "At that time, nothing was better than spending time alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/e5fb2e45.opus",
+   "ps": "ˌæt ðˈæt tˈIm , nˈʌθɪŋ wʌz bˈɛTəɹ ðən spˈɛndɪŋ tˈIm əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But things changed after I entered university.",
+   "key": "8235f26d",
+   "text": "But things changed after I entered university.",
+   "file": "audio/s/jn-9-zhongkao-2026/8235f26d.opus",
+   "ps": "bˌʌt θˈɪŋz ʧˈAnʤd ˈæftəɹ ˌI ˈɛntəɹd jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My life became full of people and activities because there were always club meetings, sports games, and group dinners.",
+   "key": "05ee1526",
+   "text": "My life became full of people and activities because there were always club meetings, sports games, and group dinners.",
+   "file": "audio/s/jn-9-zhongkao-2026/05ee1526.opus",
+   "ps": "mˌI lˈIf bəkˈAm fˈʊl ʌv pˈipᵊl ænd æktˈɪvəTiz bəkˈʌz ðɛɹ wɜɹ ˈɔlwˌAz klˈʌb mˈiTɪŋz , spˈɔɹts ɡˈAmz , ænd ɡɹˈup dˈɪnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone around me seemed busy making friends and building connections, so I began to wonder if every moment should be spent with others.",
+   "key": "e39dafea",
+   "text": "Everyone around me seemed busy making friends and building connections, so I began to wonder if every moment should be spent with others.",
+   "file": "audio/s/jn-9-zhongkao-2026/e39dafea.opus",
+   "ps": "ˈɛvɹiwən əɹˈWnd mˌi sˈimd bˈɪzi mˈAkɪŋ fɹˈɛndz ænd bˈɪldɪŋ kənˈɛkʃənz , sˌO ˌI bəɡˈæn tə wˈʌndəɹ ɪf ˈɛvəɹi mˈOmᵊnt ʃˌʊd bi spˈɛnt wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At the same time, study pressure was growing.",
+   "key": "da603262",
+   "text": "At the same time, study pressure was growing.",
+   "file": "audio/s/jn-9-zhongkao-2026/da603262.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , stˈʌdi pɹˈɛʃəɹ wʌz ɡɹˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There were exams and worries about the future.",
+   "key": "d97d773b",
+   "text": "There were exams and worries about the future.",
+   "file": "audio/s/jn-9-zhongkao-2026/d97d773b.opus",
+   "ps": "ðˌɛɹ wɜɹ ɪɡzˈæmz ænd wˈɜɹiz əbˈWt ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In order to avoid facing these uneasy feelings alone, I even joined in activities that did not truly interest me.",
+   "key": "469f83c7",
+   "text": "In order to avoid facing these uneasy feelings alone, I even joined in activities that did not truly interest me.",
+   "file": "audio/s/jn-9-zhongkao-2026/469f83c7.opus",
+   "ps": "ɪn ˈɔɹdəɹ tʊ əvˈYd fˈAsɪŋ ðiz ˌʌnˈizi fˈilɪŋz əlˈOn , ˌI ˈivən ʤˈYnd ɪn æktˈɪvəTiz ðæt dˈɪd nˌɑt tɹˈuli ˈɪntɹəst mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Deep inside, a voice kept asking, \"Is this really what you want?\"",
+   "key": "9c66b69e",
+   "text": "Deep inside, a voice kept asking, \"Is this really what you want?\"",
+   "file": "audio/s/jn-9-zhongkao-2026/9c66b69e.opus",
+   "ps": "dˈip ɪnsˈId , ɐ vˈYs kˈɛpt ˈæskɪŋ , “ ˌɪz ðɪs ɹˈiᵊli wˌʌt ju wˈɑnt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But I didn't care about it because I thought staying with others would make me happier.",
+   "key": "f200069a",
+   "text": "But I didn't care about it because I thought staying with others would make me happier.",
+   "file": "audio/s/jn-9-zhongkao-2026/f200069a.opus",
+   "ps": "bˌʌt ˌI dˈɪdᵊnt kˈɛɹ əbˈWt ɪt bəkˈʌz ˌI θˈɔt stˈAɪŋ wɪð ˈʌðəɹz wʊd mˌAk mˌi hˈæpiəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Things got different again during my third year at university.",
+   "key": "ba85fcdf",
+   "text": "Things got different again during my third year at university.",
+   "file": "audio/s/jn-9-zhongkao-2026/ba85fcdf.opus",
+   "ps": "θˈɪŋz ɡɑt dˈɪfəɹənt əɡˈɛn dˈʊɹɪŋ mI θˈɜɹd jˈɪɹ æt jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "During the internship (实习期), I had to go on business alone.",
+   "key": "439e8b98",
+   "text": "During the internship, I had to go on business alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/439e8b98.opus",
+   "ps": "dˈʊɹɪŋ ði ˈɪntˌɜɹnʃˌɪp , ˌI hæd tə ɡˌO ˌɔn bˈɪznəs əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I was busy working in the daytime, while I enjoyed every evening freely listening to music, reading a book, or just looking at the stars for a while.",
+   "key": "2f7908e3",
+   "text": "I was busy working in the daytime, while I enjoyed every evening freely listening to music, reading a book, or just looking at the stars for a while.",
+   "file": "audio/s/jn-9-zhongkao-2026/2f7908e3.opus",
+   "ps": "ˌI wʌz bˈɪzi wˈɜɹkɪŋ ɪn ðə dˈAtˌIm , wˌIl ˌI ɪnʤˈYd ˈɛvəɹi ˈivnɪŋ fɹˈili lˈɪsənɪŋ tə mjˈuzɪk , ɹˈidɪŋ ɐ bˈʊk , ɔɹ ʤˈʌst lˈʊkɪŋ æt ðə stˈɑɹz fɔɹ ɐ wˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I suddenly realized this was the first time that I had spent my time alone since university.",
+   "key": "44769fc2",
+   "text": "I suddenly realized this was the first time that I had spent my time alone since university.",
+   "file": "audio/s/jn-9-zhongkao-2026/44769fc2.opus",
+   "ps": "ˌI sˈʌdᵊnli ɹˈiəlˌIzd ðɪs wʌz ðə fˈɜɹst tˈIm ðæt ˌI hæd spˈɛnt mI tˈIm əlˈOn sˈɪns jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "And I really loved it!",
+   "key": "b49de0c8",
+   "text": "And I really loved it!",
+   "file": "audio/s/jn-9-zhongkao-2026/b49de0c8.opus",
+   "ps": "ˌænd ˌI ɹˈiᵊli lˈʌvd ɪt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "What I have experienced helps me understand being alone doesn't mean being lonely.",
+   "key": "3edd91fd",
+   "text": "What I have experienced helps me understand being alone doesn't mean being lonely.",
+   "file": "audio/s/jn-9-zhongkao-2026/3edd91fd.opus",
+   "ps": "wˌʌt ˌI hæv ɪkspˈɪɹiənst hˈɛlps mˌi ˌʌndəɹstˈænd bˈiɪŋ əlˈOn dˈʌzᵊnt mˈin bˈiɪŋ lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Instead, it gives us a chance to listen to our hearts and better understand ourselves.",
+   "key": "c99dc384",
+   "text": "Instead, it gives us a chance to listen to our hearts and better understand ourselves.",
+   "file": "audio/s/jn-9-zhongkao-2026/c99dc384.opus",
+   "ps": "ɪnstˈɛd , ɪt ɡˈɪvz ˌʌs ɐ ʧˈæns tə lˈɪsᵊn tʊ ˌWəɹ hˈɑɹts ænd bˈɛTəɹ ˌʌndəɹstˈænd Wɹsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Now I still value friends and family, but the belief of being the person I really want to be leads me to find peace, courage, and confidence.",
+   "key": "657dbe9e",
+   "text": "Now I still value friends and family, but the belief of being the person I really want to be leads me to find peace, courage, and confidence.",
+   "file": "audio/s/jn-9-zhongkao-2026/657dbe9e.opus",
+   "ps": "nˈW ˌI stˈɪl vˈælju fɹˈɛndz ænd fˈæmᵊli , bˌʌt ðə bəlˈif ʌv bˈiɪŋ ðə pˈɜɹsᵊn ˌI ɹˈiᵊli wˈɑnt tə bi lˈidz mˌi tə fˈInd pˈis , kˈɜɹɪʤ , ænd kˈɑnfədᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Chinese Gardens: Unity Between Man and Nature",
+   "key": "bd3238b7",
+   "text": "Chinese Gardens: Unity Between Man and Nature.",
+   "file": "audio/s/jn-9-zhongkao-2026/bd3238b7.opus",
+   "ps": "ʧˌInˈiz ɡˈɑɹdənz : jˈunəTi bətwˈin mˈæn ænd nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Gardens, usually places of beauty and nature, are loved by many people.",
+   "key": "6d717560",
+   "text": "Gardens, usually places of beauty and nature, are loved by many people.",
+   "file": "audio/s/jn-9-zhongkao-2026/6d717560.opus",
+   "ps": "ɡˈɑɹdənz , jˈuʒəwəli plˈAsᵻz ʌv bjˈuTi ænd nˈAʧəɹ , ɑɹ lˈʌvd bI mˈɛni pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Different from western gardens, Chinese ones are created to express the idea of \"the unity between man and nature\".",
+   "key": "3f41fa42",
+   "text": "Different from western gardens, Chinese ones are created to express the idea of \"the unity between man and nature\".",
+   "file": "audio/s/jn-9-zhongkao-2026/3f41fa42.opus",
+   "ps": "dˈɪfəɹənt fɹʌm wˈɛstəɹn ɡˈɑɹdənz , ʧˌInˈiz wˈʌnz ɑɹ kɹiˈATᵻd tʊ ɪkspɹˈɛs ði Idˈiə ʌv “ ðə jˈunəTi bətwˈin mˈæn ænd nˈAʧəɹ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "And the idea means that people should live together with nature in a peaceful way.",
+   "key": "b5c7da62",
+   "text": "And the idea means that people should live together with nature in a peaceful way.",
+   "file": "audio/s/jn-9-zhongkao-2026/b5c7da62.opus",
+   "ps": "ˌænd ði Idˈiə mˈinz ðæt pˈipᵊl ʃˌʊd lˈɪv təɡˈɛðəɹ wɪð nˈAʧəɹ ɪn ɐ pˈisfᵊl wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "With this idea, gardens in China certainly create pleasant environments.",
+   "key": "74acb105",
+   "text": "With this idea, gardens in China certainly create pleasant environments.",
+   "file": "audio/s/jn-9-zhongkao-2026/74acb105.opus",
+   "ps": "wˌɪð ðɪs Idˈiə , ɡˈɑɹdənz ɪn ʧˈInə sˈɜɹtnli kɹiˈAt plˈɛzᵊnt ənvˈIɹənmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Designers use water, stones, trees and traditional buildings to mix Chinese culture into nature.",
+   "key": "dd258fd6",
+   "text": "Designers use water, stones, trees and traditional buildings to mix Chinese culture into nature.",
+   "file": "audio/s/jn-9-zhongkao-2026/dd258fd6.opus",
+   "ps": "dəzˈInəɹz jˈuz wˈɔTəɹ , stˈOnz , tɹˈiz ænd tɹədˈɪʃᵊnəl bˈɪldɪŋz tə mˈɪks ʧˌInˈiz kˈʌlʧəɹ ˈɪntu nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Many gardens date back hundreds of years, but their beauty is admired today.",
+   "key": "2cee2965",
+   "text": "Many gardens date back hundreds of years, but their beauty is admired today.",
+   "file": "audio/s/jn-9-zhongkao-2026/2cee2965.opus",
+   "ps": "mˈɛni ɡˈɑɹdənz dˈAt bˈæk hˈʌndɹədz ʌv jˈɪɹz , bˌʌt ðɛɹ bjˈuTi ɪz ədmˈIəɹd tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Visitors lose themselves in the fascinating scenes and designs.",
+   "key": "22a676ab",
+   "text": "Visitors lose themselves in the fascinating scenes and designs.",
+   "file": "audio/s/jn-9-zhongkao-2026/22a676ab.opus",
+   "ps": "vˈɪzəTəɹz lˈuz ðəmsˈɛlvz ɪn ðə fˈæsənˌATɪŋ sˈinz ænd dəzˈInz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "While they are walking through the gardens, they often feel amazed.",
+   "key": "aceaa217",
+   "text": "While they are walking through the gardens, they often feel amazed.",
+   "file": "audio/s/jn-9-zhongkao-2026/aceaa217.opus",
+   "ps": "wˌIl ðA ɑɹ wˈɔkɪŋ θɹu ðə ɡˈɑɹdənz , ðA ˈɔfᵊn fˈil əmˈAzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Chinese gardens have carried the spirit to many countries over the years.",
+   "key": "5884798b",
+   "text": "Chinese gardens have carried the spirit to many countries over the years.",
+   "file": "audio/s/jn-9-zhongkao-2026/5884798b.opus",
+   "ps": "ʧˌInˈiz ɡˈɑɹdənz hæv kˈɛɹid ðə spˈɪɹət tə mˈɛni kˈʌntɹiz ˈOvəɹ ðə jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "For example, to show the wonders of Chinese culture, Chinese experts helped build a Chinese-style garden named Ming Xuan in the Metropolitan Museum of Art in New York, and another Chinese garden was created in Paris as well.",
+   "key": "dd53801b",
+   "text": "For example, to show the wonders of Chinese culture, Chinese experts helped build a Chinese-style garden named Ming Xuan in the Metropolitan Museum of Art in New York, and another Chinese garden was created in Paris as well.",
+   "file": "audio/s/jn-9-zhongkao-2026/dd53801b.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , tə ʃˈO ðə wˈʌndəɹz ʌv ʧˌInˈiz kˈʌlʧəɹ , ʧˌInˈiz ˈɛkspˌɜɹts hˈɛlpt bˈɪld ɐ ʧˌInˈizstˌIl ɡˈɑɹdən nˈAmd mˈiŋ ʃwˈɛn ɪn ðə mˌɛtɹəpˈɑlətᵊn mjuzˈiəm ʌv ˈɑɹt ɪn nˈu jˈɔɹk , ænd ənˈʌðəɹ ʧˌInˈiz ɡˈɑɹdən wʌz kɹiˈATᵻd ɪn pˈɛɹəs æz wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Nowadays, Chinese gardens are regarded as symbols of beauty and wisdom.",
+   "key": "852b5492",
+   "text": "Nowadays, Chinese gardens are regarded as symbols of beauty and wisdom.",
+   "file": "audio/s/jn-9-zhongkao-2026/852b5492.opus",
+   "ps": "nˈWədˌAz , ʧˌInˈiz ɡˈɑɹdənz ɑɹ ɹəɡˈɑɹdᵻd æz sˈɪmbᵊlz ʌv bjˈuTi ænd wˈɪzdəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "More than 60 Chinese gardens can be found in over 40 countries, which makes it possible for more people to enjoy much greener cities in their own countries.",
+   "key": "27f82164",
+   "text": "More than 60 Chinese gardens can be found in over 40 countries, which makes it possible for more people to enjoy much greener cities in their own countries.",
+   "file": "audio/s/jn-9-zhongkao-2026/27f82164.opus",
+   "ps": "mˈɔɹ ðən sˈɪksti ʧˌInˈiz ɡˈɑɹdənz kæn bi fˈWnd ɪn ˈOvəɹ fˈɔɹTi kˈʌntɹiz , wˌɪʧ mˌAks ɪt pˈɑsəbᵊl fɔɹ mˈɔɹ pˈipᵊl tʊ ɪnʤˈY mˈʌʧ ɡɹˈinəɹ sˈɪTiz ɪn ðɛɹ ˈOn kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Dear Dennis,",
+   "key": "6af69fb8",
+   "text": "Dear Dennis.",
+   "file": "audio/s/jn-9-zhongkao-2026/6af69fb8.opus",
+   "ps": "dˈɪɹ dˈɛnɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "How's it going?",
+   "key": "f6960d57",
+   "text": "How's it going?",
+   "file": "audio/s/jn-9-zhongkao-2026/f6960d57.opus",
+   "ps": "hˌWz ɪt ɡˈOɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Glad to receive your e-mail.",
+   "key": "ff44883d",
+   "text": "Glad to receive your e-mail.",
+   "file": "audio/s/jn-9-zhongkao-2026/ff44883d.opus",
+   "ps": "ɡlˈæd tə ɹəsˈiv jʊɹ ˈimˌAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+   "key": "0b2ed033",
+   "text": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+   "file": "audio/s/jn-9-zhongkao-2026/0b2ed033.opus",
+   "ps": "ˌIm ɹˈITɪŋ tə tˈɛl ju sˈʌmθˌɪŋ əbˈWt ðə fˈOTOz tˈITᵊld “ ʧˈæmpiənz hˈænd ɪn hˈænd ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "It happened during the girls' 800-meter race at our spring sports meeting.",
+   "key": "1eacb378",
+   "text": "It happened during the girls' 800-meter race at our spring sports meeting.",
+   "file": "audio/s/jn-9-zhongkao-2026/1eacb378.opus",
+   "ps": "ˌɪt hˈæpənd dˈʊɹɪŋ ðə ɡˈɜɹlz ˈAt hˈʌndɹəd mˈiTəɹ ɹˈAs æt ˌWəɹ spɹˈɪŋ spˈɔɹts mˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "No. 152 was leading the race, with No. 245 close behind.",
+   "key": "3f64ed65",
+   "text": "number 152 was leading the race, with number 245 close behind.",
+   "file": "audio/s/jn-9-zhongkao-2026/3f64ed65.opus",
+   "ps": "nˈʌmbəɹ wˈʌn hˈʌndɹəd fˈɪfti tˈu wʌz lˈidɪŋ ðə ɹˈAs , wɪð nˈʌmbəɹ tˈu hˈʌndɹəd fˈɔɹTi fˈIv klˈOs bəhˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Unluckily, No. 152 suddenly fell over.",
+   "key": "63b3d7b9",
+   "text": "Unluckily, number 152 suddenly fell over.",
+   "file": "audio/s/jn-9-zhongkao-2026/63b3d7b9.opus",
+   "ps": "ˌʌnlˈʌkəli , nˈʌmbəɹ wˈʌn hˈʌndɹəd fˈɪfti tˈu sˈʌdᵊnli fˈɛl ˈOvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Instead of running past her, No. 245 stopped at once.",
+   "key": "9039f02d",
+   "text": "Instead of running past her, number 245 stopped at once.",
+   "file": "audio/s/jn-9-zhongkao-2026/9039f02d.opus",
+   "ps": "ɪnstˈɛd ʌv ɹˈʌnɪŋ pˈæst hˌɜɹ , nˈʌmbəɹ tˈu hˈʌndɹəd fˈɔɹTi fˈIv stˈɑpt æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "She held out her hand and pulled her up.",
+   "key": "73e03123",
+   "text": "She held out her hand and pulled her up.",
+   "file": "audio/s/jn-9-zhongkao-2026/73e03123.opus",
+   "ps": "ʃˌi hˈɛld ˈWt hɜɹ hˈænd ænd pˈʊld hɜɹ ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Supporting each other, they crossed the finishing line side by side.",
+   "key": "6f0430a7",
+   "text": "Supporting each other, they crossed the finishing line side by side.",
+   "file": "audio/s/jn-9-zhongkao-2026/6f0430a7.opus",
+   "ps": "səpˈɔɹTɪŋ ˈiʧ ˈʌðəɹ , ðA kɹˈɔst ðə fˈɪnɪʃɪŋ lˈIn sˈId bI sˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Everyone watching cheered for them.",
+   "key": "c7f86abe",
+   "text": "Everyone watching cheered for them.",
+   "file": "audio/s/jn-9-zhongkao-2026/c7f86abe.opus",
+   "ps": "ˈɛvɹiwən wˈɑʧɪŋ ʧˈɪɹd fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "The story moved me deeply.",
+   "key": "9f0872b5",
+   "text": "The story moved me deeply.",
+   "file": "audio/s/jn-9-zhongkao-2026/9f0872b5.opus",
+   "ps": "ðə stˈɔɹi mˈuvd mˌi dˈipli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+   "key": "74807da7",
+   "text": "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+   "file": "audio/s/jn-9-zhongkao-2026/74807da7.opus",
+   "ps": "tə mˌi , ɐ tɹˈu ʧˈæmpiən ɪz nˌɑt ʤˈʌst ðə fˈæstᵻst ɹˈʌnəɹ , bˌʌt ðə wˈʌn hˌu nˈɛvəɹ lˈivz ˈʌðəɹz bəhˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Winning matters, but kindness and friendship matter more.",
+   "key": "5107942e",
+   "text": "Winning matters, but kindness and friendship matter more.",
+   "file": "audio/s/jn-9-zhongkao-2026/5107942e.opus",
+   "ps": "wˈɪnɪŋ mˈæTəɹz , bˌʌt kˈIndnəs ænd fɹˈɛndʃˌɪp mˈæTəɹ mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "What do you think of the story?",
+   "key": "1da8cb4f",
+   "text": "What do you think of the story?",
+   "file": "audio/s/jn-9-zhongkao-2026/1da8cb4f.opus",
+   "ps": "wˌʌt dˈu ju θˈɪŋk ʌv ðə stˈɔɹi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Looking forward to your reply!",
+   "key": "32b936d6",
+   "text": "Looking forward to your reply!",
+   "file": "audio/s/jn-9-zhongkao-2026/32b936d6.opus",
+   "ps": "lˈʊkɪŋ fˈɔɹwəɹd tə jʊɹ ɹəplˈI !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-9-zhongkao-2026/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Li Hua",
+   "key": "adc1b640",
+   "text": "Li Hua.",
+   "file": "audio/s/jn-9-zhongkao-2026/adc1b640.opus",
+   "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I took a camera with me when I walked through the quiet streets.",
+   "key": "c82e0f9c",
+   "text": "I took a camera with me when I walked through the quiet streets.",
+   "file": "audio/s/jn-9-zhongkao-2026/c82e0f9c.opus",
+   "ps": "ˌI tˈʊk ɐ kˈæməɹə wɪð mˌi wˌɛn ˌI wˈɔkt θɹu ðə kwˈIət stɹˈits ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandparents prepared a surprise for me on the first day of summer vacation.",
+   "key": "692f9cb9",
+   "text": "My grandparents prepared a surprise for me on the first day of summer vacation.",
+   "file": "audio/s/jn-9-zhongkao-2026/692f9cb9.opus",
+   "ps": "mˌI ɡɹˈændpˌɛɹənts pɹipˈɛɹd ɐ səɹpɹˈIz fɔɹ mˌi ˌɔn ðə fˈɜɹst dˈA ʌv sˈʌməɹ vAkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To tell the truth, I was never afraid of being alone.",
+   "key": "6ab394f7",
+   "text": "To tell the truth, I was never afraid of being alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/6ab394f7.opus",
+   "ps": "tə tˈɛl ðə tɹˈuθ , ˌI wʌz nˈɛvəɹ əfɹˈAd ʌv bˈiɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was a small store at the corner of the street.",
+   "key": "411d9867",
+   "text": "There was a small store at the corner of the street.",
+   "file": "audio/s/jn-9-zhongkao-2026/411d9867.opus",
+   "ps": "ðˌɛɹ wʌz ɐ smˈɔl stˈɔɹ æt ðə kˈɔɹnəɹ ʌv ðə stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I found something interesting on my way home.",
+   "key": "1c9aa65b",
+   "text": "I found something interesting on my way home.",
+   "file": "audio/s/jn-9-zhongkao-2026/1c9aa65b.opus",
+   "ps": "ˌI fˈWnd sˈʌmθˌɪŋ ˈɪntɹəstɪŋ ˌɔn mI wˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I didn't need anything but a good book that evening.",
+   "key": "11c6da97",
+   "text": "I didn't need anything but a good book that evening.",
+   "file": "audio/s/jn-9-zhongkao-2026/11c6da97.opus",
+   "ps": "ˌI dˈɪdᵊnt nˈid ˈɛniθˌɪŋ bˌʌt ɐ ɡˈʊd bˈʊk ðˈæt ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everything was new to me in that city.",
+   "key": "06575a15",
+   "text": "Everything was new to me in that city.",
+   "file": "audio/s/jn-9-zhongkao-2026/06575a15.opus",
+   "ps": "ˈɛvəɹiθˌɪŋ wʌz nˈu tə mˌi ɪn ðˈæt sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nothing is better than reading alone on a rainy day.",
+   "key": "eb1481c9",
+   "text": "Nothing is better than reading alone on a rainy day.",
+   "file": "audio/s/jn-9-zhongkao-2026/eb1481c9.opus",
+   "ps": "nˈʌθɪŋ ɪz bˈɛTəɹ ðən ɹˈidɪŋ əlˈOn ˌɔn ɐ ɹˈAni dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My life changed a lot after I left home.",
+   "key": "8f95034c",
+   "text": "My life changed a lot after I left home.",
+   "file": "audio/s/jn-9-zhongkao-2026/8f95034c.opus",
+   "ps": "mˌI lˈIf ʧˈAnʤd ɐ lˈɑt ˈæftəɹ ˌI lˈɛft hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I worked in another city during my third year.",
+   "key": "9a2c30da",
+   "text": "I worked in another city during my third year.",
+   "file": "audio/s/jn-9-zhongkao-2026/9a2c30da.opus",
+   "ps": "ˌI wˈɜɹkt ɪn ənˈʌðəɹ sˈɪTi dˈʊɹɪŋ mI θˈɜɹd jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I started my university life with many new friends.",
+   "key": "23464dd7",
+   "text": "I started my university life with many new friends.",
+   "file": "audio/s/jn-9-zhongkao-2026/23464dd7.opus",
+   "ps": "ˌI stˈɑɹTᵻd mI jˌunəvˈɜɹsəTi lˈIf wɪð mˈɛni nˈu fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He broke his phone and had no way to call his friends.",
+   "key": "e3fb58ab",
+   "text": "He broke his phone and had no way to call his friends.",
+   "file": "audio/s/jn-9-zhongkao-2026/e3fb58ab.opus",
+   "ps": "hˌi bɹˈOk hɪz fˈOn ænd hæd nˈO wˈA tə kˈɔl hɪz fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have four classes every morning at university.",
+   "key": "cb7f11b7",
+   "text": "We have four classes every morning at university.",
+   "file": "audio/s/jn-9-zhongkao-2026/cb7f11b7.opus",
+   "ps": "wˌi hæv fˈɔɹ klˈæsᵻz ˈɛvəɹi mˈɔɹnɪŋ æt jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She set two goals for her first year at university.",
+   "key": "756cea59",
+   "text": "She set two goals for her first year at university.",
+   "file": "audio/s/jn-9-zhongkao-2026/756cea59.opus",
+   "ps": "ʃˌi sˈɛt tˈu ɡˈOlz fɔɹ hɜɹ fˈɜɹst jˈɪɹ æt jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The club holds many activities, such as games and dinners.",
+   "key": "252e04a6",
+   "text": "The club holds many activities, such as games and dinners.",
+   "file": "audio/s/jn-9-zhongkao-2026/252e04a6.opus",
+   "ps": "ðə klˈʌb hˈOldz mˈɛni æktˈɪvəTiz , sˈʌʧ æz ɡˈAmz ænd dˈɪnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "During the holidays, I often stay at home and read.",
+   "key": "85cd968b",
+   "text": "During the holidays, I often stay at home and read.",
+   "file": "audio/s/jn-9-zhongkao-2026/85cd968b.opus",
+   "ps": "dˈʊɹɪŋ ðə hˈɑlədˌAz , ˌI ˈɔfᵊn stˈA æt hˈOm ænd ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All my roommates were out, so I had a quiet evening.",
+   "key": "1c0c81b9",
+   "text": "All my roommates were out, so I had a quiet evening.",
+   "file": "audio/s/jn-9-zhongkao-2026/1c0c81b9.opus",
+   "ps": "ˈɔl mI ɹˈummˌAts wɜɹ ˈWt , sˌO ˌI hæd ɐ kwˈIət ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I was alone, but I was not sad.",
+   "key": "e189e9a0",
+   "text": "I was alone, but I was not sad.",
+   "file": "audio/s/jn-9-zhongkao-2026/e189e9a0.opus",
+   "ps": "ˌI wʌz əlˈOn , bˌʌt ˌI wʌz nˌɑt sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can join the club or stay in your room.",
+   "key": "96287658",
+   "text": "You can join the club or stay in your room.",
+   "file": "audio/s/jn-9-zhongkao-2026/96287658.opus",
+   "ps": "jˌu kæn ʤˈYn ðə klˈʌb ɔɹ stˈA ɪn jʊɹ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I stayed at home because I wanted to be alone.",
+   "key": "0e0a4bf3",
+   "text": "I stayed at home because I wanted to be alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/0e0a4bf3.opus",
+   "ps": "ˌI stˈAd æt hˈOm bəkˈʌz ˌI wˈɑntᵻd tə bi əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was little space for a desk in my room.",
+   "key": "a815a34b",
+   "text": "There was little space for a desk in my room.",
+   "file": "audio/s/jn-9-zhongkao-2026/a815a34b.opus",
+   "ps": "ðˌɛɹ wʌz lˈɪTᵊl spˈAs fɔɹ ɐ dˈɛsk ɪn mI ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often take a walk when I am under pressure.",
+   "key": "2a13fa17",
+   "text": "I often take a walk when I am under pressure.",
+   "file": "audio/s/jn-9-zhongkao-2026/2a13fa17.opus",
+   "ps": "ˌI ˈɔfᵊn tˈAk ɐ wˈɔk wˌɛn ˌI ɐm ˈʌndəɹ pɹˈɛʃəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Never forget the power of a kind word.",
+   "key": "38fecdae",
+   "text": "Never forget the power of a kind word.",
+   "file": "audio/s/jn-9-zhongkao-2026/38fecdae.opus",
+   "ps": "nˈɛvəɹ fəɹɡˈɛt ðə pˈWəɹ ʌv ɐ kˈInd wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She has a great interest in music and reading.",
+   "key": "93eabeea",
+   "text": "She has a great interest in music and reading.",
+   "file": "audio/s/jn-9-zhongkao-2026/93eabeea.opus",
+   "ps": "ʃˌi hæz ɐ ɡɹˈAt ˈɪntɹəst ɪn mjˈuzɪk ænd ɹˈidɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I sat by the window and read a book alone.",
+   "key": "6f7d4d2a",
+   "text": "I sat by the window and read a book alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/6f7d4d2a.opus",
+   "ps": "ˌI sˈæt bI ðə wˈɪndO ænd ɹˈɛd ɐ bˈʊk əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I put my books on the desk and began to study.",
+   "key": "bc4ef822",
+   "text": "I put my books on the desk and began to study.",
+   "file": "audio/s/jn-9-zhongkao-2026/bc4ef822.opus",
+   "ps": "ˌI pˌʊt mI bˈʊks ˌɔn ðə dˈɛsk ænd bəɡˈæn tə stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I read a book about life at university.",
+   "key": "9fe03ce4",
+   "text": "I read a book about life at university.",
+   "file": "audio/s/jn-9-zhongkao-2026/9fe03ce4.opus",
+   "ps": "ˌI ɹˈɛd ɐ bˈʊk əbˈWt lˈIf æt jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was no one else in the library that evening.",
+   "key": "15e97382",
+   "text": "There was no one else in the library that evening.",
+   "file": "audio/s/jn-9-zhongkao-2026/15e97382.opus",
+   "ps": "ðˌɛɹ wʌz nˈO wˈʌn ˈɛls ɪn ðə lˈIbɹˌɛɹi ðˈæt ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He seldom spends his evenings alone in his room.",
+   "key": "d1fe24b1",
+   "text": "He seldom spends his evenings alone in his room.",
+   "file": "audio/s/jn-9-zhongkao-2026/d1fe24b1.opus",
+   "ps": "hˌi sˈɛldəm spˈɛndz hɪz ˈivnɪŋz əlˈOn ɪn hɪz ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I only wanted a quiet place to read.",
+   "key": "7f6e6b18",
+   "text": "I only wanted a quiet place to read.",
+   "file": "audio/s/jn-9-zhongkao-2026/7f6e6b18.opus",
+   "ps": "ˌI ˈOnli wˈɑntᵻd ɐ kwˈIət plˈAs tə ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I never felt afraid when I was alone.",
+   "key": "4891391b",
+   "text": "I never felt afraid when I was alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/4891391b.opus",
+   "ps": "ˌI nˈɛvəɹ fˈɛlt əfɹˈAd wˌɛn ˌI wʌz əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He joined every club, and even went to parties he didn't like.",
+   "key": "4fe49b20",
+   "text": "He joined every club, and even went to parties he didn't like.",
+   "file": "audio/s/jn-9-zhongkao-2026/4fe49b20.opus",
+   "ps": "hˌi ʤˈYnd ˈɛvəɹi klˈʌb , ænd ˈivən wˈɛnt tə pˈɑɹTiz hi dˈɪdᵊnt lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Good friends care about each other's feelings.",
+   "key": "0c5e43c5",
+   "text": "Good friends care about each other's feelings.",
+   "file": "audio/s/jn-9-zhongkao-2026/0c5e43c5.opus",
+   "ps": "ɡˈʊd fɹˈɛndz kˈɛɹ əbˈWt ˈiʧ ˈʌðəɹz fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often look for a quiet place to study.",
+   "key": "7af6c036",
+   "text": "I often look for a quiet place to study.",
+   "file": "audio/s/jn-9-zhongkao-2026/7af6c036.opus",
+   "ps": "ˌI ˈɔfᵊn lˈʊk fɔɹ ɐ kwˈIət plˈAs tə stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I hope to hear from my grandparents soon.",
+   "key": "fc988be1",
+   "text": "I hope to hear from my grandparents soon.",
+   "file": "audio/s/jn-9-zhongkao-2026/fc988be1.opus",
+   "ps": "ˌI hˈOp tə hˈɪɹ fɹʌm mI ɡɹˈændpˌɛɹənts sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These quiet hours after dinner belong to me.",
+   "key": "0f1bbda3",
+   "text": "These quiet hours after dinner belong to me.",
+   "file": "audio/s/jn-9-zhongkao-2026/0f1bbda3.opus",
+   "ps": "ðˌiz kwˈIət ˈWəɹz ˈæftəɹ dˈɪnəɹ bəlˈɔŋ tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "On a clear night, you can see the stars clearly.",
+   "key": "15b8c4c4",
+   "text": "On a clear night, you can see the stars clearly.",
+   "file": "audio/s/jn-9-zhongkao-2026/15b8c4c4.opus",
+   "ps": "ˌɔn ɐ klˈɪɹ nˈIt , ju kæn sˈi ðə stˈɑɹz klˈɪɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At weekends, I can read and listen to music freely.",
+   "key": "276980ea",
+   "text": "At weekends, I can read and listen to music freely.",
+   "file": "audio/s/jn-9-zhongkao-2026/276980ea.opus",
+   "ps": "ˌæt wˈikˌɛndz , ˌI kæn ɹˈid ænd lˈɪsᵊn tə mjˈuzɪk fɹˈili ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You should spend your free time wisely.",
+   "key": "5f8f1396",
+   "text": "You should spend your free time wisely.",
+   "file": "audio/s/jn-9-zhongkao-2026/5f8f1396.opus",
+   "ps": "jˌu ʃˌʊd spˈɛnd jʊɹ fɹˈi tˈIm wˈIzli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After work, I went directly back to the hotel.",
+   "key": "412494da",
+   "text": "After work, I went directly back to the hotel.",
+   "file": "audio/s/jn-9-zhongkao-2026/412494da.opus",
+   "ps": "ˈæftəɹ wˈɜɹk , ˌI wˈɛnt dəɹˈɛktli bˈæk tə ðə hOtˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I regretted wasting so much time at parties.",
+   "key": "5e7d32b4",
+   "text": "I regretted wasting so much time at parties.",
+   "file": "audio/s/jn-9-zhongkao-2026/5e7d32b4.opus",
+   "ps": "ˌI ɹəɡɹˈɛTᵻd wˈAstɪŋ sˌO mˈʌʧ tˈIm æt pˈɑɹTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She guessed that I wanted to be alone.",
+   "key": "4bd71c85",
+   "text": "She guessed that I wanted to be alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/4bd71c85.opus",
+   "ps": "ʃˌi ɡˈɛst ðæt ˌI wˈɑntᵻd tə bi əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I doubted if he really enjoyed the party.",
+   "key": "2d83d3f9",
+   "text": "I doubted if he really enjoyed the party.",
+   "file": "audio/s/jn-9-zhongkao-2026/2d83d3f9.opus",
+   "ps": "ˌI dˈWTᵻd ɪf hi ɹˈiᵊli ɪnʤˈYd ðə pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I suddenly realized that I had left my key at home.",
+   "key": "9c5270cb",
+   "text": "I suddenly realized that I had left my key at home.",
+   "file": "audio/s/jn-9-zhongkao-2026/9c5270cb.opus",
+   "ps": "ˌI sˈʌdᵊnli ɹˈiəlˌIzd ðæt ˌI hæd lˈɛft mI kˈi æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I felt tired after a day of meetings.",
+   "key": "6d7a26ad",
+   "text": "I felt tired after a day of meetings.",
+   "file": "audio/s/jn-9-zhongkao-2026/6d7a26ad.opus",
+   "ps": "ˌI fˈɛlt tˈIəɹd ˈæftəɹ ɐ dˈA ʌv mˈiTɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She lives alone, but she never feels lonely.",
+   "key": "d016277e",
+   "text": "She lives alone, but she never feels lonely.",
+   "file": "audio/s/jn-9-zhongkao-2026/d016277e.opus",
+   "ps": "ʃˌi lˈɪvz əlˈOn , bˌʌt ʃi nˈɛvəɹ fˈilz lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Spending time alone made me a strong person.",
+   "key": "25b52b1f",
+   "text": "Spending time alone made me a strong person.",
+   "file": "audio/s/jn-9-zhongkao-2026/25b52b1f.opus",
+   "ps": "spˈɛndɪŋ tˈIm əlˈOn mˌAd mˌi ɐ stɹˈɔŋ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My new classmates were friendly to me.",
+   "key": "3fe94856",
+   "text": "My new classmates were friendly to me.",
+   "file": "audio/s/jn-9-zhongkao-2026/3fe94856.opus",
+   "ps": "mˌI nˈu klˈæsmˌAts wɜɹ fɹˈɛndli tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The teacher's kind words warmed our hearts that day.",
+   "key": "46e41f87",
+   "text": "The teacher's kind words warmed our hearts that day.",
+   "file": "audio/s/jn-9-zhongkao-2026/46e41f87.opus",
+   "ps": "ðə tˈiʧəɹz kˈInd wˈɜɹdz wˈɔɹmd ˌWəɹ hˈɑɹts ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We were happy with the results of the exam.",
+   "key": "cb3861fa",
+   "text": "We were happy with the results of the exam.",
+   "file": "audio/s/jn-9-zhongkao-2026/cb3861fa.opus",
+   "ps": "wˌi wɜɹ hˈæpi wɪð ðə ɹəzˈʌlts ʌv ði ɪɡzˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I have many sweet memories of my childhood.",
+   "key": "b3310ffd",
+   "text": "I have many sweet memories of my childhood.",
+   "file": "audio/s/jn-9-zhongkao-2026/b3310ffd.opus",
+   "ps": "ˌI hæv mˈɛni swˈit mˈɛməɹiz ʌv mI ʧˈIldhˌʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are many reasons for spending time alone.",
+   "key": "fc741414",
+   "text": "There are many reasons for spending time alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/fc741414.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ɹˈizᵊnz fɔɹ spˈɛndɪŋ tˈIm əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They greet each other with a smile every morning.",
+   "key": "c5c296db",
+   "text": "They greet each other with a smile every morning.",
+   "file": "audio/s/jn-9-zhongkao-2026/c5c296db.opus",
+   "ps": "ðˌA ɡɹˈit ˈiʧ ˈʌðəɹ wɪð ɐ smˈIl ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents often advise me to make more friends.",
+   "key": "c10c15cf",
+   "text": "My parents often advise me to make more friends.",
+   "file": "audio/s/jn-9-zhongkao-2026/c10c15cf.opus",
+   "ps": "mˌI pˈɛɹᵊnts ˈɔfᵊn ədvˈIz mˌi tə mˌAk mˈɔɹ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I value the time I spend with my family.",
+   "key": "6ed2e990",
+   "text": "I value the time I spend with my family.",
+   "file": "audio/s/jn-9-zhongkao-2026/6ed2e990.opus",
+   "ps": "ˌI vˈælju ðə tˈIm ˌI spˈɛnd wɪð mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can save a lot of time by planning well.",
+   "key": "3adfe702",
+   "text": "We can save a lot of time by planning well.",
+   "file": "audio/s/jn-9-zhongkao-2026/3adfe702.opus",
+   "ps": "wˌi kæn sˈAv ɐ lˈɑt ʌv tˈIm bI plˈænɪŋ wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is our duty to take care of our parents.",
+   "key": "c9c0ea6b",
+   "text": "It is our duty to take care of our parents.",
+   "file": "audio/s/jn-9-zhongkao-2026/c9c0ea6b.opus",
+   "ps": "ˌɪt ɪz ˌWəɹ dˈuTi tə tˈAk kˈɛɹ ʌv ˌWəɹ pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I found peace when I looked at the stars alone.",
+   "key": "2e0cc797",
+   "text": "I found peace when I looked at the stars alone.",
+   "file": "audio/s/jn-9-zhongkao-2026/2e0cc797.opus",
+   "ps": "ˌI fˈWnd pˈis wˌɛn ˌI lˈʊkt æt ðə stˈɑɹz əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Hard work is more important than luck.",
+   "key": "6f997c40",
+   "text": "Hard work is more important than luck.",
+   "file": "audio/s/jn-9-zhongkao-2026/6f997c40.opus",
+   "ps": "hˈɑɹd wˈɜɹk ɪz mˈɔɹ ɪmpˈɔɹtᵊnt ðən lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He cares more about happiness than fame.",
+   "key": "20cf4e47",
+   "text": "He cares more about happiness than fame.",
+   "file": "audio/s/jn-9-zhongkao-2026/20cf4e47.opus",
+   "ps": "hˌi kˈɛɹz mˈɔɹ əbˈWt hˈæpinəs ðən fˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You can sit here.",
+   "key": "5ec414e6",
+   "text": "You can sit here.",
+   "file": "audio/s/jn-9-zhongkao-2026/5ec414e6.opus",
+   "ps": "jˌu kæn sˈɪt hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You can take my seat.",
+   "key": "b3cde71c",
+   "text": "You can take my seat.",
+   "file": "audio/s/jn-9-zhongkao-2026/b3cde71c.opus",
+   "ps": "jˌu kæn tˈAk mI sˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Please sit here.",
+   "key": "52976a93",
+   "text": "Please sit here.",
+   "file": "audio/s/jn-9-zhongkao-2026/52976a93.opus",
+   "ps": "plˈiz sˈɪt hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How heavy is the elephant?",
+   "key": "61aa2b2f",
+   "text": "How heavy is the elephant?",
+   "file": "audio/s/jn-9-zhongkao-2026/61aa2b2f.opus",
+   "ps": "hˌW hˈɛvi ɪz ði ˈɛləfənt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the weight of the elephant?",
+   "key": "d11d70da",
+   "text": "What's the weight of the elephant?",
+   "file": "audio/s/jn-9-zhongkao-2026/d11d70da.opus",
+   "ps": "wˌʌts ðə wˈAt ʌv ði ˈɛləfənt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How much does the elephant weigh?",
+   "key": "50321096",
+   "text": "How much does the elephant weigh?",
+   "file": "audio/s/jn-9-zhongkao-2026/50321096.opus",
+   "ps": "hˌW mˈʌʧ dˈʌz ði ˈɛləfənt wˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is making a lantern.",
+   "key": "58c21f0f",
+   "text": "She is making a lantern.",
+   "file": "audio/s/jn-9-zhongkao-2026/58c21f0f.opus",
+   "ps": "ʃˌi ɪz mˈAkɪŋ ɐ lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Lucy is making a lantern.",
+   "key": "acd9ff6a",
+   "text": "Lucy is making a lantern.",
+   "file": "audio/s/jn-9-zhongkao-2026/acd9ff6a.opus",
+   "ps": "lˈusi ɪz mˈAkɪŋ ɐ lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is making a red lantern.",
+   "key": "6d1d7432",
+   "text": "She is making a red lantern.",
+   "file": "audio/s/jn-9-zhongkao-2026/6d1d7432.opus",
+   "ps": "ʃˌi ɪz mˈAkɪŋ ɐ ɹˈɛd lˈæntəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I fed the ducks.",
+   "key": "f5e77434",
+   "text": "I fed the ducks.",
+   "file": "audio/s/jn-9-zhongkao-2026/f5e77434.opus",
+   "ps": "ˌI fˈɛd ðə dˈʌks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I fed two ducks.",
+   "key": "f45b96f3",
+   "text": "I fed two ducks.",
+   "file": "audio/s/jn-9-zhongkao-2026/f45b96f3.opus",
+   "ps": "ˌI fˈɛd tˈu dˈʌks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I gave the ducks some food.",
+   "key": "c0d2e6ba",
+   "text": "I gave the ducks some food.",
+   "file": "audio/s/jn-9-zhongkao-2026/c0d2e6ba.opus",
+   "ps": "ˌI ɡˈAv ðə dˈʌks sˌʌm fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Will you watch the dragon boat races?",
+   "key": "4cd7644c",
+   "text": "Will you watch the dragon boat races?",
+   "file": "audio/s/jn-9-zhongkao-2026/4cd7644c.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Will you watch the dragon boat races tomorrow?",
+   "key": "314d1627",
+   "text": "Will you watch the dragon boat races tomorrow?",
+   "file": "audio/s/jn-9-zhongkao-2026/314d1627.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Will you watch the dragon boat races on TV?",
+   "key": "5bf68ed7",
+   "text": "Will you watch the dragon boat races on TV?",
+   "file": "audio/s/jn-9-zhongkao-2026/5bf68ed7.opus",
+   "ps": "wˌɪl ju wˈɑʧ ðə dɹˈæɡən bˈOt ɹˈAsᵻz ˌɔn tˌivˈi ?"
+  }
+ ]
+}
