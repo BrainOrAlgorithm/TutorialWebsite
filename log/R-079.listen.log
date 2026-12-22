@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1220.46it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 14220.71it/s]
+R-079: 16 clips, 11 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-079: clips 16 first 11 other seed 1 left 1
+LEFT s c5821dee | We find a long line of people waiting. | We find a long line of people waiting. | w iː f aɪ n d ɐ z l ɔ ŋ l aɪ n ʌ v p iː p əl w eɪ ɾ ɪ ŋ | [('ɐ', 0, '+', 'z', -0.0)] 0.0 []

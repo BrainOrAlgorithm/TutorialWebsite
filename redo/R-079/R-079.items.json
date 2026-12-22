@@ -1,0 +1,150 @@
+{
+ "id": "R-079",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "threaten",
+   "pos": "v.",
+   "key": "threaten",
+   "text": "threaten.",
+   "ps": "θɹˈɛtᵊn .",
+   "file": "audio/w/threaten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what if ...?",
+   "pos": "phr.",
+   "key": "what-if~6af446c5",
+   "text": "what if?",
+   "ps": "wˈʌt ɪf ?",
+   "file": "audio/w/what-if~6af446c5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Got it.",
+   "pos": "phr.",
+   "key": "got-it~bfd77f0c",
+   "text": "Got it.",
+   "ps": "ɡˈɑt ɪt .",
+   "file": "audio/w/got-it~bfd77f0c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so … that …",
+   "pos": "phr.",
+   "key": "so-that~4060bb94",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~4060bb94.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We find a long line of people waiting.",
+   "key": "c5821dee",
+   "text": "We find a long line of people waiting.",
+   "file": "audio/s/R-079/c5821dee.opus",
+   "ps": "wˌi fˈInd ɐ lˈɔŋ lˈIn ʌv pˈipᵊl wˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drawing needed a lot of work.",
+   "key": "b38682aa",
+   "text": "Drawing needed a lot of work.",
+   "file": "audio/s/R-079/b38682aa.opus",
+   "ps": "dɹˈɔɪŋ nˈidᵻd ɐ lˈɑt ʌv wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Classical English Novels",
+   "key": "4364b61d",
+   "text": "Passage A. Classical English Novels.",
+   "file": "audio/s/R-079/4364b61d.opus",
+   "ps": "pˈæsɪʤ ˈA klˈæsəkᵊl ˈɪŋɡlɪʃ nˈɑvᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I usually take a photo with my family.",
+   "key": "b88b2567",
+   "text": "I usually take a photo with my family.",
+   "file": "audio/s/R-079/b88b2567.opus",
+   "ps": "ˌI jˈuʒəwəli tˈAk ɐ fˈOTˌO wɪð mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Important Tips:",
+   "key": "696090e1",
+   "text": "Important Tips.",
+   "file": "audio/s/R-079/696090e1.opus",
+   "ps": "ɪmpˈɔɹtᵊnt tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He called these recordings \"soundscapes\"—the sound of a certain place.",
+   "key": "85bef441",
+   "text": "He called these recordings \"soundscapes\", the sound of a certain place.",
+   "file": "audio/s/R-079/85bef441.opus",
+   "ps": "hˌi kˈɔld ðiz ɹəkˈɔɹdɪŋz “ sˈWndskAps ” , ðə sˈWnd ʌv ɐ sˈɜɹtᵊn plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Taking photos was not always easy.",
+   "key": "ed6d01d3",
+   "text": "Taking photos was not always easy.",
+   "file": "audio/s/R-079/ed6d01d3.opus",
+   "ps": "tˈAkɪŋ fˈOTˌOz wʌz nˌɑt ˈɔlwˌAz ˈizi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She posted some photos of her trip on the Internet.",
+   "key": "a647399b",
+   "text": "She posted some photos of her trip on the Internet.",
+   "file": "audio/s/R-079/a647399b.opus",
+   "ps": "ʃˌi pˈOstᵻd sˌʌm fˈOTˌOz ʌv hɜɹ tɹˈɪp ˌɔn ði ˈɪntəɹnˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Breakfast",
+   "key": "a2567906",
+   "text": "Breakfast.",
+   "file": "audio/s/R-079/a2567906.opus",
+   "ps": "bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She can easily find a good painter in this city.",
+   "key": "6508b070",
+   "text": "She can easily find a good painter in this city.",
+   "file": "audio/s/R-079/6508b070.opus",
+   "ps": "ʃˌi kæn ˈizᵊli fˈInd ɐ ɡˈʊd pˈAntəɹ ɪn ðɪs sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From a musical family, Li grew up with folk songs and his grandfather's traditional instruments—the erhu and guzheng.",
+   "key": "78929fdb",
+   "text": "From a musical family, Li grew up with folk songs and his grandfather's traditional instruments, the erhu and guzheng.",
+   "file": "audio/s/R-079/78929fdb.opus",
+   "ps": "fɹˌʌm ɐ mjˈuzəkᵊl fˈæmᵊli , lˈi ɡɹˈu ˌʌp wɪð fˈOk sˈɔŋz ænd hɪz ɡɹˈændfˌɑðəɹz tɹədˈɪʃᵊnəl ˈɪnstɹəmənts , ði əɹhˈu ænd ɡˌuʤˈəŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We reached the top of the volcano (火山) before sunrise.",
+   "key": "d40f02b8",
+   "text": "We reached the top of the volcano before sunrise.",
+   "file": "audio/s/R-079/d40f02b8.opus",
+   "ps": "wˌi ɹˈiʧt ðə tˈɑp ʌv ðə vɑlkˈAnO bəfˈɔɹ sˈʌnɹˌIz ."
+  }
+ ]
+}
