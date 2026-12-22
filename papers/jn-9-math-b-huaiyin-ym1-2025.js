@@ -151,19 +151,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（六瓣旋转花结图标）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（八瓣扇形花瓣图标）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（跃水鲸鱼造型图标）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（四格正方形田字窗口图标）"
+              "text": "图 D"
             }
           ],
           "answer": "D",

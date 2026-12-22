@@ -275,19 +275,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（完整正方体）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（切去左上前角块的正方体）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（左侧长方体+右侧三棱柱）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（左高右低前后贯通的 L 形柱体）"
+              "text": "图 D"
             }
           ],
           "answer": "D",
@@ -419,19 +419,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（杨辉三角）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（割圆术示意图）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（赵爽弦图）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（洛书）"
+              "text": "图 D"
             }
           ],
           "answer": "B",

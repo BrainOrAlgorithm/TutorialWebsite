@@ -150,19 +150,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（两树影子方向相反、相向）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（两树影子方向相反、背向）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（两树影子同向右，高树影短、矮树影长）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（两树影子同向右，高树影长、矮树影短）"
+              "text": "图 D"
             }
           ],
           "answer": "D",

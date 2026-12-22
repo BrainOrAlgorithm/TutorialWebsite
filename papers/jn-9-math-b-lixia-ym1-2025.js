@@ -566,19 +566,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（“福”字圆形剪纸）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（“禄”字回纹圆形剪纸）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（“寿”字圆形剪纸）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（“喜”字圆形剪纸）"
+              "text": "图 D"
             }
           ],
           "answer": "B",

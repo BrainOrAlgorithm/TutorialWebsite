@@ -56,10 +56,10 @@ window.JINAN_PAPERS.push({
           "visual": "math9a_zq_fin_24_q1",
           "stem": "如图所示的四个几何体中，俯视图是三角形的是（  ）",
           "options": [
-            { "key": "A", "text": "图 A（直三棱柱）" },
-            { "key": "B", "text": "图 B（圆柱）" },
-            { "key": "C", "text": "图 C（四棱锥）" },
-            { "key": "D", "text": "图 D（圆锥）" }
+            { "key": "A", "text": "图 A" },
+            { "key": "B", "text": "图 B" },
+            { "key": "C", "text": "图 C" },
+            { "key": "D", "text": "图 D" }
           ],
           "answer": "A",
           "analysis": "俯视图是从几何体正上方观察得到的平面图形：A（直三棱柱）的俯视图是三角形；B（圆柱）的俯视图是圆；C（四棱锥）的俯视图是带对角线的四边形；D（圆锥）的俯视图是带圆心的圆。故选 A。",

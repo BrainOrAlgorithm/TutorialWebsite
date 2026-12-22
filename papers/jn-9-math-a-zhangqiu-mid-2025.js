@@ -57,19 +57,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（下排 3 个正方形、右上 1 个正方形）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（上排 3 个正方形、左下 1 个正方形）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（左列 2 个正方形、右下 1 个正方形）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（下排 3 个正方形、左上 1 个正方形）"
+              "text": "图 D"
             }
           ],
           "answer": "B",
@@ -1090,19 +1090,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（一、三象限双曲线，直线过一、二、四象限）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（一、三象限双曲线，直线过一、三、四象限）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（二、四象限双曲线，直线过二、三、四象限）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（二、四象限双曲线，直线过一、二、三象限）"
+              "text": "图 D"
             }
           ],
           "answer": "B",

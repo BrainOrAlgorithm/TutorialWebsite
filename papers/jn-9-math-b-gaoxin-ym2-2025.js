@@ -163,19 +163,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（左右两正方形，右方格内切圆）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（上下两正方形，下方格内切圆）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（L 形三正方形）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（下二正方形，右上圆）"
+              "text": "图 D"
             }
           ],
           "answer": "B",

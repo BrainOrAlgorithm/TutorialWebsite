@@ -29,7 +29,7 @@ window.JINAN_PAPERS.push({
           score: 4,
           visual: "jn-7-math-b-huaiyin-fin-2026-q1",
           stem: "下列马年剪纸图案中，是轴对称图形的是",
-          options: ["A. 见原卷图 A", "B. 见原卷图 B", "C. 见原卷图 C", "D. 见原卷图 D"],
+          options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"],
           answer: "C",
           explanation: "把图形沿某条直线折叠后，直线两旁的部分能够完全重合的图形叫做轴对称图形。选项 A、B、D 中骏马均朝向一侧，找不到对称轴；选项 C 为两匹骏马沿竖直中线左右对称，是轴对称图形。故选 C。"
         },

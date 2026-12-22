@@ -168,19 +168,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（后排左至右 3、2、1 层，前排左侧 1 层）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（后排左至右 3、2、1 层，前排中间 2 层）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（后排左至右 2、3、1 层，前排左侧 1 层）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（两列立体，后排左 2 右 3、前排右侧 1 层）"
+              "text": "图 D"
             }
           ],
           "answer": "A",
@@ -627,19 +627,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（扇形花窗）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（圆形冰裂纹花窗）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（矩形瓶门花窗）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（方形圆心四向对称花窗）"
+              "text": "图 D"
             }
           ],
           "answer": "D",

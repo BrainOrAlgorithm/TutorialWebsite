@@ -397,19 +397,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（芒种）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（夏至）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（大雪）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（白露）"
+              "text": "图 D"
             }
           ],
           "answer": "C",

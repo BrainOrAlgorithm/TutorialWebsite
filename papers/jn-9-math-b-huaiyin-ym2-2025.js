@@ -483,19 +483,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（古建筑牌坊门形印章标志）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（篆书“藏”字印章标志）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（青铜鼎造型标志）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（四方盘长回纹标志）"
+              "text": "图 D"
             }
           ],
           "answer": "D",

@@ -189,19 +189,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（圆柱）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（球）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（三棱柱）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（四棱锥）"
+              "text": "图 D"
             }
           ],
           "answer": "B",

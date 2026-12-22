@@ -238,10 +238,10 @@ window.JINAN_PAPERS.push({
           score: 4,
           stem: "实验室里有三个**不同质量**的实心物体，小明正确测出它们的质量、体积和重力，并在 m-V、G-m 坐标系中描点，以下可能正确的是",
           options: [
-            { key: "A", text: "图 A（G-m 图像）", visual: "phy8a_gx_fin_25_q14_a" },
-            { key: "B", text: "图 B（m-V 图像）", visual: "phy8a_gx_fin_25_q14_b" },
-            { key: "C", text: "图 C（G-m 图像）", visual: "phy8a_gx_fin_25_q14_c" },
-            { key: "D", text: "图 D（m-V 图像）", visual: "phy8a_gx_fin_25_q14_d" }
+            { key: "A", text: "图 A", visual: "phy8a_gx_fin_25_q14_a" },
+            { key: "B", text: "图 B", visual: "phy8a_gx_fin_25_q14_b" },
+            { key: "C", text: "图 C", visual: "phy8a_gx_fin_25_q14_c" },
+            { key: "D", text: "图 D", visual: "phy8a_gx_fin_25_q14_d" }
           ],
           answer: "CD",
           analysis: "【逐题独立精析】严抓题干关键词“三个**不同质量**的实心物体”以及 G-m、m-V 物理规律：\n- **A 错（G-m 图像）**：地球附近同一地点，物体所受重力与质量严格成正比（G = mg，g 为定值），无论三个物体是否为同种物质，G-m 图像中的三个点**必定在一条过坐标原点 O 的直线上**；图 A 中三点向上弯曲不成过原点直线，不可能正确；\n- **B 错（m-V 图像）**：仔细观察图 B 纵坐标（质量 m），左侧第一、二个描点的**纵坐标高度完全相同**，表示有两个物体的质量相等！这与题干明确限定的“三个**不同质量**的实心物体”直接矛盾，故 B 不可能正确；\n- **C 正确（G-m 图像）**：三点横坐标 m 互不相同，且三点严格共线并指向坐标原点 O，准确体现了 G 与 m 成正比的规律；\n- **D 正确（m-V 图像）**：三点纵坐标 m 互不相同且位于同一条过原点 O 的直线上；若这三个不同质量的实心物体恰好由**同种物质**制成（密度 ρ = m/V 相同），其 m-V 描点正是如此，题目问“可能正确的是”，故 D 正确！答案：CD。",

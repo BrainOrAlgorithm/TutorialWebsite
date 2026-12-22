@@ -155,19 +155,19 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "图 A（底座上接倒梯形正视图）"
+              "text": "图 A"
             },
             {
               "key": "B",
-              "text": "图 B（竖长方形含一条水平虚线）"
+              "text": "图 B"
             },
             {
               "key": "C",
-              "text": "图 C（横长方形含外实内虚四条竖线）"
+              "text": "图 C"
             },
             {
               "key": "D",
-              "text": "图 D（横长方形含四条全实竖线）"
+              "text": "图 D"
             }
           ],
           "answer": "C",

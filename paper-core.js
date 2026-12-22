@@ -373,7 +373,13 @@
       for (let k = 0; k < t.length; k++) {
         const c = t[k], p = k ? t[k - 1] : prev;
         if (c === "\n") { open = false; out += c; continue; }
-        if (c === '"') { out += open ? "”" : "“"; open = !open; continue; }
+        if (c === '"') {
+          // 一句话只占引文的一头时，数个数会配反；左右能看出方向的先看左右：左边空、右边有字是前引号，反过来是后引号
+          const n = k + 1 < t.length ? t[k + 1] : segs[i + 1] === undefined ? "" : /^</.test(segs[i + 1]) ? null : "x";
+          const L = !p || /[\s(（\[“‘—]/.test(p), R = n === "" || (n !== null && /[\s,.;:!?)\]，。；：！？、）…—]/.test(n));
+          if (n !== null && L !== R) open = R;
+          out += open ? "”" : "“"; open = !open; continue;
+        }
         if (c === "“") open = true; else if (c === "”") open = false;
         if (c === "'") {
           if (isMath) { out += /[A-Za-z₀-₉0-9]/.test(p) ? "′" : "’"; continue; }
