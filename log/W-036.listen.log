@@ -1,0 +1,7 @@
+W-036: 168 clips, 166 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-036: clips 168 first 166 other seed 0 left 2
+LEFT w kindergartener | kindergartener. | Next word, kindergartner. / Next word. Kindergartner. | 0.077 []
+LEFT w kinds | kinds. | Next word. Kynes. / Next word Kinds | 0.0 []
