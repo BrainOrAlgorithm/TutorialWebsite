@@ -1,0 +1,15 @@
+jn-8-eng-b-huaiyin-mid-2026: 255 clips, 243 pass at once
+  seed 1: 12 tried, 1 now pass
+  seed 2: 11 tried, 0 now pass
+  seed 3: 11 tried, 1 now pass
+LISTEN jn-8-eng-b-huaiyin-mid-2026: clips 255 first 243 other seed 3 left 10
+LEFT s ef17df38 | For Chen Sheng, a young man in Meitan, Guizhou Province, caring for the old is more than a job, it's a calling in his heart. | For Chen Sheng, a young man in Meitang, Guizhou Province, caring for the old is more than a job. It's a calling in his heart. / For Chen Sheng, a young man in Meitang, Guizhou Province, caring for the old is more than a job. It's a calling in his heart. | 0.026 []
+LEFT s 2b3b298a | Now, people take trips by watching live streaming on Douyin, Bilibili and others. | Now, people take trips by watching live streaming on DoYin by Libby and others. / Now, people take trips by watching live streaming on Douyin by Libeli and others. | 0.037 []
+LEFT s 1675f55e | Zha Liguo, a 44-year-old man, is a guide. | Jolligua, a 44-year-old man, is a guide. / Jalee Gua, a 44-year-old man, is a guide. | 0.188 []
+LEFT s a1d65ae6 | During the May Day holiday, Zha took a group of visitors to Mount Huangshan and enjoyed sunrises there. | During the May Day holiday, Jia took a group of visitors to Mount Huangshan and enjoyed sunrises there. / During the May Day holiday, Jia took a group of visitors to Mount Huangshan and enjoyed sunrises there. | 0.043 []
+LEFT s f58d984d | It was not Zha's first trip to Mount Huangshan. | It was not Jia's first trip to Mount Wanshan. / It was not Jaa's first trip to Mt. Huangshan. | 0.147 []
+LEFT s bf46cd38 | Zha's live streaming was so interesting that it caught many fans' eyes last year. | JAWS live streaming was so interesting that it caught many fans' eyes last year. / Jaws live streaming was so interesting that it caught many fans eyes last year. | 0.038 []
+LEFT s 3e74b4ee | So I hope people can watch it to relax," Zha said. | so I hope people can watch it to relax," Jha said. / So I hope people can watch it to relax," Ja said. | 0.032 []
+LEFT s 07b75676 | Mum will buy a new ball for my brother tomorrow. | Mom will buy a new ball for my brother tomorrow. / Mom will buy a new ball for my brother tomorrow. | 0.032 []
+LEFT s 15770598 | The bird hurt its left wing and could not fly. | The bird heard its left wing and could not fly. / The bird heard its left wing and could not fly. | 0.031 []
+LEFT s b0a58b1c | How big is Jinan? | How big is Genon? / How big is G9? | 0.083 []

@@ -1,0 +1,2303 @@
+{
+ "id": "jn-8-eng-b-huaiyin-mid-2026",
+ "unknown": [
+  "Bilibili=bIlˈɪbɪli"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "FIRST AID FOR BURNS",
+   "key": "4df067ae",
+   "text": "FIRST AID FOR BURNS.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4df067ae.opus",
+   "ps": "fˈɜɹst ˈAd fˈɔɹ bˈɜɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Degrees (等级) of Burns",
+   "key": "e7f9ef57",
+   "text": "Degrees of Burns.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e7f9ef57.opus",
+   "ps": "dəɡɹˈiz ʌv bˈɜɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "First-degree burn: Only hurts the top layer (层) of skin (皮肤).",
+   "key": "0e9a0a95",
+   "text": "First-degree burn: Only hurts the top layer of skin.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0e9a0a95.opus",
+   "ps": "fˌɜɹstdəɡɹˈi bˈɜɹn : ˈOnli hˈɜɹts ðə tˈɑp lˈAəɹ ʌv skˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You'll see red skin, feel a little pain.",
+   "key": "be366009",
+   "text": "You'll see red skin, feel a little pain.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/be366009.opus",
+   "ps": "jˌul sˈi ɹˈɛd skˈɪn , fˈil ɐ lˈɪTᵊl pˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Second-degree burn: Hurts deeper skin.",
+   "key": "5cba0bd1",
+   "text": "Second-degree burn: Hurts deeper skin.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5cba0bd1.opus",
+   "ps": "sˌɛkənddəɡɹˈi bˈɜɹn : hˈɜɹts dˈipəɹ skˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Small blisters (水泡) may appear and pain is stronger.",
+   "key": "61e0885a",
+   "text": "Small blisters may appear and pain is stronger.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/61e0885a.opus",
+   "ps": "smˈɔl blˈɪstəɹz mˈA əpˈɪɹ ænd pˈAn ɪz stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Third-degree burn: Hurts all layers of skin.",
+   "key": "9e202e5b",
+   "text": "Third-degree burn: Hurts all layers of skin.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9e202e5b.opus",
+   "ps": "θˌɜɹddəɡɹˈi bˈɜɹn : hˈɜɹts ˈɔl lˈAəɹz ʌv skˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The skin may turn black or white, and you might not feel much pain.",
+   "key": "b8ca01a3",
+   "text": "The skin may turn black or white, and you might not feel much pain.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b8ca01a3.opus",
+   "ps": "ðə skˈɪn mˈA tˈɜɹn blˈæk ɔɹ wˈIt , ænd ju mˌIt nˌɑt fˈil mˈʌʧ pˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "How to deal with the burns",
+   "key": "5a6e4371",
+   "text": "How to deal with the burns.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5a6e4371.opus",
+   "ps": "hˌW tə dˈil wɪð ðə bˈɜɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you have a first-degree burn, follow these steps:",
+   "key": "8495f025",
+   "text": "If you have a first-degree burn, follow these steps:.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/8495f025.opus",
+   "ps": "ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "① Cool the burnt area under cool running water.",
+   "key": "0d80a071",
+   "text": "Cool the burnt area under cool running water.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0d80a071.opus",
+   "ps": "kˈul ðə bˈɜɹnt ˈɛɹiə ˈʌndəɹ kˈul ɹˈʌnɪŋ wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "② Take off the watch and any clothing unless stuck to the burn.",
+   "key": "54d9fab5",
+   "text": "Take off the watch and any clothing unless stuck to the burn.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/54d9fab5.opus",
+   "ps": "tˈAk ˈɔf ðə wˈɑʧ ænd ˈɛni klˈOðɪŋ ənlˈɛs stˈʌk tə ðə bˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "③ Put on a burn cream or aloe vera (芦荟).",
+   "key": "f6484c3b",
+   "text": "Put on a burn cream or aloe vera.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f6484c3b.opus",
+   "ps": "pˌʊt ˌɔn ɐ bˈɜɹn kɹˈim ɔɹ ˈælO vˈɛɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Don't use ice, eggs or oil—they can make the burn worse.",
+   "key": "26f7cb26",
+   "text": "Don't use ice, eggs or oil, they can make the burn worse.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/26f7cb26.opus",
+   "ps": "dˈOnt jˈuz ˈIs , ˈɛɡz ɔɹ ˈYl , ðA kæn mˌAk ðə bˈɜɹn wˈɜɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "④ Cover the burnt area with a clean cloth to keep it clean.",
+   "key": "a6ef6097",
+   "text": "Cover the burnt area with a clean cloth to keep it clean.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a6ef6097.opus",
+   "ps": "kˈʌvəɹ ðə bˈɜɹnt ˈɛɹiə wɪð ɐ klˈin klˈɔθ tə kˈip ɪt klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If the burn is serious, call 120 or go to the hospital at once.",
+   "key": "9c31fc60",
+   "text": "If the burn is serious, call 120 or go to the hospital at once.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9c31fc60.opus",
+   "ps": "ˌɪf ðə bˈɜɹn ɪz sˈɪɹiəs , kˈɔl wˈʌn hˈʌndɹəd twˈɛnti ɔɹ ɡˌO tə ðə hˈɑspˌɪTᵊl æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Attentions",
+   "key": "f23cbb1e",
+   "text": "Attentions.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f23cbb1e.opus",
+   "ps": "ətˈɛnʧənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Avoid touching hot water directly.",
+   "key": "b96653f7",
+   "text": "Avoid touching hot water directly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b96653f7.opus",
+   "ps": "əvˈYd tˈʌʧɪŋ hˈɑt wˈɔTəɹ dəɹˈɛktli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Stay away from fire.",
+   "key": "0e622094",
+   "text": "Stay away from fire.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0e622094.opus",
+   "ps": "stˈA əwˈA fɹʌm fˈIəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Take medicine under instructions.",
+   "key": "ffbe9cf5",
+   "text": "Take medicine under instructions.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ffbe9cf5.opus",
+   "ps": "tˈAk mˈɛdəsᵊn ˈʌndəɹ ɪnstɹˈʌkʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Be careful when using electricity.",
+   "key": "7e6d994d",
+   "text": "Be careful when using electricity.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7e6d994d.opus",
+   "ps": "bˌi kˈɛɹfᵊl wˌɛn jˈuzɪŋ əlˌɛktɹˈɪsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The Elephants and the Small Rope",
+   "key": "186f53ad",
+   "text": "The Elephants and the Small Rope.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/186f53ad.opus",
+   "ps": "ði ˈɛləfənts ænd ðə smˈɔl ɹˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "A man walked into an elephant camp.",
+   "key": "6ed12b4f",
+   "text": "A man walked into an elephant camp.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6ed12b4f.opus",
+   "ps": "ɐ mˈæn wˈɔkt ˈɪntu ɐn ˈɛləfənt kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He found that the elephants were not in cages (笼子) or tied (系) with heavy chains (铁链).",
+   "key": "073311bc",
+   "text": "He found that the elephants were not in cages or tied with heavy chains.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/073311bc.opus",
+   "ps": "hˌi fˈWnd ðæt ði ˈɛləfənts wɜɹ nˌɑt ɪn kˈAʤᵻz ɔɹ tˈId wɪð hˈɛvi ʧˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Only a small rope was tied to one of their legs.",
+   "key": "6da29c19",
+   "text": "Only a small rope was tied to one of their legs.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6da29c19.opus",
+   "ps": "ˈOnli ɐ smˈɔl ɹˈOp wʌz tˈId tə wˈʌn ʌv ðɛɹ lˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "This small rope stopped them from running away.",
+   "key": "e0fc4232",
+   "text": "This small rope stopped them from running away.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e0fc4232.opus",
+   "ps": "ðˌɪs smˈɔl ɹˈOp stˈɑpt ðˌɛm fɹʌm ɹˈʌnɪŋ əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The man looked at the elephants.",
+   "key": "83f27ae4",
+   "text": "The man looked at the elephants.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/83f27ae4.opus",
+   "ps": "ðə mˈæn lˈʊkt æt ði ˈɛləfənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He wondered why the elephants didn't break the rope and run away?",
+   "key": "c209422a",
+   "text": "He wondered why the elephants didn't break the rope and run away?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c209422a.opus",
+   "ps": "hˌi wˈʌndəɹd wˌI ði ˈɛləfənts dˈɪdᵊnt bɹˈAk ðə ɹˈOp ænd ɹˈʌn əwˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He thought elephants could do so, but they didn't try at all.",
+   "key": "4b9f54a5",
+   "text": "He thought elephants could do so, but they didn't try at all.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4b9f54a5.opus",
+   "ps": "hˌi θˈɔt ˈɛləfənts kʊd dˈu sˌO , bˌʌt ðA dˈɪdᵊnt tɹˈI æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Wanting to know the reason, he asked a trainer nearby.",
+   "key": "efae87c4",
+   "text": "Wanting to know the reason, he asked a trainer nearby.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/efae87c4.opus",
+   "ps": "wˈɑntɪŋ tə nˈO ðə ɹˈizᵊn , hi ˈæskt ɐ tɹˈAnəɹ nˌɪɹbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"When they were young and small, we used the same kind of rope to tie them.",
+   "key": "a40f7b5c",
+   "text": "\"When they were young and small, we used the same kind of rope to tie them.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a40f7b5c.opus",
+   "ps": "“ wˌɛn ðA wɜɹ jˈʌŋ ænd smˈɔl , wi jˈuzd ðə sˈAm kˈInd ʌv ɹˈOp tə tˈI ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At that age, it was enough to hold them.",
+   "key": "803d20b0",
+   "text": "At that age, it was enough to hold them.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/803d20b0.opus",
+   "ps": "ˌæt ðˈæt ˈAʤ , ɪt wʌz ɪnˈʌf tə hˈOld ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "As they grew up, they still believed that they couldn't get away.",
+   "key": "4f9f7746",
+   "text": "As they grew up, they still believed that they couldn't get away.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4f9f7746.opus",
+   "ps": "ˌæz ðA ɡɹˈu ˌʌp , ðA stˈɪl bəlˈivd ðæt ðA kˌʊdᵊnt ɡɛt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They believed the rope could still hold them, so they never tried to break free,\" the trainer answered.",
+   "key": "ffe969d1",
+   "text": "They believed the rope could still hold them, so they never tried to break free,\" the trainer answered.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ffe969d1.opus",
+   "ps": "ðˌA bəlˈivd ðə ɹˈOp kʊd stˈɪl hˈOld ðˌɛm , sˌO ðA nˈɛvəɹ tɹˈId tə bɹˈAk fɹˈi , ” ðə tɹˈAnəɹ ˈænsəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The man was speechless and surprised.",
+   "key": "aa375b8a",
+   "text": "The man was speechless and surprised.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/aa375b8a.opus",
+   "ps": "ðə mˈæn wʌz spˈiʧləs ænd səɹpɹˈIzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "These animals could have broken free whenever they wanted, but because of their past, they believed it was impossible.",
+   "key": "e526476b",
+   "text": "These animals could have broken free whenever they wanted, but because of their past, they believed it was impossible.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e526476b.opus",
+   "ps": "ðˌiz ˈænəmᵊlz kʊd hæv bɹˈOkən fɹˈi wənˈɛvəɹ ðA wˈɑntᵻd , bˌʌt bəkˈʌz ʌv ðɛɹ pˈæst , ðA bəlˈivd ɪt wʌz ɪmpˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "How many of us think like these elephants?",
+   "key": "3e80fc60",
+   "text": "How many of us think like these elephants?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/3e80fc60.opus",
+   "ps": "hˌW mˈɛni ʌv ˌʌs θˈɪŋk lˈIk ðiz ˈɛləfənts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Some believe we cannot do something simply because we couldn't do it before?",
+   "key": "e745d7df",
+   "text": "Some believe we cannot do something simply because we couldn't do it before?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e745d7df.opus",
+   "ps": "sˌʌm bəlˈiv wi kənˈɑt dˈu sˈʌmθˌɪŋ sˈɪmpli bəkˈʌz wi kˌʊdᵊnt dˈu ɪt bəfˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Failure is part of learning.",
+   "key": "257a7641",
+   "text": "Failure is part of learning.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/257a7641.opus",
+   "ps": "fˈAljəɹ ɪz pˈɑɹt ʌv lˈɜɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It shouldn't stop us from growing.",
+   "key": "6140d451",
+   "text": "It shouldn't stop us from growing.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6140d451.opus",
+   "ps": "ˌɪt ʃˈʊdᵊnt stˈɑp ˌʌs fɹʌm ɡɹˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "If we failed once or a few times, it doesn't mean we can never succeed.",
+   "key": "3f143f0c",
+   "text": "If we failed once or a few times, it doesn't mean we can never succeed.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/3f143f0c.opus",
+   "ps": "ˌɪf wi fˈAld wˈʌns ɔɹ ɐ fjˈu tˈImz , ɪt dˈʌzᵊnt mˈin wi kæn nˈɛvəɹ səksˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "We should never give up trying even when we experience failure in life.",
+   "key": "eef7a6e0",
+   "text": "We should never give up trying even when we experience failure in life.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/eef7a6e0.opus",
+   "ps": "wˌi ʃˌʊd nˈɛvəɹ ɡˈɪv ˌʌp tɹˈIɪŋ ˈivən wˌɛn wi ɪkspˈɪɹiəns fˈAljəɹ ɪn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A Young Man's Love for the Elderly",
+   "key": "9129158d",
+   "text": "A Young Man's Love for the Elderly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9129158d.opus",
+   "ps": "ɐ jˈʌŋ mˈænz lˈʌv fɔɹ ði ˈɛldəɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For Chen Sheng, a young man in Meitan, Guizhou Province, caring for the old is more than a job—it's a calling in his heart.",
+   "key": "ef17df38",
+   "text": "For Chen Sheng, a young man in Meitan, Guizhou Province, caring for the old is more than a job, it's a calling in his heart.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ef17df38.opus",
+   "ps": "fˌɔɹ ʧˈən ʃˈəŋ , ɐ jˈʌŋ mˈæn ɪn mˌAtˈɑn , ɡwˌAʤˈO pɹˈɑvᵊns , kˈɛɹɪŋ fɔɹ ði ˈOld ɪz mˈɔɹ ðən ɐ ʤˈɑb , ɪts ɐ kˈɔlɪŋ ɪn hɪz hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Chen Sheng grew up with his grandparents, and his dream was to take care of more elderly people.",
+   "key": "e6a70e07",
+   "text": "Chen Sheng grew up with his grandparents, and his dream was to take care of more elderly people.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e6a70e07.opus",
+   "ps": "ʧˈən ʃˈəŋ ɡɹˈu ˌʌp wɪð hɪz ɡɹˈændpˌɛɹənts , ænd hɪz dɹˈim wʌz tə tˈAk kˈɛɹ ʌv mˈɔɹ ˈɛldəɹli pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "After graduating in 2017 with a degree in healthcare, Chen Sheng completed eight months of training in a local hospital and started to work in a nursing home (养老院).",
+   "key": "d12dd8dd",
+   "text": "After graduating in 2017 with a degree in healthcare, Chen Sheng completed eight months of training in a local hospital and started to work in a nursing home.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d12dd8dd.opus",
+   "ps": "ˈæftəɹ ɡɹˈæʤʊˌATɪŋ ɪn twˈɛnti sˌɛvəntˈin wɪð ɐ dəɡɹˈi ɪn hˈɛlθkˌɛɹ , ʧˈən ʃˈəŋ kəmplˈiTᵻd ˈAt mˈʌnθs ʌv tɹˈAnɪŋ ɪn ɐ lˈOkəl hˈɑspˌɪTᵊl ænd stˈɑɹTᵻd tə wˈɜɹk ɪn ɐ nˈɜɹsɪŋ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In his early working days, what he met was more difficult than expected.",
+   "key": "453f048d",
+   "text": "In his early working days, what he met was more difficult than expected.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/453f048d.opus",
+   "ps": "ɪn hɪz ˈɜɹli wˈɜɹkɪŋ dˈAz , wˌʌt hi mˈɛt wʌz mˈɔɹ dˈɪfəkəlt ðən ɪkspˈɛktᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "He got up at 6 a.m. to help with morning tasks.",
+   "key": "5019aea8",
+   "text": "He got up at 6 a.m. to help with morning tasks.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5019aea8.opus",
+   "ps": "hˌi ɡɑt ˌʌp æt sˈɪks ˌAˈɛm tə hˈɛlp wɪð mˈɔɹnɪŋ tˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "He provided full bedside care, especially for the elderly who had to stay in bed all the time.",
+   "key": "2d8e1fe7",
+   "text": "He provided full bedside care, especially for the elderly who had to stay in bed all the time.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2d8e1fe7.opus",
+   "ps": "hˌi pɹəvˈIdᵻd fˈʊl bˈɛdsˌId kˈɛɹ , əspˈɛʃəli fɔɹ ði ˈɛldəɹli hˌu hæd tə stˈA ɪn bˈɛd ˈɔl ðə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Often, his day didn't end until 11 p.m. He wanted to quit at first, but after a period, the warmth and trust he received from the elderly changed his mind.",
+   "key": "b90c55ce",
+   "text": "Often, his day didn't end until 11 p.m. . He wanted to quit at first, but after a period, the warmth and trust he received from the elderly changed his mind.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b90c55ce.opus",
+   "ps": "ˈɔfᵊn , hɪz dˈA dˈɪdᵊnt ˈɛnd ˌʌntˈɪl əlˈɛvᵊn pˌiˈɛm . hˌi wˈɑntᵻd tə kwˈɪt æt fˈɜɹst , bˌʌt ˈæftəɹ ɐ pˈɪɹiəd , ðə wˈɔɹmθ ænd tɹˈʌst hi ɹəsˈivd fɹʌm ði ˈɛldəɹli ʧˈAnʤd hɪz mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Using his medical knowledge, Chen Sheng takes care of the elderly in a proper way, including physical examining, health guidance, advice on food and so on.",
+   "key": "64017ca3",
+   "text": "Using his medical knowledge, Chen Sheng takes care of the elderly in a proper way, including physical examining, health guidance, advice on food and so on.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/64017ca3.opus",
+   "ps": "jˈuzɪŋ hɪz mˈɛdəkᵊl nˈɑləʤ , ʧˈən ʃˈəŋ tˈAks kˈɛɹ ʌv ði ˈɛldəɹli ɪn ɐ pɹˈɑpəɹ wˈA , ɪnklˈudɪŋ fˈɪzəkᵊl ɛɡzˈæmɪnɪŋ , hˈɛlθ ɡˈIdəns , ədvˈIs ˌɔn fˈud ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"I arrived at the nursing home with lots of illnesses and could only lie on the bed.",
+   "key": "fc0bf564",
+   "text": "\"I arrived at the nursing home with lots of illnesses and could only lie on the bed.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fc0bf564.opus",
+   "ps": "“ ˌI əɹˈIvd æt ðə nˈɜɹsɪŋ hˈOm wɪð lˈɑts ʌv ˈɪlnəsᵻz ænd kʊd ˈOnli lˈI ˌɔn ðə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "After two months of good care by Chen Sheng, I was able to walk again by myself.",
+   "key": "6becf426",
+   "text": "After two months of good care by Chen Sheng, I was able to walk again by myself.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6becf426.opus",
+   "ps": "ˈæftəɹ tˈu mˈʌnθs ʌv ɡˈʊd kˈɛɹ bI ʧˈən ʃˈəŋ , ˌI wʌz ˈAbᵊl tə wˈɔk əɡˈɛn bI mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Life here is very convenient from daily services to good medical care, just like at home,\" said Grandpa Li.",
+   "key": "c9795379",
+   "text": "Life here is very convenient from daily services to good medical care, just like at home,\" said Grandpa Li.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c9795379.opus",
+   "ps": "lˈIf hˈɪɹ ɪz vˈɛɹi kənvˈinjənt fɹʌm dˈAli sˈɜɹvəsᵻz tə ɡˈʊd mˈɛdəkᵊl kˈɛɹ , ʤˈʌst lˈIk æt hˈOm , ” sˈɛd ɡɹˈændpˌɑ lˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Besides medical care, Chen Sheng also gives emotional support.",
+   "key": "d4cf6335",
+   "text": "Besides medical care, Chen Sheng also gives emotional support.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d4cf6335.opus",
+   "ps": "bəsˈIdz mˈɛdəkᵊl kˈɛɹ , ʧˈən ʃˈəŋ ˈɔlsO ɡˈɪvz əmˈOʃᵊnəl səpˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "He always cheers the elderly people up in time when they are upset.",
+   "key": "b1858952",
+   "text": "He always cheers the elderly people up in time when they are upset.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b1858952.opus",
+   "ps": "hˌi ˈɔlwˌAz ʧˈɪɹz ði ˈɛldəɹli pˈipᵊl ˌʌp ɪn tˈIm wˌɛn ðA ɑɹ ˌʌpsˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Grandma Sun likes to talk with Chen Sheng every day and always shares the things she considers valuable.",
+   "key": "91122c84",
+   "text": "Grandma Sun likes to talk with Chen Sheng every day and always shares the things she considers valuable.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/91122c84.opus",
+   "ps": "ɡɹˈændmˌɑ sˈʌn lˈIks tə tˈɔk wɪð ʧˈən ʃˈəŋ ˈɛvəɹi dˈA ænd ˈɔlwˌAz ʃˈɛɹz ðə θˈɪŋz ʃi kənsˈɪdəɹz vˈæljəwəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Grandma Sun feels warm and happy because of Chen Sheng.",
+   "key": "054a90b6",
+   "text": "Grandma Sun feels warm and happy because of Chen Sheng.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/054a90b6.opus",
+   "ps": "ɡɹˈændmˌɑ sˈʌn fˈilz wˈɔɹm ænd hˈæpi bəkˈʌz ʌv ʧˈən ʃˈəŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Her family thanks him for his patience and great love.",
+   "key": "b4447e39",
+   "text": "Her family thanks him for his patience and great love.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b4447e39.opus",
+   "ps": "hˌɜɹ fˈæmᵊli θˈæŋks hˌɪm fɔɹ hɪz pˈAʃəns ænd ɡɹˈAt lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "More old people need care now.",
+   "key": "088968d9",
+   "text": "More old people need care now.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/088968d9.opus",
+   "ps": "mˈɔɹ ˈOld pˈipᵊl nˈid kˈɛɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "So more and more young people, including those born after 2000, come to work in nursing homes.",
+   "key": "4cf7cc03",
+   "text": "So more and more young people, including those born after 2000, come to work in nursing homes.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4cf7cc03.opus",
+   "ps": "sˌO mˈɔɹ ænd mˈɔɹ jˈʌŋ pˈipᵊl , ɪnklˈudɪŋ ðOz bˈɔɹn ˈæftəɹ tˈu θˈWzᵊnd , kˈʌm tə wˈɜɹk ɪn nˈɜɹsɪŋ hˈOmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "They are making every effort to take good care of the elderly and make them live happy lives.",
+   "key": "83c65e6a",
+   "text": "They are making every effort to take good care of the elderly and make them live happy lives.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/83c65e6a.opus",
+   "ps": "ðˌA ɑɹ mˈAkɪŋ ˈɛvəɹi ˈɛfəɹt tə tˈAk ɡˈʊd kˈɛɹ ʌv ði ˈɛldəɹli ænd mˌAk ðˌɛm lˈɪv hˈæpi lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Why Teenagers Have Strong Mood Changes",
+   "key": "6f7a30d6",
+   "text": "Why Teenagers Have Strong Mood Changes.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6f7a30d6.opus",
+   "ps": "wˌI tˈinˌAʤəɹz hˌæv stɹˈɔŋ mˈud ʧˈAnʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Have you ever wondered why teenagers often have strong mood (情绪) changes?",
+   "key": "d4979805",
+   "text": "Have you ever wondered why teenagers often have strong mood changes?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d4979805.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈʌndəɹd wˌI tˈinˌAʤəɹz ˈɔfᵊn hæv stɹˈɔŋ mˈud ʧˈAnʤᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Why do you feel happy one minute and angry the next?",
+   "key": "2740ac5e",
+   "text": "Why do you feel happy one minute and angry the next?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2740ac5e.opus",
+   "ps": "wˌI dˈu ju fˈil hˈæpi wˈʌn mˈɪnət ænd ˈæŋɡɹi ðə nˈɛkst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In fact, these sudden feelings are not your fault, and they mainly depend on your brain.",
+   "key": "2653ec84",
+   "text": "In fact, these sudden feelings are not your fault, and they mainly depend on your brain.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2653ec84.opus",
+   "ps": "ɪn fˈækt , ðiz sˈʌdᵊn fˈilɪŋz ɑɹ nˌɑt jʊɹ fˈɔlt , ænd ðA mˈAnli dəpˈɛnd ˌɔn jʊɹ bɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "During adolescence (青春期), your brain is going through a \"system upgrade (升级)\".",
+   "key": "7c548efb",
+   "text": "During adolescence, your brain is going through a \"system upgrade\".",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7c548efb.opus",
+   "ps": "dˈʊɹɪŋ ˌædᵊlˈɛsᵊns , jʊɹ bɹˈAn ɪz ɡˈOɪŋ θɹu ɐ “ sˈɪstəm ˈʌpɡɹˌAd ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The part of the brain that controls feelings develops faster than the part that controls thinking and decision-making.",
+   "key": "d672facb",
+   "text": "The part of the brain that controls feelings develops faster than the part that controls thinking and decision-making.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d672facb.opus",
+   "ps": "ðə pˈɑɹt ʌv ðə bɹˈAn ðæt kəntɹˈOlz fˈilɪŋz dəvˈɛləps fˈæstəɹ ðən ðə pˈɑɹt ðæt kəntɹˈOlz θˈɪŋkɪŋ ænd dəsˈɪʒənmˌAkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This means that teenagers often act with strong emotions before they can think reasonably.",
+   "key": "fd031c74",
+   "text": "This means that teenagers often act with strong emotions before they can think reasonably.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fd031c74.opus",
+   "ps": "ðˌɪs mˈinz ðæt tˈinˌAʤəɹz ˈɔfᵊn ˈækt wɪð stɹˈɔŋ əmˈOʃənz bəfˈɔɹ ðA kæn θˈɪŋk ɹˈizənəbli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Hormones (荷尔蒙) also play a big role in this process.",
+   "key": "88a9c637",
+   "text": "Hormones also play a big role in this process.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/88a9c637.opus",
+   "ps": "hˈɔɹmˌOnz ˈɔlsO plˈA ɐ bˈɪɡ ɹˈOl ɪn ðɪs pɹˈɑsˌɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The levels of hormones change fast during these years, and they have a great influence on your mood.",
+   "key": "837fb258",
+   "text": "The levels of hormones change fast during these years, and they have a great influence on your mood.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/837fb258.opus",
+   "ps": "ðə lˈɛvᵊlz ʌv hˈɔɹmˌOnz ʧˈAnʤ fˈæst dˈʊɹɪŋ ðiz jˈɪɹz , ænd ðA hæv ɐ ɡɹˈAt ˈɪnflʊəns ˌɔn jʊɹ mˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "As a result, you may get upset more easily than before.",
+   "key": "a53b5dc2",
+   "text": "As a result, you may get upset more easily than before.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a53b5dc2.opus",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , ju mˈA ɡɛt ˌʌpsˈɛt mˈɔɹ ˈizᵊli ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Besides, heavy pressure is a common reason.",
+   "key": "eef3a67c",
+   "text": "Besides, heavy pressure is a common reason.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/eef3a67c.opus",
+   "ps": "bəsˈIdz , hˈɛvi pɹˈɛʃəɹ ɪz ɐ kˈɑmən ɹˈizᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Teenagers often face stress from schoolwork and high expectations, which can easily lead to mood changes.",
+   "key": "6f0df4cc",
+   "text": "Teenagers often face stress from schoolwork and high expectations, which can easily lead to mood changes.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6f0df4cc.opus",
+   "ps": "tˈinˌAʤəɹz ˈɔfᵊn fˈAs stɹˈɛs fɹʌm skˈulwˌɜɹk ænd hˈI ˌɛkspˌɛktˈAʃənz , wˌɪʧ kæn ˈizᵊli lˈid tə mˈud ʧˈAnʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Another reason is that teenagers care more about what their friends think.",
+   "key": "1c72d035",
+   "text": "Another reason is that teenagers care more about what their friends think.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1c72d035.opus",
+   "ps": "ənˈʌðəɹ ɹˈizᵊn ɪz ðæt tˈinˌAʤəɹz kˈɛɹ mˈɔɹ əbˈWt wˌʌt ðɛɹ fɹˈɛndz θˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "You want to fit in and be accepted.",
+   "key": "58c7254a",
+   "text": "You want to fit in and be accepted.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/58c7254a.opus",
+   "ps": "jˌu wˈɑnt tə fˈɪt ˈɪn ænd bi æksˈɛptᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This can cause stress and worry, especially when you feel like you don't belong.",
+   "key": "e792aeb9",
+   "text": "This can cause stress and worry, especially when you feel like you don't belong.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e792aeb9.opus",
+   "ps": "ðˌɪs kæn kˈɔz stɹˈɛs ænd wˈɜɹi , əspˈɛʃəli wˌɛn ju fˈil lˈIk ju dˈOnt bəlˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "But there are many useful ways to deal with these emotional changes.",
+   "key": "71c079ac",
+   "text": "But there are many useful ways to deal with these emotional changes.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/71c079ac.opus",
+   "ps": "bˌʌt ðɛɹ ɑɹ mˈɛni jˈusfᵊl wˈAz tə dˈil wɪð ðiz əmˈOʃᵊnəl ʧˈAnʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "First, you should understand that they're normal, because almost everyone goes through this period.",
+   "key": "96fae480",
+   "text": "First, you should understand that they're normal, because almost everyone goes through this period.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/96fae480.opus",
+   "ps": "fˈɜɹst , ju ʃˌʊd ˌʌndəɹstˈænd ðæt ðɛɹ nˈɔɹmᵊl , bəkˈʌz ˈɔlmOst ˈɛvɹiwən ɡˈOz θɹu ðɪs pˈɪɹiəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Second, talk to someone you trust, such as a parent, teacher or close friend.",
+   "key": "87ac0c7a",
+   "text": "Second, talk to someone you trust, such as a parent, teacher or close friend.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/87ac0c7a.opus",
+   "ps": "sˈɛkənd , tˈɔk tə sˈʌmwˌʌn ju tɹˈʌst , sˈʌʧ æz ɐ pˈɛɹᵊnt , tˈiʧəɹ ɔɹ klˈOs fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Sharing your true feelings can really help you feel better.",
+   "key": "a42a6d94",
+   "text": "Sharing your true feelings can really help you feel better.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a42a6d94.opus",
+   "ps": "ʃˈɛɹɪŋ jʊɹ tɹˈu fˈilɪŋz kæn ɹˈiᵊli hˈɛlp ju fˈil bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Third, take part in activities that bring you joy, like your hobbies or outdoor sport.",
+   "key": "50122aff",
+   "text": "Third, take part in activities that bring you joy, like your hobbies or outdoor sport.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/50122aff.opus",
+   "ps": "θˈɜɹd , tˈAk pˈɑɹt ɪn æktˈɪvəTiz ðæt bɹˈɪŋ ju ʤˈY , lˈIk jʊɹ hˈɑbiz ɔɹ ˌWtdˈɔɹ spˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "These activities can help you relax and manage your moods in a better way.",
+   "key": "482836d9",
+   "text": "These activities can help you relax and manage your moods in a better way.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/482836d9.opus",
+   "ps": "ðˌiz æktˈɪvəTiz kæn hˈɛlp ju ɹəlˈæks ænd mˈænɪʤ jʊɹ mˈudz ɪn ɐ bˈɛTəɹ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Remember, your brain is still developing.",
+   "key": "ca61fbde",
+   "text": "Remember, your brain is still developing.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ca61fbde.opus",
+   "ps": "ɹəmˈɛmbəɹ , jʊɹ bɹˈAn ɪz stˈɪl dəvˈɛləpɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "These emotional changes are temporary.",
+   "key": "82c34282",
+   "text": "These emotional changes are temporary.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/82c34282.opus",
+   "ps": "ðˌiz əmˈOʃᵊnəl ʧˈAnʤᵻz ɑɹ tˈɛmpəɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "As you get older and wiser, you will be better at controlling your emotions.",
+   "key": "cf754348",
+   "text": "As you get older and wiser, you will be better at controlling your emotions.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/cf754348.opus",
+   "ps": "ˌæz ju ɡɛt ˈOldəɹ ænd wˈIzəɹ , ju wɪl bi bˈɛTəɹ æt kəntɹˈOlɪŋ jʊɹ əmˈOʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Enjoying Being Alone",
+   "key": "e842d7e8",
+   "text": "Enjoying Being Alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e842d7e8.opus",
+   "ps": "ɛnʤˈYɪŋ bˈiɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Many people are afraid of being alone.",
+   "key": "ec612213",
+   "text": "Many people are afraid of being alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ec612213.opus",
+   "ps": "mˈɛni pˈipᵊl ɑɹ əfɹˈAd ʌv bˈiɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "They think it means they are not popular or have no friends.",
+   "key": "214ad88b",
+   "text": "They think it means they are not popular or have no friends.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/214ad88b.opus",
+   "ps": "ðˌA θˈɪŋk ɪt mˈinz ðA ɑɹ nˌɑt pˈɑpjələɹ ɔɹ hæv nˈO fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "But being alone is not a bad thing.",
+   "key": "69fb3279",
+   "text": "But being alone is not a bad thing.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/69fb3279.opus",
+   "ps": "bˌʌt bˈiɪŋ əlˈOn ɪz nˌɑt ɐ bˈæd θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It can be such a valuable experience.",
+   "key": "9d12397f",
+   "text": "It can be such a valuable experience.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9d12397f.opus",
+   "ps": "ˌɪt kæn bi sˈʌʧ ɐ vˈæljəwəbᵊl ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "These days, enjoying one's own company (陪伴) is becoming a popular lifestyle among young people.",
+   "key": "cfbb405a",
+   "text": "These days, enjoying one's own company is becoming a popular lifestyle among young people.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/cfbb405a.opus",
+   "ps": "ðˌiz dˈAz , ɛnʤˈYɪŋ wˈʌnz ˈOn kˈʌmpᵊni ɪz bəkˈʌmɪŋ ɐ pˈɑpjələɹ lˈIfstˌIl əmˈʌŋ jˈʌŋ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Some of them enjoy eating alone.",
+   "key": "5d6f09ae",
+   "text": "Some of them enjoy eating alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5d6f09ae.opus",
+   "ps": "sˌʌm ʌv ðˌɛm ɪnʤˈY ˈiTɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Others choose to watch movies alone or travel alone.",
+   "key": "fe7888c7",
+   "text": "Others choose to watch movies alone or travel alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fe7888c7.opus",
+   "ps": "ˈʌðəɹz ʧˈuz tə wˈɑʧ mˈuviz əlˈOn ɔɹ tɹˈævᵊl əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "They find that being alone allows them to do what they want, without worrying about others' opinions.",
+   "key": "321c9c84",
+   "text": "They find that being alone allows them to do what they want, without worrying about others' opinions.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/321c9c84.opus",
+   "ps": "ðˌA fˈInd ðæt bˈiɪŋ əlˈOn əlˈWz ðˌɛm tə dˈu wˌʌt ðA wˈɑnt , wɪðˈWt wˈɜɹiɪŋ əbˈWt ˈʌðəɹz əpˈɪnjᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Being alone can help you know yourself better.",
+   "key": "a2448e4f",
+   "text": "Being alone can help you know yourself better.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a2448e4f.opus",
+   "ps": "bˈiɪŋ əlˈOn kæn hˈɛlp ju nˈO jəɹsˈɛlf bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "When you are alone, you can think about your dreams, goals and feelings.",
+   "key": "e06eb6e4",
+   "text": "When you are alone, you can think about your dreams, goals and feelings.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e06eb6e4.opus",
+   "ps": "wˌɛn ju ɑɹ əlˈOn , ju kæn θˈɪŋk əbˈWt jʊɹ dɹˈimz , ɡˈOlz ænd fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "You can also discover what you really like and dislike.",
+   "key": "fe9c6fc5",
+   "text": "You can also discover what you really like and dislike.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fe9c6fc5.opus",
+   "ps": "jˌu kæn ˈɔlsO dəskˈʌvəɹ wˌʌt ju ɹˈiᵊli lˈIk ænd dɪslˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Having a clear idea of who you are is important for personal growth.",
+   "key": "2fa7da1b",
+   "text": "Having a clear idea of who you are is important for personal growth.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2fa7da1b.opus",
+   "ps": "hˈævɪŋ ɐ klˈɪɹ Idˈiə ʌv hˌu ju ɑɹ ɪz ɪmpˈɔɹtᵊnt fɔɹ pˈɜɹsᵊnəl ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Being alone also helps you focus.",
+   "key": "65bcac05",
+   "text": "Being alone also helps you focus.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/65bcac05.opus",
+   "ps": "bˈiɪŋ əlˈOn ˈɔlsO hˈɛlps ju fˈOkəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "When you are alone, there are no noises around you.",
+   "key": "43337757",
+   "text": "When you are alone, there are no noises around you.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/43337757.opus",
+   "ps": "wˌɛn ju ɑɹ əlˈOn , ðɛɹ ɑɹ nˈO nˈYzᵻz əɹˈWnd ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Many great works of art and science were created by people who spent a lot of time alone.",
+   "key": "04ad98fa",
+   "text": "Many great works of art and science were created by people who spent a lot of time alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/04ad98fa.opus",
+   "ps": "mˈɛni ɡɹˈAt wˈɜɹks ʌv ˈɑɹt ænd sˈIəns wɜɹ kɹiˈATᵻd bI pˈipᵊl hˌu spˈɛnt ɐ lˈɑt ʌv tˈIm əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Some people worry that being alone will make them lonely.",
+   "key": "da2010a9",
+   "text": "Some people worry that being alone will make them lonely.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/da2010a9.opus",
+   "ps": "sˌʌm pˈipᵊl wˈɜɹi ðæt bˈiɪŋ əlˈOn wɪl mˌAk ðˌɛm lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "But loneliness is not the same as being alone.",
+   "key": "5765a036",
+   "text": "But loneliness is not the same as being alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5765a036.opus",
+   "ps": "bˌʌt lˈOnlinəs ɪz nˌɑt ðə sˈAm æz bˈiɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Loneliness is a feeling of sadness, while being alone is a situation of being by yourself.",
+   "key": "bd903b60",
+   "text": "Loneliness is a feeling of sadness, while being alone is a situation of being by yourself.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/bd903b60.opus",
+   "ps": "lˈOnlinəs ɪz ɐ fˈilɪŋ ʌv sˈædnəs , wˌIl bˈiɪŋ əlˈOn ɪz ɐ sˌɪʧəwˈAʃən ʌv bˈiɪŋ bI jəɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "You can be alone and happy, or with others and feel lonely.",
+   "key": "6f980407",
+   "text": "You can be alone and happy, or with others and feel lonely.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6f980407.opus",
+   "ps": "jˌu kæn bi əlˈOn ænd hˈæpi , ɔɹ wɪð ˈʌðəɹz ænd fˈil lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Next time you have some free time, try being alone.",
+   "key": "e2926926",
+   "text": "Next time you have some free time, try being alone.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e2926926.opus",
+   "ps": "nˈɛkst tˈIm ju hæv sˌʌm fɹˈi tˈIm , tɹˈI bˈiɪŋ əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "You might be surprised at how much you enjoy it.",
+   "key": "70c44e50",
+   "text": "You might be surprised at how much you enjoy it.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/70c44e50.opus",
+   "ps": "jˌu mˌIt bi səɹpɹˈIzd æt hˌW mˈʌʧ ju ɪnʤˈY ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Relaxing in the Park",
+   "key": "b4cbe9d3",
+   "text": "Relaxing in the Park.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b4cbe9d3.opus",
+   "ps": "ɹəlˈæksɪŋ ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Hi, Amy. You look tired. What happened?",
+   "key": "7fb93dbe",
+   "text": "A: Hi, Amy. You look tired. What happened?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7fb93dbe.opus",
+   "ps": "ˈA : hˈI , ˈAmi . jˌu lˈʊk tˈIəɹd . wˌʌt hˈæpənd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I stayed up late last night. I didn't sleep well.",
+   "key": "005ee94d",
+   "text": "B: I stayed up late last night. I didn't sleep well.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/005ee94d.opus",
+   "ps": "bˈi : ˌI stˈAd ˌʌp lˈAt lˈæst nˈIt . ˌI dˈɪdᵊnt slˈip wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: I'm sorry to hear that. What did you do?",
+   "key": "cef9c648",
+   "text": "A: I'm sorry to hear that. What did you do?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/cef9c648.opus",
+   "ps": "ˈA : ˌIm sˈɔɹi tə hˈɪɹ ðˈæt . wˌʌt dˈɪd ju dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I was so busy preparing for my piano lesson. I'm feeling a lot of pressure.",
+   "key": "1654bc63",
+   "text": "B: I was so busy preparing for my piano lesson. I'm feeling a lot of pressure.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1654bc63.opus",
+   "ps": "bˈi : ˌI wʌz sˌO bˈɪzi pɹɪpˈɛɹɪŋ fɔɹ mI piˈænO lˈɛsən . ˌIm fˈilɪŋ ɐ lˈɑt ʌv pɹˈɛʃəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: You should sleep early. If you don't get enough rest, you will feel even more tired tomorrow.",
+   "key": "7d0a4cc9",
+   "text": "A: You should sleep early. If you don't get enough rest, you will feel even more tired tomorrow.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7d0a4cc9.opus",
+   "ps": "ˈA : jˌu ʃˌʊd slˈip ˈɜɹli . ˌɪf ju dˈOnt ɡɛt ɪnˈʌf ɹˈɛst , ju wɪl fˈil ˈivən mˈɔɹ tˈIəɹd təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: You're right. I know I need to change my habit and stop staying up so late. I'll go to bed early tonight.",
+   "key": "d6affe29",
+   "text": "B: You're right. I know I need to change my habit and stop staying up so late. I'll go to bed early tonight.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d6affe29.opus",
+   "ps": "bˈi : jˌʊɹ ɹˈIt . ˌI nˈO ˌI nˈid tə ʧˈAnʤ mI hˈæbət ænd stˈɑp stˈAɪŋ ˌʌp sˌO lˈAt . ˌIl ɡˌO tə bˈɛd ˈɜɹli tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: By the way, What's your plan for tomorrow?",
+   "key": "50288546",
+   "text": "A: By the way, What's your plan for tomorrow?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/50288546.opus",
+   "ps": "ˈA : bˌI ðə wˈA , wˌʌts jʊɹ plˈæn fɔɹ təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I plan to go to the park to enjoy flowers and take a walk.",
+   "key": "d372d006",
+   "text": "B: I plan to go to the park to enjoy flowers and take a walk.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d372d006.opus",
+   "ps": "bˈi : ˌI plˈæn tə ɡˌO tə ðə pˈɑɹk tʊ ɪnʤˈY flˈWəɹz ænd tˈAk ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Sounds great! Nature can make you relaxed.",
+   "key": "c605abef",
+   "text": "A: Sounds great! Nature can make you relaxed.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c605abef.opus",
+   "ps": "ˈA : sˈWndz ɡɹˈAt ! nˈAʧəɹ kæn mˌAk ju ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I think so. A walk in the park can help forget worries. Would you like to go with me?",
+   "key": "dbe01e16",
+   "text": "B: I think so. A walk in the park can help forget worries. Would you like to go with me?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/dbe01e16.opus",
+   "ps": "bˈi : ˌI θˈɪŋk sˌO . ɐ wˈɔk ɪn ðə pˈɑɹk kæn hˈɛlp fəɹɡˈɛt wˈɜɹiz . wˌʊd ju lˈIk tə ɡˌO wɪð mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Sure, I'd love to. When and where shall we meet?",
+   "key": "cadf369a",
+   "text": "A: Sure, I'd love to. When and where shall we meet?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/cadf369a.opus",
+   "ps": "ˈA : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃˌæl wi mˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Let's meet at the park gate at 9:00 tomorrow morning.",
+   "key": "1f7518e5",
+   "text": "B: Let's meet at the park gate at nine o'clock tomorrow morning.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1f7518e5.opus",
+   "ps": "bˈi : lˈɛts mˈit æt ðə pˈɑɹk ɡˈAt æt nˈIn əklˈɑk təmˈɑɹO mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: OK. It's a deal!",
+   "key": "59222487",
+   "text": "A: OK. It's a deal!",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/59222487.opus",
+   "ps": "ˈA : ˌOkˈA . ˌɪts ɐ dˈil !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Rising Again Like a Kite",
+   "key": "56000ff4",
+   "text": "Rising Again Like a Kite.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/56000ff4.opus",
+   "ps": "ɹˈIzɪŋ əɡˈɛn lˈIk ɐ kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David got a special gift on his birthday—a hand-made kite with a long tail.",
+   "key": "a8b40137",
+   "text": "David got a special gift on his birthday, a hand-made kite with a long tail.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a8b40137.opus",
+   "ps": "dˈAvəd ɡɑt ɐ spˈɛʃᵊl ɡˈɪft ˌɔn hɪz bˈɜɹθdˌA , ɐ hˈændmˌAd kˈIt wɪð ɐ lˈɔŋ tˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That afternoon, he took the kite and followed his grandpa to an open space.",
+   "key": "26ba63be",
+   "text": "That afternoon, he took the kite and followed his grandpa to an open space.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/26ba63be.opus",
+   "ps": "ðˈæt ˌæftəɹnˈun , hi tˈʊk ðə kˈIt ænd fˈɑlOd hɪz ɡɹˈændpˌɑ tə ɐn ˈOpᵊn spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He was so excited that he sang all the way.",
+   "key": "0e3c19cf",
+   "text": "He was so excited that he sang all the way.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0e3c19cf.opus",
+   "ps": "hˌi wʌz sˌO ɪksˈITᵻd ðæt hi sˈæŋ ˈɔl ðə wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The wind was strong that day, perfect for flying.",
+   "key": "6cf8211e",
+   "text": "The wind was strong that day, perfect for flying.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6cf8211e.opus",
+   "ps": "ðə wˈɪnd wʌz stɹˈɔŋ ðˈæt dˈA , pˈɜɹfəkt fɔɹ flˈIɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David let the kite go and watched with pride as it danced beautifully in the sky.",
+   "key": "d3bc8bfa",
+   "text": "David let the kite go and watched with pride as it danced beautifully in the sky.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d3bc8bfa.opus",
+   "ps": "dˈAvəd lˈɛt ðə kˈIt ɡˌO ænd wˈɑʧt wɪð pɹˈId æz ɪt dˈænst bjˈuTəfəli ɪn ðə skˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, the wind changed its direction.",
+   "key": "a7c327ad",
+   "text": "Suddenly, the wind changed its direction.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a7c327ad.opus",
+   "ps": "sˈʌdᵊnli , ðə wˈɪnd ʧˈAnʤd ɪts dəɹˈɛkʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David lost control of the kite, and it fell into a tree.",
+   "key": "ecc74e33",
+   "text": "David lost control of the kite, and it fell into a tree.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ecc74e33.opus",
+   "ps": "dˈAvəd lˈɔst kəntɹˈOl ʌv ðə kˈIt , ænd ɪt fˈɛl ˈɪntu ɐ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With much difficulty, they managed to get back the kite.",
+   "key": "7b35ba18",
+   "text": "With much difficulty, they managed to get back the kite.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7b35ba18.opus",
+   "ps": "wˌɪð mˈʌʧ dˈɪfəkəlti , ðA mˈænɪʤd tə ɡɛt bˈæk ðə kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, its tail fell off.",
+   "key": "7e2aa6b7",
+   "text": "However, its tail fell off.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7e2aa6b7.opus",
+   "ps": "hWˈɛvəɹ , ɪts tˈAl fˈɛl ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David's heart dropped.",
+   "key": "b58fedbd",
+   "text": "David's heart dropped.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b58fedbd.opus",
+   "ps": "dˈAvədz hˈɑɹt dɹˈɑpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Noticing his disappointment, his grandpa comforted him softly, \"Come on.",
+   "key": "ace0d81d",
+   "text": "Noticing his disappointment, his grandpa comforted him softly, \"Come on.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ace0d81d.opus",
+   "ps": "nˈOTɪsɪŋ hɪz dˌɪsəpˈYntmᵊnt , hɪz ɡɹˈændpˌɑ kˈʌmfəɹTᵻd hˌɪm sˈɔftli , “ kˈʌm ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I'll make one for you.\"",
+   "key": "92d99899",
+   "text": "I'll make one for you.\"",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/92d99899.opus",
+   "ps": "ˌIl mˌAk wˈʌn fɔɹ ju . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They went to a nearby shop.",
+   "key": "ef73c578",
+   "text": "They went to a nearby shop.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ef73c578.opus",
+   "ps": "ðˌA wˈɛnt tə ɐ nˈɪɹbˌI ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David's grandpa borrowed some tools, cut a paper tail and stuck it to the kite.",
+   "key": "d5019c9b",
+   "text": "David's grandpa borrowed some tools, cut a paper tail and stuck it to the kite.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d5019c9b.opus",
+   "ps": "dˈAvədz ɡɹˈændpˌɑ bˈɑɹOd sˌʌm tˈulz , kˈʌt ɐ pˈApəɹ tˈAl ænd stˈʌk ɪt tə ðə kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Things break sometimes, just like this kite.",
+   "key": "faea6ffd",
+   "text": "\"Things break sometimes, just like this kite.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/faea6ffd.opus",
+   "ps": "“ θˈɪŋz bɹˈAk sˈʌmtˌImz , ʤˈʌst lˈIk ðɪs kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But face them calmly and everything will work out,\" his grandpa said.",
+   "key": "b92cf238",
+   "text": "But face them calmly and everything will work out,\" his grandpa said.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b92cf238.opus",
+   "ps": "bˌʌt fˈAs ðˌɛm kˈɑmli ænd ˈɛvəɹiθˌɪŋ wɪl wˈɜɹk ˈWt , ” hɪz ɡɹˈændpˌɑ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The minute the kite was repaired, David hurried out and let the wind lift the kite again.",
+   "key": "216e8422",
+   "text": "The minute the kite was repaired, David hurried out and let the wind lift the kite again.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/216e8422.opus",
+   "ps": "ðə mˈɪnət ðə kˈIt wʌz ɹəpˈɛɹd , dˈAvəd hˈɜɹid ˈWt ænd lˈɛt ðə wˈɪnd lˈɪft ðə kˈIt əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It flew even higher!",
+   "key": "4cd3def4",
+   "text": "It flew even higher!",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4cd3def4.opus",
+   "ps": "ˌɪt flˈu ˈivən hˈIəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David ran after the kite cheerfully all the afternoon.",
+   "key": "7139ee93",
+   "text": "David ran after the kite cheerfully all the afternoon.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7139ee93.opus",
+   "ps": "dˈAvəd ɹˈæn ˈæftəɹ ðə kˈIt ʧˈɪɹfəli ˈɔl ði ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When the sun began to set, they headed back home.",
+   "key": "e5336355",
+   "text": "When the sun began to set, they headed back home.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e5336355.opus",
+   "ps": "wˌɛn ðə sˈʌn bəɡˈæn tə sˈɛt , ðA hˈɛdᵻd bˈæk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "On their way, David said to his grandpa, \"I never thought the kite would be fixed, but it turned out much stronger.\"",
+   "key": "1cc42761",
+   "text": "On their way, David said to his grandpa, \"I never thought the kite would be fixed, but it turned out much stronger.\"",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1cc42761.opus",
+   "ps": "ˌɔn ðɛɹ wˈA , dˈAvəd sˈɛd tə hɪz ɡɹˈændpˌɑ , “ ˌI nˈɛvəɹ θˈɔt ðə kˈIt wʊd bi fˈɪkst , bˌʌt ɪt tˈɜɹnd ˈWt mˈʌʧ stɹˈɔŋɡəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His grandpa nodded, \"Being strong is not about never falling.",
+   "key": "7650595d",
+   "text": "His grandpa nodded, \"Being strong is not about never falling.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7650595d.opus",
+   "ps": "hˌɪz ɡɹˈændpˌɑ nˈɑdᵻd , “ bˈiɪŋ stɹˈɔŋ ɪz nˌɑt əbˈWt nˈɛvəɹ fˈɔlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is about always rising again.",
+   "key": "766c23b6",
+   "text": "It is about always rising again.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/766c23b6.opus",
+   "ps": "ˌɪt ɪz əbˈWt ˈɔlwˌAz ɹˈIzɪŋ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You won't know what will happen until you try your best!\"",
+   "key": "fab92a66",
+   "text": "You won't know what will happen until you try your best!\"",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fab92a66.opus",
+   "ps": "jˌu wOnt nˈO wˌʌt wɪl hˈæpən ˌʌntˈɪl ju tɹˈI jʊɹ bˈɛst ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Cloud Tourism: Live Streaming Mount Huangshan",
+   "key": "951d09b7",
+   "text": "Cloud Tourism: Live Streaming Mount Huangshan.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/951d09b7.opus",
+   "ps": "klˈWd tˈʊɹˌɪzəm : lˈIv stɹˈimɪŋ mˈWnt hwˌɑŋʃˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Now, people take trips by watching live streaming (直播) on Douyin, Bilibili and others.",
+   "key": "2b3b298a",
+   "text": "Now, people take trips by watching live streaming on Douyin, Bilibili and others.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2b3b298a.opus",
+   "ps": "nˈW , pˈipᵊl tˈAk tɹˈɪps bI wˈɑʧɪŋ lˈIv stɹˈimɪŋ ˌɔn dˌOjˈin , bIlˈɪbɪli ænd ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "This is called \"cloud tourism\".",
+   "key": "b589f742",
+   "text": "This is called \"cloud tourism\".",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b589f742.opus",
+   "ps": "ðˌɪs ɪz kˈɔld “ klˈWd tˈʊɹˌɪzəm ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Zha Liguo, a 44-year-old man, is a guide.",
+   "key": "1675f55e",
+   "text": "Zha Liguo, a 44-year-old man, is a guide.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1675f55e.opus",
+   "ps": "ʤˈɑ lˌiɡwˈɔ , ɐ fˈɔɹTi fˈɔɹ jˈɪɹ ˈOld mˈæn , ɪz ɐ ɡˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "During the May Day holiday, Zha took a group of visitors to Mount Huangshan and enjoyed sunrises there.",
+   "key": "a1d65ae6",
+   "text": "During the May Day holiday, Zha took a group of visitors to Mount Huangshan and enjoyed sunrises there.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a1d65ae6.opus",
+   "ps": "dˈʊɹɪŋ ðə mˈA dˈA hˈɑlədˌA , ʤˈɑ tˈʊk ɐ ɡɹˈup ʌv vˈɪzəTəɹz tə mˈWnt hwˌɑŋʃˈɑn ænd ɪnʤˈYd sˈʌnɹˌIzᵻz ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "A lot of people like him by watching his live streaming on their phones.",
+   "key": "7d34a31c",
+   "text": "A lot of people like him by watching his live streaming on their phones.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7d34a31c.opus",
+   "ps": "ɐ lˈɑt ʌv pˈipᵊl lˈIk hˌɪm bI wˈɑʧɪŋ hɪz lˈIv stɹˈimɪŋ ˌɔn ðɛɹ fˈOnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "It was not Zha's first trip to Mount Huangshan.",
+   "key": "f58d984d",
+   "text": "It was not Zha's first trip to Mount Huangshan.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f58d984d.opus",
+   "ps": "ˌɪt wʌz nˌɑt ʤˈɑz fˈɜɹst tɹˈɪp tə mˈWnt hwˌɑŋʃˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Last year, he stayed there for over 280 days.",
+   "key": "a9cea005",
+   "text": "Last year, he stayed there for over 280 days.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a9cea005.opus",
+   "ps": "lˈæst jˈɪɹ , hi stˈAd ðɛɹ fɔɹ ˈOvəɹ tˈu hˈʌndɹəd ˈATi dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He showed the beautiful landscape in the villages and shared amazing stories on Douyin.",
+   "key": "1ab74f59",
+   "text": "He showed the beautiful landscape in the villages and shared amazing stories on Douyin.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1ab74f59.opus",
+   "ps": "hˌi ʃˈOd ðə bjˈuTəfəl lˈændskˌAp ɪn ðə vˈɪlɪʤᵻz ænd ʃˈɛɹd əmˈAzɪŋ stˈɔɹiz ˌɔn dˌOjˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Zha's live streaming was so interesting that it caught many fans' eyes last year.",
+   "key": "bf46cd38",
+   "text": "Zha's live streaming was so interesting that it caught many fans' eyes last year.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/bf46cd38.opus",
+   "ps": "ʤˈɑz lˈIv stɹˈimɪŋ wʌz sˌO ˈɪntɹəstɪŋ ðæt ɪt kˈɔt mˈɛni fˈænz ˈIz lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "\"I enjoy myself every time I see the beautiful scenery.",
+   "key": "c89b7c6c",
+   "text": "\"I enjoy myself every time I see the beautiful scenery.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c89b7c6c.opus",
+   "ps": "“ ˌI ɪnʤˈY mIsˈɛlf ˈɛvəɹi tˈIm ˌI sˈi ðə bjˈuTəfəl sˈinəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "However, many people feel stressed and in low spirits because of busy life.",
+   "key": "36ccccde",
+   "text": "However, many people feel stressed and in low spirits because of busy life.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/36ccccde.opus",
+   "ps": "hWˈɛvəɹ , mˈɛni pˈipᵊl fˈil stɹˈɛst ænd ɪn lˈO spˈɪɹəts bəkˈʌz ʌv bˈɪzi lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "So I hope people can watch it to relax,\" Zha said.",
+   "key": "3e74b4ee",
+   "text": "So I hope people can watch it to relax,\" Zha said.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/3e74b4ee.opus",
+   "ps": "sˌO ˌI hˈOp pˈipᵊl kæn wˈɑʧ ɪt tə ɹəlˈæks , ” ʤˈɑ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Usually, people need to spend much time preparing for a long trip.",
+   "key": "e0758b17",
+   "text": "Usually, people need to spend much time preparing for a long trip.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e0758b17.opus",
+   "ps": "jˈuʒəwəli , pˈipᵊl nˈid tə spˈɛnd mˈʌʧ tˈIm pɹɪpˈɛɹɪŋ fɔɹ ɐ lˈɔŋ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "But they can't decide many things clearly.",
+   "key": "9aeec797",
+   "text": "But they can't decide many things clearly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9aeec797.opus",
+   "ps": "bˌʌt ðA kˈænt dəsˈId mˈɛni θˈɪŋz klˈɪɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "For example, they think it's tiring for them to decide how to go or what to eat.",
+   "key": "0b5ff121",
+   "text": "For example, they think it's tiring for them to decide how to go or what to eat.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0b5ff121.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ðA θˈɪŋk ɪts tˈIəɹɪŋ fɔɹ ðˌɛm tə dəsˈId hˌW tə ɡˌO ɔɹ wˌʌt tʊ ˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The \"cloud tourism\" really helps them a lot because it offers many suggestions.",
+   "key": "70e6f0a7",
+   "text": "The \"cloud tourism\" really helps them a lot because it offers many suggestions.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/70e6f0a7.opus",
+   "ps": "ðə “ klˈWd tˈʊɹˌɪzəm ” ɹˈiᵊli hˈɛlps ðˌɛm ɐ lˈɑt bəkˈʌz ɪt ˈɔfəɹz mˈɛni səʤˈɛsʧənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "What's more, the \"cloud tourism\" also makes a difference to the local business.",
+   "key": "097dc0e8",
+   "text": "What's more, the \"cloud tourism\" also makes a difference to the local business.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/097dc0e8.opus",
+   "ps": "wˌʌts mˈɔɹ , ðə “ klˈWd tˈʊɹˌɪzəm ” ˈɔlsO mˌAks ɐ dˈɪfəɹəns tə ðə lˈOkəl bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "If people trust the live streamers, they will make an order without thinking twice.",
+   "key": "80b19ed3",
+   "text": "If people trust the live streamers, they will make an order without thinking twice.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/80b19ed3.opus",
+   "ps": "ˌɪf pˈipᵊl tɹˈʌst ðə lˈIv stɹˈiməɹz , ðA wɪl mˌAk ɐn ˈɔɹdəɹ wɪðˈWt θˈɪŋkɪŋ twˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "What Makes Me Happy?",
+   "key": "cc0d7345",
+   "text": "What Makes Me Happy?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/cc0d7345.opus",
+   "ps": "wˌʌt mˌAks mˌi hˈæpi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Many small things in daily life make me happy.",
+   "key": "09193c22",
+   "text": "Many small things in daily life make me happy.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/09193c22.opus",
+   "ps": "mˈɛni smˈɔl θˈɪŋz ɪn dˈAli lˈIf mˌAk mˌi hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, my hobbies bring me joy.",
+   "key": "7696bb51",
+   "text": "First, my hobbies bring me joy.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7696bb51.opus",
+   "ps": "fˈɜɹst , mI hˈɑbiz bɹˈɪŋ mˌi ʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "After school, I often play basketball with my classmates.",
+   "key": "09ba9101",
+   "text": "After school, I often play basketball with my classmates.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/09ba9101.opus",
+   "ps": "ˈæftəɹ skˈul , ˌI ˈɔfᵊn plˈA bˈæskətbˌɔl wɪð mI klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "On weekends, I enjoy reading storybooks.",
+   "key": "025fe343",
+   "text": "On weekends, I enjoy reading storybooks.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/025fe343.opus",
+   "ps": "ˌɔn wˈikˌɛndz , ˌI ɪnʤˈY ɹˈidɪŋ stˈɔɹibˌʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "These activities help me relax and forget my worries.",
+   "key": "5e9203f1",
+   "text": "These activities help me relax and forget my worries.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5e9203f1.opus",
+   "ps": "ðˌiz æktˈɪvəTiz hˈɛlp mˌi ɹəlˈæks ænd fəɹɡˈɛt mI wˈɜɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, healthy habits keep me cheerful.",
+   "key": "978dedce",
+   "text": "Second, healthy habits keep me cheerful.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/978dedce.opus",
+   "ps": "sˈɛkənd , hˈɛlθi hˈæbəts kˈip mˌi ʧˈɪɹfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I eat plenty of fruit and vegetables.",
+   "key": "9c843a6a",
+   "text": "I eat plenty of fruit and vegetables.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9c843a6a.opus",
+   "ps": "ˌI ˈit plˈɛnti ʌv fɹˈut ænd vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning.",
+   "key": "a4a5a5b3",
+   "text": "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a4a5a5b3.opus",
+   "ps": "ɪnstˈɛd ʌv stˈAɪŋ ˌʌp lˈAt , ˌI ɡˌO tə bˈɛd bəfˈɔɹ tˈɛn , sˌO ˌI fˈil fˈʊl ʌv ˈɛnəɹʤi ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Most importantly, communicating with others warms my heart.",
+   "key": "e9599582",
+   "text": "Most importantly, communicating with others warms my heart.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e9599582.opus",
+   "ps": "mˈOst ɪmpˈɔɹTᵊntli , kəmjˈunᵻkˌATɪŋ wɪð ˈʌðəɹz wˈɔɹmz mI hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+   "key": "b61d2c9f",
+   "text": "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b61d2c9f.opus",
+   "ps": "wˌɛn ˌI dˈu bˈædli ɪn ɐ tˈɛst , ˌI ʃˈɛɹ mI fˈilɪŋz wɪð mI pˈɛɹᵊnts , ænd ðA ˈɔlwˌAz ʧˈɪɹ mˌi ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I also listen to my friends when they are upset.",
+   "key": "0c95ade5",
+   "text": "I also listen to my friends when they are upset.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0c95ade5.opus",
+   "ps": "ˌI ˈɔlsO lˈɪsᵊn tə mI fɹˈɛndz wˌɛn ðA ɑɹ ˌʌpsˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Happiness is not hard to find.",
+   "key": "bac9385e",
+   "text": "Happiness is not hard to find.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/bac9385e.opus",
+   "ps": "hˈæpinəs ɪz nˌɑt hˈɑɹd tə fˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!",
+   "key": "4559a6a5",
+   "text": "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4559a6a5.opus",
+   "ps": "ɪnʤˈY jʊɹ hˈɑbiz , lˈɪv hˈɛlθəli ænd tˈɔk wɪð ˈʌðəɹz , ænd ju wɪl bi hˈæpi , tˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents allowed me to play outside after school.",
+   "key": "b88a35fe",
+   "text": "My parents allowed me to play outside after school.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b88a35fe.opus",
+   "ps": "mˌI pˈɛɹᵊnts əlˈWd mˌi tə plˈA ˌWtsˈId ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little dog followed me to the park this morning.",
+   "key": "1977a238",
+   "text": "The little dog followed me to the park this morning.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1977a238.opus",
+   "ps": "ðə lˈɪTᵊl dˈɔɡ fˈɑlOd mˌi tə ðə pˈɑɹk ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy pushed the heavy door open with both hands.",
+   "key": "d8956d4c",
+   "text": "The boy pushed the heavy door open with both hands.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d8956d4c.opus",
+   "ps": "ðə bˈY pˈʊʃt ðə hˈɛvi dˈɔɹ ˈOpᵊn wɪð bˈOθ hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I asked my father to teach me a new song.",
+   "key": "f17e4232",
+   "text": "I asked my father to teach me a new song.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f17e4232.opus",
+   "ps": "ˌI ˈæskt mI fˈɑðəɹ tə tˈiʧ mˌi ɐ nˈu sˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We were surprised at the high price of the toy.",
+   "key": "136e9720",
+   "text": "We were surprised at the high price of the toy.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/136e9720.opus",
+   "ps": "wˌi wɜɹ səɹpɹˈIzd æt ðə hˈI pɹˈIs ʌv ðə tˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This old photo is very special to my grandpa.",
+   "key": "8af49a3f",
+   "text": "This old photo is very special to my grandpa.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/8af49a3f.opus",
+   "ps": "ðˌɪs ˈOld fˈOTO ɪz vˈɛɹi spˈɛʃᵊl tə mI ɡɹˈændpˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am lucky to have such a kind grandfather.",
+   "key": "f867bb59",
+   "text": "I am lucky to have such a kind grandfather.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f867bb59.opus",
+   "ps": "ˌI ɐm lˈʌki tə hæv sˈʌʧ ɐ kˈInd ɡɹˈændfˌɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lucy was excited about her first trip to the sea.",
+   "key": "d60f76e9",
+   "text": "Lucy was excited about her first trip to the sea.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d60f76e9.opus",
+   "ps": "lˈusi wʌz ɪksˈITᵻd əbˈWt hɜɹ fˈɜɹst tɹˈɪp tə ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My family went hiking in the mountains last weekend.",
+   "key": "d1d7b658",
+   "text": "My family went hiking in the mountains last weekend.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d1d7b658.opus",
+   "ps": "mˌI fˈæmᵊli wˈɛnt hˈIkɪŋ ɪn ðə mˈWntᵊnz lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children enjoy skating on the ice every winter.",
+   "key": "feccc4b4",
+   "text": "The children enjoy skating on the ice every winter.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/feccc4b4.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ɪnʤˈY skˈATɪŋ ˌɔn ði ˈIs ˈɛvəɹi wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Flying kites in spring is great fun for children.",
+   "key": "e42fa262",
+   "text": "Flying kites in spring is great fun for children.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/e42fa262.opus",
+   "ps": "flˈIɪŋ kˈIts ɪn spɹˈɪŋ ɪz ɡɹˈAt fˈʌn fɔɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We went boating on the lake with our cousins.",
+   "key": "da51fcac",
+   "text": "We went boating on the lake with our cousins.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/da51fcac.opus",
+   "ps": "wˌi wˈɛnt bˈOTɪŋ ˌɔn ðə lˈAk wɪð ˌWəɹ kˈʌzᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Luckily, my new watch did not fall into the river.",
+   "key": "b52986a3",
+   "text": "Luckily, my new watch did not fall into the river.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b52986a3.opus",
+   "ps": "lˈʌkəli , mI nˈu wˈɑʧ dˈɪd nˌɑt fˈɔl ˈɪntu ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, it began to rain and we ran home.",
+   "key": "a9449729",
+   "text": "Suddenly, it began to rain and we ran home.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a9449729.opus",
+   "ps": "sˈʌdᵊnli , ɪt bəɡˈæn tə ɹˈAn ænd wi ɹˈæn hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Surely your grandpa will be happy to see you.",
+   "key": "b034cef5",
+   "text": "Surely your grandpa will be happy to see you.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b034cef5.opus",
+   "ps": "ʃˈʊɹli jʊɹ ɡɹˈændpˌɑ wɪl bi hˈæpi tə sˈi ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Actually, I finished all my homework two hours ago.",
+   "key": "7a5c806e",
+   "text": "Actually, I finished all my homework two hours ago.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7a5c806e.opus",
+   "ps": "ˈækʧəwəli , ˌI fˈɪnəʃt ˈɔl mI hˈOmwˌɜɹk tˈu ˈWəɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I lost touch with my old friend after he moved away.",
+   "key": "5f021bbc",
+   "text": "I lost touch with my old friend after he moved away.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5f021bbc.opus",
+   "ps": "ˌI lˈɔst tˈʌʧ wɪð mI ˈOld fɹˈɛnd ˈæftəɹ hi mˈuvd əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandma's sight is not as good as before.",
+   "key": "4e35ffa3",
+   "text": "Grandma's sight is not as good as before.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4e35ffa3.opus",
+   "ps": "ɡɹˈændmˌɑz sˈIt ɪz nˌɑt æz ɡˈʊd æz bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy lost his balance and fell off the bike.",
+   "key": "13a67c75",
+   "text": "The boy lost his balance and fell off the bike.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/13a67c75.opus",
+   "ps": "ðə bˈY lˈɔst hɪz bˈæləns ænd fˈɛl ˈɔf ðə bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The driver lost control of the car on the icy road.",
+   "key": "43d48744",
+   "text": "The driver lost control of the car on the icy road.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/43d48744.opus",
+   "ps": "ðə dɹˈIvəɹ lˈɔst kəntɹˈOl ʌv ðə kˈɑɹ ˌɔn ði ˈIsi ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother had some difficulty in climbing the tall tree.",
+   "key": "bab7e435",
+   "text": "My brother had some difficulty in climbing the tall tree.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/bab7e435.opus",
+   "ps": "mˌI bɹˈʌðəɹ hæd sˌʌm dˈɪfəkəlti ɪn klˈImɪŋ ðə tˈɔl tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He felt a sharp pain in his leg after the fall.",
+   "key": "6a7d35ab",
+   "text": "He felt a sharp pain in his leg after the fall.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/6a7d35ab.opus",
+   "ps": "hˌi fˈɛlt ɐ ʃˈɑɹp pˈAn ɪn hɪz lˈɛɡ ˈæftəɹ ðə fˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Listening to music helps me forget the pressure of schoolwork.",
+   "key": "66c9c2a1",
+   "text": "Listening to music helps me forget the pressure of schoolwork.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/66c9c2a1.opus",
+   "ps": "lˈɪsənɪŋ tə mjˈuzɪk hˈɛlps mˌi fəɹɡˈɛt ðə pɹˈɛʃəɹ ʌv skˈulwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She looked at the big birthday cake in surprise.",
+   "key": "5a80c018",
+   "text": "She looked at the big birthday cake in surprise.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5a80c018.opus",
+   "ps": "ʃˌi lˈʊkt æt ðə bˈɪɡ bˈɜɹθdˌA kˈAk ɪn səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa changed his plan because of the bad weather.",
+   "key": "325ee8a4",
+   "text": "Grandpa changed his plan because of the bad weather.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/325ee8a4.opus",
+   "ps": "ɡɹˈændpˌɑ ʧˈAnʤd hɪz plˈæn bəkˈʌz ʌv ðə bˈæd wˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We relaxed on the grass after the long walk.",
+   "key": "0d2b1d3a",
+   "text": "We relaxed on the grass after the long walk.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0d2b1d3a.opus",
+   "ps": "wˌi ɹəlˈækst ˌɔn ðə ɡɹˈæs ˈæftəɹ ðə lˈɔŋ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My heart dropped when I saw the broken cup.",
+   "key": "169e41e3",
+   "text": "My heart dropped when I saw the broken cup.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/169e41e3.opus",
+   "ps": "mˌI hˈɑɹt dɹˈɑpt wˌɛn ˌI sˈɔ ðə bɹˈOkən kˈʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He opened the box and found a birthday card inside.",
+   "key": "c0373898",
+   "text": "He opened the box and found a birthday card inside.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c0373898.opus",
+   "ps": "hˌi ˈOpᵊnd ðə bˈɑks ænd fˈWnd ɐ bˈɜɹθdˌA kˈɑɹd ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mum will buy a new ball for my brother tomorrow.",
+   "key": "07b75676",
+   "text": "Mum will buy a new ball for my brother tomorrow.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/07b75676.opus",
+   "ps": "mˈʌm wɪl bˈI ɐ nˈu bˈɔl fɔɹ mI bɹˈʌðəɹ təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you help me find my lost schoolbag, please?",
+   "key": "41299761",
+   "text": "Can you help me find my lost schoolbag, please?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/41299761.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi fˈInd mI lˈɔst skˈulbæɡ , plˈiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandma will make a birthday cake for me.",
+   "key": "20e7bdf2",
+   "text": "My grandma will make a birthday cake for me.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/20e7bdf2.opus",
+   "ps": "mˌI ɡɹˈændmˌɑ wɪl mˌAk ɐ bˈɜɹθdˌA kˈAk fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can draw a big tree on the wall.",
+   "key": "0d9b45b5",
+   "text": "I can draw a big tree on the wall.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/0d9b45b5.opus",
+   "ps": "ˌI kæn dɹˈɔ ɐ bˈɪɡ tɹˈi ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa shook his head and smiled at me.",
+   "key": "14820ad2",
+   "text": "Grandpa shook his head and smiled at me.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/14820ad2.opus",
+   "ps": "ɡɹˈændpˌɑ ʃˈʊk hɪz hˈɛd ænd smˈIld æt mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little monkey has a long brown tail.",
+   "key": "5d01f39c",
+   "text": "The little monkey has a long brown tail.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5d01f39c.opus",
+   "ps": "ðə lˈɪTᵊl mˈʌŋki hæz ɐ lˈɔŋ bɹˈWn tˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a small stone under my left foot.",
+   "key": "2f7ab2d9",
+   "text": "There is a small stone under my left foot.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2f7ab2d9.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl stˈOn ˈʌndəɹ mI lˈɛft fˈʊt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The bird hurt its left wing and could not fly.",
+   "key": "15770598",
+   "text": "The bird hurt its left wing and could not fly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/15770598.opus",
+   "ps": "ðə bˈɜɹd hˈɜɹt ɪts lˈɛft wˈɪŋ ænd kʊd nˌɑt flˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Have you ever cooked dinner for your parents?",
+   "key": "1d23735f",
+   "text": "Have you ever cooked dinner for your parents?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/1d23735f.opus",
+   "ps": "hˌæv ju ˈɛvəɹ kˈʊkt dˈɪnəɹ fɔɹ jʊɹ pˈɛɹᵊnts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa never gets angry with my little sister.",
+   "key": "ca7f3a5c",
+   "text": "My grandpa never gets angry with my little sister.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ca7f3a5c.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ nˈɛvəɹ ɡɛts ˈæŋɡɹi wɪð mI lˈɪTᵊl sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa sometimes tells me stories about his school days.",
+   "key": "17ea3ab5",
+   "text": "Grandpa sometimes tells me stories about his school days.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/17ea3ab5.opus",
+   "ps": "ɡɹˈændpˌɑ sˈʌmtˌImz tˈɛlz mˌi stˈɔɹiz əbˈWt hɪz skˈul dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She always finishes her homework before dinner.",
+   "key": "d642f225",
+   "text": "She always finishes her homework before dinner.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d642f225.opus",
+   "ps": "ʃˌi ˈɔlwˌAz fˈɪnəʃᵻz hɜɹ hˈOmwˌɜɹk bəfˈɔɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't worry. Things will work out in the end.",
+   "key": "4bce21e7",
+   "text": "Don't worry. Things will work out in the end.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/4bce21e7.opus",
+   "ps": "dˈOnt wˈɜɹi . θˈɪŋz wɪl wˈɜɹk ˈWt ɪn ði ˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was hard to get out of the crowded park.",
+   "key": "d2b77e7d",
+   "text": "It was hard to get out of the crowded park.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/d2b77e7d.opus",
+   "ps": "ˌɪt wʌz hˈɑɹd tə ɡɛt ˈWt ʌv ðə kɹˈWdᵻd pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The stars will come out when the sky gets dark.",
+   "key": "01388634",
+   "text": "The stars will come out when the sky gets dark.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/01388634.opus",
+   "ps": "ðə stˈɑɹz wɪl kˈʌm ˈWt wˌɛn ðə skˈI ɡɛts dˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let's find out why the machine stopped working.",
+   "key": "9cb8b579",
+   "text": "Let's find out why the machine stopped working.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9cb8b579.opus",
+   "ps": "lˈɛts fˈInd ˈWt wˌI ðə məʃˈin stˈɑpt wˈɜɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please walk slower so that Grandma can keep up.",
+   "key": "a272a001",
+   "text": "Please walk slower so that Grandma can keep up.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a272a001.opus",
+   "ps": "plˈiz wˈɔk slˈOəɹ sˌO ðæt ɡɹˈændmˌɑ kæn kˈip ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The yellow balloon went higher than all the others.",
+   "key": "7d4540be",
+   "text": "The yellow balloon went higher than all the others.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7d4540be.opus",
+   "ps": "ðə jˈɛlO bəlˈun wˈɛnt hˈIəɹ ðən ˈɔl ði ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The plane flew lower as it came near the airport.",
+   "key": "aad78e5e",
+   "text": "The plane flew lower as it came near the airport.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/aad78e5e.opus",
+   "ps": "ðə plˈAn flˈu lˈOəɹ æz ɪt kˈAm nˌɪɹ ði ˈɛɹpˌɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom can run faster than his big brother.",
+   "key": "dae0b88e",
+   "text": "Tom can run faster than his big brother.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/dae0b88e.opus",
+   "ps": "tˈɑm kæn ɹˈʌn fˈæstəɹ ðən hɪz bˈɪɡ bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We walked to the park with our new football.",
+   "key": "54cd0052",
+   "text": "We walked to the park with our new football.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/54cd0052.opus",
+   "ps": "wˌi wˈɔkt tə ðə pˈɑɹk wɪð ˌWəɹ nˈu fˈʊtbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They met their friends at the school gate.",
+   "key": "94883195",
+   "text": "They met their friends at the school gate.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/94883195.opus",
+   "ps": "ðˌA mˈɛt ðɛɹ fɹˈɛndz æt ðə skˈul ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa keeps his old tools in a wooden box.",
+   "key": "c2f1af71",
+   "text": "My grandpa keeps his old tools in a wooden box.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/c2f1af71.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ kˈips hɪz ˈOld tˈulz ɪn ɐ wˈʊdᵊn bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We walked back home after the football match.",
+   "key": "dea1331e",
+   "text": "We walked back home after the football match.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/dea1331e.opus",
+   "ps": "wˌi wˈɔkt bˈæk hˈOm ˈæftəɹ ðə fˈʊtbˌɔl mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lily put her new books on the desk.",
+   "key": "7c14243a",
+   "text": "Lily put her new books on the desk.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/7c14243a.opus",
+   "ps": "lˈɪli pˌʊt hɜɹ nˈu bˈʊks ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dog hurt its leg while running in the park.",
+   "key": "f6b7bb3b",
+   "text": "The dog hurt its leg while running in the park.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f6b7bb3b.opus",
+   "ps": "ðə dˈɔɡ hˈɜɹt ɪts lˈɛɡ wˌIl ɹˈʌnɪŋ ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boys rode their bikes to the lake together.",
+   "key": "8e5bded2",
+   "text": "The boys rode their bikes to the lake together.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/8e5bded2.opus",
+   "ps": "ðə bˈYz ɹˈOd ðɛɹ bˈIks tə ðə lˈAk təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher took us to a museum on Sunday.",
+   "key": "2886000f",
+   "text": "Our teacher took us to a museum on Sunday.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2886000f.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ tˈʊk ˌʌs tə ɐ mjuzˈiəm ˌɔn sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although it was cold, we still went out to play.",
+   "key": "8a5e0588",
+   "text": "Although it was cold, we still went out to play.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/8a5e0588.opus",
+   "ps": "ɔlðˈO ɪt wʌz kˈOld , wi stˈɪl wˈɛnt ˈWt tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If it rains tomorrow, we will stay at home.",
+   "key": "085684a4",
+   "text": "If it rains tomorrow, we will stay at home.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/085684a4.opus",
+   "ps": "ˌɪf ɪt ɹˈAnz təmˈɑɹO , wi wɪl stˈA æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I didn't go to bed until my father came home.",
+   "key": "15362f2f",
+   "text": "I didn't go to bed until my father came home.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/15362f2f.opus",
+   "ps": "ˌI dˈɪdᵊnt ɡˌO tə bˈɛd ˌʌntˈɪl mI fˈɑðəɹ kˈAm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I have loved music since I was five years old.",
+   "key": "79afdfba",
+   "text": "I have loved music since I was five years old.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/79afdfba.opus",
+   "ps": "ˌI hæv lˈʌvd mjˈuzɪk sˈɪns ˌI wʌz fˈIv jˈɪɹz ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I like to go skiing.",
+   "key": "8e51f8e5",
+   "text": "I like to go skiing.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/8e51f8e5.opus",
+   "ps": "ˌI lˈIk tə ɡˌO skˈiɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I go skiing to relax.",
+   "key": "a6f0fc62",
+   "text": "I go skiing to relax.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/a6f0fc62.opus",
+   "ps": "ˌI ɡˌO skˈiɪŋ tə ɹəlˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I usually go skiing.",
+   "key": "149982b2",
+   "text": "I usually go skiing.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/149982b2.opus",
+   "ps": "ˌI jˈuʒəwəli ɡˌO skˈiɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He has a toothache.",
+   "key": "9932860a",
+   "text": "He has a toothache.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/9932860a.opus",
+   "ps": "hˌi hæz ɐ tˈuθˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Jeff has a toothache.",
+   "key": "5a9f56b8",
+   "text": "Jeff has a toothache.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/5a9f56b8.opus",
+   "ps": "ʤˈɛf hæz ɐ tˈuθˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He has a bad toothache.",
+   "key": "2b896d83",
+   "text": "He has a bad toothache.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/2b896d83.opus",
+   "ps": "hˌi hæz ɐ bˈæd tˈuθˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What should Helen do?",
+   "key": "fd48ca5e",
+   "text": "What should Helen do?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/fd48ca5e.opus",
+   "ps": "wˌʌt ʃˌʊd hˈɛlən dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What should she do?",
+   "key": "f81f2642",
+   "text": "What should she do?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f81f2642.opus",
+   "ps": "wˌʌt ʃˌʊd ʃi dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Helen has a cough. What should she do?",
+   "key": "becd9d5b",
+   "text": "Helen has a cough. What should she do?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/becd9d5b.opus",
+   "ps": "hˈɛlən hæz ɐ kˈɔf . wˌʌt ʃˌʊd ʃi dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How big is Jinan?",
+   "key": "b0a58b1c",
+   "text": "How big is Jinan?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/b0a58b1c.opus",
+   "ps": "hˌW bˈɪɡ ɪz ʤˌinˈɑn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How large is Jinan?",
+   "key": "87c9e0a5",
+   "text": "How large is Jinan?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/87c9e0a5.opus",
+   "ps": "hˌW lˈɑɹʤ ɪz ʤˌinˈɑn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the size of Jinan?",
+   "key": "91893163",
+   "text": "What's the size of Jinan?",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/91893163.opus",
+   "ps": "wˌʌts ðə sˈIz ʌv ʤˌinˈɑn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I argued with my friends.",
+   "key": "192f5161",
+   "text": "I argued with my friends.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/192f5161.opus",
+   "ps": "ˌI ˈɑɹɡjud wɪð mI fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I fought with my friend.",
+   "key": "ededdb17",
+   "text": "I fought with my friend.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/ededdb17.opus",
+   "ps": "ˌI fˈɔt wɪð mI fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I had a fight with my friend.",
+   "key": "f919c5b8",
+   "text": "I had a fight with my friend.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2026/f919c5b8.opus",
+   "ps": "ˌI hæd ɐ fˈIt wɪð mI fɹˈɛnd ."
+  }
+ ]
+}
