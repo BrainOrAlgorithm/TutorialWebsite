@@ -1,6 +1,7 @@
 """Readings that the G2P library gets wrong, checked by hand against CMUdict and the papers (README §11-12).
 
 SAY      one word, always read this way (a following 's is added automatically)
+ALONE    the same, but only when the word is read on its own (word files), not inside a sentence
 NAMES    surnames read as pinyin even when they stand alone ("Peng believes ...")
 DEFAULT  which sense the bare word file has when an entry carries no part of speech ("refuse 拒绝" is the verb)
 CONTEXT  one word in one sentence: (text with the word between * *, phonemes)
@@ -24,8 +25,15 @@ SAY = {
     "affects": "əfˈɛkts", "disguise": "dɪsɡˈIz", "typed": "tˈIpt", "vera": "vˈɛɹə", "sooooo": "sˈO", "18th": "ˌAtˈinθ",
     "first-degree": "fˌɜɹstdəɡɹˈi", "third-degree": "θˌɜɹddəɡɹˈi", "luoyang": "lwˌɔjˈɑŋ", "yantai": "jˌɛntˈI", "lingling": "lˌiŋlˈiŋ",
     "xinjiang": "ʃˌinʤjˈɑŋ", "ren": "ɹˈən", "hutong": "hˌutˈʊŋ", "hutongs": "hˌutˈʊŋz",
+    "dandelion": "dˈændəlˌIən", "dandelions": "dˈændəlˌIənz",
+    "drawing": "dɹˈɔɪŋ", "drawings": "dɹˈɔɪŋz",                                # the dictionary glues ɔ + ɪ together ("droyng", one syllable)
+    "athlete": "ˈæθlˌit", "athletes": "ˈæθlˌits", "athletic": "æθlˈɛTɪk", "athletics": "æθlˈɛTɪks", "simplest": "sˈɪmpləst", "toddler": "tˈɑdləɹ", "toddlers": "tˈɑdləɹz",
+    "experiencing": "ɪkspˈɪɹiənsɪŋ", "ninety": "nˈInti", "barry": "bˈæɹi", "carlos": "kˈɑɹlOs", "townsend": "tˈWnzənd", "westlake": "wˈɛstlˌAk", "birmingham": "bˈɜɹmɪŋəm",
+    "photo": "fˈOTˌO", "photos": "fˈOTˌOz",                                    # "fˈOTO" loses its last vowel ("foe")
     "coff": "sˌiˌOˌɛfˈɛf",                                                    # initials of a festival, said letter by letter
 }
+# a single word read on its own: a clear t instead of the quick American one (liter / leader sound the same otherwise)
+ALONE = {"coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks"}
 NAMES = set("yi xu yue tan gui han jin peng tang yang yin".split())
 DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reuse".split()}
 DEFAULT["excuse"] = "n"

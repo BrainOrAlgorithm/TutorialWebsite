@@ -15,6 +15,57 @@ SAME = {"A": ["eɪ"], "I": ["aɪ", "aɪɚ", "aɪə"], "O": ["oʊ"], "W": ["aʊ"]
         "ᵊ": ["ə", "ᵻ", "ɪ", "ʌ"], "ᵻ": ["ᵻ", "ɪ", "ə"], "ɜ": ["ɜː", "ɚ"], "ɪ": ["ɪ", "ᵻ", "i"], "ʊ": ["ʊ", "uː"], "l": ["l", "əl"], "ɹ": ["ɹ", "ɚ"],
         "ɑɹ": ["ɑːɹ"], "ɔɹ": ["ɔːɹ", "oːɹ", "ɚ"], "ʊɹ": ["ʊɹ", "ɔːɹ", "oːɹ", "ɚ"], "ɛɹ": ["ɛɹ"], "ɪɹ": ["ɪɹ"], "əɹ": ["ɚ"], "ɜɹ": ["ɜː", "ɚ"], "ᵊl": ["əl", "l"]}
 VOWEL = set("AIOWYiuɑɔəɐʌᵊᵻɜɪʊæɛ")
+# 下面的表：哪些差别是正常的（弱读、连读、同一个音的不同写法），不算读错
+DIPH = {'aɪ','eɪ','oʊ','aʊ','ɔɪ','aɪɚ','ɔː','ɑː','oːɹ','ɑːɹ'}
+SCH = {'ə','ɪ','ᵻ','ɐ','ʌ','ɚ','ʊ','ɨ','ɛ','i','iː','əl','n̩','uː','ɜː'}
+NEARV = {'æ':{'ɛ','a','eə','æː','ɛː','ɐ'},'ɑ':{'ʌ','ɔ','a','ɑ','ɒ','ɐ','aː','ɑːɹ','aʊ','oʊ'},'ɔ':{'ɑ','ʌ','a','oʊ','ɒ','ɑːɹ','ɔːɹ','oː','o','aʊ','ɐ'},'ʌ':{'ɑː','a','ɑ','ɔ','ʊ','ɔː','ɜː','ɛ','æ'},'ɪ':{'iː','ə','ɛ','ʏ','ɨ','e','y'},'ɛ':{'æ','ɪ','eɪ','e','ɛɹ','ʌ','ə','eə'},'i':{'ɪ','ɨ','iə','iːː','e','eɪ','ᵻ'},'u':{'ʉ','ʊ','y','o','oʊ','uːɜ','ɯ','ə','yː'},'ʊ':{'ə','u','ʌ','ɔ','o','ɔː','oʊ','uː','ɜː','ɯ'},
+ 'A':{'ɛ','e','eː','ei','ɛɪ','iː','eɪɪ','ɪ','ej','æ','ei5'},'O':{'ɔː','o','oː','ou','əʊ','ʊ','aʊ','ɔ','ɑu5','ou5','uː','ɔːɹ','oːɹ','əl'},'I':{'a','ɑ','ai','ɑː','ai5','aː','æ','aɪɪ'},'W':{'æ','ɑː','a','au','ɑu5','aː','ɑːɹ','æʊ','ʌ','oʊ','au5','ɔː','aʊɚ'},'Y':{'oːɹ','oɪ','ɔːɹ','oi','ɔ','ɔː','oʊ','ʊɹ'},
+ 'ɜɹ':{'ɹ','ɔːɹ','ɛɹ','ʊɹ','ɜ','ʌ','ɑːɹ','ɚ','ə'},'ɜ':{'ɹ','ə','ʌ','ɚ','ɛ'},'əɹ':{'ɹ','ɜː'},'ɑɹ':{'ɑː','ɔːɹ','aː','aʊɚ','ɑ','ʌ','ɹ','a','oːɹ'},'ɔɹ':{'ɔː','oʊ','ɔ','o','oː','ɹ','ɑːɹ','ʊɹ'},'ɛɹ':{'ɛ','ɹ','æ','eə','eɪ','ɪɹ','ɛː','ɜː'},'ɪɹ':{'iː','ɪ','iə','ɹ','ɚ','ʊɹ','ɜː','ɛɹ','i'},'ʊɹ':{'ʊ','uː','ɹ','ɜː','oː'}}
+NEARC = {'t':{'d','ɾ','ʔ','r','th','t.','ɖ','t̪','ʈ'},'T':{'d','ɾ','ʔ','r','t','th'},'d':{'t','ɾ','ð','ɖ','r','d̪','tʰ','d.'},'ð':{'d','θ','ɾ','l','n','z','v','d̪','s'},'θ':{'ð','f','s','t','t̪'},'z':{'s','ʒ','z.','s.','ʃ'},'s':{'z','ʃ','s.','ts','θ','sː','ɕ'},'v':{'f','β','ʋ','b','w','ð'},'f':{'v','θ','p'},'ŋ':{'n','ɲ','m'},'n':{'ŋ','m','ɲ','n.','ɾ','ɳ'},'ɡ':{'k','ɣ','g'},'k':{'ɡ','kh','x','q','k.'},'b':{'p','β','v'},'p':{'b','ph','f'},
+ 'ʤ':{'tʃ','d','ʒ','dʑ','ts.','tɕ','dʒː','dz'},'ʧ':{'ʃ','dʒ','tɕ','ts.h','t','ts.','tɕh','tʃh','tʃː'},'ʃ':{'s','ʒ','tʃ','s.','ɕ','ʂ'},'ʒ':{'dʒ','ʃ','z','z.'},'w':{'ʊ','uː','v','l','u','ʍ','hw'},'j':{'i','iː','ɪ','dʒ','ʝ','ʲ'},'l':{'əl','ɫ','w','oʊ','ʊ','ɹ','lː','ʎ','ɔː'},'ɹ':{'ɚ','r','w','ɾ','ɐ','ɻ','ə','ɜː'},'h':{'x','ç','ɦ',''},'m':{'n','ŋ','mː'}}
+FUNC = set('tə ɐ ɐn ænd æz æt ʌv ɔɹ fɔɹ hi hɜɹ ju jʊɹ ðæt ðə ði ðɛɹ wɪð kæn hæv hæd hæz wʌz wɜɹ ɪz ɪt ɪn ɪf bi bɪn ɑɹ tʊ tu mi mI wi ðA ðəm ɛm fɹʌm ʌs kʊd wʊd'.split())
+PAIRS2 = {"ɑɹ", "ɔɹ", "ʊɹ", "ɛɹ", "ɪɹ", "əɹ", "ɜɹ", "ᵊl"}
+def symbols(w):
+    """[(symbol, stress mark in front of it)] in the same order as expected()"""
+    s = re.sub(r"[^A-Za-zæɑɔəɐʌᵊᵻɜɪʊɛɡʤʧŋɹɾʃʒθðʔˈˌ]", "", w).replace("tt", "t"); c = re.sub("[ˈˌ]", "", s); marks = {}; n = i = 0; o = []
+    for ch in s:
+        if ch in "ˈˌ": marks[n] = ch
+        else: n += 1
+    while i < len(c):
+        t = c[i:i + 2]; nx = c[i + 2:i + 3]
+        if not (t in PAIRS2 and not (t[1] == "ɹ" and nx in VOWEL and nx and t not in ("ɜɹ", "əɹ"))): t = c[i]
+        o.append((t, marks.get(i, ""))); i += len(t)
+    return o
+def differences(ps, weak, extra, thr=-4.0):
+    """真正的差别：该有的辅音或重读元音没听到，或者多出一个音。[(词的音标, 第几个音素, 应有的音, 听到的音, 得分)]"""
+    ws = ps.split(); o = []; V = VOWEL
+    if weak and weak[0] == ["short"]: return [("short", 0, "", "", -99)]
+    sy = [symbols(w) for w in ws]
+    after = lambda wi, ki: sy[wi][ki + 1][0] if ki + 1 < len(sy[wi]) else next((x[0][0] for x in sy[wi + 1:] if x), None)
+    before = lambda wi, ki: sy[wi][ki - 1][0] if ki else next((x[-1][0] for x in reversed(sy[:wi]) if x), None)
+    for wi, ki, sym, p, *alt in weak:
+        if p >= thr: continue
+        w = ws[wi]; a = alt[0][0] if alt and alt[0][1] > -2.5 else "-"; al = [x[0] for x in alt if x[1] > -2.0]; nxt, prv = after(wi, ki), before(wi, ki); st = sy[wi][ki][1]
+        if re.sub("[ˈˌ]", "", w) in FUNC and "ˈ" not in w: continue                           # to, of, and ...: weak forms
+        if sym[0] in V:
+            if st != "ˈ":
+                if not any(x in DIPH and x[0] != (nxt or " ")[0] for x in al[:1]) or a in NEARV.get(sym, ()): continue
+            elif any(x in NEARV.get(sym, ()) for x in al): continue
+        else:
+            if any(x in NEARC.get(sym, ()) for x in al): continue
+            if sym in "tdT" and ((nxt and nxt[0] not in V) or (prv and prv[0] not in V)): continue   # last test, want to, twenty
+            if sym == "h" and st == "" and p > -6: continue
+            if sym in ("l", "j", "w", "ɹ") and (a in SCH or a in ("-", "ɔː")): continue
+        o.append((w, ki, sym, a, p))
+    for wi, ki, e, p in extra:
+        if wi < 0: o.append(("^", 0, "+", e, p)); continue
+        s, nx = sy[wi][ki][0], after(wi, ki); end = ki == len(sy[wi]) - 1; near = s + (nx or "")
+        if e in ("ɹ", "ɚ", "ɜː") and ("ɹ" in near or "ɜ" in near) or e in ("w", "uː", "ʊ", "oʊ", "l", "əl") and re.search("[uOWʊwl]", near) or e in ("j", "i", "iː", "ɪ") and re.search("[iIAYjɪ]", near): continue
+        if e in SCH and not (end and s[0] not in V and (nx is None or nx[0] not in V)): continue      # tips -> "tipsa" is wrong, a schwa between two consonants is not
+        if e in ("p", "b", "k", "ɡ", "h") and not end or e in ("t", "d", "ɾ", "ʔ"): continue
+        if any(e in T.get(x, ()) for T in (NEARC, NEARV) for x in (s, nx or "")): continue
+        o.append((ws[wi], ki, "+", e, p))
+    return o
 _m = {}
 def model():
     if not _m:
@@ -28,7 +79,7 @@ def expected(ps):
     """[(word index, index in the word, symbol, [token ids])]"""
     v = model()["v"]; o = []; words = ps.split()
     for wi, w in enumerate(words):
-        s = re.sub(r"[^A-Za-zæɑɔəɐʌᵊᵻɜɪʊɛɡʤʧŋɹɾʃʒθðʔ]", "", w); i = k = 0
+        s = re.sub(r"[^A-Za-zæɑɔəɐʌᵊᵻɜɪʊɛɡʤʧŋɹɾʃʒθðʔ]", "", w).replace("tt", "t"); i = k = 0
         while i < len(s):
             t = s[i:i + 2]; nxt = s[i + 2:i + 3]
             if not (t in SAME and len(t) == 2 and not (t[1] == "ɹ" and nxt in VOWEL and nxt and t != "ɜɹ" and t != "əɹ")): t = s[i]
@@ -38,7 +89,7 @@ def expected(ps):
     return o
 @torch.inference_mode()
 def logp(path):
-    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "quiet", "-i", path, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout, np.float32)
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", path, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout, np.float32)
     x = np.concatenate([np.zeros(1600, np.float32), x, np.zeros(1600, np.float32)]); x = (x - x.mean()) / np.sqrt(x.var() + 1e-7)
     return torch.log_softmax(model()["m"](torch.from_numpy(x)[None]).logits[0], -1).numpy()
 def compare(path, ps):

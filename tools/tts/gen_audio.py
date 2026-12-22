@@ -226,6 +226,9 @@ def speech_text_sentence(en):
     s = re.sub(r"^\s*\d+\.\s*_{2,}\s+(?=[A-Z].*\.\s*$)", "", s)               # "41. ______ Taking action ... families.": a whole sentence follows the blank
     s = re.sub(r"\b1/70 of\b", "one seventieth of", s)
     s = re.sub(r"\bShenzhou-(?=\d)", "Shenzhou ", s)
+    s = re.sub(r"\s*·\s*", ". ", re.sub(r"^\s*·\s*", "", s)) if "·" in s else s   # "Passage A · Title": a pause between the two
+    s = re.sub(r"(?<=[A-Za-z])\s*>\s*(?=[A-Z])", ", ", s)                      # Home > China > Culture
+    s = re.sub(r"\bAI-(?=[a-z])", "AI ", s)                                   # AI-powered: both letters stressed
     s = re.sub(r"(?<=[a-z]{2})\((?=[A-Za-z0-9]{2})", " (", s)                  # Liu Yuxi(772-842)
     s = re.sub(r"(\d) mins?\b\.?", r"\1 minutes", s)
     s = re.sub(r"\bRd\.(?=\s+[A-Z])", "Road,", s)
@@ -290,16 +293,20 @@ def speech_text_sentence(en):
     s = s.replace("&", " and ")
     s = re.sub(r"[" + CJK + r"]+", " ", s)
     s = re.sub(r"_{2,}", " ", s)
+    s = re.sub(r"^\s*\.\s+(?=[A-Za-z])", "", s)                              # 雨水 · rain water
     s = re.sub(r"(?<!\.m)([.!?:;])\s*,\s*", r"\1 ", s)
     s = re.sub(r"([ap]\.m\.)\.", r"\1", s)
     s = re.sub(r"(\b[ap]\.m\.|\betc\.)\s+(?=[A-Z])(?!(?:" + "|".join(list(DAYS.values()) + MONTH_NAMES) + r")\b)", r"\1 . ", s)   # sentence break after p.m.
     s = re.sub(r",(\s*,)+", ",", s)
     s = re.sub(r"\s+", " ", s).strip(" ,;")
+    s = re.sub(r"(?<=[!?])\.(?=\s|$)", "", re.sub(r"\s*:\.?$", "", s))          # "Tips:" was heard as "tipsa"; "overweight?." from 【…?】
     if s and s[-1] not in ".!?\"'":
         s += "."
     return s
 
 ARTICLES = {"a", "an", "the"}
+LETTER_AFTER = set("Passage Text Plan Part Group Class Section Level Option Vitamin Type Building".split())
+STRONG = {"ðən": "ðˈæn", "ɐn": "ˈæn", "ɐ": "ˈA", "ðə": "ðˈʌ"}                  # forms used when the word stands alone
 GRAM = {"时间": "time", "形容词最高级": "superlative", "形容词比较级": "comparative", "宾语": "something", "名词": "noun", "复数名词": "plural noun", "介词短语": "prepositional phrase",
         "最高级": "superlative", "比较级": "comparative", "助动词": "auxiliary verb", "主语": "subject", "形容词": "adjective",
         "副词": "adverb", "动词": "verb", "动词原形": "base verb"}
@@ -315,6 +322,10 @@ def speech_text_word(w):
         return "the more something, the something."
     if re.search(r"(?:\.{2,}|…|\?).*\s…{2,}$", s):                              # "How about ...? ……": the dots after the entry belong to its Chinese
         s = re.sub(r"\s…{2,}$", "", s)
+    s = re.sub(r"^['’]d like to do\s*=\s*(?=would like to do)", "", s)
+    s = re.sub(r"^(?:\.{2,}|…+)\s*-(?=year-old)", "", s)
+    s = re.sub(r"(?<=[A-Za-z.…])\s*=\s*(?=[A-Za-z])", ", ", s)                 # buy sb sth = buy sth for sb
+    s = re.sub(r"\bAI-(?=[a-z])", "AI ", s)
     for a, b in PAIRS:
         s = re.sub(rf"^{a} ?(?:\.{{2,}}|…+)\s*,?\s*{b}(?:\s*(?:\.{{2,}}|…+))?$", f"{a}, {b}", s)
     s = re.sub(r"\bNo\.\s*(?=\d)", "number ", s)
@@ -515,6 +526,13 @@ def main():
                 t.phonemes = pinyin_phonemes(m); mark.add(id(t))
             if t.text == "No." and not re.match(r"\d", (toks[i + 1].text or "") if i + 1 < len(toks) else ""):   # "No. We will go to a farm.": not "number"
                 t.phonemes = "nˈO."; mark.add(id(t))
+        for t in toks:                                   # cotton, forgotten: from "tn" the voice drops the n ("cot"); "tᵊn" is complete
+            t.phonemes = re.sub(r"(?<=t)n(?=[zd]?$|li$)", "ᵊn", t.phonemes).replace("nˈIndi", "nˈInti") if t.phonemes else t.phonemes   # ninety: a clear t, not "nindy"
+        for t in toks:                                   # P.E.: two separate letters, or it is heard as "P"
+            t.phonemes = "pˌi ˈi" if t.phonemes == "pˌiˈi" else t.phonemes
+        for i, t in enumerate(toks):                     # Passage A, Plan A, "confuse A with B": the letter, not the article
+            if t.text == "A" and ((i and toks[i - 1].text in LETTER_AFTER) or any(x.text == "B" for x in toks[i + 1:i + 5]) or (i == 0 and len(toks) > 1 and toks[1].text == ".")):
+                t.phonemes = "ˈA"
         for t in words:                                  # Ms without a dot: /mɪz/, not "M S"
             if t.text == "Ms":
                 t.phonemes = "mˈɪz"; mark.add(id(t))
@@ -544,11 +562,28 @@ def main():
     # Words: a word read entirely on its own comes out unnatural (edge breaths, "face"->"vase", "since"->"sinsa").
     # So each word is read as the second sentence after a short lead-in, "Now, listen to this one. <word>.",
     # and cut out at the pause between the two sentences (located with the model's own phoneme timestamps).
+    def alone(toks):
+        """A word or phrase read on its own needs a stressed syllable: in "than." or "get up." the library stresses nothing (weak forms are for sentences)."""
+        ws = [t for t in toks if t.phonemes and re.search(r"[^\W\d_]", t.phonemes)]
+        if not ws or any("ˈ" in t.phonemes for t in ws):
+            return
+        def hit(t):
+            q = STRONG.get(t.phonemes, t.phonemes)
+            t.phonemes = q if "ˈ" in q else q.replace("ˌ", "ˈ", 1) if "ˌ" in q else re.sub(r"([AIOWYiuæɑɔəɐʌɛɪʊɜ])", r"ˈ\1", q, count=1)
+        half = [t for t in ws if "ˌ" in t.phonemes and t.text != "I"]
+        if len(ws) == 1: hit(ws[0])
+        elif [t.text.lower() for t in ws[1:2]] == ["and"] and len(half) > 1: [hit(t) for t in half]   # ups and downs
+        elif half: hit(half[-1])
+        else: hit(next((t for t in reversed(ws) if t.text.lower() in ("get", "got", "been", "gone", "have")), ws[-1]))   # have to, get it; as for, be from
+
     LEAD = "Now, listen to this one."              # leaves the longest clean pause before the word (2026-12-22 test: at least 145 ms)
     lead_n = len(phonemize(LEAD))
 
     def word_tokens(text):
         toks = phonemize(LEAD + " " + text)
+        k = next((i for i, t in enumerate(toks[:lead_n]) if t.text == "one."), None)
+        if k is not None:                          # "one. car.": spaCy sometimes takes "one." for an abbreviation, which would swallow the word
+            head = phonemize(LEAD); head[-1].whitespace = toks[k].whitespace; toks = head + toks[k + 1:]
         return toks, toks[lead_n:]
 
     def synth_word(toks, speed, seed):
@@ -601,7 +636,14 @@ def main():
                 if p and p != head[0].phonemes:
                     head[0].phonemes = p
                     key = slug + "_" + pc
+            alone(toks_w)
+            for t in toks_w:                             # "as something as something" is heard as "is something" when the second as is weak
+                if t.phonemes == "æz" and "something as " in text: t.phonemes = "ˌæz"
+            if single and head and bare in readings.ALONE:
+                head[0].phonemes = readings.ALONE[bare]
             ps = " ".join(t.phonemes or "" for t in toks_w)
+            if not re.search(r"[^\W\d_]", ps):
+                raise RuntimeError(f"no phonemes for {w!r}")
             path = os.path.join(AUD, "w", key + EXT)
             items.append({"kind": "w", "w": w, "pos": pos, "key": key, "text": text, "ps": ps, "file": os.path.relpath(path, os.path.dirname(AUD))})
             if only is not None and "w:" + key not in only:
@@ -622,7 +664,9 @@ def main():
                 continue
             key = fnv8(norm_sentence(en))
             path = os.path.join(AUD, "s", pid, key + EXT)
-            toks_s = phonemize(text)
+            one = len(text.split()) == 1                 # "Tips." alone is unsteady ("tepsa"): one word is recorded like the word files, after a lead-in
+            all_s, toks_s = word_tokens(text) if one else (None, phonemize(text))
+            if one: alone(toks_s)
             ps = " ".join((t.phonemes or "") for t in toks_s)
             items.append({"kind": "s", "sec": st["sec"], "en": en, "key": key, "text": text, "file": os.path.relpath(path, os.path.dirname(AUD)), "ps": ps})
             if only is not None and "s:" + key not in only:
@@ -631,7 +675,7 @@ def main():
                 continue
             if dry:
                 print("CHANGED S", key, "|", text, "\n   old:", prev.get(items[-1]["file"]), "\n   new:", ps, flush=True); continue
-            a = synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
+            a = synth_word(all_s, SPEED_SENT, clip_seed("s", key)) if one else synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
             encode(finish(a, (0.06, 0.18)), path, 32)
             print("S", key, "|", text, flush=True)
     os.makedirs(RECORDS, exist_ok=True)

@@ -60,6 +60,7 @@
 | 注音 | misaki 0.9.4（Kokoro 自带的英语注音）+ spaCy `en_core_web_sm` 3.7.1；查不到的词用 espeak-ng 兜底 | `requirements.lock.txt` |
 | 中文人名 | 按英语母语者读拼音的方式注音（`pinyin.py`） | 第 11 节 |
 | 校对模型 | faster-whisper `small.en`（提交号 `d1d751a5f8271d482d14ca55d9e2deeebbae577f`）和 `medium.en`（提交号 `a29b04bd15381511a9af671baec01072039215e3`） | `listen.py` |
+| 音素核对模型 | `facebook/wav2vec2-lv-60-espeak-cv-ft`（提交号 `ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4`），只听音素、不认识单词 | `phones.py` |
 
 模型文件的 sha256（脚本每次运行都会核对，不一致就直接停止）：
 
@@ -173,7 +174,11 @@ tools/tts/.venv/bin/python tools/tts/listen.py jn-9-zhongkao-2026
   （`carrier_next_word.f32`），因为孤立的一个词连人都容易听错。句子：先用 `small.en`，对不上的再用 `medium.en`。
 - “听对” = 文字相同，或只差空格、缩写，或者音标完全相同（son / sun 听起来就是一样的）。
 - 同时检查声音本身：开头结尾是否安静、有没有底噪、爆音、单词前的杂音、过长的停顿、过长或过短。
-- 不过关的自动换 1、2、3 号种子重录，第一个过关的采用。用了几号种子写在 `<试卷id>.listen.json` 的 `alt` 里，
+- 再逐个音素核对（`phones.py`）：把应有的音标和录音强制对齐，该有的音一个不能少、不能多。识别模型认识单词，会把读错的词
+  “自动听对”（AI-powered 读成 A-A powered、photo 少了最后一个音，它照样写对），这个模型不会。正常的弱读、连读不算错，
+  哪些算正常写在 `phones.py` 的表里。
+- 识别模型没听对、但每个音素都对的（riding / writing 同音，人名地名），换过种子仍没有更好的，就算过关，`by` 记 `phones`。
+- 不过关的自动换 1、2、3 号种子重录（`--seeds 8` 可以多试），第一个过关的采用。用了几号种子写在 `<试卷id>.listen.json` 的 `alt` 里，
   汇总到 `alt_seeds.json`，以后照样能逐字节重录。
 - 每段的识别结果和声音数据都在 `<试卷id>.listen.json`。
 
@@ -415,7 +420,9 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 | `README.md` | 本说明 |
 | `gen_audio.py` | 生成单词和句子音频（全部参数和规则都在这里） |
 | `listen.py` | 过关检查：两个识别模型听、查杂声，不过关的换种子重录 |
-| `alt_seeds.json` | 哪些片段用了 1～3 号种子 |
+| `phones.py` | 逐个音素核对，查出识别模型会自动“听对”的错误；也可单独运行，核对整套试卷 |
+| `alt_seeds.json` | 哪些片段用了 1 号以后的种子 |
+| `approved.json` | 人工核对过、确认没读错的片段 |
 | `verify.py` | 旧的校对脚本（MP3 时期用的，留作参考） |
 | `extract.js` | 从 `papers/<试卷>.js` 取出要读的句子和单词 |
 | `pinyin.py` | 中文拼音 → 英语式读音 |
