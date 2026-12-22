@@ -1,0 +1,8 @@
+W-025: 161 clips, 158 pass at once
+  seed 1: 3 tried, 0 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-025: clips 161 first 158 other seed 0 left 3
+LEFT w forgotten | forgotten. | Next word. Forgot. / Next word. Forgot. | 0.143 []
+LEFT w four-thousandths~a4026513 | four-thousandths. | Next word, four-thousandths. / Next word, four-thousands. | 0.0 []
+LEFT w further-one-s-studies~743cf9aa | further one's studies. | Next word. Further one studies. / Next word. Further one studies. | 0.062 []
