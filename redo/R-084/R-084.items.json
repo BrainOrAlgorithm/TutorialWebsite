@@ -1,0 +1,152 @@
+{
+ "id": "R-084",
+ "unknown": [
+  "le=lə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "well-written",
+   "pos": "adj.",
+   "key": "well-written~d654c80b",
+   "text": "well-written.",
+   "ps": "wˌɛlɹˈɪtᵊn .",
+   "file": "audio/w/well-written~d654c80b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "not as ... as ...",
+   "pos": "",
+   "key": "not-as-as~c78aa962",
+   "text": "not as something as something.",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-as-as~c78aa962.opus"
+  },
+  {
+   "kind": "w",
+   "w": "toddler",
+   "pos": "n.",
+   "key": "toddler",
+   "text": "toddler.",
+   "ps": "tˈɑdləɹ .",
+   "file": "audio/w/toddler.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take an active part in",
+   "pos": "",
+   "key": "take-an-active-part-in",
+   "text": "take an active part in.",
+   "ps": "tˈAk ɐn ˈæktɪv pˈɑɹt ˈɪn .",
+   "file": "audio/w/take-an-active-part-in.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many parents who have signed their children up for these \"AI-powered study rooms\" are far from impressed.",
+   "key": "9fda08a4",
+   "text": "Many parents who have signed their children up for these \"AI powered study rooms\" are far from impressed.",
+   "file": "audio/s/R-084/9fda08a4.opus",
+   "ps": "mˈɛni pˈɛɹᵊnts hˌu hæv sˈInd ðɛɹ ʧˈɪldɹᵊn ˌʌp fɔɹ ðiz “ ˈAˌI pˈWəɹd stˈʌdi ɹˈumz ” ɑɹ fˈɑɹ fɹʌm ɪmpɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "MiCO is also expected to collect information on more migratory sea animals because there is less than one-third of data collected now.",
+   "key": "b12b2851",
+   "text": "MiCO is also expected to collect information on more migratory sea animals because there is less than one-third of data collected now.",
+   "file": "audio/s/R-084/b12b2851.opus",
+   "ps": "mˌikˈO ɪz ˈɔlsO ɪkspˈɛktᵻd tə kəlˈɛkt ˌɪnfəɹmˈAʃən ˌɔn mˈɔɹ mˈIɡɹətˌɔɹi sˈi ˈænəmᵊlz bəkˈʌz ðɛɹ ɪz lˈɛs ðən wˌʌnθˈɜɹd ʌv dˈATə kəlˈɛktᵻd nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To make sure everyone has a good time, please follow our rules:",
+   "key": "c1810aed",
+   "text": "To make sure everyone has a good time, please follow our rules.",
+   "file": "audio/s/R-084/c1810aed.opus",
+   "ps": "tə mˌAk ʃˈʊɹ ˈɛvɹiwən hæz ɐ ɡˈʊd tˈIm , plˈiz fˈɑlO ˌWəɹ ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I enjoyed taking photos of my plant every day.",
+   "key": "cd4c2f78",
+   "text": "I enjoyed taking photos of my plant every day.",
+   "file": "audio/s/R-084/cd4c2f78.opus",
+   "ps": "ˌI ɪnʤˈYd tˈAkɪŋ fˈOTˌOz ʌv mI plˈænt ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On my first day of kindergarten, I was filled with excitement mixed with anxiety.",
+   "key": "0e8b2408",
+   "text": "On my first day of kindergarten, I was filled with excitement mixed with anxiety.",
+   "file": "audio/s/R-084/0e8b2408.opus",
+   "ps": "ˌɔn mI fˈɜɹst dˈA ʌv kˈɪndəɹɡˌɑɹtᵊn , ˌI wʌz fˈɪld wɪð ɪksˈItmənt mˈɪkst wɪð æŋzˈIəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look at the old photos in your grandparents' home.",
+   "key": "0efca2bb",
+   "text": "Look at the old photos in your grandparents' home.",
+   "file": "audio/s/R-084/0efca2bb.opus",
+   "ps": "lˈʊk æt ði ˈOld fˈOTˌOz ɪn jʊɹ ɡɹˈændpˌɛɹənts hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She held the kitten in her arms all evening.",
+   "key": "a2077368",
+   "text": "She held the kitten in her arms all evening.",
+   "file": "audio/s/R-084/a2077368.opus",
+   "ps": "ʃˌi hˈɛld ðə kˈɪtᵊn ɪn hɜɹ ˈɑɹmz ˈɔl ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We put up our photos from school activities.",
+   "key": "0eef8e41",
+   "text": "We put up our photos from school activities.",
+   "file": "audio/s/R-084/0eef8e41.opus",
+   "ps": "wˌi pˌʊt ˌʌp ˌWəɹ fˈOTˌOz fɹʌm skˈul æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Questionnaire (调查问卷)",
+   "key": "92127a6d",
+   "text": "Questionnaire.",
+   "file": "audio/s/R-084/92127a6d.opus",
+   "ps": "kwˌɛsʧənˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This time, he said, “chī nǐ fàn le ma?”",
+   "key": "6e2a782e",
+   "text": "This time, he said, “chī nǐ fàn le ma?”.",
+   "file": "audio/s/R-084/6e2a782e.opus",
+   "ps": "ðˌɪs tˈIm , hi sˈɛd , “ ʧˈɜɹ nˈi fˈɑn lə mˈɑ ? ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Kuaiban, a folk art form, has a long history.",
+   "key": "ba1434d7",
+   "text": "Kuaiban, a folk art form, has a long history.",
+   "file": "audio/s/R-084/ba1434d7.opus",
+   "ps": "kwˌIbˈɑn , ɐ fˈOk ˈɑɹt fˈɔɹm , hæz ɐ lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever tried zongzi?",
+   "key": "a86d8166",
+   "text": "Have you ever tried zongzi?",
+   "file": "audio/s/R-084/a86d8166.opus",
+   "ps": "hˌæv ju ˈɛvəɹ tɹˈId dzˌʊŋdzˈə ?"
+  }
+ ]
+}
