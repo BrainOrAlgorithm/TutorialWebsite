@@ -1,0 +1,60 @@
+{
+ "id": "R4-008",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "For",
+   "pos": "prep.",
+   "key": "for~0f7e1b30",
+   "text": "For.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for~0f7e1b30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Because",
+   "pos": "conj.",
+   "key": "because~6c4d03fb",
+   "text": "Because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because~6c4d03fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "However",
+   "pos": "adv.",
+   "key": "however~a5a5d43d",
+   "text": "However.",
+   "ps": "hWˈɛvəɹ .",
+   "file": "audio/w/however~a5a5d43d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Nervously",
+   "pos": "adv.",
+   "key": "nervously~20aacc2e",
+   "text": "Nervously.",
+   "ps": "nˈɜɹvəsli .",
+   "file": "audio/w/nervously~20aacc2e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Pleased",
+   "pos": "adj.",
+   "key": "pleased~fb82b4a5",
+   "text": "Pleased.",
+   "ps": "plˈizd .",
+   "file": "audio/w/pleased~fb82b4a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Look at",
+   "pos": "v. phr.",
+   "key": "look-at~10246477",
+   "text": "Look at.",
+   "ps": "lˈʊk æt .",
+   "file": "audio/w/look-at~10246477.opus"
+  }
+ ]
+}
