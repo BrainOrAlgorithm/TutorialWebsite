@@ -1,0 +1,150 @@
+{
+ "id": "R-070",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "shell",
+   "pos": "",
+   "key": "shell",
+   "text": "shell.",
+   "ps": "ʃˈɛl .",
+   "file": "audio/w/shell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "been to (have been to)",
+   "pos": "phr.",
+   "key": "been-to-have-been-to~300724f0",
+   "text": "been to, have been to.",
+   "ps": "bɪn tu , hæv bˈɪn tu .",
+   "file": "audio/w/been-to-have-been-to~300724f0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down",
+   "pos": "adj.",
+   "key": "down",
+   "text": "down.",
+   "ps": "dˈWn .",
+   "file": "audio/w/down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relieve study stress",
+   "pos": "",
+   "key": "relieve-study-stress",
+   "text": "relieve study stress.",
+   "ps": "ɹəlˈiv stˈʌdi stɹˈɛs .",
+   "file": "audio/w/relieve-study-stress.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The bread in this shop is fresh and delicious.",
+   "key": "f9252397",
+   "text": "The bread in this shop is fresh and delicious.",
+   "file": "audio/s/R-070/f9252397.opus",
+   "ps": "ðə bɹˈɛd ɪn ðɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we do something we love, such as drawing or playing the guitar, we become more confident.",
+   "key": "c5b48e57",
+   "text": "When we do something we love, such as drawing or playing the guitar, we become more confident.",
+   "file": "audio/s/R-070/c5b48e57.opus",
+   "ps": "wˌɛn wi dˈu sˈʌmθˌɪŋ wi lˈʌv , sˈʌʧ æz dɹˈɔɪŋ ɔɹ plˈAɪŋ ðə ɡətˈɑɹ , wi bəkˈʌm mˈɔɹ kˈɑnfədᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They started with cellulose (纤维素) taken from cotton.",
+   "key": "de9fb29b",
+   "text": "They started with cellulose taken from cotton.",
+   "file": "audio/s/R-070/de9fb29b.opus",
+   "ps": "ðˌA stˈɑɹTᵻd wɪð sˈɛljəlˌOs tˈAkən fɹʌm kˈɑtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't take photos.",
+   "key": "1b4ab555",
+   "text": "Don't take photos.",
+   "file": "audio/s/R-070/1b4ab555.opus",
+   "ps": "dˈOnt tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can certainly use my pencils to draw a picture.",
+   "key": "8237e58a",
+   "text": "You can certainly use my pencils to draw a picture.",
+   "file": "audio/s/R-070/8237e58a.opus",
+   "ps": "jˌu kæn sˈɜɹtᵊnli jˈuz mI pˈɛnsᵊlz tə dɹˈɔ ɐ pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Alia saw her classmates looking at their faces carefully and drawing slowly.",
+   "key": "0fd4675e",
+   "text": "Alia saw her classmates looking at their faces carefully and drawing slowly.",
+   "file": "audio/s/R-070/0fd4675e.opus",
+   "ps": "ˈɑliə sˈɔ hɜɹ klˈæsmˌAts lˈʊkɪŋ æt ðɛɹ fˈAsᵻz kˈɛɹfᵊli ænd dɹˈɔɪŋ slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A single dandelion can produce over 100 seeds, and the wind can carry them far away.",
+   "key": "1d4018dd",
+   "text": "A single dandelion can produce over 100 seeds, and the wind can carry them far away.",
+   "file": "audio/s/R-070/1d4018dd.opus",
+   "ps": "ɐ sˈɪŋɡᵊl dˈændəlˌIən kæn pɹədˈus ˈOvəɹ wˈʌn hˈʌndɹəd sˈidz , ænd ðə wˈɪnd kæn kˈɛɹi ðˌɛm fˈɑɹ əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Activities:",
+   "key": "e96380a6",
+   "text": "Activities.",
+   "file": "audio/s/R-070/e96380a6.opus",
+   "ps": "æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Alan",
+   "key": "6fc85ac7",
+   "text": "Alan.",
+   "file": "audio/s/R-070/6fc85ac7.opus",
+   "ps": "ˈælən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I also collect musical instruments (乐器) from China like erhu, dizi, xiao, suona and pipa.",
+   "key": "d2c3893d",
+   "text": "I also collect musical instruments from China like erhu, dizi, xiao, suona and pipa.",
+   "file": "audio/s/R-070/d2c3893d.opus",
+   "ps": "ˌI ˈɔlsO kəlˈɛkt mjˈuzəkᵊl ˈɪnstɹəmənts fɹʌm ʧˈInə lˈIk əɹhˈu , dˌidzˈə , ʃjˈW , swˌɔnˈɑ ænd pˈipə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The picture looked simple, but it took her three hours.",
+   "key": "64524411",
+   "text": "The picture looked simple, but it took her three hours.",
+   "file": "audio/s/R-070/64524411.opus",
+   "ps": "ðə pˈɪkʧəɹ lˈʊkt sˈɪmpəl , bˌʌt ɪt tˈʊk hɜɹ θɹˈi ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I hope you'll like my plan.",
+   "key": "2e053bc2",
+   "text": "I hope you'll like my plan.",
+   "file": "audio/s/R-070/2e053bc2.opus",
+   "ps": "ˌI hˈOp jul lˈIk mI plˈæn ."
+  }
+ ]
+}
