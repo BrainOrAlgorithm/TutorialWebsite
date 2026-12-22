@@ -1,0 +1,60 @@
+{
+ "id": "R4-007",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "In",
+   "pos": "prep.",
+   "key": "in~40e8c8be",
+   "text": "In.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in~40e8c8be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "who",
+   "pos": "pron.",
+   "key": "who",
+   "text": "who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Next",
+   "pos": "adv.",
+   "key": "next~dce2da08",
+   "text": "Next.",
+   "ps": "nˈɛkst .",
+   "file": "audio/w/next~dce2da08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Normally",
+   "pos": "adv.",
+   "key": "normally~1cfe6579",
+   "text": "Normally.",
+   "ps": "nˈɔɹməli .",
+   "file": "audio/w/normally~1cfe6579.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Energy",
+   "pos": "n.",
+   "key": "energy~17278db5",
+   "text": "Energy.",
+   "ps": "ˈɛnəɹʤi .",
+   "file": "audio/w/energy~17278db5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Leave",
+   "pos": "v.",
+   "key": "leave~fa2f3260",
+   "text": "Leave.",
+   "ps": "lˈiv .",
+   "file": "audio/w/leave~fa2f3260.opus"
+  }
+ ]
+}
