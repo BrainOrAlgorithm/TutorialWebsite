@@ -1,0 +1,96 @@
+{
+ "id": "R2-020",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "boulder",
+   "pos": "",
+   "key": "boulder",
+   "text": "boulder.",
+   "ps": "bˈOldəɹ .",
+   "file": "audio/w/boulder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joy",
+   "pos": "",
+   "key": "joy",
+   "text": "joy.",
+   "ps": "ʤˈY .",
+   "file": "audio/w/joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrong",
+   "pos": "n.",
+   "key": "wrong",
+   "text": "wrong.",
+   "ps": "ɹˈɔŋ .",
+   "file": "audio/w/wrong.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They do not walk into me or make me fall down.",
+   "key": "17cd85d6",
+   "text": "They do not walk into me or make me fall down.",
+   "file": "audio/s/R2-020/17cd85d6.opus",
+   "ps": "ðˌA dˈu nˌɑt wˈɔk ˈɪntu mˌi ɔɹ mˌAk mˌi fˈɔl dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Wei: I'm at the theatre in Jinan.",
+   "key": "3b59a8da",
+   "text": "Wang Wei: I'm at the theatre in Jinan.",
+   "file": "audio/s/R2-020/3b59a8da.opus",
+   "ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "key": "5bdf07b3",
+   "text": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "file": "audio/s/R2-020/5bdf07b3.opus",
+   "ps": "ɡˈId : jˈɛs . ðˌA ɹˈiʧt jˈʊɹəp θɹu ðə mˈɛɹətˌIm sˈɪlk ɹˈOd ɪn ðə fˌɪftˈinθ sˈɛnʧəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Family: Mum: Jenny White Dad: Mike White",
+   "key": "85aee2fb",
+   "text": "Family: Mum: Jenny White. Dad: Mike White.",
+   "file": "audio/s/R2-020/85aee2fb.opus",
+   "ps": "fˈæmᵊli : mˈʌm : ʤˈɛni wˈIt . dˈæd : mˈIk wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Well done, Wang Han.",
+   "key": "abb305ff",
+   "text": "\"Well done, Wang Han.",
+   "file": "audio/s/R2-020/abb305ff.opus",
+   "ps": "“ wˈɛl dˈʌn , wˈɑŋ hˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you. Is this a photo of your family?",
+   "key": "d3774cfe",
+   "text": "B: Thank you. Is this a photo of your family?",
+   "file": "audio/s/R2-020/d3774cfe.opus",
+   "ps": "bˈi : θˈæŋk ju . ˌɪz ðɪs ɐ fˈOTˌO ʌv jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Good morning, everyone!",
+   "key": "ed0ff4d4",
+   "text": "Good morning, everyone!",
+   "file": "audio/s/R2-020/ed0ff4d4.opus",
+   "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən !"
+  }
+ ]
+}
