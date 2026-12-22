@@ -93,7 +93,7 @@ def fnv8(s):
 
 def clip_seed(kind, key):
     """Each clip gets its own fixed random seed, derived from its file key (README §6).
-    A clip that did not pass the listening check with seed 0 uses seed number n (alt_seeds.json)."""
+    A clip that did not pass the listening check with seed 0 uses seed number n (alt_seeds.json); "L<n>": seed n and another lead-in, see synth_lead()."""
     n = ALT.get(kind + ":" + key, 0)
     return int(fnv8(kind + ":" + key + (f"#{n}" if n else "")), 16)
 
@@ -193,6 +193,8 @@ def say_yuan(m):
     i, d = m.group(1).replace(",", ""), (m.group(2) or "").rstrip("0")
     return (f"{int(i):,}" if len(i) > 3 else i) + ("." + d if d else "") + " yuan"
 PER = r"(person|people|day|night|hour|month|year|week|kg|ticket|time|piece|bottle|box|pair|set|class|lesson|family|room)\b"
+HEADINGS = ["Welcome to China's Art Museum", "Flying kites", "Enjoying flowers", "Healthy school lunch", "A big farm", "No littering", "Say no to drawing",
+            "Just look with your eyes", "No fire in forests", "Be a nice person"]     # headings that stand in one line with the first sentence of the paragraph
 SPECIAL_S = {   # whole sentences no general rule can read well
     "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)²":
         "Work out your Body Mass Index: BMI equals weight in kilograms divided by height in meters squared",
@@ -246,6 +248,9 @@ def speech_text_sentence(en):
     s = re.sub(r"\b(JOIN|CONTACT|ABOUT|FOLLOW|CALL|HELP|VISIT|WITH) US\b", lambda m: m.group(1).capitalize() + " us", s)   # not "U S"
     s = re.sub(r"\b(Shenzhou|Tiangong|War|Chart|Part|Unit|Chapter|Type|Phase) ([IVX]+)\b",
                lambda m: m.group(1) + " " + (n2w(ROMAN[m.group(2)]) if m.group(2) in ROMAN else m.group(2)), s)   # Shenzhou XXI
+    s = re.sub(r"\b(Hall|Apprentice|Oracle) (I{1,3}|IV)(?=\s*[:.,])", lambda m: m.group(1) + " " + n2w(["I", "II", "III", "IV"].index(m.group(2)) + 1), s)   # Hall IV: hall four
+    s = re.sub(r"(?<=[A-Za-z0-9]) (?=(?:Writer|Location|Class|Grade|Birthday|Dad): )", ". ", s)      # "Clay Art Location: ...", "PETER PAN Writer: ...": a pause between the two
+    s = re.sub(r"^(" + "|".join(HEADINGS) + r") (?=[A-Z])", r"\1. ", s)
     s = re.sub(r"\bN[oO]\.\s*(?=\d)", "number ", s)                          # No.3 High School
     s = re.sub(r"\b((?:19|20)\d\d)-(\d{1,2})-(\d{1,2})\b", say_date, s)
     s = re.sub(r"\b(\d{1,2})-(\d{1,2})-(\d{1,2})\b", lambda m: " ".join(n2w(int(x)) for x in m.groups()), s)   # the 20-20-20 rule
@@ -577,6 +582,7 @@ def main():
         else: hit(next((t for t in reversed(ws) if t.text.lower() in ("get", "got", "been", "gone", "have")), ws[-1]))   # have to, get it; as for, be from
 
     LEAD = "Now, listen to this one."              # leaves the longest clean pause before the word (2026-12-22 test: at least 145 ms)
+    LEAD2 = "This is the next one."                # for a word that does not come out right after LEAD
     lead_n = len(phonemize(LEAD))
 
     def word_tokens(text):
@@ -586,7 +592,12 @@ def main():
             head = phonemize(LEAD); head[-1].whitespace = toks[k].whitespace; toks = head + toks[k + 1:]
         return toks, toks[lead_n:]
 
-    def synth_word(toks, speed, seed):
+    def synth_lead(toks, lead, speed, seed):
+        """alt "L<n>". A few short sentences have a trace of noise at the beginning or the end with every seed ("Good morning, everyone(z)."); read after a lead-in they are clean."""
+        head = phonemize(lead); head[-1].whitespace = " "
+        return synth_word(head + toks, speed, seed, len(head))
+
+    def synth_word(toks, speed, seed, lead_n=lead_n):
         torch.manual_seed(seed)
         chunks = [c for c in pipe.en_tokenize(toks) if c[1]]
         if len(chunks) != 1:
@@ -652,7 +663,8 @@ def main():
                 continue
             if dry:
                 print("CHANGED W", key, "|", text, "|", prev.get(items[-1]["file"], (None, None))[1], "->", ps, flush=True); continue
-            a = synth_word(all_w, SPEED_WORD, clip_seed("w", key))
+            lead = str(ALT.get("w:" + key, "")).startswith("L")
+            a = synth_lead(toks_w, LEAD2, SPEED_WORD, clip_seed("w", key)) if lead else synth_word(all_w, SPEED_WORD, clip_seed("w", key))
             encode(finish(a, (0.08, 0.15)), path, 48)
             print("W", key, "|", text, "|", ps, flush=True)
     # ---- sentences (per paper)
@@ -675,7 +687,8 @@ def main():
                 continue
             if dry:
                 print("CHANGED S", key, "|", text, "\n   old:", prev.get(items[-1]["file"]), "\n   new:", ps, flush=True); continue
-            a = synth_word(all_s, SPEED_SENT, clip_seed("s", key)) if one else synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
+            if str(ALT.get("s:" + key, "")).startswith("L"): a = synth_lead(toks_s, LEAD2 if one else LEAD, SPEED_SENT, clip_seed("s", key))
+            else: a = synth_word(all_s, SPEED_SENT, clip_seed("s", key)) if one else synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
             encode(finish(a, (0.06, 0.18)), path, 32)
             print("S", key, "|", text, flush=True)
     os.makedirs(RECORDS, exist_ok=True)

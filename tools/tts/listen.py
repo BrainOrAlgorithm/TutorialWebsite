@@ -3,7 +3,7 @@ Usage: listen.py <id> [--paper-file F] [--audio-root DIR] [--records-dir DIR] [-
   gen_audio.py 生成之后运行。单词由 small.en 和 medium.en 两个模型各听一遍，两个都要对；句子先用 small.en，对不上的再用 medium.en。
   “对”= 文字相同、只差空格或缩写（wild flowers / wildflowers，you are / you're），或者音标完全相同（son / sun）。
   再逐个音素核对（phones.py，不认识单词，不会把读错的词“自动听对”）：该有的音一个不能少、不能多。
-  声音：开头结尾要安静，没有爆音、长停顿，长度正常。不过关的换 1～N 号种子（默认 3）重录，第一个过关的采用，记在 alt_seeds。
+  声音：开头结尾要安静，没有爆音、长停顿，停顿前面没有“嘶”的小杂音，长度正常。不过关的换 1～N 号种子（默认 3）重录，再不行就用另一句引子录（L0～L3），第一个过关的采用，记在 alt_seeds。
   识别模型没听对、但逐个音素全部正确的（riding / writing，人名地名），by = "phones"：各个种子里没有更好的就算过关。
   -> <records-dir>/<id>.listen.json：{"clips":[{kind,key,text,ok,by,asr,near,...声音数据}], "alt":{"w:key":n}}；没过关的 ok=false，要人工看。"""
 import json, os, re, shutil, subprocess, sys, tempfile, warnings
@@ -56,7 +56,7 @@ def judge(ref, hyp, word):
 def load(path, sr): return np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"], capture_output=True).stdout, np.float32)
 CAR = np.concatenate([np.fromfile(os.path.join(HERE, "carrier_next_word.f32"), np.float32), np.zeros(6000, np.float32)])
 db = lambda v: round(float(20 * np.log10(max(float(v), 1e-7))), 1)
-def sound(path, word, text):
+def sound(path, word, text, ps):
     a = load(path, 24000)
     if len(a) < 2400 or not np.isfinite(a).all(): return {"dur": len(a) / 24000}, ["empty"]
     pk = np.abs(a).max(); n = len(a) // 240; r = np.sqrt((a[:n * 240].reshape(n, 240) ** 2).mean(1)) + 1e-9; act = r > r.max() * 0.05
@@ -68,8 +68,10 @@ def sound(path, word, text):
     while j < n and r[j] > r.max() * 10 ** (-48 / 20): j += 1
     k = j
     while k < n and r[k] <= r.max() * 10 ** (-48 / 20): k += 1
-    if word and (j - i) <= 5 and 3 <= k - j < 60: m["blip"] = round(float((k - j) * 0.01), 2)         # a short sound on its own before the word
-    letters = len(re.sub(r"[^A-Za-z0-9]", "", text)); per = (m["dur"] - (0.23 if word else 0.24)) / max(letters, 1); bad = []
+    if word and (j - i) <= 5 and 3 <= k - j < 60:                                                         # a short sound on its own before the word
+        f = np.abs(np.fft.rfft(a[max(0, i - 4) * 240:k * 240])) ** 2; low = f[:int(len(f) * 500 / 12000)].sum() / f.sum()
+        if not (re.match(r"\W*[bdɡʤ]", ps) and low > 0.8): m["blip"] = round(float((k - j) * 0.01), 2)       # the soft hum before b, d, g is part of the sound
+    letters = max(len(re.sub(r"[^A-Za-z0-9]", "", text)), sum(len(phon.symbols(x)) for x in ps.split())); per = (m["dur"] - (0.23 if word else 0.24)) / max(letters, 1); bad = []
     if m["head"] > -45: bad.append("head")
     if m["tail"] > -45: bad.append("tail")
     if m["floor"] > -60: bad.append("noise")
@@ -79,14 +81,15 @@ def sound(path, word, text):
     if not 0.03 <= per <= (0.40 if letters < 6 else 0.20): bad.append("length")
     return m, bad
 def check(it, root):
-    path = os.path.join(root, it["file"]); word = it["kind"] == "w" or len(it["text"].split()) == 1; m, bad = sound(path, word, it["text"]); x = load(path, 16000)
+    path = os.path.join(root, it["file"]); word = it["kind"] == "w" or len(it["text"].split()) == 1; m, bad = sound(path, word, it["text"], it["ps"]); x = load(path, 16000)
     if word: x = np.concatenate([CAR, x])
     h = asr(SMALL, x); ok, near = judge(it["text"], h, word); hs, by = [h], "small" if ok else ""
     if word or not ok:
         h2 = asr(MEDIUM, x); ok2, near2 = judge(it["text"], h2, word); hs.append(h2)
         by = "both" if ok and ok2 else "medium" if ok2 else "small" if ok else ""; near = min(near, near2) if word else near2
         ok = (ok and ok2) if word else ok2
-    _, said, weak, extra = phon.compare(path, it["ps"]); df = phon.differences(it["ps"], weak, extra, said=said); few = phon.differences(it["ps"], weak, extra, -2.5, said)
+    _, said, weak, extra = phon.compare(path, it["ps"], word); df = phon.differences(it["ps"], weak, extra, said=said); hs_ = phon.hiss(path, it["ps"]); few = phon.differences(it["ps"], weak, extra, -2.5, said)
+    if hs_: bad = bad + ["hiss"]; m["hiss"] = hs_
     if not ok and not df: by = "phones"
     return {"kind": it["kind"], "key": it["key"], "text": it["text"], "ps": it["ps"], "ok": bool(ok and not df and not bad), "heard": bool(ok), "by": by, "near": near, "asr": hs, "said": said, "diff": df,
             "weak": round(-sum(x[4] for x in few), 1), "bad": bad, **m}
@@ -95,8 +98,8 @@ items = {k: i for k, i in items.items() if not (MODE == ["--sentences-only"] and
 res = {k: check(i, ROOT) for k, i in items.items()}; alt = {}
 rank = lambda r: (not r["bad"], r["ok"], not r["diff"], r["heard"], {"both": 2, "medium": 1, "small": 1}.get(r["by"], 0), -r["weak"], -r["near"])
 first = sum(r["ok"] for r in res.values()); print(f"{pid}: {len(res)} clips, {first} pass at once", flush=True)
-for n in range(1, SEEDS + 1):
-    todo = [k for k, r in res.items() if not r["ok"]]
+for n in [*range(1, SEEDS + 1), "L0", "L1", "L2", "L3"]:
+    todo = [k for k, r in res.items() if not r["ok"] and (r["by"] != "phones" or r["bad"] or n in (1, 2, 3)) and (n in range(1, SEEDS + 1) or len(r["ps"]) < 400)]
     if not todo: break
     t = tempfile.mkdtemp(); json.dump([f"{a}:{b}" for a, b in todo], open(t + "/only.json", "w")); json.dump({f"{a}:{b}": n for a, b in todo}, open(t + "/alt.json", "w"))
     subprocess.run([sys.executable, os.path.join(HERE, "gen_audio.py"), pid, "--only", t + "/only.json", "--alt", t + "/alt.json", "--audio-root", t + "/audio", "--records-dir", t + "/rec", *MODE, *(["--paper-file", PF] if PF else [])],

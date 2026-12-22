@@ -1,7 +1,7 @@
 """第三道检查（README §5）：逐个音素核对。用只听音素、不认识单词的模型（wav2vec2），它不会像 Whisper 那样把读错的词“自动听对”。
 Usage: phones.py <id> [--audio-root DIR] [--records-dir DIR] [--out DIR]
   读 <records-dir>/<id>.items.json 里每段应有的音标，和音频强制对齐，给每个音素打分。
-  -> <out>/<id>.ph.json：{"clips":[[kind,key,帧数,模型听到的音素,[不太像的音素...],[多出来的音素...]]]}
+  -> <out>/<id>.ph.json：{"clips":[[kind,key,帧数,模型听到的音素,[不太像的音素...],[多出来的音素...],[停顿前的小杂音...]]]}
      不太像的音素 = [第几个词,词里第几个音素,应有的音,得分(ln),[模型更偏向的音,得分]...]；得分 -0.7 以上的不记录（=没问题）。
      多出来的音素 = [在第几个词的第几个音素之后,多出的音,得分]。"""
 import glob, json, os, re, subprocess, sys
@@ -84,7 +84,24 @@ def differences(ps, weak, extra, thr=-4.0, said=None):
         if any(e in T.get(x, ()) for T in (NEARC, NEARV) for x in (s, nx or "")): continue
         o.append((ws[wi], ki, "+", e, p))
     return o
-_m = {}
+_m = {}; ALIGN = [None]                         # ALIGN: the last alignment, [(word, index, symbol)], seconds in the clip
+def hiss(path, ps, floor=-38, step=4):
+    """小杂音：停顿或句尾前面的音是元音、n、m、ŋ、l、r 时，声音停下来以后不应该再有“嘶”的一声（"everyone(z)."、"Mike(s), look"）。
+    用刚刚 compare() 的对齐结果，返回 [(词的音标, 秒, 嘶声比最响处低多少 dB, 平时的嘶声)]。"""
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", path, "-f", "f32le", "-ac", "1", "-ar", "24000", "-"], capture_output=True).stdout, np.float32); n = (len(x) - 480) // 120; o = []
+    if n < 20 or not ALIGN[0]: return o
+    P = np.abs(np.fft.rfft(np.lib.stride_tricks.sliding_window_view(x, 480)[::120][:n] * np.hanning(480))) ** 2                                  # 20 ms windows, every 5 ms, 50 Hz bins
+    lo = 10 * np.log10(P[:, 2:60].sum(1) + 1e-9); hi = 10 * np.log10(P[:, 80:220].sum(1) + 1e-9); top = lo.max(); lo -= top; hi -= top; ws = ps.split(); al = ALIGN[0]
+    for i, (wi, _, sym, sec) in enumerate(al):
+        nxt = al[i + 1] if i + 1 < len(al) else None
+        if nxt and (nxt[0] == wi or not re.search(r"[.,!?;:…—]", "".join(ws[wi + 1:nxt[0]]))) or not (sym[0] in VOWEL or sym[-1] in "nmŋlɹ"): continue
+        a = min(max(0, int((sec - 0.01) * 200)), n - 1); b = min(n, int(nxt[3] * 200)) if nxt else n; q = np.flatnonzero(np.maximum(lo, hi)[a:b] < -45)
+        if not len(q): continue                                          # read on without a pause
+        v = np.flatnonzero(lo[a:a + q[0]] > -22); e = a + (v[-1] if len(v) else 0); after = hi[e + 3:a + q[0] + 1]
+        if not len(after): continue
+        r = float(after.max()); ref = float(np.median(hi[max(0, e - 60):max(1, e - 10)]))
+        if r > floor and r - ref > step: o.append((ws[wi], round((e + 3 + int(after.argmax())) / 200, 2), round(r, 1), round(ref, 1)))
+    return o
 def model():
     if not _m:
         from huggingface_hub import snapshot_download
@@ -105,17 +122,21 @@ def expected(ps):
             if ids: o.append((wi, k, t, ids))
             k += 1; i += len(t)
     return o
+CARRIER = os.path.join(HERE, "carrier_next_word.f32"); LEAD_PS = "nˈɛkst wˈɜɹd "
 @torch.inference_mode()
-def logp(path):
+def logp(path, lead=False):
     x = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", path, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout, np.float32)
+    if lead: x = np.concatenate([np.fromfile(CARRIER, np.float32), np.zeros(3200, np.float32), x])
     x = np.concatenate([np.zeros(1600, np.float32), x, np.zeros(1600, np.float32)]); x = (x - x.mean()) / np.sqrt(x.var() + 1e-7)
     return torch.log_softmax(model()["m"](torch.from_numpy(x)[None]).logits[0], -1).numpy()
-def compare(path, ps):
-    l = logp(path); m = model(); inv = m["i"]; bl = m["v"]["<pad>"]; t = expected(ps); n = len(t); T = len(l); a = l.argmax(1); heard = []; q = -1
-    for k in a:
-        if k != q and k != bl: heard.append(inv[k])
+def compare(path, ps, lead=False):
+    """lead=True, for a word on its own: the model hesitates about the vowel of a single word ("shell" as "shall"), so "Next word" is put in front of it and then left out of the result."""
+    l = logp(path, lead); m = model(); inv = m["i"]; bl = m["v"]["<pad>"]; t = expected(LEAD_PS + ps if lead else ps); n = len(t); T = len(l); a = l.argmax(1); heard = []; q = -1
+    for f, k in enumerate(a):
+        if k != q and k != bl: heard.append((f, inv[k]))
         q = k
-    if not n or T < 2 * n: return T, " ".join(heard), [["short"]], []
+    ALIGN[0] = None
+    if not n or T < 2 * n: return T, " ".join(x for _, x in heard), [["short"]], []
     S = 2 * n + 1; em = np.empty((T, S), np.float32); em[:, 0::2] = l[:, [bl]]
     for i, x in enumerate(t): em[:, 2 * i + 1] = l[:, x[3]].max(1)
     block = np.zeros(S, bool); block[0::2] = True; block[1] = True
@@ -139,13 +160,18 @@ def compare(path, ps):
             if not any(a[f] in t[x][3] and abs(int(peaks[x]) - f) <= 3 for x in near) and abs(int(peaks[max(i, 0)]) - f) > 1 and (i + 1 >= n or abs(int(peaks[i + 1]) - f) > 1):
                 extra.append([t[i][0] if i >= 0 else -1, t[i][1] if i >= 0 else -1, inv[int(a[f])], round(float(l[f, a[f]]), 1)])
         q = a[f]
-    return T, " ".join(heard), weak, extra
+    t0 = 0.0875 + (0.2 + os.path.getsize(CARRIER) / 64000 if lead else 0); ALIGN[0] = [(x[0] - 2 * lead, x[1], x[2], float(p) * 0.02 - t0) for x, p in zip(t, peaks) if x[0] >= 2 * lead]
+    if lead:
+        c = len(expected(LEAD_PS)) - 1; heard = [x for x in heard if x[0] > peaks[c] + 1]; weak = [[x[0] - 2, *x[1:]] for x in weak if x[0] > 1]
+        extra = [[x[0] - 2, *x[1:]] if x[0] > 1 else [-1, -1, *x[2:]] for x in extra if x[0] > 1 or x[:2] == [t[c][0], t[c][1]]]
+    return T, " ".join(x for _, x in heard), weak, extra
 if __name__ == "__main__":
     arg = lambda k, d: os.path.abspath(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
     AUD = arg("--audio-root", os.path.abspath(os.path.join(HERE, "..", "..", "audio"))); REC = arg("--records-dir", os.path.join(HERE, "records")); OUT = arg("--out", REC); pid = sys.argv[1]; o = []; seen = set()
     for i in json.load(open(os.path.join(REC, pid + ".items.json"), encoding="utf-8"))["items"]:
+        one = i["kind"] == "w" or len(i["text"].split()) == 1
         p = os.path.join(os.path.dirname(AUD), i["file"])
         if i["file"] in seen or not os.path.exists(p): continue
-        seen.add(i["file"]); o.append([i["kind"], i["key"], *compare(p, i["ps"])])
+        seen.add(i["file"]); o.append([i["kind"], i["key"], *compare(p, i["ps"], one), hiss(p, i["ps"])])
     os.makedirs(OUT, exist_ok=True); json.dump({"id": pid, "clips": o}, open(os.path.join(OUT, pid + ".ph.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    print("PHONES", pid, len(o), "clips,", sum(bool(c[4] or c[5]) for c in o), "with something to look at")
+    print("PHONES", pid, len(o), "clips,", sum(bool(c[4] or c[5] or c[6]) for c in o), "with something to look at")
