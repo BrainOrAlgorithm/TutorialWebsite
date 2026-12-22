@@ -1,0 +1,10 @@
+jn-7-eng-a-lixia-mid-2025: 255 clips, 250 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN jn-7-eng-a-lixia-mid-2025: clips 255 first 250 other seed 0 left 5
+LEFT s 35c40cf5 | Please call five seven five, two eight one nine if you come. | Please call 575-2819 if you come. / Please call 575-2819 if you come. | 0.514 []
+LEFT s 0adc8f65 | “Hi, I’m Sun Mei,” she says with a smile. | Hi, I'm Swin May, she says with a smile. / Hi I'm Swin May, she says with a smile. | 0.091 []
+LEFT s 687e6602 | They also learn about Chinese culture through fun activities like learning kung fu and making mooncakes. | They also learn about Chinese culture through fun activities like learning kung fu and making moon kicks. / They also learn about Chinese culture through fun activities like learning kung fu and making moon kicks. | 0.029 []
+LEFT s 3f33b53e | Sun Mei says. | Swinmaye says. / Swinmei says. | 0.25 []
+LEFT s 579f33b4 | My mum always smiles when I get home. | My mom always smiles when I get home. / My mom always smiles when I get home. | 0.04 []
