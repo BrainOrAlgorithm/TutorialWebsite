@@ -1,0 +1,96 @@
+{
+ "id": "R2-022",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "burn up",
+   "pos": "",
+   "key": "burn-up",
+   "text": "burn up.",
+   "ps": "bˈɜɹn ˌʌp .",
+   "file": "audio/w/burn-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lantern",
+   "pos": "n.",
+   "key": "lantern~bfc87fcf",
+   "text": "Lantern.",
+   "ps": "lˈæntəɹn .",
+   "file": "audio/w/lantern~bfc87fcf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zongzi",
+   "pos": "n.",
+   "key": "zongzi",
+   "text": "zongzi.",
+   "ps": "dzˌʊŋdzˈə .",
+   "file": "audio/w/zongzi.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can call Ms Wu.",
+   "key": "19849b6c",
+   "text": "You can call Ms Wu.",
+   "file": "audio/s/R2-022/19849b6c.opus",
+   "ps": "jˌu kæn kˈɔl mˈɪz wˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hi, I'm Li Hua.",
+   "key": "407ef4b0",
+   "text": "Hi, I'm Li Hua.",
+   "file": "audio/s/R2-022/407ef4b0.opus",
+   "ps": "hˈI , ˌIm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I remember an elderly man.",
+   "key": "5d648b41",
+   "text": "I remember an elderly man.",
+   "file": "audio/s/R2-022/5d648b41.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ ɐn ˈɛldəɹli mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't worry—you're not alone!",
+   "key": "87adaa58",
+   "text": "Don't worry, you're not alone!",
+   "file": "audio/s/R2-022/87adaa58.opus",
+   "ps": "dˈOnt wˈɜɹi , jʊɹ nˌɑt əlˈOn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You are not alone.",
+   "key": "acfe0356",
+   "text": "You are not alone.",
+   "file": "audio/s/R2-022/acfe0356.opus",
+   "ps": "jˌu ɑɹ nˌɑt əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Oh, my boy.",
+   "key": "d5258d18",
+   "text": "\"Oh, my boy.",
+   "file": "audio/s/R2-022/d5258d18.opus",
+   "ps": "“ ˈO , mI bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hey there!",
+   "key": "ef18140a",
+   "text": "Hey there!",
+   "file": "audio/s/R2-022/ef18140a.opus",
+   "ps": "hˈA ðˈɛɹ !"
+  }
+ ]
+}
