@@ -1,0 +1,11 @@
+jn-9-yuying-u4-2026: 249 clips, 242 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-9-yuying-u4-2026: clips 249 first 242 other seed 1 left 6
+LEFT s 439d0cc8 | For example, it's hard to memorize one zero nine two four four one five three. | For example, it's hard to memorize 109244153. / For example, it's hard to memorize 109244153. | 0.667 []
+LEFT s ff7352ee | "These things can make your works more personalized," says Ms. Drewett, a professional collage artist. | These things can make your works more personalized, says Ms. Druitt, a professional collage artist. / These things can make your works more personalized, says Ms. Druitt, a professional collage artist. | 0.015 []
+LEFT s 6749ad88 | Drewett says, "We explore all kinds of themes. | Druitt says, we explore all kinds of themes. / Druitt says, we explore all kinds of themes. | 0.033 []
+LEFT s 1fde8273 | Sherry Zhu and "Becoming Chinese" | Sherry Ju, and Becoming Chinese. / Sherry Ju, and Becoming Chinese. | 0.048 []
+LEFT s 97344bb3 | Sherry Zhu is a Chinese American girl. | Sherry Ju is a Chinese-American girl. / Sherry Joo is a Chinese-American girl. | 0.04 []
+LEFT s 93d4673a | Looking back on my 17 years of life, the warmest memory that never fades is about my mum, who has always stood by me through every stumble of my growth. | Looking back on my 17 years of life, the warmest memory that never fades is about my mom, who has always stood by me through every stumble of my growth. / Looking back on my 17 years of life, the warmest memory that never fades is about my mom, who has always stood by me through every stumble of my growth. | 0.009 []
