@@ -1,0 +1,152 @@
+{
+ "id": "R-059",
+ "unknown": [
+  "franksmith=fɹˈæŋksmɪθ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "PE",
+   "pos": "",
+   "key": "pe~2c0000fe",
+   "text": "PE.",
+   "ps": "pˌi ˈi .",
+   "file": "audio/w/pe~2c0000fe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "She",
+   "pos": "pron.",
+   "key": "she~4bb89181",
+   "text": "She.",
+   "ps": "ʃˈi .",
+   "file": "audio/w/she~4bb89181.opus"
+  },
+  {
+   "kind": "w",
+   "w": "putting",
+   "pos": "v.",
+   "key": "putting",
+   "text": "putting.",
+   "ps": "pˈʊttɪŋ .",
+   "file": "audio/w/putting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Mount Huangshan",
+   "pos": "",
+   "key": "mount-huangshan~15efa54f",
+   "text": "Mount Huangshan.",
+   "ps": "mˈWnt hwˌɑŋʃˈɑn .",
+   "file": "audio/w/mount-huangshan~15efa54f.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rose loves drawing, but she doesn't have pens or pencils.",
+   "key": "602420bd",
+   "text": "Rose loves drawing, but she doesn't have pens or pencils.",
+   "file": "audio/s/R-059/602420bd.opus",
+   "ps": "ɹˈOz lˈʌvz dɹˈɔɪŋ , bˌʌt ʃi dˈʌzᵊnt hæv pˈɛnz ɔɹ pˈɛnsᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "More American states are pushing to stop using mobile phones in schools because of teachers' caring about students' studies and mental (精神的) health.",
+   "key": "2a5edcc5",
+   "text": "More American states are pushing to stop using mobile phones in schools because of teachers' caring about students' studies and mental health.",
+   "file": "audio/s/R-059/2a5edcc5.opus",
+   "ps": "mˈɔɹ əmˈɛɹəkᵊn stˈAts ɑɹ pˈʊʃɪŋ tə stˈɑp jˈuzɪŋ mˈObᵊl fˈOnz ɪn skˈulz bəkˈʌz ʌv tˈiʧəɹz kˈɛɹɪŋ əbˈWt stˈudᵊnts stˈʌdiz ænd mˈɛntᵊl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Actually, taking a great photo is not easy and there are lots of things to think about.",
+   "key": "5e703ac2",
+   "text": "Actually, taking a great photo is not easy and there are lots of things to think about.",
+   "file": "audio/s/R-059/5e703ac2.opus",
+   "ps": "ˈækʧəwəli , tˈAkɪŋ ɐ ɡɹˈAt fˈOTˌO ɪz nˌɑt ˈizi ænd ðɛɹ ɑɹ lˈɑts ʌv θˈɪŋz tə θˈɪŋk əbˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dialogue · Asking About Nice Places in Town",
+   "key": "6733aafa",
+   "text": "Dialogue. Asking About Nice Places in Town.",
+   "file": "audio/s/R-059/6733aafa.opus",
+   "ps": "dˈIəlˌɔɡ . ˈæskɪŋ əbˈWt nˈIs plˈAsᵻz ɪn tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pickleball suits serious athletes and weekend players alike.",
+   "key": "b6b87cae",
+   "text": "Pickleball suits serious athletes and weekend players alike.",
+   "file": "audio/s/R-059/b6b87cae.opus",
+   "ps": "pˈɪkᵊlbˌɔl sˈuts sˈɪɹiəs ˈæθlˌits ænd wˈikˌɛnd plˈAəɹz əlˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People stop to take photos.",
+   "key": "108483db",
+   "text": "People stop to take photos.",
+   "file": "audio/s/R-059/108483db.opus",
+   "ps": "pˈipᵊl stˈɑp tə tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But now our phones take a photo quickly, so we can take fifty and choose the best one.",
+   "key": "37cf8a1d",
+   "text": "But now our phones take a photo quickly, so we can take fifty and choose the best one.",
+   "file": "audio/s/R-059/37cf8a1d.opus",
+   "ps": "bˌʌt nˈW ˌWəɹ fˈOnz tˈAk ɐ fˈOTˌO kwˈɪkli , sˌO wi kæn tˈAk fˈɪfti ænd ʧˈuz ðə bˈɛst wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Under my words, someone had written, \"Thank you. Your sentence gave me courage.\"",
+   "key": "4b2a25fe",
+   "text": "Under my words, someone had written, \"Thank you. Your sentence gave me courage.\"",
+   "file": "audio/s/R-059/4b2a25fe.opus",
+   "ps": "ˈʌndəɹ mI wˈɜɹdz , sˈʌmwˌʌn hæd ɹˈɪtᵊn , “ θˈæŋk ju . jˌʊɹ sˈɛntᵊns ɡˈAv mˌi kˈɜɹɪʤ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My hobbies are drawing and playing the violin.",
+   "key": "3d16811a",
+   "text": "My hobbies are drawing and playing the violin.",
+   "file": "audio/s/R-059/3d16811a.opus",
+   "ps": "mˌI hˈɑbiz ɑɹ dɹˈɔɪŋ ænd plˈAɪŋ ðə vˌIəlˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To: franksmith@france.fr",
+   "key": "2a7d5d5a",
+   "text": "To: franksmith at france dot FR.",
+   "file": "audio/s/R-059/2a7d5d5a.opus",
+   "ps": "tu : fɹˈæŋksmɪθ æt fɹˈæns dˈɑt ˌɛfˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Contact us: Phone 87652190, Email filmmaking@ginkgohill.edu.com",
+   "key": "b401da9f",
+   "text": "Contact us: Phone eight seven six five two one nine zero, Email filmmaking at ginkgohill dot EDU dot com.",
+   "file": "audio/s/R-059/b401da9f.opus",
+   "ps": "kˈɑntækt ˌʌs : fˈOn ˈAt sˈɛvən sˈɪks fˈIv tˈu wˈʌn nˈIn zˈɪɹO , ˈimˌAl fˈɪlmmˌAkɪŋ æt ɡˈɪŋkOhˌɪl dˈɑt ˌidˌijˈu dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And people have used this name since the Tang Dynasty (618-907).",
+   "key": "12eb580b",
+   "text": "And people have used this name since the Tang Dynasty (six eighteen to nine oh seven).",
+   "file": "audio/s/R-059/12eb580b.opus",
+   "ps": "ˌænd pˈipᵊl hæv jˈuzd ðɪs nˈAm sˈɪns ðə tˈɑŋ dˈInəsti ( sˈɪks ˌAtˈin tə nˈIn ˈO sˈɛvən ) ."
+  }
+ ]
+}
