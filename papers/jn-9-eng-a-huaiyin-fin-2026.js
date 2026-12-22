@@ -703,7 +703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Tired of your schoolwork?",
-          "zh": "学业让你感到疲惫了吗？",
+          "zh": "对学业感到厌倦了吗？",
           "words": [
             {
               "w": "be tired of",
@@ -763,7 +763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Just follow the simple steps below to create your own DIY projects.",
-          "zh": "只要按照下面的简单步骤，就能完成你自己的 DIY 作品。",
+          "zh": "只要按照下面的简单步骤，就能制作出你自己的 DIY 作品。",
           "words": [
             {
               "w": "follow",
@@ -1120,7 +1120,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 数量（数活动小标题）",
-          "analysis": "**① 读题**：细节理解（数量）题。问文中提到了几个 DIY 活动 → 不是数步骤，而是数“活动”的小标题。\n**② 定位**：开头第 4 句：“Just follow the simple steps below to create your own DIY projects.”（只要按照下面的简单步骤，就能完成你自己的 DIY 作品。）下面只有两个小标题：“A Caramel Pudding (焦糖布丁)”和“A Chinese Kite”（中国风筝）。\n**③ 推理**：每个小标题下都是一组完整的“步骤 + Time / Place / Teacher”，即一个小标题 = 一个活动：焦糖布丁 + 中国风筝 = 2 个活动 → B Two。\n**④ 排除**：A One 只数了一个活动；C Three、D Four 可能是把步骤条数（布丁 6 步、风筝 5 步）或 Time / Place / Teacher 等信息误当成了活动，原文的活动标题只有两个。\n**结论**：文中提到了两个 DIY 活动。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（数量）题。问文中提到了几个 DIY 活动 → 不是数步骤，而是数“活动”的小标题。\n**② 定位**：开头第 4 句：“Just follow the simple steps below to create your own DIY projects.”（只要按照下面的简单步骤，就能制作出你自己的 DIY 作品。）下面只有两个小标题：“A Caramel Pudding (焦糖布丁)”和“A Chinese Kite”（中国风筝）。\n**③ 推理**：每个小标题下都是一组完整的“步骤 + Time / Place / Teacher”，即一个小标题 = 一个活动：焦糖布丁 + 中国风筝 = 2 个活动 → B Two。\n**④ 排除**：A One 只数了一个活动；C Three、D Four 可能是把步骤条数（布丁 6 步、风筝 5 步）或 Time / Place / Teacher 等信息误当成了活动，原文的活动标题只有两个。\n**结论**：文中提到了两个 DIY 活动。官方答案：B。",
           "handout": {
             "core": "数量题数小标题：A Caramel Pudding + A Chinese Kite = 2。",
             "trap": "不要把步骤条数或“时间、地点、老师”当成活动个数。",
@@ -1281,7 +1281,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 文章出处",
-          "analysis": "**① 读题**：文章出处题。要从读者对象、内容和格式三方面判断文章可能来自哪里。\n**② 定位**：开头：“Tired of your schoolwork? Try something new! We have some fun activities for you.”（学业累了吗？来尝试点新鲜事吧！我们为你准备了一些有趣的活动。）每个活动后都写有 Time / Place / Teacher，地点是 The dining hall（餐厅）和 The art room（美术室）。\n**③ 推理**：读者是“学业疲惫”的学生 + 地点是学校的餐厅和美术室 + 有指导老师 Miss Zhou、Mr. Li + 列出了活动时间 → 这是学校发布给学生的活动通知 → B A school notice board（学校布告栏）。\n**④ 排除**：A 科学报告——文中没有实验和数据；C DIY 书——书里不会写某所学校具体的活动时间、地点和指导老师；D 餐馆海报——除了布丁还有风筝，地点是 dining hall 和 art room，面向的是学生而不是顾客。\n**结论**：本文很可能出自学校布告栏。官方答案：B。",
+          "analysis": "**① 读题**：文章出处题。要从读者对象、内容和格式三方面判断文章可能来自哪里。\n**② 定位**：开头：“Tired of your schoolwork? Try something new! We have some fun activities for you.”（对学业感到厌倦了吗？来尝试点新鲜事吧！我们为你准备了一些有趣的活动。）每个活动后都写有 Time / Place / Teacher，地点是 The dining hall（餐厅）和 The art room（美术室）。\n**③ 推理**：读者是“对学业感到厌倦”的学生 + 地点是学校的餐厅和美术室 + 有指导老师 Miss Zhou、Mr. Li + 列出了活动时间 → 这是学校发布给学生的活动通知 → B A school notice board（学校布告栏）。\n**④ 排除**：A 科学报告——文中没有实验和数据；C DIY 书——书里不会写某所学校具体的活动时间、地点和指导老师；D 餐馆海报——除了布丁还有风筝，地点是 dining hall 和 art room，面向的是学生而不是顾客。\n**结论**：本文很可能出自学校布告栏。官方答案：B。",
           "handout": {
             "core": "出处题看读者 + 地点 + 格式：学生、学校场所、时间安排 → 学校布告栏。",
             "trap": "C 项 DIY 书与内容相关，但书不会写具体的上课时间、地点和老师。",
@@ -1474,7 +1474,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I walk the dogs one by one so I can make sure they are healthy and ready for training that day,\" said Liu.",
-          "zh": "“我把狗一只一只地遛一遍，这样就能确认它们身体健康，为当天的训练做好准备。”刘长泰说。",
+          "zh": "“我把狗一只一只地遛一遍，这样就能确认它们身体健康，并且已经为当天的训练做好准备。”刘长泰说。",
           "words": [
             {
               "w": "walk",
@@ -1513,7 +1513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Playing with these cute dogs is fun, but training them is not.",
-          "zh": "和这些可爱的狗狗一起玩很有趣，但训练它们可不是。",
+          "zh": "和这些可爱的狗狗一起玩很有趣，但训练它们并不有趣。",
           "words": [
             {
               "w": "cute",
@@ -1978,7 +1978,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 目的（so 引导）",
-          "analysis": "**① 读题**：细节理解（目的）题。题干关键词 walk each dog separately（单独遛每只狗）、every morning → 找写 Liu 早晨工作的第 3 段。\n**② 定位**：第 3 段：“I walk the dogs one by one so I can make sure they are healthy and ready for training that day,”（“我把狗一只一只地遛一遍，这样就能确认它们身体健康，为当天的训练做好准备。”）\n**③ 推理**：原文 one by one（一个接一个地）= 题干 separately（分别地、单独地）；so 在这里相当于 so that，引出目的：make sure they are healthy（确认它们健康）= 选项 A To check their health（检查它们的健康状况）。\n**④ 排除**：B 开始训练每只狗——原文 ready for training 是“为训练做好准备”，遛狗本身并不是训练的开始。C 建立更亲密的关系、D 帮助它们适应户外——原文都没有提到，无中生有。\n**结论**：单独遛狗是为了检查它们的健康。官方答案：A。",
+          "analysis": "**① 读题**：细节理解（目的）题。题干关键词 walk each dog separately（单独遛每只狗）、every morning → 找写 Liu 早晨工作的第 3 段。\n**② 定位**：第 3 段：“I walk the dogs one by one so I can make sure they are healthy and ready for training that day,”（“我把狗一只一只地遛一遍，这样就能确认它们身体健康，并且已经为当天的训练做好准备。”）\n**③ 推理**：原文 one by one（一个接一个地）= 题干 separately（分别地、单独地）；so 在这里相当于 so that，引出目的：make sure they are healthy（确认它们健康）= 选项 A To check their health（检查它们的健康状况）。\n**④ 排除**：B 开始训练每只狗——原文 ready for training 是“为训练做好准备”，遛狗本身并不是训练的开始。C 建立更亲密的关系、D 帮助它们适应户外——原文都没有提到，无中生有。\n**结论**：单独遛狗是为了检查它们的健康。官方答案：A。",
           "handout": {
             "core": "one by one = separately；so (that) 后面是目的：make sure they are healthy。",
             "trap": "B 项偷换了 ready for training（为训练做准备）的意思。",
@@ -2104,7 +2104,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "观点态度 · 人物对工作的感受",
-          "analysis": "**① 读题**：观点态度题。问 Liu 对自己工作的感受 → 看最后两段的评价性词语。\n**② 定位**：第 6 段：“Even though the work is hard, Liu believes it is worth it.”（尽管这份工作很辛苦，刘长泰仍认为它是值得的。）“he felt very proud”（他感到非常自豪）；第 7 段：“We're not just training dogs; we're giving people their lives back.”（我们不只是在训练狗，更是在帮人们找回他们的生活。）\n**③ 推理**：原文 the work is hard = Hard；worth it（值得）+ proud（自豪）+ giving people their lives back（帮盲人找回生活）= meaningful（有意义的）→ D Hard but meaningful。\n**④ 排除**：A 简单但无聊——工作并不简单（要学 30 多项技能，还有 the hardest part），虽然训练有时 boring，但 Liu 的总体评价是“值得”。B 累但收入高——文中没有提到收入（well-paid），无中生有。C 危险但必要——文中的 danger 指狗过马路时遇到车辆的危险，不是说这份工作危险，张冠李戴。\n**结论**：刘长泰认为这份工作辛苦但有意义。官方答案：D。",
+          "analysis": "**① 读题**：观点态度题。问 Liu 对自己工作的感受 → 看最后两段的评价性词语。\n**② 定位**：第 6 段：“Even though the work is hard, Liu believes it is worth it.”（尽管这份工作很辛苦，刘长泰仍认为它是值得的。）“he felt very proud”（他感到非常自豪）；第 7 段：“We're not just training dogs; we're giving people their lives back.”（我们不只是在训练狗，更是在帮人们找回他们的生活。）\n**③ 推理**：原文 the work is hard = Hard；worth it（值得）+ proud（自豪）+ giving people their lives back（帮盲人找回生活）= meaningful（有意义的）→ D Hard but meaningful。\n**④ 排除**：A 简单但枯燥——工作并不简单（要学 30 多项技能，还有 the hardest part），虽然训练有时 boring，但 Liu 的总体评价是“值得”。B 累人但报酬高——文中没有提到收入（well-paid），无中生有。C 危险但必要——文中的 danger 指狗过马路时遇到车辆的危险，不是说这份工作危险，张冠李戴。\n**结论**：刘长泰认为这份工作辛苦但有意义。官方答案：D。",
           "handout": {
             "core": "Even though the work is hard, ... worth it → Hard but meaningful。",
             "trap": "C 项把“狗过马路的危险”偷换成“工作危险”；B 项 well-paid 原文从未提到。",
@@ -2117,8 +2117,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "刘长泰如何看待自己的工作？",
           "optionsZh": {
-            "A": "简单但无聊。",
-            "B": "辛苦但报酬高。",
+            "A": "简单但枯燥。",
+            "B": "累人但报酬高。",
             "C": "危险但必要。",
             "D": "辛苦但有意义。"
           }
@@ -2378,7 +2378,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Today, however, <u>meteorologists</u> depend on scientific tools to study global weather conditions and make predictions much earlier.",
-          "zh": "然而如今，气象学家依靠科学仪器研究全球的天气状况，并能更早地做出预测。",
+          "zh": "然而如今，气象学家依靠科学仪器研究全球的天气状况，并能提早很多做出预测。",
           "words": [
             {
               "w": "meteorologist",
@@ -2447,7 +2447,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "simply",
               "pos": "adv.",
-              "zh": "仅仅；只要"
+              "zh": "仅仅；只需"
             },
             {
               "w": "check",
@@ -2578,7 +2578,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Therefore, by paying attention to certain signs, one can make simple predictions.",
-          "zh": "因此，只要留意某些征兆，人们就能做出简单的预测。",
+          "zh": "因此，通过留意某些征兆，人们就能做出简单的预测。",
           "words": [
             {
               "w": "therefore",
@@ -2770,7 +2770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So, the next time you admire a red sky at night, you can be fairly confident that the next day will be fine for being outdoors.",
-          "zh": "所以，下次你欣赏傍晚的红色天空时，就可以相当有把握地认为，第二天的天气适合到户外活动。",
+          "zh": "所以，下次你欣赏晚上的红色天空时，就可以相当有把握地认为，第二天的天气适合到户外活动。",
           "words": [
             {
               "w": "admire",
@@ -2879,7 +2879,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "词义猜测 · 上下文 + 构词法",
-          "analysis": "**① 读题**：词义猜测题。根据上下文推断划线词 meteorologists 的意思。\n**② 定位**：第 2 段：“Today, however, meteorologists depend on scientific tools to study global weather conditions and make predictions much earlier.”（然而如今，气象学家依靠科学仪器研究全球天气状况，并能更早地做出预测。）\n**③ 推理**：线索 1：这个词作主语，做的事是 depend on scientific tools（依靠科学仪器）+ study global weather conditions（研究全球天气状况）+ make predictions（做出预测）→ 是研究天气的科学人员。线索 2：however 与前一句的古希腊人“used natural signs to guide sailors”（用自然征兆为水手导航）形成对比：古人看自然征兆，今天的 meteorologists 用科学仪器。线索 3：后缀 -ist 表示“……家；……的人”（如 scientist）。三条线索 → A Weather scientists（天气科学家，即气象学家）。\n**④ 排除**：B 动物观察者、C 动植物爱好者——与“科学仪器、全球天气状况”无关。D 电视天气预报员——后一句的 watching TV 只是说人们获取天气预报的途径，播报员并不负责用仪器研究全球天气，偷换概念。\n**结论**：meteorologists 意为“气象学家”。官方答案：A。",
+          "analysis": "**① 读题**：词义猜测题。根据上下文推断划线词 meteorologists 的意思。\n**② 定位**：第 2 段：“Today, however, meteorologists depend on scientific tools to study global weather conditions and make predictions much earlier.”（然而如今，气象学家依靠科学仪器研究全球天气状况，并能提早很多做出预测。）\n**③ 推理**：线索 1：这个词作主语，做的事是 depend on scientific tools（依靠科学仪器）+ study global weather conditions（研究全球天气状况）+ make predictions（做出预测）→ 是研究天气的科学人员。线索 2：however 与前一句的古希腊人“used natural signs to guide sailors”（用自然征兆为水手导航）形成对比：古人看自然征兆，今天的 meteorologists 用科学仪器。线索 3：后缀 -ist 表示“……家；……的人”（如 scientist）。三条线索 → A Weather scientists（天气科学家，即气象学家）。\n**④ 排除**：B 动物观察者、C 动植物爱好者——与“科学仪器、全球天气状况”无关。D 电视天气预报员——后一句的 watching TV 只是说人们获取天气预报的途径，播报员并不负责用仪器研究全球天气，偷换概念。\n**结论**：meteorologists 意为“气象学家”。官方答案：A。",
           "handout": {
             "core": "看生词的“动作”：用科学仪器研究天气、做预测 → 天气科学家。",
             "trap": "D 项 TV weather reporters 利用了后文的 watching TV，但播报员不是研究者。",
@@ -3194,7 +3194,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And it was believed that about 50 percent of reefs with beautiful corals might disappear by 2030.",
-          "zh": "而且人们当时认为，到 2030 年，大约 50% 拥有美丽珊瑚的珊瑚礁可能会消失。",
+          "zh": "而且人们当时认为，到 2030 年，拥有美丽珊瑚的珊瑚礁中，大约有 50% 可能会消失。",
           "words": [
             {
               "w": "It was believed that ...",
@@ -3347,7 +3347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some turn to those algae that can deal with heat.",
-          "zh": "有些珊瑚转而依靠那些能够耐受高温的海藻。",
+          "zh": "有些珊瑚转而依靠那些能够应对高温的海藻。",
           "words": [
             {
               "w": "turn to",
@@ -3406,7 +3406,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "stressed",
               "pos": "adj.",
-              "zh": "有压力的；受压迫的"
+              "zh": "有压力的；处于压力状态下的"
             }
           ],
           "grammar": [
@@ -3635,9 +3635,9 @@ window.JINAN_PAPERS.push({
               "zh": "驱使某人做某事"
             },
             {
-              "w": "does",
-              "pos": "v.",
-              "zh": "（强调谓语）确实"
+              "w": "do",
+              "pos": "aux.",
+              "zh": "（放在动词原形前加强语气）确实；的确"
             }
           ],
           "grammar": [
@@ -3736,7 +3736,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "20 世纪 90 年代末的那场热浪。",
             "B": "20 世纪 80 年代初的那场热浪。",
-            "C": "2015—2016 年的太平洋海水。",
+            "C": "2015—2016 年的太平洋海域。",
             "D": "到 2030 年珊瑚礁的消失。"
           }
         },
@@ -3848,7 +3848,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "标题归纳 · 全文主线",
-          "analysis": "**① 读题**：标题题。好标题要覆盖全文内容、点出文章中心。\n**② 定位**：第 2 段末句：“Maybe corals have found a way to adapt (适应).”（也许珊瑚已经找到了适应的办法。）第 3 段：“But corals are able to adapt.”（但珊瑚能够适应。）第 4 段：“scientists are trying to find ways to help corals fight.”（科学家们正在努力寻找帮助珊瑚抗争的方法。）第 5 段：“... to help fight.”\n**③ 推理**：全文主线：热浪使珊瑚白化（问题）→ 珊瑚找到适应办法（第 2、3 段）→ 科学家想办法帮珊瑚抗争（第 4 段）→ 科学家呼吁行动（第 5 段）。贯穿全文的是“珊瑚对抗变暖的海水”→ D Corals Fight against Warm Waters（珊瑚对抗变暖的海水）。\n**④ 排除**：A 科学家与珊瑚——科学家只在后两段出现，而且没有体现“对抗变暖”这一主题，过于宽泛。B 正在消失的珊瑚礁——“到 2030 年约 50% 的珊瑚礁可能消失”只是第 2 段提到的早期预测，后文恰恰说珊瑚在适应，与主旨不符。C 珊瑚礁的一生——文章没有讲珊瑚的生长过程，范围不对。\n**结论**：最合适的标题是“珊瑚对抗变暖的海水”。官方答案：D。",
+          "analysis": "**① 读题**：标题题。好标题要覆盖全文内容、点出文章中心。\n**② 定位**：第 2 段末句：“Maybe corals have found a way to adapt (适应).”（也许珊瑚已经找到了适应的办法。）第 3 段：“But corals are able to adapt.”（但珊瑚能够适应。）第 4 段：“scientists are trying to find ways to help corals fight.”（科学家们正在努力寻找帮助珊瑚抗争的方法。）第 5 段：“... to help fight.”\n**③ 推理**：全文主线：热浪使珊瑚白化（问题）→ 珊瑚找到适应办法（第 2、3 段）→ 科学家想办法帮珊瑚抗争（第 4 段）→ 科学家呼吁行动（第 5 段）。贯穿全文的是“珊瑚对抗变暖的海水”→ D Corals Fight against Warm Waters（珊瑚与温暖的海水抗争）。\n**④ 排除**：A 科学家与珊瑚——科学家只在后两段出现，而且没有体现“对抗变暖”这一主题，过于宽泛。B 正在消失的珊瑚礁——“到 2030 年约 50% 的珊瑚礁可能消失”只是第 2 段提到的早期预测，后文恰恰说珊瑚在适应，与主旨不符。C 珊瑚礁的一生——文章没有讲珊瑚的生长过程，范围不对。\n**结论**：最合适的标题是“珊瑚与温暖的海水抗争”。官方答案：D。",
           "handout": {
             "core": "标题 = 全文主线：adapt（第 2、3 段）+ help corals fight（第 4、5 段）→ Corals Fight against Warm Waters。",
             "trap": "B 项抓住了第 2 段的早期预测，但全文讲的是珊瑚在适应和抗争，以偏概全。",
@@ -3863,7 +3863,7 @@ window.JINAN_PAPERS.push({
             "A": "科学家与珊瑚",
             "B": "正在消失的珊瑚礁",
             "C": "珊瑚礁的一生",
-            "D": "珊瑚与变暖的海水抗争"
+            "D": "珊瑚与温暖的海水抗争"
           }
         }
       ],
@@ -4060,7 +4060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Understanding this can make your group projects much more successful and enjoyable.",
-          "zh": "理解这一点，能让你的小组项目更加成功、更有乐趣。",
+          "zh": "理解这一点，能让你的小组项目成功得多，也令人愉快得多。",
           "words": [
             {
               "w": "group project",
@@ -4497,7 +4497,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When you learn to value these different roles, you will find that your team becomes stronger than one person working alone.",
-          "zh": "当你学会重视这些不同的角色时，你会发现，你的团队比一个人单打独斗要强大。",
+          "zh": "当你学会重视这些不同的角色时，你会发现，你的团队会变得比一个人单打独斗更强大。",
           "words": [
             {
               "w": "value",
@@ -4778,7 +4778,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Mike: That's a sweet idea. It's like giving your old friends a new home. [[48|What else will be there?]]",
-          "zh": "Mike：这个想法真贴心，就像给你的老朋友们找了一个新家。那儿还会有什么别的吗？",
+          "zh": "Mike：这个想法真贴心，就像给你的老朋友们找了一个新家。那儿还会有什么别的？",
           "words": [
             {
               "w": "sweet",
@@ -4841,7 +4841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Mike: That will be fun! [[49|Can I help with the game?]]",
-          "zh": "Mike：那一定很有趣！我可以帮忙管游戏吗？",
+          "zh": "Mike：那会很有趣的！我可以帮忙管游戏吗？",
           "words": [
             {
               "w": "help with",
@@ -5030,7 +5030,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · else 与 also 照应",
-          "analysis": "**① 空格位置**：Mike 这一轮话的末尾，是一个问句，引出 Ruby 下一句的回答。\n**② 线索**：空前 Mike 评价 Ruby 卖旧书的想法：“That's a sweet idea. It's like giving your old friends a new home.”（这个想法真贴心，就像给你的老朋友们找了一个新家。）空后 Ruby 回答：“Well, we'll also have a \"Lucky Ring\" game.”（嗯，我们还会有一个“幸运套圈”游戏。）——also（也、还）说明 Ruby 是在补充义卖上“别的”内容。\n**③ 代入验证**：C 项“What else will be there?”（那儿还会有什么别的吗？）else（别的）与答句中的 also 对应。连读：“……就像给你的老朋友们找了个新家。那儿还会有什么别的吗？”——“嗯，我们还会有一个套圈游戏。”\n**④ 排除**：A 项“Where is it?”——地点前面已经说过（操场）。B 项“Who will come?”——答句没有提到人。D 项“Why do you sell books?”——答句说的是游戏，不是卖书的原因，而且原因 Ruby 前面已经说过（希望书能找到新读者）。\n**结论**：用 What else 问义卖上还有什么。官方答案：C。",
+          "analysis": "**① 空格位置**：Mike 这一轮话的末尾，是一个问句，引出 Ruby 下一句的回答。\n**② 线索**：空前 Mike 评价 Ruby 卖旧书的想法：“That's a sweet idea. It's like giving your old friends a new home.”（这个想法真贴心，就像给你的老朋友们找了一个新家。）空后 Ruby 回答：“Well, we'll also have a \"Lucky Ring\" game.”（嗯，我们还会有一个“幸运套圈”游戏。）——also（也、还）说明 Ruby 是在补充义卖上“别的”内容。\n**③ 代入验证**：C 项“What else will be there?”（那儿还会有什么别的？）else（别的）与答句中的 also 对应。连读：“……就像给你的老朋友们找了个新家。那儿还会有什么别的？”——“嗯，我们还会有一个套圈游戏。”\n**④ 排除**：A 项“Where is it?”——地点前面已经说过（操场）。B 项“Who will come?”——答句没有提到人。D 项“Why do you sell books?”——答句说的是游戏，不是卖书的原因，而且原因 Ruby 前面已经说过（希望书能找到新读者）。\n**结论**：用 What else 问义卖上还有什么。官方答案：C。",
           "handout": {
             "core": "问句 else ↔ 答句 also：问“还有什么”，答“还有……”。",
             "trap": "D 项提到原文中的 books，但答句讲的是游戏，问答不对应。",
@@ -5044,7 +5044,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它在哪里？",
             "B": "谁会来？",
-            "C": "那儿还会有什么别的吗？",
+            "C": "那儿还会有什么别的？",
             "D": "你为什么卖书？"
           }
         },
@@ -5072,7 +5072,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "情景交际 · 请求帮忙与 Of course",
-          "analysis": "**① 空格位置**：Mike 的问句，引出 Ruby“Of course!”的回答。\n**② 线索**：空后：“Of course! We need more helpers. You can help at the game area.”（当然！我们需要更多帮手。你可以在游戏区帮忙。）——Of course 回答的是一般疑问句（请求、许可）；helpers、help at the game area 说明 Mike 是在请求帮忙，而且与游戏有关。\n**③ 代入验证**：A 项“Can I help with the game?”（我可以帮忙管游戏吗？）连读：“那一定很有趣！我可以帮忙管游戏吗？”——“当然！我们需要更多帮手，你可以在游戏区帮忙。”help 原词复现，game 对应 game area。\n**④ 排除**：B 项“Are your books interesting?”——答句没有谈书。C 项“Is the food expensive?”——对话没有讨论食物价格，Of course 后面也不是价格信息。D 项“How many gifts are there?”——特殊疑问句不能用 Of course 回答，要回答具体数量。\n**结论**：Mike 请求帮忙管游戏。官方答案：A。",
+          "analysis": "**① 空格位置**：Mike 的问句，引出 Ruby“Of course!”的回答。\n**② 线索**：空后：“Of course! We need more helpers. You can help at the game area.”（当然！我们需要更多帮手。你可以在游戏区帮忙。）——Of course 回答的是一般疑问句（请求、许可）；helpers、help at the game area 说明 Mike 是在请求帮忙，而且与游戏有关。\n**③ 代入验证**：A 项“Can I help with the game?”（我可以帮忙管游戏吗？）连读：“那会很有趣的！我可以帮忙管游戏吗？”——“当然！我们需要更多帮手，你可以在游戏区帮忙。”help 原词复现，game 对应 game area。\n**④ 排除**：B 项“Are your books interesting?”——答句没有谈书。C 项“Is the food expensive?”——对话没有讨论食物价格，Of course 后面也不是价格信息。D 项“How many gifts are there?”——特殊疑问句不能用 Of course 回答，要回答具体数量。\n**结论**：Mike 请求帮忙管游戏。官方答案：A。",
           "handout": {
             "core": "Of course 回答请求；答句中的 help、game area 回扣问句的 help with the game。",
             "trap": "D 项是 How many 特殊疑问句，不能用 Of course 回答。",
@@ -5082,7 +5082,7 @@ window.JINAN_PAPERS.push({
               "area n. 区域"
             ]
           },
-          "stemZh": "补全第 49 处对话：Mike：那一定很有趣！______",
+          "stemZh": "补全第 49 处对话：Mike：那会很有趣的！______",
           "optionsZh": {
             "A": "我可以帮忙管游戏吗？",
             "B": "你的书有趣吗？",
@@ -5129,7 +5129,7 @@ window.JINAN_PAPERS.push({
             "A": "我没有时间。",
             "B": "那里见！",
             "C": "没关系。",
-            "D": "它几点开始？"
+            "D": "活动几点开始？"
           }
         }
       ],
@@ -5430,7 +5430,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some adults didn't know how to paint, [[56|but]] the children ended up helping them.",
-          "zh": "一些大人不会画画，但最后孩子们反过来帮助了他们。",
+          "zh": "一些大人不会画画，但最后孩子们帮助了他们。",
           "words": [
             {
               "w": "adult",
@@ -5592,7 +5592,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "More [[60|importantly]], people on the street now know each other better.",
-          "zh": "更重要的是，如今街上的人们彼此更熟悉了。",
+          "zh": "更重要的是，如今这条街上的人们彼此更熟悉了。",
           "words": [
             {
               "w": "more importantly",
@@ -5656,7 +5656,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"I learned [[62|beauty]] can be found if you work together,\" said one girl.",
-          "zh": "“我懂得了，只要大家齐心协力，就能发现美。”一个女孩说。",
+          "zh": "“我懂得了，如果大家齐心协力，就能发现美。”一个女孩说。",
           "words": [
             {
               "w": "beauty",
@@ -5685,7 +5685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The wall's success has encouraged more [[63|ideas]].",
-          "zh": "彩绘墙的成功激发了更多的想法。",
+          "zh": "这面墙的成功激发了更多的想法。",
           "words": [
             {
               "w": "success",
@@ -5762,7 +5762,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"This shows anything is possible when we join [[65|hands]],\" she says.",
-          "zh": "“这说明，只要我们携手合作，一切皆有可能。”她说。",
+          "zh": "“这说明，当我们携手合作时，一切皆有可能。”她说。",
           "words": [
             {
               "w": "join hands",
@@ -6041,7 +6041,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "连词辨析 · but 表转折",
-          "analysis": "**① 语境**：这项工作很辛苦。一些大人不会画画，结果反而是孩子们帮助了他们。\n**② 空格要求**：填连词，连接两个分句。前句“大人不会画”，后句“孩子们最后帮了大人”——通常是大人帮孩子，这里角色发生反转，前后有转折意味。\n**③ 逐项辨析**：A. if（如果）——“如果孩子最后帮了他们，大人就不会画”，逻辑不通；B. unless（除非）——不合逻辑；C. but（但是）——“大人不会画，但孩子们最终帮了他们”，表转折，突出“大人反要孩子帮忙”的反差；D. because（因为）——“大人不会画是因为孩子帮了他们”，因果颠倒。只有 C 合理。\n**④ 代入验证**：Some adults didn't know how to paint, but the children ended up helping them.（一些大人不会画画，但最后孩子们反过来帮助了他们。）\n**结论**：前后形成反差，用 but。官方答案：C。",
+          "analysis": "**① 语境**：这项工作很辛苦。一些大人不会画画，结果反而是孩子们帮助了他们。\n**② 空格要求**：填连词，连接两个分句。前句“大人不会画”，后句“孩子们最后帮了大人”——通常是大人帮孩子，这里角色发生反转，前后有转折意味。\n**③ 逐项辨析**：A. if（如果）——“如果孩子最后帮了他们，大人就不会画”，逻辑不通；B. unless（除非）——不合逻辑；C. but（但是）——“大人不会画，但孩子们最终帮了他们”，表转折，突出“大人反要孩子帮忙”的反差；D. because（因为）——“大人不会画是因为孩子帮了他们”，因果颠倒。只有 C 合理。\n**④ 代入验证**：Some adults didn't know how to paint, but the children ended up helping them.（一些大人不会画画，但最后孩子们帮助了他们。）\n**结论**：前后形成反差，用 but。官方答案：C。",
           "handout": {
             "core": "先判断两个分句的逻辑关系，再选连词：反差 → but。",
             "trap": "D 项 because 把因果关系弄反了。",
@@ -6207,7 +6207,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "副词辨析 · more importantly",
-          "analysis": "**① 语境**：前文讲栅栏变美、成为街区的骄傲；这里讲更深一层的收获：街上的人们彼此更熟悉了，交流更多了。\n**② 空格要求**：填副词，与 More 构成句首插入语，表示递进：More importantly（更重要的是）。\n**③ 逐项辨析**：A. suddenly（突然）；B. lately（最近）；C. probably（可能）；D. importantly（重要地）——More importantly 是固定表达“更重要的是”。其余三项都不能与 More 构成插入语，也不能体现由“变美”到“邻里更亲近”的递进。\n**④ 代入验证**：More importantly, people on the street now know each other better.（更重要的是，如今街上的人们彼此更熟悉了。）\n**结论**：More importantly 表递进。官方答案：D。",
+          "analysis": "**① 语境**：前文讲栅栏变美、成为街区的骄傲；这里讲更深一层的收获：这条街上的人们彼此更熟悉了，交流更多了。\n**② 空格要求**：填副词，与 More 构成句首插入语，表示递进：More importantly（更重要的是）。\n**③ 逐项辨析**：A. suddenly（突然）；B. lately（最近）；C. probably（可能）；D. importantly（重要地）——More importantly 是固定表达“更重要的是”。其余三项都不能与 More 构成插入语，也不能体现由“变美”到“邻里更亲近”的递进。\n**④ 代入验证**：More importantly, people on the street now know each other better.（更重要的是，如今这条街上的人们彼此更熟悉了。）\n**结论**：More importantly 表递进。官方答案：D。",
           "handout": {
             "core": "More importantly, ... 更重要的是……（引出更深一层的意义）。",
             "trap": "B 项 lately 是“最近”，不能和 More 连用。",
@@ -6216,11 +6216,11 @@ window.JINAN_PAPERS.push({
               "each other 彼此"
             ]
           },
-          "stemZh": "第 60 空：更______的是，如今街上的人们彼此更熟悉了。",
+          "stemZh": "第 60 空：更______的是，如今这条街上的人们彼此更熟悉了。",
           "optionsZh": {
             "A": "突然地",
             "B": "最近",
-            "C": "可能",
+            "C": "很可能；大概",
             "D": "重要地（more importantly 更重要的是）"
           }
         },
@@ -6289,7 +6289,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · beauty（主题呼应）",
-          "analysis": "**① 语境**：一个女孩说：“我懂得了，只要大家一起努力，就能发现……”全文讲的是又破又丑的栅栏在大家的合作下变成了美丽的公共艺术（public art）。\n**② 空格要求**：填名词，作宾语从句的主语；要与“丑栅栏变美”的故事呼应。\n**③ 逐项辨析**：A. luck（运气）——项目成功靠的是合作，不是运气；B. peace（和平）——文中没有冲突；C. beauty（美）——ugly 的栅栏变成了 bright 的 public art，大家一起努力发现、创造了美；D. manner（方式；礼貌）——不合语境。只有 C 符合。\n**④ 代入验证**：\"I learned beauty can be found if you work together,\" said one girl.（“我懂得了，只要大家齐心协力，就能发现美。”一个女孩说。）\n**结论**：丑栅栏变成公共艺术 → 一起努力就能发现美。官方答案：C。",
+          "analysis": "**① 语境**：一个女孩说：“我懂得了，如果大家一起努力，就能发现……”全文讲的是又破又丑的栅栏在大家的合作下变成了美丽的公共艺术（public art）。\n**② 空格要求**：填名词，作宾语从句的主语；要与“丑栅栏变美”的故事呼应。\n**③ 逐项辨析**：A. luck（运气）——项目成功靠的是合作，不是运气；B. peace（和平）——文中没有冲突；C. beauty（美）——ugly 的栅栏变成了 bright 的 public art，大家一起努力发现、创造了美；D. manner（方式；礼貌）——不合语境。只有 C 符合。\n**④ 代入验证**：\"I learned beauty can be found if you work together,\" said one girl.（“我懂得了，如果大家齐心协力，就能发现美。”一个女孩说。）\n**结论**：丑栅栏变成公共艺术 → 一起努力就能发现美。官方答案：C。",
           "handout": {
             "core": "ugly → public art / bright fence → beauty。",
             "trap": "A 项 luck 与“work together 合作”的因果关系不符。",
@@ -6298,7 +6298,7 @@ window.JINAN_PAPERS.push({
               "work together 合作"
             ]
           },
-          "stemZh": "第 62 空：“我懂得了，只要大家齐心协力，就能发现______。”一个女孩说。",
+          "stemZh": "第 62 空：“我懂得了，如果大家齐心协力，就能发现______。”一个女孩说。",
           "optionsZh": {
             "A": "运气",
             "B": "和平；平静",
@@ -6330,7 +6330,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · ideas（原词复现）",
-          "analysis": "**① 语境**：彩绘墙的成功激发了更多的……；下一句：“People are now thinking about cleaning up the community square.”（人们现在正在考虑清理社区广场。）\n**② 空格要求**：填名词复数，作 encouraged 的宾语；下一句“考虑清理社区广场”就是一个新的“想法”。第 2 段“It started with an idea”也形成呼应。\n**③ 逐项辨析**：A. messages（信息）；B. symbols（象征）；C. ideas（想法）——清理广场正是一个新想法，与 thinking about 呼应；D. rules（规则）——不合语境。只有 C 符合。\n**④ 代入验证**：The wall's success has encouraged more ideas.（彩绘墙的成功激发了更多的想法。）\n**结论**：一个想法（an idea）的成功带来更多想法（more ideas）。官方答案：C。",
+          "analysis": "**① 语境**：这面墙的成功激发了更多的……；下一句：“People are now thinking about cleaning up the community square.”（人们现在正在考虑清理社区广场。）\n**② 空格要求**：填名词复数，作 encouraged 的宾语；下一句“考虑清理社区广场”就是一个新的“想法”。第 2 段“It started with an idea”也形成呼应。\n**③ 逐项辨析**：A. messages（信息）；B. symbols（象征）；C. ideas（想法）——清理广场正是一个新想法，与 thinking about 呼应；D. rules（规则）——不合语境。只有 C 符合。\n**④ 代入验证**：The wall's success has encouraged more ideas.（这面墙的成功激发了更多的想法。）\n**结论**：一个想法（an idea）的成功带来更多想法（more ideas）。官方答案：C。",
           "handout": {
             "core": "下句 thinking about ... 是对 ideas 的举例；与第 2 段 an idea 首尾呼应。",
             "trap": "B 项 symbols 在上文出现过（a symbol of teamwork），但放在这里讲不通。",
@@ -6339,7 +6339,7 @@ window.JINAN_PAPERS.push({
               "community square 社区广场"
             ]
           },
-          "stemZh": "第 63 空：彩绘墙的成功激发了更多的______。",
+          "stemZh": "第 63 空：这面墙的成功激发了更多的______。",
           "optionsZh": {
             "A": "信息；消息（message 的复数）",
             "B": "象征；符号（symbol 的复数）",
@@ -6412,7 +6412,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "固定搭配 · join hands",
-          "analysis": "**① 语境**：Carter 女士看着色彩明亮的栅栏，笑着说：“这说明，当我们……时，一切皆有可能。”全文的主题是 teamwork（团队合作）。\n**② 空格要求**：填名词，与 join 搭配，表示“联合、合作”。\n**③ 逐项辨析**：A. hands——join hands 携手、联手合作，固定搭配；B. pictures（图画）；C. brushes（画笔）；D. tools（工具）——join pictures / brushes / tools 都不能表示“合作”。只有 A 呼应了 teamwork、work together。\n**④ 代入验证**：\"This shows anything is possible when we join hands,\" she says.（“这说明，只要我们携手合作，一切皆有可能。”她说。）\n**结论**：join hands 携手合作。官方答案：A。",
+          "analysis": "**① 语境**：Carter 女士看着色彩明亮的栅栏，笑着说：“这说明，当我们……时，一切皆有可能。”全文的主题是 teamwork（团队合作）。\n**② 空格要求**：填名词，与 join 搭配，表示“联合、合作”。\n**③ 逐项辨析**：A. hands——join hands 携手、联手合作，固定搭配；B. pictures（图画）；C. brushes（画笔）；D. tools（工具）——join pictures / brushes / tools 都不能表示“合作”。只有 A 呼应了 teamwork、work together。\n**④ 代入验证**：\"This shows anything is possible when we join hands,\" she says.（“这说明，当我们携手合作时，一切皆有可能。”她说。）\n**结论**：join hands 携手合作。官方答案：A。",
           "handout": {
             "core": "join hands 携手合作，呼应全文的 teamwork。",
             "trap": "C 项 brushes 与绘画有关，但 join brushes 不是英语搭配。",
@@ -6421,7 +6421,7 @@ window.JINAN_PAPERS.push({
               "possible adj. 可能的"
             ]
           },
-          "stemZh": "第 65 空：“这说明，只要我们把______连在一起，一切皆有可能。”她说。",
+          "stemZh": "第 65 空：“这说明，当我们把______连在一起时，一切皆有可能。”她说。",
           "optionsZh": {
             "A": "手（hand 的复数；join hands 携手合作）",
             "B": "图画（picture 的复数）",
@@ -6690,7 +6690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then it grew [[70|louder]] and stronger, shaking the trees around them.",
-          "zh": "接着，歌声变得越来越响亮、越来越有力，震得他们周围的树木都摇晃起来。",
+          "zh": "接着，歌声变得更响亮、更有力，震得他们周围的树木都摇晃起来。",
           "words": [
             {
               "w": "grow",
@@ -6838,7 +6838,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He fell to his knees and cried, \"I was wrong to think I knew everything!",
-          "zh": "他跪倒在地，大声说道：“我以为自己什么都懂了，真是大错特错！",
+          "zh": "他跪倒在地，大声说道：“我以为自己什么都懂了，是我错了！",
           "words": [
             {
               "w": "fall to one's knees",
@@ -6932,7 +6932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"It's about listening to the world, to your heart, and to those who came before you.\"",
-          "zh": "“而在于倾听这个世界、倾听你的内心，也倾听那些走在你前面的人。”",
+          "zh": "“而在于倾听这个世界、倾听你的内心，也倾听那些在你之前的前辈。”",
           "words": [
             {
               "w": "listen to",
@@ -7053,7 +7053,8 @@ window.JINAN_PAPERS.push({
               "be known for 因……而出名",
               "magical adj. 神奇的"
             ]
-          }
+          },
+          "stemZh": "第 66 空：他拜秦青为师，秦青是一位以神奇的嗓音闻名的伟大______ (music)。"
         },
         {
           "id": "67",
@@ -7076,7 +7077,8 @@ window.JINAN_PAPERS.push({
               "be ready to do 准备好做某事",
               "perform v. 表演"
             ]
-          }
+          },
+          "stemZh": "第 67 空：“我觉得我把一切都______ (learn)！”他对老师说。"
         },
         {
           "id": "68",
@@ -7096,7 +7098,8 @@ window.JINAN_PAPERS.push({
               "hold a party 举办聚会",
               "hillside n. 山坡"
             ]
-          }
+          },
+          "stemZh": "第 68 空：秦青没有生气，而是笑了笑，在一处安静的山坡上为他举办了______送别会。"
         },
         {
           "id": "69",
@@ -7116,7 +7119,8 @@ window.JINAN_PAPERS.push({
               "gentle adj. 轻柔的；温和的",
               "breeze n. 微风"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他的歌声起初______ (smooth)，就像一阵轻柔的微风。"
         },
         {
           "id": "70",
@@ -7127,7 +7131,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 形容词比较级",
-          "analysis": "**① 句子结构**：it 指秦青的歌声；grew 在这里是系动词（变得），空格作表语，与 stronger 由 and 并列。\n**② 判断形式**：系动词后用形容词；and 连接的并列成分形式要一致，stronger 是比较级，所以空格也用比较级；Then（接着）与上一句 started smoothly 对比，说明歌声比开始时“更响亮、更有力”。\n**③ 得出答案**：loud → louder（单音节形容词直接加 -er）。\n**④ 代入验证**：Then it grew louder and stronger, shaking the trees around them.（接着，歌声变得越来越响亮、越来越有力，震得他们周围的树木都摇晃起来。）\n**结论**：官方答案：louder。",
+          "analysis": "**① 句子结构**：it 指秦青的歌声；grew 在这里是系动词（变得），空格作表语，与 stronger 由 and 并列。\n**② 判断形式**：系动词后用形容词；and 连接的并列成分形式要一致，stronger 是比较级，所以空格也用比较级；Then（接着）与上一句 started smoothly 对比，说明歌声比开始时“更响亮、更有力”。\n**③ 得出答案**：loud → louder（单音节形容词直接加 -er）。\n**④ 代入验证**：Then it grew louder and stronger, shaking the trees around them.（接着，歌声变得更响亮、更有力，震得他们周围的树木都摇晃起来。）\n**结论**：官方答案：louder。",
           "handout": {
             "core": "grow + 形容词；与 stronger 并列 → 比较级 louder。",
             "trap": "不要写成 loudly：grew 是系动词，后接形容词。",
@@ -7136,7 +7140,8 @@ window.JINAN_PAPERS.push({
               "shake v. 摇动；震动",
               "loud adj. 响亮的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：接着，歌声变得______ (loud)、更有力，震得他们周围的树木都摇晃起来。"
         },
         {
           "id": "71",
@@ -7156,7 +7161,8 @@ window.JINAN_PAPERS.push({
               "silent adj. 安静的；沉默的",
               "go silent 安静下来"
             ]
-          }
+          },
+          "stemZh": "第 71 空：鸟儿______ (stop) 飞翔来聆听，连风也安静了下来。"
         },
         {
           "id": "72",
@@ -7177,7 +7183,8 @@ window.JINAN_PAPERS.push({
               "roaring adj. 咆哮的；轰鸣的",
               "stream n. 溪流"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他意识到，老师的歌声就像咆哮的大海，______自己的声音不过是一条细小的溪流。"
         },
         {
           "id": "73",
@@ -7188,7 +7195,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 介词（learn from）",
-          "analysis": "**① 句子结构**：祈使句 Please let me keep learning ...：let sb. do sth.（让某人做某事），keep learning 继续学习；空格是介词，与 you 构成介词短语。\n**② 判断形式**：上文薛谭跪地认错：“I was wrong to think I knew everything!”（我以为自己什么都懂了，真是大错特错！）——他认识到自己的不足，请求继续“向老师”学习，表示“向某人学习”要用 learn from sb.；后文“I'm still just Qin Qing's student.”也说明他一直以秦青为师。\n**③ 得出答案**：learn from sb.（向某人学习）→ 填介词 from。若填 with，learn with you 意为“和你一起学”，师生关系就不对了。\n**④ 代入验证**：\"Please let me keep learning from you.\"（“请让我继续跟您学习吧。”）\n**结论**：官方答案：from。",
+          "analysis": "**① 句子结构**：祈使句 Please let me keep learning ...：let sb. do sth.（让某人做某事），keep learning 继续学习；空格是介词，与 you 构成介词短语。\n**② 判断形式**：上文薛谭跪地认错：“I was wrong to think I knew everything!”（我以为自己什么都懂了，是我错了！）——他认识到自己的不足，请求继续“向老师”学习，表示“向某人学习”要用 learn from sb.；后文“I'm still just Qin Qing's student.”也说明他一直以秦青为师。\n**③ 得出答案**：learn from sb.（向某人学习）→ 填介词 from。若填 with，learn with you 意为“和你一起学”，师生关系就不对了。\n**④ 代入验证**：\"Please let me keep learning from you.\"（“请让我继续跟您学习吧。”）\n**结论**：官方答案：from。",
           "handout": {
             "core": "learn from sb. 向某人学习。",
             "trap": "learn with you 是“和你一起学”，意思不对；这里是学生向老师求教。",
@@ -7196,7 +7203,8 @@ window.JINAN_PAPERS.push({
               "learn from 向……学习",
               "keep doing 继续做"
             ]
-          }
+          },
+          "stemZh": "第 73 空：请让我继续______您学习吧。"
         },
         {
           "id": "74",
@@ -7217,7 +7225,8 @@ window.JINAN_PAPERS.push({
               "from that day on 从那天起",
               "practice v. 练习"
             ]
-          }
+          },
+          "stemZh": "第 74 空：从那天起，薛谭决心刻苦______ (practice)。"
         },
         {
           "id": "75",
@@ -7237,7 +7246,8 @@ window.JINAN_PAPERS.push({
               "praise v. 称赞",
               "years later 多年以后"
             ]
-          }
+          },
+          "stemZh": "第 75 空：多年以后，每当人们______ (praise) 他的才华时，他总是说：“我仍然只是秦青的学生。”"
         }
       ],
       "handout": {
@@ -7308,7 +7318,8 @@ window.JINAN_PAPERS.push({
               "belong to 属于",
               "whose pron. 谁的"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它属于 Carla。"
         },
         {
           "id": "77",
@@ -7334,7 +7345,8 @@ window.JINAN_PAPERS.push({
               "be made of 由……制成",
               "cotton n. 棉花"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，它是。"
         },
         {
           "id": "78",
@@ -7370,7 +7382,8 @@ window.JINAN_PAPERS.push({
               "be expected to 被期望",
               "shake hands 握手"
             ]
-          }
+          },
+          "stemZh": "A: 人们第一次见面时应该做什么？\nB: ______。"
         },
         {
           "id": "79",
@@ -7393,16 +7406,17 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "visual": "hy_g9a_fin_2026_q79",
           "knowledgePoint": "情境运用 · make sb. + adj. / make sb. do",
-          "analysis": "**① 情境**：图中一个人坐在窗边，用手捂着嘴打哈欠，显得很困。A 问“How do you feel about soft music?”（你觉得轻音乐怎么样？）\n**② 句型**：说某事物给人的感受，常用 make + 宾语 + 形容词（make me sleepy）或 make + 宾语 + 动词原形（make me feel sleepy，feel 前不加 to）。一般现在时，主语 it 指 soft music，是第三人称单数 → makes。\n**③ 参考表达**：It makes me sleepy. / It makes me feel sleepy. / Soft music makes me sleepy.\n官方参考答案：“It makes me sleepy/feel sleepy.”。",
+          "analysis": "**① 情境**：图中一个人坐在窗边，用手捂着嘴打哈欠，显得很困。A 问“How do you feel about soft music?”（你觉得轻柔的音乐怎么样？）\n**② 句型**：说某事物给人的感受，常用 make + 宾语 + 形容词（make me sleepy）或 make + 宾语 + 动词原形（make me feel sleepy，feel 前不加 to）。一般现在时，主语 it 指 soft music，是第三人称单数 → makes。\n**③ 参考表达**：It makes me sleepy. / It makes me feel sleepy. / Soft music makes me sleepy.\n官方参考答案：“It makes me sleepy/feel sleepy.”。",
           "handout": {
             "core": "How do you feel about ...? → It makes me + 形容词 / It makes me feel + 形容词。",
             "trap": "make sb. feel 中 feel 不带 to；主语 it 是单数，动词用 makes。",
             "vocab": [
-              "soft music 轻音乐",
+              "soft music 轻柔的音乐",
               "make sb. + adj. 使某人……",
               "sleepy adj. 困倦的"
             ]
-          }
+          },
+          "stemZh": "A: 你觉得轻柔的音乐怎么样？\nB: ______。"
         },
         {
           "id": "80",
@@ -7435,7 +7449,8 @@ window.JINAN_PAPERS.push({
               "air pollution 空气污染",
               "take the bus 乘公交车"
             ]
-          }
+          },
+          "stemZh": "A: 我们能做些什么来减少空气污染？\nB: ______。"
         }
       ],
       "handout": {
@@ -7454,7 +7469,7 @@ window.JINAN_PAPERS.push({
           "cotton 棉花",
           "be supposed to 应该",
           "shake hands 握手",
-          "soft music 轻音乐",
+          "soft music 轻柔的音乐",
           "sleepy 困倦的",
           "cut down 减少",
           "air pollution 空气污染",
@@ -7542,7 +7557,7 @@ window.JINAN_PAPERS.push({
         "steps": [
           {
             "title": "开头一句点题：绿色校园人人有责",
-            "detail": "论坛主题是“绿色校园，行动有我”，开头先用一句短句点题：A green school needs everyone's help.（建设绿色校园需要每个人出一份力）。green 在这里是“环保的”；everyone's 是 everyone 的所有格。这句话既回应了主题里的“有我”，也为结尾的倡议埋下伏笔。",
+            "detail": "论坛主题是“绿色校园，行动有我”，开头先用一句短句点题：A green school needs everyone's help.（绿色校园需要每个人的帮助）。green 在这里是“环保的”；everyone's 是 everyone 的所有格。这句话既回应了主题里的“有我”，也为结尾的倡议埋下伏笔。",
             "write": "A green school needs everyone's help.",
             "why": "开头短而有力，读者马上明白文章要谈什么，也自然引出下一句的选择。"
           },
@@ -7829,7 +7844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A green school needs everyone's help.",
-          "zh": "建设绿色校园需要每个人出一份力。",
+          "zh": "绿色校园需要每个人的帮助。",
           "words": [
             {
               "w": "green",

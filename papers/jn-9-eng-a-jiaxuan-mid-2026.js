@@ -121,7 +121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Find out the history of clay art.",
-          "zh": "探寻泥塑艺术的历史。",
+          "zh": "了解泥塑艺术的历史。",
           "words": [
             {
               "w": "find out",
@@ -139,7 +139,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "**Hall I: Paper Cutting** Location: On the left side of the first floor.",
-          "zh": "**一号厅：剪纸艺术** 位置：一楼左侧。",
+          "zh": "**一号厅：剪纸** 位置：一楼左侧。",
           "words": [
             {
               "w": "paper cutting",
@@ -151,12 +151,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Learn about different kinds of paper-cuttings.",
-          "zh": "了解各种不同种类的剪纸作品。",
+          "zh": "了解不同种类的剪纸作品。",
           "words": [
             {
               "w": "different kinds of",
               "pos": "phr.",
-              "zh": "各种不同种类的"
+              "zh": "不同种类的"
             }
           ]
         },
@@ -275,7 +275,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "reach out to",
               "pos": "phr.",
-              "zh": "联系；与……取得沟通"
+              "zh": "联系；与……取得联系"
             }
           ]
         }
@@ -317,7 +317,8 @@ window.JINAN_PAPERS.push({
               "handicraft n. 手工艺品",
               "printing and dyeing 印染"
             ]
-          }
+          },
+          "stemZh": "在三号厅可以欣赏到哪些手工艺品？"
         },
         {
           "id": "22",
@@ -351,6 +352,13 @@ window.JINAN_PAPERS.push({
               "on the right side of 在……的右侧",
               "in person 亲自"
             ]
+          },
+          "stemZh": "参观者可以在哪里体验沏一杯茶？",
+          "optionsZh": {
+            "A": "在一楼左侧。",
+            "B": "在一楼右侧。",
+            "C": "在二楼左侧。",
+            "D": "在二楼右侧。"
           }
         },
         {
@@ -385,7 +393,8 @@ window.JINAN_PAPERS.push({
               "elder n. 长者；老年人",
               "free adj. 免费的"
             ]
-          }
+          },
+          "stemZh": "如果梅森太太和她 9 岁的女儿、66 岁的妈妈一起去，她应该付多少钱？"
         },
         {
           "id": "24",
@@ -420,6 +429,13 @@ window.JINAN_PAPERS.push({
               "snack n. 零食；点心",
               "quiet adj. 安静的"
             ]
+          },
+          "stemZh": "下列哪一项在美术馆里是允许的？（注：原卷扫描件在分页处裁缺本题题干及A、B两项，以下据原卷实存的C、D两项与ATTENTION三条须知逻辑补全）",
+          "optionsZh": {
+            "A": "带宠物进美术馆。（据 ATTENTION 栏补全）",
+            "B": "用闪光灯拍照。（据 ATTENTION 栏补全）",
+            "C": "小声打电话。",
+            "D": "吃零食。"
           }
         },
         {
@@ -455,6 +471,13 @@ window.JINAN_PAPERS.push({
               "contact v. 联系",
               "website n. 网站"
             ]
+          },
+          "stemZh": "参观者可以怎样预订展览的门票？",
+          "optionsZh": {
+            "A": "拨打电话 1804773340。",
+            "B": "通过微信联系工作人员。",
+            "C": "亲自去美术馆。",
+            "D": "访问美术馆的网站。"
           }
         }
       ]
@@ -487,7 +510,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "More than 20 years ago, making large bowls was their job.",
-          "zh": "二十多年前，制作大碗是他们赖以谋生的工作。",
+          "zh": "二十多年前，制作大碗是他们的工作。",
           "words": [
             {
               "w": "more than",
@@ -523,7 +546,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Today, they both teach at a university, and their works are shown at home and abroad.",
-          "zh": "如今，两兄弟都在高校任教，他们的作品在海内外广泛展出。",
+          "zh": "如今，两兄弟都在一所大学任教，他们的作品在海内外展出。",
           "words": [
             {
               "w": "at home and abroad",
@@ -535,7 +558,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They learned every step of making ceramics (陶瓷) on their own from a young age, and this gave them something even more valuable — a deep love for their material.",
-          "zh": "他们从小自学了制陶的每一道工序，这赋予了他们更珍贵的东西——对陶瓷材料发自内心的热爱。",
+          "zh": "他们从小自学了制作陶瓷的每一道工序，这赋予了他们更珍贵的东西——对陶瓷材料深深的热爱。",
           "words": [
             {
               "w": "ceramic",
@@ -563,7 +586,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Although receiving no professional art training, the brothers gradually developed a style — using ceramics, an old Chinese material, to express modern ideas and personal memories.",
-          "zh": "尽管没有受过专业美术训练，两兄弟却逐渐形成了独特的风格——用陶瓷这种古老的中国材料，表达现代理念与个人记忆。",
+          "zh": "尽管没有受过专业美术训练，两兄弟却逐渐形成了一种风格——用陶瓷这种古老的中国材料，表达现代理念与个人记忆。",
           "words": [
             {
               "w": "professional",
@@ -614,7 +637,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Different thicknesses and thin parts let the clay break easily.",
-          "zh": "厚薄不一的部位和较薄的构件极易导致陶土开裂。",
+          "zh": "厚薄不一的地方和薄的部位都让陶土容易破裂。",
           "words": [
             {
               "w": "thickness",
@@ -626,7 +649,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They worked day and night, trying special materials and changing the heat levels again and again.",
-          "zh": "他们日以继夜地钻研，一次次尝试特殊配料、反复调整窑温。",
+          "zh": "他们日以继夜地工作，一次次尝试特殊材料、反复调整窑温。",
           "words": [
             {
               "w": "day and night",
@@ -638,7 +661,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The artwork finally looked like real metal through their years of efforts.",
-          "zh": "历经多年不懈努力，这件艺术品最终呈现出宛如真实金属般的质感。",
+          "zh": "经过他们多年的努力，这件艺术品最终看起来像真正的金属。",
           "words": [
             {
               "w": "metal",
@@ -650,7 +673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Thanks to their efforts and new ideas, the brothers have won many prizes, and their artworks are kept in famous museums.",
-          "zh": "凭借不懈的努力与新颖的创意，两兄弟斩获了众多奖项，他们的艺术作品也被多家著名博物馆珍藏。",
+          "zh": "凭借自己的努力与新颖的创意，两兄弟斩获了众多奖项，他们的艺术作品也被多家著名博物馆收藏。",
           "words": [
             {
               "w": "thanks to",
@@ -667,7 +690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Their story shows us that with patience and strong mind, even the most common journey can lead to something amazing.",
-          "zh": "他们的故事告诉我们：只要怀抱耐心与坚强的意志，即便是最平凡的人生旅程，也能走向令人惊叹的远方。",
+          "zh": "他们的故事告诉我们：只要有耐心与坚强的意志，即便是最平凡的人生旅程，也能通向令人惊叹的结果。",
           "words": [
             {
               "w": "patience",
@@ -715,6 +738,13 @@ window.JINAN_PAPERS.push({
               "live by doing sth. 靠做某事谋生",
               "at home and abroad 在国内外"
             ]
+          },
+          "stemZh": "两兄弟过去做什么？",
+          "optionsZh": {
+            "A": "他们决定成为艺术家。",
+            "B": "他们在一所大学任教。",
+            "C": "他们靠制作大碗为生。",
+            "D": "他们在外国工作。"
           }
         },
         {
@@ -750,6 +780,13 @@ window.JINAN_PAPERS.push({
               "guide v. 引导；指导",
               "professional training 专业训练"
             ]
+          },
+          "stemZh": "艺术家和老师是怎样帮助两兄弟的？",
+          "optionsZh": {
+            "A": "告诉他们教学方法。",
+            "B": "给他们提供专业训练。",
+            "C": "要求他们制作陶瓷。",
+            "D": "引领他们走进艺术的世界。"
           }
         },
         {
@@ -785,6 +822,13 @@ window.JINAN_PAPERS.push({
               "weigh v. 重达……",
               "support n. 支撑"
             ]
+          },
+          "stemZh": "关于这台陶瓷拖拉机，我们知道什么？",
+          "optionsZh": {
+            "A": "它看起来像真正的金属。",
+            "B": "它需要几个月的工作。",
+            "C": "它将近两米高。",
+            "D": "它内部有坚固的支撑结构。"
           }
         },
         {
@@ -820,6 +864,13 @@ window.JINAN_PAPERS.push({
               "hard-working adj. 勤奋的",
               "well-educated adj. 受过良好教育的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述两兄弟？",
+          "optionsZh": {
+            "A": "关心他人、头脑冷静。",
+            "B": "有耐心、受过良好教育。",
+            "C": "有才华、热心。",
+            "D": "有创造力、勤奋。"
           }
         },
         {
@@ -854,6 +905,13 @@ window.JINAN_PAPERS.push({
               "a turn in life 人生转折",
               "common journey 平凡旅程"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "对过去深深的热爱",
+            "B": "一次令人惊叹的人生转折",
+            "C": "陶碗的一种现代风格",
+            "D": "一堂意想不到的美术课"
           }
         }
       ]
@@ -876,7 +934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "With the world becoming warmer because of climate change, mosquitoes are busy enlarging their living space.",
-          "zh": "随着气候变化导致全球变暖，蚊子正忙着不断扩大它们的生存空间。",
+          "zh": "随着气候变化导致全球变暖，蚊子正忙着扩大它们的生存空间。",
           "words": [
             {
               "w": "climate change",
@@ -893,7 +951,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now, a Chinese company has created a new device which can <u>**detect**</u> mosquitoes and then kill them.",
-          "zh": "如今，一家中国公司研发出一款能够探测并击杀蚊子的新型设备。",
+          "zh": "如今，一家中国公司研发出一款能够探测到蚊子、然后杀死它们的新型设备。",
           "words": [
             {
               "w": "device",
@@ -939,7 +997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Within 0.003 seconds, it fires a high-energy laser (激光) that disables a mosquito midflight — a course that can hardly be seen by humans — and can kill up to 30 mosquitoes every second.",
-          "zh": "在 0.003 秒内，它便会发射高能激光，将半空飞行中的蚊子击落失能——整个过程快到肉眼几乎难以察觉——每秒最多可击杀 30 只蚊子。",
+          "zh": "在 0.003 秒内，它便会发射高能激光，使飞行中的蚊子丧失活动能力——这个过程人眼几乎看不见——每秒最多可击杀 30 只蚊子。",
           "words": [
             {
               "w": "laser",
@@ -949,7 +1007,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "disable",
               "pos": "v.",
-              "zh": "使丧失能力；击落"
+              "zh": "使丧失能力；使失去作用"
             },
             {
               "w": "up to",
@@ -961,13 +1019,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The Chinese device is not alone in mosquito control.",
-          "zh": "在防蚊控蚊领域，这款中国设备并非独此一家。",
+          "zh": "在防蚊控蚊领域，这款中国设备并不是唯一的。",
           "words": []
         },
         {
           "para": 3,
           "en": "The Locus, which is made by a foreign company, uses computers to locate (定位) mosquitoes indoors.",
-          "zh": "一家外国公司制造的 Locus 设备同样利用计算机在室内定位蚊子。",
+          "zh": "一家外国公司制造的 Locus 设备利用计算机在室内定位蚊子。",
           "words": [
             {
               "w": "locate",
@@ -984,7 +1042,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, while the Locus focuses on location, the Chinese device goes a step further by killing mosquitoes.",
-          "zh": "然而，Locus 只专注于定位，而这款中国设备更进一步，能够直接消灭蚊子。",
+          "zh": "然而，Locus 专注于定位，而这款中国设备更进一步，还能消灭蚊子。",
           "words": [
             {
               "w": "focus on",
@@ -1001,7 +1059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is not easy to improve the accuracy rate (准确率).",
-          "zh": "提高准确率绝非易事。",
+          "zh": "提高准确率并非易事。",
           "words": [
             {
               "w": "accuracy rate",
@@ -1013,12 +1071,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The early models of the Chinese device failed to correctly discover mosquitoes within a short distance, as they were influenced by background noise.",
-          "zh": "由于受到背景噪声的干扰，这款中国设备的早期型号难以在短距离内准确发现蚊子。",
+          "zh": "由于受到背景噪声的影响，这款中国设备的早期型号未能在短距离内准确发现蚊子。",
           "words": [
             {
               "w": "influence",
               "pos": "v.",
-              "zh": "影响；干扰"
+              "zh": "影响"
             },
             {
               "w": "background noise",
@@ -1030,7 +1088,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After years of hard work, careful research and countless tests, the company put AI and laser technology together, enabling a discovery rate of over 95 percent within six meters.",
-          "zh": "经过多年辛勤钻研、细致研究与无数次测试，该公司将人工智能与激光技术融为一体，实现了 6 米范围内超过 95% 的发现率。",
+          "zh": "经过多年辛勤工作、细致研究与无数次测试，该公司将人工智能与激光技术融为一体，实现了 6 米范围内超过 95% 的发现率。",
           "words": [
             {
               "w": "countless",
@@ -1083,7 +1141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "This new Chinese device provides a safe and effective way to fight mosquitoes and protect people's health.",
-          "zh": "这款新型中国设备为对抗蚊虫、保护人类健康提供了一种安全而有效的新途径。",
+          "zh": "这款新型中国设备为对抗蚊子、保护人类健康提供了一种安全而有效的方法。",
           "words": [
             {
               "w": "effective",
@@ -1126,6 +1184,13 @@ window.JINAN_PAPERS.push({
               "detect v. 探测；发现",
               "discover v. 发现"
             ]
+          },
+          "stemZh": "第 1 段中画线的单词“<u>**detect**</u>”最可能是什么意思？",
+          "optionsZh": {
+            "A": "警告。",
+            "B": "吹。",
+            "C": "观看。",
+            "D": "发现。"
           }
         },
         {
@@ -1161,6 +1226,13 @@ window.JINAN_PAPERS.push({
               "list numbers 列数字",
               "make comparisons 作比较"
             ]
+          },
+          "stemZh": "作者在第 2 段中是怎样证明这款设备的有效性的？",
+          "optionsZh": {
+            "A": "通过讲一个故事。",
+            "B": "通过列举数字。",
+            "C": "通过作比较。",
+            "D": "通过引用专家的话。"
           }
         },
         {
@@ -1196,6 +1268,13 @@ window.JINAN_PAPERS.push({
               "location n. 定位；位置",
               "drive away 驱赶"
             ]
+          },
+          "stemZh": "与 Locus 相比，这款中国设备的一个优势是什么？",
+          "optionsZh": {
+            "A": "定位之后消灭蚊子。",
+            "B": "专注于室外的蚊子。",
+            "C": "在短时间内发现蚊子。",
+            "D": "利用人工智能把蚊子赶走。"
           }
         },
         {
@@ -1230,6 +1309,13 @@ window.JINAN_PAPERS.push({
               "accuracy rate 准确率",
               "countless adj. 无数的"
             ]
+          },
+          "stemZh": "第 4 段主要讲了什么？",
+          "optionsZh": {
+            "A": "这款设备是怎样被测试的。",
+            "B": "噪声对准确性的影响。",
+            "C": "人工智能是怎样用在这款设备中的。",
+            "D": "通往高准确率之路。"
           }
         },
         {
@@ -1264,6 +1350,13 @@ window.JINAN_PAPERS.push({
               "be of great use 非常有用（= be very useful）",
               "spread diseases 传播疾病"
             ]
+          },
+          "stemZh": "从最后一段我们能得知什么？",
+          "optionsZh": {
+            "A": "大多数蚊子是危险的。",
+            "B": "这款中国设备非常有用。",
+            "C": "我们周围的蚊子已经得到控制。",
+            "D": "这款中国设备受到世界卫生组织的称赞。"
           }
         }
       ]
@@ -1323,7 +1416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "George Land, a researcher from NASA, studied 1,600 children, testing their creative potential and curiosity levels at age 5, 10, and 15.",
-          "zh": "美国国家航空航天局（NASA）研究员乔治·兰德跟踪研究了 1600 名儿童，在他们 5 岁、10 岁和 15 岁时分别测试其创造潜力与好奇心水平。",
+          "zh": "美国国家航空航天局（NASA）研究员乔治·兰德研究了 1600 名儿童，在他们 5 岁、10 岁和 15 岁时分别测试其创造潜力与好奇心水平。",
           "words": [
             {
               "w": "creative potential",
@@ -1335,13 +1428,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The first time these kids took the test, 98% scored the highest possible score.",
-          "zh": "首次测试时，98% 的孩子取得了最高等级分。",
+          "zh": "首次测试时，98% 的孩子拿到了可能得到的最高分。",
           "words": []
         },
         {
           "para": 1,
           "en": "Five years later, only 30% of them scored well.",
-          "zh": "五年后，只有 30% 的孩子表现出色。",
+          "zh": "五年后，只有 30% 的孩子取得了好成绩。",
           "words": []
         },
         {
@@ -1353,7 +1446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This dramatic decrease in curiosity could be caused by their increase in knowledge, according to George Land.",
-          "zh": "据乔治·兰德分析，好奇心如此剧烈的下滑可能是由知识量的增长引起的。",
+          "zh": "据乔治·兰德分析，好奇心如此剧烈的下滑可能是由他们知识量的增长引起的。",
           "words": [
             {
               "w": "dramatic",
@@ -1382,7 +1475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Curiosity, it seems, gets unlearned as people age.",
-          "zh": "好奇心似乎会随着人们年岁渐长而逐渐“忘却”。",
+          "zh": "好奇心似乎会随着人们年岁渐长而被“忘却”。",
           "words": [
             {
               "w": "age",
@@ -1400,7 +1493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Research shows that allowing our curiosity to be <u>piqued</u> can be very good for our mind.",
-          "zh": "研究表明，让我们的好奇心被激发起来，对大脑大有裨益。",
+          "zh": "研究表明，让我们的好奇心被激发起来，能给大脑带来很大的好处。",
           "words": [
             {
               "w": "pique",
@@ -1482,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A study from Duke University shows that curious people are more willing to wait for the solution to a puzzle, while less curious people always rush through tasks, missing opportunities for deeper learning.",
-          "zh": "杜克大学的一项研究表明，好奇心强的人更愿意耐心等待谜题的解答，而好奇心较弱的人总是匆匆应付任务，从而错失深度学习的机会。",
+          "zh": "杜克大学的一项研究表明，好奇心强的人更愿意等待谜题的解答，而好奇心较弱的人总是匆匆应付任务，从而错失更深入学习的机会。",
           "words": [
             {
               "w": "rush through",
@@ -1499,13 +1592,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The benefits of curiosity do not end here.",
-          "zh": "好奇心的益处远不止于此。",
+          "zh": "好奇心的益处并不止于此。",
           "words": []
         },
         {
           "para": 5,
           "en": "Greater curiosity can make people more open to hearing others' opinions, even if they differ from their own.",
-          "zh": "更强的好奇心能让人更乐于倾听他人意见，即便这些观点与自己不同。",
+          "zh": "更强的好奇心能让人更乐于倾听他人意见，即便这些意见与自己的不同。",
           "words": [
             {
               "w": "differ from",
@@ -1545,7 +1638,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The good news is that low levels of curiosity don't mean your curiosity is just gone.",
-          "zh": "好消息是，好奇心水平低并不意味着它彻底消失了。",
+          "zh": "好消息是，好奇心水平低并不意味着你的好奇心就这样消失了。",
           "words": []
         },
         {
@@ -1581,7 +1674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "We all start out curious.",
-          "zh": "我们生来都怀有好奇心。",
+          "zh": "我们起初都怀有好奇心。",
           "words": [
             {
               "w": "start out",
@@ -1599,13 +1692,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "As physicist Richard Feynman wisely said, \"Nearly everything is really interesting if you go into it deeply enough.\"",
-          "zh": "正如物理学家理查德·费曼精辟所言：“只要你钻研得足够深入，几乎万物都妙趣横生。”",
+          "zh": "正如物理学家理查德·费曼精辟所言：“只要你钻研得足够深入，几乎所有事物都真的很有趣。”",
           "words": []
         },
         {
           "para": 7,
           "en": "And with the proven benefits, you may be surprised where curiosity leads you.",
-          "zh": "带着这些已被证实的益处，你或许会惊讶于好奇心将引领你走向何方。",
+          "zh": "而且，有了这些已被证实的益处，你或许会惊讶于好奇心将引领你走向何方。",
           "words": [
             {
               "w": "proven",
@@ -1649,6 +1742,13 @@ window.JINAN_PAPERS.push({
               "increase n. 增长",
               "weaken v. 削弱"
             ]
+          },
+          "stemZh": "根据文章，有些人不再好奇，是因为 ________。",
+          "optionsZh": {
+            "A": "随着年龄增长，他们形成了更开放的心态",
+            "B": "他们努力专注于自己的工作，而不是头脑",
+            "C": "他们知识量的增长削弱了他们求知的渴望",
+            "D": "在学校得了低分之后，他们的学习兴趣下降了"
           }
         },
         {
@@ -1684,6 +1784,13 @@ window.JINAN_PAPERS.push({
               "activate v. 激活",
               "raise v. 引起；唤起"
             ]
+          },
+          "stemZh": "第 3 段中的单词“<u>piqued</u>”，意思最接近 ________。",
+          "optionsZh": {
+            "A": "被测试",
+            "B": "被激起",
+            "C": "被解释",
+            "D": "被收到"
           }
         },
         {
@@ -1719,6 +1826,13 @@ window.JINAN_PAPERS.push({
               "groupthink n. 群体思维",
               "memory loss 记忆力衰退"
             ]
+          },
+          "stemZh": "作者最有可能同意下列哪种说法？",
+          "optionsZh": {
+            "A": "好奇心较弱的人常常更受记忆力减退的困扰。",
+            "B": "强烈的好奇心会促使人们寻找快速的解决办法。",
+            "C": "好奇心使群体内部可以有良性的分歧。",
+            "D": "好奇心可以通过记住知识来提升。"
           }
         },
         {
@@ -1753,6 +1867,13 @@ window.JINAN_PAPERS.push({
               "restore v. 恢复；找回",
               "academic success 学业成功"
             ]
+          },
+          "stemZh": "作者写这篇文章的主要目的是什么？",
+          "optionsZh": {
+            "A": "证明训练好奇心的可能性。",
+            "B": "鼓励人们恢复自己的好奇心。",
+            "C": "说明好奇心是怎样带来学业成功的。",
+            "D": "探究培养好奇心的不同理由。"
           }
         },
         {
@@ -1787,6 +1908,13 @@ window.JINAN_PAPERS.push({
               "main idea 主旨大意",
               "fall with age 随年龄增长而下降"
             ]
+          },
+          "stemZh": "这篇文章的主旨是什么？",
+          "optionsZh": {
+            "A": "好奇心会随年龄增长而下降，但可以训练。",
+            "B": "知识扼杀大多数孩子的好奇心。",
+            "C": "好奇心大大提高学生的记忆力。",
+            "D": "群体思维损害创造性思维。"
           }
         }
       ]
@@ -1807,31 +1935,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Music helps the old people feel much happier."
+          "text": "Music helps the old people feel much happier.",
+          "zh": "音乐帮助老年人感到快乐得多。"
         },
         {
           "key": "B",
-          "text": "Music even shows promise in preventing injury (伤害)."
+          "text": "Music even shows promise in preventing injury (伤害).",
+          "zh": "音乐甚至在预防身体伤害方面展现出良好前景。"
         },
         {
           "key": "C",
-          "text": "Music provides emotional benefits in many ways."
+          "text": "Music provides emotional benefits in many ways.",
+          "zh": "音乐在诸多方面带来情绪上的益处。"
         },
         {
           "key": "D",
-          "text": "Doctors often play soft music to relax the patients."
+          "text": "Doctors often play soft music to relax the patients.",
+          "zh": "医生常常播放轻柔的音乐，让病人放松。"
         },
         {
           "key": "E",
-          "text": "As Plato noted, \"Music gives soul to the universe.\""
+          "text": "As Plato noted, \"Music gives soul to the universe.\"",
+          "zh": "正如柏拉图所言：“音乐赋予宇宙以灵魂。”"
         },
         {
           "key": "F",
-          "text": "Students listening to classical pieces show 20% better focus."
+          "text": "Students listening to classical pieces show 20% better focus.",
+          "zh": "聆听古典乐曲的学生专注度提升了 20%。"
         },
         {
           "key": "G",
-          "text": "Scientists examined whether music could improve old people's health."
+          "text": "Scientists examined whether music could improve old people's health.",
+          "zh": "科学家们检验了音乐是否能改善老年人的健康状况。"
         }
       ],
       "translation": [
@@ -1850,7 +1985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Scientific studies show it activates (激活) nearly every brain region (区域) and keeps lots of brain networks strong, including those networks about emotion, happiness, movement and learning.",
-          "zh": "科学研究表明，它几乎能激活大脑的每一个区域，并使众多神经网络保持强健，包括与情绪、愉悦感、运动和学习相关的网络。",
+          "zh": "科学研究表明，它几乎能激活大脑的每一个区域，并使众多大脑网络保持强健，包括与情绪、愉悦感、运动和学习相关的网络。",
           "words": [
             {
               "w": "activate",
@@ -1954,7 +2089,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
-          "zh": "麻省理工学院的研究人员发现，参加合唱团演唱可以减少不同背景老年人的孤独感、提升生活兴致，其中包括部分丧失记忆的阿尔茨海默病患者。",
+          "zh": "麻省理工学院的研究人员发现，参加合唱团演唱可能会减少不同背景老年人的孤独感，并提高他们对生活的兴趣，这些老年人中包括丧失了部分记忆的阿尔茨海默病患者。",
           "words": [
             {
               "w": "choir",
@@ -2013,7 +2148,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "More surprisingly, language learners mastering vocabulary through song lyrics progressed 30% faster than traditional methods.",
-          "zh": "更令人惊讶的是，通过歌词掌握词汇的语言学习者比传统方法进步快了 30%。",
+          "zh": "更令人惊讶的是，通过歌词掌握词汇的语言学习者比用传统方法的人进步快了 30%。",
           "words": [
             {
               "w": "lyrics",
@@ -2025,7 +2160,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Students learning art report higher productivity with background instrumental music.",
-          "zh": "学习艺术的学生在背景器乐伴奏下也报告了更高的创作效率。",
+          "zh": "学习艺术的学生表示，有器乐作背景音乐时，他们的效率更高。",
           "words": [
             {
               "w": "productivity",
@@ -2037,7 +2172,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Everyone can access (获得) its benefits without training.",
-          "zh": "无需专业训练，人人都能获得音乐的益处。",
+          "zh": "无需训练，人人都能获得音乐的益处。",
           "words": [
             {
               "w": "access",
@@ -2049,13 +2184,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Try exploring free music apps, sharing meaningful songs with friends, or attending local concerts.",
-          "zh": "试着探索免费音乐应用、与朋友分享富有意义的歌曲，或去听一场本地音乐会。",
+          "zh": "试着探索免费音乐应用、与朋友分享富有意义的歌曲，或去听本地的音乐会。",
           "words": []
         },
         {
           "para": 5,
           "en": "Even singing softly to yourself when stressed can lower blood pressure.",
-          "zh": "哪怕在压力大时轻声哼唱，也能降低血压。",
+          "zh": "哪怕在压力大时轻声唱歌给自己听，也能降低血压。",
           "words": [
             {
               "w": "blood pressure",
@@ -2192,7 +2327,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: Hi, Mary. You look worried. [[46|What's the matter?]]",
-          "zh": "A：嗨，玛丽。你看起来很焦虑。怎么了？",
+          "zh": "A：嗨，玛丽。你看起来很担心。怎么了？",
           "words": [
             {
               "w": "What's the matter?",
@@ -2204,7 +2339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "B: I failed my English exam again. I don't know how to improve my English.",
-          "zh": "B：我英语考试又没及格。我不知道该如何提高英语成绩。",
+          "zh": "B：我英语考试又没及格。我不知道该如何提高英语水平。",
           "words": [
             {
               "w": "fail an exam",
@@ -2233,7 +2368,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: [[48|Why not write them down in your notebook?]] You can use them to make sentences.",
-          "zh": "A：为什么不把它们记在笔记本里呢？你还可以用它们造句。",
+          "zh": "A：为什么不把它们记在笔记本里呢？你可以用它们造句。",
           "words": [
             {
               "w": "write down",
@@ -2256,7 +2391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: [[49|You can watch English movies and repeat.]] Don't be afraid of making mistakes.",
-          "zh": "A：你可以看英文电影并跟着复述。别害怕犯错。",
+          "zh": "A：你可以看英文电影并跟读。别害怕犯错。",
           "words": [
             {
               "w": "repeat",
@@ -2316,6 +2451,12 @@ window.JINAN_PAPERS.push({
               "What's the matter? 怎么了？",
               "worried adj. 担心的"
             ]
+          },
+          "optionsZh": {
+            "A": "怎么了？",
+            "B": "你好吗？",
+            "C": "你要去哪里？",
+            "D": "你在做什么？"
           }
         },
         {
@@ -2350,6 +2491,12 @@ window.JINAN_PAPERS.push({
               "Can I help you? 需要我帮忙吗？",
               "give up 放弃"
             ]
+          },
+          "optionsZh": {
+            "A": "听到这个消息，我很难过。",
+            "B": "需要我帮忙吗？",
+            "C": "你应该放弃。",
+            "D": "我能为你做什么？"
           }
         },
         {
@@ -2384,6 +2531,12 @@ window.JINAN_PAPERS.push({
               "Why not do sth.? 何不做某事？",
               "write down 记下；写下"
             ]
+          },
+          "optionsZh": {
+            "A": "你应该多读些书。",
+            "B": "为什么不把它们记在笔记本里呢？",
+            "C": "你可以听英文歌。",
+            "D": "问问你的老师怎么样？"
           }
         },
         {
@@ -2418,6 +2571,12 @@ window.JINAN_PAPERS.push({
               "repeat v. 重复；跟读",
               "make mistakes 犯错误"
             ]
+          },
+          "optionsZh": {
+            "A": "你最好别听。",
+            "B": "这对你来说太难了。",
+            "C": "你可以看英文电影并跟读。",
+            "D": "你应该说中文。"
           }
         },
         {
@@ -2452,6 +2611,12 @@ window.JINAN_PAPERS.push({
               "You're welcome. 不客气。",
               "Thank you for... 感谢你的……"
             ]
+          },
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "没关系。",
+            "C": "没关系。",
+            "D": "没关系，别放在心上。"
           }
         }
       ]
@@ -2496,7 +2661,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I want you to tell us something about yourself through the [[51|painting]].\"",
-          "zh": "我希望你们通过这幅画向大家介绍关于自己的一些事。”",
+          "zh": "我希望你们通过这幅画向我们介绍关于自己的一些事。”",
           "words": [
             {
               "w": "painting",
@@ -2508,7 +2673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Looking at her empty paper, Marties thought, \"A picture of oneself is the hardest.\"",
-          "zh": "望着面前空白的画纸，玛蒂斯心想：“画自己是最难的。”",
+          "zh": "望着面前空白的画纸，玛蒂斯心想：“画自画像是最难的。”",
           "words": []
         },
         {
@@ -2532,7 +2697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She was afraid that she [[54|could]] not make it at all.",
-          "zh": "她害怕自己根本完成不了。",
+          "zh": "她害怕自己根本不能完成。",
           "words": [
             {
               "w": "make it",
@@ -2544,7 +2709,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Class, you may show some of your favourite things, I can't wait to see [[55|what]] you are going to share!\"",
-          "zh": "“同学们，你们可以画出一些自己最喜欢的东西，我迫不及待想看看你们要分享什么啦！”",
+          "zh": "“同学们，你们可以展示一些自己最喜欢的东西，我迫不及待想看看你们要分享什么啦！”",
           "words": [
             {
               "w": "can't wait to do",
@@ -2562,7 +2727,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She walked [[56|around]], amazed at students' works.",
-          "zh": "她在教室里四处巡视，对同学们的作品赞叹不已。",
+          "zh": "她四处走动，对同学们的作品赞叹不已。",
           "words": [
             {
               "w": "walk around",
@@ -2591,7 +2756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All that Ms. Carter could see was her [[58|empty]] piece of paper.",
-          "zh": "卡特女士看到的只有她那张空空如也的画纸。",
+          "zh": "卡特女士看到的只有她那张空白的画纸。",
           "words": []
         },
         {
@@ -2609,13 +2774,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's just too hard.\"",
-          "zh": "这太难了。”",
+          "zh": "这实在太难了。”",
           "words": []
         },
         {
           "para": 4,
           "en": "Marties felt frustrated.",
-          "zh": "玛蒂斯感到十分沮丧。",
+          "zh": "玛蒂斯感到沮丧。",
           "words": [
             {
               "w": "frustrated",
@@ -2681,13 +2846,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And on my birthday, apple pie.",
-          "zh": "过生日时最爱吃苹果派。",
+          "zh": "而过生日时最爱吃苹果派。",
           "words": []
         },
         {
           "para": 6,
           "en": "It is impossible for me to pick one favourite.\"",
-          "zh": "我根本不可能只挑出唯一一个最爱。”",
+          "zh": "我不可能只挑出一个最爱。”",
           "words": [
             {
               "w": "impossible",
@@ -2711,13 +2876,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"The fact that you have different 'favourites' is really amazing,\" Ms. Carter went on.",
-          "zh": "“你拥有不同的‘最爱’，这其实非常棒，”卡特女士继续说道。",
+          "zh": "“你拥有不同的‘最爱’，这真的很了不起，”卡特女士继续说道。",
           "words": []
         },
         {
           "para": 7,
           "en": "\"What if you use this project to [[63|share]] many parts of yourself—what you're interested in, how you feel, even what foods you like to eat at different times?\"",
-          "zh": "“如果用这个作品来分享你的方方面面呢——比如你感兴趣的事、你的感受，甚至在不同时候你喜欢吃的食物？”",
+          "zh": "“如果你用这个课题来分享自己的许多方面呢——比如你感兴趣的事、你的感受，甚至在不同时候你喜欢吃的食物？”",
           "words": [
             {
               "w": "What if...?",
@@ -2729,7 +2894,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "[[64|Encouraged]] by Ms. Carter's words, Marties gathered up different colored pencils, picking a bright orange that looked like a mango.",
-          "zh": "受到卡特女士话语的鼓舞，玛蒂斯抓起不同颜色的彩铅，挑出一支像芒果一样明亮的橙色铅笔。",
+          "zh": "受到卡特女士话语的鼓舞，玛蒂斯抓起不同颜色的彩铅，挑出一支看上去像芒果的亮橙色铅笔。",
           "words": [
             {
               "w": "gather up",
@@ -2741,7 +2906,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Then, she decided upon a brown one to make a bowl of warm chicken soup...",
-          "zh": "接着，她选了一支棕色的，画出一碗热腾腾的鸡汤……",
+          "zh": "接着，她选了一支棕色的，画出一碗温热的鸡汤……",
           "words": [
             {
               "w": "decide upon",
@@ -2753,19 +2918,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Finally, she filled her paper with different sized and colored circles to be her faces.",
-          "zh": "最后，她在画纸上画满大小各异、色彩缤纷的圆圈作为自己的脸庞。",
+          "zh": "最后，她在画纸上画满大小各异、颜色不同的圆圈，当作自己的一张张脸。",
           "words": []
         },
         {
           "para": 9,
           "en": "Marties wouldn't draw just one picture of herself—she would draw several.",
-          "zh": "玛蒂斯不再只画一幅自画像——她要画好几幅。",
+          "zh": "玛蒂斯不会只画一幅自画像——她要画好几幅。",
           "words": []
         },
         {
           "para": 9,
           "en": "And each one would show what she was [[65|like]] at different times.",
-          "zh": "每一幅都展现她在不同时刻的模样。",
+          "zh": "而且每一幅都会展现她在不同时刻的模样。",
           "words": [
             {
               "w": "what sb. is like",
@@ -2778,7 +2943,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "51",
-          "stem": "51.",
+          "stem": "第 51 空：I want you to tell us something about yourself through the ______.\"",
           "options": [
             {
               "key": "A",
@@ -2808,11 +2973,18 @@ window.JINAN_PAPERS.push({
               "painting n. 绘画；画作",
               "announce v. 宣布"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "歌曲",
+            "B": "故事",
+            "C": "演讲",
+            "D": "画"
+          },
+          "stemZh": "第 51 空：我希望你们通过这幅______向我们介绍关于自己的一些事。”"
         },
         {
           "id": "52",
-          "stem": "52.",
+          "stem": "第 52 空：______ to her surprise, everyone else seemed to be working already.",
           "options": [
             {
               "key": "A",
@@ -2841,11 +3013,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "to one's surprise 令某人惊讶的是"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "而且",
+            "B": "但是",
+            "C": "或者",
+            "D": "所以"
+          },
+          "stemZh": "第 52 空：______令她吃惊的是，其他同学似乎都已经动起手来。"
         },
         {
           "id": "53",
-          "stem": "53.",
+          "stem": "第 53 空：______ rose in Marties' heart.",
           "options": [
             {
               "key": "A",
@@ -2875,11 +3054,18 @@ window.JINAN_PAPERS.push({
               "worry n. 担忧；焦虑",
               "rise v. 升起；涌上（过去式 rose）"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "信任",
+            "B": "后悔",
+            "C": "担忧",
+            "D": "精力"
+          },
+          "stemZh": "第 53 空：______涌上玛蒂斯的心头。"
         },
         {
           "id": "54",
-          "stem": "54.",
+          "stem": "第 54 空：She was afraid that she ______ not make it at all.",
           "options": [
             {
               "key": "A",
@@ -2909,11 +3095,18 @@ window.JINAN_PAPERS.push({
               "make it 做到；成功完成",
               "not... at all 根本不"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "能",
+            "B": "必须",
+            "C": "应该",
+            "D": "需要"
+          },
+          "stemZh": "第 54 空：她害怕自己根本不______完成。"
         },
         {
           "id": "55",
-          "stem": "55.",
+          "stem": "第 55 空：\"Class, you may show some of your favourite things, I can't wait to see ______ you are going to share!\"",
           "options": [
             {
               "key": "A",
@@ -2942,11 +3135,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "can't wait to do sth. 迫不及待做某事"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "谁",
+            "B": "什么",
+            "C": "哪里",
+            "D": "什么时候"
+          },
+          "stemZh": "第 55 空：“同学们，你们可以展示一些自己最喜欢的东西，我迫不及待想看看你们要分享______啦！”"
         },
         {
           "id": "56",
-          "stem": "56.",
+          "stem": "第 56 空：She walked ______, amazed at students' works.",
           "options": [
             {
               "key": "A",
@@ -2976,11 +3176,18 @@ window.JINAN_PAPERS.push({
               "walk around 四处走动；巡视",
               "be amazed at 对……感到惊叹"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "离开",
+            "B": "经过",
+            "C": "四处",
+            "D": "穿过"
+          },
+          "stemZh": "第 56 空：她______走动，对同学们的作品赞叹不已。"
         },
         {
           "id": "57",
-          "stem": "57.",
+          "stem": "第 57 空：Marties felt a knot in her stomach as Ms. Carter stopped and ______ her shoulder.",
           "options": [
             {
               "key": "A",
@@ -3010,11 +3217,18 @@ window.JINAN_PAPERS.push({
               "look over one's shoulder 从某人肩头看过去",
               "look after 照顾"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "看着",
+            "B": "从……上方看过去",
+            "C": "寻找",
+            "D": "照顾"
+          },
+          "stemZh": "第 57 空：当卡特女士停下脚步、从她肩头______时，玛蒂斯紧张得胃里像打了个结。"
         },
         {
           "id": "58",
-          "stem": "58.",
+          "stem": "第 58 空：All that Ms. Carter could see was her ______ piece of paper.",
           "options": [
             {
               "key": "A",
@@ -3043,11 +3257,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "empty adj. 空的；空白的"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "大的",
+            "B": "空的",
+            "C": "五颜六色的",
+            "D": "漂亮的"
+          },
+          "stemZh": "第 58 空：卡特女士看到的只有她那张______的画纸。"
         },
         {
           "id": "59",
-          "stem": "59.",
+          "stem": "第 59 空：A picture of oneself is ______ for a lot of people,\" Ms. Carter said.",
           "options": [
             {
               "key": "A",
@@ -3077,11 +3298,18 @@ window.JINAN_PAPERS.push({
               "difficult adj. 困难的（= hard）",
               "frustrated adj. 沮丧的"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "无聊的",
+            "B": "常见的",
+            "C": "重要的",
+            "D": "困难的"
+          },
+          "stemZh": "第 59 空：画自画像对很多人来说都很______，”卡特女士说。"
         },
         {
           "id": "60",
-          "stem": "60.",
+          "stem": "第 60 空：\"Tell me, Marties, what seems so hard for ______?\"",
           "options": [
             {
               "key": "A",
@@ -3110,11 +3338,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "seem hard for sb. 对某人来说显得困难"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "你",
+            "B": "我",
+            "C": "我们",
+            "D": "他们"
+          },
+          "stemZh": "第 60 空：“告诉我，玛蒂斯，对______而言，是什么显得这么难？”"
         },
         {
           "id": "61",
-          "stem": "61.",
+          "stem": "第 61 空：I don't even have a ______ food!\"",
           "options": [
             {
               "key": "A",
@@ -3144,11 +3379,18 @@ window.JINAN_PAPERS.push({
               "symbolize v. 象征；代表",
               "favourite adj. 最喜欢的"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "新鲜的",
+            "B": "健康的",
+            "C": "美味的",
+            "D": "最喜欢的"
+          },
+          "stemZh": "第 61 空：我甚至连______的食物都没有！”"
         },
         {
           "id": "62",
-          "stem": "62.",
+          "stem": "第 62 空：\"There's ______ wrong with not having one favourite thing, Marties,\" said Ms. Carter.",
           "options": [
             {
               "key": "A",
@@ -3177,11 +3419,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "There's nothing wrong with... ……没什么不对"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "没有什么",
+            "B": "一切",
+            "C": "某事；某物",
+            "D": "任何事物"
+          },
+          "stemZh": "第 62 空：“没有唯一最喜欢的东西，这______不对呀，玛蒂斯，”卡特女士说道。"
         },
         {
           "id": "63",
-          "stem": "63.",
+          "stem": "第 63 空：\"What if you use this project to ______ many parts of yourself—what you're interested in, how you feel, even what foods you like to eat at different times?\"",
           "options": [
             {
               "key": "A",
@@ -3211,11 +3460,18 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "at different times 在不同时候"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "分享",
+            "B": "提高",
+            "C": "改变",
+            "D": "比较"
+          },
+          "stemZh": "第 63 空：“如果你用这个课题来______自己的许多方面呢——比如你感兴趣的事、你的感受，甚至在不同时候你喜欢吃的食物？”"
         },
         {
           "id": "64",
-          "stem": "64.",
+          "stem": "第 64 空：______ by Ms. Carter's words, Marties gathered up different colored pencils, picking a bright orange that looked like a mango.",
           "options": [
             {
               "key": "A",
@@ -3245,11 +3501,18 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励；鼓舞",
               "gather up 收集；抓起"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "感到高兴",
+            "B": "感到惊讶",
+            "C": "受到鼓舞",
+            "D": "感到困扰"
+          },
+          "stemZh": "第 64 空：受到卡特女士话语的______，玛蒂斯抓起不同颜色的彩铅，挑出一支看上去像芒果的亮橙色铅笔。"
         },
         {
           "id": "65",
-          "stem": "65.",
+          "stem": "第 65 空：And each one would show what she was ______ at different times.",
           "options": [
             {
               "key": "A",
@@ -3279,7 +3542,14 @@ window.JINAN_PAPERS.push({
               "be like 像；是什么样子的",
               "at different times 在不同时候"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "关于",
+            "B": "像",
+            "C": "和……一起；用",
+            "D": "反对"
+          },
+          "stemZh": "第 65 空：而且每一幅都会展现她在不同时刻的______。"
         }
       ]
     },
@@ -3300,7 +3570,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "How are writers using AI tools to keep up with the fast publishing industry?",
-          "zh": "作家们如何利用人工智能工具跟上飞速发展的出版业？",
+          "zh": "作家们正在如何利用 AI 工具跟上快节奏的出版业？",
           "words": [
             {
               "w": "keep up with",
@@ -3317,7 +3587,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "What effect is this having on their writing process?",
-          "zh": "这又对他们的写作过程产生了怎样的影响？",
+          "zh": "这正在对他们的写作过程产生怎样的影响？",
           "words": [
             {
               "w": "process",
@@ -3329,7 +3599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The fact is that most writers I know are using AI, whether on purpose or not.",
-          "zh": "事实是，我认识的大多数作家无论有意还是无意，都在使用人工智能。",
+          "zh": "事实是，我认识的大多数作家无论有意还是无意，都在使用 AI。",
           "words": [
             {
               "w": "on purpose",
@@ -3353,7 +3623,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[66|But]] we must not allow AI to weaken our imagination and creativity.",
-          "zh": "但我们绝不能允许人工智能削弱我们的想象力与创造力。",
+          "zh": "但我们绝不能允许 AI 削弱我们的想象力与创造力。",
           "words": [
             {
               "w": "weaken",
@@ -3370,7 +3640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Our job as storytellers truly requires us [[67|to be]] as real and personal as possible.",
-          "zh": "作为故事讲述者，我们的本职工作真正要求我们尽可能保持真实与个人温度。",
+          "zh": "作为故事讲述者，我们的本职工作确实要求我们做到尽可能真实、有个人特色。",
           "words": [
             {
               "w": "require sb. to do sth.",
@@ -3394,7 +3664,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fine art [[68|is created]] not in a day or a week — it usually needs a long period of time.",
-          "zh": "精品艺术绝非一日或一周就能造就的——它通常需要漫长的时间沉淀。",
+          "zh": "精品艺术不是在一天或一周内创作出来的——它通常需要很长一段时间。",
           "words": [
             {
               "w": "fine art",
@@ -3446,7 +3716,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In marketing, AI can offer [[72|an]] effective method to attract readers.",
-          "zh": "在营销推广方面，AI 可以提供吸引读者的有效方法。",
+          "zh": "在营销推广方面，AI 可以提供一种吸引读者的有效方法。",
           "words": []
         },
         {
@@ -3464,7 +3734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When making use of AI, we must never allow it to replace our imagination or jump the necessary step to think by [[74|ourselves]].",
-          "zh": "在利用 AI 时，我们绝不能让它取代我们的想象力，也不能跳过独立思考这一必要步骤。",
+          "zh": "在利用 AI 时，我们绝不能让它取代我们的想象力，也不能跳过靠我们自己思考这一必要步骤。",
           "words": [
             {
               "w": "make use of",
@@ -3481,13 +3751,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We use AI to improve our writing, not replace our story creativity.",
-          "zh": "我们用 AI 改进写作，而不是替代故事创造力。",
+          "zh": "我们用 AI 改进写作，而不是替代我们的故事创造力。",
           "words": []
         },
         {
           "para": 5,
           "en": "When we are ready with a quality story, we believe that it [[75|will meet]] a publisher's need.",
-          "zh": "当我们打磨好一个高质量的故事时，我们相信它定会满足出版商的需求。",
+          "zh": "当我们准备好一个高质量的故事时，我们相信它会满足出版商的需求。",
           "words": [
             {
               "w": "meet one's need",
@@ -3516,7 +3786,8 @@ window.JINAN_PAPERS.push({
               "weaken v. 削弱",
               "imagination n. 想象力"
             ]
-          }
+          },
+          "stemZh": "(66)________ 我们绝不能允许 AI 削弱我们的想象力与创造力。"
         },
         {
           "id": "67",
@@ -3535,7 +3806,8 @@ window.JINAN_PAPERS.push({
               "require sb. to do sth. 要求某人做某事",
               "as... as possible 尽可能……"
             ]
-          }
+          },
+          "stemZh": "作为故事讲述者，我们的本职工作确实要求我们 (67)________ (be) 尽可能真实、有个人特色。"
         },
         {
           "id": "68",
@@ -3554,7 +3826,8 @@ window.JINAN_PAPERS.push({
               "fine art 精品艺术",
               "a long period of time 很长一段时间"
             ]
-          }
+          },
+          "stemZh": "精品艺术不是在一天或一周内 (68)________ (create) 的——它通常需要很长一段时间。"
         },
         {
           "id": "69",
@@ -3573,7 +3846,8 @@ window.JINAN_PAPERS.push({
               "amazing adj. 令人惊叹的",
               "reduce v. 减少；减轻"
             ]
-          }
+          },
+          "stemZh": "诚然，我们可以借助 (69)________ (amaze) AI 工具来减轻写作工作量、提升行文质量。"
         },
         {
           "id": "70",
@@ -3592,7 +3866,8 @@ window.JINAN_PAPERS.push({
               "grammar mistake 语法错误",
               "point out 指出"
             ]
-          }
+          },
+          "stemZh": "至少，AI 能迅速指出语法 (70)________ (mistake) 或润色句子。"
         },
         {
           "id": "71",
@@ -3611,7 +3886,8 @@ window.JINAN_PAPERS.push({
               "rapidly adv. 迅速地；快速地",
               "weakness n. 弱点；缺陷"
             ]
-          }
+          },
+          "stemZh": "它还能 (71)________ (rapid) 发现故事中的薄弱环节，或指出人物塑造上的问题。"
         },
         {
           "id": "72",
@@ -3631,7 +3907,8 @@ window.JINAN_PAPERS.push({
               "method n. 方法",
               "attract v. 吸引"
             ]
-          }
+          },
+          "stemZh": "在营销推广方面，AI 可以提供 (72)________ 吸引读者的有效方法。"
         },
         {
           "id": "73",
@@ -3650,7 +3927,8 @@ window.JINAN_PAPERS.push({
               "no doubt 无疑",
               "come out 出版；发行"
             ]
-          }
+          },
+          "stemZh": "这些方式无疑使 (73)________ 故事在更短时间内问世成为可能。"
         },
         {
           "id": "74",
@@ -3669,7 +3947,8 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；靠自己",
               "make use of 利用"
             ]
-          }
+          },
+          "stemZh": "在利用 AI 时，我们绝不能让它取代我们的想象力，也不能跳过靠 (74)________ (us) 思考这一必要步骤。"
         },
         {
           "id": "75",
@@ -3689,7 +3968,8 @@ window.JINAN_PAPERS.push({
               "meet one's need 满足某人的需求",
               "publisher n. 出版商"
             ]
-          }
+          },
+          "stemZh": "当我们准备好一个高质量的故事时，我们相信它 (75)________ (meet) 出版商的需求。"
         }
       ]
     },
@@ -4033,13 +4313,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I'm glad you're learning about Confucius!",
-          "zh": "很高兴你正在了解孔子的思想！",
+          "zh": "很高兴你正在了解孔子！",
           "words": []
         },
         {
           "para": 1,
           "en": "The person who influences me most is my English teacher.",
-          "zh": "在我生命中对我影响最深的人是我的英语老师。",
+          "zh": "对我影响最深的人是我的英语老师。",
           "words": [
             {
               "w": "influence",
@@ -4051,7 +4331,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last year, I failed several English tests and almost lost heart.",
-          "zh": "去年，我连续几次英语考试失利，几乎灰心丧气。",
+          "zh": "去年，我有好几次英语考试不及格，几乎灰心丧气。",
           "words": [
             {
               "w": "lose heart",
@@ -4063,7 +4343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Seeing my sadness, she didn't blame me.",
-          "zh": "看到我如此难过，她并没有责备我。",
+          "zh": "看到我难过，她并没有责备我。",
           "words": [
             {
               "w": "blame",
@@ -4075,7 +4355,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Instead, she patiently guided me to analyze my mistakes and form good study habits, such as taking notes and reviewing daily.",
-          "zh": "相反，她耐心地引导我分析错题，养成良好的学习习惯，比如记笔记和每日复习。",
+          "zh": "相反，她耐心地引导我分析我的错误，养成良好的学习习惯，比如记笔记和每日复习。",
           "words": [
             {
               "w": "patiently",
@@ -4132,7 +4412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When I became better, I felt confident, proud, and truly thankful.",
-          "zh": "当自己变得越来越好时，我感到自信、自豪，内心满怀感激。",
+          "zh": "当我变得更好时，我感到自信、自豪，也由衷地感激。",
           "words": [
             {
               "w": "confident",
@@ -4149,7 +4429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She taught me not only how to study wisely, but also how to face challenges bravely.",
-          "zh": "她不仅教会了我如何智慧地学习，更教会了我如何勇敢地直面挑战。",
+          "zh": "她不仅教会了我如何明智地学习，更教会了我如何勇敢地直面挑战。",
           "words": [
             {
               "w": "not only... but also...",

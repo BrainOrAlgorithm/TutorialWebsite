@@ -308,7 +308,7 @@
   m: [
     ["G|what can we do","下一句的回答",8,"try to break the habit","G 问：我们能做些什么？下一句就回答：应该试着改掉这个习惯。一问一答，正好接上。","我们能做些什么","试着改掉这个习惯"],
     ["G|the stress","说的是同一件事",6,"worry about","上一句说，人会训练自己的大脑去担忧。总是担忧，就是 the stress（压力）。","压力","担忧"],
-    ["G|these tools","指的是",2,"these wearable tools","these tools（这些设备），指的是第 1 段说的智能手表、健康追踪手环这些可穿戴设备。","这些设备","这些可穿戴设备"],
+    ["G|these tools","指的是",2,"these wearable tools","these tools（这些设备），指的是第 1 段说的智能手表、健康追踪戒指这些可穿戴设备。","这些设备","这些可穿戴设备"],
     ["G|the stress","后面又说到它",12,"further reduce stress","第 3 段开头说能进一步减轻压力。有“进一步”，说明第 2 段已经在讲怎样减轻压力了。","压力","进一步减轻压力"] ],
   l: "前面讲压力，后面讲办法，中间要用一个问句引出办法，所以填 G：我们能做些什么来应对压力呢。",
   w: {
@@ -481,7 +481,7 @@
 "53": {
   z: "无聊",
   m: [
-    ["It","指的是",5,"wake up, go to school, come home, and repeat","It（这）指的是上一句说的事：每天起床、上学、回家，然后不断重复。天天都一样，让人觉得无聊。","这","起床、上学、回家，然后不断重复"],
+    ["It","指的是",5,"wake up, go to school, come home, and repeat","It（这）指的是上一句说的事：每天醒来、上学、回家，然后不断重复。天天都一样，让人觉得无聊。","这","醒来、上学、回家，然后不断重复"],
     ["____","也说明没意思",6,"we're just finishing the task","本句后面说，好像我们只是在完成任务。只是为了完成，就不会觉得有意思。","","我们只是在完成任务"],
     ["____","意思相同",18,"makes us bored","第 8 段 Lisa 说到这些事时，说的是 makes us bored（让我们感到无聊）。bored 和 boring 说的都是无聊。","","让我们感到无聊"] ],
   l: "每天重复同样的事，只是在完成任务，让人觉得无聊，所以选 boring。",
@@ -496,7 +496,7 @@
 "54": {
   z: "这",
   m: [
-    ["____","指的是",5,"wake up, go to school, come home, and repeat","这一空指的是 Emma 刚才说的事：每天起床、上学、回家，然后不断重复。说的是事情，不是人，所以用 it。","","起床、上学、回家，然后不断重复"],
+    ["____","指的是",5,"wake up, go to school, come home, and repeat","这一空指的是 Emma 刚才说的事：每天醒来、上学、回家，然后不断重复。说的是事情，不是人，所以用 it。","","醒来、上学、回家，然后不断重复"],
     ["something bigger","举了一个例子",10,"a purpose","下一句说，比如 a purpose（某种目的）。做一件事才有目的，可见这里说的是事情的背后。","更大的东西","某种目的"] ],
   l: "Lisa 说的是这些事背后有没有目的，代替事情要用 it，所以选 it（这）。",
   r: "it 是代词，放在介词 behind（在……背后）后面，代替前面说的每天重复做的事。me、her、him 代替的都是人。",
@@ -539,7 +539,7 @@
   z: "正是这样",
   m: [
     ["____","回答的是",16,"it's about perspective","上一句 Emma 问：你是说关键在于看问题的角度？这一空是 Lisa 对她的回答。","","关键在于看问题的角度"],
-    ["____","她接着解释",18,"how we see them","下一句 Lisa 说到我们看待它们的方式。them（它们）指的是 the tasks（这些事情）。这和 Emma 说的“角度”是一个意思，说明她完全同意。","","我们看待它们的方式"] ],
+    ["____","她接着解释",18,"how we see them","下一句 Lisa 说到我们看待它们的方式。them（它们）指的是 the tasks（这些任务）。这和 Emma 说的“角度”是一个意思，说明她完全同意。","","我们看待它们的方式"] ],
   l: "Lisa 完全同意 Emma 的话，所以选 Exactly（正是这样）。",
   r: "exactly 是副词，在这里单独用来回答别人，意思是“正是这样”，表示完全同意对方的话。",
   w: {
@@ -571,7 +571,7 @@
   l: "迈出的一步是朝着目标去的，表示方向，所以选 towards（朝着）。",
   r: "towards 是介词，后面接名词 a bigger goal（一个更大目标），说明这一步是往哪个方向走的。",
   w: {
-    A: ["prep.","at home 在家；at school 在学校","We met at the school gate this morning.","今天早上，我们{在}校门口见面。","at 说的是在哪一个地点，不表示往哪个方向走。"],
+    A: ["prep.","at home 在家；at school 在学校","We met at the school gate this morning.","今天早上，我们{在}校门口见了面。","at 说的是在哪一个地点，不表示往哪个方向走。"],
     B: ["prep.","in the park 在公园里","They often read books in the quiet park.","他们常常在安静的公园{里}看书。","in 说的是在什么里面，不表示往哪个方向走。"],
     C: ["prep.","after school 放学后","We often play basketball together after school.","放学{后}，我们常常一起打篮球。","after 说的是在什么之后，不表示往哪个方向走。"],
     D: ["prep.","walk towards… 朝……走去","The little dog ran towards its owner happily.","小狗开心地{朝着}主人跑去。","“朝着更大目标迈出的一步”，方向清楚，意思通顺。"] },
@@ -638,14 +638,14 @@
   z: "平常的",
   m: [
     ["even","后面让人意外",29,"can become meaningful","even 是“即使”。后面说这样的事也能变得有意义，说明这些事本来看着很普通，没什么特别的。","即使","能变得有意义"],
-    ["____","就是这些事",5,"wake up, go to school, come home","第 4 段说，每天起床、上学、回家。两人一直在说的就是这些每天都做的事，也就是平常的事。","","起床、上学、回家"],
+    ["____","就是这些事",5,"wake up, go to school, come home","第 4 段说，每天醒来、上学、回家。两人一直在说的就是这些每天都做的事，也就是平常的事。","","醒来、上学、回家"],
     ["____","意思相近",19,"The small things","第 8 段说，小事也可以很重要。平常的事和小事意思相近，两句话说的是同一个道理。","","小事#2"] ],
   l: "两人说的是每天都做的平常事，所以选 common（平常的）。",
   r: "common 是形容词，放在名词 things（事情）前面，说明是什么样的事情。",
   w: {
     A: ["adj.","something special 特别的东西","My birthday is a special day for my family.","我的生日对家人来说是个{特别的}日子。","特别的事本来就容易有意义，不需要说 even（即使）。"],
-    B: ["adj.","a strange noise 奇怪的声音","We heard a strange noise outside the window.","我们听到窗外有{奇怪的}声音。","起床、上学、回家都不是奇怪的事。"],
-    C: ["adj.","a common problem 常见的问题","Riding a bike to school is common in our city.","在我们城市，骑车上学很{平常}。","起床、上学、回家都是平常的事，和前面的小事意思一致。"],
+    B: ["adj.","a strange noise 奇怪的声音","We heard a strange noise outside the window.","我们听到窗外有{奇怪的}声音。","醒来、上学、回家都不是奇怪的事。"],
+    C: ["adj.","a common problem 常见的问题","Riding a bike to school is common in our city.","在我们城市，骑车上学很{平常}。","醒来、上学、回家都是平常的事，和前面的小事意思一致。"],
     D: ["adj.","It is difficult to do sth. 做某事很难","It is difficult to change a bad habit quickly.","很快改掉一个坏习惯是很{困难}的。","两人说的是每天重复做的事，没有说这些事很难。"] },
   k: "形容词辨析：看 even 和前面的小事",
   e: "容易错选 A，因为 special（特别的）是个好词，但 even（即使）后面要接看起来很普通的事。" },
@@ -653,7 +653,7 @@
   z: "亮",
   m: [
     ["____","因为想明白了",31,"I get it now","下一句 Emma 说：我现在明白了。get 在这里是“明白”。人想通一件事的时候，眼睛常常会亮起来。","","我现在明白了"],
-    ["____","她明白的道理",32,"the meaning we give them","Emma 明白的是：关键在于我们赋予它们的意义。them（它们）指的是同一句里的 the tasks（这些事情）。","","我们赋予它们的意义"] ],
+    ["____","她明白的道理",32,"the meaning we give them","Emma 明白的是：关键在于我们赋予它们的意义。them（它们）指的是同一句里的 the tasks（这些任务）。","","我们赋予它们的意义"] ],
   l: "Emma 想明白了，眼睛越来越亮，所以选 brighter（更亮的）。",
   r: "brighter 是形容词 bright（明亮的）的比较级，放在 getting（变得）后面，合起来是“越来越亮”。bright 直接加 er。",
   w: {
@@ -854,7 +854,7 @@ zw: {
   "sec-4|3|wonder": "想过",
   "sec-4|3|keep doing sth": "做着",
   "sec-4|4|have no idea": "摸不着头脑",
-  "sec-4|5|wake up": "起床",
+  "sec-4|5|wake up": "醒来",
   "sec-4|11|point to": "指了指",
   "sec-4|12|guy": "人",
   "sec-4|14|not ... but ...": "不在于跑步本身，而在于",

@@ -760,7 +760,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Materials: A wide glass jar with a lid (盖子); Very hot water; Some ice; A match.",
-          "zh": "材料：一个带盖子的宽口玻璃罐；很热的水；一些冰块；一根火柴。",
+          "zh": "材料：一个带盖子的宽玻璃罐；很热的水；一些冰块；一根火柴。",
           "words": [
             {
               "w": "material",
@@ -811,7 +811,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Turn the lid upside down and fill it with ice.",
-          "zh": "把盖子倒扣过来，在里面装满冰块。",
+          "zh": "把盖子上下翻过来，在里面装满冰块。",
           "words": [
             {
               "w": "upside down",
@@ -834,7 +834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fill the jar about 1.5 cm with very hot water.",
-          "zh": "往罐子里倒入大约 1.5 厘米深的很烫的水。",
+          "zh": "往罐子里倒入大约 1.5 厘米深的很热的水。",
           "words": [
             {
               "w": "cm",
@@ -876,7 +876,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Hold the smoking stick inside.",
-          "zh": "把冒烟的火柴棍伸进罐子里。",
+          "zh": "拿着冒烟的火柴棍，伸进罐子里。",
           "words": [
             {
               "w": "smoking",
@@ -893,7 +893,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "(You want smoke from the match to fill the jar).",
-          "zh": "（你需要让火柴产生的烟充满罐子。）",
+          "zh": "（你要让火柴产生的烟充满罐子。）",
           "words": [],
           "grammar": [
             {
@@ -965,7 +965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Result: A real cloud comes up.",
-          "zh": "结果：一朵真正的云飘了出来。",
+          "zh": "结果：一朵真正的云升了起来。",
           "words": [
             {
               "w": "result",
@@ -1116,7 +1116,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "一朵真正的云升了起来。",
             "B": "这朵云是圆形的。",
-            "C": "这朵云持续了好几个小时。",
+            "C": "这朵云会持续几个小时。",
             "D": "这朵云不会消失。"
           }
         },
@@ -1196,7 +1196,7 @@ window.JINAN_PAPERS.push({
               "science magazine 科学杂志"
             ]
           },
-          "stemZh": "这篇文章最可能出自哪里？",
+          "stemZh": "这篇文章很可能出自哪里？",
           "optionsZh": {
             "A": "一本小说。",
             "B": "一本故事书。",
@@ -1359,7 +1359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"But I use clean water from the lake, and you water yours with dirty water from the pond(池塘).",
-          "zh": "“不过我用湖里的清水，你用池塘里的脏水浇你的那朵。",
+          "zh": "“不过我用湖里干净的水，你用池塘里的脏水浇你的那朵。",
           "words": [
             {
               "w": "pond",
@@ -1395,7 +1395,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It took them some days to germinate (使发芽) the flower seeds.",
-          "zh": "他们花了好几天才让花籽发芽。",
+          "zh": "他们花了几天时间让花籽发芽。",
           "words": [
             {
               "w": "germinate",
@@ -1407,7 +1407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They cared for them and watched them grow.",
-          "zh": "他们悉心照料，看着花儿成长。",
+          "zh": "他们照料这些花，看着它们成长。",
           "words": [
             {
               "w": "care for",
@@ -1448,7 +1448,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "unexpectedly",
               "pos": "adv.",
-              "zh": "出乎意料地；惊讶地"
+              "zh": "出乎意料地；意外地"
             }
           ]
         },
@@ -1828,7 +1828,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A new AI system can be used to make predictions on crop yields (产量) up to six months before harvest (收获).",
-          "zh": "一套新的人工智能系统可用于在收获前长达六个月时预测农作物产量。",
+          "zh": "一套新的人工智能系统可以用来预测农作物产量，最多能比收获时间提前六个月。",
           "words": [
             {
               "w": "prediction",
@@ -1862,7 +1862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The tool counts flowers on fruit trees, which can help farmers improve crop yields and make better use of their resources (资源) such as water and labor, and to plan harvests.",
-          "zh": "该工具可以清点果树上的花朵数量，从而帮助农民提高作物产量、更有效地利用水和劳动力等资源，并规划收割工作。",
+          "zh": "该工具清点果树上的花朵数量，这可以帮助农民提高作物产量、更好地利用水和劳动力等资源，并规划收获工作。",
           "words": [
             {
               "w": "count",
@@ -2011,7 +2011,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"By focusing their efforts on areas of the farm that are expected to produce the most fruit, farmers can make the most of resources, reduce their environmental effect, and improve both the quantity (数量) and quality of their harvest,\" said Mr. Cheein.",
-          "zh": "切因先生说：“通过把精力集中在农场里预计结果最多的区域，农民可以充分利用资源、减少环境影响，并同时提高收成的数量和质量。”",
+          "zh": "切因先生说：“通过把精力集中在农场里预计产果最多的区域，农民可以充分利用资源、减少对环境的影响，并同时提高收成的数量和质量。”",
           "words": [
             {
               "w": "focus ... on ...",
@@ -2077,7 +2077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If these turn out to be effective (有效的), they believe the method could be used for crops such as apples, pears, and cherries, helping fruit growers in Britain, Europe, and other areas.",
-          "zh": "如果结果证明有效，他们相信这种方法还能用于苹果、梨和樱桃等作物，造福英国、欧洲及其他地区的果农。",
+          "zh": "如果结果证明这些预测有效，他们相信这种方法就可以用于苹果、梨和樱桃等作物，帮助英国、欧洲及其他地区的果农。",
           "words": [
             {
               "w": "turn out to be",
@@ -2258,7 +2258,7 @@ window.JINAN_PAPERS.push({
               "be combined with 与……结合"
             ]
           },
-          "stemZh": "作者为什么在第 4 段引用切因先生的话？",
+          "stemZh": "作者为什么在第 4 段提到切因先生的话？",
           "optionsZh": {
             "A": "为了提供使用该人工智能系统的建议。",
             "B": "为了展示农民可以从人工智能系统中获得的帮助。",
@@ -2345,7 +2345,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In Nov. 2024, BYD, a famous Chinese car company, made history by producing its 10-millionth new energy vehicle (NEV) in Guangdong, China.",
-          "zh": "2024 年 11 月，中国著名车企比亚迪在广东生产出第 1000 万辆新能源汽车（NEV），创造了历史。",
+          "zh": "2024 年 11 月，中国著名车企比亚迪在中国广东生产出第 1000 万辆新能源汽车（NEV），创造了历史。",
           "words": [
             {
               "w": "make history",
@@ -2396,13 +2396,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It took the company about 15 years to make the first 5 million NEVs, but its next 5 million were produced in just 15 months.",
-          "zh": "公司生产前 500 万辆新能源汽车花了大约 15 年，而后 500 万辆仅用了 15 个月。",
+          "zh": "公司生产前 500 万辆新能源汽车花了大约 15 年，但接下来的 500 万辆仅用了 15 个月就生产出来了。",
           "words": []
         },
         {
           "para": 3,
           "en": "At a special ceremony, BYD's boss, Wang Chuanfu, said that technology is the key to their success.",
-          "zh": "在一场特别仪式上，比亚迪掌门人王传福表示，技术是他们成功的关键。",
+          "zh": "在一场特别仪式上，比亚迪老板王传福表示，技术是他们成功的关键。",
           "words": [
             {
               "w": "ceremony",
@@ -2459,7 +2459,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "domestically",
               "pos": "adv.",
-              "zh": "在国内；本国地"
+              "zh": "在国内；在本国"
             },
             {
               "w": "abroad",
@@ -2500,7 +2500,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "China's success is because of the high demand (需求) at home, a good supply chain, and breakthroughs in technology.",
-          "zh": "中国的成功得益于国内旺盛的需求、完善的供应链以及技术突破。",
+          "zh": "中国的成功得益于国内旺盛的需求、良好的供应链以及技术突破。",
           "words": [
             {
               "w": "demand",
@@ -2522,7 +2522,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Zhou, a car industry expert, said, \"While some places, like the EU and the US, are slowing down, it's not because they don't want NEVs.",
-          "zh": "汽车行业专家周先生说：“虽然欧盟和美国等一些地区正在放缓，但这并不是因为他们不想要新能源汽车。",
+          "zh": "一位姓周的汽车行业专家说：“虽然欧盟和美国等一些地区正在放缓，但这并不是因为他们不想要新能源汽车。",
           "words": [
             {
               "w": "slow down",
@@ -2551,7 +2551,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "However, the industry still requires long-term improvements, like more technological innovation (创新) and better battery technology.",
-          "zh": "不过，该行业仍需要长期改进，例如更多的技术创新和更先进的电池技术。",
+          "zh": "不过，该行业仍需要长期改进，例如更多的技术创新和更好的电池技术。",
           "words": [
             {
               "w": "require",
@@ -2573,7 +2573,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "China's NEV market is now very attractive to both Chinese and foreign car companies, like Tesla and BMW.",
-          "zh": "中国的新能源汽车市场如今对特斯拉、宝马等中外车企都极具吸引力。",
+          "zh": "中国的新能源汽车市场如今对中国车企和特斯拉、宝马等外国车企都非常有吸引力。",
           "words": [
             {
               "w": "attractive",
@@ -2590,7 +2590,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "As the world tries to fight climate change, NEVs are important for reducing carbon emissions (排放).",
-          "zh": "随着全球努力应对气候变化，新能源汽车对减少碳排放至关重要。",
+          "zh": "随着全球努力应对气候变化，新能源汽车对减少碳排放很重要。",
           "words": [
             {
               "w": "climate change",
@@ -2662,7 +2662,7 @@ window.JINAN_PAPERS.push({
             "A": "其产量在 2024 年翻了一番。",
             "B": "人工智能技术为比亚迪带来了一座大里程碑。",
             "C": "它计划在 2030 年后放缓生产。",
-            "D": "其第二个 500 万辆所用时间仅为第一个 500 万辆的十二分之一。"
+            "D": "其第二个 500 万辆所用时间是第一个 500 万辆的十二分之一。"
           }
         },
         {
@@ -2699,7 +2699,7 @@ window.JINAN_PAPERS.push({
               "smart adj. 智能的"
             ]
           },
-          "stemZh": "下列哪一项可以填入文中的“______”处？",
+          "stemZh": "下列哪一项可以填入第 3 段的“______”处？",
           "optionsZh": {
             "A": "燃油车仍是比亚迪的主要重心",
             "B": "比亚迪在海外市场销量下滑",
@@ -2783,11 +2783,11 @@ window.JINAN_PAPERS.push({
               "slow down 放缓"
             ]
           },
-          "stemZh": "根据周先生的说法，欧盟和美国在新能源汽车生产方面放缓的原因是什么？",
+          "stemZh": "根据这位姓周的专家的说法，欧盟和美国在新能源汽车生产方面放缓的原因是什么？",
           "optionsZh": {
             "A": "他们面临资金问题。",
             "B": "他们的民众更喜欢燃油车。",
-            "C": "他们缺少技术专家。",
+            "C": "他们没有技术专家。",
             "D": "他们的民众不想要新能源汽车。"
           }
         },
@@ -2873,12 +2873,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Robots performed a Yangge folk dance, and it amazed people around the world!",
-          "zh": "机器人表演了一场秧歌民间舞，令全世界观众惊叹不已！"
+          "zh": "机器人表演了一场秧歌民间舞，令全世界的人们惊叹不已！"
         },
         {
           "key": "C",
           "text": "They were dressed in northeastern Chinese style jackets.",
-          "zh": "它们身穿中国东北风格的花棉袄。"
+          "zh": "它们身穿中国东北风格的外套。"
         },
         {
           "key": "D",
@@ -2922,7 +2922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|Robots performed a Yangge folk dance, and it amazed people around the world!]]",
-          "zh": "机器人表演了一场秧歌民间舞，令全世界观众惊叹不已！",
+          "zh": "机器人表演了一场秧歌民间舞，令全世界的人们惊叹不已！",
           "words": [
             {
               "w": "perform",
@@ -2956,7 +2956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In it, 16 robots produced by a Chinese robotics company Unitree danced along with dancers from China's Xinjiang Art Institute.",
-          "zh": "节目中，16 台由中国机器人公司宇树科技生产的机器人与新疆艺术学院的舞者们同台共舞。",
+          "zh": "表演中，16 台由中国机器人公司宇树科技生产的机器人与中国新疆艺术学院的舞者们同台共舞。",
           "words": [
             {
               "w": "robotics",
@@ -2968,7 +2968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|They were dressed in northeastern Chinese style jackets.]]",
-          "zh": "它们身穿中国东北风格的花棉袄。",
+          "zh": "它们身穿中国东北风格的外套。",
           "words": [
             {
               "w": "be dressed in",
@@ -3034,13 +3034,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One person said, \"I was amazed by the robots' performance.",
-          "zh": "一位观众说：“机器人的表演让我惊叹不已。",
+          "zh": "一个人说：“机器人的表演让我惊叹不已。",
           "words": []
         },
         {
           "para": 3,
           "en": "They moved so gracefully and were in perfect harmony with the human dancers.",
-          "zh": "它们动作如此优雅，与人类舞者完美和谐。",
+          "zh": "它们动作如此优雅，与人类舞者配合得完美和谐。",
           "words": [
             {
               "w": "gracefully",
@@ -3069,13 +3069,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Another person said, \"This is a sign of the future.",
-          "zh": "另一位观众说：“这是未来的标志。",
+          "zh": "另一个人说：“这是未来的标志。",
           "words": []
         },
         {
           "para": 3,
           "en": "Robots are becoming more and more capable, and it's exciting to see how they can be used in different fields, even in cultural performances.\"",
-          "zh": "机器人正变得越来越能干，看到它们能被运用到不同领域甚至文化演出中，真让人兴奋。”",
+          "zh": "机器人正变得越来越能干，看到它们能怎样被运用到不同领域，甚至运用到文化表演中，真让人兴奋。”",
           "words": [
             {
               "w": "capable",
@@ -3109,7 +3109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Li Ming, one of the workers who designed the performance explained that the robots were programmed with advanced technology that allowed them to \"understand\" the music.",
-          "zh": "节目设计人员之一李明解释道，机器人被植入了先进技术程序，使它们能够“听懂”音乐。",
+          "zh": "设计这场表演的工作人员之一李明解释道，机器人是用先进技术编程的，这种技术使它们能够“听懂”音乐。",
           "words": [
             {
               "w": "program",
@@ -3365,7 +3365,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Linda: By the way, the New Year is coming. Would you like to come to my house on that day?",
-          "zh": "Linda：顺便问一下，新年快到了。那天你愿意来我家做客吗？",
+          "zh": "Linda：顺便说一下，新年快到了。那天你愿意来我家做客吗？",
           "words": [
             {
               "w": "by the way",
@@ -3702,12 +3702,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But when Brian got to the factory the next morning, he [[52|always]] found the wind blew the barrels here and there overnight.",
-          "zh": "但第二天早上 Brian 来到工厂时，总能发现大风一夜之间把木桶吹得东倒西歪。",
+          "zh": "但第二天早上 Brian 来到工厂时，他总是发现风一夜之间把木桶吹得到处都是。",
           "words": [
             {
               "w": "here and there",
               "pos": "phr.",
-              "zh": "到处；东倒西歪"
+              "zh": "到处；四处"
             },
             {
               "w": "overnight",
@@ -3765,7 +3765,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next morning, when the little boy ran to [[56|check]] the barrels, he found that the barrels were blown here and there again.",
-          "zh": "第二天早上，小男孩跑去查看木桶，发现木桶又被吹得满地都是。",
+          "zh": "第二天早上，小男孩跑去查看木桶，发现木桶又被吹得到处都是。",
           "words": [
             {
               "w": "check",
@@ -3777,7 +3777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The little boy felt [[57|hopeless]] and cried.",
-          "zh": "小男孩感到无助绝望，哭了起来。",
+          "zh": "小男孩感到绝望，哭了起来。",
           "words": [
             {
               "w": "hopeless",
@@ -3795,7 +3795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We may have no way to deal with the wind, but we may have ways for you, so we can have [[58|our]] own ways to beat the wind.\"",
-          "zh": "我们或许拿风没办法，但对你自己总有办法，这样我们就能用自己的方法战胜风。”",
+          "zh": "我们或许拿风没办法，但我们也许有适合你的办法，这样我们就能有我们自己的办法来战胜风。”",
           "words": [
             {
               "w": "deal with",
@@ -3847,7 +3847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After that, he went home [[61|worriedly]].",
-          "zh": "之后，他心里七上八下（忧心忡忡）地回了家。",
+          "zh": "之后，他忧心忡忡地回了家。",
           "words": [
             {
               "w": "worriedly",
@@ -3876,7 +3876,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He was excited to find the barrels were placed in good order.",
-          "zh": "他兴奋地发现木桶整整齐齐地立在原地。",
+          "zh": "他兴奋地发现木桶摆放得整整齐齐。",
           "words": [
             {
               "w": "in good order",
@@ -3888,7 +3888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The little boy [[63|cheered]] and told his father, \"It's a very simple way, that is, to make the barrels [[64|heavier]].\"",
-          "zh": "小男孩欢呼起来，告诉父亲：“这个方法很简单，就是让木桶变重。”",
+          "zh": "小男孩欢呼起来，告诉父亲：“这是一个非常简单的方法，就是让木桶变得更重。”",
           "words": [
             {
               "w": "cheer",
@@ -3967,7 +3967,7 @@ window.JINAN_PAPERS.push({
               "put ... in order 排列整齐"
             ]
           },
-          "stemZh": "第 51 空：每天早上，他父亲都会交给他刷桶并把它们摆放整齐的______。",
+          "stemZh": "第 51 空：每天早上，他父亲都会交给他刷木桶并把它们摆放整齐的______。",
           "optionsZh": {
             "A": "承诺",
             "B": "任务",
@@ -4008,7 +4008,7 @@ window.JINAN_PAPERS.push({
               "overnight adv. 一夜之间"
             ]
           },
-          "stemZh": "第 52 空：但是第二天早上 Brian 到工厂时，他______发现大风一夜之间把桶吹得东倒西歪。",
+          "stemZh": "第 52 空：但是第二天早上 Brian 到工厂时，他______发现风一夜之间把木桶吹得到处都是。",
           "optionsZh": {
             "A": "总是",
             "B": "有时",
@@ -4172,7 +4172,7 @@ window.JINAN_PAPERS.push({
               "repair v. 修理"
             ]
           },
-          "stemZh": "第 56 空：第二天早上，当小男孩跑去______木桶时，他发现木桶又被吹得满地都是。",
+          "stemZh": "第 56 空：第二天早上，当小男孩跑去______木桶时，他发现木桶又被吹得到处都是。",
           "optionsZh": {
             "A": "粉刷",
             "B": "吹",
@@ -4254,7 +4254,7 @@ window.JINAN_PAPERS.push({
               "beat v. 战胜"
             ]
           },
-          "stemZh": "第 58 空：“……这样我们就能有______自己的办法来战胜大风。”",
+          "stemZh": "第 58 空：“……这样我们就能有______自己的办法来战胜风。”",
           "optionsZh": {
             "A": "你的",
             "B": "他的",
@@ -4502,7 +4502,7 @@ window.JINAN_PAPERS.push({
               "simple adj. 简单的"
             ]
           },
-          "stemZh": "第 64 空：“方法很简单，就是让木桶变得______。”",
+          "stemZh": "第 64 空：“这是一个非常简单的方法，就是让木桶变得______。”",
           "optionsZh": {
             "A": "更漂亮",
             "B": "更大",
@@ -4598,7 +4598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "People from the capital and other places have been coming to enjoy a meal there, as well as to pay their respects to a hero who gave [[66|his]] life to save others.",
-          "zh": "来自首都和外地的人们纷纷前来用餐，同时向一位舍己救人的英雄致敬。",
+          "zh": "来自首都和外地的人们不断前来用餐，同时也向一位为救他人而献出自己生命的英雄致敬。",
           "words": [
             {
               "w": "pay one's respects to",
@@ -4610,7 +4610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Luan Liuwei, [[67|a]] 41-year-old man from Ningyang County in Tai'an, Shandong Province, ran the restaurant in Beijing with his wife for many years.",
-          "zh": "栾留伟，这位来自山东泰安宁阳县的 41 岁男子，和妻子在北京经营这家餐馆已有多年。",
+          "zh": "栾留伟，一位来自山东泰安宁阳县的 41 岁男子，和妻子在北京把这家餐馆经营了很多年。",
           "words": [
             {
               "w": "run",
@@ -4622,7 +4622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On August 10, while visiting Gu'an County of Langfang with his daughter, Luan [[68|saved]] three children from drowning (溺水) in the Yongding River.",
-          "zh": "8 月 10 日，在带女儿前往廊坊固安县游玩时，栾留伟在永定河中救起了三名溺水儿童。",
+          "zh": "8 月 10 日，和女儿在廊坊固安县游玩时，栾留伟在永定河中救起了三名溺水儿童。",
           "words": [
             {
               "w": "save ... from ...",
@@ -4639,7 +4639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[69|However]], when he went back into the water to save an adult who was also in danger, Luan drowned because he was too tired.",
-          "zh": "然而，当他再次下水去救另一名同样遇险的成年人时，因体力透支不幸溺亡。",
+          "zh": "然而，当他再次下水去救一名同样遇险的成年人时，栾留伟因为太累而溺水身亡。",
           "words": [
             {
               "w": "however",
@@ -4656,7 +4656,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Luan's heroic act [[70|deeply]] moved people in Beijing and beyond.",
-          "zh": "栾留伟的英勇义举深深打动了北京和北京以外的人们。",
+          "zh": "栾留伟的英勇行为深深打动了北京和北京以外的人们。",
           "words": [
             {
               "w": "heroic",
@@ -4673,7 +4673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Many people visited his restaurant [[71|to remember]] the hero and support his business.",
-          "zh": "许多人来到他的餐馆缅怀英雄、支持他的生意。",
+          "zh": "许多人来到他的餐馆缅怀这位英雄、支持他的生意。",
           "words": [
             {
               "w": "support",
@@ -4685,7 +4685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"This restaurant [[72|is filled]] with customers by 5 pm every day now.",
-          "zh": "“现在这家店每天下午 5 点就坐满了顾客。",
+          "zh": "“现在这家餐馆每天到下午 5 点就坐满了顾客。",
           "words": [
             {
               "w": "be filled with",
@@ -4702,13 +4702,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We come here not just for the food, but also for Luan's story,\" said one of the [[73|customers]] from Tongzhou District, who has waited for more than an hour [[74|without/before]] getting a seat.",
-          "zh": "我们来这里不只是为了吃顿饭，更是为了栾留伟的故事。”一位来自通州区的顾客说，他在排到座位前（还没排到座位）已经等了一个多小时。",
+          "zh": "我们来这里不只是为了这里的食物，也是为了栾留伟的故事。”其中一位来自通州区的顾客说。这位顾客已经等了一个多小时，还没有排到座位（或：在排到座位前已经等了一个多小时）。",
           "words": []
         },
         {
           "para": 6,
           "en": "Staff members say that people start waiting as early as 9 am, hours before the 11 am opening.",
-          "zh": "店员说，早在上午 9 点——距离 11 点开门还有两个小时——人们就开始排队了。",
+          "zh": "店员说，早在上午 9 点——距离 11 点开门还有两个小时——人们就开始等候了。",
           "words": [
             {
               "w": "staff member",
@@ -4720,7 +4720,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Some people have tried to leave extra money, but their donations are always refused.",
-          "zh": "有些人试图多留些钱，但他们的捐款总是被婉拒。",
+          "zh": "有些人试图多留些钱，但他们的捐款总是被拒绝。",
           "words": [
             {
               "w": "donation",
@@ -4737,7 +4737,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Though Luan Liuwei is no longer alive, we believe his spirit [[75|will encourage]] future generations in the coming years, proving that true heroism never truly disappears.",
-          "zh": "虽然栾留伟已不在人世，但我们相信在未来的岁月里，他的精神将继续激励后代，证明真正的英雄主义永不消逝。",
+          "zh": "虽然栾留伟已不在人世，但我们相信在未来的岁月里，他的精神将激励后代，证明真正的英雄主义永远不会真正消失。",
           "words": [
             {
               "w": "no longer",
@@ -4780,7 +4780,8 @@ window.JINAN_PAPERS.push({
               "give one's life 献出生命",
               "pay one's respects to 向……致敬"
             ]
-          }
+          },
+          "stemZh": "第 66 空（he）：……向一位为救他人而献出 ______(he) 生命的英雄致敬。"
         },
         {
           "id": "67",
@@ -4798,7 +4799,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "41-year-old 41 岁的（复合形容词用连字符，year 不加 s）"
             ]
-          }
+          },
+          "stemZh": "第 67 空（冠词）：栾留伟，______ 来自山东泰安宁阳县的 41 岁男子……"
         },
         {
           "id": "68",
@@ -4817,7 +4819,8 @@ window.JINAN_PAPERS.push({
               "save ... from doing 救……免于……",
               "drown v. 溺水"
             ]
-          }
+          },
+          "stemZh": "第 68 空（save）：8 月 10 日，和女儿在廊坊固安县游玩时，栾留伟在永定河中 ______(save) 三名溺水儿童。"
         },
         {
           "id": "69",
@@ -4836,7 +4839,8 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "in danger 处于危险中"
             ]
-          }
+          },
+          "stemZh": "第 69 空（副词）：______，当他再次下水去救一名同样遇险的成年人时，栾留伟因为太累而溺水身亡。"
         },
         {
           "id": "70",
@@ -4855,7 +4859,8 @@ window.JINAN_PAPERS.push({
               "deeply adv. 深深地",
               "heroic adj. 英勇的"
             ]
-          }
+          },
+          "stemZh": "第 70 空（deep）：栾留伟的英勇行为 ______(deep) 打动了北京和北京以外的人们。"
         },
         {
           "id": "71",
@@ -4874,7 +4879,8 @@ window.JINAN_PAPERS.push({
               "remember v. 铭记；缅怀",
               "support v. 支持"
             ]
-          }
+          },
+          "stemZh": "第 71 空（remember）：许多人来到他的餐馆 ______(remember) 这位英雄、支持他的生意。"
         },
         {
           "id": "72",
@@ -4893,7 +4899,8 @@ window.JINAN_PAPERS.push({
               "be filled with 充满；挤满",
               "customer n. 顾客"
             ]
-          }
+          },
+          "stemZh": "第 72 空（fill）：“现在这家餐馆每天到下午 5 点就 ______(fill) 顾客。”"
         },
         {
           "id": "73",
@@ -4912,7 +4919,8 @@ window.JINAN_PAPERS.push({
               "one of the ... ……之一",
               "customer n. 顾客"
             ]
-          }
+          },
+          "stemZh": "第 73 空（customer）：……其中一位来自通州区的 ______(customer) 说……"
         },
         {
           "id": "74",
@@ -4932,7 +4940,8 @@ window.JINAN_PAPERS.push({
               "without prep. 没有",
               "get a seat 占到/排到座位"
             ]
-          }
+          },
+          "stemZh": "第 74 空（介词）：……这位顾客已经等了一个多小时，______ 排到座位。"
         },
         {
           "id": "75",
@@ -4952,7 +4961,8 @@ window.JINAN_PAPERS.push({
               "in the coming years 在未来岁月里",
               "generation n. 一代人"
             ]
-          }
+          },
+          "stemZh": "第 75 空（encourage）：……我们相信在未来的岁月里，他的精神 ______(encourage) 后代……"
         }
       ],
       "handout": {
@@ -5021,7 +5031,8 @@ window.JINAN_PAPERS.push({
               "camp v. 露营",
               "just once 仅仅一次"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，只有一次。我们在山里过了一夜。"
         },
         {
           "id": "77",
@@ -5049,7 +5060,8 @@ window.JINAN_PAPERS.push({
               "play soccer / football 踢足球",
               "a whole afternoon 一整个下午"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我昨天玩这个玩了整整一个下午。"
         },
         {
           "id": "78",
@@ -5107,7 +5119,8 @@ window.JINAN_PAPERS.push({
               "break v. 摔断（过去式 broke）",
               "take the P.E. test 参加体育考试"
             ]
-          }
+          },
+          "stemZh": "A：你哥哥（或弟弟）为什么没有参加体育考试？\nB：______。"
         },
         {
           "id": "79",
@@ -5158,7 +5171,8 @@ window.JINAN_PAPERS.push({
               "watch a film 看电影",
               "tonight adv. 今晚"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，我今晚有太多工作要做。"
         },
         {
           "id": "80",
@@ -5196,7 +5210,8 @@ window.JINAN_PAPERS.push({
               "yet adv. 还（用于否定/疑问句）",
               "ten more minutes 再多十分钟"
             ]
-          }
+          },
+          "stemZh": "A：该睡觉了，Peter。\nB：妈妈，______。我还需要十分钟。"
         }
       ],
       "handout": {
@@ -5433,7 +5448,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Such waste not only uses up limited resources, but also harms our environment.",
-            "zh": "这样的浪费不仅耗尽有限的资源，还破坏我们的环境。",
+            "zh": "这样的浪费不仅耗尽有限的资源，还危害我们的环境。",
             "pattern": "not only ... but also ...",
             "note": "并列指出两层危害；主语 Such waste 为不可数，谓语动词 uses 和 harms 均用第三人称单数。"
           },
@@ -5445,13 +5460,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Saving resources plays a key role in protecting nature and building a greener campus.",
-            "zh": "节约资源在保护自然和建设更绿色校园中起着关键作用。",
+            "zh": "节约资源在保护自然和建设更绿色的校园方面起着关键作用。",
             "pattern": "Doing sth. plays a key role in doing A and doing B.",
             "note": "动名词作主语 + play a key role in doing，是说明“重要性”的万能高分句型。"
           },
           {
             "en": "Second, take only what we can eat so no food is wasted.",
-            "zh": "其次，只取我们吃得完的食物，避免食物浪费。",
+            "zh": "其次，只拿我们吃得完的食物，这样就不会浪费任何食物。",
             "pattern": "take only what we can eat so ...",
             "note": "what 引导宾语从句作 take 的宾语，简洁写出“光盘行动”核心做法。"
           }
@@ -5463,7 +5478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Dear fellow students, Have you noticed that waste happens every minute in our school?",
-          "zh": "亲爱的同学们，你们注意到我们校园里每时每刻都在发生浪费吗？",
+          "zh": "亲爱的同学们，你们有没有注意到，我们学校里每分钟都在发生浪费？",
           "words": [
             {
               "w": "fellow",
@@ -5480,7 +5495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Lights are often left on in empty classrooms, and taps keep running after use.",
-          "zh": "空教室里的灯常常开着，水龙头用完后也一直哗哗流着。",
+          "zh": "空教室里的灯常常开着，水龙头用完后一直流着水。",
           "words": [
             {
               "w": "leave ... on",
@@ -5504,7 +5519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Even worse, much food is thrown away in the dining hall, and paper is used on only one side.",
-          "zh": "更糟糕的是，食堂里大量食物被倒掉，纸张也往往只用了一面。",
+          "zh": "更糟糕的是，食堂里大量食物被倒掉，纸张也只用了一面。",
           "words": [
             {
               "w": "even worse",
@@ -5560,7 +5575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Saving resources plays a key role in protecting nature and building a greener campus.",
-          "zh": "节约资源在保护自然和建设更绿色校园方面起着关键作用。",
+          "zh": "节约资源在保护自然和建设更绿色的校园方面起着关键作用。",
           "words": [
             {
               "w": "play a key role in",
@@ -5608,13 +5623,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, take only what we can eat so no food is wasted.",
-          "zh": "其次，只拿我们吃得完的食物，不浪费一粒粮食。",
+          "zh": "其次，只拿我们吃得完的食物，这样就不会浪费任何食物。",
           "words": []
         },
         {
           "para": 3,
           "en": "Besides, write on both sides of paper.",
-          "zh": "此外，纸张要正反双面使用。",
+          "zh": "此外，在纸的正反两面都写字。",
           "words": [
             {
               "w": "besides",

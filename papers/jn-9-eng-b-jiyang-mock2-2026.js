@@ -1383,7 +1383,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I took some photos because I had to.",
-          "zh": "我拍了几张照片，只是因为不得不拍。",
+          "zh": "我拍了几张照片，因为不得不拍。",
           "words": [
             {
               "w": "take photos",
@@ -1924,7 +1924,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了挖到更多的水。",
             "B": "为了从河里收集沙子。",
-            "C": "为了让水流得慢一些。",
+            "C": "为了让水慢慢地流。",
             "D": "为了了解河流的变化。"
           }
         },
@@ -1994,7 +1994,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 综合推断（态度变化）",
-          "analysis": "**① 读题**：推理判断题。四个选项涉及作者态度和两个科学知识，需要逐项回原文核对。\n**② 定位**：10 月 9 日：“Boring! Another school task! I took some photos because I had to.”（真无聊！又是一项学校任务！我拍了几张照片，只是因为不得不拍。）10 月 10 日：“How amazing! Maybe watching closely isn't so bad.”10 月 11 日作者主动提问：“\"Why do rivers bend?\" I asked.”（“河流为什么会弯曲？”我问道。）\n**③ 推理**：第 1 天：觉得无聊，被动拍照 → 第 2 天：发现团藻后感到惊奇，觉得仔细观察“没那么糟” → 第 3 天：主动提问，动手做模型找答案。态度由被动变为主动 → 作者开始喜欢上探索大自然 = B The writer began to love exploring nature。\n**④ 排除**：A 项 The writer disliked the camp all the time——作者只有第一天觉得无聊，后来态度变了，all the time（一直）与原文不符。C 项 Volvox algae can only live in dry places——团藻是在水洼（puddle）的水里发现的（in the water），与原文相反。D 项 Water moves faster on the inside of river bends——原文是“water moves faster on the outside and slower on the inside”（外侧快、内侧慢），D 项把内外说反了（可对照插图中标注的 inside / outside）。\n**结论**：作者从起初觉得无聊，到开始喜欢探索大自然。官方答案：B。",
+          "analysis": "**① 读题**：推理判断题。四个选项涉及作者态度和两个科学知识，需要逐项回原文核对。\n**② 定位**：10 月 9 日：“Boring! Another school task! I took some photos because I had to.”（真无聊！又是一项学校任务！我拍了几张照片，因为不得不拍。）10 月 10 日：“How amazing! Maybe watching closely isn't so bad.”10 月 11 日作者主动提问：“\"Why do rivers bend?\" I asked.”（“河流为什么会弯曲？”我问道。）\n**③ 推理**：第 1 天：觉得无聊，被动拍照 → 第 2 天：发现团藻后感到惊奇，觉得仔细观察“没那么糟” → 第 3 天：主动提问，动手做模型找答案。态度由被动变为主动 → 作者开始喜欢上探索大自然 = B The writer began to love exploring nature。\n**④ 排除**：A 项 The writer disliked the camp all the time——作者只有第一天觉得无聊，后来态度变了，all the time（一直）与原文不符。C 项 Volvox algae can only live in dry places——团藻是在水洼（puddle）的水里发现的（in the water），与原文相反。D 项 Water moves faster on the inside of river bends——原文是“water moves faster on the outside and slower on the inside”（外侧快、内侧慢），D 项把内外说反了（可对照插图中标注的 inside / outside）。\n**结论**：作者从起初觉得无聊，到开始喜欢探索大自然。官方答案：B。",
           "handout": {
             "core": "Boring! → How amazing! → 主动提问 Why do rivers bend?：态度由被动变主动。",
             "trap": "D 项把 outside / inside 对调，是典型的“偷换细节”。",
@@ -3776,7 +3776,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "From smartwatches to health-tracking rings (健康追踪手环), these wearable tools allow us to track heart conditions and more.",
-          "zh": "从智能手表到健康追踪手环，这些可穿戴设备让我们能够追踪心脏状况等多种信息。",
+          "zh": "从智能手表到健康追踪戒指，这些可穿戴设备让我们能够追踪心脏状况等多种信息。",
           "words": [
             {
               "w": "smartwatch",
@@ -5193,7 +5193,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Well, every day, we wake up, go to school, come home, and repeat.",
-          "zh": "“嗯，每天我们起床、上学、回家，然后不断重复。",
+          "zh": "“嗯，每天我们醒来、上学、回家，然后不断重复。",
           "words": [
             {
               "w": "wake up",
@@ -5210,7 +5210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It feels... [[53|boring]], like we're just finishing the task.\"",
-          "zh": "这感觉……挺无聊的，就好像我们只是在完成任务。”",
+          "zh": "这感觉……很无聊，就好像我们只是在完成任务。”",
           "words": [
             {
               "w": "boring",
@@ -5427,7 +5427,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Maybe it is not the tasks themselves, but how we see them makes us bored.",
-          "zh": "“也许让我们感到无聊的不是这些事情本身，而是我们看待它们的方式。",
+          "zh": "“也许让我们感到无聊的不是这些任务本身，而是我们看待它们的方式。",
           "words": [
             {
               "w": "themselves",
@@ -5746,7 +5746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "It's not about the tasks — it's about the meaning we give them.\"",
-          "zh": "关键不在于这些事情本身——而在于我们赋予它们的意义。”",
+          "zh": "关键不在于这些任务——而在于我们赋予它们的意义。”",
           "words": [
             {
               "w": "give",
@@ -5872,7 +5872,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 上下文复现（boring / bored）",
-          "analysis": "**① 语境**：Emma 解释说：每天起床、上学、回家，然后不断重复，感觉就像我们只是在完成任务。\n**② 空格要求**：feels 后接形容词作表语，描述日复一日的重复生活给人的感受；空后 like we're just finishing the task（好像我们只是在完成任务）和后文 Lisa 说的 how we see them makes us bored（我们看待它们的方式让我们感到无聊）是关键线索。\n**③ 逐项辨析**：A. relaxing 令人放松的；B. surprising 令人惊讶的；C. boring 令人厌烦的、无聊的；D. exciting 令人兴奋的。每天重复、只是在完成任务 → 让人觉得无聊；后文 bored 也复现了这层意思。只有 C 符合。\n**④ 代入验证**：It feels... boring, like we're just finishing the task.（感觉……挺无聊的，就好像我们只是在完成任务。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：Emma 解释说：每天醒来、上学、回家，然后不断重复，感觉就像我们只是在完成任务。\n**② 空格要求**：feels 后接形容词作表语，描述日复一日的重复生活给人的感受；空后 like we're just finishing the task（好像我们只是在完成任务）和后文 Lisa 说的 how we see them makes us bored（我们看待它们的方式让我们感到无聊）是关键线索。\n**③ 逐项辨析**：A. relaxing 令人放松的；B. surprising 令人惊讶的；C. boring 令人厌烦的、无聊的；D. exciting 令人兴奋的。每天重复、只是在完成任务 → 让人觉得无聊；后文 bored 也复现了这层意思。只有 C 符合。\n**④ 代入验证**：It feels... boring, like we're just finishing the task.（感觉……很无聊，就好像我们只是在完成任务。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "repeat + just finishing the task → boring；后文 bored 复现。",
             "trap": "boring 形容事物“令人厌烦的”，bored 形容人“感到厌烦的”，这里修饰 It（这种生活）用 boring。",
@@ -6302,7 +6302,7 @@ window.JINAN_PAPERS.push({
               "look after 照顾"
             ]
           },
-          "stemZh": "第 63 空：当你改变______事物的方式时，……",
+          "stemZh": "第 63 空：当你改变______事物的方式时，即使是平常的事情也能变得有意义。",
           "optionsZh": {
             "A": "查阅；抬头看",
             "B": "照顾",
@@ -6334,7 +6334,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 对比（even 的暗示）",
-          "analysis": "**① 语境**：改变看待事物的方式后，即使是____事情也能变得有意义。\n**② 空格要求**：形容词修饰 things；even（甚至、即使）暗示这些事本来看起来没什么意义，与 meaningful 形成对比——也就是全文讨论的那些日常重复的小事。\n**③ 逐项辨析**：A. special 特别的——特别的事本来就有意义，用不着 even；B. strange 奇怪的；D. difficult 困难的——都不是本文讨论的对象；C. common 普通的、平常的——指每天起床、上学、回家这样的日常小事，与 meaningful 形成对比。只有 C 符合。\n**④ 代入验证**：When you change the way you look at something, even the common things can become meaningful.（……即使是平常的事情也能变得有意义。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：改变看待事物的方式后，即使是____事情也能变得有意义。\n**② 空格要求**：形容词修饰 things；even（甚至、即使）暗示这些事本来看起来没什么意义，与 meaningful 形成对比——也就是全文讨论的那些日常重复的小事。\n**③ 逐项辨析**：A. special 特别的——特别的事本来就有意义，用不着 even；B. strange 奇怪的；D. difficult 困难的——都不是本文讨论的对象；C. common 普通的、平常的——指每天醒来、上学、回家这样的日常小事，与 meaningful 形成对比。只有 C 符合。\n**④ 代入验证**：When you change the way you look at something, even the common things can become meaningful.（……即使是平常的事情也能变得有意义。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "even + 平常的事 ↔ meaningful，形成对比。",
             "trap": "special 看似褒义，但与 even 的让步语气不符。",
@@ -6712,7 +6712,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sometimes, she even [[72|traveled]] to visit the ethnic groups.",
-          "zh": "有时，她甚至会专程出行，去拜访这些民族的人们。",
+          "zh": "有时，她甚至专程出行，去拜访这些民族的人们。",
           "words": [
             {
               "w": "travel",
@@ -6905,7 +6905,8 @@ window.JINAN_PAPERS.push({
               "ethnic adj. 民族的",
               "turn heads 引人注目"
             ]
-          }
+          },
+          "stemZh": "第 66 空：她叫 Mahoney，是______美国女孩。"
         },
         {
           "id": "67",
@@ -6926,7 +6927,8 @@ window.JINAN_PAPERS.push({
               "live v. 居住",
               "has lived 一直住（现在完成时）"
             ]
-          }
+          },
+          "stemZh": "第 67 空：Mahoney 从小就______ (live) 在上海。"
         },
         {
           "id": "68",
@@ -6946,7 +6948,8 @@ window.JINAN_PAPERS.push({
               "lose oneself in 沉醉于",
               "beauty n. 美"
             ]
-          }
+          },
+          "stemZh": "第 68 空：她在中国待得______ (long)，就越沉醉于它的美。"
         },
         {
           "id": "69",
@@ -6966,7 +6969,8 @@ window.JINAN_PAPERS.push({
               "beauty n. 美",
               "lose oneself in 沉醉于"
             ]
-          }
+          },
+          "stemZh": "第 69 空：……就越沉醉于______ (it) 美。"
         },
         {
           "id": "70",
@@ -6986,7 +6990,8 @@ window.JINAN_PAPERS.push({
               "series n. 系列",
               "Mongolian adj. 蒙古族的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：这个系列______一段她身穿传统蒙古族服饰的视频开篇。"
         },
         {
           "id": "71",
@@ -7006,7 +7011,8 @@ window.JINAN_PAPERS.push({
               "stop to do sth 停下来去做某事",
               "take photos with sb 和某人合影"
             ]
-          }
+          },
+          "stemZh": "第 71 空：……还有些人向她提问，多______ (learn) 一些她身上穿的服饰。"
         },
         {
           "id": "72",
@@ -7018,7 +7024,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般过去时",
-          "analysis": "**① 句子结构**：主语 she，空格作谓语；even 是副词，不影响谓语形式。\n**② 判断形式**：本段前两句都用一般过去时（Mahoney explored many other ethnic clothes ... She looked into the culture and history ...），讲述她过去做过的事，这一句也用一般过去时，与上下文时态保持一致。\n**③ 得出答案**：travel → traveled（美式拼写，直接加 -ed）；英式拼写双写 l：travelled，两种都对。\n**④ 代入验证**：Sometimes, she even traveled to visit the ethnic groups.（有时，她甚至会专程出行，去拜访这些民族的人们。）\n**结论**：官方答案：traveled。",
+          "analysis": "**① 句子结构**：主语 she，空格作谓语；even 是副词，不影响谓语形式。\n**② 判断形式**：本段前两句都用一般过去时（Mahoney explored many other ethnic clothes ... She looked into the culture and history ...），讲述她过去做过的事，这一句也用一般过去时，与上下文时态保持一致。\n**③ 得出答案**：travel → traveled（美式拼写，直接加 -ed）；英式拼写双写 l：travelled，两种都对。\n**④ 代入验证**：Sometimes, she even traveled to visit the ethnic groups.（有时，她甚至专程出行，去拜访这些民族的人们。）\n**结论**：官方答案：traveled。",
           "handout": {
             "core": "时态看上下文：前文 explored、looked into → 一般过去时。",
             "trap": "不要因为 Sometimes 就用一般现在时，本段叙述的是过去的经历。",
@@ -7027,7 +7033,8 @@ window.JINAN_PAPERS.push({
               "explore v. 探索",
               "look into 调查；研究"
             ]
-          }
+          },
+          "stemZh": "第 72 空：有时，她甚至专程______ (travel)，去拜访这些民族的人们。"
         },
         {
           "id": "73",
@@ -7047,7 +7054,8 @@ window.JINAN_PAPERS.push({
               "culture n. 文化",
               "fashion n. 时尚"
             ]
-          }
+          },
+          "stemZh": "第 73 空：它也是在不同______ (culture) 之间架起桥梁。"
         },
         {
           "id": "74",
@@ -7068,7 +7076,8 @@ window.JINAN_PAPERS.push({
               "tradition n. 传统",
               "in fact 事实上"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……她在美国的朋友们______看了她的视频，才对中国丰富的传统有了较多了解。"
         },
         {
           "id": "75",
@@ -7088,7 +7097,8 @@ window.JINAN_PAPERS.push({
               "take a closer look at 更仔细地看看",
               "intangible cultural heritage 非物质文化遗产"
             ]
-          }
+          },
+          "stemZh": "第 75 空：她希望自己的视频______ (encourage) 更多的人更深入地了解中国文化。"
         }
       ],
       "handout": {
@@ -7158,7 +7168,8 @@ window.JINAN_PAPERS.push({
               "for breakfast 早餐（吃）",
               "like v. 喜欢"
             ]
-          }
+          },
+          "stemZh": "A: Helen 早餐喜欢吃什么？\nB: ______。"
         },
         {
           "id": "77",
@@ -7189,7 +7200,8 @@ window.JINAN_PAPERS.push({
               "Are there any ...? 有……吗？",
               "help in people's homes 在人们家里帮忙"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，有。而且将来会有更多在人们家里帮忙的。"
         },
         {
           "id": "78",
@@ -7224,7 +7236,8 @@ window.JINAN_PAPERS.push({
               "teacher n. 老师",
               "come to 来到"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 一年了。高老师是去年来我们学校的。"
         },
         {
           "id": "79",
@@ -7264,7 +7277,8 @@ window.JINAN_PAPERS.push({
               "buy sb sth 给某人买某物",
               "birthday gift 生日礼物"
             ]
-          }
+          },
+          "stemZh": "A: 我想给我妈妈准备一份生日礼物。你能给我一些建议吗？\nB: 当然可以。______。"
         },
         {
           "id": "80",
@@ -7291,7 +7305,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "visual": "eng9b_jy_mock2_2026_q80",
           "knowledgePoint": "情景运用 · be used for 提问用途",
-          "analysis": "**① 情境**：图中是一把刀在切水果和蔬菜。B 答“For cutting up fruit and vegetables.”（用来切水果和蔬菜。）\n**② 句型**：答语是“For + 动名词”，说明物品的用途 → 用被动语态 be used for（被用来……）对用途提问：What is the knife used for?；也可以说 What is the knife for? 或 What do you use the knife for?\n**③ 参考表达**：What is the knife used for? / What's this knife used for? / What do you use the knife for?\n官方参考答案：What is the knife used for?",
+          "analysis": "**① 情境**：图中是一把刀在切水果和蔬菜。B 答“For cutting up fruit and vegetables.”（用来切碎水果和蔬菜。）\n**② 句型**：答语是“For + 动名词”，说明物品的用途 → 用被动语态 be used for（被用来……）对用途提问：What is the knife used for?；也可以说 What is the knife for? 或 What do you use the knife for?\n**③ 参考表达**：What is the knife used for? / What's this knife used for? / What do you use the knife for?\n官方参考答案：What is the knife used for?",
           "handout": {
             "core": "For + doing（用途）→ What is ... used for?",
             "trap": "句末的 for 不能漏掉；be used for doing（被用来做）不要与 used to do（过去常常）混淆。",
@@ -7300,7 +7314,8 @@ window.JINAN_PAPERS.push({
               "be used for 被用来……",
               "cut up 切碎"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 用来切碎水果和蔬菜。"
         }
       ],
       "handout": {
@@ -7703,7 +7718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
-          "zh": "得知你对我们学校的中华诗词大赛很感兴趣，我写信邀请你来参加。",
+          "zh": "得知你对我们学校的中华诗词大赛感兴趣，我写信邀请你来参加。",
           "words": [
             {
               "w": "be interested in",

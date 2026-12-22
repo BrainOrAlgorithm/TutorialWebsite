@@ -1351,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A group of young friends loved to go fishing in a calm little lake.",
-          "zh": "一群年轻的朋友喜欢到一个平静的小湖边钓鱼。",
+          "zh": "一群年轻的朋友很喜欢到一个平静的小湖边钓鱼。",
           "words": [
             {
               "w": "go fishing",
@@ -1375,7 +1375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They often spent whole afternoons there, laughing and enjoying the quiet water.",
-          "zh": "他们常常在那里待上一整个下午，说说笑笑，享受着平静的湖水。",
+          "zh": "他们常常在那里待上一整个下午，一边欢笑，一边享受着平静的湖水。",
           "words": [
             {
               "w": "spend",
@@ -1443,7 +1443,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The young people thought the old man was a little silly.",
-          "zh": "年轻人觉得这位老人有点傻。",
+          "zh": "这些年轻人觉得这位老人有点傻。",
           "words": [
             {
               "w": "silly",
@@ -1513,7 +1513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But week after week, the fisherman kept coming back.",
-          "zh": "但一周又一周过去了，老渔夫还是一直来这里钓鱼。",
+          "zh": "但一周又一周过去了，老渔夫还是不断回到这里来。",
           "words": [
             {
               "w": "week after week",
@@ -1578,7 +1578,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "can't be",
               "pos": "phr.",
-              "zh": "不可能是（表示否定推测）"
+              "zh": "不可能有；不可能是（表示否定推测）"
             }
           ],
           "grammar": [
@@ -1666,7 +1666,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The young man couldn't believe his eyes.",
-          "zh": "年轻人简直不敢相信自己的眼睛。",
+          "zh": "这个年轻人简直不敢相信自己的眼睛。",
           "words": [
             {
               "w": "couldn't believe one's eyes",
@@ -1756,7 +1756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most people think fish prefer calm water, but that's not always true.\"",
-          "zh": "大多数人认为鱼喜欢平静的水，但事实并不总是这样。”",
+          "zh": "大多数人认为鱼更喜欢平静的水，但事实并不总是这样。”",
           "words": [
             {
               "w": "prefer",
@@ -1790,7 +1790,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He paused, then added, \"Strong waves may look difficult for fish, but they actually help them grow bigger and stronger.",
-          "zh": "他停顿了一下，接着补充说：“强劲的浪对鱼来说看起来很难应付，但实际上它们能帮助鱼长得更大、更强壮。",
+          "zh": "他停顿了一下，接着补充说：“强劲的浪对鱼来说可能看起来很难应付，但实际上它们能帮助鱼长得更大、更强壮。",
           "words": [
             {
               "w": "pause",
@@ -1848,7 +1848,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The young man listened quietly.",
-          "zh": "年轻人静静地听着。",
+          "zh": "这个年轻人静静地听着。",
           "words": [
             {
               "w": "quietly",
@@ -1884,7 +1884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "That day, the young man learned something he would never forget: challenges don't always hold us back.",
-          "zh": "那天，年轻人懂得了一个他永远不会忘记的道理：挑战并不总是阻碍我们。",
+          "zh": "那天，这个年轻人懂得了一个他永远不会忘记的道理：挑战并不总是阻碍我们。",
           "words": [
             {
               "w": "challenge",
@@ -2001,7 +2001,7 @@ window.JINAN_PAPERS.push({
               "patient adj. 有耐心的"
             ]
           },
-          "stemZh": "年轻人对这位老渔夫有什么看法？",
+          "stemZh": "这些年轻人对这位老渔夫有什么看法？",
           "optionsZh": {
             "A": "他似乎非常有耐心。",
             "B": "他的方法显得不明智。",
@@ -2211,7 +2211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's because we're looking into the world of sleep cycles (周期) in light of World Sleep Day which was celebrated on March 21.",
-          "zh": "这是因为，借着 3 月 21 日世界睡眠日的契机，我们要来探究一下睡眠周期的奥秘。",
+          "zh": "这是因为，借着 3 月 21 日庆祝世界睡眠日的契机，我们要来探究一下睡眠周期的世界。",
           "words": [
             {
               "w": "look into",
@@ -2735,7 +2735,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "That's why sometimes we feel even more tired after oversleeping.",
-          "zh": "这就是为什么我们有时睡过头之后反而觉得更累。",
+          "zh": "这就是为什么我们有时睡过头之后甚至会觉得更累。",
           "words": [
             {
               "w": "That's why ...",
@@ -3458,7 +3458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It requires some technical knowledge to set up.",
-          "zh": "安装它需要一些专业的技术知识。",
+          "zh": "安装它需要一些技术知识。",
           "words": [
             {
               "w": "require",
@@ -3731,7 +3731,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A Meta AI security leader lost over 200 important emails when her OpenClaw assistant cleared her whole mailbox.",
-          "zh": "Meta 公司的一位 AI 安全负责人丢失了 200 多封重要邮件，因为她的 OpenClaw 助手清空了她的整个邮箱。",
+          "zh": "Meta 公司的一位 AI 安全负责人丢失了 200 多封重要邮件，当时她的 OpenClaw 助手清空了她的整个邮箱。",
           "words": [
             {
               "w": "security",
@@ -4116,7 +4116,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "It might seem too simple, but it really works.",
-          "zh": "这听起来可能太简单了，但它真的管用。"
+          "zh": "这看起来可能太简单了，但它真的管用。"
         },
         {
           "key": "D",
@@ -4279,7 +4279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Start by breaking down a large task into smaller ones.",
-          "zh": "首先，把一项大任务分解成几个小任务。",
+          "zh": "首先，把一项大任务分解成几个更小的任务。",
           "words": [
             {
               "w": "start by doing sth",
@@ -4485,7 +4485,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|It might seem too simple, but it really works.]]",
-          "zh": "这听起来可能太简单了，但它真的管用。",
+          "zh": "这看起来可能太简单了，但它真的管用。",
           "words": [
             {
               "w": "simple",
@@ -4767,7 +4767,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 评价方法的过渡句（It 指代）",
-          "analysis": "**① 空格位置**：第 3 段段中，在介绍完“五分钟法则”之后、解释其原理之前，起评价和过渡的作用。\n**② 线索**：空前句“Tell yourself you will work on the task for just five minutes.”；空后句“Often, starting is the hardest part. Once you begin, it's much easier to continue.”，是在解释这个方法为什么有效。\n**③ 代入验证**：C 项“It might seem too simple, but it really works.”（这听起来可能太简单了，但它真的管用）——It 指代五分钟法则，先评价它“简单却有效”，后文再说明原因，衔接自然。\n**④ 排除**：B“But this feeling usually appears once you take the first step.”中的 this feeling 无所指，而且“迈出第一步后才出现这种感觉”与“开始最难、开始后就容易了”的意思不符。\n**结论**：第 43 空填 C。官方答案：C。",
+          "analysis": "**① 空格位置**：第 3 段段中，在介绍完“五分钟法则”之后、解释其原理之前，起评价和过渡的作用。\n**② 线索**：空前句“Tell yourself you will work on the task for just five minutes.”；空后句“Often, starting is the hardest part. Once you begin, it's much easier to continue.”，是在解释这个方法为什么有效。\n**③ 代入验证**：C 项“It might seem too simple, but it really works.”（这看起来可能太简单了，但它真的管用）——It 指代五分钟法则，先评价它“简单却有效”，后文再说明原因，衔接自然。\n**④ 排除**：B“But this feeling usually appears once you take the first step.”中的 this feeling 无所指，而且“迈出第一步后才出现这种感觉”与“开始最难、开始后就容易了”的意思不符。\n**结论**：第 43 空填 C。官方答案：C。",
           "handout": {
             "core": "It = five-minute rule；先评价“简单但有效”，后文解释为什么有效。",
             "trap": "B 项的 this feeling 在前文找不到对应的“感受”。",
@@ -5041,7 +5041,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Lucy: VR? [[49|How does VR work?]]",
-          "zh": "Lucy：VR？它是怎么用的呀？",
+          "zh": "Lucy：VR？VR 是如何运作的？",
           "words": [
             {
               "w": "work",
@@ -5304,7 +5304,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 特殊疑问句（How 问方式）",
-          "analysis": "**① 空格位置**：Lucy 听到 VR 后的追问，李明回答“You put on a headset and you could 'walk' on Mars or 'swim' in the ocean.”。\n**② 线索**：Lucy 先说“VR?”表示好奇；答语描述的是怎样使用 VR、它能带来什么体验 → 问句问的是“VR 是怎么运作的”。\n**③ 代入验证**：B 项“How does VR work?”（VR 是怎么用的？）——“你戴上头戴设备，就可以在火星上‘行走’、在海洋里‘游泳’”，答语正好解释了 VR 的使用方式。\n**④ 排除**：A“它是一种新型汽车吗？”是一般疑问句，答语没有 Yes / No；C 问能不能网购头戴设备、D 问更喜欢火星还是海洋，都与答语不符。\n**结论**：第 49 空填 B。官方答案：B。",
+          "analysis": "**① 空格位置**：Lucy 听到 VR 后的追问，李明回答“You put on a headset and you could 'walk' on Mars or 'swim' in the ocean.”。\n**② 线索**：Lucy 先说“VR?”表示好奇；答语描述的是怎样使用 VR、它能带来什么体验 → 问句问的是“VR 是怎么运作的”。\n**③ 代入验证**：B 项“How does VR work?”（VR 是如何运作的？）——“你戴上头戴设备，就可以在火星上‘行走’、在海洋里‘游泳’”，答语正好解释了 VR 是怎样运作的。\n**④ 排除**：A“它是一种新型汽车吗？”是一般疑问句，答语没有 Yes / No；C 问能不能网购头戴设备、D 问更喜欢火星还是海洋，都与答语不符。\n**结论**：第 49 空填 B。官方答案：B。",
           "handout": {
             "core": "答语讲使用方法（put on a headset ...）→ How does VR work?",
             "trap": "A 项是一般疑问句，而答语没有 Yes / No。",
@@ -5449,7 +5449,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I joined a team with three of my classmates, and we decided to [[52|build]] a robot that could solve a simple maze (迷宫).",
-          "zh": "我和三个同学组成了一支队伍，我们决定制作一个能走出简单迷宫的机器人。",
+          "zh": "我和三个同学一起加入了一支队伍，我们决定制作一个能走出简单迷宫的机器人。",
           "words": [
             {
               "w": "join",
@@ -5512,7 +5512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We [[53|spent]] many hours after school, researching, designing, and building our robot.",
-          "zh": "我们放学后花了很多时间研究、设计和制作我们的机器人。",
+          "zh": "我们放学后花了很多个小时研究、设计和制作我们的机器人。",
           "words": [
             {
               "w": "spend",
@@ -5563,7 +5563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We felt [[55|disappointed]] and wanted to give up.",
-          "zh": "我们感到很失望，想要放弃。",
+          "zh": "我们感到失望，想要放弃。",
           "words": [
             {
               "w": "disappointed",
@@ -5703,7 +5703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "On the day of the competition, we felt [[61|nervous]] but confident.",
-          "zh": "比赛那天，我们既紧张又自信。",
+          "zh": "比赛那天，我们感到紧张，但很自信。",
           "words": [
             {
               "w": "nervous",
@@ -5773,7 +5773,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We were so [[63|excited]] that we jumped with joy.",
-          "zh": "我们激动得高兴地跳了起来。",
+          "zh": "我们如此激动，以至于高兴得跳了起来。",
           "words": [
             {
               "w": "so ... that ...",
@@ -5962,7 +5962,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · spend time (in) doing sth",
-          "analysis": "**① 语境**：备赛不容易，他们放学后花了很多时间研究、设计和制作机器人。\n**② 空格要求**：主语 We，宾语 many hours，后面是 researching, designing, and building（doing 形式）→ 考查 spend + 时间 + (in) doing sth；全文是一般过去时。\n**③ 逐项辨析**：A. wasted 浪费；B. spent 花费；C. saved 节省；D. missed 错过。spend time doing sth 是固定句型；waste time doing 语法上也成立，但带贬义，而他们的付出最终换来了冠军，并没有白费；saved、missed 意思不通。只有 B 符合。\n**④ 代入验证**：We spent many hours after school, researching, designing, and building our robot.（我们放学后花了很多时间研究、设计和制作我们的机器人。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：备赛不容易，他们放学后花了很多时间研究、设计和制作机器人。\n**② 空格要求**：主语 We，宾语 many hours，后面是 researching, designing, and building（doing 形式）→ 考查 spend + 时间 + (in) doing sth；全文是一般过去时。\n**③ 逐项辨析**：A. wasted 浪费；B. spent 花费；C. saved 节省；D. missed 错过。spend time doing sth 是固定句型；waste time doing 语法上也成立，但带贬义，而他们的付出最终换来了冠军，并没有白费；saved、missed 意思不通。只有 B 符合。\n**④ 代入验证**：We spent many hours after school, researching, designing, and building our robot.（我们放学后花了很多个小时研究、设计和制作我们的机器人。）\n**结论**：官方答案：B。",
           "handout": {
             "core": "spend + 时间 + doing sth：spent many hours researching ...",
             "trap": "waste time doing 语法上也成立，但“浪费”的感情色彩与语境不符。",
@@ -5972,7 +5972,7 @@ window.JINAN_PAPERS.push({
               "design v. 设计"
             ]
           },
-          "stemZh": "第 53 空：我们放学后______了很多时间研究、设计和制作我们的机器人。",
+          "stemZh": "第 53 空：我们放学后______了很多个小时研究、设计和制作我们的机器人。",
           "optionsZh": {
             "A": "浪费（waste 的过去式）",
             "B": "花费（spend 的过去式）",
@@ -6046,7 +6046,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 情感（disappointed）",
-          "analysis": "**① 语境**：机器人总出故障，他们感到……，想要放弃。\n**② 空格要求**：felt 后接表示情感的形容词，情感要与 wanted to give up（想放弃）一致，应是消极情绪。\n**③ 逐项辨析**：A. happy 高兴的；B. excited 兴奋的；C. proud 自豪的；D. disappointed 失望的。A、B、C 都是积极情绪，不会让人“想放弃”，只有 D 符合。\n**④ 代入验证**：We felt disappointed and wanted to give up.（我们感到很失望，想要放弃。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：机器人总出故障，他们感到……，想要放弃。\n**② 空格要求**：felt 后接表示情感的形容词，情感要与 wanted to give up（想放弃）一致，应是消极情绪。\n**③ 逐项辨析**：A. happy 高兴的；B. excited 兴奋的；C. proud 自豪的；D. disappointed 失望的。A、B、C 都是积极情绪，不会让人“想放弃”，只有 D 符合。\n**④ 代入验证**：We felt disappointed and wanted to give up.（我们感到失望，想要放弃。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "wanted to give up → 消极情绪 disappointed。",
             "trap": "情感题要看后面的动作描写，积极情绪不会导致“想放弃”。",
@@ -6298,7 +6298,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "形容词辨析 · but 连接意义相对的词",
-          "analysis": "**① 语境**：比赛当天，他们的心情是……但自信。\n**② 空格要求**：felt 后接形容词，与 confident 用 but 连接，两者意思要相对。\n**③ 逐项辨析**：A. nervous 紧张的；B. relaxed 放松的；C. bored 无聊的；D. angry 生气的。relaxed 与 confident 同向，不能用 but 连接；bored、angry 不符合比赛当天的心情；“紧张却自信”合情合理，只有 A 符合。\n**④ 代入验证**：On the day of the competition, we felt nervous but confident.（比赛那天，我们既紧张又自信。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：比赛当天，他们的心情是……但自信。\n**② 空格要求**：felt 后接形容词，与 confident 用 but 连接，两者意思要相对。\n**③ 逐项辨析**：A. nervous 紧张的；B. relaxed 放松的；C. bored 无聊的；D. angry 生气的。relaxed 与 confident 同向，不能用 but 连接；bored、angry 不符合比赛当天的心情；“紧张却自信”合情合理，只有 A 符合。\n**④ 代入验证**：On the day of the competition, we felt nervous but confident.（比赛那天，我们感到紧张，但很自信。）\n**结论**：官方答案：A。",
           "handout": {
             "core": "______ but confident → nervous but confident（紧张却自信）。",
             "trap": "relaxed 与 confident 意思同向，用 but 连接不构成转折。",
@@ -6350,7 +6350,7 @@ window.JINAN_PAPERS.push({
               "carelessly adv. 粗心地"
             ]
           },
-          "stemZh": "第 62 空：它移动得______，成功地走出了迷宫！",
+          "stemZh": "第 62 空：它______移动，成功地走出了迷宫！",
           "optionsZh": {
             "A": "缓慢地",
             "B": "快速地",
@@ -6382,7 +6382,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · so ... that ... 因果一致",
-          "analysis": "**① 语境**：他们获得了一等奖，……得高兴地跳了起来。\n**② 空格要求**：so + 形容词 + that ...（如此……以至于……），结果是 jumped with joy（高兴得跳起来），所以空格应是积极的情绪。\n**③ 逐项辨析**：A. sad 难过的；B. tired 疲倦的；C. excited 激动的；D. afraid 害怕的。只有 excited 能导致 jumped with joy，其余三项都与“高兴地跳起来”矛盾。\n**④ 代入验证**：We were so excited that we jumped with joy.（我们激动得高兴地跳了起来。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：他们获得了一等奖，如此……，以至于高兴得跳了起来。\n**② 空格要求**：so + 形容词 + that ...（如此……以至于……），结果是 jumped with joy（高兴得跳起来），所以空格应是积极的情绪。\n**③ 逐项辨析**：A. sad 难过的；B. tired 疲倦的；C. excited 激动的；D. afraid 害怕的。只有 excited 能导致 jumped with joy，其余三项都与“高兴地跳起来”矛盾。\n**④ 代入验证**：We were so excited that we jumped with joy.（我们如此激动，以至于高兴得跳了起来。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "jumped with joy → excited；so ... that ... 前后因果一致。",
             "trap": "tired 虽然符合熬夜备赛的经历，但不能导致“高兴得跳起来”。",
@@ -6434,7 +6434,7 @@ window.JINAN_PAPERS.push({
               "useless adj. 无用的"
             ]
           },
-          "stemZh": "第 64 空：这次经历让我明白，科学技术是______的。",
+          "stemZh": "第 64 空：这次经历让我明白，科学技术很______。",
           "optionsZh": {
             "A": "无聊的",
             "B": "无用的",
@@ -6488,7 +6488,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "完形填空《机器人走迷宫比赛》· 记叙文情感线与原词复现讲义",
         "corePoints": [
-          "故事线：学校举办机器人比赛（好机会）→ 组队制作能走迷宫的机器人 → 备赛困难（经常出故障、失望、想放弃）→ 老师鼓励继续尝试 → 赛前遇到严重问题 → 熬夜讨论、找到解决办法 → 比赛当天紧张又自信 → 夺得一等奖 → 感悟（科技重要，团队合作和坚持重要）。",
+          "故事线：学校举办机器人比赛（好机会）→ 组队制作能走迷宫的机器人 → 备赛困难（经常出故障、失望、想放弃）→ 老师鼓励继续尝试 → 赛前遇到严重问题 → 熬夜讨论、找到解决办法 → 比赛当天紧张但自信 → 夺得一等奖 → 感悟（科技重要，团队合作和坚持重要）。",
           "情感线：disappointed（55）→ worried → nervous but confident（61）→ excited（63），情感词要与动作描写（wanted to give up / jumped with joy）一致。",
           "原词复现：build ↔ building（52）、solve a simple maze ↔ solve the maze ↔ solved the maze（58）、problem ↔ solution（60）、important ↔ importance（64、65）。",
           "固定搭配：a chance for sb to do、spend time doing、encourage sb to do、continue doing、meet a problem、stay up late、so ... that ...、the importance of。",
@@ -6695,7 +6695,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The idea took shape when Xu recommended books online to students, but [[69|found]] it hard for them to get the books from their school libraries.",
-          "zh": "这个想法萌生于 Xu 先生在网上给学生们推荐书的时候，但他发现，学生们很难从学校图书馆借到这些书。",
+          "zh": "Xu 先生在网上给学生们推荐书，但发现他们很难从学校图书馆借到这些书，这个想法就是在那时成形的。",
           "words": [
             {
               "w": "take shape",
@@ -6780,7 +6780,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Their thank-you notes got Xu to turn his book-gifting effort into a physical space.",
-          "zh": "他们写来的感谢信促使Xu 先生把赠书的努力变成了一个实体空间。",
+          "zh": "他们写来的感谢信促使 Xu 先生把赠书行动变成了一个实体空间。",
           "words": [
             {
               "w": "thank-you note",
@@ -6800,7 +6800,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "effort",
               "pos": "n.",
-              "zh": "努力"
+              "zh": "（为做成某事的）行动；努力"
             },
             {
               "w": "physical",
@@ -6916,7 +6916,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Amazingly, the book travelled all [[73|the]] way abroad and ended up in Germany.",
-          "zh": "令人惊奇的是，这本书一路漂洋过海，最后到了德国。",
+          "zh": "令人惊奇的是，这本书一路旅行到了国外，最后到了德国。",
           "words": [
             {
               "w": "amazingly",
@@ -7105,7 +7105,8 @@ window.JINAN_PAPERS.push({
               "thousands of 成千上万的",
               "in size 在大小上"
             ]
-          }
+          },
+          "stemZh": "第 66 空：它只有七米大小，里面却______ (keep) 成千上万本书。"
         },
         {
           "id": "67",
@@ -7125,7 +7126,8 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "require sb to do 要求某人做"
             ]
-          }
+          },
+          "stemZh": "第 67 空：______传统图书馆，这家图书馆不要求读者归还图书。"
         },
         {
           "id": "68",
@@ -7145,7 +7147,8 @@ window.JINAN_PAPERS.push({
               "pass on 传递",
               "instead adv. 相反"
             ]
-          }
+          },
+          "stemZh": "第 68 空：相反，它鼓励读者读完之后把这些书______ (pass) 给别人。"
         },
         {
           "id": "69",
@@ -7156,7 +7159,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般过去时（并列谓语）",
-          "analysis": "**① 句子结构**：主语 Xu，but 连接两个并列谓语：recommended books online to students 和 ___ it hard for them to get the books，空格处是第二个谓语动词。\n**② 判断形式**：本句讲 2010 年前后的往事（前文 was started ... in 2010，本句 took、recommended 都是过去式）→ 并列谓语时态一致，用一般过去时；find it hard for sb to do sth 中 it 是形式宾语。\n**③ 得出答案**：find → found（不规则变化 find-found-found）。\n**④ 代入验证**：... but found it hard for them to get the books from their school libraries.（……但他发现，学生们很难从学校图书馆借到这些书。）注意不要写成 finded 或 founded。\n**结论**：官方答案：found。",
+          "analysis": "**① 句子结构**：主语 Xu，but 连接两个并列谓语：recommended books online to students 和 ___ it hard for them to get the books，空格处是第二个谓语动词。\n**② 判断形式**：本句讲 2010 年前后的往事（前文 was started ... in 2010，本句 took、recommended 都是过去式）→ 并列谓语时态一致，用一般过去时；find it hard for sb to do sth 中 it 是形式宾语。\n**③ 得出答案**：find → found（不规则变化 find-found-found）。\n**④ 代入验证**：... but found it hard for them to get the books from their school libraries.（……但发现他们很难从学校图书馆借到这些书……）注意不要写成 finded 或 founded。\n**结论**：官方答案：found。",
           "handout": {
             "core": "but 连接并列谓语，时态与 recommended 保持一致 → found。",
             "trap": "find-found-found 是不规则动词；不要写成 finded，也不要与 found（建立）的过去式 founded 混淆。",
@@ -7165,7 +7168,8 @@ window.JINAN_PAPERS.push({
               "take shape 成形",
               "find it hard to do 发现做某事很难"
             ]
-          }
+          },
+          "stemZh": "第 69 空：Xu 先生在网上给学生们推荐书，但______ (find) 他们很难从学校图书馆借到这些书，这个想法就是在那时成形的。"
         },
         {
           "id": "70",
@@ -7185,7 +7189,8 @@ window.JINAN_PAPERS.push({
               "receive v. 收到",
               "thank-you note 感谢信"
             ]
-          }
+          },
+          "stemZh": "第 70 空：收到书的学生们都非常______ (thank)。"
         },
         {
           "id": "71",
@@ -7205,7 +7210,8 @@ window.JINAN_PAPERS.push({
               "smallest adj. 最小的（small 的最高级）",
               "biggest adj. 最大的（big 的最高级）"
             ]
-          }
+          },
+          "stemZh": "第 71 空：Xu 先生的图书馆或许是世界上______ (small) 的，但从另一个意义上说，它也是最大的……"
         },
         {
           "id": "72",
@@ -7225,7 +7231,8 @@ window.JINAN_PAPERS.push({
               "keep doing 一直做",
               "move v. 移动；流动"
             ]
-          }
+          },
+          "stemZh": "第 72 空：……它也是最大的，因为______ (it) 书一直在流动。"
         },
         {
           "id": "73",
@@ -7236,7 +7243,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "冠词 · 固定搭配 all the way",
-          "analysis": "**① 句子结构**：主语 the book，谓语 travelled 和 ended up 并列，all ___ way abroad 作状语。\n**② 判断形式**：空格前后是 all 和 way，构成固定搭配 all the way（一路上；大老远地），这里只能用定冠词 the，不能用 a。\n**③ 得出答案**：all + the + way → the。\n**④ 代入验证**：Amazingly, the book travelled all the way abroad and ended up in Germany.（令人惊奇的是，这本书一路漂洋过海，最后到了德国。）\n**结论**：官方答案：the。",
+          "analysis": "**① 句子结构**：主语 the book，谓语 travelled 和 ended up 并列，all ___ way abroad 作状语。\n**② 判断形式**：空格前后是 all 和 way，构成固定搭配 all the way（一路上；大老远地），这里只能用定冠词 the，不能用 a。\n**③ 得出答案**：all + the + way → the。\n**④ 代入验证**：Amazingly, the book travelled all the way abroad and ended up in Germany.（令人惊奇的是，这本书一路旅行到了国外，最后到了德国。）\n**结论**：官方答案：the。",
           "handout": {
             "core": "all the way 一路上；大老远地。",
             "trap": "固定搭配中只能用 the，不能填 a。",
@@ -7245,7 +7252,8 @@ window.JINAN_PAPERS.push({
               "abroad adv. 到国外",
               "end up 最终到达"
             ]
-          }
+          },
+          "stemZh": "第 73 空：令人惊奇的是，这本书一路（all ______ way）旅行到了国外，最后到了德国。"
         },
         {
           "id": "74",
@@ -7266,7 +7274,8 @@ window.JINAN_PAPERS.push({
               "be faced with 面临",
               "challenge n. 挑战"
             ]
-          }
+          },
+          "stemZh": "第 74 空：Xu 先生说，______图书馆现在面临着电子书的挑战，他仍会继续做这件事。"
         },
         {
           "id": "75",
@@ -7287,7 +7296,8 @@ window.JINAN_PAPERS.push({
               "in one's life 在某人一生中",
               "forever adv. 永远"
             ]
-          }
+          },
+          "stemZh": "第 75 空：“这是我一生中______ (do) 的最有意义的事。”他说。"
         }
       ],
       "handout": {
@@ -7365,7 +7375,8 @@ window.JINAN_PAPERS.push({
               "carrot n. 胡萝卜",
               "favorite adj. 最喜欢的"
             ]
-          }
+          },
+          "stemZh": "A: 你最喜欢的蔬菜是什么？\nB: ______。"
         },
         {
           "id": "77",
@@ -7396,7 +7407,8 @@ window.JINAN_PAPERS.push({
               "rainy adj. 下雨的",
               "What ... like? ……怎么样？"
             ]
-          }
+          },
+          "stemZh": "A: 这些天很热。______？\nB: 明天会下雨。"
         },
         {
           "id": "78",
@@ -7423,7 +7435,8 @@ window.JINAN_PAPERS.push({
               "go to ... with sb 和某人去……",
               "family n. 家人"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 我和家人一起去了那里。"
         },
         {
           "id": "79",
@@ -7527,7 +7540,8 @@ window.JINAN_PAPERS.push({
               "put up 张贴；挂起",
               "Could you please ...? 请你……好吗？"
             ]
-          }
+          },
+          "stemZh": "A: Tom，______？\nB: 好的，妈妈。我这就来。"
         },
         {
           "id": "80",
@@ -7580,7 +7594,8 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "planet n. 行星（the earth 地球）"
             ]
-          }
+          },
+          "stemZh": "A: 你为什么加入环保社团？\nB: ______。"
         }
       ],
       "handout": {

@@ -3,7 +3,7 @@
 "21": {
   ask: "问的是：短文里一共说了几项 DIY 活动。DIY 是“自己动手做”。每一项活动都有一个小标题，数小标题就行。",
   m: [
-    ["题目|DIY activities","往下面找",5,"your own DIY projects","第 1 段最后一句说，照着下面的步骤做，就能完成 your own DIY projects（你自己的 DIY 作品）。below 是“下面”，所以活动都写在这一句的下面。","DIY 活动","你自己的 DIY 作品"],
+    ["题目|DIY activities","往下面找",5,"your own DIY projects","第 1 段最后一句说，照着下面的步骤做，就能制作出 your own DIY projects（你自己的 DIY 作品）。below 是“下面”，所以活动都写在这一句的下面。","DIY 活动","你自己的 DIY 作品"],
     ["B|Two","第一项活动",6,"A Caramel Pudding","往下看，第一个小标题是 A Caramel Pudding（焦糖布丁）。它下面写了做法、时间、地点和老师，这是第一项活动。","两项","焦糖布丁"],
     ["B|Two","第二项活动",14,"A Chinese Kite","第二个小标题是 A Chinese Kite（中国风筝）。它下面也写了做法、时间、地点和老师，这是第二项活动。后面没有别的小标题了。","两项","中国风筝"] ],
   l: "小标题只有“焦糖布丁”和“中国风筝”两个，所以是两项活动，选 B。",
@@ -59,7 +59,7 @@
 "25": {
   ask: "问的是：这篇短文最可能从哪里来。想两件事：这篇短文是写给谁看的，每项活动下面写了哪些内容。",
   m: [
-    ["B|school","写给学生看的",2,"schoolwork","开头第一句问，学业让你感到疲惫了吗。schoolwork 是“学业”，有学业的人是学生，所以这是写给学生看的。","学校","学业"],
+    ["B|school","写给学生看的",2,"schoolwork","开头第一句问，对学业感到厌倦了吗。schoolwork 是“学业”，有学业的人是学生，所以这是写给学生看的。","学校","学业"],
     ["B|notice board","通知里常写这些",13,"Place: The dining hall. Teacher: Miss Zhou","每项活动下面都写了时间、地点和指导老师。告诉大家什么时候、到哪里参加活动，这就是通知。notice board（布告栏）就是贴通知的地方。","布告栏","地点：餐厅。指导老师：周老师"],
     ["B|school","学校里的地方",20,"The art room","做风筝的地点是 The art room（美术室），还有李老师指导。学校里常有美术室和老师。","学校","美术室"] ],
   l: "写给学生看，又写明了活动的时间、地点和老师，这是学校的活动通知，所以选 B。",
@@ -107,7 +107,7 @@
   l: "一个指令要重复几百次，又枯燥又累人，所以训练需要极大的耐心，选 C。",
   w: {
     A: "原文说 almost all training classes are outdoors（几乎所有的训练课都在户外进行），和“大多是室内工作”相反。",
-    B: "原文说和狗狗一起玩很有趣，but training them is not（但训练它们可不是），意思相反。",
+    B: "原文说和狗狗一起玩很有趣，but training them is not（但训练它们并不有趣），意思相反。",
     C: "一个指令重复 hundreds of times（几百次），正说明需要极大的耐心。",
     D: "原文说不管酷热还是严寒，训练课几乎都在户外进行，没有说训练随季节变化。" },
   k: "推断：从重复几百次看出要耐心",
@@ -137,7 +137,7 @@
   l: "工作辛苦，但是值得，还能帮助别人，所以选 D：辛苦但有意义。",
   w: {
     A: "导盲犬要学 30 多项技能，工作并不简单。boring（枯燥）说的是训练，他对工作的看法是值得。",
-    B: "Tiring（辛苦）说得对，但原文没有说报酬高不高。",
+    B: "Tiring（累人）说得对，但原文没有说报酬高不高。",
     C: "原文没有说这份工作危险。第 5 段的 danger（危险）说的是导盲犬要察觉到的危险。",
     D: "Hard 对应 the work is hard（工作很辛苦），meaningful 对应 worth it（值得）。" },
   k: "人物看法：看最后两段",
@@ -162,7 +162,7 @@
   m: [
     ["A|scientists","用的是科学仪器",6,"depend on scientific tools","这些人依靠 scientific tools（科学仪器）来工作。用科学仪器做研究的人，就是 scientists（科学家）。","科学家","依靠科学仪器"],
     ["A|Weather","研究的就是它",6,"study global weather conditions","他们研究的是 global weather conditions（全球的天气状况）。研究的是天气，所以是研究天气的科学家。","天气","研究全球的天气状况"],
-    ["6|meteorologists","还会做这件事",6,"make predictions much earlier","他们还能更早地做出预测。这一段讲的是天气预报，所以预测的也是天气。","气象学家","更早地做出预测"] ],
+    ["6|meteorologists","还会做这件事",6,"make predictions much earlier","他们还能提早很多做出预测。这一段讲的是天气预报，所以预测的也是天气。","气象学家","提早很多做出预测"] ],
   l: "用科学仪器研究天气、预测天气的人，就是研究天气的科学家，所以选 A。",
   w: {
     A: "用科学仪器，研究天气，两点都和原文对得上。",
@@ -246,13 +246,13 @@
   ask: "问的是：为什么珊瑚很难在更温暖的海水里生存。看第 3 段：先说珊瑚有哪些适应的办法，最后一句再说这些办法够不够用。",
   m: [
     ["12|But","转折",8,"corals are able to adapt","前面说珊瑚能够适应，还举了几种办法。最后一句用 But（但）一转，说这些办法还不够。","但","珊瑚能够适应"],
-    ["12|these adaptations","指的是",9,"turn to those algae that can deal with heat","these adaptations（这些适应方式）指前面说的三种办法。一是依靠耐受高温的海藻，二是用细小的毛“扇”走有害的氧气，三是改变新陈代谢。","这些适应方式","转而依靠那些能够耐受高温的海藻"],
+    ["12|these adaptations","指的是",9,"turn to those algae that can deal with heat","these adaptations（这些适应方式）指前面说的三种办法。一是依靠能够应对高温的海藻，二是用细小的毛“扇”走有害的氧气，三是改变新陈代谢。","这些适应方式","转而依靠那些能够应对高温的海藻"],
     ["A|can't adapt completely","意思相同",12,"can protect themselves only to some degree","only to some degree 是“只在一定程度上”。只能保护一部分，就是不能完全适应。","无法完全适应","只能在一定程度上保护珊瑚自己"] ],
   l: "这些办法只能在一定程度上保护珊瑚，说明它们无法完全适应，所以选 A。",
   w: {
     A: "和第 3 段最后一句的 only to some degree（只在一定程度上）意思一样。",
     B: "原文只说某些幼年珊瑚会改变自身的新陈代谢（change their own metabolisms），没有说代价大。",
-    C: "原文只说有些珊瑚转而依靠耐受高温的海藻，没有说这些海藻离得远。",
+    C: "原文只说有些珊瑚转而依靠能够应对高温的海藻，没有说这些海藻离得远。",
     D: "原文说的是保护的作用有限，没有说自我保护能力越来越弱。" },
   k: "细节理解：看 But 后面的话",
   e: "容易错选 D，因为它也说到了自我保护。但“作用有限”和“越来越弱”不是一回事。" },
@@ -274,15 +274,15 @@
   ask: "问的是：哪一个最适合当标题。标题要说出全文主要在讲谁、在做什么。",
   m: [
     ["D|Corals","写的就是它们",8,"corals are able to adapt","第 3 段说珊瑚能够适应，还讲了它们用的几种办法。文章主要写的就是珊瑚。","珊瑚","珊瑚能够适应"],
-    ["D|Warm Waters","意思相同",11,"the warming waters","warming 是“正在变暖的”。珊瑚要对抗的，就是 the warming waters（变暖的海水）。","变暖的海水","变暖的海水"],
+    ["D|Warm Waters","意思相同",11,"the warming waters","warming 是“正在变暖的”。珊瑚要对抗的，就是 the warming waters（变暖的海水）。","温暖的海水","变暖的海水"],
     ["D|Fight against","就是这个词",11,"fight","这一句说，某些幼年珊瑚会改变自己，来 fight（对抗）变暖的海水。标题里也有这个词。","抗争","对抗"],
     ["D|Fight against","科学家也来帮忙",13,"help corals fight","第 4 段说，科学家正在努力寻找办法，help corals fight（帮助珊瑚抗争）。讲的还是珊瑚的抗争。","抗争","帮助珊瑚抗争"] ],
-  l: "全文讲的是海水变暖，珊瑚想办法适应和抗争，所以标题选 D：珊瑚与变暖的海水抗争。",
+  l: "全文讲的是海水变暖，珊瑚想办法适应和抗争，所以标题选 D：珊瑚与温暖的海水抗争。",
   w: {
     A: "文章主要写珊瑚怎样对抗变暖的海水，科学家是在帮忙。这个标题没有说出“抗争”。",
-    B: "第 2 段说大约 50% 拥有美丽珊瑚的珊瑚礁 might disappear（可能会消失），那是人们当时的看法。后面主要讲珊瑚在适应。",
+    B: "第 2 段说拥有美丽珊瑚的珊瑚礁中，大约有 50% might disappear（可能会消失），那是人们当时的看法。后面主要讲珊瑚在适应。",
     C: "原文没有讲珊瑚礁从出现到死去的一生，只讲珊瑚怎样面对变暖的海水。",
-    D: "Corals（珊瑚）、Fight（抗争）、Warm Waters（变暖的海水），三样都是全文在讲的。" },
+    D: "Corals（珊瑚）、Fight（抗争）、Warm Waters（温暖的海水），三样都是全文在讲的。" },
   k: "选标题：写谁，在做什么",
   e: "容易错选 B，因为第 2 段说珊瑚礁可能会消失。但后面几段都在讲珊瑚怎样适应、怎样抗争。" },
 "41": {
@@ -409,7 +409,7 @@
   e: "容易只看到 No 就错选 B，以为后面要说不喜欢。这里的 No 是说不在教室里，后面要说在哪里。" },
 "48": {
   ask: "这一空是 Mike 问的问题，Ruby 在下一句回答他。看 Ruby 回答了什么，就知道 Mike 问了什么。",
-  z: "那儿还会有什么别的吗",
+  z: "那儿还会有什么别的",
   m: [
     ["C|What","下一句的回答",7,"a \"Lucky Ring\" game","下一句 Ruby 回答说，有一个“幸运套圈”游戏。她说的是义卖上有什么东西，所以 Mike 问的是“有什么”。","什么","一个“幸运套圈”游戏"],
     ["C|else","对应的词",7,"also","下一句里有 also（还），说明是在卖书、卖饼干以外再加一样。问句里的 else（别的）正好和它对应。","别的","还"],
@@ -444,7 +444,7 @@
   m: [
     ["D|What time","下一句的回答",11,"at 2:00 p.m.","下一句 Ruby 说 at 2:00 p.m.（下午 2 点）。回答的是几点，问的就是 What time（几点）。","几点","下午 2 点"],
     ["D|start","就是这个词",11,"start","下一句 Ruby 说 It will start（它将开始）。问句里也有 start（开始），一问一答正好对上。","开始","开始"],
-    ["D|it","指的是",1,"Charity (慈善) Sale","it（它）指的是对话开头说的 Charity Sale（慈善义卖）。","它","慈善义卖"] ],
+    ["D|it","指的是",1,"Charity (慈善) Sale","it（它）指的是对话开头说的 Charity Sale（慈善义卖），所以译成“活动”。","活动","慈善义卖"] ],
   l: "Ruby 回答的是下午 2 点开始，所以 Mike 问的是几点开始，选 D。",
   w: {
     A: "“我没有时间”，和前面的 No problem（没问题）矛盾。Mike 刚答应了帮忙。",
@@ -528,7 +528,7 @@
 "56": {
   z: "但",
   m: [
-    ["didn't know how to paint","转折",14,"the children ended up helping","前半句说一些大人不会画画。后半句说，最后是孩子们帮助了大人。平时常常是大人帮孩子，这里正好反过来，所以要用“但”。","不会画画","最后孩子们反过来帮助了"],
+    ["didn't know how to paint","转折",14,"the children ended up helping","前半句说一些大人不会画画。后半句说，最后是孩子们帮助了大人。平时常常是大人帮孩子，这里正好反过来，所以要用“但”。","不会画画","最后孩子们帮助了"],
     ["them","指的是",14,"Some adults","句末的 them（他们），指的是本句开头的 Some adults（一些大人）。得到帮助的是大人。","他们","一些大人"] ],
   l: "大人不会画，但孩子们帮了他们，前后有转折，所以选 but（但是）。",
   r: "but 是并列连词，连接前后两个完整的句子，表示后面的意思和前面想的不一样。",
@@ -565,7 +565,7 @@
   w: {
     A: ["v.","laugh at… 嘲笑……","We always laugh when Grandpa tells his funny stories.","爷爷讲滑稽故事时，我们总是{大笑}。","laugh at 是“嘲笑”。孩子们为自己的画骄傲，不会嘲笑它。"],
     B: ["v.","find out 查明","You can find many old books in this small shop.","在这家小店里，你能{找到}很多旧书。","find 后面直接接找到的东西，不说 find at。"],
-    C: ["v.","think of… 想起……；think about… 考虑……","I think the new park is a great place.","我{认为}新公园是个好地方。","think 后面接想到的人或东西时，用 of 或 about，不说 think at。"],
+    C: ["v.","think of… 想起……；think about… 考虑……","I think the new park is a great place.","我{认为}新公园是个很棒的地方。","think 后面接想到的人或东西时，用 of 或 about，不说 think at。"],
     D: ["v.","point at… 指着……","The little girls point at the stars and smile.","小女孩们{指}着星星微笑。","point at 是“指着”，和说“那是我画的”正好配在一起。"] },
   k: "动词搭配：point at 指着",
   e: "容易错选 A，因为孩子们很高兴，会想到“笑”。但 laugh at 是“嘲笑”，不是高兴地笑。" },
@@ -646,7 +646,7 @@
 "64": {
   z: "可以",
   m: [
-    ["One good change","比如",25,"The wall's success","这句话说的是一个道理。One good change（一个好的改变），比如前面说的 The wall's success（彩绘墙的成功）。","一个好的改变","彩绘墙的成功"],
+    ["One good change","比如",25,"The wall's success","这句话说的是一个道理。One good change（一个好的改变），比如前面说的 The wall's success（这面墙的成功）。","一个好的改变","这面墙的成功"],
     ["another","比如",26,"cleaning up the community square","another 是“另一个”，这里说的是另一个好的改变。比如上一句说的清理社区广场，就是画墙以后又想做的好事。","另一个","清理社区广场"],
     ["____","还只是在考虑",26,"thinking about","上一句说人们正在 thinking about（考虑）这件事，还没有做完。所以语气不能太满，用“可以”正合适。","","考虑"] ],
   l: "画墙这个好改变，能带来清理广场这个好改变，说的是“可以带来”，所以选 can。",
@@ -661,9 +661,9 @@
 "65": {
   z: "手",
   m: [
-    ["____","意思相同",24,"work together","第 6 段女孩说，只要大家 work together（齐心协力），就能发现美。join hands 是“携手合作”，说的是同一个意思。","","齐心协力"],
+    ["____","意思相同",24,"work together","第 6 段女孩说，如果大家 work together（齐心协力），就能发现美。join hands 是“携手合作”，说的是同一个意思。","","齐心协力"],
     ["____","全文都在讲合作",20,"teamwork","第 5 段说，栅栏是 teamwork（团队合作）的象征。Carter 女士最后的话，说的也是大家合作。","","团队合作"] ],
-  l: "只要大家合作，什么事都有可能做到。join hands 是“携手合作”，所以选 hands。",
+  l: "大家携手合作时，什么事都有可能做到。join hands 是“携手合作”，所以选 hands。",
   r: "hands 是可数名词 hand（手）的复数，是动词 join 的宾语。join hands 本来是“手拉手”，这里是“携手合作”。许多人的手，所以用复数。",
   w: {
     A: ["n.","join hands 携手合作；wash one's hands 洗手","Let's join hands and make our city greener.","让我们携{手}，让城市变得更绿。","join hands 是固定搭配，意思是“携手合作”，和全文讲的团队合作一致。"],
@@ -716,9 +716,9 @@
   e: "容易照抄 smooth，但它是形容词，不能修饰动词 started（开始）。" },
 "70": {
   ask: "括号里给的是形容词 loud（响亮的）。要做的事：看 and 后面那个词是什么样子，空格里的词要和它一样。",
-  z: "越来越响亮",
+  z: "更响亮",
   m: [
-    ["____","并列的两个词",9,"stronger","and（和）把空格和 stronger 连在一起。stronger 是“更有力”，是 strong 加了 er。and 两边的词样子要一致，所以 loud 也要加 er。","","越来越有力"],
+    ["____","并列的两个词",9,"stronger","and（和）把空格和 stronger 连在一起。stronger 是“更有力”，是 strong 加了 er。and 两边的词样子要一致，所以 loud 也要加 er。","","更有力"],
     ["____","前面的词在提示",9,"grew","grew 是 grow 的过去式，在这里是“变得”。“变得怎么样”，后面要用形容词，不用副词。","","变得"],
     ["it","指的是",8,"His voice","本句的 it 指的是上一句开头的 His voice（他的歌声）。变得响亮的是秦青的歌声。","歌声","他的歌声"],
     ["____","和开始时比较",8,"started smoothly","上一句说，歌声起初平缓柔和。现在和刚开始时比，声音更响了，所以要用“更……”的形式。","","起初平缓柔和"] ],
@@ -752,7 +752,7 @@
   m: [
     ["learning","跟谁学习",15,"you","learning 是“学习”，you 是“您”。这里说的是跟老师学习。英语里“跟某人学习”固定说 learn from sb.","学习","您"],
     ["you","指的是",13,"his teacher","薛谭这句话是对老师说的，所以 you（您）指的就是前面说的 his teacher（他的老师）秦青。","您","老师"],
-    ["____","为什么还要学",14,"I was wrong","上一句薛谭认错说 I was wrong（真是大错特错）。他明白自己还差得远，所以请老师让他继续学。","","真是大错特错"] ],
+    ["____","为什么还要学",14,"I was wrong","上一句薛谭认错说 I was wrong（是我错了）。他明白自己还差得远，所以请老师让他继续学。","","是我错了"] ],
   l: "薛谭请求继续跟老师学习，“跟某人学习”是 learn from sb.，所以填 from。",
   r: "from 是介词，后面接 you，说明是跟谁学。learn from sb. 是固定搭配，意思是“向某人学习”。",
   k: "介词搭配：learn from sb.",
@@ -780,8 +780,8 @@
   e: "容易只写 praised，漏掉 was。译文说的是“人们称赞”，但英文的主语是 talent（才华），它是被称赞的。" },
 zw: {
   "sec-1-g0|1|DIY": "DIY",
-  "sec-1-g0|2|be tired of": "感到疲惫",
-  "sec-1-g0|5|create": "完成",
+  "sec-1-g0|2|be tired of": "感到厌倦",
+  "sec-1-g0|5|create": "制作出",
   "sec-1-g0|9|pour": "倒",
   "sec-1-g0|9|cover with": "盖上",
   "sec-1-g0|15|cut ... into pieces": "切成细条",
@@ -809,6 +809,7 @@ zw: {
   "sec-1-g2|5|practice": "活动",
   "sec-1-g2|5|guide": "导航",
   "sec-1-g2|7|check": "看看",
+  "sec-1-g2|7|simply": "只要",
   "sec-1-g2|12|follow": "接下来",
   "sec-1-g2|13|scent": "香",
   "sec-1-g2|17|be confident that": "有把握地认为",
@@ -822,7 +823,7 @@ zw: {
   "sec-1-g3|5|warm up": "升温",
   "sec-1-g3|5|not as ... as": "没有",
   "sec-1-g3|9|turn to": "转而依靠",
-  "sec-1-g3|9|deal with": "耐受",
+  "sec-1-g3|9|deal with": "应对",
   "sec-1-g3|10|fan": "扇",
   "sec-1-g3|10|stressed": "处于压力状态下",
   "sec-1-g3|11|in order to": "以",
@@ -832,8 +833,9 @@ zw: {
   "sec-1-g3|15|colorful": "五彩",
   "sec-1-g3|16|die": "死去",
   "sec-1-g3|17|drive sb. to do sth.": "促使",
+  "sec-1-g3|17|do": "确实",
   "sec-2|3|It's true that ...": "确实",
-  "sec-2|6|enjoyable": "有乐趣",
+  "sec-2|6|enjoyable": "令人愉快",
   "sec-2|7|consider": "看看",
   "sec-2|9|set goals": "设定明确的目标",
   "sec-2|16|upset": "心情不好",

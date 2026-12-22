@@ -143,7 +143,7 @@
 "31": {
   ask: "问的是：叶雕特别在哪里。先找到写 special（特别）的那一句，原因就在 because（因为）后面。",
   m: [
-    ["题目|special","就是这个词",3,"special","题目问什么让叶雕 special（与众不同）。第 1 段第 3 句说，这种艺术很 special（特别）。","与众不同","特别"],
+    ["题目|special","就是这个词",3,"special","题目问什么让叶雕 special（特别）。第 1 段第 3 句说，这种艺术很 special（特别）。","特别","特别"],
     ["3|This art","指的是",1,"Leaf carving","This art（这种艺术）指的是文章第一句说的 Leaf carving（叶雕）。","这种艺术","叶雕"],
     ["D|follows the leaves' natural shapes and vein lines","就是这个原因",3,"follow the leaves' natural shapes and vein lines","because（因为）后面说，艺术家们顺着树叶的天然形状和纹路来创作。D 选项用的词几乎一模一样。","顺着树叶的天然形状和纹路","顺着树叶的天然形状和纹路"] ],
   l: "叶雕特别，是因为顺着树叶的天然形状和纹路来创作，所以选 D。",
@@ -192,7 +192,7 @@
   w: {
     A: "原文只说要挑选 suitable leaves（合适的叶子），没有说选叶最难。",
     B: "和第 4 段第一句 The hardest part is carving（最难的部分是雕刻）一致。",
-    C: "原文说艺术家们会 gently（轻轻地）打磨叶子，没有说抛光最难。",
+    C: "原文说艺术家们会 gently（轻轻地）给叶子抛光，没有说抛光最难。",
     D: "原文说把叶子夹在厚重的书本之间压上几个星期，没有说压平最难。" },
   k: "细节理解：找最难的一步",
   e: "四个选项都是原文里的步骤，容易凭感觉选。原文只说 carving（雕刻）是 hardest（最难的）。" },
@@ -304,12 +304,12 @@
   e: "容易错选 A，因为它也是一个问句，但下面一段没有讲独立为什么重要。" },
 "42": {
   ask: "这一空也是一个小标题，要能概括下面那一段。先看下面一段的第一句。",
-  z: "为什么独立很重要",
+  z: "它为什么重要",
   m: [
     ["A|important","下面在回答",7,"many benefits","下一句说，独立有 many benefits（很多好处）。好处很多，就说明独立很重要。","重要","很多好处"],
     ["A|it","指的是",3,"Being independent","A 选项里的 it（它），指的是前面一直在讲的 Being independent（独立）。","它","独立"],
     ["____","这也是好处",8,"try new things","后面说，独立的孩子更有可能去尝试新事物，出问题时也能更好地应对。这些都是好处，都在回答“为什么重要”。","","尝试新事物"] ],
-  l: "下面一段讲的是独立的好处，所以小标题填 A：为什么独立很重要。",
+  l: "下面一段讲的是独立的好处，所以小标题填 A：它为什么重要。",
   w: {
     A: "问“为什么重要”，下面一段用 many benefits（很多好处）来回答，正好对得上。",
     B: "“什么是独立”问的是意思，填在第 41 空。这里下面一段讲的是好处。",
@@ -606,33 +606,33 @@
   z: "作弊",
   m: [
     ["He","指的是",18,"The other player","He（他）指的是上一句里的 The other player（对方），就是在网上和他们下棋的那个人。","他","对方"],
-    ["____","爷爷的理由",19,"moved two steps","下象棋是两个人轮流走，一人走一步。爷爷看到对方走了两步，就觉得对方不守规矩。","","走了两步"],
-    ["____","后来他说的话",22,"doesn't follow the rules","第 8 段里爷爷说，他不和不守规矩的人下棋。在爷爷看来，对方没有守规矩，也就是作弊了。","","不守规矩"] ],
-  l: "爷爷看到对方走了两步，觉得对方不守规矩，所以选 cheated（作弊）。",
+    ["____","爷爷的理由",19,"moved two steps","下象棋是两个人轮流走，一人走一步。爷爷看到对方走了两步，就觉得对方不遵守规则。","","走了两步"],
+    ["____","后来他说的话",22,"doesn't follow the rules","第 8 段里爷爷说，他不和不遵守规则的人下棋。在爷爷看来，对方没有遵守规则，也就是作弊了。","","不遵守规则"] ],
+  l: "爷爷看到对方走了两步，觉得对方不遵守规则，所以选 cheated（作弊）。",
   r: "cheated 是谓语动词，主语是 He（他）。说的是对方刚刚做了的事，用一般过去时，cheat 直接加 ed。",
   w: {
-    A: ["v.","cheat in an exam 考试作弊","The boy cheated in the game, so nobody trusted him.","那个男孩在比赛中{作弊}了，所以没有人信任他。","爷爷觉得对方连走两步是不守规矩，这就是在说对方作弊。"],
-    B: ["v.","win a game 赢得比赛；win a prize 得奖","My sister won three games in a row yesterday.","昨天我妹妹连{赢}了三局。","这局棋还没有下完，对方还没有赢。后面爷爷说的是对方不守规矩。"],
+    A: ["v.","cheat in an exam 考试作弊","The boy cheated in the game, so nobody trusted him.","那个男孩在比赛中{作弊}了，所以没有人信任他。","爷爷觉得对方连走两步是不遵守规则，这就是在说对方作弊。"],
+    B: ["v.","win a game 赢得比赛；win a prize 得奖","My sister won three games in a row yesterday.","昨天我妹妹连{赢}了三局。","这局棋还没有下完，对方还没有赢。后面爷爷说的是对方不遵守规则。"],
     C: ["v.","play cards 打牌；play against… 和……对阵","I played cards with my cousins all afternoon.","我和表兄妹们{打}了一下午牌。","他们本来就在下棋，再说“他下棋了”，看不出爷爷为什么严肃起来。"],
     D: ["v.","wait for… 等……；can't wait to do sth. 等不及做某事","We waited for the bus for half an hour.","我们{等}公交车等了半个小时。","对方没有等，又走了一步，和“等待”正好相反。"] },
   k: "动词辨析：看爷爷为什么严肃起来",
-  e: "容易错选 B，以为对方走得快就赢了，但后面爷爷说的是对方不守规矩。" },
+  e: "容易错选 B，以为对方走得快就赢了，但后面爷爷说的是对方不遵守规则。" },
 "63": {
   z: "不高兴",
   m: [
     ["____","接着做的事",22,"stopped playing the game","下一句说，爷爷不再下了。他很喜欢下棋，现在却不下了，说明他心里不高兴。","","不再下了"],
     ["____","不高兴的原因",20,"the other player moved once more","上一句说，对方又走了一步。爷爷本来就觉得对方作弊，对方还接着走，他就更不高兴了。","","对方又走了一步"] ],
-  l: "爷爷觉得对方不守规矩，棋也不下了，所以选 upset（不高兴的）。",
+  l: "爷爷觉得对方不遵守规则，棋也不下了，所以选 upset（不高兴的）。",
   r: "upset 是形容词，放在 was 后面，说明主语 Grandpa（爷爷）的心情。前面的 very（非常）说明不高兴的程度很深。",
   w: {
     A: ["adj.","feel relaxed 感到放松","I feel relaxed when I listen to soft music.","听轻柔的音乐时，我觉得很{放松}。","爷爷觉得对方作弊，棋也不下了，心情不会是放松的。"],
     B: ["adj.","be proud of… 为……感到自豪","We are proud of our grandpa because he never stops learning.","我们为爷爷感到{自豪}，因为他从不停止学习。","这里没有让爷爷自豪的事，他还停下来不下了。"],
     C: ["adj.","be upset about… 因为……不高兴","She was upset about losing her favorite book.","她因为弄丢了最喜欢的书而{不高兴}。","对方又走了一步，爷爷就不下了，正说明他很不高兴。"],
-    D: ["adj.","be scared of… 害怕……","My little brother is scared of big dogs.","我弟弟{害怕}大狗。","爷爷不下了，是因为觉得对方不守规矩，不是害怕对方。"] },
+    D: ["adj.","be scared of… 害怕……","My little brother is scared of big dogs.","我弟弟{害怕}大狗。","爷爷不下了，是因为觉得对方不遵守规则，不是害怕对方。"] },
   k: "形容词辨析：看爷爷接着做了什么",
   e: "容易错选 D，因为害怕也是不好的心情，但爷爷是不满意对方的做法，没有怕对方。" },
 "64": {
-  z: "规矩",
+  z: "规则",
   m: [
     ["____","固定搭配",22,"follow","follow the rules 是固定的说法，意思是“遵守规则”。follow 在这里是“遵守”。","","守"],
     ["____","爷爷说的就是",19,"He moved two steps","第 7 段里爷爷说，对方走了两步，是作弊。下棋要轮流走，连走两步就是没有遵守规则。","","他走了两步"] ],
@@ -646,9 +646,9 @@
   k: "名词辨析：follow the rules",
   e: "follow 后面也能接 advice（建议）和 orders（命令），容易拿不准。这里说的是下棋作弊，要用 rules。" },
 "65": {
-  z: "回",
+  z: "前往",
   m: [
-    ["left","固定搭配",24,"China","leave for + 地点，意思是“动身去某地”。left 是 leave 的过去式，left for China 就是“动身去中国”。","启程","中国"],
+    ["left","固定搭配",24,"China","leave for + 地点，意思是“动身去某地”。left 是 leave 的过去式，left for China 就是“动身去中国”。","动身","中国"],
     ["____","去中国以后",25,"play chess with his friends","下一句说，他又可以和朋友们下棋了。前面说过，在中国每天都有人来找他下棋。所以爷爷是回中国去了。","","和朋友们下棋"],
     ["____","他原来在这里",3,"came to Canada for a visit","第 2 段说，爷爷来加拿大做客。所以他是从加拿大动身，要去的地方是中国。","","来加拿大做客"] ],
   l: "爷爷从加拿大动身回中国，“动身去某地”是 leave for，所以选 for。",
@@ -827,8 +827,8 @@ zw: {
   "sec-4|19|step": "步",
   "sec-4|20|once more": "又",
   "sec-4|22|stop doing sth": "不再",
-  "sec-4|22|follow the rules": "守规矩",
-  "sec-4|24|leave for": "启程回",
+  "sec-4|22|follow the rules": "遵守规则",
+  "sec-4|24|leave for": "动身前往",
   "sec-5|1|poor": "贫困",
   "sec-5|3|say to oneself": "对自己说",
   "sec-5|7|keep doing sth": "不停地",

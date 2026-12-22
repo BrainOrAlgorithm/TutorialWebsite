@@ -222,7 +222,7 @@
         const tex = part.slice(1, -1);
         return `<span class="mx" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`;
       }
-      return mathy(escapeHTML(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "").replace(/\n/g, "<br>"));
+      return mathy(escapeHTML(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "").replace(/&lt;(\/?su[bp])&gt;/g, "<$1>").replace(/\n/g, "<br>"));
     }).join("");
   }
 

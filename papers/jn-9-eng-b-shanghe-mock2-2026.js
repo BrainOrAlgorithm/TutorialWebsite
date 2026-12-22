@@ -1334,7 +1334,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We didn't really know each other before we started playing together, but now we're great friends.",
-          "zh": "在一起演奏之前，我们彼此并不怎么熟悉，但现在我们是很要好的朋友。",
+          "zh": "在开始一起演奏之前，我们彼此并不怎么熟悉，但现在我们是很要好的朋友。",
           "words": [
             {
               "w": "each other",
@@ -1952,7 +1952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Artists use natural fallen leaves to create wonderful works.",
-          "zh": "艺术家们用自然掉落的树叶创作出精美的作品。",
+          "zh": "艺术家们用自然掉落的树叶创作出精彩的作品。",
           "words": [
             {
               "w": "natural",
@@ -2301,7 +2301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This work needs a steady (平稳的) hand and a long-term focus.",
-          "zh": "这项工作需要一双平稳的手和长时间的专注。",
+          "zh": "这项工作需要平稳的手和长时间的专注。",
           "words": [
             {
               "w": "steady",
@@ -2345,7 +2345,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "After carving, artists polish the leaf gently to make it smooth and bright.",
-          "zh": "雕刻完成后，艺术家们会轻轻地打磨叶子，使它变得光滑而有光泽。",
+          "zh": "雕刻完成后，艺术家们会轻轻地给叶子抛光，使它变得光滑而有光泽。",
           "words": [
             {
               "w": "gently",
@@ -2367,7 +2367,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动词不定式·目的状语",
               "part": "to make it smooth and bright",
-              "note": "不定式作目的状语，说明打磨叶子的目的；不定式里的 make it smooth and bright 是“make + 宾语 + 形容词”的复合宾语结构。"
+              "note": "不定式作目的状语，说明给叶子抛光的目的；不定式里的 make it smooth and bright 是“make + 宾语 + 形容词”的复合宾语结构。"
             }
           ]
         },
@@ -2549,7 +2549,7 @@ window.JINAN_PAPERS.push({
               "vein n. 叶脉"
             ]
           },
-          "stemZh": "是什么让叶雕与众不同？",
+          "stemZh": "是什么让叶雕变得特别？",
           "optionsZh": {
             "A": "它使用昂贵的工具。",
             "B": "它只使用绿叶。",
@@ -2666,7 +2666,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 最难的步骤",
-          "analysis": "**① 读题**：细节理解题。题干关键词 hardest part（最难的部分）→ 原文找最高级 hardest。\n**② 定位**：第 4 段第 1 句：“The hardest part is carving.”（最难的部分是雕刻。）\n**③ 推理**：原文与题干措辞一致，直接对应选项 B Carving。同段还给出了理由：“This work needs a steady (平稳的) hand and a long-term focus. One small mistake can break the whole leaf and waste the work.”（这项工作需要一双平稳的手和长时间的专注。一个小失误就可能毁掉整片叶子。）\n**④ 排除**：A 项选叶、C 项抛光、D 项压平都是叶雕的步骤（第 3 段 choosing leaves, carving, polishing and pressing），但原文没有说它们最难：抛光只需 gently（轻轻地）打磨，压平只要把叶子夹在厚书里放几个星期。\n**结论**：叶雕最难的是雕刻。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。题干关键词 hardest part（最难的部分）→ 原文找最高级 hardest。\n**② 定位**：第 4 段第 1 句：“The hardest part is carving.”（最难的部分是雕刻。）\n**③ 推理**：原文与题干措辞一致，直接对应选项 B Carving。同段还给出了理由：“This work needs a steady (平稳的) hand and a long-term focus. One small mistake can break the whole leaf and waste the work.”（这项工作需要平稳的手和长时间的专注。一个小失误就可能毁掉整片叶子。）\n**④ 排除**：A 项选叶、C 项抛光、D 项压平都是叶雕的步骤（第 3 段 choosing leaves, carving, polishing and pressing），但原文没有说它们最难：抛光只需 gently（轻轻地）做，压平只要把叶子夹在厚书里放几个星期。\n**结论**：叶雕最难的是雕刻。官方答案：B。",
           "handout": {
             "core": "最高级题找原文的最高级：The hardest part is carving。",
             "trap": "四个步骤都在文中出现过，但只有 carving 被说成 hardest。",
@@ -2747,7 +2747,7 @@ window.JINAN_PAPERS.push({
           "studio 工作室",
           "suitable 合适的",
           "surface 表面",
-          "polish 打磨；抛光",
+          "polish 擦亮；抛光",
           "press 压",
           "steady 平稳的",
           "pattern 图案",
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[42|Why is it important?]]",
-          "zh": "为什么独立很重要？",
+          "zh": "它为什么重要？",
           "words": [],
           "heading": true
         },
@@ -3900,7 +3900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Start small and build confidence.",
-          "zh": "从小事做起，逐步建立自信。",
+          "zh": "从小事做起，建立自信。",
           "words": [
             {
               "w": "start small",
@@ -4006,7 +4006,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 小标题（重要性）",
-          "analysis": "**① 空格位置**：第 2 段（下定义）之后、第 3 段之前，单独成行，又是一个问句式小标题。\n**② 线索**：空后段落第 1 句：“There are many benefits (益处).”（独立有很多好处。）接着列举：独立的孩子更愿意尝试新事物、出问题时能更好地应对、能建立自信——整段都在讲独立的好处。\n**③ 代入验证**：A 项“Why is it important?”（为什么独立很重要？）其中 it 指代上文的 being independent；问“为什么重要”，下面答“有很多好处”，问答对应。\n**④ 排除**：B 项已用于第 41 空，而且本段不是在下定义；C 项“When should you be independent?”（什么时候应该独立？）——本段谈的是好处，没有回答“什么时候”，全文也没有任何一段讲“何时”，C 是多余选项。\n**结论**：本段讲独立的好处，小标题应问“为什么独立很重要”。官方答案：A。",
+          "analysis": "**① 空格位置**：第 2 段（下定义）之后、第 3 段之前，单独成行，又是一个问句式小标题。\n**② 线索**：空后段落第 1 句：“There are many benefits (益处).”（独立有很多好处。）接着列举：独立的孩子更愿意尝试新事物、出问题时能更好地应对、能建立自信——整段都在讲独立的好处。\n**③ 代入验证**：A 项“Why is it important?”（它为什么重要？）其中 it 指代上文的 being independent；问“为什么重要”，下面答“有很多好处”，问答对应。\n**④ 排除**：B 项已用于第 41 空，而且本段不是在下定义；C 项“When should you be independent?”（什么时候应该独立？）——本段谈的是好处，没有回答“什么时候”，全文也没有任何一段讲“何时”，C 是多余选项。\n**结论**：本段讲独立的好处，小标题应问“它为什么重要”。官方答案：A。",
           "handout": {
             "core": "There are many benefits → 回答的是 Why is it important?",
             "trap": "C 项 When 也是问句，但全文没有回答“何时独立”的段落。",
@@ -4039,7 +4039,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 段首句（建议，照应 without their help）",
-          "analysis": "**① 空格位置**：小标题“How can you be more independent?”（怎样才能变得更独立？）之后，最后一段段首，是第一条建议。\n**② 线索**：小标题问“怎么做”，空格应是祈使句形式的建议。空后：“Ask parents or teachers to let you practice a skill without their help. If you fail, try again. Start small and build confidence.”（请父母或老师让你在没有他们帮助的情况下练习一项技能。如果失败了，就再试一次。从小事做起，逐步建立自信。）——without their help（不靠他们帮助）、try again（再试一次）都在说“自己去尝试、自己去解决”。\n**③ 代入验证**：E 项“Try new activities or solve problems on your own.”（尝试新的活动，或者独立解决问题。）on your own（靠自己）与空后 without their help 呼应，Try new activities 与 try again、Start small 呼应。连读：先提出“自己尝试、自己解决”的总建议，再说明具体怎么做，衔接自然。\n**④ 排除**：D 项“If you feel worried, ask someone for help.”（担心时向别人求助）——与空后 without their help 方向相反，放在这里前后矛盾；G 项不是建议，回答不了 How 的问题。\n**结论**：第一条建议是自己尝试、独立解决问题。官方答案：E。",
+          "analysis": "**① 空格位置**：小标题“How can you be more independent?”（怎样才能变得更独立？）之后，最后一段段首，是第一条建议。\n**② 线索**：小标题问“怎么做”，空格应是祈使句形式的建议。空后：“Ask parents or teachers to let you practice a skill without their help. If you fail, try again. Start small and build confidence.”（请父母或老师让你在没有他们帮助的情况下练习一项技能。如果失败了，就再试一次。从小事做起，建立自信。）——without their help（不靠他们帮助）、try again（再试一次）都在说“自己去尝试、自己去解决”。\n**③ 代入验证**：E 项“Try new activities or solve problems on your own.”（尝试新的活动，或者独立解决问题。）on your own（靠自己）与空后 without their help 呼应，Try new activities 与 try again、Start small 呼应。连读：先提出“自己尝试、自己解决”的总建议，再说明具体怎么做，衔接自然。\n**④ 排除**：D 项“If you feel worried, ask someone for help.”（担心时向别人求助）——与空后 without their help 方向相反，放在这里前后矛盾；G 项不是建议，回答不了 How 的问题。\n**结论**：第一条建议是自己尝试、独立解决问题。官方答案：E。",
           "handout": {
             "core": "on your own = without their help（前后照应）。",
             "trap": "D 项“向别人求助”与空后“不要他们帮助”方向相反。",
@@ -4665,7 +4665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His eyes [[55|opened]] wide.",
-          "zh": "他一下子睁大了眼睛。",
+          "zh": "他睁大了眼睛。",
           "words": [
             {
               "w": "open wide",
@@ -4932,7 +4932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "He stopped playing the game, saying, \"I won't play with someone who doesn't follow the [[64|rules]]!\"",
-          "zh": "他不再下了，说：“我不和不守规矩的人下棋！”",
+          "zh": "他不再下了，说：“我不和不遵守规则的人下棋！”",
           "words": [
             {
               "w": "stop doing sth",
@@ -4973,7 +4973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "A month later, Grandpa left [[65|for]] China.",
-          "zh": "一个月后，爷爷启程回了中国。",
+          "zh": "一个月后，爷爷动身前往中国。",
           "words": [
             {
               "w": "leave for",
@@ -5212,7 +5212,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · open wide 睁大",
-          "analysis": "**① 语境**：我把爷爷叫醒，告诉他：“爷爷，有人在等着和您下棋呢。”爷爷的眼睛……\n**② 空格要求**：空格是动词过去式，要与 wide 搭配；从情感上看，原本孤单、没人陪他下棋的爷爷，听到有人在等他下棋，应该又惊又喜、一下子来了精神。open wide 意为“睁大”。\n**③ 逐项辨析**：A. shut、C. closed 闭上——刚被叫醒又听到好消息，不会闭上眼睛，与惊喜的情绪相反；B. opened 睁开——opened wide 睁大眼睛，表现惊喜，符合；D. moved 移动——eyes moved wide 不是正确搭配。只有 B 符合。\n**④ 代入验证**：His eyes opened wide.（他一下子睁大了眼睛。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：我把爷爷叫醒，告诉他：“爷爷，有人在等着和您下棋呢。”爷爷的眼睛……\n**② 空格要求**：空格是动词过去式，要与 wide 搭配；从情感上看，原本孤单、没人陪他下棋的爷爷，听到有人在等他下棋，应该又惊又喜、一下子来了精神。open wide 意为“睁大”。\n**③ 逐项辨析**：A. shut、C. closed 闭上——刚被叫醒又听到好消息，不会闭上眼睛，与惊喜的情绪相反；B. opened 睁开——opened wide 睁大眼睛，表现惊喜，符合；D. moved 移动——eyes moved wide 不是正确搭配。只有 B 符合。\n**④ 代入验证**：His eyes opened wide.（他睁大了眼睛。）\n**结论**：官方答案：B。",
           "handout": {
             "core": "听到好消息 → eyes opened wide（惊喜地睁大眼睛）。",
             "trap": "shut 与 closed 同义，两个同义选项通常可以一起排除。",
@@ -5506,7 +5506,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · cheat 与 rules 呼应",
-          "analysis": "**① 语境**：我们还没回应，对方就又走了一步。爷爷严肃起来：“他走了两步！他……！”\n**② 空格要求**：空格是动词过去式。爷爷 got serious（严肃起来），认为对方“连走两步”违反了下棋双方轮流走的规矩；后文爷爷说“I won't play with someone who doesn't follow the rules!”（我不和不守规矩的人下棋！），直接说明他认为对方违规了。\n**③ 逐项辨析**：A. cheated 作弊——连走两步在爷爷看来就是作弊，与后文 doesn't follow the rules 呼应，符合；B. won 赢了——棋局还没有结束；C. played 玩了、D. waited 等待——都表达不出爷爷的不满。只有 A 符合。\n**④ 代入验证**：Grandpa got serious: \"He moved two steps! He cheated!\"（爷爷严肃起来：“他走了两步！他作弊！”）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：我们还没回应，对方就又走了一步。爷爷严肃起来：“他走了两步！他……！”\n**② 空格要求**：空格是动词过去式。爷爷 got serious（严肃起来），认为对方“连走两步”违反了下棋双方轮流走的规则；后文爷爷说“I won't play with someone who doesn't follow the rules!”（我不和不遵守规则的人下棋！），直接说明他认为对方违规了。\n**③ 逐项辨析**：A. cheated 作弊——连走两步在爷爷看来就是作弊，与后文 doesn't follow the rules 呼应，符合；B. won 赢了——棋局还没有结束；C. played 玩了、D. waited 等待——都表达不出爷爷的不满。只有 A 符合。\n**④ 代入验证**：Grandpa got serious: \"He moved two steps! He cheated!\"（爷爷严肃起来：“他走了两步！他作弊！”）\n**结论**：官方答案：A。",
           "handout": {
             "core": "moved two steps + doesn't follow the rules → cheated。",
             "trap": "要站在爷爷的角度理解：他认为对方连走两步就是违规，后文 doesn't follow the rules 可证，所以不是 won。",
@@ -5548,7 +5548,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 情绪（upset）",
-          "analysis": "**① 语境**：我正想解释，对方又走了一步。爷爷非常……，他不下了，说：“我不和不守规矩的人下棋！”\n**② 空格要求**：空格是形容词作表语，描写爷爷的情绪。他认为对方作弊，对方偏偏又走了一步，接着他愤然停止比赛——是负面情绪。\n**③ 逐项辨析**：A. relaxed 放松的——与他严肃、停止比赛的表现相反；B. proud 自豪的——没有值得骄傲的事；C. upset 心烦的、不高兴的——符合他认为对方作弊后的情绪，符合；D. scared 害怕的——爷爷是生气而不是害怕。只有 C 符合。\n**④ 代入验证**：Grandpa was very upset.（爷爷非常不高兴。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：我正想解释，对方又走了一步。爷爷非常……，他不下了，说：“我不和不遵守规则的人下棋！”\n**② 空格要求**：空格是形容词作表语，描写爷爷的情绪。他认为对方作弊，对方偏偏又走了一步，接着他愤然停止比赛——是负面情绪。\n**③ 逐项辨析**：A. relaxed 放松的——与他严肃、停止比赛的表现相反；B. proud 自豪的——没有值得骄傲的事；C. upset 心烦的、不高兴的——符合他认为对方作弊后的情绪，符合；D. scared 害怕的——爷爷是生气而不是害怕。只有 C 符合。\n**④ 代入验证**：Grandpa was very upset.（爷爷非常不高兴。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "情绪线：serious → upset → 停止比赛。",
             "trap": "scared 也是负面情绪，但爷爷是生气、心烦，不是害怕。",
@@ -5590,7 +5590,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · follow the rules",
-          "analysis": "**① 语境**：爷爷停止了比赛，说：“我不和不遵守……的人下棋！”\n**② 空格要求**：空格是名词，作 follow 的宾语；爷爷认为对方连走两步是作弊（cheated），作弊就是不遵守规则；follow the rules 是固定搭配“遵守规则”。\n**③ 逐项辨析**：A. rules 规则——follow the rules 遵守规则，符合；B. advice 建议——follow one's advice 意为“听从某人的建议”，下棋对手之间谈不上建议；C. plan 计划——与作弊无关；D. orders 命令——对弈双方是平等的对手，不存在“服从命令”。只有 A 符合。\n**④ 代入验证**：\"I won't play with someone who doesn't follow the rules!\"（“我不和不守规矩的人下棋！”）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：爷爷停止了比赛，说：“我不和不遵守……的人下棋！”\n**② 空格要求**：空格是名词，作 follow 的宾语；爷爷认为对方连走两步是作弊（cheated），作弊就是不遵守规则；follow the rules 是固定搭配“遵守规则”。\n**③ 逐项辨析**：A. rules 规则——follow the rules 遵守规则，符合；B. advice 建议——follow one's advice 意为“听从某人的建议”，下棋对手之间谈不上建议；C. plan 计划——与作弊无关；D. orders 命令——对弈双方是平等的对手，不存在“服从命令”。只有 A 符合。\n**④ 代入验证**：\"I won't play with someone who doesn't follow the rules!\"（“我不和不遵守规则的人下棋！”）\n**结论**：官方答案：A。",
           "handout": {
             "core": "cheated ↔ doesn't follow the rules。",
             "trap": "follow 也能搭配 advice / orders，但要看语境：下棋讲的是规则。",
@@ -5632,7 +5632,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "介词辨析 · leave for 动身去某地",
-          "analysis": "**① 语境**：一个月后，爷爷……中国。他又可以和朋友们下棋了。\n**② 空格要求**：空格是介词，与 leave 搭配。爷爷是来加拿大做客的，回到中国后才能“又和朋友们下棋”，所以这里是“动身前往中国”。leave for + 地点 = 动身去某地；leave + 地点（不加介词）= 离开某地。\n**③ 逐项辨析**：A. to——leave 不与 to 搭配表示目的地（要表达“去”可以用 go to / return to）；B. in——leave in China 意思不通；C. from——leave from China 意为“从中国出发”，而爷爷此时人在加拿大，矛盾；D. for——leave for China 动身前往中国，符合。只有 D 符合。\n**④ 代入验证**：A month later, Grandpa left for China.（一个月后，爷爷启程回了中国。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：一个月后，爷爷……中国。他又可以和朋友们下棋了。\n**② 空格要求**：空格是介词，与 leave 搭配。爷爷是来加拿大做客的，回到中国后才能“又和朋友们下棋”，所以这里是“动身前往中国”。leave for + 地点 = 动身去某地；leave + 地点（不加介词）= 离开某地。\n**③ 逐项辨析**：A. to——leave 不与 to 搭配表示目的地（要表达“去”可以用 go to / return to）；B. in——leave in China 意思不通；C. from——leave from China 意为“从中国出发”，而爷爷此时人在加拿大，矛盾；D. for——leave for China 动身前往中国，符合。只有 D 符合。\n**④ 代入验证**：A month later, Grandpa left for China.（一个月后，爷爷动身前往中国。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "leave for + 目的地 = 动身去某地；leave + 地点 = 离开某地。",
             "trap": "不要受 go to 的影响选 to，leave 表示目的地要用 for。",
@@ -5647,7 +5647,7 @@ window.JINAN_PAPERS.push({
             "A": "向；到",
             "B": "在……里",
             "C": "从；来自",
-            "D": "为了；（leave for）动身前往"
+            "D": "为了；往……去"
           }
         }
       ],
@@ -6142,7 +6142,8 @@ window.JINAN_PAPERS.push({
               "at that moment 在那一刻",
               "himself pron. 他自己"
             ]
-          }
+          },
+          "stemZh": "第 66 空：那一刻，他对______ (he) 说：“我永远不会离开它。”"
         },
         {
           "id": "67",
@@ -6162,7 +6163,8 @@ window.JINAN_PAPERS.push({
               "apprentice n. 学徒",
               "repair shop 修理店"
             ]
-          }
+          },
+          "stemZh": "第 67 空：他辍学后到一家修理店______ (become) 学徒。"
         },
         {
           "id": "68",
@@ -6182,7 +6184,8 @@ window.JINAN_PAPERS.push({
               "ask for 请求；要求",
               "TV station 电视台"
             ]
-          }
+          },
+          "stemZh": "第 68 空：他不停地给一家电视台打电话，______ (ask) 给他一个展示骑车技术的机会。"
         },
         {
           "id": "69",
@@ -6202,7 +6205,8 @@ window.JINAN_PAPERS.push({
               "heavily adv. 大量地；猛烈地",
               "heavy rain 大雨"
             ]
-          }
+          },
+          "stemZh": "第 69 空：拍摄那天，雨下得______ (heavy)。"
         },
         {
           "id": "70",
@@ -6223,7 +6227,8 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "never adv. 从不"
             ]
-          }
+          },
+          "stemZh": "第 70 空：他摔倒了很多次，______他从未放弃。"
         },
         {
           "id": "71",
@@ -6244,7 +6249,8 @@ window.JINAN_PAPERS.push({
               "follow v. 跟随",
               "over prep. 超过"
             ]
-          }
+          },
+          "stemZh": "第 71 空：他甚至在大雨中骑着车，跟着电视台的车跑了 100 多______ (kilometer)。"
         },
         {
           "id": "72",
@@ -6264,7 +6270,8 @@ window.JINAN_PAPERS.push({
               "race n. 比赛",
               "championship n. 锦标赛"
             ]
-          }
+          },
+          "stemZh": "第 72 空：______ 2026 年 3 月下旬，在葡萄牙举行的世界超级摩托车锦标赛上，他的摩托车连续赢得了两场比赛。"
         },
         {
           "id": "73",
@@ -6284,7 +6291,8 @@ window.JINAN_PAPERS.push({
               "self-developed adj. 自主研发的",
               "engine n. 发动机"
             ]
-          }
+          },
+          "stemZh": "第 73 空：他的摩托车由一台自主研发的发动机______ (drive)。"
         },
         {
           "id": "74",
@@ -6304,7 +6312,8 @@ window.JINAN_PAPERS.push({
               "proudly adv. 自豪地",
               "the world 全世界"
             ]
-          }
+          },
+          "stemZh": "第 74 空：“我们向世界______ (show) 中国能做到什么。”张雪自豪地说。"
         },
         {
           "id": "75",
@@ -6324,7 +6333,8 @@ window.JINAN_PAPERS.push({
               "come true 实现",
               "prove v. 证明"
             ]
-          }
+          },
+          "stemZh": "第 75 空：……如果你满怀热情、永不放弃，你的梦想终有一天______ (come) 实现。"
         }
       ],
       "handout": {
@@ -6394,7 +6404,8 @@ window.JINAN_PAPERS.push({
               "What color ...? ……是什么颜色？",
               "blue adj. 蓝色的"
             ]
-          }
+          },
+          "stemZh": "A: ______？ / B: 它是蓝色的。"
         },
         {
           "id": "77",
@@ -6430,7 +6441,8 @@ window.JINAN_PAPERS.push({
               "by bike 骑自行车",
               "get to school 到校"
             ]
-          }
+          },
+          "stemZh": "A: Mike 昨天是怎么去学校的？ / B: ______。"
         },
         {
           "id": "78",
@@ -6454,7 +6466,8 @@ window.JINAN_PAPERS.push({
               "long straight hair 长直发",
               "What ... like? ……怎么样？"
             ]
-          }
+          },
+          "stemZh": "A: ______？ / B: 她留着长长的直发。"
         },
         {
           "id": "79",
@@ -6489,7 +6502,8 @@ window.JINAN_PAPERS.push({
               "running race 赛跑",
               "faster than 比……快"
             ]
-          }
+          },
+          "stemZh": "A: Tom 是这场赛跑的获胜者吗？ / B: 不，他不是。______。"
         },
         {
           "id": "80",
@@ -6520,7 +6534,8 @@ window.JINAN_PAPERS.push({
               "play the piano 弹钢琴",
               "at that time 在那时"
             ]
-          }
+          },
+          "stemZh": "A: 昨天下午 4:00 雨下得很大。你注意到了吗？ / B: 真的吗？______。"
         }
       ],
       "handout": {
@@ -6823,7 +6838,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "对……有清晰的计划",
             "inEssay": "they don't have clear plans for their weekends",
-            "inEssayZh": "他们对周末没有清晰的安排"
+            "inEssayZh": "他们对周末没有清晰的计划"
           },
           {
             "w": "timetable",
@@ -6926,7 +6941,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "welcome",
-              "pos": "v.",
+              "pos": "interj.",
               "zh": "欢迎"
             }
           ]
@@ -6958,7 +6973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Today, I'd like to share some ideas about our self-management plans for healthier weekends.",
-          "zh": "今天，我想和大家分享我们为了让周末过得更健康而制订的自我管理计划。",
+          "zh": "今天，我想和大家分享一些关于我们自我管理计划的想法，这些计划是为了让周末过得更健康。",
           "words": [
             {
               "w": "share",
@@ -7142,7 +7157,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "On the other hand, they don't have clear plans for their weekends.",
-          "zh": "另一方面，他们对周末没有清晰的安排。",
+          "zh": "另一方面，他们对周末没有清晰的计划。",
           "words": [
             {
               "w": "on the other hand",
@@ -7294,7 +7309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "We welcome your advice.",
-          "zh": "欢迎大家提出宝贵意见。",
+          "zh": "我们欢迎大家提出建议。",
           "words": [
             {
               "w": "advice",

@@ -725,7 +725,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This air forms a warm layer(层) that holds in your body heat.",
-          "zh": "这些空气形成一个保暖层，锁住你的体温。",
+          "zh": "这些空气形成一个保暖层，锁住你身体的热量。",
           "words": [
             {
               "w": "form",
@@ -740,7 +740,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "body heat",
               "pos": "n.",
-              "zh": "体温"
+              "zh": "身体的热量"
             }
           ],
           "grammar": [
@@ -956,7 +956,8 @@ window.JINAN_PAPERS.push({
               "at least 至少",
               "down cluster content 绒子含量"
             ]
-          }
+          },
+          "stemZh": "一件羽绒服的绒子含量至少是百分之多少？"
         },
         {
           "id": "22",
@@ -990,6 +991,13 @@ window.JINAN_PAPERS.push({
               "necessary adj. 必要的",
               "quality standard 质量标准"
             ]
+          },
+          "stemZh": "挑选羽绒服时，下面哪一项没有必要检查？",
+          "optionsZh": {
+            "A": "羽绒的颜色。",
+            "B": "绒子含量。",
+            "C": "填充物的气味。",
+            "D": "质量标准。"
           }
         },
         {
@@ -1024,7 +1032,8 @@ window.JINAN_PAPERS.push({
               "fill weight 充绒重量",
               "look for 寻找；挑选"
             ]
-          }
+          },
+          "stemZh": "如果你要去一个气温为 -19℃ 的地方，你应该找充绒重量为多少的羽绒服？"
         },
         {
           "id": "24",
@@ -1058,6 +1067,13 @@ window.JINAN_PAPERS.push({
               "goose down 鹅绒",
               "duck down 鸭绒"
             ]
+          },
+          "stemZh": "下面哪个句子可以填在 ▲ 处？",
+          "optionsZh": {
+            "A": "鹅绒服总是更贵吗？",
+            "B": "鹅绒比鸭绒更保暖吗？",
+            "C": "如何检查羽绒服的质量？",
+            "D": "羽绒服可以在夏天穿吗？"
           }
         },
         {
@@ -1092,6 +1108,13 @@ window.JINAN_PAPERS.push({
               "main purpose 主要目的",
               "fake adj. 假的"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "告诉人们为什么羽绒服能让人保暖。",
+            "B": "鼓励顾客在夏天购买羽绒服。",
+            "C": "警告卖家不要出售假羽绒服。",
+            "D": "说明如何挑选高品质的羽绒服。"
           }
         }
       ],
@@ -1142,7 +1165,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She had a collection of kites, each with its own story.",
-          "zh": "她收藏了许多风筝，每一个都有自己的故事。",
+          "zh": "她收藏了一批风筝，每一个都有自己的故事。",
           "words": [
             {
               "w": "collection",
@@ -1171,7 +1194,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The kite was valuable to her, for it was made by her father by hand.",
-          "zh": "这只风筝对她来说十分珍贵，因为它是她父亲亲手制作的。",
+          "zh": "这只风筝对她来说很珍贵，因为它是她父亲亲手制作的。",
           "words": [
             {
               "w": "valuable",
@@ -1195,7 +1218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It was a beautiful sight when the kite flew high in the sky.",
-          "zh": "风筝高飞在天空中的景象美极了。",
+          "zh": "风筝高飞在天空中的景象很美。",
           "words": [
             {
               "w": "sight",
@@ -1207,7 +1230,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And Emily felt a sense of happiness as she controlled the kite's movements.",
-          "zh": "埃米莉操控着风筝的飞舞，心中涌起一阵幸福感。",
+          "zh": "而且，埃米莉控制着风筝的动作时，心里有一种幸福感。",
           "words": [
             {
               "w": "a sense of happiness",
@@ -1258,7 +1281,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "well with tears",
               "pos": "phr.",
-              "zh": "热泪盈眶"
+              "zh": "（眼里）噙满泪水"
             },
             {
               "w": "ache",
@@ -1286,14 +1309,14 @@ window.JINAN_PAPERS.push({
             {
               "w": "hang over",
               "pos": "phr.",
-              "zh": "笼罩在……上空"
+              "zh": "笼罩在……心头"
             }
           ]
         },
         {
           "para": 4,
           "en": "She missed her kite dearly.",
-          "zh": "她无比思念她的风筝。",
+          "zh": "她非常想念她的风筝。",
           "words": []
         },
         {
@@ -1316,12 +1339,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As time went on, Emily discovered her connection to the kite wasn't just about the physical object.",
-          "zh": "随着时间推移，埃米莉发现自己与风筝之间的羁绊并不仅仅在于这件物品本身。",
+          "zh": "随着时间推移，埃米莉发现自己与风筝之间的联系并不仅仅在于这件物品本身。",
           "words": [
             {
               "w": "connection",
               "pos": "n.",
-              "zh": "联系；羁绊"
+              "zh": "联系"
             },
             {
               "w": "physical object",
@@ -1333,7 +1356,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It was about the memories she had created while flying it with her family.",
-          "zh": "这份羁绊更在于她和家人一起放风筝时创造的回忆。",
+          "zh": "这份联系更在于她和家人一起放风筝时创造的回忆。",
           "words": []
         },
         {
@@ -1368,7 +1391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She realized that it was normal to lose something we love in our lives.",
-          "zh": "她意识到，人生中失去心爱之物是再正常不过的事。",
+          "zh": "她意识到，人生中失去心爱之物是正常的事。",
           "words": []
         },
         {
@@ -1422,6 +1445,13 @@ window.JINAN_PAPERS.push({
               "by hand 手工；亲手",
               "valuable adj. 珍贵的"
             ]
+          },
+          "stemZh": "那只蝴蝶形风筝对埃米莉来说为什么特别？",
+          "optionsZh": {
+            "A": "它是色彩最斑斓的风筝。",
+            "B": "它是她父亲亲自制作的。",
+            "C": "它是她最好的朋友送的礼物。",
+            "D": "它帮助她轻松地交到新朋友。"
           }
         },
         {
@@ -1456,6 +1486,13 @@ window.JINAN_PAPERS.push({
               "get out of 摆脱；走出",
               "emptiness n. 空虚"
             ]
+          },
+          "stemZh": "下面哪一项帮助埃米莉走出了悲伤？",
+          "optionsZh": {
+            "A": "终于找到她丢失的风筝。",
+            "B": "自己做一只新风筝。",
+            "C": "和家人一起创造甜蜜的新回忆。",
+            "D": "收到一只新的蝴蝶形风筝。"
           }
         },
         {
@@ -1490,6 +1527,13 @@ window.JINAN_PAPERS.push({
               "relieved adj. 释然的；宽慰的",
               "regretful adj. 后悔的"
             ]
+          },
+          "stemZh": "在这个故事中，埃米莉的心情是怎样变化的？",
+          "optionsZh": {
+            "A": "开心—悲伤—激动。",
+            "B": "开心—悲伤—释然。",
+            "C": "惊讶—悲伤—开心。",
+            "D": "悲伤—后悔—开心。"
           }
         },
         {
@@ -1524,6 +1568,13 @@ window.JINAN_PAPERS.push({
               "matter v. 要紧；有重大影响",
               "meaningless adj. 毫无意义的"
             ]
+          },
+          "stemZh": "从这篇短文中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "埃米莉最后不再喜欢放风筝了。",
+            "B": "埃米莉最终明白了人生中真正重要的是什么。",
+            "C": "埃米莉认为丢失的那只风筝没有意义。",
+            "D": "埃米莉的家人给她买了昂贵的风筝。"
           }
         },
         {
@@ -1558,6 +1609,13 @@ window.JINAN_PAPERS.push({
               "let go 放手；释怀",
               "in the present 在当下"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一只丢失的风筝",
+            "B": "一批收藏的风筝",
+            "C": "一个幸福的家庭",
+            "D": "关于放下的一课"
           }
         }
       ],
@@ -1636,7 +1694,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Unlike other organs, the skin acts as a messenger station.",
-          "zh": "与其他器官不同，皮肤就像一个信息中转站。",
+          "zh": "与其他器官不同，皮肤充当着信息中转站。",
           "words": [
             {
               "w": "act as",
@@ -1805,7 +1863,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This shows how clever the human body is, as different senses work together like a team.",
-          "zh": "这表明人体多么聪明，不同的感官就像一支团队一样协同工作。",
+          "zh": "这表明人体多么聪明，因为不同的感官就像一支团队一样协同工作。",
           "words": []
         },
         {
@@ -1871,6 +1929,13 @@ window.JINAN_PAPERS.push({
               "fingertip n. 指尖",
               "sensitive adj. 敏感的"
             ]
+          },
+          "stemZh": "根据短文，身体的哪个部位对触摸最敏感？",
+          "optionsZh": {
+            "A": "脸颊。",
+            "B": "指尖。",
+            "C": "手臂。",
+            "D": "毛发。"
           }
         },
         {
@@ -1909,7 +1974,8 @@ window.JINAN_PAPERS.push({
               "relationship n. 关系",
               "sensitivity n. 灵敏度"
             ]
-          }
+          },
+          "stemZh": "哪一项表示感受器数量（x）与灵敏度（y）之间的关系？"
         },
         {
           "id": "33",
@@ -1943,6 +2009,13 @@ window.JINAN_PAPERS.push({
               "irreplaceable adj. 不可替代的",
               "unique adj. 独一无二的"
             ]
+          },
+          "stemZh": "第 4 段中画线的单词 irreplaceable 可能是什么意思？",
+          "optionsZh": {
+            "A": "无用的。",
+            "B": "危险的。",
+            "C": "独一无二的。",
+            "D": "不舒服的。"
           }
         },
         {
@@ -1977,6 +2050,13 @@ window.JINAN_PAPERS.push({
               "naked eye 肉眼",
               "invisible adj. 看不见的"
             ]
+          },
+          "stemZh": "根据短文，下面哪一项是正确的？",
+          "optionsZh": {
+            "A": "皮肤通过感受器把信息传递给大脑。",
+            "B": "我们皮肤上的汗毛容易看见，而且非常结实。",
+            "C": "盲人只能从自己的听觉中获得帮助。",
+            "D": "皮肤是人体最小的器官。"
           }
         },
         {
@@ -2011,6 +2091,13 @@ window.JINAN_PAPERS.push({
               "appreciate v. 欣赏；体会",
               "function n. 功能"
             ]
+          },
+          "stemZh": "最后一段的主旨是什么？",
+          "optionsZh": {
+            "A": "告诉我们如何保持皮肤健康。",
+            "B": "鼓励我们用感官去享受春天。",
+            "C": "讲解盲文的历史。",
+            "D": "比较春天里的不同感官。"
           }
         }
       ],
@@ -2074,7 +2161,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Even now, we can't open some files (文件) from 20 or 25 years ago.",
-          "zh": "哪怕在今天，我们已经无法打开二十或二十五年前的一些文件了。",
+          "zh": "即使是现在，我们也已经无法打开二十或二十五年前的一些文件了。",
           "words": [
             {
               "w": "file",
@@ -2104,7 +2191,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Technology is changing fast.",
-          "zh": "科技日新月异。",
+          "zh": "科技正在快速变化。",
           "words": []
         },
         {
@@ -2163,7 +2250,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Books, however, are quite easy to keep.",
-          "zh": "然而，纸质书却非常容易保存。",
+          "zh": "然而，纸质书却相当容易保存。",
           "words": []
         },
         {
@@ -2175,7 +2262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If you keep them in a dry and safe place, they will stay safe for a long time.",
-          "zh": "只要把它们存放在干燥安全的地方，就能长久完好地保存下去。",
+          "zh": "如果你把它们存放在干燥安全的地方，它们就能长久完好地保存下去。",
           "words": [
             {
               "w": "dry",
@@ -2211,7 +2298,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's not bad for a book more than 400 years old.",
-          "zh": "对于一部 400 多年前的书而言，这相当了不起。",
+          "zh": "对于一部 400 多年前的书而言，这已经很不错了。",
           "words": []
         },
         {
@@ -2229,7 +2316,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In 2014, a professional group began to raise money to print a famous online encyclopedia into 1,000 books.",
-          "zh": "2014 年，一个专业团队开始筹资，将一部著名的在线百科全书印刷成 1,000 册图书。",
+          "zh": "2014 年，一个专业团队开始筹资，以便把一部著名的在线百科全书印刷成 1,000 册图书。",
           "words": [
             {
               "w": "raise money",
@@ -2246,7 +2333,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This would make sure that even if digital technology fails, the knowledge can still be kept.",
-          "zh": "这样即使数字技术失效，知识也能得以留存。",
+          "zh": "这样就能确保，即使数字技术失效，知识也仍然能保存下来。",
           "words": []
         },
         {
@@ -2269,7 +2356,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "However, future technology might develop and provide new ways to solve the problem of the digital black hole.",
-          "zh": "不过，未来科技也许会继续发展，为解决“数字黑洞”问题提供新办法。",
+          "zh": "不过，未来科技也许会发展，并为解决“数字黑洞”问题提供新办法。",
           "words": []
         },
         {
@@ -2318,6 +2405,13 @@ window.JINAN_PAPERS.push({
               "make comparisons 作比较",
               "list facts 列举事实"
             ]
+          },
+          "stemZh": "作者是怎样开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过举例子。",
+            "B": "通过列举事实。",
+            "C": "通过作比较。",
+            "D": "通过提出问题。"
           }
         },
         {
@@ -2352,6 +2446,13 @@ window.JINAN_PAPERS.push({
               "information loss 信息流失",
               "no longer 不再"
             ]
+          },
+          "stemZh": "第 2 段主要讲的是什么？",
+          "optionsZh": {
+            "A": "音乐播放器正如何发展。",
+            "B": "科技正如何随着时间变化。",
+            "C": "为什么旧机器如今不再被使用。",
+            "D": "为什么科技可能造成信息流失。"
           }
         },
         {
@@ -2386,6 +2487,13 @@ window.JINAN_PAPERS.push({
               "last v. 持续；持久",
               "survive v. 留存；存活"
             ]
+          },
+          "stemZh": "作者为什么提到《本草纲目》？",
+          "optionsZh": {
+            "A": "为了讨论纸质印刷书是如何留存下来的。",
+            "B": "为了表明纸质印刷书能保存很久。",
+            "C": "为了解释保存纸质印刷书的方法。",
+            "D": "为了讲述纸质印刷书的历史。"
           }
         },
         {
@@ -2420,7 +2528,8 @@ window.JINAN_PAPERS.push({
               "feature n. 特征；特点",
               "protect ... from 保护……免受"
             ]
-          }
+          },
+          "stemZh": "根据短文，纸质印刷书有哪些特点？\n① 不需要特殊工具就容易阅读。\n② 能完好地保存几百年。\n③ 容易损坏，变得无法使用。\n④ 能安全地保护信息不流失。"
         },
         {
           "id": "40",
@@ -2454,6 +2563,13 @@ window.JINAN_PAPERS.push({
               "store v. 储存",
               "Time will tell. 时间会给出答案。"
             ]
+          },
+          "stemZh": "作者最可能同意下面哪种说法？",
+          "optionsZh": {
+            "A": "图书馆应该保存更多电子书。",
+            "B": "电子书不如纸质印刷书有价值。",
+            "C": "科技很快就会解决数字黑洞的问题。",
+            "D": "科技仍在寻找更好的方法来保存信息。"
           }
         }
       ],
@@ -2492,7 +2608,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Your memory might just thank you for it.",
-          "zh": "你的记忆力或许正会为此感谢你。"
+          "zh": "你的记忆力说不定真会为此感谢你。"
         },
         {
           "key": "C",
@@ -2524,7 +2640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Is there a way to quickly recall information just before taking an exam?",
-          "zh": "有没有一种方法能在考试前快速回忆起知识？",
+          "zh": "有没有一种方法能在临考前快速回忆起信息？",
           "words": [
             {
               "w": "recall",
@@ -2596,7 +2712,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "All the groups were then asked 20 questions about what they saw in the video.",
-          "zh": "随后所有小组被问及关于视频内容的 20 个问题。",
+          "zh": "随后所有小组都被问了 20 个问题，问的是他们在视频中看到了什么。",
           "words": []
         },
         {
@@ -2614,7 +2730,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This suggests that the link between the concepts of time and space is important on how our minds form memories.",
-          "zh": "这表明时间与空间概念之间的联系对大脑形成记忆至关重要。",
+          "zh": "这表明时间与空间概念之间的联系对大脑如何形成记忆很重要。",
           "words": [
             {
               "w": "concept",
@@ -2650,7 +2766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And walking backward is also good for the rest of our body.",
-          "zh": "倒走对身体其他部位也有好处。",
+          "zh": "而且，倒走对我们身体的其他部位也有好处。",
           "words": []
         },
         {
@@ -2697,7 +2813,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "stressful",
               "pos": "adj.",
-              "zh": "有压力的"
+              "zh": "造成压力的；压力大的"
             }
           ]
         },
@@ -2892,16 +3008,16 @@ window.JINAN_PAPERS.push({
           "zh": "李明：是的，变化很大。我妈妈说这些年新建了许多大楼和道路。",
           "words": [
             {
-              "w": "have been built",
+              "w": "build",
               "pos": "v.",
-              "zh": "已经被建成（现在完成时被动）"
+              "zh": "建造；修建"
             }
           ]
         },
         {
           "para": 5,
           "en": "David: What do you want to be?",
-          "zh": "David：你想成为什么职业？",
+          "zh": "David：你想从事什么职业？",
           "words": []
         },
         {
@@ -2942,7 +3058,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "David: You're so great. [[50|I hope your hometown will be better and better.]]",
-          "zh": "David：你真了不起。祝愿你的家乡越来越好。",
+          "zh": "David：你真了不起。我希望你的家乡会越来越好。",
           "words": [
             {
               "w": "better and better",
@@ -2991,6 +3107,12 @@ window.JINAN_PAPERS.push({
               "after graduation 毕业后",
               "plan n. 计划"
             ]
+          },
+          "optionsZh": {
+            "A": "你有什么计划？",
+            "B": "你喜欢北京吗？",
+            "C": "你的家乡在哪里？",
+            "D": "你的家人怎么样？"
           }
         },
         {
@@ -3024,6 +3146,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "change a lot 变化很大"
             ]
+          },
+          "optionsZh": {
+            "A": "你想念你的朋友们吗？",
+            "B": "你的家乡变化大吗？",
+            "C": "北京更好吗？",
+            "D": "你会多学习一些吗？"
           }
         },
         {
@@ -3058,6 +3186,12 @@ window.JINAN_PAPERS.push({
               "primary school 小学",
               "set up 建立"
             ]
+          },
+          "optionsZh": {
+            "A": "我想当一名医生。",
+            "B": "我想去那里当一名老师。",
+            "C": "我会在一家工厂工作。",
+            "D": "我还不确定。"
           }
         },
         {
@@ -3091,6 +3225,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "achieve one's dream 实现梦想"
             ]
+          },
+          "optionsZh": {
+            "A": "你为什么想当老师？",
+            "B": "你为什么想当医生？",
+            "C": "你为什么喜欢你的家乡？",
+            "D": "你为什么想在那家工厂工作？"
           }
         },
         {
@@ -3124,6 +3264,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "better and better 越来越好"
             ]
+          },
+          "optionsZh": {
+            "A": "我希望你的家乡会越来越好。",
+            "B": "你应该考虑留在北京。",
+            "C": "教书是一份非常有挑战性的工作。",
+            "D": "你的家乡需要更多医生。"
           }
         }
       ],
@@ -3170,7 +3316,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On photo day, I stood at the last line to hide it behind my classmate's back.",
-          "zh": "拍集体照那天，我站在最后一排，把手藏在同学背后。",
+          "zh": "拍集体照那天，我站在最后一排，好把伤疤藏在同学背后。",
           "words": []
         },
         {
@@ -3228,7 +3374,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was asked to cut with [[54|scissors]].",
-          "zh": "我被安排用剪刀剪纸。",
+          "zh": "我被要求用剪刀剪东西。",
           "words": [
             {
               "w": "scissors",
@@ -3270,7 +3416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt embarrassed, ready to pull my hand back [[56|when]] my teacher Mrs. Liu walked over.",
-          "zh": "我尴尬极了，正准备把手缩回去时，刘老师走了过来。",
+          "zh": "我感到很尴尬，正准备把手缩回去时，刘老师走了过来。",
           "words": [
             {
               "w": "embarrassed",
@@ -3294,13 +3440,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She took my hand and said softly, \"Your scar is nothing to be sorry about.",
-          "zh": "她牵起我的手轻声说：“你的伤疤没什么好愧疚的。",
+          "zh": "她牵起我的手轻声说：“你的伤疤没什么好抱歉的。",
           "words": []
         },
         {
           "para": 3,
           "en": "It's your own [[58|mark]].\"",
-          "zh": "它是你独有的印记。”",
+          "zh": "它是你自己的印记。”",
           "words": [
             {
               "w": "mark",
@@ -3312,7 +3458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When you keep hiding it, you spend all your time [[59|worrying about]] what others might think.",
-          "zh": "“当你一直藏着它时，你会把所有时间都花在担心别人怎么想上。",
+          "zh": "“当你一直藏着它时，你会把所有时间都花在担心别人可能会怎么想上。",
           "words": [
             {
               "w": "worry about",
@@ -3330,7 +3476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I didn't fully believe her but I couldn't stop thinking about her words, [[61|wondering]] if I was stopping myself from growing up.",
-          "zh": "我当时并没有完全相信她，却忍不住反复琢磨她的话，思索着自己是不是真的在阻碍自己成长。",
+          "zh": "我当时并没有完全相信她，却忍不住反复琢磨她的话，思索着自己是不是在阻碍自己成长。",
           "words": [
             {
               "w": "wonder",
@@ -3347,7 +3493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Later, when we went to send cards, a grandma held my hand and [[62|praised]] my cards kindly, not noticing my scar.",
-          "zh": "后来我们去送贺卡时，一位老奶奶握着我的手，亲切地夸赞了我的贺卡，根本没有在意我的伤疤。",
+          "zh": "后来我们去送贺卡时，一位老奶奶握着我的手，亲切地夸赞了我的贺卡，没有注意到我的伤疤。",
           "words": [
             {
               "w": "praise",
@@ -3371,7 +3517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At first, I didn't believe anyone would [[63|accept]] it, but slowly I found no one cares.\"",
-          "zh": "起初我不相信有人会接受它，但慢慢地我发现根本没人在意。”",
+          "zh": "起初我不相信有人会接受它，但慢慢地我发现没有人在意。”",
           "words": [
             {
               "w": "accept",
@@ -3389,7 +3535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If she could stop hiding, maybe I could too.",
-          "zh": "既然她能不再遮掩，也许我也可以。",
+          "zh": "如果她能不再遮掩，也许我也可以。",
           "words": []
         },
         {
@@ -3455,7 +3601,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "51",
-          "stem": "51.",
+          "stem": "第 51 空：In P.E. class, I volunteered to record ______ to hide it.",
           "options": [
             {
               "key": "A",
@@ -3485,11 +3631,18 @@ window.JINAN_PAPERS.push({
               "volunteer v. 自愿做",
               "record points 记分"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "命令",
+            "B": "日记",
+            "C": "分数",
+            "D": "想法"
+          },
+          "stemZh": "第 51 空：上体育课时，我主动要求记______来藏住它。"
         },
         {
           "id": "52",
-          "stem": "52.",
+          "stem": "第 52 空：Hiding it became a ______ part of my life.",
           "options": [
             {
               "key": "A",
@@ -3518,11 +3671,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "secret adj. 秘密的；隐秘的"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "隐秘的",
+            "B": "有耐心的",
+            "C": "五颜六色的；丰富多彩的",
+            "D": "著名的；出名的"
+          },
+          "stemZh": "第 52 空：遮掩伤疤成了我生活中______一部分。"
         },
         {
           "id": "53",
-          "stem": "53.",
+          "stem": "第 53 空：Our class made greeting ______ for the elderly.",
           "options": [
             {
               "key": "A",
@@ -3552,11 +3712,18 @@ window.JINAN_PAPERS.push({
               "greeting card 贺卡",
               "the elderly 老年人"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "卡片",
+            "B": "游戏",
+            "C": "计划",
+            "D": "票"
+          },
+          "stemZh": "第 53 空：我们班为老人们制作贺______。"
         },
         {
           "id": "54",
-          "stem": "54.",
+          "stem": "第 54 空：I was asked to cut with ______.",
           "options": [
             {
               "key": "A",
@@ -3585,11 +3752,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "scissors n. 剪刀"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "叉子",
+            "B": "刀",
+            "C": "木棍",
+            "D": "剪刀"
+          },
+          "stemZh": "第 54 空：我被要求用______剪东西。"
         },
         {
           "id": "55",
-          "stem": "55.",
+          "stem": "第 55 空：I tried to hide it, but cut my ______ accidentally.",
           "options": [
             {
               "key": "A",
@@ -3618,11 +3792,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "accidentally adv. 意外地；不小心"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "脚",
+            "B": "头发",
+            "C": "鼻子",
+            "D": "手指"
+          },
+          "stemZh": "第 55 空：我试图遮掩，却不小心剪到了______。"
         },
         {
           "id": "56",
-          "stem": "56.",
+          "stem": "第 56 空：I felt embarrassed, ready to pull my hand back ______ my teacher Mrs. Liu walked over.",
           "options": [
             {
               "key": "A",
@@ -3652,11 +3833,18 @@ window.JINAN_PAPERS.push({
               "pull back 缩回；拉回",
               "walk over 走过来"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "自从",
+            "B": "当……时；就在这时",
+            "C": "除非",
+            "D": "尽管；虽然"
+          },
+          "stemZh": "第 56 空：我感到很尴尬，正准备把手缩回去______，刘老师走了过来。"
         },
         {
           "id": "57",
-          "stem": "57.",
+          "stem": "第 57 空：It seemed she understood why I ______ like that.",
           "options": [
             {
               "key": "A",
@@ -3685,11 +3873,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "behave v. 表现；举止得体"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "交谈",
+            "B": "跳舞",
+            "C": "画画",
+            "D": "表现；举止"
+          },
+          "stemZh": "第 57 空：她似乎明白我为什么会那样______。"
         },
         {
           "id": "58",
-          "stem": "58.",
+          "stem": "第 58 空：It's your own ______.\"",
           "options": [
             {
               "key": "A",
@@ -3719,11 +3914,18 @@ window.JINAN_PAPERS.push({
               "mark n. 印记；痕迹",
               "birthmark n. 胎记"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "印记",
+            "B": "金子",
+            "C": "木头",
+            "D": "光；灯光"
+          },
+          "stemZh": "第 58 空：它是你自己的______。”"
         },
         {
           "id": "59",
-          "stem": "59.",
+          "stem": "第 59 空：\"When you keep hiding it, you spend all your time ______ what others might think.",
           "options": [
             {
               "key": "A",
@@ -3753,11 +3955,18 @@ window.JINAN_PAPERS.push({
               "worry about 担心",
               "deal with 处理"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "嘲笑",
+            "B": "谈论",
+            "C": "处理",
+            "D": "担心"
+          },
+          "stemZh": "第 59 空：“当你一直藏着它时，你会把所有时间都花在______别人可能会怎么想上。"
         },
         {
           "id": "60",
-          "stem": "60.",
+          "stem": "第 60 空：This makes you miss the ______ to grow.\"",
           "options": [
             {
               "key": "A",
@@ -3786,11 +3995,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "miss the chance to do 错过做某事的机会"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "钥匙",
+            "B": "机会",
+            "C": "故事",
+            "D": "人"
+          },
+          "stemZh": "第 60 空：这会让你错过成长的______。”"
         },
         {
           "id": "61",
-          "stem": "61.",
+          "stem": "第 61 空：I didn't fully believe her but I couldn't stop thinking about her words, ______ if I was stopping myself from growing up.",
           "options": [
             {
               "key": "A",
@@ -3820,11 +4036,18 @@ window.JINAN_PAPERS.push({
               "wonder if 琢磨是否；想知道是否",
               "stop ... from doing 阻止……做"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "问；询问",
+            "B": "证明",
+            "C": "思索；想知道",
+            "D": "解释"
+          },
+          "stemZh": "第 61 空：我当时并没有完全相信她，却忍不住反复琢磨她的话，______自己是不是在阻碍自己成长。"
         },
         {
           "id": "62",
-          "stem": "62.",
+          "stem": "第 62 空：Later, when we went to send cards, a grandma held my hand and ______ my cards kindly, not noticing my scar.",
           "options": [
             {
               "key": "A",
@@ -3853,11 +4076,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "praise v. 夸赞；表扬"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "帮助",
+            "B": "推",
+            "C": "夸赞；表扬",
+            "D": "鼓励"
+          },
+          "stemZh": "第 62 空：后来我们去送贺卡时，一位老奶奶握着我的手，亲切地______我的贺卡，没有注意到我的伤疤。"
         },
         {
           "id": "63",
-          "stem": "63.",
+          "stem": "第 63 空：At first, I didn't believe anyone would ______ it, but slowly I found no one cares.\"",
           "options": [
             {
               "key": "A",
@@ -3886,11 +4116,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "accept v. 接受；接纳"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "穿；戴",
+            "B": "接受",
+            "C": "发现",
+            "D": "记住"
+          },
+          "stemZh": "第 63 空：起初我不相信有人会______它，但慢慢地我发现没有人在意。”"
         },
         {
           "id": "64",
-          "stem": "64.",
+          "stem": "第 64 空：I finally understood accepting my scar was ______ what growth meant.",
           "options": [
             {
               "key": "A",
@@ -3919,11 +4156,18 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "exactly adv. 恰好；正是"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "只是；仅仅",
+            "B": "幸运地",
+            "C": "恰恰；正是",
+            "D": "奇怪地"
+          },
+          "stemZh": "第 64 空：我终于明白，接纳自己的伤疤______就是成长的意义。"
         },
         {
           "id": "65",
-          "stem": "65.",
+          "stem": "第 65 空：Real growth isn't about being ______.",
           "options": [
             {
               "key": "A",
@@ -3953,7 +4197,14 @@ window.JINAN_PAPERS.push({
               "perfect adj. 完美的",
               "flaw n. 缺陷；瑕疵"
             ]
-          }
+          },
+          "optionsZh": {
+            "A": "甜美的",
+            "B": "完美无缺的",
+            "C": "幽默的",
+            "D": "迷人的"
+          },
+          "stemZh": "第 65 空：真正的成长并不在于______。"
         }
       ],
       "handout": {
@@ -4016,7 +4267,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This life change had a big influence on his poems.",
-          "zh": "这一生活转变对他的诗歌产生了深远影响。",
+          "zh": "这一生活转变对他的诗歌产生了很大影响。",
           "words": [
             {
               "w": "have an influence on",
@@ -4028,7 +4279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And \"Drinking Wine\" is one of his [[67|most famous]] poems during this period.",
-          "zh": "《饮酒》正是他这一时期最著名的诗篇之一。",
+          "zh": "而《饮酒》是他这一时期最著名的诗篇之一。",
           "words": [
             {
               "w": "period",
@@ -4040,13 +4291,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The poem \"Drinking Wine\" [[68|was written]] after he left his job and started living in the countryside.",
-          "zh": "《饮酒》写于他辞官归隐田园之后。",
+          "zh": "《饮酒》这首诗是在他辞去官职、开始在乡间生活之后写成的。",
           "words": []
         },
         {
           "para": 2,
           "en": "Even though the political situation was not stable (稳定的), he found peace in nature.",
-          "zh": "尽管当时政局动荡不安，他却在自然之中找到了宁静。",
+          "zh": "尽管当时政局不稳定，他却在自然之中找到了宁静。",
           "words": [
             {
               "w": "political",
@@ -4063,7 +4314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The poem shows his pleasure of living close to nature and being happy [[69|with]] a simple life.",
-          "zh": "这首诗展现了他亲近自然、安于简朴生活的愉悦心境。",
+          "zh": "这首诗展现了他亲近自然、满足于简朴生活的愉悦心境。",
           "words": [
             {
               "w": "be happy with",
@@ -4075,7 +4326,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Tao Yuanming's writing style is easy to understand.",
-          "zh": "陶渊明的诗风浅显易懂。",
+          "zh": "陶渊明的写作风格浅显易懂。",
           "words": [
             {
               "w": "writing style",
@@ -4087,13 +4338,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He uses simple words to show deep [[70|ideas]].",
-          "zh": "他善于用质朴的语言表达深邃的思想。",
+          "zh": "他用简单的词语表达深邃的思想。",
           "words": []
         },
         {
           "para": 3,
           "en": "In the poem, he says he [[71|lives]] among people, but he is not bothered by the noise of people and horses.",
-          "zh": "诗中他写自己“结庐在人境”，却不为车马喧嚣所扰。",
+          "zh": "诗中他说自己住在人群之中，却不被人和马的喧闹声打扰（“结庐在人境，而无车马喧”）。",
           "words": [
             {
               "w": "bother",
@@ -4111,7 +4362,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He also writes about picking chrysanthemums beside the fence (栅栏) and enjoying the view of the far-away hills.",
-          "zh": "他还写到“采菊东篱下，悠然见南山”。",
+          "zh": "他还写到在篱笆旁采菊花、欣赏远山的景色（“采菊东篱下，悠然见南山”）。",
           "words": [
             {
               "w": "chrysanthemum",
@@ -4140,7 +4391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At the end of the poem, he says he understands something important, but it's hard [[74|to put]] it into words.",
-          "zh": "在诗的结尾，他说自己领悟了真意，却难以用言语道出（“欲辨已忘言”）。",
+          "zh": "在诗的结尾，他说自己明白了某个重要的道理，但很难用语言把它表达出来（“欲辨已忘言”）。",
           "words": [
             {
               "w": "put ... into words",
@@ -4152,7 +4403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This makes the poem more interesting and leaves readers thinking.",
-          "zh": "这让全诗更具韵味，留给读者无限回味。",
+          "zh": "这让全诗更有意思，也让读者陷入思考。",
           "words": []
         },
         {
@@ -4197,7 +4448,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "live a ... life 过着……的生活"
             ]
-          }
+          },
+          "stemZh": "当时社会动荡混乱，因此他决定到乡间过______宁静的生活。"
         },
         {
           "id": "67",
@@ -4215,7 +4467,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "one of ... ……之一"
             ]
-          }
+          },
+          "stemZh": "而《饮酒》是他这一时期______ (famous) 的诗篇之一。"
         },
         {
           "id": "68",
@@ -4233,7 +4486,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "leave one's job 辞职"
             ]
-          }
+          },
+          "stemZh": "《饮酒》这首诗是在他辞去官职、开始在乡间生活之后______ (write) 的。"
         },
         {
           "id": "69",
@@ -4251,7 +4505,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be happy with 对……感到满意/知足"
             ]
-          }
+          },
+          "stemZh": "这首诗展现了他亲近自然、满足______简朴生活的愉悦心境。"
         },
         {
           "id": "70",
@@ -4269,7 +4524,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "deep ideas 深邃的思想"
             ]
-          }
+          },
+          "stemZh": "他用简单的词语表达深邃的______ (idea)。"
         },
         {
           "id": "71",
@@ -4287,7 +4543,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be bothered by 被……打扰"
             ]
-          }
+          },
+          "stemZh": "诗中他说自己______ (live) 在人群之中，却不被人和马的喧闹声打扰（“结庐在人境，而无车马喧”）。"
         },
         {
           "id": "72",
@@ -4305,7 +4562,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "calm adj. 宁静的；平静的"
             ]
-          }
+          },
+          "stemZh": "这展现了他内心______宁静。"
         },
         {
           "id": "73",
@@ -4323,7 +4581,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "inner peace 内心宁静"
             ]
-          }
+          },
+          "stemZh": "诗中的这些画面流露出______ (he) 内心的平和与喜悦。"
         },
         {
           "id": "74",
@@ -4341,7 +4600,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "put ... into words 用语言表达"
             ]
-          }
+          },
+          "stemZh": "在诗的结尾，他说自己明白了某个重要的道理，但很难用语言把它______ (put) 出来（“欲辨已忘言”）。"
         },
         {
           "id": "75",
@@ -4359,7 +4619,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "touch one's heart 打动某人的心"
             ]
-          }
+          },
+          "stemZh": "它打动了不同时代、不同文化背景______ (people) 心灵。"
         }
       ],
       "handout": {
@@ -4421,7 +4682,8 @@ window.JINAN_PAPERS.push({
               "go to work 去上班",
               "at seven o'clock 在七点整"
             ]
-          }
+          },
+          "stemZh": "A: 保罗什么时候去上班？\nB: ______。"
         },
         {
           "id": "77",
@@ -4451,7 +4713,8 @@ window.JINAN_PAPERS.push({
               "plant trees 植树",
               "since last year 自从去年以来"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 从去年到现在，大约 500 棵树。"
         },
         {
           "id": "78",
@@ -4481,7 +4744,8 @@ window.JINAN_PAPERS.push({
               "Mother's Day 母亲节",
               "celebrate v. 庆祝"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 我会为我妈妈做一顿美味的饭菜。"
         },
         {
           "id": "79",
@@ -4523,7 +4787,8 @@ window.JINAN_PAPERS.push({
               "be ill / sick 生病",
               "have a cold 感冒"
             ]
-          }
+          },
+          "stemZh": "A: 埃里克昨天为什么没去上学？\nB: ______。"
         },
         {
           "id": "80",
@@ -4553,7 +4818,8 @@ window.JINAN_PAPERS.push({
               "cotton n. 棉花；棉布",
               "shirt n. 衬衫"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的。它摸起来很柔软。"
         }
       ],
       "handout": {
@@ -4774,7 +5040,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
-            "zh": "有了更多自由时间，我们尽情享受丰富多彩的户外活动，而不是整天坐在课桌前。",
+            "zh": "有了更多自由时间，我们享受丰富多彩的户外活动，而不是整天坐在课桌前。",
             "pattern": "With ..., we enjoy ... instead of doing ...",
             "note": "介词短语作状语 + instead of doing 对比今昔，简洁有力。"
           },
@@ -4791,7 +5057,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Dear Mark, I'm glad to hear from you and I'd love to tell you about my life during breaks.",
-          "zh": "亲爱的马克：很高兴收到你的来信，我很乐意和你分享我的课间生活。",
+          "zh": "亲爱的马克：很高兴收到你的来信，我很乐意给你讲讲我的课间生活。",
           "words": [
             {
               "w": "hear from",
@@ -4833,7 +5099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
-          "zh": "有了更多自由时间，我们尽情享受丰富多彩的户外活动，而不是整天坐在课桌前。",
+          "zh": "有了更多自由时间，我们享受丰富多彩的户外活动，而不是整天坐在课桌前。",
           "words": [
             {
               "w": "outdoor",

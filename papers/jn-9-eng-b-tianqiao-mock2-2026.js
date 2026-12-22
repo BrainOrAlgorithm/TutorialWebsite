@@ -1403,7 +1403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He has taught himself English for over 40 years and can communicate with foreigners naturally.",
-          "zh": "他自学英语已有 40 多年，能和外国人自然流畅地交流。",
+          "zh": "他自学英语已有 40 多年，能和外国人自然地交流。",
           "words": [
             {
               "w": "teach oneself",
@@ -1905,7 +1905,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"I take such a strong responsibility to let more and more foreign visitors learn about my beautiful country,\" Jiang said.",
-          "zh": "Jiang 说：“我肩负着这样一份强烈的责任，要让越来越多的外国游客了解我美丽的祖国。”",
+          "zh": "Jiang 说：“我有着这样一份强烈的责任感，要让越来越多的外国游客了解我美丽的祖国。”",
           "words": [
             {
               "w": "responsibility",
@@ -2466,7 +2466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The black face shows either a rude and brave character or a fair and selfless personality.",
-          "zh": "黑脸要么表现粗鲁而勇猛的人物，要么表现公正无私的性格。",
+          "zh": "黑脸要么表现粗鲁而勇敢的人物，要么表现公正无私的性格。",
           "words": [
             {
               "w": "either ... or ...",
@@ -2537,14 +2537,14 @@ window.JINAN_PAPERS.push({
             {
               "g": "代词·the former",
               "part": "the former",
-              "note": "the former 指前面提到的两者中的“前者”（粗鲁勇猛的人物），下一句的 the latter 指“后者”（公正无私的性格）。"
+              "note": "the former 指前面提到的两者中的“前者”（粗鲁勇敢的人物），下一句的 the latter 指“后者”（公正无私的性格）。"
             }
           ]
         },
         {
           "para": 4,
           "en": "And a typical character of the latter is Bao Zheng, a fearless and fair official of the Song dynasty.",
-          "zh": "而后者的典型人物是包拯，他是宋朝一位无所畏惧、公正严明的官员。",
+          "zh": "而后者的典型人物是包拯，他是宋朝一位无所畏惧、公正的官员。",
           "words": [
             {
               "w": "the latter",
@@ -2578,7 +2578,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Later, other colors are added, such as purple, symbolizing fairness; yellow used for soldiers, representing bravery; blue, showing a character has a strong personality and is very calculating (攻于心计的).",
-          "zh": "后来，又加入了其他颜色，比如紫色，象征公正；黄色用于士兵，代表勇猛；蓝色，表示人物性格刚强、工于心计。",
+          "zh": "后来，又加入了其他颜色，比如紫色，象征公正；黄色用于士兵，代表勇敢；蓝色，表示人物性格刚强，而且非常工于心计。",
           "words": [
             {
               "w": "add",
@@ -2687,7 +2687,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 颜色的含义",
-          "analysis": "**① 读题**：细节题，问京剧中哪种颜色代表正直（honesty）和忠诚（loyalty），要找把颜色和这两个品质联系起来的句子。\n**② 定位**：第 2 段第 1 句：“Red is usually used to show that a role is honest and loyal (忠诚的).”（红色通常用来表现一个角色正直、忠诚。）同段末句又举例：红色整脸的关羽“known for his loyalty to his emperor, Liu Bei”。\n**③ 推理**：题干名词 honesty and loyalty = 原文形容词 honest and loyal（词性转换）；对应的颜色是 Red → 选项 A“Red.”。\n**④ 排除**：B 项白色：第 3 段说白脸角色“bad in human nature”（本性坏）；C 项黑色：第 4 段说黑脸表现“a rude and brave character or a fair and selfless personality”（粗鲁勇猛或公正无私），文中虽然提到许多角色用红和黑表现勇敢正直，但明确代表“正直、忠诚”的是红色；D 项紫色：末段说紫色“symbolizing fairness”（象征公正），不是忠诚。\n**结论**：代表正直和忠诚的是红色，选 A。官方答案：A。",
+          "analysis": "**① 读题**：细节题，问京剧中哪种颜色代表正直（honesty）和忠诚（loyalty），要找把颜色和这两个品质联系起来的句子。\n**② 定位**：第 2 段第 1 句：“Red is usually used to show that a role is honest and loyal (忠诚的).”（红色通常用来表现一个角色正直、忠诚。）同段末句又举例：红色整脸的关羽“known for his loyalty to his emperor, Liu Bei”。\n**③ 推理**：题干名词 honesty and loyalty = 原文形容词 honest and loyal（词性转换）；对应的颜色是 Red → 选项 A“Red.”。\n**④ 排除**：B 项白色：第 3 段说白脸角色“bad in human nature”（本性坏）；C 项黑色：第 4 段说黑脸表现“a rude and brave character or a fair and selfless personality”（粗鲁勇敢或公正无私），文中虽然提到许多角色用红和黑表现勇敢正直，但明确代表“正直、忠诚”的是红色；D 项紫色：末段说紫色“symbolizing fairness”（象征公正），不是忠诚。\n**结论**：代表正直和忠诚的是红色，选 A。官方答案：A。",
           "handout": {
             "core": "名词 honesty / loyalty ↔ 形容词 honest / loyal，词性转换后原句就是答案。",
             "trap": "C 项黑色也和 honest 一起出现过，但第 2 段首句明确说“红色表现正直、忠诚”。",
@@ -2773,7 +2773,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 写作意图（举例的作用）",
-          "analysis": "**① 读题**：写作意图题，问作者在第 4 段提到张飞的目的，要看张飞在段中充当什么角色。\n**② 定位**：第 4 段第 1、2 句：“The black face shows either a rude and brave character or a fair and selfless personality. Typical characters of the former (前者) are Zhang Fei with a black cross butterfly face of Romance of the Three Kingdoms and Li Kui of Water Margin.”（黑脸要么表现粗鲁勇猛的人物，要么表现公正无私的性格。前者的典型人物是《三国演义》中画着黑色十字蝴蝶脸的张飞和《水浒传》中的李逵。）\n**③ 推理**：本段首句是主题句，讲黑脸代表什么；第 2 句用 Typical characters of the former（前者的典型人物）引出张飞，说明张飞是“粗鲁勇猛”这一类黑脸的例子 → 举张飞的例子是为了解释黑脸的含义，选项 C“To explain what a black face stands for.”。\n**④ 排除**：A 项“说明张飞有多勇敢”：段落的话题是黑脸，不是张飞本人，提到他的勇猛是为了说明黑脸，A 项把例子当成了目的；B 项“介绍一位古代名将”、D 项“讲三国故事”：文中没有介绍张飞的生平或任何故事，只提到他的脸谱。\n**结论**：提到张飞是为了解释黑脸的含义，选 C。官方答案：C。",
+          "analysis": "**① 读题**：写作意图题，问作者在第 4 段提到张飞的目的，要看张飞在段中充当什么角色。\n**② 定位**：第 4 段第 1、2 句：“The black face shows either a rude and brave character or a fair and selfless personality. Typical characters of the former (前者) are Zhang Fei with a black cross butterfly face of Romance of the Three Kingdoms and Li Kui of Water Margin.”（黑脸要么表现粗鲁而勇敢的人物，要么表现公正无私的性格。前者的典型人物是《三国演义》中画着黑色十字蝴蝶脸的张飞和《水浒传》中的李逵。）\n**③ 推理**：本段首句是主题句，讲黑脸代表什么；第 2 句用 Typical characters of the former（前者的典型人物）引出张飞，说明张飞是“粗鲁勇敢”这一类黑脸的例子 → 举张飞的例子是为了解释黑脸的含义，选项 C“To explain what a black face stands for.”。\n**④ 排除**：A 项“说明张飞有多勇敢”：段落的话题是黑脸，不是张飞本人，提到他的勇敢是为了说明黑脸，A 项把例子当成了目的；B 项“介绍一位古代名将”、D 项“讲三国故事”：文中没有介绍张飞的生平或任何故事，只提到他的脸谱。\n**结论**：提到张飞是为了解释黑脸的含义，选 C。官方答案：C。",
           "handout": {
             "core": "举例的作用 = 证明所在段的主题句：本段主题句讲黑脸的含义。",
             "trap": "A 项把“例子本身的特点”当成了“举例的目的”。",
@@ -2882,7 +2882,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "C篇 文化说明文 · 京剧脸谱颜色含义解题讲义",
         "corePoints": [
-          "总分结构：第 1 段总起（脸谱用不同颜色表现不同人物，最初只有红、白、黑）→ 第 2 段红色（正直忠诚，关羽）→ 第 3 段白色（本性坏，曹操、秦桧）→ 第 4 段黑色（粗鲁勇猛的张飞、李逵 / 公正无私的包拯）→ 第 5 段后加的紫、黄、蓝。",
+          "总分结构：第 1 段总起（脸谱用不同颜色表现不同人物，最初只有红、白、黑）→ 第 2 段红色（正直忠诚，关羽）→ 第 3 段白色（本性坏，曹操、秦桧）→ 第 4 段黑色（粗鲁勇敢的张飞、李逵 / 公正无私的包拯）→ 第 5 段后加的紫、黄、蓝。",
           "颜色与品质一一对应：红 = honest and loyal；白 = bad in human nature；黑 = rude and brave / fair and selfless；紫 = fairness；黄 = bravery；蓝 = strong personality, calculating。",
           "填人物推断题综合三条线索：脸谱颜色 + 时代（the Three Kingdoms）+ 品质（powerful but cruel），再结合配图中曹操的白色脸谱。",
           "举例目的题：例子是为所在段的主题句服务的（张飞 → 说明黑脸的含义）。",
@@ -3457,7 +3457,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The scientists report that the greenish light was about 10 times brighter than in earlier glowing plants.",
-          "zh": "科学家们报告称，这种淡绿色的光比早期发光植物的光亮了大约 10 倍。",
+          "zh": "科学家们报告称，这种淡绿色的光比早期发光植物发出的光要亮大约 10 倍。",
           "words": [
             {
               "w": "report",
@@ -4235,7 +4235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This is especially helpful for people who often feel worried or keep thinking about problems.",
-          "zh": "这对那些常常感到忧虑或者总在想问题的人尤其有帮助。",
+          "zh": "这对那些常常感到忧虑或者总是想着各种问题的人尤其有帮助。",
           "words": [
             {
               "w": "especially",
@@ -4771,7 +4771,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "David: Fantastic! [[49|Did they spread abroad later?]]",
-          "zh": "David：太神奇了！后来它们传到国外了吗？",
+          "zh": "David：太棒了！后来它们传到国外了吗？",
           "words": [
             {
               "w": "fantastic",
@@ -5014,7 +5014,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "补全对话 · 根据答语反推问句（传播）",
-          "analysis": "**① 空格位置**：David 的一轮话，接在感叹“Fantastic!”之后，是一个问句；讲解员用“Yes.”来回答。\n**② 线索**：空后讲解员回答：“Yes. They reached Europe through the Maritime Silk Road in the 15th century.”（是的。15 世纪时，它们经由海上丝绸之路传到了欧洲。）Yes 说明问句是一般疑问句；reached Europe（传到欧洲）说明问的是牙刷有没有传到国外。\n**③ 代入验证**：放入 C 项：“David: Fantastic! Did they spread abroad later? Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.”（太神奇了！后来它们传到国外了吗？——是的，15 世纪经海上丝绸之路传到了欧洲。）spread abroad（传到国外）= reached Europe，later（后来）与 in the 15th century 对应。\n**④ 排除**：A 项“它们是银刷子吗”：前文已说牙刷柄是骨头或竹子做的，而且答语没有谈材料；B 项是特殊疑问句，不能用 Yes 回答；D 项“我该选哪一把”也是特殊疑问句，而且与答语无关。\n**结论**：答语讲牙刷传到欧洲，问句是“后来传到国外了吗”，选 C。官方答案：C。",
+          "analysis": "**① 空格位置**：David 的一轮话，接在感叹“Fantastic!”之后，是一个问句；讲解员用“Yes.”来回答。\n**② 线索**：空后讲解员回答：“Yes. They reached Europe through the Maritime Silk Road in the 15th century.”（是的。15 世纪时，它们经由海上丝绸之路传到了欧洲。）Yes 说明问句是一般疑问句；reached Europe（传到欧洲）说明问的是牙刷有没有传到国外。\n**③ 代入验证**：放入 C 项：“David: Fantastic! Did they spread abroad later? Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.”（太棒了！后来它们传到国外了吗？——是的，15 世纪经海上丝绸之路传到了欧洲。）spread abroad（传到国外）= reached Europe，later（后来）与 in the 15th century 对应。\n**④ 排除**：A 项“它们是银刷子吗”：前文已说牙刷柄是骨头或竹子做的，而且答语没有谈材料；B 项是特殊疑问句，不能用 Yes 回答；D 项“我该选哪一把”也是特殊疑问句，而且与答语无关。\n**结论**：答语讲牙刷传到欧洲，问句是“后来传到国外了吗”，选 C。官方答案：C。",
           "handout": {
             "core": "答语 Yes + reached Europe → 一般疑问句问“传到国外了吗”。",
             "trap": "B、D 是特殊疑问句，不能用 Yes / No 回答。",
@@ -5025,7 +5025,7 @@ window.JINAN_PAPERS.push({
               "the Maritime Silk Road 海上丝绸之路"
             ]
           },
-          "stemZh": "补全第 49 处对话：David：太神奇了！______ —— 讲解员：是的。15 世纪时，它们经由海上丝绸之路传到了欧洲。",
+          "stemZh": "补全第 49 处对话：David：太棒了！______ —— 讲解员：是的。15 世纪时，它们经由海上丝绸之路传到了欧洲。",
           "optionsZh": {
             "A": "它们是银刷子吗？",
             "B": "它们是用来做什么的？",
@@ -5154,7 +5154,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Though [[51|successful]], he was often troubled by endless challenges.",
-          "zh": "虽然事业有成，他却常常被无穷无尽的难题所困扰。",
+          "zh": "虽然事业有成，他却常常被无穷无尽的挑战所困扰。",
           "words": [
             {
               "w": "successful",
@@ -5186,7 +5186,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "被动语态·一般过去时",
               "part": "was often troubled by endless challenges",
-              "note": "was + 过去分词是一般过去时的被动：他“被”难题困扰，by 引出动作的执行者 endless challenges。"
+              "note": "was + 过去分词是一般过去时的被动：他“被”挑战困扰，by 引出动作的执行者 endless challenges。"
             }
           ]
         },
@@ -5485,7 +5485,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, [[60|if]] you had come back later, you would have seen that some of the camels, even though they didn't sit at first, finally sat down on their own,\" the old man said.",
-          "zh": "不过，如果你后来再回来看看，你就会发现，有些骆驼虽然一开始没坐下，最后还是自己坐下了。”老人说道。",
+          "zh": "不过，如果你后来回来过，你就会发现，有些骆驼虽然一开始没坐下，最后还是自己坐下了。”老人说道。",
           "words": [
             {
               "w": "however",
@@ -5512,7 +5512,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "虚拟语气",
               "part": "if you had come back later, you would have seen",
-              "note": "第 60 空：从句用 had come，主句用 would have seen，是与过去事实相反的假设（James 当时并没有再回来看），所以用 if（如果）。初中只要求能看懂这种结构。"
+              "note": "第 60 空：从句用 had come，主句用 would have seen，是与过去事实相反的假设（James 当时并没有回来过），所以用 if（如果）。初中只要求能看懂这种结构。"
             },
             {
               "g": "让步状语从句·even though",
@@ -5621,7 +5621,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "James felt a sense of understanding.",
-          "zh": "James 有了一种豁然开朗的感觉。",
+          "zh": "James 有了一种想明白了的感觉。",
           "words": [
             {
               "w": "a sense of",
@@ -5685,7 +5685,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 让步关系（Though）",
-          "analysis": "**① 语境**：开头介绍主人公 James：他住在沙漠村庄附近，是一位“wealthy yet unhappy young businessman”（富有却不快乐的年轻商人）。本句说他虽然……，却常常被无穷无尽的难题困扰。\n**② 空格要求**：Though 引导让步，前后意思相反：后半句“he was often troubled by endless challenges”是消极的，空格应是积极的形容词；而且要与上一句 wealthy（富有的）、businessman（商人）相呼应。\n**③ 逐项辨析**：A. careful 细心的；B. helpful 有帮助的；C. thankful 感激的；D. successful 成功的。只有 D 能概括一个富有商人的状况，并与“被难题困扰”构成让步关系；A、B、C 都与 wealthy businessman 没有联系。\n**④ 代入验证**：Though successful, he was often troubled by endless challenges.（虽然事业有成，他却常常被无穷无尽的难题所困扰。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：开头介绍主人公 James：他住在沙漠村庄附近，是一位“wealthy yet unhappy young businessman”（富有却不快乐的年轻商人）。本句说他虽然……，却常常被无穷无尽的挑战困扰。\n**② 空格要求**：Though 引导让步，前后意思相反：后半句“he was often troubled by endless challenges”是消极的，空格应是积极的形容词；而且要与上一句 wealthy（富有的）、businessman（商人）相呼应。\n**③ 逐项辨析**：A. careful 细心的；B. helpful 有帮助的；C. thankful 感激的；D. successful 成功的。只有 D 能概括一个富有商人的状况，并与“被挑战困扰”构成让步关系；A、B、C 都与 wealthy businessman 没有联系。\n**④ 代入验证**：Though successful, he was often troubled by endless challenges.（虽然事业有成，他却常常被无穷无尽的挑战所困扰。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "Though 前后意思相反；wealthy businessman → successful。",
             "trap": "Though successful 是省略结构，相当于 Though he was successful。",
@@ -5695,7 +5695,7 @@ window.JINAN_PAPERS.push({
               "be troubled by 被……困扰"
             ]
           },
-          "stemZh": "第 51 空：虽然______，他却常常被无穷无尽的难题所困扰。",
+          "stemZh": "第 51 空：虽然______，他却常常被无穷无尽的挑战所困扰。",
           "optionsZh": {
             "A": "细心的；小心的",
             "B": "乐于助人的；有帮助的",
@@ -5908,7 +5908,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 56 空：无论我怎么努力，我都______让所有的骆驼一起坐下。",
           "optionsZh": {
-            "A": "禁止；一定不（must not 的缩写）",
+            "A": "禁止；不许（must not 的缩写）",
             "B": "不会；不愿（would not 的缩写）",
             "C": "不能；没能（could not 的缩写）",
             "D": "不应该（should not 的缩写）"
@@ -6065,7 +6065,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "连词辨析 · 与过去事实相反的虚拟条件句",
-          "analysis": "**① 语境**：老人接着说：不过，……你后来再回来看，你就会发现有些骆驼虽然一开始没坐下，最后还是自己坐下了。事实上 James 后来并没有回去看。\n**② 空格要求**：从句用 had come back（过去完成时），主句用 would have seen（would have done），这是“与过去事实相反”的虚拟条件句，固定用 if 引导。\n**③ 逐项辨析**：A. though 虽然，表让步；B. if 如果，表条件，与 would have seen 构成虚拟语气；C. until 直到；D. while 当……时 / 而。虚拟条件句的结构“If + had done, 主语 + would have done”只能用 if，只有 B 合适。\n**④ 代入验证**：However, if you had come back later, you would have seen that some of the camels ... finally sat down on their own.（不过，如果你后来再回来看看，你就会发现，有些骆驼虽然一开始没坐下，最后还是自己坐下了。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：老人接着说：不过，……你后来回来过，你就会发现有些骆驼虽然一开始没坐下，最后还是自己坐下了。事实上 James 后来并没有回去看。\n**② 空格要求**：从句用 had come back（过去完成时），主句用 would have seen（would have done），这是“与过去事实相反”的虚拟条件句，固定用 if 引导。\n**③ 逐项辨析**：A. though 虽然，表让步；B. if 如果，表条件，与 would have seen 构成虚拟语气；C. until 直到；D. while 当……时 / 而。虚拟条件句的结构“If + had done, 主语 + would have done”只能用 if，只有 B 合适。\n**④ 代入验证**：However, if you had come back later, you would have seen that some of the camels ... finally sat down on their own.（不过，如果你后来回来过，你就会发现，有些骆驼虽然一开始没坐下，最后还是自己坐下了。）\n**结论**：官方答案：B。",
           "handout": {
             "core": "If + had done, ... would have done：与过去事实相反的假设。",
             "trap": "A 项 though 只表示让步，不能和 would have seen 构成虚拟条件句。",
@@ -6076,7 +6076,7 @@ window.JINAN_PAPERS.push({
               "finally adv. 最后"
             ]
           },
-          "stemZh": "第 60 空：不过，______你后来再回来看看，你就会发现有些骆驼……最后还是自己坐下了。",
+          "stemZh": "第 60 空：不过，______你后来回来过，你就会发现有些骆驼……最后还是自己坐下了。",
           "optionsZh": {
             "A": "虽然",
             "B": "如果",
@@ -6278,7 +6278,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "名词辨析 · 首尾呼应（challenges）",
-          "analysis": "**① 语境**：James 有所领悟，这彻底改变了他面对生活中……的方式。\n**② 空格要求**：动词 faced（面对）的宾语应是困难一类的事物；第 1 段说 James“was often troubled by endless challenges”（常被无尽的难题困扰），结尾应与开头呼应。\n**③ 逐项辨析**：A. beauty 美；B. chances 机会；C. treasure 财富；宝藏；D. challenges 挑战；难题。face challenges（面对挑战）是常见搭配，而且与第 1 段 endless challenges 首尾呼应，全文讲的正是如何面对难题。只有 D 合适。\n**④ 代入验证**：It completely changed the way he faced life's challenges.（这彻底改变了他面对生活中种种挑战的方式。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：James 有所领悟，这彻底改变了他面对生活中……的方式。\n**② 空格要求**：动词 faced（面对）的宾语应是困难一类的事物；第 1 段说 James“was often troubled by endless challenges”（常被无穷无尽的挑战困扰），结尾应与开头呼应。\n**③ 逐项辨析**：A. beauty 美；B. chances 机会；C. treasure 财富；宝藏；D. challenges 挑战；难题。face challenges（面对挑战）是常见搭配，而且与第 1 段 endless challenges 首尾呼应，全文讲的正是如何面对挑战。只有 D 合适。\n**④ 代入验证**：It completely changed the way he faced life's challenges.（这彻底改变了他面对生活中种种挑战的方式。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "首尾呼应：开头 endless challenges → 结尾 life's challenges。",
             "trap": "B 项 chances 是积极的事物，人们通常说 take / seize chances，而不是 face chances。",
@@ -6300,7 +6300,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "完形填空《智者与 100 头骆驼》· 寓言类记叙文解题讲义",
         "corePoints": [
-          "故事线：James 事业成功却被难题困扰（51、52）→ 求智者让烦恼消失（53）→ 智者先让他照看骆驼一夜（54）→ 骆驼怎么也坐不齐（55–57）→ 智者解释三种骆驼（58–60）→ James 点头认同（61）→ 问题就像骆驼，有的问题交给时间（62–64）→ James 改变了面对挑战的方式（65）。",
+          "故事线：James 事业成功却被挑战困扰（51、52）→ 求智者让烦恼消失（53）→ 智者先让他照看骆驼一夜（54）→ 骆驼怎么也坐不齐（55–57）→ 智者解释三种骆驼（58–60）→ James 点头认同（61）→ 问题就像骆驼，有的问题交给时间（62–64）→ James 改变了面对挑战的方式（65）。",
           "类比是本文的核心：三种骆驼（自己坐下 / 费点力才坐下 / 费大力也不坐）↔ 三种问题（自行解决 / 努力后解决 / 尽力也解决不了）。62 空 camels、59 空 effort、64 空 themselves 都能从这组对应中找到依据。",
           "原词复现与首尾呼应：effort（59 ↔ great effort、put in some effort）；challenges（65 ↔ 第 1 段 endless challenges）；on their own / by themselves（64）。",
           "语法类空格：连词看逻辑（Though 让步、but 转折）；if + had done, would have done 是与过去事实相反的虚拟条件句（60）；反身代词与主语一致（64）；couldn't 表示过去没能做到（56）。",
@@ -6560,7 +6560,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On platforms, they can find almost anything in good condition at much [[71|lower]] prices.",
-          "zh": "在（二手交易）平台上，他们几乎可以用低得多的价格买到任何成色良好的东西。",
+          "zh": "在（二手交易）平台上，他们能以低得多的价格找到几乎任何成色良好的东西。",
           "words": [
             {
               "w": "platform",
@@ -6848,7 +6848,8 @@ window.JINAN_PAPERS.push({
               "seldom adv. 很少",
               "full price 全价"
             ]
-          }
+          },
+          "stemZh": "第 66 空：下班后在外面______ (eat) 时，他很少付全价。"
         },
         {
           "id": "67",
@@ -6868,7 +6869,8 @@ window.JINAN_PAPERS.push({
               "cost v. 花费；价钱为",
               "too much 太多"
             ]
-          }
+          },
+          "stemZh": "第 67 空：上周，他需要______电动自行车上班，但新车太贵了。"
         },
         {
           "id": "68",
@@ -6888,7 +6890,8 @@ window.JINAN_PAPERS.push({
               "used adj. 二手的",
               "quarter n. 四分之一"
             ]
-          }
+          },
+          "stemZh": "第 68 空：______ (end) 他在闲鱼上买了一辆不错的二手电动自行车——价格只有新车的四分之一。"
         },
         {
           "id": "69",
@@ -6908,7 +6911,8 @@ window.JINAN_PAPERS.push({
               "grow v. 变得（grow + adj.）",
               "spender n. 花钱的人"
             ]
-          }
+          },
+          "stemZh": "第 69 空：……而且这一趋势如今______ (grow) 越来越强。"
         },
         {
           "id": "70",
@@ -6928,7 +6932,8 @@ window.JINAN_PAPERS.push({
               "money-saving adj. 省钱的",
               "secret n. 秘诀；秘密"
             ]
-          }
+          },
+          "stemZh": "第 70 空：购买二手物品是______ (they) 第一个省钱秘诀。"
         },
         {
           "id": "71",
@@ -6939,7 +6944,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 比较级（much + 比较级）",
-          "analysis": "**① 句子结构**：主语 they，谓语 can find，宾语 almost anything，in good condition 修饰 anything，at much ___ prices 是介词短语作状语（以……的价格）。\n**② 判断形式**：空格前有 much，much 可以修饰比较级，表示“……得多”；这里是把二手平台的价格与新品价格作比较（前文买二手电动自行车只花了新车价格的四分之一），所以要用比较级。\n**③ 得出答案**：low → 比较级 → lower（单音节词直接加 -er）。\n**④ 代入验证**：On platforms, they can find almost anything in good condition at much lower prices.（在平台上，他们几乎可以用低得多的价格买到任何成色良好的东西。）\n**结论**：官方答案：lower。",
+          "analysis": "**① 句子结构**：主语 they，谓语 can find，宾语 almost anything，in good condition 修饰 anything，at much ___ prices 是介词短语作状语（以……的价格）。\n**② 判断形式**：空格前有 much，much 可以修饰比较级，表示“……得多”；这里是把二手平台的价格与新品价格作比较（前文买二手电动自行车只花了新车价格的四分之一），所以要用比较级。\n**③ 得出答案**：low → 比较级 → lower（单音节词直接加 -er）。\n**④ 代入验证**：On platforms, they can find almost anything in good condition at much lower prices.（在平台上，他们能以低得多的价格找到几乎任何成色良好的东西。）\n**结论**：官方答案：lower。",
           "handout": {
             "core": "much / far / even / a little + 比较级。",
             "trap": "不要写成 lowest：much 修饰比较级，不修饰最高级；也不能写原级 low。",
@@ -6948,7 +6953,8 @@ window.JINAN_PAPERS.push({
               "in good condition 状况良好",
               "price n. 价格"
             ]
-          }
+          },
+          "stemZh": "第 71 空：在（二手交易）平台上，他们能以______ (low) 得多的价格找到几乎任何成色良好的东西。"
         },
         {
           "id": "72",
@@ -6968,7 +6974,8 @@ window.JINAN_PAPERS.push({
               "environment n. 环境",
               "not only ... but also ... 不仅……而且……"
             ]
-          }
+          },
+          "stemZh": "第 72 空：这样做不仅能省钱，而且______环境也有好处。"
         },
         {
           "id": "73",
@@ -6988,7 +6995,8 @@ window.JINAN_PAPERS.push({
               "be good at 擅长",
               "discount n. 折扣"
             ]
-          }
+          },
+          "stemZh": "第 73 空：他们擅长用手机应用______ (find) 食品、衣服、日常服务等方面的折扣。"
         },
         {
           "id": "74",
@@ -7008,7 +7016,8 @@ window.JINAN_PAPERS.push({
               "save for 为……存钱",
               "even adv. 甚至"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……比如学习新______ (skill)、旅行，甚至为将来存钱。"
         },
         {
           "id": "75",
@@ -7028,7 +7037,8 @@ window.JINAN_PAPERS.push({
               "mean adj. 吝啬的；小气的",
               "make a choice 做出选择"
             ]
-          }
+          },
+          "stemZh": "第 75 空：对这些年轻人来说，花钱______ (care) 并不是小气。"
         }
       ],
       "handout": {
@@ -7102,7 +7112,8 @@ window.JINAN_PAPERS.push({
               "table tennis 乒乓球",
               "schoolbag n. 书包"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的。它在我的书包里。"
         },
         {
           "id": "77",
@@ -7155,7 +7166,8 @@ window.JINAN_PAPERS.push({
               "mall n. 购物中心",
               "on the third floor 在三楼"
             ]
-          }
+          },
+          "stemZh": "A: 打扰一下。______？\nB: 是的，有。它在三楼。"
         },
         {
           "id": "78",
@@ -7191,7 +7203,8 @@ window.JINAN_PAPERS.push({
               "ice skating 滑冰",
               "begin to rain 开始下雨"
             ]
-          }
+          },
+          "stemZh": "A: 开始下雨的时候，Tom 正在做什么？\nB: ______。"
         },
         {
           "id": "79",
@@ -7227,7 +7240,8 @@ window.JINAN_PAPERS.push({
               "ever adv. 曾经",
               "park n. 公园"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的。它真的很漂亮！"
         },
         {
           "id": "80",
@@ -7262,7 +7276,8 @@ window.JINAN_PAPERS.push({
               "draw v. 画（drew, drawn）",
               "painting n. 画；绘画"
             ]
-          }
+          },
+          "stemZh": "A: 关于这幅画，你知道些什么？\nB: ______。"
         }
       ],
       "handout": {
@@ -7517,7 +7532,7 @@ window.JINAN_PAPERS.push({
             "zh": "浪费",
             "note": "waste time / money；也可作名词：a waste of time",
             "inEssay": "we may easily waste time",
-            "inEssayZh": "我们很容易浪费时间"
+            "inEssayZh": "我们可能很容易浪费时间"
           },
           {
             "w": "plan",
@@ -7613,7 +7628,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Without a plan, we may easily waste time.",
-            "zh": "如果没有计划，我们很容易浪费时间。",
+            "zh": "如果没有计划，我们可能很容易浪费时间。",
             "pattern": "Without + 名词, 主语 + may / will / can't …",
             "note": "从反面说明重要性，比只说“很重要”更有力。迁移：Without enough sleep, we can't study well."
           },
@@ -7644,7 +7659,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Make It a Good Day",
-          "zh": "让每一天都成为美好的一天",
+          "zh": "让这一天成为美好的一天",
           "words": []
         },
         {
@@ -7701,7 +7716,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Without a plan, we may easily waste time.",
-          "zh": "如果没有计划，我们很容易浪费时间。",
+          "zh": "如果没有计划，我们可能很容易浪费时间。",
           "words": [
             {
               "w": "without",
