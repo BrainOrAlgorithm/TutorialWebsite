@@ -86,7 +86,7 @@ def check(it, root):
         h2 = asr(MEDIUM, x); ok2, near2 = judge(it["text"], h2, word); hs.append(h2)
         by = "both" if ok and ok2 else "medium" if ok2 else "small" if ok else ""; near = min(near, near2) if word else near2
         ok = (ok and ok2) if word else ok2
-    _, said, weak, extra = phon.compare(path, it["ps"]); df = phon.differences(it["ps"], weak, extra); few = phon.differences(it["ps"], weak, extra, -2.5)
+    _, said, weak, extra = phon.compare(path, it["ps"]); df = phon.differences(it["ps"], weak, extra, said=said); few = phon.differences(it["ps"], weak, extra, -2.5, said)
     if not ok and not df: by = "phones"
     return {"kind": it["kind"], "key": it["key"], "text": it["text"], "ps": it["ps"], "ok": bool(ok and not df and not bad), "heard": bool(ok), "by": by, "near": near, "asr": hs, "said": said, "diff": df,
             "weak": round(-sum(x[4] for x in few), 1), "bad": bad, **m}

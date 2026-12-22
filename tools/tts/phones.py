@@ -18,12 +18,13 @@ VOWEL = set("AIOWYiuɑɔəɐʌᵊᵻɜɪʊæɛ")
 # 下面的表：哪些差别是正常的（弱读、连读、同一个音的不同写法），不算读错
 DIPH = {'aɪ','eɪ','oʊ','aʊ','ɔɪ','aɪɚ','ɔː','ɑː','oːɹ','ɑːɹ'}
 SCH = {'ə','ɪ','ᵻ','ɐ','ʌ','ɚ','ʊ','ɨ','ɛ','i','iː','əl','n̩','uː','ɜː'}
-NEARV = {'æ':{'ɛ','a','eə','æː','ɛː','ɐ'},'ɑ':{'ʌ','ɔ','a','ɑ','ɒ','ɐ','aː','ɑːɹ','aʊ','oʊ'},'ɔ':{'ɑ','ʌ','a','oʊ','ɒ','ɑːɹ','ɔːɹ','oː','o','aʊ','ɐ'},'ʌ':{'ɑː','a','ɑ','ɔ','ʊ','ɔː','ɜː','ɛ','æ'},'ɪ':{'iː','ə','ɛ','ʏ','ɨ','e','y'},'ɛ':{'æ','ɪ','eɪ','e','ɛɹ','ʌ','ə','eə'},'i':{'ɪ','ɨ','iə','iːː','e','eɪ','ᵻ'},'u':{'ʉ','ʊ','y','o','oʊ','uːɜ','ɯ','ə','yː'},'ʊ':{'ə','u','ʌ','ɔ','o','ɔː','oʊ','uː','ɜː','ɯ'},
+NEARV = {'ə':{'ɛ','ʌ','a','ɐ','æ'},'æ':{'ɛ','a','eə','æː','ɛː','ɐ'},'ɑ':{'ʌ','ɔ','a','ɑ','ɒ','ɐ','aː','ɑːɹ','aʊ','oʊ'},'ɔ':{'ɑ','ʌ','a','oʊ','ɒ','ɑːɹ','ɔːɹ','oː','o','aʊ','ɐ'},'ʌ':{'ɑː','a','ɑ','ɔ','ʊ','ɔː','ɜː','ɛ','æ'},'ɪ':{'iː','ə','ɛ','ʏ','ɨ','e','y'},'ɛ':{'æ','ɪ','eɪ','e','ɛɹ','ʌ','ə','eə'},'i':{'ɪ','ɨ','iə','iːː','e','eɪ','ᵻ'},'u':{'ʉ','ʊ','y','o','oʊ','uːɜ','ɯ','ə','yː'},'ʊ':{'ə','u','ʌ','ɔ','o','ɔː','oʊ','uː','ɜː','ɯ'},
  'A':{'ɛ','e','eː','ei','ɛɪ','iː','eɪɪ','ɪ','ej','æ','ei5'},'O':{'ɔː','o','oː','ou','əʊ','ʊ','aʊ','ɔ','ɑu5','ou5','uː','ɔːɹ','oːɹ','əl'},'I':{'a','ɑ','ai','ɑː','ai5','aː','æ','aɪɪ'},'W':{'æ','ɑː','a','au','ɑu5','aː','ɑːɹ','æʊ','ʌ','oʊ','au5','ɔː','aʊɚ'},'Y':{'oːɹ','oɪ','ɔːɹ','oi','ɔ','ɔː','oʊ','ʊɹ'},
  'ɜɹ':{'ɹ','ɔːɹ','ɛɹ','ʊɹ','ɜ','ʌ','ɑːɹ','ɚ','ə'},'ɜ':{'ɹ','ə','ʌ','ɚ','ɛ'},'əɹ':{'ɹ','ɜː'},'ɑɹ':{'ɑː','ɔːɹ','aː','aʊɚ','ɑ','ʌ','ɹ','a','oːɹ'},'ɔɹ':{'ɔː','oʊ','ɔ','o','oː','ɹ','ɑːɹ','ʊɹ'},'ɛɹ':{'ɛ','ɹ','æ','eə','eɪ','ɪɹ','ɛː','ɜː'},'ɪɹ':{'iː','ɪ','iə','ɹ','ɚ','ʊɹ','ɜː','ɛɹ','i'},'ʊɹ':{'ʊ','uː','ɹ','ɜː','oː'}}
 NEARC = {'t':{'d','ɾ','ʔ','r','th','t.','ɖ','t̪','ʈ'},'T':{'d','ɾ','ʔ','r','t','th'},'d':{'t','ɾ','ð','ɖ','r','d̪','tʰ','d.'},'ð':{'d','θ','ɾ','l','n','z','v','d̪','s'},'θ':{'ð','f','s','t','t̪'},'z':{'s','ʒ','z.','s.','ʃ'},'s':{'z','ʃ','s.','ts','θ','sː','ɕ'},'v':{'f','β','ʋ','b','w','ð'},'f':{'v','θ','p'},'ŋ':{'n','ɲ','m'},'n':{'ŋ','m','ɲ','n.','ɾ','ɳ'},'ɡ':{'k','ɣ','g'},'k':{'ɡ','kh','x','q','k.'},'b':{'p','β','v'},'p':{'b','ph','f'},
  'ʤ':{'tʃ','d','ʒ','dʑ','ts.','tɕ','dʒː','dz'},'ʧ':{'ʃ','dʒ','tɕ','ts.h','t','ts.','tɕh','tʃh','tʃː'},'ʃ':{'s','ʒ','tʃ','s.','ɕ','ʂ'},'ʒ':{'dʒ','ʃ','z','z.'},'w':{'ʊ','uː','v','l','u','ʍ','hw'},'j':{'i','iː','ɪ','dʒ','ʝ','ʲ'},'l':{'əl','ɫ','w','oʊ','ʊ','ɹ','lː','ʎ','ɔː'},'ɹ':{'ɚ','r','w','ɾ','ɐ','ɻ','ə','ɜː'},'h':{'x','ç','ɦ',''},'m':{'n','ŋ','mː'}}
 FUNC = set('tə ɐ ɐn ænd æz æt ʌv ɔɹ fɔɹ hi hɜɹ ju jʊɹ ðæt ðə ði ðɛɹ wɪð kæn hæv hæd hæz wʌz wɜɹ ɪz ɪt ɪn ɪf bi bɪn ɑɹ tʊ tu mi mI wi ðA ðəm ɛm fɹʌm ʌs kʊd wʊd'.split())
+USUAL = {("ˈæskt", "k"), ("dˈu", "u"), ("ˌWəɹ", "əɹ"), ("ˌIl", "I"), ("ənvˈIɹənmᵊnt", "n"), ("ənvˈIɹənmᵊnts", "n")}      # everyday speech: "ast", d'you, our = are
 PAIRS2 = {"ɑɹ", "ɔɹ", "ʊɹ", "ɛɹ", "ɪɹ", "əɹ", "ɜɹ", "ᵊl"}
 def symbols(w):
     """[(symbol, stress mark in front of it)] in the same order as expected()"""
@@ -36,17 +37,34 @@ def symbols(w):
         if not (t in PAIRS2 and not (t[1] == "ɹ" and nx in VOWEL and nx and t not in ("ɜɹ", "əɹ"))): t = c[i]
         o.append((t, marks.get(i, ""))); i += len(t)
     return o
-def differences(ps, weak, extra, thr=-4.0):
+def matched(ps, said):
+    """which phonemes are in the string the model wrote down by itself (best alignment of the two): {(word, index)}. "want to" has one t for two, which can push the forced alignment off by one sound."""
+    e = [(wi, k, set(SAME.get(x, [x])), x) for wi, w in enumerate(ps.split()) for k, (x, _) in enumerate(symbols(w))]; h = said.split(); n, m = len(e), len(h)
+    D = np.zeros((n + 1, m + 1)); D[:, 0] = np.arange(n + 1); D[0] = np.arange(m + 1)
+    cost = lambda x, y: 0 if y in x[2] else 0.4 if y in NEARV.get(x[3], ()) or y in NEARC.get(x[3], ()) else 1.2 if (x[3][0] in VOWEL) == (y[0] in "aeiouyæɑɔəɐʌᵻɜɪʊɛɚø") else 2.5
+    for i in range(1, n + 1):
+        for j in range(1, m + 1): D[i, j] = min(D[i - 1, j] + 1, D[i, j - 1] + 1, D[i - 1, j - 1] + cost(e[i - 1], h[j - 1]))
+    i, j, o = n, m, set()
+    while i and j:
+        c = cost(e[i - 1], h[j - 1])
+        if abs(D[i, j] - D[i - 1, j - 1] - c) < 1e-6:
+            if c == 0: o.add(e[i - 1][:2])
+            i -= 1; j -= 1
+        elif abs(D[i, j] - D[i - 1, j] - 1) < 1e-6: i -= 1
+        else: j -= 1
+    return o
+def differences(ps, weak, extra, thr=-4.0, said=None):
     """真正的差别：该有的辅音或重读元音没听到，或者多出一个音。[(词的音标, 第几个音素, 应有的音, 听到的音, 得分)]"""
-    ws = ps.split(); o = []; V = VOWEL
+    ws = ps.split(); o = []; V = VOWEL; good = matched(ps, said) if said and any(x[0] != "short" and x[3] < thr for x in weak) else ()
     if weak and weak[0] == ["short"]: return [("short", 0, "", "", -99)]
     sy = [symbols(w) for w in ws]
     after = lambda wi, ki: sy[wi][ki + 1][0] if ki + 1 < len(sy[wi]) else next((x[0][0] for x in sy[wi + 1:] if x), None)
     before = lambda wi, ki: sy[wi][ki - 1][0] if ki else next((x[-1][0] for x in reversed(sy[:wi]) if x), None)
     for wi, ki, sym, p, *alt in weak:
-        if p >= thr: continue
+        if p >= thr or (wi, ki) in good: continue
         w = ws[wi]; a = alt[0][0] if alt and alt[0][1] > -2.5 else "-"; al = [x[0] for x in alt if x[1] > -2.0]; nxt, prv = after(wi, ki), before(wi, ki); st = sy[wi][ki][1]
         if re.sub("[ˈˌ]", "", w) in FUNC and "ˈ" not in w: continue                           # to, of, and ...: weak forms
+        if sym == "h" and nxt == "w" or (w, sym) in USUAL: continue                            # wh- as w; asked without its k
         if sym[0] in V:
             if st != "ˈ":
                 if not any(x in DIPH and x[0] != (nxt or " ")[0] for x in al[:1]) or a in NEARV.get(sym, ()): continue
