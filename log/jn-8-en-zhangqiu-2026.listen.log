@@ -1,0 +1,11 @@
+jn-8-en-zhangqiu-2026: 222 clips, 216 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-8-en-zhangqiu-2026: clips 222 first 216 other seed 0 left 6
+LEFT s c9f9f009 | Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (two oh six BC to AD two twenty). | Expert Ho Yinghua says dining services like today's food delivery began during the Han Dynasty, 206 B.C. to AD 220. / Expert Hou Yingguo says dining services like today's food delivery began during the Han dynasty, 206 BC to AD 220. | 0.144 []
+LEFT s 202ec9b8 | But the term "food delivery" was first used in the Song Dynasty (nine sixty to twelve seventy-nine). | But the term food delivery was first used in the Sung Dynasty, 960 to 1279. / But the term food delivery was first used in the Song Dynasty, 960 to 1279. | 0.097 []
+LEFT s 7f530533 | A: Mr. Li and Miss Wu. They are Miss Miller's best friends. | A. Mr. Lee and Ms. Wu. They are Ms. Miller's best friends. / A. Mr. Lee and Ms. Wu. They are Ms. Miller's best friends. | 0.05 []
+LEFT s bd85fe67 | After she finished high school, her family decided to leave their hometown, Hegang. | After she finished high school, her family decided to leave their hometown, Hagang. / After she finished high school, her family decided to leave their hometown, Hagang. | 0.038 []
+LEFT s c78a4269 | We watched the old man make a sugar horse. | We watch the old man make a sugar horse. / We watch the old man make a sugar horse. | 0.037 []
+LEFT s 0c34d533 | There are three stores on this street. | There are three stores on the street. / There are three stores on the street. | 0.087 []
