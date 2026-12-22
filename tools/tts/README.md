@@ -440,5 +440,5 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 | `selftest.py`、`selftest/paper.js`、`selftest/expected.json` | 逐字节自检 |
 | `requirements.lock.txt` | 全部 Python 依赖的锁定版本 |
 | `carrier_next_word.f32` | 校对单词时拼在前面的 “Next word.”（同一音色，16 kHz float32，只用于校对，不影响生成结果） |
-| `records/` | 每套试卷的生成记录（`*.items.json`）和校对结果（`*.verify.json`、`verified_words.txt`），随音频一起提交 |
+| `records/` | 每套试卷要读什么、怎么读的记录（`*.items.json`），随音频一起提交 |
 | `.venv/`、`logs/` | 本机环境和日志，不提交 |
