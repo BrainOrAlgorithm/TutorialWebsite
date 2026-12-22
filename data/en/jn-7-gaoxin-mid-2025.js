@@ -452,7 +452,7 @@
   r: "so 是连词，连接前后两个完整的句子，前面是原因，后面是结果。注意：so 和 because 不能在一句话里同时用。",
   w: {
     A: ["conj.","A and B A 和 B","The farm is small, and the house is old.","农场很小，{而且}房子很旧。","and 只是把两件事放在一起，没有说出前面是原因、后面是结果。"],
-    B: ["conj.","前后意思相反时用","The farm is far away, but I love going there.","农场很远，{但是}我喜欢去那里。","“但是”要求前后意思相反，爷爷独自住着和 Tom 去帮忙并不相反。"],
+    B: ["conj.","A, but B A，但是 B；前后意思相反时用","The farm is far away, but I love going there.","农场很远，{但是}我喜欢去那里。","“但是”要求前后意思相反，爷爷独自住着和 Tom 去帮忙并不相反。"],
     C: ["conj.","because + 原因；because of + 名词","I like the farm because I can see many animals.","我喜欢这个农场，{因为}能看到很多动物。","because 后面要接原因，可这里空格后面是结果，填进去因果就反了。"],
     D: ["conj.","原因 + so + 结果","It was very hot, so we sat under a tree.","天很热，{所以}我们坐在一棵树下。","前面是原因，后面是结果，用“所以”正合适。"] },
   k: "连词辨析：前面是原因，后面是结果",
@@ -537,7 +537,7 @@
   r: "and 是连词，连接前后两个完整的句子。前面说完一件事，后面再补充一件事，就用 and。",
   w: {
     A: ["conj.","原因 + so + 结果","I lost my key, so I can't open the door.","我丢了钥匙，{所以}打不开门。","是失物招领箱，不是它在第八中学图书馆的原因。"],
-    B: ["conj.","前后意思相反时用","I looked for my cap, but I didn't find it.","我找过帽子，{但是}没有找到。","“我是什么”和“我在哪里”意思并不相反。"],
+    B: ["conj.","A, but B A，但是 B；前后意思相反时用","I looked for my cap, but I didn't find it.","我找过帽子，{但是}没有找到。","“我是什么”和“我在哪里”意思并不相反。"],
     C: ["conj.","A and B A 和 B","The bag is new, and it has my name on it.","这个包是新的，{而且}上面有我的名字。","说完自己是什么，再说自己在哪里，用 and 连起来正合适。"],
     D: ["conj.","A or B A 或者 B","You can call me or come to the library.","你可以给我打电话，{或者}来图书馆。","“或者”是两样里选一样，这里两句话说的都是真的，不用选。"] },
   k: "连词辨析：前后都在介绍自己",
