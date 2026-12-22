@@ -1,0 +1,98 @@
+{
+ "id": "R2-004",
+ "unknown": [
+  "Hodgson=hˈɑʤsən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chef",
+   "pos": "n.",
+   "key": "chef",
+   "text": "chef.",
+   "ps": "ʃˈɛf .",
+   "file": "audio/w/chef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "newborn",
+   "pos": "",
+   "key": "newborn",
+   "text": "newborn.",
+   "ps": "nˈubˌɔɹn .",
+   "file": "audio/w/newborn.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are Wang Tao and Mary.",
+   "key": "06b638e2",
+   "text": "They are Wang Tao and Mary.",
+   "file": "audio/s/R2-004/06b638e2.opus",
+   "ps": "ðˌA ɑɹ wˈɑŋ tˈW ænd mˈɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+   "key": "2743ecce",
+   "text": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+   "file": "audio/s/R2-004/2743ecce.opus",
+   "ps": "sˌʌm tˈIɡəɹz lˈɪv ɪn zˈuz , ænd sˈIəntɪsts hˈOp tə tˈiʧ ðɛɹ bˈAbiz hˌW tə lˈɪv ɪn ðə wˈIld əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I want to get him in. It was Senior Night.\" the head coach told reporters,",
+   "key": "4c3a0324",
+   "text": "\"I want to get him in. It was Senior Night.\" the head coach told reporters.",
+   "file": "audio/s/R2-004/4c3a0324.opus",
+   "ps": "“ ˌI wˈɑnt tə ɡɛt hˌɪm ˈɪn . ˌɪt wʌz sˈinjəɹ nˈIt . ” ðə hˈɛd kˈOʧ tˈOld ɹəpˈɔɹTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Being Alone Doesn't Mean Being Lonely",
+   "key": "63c04f98",
+   "text": "Being Alone Doesn't Mean Being Lonely.",
+   "file": "audio/s/R2-004/63c04f98.opus",
+   "ps": "bˈiɪŋ əlˈOn dˈʌzᵊnt mˈin bˈiɪŋ lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time with your family is more valuable than money.",
+   "key": "8fcd7201",
+   "text": "Time with your family is more valuable than money.",
+   "file": "audio/s/R2-004/8fcd7201.opus",
+   "ps": "tˈIm wɪð jʊɹ fˈæmᵊli ɪz mˈɔɹ vˈæljəwəbᵊl ðən mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "THE SECRET GARDEN Writer: Frances Hodgson Burnett",
+   "key": "b29dedfe",
+   "text": "THE SECRET GARDEN. Writer: Frances Hodgson Burnett.",
+   "file": "audio/s/R2-004/b29dedfe.opus",
+   "ps": "ðə sˈikɹət ɡˈɑɹdən . ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "key": "df010514",
+   "text": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "file": "audio/s/R2-004/df010514.opus",
+   "ps": "mˈɪz lˈi : ʃˈʊɹ . jˌu kæn tɹˈI ðɪs smˈɑɹt bˈʊk bˈɑɹəwɪŋ ænd ɹᵻtˈɜɹnɪŋ sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Judy: See you then!",
+   "key": "f927d0b1",
+   "text": "Judy: See you then!",
+   "file": "audio/s/R2-004/f927d0b1.opus",
+   "ps": "ʤˈudi : sˈi ju ðˈɛn !"
+  }
+ ]
+}
