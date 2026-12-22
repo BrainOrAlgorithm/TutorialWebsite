@@ -1,0 +1,159 @@
+{
+ "id": "R-008",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "brighten",
+   "pos": "v.",
+   "key": "brighten",
+   "text": "brighten.",
+   "ps": "bɹˈItᵊn .",
+   "file": "audio/w/brighten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "label ... as ...",
+   "pos": "phr.",
+   "key": "label-as~5e004d3f",
+   "text": "label something as something.",
+   "ps": "lˈAbəl sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/label-as~5e004d3f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put",
+   "pos": "",
+   "key": "put",
+   "text": "put.",
+   "ps": "pˈʊt .",
+   "file": "audio/w/put.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by car",
+   "pos": "phr.",
+   "key": "by-car",
+   "text": "by car.",
+   "ps": "bI kˈɑɹ .",
+   "file": "audio/w/by-car.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what a/an + adj. + n.",
+   "pos": "phr.",
+   "key": "what-a-an-adj-n~5908f99b",
+   "text": "what a or an, adjective, noun.",
+   "ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/what-a-an-adj-n~5908f99b.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you like drawing or coloring?",
+   "key": "3481c6f3",
+   "text": "Do you like drawing or coloring?",
+   "file": "audio/s/R-008/3481c6f3.opus",
+   "ps": "dˈu ju lˈIk dɹˈɔɪŋ ɔɹ kˈʌləɹɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can easily find the store on this street.",
+   "key": "5cfd9368",
+   "text": "You can easily find the store on this street.",
+   "file": "audio/s/R-008/5cfd9368.opus",
+   "ps": "jˌu kæn ˈizᵊli fˈInd ðə stˈɔɹ ˌɔn ðɪs stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Remember that even experienced speakers feel nervous before they begin.",
+   "key": "8ced4dff",
+   "text": "Remember that even experienced speakers feel nervous before they begin.",
+   "file": "audio/s/R-008/8ced4dff.opus",
+   "ps": "ɹəmˈɛmbəɹ ðæt ˈivən ɪkspˈɪɹiənst spˈikəɹz fˈil nˈɜɹvəs bəfˈɔɹ ðA bəɡˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hello, Jean! What a nice photo! Is this your new friend? She looks so nice.",
+   "key": "18eb6fd5",
+   "text": "A: Hello, Jean! What a nice photo! Is this your new friend? She looks so nice.",
+   "file": "audio/s/R-008/18eb6fd5.opus",
+   "ps": "ˈA : həlˈO , ʤˈin ! wˌʌt ɐ nˈIs fˈOTˌO ! ˌɪz ðɪs jʊɹ nˈu fɹˈɛnd ? ʃˌi lˈʊks sˌO nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Apart from its practical value, the dandelion also carries rich cultural meaning.",
+   "key": "c3ab8a3f",
+   "text": "Apart from its practical value, the dandelion also carries rich cultural meaning.",
+   "file": "audio/s/R-008/c3ab8a3f.opus",
+   "ps": "əpˈɑɹt fɹʌm ɪts pɹˈæktəkᵊl vˈælju , ðə dˈændəlˌIən ˈɔlsO kˈɛɹiz ɹˈɪʧ kˈʌlʧəɹəl mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children are drawing flowers in the art room.",
+   "key": "e005ee37",
+   "text": "The children are drawing flowers in the art room.",
+   "file": "audio/s/R-008/e005ee37.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ɑɹ dɹˈɔɪŋ flˈWəɹz ɪn ði ˈɑɹt ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015-2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+   "key": "da8c26b8",
+   "text": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015 to 2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+   "file": "audio/s/R-008/da8c26b8.opus",
+   "ps": "hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌIntˈin nˈIntiz ænd əɡˈɛn ɪn twˈɛnti fˌɪftˈin tə twˈɛnti sˌɪkstˈin , bˌʌt sˈIəntɪsts nˈOTəst ðæt ðiz hˈit wˈAvz dˈɪdᵊnt ˈɪnflʊəns ðə ɹˈifs æz bˈædli æz ðə fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "雨水 · rain water",
+   "key": "1e2571d7",
+   "text": "rain water.",
+   "file": "audio/s/R-008/1e2571d7.opus",
+   "ps": "ɹˈAn wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Why is self-acceptance good for you?】",
+   "key": "cd52333e",
+   "text": "Why is self-acceptance good for you?",
+   "file": "audio/s/R-008/cd52333e.opus",
+   "ps": "wˌI ɪz sˌɛlfəksˈɛptᵊns ɡˈʊd fɔɹ ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bye.",
+   "key": "966426d7",
+   "text": "Bye.",
+   "file": "audio/s/R-008/966426d7.opus",
+   "ps": "bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In her eyes, the character \"ren\", meaning \"person\", looks like the nose and mouth of a cat; \"ceng\", meaning \"once\", looks like an angry robot.",
+   "key": "d2afb1e0",
+   "text": "In her eyes, the character \"ren\", meaning \"person\", looks like the nose and mouth of a cat; \"ceng\", meaning \"once\", looks like an angry robot.",
+   "file": "audio/s/R-008/d2afb1e0.opus",
+   "ps": "ɪn hɜɹ ˈIz , ðə kˈɛɹəktəɹ “ ɹˈən ” , mˈinɪŋ “ pˈɜɹsᵊn ” , lˈʊks lˈIk ðə nˈOz ænd mˈWθ ʌv ɐ kˈæt ; “ tsˈəŋ ” , mˈinɪŋ “ wˈʌns ” , lˈʊks lˈIk ɐn ˈæŋɡɹi ɹˈObˌɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "★ learn to play the erhu, the guzheng and the suona",
+   "key": "77283401",
+   "text": "learn to play the erhu, the guzheng and the suona.",
+   "file": "audio/s/R-008/77283401.opus",
+   "ps": "lˈɜɹn tə plˈA ði əɹhˈu , ðə ɡˌuʤˈəŋ ænd ðə swˌɔnˈɑ ."
+  }
+ ]
+}
