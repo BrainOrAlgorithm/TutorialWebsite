@@ -1,0 +1,60 @@
+{
+ "id": "R4-013",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "how",
+   "pos": "adv.",
+   "key": "how",
+   "text": "how.",
+   "ps": "hˈW .",
+   "file": "audio/w/how.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Hers",
+   "pos": "",
+   "key": "hers~b767d48d",
+   "text": "Hers.",
+   "ps": "hˈɜɹz .",
+   "file": "audio/w/hers~b767d48d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Surely",
+   "pos": "adv.",
+   "key": "surely~76bce267",
+   "text": "Surely.",
+   "ps": "ʃˈʊɹli .",
+   "file": "audio/w/surely~76bce267.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Beijing Roast Duck",
+   "pos": "",
+   "key": "beijing-roast-duck~9bc78325",
+   "text": "Beijing Roast Duck.",
+   "ps": "bˌAʤˈɪŋ ɹˈOst dˈʌk .",
+   "file": "audio/w/beijing-roast-duck~9bc78325.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Happily",
+   "pos": "adv.",
+   "key": "happily~f02911ca",
+   "text": "Happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily~f02911ca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Money",
+   "pos": "n.",
+   "key": "money~b34b4bef",
+   "text": "Money.",
+   "ps": "mˈʌni .",
+   "file": "audio/w/money~b34b4bef.opus"
+  }
+ ]
+}
