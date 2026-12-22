@@ -1,0 +1,8 @@
+jn-8-eng-b-huaiyin-fin-2026: 255 clips, 251 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 1 now pass
+LISTEN jn-8-eng-b-huaiyin-fin-2026: clips 255 first 251 other seed 1 left 3
+LEFT s 8b6cac00 | Evans Wadongo was from a village of Africa. | Evans-Wedango was from a village of Africa. / Evans Wodongo was from a village of Africa. | 0.03 []
+LEFT s 93e367b7 | The most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it. | The most eye-catching robot is Oly, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it. / The most eye-catching robot is Oly, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it. | 0.011 []
+LEFT s c6ce455b | By opening such a public service station, Qianhai hopes to speed up the use of smart technology in daily life and support the growth of local robotics companies. | By opening such a public service station, Chanhai hopes to speed up the use of smart technology in daily life and support the growth of local robotics companies. / By opening such a public service station, Chanhai hopes to speed up the use of smart technology in daily life and support the growth of local robotics companies. | 0.026 []
