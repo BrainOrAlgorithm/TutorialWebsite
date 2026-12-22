@@ -1,0 +1,9 @@
+jn-8-eng-b-lixia-fin-2026: 258 clips, 252 pass at once
+  seed 1: 6 tried, 1 now pass
+  seed 2: 5 tried, 1 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN jn-8-eng-b-lixia-fin-2026: clips 258 first 252 other seed 2 left 4
+LEFT s 9f66265b | number 33 Main Road, Texas . seven eight one, nine three five, zero one four eight . wileylibrary at loc dot EDU. | Number 33, Main Road, Texas, 781-935-0148, Wylie Library at lock.edu. / Number 30, 3 Main Road, Texas. 781-935-0148. WylaLibrary at loc.edu. | 0.296 []
+LEFT s 00865449 | Echelbarger says. | Echolbarger says. / Etchel Barger says. | 0.154 []
+LEFT s d80b0043 | They took Alvin, a small submersible, and Jason Junior, a tiny robot fixed to Alvin. | They took Alvin, a small submersible, and Jason Jr., a tiny robot fixed to Alvin. / They took Alvin, a small submersible and Jason Jr., a tiny robot fixed to Alvin. | 0.066 []
+LEFT s c7d7b19a | Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Junior nearly got lost on the second. | Their first two dives failed. Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second. / Their first two dives failed. Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second. | 0.047 []
