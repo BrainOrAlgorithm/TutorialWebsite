@@ -1,0 +1,10 @@
+jn-7-en-yuying-u3-2026: 240 clips, 235 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN jn-7-en-yuying-u3-2026: clips 240 first 235 other seed 0 left 5
+LEFT s 5abb8722 | Passage A · Email About Alan's School. | Passage A email about Allen School. / Passage A email about Allen School. | 0.087 []
+LEFT s 2a7d5d5a | To: franksmith at france dot FR. | to franksmithatfrance.fr. / To FrankSmithAtFrance.fr | 0.12 []
+LEFT s a0bf06d4 | From: alan at compail dot CA. | from allenatcompale.ca / from Allen at Compel dot C-A. | 0.045 []
+LEFT s c547737b | Fun in After-school Clubs. | fun and after-school clubs. / fun and after-school clubs. | 0.105 []
+LEFT s 4c724f74 | Cloze · Classroom Buses in India. | close classroom buses in India. / Close classroom buses in India. | 0.043 []
