@@ -1,0 +1,87 @@
+{
+ "id": "R2-024",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bush",
+   "pos": "n.",
+   "key": "bush",
+   "text": "bush.",
+   "ps": "bˈʊʃ .",
+   "file": "audio/w/bush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "live and learn",
+   "pos": "phr.",
+   "key": "live-and-learn",
+   "text": "live and learn.",
+   "ps": "lˈɪv ænd lˈɜɹn .",
+   "file": "audio/w/live-and-learn.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You're welcome.",
+   "key": "1fe9e24c",
+   "text": "B: You're welcome.",
+   "file": "audio/s/R2-024/1fe9e24c.opus",
+   "ps": "bˈi : jˌʊɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, it's hard to memorize 109244153.",
+   "key": "439d0cc8",
+   "text": "For example, it's hard to memorize one zero nine two four four one five three.",
+   "file": "audio/s/R2-024/439d0cc8.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪts hˈɑɹd tə mˈɛməɹˌIz wˈʌn zˈɪɹO nˈIn tˈu fˈɔɹ fˈɔɹ wˈʌn fˈIv θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nose says, \"You are wrong.",
+   "key": "5f2bd096",
+   "text": "Nose says, \"You are wrong.",
+   "file": "audio/s/R2-024/5f2bd096.opus",
+   "ps": "nˈOz sˈɛz , “ jˌu ɑɹ ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You will regret leaving your bike in the rain.",
+   "key": "89790ecf",
+   "text": "You will regret leaving your bike in the rain.",
+   "file": "audio/s/R2-024/89790ecf.opus",
+   "ps": "jˌu wɪl ɹəɡɹˈɛt lˈivɪŋ jʊɹ bˈIk ɪn ðə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It will look good on you.\"",
+   "key": "ae4905fa",
+   "text": "\"It will look good on you.\"",
+   "file": "audio/s/R2-024/ae4905fa.opus",
+   "ps": "“ ˌɪt wɪl lˈʊk ɡˈʊd ˌɔn ju . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides, local schools and community groups can visit these farms and learn about green farming and energy.",
+   "key": "d8e5e0a3",
+   "text": "Besides, local schools and community groups can visit these farms and learn about green farming and energy.",
+   "file": "audio/s/R2-024/d8e5e0a3.opus",
+   "ps": "bəsˈIdz , lˈOkəl skˈulz ænd kəmjˈunəTi ɡɹˈups kæn vˈɪzət ðiz fˈɑɹmz ænd lˈɜɹn əbˈWt ɡɹˈin fˈɑɹmɪŋ ænd ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I went to the Great Wall.",
+   "key": "f3613273",
+   "text": "I went to the Great Wall.",
+   "file": "audio/s/R2-024/f3613273.opus",
+   "ps": "ˌI wˈɛnt tə ðə ɡɹˈAt wˈɔl ."
+  }
+ ]
+}
