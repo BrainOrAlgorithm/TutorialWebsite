@@ -1,0 +1,14 @@
+jn-9-lixia-ym1-2026: 245 clips, 234 pass at once
+  seed 1: 11 tried, 1 now pass
+  seed 2: 10 tried, 1 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-9-lixia-ym1-2026: clips 245 first 234 other seed 2 left 9
+LEFT s 04c4bca6 | A · The American Museum of Natural History. | at the American Museum of Natural History. / of the American Museum of Natural History. | 0.062 []
+LEFT s 9a7574dc | The Chinese Embassy in Russia said that 127 Russian children began their study on September 1st at Heihe Primary School, Heilongjiang. | The Chinese embassy in Russia said that 127 Russian children began their study on Sept. 1 at Heiha Primary School, Heilongjiang. / The Chinese embassy in Russia said that 127 Russian children began their study on September 1 at Heihe Primary School, Heilongjiang. | 0.036 []
+LEFT s ad7b54ce | A Russian mother from Blagoveshchensk, just near the border, shared her experience. | A Russian mother from Blagoevschensk, just near the border, shared her experience. / A Russian mother from Blagovshensk, just near the border, shared her experience. | 0.034 []
+LEFT s b72ea906 | Heihe is very close to Russia, so it has long been a center for cross-border activities. | Ha'a is very close to Russia, so it has long been a center for cross-border activities. / Heya is very close to Russia, so it has long been a center for cross-border activities. | 0.033 []
+LEFT s 6108124c | All the kids in the community deeply admire elderly Wang. | All the kids in the community deeply admire elderly Wong. / All the kids in the community deeply admire elderly Wong. | 0.023 []
+LEFT s 56f7e7b6 | Li Bai (seven oh one to seven sixty-two), who lived during the Tang Dynasty, was a great poet in Chinese history. | Li Bai 701-762, who lived during the Tang Dynasty, was a great poet in Chinese history. / Li Bai 701-7, 62, who lived during the Tang dynasty, was a great poet in Chinese history. | 0.104 []
+LEFT s b74c2b16 | Li Bai was called the "Poet Immortal" for his special talent and free spirit. | Levi was called the poet-immortal for his special talent and free spirit. / Levi was called the Poet Immortal for his special talent and free spirit. | 0.019 []
+LEFT s 2e053bc2 | I hope you'll like my plan. | I hope you like my plan. / I hope you like my plan. | 0.062 []
+LEFT s 3fa2f660 | He moves the old bikes to a corner after work. | He moves the old bikes to corner after work. / He moves the old bikes to corner after work. | 0.03 []
