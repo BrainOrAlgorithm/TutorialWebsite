@@ -34,23 +34,23 @@
   <div class="modal-backdrop hidden" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle"><div class="modal-card">
     <div class="modal-h"><div><h3 id="exportModalTitle">下载 Word</h3><p id="exportModalSubtitle"></p></div><button type="button" class="x-ic" id="closeExportModal" aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="exp">
-      <button type="button" data-export-mode="blank"><b>原卷</b><span>不带答案，留好作答位置，适合打印</span></button>
-      <button type="button" data-export-mode="full"><b>含答案解析</b><span>每道题下面附答案、解析和考点</span></button>
-      <button type="button" class="hidden" id="exportWrongBtn" data-export-mode="wrong"><b>只要错题</b><span>这次没做对的题，附你的作答和解析</span></button>
+      <button type="button" data-export-mode="blank"><b>原卷</b><span>只有题目，留好作答位置，适合打印来做</span></button>
+      <button type="button" data-export-mode="full"><b>原题＋精讲</b><span>每道题下面附答案、知识点和一步一步的讲解</span></button>
+      <button type="button" class="hidden" id="exportWrongBtn" data-export-mode="wrong"><b>只要错题</b><span>这次没做对的题，附你的作答和精讲</span></button>
     </div>
   </div></div>
 
   <!-- 试卷不在这里引入：新增 papers/*.js 后运行 node tools/build_index.js 即可。
        万一还没运行就想先上线，可临时在下一行之前用 <script src="papers/xxx.js"></script> 引入，页面同样能打开。 -->
-  <script src="data/index.js?v=11"></script>
-  <script src="paper-core.js?v=10"></script>
+  <script src="data/index.js?v=12"></script>
+  <script src="paper-core.js?v=11"></script>
   <script src="topics.js?v=9"></script>
   <script src="qc-data.js?v=9"></script>
   <script src="ui.js?v=9"></script>
   <script src="audio/manifest.js?v=10"></script>
   <script src="qc-audio.js?v=10"></script>
-  <script src="vocab-book.js?v=9"></script>
-  <script src="exam-engine.js?v=107"></script>
+  <script src="vocab-book.js?v=10"></script>
+  <script src="exam-engine.js?v=108"></script>
   <script src="app.js?v=103"></script>
 </body>
 </html>

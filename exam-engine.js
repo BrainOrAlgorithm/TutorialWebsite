@@ -73,7 +73,6 @@
 
   const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle } = window.QCCore;
 
-  let docMode = false; // 正在生成 Word 时为 true：公式保持一行，不用网页专用的分数与斜体
   const subjectNow = () => (engineState.paper && engineState.paper.subject) || "";
   const typo = (s, sub) => typoRaw(s, sub || subjectNow());
 
@@ -81,7 +80,7 @@
   const NOT_VAR = new Set(["SAS", "ASA", "AAS", "SSS", "HL", "SSA", "AAA", "SA", "AA", "PK", "AI", "APP", "NBA", "CBA", "VR", "GPS", "KTV", "ETC", "PC", "DNA", "PM", "AM", "AQI"]);
   function mathy(html) {
     const sub = subjectNow();
-    if (docMode || (sub !== "数学" && sub !== "物理")) return html;
+    if (sub !== "数学" && sub !== "物理") return html;
     return html.split(/(<[^>]+>|&[a-z#0-9]+;)/).map((t, i) => {
       if (i % 2 || !t) return t;
       if (sub === "数学") {
@@ -405,43 +404,6 @@
   }
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeZoomModal(); });
 
-  function svgToPngDataURL(svgStr) {
-    return new Promise((resolve) => {
-      try {
-        const vbMatch = svgStr.match(/viewBox="0 0 (\d+) (\d+)"/);
-        const origW = vbMatch ? Number(vbMatch[1]) : 360;
-        const origH = vbMatch ? Number(vbMatch[2]) : 230;
-        const scale = 2;
-        const blob = new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" });
-        const url = URL.createObjectURL(blob);
-        const img = new Image();
-        img.onload = () => {
-          try {
-            const canvas = document.createElement("canvas");
-            canvas.width = origW * scale;
-            canvas.height = origH * scale;
-            const ctx = canvas.getContext("2d");
-            ctx.fillStyle = "#ffffff";
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
-            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-            const pngUrl = canvas.toDataURL("image/png");
-            URL.revokeObjectURL(url);
-            resolve({ src: pngUrl, w: origW, h: origH });
-          } catch {
-            URL.revokeObjectURL(url);
-            resolve({ src: "", w: origW, h: origH });
-          }
-        };
-        img.onerror = () => {
-          URL.revokeObjectURL(url);
-          resolve({ src: "", w: origW, h: origH });
-        };
-        img.src = url;
-      } catch {
-        resolve({ src: "", w: 360, h: 230 });
-      }
-    });
-  }
 
   // ==================== 进度 & 错题本存储 ====================
   function getProgressStorageKey(paperId) {
@@ -1509,31 +1471,6 @@
   }
   const isCnGuide = (sec) => Boolean(sec.essay && sec.writingGuide && sec.writingGuide.ideas);
 
-  function renderWritingGuidePrintHTML(sec) {
-    const g = sec.writingGuide;
-    if (!g || typeof g !== "object") return "";
-    if (isCnGuide(sec)) {
-      const t = g.task || {}, L = (a) => (Array.isArray(a) ? a : a ? [a] : []).map((x) => wgText(x)).join("；");
-      const li = (a, f) => (a || []).map((x) => `<p>${f(x)}</p>`).join("");
-      return `<div class="ans-block"><p class="ans-title">【写作指导】</p><p><strong>题眼：</strong>${L(t.core)}</p><p><strong>立意：</strong>${L(t.theme)}</p><p><strong>构思：</strong></p>${li(g.outline, (o) => `${wgText(o.part)}：${wgText(o.content)}`)}<p><strong>写作方法：</strong></p>${li(g.methods, (m) => `${wgText(m.name)}：${wgText(m.effect)}`)}<p><strong>为什么能得满分：</strong></p>${li(g.fullMarks, (m) => `${wgText(m.aspect)}：${wgText(m.detail)}`)}</div>`;
-    }
-    const t = g.task || {};
-    let h = `<div class="ans-block"><p class="ans-title">【写作思路】</p>`;
-    const facts = [["文体", t.genre], ["写作对象", t.audience], ["人称", t.person], ["时态", t.tense], ["词数", t.wordLimit]].filter((f) => f[1]);
-    if (facts.length) h += `<p>${facts.map((f) => `<strong>${f[0]}：</strong>${wgText(f[1])}`).join("；")}</p>`;
-    const pts = wgList(t.points);
-    if (pts.length) h += `<p><strong>要点：</strong>${pts.map((p, i) => `${i + 1}. ${wgText(typeof p === "string" ? p : p.point)}`).join("　")}</p>`;
-    const outline = wgList(g.outline);
-    if (outline.length) h += `<p><strong>提纲：</strong>${outline.map((o) => wgText(typeof o === "string" ? o : `${o.part || ""}${o.part && o.content ? "：" : ""}${o.content || ""}`)).join(" → ")}</p>`;
-    wgList(g.steps).forEach((st, i) => {
-      const it = typeof st === "string" ? { detail: st } : st;
-      h += `<p><strong>第 ${i + 1} 步 ${wgText(it.title || "")}</strong> ${wgText(it.detail || "")}</p>`;
-    });
-    const vocab = wgList(g.keyVocab);
-    if (vocab.length) h += `<p><strong>重点词汇：</strong>${vocab.map((v) => typeof v === "string" ? escapeHTML(v) : `${escapeHTML(v.w || "")} ${escapeHTML(v.zh || "")}`).join("；")}</p>`;
-    return h + `</div>`;
-  }
-
   const essayCount = (t) => (subjectNow() === "语文" ? `${String(t || "").replace(/\s+/g, "").length} 字` : `${countEnglishWords(t)} 词`);
 
   function renderWritingBodyHTML(sec, secIdx) {
@@ -2199,411 +2136,112 @@
     if (modal) modal.classList.add("hidden");
   }
 
-  // ==================== 印刷级 Word (.doc) 3模式导出引擎 ====================
-  async function rasterizeVisualIds(idSet) {
-    const pngMap = {};
-    if (idSet.size === 0) return pngMap;
-    UI.toast(`正在生成 Word，共 ${idSet.size} 幅配图，请稍等`);
-    await Promise.all(
-      Array.from(idSet).map(async (id) => {
-        const svg = getIllustrationSVG(id);
-        if (svg) pngMap[id] = await svgToPngDataURL(svg);
-      })
-    );
-    return pngMap;
+  // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
+  let docxLoading = null;
+  function loadDocx() {
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=1"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    return Promise.all([docxLoading, loadKatex()]);
   }
+  const docPic = (id, w) => {
+    const h = String((id && getIllustrationSVG(id)) || "").trim();
+    if (/^<div/.test(h)) { const d = document.createElement("template"); d.innerHTML = h; return [...d.content.querySelectorAll("img, svg")].map((m) => `<span class="pic" data-w="${Math.round(w / Math.min(3, d.content.querySelectorAll("img").length || 1) * (figRatio(m.outerHTML) > 2.5 ? 2 : 1))}">${m.outerHTML}</span>`).join(" "); }
+    return h ? `<span class="pic" data-w="${Math.min(w, figWidth(h, w))}">${h}</span>` : "";
+  };
+  const docPicP = (id, w, keep) => { const h = docPic(id, w); return h ? `<p data-jc="center"${keep ? ' data-keep="1"' : ""}>${h}</p>` : ""; };
+  // 配图宽度：跟着图本身的比例走，长图占满一行，方图小一些
+  const docPicW = (id, wide) => { const r = figRatio(getIllustrationSVG(id) || ""); return wide || r >= 2.6 ? 560 : r >= 1.75 ? 400 : r >= 1 ? 270 : 190; };
+  const arr1 = (v) => (Array.isArray(v) ? v : v ? [v] : []).filter(Boolean);
 
-  function buildOptionTableHTML(sec, q, optVisMap, pngMap) {
+  function docOptions(sec, q, optVis) {
     const opts = q.options || [];
     if (!opts.length || sec.type === "gap75") return "";
-
-    if (optVisMap) {
-      const cells = opts.map((o) => {
-        const letter = getOptionLetter(o);
-        const visId = optVisMap[letter];
-        const png = visId && pngMap[visId] && pngMap[visId].src ? pngMap[visId].src : "";
-        return `<td style="width:${Math.floor(100 / opts.length)}%;text-align:center;vertical-align:top;padding:4pt;border:0.5pt solid #e2e8f0;">
-          <div style="font-weight:bold;margin-bottom:3pt;">${escapeHTML(letter)}.</div>
-          ${png ? `<img src="${png}" width="110" alt="选项${escapeHTML(letter)}" />` : escapeHTML(getOptionBody(o))}
-        </td>`;
-      }).join("");
-      return `<table class="opt-tbl" cellspacing="0" cellpadding="0"><tr>${cells}</tr></table>`;
+    if (optVis && opts.some((o) => optVis[getOptionLetter(o)])) {
+      const n = opts.length > 2 ? 2 : opts.length, one = (o) => { const l = getOptionLetter(o); return `<td><p data-jc="center"><b>${escapeHTML(l)}</b></p>${docPicP(optVis[l], 230) || `<p>${renderRichText(getOptionBody(o))}</p>`}</td>`; };
+      return `<table>${Array.from({ length: Math.ceil(opts.length / n) }, (_, i) => `<tr>${opts.slice(i * n, i * n + n).map(one).join("")}</tr>`).join("")}</table>`;
     }
+    const c = optCols(opts);
+    return `<div class="opts" data-cols="${c === 3 ? 3 : c}">${opts.map((o) => { const l = getOptionLetter(o), b = getOptionBody(o); return `<p>${escapeHTML(l)}. ${renderRichText(b)}</p>`; }).join("")}</div>`;
+  }
 
-    const shortAll = opts.length === 4 && opts.every((o) => String(o).replace(/<[^>]+>/g, "").length <= 20);
-    if (shortAll) {
-      return `<table class="opt-tbl" cellspacing="0" cellpadding="0"><tr>${opts.map((o) => `<td style="width:25%;padding:2pt 6pt 2pt 0;">${renderRichText(o)}</td>`).join("")}</tr></table>`;
+  // 答案和精讲直接用网页那一份，Word 里只换排版，内容不会比网页少
+  function docAnswer(sec, q, extra) {
+    return renderAnswerPanel(sec, q, `__doc_${sec.id}_${q.num}`, { self: false, pending: true }).replace('<div class="x-ana">', `<div class="x-ana">${extra || ""}`);
+  }
+  const docMine = (k, v, n) => `<div class="x-step is-trap"><b class="x-lab">${k}</b><div><p>${escapeHTML(v || "未作答")}${n ? `<span class="dim">（${n}）</span>` : ""}</p></div></div>`;
+
+  function docSection(paper, sec, mode, answersMap, ctx) {
+    const isFull = mode === "full", isWrong = mode === "wrong", blank = mode === "blank";
+    let qs = sec.questions || [];
+    if (isWrong) {
+      if (sec.type === "writing") return "";
+      qs = qs.filter((q) => { const r = evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)], ctx); return !r.pending && !r.correct; });
+      if (!qs.length) return "";
     }
-    const rows = [];
-    for (let i = 0; i < opts.length; i += 2) {
-      const left = opts[i] ? `<td style="width:50%;padding:2pt 8pt 2pt 0;vertical-align:top;">${renderRichText(opts[i])}</td>` : "<td></td>";
-      const right = opts[i + 1] ? `<td style="width:50%;padding:2pt 0;vertical-align:top;">${renderRichText(opts[i + 1])}</td>` : "<td></td>";
-      rows.push(`<tr>${left}${right}</tr>`);
-    }
-    return `<table class="opt-tbl" cellspacing="0" cellpadding="0">${rows.join("")}</table>`;
-  }
-
-  // Word 里没有公式排版：把解答步骤中的 LaTeX 转成普通文字写法
-  function texToText(t) {
-    let s = String(t || "");
-    const R = [[/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, "($1)/($2)"], [/\\sqrt\[3\]\{([^{}]*)\}/g, "∛($1)"], [/\\sqrt\{([^{}]*)\}/g, "√($1)"], [/\\(?:text|mathrm|mathbf|operatorname|boxed|overline)\{([^{}]*)\}/g, "$1"], [/\^\{?\\circ\}?/g, "°"]];
-    for (let k = 0; k < 4; k++) R.forEach(([a, b]) => { s = s.replace(a, b); });
-    const sup = { 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹", "-": "⁻", "+": "⁺", n: "ⁿ" };
-    s = s.replace(/\^\{([\d+\-n]+)\}|\^([\dn])/g, (m, a, b) => [...(a || b)].map((c) => sup[c]).join("")).replace(/_\{?([\w]+)\}?/g, "$1").replace(/\^\{([^{}]*)\}/g, "^($1)").replace(/\^\\prime|\\prime/g, "′");
-    const M = { times: "×", div: "÷", cdot: "·", pm: "±", mp: "∓", leq: "≤", le: "≤", leqslant: "≤", geq: "≥", ge: "≥", geqslant: "≥", neq: "≠", ne: "≠", approx: "≈", angle: "∠", triangle: "△", perp: "⊥", parallel: "∥", cong: "≌", sim: "∽", therefore: "∴", because: "∵", pi: "π", alpha: "α", beta: "β", theta: "θ", odot: "⊙", Rightarrow: "⇒", rightarrow: "→", to: "→", Leftrightarrow: "⇔", infty: "∞", Delta: "Δ", rho: "ρ", eta: "η", Omega: "Ω", ldots: "…", cdots: "…", dots: "…", quad: " ", qquad: "  ", sin: "sin", cos: "cos", tan: "tan" };
-    return s.replace(/\\begin\{[^}]*\}(?:\{[^}]*\})?|\\end\{[^}]*\}|\\(?:left|right|displaystyle|big|Big)\b/g, "").replace(/\\([A-Za-z]+)/g, (m, w) => (w in M ? M[w] : w)).replace(/\\\\/g, "；").replace(/\\[,;:!\s]/g, " ").replace(/\\([{}%])/g, "$1").replace(/[{}&]/g, "").replace(/\(([\w√π²³.]+)\)\/\(([\w√π²³.]+)\)/g, "$1/$2").replace(/√\((\w)\)/g, "√$1").replace(/\s+/g, " ").trim();
-  }
-  const docText = (t) => escapeHTML(String(t || "").replace(/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, (m, a, b) => texToText(a || b))).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-  function docSolutionHTML(q) {
-    const s = q.solution;
-    if (!s) return "";
-    const arr = (v) => (Array.isArray(v) ? v : v ? [v] : []).filter(Boolean);
-    return [
-      arr(s.knowledge).length ? `<p><strong>【知识点】</strong>${arr(s.knowledge).map((k) => `${docText(k.name)}：${docText(k.content)}`).join("；")}</p>` : "",
-      s.idea ? `<p><strong>【思路】</strong>${docText(s.idea)}</p>` : "",
-      arr(s.options).map((o) => `<p>${escapeHTML(o.key)}（${o.correct ? "正确" : "错误"}）${docText(o.reason)}</p>`).join(""),
-      arr(s.steps).length ? `<p><strong>【解答】</strong></p>${arr(s.steps).map((st, i) => `<p>${i + 1}. <strong>${docText(st.title)}</strong></p>${arr(st.work).map((w) => `<p style="margin-left:14pt;">${docText(w)}</p>`).join("")}${st.why ? `<p style="margin-left:14pt;color:#64748b;">依据：${docText(st.why)}</p>` : ""}`).join("")}` : "",
-      arr(s.pitfalls).length ? `<p><strong>【易错】</strong>${arr(s.pitfalls).map(docText).join("；")}</p>` : ""
-    ].join("");
-  }
-
-  function buildPrintGradeWordCSS() {
-    return `
-      @page { size: A4; margin: 1.9cm 2.1cm; }
-      body { font-family: "SimSun", "宋体", "Times New Roman", serif; font-size: 10.5pt; line-height: 1.68; color: #0f172a; }
-      .qc-md-table { border-collapse: collapse; margin: 4pt 0; }
-      .qc-md-table th, .qc-md-table td { border: 0.75pt solid #334155; padding: 3pt 7pt; text-align: center; }
-      .alt-ans-note { color: #64748b; }
-      .qc-dot { font-weight: bold; text-emphasis: filled dot; text-emphasis-position: under; border-bottom: 1.5pt dotted #0f172a; }
-      .qc-wavy { text-decoration: underline wavy #0f172a; }
-      .qc-udouble { text-decoration: underline double #0f172a; }
-      .qc-kai { font-family: "KaiTi", "楷体", "KaiTi_GB2312", "STKaiti", serif; }
-      .qc-song { font-family: "SimSun", "宋体", "NSimSun", serif; }
-      .qc-hei { font-family: "SimHei", "黑体", "STHeiti", sans-serif; font-weight: bold; }
-      .qc-fang { font-family: "FangSong", "仿宋", "FangSong_GB2312", serif; }
-      .qc-qbox { display: inline-block; border: 0.9pt solid #0f172a; padding: 0 2.5pt; margin: 0 1.5pt; font-family: "Times New Roman", "SimSun", serif; font-size: 9.5pt; }
-      .qc-box { border: 1pt solid #0f172a; background: #ffffff; padding: 7pt 10pt; margin: 6pt 0; font-family: "KaiTi", "楷体", "KaiTi_GB2312", serif; }
-      .qc-dbox { border: 1pt dashed #0f172a; background: #ffffff; padding: 6pt 10pt; margin: 6pt 0; font-family: "KaiTi", "楷体", "KaiTi_GB2312", serif; }
-      .qc-center { text-align: center; margin: 3pt 0; }
-      .qc-right { text-align: right; margin: 3pt 0; font-size: 9.5pt; }
-      .qc-note { font-family: "FangSong", "仿宋", "FangSong_GB2312", serif; font-size: 9.2pt; margin-top: 5pt; line-height: 1.55; }
-      body.doc-chinese .passage { font-family: "KaiTi", "楷体", "KaiTi_GB2312", "STKaiti", serif; background: #ffffff; border: 0.9pt solid #1e293b; }
-      body.doc-chinese .q-stem, body.doc-chinese .opt-tbl { font-family: "SimSun", "宋体", "Times New Roman", serif; }
-      body.doc-chinese u { text-decoration: underline; color: #0f172a; }
-      .top-seal { display: flex; justify-content: space-between; font-size: 9pt; color: #475569; margin-bottom: 4pt; }
-      .secret-mark { font-family: "SimHei", "黑体", sans-serif; font-weight: bold; color: #1e293b; }
-      h1 { text-align: center; font-size: 15.5pt; margin: 2pt 0 5pt; font-family: "SimHei", "黑体", sans-serif; letter-spacing: 0.5pt; }
-      .sub-meta { text-align: center; font-size: 9.5pt; color: #334155; margin: 0 0 8pt; }
-      .student-line { text-align: center; font-size: 10pt; border-bottom: 1.8pt solid #0f172a; padding-bottom: 7pt; margin: 0 0 10pt; }
-      .score-tbl { width: 100%; border-collapse: collapse; margin: 0 0 12pt; font-size: 9pt; text-align: center; }
-      .score-tbl th, .score-tbl td { border: 0.75pt solid #334155; padding: 3.5pt 4pt; }
-      .score-tbl th { background: #f1f5f9; font-family: "SimHei", "黑体", sans-serif; }
-      h2 { font-size: 11.2pt; background: #f1f5f9; padding: 5pt 9pt; border-left: 3.5pt solid #0284c7; margin: 14pt 0 8pt; font-family: "SimHei", "黑体", sans-serif; color: #0f172a; }
-      .inst { font-style: italic; color: #334155; margin: 3pt 0 8pt; font-size: 9.8pt; }
-      .doc-img-wrap { margin: 6pt 0 8pt; text-align: center; }
-      .doc-img-wrap img { border: 0.8pt solid #cbd5e1; }
-      .passage { border: 0.8pt solid #94a3b8; background: #fafafa; padding: 8pt 11pt; margin: 6pt 0 10pt; text-align: justify; }
-      .opt-bank { border: 0.8pt dashed #64748b; padding: 6pt 10pt; margin: 6pt 0 10pt; background: #f8fafc; }
-      .opt-bank p { margin: 2pt 0; }
-      .q-item { margin: 6pt 0 9pt; page-break-inside: avoid; }
-      .q-stem { margin: 2pt 0 3pt; }
-      .opt-tbl { width: 100%; border-collapse: collapse; margin: 2pt 0 4pt 10pt; font-size: 10pt; }
-      .pic-q-tbl { width: 100%; border-collapse: collapse; margin: 4pt 0 6pt; border: 0.6pt solid #e2e8f0; }
-      .pic-q-tbl td { padding: 6pt 8pt; vertical-align: middle; }
-      .fill-line { margin: 4pt 0 6pt 14pt; color: #334155; }
-      .wline { border-bottom: 0.75pt solid #64748b; height: 22pt; margin: 0; }
-      .ans-block { background: #ecfdf5; border-left: 3pt solid #059669; padding: 6pt 10pt; margin: 5pt 0 8pt 10pt; font-size: 9.6pt; }
-      .ans-block p { margin: 2pt 0; }
-      .ans-title { font-weight: bold; color: #065f46; }
-      .wrong-tag { color: #b91c1c; font-weight: bold; }
-      .trans-doc-box { border-left: 2pt solid #3aa86b; padding: 4pt 0 4pt 10pt; margin: 8pt 0 10pt; font-size: 10pt; }
-      .trans-doc-title { font-weight: bold; margin: 0 0 4pt; }
-      .trans-en { margin: 6pt 0 0; }
-      .trans-zh { margin: 1pt 0 0; color: #444; }
-      .trans-words { margin: 1pt 0 0; color: #666; font-size: 8.8pt; }
-      .handout-doc-box { background: #fffbeb; border: 1pt solid #f59e0b; padding: 8pt 11pt; margin: 8pt 0 12pt; font-size: 9.6pt; page-break-inside: avoid; }
-      .handout-doc-title { font-weight: bold; color: #92400e; font-size: 10.5pt; margin: 0 0 4pt; font-family: "SimHei", "黑体", sans-serif; }
-      .handout-doc-box ul { margin: 3pt 0 5pt 16pt; padding: 0; }
-      .handout-doc-box li { margin: 2pt 0; }
-      .footer-note { text-align: center; font-size: 8.5pt; color: #64748b; margin-top: 18pt; border-top: 0.6pt solid #cbd5e1; padding-top: 6pt; }
-    `;
-  }
-
-  function buildWordHTML(paper, mode, pngMap, answersMap, marks) {
-    const ctx = { paper, marks: marks || {} };
-    const isFull = mode === "full";
-    const isWrong = mode === "wrong";
-    const showAns = isFull || isWrong;
-    const modeLabel = isWrong ? "错题" : isFull ? "含答案解析" : "原卷";
-    const docTitle = `${paper.title}（${modeLabel}）`;
-
-    // 卷头评分表（原卷版专属，尽显济南正规统考风范）
-    const romanLabels = (paper.sections || []).map((s, i) => {
-      const m = String(s.title || "").match(/^([一二三四五六七八九十]+)[、.]/);
-      return m ? m[1] : String(i + 1);
-    });
-    const scoreTableHTML = !isWrong
-      ? `
-        <table class="score-tbl">
-          <tr>
-            <th style="width:52pt;">题号</th>
-            ${romanLabels.map((r) => `<th>${escapeHTML(r)}</th>`).join("")}
-            <th style="width:46pt;">总分</th>
-          </tr>
-          <tr>
-            <td>得分</td>
-            ${romanLabels.map(() => "<td>&nbsp;</td>").join("")}
-            <td>&nbsp;</td>
-          </tr>
-        </table>
-      `
-      : "";
-
-    const sectionsHTML = (paper.sections || []).map((sec) => {
-      let qList = sec.questions || [];
-      if (isWrong) {
-        if (sec.type === "writing") return "";
-        qList = qList.filter((q) => { const r = evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)], ctx); return !r.pending && !r.correct; });
-        if (qList.length === 0) return "";
+    const cn = paper.subject === "语文", sv = getSectionVisualId(paper, sec);
+    let h = `<h2>${escapeHTML(sec.title)}</h2>${sec.instruction ? `<p class="inst">${renderRichText(sec.instruction)}</p>` : ""}${docPicP(sv, 600)}`;
+    if (sec.passage) h += `<div class="passage ${cn ? "kai" : ""}">${renderRichText(sec.passage).replace(/_{2,}(\d+)_{2,}/g, " <u>　$1　</u> ").replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, "$1 <u>　$2　</u> ").replace(/\((\d+)\)\s*_{3,}/g, " <u>　$1　</u> ")}</div>`;
+    if (sec.optionBank && sec.optionBank.length) h += `<div class="opt-bank">${sec.optionBank.map((o) => `<p>${renderRichText(o)}</p>`).join("")}</div>`;
+    if (sec.type === "writing") {
+      if (blank) h += cn ? '<div class="grid" data-rows="38"></div>' : '<p class="wline"></p>'.repeat(14);
+      else {
+        const e = sec.essay;
+        if (e) h += `<h3>参考范文　${escapeHTML(e.title)}</h3>${e.paras.map(([t, n]) => `<p class="essay">　　${renderRichText(t)}</p>${n ? `<div class="x-ana"><div class="x-step"><b class="x-lab">点评</b><div><p>${renderRichText(n)}</p></div></div></div>` : ""}`).join("")}`;
+        else if (sec.modelEssay) h += `<h3>参考范文</h3><p class="${cn ? "essay" : ""}">${renderRichText(sec.modelEssay)}</p>`;
+        const g = isCnGuide(sec) ? renderCnGuideHTML(sec) : renderWritingGuideHTML(sec);
+        if (g) h += `<h3>${cn ? "这篇作文怎么写" : "写作思路"}</h3><div class="guide-box">${g}</div>`;
       }
-
-      let body = "";
-      if (sec.instruction) body += `<p class="inst">${renderRichText(sec.instruction)}</p>`;
-
-      const secVisId = getSectionVisualId(paper, sec);
-      if (secVisId && pngMap[secVisId] && pngMap[secVisId].src) {
-        body += `<p class="doc-img-wrap"><img src="${pngMap[secVisId].src}" width="470" alt="试题图表" /></p>`;
-      }
-      if (sec.passage) {
-        const pf = renderRichText(sec.passage)
-          .replace(/_{2,}(\d+)_{2,}/g, " ____<u>&nbsp;$1&nbsp;</u>____ ")
-          .replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, "$1 ____<u>&nbsp;$2&nbsp;</u>____ ")
-          .replace(/\((\d+)\)\s*_{3,}/g, " ____<u>&nbsp;$1&nbsp;</u>____ ");
-        body += `<div class="passage">${pf}</div>`;
-      }
-      if (sec.optionBank && sec.optionBank.length) {
-        body += `<div class="opt-bank">${sec.optionBank.map((o) => `<p>${renderRichText(o)}</p>`).join("")}</div>`;
-      }
-
-      if (sec.type === "writing") {
-        if (!isFull) {
-          body += `<div>${"<p class='wline'>&nbsp;</p>".repeat(12)}</div>`;
-        } else if (sec.modelEssay) {
-          body += `<div class="ans-block"><p class="ans-title">【参考范文】</p><p>${renderRichText(sec.modelEssay)}</p></div>`;
-          body += renderWritingGuidePrintHTML(sec);
-        }
-      } else {
-        body += qList.map((q) => {
-          const qVisId = getQuestionVisualId(paper, sec, q);
-          const hasImg = Boolean(qVisId && pngMap[qVisId] && pngMap[qVisId].src);
-          const ansVisId = getAnswerVisualId(paper, sec, q);
-          const hasAnsImg = Boolean(ansVisId && pngMap[ansVisId] && pngMap[ansVisId].src);
-          const optVisMap = getOptionVisualMap(paper, sec, q);
-          const cleanStem = hasImg ? stripPictureSpoiler(q.stem) : q.stem;
-
-          let qHTML = `<div class="q-item">`;
-          if (hasImg && (q.wideVisual || optVisMap || (q.options && q.options.length) || q.mode === "draw")) {
-            qHTML += `<p class="q-stem"><strong>${escapeHTML(q.num)}.</strong> ${renderRichText(cleanStem)}</p>`;
-            qHTML += `<p class="doc-img-wrap"><img src="${pngMap[qVisId].src}" width="${q.wideVisual ? 440 : 260}" alt="第${escapeHTML(q.num)}题配图" /></p>`;
-            qHTML += buildOptionTableHTML(sec, q, optVisMap, pngMap);
-            if (sec.type === "fill" && q.mode !== "draw" && !showAns) {
-              qHTML += `<p class="fill-line">答：_______________________________________________________</p>`;
-            }
-          } else if (hasImg) {
-            qHTML += `
-              <table class="pic-q-tbl">
-                <tr>
-                  <td style="width:195pt;text-align:center;">
-                    <img src="${pngMap[qVisId].src}" width="185" alt="第${escapeHTML(q.num)}题配图" />
-                  </td>
-                  <td>
-                    <p class="q-stem"><strong>${escapeHTML(q.num)}.</strong> ${renderRichText(cleanStem)}</p>
-                    ${!showAns ? `<p class="fill-line" style="margin-left:0;">答：________________________________________</p>` : ""}
-                  </td>
-                </tr>
-              </table>
-            `;
-          } else {
-            qHTML += `<p class="q-stem"><strong>${escapeHTML(q.num)}.</strong> ${renderRichText(cleanStem)}</p>`;
-            qHTML += buildOptionTableHTML(sec, q, optVisMap, pngMap);
-            if (q.mode === "draw" && !showAns) {
-              qHTML += `<div style="height:82pt;border:0.6pt dashed #94a3b8;margin:6pt 0 8pt 10pt;padding:4pt 8pt;color:#94a3b8;font-size:8.5pt;">作图区</div>`;
-            } else if (sec.type === "fill" && !showAns) {
-              qHTML += `<p class="fill-line">答：_______________________________________________________</p>`;
-            }
-          }
-
-          if (showAns) {
-            const ansText = isAnswerPending(q) ? "官方答案待补录" : formatPlainAnswer(q.answer);
-            const uVal = (answersMap || {})[qKey(sec.id, q.num)];
-            qHTML += `
-              <div class="ans-block">
-                ${isWrong ? `<p class="wrong-tag">【你的作答】${escapeHTML(uVal || "未作答")}</p>` : ""}
-                <p><strong>【参考答案】</strong>${escapeHTML(ansText)}</p>
-                ${hasAnsImg ? `<p class="doc-img-wrap" style="text-align:left;"><img src="${pngMap[ansVisId].src}" width="260" alt="第${escapeHTML(q.num)}题参考作图" /></p>` : ""}
-                ${q.analysis && !q.solution && !isListeningNoScript(sec) ? `<p><strong>【解析】</strong>${renderRichText(q.analysis)}</p>` : ""}
-                ${docSolutionHTML(q)}
-                ${q.keyPoint && !isListeningNoScript(sec) ? `<p><strong>【考点】</strong>${renderRichText(q.keyPoint)}</p>` : ""}
-                ${q.trap && !isListeningNoScript(sec) ? `<p><strong>【易错】</strong>${renderRichText(q.trap)}</p>` : ""}
-              </div>
-            `;
-          }
-          qHTML += `</div>`;
-          return qHTML;
-        }).join("");
-      }
-
-      if (isFull && hasTranslation(sec)) {
-        body += `
-          <div class="trans-doc-box">
-            <p class="trans-doc-title">【逐句对照翻译】</p>
-            ${sec.translation.filter((it) => it && it.en).map((it) => `
-              <p class="trans-en">${renderTransEnglish(it.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>
-              ${it.zh ? `<p class="trans-zh">${escapeHTML(it.zh)}</p>` : ""}
-              ${Array.isArray(it.words) && it.words.length ? `<p class="trans-words">${it.words.map((w) => `${escapeHTML(w.w)}${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}
-            `).join("")}
-          </div>
-        `;
-      }
-
-      if (showAns && sec.handout) {
-        const h = sec.handout;
-        body += `
-          <div class="handout-doc-box">
-            <p class="handout-doc-title">本大题讲义：${escapeHTML(h.title)}</p>
-            ${(h.corePoints || []).length ? `<p><strong>考点：</strong></p><ul>${h.corePoints.map((pt) => `<li>${renderRichText(pt)}</li>`).join("")}</ul>` : ""}
-            ${(h.vocabulary || []).length ? `<p><strong>词块：</strong>${h.vocabulary.map(escapeHTML).join("；")}</p>` : ""}
-            ${h.tips ? `<p><strong>技巧：</strong>${renderRichText(h.tips)}</p>` : ""}
-          </div>
-        `;
-      }
-
-      return `<div class="sec-block"><h2>${escapeHTML(sec.title)}</h2>${body}</div>`;
+    } else h += qs.map((q) => {
+      const v = getQuestionVisualId(paper, sec, q), pic = v && getIllustrationSVG(v), wide = q.wideVisual;
+      const hasOpt = (q.options || []).length > 0;
+      let o = `<p class="q-stem"${pic || hasOpt ? ' data-keep="1"' : ""}><b>${escapeHTML(q.num)}.</b> ${renderRichText(pic ? stripPictureSpoiler(q.stem) : q.stem)}</p>${pic ? docPicP(v, docPicW(v, wide), hasOpt) : ""}${docOptions(sec, q, getOptionVisualMap(paper, sec, q))}`;
+      if (blank && !(q.options || []).length && !/_{3,}|＿{2,}/.test(String(q.stem))) { const n = onlyDraw(q) ? 6 : q.mode === "draw" || q.mode === "self" || String(q.answer || "").length > 40 ? 6 : 1; o += (cn ? '<p class="wline"></p>' : '<p class="blank"></p>').repeat(n); }
+      if (!blank) o += docAnswer(sec, q, isWrong ? docMine("你的作答", (answersMap || {})[qKey(sec.id, q.num)]) : "");
+      return o;
     }).join("");
-
-    const prov = getPaperProvenance(paper);
-    return `
-      <html xmlns:o="urn:schemas-microsoft-com:office:office"
-            xmlns:w="urn:schemas-microsoft-com:office:word"
-            xmlns="http://www.w3.org/TR/REC-html40">
-      <head>
-        <meta charset="utf-8" />
-        <title>${escapeHTML(docTitle)}</title>
-        <style>${buildPrintGradeWordCSS()}</style>
-      </head>
-      <body${paper.subject === "语文" ? ' class="doc-chinese"' : ""}>
-        <p class="secret-mark">${isWrong ? "泉城题库 · 错题" : `${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
-        <h1>${escapeHTML(paper.title)}</h1>
-        <p class="sub-meta">地区：${escapeHTML(prov.district)} ｜ 出处：${escapeHTML(prov.sourceOrg)} ｜ ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
-        <p class="sub-meta">${escapeHTML(paper.grade)} ${escapeHTML(paper.term)} · ${escapeHTML(paper.subject)} · ${escapeHTML(paper.examTime)}</p>
-        <p class="student-line">学校：______________ &nbsp;&nbsp; 班级：__________ &nbsp;&nbsp; 姓名：__________ &nbsp;&nbsp; 考号：____________</p>
-        ${scoreTableHTML}
-        ${sectionsHTML}
-        <p class="footer-note">泉城题库 · brainoralgorithm.github.io/TutorialWebsite</p>
-      </body>
-      </html>
-    `;
+    const tr = isFull ? arr1(sec.translation).filter((t) => t && t.en) : [];
+    if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => `<p>${renderTransEnglish(it.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${escapeHTML(it.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w) => `${escapeHTML(w.w)}${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`).join("")}</div>`;
+    const k = !blank && !qs.some((q) => q.solution) && sec.handout;
+    if (k) h += `<div class="handout-doc-box"><p class="handout-doc-title">本大题讲义　${escapeHTML(k.title)}</p>${arr1(k.corePoints).map((x) => `<p>· ${renderRichText(x)}</p>`).join("")}${arr1(k.vocabulary).length ? `<p><b>词块</b>　${k.vocabulary.map(escapeHTML).join("；")}</p>` : ""}${k.tips ? `<p><b>技巧</b>　${renderRichText(k.tips)}</p>` : ""}</div>`;
+    return h;
   }
 
-  function triggerDocDownload(html, filename) {
-    const blob = new Blob(["\ufeff", html], { type: "application/msword;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => {
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }, 500);
+  const docKind = (paper, mode) => (mode === "blank" ? "原卷" : mode === "wrong" ? "错题" : (paper.sections || []).some((s) => (s.questions || []).some((q) => q.solution)) ? "原题＋精讲" : "原题＋答案解析");
+  function docPaper(paper, mode, answersMap, marks) {
+    const blank = mode === "blank", secs = paper.sections || [], roman = secs.map((s, i) => (String(s.title || "").match(/^([一二三四五六七八九十]+)[、.]/) || [0, String(i + 1)])[1]);
+    const uniq = roman.filter((x, i) => roman.indexOf(x) === i), info = [paper.duration ? `考试时间 ${paper.duration} 分钟` : "", paper.totalScore ? `满分 ${paper.totalScore} 分` : ""].filter(Boolean).join("　");
+    const pv = getPaperProvenance(paper), line = [...new Set([pv.district, paper.year ? `${paper.year} 年` : "", paper.grade, paper.subject, pv.examType].filter(Boolean))].join("　·　");
+    return `<h1>${escapeHTML(cleanPaperTitle(paper.title))}</h1><p class="sub-meta">${escapeHTML(line)}</p>${info ? `<p class="sub-meta">${info}</p>` : ""}${blank ? "" : `<p class="doc-tag">${docKind(paper, mode)}</p>`}${blank ? `<p class="student-line">学校 ______________　班级 __________　姓名 ______________　考号 ______________</p>${uniq.length > 1 && uniq.length <= 9 ? `<table class="score-tbl"><tr><th>题号</th>${uniq.map((r) => `<th>${escapeHTML(r)}</th>`).join("")}<th>总分</th></tr><tr><td>得分</td>${uniq.map(() => "<td></td>").join("")}<td></td></tr></table>` : ""}` : ""}${secs.map((s) => docSection(paper, s, mode, answersMap, { paper, marks: marks || {} })).join("")}<p class="footer-note">泉城题库　brainoralgorithm.github.io/TutorialWebsite</p>`;
   }
+
+  // 用到的公式、斜体写法都跟着这套试卷的学科走
+  function asPaper(paper, f) { const keep = engineState.paper; engineState.paper = paper; try { return f(); } finally { engineState.paper = keep; } }
 
   async function downloadPaperWord(paperOrId, mode) {
     const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
+    UI.toast("正在生成 Word，请稍等");
     let paper = engineState.paper && engineState.paper.id === pid ? engineState.paper : null;
-    if (!paper) { try { paper = await window.QCData.load(pid); } catch { UI.toast("试卷没有加载出来，请检查网络后再试"); return; } }
-    const cur = engineState.paper && engineState.paper.id === paper.id;
-    const saved = cur ? null : loadPaperProgress(paper.id);
-    const answersMap = cur ? engineState.answers : (saved && saved.answers) || {};
-    const marks = cur ? engineState.selfMarks : (saved && saved.selfMarks) || {};
-
-    const visualIds = new Set();
-    (paper.sections || []).forEach((sec) => {
-      const sv = getSectionVisualId(paper, sec);
-      if (sv && getIllustrationSVG(sv)) visualIds.add(sv);
-      (sec.questions || []).forEach((q) => {
-        const qv = getQuestionVisualId(paper, sec, q);
-        if (qv && getIllustrationSVG(qv)) visualIds.add(qv);
-        if (mode === "full" || mode === "wrong") {
-          const av = getAnswerVisualId(paper, sec, q);
-          if (av && getIllustrationSVG(av)) visualIds.add(av);
-        }
-        const ov = getOptionVisualMap(paper, sec, q);
-        if (ov) Object.values(ov).forEach((id) => { if (getIllustrationSVG(id)) visualIds.add(id); });
-      });
-    });
-
-    const pngMap = await rasterizeVisualIds(visualIds);
-    docMode = true;
-    let html = "";
-    try { html = buildWordHTML(paper, mode, pngMap, answersMap, marks); } finally { docMode = false; }
-    const suffix = mode === "wrong" ? "（错题）" : mode === "full" ? "（含答案解析）" : "（原卷）";
-    triggerDocDownload(html, `${paper.title}${suffix}.doc`);
+    try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
+    const cur = engineState.paper && engineState.paper.id === paper.id, saved = cur ? null : loadPaperProgress(paper.id);
+    const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
+    const kind = docKind(paper, mode);
+    try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
     closeExportModal();
-    UI.toast(`已下载：${paper.shortTitle || paper.title}${suffix}`);
+    UI.toast(`已下载：${paper.shortTitle || paper.title}（${kind}）`);
   }
 
   async function downloadWrongBookWord(items) {
     const list = Array.isArray(items) && items.length ? items : getWrongBook();
     if (!list.length) { UI.toast("错题本还是空的"); return; }
-    // 配图存在各自的试卷里，先把用到的试卷加载进来
-    await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).catch(() => null)));
-    const visualIds = new Set();
-    list.forEach((it) => {
-      if (it.visualId && getIllustrationSVG(it.visualId)) visualIds.add(it.visualId);
-      if (it.optionVisuals) Object.values(it.optionVisuals).forEach((id) => { if (getIllustrationSVG(id)) visualIds.add(id); });
-    });
-    const pngMap = await rasterizeVisualIds(visualIds);
-
-    docMode = true;
-    const itemsHTML = list.map((it, idx) => {
-      const hasImg = Boolean(it.visualId && pngMap[it.visualId] && pngMap[it.visualId].src);
-      const cleanStem = hasImg ? stripPictureSpoiler(it.stem) : it.stem;
-      return `
-        <div class="q-item">
-          <p class="q-stem"><strong>${idx + 1}.</strong> <span style="color:#0369a1;">[${escapeHTML(it.paperTitle)} · ${escapeHTML(it.secTitle)} · 第${escapeHTML(it.qNum)}题]</span></p>
-          ${hasImg ? `<p class="doc-img-wrap" style="text-align:left;"><img src="${pngMap[it.visualId].src}" width="210" /></p>` : ""}
-          <p class="q-stem">${renderRichText(cleanStem)}</p>
-          ${it.options && it.options.length ? buildOptionTableHTML({ type: it.secType }, { options: it.options }, it.optionVisuals, pngMap) : ""}
-          <div class="ans-block">
-            <p class="wrong-tag">【上次作答】${escapeHTML(it.userWrongAnswer || "未作答")}（错过 ${it.wrongCount || 1} 次）</p>
-            <p><strong>【正确答案】</strong>${escapeHTML(formatPlainAnswer(it.answer))}</p>
-            ${it.analysis ? `<p><strong>【解析】</strong>${renderRichText(it.analysis)}</p>` : ""}
-            ${it.keyPoint ? `<p><strong>【考点】</strong>${renderRichText(it.keyPoint)}</p>` : ""}
-          </div>
-        </div>
-      `;
-    }).join("");
-    docMode = false;
-
-    const html = `
-      <html xmlns:o="urn:schemas-microsoft-com:office:office"
-            xmlns:w="urn:schemas-microsoft-com:office:word"
-            xmlns="http://www.w3.org/TR/REC-html40">
-      <head>
-        <meta charset="utf-8" />
-        <title>泉城题库 · 错题本</title>
-        <style>${buildPrintGradeWordCSS()}</style>
-      </head>
-      <body>
-                <h1>错题本（共 ${list.length} 题）</h1>
-        ${itemsHTML}
-        <p class="footer-note">泉城题库 · brainoralgorithm.github.io/TutorialWebsite</p>
-      </body>
-      </html>
-    `;
-    triggerDocDownload(html, `错题本（${list.length} 题）.doc`);
+    UI.toast("正在生成 Word，请稍等");
+    const papers = {};
+    await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));   // 配图和最新解析都在各自的试卷里
+    try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
+    const html = `<h1>错题本</h1><p class="sub-meta">共 ${list.length} 题</p>${list.map((it, i) => {
+      const p = papers[it.paperId], sec = p && (p.sections || []).find((s) => s.id === it.secId || s.title === it.secTitle && (s.questions || []).some((q) => String(q.num) === String(it.qNum))), q = sec && (sec.questions || []).find((x) => String(x.num) === String(it.qNum));
+      const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
+      return asPaper(p || engineState.paper || { subject: "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, docMine("上次作答", it.userWrongAnswer, `错过 ${it.wrongCount || 1} 次`))}`);
+    }).join("")}<p class="footer-note">泉城题库　brainoralgorithm.github.io/TutorialWebsite</p>`;
+    try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
     UI.toast(`已下载错题本，共 ${list.length} 题`);
   }
 
@@ -2628,7 +2266,7 @@
   window.QuanchengExamEngine = {
     renderAnswerFor,
     getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
-    downloadPaperWord, downloadWrongBookWord, openExportModal, getPaperMetaCounts, loadPaperProgress,
+    downloadPaperWord, downloadWrongBookWord, loadDocx, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
     getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, getIllustrationSVG, openZoomModal,
     renderRichText, cleanPaperTitle, ICO,
     getPrefs: () => engineState.prefs,

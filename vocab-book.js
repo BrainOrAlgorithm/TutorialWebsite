@@ -560,18 +560,11 @@
   function exportDoc(bookId) {
     const list = entriesOf(bookId).slice().sort((a, b) => b.addedAt - a.addedAt);
     const name = bookId === "all" ? "全部单词" : (bookById(bookId) || {}).name || "单词本";
-    const rows = list.map((e, i) => {
+    const html = `<h1>${esc(name)}</h1><p class="sub-meta">共 ${list.length} 个单词</p><table class="score-tbl"><tr><th>单词</th><th>意思</th><th>例句</th></tr>${list.map((e, i) => {
       const x = e.examples[0] || {};
-      return `<tr><td>${i + 1}</td><td><b>${esc(e.w)}</b> ${esc(e.pos || "")}</td><td>${esc(e.zh || "")}</td><td>${esc(x.en || "")}<br><span style="color:#555">${esc(x.zh || "")}</span><br><span style="color:#888;font-size:9pt">${esc(x.paperTitle || "")}${x.secTitle ? " · " + esc(x.secTitle) : ""}</span></td></tr>`;
-    }).join("");
-    const html = `<html><head><meta charset="utf-8"><title>${esc(name)}</title><style>body{font-family:"Microsoft YaHei",sans-serif;font-size:11pt}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:5px;vertical-align:top}th{background:#eef3fc}</style></head><body><h2>${esc(name)}（${list.length} 个）</h2><table><tr><th>#</th><th>单词</th><th>释义</th><th>原文例句与出处</th></tr>${rows}</table></body></html>`;
-    const blob = new Blob(["\ufeff" + html], { type: "application/msword" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `${name}.doc`;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      return `<tr><td><p data-jc="left">${i + 1}. <b>${esc(e.w)}</b> <span class="dim">${esc(e.pos || "")}</span></p></td><td><p data-jc="left">${esc(e.zh || "")}</p></td><td>${x.en ? `<p data-jc="left">${esc(x.en)}</p>` : ""}${x.zh ? `<p data-jc="left"><span class="dim">${esc(x.zh)}</span></p>` : ""}${x.paperTitle ? `<p data-jc="left"><span class="dim">${esc(x.paperTitle)}</span></p>` : ""}</td></tr>`;
+    }).join("")}</table>`;
+    window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => window.QCUI && window.QCUI.toast("Word 没有生成出来，请检查网络后再试"));
   }
 
   document.addEventListener("click", (e) => {

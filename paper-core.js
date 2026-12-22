@@ -298,7 +298,7 @@
 
   // 大题短标题：去掉分值说明和“二（一）”“第二节”这类层级，书名号、引号里的间隔号不当分隔符
   function getShortSectionTitle(title) {
-    const keep = String(title || "").replace(/《[^》]*》|“[^”]*”/g, (m) => m.replace(/·/g, "\u0001"));
+    const keep = String(title || "").replace(/《[^》]*》|“[^”]*”|【[^】]*】/g, (m) => m.replace(/·/g, "\u0001"));
     const clean = keep.replace(/（(?![一二三四五六七八九十]+）)[^（）]*(?:（[^（）]*）[^（）]*)*）/g, "").trim();
     const parts = clean.split("·").map((x) => x.trim()).filter(Boolean);
     const strip = (t) => t.replace(/^第[一二三四五六七八九十]+(?:节|部分)\s*/, "").replace(/^[一二三四五六七八九十]+(?:（[一二三四五六七八九十]+）)+[、．.\s]*/, "").replace(/^（[一二三四五六七八九十]+）\s*(?=\S)/, "").replace(/^第\s*\d+(?:\s*[-–~～]\s*\d+)?\s*题\s*(?=\S)/, "").trim();
