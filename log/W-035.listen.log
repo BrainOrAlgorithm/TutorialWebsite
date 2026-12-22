@@ -1,0 +1,7 @@
+W-035: 182 clips, 179 pass at once
+  seed 1: 3 tried, 1 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-035: clips 182 first 179 other seed 1 left 2
+LEFT w it-be-hard-for-sb-to-do-sth | it be hard for somebody to do something. | Next word, it'd be hard for somebody to do something. / Next word. It'd be hard for somebody to do something. | 0.071 []
+LEFT w it-s-said-that~3cc373aa | It's said that. | Next word. It said that. / Next word. It said that. | 0.111 []

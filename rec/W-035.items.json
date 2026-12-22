@@ -1,0 +1,2166 @@
+{
+ "id": "W-035",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "investment",
+   "pos": "n.",
+   "key": "investment",
+   "text": "investment.",
+   "ps": "ɪnvˈɛstmᵊnt .",
+   "file": "audio/w/investment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invisible",
+   "pos": "adj.",
+   "key": "invisible",
+   "text": "invisible.",
+   "ps": "ɪnvˈɪzəbᵊl .",
+   "file": "audio/w/invisible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invisible",
+   "pos": "",
+   "key": "invisible",
+   "text": "invisible.",
+   "ps": "ɪnvˈɪzəbᵊl .",
+   "file": "audio/w/invisible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invitation",
+   "pos": "",
+   "key": "invitation",
+   "text": "invitation.",
+   "ps": "ˌɪnvətˈAʃən .",
+   "file": "audio/w/invitation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invitation",
+   "pos": "n.",
+   "key": "invitation",
+   "text": "invitation.",
+   "ps": "ˌɪnvətˈAʃən .",
+   "file": "audio/w/invitation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invitation card",
+   "pos": "phr.",
+   "key": "invitation-card",
+   "text": "invitation card.",
+   "ps": "ˌɪnvətˈAʃən kˈɑɹd .",
+   "file": "audio/w/invitation-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invitation card",
+   "pos": "",
+   "key": "invitation-card",
+   "text": "invitation card.",
+   "ps": "ˌɪnvətˈAʃən kˈɑɹd .",
+   "file": "audio/w/invitation-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite",
+   "pos": "v.",
+   "key": "invite",
+   "text": "invite.",
+   "ps": "ɪnvˈIt .",
+   "file": "audio/w/invite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite",
+   "pos": "",
+   "key": "invite",
+   "text": "invite.",
+   "ps": "ɪnvˈIt .",
+   "file": "audio/w/invite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb to ...",
+   "pos": "phr.",
+   "key": "invite-sb-to~63fe8c28",
+   "text": "invite somebody to.",
+   "ps": "ɪnvˈIt sˈʌmbədi tu .",
+   "file": "audio/w/invite-sb-to~63fe8c28.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb to dinner",
+   "pos": "",
+   "key": "invite-sb-to-dinner",
+   "text": "invite somebody to dinner.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈɪnəɹ .",
+   "file": "audio/w/invite-sb-to-dinner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb. to do",
+   "pos": "",
+   "key": "invite-sb-to-do~2994513b",
+   "text": "invite somebody to do.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈu .",
+   "file": "audio/w/invite-sb-to-do~2994513b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb to do sth",
+   "pos": "phr.",
+   "key": "invite-sb-to-do-sth",
+   "text": "invite somebody to do something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb. to do sth.",
+   "pos": "phr.",
+   "key": "invite-sb-to-do-sth~0677266c",
+   "text": "invite somebody to do something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-do-sth~0677266c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb. to do sth.",
+   "pos": "",
+   "key": "invite-sb-to-do-sth~0677266c",
+   "text": "invite somebody to do something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-do-sth~0677266c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb to do sth",
+   "pos": "",
+   "key": "invite-sb-to-do-sth",
+   "text": "invite somebody to do something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb. to sth.",
+   "pos": "phr.",
+   "key": "invite-sb-to-sth~726b68ef",
+   "text": "invite somebody to something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-sth~726b68ef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite sb. to sth.",
+   "pos": "",
+   "key": "invite-sb-to-sth~726b68ef",
+   "text": "invite somebody to something.",
+   "ps": "ɪnvˈIt sˈʌmbədi tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/invite-sb-to-sth~726b68ef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invited",
+   "pos": "v.",
+   "key": "invited",
+   "text": "invited.",
+   "ps": "ɪnvˈITᵻd .",
+   "file": "audio/w/invited.opus"
+  },
+  {
+   "kind": "w",
+   "w": "involve",
+   "pos": "v.",
+   "key": "involve",
+   "text": "involve.",
+   "ps": "ɪnvˈɑlv .",
+   "file": "audio/w/involve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "IQ",
+   "pos": "n.",
+   "key": "iq~6be90c6f",
+   "text": "IQ.",
+   "ps": "ˌIkjˈu .",
+   "file": "audio/w/iq~6be90c6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "IQ",
+   "pos": "",
+   "key": "iq~6be90c6f",
+   "text": "IQ.",
+   "ps": "ˌIkjˈu .",
+   "file": "audio/w/iq~6be90c6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "iron",
+   "pos": "n.",
+   "key": "iron",
+   "text": "iron.",
+   "ps": "ˈIəɹn .",
+   "file": "audio/w/iron.opus"
+  },
+  {
+   "kind": "w",
+   "w": "iron",
+   "pos": "",
+   "key": "iron",
+   "text": "iron.",
+   "ps": "ˈIəɹn .",
+   "file": "audio/w/iron.opus"
+  },
+  {
+   "kind": "w",
+   "w": "irreplaceable",
+   "pos": "adj.",
+   "key": "irreplaceable",
+   "text": "irreplaceable.",
+   "ps": "ˌɪɹɹəplˈAsəbᵊl .",
+   "file": "audio/w/irreplaceable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "irreplaceable",
+   "pos": "",
+   "key": "irreplaceable",
+   "text": "irreplaceable.",
+   "ps": "ˌɪɹɹəplˈAsəbᵊl .",
+   "file": "audio/w/irreplaceable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is",
+   "pos": "v.",
+   "key": "is",
+   "text": "is.",
+   "ps": "ɪz .",
+   "file": "audio/w/is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is",
+   "pos": "",
+   "key": "is",
+   "text": "is.",
+   "ps": "ɪz .",
+   "file": "audio/w/is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is shopping",
+   "pos": "",
+   "key": "is-shopping",
+   "text": "is shopping.",
+   "ps": "ɪz ʃˈɑpɪŋ .",
+   "file": "audio/w/is-shopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is sleeping",
+   "pos": "",
+   "key": "is-sleeping",
+   "text": "is sleeping.",
+   "ps": "ɪz slˈipɪŋ .",
+   "file": "audio/w/is-sleeping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Is something the matter?",
+   "pos": "phr.",
+   "key": "is-something-the-matter~c864759c",
+   "text": "Is something the matter?",
+   "ps": "ˌɪz sˈʌmθˌɪŋ ðə mˈæTəɹ ?",
+   "file": "audio/w/is-something-the-matter~c864759c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Is that ... speaking?",
+   "pos": "phr.",
+   "key": "is-that-speaking~2afa89bf",
+   "text": "Is that something speaking?",
+   "ps": "ˌɪz ðæt sˈʌmθˌɪŋ spˈikɪŋ ?",
+   "file": "audio/w/is-that-speaking~2afa89bf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Is there …?",
+   "pos": "",
+   "key": "is-there~2cfae03c",
+   "text": "Is there?",
+   "ps": "ˌɪz ðˈɛɹ ?",
+   "file": "audio/w/is-there~2cfae03c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "island",
+   "pos": "n.",
+   "key": "island",
+   "text": "island.",
+   "ps": "ˈIlənd .",
+   "file": "audio/w/island.opus"
+  },
+  {
+   "kind": "w",
+   "w": "island",
+   "pos": "",
+   "key": "island",
+   "text": "island.",
+   "ps": "ˈIlənd .",
+   "file": "audio/w/island.opus"
+  },
+  {
+   "kind": "w",
+   "w": "isle",
+   "pos": "n.",
+   "key": "isle",
+   "text": "isle.",
+   "ps": "ˈIl .",
+   "file": "audio/w/isle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "isn't always",
+   "pos": "phr.",
+   "key": "isn-t-always~80d7d033",
+   "text": "isn't always.",
+   "ps": "ˈɪzᵊnt ˈɔlwˌAz .",
+   "file": "audio/w/isn-t-always~80d7d033.opus"
+  },
+  {
+   "kind": "w",
+   "w": "issue",
+   "pos": "n.",
+   "key": "issue",
+   "text": "issue.",
+   "ps": "ˈɪʃu .",
+   "file": "audio/w/issue.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it",
+   "pos": "pron.",
+   "key": "it",
+   "text": "it.",
+   "ps": "ɪt .",
+   "file": "audio/w/it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it be hard for sb to do sth",
+   "pos": "phr.",
+   "key": "it-be-hard-for-sb-to-do-sth",
+   "text": "it be hard for somebody to do something.",
+   "ps": "ɪt bi hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-be-hard-for-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It doesn't matter.",
+   "pos": "",
+   "key": "it-doesn-t-matter~c427a713",
+   "text": "It doesn't matter.",
+   "ps": "ˌɪt dˈʌzᵊnt mˈæTəɹ .",
+   "file": "audio/w/it-doesn-t-matter~c427a713.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it has been said that",
+   "pos": "phr.",
+   "key": "it-has-been-said-that",
+   "text": "it has been said that.",
+   "ps": "ɪt hæz bɪn sˈɛd ðˈæt .",
+   "file": "audio/w/it-has-been-said-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is + adj. + of sb. to do sth.",
+   "pos": "phr.",
+   "key": "it-is-adj-of-sb-to-do-sth~8e70f210",
+   "text": "It is, adjective, of somebody to do something.",
+   "ps": "ˌɪt ɪz , ˈæʤəktɪv , ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-is-adj-of-sb-to-do-sth~8e70f210.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is believed that ...",
+   "pos": "phr.",
+   "key": "it-is-believed-that~3063649f",
+   "text": "It is believed that.",
+   "ps": "ˌɪt ɪz bəlˈivd ðˈæt .",
+   "file": "audio/w/it-is-believed-that~3063649f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is hard for sb to do sth.",
+   "pos": "phr.",
+   "key": "it-is-hard-for-sb-to-do-sth~f239488a",
+   "text": "It is hard for somebody to do something.",
+   "ps": "ˌɪt ɪz hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-is-hard-for-sb-to-do-sth~f239488a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it is known to all that",
+   "pos": "phr.",
+   "key": "it-is-known-to-all-that",
+   "text": "it is known to all that.",
+   "ps": "ɪt ɪz nˈOn tʊ ˈɔl ðˈæt .",
+   "file": "audio/w/it-is-known-to-all-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is one's duty to do sth.",
+   "pos": "phr.",
+   "key": "it-is-one-s-duty-to-do-sth~5a589fed",
+   "text": "It is one's duty to do something.",
+   "ps": "ˌɪt ɪz wˈʌnz dˈuTi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-is-one-s-duty-to-do-sth~5a589fed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is said that ...",
+   "pos": "phr.",
+   "key": "it-is-said-that~ea902ae0",
+   "text": "It is said that.",
+   "ps": "ˌɪt ɪz sˈɛd ðˈæt .",
+   "file": "audio/w/it-is-said-that~ea902ae0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is said that ...",
+   "pos": "",
+   "key": "it-is-said-that~ea902ae0",
+   "text": "It is said that.",
+   "ps": "ˌɪt ɪz sˈɛd ðˈæt .",
+   "file": "audio/w/it-is-said-that~ea902ae0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is the same with ...",
+   "pos": "phr.",
+   "key": "it-is-the-same-with~be62386f",
+   "text": "It is the same with.",
+   "ps": "ˌɪt ɪz ðə sˈAm wɪð .",
+   "file": "audio/w/it-is-the-same-with~be62386f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is time for sb to do sth",
+   "pos": "phr.",
+   "key": "it-is-time-for-sb-to-do-sth~359b174c",
+   "text": "It is time for somebody to do something.",
+   "ps": "ˌɪt ɪz tˈIm fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-is-time-for-sb-to-do-sth~359b174c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it is time to do sth",
+   "pos": "phr.",
+   "key": "it-is-time-to-do-sth",
+   "text": "it is time to do something.",
+   "ps": "ɪt ɪz tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-is-time-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It is widely believed that ...",
+   "pos": "phr.",
+   "key": "it-is-widely-believed-that~e054365f",
+   "text": "It is widely believed that.",
+   "ps": "ˌɪt ɪz wˈIdli bəlˈivd ðˈæt .",
+   "file": "audio/w/it-is-widely-believed-that~e054365f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It looks like ...",
+   "pos": "phr.",
+   "key": "it-looks-like~e59888fd",
+   "text": "It looks like.",
+   "ps": "ˌɪt lˈʊks lˈIk .",
+   "file": "audio/w/it-looks-like~e59888fd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's a deal.",
+   "pos": "phr.",
+   "key": "it-s-a-deal~a964fa8d",
+   "text": "It's a deal.",
+   "ps": "ˌɪts ɐ dˈil .",
+   "file": "audio/w/it-s-a-deal~a964fa8d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's a good idea to do sth.",
+   "pos": "phr.",
+   "key": "it-s-a-good-idea-to-do-sth~99228894",
+   "text": "It's a good idea to do something.",
+   "ps": "ˌɪts ɐ ɡˈʊd Idˈiə tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-a-good-idea-to-do-sth~99228894.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's a good idea to do sth",
+   "pos": "phr.",
+   "key": "it-s-a-good-idea-to-do-sth~f8a28f12",
+   "text": "it's a good idea to do something.",
+   "ps": "ɪts ɐ ɡˈʊd Idˈiə tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-a-good-idea-to-do-sth~f8a28f12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's a good time to do …",
+   "pos": "phr.",
+   "key": "it-s-a-good-time-to-do~5fd08885",
+   "text": "It's a good time to do.",
+   "ps": "ˌɪts ɐ ɡˈʊd tˈIm tə dˈu .",
+   "file": "audio/w/it-s-a-good-time-to-do~5fd08885.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's + adj. + for sb. + to do sth.",
+   "pos": "phr.",
+   "key": "it-s-adj-for-sb-to-do-sth~286c6af9",
+   "text": "It's, adjective, for somebody, to do something.",
+   "ps": "ˌɪts , ˈæʤəktɪv , fɔɹ sˈʌmbədi , tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-adj-for-sb-to-do-sth~286c6af9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's best (not) to do sth",
+   "pos": "phr.",
+   "key": "it-s-best-not-to-do-sth~b2c1b5fb",
+   "text": "It's best not to do something.",
+   "ps": "ˌɪts bˈɛst nˌɑt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-best-not-to-do-sth~b2c1b5fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's better to do sth",
+   "pos": "phr.",
+   "key": "it-s-better-to-do-sth~6e9d19bf",
+   "text": "it's better to do something.",
+   "ps": "ɪts bˈɛTəɹ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-better-to-do-sth~6e9d19bf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's better to do ... than ...",
+   "pos": "phr.",
+   "key": "it-s-better-to-do-than~fe071e3d",
+   "text": "It's better to do something than something.",
+   "ps": "ˌɪts bˈɛTəɹ tə dˈu sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-better-to-do-than~fe071e3d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's easy for sb. to do sth.",
+   "pos": "phr.",
+   "key": "it-s-easy-for-sb-to-do-sth~86cf8c61",
+   "text": "it's easy for somebody to do something.",
+   "ps": "ɪts ˈizi fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-easy-for-sb-to-do-sth~86cf8c61.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's hard for sb. to do",
+   "pos": "phr.",
+   "key": "it-s-hard-for-sb-to-do~b003044b",
+   "text": "it's hard for somebody to do.",
+   "ps": "ɪts hˈɑɹd fɔɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/it-s-hard-for-sb-to-do~b003044b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's hard for sb. to do sth.",
+   "pos": "phr.",
+   "key": "it-s-hard-for-sb-to-do-sth~dc7e4abc",
+   "text": "It's hard for somebody to do something.",
+   "ps": "ˌɪts hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-hard-for-sb-to-do-sth~dc7e4abc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's kind of you.",
+   "pos": "",
+   "key": "it-s-kind-of-you~afafaf5c",
+   "text": "It's kind of you.",
+   "ps": "ˌɪts kˈInd ʌv ju .",
+   "file": "audio/w/it-s-kind-of-you~afafaf5c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's my honor to do sth.",
+   "pos": "phr.",
+   "key": "it-s-my-honor-to-do-sth~e93d591b",
+   "text": "It's my honor to do something.",
+   "ps": "ˌɪts mI ˈɑnəɹ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-my-honor-to-do-sth~e93d591b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's my pleasure.",
+   "pos": "",
+   "key": "it-s-my-pleasure~52912b9f",
+   "text": "It's my pleasure.",
+   "ps": "ˌɪts mI plˈɛʒəɹ .",
+   "file": "audio/w/it-s-my-pleasure~52912b9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's never too late to do sth.",
+   "pos": "phr.",
+   "key": "it-s-never-too-late-to-do-sth~ddc31f21",
+   "text": "It's never too late to do something.",
+   "ps": "ˌɪts nˈɛvəɹ tˈu lˈAt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-never-too-late-to-do-sth~ddc31f21.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's never too late to do sth.",
+   "pos": "",
+   "key": "it-s-never-too-late-to-do-sth~ddc31f21",
+   "text": "It's never too late to do something.",
+   "ps": "ˌɪts nˈɛvəɹ tˈu lˈAt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-never-too-late-to-do-sth~ddc31f21.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's nice of sb to do sth",
+   "pos": "phr.",
+   "key": "it-s-nice-of-sb-to-do-sth~193d1156",
+   "text": "It's nice of somebody to do something.",
+   "ps": "ˌɪts nˈIs ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-nice-of-sb-to-do-sth~193d1156.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's nice of sb to do sth",
+   "pos": "",
+   "key": "it-s-nice-of-sb-to-do-sth~193d1156",
+   "text": "It's nice of somebody to do something.",
+   "ps": "ˌɪts nˈIs ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-nice-of-sb-to-do-sth~193d1156.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's not that ... It's that ...",
+   "pos": "phr.",
+   "key": "it-s-not-that-it-s-that~8408c0a4",
+   "text": "It's not that something It's that something.",
+   "ps": "ˌɪts nˌɑt ðæt sˈʌmθˌɪŋ ˌɪts ðˈæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-not-that-it-s-that~8408c0a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's one's turn to do",
+   "pos": "phr.",
+   "key": "it-s-one-s-turn-to-do~714c6935",
+   "text": "it's one's turn to do.",
+   "ps": "ɪts wˈʌnz tˈɜɹn tə dˈu .",
+   "file": "audio/w/it-s-one-s-turn-to-do~714c6935.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's reported that ...",
+   "pos": "phr.",
+   "key": "it-s-reported-that~7ca112f8",
+   "text": "It's reported that.",
+   "ps": "ˌɪts ɹəpˈɔɹTᵻd ðˈæt .",
+   "file": "audio/w/it-s-reported-that~7ca112f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's said that ...",
+   "pos": "phr.",
+   "key": "it-s-said-that~3cc373aa",
+   "text": "It's said that.",
+   "ps": "ˌɪts sˈɛd ðˈæt .",
+   "file": "audio/w/it-s-said-that~3cc373aa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's time for",
+   "pos": "phr.",
+   "key": "it-s-time-for~f1e37ae8",
+   "text": "it's time for.",
+   "ps": "ɪts tˈIm fɔɹ .",
+   "file": "audio/w/it-s-time-for~f1e37ae8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time for sb. to do sth.",
+   "pos": "phr.",
+   "key": "it-s-time-for-sb-to-do-sth~30375044",
+   "text": "It's time for somebody to do something.",
+   "ps": "ˌɪts tˈIm fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-sb-to-do-sth~30375044.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time for sb. to do sth.",
+   "pos": "",
+   "key": "it-s-time-for-sb-to-do-sth~30375044",
+   "text": "It's time for somebody to do something.",
+   "ps": "ˌɪts tˈIm fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-sb-to-do-sth~30375044.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time for sb to do sth",
+   "pos": "phr.",
+   "key": "it-s-time-for-sb-to-do-sth~63556a6e",
+   "text": "It's time for somebody to do something.",
+   "ps": "ˌɪts tˈIm fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-sb-to-do-sth~63556a6e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it’s time for sth",
+   "pos": "phr.",
+   "key": "it-s-time-for-sth~e756f5d5",
+   "text": "it’s time for something.",
+   "ps": "ɪts tˈIm fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-sth~e756f5d5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time for sth",
+   "pos": "phr.",
+   "key": "it-s-time-for-sth~bd539075",
+   "text": "It's time for something.",
+   "ps": "ˌɪts tˈIm fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-sth~bd539075.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time for … to …",
+   "pos": "phr.",
+   "key": "it-s-time-for-to~d6b705b9",
+   "text": "It's time for something to something.",
+   "ps": "ˌɪts tˈIm fɔɹ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-for-to~d6b705b9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time to do",
+   "pos": "phr.",
+   "key": "it-s-time-to-do~9995da9d",
+   "text": "It's time to do.",
+   "ps": "ˌɪts tˈIm tə dˈu .",
+   "file": "audio/w/it-s-time-to-do~9995da9d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's time to do sth",
+   "pos": "phr.",
+   "key": "it-s-time-to-do-sth~e53add70",
+   "text": "It's time to do something.",
+   "ps": "ˌɪts tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-to-do-sth~e53add70.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's time to do sth.",
+   "pos": "phr.",
+   "key": "it-s-time-to-do-sth~1340c25a",
+   "text": "it's time to do something.",
+   "ps": "ɪts tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-to-do-sth~1340c25a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's true that ...",
+   "pos": "phr.",
+   "key": "it-s-true-that~6b6d97a9",
+   "text": "It's true that.",
+   "ps": "ˌɪts tɹˈu ðˈæt .",
+   "file": "audio/w/it-s-true-that~6b6d97a9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it seems ...",
+   "pos": "phr.",
+   "key": "it-seems~2bc11fa5",
+   "text": "it seems.",
+   "ps": "ɪt sˈimz .",
+   "file": "audio/w/it-seems~2bc11fa5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it seems like",
+   "pos": "phr.",
+   "key": "it-seems-like",
+   "text": "it seems like.",
+   "ps": "ɪt sˈimz lˈIk .",
+   "file": "audio/w/it-seems-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it seems that",
+   "pos": "phr.",
+   "key": "it-seems-that",
+   "text": "it seems that.",
+   "ps": "ɪt sˈimz ðˈæt .",
+   "file": "audio/w/it-seems-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it seems that ...",
+   "pos": "phr.",
+   "key": "it-seems-that~8aaa2dde",
+   "text": "it seems that.",
+   "ps": "ɪt sˈimz ðˈæt .",
+   "file": "audio/w/it-seems-that~8aaa2dde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it takes + 时间",
+   "pos": "phr.",
+   "key": "it-takes~cebe08ca",
+   "text": "it takes, time.",
+   "ps": "ɪt tˈAks , tˈIm .",
+   "file": "audio/w/it-takes~cebe08ca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes ... for sb to do sth",
+   "pos": "phr.",
+   "key": "it-takes-for-sb-to-do-sth~c02f7769",
+   "text": "It takes something for somebody to do something.",
+   "ps": "ˌɪt tˈAks sˈʌmθˌɪŋ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-for-sb-to-do-sth~c02f7769.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes ... for sb. to do sth.",
+   "pos": "",
+   "key": "it-takes-for-sb-to-do-sth~c860ba63",
+   "text": "It takes something for somebody to do something.",
+   "ps": "ˌɪt tˈAks sˈʌmθˌɪŋ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-for-sb-to-do-sth~c860ba63.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it takes sb + 时间",
+   "pos": "phr.",
+   "key": "it-takes-sb~0c8f039d",
+   "text": "it takes somebody, time.",
+   "ps": "ɪt tˈAks sˈʌmbədi , tˈIm .",
+   "file": "audio/w/it-takes-sb~0c8f039d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes sb. +",
+   "pos": "",
+   "key": "it-takes-sb~57ec3844",
+   "text": "It takes somebody.",
+   "ps": "ˌɪt tˈAks sˈʌmbədi .",
+   "file": "audio/w/it-takes-sb~57ec3844.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it takes sb (some time) to do sth",
+   "pos": "phr.",
+   "key": "it-takes-sb-some-time-to-do-sth~8d342162",
+   "text": "it takes somebody some time to do something.",
+   "ps": "ɪt tˈAks sˈʌmbədi sˌʌm tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-sb-some-time-to-do-sth~8d342162.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes (some) time for sth. to do",
+   "pos": "phr.",
+   "key": "it-takes-some-time-for-sth-to-do~88e81a26",
+   "text": "It takes some time for something to do.",
+   "ps": "ˌɪt tˈAks sˌʌm tˈIm fɔɹ sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/it-takes-some-time-for-sth-to-do~88e81a26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it takes time to do",
+   "pos": "phr.",
+   "key": "it-takes-time-to-do",
+   "text": "it takes time to do.",
+   "ps": "ɪt tˈAks tˈIm tə dˈu .",
+   "file": "audio/w/it-takes-time-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it takes time to do sth",
+   "pos": "phr.",
+   "key": "it-takes-time-to-do-sth",
+   "text": "it takes time to do something.",
+   "ps": "ɪt tˈAks tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-time-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes ... to do sth.",
+   "pos": "phr.",
+   "key": "it-takes-to-do-sth~a0d5a505",
+   "text": "It takes something to do something.",
+   "ps": "ˌɪt tˈAks sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-to-do-sth~a0d5a505.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it turns out that",
+   "pos": "phr.",
+   "key": "it-turns-out-that",
+   "text": "it turns out that.",
+   "ps": "ɪt tˈɜɹnz ˈWt ðˈæt .",
+   "file": "audio/w/it-turns-out-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it turns out that",
+   "pos": "",
+   "key": "it-turns-out-that",
+   "text": "it turns out that.",
+   "ps": "ɪt tˈɜɹnz ˈWt ðˈæt .",
+   "file": "audio/w/it-turns-out-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It was believed that ...",
+   "pos": "phr.",
+   "key": "it-was-believed-that~6c59f6be",
+   "text": "It was believed that.",
+   "ps": "ˌɪt wʌz bəlˈivd ðˈæt .",
+   "file": "audio/w/it-was-believed-that~6c59f6be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It was reported that …",
+   "pos": "phr.",
+   "key": "it-was-reported-that~4bb76795",
+   "text": "It was reported that.",
+   "ps": "ˌɪt wʌz ɹəpˈɔɹTᵻd ðˈæt .",
+   "file": "audio/w/it-was-reported-that~4bb76795.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it wasn't long before ...",
+   "pos": "phr.",
+   "key": "it-wasn-t-long-before~d6cef62d",
+   "text": "it wasn't long before.",
+   "ps": "ɪt wˈʌzᵊnt lˈɔŋ bəfˈɔɹ .",
+   "file": "audio/w/it-wasn-t-long-before~d6cef62d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It would be better if ...",
+   "pos": "phr.",
+   "key": "it-would-be-better-if~644e3e49",
+   "text": "It would be better if.",
+   "ps": "ˌɪt wʊd bi bˈɛTəɹ ɪf .",
+   "file": "audio/w/it-would-be-better-if~644e3e49.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Italy",
+   "pos": "n.",
+   "key": "italy~3415f00c",
+   "text": "Italy.",
+   "ps": "ˈɪTəli .",
+   "file": "audio/w/italy~3415f00c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "item",
+   "pos": "n.",
+   "key": "item",
+   "text": "item.",
+   "ps": "ˈITəm .",
+   "file": "audio/w/item.opus"
+  },
+  {
+   "kind": "w",
+   "w": "its",
+   "pos": "pron.",
+   "key": "its",
+   "text": "its.",
+   "ps": "ɪts .",
+   "file": "audio/w/its.opus"
+  },
+  {
+   "kind": "w",
+   "w": "itself",
+   "pos": "pron.",
+   "key": "itself",
+   "text": "itself.",
+   "ps": "ɪtsˈɛlf .",
+   "file": "audio/w/itself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jacket",
+   "pos": "n.",
+   "key": "jacket",
+   "text": "jacket.",
+   "ps": "ʤˈækət .",
+   "file": "audio/w/jacket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jacket",
+   "pos": "",
+   "key": "jacket",
+   "text": "jacket.",
+   "ps": "ʤˈækət .",
+   "file": "audio/w/jacket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jam",
+   "pos": "n.",
+   "key": "jam",
+   "text": "jam.",
+   "ps": "ʤˈæm .",
+   "file": "audio/w/jam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "January",
+   "pos": "n.",
+   "key": "january~9d2cfb7d",
+   "text": "January.",
+   "ps": "ʤˈænjəwˌɛɹi .",
+   "file": "audio/w/january~9d2cfb7d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Japan",
+   "pos": "n.",
+   "key": "japan~a28f44fb",
+   "text": "Japan.",
+   "ps": "ʤəpˈæn .",
+   "file": "audio/w/japan~a28f44fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Japan",
+   "pos": "",
+   "key": "japan~a28f44fb",
+   "text": "Japan.",
+   "ps": "ʤəpˈæn .",
+   "file": "audio/w/japan~a28f44fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jar",
+   "pos": "n.",
+   "key": "jar",
+   "text": "jar.",
+   "ps": "ʤˈɑɹ .",
+   "file": "audio/w/jar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jar",
+   "pos": "",
+   "key": "jar",
+   "text": "jar.",
+   "ps": "ʤˈɑɹ .",
+   "file": "audio/w/jar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jay",
+   "pos": "n.",
+   "key": "jay",
+   "text": "jay.",
+   "ps": "ʤˈA .",
+   "file": "audio/w/jay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jazz",
+   "pos": "n.",
+   "key": "jazz",
+   "text": "jazz.",
+   "ps": "ʤˈæz .",
+   "file": "audio/w/jazz.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jeans",
+   "pos": "n.",
+   "key": "jeans",
+   "text": "jeans.",
+   "ps": "ʤˈinz .",
+   "file": "audio/w/jeans.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jewel",
+   "pos": "n.",
+   "key": "jewel",
+   "text": "jewel.",
+   "ps": "ʤˈuᵊl .",
+   "file": "audio/w/jewel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jewel",
+   "pos": "",
+   "key": "jewel",
+   "text": "jewel.",
+   "ps": "ʤˈuᵊl .",
+   "file": "audio/w/jewel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jewelry",
+   "pos": "n.",
+   "key": "jewelry",
+   "text": "jewelry.",
+   "ps": "ʤˈuᵊlɹi .",
+   "file": "audio/w/jewelry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "job",
+   "pos": "n.",
+   "key": "job",
+   "text": "job.",
+   "ps": "ʤˈɑb .",
+   "file": "audio/w/job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jog",
+   "pos": "v.",
+   "key": "jog",
+   "text": "jog.",
+   "ps": "ʤˈɑɡ .",
+   "file": "audio/w/jog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jog",
+   "pos": "",
+   "key": "jog",
+   "text": "jog.",
+   "ps": "ʤˈɑɡ .",
+   "file": "audio/w/jog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jogging",
+   "pos": "",
+   "key": "jogging",
+   "text": "jogging.",
+   "ps": "ʤˈɑɡɪŋ .",
+   "file": "audio/w/jogging.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jogging",
+   "pos": "n.",
+   "key": "jogging",
+   "text": "jogging.",
+   "ps": "ʤˈɑɡɪŋ .",
+   "file": "audio/w/jogging.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "v.",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join hands",
+   "pos": "phr.",
+   "key": "join-hands",
+   "text": "join hands.",
+   "ps": "ʤˈYn hˈændz .",
+   "file": "audio/w/join-hands.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join hands",
+   "pos": "",
+   "key": "join-hands",
+   "text": "join hands.",
+   "ps": "ʤˈYn hˈændz .",
+   "file": "audio/w/join-hands.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join in",
+   "pos": "phr.",
+   "key": "join-in",
+   "text": "join in.",
+   "ps": "ʤˈYn ˈɪn .",
+   "file": "audio/w/join-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join in",
+   "pos": "",
+   "key": "join-in",
+   "text": "join in.",
+   "ps": "ʤˈYn ˈɪn .",
+   "file": "audio/w/join-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join sb in doing sth",
+   "pos": "phr.",
+   "key": "join-sb-in-doing-sth",
+   "text": "join somebody in doing something.",
+   "ps": "ʤˈYn sˈʌmbədi ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/join-sb-in-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join the army",
+   "pos": "phr.",
+   "key": "join-the-army",
+   "text": "join the army.",
+   "ps": "ʤˈYn ði ˈɑɹmi .",
+   "file": "audio/w/join-the-army.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join the army",
+   "pos": "",
+   "key": "join-the-army",
+   "text": "join the army.",
+   "ps": "ʤˈYn ði ˈɑɹmi .",
+   "file": "audio/w/join-the-army.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joint",
+   "pos": "",
+   "key": "joint",
+   "text": "joint.",
+   "ps": "ʤˈYnt .",
+   "file": "audio/w/joint.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joint",
+   "pos": "adj.",
+   "key": "joint",
+   "text": "joint.",
+   "ps": "ʤˈYnt .",
+   "file": "audio/w/joint.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joint efforts",
+   "pos": "",
+   "key": "joint-efforts",
+   "text": "joint efforts.",
+   "ps": "ʤˈYnt ˈɛfəɹts .",
+   "file": "audio/w/joint-efforts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joke",
+   "pos": "n.",
+   "key": "joke",
+   "text": "joke.",
+   "ps": "ʤˈOk .",
+   "file": "audio/w/joke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joke",
+   "pos": "v.",
+   "key": "joke",
+   "text": "joke.",
+   "ps": "ʤˈOk .",
+   "file": "audio/w/joke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joke about",
+   "pos": "phr.",
+   "key": "joke-about",
+   "text": "joke about.",
+   "ps": "ʤˈOk əbˈWt .",
+   "file": "audio/w/joke-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jokes",
+   "pos": "n.",
+   "key": "jokes",
+   "text": "jokes.",
+   "ps": "ʤˈOks .",
+   "file": "audio/w/jokes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "journal",
+   "pos": "n.",
+   "key": "journal",
+   "text": "journal.",
+   "ps": "ʤˈɜɹnᵊl .",
+   "file": "audio/w/journal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "journalism",
+   "pos": "n.",
+   "key": "journalism",
+   "text": "journalism.",
+   "ps": "ʤˈɜɹnᵊlˌɪzəm .",
+   "file": "audio/w/journalism.opus"
+  },
+  {
+   "kind": "w",
+   "w": "journalism",
+   "pos": "",
+   "key": "journalism",
+   "text": "journalism.",
+   "ps": "ʤˈɜɹnᵊlˌɪzəm .",
+   "file": "audio/w/journalism.opus"
+  },
+  {
+   "kind": "w",
+   "w": "journey",
+   "pos": "n.",
+   "key": "journey",
+   "text": "journey.",
+   "ps": "ʤˈɜɹni .",
+   "file": "audio/w/journey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "journey",
+   "pos": "",
+   "key": "journey",
+   "text": "journey.",
+   "ps": "ʤˈɜɹni .",
+   "file": "audio/w/journey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Journey to the West",
+   "pos": "phr.",
+   "key": "journey-to-the-west~efe8ec5a",
+   "text": "Journey to the West.",
+   "ps": "ʤˈɜɹni tə ðə wˈɛst .",
+   "file": "audio/w/journey-to-the-west~efe8ec5a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Journey to the West",
+   "pos": "",
+   "key": "journey-to-the-west~efe8ec5a",
+   "text": "Journey to the West.",
+   "ps": "ʤˈɜɹni tə ðə wˈɛst .",
+   "file": "audio/w/journey-to-the-west~efe8ec5a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joy",
+   "pos": "n.",
+   "key": "joy",
+   "text": "joy.",
+   "ps": "ʤˈY .",
+   "file": "audio/w/joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joy",
+   "pos": "",
+   "key": "joy",
+   "text": "joy.",
+   "ps": "ʤˈY .",
+   "file": "audio/w/joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joyful",
+   "pos": "adj.",
+   "key": "joyful",
+   "text": "joyful.",
+   "ps": "ʤˈYfəl .",
+   "file": "audio/w/joyful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joyful",
+   "pos": "",
+   "key": "joyful",
+   "text": "joyful.",
+   "ps": "ʤˈYfəl .",
+   "file": "audio/w/joyful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joyfully",
+   "pos": "adv.",
+   "key": "joyfully",
+   "text": "joyfully.",
+   "ps": "ʤˈYfəli .",
+   "file": "audio/w/joyfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judge",
+   "pos": "v.",
+   "key": "judge",
+   "text": "judge.",
+   "ps": "ʤˈʌʤ .",
+   "file": "audio/w/judge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judge",
+   "pos": "",
+   "key": "judge",
+   "text": "judge.",
+   "ps": "ʤˈʌʤ .",
+   "file": "audio/w/judge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judge",
+   "pos": "n.",
+   "key": "judge",
+   "text": "judge.",
+   "ps": "ʤˈʌʤ .",
+   "file": "audio/w/judge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judges",
+   "pos": "n.",
+   "key": "judges",
+   "text": "judges.",
+   "ps": "ʤˈʌʤəz .",
+   "file": "audio/w/judges.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judo",
+   "pos": "n.",
+   "key": "judo",
+   "text": "judo.",
+   "ps": "ʤˈudO .",
+   "file": "audio/w/judo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judo",
+   "pos": "",
+   "key": "judo",
+   "text": "judo.",
+   "ps": "ʤˈudO .",
+   "file": "audio/w/judo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "juice",
+   "pos": "n.",
+   "key": "juice",
+   "text": "juice.",
+   "ps": "ʤˈus .",
+   "file": "audio/w/juice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "juice",
+   "pos": "",
+   "key": "juice",
+   "text": "juice.",
+   "ps": "ʤˈus .",
+   "file": "audio/w/juice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "juicy",
+   "pos": "adj.",
+   "key": "juicy",
+   "text": "juicy.",
+   "ps": "ʤˈusi .",
+   "file": "audio/w/juicy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "juicy",
+   "pos": "",
+   "key": "juicy",
+   "text": "juicy.",
+   "ps": "ʤˈusi .",
+   "file": "audio/w/juicy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "July",
+   "pos": "n.",
+   "key": "july~011ca01f",
+   "text": "July.",
+   "ps": "ʤəlˈI .",
+   "file": "audio/w/july~011ca01f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump",
+   "pos": "v.",
+   "key": "jump",
+   "text": "jump.",
+   "ps": "ʤˈʌmp .",
+   "file": "audio/w/jump.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump",
+   "pos": "",
+   "key": "jump",
+   "text": "jump.",
+   "ps": "ʤˈʌmp .",
+   "file": "audio/w/jump.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump in",
+   "pos": "phr.",
+   "key": "jump-in",
+   "text": "jump in.",
+   "ps": "ʤˈʌmp ˈɪn .",
+   "file": "audio/w/jump-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump into",
+   "pos": "phr.",
+   "key": "jump-into",
+   "text": "jump into.",
+   "ps": "ʤˈʌmp ˈɪntu .",
+   "file": "audio/w/jump-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump into action",
+   "pos": "phr.",
+   "key": "jump-into-action",
+   "text": "jump into action.",
+   "ps": "ʤˈʌmp ˈɪntu ˈækʃən .",
+   "file": "audio/w/jump-into-action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump into life",
+   "pos": "phr.",
+   "key": "jump-into-life",
+   "text": "jump into life.",
+   "ps": "ʤˈʌmp ˈɪntu lˈIf .",
+   "file": "audio/w/jump-into-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump on the bandwagon",
+   "pos": "phr.",
+   "key": "jump-on-the-bandwagon",
+   "text": "jump on the bandwagon.",
+   "ps": "ʤˈʌmp ˌɔn ðə bˈændwˌæɡᵊn .",
+   "file": "audio/w/jump-on-the-bandwagon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump onto",
+   "pos": "phr.",
+   "key": "jump-onto",
+   "text": "jump onto.",
+   "ps": "ʤˈʌmp ˈɑntˌu .",
+   "file": "audio/w/jump-onto.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump over",
+   "pos": "phr.",
+   "key": "jump-over",
+   "text": "jump over.",
+   "ps": "ʤˈʌmp ˈOvəɹ .",
+   "file": "audio/w/jump-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump rope",
+   "pos": "",
+   "key": "jump-rope",
+   "text": "jump rope.",
+   "ps": "ʤˈʌmp ɹˈOp .",
+   "file": "audio/w/jump-rope.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump rope",
+   "pos": "phr.",
+   "key": "jump-rope",
+   "text": "jump rope.",
+   "ps": "ʤˈʌmp ɹˈOp .",
+   "file": "audio/w/jump-rope.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump to",
+   "pos": "phr.",
+   "key": "jump-to",
+   "text": "jump to.",
+   "ps": "ʤˈʌmp tu .",
+   "file": "audio/w/jump-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump up and down",
+   "pos": "phr.",
+   "key": "jump-up-and-down",
+   "text": "jump up and down.",
+   "ps": "ʤˈʌmp ˌʌp ænd dˌWn .",
+   "file": "audio/w/jump-up-and-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump up and down",
+   "pos": "",
+   "key": "jump-up-and-down",
+   "text": "jump up and down.",
+   "ps": "ʤˈʌmp ˌʌp ænd dˌWn .",
+   "file": "audio/w/jump-up-and-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jump with joy",
+   "pos": "phr.",
+   "key": "jump-with-joy",
+   "text": "jump with joy.",
+   "ps": "ʤˈʌmp wɪð ʤˈY .",
+   "file": "audio/w/jump-with-joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jumped",
+   "pos": "v.",
+   "key": "jumped",
+   "text": "jumped.",
+   "ps": "ʤˈʌmpt .",
+   "file": "audio/w/jumped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jumped away",
+   "pos": "v. phr.",
+   "key": "jumped-away",
+   "text": "jumped away.",
+   "ps": "ʤˈʌmpt əwˈA .",
+   "file": "audio/w/jumped-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jumping",
+   "pos": "v.",
+   "key": "jumping",
+   "text": "jumping.",
+   "ps": "ʤˈʌmpɪŋ .",
+   "file": "audio/w/jumping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "June",
+   "pos": "n.",
+   "key": "june~e920f785",
+   "text": "June.",
+   "ps": "ʤˈun .",
+   "file": "audio/w/june~e920f785.opus"
+  },
+  {
+   "kind": "w",
+   "w": "June 1st",
+   "pos": "",
+   "key": "june-1st~bd68251d",
+   "text": "June 1st.",
+   "ps": "ʤˈun fˈɜɹst .",
+   "file": "audio/w/june-1st~bd68251d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jungle",
+   "pos": "n.",
+   "key": "jungle",
+   "text": "jungle.",
+   "ps": "ʤˈʌŋɡᵊl .",
+   "file": "audio/w/jungle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior",
+   "pos": "adj.",
+   "key": "junior",
+   "text": "junior.",
+   "ps": "ʤˈunjəɹ .",
+   "file": "audio/w/junior.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior high",
+   "pos": "phr.",
+   "key": "junior-high",
+   "text": "junior high.",
+   "ps": "ʤˈunjəɹ hˈI .",
+   "file": "audio/w/junior-high.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior high",
+   "pos": "",
+   "key": "junior-high",
+   "text": "junior high.",
+   "ps": "ʤˈunjəɹ hˈI .",
+   "file": "audio/w/junior-high.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior high",
+   "pos": "n.",
+   "key": "junior-high",
+   "text": "junior high.",
+   "ps": "ʤˈunjəɹ hˈI .",
+   "file": "audio/w/junior-high.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior high school",
+   "pos": "phr.",
+   "key": "junior-high-school",
+   "text": "junior high school.",
+   "ps": "ʤˈunjəɹ hˈI skˈul .",
+   "file": "audio/w/junior-high-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior high school",
+   "pos": "",
+   "key": "junior-high-school",
+   "text": "junior high school.",
+   "ps": "ʤˈunjəɹ hˈI skˈul .",
+   "file": "audio/w/junior-high-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior school",
+   "pos": "phr.",
+   "key": "junior-school",
+   "text": "junior school.",
+   "ps": "ʤˈunjəɹ skˈul .",
+   "file": "audio/w/junior-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junior school",
+   "pos": "",
+   "key": "junior-school",
+   "text": "junior school.",
+   "ps": "ʤˈunjəɹ skˈul .",
+   "file": "audio/w/junior-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junk food",
+   "pos": "phr.",
+   "key": "junk-food",
+   "text": "junk food.",
+   "ps": "ʤˈʌŋk fˈud .",
+   "file": "audio/w/junk-food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junk food",
+   "pos": "",
+   "key": "junk-food",
+   "text": "junk food.",
+   "ps": "ʤˈʌŋk fˈud .",
+   "file": "audio/w/junk-food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "junk mail",
+   "pos": "n.",
+   "key": "junk-mail",
+   "text": "junk mail.",
+   "ps": "ʤˈʌŋk mˈAl .",
+   "file": "audio/w/junk-mail.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just",
+   "pos": "adv.",
+   "key": "just",
+   "text": "just.",
+   "ps": "ʤˈʌst .",
+   "file": "audio/w/just.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Just a moment.",
+   "pos": "phr.",
+   "key": "just-a-moment~bb411722",
+   "text": "Just a moment.",
+   "ps": "ʤˈʌst ɐ mˈOmᵊnt .",
+   "file": "audio/w/just-a-moment~bb411722.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Just a moment.",
+   "pos": "",
+   "key": "just-a-moment~bb411722",
+   "text": "Just a moment.",
+   "ps": "ʤˈʌst ɐ mˈOmᵊnt .",
+   "file": "audio/w/just-a-moment~bb411722.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just as",
+   "pos": "phr.",
+   "key": "just-as",
+   "text": "just as.",
+   "ps": "ʤˈʌst æz .",
+   "file": "audio/w/just-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just as much",
+   "pos": "phr.",
+   "key": "just-as-much",
+   "text": "just as much.",
+   "ps": "ʤˈʌst æz mˈʌʧ .",
+   "file": "audio/w/just-as-much.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just as ... said",
+   "pos": "phr.",
+   "key": "just-as-said~d2c0a480",
+   "text": "just as something said.",
+   "ps": "ʤˈʌst æz sˈʌmθˌɪŋ sˈɛd .",
+   "file": "audio/w/just-as-said~d2c0a480.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just as … said",
+   "pos": "",
+   "key": "just-as-said~cf653786",
+   "text": "just as something said.",
+   "ps": "ʤˈʌst æz sˈʌmθˌɪŋ sˈɛd .",
+   "file": "audio/w/just-as-said~cf653786.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just do it",
+   "pos": "phr.",
+   "key": "just-do-it",
+   "text": "just do it.",
+   "ps": "ʤˈʌst dˈu ɪt .",
+   "file": "audio/w/just-do-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just like",
+   "pos": "phr.",
+   "key": "just-like",
+   "text": "just like.",
+   "ps": "ʤˈʌst lˈIk .",
+   "file": "audio/w/just-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just like",
+   "pos": "",
+   "key": "just-like",
+   "text": "just like.",
+   "ps": "ʤˈʌst lˈIk .",
+   "file": "audio/w/just-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just like this",
+   "pos": "phr.",
+   "key": "just-like-this",
+   "text": "just like this.",
+   "ps": "ʤˈʌst lˈIk ðˈɪs .",
+   "file": "audio/w/just-like-this.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just now",
+   "pos": "phr.",
+   "key": "just-now",
+   "text": "just now.",
+   "ps": "ʤˈʌst nˈW .",
+   "file": "audio/w/just-now.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just now",
+   "pos": "",
+   "key": "just-now",
+   "text": "just now.",
+   "ps": "ʤˈʌst nˈW .",
+   "file": "audio/w/just-now.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just right",
+   "pos": "phr.",
+   "key": "just-right",
+   "text": "just right.",
+   "ps": "ʤˈʌst ɹˈIt .",
+   "file": "audio/w/just-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Just right for me.",
+   "pos": "",
+   "key": "just-right-for-me~267c8086",
+   "text": "Just right for me.",
+   "ps": "ʤˈʌst ɹˈIt fɔɹ mˌi .",
+   "file": "audio/w/just-right-for-me~267c8086.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just so-so",
+   "pos": "phr.",
+   "key": "just-so-so~88aeb300",
+   "text": "just so-so.",
+   "ps": "ʤˈʌst sˌOsˈO .",
+   "file": "audio/w/just-so-so~88aeb300.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just so-so",
+   "pos": "",
+   "key": "just-so-so~88aeb300",
+   "text": "just so-so.",
+   "ps": "ʤˈʌst sˌOsˈO .",
+   "file": "audio/w/just-so-so~88aeb300.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just then",
+   "pos": "phr.",
+   "key": "just-then",
+   "text": "just then.",
+   "ps": "ʤˈʌst ðˈɛn .",
+   "file": "audio/w/just-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just then",
+   "pos": "",
+   "key": "just-then",
+   "text": "just then.",
+   "ps": "ʤˈʌst ðˈɛn .",
+   "file": "audio/w/just-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "justice",
+   "pos": "n.",
+   "key": "justice",
+   "text": "justice.",
+   "ps": "ʤˈʌstəs .",
+   "file": "audio/w/justice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep",
+   "pos": "v.",
+   "key": "keep",
+   "text": "keep.",
+   "ps": "kˈip .",
+   "file": "audio/w/keep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep",
+   "pos": "",
+   "key": "keep",
+   "text": "keep.",
+   "ps": "kˈip .",
+   "file": "audio/w/keep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a balance",
+   "pos": "phr.",
+   "key": "keep-a-balance",
+   "text": "keep a balance.",
+   "ps": "kˈip ɐ bˈæləns .",
+   "file": "audio/w/keep-a-balance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a balance between...",
+   "pos": "",
+   "key": "keep-a-balance-between~bb91c2bb",
+   "text": "keep a balance between.",
+   "ps": "kˈip ɐ bˈæləns bətwˈin .",
+   "file": "audio/w/keep-a-balance-between~bb91c2bb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a balanced diet",
+   "pos": "phr.",
+   "key": "keep-a-balanced-diet",
+   "text": "keep a balanced diet.",
+   "ps": "kˈip ɐ bˈælənst dˈIət .",
+   "file": "audio/w/keep-a-balanced-diet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a diary",
+   "pos": "phr.",
+   "key": "keep-a-diary",
+   "text": "keep a diary.",
+   "ps": "kˈip ɐ dˈIəɹi .",
+   "file": "audio/w/keep-a-diary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a diary",
+   "pos": "",
+   "key": "keep-a-diary",
+   "text": "keep a diary.",
+   "ps": "kˈip ɐ dˈIəɹi .",
+   "file": "audio/w/keep-a-diary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a diary in Chinese",
+   "pos": "",
+   "key": "keep-a-diary-in-chinese~a8420d08",
+   "text": "keep a diary in Chinese.",
+   "ps": "kˈip ɐ dˈIəɹi ɪn ʧˌInˈiz .",
+   "file": "audio/w/keep-a-diary-in-chinese~a8420d08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a distance from",
+   "pos": "phr.",
+   "key": "keep-a-distance-from",
+   "text": "keep a distance from.",
+   "ps": "kˈip ɐ dˈɪstᵊns fɹʌm .",
+   "file": "audio/w/keep-a-distance-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep a habit",
+   "pos": "phr.",
+   "key": "keep-a-habit",
+   "text": "keep a habit.",
+   "ps": "kˈip ɐ hˈæbət .",
+   "file": "audio/w/keep-a-habit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep + 宾语 + adj.",
+   "pos": "phr.",
+   "key": "keep-adj~91411494",
+   "text": "keep, something, adjective.",
+   "ps": "kˈip , sˈʌmθˌɪŋ , ˈæʤəktɪv .",
+   "file": "audio/w/keep-adj~91411494.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... alive",
+   "pos": "phr.",
+   "key": "keep-alive~ffa444f3",
+   "text": "keep something alive.",
+   "ps": "kˈip sˈʌmθˌɪŋ əlˈIv .",
+   "file": "audio/w/keep-alive~ffa444f3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... alive",
+   "pos": "",
+   "key": "keep-alive~ffa444f3",
+   "text": "keep something alive.",
+   "ps": "kˈip sˈʌmθˌɪŋ əlˈIv .",
+   "file": "audio/w/keep-alive~ffa444f3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep an eye on",
+   "pos": "phr.",
+   "key": "keep-an-eye-on",
+   "text": "keep an eye on.",
+   "ps": "kˈip ɐn ˈI ˌɔn .",
+   "file": "audio/w/keep-an-eye-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep an eye on",
+   "pos": "",
+   "key": "keep-an-eye-on",
+   "text": "keep an eye on.",
+   "ps": "kˈip ɐn ˈI ˌɔn .",
+   "file": "audio/w/keep-an-eye-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... away",
+   "pos": "phr.",
+   "key": "keep-away~83ab3e20",
+   "text": "keep something away.",
+   "ps": "kˈip sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/keep-away~83ab3e20.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep away",
+   "pos": "phr.",
+   "key": "keep-away",
+   "text": "keep away.",
+   "ps": "kˈip əwˈA .",
+   "file": "audio/w/keep-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep away",
+   "pos": "",
+   "key": "keep-away",
+   "text": "keep away.",
+   "ps": "kˈip əwˈA .",
+   "file": "audio/w/keep-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... away",
+   "pos": "",
+   "key": "keep-away~83ab3e20",
+   "text": "keep something away.",
+   "ps": "kˈip sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/keep-away~83ab3e20.opus"
+  }
+ ]
+}
