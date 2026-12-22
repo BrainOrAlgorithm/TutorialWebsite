@@ -1,0 +1,152 @@
+{
+ "id": "R-060",
+ "unknown": [
+  "compail=kəmpˈAl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "pen pal",
+   "pos": "",
+   "key": "pen-pal",
+   "text": "pen pal.",
+   "ps": "pˈɛn pˈæl .",
+   "file": "audio/w/pen-pal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a photo with",
+   "pos": "phr.",
+   "key": "take-a-photo-with",
+   "text": "take a photo with.",
+   "ps": "tˈAk ɐ fˈOTˌO wɪð .",
+   "file": "audio/w/take-a-photo-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made from",
+   "pos": "phr.",
+   "key": "be-made-from",
+   "text": "be made from.",
+   "ps": "bi mˈAd fɹʌm .",
+   "file": "audio/w/be-made-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Mount Qomolangma",
+   "pos": "phr.",
+   "key": "mount-qomolangma~522e5f40",
+   "text": "Mount Qomolangma.",
+   "ps": "mˈWnt ʧˌOmOlˈɑŋmə .",
+   "file": "audio/w/mount-qomolangma~522e5f40.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "An old woman sees Rose drawing and says, \"Hello!",
+   "key": "4140b080",
+   "text": "An old woman sees Rose drawing and says, \"Hello!",
+   "file": "audio/s/R-060/4140b080.opus",
+   "ps": "ɐn ˈOld wˈʊmən sˈiz ɹˈOz dɹˈɔɪŋ ænd sˈɛz , “ həlˈO !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's a physical process that changes your brain's structure.",
+   "key": "8430e00f",
+   "text": "It's a physical process that changes your brain's structure.",
+   "file": "audio/s/R-060/8430e00f.opus",
+   "ps": "ˌɪts ɐ fˈɪzəkᵊl pɹˈɑsˌɛs ðæt ʧˈAnʤᵻz jʊɹ bɹˈAnz stɹˈʌkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I love painting because I can show my feelings by drawing pictures.",
+   "key": "ffa1e3cf",
+   "text": "I love painting because I can show my feelings by drawing pictures.",
+   "file": "audio/s/R-060/ffa1e3cf.opus",
+   "ps": "ˌI lˈʌv pˈAntɪŋ bəkˈʌz ˌI kæn ʃˈO mI fˈilɪŋz bI dɹˈɔɪŋ pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Space Farming Mini Book · 航天育种流程",
+   "key": "6c84b7d7",
+   "text": "Space Farming Mini Book.",
+   "file": "audio/s/R-060/6c84b7d7.opus",
+   "ps": "spˈAs fˈɑɹmɪŋ mˈɪni bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dialogue · School Sports Meet",
+   "key": "2ace4404",
+   "text": "Dialogue. School Sports Meet.",
+   "file": "audio/s/R-060/2ace4404.opus",
+   "ps": "dˈIəlˌɔɡ . skˈul spˈɔɹts mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "BYD sold over 2.7 million NEVs in the first nine months of 2024, and almost 90% of those were sold inside China.",
+   "key": "9cc820d6",
+   "text": "BYD sold over 2.7 million NEVs in the first nine months of 2024, and almost 90% of those were sold inside China.",
+   "file": "audio/s/R-060/9cc820d6.opus",
+   "ps": "bˌiwˌIdˈi sˈOld ˈOvəɹ tˈu pYnt sˈɛvən mˈɪljᵊn ˌɛnˌivˈiz ɪn ðə fˈɜɹst nˈIn mˈʌnθs ʌv twˈɛnti twˈɛnti fˈɔɹ , ænd ˈɔlmOst nˈInti pəɹsˈɛnt ʌv ðOz wɜɹ sˈOld ɪnsˈId ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If it's a landscape photo of a field, the focus could be a big tree.",
+   "key": "11b6a42b",
+   "text": "If it's a landscape photo of a field, the focus could be a big tree.",
+   "file": "audio/s/R-060/11b6a42b.opus",
+   "ps": "ˌɪf ɪts ɐ lˈændskˌAp fˈOTˌO ʌv ɐ fˈild , ðə fˈOkəs kʊd bi ɐ bˈɪɡ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When researchers asked people whether they would like to take a break from a bad smell or just bear it all at once and be done with it, 90 out of 119 people said, \"Breaks, please!\".",
+   "key": "a49f408f",
+   "text": "When researchers asked people whether they would like to take a break from a bad smell or just bear it all at once and be done with it, 90 out of 119 people said, \"Breaks, please!\".",
+   "file": "audio/s/R-060/a49f408f.opus",
+   "ps": "wˌɛn ɹəsˈɜɹʧəɹz ˈæskt pˈipᵊl wˈɛðəɹ ðA wʊd lˈIk tə tˈAk ɐ bɹˈAk fɹʌm ɐ bˈæd smˈɛl ɔɹ ʤˈʌst bˈɛɹ ɪt ˈɔl æt wˈʌns ænd bi dˈʌn wɪð ɪt , nˈInti ˈWt ʌv wˈʌn hˈʌndɹəd nˌIntˈin pˈipᵊl sˈɛd , “ bɹˈAks , plˈiz ! ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I even stopped taking photos for weeks.",
+   "key": "2dd11390",
+   "text": "I even stopped taking photos for weeks.",
+   "file": "audio/s/R-060/2dd11390.opus",
+   "ps": "ˌI ˈivən stˈɑpt tˈAkɪŋ fˈOTˌOz fɔɹ wˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From: alan@compail.ca",
+   "key": "a0bf06d4",
+   "text": "From: alan at compail dot CA.",
+   "file": "audio/s/R-060/a0bf06d4.opus",
+   "ps": "fɹˌʌm : ˈælən æt kəmpˈAl dˈɑt sˌiˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People misjudged (误判) the weak vine.",
+   "key": "fd270717",
+   "text": "People misjudged the weak vine.",
+   "file": "audio/s/R-060/fd270717.opus",
+   "ps": "pˈipᵊl mˌɪsʤˈʌʤd ðə wˈik vˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the Song Dynasty (960-1279), the Broken Bridge became a popular sight for visitors.",
+   "key": "0a4dabcf",
+   "text": "In the Song Dynasty (nine sixty to twelve seventy-nine), the Broken Bridge became a popular sight for visitors.",
+   "file": "audio/s/R-060/0a4dabcf.opus",
+   "ps": "ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪksti tə twˈɛlv sˈɛvəntinˌIn ) , ðə bɹˈOkən bɹˈɪʤ bəkˈAm ɐ pˈɑpjələɹ sˈIt fɔɹ vˈɪzəTəɹz ."
+  }
+ ]
+}
