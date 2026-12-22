@@ -1,0 +1,60 @@
+{
+ "id": "R4-012",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "when",
+   "pos": "adv.",
+   "key": "when",
+   "text": "when.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Hardly",
+   "pos": "adv.",
+   "key": "hardly~6446816b",
+   "text": "Hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly~6446816b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Luckily",
+   "pos": "adv.",
+   "key": "luckily~15202c24",
+   "text": "Luckily.",
+   "ps": "lˈʌkəli .",
+   "file": "audio/w/luckily~15202c24.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Probably",
+   "pos": "adv.",
+   "key": "probably~b8524e5e",
+   "text": "Probably.",
+   "ps": "pɹˈɑbəbli .",
+   "file": "audio/w/probably~b8524e5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "western",
+   "pos": "adj.",
+   "key": "western",
+   "text": "western.",
+   "ps": "wˈɛstəɹn .",
+   "file": "audio/w/western.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Luck",
+   "pos": "n.",
+   "key": "luck~773c3f90",
+   "text": "Luck.",
+   "ps": "lˈʌk .",
+   "file": "audio/w/luck~773c3f90.opus"
+  }
+ ]
+}
