@@ -1,0 +1,51 @@
+{
+ "id": "R4-016",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "earth",
+   "pos": "n.",
+   "key": "earth",
+   "text": "earth.",
+   "ps": "ˈɜɹθ .",
+   "file": "audio/w/earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whose",
+   "pos": "",
+   "key": "whose~6208a3a3",
+   "text": "Whose.",
+   "ps": "hˈuz .",
+   "file": "audio/w/whose~6208a3a3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "internet user",
+   "pos": "phr.",
+   "key": "internet-user",
+   "text": "internet user.",
+   "ps": "ˈɪntəɹnˌɛt jˈuzəɹ .",
+   "file": "audio/w/internet-user.opus"
+  },
+  {
+   "kind": "w",
+   "w": "No one",
+   "pos": "pron.",
+   "key": "no-one~62b86ee6",
+   "text": "No one.",
+   "ps": "nˈO wˈʌn .",
+   "file": "audio/w/no-one~62b86ee6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lastly",
+   "pos": "adv.",
+   "key": "lastly~14c74182",
+   "text": "Lastly.",
+   "ps": "lˈæstli .",
+   "file": "audio/w/lastly~14c74182.opus"
+  }
+ ]
+}
