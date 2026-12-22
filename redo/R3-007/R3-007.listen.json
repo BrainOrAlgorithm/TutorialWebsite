@@ -1,0 +1,72 @@
+{
+"id": "R3-007",
+"clips": [
+{
+"kind": "w",
+"key": "what-a-an-adj-n~cfb164ee",
+"text": "What a or an, adjective, noun!",
+"ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn !",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.0,
+"asr": [
+"Next word, what I or an adjective noun.",
+"Next word. What a-or-an adjective noun."
+],
+"said": "w ʌ ɾ ɐ ɔːɹ ə n æ dʒ ɪ k t ɪ v n aʊ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.91,
+"peak": -5.0,
+"level": -21.9,
+"head": -140.0,
+"tail": -85.8,
+"floor": -106.8,
+"pause": 0.07,
+"click": 15.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "7a4c743d",
+"text": "Li: We live and learn.",
+"ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lee, we live and learn."
+],
+"said": "l iː w iː l ɪ v æ n l ɜː n d",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 1.5,
+"peak": -9.5,
+"level": -22.1,
+"head": -58.2,
+"tail": -81.2,
+"floor": -101.2,
+"pause": 0.11,
+"click": 10.1,
+"blip": 0,
+"hiss": [
+[
+"lˈɜɹn",
+1.25,
+-28.8,
+-42.5
+]
+]
+}
+],
+"alt": {
+"w:what-a-an-adj-n~cfb164ee": 1,
+"s:7a4c743d": "L0"
+}
+}

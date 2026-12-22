@@ -1,0 +1,29 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2267.19it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 36527.64it/s]
+R3-007: 2 clips, 0 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 0 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+  seed L4: 2 tried, 0 now pass
+  seed L5: 2 tried, 0 now pass
+  seed L6: 2 tried, 0 now pass
+  seed L7: 2 tried, 0 now pass
+  seed L8: 2 tried, 0 now pass
+  seed L9: 2 tried, 0 now pass
+  seed L10: 2 tried, 0 now pass
+  seed L11: 2 tried, 0 now pass
+  seed L12: 2 tried, 0 now pass
+  seed L13: 2 tried, 0 now pass
+  seed L14: 2 tried, 0 now pass
+  seed L15: 2 tried, 0 now pass
+LISTEN R3-007: clips 2 first 0 other seed 2 left 1
+LEFT s 7a4c743d | Li: We live and learn. | Lee, we live and learn. | l iː w iː l ɪ v æ n l ɜː n d | [] 0.0 ['hiss']

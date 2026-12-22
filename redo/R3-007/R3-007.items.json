@@ -1,0 +1,24 @@
+{
+ "id": "R3-007",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "What a/an + adj. + n.!",
+   "pos": "phr.",
+   "key": "what-a-an-adj-n~cfb164ee",
+   "text": "What a or an, adjective, noun!",
+   "ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn !",
+   "file": "audio/w/what-a-an-adj-n~cfb164ee.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li: We live and learn.",
+   "key": "7a4c743d",
+   "text": "Li: We live and learn.",
+   "file": "audio/s/R3-007/7a4c743d.opus",
+   "ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn ."
+  }
+ ]
+}
