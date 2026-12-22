@@ -1,6 +1,6 @@
 /**
  * 泉城题库 · 发音
- * 单词与例句优先播放本站自己生成的真人级发音（audio/w/*.mp3、audio/s/<试卷>/*.mp3，清单见 audio/manifest.js），
+ * 单词与例句优先播放本站自己生成的真人级发音（audio/w/、audio/s/<试卷>/，Opus 格式，清单见 audio/manifest.js），
  * 没有录音的才退回浏览器自带朗读。
  *   <button data-say-w="fall over" data-say-pos="phr.">      单词 / 短语
  *   <button data-say-s="Unluckily, …" data-say-p="<paperId>"> 句子
@@ -12,6 +12,7 @@
   const sentSets = {};
 
   function manifest() { return window.QC_AUDIO || { w: "", s: {} }; }
+  const ext = () => "." + (manifest().x || "mp3");
   function words() {
     if (!wordSet) wordSet = new Set(String(manifest().w || "").split(" ").filter(Boolean));
     return wordSet;
@@ -55,15 +56,65 @@
     if (!slug(w)) return null;
     const pc = posClass(pos);
     for (const k of wordKeys(w)) {
-      if (pc && words().has(k + "_" + pc)) return BASE + "w/" + k + "_" + pc + ".mp3";
-      if (words().has(k)) return BASE + "w/" + k + ".mp3";
+      if (pc && words().has(k + "_" + pc)) return BASE + "w/" + k + "_" + pc + ext();
+      if (words().has(k)) return BASE + "w/" + k + ext();
     }
     return null;
   }
   function sentenceUrl(en, paperId) {
     if (!paperId || !en) return null;
     const k = fnv8(normSentence(en));
-    return sentences(paperId).has(k) ? BASE + "s/" + paperId + "/" + k + ".mp3" : null;
+    return sentences(paperId).has(k) ? BASE + "s/" + paperId + "/" + k + ext() : null;
+  }
+
+  // —— 旧版苹果系统（18.4 以前）的浏览器放不了 Opus 文件：下载后用解码程序转成 WAV 再放，音质不变 ——
+  const SILENT = "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==";
+  let native = null, decoder = null;
+  const blobs = new Map();
+  function needsDecode(url) {
+    if (!/\.opus$/.test(url)) return false;
+    if (native === null) { try { native = new Audio().canPlayType('audio/ogg; codecs="opus"') !== ""; } catch (e) { native = true; } }
+    return !native;
+  }
+  function getDecoder() {
+    if (!decoder) {
+      decoder = new Promise((ok, no) => {
+        const s = document.createElement("script");
+        s.src = "vendor/ogg-opus-decoder.min.js"; s.charset = "UTF-8"; s.onerror = no;
+        s.onload = () => { const d = new window["ogg-opus-decoder"].OggOpusDecoder({ channels: 1 }); d.ready.then(() => ok(d), no); };
+        document.head.appendChild(s);
+      });
+      decoder.catch(() => { decoder = null; });
+    }
+    return decoder;
+  }
+  let chain = Promise.resolve();                        // 一次只解码一段
+  function decoded(url) {                               // → WAV 的 blob 地址
+    if (blobs.has(url)) return blobs.get(url);
+    const p = Promise.all([getDecoder(), fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })]).then(([d, buf]) => {
+      const job = chain.then(() => d.decodeFile(new Uint8Array(buf))).then((o) => d.reset().then(() => o));
+      chain = job.catch(() => {});
+      return job;
+    }).then((o) => {
+      const x = o.channelData[0], n = x.length, v = new DataView(new ArrayBuffer(44 + n * 2)), str = (i, t) => { for (let k = 0; k < t.length; k++) v.setUint8(i + k, t.charCodeAt(k)); };
+      if (!n) throw new Error("empty");
+      str(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); str(8, "WAVEfmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+      v.setUint32(24, o.sampleRate, true); v.setUint32(28, o.sampleRate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); str(36, "data"); v.setUint32(40, n * 2, true);
+      for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, x[i])) * 32767, true);
+      return URL.createObjectURL(new Blob([v.buffer], { type: "audio/wav" }));
+    });
+    blobs.set(url, p); p.catch(() => blobs.delete(url));
+    if (blobs.size > 150) { const k = blobs.keys().next().value, old = blobs.get(k); blobs.delete(k); old.then((u) => URL.revokeObjectURL(u), () => {}); }
+    return p;
+  }
+  // 用 audio 元素播放 url；alive() 为 false 时说明已经换成别的声音了；fail() 退回浏览器朗读
+  function start(audio, url, alive, fail) {
+    const go = (u) => { audio.src = u; const p = audio.play(); if (p && p.catch) p.catch(() => { if (alive()) fail(); }); };
+    if (!needsDecode(url)) { go(url); return; }
+    const onended = audio.onended, onerror = audio.onerror;
+    audio.onended = audio.onerror = null;               // 先放一段无声的：手机浏览器要求在点击的当下就开始播放
+    try { audio.src = SILENT; const q = audio.play(); if (q && q.catch) q.catch(() => {}); } catch (e) { /* ignore */ }
+    decoded(url).then((u) => { if (!alive()) return; audio.onended = onended; audio.onerror = onerror; go(u); }, () => { if (alive()) fail(); });
   }
 
   // —— 播放 ——
@@ -118,11 +169,9 @@
       if (!it.url) { viaSpeech(); return; }
       audio.onended = after;
       audio.onerror = () => { if (seq === s) viaSpeech(); };
-      audio.src = it.url;
-      const p = audio.play();
-      if (p && p.catch) p.catch(() => { if (seq === s) viaSpeech(); });
+      start(audio, it.url, () => seq === s && list[s.i] === it, viaSpeech);
       const nx = list[s.i + 1];                         // 预取下一句，减少句间停顿
-      if (nx && nx.url) { try { fetch(nx.url).catch(() => {}); } catch (e) { /* ignore */ } }
+      if (nx && nx.url) { try { (needsDecode(nx.url) ? decoded(nx.url) : fetch(nx.url)).catch(() => {}); } catch (e) { /* ignore */ } }
     };
     next();
     return true;
@@ -143,12 +192,11 @@
     if (same) return;                                   // 再点一次 = 停止
     setBtn(btn);
     if (!url) { speakFallback(fallbackText, btn); return; }
-    const a = new Audio(url);
+    const a = new Audio();
     cur = a;
     a.onended = () => { if (cur === a) { cur = null; setBtn(null); } };
     a.onerror = () => { if (cur === a) { cur = null; speakFallback(fallbackText, btn); } };
-    const p = a.play();
-    if (p && p.catch) p.catch(() => { if (cur === a) { cur = null; speakFallback(fallbackText, btn); } });
+    start(a, url, () => cur === a, () => { cur = null; speakFallback(fallbackText, btn); });
   }
   function playWord(w, pos, btn) { play(wordUrl(w, pos), w, btn); }
   function playSentence(en, paperId, btn) { play(sentenceUrl(en, paperId), cleanEn(en), btn); }
