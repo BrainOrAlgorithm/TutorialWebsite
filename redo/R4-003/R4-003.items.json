@@ -1,0 +1,60 @@
+{
+ "id": "R4-003",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "So",
+   "pos": "conj.",
+   "key": "so~42026237",
+   "text": "So.",
+   "ps": "sˈO .",
+   "file": "audio/w/so~42026237.opus"
+  },
+  {
+   "kind": "w",
+   "w": "One",
+   "pos": "pron.",
+   "key": "one~1cb1b18f",
+   "text": "One.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/one~1cb1b18f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Something",
+   "pos": "pron.",
+   "key": "something~4a1c720b",
+   "text": "Something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something~4a1c720b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Soon",
+   "pos": "adv.",
+   "key": "soon~6888da12",
+   "text": "Soon.",
+   "ps": "sˈun .",
+   "file": "audio/w/soon~6888da12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "surf the Internet",
+   "pos": "phr.",
+   "key": "surf-the-internet~7664d18b",
+   "text": "surf the Internet.",
+   "ps": "sˈɜɹf ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/surf-the-internet~7664d18b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Open Day",
+   "pos": "",
+   "key": "open-day~abe7b917",
+   "text": "Open Day.",
+   "ps": "ˈOpᵊn dˈA .",
+   "file": "audio/w/open-day~abe7b917.opus"
+  }
+ ]
+}
