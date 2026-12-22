@@ -1,5 +1,6 @@
 """Round-trip check (README §5): transcribe every generated clip with Whisper and compare it with the text.
-Usage: tools/tts/.venv/bin/python tools/tts/verify.py <paperId> [--audio-root DIR] [--records-dir DIR]
+Usage: tools/tts/.venv/bin/python tools/tts/verify.py <paperId> [--changed] [--audio-root DIR] [--records-dir DIR]
+  --changed: listen only to clips written after this paper's last check; the other results are kept.
   -> <records-dir>/<paperId>.verify.json, prints every clip whose transcript differs (wer > 0) and a summary.
 Word clips are shared by all papers, so each is verified only once (list: <records-dir>/verified_words.txt)."""
 import json, os, re, subprocess, sys, warnings
@@ -55,11 +56,19 @@ seen = set()
 VW = os.path.join(RECORDS, "verified_words.txt")      # word clips are shared across papers: verify each only once
 done_w = set(open(VW).read().split()) if os.path.exists(VW) else set()
 if os.environ.get("VERIFY_ALL_WORDS"): done_w = set()
+VJ = os.path.join(RECORDS, pid + ".verify.json")
+changed = "--changed" in sys.argv and os.path.exists(VJ)
+last = os.path.getmtime(VJ) if changed else 0
+kept = {(r["kind"], r["key"]): r for r in json.load(open(VJ))} if changed else {}
 for it in items:
     path = os.path.join(ROOT, it["file"])
     if not os.path.exists(path) or path in seen: continue
-    if it["kind"] == "w" and it["file"] in done_w: continue
+    fresh = changed and os.path.getmtime(path) > last
+    if it["kind"] == "w" and it["file"] in done_w and not fresh:
+        if (it["kind"], it["key"]) in kept and path not in seen: res.append(kept[(it["kind"], it["key"])]); seen.add(path)
+        continue
     seen.add(path)
+    if changed and not fresh and (it["kind"], it["key"]) in kept: res.append(kept[(it["kind"], it["key"])]); continue
     x = load16(path)
     if it["kind"] == "w" and car16 is not None:          # a lone word is ambiguous for any listener; give it a lead-in
         x = np.concatenate([car16, np.zeros(6000, np.float32), x])
@@ -71,10 +80,10 @@ for it in items:
     w = wer(ref_n, hyp_n)
     res.append({"kind": it["kind"], "key": it["key"], "text": it["text"], "asr": hyp, "wer": round(w, 3), "dur": round(len(load16(path)) / 16000, 2), "bytes": os.path.getsize(path)})
     if w > 0: print(f'{it["kind"]} wer={w:.2f} | {it["text"]} | ASR: {hyp}', flush=True)
-json.dump(res, open(os.path.join(RECORDS, pid + ".verify.json"), "w"), ensure_ascii=False, indent=1)
+json.dump(res, open(VJ, "w"), ensure_ascii=False, indent=1)
 with open(VW, "a") as f:
     for r in res:
-        if r["kind"] == "w": f.write("audio/w/" + r["key"] + ".mp3\n")
+        if r["kind"] == "w" and "audio/w/" + r["key"] + ".mp3" not in done_w: f.write("audio/w/" + r["key"] + ".mp3\n")
 for k in ("w", "s"):
     R = [r for r in res if r["kind"] == k]
     if R: print(k, "clips", len(R), "exact", sum(r["wer"] == 0 for r in R), "mean WER", round(sum(r["wer"] for r in R) / len(R), 3), "total KB", round(sum(r["bytes"] for r in R) / 1024), "total sec", round(sum(r["dur"] for r in R)))

@@ -129,16 +129,88 @@ def numbers_units(s):
     s = re.sub(r"(\d)\s*°F", r"\1 degrees Fahrenheit", s)
     s = re.sub(r"(\d)\s*°", r"\1 degrees", s)
     s = re.sub(r"\b(\d{1,2}):(\d{2})(?:\s*(a\.m\.|p\.m\.|am\b|pm\b))?", lambda m: clock(m), s)
+    s = re.sub(r"(\d)-(km|kg|cm|mm|ml|m|g)\b", lambda m: m.group(1) + "-" + UNITS[m.group(2)].rstrip("s"), s)   # a 6-km walk
     s = re.sub(r"(\d)\s*(km/h|km|kg|cm|mm|ml|mph|m|g)\b(?!\.\w)", lambda m: m.group(1) + " " + UNITS[m.group(2)], s)
     return s
 
+DIGITS = "zero one two three four five six seven eight nine".split()
+def say_digits(d):
+    return " ".join(DIGITS[int(c)] for c in d)
+def say_address(m):
+    """e-mail / web address, the way people say it: amy20@gmail.com.cn -> amy 20 at gmail dot com dot C N."""
+    out, parts = [], re.split(r"([@.\-_])", m.group(0))
+    for i, part in enumerate(parts):
+        if part in ("@", ".", "-", "_"):
+            out.append({"@": "at", ".": "dot", "-": "dash", "_": "underscore"}[part]); continue
+        after_dot = i > 0 and parts[i - 1] == "." and "@" in parts[:i] or (i > 0 and parts[i - 1] == "." and parts[0].lower() == "www")
+        for chunk in re.findall(r"\d+|[A-Za-z]+", part):
+            if chunk.isdigit():
+                out.append(say_digits(chunk) if len(chunk) >= 3 else chunk)
+            elif after_dot and chunk.lower() not in ("com", "org", "net", "gov", "info") and len(chunk) <= 3:
+                out.append(chunk.upper())                     # dot CN, dot EDU: said letter by letter
+            else:
+                out.append(chunk)
+    return " ".join(out)
+def say_phone(m):
+    g = m.group(0)
+    before = m.string[max(0, m.start() - 24):m.start()]
+    if sum(c.isdigit() for c in g) < 7 and not re.search(r"(?i)(call|phone|tel|hotline|number|at)\W*$", before):
+        return g                                                              # 100-200 people: a range, not a phone number
+    return ", ".join(say_digits(x) for x in g.split("-") if x)
+def say_yuan(m):
+    i, d = m.group(1).replace(",", ""), (m.group(2) or "").rstrip("0")
+    return i + ("." + d if d else "") + " yuan"
+PER = r"(person|people|day|night|hour|month|year|week|kg|ticket|time|piece|bottle|box|pair|set|class|lesson|family|room)\b"
+SPECIAL_S = {   # whole sentences no general rule can read well
+    "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)²":
+        "Work out your Body Mass Index: BMI equals weight in kilograms divided by height in meters squared",
+}
+
+DAYS = {"Mon": "Monday", "Tue": "Tuesday", "Tues": "Tuesday", "Wed": "Wednesday", "Thu": "Thursday", "Thur": "Thursday",
+        "Thurs": "Thursday", "Fri": "Friday", "Sat": "Saturday", "Sun": "Sunday"}
+MONTHS = {"Jan": "January", "Feb": "February", "Mar": "March", "Apr": "April", "Jun": "June", "Jul": "July", "Aug": "August",
+          "Sep": "September", "Sept": "September", "Oct": "October", "Nov": "November", "Dec": "December"}
+def say_abbr(s):
+    d = "|".join(sorted(DAYS, key=len, reverse=True)); mo = "|".join(sorted(MONTHS, key=len, reverse=True))
+    s = re.sub(rf"\b({d})\.?(\s*(?:/|,|-|–|&|and|to)\s*)(?=(?:{d})\b)", lambda m: DAYS[m.group(1)] + (", " if m.group(2).strip() == "/" else m.group(2)), s)
+    s = re.sub(rf"(?<=day)((?:\s*(?:,|-|–|&)|\s+(?:and|to))\s*)({d})\b\.?", lambda m: m.group(1).replace("-", " to ").replace("–", " to ") + DAYS[m.group(2)], s)
+    s = re.sub(r"\b(Tue|Tues|Wed|Thu|Thur|Thurs|Fri)\b\.?", lambda m: DAYS[m.group(1)], s)
+    s = re.sub(rf"\b({mo})\.?(?=\s*\d)", lambda m: MONTHS[m.group(1)], s)
+    s = re.sub(rf"(?<=\d )({mo})\b\.?(?=\s*(?:\d|,|$))", lambda m: MONTHS[m.group(1)], s)
+    s = re.sub(r"\bJr\.", "Junior", s)
+    s = re.sub(r"\b(?:TEL|Tel)\b\.?(?=\s*[:：.]|\s+\d)", "Telephone", s)
+    s = re.sub(r"\bN\$\s*([\d,.]*\d(?:\s*(?:million|billion|thousand))?)", r"\1 Namibian dollars", s)
+    return s.replace("Guangdong-Hong Kong-Macao", "Guangdong Hong Kong Macao")
+
 def speech_text_sentence(en):
-    s = en
+    s = say_abbr(en)
     s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）]", "", s)   # (参与者) glosses
+    s = SPECIAL_S.get(s.strip(), s)
     s = re.sub(r"【([^】]*)】", r"\1.", s)
     s = re.sub(r"^\s*(?:[(（]?\d{1,2}[.)）、]|[\u2460-\u2473])\s*(?=[A-Za-z\"“])", "", s)   # list numbers "2. Sign up" read as "two sign up"
-    s = re.sub(r"[•●▪◆★☆☁✓✔►▶■□◇※]+", " ", s)
+    s = re.sub(r"[•●▪◆★☆☁✓✔►▶■□◇※☑☐♡▲△⚠☀✕*]+", " ", s)                # bullets, boxes, *Title* stars
+    s = re.sub(r"\[([^\]]*)\]", r"\1", s)
     s = s.replace("｜", ". ").replace("|", ". ")
+    s = re.sub(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*|\bwww\.[\w-]+(?:\.[\w-]+)+", say_address, s)   # before numbers: amy20@...
+    s = re.sub(r"(?<![\d.,])(?!(?:1[5-9]|20)\d\d-(?:1[5-9]|20)\d\d\b)\d{3,4}(?:-\d{3,8}){1,2}(?![\d])", say_phone, s)   # 688-6629
+    s = re.sub(r"(?<![\d.,])\d{7,}(?!\d|[.,]\d)", lambda m: say_digits(m.group(0)), s)     # 87652190
+    s = re.sub(r"[¥￥]\s*(\d[\d,]*)(?:\.(\d+))?", say_yuan, s)                # ¥25 -> 25 yuan (not "yen")
+    s = re.sub(r"(?<=\d)\s*/\s*" + PER, r" per \1", s)
+    s = re.sub(r"(?<=yuan)\s*/\s*" + PER, r" per \1", s)
+    s = re.sub(r"\s+/\s*|\s*/\s+", ", ", s)                                 # Magic show / Face painting
+    s = re.sub(r"\s*~\s*", " to ", s)                                        # 10~17, 12°C~16°C
+    s = re.sub(r"(?<![\d.-])(\d{1,4})-(\d{1,4})(?![\d-])", r"\1 to \2", s)   # May 1-5, 10-16 members
+    s = re.sub(r"<\s*(?=\d)", "less than ", s)
+    s = re.sub(r">\s*(?=\d)", "more than ", s)
+    s = re.sub(r"≥\s*(?=\d)", "at least ", s)
+    s = re.sub(r"≤\s*(?=\d)", "at most ", s)
+    s = re.sub(r"(\d)\s*×\s*(\d)", r"\1 by \2", s)                          # 4×100-metre relay
+    s = re.sub(r"#\s*(?=\d)", "number ", s)
+    s = re.sub(r"(\d)\s*km²", r"\1 square kilometers", s)
+    s = re.sub(r"(\d)\s*m²", r"\1 square meters", s)
+    s = re.sub(r"\(\s*[↔↕←→↑↓]+\s*\)", "", s)
+    s = re.sub(r"\s*[↔↕←→↑↓]+\s*", ", ", s)
+    s = re.sub(r"\ba\(n\)\s+(?=([A-Za-z]))", lambda m: "an " if m.group(1) in "aeiouAEIOU" else "a ", s)   # a(n) outgoing -> an outgoing
     s = re.sub(r"(\d)\s*[–—]\s*(\d)", r"\1 to \2", s)                   # 2–4 people
     s = re.sub(r"(a\.m\.|p\.m\.)\s*[–—-]\s*", r"\1 to ", s)
     s = numbers_units(s)
@@ -146,15 +218,32 @@ def speech_text_sentence(en):
     s = s.replace("&", " and ")
     s = re.sub(r"[" + CJK + r"]+", " ", s)
     s = re.sub(r"_{2,}", " ", s)
+    s = re.sub(r"([.!?:;])\s*,\s*", r"\1 ", s)
+    s = re.sub(r",(\s*,)+", ",", s)
     s = re.sub(r"\s+", " ", s).strip(" ,;")
     if s and s[-1] not in ".!?\"'":
         s += "."
     return s
 
 ARTICLES = {"a", "an", "the"}
+GRAM = {"时间": "time", "形容词最高级": "superlative", "形容词比较级": "comparative", "宾语": "something", "名词": "noun", "复数名词": "plural noun", "介词短语": "prepositional phrase",
+        "最高级": "superlative", "比较级": "comparative", "助动词": "auxiliary verb", "主语": "subject", "形容词": "adjective",
+        "副词": "adverb", "动词": "verb", "动词原形": "base verb"}
 def speech_text_word(w):
     s = w.strip()
     s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)              # call sb + n.
+    s = re.sub(r"\s*[↔→]\s*", ", ", s)                                        # dry ↔ wet
+    s = re.sub(r"\bsp\b\.?", "somewhere", s)                                   # take sb to sp.
+    s = re.sub(r"^m²\.?$", "square meter", s)
+    if "+" not in s:                                                           # "68-year-old adj. 68岁的": drop the part-of-speech tail
+        s = re.sub(r"^(.*?[A-Za-z]{2}.*?)\s+(?:n|v|vt|vi|adj|adv|prep|conj|pron|num)\.\s+\S.*$", r"\1", s)
+    for zh in sorted(GRAM, key=len, reverse=True):                            # + 时间 + / + 比较级 ...: say the slot's name
+        s = s.replace(zh, " " + GRAM[zh] + " ")
+    s = re.sub(r"\badj\.", "adjective", s)
+    s = re.sub(r"\badv\.", "adverb", s)
+    s = re.sub(r"\bn\.", "noun", s)
+    s = re.sub(r"\bv\.", "verb", s)
+    s = re.sub(r"\s*\+\s*", ", ", s)                                           # find it + adj. + to do -> find it, adjective, to do
     s = re.sub(r"\bsb\.?\s*/\s*sth\.?", "somebody", s)
     s = re.sub(r"\bsth\.?\s*/\s*sb\.?", "something", s)
     s = re.sub(r"\bsb\.?'s\b|\bsb's\b", "somebody's", s)
@@ -183,6 +272,9 @@ def speech_text_word(w):
         s = re.split(r"\s*/\s*", s)[0] if not re.search(r"\w/\w", s) else re.sub(r"(\w+)/\w+", r"\1", s)
     s = numbers_units(s)
     s = re.sub(r"[" + CJK + r"]+", " ", s)
+    s = re.sub(r"\s*\.{2,}\s*([!?])\s*$", r"\1", s)                             # n. ...!
+    s = re.sub(r"\s*,(\s*,)+", ",", s)
+    s = re.sub(r",\s*([.!?])", r"\1", s)
     s = re.sub(r"\s+", " ", s).strip(" ,;")
     if s and s[-1] not in ".!?":
         s += "."
@@ -242,7 +334,7 @@ def main():
     model = pipe.model
 
     sys.path.insert(0, HERE)
-    from pinyin import pinyin_phonemes, SURNAMES
+    from pinyin import pinyin_phonemes, SURNAMES, LOWER_PINYIN, SAY
     TITLES = {"mr", "mrs", "ms", "miss", "dr"}
     unknown = []
     from misaki import en as misaki_en
@@ -259,8 +351,13 @@ def main():
         words = [t for t in toks if re.fullmatch(r"[A-Za-z'’]+", t.text or "")]
         bad = lambda t: (t.phonemes is None) or ("❓" in (t.phonemes or "")) or (t.text in guessed)
         cap = lambda t: t.text[:1].isupper()
-        pin = {id(t): pinyin_phonemes(t.text.replace("’", "'")) for t in words if cap(t)}
-        mark = set(id(t) for t in words if cap(t) and pin.get(id(t)) and bad(t))
+        def pin_of(w):                                   # Wang's -> pinyin(Wang) + z
+            w = w.replace("’", "'")
+            m = re.fullmatch(r"(.+)'s", w)
+            p = pinyin_phonemes(m.group(1) if m else w)
+            return (p + "z") if (p and m) else p
+        pin = {id(t): pin_of(t.text) for t in words if cap(t) or t.text in LOWER_PINYIN}
+        mark = set(id(t) for t in words if pin.get(id(t)) and bad(t))      # unknown words that are pinyin: Wang's, guzheng, erhu
         pos_in = {id(t): k for k, t in enumerate(toks)}
         adjacent = lambda a, b: pos_in[id(b)] == pos_in[id(a)] + 1        # no punctuation between
         NOT_NAMES = {("hong", "kong"), ("tai", "chi")}
@@ -284,12 +381,27 @@ def main():
         for t in words:
             if id(t) in mark:
                 t.phonemes = pin[id(t)]
+                if os.environ.get("PIN_LOG"):
+                    print("PIN", t.text, pin[id(t)], file=sys.stderr)
         PHRASES = {("hong", "kong"): ("hˈɑŋ", "kˌɑŋ"), ("tai", "chi"): ("tˈI", "ʧˈi")}   # English forms, not pinyin
         for i, t in enumerate(words[:-1]):
             ph = PHRASES.get((t.text.lower(), words[i + 1].text.lower()))
             if ph and adjacent(t, words[i + 1]):
                 t.phonemes, words[i + 1].phonemes = ph
                 mark.add(id(t)); mark.add(id(words[i + 1]))
+        for t in toks:                                   # names the fallback guesses wrong
+            m = re.fullmatch(r"(.+?)(['’]s)?", t.text or "")
+            if m and m.group(1).lower() in SAY:
+                p = SAY[m.group(1).lower()]
+                t.phonemes = p + ("" if not m.group(2) else "s" if p[-1] in "ptkfθ" else "z"); mark.add(id(t))
+        low = [t.text.lower() for t in words]            # "Ni chi le ma?": a Chinese sentence in pinyin
+        for i in range(len(words) - 3):
+            if low[i:i + 4] == ["ni", "chi", "le", "ma"]:
+                for t in words[i:i + 4]:
+                    t.phonemes = pinyin_phonemes(t.text); mark.add(id(t))
+        for t in words:                                  # Ms without a dot: /mɪz/, not "M S"
+            if t.text == "Ms":
+                t.phonemes = "mˈɪz"; mark.add(id(t))
         for t in words:                                  # accept: clear /æk-/ so learners hear it apart from except /ɪk-/
             if re.fullmatch(r"(?i)accept(s|ed|ing|able|ance)?", t.text or "") and (t.phonemes or "").startswith("əks"):
                 t.phonemes = "æ" + t.phonemes[1:]

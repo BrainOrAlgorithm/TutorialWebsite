@@ -283,6 +283,17 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
 - 时间：`7:30` → `seven thirty`，`8:05` → `eight oh five`，`9:00` → `nine o'clock`（带 a.m./p.m. 时不加 o'clock）。
 - 单位：`km kg cm mm ml m g mph km/h` 读全称，例如 `3 km` → `3 kilometers`。
 - 破折号换成逗号停顿，`&` → `and`，删掉剩下的中文字符和下划线空格（`____`），末尾没有标点的补句号。
+- 邮箱和网址按口语读：`@` → at，`.` → dot，`-` → dash；3 位以上的数字逐位读（`163` → one six three）；
+  点后面不超过 3 个字母的后缀（cn、edu、ca）逐个字母读，com/org/net/gov/info 照常读。
+- 电话号码逐位读，分段处停顿：`688-6629` → six eight eight, six six two nine。7 位以上的连续数字也逐位读。
+  不到 7 位、前面又没有 call/phone/tel/at 等词的，当作数字范围处理（`100-200 people`）。
+- `¥25` / `￥25` → `25 yuan`（不读成 “yen”），`¥12.50` → `12.5 yuan`；`/person`、`/day` 等 → `per person`。
+- 数字间的 `~` 和 `-` 读 to（`10~17` → 10 to 17，`May 1-5` → May 1 to 5）。
+- 两边有空格的 `/` 换成逗号停顿；`< > ≥ ≤` 读 less than / more than / at least / at most；
+  `4×100` → 4 by 100；`#33` → number 33；`m²` → square meters。
+- 删掉 `*书名*` 的星号、`[ ]`、☑☐♡▲△⚠☀✕ 等符号；箭头换成逗号停顿，括号里只有箭头时整个删掉。
+- 完形填空留下的 `a(n)` 按后一个词的首字母读成 an 或 a。
+- 个别没法用通用规则读好的整句，写在 `SPECIAL_S` 表里（例如 BMI 公式）。
 
 **单词/短语**（`speech_text_word`）
 
@@ -290,6 +301,10 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
 - 结尾的 `+ n.` / `+ doing` 之类的说明去掉。
 - 省略号占位：在冠词后或结尾时去掉，在中间时读作 something。
 - `A/B` 二选一时只读第一个；去掉括号。
+- 句型里的 `+ adj.` / `+ n.` 等占位：在结尾时去掉；在中间时读出名称并用逗号停顿，
+  例如 `find it + adj. + to do sth` → find it, adjective, to do something。
+  中文占位词按 `GRAM` 表读成英文（时间 → time，宾语 → something，比较级 → comparative 等）。
+- 词条后面误带的词性和中文（`68-year-old adj. 68岁的`）去掉；`sp.` → somewhere；`↔` → 逗号停顿。
 
 **读音修正**（`phonemize`）
 
@@ -300,6 +315,14 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
   - “姓 + 大写拼音名”连在一起（例如 Wang Fang）；
   - 后面跟 Dynasty 的词（例如 Tang Dynasty）。
 - `Hong Kong`、`tai chi` 用英语里的固定读法，不按拼音读。
+- 判断“是不是拼音”用的是普通话真实音节表（`VALID`）。以 a、o、e 开头的音节不能接在别的音节后面
+  （拼音要写隔音符号，如 Xi'an），所以 Mia、Tue、Joe 不会被当成拼音。
+- 形似拼音、其实是外国人名地名的词列在 `NOT_PINYIN`（Linda、Luke、Julie、Heidi 等），按英语读。
+- 小写词只有列在 `LOWER_PINYIN` 里才按拼音读（guzheng、erhu、suona、zongzi、jiaozi 等）；
+  拼音的所有格（`Wang's`）读成拼音加 z。
+- 词典没有、备用规则又会猜错的专名写在 `SAY`（Qomolangma、Thiago、Csikszentmihalyi、Macao 等），直接给出音标。
+- 星期、月份、`Jr.`、`Tel`、`6-km` 这类缩写先展开成完整的词（`say_abbr`、`UNITS`）。
+- 不带点的 `Ms` 读 /mɪz/，不读成字母 M S。
 - `accept` 系列词的开头读清楚的 /æk/，让学生和 except /ɪk/ 区分开。
 
 **单词的特殊生成方式**（`synth_word`）
