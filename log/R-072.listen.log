@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1330.54it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 18332.92it/s]
+R-072: 16 clips, 9 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-072: clips 16 first 9 other seed 3 left 1
+LEFT w shook | shook. | Next word. Shook. / Next word, shook. | ʃ a k | [('ʃˈʊk', 1, 'ʊ', 'a', -6.4)] 0.0 []

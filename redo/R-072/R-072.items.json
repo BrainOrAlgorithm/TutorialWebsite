@@ -1,0 +1,155 @@
+{
+ "id": "R-072",
+ "unknown": [
+  "Auat=ˈɔæt",
+  "Cheein=ʧˈiɪn",
+  "Fernando=fɜɹnˈændO",
+  "Robotarium=ɹˌObətˈɛɹiəm"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "shook",
+   "pos": "v.",
+   "key": "shook",
+   "text": "shook.",
+   "ps": "ʃˈʊk .",
+   "file": "audio/w/shook.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be there for",
+   "pos": "phr.",
+   "key": "be-there-for",
+   "text": "be there for.",
+   "ps": "bi ðɛɹ fˈɔɹ .",
+   "file": "audio/w/be-there-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put up",
+   "pos": "v. phr.",
+   "key": "put-up",
+   "text": "put up.",
+   "ps": "pˌʊt ˈʌp .",
+   "file": "audio/w/put-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riding",
+   "pos": "v.",
+   "key": "riding",
+   "text": "riding.",
+   "ps": "ɹˈIdɪŋ .",
+   "file": "audio/w/riding.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "since",
+   "key": "b536a99d",
+   "text": "since.",
+   "file": "audio/s/R-072/b536a99d.opus",
+   "ps": "sˈɪns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"In countries all across the world, farmers often depend on traditional methods to predict their yields, which can lead to big mistakes,\" said Fernando Auat Cheein, a professor at the National Robotarium.",
+   "key": "0034c1bb",
+   "text": "\"In countries all across the world, farmers often depend on traditional methods to predict their yields, which can lead to big mistakes,\" said Fernando Auat Cheein, a professor at the National Robotarium.",
+   "file": "audio/s/R-072/0034c1bb.opus",
+   "ps": "“ ɪn kˈʌntɹiz ˈɔl əkɹˈɔs ðə wˈɜɹld , fˈɑɹməɹz ˈɔfᵊn dəpˈɛnd ˌɔn tɹədˈɪʃᵊnəl mˈɛθədz tə pɹidˈɪkt ðɛɹ jˈildz , wˌɪʧ kæn lˈid tə bˈɪɡ məstˈAks , ” sˈɛd fɜɹnˈændO ˈɔæt ʧˈiɪn , ɐ pɹəfˈɛsəɹ æt ðə nˈæʃənᵊl ɹˌObətˈɛɹiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All these threaten (威胁) the homes of wildlife.",
+   "key": "9a325a93",
+   "text": "All these threaten the homes of wildlife.",
+   "file": "audio/s/R-072/9a325a93.opus",
+   "ps": "ˈɔl ðiz θɹˈɛtᵊn ðə hˈOmz ʌv wˈIldlˌIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "M: Yes. I want to show you a family photo.",
+   "key": "96de5340",
+   "text": "M: Yes. I want to show you a family photo.",
+   "file": "audio/s/R-072/96de5340.opus",
+   "ps": "ˈɛm : jˈɛs . ˌI wˈɑnt tə ʃˈO ju ɐ fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For information: 190",
+   "key": "f958c5f6",
+   "text": "For information: 190.",
+   "file": "audio/s/R-072/f958c5f6.opus",
+   "ps": "fˌɔɹ ˌɪnfəɹmˈAʃən : wˈʌn hˈʌndɹəd nˈInti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Once, she sent a funny photo of her to our family group by mistake, making everyone laugh loudly.",
+   "key": "8dc9ce96",
+   "text": "Once, she sent a funny photo of her to our family group by mistake, making everyone laugh loudly.",
+   "file": "audio/s/R-072/8dc9ce96.opus",
+   "ps": "wˈʌns , ʃi sˈɛnt ɐ fˈʌni fˈOTˌO ʌv hɜɹ tʊ ˌWəɹ fˈæmᵊli ɡɹˈup bI məstˈAk , mˈAkɪŋ ˈɛvɹiwən lˈæf lˈWdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ad 1 · No beauty ever uses Harsh Soap",
+   "key": "bd00a71a",
+   "text": "Ad 1. No beauty ever uses Harsh Soap.",
+   "file": "audio/s/R-072/bd00a71a.opus",
+   "ps": "ˈæd wˈʌn . nˈO bjˈuTi ˈɛvəɹ jˈuzᵻz hˈɑɹʃ sˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I want to send my grandpa a nice photo.",
+   "key": "1d2e48ac",
+   "text": "I want to send my grandpa a nice photo.",
+   "file": "audio/s/R-072/1d2e48ac.opus",
+   "ps": "ˌI wˈɑnt tə sˈɛnd mI ɡɹˈændpˌɑ ɐ nˈIs fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Friederike",
+   "key": "1961a771",
+   "text": "Friederike.",
+   "file": "audio/s/R-072/1961a771.opus",
+   "ps": "fɹˌidəɹˈikə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every summer, when the first watermelons arrived, we went to his store to taste the watermelon.",
+   "key": "1268edf1",
+   "text": "Every summer, when the first watermelons arrived, we went to his store to taste the watermelon.",
+   "file": "audio/s/R-072/1268edf1.opus",
+   "ps": "ˈɛvəɹi sˈʌməɹ , wˌɛn ðə fˈɜɹst wˈɔTəɹmˌɛlənz əɹˈIvd , wi wˈɛnt tə hɪz stˈɔɹ tə tˈAst ðə wˈɔTəɹmˌɛlən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For more information, please call us at 385-1258.",
+   "key": "64edbf2d",
+   "text": "For more information, please call us at three eight five, one two five eight.",
+   "file": "audio/s/R-072/64edbf2d.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz kˈɔl ˌʌs æt θɹˈi ˈAt fˈIv , wˈʌn tˈu fˈIv ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "'Sarah Smith,' the bumps spelled out.",
+   "key": "5fc5afdc",
+   "text": "'Sarah Smith,' the bumps spelled out.",
+   "file": "audio/s/R-072/5fc5afdc.opus",
+   "ps": "“ sˈɛɹə smˈɪθ , ” ðə bˈʌmps spˈɛld ˈWt ."
+  }
+ ]
+}
