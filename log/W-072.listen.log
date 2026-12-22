@@ -1,0 +1,7 @@
+W-072: 156 clips, 154 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-072: clips 156 first 154 other seed 0 left 2
+LEFT w wider | wider. | Next word. Whiter. / Next word, wider. | 0.0 []
+LEFT w with-all-one-s-strength~927b2945 | with all one's strength. | Next word, with all in strength. / Next word, with all one's strength. | 0.0 []
