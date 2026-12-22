@@ -52,7 +52,7 @@ const seen = new Set();
 const all = [...ctx.JINAN_PAPERS, ...(ctx.JINAN_EXAMS || [])].filter((p) => p && p.id && !seen.has(p.id) && seen.add(p.id));
 
 for (const d of ["data/vis", "data/conv"]) { fs.rmSync(path.join(ROOT, d), { recursive: true, force: true }); fs.mkdirSync(path.join(ROOT, d), { recursive: true }); }
-const FIELDS = ["id", "title", "shortTitle", "stage", "stageLabel", "grade", "term", "subject", "year", "schoolYear", "district", "districts", "sourceOrg", "examDate", "examType", "examTime", "duration", "totalScore"];
+const FIELDS = ["id", "title", "shortTitle", "stage", "stageLabel", "grade", "term", "subject", "year", "schoolYear", "district", "districts", "examDate", "examType", "examTime", "duration", "totalScore"];
 const hash = (s) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 8);
 let visTotal = 0, qTotal = 0;
 const bank = [];

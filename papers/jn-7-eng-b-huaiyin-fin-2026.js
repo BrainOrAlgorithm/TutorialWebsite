@@ -2016,7 +2016,7 @@ window.JINAN_PAPERS.push({
     {
       "id": "sec-read-d",
       "title": "第二部分 阅读 · 第一节 阅读理解 D（黄山的“蜘蛛人”）",
-      "subtitle": "D 篇第 36～40 题，每小题2分。短文原文没有收录，这一篇是按题目、答案和 China Daily 2025 年 5 月 16 日的报道补写的，和原卷文字不一样。",
+      "subtitle": "D 篇第 36～40 题，每小题2分。短文原文没有收录，这一篇是按题目和答案补写的，和原卷文字不一样。",
       "type": "mcq",
       "passageTitle": "The “Spidermen” of Huangshan",
       "passage": [
@@ -2534,7 +2534,7 @@ window.JINAN_PAPERS.push({
     {
       "id": "sec-75",
       "title": "第二部分 阅读 · 第二节 阅读七选五（梯田边的幼儿园）",
-      "subtitle": "共5小题，每小题2分，满分10分。选项中有一项为多余选项。短文和选项原文没有收录，这一篇是按卷面露出的句子、答案和网上能查到的同一篇短文整理的，多余的 A 项是补写的。",
+      "subtitle": "共5小题，每小题2分，满分10分。选项中有一项为多余选项。短文和选项原文没有收录，这一篇是按卷面露出的句子和答案整理的，有些句子和原卷可能不一样，多余的 A 项是补写的。",
       "type": "gap75",
       "passageTitle": "A Kindergarten near the Clouds",
       "passage": [

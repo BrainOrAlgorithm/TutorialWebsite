@@ -1707,7 +1707,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-1-g2",
       "title": "II. 阅读理解 · C篇",
       "type": "mcq",
-      "subtitle": "共5小题，每小题2分，满分10分。编者注：本篇改编自 2023 年四川眉山中考题，本站收录的文本在第 1 段和第 2 段之间缺了一段（写的是屏保照片里小时候的作者），第 32 题的依据就在那一段里：It was how I spent a lot of my winter afternoons as a girl, hugging Coco and reading an old book.（小时候，我的许多个冬日下午就是这样度过的：抱着 Coco，读一本旧书。）",
+      "subtitle": "共5小题，每小题2分，满分10分。编者注：短文的第 1 段和第 2 段之间缺了一段（写的是屏保照片里小时候的作者），第 32 题的依据就在那一段里：It was how I spent a lot of my winter afternoons as a girl, hugging Coco and reading an old book.（小时候，我的许多个冬日下午就是这样度过的：抱着 Coco，读一本旧书。）",
       "passage": "C\nRecently, I've found many old photos of Mum, Dad, David, me and my first dog Coco. They meant a lot to me. I wondered how to keep them forever. Luckily, my son used a new app to restore (恢复) and improve some of the old photos. Looking at them brought back so many loving and happy memories. I even used one as my computer screen saver.\nIt is surprising that, 60 years later, that girl still lives inside of me. I still love comfortable chairs, warm stoves, Snoopy shirts, hugging dogs and reading books on cold winter days. But when I look in the mirror now, all I see is a thin face, grey hair and lots of wrinkles (皱纹). The only thing that hasn't completely changed is the eyes. They are hiding behind glasses now and full of wisdom (智慧) given by ages. But they still have that same joyful shining light.\nIt can be a little bit strange at times to look at the little girl on the computer screen and the 66-year-old woman in the mirror. They look so different. However, they are both me. We can't stop getting older, but we can remain both joyful and young at heart forever.",
       "translation": [
         {

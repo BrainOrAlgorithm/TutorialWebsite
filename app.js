@@ -52,7 +52,7 @@
     m = { month: dm, type: typeOf(p), ds: districtsOf(p), title: rowTitle(p) };
     const g = p.grade, gi = GRADES.indexOf(g), num = ["7", "8", "9"][gi] || "", cn = ["七", "八", "九"][gi] || g, cz = ["初一", "初二", "初三"][gi] || g;
     const down = mo >= 2 && mo <= 7, term = down ? "下" : "上", yy = String(y).slice(2);
-    const base = [p.title, p.shortTitle, p.schoolYear, p.sourceOrg, p.examDate, p.examType, p.term, p.subject, g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
+    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
     m.hay = base + " " + base.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
     meta.set(p.id, m);
     return m;
