@@ -1,0 +1,71 @@
+{
+"id": "R3-002",
+"clips": [
+{
+"kind": "w",
+"key": "by-one-s-side~9f5e48a5",
+"text": "by one's side.",
+"ps": "bI wˈʌnz sˈId .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.111,
+"asr": [
+"Next word, by one side.",
+"Next word, by one side."
+],
+"said": "b aɪ w ʌ n s aɪ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.01,
+"peak": -6.6,
+"level": -21.9,
+"head": -140.0,
+"tail": -84.2,
+"floor": -140.0,
+"pause": 0.01,
+"click": 14.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3b59a8da",
+"text": "Wang Wei: I'm at the theatre in Jinan.",
+"ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Wang Wei, I'm at the theater in Jinan."
+],
+"said": "w ɑː ŋ w eɪ aɪ m æ t ð ə θ iː ɾ ɚ ɹ ɪ n dʒ iː n ɑː n d",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 2.48,
+"peak": -8.2,
+"level": -22.0,
+"head": -60.7,
+"tail": -82.5,
+"floor": -99.2,
+"pause": 0.25,
+"click": 12.5,
+"blip": 0,
+"hiss": [
+[
+"ʤˌinˈɑn",
+2.24,
+-26.8,
+-39.4
+]
+]
+}
+],
+"alt": {
+"w:by-one-s-side~9f5e48a5": 6
+}
+}

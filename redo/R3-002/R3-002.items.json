@@ -1,0 +1,24 @@
+{
+ "id": "R3-002",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "by one's side",
+   "pos": "phr.",
+   "key": "by-one-s-side~9f5e48a5",
+   "text": "by one's side.",
+   "ps": "bI wˈʌnz sˈId .",
+   "file": "audio/w/by-one-s-side~9f5e48a5.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Wei: I'm at the theatre in Jinan.",
+   "key": "3b59a8da",
+   "text": "Wang Wei: I'm at the theatre in Jinan.",
+   "file": "audio/s/R3-002/3b59a8da.opus",
+   "ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn ."
+  }
+ ]
+}
