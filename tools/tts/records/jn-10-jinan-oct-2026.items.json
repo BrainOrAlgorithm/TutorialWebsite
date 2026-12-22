@@ -83,10 +83,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -542,10 +542,10 @@
    "kind": "w",
    "w": "back-to-school",
    "pos": "adj.",
-   "key": "back-to-school",
+   "key": "back-to-school~47ed3f67",
    "text": "back-to-school.",
    "ps": "bˈæktəskˈul .",
-   "file": "audio/w/back-to-school.mp3"
+   "file": "audio/w/back-to-school~47ed3f67.mp3"
   },
   {
    "kind": "w",
@@ -641,10 +641,10 @@
    "kind": "w",
    "w": "give sb the heebie-jeebies",
    "pos": "phr.",
-   "key": "give-sb-the-heebie-jeebies",
+   "key": "give-sb-the-heebie-jeebies~e2b27c84",
    "text": "give somebody the heebie-jeebies.",
    "ps": "ɡˈɪv sˈʌmbədi ðə hˌibiʤˈibiz .",
-   "file": "audio/w/give-sb-the-heebie-jeebies.mp3"
+   "file": "audio/w/give-sb-the-heebie-jeebies~e2b27c84.mp3"
   },
   {
    "kind": "w",
@@ -803,10 +803,10 @@
    "kind": "w",
    "w": "remind sb of sb/sth",
    "pos": "phr.",
-   "key": "remind-sb-of-sb-sth",
-   "text": "remind somebody of somebody.",
-   "ps": "ɹəmˈInd sˈʌmbədi ʌv sˈʌmbədi .",
-   "file": "audio/w/remind-sb-of-sb-sth.mp3"
+   "key": "remind-sb-of-sb-sth~e58b6ed9",
+   "text": "remind somebody of somebody or something.",
+   "ps": "ɹəmˈInd sˈʌmbədi ʌv sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/remind-sb-of-sb-sth~e58b6ed9.mp3"
   },
   {
    "kind": "w",
@@ -974,10 +974,10 @@
    "kind": "w",
    "w": "back-to-school",
    "pos": "",
-   "key": "back-to-school",
+   "key": "back-to-school~47ed3f67",
    "text": "back-to-school.",
    "ps": "bˈæktəskˈul .",
-   "file": "audio/w/back-to-school.mp3"
+   "file": "audio/w/back-to-school~47ed3f67.mp3"
   },
   {
    "kind": "w",
@@ -1010,10 +1010,10 @@
    "kind": "w",
    "w": "give sb the heebie-jeebies",
    "pos": "",
-   "key": "give-sb-the-heebie-jeebies",
+   "key": "give-sb-the-heebie-jeebies~e2b27c84",
    "text": "give somebody the heebie-jeebies.",
    "ps": "ɡˈɪv sˈʌmbədi ðə hˌibiʤˈibiz .",
-   "file": "audio/w/give-sb-the-heebie-jeebies.mp3"
+   "file": "audio/w/give-sb-the-heebie-jeebies~e2b27c84.mp3"
   },
   {
    "kind": "w",
@@ -1145,10 +1145,10 @@
    "kind": "w",
    "w": "come to one's mind",
    "pos": "phr.",
-   "key": "come-to-one-s-mind",
+   "key": "come-to-one-s-mind~535d440c",
    "text": "come to one's mind.",
    "ps": "kˈʌm tə wˈʌnz mˈInd .",
-   "file": "audio/w/come-to-one-s-mind.mp3"
+   "file": "audio/w/come-to-one-s-mind~535d440c.mp3"
   },
   {
    "kind": "w",
@@ -1190,19 +1190,19 @@
    "kind": "w",
    "w": "long-lasting",
    "pos": "adj.",
-   "key": "long-lasting",
+   "key": "long-lasting~460caf32",
    "text": "long-lasting.",
    "ps": "lˌɔŋlˈæstɪŋ .",
-   "file": "audio/w/long-lasting.mp3"
+   "file": "audio/w/long-lasting~460caf32.mp3"
   },
   {
    "kind": "w",
    "w": "e-waste",
    "pos": "n.",
-   "key": "e-waste",
+   "key": "e-waste~1676067b",
    "text": "e-waste.",
    "ps": "ˈiwˌAst .",
-   "file": "audio/w/e-waste.mp3"
+   "file": "audio/w/e-waste~1676067b.mp3"
   },
   {
    "kind": "w",
@@ -1352,10 +1352,10 @@
    "kind": "w",
    "w": "man-made",
    "pos": "adj.",
-   "key": "man-made",
+   "key": "man-made~568298fb",
    "text": "man-made.",
    "ps": "mˈænmˌAd .",
-   "file": "audio/w/man-made.mp3"
+   "file": "audio/w/man-made~568298fb.mp3"
   },
   {
    "kind": "w",
@@ -1667,19 +1667,19 @@
    "kind": "w",
    "w": "e-waste",
    "pos": "",
-   "key": "e-waste",
+   "key": "e-waste~1676067b",
    "text": "e-waste.",
    "ps": "ˈiwˌAst .",
-   "file": "audio/w/e-waste.mp3"
+   "file": "audio/w/e-waste~1676067b.mp3"
   },
   {
    "kind": "w",
    "w": "long-lasting",
    "pos": "",
-   "key": "long-lasting",
+   "key": "long-lasting~460caf32",
    "text": "long-lasting.",
    "ps": "lˌɔŋlˈæstɪŋ .",
-   "file": "audio/w/long-lasting.mp3"
+   "file": "audio/w/long-lasting~460caf32.mp3"
   },
   {
    "kind": "w",
@@ -1730,10 +1730,10 @@
    "kind": "w",
    "w": "man-made",
    "pos": "",
-   "key": "man-made",
+   "key": "man-made~568298fb",
    "text": "man-made.",
    "ps": "mˈænmˌAd .",
-   "file": "audio/w/man-made.mp3"
+   "file": "audio/w/man-made~568298fb.mp3"
   },
   {
    "kind": "w",
@@ -2207,10 +2207,10 @@
    "kind": "w",
    "w": "time-consuming",
    "pos": "adj.",
-   "key": "time-consuming",
+   "key": "time-consuming~90a2235c",
    "text": "time-consuming.",
    "ps": "tˈImkənsˌumɪŋ .",
-   "file": "audio/w/time-consuming.mp3"
+   "file": "audio/w/time-consuming~90a2235c.mp3"
   },
   {
    "kind": "w",
@@ -2414,10 +2414,10 @@
    "kind": "w",
    "w": "time-consuming",
    "pos": "",
-   "key": "time-consuming",
+   "key": "time-consuming~90a2235c",
    "text": "time-consuming.",
    "ps": "tˈImkənsˌumɪŋ .",
-   "file": "audio/w/time-consuming.mp3"
+   "file": "audio/w/time-consuming~90a2235c.mp3"
   },
   {
    "kind": "w",
@@ -2486,10 +2486,10 @@
    "kind": "w",
    "w": "move from ... to ...",
    "pos": "phr.",
-   "key": "move-from-to",
+   "key": "move-from-to~1a9b4ea5",
    "text": "move from something to something.",
    "ps": "mˈuv fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/move-from-to.mp3"
+   "file": "audio/w/move-from-to~1a9b4ea5.mp3"
   },
   {
    "kind": "w",
@@ -2531,10 +2531,10 @@
    "kind": "w",
    "w": "time-management",
    "pos": "n.",
-   "key": "time-management",
+   "key": "time-management~f82b30e0",
    "text": "time-management.",
    "ps": "tˌImmˈænɪʤmənt .",
-   "file": "audio/w/time-management.mp3"
+   "file": "audio/w/time-management~f82b30e0.mp3"
   },
   {
    "kind": "w",
@@ -2551,17 +2551,17 @@
    "pos": "phr.",
    "key": "be-used-to-sth",
    "text": "be used to something.",
-   "ps": "bi jˈuzd tə sˈʌmθˌɪŋ .",
+   "ps": "bi jˈust tə sˈʌmθˌɪŋ .",
    "file": "audio/w/be-used-to-sth.mp3"
   },
   {
    "kind": "w",
    "w": "what's more",
    "pos": "phr.",
-   "key": "what-s-more",
+   "key": "what-s-more~66d19176",
    "text": "what's more.",
    "ps": "wˌʌts mˈɔɹ .",
-   "file": "audio/w/what-s-more.mp3"
+   "file": "audio/w/what-s-more~66d19176.mp3"
   },
   {
    "kind": "w",
@@ -2576,10 +2576,10 @@
    "kind": "w",
    "w": "in-depth",
    "pos": "adj.",
-   "key": "in-depth",
+   "key": "in-depth~9dad1a2e",
    "text": "in-depth.",
    "ps": "ˌɪndˈɛpθ .",
-   "file": "audio/w/in-depth.mp3"
+   "file": "audio/w/in-depth~9dad1a2e.mp3"
   },
   {
    "kind": "w",
@@ -2612,10 +2612,10 @@
    "kind": "w",
    "w": "after-school",
    "pos": "adj.",
-   "key": "after-school",
+   "key": "after-school~d3bb76e0",
    "text": "after-school.",
    "ps": "ˈæftəɹskˌul .",
-   "file": "audio/w/after-school.mp3"
+   "file": "audio/w/after-school~d3bb76e0.mp3"
   },
   {
    "kind": "w",
@@ -2711,10 +2711,10 @@
    "kind": "w",
    "w": "build ... habits",
    "pos": "phr.",
-   "key": "build-habits",
+   "key": "build-habits~4283c224",
    "text": "build something habits.",
    "ps": "bˈɪld sˈʌmθˌɪŋ hˈæbəts .",
-   "file": "audio/w/build-habits.mp3"
+   "file": "audio/w/build-habits~4283c224.mp3"
   },
   {
    "kind": "w",
@@ -2729,19 +2729,19 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
    "w": "self-discipline",
    "pos": "n.",
-   "key": "self-discipline",
+   "key": "self-discipline~a0e77808",
    "text": "self-discipline.",
    "ps": "sˌɛlfdˈɪsəplən .",
-   "file": "audio/w/self-discipline.mp3"
+   "file": "audio/w/self-discipline~a0e77808.mp3"
   },
   {
    "kind": "w",
@@ -2783,10 +2783,10 @@
    "kind": "w",
    "w": "break ... into ...",
    "pos": "phr.",
-   "key": "break-into",
+   "key": "break-into~7bd00052",
    "text": "break something into something.",
    "ps": "bɹˈAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/break-into.mp3"
+   "file": "audio/w/break-into~7bd00052.mp3"
   },
   {
    "kind": "w",
@@ -2846,10 +2846,10 @@
    "kind": "w",
    "w": "open-minded",
    "pos": "adj.",
-   "key": "open-minded",
+   "key": "open-minded~2b43ebfd",
    "text": "open-minded.",
    "ps": "ˌOpᵊnmˈIndᵻd .",
-   "file": "audio/w/open-minded.mp3"
+   "file": "audio/w/open-minded~2b43ebfd.mp3"
   },
   {
    "kind": "w",
@@ -2947,17 +2947,17 @@
    "pos": "",
    "key": "be-used-to",
    "text": "be used to.",
-   "ps": "bi jˈuzd tu .",
+   "ps": "bi jˈust tu .",
    "file": "audio/w/be-used-to.mp3"
   },
   {
    "kind": "w",
    "w": "in-depth",
    "pos": "",
-   "key": "in-depth",
+   "key": "in-depth~9dad1a2e",
    "text": "in-depth.",
    "ps": "ˌɪndˈɛpθ .",
-   "file": "audio/w/in-depth.mp3"
+   "file": "audio/w/in-depth~9dad1a2e.mp3"
   },
   {
    "kind": "w",
@@ -2999,10 +2999,10 @@
    "kind": "w",
    "w": "self-discipline",
    "pos": "",
-   "key": "self-discipline",
+   "key": "self-discipline~a0e77808",
    "text": "self-discipline.",
    "ps": "sˌɛlfdˈɪsəplən .",
-   "file": "audio/w/self-discipline.mp3"
+   "file": "audio/w/self-discipline~a0e77808.mp3"
   },
   {
    "kind": "w",
@@ -3026,10 +3026,10 @@
    "kind": "w",
    "w": "open-minded",
    "pos": "",
-   "key": "open-minded",
+   "key": "open-minded~2b43ebfd",
    "text": "open-minded.",
    "ps": "ˌOpᵊnmˈIndᵻd .",
-   "file": "audio/w/open-minded.mp3"
+   "file": "audio/w/open-minded~2b43ebfd.mp3"
   },
   {
    "kind": "w",
@@ -3080,19 +3080,19 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -3458,10 +3458,10 @@
    "kind": "w",
    "w": "turn ... into",
    "pos": "",
-   "key": "turn-into",
+   "key": "turn-into~c6389136",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~c6389136.mp3"
   },
   {
    "kind": "w",
@@ -3566,10 +3566,10 @@
    "kind": "w",
    "w": "I'm writing to tell you about ...",
    "pos": "phr.",
-   "key": "i-m-writing-to-tell-you-about",
+   "key": "i-m-writing-to-tell-you-about~7c6f9ce0",
    "text": "I'm writing to tell you about.",
    "ps": "ˌIm ɹˈITɪŋ tə tˈɛl ju əbˈWt .",
-   "file": "audio/w/i-m-writing-to-tell-you-about.mp3"
+   "file": "audio/w/i-m-writing-to-tell-you-about~7c6f9ce0.mp3"
   },
   {
    "kind": "w",
@@ -3584,10 +3584,10 @@
    "kind": "w",
    "w": "break-time",
    "pos": "adj.",
-   "key": "break-time",
+   "key": "break-time~ac1d76fe",
    "text": "break-time.",
    "ps": "bɹˈAktˌIm .",
-   "file": "audio/w/break-time.mp3"
+   "file": "audio/w/break-time~ac1d76fe.mp3"
   },
   {
    "kind": "w",
@@ -3692,10 +3692,10 @@
    "kind": "w",
    "w": "refresh",
    "pos": "v.",
-   "key": "refresh_v",
+   "key": "refresh",
    "text": "refresh.",
    "ps": "ɹəfɹˈɛʃ .",
-   "file": "audio/w/refresh_v.mp3"
+   "file": "audio/w/refresh.mp3"
   },
   {
    "kind": "w",
@@ -3764,10 +3764,10 @@
    "kind": "w",
    "w": "break-time",
    "pos": "",
-   "key": "break-time",
+   "key": "break-time~ac1d76fe",
    "text": "break-time.",
    "ps": "bɹˈAktˌIm .",
-   "file": "audio/w/break-time.mp3"
+   "file": "audio/w/break-time~ac1d76fe.mp3"
   },
   {
    "kind": "w",
@@ -3818,10 +3818,10 @@
    "kind": "w",
    "w": "for one thing …, for another …",
    "pos": "",
-   "key": "for-one-thing-for-another",
-   "text": "for one thing ..., for another.",
-   "ps": "fɔɹ wˈʌn θˈɪŋ . . . , fɔɹ ənˈʌðəɹ .",
-   "file": "audio/w/for-one-thing-for-another.mp3"
+   "key": "for-one-thing-for-another~46d3eb78",
+   "text": "for one thing something, for another something.",
+   "ps": "fɔɹ wˈʌn θˈɪŋ sˈʌmθˌɪŋ , fɔɹ ənˈʌðəɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/for-one-thing-for-another~46d3eb78.mp3"
   },
   {
    "kind": "w",
@@ -3829,17 +3829,17 @@
    "pos": "",
    "key": "refresh",
    "text": "refresh.",
-   "ps": "ɹˈifɹˌɛʃ .",
+   "ps": "ɹəfɹˈɛʃ .",
    "file": "audio/w/refresh.mp3"
   },
   {
    "kind": "w",
    "w": "keep sb. fit",
    "pos": "",
-   "key": "keep-sb-fit",
+   "key": "keep-sb-fit~acd09586",
    "text": "keep somebody fit.",
    "ps": "kˈip sˈʌmbədi fˈɪt .",
-   "file": "audio/w/keep-sb-fit.mp3"
+   "file": "audio/w/keep-sb-fit~acd09586.mp3"
   },
   {
    "kind": "w",
@@ -3926,28 +3926,28 @@
    "kind": "w",
    "w": "for one thing ..., for another ...",
    "pos": "phr.",
-   "key": "for-one-thing-for-another",
-   "text": "for one thing ..., for another.",
-   "ps": "fɔɹ wˈʌn θˈɪŋ . . . , fɔɹ ənˈʌðəɹ .",
-   "file": "audio/w/for-one-thing-for-another.mp3"
+   "key": "for-one-thing-for-another~1ea33b5c",
+   "text": "for one thing something, for another something.",
+   "ps": "fɔɹ wˈʌn θˈɪŋ sˈʌmθˌɪŋ , fɔɹ ənˈʌðəɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/for-one-thing-for-another~1ea33b5c.mp3"
   },
   {
    "kind": "w",
    "w": "keep sb. fit",
    "pos": "phr.",
-   "key": "keep-sb-fit",
+   "key": "keep-sb-fit~acd09586",
    "text": "keep somebody fit.",
    "ps": "kˈip sˈʌmbədi fˈɪt .",
-   "file": "audio/w/keep-sb-fit.mp3"
+   "file": "audio/w/keep-sb-fit~acd09586.mp3"
   },
   {
    "kind": "w",
    "w": "make sth. + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
   },
   {
    "kind": "s",
@@ -4631,7 +4631,7 @@
    "key": "58d04094",
    "text": "Most high school courses have more homework than middle-school students are used to.",
    "file": "audio/s/jn-10-jinan-oct-2026/58d04094.mp3",
-   "ps": "mˈOst hˈI skˈul kˈɔɹsᵻz hæv mˈɔɹ hˈOmwˌɜɹk ðən mˈɪdᵊlskˌul stˈudᵊnts ɑɹ jˈuzd tu ."
+   "ps": "mˈOst hˈI skˈul kˈɔɹsᵻz hæv mˈɔɹ hˈOmwˌɜɹk ðən mˈɪdᵊlskˌul stˈudᵊnts ɑɹ jˈust tu ."
   },
   {
    "kind": "s",
