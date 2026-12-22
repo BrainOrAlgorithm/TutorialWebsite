@@ -45,13 +45,13 @@
   ask: "问的是：Anika 刚开始时对这门课是怎么想的。先找到 Anika 说的话，再找表示“一开始”的那几个词。",
   m: [
     ["题目|at first","意思相同",20,"At the beginning","at first 是“起初”，At the beginning 是“一开始”，说的都是最早的时候。所以要看的就是这一句。","起初","一开始"],
-    ["C|good handwriting","意思相同",20,"excellent handwriting","handwriting 是“写出来的字”，good 是“好的”，excellent 是“非常好的”。两边说的都是字写得好。","一手好字","一手好字"],
+    ["C|good handwriting","意思相同",20,"excellent handwriting","handwriting 是“写出来的字”，good 是“好的”，excellent 是“非常好的”。两边说的都是字写得好。","一手好字","一手极好的字"],
     ["C|to get started","意思一致",20,"to learn this art","get started 是“开始做”，在这里就是开始学。this art（这门艺术）指的就是书法。","才能开始学","要学这门艺术"] ],
   l: "Anika 一开始以为，要先有一手好字才能学书法，所以选 C。",
   w: {
     A: "Anika 没有说这门课容易、让人放松。说 It helps me relax（它能帮助我放松）的是 Alex。",
     B: "说学书法 enjoyable（令人愉快）的是 Alex，不是 Anika。",
-    C: "和 I should have excellent handwriting to learn this art（要学这门艺术就得先有一手好字）意思一样。",
+    C: "和 I should have excellent handwriting to learn this art（要学这门艺术就得有一手极好的字）意思一样。",
     D: "老师给了 step-by-step instructions（一步一步的指导），这是她上课以后的事，不是起初的想法。" },
   k: "细节理解：找起初的想法",
   e: "容易错选 D，因为 Anika 也说到了一步一步的指导，但那是上课以后的事，题目问的是起初。" },
@@ -70,7 +70,7 @@
   k: "写作目的：看开头和各栏内容",
   e: "容易错选 B，因为海报里列出了毛笔、墨汁等工具，但那只是在提醒上课的人要带什么。" },
 "26": {
-  ask: "问的是：那只彩色的风筝为什么对 Emily 很珍贵。先找到写 valuable（珍贵的）的那一句，原因就在它后面。",
+  ask: "问的是：那只色彩鲜艳的风筝为什么对 Emily 很珍贵。先找到写 valuable（珍贵的）的那一句，原因就在它后面。",
   m: [
     ["题目|valuable","就是这个词",5,"valuable","题目和这一句用的是同一个词 valuable（珍贵的）。所以答案就在这一句里找。","很珍贵","很珍贵"],
     ["题目|Why","后面说的是原因",5,"for","for 在这里不是“为了”，它的意思是“因为”。for 后面的话，就是风筝珍贵的原因。","为什么","因为"],
@@ -80,7 +80,7 @@
     A: "原文没有说风筝的价钱。这里的 valuable 是“珍贵的”，原因是爸爸亲手做的，不是卖得贵。",
     B: "风筝确实是 in the shape of a butterfly（蝴蝶形的），但原文没有说这是它珍贵的原因。",
     C: "和原文的 made by her father by hand（她爸爸亲手做的）最接近，说的都是风筝来自爸爸。",
-    D: "第 1 段说 She had a collection of kites（她收藏了许多风筝），不是只有这一只。" },
+    D: "第 1 段说 She had a collection of kites（她收藏了一批风筝），不是只有这一只。" },
   k: "细节理解：找珍贵的原因",
   e: "容易错选 A，因为 valuable 也可以表示“值钱的”，但这里后面说的原因是爸爸亲手做的。" },
 "27": {
@@ -139,7 +139,7 @@
     A: "“一只漂亮的风筝”只说到了丢失的那只风筝，没有说出 Emily 后来学会了放下。",
     B: "和最后一句的 Letting go of the past（放下过去）一致，也能说出整个故事在讲什么。",
     C: "家人陪 Emily 一起放风筝，但故事主要讲她怎样放下丢失的风筝，不是介绍这一家人。",
-    D: "只有第 1 段说到她有 a collection of kites（收藏的许多风筝）。后面讲的是其中一只丢了，她怎样放下这件事。" },
+    D: "只有第 1 段说到她有 a collection of kites（收藏的一批风筝）。后面讲的是其中一只丢了，她怎样放下这件事。" },
   k: "选标题：看整个故事和最后一句",
   e: "容易错选 A，因为文章从头到尾都有风筝，但故事要讲的是怎样放下失去的东西。" },
 "31": {
@@ -168,7 +168,7 @@
   w: {
     A: "Tony 觉得自己做得完美，妈妈就会高兴。这接近第三种：other people expect him to be perfect（别人期望他做到完美）。",
     B: "Danny 要求的是女儿，也就是 other people（别人），符合第二种。",
-    C: "Jenny 要求的是她自己，这是第一种：wants himself to be perfect（要求自己做到完美）。",
+    C: "Jenny 要求的是她自己，这是第一种：wants himself to be perfect（想让自己做到完美）。",
     D: "Paul 是 for himself（对自己）期望很高，也是第一种，不是第二种。" },
   k: "推断例子：看要求的是谁",
   e: "容易错选 A，因为里面也有两个人，但 Tony 是想自己做得完美，不是要求妈妈完美。" },
@@ -176,10 +176,10 @@
   ask: "问的是：怎样才能不那么想要完美。cut down on 是“减少”。作者的建议写在最后一段，去那里找。",
   m: [
     ["B|learning to accept ourselves","意思相同",26,"learn to accept the best and worst of who you are","who you are 是“你是什么样的人”，说的就是你自己。这一句说，自己好的一面和差的一面都要接纳，也就是学会接纳自己。","学会接纳自己","学会接纳自己最好的一面和最差的一面"],
-    ["题目|cut down on the need to be perfect","这样想就能减少",27,"believe you are good enough for today","相信自己今天已经足够好，就不会总想着要更完美。这样，对完美的追求就减少了。","减少对完美的追求","相信，就今天而言，你已经足够好了"] ],
+    ["题目|cut down on the need to be perfect","这样想就能减少",27,"believe you are good enough for today","相信自己今天已经足够好，就不会总想着要更完美。这样，对完美的需求就减少了。","减少对完美的需求","相信，就今天而言，你已经足够好了"] ],
   l: "作者建议学会接纳自己、相信自己已经足够好，所以选 B。",
   w: {
-    A: "原文只说 some players may be perfectionists（一些运动员可能就是完美主义者），没有说做运动能减少对完美的追求。",
+    A: "原文只说 some players may be perfectionists（一些运动员可能就是完美主义者），没有说做运动能减少对完美的需求。",
     B: "和最后一段的 learn to accept the best and worst of who you are（学会接纳自己最好的一面和最差的一面）一致。",
     C: "原文说第二种完美主义者会 criticize（批评）身边的人。这是完美主义的表现，不是解决的办法。",
     D: "原文说 drinking too much（饮酒过量）和 eating unhealthily（饮食不健康）是完美主义导致的问题。它们是结果，不是作者说的办法。" },
@@ -189,7 +189,7 @@
   ask: "问的是：第 3 段画线的单词 pernicious 是什么意思。不认识没关系，看前面怎样说这种影响，后面又举了哪些例子。",
   m: [
     ["23|pernicious effects","前面已经说过",14,"bad effects","第 3 段开头说，完美主义也会带来 bad effects（不良影响）。effects 是“影响”，两处说的是同一类影响，所以 pernicious 和 bad（不好的）意思相近。","有害的影响","不良影响"],
-    ["23|pernicious effects","后面在举例子",24,"problems like feeling upset, drinking too much, eating unhealthily, heart conditions","下一句列出了一系列问题：心情低落、饮酒过量、饮食不健康、心脏疾病。这些都对人有害。","有害的影响","一系列问题，比如心情低落、饮酒过量、饮食不健康、心脏疾病"],
+    ["23|pernicious effects","后面在举例子",24,"problems like feeling upset, drinking too much, eating unhealthily, heart conditions","下一句列出了一系列问题：心烦难过、饮酒过量、饮食不健康、心脏疾病。这些都对人有害。","有害的影响","一系列问题，比如心烦难过、饮酒过量、饮食不健康、心脏疾病"],
     ["D|Harmful","意思相近",14,"bad effects","harmful 是“有害的”。对人有害的影响，就是不良影响。","有害的","不良影响"] ],
   l: "前面说是不良影响，后面举的都是坏事，所以 pernicious 是“有害的”，选 D。",
   w: {
@@ -323,7 +323,7 @@
   ask: "这一空在第 3 段。上一句说真正的朋友不会只做什么，要选的句子得接着说他们会怎样做。",
   z: "相反，他们有时会让我们能够坦诚地面对这些问题",
   m: [
-    ["G|Instead","换另一种做法",11,"do not simply protect our feelings","Instead 是“相反”。上一句说朋友不会只保护我们的感受，本句就用 Instead 说出他们有时会怎样做。","相反","不会只是一味地保护我们的感受"],
+    ["G|Instead","换另一种做法",11,"do not simply protect our feelings","Instead 是“相反”。上一句说朋友不会只保护我们的感受，本句就用 Instead 说出他们有时会怎样做。","相反","不会只是保护我们的感受"],
     ["G|they","指的是",11,"Real friends","G 选项里的 they（他们），指的是上一句开头的 Real friends（真正的朋友）。","他们","真正的朋友"],
     ["G|them","指的是",11,"problems","G 选项里的 them（这些问题），指的是上一句里的 problems（问题）。","这些问题","问题"],
     ["____","具体的做法",13,"hiding, blaming, or refusing to see another side","下一句说，朋友可能会帮我们发现自己在逃避、责怪别人，或拒绝看到事情的另一面。发现了这些，才能坦诚地面对问题。","","在逃避、在责怪别人，或是在拒绝看到事情的另一面"] ],
@@ -565,19 +565,19 @@
   k: "形容词辨析：看妈妈为什么送礼物",
   e: "容易错选 D，因为后面有 Bravely（鼓起勇气），但那说的是作者去找店主的时候。" },
 "59": {
-  z: "为难",
+  z: "困难",
   m: [
     ["the brooch","指的是",11,"the only thing her mother left her","本句的 the brooch（胸针），就是第 4 段说的那个唯一的东西，是妈妈的妈妈留给妈妈的。把这么珍贵的东西拿去抵账，妈妈心里不好受。","胸针","她妈妈留给她的唯一的东西"],
-    ["____","难在开口请人",16,"ask Mr. Schiller","妈妈要自己去请店主收下胸针来抵账。东西珍贵，又要开口请人帮忙，所以很为难。","","请 Schiller 先生"] ],
-  l: "要把这么珍贵的东西拿去抵账，妈妈一定很为难，所以选 difficult（困难的、为难的）。",
+    ["____","难在开口请人",16,"ask Mr. Schiller","妈妈要自己去请店主收下胸针来抵账。东西珍贵，又要开口请人帮忙，所以这件事做起来很困难。","","请 Schiller 先生"] ],
+  l: "要把这么珍贵的东西拿去抵账，对妈妈来说一定很困难，所以选 difficult（困难的）。",
   r: "difficult 是形容词，跟在 how（多么）后面。it 指的是后面 to ask Mr. Schiller … 这件事。整句是说：做这件事对妈妈来说有多难。",
   w: {
     A: ["adj.","be safe from … 不受……的伤害","It is not safe to walk home alone at night.","晚上独自走路回家不{安全}。","请人收下胸针，和安全不安全没有关系。"],
-    B: ["adj.","be important to sb. 对某人很重要","It is important for us to thank our parents.","感谢父母对我们来说很{重要}。","作者想到的是妈妈心里不好受，不是这件事有多重要。"],
+    B: ["adj.","be important to sb. 对某人很重要","It is important for us to thank our parents.","感谢父母对我们来说很{重要}。","作者想到的是这件事对妈妈来说有多困难，不是有多重要。"],
     C: ["adj.","be difficult for sb. 对某人来说很难","It was difficult for her to say sorry to him.","对她来说，向他道歉很{困难}。","胸针是妈妈的妈妈留给她的唯一的东西，拿它去抵账很难做到，意思通顺。"],
     D: ["adj.","a smooth trip 顺利的旅行；smooth skin 光滑的皮肤","Our trip was smooth and everyone got home early.","我们的旅途很{顺利}，大家都早早到了家。","作者想到的是妈妈的不容易，“多么顺利”的意思正好相反。"] },
-  k: "形容词辨析：想妈妈当时的心情",
-  e: "容易错选 B，因为 how important（多么重要）很常见，但这里说的是妈妈心里有多为难。" },
+  k: "形容词辨析：想这件事对妈妈来说怎么样",
+  e: "容易错选 B，因为 how important（多么重要）很常见，但这里说的是这件事对妈妈来说有多困难。" },
 "60": {
   z: "检查了",
   m: [
@@ -587,7 +587,7 @@
   r: "checked 是谓语动词，主语是 Mr. Schiller。说的是过去的事，用一般过去时，check 直接加 ed。后面的 carefully 说明检查得很仔细。",
   w: {
     A: ["v.","repair a bike 修自行车","The worker repaired our old clock in an hour.","那位工人用一个小时{修好了}我们的旧钟。","梳妆盒是刚收到的礼物，原文没有说它坏了，不用修。"],
-    B: ["v.","check the answers 检查答案","She checked her bag again before leaving home.","出门前，她又{检查}了一遍书包。","“仔细地检查梳妆盒”，和 carefully（仔细地）配得上。"],
+    B: ["v.","check the answers 检查答案","She checked her bag again before leaving home.","出门前，她又{检查}了一遍包。","“仔细地检查梳妆盒”，和 carefully（仔细地）配得上。"],
     C: ["v.","make a dress 做一条连衣裙","My aunt made a beautiful dress for my birthday.","姑姑为我的生日{做}了一条漂亮的连衣裙。","梳妆盒早就做好了，不用店主现在再做。"],
     D: ["v.","paint a picture 画一幅画；paint … blue 把……刷成蓝色","We painted the old chairs blue last weekend.","上周末，我们把旧椅子{刷}成了蓝色。","原文没有说要给梳妆盒刷颜色，和换回胸针也没有关系。"] },
   k: "动词辨析：看 carefully 和下一句",
@@ -632,7 +632,7 @@
   w: {
     A: ["n.","with a smile 带着微笑","The shop owner greeted me with a warm smile.","店主带着温暖的{微笑}和我打招呼。","with a smile 很常见，但“明天就开始的微笑”说不通。"],
     B: ["n.","go on a trip 去旅行","We took a trip to the sea last July.","去年七月，我们去海边做了一次{旅行}。","作者暑假里要给店主干活，原文没有说去旅行。"],
-    C: ["n.","as a hobby 作为爱好","My favorite hobby is reading books in the library.","我最大的{爱好}是在图书馆看书。","给店主干活是为了换回胸针，不是作者的爱好。"],
+    C: ["n.","as a hobby 作为爱好","My favorite hobby is reading books in the library.","我最喜欢的{爱好}是在图书馆看书。","给店主干活是为了换回胸针，不是作者的爱好。"],
     D: ["n.","find a job 找到工作","My cousin got a summer job at a bookstore.","我表姐在书店找到了一份暑期{工作}。","和前面的 work for him（给他干活）说的是同一件事。"] },
   k: "名词辨析：和 work for him 对上",
   e: "容易错选 A，因为 with a smile（带着微笑）很眼熟，但微笑不能说明天才开始。" },
@@ -739,11 +739,11 @@
   e: "容易写成小写的 the，忘了句子开头要大写；也容易填 A，忘了前面已经说过它。" },
 "73": {
   ask: "括号里给的是动词 take。take exercise 合起来是“锻炼”。要做的事：在句子里找表示时间的词，决定用什么时态。",
-  z: "锻炼",
+  z: "做",
   m: [
     ["____","说明时间",12,"In the past","In the past 是“过去”，说的是以前的事，所以动词要用过去式。","","过去"],
     ["____","形式要一样",12,"had few P.E. classes","and 前面的动词 had（有）是 have 的过去式。空格和 had 说的是同一群学生以前的情况，所以也用过去式。","","体育课很少"] ],
-  l: "说的是过去的事，take 要变成过去式，所以填 took（took little exercise 是“锻炼很少”）。",
+  l: "说的是过去的事，take 要变成过去式，所以填 took（took little exercise 是“做的锻炼很少”）。",
   r: "took 是谓语动词，主语是 college students（大学生）。说过去的事，用一般过去时。take 的过去式要单独记：took。take exercise 合起来才是“锻炼”。",
   k: "一般过去时：In the past",
   e: "容易照抄 take，漏看了开头的 In the past（过去）；也不要写成 taked。" },
@@ -759,12 +759,12 @@
   e: "容易直接填 exercise，漏掉 to；ask them 后面不能直接接动词原形。" },
 "75": {
   ask: "括号里给的是代词 they（他们、它们）。要做的事：看空格后面是什么词，决定 they 要变成什么形式。",
-  z: "",
+  z: "它们的",
   m: [
     ["____","修饰的是",17,"ideas","空格后面是名词 ideas（观念）。要说“谁的观念”，所以这里要用“……的”这种形式。","","观念"],
     ["____","指的是",17,"schools","要转变的是学校自己的观念。schools（学校）是复数，所以用 they 变来的 their（它们的）。","","学校"] ],
   l: "说的是学校自己的观念，所以填 their（它们的）。",
-  r: "their 是由 they 变来的，意思是“他们的、它们的”，放在名词 ideas 前面，说明是谁的观念。译文里省掉了“它们的”这几个字。",
+  r: "their 是由 they 变来的，意思是“他们的、它们的”，放在名词 ideas 前面，说明是谁的观念。",
   k: "代词变形：名词前用 their",
   e: "容易填 them 或 theirs，但 them 是“它们”，theirs 后面不能再接名词。" },
 zw: {
@@ -787,12 +787,12 @@ zw: {
   "sec-1-g1|16|physical": "看得见、摸得着的",
   "sec-1-g1|19|lead to": "迎来",
   "sec-1-g2|5|expect sb. to do": "期望",
-  "sec-1-g2|11|expectation": "标准",
+  "sec-1-g2|11|expectation": "要求",
   "sec-1-g2|12|carry out": "做#1",
   "sec-1-g2|12|would like sth. to be": "希望",
   "sec-1-g2|13|each coin has two sides": "凡事都有两面性",
   "sec-1-g2|20|fail to do": "没能",
-  "sec-1-g2|24|upset": "心情低落",
+  "sec-1-g2|24|upset": "心烦难过",
   "sec-1-g3|6|be led to do": "因此",
   "sec-1-g3|10|react to": "作何反应",
   "sec-1-g3|11|so ... that ...": "非常",

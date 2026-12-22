@@ -941,12 +941,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Chinese writing brush, water cup, black ink and ink dish. (Paper is provided.)",
-          "zh": "毛笔、水杯、黑墨汁和砚台。（纸张由课程提供。）",
+          "zh": "毛笔、水杯、黑墨汁和墨碟。（纸张由课程提供。）",
           "words": [
             {
               "w": "ink dish",
               "pos": "n.",
-              "zh": "砚台；墨碟"
+              "zh": "墨碟（盛墨汁的小碟子）"
             },
             {
               "w": "provide",
@@ -1004,7 +1004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Anika, aged 11: At the beginning, I thought I should have excellent handwriting to learn this art, but I was wrong!",
-          "zh": "Anika，11 岁：一开始，我以为要学这门艺术就得先有一手好字，但我错了！",
+          "zh": "Anika，11 岁：一开始，我以为要学这门艺术就得有一手极好的字，但我错了！",
           "words": [
             {
               "w": "aged",
@@ -1280,7 +1280,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 人物最初的想法",
-          "analysis": "**① 读题**：细节理解题。问 Anika“一开始”对课程的想法，关键词 at first → 找 Anika 的评价中表示“起初”的句子。\n**② 定位**：Anika 的评价第 1 句：“At the beginning, I thought I should have excellent handwriting to learn this art, but I was wrong!”（一开始，我以为要学这门艺术就得先有一手好字，但我错了！）\n**③ 推理**：题干 at first = 原文 At the beginning；原文 I should have excellent handwriting to learn this art（得有一手好字才能学）= 选项 C It needed good handwriting to get started（需要写得一手好字才能开始学）。but I was wrong 说明这只是她最初的想法，正是题干所问。\n**④ 排除**：A 项 quite an easy and relaxing course——“放松”是 Alex 的感受（It helps me relax），张冠李戴。B 项 an enjoyable experience——“愉快”也是 Alex 说的（Learning Chinese calligraphy is enjoyable），张冠李戴。D 项 It provided students with a step-by-step guide——这是 Anika 上课后的实际经历（The teacher gave me step-by-step instructions），不是她起初的想法，时间错位。\n**结论**：Anika 起初以为学书法需要先写得一手好字。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。问 Anika“一开始”对课程的想法，关键词 at first → 找 Anika 的评价中表示“起初”的句子。\n**② 定位**：Anika 的评价第 1 句：“At the beginning, I thought I should have excellent handwriting to learn this art, but I was wrong!”（一开始，我以为要学这门艺术就得有一手极好的字，但我错了！）\n**③ 推理**：题干 at first = 原文 At the beginning；原文 I should have excellent handwriting to learn this art（得有一手极好的字才能学）= 选项 C It needed good handwriting to get started（需要写得一手好字才能开始学）。but I was wrong 说明这只是她最初的想法，正是题干所问。\n**④ 排除**：A 项 quite an easy and relaxing course——“放松”是 Alex 的感受（It helps me relax），张冠李戴。B 项 an enjoyable experience——“愉快”也是 Alex 说的（Learning Chinese calligraphy is enjoyable），张冠李戴。D 项 It provided students with a step-by-step guide——这是 Anika 上课后的实际经历（The teacher gave me step-by-step instructions），不是她起初的想法，时间错位。\n**结论**：Anika 起初以为学书法需要先写得一手好字。官方答案：C。",
           "handout": {
             "core": "at first = at the beginning；I thought ..., but I was wrong 中 thought 后面就是起初的想法。",
             "trap": "D 项是上课后的经历，A、B 两项是 Alex 的感受，都不是 Anika 起初的想法。",
@@ -1322,7 +1322,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "写作目的 · 海报的用途",
-          "analysis": "**① 读题**：写作目的题。问这张海报的主要目的 → 看海报的开头号召语和整体内容。\n**② 定位**：海报开头：“Come and join our exciting Chinese calligraphy(书法) course!”（快来参加我们精彩的中国书法课程吧！）后面依次列出地点、时间、学习内容、费用、需携带的物品和学员评价。\n**③ 推理**：开头 Come and join 是直接的邀请；地点、时间、费用、携带物品都是报名参加所需的信息，学员评价则用亲身体验吸引更多人报名 → 海报的目的是邀请人们来上书法课 = 选项 A To invite people to take the calligraphy course。\n**④ 排除**：B 项介绍书法工具——毛笔、墨、砚台只出现在 What to bring 部分，是局部信息。C 项说明写好字的重要性——文中没有谈“好字有多重要”，Anika 反而说不需要先有好字。D 项增进人们对传统艺术的了解——海报没有介绍书法的历史和知识，重点是招生报名，范围扩大。\n**结论**：海报的目的是邀请人们参加书法课程。官方答案：A。",
+          "analysis": "**① 读题**：写作目的题。问这张海报的主要目的 → 看海报的开头号召语和整体内容。\n**② 定位**：海报开头：“Come and join our exciting Chinese calligraphy(书法) course!”（快来参加我们精彩的中国书法课程吧！）后面依次列出地点、时间、学习内容、费用、需携带的物品和学员评价。\n**③ 推理**：开头 Come and join 是直接的邀请；地点、时间、费用、携带物品都是报名参加所需的信息，学员评价则用亲身体验吸引更多人报名 → 海报的目的是邀请人们来上书法课 = 选项 A To invite people to take the calligraphy course。\n**④ 排除**：B 项介绍书法工具——毛笔、墨、墨碟只出现在 What to bring 部分，是局部信息。C 项说明写好字的重要性——文中没有谈“好字有多重要”，Anika 反而说不需要先有好字。D 项增进人们对传统艺术的了解——海报没有介绍书法的历史和知识，重点是招生报名，范围扩大。\n**结论**：海报的目的是邀请人们参加书法课程。官方答案：A。",
           "handout": {
             "core": "海报 / 广告类文章的目的多为“吸引人参加或购买”，Come and join 是标志。",
             "trap": "B 项只对应 What to bring 一个部分，是以偏概全。",
@@ -1355,7 +1355,7 @@ window.JINAN_PAPERS.push({
           "community 社区",
           "writing brush 毛笔",
           "ink 墨；墨水",
-          "ink dish 砚台",
+          "ink dish 墨碟",
           "balanced 匀称的",
           "discount 折扣",
           "early bird 早鸟（提前报名者）",
@@ -1438,7 +1438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She had a collection of kites, each with its own story.",
-          "zh": "她收藏了许多风筝，每一只都有自己的故事。",
+          "zh": "她收藏了一批风筝，每一只都有自己的故事。",
           "words": [
             {
               "w": "collection",
@@ -1919,7 +1919,7 @@ window.JINAN_PAPERS.push({
               "collection n. 收藏品"
             ]
           },
-          "stemZh": "为什么那只彩色的风筝对 Emily 来说很珍贵？",
+          "stemZh": "为什么那只色彩鲜艳的风筝对 Emily 来说很珍贵？",
           "optionsZh": {
             "A": "因为它相当昂贵。",
             "B": "因为它是蝴蝶形状的。",
@@ -2301,7 +2301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sometimes we even depend on the high expectations of perfectionists.",
-          "zh": "有时候，我们甚至要依靠完美主义者的高标准。",
+          "zh": "有时候，我们甚至要依靠完美主义者的高要求。",
           "words": [
             {
               "w": "depend on",
@@ -2404,7 +2404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This is when a person wants himself to be perfect.",
-          "zh": "也就是一个人要求自己做到完美。",
+          "zh": "也就是一个人想让自己做到完美。",
           "words": [],
           "grammar": [
             {
@@ -2519,7 +2519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Perfectionism can lead to problems like feeling upset, drinking too much, eating unhealthily, heart conditions and so on.",
-          "zh": "完美主义会导致一系列问题，比如心情低落、饮酒过量、饮食不健康、心脏疾病等等。",
+          "zh": "完美主义会导致一系列问题，比如心烦难过、饮酒过量、饮食不健康、心脏疾病等等。",
           "words": [
             {
               "w": "lead to",
@@ -2705,7 +2705,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 概念与实例对应",
-          "analysis": "**① 读题**：推理判断（举例对应）题。问哪个人是“第二种完美主义”的例子 → 先在第 3 段找到第二种的定义，再把四个人物逐一对号入座。\n**② 定位**：第 3 段：“Another kind of perfectionist expects other people to be perfect.”（另一种完美主义者期望别人做到完美。）文中三种依次是：第一种 wants himself to be perfect（要求自己完美）；第二种 expects other people to be perfect（要求别人完美）；第三种 believes that other people expect him to be perfect（认为别人要求他完美）。\n**③ 推理**：第二种的核心是“我要求别人完美”。B 项 Danny hopes his daughter can do everything perfectly：Danny（我）希望女儿（别人）每件事都做得完美 = expects other people to be perfect，完全吻合。\n**④ 排除**：A 项 Tony thinks his mum will be happy if he does perfectly——Tony 认为妈妈期望他做到完美，属于第三种（believes that other people expect him to be perfect）。C 项 Jenny always hopes she can perform well in everything——Jenny 要求自己，属于第一种。D 项 Paul has high expectations for himself——同样是要求自己，属于第一种。\n**结论**：要求别人完美的 Danny 属于第二种。官方答案：B。",
+          "analysis": "**① 读题**：推理判断（举例对应）题。问哪个人是“第二种完美主义”的例子 → 先在第 3 段找到第二种的定义，再把四个人物逐一对号入座。\n**② 定位**：第 3 段：“Another kind of perfectionist expects other people to be perfect.”（另一种完美主义者期望别人做到完美。）文中三种依次是：第一种 wants himself to be perfect（想让自己完美）；第二种 expects other people to be perfect（要求别人完美）；第三种 believes that other people expect him to be perfect（认为别人要求他完美）。\n**③ 推理**：第二种的核心是“我要求别人完美”。B 项 Danny hopes his daughter can do everything perfectly：Danny（我）希望女儿（别人）每件事都做得完美 = expects other people to be perfect，完全吻合。\n**④ 排除**：A 项 Tony thinks his mum will be happy if he does perfectly——Tony 认为妈妈期望他做到完美，属于第三种（believes that other people expect him to be perfect）。C 项 Jenny always hopes she can perform well in everything——Jenny 要求自己，属于第一种。D 项 Paul has high expectations for himself——同样是要求自己，属于第一种。\n**结论**：要求别人完美的 Danny 属于第二种。官方答案：B。",
           "handout": {
             "core": "三种完美主义：要求自己 / 要求别人 / 觉得别人要求自己，先分清“谁对谁有要求”。",
             "trap": "A 项 Tony 是“觉得妈妈要求自己完美”，属于第三种，容易与第二种混淆。",
@@ -2757,7 +2757,7 @@ window.JINAN_PAPERS.push({
               "on the other hand 另一方面"
             ]
           },
-          "stemZh": "我们怎样才能减少对完美的追求？",
+          "stemZh": "我们怎样才能减少对完美的需求？",
           "optionsZh": {
             "A": "通过做各种各样的运动。",
             "B": "通过学会接纳自己。",
@@ -2789,7 +2789,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "词义猜测 · 上下文线索",
-          "analysis": "**① 读题**：词义猜测题。划线词 pernicious 修饰 effects → 用上下文线索判断这种影响是好是坏。\n**② 定位**：第 3 段：“All three kinds of perfectionism can have pernicious effects. Perfectionism can lead to problems like feeling upset, drinking too much, eating unhealthily, heart conditions and so on.”（三种完美主义都可能产生 pernicious 的影响。完美主义会导致心情低落、饮酒过量、饮食不健康、心脏疾病等问题。）\n**③ 推理**：线索 1（下文）：紧接着列举的是 problems（问题）——心情低落、饮酒过量、饮食不健康、心脏病，全是对身心有害的后果。线索 2（段首）：“Perfectionism can also have bad effects.”，本段的主题就是“坏影响”，pernicious effects 是对 bad effects 的呼应。两条线索 → pernicious = bad = Harmful（有害的）。\n**④ 排除**：把其余选项代回原句：A 项 Common（常见的）——下文强调的是后果严重，而不是常见；B 项 Active（积极的；活跃的）、C 项 Valuable（有价值的）都是褒义，与下文列举的各种问题相反。\n**结论**：pernicious 意为“有害的”。官方答案：D。",
+          "analysis": "**① 读题**：词义猜测题。划线词 pernicious 修饰 effects → 用上下文线索判断这种影响是好是坏。\n**② 定位**：第 3 段：“All three kinds of perfectionism can have pernicious effects. Perfectionism can lead to problems like feeling upset, drinking too much, eating unhealthily, heart conditions and so on.”（三种完美主义都可能产生 pernicious 的影响。完美主义会导致心烦难过、饮酒过量、饮食不健康、心脏疾病等问题。）\n**③ 推理**：线索 1（下文）：紧接着列举的是 problems（问题）——心烦难过、饮酒过量、饮食不健康、心脏病，全是对身心有害的后果。线索 2（段首）：“Perfectionism can also have bad effects.”，本段的主题就是“坏影响”，pernicious effects 是对 bad effects 的呼应。两条线索 → pernicious = bad = Harmful（有害的）。\n**④ 排除**：把其余选项代回原句：A 项 Common（常见的）——下文强调的是后果严重，而不是常见；B 项 Active（积极的；活跃的）、C 项 Valuable（有价值的）都是褒义，与下文列举的各种问题相反。\n**结论**：pernicious 意为“有害的”。官方答案：D。",
           "handout": {
             "core": "猜词题看下文的解释或举例：pernicious effects → lead to problems like ... → harmful。",
             "trap": "猜词后要代回原句检查感情色彩，B、C 两项是褒义，与 problems 矛盾。",
@@ -3352,7 +3352,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If mere exposure can create preferences that we don't realize, should we be alarmed or forbid(禁止) all the ads?",
-          "zh": "如果单纯的曝光就能制造出连我们自己都意识不到的偏好，那我们是应该为此感到恐慌，还是应该禁止所有的广告呢？",
+          "zh": "如果单纯的曝光就能制造出连我们自己都意识不到的偏好，那我们是不是应该为此感到恐慌，或者禁止所有的广告呢？",
           "words": [
             {
               "w": "create",
@@ -3581,7 +3581,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "篇章结构 · 段落作用",
-          "analysis": "**① 读题**：段落作用题。问最后一段的目的 → 看最后一段的落脚点，通常在最后一句。\n**② 定位**：最后一段：“If mere exposure can create preferences that we don't realize, should we be alarmed or forbid(禁止) all the ads? Perhaps the point is not whether to turn down ads but how to help ourselves understand the influence of ads and make smarter choices.”（如果单纯的曝光就能制造出我们意识不到的偏好，我们应该为此恐慌，还是禁止所有广告呢？也许关键不在于要不要拒绝广告，而在于如何帮助自己了解广告的影响，从而作出更明智的选择。）\n**③ 推理**：作者先提出问题（要不要禁止广告），再用 not ... but ... 给出态度：重点不是拒绝广告，而是认清广告的影响、作出更明智的选择 → 目的是提醒人们认识到广告的影响 = 选项 D To remind people to realize the effect of ads。\n**④ 排除**：A 项 To question the advertising industry（质疑广告业）——作者没有批评广告业，反而说重点不是拒绝广告。B 项 To advise the government to forbid ads（建议政府禁止广告）——forbid all the ads 只出现在问句中，随后被 not whether to turn down ads 否定，而且文中没有提到政府，与原文相反。C 项 To introduce a recent research topic（介绍最近的研究课题）——研究在第 3 段，最后一段是作者的观点和建议。\n**结论**：最后一段意在提醒人们认清广告的影响。官方答案：D。",
+          "analysis": "**① 读题**：段落作用题。问最后一段的目的 → 看最后一段的落脚点，通常在最后一句。\n**② 定位**：最后一段：“If mere exposure can create preferences that we don't realize, should we be alarmed or forbid(禁止) all the ads? Perhaps the point is not whether to turn down ads but how to help ourselves understand the influence of ads and make smarter choices.”（如果单纯的曝光就能制造出我们意识不到的偏好，我们是不是应该为此感到恐慌，或者禁止所有的广告呢？也许关键不在于要不要拒绝广告，而在于如何帮助自己了解广告的影响，从而作出更明智的选择。）\n**③ 推理**：作者先提出问题（要不要禁止广告），再用 not ... but ... 给出态度：重点不是拒绝广告，而是认清广告的影响、作出更明智的选择 → 目的是提醒人们认识到广告的影响 = 选项 D To remind people to realize the effect of ads。\n**④ 排除**：A 项 To question the advertising industry（质疑广告业）——作者没有批评广告业，反而说重点不是拒绝广告。B 项 To advise the government to forbid ads（建议政府禁止广告）——forbid all the ads 只出现在问句中，随后被 not whether to turn down ads 否定，而且文中没有提到政府，与原文相反。C 项 To introduce a recent research topic（介绍最近的研究课题）——研究在第 3 段，最后一段是作者的观点和建议。\n**结论**：最后一段意在提醒人们认清广告的影响。官方答案：D。",
           "handout": {
             "core": "not ... but ... 结构中，but 后面才是作者真正的观点。",
             "trap": "B 项中的 forbid 是原文问句里的词，但作者随后否定了这种做法。",
@@ -3596,7 +3596,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "质疑广告行业。",
             "B": "建议政府禁止广告。",
-            "C": "介绍一个最新的研究课题。",
+            "C": "介绍一个近期的研究课题。",
             "D": "提醒人们认识到广告的影响。"
           }
         },
@@ -3852,7 +3852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Another friend listens first and then asks, \"What do you think hurt you most?\"",
-          "zh": "另一个朋友先认真倾听，然后问：“你觉得最让你受伤的是什么？”",
+          "zh": "另一个朋友先倾听，然后问：“你觉得最让你受伤的是什么？”",
           "words": [
             {
               "w": "hurt",
@@ -3990,7 +3990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Real friends do not simply protect our feelings when we meet problems.",
-          "zh": "当我们遇到问题时，真正的朋友不会只是一味地保护我们的感受。",
+          "zh": "当我们遇到问题时，真正的朋友不会只是保护我们的感受。",
           "words": [
             {
               "w": "simply",
@@ -4201,7 +4201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Good friendship makes honesty possible because care comes first.",
-          "zh": "好的友谊之所以能让坦诚成为可能，是因为关心永远放在第一位。",
+          "zh": "好的友谊之所以能让坦诚成为可能，是因为关心放在第一位。",
           "words": [
             {
               "w": "honesty",
@@ -4424,7 +4424,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · not simply ... Instead ... 逻辑衔接",
-          "analysis": "**① 空格位置**：第 3 段段中，紧跟在否定句“真正的朋友不会只保护我们的感受”之后，要说出朋友“实际上会怎么做”；后面一句再具体展开。\n**② 线索**：空前：“Real friends do not simply protect our feelings when we meet problems.”（当我们遇到问题时，真正的朋友不会只是一味地保护我们的感受。）do not simply 是否定，后面常接 Instead（相反）说明真正的做法。空后：“They may help us notice when we are hiding, blaming, or refusing to see another side.”（他们可能会帮助我们意识到自己什么时候在逃避、责怪别人或拒绝看到另一面。）这是“帮助我们正视问题”的具体表现。\n**③ 代入验证**：G 项“Instead, they sometimes make it possible for us to face them honestly.”（相反，他们有时会让我们能够坦诚地面对这些问题。）Instead 与空前的 do not simply 构成“不是……而是……”；them 指代空前的 problems；face them honestly 又被下一句的 hiding、blaming、refusing to see another side（逃避、责怪、拒绝看另一面）具体说明。三句连成一条完整的逻辑链。\n**④ 排除**：A 项的 it 和 But 都无法与“不只是保护我们的感受”衔接；C 项“改变我们看待自己和他人的方式”是全文总结性的话，放在这里太早；E 项讲“朋友要避免听起来不友好”，是第 4 段“友谊需要温暖”的内容。\n**结论**：第 43 空用 Instead 承接否定句，them 指代 problems。官方答案：G。",
+          "analysis": "**① 空格位置**：第 3 段段中，紧跟在否定句“真正的朋友不会只保护我们的感受”之后，要说出朋友“实际上会怎么做”；后面一句再具体展开。\n**② 线索**：空前：“Real friends do not simply protect our feelings when we meet problems.”（当我们遇到问题时，真正的朋友不会只是保护我们的感受。）do not simply 是否定，后面常接 Instead（相反）说明真正的做法。空后：“They may help us notice when we are hiding, blaming, or refusing to see another side.”（他们可能会帮助我们意识到自己什么时候在逃避、责怪别人或拒绝看到另一面。）这是“帮助我们正视问题”的具体表现。\n**③ 代入验证**：G 项“Instead, they sometimes make it possible for us to face them honestly.”（相反，他们有时会让我们能够坦诚地面对这些问题。）Instead 与空前的 do not simply 构成“不是……而是……”；them 指代空前的 problems；face them honestly 又被下一句的 hiding、blaming、refusing to see another side（逃避、责怪、拒绝看另一面）具体说明。三句连成一条完整的逻辑链。\n**④ 排除**：A 项的 it 和 But 都无法与“不只是保护我们的感受”衔接；C 项“改变我们看待自己和他人的方式”是全文总结性的话，放在这里太早；E 项讲“朋友要避免听起来不友好”，是第 4 段“友谊需要温暖”的内容。\n**结论**：第 43 空用 Instead 承接否定句，them 指代 problems。官方答案：G。",
           "handout": {
             "core": "do not simply ... → Instead, ...；them = problems。",
             "trap": "选项中的代词要在空前找到明确的指代对象，them 对应 problems。",
@@ -5013,7 +5013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I was wondering [[52|whether]] my family had prepared a surprise for me.",
-          "zh": "我在想，家人是否也为我准备了惊喜。",
+          "zh": "我在想，我的家人是否为我准备了惊喜。",
           "words": [
             {
               "w": "wonder",
@@ -5052,7 +5052,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And when I got home - there was the pink dresser set(梳妆盒)!",
-          "zh": "我一回到家——那个粉色的梳妆盒就摆在那儿！",
+          "zh": "而当我回到家时——那个粉色的梳妆盒就摆在那儿！",
           "words": [
             {
               "w": "dresser set",
@@ -5069,7 +5069,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "admire",
               "pos": "v.",
-              "zh": "欣赏；羡慕"
+              "zh": "欣赏；喜爱"
             },
             {
               "w": "store",
@@ -5105,7 +5105,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next morning, I [[54|showed]] my wonderful dresser set to my sister Christine.",
-          "zh": "第二天早上，我把这个漂亮的梳妆盒拿给我的姐妹 Christine 看。",
+          "zh": "第二天早上，我把我那个很棒的梳妆盒拿给我的姐妹 Christine 看。",
           "words": [
             {
               "w": "show sth. to sb.",
@@ -5270,7 +5270,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And on my way to the store, I thought of how [[59|difficult]] it was for Mama to ask Mr. Schiller to take the brooch as payment(抵偿).",
-          "zh": "在去商店的路上，我想到，妈妈去请 Schiller 先生收下胸针来抵账，心里该有多为难。",
+          "zh": "而在去商店的路上，我想到，对妈妈来说，请 Schiller 先生收下胸针来抵账是多么困难的一件事。",
           "words": [
             {
               "w": "on one's way to",
@@ -5476,7 +5476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "I would keep it forever.",
-          "zh": "我要永远珍藏它。",
+          "zh": "我要永远留着它。",
           "words": [
             {
               "w": "forever",
@@ -5488,7 +5488,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "过去将来时",
               "part": "would keep",
-              "note": "would + 动词原形是过去将来时，站在过去的时间说以后要做的事：从那时起，我要永远珍藏它。"
+              "note": "would + 动词原形是过去将来时，站在过去的时间说以后要做的事：从那时起，我要永远留着它。"
             }
           ]
         }
@@ -5560,7 +5560,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "宾语从句 · 连接词 whether",
-          "analysis": "**① 语境**：朋友们都收到了礼物，“我”心里在想自己的家人有没有也为“我”准备惊喜。\n**② 空格要求**：空格引导 wondering 后的宾语从句。从句 my family had prepared a surprise for me 主谓宾齐全、不缺成分，所以连接词在从句中不作成分；意思上是“是否准备了惊喜”，用 whether（是否）。\n**③ 逐项辨析**：A. whether 是否——不在从句中作成分，表示“是否”，符合句意；B. what 什么——要在从句中作主语或宾语，但从句已经有宾语 a surprise，不缺成分；C. where 哪里、D. why 为什么——问地点、原因，与“我在想家人有没有准备惊喜”的语境不符。只有 A 正确。\n**④ 代入验证**：I was wondering whether my family had prepared a surprise for me.（我在想，家人是否也为我准备了惊喜。）\n**结论**：填 whether，wonder whether ... 想知道是否……官方答案：A。",
+          "analysis": "**① 语境**：朋友们都收到了礼物，“我”心里在想自己的家人有没有也为“我”准备惊喜。\n**② 空格要求**：空格引导 wondering 后的宾语从句。从句 my family had prepared a surprise for me 主谓宾齐全、不缺成分，所以连接词在从句中不作成分；意思上是“是否准备了惊喜”，用 whether（是否）。\n**③ 逐项辨析**：A. whether 是否——不在从句中作成分，表示“是否”，符合句意；B. what 什么——要在从句中作主语或宾语，但从句已经有宾语 a surprise，不缺成分；C. where 哪里、D. why 为什么——问地点、原因，与“我在想家人有没有准备惊喜”的语境不符。只有 A 正确。\n**④ 代入验证**：I was wondering whether my family had prepared a surprise for me.（我在想，我的家人是否为我准备了惊喜。）\n**结论**：填 whether，wonder whether ... 想知道是否……官方答案：A。",
           "handout": {
             "core": "wonder whether / if ... 想知道是否……；从句完整不缺成分 → whether。",
             "trap": "what 要在从句中作成分，从句已有宾语 a surprise，不能用 what。",
@@ -5645,7 +5645,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "动词辨析 · show sth. to sb.",
-          "analysis": "**① 语境**：第二天早上，“我”把漂亮的梳妆盒拿给姐妹 Christine，她看着“我”说“你得到了想要的东西”。\n**② 空格要求**：空格与 ... to my sister Christine 搭配；“我”刚得到心爱的礼物，第二天的自然举动是向家人炫耀、展示；姐妹的回应 So you got what you wanted 也说明她看到了这件礼物。\n**③ 逐项辨析**：A. lent 借出——刚得到礼物，没有理由马上借给别人；B. reflected 反射；反映——与语境无关；C. returned 归还——梳妆盒是“我”的礼物，不是向 Christine 借的，谈不上归还；D. showed 给……看——show sth. to sb. 把某物给某人看，符合“兴奋地展示礼物”的情境。只有 D 符合。\n**④ 代入验证**：The next morning, I showed my wonderful dresser set to my sister Christine.（第二天早上，我把这个漂亮的梳妆盒拿给我的姐妹 Christine 看。）\n**结论**：填 showed，show sth. to sb.。官方答案：D。",
+          "analysis": "**① 语境**：第二天早上，“我”把很棒的梳妆盒拿给姐妹 Christine，她看着“我”说“你得到了想要的东西”。\n**② 空格要求**：空格与 ... to my sister Christine 搭配；“我”刚得到心爱的礼物，第二天的自然举动是向家人炫耀、展示；姐妹的回应 So you got what you wanted 也说明她看到了这件礼物。\n**③ 逐项辨析**：A. lent 借出——刚得到礼物，没有理由马上借给别人；B. reflected 反射；反映——与语境无关；C. returned 归还——梳妆盒是“我”的礼物，不是向 Christine 借的，谈不上归还；D. showed 给……看——show sth. to sb. 把某物给某人看，符合“兴奋地展示礼物”的情境。只有 D 符合。\n**④ 代入验证**：The next morning, I showed my wonderful dresser set to my sister Christine.（第二天早上，我把我那个很棒的梳妆盒拿给我的姐妹 Christine 看。）\n**结论**：填 showed，show sth. to sb.。官方答案：D。",
           "handout": {
             "core": "show sth. to sb. 把某物给某人看；刚得到礼物 → 展示。",
             "trap": "returned 表示“归还”，前提是东西本来属于对方。",
@@ -5655,7 +5655,7 @@ window.JINAN_PAPERS.push({
               "return v. 归还"
             ]
           },
-          "stemZh": "第 54 空：第二天早上，我把我那漂亮的梳妆盒______给我的姐妹 Christine。",
+          "stemZh": "第 54 空：第二天早上，我把我那个很棒的梳妆盒______给我的姐妹 Christine。",
           "optionsZh": {
             "A": "借给（lend 的过去式）",
             "B": "反映；反射（reflect 的过去式）",
@@ -5855,7 +5855,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 体会人物心情",
-          "analysis": "**① 语境**：“我”在去商店的路上，想到妈妈当初请 Schiller 先生收下胸针抵账时的心情。\n**② 空格要求**：空格在感叹式结构 how + 形容词 + it was for sb. to do 中作表语；胸针是外婆留给妈妈的唯一纪念（the only thing her mother left her），拿它去抵账，妈妈心里一定很难受、很为难。\n**③ 逐项辨析**：A. safe 安全的——与情境无关；B. important 重要的——“请人收下胸针抵账有多重要”说不通；C. difficult 困难的；为难的——舍弃母亲唯一的遗物，对妈妈来说很不容易；D. smooth 顺利的——与“我”此时的愧疚心情相反。只有 C 符合。\n**④ 代入验证**：And on my way to the store, I thought of how difficult it was for Mama to ask Mr. Schiller to take the brooch as payment.（在去商店的路上，我想到，妈妈去请 Schiller 先生收下胸针来抵账，心里该有多为难。）\n**结论**：填 difficult，呼应前文 the only thing her mother left her。官方答案：C。",
+          "analysis": "**① 语境**：“我”在去商店的路上，想到妈妈当初请 Schiller 先生收下胸针抵账时的心情。\n**② 空格要求**：空格在感叹式结构 how + 形容词 + it was for sb. to do 中作表语；胸针是外婆留给妈妈的唯一纪念（the only thing her mother left her），拿它去抵账，对妈妈来说一定很困难。\n**③ 逐项辨析**：A. safe 安全的——与情境无关；B. important 重要的——“请人收下胸针抵账有多重要”说不通；C. difficult 困难的；为难的——舍弃母亲唯一的遗物，对妈妈来说很不容易；D. smooth 顺利的——与“我”此时的愧疚心情相反。只有 C 符合。\n**④ 代入验证**：And on my way to the store, I thought of how difficult it was for Mama to ask Mr. Schiller to take the brooch as payment.（而在去商店的路上，我想到，对妈妈来说，请 Schiller 先生收下胸针来抵账是多么困难的一件事。）\n**结论**：填 difficult，呼应前文 the only thing her mother left her。官方答案：C。",
           "handout": {
             "core": "It is + adj. + for sb. to do sth.；舍弃唯一的遗物 → difficult。",
             "trap": "important 语法上可以，但意思说不通。",
@@ -6129,7 +6129,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "完形填空《毕业礼物与妈妈的胸针》· 记叙文情节线与情感线讲义",
         "corePoints": [
-          "情节线：朋友们都收到毕业礼物 → “我”收到一直想要的粉色梳妆盒 → 姐妹说出真相：妈妈用外婆留下的银胸针换来了它 → “我”哭了，爸爸安慰 → “我”退回梳妆盒，用暑假打工换回胸针 → 把胸针别在裙子上，永远珍藏。",
+          "情节线：朋友们都收到毕业礼物 → “我”收到一直想要的粉色梳妆盒 → 姐妹说出真相：妈妈用外婆留下的银胸针换来了它 → “我”哭了，爸爸安慰 → “我”退回梳妆盒，用暑假打工换回胸针 → 把胸针别在裙子上，要永远留着它。",
           "情感线：期待（wondering whether）→ 兴奋（excitement）→ 震惊、难过（What? / cry）→ 坚定（I knew what I must do）→ 自豪（proud）→ 成长（梳妆盒变得幼稚可笑）。",
           "前后呼应：always admired（53）↔ what you wanted；work for him every single day（61）↔ a job（63）；the only thing her mother left her（56）↔ how difficult it was（59）。",
           "固定搭配：show sth. to sb.、leave sb. sth.、every single day、not so ... as I thought、wonder whether。",
@@ -6525,7 +6525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In the past, college students had few P.E. classes and [[73|took]] little exercise.",
-          "zh": "过去，大学生的体育课很少，锻炼也很少。",
+          "zh": "过去，大学生的体育课很少，做的锻炼也很少。",
           "words": [
             {
               "w": "in the past",
@@ -6635,7 +6635,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "This guideline will help schools change [[75|their]] ideas.",
-          "zh": "这份指导方针将帮助学校转变观念。",
+          "zh": "这份指导方针将帮助学校转变它们的观念。",
           "words": [
             {
               "w": "idea",
@@ -6688,7 +6688,8 @@ window.JINAN_PAPERS.push({
               "from ... to ... 从……到……",
               "score n. 分数"
             ]
-          }
+          },
+          "stemZh": "第 66 空（介词）：它力图把关注的重点从“分数第一”______“健康第一”。"
         },
         {
           "id": "67",
@@ -6708,7 +6709,8 @@ window.JINAN_PAPERS.push({
               "pressure n. 压力",
               "for a long time 长期以来"
             ]
-          }
+          },
+          "stemZh": "第 67 空（bring）：长期以来，这些问题给学校和家庭______巨大的压力。"
         },
         {
           "id": "68",
@@ -6728,7 +6730,8 @@ window.JINAN_PAPERS.push({
               "replace ... with ... 用……代替……",
               "in practice 在实际中"
             ]
-          }
+          },
+          "stemZh": "第 68 空（subject）：……一些学校在实际执行中常常用其他______来代替体育课。"
         },
         {
           "id": "69",
@@ -6748,7 +6751,8 @@ window.JINAN_PAPERS.push({
               "strict adj. 严格的",
               "check n. 检查"
             ]
-          }
+          },
+          "stemZh": "第 69 空（need）：为了解决这一问题，______进行严格的检查。"
         },
         {
           "id": "70",
@@ -6768,7 +6772,8 @@ window.JINAN_PAPERS.push({
               "active adj. 有活力的",
               "be good at 擅长"
             ]
-          }
+          },
+          "stemZh": "第 70 空（good）：……适当的锻炼能让学生更有活力，也______学习。"
         },
         {
           "id": "71",
@@ -6788,7 +6793,8 @@ window.JINAN_PAPERS.push({
               "after-school adj. 课外的",
               "reduce v. 减少"
             ]
-          }
+          },
+          "stemZh": "第 71 空（连词）：为了帮助学生得到充足的休息______多做运动，过多的课外培训应该减少。"
         },
         {
           "id": "72",
@@ -6808,7 +6814,8 @@ window.JINAN_PAPERS.push({
               "focus on 关注",
               "college n. 大学"
             ]
-          }
+          },
+          "stemZh": "第 72 空（冠词）：______指导方针还关注大学生的健康。"
         },
         {
           "id": "73",
@@ -6819,7 +6826,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般过去时（In the past）",
-          "analysis": "**① 句子结构**：主语 college students，有两个由 and 连接的并列谓语：had few P.E. classes 和 ______ little exercise；空格是第二个谓语动词，take exercise 意为“锻炼”。\n**② 判断形式**：① 时态：句首 In the past（过去）是一般过去时的时间状语；而且与 and 前的并列谓语 had 时态一致，也用一般过去时。② take 的过去式是不规则变化 took。\n**③ 得出答案**：take → 一般过去时（不规则）→ took。\n**④ 代入验证**：In the past, college students had few P.E. classes and took little exercise.（过去，大学生的体育课很少，锻炼也很少。）\n**结论**：官方答案：took。",
+          "analysis": "**① 句子结构**：主语 college students，有两个由 and 连接的并列谓语：had few P.E. classes 和 ______ little exercise；空格是第二个谓语动词，take exercise 意为“锻炼”。\n**② 判断形式**：① 时态：句首 In the past（过去）是一般过去时的时间状语；而且与 and 前的并列谓语 had 时态一致，也用一般过去时。② take 的过去式是不规则变化 took。\n**③ 得出答案**：take → 一般过去时（不规则）→ took。\n**④ 代入验证**：In the past, college students had few P.E. classes and took little exercise.（过去，大学生的体育课很少，做的锻炼也很少。）\n**结论**：官方答案：took。",
           "handout": {
             "core": "In the past + 并列谓语 had → 一般过去时 took。",
             "trap": "take 的过去式是 took，不能写成 taked。",
@@ -6828,7 +6835,8 @@ window.JINAN_PAPERS.push({
               "take exercise 锻炼",
               "few / little 很少的"
             ]
-          }
+          },
+          "stemZh": "第 73 空（take）：过去，大学生的体育课很少，______的锻炼也很少。"
         },
         {
           "id": "74",
@@ -6848,7 +6856,8 @@ window.JINAN_PAPERS.push({
               "offer v. 提供",
               "at least 至少"
             ]
-          }
+          },
+          "stemZh": "第 74 空（exercise）：现在，大学应该为他们开设体育课，并要求他们每周至少______三次。"
         },
         {
           "id": "75",
@@ -6859,7 +6868,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 形容词性物主代词",
-          "analysis": "**① 句子结构**：主干是 This guideline will help schools change ______ ideas（这份指导方针将帮助学校改变……观念）；空格位于名词 ideas 之前，作定语，修饰 ideas。\n**② 判断形式**：名词前作定语要用形容词性物主代词，表示“……的”。这里指“学校自己的观念”，schools 是复数，对应 they，they 的形容词性物主代词是 their。\n**③ 得出答案**：they → 形容词性物主代词 → their。\n**④ 代入验证**：This guideline will help schools change their ideas.（这份指导方针将帮助学校转变观念。）\n**结论**：官方答案：their。",
+          "analysis": "**① 句子结构**：主干是 This guideline will help schools change ______ ideas（这份指导方针将帮助学校改变……观念）；空格位于名词 ideas 之前，作定语，修饰 ideas。\n**② 判断形式**：名词前作定语要用形容词性物主代词，表示“……的”。这里指“学校自己的观念”，schools 是复数，对应 they，they 的形容词性物主代词是 their。\n**③ 得出答案**：they → 形容词性物主代词 → their。\n**④ 代入验证**：This guideline will help schools change their ideas.（这份指导方针将帮助学校转变它们的观念。）\n**结论**：官方答案：their。",
           "handout": {
             "core": "名词前用形容词性物主代词：they → their。",
             "trap": "不要写成 them（宾格）或 theirs（名词性物主代词，后面不能接名词）。",
@@ -6868,7 +6877,8 @@ window.JINAN_PAPERS.push({
               "idea n. 观念",
               "change v. 改变"
             ]
-          }
+          },
+          "stemZh": "第 75 空（they）：这份指导方针将帮助学校转变______观念。"
         }
       ],
       "handout": {
@@ -6940,7 +6950,8 @@ window.JINAN_PAPERS.push({
               "grow up 长大",
               "English teacher 英语老师"
             ]
-          }
+          },
+          "stemZh": "A: Sarah 长大后想做什么？\nB: ______。"
         },
         {
           "id": "77",
@@ -6978,7 +6989,8 @@ window.JINAN_PAPERS.push({
               "What's wrong with ...? ……怎么了？",
               "hurt v. 使受伤"
             ]
-          }
+          },
+          "stemZh": "A: 看，______？\nB: 他踢足球时伤了腿。"
         },
         {
           "id": "78",
@@ -7014,7 +7026,8 @@ window.JINAN_PAPERS.push({
               "go for / on a picnic 去野餐",
               "last weekend 上周末"
             ]
-          }
+          },
+          "stemZh": "A: 他们上周末做了什么？\nB: ______。"
         },
         {
           "id": "79",
@@ -7042,7 +7055,8 @@ window.JINAN_PAPERS.push({
               "play the piano 弹钢琴",
               "relaxed adj. 放松的"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 每天。她认为音乐让她感到放松。"
         },
         {
           "id": "80",
@@ -7107,7 +7121,8 @@ window.JINAN_PAPERS.push({
               "behind prep. 在……后面",
               "library n. 图书馆"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 当然可以。它在学校图书馆后面。"
         }
       ],
       "handout": {
@@ -7228,7 +7243,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "理由①②：先写身体，再写专注",
-            "detail": "第一个理由最直观：伤眼睛。“长时间盯着屏幕”是一件事，作主语要用动名词：staring at screens too long；be harmful to（对……有害）比 is bad for 更正式。第二个理由：分心。用 it is hard to focus on homework（很难专心做作业），句末接 with games and messages around（身边有游戏和消息），with 复合结构一下就交代了“分心的原因”。",
+            "detail": "第一个理由最直观：伤眼睛。“盯着屏幕太久”是一件事，作主语要用动名词：staring at screens too long；be harmful to（对……有害）比 is bad for 更正式。第二个理由：分心。用 it is hard to focus on homework（很难专心做作业），句末接 with games and messages around（身边有游戏和消息），with 复合结构一下就交代了“分心的原因”。",
             "write": [
               "First, staring at screens too long is harmful to our eyes.",
               "Second, it is hard to focus on homework with games and messages around."
@@ -7456,7 +7471,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "First, staring at screens too long is harmful to our eyes.",
-            "zh": "首先，长时间盯着屏幕对我们的眼睛有害。",
+            "zh": "首先，盯着屏幕太久对我们的眼睛有害。",
             "pattern": "Doing sth. is harmful to …（动名词作主语）",
             "note": "写“坏处”类理由时常用。迁移：Playing computer games too long is harmful to our health."
           },
@@ -7559,7 +7574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, staring at screens too long is harmful to our eyes.",
-          "zh": "首先，长时间盯着屏幕对我们的眼睛有害。",
+          "zh": "首先，盯着屏幕太久对我们的眼睛有害。",
           "words": [
             {
               "w": "stare at",

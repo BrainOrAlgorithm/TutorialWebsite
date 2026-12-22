@@ -669,7 +669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Reading a good book feels even better when you have a special bookmark.",
-          "zh": "如果有一枚特别的书签，读一本好书的感觉会更加美妙。",
+          "zh": "如果有一枚特别的书签，读一本好书的感觉会更好。",
           "words": [
             {
               "w": "bookmark",
@@ -744,7 +744,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now I'll show you how to make a good DIY (do it yourself) bookmark.",
-          "zh": "现在我来教你如何做一枚好看的 DIY（自己动手做）书签。",
+          "zh": "现在我来教你如何做一枚好的 DIY（自己动手做）书签。",
           "words": [
             {
               "w": "DIY (do it yourself)",
@@ -1622,7 +1622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"There were nights I wanted to give up,\" he said.",
-          "zh": "“有些晚上我真想放弃。”他说。",
+          "zh": "“有些晚上我想要放弃。”他说。",
           "words": [
             {
               "w": "give up",
@@ -1663,7 +1663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Later, he even started sharing his reading journey on social media, which brought something unexpected.",
-          "zh": "后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。",
+          "zh": "后来，他甚至开始在社交媒体上分享自己的阅读历程，这带来了意想不到的事情。",
           "words": [
             {
               "w": "share",
@@ -2003,7 +2003,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 事件结果",
-          "analysis": "**① 读题**：细节理解（事件结果）题。问他在网上分享阅读历程之后发生了什么 → 题干 shared ... online 对应原文第 3 段的 sharing his reading journey on social media。\n**② 定位**：第 3 段第 1–2 句：“Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books.”（后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。）\n**③ 推理**：原文 follow his progress（关注他的进步）+ cheering him on（为他加油）= 选项 D received support（得到了支持）。后文“Carlos has over 250,000 followers on TikTok”也说明支持他的人很多。\n**④ 排除**：A 项 He became rich——文中只说他有很多粉丝，没有提到钱，无中生有。B 项 He stopped reading——原文“as he read more challenging books”说明他在读更难的书，与原文相反。C 项 He wrote a book——第 4 段“hopes to write a children's book someday”，写书只是将来的愿望，把愿望当成了已发生的事。\n**结论**：分享之后，他得到了许多人的支持。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（事件结果）题。问他在网上分享阅读历程之后发生了什么 → 题干 shared ... online 对应原文第 3 段的 sharing his reading journey on social media。\n**② 定位**：第 3 段第 1–2 句：“Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books.”（后来，他甚至开始在社交媒体上分享自己的阅读历程，这带来了意想不到的事情。人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。）\n**③ 推理**：原文 follow his progress（关注他的进步）+ cheering him on（为他加油）= 选项 D received support（得到了支持）。后文“Carlos has over 250,000 followers on TikTok”也说明支持他的人很多。\n**④ 排除**：A 项 He became rich——文中只说他有很多粉丝，没有提到钱，无中生有。B 项 He stopped reading——原文“as he read more challenging books”说明他在读更难的书，与原文相反。C 项 He wrote a book——第 4 段“hopes to write a children's book someday”，写书只是将来的愿望，把愿望当成了已发生的事。\n**结论**：分享之后，他得到了许多人的支持。官方答案：D。",
           "handout": {
             "core": "cheer sb. on = give sb. support（为某人加油）。",
             "trap": "C 项把“希望将来做的事”当成“已经发生的事”。",
@@ -2176,7 +2176,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, scientists have recently uncovered something that goes against the long-standing idea: jaguars (美洲虎) can actually \"meow\", much like small house cats.",
-          "zh": "然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。",
+          "zh": "然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和体型小的家猫非常相似。",
           "words": [
             {
               "w": "uncover",
@@ -2670,7 +2670,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 新发现",
-          "analysis": "**① 读题**：细节理解题。问关于美洲虎的“新发现”→ 找 discovery / uncovered / found 等词所在的句子。\n**② 定位**：第 1 段第 2 句：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.”（然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。）\n**③ 推理**：recently uncovered（最近发现）= 题干 new discovery；冒号后面就是发现的具体内容。原文 can actually \"meow\", much like small house cats = 选项 B can meow like house cats。\n**④ 排除**：C 项 They roar loudly to communicate——这是第 1 段第 1 句“It is widely believed that big cats are often seen roaring loudly”的旧观念，However 之后正是要推翻它，与原文相反。A 项 They live differently in the wild——文中没有说美洲虎的生活方式不同，无中生有。D 项 They stay top in power in nature——第 1 段只说美洲虎是“one of the Amazon's most powerful animals”，这是背景介绍而不是新发现，而且“处于顶端”也超出了 one of 的范围。\n**结论**：新发现是美洲虎能像家猫一样喵喵叫。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。问关于美洲虎的“新发现”→ 找 discovery / uncovered / found 等词所在的句子。\n**② 定位**：第 1 段第 2 句：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.”（然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和体型小的家猫非常相似。）\n**③ 推理**：recently uncovered（最近发现）= 题干 new discovery；冒号后面就是发现的具体内容。原文 can actually \"meow\", much like small house cats = 选项 B can meow like house cats。\n**④ 排除**：C 项 They roar loudly to communicate——这是第 1 段第 1 句“It is widely believed that big cats are often seen roaring loudly”的旧观念，However 之后正是要推翻它，与原文相反。A 项 They live differently in the wild——文中没有说美洲虎的生活方式不同，无中生有。D 项 They stay top in power in nature——第 1 段只说美洲虎是“one of the Amazon's most powerful animals”，这是背景介绍而不是新发现，而且“处于顶端”也超出了 one of 的范围。\n**结论**：新发现是美洲虎能像家猫一样喵喵叫。官方答案：B。",
           "handout": {
             "core": "However 之后是作者真正要说的新观点，冒号后面是具体内容。",
             "trap": "C 项 roar loudly 是开头提到的“普遍看法”，不是新发现。",
@@ -3250,7 +3250,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.",
-          "zh": "研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。",
+          "zh": "研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更有可能专注于手头的任务。",
           "words": [
             {
               "w": "risk",
@@ -3565,7 +3565,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 益处",
-          "analysis": "**① 读题**：细节理解题。问第 4 段中好动的孩子能得到什么好处 → 在第 4 段找写 active kids 的句子，逐项比对。\n**② 定位**：第 4 段第 1 句：“Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.”（研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。）\n**③ 推理**：stay on task 意为“专注于手头的任务、不分心”。原文 more likely to stay on task = 选项 C Better attention control（注意力控制得更好）。\n**④ 排除**：A 项 A lower risk of danger——原文是“a lower future risk of being overweight or developing illnesses”（超重、患病的风险更低），把“超重、患病”偷换成了“危险”。B 项 Great housework skills——文中没有提到家务，无中生有。D 项 Full prevention of illness——原文只说患病风险“更低”（lower risk），full prevention（完全预防）过于绝对。\n**结论**：好动的孩子注意力更集中。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。问第 4 段中好动的孩子能得到什么好处 → 在第 4 段找写 active kids 的句子，逐项比对。\n**② 定位**：第 4 段第 1 句：“Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.”（研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更有可能专注于手头的任务。）\n**③ 推理**：stay on task 意为“专注于手头的任务、不分心”。原文 more likely to stay on task = 选项 C Better attention control（注意力控制得更好）。\n**④ 排除**：A 项 A lower risk of danger——原文是“a lower future risk of being overweight or developing illnesses”（超重、患病的风险更低），把“超重、患病”偷换成了“危险”。B 项 Great housework skills——文中没有提到家务，无中生有。D 项 Full prevention of illness——原文只说患病风险“更低”（lower risk），full prevention（完全预防）过于绝对。\n**结论**：好动的孩子注意力更集中。官方答案：C。",
           "handout": {
             "core": "stay on task = 专注 = better attention control。",
             "trap": "D 项 full prevention 过于绝对，原文是 lower risk。",
@@ -3608,7 +3608,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、体现作者观点，不能只对应某一段。\n**② 定位**：各段要点：第 1 段兔子自由奔跑 vs. 孩子被管束，“If only more children could be as lucky as rabbits.”；第 2 段 81% 的青少年运动不足；第 3 段分析原因；第 4 段运动的好处；第 5 段：“Thankfully, providing kids with more freedom doesn't cost much money.”（值得庆幸的是，给孩子更多的自由并不需要花很多钱。）\n**③ 推理**：引出话题（兔子与孩子）→ 提出问题（运动不足）→ 分析原因 → 说明好处 → 给出建议（给孩子更多自由），层层推进，中心是“孩子需要更多自由活动、玩耍的机会”；第 5 段的 providing kids with more freedom 与选项 C 意思一致 → C Kids Need More Freedom to Play。\n**④ 排除**：A 项 Little Rabbits Want Protection——兔子只是第 1 段引出话题的引子，文中也没说兔子需要保护。B 项 The Influence of Social Standards——社会规范只是第 3 段提到的原因之一，以偏概全。D 项 Ways to Improve Teenagers' Grades——成绩更好只是第 4 段提到的好处之一，以偏概全。\n**结论**：最佳标题是“孩子需要更多自由玩耍”。官方答案：C。",
+          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、体现作者观点，不能只对应某一段。\n**② 定位**：各段要点：第 1 段兔子自由奔跑 vs. 孩子被管束，“If only more children could be as lucky as rabbits.”；第 2 段 81% 的青少年运动不足；第 3 段分析原因；第 4 段运动的好处；第 5 段：“Thankfully, providing kids with more freedom doesn't cost much money.”（值得庆幸的是，给孩子更多的自由并不需要花很多钱。）\n**③ 推理**：引出话题（兔子与孩子）→ 提出问题（运动不足）→ 分析原因 → 说明好处 → 给出建议（给孩子更多自由），层层推进，中心是“孩子需要更多自由活动、玩耍的机会”；第 5 段的 providing kids with more freedom 与选项 C 意思一致 → C Kids Need More Freedom to Play。\n**④ 排除**：A 项 Little Rabbits Want Protection——兔子只是第 1 段引出话题的引子，文中也没说兔子想要得到保护。B 项 The Influence of Social Standards——社会规范只是第 3 段提到的原因之一，以偏概全。D 项 Ways to Improve Teenagers' Grades——成绩更好只是第 4 段提到的好处之一，以偏概全。\n**结论**：最佳标题是“孩子需要更多自由玩耍”。官方答案：C。",
           "handout": {
             "core": "标题题要能覆盖全文，并点出作者观点。",
             "trap": "开头的引子（兔子）和局部细节（社会规范、成绩）都不能作标题。",
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "下列哪一项可以作为本文的合适标题？",
           "optionsZh": {
-            "A": "小兔子需要保护",
+            "A": "小兔子想要得到保护",
             "B": "社会规范的影响",
             "C": "孩子需要更多玩耍的自由",
             "D": "提高青少年成绩的方法"
@@ -3679,7 +3679,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Many of us worry too much about what others have.",
-          "zh": "我们中的许多人过于在意别人拥有什么。"
+          "zh": "我们中的许多人过于担心别人拥有什么。"
         },
         {
           "key": "E",
@@ -3895,7 +3895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Time did reduce the painful feelings for many people, but for some they could last for months or years.",
-          "zh": "对许多人来说，时间确实减轻了痛苦的感受，但对有些人来说，这种感受可能会持续数月甚至数年。",
+          "zh": "对许多人来说，时间确实减轻了痛苦的感受，但对有些人来说，这种感受可能会持续数月或数年。",
           "words": [
             {
               "w": "did + verb",
@@ -4034,7 +4034,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "could have done",
               "pos": "phr.",
-              "zh": "（过去）本可能……"
+              "zh": "（过去）可能会……"
             },
             {
               "w": "avoid",
@@ -4121,7 +4121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, it is not wise to keep away from rejection all the time in modern life.",
-          "zh": "然而，在现代生活中，一味地躲避被拒绝并不明智。",
+          "zh": "然而，在现代生活中，一直躲避被拒绝并不明智。",
           "words": [
             {
               "w": "wise",
@@ -4155,7 +4155,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In fact, the fear of being refused hurts us far more than such experience itself.",
-          "zh": "事实上，对被拒绝的恐惧对我们的伤害，远远超过被拒绝这件事本身。",
+          "zh": "事实上，对被拒绝的恐惧对我们的伤害，远远超过被拒绝的经历本身。",
           "words": [
             {
               "w": "fear",
@@ -4490,7 +4490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Li Jian: Hi, Uncle Yu. I saw you on the livestream (直播) yesterday! You were teaching dough figurine (面塑) making. How did you feel?",
-          "zh": "Li Jian：您好，于叔叔。我昨天在直播里看到您了！您当时在教大家做面塑。您感觉怎么样？",
+          "zh": "Li Jian：您好，于叔叔。我昨天在直播里看到您了！您当时在教大家做面塑。您当时感觉怎么样？",
           "words": [
             {
               "w": "livestream",
@@ -4507,7 +4507,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr. Yu: [[46|I was a bit nervous.]] But it was a wonderful try!",
-          "zh": "于师傅：我有点紧张。不过这是一次很棒的尝试！",
+          "zh": "于师傅：我当时有点紧张。不过这是一次很棒的尝试！",
           "words": [
             {
               "w": "a bit",
@@ -4682,7 +4682,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Mr. Yu: [[50|You can answer online questions.]]",
-          "zh": "于师傅：你可以在线回答网友的提问。",
+          "zh": "于师傅：你可以回答网上的提问。",
           "words": [
             {
               "w": "online",
@@ -4729,7 +4729,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 转折照应",
-          "analysis": "**① 空格位置**：对话第 2 轮，是于师傅的答句，回答 Li Jian 的问题“How did you feel?”（您感觉怎么样？）。\n**② 线索**：空前问“感受”→ 答句应说出一种感受；空后“But it was a wonderful try!”（不过这是一次很棒的尝试！）——But 表转折，说明空格里是一种不太好的感受，与“很棒的尝试”相对。\n**③ 代入验证**：C 项“I was a bit nervous.”（我有点紧张。）连读：“您感觉怎么样？”——“我有点紧张。不过这是一次很棒的尝试！”先说负面感受，再用 But 转向正面评价，问答对应、转折通顺。\n**④ 排除**：D 项“It was a great success.”是正面评价，与 But 后面的 wonderful try 同向，构不成转折；A 项“I got up very late.”（我起得很晚）、B 项“It was a quiet village.”（那是个安静的村子）都没有回答“感觉怎么样”。\n**结论**：第 46 处说感受并与 But 形成转折。官方答案：C。",
+          "analysis": "**① 空格位置**：对话第 2 轮，是于师傅的答句，回答 Li Jian 的问题“How did you feel?”（您当时感觉怎么样？）。\n**② 线索**：空前问“感受”→ 答句应说出一种感受；空后“But it was a wonderful try!”（不过这是一次很棒的尝试！）——But 表转折，说明空格里是一种不太好的感受，与“很棒的尝试”相对。\n**③ 代入验证**：C 项“I was a bit nervous.”（我当时有点紧张。）连读：“您当时感觉怎么样？”——“我当时有点紧张。不过这是一次很棒的尝试！”先说负面感受，再用 But 转向正面评价，问答对应、转折通顺。\n**④ 排除**：D 项“It was a great success.”是正面评价，与 But 后面的 wonderful try 同向，构不成转折；A 项“I got up very late.”（我起得很晚）、B 项“It was a quiet village.”（那是个安静的村子）都没有回答“感觉怎么样”。\n**结论**：第 46 处说感受并与 But 形成转折。官方答案：C。",
           "handout": {
             "core": "How did you feel? → 回答感受；But 前后意思相反。",
             "trap": "D 项意思正面，与 But 后的 wonderful try 同向，不能构成转折。",
@@ -4742,7 +4742,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我起得很晚。",
             "B": "那是一个安静的村庄。",
-            "C": "我有点紧张。",
+            "C": "我当时有点紧张。",
             "D": "那是一次巨大的成功。"
           }
         },
@@ -4783,7 +4783,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "您卖出了多少件？",
             "B": "哪一件作品是最好的？",
-            "C": "您需要什么工具？",
+            "C": "您当时需要什么工具？",
             "D": "是谁教您做这些的？"
           }
         },
@@ -4892,7 +4892,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 下文 also 照应",
-          "analysis": "**① 空格位置**：对话中于师傅的答句，回答 Li Jian 的问题“What can I do?”（我能做些什么呢？）。\n**② 线索**：空前问“我能做什么”→ 答句应给 Li Jian 安排一项具体任务；空后：“Cool! And I can also share short videos on TikTok.”（太酷了！我还可以在 TikTok 上分享短视频。）——also（也、还）说明 Li Jian 是在于师傅安排的任务之外再补充一项，所以空格里也应该是一件和直播有关的具体任务。\n**③ 代入验证**：D 项“You can answer online questions.”（你可以在线回答网友的提问。）连读：“我能做些什么呢？”——“你可以在线回答网友的提问。”——“太酷了！我还可以在 TikTok 上分享短视频。”You can ... 正好回答 What can I do?；“在线答问”和“分享短视频”都是在网上帮忙，also 前后并列。\n**④ 排除**：A 项“It takes time to learn.”（学这个需要时间）、B 项“I want to learn different cultures.”（我想了解不同的文化）、C 项“You know a lot about this.”（你对此很了解）都没有回答“能做什么”，也接不上 Li Jian 的 also。\n**结论**：于师傅给 Li Jian 安排的任务是在线答问。官方答案：D。",
+          "analysis": "**① 空格位置**：对话中于师傅的答句，回答 Li Jian 的问题“What can I do?”（我能做些什么呢？）。\n**② 线索**：空前问“我能做什么”→ 答句应给 Li Jian 安排一项具体任务；空后：“Cool! And I can also share short videos on TikTok.”（太酷了！我还可以在 TikTok 上分享短视频。）——also（也、还）说明 Li Jian 是在于师傅安排的任务之外再补充一项，所以空格里也应该是一件和直播有关的具体任务。\n**③ 代入验证**：D 项“You can answer online questions.”（你可以回答网上的提问。）连读：“我能做些什么呢？”——“你可以回答网上的提问。”——“太酷了！我还可以在 TikTok 上分享短视频。”You can ... 正好回答 What can I do?；“在线答问”和“分享短视频”都是在网上帮忙，also 前后并列。\n**④ 排除**：A 项“It takes time to learn.”（学这个需要时间）、B 项“I want to learn different cultures.”（我想了解不同的文化）、C 项“You know a lot about this.”（你对此很了解）都没有回答“能做什么”，也接不上 Li Jian 的 also。\n**结论**：于师傅给 Li Jian 安排的任务是在线答问。官方答案：D。",
           "handout": {
             "core": "What can I do? → You can ...；下文 also 说明前面也是一项任务。",
             "trap": "C 项 You know a lot about this. 是夸奖，不是安排任务。",
@@ -4906,7 +4906,7 @@ window.JINAN_PAPERS.push({
             "A": "学习需要时间。",
             "B": "我想学习不同的文化。",
             "C": "你对这个很了解。",
-            "D": "你可以在线回答网友的提问。"
+            "D": "你可以回答网上的提问。"
           }
         }
       ],
@@ -4975,7 +4975,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She noticed the large jar (罐子) of sun tea and sat on its closed cover — a perfect little seat.",
-          "zh": "她注意到了那个装着日晒茶（放在阳光下泡出的茶）的大罐子，便坐在了它盖紧的盖子上——这简直是一个完美的小座位。",
+          "zh": "她注意到了那个装着日晒茶（放在阳光下泡出的茶）的大罐子，便坐在了它盖紧的盖子上——这是一个完美的小座位。",
           "words": [
             {
               "w": "notice",
@@ -5179,7 +5179,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He made Heidi so relaxed that she [[55|hardly]] noticed when he stitched (缝合) the wound.",
-          "zh": "他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。",
+          "zh": "他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有注意到。",
           "words": [
             {
               "w": "so ... that ...",
@@ -5511,7 +5511,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The past is past.",
-          "zh": "过去的就让它过去吧。",
+          "zh": "过去的已经过去了。",
           "words": [
             {
               "w": "past",
@@ -5530,7 +5530,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[63|Why]] do we go over the hard parts from time to time?",
-          "zh": "我们为什么还要时不时地去重温那些艰难的部分呢？",
+          "zh": "我们为什么要时不时地去重温那些艰难的部分呢？",
           "words": [
             {
               "w": "go over",
@@ -5844,9 +5844,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "副词辨析 · so ... that ... 结果",
-          "analysis": "**① 语境**：医生讲笑话让 Heidi 非常放松，然后给她的伤口缝针。\n**② 空格要求**：so ... that ... 结构，that 后面是“非常放松”带来的结果；空格是修饰 noticed 的副词。放松到极点的结果应是“几乎没察觉到缝针”，需要一个表示否定意义的副词。\n**③ 逐项辨析**：A. even 甚至——“甚至注意到了缝针”不是放松的结果；B. only 只——“只注意到”语义不通；C. almost 几乎——almost noticed（差点注意到）说法别扭，也不能突出放松的效果；D. hardly 几乎不——hardly noticed（几乎没注意到）正是放松的结果。只有 D 符合。\n**④ 代入验证**：He made Heidi so relaxed that she hardly noticed when he stitched the wound.（他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。）\n**结论**：填 hardly（几乎不）。官方答案：D。",
+          "analysis": "**① 语境**：医生讲笑话让 Heidi 非常放松，然后给她的伤口缝针。\n**② 空格要求**：so ... that ... 结构，that 后面是“非常放松”带来的结果；空格是修饰 noticed 的副词。放松到极点的结果应是“几乎没注意到缝针”，需要一个表示否定意义的副词。\n**③ 逐项辨析**：A. even 甚至——“甚至注意到了缝针”不是放松的结果；B. only 只——“只注意到”语义不通；C. almost 几乎——almost noticed（差点注意到）说法别扭，也不能突出放松的效果；D. hardly 几乎不——hardly noticed（几乎没注意到）正是放松的结果。只有 D 符合。\n**④ 代入验证**：He made Heidi so relaxed that she hardly noticed when he stitched the wound.（他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有注意到。）\n**结论**：填 hardly（几乎不）。官方答案：D。",
           "handout": {
-            "core": "so relaxed that she hardly noticed 放松到几乎没察觉。",
+            "core": "so relaxed that she hardly noticed 放松到几乎没注意到。",
             "trap": "hardly 本身表示否定（几乎不），不要误以为是“努力地”。",
             "vocab": [
               "hardly adv. 几乎不",
@@ -6179,7 +6179,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "疑问词辨析 · 反问句",
-          "analysis": "**① 语境**：作者感悟“The past is past.”（过去的就让它过去吧），后面紧接着一个问句。\n**② 空格要求**：疑问词引导问句，与前一句形成反问：既然过去了，“为什么”还要时不时地重温那些艰难的部分？反问句表示“没有必要这样做”，问的是原因。\n**③ 逐项辨析**：A. When 什么时候——问时间，接不上“过去的就过去了”；B. Why 为什么——“为什么还要……”表示没必要，与前句和下文“live in the moment”（活在当下）一致；C. How 怎样——问方式，不符；D. Where 在哪里——问地点，不符。只有 B 符合。\n**④ 代入验证**：Why do we go over the hard parts from time to time?（我们为什么还要时不时地去重温那些艰难的部分呢？）\n**结论**：填 Why，构成反问。官方答案：B。",
+          "analysis": "**① 语境**：作者感悟“The past is past.”（过去的已经过去了），后面紧接着一个问句。\n**② 空格要求**：疑问词引导问句，与前一句形成反问：既然过去了，“为什么”还要时不时地重温那些艰难的部分？反问句表示“没有必要这样做”，问的是原因。\n**③ 逐项辨析**：A. When 什么时候——问时间，接不上“过去的就过去了”；B. Why 为什么——“为什么要……”表示没必要，与前句和下文“live in the moment”（活在当下）一致；C. How 怎样——问方式，不符；D. Where 在哪里——问地点，不符。只有 B 符合。\n**④ 代入验证**：Why do we go over the hard parts from time to time?（我们为什么要时不时地去重温那些艰难的部分呢？）\n**结论**：填 Why，构成反问。官方答案：B。",
           "handout": {
             "core": "The past is past. + Why do we ...? 反问：何必重温？",
             "trap": "反问句表达的是作者的观点，并不是真的在问时间或地点。",
@@ -6189,7 +6189,7 @@ window.JINAN_PAPERS.push({
               "the past is past 过去的就过去了"
             ]
           },
-          "stemZh": "第 63 空：过去的就让它过去吧。我们______要时不时地去重温那些艰难的部分呢？",
+          "stemZh": "第 63 空：过去的已经过去了。我们______要时不时地去重温那些艰难的部分呢？",
           "optionsZh": {
             "A": "什么时候",
             "B": "为什么",
@@ -6230,7 +6230,7 @@ window.JINAN_PAPERS.push({
               "live in the moment 活在当下"
             ]
           },
-          "stemZh": "第 64 空：Heidi 教会我要始终______光明的一面。",
+          "stemZh": "第 64 空：Heidi 教会我要永远______事情光明的一面。",
           "optionsZh": {
             "A": "看",
             "B": "打电话；叫；称呼",
@@ -6547,7 +6547,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many people think rich vocabulary helps us communicate well and express our ideas [[71|clearly]].",
-          "zh": "许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。",
+          "zh": "许多人认为，丰富的词汇量能帮助我们很好地交流，并清楚地表达自己的想法。",
           "words": [
             {
               "w": "vocabulary",
@@ -6634,7 +6634,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It helps students learn words in different situations and understand them much [[72|better]].",
-          "zh": "它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。",
+          "zh": "它能帮助学生在不同的情境中学习单词，并且把它们理解得好得多。",
           "words": [
             {
               "w": "situation",
@@ -6779,7 +6779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As countries become more connected, more language expressions [[75|will continue]] to spread from one to another in the coming years.",
-          "zh": "随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。",
+          "zh": "随着各国之间的联系日益紧密，在未来几年里，更多的语言表达将会继续在各国之间传播。",
           "words": [
             {
               "w": "connected",
@@ -6856,7 +6856,8 @@ window.JINAN_PAPERS.push({
               "sign n. 标志",
               "human culture 人类文化"
             ]
-          }
+          },
+          "stemZh": "语言作为人类文化的______特殊标志，有着……的悠久历史。"
         },
         {
           "id": "67",
@@ -6875,7 +6876,8 @@ window.JINAN_PAPERS.push({
               "dialect n. 方言",
               "living habits 生活习惯"
             ]
-          }
+          },
+          "stemZh": "……体现了当地人的历史、文化和生活______ (habit)。"
         },
         {
           "id": "68",
@@ -6895,7 +6897,8 @@ window.JINAN_PAPERS.push({
               "little by little 逐渐地",
               "geography n. 地理"
             ]
-          }
+          },
+          "stemZh": "这些方言正在一点点地发生变化，因为它们受到地理、社会和商业的______ (influence)。"
         },
         {
           "id": "69",
@@ -6916,7 +6919,8 @@ window.JINAN_PAPERS.push({
               "education technology 教育技术",
               "improve v. 提高"
             ]
-          }
+          },
+          "stemZh": "______教育技术有了很大的进步，但对许多学生来说，学好更多的单词仍然很难。"
         },
         {
           "id": "70",
@@ -6935,7 +6939,8 @@ window.JINAN_PAPERS.push({
               "correctly adv. 正确地",
               "daily talks 日常交谈"
             ]
-          }
+          },
+          "stemZh": "……知道如何在日常交谈和写作中正确地______ (use) 它们。"
         },
         {
           "id": "71",
@@ -6946,7 +6951,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变副词",
-          "analysis": "**① 句子结构**：think 后面是省略了 that 的宾语从句 rich vocabulary helps us communicate well and express our ideas ______；空格在动词短语 express our ideas 之后，作状语。\n**② 判断形式**：修饰动词 express（表达）要用副词，说明“怎样表达”；与前面并列的 communicate well 中的副词 well 结构一致。\n**③ 得出答案**：clear（形容词）→ clearly（副词，加 -ly）。\n**④ 代入验证**：Many people think rich vocabulary helps us communicate well and express our ideas clearly.（许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。）\n**结论**：官方答案：clearly。",
+          "analysis": "**① 句子结构**：think 后面是省略了 that 的宾语从句 rich vocabulary helps us communicate well and express our ideas ______；空格在动词短语 express our ideas 之后，作状语。\n**② 判断形式**：修饰动词 express（表达）要用副词，说明“怎样表达”；与前面并列的 communicate well 中的副词 well 结构一致。\n**③ 得出答案**：clear（形容词）→ clearly（副词，加 -ly）。\n**④ 代入验证**：Many people think rich vocabulary helps us communicate well and express our ideas clearly.（许多人认为，丰富的词汇量能帮助我们很好地交流，并清楚地表达自己的想法。）\n**结论**：官方答案：clearly。",
           "handout": {
             "core": "修饰动词用副词：express ... clearly。",
             "trap": "不要因为前面有名词 ideas 就填形容词 clear。",
@@ -6955,7 +6960,8 @@ window.JINAN_PAPERS.push({
               "communicate v. 交流",
               "vocabulary n. 词汇"
             ]
-          }
+          },
+          "stemZh": "……能帮助我们很好地交流，并______ (clear) 表达自己的想法。"
         },
         {
           "id": "72",
@@ -6966,7 +6972,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "形容词与副词 · 比较级",
-          "analysis": "**① 句子结构**：主干是 It helps students learn words ... and understand them much ______；空格在 understand them 之后，修饰动词 understand，作状语。\n**② 判断形式**：修饰动词要用副词，good 对应的副词是 well；空前的 much 用来修饰比较级（much + 比较级 =“……得多”），所以要用比较级。\n**③ 得出答案**：good → 副词 well → 比较级 better（good 和 well 的比较级都是不规则的 better）。\n**④ 代入验证**：It helps students learn words in different situations and understand them much better.（它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。）\n**结论**：官方答案：better。",
+          "analysis": "**① 句子结构**：主干是 It helps students learn words ... and understand them much ______；空格在 understand them 之后，修饰动词 understand，作状语。\n**② 判断形式**：修饰动词要用副词，good 对应的副词是 well；空前的 much 用来修饰比较级（much + 比较级 =“……得多”），所以要用比较级。\n**③ 得出答案**：good → 副词 well → 比较级 better（good 和 well 的比较级都是不规则的 better）。\n**④ 代入验证**：It helps students learn words in different situations and understand them much better.（它能帮助学生在不同的情境中学习单词，并且把它们理解得好得多。）\n**结论**：官方答案：better。",
           "handout": {
             "core": "much / even / far / a little + 比较级。",
             "trap": "good / well 的比较级是不规则的 better，不能写成 gooder。",
@@ -6974,7 +6980,8 @@ window.JINAN_PAPERS.push({
               "situation n. 情况；情境",
               "make a big difference 有很大影响"
             ]
-          }
+          },
+          "stemZh": "它能帮助学生……把它们理解得______ (good) 得多。"
         },
         {
           "id": "73",
@@ -6994,7 +7001,8 @@ window.JINAN_PAPERS.push({
               "keep ... alive 使……延续下去",
               "traditional adj. 传统的"
             ]
-          }
+          },
+          "stemZh": "保护不同的语言也______ (be) 让传统文化延续下去的一种方式。"
         },
         {
           "id": "74",
@@ -7014,7 +7022,8 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古老的",
               "disappear v. 消失"
             ]
-          }
+          },
+          "stemZh": "然而，近年来，许多古老的方言______ (disappear)。"
         },
         {
           "id": "75",
@@ -7026,7 +7035,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般将来时",
-          "analysis": "**① 句子结构**：As（随着）引导状语从句 As countries become more connected；主句主语是 more language expressions，空格是主句谓语，后面接 to spread（continue to do sth. 继续做某事）。\n**② 判断形式**：时间状语 in the coming years（在未来几年）表示将来，用一般将来时；will 后接动词原形（也可用 are going to continue）。不要受从句 become（一般现在时）的影响而填 continue。\n**③ 得出答案**：continue → will continue。\n**④ 代入验证**：As countries become more connected, more language expressions will continue to spread from one to another in the coming years.（随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。）\n**结论**：官方答案：will continue。",
+          "analysis": "**① 句子结构**：As（随着）引导状语从句 As countries become more connected；主句主语是 more language expressions，空格是主句谓语，后面接 to spread（continue to do sth. 继续做某事）。\n**② 判断形式**：时间状语 in the coming years（在未来几年）表示将来，用一般将来时；will 后接动词原形（也可用 are going to continue）。不要受从句 become（一般现在时）的影响而填 continue。\n**③ 得出答案**：continue → will continue。\n**④ 代入验证**：As countries become more connected, more language expressions will continue to spread from one to another in the coming years.（随着各国之间的联系日益紧密，在未来几年里，更多的语言表达将会继续在各国之间传播。）\n**结论**：官方答案：will continue。",
           "handout": {
             "core": "in the coming years / in the future → 一般将来时。",
             "trap": "As countries become more connected 是时间/原因状语从句，用一般现在时，但主句仍用将来时。",
@@ -7035,7 +7044,8 @@ window.JINAN_PAPERS.push({
               "spread v. 传播",
               "expression n. 表达方式"
             ]
-          }
+          },
+          "stemZh": "……在未来几年里，更多的语言表达______ (continue) 在各国之间传播。"
         }
       ],
       "handout": {
@@ -7094,7 +7104,8 @@ window.JINAN_PAPERS.push({
               "sofa n. 沙发",
               "on the sofa 在沙发上"
             ]
-          }
+          },
+          "stemZh": "A：书在哪里？\nB：______。"
         },
         {
           "id": "77",
@@ -7138,7 +7149,8 @@ window.JINAN_PAPERS.push({
               "switch off 关掉（电器）",
               "save electricity 节约用电"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，我做了。这样能省电。"
         },
         {
           "id": "78",
@@ -7164,7 +7176,8 @@ window.JINAN_PAPERS.push({
               "cook n. 厨师",
               "be going to 打算；将要"
             ]
-          }
+          },
+          "stemZh": "A：Dave 打算当厨师吗？\nB：不是。______。"
         },
         {
           "id": "79",
@@ -7194,7 +7207,8 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴",
               "music club 音乐社"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：6 年了。她现在在学校的音乐俱乐部里。"
         },
         {
           "id": "80",
@@ -7230,7 +7244,8 @@ window.JINAN_PAPERS.push({
               "knock on / at the door 敲门",
               "enter v. 进入"
             ]
-          }
+          },
+          "stemZh": "A：进入 Green 先生的办公室之前，我们应该做什么？\nB：______。"
         }
       ],
       "handout": {
@@ -7322,7 +7337,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 1 段 · 现象（2 句）",
-            "content": "露营在济南变得非常流行 → 周末到处是帐篷：公园、湖边、城郊树林。",
+            "content": "露营在济南已经变得非常流行 → 周末到处是帐篷：公园、湖边、城外树林。",
             "purpose": "完成内容 1，地点与题目“城市公园、近郊湖畔、郊野林间”一一对应。"
           },
           {
@@ -7449,7 +7464,7 @@ window.JINAN_PAPERS.push({
             "pos": "adv.",
             "zh": "如今；现在",
             "inEssay": "Nowadays, camping has become very popular in Jinan.",
-            "inEssayZh": "如今，露营在济南变得非常流行。"
+            "inEssayZh": "如今，露营在济南已经变得非常流行。"
           },
           {
             "w": "become popular",
@@ -7471,7 +7486,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "在树林里",
             "inEssay": "in the woods outside the city",
-            "inEssayZh": "在城郊的树林里"
+            "inEssayZh": "在城外的树林里"
           },
           {
             "w": "in my opinion",
@@ -7570,7 +7585,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.",
-            "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城郊的树林里。",
+            "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城外的树林里。",
             "pattern": "sth. can be seen everywhere—in …, by … and in …",
             "note": "描述“随处可见”的现象：情态动词被动语态 + 破折号列举地点。迁移：Shared bikes can be seen everywhere—in streets, near schools and outside subway stations."
           },
@@ -7624,7 +7639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Nowadays, camping has become very popular in Jinan.",
-          "zh": "如今，露营在济南变得非常流行。",
+          "zh": "如今，露营在济南已经变得非常流行。",
           "words": [
             {
               "w": "nowadays",
@@ -7648,7 +7663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.",
-          "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城郊的树林里。",
+          "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城外的树林里。",
           "words": [
             {
               "w": "tent",
@@ -7877,7 +7892,7 @@ window.JINAN_PAPERS.push({
           "answer": "My Opinions on Camping\n    Nowadays, camping has become very popular in Jinan. On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.\n    In my opinion, camping helps us relax and get close to nature. Last month, my family camped by a lake. Lying on the grass and watching the stars, I forgot all my study stress.\n    However, some campers leave rubbish behind and damage the grass. To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers. In this way, we can enjoy nature while protecting it.",
           "score": 25,
           "knowledgePoint": "书面表达 · 观点表达类话题作文（露营热：现象 + 观点 + 建议）",
-          "analysis": "**① 审题**：以 My Opinions on Camping 为题写约 100 词的短文，标题不计入；三个内容点：描述露营热门现象、发表个人观点并说明理由（可结合自身经历）、提出文明露营的合理建议；不得出现真实人名、校名。\n**② 要点**：现象——露营在济南很流行，周末公园、湖边、城郊树林到处是帐篷；观点——露营帮助我们放松身心、亲近自然，用湖边露营、躺着看星星忘掉学习压力的经历作证；建议——针对乱扔垃圾、破坏草地，提出带走垃圾、不生火、不摘花。\n**③ 结构**：三段式，现象 → 观点 + 理由 + 经历 → However 回应担忧 + 建议 + In this way 总结。\n**④ 语言**：has become（现在完成时）；can be seen（情态动词被动）；Lying on the grass and watching the stars, …（分词作状语）；To camp in a civilized way, …（不定式表目的）；while protecting it。范文正文 100 词。",
+          "analysis": "**① 审题**：以 My Opinions on Camping 为题写约 100 词的短文，标题不计入；三个内容点：描述露营热门现象、发表个人观点并说明理由（可结合自身经历）、提出文明露营的合理建议；不得出现真实人名、校名。\n**② 要点**：现象——露营在济南很流行，周末公园、湖边、城外树林到处是帐篷；观点——露营帮助我们放松身心、亲近自然，用湖边露营、躺着看星星忘掉学习压力的经历作证；建议——针对乱扔垃圾、破坏草地，提出带走垃圾、不生火、不摘花。\n**③ 结构**：三段式，现象 → 观点 + 理由 + 经历 → However 回应担忧 + 建议 + In this way 总结。\n**④ 语言**：has become（现在完成时）；can be seen（情态动词被动）；Lying on the grass and watching the stars, …（分词作状语）；To camp in a civilized way, …（不定式表目的）；while protecting it。范文正文 100 词。",
           "handout": {
             "core": "三段式：露营热的现象 → 观点（放松身心、亲近自然）+ 理由 + 亲身经历 → 回应担忧并提出具体的文明露营建议。",
             "trap": "只写经历不写理由；建议空喊口号；分词作状语的逻辑主语和主句不一致；rubbish 误加 -s；出现真实人名、校名。",

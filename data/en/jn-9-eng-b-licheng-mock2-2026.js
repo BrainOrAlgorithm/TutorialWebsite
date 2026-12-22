@@ -450,21 +450,21 @@
   z: "敞开",
   m: [
     ["____","固定搭配",2,"yourself up","空格后面是 yourself up。open yourself up 是固定的说法，意思是“敞开自己”，也就是心里愿意接受。","","自己"],
-    ["____","是为了做这件事",2,"receive all kinds of good things","to 后面说的是去接受各种美好。要接受东西，就要先把自己敞开，像开着门一样。","","接受生活中的各种美好"],
+    ["____","是为了做这件事",2,"receive all kinds of good things","to 后面说的是去接受各种美好事物。要接受东西，就要先把自己敞开，像开着门一样。","","接受生活中的各种美好事物"],
     ["____","后面接着说",3,"can receive almost everything you want","下一句说，你几乎可以得到想要的一切。因为敞开了自己，才能得到这么多。","","几乎可以得到你想要的一切"] ],
-  l: "敞开自己，才能接受各种美好，所以选 open。",
+  l: "敞开自己，才能接受各种美好事物，所以选 open。",
   r: "open 是动词“打开、敞开”。前面有 will（将会），后面的动词用原形，所以是 open。open oneself up to… 意思是“敞开自己去接受……”。",
   w: {
     A: ["v.","give sth. to sb. 把某物给某人；give up 放弃","Give your parents a big hug when you get home.","回到家，{给}爸妈一个大大的拥抱。","give yourself up 是“自首、投降”。“投降去接受美好”，意思说不通。"],
     B: ["v.","pick up 捡起；pick sb. up 接某人","You can pick one thing to be thankful for every day.","你每天可以{挑选}一件值得感谢的事。","pick yourself up 是“跌倒后重新站起来”。这里没有说跌倒，后面也接不上“接受美好”。"],
-    C: ["v.","open oneself up to… 敞开自己去接受……","Open your heart, and you will see the good in people.","{打开}你的心，你就会看到别人身上的好。","“敞开自己，去接受各种美好”，前后意思正好接上。"],
+    C: ["v.","open oneself up to… 敞开自己去接受……","Open your heart, and you will see the good in people.","{打开}你的心，你就会看到别人身上的好。","“敞开自己，去接受各种美好事物”，前后意思正好接上。"],
     D: ["v.","wake up 醒来；wake sb. up 叫醒某人","Mom will wake me up early tomorrow morning.","明天早上，妈妈会早早{叫醒}我。","wake yourself up 是“把自己叫醒”。这里说的是心里愿意接受美好，和睡醒没有关系。"] },
   k: "动词辨析：open yourself up",
   e: "容易选 pick。pick yourself up 是“跌倒后重新站起来”，后面不能接“去接受美好”。" },
 "52": {
   z: "毕竟",
   m: [
-    ["everything you want","说的是同一件事",2,"all kinds of good things","上一句说，敞开自己就能接受各种美好。本句说，你几乎能得到想要的一切。本句是在补充理由，说明为什么值得敞开自己。补充理由，用“毕竟”。","你想要的一切","各种美好"],
+    ["everything you want","说的是同一件事",2,"all kinds of good things","上一句说，敞开自己就能接受各种美好事物。本句说，你几乎能得到想要的一切。本句是在补充理由，说明为什么值得敞开自己。补充理由，用“毕竟”。","你想要的一切","各种美好事物"],
     ["____","说的是一般道理",3,"can receive","can receive 是“可以得到”。这里说的是一般的道理，不是说起初怎样，也不是说到现在怎样。","","可以得到"] ],
   l: "补充一个理由，说“毕竟，你能得到想要的一切”，所以选 after all。",
   r: "after all 是一个固定的短语，作用像副词，意思是“毕竟”。它放在句子最后，前面用逗号隔开，给前面的话补充理由。",
@@ -531,14 +531,14 @@
     A: ["n.","one's writings 某人的作品","His writings about family love are popular with students.","他写亲情的{作品}很受学生欢迎。","作品是一篇文章或一本书。引号里只有一句话，不是作品。"],
     B: ["n.","readings 读物、阅读材料","The teacher gave us some readings about kindness.","老师给了我们一些关于善良的{阅读材料}。","阅读材料是用来读的文章。引号里只有一句话。"],
     C: ["n.","hearing 听力；hearings 听证会","The city held two hearings before building the road.","修这条路以前，市里开了两次{听证会}。","“我最喜欢的听证会”，和引号里的话没有关系。"],
-    D: ["n.","an old saying 一句老话","My grandma often teaches me old sayings about life.","奶奶常常教我一些关于生活的{谚语}。","引号里正好是一句讲道理的话，就是格言。"] },
+    D: ["n.","an old saying 一句老话","My grandma often teaches me old sayings about life.","奶奶常常教我一些关于生活的古老{谚语}。","引号里正好是一句讲道理的话，就是格言。"] },
   k: "名词辨析：看引号里的话",
   e: "容易选 writings。writings 是整篇的作品，引号里只有一句话。" },
 "57": {
   z: "更多#2",
   m: [
     ["____","前后对应",8,"appreciate more","前半句说更多地珍惜（appreciate more），后半句说会有什么结果。珍惜得越多，拥有的也越多，所以后半句也用 more。","","更多地珍惜"],
-    ["____","意思一致",2,"receive all kinds of good things","第 1 段说，心怀感激的人会接受到各种美好。所以结果是拥有得更多，不是更少。","","接受生活中的各种美好"] ],
+    ["____","意思一致",2,"receive all kinds of good things","第 1 段说，心怀感激的人会接受到各种美好事物。所以结果是拥有得更多，不是更少。","","接受生活中的各种美好事物"] ],
   l: "珍惜得更多，拥有的也更多，所以选 more。",
   r: "more 在这里是代词，意思是“更多的东西”，作 having（拥有）的宾语。more 是 many、much 的比较级。后面的 to appreciate 说明是“值得珍惜的”东西。",
   w: {
@@ -602,7 +602,7 @@
   r: "feel like 是动词短语。前面是 makes you（让你），make sb. 后面的动词用原形，所以 feel 不加 s。like 是“像”，后面直接接名词 the luckiest sister。",
   w: {
     A: ["v. phr.","feel like + 名词 觉得自己像……；feel like doing 想要做","Your kind words make me feel like a star.","你暖心的话让我{觉得自己像}一个明星。","“觉得自己是世界上最幸运的姐姐”，说的是心里的感觉，意思通顺。"],
-    B: ["v. phr.","look like 看起来像，说的是外表","You look like your mother when you smile.","你笑起来{很像}你妈妈。","look like 说的是长得像、看着像。幸运是心里的感觉，从外表看不出来。"],
+    B: ["v. phr.","look like 看起来像，说的是外表","You look like your mother when you smile.","你笑的时候{看起来像}你妈妈。","look like 说的是长得像、看着像。幸运是心里的感觉，从外表看不出来。"],
     C: ["v. phr.","bring back memories 勾起回忆","These old photos bring back memories of my childhood.","这些老照片{勾起}了我的童年回忆。","“让你带回最幸运的姐姐”，意思说不通。"],
     D: ["v. phr.","run after 追赶","My dog likes to run after my little brother.","我的狗喜欢{追着}我弟弟跑。","“让你追赶最幸运的姐姐”，意思说不通。"] },
   k: "动词词组辨析：feel like",
@@ -654,8 +654,8 @@
 "65": {
   z: "魔力",
   m: [
-    ["This","指的是",18,"feel completely renewed","This（这）指的是上一句说的结果：30 天后，你会感觉自己焕然一新。变化这么大，很神奇。","这","感觉自己焕然一新"],
-    ["____","神奇的地方",17,"without even trying","再往前一句说，不用刻意，脸上就会露出笑容。不用费力就有这样的变化，就像有“魔力”一样。","","不用刻意"] ],
+    ["This","指的是",18,"feel completely renewed","This（这）指的是上一句说的结果：30 天后，你会感觉自己彻底焕然一新。变化这么大，很神奇。","这","感觉自己彻底焕然一新"],
+    ["____","神奇的地方",17,"without even trying","再往前一句说，甚至不用刻意去笑，脸上就会露出笑容。不用费力就有这样的变化，就像有“魔力”一样。","","不用刻意"] ],
   l: "不用费力就会笑，30 天后焕然一新，这就是感恩的神奇，所以选 magic（魔力）。",
   r: "magic 是名词“魔力”，放在 is 后面，说明 This（这）是什么。它在这里不可数，不加 s。后面的 of being grateful 说明是感恩的魔力。",
   w: {
@@ -733,7 +733,7 @@
   ask: "没有给词，这一空是问句的第一个词。看柳树后面回答了什么，就知道巨石问的是什么。",
   z: "怎么",
   m: [
-    ["____","柳树的回答",16,"we must change to live well","柳树回答说，有时候必须作出改变，才能好好地活下去。它说的是办法，所以巨石问的是“怎么做到的”。","","我们必须作出改变，才能好好地活下去"],
+    ["____","柳树的回答",16,"we must change to live well","柳树回答说，有时候必须作出改变，才能活得好。它说的是办法，所以巨石问的是“怎么做到的”。","","我们必须作出改变，才能活得好"],
     ["stay safe","说的就是",13,"remained fresh and whole","上一句说，暴风雨过后柳树还是青翠鲜活，完好无损。巨石很奇怪，才问它怎么保全自己的。","保全自己","依然青翠鲜活，完好无损"] ],
   l: "柳树回答的是办法，巨石问的就是“怎么”，所以填 How。",
   r: "How 是疑问副词，意思是“怎么、怎样”，放在问句最前面，问的是用什么办法。它是句子的第一个词，首字母 H 要大写。",
@@ -741,13 +741,13 @@
   e: "容易写成小写的 how。它是句子的第一个词，要大写成 How。" },
 "73": {
   ask: "括号里给的是动词 live（生活、活着）。要做的事：这句话前面已经有动词 must change 了，看 live 和它是什么关系。",
-  z: "活下去",
+  z: "才能活",
   m: [
-    ["____","改变是为了它",16,"must change","must change 是“必须作出改变”，已经是这句话的谓语了。改变是为了什么？为了好好活下去。表示“为了”，用 to 加动词原形。","","必须作出改变"],
-    ["____","说的是同一件事",14,"stay safe","第 5 段巨石问柳树怎么保全自己（stay safe）。柳树说改变是为了好好活下去，说的是同一件事。","","保全自己"],
-    ["____","意思一致",17,"lasts","下一句说 softness lasts（柔软的东西能长久）。能长久，就是能好好活下去。","","能长久"] ],
-  l: "改变是为了好好活下去，“为了做某事”用 to 加动词原形，所以填 to live。",
-  r: "to live 是“为了活下去”，说明 change（改变）的目的。句子里已经有谓语 must change，live 不能再当谓语，所以前面加 to，live 用原形。",
+    ["____","改变是为了它",16,"must change","must change 是“必须作出改变”，已经是这句话的谓语了。改变是为了什么？为了活得好。表示“为了”，用 to 加动词原形。","","必须作出改变"],
+    ["____","说的是同一件事",14,"stay safe","第 5 段巨石问柳树怎么保全自己（stay safe）。柳树说改变是为了活得好，说的是同一件事。","","保全自己"],
+    ["____","意思一致",17,"lasts","下一句说 softness lasts（柔软的东西能长久）。能长久，就是活得好。","","能长久"] ],
+  l: "改变是为了活得好，“为了做某事”用 to 加动词原形，所以填 to live。",
+  r: "to live well 是“为了活得好”，说明 change（改变）的目的。句子里已经有谓语 must change，live 不能再当谓语，所以前面加 to，live 用原形。",
   k: "to + 动词原形：表示目的",
   e: "容易填 live 或 lives。句子里已经有 must change 了，live 前面要加 to。" },
 "74": {
@@ -792,7 +792,7 @@ zw: {
   "sec-1-g1|9|shine": "波光粼粼",
   "sec-1-g1|9|golden": "金黄",
   "sec-1-g1|10|take": "花的时间",
-  "sec-1-g1|10|as usual": "平时",
+  "sec-1-g1|10|twice as long as usual": "是平时的两倍",
   "sec-1-g1|12|clean up": "清除了",
   "sec-1-g1|14|single": "每一件",
   "sec-1-g1|15|make a choice": "作出明智的选择",
@@ -806,6 +806,7 @@ zw: {
   "sec-1-g2|7|enable sb./sth. to do": "使它",
   "sec-1-g2|8|extremely": "极",
   "sec-1-g2|13|harm": "侵害",
+  "sec-1-g2|14|call": "名为",
   "sec-1-g2|16|left": "所剩无几",
   "sec-1-g2|19|grow": "种出来",
   "sec-1-g2|19|entirely": "全都",
@@ -850,7 +851,7 @@ zw: {
   "sec-4|15|decide to do": "下定决心",
   "sec-4|17|notice": "发现",
   "sec-4|17|without doing": "不用刻意",
-  "sec-4|18|completely": "",
+  "sec-4|18|completely": "彻底",
   "sec-5|1|village": "山村",
   "sec-5|1|grow": "长着",
   "sec-5|2|branch": "枝条",
@@ -865,12 +866,12 @@ zw: {
   "sec-5|14|stay safe": "保全自己",
   "sec-5|17|while": "而",
   "sec-5|17|last": "长久",
-  "sec-6-g1|3|stressed": "压力很大",
+  "sec-6-g1|3|stressed": "有压力",
   "sec-6-g1|5|aim to do sth.": "旨在",
   "sec-6-g1|5|manage": "调节",
   "sec-6-g1|5|reduce": "缓解",
   "sec-6-g1|5|attitude": "心态",
-  "sec-6-g1|6|offer": "开展",
+  "sec-6-g1|6|offer": "提供",
   "sec-6-g1|7|share sth. with sb.": "倾诉",
   "sec-6-g1|8|by doing sth.": "通过",
   "sec-6-g1|9|team": "团体" }

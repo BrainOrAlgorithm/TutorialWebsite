@@ -1374,7 +1374,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The hot sun beat down heavily, making me feel uneasy.",
-          "zh": "火辣辣的太阳无情地炙烤着大地，让我感到很不自在。",
+          "zh": "火辣辣的太阳猛烈地炙烤着大地，让我感到很不自在。",
           "words": [
             {
               "w": "beat down",
@@ -1640,7 +1640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since then, I have also tried my best to pay attention to my own actions and behaviors.",
-          "zh": "从那以后，我也一直尽力注意自己的言行举止。",
+          "zh": "从那以后，我也一直尽力注意自己的行为举止。",
           "words": [
             {
               "w": "since then",
@@ -1783,7 +1783,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物情感",
-          "analysis": "**① 读题**：情感推断题。问作者刚到 Davy Brothers 商店时的感受（at first）→ 找第 3 段前半部分描写作者心情和动作的词。\n**② 定位**：第 3 段：“The hot sun beat down heavily, making me feel uneasy.”（火辣辣的太阳无情地炙烤着大地，让我感到很不自在。）“After I finished choosing the things I wanted, I slowly walked over to him. \"I need to put these on credit.\" I said to him, shyly and carefully.”（挑完东西后，我慢吞吞地朝他走了过去。……我怯生生、小心翼翼地对他说。）\n**③ 推理**：uneasy（不自在）+ slowly walked over（慢吞吞地走过去）+ shyly and carefully（怯生生、小心翼翼）→ 再结合第 2 段“16 岁的人自尊心强，想要尊重而不是怜悯”，要开口赊账让他觉得难为情 → B 项 Embarrassed（尴尬的、难为情的）。\n**④ 排除**：A 项 Happy——第 1 段已说“this time I was not so happy”，与原文相反。C 项 Relaxed——原文 relaxed 修饰的是店主 Buck 的语气（in a relaxed voice），张冠李戴。D 项 Disappointed（失望的）——第 2 段的 disappointment 是朋友们赊账被拒时的感受；作者在店里还没得到答复，谈不上失望。\n**结论**：作者一开始感到难为情。官方答案：B。",
+          "analysis": "**① 读题**：情感推断题。问作者刚到 Davy Brothers 商店时的感受（at first）→ 找第 3 段前半部分描写作者心情和动作的词。\n**② 定位**：第 3 段：“The hot sun beat down heavily, making me feel uneasy.”（火辣辣的太阳猛烈地炙烤着大地，让我感到很不自在。）“After I finished choosing the things I wanted, I slowly walked over to him. \"I need to put these on credit.\" I said to him, shyly and carefully.”（挑完东西后，我慢吞吞地朝他走了过去。……我怯生生、小心翼翼地对他说。）\n**③ 推理**：uneasy（不自在）+ slowly walked over（慢吞吞地走过去）+ shyly and carefully（怯生生、小心翼翼）→ 再结合第 2 段“16 岁的人自尊心强，想要尊重而不是怜悯”，要开口赊账让他觉得难为情 → B 项 Embarrassed（尴尬的、难为情的）。\n**④ 排除**：A 项 Happy——第 1 段已说“this time I was not so happy”，与原文相反。C 项 Relaxed——原文 relaxed 修饰的是店主 Buck 的语气（in a relaxed voice），张冠李戴。D 项 Disappointed（失望的）——第 2 段的 disappointment 是朋友们赊账被拒时的感受；作者在店里还没得到答复，谈不上失望。\n**结论**：作者一开始感到难为情。官方答案：B。",
           "handout": {
             "core": "uneasy + shyly and carefully → embarrassed。",
             "trap": "relaxed 是店主的语气，disappointment 是朋友们的感受，都不是作者此刻的心情。",
@@ -1891,7 +1891,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "B篇 一次赊账经历 · 记叙文情感与主旨讲义",
         "corePoints": [
-          "故事线：父亲派“我”去赊账买工具（起因）→ 担心被拒、觉得难为情（心理）→ 店主听到父亲的名字爽快答应（转折）→ 明白好名声的价值，从此注意自己的言行（感悟）。",
+          "故事线：父亲派“我”去赊账买工具（起因）→ 担心被拒、觉得难为情（心理）→ 店主听到父亲的名字爽快答应（转折）→ 明白好名声的价值，从此注意自己的行为（感悟）。",
           "原因题找因果词：So 前面是原因（第 27 题 poor village, money was seriously needed → difficult）。",
           "情感题看描写心理和动作的词：uneasy、slowly、shyly and carefully → embarrassed；注意区分作者、朋友、店主各自的情绪。",
           "比喻说法不能按字面理解：opened the door to respect and trust = 赢得尊重与信任。",
@@ -2080,7 +2080,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During main festivals, the sound of Yingge drums fills cities and villages.",
-          "zh": "在重大节日期间，英歌的鼓声响彻城乡。",
+          "zh": "在主要节日期间，英歌的鼓声响彻城乡。",
           "words": [
             {
               "w": "main",
@@ -3711,7 +3711,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Do you ever worry that your age might hold you back?",
-          "zh": "你是否担心过年龄会拖你的后腿？"
+          "zh": "你是否担心过年龄可能会拖你的后腿？"
         },
         {
           "key": "B",
@@ -3736,12 +3736,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "I have never known an excellent man who didn't have either of them.",
-          "zh": "我从未见过哪一位杰出的人不具备这两种品质。"
+          "zh": "我从未见过哪一位杰出的人连这两种品质中的一种都不具备。"
         },
         {
           "key": "G",
           "text": "Just like him, all the great people in history were curious and always asked in dissatisfaction.",
-          "zh": "和他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。"
+          "zh": "就像他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。"
         }
       ],
       "translation": [
@@ -3823,7 +3823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|Just like him, all the great people in history were curious and always asked in dissatisfaction.]]",
-          "zh": "和他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。",
+          "zh": "就像他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。",
           "words": [
             {
               "w": "curious",
@@ -3928,7 +3928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|I have never known an excellent man who didn't have either of them.]]",
-          "zh": "我从未见过哪一位杰出的人不具备这两种品质。",
+          "zh": "我从未见过哪一位杰出的人连这两种品质中的一种都不具备。",
           "words": [
             {
               "w": "excellent",
@@ -4167,7 +4167,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Pick something in a small way so that you won't get disappointed.]]",
-          "zh": "从小事做起，这样你就不会感到失望。",
+          "zh": "选一件事从小处着手，这样你就不会感到失望。",
           "words": [
             {
               "w": "pick",
@@ -4194,7 +4194,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "目的状语从句·so that",
               "part": "so that you won't get disappointed",
-              "note": "so that 引导目的状语从句，意为“以便，为了”，说明从小事做起的目的。get 是系动词，get disappointed 意为“感到失望”。"
+              "note": "so that 引导目的状语从句，意为“以便，为了”，说明从小处着手的目的。get 是系动词，get disappointed 意为“感到失望”。"
             }
           ]
         },
@@ -4375,7 +4375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|Do you ever worry that your age might hold you back?]]",
-          "zh": "你是否担心过年龄会拖你的后腿？",
+          "zh": "你是否担心过年龄可能会拖你的后腿？",
           "words": [
             {
               "w": "worry",
@@ -4433,7 +4433,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾总结句与指代衔接",
-          "analysis": "**① 空格位置**：第 1 段段尾。本段以牛顿为例回答开头的问题“what really makes people achieve great things”，空格要对这个例子进行总结，并引出下一段的“两种品质”。\n**② 线索**：空前：“Take Newton as an example. He didn't just care about the apple falling, he kept asking why it fell straight down.”（以牛顿为例。他不只是关注苹果落下这件事，还不停地追问苹果为什么会笔直地往下掉。）空后（第 2 段）：“Two qualities, curiosity and dissatisfaction, set great achievers apart from ...”（好奇心和不满足感这两种品质，把伟大的成功者与……区分开来。）\n**③ 代入验证**：G 项“Just like him, all the great people in history were curious and always asked in dissatisfaction.”（和他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。）him 指代空前的 Newton；由牛顿一个人推广到 all the great people，完成“举例 → 总结”；curious、dissatisfaction 又与下一段的 curiosity and dissatisfaction 呼应，衔接自然。\n**④ 排除**：F 项中的 them 要求前文已出现“两样东西”，而第 1 段还没有提到两种品质，不能放在这里；C 项“Being naturally talented is the most important thing for success.”（天赋是成功最重要的因素）与全文“成就伟大靠好奇心和不满足感”的观点相反。\n**结论**：第 41 空填 G，总结牛顿的例子并引出下文。官方答案：G。",
+          "analysis": "**① 空格位置**：第 1 段段尾。本段以牛顿为例回答开头的问题“what really makes people achieve great things”，空格要对这个例子进行总结，并引出下一段的“两种品质”。\n**② 线索**：空前：“Take Newton as an example. He didn't just care about the apple falling, he kept asking why it fell straight down.”（以牛顿为例。他不只是关注苹果落下这件事，还不停地追问苹果为什么会笔直地往下掉。）空后（第 2 段）：“Two qualities, curiosity and dissatisfaction, set great achievers apart from ...”（好奇心和不满足感这两种品质，把伟大的成功者与……区分开来。）\n**③ 代入验证**：G 项“Just like him, all the great people in history were curious and always asked in dissatisfaction.”（就像他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。）him 指代空前的 Newton；由牛顿一个人推广到 all the great people，完成“举例 → 总结”；curious、dissatisfaction 又与下一段的 curiosity and dissatisfaction 呼应，衔接自然。\n**④ 排除**：F 项中的 them 要求前文已出现“两样东西”，而第 1 段还没有提到两种品质，不能放在这里；C 项“Being naturally talented is the most important thing for success.”（天赋是成功最重要的因素）与全文“成就伟大靠好奇心和不满足感”的观点相反。\n**结论**：第 41 空填 G，总结牛顿的例子并引出下文。官方答案：G。",
           "handout": {
             "core": "Just like him ↔ Newton；curious / dissatisfaction ↔ 下段 curiosity and dissatisfaction。",
             "trap": "F 项的 them 指“两种品质”，必须放在提出两种品质之后。",
@@ -4450,7 +4450,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 代词指代与同义复现",
-          "analysis": "**① 空格位置**：第 2 段段中（倒数第二句），承接上一句提出的“两种品质”，引出后面的“You need both to be great”。\n**② 线索**：空前：“Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance.”（好奇心和不满足感这两种品质，把伟大的成功者和那些表现平平的人区分开来。）空后：“You need both to be great.”（要想成就伟大，这两种品质你都需要。）——both 说明前后谈论的都是“两样东西”。\n**③ 代入验证**：F 项“I have never known an excellent man who didn't have either of them.”（我从未见过哪一位杰出的人不具备这两种品质。）them 指代空前的 Two qualities；an excellent man 与 great achievers 同义复现；作者用自己多年观察（After watching how people act ... for many years）得出的结论证明两种品质的重要性，再自然地得出“两者都需要”。\n**④ 排除**：C 项“天赋最重要”与本段“两种品质决定成败”的观点矛盾；B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）讲的是行动时机，与本段话题无关。\n**结论**：第 42 空填 F，them 指代两种品质。官方答案：F。",
+          "analysis": "**① 空格位置**：第 2 段段中（倒数第二句），承接上一句提出的“两种品质”，引出后面的“You need both to be great”。\n**② 线索**：空前：“Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance.”（好奇心和不满足感这两种品质，把伟大的成功者和那些表现平平的人区分开来。）空后：“You need both to be great.”（要想成就伟大，这两种品质你都需要。）——both 说明前后谈论的都是“两样东西”。\n**③ 代入验证**：F 项“I have never known an excellent man who didn't have either of them.”（我从未见过哪一位杰出的人连这两种品质中的一种都不具备。）them 指代空前的 Two qualities；an excellent man 与 great achievers 同义复现；作者用自己多年观察（After watching how people act ... for many years）得出的结论证明两种品质的重要性，再自然地得出“两者都需要”。\n**④ 排除**：C 项“天赋最重要”与本段“两种品质决定成败”的观点矛盾；B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）讲的是行动时机，与本段话题无关。\n**结论**：第 42 空填 F，them 指代两种品质。官方答案：F。",
           "handout": {
             "core": "them ↔ Two qualities；excellent man ↔ great achievers；both 呼应“两种”。",
             "trap": "代词 them / both 要求前文有两样东西，第 42 空前正好有 Two qualities。",
@@ -4484,7 +4484,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 方法句与举例呼应",
-          "analysis": "**① 空格位置**：第 4 段第 2 句，紧跟问题“Then, how can you start?”（那么，你该怎样开始呢？），应是回答这个问题的方法句。\n**② 线索**：空前是问句，要求给出“怎么开始”的建议；空后举例：“A friend of mine couldn't cook well. She was curious about how to improve, so she started with simple dishes. Now she cooks for her family with joy.”（我的一个朋友以前不太会做饭。她很好奇怎样才能做得更好，于是就从简单的菜做起。现在她满心欢喜地为家人做饭。）——例子的关键是 started with simple dishes（从简单的菜做起）。\n**③ 代入验证**：E 项“Pick something in a small way so that you won't get disappointed.”（从小事做起，这样你就不会感到失望。）in a small way（从小处着手）与例子中的 simple dishes 对应，回答了 how can you start，形成“方法 + 例子”的结构。\n**④ 排除**：B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）也在讲“开始”，但与例子中朋友“不会做饭就从简单的菜开始”的做法相反，是本题最大的干扰项；A 项讲年龄，与做饭的例子无关。\n**结论**：第 44 空填 E，给出“从小事做起”的方法。官方答案：E。",
+          "analysis": "**① 空格位置**：第 4 段第 2 句，紧跟问题“Then, how can you start?”（那么，你该怎样开始呢？），应是回答这个问题的方法句。\n**② 线索**：空前是问句，要求给出“怎么开始”的建议；空后举例：“A friend of mine couldn't cook well. She was curious about how to improve, so she started with simple dishes. Now she cooks for her family with joy.”（我的一个朋友以前不太会做饭。她很好奇怎样才能做得更好，于是就从简单的菜做起。现在她满心欢喜地为家人做饭。）——例子的关键是 started with simple dishes（从简单的菜做起）。\n**③ 代入验证**：E 项“Pick something in a small way so that you won't get disappointed.”（选一件事从小处着手，这样你就不会感到失望。）in a small way（从小处着手）与例子中的 simple dishes 对应，回答了 how can you start，形成“方法 + 例子”的结构。\n**④ 排除**：B 项“You should always wait until you feel fully ready to begin.”（总要等到完全准备好再开始）也在讲“开始”，但与例子中朋友“不会做饭就从简单的菜开始”的做法相反，是本题最大的干扰项；A 项讲年龄，与做饭的例子无关。\n**结论**：第 44 空填 E，给出“从小处着手”的方法。官方答案：E。",
           "handout": {
             "core": "how can you start? → 方法句；in a small way ↔ started with simple dishes。",
             "trap": "B 项也在讲“开始”，但“等到完全准备好”与例子的做法相反。",
@@ -4501,7 +4501,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 问句与例证对应",
-          "analysis": "**① 空格位置**：最后一段段中，在 Harriet Stowe 的例子之后、两位高龄成功者的例子之前，引出一个新的“借口”。\n**② 线索**：本段段首：“Another way to start is to answer the excuses you make for yourself.”（另一种开始的方法，是回应你给自己找的那些借口。）前文已经回应了“没有特殊才能或时间”的借口（Harriet Stowe 是六个孩子的母亲，边做饭边写作）；空后：“Remember that Thomas Costain published his first novel at 57, and Grandma Moses showed her first pictures at 78.”（记住，Thomas Costain 57 岁才出版第一部小说，摩西奶奶 78 岁才展出第一批画作。）——at 57、at 78 都是“年龄”，说明空格提出的是关于年龄的借口。\n**③ 代入验证**：A 项“Do you ever worry that your age might hold you back?”（你是否担心过年龄会拖你的后腿？）提出“年龄”这个借口，后面用两位高龄才成功的人来回应，与前面“Do you think you have no special ability or time?（问句）+ 例子”的结构完全平行。\n**④ 排除**：C 项“天赋最重要”与本段“没有特殊才能的人也能做成事”相矛盾；B 项“等完全准备好再开始”与全文鼓励行动的主旨相反。\n**结论**：第 45 空填 A，提出“年龄”这一借口。官方答案：A。",
+          "analysis": "**① 空格位置**：最后一段段中，在 Harriet Stowe 的例子之后、两位高龄成功者的例子之前，引出一个新的“借口”。\n**② 线索**：本段段首：“Another way to start is to answer the excuses you make for yourself.”（另一种开始的方法，是回应你给自己找的那些借口。）前文已经回应了“没有特殊才能或时间”的借口（Harriet Stowe 是六个孩子的母亲，边做饭边写作）；空后：“Remember that Thomas Costain published his first novel at 57, and Grandma Moses showed her first pictures at 78.”（记住，Thomas Costain 57 岁才出版第一部小说，摩西奶奶 78 岁才展出第一批画作。）——at 57、at 78 都是“年龄”，说明空格提出的是关于年龄的借口。\n**③ 代入验证**：A 项“Do you ever worry that your age might hold you back?”（你是否担心过年龄可能会拖你的后腿？）提出“年龄”这个借口，后面用两位高龄才成功的人来回应，与前面“Do you think you have no special ability or time?（问句）+ 例子”的结构完全平行。\n**④ 排除**：C 项“天赋最重要”与本段“没有特殊才能的人也能做成事”相矛盾；B 项“等完全准备好再开始”与全文鼓励行动的主旨相反。\n**结论**：第 45 空填 A，提出“年龄”这一借口。官方答案：A。",
           "handout": {
             "core": "at 57 / at 78 → 年龄；“问句 + 例子”的结构与前文平行。",
             "trap": "C 项与本段 without special abilities 的例子相矛盾。",
@@ -4516,7 +4516,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "七选五《好奇心与不满足感成就伟大》· 衔接线索讲义",
         "corePoints": [
-          "文章脉络：提出问题（什么让人成就伟大）→ 牛顿的例子 → 两种品质：好奇心和不满足感 → 我们天生拥有却逐渐丢失 → 如何找回：从小事做起、回应自己的借口（才能、时间、年龄）。",
+          "文章脉络：提出问题（什么让人成就伟大）→ 牛顿的例子 → 两种品质：好奇心和不满足感 → 我们天生拥有却逐渐丢失 → 如何找回：从小处着手、回应自己的借口（才能、时间、年龄）。",
           "代词指代：him（41）指 Newton；them（42）指 Two qualities——代词前必须有明确的指代对象。",
           "转折对比：名言 does not lose his child's heart ↔ D 项 do lose that childlike habit（43）。",
           "方法 + 例子：how can you start? → in a small way ↔ simple dishes（44）；问句 + 例子：your age ↔ at 57 / at 78（45）。",
@@ -4670,7 +4670,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Thomas: He was from Canada. And he helped the Chinese people during the War of Resistance Against Japanese Aggression (抗日战争).",
-          "zh": "Thomas：他来自加拿大。在抗日战争期间，他帮助了中国人民。",
+          "zh": "Thomas：他来自加拿大。而且，在抗日战争期间，他帮助了中国人民。",
           "words": [
             {
               "w": "Canada",
@@ -4829,7 +4829,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "补全对话 · 上下文呼应（榜样）",
-          "analysis": "**① 空格位置**：对话第 6 轮，林华确认答案之后、反问 Thomas 之前。\n**② 线索**：前文林华说“I want to be a man like him”（我想成为像他那样的人）；空后：“How about you?”（你呢？）Thomas 接着回答：“Norman Bethune is my hero.”（白求恩是我心目中的英雄。）——How about you? 问的是对方心中的英雄 / 榜样，所以空格应是林华再次说明邓稼先对自己意味着什么。\n**③ 代入验证**：A 项“He is my role model.”（他是我的榜样。）呼应前文 I want to be a man like him；接着问“How about you?”，Thomas 用“Norman Bethune is my hero.”回答，三句话自然衔接。\n**④ 排除**：B 项 He was a good learner.（他是个好学生。）、C 项 He was born in Beijing.（他出生在北京。）文中都没有依据，也引不出 How about you? 之后对方谈“自己的英雄”；D 项 I have a big family. 与话题无关。\n**结论**：第 48 空说明邓稼先是自己的榜样。官方答案：A。",
+          "analysis": "**① 空格位置**：对话第 6 轮，林华确认答案之后、反问 Thomas 之前。\n**② 线索**：前文林华说“I want to be a man like him”（我想成为像他那样的人）；空后：“How about you?”（你呢？）Thomas 接着回答：“Norman Bethune is my hero.”（白求恩是我心目中的英雄。）——How about you? 问的是对方心中的英雄 / 榜样，所以空格应是林华再次说明邓稼先对自己意味着什么。\n**③ 代入验证**：A 项“He is my role model.”（他是我的榜样。）呼应前文 I want to be a man like him；接着问“How about you?”，Thomas 用“Norman Bethune is my hero.”回答，三句话自然衔接。\n**④ 排除**：B 项 He was a good learner.（他曾是个善于学习的人。）、C 项 He was born in Beijing.（他出生在北京。）文中都没有依据，也引不出 How about you? 之后对方谈“自己的英雄”；D 项 I have a big family. 与话题无关。\n**结论**：第 48 空说明邓稼先是自己的榜样。官方答案：A。",
           "handout": {
             "core": "How about you? 回问的内容 = 空格所说的话题（榜样 / 英雄）。",
             "trap": "B、C 是关于人物的细节，文中无依据，也接不上 How about you?。",
@@ -4842,7 +4842,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "补全第 48 处对话：林华：对，你说对了。______你呢？",
           "optionsZh": {
             "A": "他是我的榜样。",
-            "B": "他曾是个好学生。",
+            "B": "他曾是个善于学习的人。",
             "C": "他出生在北京。",
             "D": "我有一个大家庭。"
           }
@@ -5103,7 +5103,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After more than a year of walking along the Silk Road, they crossed 16 different [[53|countries]].",
-          "zh": "沿着丝绸之路走了一年多之后，他们穿越了 16 个国家。",
+          "zh": "沿着丝绸之路走了一年多之后，他们穿越了 16 个不同的国家。",
           "words": [
             {
               "w": "along",
@@ -5292,7 +5292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When they reached Shanghai, over 100 people from different countries joined them for the final walk to the Bund (外滩) to [[59|celebrate]] their success.",
-          "zh": "他们抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路，一起庆祝他们的成功。",
+          "zh": "他们抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路，来庆祝他们的成功。",
           "words": [
             {
               "w": "reach",
@@ -5570,7 +5570,7 @@ window.JINAN_PAPERS.push({
               "journey n. 旅程"
             ]
           },
-          "stemZh": "第 51 空：他们______从欧洲一路来到中国，这段了不起的旅程让各地的人都感到惊讶。",
+          "stemZh": "第 51 空：他们从欧洲一路______来到中国，这段了不起的旅程让各地的人都感到惊讶。",
           "optionsZh": {
             "A": "乘公共汽车",
             "B": "乘火车",
@@ -5644,7 +5644,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 上下文逻辑",
-          "analysis": "**① 语境**：两人沿着丝绸之路走了一年多，从法国一直走到中国。\n**② 空格要求**：名词复数，作 crossed（穿越）的宾语，被 16 different 修饰；从欧洲到中国，途中跨越的应是“国家”。\n**③ 逐项辨析**：A. cities 城市；B. countries 国家；C. towns 城镇；D. villages 村庄。从法国到中国横跨欧亚大陆，cross 16 different countries（穿越 16 个国家）合乎常理；12,850 多公里的路途中经过的城市、城镇、村庄显然不止 16 个。第 3 段“over 100 people from different countries”也出现了 different countries。只有 B 符合。\n**④ 代入验证**：After more than a year of walking along the Silk Road, they crossed 16 different countries.（沿着丝绸之路走了一年多之后，他们穿越了 16 个国家。）\n**结论**：填 countries。官方答案：B。",
+          "analysis": "**① 语境**：两人沿着丝绸之路走了一年多，从法国一直走到中国。\n**② 空格要求**：名词复数，作 crossed（穿越）的宾语，被 16 different 修饰；从欧洲到中国，途中跨越的应是“国家”。\n**③ 逐项辨析**：A. cities 城市；B. countries 国家；C. towns 城镇；D. villages 村庄。从法国到中国横跨欧亚大陆，cross 16 different countries（穿越 16 个不同的国家）合乎常理；12,850 多公里的路途中经过的城市、城镇、村庄显然不止 16 个。第 3 段“over 100 people from different countries”也出现了 different countries。只有 B 符合。\n**④ 代入验证**：After more than a year of walking along the Silk Road, they crossed 16 different countries.（沿着丝绸之路走了一年多之后，他们穿越了 16 个不同的国家。）\n**结论**：填 countries。官方答案：B。",
           "handout": {
             "core": "from Europe to China + cross → countries（跨国）。",
             "trap": "cross 表示“穿越（国境）”；数字 16 对城市、村庄来说太少。",
@@ -5896,7 +5896,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "动词辨析 · 目的状语",
-          "analysis": "**① 语境**：两人抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路。\n**② 空格要求**：to + 动词原形表目的，宾语是 their success（他们的成功）；大家一起走最后一段路，是为了“庆祝”他们成功完成旅程。\n**③ 逐项辨析**：A. forget 忘记；B. miss 错过、想念；C. stop 停止；D. celebrate 庆祝。celebrate their success（庆祝他们的成功）合情合理，其余三项与 success 搭配都不合逻辑。只有 D 符合。\n**④ 代入验证**：When they reached Shanghai, over 100 people from different countries joined them for the final walk to the Bund to celebrate their success.（他们抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路，一起庆祝他们的成功。）\n**结论**：填 celebrate。官方答案：D。",
+          "analysis": "**① 语境**：两人抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路。\n**② 空格要求**：to + 动词原形表目的，宾语是 their success（他们的成功）；大家一起走最后一段路，是为了“庆祝”他们成功完成旅程。\n**③ 逐项辨析**：A. forget 忘记；B. miss 错过、想念；C. stop 停止；D. celebrate 庆祝。celebrate their success（庆祝他们的成功）合情合理，其余三项与 success 搭配都不合逻辑。只有 D 符合。\n**④ 代入验证**：When they reached Shanghai, over 100 people from different countries joined them for the final walk to the Bund to celebrate their success.（他们抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路，来庆祝他们的成功。）\n**结论**：填 celebrate。官方答案：D。",
           "handout": {
             "core": "celebrate + success / birthday / festival：庆祝。",
             "trap": "miss 有“错过”和“想念”两个意思，都不能和 success 搭配表达这里的意思。",
@@ -6158,7 +6158,7 @@ window.JINAN_PAPERS.push({
               "way to travel 出行方式"
             ]
           },
-          "stemZh": "第 65 空：他们还认为，步行是一种较慢但______的出行方式。",
+          "stemZh": "第 65 空：他们还认为，步行虽然慢一些，却是一种______的出行方式。",
           "optionsZh": {
             "A": "更忙碌的（busy 的比较级）",
             "B": "更宽的（wide 的比较级）",
@@ -6357,7 +6357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then they [[68|wrote]] programs to help AI learn to study the shapes of characters and find information about [[69|them]].",
-          "zh": "然后他们编写了程序，帮助人工智能学习研究文字的字形，并查找有关这些文字的信息。",
+          "zh": "然后他们编写了程序，帮助人工智能学会研究文字的字形，并查找有关这些文字的信息。",
           "words": [
             {
               "w": "program",
@@ -6474,7 +6474,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In the past, this common work took them a few hours [[72|or]] even a few days.",
-          "zh": "过去，这项平常的工作要花去他们几个小时，甚至几天的时间。",
+          "zh": "过去，这项平常的工作要花去他们几个小时，或者甚至几天的时间。",
           "words": [
             {
               "w": "in the past",
@@ -6513,7 +6513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"AI is of great [[73|importance]] for people who study oracle bones, but it can't take their place completely.\" Li said.",
-          "zh": "“人工智能对研究甲骨文的人来说非常重要，但它不能完全取代他们。”李邦说。",
+          "zh": "“人工智能对研究甲骨的人来说非常重要，但它不能完全取代他们。”李邦说。",
           "words": [
             {
               "w": "be of great importance",
@@ -6540,7 +6540,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "定语从句·who",
               "part": "people who study oracle bones",
-              "note": "who 引导定语从句修饰 people，在从句中作主语，意为“研究甲骨文的人”。"
+              "note": "who 引导定语从句修饰 people，在从句中作主语，意为“研究甲骨的人”。"
             }
           ]
         },
@@ -6690,7 +6690,8 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古老的",
               "engineer n. 工程师"
             ]
-          }
+          },
+          "stemZh": "第 66 空：如今，在河南省安阳市，一支工程师团队正在用人工智能______ (research) 这种古老的文字。"
         },
         {
           "id": "67",
@@ -6709,7 +6710,8 @@ window.JINAN_PAPERS.push({
               "scientist n. 科学家",
               "normal university 师范大学（学院）"
             ]
-          }
+          },
+          "stemZh": "第 67 空：33 岁的李邦是______人工智能科学家，在安阳师范学院工作。"
         },
         {
           "id": "68",
@@ -6720,7 +6722,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般过去时",
-          "analysis": "**① 句子结构**：Then they ______ (write) programs ...，空格是句子的谓语，主语 they 指李邦和他的团队；to help AI ... 是目的状语。\n**② 判断形式**：上文叙述团队过去已经做过的事：“He and his team built a special online \"library\". They put pictures ... into this library.”——built 是过去式，put 在这里也是过去式（put-put-put）；Then（然后）引出接下来的动作，时态保持一致，用一般过去时。\n**③ 得出答案**：write → wrote（不规则动词：write-wrote-written）。\n**④ 代入验证**：Then they wrote programs to help AI learn to study the shapes of characters and find information about them.（然后他们编写了程序，帮助人工智能学习研究文字的字形，并查找有关这些文字的信息。）\n**结论**：官方答案：wrote。",
+          "analysis": "**① 句子结构**：Then they ______ (write) programs ...，空格是句子的谓语，主语 they 指李邦和他的团队；to help AI ... 是目的状语。\n**② 判断形式**：上文叙述团队过去已经做过的事：“He and his team built a special online \"library\". They put pictures ... into this library.”——built 是过去式，put 在这里也是过去式（put-put-put）；Then（然后）引出接下来的动作，时态保持一致，用一般过去时。\n**③ 得出答案**：write → wrote（不规则动词：write-wrote-written）。\n**④ 代入验证**：Then they wrote programs to help AI learn to study the shapes of characters and find information about them.（然后他们编写了程序，帮助人工智能学会研究文字的字形，并查找有关这些文字的信息。）\n**结论**：官方答案：wrote。",
           "handout": {
             "core": "叙事连贯：built、put → Then they wrote。",
             "trap": "put 的过去式仍是 put，不要据此误判为一般现在时。",
@@ -6729,7 +6731,8 @@ window.JINAN_PAPERS.push({
               "character n. 文字；字符",
               "shape n. 形状"
             ]
-          }
+          },
+          "stemZh": "第 68 空：然后他们______ (write) 程序，帮助人工智能学会研究文字的字形，并查找有关___(69)___ (they) 的信息。"
         },
         {
           "id": "69",
@@ -6740,7 +6743,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "代词 · 人称代词宾格",
-          "analysis": "**① 句子结构**：find information about ______ (they)，空格在介词 about 之后，作介词的宾语。\n**② 判断形式**：介词后的人称代词要用宾格；这里指代前面的 characters（文字），复数，所以用 they 的宾格。\n**③ 得出答案**：they → them（主格 → 宾格）。\n**④ 代入验证**：... help AI learn to study the shapes of characters and find information about them.（……帮助人工智能学习研究文字的字形，并查找有关这些文字的信息。）\n**结论**：官方答案：them。",
+          "analysis": "**① 句子结构**：find information about ______ (they)，空格在介词 about 之后，作介词的宾语。\n**② 判断形式**：介词后的人称代词要用宾格；这里指代前面的 characters（文字），复数，所以用 they 的宾格。\n**③ 得出答案**：they → them（主格 → 宾格）。\n**④ 代入验证**：... help AI learn to study the shapes of characters and find information about them.（……帮助人工智能学会研究文字的字形，并查找有关这些文字的信息。）\n**结论**：官方答案：them。",
           "handout": {
             "core": "介词 / 动词后的人称代词用宾格：they → them。",
             "trap": "不要写成物主代词 their 或 theirs。",
@@ -6748,7 +6751,8 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "find information about 查找关于……的信息"
             ]
-          }
+          },
+          "stemZh": "第 69 空：然后他们___(68)___ (write) 程序，帮助人工智能学会研究文字的字形，并查找有关______ (they) 的信息。"
         },
         {
           "id": "70",
@@ -6768,7 +6772,8 @@ window.JINAN_PAPERS.push({
               "analysis n. 分析",
               "so that 以便"
             ]
-          }
+          },
+          "stemZh": "第 70 空：当人们想深入研究某个甲骨文字时，会先把它______ (show) 给电脑，以便人工智能开始快速分析。"
         },
         {
           "id": "71",
@@ -6788,7 +6793,8 @@ window.JINAN_PAPERS.push({
               "be related to 与……有关",
               "in a few seconds 几秒钟之内"
             ]
-          }
+          },
+          "stemZh": "第 71 空：人工智能几秒钟内就______ (find) 与之相关的相似文字和书籍。"
         },
         {
           "id": "72",
@@ -6799,7 +6805,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "连词 · 选择关系 or",
-          "analysis": "**① 句子结构**：this common work took them a few hours ______ even a few days，空格连接两个表示时间的名词短语 a few hours 和 a few days。\n**② 判断形式**：本空没有提示词，考虑连词。“几个小时”和“几天”是这项工作所花时间的两种可能情况，二者择一，表示选择关系；even（甚至）表示程度更进一层，强调时间更长。\n**③ 得出答案**：表示“或者（甚至）”的选择关系 → or。\n**④ 代入验证**：In the past, this common work took them a few hours or even a few days.（过去，这项平常的工作要花去他们几个小时，甚至几天的时间。）\n**结论**：官方答案：or。",
+          "analysis": "**① 句子结构**：this common work took them a few hours ______ even a few days，空格连接两个表示时间的名词短语 a few hours 和 a few days。\n**② 判断形式**：本空没有提示词，考虑连词。“几个小时”和“几天”是这项工作所花时间的两种可能情况，二者择一，表示选择关系；even（甚至）表示程度更进一层，强调时间更长。\n**③ 得出答案**：表示“或者（甚至）”的选择关系 → or。\n**④ 代入验证**：In the past, this common work took them a few hours or even a few days.（过去，这项平常的工作要花去他们几个小时，或者甚至几天的时间。）\n**结论**：官方答案：or。",
           "handout": {
             "core": "A or even B：A，甚至 B（选择 + 递进）。",
             "trap": "and 表示两者同时成立，“几个小时和几天”同时成立不合逻辑；but 表转折也不对。",
@@ -6808,7 +6814,8 @@ window.JINAN_PAPERS.push({
               "take sb. + 时间 花费某人……时间",
               "even adv. 甚至"
             ]
-          }
+          },
+          "stemZh": "第 72 空：过去，这项平常的工作要花去他们几个小时，______甚至几天的时间。"
         },
         {
           "id": "73",
@@ -6819,7 +6826,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · of + 抽象名词 = 形容词",
-          "analysis": "**① 句子结构**：AI is of great ______ (important) ...，空格在介词 of 和形容词 great 之后，of great ______ 作表语。\n**② 判断形式**：介词 of 后要接名词，形容词 great 也要修饰名词；be of + 抽象名词 = be + 对应的形容词：be of great importance = be very important（非常重要）。\n**③ 得出答案**：important（adj.）→ importance（n.，-ant → -ance）。\n**④ 代入验证**：\"AI is of great importance for people who study oracle bones, but it can't take their place completely.\" Li said.（“人工智能对研究甲骨文的人来说非常重要，但它不能完全取代他们。”李邦说。）\n**结论**：官方答案：importance。",
+          "analysis": "**① 句子结构**：AI is of great ______ (important) ...，空格在介词 of 和形容词 great 之后，of great ______ 作表语。\n**② 判断形式**：介词 of 后要接名词，形容词 great 也要修饰名词；be of + 抽象名词 = be + 对应的形容词：be of great importance = be very important（非常重要）。\n**③ 得出答案**：important（adj.）→ importance（n.，-ant → -ance）。\n**④ 代入验证**：\"AI is of great importance for people who study oracle bones, but it can't take their place completely.\" Li said.（“人工智能对研究甲骨的人来说非常重要，但它不能完全取代他们。”李邦说。）\n**结论**：官方答案：importance。",
           "handout": {
             "core": "be of great importance = be very important。",
             "trap": "great 是形容词，后面要接名词，不能接形容词 important。",
@@ -6828,7 +6835,8 @@ window.JINAN_PAPERS.push({
               "take one's place 取代某人",
               "completely adv. 完全地"
             ]
-          }
+          },
+          "stemZh": "第 73 空：“人工智能对研究甲骨的人来说非常______ (important)，但它不能完全取代他们。”李邦说。"
         },
         {
           "id": "74",
@@ -6848,7 +6856,8 @@ window.JINAN_PAPERS.push({
               "think sth. through 把……想透彻",
               "on one's own 独立地"
             ]
-          }
+          },
+          "stemZh": "第 74 空：人工智能记忆力很强，但它不擅长______独立地把事情想透。"
         },
         {
           "id": "75",
@@ -6868,7 +6877,8 @@ window.JINAN_PAPERS.push({
               "truly adv. 真正地",
               "mean v. 意思是"
             ]
-          }
+          },
+          "stemZh": "第 75 空：然而，它几乎无法告诉我们这些古文字______ (true) 的含义。"
         }
       ],
       "handout": {
@@ -6941,7 +6951,8 @@ window.JINAN_PAPERS.push({
               "June n. 六月",
               "on June 1st 在 6 月 1 日"
             ]
-          }
+          },
+          "stemZh": "A：儿童节是什么时候？\nB：______。"
         },
         {
           "id": "77",
@@ -6965,7 +6976,8 @@ window.JINAN_PAPERS.push({
               "favorite adj. 最喜欢的",
               "ball game 球类运动"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，他会。这是他最喜欢的球类运动。"
         },
         {
           "id": "78",
@@ -6987,7 +6999,8 @@ window.JINAN_PAPERS.push({
               "How many ...? 多少……",
               "need v. 需要"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我需要一个。"
         },
         {
           "id": "79",
@@ -7013,7 +7026,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "visual": "eng9b_hy_mock2_2026_q79",
           "knowledgePoint": "情景运用 · 一般过去时陈述句",
-          "analysis": "**① 情境**：图中一个女孩坐在公园草地的野餐垫上，身旁放着野餐篮和食物，她在野餐。A 问“Did you camp in the city park?”（你在城市公园露营了吗？），B 先答“Not really.”（不完全是。），接着要说明自己实际做了什么。\n**② 句型**：问句是一般过去时（Did you ...?），回答也用一般过去时；“野餐”可以说 have a picnic / go on a picnic / go for a picnic，过去式分别是 had / went；地点 in the city park 可以保留，也可以用 there 代替或省略。\n**③ 参考表达**：I had a picnic in the city park. / I went on a picnic in the city park. / I went for a picnic there.\n官方参考答案：I had a picnic in the city park.（I went on a picnic in the city park. / I went for a picnic in the city park. / I had a picnic. 均可）",
+          "analysis": "**① 情境**：图中一个女孩坐在公园草地的野餐垫上，身旁放着野餐篮和食物，她在野餐。A 问“Did you camp in the city park?”（你在城市公园露营了吗？），B 先答“Not really.”（其实没有。），接着要说明自己实际做了什么。\n**② 句型**：问句是一般过去时（Did you ...?），回答也用一般过去时；“野餐”可以说 have a picnic / go on a picnic / go for a picnic，过去式分别是 had / went；地点 in the city park 可以保留，也可以用 there 代替或省略。\n**③ 参考表达**：I had a picnic in the city park. / I went on a picnic in the city park. / I went for a picnic there.\n官方参考答案：I had a picnic in the city park.（I went on a picnic in the city park. / I went for a picnic in the city park. / I had a picnic. 均可）",
           "handout": {
             "core": "Did you ...? → 一般过去时作答：had / went on a picnic。",
             "trap": "不要写成 have a picnic（时态错误）；picnic 前要加 a。",
@@ -7022,7 +7035,8 @@ window.JINAN_PAPERS.push({
               "go on a picnic 去野餐",
               "camp v. 露营"
             ]
-          }
+          },
+          "stemZh": "A：你在城市公园露营了吗？\nB：其实没有。______。"
         },
         {
           "id": "80",
@@ -7050,7 +7064,8 @@ window.JINAN_PAPERS.push({
               "meter n. 米",
               "mountain n. 山"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它高 285 米。"
         }
       ],
       "handout": {
@@ -7363,7 +7378,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "not just … but …",
             "pos": "phr.",
-            "zh": "不只是……而是……",
+            "zh": "不只是……更是……",
             "note": "= not only … but (also) …",
             "inEssay": "not just a house, but a harbor",
             "inEssayZh": "不只是一座房子，更是一个港湾"
@@ -7631,7 +7646,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "not just ... but ...",
               "pos": "phr.",
-              "zh": "不只是……而是……"
+              "zh": "不只是……更是……"
             },
             {
               "w": "harbor",
@@ -7724,7 +7739,7 @@ window.JINAN_PAPERS.push({
           "in return 作为回报",
           "help with housework 帮忙做家务",
           "listen to one's worries 倾听某人的烦恼",
-          "not just … but … 不只是……而是……",
+          "not just … but … 不只是……更是……",
           "harbor 港湾"
         ],
         "tips": "这道题最容易漏的是“这件事对你的影响”——故事写完后，一定要用 I realized … / Since then, I have … 把感受和改变写出来。感悟要从故事里得出：故事讲“给予爱”和“回报爱”，结论就落在“家是爱被给予也被回报的港湾”。正文以 90–110 词为宜（标题不计入）。"

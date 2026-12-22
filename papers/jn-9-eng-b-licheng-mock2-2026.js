@@ -1510,7 +1510,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Before putting the bag into the car, I looked back at the lake shining in the sun and the trees with beautiful red and golden leaves, and I smiled.",
-          "zh": "在把袋子放进车里之前，我回头望了望在阳光下波光粼粼的湖水，还有挂满美丽红叶和金黄叶子的树木，不禁笑了。",
+          "zh": "在把袋子放进车里之前，我回头望了望在阳光下波光粼粼的湖水，还有挂满美丽红叶和金黄叶子的树木，我笑了。",
           "words": [
             {
               "w": "look back at",
@@ -1557,9 +1557,9 @@ window.JINAN_PAPERS.push({
               "zh": "两倍；两次"
             },
             {
-              "w": "as usual",
+              "w": "twice as long as usual",
               "pos": "phr.",
-              "zh": "像往常一样"
+              "zh": "（时间）是平时的两倍"
             }
           ],
           "grammar": [
@@ -2007,12 +2007,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But every so often, we hear people ask, \"Is the fruit dying out?\"",
-          "zh": "但我们时常听到有人问：“这种水果是不是正在消失？”",
+          "zh": "但我们时不时会听到有人问：“这种水果是不是正在消失？”",
           "words": [
             {
               "w": "every so often",
               "pos": "phr.",
-              "zh": "时常；不时"
+              "zh": "时不时；偶尔"
             },
             {
               "w": "die out",
@@ -2339,9 +2339,9 @@ window.JINAN_PAPERS.push({
               "zh": "严重的"
             },
             {
-              "w": "called",
-              "pos": "adj.",
-              "zh": "名为……的；叫作……的"
+              "w": "call",
+              "pos": "v.",
+              "zh": "把……叫作（called 叫作……的；名为……的）"
             }
           ],
           "grammar": [
@@ -2785,7 +2785,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要概括全文中心，常与开头提出的问题相呼应。\n**② 定位**：第 1 段：“But every so often, we hear people ask, \"Is the fruit dying out?\" ... However, if you go a little deeper, there's more to it than that.”（但我们时常听到有人问：“这种水果是不是正在消失？”……然而，如果再往深处想一想，就会发现事情并没有那么简单。）\n**③ 推理**：全文围绕开头的问题“香蕉会消失吗？”展开：Cavendish 香蕉靠分枝繁殖、基因相同 → TR4 病害威胁几乎所有 Cavendish 香蕉 → 历史上 Gros Michel 香蕉已经消失过 → 现在没有替代品。中心是“香蕉面临消失的危险”。选项 D Bananas: In Danger of Disappearing?（香蕉：濒临消失？）概括了中心，问号还呼应了开头的提问 Is the fruit dying out?。\n**④ 排除**：A 项 How to Grow Bananas Well——文中提到种植方式（栽种分枝），是为了说明风险，不是介绍种植方法；B 项 The Story of Two Kinds of Bananas——Gros Michel 只是第 5、6 段用来警示的历史例子，全文重点是当下的危险，以偏概全；C 项 The Most Popular Fruit on Earth——只对应第 1 段首句的引入，没有体现“危险”这一中心。\n**结论**：最佳标题是“香蕉：濒临消失？”。官方答案：D。",
+          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要概括全文中心，常与开头提出的问题相呼应。\n**② 定位**：第 1 段：“But every so often, we hear people ask, \"Is the fruit dying out?\" ... However, if you go a little deeper, there's more to it than that.”（但我们时不时会听到有人问：“这种水果是不是正在消失？”……然而，如果再往深处想一想，就会发现事情并没有那么简单。）\n**③ 推理**：全文围绕开头的问题“香蕉会消失吗？”展开：Cavendish 香蕉靠分枝繁殖、基因相同 → TR4 病害威胁几乎所有 Cavendish 香蕉 → 历史上 Gros Michel 香蕉已经消失过 → 现在没有替代品。中心是“香蕉面临消失的危险”。选项 D Bananas: In Danger of Disappearing?（香蕉：濒临消失？）概括了中心，问号还呼应了开头的提问 Is the fruit dying out?。\n**④ 排除**：A 项 How to Grow Bananas Well——文中提到种植方式（栽种分枝），是为了说明风险，不是介绍种植方法；B 项 The Story of Two Kinds of Bananas——Gros Michel 只是第 5、6 段用来警示的历史例子，全文重点是当下的危险，以偏概全；C 项 The Most Popular Fruit on Earth——只对应第 1 段首句的引入，没有体现“危险”这一中心。\n**结论**：最佳标题是“香蕉：濒临消失？”。官方答案：D。",
           "handout": {
             "core": "标题与开头设问呼应：Is the fruit dying out? → In Danger of Disappearing?",
             "trap": "C 项只对应首句引入，B 项只对应后两段的例子。",
@@ -3000,7 +3000,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During their stay, they were looked after carefully and had enough food and water.",
-          "zh": "在停留期间，它们得到了细心的照料，食物和水也很充足。",
+          "zh": "在停留期间，它们得到了细心的照料，也有足够的食物和水。",
           "words": [
             {
               "w": "stay",
@@ -3114,7 +3114,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "than planned",
               "pos": "phr.",
-              "zh": "比原计划的"
+              "zh": "比原计划（更……）"
             }
           ],
           "grammar": [
@@ -3313,12 +3313,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This up-to-date information helped researchers make timely decisions and keep the mice healthy.",
-          "zh": "这些实时信息帮助研究人员及时作出决定，使小鼠保持健康。",
+          "zh": "这些最新的信息帮助研究人员及时作出决定，使小鼠保持健康。",
           "words": [
             {
               "w": "up-to-date",
               "pos": "adj.",
-              "zh": "最新的；实时的"
+              "zh": "最新的"
             },
             {
               "w": "timely",
@@ -3578,12 +3578,12 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "句子填空 · 上下文逻辑（For example 举例）",
-          "analysis": "**① 读题**：句子填空题。空格在第 4 段末句 For example 引出的例子中，填入的内容要与上一句“实时信息帮助研究人员及时决策、保持小鼠健康”保持一致。\n**② 定位**：第 4 段：“This up-to-date information helped researchers make timely decisions and keep the mice healthy. For example, when the system showed that the mice were moving less than usual, the team would ______.”（这些实时信息帮助研究人员及时作出决定，使小鼠保持健康。例如，当系统显示小鼠的活动比平时少时，团队就会______。）\n**③ 推理**：For example 表示举例，例子要说明上一句的 make timely decisions and keep the mice healthy（及时决策、保持小鼠健康）。小鼠活动减少可能意味着身体出了状况 → 团队应“迅速检查它们的状况并作出调整” → 选项 B：quickly 对应 timely，check their condition and make changes 对应 make decisions and keep the mice healthy。（注：选项原文印作 made，would 后应接动词原形 make，属于印刷小误，不影响作答。）\n**④ 排除**：A 项 change the AI system to track them better——AI 系统运转正常、发挥了关键作用（played a key role），没有理由更换；C 项 provide more bean milk for them to eat——豆奶是为解决食物不够才选用的替代品，原文没有“活动少就多喂豆奶”的依据；D 项 send new food to the space station at once——文中的办法是用航天员补给中的豆奶，并没有往空间站送新食物，无中生有。\n**结论**：空格处应填“迅速检查小鼠的状况并作出调整”。官方答案：B。",
+          "analysis": "**① 读题**：句子填空题。空格在第 4 段末句 For example 引出的例子中，填入的内容要与上一句“最新的信息帮助研究人员及时决策、保持小鼠健康”保持一致。\n**② 定位**：第 4 段：“This up-to-date information helped researchers make timely decisions and keep the mice healthy. For example, when the system showed that the mice were moving less than usual, the team would ______.”（这些最新的信息帮助研究人员及时作出决定，使小鼠保持健康。例如，当系统显示小鼠的活动比平时少时，团队就会______。）\n**③ 推理**：For example 表示举例，例子要说明上一句的 make timely decisions and keep the mice healthy（及时决策、保持小鼠健康）。小鼠活动减少可能意味着身体出了状况 → 团队应“迅速检查它们的状况并作出调整” → 选项 B：quickly 对应 timely，check their condition and make changes 对应 make decisions and keep the mice healthy。（注：选项原文印作 made，would 后应接动词原形 make，属于印刷小误，不影响作答。）\n**④ 排除**：A 项 change the AI system to track them better——AI 系统运转正常、发挥了关键作用（played a key role），没有理由更换；C 项 provide more bean milk for them to eat——豆奶是为解决食物不够才选用的替代品，原文没有“活动少就多喂豆奶”的依据；D 项 send new food to the space station at once——文中的办法是用航天员补给中的豆奶，并没有往空间站送新食物，无中生有。\n**结论**：空格处应填“迅速检查小鼠的状况并作出调整”。官方答案：B。",
           "handout": {
             "core": "For example 后的例子要和前一句观点一致：timely ↔ quickly。",
             "trap": "C 项 bean milk 是原文词，但与“活动减少”这一情况没有对应关系。",
             "vocab": [
-              "up-to-date 最新的；实时的",
+              "up-to-date 最新的",
               "timely adj. 及时的",
               "condition n. 状况",
               "make changes 作出调整"
@@ -3591,7 +3591,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "下列哪一项可以填入空白处？",
           "optionsZh": {
-            "A": "更改人工智能系统，以便更好地追踪它们",
+            "A": "更改人工智能系统，以便更好地跟踪它们",
             "B": "迅速检查它们的状况并作出调整",
             "C": "给它们提供更多的豆奶吃",
             "D": "立即向空间站运送新的食物"
@@ -3664,7 +3664,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "主旨大意 · 新闻导语",
-          "analysis": "**① 读题**：主旨大意题。新闻类文章的中心通常在首段（导语），再用各段内容验证。\n**② 定位**：第 1 段：“A major breakthrough has been made in China's space biology research — a female mouse that traveled to space has successfully given birth to healthy babies on Earth. This achievement marks an important step forward ...”（中国空间生物学研究取得了一项重大突破——一只去过太空的雌鼠在地球上成功产下了健康的幼崽。这一成就标志着……向前迈出了重要的一步。）\n**③ 推理**：首段点明中心：太空小鼠实验取得重大突破（a major breakthrough / This achievement）；第 2 段讲实验过程和结果，第 3 段讲遇到的困难及解决办法，第 4 段讲 AI 系统的作用，第 5 段讲意义 → 全文围绕“一次太空小鼠实验取得重大成就”展开 = 选项 B A space mouse experiment makes great achievement（achievement 对应原文 breakthrough / achievement）。\n**④ 排除**：A 项 New feeding ways are created for space animals——用豆奶代替食物只是第 3 段的一个细节，以偏概全；C 项 AI systems control daily work on the space station——AI 系统只负责追踪小鼠的活动、进食和睡眠（tracked the mice's movement, feeding, and sleep patterns），是第 4 段的细节，“控制空间站日常工作”更是夸大其词；D 项 Space travel has no influence on living things——原文只说短期太空旅行不损害小鼠的生育能力，长期影响还有待研究，以偏概全。\n**结论**：全文讲一次太空小鼠实验取得了重大成就。官方答案：B。",
+          "analysis": "**① 读题**：主旨大意题。新闻类文章的中心通常在首段（导语），再用各段内容验证。\n**② 定位**：第 1 段：“A major breakthrough has been made in China's space biology research — a female mouse that traveled to space has successfully given birth to healthy babies on Earth. This achievement marks an important step forward ...”（中国空间生物学研究取得了一项重大突破——一只去过太空的雌鼠在地球上成功产下了健康的幼崽。这一成就标志着……向前迈出了重要的一步。）\n**③ 推理**：首段点明中心：太空小鼠实验取得重大突破（a major breakthrough / This achievement）；第 2 段讲实验过程和结果，第 3 段讲遇到的困难及解决办法，第 4 段讲 AI 系统的作用，第 5 段讲意义 → 全文围绕“一次太空小鼠实验取得重大成就”展开 = 选项 B A space mouse experiment makes great achievement（achievement 对应原文 breakthrough / achievement）。\n**④ 排除**：A 项 New feeding ways are created for space animals——用豆奶代替食物只是第 3 段的一个细节，以偏概全；C 项 AI systems control daily work on the space station——AI 系统只负责跟踪小鼠的活动、进食和睡眠（tracked the mice's movement, feeding, and sleep patterns），是第 4 段的细节，“控制空间站日常工作”更是夸大其词；D 项 Space travel has no influence on living things——原文只说短期太空旅行不损害小鼠的生育能力，长期影响还有待研究，以偏概全。\n**结论**：全文讲一次太空小鼠实验取得了重大成就。官方答案：B。",
           "handout": {
             "core": "新闻主旨看导语：A major breakthrough has been made ...",
             "trap": "A、C 两项分别只对应第 3、4 段的细节。",
@@ -3687,7 +3687,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "D篇 太空小鼠地球产崽 · 科技新闻解题讲义",
         "corePoints": [
-          "新闻结构：导语（重大突破：去过太空的雌鼠在地球产下健康幼崽）→ 过程（选鼠、上天、返回、产崽、存活率）→ 困难与解决（停留延长、食物不足 → 豆奶替代）→ 技术支持（AI 实时追踪）→ 意义（为研究长期太空旅行提供样本）。",
+          "新闻结构：导语（重大突破：去过太空的雌鼠在地球产下健康幼崽）→ 过程（选鼠、上天、返回、产崽、存活率）→ 困难与解决（停留延长、食物不足 → 豆奶替代）→ 技术支持（AI 密切跟踪）→ 意义（为研究长期太空旅行提供样本）。",
           "数字作用题：看数字后面的说明句（which is a normal survival rate）。",
           "句子填空题：For example 后的例子要与前一句的观点一致（timely decisions + keep the mice healthy → quickly check ... and make changes）。",
           "推断题警惕绝对化词语：only、certainly、all、no effect；原文的 may、short-term、mice 不能随意扩大。",
@@ -3708,7 +3708,7 @@ window.JINAN_PAPERS.push({
           "replacement 替代品",
           "around the clock 日夜不停地",
           "track 跟踪",
-          "up-to-date 最新的；实时的",
+          "up-to-date 最新的",
           "timely 及时的",
           "sample 样本"
         ],
@@ -4901,7 +4901,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When you are grateful, you will [[51|open]] yourself up to receive all kinds of good things in life.",
-          "zh": "当你心怀感激时，你就会敞开自己，去接受生活中的各种美好。",
+          "zh": "当你心怀感激时，你就会敞开自己，去接受生活中的各种美好事物。",
           "words": [
             {
               "w": "open oneself up to",
@@ -4985,8 +4985,8 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "whatever",
-              "pos": "pron.",
-              "zh": "无论什么；不管多少"
+              "pos": "adj.",
+              "zh": "无论什么样的；无论多少的"
             },
             {
               "w": "amount",
@@ -5183,7 +5183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So [[60|perhaps]] your younger brother spilled milk all over your new shirt right before you walked out the door for school, but he makes you laugh so much and makes you [[61|feel like]] the luckiest sister in the world.",
-          "zh": "所以，也许你弟弟在你正要出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑，让你觉得自己是世界上最幸运的姐姐。",
+          "zh": "所以，也许你弟弟就在你出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑，让你觉得自己是世界上最幸运的姐姐。",
           "words": [
             {
               "w": "perhaps",
@@ -5307,7 +5307,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "You will notice a smile on your face without even trying.",
-          "zh": "你会发现，自己不用刻意，脸上就会露出笑容。",
+          "zh": "你会发现，自己甚至不用刻意去笑，脸上就会露出笑容。",
           "words": [
             {
               "w": "notice",
@@ -5331,7 +5331,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In 30 days you will feel completely renewed.",
-          "zh": "30 天后，你会感觉自己焕然一新。",
+          "zh": "30 天后，你会感觉自己彻底焕然一新。",
           "words": [
             {
               "w": "completely",
@@ -5390,7 +5390,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · open oneself up to",
-          "analysis": "**① 语境**：第 1 段开头先给“感恩（appreciate）”下定义，接着说：当你心怀感激时，你会让自己去接受生活中的各种美好。\n**② 空格要求**：空格是 will 后的动词原形，要与后面的 yourself up to receive ...（让自己……去接受）搭配。open oneself up to ... 意为“向……敞开自己；乐于接受……”，up 和 to receive 是关键线索。\n**③ 逐项辨析**：A. give——give oneself up 意为“自首；投降”，与接受美好无关；B. pick——pick oneself up 意为“（跌倒后）爬起来；重新振作”，不能接 to receive good things；C. open——open oneself up to 意为“敞开自己去接受……”，与 receive 衔接自然；D. wake——wake up 意为“醒来”，wake yourself up to receive good things 讲不通。只有 C 符合。\n**④ 代入验证**：When you are grateful, you will open yourself up to receive all kinds of good things in life.（当你心怀感激时，你就会敞开自己，去接受生活中的各种美好。）\n**结论**：填 open（open oneself up 敞开自己）。官方答案：C。",
+          "analysis": "**① 语境**：第 1 段开头先给“感恩（appreciate）”下定义，接着说：当你心怀感激时，你会让自己去接受生活中的各种美好事物。\n**② 空格要求**：空格是 will 后的动词原形，要与后面的 yourself up to receive ...（让自己……去接受）搭配。open oneself up to ... 意为“向……敞开自己；乐于接受……”，up 和 to receive 是关键线索。\n**③ 逐项辨析**：A. give——give oneself up 意为“自首；投降”，与接受美好无关；B. pick——pick oneself up 意为“（跌倒后）爬起来；重新振作”，不能接 to receive good things；C. open——open oneself up to 意为“敞开自己去接受……”，与 receive 衔接自然；D. wake——wake up 意为“醒来”，wake yourself up to receive good things 讲不通。只有 C 符合。\n**④ 代入验证**：When you are grateful, you will open yourself up to receive all kinds of good things in life.（当你心怀感激时，你就会敞开自己，去接受生活中的各种美好事物。）\n**结论**：填 open（open oneself up 敞开自己）。官方答案：C。",
           "handout": {
             "core": "open oneself up to ... 敞开自己接受……",
             "trap": "pick oneself up 是“振作起来”，give oneself up 是“自首”，都不能接 to receive。",
@@ -5432,7 +5432,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "短语辨析 · after all",
-          "analysis": "**① 语境**：上一句说心怀感激的人会敞开自己去接受生活中的各种美好；本句接着说：你几乎可以得到你想要的一切。\n**② 空格要求**：空格放在句末、用逗号隔开，是对整句话语气的补充，需要一个表示“毕竟；终究”的短语，来强调这一结论是理所当然的。\n**③ 逐项辨析**：A. on time 准时——与“得到想要的一切”毫无关系；B. after all 毕竟；终究——常放在句末，强调前面所说的事实或理由；C. at first 起初——暗示“后来情况变了”，下文没有这样的转变；D. so far 到目前为止——常与现在完成时连用，本句是一般现在时 can receive，不搭配。只有 B 合适。\n**④ 代入验证**：You can receive almost everything you want, after all.（毕竟，你几乎可以得到你想要的一切。）\n**结论**：填 after all（毕竟）。官方答案：B。",
+          "analysis": "**① 语境**：上一句说心怀感激的人会敞开自己去接受生活中的各种美好事物；本句接着说：你几乎可以得到你想要的一切。\n**② 空格要求**：空格放在句末、用逗号隔开，是对整句话语气的补充，需要一个表示“毕竟；终究”的短语，来强调这一结论是理所当然的。\n**③ 逐项辨析**：A. on time 准时——与“得到想要的一切”毫无关系；B. after all 毕竟；终究——常放在句末，强调前面所说的事实或理由；C. at first 起初——暗示“后来情况变了”，下文没有这样的转变；D. so far 到目前为止——常与现在完成时连用，本句是一般现在时 can receive，不搭配。只有 B 合适。\n**④ 代入验证**：You can receive almost everything you want, after all.（毕竟，你几乎可以得到你想要的一切。）\n**结论**：填 after all（毕竟）。官方答案：B。",
           "handout": {
             "core": "after all 毕竟；终究，常放句末。",
             "trap": "so far 常与现在完成时连用，at first 暗示后来有变化。",
@@ -5767,7 +5767,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "副词辨析 · perhaps 引出假设情境",
-          "analysis": "**① 语境**：作者举了一个生活中的例子：弟弟在你出门上学前把牛奶洒满了你的新衬衫，但他常常逗你大笑，让你觉得自己是世界上最幸运的姐姐。\n**② 空格要求**：空格是副词，紧跟 So 放在句首，修饰整句；后面是作者设想的一个生活场景（并不是确定发生过的事），并用 but 转向积极的一面 → 需要一个表示推测、假设的“也许”，与 but 构成“也许……，但……”的让步关系。\n**③ 逐项辨析**：A. perhaps 也许——提出一种可能的情形，与后面的 but 构成让步关系；B. especially 尤其——用来强调某一部分，不能修饰整句来引出一个例子；C. simply 仅仅；简直——“简直是弟弟洒了牛奶”讲不通；D. indeed 确实——强调事实，而这是作者设想的场景，而且“确实……，但……”与后文不协调。只有 A 符合。\n**④ 代入验证**：So perhaps your younger brother spilled milk all over your new shirt right before you walked out the door for school, but he makes you laugh so much and makes you feel like the luckiest sister in the world.（所以，也许你弟弟在你正要出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑，让你觉得自己是世界上最幸运的姐姐。）\n**结论**：填 perhaps（也许）。官方答案：A。",
+          "analysis": "**① 语境**：作者举了一个生活中的例子：弟弟在你出门上学前把牛奶洒满了你的新衬衫，但他常常逗你大笑，让你觉得自己是世界上最幸运的姐姐。\n**② 空格要求**：空格是副词，紧跟 So 放在句首，修饰整句；后面是作者设想的一个生活场景（并不是确定发生过的事），并用 but 转向积极的一面 → 需要一个表示推测、假设的“也许”，与 but 构成“也许……，但……”的让步关系。\n**③ 逐项辨析**：A. perhaps 也许——提出一种可能的情形，与后面的 but 构成让步关系；B. especially 尤其——用来强调某一部分，不能修饰整句来引出一个例子；C. simply 仅仅；简直——“简直是弟弟洒了牛奶”讲不通；D. indeed 确实——强调事实，而这是作者设想的场景，而且“确实……，但……”与后文不协调。只有 A 符合。\n**④ 代入验证**：So perhaps your younger brother spilled milk all over your new shirt right before you walked out the door for school, but he makes you laugh so much and makes you feel like the luckiest sister in the world.（所以，也许你弟弟就在你出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑，让你觉得自己是世界上最幸运的姐姐。）\n**结论**：填 perhaps（也许）。官方答案：A。",
           "handout": {
             "core": "perhaps ..., but ... 也许……，但是……（让步）。",
             "trap": "这是作者设想的场景，不能用表示强调事实的 indeed。",
@@ -5777,7 +5777,7 @@ window.JINAN_PAPERS.push({
               "all over 到处；遍及"
             ]
           },
-          "stemZh": "第 60 空：所以，______你弟弟在你正要出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑……",
+          "stemZh": "第 60 空：所以，______你弟弟就在你出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑……",
           "optionsZh": {
             "A": "也许；可能",
             "B": "尤其；特别",
@@ -5951,7 +5951,7 @@ window.JINAN_PAPERS.push({
             "A": "感激的",
             "B": "口渴的；渴望的",
             "C": "负责的",
-            "D": "可耻的；羞愧的"
+            "D": "可耻的；丢脸的"
           }
         },
         {
@@ -5978,7 +5978,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 结尾总结（magic）",
-          "analysis": "**① 语境**：最后几句：坚持这样做，你会发现不用刻意，脸上就会露出笑容；30 天后，你会感觉焕然一新。这就是感恩的______！\n**② 空格要求**：空格是名词，This 指代前面所说的效果：without even trying（不用刻意就会微笑）、feel completely renewed（感觉焕然一新）→ 这是一种神奇的效果。\n**③ 逐项辨析**：A. habit 习惯——每天坚持确实能形成习惯，但 This 指的是“焕然一新”这一惊人的结果，不是做法本身；B. magic 魔力；神奇之处——without even trying 和 completely renewed 都体现了感恩神奇的效果；C. rule 规则——文中没有讲规则；D. plan 计划——上文的做法可以算作计划，但“焕然一新”是结果，不是计划。只有 B 符合。\n**④ 代入验证**：This is the magic of being grateful!（这就是感恩的魔力！）\n**结论**：填 magic（魔力）。官方答案：B。",
+          "analysis": "**① 语境**：最后几句：坚持这样做，你会发现，自己甚至不用刻意去笑，脸上就会露出笑容；30 天后，你会感觉自己彻底焕然一新。这就是感恩的______！\n**② 空格要求**：空格是名词，This 指代前面所说的效果：without even trying（不用刻意就会微笑）、feel completely renewed（感觉焕然一新）→ 这是一种神奇的效果。\n**③ 逐项辨析**：A. habit 习惯——每天坚持确实能形成习惯，但 This 指的是“焕然一新”这一惊人的结果，不是做法本身；B. magic 魔力；神奇之处——without even trying 和 completely renewed 都体现了感恩神奇的效果；C. rule 规则——文中没有讲规则；D. plan 计划——上文的做法可以算作计划，但“焕然一新”是结果，不是计划。只有 B 符合。\n**④ 代入验证**：This is the magic of being grateful!（这就是感恩的魔力！）\n**结论**：填 magic（魔力）。官方答案：B。",
           "handout": {
             "core": "This 指代“焕然一新”的神奇效果 → the magic of being grateful。",
             "trap": "habit 指做法本身，而 This 指的是结果。",
@@ -5988,7 +5988,7 @@ window.JINAN_PAPERS.push({
               "completely adv. 完全地"
             ]
           },
-          "stemZh": "第 65 空：30 天后，你会感觉自己焕然一新。这就是感恩的______！",
+          "stemZh": "第 65 空：30 天后，你会感觉自己彻底焕然一新。这就是感恩的______！",
           "optionsZh": {
             "A": "习惯",
             "B": "魔力；魔法",
@@ -6424,13 +6424,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sometimes we must change [[73|to live]] well.",
-          "zh": "有时候，我们必须作出改变，才能好好地活下去。",
+          "zh": "有时候，我们必须作出改变，才能活得好。",
           "words": [],
           "grammar": [
             {
               "g": "动词不定式·目的状语",
               "part": "to live well",
-              "note": "第 73 空：句中已有谓语 must change，live 不能再作谓语；“改变”是为了“好好活下去”，表示目的，用不定式 to live 作目的状语。"
+              "note": "第 73 空：句中已有谓语 must change，live 不能再作谓语；“改变”是为了“活得好”，表示目的，用不定式 to live 作目的状语。"
             }
           ]
         },
@@ -6541,7 +6541,8 @@ window.JINAN_PAPERS.push({
               "wave v. 摇摆；挥动",
               "gently adv. 轻轻地"
             ]
-          }
+          },
+          "stemZh": "第 66 空：它柔软的枝条______风中轻轻摇摆。"
         },
         {
           "id": "67",
@@ -6561,7 +6562,8 @@ window.JINAN_PAPERS.push({
               "be proud of 为……感到骄傲",
               "power n. 力量"
             ]
-          }
+          },
+          "stemZh": "第 67 空：柳树旁边卧着一块巨石，坚固而纹丝不动，为______ (it) 自己的力量感到骄傲。"
         },
         {
           "id": "68",
@@ -6581,7 +6583,8 @@ window.JINAN_PAPERS.push({
               "turn green 变绿",
               "not ... at all 一点也不"
             ]
-          }
+          },
+          "stemZh": "第 68 空：柳树每年春天都会______ (turn) 绿，而巨石却一点儿也没有变过。"
         },
         {
           "id": "69",
@@ -6600,7 +6603,8 @@ window.JINAN_PAPERS.push({
               "terrible adj. 可怕的",
               "storm n. 暴风雨"
             ]
-          }
+          },
+          "stemZh": "第 69 空：有一天，______可怕的暴风雨来临了。"
         },
         {
           "id": "70",
@@ -6620,7 +6624,8 @@ window.JINAN_PAPERS.push({
               "bow v. 弯腰；鞠躬",
               "than ever 比以往任何时候都"
             ]
-          }
+          },
+          "stemZh": "第 70 空：它嘲笑在风中把腰弯得______ (low) 的柳树。"
         },
         {
           "id": "71",
@@ -6639,7 +6644,8 @@ window.JINAN_PAPERS.push({
               "find v. 发现（find-found-found）",
               "break n. 裂缝"
             ]
-          }
+          },
+          "stemZh": "第 71 空：暴风雨过后，______ (find) 巨石身上出现了许多裂缝。"
         },
         {
           "id": "72",
@@ -6650,7 +6656,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 疑问副词（How）",
-          "analysis": "**① 句子结构**：引号内是特殊疑问句：did 是助动词，you 是主语，stay safe 是谓语部分，句子主干完整；句首空格应填疑问词，在句中作状语。\n**② 判断形式**：要判断巨石问的是什么：下文柳树的回答“Being strong doesn't mean never giving in. Sometimes we must change to live well.”（坚强并不意味着永不屈服，有时我们必须改变才能好好活下去）讲的是保全自己的方法（弯腰顺应风势）→ 问方式用 How。空格在句首，首字母要大写。\n**③ 得出答案**：问“怎样、以什么方式” → How（疑问副词）。\n**④ 代入验证**：\"How did you stay safe?\" the boulder asked.（“你是怎么保全自己的？”巨石问道。）\n**结论**：官方答案：How。",
+          "analysis": "**① 句子结构**：引号内是特殊疑问句：did 是助动词，you 是主语，stay safe 是谓语部分，句子主干完整；句首空格应填疑问词，在句中作状语。\n**② 判断形式**：要判断巨石问的是什么：下文柳树的回答“Being strong doesn't mean never giving in. Sometimes we must change to live well.”（坚强并不意味着永不屈服，有时我们必须改变才能活得好）讲的是保全自己的方法（弯腰顺应风势）→ 问方式用 How。空格在句首，首字母要大写。\n**③ 得出答案**：问“怎样、以什么方式” → How（疑问副词）。\n**④ 代入验证**：\"How did you stay safe?\" the boulder asked.（“你是怎么保全自己的？”巨石问道。）\n**结论**：官方答案：How。",
           "handout": {
             "core": "根据答语内容判断疑问词：讲方法 → How。",
             "trap": "句首单词首字母要大写。",
@@ -6658,7 +6664,8 @@ window.JINAN_PAPERS.push({
               "stay safe 保持安全；安然无恙",
               "give in 屈服；让步"
             ]
-          }
+          },
+          "stemZh": "第 72 空：“你是______保全自己的？”巨石问道。"
         },
         {
           "id": "73",
@@ -6669,7 +6676,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 不定式作目的状语",
-          "analysis": "**① 句子结构**：主干是 we must change（我们必须改变），change 在这里是不及物动词，句子已经完整；空格 + well 是附加成分，作状语。\n**② 判断形式**：句中已有谓语 must change，live 不能再作谓语，要用非谓语形式；“改变”是为了“好好地生存下去”，表示目的，用动词不定式 to do 作目的状语。\n**③ 得出答案**：live → to live（动词不定式，表目的）。\n**④ 代入验证**：Sometimes we must change to live well.（有时候，我们必须作出改变，才能好好地活下去。）\n**结论**：官方答案：to live。",
+          "analysis": "**① 句子结构**：主干是 we must change（我们必须改变），change 在这里是不及物动词，句子已经完整；空格 + well 是附加成分，作状语。\n**② 判断形式**：句中已有谓语 must change，live 不能再作谓语，要用非谓语形式；“改变”是为了“活得好”，表示目的，用动词不定式 to do 作目的状语。\n**③ 得出答案**：live → to live（动词不定式，表目的）。\n**④ 代入验证**：Sometimes we must change to live well.（有时候，我们必须作出改变，才能活得好。）\n**结论**：官方答案：to live。",
           "handout": {
             "core": "句中已有谓语 + 表目的 → 不定式 to do。",
             "trap": "不能填 lives / lived，句子已经有谓语 must change。",
@@ -6677,7 +6684,8 @@ window.JINAN_PAPERS.push({
               "live well 好好生活",
               "sometimes adv. 有时"
             ]
-          }
+          },
+          "stemZh": "第 73 空：有时候，我们必须作出改变，______ (live) 得好。"
         },
         {
           "id": "74",
@@ -6696,7 +6704,8 @@ window.JINAN_PAPERS.push({
               "in fact 事实上",
               "over the years 这些年来"
             ]
-          }
+          },
+          "stemZh": "第 74 空：事实上，这些年来，柳树经历了许多场______ (storm)。"
         },
         {
           "id": "75",
@@ -6715,7 +6724,8 @@ window.JINAN_PAPERS.push({
               "value n. 价值",
               "valuable adj. 有价值的；宝贵的"
             ]
-          }
+          },
+          "stemZh": "第 75 空：它懂得了生命真正的______ (valuable)。"
         }
       ],
       "handout": {
@@ -6785,7 +6795,8 @@ window.JINAN_PAPERS.push({
               "dance to music 伴着音乐跳舞",
               "ballet 芭蕾舞"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：她喜欢能跟着跳舞的音乐。"
         },
         {
           "id": "77",
@@ -6810,7 +6821,8 @@ window.JINAN_PAPERS.push({
               "sweater n. 毛衣",
               "in English 用英语"
             ]
-          }
+          },
+          "stemZh": "A：嗨，Grace！那个用英语怎么说？\nB：______。"
         },
         {
           "id": "78",
@@ -6850,7 +6862,8 @@ window.JINAN_PAPERS.push({
               "do housework 做家务",
               "see a film 看电影"
             ]
-          }
+          },
+          "stemZh": "A：晚饭后你想和我一起看场电影吗？\nB：对不起，______。"
         },
         {
           "id": "79",
@@ -6876,7 +6889,8 @@ window.JINAN_PAPERS.push({
               "play tennis 打网球",
               "tennis racket 网球拍"
             ]
-          }
+          },
+          "stemZh": "A：下雨的时候你正在做什么？\nB：______。"
         },
         {
           "id": "80",
@@ -6905,7 +6919,8 @@ window.JINAN_PAPERS.push({
               "since prep. 自从",
               "be a teacher 当老师"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：从 2016 年到现在。"
         }
       ],
       "handout": {
@@ -7006,7 +7021,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 3 段 · 社团活动（4 句，约 40 词）",
-            "content": "总起句 The club offers various activities. → First（谈心会）→ Second（听音乐、深呼吸放松）→ Third（团体游戏）。",
+            "content": "总起句 The club offers various activities. → First（谈心）→ Second（听音乐、深呼吸放松）→ Third（团体游戏）。",
             "purpose": "完成写作要求 2；三种活动分别对应“倾诉烦恼、学会放松、建立自信”，和上一段的目的一一呼应。"
           },
           {
@@ -7027,7 +7042,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第二步：讲原因的第一层——同学们面临的问题",
-            "detail": "说明“为什么成立”，要先讲问题：许多同学因为课业繁重而压力很大。Nowadays（如今）点明是当下的普遍现象；feel stressed 是“感到有压力”（stressed 是形容词）；because of 后面接名词短语 heavy schoolwork，不接句子。时态用一般现在时，因为说的是现状。",
+            "detail": "说明“为什么成立”，要先讲问题：许多同学因为课业繁重而感到有压力。Nowadays（如今）点明是当下的普遍现象；feel stressed 是“感到有压力”（stressed 是形容词）；because of 后面接名词短语 heavy schoolwork，不接句子。时态用一般现在时，因为说的是现状。",
             "write": "Nowadays, many students feel stressed because of heavy schoolwork.",
             "why": "从同学们熟悉的感受说起，听众容易产生共鸣，也为“成立社团”提供了理由。"
           },
@@ -7042,7 +7057,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第四步：用总起句引出活动，写第一种活动",
-            "detail": "先用 The club offers various activities. 总起，告诉听众下面要讲活动。第一种活动对应“调节情绪”：在谈心会上向老师倾诉烦恼——share your worries with teachers（share sth. with sb.），heart-to-heart talks 是“谈心、推心置腹的谈话”。对听众用 you can …，像在向同学们发出邀请。",
+            "detail": "先用 The club offers various activities. 总起，告诉听众下面要讲活动。第一种活动对应“调节情绪”：在谈心时向老师倾诉烦恼——share your worries with teachers（share sth. with sb.），heart-to-heart talks 是“谈心、推心置腹的谈话”。对听众用 you can …，像在向同学们发出邀请。",
             "write": [
               "The club offers various activities.",
               "First, you can share your worries with teachers in heart-to-heart talks."
@@ -7153,7 +7168,7 @@ window.JINAN_PAPERS.push({
             "zh": "感到有压力",
             "note": "stress n. 压力",
             "inEssay": "many students feel stressed",
-            "inEssayZh": "许多同学感到压力很大"
+            "inEssayZh": "许多同学感到有压力"
           },
           {
             "w": "because of",
@@ -7225,7 +7240,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "谈心；推心置腹的谈话",
             "inEssay": "in heart-to-heart talks",
-            "inEssayZh": "在谈心会上"
+            "inEssayZh": "在谈心时"
           },
           {
             "w": "by doing sth.",
@@ -7331,7 +7346,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Nowadays, many students feel stressed because of heavy schoolwork.",
-          "zh": "如今，许多同学因为课业繁重而感到压力很大。",
+          "zh": "如今，许多同学因为课业繁重而感到有压力。",
           "words": [
             {
               "w": "nowadays",
@@ -7453,7 +7468,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The club offers various activities.",
-          "zh": "社团开展各种各样的活动。",
+          "zh": "社团提供各种各样的活动。",
           "words": [
             {
               "w": "offer",
@@ -7470,7 +7485,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "First, you can share your worries with teachers in heart-to-heart talks.",
-          "zh": "第一，你可以在谈心会上向老师倾诉自己的烦恼。",
+          "zh": "第一，你可以在谈心时向老师倾诉自己的烦恼。",
           "words": [
             {
               "w": "share sth. with sb.",
@@ -7604,7 +7619,7 @@ window.JINAN_PAPERS.push({
           "answer": "Boys and girls,\n    Today I'd like to introduce our \"Sunny Growth\" psychological club to you.\n    Nowadays, many students feel stressed because of heavy schoolwork. That's why our school has set up this club. It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude.\n    The club offers various activities. First, you can share your worries with teachers in heart-to-heart talks. Second, you can learn to relax by listening to music and doing deep breathing. Third, team games help you build confidence and make friends.\n    Come and join us! Let's grow up happily in the sunshine together. Thank you!",
           "score": 25,
           "knowledgePoint": "书面表达 · 广播稿（介绍社团 + 发出邀请）",
-          "analysis": "**① 审题**：以校英语广播站播音员的身份写广播稿，听众是全校同学；人称以 we / you 为主，时态以一般现在时为主（社团已成立用 has set up）。必写内容：① 社团成立的原因；② 社团的活动，不少于三种；③ 题干中的“邀请大家积极加入”。\n**② 要点**：原因——同学们因课业繁重压力大，学校成立社团，帮助我们调节情绪、缓解压力、以积极心态迎接挑战；活动——谈心会倾诉烦恼、听音乐做深呼吸学会放松、团体游戏建立自信；邀请——Come and join us!\n**③ 结构**：称呼 + 开场（Boys and girls, / Today I'd like to introduce …）→ 原因（That's why our school has set up this club. It aims to help us …）→ 活动（First / Second / Third）→ 邀请 + 结束（Come and join us! Let's grow up happily in the sunshine together. Thank you!）。\n**④ 语言**：That's why 引出结果；help us manage …, reduce … and face …（并列动词原形）；by listening … and doing …（by 后接 -ing）；结尾 grow up … in the sunshine 呼应社团名 Sunny Growth。范文全文 107 词；不得出现真实的人名、校名。",
+          "analysis": "**① 审题**：以校英语广播站播音员的身份写广播稿，听众是全校同学；人称以 we / you 为主，时态以一般现在时为主（社团已成立用 has set up）。必写内容：① 社团成立的原因；② 社团的活动，不少于三种；③ 题干中的“邀请大家积极加入”。\n**② 要点**：原因——同学们因课业繁重压力大，学校成立社团，帮助我们调节情绪、缓解压力、以积极心态迎接挑战；活动——谈心时倾诉烦恼、听音乐做深呼吸学会放松、团体游戏建立自信；邀请——Come and join us!\n**③ 结构**：称呼 + 开场（Boys and girls, / Today I'd like to introduce …）→ 原因（That's why our school has set up this club. It aims to help us …）→ 活动（First / Second / Third）→ 邀请 + 结束（Come and join us! Let's grow up happily in the sunshine together. Thank you!）。\n**④ 语言**：That's why 引出结果；help us manage …, reduce … and face …（并列动词原形）；by listening … and doing …（by 后接 -ing）；结尾 grow up … in the sunshine 呼应社团名 Sunny Growth。范文全文 107 词；不得出现真实的人名、校名。",
           "handout": {
             "core": "原因 + 至少三种活动 + 邀请，三项缺一不可。",
             "trap": "活动少于三种、漏写邀请都会扣要点分；That's why 接结果，不要写成 That's because。",
