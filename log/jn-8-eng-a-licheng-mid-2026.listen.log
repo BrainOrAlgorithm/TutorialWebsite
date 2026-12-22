@@ -1,0 +1,18 @@
+jn-8-eng-a-licheng-mid-2026: 274 clips, 260 pass at once
+  seed 1: 14 tried, 1 now pass
+  seed 2: 13 tried, 0 now pass
+  seed 3: 13 tried, 0 now pass
+LISTEN jn-8-eng-a-licheng-mid-2026: clips 274 first 260 other seed 1 left 13
+LEFT s 8c509df3 | Tips:. | TIPSA / Tipsy | 0.25 []
+LEFT s 959d81e6 | Then he wore it and walked 53 miles along the Nid Way. | Then he wore it and walked 53 miles along the Midway. / Then he wore it and walked 53 miles along the midway. | 0.025 []
+LEFT s 2e215130 | Tongcao Flowers Paper Art Workshop. | Tung Sao Flowers Paper Art Workshop. / Tung Sow Flowers Paper Art Workshop. | 0.077 []
+LEFT s a08672ff | There is a special club at Yangzhou Foreign Language School. | There is a special club at Yanzhou Foreign Language School. / There is a special club at Yanzhou Foreign Language School. | 0.053 []
+LEFT s a7f0a81b | It is called the Tongcao Flowers Paper Art Workshop. | It is called the Tun Sao Flowers Paper Art Workshop. / It is called the Tung Sow Flowers Paper Art Workshop. | 0.056 []
+LEFT s 57881217 | The students and teachers made thousands of beautiful tongcao flowers and the flowers filled up a 24-square-meter exhibition area. | The students and teachers made thousands of beautiful tung sao flowers, and the flowers filled up a 24-square-meter exhibition area. / The students and teachers made thousands of beautiful tung-sau flowers, and the flowers filled up a 24-square-meter exhibition area. | 0.02 []
+LEFT s 377124a2 | Tongcao flowers are made from tongcao paper. | Tung sao flowers are made from tung sao paper. / Tongsao flowers are made from tongsao paper. | 0.067 []
+LEFT s f1ee4e6d | This paper comes from a traditional Chinese medicine called tongtuo wood. | This paper comes from a traditional Chinese medicine called Tung Tua Wood. / This paper comes from a traditional Chinese medicine called tungtua wood. | 0.06 []
+LEFT s fe43302f | Tongcao flowers are famous as "the flower that never dies". | Tongsao flowers are famous as the flower that never dies. / Tongsao flowers are famous as the flower that never dies. | 0.026 []
+LEFT s 73c14c91 | Making tongcao flowers takes many steps. | Making Tongsao flowers takes many steps. / Making Tongsao flowers takes many steps. | 0.034 []
+LEFT s cc6d1d0a | Ren Daiyang became a member of the workshop in 2023. | Ren Dayang became a member of the workshop in 2023. / Ren Dayong became a member of the workshop in 2023. | 0.021 []
+LEFT s 96212efc | "I spent over two hours making a tongcao flower in the beginning. | I spent over two hours making a tung sao flour in the beginning. / I spent over two hours making a tonsao flower in the beginning. | 0.047 []
+LEFT s 75f8581f | I cleaned the desks and put the books back. | I clean the desks and put the books back. / I clean the desks and put the books back. | 0.036 []
