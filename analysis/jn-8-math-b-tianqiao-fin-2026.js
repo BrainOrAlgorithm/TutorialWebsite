@@ -702,10 +702,10 @@
    "work": [
     "过点 $E$ 作 $EM\\perp AD$ 于点 $M$，$EN\\perp DC$ 于点 $N$（图中蓝色虚线）",
     "$\\because$ 四边形 $ABCD$ 是正方形",
-    "$\\therefore\\angle EDM=45^\\circ$（正方形的对角线平分一组对角）",
+    "$\\therefore$ $\\angle EDM=45^\\circ$（正方形的对角线平分一组对角）",
     "$\\because\\angle EMD=90^\\circ$",
     "$\\therefore EM=DM$（$45^\\circ$ 的直角三角形是等腰直角三角形）",
-    "$\\because DE=3\\sqrt2$",
+    "$\\because$ $DE=3\\sqrt2$",
     "$\\therefore EM^2+DM^2=(3\\sqrt2)^2=18$（勾股定理）",
     "$\\therefore2EM^2=18$，$EM=3$，$DM=3$",
     "$\\because\\angle EMD=\\angle MDN=\\angle DNE=90^\\circ$",
@@ -717,12 +717,12 @@
   {
    "title": "用全等求 $DF$",
    "work": [
-    "$\\because\\angle AEF=90^\\circ$，$\\angle MEN=90^\\circ$",
+    "$\\because$ $\\angle AEF=90^\\circ$，$\\angle MEN=90^\\circ$",
     "$\\therefore\\angle AEM=90^\\circ-\\angle MEF$，$\\angle FEN=90^\\circ-\\angle MEF$",
     "$\\therefore\\angle AEM=\\angle FEN$",
     "又 $\\because EM=EN=3$，$\\angle AME=\\angle FNE=90^\\circ$",
     "$\\therefore\\triangle AEM\\cong\\triangle FEN$（ASA）",
-    "$\\because AD=BC=4$（正方形的边相等）",
+    "$\\because$ $AD=BC=4$（正方形的边相等）",
     "$\\therefore FN=AM=AD-DM=4-3=1$（全等三角形的对应边相等）",
     "$\\therefore DF=DN-FN=3-1=2$"
    ],
@@ -732,7 +732,7 @@
    "title": "求 $AF$",
    "work": [
     "在 $\\mathrm{Rt}\\triangle ADF$ 中，$\\angle ADF=90^\\circ$",
-    "$AF=\\sqrt{AD^2+DF^2}=\\sqrt{4^2+2^2}=\\sqrt{20}=2\\sqrt5$（勾股定理）"
+    "$AF=\\sqrt{AD^2+DF^2}=\\sqrt{4^2+2^2}=\\sqrt{20}=$ $2\\sqrt5$（勾股定理）"
    ]
   }
  ],
@@ -864,8 +864,8 @@
    "title": "求 $AE$ 和 $EH$",
    "work": [
     "$\\because\\triangle ABC$ 是等边三角形，$AB=6$",
-    "$\\therefore AC=AB=6$，$\\angle C=60^\\circ$（等边三角形三边相等，每个角都是 $60^\\circ$）",
-    "$\\because AE=\\dfrac13AC$",
+    "$\\therefore$ $AC=AB=6$，$\\angle C=60^\\circ$（等边三角形三边相等，每个角都是 $60^\\circ$）",
+    "$\\because$ $AE=\\dfrac13AC$",
     "$\\therefore AE=\\dfrac13\\times6=2$，$EC=AC-AE=6-2=4$",
     "过点 $E$ 作 $EH\\perp BC$ 于点 $H$（图中蓝色虚线）",
     "在 $\\mathrm{Rt}\\triangle EHC$ 中，$\\angle HEC=90^\\circ-60^\\circ=30^\\circ$",
@@ -877,7 +877,7 @@
    "title": "找点 $F$ 在哪条直线上动",
    "work": [
     "在点 $E$ 右侧作 $EG\\perp EH$，使 $EG=EH=2\\sqrt3$（图中蓝色虚线），连接 $GF$",
-    "$\\because\\angle DEF=90^\\circ$，$\\angle HEG=90^\\circ$",
+    "$\\because$ $\\angle DEF=90^\\circ$，$\\angle HEG=90^\\circ$",
     "$\\therefore\\angle DEH=90^\\circ-\\angle HEF$，$\\angle FEG=90^\\circ-\\angle HEF$",
     "$\\therefore\\angle DEH=\\angle FEG$",
     "又 $\\because$ $ED=EF$（旋转前后线段相等），$EH=EG$",
@@ -903,10 +903,10 @@
     "$\\therefore KN=EG=2\\sqrt3$（矩形的对边相等），$\\angle AKE=90^\\circ$",
     "$\\because AN\\perp HK$，$BC\\perp HK$",
     "$\\therefore AN\\parallel BC$（垂直于同一条直线的两条直线平行）",
-    "$\\therefore\\angle KAE=\\angle C=60^\\circ$（两直线平行，内错角相等）",
+    "$\\therefore$ $\\angle KAE=\\angle C=60^\\circ$（两直线平行，内错角相等）",
     "$\\therefore\\angle AEK=90^\\circ-60^\\circ=30^\\circ$",
     "$\\therefore AK=\\dfrac12AE=\\dfrac12\\times2=1$（$30^\\circ$ 角所对的直角边等于斜边的一半）",
-    "$\\therefore AN=AK+KN=1+2\\sqrt3$"
+    "$\\therefore AN=AK+KN=$ $1+2\\sqrt3$"
    ]
   }
  ],
@@ -1192,7 +1192,7 @@
    "title": "求边长",
    "work": [
     "$\\because$ 四边形 $ABCD$ 是矩形",
-    "$\\therefore CD=AB=6$，$\\angle BCD=90^\\circ$，$OC=OD=5$，$BD=2OD=10$（矩形的对边相等，对角线相等且互相平分）",
+    "$\\therefore$ $CD=AB=6$，$\\angle BCD=90^\\circ$，$OC=OD=5$，$BD=2OD=10$（矩形的对边相等，对角线相等且互相平分）",
     "$\\therefore BC=\\sqrt{BD^2-CD^2}=\\sqrt{10^2-6^2}=8$（勾股定理）"
    ]
   },
@@ -1209,9 +1209,9 @@
    "work": [
     "连接 $OP$（图中红色虚线）",
     "$S_{\\triangle OCD}=S_{\\triangle OPD}+S_{\\triangle OPC}$",
-    "$\\therefore12=\\dfrac12OD\\cdot PE+\\dfrac12OC\\cdot PF$",
+    "$\\therefore12=$ $\\dfrac12OD\\cdot PE+\\dfrac12OC\\cdot PF$",
     "把 $OD=OC=5$ 代入，得 $12=\\dfrac52(PE+PF)$",
-    "$\\therefore PE+PF=12\\times\\dfrac25=\\dfrac{24}{5}$"
+    "$\\therefore PE+PF=12\\times\\dfrac25=$ $\\dfrac{24}{5}$"
    ],
    "why": "$PE$、$PF$ 都是垂线段，而且两条垂线段所在的底 $OD$、$OC$ 相等，想到用面积。"
   }
@@ -1317,8 +1317,8 @@
    "work": [
     "连接 $AC$（图中蓝色虚线）、$CB'$（图中红色虚线）",
     "$\\because$ 四边形 $ABCD$ 是菱形",
-    "$\\therefore AD=CD=1$，$AB\\parallel CD$（菱形四边相等，对边平行）",
-    "$\\therefore\\angle D=180^\\circ-120^\\circ=60^\\circ$（两直线平行，同旁内角互补）",
+    "$\\therefore$ $AD=CD=1$，$AB\\parallel CD$（菱形四边相等，对边平行）",
+    "$\\therefore$ $\\angle D=180^\\circ-120^\\circ=60^\\circ$（两直线平行，同旁内角互补）",
     "$\\therefore\\triangle ACD$ 是等边三角形（有一个角是 $60^\\circ$ 的等腰三角形是等边三角形）",
     "$\\because B'$ 是 $AD$ 的中点",
     "$\\therefore CB'\\perp AD$（等腰三角形三线合一），$B'D=\\dfrac12AD=\\dfrac12$",
@@ -1329,7 +1329,7 @@
   {
    "title": "证明 $\\angle B'CF=90^\\circ$",
    "work": [
-    "$\\because AD\\parallel BC$（菱形的对边平行）",
+    "$\\because$ $AD\\parallel BC$（菱形的对边平行）",
     "$\\because CB'\\perp AD$",
     "$\\therefore CB'\\perp BC$（一条直线垂直于两条平行线中的一条，也垂直于另一条）",
     "$\\therefore\\angle B'CF=90^\\circ$"
@@ -1339,7 +1339,7 @@
    "title": "设未知数，列方程",
    "work": [
     "设 $CF=x$ cm，则 $BF=BC-CF=(1-x)$ cm",
-    "$\\therefore B'F=BF=1-x$（折叠前后的线段相等）",
+    "$\\therefore$ $B'F=BF=1-x$（折叠前后的线段相等）",
     "在 $\\mathrm{Rt}\\triangle B'CF$ 中，$CF^2+CB'^2=B'F^2$（勾股定理）",
     "$\\therefore x^2+\\dfrac34=(1-x)^2$",
     "去括号，得 $x^2+\\dfrac34=1-2x+x^2$",
@@ -1540,7 +1540,7 @@
   {
    "title": "算括号里的加法",
    "work": [
-    "$1+\\dfrac{3}{x-2}=\\dfrac{x-2}{x-2}+\\dfrac{3}{x-2}$",
+    "$1+\\dfrac{3}{x-2}$ $=\\dfrac{x-2}{x-2}+\\dfrac{3}{x-2}$",
     "$=\\dfrac{x-2+3}{x-2}$",
     "$=\\dfrac{x+1}{x-2}$"
    ]
@@ -1548,7 +1548,7 @@
   {
    "title": "把除式约分",
    "work": [
-    "$\\dfrac{x^2+2x+1}{x^2-1}=\\dfrac{(x+1)^2}{(x+1)(x-1)}$（完全平方公式，平方差公式）",
+    "$\\dfrac{x^2+2x+1}{x^2-1}$ $=\\dfrac{(x+1)^2}{(x+1)(x-1)}$（完全平方公式，平方差公式）",
     "$=\\dfrac{x+1}{x-1}$（分子、分母约去 $x+1$）"
    ]
   },
@@ -1618,7 +1618,7 @@
   {
    "title": "（1）提公因式",
    "work": [
-    "$3a^2+6a+3=3(a^2+2a+1)$"
+    "$3a^2+6a+3$ $=3(a^2+2a+1)$"
    ]
   },
   {
@@ -1848,7 +1848,7 @@
   {
    "title": "（3）由 $C_2$、$C_1$ 求点 $P$ 的纵坐标",
    "work": [
-    "$\\because PC_2=PC_1$（旋转中心到对应点的距离相等）",
+    "$\\because$ $PC_2=PC_1$（旋转中心到对应点的距离相等）",
     "$\\therefore$ 点 $P$ 在线段 $C_1C_2$ 的垂直平分线上（到线段两端距离相等的点在线段的垂直平分线上）",
     "$C_2(3,2)$、$C_1(3,0)$ 上下对齐，中点是 $(3,1)$，所以垂直平分线是水平直线 $y=1$",
     "$\\therefore$ 设 $P(p,1)$，$p$ 表示点 $P$ 的横坐标"
@@ -1858,7 +1858,7 @@
   {
    "title": "（3）由 $B_2$、$B_1$ 求点 $P$ 的横坐标",
    "work": [
-    "$\\because PB_2=PB_1$，$B_2(1,0)$，$B_1(5,-2)$",
+    "$\\because$ $PB_2=PB_1$，$B_2(1,0)$，$B_1(5,-2)$",
     "$\\therefore(p-1)^2+(1-0)^2=(p-5)^2+(1+2)^2$（勾股定理）",
     "去括号，得 $p^2-2p+1+1=p^2-10p+25+9$",
     "移项、合并，得 $8p=32$",
@@ -2056,7 +2056,7 @@
    "at": [
     [
      2,
-     "$x-20$"
+     "$50-20=30$"
     ]
    ]
   },
@@ -2445,7 +2445,7 @@
   6,
   "坐标是 $(5,5)$ 或 $(3,-5)$ 或 $(-7,5)$"
  ],
- "check": "验 $E_1$：$DE_1$ 与 $CD$ 的夹角在 $\\triangle CDF$ 里是底角。$CD^2=4^2+2^2=20$，$DF^2=2^2+6^2=40$，$CD^2+CF^2=20+20=40=DF^2$，说明 $\\triangle CDF$ 确实是等腰直角三角形。",
+ "check": "用坐标验点 $F$：$CD^2=4^2+2^2=20$，$CF^2=2^2+4^2=20$，$DF^2=2^2+6^2=40$。$CD=CF$，且 $CD^2+CF^2=DF^2$，所以 $\\triangle CDF$ 是等腰直角三角形，$\\angle CDF=45^\\circ$。",
  "pitfalls": [
   "第（2）问只画出一个点 $E$。$45^\\circ$ 角可以在 $CD$ 上方，也可以在 $CD$ 下方，有两个答案。",
   "第（3）问只写一个点 $Q$。题目没有说四个顶点的顺序，要写全三个。"
@@ -2639,7 +2639,7 @@
    "title": "（3）找点 $G$ 所在的直线",
    "work": [
     "取 $AF$ 的中点 $H$，连接 $GH$（图中蓝色虚线）",
-    "$\\because G$ 是 $AE$ 的中点，$H$ 是 $AF$ 的中点",
+    "$\\because$ $G$ 是 $AE$ 的中点，$H$ 是 $AF$ 的中点",
     "$\\therefore GH\\parallel EF$，$GH=\\dfrac12EF=\\dfrac12BD$（三角形的中位线定理）",
     "$\\therefore\\angle AHG=\\angle AFE=30^\\circ$（两直线平行，同位角相等）",
     "$\\because AF=$ $AC+CF=8+15=23$",
@@ -2660,7 +2660,7 @@
     "这时 $GH=\\sqrt{CH^2-CK^2}=\\sqrt{\\dfrac{49}{4}-\\dfrac{49}{16}}=\\dfrac{7\\sqrt3}{4}$（勾股定理），$BD=2GH=\\dfrac{7\\sqrt3}{2}\\approx6.06$",
     "$\\because AB>BC-AC=15-8=7$（三角形两边之差小于第三边）",
     "$\\therefore BD<AB$，点 $D$ 在线段 $AB$ 上，能取到",
-    "$\\therefore CG$ 的最小值是 $\\dfrac74$"
+    "$\\therefore$ $CG$ 的最小值是 $\\dfrac74$"
    ]
   }
  ],
