@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 936.16it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24096.70it/s]
+R2-016: 10 clips, 2 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 1 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+  seed L0: 7 tried, 5 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN R2-016: clips 10 first 2 other seed 8 left 2
+LEFT s 585d3e98 | Cloze. Dion's Stage Scenery. | Close the onstage scenery. / Close the on-stage scenery. | k l oʊ z d iː ɑː n s t eɪ dʒ s iː n ɚ ɹ i | [('dˈiˌɑnz', 4, 'z', 'n', -9.0)] 0.158 []
+LEFT s a5c66d4c | Chen Jie says autumn is the best season in Beijing. | Chen Jie says autumn is the best season in Beijing. | tʃ æ n dʒ ɐ s ɛ z ɑː ɾ ə m ɪ z ð ə b ɛ s t s iː z ə n ɪ n b eɪ dʒ ɪ ŋ | [('ʤjˈɛ', 2, 'ɛ', 'ɐ', -4.6)] 0.0 []

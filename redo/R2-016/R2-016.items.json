@@ -1,0 +1,96 @@
+{
+ "id": "R2-016",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bend",
+   "pos": "",
+   "key": "bend",
+   "text": "bend.",
+   "ps": "bˈɛnd .",
+   "file": "audio/w/bend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hormone",
+   "pos": "n.",
+   "key": "hormone",
+   "text": "hormone.",
+   "ps": "hˈɔɹmˌOn .",
+   "file": "audio/w/hormone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way we learn",
+   "pos": "",
+   "key": "the-way-we-learn",
+   "text": "the way we learn.",
+   "ps": "ðə wˈA wi lˈɜɹn .",
+   "file": "audio/w/the-way-we-learn.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We have a lot in common.",
+   "key": "1422a349",
+   "text": "We have a lot in common.",
+   "file": "audio/s/R2-016/1422a349.opus",
+   "ps": "wˌi hæv ɐ lˈɑt ɪn kˈɑmən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He said books helped him get over his hard time and brought him hope.",
+   "key": "35d40f1f",
+   "text": "He said books helped him get over his hard time and brought him hope.",
+   "file": "audio/s/R2-016/35d40f1f.opus",
+   "ps": "hˌi sˈɛd bˈʊks hˈɛlpt hˌɪm ɡɛt ˈOvəɹ hɪz hˈɑɹd tˈIm ænd bɹˈɔt hˌɪm hˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Dion's Stage Scenery",
+   "key": "585d3e98",
+   "text": "Cloze. Dion's Stage Scenery.",
+   "file": "audio/s/R2-016/585d3e98.opus",
+   "ps": "klˈOz . dˈiˌɑnz stˈAʤ sˈinəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Healthy school lunch Tony has lunch at school.",
+   "key": "7f9ee52d",
+   "text": "Healthy school lunch. Tony has lunch at school.",
+   "file": "audio/s/R2-016/7f9ee52d.opus",
+   "ps": "hˈɛlθi skˈul lˈʌnʧ . tˈOni hæz lˈʌnʧ æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chen Jie says autumn is the best season in Beijing.",
+   "key": "a5c66d4c",
+   "text": "Chen Jie says autumn is the best season in Beijing.",
+   "file": "audio/s/R2-016/a5c66d4c.opus",
+   "ps": "ʧˈən ʤjˈɛ sˈɛz ˈɔTəm ɪz ðə bˈɛst sˈizᵊn ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Sure, I'd love to. When and where shall we meet?",
+   "key": "cadf369a",
+   "text": "A: Sure, I'd love to. When and where shall we meet?",
+   "file": "audio/s/R2-016/cadf369a.opus",
+   "ps": "ˈA : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃˌæl wi mˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I want a better one.",
+   "key": "e97f8185",
+   "text": "\"I want a better one.",
+   "file": "audio/s/R2-016/e97f8185.opus",
+   "ps": "“ ˌI wˈɑnt ɐ bˈɛTəɹ wˈʌn ."
+  }
+ ]
+}
