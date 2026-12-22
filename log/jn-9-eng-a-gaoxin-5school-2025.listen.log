@@ -1,0 +1,8 @@
+jn-9-eng-a-gaoxin-5school-2025: 233 clips, 229 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 1 now pass
+LISTEN jn-9-eng-a-gaoxin-5school-2025: clips 233 first 229 other seed 1 left 3
+LEFT s 8963e2f0 | If any difficulty in obtaining, write to: (Dept. 1), 100 Clerkenwell Rd. London, E.C.1. | If any difficulty in obtaining, write to Department 1-100 Clerkenwell R.D., London, E.C. 1. / If any difficulty in obtaining, write to Department 1-100 Clerkenwell, RD, London, EC 1. | 0.026 []
+LEFT s 50d1a4b0 | Shen Sihao, 31, started doing this in high school. | Shen Se Hao, 31, started doing this in high school. / Shen Sehao, 31, started doing this in high school. | 0.027 []
+LEFT s bdfce9f0 | B: You can take the number 165 bus at the stop across the street. Get off at the fourth stop. Then go along Xinhua Road for 100 meters. And you'll see the zoo on your left. | B, you can take the number 165 bus at the stop across the street. Get off at the fourth stop. Then go along Shinwa Road for 100 meters, and you'll see the zoo on your left. / B. You can take the number 165 bus at the stop across the street. Get off at the fourth stop. Then go along Chinois Road for 100 meters, and you'll see the zoo on your left. | 0.044 []
