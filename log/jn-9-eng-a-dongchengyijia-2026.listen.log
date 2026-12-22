@@ -1,0 +1,24 @@
+jn-9-eng-a-dongchengyijia-2026: 239 clips, 220 pass at once
+  seed 1: 19 tried, 0 now pass
+  seed 2: 19 tried, 0 now pass
+  seed 3: 19 tried, 0 now pass
+LISTEN jn-9-eng-a-dongchengyijia-2026: clips 239 first 220 other seed 0 left 19
+LEFT s 200d6cf7 | Teacher: Mrs. Li . Telephone: one two zero, two four three six eight eight five. | Teacher Mrs. Lee, telephone, 120-243-6885 / Teacher, Mrs. Lee, Telephone, 120-243-6885. | 0.362 []
+LEFT s 49fefbd7 | Play the erhu, guzheng and suona. | Play the Erhu, Gujang, and Swana. / Play the Erhu, Gujang and Swana. | 0.261 []
+LEFT s 9cbbd13c | Teacher: Mr. He . Telephone: one two zero, six two three eight five two six. | Teacher Mr. Ha, telephone, 120-623-8526. / Teacher, Mr. Ha, Telephone, 120-623-8526. | 0.49 []
+LEFT s 0dfb64ac | Teacher: Mrs. Wang . Telephone: one two zero, three five four one two six eight. | Teacher Mrs. Wong, telephone 120-354-1268 / Teacher, Mrs. Wong, Telephone, 120-354-1268. | 0.48 []
+LEFT s ea374ce0 | Teacher: Miss Yang . Telephone: one two zero, one six four three eight five six. | Teacher, Ms. Yang, telephone, 120-164-3856 / Teacher, Ms. Yang, telephone, 120-164-3856. | 0.429 []
+LEFT s 1fc6e3ce | Weiwei: By remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. | Weigh Weigh by remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. / Way, way by remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. | 0.011 []
+LEFT s cbd10a9b | Weiwei: Can common families own these robots? | WeiWei can common families on these robots. / Weiwei can common families on these robots. | 0.034 []
+LEFT s 09e5e0e5 | For his eleventh birthday, Lin was given a gift that would shape his life. | For his 11th birthday, Lean was given a gift that would shape his life. / For his 11th birthday, Lean was given a gift that would shape his life. | 0.02 []
+LEFT s 17c7abe0 | There was just one requirement: Lin would have to promise to study it for at least one year. | There was just one requirement. Lean would have to promise to study it for at least one year. / There was just one requirement. Lean would have to promise to study it for at least one year. | 0.016 []
+LEFT s c75d6895 | To that point Lin had had many hobbies, but none kept his interest for more than a week or two. | To that point, Lean had had many hobbies, but none kept his interest for more than a week or two. / To that point, Lean had had many hobbies, but none kept his interest for more than a week or two. | 0.016 []
+LEFT s c2f39357 | His mum once gave him a bag of stamps to encourage stamp collecting. | His mom once gave him a bag of stamps to encourage stamp collecting. / His mom once gave him a bag of stamps to encourage stamp collecting. | 0.02 []
+LEFT s f5bbdab6 | This time Lin's parents would let him decide. | This time, Lean's parents would let him decide. / This time, Lean's parents would let him decide. | 0.033 []
+LEFT s 755fcdcc | Lin's eyes moved down the noticeboard and stopped at "Photography". | Lean's eyes moved down the notice board and stopped at photography. / Lean's eyes moved down the notice board and stopped at photography. | 0.047 []
+LEFT s 416c3c96 | Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money. | Although Lean's family weren't poor, they weren't rich either, and a camera cost a lot of money. / Although Lean's family weren't poor, they weren't rich either, and a camera cost a lot of money. | 0.017 []
+LEFT s e52d411a | Much to his parents' surprise, Lin kept his promise. | Much to his parents' surprise, Lean kept his promise. / Much to his parents' surprise, Lean kept his promise. | 0.027 []
+LEFT s a80e6bba | Lin got great satisfaction from the pleasure his food brought to others. | Lean got great satisfaction from the pleasure his food brought to others. / Lean got great satisfaction from the pleasure his food brought to others. | 0.02 []
+LEFT s 3cc79f00 | Now Lin is an adult and runs a successful restaurant. | Now Lean is an adult and runs a successful restaurant. / Now Lean is an adult and runs a successful restaurant. | 0.026 []
+LEFT s 2bcfbdc4 | Don't forget to call your mum on her birthday. | Don't forget to call your mom on her birthday. / Don't forget to call your mom on her birthday. | 0.031 []
+LEFT s 96e137cf | I don't dare to cook without my mum's help. | I don't dare to cook without my mom's help. / I don't dare to cook without my mom's help. | 0.036 []
