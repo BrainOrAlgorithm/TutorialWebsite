@@ -1735,12 +1735,12 @@ window.JINAN_PAPERS.push({
                   {
                     "color": "#1f2937",
                     "style": "solid",
-                    "label": "货车 $OM$：$y_1=60x\\ (0\\le x\\le4)$；轿车 $AN$：$y_2=110x-90\\ \\left(\\dfrac{9}{11}\\le x\\le3\\right)$"
+                    "label": "货车 $OM$：$y_1=60x$；轿车 $AN$：$y_2=110x-90$"
                   },
                   {
                     "color": "#e11d48",
                     "style": "dash",
-                    "label": "交点 $P(1.8,\\ 108)$：货车出发 $1.8$ h 后两车离西昌都是 $108$ km"
+                    "label": "交点 $P(1.8,\\ 108)$：货车出发 $1.8$ 小时后，两车离西昌都是 $108$ km"
                   }
                 ]
               }

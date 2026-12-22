@@ -128,7 +128,7 @@
     ["题目|the last paragraph","就是这一句",18,"go to the AI restaurant","最后一段只有这一句，讲的是人们来到这家 AI 餐厅吃饭。所以答案要和“来餐厅的人”有关。","最后一段","来到这家 AI 餐厅"],
     ["C|more popular than before","意思一致",18,"more and more people","more and more people 是“越来越多的人”。来的人越来越多，说明这家餐厅比以前更受欢迎。","比以前更受欢迎","越来越多的人"],
     ["C|more popular than before","也说明受欢迎",18,"from faraway","这些人是从远处来的。路远也愿意来，也说明这家餐厅很受欢迎。","比以前更受欢迎","从远处"] ],
-  l: "来的人越来越多，还是从远处来的，说明餐厅更受欢迎了，所以选 C。",
+  l: "来的人越来越多，又是从远处来的，说明餐厅更受欢迎了，所以选 C。",
   w: {
     A: "付款的方式是第 2 段讲的，最后一段没有说到付款。",
     B: "最后一段说来的人越来越多（more and more people），没有说这样的餐厅会变少。",
@@ -303,7 +303,7 @@
   m: [
     ["C|many things","后面在举例",5,"For example","下一句用 For example（例如）开头，开始举例子。所以这一空要先说“可以做很多事情”，后面再一件一件地说。","很多事情","例如"],
     ["C|many things","其中的一件",5,"help patients sign up to see doctors","帮病人挂号看医生，是后面说的第一件事。接下来还有带路、转告医生的话、取药、和病人聊天，加起来就是很多事情。","很多事情","帮病人挂号看医生"],
-    ["C|Patient companions","后面用它代替",5,"they","下一句的 they（他们），指的就是 Patient companions（陪诊师）。一段的开头先说清楚是谁，后面再用“他们”。","陪诊师","他们"] ],
+    ["C|Patient companions","后面换成“他们”",5,"they","下一句的 they（他们），指的就是 Patient companions（陪诊师）。一段的开头先说清楚是谁，后面再用“他们”。","陪诊师","他们"] ],
   l: "后面列的都是陪诊师能做的事，所以填 C：陪诊师可以做很多事情。",
   w: {
     A: "后面说的是 they（他们）能做的事，不是李忠琴一个人的事。它填在第 3 段的第 43 空。",
@@ -320,7 +320,7 @@
   z: "李忠琴就是其中之一",
   m: [
     ["A|one of them","指的是",10,"27 people","one of them 是“他们中的一个”。them（他们）指的是上一句里的 27 people（27 人）。","其中之一","27 人"],
-    ["A|Li Zhongqin","后面用它代替",12,"She","下一句的 She（她）不能突然出现，前面要先说出她是谁。She 指的就是 Li Zhongqin（李忠琴）。","李忠琴","她"],
+    ["A|Li Zhongqin","后面换成“她”",12,"She","下一句的 She（她）不能突然出现，前面要先说出她是谁。She 指的就是 Li Zhongqin（李忠琴）。","李忠琴","她"],
     ["A|Li Zhongqin","就是这个人",14,"Li","再往后写着 Li says（李忠琴说）。这也说明，前面已经介绍过这位姓李的人。","李忠琴","李忠琴"] ],
   l: "前面有 27 个人，后面有 She（她）和 Li（李忠琴），所以填 A：李忠琴就是其中之一。",
   w: {
@@ -339,7 +339,7 @@
   m: [
     ["E|Others","固定搭配",15,"Some","上一句用 Some（有些）开头，接着就可以用 Others（另一些人）。Some … Others … 常常一起用：有些……，另一些……。","另一些人","有些"],
     ["E|don't know how to use machines","都是老人的难处",15,"can't walk well","上一句说，有些老人腿脚不便，这是一种难处。本句接着说另一种难处：不会用机器。","不知道怎么使用机器","腿脚不便"],
-    ["E|what to do","有人陪就好了",17,"don't get lost or waste time","下一句说，有李忠琴陪着，they（他们）就不会迷路，也不会浪费时间。they 指这些老人。可见没人陪的时候，他们不知道该做什么。","该做什么","不会迷路，也不会浪费时间"] ],
+    ["E|what to do","有人陪就好了",17,"don't get lost or waste time","下一句说，有李忠琴陪着，they（他们）就不会迷路，也不会浪费时间。they 指这些老人。不知道该做什么，才会浪费时间，所以需要人陪。","该做什么","不会迷路，也不会浪费时间"] ],
   l: "上一句说“有些老人”，这里接着说“另一些老人”，讲的都是难处，所以填 E。",
   w: {
     A: "李忠琴正在讲她帮助的老人，这里不会再介绍她是谁。它填在这一段的第 43 空。",
@@ -480,7 +480,7 @@
   l: "吹糖人是她开始做的一行，所以选 took up（开始从事）。",
   r: "took up 是谓语动词，主语是 She，指刘萍。fifteen years ago 是“十五年前”，用一般过去时。take 的过去式是 took，要单独记。",
   w: {
-    A: ["v. phr.","get up early 早起","She got up early and went to her sugar store.","她很早就{起床}，去了自己的糖人店。","get up 是“起床”，后面不能直接接吹糖人这件事。"],
+    A: ["v. phr.","get up early 早起","She got up early and went to her store.","她很早就{起床}，去了自己的店。","get up 是“起床”，后面不能直接接吹糖人这件事。"],
     B: ["v. phr.","take up doing sth. 开始从事某事","My father took up painting after he left the factory.","爸爸离开工厂以后，{开始从事}绘画。","“开始从事吹糖人”，意思通顺，后面的 blowing（吹）也用了 ing。"],
     C: ["v. phr.","cut up the vegetables 把蔬菜切碎","Mum cut up the apples and put them in a bowl.","妈妈把苹果{切碎}，放进碗里。","cut up 后面接能切的东西，吹糖人是一件事，不能切。"],
     D: ["v. phr.","use up the money 把钱用完","We used up all the sugar before lunch.","午饭前，我们把糖都{用完}了。","use up 后面接钱、时间这样会用完的东西，吹糖人这件事不能“用完”。"] },
@@ -533,7 +533,7 @@
   z: "离开",
   m: [
     ["____","搬到了别的地方",10,"moved to Harbin","下一句说，他们搬到了哈尔滨。搬到别的城市去住，就是离开了家乡。","","搬到哈尔滨"],
-    ["her family","后面用它代替",10,"They","They（他们）指的是本句的 her family（家人）。决定离开的和搬走的，是同一家人。","家人","他们"] ],
+    ["her family","后面换成“他们”",10,"They","They（他们）指的是本句的 her family（家人）。决定离开的和搬走的，是同一家人。","家人","他们"] ],
   l: "一家人搬到了哈尔滨，就是离开了家乡鹤岗，所以选 leave（离开）。",
   r: "leave 是动词，前面是 decided to（决定做）。to 后面的动词用原形，所以是 leave，不用过去式 left。",
   w: {
@@ -566,7 +566,7 @@
   r: "still 是副词，放在动词 had（有）前面，说明这个梦想一直都在，没有变。",
   w: {
     A: ["adv.","hardly ever 几乎从不；本身是否定，不再加 not","She could hardly believe that the rabbit was made of sugar.","她{几乎不}敢相信那只兔子是用糖做的。","“几乎没有这个梦想”，和下一句她当了爷爷的学生接不上。"],
-    B: ["adv.","Have you ever …? 你曾经……吗？","Have you ever seen a sugar figure before?","你以前{曾经}见过糖人吗？","ever 多用在问句里，这里是一句普通的话，放进去不合适。"],
+    B: ["adv.","Have you ever …? 你曾经……吗？","Have you ever seen anyone make a sugar figure?","你{曾经}见过别人做糖人吗？","ever 多用在问句里，这里是一句普通的话，放进去不合适。"],
     C: ["adv.","never give up 从不放弃","My grandfather never stopped learning new things.","爷爷{从不}停止学习新东西。","“从不怀有这个梦想”，和下一句她当了爷爷的学生接不上。"],
     D: ["adv.","still remember 仍然记得","He is over eighty, but he still makes sugar figures.","他八十多岁了，但{仍然}在做糖人。","爷爷想让她进工厂，她的梦想仍然没变，和 but（但）对得上。"] },
   k: "副词辨析：看 but 前后",
@@ -593,7 +593,7 @@
   l: "人们在那里买糖人，那里就是商店，所以选 stores（商店）。",
   r: "stores 是可数名词 store 的复数，作 opened（开）的宾语。前面有 three（三），不止一家，所以要加 s。",
   w: {
-    A: ["n.","a clothes store 服装店","There are two sugar stores near my home.","我家附近有两家糖人{商店}。","和下一句的 buy（买）对得上，商店才能买东西。"],
+    A: ["n.","a clothes store 服装店","There are three stores on this street.","这条街上有三家{商店}。","和下一句的 buy（买）对得上，去商店就能买东西。"],
     B: ["n.","after school 放学后","The two schools are both next to the park.","这两所{学校}都在公园旁边。","学校不是买糖人的地方。第 4 段说她去学校，是去教学生，不是开学校。"],
     C: ["n.","in the park 在公园里","Many old people sing and dance in the parks.","许多老人在{公园}里唱歌跳舞。","公园是休息、玩的地方，她开的是能买到糖人的地方。"],
     D: ["n.","work in a bank 在银行工作","The banks in our city open at nine.","我们市里的{银行}九点开门。","银行是存钱、取钱的地方，不卖糖人。"] },

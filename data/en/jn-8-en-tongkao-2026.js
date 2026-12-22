@@ -18,7 +18,7 @@
   ask: "问的是：Molly 让弟弟 Sam 去摘哪种苹果。先找 Molly 对 Sam 说的话，再看苹果的大小、味道，还有树是新是老。",
   m: [
     ["题目|pick","就是这个动作",5,"pick apples","Molly 对 Sam 说：去那边摘苹果吧。题目问的就是 Molly 说的这件事。","摘","摘苹果"],
-    ["5|over there","指的是",6,"old apple tree","over there 是“那边”。下一句说 Molly 用手指着一棵 old apple tree（老苹果树），“那边”就是这棵树。","那边","老苹果树"],
+    ["5|over there","指的是",6,"old apple tree","over there 是“那边”。下一句说，Molly 指着一棵 old apple tree（老苹果树）。“那边”就是这棵树那里。","那边","老苹果树"],
     ["B|Small and sour apples","就是这个词",6,"small and sour apples","这棵老树上结的是 small and sour apples（又小又酸的苹果）。B 选项的大小、味道和树，三样都对得上。","又小又酸的苹果","又小又酸的苹果"] ],
   l: "Molly 指着的是一棵老树，树上的苹果又小又酸，所以选 B。",
   w: {
@@ -67,8 +67,8 @@
   l: "计划外的酸苹果，让苹果酱特别好吃。美好的事有时是计划之外的，所以选 C。",
   w: {
     A: "原文只在最后说了 We will win together（我们会一起赢的）。爸爸讲的道理是意外的惊喜，不是团队合作。",
-    B: "原文说的是 mistakes（错误）会变成惊喜，没有说完美的东西带来好运。",
-    C: "和爸爸说的 not go as planned（不按计划进行）、good surprises（美好的惊喜）都对得上。",
+    B: "原文说的是 mistakes（错误）有时会变成美好的惊喜，没有说完美的东西带来好运。",
+    C: "和爸爸说的 may not go as planned（不一定会按计划进行）、good surprises（美好的惊喜）都对得上。",
     D: "原文没有说新的想法从哪里来。爸爸说的是事情不一定会按计划进行（may not go as planned）。" },
   k: "推断道理：看结尾爸爸的话",
   e: "容易错选 A，因为最后有 together（一起），但爸爸讲的道理是错误也能变成惊喜。" },
@@ -121,7 +121,7 @@
     ["题目|grape juice","含糖量是",14,"12 teaspoons","一份葡萄汁里有 12 茶匙糖，是第 3 栏里最多的。每天多喝葡萄汁，吃进去的糖就很多。","葡萄汁","12 茶匙"],
     ["题目|What may happen to you","就看这一栏",15,"What does sugar do to our body","题目问身体可能会怎么样。第 4 栏的标题问的正是糖对身体有什么影响，答案就在这一栏里。","你可能会怎么样","糖对我们的身体有什么影响"],
     ["B|tooth problems","说的是同一件事",16,"holes in our teeth","holes in our teeth 是“牙齿出现蛀洞”。teeth 是 tooth（牙齿）的复数。牙齿有了洞，就是牙齿出了问题。","牙齿问题","牙齿出现蛀洞"] ],
-  l: "葡萄汁含糖很多，糖多了牙齿会出现蛀洞，也就是牙齿问题，所以选 B。",
+  l: "葡萄汁含糖很多，糖多了牙齿可能会出现蛀洞，也就是牙齿问题，所以选 B。",
   w: {
     A: "原文说的是 getting fat（变胖），和“变得更瘦”正好相反。",
     B: "和第 4 栏的 holes in our teeth（牙齿出现蛀洞）对得上。",
@@ -320,7 +320,7 @@
   w: {
     A: "“我们真的无能为力”是没有办法。下一句却说交流很容易，意思相反。",
     B: "古诗和这一段讲的语言没有关系。它填在第 4 段的第 45 空。",
-    C: "雨水和热量和语言没有关系。它填在第 3 段的第 44 空。",
+    C: "这一段讲的是语言，雨水和热量跟语言没有关系。它填在第 3 段的第 44 空。",
     D: "这一段讲的是语言，不是食物。它填在第 3 段的第 43 空。",
     E: "前面接“听懂方言很难”，后面接“交流很容易”，两边都连得上。",
     F: "his（他的）在前面找不到是谁。一个人学会了汉语，也不能让各地的人都交流方便。",
@@ -432,7 +432,7 @@
   m: [
     ["D|watching","就是这个动作",7,"watch","Nick 说：如果我们看（watch）它。可见 Tina 建议的是一样用来“看”的东西。","看","看"],
     ["D|video","下一句用它代替",7,"it","Nick 说的 it（它），指的就是 Tina 说的 video（视频）。","视频","视频"],
-    ["____","提出另一个建议",7,"Let's play some party games","Nick 觉得看视频会让人无聊，就说玩些派对游戏吧。可见 Tina 说的也是派对上可以做的事。","","我们玩些派对游戏吧"] ],
+    ["____","提出另一个建议",7,"Let's play some party games","Nick 觉得看视频会让很多人无聊，就说玩些派对游戏吧。可见 Tina 说的也是派对上可以做的事。","","我们玩些派对游戏吧"] ],
   l: "能看的、又能用 it 代替的，是视频，所以 Tina 说的是“看个视频怎么样”，选 D。",
   w: {
     A: "歌是用来唱的，不能说 watch（看）。",
@@ -466,7 +466,7 @@
   w: {
     A: ["adv.","be still doing sth. 仍然在做某事","My brother was still asleep when I got up this morning.","今天早上我起床时，弟弟{仍然}在睡觉。","这么晚了妈妈仍然躺在床上，和“很晚才到家”“非常难受”都连得上。"],
     B: ["adv.","only one 只有一个","There was only one egg left on the kitchen table.","厨房的桌子上{只}剩一个鸡蛋了。","“妈妈只躺在床上”，前后都没有说到别的地方，“只”字用不上。"],
-    C: ["adv.","not even 甚至不；even if 即使","She was very tired, but she even made a cake for us.","她很累，但她{甚至}还给我们做了一个蛋糕。","“甚至躺在床上”，前面要先有一件程度轻一点的事，这里没有。"],
+    C: ["adv.","not even 甚至不；even if 即使","My little sister can even cook noodles by herself now.","我妹妹现在{甚至}能自己煮面条了。","“甚至躺在床上”，前面要先有一件程度轻一点的事，这里没有。"],
     D: ["adv.","almost every day 几乎每天","It was almost ten when my father came home from work.","爸爸下班回到家时，{差不多}十点了。","“几乎躺在床上”说不通，人不是在床上，就是不在床上。"] },
   k: "副词辨析：样子一直没有变",
   e: "容易错选 C，因为 even（甚至）也表示没想到，但前面没有程度轻一点的事来作比较。" },
@@ -582,7 +582,7 @@
   w: {
     A: ["n.","make an excuse 找借口","He made an excuse and left the party early.","他找了个{借口}，早早离开了聚会。","“找个借口去见朋友”，和她不想做家务的心情一致。"],
     B: ["n.","tell a joke 讲笑话","My uncle told a joke and we all laughed.","叔叔讲了个{笑话}，我们都笑了。","见朋友不需要先找一个笑话，和做家务也没有关系。"],
-    C: ["n.","for example 例如","Let me give you an example of a healthy meal.","我来给你举一个健康饮食的{例子}。","“找个例子去见朋友”，意思说不通。"],
+    C: ["n.","for example 例如","Let me give you an example of a healthy meal.","我来给你举一个健康餐的{例子}。","“找个例子去见朋友”，意思说不通。"],
     D: ["n.","ask a question 问问题","My little sister asked me a question about the moon.","妹妹问了我一个关于月亮的{问题}。","“找个问题去见朋友”，意思说不通。"] },
   k: "名词辨析：不想做家务，找借口",
   e: "容易不认识 excuse。它常见的是 Excuse me（打扰一下），在这里是名词“借口”。" },
@@ -624,7 +624,7 @@
   r: "make 是动词。前面有 can（能），后面的动词用原形，所以不加 s，也不变成 made。",
   w: {
     A: ["v.","decide to do sth. 决定做某事","I can't decide what to cook for dinner.","我{决定}不了晚饭做什么。","“我们能决定它”，和前面的“一切都会好起来”连不上。"],
-    B: ["v.","make it 成功；挺过去","We can make it if we help each other.","只要互相帮助，我们就能{挺过去}。","make it 是“挺过去”，和“一切都会好起来”意思一致。"],
+    B: ["v.","make it 成功；挺过去；make breakfast 做早饭","I can make breakfast for my family on Sundays.","星期天我能给家人{做}早饭。","make it 是“挺过去”，和“一切都会好起来”意思一致。"],
     C: ["v.","forget to do sth. 忘记去做某事","Never forget to say thank you to your parents.","永远不要{忘记}对父母说谢谢。","家里的困难还在，忘记它不能让一切好起来。"],
     D: ["v.","understand each other 互相理解","Now I understand how hard my parents work.","现在我{理解}了父母工作有多辛苦。","“我们能理解它”，不是在鼓励爸爸，和前面连不上。"] },
   k: "固定搭配：make it 挺过去",
@@ -772,7 +772,7 @@
     ["in the past","前后对比",18,"now","空格前面说 in the past（过去），空格后面说 now（现在）。这句话在拿过去和现在作比较。","过去","现在"],
     ["simple and happy","前后不一样",18,"changed a lot","过去的生活简单而快乐，现在变了很多。前后的情况不一样了，中间要用“但”。","简单而快乐","变了很多"],
     ["____","开头也这样说",2,"the life in the past was better than it is now","第 1 段就说，过去的生活比现在更好。可见 White 先生觉得，现在的变化让生活不如过去。","","过去的生活比现在更好"] ],
-  l: "过去简单快乐，现在变了很多，前后意思相反，所以填 but（但）。",
+  l: "过去的生活简单而快乐，现在变了很多，前后情况不一样，所以填 but（但）。",
   r: "but 是并列连词，连接前后两个完整的句子，表示后面的情况和前面不一样。",
   k: "连词 but：前后情况不一样",
   e: "容易填 and，但 and 只是把两件事连起来，说不出过去和现在的不同。" },
@@ -809,7 +809,7 @@ zw: {
   "sec-reading-c|2|industry": "业",
   "sec-reading-c|3|make history": "创造了历史",
   "sec-reading-c|3|by doing": "卖出了",
-  "sec-reading-c|4|million": "150 万",
+  "sec-reading-c|4|million": "",
   "sec-reading-c|5|sell": "售出",
   "sec-reading-c|6|trip": "之旅",
   "sec-reading-c|6|exciting": "激动人心",
@@ -878,7 +878,7 @@ zw: {
   "sec-cloze|17|different": "不一样",
   "sec-cloze|18|bring a smile to one's face": "让爸爸脸上露出笑容",
   "sec-cloze|19|whatever": "无论",
-  "sec-cloze|23|smile at": "相视而笑",
+  "sec-cloze|23|smile at": "笑",
   "sec-fill|2|than": "比#1",
   "sec-fill|3|be full of": "到处都是",
   "sec-fill|6|so ... that ...": "以致",

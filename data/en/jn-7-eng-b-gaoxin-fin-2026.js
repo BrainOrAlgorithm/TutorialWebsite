@@ -127,7 +127,7 @@
   ask: "问的是：整篇短文主要在讲什么。不能只看某一句，要看三段话合起来都在说什么。",
   m: [
     ["C|the Smart Panda Bus","第 1 段介绍它",6,"Smart Panda Bus","第 1 段说了这种车的样子、长度、名字，还说它使用人工智能。这些都在介绍智能熊猫公交车。","智能熊猫公交车","智能熊猫公交车"],
-    ["C|What","第 2 段也在说",12,"When you get on the bus","第 2 段从上车开始说，讲了车上有刷卡的机器、机器人，还有卖食物和饮料的机器。这还是在介绍它是什么样的车。","什么","当你上车时"],
+    ["C|What","第 2 段也在说",12,"When you get on the bus","第 2 段从上车开始说，讲了车上有刷卡的机器、机器人，还有卖食物和饮料的机器。这还是在介绍智能熊猫公交车。","什么","当你上车时"],
     ["C|What","第 3 段也在说",19,"can take the bus","第 3 段说哪些城市的人们可以坐这种车。三段话合起来，都在告诉大家这是一种什么车。","什么","可以乘坐这种公交车"] ],
   l: "三段话都在介绍智能熊猫公交车是什么样的车，所以选 C。",
   w: {
@@ -155,7 +155,7 @@
   m: [
     ["题目|discover","后面又用到它",16,"discovered over 350 caves","第 4 段说他 discovered 350 多个洞穴。洞穴本来就在那里，他走到那里才找到，所以这个词是“发现”。","discover","发现了 350 多个洞穴"],
     ["题目|discover","后面又用到它",17,"discovered the Yangtze River's headwaters","再后面一句说到长江的源头。源头也是本来就有的，要去找才能找到。这也说明它的意思是“发现”。","discover","发现了长江的源头"],
-    ["C|find out","放回原句试一试",12,"let his son go out","第 3 段说，父亲让儿子走出家门，去 discover 这个世界。换成 find out（发现），就是去发现这个世界，意思通顺。","发现","让儿子走出家门"] ],
+    ["C|find out","放回原句试一试",12,"the world","第 3 段说，父亲让儿子走出家门，去 discover 后面的 the world（这个世界）。换成 find out（发现），就是“发现这个世界”，意思通顺。","发现","这个世界"] ],
   l: "洞穴和源头都是找到、发现的东西，所以 discover 的意思是“发现”，选 C。",
   w: {
     A: "原句里 discover 前面已经有 go out（出去）了，不会再说一遍。",
@@ -227,7 +227,7 @@
   m: [
     ["题目|July and August","就是这两个月",8,"July and August","第 3 段最后一句也写着七月和八月，题目问的就是这一句。","七月和八月","七月和八月"],
     ["题目|get bad grades","就是这件事",8,"get bad grades","这一句说学生们常常考得很差（get bad grades），和题目用的词一样。","考得很差","考得很差"],
-    ["B|the weather is very hot","意思相同",8,"Very hot weather","这一句的 makes 是“使、让”。是谁让学生考得差？是 makes 前面的 Very hot weather（非常炎热的天气）。这就是原因。","天气非常炎热","非常炎热的天气"] ],
+    ["B|the weather is very hot","意思相同",8,"Very hot weather","这一句的 makes 是“使、让”。是什么让学生考得差？是 makes 前面的 Very hot weather（非常炎热的天气）。这就是原因。","天气非常炎热","非常炎热的天气"] ],
   l: "非常炎热的天气使学生考得很差，所以原因是天气非常炎热，选 B。",
   w: {
     A: "原文说大风来的时候学生的 IQ（智商）非常高。智商高不会让人考得差。",
@@ -256,7 +256,7 @@
     ["2|health","第 2 段讲它",4,"health problems","第 1 段说，天气影响三样东西：健康、智力和情绪。第 2 段就讲第一样，天气给人带来的健康问题。","健康","健康问题"],
     ["2|intelligence","第 3 段讲它",6,"intelligence","第 3 段第一句说，天气还会影响 intelligence（智力）。这是第二样。","智力","智力"],
     ["2|feelings","第 4 段讲它",9,"feelings","第 4 段第一句说，天气对人们的 feelings（情绪）也有很大的影响。这是第三样。","情绪","情绪"],
-    ["1|feel different","第 5 段说回来",15,"feeling good, tired or unhappy","第 5 段不讲新的一样了。它问读者今天感觉怎么样，又说回到开头讲的“天气让人有不同的感受”。","有不同的感受","感觉很好、很累，还是不开心"] ],
+    ["1|feel different","第 5 段说回来",15,"feeling good, tired or unhappy","第 5 段没有再讲第四样东西。这一段问读者今天感觉怎么样，又说回到开头讲的“天气让人有不同的感受”。","有不同的感受","感觉很好、很累，还是不开心"] ],
   l: "第 1 段先总的说，第 2、3、4 段分开讲三样，第 5 段收尾。图里应该是 ① 在上，②③④ 并排在中间，⑤ 在下，所以选 B。",
   w: {
     A: "这个图把 ⑤ 和 ②③④ 并排放。可是第 5 段没有讲第四样东西，它是全文的收尾。",
@@ -372,7 +372,7 @@
   z: "有什么可以帮您的吗",
   m: [
     ["____","下一句的回答",2,"Yes, please","下一句客人说 Yes, please（好的，麻烦了）。别人问你要不要帮忙，你需要帮忙，才会这样回答。","","好的，麻烦了"],
-    ["B|help","要帮的就是这件事",2,"I'm looking for something to eat for lunch","客人接着说，他在找点午饭吃的东西。这就是他需要帮忙的事。","帮您","我在找点午饭吃的东西"] ],
+    ["B|help you","要帮的就是这件事",2,"I'm looking for something to eat for lunch","客人接着说，他在找点午饭吃的东西。这就是他需要帮忙的事。","帮您","我在找点午饭吃的东西"] ],
   l: "客人回答“好的，麻烦了”，说明店员问的是要不要帮忙，所以选 B。",
   w: {
     A: "问名字，要回答自己叫什么，不能回答 Yes, please（好的，麻烦了）。",
@@ -413,7 +413,7 @@
   ask: "这一空是客人 B 问的问题。看店员 A 在下一句怎样回答：先说了 Yes（是的），再说水怎么样。",
   z: "水是免费的吗",
   m: [
-    ["____","下一句的回答",7,"Yes","下一句用 Yes（是的）开头。用 Is、Do、Can 开头的问句，才能用 Yes 来回答。","","是的"],
+    ["____","下一句的回答",7,"Yes","下一句用 Yes（是的）开头。用 Is、Do、Can 这类词开头的问句，可以用 Yes 来回答。用 What 开头的问句，不能用 Yes 来回答。","","是的"],
     ["B|the water free","就是这个说法",7,"the water is free","店员接着说 the water is free（水是免费的）。B 选项问的就是水是不是免费的。","水是免费的","水是免费的"],
     ["7|the water is free","后面在解释",7,"don't need to pay for it","free 在这里是“免费的”。后面马上解释说，不需要为它付钱。it（它）指的是水。","水是免费的","不需要为它付钱"] ],
   l: "店员回答“是的，水是免费的”，所以客人问的是“水是免费的吗”，选 B。",
@@ -435,7 +435,7 @@
     A: "“待会儿见”是告别的话。别人告别，不会回答 You're welcome（不客气）。",
     B: "“不客气”是店员在下一句说的话，要等客人先道谢才能说。",
     C: "客人说“非常感谢”，店员说“不客气”，正好对上。",
-    D: "“祝你今天愉快”是祝福的话，要回答谢谢，不会回答 You're welcome（不客气）。" },
+    D: "“祝你今天愉快”是祝福的话，一般回答谢谢，不会回答 You're welcome（不客气）。" },
   k: "补全对话：道谢和回答",
   e: "容易错选 B，因为下一句也有 You're welcome（不客气），但那是店员的回答，客人要先说谢谢。" },
 "51": {
@@ -518,7 +518,7 @@
   r: "why 放在 that's 后面，后面跟着一个完整的句子。that's why 是固定说法，意思是“那就是……的原因”，why 不用变形。",
   w: {
     A: ["adv.","That's when… 那就是……的时候","Summer is when we visit my uncle's farm.","夏天是我们去叔叔农场的{时候}。","“那就是……的时候”说的是时间。上一句说的是有很多钱，不是时间。"],
-    B: ["adv.","That's how… 那就是……的方法","That's how he learned to grow vegetables.","那就是他学会种菜的{方法}。","“那就是……的方法”说的是怎样做。这里说的是父亲为什么认为他富有。"],
+    B: ["adv.","That's how… 那就是……的方式","That's how he learned to grow vegetables.","那就是他学会种菜的{方式}。","“那就是……的方式”说的是怎样做。这里说的是父亲为什么认为他富有。"],
     C: ["adv.","That's why… 那就是……的原因","It rained hard, and that's why we stayed at home.","雨下得很大，那就是我们待在家里的{原因}。","前面有很多钱是原因，后面父亲认为他富有是结果，正好用 that's why。"],
     D: ["conj.","That's because… 那是因为……","He is happy because he has many good friends.","他很快乐，{因为}他有许多好朋友。","that's because 后面要接原因，可是“父亲认为他富有”是结果，放反了。"] },
   k: "that's why 后面接结果",
@@ -533,7 +533,7 @@
   w: {
     A: ["v.","think about 考虑；think of 想到","I thought the old man was lonely at first.","起初我{以为}这位老人很孤独。","上一句已经说了 thought（以为）。这里再说“以为”，看不出后来有什么不一样。"],
     B: ["v.","understand sb. 理解某人","After our talk, I finally understood my father's words.","谈话以后，我终于{明白}了父亲的话。","后来明白了真正的原因，和上一句的“起初以为”正好不一样。"],
-    C: ["v.","mistake A for B 把 A 误认成 B","I mistook the stranger for my uncle.","我把那个陌生人{误认成}了我叔叔。","误解是弄错了。后面说的是真正的原因，作者是弄对了，意思相反。"],
+    C: ["v.","mistake A for B 把 A 误认成 B","I mistook the stranger for my uncle.","我把那个陌生人{误认}成了我叔叔。","误解是弄错了。后面说的是真正的原因，作者是弄对了，意思相反。"],
     D: ["v.","remember to do sth. 记得去做某事","She remembered my birthday and gave me a book.","她{记得}我的生日，还送了我一本书。","记得说的是以前就知道的事。作者起初想错了原因，说明以前并不知道。"] },
   k: "动词辨析：看 But later",
   e: "容易错选 D，因为后面的段落有 remember（想起），但这里是第一次弄明白，不是想起以前知道的事。" },
@@ -605,7 +605,7 @@
   r: "life 是名词，放在 taking over（占据）后面，是被占据的东西。前面的 your 是“你的”，说的是你一个人的生活，所以用单数。",
   w: {
     A: ["n.","at the age of… 在……岁时","At your age, I walked to school every day.","我像你这个{年龄}的时候，每天走路上学。","工作不能占据一个人的年龄，意思说不通。"],
-    B: ["n.","a big family 一个大家庭","I often have dinner with my family at home.","我常常在家和{家人}一起吃晚饭。","原文说的是有没有时间享受快乐，没有说到家庭。"],
+    B: ["n.","a big family 一个大家庭","My uncle has a big family with four children.","叔叔有一个大{家庭}，有四个孩子。","原文说的是有没有时间享受快乐，没有说到家庭。"],
     C: ["n.","in trouble 有麻烦","The heavy rain brought farmers a lot of trouble.","大雨给农民带来了许多{麻烦}。","“工作占据你的麻烦”，意思说不通。"],
     D: ["n.","enjoy life 享受生活","My grandfather lives a simple life in the village.","爷爷在村子里过着简单的{生活}。","工作占据了生活，就没有时间享受快乐了，和全文说的一致。"] },
   k: "名词辨析：全文都在说 life",
@@ -620,7 +620,7 @@
   w: {
     A: ["n.","learn a lesson 得到教训、懂得道理","I learned an important lesson from my father's friend.","我从父亲的朋友那里学到了一个重要的{道理}。","“忘记了这个道理”，指的就是第 3 段的“富有并不只关乎金钱”。"],
     B: ["n.","tell a story 讲故事","The old man told us a story about his childhood.","老人给我们讲了一个关于他童年的{故事}。","作者忘记的是自己懂得的道理，所以后来只忙着赚钱，不是忘了一个故事。"],
-    C: ["n.","as a result 结果；the result of… ……的结果","We were happy with the result of the game.","我们对比赛的{结果}很满意。","前面没有说到什么事情的结果，说的是一个道理。"],
+    C: ["n.","as a result 因此；the result of… ……的结果","We were happy with the result of the game.","我们对比赛的{结果}很满意。","前面没有说到什么事情的结果，说的是一个道理。"],
     D: ["n.","send a message 发消息","I got a message from my old friend last night.","昨晚我收到了老朋友的一条{消息}。","消息是别人发来的。这里说的是作者自己懂得的道理。"] },
   k: "名词辨析：看 this 指什么",
   e: "容易错选 B，因为前面讲了 Bernie 的故事，但作者忘记的是从中懂得的道理。" },
@@ -785,7 +785,7 @@ zw: {
   "sec-1-g2|13|start to do sth": "开始",
   "sec-1-g2|15|over": "多",
   "sec-1-g2|16|thousands of": "数千",
-  "sec-1-g2|22|while": "在旅途中",
+  "sec-1-g2|22|while": "在",
   "sec-1-g2|22|still": "仍",
   "sec-1-g3|1|make sb do sth": "让",
   "sec-1-g3|4|during": "在",

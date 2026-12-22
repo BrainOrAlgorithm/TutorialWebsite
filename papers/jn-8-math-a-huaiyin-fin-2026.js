@@ -56,7 +56,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "因为符号",
+              "text": "所以符号",
               "visual": "math8a-hy-fin26-q1-a"
             },
             {
@@ -80,7 +80,6 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "C",
             "answerCheck": "agree",
-            "stemIssue": "选项 A 的文字写作“因为符号”，但所配图片是“上面一个点、下面两个点”的 ∴，这是“所以”符号（“因为”符号是上面两个点、下面一个点的 ∵）。∴ 和 ∵ 都不是中心对称图形，所以答案仍是 C，不受影响。",
             "knowledge": [
               {
                 "name": "中心对称图形",
@@ -643,22 +642,22 @@ window.JINAN_PAPERS.push({
             "options": [
               {
                 "key": "A",
-                "correct": false,
+                "correct": true,
                 "reason": "这句话是真命题，是课本上的基本事实。"
               },
               {
                 "key": "B",
-                "correct": true,
+                "correct": false,
                 "reason": "这句话是假命题。两边同乘负数 $-2$，不等号要变方向，正确的结论是 $-2a<-2b$。"
               },
               {
                 "key": "C",
-                "correct": false,
+                "correct": true,
                 "reason": "这句话是真命题。左右两边的图形能完全重合，两条平分线一样长。"
               },
               {
                 "key": "D",
-                "correct": false,
+                "correct": true,
                 "reason": "这句话是真命题。不管 $60^\\circ$ 的角在哪里，另外两个角也都是 $60^\\circ$。"
               }
             ],

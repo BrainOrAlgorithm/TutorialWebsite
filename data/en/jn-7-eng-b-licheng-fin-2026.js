@@ -73,7 +73,7 @@
 "26": {
   ask: "问的是：谁可以上这些课。先在海报上找对年龄的要求，再看四个人的年龄哪一个合适。",
   m: [
-    ["题目|Who","问的就是这些人",2,"children","题目里的 Who 是“谁”。海报第一行的 For children 是“面向孩子”，说的就是哪些人能参加。","谁","孩子"],
+    ["题目|Who","问的就是这些人",2,"children","题目里的 Who 是“谁”。海报标题下面写着 For children（面向孩子），说的就是哪些人能参加。","谁","孩子"],
     ["C|14-year-old","在这个范围里",2,"aged 11 to 17","aged 11 to 17 是“11 至 17 岁”。Lisa 是 14 岁，比 11 大，比 17 小，正好合适。","14 岁","11 至 17 岁"] ],
   l: "海报要求 11 至 17 岁，四个人里只有 14 岁的 Lisa 合适，所以选 C。",
   w: {
@@ -100,7 +100,7 @@
 "28": {
   ask: "问的是：Windy 多久能上一次她感兴趣的课。先看她对什么感兴趣，再去海报上找这种课在星期几上。",
   m: [
-    ["题目|eating habits","说的是同一类事",7,"healthy eating","题目说 Windy 对 eating habits（饮食习惯）感兴趣。海报上带星号的这一行，讲的是 healthy eating（健康饮食）的课，正适合她。","饮食习惯","健康饮食"],
+    ["题目|eating habits","说的是同一类事",7,"healthy eating","题目说 Windy 对 eating habits（饮食习惯）感兴趣。海报上带 ★ 的这一行，讲的是 healthy eating（健康饮食）的课，正适合她。","饮食习惯","健康饮食"],
     ["B|twice a week","意思相同",7,"on Tuesdays and Thursdays","Tuesdays 和 Thursdays 后面都有 s，表示每个周二和每个周四。一周里有两天上课，就是一周两次。","一周两次","每周二和周四"] ],
   l: "健康饮食课每周二和周四上，一周正好两次，所以选 B。",
   w: {
@@ -127,7 +127,7 @@
 "30": {
   ask: "问的是：这篇短文可能出自哪里。先看它写了哪些内容，再想这些内容是写来做什么的。",
   m: [
-    ["A|a notice","通知里会写时间",3,"From 5 July to 30 August","海报先写了从哪天到哪天，后面还写了几点到几点、在什么地方。告诉大家时间和地点，是通知要做的事。","一则通知","7 月 5 日至 8 月 30 日"],
+    ["A|a notice","通知里会写时间",3,"From 5 July to 30 August","海报写了从哪天到哪天，还写了几点到几点、在什么地方。告诉大家时间和地点，是通知要做的事。","一则通知","7 月 5 日至 8 月 30 日"],
     ["A|a notice","通知里会写要求",12,"You need to know","You need to know 是“须知”，就是大家要知道的事。通知就是用来告诉大家这些事的。","一则通知","须知"],
     ["A|a notice","通知里会写办法",13,"Ways to sign up","这里写了 Ways to sign up（报名方式）：打电话，或者到中心去。这是写给想报名的人看的。","一则通知","报名方式"] ],
   l: "时间、地点、价钱、报名方式都写了，是告诉大家来报名的，所以选 A：一则通知。",
@@ -162,7 +162,7 @@
     A: "原文说的是 stop on busy streets（在繁忙的街道上停下来），不是在安静的路上快跑。",
     B: "原文说看到吵闹的人群时要 keep quiet（保持安静），和“发出很大的声音”正好相反。",
     C: "和原文的 stay away from dangerous holes（避开危险的坑洞）意思一致。",
-    D: "原文没有说带盲人去学校，只说了街道、坑洞和公交车。" },
+    D: "原文没有说带盲人去学校。举的例子是在街道上停下来、避开坑洞、在公交车上找安全的位置。" },
   k: "细节理解：找导盲犬学的技能",
   e: "容易错选 B，因为原文也有 groups（人群）和 loud（大声的），但狗要做的是保持安静。" },
 "33": {
@@ -170,13 +170,13 @@
   m: [
     ["13|They","指的是",14,"many blind people","下一句说，这就是 many blind people（许多盲人）把导盲犬当作家人的原因。前后两句说的是同一群人，所以 They 就是盲人。","他们","许多盲人"],
     ["13|could never go shopping or visit parks by themselves","盲人才会这样",11,"Many blind people","盲人看不见，所以一个人很难去购物、逛公园。第 3 段第一句说的正是 Many blind people（许多盲人）。","从来不能独自去购物或逛公园","许多盲人"],
-    ["13|their guide dogs","说的是同一件事",14,"their guide dogs","画线的这句说，“他们的”导盲犬走在“他们”前面。可见“他们”是导盲犬的主人，不是导盲犬自己。","他们的导盲犬","他们的导盲犬"] ],
-  l: "有导盲犬带着走、以前不能独自出门的，是盲人，所以选 C。",
+    ["13|their guide dogs","就是这几个词",14,"their guide dogs","有画线词的这一句和下一句，都说到 their guide dogs（他们的导盲犬）。导盲犬是“他们”的，还走在“他们”前面。所以“他们”是导盲犬的主人，不是导盲犬自己。","他们的导盲犬","他们的导盲犬"] ],
+  l: "以前不能独自去购物、逛公园，现在有导盲犬走在前面的，是盲人，所以选 C。",
   w: {
-    A: "训练师在第 2 段才说到，他们教给狗实用的技能（teach them useful skills）。原文没有说他们不能独自出门。",
+    A: "训练师是第 2 段说到的人，他们教给狗实用的技能（teach them useful skills）。原文没有说他们不能独自去购物、逛公园。",
     B: "原文说 their guide dogs walk in front of them（他们的导盲犬走在他们前面）。狗走在“他们”前面，“他们”就不是狗。",
-    C: "把“盲人”放进句子里正合适：盲人以前不能独自出门，现在有导盲犬走在前面。",
-    D: "第 2 段的 families（家庭）是照顾小狗的志愿者家庭。原文没有说他们不能独自出门。" },
+    C: "把“盲人”放进句子里正合适：盲人以前不能独自去购物、逛公园，现在有导盲犬走在前面。",
+    D: "第 2 段的 families（家庭）是照顾小狗的志愿者家庭。原文没有说他们不能独自去购物、逛公园。" },
   k: "代词指谁：They 指的是哪些人",
   e: "容易错选 B，因为上一句开头的 They 指导盲犬。这一句的 They 换了，指的是盲人。" },
 "34": {
@@ -196,7 +196,7 @@
 "35": {
   ask: "问的是：整篇文章主要讲了什么。答案要能包括每一段的内容，不能只说其中一小部分。",
   m: [
-    ["D|train guide dogs","讲的就是训练",8,"teach them useful skills","第 2 段说，训练师会教给它们实用技能。them（它们）指的是这些导盲犬。这就是怎样训练导盲犬。","训练导盲犬","教给它们盲人最需要的实用技能"],
+    ["D|train guide dogs","讲的就是训练",8,"teach them useful skills that blind people need most","第 2 段说，训练师会教给它们实用技能。them（它们）指的是这些导盲犬。这就是怎样训练导盲犬。","训练导盲犬","教给它们盲人最需要的实用技能"],
     ["D|train guide dogs","就是这几个词",16,"train guide dogs","文章最后一句又说到 train guide dogs（训练导盲犬），和 D 选项用的词一样。","训练导盲犬","训练导盲犬"],
     ["D|help blind people","怎样帮助的",12,"bring freedom and warmth","第 3 段说，导盲犬给盲人带来自由和温暖。这就是对盲人的帮助。","帮助盲人","带来自由和温暖"] ],
   l: "文章讲了两件事：怎样训练导盲犬，怎样帮助盲人，所以选 D。",
@@ -213,7 +213,7 @@
     ["题目|an earworm","就是这个词",3,"earworms","第 2 段第一句说，人们把这类歌叫作 earworms（耳虫）。看到这里就知道，耳虫说的是歌。","耳虫","耳虫"],
     ["3|these songs","指的是",2,"the song","these songs（这类歌），指的是第 1 段说的那种歌。那种歌留在脑海里，还会一直反复播放。","这类歌","这首歌"],
     ["B|keeps playing","意思相同",2,"plays again and again","again and again 是“一遍又一遍”。歌一遍又一遍地播放，就是 B 选项说的不停播放。","不停播放","反复播放"],
-    ["B|in your head","意思相同",1,"stays in your head","文章第一句说，歌留在你的脑海里（in your head）。B 选项用的也是这几个词。","在你脑海里","留在你的脑海里"] ],
+    ["B|in your head","意思相同",1,"in your head","文章第一句说，歌留在你的脑海里（in your head）。B 选项用的也是这几个词。","在你脑海里","在你的脑海里"] ],
   l: "在脑海里反复播放的歌，就叫“耳虫”，所以选 B。",
   w: {
     A: "ear 是“耳朵”，worm 是“虫子”，但这里不是真的虫子。原文说的是 these songs（这类歌）。",
@@ -223,7 +223,7 @@
   k: "细节理解：找 earworm 的意思",
   e: "容易错选 A，因为把 ear（耳朵）和 worm（虫子）合起来猜，就猜成了耳朵里的虫子。" },
 "37": {
-  ask: "问的是：第 3 段主要讲了什么。先看科学家发现了什么，再看 First、Second、Third 后面讲了哪三点。",
+  ask: "问的是：第 3 段主要讲了什么。先看科学家发现了什么，再看 First（第一）、Second（第二）、Third（第三）后面讲了哪三点。",
   m: [
     ["B|easily become earworms","意思相同",7,"are easier to stay in our heads","这一句说，有些歌更容易留在我们的脑海里。留在脑海里的歌就是“耳虫”，所以两边意思一样。","容易变成“耳虫”","更容易留在我们的脑海里"],
     ["B|The reasons","第一个原因",8,"these songs are usually fast","First 是“第一”。第一个原因是，这些歌的节奏通常很快。","原因","这些歌的节奏通常很快"],
@@ -233,7 +233,7 @@
   w: {
     A: "第 3 段讲的是科学家发现了什么，没有讲他们用什么方法研究各种音乐。",
     B: "First、Second、Third 后面讲的，正是这些歌容易变成“耳虫”的三个原因。",
-    C: "第 3 段没有说听歌的地方。第 2 段才说到 the place（地方）。",
+    C: "第 3 段没有说听歌的地方。说到 the place（地方）的是第 2 段，不是第 3 段。",
     D: "声音变化（sound changes）只是三个原因里的一个，不能包括整段。" },
   k: "段落大意：第一句加三个原因",
   e: "容易错选 D，因为第 3 段有 sound changes（声音变化），但那只是第三个原因，不是整段的意思。" },
@@ -275,7 +275,7 @@
   l: "很久以前的人用歌曲传递有用的信息，所以选 C。",
   w: {
     A: "第 5 段说 People still don't know the exact answer（人们仍然不知道确切的答案），和“已经知道”相反。",
-    B: "第 3 段说这些歌通常很 fast（快），声音也会变化（changes）。“慢歌”“声音固定”“总是”三处都不对。",
+    B: "第 3 段说这些歌通常很 fast（快），不是慢歌。它们的声音会变化（changes），不是固定不变。原文只说更容易（easier）留在脑海里，没有说“总是”。",
     C: "和第 5 段说的用歌曲互相传递有用的信息（told useful things to each other with songs）一致。",
     D: "最后一段说 If you do nothing（如果你什么都不做），歌很快也会自行消失。所以不是“必须做点什么”。" },
   k: "判断正误：把选项和原文核对",
@@ -376,7 +376,7 @@
   z: "你是 Bob 吗",
   m: [
     ["C|Is that Bob speaking","下一句的回答",2,"Yes, this is Bob","下一句回答说：是的，我是 Bob。所以 Tom 问的就是“你是 Bob 吗”。","你是 Bob 吗","是的，我是 Bob"],
-    ["____","打电话的说法",1,"this is Tom speaking","打电话时，说“我是……”用 This is … speaking。问“你是……吗”用 Is that … speaking?。两句是一套的。","","我是 Tom"] ],
+    ["____","打电话的说法",1,"this is Tom speaking","打电话时，说“我是……”用 This is … speaking。问“你是……吗”，就用 Is that … speaking 来问。两句是一套的。","","我是 Tom"] ],
   l: "Bob 回答“是的，我是 Bob”，所以 Tom 问的是“你是 Bob 吗”，选 C。",
   w: {
     A: "问“那个男孩是谁”，要直接回答是谁，不能用 Yes（是的）回答。",
@@ -419,7 +419,7 @@
   z: "我叔叔经营着一个大果园",
   m: [
     ["He","指的是",10,"My uncle","空格后面说 He（他）总是摘新鲜水果。所以空格里要先说到一个男的。四个选项里只有 My uncle（我叔叔）合适。","他","我叔叔"],
-    ["D|runs a big fruit farm","有果园才能摘",10,"picks fresh fruit","run 在这里不是“跑”，是“经营”。叔叔有一个大果园，才能摘新鲜水果给大家吃。","经营着一个大果园","摘新鲜水果"],
+    ["D|runs a big fruit farm","有果园才能摘",10,"picks fresh fruit","run 在这里不是“跑”，是“经营”。叔叔有一个大果园，才能摘新鲜水果给大家做沙拉。","经营着一个大果园","摘新鲜水果"],
     ["____","回答的是",9,"having any fresh fruit","上一句 Tom 问有没有新鲜水果吃。Bob 说有，接着要说水果是从哪里来的。","","有新鲜水果吃"],
     ["D|My uncle","前面说到过他",4,"my uncle's farm","前面 Bob 说过，他住在 my uncle's farm（我叔叔的农场）。这里再说叔叔有果园，接得上。","我叔叔","我叔叔的农场"] ],
   l: "后面的“他”指叔叔，叔叔有果园才能摘水果，所以选 D。",
@@ -434,7 +434,7 @@
   ask: "这一空是 Tom 在挂电话前说的话。先看 Bob 在下一句怎样回答，再想 Tom 说了什么样的话。",
   z: "好好享受你的时光",
   m: [
-    ["____","下一句的回答",12,"Thank you","下一句 Bob 说 Thank you（谢谢）。别人祝你玩得开心，你才会说谢谢。","","谢谢"],
+    ["____","下一句的回答",12,"Thank you","下一句 Bob 说 Thank you（谢谢）。别人祝你玩得开心，你就会说谢谢。","","谢谢"],
     ["B|your time","指的是",4,"staying at my uncle's farm with my family for a few days","your time 是“你的时光”，指的是 Bob 和家人在叔叔的农场住的这几天。","你的时光","和家人在我叔叔的农场住几天"],
     ["B|Enjoy","心情要一致",11,"That's great","Tom 先说 That's great（太好了），是在为 Bob 高兴。接着祝他好好享受，心情一样。","好好享受","太好了"] ],
   l: "Tom 祝 Bob 在农场玩得开心，Bob 说谢谢，所以选 B。",
@@ -448,7 +448,7 @@
 "51": {
   z: "终于",
   m: [
-    ["flies and flies","飞了很久才看到",2,"until","flies and flies 是“飞呀飞”，说明飞了很久。until 是“直到”，后面说很久以后才发生的事，用“终于”正合适。","飞呀飞","直到"] ],
+    ["flies and flies","飞了很久才看到",2,"until","flies and flies 是“飞呀飞”，说明飞了很久。until 是“直到”，后面接的是最后才发生的事。飞了很久，最后才看到小花，要用“终于”。","飞呀飞","直到"] ],
   l: "飞了很久，直到最后才看到小花，所以选 finally（终于）。",
   r: "finally 是副词，修饰谓语动词 sees（看到），说明过了很久才看到。它由形容词 final（最后的）加 ly 变来。",
   w: {
@@ -466,7 +466,7 @@
   l: "小鸟看到小花很快乐，所以小花脸上满是笑容，选 smile（笑容）。",
   r: "smile 在这里是名词，放在 full of（充满）后面作宾语。选项给的是 smile，平时更常说 full of smiles。",
   w: {
-    A: ["n.","have no worries 没有烦恼","Her only worry is the health of her old grandmother.","她唯一的{担忧}是年迈奶奶的健康。","“脸上满是担忧”，和后面的 so happy（这么快乐）相反。"],
+    A: ["n.","have no worries 没有烦恼","Her only worry is her grandmother's health.","她唯一的{担忧}是奶奶的健康。","“脸上满是担忧”，和后面的 so happy（这么快乐）相反。"],
     B: ["n.","with a smile 面带微笑","The girl opened the door with a smile.","女孩面带{微笑}打开了门。","脸上满是笑容，和后面的 so happy（这么快乐）一致。"],
     C: ["n.","good luck 好运","With a little luck, we will see a rainbow today.","有一点{运气}的话，我们今天会看到彩虹。","运气是看不见的，不能说“脸上满是运气”。"],
     D: ["n.","a waste of time 浪费时间","Playing computer games all day is a waste of time.","整天玩电脑游戏是{浪费}时间。","“脸上满是浪费”，意思说不通。"] },
@@ -480,12 +480,12 @@
   l: "小鸟问的是“为什么”，说明它不知道为什么，所以选 why。",
   r: "why 是疑问副词，放在 knowing（知道）后面作宾语。Not knowing why 是“不知道为什么”，后面省去了“小花这么快乐”这几个字。",
   w: {
-    A: ["pron.","what to do 做什么","I didn't know what to say to the crying boy.","我不知道该对那个哭着的男孩说{什么}。","小鸟后面问的是原因，不是问“什么东西”。"],
+    A: ["pron.","what to do 做什么","I didn't know what to say to the crying boy.","我不知道该对那个哭着的男孩说{什么}。","下一句小鸟问的是原因，不是问“什么东西”。"],
     B: ["pron.","who 问的是人","No one knows who planted the flowers in the park.","没人知道是{谁}在公园里种了这些花。","小鸟就在和小花说话，不用问“是谁”。"],
     C: ["adv.","That's why… 这就是……的原因","She was crying, but nobody knew why.","她在哭，但没人知道{为什么}。","和下一句的 why are you still so happy（你为什么还这么快乐）对得上。"],
-    D: ["adv.","where to go 去哪里","The little bird doesn't know where to find food.","小鸟不知道去{哪里}找食物。","小鸟后面问的是原因，不是问地方。"] },
+    D: ["adv.","where to go 去哪里","The little bird doesn't know where to find food.","小鸟不知道去{哪里}找食物。","下一句小鸟问的是原因，不是问地方。"] },
   k: "疑问词辨析：看后面问什么",
-  e: "容易只看空格前面就选 what（什么），没有往后读。小鸟后面的问句里就写着 why（为什么）。" },
+  e: "容易只看空格前面就选 what（什么），没有往后读。下一句小鸟的问话里就写着 why（为什么）。" },
 "54": {
   z: "梦想",
   m: [
@@ -595,7 +595,7 @@
   w: {
     A: ["v. phr.","take up a hobby 开始一项爱好","My father wants to take up a new hobby this year.","爸爸今年想{开始}一项新爱好。","“蜘蛛没有开始做”，可它一直在爬，意思不对。"],
     B: ["v. phr.","give up doing sth. 放弃做某事","Don't give up when you meet a difficult problem.","遇到难题时不要{放弃}。","掉下来了还接着爬，就是没有放弃，和后面的 never stop trying（永不停止尝试）一致。"],
-    C: ["v. phr.","stay up late 熬夜到很晚","Don't stay up to play games on school nights.","上学的日子，晚上不要{熬夜}玩游戏。","这里讲的是爬墙，和熬不熬夜没有关系。"],
+    C: ["v. phr.","stay up late 熬夜到很晚","Don't stay up playing games on school nights.","上学的日子，晚上不要{熬夜}玩游戏。","这里讲的是爬墙，和熬不熬夜没有关系。"],
     D: ["v. phr.","set up a club 建立社团","The students want to set up a music club.","学生们想{建立}一个音乐社团。","“蜘蛛没有建立”，意思说不通。"] },
   k: "动词词组辨析：四个 up 短语",
   e: "四个短语都有 up，容易记混。give up 是“放弃”，take up 是“开始做”，正好相反。" },
@@ -638,7 +638,7 @@
   r: "Because 是连词，后面接原因。英语里用了 because，就不能再用 so 表示“所以”。本句 so happy 里的 so 是“很”，不是“所以”。",
   w: {
     A: ["conj.","用了 although，就不再用 but","Although it was raining, we still had a good time.","{虽然}下着雨，我们还是玩得很开心。","“虽然”要求前后意思相反。一直尝试和很快乐，意思并不相反。"],
-    B: ["conj.","because + 原因；because of + 名词","Because he works hard, he always gets good grades.","{因为}他学习努力，所以总能取得好成绩。","一直尝试是快乐的原因，正好回答小鸟问的 why（为什么）。"],
+    B: ["conj.","because + 句子；because of + 名词","Because he works hard, he always gets good grades.","{因为}他学习努力，所以总能取得好成绩。","一直尝试是快乐的原因，正好回答小鸟问的 why（为什么）。"],
     C: ["conj.","and 连接两件同类的事","The flower is beautiful and it smells sweet.","这朵花很美，{而且}闻起来很香。","“而且”没有说出原因，没有回答小鸟问的 why（为什么）。"],
     D: ["conj.","but 前后意思相反；不和 although 连用","The wall was high, but the spider was not afraid.","墙很高，{但是}蜘蛛不害怕。","“但是”要求前后意思相反，也没有回答小鸟问的 why（为什么）。"] },
   k: "连词辨析：回答 why 用 because",
@@ -648,7 +648,7 @@
   m: [
     ["____","就是这个词",1,"look for its happiness","文章第一句说，小鸟到别的地方去 look for its happiness（寻找它的幸福）。最后一句说它不再这样做了，用的还是这个词。","","寻找它的幸福"],
     ["____","不用再找的原因",20,"not in the faraway place but in your own heart","后半句说，幸福不在遥远的地方，而在你自己的心里。幸福就在心里，所以不用再到别处去寻找。","","不在遥远的地方，而在你自己的心里"] ],
-  l: "小鸟一开始去寻找幸福，现在知道幸福在心里，就不再寻找了，所以选 B。",
+  l: "小鸟一开始去寻找幸福，现在知道幸福在心里，就不再寻找了，所以选 looks for（寻找）。",
   r: "look for 是动词短语，作谓语。前面有 doesn't，后面要用原形，所以放进句子里是 look for。试卷选项印的是 looks for，不影响选择。",
   w: {
     A: ["v. phr.","meet up with sb. 和某人碰面","She meets up with her old friends every weekend.","她每个周末都和老朋友{碰面}。","meet up 说的是人和人碰面，不能说“和幸福碰面”。"],

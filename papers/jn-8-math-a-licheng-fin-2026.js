@@ -1312,7 +1312,8 @@ window.JINAN_PAPERS.push({
                   "由②得：$x=2y-3z$ ③",
                   "把③代入①：$2(2y-3z)+4z=3y$",
                   "去括号：$4y-6z+4z=3y$",
-                  "移项、合并同类项：$y=2z$",
+                  "合并同类项：$4y-2z=3y$",
+                  "移项：$4y-3y=2z$，即 $y=2z$",
                   "把 $y=2z$ 代入③：$x=2\\times2z-3z=z$"
                 ],
                 "why": "最后要全部换成球，所以把 $z$ 当成已知数，用 $z$ 表示 $x$ 和 $y$。$y=2z$ 表示 $1$ 个圆柱和 $2$ 个球一样重，$x=z$ 表示 $1$ 个圆锥和 $1$ 个球一样重。"
@@ -1382,7 +1383,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     4,
-                    "$nz=6z$"
+                    "$\\therefore nz=6z$"
                   ]
                 ]
               },
@@ -1801,7 +1802,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$\\triangle ABC$ 沿射线 $BC$ 的方向平移"
+                    "$\\because\\triangle ABC$ 沿射线 $BC$ 的方向平移"
                   ],
                   [
                     2,
@@ -1889,7 +1890,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "求 m",
                 "work": [
-                  "$\\because$ $(0,m)$ 在直线 $y=2x+3$ 上",
+                  "$\\because$ 点 $(0,m)$ 在直线 $y=2x+3$ 上",
                   "$\\therefore m=2\\times0+3=3$"
                 ],
                 "why": "点在直线上，把横坐标 $0$ 代入解析式，算出来的就是纵坐标 $m$。"
@@ -2002,7 +2003,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "读箱线图",
                 "work": [
-                  "左、右两条线的端点：最小值 $5$，最大值 $13$",
+                  "箱子左、右两边虚线的端点：最小值 $5$，最大值 $13$",
                   "箱子的左、右两端：下四分位数 $6.5$，上四分位数 $10$",
                   "箱子中间的竖线：中位数 $7.5$",
                   "$\\therefore a$、$b$ 都在 $5$ 到 $13$ 之间"
@@ -2360,7 +2361,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "（2）相减",
                 "work": [
-                  "原式 $=$ $11-(13-4\\sqrt3)$",
+                  "原式 $=11-(13-4\\sqrt3)$",
                   "$=11-13+4\\sqrt3$",
                   "$=4\\sqrt3-2$"
                 ],
@@ -2408,7 +2409,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     6,
-                    "$11-(13-4\\sqrt3)$"
+                    "$=11-(13-4\\sqrt3)$"
                   ]
                 ]
               }
@@ -3307,7 +3308,7 @@ window.JINAN_PAPERS.push({
                 "content": "一次函数 $y=kx+b$：$k>0$ 时 $y$ 随 $x$ 的增大而增大，$k<0$ 时 $y$ 随 $x$ 的增大而减小。$x$ 有范围时，最大值在范围的端点处取得。"
               }
             ],
-            "idea": "（1）两次采购各给出一个总费用等式，列二元一次方程组。（2）设购进 A 充电器 a 件，用不等式求出 a 的范围，把总利润写成 a 的一次函数，根据 k 的正负判断在哪个端点取最大值。",
+            "idea": "（1）设两个进价为未知数，由两次的总费用列方程组。（2）设购进 A 充电器 $a$ 件，先求 $a$ 的范围，再写出总利润，看 $a$ 增大时总利润是变大还是变小。",
             "steps": [
               {
                 "title": "（1）设未知数，列方程组",
@@ -3743,7 +3744,7 @@ window.JINAN_PAPERS.push({
                 "work": [
                   "在 $y=-\\dfrac12x-3$ 中，令 $y=0$：$-\\dfrac12x-3=0$，$x=-6$，$\\therefore A(-6,0)$",
                   "令 $x=0$：$y=-3$，$\\therefore B(0,-3)$",
-                  "$\\because$ $C$ 与 $A$ 关于 $y$ 轴对称，$\\therefore C(6,0)$"
+                  "$\\because$ 点 $C$ 与点 $A$ 关于 $y$ 轴对称，$\\therefore C(6,0)$"
                 ],
                 "why": "$x$ 轴上的点纵坐标是 $0$，$y$ 轴上的点横坐标是 $0$。"
               },
@@ -3860,7 +3861,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$C$ 与 $A$ 关于 $y$ 轴对称"
+                    "点 $C$ 与点 $A$ 关于 $y$ 轴对称"
                   ]
                 ]
               },
@@ -4001,7 +4002,7 @@ window.JINAN_PAPERS.push({
                 ]
               },
               {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 21 420 322\"><polygon points=\"279.63,182.51 279.63,309.4 352.89,309.4\" fill=\"#16a34a\" fill-opacity=\"0.16\"/><polygon points=\"206.37,55.61 59.84,309.4 352.89,309.4\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"279.63\" y2=\"182.51\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"279.63\" y1=\"182.51\" x2=\"279.63\" y2=\"309.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"279.63\" y2=\"309.4\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"316.26\" y2=\"119.06\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"206.37\" y1=\"55.61\" x2=\"316.26\" y2=\"119.06\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"279.63,301.4 287.63,301.4 287.63,309.4\" stroke=\"#16a34a\" stroke-width=\"1.3\" fill=\"none\"/><polyline points=\"202.37,62.54 209.29,66.54 213.29,59.61\" stroke=\"#2563eb\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M279.63,208.51 A26,26 0 0,0 292.63,205.02\" stroke=\"#16a34a\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M332.89,309.4 A20,20 0 0,1 342.89,292.08\" stroke=\"#16a34a\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"283.13\" y=\"227.51\" font-family=\"Times New Roman, serif\" font-size=\"12\" fill=\"#16a34a\">30°</text><text x=\"309.89\" y=\"301.4\" font-family=\"Times New Roman, serif\" font-size=\"12\" fill=\"#16a34a\">60°</text><text x=\"265.63\" y=\"254.51\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\">3</text><text x=\"324.26\" y=\"245.95\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2√3</text><text x=\"312.26\" y=\"327.4\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">√3</text><text x=\"265.31\" y=\"81.33\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">3</text><circle cx=\"206.37\" cy=\"55.61\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"59.84\" cy=\"309.4\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"352.89\" cy=\"309.4\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"133.1\" cy=\"182.51\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"279.63\" cy=\"182.51\" r=\"2.4\" fill=\"#e11d48\"/><circle cx=\"279.63\" cy=\"309.4\" r=\"2.4\" fill=\"#16a34a\"/><circle cx=\"316.26\" cy=\"119.06\" r=\"2.4\" fill=\"#2563eb\"/><text x=\"200.37\" y=\"45.61\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"43.84\" y=\"323.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"358.89\" y=\"323.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"111.1\" y=\"180.51\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"287.63\" y=\"178.51\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">G</text><text x=\"271.63\" y=\"329.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\">E₀</text><text x=\"324.26\" y=\"119.06\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">F₀</text></svg>",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 21 420 322\"><polygon points=\"279.63,182.51 279.63,309.4 352.89,309.4\" fill=\"#16a34a\" fill-opacity=\"0.16\"/><polygon points=\"206.37,55.61 59.84,309.4 352.89,309.4\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"279.63\" y2=\"182.51\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"279.63\" y1=\"182.51\" x2=\"279.63\" y2=\"309.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"279.63\" y2=\"309.4\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.1\" y1=\"182.51\" x2=\"316.26\" y2=\"119.06\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"206.37\" y1=\"55.61\" x2=\"316.26\" y2=\"119.06\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"279.63,301.4 287.63,301.4 287.63,309.4\" stroke=\"#16a34a\" stroke-width=\"1.3\" fill=\"none\"/><polyline points=\"202.37,62.54 209.29,66.54 213.29,59.61\" stroke=\"#2563eb\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M279.63,208.51 A26,26 0 0,0 292.63,205.02\" stroke=\"#16a34a\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M332.89,309.4 A20,20 0 0,1 342.89,292.08\" stroke=\"#16a34a\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"282.63\" y=\"232.51\" font-family=\"Times New Roman, serif\" font-size=\"11.5\" fill=\"#16a34a\">30°</text><text x=\"309.89\" y=\"301.4\" font-family=\"Times New Roman, serif\" font-size=\"12\" fill=\"#16a34a\">60°</text><text x=\"265.63\" y=\"254.51\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\">3</text><text x=\"324.26\" y=\"245.95\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2√3</text><text x=\"312.26\" y=\"327.4\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">√3</text><text x=\"265.31\" y=\"81.33\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">3</text><circle cx=\"206.37\" cy=\"55.61\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"59.84\" cy=\"309.4\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"352.89\" cy=\"309.4\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"133.1\" cy=\"182.51\" r=\"2.4\" fill=\"#1f2937\"/><circle cx=\"279.63\" cy=\"182.51\" r=\"2.4\" fill=\"#e11d48\"/><circle cx=\"279.63\" cy=\"309.4\" r=\"2.4\" fill=\"#16a34a\"/><circle cx=\"316.26\" cy=\"119.06\" r=\"2.4\" fill=\"#2563eb\"/><text x=\"200.37\" y=\"45.61\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"43.84\" y=\"323.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"358.89\" y=\"323.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"111.1\" y=\"180.51\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"287.63\" y=\"178.51\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">G</text><text x=\"271.63\" y=\"329.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\">E₀</text><text x=\"324.26\" y=\"119.06\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">F₀</text></svg>",
                 "caption": "第 25(2) 题解题图②：$GE\\perp BC$ 时 $GE$ 最短，这时的 $E$、$F$ 记为 $E_0$、$F_0$",
                 "legend": [
                   {
