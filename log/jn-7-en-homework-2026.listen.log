@@ -1,0 +1,8 @@
+jn-7-en-homework-2026: 208 clips, 204 pass at once
+  seed 1: 4 tried, 1 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN jn-7-en-homework-2026: clips 208 first 204 other seed 1 left 3
+LEFT s 69022385 | Tomorrow I will take you to the school and meet your new teacher, Miss Honeybear." | Tomorrow I will take you to the school and meet your new teacher, Miss Hunnabear. / Tomorrow I will take you to the school and meet your new teacher, Ms. Hunnebear. | 0.02 []
+LEFT s 829c6a5c | She puts some yellow flowers on the teacher's desk. | She put some yellow flowers on the teacher's desk. / She put some yellow flowers on the teacher's desk. | 0.03 []
+LEFT s 6ff5e93a | Some children are afraid of going to a new school. | Some children are afraid of going to new school. / Some children are afraid of going to new school. | 0.032 []
