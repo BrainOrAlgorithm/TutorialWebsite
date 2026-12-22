@@ -1,0 +1,17 @@
+W-071: 162 clips, 150 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+LISTEN W-071: clips 162 first 150 other seed 2 left 12
+LEFT w weaken | weaken. | Next word, weaken. / Next word, weekend. | 0.0 []
+LEFT w wear-out | wear out. | Next word, we're out. / Next word. We're out. | 0.2 []
+LEFT w what-a-adj-n~e95b8c88 | What a, adjective, noun! | Next word, what an adjective noun. / Next word. What an adjective noun. | 0.071 []
+LEFT w what-a-adj-n~c36aa2ec | What a, adjective, noun! | Next word, what an adjective noun. / Next word. What an adjective noun. | 0.071 []
+LEFT w what-a-an-adj-n~cfb164ee | What a or an, adjective, noun! | Next word, what I or an adjective noun. / Next word. What a-or-an adjective noun. | 0.0 []
+LEFT w what-a-an-adj-n~5908f99b | what a or an, adjective, noun. | Next word, what I or an adjective noun. / Next word. What a-or-an adjective noun. | 0.0 []
+LEFT w what-an~9c9bca4e | What an. | Next word. What in? / Next word. What in? | 0.2 []
+LEFT w what-an | what an. | Next word. What in? / Next word. What in? | 0.2 []
+LEFT w what-be-like~33a99f6d | what something be like. | Next word, what something be like. / Next word, what's something be like? | 0.0 []
+LEFT w what-for~fe1ec41b | What something for? | Next word. What's something for? / Next word. What's something for? | 0.083 []
+LEFT w what-is-are-like~16bb2d92 | What is or are something like? | Next word, what is or something like? / Next word, what is or are something like? | 0.0 []
+LEFT w what-like~d053ddf7 | What something like? | Next word, what's something like? / Next word. What's something like? | 0.083 []
