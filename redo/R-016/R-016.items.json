@@ -1,0 +1,152 @@
+{
+ "id": "R-016",
+ "unknown": [
+  "Jamie=ʤˈAmi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "car",
+   "pos": "n.",
+   "key": "car",
+   "text": "car.",
+   "ps": "kˈɑɹ .",
+   "file": "audio/w/car.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain to do sth",
+   "pos": "",
+   "key": "be-certain-to-do-sth",
+   "text": "be certain to do something.",
+   "ps": "bi sˈɜɹtᵊn tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-certain-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take photos of",
+   "pos": "",
+   "key": "take-photos-of",
+   "text": "take photos of.",
+   "ps": "tˈAk fˈOTˌOz ʌv .",
+   "file": "audio/w/take-photos-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dependence",
+   "pos": "",
+   "key": "dependence",
+   "text": "dependence.",
+   "ps": "dəpˈɛndᵊns .",
+   "file": "audio/w/dependence.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pets",
+   "key": "35cb7c97",
+   "text": "Pets.",
+   "file": "audio/s/R-016/35cb7c97.opus",
+   "ps": "pˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was drawing.",
+   "key": "8fad63cc",
+   "text": "She was drawing.",
+   "file": "audio/s/R-016/8fad63cc.opus",
+   "ps": "ʃˌi wʌz dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And the monarch butterflies — they had never forgotten.",
+   "key": "f856e981",
+   "text": "And the monarch butterflies, they had never forgotten.",
+   "file": "audio/s/R-016/f856e981.opus",
+   "ps": "ˌænd ðə mˈɑnəɹk bˈʌTəɹflˌIz , ðA hæd nˈɛvəɹ fəɹɡˈɑtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "September 10, Sunday Windy:",
+   "key": "7c58dc2a",
+   "text": "September 10, Sunday Windy.",
+   "file": "audio/s/R-016/7c58dc2a.opus",
+   "ps": "sɛptˈɛmbəɹ tˈɛn , sˈʌndˌA wˈɪndi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Shizhen's great medical book Ben Cao Gang Mu came out in 1593.",
+   "key": "58748a20",
+   "text": "Li Shizhen's great medical book Ben Cao Gang Mu came out in 1593.",
+   "file": "audio/s/R-016/58748a20.opus",
+   "ps": "lˈi ʃˌɜɹʤˈənz ɡɹˈAt mˈɛdəkᵊl bˈʊk bˈɛn tsˈW ɡˈɑŋ mjˈu kˈAm ˈWt ɪn fˌɪftˈin nˈInti θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Special Courses:",
+   "key": "655f7478",
+   "text": "Special Courses.",
+   "file": "audio/s/R-016/655f7478.opus",
+   "ps": "spˈɛʃᵊl kˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jamie Gates works at a housing community in Birmingham.",
+   "key": "054f1f1c",
+   "text": "Jamie Gates works at a housing community in Birmingham.",
+   "file": "audio/s/R-016/054f1f1c.opus",
+   "ps": "ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, because I loved drawing, I kept practicing for an hour every day.",
+   "key": "29effb00",
+   "text": "However, because I loved drawing, I kept practicing for an hour every day.",
+   "file": "audio/s/R-016/29effb00.opus",
+   "ps": "hWˈɛvəɹ , bəkˈʌz ˌI lˈʌvd dɹˈɔɪŋ , ˌI kˈɛpt pɹˈæktəsɪŋ fɔɹ ɐn ˈWəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opinions about using QR code menus:",
+   "key": "d1da0cb7",
+   "text": "Opinions about using QR code menus.",
+   "file": "audio/s/R-016/d1da0cb7.opus",
+   "ps": "əpˈɪnjᵊnz əbˈWt jˈuzɪŋ kjˌuˈɑɹ kˈOd mˈɛnjuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Wow!",
+   "key": "de53e87f",
+   "text": "\"Wow!",
+   "file": "audio/s/R-016/de53e87f.opus",
+   "ps": "“ wˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Good Things Jug",
+   "key": "306bd1bb",
+   "text": "Good Things Jug.",
+   "file": "audio/s/R-016/306bd1bb.opus",
+   "ps": "ɡˈʊd θˈɪŋz ʤˈʌɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time: Friday, November 14th, 2026, 2:00 p.m. – 5:00 p.m.",
+   "key": "74971d44",
+   "text": "Time: Friday, November 14th, 2026, two p.m. to five p.m.",
+   "file": "audio/s/R-016/74971d44.opus",
+   "ps": "tˈIm : fɹˈIdˌA , nOvˈɛmbəɹ fˌɔɹtˈinθ , twˈɛnti twˈɛnti sˈɪks , tˈu pˌiˈɛm tə fˈIv pˌiˈɛm"
+  }
+ ]
+}
