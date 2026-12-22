@@ -1,0 +1,6 @@
+W-002: 159 clips, 157 pass at once
+  seed 1: 2 tried, 1 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+LISTEN W-002: clips 159 first 157 other seed 1 left 1
+LEFT w ai-powered~80d2c946 | AI-powered. | Next word, A.A. powered. / Next word, AA-powered. | 0.143 []
