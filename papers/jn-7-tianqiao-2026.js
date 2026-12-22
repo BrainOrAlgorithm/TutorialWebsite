@@ -3482,14 +3482,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"[[57|Why]] do you do that?\" Max asks.",
-          "zh": "“你为什么要那样做？”Max 问。",
+          "en": "\"[[57|Why]] do you do that?\"",
+          "zh": "“你为什么要那样做？”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Max asks.",
+          "zh": "Max 问。",
           "words": []
         },
         {
           "para": 4,
-          "en": "\"[[58|For]] my friends!\" Grandma smiles, \"You'll see them tomorrow.\"",
-          "zh": "“给我的朋友们的！”奶奶笑着说，“明天你就会见到它们了。”",
+          "en": "\"[[58|For]] my friends!\"",
+          "zh": "“给我的朋友们的！”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Grandma smiles, \"You'll see them tomorrow.\"",
+          "zh": "奶奶笑着说，“明天你就会见到它们了。”",
           "words": [
             {
               "w": "smile",
@@ -3517,8 +3529,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Wow! What are those?",
-          "zh": "哇！那些是什么？",
+          "en": "Wow!",
+          "zh": "哇！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "What are those?",
+          "zh": "那些是什么？",
           "words": []
         },
         {
@@ -3535,8 +3553,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"They look so [[60|cute]]!\" Max asks, \"Your friends?\"",
-          "zh": "“它们看起来好可爱！”Max 问，“是你的朋友们吗？”",
+          "en": "\"They look so [[60|cute]]!\"",
+          "zh": "“它们看起来好可爱！”",
           "words": [
             {
               "w": "look",
@@ -3551,9 +3569,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "Max asks, \"Your friends?\"",
+          "zh": "Max 问，“是你的朋友们吗？”",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "\"Yeah! They like having [[61|breakfast]] under the trees.",
-          "zh": "“是呀！它们喜欢在树下吃早餐。",
+          "en": "\"Yeah!",
+          "zh": "“是呀！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "They like having [[61|breakfast]] under the trees.",
+          "zh": "它们喜欢在树下吃早餐。",
           "words": [
             {
               "w": "have breakfast",
@@ -3581,8 +3611,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "And from them, I [[62|get]] many nice ideas for my stories.\" Grandma says happily.",
-          "zh": "而且，我从它们身上得到许多好点子，用在我的故事里。”奶奶开心地说。",
+          "en": "And from them, I [[62|get]] many nice ideas for my stories.\"",
+          "zh": "而且，我从它们身上得到许多好点子，用在我的故事里。”",
           "words": [
             {
               "w": "get ideas",
@@ -3592,15 +3622,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 7,
+          "en": "Grandma says happily.",
+          "zh": "奶奶开心地说。",
+          "words": []
+        },
+        {
           "para": 8,
-          "en": "\"Sounds fun!\" Max says, [[63|looking at]] the birds.",
-          "zh": "“听起来真有趣！”Max 一边看着那些鸟一边说。",
+          "en": "\"Sounds fun!\"",
+          "zh": "“听起来真有趣！”",
           "words": [
             {
               "w": "sound",
               "pos": "v.",
               "zh": "听起来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Max says, [[63|looking at]] the birds.",
+          "zh": "Max 一边看着那些鸟一边说。",
+          "words": [
             {
               "w": "look at",
               "pos": "phr.",
@@ -3627,8 +3670,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"Good job, Max!\" Grandma smiles after reading it.",
-          "zh": "奶奶读完后笑着说：“写得好，Max！",
+          "en": "\"Good job, Max!\"",
+          "zh": "“写得好，Max！”",
           "words": [
             {
               "w": "Good job!",
@@ -3636,6 +3679,12 @@ window.JINAN_PAPERS.push({
               "zh": "干得好！"
             }
           ]
+        },
+        {
+          "para": 10,
+          "en": "Grandma smiles after reading it.",
+          "zh": "奶奶读完，露出了笑容。",
+          "words": []
         },
         {
           "para": 10,

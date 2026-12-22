@@ -3416,7 +3416,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "67",
-          "stem": "These ______ (ill) can make us feel terrible and even miss school or work...",
+          "stem": "These ______ (ill) can make us feel terrible and even miss school or work, (68) ______ it's important to know how to stay healthy.",
           "answer": "illnesses",
           "accept": [
             "illnesses"
@@ -3431,11 +3431,11 @@ window.JINAN_PAPERS.push({
               "illness n. 疾病"
             ]
           },
-          "stemZh": "这些______ (ill) 会让我们感觉难受，甚至耽误上学或工作……"
+          "stemZh": "这些______ (ill) 会让我们感觉难受，甚至耽误上学或工作，（68）______懂得如何保持健康很重要。"
         },
         {
           "id": "68",
-          "stem": "These illnesses can make us feel terrible and even miss school or work, ______ it's important to know how to stay healthy.",
+          "stem": "These (67) ______ (ill) can make us feel terrible and even miss school or work, ______ it's important to know how to stay healthy.",
           "answer": "so",
           "accept": [
             "so"
@@ -3450,7 +3450,7 @@ window.JINAN_PAPERS.push({
               "miss school 缺课；耽误上学"
             ]
           },
-          "stemZh": "这些疾病会让我们感觉难受，甚至耽误上学或工作，______懂得如何保持健康很重要。"
+          "stemZh": "这些（67）______ (ill) 会让我们感觉难受，甚至耽误上学或工作，______懂得如何保持健康很重要。"
         },
         {
           "id": "69",

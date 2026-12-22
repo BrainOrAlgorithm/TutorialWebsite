@@ -5187,7 +5187,49 @@ window.JINAN_PAPERS.push({
               "flute n. 长笛"
             ]
           },
-          "stemZh": "我吹长笛______ (relax) 自己。"
+          "stemZh": "我吹长笛______ (relax) 自己。",
+          "sit": {
+            "fill": "to relax",
+            "en": "I play the flute to relax myself.",
+            "zh": "我吹长笛来放松自己。",
+            "ask": "空格前面的 I play the flute（我吹长笛）已经是一句完整的话，后面是 myself（我自己）。空格要说的是吹长笛为了做什么。\n提示词 relax 是“放松”，relax myself 是“放松自己”，正好是吹长笛的目的。\n说做一件事是为了什么，用 to + 动词原形，所以写成 to relax。句子里已经有动词 play 了，不能再直接放一个 relax。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，说的是说话的人自己。"
+              ],
+              [
+                "play the flute",
+                "吹长笛",
+                "flute 是“长笛”。play 后面接 flute、piano（钢琴）这样的西洋乐器时，乐器前面要加 the。"
+              ],
+              [
+                "to relax",
+                "来放松",
+                "relax 是“放松”。to + 动词原形，表示“为了做某事”。"
+              ],
+              [
+                "myself",
+                "自己",
+                "myself 是“我自己”。放松的人就是 I（我），所以用 myself，不用 me。"
+              ]
+            ],
+            "e": "不要直接填 relax。play 已经是这句话的动词，后面再说目的，要在 relax 前面加 to。",
+            "k": "说目的：做某事 + to + 动词原形",
+            "w": [
+              [
+                "relax",
+                "v.",
+                "放松"
+              ],
+              [
+                "play the flute",
+                "phr.",
+                "吹长笛"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -5208,7 +5250,54 @@ window.JINAN_PAPERS.push({
               "rain hard 下大雨"
             ]
           },
-          "stemZh": "他们往回______ (drive) 的时候，雨正下得很大。"
+          "stemZh": "他们往回______ (drive) 的时候，雨正下得很大。",
+          "sit": {
+            "fill": "were driving",
+            "en": "It was raining hard while they were driving back.",
+            "zh": "他们开车往回走的时候，雨正下得很大。",
+            "ask": "空格前面是 they（他们），后面是 back（往回），这里缺的是他们做的事。提示词 drive 是“开车”。\n前半句 was raining（正在下雨）说的是过去那段时间里正在发生的事。while 是“在……的时候”，说明开车和下雨同时在进行。\n所以开车也要写成“过去正在做”：was / were + 动词的 -ing 形式。they 不止一个人，用 were。drive 去掉 e 再加 ing，写成 driving。",
+            "parts": [
+              [
+                "It was raining hard",
+                "雨正下得很大",
+                "It 在这里指天气。was raining 是“过去那时正在下雨”。hard 在这里是“（雨下得）大”。"
+              ],
+              [
+                "while",
+                "的时候",
+                "while 是“在……的时候”，连接两件同时进行的事。"
+              ],
+              [
+                "they",
+                "他们",
+                "they 是“他们”，指开车往回走的那些人。"
+              ],
+              [
+                "were driving",
+                "开车",
+                "drive 是“开车”。were + driving 表示过去那段时间正在开车。they 是复数，所以用 were，不用 was。"
+              ],
+              [
+                "back",
+                "往回走",
+                "back 是“往回、回来”。drive back 是“开车回来”。"
+              ]
+            ],
+            "e": "常见的错有两个：写成 was driving，they 是复数，要用 were；只填 driving，漏了 were。driving 前面要有 were，句子才完整。",
+            "k": "过去两件事同时在进行：was / were + -ing + while + was / were + -ing",
+            "w": [
+              [
+                "drive",
+                "v.",
+                "开车"
+              ],
+              [
+                "while",
+                "conj.",
+                "在……的时候"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -5229,7 +5318,54 @@ window.JINAN_PAPERS.push({
               "himself pron. 他自己"
             ]
           },
-          "stemZh": "那个男孩从自行车上摔下来时，弄伤了______ (him)。"
+          "stemZh": "那个男孩从自行车上摔下来时，弄伤了______ (him)。",
+          "sit": {
+            "fill": "himself",
+            "en": "The boy hurt himself when he fell off his bike.",
+            "zh": "那个男孩从自行车上摔下来时，弄伤了自己。",
+            "ask": "空格前面是 hurt（弄伤），这里缺的是弄伤了谁。\n后半句说 he fell off his bike（他从自行车上摔下来），是男孩自己摔的，受伤的也是他自己。\n做动作的人和受伤的人是同一个，要用“他自己”。him（他）变成 himself（他自己）。",
+            "parts": [
+              [
+                "The boy",
+                "那个男孩",
+                "boy 是“男孩”。前面加 The，指说话的人和听话的人都知道的那个男孩。"
+              ],
+              [
+                "hurt",
+                "弄伤了",
+                "hurt 是“弄伤”。它的过去式还是 hurt，写法不变。这里说的是过去的事。"
+              ],
+              [
+                "himself",
+                "自己",
+                "himself 是“他自己”，指 The boy（那个男孩）。hurt himself 是“弄伤自己”。"
+              ],
+              [
+                "when he fell off his bike",
+                "从自行车上摔下来时",
+                "when 是“在……时”。he（他）和 his（他的）都指那个男孩，中文里没有把“他的”说出来。fell 是 fall（摔、落）的过去式，fall off 是“从……上摔下来”。"
+              ]
+            ],
+            "e": "不要直接填 him。The boy hurt him 的意思是男孩弄伤了另一个人。也不要写成 hisself，正确的拼写是 himself。",
+            "k": "弄伤自己：hurt + 某人自己（myself / himself / herself）",
+            "w": [
+              [
+                "himself",
+                "pron.",
+                "他自己"
+              ],
+              [
+                "hurt",
+                "v.",
+                "弄伤（过去式也是 hurt）"
+              ],
+              [
+                "fall off",
+                "phr.",
+                "从……上摔下来"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -5250,7 +5386,54 @@ window.JINAN_PAPERS.push({
               "dentist n. 牙医"
             ]
           },
-          "stemZh": "你应该______ (see) 牙医，并拍一张 X 光片。"
+          "stemZh": "你应该______ (see) 牙医，并拍一张 X 光片。",
+          "sit": {
+            "fill": "see",
+            "en": "You should see the dentist and get an X-ray.",
+            "zh": "你应该去看牙医，并拍一张 X 光片。",
+            "ask": "空格前面是 should（应该），后面是 the dentist（牙医），这里缺的是应该做的事。\n提示词 see 在这里是“看（医生）”，see the dentist 就是“去看牙医”。\nshould 后面的动词用原形，所以 see 不用变。后面的 get 也是原形，前后一样。",
+            "parts": [
+              [
+                "You should",
+                "你应该",
+                "should 是“应该”，用来给别人提建议，后面接动词原形。"
+              ],
+              [
+                "see",
+                "去看",
+                "see 在这里是“看（医生）”。前面有 should，所以用原形。"
+              ],
+              [
+                "the dentist",
+                "牙医",
+                "dentist 是“牙医”。see the dentist 是“看牙医”。"
+              ],
+              [
+                "and",
+                "并",
+                "and 是“并且”，连接两件应该做的事：看牙医和拍 X 光片。"
+              ],
+              [
+                "get an X-ray",
+                "拍一张 X 光片",
+                "get an X-ray 是“拍 X 光片”。X 读作 /eks/，开头是元音，所以前面用 an，不用 a。"
+              ]
+            ],
+            "e": "不要填 to see，也不要填 seeing 或 saw。should 后面直接接动词原形，中间不加 to。",
+            "k": "给建议：should + 动词原形",
+            "w": [
+              [
+                "see the dentist",
+                "phr.",
+                "看牙医"
+              ],
+              [
+                "get an X-ray",
+                "phr.",
+                "拍 X 光片"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -5271,7 +5454,59 @@ window.JINAN_PAPERS.push({
               "large adj. 大的"
             ]
           },
-          "stemZh": "维多利亚瀑布是世界上______ (large) 的瀑布之一。"
+          "stemZh": "维多利亚瀑布是世界上______ (large) 的瀑布之一。",
+          "sit": {
+            "fill": "largest",
+            "en": "Victoria Falls is one of the world's largest waterfalls.",
+            "zh": "维多利亚瀑布是世界上最大的瀑布之一。",
+            "ask": "空格后面是 waterfalls（瀑布），这里缺的是什么样的瀑布。提示词 large 是“大的”。\n前面有 one of（……之一）和 the world's（世界上的），说的是在全世界的瀑布里排在最前面的几个，意思是“最大的”。\nlarge 要变成“最大的”。它本来就用 e 结尾，只加 st，写成 largest。",
+            "parts": [
+              [
+                "Victoria Falls is",
+                "维多利亚瀑布是",
+                "Victoria Falls 是“维多利亚瀑布”，是一个地方的名字。它虽然有 s，说的却是一个地方，所以用 is。"
+              ],
+              [
+                "one of",
+                "之一",
+                "one of 是“……之一”，后面的名词要用复数。"
+              ],
+              [
+                "the world's",
+                "世界上",
+                "world 是“世界”，加上 's 表示“世界的”，说明是在全世界的范围里比。这里已经有 the 了，largest 前面不用再加 the。"
+              ],
+              [
+                "largest",
+                "最大的",
+                "large 是“大的”，largest 是“最大的”。large 用 e 结尾，所以只加 st。"
+              ],
+              [
+                "waterfalls",
+                "瀑布#2",
+                "waterfall 是“瀑布”。前面有 one of，是从很多瀑布里说其中一个，所以加 s。"
+              ]
+            ],
+            "e": "不要填 larger。larger 是“更大的”，用来比较两个。这里是和全世界的瀑布比，要用 largest。也不要多写一个 e，拼成 largeest。",
+            "k": "最……的之一：one of the（或 one of the world's）+ 最……的 + 复数名词",
+            "w": [
+              [
+                "large",
+                "adj.",
+                "大的（最大的是 largest）"
+              ],
+              [
+                "waterfall",
+                "n.",
+                "瀑布"
+              ],
+              [
+                "one of",
+                "phr.",
+                "……之一"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -5292,7 +5527,54 @@ window.JINAN_PAPERS.push({
               "give it a go 试一试"
             ]
           },
-          "stemZh": "谢谢你的建议！它让我______ (decide) 试一试。"
+          "stemZh": "谢谢你的建议！它让我______ (decide) 试一试。",
+          "sit": {
+            "fill": "decide",
+            "en": "Thanks for your advice! It made me decide to give it a go.",
+            "zh": "谢谢你的建议！它让我决定试一试。",
+            "ask": "空格前面是 It made me（它让我），这里缺的是让我做了什么事。It（它）指前一句的 your advice（你的建议）。\n提示词 decide 是“决定”，后面接 to give it a go（试一试），合起来是“决定试一试”。\nmade 是 make（让）的过去式。make + 人 + 动词原形，是“让某人做某事”，所以 decide 不用变。",
+            "parts": [
+              [
+                "Thanks for your advice",
+                "谢谢你的建议",
+                "thanks for 是“因为……而感谢”。advice 是“建议”，不能加 s。"
+              ],
+              [
+                "It made me",
+                "它让我",
+                "It（它）指 your advice（你的建议）。made 是 make（让）的过去式。make 后面接人用 me，不用 I。"
+              ],
+              [
+                "decide",
+                "决定",
+                "decide 是“决定”。前面有 made me，所以用动词原形。"
+              ],
+              [
+                "to give it a go",
+                "试一试",
+                "decide to do 是“决定做某事”，所以 give 前面有 to。give it a go 是“试一试”，这里的 it 指想要尝试的那件事。"
+              ]
+            ],
+            "e": "不要填 to decide，也不要看到 made 是过去式就填 decided。make + 人后面的动词用原形，前面不加 to。",
+            "k": "让某人做某事：make + 人 + 动词原形",
+            "w": [
+              [
+                "decide",
+                "v.",
+                "决定"
+              ],
+              [
+                "advice",
+                "n.",
+                "建议（不能加 s）"
+              ],
+              [
+                "give it a go",
+                "phr.",
+                "试一试"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -5313,7 +5595,59 @@ window.JINAN_PAPERS.push({
               "supply n. 供应物资（常用复数）"
             ]
           },
-          "stemZh": "记得在台风来临之前，在家里储存一些应急______ (supply)。"
+          "stemZh": "记得在台风来临之前，在家里储存一些应急______ (supply)。",
+          "sit": {
+            "fill": "supplies",
+            "en": "Remember to store some emergency supplies at home before the typhoon.",
+            "zh": "记得在台风来临之前，在家里储存一些应急物资。",
+            "ask": "空格前面是 store some emergency（储存一些应急的），这里缺的是储存的东西。\n提示词 supply 在这里是名词（东西的名字），意思是“物资、储备用品”，emergency supplies 是“应急物资”。\n前面有 some（一些），应急物资也有很多样，所以用复数。supply 用 y 结尾，y 前面是 l，要把 y 变成 i 再加 es，写成 supplies。",
+            "parts": [
+              [
+                "Remember to",
+                "记得",
+                "remember to do 是“记得去做某事”，to 后面用动词原形。"
+              ],
+              [
+                "store some emergency",
+                "储存一些应急",
+                "store 在这里是动词，意思是“储存”。some 是“一些”。emergency 是“紧急情况”，放在 supplies 前面，说明是应急用的。"
+              ],
+              [
+                "supplies",
+                "物资",
+                "supply 指“物资”时常用复数。把 y 变成 i 再加 es，写成 supplies。"
+              ],
+              [
+                "at home",
+                "在家里",
+                "at home 是“在家里”，home 前面不加 the。"
+              ],
+              [
+                "before the typhoon",
+                "在台风来临之前",
+                "before 是“在……之前”，typhoon 是“台风”。中文里的“来临”是为了读得顺加上的。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 supply，忘了用复数；写成 supplys。y 前面是 l 这样的辅音字母，要把 y 变成 i 再加 es。",
+            "k": "some + 能数的东西，用复数；辅音字母 + y 结尾，y 变 i 加 es",
+            "w": [
+              [
+                "supply",
+                "n.",
+                "物资；储备用品（常用复数 supplies）"
+              ],
+              [
+                "store",
+                "v.",
+                "储存"
+              ],
+              [
+                "emergency",
+                "n.",
+                "紧急情况"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

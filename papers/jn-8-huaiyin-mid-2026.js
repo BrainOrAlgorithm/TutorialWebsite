@@ -862,8 +862,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Will you eat its fruit?\" I asked.",
-          "zh": "“您能吃到它结的果子吗？”我问道。",
+          "en": "\"Will you eat its fruit?\"",
+          "zh": "“您能吃到它结的果子吗？”",
           "words": [
             {
               "w": "fruit",
@@ -871,6 +871,12 @@ window.JINAN_PAPERS.push({
               "zh": "水果；果实"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I asked.",
+          "zh": "我问道。",
+          "words": []
         },
         {
           "para": 4,

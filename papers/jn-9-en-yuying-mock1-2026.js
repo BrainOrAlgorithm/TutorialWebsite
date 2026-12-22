@@ -6040,7 +6040,59 @@ window.JINAN_PAPERS.push({
             "Did you use to drink a cup of coffee in the morning?",
             "Did you use to drink coffee?"
           ],
-          "stemZh": "A：______？\nB：是的，我过去常常这样。但现在我习惯早上喝茶了。"
+          "stemZh": "A：______？\nB：是的，我过去常常这样。但现在我习惯早上喝茶了。",
+          "sit": {
+            "en": "Did you use to drink coffee in the morning?",
+            "zh": "你过去常常在早上喝咖啡吗？",
+            "see": "图里一个女孩在桌子旁边，双手捧着杯子。她身边有一台咖啡机，壶里有咖啡，桌上还有吃的。",
+            "ask": "B 回答 Yes, I used to（是的，我过去常常这样），说明 A 问的是“你过去常常……吗”。\nB 又说 But now I am used to drinking tea in the morning（但现在我习惯早上喝茶了）。现在早上喝茶，看图可以知道，以前早上喝的是咖啡。\n问过去的事，用 Did 开头。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问过去的事，Did 放在最前面。B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "use to",
+                "过去常常",
+                "used to 是“过去常常”，说以前常做、现在不做了。前面已经有 Did，used 就变回原形 use（原形就是没有变化的样子）。"
+              ],
+              [
+                "drink coffee",
+                "喝咖啡",
+                "drink 是“喝”，coffee 是“咖啡”。use to 后面的动词用原形，所以是 drink。"
+              ],
+              [
+                "in the morning",
+                "在早上",
+                "in the morning 是“在早上”，和 B 句里的 in the morning 对得上。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you use to have coffee for breakfast?",
+                "have 也可以表示“喝”，for breakfast 是“当早餐”"
+              ],
+              [
+                "Did you use to drink coffee?",
+                "不写 in the morning，意思也清楚"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Did you used to，前面有了 Did，后面要用 use，不加 d；写成 use to drinking，这里的 use to 后面接动词原形 drink。B 句里的 am used to drinking 是“习惯做某事”，和这里不是一个意思。",
+            "k": "问过去的习惯：Did you use to + 动词原形 …?",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常（后面接动词原形）"
+              ],
+              [
+                "be used to",
+                "phr.",
+                "习惯于（后面接动词的 -ing 形式）"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -6074,7 +6126,64 @@ window.JINAN_PAPERS.push({
             "It's by teaching others.",
             "It is by teaching others."
           ],
-          "stemZh": "A：他最喜欢的学习方式是什么？\nB：______。"
+          "stemZh": "A：他最喜欢的学习方式是什么？\nB：______。",
+          "sit": {
+            "en": "His favorite way of learning is by teaching others.",
+            "zh": "他最喜欢的学习方式是教别人。",
+            "see": "图的标题是“费曼学习法”，下面是一个分成六层的三角形。最下面一层写着“教授给别人”和 90%，前面打了一个勾。",
+            "ask": "A 问 What's his favorite way of learning?（他最喜欢的学习方式是什么？）B 要说出一种学习方式。看图里打勾的一层，是教别人。\nA 用的是 What's（What is），说的是现在的情况，所以 B 也用一般现在时，用 is。",
+            "parts": [
+              [
+                "His favorite",
+                "他最喜欢的",
+                "A 问的是 his（他的），回答也用 His。favorite 是“最喜欢的”。"
+              ],
+              [
+                "way of learning",
+                "学习方式",
+                "way 是“方式”，way of learning 是“学习的方式”。of 后面接动词，用 -ing 形式，所以是 learning。"
+              ],
+              [
+                "is",
+                "是",
+                "前面说的 way（方式）只有一种，所以用 is。"
+              ],
+              [
+                "by teaching others",
+                "教别人",
+                "by 是“通过”，中文里可以不说出来。by 后面接动词，用 -ing 形式，所以 teach（教）写成 teaching。others 是“别的人”。"
+              ]
+            ],
+            "also": [
+              [
+                "His favorite way of learning is teaching others.",
+                "不写 by，意思一样"
+              ],
+              [
+                "He learns best by teaching others.",
+                "意思是“他通过教别人学得最好”，换了一种说法"
+              ]
+            ],
+            "e": "常见的错有两个：写成 by teach others，by 后面的动词要加 ing；开头写成 He favorite way，“他的”是 His，不是 He。",
+            "k": "说做事的方式：by + 动词 -ing",
+            "w": [
+              [
+                "way of learning",
+                "phr.",
+                "学习的方式"
+              ],
+              [
+                "others",
+                "pron.",
+                "别的人"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（某种方式）"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -6105,7 +6214,54 @@ window.JINAN_PAPERS.push({
             "I should use a dictionary to look them up.",
             "We should use a dictionary to look them up."
           ],
-          "stemZh": "A：阅读时遇到生词，你应该怎么做？\nB：______。"
+          "stemZh": "A：阅读时遇到生词，你应该怎么做？\nB：______。",
+          "sit": {
+            "en": "I should look them up in a dictionary.",
+            "zh": "我应该在词典里查它们。",
+            "see": "图不太清楚，能看出是一本翻开的书，纸上印满了小字。遇到生词时要翻的书，就是词典。",
+            "ask": "A 问 What should you do when you meet new words while reading?（阅读时遇到生词，你应该怎么做？）B 要说出自己应该做的事，看图是查词典。\nA 用了 should you（你应该），B 就用 I should（我应该）来回答，should 后面的动词用原形。",
+            "parts": [
+              [
+                "I should",
+                "我应该",
+                "A 问 you（你），B 回答时换成 I（我）。should 是“应该”。"
+              ],
+              [
+                "look them up",
+                "查它们",
+                "look up 是“查”。them（它们）指 A 句里的 new words（生词）。要查的东西用 them 表示时，放在 look 和 up 中间。should 后面用原形，所以是 look。"
+              ],
+              [
+                "in a dictionary",
+                "在词典里",
+                "dictionary 是“词典”，in a dictionary 是“在一本词典里”，前面要有 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I should look up the new words in a dictionary.",
+                "不用 them，直接写 the new words（这些生词），可以放在 up 后面"
+              ],
+              [
+                "We should use a dictionary to look them up.",
+                "use a dictionary 是“用词典”，to look them up 说用来做什么"
+              ]
+            ],
+            "e": "不要写成 look up them。them 要放在 look 和 up 中间，写成 look them up。",
+            "k": "查生词：look + it / them + up + in a dictionary",
+            "w": [
+              [
+                "look up",
+                "phr.",
+                "查（词典、资料）"
+              ],
+              [
+                "dictionary",
+                "n.",
+                "词典"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -6134,7 +6290,59 @@ window.JINAN_PAPERS.push({
             "What year was the camera invented?",
             "When did people invent the camera?"
           ],
-          "stemZh": "A：______？\nB：在 1826 年。"
+          "stemZh": "A：______？\nB：在 1826 年。",
+          "sit": {
+            "en": "When was the camera invented?",
+            "zh": "照相机是什么时候发明的？",
+            "see": "图里是一台老式照相机，前面有一个很大的镜头。",
+            "ask": "B 回答 In 1826（在 1826 年），是一个年份，所以 A 问的是“什么时候”，用 When 开头。\n图里是照相机。照相机和年份放在一起，问的就是它是什么时候发明的。\n照相机是被人发明的，1826 年又是过去，所以用 was + 动词的过去分词（跟在 was 后面用的形式）。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，用来问时间。"
+              ],
+              [
+                "was",
+                "是",
+                "was 是 is 的过去式。1826 年是过去，the camera 又只有一个，所以用 was。变成问句时，was 放到 the camera 前面。"
+              ],
+              [
+                "the camera",
+                "照相机",
+                "camera 是“照相机”。the camera 在这里说的是照相机这种东西。"
+              ],
+              [
+                "invented",
+                "发明的",
+                "invent（发明）的过去分词是 invented。was invented 合起来是“被发明”。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the first camera invented?",
+                "first 是“第一台”，问第一台照相机"
+              ],
+              [
+                "When did people invent the camera?",
+                "换成 people（人们）来发明，前面用了 did，所以 invent 用原形"
+              ]
+            ],
+            "e": "不要写成 When did the camera invent? 这样意思变成照相机自己去发明东西。也不要漏掉 invented 末尾的 ed。",
+            "k": "问东西是什么时候发明的：When was + 东西 + invented?",
+            "w": [
+              [
+                "invent",
+                "v.",
+                "发明"
+              ],
+              [
+                "camera",
+                "n.",
+                "照相机"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -6161,7 +6369,64 @@ window.JINAN_PAPERS.push({
             "Is it used to make noodles?",
             "Is this machine used to make noodles?"
           ],
-          "stemZh": "A：______？\nB：是的。我经常用它来做一些当早餐。"
+          "stemZh": "A：______？\nB：是的。我经常用它来做一些当早餐。",
+          "sit": {
+            "en": "Is the machine used for making noodles?",
+            "zh": "这台机器是用来做面条的吗？",
+            "see": "图里是一台机器，上面写着“面条机”，旁边有一个手摇的把手，下面垂着一根根面条。",
+            "ask": "B 回答 Yes, it is（是的），说明 A 是用 Is 开头来问的，it（它）指图里的机器。\nB 又说 I often use it to make some for breakfast（我经常用它来做一些当早餐），这里没有说 some（一些）是什么，看图上的“面条机”三个字和垂下来的面条，就知道指的是面条。\n所以 A 问的是：这台机器是用来做面条的吗？",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "the machine 只有一台，所以用 is。变成问句时，Is 放到最前面。"
+              ],
+              [
+                "the machine",
+                "这台机器",
+                "machine 是“机器”，指图里的面条机。"
+              ],
+              [
+                "used for",
+                "用来",
+                "is used for 是“被用来做……”。used 是 use（用）的过去分词，机器是被人用的，所以写成 used。"
+              ],
+              [
+                "making noodles",
+                "做面条",
+                "for 后面接动词，用 -ing 形式，make（做）去掉 e 再加 ing，写成 making。noodle 是“面条”，说的不止一根，加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Is the machine used to make noodles?",
+                "这里的 is used to 后面接动词原形 make，意思是“被用来做”"
+              ],
+              [
+                "Is it used for making noodles?",
+                "用 it（它）代替 the machine"
+              ]
+            ],
+            "e": "常见的错有两个：写成 used for make noodles，for 后面的动词要加 ing；写成 Does the machine use for，B 回答的是 it is，所以 A 要用 Is 来问。",
+            "k": "问用途：Is + 东西 + used for + 动词 -ing …?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "machine",
+                "n.",
+                "机器"
+              ],
+              [
+                "noodle",
+                "n.",
+                "面条"
+              ]
+            ]
+          }
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分",

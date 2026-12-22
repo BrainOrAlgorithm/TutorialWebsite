@@ -101,7 +101,7 @@
   ask: "问的是：Pip 遇到松鼠以后，为什么能克服恐惧。看他遇到松鼠以后心里多了什么，再看最后一段说的原因。",
   m: [
     ["D|needed to help","意思相同",22,"a need to help","Pip 看见小松鼠以后，心里多了一样东西：a need to help（需要去帮忙）。D 选项的 needed to help（需要帮助）说的就是它。","需要帮助","需要去帮忙"],
-    ["题目|get over his fear","看这里就知道",30,"didn't shake anymore","Pip 以前一害怕就发抖，现在他 didn't shake anymore（不再发抖了）。这说明他克服了恐惧。","克服恐惧","不再发抖了"],
+    ["题目|get over his fear","看这里就知道",30,"didn't shake anymore","以前暴风雨一来，Pip 就浑身发抖，现在他 didn't shake anymore（不再发抖了）。这说明他克服了恐惧。","克服恐惧","不再发抖了"],
     ["31|someone else","指的是",21,"a baby squirrel","Pip 不发抖，是因为他忙着为 someone else（别人）勇敢起来。这个“别人”就是第 3 段说的 a baby squirrel（一只小松鼠）。","别人","一只小松鼠"],
     ["题目|Why","最后说出了原因",41,"because someone needed him to","最后一句说，他能直面暴风雨，是因为有人需要他。someone（有人）指的也是那只小松鼠。","为什么","因为有人需要他这样做"] ],
   l: "小松鼠需要他，他要去帮忙，就顾不上害怕了，所以选 D。",
@@ -172,7 +172,7 @@
 "33": {
   ask: "问的是：第 3 段画线的 block out 是什么意思。不认识没关系，想一想厚窗帘有什么用，再看后面的句子怎样说新网。",
   m: [
-    ["16|hang thick curtains","窗帘用来对付它",16,"traffic noise","人们挂厚窗帘，是为了对付 traffic noise（交通噪音）。挂上以后，传进屋里的噪音就变少了。","挂上厚厚的窗帘","交通噪音"],
+    ["16|hang thick curtains","用来对付噪音",16,"traffic noise","人们挂厚窗帘，是为了对付 traffic noise（交通噪音）。挂上以后，传进屋里的噪音就变少了。","挂上厚厚的窗帘","交通噪音"],
     ["16|It","指的是",15,"creating greater webs with stronger silk and more connection points","这一句的 It（这），指的是上一句说的办法：织更大、更结实的网。作者说，蜘蛛织新网就像人们挂厚窗帘，作用是一样的。","这","织出更大的网，用更结实的蛛丝，并增加更多的连接点"],
     ["16|block out","新网也有这作用",18,"sending fewer vibrations to spiders","后面说，新网传给蜘蛛的震动更少了（fewer）。新网和厚窗帘作用一样，所以窗帘也是让噪音变少。","隔绝","传给蜘蛛的（噪音）震动更少了"],
     ["A|Reduce","意思一致",18,"sending fewer vibrations to spiders","fewer 是“更少的”。让东西变少，就是 Reduce（减少）。","减少","传给蜘蛛的（噪音）震动更少了"] ],
@@ -204,7 +204,7 @@
   m: [
     ["B|Clever Change","就是这个词",20,"this clever change","第 4 段说到 this clever change（这一巧妙的改变）。B 选项里的 Clever Change 就是这两个词。","巧妙改变","这一巧妙的改变"],
     ["20|this clever change","指的是",14,"city spiders making changes in their webs","“这一巧妙的改变”，指的是第 3 段说的事：城市里的蜘蛛正在改变它们的网。全文最重要的就是这件事。","这一巧妙的改变","城市里的蜘蛛正在改变它们的网"],
-    ["B|for Noise","为了解决它",15,"solved the noise problem","蜘蛛改变自己的网，是为了解决噪音问题。B 选项的 for Noise（为应对噪音）说出了这个原因。","为应对噪音","解决噪音问题"] ],
+    ["B|for Noise","为的是解决噪音",15,"solved the noise problem","蜘蛛改变自己的网，是为了解决噪音问题。B 选项的 for Noise（为应对噪音）说出了这个原因。","为应对噪音","解决噪音问题"] ],
   l: "文章写的是蜘蛛为了应对噪音，巧妙地改变了自己的网，所以选 B。",
   w: {
     A: "原文没有说噪音杀死了昆虫，只说噪音太多时，蜘蛛可能很难察觉到昆虫（hard for spiders to notice）。",
@@ -232,7 +232,7 @@
   z: "这个团队也在努力把自己的技艺传授给更年轻的学生",
   m: [
     ["B|younger students","指的是同样的人",15,"younger ones","上一句的 younger ones 是“更年轻的学生”，ones 代替的是 students（学生）。B 选项的 younger students 说的是同样的人。","更年轻的学生","更年轻的学生"],
-    ["B|pass on their skills","就是帮他们这样",15,"practice and improve","上一句说，年龄大一些的学生帮助他们练习、进步。这样做，就是把技艺传授给他们。","把自己的技艺传授","练习、进步"],
+    ["B|pass on their skills","就是帮他们这样",15,"practice and improve","上一句说，年龄大一些的学生帮助更年轻的学生练习、进步。这样做，就是把技艺传授给更年轻的学生。","把自己的技艺传授","练习、进步"],
     ["B|The team","指的是",13,"the dance team","The team（这个团队）指的是第 3 段第一句里的 the dance team（这支舞蹈团队）。这一段一直在讲这个团队。","这个团队","这支舞蹈团队"] ],
   l: "上一句讲大一些的学生帮助更年轻的学生，这里接着讲团队把技艺传给他们，所以选 B。",
   w: {
@@ -245,7 +245,7 @@
 "38": {
   ask: "问的是：最后一段画线的句子是什么意思。先弄懂这句话，再看第 4 段说雨代表什么。",
   m: [
-    ["B|Spring","就是这个词",24,"brings spring","画线句说喜雨 brings spring（带来春天），也就是春天来了。B 选项说的也是春天到来。","春天","带来春天"],
+    ["B|Spring","就是这个词",24,"spring","画线句说喜雨 brings spring（带来春天），也就是春天来了。B 选项说的也是春天到来。","春天","春天"],
     ["B|hope","雨就代表它",18,"a sign of new life and hope","第 4 段说，雨是新生命和希望的象征。所以喜雨带来春天，也就带来了希望。","希望","新生命和希望的象征"],
     ["B|good luck","意思相近",24,"good things will happen","画线句的后半句说，好事将会发生。有好事发生，就是有好运。","好运","好事将会发生"],
     ["B|good luck","也在说好运",20,"a lucky year","第 4 段还说，“雨水”节气这一天下雨，预示着 a lucky year（吉利的一年）。吉利的一年，就是有好运的一年。","好运","吉利的一年"] ],
@@ -254,7 +254,7 @@
     A: "画线句只说好事将会发生，没有说只在下雨天。only（只）说得太满了。",
     B: "“春天”“希望”“好运”三样，和画线句、第 4 段都对得上。",
     C: "展现中国艺术之美的是舞蹈《喜雨》：Joyful Rain has shown the beauty of Chinese art。这不是画线句的意思。",
-    D: "原文说舞蹈和“雨水”节气都代表 hope（希望），但那是第 4 段的话，没有解释画线句。" },
+    D: "画线句没有说到“雨水”节气，只说喜雨带来春天，好事将会发生。节气（the solar term）是第 4 段讲的内容，不是这句话的意思。" },
   k: "理解句意：看雨代表什么",
   e: "容易错选 A，因为画线句里有雨也有好事，但它没有说好事只在下雨天才有。" },
 "39": {
@@ -326,7 +326,7 @@
   z: "另一方面，越来越多的人选择去公园锻炼身体",
   m: [
     ["D|For another","前后要配对",9,"For one thing","For one thing… For another… 是“一方面……另一方面……”，常常一起用。前面已经有了“一方面”，这里就该说“另一方面”。","另一方面","一方面"],
-    ["____","下一句指的就是它",13,"That","下一句的 That（这）指的就是本句说的事：更多的人去公园锻炼。That's why 是“这就是为什么”，前面是原因，后面是结果。","","这"],
+    ["____","就是下面的“这”",13,"That","下一句的 That（这）指的就是本句说的事：更多的人去公园锻炼。That's why 是“这就是为什么”，前面是原因，后面是结果。","","这"],
     ["D|exercise","引出结果",13,"provide yards for playing ball games","因为去公园锻炼的人多，所以很多公园提供球类运动场地，还经常举办健身活动。原因和结果对得上。","锻炼身体","提供球类运动场地"] ],
   l: "前面有“一方面”，后面讲打球和健身，所以填 D：另一方面，越来越多的人去公园锻炼。",
   w: {
@@ -345,7 +345,7 @@
   m: [
     ["B|good for the environment too","说的是同一件事",14,"environmental protection ideas","上一句说，公园的设计者还融入了环保理念。公园里有环保的做法，所以对环境也有好处。","对环境也有好处","环保理念"],
     ["____","下面举例子证明",16,"Take Huashan Wetland Park as an example","下一句说，以华山湿地公园为例。例子要用来证明前面的话，所以要看这个例子讲了什么。","","以华山湿地公园为例"],
-    ["B|good for the environment too","例子里的好处",18,"fully reuses rainwater and creates green energy","这个公园充分地循环利用雨水，还产生绿色能源。这些都是对环境的好处，正好证明本句。","对环境也有好处","充分地循环利用雨水，并产生绿色能源"] ],
+    ["B|good for the environment too","例子里的好处",18,"fully reuses rainwater and creates green energy","华山湿地公园充分地循环利用雨水，还产生绿色能源。这两样都是对环境的好处，正好证明本句。","对环境也有好处","充分地循环利用雨水，并产生绿色能源"] ],
   l: "上一句讲环保理念，后面的例子讲对环境的好处，所以填 B：公园对环境也有好处。",
   w: {
     A: "这句是第 3 段的开头，讲的是文化和锻炼，填在第 42 空。",
@@ -362,14 +362,14 @@
   z: "随着济南变得越来越绿，“公园城市”正在成为现实",
   m: [
     ["E|the park city","下一句的“它”",20,"It","下一句说，它（It）满足了人们的需求。It 指的就是 E 选项里的 the park city（公园城市）。","公园城市","它"],
-    ["E|becomes greener","开头也这样说",2,"make our city greener","第 1 段说，政府一直在努力让城市变得更绿。E 选项说济南越来越绿，说明这件事正在做到。","变得越来越绿","让我们的城市变得更绿"],
-    ["20|meets people's needs for a better living experience","第 4 段也说过",14,"meeting people's needs","第 4 段开头说，公园满足了人们的需求，还融入了环保理念。最后一段又说到人们的需求和自然环境，所以这里是在总结全文。","满足了人们对更美好生活体验的需求","满足人们的需求"] ],
+    ["E|becomes greener","开头也这样说",2,"make our city greener","第 1 段说，政府一直在努力让城市变得更绿。E 选项说济南越来越绿，说明这个目标正在实现。","变得越来越绿","让我们的城市变得更绿"],
+    ["20|meets people's needs for a better living experience","第 4 段也说过",14,"meeting people's needs","第 4 段开头说，公园的设计者除了满足人们的需求，还融入了环保理念。最后一段又说到人们的需求和自然环境，所以这里是在总结全文。","满足了人们对更美好生活体验的需求","满足人们的需求"] ],
   l: "下一句的“它”指“公园城市”，“越来越绿”又和开头对得上，所以填 E。",
   w: {
     A: "这句后面要讲公园的别的用处，可这里已经是最后一段了。它填在第 42 空。",
-    B: "它只说了环境这一点，下一句还说到了人们的需求。它填在第 44 空。",
+    B: "这句只说了环境这一点，可下一句还说到了人们的需求。它填在第 44 空。",
     C: "全文讲的是公园，没有讲在室内锻炼。它是多出来的选项。",
-    D: "For another（另一方面）要接在“一方面”后面，不能开始最后一段。它填在第 43 空。",
+    D: "For another（另一方面）要接在“一方面”后面，不能放在最后一段的开头。它填在第 43 空。",
     E: "有 the park city（公园城市），下一句的 It（它）就知道指什么了。",
     F: "它有的是 323 leisure parks（323 个休闲公园），是复数，不能用下一句的 It（它）来代替。它填在第 41 空。",
     G: "公园的数量减少，和全文讲的公园越来越多正好相反。它是多出来的选项。" },
@@ -393,7 +393,7 @@
   ask: "这一空是 Judy 问的话，Lisa 在下一句用 Yes 回答。四个选项都能用 Yes 回答，所以要看 Yes 后面说了什么。",
   z: "她邀请别人了吗",
   m: [
-    ["C|other people","说的就是别人",6,"Everyone got the invitation card","下一句 Lisa 说，每个人都收到了邀请卡，只有她没有。这说的就是别人都被邀请了。","别人","每个人都收到了邀请卡"],
+    ["C|other people","说的就是别人",6,"Everyone got the invitation card","下一句 Lisa 说，每个人都收到了邀请卡，只有自己没有。这说的就是别人都被邀请了。","别人","每个人都收到了邀请卡"],
     ["____","下一句的回答",6,"Yes","下一句开头是 Yes（是的），说明 Judy 问的是“是不是”“有没有”这样的问题。","","是的"],
     ["C|invite","就是这个词",4,"didn't invite me","上一句 Lisa 说，Ella 没有邀请她。Judy 听了就接着问，有没有邀请别人。","邀请","没有邀请我"] ],
   l: "Lisa 回答说每个人都收到了邀请卡，所以 Judy 问的是“她邀请别人了吗”，选 C。",
@@ -405,7 +405,7 @@
   k: "补全对话：看 Yes 后面的话",
   e: "容易只看到 Yes（是的）就随便选，可四个选项都能用 Yes 回答，要看后面说的邀请卡。" },
 "48": {
-  ask: "这一空是 Lisa 说的话。前半句说她很生气，说了伤人的话，下一句 Judy 给她出主意，中间要填她现在怎么样。",
+  ask: "这一空是 Lisa 说的话。空格前面说她很生气，说了伤人的话，下一句 Judy 给她出主意，中间要填她现在怎么样。",
   z: "我现在感觉很糟糕",
   m: [
     ["B|awful","因为做了这件事",8,"said something hurtful","Lisa 说，她对 Ella 说了些伤人的话。伤害了最好的朋友，自己心里也会不好受。","很糟糕","说了些伤人的话"],
@@ -420,10 +420,10 @@
   k: "补全对话：说出现在的感受",
   e: "容易错选 D，因为她们是最好的朋友，但这时候刚吵过架，不能说总是相处得很好。" },
 "49": {
-  ask: "这一空是 Judy 出的主意。上一句 Lisa 不想打电话，后半句说到了 the message（短信），两头都要接得上。",
+  ask: "这一空是 Judy 出的主意。上一句 Lisa 不想打电话，空格后面说到了 the message（短信），两头都要接得上。",
   z: "你可以给她发一条短信",
   m: [
-    ["A|a text message","后面说的就是它",11,"the message","后半句说，你可以在短信里（in the message）表达你的情绪。the message（那条短信）指的就是 A 选项里的 a text message（一条短信）。","一条短信","短信#2"],
+    ["A|a text message","后面说的就是它",11,"the message","空格后面说，你可以在短信里（in the message）表达你的情绪。the message（那条短信）指的就是 A 选项里的 a text message（一条短信）。","一条短信","短信#2"],
     ["____","换一个办法",10,"don't want to talk about it on the phone","上一句 Lisa 说，她不想在电话里谈这件事。it（这件事）指的是她和 Ella 吵架的事。所以 Judy 要换一个办法。","","不想在电话里谈这件事"] ],
   l: "不想打电话，就换成发短信，后面又说在短信里表达情绪，所以选 A。",
   w: {
@@ -432,7 +432,7 @@
     C: "“说出你的想法”没有说用什么办法，后面的 the message（短信）也不知道指什么。",
     D: "“当面谈谈”就用不着短信了，和后面的 in the message（在短信里）矛盾。" },
   k: "补全对话：看 the message 指什么",
-  e: "容易错选 D，因为不打电话也可以当面谈，但后半句说的是在短信里表达情绪。" },
+  e: "容易错选 D，因为不打电话也可以当面谈，但空格后面说的是在短信里表达情绪。" },
 "50": {
   ask: "这一空是 Lisa 最后说的话。看 Judy 在上一句说了什么祝愿，再想怎样回答。",
   z: "我也希望如此",
@@ -451,7 +451,7 @@
   z: "独自",
   m: [
     ["already got their own social circle","前后对比",2,"a quiet stranger","前半句说，同学们都已经有了自己的社交圈子。后半句说，我只是一个默不作声的陌生人。别人有伴，我没有伴，所以是一个人站着。","已经有了自己的社交圈子","默不作声的陌生人"],
-    ["____","后面也说孤单",7,"lonely","第 2 段说，作者感到 lonely（孤单）。这也说明他刚来的时候总是一个人。","","孤单"] ],
+    ["____","后面也说孤单",7,"lonely","第 2 段说，作者感到 lonely（孤单）。这也说明他刚来的时候没有伴。","","孤单"] ],
   l: "同学们都有伴，作者是没有伴的陌生人，所以选 alone（独自）。",
   r: "alone 在这里是副词，放在 standing（站着）后面，说明是怎样站着的：一个人站着。",
   w: {
@@ -484,9 +484,9 @@
   l: "by myself 是“独自”，主语是 I（我），所以选 myself（我自己）。",
   r: "myself 是代词，意思是“我自己”，放在 by 后面。by myself 是固定的说法，意思是“独自”。by 后面用哪一个，要看主语：主语是 I，就用 myself。",
   w: {
-    A: ["pron.","by himself 他独自；teach himself 他自学","He looked at himself in the mirror before school.","上学前，他在镜子里看了看{自己}。","himself 是“他自己”，主语要是 he（他），可这里的主语是 I（我）。"],
+    A: ["pron.","by himself 他独自；teach himself 他自学","He looked at himself in the mirror before school.","上学前，他在镜子里看了看{自己}。","himself 是“他自己”，说的是另一个男孩或男人。这里的主语是 I（我），作者在说自己，所以不对。"],
     B: ["pron.","by myself 我独自；enjoy myself 我玩得开心","I told myself to be brave on the first day.","第一天，我告诉{自己}要勇敢。","myself 是“我自己”，和主语 I（我）对得上。"],
-    C: ["pron.","by herself 她独自；help herself 她自己取用","She introduced herself to everyone in our class.","她向我们班每个人介绍了{自己}。","herself 是“她自己”，主语要是 she（她），可这里的主语是 I（我）。"],
+    C: ["pron.","by herself 她独自；help herself 她自己取用","She introduced herself to everyone in our class.","她向我们班每个人介绍了{自己}。","herself 是“她自己”，说的是一个女孩或女人。这里的主语是 I（我），作者在说自己，所以不对。"],
     D: ["pron.","by itself 它独自；自动地","The cat is washing itself under the tree.","那只猫正在树下清洗{自己}。","itself 是“它自己”，说的是东西或动物，不能说“我”。"] },
   k: "代词辨析：by 加“自己”，看主语",
   e: "容易错选 A，因为前面说作者是 a shy boy（一个害羞的男孩），但讲故事的人用的是 I（我），不是 he（他）。" },
@@ -500,7 +500,7 @@
   w: {
     A: ["adj.","be shocked at… 对……感到震惊","I was shocked when I heard the bad news.","听到这个坏消息，我很{震惊}。","震惊是因为发生了很意外的事，可这里只是走过说笑的同学。"],
     B: ["adj.","be pleased with… 对……满意","The teacher was pleased with my English homework.","老师对我的英语作业很{满意}。","“高兴的”是好的感受，和“孤单”相反。"],
-    C: ["adj.","be amazed at… 对……感到惊讶","We were amazed by the size of the new school.","新学校这么大，我们都很{惊讶}。","这里没有发生让人惊讶的事，和“孤单”也不是一类感受。"],
+    C: ["adj.","be amazed at… 对……感到惊讶","We were amazed at the size of the new school.","新学校这么大，我们都很{惊讶}。","这里没有发生让人惊讶的事，和“孤单”也不是一类感受。"],
     D: ["adj.","feel down 情绪低落","I often feel down when I miss my old friends.","想念老朋友时，我常常感到{情绪低落}。","和“孤单”一样是不好的感受，放在一起正合适。"] },
   k: "形容词辨析：和 lonely 同一类感受",
   e: "容易不敢选 D，因为只知道 down 是“向下”，不知道它还能说心情，意思是“情绪低落的”。" },
@@ -513,7 +513,7 @@
   l: "本来就不好受，现在又更加担心了，“更加”用 even，所以选 even。",
   r: "even 是副词，放在 more worried（更担心的）前面，意思是“更加”，说明程度又加深了。",
   w: {
-    A: ["adv.","not… yet 还没有……","He has not made any new friends yet.","他{还}没有交到新朋友。","yet 常用在否定句和疑问句里，不能放在 more worried 前面表示“更加”。"],
+    A: ["adv.","not… yet 还没有……","He has not made any new friends yet.","他{还}没有交到新朋友。","yet 常用在否定句和疑问句里，意思是“还没”“已经”，一般不用来说“更加担心”。"],
     B: ["adv.","even better 更加好；even more 更加","The second math test was even harder than the first.","第二次数学考试比第一次{还要}难。","even 放在 more worried 前面，就是“更加担心”，意思正合适。"],
     C: ["adv.","still doing sth. 仍然在做某事","It was late, but she was still doing her homework.","已经很晚了，她{仍然}在做作业。","still 常说“仍然”，表示情况没有变。这里是比以前更担心了，情况变了。"],
     D: ["adv.","Have you ever…? 你曾经……吗？","Have you ever visited a school in another city?","你{曾经}参观过别的城市的学校吗？","ever 是“曾经”，不能放在 more worried 前面表示“更加”。"] },
@@ -557,7 +557,7 @@
   r: "heard 是谓语动词，主语是 I。讲过去的事，用一般过去时，hear 的过去式是 heard，不加 ed。hear … crying 是“听到……正在喊”。",
   w: {
     A: ["v.","feel nervous 感到紧张","I felt very nervous on my first day here.","来这里的第一天，我{感到}很紧张。","声音不是用身体去感觉的，要用耳朵听。"],
-    B: ["v.","find out 弄清楚；find a seat 找到座位","She found her lost notebook under the desk.","她在课桌下{找到}了丢失的笔记本。","作者没有在找声音，是突然听到的。"],
+    B: ["v.","find out 弄清楚；find a seat 找到座位","She found her lost notebook under the desk.","她在课桌下{发现}了丢失的笔记本。","作者没有在找声音，是突然听到的。"],
     C: ["v.","hear sb. doing sth. 听到某人正在做某事","I heard someone singing in the music room.","我{听到}有人在音乐教室里唱歌。","听到一个微弱的声音，搭配正好。"],
     D: ["v.","see sb. doing sth. 看见某人正在做某事","We saw some boys playing basketball after school.","放学后，我们{看见}几个男生在打篮球。","声音看不见。下一句他转过身以后，才看见那个女孩。"] },
   k: "动词辨析：声音要用“听到”",
@@ -712,12 +712,12 @@
   ask: "这一空要填一个连词。空格前后都是完整的话，要看前面的动作做到什么时候为止。",
   z: "直到",
   m: [
-    ["sat there every day","做到这时候为止",19,"I was ready","前面说妈妈每天坐在那儿，后面说我准备好了。她一直陪着，等到我准备好，中间要用“直到”连起来。","每天坐在那儿","我准备好"],
-    ["____","没有催他",19,"didn't push me","前半句说，妈妈没有逼我（didn't push me）。不催、不逼，就是愿意一直等下去，所以用“直到”。","","没有逼我"] ],
-  l: "妈妈每天坐着陪他，一直等到他准备好，所以填 until（直到）。填 till 或 before 也对。",
+    ["sat there every day","做到这时候为止",19,"I was ready","这是 Harry 教练在讲自己小时候的事。他的妈妈每天坐在那儿，一直等到他准备好。所以中间要用“直到”连起来。","每天坐在那儿","我准备好"],
+    ["____","没有催他",19,"didn't push me","前半句说，Harry 的妈妈没有逼他（didn't push me）。不催、不逼，就是愿意一直等下去，所以用“直到”。","","没有逼我"] ],
+  l: "Harry 的妈妈每天坐在那儿，一直等到他准备好，所以填 until（直到）。填 till 或 before 也对。",
   r: "until 是连词，后面接完整的句子 I was ready（我准备好）。它说明前面的动作一直做到什么时候。till 也是“直到”，before 是“在……之前”，都说得通。",
   k: "连词 until：一直做到什么时候",
-  e: "容易填 when（当……时候），但这里说的是每天都坐着陪他，一直到他准备好，不是准备好了才来坐。" },
+  e: "容易填 when（当……时候），但这里说的是妈妈每天都坐在那儿，一直到他准备好，不是准备好了才来坐。" },
 "71": {
   ask: "括号里给的是形容词 slow（慢的）。要做的事：看这一空修饰谁，再决定变成什么词。注意它在句子的开头。",
   z: "慢慢地",
@@ -789,7 +789,7 @@ zw: {
   "sec-1-g1|3|most of all": "最",
   "sec-1-g1|4|blow": "刮起来",
   "sec-1-g1|4|hide": "躲",
-  "sec-1-g1|7|far from": "离家很远",
+  "sec-1-g1|7|far from": "很远",
   "sec-1-g1|10|appear": "刮了起来",
   "sec-1-g1|12|go up": "竖了起来",
   "sec-1-g1|14|start doing sth": "开始",
@@ -801,7 +801,7 @@ zw: {
   "sec-1-g1|22|something else": "多了一样东西",
   "sec-1-g1|23|hop": "蹦",
   "sec-1-g1|24|follow": "跟",
-  "sec-1-g1|27|lead": "带到了",
+  "sec-1-g1|27|lead": "带",
   "sec-1-g1|28|inside": "里",
   "sec-1-g1|28|just as": "就在",
   "sec-1-g1|30|anymore": "不再",
@@ -828,7 +828,7 @@ zw: {
   "sec-1-g2|17|instead": "只不过",
   "sec-1-g2|22|inspire": "带来",
   "sec-1-g3|1|fall": "落",
-  "sec-1-g3|1|arrive": "一到",
+  "sec-1-g3|1|arrive": "到",
   "sec-1-g3|2|joyful": "喜",
   "sec-1-g3|2|ancient": "古",
   "sec-1-g3|2|poem": "诗",
@@ -855,7 +855,7 @@ zw: {
   "sec-2|1|spring": "泉",
   "sec-2|2|outer": "城郊",
   "sec-2|4|so that": "让",
-  "sec-2|5|more than": "40 多",
+  "sec-2|5|more than": "多",
   "sec-2|5|kind": "类型",
   "sec-2|6|choose to do sth": "选择",
   "sec-2|10|opera": "戏",

@@ -5780,6 +5780,47 @@ window.JINAN_PAPERS.push({
               "have a cold 感冒",
               "have a headache 头疼"
             ]
+          },
+          "sit": {
+            "en": "I have a fever.",
+            "zh": "我发烧了。",
+            "ask": "先看是谁、怎么了：谁是“我”，情况是“发烧了”。\n说的是现在的身体情况，用一般现在时。中文的“了”在这里不表示过去。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，什么时候都要大写。"
+              ],
+              [
+                "have a fever",
+                "发烧了",
+                "have a fever 是“发烧”。have 在这里是“得了（病）”，fever 是“发烧”，前面要加 a。主语是 I，所以用 have，不用 has。"
+              ]
+            ],
+            "also": [
+              [
+                "I have a temperature.",
+                "temperature 是“体温”，have a temperature 也是“发烧”"
+              ],
+              [
+                "I have got a fever.",
+                "have got 和 have 意思一样，说话时常用"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I am fever，“发烧”要用 have，不用 am；漏掉 a，写成 I have fever。",
+            "k": "说生了什么病：主语 + have / has + a + 病的名字",
+            "w": [
+              [
+                "have a fever",
+                "phr.",
+                "发烧"
+              ],
+              [
+                "fever",
+                "n.",
+                "发烧"
+              ]
+            ]
           }
         },
         {
@@ -5808,7 +5849,49 @@ window.JINAN_PAPERS.push({
               "What's wrong with sb.? 某人怎么了？",
               "What's the matter with sb.? 某人怎么了？"
             ]
-          }
+          },
+          "sit": {
+            "en": "What's wrong with you?",
+            "zh": "怎么了？",
+            "ask": "看到对方不舒服或者遇到了事，就会问“怎么了？”。中文没有说“你”，英文可以用 with you 说清楚问的是对方。\n问的是现在的情况，用一般现在时，用 is。",
+            "parts": [
+              [
+                "What's wrong",
+                "怎么了",
+                "What's 是 What is 的缩写。wrong 是“不对劲的、出了问题的”，What's wrong 是“出了什么问题”。"
+              ],
+              [
+                "with you",
+                "",
+                "with 后面接人，说是谁出了问题。with you 指对方，中文里没有单独的字。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the matter with you?",
+                "matter 是“麻烦事”，前面要加 the"
+              ],
+              [
+                "What's wrong?",
+                "不写 with you，也是“怎么了”"
+              ]
+            ],
+            "e": "不要写成 What's the wrong with you? wrong 前面不加 the。换成 matter 时才要加 the，写成 What's the matter with you?",
+            "k": "问人怎么了：What's wrong with + 人?",
+            "w": [
+              [
+                "wrong",
+                "adj.",
+                "不对劲的；出了问题的"
+              ],
+              [
+                "What's the matter?",
+                "phr.",
+                "怎么了？"
+              ]
+            ]
+          },
+          "stemZh": "怎么了？"
         },
         {
           "id": "78",
@@ -5826,6 +5909,37 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "forgive v. 原谅（forgive-forgave-forgiven）",
               "forgive sb. for doing sth. 原谅某人做了某事"
+            ]
+          },
+          "sit": {
+            "en": "I forgive you.",
+            "zh": "我原谅你。",
+            "ask": "先找出谁、做什么：谁是“我”，做的事是“原谅”，原谅的人是“你”。\n说的是现在的态度，用一般现在时。英文的顺序和中文一样。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，放在最前面，要大写。"
+              ],
+              [
+                "forgive",
+                "原谅",
+                "forgive 是“原谅”。主语是 I，动词用原形，不加 s。"
+              ],
+              [
+                "you",
+                "你",
+                "forgive 后面直接接人，中间不加别的词。"
+              ]
+            ],
+            "e": "常见的错有两个：拼写漏掉末尾的 e，写成 forgiv；多写一个 to，写成 forgive to you。forgive 后面直接接人。",
+            "k": "原谅某人：forgive + 人",
+            "w": [
+              [
+                "forgive",
+                "v.",
+                "原谅（过去式 forgave）"
+              ]
             ]
           }
         },
@@ -5860,6 +5974,62 @@ window.JINAN_PAPERS.push({
               "test n. 检查；测试",
               "check-up n. 体检；检查"
             ]
+          },
+          "sit": {
+            "en": "We will need to do a test.",
+            "zh": "我们将需要做一个检查。",
+            "ask": "先找出谁、做什么：谁是“我们”，做的事是“需要做一个检查”。\n“将”说的是以后的事，用 will + 动词原形。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，放在最前面。"
+              ],
+              [
+                "will",
+                "将",
+                "will 是“将、会”，说以后的事，后面的动词用原形。"
+              ],
+              [
+                "need",
+                "需要",
+                "need 是“需要”。前面有 will，所以用原形。"
+              ],
+              [
+                "to do",
+                "做",
+                "need to + 动词原形，是“需要做某事”，所以是 to do。"
+              ],
+              [
+                "a test",
+                "一个检查",
+                "test 除了“考试”，还可以指身体等方面的“检查、化验”。只做一个，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "We will need to have a check-up.",
+                "check-up 是“身体检查”，have a check-up 是“做身体检查”"
+              ],
+              [
+                "We will need to do a check.",
+                "check 也是“检查”"
+              ]
+            ],
+            "e": "不要写成 We will need do a test。need 后面再接动词时，中间要有 to，写成 need to do。",
+            "k": "将需要做某事：will need to + 动词原形",
+            "w": [
+              [
+                "need to do",
+                "phr.",
+                "需要做某事"
+              ],
+              [
+                "test",
+                "n.",
+                "检查；化验；测试"
+              ]
+            ]
           }
         },
         {
@@ -5883,6 +6053,53 @@ window.JINAN_PAPERS.push({
               "overcome v. 克服",
               "fear n. 恐惧"
             ]
+          },
+          "sit": {
+            "en": "I should get over the fear.",
+            "zh": "我应该克服这恐惧。",
+            "ask": "先找出谁、做什么：谁是“我”，做的事是“克服这恐惧”。\n“应该”用 should，后面的动词用原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，要大写。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，不管主语是谁，样子都不变。"
+              ],
+              [
+                "get over",
+                "克服",
+                "get over 是“克服”，两个词合在一起用。should 后面用原形，所以是 get。"
+              ],
+              [
+                "the fear",
+                "这恐惧",
+                "fear 是“恐惧、害怕”。说的是“这”一种恐惧，所以前面加 the，也可以用 this。"
+              ]
+            ],
+            "also": [
+              [
+                "I should overcome this fear.",
+                "overcome 一个词就是“克服”，this 是“这”"
+              ]
+            ],
+            "e": "不要写成 I should to get over the fear。should 后面直接接动词原形，不加 to。",
+            "k": "应该做某事：should + 动词原形",
+            "w": [
+              [
+                "get over",
+                "phr.",
+                "克服"
+              ],
+              [
+                "fear",
+                "n.",
+                "恐惧；害怕"
+              ]
+            ]
           }
         },
         {
@@ -5891,7 +6108,8 @@ window.JINAN_PAPERS.push({
           "answer": "It's the longest river in the world.",
           "accept": [
             "It's the longest river in the world.",
-            "It is the longest river in the world."
+            "It is the longest river in the world.",
+            "It's the world's longest river."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 形容词最高级 the + -est + in ...",
@@ -5903,6 +6121,47 @@ window.JINAN_PAPERS.push({
               "long adj. 长的（longer, longest）",
               "river n. 河",
               "in the world 在世界上"
+            ]
+          },
+          "sit": {
+            "en": "It's the longest river in the world.",
+            "zh": "它是世界上最长的河。",
+            "ask": "先看这句话在说什么：说的是“它”，它是什么？是世界上最长的河。\n说的是一直都这样的事实，用一般现在时，用 is。\n“最长的”是和所有的河比出来的，long（长的）是短的词，后面加 est，前面加 the，写成 the longest。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）指这条河。"
+              ],
+              [
+                "the longest",
+                "最长的",
+                "long 是“长的”，后面加 est 变成 longest（最长的）。说“最……的”，前面要加 the。"
+              ],
+              [
+                "river",
+                "河",
+                "river 是“河”。最长的只有一条，所以不加 s。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”，说比较的范围。英文放在句子最后。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 longest 前面的 the；写成 the most long river，long 是短的词，“最长的”直接加 est，写成 longest。",
+            "k": "……里最……的：the + 短的形容词加 est + 名词 + in + 范围",
+            "w": [
+              [
+                "long",
+                "adj.",
+                "长的（最长的是 longest）"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ]
             ]
           }
         },
@@ -5947,6 +6206,57 @@ window.JINAN_PAPERS.push({
               "reduce v. 减少；减轻",
               "stress n. 压力"
             ]
+          },
+          "sit": {
+            "en": "My hobby helps me to reduce my stress.",
+            "zh": "我的爱好帮助我解压。",
+            "ask": "先找出谁、做什么：主语是“我的爱好”，做的事是“帮助我解压”。\n说的是平时一直这样，用一般现在时。\n“解压”就是减轻压力，写成 reduce my stress。",
+            "parts": [
+              [
+                "My hobby",
+                "我的爱好",
+                "hobby 是“爱好”。这里只说一个爱好，所以不变复数。"
+              ],
+              [
+                "helps me",
+                "帮助我",
+                "help 是“帮助”。主语 My hobby 只有一个，所以动词后面加 s。动词后面的“我”用 me。"
+              ],
+              [
+                "to reduce my stress",
+                "解压",
+                "help 人 to do 是“帮助某人做某事”，这里的 to 可以省略。reduce 是“减少、减轻”，stress 是“压力”。"
+              ]
+            ],
+            "also": [
+              [
+                "My hobby helps me relieve stress.",
+                "省掉 to，relieve 是“缓解”，relieve stress 也是“解压”"
+              ],
+              [
+                "My hobby helps me to release stress.",
+                "release 是“释放”，release stress 是“释放压力”"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 help 加 s；写成 helps me reducing，help 人后面接 to + 动词原形，或者直接接动词原形。",
+            "k": "帮助某人做某事：help + 人 + (to) + 动词原形",
+            "w": [
+              [
+                "reduce",
+                "v.",
+                "减少；减轻"
+              ],
+              [
+                "stress",
+                "n.",
+                "压力"
+              ],
+              [
+                "hobby",
+                "n.",
+                "爱好"
+              ]
+            ]
           }
         },
         {
@@ -5973,7 +6283,8 @@ window.JINAN_PAPERS.push({
             "I am really sorry to have let everyone down.",
             "I am really sorry to disappoint everyone.",
             "I am really sorry to disappoint everybody.",
-            "I am really sorry for disappointing everyone."
+            "I am really sorry for disappointing everyone.",
+            "I'm really sorry that I have let everyone down."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · be sorry to do + let sb. down",
@@ -5985,6 +6296,66 @@ window.JINAN_PAPERS.push({
               "let sb. down 让某人失望",
               "disappoint v. 使失望",
               "be sorry to do sth. 对做某事感到抱歉"
+            ]
+          },
+          "sit": {
+            "en": "I'm really sorry to let everyone down.",
+            "zh": "我真的很抱歉让所有人失望了。",
+            "ask": "先看是谁、怎么样：谁是“我”，心情是“真的很抱歉”。后面再说为什么抱歉：让所有人失望了。\n说的是现在的心情，用一般现在时，用 I'm。\n为做了某事抱歉，用 sorry to + 动词原形。",
+            "parts": [
+              [
+                "I'm",
+                "我",
+                "I'm 是 I am 的缩写。sorry 不是动词，前面要有 am。"
+              ],
+              [
+                "really sorry",
+                "真的很抱歉",
+                "really 是“真的”，放在 sorry（抱歉的）前面，说非常抱歉。"
+              ],
+              [
+                "to let",
+                "让",
+                "sorry to + 动词原形，说为什么事抱歉。let 要和后面的 down 合起来看，let … down 是“让……失望”。"
+              ],
+              [
+                "everyone",
+                "所有人",
+                "everyone 是“每个人、所有人”，放在 let 和 down 中间。"
+              ],
+              [
+                "down",
+                "失望了",
+                "down 和前面的 let 是一个搭配，不能漏掉。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm really sorry for letting everyone down.",
+                "sorry for 后面的动词要加 ing，let 写成 letting"
+              ],
+              [
+                "I'm really sorry that I let everyone down.",
+                "that 后面接一句完整的话，这里的 let 是过去式，样子不变"
+              ],
+              [
+                "I'm really sorry to disappoint everyone.",
+                "disappoint 一个词就是“使失望”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 make everyone down，“让……失望”是 let … down，这里的 let 不能换成 make；漏掉 am，写成 I really sorry。",
+            "k": "为做了某事抱歉：be sorry to + 动词原形；让某人失望：let + 人 + down",
+            "w": [
+              [
+                "let … down",
+                "phr.",
+                "让……失望"
+              ],
+              [
+                "sorry",
+                "adj.",
+                "抱歉的"
+              ]
             ]
           }
         },
@@ -6018,6 +6389,62 @@ window.JINAN_PAPERS.push({
               "mind n. 头脑；心",
               "remember v. 记得"
             ]
+          },
+          "sit": {
+            "en": "That day will always remain in my mind.",
+            "zh": "我将那一天永远铭记在心中。",
+            "ask": "中文说“我”把那一天记在心里。答案换了一个说法：“那一天”会永远留在我的心里。意思一样，所以主语写 That day（那一天）。\n说的是从今以后一直这样，用 will + 动词原形。\n中文里的“将”在这里是“把”的意思，不用单独翻译。",
+            "parts": [
+              [
+                "That day",
+                "那一天",
+                "that 是“那个”，day 是“天”，合起来是“那一天”。"
+              ],
+              [
+                "will always",
+                "永远",
+                "will 是“会”，说以后的事。always 是“一直、永远”，放在 will 后面、动词前面。"
+              ],
+              [
+                "remain",
+                "铭记",
+                "remain 是“留下、一直在”。那一天留在心里，就是“铭记”。will 后面用原形，所以不加 s。"
+              ],
+              [
+                "in my mind",
+                "在心中",
+                "mind 是“头脑、心里”。in my mind 是“在我的心中”，中文里的“我”就在 my（我的）里。"
+              ]
+            ],
+            "also": [
+              [
+                "I will always remember that day.",
+                "用“我”当主语，remember 是“记住”，和中文的顺序更像"
+              ],
+              [
+                "That day will stay in my mind forever.",
+                "stay 是“留在”，forever 是“永远”，放在句子最后"
+              ]
+            ],
+            "e": "不要写成 That day will always remains in my mind。前面有 will，remain 用原形，不加 s。",
+            "k": "永远留在心中：主语 + will always remain in my mind",
+            "w": [
+              [
+                "remain",
+                "v.",
+                "留下；保持"
+              ],
+              [
+                "mind",
+                "n.",
+                "头脑；心里"
+              ],
+              [
+                "always",
+                "adv.",
+                "一直；永远"
+              ]
+            ]
           }
         },
         {
@@ -6044,7 +6471,9 @@ window.JINAN_PAPERS.push({
             "You won't know his feelings until you talk to him.",
             "You won't understand his feelings until you talk to him.",
             "Not until you talk to him will you know how he feels.",
-            "Not until you talk with him will you know how he feels."
+            "Not until you talk with him will you know how he feels.",
+            "Until you talk to him, you won't know how he feels.",
+            "You can't know how he feels until you talk to him."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · not ... until（直到……才）+ 主将从现",
@@ -6056,6 +6485,62 @@ window.JINAN_PAPERS.push({
               "not ... until 直到……才",
               "talk to / with sb. 和某人交谈",
               "feel v. 感觉"
+            ]
+          },
+          "sit": {
+            "en": "You won't know how he feels until you talk to him.",
+            "zh": "直到你跟他谈过你才能了解他的感受。",
+            "ask": "先找出谁、做什么：谁是“你”，做的事是“了解他的感受”。“直到你跟他谈过”说的是什么时候才能了解。\n“直到……才……”在英文里要反过来想：没谈以前，你不会了解。所以前半句要用“不”，写成 won't know，再接 until。\nwon't 说的是以后的事。until 后面也是以后的事，但是不用 will，用一般现在时 talk。",
+            "parts": [
+              [
+                "You won't know",
+                "你才能了解",
+                "won't 是 will not 的缩写，意思是“不会”。know 是“知道、了解”。not 和后面的 until 合起来，就是“直到……才……”。"
+              ],
+              [
+                "how he feels",
+                "他的感受",
+                "字面意思是“他感觉怎么样”。放在 know 后面，要先写 he 再写动词。he 只有一个人，feel（感觉）加 s。"
+              ],
+              [
+                "until",
+                "直到",
+                "until 是“直到”，后面接一句完整的话。"
+              ],
+              [
+                "you talk to him",
+                "你跟他谈过",
+                "talk to 人，是“跟某人谈话”。to 后面的“他”用 him，不用 he。"
+              ]
+            ],
+            "also": [
+              [
+                "You won't know how he feels until you have talked to him.",
+                "have talked 是“谈过了”，强调先谈完"
+              ],
+              [
+                "You won't understand how he feels until you talk to him.",
+                "understand 是“理解”"
+              ]
+            ],
+            "e": "常见的错有三个：前半句忘了用“不”，写成 You will know；until 后面写成 you will talk；把 how he feels 写成 how does he feel，它放在 know 后面，不用问句的顺序。",
+            "k": "直到……才……：主语 + won't + 动词原形 + until + 一般现在时的句子",
+            "w": [
+              [
+                "not … until …",
+                "phr.",
+                "直到……才……"
+              ],
+              [
+                "talk to",
+                "phr.",
+                "跟……谈话"
+              ],
+              [
+                "feel",
+                "v.",
+                "感觉（过去式 felt）"
+              ]
             ]
           }
         }

@@ -3517,7 +3517,49 @@ window.JINAN_PAPERS.push({
               "favorite sport 最喜欢的运动"
             ]
           },
-          "stemZh": "______ (she) 最喜欢的运动是篮球。"
+          "stemZh": "______ (she) 最喜欢的运动是篮球。",
+          "sit": {
+            "fill": "Her",
+            "en": "Her favorite sport is basketball.",
+            "zh": "她最喜欢的运动是篮球。",
+            "ask": "空格后面是 favorite sport（最喜欢的运动），是东西的名字。空格要说明是谁的运动。\n提示词 she 是“她”。这里要说“她的”，所以 she 要变成 her。\n空格在句子开头，第一个字母要大写，写成 Her。",
+            "parts": [
+              [
+                "Her",
+                "她",
+                "her 是“她的”，后面接东西的名字。放在句子开头，所以大写成 Her。"
+              ],
+              [
+                "favorite",
+                "最喜欢的",
+                "favorite 是“最喜欢的”，放在 sport 前面。"
+              ],
+              [
+                "sport",
+                "运动",
+                "sport 是“运动”，这里只说一项，不加 s。"
+              ],
+              [
+                "is basketball",
+                "是篮球",
+                "主语 Her favorite sport 只有一个，所以用 is。basketball 是“篮球”。"
+              ]
+            ],
+            "e": "不要填 She。中文“她最喜欢的运动”里，“她”后面没有写“的”，意思其实是“她的”，所以英文要用 Her。",
+            "k": "Her favorite + 一类东西 + is + 名称",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她的"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
+          }
         },
         {
           "id": "63",
@@ -3536,7 +3578,54 @@ window.JINAN_PAPERS.push({
               "on the wall 在墙上"
             ]
           },
-          "stemZh": "看！墙上有______画。"
+          "stemZh": "看！墙上有______画。",
+          "sit": {
+            "fill": "a",
+            "en": "Look! There is a picture on the wall.",
+            "zh": "看！墙上有一幅画。",
+            "ask": "空格前面是 There is（有），后面是 picture（画）。picture 没有加 s，前面用的又是 is，说明只有一幅画。\n一幅画，第一次说到，前面用 a（一个）。\npicture 开头的读音不是元音（a、e、i、o、u 常发的那类音），所以用 a，不用 an。",
+            "parts": [
+              [
+                "Look!",
+                "看",
+                "look 是“看”，直接用动词开头，叫对方看过来。"
+              ],
+              [
+                "There is",
+                "有",
+                "There is … 是“（某处）有……”。后面说的东西只有一个，所以用 is。"
+              ],
+              [
+                "a",
+                "一幅",
+                "a 是“一个”，说画时译成“一幅”。"
+              ],
+              [
+                "picture",
+                "画",
+                "picture 是“画、图片”，只有一幅，不加 s。"
+              ],
+              [
+                "on the wall",
+                "墙上",
+                "on 是“在……上面”，wall 是“墙”。画挂在墙面上，用 on。"
+              ]
+            ],
+            "e": "不要填 the，也不要填 an。画是第一次说到，不用 the；picture 开头不是元音，不用 an。",
+            "k": "There is a + 一样东西 + 地点：某处有一个……",
+            "w": [
+              [
+                "a",
+                "art.",
+                "一个；一幅"
+              ],
+              [
+                "on the wall",
+                "phr.",
+                "在墙上"
+              ]
+            ]
+          }
         },
         {
           "id": "64",
@@ -3556,7 +3645,54 @@ window.JINAN_PAPERS.push({
               "with one's parents 和父母一起"
             ]
           },
-          "stemZh": "Emma 和她的父母一起住______中国。"
+          "stemZh": "Emma 和她的父母一起住______中国。",
+          "sit": {
+            "fill": "in",
+            "en": "Emma lives in China with her parents.",
+            "zh": "Emma 和她的父母一起住在中国。",
+            "ask": "空格前面是 lives（住），后面是 China（中国），是一个地方。空格缺的是“在”。\n说“住在某个国家或城市”，用 live in + 地方。\nin 没有别的形式，直接填。",
+            "parts": [
+              [
+                "Emma",
+                "Emma",
+                "Emma 是人名，不用翻译。"
+              ],
+              [
+                "lives",
+                "住",
+                "live 是“住”。说的是现在的情况，用一般现在时。Emma 只有一个人，所以 live 加 s。"
+              ],
+              [
+                "in",
+                "在",
+                "in 是“在……里面”。国家、城市是大地方，前面用 in。"
+              ],
+              [
+                "China",
+                "中国",
+                "China 是“中国”，第一个字母要大写。"
+              ],
+              [
+                "with her parents",
+                "和她的父母一起",
+                "with 是“和……一起”。her（她的）指 Emma 的。parents 是“父母”，两个人，所以有 s。"
+              ]
+            ],
+            "e": "不要填 at 或 on。at 常用在小地方前面，比如 at school（在学校）；on 是“在……上面”。国家前面用 in。",
+            "k": "住在某个国家或城市：live in + 地方",
+            "w": [
+              [
+                "in",
+                "prep.",
+                "在……里面；在（国家、城市）"
+              ],
+              [
+                "live in",
+                "phr.",
+                "住在"
+              ]
+            ]
+          }
         },
         {
           "id": "65",
@@ -3576,7 +3712,49 @@ window.JINAN_PAPERS.push({
               "on the farm 在农场上"
             ]
           },
-          "stemZh": "我想要______ (see) 农场上的动物。"
+          "stemZh": "我想要______ (see) 农场上的动物。",
+          "sit": {
+            "fill": "to see",
+            "en": "I'd like to see the animals on the farm.",
+            "zh": "我想要看农场上的动物。",
+            "ask": "空格前面是 I'd like（我想要），后面是 the animals（动物），中间缺的是想做的事。提示词 see 是“看”，意思正好。\nI'd like 是 I would like 的缩写。想要做某事，说 would like to + 动词原形。动词原形就是动词没有变化的样子。\n所以 see 前面加 to，see 不用变，写成 to see。",
+            "parts": [
+              [
+                "I'd like",
+                "我想要",
+                "I'd 是 I would 的缩写。would like 是“想要”，比 want 更客气。"
+              ],
+              [
+                "to see",
+                "看",
+                "see 是“看、看见”。would like 后面接做的事，要用 to + 动词原形。"
+              ],
+              [
+                "the animals",
+                "动物",
+                "animal 是“动物”，不止一只，所以加 s。the 指的是农场上的那些动物。"
+              ],
+              [
+                "on the farm",
+                "农场上的",
+                "farm 是“农场”，“在农场上”用 on。"
+              ]
+            ],
+            "e": "不要填 see，也不要填 seeing。I like（我喜欢）后面可以接 seeing，但 I'd like（我想要）后面接想做的事，只能用 to see。",
+            "k": "想要做某事：I'd like to + 动词原形",
+            "w": [
+              [
+                "see",
+                "v.",
+                "看；看见"
+              ],
+              [
+                "would like to",
+                "phr.",
+                "想要（做某事）"
+              ]
+            ]
+          }
         },
         {
           "id": "66",
@@ -3596,7 +3774,59 @@ window.JINAN_PAPERS.push({
               "in the city 在城市里"
             ]
           },
-          "stemZh": "这座城市里______ (be) 许多高楼。"
+          "stemZh": "这座城市里______ (be) 许多高楼。",
+          "sit": {
+            "fill": "are",
+            "en": "There are many tall buildings in the city.",
+            "zh": "这座城市里有许多高楼。",
+            "ask": "空格前面是 There，后面是 many tall buildings（许多高楼）。There 和 be 合起来表示“（某处）有……”，空格填 be 的一种形式。\n句子说的是这座城市现在的样子，用一般现在时，要从 is 和 are 里选。\nbuildings 有 s，前面还有 many（许多），说明不止一座，所以用 are。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和后面的 are 合起来才是“有”，这里不是“那里”的意思，所以中文里没有单独的字。"
+              ],
+              [
+                "are",
+                "有",
+                "be 的一种形式。后面说的东西不止一个，用 are。"
+              ],
+              [
+                "many",
+                "许多",
+                "many 是“许多”，说的东西不止一个，所以后面的名词要用复数，也就是表示不止一个的形式。"
+              ],
+              [
+                "tall buildings",
+                "高楼",
+                "tall 是“高的”，building 是“楼房”，不止一座，所以加 s。"
+              ],
+              [
+                "in the city",
+                "这座城市里",
+                "in 是“在……里”，city 是“城市”。"
+              ]
+            ],
+            "e": "常见的错有两个：看到最后的 the city（这座城市）就填 is；看到中文的“有”就填 have。用 is 还是 are，要看空格后面紧跟的东西是一个还是很多个。这里是 many tall buildings（许多高楼），所以用 are。表示“某处有”用 There are，不用 There have。",
+            "k": "There are + many + 名词复数 + 地点：某处有许多……",
+            "w": [
+              [
+                "be",
+                "v.",
+                "是（am、is、are 的原形）；和 there 连用表示“有”"
+              ],
+              [
+                "there are",
+                "phr.",
+                "有（后面的东西不止一个）"
+              ],
+              [
+                "building",
+                "n.",
+                "楼房；建筑物"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -3616,7 +3846,49 @@ window.JINAN_PAPERS.push({
               "in summer 在夏天"
             ]
           },
-          "stemZh": "夏天，Jim 经常和他的父母一起______ (swim)。"
+          "stemZh": "夏天，Jim 经常和他的父母一起______ (swim)。",
+          "sit": {
+            "fill": "swims",
+            "en": "Jim often swims with his parents in summer.",
+            "zh": "夏天，Jim 经常和他的父母一起游泳。",
+            "ask": "空格前面是 Jim often（Jim 经常），后面还没有动作，所以这里缺一个动作。提示词 swim 是“游泳”。\noften（经常）说明是平常的习惯，用一般现在时。\n主语是 Jim，只有一个人，所以 swim 后面加 s，写成 swims。",
+            "parts": [
+              [
+                "Jim often",
+                "Jim 经常",
+                "Jim 是人名。often 是“经常”，放在动词前面。"
+              ],
+              [
+                "swims",
+                "游泳",
+                "原形是 swim（游泳）。Jim 只有一个人，又是经常做的事，所以加 s。"
+              ],
+              [
+                "with his parents",
+                "和他的父母一起",
+                "with 是“和……一起”。his（他的）指 Jim 的。parents 是“父母”。"
+              ],
+              [
+                "in summer",
+                "夏天",
+                "summer 是“夏天”。说在哪个季节，前面用 in。"
+              ]
+            ],
+            "e": "常见的错有两个：看到后面的 parents（父母）就填 swim，其实主语只是前面的 Jim；多写一个 m，写成 swimms。加 s 时不用多写 m，变成 swimming 时才多写一个 m。",
+            "k": "he、she 或一个人的名字 + often + 动词加 s：某人经常做某事",
+            "w": [
+              [
+                "swim",
+                "v.",
+                "游泳"
+              ],
+              [
+                "often",
+                "adv.",
+                "经常"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -3669,7 +3941,7 @@ window.JINAN_PAPERS.push({
               ]
             ],
             "e": "常见的错有两个：忘了加 s，写成 key；把 y 变成 ies，写成 kies。",
-            "k": "are / They 说明不止一个，名词要加 s",
+            "k": "看到 are 和 They（它们），说明东西不止一个，名词用复数（多数名词加 s）",
             "w": [
               [
                 "key",
@@ -3696,7 +3968,49 @@ window.JINAN_PAPERS.push({
               "like doing sth. 喜欢做某事"
             ]
           },
-          "stemZh": "这些书是我______ (sister)。她非常喜欢阅读。"
+          "stemZh": "这些书是我______ (sister)。她非常喜欢阅读。",
+          "sit": {
+            "fill": "sister's",
+            "en": "These books are my sister's. She likes reading very much.",
+            "zh": "这些书是我姐姐的。她非常喜欢阅读。",
+            "ask": "空格前面是 These books are my（这些书是我……）。书不会是“我姐姐”，只能是“我姐姐的”，所以空格要表示“谁的”。\n提示词 sister 是“姐姐或妹妹”。后一句用 She（她），说明只有一个人。\n一个人的东西，在后面加 's，写成 sister's（姐姐的）。",
+            "parts": [
+              [
+                "These books are",
+                "这些书是",
+                "these 是“这些”，后面的 book 要加 s。书不止一本，所以用 are。"
+              ],
+              [
+                "my",
+                "我",
+                "my 是“我的”。中文说“我姐姐”，英文要说 my sister。"
+              ],
+              [
+                "sister's",
+                "姐姐的",
+                "sister 后面加 's，表示“姐姐的”。这里指姐姐的书，books 前面说过了，不用再说一遍。"
+              ],
+              [
+                "She likes reading very much",
+                "她非常喜欢阅读",
+                "She（她）指 my sister（我姐姐）。she 只有一个人，所以 like 加 s。like 后面接 reading（阅读），very much 是“非常”，放在最后。"
+              ]
+            ],
+            "e": "不要填 sisters 或 sisters'。sisters 是“姐妹们”，这样就成了“书是姐妹们”；sisters' 是“姐妹们的”，不止一个人，和后面的 She（她）对不上。",
+            "k": "某个人的：人 + 's",
+            "w": [
+              [
+                "sister",
+                "n.",
+                "姐姐；妹妹"
+              ],
+              [
+                "like reading",
+                "phr.",
+                "喜欢阅读"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -3716,7 +4030,54 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的"
             ]
           },
-          "stemZh": "一些人不喜欢吃麻婆豆腐，______我认为它很美味。"
+          "stemZh": "一些人不喜欢吃麻婆豆腐，______我认为它很美味。",
+          "sit": {
+            "fill": "but",
+            "en": "Some people don't like to eat Mapo tofu, but I think it is delicious.",
+            "zh": "一些人不喜欢吃麻婆豆腐，但我认为它很美味。",
+            "ask": "空格前后各是一句完整的话，空格要填一个词把两句连起来。\n前面说一些人不喜欢吃，后面说我认为很美味，两个看法正好相反，用 but（但是）。\nand 是“和、并且”，用来连接意思一致的话；so 是“所以”，后面接结果。两个都不合适。",
+            "parts": [
+              [
+                "Some people",
+                "一些人",
+                "some 是“一些”，people 是“人们”，本身就表示不止一个人，不加 s。"
+              ],
+              [
+                "don't like to eat",
+                "不喜欢吃",
+                "don't 是 do not 的缩写，表示“不”。people 不止一个人，所以用 don't，不用 doesn't。like to 后面接动词原形，也就是没有变化的样子，所以是 eat（吃）。"
+              ],
+              [
+                "Mapo tofu",
+                "麻婆豆腐",
+                "Mapo tofu 是菜名“麻婆豆腐”，tofu 是“豆腐”。"
+              ],
+              [
+                "but",
+                "但",
+                "but 是“但是”，连接意思相反的两句话。"
+              ],
+              [
+                "I think it is delicious",
+                "我认为它很美味",
+                "think 是“认为”，it（它）指 Mapo tofu（麻婆豆腐），delicious 是“美味的”。"
+              ]
+            ],
+            "e": "不要填 and 或 so。先看前后两句的意思：一个不喜欢，一个觉得好吃，意思相反，就用 but。",
+            "k": "一句话 + but + 意思相反的另一句话",
+            "w": [
+              [
+                "but",
+                "conj.",
+                "但是"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -3745,6 +4106,43 @@ window.JINAN_PAPERS.push({
               "count v. 数数",
               "let sb. do sth. 让某人做某事"
             ]
+          },
+          "sit": {
+            "en": "Let me count.",
+            "zh": "让我数一数。",
+            "ask": "谁：我。做什么：数一数。前面有“让”，用 let（让）开头。\n“让某人做某事”的结构是 let + 人 + 动词原形。动词原形就是动词没有变化的样子。\n这是当面说的话，用动词 Let 开头，所以 Let 也用原形。",
+            "parts": [
+              [
+                "Let me",
+                "让我",
+                "let 是“让”。let 后面的“我”要用 me，不用 I。"
+              ],
+              [
+                "count",
+                "数一数",
+                "count 是“数数”。跟在 let me 后面，用原形，前面不加 to。"
+              ]
+            ],
+            "also": [
+              [
+                "Let me count them.",
+                "多了 them（它们），指要数的那些东西"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Let I count，let 后面要用 me；写成 Let me to count，中间不加 to。",
+            "k": "让某人做某事：let + 人 + 动词原形",
+            "w": [
+              [
+                "count",
+                "v.",
+                "数；数数"
+              ],
+              [
+                "let",
+                "v.",
+                "让"
+              ]
+            ]
           }
         },
         {
@@ -3763,6 +4161,48 @@ window.JINAN_PAPERS.push({
             "trap": "最大丢分点：漏写句尾介词 in（写成 What class are you? 为错句）！",
             "vocab": [
               "in Class ... 在……班"
+            ]
+          },
+          "sit": {
+            "en": "What class are you in?",
+            "zh": "你在哪个班？",
+            "ask": "谁：你。要问的是“哪个班”，用 What class 开头。\n说的是现在在哪个班，用一般现在时。主语是 you（你），用 are。\n回答是 I am in Class 1（我在 1 班）这样的话，里面有 in（在），所以问句最后也要留着 in。",
+            "parts": [
+              [
+                "What class",
+                "哪个班",
+                "what 是“什么”，class 是“班级”，合起来问“哪个班”，放在最前面。"
+              ],
+              [
+                "are you",
+                "你",
+                "平常说 you are（你是、你在），变成问句时把 are 放到 you 前面。"
+              ],
+              [
+                "in",
+                "在",
+                "in 是“在……里”。说“在某个班”，用 in + 班级，比如 in Class 1（在 1 班）。现在班级放到前面去问了，in 就留在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Which class are you in?",
+                "which 是“哪一个”，也可以问哪个班"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 in，写成 What class are you?，这样就没有说出“在”；写成 What class you are in?，are 没有放到 you 前面。",
+            "k": "问在哪个班：What class are you in?",
+            "w": [
+              [
+                "class",
+                "n.",
+                "班级；课"
+              ],
+              [
+                "in",
+                "prep.",
+                "在……里"
+              ]
             ]
           }
         },
@@ -3783,6 +4223,48 @@ window.JINAN_PAPERS.push({
             "trap": "可数名词单数 bottle 前不可裸奔，必须加冠词 a；注意拼写 b-o-t-t-l-e。",
             "vocab": [
               "bottle n. 瓶子"
+            ]
+          },
+          "sit": {
+            "en": "I have a bottle.",
+            "zh": "我有一个瓶子。",
+            "ask": "谁：我。做什么：有。有什么：一个瓶子。\n说的是现在有，用一般现在时。\n主语是 I（我），“有”用 have，不用 has。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，任何时候都大写。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”，说某人有某样东西。主语是 I，所以用 have；主语是 he（他）、she（她）或一个人的名字时，用 has。"
+              ],
+              [
+                "a bottle",
+                "一个瓶子",
+                "bottle 是“瓶子”。只有一个，前面加 a，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I've got a bottle.",
+                "I've got 是 I have got 的缩写，也是“我有”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 There is a bottle，那是“某处有一个瓶子”，没有说是“我”有；漏掉 a，写成 I have bottle。",
+            "k": "某人有某物：I have a + 东西",
+            "w": [
+              [
+                "bottle",
+                "n.",
+                "瓶子"
+              ],
+              [
+                "have",
+                "v.",
+                "有"
+              ]
             ]
           }
         },
@@ -3806,6 +4288,48 @@ window.JINAN_PAPERS.push({
               "office n. 办公室",
               "where adv. 在哪里"
             ]
+          },
+          "sit": {
+            "en": "Where is the office?",
+            "zh": "办公室在哪儿？",
+            "ask": "说的是什么：办公室。要问的是“在哪儿”，用 Where 开头。\n问的是现在在哪儿，用一般现在时。\n办公室只有一个，所以用 is，放在 Where 后面。",
+            "parts": [
+              [
+                "Where",
+                "在哪儿",
+                "where 是“在哪儿”，问地方，放在句子最前面，第一个字母大写。"
+              ],
+              [
+                "is",
+                "",
+                "办公室只有一个，所以用 is。中文说“在哪儿”就够了，英文不能漏掉 is。"
+              ],
+              [
+                "the office",
+                "办公室",
+                "office 是“办公室”。问的是双方都知道的那个办公室，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Where is the teachers' office?",
+                "teachers' 是“老师们的”，说明是老师的办公室"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 Where the office?；照中文的顺序写成 The office is where?，问句要把 Where is 放在最前面。",
+            "k": "问在哪儿：Where is the + 地方或东西?",
+            "w": [
+              [
+                "office",
+                "n.",
+                "办公室"
+              ],
+              [
+                "where",
+                "adv.",
+                "在哪儿"
+              ]
+            ]
           }
         },
         {
@@ -3818,7 +4342,8 @@ window.JINAN_PAPERS.push({
             "Every week we change seats.",
             "We change our seats every week.",
             "Every week, we change our seats.",
-            "Every week we change our seats."
+            "Every week we change our seats.",
+            "We change seats each week."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 固定短语 change seats 与时间状语位置",
@@ -3829,6 +4354,52 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "change seats 换座位",
               "every week 每周"
+            ]
+          },
+          "sit": {
+            "en": "We change seats every week.",
+            "zh": "每周我们换座位。",
+            "ask": "谁：我们。做什么：换座位。多久一次：每周。\n“每周”说明是经常这样，用一般现在时。\n主语是 We（我们），不止一个人，所以 change 用原形，也就是没有变化的样子。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "we 是“我们”，放在句子开头，第一个字母大写。"
+              ],
+              [
+                "change seats",
+                "换座位",
+                "change 是“换”，seat 是“座位”。换座位会用到不止一个座位，所以 seat 加 s。"
+              ],
+              [
+                "every week",
+                "每周",
+                "every 是“每一个”，week 是“周”。every 后面的名词不加 s。英语常把时间放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Every week, we change seats.",
+                "把“每周”放在句子开头，和中文顺序一样"
+              ],
+              [
+                "We change our seats every week.",
+                "多了 our（我们的），意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 change seat，换座位要用 seats；写成 every weeks，every 后面的名词不加 s。",
+            "k": "主语 + 动词 + … + every week：每周做某事",
+            "w": [
+              [
+                "change seats",
+                "phr.",
+                "换座位"
+              ],
+              [
+                "every week",
+                "phr.",
+                "每周"
+              ]
             ]
           }
         },
@@ -3849,6 +4420,48 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "Chinese food 中国食物"
             ]
+          },
+          "sit": {
+            "en": "I like Chinese food.",
+            "zh": "我喜欢中国食物。",
+            "ask": "谁：我。做什么：喜欢。喜欢什么：中国食物。\n说的是平常的喜好，用一般现在时。\n主语是 I（我），like 用原形，也就是没有变化的样子，不加 s。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，任何时候都大写。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。它自己就是动词，前面不用再加 am。"
+              ],
+              [
+                "Chinese food",
+                "中国食物",
+                "Chinese 是“中国的”，第一个字母大写。food 是“食物”，这里是总的说法，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I love Chinese food.",
+                "love 是“很喜欢、爱”，语气更强一点"
+              ]
+            ],
+            "e": "常见的错有两个：写成 China food，China 是“中国”，“中国的”要用 Chinese；写成 I am like，有了 like 就不用 am。",
+            "k": "I like + 喜欢的东西",
+            "w": [
+              [
+                "Chinese",
+                "adj.",
+                "中国的"
+              ],
+              [
+                "food",
+                "n.",
+                "食物"
+              ]
+            ]
           }
         },
         {
@@ -3857,7 +4470,10 @@ window.JINAN_PAPERS.push({
           "answer": "Whose fishing rods are these?",
           "accept": [
             "Whose fishing rods are these?",
-            "Whose are these fishing rods?"
+            "Whose are these fishing rods?",
+            "Whose fishing poles are these?",
+            "Whose are these fishing poles?",
+            "Who do these fishing rods belong to?"
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · Whose 特殊疑问句与复数指示代词",
@@ -3868,6 +4484,53 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "whose pron. 谁的",
               "fishing rod 钓鱼竿"
+            ]
+          },
+          "sit": {
+            "en": "Whose fishing rods are these?",
+            "zh": "这些钓鱼竿是谁的？",
+            "ask": "说的是什么：这些钓鱼竿。要问的是“谁的”，用 Whose 开头。\n问的是现在的情况，用一般现在时。\n中文有“这些”，说明不止一根，所以 rod 要加 s，“是”用 are，“这些”用 these。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "whose 是“谁的”，放在句子最前面，后面可以直接接东西的名字。"
+              ],
+              [
+                "fishing rods",
+                "钓鱼竿",
+                "fishing 是“钓鱼”，rod 是“竿”。不止一根，在 rod 后面加 s。"
+              ],
+              [
+                "are",
+                "是",
+                "钓鱼竿不止一根，所以用 are，不用 is。"
+              ],
+              [
+                "these",
+                "这些",
+                "these 是“这些”，指眼前的几根钓鱼竿。说“这个”才用 this。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose are these fishing rods?",
+                "先问“是谁的”，再说“这些钓鱼竿”，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：把 Whose 写成 Who's，Who's 是 Who is（谁是）的缩写，不是“谁的”；忘了给 rod 加 s，或者把 are 写成 is。",
+            "k": "问是谁的：Whose + 东西（用复数）+ are these?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "fishing rod",
+                "phr.",
+                "钓鱼竿"
+              ]
             ]
           }
         },
@@ -3883,7 +4546,11 @@ window.JINAN_PAPERS.push({
             "I can't find my new ping-pong bat.",
             "I cannot find my new ping-pong bat.",
             "I can't find my new tennis racket.",
-            "I cannot find my new tennis racket."
+            "I cannot find my new tennis racket.",
+            "I can't find my new table tennis bat.",
+            "I cannot find my new table tennis bat.",
+            "I can't find my new badminton racket.",
+            "I cannot find my new badminton racket."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 情态动词否定式（can't find）",
@@ -3895,6 +4562,62 @@ window.JINAN_PAPERS.push({
               "can't find 找不到",
               "bat n. 球拍（乒乓球/棒球等）",
               "racket n. 球拍（网球/羽毛球等）"
+            ]
+          },
+          "sit": {
+            "en": "I can't find my new bat.",
+            "zh": "我找不到我的新球拍了。",
+            "ask": "谁：我。做什么：找不到。找不到什么：我的新球拍。\n“找不到”就是“不能找到”，用 can't（不能）加 find（找到）。\n中文最后有“了”，但说的是现在找不到，所以用 can't（不能），不用 couldn't（过去不能）。can't 后面的动词用原形，也就是没有变化的样子，所以是 find。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，任何时候都大写。"
+              ],
+              [
+                "can't find",
+                "找不到",
+                "can't 是 cannot 的缩写，意思是“不能”。find 是“找到”。合起来就是“找不到”。"
+              ],
+              [
+                "my",
+                "我的",
+                "my 是“我的”，后面接东西的名字。"
+              ],
+              [
+                "new",
+                "新",
+                "new 是“新的”，放在 my 后面、bat 前面。"
+              ],
+              [
+                "bat",
+                "球拍",
+                "bat 是“球拍”，常指乒乓球拍。只有一个，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I can't find my new racket.",
+                "racket 也是“球拍”，常指网球拍、羽毛球拍"
+              ],
+              [
+                "I can't find my new ping-pong bat.",
+                "说清楚是乒乓球拍"
+              ]
+            ],
+            "e": "常见的错有两个：把 find 写成 look for，look for 是“寻找”，说的是找的过程，find 才是“找到”；写成 a my new bat，有了 my 就不能再加 a。",
+            "k": "找不到某物：can't find + my + 东西",
+            "w": [
+              [
+                "find",
+                "v.",
+                "找到"
+              ],
+              [
+                "bat",
+                "n.",
+                "球拍"
+              ]
             ]
           }
         },
@@ -3913,6 +4636,42 @@ window.JINAN_PAPERS.push({
             "trap": "切勿多余写出 Is she a your music teacher? 或漏打问号！",
             "vocab": [
               "music teacher 音乐老师"
+            ]
+          },
+          "sit": {
+            "en": "Is she your music teacher?",
+            "zh": "她是你的音乐老师吗？",
+            "ask": "谁：她。说她是什么人：你的音乐老师。\n说的是现在的情况，用一般现在时。主语是 she（她），只有一个人，“是”用 is。\n中文最后有“吗”，是问句，把 Is 放到最前面。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "平常说 She is（她是），变成问句时把 Is 放到 she 前面，第一个字母大写。"
+              ],
+              [
+                "she",
+                "她",
+                "she 是“她”。不在句子开头了，所以用小写。"
+              ],
+              [
+                "your music teacher",
+                "你的音乐老师",
+                "your 是“你的”，music 是“音乐”，teacher 是“老师”。前面有了 your，就不再加 a 或 the。"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Does she your music teacher?，“是”要用 is，不用 does；把 your（你的）写成 you（你）。",
+            "k": "问她是不是：Is she + 什么人?",
+            "w": [
+              [
+                "music teacher",
+                "phr.",
+                "音乐老师"
+              ],
+              [
+                "your",
+                "pron.",
+                "你的；你们的"
+              ]
             ]
           }
         },
@@ -3937,6 +4696,52 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "chess n. 国际象棋",
               "mother's 妈妈的"
+            ]
+          },
+          "sit": {
+            "en": "This is my mother's chess.",
+            "zh": "这是我妈妈的国际象棋。",
+            "ask": "先找出主语：这。说它是什么：我妈妈的国际象棋。\n说的是眼前的东西，用一般现在时。This（这）只有一个，“是”用 is。\n“妈妈的”要在 mother 后面加 's。",
+            "parts": [
+              [
+                "This is",
+                "这是",
+                "this 是“这”，指眼前的一样东西，后面用 is。"
+              ],
+              [
+                "my mother's",
+                "我妈妈的",
+                "my mother 是“我妈妈”，后面加 's 就是“我妈妈的”。"
+              ],
+              [
+                "chess",
+                "国际象棋",
+                "chess 是“国际象棋”，前面有了 my mother's，不再加 a 或 the。这个词本来就以 ss 结尾，不是复数。"
+              ]
+            ],
+            "also": [
+              [
+                "This is my mom's chess.",
+                "mom 也是“妈妈”，平时说话常用"
+              ],
+              [
+                "This is my mother's chess set.",
+                "chess set 是“一副国际象棋”，指棋盘和棋子"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 's，写成 my mother chess；写成 my mothers chess，少了 s 前面的那一撇，就不是“妈妈的”了。",
+            "k": "这是某人的某物：This is + 人 + 's + 东西",
+            "w": [
+              [
+                "chess",
+                "n.",
+                "国际象棋"
+              ],
+              [
+                "mother",
+                "n.",
+                "妈妈；母亲"
+              ]
             ]
           }
         }

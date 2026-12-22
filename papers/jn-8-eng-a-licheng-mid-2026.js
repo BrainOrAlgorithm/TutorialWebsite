@@ -4354,11 +4354,12 @@ window.JINAN_PAPERS.push({
               "exhibition 展览",
               "first prize 一等奖"
             ]
-          }
+          },
+          "stemZh": "它刚刚在一次学校展览上获得了______ (one) 奖。"
         },
         {
           "id": "67",
-          "stem": "The students and teachers made ______ (thousand) of beautiful tongcao flowers...",
+          "stem": "The students and teachers made ______ (thousand) of beautiful tongcao flowers and the flowers filled up a 24-square-meter exhibition area.",
           "answer": "thousands",
           "accept": [
             "thousands"
@@ -4373,7 +4374,8 @@ window.JINAN_PAPERS.push({
               "thousands of 成千上万的",
               "fill up 填满；占满"
             ]
-          }
+          },
+          "stemZh": "学生和老师们做了______ (thousand) 朵美丽的通草花，这些花摆满了一个 24 平方米的展区。"
         },
         {
           "id": "68",
@@ -4392,7 +4394,8 @@ window.JINAN_PAPERS.push({
               "come from 来自；源于",
               "traditional Chinese medicine 中药"
             ]
-          }
+          },
+          "stemZh": "这种纸来______一种叫作通脱木的传统中药。"
         },
         {
           "id": "69",
@@ -4411,7 +4414,8 @@ window.JINAN_PAPERS.push({
               "try one's best to do sth. 尽最大努力做某事",
               "keep ... alive 使……延续/充满生机"
             ]
-          }
+          },
+          "stemZh": "人们尽最大的努力______ (keep) 这门古老的艺术延续下去。"
         },
         {
           "id": "70",
@@ -4430,7 +4434,8 @@ window.JINAN_PAPERS.push({
               "be famous as 作为……而闻名",
               "feel surprised 感到惊讶"
             ]
-          }
+          },
+          "stemZh": "然而，人们仍然对它们能保持美丽很多年感到______ (surprise)。"
         },
         {
           "id": "71",
@@ -4449,7 +4454,8 @@ window.JINAN_PAPERS.push({
               "step 步骤",
               "petal 花瓣"
             ]
-          }
+          },
+          "stemZh": "制作通草花______ (take) 很多步骤。"
         },
         {
           "id": "72",
@@ -4467,7 +4473,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "shape ... into ... 把……塑造成……"
             ]
-          }
+          },
+          "stemZh": "接下来，把花瓣组合在一起，像______真正的花那样。"
         },
         {
           "id": "73",
@@ -4486,7 +4493,8 @@ window.JINAN_PAPERS.push({
               "member 成员",
               "workshop 工作坊"
             ]
-          }
+          },
+          "stemZh": "Ren Daiyang 在 2023 年______ (become) 这个工作坊的一名成员。"
         },
         {
           "id": "74",
@@ -4504,11 +4512,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "other steps 其他步骤"
             ]
-          }
+          },
+          "stemZh": "对他来说，做出花瓣的形状比其他步骤______ (hard)。"
         },
         {
           "id": "75",
-          "stem": "\"But it teaches ______ (I) to be patient.\" said 13-year-old Zhang Shiyu.",
+          "stem": "But it teaches ______ (I) to be patient.\" said 13-year-old Zhang Shiyu.",
           "answer": "me",
           "accept": [
             "me"
@@ -4523,7 +4532,8 @@ window.JINAN_PAPERS.push({
               "teach sb. to do sth. 教某人做某事",
               "patient 有耐心的"
             ]
-          }
+          },
+          "stemZh": "但是它教______ (I) 要有耐心。”13 岁的 Zhang Shiyu 说。"
         }
       ],
       "translation": [
@@ -4891,6 +4901,52 @@ window.JINAN_PAPERS.push({
               "agree v. 同意",
               "disagree v. 不同意"
             ]
+          },
+          "sit": {
+            "en": "I don't agree.",
+            "zh": "我不同意。",
+            "ask": "先找谁：我，用 I。再找做什么：不同意，“同意”是 agree。\n说的是我现在的想法，用一般现在时。\n意思里有“不”，主语是 I，所以在 agree 前面加 don't。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，放在句子开头。I 在哪里都要大写。"
+              ],
+              [
+                "don't",
+                "不",
+                "don't 是 do not 的缩写。一般现在时里，主语是 I，说“不做某事”就在动词前面加 don't。"
+              ],
+              [
+                "agree",
+                "同意",
+                "agree 是动词，意思是“同意”。don't 后面的动词用原形，所以不用变。"
+              ]
+            ],
+            "also": [
+              [
+                "I disagree.",
+                "disagree 本身就是“不同意”，前面不用再加 don't"
+              ],
+              [
+                "I don't agree with you.",
+                "加上 with you，意思是“不同意你的看法”"
+              ]
+            ],
+            "e": "不要写成 I not agree，也不要写成 I am not agree。agree 是动词，说“不同意”要靠 don't，不能只加 not，也不用 am。",
+            "k": "说“我不做某事”：I don't + 动词原形",
+            "w": [
+              [
+                "agree",
+                "v.",
+                "同意"
+              ],
+              [
+                "disagree",
+                "v.",
+                "不同意"
+              ]
+            ]
           }
         },
         {
@@ -4911,6 +4967,48 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "wall n. 墙；墙壁",
               "blue adj. 蓝色的"
+            ]
+          },
+          "sit": {
+            "en": "The wall is blue.",
+            "zh": "墙是蓝色的。",
+            "ask": "先找说的是什么：墙，用 the wall。再找它怎么样：是蓝色的，用 is blue。\n说的是墙现在的样子，用一般现在时。",
+            "parts": [
+              [
+                "The wall",
+                "墙",
+                "wall 是“墙”。说的是眼前的、大家都知道的那面墙，所以前面加 The。"
+              ],
+              [
+                "is",
+                "是",
+                "The wall 是一面墙，只有一个，所以“是”用 is。"
+              ],
+              [
+                "blue",
+                "蓝色的",
+                "blue 是“蓝色的”，是形容词（说东西怎么样的词）。直接放在 is 后面，前面不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "The walls are blue.",
+                "说的是好几面墙，wall 要加 s，is 也要换成 are"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 The wall blue；在颜色前面多加 a，写成 The wall is a blue。",
+            "k": "说颜色：主语 + is / are + 颜色词",
+            "w": [
+              [
+                "wall",
+                "n.",
+                "墙"
+              ],
+              [
+                "blue",
+                "adj.",
+                "蓝色的"
+              ]
             ]
           }
         },
@@ -4940,6 +5038,52 @@ window.JINAN_PAPERS.push({
               "everything pron. 一切",
               "taste v. 尝起来"
             ]
+          },
+          "sit": {
+            "en": "Everything tastes good.",
+            "zh": "一切尝起来很好。",
+            "ask": "先找说的是什么：一切，用 everything。再找怎么样：尝起来很好，用 taste good。\n说的是现在尝起来的感觉，用一般现在时。\neverything 当作一个东西看，所以动词 taste 后面要加 s。",
+            "parts": [
+              [
+                "Everything",
+                "一切",
+                "everything 是“一切、每样东西”。它虽然指很多东西，英文里却当作一个来看。"
+              ],
+              [
+                "tastes",
+                "尝起来",
+                "taste 是“尝起来”。主语 Everything 当作一个看，所以动词后面加 s，写成 tastes。"
+              ],
+              [
+                "good",
+                "很好",
+                "good 是“好的”。taste 后面接形容词（说东西怎么样的词），说的是食物味道好，所以用 good，不用 well。"
+              ]
+            ],
+            "also": [
+              [
+                "Everything tastes delicious.",
+                "delicious 是“美味的”，说得更具体"
+              ],
+              [
+                "Everything tasted good.",
+                "tasted 是过去式，说的是过去吃的时候味道很好"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 Everything taste good；把 good 写成 well。taste（尝起来）后面要用形容词 good。",
+            "k": "说味道：主语 + taste(s) + 形容词",
+            "w": [
+              [
+                "everything",
+                "pron.",
+                "一切；每样东西"
+              ],
+              [
+                "taste",
+                "v.",
+                "尝起来"
+              ]
+            ]
           }
         },
         {
@@ -4962,6 +5106,52 @@ window.JINAN_PAPERS.push({
               "grandma / grandmother 奶奶；外婆",
               "flower n. 花"
             ]
+          },
+          "sit": {
+            "en": "My grandma loves flowers.",
+            "zh": "我的奶奶爱花。",
+            "ask": "先找谁：我的奶奶，用 my grandma。再找做什么：爱花，用 love flowers。\n说的是她一直都有的喜好，用一般现在时。\n主语是奶奶一个人，不是 I（我）也不是 you（你），所以动词 love 后面要加 s。",
+            "parts": [
+              [
+                "My grandma",
+                "我的奶奶",
+                "my 是“我的”，grandma 是“奶奶”。my 后面直接接人，中间不加 the。"
+              ],
+              [
+                "loves",
+                "爱",
+                "love 是“爱、很喜欢”。主语 My grandma 是一个人，用一般现在时，动词后面加 s，写成 loves。"
+              ],
+              [
+                "flowers",
+                "花",
+                "flower 是“花”。这里说的是喜欢花这一类东西，不是某一朵，所以加 s，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "My grandmother loves flowers.",
+                "grandmother 也是“奶奶”，比 grandma 正式一些"
+              ],
+              [
+                "My grandma likes flowers.",
+                "把 loves 换成 likes（喜欢），意思差不多"
+              ]
+            ],
+            "e": "这句话有两个地方要加 s，都容易漏：写成 My grandma love flower。love 要写成 loves，flower 要写成 flowers。",
+            "k": "说某人喜欢一类东西：一个人 + loves + 复数名词",
+            "w": [
+              [
+                "grandma",
+                "n.",
+                "奶奶；外婆"
+              ],
+              [
+                "flower",
+                "n.",
+                "花"
+              ]
+            ]
           }
         },
         {
@@ -4972,7 +5162,9 @@ window.JINAN_PAPERS.push({
             "I dance better than Emma.",
             "I dance better than Emma does.",
             "I am better at dancing than Emma.",
-            "I'm better at dancing than Emma."
+            "I'm better at dancing than Emma.",
+            "I am a better dancer than Emma.",
+            "I'm a better dancer than Emma."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 副词比较级（well → better）+ than",
@@ -4983,6 +5175,52 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "dance v. 跳舞",
               "better adv. 更好地（well 的比较级）"
+            ]
+          },
+          "sit": {
+            "en": "I dance better than Emma.",
+            "zh": "我跳舞比 Emma 好。",
+            "ask": "先找谁、做什么：我跳舞，用 I dance。再看怎么样：比 Emma 好，是拿两个人来比。\n说的是平时跳舞的水平，用一般现在时，主语是 I，所以 dance 不加 s。\n跳得好是 dance well，well（好地）用来和别人比时要变成 better（更好）。",
+            "parts": [
+              [
+                "I dance",
+                "我跳舞",
+                "dance 在这里是动词，意思是“跳舞”。主语是 I，动词用原形。"
+              ],
+              [
+                "better",
+                "好",
+                "better 是“更好”，是 well（好地）的比较级，也就是两个相比时用的形式。整个词都变了，要单独记。"
+              ],
+              [
+                "than Emma",
+                "比 Emma",
+                "than 是“比”，后面接被比的那个人。英文里 than Emma 放在 better 后面，和中文的顺序不一样。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm better at dancing than Emma.",
+                "be good at 是“擅长”，和别人比时 good 变成 better，at 后面的 dance 要写成 dancing"
+              ],
+              [
+                "I dance better than Emma does.",
+                "does 代替 dances，不写也可以"
+              ]
+            ],
+            "e": "不要照着中文的顺序写成 I dance than Emma good。要先写 better，再写 than Emma。也不要写成 more better，better 本身就是“更好”。",
+            "k": "和别人比：主语 + 动词 + better + than + 某人",
+            "w": [
+              [
+                "better",
+                "adv.",
+                "更好（well 的比较级）"
+              ],
+              [
+                "than",
+                "conj.",
+                "比"
+              ]
             ]
           }
         },
@@ -5003,6 +5241,48 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "should modal v. 应该",
               "different adj. 不同的"
+            ]
+          },
+          "sit": {
+            "en": "Friends should be different.",
+            "zh": "朋友们应该是不同的。",
+            "ask": "先找谁：朋友们，不止一个，用 friends。再找怎么样：应该是不同的，用 should be different。\n说的是一种看法，“应该”用 should，后面的动词用原形。",
+            "parts": [
+              [
+                "Friends",
+                "朋友们",
+                "friend 是“朋友”。“朋友们”不止一个，所以加 s。说的是所有的朋友，前面不加 the。"
+              ],
+              [
+                "should be",
+                "应该是",
+                "should 是“应该”，后面的动词用原形。am、is、are 的原形都是 be，所以写成 should be。"
+              ],
+              [
+                "different",
+                "不同的",
+                "different 是“不同的”，是形容词（说人或东西怎么样的词），放在 be 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Friends should be different from each other.",
+                "加上 from each other，意思是“彼此不同”"
+              ]
+            ],
+            "e": "不要漏掉 be，写成 Friends should different。different 不是动词，should 后面要先有 be。也不要写成 should are，should 后面用原形 be。",
+            "k": "说应该怎么样：主语 + should be + 形容词",
+            "w": [
+              [
+                "should",
+                "v.",
+                "应该（后面接动词原形）"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ]
             ]
           }
         },
@@ -5034,6 +5314,57 @@ window.JINAN_PAPERS.push({
               "put ... on ... 把……放在……上",
               "photo (pl. photos) 照片"
             ]
+          },
+          "sit": {
+            "en": "Can I put some photos on the table?",
+            "zh": "我能放一些照片在桌子上吗？",
+            "ask": "先找谁、做什么：我放照片，用 I put photos。\n句子是问“我能……吗”，用 Can 开头，把 Can 放到 I 前面。\n“在桌子上”说的是放在哪里，用 on the table，写在句子最后。",
+            "parts": [
+              [
+                "Can I",
+                "我能",
+                "can 是“能、可以”。问自己可不可以做某事，把 Can 放到 I 前面。"
+              ],
+              [
+                "put",
+                "放",
+                "put 是“放”。前面有 Can，所以动词用原形。"
+              ],
+              [
+                "some photos",
+                "一些照片",
+                "photo 是“照片”。“一些”说明不止一张，所以加 s，直接写成 photos。这句是请对方答应，所以问句里也用 some，不用换成 any。"
+              ],
+              [
+                "on the table",
+                "在桌子上",
+                "on 是“在……上面”。put … on … 是“把……放在……上”。"
+              ]
+            ],
+            "also": [
+              [
+                "May I put some photos on the table?",
+                "May I 也是问“我可以……吗”，更客气"
+              ],
+              [
+                "Can I put some pictures on the desk?",
+                "picture 也可以指照片，desk 是“书桌”"
+              ]
+            ],
+            "e": "不要写成 I can put some photos on the table? 问句要把 Can 放到 I 前面。photo 的复数是 photos，不要写成 photoes。",
+            "k": "问可不可以做某事：Can I + 动词原形 …?",
+            "w": [
+              [
+                "put",
+                "v.",
+                "放"
+              ],
+              [
+                "photo",
+                "n.",
+                "照片（复数 photos）"
+              ]
+            ]
           }
         },
         {
@@ -5043,7 +5374,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "Where did you get that fan?",
             "Where did you get the fan?",
-            "Where did you get that folding fan?"
+            "Where did you get that folding fan?",
+            "Where did you get that fan from?"
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 一般过去时特殊疑问句（Where did you get...?）",
@@ -5054,6 +5386,57 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "get v. 得到；买到",
               "fan n. 扇子"
+            ]
+          },
+          "sit": {
+            "en": "Where did you get that fan?",
+            "zh": "你从哪里得到那把扇子的？",
+            "ask": "问的是“从哪里”，所以用 Where（哪里）开头。\n再找谁、做什么：你得到那把扇子，用 you get that fan。\n扇子已经到手了，“得到”是过去的事，所以问句里用 did。",
+            "parts": [
+              [
+                "Where",
+                "从哪里",
+                "where 是“哪里”，问地方，放在句子最前面。前面不用再加 from。"
+              ],
+              [
+                "did you",
+                "你",
+                "问过去的事，把 did 放到 you 前面。did 是 do 的过去式。"
+              ],
+              [
+                "get",
+                "得到",
+                "get 是“得到”。前面已经有 did 表示过去，所以 get 用原形，不写成 got。"
+              ],
+              [
+                "that fan",
+                "那把扇子",
+                "that 是“那、那个”，fan 是“扇子”。只有一把，所以 fan 不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Where did you get the fan?",
+                "用 the 指双方都知道的那把扇子"
+              ],
+              [
+                "Where did you get that folding fan?",
+                "folding fan 是“折扇”，说得更具体"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Where did you got that fan，did 后面的动词要用原形 get；漏掉 did，写成 Where you get that fan。",
+            "k": "问过去在哪里做某事：Where did you + 动词原形 …?",
+            "w": [
+              [
+                "get",
+                "v.",
+                "得到（过去式 got）"
+              ],
+              [
+                "fan",
+                "n.",
+                "扇子"
+              ]
             ]
           }
         },
@@ -5076,6 +5459,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "ancient adj. 古老的；古代的",
               "building n. 建筑物"
+            ]
+          },
+          "sit": {
+            "en": "We saw some ancient buildings.",
+            "zh": "我们看到一些古老的建筑物。",
+            "ask": "先找谁：我们，用 we。再找做什么：看到建筑物，用 see buildings。\n“看到”是已经发生的事，用一般过去时，see 要变成 saw。\n“一些”说明建筑物不止一座，building 要加 s。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "we 是“我们”，放在句子开头，说明是谁看到的。"
+              ],
+              [
+                "saw",
+                "看到",
+                "see 是“看到”。事情已经发生了，用过去式 saw。see 变 saw 要单独记。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”，后面接能一个一个数的东西时，那个词要用复数。"
+              ],
+              [
+                "ancient buildings",
+                "古老的建筑物",
+                "ancient 是“古老的”，放在名词前面。building 是“建筑物”，不止一座，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We saw some old buildings.",
+                "old 是“老的、旧的”，也可以说建筑古老"
+              ],
+              [
+                "We see some ancient buildings.",
+                "用一般现在时，说的是现在看到"
+              ]
+            ],
+            "e": "常见的错有两个：把 saw 写成 seed 或 seen，see 的过去式是 saw；忘了给 building 加 s，前面有 some，要写成 buildings。",
+            "k": "说过去看到什么：主语 + saw + some + 复数名词",
+            "w": [
+              [
+                "see",
+                "v.",
+                "看到（过去式 saw）"
+              ],
+              [
+                "ancient",
+                "adj.",
+                "古老的"
+              ],
+              [
+                "building",
+                "n.",
+                "建筑物"
+              ]
             ]
           }
         },
@@ -5102,6 +5541,67 @@ window.JINAN_PAPERS.push({
               "believe v. 相信",
               "bee n. 蜜蜂",
               "important adj. 重要的"
+            ]
+          },
+          "sit": {
+            "en": "Many scientists believe that bees are the most important animals.",
+            "zh": "许多科学家相信蜜蜂是最重要的动物。",
+            "ask": "这句话里有两层：许多科学家相信；相信的内容是“蜜蜂是最重要的动物”。先写第一层，再写内容，中间用 that 连起来。\n说的是现在的看法，两层都用一般现在时。\n“最重要的”是和所有动物比，important 前面要加 the most。",
+            "parts": [
+              [
+                "Many scientists",
+                "许多科学家",
+                "many 是“许多”，后面接复数。scientist 是“科学家”，要加 s。"
+              ],
+              [
+                "believe that",
+                "相信",
+                "believe 是“相信”。主语 scientists 不止一个，所以动词不加 s。that 在这里没有意思，只用来引出相信的内容，可以不写。"
+              ],
+              [
+                "bees are",
+                "蜜蜂是",
+                "bee 是“蜜蜂”。说的是蜜蜂这一类，用复数 bees，所以“是”用 are。"
+              ],
+              [
+                "the most important",
+                "最重要的",
+                "important 是“重要的”。这个词比较长，说“最重要的”不在后面加 est，而是在前面加 the most。"
+              ],
+              [
+                "animals",
+                "动物",
+                "animal 是“动物”。前面的 bees 是复数，这里也用复数 animals。"
+              ]
+            ],
+            "also": [
+              [
+                "Many scientists believe bees are the most important animals.",
+                "省掉 that，意思一样"
+              ],
+              [
+                "Lots of scientists believe that bees are the most important animals.",
+                "lots of 也是“许多”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 most important animals；名词忘了加 s，写成 many scientist 或 bee are。scientists、bees、animals 三个词都要用复数。",
+            "k": "说相信什么：主语 + believe (that) + 一句完整的话",
+            "w": [
+              [
+                "scientist",
+                "n.",
+                "科学家"
+              ],
+              [
+                "believe",
+                "v.",
+                "相信"
+              ],
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ]
             ]
           }
         }

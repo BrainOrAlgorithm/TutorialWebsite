@@ -2261,14 +2261,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He says, \"My car is a small moving home. I enjoy bringing warmth to every trip.\"",
-          "zh": "他说：“我的车是一个会移动的小家。我喜欢为每一趟行程带去温暖。”",
+          "en": "He says, \"My car is a small moving home.",
+          "zh": "他说：“我的车是一个会移动的小家。",
           "words": [
             {
               "w": "moving",
               "pos": "adj.",
               "zh": "移动的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I enjoy bringing warmth to every trip.\"",
+          "zh": "我喜欢为每一趟行程带去温暖。”",
+          "words": [
             {
               "w": "enjoy doing sth",
               "pos": "phr.",
@@ -3523,8 +3530,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Nice to meet you, Miss Wilson. I'm Billy and I really want to [[55|join]] the ballet club.\" Billy says.",
-          "zh": "“很高兴见到您，Wilson 小姐。我叫 Billy，我非常想加入芭蕾舞社团。”Billy 说道。",
+          "en": "\"Nice to meet you, Miss Wilson.",
+          "zh": "“很高兴见到您，Wilson 小姐。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm Billy and I really want to [[55|join]] the ballet club.\"",
+          "zh": "我叫 Billy，我非常想加入芭蕾舞社团。”",
           "words": [
             {
               "w": "join",
@@ -3534,21 +3547,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "\"Sure, Billy.\" Miss Wilson says.",
-          "zh": "“当然可以，Billy。”Wilson 小姐说。",
+          "para": 3,
+          "en": "Billy says.",
+          "zh": "Billy 说道。",
           "words": []
         },
         {
           "para": 4,
-          "en": "\"We dance [[56|from]] 4:00 to 6:00 every afternoon. Come on.\"",
-          "zh": "“我们每天下午从 4 点到 6 点跳舞。来吧。”",
+          "en": "\"Sure, Billy.\"",
+          "zh": "“当然可以，Billy。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Miss Wilson says.",
+          "zh": "Wilson 小姐说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"We dance [[56|from]] 4:00 to 6:00 every afternoon.",
+          "zh": "“我们每天下午从 4 点到 6 点跳舞。",
           "words": [
             {
               "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Come on.\"",
+          "zh": "来吧。”",
+          "words": [
             {
               "w": "come on",
               "pos": "phr.",
@@ -3558,8 +3590,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Great!\" Billy says happily.",
-          "zh": "“太好了！”Billy 高兴地说。",
+          "en": "\"Great!\"",
+          "zh": "“太好了！”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Billy says happily.",
+          "zh": "Billy 高兴地说。",
           "words": [
             {
               "w": "happily",
@@ -3570,14 +3608,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"I can't wait. See you then, Miss Wilson.\"",
-          "zh": "“我等不及了。到时候见，Wilson 小姐。”",
+          "en": "\"I can't wait.",
+          "zh": "“我等不及了。",
           "words": [
             {
               "w": "can't wait",
               "pos": "phr.",
               "zh": "等不及；迫不及待"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "See you then, Miss Wilson.\"",
+          "zh": "到时候见，Wilson 小姐。”",
+          "words": [
             {
               "w": "see you then",
               "pos": "phr.",
@@ -3684,8 +3729,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "At that time, he wants to tell Billy, \"I was wrong, Billy. Your great [[60|love]] for ballet and hard work show that you're right. Ballet isn't for girls only.\"",
-          "zh": "那时，他想告诉 Billy：“我错了，Billy。你对芭蕾的极大热爱和你的刻苦努力证明你是对的。芭蕾并不只适合女孩。”",
+          "en": "At that time, he wants to tell Billy, \"I was wrong, Billy.",
+          "zh": "那时，他想告诉 Billy：“我错了，Billy。",
           "words": [
             {
               "w": "at that time",
@@ -3696,7 +3741,14 @@ window.JINAN_PAPERS.push({
               "w": "wrong",
               "pos": "adj.",
               "zh": "错误的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Your great [[60|love]] for ballet and hard work show that you're right.",
+          "zh": "你对芭蕾的极大热爱和你的刻苦努力证明你是对的。",
+          "words": [
             {
               "w": "love",
               "pos": "n.",
@@ -3708,6 +3760,12 @@ window.JINAN_PAPERS.push({
               "zh": "努力；刻苦"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Ballet isn't for girls only.\"",
+          "zh": "芭蕾并不只适合女孩。”",
+          "words": []
         }
       ]
     },
@@ -3734,7 +3792,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "grow"
           ],
-          "stemZh": "这些小植物在温暖的阳光下快速______ (生长)。"
+          "stemZh": "这些小植物在温暖的阳光下快速______ (生长)。",
+          "sit": {
+            "fill": "grow",
+            "en": "The little plants grow quickly in the warm sun.",
+            "zh": "这些小植物在温暖的阳光下快速生长。",
+            "ask": "空格前面是 The little plants（这些小植物），后面是 quickly（快速地），缺的是植物做的事，要用动词，也就是表示做什么的词。\n提示“生长”，对应的动词是 grow（生长）。\n句子说的是平常的情况，用一般现在时。plants 加了 s，不止一棵，所以 grow 用原形，不加 s。",
+            "parts": [
+              [
+                "The little plants",
+                "这些小植物",
+                "little 是“小的”。plant 是“植物”，不止一棵，所以加 s。"
+              ],
+              [
+                "grow",
+                "生长",
+                "grow 是“生长”。主语 plants（植物）是复数，说的是平常的情况，所以用原形。"
+              ],
+              [
+                "quickly",
+                "快速",
+                "quickly 是“快速地”，由 quick（快的）加 ly 变来，说明长得怎么样。"
+              ],
+              [
+                "in the warm sun",
+                "在温暖的阳光下",
+                "warm 是“温暖的”。sun 在这里是“阳光”。说“在阳光下”，前面用 in。"
+              ]
+            ],
+            "e": "不要填 grows。主语 plants（植物）是复数，动词后面不加 s。也不要填 growth，它是名词“生长”，这里要用动词。",
+            "k": "说平常的情况：复数主语 + 动词原形",
+            "w": [
+              [
+                "grow",
+                "v.",
+                "生长"
+              ],
+              [
+                "plant",
+                "n.",
+                "植物"
+              ],
+              [
+                "quickly",
+                "adv.",
+                "快速地"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -3753,7 +3858,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "finish"
           ],
-          "stemZh": "她想在这个周末______ (完成) 这本小说的阅读。"
+          "stemZh": "她想在这个周末______ (完成) 这本小说的阅读。",
+          "sit": {
+            "fill": "finish",
+            "en": "She wants to finish reading the novel this weekend.",
+            "zh": "她想在这个周末完成这本小说的阅读。",
+            "ask": "空格前面是 wants to（想要），后面是 reading the novel（读这本小说），缺的是一个动词，也就是表示做什么的词。\n提示“完成”，对应的动词是 finish（完成）。finish 后面的动词用 -ing 形式，句子里正好是 reading（读）。\nwant to do sth. 是“想做某事”，to 后面用动词原形，所以 finish 不用变。",
+            "parts": [
+              [
+                "She wants to",
+                "她想",
+                "want to 是“想要”，后面接动词原形。She（她）是一个人，所以 want 后面加 s。"
+              ],
+              [
+                "finish",
+                "完成",
+                "finish 是“完成”。前面有 to，所以用原形，不加 es。"
+              ],
+              [
+                "reading the novel",
+                "这本小说的阅读",
+                "novel 是“小说”。finish doing sth. 是“做完某事”，所以 read（读）写成 reading。"
+              ],
+              [
+                "this weekend",
+                "在这个周末",
+                "weekend 是“周末”。前面有 this（这个），就不用再加 on 或 at。"
+              ]
+            ],
+            "e": "不要填 finishes 或 finished，前面有 to，动词用原形。也不要填 complete，它也是“完成”，但后面一般接东西的名字，不接 reading 这样的 -ing 形式。",
+            "k": "want to + 动词原形：想做某事；finish + 动词 -ing：做完某事",
+            "w": [
+              [
+                "finish",
+                "v.",
+                "完成"
+              ],
+              [
+                "novel",
+                "n.",
+                "小说"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -3772,7 +3919,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "prepare"
           ],
-          "stemZh": "你应该学会______ (准备) 第二天要用的学习用品。"
+          "stemZh": "你应该学会______ (准备) 第二天要用的学习用品。",
+          "sit": {
+            "fill": "prepare",
+            "en": "You should learn to prepare the school things for the next day.",
+            "zh": "你应该学会准备第二天要用的学习用品。",
+            "ask": "空格前面是 learn to（学会），后面是 the school things（学习用品），缺的是对学习用品做的事，要用动词，也就是表示做什么的词。\n提示“准备”，对应的动词是 prepare（准备）。\nlearn to do sth. 是“学会做某事”，to 后面用动词原形，所以 prepare 不用变。",
+            "parts": [
+              [
+                "You should",
+                "你应该",
+                "should 是“应该”，后面接动词原形。"
+              ],
+              [
+                "learn to",
+                "学会",
+                "learn 是“学会”，前面有 should（应该），所以用原形。learn to 后面再接要学会做的事。"
+              ],
+              [
+                "prepare",
+                "准备",
+                "prepare 是“准备”。前面有 to，所以用原形。prepare … for … 是“为……准备……”。"
+              ],
+              [
+                "the school things",
+                "学习用品",
+                "school things 是上学要用的东西，也就是“学习用品”。thing（东西）不止一样，所以加 s。"
+              ],
+              [
+                "for the next day",
+                "第二天要用的",
+                "for 是“为了”。the next day 是“第二天”，next 是“下一个”。"
+              ]
+            ],
+            "e": "不要填 preparing 或 prepares，前面有 to，动词用原形。拼写也容易错，词尾是 pare，不要写成 prepair。",
+            "k": "learn to + 动词原形：学会做某事；prepare … for …：为……准备……",
+            "w": [
+              [
+                "prepare",
+                "v.",
+                "准备"
+              ],
+              [
+                "learn to do sth.",
+                "phr.",
+                "学会做某事"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -3791,7 +3985,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "same"
           ],
-          "stemZh": "我和我最好的朋友有______ (相同的) 彩色水瓶。"
+          "stemZh": "我和我最好的朋友有______ (相同的) 彩色水瓶。",
+          "sit": {
+            "fill": "same",
+            "en": "My best friend and I have the same colourful water bottles.",
+            "zh": "我和我最好的朋友有相同的彩色水瓶。",
+            "ask": "空格在 the 和 colourful water bottles（彩色水瓶）中间，缺的是说水瓶怎么样的词，要用形容词，也就是说人或东西怎么样的词。\n提示“相同的”，对应的词是 same（相同的）。the same + 名词，是“相同的……”，句子里已经有 the，只填 same。\nsame 放在名词前面，没有变化。后面的 bottles 加了 s，same 也不加 s。",
+            "parts": [
+              [
+                "My best friend and I",
+                "我和我最好的朋友",
+                "best 是“最好的”。英文先说别人，再说自己，所以 I（我）放在后面。"
+              ],
+              [
+                "have the",
+                "有",
+                "have 是“有”。主语是两个人，所以用 have，不用 has。the 要和后面的 same 连在一起用。"
+              ],
+              [
+                "same",
+                "相同的",
+                "same 是“相同的”，前面要有 the，整个搭配是 the same（相同的）。"
+              ],
+              [
+                "colourful water bottles",
+                "彩色水瓶",
+                "colourful 是“彩色的”，由 colour（颜色）加 ful 变来。bottle 是“瓶子”，不止一个，所以加 s。"
+              ]
+            ],
+            "e": "不要填 the same，句子里已经有 the，再写就重复了。也不要给 same 加 s。",
+            "k": "the same + 名词：相同的……",
+            "w": [
+              [
+                "same",
+                "adj.",
+                "相同的"
+              ],
+              [
+                "colourful",
+                "adj.",
+                "彩色的"
+              ],
+              [
+                "bottle",
+                "n.",
+                "瓶子"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -3810,7 +4051,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "hobby"
           ],
-          "stemZh": "我的______ (爱好) 是听音乐，因为它能让我放松和快乐。"
+          "stemZh": "我的______ (爱好) 是听音乐，因为它能让我放松和快乐。",
+          "sit": {
+            "fill": "hobby",
+            "en": "My hobby is listening to music because it can make me relaxed and happy.",
+            "zh": "我的爱好是听音乐，因为它能让我放松和快乐。",
+            "ask": "空格前面是 My（我的），后面要接名词，也就是东西的名字。\n提示“爱好”，对应的名词是 hobby（爱好）。\n空格后面用的是 is，而且只说了听音乐这一个爱好，所以 hobby 用原来的样子，不变成复数 hobbies。",
+            "parts": [
+              [
+                "My",
+                "我的",
+                "My（我的）后面接名词。"
+              ],
+              [
+                "hobby",
+                "爱好",
+                "hobby 是“爱好”。后面用的是 is，说明只有一个，所以不变成复数。"
+              ],
+              [
+                "is listening to music",
+                "是听音乐",
+                "listen to music 是“听音乐”，to 不能漏。这里把“听音乐”当成一件事来说，所以 listen 加 ing。"
+              ],
+              [
+                "because it can make me",
+                "因为它能让我",
+                "because 是“因为”。it（它）指听音乐这件事。can（能）后面用动词原形 make（让）。"
+              ],
+              [
+                "relaxed and happy",
+                "放松和快乐",
+                "make + 人 + 形容词，是“让某人变得怎么样”。relaxed 是“放松的”，happy 是“快乐的”，都是形容词。"
+              ]
+            ],
+            "e": "不要填 hobbies，后面的 is 说明只有一个爱好。拼写时中间有两个 b，不要写成 hoby。",
+            "k": "My hobby is + 动词 -ing：我的爱好是……",
+            "w": [
+              [
+                "hobby",
+                "n.",
+                "爱好"
+              ],
+              [
+                "listen to music",
+                "phr.",
+                "听音乐"
+              ],
+              [
+                "relaxed",
+                "adj.",
+                "放松的"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -3829,7 +4122,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "meaningful"
           ],
-          "stemZh": "你怎样让你的旅行变得______ (meaning)？"
+          "stemZh": "你怎样让你的旅行变得______ (meaning)？",
+          "sit": {
+            "fill": "meaningful",
+            "en": "How do you make your trip meaningful?",
+            "zh": "你怎样让你的旅行变得有意义？",
+            "ask": "空格前面是 make your trip（让你的旅行），缺的是旅行变得怎么样，要用形容词，也就是说人或东西怎么样的词。\n提示词 meaning 是“意义”，是名词，不能直接用。\n在 meaning 后面加 ful，变成形容词 meaningful（有意义的）。",
+            "parts": [
+              [
+                "How do you",
+                "你怎样",
+                "How 是“怎样”，问方法。问平常的事，you（你）前面用 do。"
+              ],
+              [
+                "make",
+                "让",
+                "make 在这里是“让”。make + 东西 + 形容词，是“让某物变得怎么样”。"
+              ],
+              [
+                "your trip",
+                "你的旅行",
+                "trip 是“旅行”。your（你的）后面接名词。"
+              ],
+              [
+                "meaningful",
+                "变得有意义",
+                "meaningful 是“有意义的”，由 meaning（意义）加 ful 变来，说明旅行变得怎么样。"
+              ]
+            ],
+            "e": "不要直接填 meaning，它是名词“意义”。也不要写成 meaningfull，词尾只有一个 l。",
+            "k": "make + 东西 + 形容词：让某物变得怎么样",
+            "w": [
+              [
+                "meaningful",
+                "adj.",
+                "有意义的"
+              ],
+              [
+                "trip",
+                "n.",
+                "旅行"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -3848,7 +4183,44 @@ window.JINAN_PAPERS.push({
           "accept": [
             "helping"
           ],
-          "stemZh": "谢谢你______ (help) 我学习中文。"
+          "stemZh": "谢谢你______ (help) 我学习中文。",
+          "sit": {
+            "fill": "helping",
+            "en": "Thank you for helping me learn Chinese.",
+            "zh": "谢谢你帮助我学习中文。",
+            "ask": "空格前面是 Thank you for（谢谢你……），后面是 me learn Chinese（我学习中文），缺的是谢谢对方做了什么事。\nhelp 是“帮助”，意思正好。\nThank you for 后面接动词时，要用 -ing 形式，所以 help 直接加 ing，写成 helping。",
+            "parts": [
+              [
+                "Thank you for",
+                "谢谢你",
+                "Thank you for 后面接感谢的原因，for 不能漏。"
+              ],
+              [
+                "helping",
+                "帮助",
+                "help 是“帮助”。前面有 for，所以加 ing，写成 helping。"
+              ],
+              [
+                "me learn Chinese",
+                "我学习中文",
+                "help sb. do sth. 是“帮助某人做某事”，所以用 me（我），learn（学习）用原形。Chinese 是“中文”，第一个字母大写。"
+              ]
+            ],
+            "e": "不要填 help 或 to help。for 后面的动词要用 -ing 形式。",
+            "k": "Thank you for + 动词 -ing：谢谢你做某事",
+            "w": [
+              [
+                "help sb. do sth.",
+                "phr.",
+                "帮助某人做某事"
+              ],
+              [
+                "thank you for",
+                "phr.",
+                "因为……谢谢你"
+              ]
+            ]
+          }
         },
         {
           "num": 68,
@@ -3868,7 +4240,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "their"
           ],
-          "stemZh": "孩子们正在公园里放______ (they) 风筝。"
+          "stemZh": "孩子们正在公园里放______ (they) 风筝。",
+          "sit": {
+            "fill": "their",
+            "en": "The children are flying their kites in the park.",
+            "zh": "孩子们正在公园里放他们的风筝。",
+            "ask": "空格后面是 kites（风筝），是东西的名字，前面缺的是“谁的”风筝。\n提示词 they 是“他们”，指 The children（孩子们）。\n后面有名词，要说“他们的”，所以 they 变成 their（他们的）。",
+            "parts": [
+              [
+                "The children",
+                "孩子们",
+                "children 是 child（孩子）的复数，不加 s，要单独记。"
+              ],
+              [
+                "are flying",
+                "放",
+                "fly a kite 是“放风筝”。are + flying 表示“正在放”，中文里的“正在”就是从这里来的。children（孩子们）是复数，所以用 are。"
+              ],
+              [
+                "their",
+                "他们的",
+                "their 是“他们的”，后面接名词。这里指孩子们的。"
+              ],
+              [
+                "kites",
+                "风筝",
+                "kite 是“风筝”，不止一个，所以加 s。"
+              ],
+              [
+                "in the park",
+                "公园里",
+                "in 是“在……里面”，park 是“公园”。"
+              ]
+            ],
+            "e": "不要填 they 或 them，they 和 them 都是“他们”，不是“他们的”。也不要填 theirs（他们的东西），theirs 后面不能再接 kites（风筝）这样的名词。",
+            "k": "their + 名词：他们的……",
+            "w": [
+              [
+                "their",
+                "pron.",
+                "他们的"
+              ],
+              [
+                "fly a kite",
+                "phr.",
+                "放风筝"
+              ]
+            ]
+          }
         },
         {
           "num": 69,
@@ -3887,7 +4306,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "to make"
           ],
-          "stemZh": "我的英语老师努力工作，______ (make) 课堂变得有趣。"
+          "stemZh": "我的英语老师努力工作，______ (make) 课堂变得有趣。",
+          "sit": {
+            "fill": "to make",
+            "en": "My English teacher works hard to make the class interesting.",
+            "zh": "我的英语老师努力工作，为的是让课堂变得有趣。",
+            "ask": "空格前面的 My English teacher works hard（我的英语老师努力工作）已经有动词 works（工作）了。\n空格后面是 the class interesting（课堂有趣），说的是老师努力工作为了什么。make 在这里是“让”。\n说“为了做某事”，用 to + 动词原形，所以填 to make。",
+            "parts": [
+              [
+                "My English teacher",
+                "我的英语老师",
+                "English 是“英语”，第一个字母大写。"
+              ],
+              [
+                "works hard",
+                "努力工作",
+                "work hard 是“努力工作”。老师是一个人，说的是平常的事，所以 work 后面加 s。"
+              ],
+              [
+                "to make",
+                "为的是让",
+                "make 是“让”。to + 动词原形放在这里，说明努力工作是为了什么。"
+              ],
+              [
+                "the class",
+                "课堂",
+                "class 是“课；课堂”。make 后面先写让什么东西变化。"
+              ],
+              [
+                "interesting",
+                "变得有趣",
+                "interesting 是“有趣的”，是形容词。make + 东西 + 形容词，是“让某物变得怎么样”。"
+              ]
+            ],
+            "e": "不要填 make 或 makes。前面已经有动词 works（工作），中间又没有 and（和），不能再直接放一个动词。",
+            "k": "先说做的事，再接 to + 动词原形：为了……",
+            "w": [
+              [
+                "work hard",
+                "phr.",
+                "努力工作"
+              ],
+              [
+                "make",
+                "v.",
+                "让；使得"
+              ],
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ]
+            ]
+          }
         },
         {
           "num": 70,
@@ -3907,7 +4378,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "reasons"
           ],
-          "stemZh": "我最喜欢暑假的______ (reason) 之一是吃美味的冰激凌。"
+          "stemZh": "我最喜欢暑假的______ (reason) 之一是吃美味的冰激凌。",
+          "sit": {
+            "fill": "reasons",
+            "en": "One of my favourite reasons for summer vacation is eating delicious ice-cream.",
+            "zh": "我最喜欢暑假的理由之一是吃美味的冰激凌。",
+            "ask": "空格前面是 my favourite（我最喜欢的），后面要接名词，也就是东西的名字。提示词 reason 是“理由”，就是名词。\nOne of 是“……之一”，是从好几个里面挑出一个，所以后面的名词用复数。\nreason 后面直接加 s，写成 reasons。",
+            "parts": [
+              [
+                "One of",
+                "之一",
+                "One of 是“……之一”，后面的名词用复数。"
+              ],
+              [
+                "my favourite",
+                "我最喜欢",
+                "favourite 是“最喜欢的”，放在 reasons（理由）前面，说的是最喜欢的理由。"
+              ],
+              [
+                "reasons",
+                "理由",
+                "reason 是“理由”。前面有 One of（……之一），所以加 s。"
+              ],
+              [
+                "for summer vacation",
+                "暑假的",
+                "summer vacation 是“暑假”。for 说明是关于什么的理由。"
+              ],
+              [
+                "is eating delicious ice-cream",
+                "是吃美味的冰激凌",
+                "主语说的是其中一个（One），所以用 is（是）。把“吃冰激凌”当成一件事来说，所以 eat（吃）加 ing。delicious 是“美味的”。"
+              ]
+            ],
+            "e": "不要看到后面的 is 就填 reason。is 对应的是前面的 One（一个），One of 后面的名词还是要用复数 reasons。",
+            "k": "One of + 复数名词 + is …：……之一是……",
+            "w": [
+              [
+                "reason",
+                "n.",
+                "理由；原因"
+              ],
+              [
+                "one of",
+                "phr.",
+                "……之一"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

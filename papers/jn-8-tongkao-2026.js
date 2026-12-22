@@ -317,8 +317,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Go and pick apples over there.\" Molly said coldly, pointing to an old apple tree with small and sour apples.",
-          "zh": "“去那边摘苹果吧。”Molly 冷冷地说，指着一棵结着又小又酸的苹果的老苹果树。",
+          "en": "\"Go and pick apples over there.\"",
+          "zh": "“去那边摘苹果吧。”",
+          "words": [],
+          "grammar": [
+            {
+              "g": "祈使句·go and do",
+              "part": "Go and pick apples over there",
+              "note": "以动词原形 Go 开头的祈使句，表示命令或要求。go and do sth. 中 and 连接两个动词原形，意为“去做某事”。"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Molly said coldly, pointing to an old apple tree with small and sour apples.",
+          "zh": "Molly 冷冷地说，指着一棵结着又小又酸的苹果的老苹果树。",
           "words": [
             {
               "w": "coldly",
@@ -337,11 +350,6 @@ window.JINAN_PAPERS.push({
             }
           ],
           "grammar": [
-            {
-              "g": "祈使句·go and do",
-              "part": "Go and pick apples over there",
-              "note": "以动词原形 Go 开头的祈使句，表示命令或要求。go and do sth. 中 and 连接两个动词原形，意为“去做某事”。"
-            },
             {
               "g": "现在分词·伴随状语",
               "part": "pointing to an old apple tree",
@@ -520,8 +528,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"No!\" Molly cried in anger, trying to pull out Sam's apples.",
-          "zh": "“不要！”Molly 生气地大叫，想把 Sam 的苹果捞出来。",
+          "en": "\"No!\"",
+          "zh": "“不要！”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Molly cried in anger, trying to pull out Sam's apples.",
+          "zh": "Molly 生气地大叫，想把 Sam 的苹果捞出来。",
           "words": [
             {
               "w": "cry",
@@ -560,8 +574,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"It's OK,\" Dad said. \"Maybe it won't be so bad.\"",
-          "zh": "“没关系，”爸爸说，“也许不会那么糟。”",
+          "en": "\"It's OK,\" Dad said.",
+          "zh": "“没关系，”爸爸说，",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "\"Maybe it won't be so bad.\"",
+          "zh": "“也许不会那么糟。”",
           "words": [
             {
               "w": "maybe",
@@ -659,8 +679,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"Wow! This tastes amazing!\"",
-          "zh": "“哇！这味道太棒了！”",
+          "en": "\"Wow!",
+          "zh": "“哇！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "This tastes amazing!\"",
+          "zh": "这味道太棒了！”",
           "words": [
             {
               "w": "taste",
@@ -689,8 +715,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"See? Things may not go as planned.",
-          "zh": "“看到了吧？事情不一定会按计划进行。",
+          "en": "\"See?",
+          "zh": "“看到了吧？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Things may not go as planned.",
+          "zh": "事情不一定会按计划进行。",
           "words": [
             {
               "w": "go as planned",
@@ -4573,8 +4605,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Daddy, whatever happens, we will be OK. Right?\"",
-          "zh": "“爸爸，无论发生什么，我们都会好好的，对吧？”",
+          "en": "\"Daddy, whatever happens, we will be OK.",
+          "zh": "“爸爸，无论发生什么，我们都会好好的，",
           "words": [
             {
               "w": "whatever",
@@ -4592,8 +4624,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Yes, we will. If we [[65|love]] each other, we'll always be all right.\"",
-          "zh": "“是的，我们会的。如果我们彼此相爱，就会一直好好的。”",
+          "en": "Right?\"",
+          "zh": "对吧？”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "\"Yes, we will.",
+          "zh": "“是的，我们会的。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "If we [[65|love]] each other, we'll always be all right.\"",
+          "zh": "如果我们彼此相爱，就会一直好好的。”",
           "words": [
             {
               "w": "each other",

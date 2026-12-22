@@ -51,12 +51,12 @@
     ["D|run to the hospital","和这里不一样",5,"Call 120 for help","原文说，被咬以后要立即拨打 120 求助。原文让你打电话，没有让你自己跑去医院。","跑去医院","拨打 120 求助"],
     ["D|run to the hospital","和这里不一样",7,"waiting for help","打完电话以后，原文说的是 waiting for help（等待救援）。等着别人来救，就不是自己跑去。","跑去医院","等待救援"],
     ["D|run to the hospital","和这里相反",8,"still","still 在这里是“不动的”，不是“仍然”。原文让被咬的部位保持不动。一跑起来，身体就会动，正好相反。","跑去医院","不动"] ],
-  l: "被蛇咬以后要打 120，等人来救，让伤处不动，不能跑去医院。D 说错了，所以选 D。",
+  l: "被蛇咬以后要打 120，等人来救，让伤处不动。原文没有让人跑去医院。D 和原文不一样，所以选 D。",
   w: {
     A: "原文说 Don't stay in high places or open ground（不要待在高处或空旷的地方），和这一项一致。它是对的，所以不选。",
     B: "原文说 It's best not to swim alone far from the beach（最好不要独自一人游到离海滩很远的地方），和这一项一致。它是对的，所以不选。",
     C: "原文说 First, open the windows（首先，打开车窗），和这一项一致。它是对的，所以不选。",
-    D: "原文说要拨打 120，等待救援，让被咬的部位 still（不动）。它说要赶快跑去医院，和原文不一样。" },
+    D: "原文说要拨打 120，等待救援，让被咬的部位 still（不动）。D 却说要赶快跑去医院，和原文不一样。" },
   k: "判断正误：找不正确的一项",
   e: "容易觉得 D 是对的，因为平时受了伤就要去医院。但做题要看原文，原文说的是打 120，等人来救。" },
 "25": {
@@ -150,16 +150,16 @@
   ask: "问的是：第 1 段画线的 vanish 是什么意思。不认识没关系，看它后面半句说艺人们在努力阻止什么，就能猜出来。",
   m: [
     ["3|it","指的是",1,"Dough figurine making","这一句的 it（它），指的是第一句开头的 Dough figurine making（面人制作）。有人说面人制作可能会 vanish。","它","面人制作"],
-    ["3|vanish","说的是同一件事",3,"dying","后半句说，艺人们在努力 stop it from dying（阻止它消亡）。他们要阻止的，就是前半句有人担心会发生的事。dying 是“消亡”，vanish 的意思就和它差不多。","消失","消亡"],
+    ["3|vanish","说的是同一件事",3,"dying","后半句说，艺人们在努力 stop it from dying（阻止它消亡）。他们要阻止的，就是前半句有人说可能会发生的事。dying 是“消亡”，vanish 的意思就和它差不多。","消失","消亡"],
     ["3|Though","前后转折",3,"still working very hard","Though 是“尽管”，still 是“仍然”。整句是说：尽管有人说它可能会这样，艺人们还在努力不让它这样。所以 vanish 说的是一件不好的事。","尽管","仍在非常努力地"] ],
-  l: "艺人们要阻止面人制作“消亡”，可见有人担心它会“消失”，所以选 B。",
+  l: "艺人们要阻止面人制作“消亡”，可见有人说它可能会“消失”，所以选 B。",
   w: {
     A: "“传承”是好事。艺人们在努力阻止不好的事发生，前后对不上。",
     B: "“消失”和后半句的 dying（消亡）意思差不多，前后说得通。",
     C: "“分离”要说清和谁分开，原文没有说，也和 dying（消亡）对不上。",
     D: "“改进”是好事，艺人们不用去阻止，也和 dying（消亡）对不上。" },
   k: "猜词义：看后半句的 dying",
-  e: "容易错选 A，因为整篇文章都在讲怎样传承面人，但 vanish 这里说的是有人担心的坏事。" },
+  e: "容易错选 A，因为整篇文章都在讲怎样传承面人，但 vanish 这里说的是有人觉得可能会发生的坏事。" },
 "32": {
   ask: "问的是：Peng 为什么要让学生学经营生意。先在第 2 段找到 running a business（经营生意），原因在它后面。",
   m: [
@@ -228,7 +228,7 @@
   l: "ProtoCycler 能把废塑料变成可以用的塑料，所以选 D：它能让废塑料变得有用。",
   w: {
     A: "原文说的 a toy truck（玩具卡车）是 3D 打印能做出来的东西，不是 ProtoCycler。",
-    B: "原文里耗费大量塑料的是 3D 打印。公司发明 ProtoCycler，正是为了解决这个问题（solved this problem）。",
+    B: "原文里耗费大量塑料的是 3D 打印，不是 ProtoCycler。ProtoCycler 正好解决了这个问题（solved this problem）。",
     C: "ProtoCycler 做出的是给 3D 打印机用的塑料。它自己不是 3D 打印机。",
     D: "和原文的把 waste plastic（废塑料）变成能用的塑料意思一样。" },
   k: "细节理解：看 ProtoCycler 的作用",
@@ -267,7 +267,7 @@
   ask: "问的是：哪个词最能说明这个团队的工作做得怎么样。要看第 4 段后面几句，看看最后的结果是好还是不好。",
   m: [
     ["题目|the team's work","就是这件事",11,"give her another chance at life","团队要做的事，是给陆龟 Freddy 又一次生存的机会。所以只要看 Freddy 最后有没有活下来。","这个团队的工作","给了她又一次生存的机会"],
-    ["C|Successful","新壳做好了",16,"fit well","fit well 是“很合适”。新壳贴附到 Freddy 身上以后非常合适，说明做得很好。","成功的","非常合适"],
+    ["C|Successful","新壳做好了",16,"fit well","fit well 在这里是“非常合适”。新壳贴附到 Freddy 身上以后非常合适，说明做得很好。","成功的","非常合适"],
     ["C|Successful","意思一致",18,"very fantastic","这一句直接说结果 very fantastic（非常棒）。结果非常棒，就是成功了。","成功的","非常棒"],
     ["C|Successful","命保住了",19,"helped save her life","最后一句说，Freddy 现在和帮忙救了她性命的人们生活在一起。her（她）指 Freddy，她真的活下来了。","成功的","帮忙救了她性命"] ],
   l: "新壳合适，结果非常棒，Freddy 也活下来了，所以团队的工作是成功的，选 C。",
@@ -281,7 +281,7 @@
 "40": {
   ask: "问的是：哪一个最适合当这篇短文的标题。标题要说出全文主要讲的事，不能只说其中一段。",
   m: [
-    ["D|A Tortoise","指的是",8,"a poor tortoise","第 3 段和第 4 段讲的都是一只叫 Freddy 的陆龟。这两段是全文最长的部分，所以标题里要有它。","一只陆龟","一只可怜的陆龟"],
+    ["D|A Tortoise","指的是",8,"a poor tortoise","第 3 段和第 4 段讲的都是一只叫 Freddy 的陆龟。这两段加起来占了全文的一半以上，所以标题里要有这只陆龟。","一只陆龟","一只可怜的陆龟"],
     ["D|with 3D Printing","用的就是它",8,"used 3D printing","巴西团队用 3D 打印技术来帮助 Freddy。D 选项的 with 3D Printing 是“借助 3D 打印”，说的就是这个办法。","借助 3D 打印","用 3D 打印技术"],
     ["D|Gets a New Life","意思相同",11,"another chance at life","another chance at life 是“又一次生存的机会”，也就是“获得新生”。","获得新生","又一次生存的机会"] ],
   l: "全文主要讲一只陆龟靠 3D 打印活了下来，所以选 D：一只陆龟借助 3D 打印获得新生。",
@@ -317,7 +317,7 @@
   m: [
     ["D|1995","就是这个时候",8,"the mid-1990","下一句说从 20 世纪 90 年代中期以来。1995 年正好在 90 年代的中间，两句的时间接得上。","1995 年","20 世纪 90 年代中期"],
     ["D|The first musical road","从一条到很多",8,"musical roads","本句先说第一条音乐公路。下一句再说，许多国家都有了音乐公路。先有第一条，后来才越来越多。","第一条音乐公路","音乐公路"],
-    ["D|appeared","就是这个词",8,"have appeared","本句说第一条在丹麦 appeared（出现），下一句说许多国家也 have appeared（已经出现），用的是同一个词。","出现","出现"] ],
+    ["D|appeared","就是这个词",8,"appeared","本句说第一条音乐公路在丹麦 appeared（出现）。下一句说许多国家后来也出现了音乐公路，用的还是 appeared（出现）这个词。","出现","出现"] ],
   l: "先说第一条在 1995 年出现，再说从那以后许多国家都有了，所以填 D。",
   w: {
     A: "“这就是音乐和音乐公路的作用”是总结的话，要放在全文最后，填在第 45 空。",
@@ -369,7 +369,7 @@
   m: [
     ["A|the role","具体就是",17,"help ensure the safety of drivers","the role 是“作用”。第 5 段第一句说，音乐公路还有助于保障司机的安全。这就是它的一个作用。","作用","有助于保障司机的安全"],
     ["A|Such","指的是",20,"keeps drivers awake","Such 是“这、这样”，指的是前面讲的好处。上一句说，跑调的音符能让司机保持清醒。","这","让司机保持清醒"],
-    ["A|the role","又一个作用",20,"reduced the number of traffic accidents","上一句还说，它减少了交通事故的数量。这也是音乐公路的作用。","作用","减少了交通事故的数量"] ],
+    ["A|the role","又一个作用",20,"reduced the number of traffic accidents","上一句还说，这个跑调的音符减少了交通事故的数量。这也是音乐公路的作用。","作用","减少了交通事故的数量"] ],
   l: "前面讲了音乐公路的好处，最后用一句“这就是音乐和音乐公路的作用”来总结，所以填 A。",
   w: {
     A: "the role（作用）正好总结了保障安全、保持清醒、减少事故这些好处。",
@@ -417,7 +417,7 @@
     ["C|see a doctor","说的是同一件事",6,"see the doctor","Peter 接着说，爸爸开车送他去看了医生。所以 Rachel 问的就是看医生这件事。","看医生","看了医生"] ],
   l: "回答用 did，说的又是看医生，所以问的是“你去看医生了吗”，选 C。",
   w: {
-    A: "用 Can（能）问，一般用 can 来回答，不用 did。Peter 说的也不是要不要帮忙。",
+    A: "问“需要我帮忙吗”，一般回答 Yes, please（好的，麻烦你了）或者 No, thanks（不用了，谢谢）。Peter 回答的是 Yes, I did（是的，我去了），对不上。",
     B: "用 Will（会、将要）问，一般用 will 来回答，不用 did。Peter 说的也不是上学。",
     C: "用 Did 问，用 did 回答，说的又都是看医生，前后正好对上。",
     D: "用 Do 问，一般用 do 来回答，不用 did。Peter 说的也不是做饭。" },
@@ -460,7 +460,7 @@
   r: "Spring 是名词，和后面的 Festival（节日）合起来是节日的名字：Spring Festival（春节）。节日的名字，每个词的首字母都要大写。",
   w: {
     A: ["n.","the Lantern Festival 元宵节","Many people eat sweet rice balls at the Lantern Festival.","很多人在{元宵}节吃汤圆。","元宵节在春节后面，后文写的是 the Spring Festival（春节），对不上。"],
-    B: ["n.","the Spring Festival 春节；in spring 在春天","Our whole family gets together before the Spring Festival every year.","每年{春}节前，我们全家都会团聚。","和第 3 段的 the Spring Festival（春节）一字不差。"],
+    B: ["n.","the Spring Festival 春节；in spring 在春天","Our whole family gets together before the Spring Festival every year.","每年{春}节前，我们全家都会团聚。","填进去就是 the Spring Festival（春节），和第 3 段写的一字不差。"],
     C: ["n.","the Water Festival 泼水节；drink water 喝水","The Water Festival is an exciting time for many people in Yunnan.","对云南的许多人来说，{泼水}节是一段激动人心的时光。","文章讲的是回重庆过年，没有说到泼水节。"],
     D: ["n.","the Mid-Autumn Festival 中秋节","We often eat mooncakes and enjoy the moon on Mid-Autumn Day.","{中秋}节那天，我们常常吃月饼、赏月。","中秋节也是团圆的节日，但后文写的是 the Spring Festival（春节）。"] },
   k: "名词辨析：看后文的节日名",
@@ -491,7 +491,7 @@
     A: ["adv.","see clearly 看清楚","Grandma can't see clearly without her glasses.","奶奶不戴眼镜就看不{清楚}。","“清楚地回家”，意思说不通。"],
     B: ["adv.","get up early 早起；come back early 提前回来","My father got home early to cook dinner for us.","爸爸{提前}回到家，给我们做晚饭。","爸爸为了照顾奶奶先走，正是“提前”回家。"],
     C: ["adv.","live happily 幸福地生活","The children played happily in the snow with their cousins.","孩子们和表兄弟姐妹在雪地里{高兴地}玩耍。","奶奶身体不舒服，爸爸不会高兴地回家。"],
-    D: ["adv.","listen carefully 仔细听","Read the words on the medicine bottle carefully before taking it.","吃药前要{仔细}看药瓶上的字。","这句话说的是爸爸先走、妈妈留下，和仔细不仔细没有关系。"] },
+    D: ["adv.","listen carefully 仔细听","Please read the words on the bottle carefully before taking the medicine.","吃药前，请{仔细}看药瓶上的字。","这句话说的是爸爸先走、妈妈留下，和仔细不仔细没有关系。"] },
   k: "副词辨析：爸爸先走一步",
   e: "容易错选 D，因为照顾病人要小心。但这个词修饰的是 went home（回家），不是修饰“照顾”。" },
 "54": {
@@ -554,15 +554,16 @@
 "58": {
   z: "几乎从不",
   m: [
-    ["____","下一句能说明",10,"doesn't even know how to take a taxi or a bus","下一句说，妈妈甚至不知道怎么打车或坐公交车。经常出门的人都会这些，她不会，说明她几乎不出门。","","甚至不知道怎么打车或坐公交车"],
-    ["____","说法一致",6,"difficult for her to go back to Chongqing by herself","第 2 段说，妈妈一个人回重庆很困难。这也是因为她很少自己出门。","","她一个人回重庆很困难"] ],
-  l: "妈妈连打车都不会，说明她几乎不出门，所以选 hardly（几乎不）。",
+    ["____","固定搭配",9,"ever","hardly ever 是固定搭配，意思是“几乎从不”。sometimes（有时）、always（总是）、usually（通常）都不能这样放在 ever 前面。","","几乎从不"],
+    ["____","下一句能说明",10,"doesn't even know how to take a taxi or a bus","下一句说，妈妈甚至不知道怎么打车或坐公交车。经常出门的人一般都会这些。她不会，说明她几乎不出门。","","甚至不知道怎么打车或坐公交车"],
+    ["____","说法一致",6,"difficult for her to go back to Chongqing by herself","第 2 段说，妈妈一个人回重庆很困难。从这里也能看出，她很少自己出门。","","她一个人回重庆很困难"] ],
+  l: "空格后面有 ever，妈妈又连打车都不会，说明她几乎从不出门，所以选 hardly（几乎不）。",
   r: "hardly 是副词，修饰动词 goes out（出门）。它常和 ever 放在一起，hardly ever 是“几乎从不”。hardly 本身已经有“不”的意思，不用再加 not。",
   w: {
-    A: ["adv.","sometimes 有时；some time 一段时间","My grandma sometimes takes a bus to the market.","奶奶{有时}坐公交车去市场。","有时出门的人，不会连打车和坐公交都不知道。"],
+    A: ["adv.","sometimes 有时；some time 一段时间","My grandma sometimes takes a bus to the market.","奶奶{有时}坐公交车去市场。","sometimes 不能放在 ever 前面。有时出门的人，也不会连怎么打车、坐公交都不知道。"],
     B: ["adv.","hardly ever 几乎从不","He was so tired that he could hardly walk.","他累得{几乎不}能走路了。","几乎不出门，所以不会打车、不会坐公交，前后对得上。"],
-    C: ["adv.","not always 不总是","My mother always calls me before she goes to work.","妈妈{总是}在上班前给我打电话。","总是出门的人一定会坐车，和下一句正好相反。"],
-    D: ["adv.","as usual 像往常一样","My father usually drives to work in the morning.","爸爸早上{通常}开车上班。","通常都出门的人也会坐车，和下一句正好相反。"] },
+    C: ["adv.","not always 不总是","My mother always calls me before she goes to work.","妈妈{总是}在上班前给我打电话。","always 不能放在 ever 前面。总是出门的人应该会坐车，和下一句正好相反。"],
+    D: ["adv.","as usual 像往常一样","My father usually drives to work in the morning.","爸爸早上{通常}开车上班。","usually 不能放在 ever 前面。通常都出门的人应该会坐车，和下一句正好相反。"] },
   k: "副词辨析：hardly ever",
   e: "容易以为 hardly 是“努力地”。hard 才是“努力地”，hardly 是“几乎不”。" },
 "59": {
@@ -583,9 +584,8 @@
 "60": {
   z: "过",
   m: [
-    ["____","固定搭配",11,"the Spring Festival","“过春节”固定说 spend the Spring Festival。能和节日放在一起、意思是“过”的，只有 spend。","","春节"],
-    ["alone in another place","说的是同一件事",4,"leaving Li's mother alone in Fujian","第 2 段说，妈妈一个人留在了福建。another place（外地）指的就是福建。Li 觉得不能让妈妈一个人在那里过节。","一个人在外地","把 Li 的妈妈一个人留在了福建"],
-    ["____","前面的词在提示",11,"let","let sb. do sth. 是“让某人做某事”，后面的动词用原形。所以这里用 spend，不加 s，也不变过去式。","","让"] ],
+    ["____","常用搭配",11,"the Spring Festival","“过春节”可以说 spend the Spring Festival。四个选项里，能和节日放在一起、意思是“过”的，只有 spend。","","春节"],
+    ["alone in another place","说的是同一件事",4,"leaving Li's mother alone in Fujian","第 2 段说，妈妈一个人留在了福建。another place（外地）指的就是福建。Li 觉得不能让妈妈一个人在那里过节。","一个人在外地","把 Li 的妈妈一个人留在了福建"] ],
   l: "说的是让妈妈一个人在外地过春节，所以选 spend（过）。",
   r: "spend 是动词，意思是“度过”。前面有 let her（让她），let sb. do sth. 里的动词要用原形，所以用 spend。",
   w: {
@@ -612,13 +612,13 @@
 "62": {
   z: "惊喜",
   m: [
-    ["it","指的是",8,"bring her mother back home","本句的 it 指的是 Li 的打算：bring her mother back home（把妈妈接回家）。这件事她没有告诉妈妈。","这个","把妈妈接回家"],
+    ["it","指的是",8,"bring her mother back home","本句的 it（这个），指的是 Li 的打算：bring her mother back home（把妈妈接回家）。这件事她没有告诉妈妈。","这个","把妈妈接回家"],
     ["____","为什么保密",14,"a secret","a secret 是“秘密”。去接妈妈是好事，却先不告诉她，就是想给她一个惊喜。","","秘密"],
     ["____","后来真的做到了",18,"looked surprised","第 4 段最后说，妈妈打开门时一脸惊讶。surprised 就是由 surprise 变来的，正好和这里对上。","","一脸惊讶"] ],
   l: "先保密，再突然出现，是为了让妈妈惊喜，所以选 surprise（使惊喜）。",
   r: "surprise 在这里是动词，意思是“使……惊喜”，后面接 her（她，指妈妈）。前面有 to，to 后面的动词用原形。",
   w: {
-    A: ["v.","remember to do sth. 记得去做某事","Please remember to call your parents every weekend.","请{记得}每个周末给父母打电话。","她是自己的妈妈，不用“希望记得她”，和保密也没有关系。"],
+    A: ["v.","remember to do sth. 记得去做某事","Please remember to call your parents every weekend.","请{记得}每个周末给父母打电话。","空格后面的 her（她）是妈妈。Li 当然记得自己的妈妈，不用“希望记得她”。这和保密也没有关系。"],
     B: ["v.","invite sb. to do sth. 邀请某人做某事","We will invite all our neighbors to the party.","我们会{邀请}所有邻居来参加聚会。","要邀请别人，就得告诉对方，不会保密。"],
     C: ["v.","disappoint sb. 使某人失望","I don't want to disappoint my parents again.","我不想再让父母{失望}了。","Li 去接妈妈是一片好心，不会希望妈妈失望。"],
     D: ["v.","surprise sb. with sth. 用某物给某人惊喜","We want to surprise Mom with a birthday cake.","我们想用生日蛋糕给妈妈一个{惊喜}。","保密是为了给妈妈惊喜，后面妈妈也真的一脸惊讶。"] },
@@ -730,7 +730,7 @@
   ask: "括号里给的是形容词 important（重要的）。要做的事：看它前面的 its（它的），决定要变成什么词。",
   z: "重要性",
   m: [
-    ["its","指的是",9,"they each are worth your attention and care","本句的 its（它的），指的是上一句老师讲的道理：每个人都值得你关注和关心。学生们明白了这个道理很重要。","它","他们每个人都值得你关注和关心"],
+    ["its","指的是",9,"they each are worth your attention and care","本句的 its（它的），指的是上一句老师讲的道理：每个人都值得你关注和关心。学生们明白了这个道理很重要。","它的","他们每个人都值得你关注和关心"],
     ["____","意识到了什么",10,"realized","realized 是“意识到了”，后面要说出意识到了什么。its（它的）后面也要接名词：它的重要性。所以形容词 important 要变成名词。","","意识到了"] ],
   l: "“它的”后面要接名词，所以 important 变成 importance（重要性）。",
   r: "importance 是名词，作 realized（意识到）的宾语。形容词 important 把词尾的 t 换成 ce，就变成名词 importance。",
@@ -824,7 +824,7 @@ zw: {
   "sec-1-g3|18|fantastic": "棒",
   "sec-1-g3|19|save one's life": "救了她性命",
   "sec-2|1|listen to": "听",
-  "sec-2|1|while": "边开车",
+  "sec-2|1|while": "边#1",
   "sec-2|4|create": "奏出",
   "sec-2|4|go over": "驶过",
   "sec-2|5|produce": "奏出",

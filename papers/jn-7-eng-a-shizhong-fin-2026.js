@@ -3711,7 +3711,55 @@ window.JINAN_PAPERS.push({
               "brush one's teeth 刷牙",
               "tooth → teeth 牙齿（不规则复数）"
             ]
-          }
+          },
+          "sit": {
+            "fill": "teeth",
+            "en": "My brother is very young. He can't brush his teeth.",
+            "zh": "我弟弟很小。他还不会刷牙。",
+            "ask": "空格前面是 brush his（刷他的），后面要接东西的名字，说明刷的是什么。\n音标 /tiːθ/ 对上的词是 teeth（牙齿）。brush one's teeth 是固定搭配，“刷牙”。\n一颗牙是 tooth，读 /tuːθ/；不止一颗是 teeth，把 oo 变成 ee。刷牙不会只刷一颗，音标也对得上 teeth。",
+            "parts": [
+              [
+                "My brother",
+                "我弟弟",
+                "brother 可以是哥哥，也可以是弟弟。后面说他 very young（年龄很小），所以这里是弟弟。"
+              ],
+              [
+                "is very young",
+                "很小",
+                "young 是“年龄小的”，very 是“非常”。"
+              ],
+              [
+                "He can't",
+                "他还不会",
+                "He（他）指 My brother（我弟弟）。can't 是“不会、不能”，后面的动词用原形。"
+              ],
+              [
+                "brush his",
+                "刷",
+                "brush 是“刷”。整个搭配是 brush one's teeth，one's 要跟着主语换，这里是 He，所以用 his（他的）。"
+              ],
+              [
+                "teeth",
+                "牙",
+                "teeth 是“牙齿”，是 tooth 的复数（不止一个的形式），要单独记。"
+              ]
+            ],
+            "e": "不要写成 tooth，它读 /tuːθ/，只指一颗牙。也不要写成 tooths 或 teeths，teeth 本身就是不止一颗，后面不加 s。",
+            "k": "brush one's teeth：刷牙；一颗是 tooth，不止一颗是 teeth",
+            "w": [
+              [
+                "tooth",
+                "n.",
+                "牙齿（复数是 teeth）"
+              ],
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙"
+              ]
+            ]
+          },
+          "stemZh": "我弟弟很小。他还不会刷______ (/tiːθ/)。"
         },
         {
           "id": "62",
@@ -3730,7 +3778,55 @@ window.JINAN_PAPERS.push({
               "exactly adv. 准确地；确切地",
               "exact adj. 精确的；准确的"
             ]
-          }
+          },
+          "sit": {
+            "fill": "exactly",
+            "en": "I can't tell you the time exactly, but I know it's too late.",
+            "zh": "我没办法准确地告诉你时间，但我知道已经太晚了。",
+            "ask": "空格前面的 I can't tell you the time（我没办法告诉你时间）已经是一句完整的话，空格要说的是“告诉”得怎么样。\n提示词 exact 是“准确的”，用来说一样东西准确，比如 the exact time（准确的时间）。\n这里说的是 tell（告诉）这个动作，要用“准确地”。exact 后面直接加 ly，写成 exactly。",
+            "parts": [
+              [
+                "I can't",
+                "我没办法",
+                "can't 是 cannot 的缩写，“不能、没办法”，后面的动词用原形。"
+              ],
+              [
+                "tell you the time",
+                "告诉你时间",
+                "tell + 人 + 事情，是“告诉某人某事”。the time 是“时间”。"
+              ],
+              [
+                "exactly",
+                "准确地",
+                "exactly 是“准确地”，说明 tell（告诉）这个动作怎么样。"
+              ],
+              [
+                "but I know",
+                "但我知道",
+                "but 是“但是”，把两句话连起来：说不出准确的时间，但是知道已经太晚了。know 是“知道”。"
+              ],
+              [
+                "it's too late",
+                "已经太晚了",
+                "说时间时用 it，这里指现在的时间。too late 是“太晚”。"
+              ]
+            ],
+            "e": "不要直接抄 exact。空格后面没有东西的名字，它说的是 tell（告诉）这个动作，所以要加 ly。",
+            "k": "动词 + …… + 形容词加 ly：某件事做得怎么样",
+            "w": [
+              [
+                "exactly",
+                "adv.",
+                "准确地"
+              ],
+              [
+                "exact",
+                "adj.",
+                "准确的"
+              ]
+            ]
+          },
+          "stemZh": "我没办法______ (exact) 告诉你时间，但我知道已经太晚了。"
         },
         {
           "id": "63",
@@ -3749,7 +3845,50 @@ window.JINAN_PAPERS.push({
               "useful adj. 有用的；有益的",
               "be useful to 对……有用"
             ]
-          }
+          },
+          "sit": {
+            "fill": "useful",
+            "en": "I think English is useful to us.",
+            "zh": "我认为英语对我们有用。",
+            "ask": "空格前面是 English is（英语是），后面是 to us（对我们），缺的是说明英语怎么样的词，要填形容词（说明怎么样的词）。\n提示词 use 是“使用”。英语对我们怎么样？是“有用的”，be useful to 是固定搭配，“对……有用”。\nuse 后面直接加 ful，写成 useful。",
+            "parts": [
+              [
+                "I think",
+                "我认为",
+                "think 是“认为”，后面接自己的看法。"
+              ],
+              [
+                "English is",
+                "英语",
+                "English 在这里是“英语”，是一门语言，所以用 is。"
+              ],
+              [
+                "useful",
+                "有用",
+                "useful 是“有用的”，由 use（使用）加 ful 变来。"
+              ],
+              [
+                "to us",
+                "对我们",
+                "整个搭配是 be useful to + 人，“对某人有用”。to 后面用 us（我们），不用 we。"
+              ]
+            ],
+            "e": "不要写成 usefull，ful 只有一个 l。也不要直接抄 use，is 后面要用“有用的”来说明英语怎么样。",
+            "k": "be useful to + 人：对某人有用",
+            "w": [
+              [
+                "useful",
+                "adj.",
+                "有用的"
+              ],
+              [
+                "be useful to",
+                "phr.",
+                "对……有用"
+              ]
+            ]
+          },
+          "stemZh": "我认为英语对我们______ (use)。"
         },
         {
           "id": "64",
@@ -3768,7 +3907,60 @@ window.JINAN_PAPERS.push({
               "country → countries 国家",
               "geography n. 地理（学）"
             ]
-          }
+          },
+          "sit": {
+            "fill": "countries",
+            "en": "We learn about different countries in geography class.",
+            "zh": "我们在地理课上了解不同的国家。",
+            "ask": "空格前面是 different（不同的），后面要接东西的名字。提示词 country 是“国家”，意思正好。\n说“不同的国家”，说明不止一个，所以 country 要用复数（不止一个的形式）。\ncountry 最后是 y，y 前面是 r，不是 a、e、i、o、u，所以把 y 变成 i，再加 es，写成 countries。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，是句子的主语（说的是谁）。"
+              ],
+              [
+                "learn about",
+                "了解",
+                "整个搭配是 learn about + 事情，“了解某方面的知识”。"
+              ],
+              [
+                "different",
+                "不同的",
+                "different 是“不同的”，这里前面没有 a，后面的名词又能一个一个数，所以名词用复数。"
+              ],
+              [
+                "countries",
+                "国家",
+                "country 是“国家”。这里不止一个，把 y 变成 i，再加 es。"
+              ],
+              [
+                "in geography class",
+                "在地理课上",
+                "geography 是“地理”。in + 科目 + class，是“在某门课上”。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 country；直接加 s，写成 countrys。",
+            "k": "different（前面没有 a）+ 能数的名词的复数：不同的……",
+            "w": [
+              [
+                "country",
+                "n.",
+                "国家（复数是 countries）"
+              ],
+              [
+                "learn about",
+                "phr.",
+                "了解；学习"
+              ],
+              [
+                "geography",
+                "n.",
+                "地理"
+              ]
+            ]
+          },
+          "stemZh": "我们在地理课上了解不同的______ (country)。"
         },
         {
           "id": "65",
@@ -3787,7 +3979,45 @@ window.JINAN_PAPERS.push({
               "It's time to do sth. 该做某事了",
               "the Year of the Horse 马年"
             ]
-          }
+          },
+          "sit": {
+            "fill": "to welcome",
+            "en": "It's time to welcome the Year of the Horse.",
+            "zh": "是时候迎接马年了。",
+            "ask": "空格前面是 It's time（是时候），后面是 the Year of the Horse（马年），空格要说的是，到了该做什么事的时候。\n提示词 welcome 在这里是“迎接”。迎接马年，意思正好。\nIt's time 后面接要做的事，用 to + 动词原形，所以写成 to welcome。",
+            "parts": [
+              [
+                "It's time",
+                "是时候",
+                "It's 是 It is 的缩写。说时间用 It，It's time 是“到……的时候了”。"
+              ],
+              [
+                "to welcome",
+                "迎接",
+                "整个搭配是 It's time to + 动词原形，“到做某事的时候了”。welcome 是“迎接、欢迎”。"
+              ],
+              [
+                "the Year of the Horse",
+                "马年",
+                "Year 是“年”，Horse 是“马”。the Year of the + 动物，是“某某年”，Year 和动物的首字母要大写。"
+              ]
+            ],
+            "e": "不要只填 welcome，也不要填 welcoming。It's time 后面要先有 to，再接动词原形。",
+            "k": "It's time to + 动词原形：到做某事的时候了",
+            "w": [
+              [
+                "welcome",
+                "v.",
+                "迎接；欢迎"
+              ],
+              [
+                "It's time to do",
+                "phr.",
+                "到做某事的时候了"
+              ]
+            ]
+          },
+          "stemZh": "是时候______ (welcome) 马年了。"
         }
       ]
     },
@@ -3819,7 +4049,54 @@ window.JINAN_PAPERS.push({
               "in the future 在将来"
             ]
           },
-          "stemZh": "Sally 将来想当一名美术老师。"
+          "stemZh": "Sally 将来想当一名美术老师。",
+          "sit": {
+            "fill": "an",
+            "en": "Sally wants to be an art teacher in the future.",
+            "zh": "Sally 将来想当一名美术老师。",
+            "ask": "错的词是 a。a 和 an 都是“一”，用哪一个，要看紧跟在后面的那个词开头怎么读。\n后面的词是 art（美术），读 /ɑːt/，开头的音 /ɑː/ 是元音（张开嘴直接发出来的音）。\n元音开头的词前面用 an，所以 a 要改成 an。",
+            "parts": [
+              [
+                "Sally",
+                "Sally",
+                "Sally 是一个人的名字。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "整个搭配是 want to be，“想成为”。Sally 是一个人，所以 want 后面加 s。"
+              ],
+              [
+                "an",
+                "一名",
+                "an 是“一”，用在读音是元音开头的词前面，这里后面是 art。"
+              ],
+              [
+                "art teacher",
+                "美术老师",
+                "art 是“美术”，teacher 是“老师”。"
+              ],
+              [
+                "in the future",
+                "将来",
+                "整个搭配是 in the future，“将来”，中间的 the 不能漏。"
+              ]
+            ],
+            "e": "不要因为 teacher 的开头是 t，就觉得用 a 是对的。决定用 a 还是 an 的，是紧跟在后面的 art，不是 teacher。",
+            "k": "an + 读音是元音开头的词：an art teacher（一名美术老师）、an apple（一个苹果）",
+            "w": [
+              [
+                "art",
+                "n.",
+                "美术；艺术"
+              ],
+              [
+                "in the future",
+                "phr.",
+                "将来"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -3842,7 +4119,49 @@ window.JINAN_PAPERS.push({
               "on the farm 在农场上"
             ]
           },
-          "stemZh": "农场上有许多绵羊。"
+          "stemZh": "农场上有许多绵羊。",
+          "sit": {
+            "fill": "sheep",
+            "en": "There are many sheep on the farm.",
+            "zh": "农场上有许多绵羊。",
+            "ask": "错的词是 sheeps。sheep 是“绵羊”，这个词很特别，一只和许多只写法一样，后面不加 s。\n前面有 are 和 many（许多），说明不止一只，这里还是写 sheep。\n所以把 sheeps 的 s 去掉，改成 sheep。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are … 是“（某处）有……”。绵羊不止一只，所以用 are。"
+              ],
+              [
+                "many",
+                "许多",
+                "many 是“许多”，后面接能一个一个数的东西。"
+              ],
+              [
+                "sheep",
+                "绵羊",
+                "sheep 是“绵羊”，一只是 sheep，许多只也是 sheep。"
+              ],
+              [
+                "on the farm",
+                "农场上",
+                "farm 是“农场”。说“在农场上”，前面用 on。"
+              ]
+            ],
+            "e": "不要去改 are 或 many，这两个词没有错。看到 many 就给后面的词加 s，对大多数词是对的，但 sheep 不加。",
+            "k": "a sheep（一只绵羊），many sheep（许多绵羊）：sheep 不加 s",
+            "w": [
+              [
+                "sheep",
+                "n.",
+                "绵羊（一只和许多只写法一样）"
+              ],
+              [
+                "farm",
+                "n.",
+                "农场"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -3864,7 +4183,44 @@ window.JINAN_PAPERS.push({
               "in the same class 在同一个班"
             ]
           },
-          "stemZh": "Bob 和我在同一个班。"
+          "stemZh": "Bob 和我在同一个班。",
+          "sit": {
+            "fill": "are",
+            "en": "Bob and I are in the same class.",
+            "zh": "Bob 和我在同一个班。",
+            "ask": "错的词是 am。am 只能和 I（我）一个人搭配，这里的主语（句子说的是谁）是 Bob and I（Bob 和我）。\nBob 和我是两个人，等于 we（我们）。\nwe 后面用 are，所以 am 要改成 are。",
+            "parts": [
+              [
+                "Bob and I",
+                "Bob 和我",
+                "and 是“和”。两个人连在一起，是不止一个人。英语里 I（我）放在最后。"
+              ],
+              [
+                "are",
+                "在",
+                "are 在这里说人在什么地方，中文说成“在”。主语是两个人，所以用 are。"
+              ],
+              [
+                "in the same class",
+                "同一个班",
+                "same 是“相同的”，前面要加 the。in the same class 是“在同一个班”。"
+              ]
+            ],
+            "e": "不要看到 I 就用 am。要看完整的主语，前面还有 Bob and，一共两个人。也不要改成 is。",
+            "k": "某人 + and I + are：某人和我……",
+            "w": [
+              [
+                "the same",
+                "phr.",
+                "相同的；同一个"
+              ],
+              [
+                "in the same class",
+                "phr.",
+                "在同一个班"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -3888,7 +4244,54 @@ window.JINAN_PAPERS.push({
               "begin v. 开始"
             ]
           },
-          "stemZh": "我的学校早上 8:00 开始上课。"
+          "stemZh": "我的学校早上 8:00 开始上课。",
+          "sit": {
+            "fill": "in",
+            "en": "My school begins at 8:00 in the morning.",
+            "zh": "我的学校早上 8:00 开始上课。",
+            "ask": "错的词是 on。后面是 the morning（早上），说“在早上”是 in the morning，这是固定搭配。\non 用在说清楚是哪一天的时候，比如 on Sunday morning（在星期日早上）。\n这里没有说是哪一天的早上，所以 on 要改成 in。",
+            "parts": [
+              [
+                "My school",
+                "我的学校",
+                "my 是“我的”，school 是“学校”。"
+              ],
+              [
+                "begins",
+                "开始上课",
+                "begin 是“开始”。My school 只有一所，说的是每天都这样，所以动词后面加 s。"
+              ],
+              [
+                "at 8:00",
+                "8:00",
+                "说“在几点”，前面用 at。这里的 at 没有错。"
+              ],
+              [
+                "in",
+                "",
+                "in 和后面的 the morning 是一个搭配，in the morning（在早上）。中文里不用单独翻出来。"
+              ],
+              [
+                "the morning",
+                "早上",
+                "morning 是“早上”。in the morning 里的 the 不能漏。"
+              ]
+            ],
+            "e": "不要去改 at。几点前面用 at，早上前面用 in，两个词各管各的，不要弄混。",
+            "k": "at + 几点；in the morning / afternoon / evening（在早上 / 下午 / 晚上）；on + 哪一天",
+            "w": [
+              [
+                "in the morning",
+                "phr.",
+                "在早上"
+              ],
+              [
+                "begin",
+                "v.",
+                "开始"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -3913,7 +4316,55 @@ window.JINAN_PAPERS.push({
               "music room 音乐教室"
             ]
           },
-          "stemZh": "音乐教室在二楼。"
+          "stemZh": "音乐教室在二楼。",
+          "sit": {
+            "fill": "second",
+            "en": "The music room is on the second floor.",
+            "zh": "音乐教室在二楼。",
+            "ask": "错的词是 two。two 是“二”，说的是数量，比如 two floors（两层楼）。\n这里说的是音乐教室在哪一层，“二楼”就是“第二层”，要用表示“第几”的词。\n“第二”是 second，two 变成 second，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "The music room",
+                "音乐教室",
+                "music 是“音乐”，room 是“房间”，合起来是“音乐教室”。"
+              ],
+              [
+                "is on the",
+                "在",
+                "说“在几楼”，前面用 on the。教室只有一间，所以用 is。"
+              ],
+              [
+                "second",
+                "二",
+                "second 是“第二”，说明是第几层。"
+              ],
+              [
+                "floor",
+                "楼",
+                "floor 在这里是“楼层”。只说一层，所以不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "2nd",
+                "2nd 是 second 的数字写法，读音和意思都一样"
+              ]
+            ],
+            "e": "不要写成 twoth，“第二”是 second。也不要去改 on，说“在几楼”就是用 on。",
+            "k": "on the + 第几 + floor：在几楼",
+            "w": [
+              [
+                "second",
+                "num.",
+                "第二"
+              ],
+              [
+                "floor",
+                "n.",
+                "楼层；地板"
+              ]
+            ]
+          }
         }
       ]
     },

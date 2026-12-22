@@ -4148,7 +4148,50 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴"
             ]
           },
-          "stemZh": "（图 1）Peter 现在正在演奏______。"
+          "stemZh": "（图 1）Peter 现在正在演奏______。",
+          "sit": {
+            "fill": "violin",
+            "en": "Peter is playing the violin now.",
+            "zh": "Peter 现在正在演奏小提琴。",
+            "see": "图 1 里，男孩把琴架在肩膀上，手里拿着弓在拉琴。",
+            "ask": "空格前面是 playing the（正在演奏），后面要接一种乐器的名字。\n看图 1，男孩把琴架在肩膀上，用弓来拉，这是小提琴，英文是 violin。\n图里只有一把琴，所以 violin 后面不加 s。",
+            "parts": [
+              [
+                "Peter",
+                "Peter",
+                "Peter 是图 1 里正在拉琴的男孩。"
+              ],
+              [
+                "is playing the",
+                "正在演奏",
+                "is + 动词的 -ing 形式，表示“正在做”。play 后面接乐器，是“演奏”，乐器前面要加 the。"
+              ],
+              [
+                "violin",
+                "小提琴",
+                "violin 是“小提琴”，只有一把，不加 s。"
+              ],
+              [
+                "now",
+                "现在",
+                "now 是“现在”，说明事情正在发生，所以前面用 is playing。"
+              ]
+            ],
+            "e": "不要写成 guitar（吉他），那是图 2 里的乐器。拼写时 i 在 o 前面，是 violin，不要写成 voilin。",
+            "k": "play the + 乐器：演奏某种乐器",
+            "w": [
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ],
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ]
+            ]
+          }
         },
         {
           "id": "42",
@@ -4169,7 +4212,55 @@ window.JINAN_PAPERS.push({
               "wall n. 墙"
             ]
           },
-          "stemZh": "（图 1）墙上有一幅______的画。"
+          "stemZh": "（图 1）墙上有一幅______的画。",
+          "sit": {
+            "fill": "horse",
+            "en": "A picture of a horse is on the wall.",
+            "zh": "墙上有一幅马的画。",
+            "see": "图 1 里，墙上挂着一幅画，画的是一匹棕色的马。",
+            "ask": "空格前面是 A picture of a（一幅……的画），后面要接画里的东西的名字。\n看图 1，墙上的画里是一匹马，英文是 horse。\n空格前面有 a，说明只有一匹，所以 horse 后面不加 s。",
+            "parts": [
+              [
+                "A",
+                "一幅",
+                "A 是“一”，说的是后面的 picture（画），一幅画。"
+              ],
+              [
+                "picture of a",
+                "的画",
+                "整个搭配是 a picture of …，“一幅……的画”，of 后面说画的是什么。画里的马只有一匹，所以 of 后面还有一个 a。"
+              ],
+              [
+                "horse",
+                "马",
+                "horse 是“马”。前面有 a，所以不加 s。"
+              ],
+              [
+                "is",
+                "有",
+                "is 在这里说画在什么地方，中文说成“有”。画只有一幅，所以用 is。"
+              ],
+              [
+                "on the wall",
+                "墙上",
+                "wall 是“墙”。画挂在墙面上，挨着墙，所以用 on。"
+              ]
+            ],
+            "e": "不要写成 house。house 是“房子”，中间是 u；horse 是“马”，中间是 r。",
+            "k": "a picture of a + 名词：一幅……的画",
+            "w": [
+              [
+                "horse",
+                "n.",
+                "马"
+              ],
+              [
+                "on the wall",
+                "phr.",
+                "在墙上"
+              ]
+            ]
+          }
         },
         {
           "id": "43",
@@ -4191,7 +4282,56 @@ window.JINAN_PAPERS.push({
               "There is … ……有……"
             ]
           },
-          "stemZh": "（图 1）沙发上有一个______。"
+          "stemZh": "（图 1）沙发上有一个______。",
+          "sit": {
+            "fill": "cap",
+            "en": "There is a cap on the sofa.",
+            "zh": "沙发上有一顶帽子。",
+            "see": "图 1 里，女孩后面的沙发上放着一顶白色的帽子，前面的帽檐是黑色的。帽子后面还有一个深色的靠垫。",
+            "ask": "空格前面是 There is a（有一个），后面是 on the sofa（在沙发上），缺的是沙发上那样东西的名字。\n看图 1，沙发上放着一顶白色的帽子，英文是 cap。沙发上也有靠垫，但这组题说的是两幅图哪里不同，图 2 的沙发上没有帽子，所以这里写帽子。\n前面有 is 和 a，说明只有一顶，所以 cap 后面不加 s。",
+            "parts": [
+              [
+                "There is",
+                "有",
+                "There is … 是“（某处）有……”。东西只有一个，所以用 is。"
+              ],
+              [
+                "a",
+                "一顶",
+                "a 是“一”，说帽子时，中文说成“一顶”。"
+              ],
+              [
+                "cap",
+                "帽子",
+                "cap 是“帽子”，多指前面有帽檐的那种。前面有 a，所以不加 s。"
+              ],
+              [
+                "on the sofa",
+                "沙发上",
+                "sofa 是“沙发”。东西放在沙发表面上，用 on。"
+              ]
+            ],
+            "also": [
+              [
+                "hat",
+                "hat 也是“帽子”，多指四周都有帽边的那种"
+              ]
+            ],
+            "e": "不要写成 cup。cup 是“杯子”，中间是 u；cap 是“帽子”，中间是 a。也不要写成 caps，前面有 a，只有一顶。",
+            "k": "There is a + 一样东西 + on + 地方：某处有一个……",
+            "w": [
+              [
+                "cap",
+                "n.",
+                "帽子（前面有帽檐）"
+              ],
+              [
+                "sofa",
+                "n.",
+                "沙发"
+              ]
+            ]
+          }
         },
         {
           "id": "44",
@@ -4213,7 +4353,56 @@ window.JINAN_PAPERS.push({
               "desk n. 书桌；桌子"
             ]
           },
-          "stemZh": "（图 1）一个盒子在书桌______。"
+          "stemZh": "（图 1）一个盒子在书桌______。",
+          "sit": {
+            "fill": "under",
+            "en": "A box is under the desk.",
+            "zh": "一个盒子在书桌下面。",
+            "see": "图 1 里，桌子下面的地上放着一个盒子。",
+            "ask": "空格前面是 A box is（一个盒子在），后面是 the desk（书桌），缺的是一个说位置的词，说明盒子在书桌的哪里。\n看图 1，盒子在桌子下面，“在……下面”是 under。\nunder 是说位置的词，不会变样子，直接填。",
+            "parts": [
+              [
+                "A box",
+                "一个盒子",
+                "box 是“盒子”，前面有 A，说明只有一个。"
+              ],
+              [
+                "is",
+                "在",
+                "is 在这里说东西在什么地方，中文说成“在”。盒子只有一个，所以用 is。"
+              ],
+              [
+                "under",
+                "下面",
+                "under 是“在……下面”，后面直接接东西的名字。"
+              ],
+              [
+                "the desk",
+                "书桌",
+                "desk 是“书桌”。说的是图里的这张桌子，所以用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "below",
+                "below 也是“在……下面”，只说位置比较低，不一定在正下面。说东西在桌子底下，平时多用 under"
+              ]
+            ],
+            "e": "不要填 on 或 in。on the desk 是“在书桌上面”，in the desk 是“在书桌里面”，都和图不一样。",
+            "k": "东西 + is + under + the + 东西：什么在什么下面",
+            "w": [
+              [
+                "under",
+                "prep.",
+                "在……下面"
+              ],
+              [
+                "desk",
+                "n.",
+                "书桌"
+              ]
+            ]
+          }
         },
         {
           "id": "45",
@@ -4235,7 +4424,56 @@ window.JINAN_PAPERS.push({
               "do the project 做项目"
             ]
           },
-          "stemZh": "（图 1）Helen 正在______上做这个项目。"
+          "stemZh": "（图 1）Helen 正在______上做这个项目。",
+          "sit": {
+            "fill": "computer",
+            "en": "Helen is doing the project on the computer.",
+            "zh": "Helen 正在电脑上做这个项目。",
+            "see": "图 1 里，女孩坐在桌子旁边，桌子上放着一台打开的笔记本电脑。",
+            "ask": "空格前面是 on the（在……上），后面要接东西的名字，说明 Helen 用什么做项目。\n看图 1，女孩正在用电脑，电脑是 computer。\n图里只有一台电脑，所以 computer 后面不加 s。",
+            "parts": [
+              [
+                "Helen is",
+                "Helen 正在",
+                "Helen 是图 1 里用电脑的女孩。is 和后面的 doing 连在一起，表示“正在做”。"
+              ],
+              [
+                "doing the project",
+                "做这个项目",
+                "do the project 是“做项目”。正在做，所以 do 写成 doing。"
+              ],
+              [
+                "on the",
+                "上",
+                "说“在电脑上”做事，用 on the computer。"
+              ],
+              [
+                "computer",
+                "电脑",
+                "computer 是“电脑”，只有一台，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "laptop",
+                "laptop 是“笔记本电脑”，说得更具体"
+              ]
+            ],
+            "e": "拼写时容易把结尾写成 or，写成 computor。正确的结尾是 er，中间是 pu。",
+            "k": "on the computer：在电脑上（做某事）",
+            "w": [
+              [
+                "computer",
+                "n.",
+                "电脑"
+              ],
+              [
+                "do a project",
+                "phr.",
+                "做项目"
+              ]
+            ]
+          }
         },
         {
           "id": "46",
@@ -4255,7 +4493,50 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他"
             ]
           },
-          "stemZh": "（图 2）Peter 现在正在演奏______。"
+          "stemZh": "（图 2）Peter 现在正在演奏______。",
+          "sit": {
+            "fill": "guitar",
+            "en": "Peter is playing the guitar now.",
+            "zh": "Peter 现在正在演奏吉他。",
+            "see": "图 2 里，男孩把琴抱在身前，用手弹琴，手里没有弓。",
+            "ask": "空格前面是 playing the（正在演奏），后面要接一种乐器的名字。\n看图 2，男孩把琴抱在身前，用手来弹，这是吉他，英文是 guitar。\n图里只有一把琴，所以 guitar 后面不加 s。",
+            "parts": [
+              [
+                "Peter",
+                "Peter",
+                "Peter 是图 2 里正在弹琴的男孩。"
+              ],
+              [
+                "is playing the",
+                "正在演奏",
+                "is + 动词的 -ing 形式，表示“正在做”。play 后面接乐器，是“演奏”，乐器前面要加 the。"
+              ],
+              [
+                "guitar",
+                "吉他",
+                "guitar 是“吉他”，只有一把，不加 s。"
+              ],
+              [
+                "now",
+                "现在",
+                "now 是“现在”，说明事情正在发生，所以前面用 is playing。"
+              ]
+            ],
+            "e": "不要写成 violin（小提琴），那是图 1 里的乐器。拼写时容易漏掉 g 后面不发音的 u，写成 gitar，也容易把结尾的 ar 写成 er。",
+            "k": "play the + 乐器：演奏某种乐器",
+            "w": [
+              [
+                "guitar",
+                "n.",
+                "吉他"
+              ],
+              [
+                "play the guitar",
+                "phr.",
+                "弹吉他"
+              ]
+            ]
+          }
         },
         {
           "id": "47",
@@ -4275,7 +4556,55 @@ window.JINAN_PAPERS.push({
               "a picture of … 一幅……的画"
             ]
           },
-          "stemZh": "（图 2）墙上有一幅______的画。"
+          "stemZh": "（图 2）墙上有一幅______的画。",
+          "sit": {
+            "fill": "bird",
+            "en": "A picture of a bird is on the wall.",
+            "zh": "墙上有一幅鸟的画。",
+            "see": "图 2 里，墙上挂着一幅画，画的是一只彩色的鸟。",
+            "ask": "空格前面是 A picture of a（一幅……的画），后面要接画里的东西的名字。\n看图 2，墙上的画里是一只鸟，英文是 bird。\n空格前面有 a，说明只有一只，所以 bird 后面不加 s。",
+            "parts": [
+              [
+                "A",
+                "一幅",
+                "A 是“一”，说的是后面的 picture（画），一幅画。"
+              ],
+              [
+                "picture of a",
+                "的画",
+                "整个搭配是 a picture of …，“一幅……的画”，of 后面说画的是什么。画里的鸟只有一只，所以 of 后面还有一个 a。"
+              ],
+              [
+                "bird",
+                "鸟",
+                "bird 是“鸟”。前面有 a，所以不加 s。"
+              ],
+              [
+                "is",
+                "有",
+                "is 在这里说画在什么地方，中文说成“有”。画只有一幅，所以用 is。"
+              ],
+              [
+                "on the wall",
+                "墙上",
+                "wall 是“墙”。画挂在墙面上，挨着墙，所以用 on。"
+              ]
+            ],
+            "e": "拼写时 i 在 r 前面，是 bird，不要写成 brid。也不要写成 birds，前面有 a，只有一只。",
+            "k": "a picture of a + 名词：一幅……的画",
+            "w": [
+              [
+                "bird",
+                "n.",
+                "鸟"
+              ],
+              [
+                "picture",
+                "n.",
+                "画；图片"
+              ]
+            ]
+          }
         },
         {
           "id": "48",
@@ -4297,7 +4626,56 @@ window.JINAN_PAPERS.push({
               "There are … ……有……（复数）"
             ]
           },
-          "stemZh": "（图 2）沙发上有两个______。"
+          "stemZh": "（图 2）沙发上有两个______。",
+          "sit": {
+            "fill": "pillows",
+            "en": "There are two pillows on the sofa.",
+            "zh": "沙发上有两个靠垫。",
+            "see": "图 2 里，沙发上放着深色的靠垫，图 1 里的白色帽子不见了。",
+            "ask": "空格前面是 There are two（有两个），后面是 on the sofa（在沙发上），缺的是沙发上那两样东西的名字。\n看图 2，沙发上放着靠垫，英文是 pillow，它也可以指枕头。\n前面有 two（两个），不止一个，所以 pillow 后面要加 s，写成 pillows。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are … 是“（某处）有……”。后面的东西不止一个，所以用 are，不用 is。"
+              ],
+              [
+                "two",
+                "两个",
+                "two 是“二”，后面接名词时，名词要用复数（不止一个的形式）。"
+              ],
+              [
+                "pillows",
+                "靠垫",
+                "pillow 是“枕头、靠垫”。有两个，所以加 s。"
+              ],
+              [
+                "on the sofa",
+                "沙发上",
+                "sofa 是“沙发”。东西放在沙发表面上，用 on。"
+              ]
+            ],
+            "also": [
+              [
+                "cushions",
+                "cushion 是“靠垫、坐垫”，也要加 s"
+              ]
+            ],
+            "e": "不要写成 pillow。前面有 are 和 two，说明不止一个，后面要加 s。拼写时中间是两个 l。",
+            "k": "There are + 数量 + 名词复数：某处有几个……",
+            "w": [
+              [
+                "pillow",
+                "n.",
+                "枕头；靠垫"
+              ],
+              [
+                "there are",
+                "phr.",
+                "（某处）有（后面接不止一个的东西）"
+              ]
+            ]
+          }
         },
         {
           "id": "49",
@@ -4318,7 +4696,50 @@ window.JINAN_PAPERS.push({
               "in the drawer 在抽屉里"
             ]
           },
-          "stemZh": "（图 2）一个瓶子在______里。"
+          "stemZh": "（图 2）一个瓶子在______里。",
+          "sit": {
+            "fill": "drawer",
+            "en": "A bottle is in the drawer.",
+            "zh": "一个瓶子在抽屉里。",
+            "see": "图 2 里，桌子的抽屉拉开了，里面放着东西。图 1 里抽屉是关着的。",
+            "ask": "空格前面是 in the（在……里面），后面要接一个能装东西的地方的名字，说明瓶子在哪里面。\n看图 2，桌子的抽屉拉开了，东西放在抽屉里。抽屉是 drawer。\n拉开的抽屉只有一个，所以 drawer 后面不加 s。",
+            "parts": [
+              [
+                "A bottle",
+                "一个瓶子",
+                "bottle 是“瓶子”，前面有 A，说明只有一个。"
+              ],
+              [
+                "is",
+                "在",
+                "is 在这里说东西在什么地方，中文说成“在”。瓶子只有一个，所以用 is。"
+              ],
+              [
+                "in the",
+                "里",
+                "in 是“在……里面”，后面接能装东西的地方。"
+              ],
+              [
+                "drawer",
+                "抽屉",
+                "drawer 是“抽屉”，由 draw（拉）加 er 变来，可以记成“能拉出来的东西”。"
+              ]
+            ],
+            "e": "不要写成 draw。draw 是“画画”或“拉”，是动作；抽屉是 drawer，结尾有 er。",
+            "k": "东西 + is + in the + 地方：什么在什么里面",
+            "w": [
+              [
+                "drawer",
+                "n.",
+                "抽屉"
+              ],
+              [
+                "bottle",
+                "n.",
+                "瓶子"
+              ]
+            ]
+          }
         },
         {
           "id": "50",
@@ -4340,7 +4761,55 @@ window.JINAN_PAPERS.push({
               "do exercise 做运动"
             ]
           },
-          "stemZh": "（图 2）Helen 正在做______。"
+          "stemZh": "（图 2）Helen 正在做______。",
+          "sit": {
+            "fill": "exercise",
+            "en": "Helen is doing exercise.",
+            "zh": "Helen 正在做运动。",
+            "see": "图 2 里，女孩一只手臂高高举起，两条腿分开，一条弯着，一条伸直，正在运动。",
+            "ask": "空格前面是 is doing（正在做），后面要接她做的那件事的名字。\n看图 2，女孩举起手臂，两条腿分开，正在锻炼。do exercise 是固定搭配，“做运动、锻炼”。\nexercise 当“锻炼”讲时，一般不一个一个数，所以不用加 s。",
+            "parts": [
+              [
+                "Helen is",
+                "Helen 正在",
+                "Helen 是图 2 里正在锻炼的女孩。is 和后面的 doing 连在一起，表示“正在做”。"
+              ],
+              [
+                "doing",
+                "做",
+                "原形是 do（做）。正在做，所以写成 doing。"
+              ],
+              [
+                "exercise",
+                "运动",
+                "exercise 是“运动、锻炼”，和 do 搭配成 do exercise（做运动）。"
+              ]
+            ],
+            "also": [
+              [
+                "exercises",
+                "加 s 也可以，指做一个一个的锻炼动作"
+              ],
+              [
+                "some exercise",
+                "前面加了 some（一些），意思是“做些运动”"
+              ]
+            ],
+            "e": "拼写容易错：x 后面没有 c，不要写成 excercise；后面是 cise，不要写成 exersise。",
+            "k": "do exercise：做运动；正在做就写 is doing exercise",
+            "w": [
+              [
+                "exercise",
+                "n.",
+                "运动；锻炼"
+              ],
+              [
+                "do exercise",
+                "phr.",
+                "做运动"
+              ]
+            ]
+          }
         },
         {
           "id": "51",
@@ -4360,7 +4829,44 @@ window.JINAN_PAPERS.push({
               "the US 美国"
             ]
           },
-          "stemZh": "Helen 和 Peter ______ (be) 来自美国。"
+          "stemZh": "Helen 和 Peter ______ (be) 来自美国。",
+          "sit": {
+            "fill": "are",
+            "en": "Helen and Peter are from the US.",
+            "zh": "Helen 和 Peter 来自美国。",
+            "ask": "空格前面是 Helen and Peter，后面是 from the US（来自美国），中间缺一个动词。提示词是 be，说现在的事时，它有 am、is、are 三个样子可以选。\nbe from 是固定搭配，“来自某地”。这里说的是一直不变的事，用一般现在时。\nHelen 和 Peter 是两个人，不止一个，所以用 are。",
+            "parts": [
+              [
+                "Helen and Peter",
+                "Helen 和 Peter",
+                "and 是“和”。两个人连在一起，说明主语（句子说的是谁）不止一个。"
+              ],
+              [
+                "are",
+                "",
+                "原形是 be。主语是两个人，所以用 are。它和 from 合起来是“来自”，中文里不用单独翻出来。"
+              ],
+              [
+                "from the US",
+                "来自美国",
+                "from 是“从、来自”。the US 是“美国”，前面要有 the。"
+              ]
+            ],
+            "e": "不要填 is。不能只看离空格最近的 Peter，前面还有 Helen and，一共两个人，要用 are。",
+            "k": "两个人 + are from + 地方：某某和某某来自某地",
+            "w": [
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "the US",
+                "n.",
+                "美国"
+              ]
+            ]
+          }
         },
         {
           "id": "52",
@@ -4380,7 +4886,54 @@ window.JINAN_PAPERS.push({
               "different adj. 不同的"
             ]
           },
-          "stemZh": "Helen 是 Peter 的姐姐（或妹妹）。他们有不同的______ (hobby)。"
+          "stemZh": "Helen 是 Peter 的姐姐（或妹妹）。他们有不同的______ (hobby)。",
+          "sit": {
+            "fill": "hobbies",
+            "en": "Helen is Peter's sister. They have different hobbies.",
+            "zh": "Helen 是 Peter 的姐姐（或妹妹）。他们有不同的爱好。",
+            "ask": "空格前面是 different（不同的），后面要接东西的名字。提示词 hobby 是“爱好”，意思正好。\n爱好有不同，说明不止一个，所以 hobby 要用复数（不止一个的形式）。\nhobby 最后是 y，y 前面是 b，不是 a、e、i、o、u，所以把 y 变成 i，再加 es，写成 hobbies。",
+            "parts": [
+              [
+                "Helen is",
+                "Helen 是",
+                "Helen 是一个人，所以用 is。"
+              ],
+              [
+                "Peter's sister",
+                "Peter 的姐姐（或妹妹）",
+                "人名后面加 's，表示“某人的”。sister 可以是姐姐，也可以是妹妹。"
+              ],
+              [
+                "They have",
+                "他们有",
+                "They（他们）指 Helen 和 Peter。主语不止一个人，所以用 have，不用 has。"
+              ],
+              [
+                "different",
+                "不同的",
+                "different 是“不同的”，这里前面没有 a，后面的名词又能一个一个数，所以名词用复数。"
+              ],
+              [
+                "hobbies",
+                "爱好",
+                "hobby 是“爱好”。这里不止一个，把 y 变成 i，再加 es。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 hobby；直接加 s，写成 hobbys。",
+            "k": "different（前面没有 a）+ 能数的名词的复数：不同的……",
+            "w": [
+              [
+                "hobby",
+                "n.",
+                "爱好（复数是 hobbies）"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ]
+            ]
+          }
         },
         {
           "id": "53",
@@ -4401,7 +4954,59 @@ window.JINAN_PAPERS.push({
               "on weekends 在周末"
             ]
           },
-          "stemZh": "Helen 喜欢运动，她周末总是和朋友们一起______ (go) 徒步旅行。"
+          "stemZh": "Helen 喜欢运动，她周末总是和朋友们一起______ (go) 徒步旅行。",
+          "sit": {
+            "fill": "goes",
+            "en": "Helen likes sports and she always goes hiking with her friends on weekends.",
+            "zh": "Helen 喜欢运动，她总是在周末和朋友们一起去徒步旅行。",
+            "ask": "空格前面是 she always（她总是），后面是 hiking（徒步旅行），缺的是一个动词（表示做什么的词）。go hiking 是固定搭配，“去徒步旅行”。\nalways（总是）和 on weekends（在周末）说明这是经常做的事，用一般现在时。\n主语 she（她）指 Helen，只有一个人，所以动词要变。go 最后是 o，后面加 es，写成 goes。",
+            "parts": [
+              [
+                "Helen likes sports and",
+                "Helen 喜欢运动",
+                "like 是“喜欢”。Helen 是一个人，所以后面加 s。sports 是“运动”，and 连接后面那句话。"
+              ],
+              [
+                "she always",
+                "她总是",
+                "she（她）指 Helen。always 是“总是”，说明这件事经常做。"
+              ],
+              [
+                "goes",
+                "去",
+                "原形是 go（去）。主语 she 只有一个人，go 最后是 o，所以加 es。"
+              ],
+              [
+                "hiking",
+                "徒步旅行",
+                "整个搭配是 go hiking，“去徒步旅行”。hike 去掉 e，再加 ing。"
+              ],
+              [
+                "with her friends on weekends",
+                "在周末和朋友们一起",
+                "with her friends 是“和她的朋友们一起”。on weekends 是“在周末”，weekend 前面用 on。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 go，忘了主语是 she；只加 s，写成 gos。",
+            "k": "she / he + always + 动词（要加 s 或 es）：她 / 他总是做某事",
+            "w": [
+              [
+                "go hiking",
+                "phr.",
+                "去徒步旅行"
+              ],
+              [
+                "always",
+                "adv.",
+                "总是"
+              ],
+              [
+                "on weekends",
+                "phr.",
+                "在周末"
+              ]
+            ]
+          }
         },
         {
           "id": "54",
@@ -4421,7 +5026,49 @@ window.JINAN_PAPERS.push({
               "school band 学校乐队"
             ]
           },
-          "stemZh": "Peter 喜欢音乐，他想在学校乐队里______ (play)。"
+          "stemZh": "Peter 喜欢音乐，他想在学校乐队里______ (play)。",
+          "sit": {
+            "fill": "to play",
+            "en": "Peter likes music and he would like to play in the school band.",
+            "zh": "Peter 喜欢音乐，他想在学校乐队里演奏。",
+            "ask": "空格前面是 he would like（他想要），后面是 in the school band（在学校乐队里），缺的是他想做的事。\n提示词 play 在这里是“演奏”。在乐队里演奏，意思正好。\nwould like 后面说想做的事，要用 to + 动词原形，所以写成 to play。",
+            "parts": [
+              [
+                "Peter likes music and",
+                "Peter 喜欢音乐",
+                "like 是“喜欢”。Peter 是一个人，所以后面加 s。music 是“音乐”。"
+              ],
+              [
+                "he would like",
+                "他想",
+                "he（他）指 Peter。would like 是“想要”，对谁都一样，不加 s。"
+              ],
+              [
+                "to play",
+                "演奏",
+                "整个搭配是 would like to + 动词原形，“想要做某事”。play 在这里是“演奏”。"
+              ],
+              [
+                "in the school band",
+                "在学校乐队里",
+                "band 是“乐队”。in the school band 是“在学校乐队里”。"
+              ]
+            ],
+            "e": "不要填 play 或 playing。like（喜欢）后面可以接 playing，但是 would like（想要）后面要接 to play。",
+            "k": "would like to + 动词原形：想要做某事",
+            "w": [
+              [
+                "would like to do",
+                "phr.",
+                "想要做某事"
+              ],
+              [
+                "band",
+                "n.",
+                "乐队"
+              ]
+            ]
+          }
         },
         {
           "id": "55",
@@ -4441,7 +5088,44 @@ window.JINAN_PAPERS.push({
               "them pron. 他们（宾格）"
             ]
           },
-          "stemZh": "你想和______ (they) 交朋友吗？"
+          "stemZh": "你想和______ (they) 交朋友吗？",
+          "sit": {
+            "fill": "them",
+            "en": "Do you want to make friends with them?",
+            "zh": "你想和他们交朋友吗？",
+            "ask": "空格前面是 with（和），后面没有词了，缺的是和谁交朋友。\n提示词 they 是“他们”，用来说是谁在做事，比如 They sing（他们唱歌）。\n放在 with 后面，要换成 them（他们）。they 变成 them，要单独记。",
+            "parts": [
+              [
+                "Do you want to",
+                "你想",
+                "want to + 动词原形，是“想要做某事”。主语是 you（你），问对方想不想，把 Do 放在句首。"
+              ],
+              [
+                "make friends with",
+                "交朋友",
+                "整个搭配是 make friends with + 人，“和某人交朋友”。朋友至少是两个人的事，所以 friends 有 s。"
+              ],
+              [
+                "them",
+                "他们",
+                "them 是“他们”，用在 with 这样的词后面。"
+              ]
+            ],
+            "e": "不要填 they，它不能放在 with 后面。也不要填 their，their 是“他们的”，后面还要接名词，比如 their room（他们的房间）。",
+            "k": "make friends with + me / him / her / them：和我 / 他 / 她 / 他们交朋友",
+            "w": [
+              [
+                "them",
+                "pron.",
+                "他们；她们；它们（用在动词或 with 这类词后面）"
+              ],
+              [
+                "make friends with",
+                "phr.",
+                "和……交朋友"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

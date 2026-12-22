@@ -2124,15 +2124,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[37|They will give us food and air.]] However, can these plants give water to us?",
-          "zh": "它们会为我们提供食物和空气。然而，这些植物能为我们提供水吗？",
+          "en": "[[37|They will give us food and air.]]",
+          "zh": "它们会为我们提供食物和空气。",
           "words": [
             {
               "w": "give sth. to sb.",
               "pos": "phr.",
               "zh": "把某物给某人；为某人提供某物"
             }
-          ],
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, can these plants give water to us?",
+          "zh": "然而，这些植物能为我们提供水吗？",
+          "words": [],
           "grammar": [
             {
               "g": "双宾语结构·give sth. to sb.",

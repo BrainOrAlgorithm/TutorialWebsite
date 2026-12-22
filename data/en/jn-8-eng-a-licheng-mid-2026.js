@@ -45,7 +45,7 @@
 "24": {
   ask: "问的是：第 4 段画线的 them（他们）指的是什么。先看上一句，找里面说到的人或东西。",
   m: [
-    ["21|them","指的是",20,"the people around you","这一句说要好好照顾 them（他们）。上一句刚说过 the people around you（你身边的人）是最宝贵的。最宝贵的才要好好照顾，所以 them 就是这些人。","他们","你身边的人"],
+    ["21|them","指的是",20,"the people around you","这一句说贾娅会好好照顾 them（他们）。上一句刚说过 the people around you（你身边的人）是最宝贵的。最宝贵的人要好好照顾，所以 them 就是这些人。","他们","你身边的人"],
     ["D|People","就是这个词",20,"the people around you","D 选项的 People（人），就是上一句里的 people（人）。","人","你身边的人"] ],
   l: "国王相信贾娅会好好照顾身边的人，them 指的就是人，所以选 D。",
   w: {
@@ -106,7 +106,7 @@
     ["C|too many people","就是这几个词",20,"too many people","早到是为了 avoid（避免）遇上 too many people（太多的人）。C 选项用的就是这几个词。","太多的人","太多的人"] ],
   l: "原文说早到是为了避免遇上太多的人，和 C 一样，所以选 C。",
   w: {
-    A: "原文没有说公交车免费，免费的是 Free Open Days（免费开放日）。",
+    A: "原文没有说公交车免费，只说有 Free Open Days（免费开放日），不是免费的公交车。",
     B: "原文没有说特别的演出，只说早到能避免遇上太多的人。",
     C: "和原文的 to avoid too many people（以避免遇上太多的人）一致。",
     D: "原文只写了 Parking time（停车时间），没有说早到是为了停车。" },
@@ -187,8 +187,9 @@
 "34": {
   ask: "问的是：贝尔怎样看好奇心和想象力。到第 5 段找 curiosity（好奇心）和 imagination（想象力）这两个词。",
   m: [
-    ["题目|curiosity and imagination","就是这两样",22,"imagination","第 5 段第一句说到 human curiosity（人类的好奇心）和 imagination（想象力）。题目问的就是这两样。","好奇心和想象力","想象力"],
-    ["B|the start of science","意思一致",22,"science also comes from","comes from 是“来自”。贝尔说科学也来自这两样，也就是先有好奇心和想象力，后有科学。所以它们是科学的开端。","科学的开端","科学也来自"] ],
+    ["题目|curiosity","就是这个词",22,"curiosity","第 5 段第一句说到 human curiosity（人类的好奇心）。题目里的 curiosity 就是“好奇心”，两处是同一个词。","好奇心","好奇心"],
+    ["题目|imagination","就是这个词",22,"imagination","这一句里紧接着说到 imagination（想象力）。题目问的就是好奇心和想象力这两样。","想象力","想象力"],
+    ["B|the start of science","意思一致",22,"science also comes from","comes from 是“来自”。贝尔说科学也来自好奇心和想象力，也就是先有这两样，后有科学。所以这两样是科学的开端。","科学的开端","科学也来自"] ],
   l: "科学来自好奇心和想象力，所以它们是科学的开端，选 B。",
   w: {
     A: "原文说的是科学来自它们，没有说它们来自 magic stories（魔法故事）。",
@@ -206,9 +207,9 @@
     ["C|enjoy magic","书里有魔法",10,"the book has magic","第 2 段说 the book has magic（这本书里有魔法）。读者看书的时候，可以享受魔法。","享受魔法","这本书里有魔法"] ],
   l: "书里有魔法，贝尔又希望读者多了解科学，两样都说到的是 C。",
   w: {
-    A: "它只说了魔法世界，漏掉了贝尔最想让读者了解的 science（科学）。",
-    B: "它只说了魔法动物，漏掉了贝尔最想让读者了解的 science（科学）。",
-    C: "魔法和科学都说到了，和文章最后一句一致。",
+    A: "它只说了魔法世界，漏掉了贝尔希望读者多了解的 science（科学）。",
+    B: "它只说了魔法动物，漏掉了贝尔希望读者多了解的 science（科学）。",
+    C: "书里有 magic（魔法），贝尔又希望读者 learn more about science（更多地了解科学），魔法和科学都说到了。",
     D: "科学是贝尔的 favorite subject（最喜欢的科目），原文没有说它是最重要的科目。" },
   k: "写作目的：看最后一句的希望",
   e: "容易错选 D，因为文章总在说科学，但 the most important（最重要的）原文没有说。" },
@@ -236,7 +237,7 @@
   l: "马特这样做，是想让更多的人了解杓鹬、帮助拯救它们，所以选 C。",
   w: {
     A: "原文没有说捕捉杓鹬。马特想的是 help save them（帮助拯救它们），不是把它们抓起来。",
-    B: "原文说这次步行 was not for fun（不是为了好玩），和 B 正好相反。",
+    B: "原文说这次步行 was not for fun（不是为了好玩），没有说要给别人带来乐趣。",
     C: "和原文的 make more people know about the curlew and help save them（让更多的人了解杓鹬，并帮助拯救它们）一致。",
     D: "原文没有说衬衫。马特做的是 the bird suit（鸟的道具服），也不是为了试验新方法。" },
   k: "细节理解：找装扮成鸟的原因",
@@ -246,7 +247,7 @@
   m: [
     ["题目|Mary took a 500-mile walk","最先发生",19,"In 2016","2016 年，玛丽步行大约 500 英里。这是四件事里最早的，所以 ③ 排第一。","玛丽进行了一次 500 英里的步行","2016 年"],
     ["题目|World Curlew Day was created","第二件",21,"One year later","One year later 是“一年后”。2016 年的一年后，就是 2017 年。所以 ④ 排第二。","“世界杓鹬日”创立了","一年后"],
-    ["题目|The book Curlew Moon came out","第三件",22,"In April 2018","2018 年 4 月，玛丽写了《杓鹬月亮》这本书。所以 ② 排第三。","《杓鹬月亮》这本书出版了","2018 年 4 月"],
+    ["题目|The book Curlew Moon came out","第三件",22,"In April 2018","2018 年 4 月，玛丽写了《杓鹬月亮》。原文的 wrote a book（写了一本书）和题目的 came out（出版了），说的是同一本书。所以 ② 排第三。","《杓鹬月亮》这本书出版了","2018 年 4 月"],
     ["题目|Mary set up a charity","最后发生",23,"at the end of 2019","2019 年年底，玛丽成立了一家慈善机构。这是最晚的，所以 ① 排最后。","玛丽成立了一家慈善机构","在 2019 年年底"] ],
   l: "2016 年、2017 年、2018 年、2019 年，顺序是 ③④②①，所以选 D。",
   w: {
@@ -266,7 +267,7 @@
   w: {
     A: "原文没有写他对谁严格，strict（严格）找不到证明。",
     B: "保护鸟说明善良，自己做鸟的道具服说明有创造力，两个词都能证明。",
-    C: "原文没有说他害羞。他穿着鸟的道具服走过农田，被人们看到，也不像害羞的人。",
+    C: "原文没有写哪件事说明他 honest（诚实）。他穿着鸟的道具服走过农田，被人们看到，也不像 shy（害羞）的人。",
     D: "原文没有写他怎样和别人说话，polite（有礼貌）找不到证明。" },
   k: "推断人物：看他做了什么",
   e: "容易错选 D，因为 Friendly（友好）看着也像好词，但 polite（有礼貌）在文章里找不到证明。" },
@@ -277,14 +278,14 @@
     ["A|helps a lot","意思相近",27,"make a difference","make a difference 是“起到作用”。即使是一个人也能起到作用，说明我们的行动是有帮助的。","有很大帮助","起到作用"],
     ["A|wildlife protection","说的是同一件事",27,"protecting animals","wildlife 是“野生动物”。原文说的 protecting animals（保护动物），指的就是杓鹬这样的野生动物。","保护野生动物","保护动物"],
     ["A|Our action","说法一致",28,"each of us can do something","最后一句说，也许我们每个人也都能做点什么。每个人去做，就是“我们的行动”。","我们的行动","我们每个人也都能做点什么"] ],
-  l: "一个人也能起到作用，每个人都能做点什么，所以选 A：我们的行动对保护野生动物有很大帮助。",
+  l: "一个人也能起到作用，也许每个人都能做点什么，所以选 A：我们的行动对保护野生动物有很大帮助。",
   w: {
     A: "和最后一段的 even one person can make a difference（即使是一个人也能起到作用）一致。",
     B: "原文只说玛丽 raising some money（筹集了一些钱）之后成立慈善机构，没有说很难。",
     C: "长途步行是马特 his own way（他自己的方式）。原文没有说爱鸟的人都应该这样做。",
     D: "原文说杓鹬 in great danger（处于极大的危险之中），没有说它们很快会消失。" },
   k: "文章主旨：看最后一段的道理",
-  e: "容易错选 C，因为马特真的走了很长的路，但最后一段说的是每个人都能做点什么，不一定是走路。" },
+  e: "容易错选 C，因为马特真的走了很长的路，但最后一段说的是也许每个人都能做点什么，不一定是走路。" },
 "41": {
   ask: "这一空在第 1 段的最后。上一句是问句，后面几段开始讲办法。要选的句子要能把问句和办法连起来。",
   z: "下面的主意也许能帮到你",
@@ -302,7 +303,7 @@
     E: "They（它们）指的是目标，这里还没有讲到目标。它填在第 42 空。",
     F: "“加入新的社团”只是第 3 段里的例子，填在第 43 空。",
     G: "“记得休息”只是第 5 段里的一个做法，填在第 45 空。" },
-  k: "七选五：回答问句，引出下文",
+  k: "七选五：回答问句，引出四个主意",
   e: "容易错选 F 或 G，因为它们也是办法，但都只是一段里的一个办法，不能放在所有办法前面。" },
 "42": {
   ask: "这一空在第 2 段中间，这一段讲目标。看上一句最后说到什么，再看下一句说的是什么样的目标。",
@@ -483,9 +484,9 @@
     ["____","就是这份工作",5,"a part-time job","上一段最后说，作者得到了 a part-time job（一份兼职工作）。本句接着说这份工作在什么时间做。","","一份兼职工作"],
     ["7|there","指的是",5,"a small old bookstore","下一句说作者放学后去 there（那里）。there 指的是 a small old bookstore（一家小小的老书店），也就是作者打工的地方。","那里","一家小小的老书店"] ],
   l: "作者在书店打工，说的是工作的时间，所以选 working（工作的）。",
-  r: "working 是由动词 work 加 ing 变来的，放在名词 time 前面，说明是什么样的时间。working time 就是“工作时间”。",
+  r: "working 是形容词，由动词 work 加 ing 变来。它放在名词 time 前面，说明是什么样的时间。working time 就是“工作时间”。",
   w: {
-    A: ["adj.","sleeping time 睡觉时间","Ten o'clock is my usual sleeping time on school days.","上学的日子里，十点是我平常的{睡觉}时间。","下一句说作者放学后去书店，是去打工，不是去睡觉。"],
+    A: ["adj.","a sleeping baby 正在睡觉的婴儿","Please don't wake up the sleeping baby in that room.","请不要吵醒那个房间里{正在睡觉的}小婴儿。","下一句说作者放学后去书店，是去打工，不是去睡觉。"],
     B: ["adj.","working hours 工作时间","My father's working hours are from nine to five.","我爸爸的{工作}时间是从九点到五点。","上一段说得到了一份兼职工作，这里接着说工作的时间。"],
     C: ["adj.","playing time 玩耍时间","The children have less playing time during exam weeks.","考试周里，孩子们的{玩耍}时间比较少。","作者去书店是打工挣钱，不是去玩。"],
     D: ["adj.","studying time 学习时间","My best studying time is early in the morning.","我最好的{学习}时间是清晨。","作者去书店是做兼职，不是去学习。功课是下一句里另外担心的事。"] },
@@ -514,7 +515,7 @@
   l: "外面吵闹，走进店里正好相反，所以选 quiet（平静的）。",
   r: "quiet 是形容词，放在 felt（感到）后面作表语，说明作者的感受。quiet 常见的意思是“安静的”，这里说的是心里平静下来。",
   w: {
-    A: ["adj.","a boring film 一部令人厌烦的电影","The boring movie made us all fall asleep.","那部{令人厌烦的}电影让我们都睡着了。","作者把这家店叫作 my warm place（属于我的温暖的地方），不会觉得它令人厌烦。"],
+    A: ["adj.","a boring film 一部令人厌烦的电影","The boring movie made us all fall asleep.","那部{令人厌烦的}电影让我们都睡着了。","作者把这家店叫作 my warm place（属于我的温暖的地方），不会觉得厌烦。说人感到厌烦要用 bored，不用 boring。"],
     B: ["adj.","keep safe 保持安全","I always feel safe when my parents are with me.","爸妈在身边时，我总是感到{安全}。","上一句只说城市 noisy（吵闹），没有说城市危险，和“安全”形不成相反。"],
     C: ["adj.","be angry with sb. 生某人的气","My friend was angry with me for being late.","我迟到了，朋友对我很{生气}。","But（但是）后面说的是好的感受，生气是不好的感受。"],
     D: ["adj.","keep quiet 保持安静","Everyone was quiet when the old man told his story.","老人讲故事的时候，大家都很{安静}。","上一句说城市吵闹，But（但是）后面说店里让人平静，正好相反。"] },
@@ -556,8 +557,8 @@
   l: "书帮助老人挺过了艰难的时光，所以选 get over（挺过）。",
   r: "get over 是动词短语。前面是 helped him，help sb. do sth. 是“帮助某人做某事”，后面的动词用原形，所以是 get，不变成 got。",
   w: {
-    A: ["v. phr.","get up early 早起","My grandparents get up early even in cold winter.","即使在寒冷的冬天，我的爷爷奶奶也很早{起床}。","get up 是“起床”，后面不能接“艰难的时光”。"],
-    B: ["v. phr.","get over a difficulty 克服困难","Her friends helped her get over the sad days.","朋友们帮助她{挺过}了那些难过的日子。","“挺过艰难的时光”，和后面的 hope（希望）都是好事，意思通顺。"],
+    A: ["v. phr.","get up early 早起","My grandparents get up early even on cold winter days.","即使在寒冷的冬天，我的爷爷奶奶也很早{起床}。","get up 是“起床”，后面不能接“艰难的时光”。"],
+    B: ["v. phr.","get over a difficulty 克服困难","It took him a long time to get over his illness.","他花了很长时间才{挺过}那场病。","“挺过艰难的时光”，和后面的 hope（希望）都是好事，意思通顺。"],
     C: ["v. phr.","get into the room 进入房间","You can't get into the library without a card.","没有卡，你不能{进入}图书馆。","“帮助他进入艰难的时光”就成了坏事，和后面的“带来希望”相反。"],
     D: ["v. phr.","get on the bus 上公交车","Please wait in line before you get on the bus.","{上}公交车之前，请排队等候。","get on 后面常接车和船，“登上艰难的时光”说不通。"] },
   k: "动词词组辨析：get 开头的词组",
@@ -583,7 +584,7 @@
     ["____","同时在道谢",18,"thanked me for the books","and（并）后面说，他为那些书感谢作者。来道谢的人带来一罐果酱，前后连得上。","","为那些书感谢我"],
     ["he","指的是",11,"an elderly man","本句的 he（他），指的是第 3 段开头说的 an elderly man（一位上了年纪的男士）。","他","一位上了年纪的男士"] ],
   l: "老人来道谢，给作者带来了果酱，所以选 brought（带来了）。",
-  r: "brought 是谓语动词，主语是 he。One day（有一天）说的是过去的事，用一般过去时。bring 的过去式不加 ed，要变成 brought。",
+  r: "brought 是谓语动词，主语是 he。One day（有一天）在这里说的是过去的事，用一般过去时。bring 的过去式不加 ed，要变成 brought。",
   w: {
     A: ["v.","bring sb. sth. 给某人带来某物","My neighbor brought us some fresh fruit this morning.","今天早上，邻居给我们{带来了}一些新鲜水果。","给作者带来果酱，又向作者道谢，意思通顺。"],
     B: ["v.","sell sth. to sb. 把某物卖给某人","The store sold more than fifty books last week.","上星期这家店{卖了}五十多本书。","卖果酱是要收钱的，和后面的“感谢我”接不上。"],
@@ -595,13 +596,13 @@
   z: "但是",
   m: [
     ["warm little moments","前后相反",19,"hard times","前半句说店里有很多温暖的小瞬间，这是好的。后半句说也有艰难的时候，这是不好的。一好一坏，中间要用“但是”。","温暖的小瞬间","艰难的时候"],
-    ["hard times","具体就是",20,"complained","下一句说，有些顾客会 complained（抱怨）。这就是艰难的时候，和前面的温暖正好相反。","艰难的时候","抱怨"] ],
+    ["hard times","具体就是",20,"complained","下一句说，一些顾客得不到想要的书，就 complained（抱怨）。这就是艰难的时候，和前面的温暖正好相反。","艰难的时候","抱怨"] ],
   l: "前面说好的，后面说不好的，意思相反，所以选 but（但是）。",
   r: "but 是连词，连接前后两个完整的句子，说明前后意思相反。",
   w: {
     A: ["conj.","A and B A 和 B","I cleaned the desks and put the books back.","我擦了桌子，{并且}把书放了回去。","and 连接同一类的事，这里前面是好的，后面是不好的，意思相反。"],
     B: ["conj.","原因 + so + 结果","The store was busy, so I stayed for another hour.","店里很忙，{所以}我又多待了一个小时。","“所以”后面要接结果。温暖的小瞬间多，不会带来艰难的时候。"],
-    C: ["conj.","A or B A 还是 B","Would you like a story book or a travel book?","你想要故事书{还是}旅游书？","or 是两样里选一样，这里两种时候都有，不是选择。"],
+    C: ["conj.","A or B A 还是 B","Would you like a storybook or a travel book?","你想要故事书{还是}旅游书？","or 是两样里选一样，这里两种时候都有，不是选择。"],
     D: ["conj.","前后意思相反时用；不和 although 连用","The job was tiring, but I learned a lot.","这份工作很累，{但是}我学到了很多。","前面是温暖的，后面是艰难的，意思相反，正好用“但是”。"] },
   k: "连词辨析：前后意思相反",
   e: "容易错选 A，因为句末有 too（也），但前后说的是一好一坏，要用 but。" },
@@ -624,7 +625,7 @@
   z: "钱",
   m: [
     ["____","固定搭配",22,"make","make money 是固定的说法，意思是“赚钱”。空格前面正好是 make。","","赚"],
-    ["____","就是这个词",4,"needed money","第 1 段说作者 needed money（需要钱），所以找了这份兼职。这里又说到同一件事。","","需要钱"],
+    ["____","就是这个词",4,"needed money","第 1 段说作者 needed money（需要钱），接着说得到了一份兼职工作。做兼职能赚钱，这里又说到“钱”。","","需要钱"],
     ["more than","不只这样",23,"my warm place","more than 是“不只是”。下一句说，它还是 my warm place（属于我的温暖的地方）。所以这家店能赚钱，也能给人温暖。","不只是","属于我的温暖的地方"] ],
   l: "这家店不只是赚钱的地方，make money 是“赚钱”，所以选 money（钱）。",
   r: "money 是不可数名词，作 make 的宾语，后面不加 s。make money 就是“赚钱”。",
@@ -728,7 +729,7 @@
   k: "一般现在时：主语是一件事，动词加 s",
   e: "容易填 take，因为空格前面是 flowers（花），看着是复数，但主语是“制作通草花”这件事。" },
 "72": {
-  ask: "这一空没有给词，要自己想。先看后面的名词 flower（花）是一朵还是很多朵，再看紧跟着的词怎么读。",
+  ask: "这一空没有给词，要自己想。先看后面的名词 flower（花）是一朵还是很多朵，再看紧跟在空格后面的 real（真正的）怎么读。",
   z: "一朵",
   m: [
     ["____","说的是一朵花",14,"flower","flower（花）是可数名词，后面没有加 s，说明是一朵。这样的名词前面不能空着，要加 a 或 an。","","花#2"],
@@ -753,7 +754,7 @@
     ["____","后面的词在提示",17,"than","than 是“比”。有 than，就是在作比较，前面的形容词要变成“更……的”。","","比"],
     ["shaping the petals","前后对比",17,"other steps","这句话把“做出花瓣的形状”和“其他步骤”放在一起比，看哪一个更难。","做出花瓣的形状","其他步骤"] ],
   l: "than（比）说明在作比较，hard 要变成“更难的”，所以填 harder。",
-  r: "harder 是形容词 hard 的比较级，放在 is 后面作表语，说明做花瓣的形状怎么样。hard 是单音节词，直接加 er，不说 more hard。",
+  r: "harder 是形容词 hard 的比较级，放在 is 后面作表语，说明“做出花瓣的形状”这一步怎么样。hard 是单音节词，直接加 er，不说 more hard。",
   k: "形容词比较级：看到 than",
   e: "容易照抄 hard，漏看后面的 than（比）。" },
 "75": {
@@ -773,7 +774,7 @@ zw: {
   "sec-read-b|14|area": "区",
   "sec-read-b|16|book": "订",
   "sec-read-c|4|during": "在#1",
-  "sec-read-c|4|break": "休时间",
+  "sec-read-c|4|break": "休",
   "sec-read-c|19|back": "背",
   "sec-read-c|23|alive": "一直保持",
   "sec-read-d|2|field": "田",

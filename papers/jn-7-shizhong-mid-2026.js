@@ -2620,7 +2620,50 @@ window.JINAN_PAPERS.push({
               "very well 非常好"
             ]
           },
-          "stemZh": "Jim 热爱中国音乐。他二胡拉得非常好。"
+          "stemZh": "Jim 热爱中国音乐。他二胡拉得非常好。",
+          "sit": {
+            "fill": "B",
+            "en": "Jim loves Chinese music. He can play erhu very well.",
+            "zh": "Jim 热爱中国音乐。他二胡拉得非常好。",
+            "see": "B 图里有一个人，身前竖着一根细长的琴杆，还有一根斜着的弓，是在拉二胡。",
+            "ask": "先找句子里能画出来的词：play erhu（拉二胡）。图里应该有人在拉二胡。\n看图：B 图里有一个人，身前竖着一根细长的琴杆，还有一根斜着的弓，正好是拉二胡的样子。\n别的图里都没有人在演奏乐器，所以选 B。",
+            "parts": [
+              [
+                "Jim loves",
+                "Jim 热爱",
+                "love 是“热爱”。Jim 是一个人，所以动词后面加 s，写成 loves。"
+              ],
+              [
+                "Chinese music",
+                "中国音乐",
+                "Chinese 是“中国的”，music 是“音乐”。二胡是中国乐器，和后一句对得上。"
+              ],
+              [
+                "He can play erhu",
+                "他二胡拉得",
+                "He（他）指前一句的 Jim。can 是“能、会”，后面用动词原形 play。play 接乐器是“演奏”。erhu（二胡）是中国乐器，前面常常不加 the；piano（钢琴）、guitar（吉他）这样的西洋乐器，前面要加 the。"
+              ],
+              [
+                "very well",
+                "非常好",
+                "well 是“好地”，说拉二胡这件事做得好，所以不用 good。"
+              ]
+            ],
+            "e": "容易只看到 Chinese（中国的），就去选有中国菜的 D。这里说的是 Chinese music（中国音乐），后面还有 play erhu（拉二胡），要选有人拉琴的 B。",
+            "k": "会演奏某种乐器：can play erhu（中国乐器常常不加 the）；can play the piano（西洋乐器要加 the）",
+            "w": [
+              [
+                "erhu",
+                "n.",
+                "二胡"
+              ],
+              [
+                "music",
+                "n.",
+                "音乐"
+              ]
+            ]
+          }
         },
         {
           "id": "47",
@@ -2638,7 +2681,55 @@ window.JINAN_PAPERS.push({
               "understand 理解；了解"
             ]
           },
-          "stemZh": "我们可以在上面看到一个大家庭，它帮助我们了解他们之间的关系。"
+          "stemZh": "我们可以在上面看到一个大家庭，它帮助我们了解他们之间的关系。",
+          "sit": {
+            "fill": "E",
+            "en": "We can see a big family on it, and it helps us understand their relationships.",
+            "zh": "在它上面，我们可以看到一个大家庭，它帮助我们了解他们之间的关系。",
+            "see": "E 图里有一棵大树，树上挂着好多个人的头像，每个头像下面有一块小名牌。",
+            "ask": "先找句子里能画出来的词：a big family（一个大家庭）。on it 是“在它上面”，说明一大家子人画在一样东西上。\n看图：E 图里有一棵树，树上有好多个人的头像，这是家谱树，用来表示一家人谁和谁是什么关系。\n后半句的 relationships（关系）也对上了，所以选 E。",
+            "parts": [
+              [
+                "We can see",
+                "我们可以看到",
+                "can 是“可以、能”，后面用动词原形 see（看到）。"
+              ],
+              [
+                "a big family",
+                "一个大家庭",
+                "family 是“家庭”，big 是“大的”，说明人很多。"
+              ],
+              [
+                "on it",
+                "在它上面",
+                "on 是“在……上面”。it（它）指图里的家谱树。"
+              ],
+              [
+                "and it helps us",
+                "它帮助我们",
+                "it（它）还是指家谱树，只有一个，所以 help 后面加 s。us 是“我们”，放在动词后面用 us，不用 we。"
+              ],
+              [
+                "understand their relationships",
+                "了解他们之间的关系",
+                "understand 是“了解、明白”。help + 人 + 动词原形，是“帮助某人做某事”。their（他们的）指这一大家子人。relationship 是“关系”。"
+              ]
+            ],
+            "e": "容易只看到 family（家庭），就去找一家人坐在一起的图。注意 on it（在它上面），说的是画在一样东西上的一家人，E 图的家谱树正好是。",
+            "k": "帮助某人做某事：help + 人 + 动词原形",
+            "w": [
+              [
+                "relationship",
+                "n.",
+                "关系"
+              ],
+              [
+                "understand",
+                "v.",
+                "了解；明白"
+              ]
+            ]
+          }
         },
         {
           "id": "48",
@@ -2656,7 +2747,60 @@ window.JINAN_PAPERS.push({
               "pencil box 铅笔盒"
             ]
           },
-          "stemZh": "每个学生都有一个。他们把钢笔、铅笔、尺子和橡皮放在里面。"
+          "stemZh": "每个学生都有一个。他们把钢笔、铅笔、尺子和橡皮放在里面。",
+          "sit": {
+            "fill": "C",
+            "en": "Every student has one. They put pens, pencils, rulers and erasers in it.",
+            "zh": "每个学生都有一个。他们把钢笔、铅笔、尺子和橡皮放在里面。",
+            "see": "C 图里有一个打开的文具盒，里面放着一支支细长的笔。",
+            "ask": "先找句子里能画出来的词：pens, pencils, rulers and erasers（钢笔、铅笔、尺子和橡皮），都是文具。\nput … in it 是“把……放在它里面”，说明要找的是一个能装文具的东西。\n看图：C 图是一个打开的文具盒，里面放着笔，所以选 C。",
+            "parts": [
+              [
+                "Every student",
+                "每个学生",
+                "every 是“每个”，后面接一个人或一样东西，所以 student 不加 s。"
+              ],
+              [
+                "has one",
+                "都有一个",
+                "has 是“有”。Every student 当作一个人看，所以用 has，不用 have。one（一个）代替“一个文具盒”。"
+              ],
+              [
+                "They",
+                "他们",
+                "They（他们）指前一句说的学生们。"
+              ],
+              [
+                "put pens, pencils, rulers and erasers",
+                "把钢笔、铅笔、尺子和橡皮放",
+                "put 是“放”。pen 是钢笔，pencil 是铅笔，ruler 是尺子，eraser 是橡皮，都不止一个，所以都加 s。"
+              ],
+              [
+                "in it",
+                "在里面",
+                "in 是“在……里面”。it（它）指文具盒。"
+              ]
+            ],
+            "e": "句子里没有直接说出文具盒，只用 one（一个）和 it（它）代替。不要因为找不到这个词就乱选，要从 put … in it（把……放在它里面）想到装文具的东西。",
+            "k": "把东西放在里面：put + 东西 + in + 地方",
+            "w": [
+              [
+                "ruler",
+                "n.",
+                "尺子"
+              ],
+              [
+                "eraser",
+                "n.",
+                "橡皮"
+              ],
+              [
+                "put … in …",
+                "phr.",
+                "把……放在……里"
+              ]
+            ]
+          }
         },
         {
           "id": "49",
@@ -2674,7 +2818,60 @@ window.JINAN_PAPERS.push({
               "play ball games 打球；进行球类比赛"
             ]
           },
-          "stemZh": "这是一个学生们可以跑步、跳跃和玩球类游戏的地方。"
+          "stemZh": "这是一个学生们可以跑步、跳跃和玩球类游戏的地方。",
+          "sit": {
+            "fill": "A",
+            "en": "It's a place where students can run, jump and play ball games.",
+            "zh": "这是一个学生们可以跑步、跳跃和玩球类游戏的地方。",
+            "see": "A 图里左边是一层一层往上的看台，前面是一大片开阔的平地，像一个运动场。",
+            "ask": "先找关键的词：a place（一个地方）。所以要找的图画的是一个地方，不是人，也不是一样小东西。\n再看在那里做什么：run, jump and play ball games（跑步、跳跃和玩球类游戏）。这些事要在开阔的场地上做。\n看图：A 图是一大片平地，旁边有看台，是运动场，所以选 A。",
+            "parts": [
+              [
+                "It's",
+                "这是",
+                "It's 是 It is 的缩写。It 指图里的地方。"
+              ],
+              [
+                "a place",
+                "地方",
+                "place 是“地方”，a place 是“一个地方”。"
+              ],
+              [
+                "where",
+                "",
+                "where 在这里不是问“哪里”，而是接着说明这是个什么样的地方，后面说在那里可以做什么。"
+              ],
+              [
+                "students can",
+                "学生们可以",
+                "can 是“可以、能”，后面的动词都用原形。"
+              ],
+              [
+                "run, jump and play ball games",
+                "跑步、跳跃和玩球类游戏",
+                "run 是“跑”，jump 是“跳”，play ball games 是“玩球类游戏”。前面有 can，三个动词都用原形。"
+              ]
+            ],
+            "e": "不要看到 ball games（球类游戏）就在图里找球。A 图里看不清有没有球，要抓住 a place（一个地方），选画着开阔场地的 A。",
+            "k": "说明是什么样的地方：a place where + 谁 + can + 动词原形",
+            "w": [
+              [
+                "place",
+                "n.",
+                "地方"
+              ],
+              [
+                "jump",
+                "v.",
+                "跳"
+              ],
+              [
+                "play ball games",
+                "phr.",
+                "玩球类游戏；打球"
+              ]
+            ]
+          }
         },
         {
           "id": "50",
@@ -2692,7 +2889,55 @@ window.JINAN_PAPERS.push({
               "Chinese food 中国菜"
             ]
           },
-          "stemZh": "Cindy 现在住在北京。她经常在一家餐馆吃她最喜欢的中国菜。"
+          "stemZh": "Cindy 现在住在北京。她经常在一家餐馆吃她最喜欢的中国菜。",
+          "sit": {
+            "fill": "D",
+            "en": "Cindy lives in Beijing now. She often eats her favorite Chinese food in a restaurant.",
+            "zh": "Cindy 现在住在北京。她经常在一家餐馆吃她最喜欢的中国菜。",
+            "see": "D 图里上面是一大盘菜，下面有细条的配菜，右下角有一个小圆碟。",
+            "ask": "先找句子里能画出来的词：Chinese food（中国菜）。图里应该有吃的东西。\n看图：D 图里有一大盘菜，下面还有配菜和一个小圆碟，画的是吃的。\n别的图里都没有吃的，所以选 D。",
+            "parts": [
+              [
+                "Cindy lives in Beijing now",
+                "Cindy 现在住在北京",
+                "live in 是“住在”。Cindy 是一个人，所以 live 后面加 s。now 是“现在”。"
+              ],
+              [
+                "She often",
+                "她经常",
+                "She（她）指 Cindy。often 是“经常”，放在动词 eats 前面。"
+              ],
+              [
+                "eats",
+                "吃",
+                "eat 是“吃”。主语 She 是一个人，说的又是经常做的事，所以加 s。"
+              ],
+              [
+                "her favorite Chinese food",
+                "她最喜欢的中国菜",
+                "favorite 是“最喜欢的”，前面用 her（她的），不加 the。food 是“食物”。"
+              ],
+              [
+                "in a restaurant",
+                "在一家餐馆",
+                "restaurant 是“餐馆”。in 是“在……里”。"
+              ]
+            ],
+            "e": "不要去图里找 Cindy 这个人，也不要找 Beijing（北京）。D 图里没有画人，真正能对上的是 Chinese food（中国菜），所以选画着菜的 D。",
+            "k": "说经常做的事：主语 + often + 动词（主语是 she、he 或一个人的名字时，动词加 s）",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "restaurant",
+                "n.",
+                "餐馆"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -3929,11 +3929,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "have a chance to do sth. 有机会做某事"
             ]
-          }
+          },
+          "stemZh": "我家的每个人都有______机会，写下我们日常生活中的好事。"
         },
         {
           "id": "67",
-          "stem": "Our family faced many ______ (difficulty) and challenges last year...",
+          "stem": "Our family faced many ______ (difficulty) and challenges last year, (68) ______ the \"Good Things Jug\" gave us confidence and hope.",
           "answer": "difficulties",
           "accept": [
             "difficulties"
@@ -3948,11 +3949,12 @@ window.JINAN_PAPERS.push({
               "difficulty 困难（复数 difficulties）",
               "challenge 挑战"
             ]
-          }
+          },
+          "stemZh": "去年，我们家面临许多______ (difficulty) 和挑战，（68）______“好事罐”给了我们信心和希望。"
         },
         {
           "id": "68",
-          "stem": "Our family faced many difficulties and challenges last year, ______ the \"Good Things Jug\" gave us confidence and hope.",
+          "stem": "Our family faced many (67) ______ (difficulty) and challenges last year, ______ the \"Good Things Jug\" gave us confidence and hope.",
           "answer": "but",
           "accept": [
             "but"
@@ -3966,11 +3968,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "confidence 信心"
             ]
-          }
+          },
+          "stemZh": "去年，我们家面临许多（67）______ (difficulty) 和挑战，______“好事罐”给了我们信心和希望。"
         },
         {
           "id": "69",
-          "stem": "\"My wife ______ (buy) me a new tie yesterday. I like it very much.\"",
+          "stem": "Here are a few things from the \"Good Things Jug\": \"My wife ______ (buy) me a new tie yesterday.",
           "answer": "bought",
           "accept": [
             "bought"
@@ -3985,11 +3988,12 @@ window.JINAN_PAPERS.push({
               "tie 领带",
               "buy—bought—bought 买"
             ]
-          }
+          },
+          "stemZh": "下面是“好事罐”里的几件事：“昨天，我妻子给我______ (buy) 一条新领带。"
         },
         {
           "id": "70",
-          "stem": "\"Last week, I was ______ (serious) ill, but with my parents' care, I feel better now.\"",
+          "stem": "\"Last week, I was ______ (serious) ill, but with my parents' care, I feel better now.",
           "answer": "seriously",
           "accept": [
             "seriously"
@@ -4004,11 +4008,12 @@ window.JINAN_PAPERS.push({
               "seriously ill 病重",
               "thankful 感激的"
             ]
-          }
+          },
+          "stemZh": "“上周，我病得______ (serious)，但是有了我父母的照顾，我现在感觉好些了。"
         },
         {
           "id": "71",
-          "stem": "\"In the final exam, I got an A in maths! I achieved ______ (I) goal.\"",
+          "stem": "I achieved ______ (I) goal.\"",
           "answer": "my",
           "accept": [
             "my"
@@ -4022,11 +4027,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "achieve one's goal 实现某人的目标"
             ]
-          }
+          },
+          "stemZh": "我实现了______ (I) 目标。”"
         },
         {
           "id": "72",
-          "stem": "\"On my birthday, my daughter made a birthday cake for me. I'm ______ (happy) mother in the world.\"",
+          "stem": "I'm ______ (happy) mother in the world.\"",
           "answer": "the happiest",
           "accept": [
             "the happiest"
@@ -4040,7 +4046,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the happiest mother in the world 世界上最幸福的妈妈"
             ]
-          }
+          },
+          "stemZh": "我是世界上______ (happy) 妈妈。”"
         },
         {
           "id": "73",
@@ -4058,7 +4065,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be full of 充满"
             ]
-          }
+          },
+          "stemZh": "我们的“好事罐”装满了（full ______）爱、希望和幸福。"
         },
         {
           "id": "74",
@@ -4077,7 +4085,8 @@ window.JINAN_PAPERS.push({
               "expect... to do 期待……做某事",
               "remind 提醒"
             ]
-          }
+          },
+          "stemZh": "这些小小的留言提醒我们，我们总是可以期待好事______ (come)，即使在困难的时候。"
         },
         {
           "id": "75",
@@ -4095,7 +4104,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "make a big difference 产生重大影响；大有作为"
             ]
-          }
+          },
+          "stemZh": "如果你今天制作你的“好事罐”，它对你未来的生活______ (make) 很大的影响。"
         }
       ],
       "translation": [

@@ -4442,7 +4442,59 @@ window.JINAN_PAPERS.push({
               "tidy adj. 整洁的"
             ]
           },
-          "stemZh": "你______ (需要) 让你的房间保持整洁。"
+          "stemZh": "你______ (需要) 让你的房间保持整洁。",
+          "sit": {
+            "fill": "need",
+            "en": "You need to keep your room tidy.",
+            "zh": "你需要让你的房间保持整洁。",
+            "ask": "空格前面是 You（你），后面是 to keep（保持），中间缺一个动词，说你“需要”做什么。\n中文提示是“需要”，对上的词是 need。need to + 动词原形，是“需要做某事”。\n这句话说的是平时应该做的事，用一般现在时。主语是 You，动词用原形，所以 need 不加 s。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "You 是“你”，后面的动词用原形。"
+              ],
+              [
+                "need",
+                "需要",
+                "need 是“需要”。need to do 是“需要做某事”，to 后面的动词用原形。"
+              ],
+              [
+                "to keep",
+                "保持",
+                "keep 是“保持”。keep + 东西 + 形容词，是“让某样东西保持……的样子”。"
+              ],
+              [
+                "your room",
+                "你的房间",
+                "your 是“你的”，room 是“房间”。"
+              ],
+              [
+                "tidy",
+                "整洁",
+                "tidy 是“整洁的”，说明房间要保持什么样子。"
+              ]
+            ],
+            "e": "不要写成 needs。只有主语是 he（他）、she（她）、it（它）或者别的一个人、一样东西时，动词才加 s，主语是 You 时不加。",
+            "k": "need to + 动词原形：需要做某事；keep + 东西 + 形容词：让……保持……",
+            "w": [
+              [
+                "need",
+                "v.",
+                "需要"
+              ],
+              [
+                "keep",
+                "v.",
+                "保持"
+              ],
+              [
+                "tidy",
+                "adj.",
+                "整洁的"
+              ]
+            ]
+          }
         },
         {
           "id": "44",
@@ -4463,7 +4515,54 @@ window.JINAN_PAPERS.push({
               "last name 姓"
             ]
           },
-          "stemZh": "Bill 的______ (完整的) 名字是 Bill Brown。"
+          "stemZh": "Bill 的______ (完整的) 名字是 Bill Brown。",
+          "sit": {
+            "fill": "full",
+            "en": "Bill's full name is Bill Brown.",
+            "zh": "Bill 的全名是 Bill Brown。",
+            "ask": "空格后面是 name（名字），空格要说的是什么样的名字，所以缺一个形容词，也就是说东西“怎么样”的词。\n中文提示是“完整的”。后面的 Bill Brown 有名也有姓，是完整的名字，英语说 full name（全名），所以填 full。\nfull 是形容词，直接放在 name 前面，形式不用变。",
+            "parts": [
+              [
+                "Bill's",
+                "Bill 的",
+                "Bill 是人名，加上 's 表示“Bill 的”。"
+              ],
+              [
+                "full",
+                "全",
+                "full 是“完整的”。full name 是一个搭配，意思是“全名”。"
+              ],
+              [
+                "name",
+                "名",
+                "name 是“名字”。一个全名，不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "主语是 Bill's full name，只有一个名字，所以用 is。"
+              ],
+              [
+                "Bill Brown",
+                "Bill Brown",
+                "英语里名在前，姓在后。Bill 是名，Brown 是姓。"
+              ]
+            ],
+            "e": "不要填 whole（整个的），也不要填 complete（完整的）。英语里说“全名”，固定用 full name。拼写时注意 full 有两个 l，不要写成 ful。",
+            "k": "full name：全名",
+            "w": [
+              [
+                "full",
+                "adj.",
+                "完整的；满的"
+              ],
+              [
+                "full name",
+                "phr.",
+                "全名"
+              ]
+            ]
+          }
         },
         {
           "id": "45",
@@ -4484,7 +4583,49 @@ window.JINAN_PAPERS.push({
               "family n. 家；家庭"
             ]
           },
-          "stemZh": "家庭对你来说______ (意味) 着什么？"
+          "stemZh": "家庭对你来说______ (意味) 着什么？",
+          "sit": {
+            "fill": "mean",
+            "en": "What does family mean to you?",
+            "zh": "家庭对你来说意味着什么？",
+            "ask": "空格前面是 What does family（家庭……什么），后面是 to you（对你来说），中间缺一个动词。\n中文提示是“意味”，对上的词是 mean。mean … to 某人，是“对某人来说意味着……”。\n问句里已经有 does，后面的动词就用原形，所以 mean 不加 s。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，问的是家庭意味着什么，放在句子最前面。"
+              ],
+              [
+                "does family",
+                "家庭",
+                "family 是“家庭”，在这里说的是“家庭”这一件事，所以变成问句时用 does，放在 family 前面。"
+              ],
+              [
+                "mean",
+                "意味着",
+                "mean 是“意味着”。前面有 does，所以用原形。"
+              ],
+              [
+                "to you",
+                "对你来说",
+                "to + 人，和 mean 搭配，是“对某人来说”。"
+              ]
+            ],
+            "e": "不要写成 means。does 里面已经有 es 了，后面的动词不用再加 s。也不要写成 meaning（意思），meaning 是名词，不能放在这里。",
+            "k": "What does … mean to 某人?：……对某人来说意味着什么？",
+            "w": [
+              [
+                "mean",
+                "v.",
+                "意味着；意思是"
+              ],
+              [
+                "family",
+                "n.",
+                "家庭"
+              ]
+            ]
+          }
         },
         {
           "id": "46",
@@ -4505,7 +4646,54 @@ window.JINAN_PAPERS.push({
               "fish v. 钓鱼"
             ]
           },
-          "stemZh": "他______ (花费) 很多时间钓鱼。"
+          "stemZh": "他______ (花费) 很多时间钓鱼。",
+          "sit": {
+            "fill": "spends",
+            "en": "He spends lots of time fishing.",
+            "zh": "他花费很多时间钓鱼。",
+            "ask": "空格前面是 He（他），后面是 lots of time（很多时间），中间缺一个动词，说他“花费”时间。\n主语是人，后面是“时间 + 动词 -ing”，“花费”要用 spend。take 也能说花时间，但常说成 It takes …，cost 用来说东西值多少钱，放在这里都不合适。\n这句话说的是他平时的习惯，用一般现在时。主语 He 只有一个人，所以 spend 后面加 s，写成 spends。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，只有一个人，后面的动词要加 s。"
+              ],
+              [
+                "spends",
+                "花费",
+                "原形是 spend（花费）。spend + 时间 + 动词 -ing，是“花时间做某事”。"
+              ],
+              [
+                "lots of time",
+                "很多时间",
+                "lots of 是“很多”。time 是“时间”，不能一个一个数，所以不加 s。"
+              ],
+              [
+                "fishing",
+                "钓鱼",
+                "fish 在这里是“钓鱼”。前面有 spend + 时间，所以写成 fishing。"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 spend；用错词，写成 takes 或 costs。人花时间做某事，用 spend。",
+            "k": "人 + spend + 时间 + 动词 -ing：某人花时间做某事",
+            "w": [
+              [
+                "spend",
+                "v.",
+                "花费（时间、钱），过去式是 spent"
+              ],
+              [
+                "lots of",
+                "phr.",
+                "很多"
+              ],
+              [
+                "fish",
+                "v.",
+                "钓鱼"
+              ]
+            ]
+          }
         },
         {
           "id": "47",
@@ -4526,7 +4714,54 @@ window.JINAN_PAPERS.push({
               "show oneself 展示自己"
             ]
           },
-          "stemZh": "每个人都是______ (特别的)。不要羞于展示你自己。"
+          "stemZh": "每个人都是______ (特别的)。不要羞于展示你自己。",
+          "sit": {
+            "fill": "special",
+            "en": "Everyone is special. Don't be shy to show yourself.",
+            "zh": "每个人都是特别的。不要羞于展示你自己。",
+            "ask": "空格前面是 Everyone is（每个人都是），空格要说每个人怎么样，所以缺一个形容词，也就是说人或东西“怎么样”的词。\n中文提示是“特别的”，对上的词是 special。\nis 后面直接用形容词，special 的形式不用变。",
+            "parts": [
+              [
+                "Everyone is",
+                "每个人都是",
+                "everyone 是“每个人”。它的意思虽然是所有的人，后面的动词却按一个人来写，所以用 is。"
+              ],
+              [
+                "special",
+                "特别的",
+                "special 是“特别的、与众不同的”，放在 is 后面，说明每个人怎么样。"
+              ],
+              [
+                "Don't be shy",
+                "不要羞于",
+                "Don't + 动词原形，是“不要……”。shy 是“害羞的”，前面要有 be。"
+              ],
+              [
+                "to show yourself",
+                "展示你自己",
+                "show 是“展示”，yourself 是“你自己”。to 后面的动词用原形。"
+              ]
+            ],
+            "e": "不要写成 specially。specially 是“特地”，用来说动作，不能放在 is 后面说人怎么样。拼写时注意中间是 ci，不要写成 speshal。",
+            "k": "人 + is + 形容词：某人怎么样；everyone 后面用 is",
+            "w": [
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ],
+              [
+                "everyone",
+                "pron.",
+                "每个人"
+              ],
+              [
+                "shy",
+                "adj.",
+                "害羞的"
+              ]
+            ]
+          }
         },
         {
           "id": "48",
@@ -4547,7 +4782,54 @@ window.JINAN_PAPERS.push({
               "all of us 我们所有人"
             ]
           },
-          "stemZh": "我的同桌非常友善，我们所有人都喜欢______ (she)。"
+          "stemZh": "我的同桌非常友善，我们所有人都喜欢______ (she)。",
+          "sit": {
+            "fill": "her",
+            "en": "My deskmate is very kind and all of us like her.",
+            "zh": "我的同桌非常友善，我们所有人都喜欢她。",
+            "ask": "空格前面是 like（喜欢），空格要说喜欢的是谁。看前半句，喜欢的是 my deskmate（我的同桌），也就是“她”。\n提示词 she 是“她”，用在 like 这类动词的前面，说的是谁喜欢。\n这里的“她”在动词 like 后面，是被喜欢的人，所以 she 要变成 her。",
+            "parts": [
+              [
+                "My deskmate is very kind",
+                "我的同桌非常友善",
+                "deskmate 是“同桌”，kind 是“友善的”。同桌只有一个人，所以用 is。"
+              ],
+              [
+                "and all of us",
+                "我们所有人",
+                "and 是“而且”，连起前后两句话，中文可以不说出来。all of us 是“我们所有人”，of 后面用 us，不用 we。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。主语是 all of us，不止一个人，所以不加 s。"
+              ],
+              [
+                "her",
+                "她",
+                "her（她）指前面的 my deskmate（我的同桌）。放在动词后面，所以用 her。"
+              ]
+            ],
+            "e": "不要照抄 she，也不要写成 hers。like（喜欢）前面的“她”用 she，like 后面的“她”用 her。hers 是“她的（东西）”，意思不对。",
+            "k": "like（喜欢）、help（帮助）这类动词 + her：喜欢她、帮助她",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她（用在动词后面）；她的"
+              ],
+              [
+                "deskmate",
+                "n.",
+                "同桌"
+              ],
+              [
+                "kind",
+                "adj.",
+                "友善的"
+              ]
+            ]
+          }
         },
         {
           "id": "49",
@@ -4568,7 +4850,49 @@ window.JINAN_PAPERS.push({
               "student n. 学生"
             ]
           },
-          "stemZh": "这个房间里______ (be) 40 张学生课桌。"
+          "stemZh": "这个房间里______ (be) 40 张学生课桌。",
+          "sit": {
+            "fill": "are",
+            "en": "There are 40 student desks in the room.",
+            "zh": "这个房间里有 40 张学生课桌。",
+            "ask": "句子用 There（那里）开头，后面是东西和地方，这是“某处有某物”的说法：There be …。空格要填 be 的一种形式。\n填 is 还是 are，看空格后面的东西。40 student desks（40 张学生课桌）不止一张，所以用 are。\n句子里没有说过去的词，说的是现在房间里的情况，所以用 are，不用 were。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和后面的 are 合起来是“有”，这里不翻译成“那里”。"
+              ],
+              [
+                "are",
+                "有",
+                "be 有 am、is、are 几种形式。后面的东西是复数，用 are。There are 是“（某处）有……”。"
+              ],
+              [
+                "40 student desks",
+                "40 张学生课桌",
+                "student desk 是“学生课桌”。有 40 张，所以 desk 加 s，前面的 student 不加 s。"
+              ],
+              [
+                "in the room",
+                "这个房间里",
+                "in 是“在……里面”，room 是“房间”。"
+              ]
+            ],
+            "e": "不要写成 is，也不要写成 have。看后面的 desks 有 s，就用 are。There 开头的句子表示“有”，不用 have。",
+            "k": "There is + 一个东西或不能数的东西；There are + 两个或更多的东西",
+            "w": [
+              [
+                "there are",
+                "phr.",
+                "（某处）有……（后面接复数名词）"
+              ],
+              [
+                "desk",
+                "n.",
+                "书桌；课桌"
+              ]
+            ]
+          }
         },
         {
           "id": "50",
@@ -4589,7 +4913,59 @@ window.JINAN_PAPERS.push({
               "grandparent n. 祖父（母）；外祖父（母）"
             ]
           },
-          "stemZh": "Flora 想要在下个月______ (visit) 她的祖父母。"
+          "stemZh": "Flora 想要在下个月______ (visit) 她的祖父母。",
+          "sit": {
+            "fill": "to visit",
+            "en": "Flora would like to visit her grandparents next month.",
+            "zh": "Flora 想要在下个月看望她的祖父母。",
+            "ask": "空格前面是 would like（想要），后面是 her grandparents（她的祖父母），空格要说她想要做什么。\n提示词 visit 是动词，意思是“看望”，和 her grandparents 正好连得上。\nwould like 后面接动词时，要用 to + 动词原形，所以填两个词：to visit。",
+            "parts": [
+              [
+                "Flora",
+                "Flora",
+                "Flora 是人名，第一个字母大写。"
+              ],
+              [
+                "would like",
+                "想要",
+                "would like 是“想要”，意思和 want 差不多，说起来更客气。主语是谁，would 都不变。"
+              ],
+              [
+                "to visit",
+                "看望",
+                "visit 是“看望、拜访”。would like to do 是“想要做某事”，to 后面用动词原形。"
+              ],
+              [
+                "her grandparents",
+                "她的祖父母",
+                "her（她的）指 Flora 的。grandparents 是“祖父母”，两个人，所以有 s。"
+              ],
+              [
+                "next month",
+                "在下个月",
+                "next month 是“下个月”，前面不加 in，也不加 the。"
+              ]
+            ],
+            "e": "不要写成 visiting。like（喜欢）后面可以接动词 -ing，但 would like（想要）后面接动词时，要用 to + 动词原形。也不要漏掉 to，只写 visit。",
+            "k": "would like to + 动词原形：想要做某事",
+            "w": [
+              [
+                "would like",
+                "phr.",
+                "想要（后面接 to + 动词原形）"
+              ],
+              [
+                "visit",
+                "v.",
+                "看望；拜访；参观"
+              ],
+              [
+                "grandparent",
+                "n.",
+                "祖父或祖母；外祖父或外祖母"
+              ]
+            ]
+          }
         },
         {
           "id": "51",
@@ -4610,7 +4986,54 @@ window.JINAN_PAPERS.push({
               "well adv. 好"
             ]
           },
-          "stemZh": "她能把钢琴弹得非常______ (good)。"
+          "stemZh": "她能把钢琴弹得非常______ (good)。",
+          "sit": {
+            "fill": "well",
+            "en": "She can play the piano really well.",
+            "zh": "她能把钢琴弹得非常好。",
+            "ask": "空格前面的 She can play the piano（她能弹钢琴）已经是一句完整的话，空格要说的是弹得怎么样。\n提示词 good 是“好的”，用来说一个人或一样东西好，例如 a good student（一名好学生）。\n这里说的是 play（弹）这个动作做得好，要用 well（好地）。good 变成 well，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "She can",
+                "她能",
+                "can 是“能、会”，后面的动词用原形。主语是 She（她），can 也不变。"
+              ],
+              [
+                "play the piano",
+                "把钢琴弹得",
+                "play 后面接乐器是“演奏”，乐器前面要加 the。play the piano 是“弹钢琴”。"
+              ],
+              [
+                "really",
+                "非常",
+                "really 是“真的、非常”，放在 well 前面，说明好到什么程度。"
+              ],
+              [
+                "well",
+                "好",
+                "well 是“好地”，放在动作后面，说这件事做得好。"
+              ]
+            ],
+            "e": "不要照抄 good，也不要写成 goodly。good 说人或东西好，说动作做得好要用 well。",
+            "k": "动词 + well：某件事做得好",
+            "w": [
+              [
+                "well",
+                "adv.",
+                "好地"
+              ],
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "really",
+                "adv.",
+                "真的；非常"
+              ]
+            ]
+          }
         },
         {
           "id": "52",
@@ -4632,7 +5055,59 @@ window.JINAN_PAPERS.push({
               "country n. 国家"
             ]
           },
-          "stemZh": "中文是中国和其他______ (country) 之间的一座桥梁。"
+          "stemZh": "中文是中国和其他______ (country) 之间的一座桥梁。",
+          "sit": {
+            "fill": "countries",
+            "en": "Chinese is a bridge between China and other countries.",
+            "zh": "中文是中国和其他国家之间的一座桥梁。",
+            "ask": "空格前面是 other（其他的），空格缺的是名字，说明是其他的什么。提示词 country 是“国家”，意思正好。\n除了中国，世界上还有很多国家，other 前面又没有 the、any 这样的词，所以后面的 country 要用复数。\ncountry 结尾是 y，y 前面的 r 是辅音字母，也就是 a、e、i、o、u 以外的字母，要把 y 变成 i，再加 es，写成 countries。",
+            "parts": [
+              [
+                "Chinese is",
+                "中文是",
+                "Chinese 在这里是“中文”，是一种语言，所以用 is。"
+              ],
+              [
+                "a bridge",
+                "一座桥梁",
+                "bridge 是“桥”。这里是打比方，说中文把中国和别的国家连在一起。"
+              ],
+              [
+                "between China and",
+                "中国和",
+                "between … and … 是“在……和……之间”。between 后面先说中国，and 后面再说另一方。"
+              ],
+              [
+                "other",
+                "其他",
+                "other 是“其他的”，这里说的不止一个国家，所以后面的名词用复数。"
+              ],
+              [
+                "countries",
+                "国家",
+                "原形是 country（国家）。不止一个国家，把 y 变成 i，再加 es。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 country，没有变复数；直接加 s，写成 countrys。y 前面是辅音字母时，要把 y 变成 i 再加 es。",
+            "k": "other + 复数名词：其他的……；辅音字母 + y 结尾：y 变 i，加 es",
+            "w": [
+              [
+                "country",
+                "n.",
+                "国家（复数是 countries）"
+              ],
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "bridge",
+                "n.",
+                "桥；桥梁"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

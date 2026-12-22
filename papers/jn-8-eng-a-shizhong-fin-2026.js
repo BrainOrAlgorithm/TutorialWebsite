@@ -6285,7 +6285,49 @@ window.JINAN_PAPERS.push({
               "worse adj. 更坏的；更糟的"
             ]
           },
-          "stemZh": "人工智能会让我们的生活变得更好还是______(bad)？"
+          "stemZh": "人工智能会让我们的生活变得更好还是______(bad)？",
+          "sit": {
+            "fill": "worse",
+            "en": "Will AI make our life better or worse?",
+            "zh": "人工智能会让我们的生活变得更好还是更糟？",
+            "ask": "空格前面是 better or（更好还是），or 把前后两个词连在一起，两个词的形式要一样。\nbetter 是 good（好的）的比较级，也就是“更……”的形式。提示词 bad 是“坏的”，所以空格要写“更坏、更糟”。\nbad 的比较级是 worse，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "Will AI",
+                "人工智能会",
+                "will 是“会、将要”，说以后的事。变成问句时，Will 放到 AI 前面。"
+              ],
+              [
+                "make our life",
+                "让我们的生活变得",
+                "make 是“使、让”。make + 东西 + 形容词（说“怎么样”的词），是“让某样东西变得怎么样”。Will 后面用原形，所以是 make。"
+              ],
+              [
+                "better or",
+                "更好还是",
+                "better 是“更好的”，由 good 变来。or 在问句里是“还是”。"
+              ],
+              [
+                "worse",
+                "更糟",
+                "worse 是“更坏的、更糟的”，由 bad 变来，和 better 正好相反。"
+              ]
+            ],
+            "e": "不要直接填 bad，也不要写成 badder。前面是“更好”，后面就要用“更糟”，bad 的比较级是 worse。",
+            "k": "or 前后形式一样：better or worse",
+            "w": [
+              [
+                "bad",
+                "adj.",
+                "坏的；糟的（比较级 worse，最高级 worst）"
+              ],
+              [
+                "make",
+                "v.",
+                "使；让"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -6308,7 +6350,54 @@ window.JINAN_PAPERS.push({
               "rain v. 下雨"
             ]
           },
-          "stemZh": "如果明天______(rain)，我们就去野餐。"
+          "stemZh": "如果明天______(rain)，我们就去野餐。",
+          "sit": {
+            "fill": "doesn't rain",
+            "en": "We will go for a picnic if it doesn't rain tomorrow.",
+            "zh": "如果明天不下雨，我们就去野餐。",
+            "ask": "空格前面是 it（这里说的是天气），后面是 tomorrow（明天），缺的是动词，要说明天下不下雨。\n前半句是 We will go for a picnic（我们就去野餐）。下雨就不方便野餐，所以这里要写“不下雨”。\nif（如果）后面说将来的事，不用 will，用一般现在时。主语 it 只有一个，“不”用 doesn't，后面的 rain 用原形。",
+            "parts": [
+              [
+                "We will go for a picnic",
+                "我们就去野餐",
+                "will + 动词原形，说将来要做的事。go for a picnic 是“去野餐”。"
+              ],
+              [
+                "if it",
+                "如果",
+                "if 是“如果”，后面说条件。it 在这里说的是天气，中文不用翻译。"
+              ],
+              [
+                "doesn't rain",
+                "不下雨",
+                "rain 是“下雨”。主语是 it，说“不”用 doesn't，它后面的动词用原形 rain。"
+              ],
+              [
+                "tomorrow",
+                "明天",
+                "tomorrow 是“明天”，放在句子最后。"
+              ]
+            ],
+            "e": "常见的错有三个：写成 won't rain，if 后面说将来的事不用 will；写成 doesn't rains，doesn't 后面用原形；只填 rains，意思就成了“下雨就去野餐”。",
+            "k": "如果不……，就……：主语 + will + 动词原形 + if + 主语 + don't / doesn't + 动词原形",
+            "w": [
+              [
+                "rain",
+                "v.",
+                "下雨"
+              ],
+              [
+                "go for a picnic",
+                "phr.",
+                "去野餐"
+              ],
+              [
+                "if",
+                "conj.",
+                "如果"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -6329,7 +6418,54 @@ window.JINAN_PAPERS.push({
               "designer n. 设计师"
             ]
           },
-          "stemZh": "我理想的职业是成为一名时装______(design)。"
+          "stemZh": "我理想的职业是成为一名时装______(design)。",
+          "sit": {
+            "fill": "designer",
+            "en": "My dream job is to be a fashion designer.",
+            "zh": "我理想的职业是成为一名时装设计师。",
+            "ask": "前面说的是 My dream job（我理想的职业），空格前面又是 be a fashion（成为一名时装……），所以缺的是一个表示“做这种工作的人”的词。\n提示词 design 是“设计”，做设计的人就是“设计师”。\ndesign 后面加 er，变成 designer。前面有 a，只说一个人，所以不加 s。",
+            "parts": [
+              [
+                "My dream job",
+                "我理想的职业",
+                "dream 是“梦想、理想”，job 是“工作”，合起来是“理想的职业”。"
+              ],
+              [
+                "is to be",
+                "是成为",
+                "to be 是“成为”，说这个理想是什么。"
+              ],
+              [
+                "a fashion",
+                "一名时装",
+                "fashion 是“时装、时尚”，这里放在 designer 前面，说是哪一种设计师。a 是“一名”。"
+              ],
+              [
+                "designer",
+                "设计师",
+                "design（设计）后面加 er，变成“做设计的人”。"
+              ]
+            ],
+            "e": "不要直接填 design。design 是“设计”，职业要写成人，是 designer。",
+            "k": "be a + 做这件事的人（动词 + er）",
+            "w": [
+              [
+                "designer",
+                "n.",
+                "设计师"
+              ],
+              [
+                "design",
+                "v.",
+                "设计"
+              ],
+              [
+                "fashion",
+                "n.",
+                "时装；时尚"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -6350,7 +6486,54 @@ window.JINAN_PAPERS.push({
               "healthily adv. 健康地"
             ]
           },
-          "stemZh": "父母制定规则来帮助孩子们______(health)成长。"
+          "stemZh": "父母制定规则来帮助孩子们______(health)成长。",
+          "sit": {
+            "fill": "healthily",
+            "en": "Parents make rules to help children grow up healthily.",
+            "zh": "父母制定规则来帮助孩子们健康成长。",
+            "ask": "空格前面的 help children grow up（帮助孩子们成长）意思已经完整，空格要说的是怎样成长。\n提示词 health 是“健康”，是名词。说“健康地成长”，要用 healthily（健康地）。\n分两步变：health 加 y，变成 healthy（健康的）；再把 y 变成 i，加 ly，变成 healthily。",
+            "parts": [
+              [
+                "Parents make rules",
+                "父母制定规则",
+                "make rules 是“制定规则”。Parents（父母）是复数，所以 make 不加 s。"
+              ],
+              [
+                "to help children",
+                "来帮助孩子们",
+                "to + 动词原形，说做这件事是为了什么。children 是 child（孩子）的复数。"
+              ],
+              [
+                "grow up",
+                "成长",
+                "grow up 是“长大、成长”。help 人 + 动词原形，是“帮助某人做某事”。"
+              ],
+              [
+                "healthily",
+                "健康",
+                "healthily 是“健康地”，放在 grow up 后面，说怎样成长。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 health；y 没有变成 i，写成 healthyly。",
+            "k": "动词 + 带 ly 的词：说动作做得怎么样",
+            "w": [
+              [
+                "healthily",
+                "adv.",
+                "健康地"
+              ],
+              [
+                "health",
+                "n.",
+                "健康"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大；成长"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -6371,7 +6554,59 @@ window.JINAN_PAPERS.push({
               "one of ……之一"
             ]
           },
-          "stemZh": "善良是对我们来说最重要的______(quality)之一。"
+          "stemZh": "善良是对我们来说最重要的______(quality)之一。",
+          "sit": {
+            "fill": "qualities",
+            "en": "Kindness is one of the most important qualities for us.",
+            "zh": "善良是对我们来说最重要的品质之一。",
+            "ask": "空格前面是 the most important（最重要的），后面要接名词，也就是东西的名字。提示词 quality 是“品质”，善良就是一种品质。\n前面有 one of（……之一），意思是从好几种里挑出一种，所以后面的名词用复数。\nquality 末尾是 y，y 前面的 t 不是元音字母（元音字母是 a、e、i、o、u），这样的词变复数时，要把 y 变成 i，再加 es，写成 qualities。",
+            "parts": [
+              [
+                "Kindness is",
+                "善良是",
+                "kindness 是“善良”，由 kind（善良的）变来。它是一种品质，所以用 is。"
+              ],
+              [
+                "one of",
+                "之一",
+                "one of 是“……之一”，后面接复数名词。"
+              ],
+              [
+                "the most important",
+                "最重要的",
+                "important 是“重要的”。这个词比较长，说“最重要的”，前面加 the most。"
+              ],
+              [
+                "qualities",
+                "品质",
+                "quality 是“品质”，跟在 one of the most important 后面，要用复数 qualities。"
+              ],
+              [
+                "for us",
+                "对我们来说",
+                "for 后面接人，是“对某人来说”。for 后面不用 we，用 us。"
+              ]
+            ],
+            "e": "不要填 quality，也不要写成 qualitys。前面有 one of，要用复数，还要把 y 变成 i 再加 es。",
+            "k": "最……的……之一：one of the most + 形容词 + 复数名词",
+            "w": [
+              [
+                "quality",
+                "n.",
+                "品质；质量"
+              ],
+              [
+                "kindness",
+                "n.",
+                "善良"
+              ],
+              [
+                "one of",
+                "phr.",
+                "……之一"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -6392,7 +6627,54 @@ window.JINAN_PAPERS.push({
               "pie n. 馅饼；派"
             ]
           },
-          "stemZh": "我奶奶______(teach)我做南瓜派。"
+          "stemZh": "我奶奶______(teach)我做南瓜派。",
+          "sit": {
+            "fill": "taught",
+            "en": "My grandma taught me to make pumpkin pie.",
+            "zh": "我奶奶教我做南瓜派。",
+            "ask": "空格前面是 My grandma（我奶奶），后面是 me（我），缺的是动词，说奶奶对我做了什么。\n提示词 teach 是“教”，teach 人 to do 是“教某人做某事”，和后面的 me to make 对得上。\n句子里没有写时间。奶奶教我做南瓜派，说的是已经发生的事，所以用过去式。teach 的过去式是 taught，要单独记。",
+            "parts": [
+              [
+                "My grandma",
+                "我奶奶",
+                "grandma 是“奶奶”，也可以指“外婆”。"
+              ],
+              [
+                "taught",
+                "教",
+                "taught 是 teach（教）的过去式，说的是过去教过。"
+              ],
+              [
+                "me",
+                "我#2",
+                "动词后面的“我”要用 me，不用 I。"
+              ],
+              [
+                "to make",
+                "做",
+                "teach 人 to + 动词原形，是“教某人做某事”，所以是 to make。"
+              ],
+              [
+                "pumpkin pie",
+                "南瓜派",
+                "pumpkin 是“南瓜”，pie 是“派”，一种有馅的烤点心。"
+              ]
+            ],
+            "e": "不要写成 teached。teach 的过去式不是加 ed，而是 taught。写的时候中间是 augh，不要漏掉 gh。",
+            "k": "教某人做某事：teach + 人 + to + 动词原形",
+            "w": [
+              [
+                "teach",
+                "v.",
+                "教（过去式 taught）"
+              ],
+              [
+                "pumpkin",
+                "n.",
+                "南瓜"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -6414,7 +6696,59 @@ window.JINAN_PAPERS.push({
               "because of 因为"
             ]
           },
-          "stemZh": "因为交通拥堵，我要准时到那里是______(possible)。"
+          "stemZh": "因为交通拥堵，我要准时到那里是______(possible)。",
+          "sit": {
+            "fill": "impossible",
+            "en": "It's impossible for me to be there on time because of the heavy traffic.",
+            "zh": "因为交通拥堵，我要准时到那里是不可能的。",
+            "ask": "空格前面是 It's，后面是 for me to be there on time（对我来说，准时到那里），空格要说这件事怎么样，要用形容词，也就是说“怎么样”的词。\n句子后面写了原因 because of the heavy traffic（因为交通拥堵）。路上很堵，准时到是办不到的，所以要写“不可能的”。\n提示词 possible 是“可能的”，前面加 im，意思就反过来，变成 impossible。",
+            "parts": [
+              [
+                "It's",
+                "是",
+                "It's 是 It is 的缩写。It 指后面的 to be there on time（准时到那里）这件事。"
+              ],
+              [
+                "impossible",
+                "不可能的",
+                "possible 是“可能的”，前面加 im 变成“不可能的”。"
+              ],
+              [
+                "for me",
+                "我",
+                "for + 人，说这件事是对谁来说的。for 后面不用 I，用 me。"
+              ],
+              [
+                "to be there on time",
+                "准时到那里",
+                "be there 是“到那里”。on time 是“准时”。to 后面用动词原形，所以是 be。"
+              ],
+              [
+                "because of the heavy traffic",
+                "因为交通拥堵",
+                "because of 是“因为”，后面接名词。traffic 是“交通”，heavy traffic 是“车很多、很堵”。"
+              ]
+            ],
+            "e": "不要直接填 possible，那样就成了“因为堵车，所以能准时到”，说不通。也不要写成 unpossible，possible 前面加的是 im。",
+            "k": "某人做某事是不可能的：It's impossible for + 人 + to + 动词原形",
+            "w": [
+              [
+                "impossible",
+                "adj.",
+                "不可能的"
+              ],
+              [
+                "on time",
+                "phr.",
+                "准时"
+              ],
+              [
+                "because of",
+                "phr.",
+                "因为（后面接名词）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

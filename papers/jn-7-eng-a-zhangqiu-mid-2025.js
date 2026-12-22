@@ -3339,7 +3339,55 @@ window.JINAN_PAPERS.push({
               "start a conversation 开启一段对话"
             ]
           },
-          "stemZh": "关于怎样学习英语，我们进行了一次长时间的______ (谈话)。"
+          "stemZh": "关于怎样学习英语，我们进行了一次长时间的______ (谈话)。",
+          "sit": {
+            "fill": "conversation",
+            "en": "We had a long conversation about how to study English.",
+            "zh": "关于怎样学习英语，我们进行了一次长时间的谈话。",
+            "ask": "空格前面是 a long（一次长时间的），后面要接一件事的名字，也就是名词。\n提示的中文是“谈话”，对应的词是 conversation。have a conversation 是“进行一次谈话”，和句子里的 had a 正好对上。\na 说明只有一次，所以 conversation 后面不加 s。",
+            "parts": [
+              [
+                "We had",
+                "我们进行了",
+                "We 是“我们”。had 是 have 的过去式，说明谈话已经发生了。have a conversation 是“进行一次谈话”。"
+              ],
+              [
+                "a long",
+                "一次长时间的",
+                "a 是“一次”。long 是“长的”，这里说谈话的时间长。"
+              ],
+              [
+                "conversation",
+                "谈话",
+                "conversation 是“谈话、交谈”。前面有 a，只有一次，后面不加 s。"
+              ],
+              [
+                "about how to study English",
+                "关于怎样学习英语",
+                "about 是“关于”。how to + 动词原形是“怎样做某事”，所以 study（学习）不用变。"
+              ]
+            ],
+            "also": [
+              [
+                "talk",
+                "talk 也是“谈话”，have a long talk 是“谈了很久”"
+              ]
+            ],
+            "e": "常见的错有两个：看到“谈话”就填 talking，a long 后面要接名词 conversation 或 talk；拼写漏掉字母，写成 conversion，那是另一个词，意思是“转变”。",
+            "k": "have a + long + conversation：进行一次长时间的谈话",
+            "w": [
+              [
+                "conversation",
+                "n.",
+                "谈话；交谈"
+              ],
+              [
+                "how to do sth.",
+                "phr.",
+                "怎样做某事"
+              ]
+            ]
+          }
         },
         {
           "id": "37",
@@ -3358,7 +3406,44 @@ window.JINAN_PAPERS.push({
               "country n. 国家（复数 countries）"
             ]
           },
-          "stemZh": "中国是一个美丽又伟大的______ (国家)。"
+          "stemZh": "中国是一个美丽又伟大的______ (国家)。",
+          "sit": {
+            "fill": "country",
+            "en": "China is a beautiful and great country.",
+            "zh": "中国是一个美丽又伟大的国家。",
+            "ask": "空格前面是 a beautiful and great（一个美丽又伟大的），后面缺一个东西的名字，说明中国是一个什么。\n提示的中文是“国家”，对应的词是 country。\na 是“一个”，所以用 country 本来的样子，不用变成复数（不止一个的形式）。",
+            "parts": [
+              [
+                "China is",
+                "中国是",
+                "China 是“中国”，是一个国家的名字，第一个字母大写。China 只有一个，所以用 is。"
+              ],
+              [
+                "a beautiful and great",
+                "一个美丽又伟大的",
+                "a 是“一个”。beautiful 是“美丽的”，great 是“伟大的”，and 把两个词连起来，一起说明后面的 country（国家）。"
+              ],
+              [
+                "country",
+                "国家",
+                "country 是“国家”。前面有 a，只有一个，后面不用变。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉字母 u，写成 contry；写成复数 countries，和前面的 a（一个）对不上。",
+            "k": "a + 形容词 + 一个东西的名字（不加 s）",
+            "w": [
+              [
+                "country",
+                "n.",
+                "国家"
+              ],
+              [
+                "great",
+                "adj.",
+                "伟大的"
+              ]
+            ]
+          }
         },
         {
           "id": "38",
@@ -3377,7 +3462,54 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花费时间做某事"
             ]
           },
-          "stemZh": "我弟弟和我每天______ (花费) 30 分钟踢足球。"
+          "stemZh": "我弟弟和我每天______ (花费) 30 分钟踢足球。",
+          "sit": {
+            "fill": "spend",
+            "en": "My little brother and I spend 30 minutes playing football every day.",
+            "zh": "我弟弟和我每天花费 30 分钟踢足球。",
+            "ask": "空格前面是 My little brother and I（我弟弟和我），后面是 30 minutes（30 分钟），中间缺一个表示做什么的词，也就是动词。\n提示的中文是“花费”。人花时间做某事，用 spend + 时间 + 动词的 -ing 形式，后面的 playing 正好对得上。\nevery day（每天）说明是平时一直做的事，用一般现在时。主语是两个人，所以 spend 用原形，不加 s。",
+            "parts": [
+              [
+                "My little brother and I",
+                "我弟弟和我",
+                "little brother 是“弟弟”。英语里说“某人和我”，把 I（我）放在后面。这里一共是两个人。"
+              ],
+              [
+                "spend",
+                "花费",
+                "spend 是“花费”，前面的主语是人。主语是两个人，动词用原形，不加 s。"
+              ],
+              [
+                "30 minutes",
+                "30 分钟",
+                "minute 是“分钟”，30 分钟不止一分钟，所以后面加 s。"
+              ],
+              [
+                "playing football",
+                "踢足球",
+                "play football 是“踢足球”。前面有 spend + 时间，所以 play 要写成 playing。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，说明这是经常做的事。"
+              ]
+            ],
+            "e": "常见的错有两个：写成 spends，主语是“我弟弟和我”两个人，不加 s；写成 take 或 cost，这两个词也有“花费”的意思，但主语是人、后面接 playing 时要用 spend。",
+            "k": "人 + spend + 时间 + 动词 -ing：花多长时间做某事",
+            "w": [
+              [
+                "spend",
+                "v.",
+                "花费（时间或钱），过去式是 spent"
+              ],
+              [
+                "minute",
+                "n.",
+                "分钟"
+              ]
+            ]
+          }
         },
         {
           "id": "39",
@@ -3396,7 +3528,49 @@ window.JINAN_PAPERS.push({
               "special adj. 特殊的；特别的"
             ]
           },
-          "stemZh": "今天对我的家人来说是一个______ (特殊的) 日子。"
+          "stemZh": "今天对我的家人来说是一个______ (特殊的) 日子。",
+          "sit": {
+            "fill": "special",
+            "en": "Today is a special day for my family.",
+            "zh": "今天对我的家人来说是一个特殊的日子。",
+            "ask": "空格在 a 和 day（日子）中间，要说明这是一个什么样的日子，所以缺一个形容词，也就是说“怎么样”的词。\n提示的中文是“特殊的”，对应的词是 special。\nspecial 本身就是形容词，直接放在 day 前面，不用变。",
+            "parts": [
+              [
+                "Today",
+                "今天",
+                "Today 是“今天”，放在句子开头，说的就是今天这一天。"
+              ],
+              [
+                "is a",
+                "是一个",
+                "Today 只有一天，所以用 is。day 只有一个，前面用 a。"
+              ],
+              [
+                "special",
+                "特殊的",
+                "special 是“特殊的、特别的”，放在 day 前面，说明是什么样的日子。"
+              ],
+              [
+                "day",
+                "日子",
+                "day 是“日子、一天”。前面有 a，后面不加 s。"
+              ],
+              [
+                "for my family",
+                "对我的家人来说",
+                "for 在这里是“对……来说”。family 在这里是“家人”。"
+              ]
+            ],
+            "e": "不要写成 specially。specially 是“特意地”，用来说明动作，不能放在 day 前面。拼写也常错成 speical，最后四个字母的顺序是 c-i-a-l。",
+            "k": "a + 形容词 + 名词：一个……样的……",
+            "w": [
+              [
+                "special",
+                "adj.",
+                "特殊的；特别的"
+              ]
+            ]
+          }
         },
         {
           "id": "40",
@@ -3415,7 +3589,54 @@ window.JINAN_PAPERS.push({
               "Chinese chess 中国象棋"
             ]
           },
-          "stemZh": "我们班的一些学生喜欢下中国______ (象棋)。"
+          "stemZh": "我们班的一些学生喜欢下中国______ (象棋)。",
+          "sit": {
+            "fill": "chess",
+            "en": "Some students in our class like playing Chinese chess.",
+            "zh": "我们班的一些学生喜欢下中国象棋。",
+            "ask": "空格前面是 playing Chinese（下中国的），后面缺一种棋的名字。\n提示的中文是“象棋”，对应的词是 chess。chess 单独用是“国际象棋”，前面加上 Chinese（中国的），Chinese chess 就是“中国象棋”。\nchess 是一种游戏的名字，不能一个一个数，所以不用变，前面也不加 the。",
+            "parts": [
+              [
+                "Some students",
+                "一些学生",
+                "some 是“一些”。学生不止一个，所以 student 后面加 s。"
+              ],
+              [
+                "in our class",
+                "我们班的",
+                "in our class 是“在我们班里”，说明是哪里的学生。英语里放在 students 后面。"
+              ],
+              [
+                "like playing",
+                "喜欢下",
+                "like + 动词的 -ing 形式是“喜欢做某事”。下棋用 play，前面有 like，所以写成 playing。"
+              ],
+              [
+                "Chinese",
+                "中国",
+                "Chinese 是“中国的”，第一个字母大写。"
+              ],
+              [
+                "chess",
+                "象棋",
+                "chess 单独用是“国际象棋”，和前面的 Chinese 合起来是“中国象棋”。play Chinese chess 是“下中国象棋”，中间不加 the。"
+              ]
+            ],
+            "e": "常见的错有两个：少写一个 s，写成 ches；写成 cheese，那是“奶酪”。chess 结尾是两个 s。",
+            "k": "play + 棋类名称（不加 the）：下……棋",
+            "w": [
+              [
+                "chess",
+                "n.",
+                "国际象棋（Chinese chess 是中国象棋）"
+              ],
+              [
+                "play Chinese chess",
+                "phr.",
+                "下中国象棋"
+              ]
+            ]
+          }
         },
         {
           "id": "41",
@@ -3436,7 +3657,49 @@ window.JINAN_PAPERS.push({
               "last name 姓氏"
             ]
           },
-          "stemZh": "______ (she) 全名是 Ella Miller。"
+          "stemZh": "______ (she) 全名是 Ella Miller。",
+          "sit": {
+            "fill": "Her",
+            "en": "Her full name is Ella Miller.",
+            "zh": "她的全名是 Ella Miller。",
+            "ask": "空格后面是 full name（全名），要说明这是谁的全名，所以缺一个表示“谁的”的词。\n提示词 she 是“她”，后面不能直接接 name（名字）。“她的”是 her，放在名字、东西的前面。\n空格在句子开头，第一个字母要大写，写成 Her。",
+            "parts": [
+              [
+                "Her",
+                "她的",
+                "she 是“她”，her 是“她的”，后面接东西的名字。放在句子开头，H 要大写。"
+              ],
+              [
+                "full name",
+                "全名",
+                "full 是“完整的”，name 是“名字”，合起来是“全名”，包括名和姓。"
+              ],
+              [
+                "is",
+                "是",
+                "全名只有一个，所以用 is。"
+              ],
+              [
+                "Ella Miller",
+                "Ella Miller",
+                "这是她的名字。Ella 是名，Miller 是姓，两个词的第一个字母都大写。"
+              ]
+            ],
+            "e": "常见的错有三个：忘了大写，写成 her；直接填 She，She full name 是“她全名”，说不通；填 Hers，hers 也是“她的”，但后面不能再接 name。",
+            "k": "her + 东西的名字：她的……",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她的"
+              ],
+              [
+                "full name",
+                "phr.",
+                "全名"
+              ]
+            ]
+          }
         },
         {
           "id": "42",
@@ -3457,7 +3720,59 @@ window.JINAN_PAPERS.push({
               "and so on 等等"
             ]
           },
-          "stemZh": "Helen 有很多______ (hobby)，比如画画、唱歌等等。"
+          "stemZh": "Helen 有很多______ (hobby)，比如画画、唱歌等等。",
+          "sit": {
+            "fill": "hobbies",
+            "en": "Helen has a lot of hobbies, such as drawing, singing and so on.",
+            "zh": "Helen 有很多爱好，比如画画、唱歌等等。",
+            "ask": "空格前面是 a lot of（很多），后面要接东西的名字。提示词 hobby 是“爱好”，意思正好。\n“很多”，后面又举了 drawing（画画）、singing（唱歌）两个例子，说明爱好不止一个，要用复数（不止一个的形式）。\nhobby 的结尾是 b + y，y 前面不是 a、e、i、o、u，所以把 y 变成 i，再加 es，写成 hobbies。",
+            "parts": [
+              [
+                "Helen has",
+                "Helen 有",
+                "Helen 是一个人，不是“我”也不是“你”，所以 have（有）要变成 has。"
+              ],
+              [
+                "a lot of",
+                "很多",
+                "a lot of 是“很多”，后面接能数的东西时，那个词用复数。"
+              ],
+              [
+                "hobbies",
+                "爱好",
+                "原形是 hobby（爱好）。不止一个，把 y 变成 i，再加 es。"
+              ],
+              [
+                "such as drawing, singing",
+                "比如画画、唱歌",
+                "such as 是“比如”，后面举例子。draw（画画）和 sing（唱歌）加 -ing，表示“画画这件事”“唱歌这件事”。"
+              ],
+              [
+                "and so on",
+                "等等",
+                "and so on 是“等等”，放在例子的最后，表示还有别的。"
+              ]
+            ],
+            "e": "不要写成 hobbys。y 前面是 b，要先把 y 变成 i，再加 es。也不要看到 a lot of 里有 a，就以为只有一个，写成 hobby。",
+            "k": "a lot of + 复数名词；y 结尾、y 前面不是 a、e、i、o、u 的词：y 变 i，加 es",
+            "w": [
+              [
+                "hobby",
+                "n.",
+                "爱好（复数是 hobbies）"
+              ],
+              [
+                "such as",
+                "phr.",
+                "比如；例如"
+              ],
+              [
+                "and so on",
+                "phr.",
+                "等等"
+              ]
+            ]
+          }
         },
         {
           "id": "43",
@@ -3477,7 +3792,49 @@ window.JINAN_PAPERS.push({
               "make friends with sb. 与某人交朋友"
             ]
           },
-          "stemZh": "你愿意和我们______ (make) 朋友吗？"
+          "stemZh": "你愿意和我们______ (make) 朋友吗？",
+          "sit": {
+            "fill": "to make",
+            "en": "Would you like to make friends with us?",
+            "zh": "你愿意和我们交朋友吗？",
+            "ask": "空格前面是 Would you like（你愿意吗、你想要吗），后面要说愿意做什么事。\nmake friends with 是“和……交朋友”，提示词 make 和后面的 friends with us 正好连得上。\nwould like 后面接要做的事时，用 to + 动词原形，所以写成 to make。",
+            "parts": [
+              [
+                "Would you like",
+                "你愿意",
+                "Would you like …? 是有礼貌地问对方“你愿意……吗”“你想……吗”。"
+              ],
+              [
+                "to make",
+                "交",
+                "would like to do sth. 是“想要做某事”，所以 make 前面加 to，make 用原形。"
+              ],
+              [
+                "friends",
+                "朋友",
+                "make friends 是“交朋友”。交朋友要有两方，所以 friend 后面加 s。"
+              ],
+              [
+                "with us",
+                "和我们",
+                "with 是“和”。us 是“我们”，放在 with 后面，不能写成 we。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，只填 make；写成 making。like 后面可以接 making，但 would like 后面要接 to make。",
+            "k": "Would you like to + 动词原形 …?：你愿意做某事吗？",
+            "w": [
+              [
+                "would like to do sth.",
+                "phr.",
+                "想要做某事"
+              ],
+              [
+                "make friends with",
+                "phr.",
+                "和……交朋友"
+              ]
+            ]
+          }
         },
         {
           "id": "44",
@@ -3496,7 +3853,59 @@ window.JINAN_PAPERS.push({
               "send sb. an email 给某人发电子邮件"
             ]
           },
-          "stemZh": "每个周末，我的堂（表）亲都给我______ (send) 一封电子邮件。"
+          "stemZh": "每个周末，我的堂（表）亲都给我______ (send) 一封电子邮件。",
+          "sit": {
+            "fill": "sends",
+            "en": "Every weekend, my cousin sends me an email.",
+            "zh": "每个周末，我的堂（表）亲都给我发一封电子邮件。",
+            "ask": "空格前面是 my cousin（我的堂亲或表亲），后面是 me an email（给我一封电子邮件），中间缺动词。提示词 send 是“发送”。\nEvery weekend（每个周末）说明是经常做的事，用一般现在时。\nmy cousin 是一个人，不是“我”也不是“你”，所以 send 后面要加 s，写成 sends。",
+            "parts": [
+              [
+                "Every weekend",
+                "每个周末",
+                "every 是“每个”，后面的名词不加 s。weekend 是“周末”。"
+              ],
+              [
+                "my cousin",
+                "我的堂（表）亲",
+                "cousin 是堂兄弟姐妹或者表兄弟姐妹。这里没有加 s，只有一个人。"
+              ],
+              [
+                "sends",
+                "发",
+                "原形是 send（发送）。主语 my cousin 只有一个人，说的又是经常做的事，所以加 s。"
+              ],
+              [
+                "me",
+                "给我",
+                "send + 人 + 东西，是“给某人发某物”。me 是“我”，放在动词后面，不能写成 I。"
+              ],
+              [
+                "an email",
+                "一封电子邮件",
+                "email 开头的读音是 /iː/，是元音，前面用 an，不用 a。"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 send；写成 sent，那是过去式，这里说的是每个周末都做的事，不是过去的一次。",
+            "k": "every … 说经常做的事：一个人（不是 I 和 you）+ 动词加 s",
+            "w": [
+              [
+                "send",
+                "v.",
+                "发送；寄（过去式是 sent）"
+              ],
+              [
+                "cousin",
+                "n.",
+                "堂兄弟姐妹；表兄弟姐妹"
+              ],
+              [
+                "send sb. sth.",
+                "phr.",
+                "给某人发某物"
+              ]
+            ]
+          }
         },
         {
           "id": "45",
@@ -3515,7 +3924,54 @@ window.JINAN_PAPERS.push({
               "grandparents' room 祖父母的房间"
             ]
           },
-          "stemZh": "—地图在哪里？\n—它在你______ (grandparents) 房间里。"
+          "stemZh": "—地图在哪里？\n—它在你______ (grandparents) 房间里。",
+          "sit": {
+            "fill": "grandparents'",
+            "en": "—Where is the map? —It is in your grandparents' room.",
+            "zh": "—地图在哪里？—它在你祖父母的房间里。",
+            "ask": "空格后面是 room（房间），要说明这是谁的房间，所以要写成“祖父母的”。\n说“某人的”，一般在人的后面加 's。\ngrandparents（祖父母）指两个人，结尾已经有表示不止一个的 s，这时只在 s 后面加一个撇号，写成 grandparents'。",
+            "parts": [
+              [
+                "Where is the map",
+                "地图在哪里",
+                "Where 是“在哪里”，问地方。map 是“地图”，只有一张，所以用 is。"
+              ],
+              [
+                "It is",
+                "它",
+                "It（它）指上一句的 the map（地图）。is 后面接地方，是“在”那里的意思。"
+              ],
+              [
+                "in your",
+                "在你",
+                "in 是“在……里面”。your 是“你的”。"
+              ],
+              [
+                "grandparents'",
+                "祖父母的",
+                "grandparents 是“祖父母”，已经用 s 结尾，表示“祖父母的”时，只在后面加撇号。"
+              ],
+              [
+                "room",
+                "房间里",
+                "room 是“房间”。和前面的 in 合起来，是“在房间里”。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 grandparents，没有“……的”的意思；写成 grandparents's。已经用表示复数的 s 结尾，后面不再加 s。",
+            "k": "复数名词（以 s 结尾）+ 撇号 + 东西：……的东西",
+            "w": [
+              [
+                "grandparent",
+                "n.",
+                "祖父；祖母；外祖父；外祖母"
+              ],
+              [
+                "map",
+                "n.",
+                "地图"
+              ]
+            ]
+          }
         },
         {
           "id": "46",
@@ -3535,7 +3991,54 @@ window.JINAN_PAPERS.push({
               "at the back of 在……后面/后部"
             ]
           },
-          "stemZh": "教室的后部______ (be) 一些储物柜。"
+          "stemZh": "教室的后部______ (be) 一些储物柜。",
+          "sit": {
+            "fill": "are",
+            "en": "There are some lockers at the back of the classroom.",
+            "zh": "教室的后部有一些储物柜。",
+            "ask": "空格前面是 There，后面是 some lockers（一些储物柜）和地方，说的是“某处有某物”，用 There is 或 There are。\n用 is 还是 are，要看后面的东西。some lockers 有 s，不止一个，所以用 are。\n这句话说的是教室里现在的样子，用一般现在时，所以不用 were。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和后面的 are 合起来是“有”。这里的 There 不翻译成“那里”。"
+              ],
+              [
+                "are",
+                "有",
+                "说现在的情况时，be 有 am、is、are 三种样子。some lockers 不止一个，所以用 are。"
+              ],
+              [
+                "some lockers",
+                "一些储物柜",
+                "some 是“一些”。locker 是“储物柜”，不止一个，后面加 s。"
+              ],
+              [
+                "at the back of the classroom",
+                "教室的后部",
+                "at the back of 是“在……的后部”。classroom 是“教室”。"
+              ]
+            ],
+            "e": "常见的错有两个：填 is，There is 后面接一个东西，这里是一些储物柜；填 have，There 开头的句子表示“有”，要用 be，不用 have。",
+            "k": "There are + 复数名词 + 地方：某处有一些……",
+            "w": [
+              [
+                "there be",
+                "phr.",
+                "（某处）有"
+              ],
+              [
+                "locker",
+                "n.",
+                "储物柜"
+              ],
+              [
+                "at the back of",
+                "phr.",
+                "在……的后部"
+              ]
+            ]
+          }
         }
       ]
     },

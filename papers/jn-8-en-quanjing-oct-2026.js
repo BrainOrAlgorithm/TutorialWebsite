@@ -5277,7 +5277,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "especially"
           ],
-          "stemZh": "66. 这里的冬天很冷，______在一月。你需要穿暖和的衣服。"
+          "stemZh": "66. 这里的冬天很冷，______在一月。你需要穿暖和的衣服。",
+          "sit": {
+            "fill": "especially",
+            "en": "Winter is cold here, especially in January. You need to wear warm clothes.",
+            "zh": "这里的冬天很冷，尤其是在一月。你需要穿暖和的衣服。",
+            "ask": "逗号前面 Winter is cold here（这里的冬天很冷）已经是完整的一句话。空格后面是 in January（在一月），一月是冬天里的一个月，空格要把一月特别提出来说。\nespecially 是“尤其、特别”，放进去是“尤其是在一月”，意思通顺。until 是“直到”，放进去是“直到在一月”，说不通。\nespecially 没有别的形式，照着方框里的词写就可以。",
+            "parts": [
+              [
+                "Winter is cold here",
+                "这里的冬天很冷",
+                "winter 是“冬天”，cold 是“冷的”。here 是“这里”，英文放在句子后面。"
+              ],
+              [
+                "especially",
+                "尤其是",
+                "especially 是“尤其、特别”，用来从前面说的里面挑出最特别的一个。"
+              ],
+              [
+                "in January",
+                "在一月",
+                "January 是“一月”，第一个字母要大写。说“在几月”，前面用 in。"
+              ],
+              [
+                "You need to wear",
+                "你需要穿",
+                "need to + 动词原形，是“需要做某事”。wear 是“穿”。"
+              ],
+              [
+                "warm clothes",
+                "暖和的衣服",
+                "warm 是“暖和的”，clothes 是“衣服”，本身就是复数的样子。"
+              ]
+            ],
+            "e": "容易抄错拼写，especially 末尾的 y 前面有两个 l，不要写成 especialy。也不要填 until，它的意思是“直到”，放在这里不通。",
+            "k": "先说整体，再用 especially + 其中最特别的一个",
+            "w": [
+              [
+                "especially",
+                "adv.",
+                "尤其；特别"
+              ],
+              [
+                "need to do",
+                "phr.",
+                "需要做某事"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -5297,7 +5344,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "connection"
           ],
-          "stemZh": "67. 一些老师认为，阅读和更好的写作能力之间有明显的______。"
+          "stemZh": "67. 一些老师认为，阅读和更好的写作能力之间有明显的______。",
+          "sit": {
+            "fill": "connection",
+            "en": "Some teachers believe there is a clear connection between reading and better writing skills.",
+            "zh": "一些老师认为，阅读和更好的写作能力之间有明显的联系。",
+            "ask": "空格前面是 a clear（一个明显的），后面要接一个名词，也就是东西或事情的名字。\n空格后面是 between … and …（在……和……之间），说的是阅读和写作能力之间有什么。connection 是“联系”，意思对得上。方框里也只有它是名词。\n前面有 a，说的是一种联系，所以 connection 后面不加 s。",
+            "parts": [
+              [
+                "Some teachers believe",
+                "一些老师认为",
+                "believe 是“认为、相信”，后面接他们的看法。主语 Some teachers 不止一个人，动词不加 s。"
+              ],
+              [
+                "there is a clear",
+                "有明显的",
+                "there is 是“有”，后面说的东西只有一个，所以用 is。clear 是“明显的”。"
+              ],
+              [
+                "connection",
+                "联系",
+                "connection 是“联系”，由动词 connect（连接）变来，是名词。"
+              ],
+              [
+                "between reading and better writing skills",
+                "阅读和更好的写作能力之间",
+                "between A and B 是“在 A 和 B 之间”。writing skills 是“写作能力”，better 是“更好的”。"
+              ]
+            ],
+            "e": "不要写成 connect。connect 是动词“连接”，a clear 后面要接名词 connection。写的时候中间有两个 n。",
+            "k": "两样东西之间的联系：a connection between A and B",
+            "w": [
+              [
+                "connection",
+                "n.",
+                "联系；关系"
+              ],
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "skill",
+                "n.",
+                "技能；能力"
+              ]
+            ]
+          }
         },
         {
           "num": 68,
@@ -5317,7 +5411,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "planned"
           ],
-          "stemZh": "68. 我们______这个星期五去远足，但是下了大雨。"
+          "stemZh": "68. 我们______这个星期五去远足，但是下了大雨。",
+          "sit": {
+            "fill": "planned",
+            "en": "We planned to go hiking this Friday, but it rained heavily.",
+            "zh": "我们计划这个星期五去远足，但是下了大雨。",
+            "ask": "空格前面是 We（我们），后面是 to go hiking（去远足），缺的是一个动词，也就是表示做什么的词。\nplan to do 是“计划做某事”，后面正好接 to。方框里的 planned 就是 plan（计划）的过去式。\n后半句 rained（下雨了）是过去式，说明事情已经过去了。计划是下雨以前定的，所以也用过去式 planned。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，说的是做计划的人。"
+              ],
+              [
+                "planned",
+                "计划",
+                "原形是 plan（计划），过去式要把 n 写两遍，再加 ed，写成 planned。"
+              ],
+              [
+                "to go hiking",
+                "去远足",
+                "plan to + 动词原形，是“计划做某事”。go hiking 是“去远足”。"
+              ],
+              [
+                "this Friday",
+                "这个星期五",
+                "Friday 是“星期五”，第一个字母大写。前面有 this，就不再加 on。"
+              ],
+              [
+                "but it rained heavily",
+                "但是下了大雨",
+                "but 是“但是”。这里的 it 说的是天气。rained heavily 是“雨下得很大”。"
+              ]
+            ],
+            "e": "容易少写一个 n，写成 planed。plan 变过去式时，n 要写两遍，是 planned。",
+            "k": "计划做某事：plan to + 动词原形",
+            "w": [
+              [
+                "plan",
+                "v.",
+                "计划（过去式 planned）"
+              ],
+              [
+                "go hiking",
+                "phr.",
+                "去远足"
+              ],
+              [
+                "heavily",
+                "adv.",
+                "（雨、雪下得）大"
+              ]
+            ]
+          }
         },
         {
           "num": 69,
@@ -5337,7 +5483,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "until"
           ],
-          "stemZh": "69. 她在公交车站等着，______末班车终于来了。"
+          "stemZh": "69. 她在公交车站等着，______末班车终于来了。",
+          "sit": {
+            "fill": "until",
+            "en": "She waited at the bus stop until the last bus finally came.",
+            "zh": "她在公交车站等着，直到末班车终于来了。",
+            "ask": "空格前面 She waited at the bus stop（她在公交车站等着）是一句完整的话，后面 the last bus finally came（末班车终于来了）也是一句完整的话，缺的是把两句话连起来的词。\nuntil 是“直到”。她一直等，等到车来为止，意思通顺。方框里的其他词都不能把两句话连起来。\nuntil 没有别的形式，照着写就可以。",
+            "parts": [
+              [
+                "She waited at the bus stop",
+                "她在公交车站等着",
+                "wait（等）的过去式是 waited。at the bus stop 是“在公交车站”。"
+              ],
+              [
+                "until",
+                "直到",
+                "until 是“直到”，后面接一句话，说等到什么时候为止。"
+              ],
+              [
+                "the last bus",
+                "末班车",
+                "last 是“最后的”，the last bus 是“最后一班车”。"
+              ],
+              [
+                "finally came",
+                "终于来了",
+                "finally 是“终于”。came 是 come（来）的过去式，和前面的 waited 一样，说的是过去的事。"
+              ]
+            ],
+            "e": "容易多写一个 l，写成 untill。until 末尾只有一个 l。",
+            "k": "一直等到……为止：wait + until + 一句话",
+            "w": [
+              [
+                "until",
+                "conj.",
+                "直到……为止"
+              ],
+              [
+                "finally",
+                "adv.",
+                "终于"
+              ],
+              [
+                "bus stop",
+                "phr.",
+                "公交车站"
+              ]
+            ]
+          }
         },
         {
           "num": 70,
@@ -5357,7 +5550,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "less"
           ],
-          "stemZh": "70. 我的朋友说话比我______，但我遇到麻烦时，她总是认真地倾听。"
+          "stemZh": "70. 我的朋友说话比我______，但我遇到麻烦时，她总是认真地倾听。",
+          "sit": {
+            "fill": "less",
+            "en": "My friend talks less than me, but she always listens carefully when I'm in trouble.",
+            "zh": "我的朋友说话比我少，但我遇到麻烦时，她总是认真地倾听。",
+            "ask": "空格后面是 than me（比我），说明是朋友和我在比较。空格要说她说话比我多还是比我少。\nbut（但是）后面说她总是认真地倾听，意思转了一下，说明前面说的是她话不多。less 是“更少”，对得上。\nless 是 little（少）的比较级，也就是“更……”的形式。方框里已经变好了，照着写就可以。",
+            "parts": [
+              [
+                "My friend talks",
+                "我的朋友说话",
+                "talk 是“说话”。My friend 只有一个人，所以动词后面加 s，写成 talks。"
+              ],
+              [
+                "less",
+                "少",
+                "less 是“更少”，由 little（少）变来，整个词都变了，要单独记。"
+              ],
+              [
+                "than me",
+                "比我",
+                "than 是“比”，后面接被比较的人。"
+              ],
+              [
+                "but she always listens carefully",
+                "她总是认真地倾听",
+                "but 是“但”。she（她）指 My friend（我的朋友）。carefully 是“认真地”，说她听得怎么样。"
+              ],
+              [
+                "when I'm in trouble",
+                "我遇到麻烦时",
+                "when 是“……的时候”。in trouble 是“有麻烦”，I'm in trouble 是“我遇到麻烦”。"
+              ]
+            ],
+            "e": "不要写成 more less。less 本身就是“更少”，前面不用再加 more。",
+            "k": "做得比别人少：动词 + less than + 人",
+            "w": [
+              [
+                "less",
+                "adv.",
+                "更少（little 的比较级）"
+              ],
+              [
+                "in trouble",
+                "phr.",
+                "有麻烦；处在困难中"
+              ],
+              [
+                "carefully",
+                "adv.",
+                "认真地；仔细地"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

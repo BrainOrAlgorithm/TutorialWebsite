@@ -1104,8 +1104,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Drink this. It will warm your hands,\" he says kindly.",
-          "zh": "“喝了吧，它会让你的手暖和起来。”他亲切地说。",
+          "en": "\"Drink this.",
+          "zh": "“喝了吧，",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It will warm your hands,\" he says kindly.",
+          "zh": "它会让你的手暖和起来。”他亲切地说。",
           "words": [
             {
               "w": "warm",
@@ -3590,8 +3596,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Peter says, \"It's OK. Let's try again.\"",
-          "zh": "Peter 说：“没关系，我们再试一次。”",
+          "en": "Peter says, \"It's OK.",
+          "zh": "Peter 说：“没关系，",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Let's try again.\"",
+          "zh": "我们再试一次。”",
           "words": [
             {
               "w": "try again",
@@ -3619,8 +3631,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "One day, Tim says happily to Peter: \"I won my first game! Thank you!\"",
-          "zh": "有一天，Tim 开心地对 Peter 说：“我赢了我的第一场比赛！谢谢你！”",
+          "en": "One day, Tim says happily to Peter: \"I won my first game!",
+          "zh": "有一天，Tim 开心地对 Peter 说：“我赢了我的第一场比赛！",
           "words": [
             {
               "w": "happily",
@@ -3628,6 +3640,12 @@ window.JINAN_PAPERS.push({
               "zh": "开心地"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "Thank you!\"",
+          "zh": "谢谢你！”",
+          "words": []
         },
         {
           "para": 6,

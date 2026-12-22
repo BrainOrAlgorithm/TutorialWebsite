@@ -3597,7 +3597,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "interesting"
           ],
-          "stemZh": "61. 我们为聚会想一些______ /ˈɪntrəstɪŋ/ 游戏吧。"
+          "stemZh": "61. 我们为聚会想一些______ /ˈɪntrəstɪŋ/ 游戏吧。",
+          "sit": {
+            "fill": "interesting",
+            "en": "Let's think about some interesting games for the party.",
+            "zh": "为了聚会，我们来想一些有趣的游戏吧。",
+            "ask": "空格后面是 games（游戏），空格要说的是什么样的游戏，所以缺一个形容词，也就是说东西“怎么样”的词。\n音标 /ˈɪntrəstɪŋ/ 对上的词是 interesting（有趣的），放在 games 前面，意思正好是“有趣的游戏”。\n音标结尾是 /ɪŋ/，所以词尾写 ing。形容词放在名词前面，形式不用再变。",
+            "parts": [
+              [
+                "Let's think about",
+                "我们来想",
+                "Let's 是 Let us 的缩写，意思是“我们来……吧”，后面的动词用原形，所以是 think。think about 是“考虑、想”。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”，后面的 games 是复数，说明不止一个游戏。"
+              ],
+              [
+                "interesting",
+                "有趣的",
+                "interesting 是“有趣的”，用来说一样东西有意思。这里说的是游戏有意思。"
+              ],
+              [
+                "games",
+                "游戏",
+                "game 是“游戏”，能一个一个数，前面有 some（一些），说明不止一个，所以加 s。"
+              ],
+              [
+                "for the party",
+                "为了聚会",
+                "for 是“为了”，party 是“聚会”。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉中间的 e，写成 intresting，这个 e 读的时候听不出来，写的时候不能丢；写成 interested（感兴趣的），那是说人对什么感兴趣，不说游戏。",
+            "k": "interesting + 东西：有趣的……；人 + be interested in：对……感兴趣",
+            "w": [
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ],
+              [
+                "think about",
+                "phr.",
+                "考虑；想"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -3616,7 +3663,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "drawer"
           ],
-          "stemZh": "62. 哦，它们在最上面的______ /drɔː(r)/ 里。快点！"
+          "stemZh": "62. 哦，它们在最上面的______ /drɔː(r)/ 里。快点！",
+          "sit": {
+            "fill": "drawer",
+            "en": "Oh they're in the top drawer. Hurry!",
+            "zh": "哦，它们在最上面的抽屉里。快点！",
+            "ask": "空格前面是 in the top（在最上面的），后面没有别的词了，所以空格缺一样东西的名字，说明它们在哪里面。\n音标 /drɔː(r)/ 对上的词是 drawer（抽屉）。放进句子是“在最上面的抽屉里”，意思通顺。\n最上面的抽屉只有一个，所以用 drawer，后面不加 s。",
+            "parts": [
+              [
+                "Oh they're",
+                "哦，它们",
+                "they're 是 they are 的缩写。they（它们）指正在说的那些东西，句子里没有写明是什么。"
+              ],
+              [
+                "in the top",
+                "在最上面的",
+                "in 是“在……里面”，top 在这里是“最上面的”。"
+              ],
+              [
+                "drawer",
+                "抽屉",
+                "draw 是“拉、画”，后面加 er 变成 drawer，就是能拉出来的“抽屉”。"
+              ],
+              [
+                "Hurry!",
+                "快点",
+                "hurry 是“赶快”。直接用动词原形开头，是在催对方快一点。"
+              ]
+            ],
+            "e": "不要写成 draw（画；拉）。这两个词听起来很像，但 draw 说的是“画、拉”这个动作，这里缺的是能放东西的“抽屉”。“抽屉”要在 draw 后面加上 er。",
+            "k": "in the top drawer：在最上面的抽屉里",
+            "w": [
+              [
+                "drawer",
+                "n.",
+                "抽屉"
+              ],
+              [
+                "top",
+                "adj.",
+                "最上面的"
+              ],
+              [
+                "hurry",
+                "v.",
+                "赶快"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -3635,7 +3729,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "screen"
           ],
-          "stemZh": "63. 长时间盯着电视______ /skriːn/ 看，对我们的眼睛不好。"
+          "stemZh": "63. 长时间盯着电视______ /skriːn/ 看，对我们的眼睛不好。",
+          "sit": {
+            "fill": "screen",
+            "en": "It's bad for our eyes to stare at the television screen for a long time.",
+            "zh": "长时间盯着电视屏幕看，对我们的眼睛不好。",
+            "ask": "空格前面是 stare at the television（盯着电视……），空格缺一样东西的名字，说的是电视上被盯着看的那个部分。\n音标 /skriːn/ 对上的词是 screen（屏幕），television screen 就是“电视屏幕”。\n一台电视只有一块屏幕，所以用 screen，后面不加 s。",
+            "parts": [
+              [
+                "It's bad for our eyes",
+                "对我们的眼睛不好",
+                "be bad for 是“对……有害、对……不好”。It 指后面的 to stare at … 这件事。"
+              ],
+              [
+                "to stare at",
+                "盯着",
+                "stare at 是“盯着看”，at 不能丢。用 to + 动词原形说出是哪件事对眼睛不好。"
+              ],
+              [
+                "the television",
+                "电视",
+                "television 是“电视”，放在 screen 前面，说明是什么东西的屏幕。"
+              ],
+              [
+                "screen",
+                "屏幕",
+                "screen 是“屏幕”。中间的长音 /iː/ 写成两个 e。"
+              ],
+              [
+                "for a long time",
+                "长时间",
+                "for + 一段时间，表示做了多久。for a long time 是“很长时间”。"
+              ]
+            ],
+            "e": "常见的拼写错有两个：只写一个 e，写成 scren；把 c 写成 k，写成 skreen。/k/ 这个音在这里写 c，/iː/ 写 ee。",
+            "k": "be bad for + 名词：对……不好；television screen：电视屏幕",
+            "w": [
+              [
+                "screen",
+                "n.",
+                "屏幕"
+              ],
+              [
+                "be bad for",
+                "phr.",
+                "对……有害"
+              ],
+              [
+                "stare at",
+                "phr.",
+                "盯着看"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -3654,7 +3800,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "special"
           ],
-          "stemZh": "64. 为什么不尝尝牛肉馅饼呢？那是今天的______ /ˈspeʃl/。"
+          "stemZh": "64. 为什么不尝尝牛肉馅饼呢？那是今天的______ /ˈspeʃl/。",
+          "sit": {
+            "fill": "special",
+            "en": "Why not try the beef potpie? That's the special today.",
+            "zh": "为什么不尝尝牛肉馅饼呢？那是今天的特色菜。",
+            "ask": "空格前面有 the，后面的 today（今天）只说时间，所以空格缺一样东西的名字，说明牛肉馅饼是今天的什么。\n音标 /ˈspeʃl/ 对上的词是 special。这个词常见的意思是“特别的”，这里前面有 the，说的又是吃的，意思是“特色菜”。\n前面用的是 That's（那是），说的只有牛肉馅饼这一样，所以 special 后面不加 s。",
+            "parts": [
+              [
+                "Why not try",
+                "为什么不尝尝",
+                "Why not + 动词原形，是建议别人做某事，意思是“为什么不……呢”。try 在这里是“尝一尝”。"
+              ],
+              [
+                "the beef potpie",
+                "牛肉馅饼",
+                "beef 是“牛肉”，potpie 是“馅饼”。"
+              ],
+              [
+                "That's the",
+                "那是",
+                "That's 是 That is 的缩写。That（那）指前面说的牛肉馅饼。"
+              ],
+              [
+                "special",
+                "特色菜",
+                "special 在这里是名词，也就是一样东西的名字，指餐馆当天特别推出的菜。"
+              ],
+              [
+                "today",
+                "今天的",
+                "today 是“今天”，说明是哪一天的特色菜。"
+              ]
+            ],
+            "e": "拼写最容易错：听到 /ʃ/ 就写 sh，写成 speshal。special 里的 /ʃ/ 写成 ci，后面是 al。",
+            "k": "the special：（餐馆的）特色菜；Why not + 动词原形：为什么不……呢",
+            "w": [
+              [
+                "special",
+                "n.",
+                "特色菜（作形容词时是“特别的”）"
+              ],
+              [
+                "why not",
+                "phr.",
+                "为什么不……呢（后面接动词原形）"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -3673,7 +3866,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "having"
           ],
-          "stemZh": "65. 今天天气很好！我们一起______ (have) 一次野餐怎么样？"
+          "stemZh": "65. 今天天气很好！我们一起______ (have) 一次野餐怎么样？",
+          "sit": {
+            "fill": "having",
+            "en": "It's a fine day! How about having a picnic together?",
+            "zh": "今天天气很好！我们一起来一次野餐怎么样？",
+            "ask": "空格后面是 a picnic（一次野餐），空格要说做的事。提示词 have 和 a picnic 合起来是 have a picnic（去野餐）。\n空格前面是 How about（……怎么样），用来提建议。about 后面接动词时，动词要用 -ing 形式。\nhave 结尾的 e 不发音，去掉 e 再加 ing，写成 having。",
+            "parts": [
+              [
+                "It's a fine day!",
+                "今天天气很好",
+                "fine 在这里是“晴朗的”。a fine day 是“天气很好的一天”。It 在这里用来说天气。"
+              ],
+              [
+                "How about",
+                "怎么样",
+                "How about …? 是“……怎么样？”，用来提建议，后面的动词用 -ing 形式。"
+              ],
+              [
+                "having",
+                "来",
+                "原形是 have。have a picnic 是一个搭配，意思是“去野餐”。前面有 about，所以写成 having。"
+              ],
+              [
+                "a picnic",
+                "一次野餐",
+                "picnic 是“野餐”。说一次野餐，前面加 a。"
+              ],
+              [
+                "together",
+                "一起",
+                "together 是“一起”，放在句子最后。"
+              ]
+            ],
+            "e": "常见的错有三个：照抄 have；写成 to have；忘了去掉 e，写成 haveing。看到 How about，后面的动词就用 -ing 形式。",
+            "k": "提建议：How about + 动词 -ing …?",
+            "w": [
+              [
+                "how about",
+                "phr.",
+                "……怎么样（后面接动词 -ing）"
+              ],
+              [
+                "have a picnic",
+                "phr.",
+                "去野餐"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -3692,7 +3932,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "any"
           ],
-          "stemZh": "66. ——杯子里有______ (some) 果汁吗？——不，没有。"
+          "stemZh": "66. ——杯子里有______ (some) 果汁吗？——不，没有。",
+          "sit": {
+            "fill": "any",
+            "en": "—Is there any juice in the cup? —No, there isn't.",
+            "zh": "—杯子里有果汁吗？—没有。",
+            "ask": "空格后面是 juice（果汁），空格要说有没有“一些”果汁。提示词 some 就是“一些”。\n这句话用 Is there 开头，是在问有没有。问“有没有一些”，要把 some 换成 any。\nB 回答 No, there isn't（没有），说明 A 真的是在问杯子里有没有果汁，用 any 正合适。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“（某处）有……”。变成问句时，is 放到 there 前面。juice 不能一个一个数，所以用 is。"
+              ],
+              [
+                "any",
+                "",
+                "any 是“一些、任何”，用在问句里。中文可以不翻译出来。"
+              ],
+              [
+                "juice",
+                "果汁",
+                "juice 是“果汁”，不能一个一个数，后面不加 s。"
+              ],
+              [
+                "in the cup",
+                "杯子里",
+                "in 是“在……里面”，cup 是“杯子”。"
+              ],
+              [
+                "No, there isn't.",
+                "没有",
+                "A 用 Is there 问，B 就用 there isn't 回答。isn't 是 is not 的缩写。"
+              ]
+            ],
+            "e": "不要照抄 some。some 多用在“有一些……”这样的句子里，问“有没有”和说“没有”时用 any。问对方要不要某样东西，或者向对方要某样东西时，问句里才常用 some，例如 Would you like some juice?（你要来点果汁吗？）。",
+            "k": "有一些用 some；问有没有、说没有，用 any",
+            "w": [
+              [
+                "any",
+                "adj.",
+                "一些；任何（用在问句和否定句里）"
+              ],
+              [
+                "juice",
+                "n.",
+                "果汁"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -3711,7 +3998,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "yours"
           ],
-          "stemZh": "67. ——这些钢笔是______ (you) 吗？——是的。"
+          "stemZh": "67. ——这些钢笔是______ (you) 吗？——是的。",
+          "sit": {
+            "fill": "yours",
+            "en": "—Are these pens yours? —Yes, they are.",
+            "zh": "—这些钢笔是你的吗？—是的。",
+            "ask": "A 问的是 these pens（这些钢笔）是谁的，所以空格要表示“你的”，不是“你”。\n“你的”有两个词：your 后面要接东西的名字，yours 后面不再接东西的名字。\n空格后面就是问号，没有东西的名字，所以 you 要变成 yours，意思是“你的（钢笔）”。",
+            "parts": [
+              [
+                "Are",
+                "是",
+                "these pens 不止一支，所以用 are。变成问句时，are 放到最前面。"
+              ],
+              [
+                "these pens",
+                "这些钢笔",
+                "these 是“这些”，后面的名词用复数，所以 pen 加 s。"
+              ],
+              [
+                "yours",
+                "你的",
+                "yours 是“你的（东西）”，在这里等于 your pens（你的钢笔）。"
+              ],
+              [
+                "Yes, they are.",
+                "是的",
+                "they（它们）指 A 句里的 these pens（这些钢笔）。A 用 Are 问，B 就用 are 回答。"
+              ]
+            ],
+            "e": "不要写成 your。your（你的）后面要跟着东西的名字，例如 your pens（你的钢笔）。这里空格后面没有词了，要用 yours。",
+            "k": "your + 东西 = yours（后面不再接东西）",
+            "w": [
+              [
+                "yours",
+                "pron.",
+                "你的（东西）"
+              ],
+              [
+                "these",
+                "pron.",
+                "这些"
+              ]
+            ]
+          }
         },
         {
           "num": 68,
@@ -3731,7 +4060,60 @@ window.JINAN_PAPERS.push({
             "teacher's",
             "teachers'"
           ],
-          "stemZh": "68. ______ (teacher) 书桌上有许多新书。"
+          "stemZh": "68. ______ (teacher) 书桌上有许多新书。",
+          "sit": {
+            "fill": "teacher's",
+            "en": "There are many new books on the teacher's desk.",
+            "zh": "老师的书桌上有许多新书。",
+            "ask": "空格后面是 desk（书桌），空格要说明这是谁的书桌，所以缺的是“谁的”。\n提示词 teacher 是“老师”，这里要表示“老师的”。\n表示“某人的”，在这个人的后面加 's。teacher 后面加 's，写成 teacher's。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are … 是“（某处）有……”。后面的 books 是复数，所以用 are。"
+              ],
+              [
+                "many new books",
+                "许多新书",
+                "many 是“许多”，后面的名词用复数，所以 book 加 s。"
+              ],
+              [
+                "on the",
+                "上",
+                "on 是“在……上面”。"
+              ],
+              [
+                "teacher's",
+                "老师的",
+                "teacher 是“老师”，加上 's 变成“老师的”。"
+              ],
+              [
+                "desk",
+                "书桌",
+                "desk 是“书桌”。这里说的是一张书桌，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "teachers'",
+                "意思是“老师们的”，指几位老师共用的书桌。teachers 已经有 s，后面只加一撇"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 teacher，没有表示出“的”；写成 teachers，少了那一撇，就只是“老师们”，不是“老师的”。",
+            "k": "某人的：一个人 + 's；已经有 s 的复数 + '",
+            "w": [
+              [
+                "teacher",
+                "n.",
+                "老师"
+              ],
+              [
+                "there are",
+                "phr.",
+                "（某处）有……（后面接复数名词）"
+              ]
+            ]
+          }
         },
         {
           "num": 69,
@@ -3752,7 +4134,60 @@ window.JINAN_PAPERS.push({
             "lockers",
             "locker"
           ],
-          "stemZh": "69. 我们学校的学生通常把他们的东西放在______ (lock) 里。"
+          "stemZh": "69. 我们学校的学生通常把他们的东西放在______ (lock) 里。",
+          "sit": {
+            "fill": "lockers",
+            "en": "Students in our school usually put their things in the lockers.",
+            "zh": "我们学校的学生通常把他们的东西放在储物柜里。",
+            "ask": "空格前面是 put their things in the（把他们的东西放在……里），空格缺的是一个能放东西的地方的名字。\n提示词 lock 是“锁”，东西不能放进锁里。lock 后面加 er，变成 locker（储物柜），意思就对了。\nStudents（学生）有很多人，用的储物柜也不止一个，所以再加 s，写成 lockers。",
+            "parts": [
+              [
+                "Students in our school",
+                "我们学校的学生",
+                "student 是“学生”，这里说的是很多学生，所以加 s。in our school 说明是哪里的学生。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 put 前面，说明平时都这样做。"
+              ],
+              [
+                "put their things",
+                "把他们的东西放",
+                "put 是“放”。their（他们的）指学生们的。thing 是“东西”，不止一样，所以加 s。"
+              ],
+              [
+                "in the",
+                "在",
+                "put … in … 是“把……放在……里面”。"
+              ],
+              [
+                "lockers",
+                "储物柜",
+                "lock 是“锁”，加 er 变成 locker，是可以上锁的柜子。不止一个，再加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "locker",
+                "只说一个储物柜，不加 s"
+              ]
+            ],
+            "e": "不要照抄 lock，也不要写成 locks。这两个词说的是“锁”，不能用来装东西。要先加 er 变成“储物柜”，再加 s。",
+            "k": "lock（锁）+ er = locker（储物柜）；put … in …：把……放在……里",
+            "w": [
+              [
+                "locker",
+                "n.",
+                "储物柜"
+              ],
+              [
+                "lock",
+                "n. / v.",
+                "锁；锁上"
+              ]
+            ]
+          }
         },
         {
           "num": 70,
@@ -3772,7 +4207,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "amazing"
           ],
-          "stemZh": "70. 这个男孩多聪明啊！他能用废纸做一些______ (amaze) 手工艺品。"
+          "stemZh": "70. 这个男孩多聪明啊！他能用废纸做一些______ (amaze) 手工艺品。",
+          "sit": {
+            "fill": "amazing",
+            "en": "How clever the boy is! He can use waste paper to make some amazing handicrafts.",
+            "zh": "这个男孩多聪明啊！他能用废纸做一些令人惊奇的手工艺品。",
+            "ask": "空格后面是 handicrafts（手工艺品），空格要说的是什么样的手工艺品，所以缺一个形容词，也就是说东西“怎么样”的词。\n提示词 amaze 是动词，意思是“使人惊奇”。它能变成两个形容词：amazing（令人惊奇的）说某样东西让人吃惊，amazed（感到惊奇的）说人自己的心情。\n这里说的是手工艺品，是东西，所以用 amazing。amaze 去掉结尾的 e，再加 ing。",
+            "parts": [
+              [
+                "How clever the boy is!",
+                "这个男孩多聪明啊",
+                "How + 形容词 + 主语 + is，意思是“……多么……啊”，这里用来夸这个男孩。clever 是“聪明的”。"
+              ],
+              [
+                "He can use waste paper",
+                "他能用废纸",
+                "He（他）指前面的 the boy（这个男孩）。can 后面的动词用原形，所以是 use（用）。waste paper 是“废纸”。"
+              ],
+              [
+                "to make some",
+                "做一些",
+                "use … to make … 是“用……来做……”，to 后面的动词用原形。"
+              ],
+              [
+                "amazing",
+                "令人惊奇的",
+                "amazing 是“令人惊奇的”，用来说东西做得让人吃惊。"
+              ],
+              [
+                "handicrafts",
+                "手工艺品",
+                "handicraft 是“手工艺品”，能一件一件数，前面有 some（一些），说明不止一件，所以加 s。"
+              ]
+            ],
+            "e": "不要写成 amazed。amazed 说的是人“感到惊奇”，手工艺品自己不会感到惊奇。也不要忘了去掉 e，写成 amazeing。",
+            "k": "说东西让人惊奇用 amazing；说人感到惊奇用 amazed",
+            "w": [
+              [
+                "amazing",
+                "adj.",
+                "令人惊奇的"
+              ],
+              [
+                "clever",
+                "adj.",
+                "聪明的"
+              ],
+              [
+                "waste paper",
+                "phr.",
+                "废纸"
+              ]
+            ]
+          }
         },
         {
           "num": 71,
@@ -3791,7 +4278,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "exercises"
           ],
-          "stemZh": "71. 我和姐姐（或妹妹）都喜欢运动。我们每天早上都做______ (体操)。"
+          "stemZh": "71. 我和姐姐（或妹妹）都喜欢运动。我们每天早上都做______ (体操)。",
+          "sit": {
+            "fill": "exercises",
+            "en": "My sister and I both like sports. We do morning exercises every day.",
+            "zh": "我和姐姐都喜欢运动。每天早上我们都做体操。",
+            "ask": "空格前面是 do morning（早上做……），空格缺的是做的那样东西的名字，中文提示是“体操”。\n“体操”是 exercise。do morning exercises 是一个搭配，意思是“做早操”。\n早操有很多节动作，exercise 表示“体操”时用复数，后面加 s，写成 exercises。",
+            "parts": [
+              [
+                "My sister and I both like sports.",
+                "我和姐姐都喜欢运动",
+                "sister 是“姐姐或妹妹”。both 是“两个人都”，放在动词 like（喜欢）前面。"
+              ],
+              [
+                "We do",
+                "我们都做",
+                "We（我们）指 my sister and I（我和姐姐）。do 是“做”，主语不止一个人，所以用原形。"
+              ],
+              [
+                "morning",
+                "早上",
+                "morning 是“早上”，说明是早上做的体操。"
+              ],
+              [
+                "exercises",
+                "体操",
+                "exercise 是“体操”。do morning exercises 是“做早操”，这个搭配里要加 s。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，分成两个词写。"
+              ]
+            ],
+            "e": "最容易忘了加 s，写成 morning exercise。exercise 说“锻炼”这件事时不加 s，说“体操”时要加 s。拼写也要小心，不要写成 excercises，x 后面没有 c。",
+            "k": "do morning exercises：做早操",
+            "w": [
+              [
+                "exercise",
+                "n.",
+                "体操；练习（能数）；锻炼（不能数）"
+              ],
+              [
+                "do morning exercises",
+                "phr.",
+                "做早操"
+              ],
+              [
+                "both",
+                "pron.",
+                "两个都"
+              ]
+            ]
+          }
         },
         {
           "num": 72,
@@ -3811,7 +4350,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "changes"
           ],
-          "stemZh": "72. 我们的老师每个月都______ (改变) 我们的座位。"
+          "stemZh": "72. 我们的老师每个月都______ (改变) 我们的座位。",
+          "sit": {
+            "fill": "changes",
+            "en": "Our teacher changes our seats every month.",
+            "zh": "我们的老师每个月都改变我们的座位。",
+            "ask": "空格前面是 Our teacher（我们的老师），后面是 our seats（我们的座位），中间缺老师做的事，也就是动词。\n中文提示是“改变”，对上的词是 change。\nevery month（每个月）说明这件事经常做，用一般现在时。主语 Our teacher 只有一个人，所以 change 后面加 s，写成 changes。",
+            "parts": [
+              [
+                "Our teacher",
+                "我们的老师",
+                "our 是“我们的”，teacher 是“老师”。没有加 s，说的是一位老师。"
+              ],
+              [
+                "changes",
+                "改变",
+                "原形是 change（改变、更换）。主语是一个人，又是平时经常做的事，所以加 s。"
+              ],
+              [
+                "our seats",
+                "我们的座位",
+                "seat 是“座位”。很多人的座位，所以加 s。"
+              ],
+              [
+                "every month",
+                "每个月",
+                "every 是“每一个”，后面的 month（月）不加 s。"
+              ]
+            ],
+            "e": "最容易忘了加 s，写成 change。看到 every month（每个月），再看主语 Our teacher（我们的老师）是一个人，不是“我”也不是“你”，动词后面就要加 s。",
+            "k": "一个人（I 和 you 除外）+ 动词加 s + every …：某人每……都做某事",
+            "w": [
+              [
+                "change",
+                "v.",
+                "改变；更换"
+              ],
+              [
+                "seat",
+                "n.",
+                "座位"
+              ]
+            ]
+          }
         },
         {
           "num": 73,
@@ -3831,7 +4412,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "notices"
           ],
-          "stemZh": "73. 他在墙上张贴了一些______ (通知)。"
+          "stemZh": "73. 他在墙上张贴了一些______ (通知)。",
+          "sit": {
+            "fill": "notices",
+            "en": "He put up some notices on the wall.",
+            "zh": "他在墙上张贴了一些通知。",
+            "ask": "空格前面是 put up some（张贴一些……），空格缺的是被贴到墙上的东西的名字。\n中文提示是“通知”，对上的词是 notice。\nnotice 可以一张一张数，前面有 some（一些），说明不止一张，所以后面加 s，写成 notices。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，说的是贴通知的那个人。"
+              ],
+              [
+                "put up",
+                "张贴了",
+                "put up 是“张贴”。He 后面的 put 没有加 s，说明这里是过去式，put 的过去式和原形一样。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”，后面能数的东西要用复数。"
+              ],
+              [
+                "notices",
+                "通知",
+                "notice 是“通知”，不止一张，所以加 s。"
+              ],
+              [
+                "on the wall",
+                "在墙上",
+                "贴在墙的表面上，用 on。wall 是“墙”。"
+              ]
+            ],
+            "e": "最容易忘了加 s，写成 notice。看到 some（一些），后面的东西又能一个一个数，就要用复数。也不要写成 news（新闻；消息）。",
+            "k": "some + 能数的名词复数；put up：张贴",
+            "w": [
+              [
+                "notice",
+                "n.",
+                "通知"
+              ],
+              [
+                "put up",
+                "phr.",
+                "张贴"
+              ]
+            ]
+          }
         },
         {
           "num": 74,
@@ -3850,7 +4478,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "important"
           ],
-          "stemZh": "74. 对我们来说，每天吃早餐是______ (重要的)。"
+          "stemZh": "74. 对我们来说，每天吃早餐是______ (重要的)。",
+          "sit": {
+            "fill": "important",
+            "en": "It is important for us to have breakfast every day.",
+            "zh": "对我们来说，每天吃早餐是重要的。",
+            "ask": "空格前面是 It is（它是），后面是 for us（对我们来说），空格要说每天吃早餐这件事怎么样，所以缺一个形容词，也就是说“怎么样”的词。\n中文提示是“重要的”，对上的词是 important。\nis 后面直接用形容词，important 的形式不用变。",
+            "parts": [
+              [
+                "It is",
+                "是",
+                "It（它）指后面的 to have breakfast every day（每天吃早餐）这件事。"
+              ],
+              [
+                "important",
+                "重要的",
+                "important 是“重要的”，放在 is 后面，说明这件事怎么样。"
+              ],
+              [
+                "for us",
+                "对我们来说",
+                "for + 人，是“对某人来说”。for 后面的“我们”用 us，不用 we。"
+              ],
+              [
+                "to have breakfast",
+                "吃早餐",
+                "have breakfast 是“吃早餐”，breakfast 前面不加 a。to 后面的动词用原形。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，分成两个词写。"
+              ]
+            ],
+            "e": "不要写成 importance（重要性），那是名词。这里 is 后面要说“怎么样”，用 important。拼写时注意中间是 por，不要漏掉 r。",
+            "k": "It is + 形容词 + for 某人 + to 做某事：对某人来说，做某事是……的",
+            "w": [
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ],
+              [
+                "have breakfast",
+                "phr.",
+                "吃早餐"
+              ]
+            ]
+          }
         },
         {
           "num": 75,
@@ -3869,7 +4544,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "buildings"
           ],
-          "stemZh": "75. 北京有许多高大的______ (建筑)。"
+          "stemZh": "75. 北京有许多高大的______ (建筑)。",
+          "sit": {
+            "fill": "buildings",
+            "en": "There are many tall buildings in Beijing.",
+            "zh": "北京有许多高大的建筑。",
+            "ask": "空格前面是 many tall（许多高大的），空格缺一样东西的名字，说明北京有许多高大的什么。\n中文提示是“建筑”，对上的词是 building。\n前面有 are 和 many（许多），说明建筑不止一座，所以后面加 s，写成 buildings。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are … 是“（某处）有……”。后面的 buildings 是复数，所以用 are。"
+              ],
+              [
+                "many tall",
+                "许多高大的",
+                "many 是“许多”，后面接复数名词。tall 是“高的”，说明是什么样的建筑。"
+              ],
+              [
+                "buildings",
+                "建筑",
+                "build 是“建造”，加 ing 变成 building，是“建筑物”。许多座，再加 s。"
+              ],
+              [
+                "in Beijing",
+                "北京",
+                "in + 城市，是“在某个城市”。Beijing 是地名，第一个字母大写。"
+              ]
+            ],
+            "e": "最容易忘了加 s，写成 building。看到 many（许多），后面的名词就要用复数。拼写时注意 b 后面是 ui，不要写成 bulding。",
+            "k": "There are many + 复数名词 + in + 地方",
+            "w": [
+              [
+                "building",
+                "n.",
+                "建筑物；楼房"
+              ],
+              [
+                "tall",
+                "adj.",
+                "高的"
+              ]
+            ]
+          }
         }
       ],
       "subtitle": "第61–75题，共15小题，每小题1分，满分15分。根据音标、括号内所给词的适当形式或汉语提示，在空白处填入一个正确的单词。"

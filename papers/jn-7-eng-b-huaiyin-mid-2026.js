@@ -4347,7 +4347,50 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种类的"
             ]
           },
-          "stemZh": "许多种动物生活在______ (森林) 里。"
+          "stemZh": "许多种动物生活在______ (森林) 里。",
+          "sit": {
+            "fill": "forest",
+            "en": "Many kinds of animals live in the forest.",
+            "zh": "许多种动物生活在森林里。",
+            "ask": "空格前面是 in the（在……里），这里缺的是一个地方的名字。\n汉语提示是“森林”，英文是 forest，动物生活在森林里，意思正好。\nthe forest 说的是森林这种地方，不用加 s。如果想说许多片森林，写成 forests 也算对。",
+            "parts": [
+              [
+                "Many kinds of animals",
+                "许多种动物",
+                "kind 在这里是“种类”。many kinds of 是“许多种”，后面的 animal 也用复数。"
+              ],
+              [
+                "live in the",
+                "生活在",
+                "live 是“生活、居住”，live in 是“生活在……里”。主语 animals 不止一个，所以 live 不加 s。"
+              ],
+              [
+                "forest",
+                "森林",
+                "forest 是“森林”。the forest 指森林这种地方。"
+              ]
+            ],
+            "also": [
+              [
+                "forests",
+                "加了 s，指许多片森林"
+              ]
+            ],
+            "e": "最容易拼错。forest 只有一个 r，不要写成 forrest，也不要把中间的 e 写成 i，拼成 forist。",
+            "k": "生活在森林里：live in the forest",
+            "w": [
+              [
+                "forest",
+                "n.",
+                "森林"
+              ],
+              [
+                "many kinds of",
+                "phr.",
+                "许多种"
+              ]
+            ]
+          }
         },
         {
           "id": "62",
@@ -4369,7 +4412,54 @@ window.JINAN_PAPERS.push({
               "make it 成功；做到"
             ]
           },
-          "stemZh": "你应该设定一个______ (目标)，并为它努力，直到你做到为止。"
+          "stemZh": "你应该设定一个______ (目标)，并为它努力，直到你做到为止。",
+          "sit": {
+            "fill": "goal",
+            "en": "You should set a goal and work on it until you make it.",
+            "zh": "你应该设定一个目标，并为它努力，直到你做到为止。",
+            "ask": "空格前面是 set a（设定一个），这里缺的是设定的东西，要填名词（东西的名字）。\n汉语提示是“目标”，英文是 goal。set a goal 是固定搭配，意思是“设定目标”。\n前面有 a，后面又用 it（它）来指这个目标，说明只有一个，所以 goal 不加 s。",
+            "parts": [
+              [
+                "You should set a",
+                "你应该设定一个",
+                "should 是“应该”，后面用动词原形 set。set 在这里是“设定”。"
+              ],
+              [
+                "goal",
+                "目标",
+                "goal 是“目标”。set a goal 是“设定目标”。"
+              ],
+              [
+                "and work on it",
+                "并为它努力",
+                "work on 是“努力做、下功夫做”。it（它）指前面的 goal（目标）。"
+              ],
+              [
+                "until you make it",
+                "直到你做到为止",
+                "until 是“直到”。make it 是“做到、成功”。"
+              ]
+            ],
+            "e": "不要填 goals。空格前面有 a（一个），后面的名词不能加 s。拼写时不要漏掉 a，写成 gol。",
+            "k": "设定目标：set a goal",
+            "w": [
+              [
+                "goal",
+                "n.",
+                "目标"
+              ],
+              [
+                "set a goal",
+                "phr.",
+                "设定目标"
+              ],
+              [
+                "make it",
+                "phr.",
+                "做到；成功"
+              ]
+            ]
+          }
         },
         {
           "id": "63",
@@ -4390,7 +4480,54 @@ window.JINAN_PAPERS.push({
               "afternoon tea 下午茶"
             ]
           },
-          "stemZh": "我妈妈喜欢用______ (甜的) 面包配一杯咖啡当下午茶。"
+          "stemZh": "我妈妈喜欢用______ (甜的) 面包配一杯咖啡当下午茶。",
+          "sit": {
+            "fill": "sweet",
+            "en": "My mother enjoys the sweet bread with a cup of coffee as afternoon tea.",
+            "zh": "我妈妈喜欢用甜的面包配一杯咖啡当下午茶。",
+            "ask": "空格前面是 the，后面是 bread（面包），这里缺的是什么样的面包，要填形容词（说东西怎么样的词）。\n汉语提示是“甜的”，英文是 sweet，sweet bread 是“甜的面包”。\n形容词放在名词前面，不用变，直接写 sweet。",
+            "parts": [
+              [
+                "My mother enjoys the",
+                "我妈妈喜欢",
+                "enjoy 是“喜欢、享受”。My mother 是一个人，所以动词后面加 s。the 是和后面的 bread 连在一起的。"
+              ],
+              [
+                "sweet",
+                "甜的",
+                "sweet 是“甜的”，放在 bread 前面，说明是什么样的面包。"
+              ],
+              [
+                "bread",
+                "面包",
+                "bread 是“面包”，不能一个一个数，所以不加 s。"
+              ],
+              [
+                "with a cup of coffee",
+                "配一杯咖啡",
+                "with 在这里是“配着、和……一起”。a cup of 是“一杯”，coffee 是“咖啡”。"
+              ],
+              [
+                "as afternoon tea",
+                "当下午茶",
+                "as 在这里是“当作”。afternoon tea 是“下午茶”。"
+              ]
+            ],
+            "e": "不要填 sweets。sweets 是“糖果”，不是“甜的”。也不要和 sweat（汗水）弄混，sweet 中间是两个 e。",
+            "k": "形容词 + 名词：sweet + bread",
+            "w": [
+              [
+                "sweet",
+                "adj.",
+                "甜的"
+              ],
+              [
+                "a cup of",
+                "phr.",
+                "一杯"
+              ]
+            ]
+          }
         },
         {
           "id": "64",
@@ -4411,7 +4548,49 @@ window.JINAN_PAPERS.push({
               "like ... best 最喜欢……"
             ]
           },
-          "stemZh": "______ (在……之中) 这三个故事，我最喜欢第一个。"
+          "stemZh": "______ (在……之中) 这三个故事，我最喜欢第一个。",
+          "sit": {
+            "fill": "Among",
+            "en": "Among these three stories, I like the first one best.",
+            "zh": "这三个故事之中，我最喜欢第一个。",
+            "ask": "空格后面是 these three stories（这三个故事），后半句说最喜欢第一个。空格要说的是在哪几个里面挑。\n汉语提示是“在……之中”。故事有三个，三个或三个以上用 among。between 也是“在……之间”，一般用在两个之间，这里不合适。\n空格在句子开头，第一个字母要大写，写成 Among。",
+            "parts": [
+              [
+                "Among",
+                "之中",
+                "among 是“在……之中”，用在三个或三个以上的人或东西里。在句子开头，A 要大写。"
+              ],
+              [
+                "these three stories",
+                "这三个故事",
+                "these 是“这些”。story 是“故事”，三个要用复数，把 y 变成 i 再加 es，写成 stories。"
+              ],
+              [
+                "I",
+                "我",
+                "I 是“我”，说的是说话的人自己。"
+              ],
+              [
+                "like the first one best",
+                "最喜欢第一个",
+                "like … best 是“最喜欢……”，best 放在后面。the first one 是“第一个”，one 代替 story（故事）。"
+              ]
+            ],
+            "e": "常见的错有两个：填成 Between，它一般用在两个之间，这里有三个故事；忘了大写，写成 among。",
+            "k": "在三个或更多之中：among + 复数名词",
+            "w": [
+              [
+                "among",
+                "prep.",
+                "在……之中（三个或三个以上）"
+              ],
+              [
+                "like … best",
+                "phr.",
+                "最喜欢……"
+              ]
+            ]
+          }
         },
         {
           "id": "65",
@@ -4432,7 +4611,59 @@ window.JINAN_PAPERS.push({
               "ourselves pron. 我们自己"
             ]
           },
-          "stemZh": "我们的年龄______ (足够地) 大了，能照顾自己了。"
+          "stemZh": "我们的年龄______ (足够地) 大了，能照顾自己了。",
+          "sit": {
+            "fill": "enough",
+            "en": "We are old enough to look after ourselves.",
+            "zh": "我们的年龄足够大了，能照顾自己了。",
+            "ask": "空格前面是 We are old（我们年龄大了），后面是 to look after ourselves（照顾自己）。空格要说的是年龄大到什么程度。\n汉语提示是“足够地”，英文是 enough。old enough to do 是“年龄够大，可以做某事”。\nenough 说明 old 这样的形容词时，要放在它后面，空格的位置正好。enough 不用变。",
+            "parts": [
+              [
+                "We are",
+                "我们",
+                "we 是“我们”，不止一个人，所以用 are。"
+              ],
+              [
+                "old",
+                "大",
+                "old 在这里是“年龄大的”，说的是长大了，不是“老”。"
+              ],
+              [
+                "enough",
+                "足够",
+                "enough 是“足够地”。中文说“足够大”，英文要倒过来，说 old enough。"
+              ],
+              [
+                "to look after",
+                "能照顾",
+                "look after 是“照顾”。enough 后面接 to + 动词原形，说明够做什么事。"
+              ],
+              [
+                "ourselves",
+                "自己",
+                "ourselves 是“我们自己”。照顾的人和被照顾的人都是 we（我们），所以不用 us。"
+              ]
+            ],
+            "e": "最容易拼错。enough 结尾的 gh 读作 f，但是不能写成 enouf 或 enoughf。自己写句子时，也不要写成 enough old。",
+            "k": "够……可以做某事：形容词 + enough + to + 动词原形",
+            "w": [
+              [
+                "enough",
+                "adv.",
+                "足够地"
+              ],
+              [
+                "look after",
+                "phr.",
+                "照顾"
+              ],
+              [
+                "ourselves",
+                "pron.",
+                "我们自己"
+              ]
+            ]
+          }
         },
         {
           "id": "66",
@@ -4452,7 +4683,49 @@ window.JINAN_PAPERS.push({
               "sweet things 甜食"
             ]
           },
-          "stemZh": "不要______ (eat) 太多甜的东西。"
+          "stemZh": "不要______ (eat) 太多甜的东西。",
+          "sit": {
+            "fill": "eat",
+            "en": "Do not eat too many sweet things.",
+            "zh": "不要吃太多甜的东西。",
+            "ask": "空格前面是 Do not（不要），后面是 too many sweet things（太多甜的东西）。这里缺的是不要做的事。\n提示词 eat 是“吃”，意思正好。\nDo not 后面的动词用原形，所以 eat 不用变。",
+            "parts": [
+              [
+                "Do not",
+                "不要",
+                "Do not 放在句子开头，是叫别人不要做某事，可以缩写成 Don't。"
+              ],
+              [
+                "eat",
+                "吃",
+                "eat 是“吃”。前面有 Do not，所以用原形。"
+              ],
+              [
+                "too many",
+                "太多",
+                "too many 是“太多”，后面接能一个一个数的东西，要用复数。"
+              ],
+              [
+                "sweet things",
+                "甜的东西",
+                "sweet 是“甜的”，thing 是“东西”。前面有 too many，所以 thing 加 s。"
+              ]
+            ],
+            "e": "不要填 to eat，也不要填 eating。Do not 后面直接接动词原形。",
+            "k": "叫别人不要做某事：Do not / Don't + 动词原形",
+            "w": [
+              [
+                "eat",
+                "v.",
+                "吃（过去式 ate）"
+              ],
+              [
+                "too many",
+                "phr.",
+                "太多（后面接复数名词）"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -4473,7 +4746,54 @@ window.JINAN_PAPERS.push({
               "the third floor 三楼"
             ]
           },
-          "stemZh": "我们的教室在二楼，而______ (their) 在三楼。"
+          "stemZh": "我们的教室在二楼，而______ (their) 在三楼。",
+          "sit": {
+            "fill": "theirs",
+            "en": "Our classroom is on the second floor, and theirs is on the third floor.",
+            "zh": "我们的教室在二楼，而他们的在三楼。",
+            "ask": "空格后面直接就是 is，没有教室这个词。所以空格一个词就要说清楚“他们的教室”。\n提示词 their 是“他们的”，后面一定要接人或东西的名字，不能单独用。\n后面没有名词时，要用 theirs。theirs 就是 their classroom（他们的教室），这样不用再说一遍 classroom。",
+            "parts": [
+              [
+                "Our classroom is",
+                "我们的教室",
+                "our 是“我们的”，后面接 classroom（教室）。只有一间教室，所以用 is。"
+              ],
+              [
+                "on the second floor",
+                "在二楼",
+                "floor 是“楼层”。说在第几层用 on，second 是“第二”，前面加 the。"
+              ],
+              [
+                "and",
+                "而",
+                "and 连接前后两句话，这里可以说成“而”。"
+              ],
+              [
+                "theirs",
+                "他们的",
+                "theirs 是“他们的（东西）”，这里代替 their classroom（他们的教室），后面不再接名词。"
+              ],
+              [
+                "is on the third floor",
+                "在三楼",
+                "theirs 指一间教室，所以用 is。third 是“第三”。"
+              ]
+            ],
+            "e": "不要直接填 their。their 后面要接名词，这里后面是 is，要用 theirs。也不要写成 their's，中间没有这一撇。",
+            "k": "their + 名词；后面没有名词时用 theirs",
+            "w": [
+              [
+                "theirs",
+                "pron.",
+                "他们的（东西）"
+              ],
+              [
+                "floor",
+                "n.",
+                "楼层"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -4494,7 +4814,49 @@ window.JINAN_PAPERS.push({
               "breakfast n. 早餐"
             ]
           },
-          "stemZh": "琳达经常不吃早饭就______ (hurry) 去学校。"
+          "stemZh": "琳达经常不吃早饭就______ (hurry) 去学校。",
+          "sit": {
+            "fill": "hurries",
+            "en": "Linda often hurries to school without eating breakfast.",
+            "zh": "琳达经常不吃早饭就匆忙去学校。",
+            "ask": "空格前面是 Linda often（琳达经常），后面是 to school（去学校），这里缺的是琳达做的事。\n提示词 hurry 是“匆忙”，hurry to school 是“匆忙去学校”。\noften（经常）说明用一般现在时。Linda 是一个人，所以动词要加 s。hurry 用 y 结尾，y 前面是 r，要把 y 变成 i 再加 es，写成 hurries。",
+            "parts": [
+              [
+                "Linda often",
+                "琳达经常",
+                "often 是“经常”，放在动词前面，说明这是常做的事。"
+              ],
+              [
+                "hurries",
+                "匆忙",
+                "hurry 是“匆忙、赶快”。Linda 是一个人，所以把 y 变成 i 再加 es。"
+              ],
+              [
+                "to school",
+                "去学校",
+                "hurry to + 地方，是“匆忙去某地”。去上学说 to school，中间不加 the。"
+              ],
+              [
+                "without eating breakfast",
+                "不吃早饭",
+                "without 是“没有、不”，后面的动词要写成 -ing 形式，所以是 eating。"
+              ]
+            ],
+            "e": "不要写成 hurrys，也不要直接填 hurry。y 前面是 r 这样的辅音字母，要把 y 变成 i 再加 es。",
+            "k": "一个人 + often + 动词加 s；辅音字母 + y 结尾，y 变 i 加 es",
+            "w": [
+              [
+                "hurry",
+                "v.",
+                "匆忙；赶快"
+              ],
+              [
+                "without",
+                "prep.",
+                "没有；不（后面的动词加 ing）"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -4515,7 +4877,44 @@ window.JINAN_PAPERS.push({
               "eating habit 饮食习惯"
             ]
           },
-          "stemZh": "______ (improve) 我们的饮食习惯非常重要。"
+          "stemZh": "______ (improve) 我们的饮食习惯非常重要。",
+          "sit": {
+            "fill": "to improve",
+            "en": "It's very important to improve our eating habits.",
+            "zh": "改善我们的饮食习惯非常重要。",
+            "ask": "空格前面是 It's very important（非常重要），后面是 our eating habits（我们的饮食习惯）。这里缺的是做什么事很重要。\n提示词 improve 是“改善”，“改善我们的饮食习惯”意思正好。\n说“做某事很重要”，用 It's important to + 动词原形。It 指的就是后面 to 引出的那件事，所以填 to improve。",
+            "parts": [
+              [
+                "It's very important",
+                "非常重要",
+                "important 是“重要的”。It's 是 It is 的缩写，It 指后面说的那件事：改善饮食习惯。"
+              ],
+              [
+                "to improve",
+                "改善",
+                "improve 是“改善、提高”。It's + 形容词后面说做什么事，用 to + 动词原形。"
+              ],
+              [
+                "our eating habits",
+                "我们的饮食习惯",
+                "habit 是“习惯”，eating habits 是“饮食习惯”。习惯不止一个，所以加 s。"
+              ]
+            ],
+            "e": "不要漏掉 to，直接填 improve。前面的 It's 里已经有 is 了，后面再说一件事，要在动词前面加 to。",
+            "k": "做某事是……的：It's + 形容词 + to + 动词原形",
+            "w": [
+              [
+                "improve",
+                "v.",
+                "改善；提高"
+              ],
+              [
+                "eating habits",
+                "phr.",
+                "饮食习惯"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -4535,7 +4934,49 @@ window.JINAN_PAPERS.push({
               "look great 看起来很棒"
             ]
           },
-          "stemZh": "中国的______ (dish) 总是看起来很棒。"
+          "stemZh": "中国的______ (dish) 总是看起来很棒。",
+          "sit": {
+            "fill": "dishes",
+            "en": "Chinese dishes always look great.",
+            "zh": "中国的菜肴总是看起来很棒。",
+            "ask": "空格前面是 Chinese（中国的），后面是 always look great（总是看起来很棒）。这里缺的是中国的什么东西，要填名词（东西的名字）。\n提示词 dish 在这里是“菜肴”，不是“盘子”。\n后面的动词是 look，没有加 s，说明菜不止一道，要用复数。dish 用 sh 结尾，加 es，写成 dishes。",
+            "parts": [
+              [
+                "Chinese",
+                "中国的",
+                "Chinese 在这里是“中国的”，放在 dishes 前面，说明是哪里的菜。"
+              ],
+              [
+                "dishes",
+                "菜肴",
+                "dish 是“一道菜”。说的是各种中国菜，不止一道。用 sh 结尾的词，变复数时加 es。"
+              ],
+              [
+                "always",
+                "总是",
+                "always 是“总是”，放在动词 look 前面。"
+              ],
+              [
+                "look great",
+                "看起来很棒",
+                "look 在这里是“看起来”，后面接形容词 great（很棒的）。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 dish，忘了用复数；写成 dishs。sh 结尾的词要加 es。",
+            "k": "一般现在时里，名词后面的动词没有加 s，这个名词就用复数；sh 结尾的名词加 es",
+            "w": [
+              [
+                "dish",
+                "n.",
+                "菜肴；一道菜（复数 dishes）"
+              ],
+              [
+                "look",
+                "v.",
+                "看起来"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -4556,7 +4997,49 @@ window.JINAN_PAPERS.push({
               "kind adj. 和蔼的；善良的"
             ]
           },
-          "stemZh": "我们的老师对我们既和善又______ (friend)。"
+          "stemZh": "我们的老师对我们既和善又______ (friend)。",
+          "sit": {
+            "fill": "friendly",
+            "en": "Our teachers are kind and friendly to us.",
+            "zh": "我们的老师对我们既和善又友好。",
+            "ask": "空格前面是 are kind and（和善又……），这里缺的是老师们还怎么样。kind（和善的）是形容词（说人怎么样的词），and 前后要用同一类词，所以空格也填形容词。\n提示词 friend 是“朋友”，是名词，直接填进去意思不对。\nfriend 后面加 ly，变成 friendly（友好的）。be friendly to 是“对……友好”，后面的 to us 正好对上。",
+            "parts": [
+              [
+                "Our teachers are",
+                "我们的老师",
+                "teacher 是“老师”，加 s 表示不止一位，所以用 are。"
+              ],
+              [
+                "kind and",
+                "既和善又",
+                "kind 在这里是“和善的”，不是“种类”。and 连接 kind 和 friendly 两个形容词。"
+              ],
+              [
+                "friendly",
+                "友好",
+                "friendly 是“友好的”，由 friend（朋友）加 ly 变来。它是形容词，可以放在 are 后面。"
+              ],
+              [
+                "to us",
+                "对我们",
+                "be kind to 是“对……和善”，be friendly to 是“对……友好”，to 后面用 us，不用 we。"
+              ]
+            ],
+            "e": "不要填 friends。are kind and friends 前后不搭，and 前面是形容词，后面也要用形容词。注意 friendly 虽然用 ly 结尾，意思却是“友好的”，是形容词。",
+            "k": "对某人友好：be friendly to + 人",
+            "w": [
+              [
+                "friendly",
+                "adj.",
+                "友好的"
+              ],
+              [
+                "be friendly to",
+                "phr.",
+                "对……友好"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

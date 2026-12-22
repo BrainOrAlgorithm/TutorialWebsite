@@ -3726,7 +3726,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "不定冠词 · 固定短语 take a shower（洗淋浴）",
           "analysis": "无提示词考查冠词。固定短语 **take a shower** 意为“洗淋浴”（七上 Unit 6 核心日常作息词块），shower 以辅音音素开头，故填不定冠词 **a**。",
-          "stemZh": "我妈妈每天早饭前冲______澡。"
+          "stemZh": "我妈妈每天早饭前冲______澡。",
+          "sit": {
+            "fill": "a",
+            "en": "My mother takes a shower before breakfast every day.",
+            "zh": "我妈妈每天早饭前冲个澡。",
+            "ask": "空格后面是 shower（淋浴），这是一个名词，也就是东西或事情的名字。这里说冲一次澡，shower 前面缺一个表示“一个、一次”的词。\ntake a shower 是固定搭配，意思是“冲澡”，中间就用 a。\nshower 开头的读音不是元音（a、e、i、o、u 常发的那类音），所以用 a，不用 an。",
+            "parts": [
+              [
+                "My mother",
+                "我妈妈",
+                "my 是“我的”，mother 是“妈妈”。"
+              ],
+              [
+                "takes",
+                "冲",
+                "原形是 take，和后面的 a shower 连用时，意思是“冲（澡）”。every day（每天）说明是平常的习惯，用一般现在时。主语 My mother 只有一个人，所以 take 后面要加 s。"
+              ],
+              [
+                "a",
+                "个",
+                "a 是“一个”，这里表示冲一次澡。整个搭配是 take a shower（冲澡）。"
+              ],
+              [
+                "shower",
+                "澡",
+                "shower 是“淋浴”，和前面的 take a 合起来就是“冲澡”。"
+              ],
+              [
+                "before breakfast every day",
+                "每天早饭前",
+                "before 是“在……之前”，breakfast 是“早饭”，前面不加 the。every day 是“每天”，放在句子最后。"
+              ]
+            ],
+            "e": "常见的错有两个：填 an；填 the。shower 开头不是元音，不能用 an。“冲个澡”的搭配是 take a shower，中间不用 the。",
+            "k": "冲澡：take a shower",
+            "w": [
+              [
+                "a",
+                "art.",
+                "一个；一次"
+              ],
+              [
+                "take a shower",
+                "phr.",
+                "冲澡；洗淋浴"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -3738,7 +3785,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "名词复数 · 基数词 two 后接可数名词复数",
           "analysis": "空前有基数词 **two**（两个），可数名词 `egg` 须用复数形式，直接加 -s 变为 **eggs**。",
-          "stemZh": "每天早上，我爸爸给我准备两个______ (egg)。"
+          "stemZh": "每天早上，我爸爸给我准备两个______ (egg)。",
+          "sit": {
+            "fill": "eggs",
+            "en": "Every morning, my father prepares two eggs for me.",
+            "zh": "每天早上，我爸爸给我准备两个鸡蛋。",
+            "ask": "空格前面是 two（两个），后面要接东西的名字。提示词 egg 是“鸡蛋”，意思正好。\n两个鸡蛋，不止一个，所以要用复数，也就是表示不止一个的形式。\negg 变复数，直接在后面加 s，写成 eggs。",
+            "parts": [
+              [
+                "Every morning",
+                "每天早上",
+                "every 是“每一个”，morning 是“早上”。every 后面的名词不加 s。"
+              ],
+              [
+                "my father",
+                "我爸爸",
+                "my 是“我的”，father 是“爸爸”。"
+              ],
+              [
+                "prepares two",
+                "准备两个",
+                "prepare 是“准备”。每天早上都这样，用一般现在时。my father 只有一个人，所以 prepare 后面加 s。two 是“两个”。"
+              ],
+              [
+                "eggs",
+                "鸡蛋",
+                "egg 是“鸡蛋”。前面有 two（两个），所以加 s，写成 eggs。"
+              ],
+              [
+                "for me",
+                "给我",
+                "prepare … for … 是“为……准备……”。for 后面用 me（我），不用 I。"
+              ]
+            ],
+            "e": "不要照抄 egg。中文说“两个鸡蛋”，“鸡蛋”两个字不变；英文前面有 two，egg 后面一定要加 s。",
+            "k": "two 或更大的数 + 名词复数（多数名词加 s）",
+            "w": [
+              [
+                "egg",
+                "n.",
+                "鸡蛋"
+              ],
+              [
+                "prepare",
+                "v.",
+                "准备"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -3750,7 +3844,49 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "词性转换 · 动词变职业名词（sing → singer）",
           "analysis": "空前为不定冠词 **a**，表示 Tom 长大后想成为一名“歌手”，应将动词 `sing` 加后缀 `-er` 变为表示职业的单数可数名词 **singer**。",
-          "stemZh": "Tom 长大后想当一名______ (sing)。"
+          "stemZh": "Tom 长大后想当一名______ (sing)。",
+          "sit": {
+            "fill": "singer",
+            "en": "Tom wants to be a singer when he grows up.",
+            "zh": "Tom 长大后想当一名歌手。",
+            "ask": "空格前面是 wants to be a（想当一名），后面要接一种人，说明 Tom 想当什么。\n提示词 sing 是“唱歌”，是一个动作。唱歌的人就是“歌手”。\n在 sing 后面加 er，变成 singer（歌手）。前面有 a，说的是一名，所以 singer 后面不加 s。",
+            "parts": [
+              [
+                "Tom",
+                "Tom",
+                "Tom 是人名，不用翻译。"
+              ],
+              [
+                "wants to be a",
+                "想当一名",
+                "want to 是“想要”，后面的动词用原形，也就是没有变化的样子，所以是 be。be 在这里是“当、成为”。Tom 只有一个人，所以 want 加 s。"
+              ],
+              [
+                "singer",
+                "歌手",
+                "sing（唱歌）后面加 er，变成“唱歌的人”。"
+              ],
+              [
+                "when he grows up",
+                "长大后",
+                "when 是“当……的时候”，he（他）指 Tom。grow up 是“长大”，he 只有一个人，所以写成 grows up。"
+              ]
+            ],
+            "e": "不要填 sing，也不要填 singing。a 后面要接一种人，sing 是动作，singing 是“唱歌”这件事，都不是人。",
+            "k": "want to be a + 做这件事的人",
+            "w": [
+              [
+                "singer",
+                "n.",
+                "歌手"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -3762,7 +3898,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "时间介词 · 具体时刻点前用 at",
           "analysis": "无提示词考查时间介词。`7:00` 为具体时刻点，英语中具体点钟前固定用介词 **at**（at 7:00）。",
-          "stemZh": "他每天______ 7:00 刷牙。"
+          "stemZh": "他每天______ 7:00 刷牙。",
+          "sit": {
+            "fill": "at",
+            "en": "He brushes his teeth at 7:00 every day.",
+            "zh": "他每天在 7:00 刷牙。",
+            "ask": "空格后面是 7:00，是一个几点钟的时间。空格要填一个词，把“刷牙”和这个时间连起来。\n说“在几点”，前面用 at。in 用在月份、年份前面，on 用在某一天前面，都不能放在几点前面。\nat 没有别的形式，直接填。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，指说到的那个男孩或男人。"
+              ],
+              [
+                "brushes his teeth",
+                "刷牙",
+                "brush 是“刷”。主语 He 只有一个人，动词要变；brush 以 sh 结尾，要加 es。teeth 是 tooth（牙齿）的复数，表示不止一颗牙。"
+              ],
+              [
+                "at",
+                "在",
+                "at 放在几点前面，表示“在几点”。"
+              ],
+              [
+                "7:00",
+                "7:00",
+                "7:00 是“7 点”，也可以读作 seven o'clock。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，说明这是平常的习惯，用一般现在时。"
+              ]
+            ],
+            "e": "不要填 in 或 on。in 用在 in the morning（在早上）里，on 用在 on Monday（在星期一）里，说“在几点”只用 at。",
+            "k": "在几点：at + 几点",
+            "w": [
+              [
+                "at",
+                "prep.",
+                "在（几点）"
+              ],
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -3774,7 +3957,44 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "主谓一致 · 单数主语配一般现在时 be 动词 is",
           "analysis": "主语 **The English book** 为第三人称单数，陈述物品价格用一般现在时，故 be 动词填 **is**。",
-          "stemZh": "这本英语书______ (be) 30 元。"
+          "stemZh": "这本英语书______ (be) 30 元。",
+          "sit": {
+            "fill": "is",
+            "en": "The English book is 30 yuan.",
+            "zh": "这本英语书是 30 元。",
+            "ask": "空格前面是 The English book（这本英语书），后面是 30 yuan（30 元），中间缺一个“是”。提示词 be 就是“是”。\n句子说的是书现在的价钱，用一般现在时，be 要从 am、is、are 里选。\nbook 后面没有 s，只有一本书，所以用 is。",
+            "parts": [
+              [
+                "The English book",
+                "这本英语书",
+                "English 是“英语的”，第一个字母大写。book 是“书”，没有加 s，说明只有一本。"
+              ],
+              [
+                "is",
+                "是",
+                "be 的一种形式。主语是一本书，用 is。说一样东西的价钱，用“这样东西 + is + 多少钱”。"
+              ],
+              [
+                "30 yuan",
+                "30 元",
+                "yuan 是“元”。不管多少元，yuan 后面都不加 s。"
+              ]
+            ],
+            "e": "不要看到 30 就填 are。用 is 还是 are，要看前面的主语。主语是一本书，不是 30 元。",
+            "k": "说价钱：一样东西 + is + 多少钱",
+            "w": [
+              [
+                "be",
+                "v.",
+                "是（am、is、are 的原形）"
+              ],
+              [
+                "yuan",
+                "n.",
+                "元（后面不加 s）"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -3786,7 +4006,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "代词变形 · 形容词性物主代词修饰名词（make good use of one's time）",
           "analysis": "空格后为名词 `time`，需填入形容词性物主代词作定语，构成固定短语 `make good use of one's time`（充分利用某人的时间），故人称代词主格 `she` 变为 **her**。",
-          "stemZh": "Lisa 是怎样好好利用______ (she) 时间的？"
+          "stemZh": "Lisa 是怎样好好利用______ (she) 时间的？",
+          "sit": {
+            "fill": "her",
+            "en": "How does Lisa make good use of her time?",
+            "zh": "Lisa 是怎样好好利用她的时间的？",
+            "ask": "空格后面是 time（时间），是东西的名字。空格要说明这是谁的时间。\n提示词 she 是“她”，指 Lisa。这里要说“她的”，所以不能直接用 she。\nshe（她）变成 her（她的），后面才能接 time。",
+            "parts": [
+              [
+                "How does",
+                "怎样",
+                "how 是“怎样”，问用什么办法。Lisa 只有一个人，问句里用 does 帮忙。"
+              ],
+              [
+                "Lisa",
+                "Lisa",
+                "Lisa 是人名，不用翻译。"
+              ],
+              [
+                "make good use of",
+                "好好利用",
+                "make good use of 是固定搭配，意思是“好好利用”。前面有 does，所以 make 用原形，也就是没有变化的样子，不加 s。"
+              ],
+              [
+                "her",
+                "她的",
+                "her 是“她的”，指 Lisa 的。后面要接东西的名字。"
+              ],
+              [
+                "time",
+                "时间",
+                "time 是“时间”，这个意思不能一个一个数，后面不加 s。"
+              ]
+            ],
+            "e": "不要填 she，也不要填 hers。she 是“她”，不能表示“她的”。hers 是“她的东西”，后面不能再接 time。",
+            "k": "her（她的）+ 东西的名字",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她的"
+              ],
+              [
+                "make good use of",
+                "phr.",
+                "好好利用"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -3798,7 +4065,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "词性转换 · 形容词变名词（high → height，七上 Unit 7 核心词）",
           "analysis": "空处位于 `the ... of` 所有格结构中作主语，意为“它的**高度**是 3462 米”，须将形容词 `high` 变为名词 **height**（注意拼写：h-e-i-g-h-t）。",
-          "stemZh": "这座山很高。而且它的______ (high) 是 3462 米。"
+          "stemZh": "这座山很高。而且它的______ (high) 是 3462 米。",
+          "sit": {
+            "fill": "height",
+            "en": "The mountain is high. And the height of it is 3462 meters.",
+            "zh": "这座山很高。而且它的高度是 3462 米。",
+            "ask": "空格前面是 the，后面是 of it（它的），中间缺的是一样东西的名字：它的什么是 3462 米。\n3462 米说的是山有多高，所以这里要填“高度”。\n提示词 high 是“高的”，用来说山怎么样。变成名词“高度”，要写成 height。",
+            "parts": [
+              [
+                "The mountain is high.",
+                "这座山很高",
+                "mountain 是“山”，high 是“高的”。第一句用 high，说的是山怎么样。"
+              ],
+              [
+                "And the",
+                "而且",
+                "And 是“而且”。the 后面接东西的名字。"
+              ],
+              [
+                "height",
+                "高度",
+                "high（高的）变成名词就是 height（高度）。拼写要记牢：h-e-i-g-h-t。"
+              ],
+              [
+                "of it",
+                "它的",
+                "of 是“……的”，it（它）指上一句的 the mountain（这座山）。"
+              ],
+              [
+                "is 3462 meters",
+                "是 3462 米",
+                "主语 height 只有一个，所以用 is。meter 是“米”，不止一米，后面加 s。"
+              ]
+            ],
+            "e": "不要照抄 high，也不要写成 hight。the 和 of 中间要填东西的名字；height 里面有字母 e，最后是 t。",
+            "k": "the height of + 某物：某物的高度",
+            "w": [
+              [
+                "height",
+                "n.",
+                "高度"
+              ],
+              [
+                "high",
+                "adj.",
+                "高的"
+              ]
+            ]
+          }
         },
         {
           "id": "73",
@@ -3810,7 +4124,49 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "情态动词用法 · can 后接动词原形",
           "analysis": "空格前有情态动词 **can**，情态动词后必须接动词原形，故填 **open**（人教版七上 Unit 5 原句：`Books can open your mind and make you think.`）。",
-          "stemZh": "书能______ (open) 你的头脑，让你思考。"
+          "stemZh": "书能______ (open) 你的头脑，让你思考。",
+          "sit": {
+            "fill": "open",
+            "en": "Books can open your mind and make you think.",
+            "zh": "书能打开你的头脑，让你思考。",
+            "ask": "空格前面是 can（能），后面是 your mind（你的头脑）。这里缺一个动作：书能对你的头脑做什么。\n提示词 open 是“打开”，“打开你的头脑”意思正好。\ncan 后面的动词要用原形，也就是没有变化的样子，所以 open 不用变。",
+            "parts": [
+              [
+                "Books can",
+                "书能",
+                "book 是“书”，加 s 表示不止一本，这里泛指各种书。can 是“能”。"
+              ],
+              [
+                "open",
+                "打开",
+                "open 是“打开”。前面有 can，所以用原形，不加 s，也不加 to。"
+              ],
+              [
+                "your mind",
+                "你的头脑",
+                "mind 是“头脑、思想”。open your mind 就是让你想得更开、更多。"
+              ],
+              [
+                "and make you think",
+                "让你思考",
+                "and 连接 open 和 make 两个动作，make 也跟在 can 后面，所以也用原形。make 某人 + 动词原形，是“让某人做某事”，所以 think（思考）前面不加 to。"
+              ]
+            ],
+            "e": "不要填 opens 或 to open。看到 can，后面的动词就用原形，不加 s，也不加 to。",
+            "k": "can + 动词原形",
+            "w": [
+              [
+                "open",
+                "v.",
+                "打开"
+              ],
+              [
+                "mind",
+                "n.",
+                "头脑；思想"
+              ]
+            ]
+          }
         },
         {
           "id": "74",
@@ -3822,7 +4178,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "介词搭配 · with 表示“和……一起”（play tennis with sb.）",
           "analysis": "无提示词考查介词。句意为“Tina 放学后经常**和**她的朋友一起打网球”，表示“和某人一起”用介词 **with**。",
-          "stemZh": "Tina 放学后经常______她的朋友打网球。"
+          "stemZh": "Tina 放学后经常______她的朋友打网球。",
+          "sit": {
+            "fill": "with",
+            "en": "Tina often plays tennis with her friend after school.",
+            "zh": "放学后，Tina 经常和她的朋友打网球。",
+            "ask": "空格前面的 Tina often plays tennis（Tina 经常打网球）已经是一句完整的话，后面又多了一个人：her friend（她的朋友）。\n空格要说明 Tina 是和谁一起打的，“和……一起”用 with。\nwith 没有别的形式，直接填。",
+            "parts": [
+              [
+                "Tina often",
+                "Tina 经常",
+                "Tina 是人名。often 是“经常”，放在动词 plays 前面。"
+              ],
+              [
+                "plays tennis",
+                "打网球",
+                "play tennis 是“打网球”，球类名称前面不加 the。often 说明是平常的习惯，用一般现在时。Tina 只有一个人，所以 play 加 s。"
+              ],
+              [
+                "with",
+                "和",
+                "with 是“和……一起”，后面接人。"
+              ],
+              [
+                "her friend",
+                "她的朋友",
+                "her 是“她的”，指 Tina 的。friend 是“朋友”。"
+              ],
+              [
+                "after school",
+                "放学后",
+                "after 是“在……之后”，after school 是“放学后”，school 前面不加 the。"
+              ]
+            ],
+            "e": "不要填 and。and 也能译成“和”，但它前后要连接同一类的东西，比如 Tina and her friend（Tina 和她的朋友），前后都是人。这里空格前面是 tennis（网球），填 and 就成了“打网球和她的朋友”，意思不通。",
+            "k": "做某事 + with + 人：和某人一起做某事",
+            "w": [
+              [
+                "with",
+                "prep.",
+                "和……一起"
+              ],
+              [
+                "after school",
+                "phr.",
+                "放学后"
+              ]
+            ]
+          }
         },
         {
           "id": "75",
@@ -3835,7 +4238,55 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "序数词 · 英语日期表达（the seventh of November）",
           "analysis": "英语中表示几月几日须用序数词，`the + 序数词 + of + 月份`（11月7日），故将基数词 `seven` 变为序数词 **seventh**（或写作 7th）。",
-          "stemZh": "Lisa 的生日在 11 月______ (seven)。"
+          "stemZh": "Lisa 的生日在 11 月______ (seven)。",
+          "sit": {
+            "fill": "seventh",
+            "en": "Lisa's birthday is on the seventh of November.",
+            "zh": "Lisa 的生日在 11 月 7 日。",
+            "ask": "空格前面是 on the，后面是 of November（11 月的），说的是 11 月里的哪一天。\n英语说几月几日，用的是“第几”。7 日就是 11 月的第七天，所以要说“第七”。\n提示词 seven 是“七”，后面加 th，变成 seventh（第七）。",
+            "parts": [
+              [
+                "Lisa's birthday",
+                "Lisa 的生日",
+                "Lisa 后面加 's，表示“Lisa 的”。birthday 是“生日”。"
+              ],
+              [
+                "is on the",
+                "在",
+                "说在某一天，前面用 on。“第几”前面要加 the。"
+              ],
+              [
+                "seventh",
+                "7 日",
+                "seven（七）加 th，变成 seventh（第七）。这里指这个月的第七天，就是 7 日。"
+              ],
+              [
+                "of November",
+                "11 月",
+                "of 是“……的”。November 是“11 月”，月份的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "7th",
+                "7th 是 seventh 的简写，意思一样"
+              ]
+            ],
+            "e": "不要照抄 seven。seven 是数量“七”，说几月几日要用“第几”，写成 seventh。",
+            "k": "几月几日：on the + 第几 + of + 月份",
+            "w": [
+              [
+                "seventh",
+                "num.",
+                "第七"
+              ],
+              [
+                "November",
+                "n.",
+                "11 月"
+              ]
+            ]
+          }
         },
         {
           "id": "76",
@@ -3847,7 +4298,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "一般现在时 · 第三人称单数主谓一致（every day + Tom → plays）",
           "analysis": "时间状语 **every day**（每天）标志一般现在时；主语 **Tom** 为第三人称单数，故动词 `play` 加 -s 变为 **plays**。",
-          "stemZh": "Tom 每天在学校______ (play) 足球。"
+          "stemZh": "Tom 每天在学校______ (play) 足球。",
+          "sit": {
+            "fill": "plays",
+            "en": "Tom plays football at school every day.",
+            "zh": "Tom 每天在学校踢足球。",
+            "ask": "空格前面是 Tom，后面是 football（足球），中间缺一个动作。提示词 play 接球类，就是“踢、打”。\n句子最后有 every day（每天），说的是平常的习惯，所以用一般现在时。\n主语 Tom 只有一个人，所以 play 后面要加 s，写成 plays。",
+            "parts": [
+              [
+                "Tom",
+                "Tom",
+                "Tom 是人名，不用翻译。"
+              ],
+              [
+                "plays",
+                "踢",
+                "原形是 play。Tom 只有一个人，又是每天都做的事，所以加 s。"
+              ],
+              [
+                "football",
+                "足球",
+                "football 是“足球”。play football 是“踢足球”，球类名称前面不加 the。"
+              ],
+              [
+                "at school",
+                "在学校",
+                "at school 是“在学校”，school 前面不加 the。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every 是“每一个”，day 是“天”，合起来是“每天”。分开写成两个词。"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 play；把 y 变成 ies，写成 plaies。play 的 y 前面是 a，直接加 s。",
+            "k": "he、she 或一个人的名字 + 动词加 s + every day：某人每天做某事",
+            "w": [
+              [
+                "play",
+                "v.",
+                "踢、打（球）；玩"
+              ],
+              [
+                "every day",
+                "phr.",
+                "每天"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -3859,7 +4357,49 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "非谓语动词 · 固定句型 It's a great idea to do sth.",
           "analysis": "固定句型 **It's a great idea to do sth.** 意为“做某事是个好主意”（It 为形式主语，真正主语为后面的动词不定式，人教版七上 Unit 7 核心原句），故填 **to plant**。",
-          "stemZh": "为你的生日______ (plant) 一棵树是个很棒的主意！"
+          "stemZh": "为你的生日______ (plant) 一棵树是个很棒的主意！",
+          "sit": {
+            "fill": "to plant",
+            "en": "It's a great idea to plant a tree for your birthday!",
+            "zh": "为你的生日种一棵树是个很棒的主意！",
+            "ask": "空格前面的 It's a great idea 是“是个很棒的主意”，从空格开始，要说清楚这个主意是做什么。\n提示词 plant 是“种”，和后面的 a tree（一棵树）合起来是“种一棵树”。\n句子的结构是 It's a great idea to do something（做某事是个好主意），所以 plant 前面要加 to，plant 用原形，也就是没有变化的样子。",
+            "parts": [
+              [
+                "It's a great idea",
+                "是个很棒的主意",
+                "It's 是 It is 的缩写。It（它）指后面说的那件事：为生日种一棵树。great 是“很棒的”，idea 是“主意”。"
+              ],
+              [
+                "to plant",
+                "种",
+                "plant 是“种”。前面是 It's a great idea，后面接做的事，要用 to + 动词原形。"
+              ],
+              [
+                "a tree",
+                "一棵树",
+                "tree 是“树”，只有一棵，前面加 a。"
+              ],
+              [
+                "for your birthday",
+                "为你的生日",
+                "for 是“为了”，birthday 是“生日”。"
+              ]
+            ],
+            "e": "不要只填 plant。It's a great idea（是个很棒的主意）后面接要做的事，动词前面的 to 不能漏。也不要填 to planting，to 后面用原形 plant。",
+            "k": "It's a great idea to + 动词原形：做某事是个好主意",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "idea",
+                "n.",
+                "主意；想法"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -3871,7 +4411,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "词性转换 · 名词变形容词（day → daily 每日的；日常的）",
           "analysis": "空格修饰后面的名词 `plan`，意为“制定一个**每日**学习计划”，应将名词 `day` 改为形容词 **daily**（改 y 为 i 再加 ly，七上 Unit 6 核心词 `daily routine / daily plan`）。",
-          "stemZh": "你需要为你的英语学习制订一份______ (day) 计划。"
+          "stemZh": "你需要为你的英语学习制订一份______ (day) 计划。",
+          "sit": {
+            "fill": "daily",
+            "en": "You need to make a daily plan for your English study.",
+            "zh": "你需要为你的英语学习制订一份每日计划。",
+            "ask": "空格前面是 a，后面是 plan（计划）。a … plan 已经是“一份计划”，空格要说明是什么样的计划。\n提示词 day 是“天”，是名词。放在 plan 前面说明“每天的”，要用形容词，也就是用来说明东西怎么样的词。\nday 变成 daily（每日的）：把 y 改成 i，再加 ly。",
+            "parts": [
+              [
+                "You need to",
+                "你需要",
+                "need to 是“需要”，后面接动词原形，也就是没有变化的样子。"
+              ],
+              [
+                "make a",
+                "制订一份",
+                "make 是“做”，make a plan 是固定搭配，意思是“制订计划”。"
+              ],
+              [
+                "daily",
+                "每日",
+                "day（天）变成 daily（每日的），放在 plan 前面，说明是每天的计划。"
+              ],
+              [
+                "plan",
+                "计划",
+                "plan 是“计划”，前面有 a，只有一份，不加 s。"
+              ],
+              [
+                "for your English study",
+                "为你的英语学习",
+                "for 是“为了”，study 在这里是名词“学习”。English 第一个字母大写。"
+              ]
+            ],
+            "e": "不要写成 dayly。day 变成 daily 时，要先把 y 改成 i，再加 ly。也不要照抄 day。",
+            "k": "daily + 名词：每日的……",
+            "w": [
+              [
+                "daily",
+                "adj.",
+                "每日的；日常的"
+              ],
+              [
+                "make a plan",
+                "phr.",
+                "制订计划"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -3883,7 +4470,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "祈使句 · Let's 后并列动词均用原形（go and have）",
           "analysis": "固定句型 **Let's do sth.** 后接动词原形；并列连词 `and` 连接 `go` 与空处动词，故须将第三人称单数 `has` 还原为动词原形 **have**（`have a look at` 看一看）。",
-          "stemZh": "我们去______ (has) 看一看它吧。"
+          "stemZh": "我们去______ (has) 看一看它吧。",
+          "sit": {
+            "fill": "have",
+            "en": "Let's go and have a look at it.",
+            "zh": "我们去看一看它吧。",
+            "ask": "空格后面是 a look at it。have a look at 是固定搭配，意思是“看一看”，空格正好是里面的 have。\n句子开头是 Let's（让我们），后面的动词要用原形，也就是没有变化的样子，比如 go（去）。\nand 连接 go 和空格里的动词，两个动词都跟在 Let's 后面，所以 has 要变回原形 have。",
+            "parts": [
+              [
+                "Let's",
+                "我们",
+                "Let's 是 Let us 的缩写，意思是“让我们……吧”，用来提议一起做某事。"
+              ],
+              [
+                "go and",
+                "去",
+                "go 是“去”，前面有 Let's，所以用原形。and 连接 go 和 have 两个动作。"
+              ],
+              [
+                "have",
+                "",
+                "have 和后面的 a look at 合起来才是“看一看”，所以中文里没有单独的字。它跟在 Let's 后面，用原形，不用 has。"
+              ],
+              [
+                "a look at",
+                "看一看",
+                "look 在这里是名词，a look 是“看一下”。at 后面接看的东西，at 不能漏。"
+              ],
+              [
+                "it",
+                "它",
+                "it（它）指说话的两个人正说到的那样东西。"
+              ]
+            ],
+            "e": "不要照抄 has。has 用在主语是 he（他）、she（她）、it（它）或一个人的名字时，比如 He has（他有）。Let's 后面的动词都用原形。",
+            "k": "Let's + 动词原形 + and + 动词原形",
+            "w": [
+              [
+                "have a look at",
+                "phr.",
+                "看一看"
+              ],
+              [
+                "have",
+                "v.",
+                "有；这里和 a look 连用，表示“看一看”"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -3895,7 +4529,54 @@ window.JINAN_PAPERS.push({
           "score": 1,
           "keyPoint": "连词辨析 · 因果关系（前果后因用 because）",
           "analysis": "无提示词考查连词。前句“Lisa 喜欢穿红裙子”是结果，后句“她认为红色是好运的象征”是原因，前果后因应用从属连词 **because**（因为）引导原因状语从句。",
-          "stemZh": "Lisa 喜欢穿红色的连衣裙，______她认为它是好运的象征。"
+          "stemZh": "Lisa 喜欢穿红色的连衣裙，______她认为它是好运的象征。",
+          "sit": {
+            "fill": "because",
+            "en": "Lisa likes to wear red dresses because she thinks it is a symbol of good luck.",
+            "zh": "Lisa 喜欢穿红色的连衣裙，因为她认为它是好运的象征。",
+            "ask": "空格前面是一句完整的话：Lisa 喜欢穿红色的连衣裙。后面也是一句完整的话：她认为它是好运的象征。空格要填一个词，把两句连起来。\n后一句说的是她为什么喜欢，是原因。前面说结果，后面说原因，用 because（因为）。\nso 是“所以”，后面要接结果，放在这里意思就反了。",
+            "parts": [
+              [
+                "Lisa likes to wear",
+                "Lisa 喜欢穿",
+                "like to 是“喜欢”，后面接动词原形，也就是没有变化的样子。wear 是“穿”。Lisa 只有一个人，所以 like 加 s。"
+              ],
+              [
+                "red dresses",
+                "红色的连衣裙",
+                "dress 是“连衣裙”，以 s 结尾，表示不止一条时加 es。"
+              ],
+              [
+                "because",
+                "因为",
+                "because 是“因为”，后面接原因，是一句完整的话。"
+              ],
+              [
+                "she thinks it is",
+                "她认为它是",
+                "she（她）指 Lisa。think 是“认为”，she 只有一个人，所以加 s。it（它）指前面说的红色。"
+              ],
+              [
+                "a symbol of good luck",
+                "好运的象征",
+                "symbol 是“象征”，good luck 是“好运”。a symbol of 是固定搭配，意思是“……的象征”。"
+              ]
+            ],
+            "e": "不要填 so。so 后面接结果，because 后面接原因。拼写也容易错，because 中间是 cau，不要写成 becouse。",
+            "k": "结果 + because + 原因",
+            "w": [
+              [
+                "because",
+                "conj.",
+                "因为"
+              ],
+              [
+                "symbol",
+                "n.",
+                "象征"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -3936,7 +4617,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "keyPoint": "汉译英 · 情态动词 Can 一般疑问句 + 球类零冠词",
-          "analysis": "询问能力“你会……吗？”用情态动词 **Can you ...?**；“打乒乓球”为 `play table tennis` 或 `play ping-pong`（注意球类运动前不加冠词 the）。完整句子：**Can you play table tennis?**（写 `Can you play ping-pong?` 亦完全正确）。"
+          "analysis": "询问能力“你会……吗？”用情态动词 **Can you ...?**；“打乒乓球”为 `play table tennis` 或 `play ping-pong`（注意球类运动前不加冠词 the）。完整句子：**Can you play table tennis?**（写 `Can you play ping-pong?` 亦完全正确）。",
+          "sit": {
+            "en": "Can you play table tennis?",
+            "zh": "你会打乒乓球吗？",
+            "ask": "谁：你。做什么：打乒乓球。\n“会”说的是有没有这个本领，用 can（会、能）。\n中文最后有“吗”，是问句，把 Can 放到最前面。说现在会不会，用一般现在时。",
+            "parts": [
+              [
+                "Can you",
+                "你会",
+                "can 是“会、能”。平常说 You can（你会），变成问句时把 Can 放到 you 前面。"
+              ],
+              [
+                "play",
+                "打",
+                "play 后面接球类，是“打、踢”。前面有 can，所以用原形，也就是没有变化的样子。"
+              ],
+              [
+                "table tennis",
+                "乒乓球",
+                "table 是“桌子”，tennis 是“网球”，合起来是“乒乓球”。球类名称前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you play ping-pong?",
+                "ping-pong 也是“乒乓球”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Do you can play table tennis?，有了 can 就不能再用 do；写成 play the table tennis，球类前面不加 the。",
+            "k": "问会不会：Can you + 动词原形 …?",
+            "w": [
+              [
+                "table tennis",
+                "n.",
+                "乒乓球"
+              ],
+              [
+                "can",
+                "v.",
+                "会；能"
+              ]
+            ]
+          }
         },
         {
           "id": "82",
@@ -3944,11 +4667,60 @@ window.JINAN_PAPERS.push({
           "answer": "My favorite subject is English.",
           "accept": [
             "My favorite subject is English.",
-            "My favourite subject is English."
+            "My favourite subject is English.",
+            "English is my favorite subject.",
+            "English is my favourite subject."
           ],
           "score": 2,
           "keyPoint": "汉译英 · My favourite/favorite subject is ...（七上 Unit 4 核心句型）",
-          "analysis": "“我最喜欢的科目”为 `My favorite/favourite subject`（单数），系动词用 `is`，“英语”为专有名词 `English`（首字母必须大写）。完整句子：**My favorite subject is English.**（英式拼写 `favourite` 同样满分）。"
+          "analysis": "“我最喜欢的科目”为 `My favorite/favourite subject`（单数），系动词用 `is`，“英语”为专有名词 `English`（首字母必须大写）。完整句子：**My favorite subject is English.**（英式拼写 `favourite` 同样满分）。",
+          "sit": {
+            "en": "My favorite subject is English.",
+            "zh": "我最喜欢的科目是英语。",
+            "ask": "先找出主语：不是“我”，是“我最喜欢的科目”。后面说它是什么：是英语。\n说的是现在的情况，用一般现在时。\n科目只有一个，“是”用 is。",
+            "parts": [
+              [
+                "My favorite",
+                "我最喜欢的",
+                "my 是“我的”，favorite 是“最喜欢的”。“最”的意思已经在 favorite 里了，不用再加别的词。"
+              ],
+              [
+                "subject",
+                "科目",
+                "subject 是“科目”。这里只说一门，不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 My favorite subject 只有一个，所以用 is。"
+              ],
+              [
+                "English",
+                "英语",
+                "English 是“英语”，第一个字母一定要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "My favourite subject is English.",
+                "favourite 是英式拼写，比 favorite 多一个 u，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I favorite subject，“我最喜欢的”要用 My；写成 english，第一个字母没有大写。",
+            "k": "My favorite + 一类东西 + is + 名称",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "subject",
+                "n.",
+                "科目"
+              ]
+            ]
+          }
         },
         {
           "id": "83",
@@ -3956,11 +4728,59 @@ window.JINAN_PAPERS.push({
           "answer": "I live with my parents.",
           "accept": [
             "I live with my parents.",
-            "I live together with my parents."
+            "I live together with my parents.",
+            "My parents and I live together."
           ],
           "score": 2,
           "keyPoint": "汉译英 · 固定搭配 live with sb.（与某人同住）",
-          "analysis": "“和某人住在一起”用固定短语 **live with sb.**（切勿受中文影响写出 `I and my parents live together` 的中式语序），“父母”为复数 `parents`。完整句子：**I live with my parents.**"
+          "analysis": "“和某人住在一起”用固定短语 **live with sb.**（切勿受中文影响写出 `I and my parents live together` 的中式语序），“父母”为复数 `parents`。完整句子：**I live with my parents.**",
+          "sit": {
+            "en": "I live with my parents.",
+            "zh": "我和我父母住在一起。",
+            "ask": "谁：我。做什么：住。和谁一起：我父母。\n英语的顺序和中文不同，先说“我住”，再说“和我父母一起”。\n说的是现在一直这样，用一般现在时。主语是 I（我），live 用原形，也就是没有变化的样子。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，放在句子开头，任何时候都大写。"
+              ],
+              [
+                "live",
+                "住在一起",
+                "live 是“住”。“一起”的意思由后面的 with 带出来。主语是 I，live 不加 s。"
+              ],
+              [
+                "with",
+                "和",
+                "with 是“和……一起”。live with 某人，就是“和某人住在一起”。"
+              ],
+              [
+                "my parents",
+                "我父母",
+                "parent 是“父亲或母亲”中的一位，说父母两个人要加 s，写成 parents。"
+              ]
+            ],
+            "also": [
+              [
+                "I live together with my parents.",
+                "多了 together（一起），意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：照中文的顺序写成 I with my parents live，动词 live 要紧跟在 I 后面；parents 忘了加 s，变成只有一位。",
+            "k": "和某人住在一起：live with + 人",
+            "w": [
+              [
+                "live with",
+                "phr.",
+                "和……住在一起"
+              ],
+              [
+                "parent",
+                "n.",
+                "父亲或母亲（父母两人用 parents）"
+              ]
+            ]
+          }
         },
         {
           "id": "84",
@@ -3971,11 +4791,54 @@ window.JINAN_PAPERS.push({
             "Have a good day!",
             "Have a great day!",
             "Have a happy day!",
-            "Have a nice day."
+            "Have a nice day.",
+            "Have a wonderful day!",
+            "I hope you have a nice day!"
           ],
           "score": 2,
           "keyPoint": "汉译英 · 高频祝福祈使句 Have a nice day!",
-          "analysis": "七上 Starter Unit 1 核心日常祝福交际语，用祈使句动词原形开头：**Have a nice day!**（亦可用 `Have a good / great day!`）。"
+          "analysis": "七上 Starter Unit 1 核心日常祝福交际语，用祈使句动词原形开头：**Have a nice day!**（亦可用 `Have a good / great day!`）。",
+          "sit": {
+            "en": "Have a nice day!",
+            "zh": "祝你有愉快的一天！",
+            "ask": "这是一句祝福的话，对着“你”说的。\n英语祝福时可以不说主语 you（你），直接用动词 Have 开头。\n像这样不说 you、直接用动词开头的句子，动词用原形，也就是没有变化的样子，所以是 Have，不是 Has。",
+            "parts": [
+              [
+                "Have",
+                "祝你有",
+                "have 是“有、度过”。Have a … day 直接用来祝福对方，“祝你”的意思就在里面，不用再写 wish（祝愿）。"
+              ],
+              [
+                "a nice day",
+                "愉快的一天",
+                "nice 是“愉快的、美好的”，day 是“一天”。只说一天，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Have a good day!",
+                "good 是“好的”，意思差不多"
+              ],
+              [
+                "Have a great day!",
+                "great 是“非常好的”，语气更强一点"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 Have nice day；写成 Has a nice day，用动词开头时要用原形 Have。",
+            "k": "祝福：Have a + 形容词 + day!",
+            "w": [
+              [
+                "nice",
+                "adj.",
+                "愉快的；美好的"
+              ],
+              [
+                "Have a nice day!",
+                "phr.",
+                "祝你有愉快的一天！"
+              ]
+            ]
+          }
         },
         {
           "id": "85",
@@ -3983,11 +4846,64 @@ window.JINAN_PAPERS.push({
           "answer": "What time do you usually get up?",
           "accept": [
             "What time do you usually get up?",
-            "When do you usually get up?"
+            "When do you usually get up?",
+            "At what time do you usually get up?"
           ],
           "score": 2,
           "keyPoint": "汉译英 · 询问具体时刻（What time do you usually...?）",
-          "analysis": "询问具体“几点”用 **What time**（比 When 更精准）；一般现在时实义动词 `get up`（起床）变疑问句借助助动词 `do`，频度副词 `usually` 放在主语 `you` 之后、动词 `get up` 之前。完整句子：**What time do you usually get up?**"
+          "analysis": "询问具体“几点”用 **What time**（比 When 更精准）；一般现在时实义动词 `get up`（起床）变疑问句借助助动词 `do`，频度副词 `usually` 放在主语 `you` 之后、动词 `get up` 之前。完整句子：**What time do you usually get up?**",
+          "sit": {
+            "en": "What time do you usually get up?",
+            "zh": "你通常几点起床？",
+            "ask": "谁：你。做什么：起床。问的是“几点”，所以用 What time 开头。\n“通常”说的是平常的习惯，用一般现在时。\n主语是 you（你），动词是 get up（起床），变成问句时要在 you 前面加 do。",
+            "parts": [
+              [
+                "What time",
+                "几点",
+                "what 是“什么”，time 是“时间”，合起来问“几点”，放在句子最前面。"
+              ],
+              [
+                "do you",
+                "你",
+                "get up 是一个动作，变成问句时用 do 帮忙。do 放在 you 前面，中文里不用说出来。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在 you 后面、动词 get up 前面。"
+              ],
+              [
+                "get up",
+                "起床",
+                "get up 是固定搭配，意思是“起床”。前面有 do，所以用原形，也就是没有变化的样子。"
+              ]
+            ],
+            "also": [
+              [
+                "When do you usually get up?",
+                "when 是“什么时候”，也可以用来问几点"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 do，写成 What time you usually get up?；把 do 写成 are，get up 是动作，问句用 do。",
+            "k": "问几点做某事：What time do you usually + 动词原形 …?",
+            "w": [
+              [
+                "what time",
+                "phr.",
+                "几点"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ],
+              [
+                "get up",
+                "phr.",
+                "起床"
+              ]
+            ]
+          }
         },
         {
           "id": "86",
@@ -3997,11 +4913,69 @@ window.JINAN_PAPERS.push({
             "Math is very useful in our life.",
             "Maths is very useful in our life.",
             "Math is very useful in our lives.",
-            "Maths is very useful in our lives."
+            "Maths is very useful in our lives.",
+            "Mathematics is very useful in our life.",
+            "Mathematics is very useful in our lives."
           ],
           "score": 2,
           "keyPoint": "汉译英 · 教材原句（Maths is very useful in our life.）",
-          "analysis": "人教版七上 Unit 4 重点原句：学科名词 `Math / Maths` 作主语视为单数，配系动词 `is`；“非常有用的”为 `very useful`，“在我们的生活中”为 `in our life`（或 `in our lives`）。完整句子：**Math is very useful in our life.**（英式拼写 `Maths` 同样满分）。"
+          "analysis": "人教版七上 Unit 4 重点原句：学科名词 `Math / Maths` 作主语视为单数，配系动词 `is`；“非常有用的”为 `very useful`，“在我们的生活中”为 `in our life`（或 `in our lives`）。完整句子：**Math is very useful in our life.**（英式拼写 `Maths` 同样满分）。",
+          "sit": {
+            "en": "Math is very useful in our life.",
+            "zh": "数学在我们的生活中是非常有用的。",
+            "ask": "先找出主语：数学。说它怎么样：非常有用。在哪方面：在我们的生活中。\n英语先说“数学是非常有用的”，再把“在我们的生活中”放到最后。\n说的是一直都对的事，用一般现在时。数学是一门科目，“是”用 is。",
+            "parts": [
+              [
+                "Math",
+                "数学",
+                "math 是“数学”，放在句子开头，第一个字母大写。"
+              ],
+              [
+                "is",
+                "是",
+                "数学是一门科目，只算一个，所以用 is。"
+              ],
+              [
+                "very useful",
+                "非常有用的",
+                "very 是“非常”。use 是“用处”，后面加 ful 变成 useful（有用的）。"
+              ],
+              [
+                "in our life",
+                "在我们的生活中",
+                "in 是“在……中”，our 是“我们的”，life 是“生活”。"
+              ]
+            ],
+            "also": [
+              [
+                "Maths is very useful in our life.",
+                "maths 是英式写法，虽然有 s，还是一门科目，后面用 is"
+              ],
+              [
+                "Math is very useful in our lives.",
+                "lives 是 life 的复数，表示我们每个人的生活"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 Math very useful；把 useful 写成 usefull，useful 的结尾只有一个 l。",
+            "k": "某事物 + is + very useful + in our life",
+            "w": [
+              [
+                "useful",
+                "adj.",
+                "有用的"
+              ],
+              [
+                "math",
+                "n.",
+                "数学"
+              ],
+              [
+                "life",
+                "n.",
+                "生活（复数是 lives）"
+              ]
+            ]
+          }
         },
         {
           "id": "87",
@@ -4011,11 +4985,54 @@ window.JINAN_PAPERS.push({
             "Join our cooking club!",
             "Join our cooking club.",
             "Come and join our cooking club!",
-            "Let's join our cooking club!"
+            "Let's join our cooking club!",
+            "Please join our cooking club!"
           ],
           "score": 2,
           "keyPoint": "汉译英 · 祈使句 + 动名词修饰社团名（cooking club）",
-          "analysis": "表示号召的祈使句直接用动词原形 **Join** 开头；“烹饪俱乐部”为七上 Unit 5 核心短语 **cooking club**（注意用动名词 cooking 修饰 club，切勿误写 cook club）。完整句子：**Join our cooking club!**"
+          "analysis": "表示号召的祈使句直接用动词原形 **Join** 开头；“烹饪俱乐部”为七上 Unit 5 核心短语 **cooking club**（注意用动名词 cooking 修饰 club，切勿误写 cook club）。完整句子：**Join our cooking club!**",
+          "sit": {
+            "en": "Join our cooking club!",
+            "zh": "加入我们的烹饪俱乐部吧！",
+            "ask": "这是叫别人来加入，对着“你”说的。做什么：加入。加入什么：我们的烹饪俱乐部。\n叫别人做某事，可以不说主语 you（你），直接用动词开头。\n像这样不说 you、直接用动词开头的句子，动词用原形，也就是没有变化的样子，所以是 Join。",
+            "parts": [
+              [
+                "Join",
+                "加入",
+                "join 是“加入”，后面直接接俱乐部，中间不加 in 或 to。"
+              ],
+              [
+                "our",
+                "我们的",
+                "our 是“我们的”，后面接东西的名字。"
+              ],
+              [
+                "cooking club",
+                "烹饪俱乐部",
+                "cook 是“做饭”，加 ing 变成 cooking，表示“做饭”这件事。club 是“俱乐部”。"
+              ]
+            ],
+            "also": [
+              [
+                "Come and join our cooking club!",
+                "多了 Come and（来），更像在招呼人"
+              ]
+            ],
+            "e": "常见的错有两个：写成 cook club，“烹饪俱乐部”要用 cooking；把 our（我们的）写成 us（我们），后面接 club 要用 our。",
+            "k": "叫人加入：Join our + 名称 + club!",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "cooking club",
+                "phr.",
+                "烹饪俱乐部"
+              ]
+            ]
+          }
         },
         {
           "id": "88",
@@ -4027,11 +5044,65 @@ window.JINAN_PAPERS.push({
             "I would like to sing a song for her.",
             "I'd like to sing a song for her.",
             "I would like to sing for her.",
-            "I'd like to sing for her."
+            "I'd like to sing for her.",
+            "I want to sing her a song.",
+            "I'd like to sing her a song.",
+            "I would like to sing her a song."
           ],
           "score": 2,
           "keyPoint": "汉译英 · want to do sth. + sing (a song) for sb.",
-          "analysis": "“想要做某事”用 `want to do sth.`（或 `would like to do sth.`）；“为她唱首歌”可译为 `sing a song for her` 或简洁的 `sing for her`（参考答案亦给出 `I want to sing for her.`，介词 `for` 后接人称代词宾格 `her`）。完整句子：**I want to sing a song for her.** / **I want to sing for her.**"
+          "analysis": "“想要做某事”用 `want to do sth.`（或 `would like to do sth.`）；“为她唱首歌”可译为 `sing a song for her` 或简洁的 `sing for her`（参考答案亦给出 `I want to sing for her.`，介词 `for` 后接人称代词宾格 `her`）。完整句子：**I want to sing a song for her.** / **I want to sing for her.**",
+          "sit": {
+            "en": "I want to sing a song for her.",
+            "zh": "我想为她唱首歌。",
+            "ask": "谁：我。想做什么：唱首歌。为了谁：她。\n英语先说“我想唱首歌”，再把“为她”放到最后。\n说的是现在的想法，用一般现在时。主语是 I（我），want 用原形，也就是没有变化的样子。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，任何时候都大写。"
+              ],
+              [
+                "want to",
+                "想",
+                "want 是“想要”。想要做某事，说 want to + 动词原形。"
+              ],
+              [
+                "sing a song",
+                "唱首歌",
+                "sing 是“唱”，song 是“歌”。唱一首歌，song 前面加 a。"
+              ],
+              [
+                "for her",
+                "为她",
+                "for 是“为、给”。for 后面的“她”要用 her，不用 she。"
+              ]
+            ],
+            "also": [
+              [
+                "I want to sing for her.",
+                "不写 a song，sing 本身就是“唱歌”"
+              ],
+              [
+                "I'd like to sing a song for her.",
+                "I'd like to 是 I would like to 的缩写，也是“我想”，更客气"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 I want sing；写成 for she，for 后面要用 her。",
+            "k": "想为某人做某事：want to + 动词原形 + … + for + 人",
+            "w": [
+              [
+                "want to",
+                "phr.",
+                "想要（做某事）"
+              ],
+              [
+                "sing a song",
+                "phr.",
+                "唱一首歌"
+              ]
+            ]
+          }
         },
         {
           "id": "89",
@@ -4045,7 +5116,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "keyPoint": "汉译英 · 核心句型 It's time for sb. to do sth.（七上 Unit 6）",
-          "analysis": "固定句型 **It's time for sb. to do sth.** 意为“到了某人做某事的时间了”，介词 `for` 后接人称代词宾格 `me`，“上床睡觉”地道表达为 **go to bed**。完整句子：**It's time for me to go to bed.**（注：部分网传参考答案误打成 `get to bed`，日常与考试请规范书写 **go to bed**）。"
+          "analysis": "固定句型 **It's time for sb. to do sth.** 意为“到了某人做某事的时间了”，介词 `for` 后接人称代词宾格 `me`，“上床睡觉”地道表达为 **go to bed**。完整句子：**It's time for me to go to bed.**（注：部分网传参考答案误打成 `get to bed`，日常与考试请规范书写 **go to bed**）。",
+          "sit": {
+            "en": "It's time for me to go to bed.",
+            "zh": "到了我上床睡觉的时间了。",
+            "ask": "这句话说的是时间到了。谁的时间：我。做什么的时间：上床睡觉。\n说“到了某人做某事的时间”，用 It's time for 某人 to 做某事。\n说的是现在，用一般现在时，所以是 It's（It is）。",
+            "parts": [
+              [
+                "It's",
+                "到了",
+                "It's 是 It is 的缩写。英语说时间，常用 It 开头，这里的 It 指时间，不指哪样东西。"
+              ],
+              [
+                "time",
+                "时间",
+                "time 是“时间”，这里前面不加 the。"
+              ],
+              [
+                "for me",
+                "我",
+                "for 后面接人，说明是谁该做这件事。for 后面的“我”要用 me，不用 I。"
+              ],
+              [
+                "to go to bed",
+                "上床睡觉",
+                "go to bed 是固定搭配，意思是“上床睡觉”，bed 前面不加 the。前面的 to 后接动词原形，也就是没有变化的样子，所以用 go。"
+              ]
+            ],
+            "also": [
+              [
+                "It's time for me to get to bed.",
+                "get to bed 也可以表示“上床睡觉”，go to bed 更常用"
+              ]
+            ],
+            "e": "常见的错有两个：写成 for I，for 后面要用 me；漏掉 go 前面的 to，写成 It's time for me go to bed。",
+            "k": "到了某人做某事的时间：It's time for + 人 + to + 动词原形",
+            "w": [
+              [
+                "go to bed",
+                "phr.",
+                "上床睡觉"
+              ],
+              [
+                "It's time for … to …",
+                "phr.",
+                "到了某人做某事的时间"
+              ]
+            ]
+          }
         },
         {
           "id": "90",
@@ -4053,11 +5171,70 @@ window.JINAN_PAPERS.push({
           "answer": "I make a wish and blow out the candles.",
           "accept": [
             "I make a wish and blow out the candles.",
-            "I made a wish and blew out the candles."
+            "I made a wish and blew out the candles.",
+            "I make a wish and blow the candles out.",
+            "I made a wish and blew the candles out."
           ],
           "score": 2,
           "keyPoint": "汉译英 · 七上 Unit 7 核心生日词块（make a wish / blow out the candles）",
-          "analysis": "人教版七上 Unit 7 核心句块：“许个愿望”为 **make a wish**，“吹灭蜡烛”为 **blow out the candles**（蜡烛通常用复数 candles）。若按教材日常习惯一般现在时译为 **I make a wish and blow out the candles.**；若按已发生动作一般过去时（参考答案写法）译为 **I made a wish and blew out the candles.**，两种时态均符合语境且并列动词须保持时态一致！"
+          "analysis": "人教版七上 Unit 7 核心句块：“许个愿望”为 **make a wish**，“吹灭蜡烛”为 **blow out the candles**（蜡烛通常用复数 candles）。若按教材日常习惯一般现在时译为 **I make a wish and blow out the candles.**；若按已发生动作一般过去时（参考答案写法）译为 **I made a wish and blew out the candles.**，两种时态均符合语境且并列动词须保持时态一致！",
+          "sit": {
+            "en": "I make a wish and blow out the candles.",
+            "zh": "我许个愿望并吹灭蜡烛。",
+            "ask": "谁：我。做了两件事：许个愿望，吹灭蜡烛。中间的“并”用 and 连接。\n中文没有说是什么时候的事，可以用一般现在时，说过生日时都这样做。\n主语是 I（我），make 和 blow 都用原形，也就是没有变化的样子。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，后面的 make 和 blow 都是“我”做的，所以 I 只写一次。"
+              ],
+              [
+                "make a wish",
+                "许个愿望",
+                "wish 是“愿望”。make a wish 是固定搭配，意思是“许愿”。"
+              ],
+              [
+                "and",
+                "并",
+                "and 是“和、并且”，连接前后两个动作。两个动作的形式要一样。"
+              ],
+              [
+                "blow out",
+                "吹灭",
+                "blow 是“吹”，blow out 是固定搭配，意思是“吹灭”。只写 blow 是“吹”，没有“灭”的意思。"
+              ],
+              [
+                "the candles",
+                "蜡烛",
+                "candle 是“蜡烛”。生日蛋糕上常常不止一根，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I made a wish and blew out the candles.",
+                "说已经做过的事，用过去式：make 变成 made，blow 变成 blew"
+              ]
+            ],
+            "e": "两个动词的时态要一样。不要写成 I made a wish and blow out the candles，前面用了过去式 made，后面也要用 blew。",
+            "k": "主语 + 动作 1 + and + 动作 2（两个动词形式一样）",
+            "w": [
+              [
+                "make a wish",
+                "phr.",
+                "许愿"
+              ],
+              [
+                "blow out",
+                "phr.",
+                "吹灭（blow 的过去式是 blew）"
+              ],
+              [
+                "candle",
+                "n.",
+                "蜡烛"
+              ]
+            ]
+          }
         }
       ]
     },

@@ -5748,6 +5748,52 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物",
               "present n. 礼物"
             ]
+          },
+          "sit": {
+            "en": "Bring a small gift.",
+            "zh": "带个小礼物来吧。",
+            "ask": "这句话是在叫对方做一件事：带个小礼物来。中文里没有说“你”，英文也不用写主语，直接用动词原形开头（原形就是没有变化的样子）。\n“带……来”是把东西带到说话的人这里，用 bring。",
+            "parts": [
+              [
+                "Bring",
+                "带",
+                "bring 是“带来”。叫别人做事，动词放在最前面，用原形。"
+              ],
+              [
+                "a",
+                "个",
+                "礼物只有一个，前面加 a。"
+              ],
+              [
+                "small gift",
+                "小礼物",
+                "small 是“小的”，gift 是“礼物”。"
+              ]
+            ],
+            "also": [
+              [
+                "Please bring a small present.",
+                "加上 Please（请）更客气，present 也是“礼物”"
+              ],
+              [
+                "Bring a small gift with you.",
+                "with you 是“随身带着”，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Take a small gift，take 是“带走”，这里是“带来”；漏掉 a，写成 Bring small gift。",
+            "k": "叫别人做事：动词原形 + 东西",
+            "w": [
+              [
+                "bring",
+                "v.",
+                "带来（过去式 brought）"
+              ],
+              [
+                "gift",
+                "n.",
+                "礼物"
+              ]
+            ]
           }
         },
         {
@@ -5778,6 +5824,57 @@ window.JINAN_PAPERS.push({
               "read – read – read 读",
               "lately adv. 最近"
             ]
+          },
+          "sit": {
+            "en": "What books have you read recently?",
+            "zh": "你最近读了什么书？",
+            "ask": "先找出谁、做什么：谁是“你”，做的事是“读书”。问的是“什么书”，所以用 What books 开头。\n“最近”说的是从前些时候到现在这一段时间，用现在完成时：have + 动词的过去分词（跟在 have 后面用的形式）。\n变成问句时，have 放到 you 前面。",
+            "parts": [
+              [
+                "What books",
+                "什么书",
+                "what 是“什么”，放在 books 前面，合起来是“什么书”。可能不止一本，所以 book 加 s。"
+              ],
+              [
+                "have you",
+                "你",
+                "说到现在为止做了什么，用 have + 过去分词。这是问句，have 放到 you 前面。"
+              ],
+              [
+                "read",
+                "读了",
+                "read（读）的过去分词还是 read，样子不变，读音变成 /red/，和 red（红色）一样。"
+              ],
+              [
+                "recently",
+                "最近",
+                "recently 是“最近”，放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "What books have you read lately?",
+                "lately 也是“最近”"
+              ],
+              [
+                "What book have you read recently?",
+                "book 不加 s，是当作只读了一本书来问"
+              ]
+            ],
+            "e": "常见的错有两个：写成 What books you have read recently?，问句里 have 要放到 you 前面；把 read 写成 readed，这个词的过去分词还是 read。",
+            "k": "问最近做了什么：What + 名词 + have you + 过去分词 + recently?",
+            "w": [
+              [
+                "recently",
+                "adv.",
+                "最近"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去式、过去分词都是 read）"
+              ]
+            ]
           }
         },
         {
@@ -5806,6 +5903,62 @@ window.JINAN_PAPERS.push({
               "bow v. 鞠躬",
               "as soon as 一……就……",
               "bow to sb. 向某人鞠躬"
+            ]
+          },
+          "sit": {
+            "en": "We bow as soon as we see our teachers.",
+            "zh": "我们一见到老师就鞠躬。",
+            "ask": "先找出谁、做什么：谁是“我们”，做的事是“鞠躬”。“一见到老师”说的是什么时候鞠躬。\n“一……就……”用 as soon as，后面接先发生的那件事，也就是“见到老师”。\n说的是平时一直这样做，用一般现在时。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，是鞠躬的人。"
+              ],
+              [
+                "bow",
+                "鞠躬",
+                "bow 是“鞠躬”。主语是 We，动词用原形，不加 s。"
+              ],
+              [
+                "as soon as",
+                "一",
+                "as soon as 是“一……就……”，三个词合在一起用，后面接一句完整的话。"
+              ],
+              [
+                "we see",
+                "见到",
+                "see 是“看见、见到”。英文里 as soon as 后面要再写一次 we，不能省。"
+              ],
+              [
+                "our teachers",
+                "老师",
+                "说的是我们的老师，不止一位，所以写 our teachers。"
+              ]
+            ],
+            "also": [
+              [
+                "As soon as we see our teachers, we bow.",
+                "把 as soon as 这一半放到前面，中间要加逗号"
+              ],
+              [
+                "We bow to our teachers as soon as we see them.",
+                "bow to 人，是“向某人鞠躬”，them（他们）指老师们"
+              ]
+            ],
+            "e": "不要照着中文的顺序写成 We as soon as see our teachers bow。要先写 We bow，再用 as soon as 接一句完整的话 we see our teachers。",
+            "k": "一……就……：后做的事 + as soon as + 先做的事",
+            "w": [
+              [
+                "as soon as",
+                "phr.",
+                "一……就……"
+              ],
+              [
+                "bow",
+                "v.",
+                "鞠躬"
+              ]
             ]
           }
         },
@@ -5840,6 +5993,62 @@ window.JINAN_PAPERS.push({
               "typhoon n. 台风",
               "during prep. 在……期间"
             ]
+          },
+          "sit": {
+            "en": "It is dangerous to travel during a typhoon.",
+            "zh": "台风期间出行是危险的。",
+            "ask": "先看这句话在说什么：说的是“台风期间出行”这件事，它怎么样？是危险的。\n要说的事比较长，英文先用 It is dangerous（是危险的）开头，再用 to + 动词原形说出是什么事。\n这是平时一直都对的道理，用一般现在时。",
+            "parts": [
+              [
+                "It is",
+                "是",
+                "It 在这里指后面的 to travel during a typhoon（台风期间出行）这件事。只说一件事，所以用 is。"
+              ],
+              [
+                "dangerous",
+                "危险的",
+                "dangerous 是“危险的”，由 danger（危险）变来。"
+              ],
+              [
+                "to travel",
+                "出行",
+                "travel 是“出行、旅行”。前面加 to，后面用原形。"
+              ],
+              [
+                "during a typhoon",
+                "台风期间",
+                "during 是“在……期间”，typhoon 是“台风”，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Travelling during a typhoon is dangerous.",
+                "把“出行”这件事放在最前面当主语，travel 要加 ing，写成 travelling"
+              ],
+              [
+                "It is dangerous to go out during a typhoon.",
+                "go out 是“出门”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 It is danger，danger 是“危险”，说“危险的”要用 dangerous；漏掉 travel 前面的 to。",
+            "k": "做某事是……的：It is + 形容词 + to + 动词原形",
+            "w": [
+              [
+                "dangerous",
+                "adj.",
+                "危险的"
+              ],
+              [
+                "during",
+                "prep.",
+                "在……期间"
+              ],
+              [
+                "typhoon",
+                "n.",
+                "台风"
+              ]
+            ]
           }
         },
         {
@@ -5862,6 +6071,48 @@ window.JINAN_PAPERS.push({
               "be about 关于",
               "grow up 成长；长大",
               "story n. 故事"
+            ]
+          },
+          "sit": {
+            "en": "This story is about growing up.",
+            "zh": "这个故事是关于成长的。",
+            "ask": "先看这句话在说什么：说的是“这个故事”，它是关于什么的？是关于成长的。\n说的是故事现在就有的内容，用一般现在时，用 is。",
+            "parts": [
+              [
+                "This story",
+                "这个故事",
+                "this 是“这个”，story 是“故事”。只说一个故事，story 不变复数。"
+              ],
+              [
+                "is about",
+                "是关于",
+                "be about 是“是关于……的”。This story 只有一个，所以用 is。"
+              ],
+              [
+                "growing up",
+                "成长",
+                "grow up 是“长大、成长”。about 后面接动词，要用 -ing 形式，所以写成 growing up。"
+              ]
+            ],
+            "also": [
+              [
+                "This is a story about growing up.",
+                "意思是“这是一个关于成长的故事”，换了一种说法"
+              ]
+            ],
+            "e": "不要写成 is about grow up。about 后面的动词要加 ing，写成 growing up。",
+            "k": "是关于……的：be about + 动词 -ing 或名词",
+            "w": [
+              [
+                "grow up",
+                "phr.",
+                "长大；成长"
+              ],
+              [
+                "be about",
+                "phr.",
+                "是关于……的"
+              ]
             ]
           }
         },
@@ -5922,6 +6173,67 @@ window.JINAN_PAPERS.push({
               "continue doing / to do 继续做某事",
               "alone adv. 独自地"
             ]
+          },
+          "sit": {
+            "en": "Her mother decided to continue walking alone.",
+            "zh": "她的妈妈决定继续独自散步。",
+            "ask": "先找出谁、做什么：谁是“她的妈妈”，做的事是“决定继续散步”，“独自”说的是怎样散步。\n决定已经做好了，是过去的事，所以“决定”用过去式 decided。",
+            "parts": [
+              [
+                "Her mother",
+                "她的妈妈",
+                "her 是“她的”，后面接人或东西。"
+              ],
+              [
+                "decided",
+                "决定",
+                "decide（决定）的末尾已经有 e，过去式只加 d，写成 decided。"
+              ],
+              [
+                "to continue",
+                "继续",
+                "decide to + 动词原形，是“决定做某事”。continue 是“继续”。"
+              ],
+              [
+                "walking",
+                "散步",
+                "walk 是“走路、散步”。continue 后面接 walking，是“继续散步”，也可以写 to walk。"
+              ],
+              [
+                "alone",
+                "独自",
+                "alone 是“独自、一个人”，放在 walking 后面，说怎样散步。"
+              ]
+            ],
+            "also": [
+              [
+                "Her mother decided to continue to walk alone.",
+                "continue 后面接 to walk，意思一样"
+              ],
+              [
+                "Her mother decided to keep walking by herself.",
+                "keep walking 是“一直走下去”，by herself 是“她自己一个人”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 decided continue；把 alone 写成 lonely，lonely 是“孤单的”，说的是心情，这里是“一个人”。",
+            "k": "决定继续做某事：decide to continue + 动词 -ing",
+            "w": [
+              [
+                "decide",
+                "v.",
+                "决定（decide to do 决定做某事）"
+              ],
+              [
+                "continue",
+                "v.",
+                "继续"
+              ],
+              [
+                "alone",
+                "adv.",
+                "独自"
+              ]
+            ]
           }
         },
         {
@@ -5952,6 +6264,57 @@ window.JINAN_PAPERS.push({
               "make a big difference 产生很大影响",
               "together adv. 一起"
             ]
+          },
+          "sit": {
+            "en": "Together we can play an important role.",
+            "zh": "我们一起可以发挥重要作用。",
+            "ask": "先找出谁、做什么：谁是“我们”，做的事是“发挥重要作用”。\n“可以”用 can，后面的动词用原形。\n“一起”是 together，可以放在句子最前面，也可以放在最后面。",
+            "parts": [
+              [
+                "Together",
+                "一起",
+                "together 是“一起”，放在最前面，强调大家合在一起。"
+              ],
+              [
+                "we",
+                "我们",
+                "we 是“我们”，放在句子中间，w 不用大写。"
+              ],
+              [
+                "can",
+                "可以",
+                "can 是“可以、能”，后面接动词原形。"
+              ],
+              [
+                "play an important role",
+                "发挥重要作用",
+                "整个搭配是“发挥重要作用”。role 是“作用”。important 开头的字母 i 读元音，所以前面用 an，不用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "We can play an important role together.",
+                "together 放到最后"
+              ],
+              [
+                "Together we can make a big difference.",
+                "make a big difference 是“产生很大的影响”，意思相近"
+              ]
+            ],
+            "e": "常见的错有两个：写成 play a important role，important 前面要用 an；漏掉 an，写成 play important role。",
+            "k": "发挥重要作用：play an important role",
+            "w": [
+              [
+                "play an important role",
+                "phr.",
+                "发挥重要作用"
+              ],
+              [
+                "together",
+                "adv.",
+                "一起"
+              ]
+            ]
           }
         },
         {
@@ -5978,6 +6341,67 @@ window.JINAN_PAPERS.push({
               "dress v. 穿衣；打扮",
               "try to do 尽量做某事"
             ]
+          },
+          "sit": {
+            "en": "You should always try to dress according to the occasion.",
+            "zh": "你应该始终尽量根据场合去着装。",
+            "ask": "先找出谁、做什么：谁是“你”，做的事是“尽量去着装”。“根据场合”说的是按照什么来穿。\n“应该”用 should，后面的动词用原形。\n“始终”是 always，放在 should 后面、动词 try 前面。",
+            "parts": [
+              [
+                "You should",
+                "你应该",
+                "should 是“应该”，用来给人建议，后面的动词用原形。"
+              ],
+              [
+                "always",
+                "始终",
+                "always 是“总是、始终”，放在 should 和 try 中间。"
+              ],
+              [
+                "try to",
+                "尽量",
+                "try to + 动词原形，是“尽量做某事”。"
+              ],
+              [
+                "dress",
+                "着装",
+                "dress 在这里是动词，意思是“穿衣服、着装”，后面不用再写衣服的名字。"
+              ],
+              [
+                "according to the occasion",
+                "根据场合",
+                "according to 是“根据、按照”。occasion 是“场合”，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "You should always try to dress for the occasion.",
+                "dress for the occasion 是“穿得适合这个场合”"
+              ],
+              [
+                "You should always try your best to dress according to the occasion.",
+                "try your best to 是“尽你最大的努力去做”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 according 后面的 to；把 dress 写成 wear，wear 后面要接穿戴的东西，这里没有说穿什么，所以用 dress。",
+            "k": "应该始终尽量做某事：should always try to + 动词原形",
+            "w": [
+              [
+                "according to",
+                "phr.",
+                "根据；按照"
+              ],
+              [
+                "occasion",
+                "n.",
+                "场合"
+              ],
+              [
+                "dress",
+                "v.",
+                "穿衣服；着装"
+              ]
+            ]
           }
         },
         {
@@ -6002,6 +6426,67 @@ window.JINAN_PAPERS.push({
               "have been to 去过",
               "animal shelter 动物收容所；动物庇护所",
               "before adv. 以前"
+            ]
+          },
+          "sit": {
+            "en": "Have you ever been to our animal shelter before?",
+            "zh": "你之前去过我们的动物庇护所吗？",
+            "ask": "先找出谁、做什么：谁是“你”，问的是“去过”没有，去的地方是“我们的动物庇护所”。\n问到现在为止有没有做过某事，用现在完成时：have + 动词的过去分词（跟在 have 后面用的形式）。\n变成问句时，Have 放到 you 前面。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词。"
+              ],
+              [
+                "ever",
+                "",
+                "ever 是“曾经”，放在 you 和 been 中间。中文里没有单独的字，不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。have been to + 地方，是“去过某地”，去了又回来了。"
+              ],
+              [
+                "our animal shelter",
+                "我们的动物庇护所",
+                "our 是“我们的”。shelter 是“庇护所、收容所”，animal shelter 是“动物庇护所”。"
+              ],
+              [
+                "before",
+                "之前",
+                "before 是“以前、之前”，放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever visited our animal shelter before?",
+                "visited 是 visit（参观）的过去分词，后面直接接地方，不加 to"
+              ],
+              [
+                "Have you been to our animal shelter before?",
+                "不写 ever，意思一样"
+              ]
+            ],
+            "e": "不要写成 Have you gone to our animal shelter before? have gone to 是“去了，还没回来”，这里问的是“去过没有”，要用 been to。",
+            "k": "问去过没有：Have you ever been to + 地方?",
+            "w": [
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "shelter",
+                "n.",
+                "庇护所；收容所"
+              ],
+              [
+                "before",
+                "adv.",
+                "以前；之前"
+              ]
             ]
           }
         },
@@ -6031,6 +6516,67 @@ window.JINAN_PAPERS.push({
               "drive home 开车回家",
               "strong wind 强风",
               "start v. 开始"
+            ]
+          },
+          "sit": {
+            "en": "We were driving home when the strong wind started.",
+            "zh": "当强风开始时，我们正在开车回家。",
+            "ask": "先找出谁、做什么：谁是“我们”，做的事是“正在开车回家”。“当强风开始时”说的是那个时候。\n两件事都发生在过去。那时开车还在进行，用过去进行时：was / were + 动词的 -ing 形式。\n强风开始是一下子发生的事，用过去式 started。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，是开车回家的人。"
+              ],
+              [
+                "were driving",
+                "正在开车",
+                "drive 是“开车”，去掉 e 再加 ing，写成 driving。说过去那时正在做，主语是 We，所以前面用 were。"
+              ],
+              [
+                "home",
+                "回家",
+                "drive home 是“开车回家”。这里的 home 是“到家、往家”，前面不加 to。"
+              ],
+              [
+                "when",
+                "当",
+                "when 是“当……的时候”，后面接一句完整的话。"
+              ],
+              [
+                "the strong wind started",
+                "强风开始",
+                "strong wind 是“强风”。start（开始）的过去式是 started。"
+              ]
+            ],
+            "also": [
+              [
+                "When the strong wind started, we were driving home.",
+                "把 when 这一半放到前面，中间要加逗号"
+              ],
+              [
+                "We were driving home when the strong wind began to blow.",
+                "began 是 begin（开始）的过去式，began to blow 是“开始刮”"
+              ]
+            ],
+            "e": "常见的错有三个：写成 are driving，这是过去的事，要用 were；写成 driving to home，home 前面不加 to；drive 忘了去掉 e，写成 driveing。",
+            "k": "那时正在做……：主语 + was / were + 动词 -ing + when + 主语 + 过去式",
+            "w": [
+              [
+                "drive",
+                "v.",
+                "开车（过去式 drove）"
+              ],
+              [
+                "strong wind",
+                "phr.",
+                "强风"
+              ],
+              [
+                "start",
+                "v.",
+                "开始"
+              ]
             ]
           }
         }

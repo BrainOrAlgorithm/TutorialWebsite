@@ -4838,7 +4838,49 @@ window.JINAN_PAPERS.push({
               "history n. 历史"
             ]
           },
-          "stemZh": "______知道我的历史书在哪里吗？"
+          "stemZh": "______知道我的历史书在哪里吗？",
+          "sit": {
+            "fill": "anyone",
+            "en": "Does anyone know where my history book is?",
+            "zh": "有人知道我的历史书在哪里吗？",
+            "ask": "空格前面是 Does，后面是 know（知道），这里缺的是谁知道，要填一个指人的词。\nanyone 是“任何人、有人”，常用在问句里，放进去是“有人知道……吗”，意思正好。community（社区）说的是地方，不是人，社区不会知道书在哪里。\nanyone 当作一个人看，所以前面用 Does。这个词不用变。",
+            "parts": [
+              [
+                "Does",
+                "吗",
+                "问现在的情况，主语 anyone 当作一个人看，所以用 Does 开头，不用 Do。"
+              ],
+              [
+                "anyone",
+                "有人",
+                "anyone 是“任何人”，用在问句里可以说成“有人”。"
+              ],
+              [
+                "know",
+                "知道",
+                "know 是“知道”。前面已经有 Does，所以 know 用原形，不加 s。"
+              ],
+              [
+                "where my history book is",
+                "我的历史书在哪里",
+                "where 是“在哪里”。这一段是 know 的内容，不是单独的问句，所以 is 放在 my history book（我的历史书）后面。"
+              ]
+            ],
+            "e": "不要填 community。看到空格要填主语时，还要看后面的动词：know（知道）是人才能做的事，所以填指人的 anyone。",
+            "k": "问有没有人做某事：Does anyone + 动词原形 …?",
+            "w": [
+              [
+                "anyone",
+                "pron.",
+                "任何人；有人（多用在问句里）"
+              ],
+              [
+                "history",
+                "n.",
+                "历史"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -4859,7 +4901,59 @@ window.JINAN_PAPERS.push({
               "fresh air 新鲜空气"
             ]
           },
-          "stemZh": "我们在泰山度过了一段______的时光，还享受了新鲜的空气。"
+          "stemZh": "我们在泰山度过了一段______的时光，还享受了新鲜的空气。",
+          "sit": {
+            "fill": "fantastic",
+            "en": "We had a fantastic time at Mount Taishan and enjoyed the fresh air.",
+            "zh": "在泰山，我们度过了一段极好的时光，还享受了新鲜的空气。",
+            "ask": "空格前面是 a，后面是 time（时光），这里缺的是什么样的时光，要填形容词（说东西怎么样的词）。\nfantastic 是“极好的”，方框里只有它是形容词。后半句 enjoyed the fresh air（享受了新鲜的空气）也说明玩得开心，意思对得上。\n形容词放在名词前面，不用变。",
+            "parts": [
+              [
+                "We had a",
+                "我们度过了一段",
+                "had 是 have 的过去式。have a … time 是“度过一段……的时光”。"
+              ],
+              [
+                "fantastic",
+                "极好的",
+                "fantastic 是“极好的”，放在 time 前面，说明是什么样的时光。have a fantastic time 就是“玩得非常开心”。"
+              ],
+              [
+                "time",
+                "时光",
+                "time 在这里是“一段时光”，所以前面有 a。"
+              ],
+              [
+                "at Mount Taishan",
+                "在泰山",
+                "Mount 是“……山”，放在山的名字前面。at 表示在这个地方。"
+              ],
+              [
+                "and enjoyed the fresh air",
+                "还享受了新鲜的空气",
+                "enjoy 是“享受”，和前面的 had 一样用过去式，写成 enjoyed。fresh air 是“新鲜的空气”。"
+              ]
+            ],
+            "e": "不要填 actually。actually（其实）不能用来说时光怎么样。a 和 time 中间要填形容词。",
+            "k": "玩得开心：have a + fantastic / great / good + time",
+            "w": [
+              [
+                "fantastic",
+                "adj.",
+                "极好的"
+              ],
+              [
+                "have a fantastic time",
+                "phr.",
+                "玩得非常开心"
+              ],
+              [
+                "fresh",
+                "adj.",
+                "新鲜的"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -4880,7 +4974,59 @@ window.JINAN_PAPERS.push({
               "art festival 艺术节"
             ]
           },
-          "stemZh": "上周，学生们在学校艺术节上______了一个短剧。"
+          "stemZh": "上周，学生们在学校艺术节上______了一个短剧。",
+          "sit": {
+            "fill": "performed",
+            "en": "The students performed a short play at the school art festival last week.",
+            "zh": "上周，学生们在学校艺术节上表演了一个短剧。",
+            "ask": "空格前面是 The students（学生们），后面是 a short play（一个短剧），这里缺的是学生们做的事，要填动词。\nperformed 是“表演了”，方框里只有它是动词，“表演短剧”意思正好。\n句尾有 last week（上周），说的是过去的事，要用过去式。方框里给的 performed 已经是 perform 的过去式，直接填。",
+            "parts": [
+              [
+                "The students",
+                "学生们",
+                "student 是“学生”，加 s 表示不止一个。"
+              ],
+              [
+                "performed",
+                "表演了",
+                "perform 是“表演”，加 ed 变成过去式，因为事情发生在上周。"
+              ],
+              [
+                "a short play",
+                "一个短剧",
+                "play 在这里是名词（东西的名字），意思是“戏剧”，不是“玩”。short 是“短的”。"
+              ],
+              [
+                "at the school art festival",
+                "在学校艺术节上",
+                "festival 是“节日”，art festival 是“艺术节”。说在某个活动上，用 at。"
+              ],
+              [
+                "last week",
+                "上周",
+                "last week 是“上周”，说明这件事已经过去了。"
+              ]
+            ],
+            "e": "不要看到 play 就以为句子里已经有动词了。play 前面有 a short，在这里是名词“戏剧”，所以空格还要填动词 performed。",
+            "k": "说过去做的事：主语 + 动词过去式 + … + last week",
+            "w": [
+              [
+                "perform",
+                "v.",
+                "表演"
+              ],
+              [
+                "play",
+                "n.",
+                "戏剧"
+              ],
+              [
+                "festival",
+                "n.",
+                "节日"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -4901,7 +5047,59 @@ window.JINAN_PAPERS.push({
               "be like 像……"
             ]
           },
-          "stemZh": "我们的______就像一个大家庭，大家都互相帮助。"
+          "stemZh": "我们的______就像一个大家庭，大家都互相帮助。",
+          "sit": {
+            "fill": "community",
+            "en": "Our community is like a big family, and everyone helps each other.",
+            "zh": "我们的社区就像一个大家庭，大家都互相帮助。",
+            "ask": "空格前面是 Our（我们的），后面是 is，这里缺的是我们的什么，要填名词（东西或地方的名字）。\ncommunity 是“社区”，社区里住着很多人，所以可以说像 a big family（一个大家庭），意思正好。anyone（任何人）前面不能加 Our。\n后面用的是 is，说的是一个社区，所以 community 不用变。",
+            "parts": [
+              [
+                "Our",
+                "我们的",
+                "our 是“我们的”，后面接人、东西或地方的名字。"
+              ],
+              [
+                "community",
+                "社区",
+                "community 是“社区”，就是大家一起住的地方。这里只说一个社区，用原来的样子。"
+              ],
+              [
+                "is like a big family",
+                "就像一个大家庭",
+                "like 在这里是“像”，不是“喜欢”。be like 是“像……一样”。"
+              ],
+              [
+                "and everyone",
+                "大家都",
+                "and 连接前后两句话。everyone 是“每个人、大家”，当作一个人看。"
+              ],
+              [
+                "helps each other",
+                "互相帮助",
+                "everyone 当作一个人看，所以 help 加 s。each other 是“互相”。"
+              ]
+            ],
+            "e": "不要填 anyone。Our（我们的）后面要接名词，不能说 Our anyone。拼写时注意 community 中间有两个 m。",
+            "k": "our + 名词；be like + 像的东西",
+            "w": [
+              [
+                "community",
+                "n.",
+                "社区"
+              ],
+              [
+                "be like",
+                "phr.",
+                "像……一样"
+              ],
+              [
+                "each other",
+                "phr.",
+                "互相"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -4922,7 +5120,59 @@ window.JINAN_PAPERS.push({
               "funny adj. 有趣的"
             ]
           },
-          "stemZh": "他很文静，但当你了解他以后，他______非常风趣。"
+          "stemZh": "他很文静，但当你了解他以后，他______非常风趣。",
+          "sit": {
+            "fill": "actually",
+            "en": "He is quiet, but actually he is very funny when you know him.",
+            "zh": "他很文静，但其实当你了解他以后，他非常风趣。",
+            "ask": "空格后面的 he is very funny（他非常风趣）已经是一句完整的话。空格要填的词，是加在整句话前面的。\nactually 是“其实”。前面说 He is quiet（他很文静），是看上去的样子；后面说他很风趣，是真实的样子。but（但是）后面加上“其实”，意思正好。\nactually 是副词（可以用来说明整句话的词），不用变。",
+            "parts": [
+              [
+                "He is quiet",
+                "他很文静",
+                "quiet 是“安静的、文静的”，放在 is 后面，说他是什么样的人。"
+              ],
+              [
+                "but",
+                "但",
+                "but 是“但是”，说明后面的意思和前面不一样。"
+              ],
+              [
+                "actually",
+                "其实",
+                "actually 是“其实、实际上”，放在一句话前面，引出真实的情况。"
+              ],
+              [
+                "he is very funny",
+                "他非常风趣",
+                "funny 是“有趣的、风趣的”。very 是“非常”，放在 funny 前面。"
+              ],
+              [
+                "when you know him",
+                "当你了解他以后",
+                "when 是“当……的时候”。know 在这里是“了解”，后面接 him（他），不用 he。"
+              ]
+            ],
+            "e": "不要填 fantastic。fantastic（极好的）是形容词，不能放在一句完整的话前面。这里要填副词 actually。拼写时注意 actually 有两个 l。",
+            "k": "看上去这样，其实那样：…, but actually + 一句完整的话",
+            "w": [
+              [
+                "actually",
+                "adv.",
+                "其实；实际上"
+              ],
+              [
+                "quiet",
+                "adj.",
+                "安静的；文静的"
+              ],
+              [
+                "funny",
+                "adj.",
+                "有趣的；风趣的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

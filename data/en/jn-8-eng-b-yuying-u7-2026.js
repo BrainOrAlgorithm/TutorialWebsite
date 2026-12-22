@@ -5,7 +5,7 @@
   m: [
     ["题目|Mary","就是这个人",16,"Mary","四本书的介绍里，只有第 5 段出现了 Mary。所以要看的就是这一段。","Mary","Mary"],
     ["题目|brings the house and a garden back to life","意思相同",16,"reviving the house and hidden garden","bring … back to life 是“让……重新有生机”。原文的 revive 也是“使恢复生机”。恢复生机的都是宅子和花园。","让那座宅子和一座花园重新焕发生机","让这座宅子和隐秘的花园重新焕发生机"],
-    ["题目|hope, friendship and nature's magic","说的是这三样",16,"hope, friendship and nature","题目说靠希望、友谊和大自然的魔力。原文的 via 是“凭借”，后面写的也是希望、友谊和大自然。","希望、友谊的力量和大自然的魔力","希望、友谊和大自然"],
+    ["题目|the power of hope, friendship and nature's magic","说的是这三样",16,"hope, friendship and nature","题目说靠希望、友谊和大自然的魔力。原文的 via 是“凭借”，后面写的也是希望、友谊和大自然。","希望、友谊的力量和大自然的魔力","希望、友谊和大自然"],
     ["D|THE SECRET GARDEN","就是这本书",14,"THE SECRET GARDEN","第 5 段上面的书名是 THE SECRET GARDEN（《秘密花园》），和 D 选项一样。","《秘密花园》","《秘密花园》"] ],
   l: "Mary、宅子、花园，都写在《秘密花园》的介绍里，所以选 D。",
   w: {
@@ -62,7 +62,7 @@
   m: [
     ["题目|UNCLE TOM'S CABIN","就是这本书",11,"UNCLE TOM'S CABIN","书名写在第 4 段的上面，所以只看第 4 段的介绍。","《汤姆叔叔的小屋》","《汤姆叔叔的小屋》"],
     ["B|a great success","从销量看出来",13,"selling over 300,000 copies","一本书卖出了 30 多万册，说明它非常受欢迎。这就是“巨大的成功”。","巨大的成功","售出了 30 多万册"],
-    ["B|the year it was published","说的是出版后不久",13,"in its first year after 1852 release","release 在这里是“出版”。这 30 多万册是 1852 年出版后第一年卖出的。B 选项里的 it（它）指的就是这本书。","出版的那一年","1852 年出版后，第一年"] ],
+    ["B|the year it was published","说的是出版后不久",13,"in its first year after 1852 release","release 在这里是“出版”。这 30 多万册是 1852 年出版后第一年卖出的。B 选项里的 it（它）指的就是《汤姆叔叔的小屋》。","出版的那一年","1852 年出版后，第一年"] ],
   l: "这本书出版后第一年就卖出 30 多万册，非常成功，所以选 B。",
   w: {
     A: "“拒绝长大的男孩”说的是《彼得·潘》，那里写着 the ageless boy（永远长不大的男孩）。",
@@ -139,7 +139,7 @@
   w: {
     A: "原文只说课业太多是不读书的原因，没有教怎样快速完成课业。",
     B: "原文只说学生在游戏上花了太多时间，没有把“游戏有害”当作主要内容来讲。",
-    C: "从开头到最后，讲的都是阅读习惯，和全文一致。",
+    C: "开头说读书是最好的习惯之一，最后一段说要养成良好的阅读习惯，和全文一致。",
     D: "原文只有一句说要挑学生喜欢的有趣书籍，没有专门讲怎样挑故事书。" },
   k: "主要内容：看开头和最后一段",
   e: "容易错选 B，因为文章两次提到游戏，但游戏只是学生不读书的一个原因。" },
@@ -153,7 +153,7 @@
   w: {
     A: "这句说得对。原文说《三体》won the Hugo Award（获得了雨果奖）。",
     B: "这句说错了。Ken Liu 翻译的是刘慈欣写的书，不是他自己写的。",
-    C: "这句和原文对得上。Ken Liu 努力让英语读者 easier to understand（更容易读懂），外国读者也喜欢这个版本。",
+    C: "这句和原文对得上。Ken Liu 努力让书 easier for English readers to understand（英语读者更容易读懂），外国读者也喜欢这个版本。",
     D: "这句说得对。原文说刘慈欣是 the writer of the book（这本书的作者）。" },
   k: "判断正误：找不正确的一项",
   e: "容易没看见 NOT（不），选了一个说得对的。也容易把译者当成作者。" },
@@ -162,7 +162,7 @@
   m: [
     ["C|a success","帮了观众的忙",18,"helped English speakers enjoy the movie","这一句说，讲英语的人也能欣赏到这部电影了。","很成功","帮助讲英语的人欣赏到了这部电影"],
     ["C|a success","从评分看出来",19,"88 percent","这一句说，《哪吒》在影评网站上的评分为 88%。评分很高，说明很多人觉得它好看。","很成功","88%"],
-    ["C|in the West","早就说过",4,"all popular in the West","第 1 段最后一句说，它们在西方都很受欢迎。受欢迎，就是很成功。","在西方","在西方都很受欢迎"],
+    ["C|in the West","第 1 段说过",4,"all popular in the West","第 1 段最后一句说，它们在西方都很受欢迎。受欢迎，就是很成功。","在西方","在西方都很受欢迎"],
     ["4|They","指的是",3,"two Chinese books and one Chinese movie","They（它们）指的是上一句说的两本中国书和一部中国电影。这部电影就是《哪吒》。","它们","两本中国书和一部中国电影"] ],
   l: "《哪吒》评分高，在西方又很受欢迎，所以选 C：《哪吒》在西方很成功。",
   w: {
@@ -205,7 +205,7 @@
   ask: "问的是：整篇文章主要想说明什么。先看第 1 段，再看后面三个部分都在讲谁做的事。",
   m: [
     ["B|translation","这一句点明",2,"plays an important role","第 1 段说，翻译发挥着重要作用。后面三个部分介绍的，也都是翻译这些作品的人。","翻译","发挥着重要作用"],
-    ["B|let the world understand China","说的是同一件事",1,"Chinese culture is becoming more and more popular in the world","第 1 段第一句说，中国文化在世界上越来越受欢迎。这说明世界上有更多人在了解中国。","让世界了解中国","中国文化在世界上正变得越来越受欢迎"],
+    ["B|let the world understand China","从这里看出来",1,"Chinese culture is becoming more and more popular in the world","第 1 段第一句说，中国文化在世界上越来越受欢迎。这说明世界上有更多人在了解中国。","让世界了解中国","中国文化在世界上正变得越来越受欢迎"],
     ["B|Excellent","这样才叫优秀",25,"easy to understand and natural","第 4 段说，Holmwood 把很难翻译的词句变得好懂又自然。这就是优秀的翻译。","优秀的","通俗易懂、自然流畅"],
     ["B|Excellent","带来的好处",18,"helped English speakers enjoy the movie","第 3 段说，翻译工作帮助讲英语的人欣赏到了《哪吒》。可见好的翻译能让外国人看懂中国作品。","优秀的","帮助讲英语的人欣赏到了这部电影"] ],
   l: "三个部分讲的都是翻译怎样帮助外国人看懂、喜欢上中国作品，所以选 B。优秀的翻译能让世界了解中国。",
@@ -221,7 +221,7 @@
   m: [
     ["D|all tasks","和原文不一样",7,"most driving tasks","D 选项说的是 all（所有）。原文说的是 most（大部分）。能做大部分，不等于能做所有。","所有任务","大部分驾驶任务"],
     ["D|specific situations","就是这几个词",7,"specific situations","前面的条件一样，都是在特定情况下。所以错的只是 all（所有）这个词。","特定情况","特定情况"],
-    ["9|It","指的是",8,"the car","第 2 段接着列出它能做的事。It（它）指的是上一句里的 the car（汽车）。A、B、C 三项都在它后面。","它","汽车"],
+    ["9|It","指的是",8,"the car","第 2 段接着列出汽车能做的事。It（它）指的是上一句里的 the car（汽车）。A、B、C 三项说的事，都写在这个 It 的后面。","它","汽车"],
     ["C|Avoiding a small rock","这个能做到",9,"avoiding small obstacles","obstacles 是“障碍物”。路上的小石头就是小的障碍物，L3 汽车能避开。","避开一块小石头","避开小的障碍物"] ],
   l: "L3 汽车只能完成大部分驾驶任务，不能完成所有任务，所以选 D。",
   w: {
@@ -230,7 +230,7 @@
     C: "这个能做到。原文说它能避开 small obstacles（小的障碍物），城市快速路上也可以。",
     D: "这个做不到。原文说的是 most driving tasks（大部分驾驶任务），不是所有任务。" },
   k: "细节理解：分清“大部分”和“所有”",
-  e: "容易没注意 all（所有）。原文后面有 take full control（完全掌控），但也说了司机要随时准备接管。" },
+  e: "容易没注意 all（所有）。原文后面有 take full control（完全掌控驾驶），但那是 in specific areas（在特定区域内），司机也要随时准备接管。" },
 "37": {
   ask: "问的是：第 2 段画线的 take over 是什么意思。看它前面一句说了什么，再看它后面举的例子。",
   m: [
@@ -252,9 +252,9 @@
     ["题目|in the future","就在这一句",25,"in the future","题目问的是未来的自动驾驶汽车。最后一句说的正是未来，所以重点看它。","未来","未来"],
     ["C|Supportive","说的是好处",25,"make our trips more convenient and safe","作者说，自动驾驶汽车也许有一天会让出行更加便捷和安全。说的都是好处，说明作者支持它。","支持的","让我们的出行更加便捷和安全"],
     ["C|Supportive","用的是好词",1,"exciting news","文章开头把这件事叫作 exciting news（令人振奋的消息）。这也是好的评价。","支持的","令人振奋的消息"] ],
-  l: "作者说自动驾驶会让出行更便捷、更安全，用的都是好词，说明他支持它，所以选 C。",
+  l: "作者说自动驾驶也许会让出行更便捷、更安全，用的都是好词，说明他支持它，所以选 C。",
   w: {
-    A: "原文说的 may（也许）只是说还没有实现，不是不相信。作者说的是它会带来的好处。",
+    A: "原文说的 may（也许）只是说还没有实现，不是不相信。作者说的是自动驾驶汽车可能带来的好处。",
     B: "作者提醒司机随时准备接管，是在讲安全。原文没有说作者担忧这种汽车。",
     C: "exciting（令人振奋的）、convenient and safe（便捷和安全）都是好的评价。",
     D: "原文没有说作者感到惊讶。exciting 是“令人振奋的”，不是“惊讶的”。" },
@@ -332,7 +332,7 @@
   z: "走出你惯常的阅读风格",
   m: [
     ["G|Step out of","意思一致",8,"Make a change","上一句是小标题“做出改变”。Step out of 是“走出”。从平时的习惯里走出来，就是做出改变。","走出","做出改变"],
-    ["G|usual","说的是平时的习惯",10,"get used to","usual 是“平常的”。下一句的 get used to 是“习惯了”。习惯了读的那一类书，就是平常读的书。","惯常的","习惯了"],
+    ["G|usual","说的是平时的习惯",10,"get used to","usual 是“惯常的”，也就是平常的。下一句的 get used to 是“习惯了”。习惯了读的那一类书，就是平常读的书。","惯常的","习惯了"],
     ["G|style","就是这个词",13,"a new style","这一段最后一句说，给新的风格一个机会。G 选项里也有 style（风格）。走出旧的，才能去试新的。","风格","新的风格"] ],
   l: "这一段劝读者换一类书来读，所以填 G：走出你惯常的阅读风格。",
   w: {
@@ -395,7 +395,7 @@
     C: "好久不见，所以接着问“你去哪儿了”，前后连得上。",
     D: "说的是读过一本书，对话里没有提到书，前后接不上。" },
   k: "补全对话：好久不见的问候",
-  e: "容易错选 A，因为 hear from（收到……的消息）看着也像问候，但它问的是妈妈，不是 Mike。" },
+  e: "容易错选 A，因为 hear from（收到……的消息）看着也像问候，但它说的是你妈妈，不是 Mike。" },
 "47": {
   ask: "这一空是 Tom 问的话，Mike 在下一句回答。看 Mike 回答了什么，就知道 Tom 问了什么。",
   z: "你在那儿待了多长时间",
@@ -458,7 +458,7 @@
 "51": {
   z: "兴趣",
   m: [
-    ["____","固定搭配",2,"in it","have interest in … 是固定的说法：对……有兴趣。空格后面正好是 in it，it（它）指的是这个故事。","","对它"],
+    ["____","固定搭配",2,"in it","have (an) interest in … 是固定的说法：对……有兴趣。空格后面正好是 in it，it（它）指的是这个故事。","","对它"],
     ["____","为什么没兴趣",2,"just a common story for kids","作者起初以为，这只是一个普通的儿童故事。觉得它普通，所以对它没什么兴趣。","","只是一个普通的儿童故事"],
     ["____","也说明没兴趣",3,"tiring","下一句说，长篇小说在作者看来很累人。觉得累人，也说明作者对它没什么兴趣。","","累人"] ],
   l: "“对……有兴趣”要说 interest in，所以选 interest（兴趣）。",
@@ -546,10 +546,10 @@
   z: "孤独",
   m: [
     ["____","要赶走的东西",17,"drive away","drive away 是“赶走、驱散”。人想赶走的是不好的感受，所以空格要填一个不好的感受。","","驱散"],
-    ["____","住的地方是这样",11,"small, lonely island","第 2 段最后一句说，他在一座荒凉的小岛上。lonely 有“荒凉的”意思，也有“孤独的”意思。loneliness 就是由它变来的。","","荒凉的小岛"],
+    ["____","住的地方是这样",11,"small, lonely island","第 2 段最后一句说，他在一座荒凉的小岛上。lonely 有“荒凉的”意思，也有“孤独的”意思。loneliness 就是由 lonely 变来的。","","荒凉的小岛"],
     ["____","没有人陪",11,"no people","同一句还说，岛上没有人烟。一个人都没有，当然会感到孤独。","","没有人烟"] ],
   l: "岛上只有他一个人，他想赶走的是孤独，所以选 loneliness（孤独）。",
-  r: "loneliness 是不可数名词，作 drive away（驱散）的对象。形容词 lonely 把 y 变成 i，再加 ness，就变成名词。",
+  r: "loneliness 是不可数名词，放在 from 后面，说的是要赶走的东西。形容词 lonely 把 y 变成 i，再加 ness，就变成名词。",
   w: {
     A: ["n.","bring happiness to… 给……带来快乐","Good friends can bring us a lot of happiness.","好朋友能给我们带来很多{快乐}。","快乐是好的感受，不用赶走。"],
     B: ["n.","feelings of loneliness 孤独感","Writing letters helped her forget her loneliness.","写信帮她忘掉了{孤独}。","岛上没有别人，写日记能帮他赶走孤独。"],
@@ -589,7 +589,7 @@
 "60": {
   z: "取名",
   m: [
-    ["____","后面是名字",21,"Friday","Friday 平时是“星期五”。这里它的前面没有 on，它是一个人的名字。空格要填一个能给人取名字的动词。","","星期五"],
+    ["____","后面是名字",21,"Friday","Friday 平时是“星期五”。这里 Friday 前面没有 on，是一个人的名字。空格要填一个能给人取名字的动词。","","星期五"],
     ["him","指的是",21,"a man","空格后面的 him（他），指的是前面救下的 a man（一个人）。“叫他星期五”，就是 call him Friday。","他#2","一个人"] ],
   l: "“叫某人什么名字”要说 call sb. + 名字，所以选 called（给……取名）。",
   r: "called 是谓语动词，主语是 he（鲁滨孙）。前面的 saved（救下）是过去式，and 后面的 call 也用过去式，加 ed。",
@@ -624,7 +624,7 @@
   r: "favorite 是形容词，修饰后面的名词 books（书）。one of my favorite books 是“我最喜爱的书之一”，one of 后面的名词用复数。",
   w: {
     A: ["adj.","my favorite book 我最喜爱的书","Treasure Island is my favorite story about the sea.","在讲大海的故事里，我{最喜爱的}是《金银岛》。","和前面读得放不下的感受一致。"],
-    B: ["adj.","a boring movie 无聊的电影","Nobody wanted to listen to his boring speech.","没有人想听他{无聊的}演讲。","这是作者起初的看法。读了以后，他已经改变了想法。"],
+    B: ["adj.","a boring movie 无聊的电影","Nobody wanted to listen to his boring speech.","没有人想听他{无聊的}演讲。","这是作者起初的看法。读了以后，作者已经改变了想法。"],
     C: ["adj.","an expensive coat 昂贵的大衣","That expensive watch was a gift from her uncle.","那块{昂贵的}手表是她叔叔送的礼物。","文章没有说这本书的价钱。"],
     D: ["adj.","a strange noise 奇怪的响声","We heard a strange sound in the forest.","我们在森林里听到一个{奇怪的}声音。","文章没有说这本书奇怪，只说它吸引人，还教会人勇敢。"] },
   k: "形容词辨析：看作者后来的感受",
@@ -662,7 +662,7 @@
   m: [
     ["____","前面有 the",28,"the","空格前面是 the。“the + 最高级”是固定的用法，表示“最……的”。","",""],
     ["____","修饰的是",28,"version of myself","version 是“版本”，version of myself 就是“自己的样子”。the best version of myself 是常用的说法：最好的自己。","","自己"],
-    ["____","这是努力的目标",28,"keep trying to become","作者说会不断努力，想要成为一个样子。努力的目标是成为最好的自己，意思通顺。","","不断努力，成为"] ],
+    ["____","这是努力的目标",28,"keep trying to become","keep trying to become 是“不断努力，成为……”。努力的目标是成为最好的自己，意思通顺。","","不断努力，成为"] ],
   l: "前面有 the，要用最高级，good 的最高级是 best，所以选 best（最好的）。",
   r: "best 是形容词，修饰名词 version。good 的变化要单独记：good（好的）、better（更好的）、best（最好的）。",
   w: {
@@ -701,7 +701,7 @@
   l: "两个 day 中间填 by，组成 day by day（一天天地），所以填 by。填 after 也对，day after day 是“日复一日”。",
   r: "by 是介词，和前后两个 day 组成 day by day，说明时间。介词没有变化，直接填 by。",
   k: "固定搭配：day by day",
-  e: "容易填 and 或 to。day by day 要整个记住，中间用 by。" },
+  e: "容易填 and 或 to。两个 day 中间要用 by 或 after，要整个记住。" },
 "69": {
   ask: "括号里给的是动词 get。要做的事：看前面的动词 wanted，再决定 get 要变成什么样子。",
   z: "站",

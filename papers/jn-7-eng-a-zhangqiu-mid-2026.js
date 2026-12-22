@@ -3175,7 +3175,49 @@ window.JINAN_PAPERS.push({
               "the UK 英国"
             ]
           },
-          "stemZh": "埃拉和艾玛______ (be) 来自英国。"
+          "stemZh": "埃拉和艾玛______ (be) 来自英国。",
+          "sit": {
+            "fill": "are",
+            "en": "Ella and Emma are from the UK.",
+            "zh": "埃拉和艾玛来自英国。",
+            "ask": "空格后面是 from the UK，前面是两个人的名字。be from 是“来自”，提示词 be 要变成合适的样子。\n说现在的情况时，be 有 am、is、are 三种样子。Ella and Emma（埃拉和艾玛）是两个人，要用 are。\n一个人来自哪里是一直不变的事，用一般现在时，所以不用过去的 were。",
+            "parts": [
+              [
+                "Ella and Emma",
+                "埃拉和艾玛",
+                "and 是“和”，把两个人连在一起，所以主语是两个人。"
+              ],
+              [
+                "are",
+                "",
+                "are 是 be 的一种样子，主语不止一个时用。它和后面的 from 合起来才是“来自”。"
+              ],
+              [
+                "from",
+                "来自",
+                "be from 是“来自”，后面接国家或城市。"
+              ],
+              [
+                "the UK",
+                "英国",
+                "the UK 是“英国”，前面要加 the，两个字母都大写。"
+              ]
+            ],
+            "e": "不要填 is。空格前面离得最近的是 Emma 一个人，但主语是 Ella and Emma 两个人，要用 are。",
+            "k": "A and B + are from + 地方：A 和 B 来自……",
+            "w": [
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "the UK",
+                "n.",
+                "英国"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -3195,7 +3237,49 @@ window.JINAN_PAPERS.push({
               "how many 多少（问可数名词数量）"
             ]
           },
-          "stemZh": "—你需要多少个______ (tomato)？\n—只要一个。"
+          "stemZh": "—你需要多少个______ (tomato)？\n—只要一个。",
+          "sit": {
+            "fill": "tomatoes",
+            "en": "—How many tomatoes do you need? —Only one.",
+            "zh": "—你需要多少个西红柿？—只要一个。",
+            "ask": "空格前面是 How many（多少），问的是东西的数量，后面要接东西的名字。提示词 tomato 是“西红柿”。\nHow many 后面的名词要用复数（不止一个的形式）。B 回答 Only one（只要一个），那是回答的数量，不影响问句。\ntomato 用 o 结尾，变复数时加 es，写成 tomatoes。",
+            "parts": [
+              [
+                "How many",
+                "多少个",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数。"
+              ],
+              [
+                "tomatoes",
+                "西红柿",
+                "原形是 tomato（西红柿）。前面有 How many，要用复数，后面加 es。"
+              ],
+              [
+                "do you need",
+                "你需要",
+                "need 是“需要”。问句里 you 前面要加 do，后面的 need 用原形。"
+              ],
+              [
+                "Only one",
+                "只要一个",
+                "only 是“只、仅仅”。one 指一个西红柿，后面省掉了 tomato。"
+              ]
+            ],
+            "e": "常见的错有两个：看到 Only one 就填 tomato；写成 tomatos。tomato 和 potato（土豆）变复数都加 es。不过 o 结尾的词不都这样，photo（照片）只加 s。",
+            "k": "How many + 复数名词 + do you need?",
+            "w": [
+              [
+                "tomato",
+                "n.",
+                "西红柿（复数是 tomatoes）"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -3215,7 +3299,54 @@ window.JINAN_PAPERS.push({
               "piano n. 钢琴"
             ]
           },
-          "stemZh": "—这是谁的钢琴？\n—这是我______ (mother)。"
+          "stemZh": "—这是谁的钢琴？\n—这是我______ (mother)。",
+          "sit": {
+            "fill": "mother's",
+            "en": "—Whose piano is this? —It's my mother's.",
+            "zh": "—这是谁的钢琴？—这是我妈妈的。",
+            "ask": "A 问 Whose piano（谁的钢琴），所以 B 要回答“是谁的”。\n提示词 mother 是“妈妈”，B 要说的是“我妈妈的”，表示钢琴属于她。\n说“某人的”，在人的后面加 's，写成 mother's。后面省掉了 piano（钢琴），因为 A 已经说过了。",
+            "parts": [
+              [
+                "Whose piano",
+                "谁的钢琴",
+                "whose 是“谁的”，后面接东西的名字。piano 是“钢琴”。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这、这个”。变成问句时，is 放到 this 前面。"
+              ],
+              [
+                "It's",
+                "这是#2",
+                "It's 是 It is 的缩写。It（它）指 A 句里的 piano（钢琴）。"
+              ],
+              [
+                "my",
+                "我",
+                "my 是“我的”，说明是我的妈妈。"
+              ],
+              [
+                "mother's",
+                "妈妈的",
+                "mother 后面加 's，是“妈妈的”，这里指妈妈的钢琴。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 mother，变成“它是我妈妈”，意思就错了；写成 mothers，那是“好几位妈妈”，少了撇号。",
+            "k": "回答 Whose …?：It's + 人 + 's（是某人的）",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "piano",
+                "n.",
+                "钢琴"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -3235,7 +3366,49 @@ window.JINAN_PAPERS.push({
               "like doing sth. 喜欢做某事"
             ]
           },
-          "stemZh": "琳达真的______ (like) 阅读。"
+          "stemZh": "琳达真的______ (like) 阅读。",
+          "sit": {
+            "fill": "likes",
+            "en": "Linda really likes reading.",
+            "zh": "琳达真的喜欢阅读。",
+            "ask": "主语是 Linda（琳达），空格后面是 reading（阅读），中间缺一个动词。提示词 like 是“喜欢”。\n喜欢阅读是琳达平时的爱好，用一般现在时。\nLinda 是一个人，不是“我”也不是“你”，所以 like 后面要加 s，写成 likes。",
+            "parts": [
+              [
+                "Linda",
+                "琳达",
+                "Linda 是一个人的名字，后面的动词要跟着她变。"
+              ],
+              [
+                "really",
+                "真的",
+                "really 是“真的、确实”，放在动词 likes 前面，加强语气。它不影响动词加 s。"
+              ],
+              [
+                "likes",
+                "喜欢",
+                "原形是 like（喜欢）。主语 Linda 只有一个人，所以后面加 s。"
+              ],
+              [
+                "reading",
+                "阅读",
+                "like + 动词的 -ing 形式是“喜欢做某事”，所以 read（阅读）写成 reading。"
+              ]
+            ],
+            "e": "不要填 like。Linda 和空格中间隔着 really（真的），很容易忘了主语是一个人，漏掉 s。",
+            "k": "一个人（不是 I 和 you）+ really + 动词加 s：某人真的……",
+            "w": [
+              [
+                "like doing sth.",
+                "phr.",
+                "喜欢做某事"
+              ],
+              [
+                "really",
+                "adv.",
+                "真的；确实"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -3255,7 +3428,54 @@ window.JINAN_PAPERS.push({
               "shoe n. 鞋子（常用复数 shoes）"
             ]
           },
-          "stemZh": "辛迪，我找不到我的鞋子了。你看见______ (they) 了吗？"
+          "stemZh": "辛迪，我找不到我的鞋子了。你看见______ (they) 了吗？",
+          "sit": {
+            "fill": "them",
+            "en": "Cindy, I can't find my shoes. Do you see them?",
+            "zh": "辛迪，我找不到我的鞋子了。你看见它们了吗？",
+            "ask": "空格在 see（看见）后面，要说看见的是什么。上一句说找不到 my shoes（我的鞋子），所以这里指的就是鞋子。\n鞋子不止一只，用“它们”来代替，提示词 they 正是“它们”。\nthey 只能放在动词前面当主语，放在动词 see 后面时，要变成 them。",
+            "parts": [
+              [
+                "Cindy",
+                "辛迪",
+                "Cindy 是对方的名字，先叫她一声，再说事情。"
+              ],
+              [
+                "I can't find",
+                "我找不到",
+                "can't 是 cannot（不能）的缩写，后面的动词用原形。find 是“找到”，合起来是“找不到”。"
+              ],
+              [
+                "my shoes",
+                "我的鞋子",
+                "shoe 是“鞋”，一双鞋有两只，所以加 s。"
+              ],
+              [
+                "Do you see",
+                "你看见",
+                "see 是“看见”。问句里 you 前面加 Do，后面的 see 用原形。"
+              ],
+              [
+                "them",
+                "它们",
+                "them 指上一句的 my shoes（我的鞋子）。they 放到动词后面，要变成 them。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 they，动词后面不能用 they；填 it，it 只能指一个东西，shoes 不止一只。",
+            "k": "动词 + them：they 放在动词后面要变成 them",
+            "w": [
+              [
+                "them",
+                "pron.",
+                "他们；她们；它们（放在动词后面）"
+              ],
+              [
+                "shoe",
+                "n.",
+                "鞋"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -3275,7 +3495,49 @@ window.JINAN_PAPERS.push({
               "schoolbag n. 书包"
             ]
           },
-          "stemZh": "我现在______ (需要) 一个新书包。"
+          "stemZh": "我现在______ (需要) 一个新书包。",
+          "sit": {
+            "fill": "need",
+            "en": "I need a new schoolbag now.",
+            "zh": "我现在需要一个新书包。",
+            "ask": "空格前面是 I（我），后面是 a new schoolbag（一个新书包），中间缺一个动词。\n提示的中文是“需要”，对应的词是 need。\n说的是现在的情况，用一般现在时。主语是 I，动词用原形，所以 need 不用变。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，什么时候都大写。"
+              ],
+              [
+                "need",
+                "需要",
+                "need 是“需要”，后面直接接需要的东西。主语是 I，后面不加 s。"
+              ],
+              [
+                "a new schoolbag",
+                "一个新书包",
+                "new 是“新的”。schoolbag 是“书包”，只有一个，前面用 a。"
+              ],
+              [
+                "now",
+                "现在",
+                "now 是“现在”，英语里常放在句子最后。"
+              ]
+            ],
+            "e": "不要看到 now（现在）就写成 am needing。need 说的是心里需要，不是正在做的动作，一般不加 -ing。也不要写成 needs，主语是 I，不加 s。",
+            "k": "I need + 东西：我需要……",
+            "w": [
+              [
+                "need",
+                "v.",
+                "需要"
+              ],
+              [
+                "schoolbag",
+                "n.",
+                "书包"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -3295,7 +3557,49 @@ window.JINAN_PAPERS.push({
               "daughter n. 女儿"
             ]
           },
-          "stemZh": "我叔叔有一个______ (儿子) 和一个女儿。"
+          "stemZh": "我叔叔有一个______ (儿子) 和一个女儿。",
+          "sit": {
+            "fill": "son",
+            "en": "My uncle has a son and a daughter.",
+            "zh": "我叔叔有一个儿子和一个女儿。",
+            "ask": "空格前面是 has a（有一个），后面是 and a daughter（和一个女儿），缺的是一个家人的叫法。\n提示的中文是“儿子”，对应的词是 son，和后面的 daughter（女儿）正好是一对。\na 是“一个”，所以 son 用本来的样子，后面不加 s。",
+            "parts": [
+              [
+                "My uncle",
+                "我叔叔",
+                "uncle 是“叔叔”，也可以指伯伯、舅舅、姑父、姨父。"
+              ],
+              [
+                "has a",
+                "有一个",
+                "My uncle 是一个人，不是“我”也不是“你”，所以 have（有）要变成 has。a 是“一个”。"
+              ],
+              [
+                "son",
+                "儿子",
+                "son 是“儿子”。前面有 a，只有一个，后面不加 s。"
+              ],
+              [
+                "and a daughter",
+                "和一个女儿",
+                "and 是“和”。daughter 是“女儿”，中间的 gh 不发音，写的时候不要漏。"
+              ]
+            ],
+            "e": "不要写成 sun。sun 是“太阳”，和 son 读音一样，拼写不一样，“儿子”中间的字母是 o。",
+            "k": "has a son and a daughter：有一个儿子和一个女儿",
+            "w": [
+              [
+                "son",
+                "n.",
+                "儿子"
+              ],
+              [
+                "daughter",
+                "n.",
+                "女儿"
+              ]
+            ]
+          }
         },
         {
           "id": "73",
@@ -3315,7 +3619,54 @@ window.JINAN_PAPERS.push({
               "slowly adv. 慢慢地"
             ]
           },
-          "stemZh": "你能为我们慢慢地______ (拼写) 你的名字吗？"
+          "stemZh": "你能为我们慢慢地______ (拼写) 你的名字吗？",
+          "sit": {
+            "fill": "spell",
+            "en": "Can you spell your name slowly for us?",
+            "zh": "你能为我们慢慢地拼写你的名字吗？",
+            "ask": "空格前面是 Can you（你能），后面是 your name（你的名字），中间缺一个动词，说对名字做什么。\n提示的中文是“拼写”，对应的词是 spell。\n前面有 can（能），后面的动词用原形，所以 spell 不用变。",
+            "parts": [
+              [
+                "Can you",
+                "你能",
+                "can 是“能”。变成问句时，Can 放到 you 前面。"
+              ],
+              [
+                "spell",
+                "拼写",
+                "spell 是“拼写”，就是把一个词的字母按顺序一个一个说出来或写出来。前面有 can，用原形。"
+              ],
+              [
+                "your name",
+                "你的名字",
+                "your 是“你的”，name 是“名字”。"
+              ],
+              [
+                "slowly",
+                "慢慢地",
+                "slow 是“慢的”，加 ly 变成 slowly，是“慢慢地”，说明怎样拼写。"
+              ],
+              [
+                "for us",
+                "为我们",
+                "for 是“为”。us 是“我们”，放在 for 后面，不能写成 we。"
+              ]
+            ],
+            "e": "常见的错有两个：少写一个 l，写成 spel；填 write（写），write 只是“写”，不是“拼写”。",
+            "k": "Can you + 动词原形 …?：你能……吗？",
+            "w": [
+              [
+                "spell",
+                "v.",
+                "拼写"
+              ],
+              [
+                "slowly",
+                "adv.",
+                "慢慢地"
+              ]
+            ]
+          }
         },
         {
           "id": "74",
@@ -3335,7 +3686,49 @@ window.JINAN_PAPERS.push({
               "school show 校园演出"
             ]
           },
-          "stemZh": "我们在学校演出中有很大的______ (乐趣)。"
+          "stemZh": "我们在学校演出中有很大的______ (乐趣)。",
+          "sit": {
+            "fill": "fun",
+            "en": "We have great fun at the school show.",
+            "zh": "我们在学校演出中有很大的乐趣。",
+            "ask": "空格前面是 have great（有很大的），后面缺一个名词，说有很大的什么。\n提示的中文是“乐趣”，对应的词是 fun。have fun 是“玩得开心”，中间加上 great，就是“玩得很开心、有很大的乐趣”。\nfun 不能一个一个数，所以前面不加 a，后面也不加 s。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，是玩得开心的人。"
+              ],
+              [
+                "have great",
+                "有很大的",
+                "have 是“有”。great 是“很大的、极好的”，说明后面的 fun。"
+              ],
+              [
+                "fun",
+                "乐趣",
+                "fun 是“乐趣”。have great fun 是一个搭配，意思是“玩得很开心”。"
+              ],
+              [
+                "at the school show",
+                "在学校演出中",
+                "show 是“演出、表演”。说在某个活动上，前面用 at。"
+              ]
+            ],
+            "e": "常见的错有两个：写成 funs，fun 不能数，不加 s；写成 funny，funny 是“好笑的”，have great 后面要接名词 fun。",
+            "k": "have (great) fun：玩得（很）开心",
+            "w": [
+              [
+                "fun",
+                "n.",
+                "乐趣；快乐"
+              ],
+              [
+                "have fun",
+                "phr.",
+                "玩得开心"
+              ]
+            ]
+          }
         },
         {
           "id": "75",
@@ -3355,7 +3748,54 @@ window.JINAN_PAPERS.push({
               "the same hobby 相同的爱好"
             ]
           },
-          "stemZh": "露西和凯特是______ (同班同学)，而且她们有相同的爱好。"
+          "stemZh": "露西和凯特是______ (同班同学)，而且她们有相同的爱好。",
+          "sit": {
+            "fill": "classmates",
+            "en": "Lucy and Kate are classmates and they have the same hobby.",
+            "zh": "露西和凯特是同班同学，而且她们有相同的爱好。",
+            "ask": "空格前面是 Lucy and Kate are（露西和凯特是），后面要说她们是什么人。\n提示的中文是“同班同学”，对应的词是 classmate。class 是“班级”，mate 是“伙伴”。\nLucy and Kate 是两个人，前面又用了 are，所以要用复数（不止一个的形式），后面加 s，写成 classmates。",
+            "parts": [
+              [
+                "Lucy and Kate are",
+                "露西和凯特是",
+                "and 把两个人连在一起，主语是两个人，所以用 are。"
+              ],
+              [
+                "classmates",
+                "同班同学",
+                "原形是 classmate（同班同学）。说的是两个人，所以后面加 s。"
+              ],
+              [
+                "and",
+                "而且",
+                "and 在这里连接前后两句话，是“而且”。"
+              ],
+              [
+                "they have",
+                "她们有",
+                "they（她们）指 Lucy and Kate。主语是两个人，have（有）不用变成 has。"
+              ],
+              [
+                "the same hobby",
+                "相同的爱好",
+                "same 是“相同的”，前面要加 the。hobby 是“爱好”。"
+              ]
+            ],
+            "e": "不要漏掉 s，写成 classmate。前面是 are，说的是两个人。也不要拆开写成 class mates，它是一个词。",
+            "k": "A and B are + 复数名词：A 和 B 是……",
+            "w": [
+              [
+                "classmate",
+                "n.",
+                "同班同学"
+              ],
+              [
+                "the same",
+                "phr.",
+                "相同的"
+              ]
+            ]
+          }
         }
       ]
     },

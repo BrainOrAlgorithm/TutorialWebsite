@@ -4201,7 +4201,8 @@ window.JINAN_PAPERS.push({
               "especially adv. 尤其；特别",
               "traditional Chinese medicine (TCM) 传统中药；中医"
             ]
-          }
+          },
+          "stemZh": "传统中药（TCM）食品正变得受欢迎，______ (especial) 在年轻人当中。"
         },
         {
           "id": "67",
@@ -4220,7 +4221,8 @@ window.JINAN_PAPERS.push({
               "add... to... 把……添加到……",
               "in order to 为了"
             ]
-          }
+          },
+          "stemZh": "人们把中药加______饮料、面包和火锅里，为了让它们更特别。"
         },
         {
           "id": "68",
@@ -4239,7 +4241,8 @@ window.JINAN_PAPERS.push({
               "comfortable adj. 舒适的",
               "make sb. feel... 让某人感到……"
             ]
-          }
+          },
+          "stemZh": "许多茶店出售美味并且让人感到______ (comfort) 的中药茶。"
         },
         {
           "id": "69",
@@ -4257,7 +4260,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cake shop 蛋糕店"
             ]
-          }
+          },
+          "stemZh": "一些蛋糕店在______ (they) 食品里使用像陈皮和枸杞这样的中药。"
         },
         {
           "id": "70",
@@ -4276,7 +4280,8 @@ window.JINAN_PAPERS.push({
               "one of the + 最高级 + 复数名词 最……的……之一",
               "customer n. 顾客"
             ]
-          }
+          },
+          "stemZh": "在非常关心健康的顾客当中，这是______ (popular) 菜品之一。"
         },
         {
           "id": "71",
@@ -4296,7 +4301,8 @@ window.JINAN_PAPERS.push({
               "such as 例如",
               "potato chips 薯片"
             ]
-          }
+          },
+          "stemZh": "许多人喜欢中药菜品，因为他们相信，对他们的身体来说，这些菜品比饼干和薯片这样的______ (snack) 更好。"
         },
         {
           "id": "72",
@@ -4315,7 +4321,8 @@ window.JINAN_PAPERS.push({
               "expert n. 专家",
               "in the right way 用正确的方式"
             ]
-          }
+          },
+          "stemZh": "一些专家说，我们应该用正确的方式______ (eat) 中药食品。"
         },
         {
           "id": "73",
@@ -4335,7 +4342,8 @@ window.JINAN_PAPERS.push({
               "solve health problems 解决健康问题",
               "choice n. 选择"
             ]
-          }
+          },
+          "stemZh": "它可能不会很快解决健康问题，______它是一个很棒的选择。"
         },
         {
           "id": "74",
@@ -4354,7 +4362,8 @@ window.JINAN_PAPERS.push({
               "fantastic adj. 极好的",
               "mix A with B 将 A 与 B 融合"
             ]
-          }
+          },
+          "stemZh": "中药食品是把健康和好味道融合在一起的______极好的方式。"
         },
         {
           "id": "75",
@@ -4373,7 +4382,8 @@ window.JINAN_PAPERS.push({
               "connect A with B 将 A 与 B 联系起来",
               "traditional culture 传统文化"
             ]
-          }
+          },
+          "stemZh": "它还把年轻人和传统文化______ (connect)。"
         }
       ],
       "translation": [

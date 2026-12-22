@@ -4706,7 +4706,64 @@ window.JINAN_PAPERS.push({
               "improve 提高"
             ]
           },
-          "stemZh": "A：你是怎样提高英语的？\nB：______。"
+          "stemZh": "A：你是怎样提高英语的？\nB：______。",
+          "sit": {
+            "en": "I improve my English by keeping a diary in English.",
+            "zh": "我通过用英语写日记来提高英语。",
+            "see": "图里的台灯下面有一个翻开的本子。左边一页写着“日记本”，右边一页写满了像英文的字，本子上还有一支笔。",
+            "ask": "A 问 How do you improve your English?（你是怎样提高英语的？）B 要说出一种办法，看图是用英语写日记。\n说用什么办法，用 by（通过）+ 动词的 -ing 形式。\nA 用的是 do，问的是平时的做法，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 回答时换成 I（我）。"
+              ],
+              [
+                "improve my English",
+                "提高英语",
+                "improve 是“提高”。主语是 I，动词用原形。A 说 your（你的），B 回答时换成 my（我的）。"
+              ],
+              [
+                "by",
+                "通过",
+                "by 是“通过”，后面说用的办法。"
+              ],
+              [
+                "keeping a diary",
+                "写日记",
+                "keep a diary 是“写日记”。by 后面接动词，用 -ing 形式，所以写成 keeping。"
+              ],
+              [
+                "in English",
+                "用英语",
+                "in + 语言，是“用某种语言”。in English 是“用英语”。"
+              ]
+            ],
+            "also": [
+              [
+                "I improve my English by writing a diary in English.",
+                "write a diary 也是“写日记”"
+              ],
+              [
+                "I improve my English by keeping an English diary.",
+                "an English diary 是“一本英语日记”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 by keep a diary，by 后面的动词要加 ing；只写 By keeping a diary，题目要求写完整的句子，要有 I improve my English。",
+            "k": "说用什么办法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "improve",
+                "v.",
+                "提高；改进"
+              ],
+              [
+                "keep a diary",
+                "phr.",
+                "写日记"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4734,7 +4791,9 @@ window.JINAN_PAPERS.push({
             "Could you please tell me how to get to the bookshop?",
             "Could you please tell me how I can get to the bookshop?",
             "Could you tell me how to get to the bookshop?",
-            "Can you tell me how to get to Xinhua Bookstore?"
+            "Can you tell me how to get to Xinhua Bookstore?",
+            "Can you please tell me how to get to the bookstore?",
+            "Could you please tell me the way to the bookstore?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 九上Unit 3核心句型（礼貌问路 + 宾语从句/疑问词+不定式）",
@@ -4747,7 +4806,59 @@ window.JINAN_PAPERS.push({
               "get to 到达"
             ]
           },
-          "stemZh": "A：打扰一下。______？\nB：当然可以。你可以乘公共汽车去那里。"
+          "stemZh": "A：打扰一下。______？\nB：当然可以。你可以乘公共汽车去那里。",
+          "sit": {
+            "en": "Could you please tell me how to get to the bookstore?",
+            "zh": "请问你能告诉我怎么去书店吗？",
+            "see": "图里是一家店的门口，门上面写着“新华书店”。",
+            "ask": "B 说 You can go there by bus（你可以乘公共汽车去那里），说的是去的方式。there（那里）指图里的书店，所以 A 问的是怎么去书店。\nB 先回答 Sure（当然可以），说明 A 在客气地请 B 帮忙，用 Could you please … 开头。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "Could you please … 用来客气地请人帮忙，后面的动词用原形。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”，后面直接接人，所以是 tell me。"
+              ],
+              [
+                "how to get to",
+                "怎么去",
+                "how to + 动词原形，是“怎么做某事”。get to 是“到达”，后面接地方。"
+              ],
+              [
+                "the bookstore",
+                "书店",
+                "bookstore 是“书店”，由 book（书）和 store（商店）合成。问的是图里这一家，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please tell me how I can get to the bookstore?",
+                "how 后面写完整的 I can get to，意思一样"
+              ],
+              [
+                "Can you tell me how to get to the bookstore?",
+                "用 Can 来问也可以，没有 Could 那么客气"
+              ]
+            ],
+            "e": "常见的错有两个：写成 tell me how can I get to，tell me 后面要先写 I 再写 can，是 how I can get to；漏掉 get 后面的 to，写成 get the bookstore。",
+            "k": "客气地问路：Could you please tell me how to get to + 地方?",
+            "w": [
+              [
+                "get to",
+                "phr.",
+                "到达（某个地方）"
+              ],
+              [
+                "bookstore",
+                "n.",
+                "书店"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4793,7 +4904,64 @@ window.JINAN_PAPERS.push({
               "Spring Festival couplets 春联"
             ]
           },
-          "stemZh": "A：春节期间，人们通常做什么？\nB：______。"
+          "stemZh": "A：春节期间，人们通常做什么？\nB：______。",
+          "sit": {
+            "en": "They usually put up Spring Festival couplets.",
+            "zh": "他们通常贴春联。",
+            "see": "图里有两个人站在门的两边，正在贴春联。门中间有一个“福”字。",
+            "ask": "A 问 What do people usually do during the Spring Festival?（春节期间，人们通常做什么？）B 要说出春节时做的一件事，看图是贴春联。\nA 用了 do 和 usually（通常），问的是每年都做的事，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people（人们）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，A 句里也有这个词。它放在动词 put 前面。"
+              ],
+              [
+                "put up",
+                "贴",
+                "put up 是“张贴、挂起”。主语 They 不止一个人，动词用原形，不加 s。"
+              ],
+              [
+                "Spring Festival couplets",
+                "春联",
+                "Spring Festival 是“春节”，couplet 是“对联”，合起来是“春联”。贴的不止一张，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "People usually put up Spring Festival couplets.",
+                "不用 They，直接写 People（人们）"
+              ],
+              [
+                "They usually put up couplets.",
+                "A 句里已经说了春节，只写 couplets（对联）也清楚"
+              ]
+            ],
+            "e": "不要写成 They are putting up couplets。图里的人虽然正在贴，但 A 问的是人们通常做什么，要用一般现在时 put up。",
+            "k": "说通常做的事：They + usually + 动词原形",
+            "w": [
+              [
+                "put up",
+                "phr.",
+                "张贴；挂起"
+              ],
+              [
+                "couplet",
+                "n.",
+                "对联"
+              ],
+              [
+                "the Spring Festival",
+                "phr.",
+                "春节"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4817,7 +4985,8 @@ window.JINAN_PAPERS.push({
             "Teng Fei used to ride a bicycle to school.",
             "Teng Fei used to go to school by bike.",
             "Teng Fei used to get to school by bike.",
-            "Teng Fei used to ride a bike."
+            "Teng Fei used to ride a bike.",
+            "He used to cycle to school."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 九上Unit 4核心句型（used to do sth. 过去常常）",
@@ -4831,7 +5000,59 @@ window.JINAN_PAPERS.push({
               "take the subway 乘地铁"
             ]
           },
-          "stemZh": "A：Teng Fei 怎样去学校？\nB：______。但是现在他乘地铁。"
+          "stemZh": "A：Teng Fei 怎样去学校？\nB：______。但是现在他乘地铁。",
+          "sit": {
+            "en": "He used to ride a bike to school.",
+            "zh": "他过去常常骑自行车去学校。",
+            "see": "图分成左右两半。左边是一个男生骑着自行车，右边是一个男生站在地铁车厢里。",
+            "ask": "A 问 How does Teng Fei get to school?（Teng Fei 怎样去学校？）问的是去学校的方式。\nB 在空格后面说 But now he takes the subway（但是现在他乘地铁）。But now（但是现在）说明以前不一样，所以空格要说以前怎么去。看左边的图，是骑自行车。\n以前常常做、现在不做了，用 used to + 动词原形。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Teng Fei。"
+              ],
+              [
+                "used to",
+                "过去常常",
+                "used to 是“过去常常”，说以前常做、现在不做了，和后面的 But now 正好对上。"
+              ],
+              [
+                "ride a bike",
+                "骑自行车",
+                "ride 是“骑”，bike 是“自行车”。used to 后面的动词用原形，所以是 ride。"
+              ],
+              [
+                "to school",
+                "去学校",
+                "to 是“到、往”。to school 是“去学校上学”，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He used to go to school by bike.",
+                "by + 交通工具，是“乘、骑……”，by 后面不加 a"
+              ],
+              [
+                "He used to ride a bike.",
+                "A 句里已经说了去学校，不写 to school 也清楚"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He used to riding a bike，“过去常常”的 used to 后面用动词原形 ride；写成 He is used to ride a bike，这里不能加 is。",
+            "k": "以前常做、现在不做了：主语 + used to + 动词原形",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常"
+              ],
+              [
+                "ride a bike",
+                "phr.",
+                "骑自行车"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4866,7 +5087,60 @@ window.JINAN_PAPERS.push({
               "leaf (pl. leaves) 树叶"
             ]
           },
-          "stemZh": "A：真漂亮！______？\nB：它是用树叶做的。"
+          "stemZh": "A：真漂亮！______？\nB：它是用树叶做的。",
+          "sit": {
+            "en": "What is the cap made of?",
+            "zh": "这顶帽子是什么做的？",
+            "see": "图里是一顶有帽檐的帽子，表面是用一片一片的树叶拼成的。",
+            "ask": "B 回答 It is made of leaves（它是用树叶做的），说的是材料，所以 A 问的是“什么做的”。\nA 先说 Beautiful!（真漂亮！），夸的是图里的帽子。B 说的 It（它）也指这顶帽子，所以 A 问的就是这顶帽子。\nB 用的是 is made of，A 也用 is，说现在的情况。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问材料是什么，用 What 开头。"
+              ],
+              [
+                "is",
+                "是",
+                "the cap 只有一顶，所以用 is。变成问句时，is 放到 the cap 前面。"
+              ],
+              [
+                "the cap",
+                "这顶帽子",
+                "cap 是有帽檐的帽子，图里就是这种。"
+              ],
+              [
+                "made of",
+                "做的",
+                "be made of 是“由……做成”。made 是 make（做）的过去分词，帽子是被人做出来的，所以用 made。"
+              ]
+            ],
+            "also": [
+              [
+                "What is this hat made of?",
+                "hat 也是“帽子”，this hat 是“这顶帽子”"
+              ]
+            ],
+            "e": "不要漏掉最后的 of，写成 What is the cap made? B 的回答里有 made of，问的时候 of 也要留在句子末尾。",
+            "k": "问材料：What is + 东西 + made of?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "由……做成"
+              ],
+              [
+                "cap",
+                "n.",
+                "（有帽檐的）帽子"
+              ],
+              [
+                "leaf",
+                "n.",
+                "树叶（复数是 leaves）"
+              ]
+            ]
+          }
         }
       ]
     },

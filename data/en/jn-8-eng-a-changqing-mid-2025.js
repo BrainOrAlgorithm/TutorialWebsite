@@ -16,7 +16,7 @@
 "22": {
   ask: "问的是：TDS 最在乎什么。在海报上找“最重要”这样的话，再看它说的是哪件事。",
   m: [
-    ["题目|care about most","意思相同",9,"the most important","题目问 TDS 最在乎什么。海报说，有一件事对他们来说是 the most important（最重要的）。最重要的事，就是最在乎的事。","最在乎","最重要的"],
+    ["题目|care about most","意思相同",9,"the most important","海报说，有一件事是 the most important for us（对我们来说最重要的）。us（我们）就是 TDS。最重要的事，就是最在乎的事。","最在乎","最重要的"],
     ["9|That","指的是",8,"parents and children to work together","That（那）指的是上一句说的事：父母和孩子一起合作。","那","父母和孩子一起合作"],
     ["D|Parents and children work together","说的是同一件事",8,"parents and children to work together","D 选项和这一句用的词几乎一样，说的都是父母和孩子一起合作。","父母和孩子一起合作","父母和孩子一起合作"] ],
   l: "对 TDS 来说最重要的，是父母和孩子一起合作，所以选 D。",
@@ -70,7 +70,7 @@
 "26": {
   ask: "问的是：关于这个小男孩，哪一句说得对。先看第 1 段怎样介绍他和他的父母，再一个一个核对选项。",
   m: [
-    ["题目|the little boy","指的是",2,"a little boy","题目里的 the little boy（这个小男孩），就是第 1 段第一句里的 a little boy（一个小男孩）。","这个小男孩","一个小男孩"],
+    ["D|the son","说的就是他",2,"a little boy","第 1 段第一句说，a little boy（一个小男孩）和 his parents（他的父母）住在一起。他是父母的孩子，也就是他们的儿子。","儿子","一个小男孩"],
     ["3|They","指的是",2,"his parents","这一句的 They（他们），指的是上一句里的 his parents（他的父母）。","他们","他的父母"],
     ["D|poor farmers","就是这两个词",3,"poor farmers","这一句说，男孩的父母是 poor farmers（贫穷的农民）。所以男孩就是贫穷农民的儿子。","贫穷农民","贫穷的农民"] ],
   l: "男孩的父母是贫穷的农民，他就是贫穷农民的儿子，所以选 D。",
@@ -78,7 +78,7 @@
     A: "原文说他 worked very hard（干得非常努力），和“懒”正好相反。",
     B: "原文说他的父母是 poor farmers（贫穷的农民），和“非常富有”正好相反。",
     C: "原文没有说他害羞，只说他敲了门，还向女孩询问金色窗户的事。",
-    D: "和原文的 They were poor farmers（他们是贫穷的农民）一致。" },
+    D: "原文说他的父母 were poor farmers（是贫穷的农民）。他是父母的儿子，所以这一项对。" },
   k: "判断正误：把选项和原文核对",
   e: "" },
 "27": {
@@ -101,7 +101,7 @@
     ["题目|have a free day","就在这一句",9,"have a free day","父亲对男孩说，他可以 have a free day（有一天空闲时间）。原因也写在这一句里。","有一天空闲时间","有一天空闲时间"],
     ["题目|Why","原因在它前面",9,"so","题目问的是原因。so 是“所以”，它前面说的是原因，后面说的是结果。","为什么","所以"],
     ["A|did a good job","意思相同",9,"finished the work well","so 前面说，男孩 finished the work well（把活儿干得很好）。did a good job 也是“干得很好”。","干得很好","把活儿干得很好"] ],
-  l: "因为男孩把活儿干得很好，父亲才让他休息一天，所以选 A。",
+  l: "因为男孩把活儿干得很好，父亲说他可以有一天空闲时间，所以选 A。",
   w: {
     A: "和原文的 finished the work well（把活儿干得很好）意思一样。",
     B: "Go and have a good time（去玩得开心吧）是父亲让他去做的事，不是有空闲时间的原因。",
@@ -143,7 +143,7 @@
   m: [
     ["题目|CleanBot","就是它",2,"a small robot","CleanBot 是玛雅造的那个小机器人的名字。四个选项里的 It（它），指的都是这个小机器人。","CleanBot","一个小机器人"],
     ["A|on the beach","就是这个地方",2,"on the beach","这一句说，机器人能在海滩上找到并捡起瓶子。捡瓶子就是它的工作，所以它在海滩上工作。","在海滩上","在海滩上"],
-    ["A|on the beach","也在海滩",8,"at the beach","第 3 段说，玛雅带它去海滩做测试，它捡起了 42 个瓶子。这也说明它是在海滩工作的。","在海滩上","去海滩"] ],
+    ["A|on the beach","也在海滩",8,"at the beach","第 3 段说，玛雅带它去海滩做测试，它捡起了 42 个瓶子。这也说明它是在海滩工作的。","在海滩上","海滩"] ],
   l: "这个机器人在海滩上捡瓶子，所以选 A：它在海滩上工作。",
   w: {
     A: "和原文的 find and pick up bottles on the beach（在海滩上找到并捡起瓶子）一致。",
@@ -183,13 +183,13 @@
   ask: "问的是：海滩测试带来了什么好结果。先找到 After the test（测试之后），再看后面发生了什么事。",
   m: [
     ["题目|the beach test","从这里往后找",13,"After the test","第 5 段开头说 After the test（测试之后）。测试带来了什么结果，就写在它后面。","海滩测试","测试之后"],
-    ["D|make robots","说的是同一件事",14,"make their own cleaning robots","许多国家的学生给玛雅发电子邮件。他们说，想要制造自己的清洁机器人。","制造机器人","制造自己的清洁机器人"],
+    ["D|make robots","说的是同一件事",14,"make their own cleaning robots","来自不同国家的许多学生给玛雅发了电子邮件。他们说，想要制造自己的清洁机器人。","制造机器人","制造自己的清洁机器人"],
     ["D|encouraged others","意思相同",15,"encourage so many people","这一句说，玛雅的小机器人能鼓励这么多人。so many people（这么多人）就是 D 选项里的 others（其他人）。","鼓励了其他人","鼓励这么多人"] ],
   l: "测试之后，许多学生受到鼓励，也想造清洁机器人，所以选 D。",
   w: {
     A: "原文没有说赚钱，只说做机器人 don't need much money（不需要很多钱）。",
     B: "原文只说有人在观看测试（watching the test），没有说测试把许多人带到了海滩。",
-    C: "原文说玛雅 still working on improving the robot（仍然在努力改进这个机器人），没有说清洁能力已经提高了。",
+    C: "原文说玛雅 is still working on improving the robot（仍然在努力改进这个机器人），没有说清洁能力已经提高了。",
     D: "和原文的 encourage so many people（鼓励这么多人）一致。" },
   k: "细节理解：找测试带来的结果",
   e: "容易错选 C，因为原文有 improving（改进），但那是玛雅还在做的事，不是测试已经带来的结果。" },
@@ -255,7 +255,7 @@
     ["题目|Dr. Lisa Ray's words","就在这一段",17,"Dr. Lisa Ray said","第 5 段引号里的话，都是莉萨·雷博士说的。答案就在这几句话里找。","莉萨·雷博士的话","莉萨·雷博士说"],
     ["D|Octopus language","指的是",18,"this special language","this special language（这种特殊的语言），指的就是章鱼互相交流用的语言。","章鱼的语言","这种特殊的语言"],
     ["D|still needs more study","意思一致",18,"just starting to learn","just starting to learn 是“才刚刚开始学习”。刚刚开始，说明还有很多不懂的地方，还需要更多的研究。","仍然需要更多的研究","才刚刚开始学习"] ],
-  l: "博士说，人们才刚刚开始学习怎样理解章鱼的语言，所以还需要更多的研究，选 D。",
+  l: "博士说，我们才刚刚开始学习怎样理解章鱼的语言，说明还需要更多的研究，所以选 D。",
   w: {
     A: "原文说才刚刚开始学习怎样理解它（just starting to learn），说明现在还没有弄懂，不能说容易。",
     B: "原文说这个发现改变了我们对章鱼有多聪明的理解，又说它们会互相发送信息。这不是在说它们没那么聪明。",
@@ -456,25 +456,26 @@
   z: "谎言",
   m: [
     ["6|it","指的是",13,"the lie","下一句说 Your job is to find it（你们的任务是找到它）。it（它）就是老师藏的东西。第 4 段又说到 find the lie（找到谎言），所以藏的就是谎言。","它","谎言"],
-    ["____","说的就是它",21,"the lie I hid","第 6 段老师问：还记得我藏的那个谎言吗？hid 是 hide（藏）的过去式。可见老师说自己藏的是 lie（谎言）。","","我藏的那个谎言"] ],
-  l: "后面几段说到要找的、老师说藏起来的，都是 lie，所以选 lie（谎言）。",
+    ["____","说的就是它",21,"the lie I hid","第 6 段老师问：还记得我藏的那个谎言吗？hid 是 hide（藏）的过去式。可见老师说自己藏的是 lie（谎言）。","","我藏的那个谎言"],
+    ["____","标题里就有",1,"Lie","文章的标题说的就是李老师的 Lie（谎言）。标题已经告诉我们，这个故事和谎言有关。","","谎言"] ],
+  l: "标题里有“谎言”，后面几段说要找的、老师说藏起来的，也都是 lie，所以选 lie（谎言）。",
   r: "lie 在这里是可数名词，作动词 hide（藏）的宾语。前面有 a，所以用单数。",
   w: {
     A: ["n.","write with a pencil 用铅笔写","I drew a small map with a pencil in class.","我在课上用{铅笔}画了一张小地图。","后面大家要从老师说的话里去找，铅笔不会藏在话里。"],
     B: ["n.","a gift for sb. 给某人的礼物","We bought a gift for our teacher last Friday.","上周五，我们给老师买了一份{礼物}。","后面说要找的是 the lie（谎言），没有说到礼物。"],
     C: ["n.","tell a lie 说谎","He told a lie, but nobody believed him.","他说了一个{谎言}，但是没有人相信他。","和后面的 find the lie（找到谎言）、the lie I hid（我藏的那个谎言）一致。"],
     D: ["n.","win a prize 获奖","Our teacher gave a small prize to the winner.","老师给获胜的人发了一份小{奖品}。","后面说要找的是 the lie（谎言），没有说到奖品。"] },
-  k: "名词辨析：看后面几段要找什么",
+  k: "名词辨析：看标题和后面几段",
   e: "容易错选 B 或 D，因为做游戏常常有礼物和奖品，但后面几段说要找的是 the lie（谎言）。" },
 "53": {
   z: "无聊的",
   m: [
-    ["but","前后意思相反",9,"exciting","but 是“但是”，前后意思要相反。后面说变得 exciting（令人兴奋的），前面就要说学习地方和地图本来不好玩。后面的 it（它）指的也是这件事。","但是","令人兴奋"],
+    ["but","前后意思相反",9,"exciting","but 是“但是”，前后意思要相反。后面的 it（它）指的是学习地方和地图这件事。后面说这件事变得 exciting（令人兴奋的），前面就要说它本来不好玩。","但是","令人兴奋"],
     ["this","指的是",8,"turn geography into a game","but 后面的 this（这），指的是上一句说的事：把地理变成一个游戏。变成游戏以后才令人兴奋，说明本来很无聊。","这","把地理变成一个游戏"] ],
   l: "“令人兴奋”的反面是“无聊”，所以选 boring（无聊的）。",
   r: "boring 是形容词，放在 was 后面，说明学习地方和地图这件事怎么样。说事情无聊用 boring，说人感到无聊用 bored。",
   w: {
-    A: ["adj.","be easy for sb. 对某人来说容易","This question is easy for most of the students.","这道题对大多数学生来说很{容易}。","“容易的”和 exciting（令人兴奋的）不是相反的意思，和 but（但是）配不上。"],
+    A: ["adj.","be easy for sb. 对某人来说容易","This question is easy for most students in our class.","这道题对我们班大多数学生来说很{容易}。","“容易的”和 exciting（令人兴奋的）不是相反的意思，和 but（但是）配不上。"],
     B: ["adj.","a fun game 一个有趣的游戏","We played a fun game in class this morning.","今天早上，我们在课上玩了一个{有趣的}游戏。","“有趣的”和 exciting（令人兴奋的）都是好的意思，中间不能用 but（但是）。"],
     C: ["adj.","a slow train 一列慢车","The bus was slow because of the heavy rain.","因为下大雨，公交车开得很{慢}。","“慢的”和 exciting（令人兴奋的）不是相反的意思，和 but（但是）配不上。"],
     D: ["adj.","a boring movie 一部无聊的电影","The movie was boring, so I fell asleep.","那部电影很{无聊}，所以我睡着了。","本来无聊，现在令人兴奋，正好是相反的意思，和 but（但是）配得上。"] },
@@ -488,7 +489,7 @@
   l: "要抓到李老师说谎，李老师是“他”，所以选 him（他）。",
   r: "him 是“他”，放在动词 catch（抓到）后面作宾语。he 用来作主语，动词后面要用 him。",
   w: {
-    A: ["pron.","help him with… 帮他做……","We thanked him for his help after class.","课后，我们感谢了{他}的帮助。","指李老师，李老师是男的，放在 catch（抓到）后面正合适。"],
+    A: ["pron.","help him with… 帮他做……","We asked him a question about the map after class.","课后，我们问了{他}一个关于地图的问题。","指李老师，李老师是男的，放在 catch（抓到）后面正合适。"],
     B: ["pron.","tell us a story 给我们讲故事","Mr. Lee told us a funny story yesterday.","昨天，李老师给{我们}讲了一个好笑的故事。","藏谎言的是李老师，不是我们。我们是去抓他说谎的人。"],
     C: ["pron.","play with them 和他们一起玩","I met my classmates and played basketball with them.","我遇到了同学，和{他们}一起打了篮球。","说谎的只有李老师一个人，不能用“他们”。"],
     D: ["pron.","give her a hand 帮她一把","My sister likes maps, so I bought her one.","我姐姐喜欢地图，所以我给{她}买了一张。","后面说李老师时用的是 He（他），不是“她”。"] },
@@ -518,7 +519,7 @@
   w: {
     A: ["v.","keep running 继续跑","He kept running until he reached the school gate.","他不停地{跑}，直到到达校门口。","大家在找谎言，没有在跑步，跑步也找不到谎言。"],
     B: ["v.","smile at sb. 对某人微笑","The little girl was smiling at her new friends.","小女孩正对着她的新朋友们{微笑}。","笑的是老师。老师叫大家做的，是继续找谎言，不是微笑。"],
-    C: ["v.","keep trying 继续尝试","Don't worry, just keep trying and you will win.","别担心，继续{尝试}，你会赢的。","还没找到就继续尝试，和下一句“你们会找到它的”连得上。"],
+    C: ["v.","keep trying 继续尝试","My brother kept trying and finally won the game.","我哥哥不断{尝试}，最后赢了比赛。","还没找到就继续尝试，和下一句“你们会找到它的”连得上。"],
     D: ["v.","wait for sb. 等待某人","We are waiting for the bus in the rain.","我们正在雨中{等}公交车。","谎言要自己去找。光是等待，和“你们会找到它的”连不上。"] },
   k: "动词辨析：鼓励大家继续试",
   e: "容易错选 B，因为前面说老师 laugh（笑），但 Keep（继续）后面是老师叫大家做的事。" },
@@ -568,7 +569,7 @@
   z: "总是",
   m: [
     ["the real lesson","说的是同一课",28,"the lesson Mr. Lee taught us","本句的 the real lesson（真正的一课），就是第 8 段说的李老师教给我们的那一课。两处说的内容是一样的。","真正的一课","李老师教给我们的那一课"],
-    ["____","就是这个词",28,"always ask questions and think deeply","第 8 段说，这一课是总是提出问题，并且深入地思考。前面用的词正是 always（总是）。","","总是提出问题，并且深入地思考"] ],
+    ["____","就是这个词",28,"always ask questions and think deeply","第 8 段说，这一课是 always ask questions and think deeply（总是提出问题，并且深入地思考）。这几个词里的第一个就是 always（总是）。","","总是提出问题，并且深入地思考"] ],
   l: "第 8 段又说了一遍这一课，用的是 always，所以选 always（总是）。",
   r: "always 是副词，修饰动词 think（思考），意思是每次都要这样做。在这句话里，它放在 to 和 think 中间。",
   w: {
@@ -588,7 +589,7 @@
   w: {
     A: ["adj.","feel sad 感到悲伤","She felt sad when her best friend moved away.","最好的朋友搬走了，她很{悲伤}。","后面大家说这是最好的把戏，还感谢了老师，所以不是悲伤。"],
     B: ["adj.","be worried about… 担心……","I was worried about my math test last night.","昨晚，我很{担心}我的数学考试。","结果已经知道了，没有什么要担心的。"],
-    C: ["adj.","be surprised to do sth. 惊讶地做某事","We were surprised to see snow in April.","四月里看到雪，我们很{惊讶}。","从来没有想到过的结果，会让人惊讶。"],
+    C: ["adj.","be surprised to see… 看到……感到惊讶","We were surprised to see snow in April.","四月里看到雪，我们很{惊讶}。","从来没有想到过的结果，会让人惊讶。"],
     D: ["adj.","be angry with sb. 生某人的气","My mother was angry with me for being late.","因为我迟到，妈妈{生气}了。","后面大家感谢了李老师，说明没有生气。"] },
   k: "形容词辨析：看后面说的原因",
   e: "容易错选 D，以为被老师骗了会生气，但后面说这是最好的把戏，大家还感谢了老师。" },
@@ -603,7 +604,7 @@
     A: ["adj.","one of the best… 最好的……之一","This is the best lesson I have ever had.","这是我上过的{最好的}一节课。","最好的把戏，和下一句的感谢老师连得上。"],
     B: ["adj.","the worst day 最坏的一天","It was the worst day of my school life.","那是我学校生活中{最坏的}一天。","如果是最坏的把戏，大家就不会感谢老师了。"],
     C: ["adj.","the oldest tree 最老的树","The oldest tree in our school is near the gate.","我们学校{最老的}树在大门附近。","文章没有说这个把戏有多老，说的是大家喜欢它。"],
-    D: ["adj.","the strangest story 最奇怪的故事","That was the strangest story I have ever heard.","那是我听过的{最奇怪的}故事。","“最奇怪的”不是夸奖，和下一句的感谢老师连不上。"] },
+    D: ["adj.","the strangest story 最奇怪的故事","The strangest story in the book is about a talking tree.","这本书里{最奇怪的}故事讲的是一棵会说话的树。","“最奇怪的”不是夸奖，和下一句的感谢老师连不上。"] },
   k: "形容词最高级辨析：看 but",
   e: "容易错选 B，因为 tricked（被戏弄）听起来不好，却漏看了中间的 but（但）。" },
 "63": {
@@ -627,8 +628,8 @@
   l: "前后意思相反，“虽然不记得知识，但仍然记得那一课”，所以选 Though（虽然）。",
   r: "Though 是连词，放在句子开头，后面接一个完整的句子。英语里前面用了 though，后半句就不能再用 but。",
   w: {
-    A: ["conj.","虽然……（but 不和 though 连用）","Though it was raining, we still went to school on time.","{虽然}下着雨，我们还是准时到校了。","前面不记得，后面还记得，意思相反，用“虽然”正合适。"],
-    B: ["conj.","because + 原因；because of + 名词","Because he was ill, he missed the lesson.","{因为}生病，他没有上那节课。","不记得地理知识，不是仍然记得那一课的原因。"],
+    A: ["conj.","though + 句子：虽然……（后半句不再用 but）","Though it was raining, we still got to school on time.","{虽然}下着雨，我们还是准时到校了。","前面不记得，后面还记得，意思相反，用“虽然”正合适。"],
+    B: ["conj.","because + 句子；because of + 名词：因为……","Because he was ill, he missed the lesson.","{因为}生病，他没有上那节课。","不记得地理知识，不是仍然记得那一课的原因。"],
     C: ["conj.","as + 句子：由于……；当……时","As we were tired, we went home early.","{由于}很累，我们早早回家了。","“由于”后面要接原因，这里前后意思相反，不是原因和结果。"],
     D: ["conj.","if + 句子：如果……","If you have a question, please ask me.","{如果}你有问题，请问我。","现在不记得地理知识是真的，不是假设，不能用“如果”。"] },
   k: "连词辨析：前后意思相反",
@@ -642,7 +643,7 @@
   r: "lesson 是可数名词，前面有 a，所以用单数。meaningful（有意义的）修饰它。这里的 lesson 不是一节普通的课，指的是学到的道理。",
   w: {
     A: ["n.","follow the rules 遵守规则","There is an important rule in our library.","我们图书馆有一条重要的{规则}。","上一句说的是 the lesson（那一课），不是一条规则。"],
-    B: ["n.","tell a story 讲故事","My grandma told me a funny story last night.","昨晚，奶奶给我讲了一个有趣的{故事}。","上一句说的是老师教的道理，不是一个故事。"],
+    B: ["n.","tell a story 讲故事","My grandma told me a funny story last night.","昨晚，奶奶给我讲了一个好笑的{故事}。","上一句说的是老师教的道理，不是一个故事。"],
     C: ["n.","borrow a book 借一本书","I borrowed a book about maps from the library.","我从图书馆借了一本关于地图的{书}。","上一句没有说到书，说的是老师教给我们的那一课。"],
     D: ["n.","learn a lesson 学到一课；得到教训","I learned an important lesson from my mistake.","我从自己的错误中学到了重要的{一课}。","和上一句的 the lesson Mr. Lee taught us（李老师教给我们的那一课）说的是同一件事。"] },
   k: "名词辨析：看 It 指什么",
@@ -653,7 +654,7 @@
   m: [
     ["____","强调的是",3,"among young people","这一空放在 among young people（在年轻人当中）前面。去掉这一空，句子仍然是完整的。它是用来强调后面这几个词的，意思是“尤其是”。","","在年轻人当中"],
     ["____","再进一步说",3,"getting popular","前半句说，中药食品正变得受欢迎。后半句进一步说，在年轻人当中更是这样。","","变得受欢迎"] ],
-  l: "这一空强调“在年轻人当中”，要用副词。especial 加 ly，所以填 especially（尤其）。",
+  l: "这一空强调“在年轻人当中”，要用副词。especial 加 ly，所以填 especially（尤其是）。",
   r: "especially 是副词，强调后面的 among young people（在年轻人当中）。形容词 especial 后面直接加 ly，就变成副词。",
   k: "形容词变副词：加 ly",
   e: "容易拼成 especialy，少写一个 l。especial 本身以 l 结尾，再加 ly，就有两个 l。" },
@@ -697,7 +698,7 @@
   l: "“最……的……之一”要说 one of the + 最高级，所以填 the most popular（最受欢迎的）。",
   r: "the most popular 是形容词 popular 的最高级，修饰名词 dishes（菜品）。popular 有三个音节，最高级在前面加 most，不加 est。最高级前面还要加 the。",
   k: "形容词最高级：one of the + 最高级",
-  e: "容易漏掉 the，只写 most popular。这里没有别的词代替 the，所以 the 一定要写上。" },
+  e: "容易漏掉 the，只写 most popular。one of 后面的最高级前面要有 the，所以 the 一定要写上。" },
 "71": {
   ask: "括号里给的是名词 snack（零食）。要做的事：看它是可数名词还是不可数名词，再决定用单数还是复数。",
   z: "零食",
@@ -758,14 +759,14 @@ zw: {
   "sec-read-b|13|knock on": "敲了敲",
   "sec-read-b|13|answer": "开了门",
   "sec-read-b|15|like": "像",
-  "sec-read-c|4|back": "背上",
+  "sec-read-c|4|back": "背",
   "sec-read-d|15|spend": "花了",
   "sec-read-d|19|hold": "有",
   "sec-75|4|play a part in": "起着重要的作用",
   "sec-75|17|inside": "心里",
   "sec-75|21|laugh": "笑",
   "sec-dialogue|8|how often": "多久",
-  "sec-dialogue|10|be busy with": "要忙",
+  "sec-dialogue|10|be busy with": "忙#1",
   "sec-cloze|5|hide": "藏",
   "sec-cloze|13|laugh": "笑着",
   "sec-cloze|15|at the end of": "末",

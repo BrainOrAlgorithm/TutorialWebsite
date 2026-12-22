@@ -4630,7 +4630,45 @@ window.JINAN_PAPERS.push({
               "money n. 钱"
             ]
           },
-          "stemZh": "拥有的钱非常少。(61 竖行，首字母 p，4字母)"
+          "stemZh": "拥有的钱非常少。(61 竖行，首字母 p，4字母)",
+          "sit": {
+            "fill": "poor",
+            "en": "Having very little money.",
+            "zh": "拥有的钱非常少。",
+            "see": "61 题是竖着的 4 个格子，第 1 格已经写了 p。它的第 3 格和 63 题的第 7 格是同一个格子。",
+            "ask": "题目的解释是 Having very little money（拥有的钱非常少），说的是一个人没什么钱，也就是“贫穷的”。\n“贫穷的”是 poor，p 开头，一共 4 个字母，和格子对得上。\n再看交叉的格子：poor 的第 3 个字母是 o，63 题 neighbour（邻居）的第 7 个字母也是 o，对得上。",
+            "parts": [
+              [
+                "Having",
+                "拥有",
+                "原形是 have（有）。这里不是完整的句子，只是说“有……”这种情况，所以去掉 e 再加 ing，写成 Having。"
+              ],
+              [
+                "very little",
+                "非常少",
+                "little 在这里是“很少的”，后面接不能一个一个数的东西。very 是“非常”。"
+              ],
+              [
+                "money",
+                "钱",
+                "money 是“钱”，英语里当作不能一个一个数的东西，后面不加 s。所以前面用 little（很少的），不用 few（很少的，后面接能数的东西）。"
+              ]
+            ],
+            "e": "不要写成 pool（水池），也不要少写一个 o，写成 por。poor 中间是两个 o，最后一个字母是 r。",
+            "k": "very little + 不能数的东西：非常少的……；钱非常少就是 poor（贫穷的）",
+            "w": [
+              [
+                "poor",
+                "adj.",
+                "贫穷的"
+              ],
+              [
+                "little",
+                "adj.",
+                "很少的（后面接不能数的东西）"
+              ]
+            ]
+          }
         },
         {
           "id": "62",
@@ -4651,7 +4689,60 @@ window.JINAN_PAPERS.push({
               "neck n. 脖子"
             ]
           },
-          "stemZh": "一种高大的非洲动物，脖子和腿都非常长。(62 竖行，首字母 g，7字母)"
+          "stemZh": "一种高大的非洲动物，脖子和腿都非常长。(62 竖行，首字母 g，7字母)",
+          "sit": {
+            "fill": "giraffe",
+            "en": "A tall African animal with a very long neck and legs.",
+            "zh": "一种高大的非洲动物，脖子和腿都非常长。",
+            "see": "62 题是竖着的 7 个格子，第 1 格已经写了 g。它的第 2 格、第 4 格、第 7 格，分别和 63 题、64 题、65 题的格子交叉。",
+            "ask": "解释里说这种动物 tall（高的）、African（非洲的），脖子和腿都非常长，这就是长颈鹿。\n长颈鹿是 giraffe，g 开头，一共 7 个字母，和格子对得上。\n再看交叉的格子：第 2 个字母 i 是 neighbour（邻居）的第 3 个字母，第 4 个字母 a 是 east（东方）的第 2 个字母，第 7 个字母 e 是 weekend（周末）的第 3 个字母，都对得上。",
+            "parts": [
+              [
+                "A tall",
+                "一种高大的",
+                "tall 是“高的”。A 在这里是“一种”，后面说的 animal（动物）只有一种，所以用 A。"
+              ],
+              [
+                "African animal",
+                "非洲动物",
+                "Africa 是“非洲”，后面加 n 变成 African（非洲的）。animal 是“动物”。"
+              ],
+              [
+                "with",
+                "",
+                "with 在这里是“有、长着”，后面接动物身上的特点。中文里不用单独翻出来。"
+              ],
+              [
+                "a very long",
+                "非常长",
+                "long 是“长的”，very long 是“非常长的”。"
+              ],
+              [
+                "neck and legs",
+                "脖子和腿",
+                "neck 是“脖子”，只有一个，不加 s。leg 是“腿”，不止一条，后面加 s，写成 legs。"
+              ]
+            ],
+            "e": "容易少写一个 f，写成 girafe。giraffe 中间是两个 f，最后还有一个不发音的 e，写完数一数，正好 7 个字母。",
+            "k": "描述动物：a / an + 样子 + animal + with + 身体特点",
+            "w": [
+              [
+                "giraffe",
+                "n.",
+                "长颈鹿"
+              ],
+              [
+                "neck",
+                "n.",
+                "脖子"
+              ],
+              [
+                "African",
+                "adj.",
+                "非洲的"
+              ]
+            ]
+          }
         },
         {
           "id": "63",
@@ -4673,7 +4764,50 @@ window.JINAN_PAPERS.push({
               "near prep. 在……附近"
             ]
           },
-          "stemZh": "住在你隔壁或附近的人。(63 横行，首字母 n，9字母英式拼写)"
+          "stemZh": "住在你隔壁或附近的人。(63 横行，首字母 n，9字母英式拼写)",
+          "sit": {
+            "fill": "neighbour",
+            "en": "Someone who lives next to you or near you.",
+            "zh": "住在你隔壁或附近的人。",
+            "see": "63 题是横着的 9 个格子，第 1 格已经写了 n。它的第 3 格和 62 题的第 2 格是同一个格子，第 7 格和 61 题的第 3 格是同一个格子。",
+            "ask": "解释里的 Someone（某个人）说明答案是一种人。住在你隔壁或附近的人，就是邻居。\n邻居是 neighbour，n 开头，一共 9 个字母，和格子对得上。\n再看交叉的格子：第 3 个字母 i 是 giraffe（长颈鹿）的第 2 个字母，第 7 个字母 o 是 poor（贫穷的）的第 3 个字母，都对得上。",
+            "parts": [
+              [
+                "Someone",
+                "人",
+                "someone 是“某个人”，说的是一个人。"
+              ],
+              [
+                "who lives",
+                "住在",
+                "who 接在 Someone 后面，说明是“怎样的人”。live 是“住”，Someone 只有一个人，所以动词后面要加 s，写成 lives。"
+              ],
+              [
+                "next to you",
+                "你隔壁",
+                "next to 是“紧挨着”。住得紧挨着你，就是住在你隔壁。"
+              ],
+              [
+                "or near you",
+                "或附近",
+                "or 是“或者”。near 是“在……附近”，后面直接接 you，不加 to。"
+              ]
+            ],
+            "e": "拼写时容易漏掉不发音的 gh，要按 neigh + bour 来记。neighbor 是美国的拼法，意思一样，但只有 8 个字母，这里有 9 个格子，所以要写带 u 的 neighbour。",
+            "k": "someone who + 动词（要加 s）：做某事的人",
+            "w": [
+              [
+                "neighbour",
+                "n.",
+                "邻居"
+              ],
+              [
+                "next to",
+                "phr.",
+                "紧挨着；在……旁边"
+              ]
+            ]
+          }
         },
         {
           "id": "64",
@@ -4694,7 +4828,55 @@ window.JINAN_PAPERS.push({
               "rise v. 升起"
             ]
           },
-          "stemZh": "太阳升起的方向。(64 横行，首字母 e，4字母)"
+          "stemZh": "太阳升起的方向。(64 横行，首字母 e，4字母)",
+          "sit": {
+            "fill": "east",
+            "en": "The direction from which the sun rises.",
+            "zh": "太阳升起的方向。",
+            "see": "64 题是横着的 4 个格子，第 1 格已经写了 e。它的第 2 格和 62 题的第 4 格是同一个格子。",
+            "ask": "解释里的 direction 是“方向”，the sun rises 是“太阳升起”。太阳从东方升起，所以答案是“东方”。\n东方是 east，e 开头，一共 4 个字母，和格子对得上。\n再看交叉的格子：east 的第 2 个字母是 a，62 题 giraffe（长颈鹿）的第 4 个字母也是 a，对得上。",
+            "parts": [
+              [
+                "The direction",
+                "方向",
+                "direction 是“方向”。后面说清楚了是哪一个方向，所以前面用 The。"
+              ],
+              [
+                "from which",
+                "",
+                "which 指前面的 direction（方向），from 是“从”，合起来是“从那个方向”。中文里不用单独翻出来。"
+              ],
+              [
+                "the sun",
+                "太阳",
+                "sun 是“太阳”。太阳只有一个，前面用 the。"
+              ],
+              [
+                "rises",
+                "升起的",
+                "rise 是“升起”。太阳每天都升起，用一般现在时。the sun 只有一个，所以动词后面加 s。"
+              ]
+            ],
+            "e": "不要写成 west。west（西方）是太阳落下的方向，首字母是 w，和格子里的 e 也对不上。拼写还容易和 easy（容易的）弄混，east 最后一个字母是 t。",
+            "k": "The sun rises in the east. 太阳从东方升起。这里“从东方”用 in the east",
+            "w": [
+              [
+                "east",
+                "n.",
+                "东；东方"
+              ],
+              [
+                "rise",
+                "v.",
+                "升起"
+              ],
+              [
+                "direction",
+                "n.",
+                "方向"
+              ]
+            ]
+          }
         },
         {
           "id": "65",
@@ -4715,7 +4897,55 @@ window.JINAN_PAPERS.push({
               "Saturday n. 星期六"
             ]
           },
-          "stemZh": "你不工作的星期六和星期日。(65 横行，首字母 w，7字母)"
+          "stemZh": "你不工作的星期六和星期日。(65 横行，首字母 w，7字母)",
+          "sit": {
+            "fill": "weekend",
+            "en": "Saturdays and Sundays when you do not work.",
+            "zh": "你不工作的星期六和星期日。",
+            "see": "65 题是横着的 7 个格子，第 1 格已经写了 w。它的第 3 格和 62 题的第 7 格是同一个格子。",
+            "ask": "解释里说的是 Saturdays and Sundays（星期六和星期日），又是不工作的日子，这就是周末。\n周末是 weekend，w 开头，一共 7 个字母，和格子对得上。\n再看交叉的格子：weekend 的第 3 个字母是 e，62 题 giraffe（长颈鹿）的最后一个字母也是 e，对得上。",
+            "parts": [
+              [
+                "Saturdays and Sundays",
+                "星期六和星期日",
+                "Saturday 是“星期六”，Sunday 是“星期日”。说的是每个星期的这两天，不止一个，所以后面都加 s。首字母要大写。"
+              ],
+              [
+                "when",
+                "",
+                "when 接在日子后面，说明是“怎样的日子”。中文里不用单独翻出来。"
+              ],
+              [
+                "you",
+                "你",
+                "you 在这里不是专门指某个人，说的是一般人。"
+              ],
+              [
+                "do not work",
+                "不工作的",
+                "work 是“工作”。主语（句子说的是谁）是 you，说“不做”用 do not + 动词原形。"
+              ]
+            ],
+            "e": "不要写成 weekday。weekday 是“工作日”，指星期一到星期五，意思正好相反。它也是 w 开头、7 个字母，只看格子分不出来，要看解释的意思。",
+            "k": "week（星期）+ end（末尾）= weekend（周末），连在一起写成一个词",
+            "w": [
+              [
+                "weekend",
+                "n.",
+                "周末"
+              ],
+              [
+                "Saturday",
+                "n.",
+                "星期六"
+              ],
+              [
+                "Sunday",
+                "n.",
+                "星期日"
+              ]
+            ]
+          }
         },
         {
           "id": "66",
@@ -4736,7 +4966,54 @@ window.JINAN_PAPERS.push({
               "life n. 生命（复数 lives）"
             ]
           },
-          "stemZh": "医生们尽最大努力______ /seɪv/ 人们的生命。"
+          "stemZh": "医生们尽最大努力______ /seɪv/ 人们的生命。",
+          "sit": {
+            "fill": "save",
+            "en": "Doctors try their best to save people's lives.",
+            "zh": "医生们尽最大努力挽救人们的生命。",
+            "ask": "空格前面是 to，后面是 people's lives（人们的生命），缺的是一个动词（表示做什么的词），说医生怎样对待人们的生命。\n音标 /seɪv/ 对上的词是 save（挽救）。挽救生命，意思正好。\ntry one's best to（尽最大努力做）后面接动词原形，所以 save 不用变。",
+            "parts": [
+              [
+                "Doctors",
+                "医生们",
+                "doctor 是“医生”，说的不止一位，后面加 s。"
+              ],
+              [
+                "try their best to",
+                "尽最大努力",
+                "整个搭配是 try one's best to + 动词原形，“尽最大努力做某事”。one's 要跟着主语换，这里是 Doctors（医生们），所以用 their（他们的）。"
+              ],
+              [
+                "save",
+                "挽救",
+                "save 是“挽救”。前面有 to，所以用原形。"
+              ],
+              [
+                "people's lives",
+                "人们的生命",
+                "people's 是“人们的”。life 是“生命”，不止一条，把 fe 变成 ves，写成 lives。"
+              ]
+            ],
+            "e": "不要写成 safe。safe 读 /seɪf/，是“安全的”。音标最后一个音是 /v/，所以是 save。",
+            "k": "try one's best to + 动词原形：尽最大努力做某事",
+            "w": [
+              [
+                "save",
+                "v.",
+                "挽救；救"
+              ],
+              [
+                "try one's best",
+                "phr.",
+                "尽最大努力"
+              ],
+              [
+                "life",
+                "n.",
+                "生命（复数是 lives）"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -4757,7 +5034,49 @@ window.JINAN_PAPERS.push({
               "school rules 校规"
             ]
           },
-          "stemZh": "我______ /ˈprɒmɪs/ 遵守校规。"
+          "stemZh": "我______ /ˈprɒmɪs/ 遵守校规。",
+          "sit": {
+            "fill": "promise",
+            "en": "I promise to follow the school rules.",
+            "zh": "我承诺遵守校规。",
+            "ask": "空格前面是 I（我），后面是 to follow（遵守），还没有说“我”做了什么，所以缺一个动词（表示做什么的词）。\n音标 /ˈprɒmɪs/ 对上的词是 promise（承诺）。承诺遵守校规，意思正好。\n这是现在说的承诺，用一般现在时。主语（句子说的是谁）是 I（我），动词用原形，不加 s。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，说的是说话的人自己。"
+              ],
+              [
+                "promise",
+                "承诺",
+                "promise 是“承诺、答应”。主语是 I，所以用原形。"
+              ],
+              [
+                "to follow",
+                "遵守",
+                "整个搭配是 promise to + 动词原形，“承诺做某事”。follow 在这里是“遵守”。"
+              ],
+              [
+                "the school rules",
+                "校规",
+                "rule 是“规定”，学校的规定不止一条，后面加 s。"
+              ]
+            ],
+            "e": "这个词最后读 /s/，容易漏掉不发音的 e，写成 promis，或者写成 promice。正确的结尾是 ise。",
+            "k": "promise to + 动词原形：承诺做某事",
+            "w": [
+              [
+                "promise",
+                "v.",
+                "承诺；答应"
+              ],
+              [
+                "follow the rules",
+                "phr.",
+                "遵守规定"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -4778,7 +5097,54 @@ window.JINAN_PAPERS.push({
               "plan to do 计划做某事"
             ]
           },
-          "stemZh": "我们学校计划举办一个校园阅读______ /ˈfestɪvl/。"
+          "stemZh": "我们学校计划举办一个校园阅读______ /ˈfestɪvl/。",
+          "sit": {
+            "fill": "festival",
+            "en": "Our school plans to hold a school reading festival.",
+            "zh": "我们学校计划举办一个校园阅读节。",
+            "ask": "空格前面是 a school reading（一个校园阅读……），后面没有词了，缺的是学校要举办的那个活动的名字，是名词（东西或事情的名字）。\n音标 /ˈfestɪvl/ 对上的词是 festival（节日），reading festival 就是“阅读节”。\n前面有 a，说明只有一个，所以 festival 后面不加 s。",
+            "parts": [
+              [
+                "Our school",
+                "我们学校",
+                "our 是“我们的”，后面接名词 school（学校）。"
+              ],
+              [
+                "plans to hold",
+                "计划举办",
+                "整个搭配是 plan to + 动词原形，“计划做某事”。Our school 只有一所，所以 plan 后面加 s。hold 在这里是“举办”。"
+              ],
+              [
+                "a school reading",
+                "一个校园阅读",
+                "reading 是“阅读”，说明是关于什么的活动。"
+              ],
+              [
+                "festival",
+                "节",
+                "festival 是“节日”。前面有 a，所以用一个的形式，不加 s。"
+              ]
+            ],
+            "e": "音标里 v 和 l 中间没有别的音，容易漏掉 a，写成 festivl，或者写成 festivel。正确的结尾是 val。",
+            "k": "a + …… + 名词：前面有 a，名词不加 s",
+            "w": [
+              [
+                "festival",
+                "n.",
+                "节日；……节"
+              ],
+              [
+                "hold",
+                "v.",
+                "举办"
+              ],
+              [
+                "plan to do",
+                "phr.",
+                "计划做某事"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -4799,7 +5165,54 @@ window.JINAN_PAPERS.push({
               "tell the truth 说实话"
             ]
           },
-          "stemZh": "对你身边的每个人说______ (true) 很重要。"
+          "stemZh": "对你身边的每个人说______ (true) 很重要。",
+          "sit": {
+            "fill": "truth",
+            "en": "It's important to tell the truth to everyone around you.",
+            "zh": "对你身边的每个人说实话很重要。",
+            "ask": "空格前面是 tell the，后面直接是 to everyone（对每个人），所以空格要填一个名词（东西或事情的名字），就是说出来的内容。\n提示词 true 是“真实的”，是形容词（说明怎么样的词）。它的名词是 truth（实话），tell the truth 是固定搭配，“说实话”。\ntrue 变成 truth，要先去掉 e，再加 th。",
+            "parts": [
+              [
+                "It's important",
+                "很重要",
+                "It 先占住句首的位置，真正重要的是后面说的事：to tell the truth（说实话）。"
+              ],
+              [
+                "to tell the",
+                "说",
+                "整个搭配是 It's important to + 动词原形，“做某事很重要”。tell 是“说、告诉”，和 truth 搭配时，中间要有 the。"
+              ],
+              [
+                "truth",
+                "实话",
+                "truth 是“实话、真相”，由 true（真实的）变来。"
+              ],
+              [
+                "to everyone around you",
+                "对你身边的每个人",
+                "to everyone 是“对每个人”，around you 是“在你身边的”。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 true；忘了去掉 e，写成 trueth。",
+            "k": "tell the truth：说实话",
+            "w": [
+              [
+                "truth",
+                "n.",
+                "实话；真相"
+              ],
+              [
+                "true",
+                "adj.",
+                "真实的"
+              ],
+              [
+                "tell the truth",
+                "phr.",
+                "说实话"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -4820,7 +5233,59 @@ window.JINAN_PAPERS.push({
               "skating n. 滑冰"
             ]
           },
-          "stemZh": "对瑞士的大多数人来说，滑冰是冬天______ (have) 乐趣的最好方式。"
+          "stemZh": "对瑞士的大多数人来说，滑冰是冬天______ (have) 乐趣的最好方式。",
+          "sit": {
+            "fill": "to have",
+            "en": "To most people in Switzerland, skating is the best way to have fun in winter.",
+            "zh": "对瑞士的大多数人来说，滑冰是享受冬日乐趣的最好方式。",
+            "ask": "空格前面是 the best way（最好的方式），空格要接着说明是做什么的方式。\n提示词 have 和后面的 fun 连在一起，have fun 是固定搭配，“玩得开心”。\nthe best way 后面接 to + 动词原形，表示“做某事的最好方式”，所以 have 前面要加 to。",
+            "parts": [
+              [
+                "To most people in Switzerland",
+                "对瑞士的大多数人来说",
+                "To + 人放在句首，是“对某些人来说”。most people 是“大多数人”。Switzerland 是“瑞士”。"
+              ],
+              [
+                "skating is",
+                "滑冰是",
+                "skate 是“滑冰”，去掉 e 再加 ing，变成 skating，表示滑冰这件事。一件事，所以后面用 is。"
+              ],
+              [
+                "the best way",
+                "最好方式",
+                "way 是“方式”。best 是“最好的”，由 good（好的）变来，这里前面用 the。"
+              ],
+              [
+                "to have",
+                "享受",
+                "整个搭配是 the best way to + 动词原形，“做某事的最好方式”。所以这里写 to have。have 和后面的 fun 合起来，就是“享受乐趣、玩得开心”。"
+              ],
+              [
+                "fun in winter",
+                "冬日乐趣",
+                "fun 是“乐趣”，和 have 搭配成 have fun（玩得开心）。in winter 是“在冬天”，季节前面用 in。"
+              ]
+            ],
+            "e": "不要只填 have，也不要填 has 或 having。句子里已经有动词 is 了，have 前面要加 to，才能说明 way（方式）是做什么的。",
+            "k": "the best way to + 动词原形：做某事的最好方式",
+            "w": [
+              [
+                "the best way to do",
+                "phr.",
+                "做某事的最好方式"
+              ],
+              [
+                "have fun",
+                "phr.",
+                "玩得开心"
+              ],
+              [
+                "skating",
+                "n.",
+                "滑冰"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -4841,7 +5306,49 @@ window.JINAN_PAPERS.push({
               "please 请"
             ]
           },
-          "stemZh": "你坐在汽车里时，请______ (put) 上你的安全带。"
+          "stemZh": "你坐在汽车里时，请______ (put) 上你的安全带。",
+          "sit": {
+            "fill": "put",
+            "en": "When you're in a car, please put on your seat belt.",
+            "zh": "你坐在汽车里时，请系上你的安全带。",
+            "ask": "空格前面是 please（请），后面是 on your seat belt（安全带），缺的是一个动词（表示做什么的词），说请对方做什么。\n提示词 put 和后面的 on 连在一起，put on 是固定搭配，“穿上、戴上”，说安全带时就是“系上”。\nplease 用来请别人做事，它后面的动词用原形，所以 put 不用变。",
+            "parts": [
+              [
+                "When you're in a car",
+                "你坐在汽车里时",
+                "When 是“当……的时候”。you're 是 you are 的缩写。in a car 是“在汽车里”。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，后面接动词原形，请对方做某事。"
+              ],
+              [
+                "put",
+                "系",
+                "put 和后面的 on 是一个搭配。前面有 please，所以用原形。"
+              ],
+              [
+                "on your seat belt",
+                "上你的安全带",
+                "put on 是“穿上、戴上、系上”。seat 是“座位”，belt 是“带子”，seat belt 是“安全带”。"
+              ]
+            ],
+            "e": "不要填 to put，也不要填 putting 或 puts。前面有 please，后面直接用动词原形。",
+            "k": "please + 动词原形：请做某事",
+            "w": [
+              [
+                "put on",
+                "phr.",
+                "穿上；戴上；系上"
+              ],
+              [
+                "seat belt",
+                "n.",
+                "安全带"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -4862,7 +5369,49 @@ window.JINAN_PAPERS.push({
               "farm n. 农场"
             ]
           },
-          "stemZh": "我和父母计划去农场摘一些______ (strawberry)。"
+          "stemZh": "我和父母计划去农场摘一些______ (strawberry)。",
+          "sit": {
+            "fill": "strawberries",
+            "en": "My parents and I plan to go to the farm to pick some strawberries.",
+            "zh": "我和父母计划去农场摘一些草莓。",
+            "ask": "空格前面是 pick some（摘一些），后面要接摘的东西的名字，提示词 strawberry（草莓）正好。\nsome 是“一些”，草莓能一个一个数，摘一些就不止一个，所以要用复数（不止一个的形式）。\nstrawberry 最后是 y，y 前面是 r，不是 a、e、i、o、u，所以把 y 变成 i，再加 es，写成 strawberries。",
+            "parts": [
+              [
+                "My parents and I",
+                "我和父母",
+                "parents 是“父母”，是两个人，所以加 s。英语里说自己和别人时，I（我）放在最后。"
+              ],
+              [
+                "plan to go to the farm",
+                "计划去农场",
+                "整个搭配是 plan to + 动词原形，“计划做某事”。主语（句子说的是谁）不止一个人，所以 plan 后面不加 s。"
+              ],
+              [
+                "to pick some",
+                "摘一些",
+                "to pick 说明去农场是为了做什么。pick 是“采、摘”，some 是“一些”。"
+              ],
+              [
+                "strawberries",
+                "草莓",
+                "strawberry 是“草莓”。摘的不止一个，把 y 变成 i，再加 es。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 strawberry；直接加 s，写成 strawberrys。",
+            "k": "some + 能数的名词：名词用复数。y 前面不是 a、e、i、o、u 时，把 y 变成 i，再加 es",
+            "w": [
+              [
+                "strawberry",
+                "n.",
+                "草莓"
+              ],
+              [
+                "pick",
+                "v.",
+                "采；摘"
+              ]
+            ]
+          }
         },
         {
           "id": "73",
@@ -4883,7 +5432,54 @@ window.JINAN_PAPERS.push({
               "purple adj. 紫色的"
             ]
           },
-          "stemZh": "那个紫色的网球拍不是 Emma 的。______ (she) 是白色的。"
+          "stemZh": "那个紫色的网球拍不是 Emma 的。______ (she) 是白色的。",
+          "sit": {
+            "fill": "Hers",
+            "en": "The purple tennis racket isn't Emma's. Hers is white.",
+            "zh": "那个紫色的网球拍不是 Emma 的。她的是白色的。",
+            "ask": "空格后面直接是 is white（是白色的），没有东西的名字，所以空格自己就要说清楚：是谁的什么东西。\n前一句说紫色的球拍不是 Emma 的，这一句接着说 Emma 的球拍是白色的。提示词 she 是“她”，要变成“她的（球拍）”。\n“她的”后面没有名词（东西的名字）时用 hers，它等于 her racket（她的球拍）。空格在句首，H 要大写。",
+            "parts": [
+              [
+                "The purple tennis racket",
+                "那个紫色的网球拍",
+                "purple 是“紫色的”，tennis racket 是“网球拍”。"
+              ],
+              [
+                "isn't",
+                "不是",
+                "isn't 是 is not 的缩写。球拍只有一个，所以用 is。"
+              ],
+              [
+                "Emma's",
+                "Emma 的",
+                "人名后面加 's，表示“某人的”。这里指 Emma 的网球拍，后面省掉了 racket（球拍）。"
+              ],
+              [
+                "Hers",
+                "她的",
+                "Hers 是“她的（东西）”，这里指 Emma 的网球拍，后面不用再接名词。"
+              ],
+              [
+                "is white",
+                "是白色的",
+                "Hers 指一个球拍，所以用 is。white 是“白色的”。"
+              ]
+            ],
+            "e": "不要填 Her。her 当“她的”讲时，后面要接名词，比如 her racket（她的球拍），这里后面没有名词。也不要写成 Her's，hers 中间没有撇号。",
+            "k": "后面有名词用 her；后面没有名词用 hers",
+            "w": [
+              [
+                "hers",
+                "pron.",
+                "她的（东西），后面不接名词"
+              ],
+              [
+                "racket",
+                "n.",
+                "球拍"
+              ]
+            ]
+          }
         },
         {
           "id": "74",
@@ -4904,7 +5500,59 @@ window.JINAN_PAPERS.push({
               "sleepy adj. 困倦的"
             ]
           },
-          "stemZh": "经过一个漫长而______ (tire) 的上学日，他感到困倦。"
+          "stemZh": "经过一个漫长而______ (tire) 的上学日，他感到困倦。",
+          "sit": {
+            "fill": "tiring",
+            "en": "After a long and tiring school day, he felt sleepy.",
+            "zh": "经过一个漫长而累人的上学日，他感到困倦。",
+            "ask": "空格前面是 long and（漫长的和），后面是 school day（上学日）。空格和 long 一起说明这一天怎么样，要填形容词（说明怎么样的词）。\n提示词 tire 是“使人累”。它能变成两个形容词：tired 是“感到累的”，说的是人；tiring 是“累人的”，说的是事情。\n这里说的是 school day（上学日）让人累，所以用 tiring。tire 去掉 e，再加 ing。",
+            "parts": [
+              [
+                "After a long and",
+                "经过一个漫长而",
+                "After 是“在……之后”。long 是“长的”，and（和）把 long 和 tiring 连在一起，都用来说明 school day（上学日）。"
+              ],
+              [
+                "tiring",
+                "累人的",
+                "tiring 是“累人的”，说的是一件事让人觉得累。"
+              ],
+              [
+                "school day",
+                "上学日",
+                "school day 是“上学的一天”。前面有 a，所以 day 不加 s。"
+              ],
+              [
+                "he felt",
+                "他感到",
+                "原形是 feel（感到）。这里说的是已经过去的事，所以用过去式 felt，这个词要单独记。"
+              ],
+              [
+                "sleepy",
+                "困倦",
+                "sleepy 是“困的”，由 sleep（睡觉）加 y 变来。feel 后面直接接 sleepy 这样的形容词。"
+              ]
+            ],
+            "e": "不要填 tired。tired 说的是人感到累，比如 He is tired（他累了）。这里说的是上学日让人累，要用 tiring。",
+            "k": "说事情让人累用 tiring；说人感到累用 tired",
+            "w": [
+              [
+                "tiring",
+                "adj.",
+                "累人的"
+              ],
+              [
+                "tired",
+                "adj.",
+                "感到累的"
+              ],
+              [
+                "sleepy",
+                "adj.",
+                "困的"
+              ]
+            ]
+          }
         },
         {
           "id": "75",
@@ -4925,7 +5573,54 @@ window.JINAN_PAPERS.push({
               "farm n. 农场"
             ]
           },
-          "stemZh": "上个月他们在一个农场______ (spend) 了一天。"
+          "stemZh": "上个月他们在一个农场______ (spend) 了一天。",
+          "sit": {
+            "fill": "spent",
+            "en": "They spent a day on a farm last month.",
+            "zh": "上个月他们在一个农场度过了一天。",
+            "ask": "空格前面是 They（他们），后面是 a day（一天），缺的是一个动词（表示做什么的词）。提示词 spend 是“度过”，意思正好。\n句子最后有 last month（上个月），说的是已经过去的事，所以动词要用过去式。\nspend 的过去式不加 ed，把最后的 d 变成 t，写成 spent。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They 是“他们”，说的是不止一个人。"
+              ],
+              [
+                "spent",
+                "度过了",
+                "原形是 spend（度过）。因为是上个月的事，所以用过去式 spent。"
+              ],
+              [
+                "a day",
+                "一天",
+                "spend 后面接一段时间，说明度过了多久。"
+              ],
+              [
+                "on a farm",
+                "在一个农场",
+                "farm 是“农场”。说“在农场”，前面用 on。"
+              ],
+              [
+                "last month",
+                "上个月",
+                "last 是“上一个”，month 是“月”。last month 前面不加 in 或 on。"
+              ]
+            ],
+            "e": "常见的错有两个：直接抄 spend，没看到 last month（上个月）；写成 spended。",
+            "k": "句子里有 last month（上个月）：动词用过去式",
+            "w": [
+              [
+                "spend",
+                "v.",
+                "度过；花费（过去式是 spent）"
+              ],
+              [
+                "last month",
+                "phr.",
+                "上个月"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -1722,8 +1722,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "“Mum! Where are my blue socks?” asks Josh.",
-          "zh": "“妈妈！我的蓝袜子在哪儿？”Josh 问道。",
+          "en": "“Mum!",
+          "zh": "“妈妈！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Where are my blue socks?” asks Josh.",
+          "zh": "我的蓝袜子在哪儿？”Josh 问道。",
           "words": [
             {
               "w": "ask",

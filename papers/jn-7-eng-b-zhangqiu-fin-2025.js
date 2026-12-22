@@ -3312,7 +3312,54 @@ window.JINAN_PAPERS.push({
               "local custom 当地风俗"
             ]
           },
-          "stemZh": "我们去别的地方时，应该______ (尊重) 当地的习俗。"
+          "stemZh": "我们去别的地方时，应该______ (尊重) 当地的习俗。",
+          "sit": {
+            "fill": "respect",
+            "en": "We should respect the local customs when we visit other places.",
+            "zh": "我们去别的地方时，应该尊重当地的习俗。",
+            "ask": "空格前面是 We should（我们应该），后面是 the local customs（当地的习俗），缺的是对习俗做的事，要用动词，也就是表示做什么的词。\n提示“尊重”，对应的动词是 respect（尊重）。\nshould（应该）后面的动词用原形，所以 respect 不加 s，也不加 ed。",
+            "parts": [
+              [
+                "We should",
+                "应该",
+                "should 是“应该”，后面接动词原形。We 是“我们”，中文里“我们”只在前半句说了一次。"
+              ],
+              [
+                "respect",
+                "尊重",
+                "respect 是“尊重”，这里是动词。前面有 should（应该），所以用原形，不用变。"
+              ],
+              [
+                "the local customs",
+                "当地的习俗",
+                "local 是“当地的”。custom 是“习俗”，习俗不止一种，后面加 s，写成 customs。"
+              ],
+              [
+                "when we visit other places",
+                "我们去别的地方时",
+                "when 是“……的时候”。visit 在这里是“去（某地）”。other places 是“别的地方”，place（地方）加 s，表示不止一个。"
+              ]
+            ],
+            "e": "不要填 respects 或 respected，前面有 should（应该），动词用原形。也不要填 respectful，它是“恭敬的”，不能直接接 the local customs（当地的习俗）。",
+            "k": "should + 动词原形：应该做某事",
+            "w": [
+              [
+                "respect",
+                "v.",
+                "尊重"
+              ],
+              [
+                "local",
+                "adj.",
+                "当地的"
+              ],
+              [
+                "custom",
+                "n.",
+                "习俗"
+              ]
+            ]
+          }
         },
         {
           "id": "38",
@@ -3331,7 +3378,49 @@ window.JINAN_PAPERS.push({
               "swimmer n. 游泳者"
             ]
           },
-          "stemZh": "大象非常喜欢在水里玩。它们是很棒的______ (游泳者)。"
+          "stemZh": "大象非常喜欢在水里玩。它们是很棒的______ (游泳者)。",
+          "sit": {
+            "fill": "swimmers",
+            "en": "Elephants love to play in the water. They are great swimmers.",
+            "zh": "大象非常喜欢在水里玩。它们是很棒的游泳者。",
+            "ask": "空格前面是 great（很棒的），后面要接名词，也就是人或东西的名字。\n提示“游泳者”，由 swim（游泳）变来：双写 m，再加 er，写成 swimmer（游泳者）。\n主语 They（它们）指前一句的 Elephants（大象），不止一头，动词也用了 are，所以 swimmer 后面加 s，写成 swimmers。",
+            "parts": [
+              [
+                "Elephants love",
+                "大象非常喜欢",
+                "elephant 是“大象”，加 s 说的是大象这一类动物。主语是复数，所以 love（非常喜欢）不加 s。"
+              ],
+              [
+                "to play in the water",
+                "在水里玩",
+                "love to do sth. 是“非常喜欢做某事”，to 后面用动词原形 play（玩）。in the water 是“在水里”。"
+              ],
+              [
+                "They are great",
+                "它们是很棒的",
+                "They（它们）指大象。They 是复数，所以用 are（是）。great 是“很棒的”，放在名词前面。"
+              ],
+              [
+                "swimmers",
+                "游泳者",
+                "swimmer 是“游泳者”，由 swim（游泳）双写 m 再加 er 变来。大象不止一头，所以再加 s。"
+              ]
+            ],
+            "e": "常见的错有两个：少写一个 m，写成 swimers；忘了加 s，写成 swimmer。",
+            "k": "They are + 复数名词；swim 双写 m 加 er，变成 swimmer（游泳者）",
+            "w": [
+              [
+                "swimmer",
+                "n.",
+                "游泳者"
+              ],
+              [
+                "elephant",
+                "n.",
+                "大象"
+              ]
+            ]
+          }
         },
         {
           "id": "39",
@@ -3351,7 +3440,59 @@ window.JINAN_PAPERS.push({
               "diet n. 饮食"
             ]
           },
-          "stemZh": "为了保持健康，我们应该有______ (均衡的) 饮食。"
+          "stemZh": "为了保持健康，我们应该有______ (均衡的) 饮食。",
+          "sit": {
+            "fill": "balanced",
+            "en": "To keep healthy, we should have a balanced diet.",
+            "zh": "为了保持健康，我们应该有均衡的饮食。",
+            "ask": "空格在 a 和 diet（饮食）中间，缺的是说饮食怎么样的词，要用形容词，也就是说人或东西怎么样的词。\n提示“均衡的”，对应的词是 balanced（均衡的）。\nbalance 是“平衡”，词尾是 e，后面加 d，变成形容词 balanced。",
+            "parts": [
+              [
+                "To keep healthy",
+                "为了保持健康",
+                "To + 动词原形放在这句话开头，说的是目的，表示“为了……”。keep 是“保持”，后面接 healthy（健康的）。"
+              ],
+              [
+                "we should have",
+                "我们应该有",
+                "should 是“应该”，后面用动词原形 have（有）。"
+              ],
+              [
+                "a",
+                "",
+                "a 是“一种”，中文里没有说出来。后面的 balanced 开头读 b 的音，所以用 a，不用 an。"
+              ],
+              [
+                "balanced",
+                "均衡的",
+                "balanced 是“均衡的”，是形容词，放在 diet（饮食）前面，说明是什么样的饮食。"
+              ],
+              [
+                "diet",
+                "饮食",
+                "diet 是“饮食”，指平时吃的东西。a balanced diet 是固定搭配“均衡的饮食”。"
+              ]
+            ],
+            "e": "不要填 balance。balance（平衡）是名词或动词，这里要说饮食怎么样，要用 balanced（均衡的），词尾的 d 不能漏。",
+            "k": "a balanced diet：均衡的饮食",
+            "w": [
+              [
+                "balanced",
+                "adj.",
+                "均衡的"
+              ],
+              [
+                "diet",
+                "n.",
+                "饮食"
+              ],
+              [
+                "keep healthy",
+                "phr.",
+                "保持健康"
+              ]
+            ]
+          }
         },
         {
           "id": "40",
@@ -3371,7 +3512,49 @@ window.JINAN_PAPERS.push({
               "light v. 照亮"
             ]
           },
-          "stemZh": "天很黑，但是月亮______ (明亮地) 照亮道路。"
+          "stemZh": "天很黑，但是月亮______ (明亮地) 照亮道路。",
+          "sit": {
+            "fill": "brightly",
+            "en": "It is dark, but the moon lights the road brightly.",
+            "zh": "天很黑，但是月亮明亮地照亮道路。",
+            "ask": "空格前面的 the moon lights the road（月亮照亮道路）已经是一句完整的话，空格要说的是照得怎么样。\n提示“明亮地”，先想到 bright（明亮的）。\n这里说的是 lights（照亮）这个动作，要在 bright 后面加 ly，写成 brightly（明亮地）。",
+            "parts": [
+              [
+                "It is dark",
+                "天很黑",
+                "说天色、天气时，主语用 It，中文说“天”。dark 是“黑暗的”。"
+              ],
+              [
+                "but the moon",
+                "但是月亮",
+                "but 是“但是”，前后意思相反：天黑，可是路被照亮了。moon 是“月亮”，前面加 the。"
+              ],
+              [
+                "lights the road",
+                "照亮道路",
+                "light 在这里是动词“照亮”。the moon（月亮）只有一个，所以动词后面加 s，写成 lights。"
+              ],
+              [
+                "brightly",
+                "明亮地",
+                "brightly 是“明亮地”，由 bright（明亮的）加 ly 变来，说明 lights（照亮）这个动作做得怎么样。"
+              ]
+            ],
+            "e": "不要填 bright。bright（明亮的）说东西怎么样，比如 a bright room（一间明亮的房间）。这里说 lights（照亮）这个动作，要用 brightly。",
+            "k": "说动作做得怎么样：形容词加 ly，bright 变成 brightly",
+            "w": [
+              [
+                "brightly",
+                "adv.",
+                "明亮地"
+              ],
+              [
+                "light",
+                "v.",
+                "照亮"
+              ]
+            ]
+          }
         },
         {
           "id": "41",
@@ -3392,7 +3575,65 @@ window.JINAN_PAPERS.push({
               "common adj. 常见的；普遍的"
             ]
           },
-          "stemZh": "我认为在年轻人______ (在……之中)，一些不好的饮食习惯很常见。"
+          "stemZh": "我认为在年轻人______ (在……之中)，一些不好的饮食习惯很常见。",
+          "sit": {
+            "fill": "among",
+            "en": "I think some poor eating habits are common among young people.",
+            "zh": "我认为在年轻人之中，一些不好的饮食习惯很常见。",
+            "ask": "空格前面说 some poor eating habits are common（一些不好的饮食习惯很常见），后面是 young people（年轻人），缺一个词说明是在哪些人里面很常见。\n提示“在……之中”，要想到 among。between 也是“在……之间”，一般说两个人或两样东西之间；among 说三个或更多。\nyoung people（年轻人）是很多人，所以用 among。among 不用变，直接填。",
+            "parts": [
+              [
+                "I think",
+                "我认为",
+                "think 是“认为”，后面接自己的看法。"
+              ],
+              [
+                "some poor eating habits",
+                "一些不好的饮食习惯",
+                "poor 在这里是“不好的”。eating habit 是“饮食习惯”，前面有 some（一些），所以 habit 加 s。"
+              ],
+              [
+                "are common",
+                "很常见",
+                "common 是“常见的”。主语 habits（习惯）是复数，所以用 are。"
+              ],
+              [
+                "among",
+                "之中",
+                "among 是“在……之中”，用在三个或更多的人或东西前面。be common among 是“在……之中很常见”。"
+              ],
+              [
+                "young people",
+                "年轻人",
+                "young 是“年轻的”。people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "amongst",
+                "和 among 意思一样，平时更常用 among"
+              ]
+            ],
+            "e": "不要填 between。between 一般说两者之间，young people（年轻人）是很多人。也不要拼成 amoung，中间没有 u。",
+            "k": "among + 三个或更多的人或东西：在……之中",
+            "w": [
+              [
+                "among",
+                "prep.",
+                "在……之中（三个或更多）"
+              ],
+              [
+                "common",
+                "adj.",
+                "常见的"
+              ],
+              [
+                "habit",
+                "n.",
+                "习惯"
+              ]
+            ]
+          }
         },
         {
           "id": "42",
@@ -3411,7 +3652,54 @@ window.JINAN_PAPERS.push({
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
           },
-          "stemZh": "我爸爸鼓励我每天______ (exercise)。"
+          "stemZh": "我爸爸鼓励我每天______ (exercise)。",
+          "sit": {
+            "fill": "to exercise",
+            "en": "My father encourages me to exercise every day.",
+            "zh": "我爸爸鼓励我每天锻炼。",
+            "ask": "空格前面已经有动词 encourages（鼓励），空格要说的是鼓励我去做什么。\nexercise 在这里是动词“锻炼”。\n整个搭配是 encourage sb. to do sth.（鼓励某人做某事），to 后面用动词原形，所以填 to exercise。",
+            "parts": [
+              [
+                "My father",
+                "我爸爸",
+                "My 是“我的”，father 是“爸爸”。"
+              ],
+              [
+                "encourages",
+                "鼓励",
+                "encourage 是“鼓励”。My father（我爸爸）是一个人，说的又是平常的事，所以后面加 s。"
+              ],
+              [
+                "me",
+                "我#2",
+                "me 是“我”，放在动词后面，说明鼓励的是谁。动词后面用 me，不用 I。"
+              ],
+              [
+                "to exercise",
+                "锻炼",
+                "exercise 是“锻炼”。encourage sb. to do sth. 是“鼓励某人做某事”，所以前面要有 to，后面用原形。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，两个词分开写。"
+              ]
+            ],
+            "e": "不要漏掉 to，只填 exercise。也不要填 exercising，encourage me（鼓励我）后面接的是 to + 动词原形。",
+            "k": "encourage sb. to do sth.：鼓励某人做某事",
+            "w": [
+              [
+                "encourage",
+                "v.",
+                "鼓励"
+              ],
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ]
+            ]
+          }
         },
         {
           "id": "43",
@@ -3431,7 +3719,49 @@ window.JINAN_PAPERS.push({
               "unhappy adj. 不高兴的"
             ]
           },
-          "stemZh": "我上学迟到了，这让我的老师______ (happy)。"
+          "stemZh": "我上学迟到了，这让我的老师______ (happy)。",
+          "sit": {
+            "fill": "unhappy",
+            "en": "I was late for school and this made my teacher unhappy.",
+            "zh": "我上学迟到了，这让我的老师不高兴。",
+            "ask": "空格前面是 made my teacher（让我的老师），缺的是老师变得怎么样，要用形容词，也就是说人或东西怎么样的词。\nhappy（高兴的）已经是形容词。可是我上学迟到了，老师不会高兴，意思要反过来。\n在 happy 前面加 un，变成 unhappy（不高兴的）。",
+            "parts": [
+              [
+                "I was late for school",
+                "我上学迟到了",
+                "be late for 是“（上学、上课等）迟到”，be late for school 是“上学迟到”。说的是过去的事，所以用 was（am 的过去式）。"
+              ],
+              [
+                "and this made",
+                "这让",
+                "this（这）指我上学迟到这件事。made 是 make（让）的过去式。and 把前后两件事连起来，中文没有说出来。"
+              ],
+              [
+                "my teacher",
+                "我的老师",
+                "make 后面先写人，再写这个人变得怎么样。"
+              ],
+              [
+                "unhappy",
+                "不高兴",
+                "unhappy 是“不高兴的”。un 加在 happy（高兴的）前面，意思就反过来了。"
+              ]
+            ],
+            "e": "不要直接填 happy，那样意思成了“我迟到了，老师很高兴”，不合理。也不要填 unhappily，说老师这个人怎么样，要用形容词 unhappy。",
+            "k": "make + 人 + 形容词：让某人变得怎么样",
+            "w": [
+              [
+                "unhappy",
+                "adj.",
+                "不高兴的"
+              ],
+              [
+                "be late for",
+                "phr.",
+                "（上学、上课等）迟到"
+              ]
+            ]
+          }
         },
         {
           "id": "44",
@@ -3451,7 +3781,49 @@ window.JINAN_PAPERS.push({
               "at the moment 此刻"
             ]
           },
-          "stemZh": "现在是下午三点。Sandy 在新的购物中心______ (shop)。"
+          "stemZh": "现在是下午三点。Sandy 在新的购物中心______ (shop)。",
+          "sit": {
+            "fill": "is shopping",
+            "en": "It's three o'clock in the afternoon. Sandy is shopping at the new mall.",
+            "zh": "现在是下午三点。Sandy 正在新的购物中心购物。",
+            "ask": "空格前面是 Sandy（人名），后面是 at the new mall（在新的购物中心），缺的是 Sandy 做的事，要用动词，也就是表示做什么的词。\n前一句 It's three o'clock in the afternoon（现在是下午三点）说的就是此刻，所以空格要说“正在购物”。\n“正在做某事”写成 am / is / are + 动词的 -ing 形式。Sandy 是一个人，用 is；shop（购物）要双写 p 再加 ing，写成 shopping。",
+            "parts": [
+              [
+                "It's three o'clock in the afternoon",
+                "现在是下午三点",
+                "说时间时，主语用 It。It's 是 It is 的缩写。o'clock 是“……点钟”，in the afternoon 是“在下午”。"
+              ],
+              [
+                "Sandy",
+                "Sandy",
+                "Sandy 是人名，第一个字母大写。"
+              ],
+              [
+                "is shopping",
+                "购物#2",
+                "shop 是“购物”。is + shopping 表示“正在购物”，中文里的“正在”就是从这里来的。"
+              ],
+              [
+                "at the new mall",
+                "新的购物中心",
+                "mall 是“购物中心”。at 是“在”，说明在哪个地方。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，只填 shopping；没有双写 p，写成 shoping。",
+            "k": "正在做某事：am / is / are + 动词 -ing",
+            "w": [
+              [
+                "shop",
+                "v.",
+                "购物"
+              ],
+              [
+                "mall",
+                "n.",
+                "购物中心"
+              ]
+            ]
+          }
         },
         {
           "id": "45",
@@ -3471,7 +3843,54 @@ window.JINAN_PAPERS.push({
               "twin n. 双胞胎之一"
             ]
           },
-          "stemZh": "Tina 和 Tara 是双胞胎，但是她们的______ (think) 相当不同。"
+          "stemZh": "Tina 和 Tara 是双胞胎，但是她们的______ (think) 相当不同。",
+          "sit": {
+            "fill": "thoughts",
+            "en": "Tina and Tara are twins, but their thoughts are quite different.",
+            "zh": "Tina 和 Tara 是双胞胎，但是她们的想法相当不同。",
+            "ask": "空格前面是 their（她们的），后面要接名词，也就是东西的名字，说她们的什么。\nthink 是“想”，是动词。对应的名词是 thought（想法），这个词要单独记。\n空格后面用的是 are，说明想法不止一个，所以 thought 后面加 s，写成 thoughts。",
+            "parts": [
+              [
+                "Tina and Tara are twins",
+                "Tina 和 Tara 是双胞胎",
+                "twin 是“双胞胎中的一个”，这里说两个人，所以加 s，动词用 are（是）。"
+              ],
+              [
+                "but their",
+                "但是她们的",
+                "but 是“但是”。their 是“她们的”，指 Tina 和 Tara 两个人的，后面接名词。"
+              ],
+              [
+                "thoughts",
+                "想法",
+                "thought 是“想法”，是 think（想）对应的名词。后面用的是 are，所以加 s。"
+              ],
+              [
+                "are quite different",
+                "相当不同",
+                "quite 是“相当”，different 是“不同的”。主语 thoughts（想法）是复数，所以用 are。"
+              ]
+            ],
+            "e": "不要填 thinks 或 thinking。thinks 是动词，不能放在 their（她们的）后面当名词用；thinking（思考）不能数，后面要用 is，和句子里的 are 对不上。",
+            "k": "their + 名词；后面是 are，名词用复数",
+            "w": [
+              [
+                "thought",
+                "n.",
+                "想法"
+              ],
+              [
+                "twin",
+                "n.",
+                "双胞胎中的一个"
+              ],
+              [
+                "quite",
+                "adv.",
+                "相当"
+              ]
+            ]
+          }
         },
         {
           "id": "46",
@@ -3490,7 +3909,54 @@ window.JINAN_PAPERS.push({
               "leave sth. + 地点 把某物忘在某处（过去式 left）"
             ]
           },
-          "stemZh": "今天早上，Green 先生把他的钥匙______ (leave) 在车里。他经常这样做。"
+          "stemZh": "今天早上，Green 先生把他的钥匙______ (leave) 在车里。他经常这样做。",
+          "sit": {
+            "fill": "left",
+            "en": "Mr. Green left his keys in the car this morning. He often does this.",
+            "zh": "今天早上，Green 先生把他的钥匙落在车里了。他经常这样做。",
+            "ask": "空格前面是 Mr. Green（Green 先生），后面是 his keys（他的钥匙），缺的是他对钥匙做的事，要用动词，也就是表示做什么的词。\nleave 在这里是“落下，忘了带走”。\nthis morning（今天早上）说明事情已经发生了，动词要用过去式，也就是说过去的事时用的形式。leave 的过去式是 left，要单独记。",
+            "parts": [
+              [
+                "Mr. Green",
+                "Green 先生",
+                "Mr. 是“先生”，放在姓的前面。"
+              ],
+              [
+                "left",
+                "落",
+                "left 是 leave（落下）的过去式。leave + 东西 + in + 地方，是“把东西落在某个地方”。"
+              ],
+              [
+                "his keys",
+                "他的钥匙",
+                "his（他的）指 Green 先生的。key 是“钥匙”，不止一把，所以加 s。"
+              ],
+              [
+                "in the car this morning",
+                "在车里",
+                "in the car 是“在车里”。this morning 是“今天早上”，英文放在这句话最后，中文放在这句话最前面。"
+              ],
+              [
+                "He often does this",
+                "他经常这样做",
+                "often 是“经常”，说的是平常的事。He（他）只有一个人，所以 do（做）变成 does。this（这）指把钥匙落在车里这件事。"
+              ]
+            ],
+            "e": "不要填 leaves。后一句的 often（经常）说的是平时，空格这一句说的是 this morning（今天早上）已经发生的事。也不要写成 leaved，leave 的过去式是 left。",
+            "k": "this morning 说已经发生的事，动词用过去式：leave 变成 left",
+            "w": [
+              [
+                "leave",
+                "v.",
+                "落下；忘了带走（过去式 left）"
+              ],
+              [
+                "key",
+                "n.",
+                "钥匙"
+              ]
+            ]
+          }
         },
         {
           "id": "47",
@@ -3509,7 +3975,49 @@ window.JINAN_PAPERS.push({
               "enjoy oneself 玩得开心；过得愉快"
             ]
           },
-          "stemZh": "Steven 昨晚去了他朋友的生日聚会，在那里______ (he) 玩得很开心。"
+          "stemZh": "Steven 昨晚去了他朋友的生日聚会，在那里______ (he) 玩得很开心。",
+          "sit": {
+            "fill": "himself",
+            "en": "Steven went to his friend's birthday party last night and enjoyed himself there.",
+            "zh": "Steven 昨晚去了他朋友的生日聚会，在那里玩得很开心。",
+            "ask": "空格前面是 enjoyed，后面是 there（在那里）。enjoy 是“享受”，后面要有一个词才完整。\n说“玩得开心”，整个搭配是 enjoy oneself。oneself 要换成“……自己”这样的词，指的就是主语自己。\n主语是 Steven，提示词是 he（他），所以换成 himself（他自己）。",
+            "parts": [
+              [
+                "Steven went to his friend's birthday party last night",
+                "Steven 昨晚去了他朋友的生日聚会",
+                "last night 是“昨晚”，所以 go（去）用过去式 went。go to 是“去（某地）”。his friend's 是“他朋友的”，birthday party 是“生日聚会”。"
+              ],
+              [
+                "and enjoyed",
+                "玩得很开心",
+                "and 把 went（去）和 enjoyed 两件事连起来。enjoy 要和后面的 himself 合在一起，才是“玩得开心”。说昨晚的事，所以加 ed。"
+              ],
+              [
+                "himself",
+                "",
+                "himself 是“他自己”，指 Steven。中文说“玩得很开心”，不用把“他自己”说出来。"
+              ],
+              [
+                "there",
+                "在那里",
+                "there（那里）指朋友的生日聚会上。"
+              ]
+            ],
+            "e": "不要填 him。him（他）指的是别人，这里说的是 Steven 自己。也不要写成 hisself，正确的拼写是 himself。",
+            "k": "enjoy oneself：玩得开心（oneself 跟着主语变，he 用 himself）",
+            "w": [
+              [
+                "enjoy oneself",
+                "phr.",
+                "玩得开心"
+              ],
+              [
+                "himself",
+                "pron.",
+                "他自己"
+              ]
+            ]
+          }
         }
       ]
     },

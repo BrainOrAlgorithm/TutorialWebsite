@@ -1,16 +1,16 @@
 // 英语逐题精讲（写法见 tools/en_guide.md）
 (window.QC_EN = window.QC_EN || {})["jn-8-eng-b-tianqiao-fin-2026"] = {
 "21": {
-  ask: "问的是：做哪一件事能帮你和别人建立联系。先在网页上找到 build connections（建立联系）这几个词，再看它说的是哪件事。",
+  ask: "问的是：做哪一件事能帮你和别人建立联系。先在网页上找到 build connections（建立联系）这几个词，再看那一句说的是哪件事。",
   m: [
     ["题目|build connections with people","就是这几个词",6,"build connections with people","题目问什么有助于 build connections with people（与人建立联系）。这一句里正好有一模一样的几个词，答案就在它附近。","与人建立联系","与人建立联系"],
     ["6|It","指的是",5,"Let others know what you enjoy doing","这一句开头的 It（这），指的是上一句说的事：让别人知道你喜欢做什么。所以，让别人知道你的爱好，就是与人建立联系的好方法。","这","让别人知道你喜欢做什么"],
     ["A|Share your hobbies","就是这个标题",4,"Share your hobbies","这两句话都写在小标题 Share your hobbies（分享你的爱好）下面。让别人知道你喜欢做什么，就是在分享爱好。","分享你的爱好","分享你的爱好"] ],
   l: "让别人知道你的爱好，是与人建立联系的好方法，所以选 A：分享你的爱好。",
   w: {
-    A: "小标题 Share your hobbies（分享你的爱好）下面写着，这是与人建立联系的好方法。",
+    A: "小标题 Share your hobbies（分享你的爱好）下面写着，让别人知道你喜欢做什么，是与人建立联系的好方法。",
     B: "原文说衣服要让你感到舒适又自信（comfortable and confident），没有说能与人建立联系。",
-    C: "这是 Sarah 的一条建议（Respect and understand the hobbies of others）。原文没有说它能与人建立联系。",
+    C: "Sarah 的建议里说，要尊重并理解别人的爱好（Respect and understand the hobbies of others）。原文没有说这样做能与人建立联系。",
     D: "Be creative（要有创造力）下面说，爱好展现出你是什么样的人（show who you are），没有说与人建立联系。" },
   k: "细节理解：找建立联系的方法",
   e: "容易错选 C，因为尊重别人听着也能交朋友。但原文没有这样说，只说分享爱好能与人建立联系。" },
@@ -52,12 +52,12 @@
   w: {
     A: "少数了一条，Sarah 的建议一共有三个 ★。",
     B: "每个 ★ 是一条建议，一共有三个 ★。",
-    C: "网页上半部分有四个小标题，但那些不是 Sarah 的建议。",
-    D: "把每句话都算一条，才会数出五。前两个 ★ 里各有两句话，合起来只算一条。" },
+    C: "Sarah 的名字前面有四个带说明的小标题，但那些不是 Sarah 的建议。",
+    D: "把每句话都算一条，才会数出五。前两个 ★ 后面各有两句话，但一个 ★ 只能算一条。" },
   k: "细节理解：数建议的条数",
   e: "容易错选 D，因为按句子数是五句，但一个 ★ 才是一条建议。" },
 "25": {
-  ask: "问的是：这篇文章可能是从哪里来的。不用看具体内容，要找只有这种地方才会有的东西。",
+  ask: "问的是：这篇文章可能是从哪里来的。不用细看内容，先看写着 HOME（首页）、POSTS（帖子）的那一行。",
   m: [
     ["D|A website","网站的菜单",2,"HOME","HOME 在这里是“首页”。打开一个网站，最上面常常有一排这样的菜单，点一下就能回到首页。","一个网站","首页"],
     ["D|A website","也是网上才有的",2,"POSTS","POSTS 是“帖子”，就是大家发在网上的内容。这一栏也说明，这是一个网站。","一个网站","帖子"] ],
@@ -89,7 +89,7 @@
     ["题目|the idea","就是这个词",9,"The idea","题目问 the idea（想法）是怎么来的。第 3 段第一句就说，这个想法源于她自己的亲身经历。","想法","这个想法"],
     ["9|her own personal experience","指的是",10,"visited a special cat café","是哪一次经历呢？下一句就说了：她曾经去过一家特别的猫咖啡馆。","她自己的亲身经历","去过一家特别的猫咖啡馆"],
     ["B|The visit to a café","在那里看到的",11,"badly hurt","她在那家咖啡馆里看到，许多猫都伤得很重（badly hurt）。","去一家咖啡馆的那次经历","伤得很重"],
-    ["13|their poor situation","指的是",11,"Many cats there","their（它们的）指的是咖啡馆里的那些猫。看到这些猫可怜的处境，Zhu 就想帮助更多的流浪动物。","它们可怜的处境","那里的许多猫"] ],
+    ["13|their","指的是",11,"Many cats there","their（它们的）指的是咖啡馆里的那些猫。看到这些猫可怜的处境，Zhu 就想帮助更多的流浪动物。","它们","那里的许多猫"] ],
   l: "她去猫咖啡馆看到了受伤的猫，才想帮助流浪动物，所以选 B：去一家咖啡馆的那次经历。",
   w: {
     A: "义卖是她有了想法以后才办的，不是想法的来源。",
@@ -101,11 +101,11 @@
 "28": {
   ask: "问的是：哪一项最能说出 Zhu 是什么样的人。原文没有直接说，要看她做了哪些事。",
   m: [
-    ["C|Kind","看到就想帮忙",13,"wanted to do something to help","看到受伤的猫，Zhu 就想做点什么来帮助更多的流浪动物。心疼动物，想帮它们，这就是善良。","善良","想做点什么来帮助"],
+    ["C|Kind","看到就想帮忙",13,"wanted to do something to help","看到受伤的猫，Zhu 就想做点什么来帮助更多的流浪动物。看到动物可怜就想帮忙，这就是善良。","善良","想做点什么来帮助"],
     ["13|their","指的是",11,"Many cats there","their（它们）指的是猫咖啡馆里的那些猫。这些猫伤得很重，有些还失去了耳朵或眼睛。","它们","那里的许多猫"],
     ["C|helpful","真的去做了",5,"held a charity sale","她不只是想一想，还在学校举办了义卖来帮助流浪动物。这就是乐于助人。","乐于助人","举办了一场义卖活动"],
     ["C|helpful","以后还会做",21,"keep helping these animals","她说，她和团队会继续帮助这些动物。这也说明她乐于助人。","乐于助人","继续帮助这些动物"] ],
-  l: "她心疼受伤的猫，又办义卖帮流浪动物，所以选 C：善良又乐于助人。",
+  l: "她看到受伤的猫就想帮忙，又办义卖帮流浪动物，所以选 C：善良又乐于助人。",
   w: {
     A: "她走访不同的教室，请同学们支持（ask classmates for support），可见她不害羞。",
     B: "她利用空闲时间（in their free time）做海报和 PPT，可见她不懒惰。原文也没有说她受不受欢迎。",
@@ -119,7 +119,7 @@
     ["题目|Zhu's words","就是这句话",19,"You can't learn teamwork and careful planning only from a textbook","题目问的是 Zhu 说的话。这一句就是她说的：团队合作和周密的计划，不能只从课本上学到。","Zhu 说的话","团队合作和周密的计划，你不能只从课本上学到"],
     ["C|Practical experience","就是这段经历",18,"The meaningful experience","这段有意义的经历，指的是办义卖这件事。Zhu 和团队做了海报，还走访教室去介绍想法。这些都是动手去做，也就是实践。","实践经验","这段有意义的经历"],
     ["C|valuable","有很大的收获",18,"taught Zhu a lot","这段经历让 Zhu 学到了很多。能让人学到很多，就是很宝贵。","宝贵","让 Zhu 学到了很多"] ],
-  l: "课本不能教会一切，动手去做也能学到很多，所以选 C：实践经验也很宝贵。",
+  l: "团队合作和周密的计划不能只靠课本学，动手去做也能学到很多。所以选 C：实践经验也很宝贵。",
   w: {
     A: "原文说会继续帮助这些动物（keep helping these animals），和“不再帮助”相反。",
     B: "她说的是以后会在业余时间继续帮助动物。她想说的不是怎样过空闲时间。",
@@ -144,7 +144,7 @@
 "31": {
   ask: "问的是：撒哈拉之眼在什么地方。在第 1 段里找写着地点的那一句。",
   m: [
-    ["2|It","指的是",1,"The Eye of the Sahara","这一句开头的 It（它），指的是上一句的 The Eye of the Sahara（撒哈拉之眼）。所以这一句说的就是它的地点。","它","撒哈拉之眼"],
+    ["2|It","指的是",1,"The Eye of the Sahara","第 1 段第二句的开头是 It（它），指的是上一句的 The Eye of the Sahara（撒哈拉之眼）。所以第二句说的就是撒哈拉之眼在哪里。","它","撒哈拉之眼"],
     ["A|In a desert in Africa","意思相同",2,"in the desert of Mauritania, Africa","这一句说，它在非洲毛里塔尼亚的沙漠中。毛里塔尼亚是非洲的一个国家，所以它在非洲的一片沙漠里。","在非洲的一片沙漠里","非洲毛里塔尼亚沙漠中"] ],
   l: "原文说它在非洲毛里塔尼亚的沙漠中，所以选 A：在非洲的一片沙漠里。",
   w: {
@@ -171,7 +171,7 @@
 "33": {
   ask: "问的是：第 3 段画线的单词 damage 是什么意思。不认识这个词没关系，看它前后说的是好事还是坏事，就能猜出来。",
   m: [
-    ["18|What's worse","说明是坏事",14,"in trouble","What's worse 是“更糟糕的是”，后面要说一件坏事。这一段第一句也说，撒哈拉之眼正面临困境（in trouble）。","更糟糕的是","困境"],
+    ["18|What's worse","说明是坏事",14,"in trouble","What's worse 是“更糟糕的是”，后面要说一件坏事。这一段第一句也说，撒哈拉之眼正面临困境（in trouble）。","更糟糕的是","面临困境"],
     ["18|damage","怎样做的",18,"with careless actions","这些游客不遵守规定，做事又粗心。用粗心的行为去对待古老的岩石，岩石就会受到伤害。","破坏","用粗心的行为"],
     ["18|damage","说的是同一件事",23,"hurting the rock layers","第 4 段说，游客应该避免 hurting the rock layers（伤害岩层）。要避免的，就是第 3 段说的 damage 这种行为。","破坏","伤害岩层"] ],
   l: "游客粗心的行为伤害了岩石，这是坏事，所以 damage 的意思是“破坏”，选 C。",
@@ -200,7 +200,7 @@
   ask: "问的是：哪一个最适合当这篇文章的标题。标题要说出文章写的是什么，范围不能太大，也不能写偏。",
   m: [
     ["D|Eye of the Sahara","全文都在写它",1,"The Eye of the Sahara","文章第一句就说到 The Eye of the Sahara（撒哈拉之眼）。后面讲它怎样形成、遇到什么困难、怎样保护，写的都是它。","撒哈拉之眼","撒哈拉之眼"],
-    ["D|Amazing","就是这个词",1,"the most amazing natural wonders","第一句说，它是地球上最令人惊叹的自然奇观之一。D 选项里的 Amazing（令人惊叹的），用的是同一个词。","令人惊叹的","最令人惊叹的自然奇观"],
+    ["D|Amazing","就是这个词",1,"amazing","第一句说，它是地球上最令人惊叹的自然奇观之一。D 选项里的 Amazing（令人惊叹的），用的是同一个词。","令人惊叹的","令人惊叹的"],
     ["D|Eye of the Sahara","最后还在说它",24,"this special \"eye\"","文章最后说，要守护这只特别的“眼睛”。这只“眼睛”指的就是撒哈拉之眼。","撒哈拉之眼","这只特别的“眼睛”"] ],
   l: "全文写的都是撒哈拉之眼，它的特点是令人惊叹，所以选 D。",
   w: {
@@ -254,7 +254,7 @@
 "39": {
   ask: "问的是：这篇文章主要讲了什么。先看第 1 段最后一句，再看全文最后一句，这两处都在说全文的中心意思。",
   m: [
-    ["A|hand gestures","就是这个词",3,"hand gestures","第 1 段最后一句说，新研究讲的是 hand gestures（手势）。后面每一段讲的都是手势。","手势","手势"],
+    ["A|hand gestures","就是这个词",3,"hand gestures","第 1 段最后一句说，新研究讲的是 hand gestures（手势）。后面讲的也都是手势有什么作用。","手势","手势"],
     ["A|improve speeches","意思一致",3,"make a speaker seem clearer, more confident and more believable","这一句说，手势让演讲者显得表达更清楚、更自信、更可信。演讲者有了这些好处，演讲就更出色了。","让演讲更出色","让演讲者显得表达更清楚、更自信、更可信"],
     ["A|Proper","什么样的手势",10,"go together with what the speaker is saying","第 3 段说，有帮助的手势是和演讲者说的内容相配合的。手势和内容配合得上，这就是“恰当的”。","恰当的","与演讲者所说内容相配合"],
     ["A|improve speeches","最后又说一次",15,"become a better speaker","文章最后说，想成为更好的演讲者，也要想想你的双手。这还是在说，用好手势能让演讲更出色。","让演讲更出色","成为一名更好的演讲者"] ],
@@ -269,10 +269,10 @@
 "40": {
   ask: "问的是：作者觉得手势怎么样。找作者说手势好不好的词，注意不要把话说得比原文更重。",
   m: [
-    ["C|helpful","就是这个词",10,"helpful movements","第 3 段把这些手势叫作 helpful movements（有帮助的动作）。C 选项里的 helpful 也是这个词。","有帮助","有帮助的动作"],
+    ["C|helpful","就是这个词",10,"helpful","第 3 段把这些手势叫作 helpful movements（有帮助的动作）。C 选项里的 helpful 也是这个词。","有帮助","有帮助"],
     ["C|helpful","帮在哪里",9,"make a message much clearer to an audience","第 2 段最后说，有意义的手势能让信息对观众来说清楚得多。这就是手势的帮助。","有帮助","让信息对观众来说清楚得多"],
     ["C|public speaking","就是当众演讲",15,"become a better speaker","最后一句说，想成为一名更好的演讲者，也要想想你的双手。作者认为，手势对演讲有帮助。","公开演讲","成为一名更好的演讲者"] ],
-  l: "作者说手势是有帮助的动作，能让人成为更好的演讲者，所以选 C：对公开演讲很有帮助。",
+  l: "作者说手势是有帮助的动作，又说想成为更好的演讲者，也要想想双手。所以选 C：对公开演讲很有帮助。",
   w: {
     A: "原文说怎样移动双手 can matter just as much（也同样重要），和“毫无用处”相反。",
     B: "原文说的是 just as much（同样重要），没有说手势比言语更重要。",
@@ -302,7 +302,7 @@
   ask: "这一空在第 2 段第二句。上一句说了一组人要做什么，下一句突然说“两组”。要选的句子得把另外一组人说出来。",
   z: "另一组参与者则被告知不要在床上读书",
   m: [
-    ["F|Another group of participants","和它是两组人",5,"almost 500 participants","上一句先说了一组人：近 500 名参与者。Another group 是“另一组”，正好接着说第二组人。","另一组参与者","近 500 名参与者"],
+    ["F|Another group of participants","前面先有一组",5,"almost 500 participants","上一句先说了一组人：近 500 名参与者。Another group 是“另一组”，正好接着说第二组人。","另一组参与者","近 500 名参与者"],
     ["F|told not to read in bed","做法相反",5,"asked to read a book in bed for 15 to 30 minutes before trying to sleep","上一句的那组人，被要求睡前在床上读书。本句的这组人，被告知不要在床上读书。一组读，一组不读，这样才能比较。","被告知不要在床上读书","被要求在入睡前在床上读 15 到 30 分钟的书"],
     ["F|Another group of participants","合起来是两组",7,"Both groups","下一句开头是 Both groups（两组参与者）。所以在它前面，两组人都要说到。","另一组参与者","两组参与者"] ],
   l: "上一句只有一组人，下一句说两组人，中间要补上另一组，所以填 F。",
@@ -312,7 +312,7 @@
     C: "“头脑变得活跃”说的是作用，这里还在讲研究怎样分组。它是多出来的选项。",
     D: "“让头脑平静下来”是在讲读书为什么有用。它填在第 3 段的第 44 空。",
     E: "这是一周后的结果，要等研究的做法讲完了才能说。它填在第 43 空。",
-    F: "说出了另一组人，下一句的 Both groups（两组参与者）才有着落。",
+    F: "说出了另一组人，下一句的 Both groups（两组参与者）才说得通。",
     G: "Therefore（因此）后面是全文的结论，要放在最后。它填在第 45 空。" },
   k: "七选五：看 Both groups 找另一组",
   e: "容易错选 E，因为它也在讲这项研究，但那是结果。做法还没有讲完，不能先说结果。" },
@@ -358,7 +358,7 @@
   m: [
     ["G|physical books","意思相对",15,"reading an e-book on a screen","第 5 段说，在屏幕上读电子书，可能对睡眠没有同样的积极作用。所以作者建议选另一种书，就是纸质书。","纸质书","在屏幕上读电子书"],
     ["G|Therefore","前面是原因",17,"make it harder to fall asleep","Therefore 是“因此”，前面要有原因。上一句说，蓝光会让人更难入睡。这就是要选纸质书的原因。","因此","让人更难入睡"],
-    ["17|It","指的是",16,"blue light","It 指的是它前面那句里的 blue light（蓝光）。前面那句说，专为阅读而设计的设备，仍然会发出蓝光。","蓝光","蓝光"],
+    ["17|It","指的是",16,"blue light","第 5 段最后一句开头的 It（蓝光），指的是前一句里的 blue light（蓝光）。前一句说，专为阅读而设计的设备，仍然会发出蓝光。","蓝光","蓝光"],
     ["____","后面说的就是它",19,"It","下一句开头的 It（这），指的就是本句的做法：试着阅读，并且选择纸质书。","","这"] ],
   l: "屏幕的蓝光让人更难入睡，因此要选纸质书，所以填 G。",
   w: {
@@ -403,7 +403,7 @@
   ask: "这一空是 Li Ming 说的问句，Fu Xing 在下一句回答他。看回答的是什么，就知道问的是什么。",
   z: "你们多久练一次功夫",
   m: [
-    ["____","下一句的回答",7,"Every Friday afternoon","下一句回答 Every Friday afternoon（每周五下午），也就是一周一次。所以问的是多久做一次，要用 How often。","","每周五下午"],
+    ["____","下一句的回答",7,"Every Friday afternoon","下一句回答 Every Friday afternoon（每周五下午），也就是一周一次。所以问的是多久做一次，要用 How often（多久一次）。","","每周五下午"],
     ["C|kung fu","接着说功夫",5,"perform Chinese kung fu","上一句 Fu Xing 说，他和 Wang Fang 可以表演中国功夫。Li Ming 接着问的也是功夫。","功夫","表演中国功夫"] ],
   l: "“每周五下午”回答的是多久一次，所以选 C，你们多久练一次功夫。",
   w: {
@@ -441,7 +441,7 @@
     C: "“不客气”是别人说谢谢以后才说的，Li Ming 没有说谢谢。",
     D: "“我不知道”没有答应，和后面的 See you then（到时候见）连不上。" },
   k: "补全对话：答应别人的邀约",
-  e: "容易错选 A。That's right 是“你说得对”，不是“好的”，不能用来答应别人。" },
+  e: "容易错选 A。That's right 是“没错”，说的是别人讲得对，不能用来答应别人的邀请。" },
 "51": {
   z: "院子",
   m: [
@@ -553,7 +553,7 @@
   l: "别的办法都不管用，最后才去求助专家，所以选 Finally（最后）。",
   r: "Finally 是副词，放在句子开头，说明这件事是最后才做的。由形容词 final 加 ly 变来。",
   w: {
-    A: ["adv.","stop suddenly 突然停下","Suddenly, it began to rain when we were in the garden.","我们在花园里的时候，{突然}下起了雨。","奶奶是试了很多办法以后才求助的，不是突然发生的事。"],
+    A: ["adv.","stop suddenly 突然停下","Suddenly, it began to rain while we were in the garden.","我们在花园里的时候，{突然}下起了雨。","奶奶是试了很多办法以后才求助的，不是突然发生的事。"],
     B: ["adv.","actually 常放在句首，用来说明真实情况","Actually, I know very little about growing flowers.","{实际上}，我对种花了解得很少。","“实际上”用来说明真实情况，这里要说的是事情的先后。"],
     C: ["adv.","usually 常和一般现在时连用","Usually, my grandmother gets up before six in the morning.","{通常}，我奶奶早上六点以前起床。","“通常”说的是经常做的事，这里说的是过去的一次求助。"],
     D: ["adv.","finally 和 at last 意思差不多","Finally, we found the lost dog behind the school.","{最后}，我们在学校后面找到了走丢的狗。","前面的办法都不管用，最后才去问专家，先后正好对得上。"] },
@@ -590,21 +590,21 @@
 "61": {
   z: "放弃",
   m: [
-    ["However","转折",17,"thought she was crazy","上一句说，邻居们认为她疯了。本句用 However（然而）一转，说明她没有因为别人的看法就停下来。","然而","认为她疯了"],
+    ["However","转折",17,"thought she was crazy","上一句说，一些邻居认为她疯了。本句用 However（然而）一转，说明她没有因为别人的看法就停下来。","然而","认为她疯了"],
     ["____","说的是同一件事",18,"did it every day","and（并且）后面说，奶奶每天都这样做。天天坚持做，就是没有放弃。","","每天都这样做"] ],
   l: "别人觉得她疯了，她还是天天做，所以选 give up（放弃）。没有放弃，就是坚持。",
   r: "give up 是动词短语，意思是“放弃”。前面有 didn't（没有），后面的动词用原形，所以是 give，不变成 gave。",
   w: {
     A: ["v. phr.","move out of… 从……搬出去","They will move out of the flat next month.","他们下个月要从这套公寓{搬出去}。","文章没有说到搬家，这里讲的是奶奶每天敲树。"],
-    B: ["v. phr.","run away from… 从……逃走","The little dog will run away if you open the door.","如果你打开门，小狗会{逃跑}。","邻居们只是出来围观，奶奶没有遇到要逃跑的事。"],
-    C: ["v. phr.","pull together 齐心协力","We must pull together to win this important match.","我们必须{齐心协力}，才能赢得这场重要的比赛。","“齐心协力”说的是一群人，这里只有奶奶一个人在做。"],
+    B: ["v. phr.","run away from… 从……逃走","The little dog will run away if you open the door.","如果你打开门，小狗会{逃跑}。","一些邻居出来围观，认为她疯了，但文章没有说奶奶要逃跑。"],
+    C: ["v. phr.","pull together as a team 全队齐心协力","We must pull together to win this important match.","我们必须{齐心协力}，才能赢得这场重要的比赛。","“齐心协力”说的是一群人，这里只有奶奶一个人在做。"],
     D: ["v. phr.","give up doing sth. 放弃做某事","Never give up your dream, even when life is hard.","即使生活艰难，也绝不要{放弃}你的梦想。","没有放弃，和后面的每天都这样做是同一个意思。"] },
   k: "动词词组辨析：看后面的动作",
   e: "容易漏看前面的 didn't（没有）。句子说的是“没有放弃”，不是“放弃了”。" },
 "62": {
   z: "长出",
   m: [
-    ["____","先开花后结果",20,"heavy with fruit","本句后半句说，到了秋天已经果实累累。先长出花，后面才有果实，所以春天是花开始长出来。","","果实累累"],
+    ["____","先开花后结果",20,"heavy with fruit","本句后半句说，到了秋天已经果实累累。树要先长出花，才会结果，所以这里说的是花开始长出来。","","果实累累"],
     ["____","就是这件怪事",19,"something strange happened","上一句说，第二年春天发生了一件奇怪的事。这件事就是苹果树上长出了花。","","发生了一件奇怪的事"],
     ["____","以前不是这样",8,"never had any fruit","第 2 段说，这棵树多年来从来没有结过果。现在树上长出了花，所以让人惊讶。","","从来没有结过果"] ],
   l: "春天长出花，秋天结满果实，所以选 grow（生长）。",
@@ -612,7 +612,7 @@
   w: {
     A: ["v.","grow on trees 长在树上","Small white flowers grow along this road every spring.","每年春天，这条路边都会{长出}白色的小花。","花先长出来，秋天才会结满果实，前后连得上。"],
     B: ["v.","fall off 掉下来；fall down 倒下","Some apples fall from the tree when the wind is strong.","风大的时候，一些苹果会从树上{掉下来}。","这里要说的是树上开始有花了，不是花掉下来。"],
-    C: ["v.","shake hands with sb. 和某人握手","Don't shake the young tree, or it will die.","不要{摇动}这棵小树，不然它会死的。","花开始摇动，和秋天结满果实没有关系。"],
+    C: ["v.","shake hands with sb. 和某人握手","Don't shake the tree, or the apples will fall down.","不要{摇动}这棵树，不然苹果会掉下来的。","花开始摇动，和秋天结满果实没有关系。"],
     D: ["v.","return to… 回到……；return sth. to sb. 把某物还给某人","The birds will return when spring comes again.","春天再来的时候，鸟儿会{返回}。","“返回”说明以前有过花，可文章没有说这棵树以前开过花。"] },
   k: "动词辨析：花先长出，再结果",
   e: "容易错选 B，因为花会落下来，但前面刚说发生了奇怪的事，要说的是树上开始长出花。" },
@@ -639,7 +639,7 @@
   w: {
     A: ["conj.","wherever you go 无论你去哪里","I will think of my family wherever I go.","{无论}我去{哪里}，都会想念家人。","“无论在哪里”说的是地点，经历艰难的时期说的是时间。"],
     B: ["conj.","whenever you need help 每当你需要帮助时","Whenever I feel sad, I talk to my best friend.","{每当}我难过的时候，我就和最好的朋友聊聊。","每当经历艰难的时期，奶奶就讲这个故事，意思通顺。"],
-    C: ["pron.","whatever you do 无论你做什么","Whatever you decide, your family will always support you.","{无论}你决定{什么}，家人都会一直支持你。","“无论什么”要在后面的话里指一件事。这里后面的话已经完整，不缺这样的词。"],
+    C: ["pron.","whatever you do 无论你做什么","Whatever you decide, your family will always support you.","{无论}你决定{什么}，家人都会一直支持你。","“无论什么”说的是东西或事情。后面的“我们经历艰难的时期”已经是完整的话，加上“无论什么”就说不通。"],
     D: ["pron.","whoever comes 无论谁来","Whoever comes to our home will get a cup of tea.","{无论谁}来我们家，都会得到一杯茶。","“无论是谁”要指人，可后面已经有 we（我们）了，不能再加一个人。"] },
   k: "连词辨析：whenever 说时间",
   e: "四个词长得很像。先看前半部分：where 是哪里，when 是什么时候，what 是什么，who 是谁。" },
@@ -654,7 +654,7 @@
     A: ["adj.","get stronger 变得更强壮","Doing sports every day makes me stronger and happier.","每天做运动让我{更强壮}、更快乐。","经历挑战，人会变得更强大，和苹果树的故事对得上。"],
     B: ["adj.","taller than 比……高","This tree is taller than the one in my yard.","这棵树比我院子里的那棵{更高}。","人长高和面对挑战没有关系。"],
     C: ["adj.","bigger and bigger 越来越大","Our school will have a bigger garden next year.","明年，我们学校会有一个{更大的}花园。","面对挑战不会让人的个子变大，这里说的是人的内心变强大。"],
-    D: ["adj.","weaker than 比……弱","He felt weaker after he was ill for a week.","病了一周以后，他觉得自己{更虚弱}了。","变弱是坏事。苹果树后来果实累累，是越来越好，意思正好相反。"] },
+    D: ["adj.","weaker than 比……弱","He felt weaker after staying in bed for a week.","在床上躺了一周以后，他觉得自己{更虚弱}了。","变弱是坏事。苹果树后来果实累累，是越来越好，意思正好相反。"] },
   k: "形容词辨析：面对挑战后更强大",
   e: "容易错选 B 或 C，因为树会长高、长大，但这里说的是 we（我们）面对挑战以后会怎样。" },
 "66": {
@@ -692,7 +692,7 @@
   m: [
     ["____","固定搭配",6,"in Chinese","be interested in 是“对……感兴趣”。空格前面有 was，后面有 in，正好是这个搭配。","","对汉语"],
     ["____","说的是人的感受",6,"He","主语是 He（他）。人对一件事感兴趣，要用 interested。interesting 是“有趣的”，常用来说事物。","","他"],
-    ["so","前后连着用",6,"came to China","so … that … 连着用，意思是“非常……，于是……”。so 后面接形容词，所以这一空要填形容词。","非常","来到中国"] ],
+    ["so","前后连着用",6,"that","so … that … 连着用，意思是“非常……，于是……”。空格前面有 was 和 so，所以这一空要填形容词。","非常","于是"] ],
   l: "主语是人，后面又有 in，所以填 interested（感兴趣的）。",
   r: "interested 是形容词，放在 was 后面，说明他的感受。由 interest 直接加 ed 变来。",
   k: "形容词：be interested in",
@@ -761,7 +761,7 @@
 zw: {
   "sec-1-g0|1|talk about": "聊聊",
   "sec-1-g0|5|let sb. do sth.": "让别人知道",
-  "sec-1-g0|10|dress": "穿上",
+  "sec-1-g0|10|dress": "穿上合适的衣服",
   "sec-1-g0|11|wear": "穿上",
   "sec-1-g0|11|while": "时",
   "sec-1-g0|17|make sb. + adj.": "让你与众不同",
@@ -777,10 +777,10 @@ zw: {
   "sec-1-g1|24|put ... at risk": "使公众的健康和安全面临危险",
   "sec-1-g2|3|look like": "就像",
   "sec-1-g2|4|as ... as": "那么",
-  "sec-1-g2|4|field": "足球场",
+  "sec-1-g2|4|field": "场",
   "sec-1-g2|5|catch one's eye": "吸引着许多探险者和游客的目光",
   "sec-1-g2|10|count": "数出",
-  "sec-1-g2|14|in trouble": "困境",
+  "sec-1-g2|14|in trouble": "面临困境",
   "sec-1-g2|16|make sth. + adj.": "让岩石变得",
   "sec-1-g2|16|difficult": "难以",
   "sec-1-g2|21|suggest doing sth.": "建议",

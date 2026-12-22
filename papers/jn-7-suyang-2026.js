@@ -3249,14 +3249,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At breakfast, Lily says, \"Mum, I don't want any gifts today. I want to help others.\"",
-          "zh": "吃早饭时，Lily 说：“妈妈，今天我不想要任何礼物。我想帮助别人。”",
+          "en": "At breakfast, Lily says, \"Mum, I don't want any gifts today.",
+          "zh": "吃早饭时，Lily 说：“妈妈，今天我不想要任何礼物。",
           "words": [
             {
               "w": "gift",
               "pos": "n.",
               "zh": "礼物"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I want to help others.\"",
+          "zh": "我想帮助别人。”",
+          "words": [
             {
               "w": "others",
               "pos": "pron.",
@@ -3266,20 +3273,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Her mum gets a [[49|surprise]] and says, \"Oh, really? That's a great idea! What do you want to do?\"",
-          "zh": "妈妈吃了一惊，说道：“哦，真的吗？这真是个好主意！你想做什么呢？”",
+          "en": "Her mum gets a [[49|surprise]] and says, \"Oh, really?",
+          "zh": "妈妈吃了一惊，说道：“哦，真的吗？",
           "words": [
             {
               "w": "get a surprise",
               "pos": "phr.",
               "zh": "吃了一惊；感到意外"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That's a great idea!",
+          "zh": "这真是个好主意！",
+          "words": [
             {
               "w": "idea",
               "pos": "n.",
               "zh": "主意；想法"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "What do you want to do?\"",
+          "zh": "你想做什么呢？”",
+          "words": []
         },
         {
           "para": 4,
@@ -3380,14 +3400,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Would you like to have some food?\" Lily asks, taking out the bags.",
-          "zh": "“你们想吃点东西吗？”Lily 一边问，一边拿出袋子。",
+          "en": "\"Would you like to have some food?\"",
+          "zh": "“你们想吃点东西吗？”",
           "words": [
             {
               "w": "Would you like to do sth.?",
               "pos": "phr.",
               "zh": "你想要做某事吗？"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Lily asks, taking out the bags.",
+          "zh": "Lily 一边问，一边拿出袋子。",
+          "words": [
             {
               "w": "take out",
               "pos": "phr.",
@@ -3414,8 +3441,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"You're so kind. Thanks!\" one man says, taking a sandwich.",
-          "zh": "“你真好心。谢谢！”一位男士一边说，一边拿了一个三明治。",
+          "en": "\"You're so kind.",
+          "zh": "“你真好心。",
           "words": [
             {
               "w": "kind",
@@ -3423,6 +3450,12 @@ window.JINAN_PAPERS.push({
               "zh": "好心的；善良的"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "Thanks!\" one man says, taking a sandwich.",
+          "zh": "谢谢！”一位男士一边说，一边拿了一个三明治。",
+          "words": []
         },
         {
           "para": 8,
@@ -3472,14 +3505,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"You do something [[54|meaningful]] today, Lily. I'm really happy for you.\"",
-          "zh": "“Lily，你今天做了一件有意义的事。我真为你感到高兴。”",
+          "en": "\"You do something [[54|meaningful]] today, Lily.",
+          "zh": "“Lily，你今天做了一件有意义的事。",
           "words": [
             {
               "w": "meaningful",
               "pos": "adj.",
               "zh": "有意义的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "I'm really happy for you.\"",
+          "zh": "我真为你感到高兴。”",
+          "words": [
             {
               "w": "be happy for sb.",
               "pos": "phr.",
@@ -3535,7 +3575,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "flag"
           ],
-          "stemZh": "上学的日子里，Joe 每周一早上都会升______ (旗)。"
+          "stemZh": "上学的日子里，Joe 每周一早上都会升______ (旗)。",
+          "sit": {
+            "fill": "flag",
+            "en": "Joe raises the flag every Monday morning on school days.",
+            "zh": "上学的日子里，Joe 每周一早上都会升旗。",
+            "ask": "空格前面是 raises the，raise 是“把……升起来”，缺的是升起来的东西，要填名词（东西的名字）。\n提示“旗”，英文是 flag。raise the flag 合起来是“升旗”。\n升旗时升的是一面旗，所以不加 s，填 flag。",
+            "parts": [
+              [
+                "Joe",
+                "Joe",
+                "Joe 是人名，只有一个人。"
+              ],
+              [
+                "raises the",
+                "升",
+                "raise 是“把……升起来”。主语（说的是谁）Joe 只有一个人，说的又是每周都做的事，所以加 s。"
+              ],
+              [
+                "flag",
+                "旗",
+                "flag 是“旗”。raise the flag 是固定搭配，意思是“升旗”。"
+              ],
+              [
+                "every Monday morning",
+                "每周一早上",
+                "every 是“每一个”，Monday 是“星期一”，morning 是“早上”。前面有 every，就不加 on。"
+              ],
+              [
+                "on school days",
+                "上学的日子里",
+                "school day 是“上学的日子”，不止一天，所以加 s。说在哪些天，前面用 on。"
+              ]
+            ],
+            "e": "不要填 flags，升旗说的是一面旗。拼写也容易错：是 flag，不是 flog。",
+            "k": "raise the flag：升旗",
+            "w": [
+              [
+                "flag",
+                "n.",
+                "旗"
+              ],
+              [
+                "raise the flag",
+                "phr.",
+                "升旗"
+              ]
+            ]
+          }
         },
         {
           "num": 57,
@@ -3555,7 +3642,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "blow"
           ],
-          "stemZh": "许完愿后，我们______ (吹灭) 蜡烛。"
+          "stemZh": "许完愿后，我们______ (吹灭) 蜡烛。",
+          "sit": {
+            "fill": "blow",
+            "en": "We blow out the candles after making wishes.",
+            "zh": "许完愿后，我们吹灭蜡烛。",
+            "ask": "空格前面是 We（我们），后面是 out the candles，缺的是我们做的事，也就是动词。\n提示“吹灭”，英文是 blow out。空格后面已经有 out，所以只填 blow。\n句子里没有说过去时间的词，说的是平时的做法，用一般现在时。主语（说的是谁）是 We，所以 blow 用原形。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，不止一个人，后面的动词用原形。"
+              ],
+              [
+                "blow",
+                "吹",
+                "blow 是“吹”。主语是 We，不加 s。"
+              ],
+              [
+                "out",
+                "灭",
+                "out 在这里表示“熄灭”。blow out 是固定搭配，合起来是“吹灭”。"
+              ],
+              [
+                "the candles",
+                "蜡烛",
+                "candle 是“蜡烛”，不止一根，所以加 s。"
+              ],
+              [
+                "after making wishes",
+                "许完愿后",
+                "after 是“在……以后”，后面接动词的 -ing 形式，所以 make 写成 making。make wishes 是“许愿”。"
+              ]
+            ],
+            "e": "不要填 blow out，后面已经有 out 了，再写就重复了。也不要填 blows，主语是 We，不加 s。",
+            "k": "blow out + 东西：吹灭……",
+            "w": [
+              [
+                "blow",
+                "v.",
+                "吹（过去式是 blew）"
+              ],
+              [
+                "blow out",
+                "phr.",
+                "吹灭"
+              ],
+              [
+                "make a wish",
+                "phr.",
+                "许愿"
+              ]
+            ]
+          }
         },
         {
           "num": 58,
@@ -3574,7 +3713,49 @@ window.JINAN_PAPERS.push({
           "accept": [
             "violin"
           ],
-          "stemZh": "Emma 喜欢拉______ (小提琴)。"
+          "stemZh": "Emma 喜欢拉______ (小提琴)。",
+          "sit": {
+            "fill": "violin",
+            "en": "Emma enjoys playing the violin.",
+            "zh": "Emma 喜欢拉小提琴。",
+            "ask": "空格前面是 playing the，缺的是演奏的东西，要填名词（东西的名字）。\n提示“小提琴”，英文是 violin。play 后面接乐器时，前面要有 the，题目已经写好了。\n说的是拉小提琴这件事，乐器用一个就行，不加 s，填 violin。",
+            "parts": [
+              [
+                "Emma enjoys",
+                "Emma 喜欢",
+                "enjoy 是“喜欢；享受”。Emma 只有一个人，所以加 s。"
+              ],
+              [
+                "playing",
+                "拉",
+                "play 后面接乐器，是“演奏”。enjoy 后面的动词要用 -ing 形式，所以写成 playing。"
+              ],
+              [
+                "the",
+                "",
+                "play 后面接乐器时，乐器前面要加 the。"
+              ],
+              [
+                "violin",
+                "小提琴",
+                "violin 是“小提琴”，按 vi-o-lin 三段来记。"
+              ]
+            ],
+            "e": "拼写最容易错。不要漏掉中间的 o，写成 vilin；也不要和 piano（钢琴）弄混。",
+            "k": "play the + 乐器；enjoy + 动词 -ing",
+            "w": [
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ],
+              [
+                "enjoy doing sth.",
+                "phr.",
+                "喜欢做某事"
+              ]
+            ]
+          }
         },
         {
           "num": 59,
@@ -3594,7 +3775,60 @@ window.JINAN_PAPERS.push({
             "yogurt",
             "yoghurt"
           ],
-          "stemZh": "我需要一些______ (酸奶) 来做美味的食物。"
+          "stemZh": "我需要一些______ (酸奶) 来做美味的食物。",
+          "sit": {
+            "fill": "yogurt",
+            "en": "I need some yogurt to make delicious food.",
+            "zh": "我需要一些酸奶来做美味的食物。",
+            "ask": "空格前面是 need some（需要一些），缺的是需要的东西，要填名词（东西的名字）。\n提示“酸奶”，英文是 yogurt，也可以拼成 yoghurt。\n酸奶像水和牛奶一样，不能一个一个地数，所以前面虽然有 some（一些），后面也不加 s。",
+            "parts": [
+              [
+                "I need",
+                "我需要",
+                "need 是“需要”。主语（说的是谁）是 I，动词用原形，不加 s。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”，能数的和不能数的东西都可以用。"
+              ],
+              [
+                "yogurt",
+                "酸奶",
+                "yogurt 是“酸奶”，这里当作不能数的东西，不加 s。"
+              ],
+              [
+                "to make",
+                "来做",
+                "to + 动词原形，说明目的：要酸奶是为了做吃的。make 是“做”。"
+              ],
+              [
+                "delicious food",
+                "美味的食物",
+                "delicious 是“美味的”，放在 food（食物）前面。"
+              ]
+            ],
+            "also": [
+              [
+                "yoghurt",
+                "多一个 h，是另一种拼法，意思一样"
+              ]
+            ],
+            "e": "不要看到 some 就加 s，写成 yogurts。酸奶在这里不能一个一个地数。拼写也不要漏掉 r，写成 yogut。",
+            "k": "some + 不能数的东西：不加 s",
+            "w": [
+              [
+                "yogurt",
+                "n.",
+                "酸奶"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ]
+            ]
+          }
         },
         {
           "num": 60,
@@ -3613,7 +3847,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "own"
           ],
-          "stemZh": "你可以叫他用他______ (自己的) 电脑。"
+          "stemZh": "你可以叫他用他______ (自己的) 电脑。",
+          "sit": {
+            "fill": "own",
+            "en": "You can tell him to use his own computer.",
+            "zh": "你可以叫他用他自己的电脑。",
+            "ask": "空格前面是 his（他的），后面是 computer（电脑）。缺的是一个词，强调这是他自己的电脑，不是别人的。\n提示“自己的”，英文是 own。用的时候前面要有“谁的”，比如 his own（他自己的）、my own（我自己的）。\nown 在这里没有别的形式，直接填。",
+            "parts": [
+              [
+                "You can tell him",
+                "你可以叫他",
+                "can 是“可以”，后面用动词原形 tell（告诉、叫）。“他”放在动词后面，用 him，不用 he。"
+              ],
+              [
+                "to use",
+                "用",
+                "use 是“使用”。tell + 人 + to + 动词原形，是“叫某人做某事”。"
+              ],
+              [
+                "his",
+                "他#2",
+                "his 是“他的”，指前面的 him（他）的。"
+              ],
+              [
+                "own",
+                "自己的",
+                "own 是“自己的”，放在 his 和东西的名字中间。"
+              ],
+              [
+                "computer",
+                "电脑",
+                "computer 是“电脑”。前面已经有 his，就不用加 a 或 the。"
+              ]
+            ],
+            "e": "不要填 himself。himself 是“他自己”，后面不能接 computer。说“他自己的”，用 his own。",
+            "k": "his / my / your + own + 东西：……自己的……",
+            "w": [
+              [
+                "own",
+                "adj.",
+                "自己的"
+              ],
+              [
+                "tell sb. to do sth.",
+                "phr.",
+                "叫某人做某事"
+              ]
+            ]
+          }
         },
         {
           "num": 61,
@@ -3632,7 +3913,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "him"
           ],
-          "stemZh": "Peter 是我亲密的朋友。我非常了解______ (he)。"
+          "stemZh": "Peter 是我亲密的朋友。我非常了解______ (he)。",
+          "sit": {
+            "fill": "him",
+            "en": "Peter is my close friend. I know him very well.",
+            "zh": "Peter 是我亲密的朋友。我非常了解他。",
+            "ask": "空格前面是 I know（我了解），缺的是了解“谁”。前一句说的是 Peter，所以空格指的就是 Peter。\n提示词 he 是“他”，用在动词前面，说明是谁做事。空格在动词 know 后面，要换成 him（他）。\nhe 变成 him，要单独记。",
+            "parts": [
+              [
+                "Peter is my close friend",
+                "Peter 是我亲密的朋友",
+                "close 在这里是“亲密的”，放在 friend（朋友）前面。Peter 只有一个人，所以用 is。"
+              ],
+              [
+                "I",
+                "我#2",
+                "I 是“我”，说明是谁了解他。"
+              ],
+              [
+                "know",
+                "了解",
+                "know 是“认识、了解”。主语（说的是谁）是 I，动词用原形。"
+              ],
+              [
+                "him",
+                "他",
+                "him（他）指 Peter。放在动词 know 后面，所以用 him，不用 he。"
+              ],
+              [
+                "very well",
+                "非常",
+                "well 是“好地”，very 是“非常”。know … very well 是“非常了解……”。"
+              ]
+            ],
+            "e": "不要填 he，也不要填 his。he 用在动词前面；his 是“他的”，后面要接人或东西的名字。",
+            "k": "动词 + him / me / us：动词后面的“他、我、我们”",
+            "w": [
+              [
+                "him",
+                "pron.",
+                "他（用在动词后面）"
+              ],
+              [
+                "know … very well",
+                "phr.",
+                "非常了解……"
+              ],
+              [
+                "close",
+                "adj.",
+                "亲密的"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -3651,7 +3984,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "fifth"
           ],
-          "stemZh": "David 是我的弟弟。今天是他的______ (five) 生日。"
+          "stemZh": "David 是我的弟弟。今天是他的______ (five) 生日。",
+          "sit": {
+            "fill": "fifth",
+            "en": "David is my little brother. Today is his fifth birthday.",
+            "zh": "David 是我的弟弟。今天是他的第五个生日。",
+            "ask": "空格前面是 his（他的），后面是 birthday（生日），缺的是“第几个”生日。\n提示词 five 是“五”，说的是有几个。后面的 birthday 没有加 s，说的是一个生日，不是五个生日，所以要说“第五个”，用 fifth。\nfive 变成 fifth：先把 ve 换成 f，再加 th。",
+            "parts": [
+              [
+                "David is my little brother",
+                "David 是我的弟弟",
+                "little 在这里是“年纪小的”，little brother 是“弟弟”。"
+              ],
+              [
+                "Today is",
+                "今天是",
+                "Today 是“今天”，后面用 is。"
+              ],
+              [
+                "his",
+                "他的",
+                "his（他的）指 David 的。"
+              ],
+              [
+                "fifth",
+                "第五个",
+                "fifth 是“第五”，由 five（五）变来。前面已经有 his，就不用再加 the。"
+              ],
+              [
+                "birthday",
+                "生日",
+                "birthday 是“生日”。说第几个生日，前面用“第几”，所以 fifth birthday 就是五岁生日。"
+              ]
+            ],
+            "e": "不要直接填 five，也不要写成 fiveth。five 要先把 ve 换成 f，再加 th。",
+            "k": "his + 第几 + birthday：他的第几个生日",
+            "w": [
+              [
+                "fifth",
+                "num.",
+                "第五"
+              ],
+              [
+                "birthday",
+                "n.",
+                "生日"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -3670,7 +4050,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "are"
           ],
-          "stemZh": "动物园里______ (be) 许多不同种类的动物。"
+          "stemZh": "动物园里______ (be) 许多不同种类的动物。",
+          "sit": {
+            "fill": "are",
+            "en": "There are many different kinds of animals in the zoo.",
+            "zh": "动物园里有许多不同种类的动物。",
+            "ask": "空格前面是 There，后面是 many different kinds of animals（许多不同种类的动物），缺的是动词。There + be 是“（某处）有……”。\n提示词 be 是 am / is / are 的原形。选哪一个，要看空格后面的东西是一个还是不止一个。\nmany（许多）和 kinds（种类）都说明不止一个，说的又是现在的情况，所以用 are。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和 are 合起来才是“有”，这里不翻译成“那里”。"
+              ],
+              [
+                "are",
+                "有",
+                "are 的原形是 be。后面的东西不止一个，所以用 are。"
+              ],
+              [
+                "many different kinds of animals",
+                "许多不同种类的动物",
+                "different 是“不同的”，kind 是“种类”，前面有 many，所以加 s。kinds of 是“……种”，animal（动物）也加 s。"
+              ],
+              [
+                "in the zoo",
+                "动物园里",
+                "in 是“在……里”，zoo 是“动物园”。"
+              ]
+            ],
+            "e": "不要填 is，也不要填 have。说某个地方有什么，用 There are，不用 There have。后面的动物不止一种，所以用 are，不用 is。",
+            "k": "There are + 复数名词 + in + 地方：某处有……",
+            "w": [
+              [
+                "be",
+                "v.",
+                "是；在 There be 里表示“有”"
+              ],
+              [
+                "different kinds of",
+                "phr.",
+                "不同种类的"
+              ],
+              [
+                "zoo",
+                "n.",
+                "动物园"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -3689,7 +4116,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "finishes"
           ],
-          "stemZh": "Sam 总是在晚上 8:00 之前______ (finish) 家庭作业。"
+          "stemZh": "Sam 总是在晚上 8:00 之前______ (finish) 家庭作业。",
+          "sit": {
+            "fill": "finishes",
+            "en": "Sam always finishes homework before 8:00 PM.",
+            "zh": "Sam 总是在晚上 8:00 之前完成家庭作业。",
+            "ask": "空格前面是 Sam always（Sam 总是），后面是 homework（家庭作业），缺的是 Sam 做的事，也就是动词。提示词 finish（完成）就是动词。\nalways（总是）说明这是平时一直做的事，用一般现在时。\n主语（说的是谁）Sam 只有一个人，动词要变。finish 最后是 sh，后面加 es，写成 finishes。",
+            "parts": [
+              [
+                "Sam",
+                "Sam",
+                "Sam 是人名，只有一个人。"
+              ],
+              [
+                "always",
+                "总是",
+                "always 是“总是”，放在动词前面。"
+              ],
+              [
+                "finishes",
+                "完成",
+                "finish 是“完成”。主语 Sam 只有一个人，finish 又以 sh 结尾，所以加 es。"
+              ],
+              [
+                "homework",
+                "家庭作业",
+                "homework 是“家庭作业”，不能一个一个地数，后面不加 s。"
+              ],
+              [
+                "before 8:00 PM",
+                "在晚上 8:00 之前",
+                "before 是“在……之前”。PM 表示下午或晚上的时间。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 finish，忘了变；只加 s，写成 finishs。以 sh 结尾的动词要加 es。",
+            "k": "he / she / 一个人的名字 + always + 动词加 s / es",
+            "w": [
+              [
+                "finish",
+                "v.",
+                "完成"
+              ],
+              [
+                "always",
+                "adv.",
+                "总是"
+              ],
+              [
+                "before",
+                "prep.",
+                "在……之前"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -3708,7 +4187,54 @@ window.JINAN_PAPERS.push({
           "accept": [
             "wolves"
           ],
-          "stemZh": "那两只看起来像狗的动物是______ (wolf)。"
+          "stemZh": "那两只看起来像狗的动物是______ (wolf)。",
+          "sit": {
+            "fill": "wolves",
+            "en": "The two animals that look like dogs are wolves.",
+            "zh": "那两只看起来像狗的动物是狼。",
+            "ask": "空格前面是 are（是），缺的是这两只动物是什么，要填名词（东西的名字）。提示词 wolf 是“狼”。\n句子开头是 The two animals（那两只动物），前面又用了 are，说明狼有两只，要用复数。\nwolf 最后是 f，变复数时把 f 换成 v，再加 es，写成 wolves。",
+            "parts": [
+              [
+                "The two",
+                "那两只",
+                "The 在这里是“那”，two 是“两个”。"
+              ],
+              [
+                "animals",
+                "动物",
+                "animal 是“动物”，前面有 two，所以加 s。"
+              ],
+              [
+                "that look like dogs",
+                "看起来像狗的",
+                "这几个词放在 animals 后面，说明是哪两只动物。that 指 animals（动物），look like 是“看起来像”。"
+              ],
+              [
+                "are",
+                "是",
+                "前面说的是 The two animals（那两只动物），不止一只，所以用 are。"
+              ],
+              [
+                "wolves",
+                "狼",
+                "wolves 是 wolf（狼）的复数。两只动物，就是两只狼。"
+              ]
+            ],
+            "e": "不要直接填 wolf，也不要写成 wolfs。wolf 变复数要把 f 换成 v，再加 es。",
+            "k": "wolf → wolves：f 换成 v，再加 es",
+            "w": [
+              [
+                "wolf",
+                "n.",
+                "狼（复数是 wolves）"
+              ],
+              [
+                "look like",
+                "phr.",
+                "看起来像"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -3727,7 +4253,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "to listen"
           ],
-          "stemZh": "请安静。到我们______ (listen) 音乐的时间了。"
+          "stemZh": "请安静。到我们______ (listen) 音乐的时间了。",
+          "sit": {
+            "fill": "to listen",
+            "en": "Please be quiet. It's time for us to listen to music.",
+            "zh": "请安静。我们该听音乐了。",
+            "ask": "空格前面是 It's time for us（到我们……的时间了），缺的是该做的事。提示词 listen（听）是动词。\n“到某人做某事的时间了”是 It's time for + 人 + to + 动词原形。所以 listen 前面要加 to，写成 to listen。\n空格后面还有一个 to，那是 listen to music（听音乐）里的 to，不能代替前面这个 to。",
+            "parts": [
+              [
+                "Please be quiet",
+                "请安静",
+                "quiet 是“安静的”，be quiet 是“安静”。叫别人做事，用原形 be。Please 是“请”。"
+              ],
+              [
+                "It's time",
+                "该",
+                "It's 是 It is 的缩写。It's time 是“到……的时间了”，中文常说“该……了”。"
+              ],
+              [
+                "for us",
+                "我们",
+                "for 后面说是谁该做这件事。for 后面的“我们”用 us，不用 we。"
+              ],
+              [
+                "to listen",
+                "听",
+                "listen 是“听”。It's time for us 后面接 to + 动词原形。"
+              ],
+              [
+                "to music",
+                "音乐",
+                "listen 后面接听的东西时，要先加 to。listen to music 是“听音乐”。"
+              ]
+            ],
+            "e": "不要直接填 listen，也不要填 listening。前面一个 to 跟着 It's time for us，后面一个 to 跟着 listen，两个都要有。",
+            "k": "It's time for + 人 + to + 动词原形：某人该做某事了",
+            "w": [
+              [
+                "listen to",
+                "phr.",
+                "听……"
+              ],
+              [
+                "It's time for sb. to do sth.",
+                "phr.",
+                "某人该做某事了"
+              ],
+              [
+                "quiet",
+                "adj.",
+                "安静的"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -3747,7 +4325,59 @@ window.JINAN_PAPERS.push({
           "accept": [
             "interested"
           ],
-          "stemZh": "我们对唱歌______ (interest)，所以我们加入音乐社团。"
+          "stemZh": "我们对唱歌______ (interest)，所以我们加入音乐社团。",
+          "sit": {
+            "fill": "interested",
+            "en": "We are interested in singing so we join the music club.",
+            "zh": "我们对唱歌感兴趣，所以我们加入音乐社团。",
+            "ask": "空格前面是 We are，后面是 in singing（对唱歌），缺的是我们觉得怎么样，要填形容词（说明人或东西怎么样的词）。\n提示词 interest 是“兴趣”。说人“感兴趣的”，用 interested；interesting 是“有趣的”，说的是人或东西让别人觉得有趣。这里说的是 We（我们）自己对唱歌有兴趣，所以用 interested。\ninterest 后面加 ed，写成 interested。",
+            "parts": [
+              [
+                "We are",
+                "我们",
+                "We 是“我们”，不止一个人，所以用 are。"
+              ],
+              [
+                "interested",
+                "感兴趣",
+                "interested 是“感兴趣的”，用来说人。整个搭配是 be interested in，意思是“对……感兴趣”。"
+              ],
+              [
+                "in singing",
+                "对唱歌",
+                "interested 后面用 in。in 后面的动词要用 -ing 形式，所以 sing（唱歌）写成 singing。"
+              ],
+              [
+                "so",
+                "所以",
+                "so 是“所以”，后面接结果：加入音乐社团。"
+              ],
+              [
+                "we join the music club",
+                "我们加入音乐社团",
+                "join 是“加入”，club 是“社团”。主语（说的是谁）是 we，动词用原形。"
+              ]
+            ],
+            "e": "不要填 interesting。We are interesting 是“我们很有趣”，意思就变了。人对某事感兴趣，用 interested。",
+            "k": "be interested in + 名词 / 动词 -ing：对……感兴趣",
+            "w": [
+              [
+                "interested",
+                "adj.",
+                "感兴趣的（用来说人）"
+              ],
+              [
+                "be interested in",
+                "phr.",
+                "对……感兴趣"
+              ],
+              [
+                "join",
+                "v.",
+                "加入"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -5475,8 +5475,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"What if I drop the fruit into the sugar and burn my fingers?\" I thought.",
-          "zh": "“要是我把果子掉进糖里，烫伤了手指怎么办？”我心想。",
+          "en": "\"What if I drop the fruit into the sugar and burn my fingers?\"",
+          "zh": "“要是我把果子掉进糖里，烫伤了手指怎么办？”",
           "words": [
             {
               "w": "what if",
@@ -5494,6 +5494,12 @@ window.JINAN_PAPERS.push({
               "zh": "烫伤；烧伤"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I thought.",
+          "zh": "我心想。",
+          "words": []
         },
         {
           "para": 3,
@@ -6306,8 +6312,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
-          "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起努力解决它吧。”",
+          "en": "My best friend sat down beside me and said, \"Don't worry.",
+          "zh": "我最好的朋友在我身边坐下，对我说：“别担心，",
           "words": [
             {
               "w": "beside",
@@ -6318,7 +6324,14 @@ window.JINAN_PAPERS.push({
               "w": "worry",
               "pos": "v.",
               "zh": "担心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Let's work on it together.\"",
+          "zh": "我们一起努力解决它吧。”",
+          "words": [
             {
               "w": "work on",
               "pos": "phr.",

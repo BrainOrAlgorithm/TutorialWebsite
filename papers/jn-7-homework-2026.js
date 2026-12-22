@@ -473,8 +473,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Yes, Papa. I'm ready,\" Brother answers with a smile.",
-          "zh": "“是的，爸爸。我准备好了。”哥哥笑着回答。",
+          "en": "\"Yes, Papa.",
+          "zh": "“是的，爸爸。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm ready,\" Brother answers with a smile.",
+          "zh": "我准备好了。”哥哥笑着回答。",
           "words": [
             {
               "w": "with a smile",
@@ -608,8 +614,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"Hello, Sister Bear! [[7|Welcome]] to our class,\" says Miss Honeybear.",
-          "zh": "“你好，熊妹妹！欢迎来到我们班。”Honeybear 老师说。",
+          "en": "\"Hello, Sister Bear!",
+          "zh": "“你好，熊妹妹！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "[[7|Welcome]] to our class,\" says Miss Honeybear.",
+          "zh": "欢迎来到我们班。”Honeybear 老师说。",
           "words": [
             {
               "w": "welcome to ...",
@@ -683,8 +695,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"That's great! I love yellow best,\" Sister thinks.",
-          "zh": "“太棒了！我最喜欢黄色了。”妹妹心想。",
+          "en": "\"That's great!",
+          "zh": "“太棒了！",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "I love yellow best,\" Sister thinks.",
+          "zh": "我最喜欢黄色了。”妹妹心想。",
           "words": [
             {
               "w": "love ... best",
@@ -695,8 +713,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"What [[10|activities]] can we do in class?\" Sister asks softly.",
-          "zh": "“我们在课上可以做哪些活动呢？”妹妹轻声问道。",
+          "en": "\"What [[10|activities]] can we do in class?\"",
+          "zh": "“我们在课上可以做哪些活动呢？”",
           "words": [
             {
               "w": "activity",
@@ -707,7 +725,14 @@ window.JINAN_PAPERS.push({
               "w": "in class",
               "pos": "phr.",
               "zh": "在课上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "Sister asks softly.",
+          "zh": "妹妹轻声问道。",
+          "words": [
             {
               "w": "softly",
               "pos": "adv.",

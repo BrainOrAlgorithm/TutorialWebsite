@@ -5216,7 +5216,44 @@ window.JINAN_PAPERS.push({
               "hers 她的（东西）"
             ]
           },
-          "stemZh": "那些是______ (she) 新钢笔。"
+          "stemZh": "那些是______ (she) 新钢笔。",
+          "sit": {
+            "fill": "her",
+            "en": "Those are her new pens.",
+            "zh": "那些是她的新钢笔。",
+            "ask": "空格后面是 new pens（新钢笔），要说明是谁的钢笔，所以缺一个表示“谁的”的词。\n提示词 she 是“她”，不能直接放在 new pens 前面。\n“她的”有 her 和 hers 两个词。后面还有东西的名字 pens（钢笔）时，用 her。",
+            "parts": [
+              [
+                "Those are",
+                "那些是",
+                "those 是“那些”，指离得远的好几个东西，所以用 are，不用 is。"
+              ],
+              [
+                "her",
+                "她的",
+                "she 是“她”，her 是“她的”，后面接东西的名字。"
+              ],
+              [
+                "new pens",
+                "新钢笔",
+                "new 是“新的”。pen 是“钢笔”，不止一支，后面加 s。"
+              ]
+            ],
+            "e": "不要填 hers。hers 也是“她的”，但它已经把东西包括在里面了，后面不能再接 new pens。",
+            "k": "her + 东西的名字：她的……；hers 后面不接东西",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她的"
+              ],
+              [
+                "those",
+                "pron.",
+                "那些"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -5237,7 +5274,49 @@ window.JINAN_PAPERS.push({
               "bedroom n. 卧室"
             ]
           },
-          "stemZh": "安静！宝宝在卧室里______ (sleep)。"
+          "stemZh": "安静！宝宝在卧室里______ (sleep)。",
+          "sit": {
+            "fill": "is sleeping",
+            "en": "Be quiet! The baby is sleeping in the bedroom.",
+            "zh": "安静！宝宝正在卧室里睡觉。",
+            "ask": "空格前面是 The baby（宝宝），后面是 in the bedroom（在卧室里），中间缺一个动词，说宝宝在做什么。提示词 sleep 是“睡觉”。\n前面说 Be quiet（安静），是因为宝宝这时候正在睡觉。说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。\nThe baby 只有一个，用 is。sleep 直接加 ing，写成 is sleeping。",
+            "parts": [
+              [
+                "Be quiet",
+                "安静",
+                "quiet 是“安静的”。用 Be 开头，是叫对方安静下来。"
+              ],
+              [
+                "The baby",
+                "宝宝",
+                "baby 是“婴儿、宝宝”，这里只有一个。"
+              ],
+              [
+                "is sleeping",
+                "睡觉",
+                "原形是 sleep（睡觉）。is + sleeping 表示“正在睡觉”，两个词缺一个都不行。"
+              ],
+              [
+                "in the bedroom",
+                "卧室里",
+                "in 是“在……里面”。bedroom 是“卧室”，bed 是“床”，room 是“房间”。"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，只填 sleeping；填 sleeps，sleeps 说的是平时睡觉，不是现在正在睡，和前面的“安静”对不上。",
+            "k": "Be quiet 后面说正在发生的事：is + 动词 -ing",
+            "w": [
+              [
+                "sleep",
+                "v.",
+                "睡觉（过去式是 slept）"
+              ],
+              [
+                "quiet",
+                "adj.",
+                "安静的"
+              ]
+            ]
+          }
         },
         {
           "id": "68",
@@ -5258,7 +5337,49 @@ window.JINAN_PAPERS.push({
               "Would you like ...? 你想要……吗？"
             ]
           },
-          "stemZh": "晚餐你想要一些______ (potato) 吗？"
+          "stemZh": "晚餐你想要一些______ (potato) 吗？",
+          "sit": {
+            "fill": "potatoes",
+            "en": "Would you like some potatoes for dinner?",
+            "zh": "晚餐你想要一些土豆吗？",
+            "ask": "空格前面是 some（一些），后面要接东西的名字。提示词 potato 是“土豆”。\n土豆可以一个一个数，前面是“一些”，说明不止一个，要用复数（不止一个的形式）。\npotato 用 o 结尾，变复数时加 es，写成 potatoes。",
+            "parts": [
+              [
+                "Would you like",
+                "你想要",
+                "Would you like …? 是有礼貌地问对方“你想要……吗”。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”。请别人吃东西的问句里，也用 some。"
+              ],
+              [
+                "potatoes",
+                "土豆",
+                "原形是 potato（土豆）。前面是 some，要用复数，后面加 es。"
+              ],
+              [
+                "for dinner",
+                "晚餐",
+                "for dinner 是“作为晚餐”，中间不加 the。"
+              ]
+            ],
+            "e": "不要写成 potatos。potato 和 tomato（西红柿）变复数都加 es。不过 o 结尾的词不都这样，photo（照片）只加 s。也不要忘了变，直接填 potato。",
+            "k": "some + 复数名词；potato、tomato 变复数加 es",
+            "w": [
+              [
+                "potato",
+                "n.",
+                "土豆（复数是 potatoes）"
+              ],
+              [
+                "for dinner",
+                "phr.",
+                "晚餐（吃）"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -5279,7 +5400,59 @@ window.JINAN_PAPERS.push({
               "in the future 在将来"
             ]
           },
-          "stemZh": "Joey 喜欢画画，并且将来想成为______艺术家。"
+          "stemZh": "Joey 喜欢画画，并且将来想成为______艺术家。",
+          "sit": {
+            "fill": "an",
+            "en": "Joey likes painting and wants to be an artist in the future.",
+            "zh": "Joey 喜欢画画，并且将来想成为一名艺术家。",
+            "ask": "空格后面是 artist（艺术家），没有加 s，只有一个人。说“一名艺术家”，前面缺表示“一”的 a 或 an。\n用 a 还是 an，看后面那个词开头的读音。artist 开头读 /ɑː/，是元音，所以用 an。\n这里说的是想成为这样的人，不是指哪一个特定的艺术家，所以不用 the。",
+            "parts": [
+              [
+                "Joey likes painting and",
+                "Joey 喜欢画画，并且",
+                "Joey 是一个人，不是“我”也不是“你”，所以 like（喜欢）加 s。like 后面接 painting，是“喜欢画画”。and 是“并且”。"
+              ],
+              [
+                "wants to be",
+                "想成为",
+                "want to be 是“想成为”。主语还是 Joey，所以 want（想）加 s。to 后面用原形 be。"
+              ],
+              [
+                "an",
+                "一名",
+                "an 是“一个、一名”，用在读音是元音开头的词前面。"
+              ],
+              [
+                "artist",
+                "艺术家",
+                "artist 是“艺术家”。art 是“艺术”，加上 ist 表示做这件事的人。"
+              ],
+              [
+                "in the future",
+                "将来",
+                "in the future 是“将来”，future 前面要加 the。"
+              ]
+            ],
+            "e": "不要填 a。artist 开头读元音，前面要用 an。也不要空着不填，artist 只有一个人时，前面不能什么都没有。",
+            "k": "want to be a / an + 职业；元音开头的词前面用 an",
+            "w": [
+              [
+                "artist",
+                "n.",
+                "艺术家"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ],
+              [
+                "in the future",
+                "phr.",
+                "将来"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -5302,7 +5475,69 @@ window.JINAN_PAPERS.push({
               "from ... to ... 从……到……"
             ]
           },
-          "stemZh": "这所学校每个工作日从上午 8:00 ______下午 5:00 开放。"
+          "stemZh": "这所学校每个工作日从上午 8:00 ______下午 5:00 开放。",
+          "sit": {
+            "fill": "to",
+            "en": "The school is open from 8:00 a.m. to 5:00 p.m. every weekday.",
+            "zh": "每个工作日，这所学校的开放时间都是从上午 8:00 到下午 5:00。",
+            "ask": "空格前面是 from 8:00 a.m.（从上午 8:00），后面是 5:00 p.m.（下午 5:00），一个是开始的时间，一个是结束的时间。\n两个时间中间缺的是“到”。from … to … 是“从……到……”，所以填 to。\nto 没有别的样子，直接填就可以。",
+            "parts": [
+              [
+                "The school is open",
+                "这所学校的开放时间都是",
+                "open 在这里是“开着的、开放的”，说学校是什么样子，所以前面用 is。整块的意思是“学校开着”。"
+              ],
+              [
+                "from 8:00 a.m.",
+                "从上午 8:00",
+                "from 是“从”，后面接开始的时间。a.m. 是“上午”，放在时间后面。"
+              ],
+              [
+                "to",
+                "到",
+                "to 和前面的 from 是一对，from … to … 是“从……到……”。"
+              ],
+              [
+                "5:00 p.m.",
+                "下午 5:00",
+                "这是结束的时间。p.m. 是“下午、晚上”，也放在时间后面。"
+              ],
+              [
+                "every weekday",
+                "每个工作日",
+                "weekday 是“工作日”，指星期一到星期五。every（每个）后面的名词不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "until",
+                "until 是“直到”，from … until … 也能说“从几点到几点”"
+              ],
+              [
+                "till",
+                "till 和 until 意思一样"
+              ]
+            ],
+            "e": "不要填 at 或 and。at 说的是“在几点”，只说一个时间；and 是“和”，没有“到”的意思，between … and … 才是“在……和……之间”。前面是 from，后面要用 to。",
+            "k": "from + 开始时间 + to + 结束时间：从……到……",
+            "w": [
+              [
+                "from … to …",
+                "phr.",
+                "从……到……"
+              ],
+              [
+                "open",
+                "adj.",
+                "开着的；开放的"
+              ],
+              [
+                "weekday",
+                "n.",
+                "工作日"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -5323,7 +5558,54 @@ window.JINAN_PAPERS.push({
               "with the help of 在……的帮助下"
             ]
           },
-          "stemZh": "在老师们的帮助下，他们终于查明了______ (true)。"
+          "stemZh": "在老师们的帮助下，他们终于查明了______ (true)。",
+          "sit": {
+            "fill": "truth",
+            "en": "They finally found out the truth with the help of the teachers.",
+            "zh": "在老师们的帮助下，他们终于查明了真相。",
+            "ask": "空格前面是 found out the（查明了），后面是 with the help of the teachers（在老师们的帮助下），所以这里缺一个名词，说查明了什么。\n提示词 true 是“真实的”，是形容词，只能说一件事怎么样，不能当查明的东西。\ntrue 的名词是 truth（真相）：去掉 e，再加 th。find out the truth 是“查明真相”。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They 是“他们”，是查明真相的人。"
+              ],
+              [
+                "finally found out the",
+                "终于查明了",
+                "finally 是“终于”。find out 是“查明、弄清楚”，find 的过去式是 found，说明事情已经做完了。the 和后面的 truth 连在一起。"
+              ],
+              [
+                "truth",
+                "真相",
+                "true 是“真实的”，truth 是“真相”。the 后面要接名词，所以用 truth。"
+              ],
+              [
+                "with the help of the teachers",
+                "在老师们的帮助下",
+                "with the help of + 人，是“在某人的帮助下”。老师不止一位，teacher 后面加 s。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 true，true 是“真实的”，不能单独放在 the 后面当“真相”；写成 trueth，变成名词时要先去掉 e，再加 th。",
+            "k": "find out the truth：查明真相；the + 名词",
+            "w": [
+              [
+                "truth",
+                "n.",
+                "真相；事实"
+              ],
+              [
+                "find out",
+                "phr.",
+                "查明；弄清楚（find 的过去式是 found）"
+              ],
+              [
+                "with the help of",
+                "phr.",
+                "在……的帮助下"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -5344,7 +5626,54 @@ window.JINAN_PAPERS.push({
               "last Sunday 上周日"
             ]
           },
-          "stemZh": "上周日，他在公园里______ (lose) 路。"
+          "stemZh": "上周日，他在公园里______ (lose) 路。",
+          "sit": {
+            "fill": "lost",
+            "en": "He lost his way in the park last Sunday.",
+            "zh": "上周日，他在公园里迷了路。",
+            "ask": "空格前面是 He（他），后面是 his way（他的路），中间缺一个动词。提示词 lose 是“失去”，lose his way 是“（他）迷路”。\nlast Sunday（上周日）说明事情已经过去了，要用过去式，也就是说过去的事时用的形式。\nlose 的过去式不加 ed，是 lost，要单独记。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，是迷路的那个人。"
+              ],
+              [
+                "lost",
+                "迷了",
+                "原形是 lose（失去）。因为是上周日的事，用过去式 lost。"
+              ],
+              [
+                "his way",
+                "路",
+                "way 是“路”。lose one's way 里的 one's 要跟着人变，主语是 He，所以用 his（他的）。"
+              ],
+              [
+                "in the park",
+                "在公园里",
+                "in 是“在……里面”。park 是“公园”。"
+              ],
+              [
+                "last Sunday",
+                "上周日",
+                "last 是“上一个”。last Sunday 前面不加 on。"
+              ]
+            ],
+            "e": "不要写成 losed，lose 的过去式是 lost。也不要写成 loses，那是说平时的事，和 last Sunday（上周日）对不上。",
+            "k": "last … 说过去的事：动词用过去式；lose one's way：迷路",
+            "w": [
+              [
+                "lose",
+                "v.",
+                "失去；丢失（过去式是 lost）"
+              ],
+              [
+                "lose one's way",
+                "phr.",
+                "迷路"
+              ]
+            ]
+          }
         },
         {
           "id": "73",
@@ -5365,7 +5694,49 @@ window.JINAN_PAPERS.push({
               "countryside n. 乡村"
             ]
           },
-          "stemZh": "他们决定去乡下______ (travel)。"
+          "stemZh": "他们决定去乡下______ (travel)。",
+          "sit": {
+            "fill": "to travel",
+            "en": "They decided to travel to the countryside.",
+            "zh": "他们决定去乡下旅行。",
+            "ask": "空格前面是 decided（决定），后面要说决定做什么事。提示词 travel 是“旅行”。\ndecide 后面接要做的事时，用 to + 动词原形，decide to do sth. 是“决定做某事”。\n所以写成 to travel。decided 已经用了过去式，to 后面的 travel 还是用原形。",
+            "parts": [
+              [
+                "They decided",
+                "他们决定",
+                "原形是 decide（决定）。decided 是过去式，说明已经做了决定。"
+              ],
+              [
+                "to travel",
+                "旅行",
+                "travel 是“旅行”。前面有 decided，所以要加 to，travel 用原形。"
+              ],
+              [
+                "to the countryside",
+                "去乡下",
+                "这个 to 是“到、去”，后面接地方。countryside 是“乡下、农村”，前面加 the。"
+              ]
+            ],
+            "e": "常见的错有两个：只填 travel，后面的 to 说的是去哪里，travel 前面还要有自己的 to；跟着 decided 写成 traveled，decide 后面要接 to travel。",
+            "k": "decide to + 动词原形：决定做某事",
+            "w": [
+              [
+                "decide",
+                "v.",
+                "决定"
+              ],
+              [
+                "travel",
+                "v.",
+                "旅行"
+              ],
+              [
+                "countryside",
+                "n.",
+                "乡下；农村"
+              ]
+            ]
+          }
         },
         {
           "id": "74",
@@ -5388,7 +5759,69 @@ window.JINAN_PAPERS.push({
               "go for a walk 去散步"
             ]
           },
-          "stemZh": "______外面正在下雪，他仍然带着他的狗去散步。"
+          "stemZh": "______外面正在下雪，他仍然带着他的狗去散步。",
+          "sit": {
+            "fill": "Although",
+            "en": "Although it is snowing outside, he still goes for a walk with his dog.",
+            "zh": "虽然外面正在下雪，他仍然带着他的狗去散步。",
+            "ask": "逗号前后是两句完整的话：外面正在下雪；他仍然去散步。空格缺一个词，把这两句话连起来。\n下雪天一般不出门，他却 still（仍然）去散步，前后意思相反，所以用“虽然”，填 Although。\n空格在句子开头，第一个字母 A 要大写。",
+            "parts": [
+              [
+                "Although",
+                "虽然",
+                "although 是“虽然”，放在一句话前面，后面那句话的意思和它相反。"
+              ],
+              [
+                "it is snowing outside",
+                "外面正在下雪",
+                "说天气用 it 开头，这里的 it 不翻译。is + snowing 是“正在下雪”。outside 是“外面”。"
+              ],
+              [
+                "he still",
+                "他仍然",
+                "still 是“仍然、还是”，放在动词 goes 前面。"
+              ],
+              [
+                "goes for a walk",
+                "去散步",
+                "go for a walk 是“去散步”。主语 he 是一个人，所以 go 变成 goes。"
+              ],
+              [
+                "with his dog",
+                "带着他的狗",
+                "with 是“和……一起、带着”。his 是“他的”。"
+              ]
+            ],
+            "also": [
+              [
+                "Though",
+                "though 也是“虽然”，放在句子开头时和 although 用法一样"
+              ],
+              [
+                "Even though",
+                "even though 是“尽管、虽然”，语气比 although 重一些"
+              ]
+            ],
+            "e": "不要填 But 或 Because。but 是“但是”，要放在后一句前面；because 是“因为”，下雪不是他去散步的原因。自己写句子时，用了 although，后面就不能再用 but。",
+            "k": "Although + 一句话, 另一句话：虽然……，但是……（不加 but）",
+            "w": [
+              [
+                "although",
+                "conj.",
+                "虽然；尽管"
+              ],
+              [
+                "still",
+                "adv.",
+                "仍然；还是"
+              ],
+              [
+                "go for a walk",
+                "phr.",
+                "去散步"
+              ]
+            ]
+          }
         },
         {
           "id": "75",
@@ -5409,7 +5842,54 @@ window.JINAN_PAPERS.push({
               "brightly adv. 明亮地"
             ]
           },
-          "stemZh": "暴风雨过后，太阳______ (bright) 照耀着。"
+          "stemZh": "暴风雨过后，太阳______ (bright) 照耀着。",
+          "sit": {
+            "fill": "brightly",
+            "en": "After the storm, the sun shines brightly.",
+            "zh": "暴风雨过后，太阳明亮地照耀着。",
+            "ask": "空格前面的 the sun shines（太阳照耀着）已经是一句完整的话，空格要说的是怎样照耀。\n提示词 bright 是“明亮的”，是形容词，用来说一个东西怎么样，比如 a bright room（明亮的房间）。\n这里说明的是 shines（照耀）这个动作，要用副词，也就是“……地”。bright 后面加 ly，写成 brightly。",
+            "parts": [
+              [
+                "After the storm",
+                "暴风雨过后",
+                "after 是“在……以后”。storm 是“暴风雨”。"
+              ],
+              [
+                "the sun",
+                "太阳",
+                "sun 是“太阳”，只有一个，前面加 the。"
+              ],
+              [
+                "shines",
+                "照耀着",
+                "原形是 shine（照耀）。主语 the sun 只有一个，所以后面加 s。"
+              ],
+              [
+                "brightly",
+                "明亮地",
+                "bright 是“明亮的”，加 ly 变成 brightly，是“明亮地”，说明太阳怎样照耀。"
+              ]
+            ],
+            "e": "不要直接填 bright。bright 是“明亮的”，这里要说的是“明亮地”照耀，题目又要求用适当形式，所以要加 ly。",
+            "k": "动词 + 形容词加 ly：怎样地做某事",
+            "w": [
+              [
+                "brightly",
+                "adv.",
+                "明亮地"
+              ],
+              [
+                "shine",
+                "v.",
+                "照耀；发光"
+              ],
+              [
+                "storm",
+                "n.",
+                "暴风雨"
+              ]
+            ]
+          }
         }
       ],
       "handout": {
@@ -5476,6 +5956,52 @@ window.JINAN_PAPERS.push({
               "farm v. 务农 n. 农场",
               "easy adj. 容易的"
             ]
+          },
+          "sit": {
+            "en": "Farming isn't easy.",
+            "zh": "务农不容易。",
+            "ask": "先找出说的是什么、怎么样：说的是“务农”这件事，它“不容易”。\n这是一直都这样的情况，用一般现在时。\n“容易”是 easy，是形容词，也就是说“怎么样”的词，它不能自己当动词，前面要有 is。“不”就在 is 后面加 not，写成 isn't。",
+            "parts": [
+              [
+                "Farming",
+                "务农",
+                "farm 当动词是“种地”。要说“种地这件事”，加 ing 变成 Farming，才能放在句子开头当主语。"
+              ],
+              [
+                "isn't",
+                "不",
+                "isn't 是 is not 的缩写。务农是一件事，所以用 is，不用 are。"
+              ],
+              [
+                "easy",
+                "容易",
+                "easy 是“容易的”，放在 isn't 后面，说明这件事怎么样。"
+              ]
+            ],
+            "also": [
+              [
+                "It isn't easy to farm.",
+                "用 It 开头，后面的 to farm 才是“务农”这件事"
+              ],
+              [
+                "Doing farm work isn't easy.",
+                "do farm work 是“干农活”，放在开头要写成 Doing"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Farm isn't easy，farm 单独当名词是“农场”，不是“务农”；漏掉 is，写成 Farming not easy。",
+            "k": "做某事不容易：动词 -ing + isn't easy",
+            "w": [
+              [
+                "farming",
+                "n.",
+                "务农；种地"
+              ],
+              [
+                "easy",
+                "adj.",
+                "容易的"
+              ]
+            ]
           }
         },
         {
@@ -5496,6 +6022,48 @@ window.JINAN_PAPERS.push({
               "see – saw – seen 看见",
               "what pron. 什么",
               "did（一般过去时助动词）"
+            ]
+          },
+          "sit": {
+            "en": "What did you see?",
+            "zh": "你看到了什么？",
+            "ask": "先找出谁、做什么：“你”“看到”，问的是“什么”，所以用 What 开头。\n“看到了”的“了”说明事情已经发生，用一般过去时，也就是说过去的事。\n问过去的事，在 you 前面加 did，后面的 see 用原形。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”。英语的问句里，要问的词放在最前面。"
+              ],
+              [
+                "did",
+                "",
+                "did 放在 you 前面，说明问的是过去的事。中文里没有对应的字。"
+              ],
+              [
+                "you",
+                "你",
+                "you 是“你”，是看到东西的人。"
+              ],
+              [
+                "see",
+                "看到了",
+                "see 是“看到”。前面的 did 已经表示过去，所以 see 用原形，不写 saw。"
+              ]
+            ],
+            "also": [
+              [
+                "What have you seen?",
+                "seen 是 see 的过去分词，have seen 是“已经看到了”，问的是到现在为止看到了什么"
+              ]
+            ],
+            "e": "常见的错有两个：写成 What did you saw?，did 后面要用原形 see；漏掉 did，写成 What you saw?",
+            "k": "问过去做了什么：What did you + 动词原形?",
+            "w": [
+              [
+                "see",
+                "v.",
+                "看到；看见（过去式是 saw）"
+              ]
             ]
           }
         },
@@ -5524,6 +6092,57 @@ window.JINAN_PAPERS.push({
               "exercise v. 锻炼 n. 锻炼",
               "do exercise 做运动",
               "work out 锻炼；健身"
+            ]
+          },
+          "sit": {
+            "en": "Is he exercising in the park?",
+            "zh": "他正在公园里锻炼吗？",
+            "ask": "先找出谁、做什么、在哪里：“他”“锻炼”“在公园里”。\n“正在”说明现在正在做，用现在进行时：am / is / are + 动词的 -ing 形式。\n最后有“吗”，是问句，把 is 放到 he 前面，句子最后用问号。",
+            "parts": [
+              [
+                "Is",
+                "正在",
+                "is 和后面的 exercising 合起来表示“正在做”。he 是一个人，用 is。问句里 Is 放在最前面。"
+              ],
+              [
+                "he",
+                "他",
+                "he 是“他”。前面已经有 Is，he 不在句子开头，所以 h 小写。"
+              ],
+              [
+                "exercising",
+                "锻炼",
+                "原形是 exercise（锻炼）。结尾的 e 不发音，去掉 e 再加 ing。"
+              ],
+              [
+                "in the park",
+                "公园里",
+                "in the park 是“在公园里”。英语里地方放在动作后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Is he working out in the park?",
+                "work out 也是“锻炼”"
+              ],
+              [
+                "Is he doing exercise in the park?",
+                "do exercise 也是“做运动、锻炼”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Is he exercise in the park?，前面有 is，动词要加 ing；写成 exerciseing，要先去掉结尾的 e。",
+            "k": "问正在做什么事吗：Is he + 动词 -ing + 地方?",
+            "w": [
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ],
+              [
+                "in the park",
+                "phr.",
+                "在公园里"
+              ]
             ]
           }
         },
@@ -5568,6 +6187,61 @@ window.JINAN_PAPERS.push({
               "be on vacation 在度假",
               "holiday n. 假期"
             ]
+          },
+          "sit": {
+            "en": "We are on vacation here.",
+            "zh": "我们正在这里度假。",
+            "ask": "先找出谁、做什么、在哪里：“我们”“度假”“在这里”。\n“度假”用 be on vacation，说的是人正处在假期里，本身就有“正在度假”的意思。\n说的是现在的情况，用一般现在时。We 不止一个人，所以 be 用 are。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，不止一个人。"
+              ],
+              [
+                "are",
+                "正在",
+                "are 和后面的 on vacation 合起来，表示“正在度假”。主语是 We，所以用 are。"
+              ],
+              [
+                "on vacation",
+                "度假",
+                "vacation 是“假期”。on vacation 是“在度假”，前面用 on，中间不加 the。"
+              ],
+              [
+                "here",
+                "这里",
+                "here 是“这里”，放在句子最后。here 前面不加 in，也不加 at。"
+              ]
+            ],
+            "also": [
+              [
+                "We are on holiday here.",
+                "holiday 也是“假期”，英国人常这样说"
+              ],
+              [
+                "We are spending our vacation here.",
+                "spend 是“度过”，正在度过，所以写成 spending"
+              ],
+              [
+                "We are having a vacation here.",
+                "have a vacation 也是“度假”，正在进行，所以写成 having"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 are，写成 We on vacation here，on vacation 不是动词，前面要有 are；写成 in vacation，“在度假”要用 on。",
+            "k": "正在度假：主语 + am / is / are + on vacation",
+            "w": [
+              [
+                "on vacation",
+                "phr.",
+                "在度假"
+              ],
+              [
+                "vacation",
+                "n.",
+                "假期"
+              ]
+            ]
           }
         },
         {
@@ -5588,6 +6262,63 @@ window.JINAN_PAPERS.push({
               "swan n. 天鹅",
               "see – saw – seen 看见",
               "beautiful adj. 美丽的"
+            ]
+          },
+          "sit": {
+            "en": "He saw three beautiful swans.",
+            "zh": "他看到了三只美丽的天鹅。",
+            "ask": "先找出谁、做什么：“他”“看到了”“三只美丽的天鹅”。\n“看到了”的“了”说明事情已经发生，用一般过去时，动词要用过去式。\n后面按中文的顺序写：几只、什么样的、什么东西。英语里不用写“只”。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，放在句子开头，H 大写。"
+              ],
+              [
+                "saw",
+                "看到了",
+                "原形是 see（看到），过去式是 saw，要单独记。"
+              ],
+              [
+                "three",
+                "三只",
+                "three 是“三”。英语里没有“只”这个字，数字后面直接接东西。"
+              ],
+              [
+                "beautiful",
+                "美丽的",
+                "beautiful 是“美丽的”，放在数字后面、天鹅前面。"
+              ],
+              [
+                "swans",
+                "天鹅",
+                "swan 是“天鹅”。有三只，后面要加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He has seen three beautiful swans.",
+                "has seen 是“已经看到了”，说到现在为止看到过"
+              ]
+            ],
+            "e": "常见的错有两个：写成 three beautiful swan，三只天鹅要加 s；写成 He sees，“看到了”是过去的事，要用 saw。",
+            "k": "看到了几个什么样的东西：saw + 数字 + 形容词 + 复数名词",
+            "w": [
+              [
+                "see",
+                "v.",
+                "看到（过去式是 saw）"
+              ],
+              [
+                "swan",
+                "n.",
+                "天鹅"
+              ],
+              [
+                "beautiful",
+                "adj.",
+                "美丽的"
+              ]
             ]
           }
         },
@@ -5611,6 +6342,62 @@ window.JINAN_PAPERS.push({
               "pretend v. 假装",
               "clothes n. 衣服",
               "make clothes 做衣服"
+            ]
+          },
+          "sit": {
+            "en": "They pretended to make clothes.",
+            "zh": "他们假装做衣服。",
+            "ask": "先找出谁、做什么：“他们”“假装”，假装的事是“做衣服”。\n“假装做某事”用 pretend to + 动词原形，“做衣服”是 make clothes。\n中文里没有时间，官方答案当作已经发生的事来讲，用过去式 pretended。当作现在的事，写 pretend 也对。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They 是“他们”，不止一个人。"
+              ],
+              [
+                "pretended",
+                "假装",
+                "原形是 pretend（假装）。说过去的事，后面加 ed，写成 pretended。"
+              ],
+              [
+                "to make",
+                "做",
+                "pretend to do sth. 是“假装做某事”，to 后面用原形，所以是 make（做）。"
+              ],
+              [
+                "clothes",
+                "衣服",
+                "clothes 是“衣服”，这个词本身就带 s，前面不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "They pretend to make clothes.",
+                "用 pretend，说的是现在的事"
+              ],
+              [
+                "They pretended to be making clothes.",
+                "to be making 说的是假装“正在做”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 pretended making clothes，pretend 后面要接 to make；把 clothes 写成 cloth，cloth 是“布”。",
+            "k": "pretend to + 动词原形：假装做某事",
+            "w": [
+              [
+                "pretend",
+                "v.",
+                "假装"
+              ],
+              [
+                "clothes",
+                "n.",
+                "衣服"
+              ],
+              [
+                "pretend to do sth.",
+                "phr.",
+                "假装做某事"
+              ]
             ]
           }
         },
@@ -5649,6 +6436,57 @@ window.JINAN_PAPERS.push({
               "hurry v. 匆忙；赶紧",
               "subway station 地铁站"
             ]
+          },
+          "sit": {
+            "en": "Many people are rushing to the subway station.",
+            "zh": "许多人正在赶往地铁站。",
+            "ask": "先找出谁、做什么、去哪里：“许多人”“赶往”“地铁站”。\n“正在”说明现在正在做，用现在进行时：am / is / are + 动词的 -ing 形式。\n“许多人”不止一个，所以用 are，后面写 rushing。",
+            "parts": [
+              [
+                "Many people",
+                "许多人",
+                "many 是“许多”，后面接复数。people（人们）本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "are",
+                "正在",
+                "are 和后面的 rushing 合起来表示“正在”。people 是复数，所以用 are。"
+              ],
+              [
+                "rushing to",
+                "赶往",
+                "原形是 rush（冲、赶）。rush to + 地方，是“赶往某地”。正在做，所以加 ing。"
+              ],
+              [
+                "the subway station",
+                "地铁站",
+                "subway 是“地铁”，station 是“车站”，合起来是“地铁站”。the 说明是他们要去的那个站。"
+              ]
+            ],
+            "also": [
+              [
+                "Many people are hurrying to the subway station.",
+                "hurry to 也是“赶往”，y 不用变，直接加 ing"
+              ],
+              [
+                "Many people are rushing to the metro station.",
+                "metro 也是“地铁”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Many people is，people 是复数，要用 are；漏掉 to，写成 rushing the subway station，说赶到哪里，地方前面要有 to。",
+            "k": "正在赶往某地：are rushing to + 地方",
+            "w": [
+              [
+                "rush to",
+                "phr.",
+                "赶往；冲向"
+              ],
+              [
+                "subway station",
+                "phr.",
+                "地铁站"
+              ]
+            ]
           }
         },
         {
@@ -5686,6 +6524,67 @@ window.JINAN_PAPERS.push({
               "school trip 学校组织的旅行",
               "farm n. 农场"
             ]
+          },
+          "sit": {
+            "en": "Today we went on a school trip to a farm.",
+            "zh": "今天我们参加了去农场的学校旅行。",
+            "ask": "先找出谁、做什么：“我们”“参加了旅行”，是学校组织的旅行，去的地方是农场。\n“参加了”的“了”说明旅行已经发生，虽然是今天的事，也要用过去式。\n“去旅行”用 go on a trip，go 的过去式是 went。“去农场的”英语里放在 trip 后面。",
+            "parts": [
+              [
+                "Today",
+                "今天",
+                "Today 是“今天”，可以放在句子开头，也可以放在最后。"
+              ],
+              [
+                "we",
+                "我们",
+                "we 是“我们”，不在句子开头，所以 w 小写。"
+              ],
+              [
+                "went on",
+                "参加了",
+                "go on a trip 是“去旅行”。事情已经发生，go 用过去式 went。"
+              ],
+              [
+                "a school trip",
+                "学校旅行",
+                "school 是“学校”，trip 是“旅行”，合起来是学校组织的旅行。只有一次，前面加 a。"
+              ],
+              [
+                "to a farm",
+                "去农场的",
+                "to 后面接要去的地方。farm 是“农场”，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Today we took a school trip to a farm.",
+                "take a trip 也是“去旅行”，took 是 take 的过去式"
+              ],
+              [
+                "Today we had a school trip to a farm.",
+                "用 had（have 的过去式），也能说“有过一次旅行”"
+              ]
+            ],
+            "e": "常见的错有两个：看到“今天”就写成 we go on，事情已经做过了，要用 went；漏掉 on，写成 went a school trip，“去旅行”的搭配是 go on a trip。",
+            "k": "去某地旅行：went on a trip to + 地方",
+            "w": [
+              [
+                "go on a trip",
+                "phr.",
+                "去旅行"
+              ],
+              [
+                "school trip",
+                "phr.",
+                "学校旅行"
+              ],
+              [
+                "farm",
+                "n.",
+                "农场"
+              ]
+            ]
           }
         },
         {
@@ -5714,6 +6613,57 @@ window.JINAN_PAPERS.push({
               "too ... to ... 太……而不能……",
               "usually adv. 通常",
               "so ... that ... 如此……以致于……"
+            ]
+          },
+          "sit": {
+            "en": "These things are usually too small to see.",
+            "zh": "这些东西通常太小以致于看不见。",
+            "ask": "先找出说的是什么、怎么样：“这些东西”“太小”，结果是“看不见”。\n“太……以致于不能……”用 too + 形容词 + to + 动词原形。too … to … 里已经有“不能”的意思。\n“通常”说明是一般的情况，用一般现在时。东西不止一个，所以用 are。",
+            "parts": [
+              [
+                "These things",
+                "这些东西",
+                "these 是“这些”，后面接复数，所以 thing（东西）加 s。"
+              ],
+              [
+                "are usually",
+                "通常",
+                "usually 是“通常”，放在 are 后面。small 是形容词，前面要有 are。"
+              ],
+              [
+                "too small",
+                "太小",
+                "too 是“太”，放在 small（小的）前面。"
+              ],
+              [
+                "to see",
+                "以致于看不见",
+                "too … to … 是“太……以致于不能……”。to 后面用原形 see（看见），不用再写 not。"
+              ]
+            ],
+            "also": [
+              [
+                "These things are usually so small that we can't see them.",
+                "so … that … 是“如此……以致于……”，后面接一句完整的话，要写出 can't"
+              ],
+              [
+                "These things are usually too small to be seen.",
+                "to be seen 是“被看见”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 too small to not see，too … to … 已经有“不能”的意思，不再加 not；把 too 写成 very，very small to see 没有“看不见”的意思。",
+            "k": "太……以致于不能……：too + 形容词 + to + 动词原形",
+            "w": [
+              [
+                "too … to …",
+                "phr.",
+                "太……以致于不能……"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
             ]
           }
         },
@@ -5745,6 +6695,71 @@ window.JINAN_PAPERS.push({
               "wet adj. 潮湿的",
               "have to 不得不",
               "climb v. 攀爬"
+            ]
+          },
+          "sit": {
+            "en": "The ground was very wet, so we had to climb slowly.",
+            "zh": "地面非常潮湿，所以我们不得不慢慢攀爬。",
+            "ask": "这里有两句话：“地面非常潮湿”是原因，“我们不得不慢慢攀爬”是结果，中间用 so（所以）连起来。\n“不得不”用 have to + 动词原形，“慢慢攀爬”是 climb slowly。\n中文里没有时间，官方答案当作过去的事来讲，用 was 和 had to。当作现在的事，用 is 和 have to 也对。",
+            "parts": [
+              [
+                "The ground",
+                "地面",
+                "ground 是“地面”，说的是脚下的那片地，前面加 the。"
+              ],
+              [
+                "was very wet",
+                "非常潮湿",
+                "wet 是“潮湿的”，是形容词，前面要有 be。说过去的事，is 变成 was。very 是“非常”。"
+              ],
+              [
+                "so",
+                "所以",
+                "so 是“所以”，后面接结果。"
+              ],
+              [
+                "we had to",
+                "我们不得不",
+                "have to 是“不得不”，过去式是 had to，后面的动词用原形。"
+              ],
+              [
+                "climb slowly",
+                "慢慢攀爬",
+                "climb 是“爬”，最后的 b 不发音。slowly 是“慢慢地”，放在动词后面，说明怎样爬。"
+              ]
+            ],
+            "also": [
+              [
+                "The ground is very wet, so we have to climb slowly.",
+                "用 is 和 have to，说的是现在的事"
+              ],
+              [
+                "The ground was so wet that we had to climb slowly.",
+                "so … that … 是“如此……以致于……”"
+              ],
+              [
+                "Because the ground was very wet, we had to climb slowly.",
+                "用 Because（因为）说原因，后面就不能再写 so"
+              ]
+            ],
+            "e": "常见的错有两个：写成 climb slow，说怎样爬要用 slowly；前后时间不一样，前面写 was，后面写 have to。两边要么都说过去，要么都说现在。",
+            "k": "原因, so + 主语 + had to + 动词原形：……，所以不得不……",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "不得不（过去式是 had to）"
+              ],
+              [
+                "ground",
+                "n.",
+                "地面"
+              ],
+              [
+                "wet",
+                "adj.",
+                "潮湿的"
+              ]
             ]
           }
         }

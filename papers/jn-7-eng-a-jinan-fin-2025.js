@@ -4598,7 +4598,54 @@ window.JINAN_PAPERS.push({
               "early adv. 早"
             ]
           },
-          "stemZh": "当 Tom ______ (值日) 的时候，他早早地去上学。"
+          "stemZh": "当 Tom ______ (值日) 的时候，他早早地去上学。",
+          "sit": {
+            "fill": "duty",
+            "en": "Tom goes to school early when he's on duty.",
+            "zh": "Tom 在他值日的时候，早早地去上学。",
+            "ask": "空格前面是 he's on，中文提示是“值日”。on 后面缺一个名词，和 on 合起来表示“值日”。\n英语里“值日”是 be on duty，这是一个搭配。duty 是“职责、值班”，所以填 duty。\n这个搭配里 duty 前面不加 a，也不加 the，后面也不变成复数。",
+            "parts": [
+              [
+                "Tom",
+                "Tom",
+                "Tom 是人名，只有一个人，所以后面的动词 go 要变成 goes。"
+              ],
+              [
+                "goes to school early",
+                "早早地去上学",
+                "go to school 是“去上学”，school 前面不加 the。early 是“早早地”，放在后面。"
+              ],
+              [
+                "when",
+                "的时候",
+                "when 是“当……的时候”，后面接一句完整的话，说明什么时候早去。"
+              ],
+              [
+                "he's on",
+                "他",
+                "he's 是 he is 的缩写，he（他）指 Tom。on 要和后面的 duty 连起来看。"
+              ],
+              [
+                "duty",
+                "值日",
+                "duty 是“职责、值班”。be on duty 是“值日、值班”。"
+              ]
+            ],
+            "e": "不要写成 duties，也不要在前面加 the。“值日”固定说 on duty。",
+            "k": "be on duty：值日；值班",
+            "w": [
+              [
+                "duty",
+                "n.",
+                "职责；值班"
+              ],
+              [
+                "be on duty",
+                "phr.",
+                "值日；值班"
+              ]
+            ]
+          }
         },
         {
           "id": "57",
@@ -4619,7 +4666,59 @@ window.JINAN_PAPERS.push({
               "let sb. do sth. 让某人做某事"
             ]
           },
-          "stemZh": "在______ (大自然) 中度过时光能让我们感到放松。"
+          "stemZh": "在______ (大自然) 中度过时光能让我们感到放松。",
+          "sit": {
+            "fill": "nature",
+            "en": "Spending time in nature can let us feel relaxed.",
+            "zh": "在大自然中度过时光能让我们感到放松。",
+            "ask": "空格前面是 in（在……里面），空格缺一个地方或东西的名字，说明在哪里度过时光。\n中文提示是“大自然”，对上的词是 nature。\nnature 表示“大自然”时不能一个一个数，所以后面不加 s，前面也不加 the。",
+            "parts": [
+              [
+                "Spending time",
+                "度过时光",
+                "spend time 是“度过时间”。把做一件事放在句子开头当主语，动词常用 -ing 形式，所以是 Spending。"
+              ],
+              [
+                "in",
+                "在",
+                "in 是“在……里面”。in nature 是“在大自然中”。"
+              ],
+              [
+                "nature",
+                "大自然",
+                "nature 是“大自然”，前面不加 the，后面不加 s。"
+              ],
+              [
+                "can let us",
+                "能让我们",
+                "let + 人 + 动词原形，是“让某人做某事”。let 后面的“我们”用 us，不用 we。"
+              ],
+              [
+                "feel relaxed",
+                "感到放松",
+                "feel 是“感到”，前面有 let us，所以用原形。relaxed 是“放松的”，说人的感受。"
+              ]
+            ],
+            "e": "不要写成 natural（自然的），那是形容词，in 后面要用名词 nature。也不要写成 natures，nature 说“大自然”时没有复数。",
+            "k": "in nature：在大自然中；动词 -ing 放在句子开头，表示“做某事”",
+            "w": [
+              [
+                "nature",
+                "n.",
+                "大自然"
+              ],
+              [
+                "relaxed",
+                "adj.",
+                "放松的"
+              ],
+              [
+                "spend",
+                "v.",
+                "度过；花费"
+              ]
+            ]
+          }
         },
         {
           "id": "58",
@@ -4640,7 +4739,54 @@ window.JINAN_PAPERS.push({
               "every week 每周"
             ]
           },
-          "stemZh": "我们每周都______ (变换) 我们在教室里的座位。"
+          "stemZh": "我们每周都______ (变换) 我们在教室里的座位。",
+          "sit": {
+            "fill": "change",
+            "en": "We change our seats in the classroom every week.",
+            "zh": "我们每周都变换教室里的座位。",
+            "ask": "空格前面是 We（我们），后面是 our seats（我们的座位），中间缺我们做的事，也就是动词。\n中文提示是“变换”，对上的词是 change。\nevery week（每周）说明这件事经常做，用一般现在时。主语 We 不止一个人，动词用原形，所以 change 不加 s。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，不止一个人，后面的动词用原形。"
+              ],
+              [
+                "change",
+                "变换",
+                "change 是“变换、更换”。change seats 是“换座位”。"
+              ],
+              [
+                "our seats",
+                "座位",
+                "our 是“我们的”，中文里可以省掉。seat 是“座位”，很多人的座位，所以加 s。"
+              ],
+              [
+                "in the classroom",
+                "教室里的",
+                "in 是“在……里面”，classroom 是“教室”，说明是哪里的座位。"
+              ],
+              [
+                "every week",
+                "每周",
+                "every 是“每一个”，后面的 week（周）不加 s。"
+              ]
+            ],
+            "e": "不要写成 changes 或 changed。主语是 We 时不加 s。every week（每周）说的是经常做的事，不是过去的事，所以也不用过去式。",
+            "k": "We / They + 动词原形 + every …：每……都做某事",
+            "w": [
+              [
+                "change",
+                "v.",
+                "变换；更换"
+              ],
+              [
+                "seat",
+                "n.",
+                "座位"
+              ]
+            ]
+          }
         },
         {
           "id": "59",
@@ -4662,7 +4808,65 @@ window.JINAN_PAPERS.push({
               "on weekends 在周末"
             ]
           },
-          "stemZh": "Jane 周末经常帮父母做______ (家务)。"
+          "stemZh": "Jane 周末经常帮父母做______ (家务)。",
+          "sit": {
+            "fill": "housework",
+            "en": "Jane often helps her parents with housework on weekends.",
+            "zh": "Jane 周末经常帮父母做家务。",
+            "ask": "空格前面是 helps her parents with（在……方面帮助她的父母），空格缺一件事的名字，说明帮父母做什么。\n中文提示是“家务”，对上的词是 housework。house 是“房子”，work 是“活儿”，合起来就是“家务”。\nhousework 不能一个一个数，所以后面不加 s，前面也不加 a。",
+            "parts": [
+              [
+                "Jane",
+                "Jane",
+                "Jane 是人名，只有一个人，所以后面的动词 help 要加 s。"
+              ],
+              [
+                "often helps her parents",
+                "经常帮父母",
+                "often 是“经常”，放在动词前面。her（她的）指 Jane 的。parent 是“父亲或母亲”，两个人要加 s。"
+              ],
+              [
+                "with",
+                "做",
+                "help 某人 with 某事，是“帮某人做某事”，with 后面接事情的名字。"
+              ],
+              [
+                "housework",
+                "家务",
+                "housework 是“家务”，连在一起写成一个词，不加 s。"
+              ],
+              [
+                "on weekends",
+                "周末",
+                "on weekends 是“在周末”，说每个周末都这样，所以 weekend 加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "chores",
+                "chore 是“一件家务活”，能一件一件数，这里要用复数 chores"
+              ]
+            ],
+            "e": "不要写成 houseworks，housework 不加 s。也不要写成 homework，homework 是“家庭作业”，不是“家务”。",
+            "k": "help 某人 with + 事情：帮某人做某事",
+            "w": [
+              [
+                "housework",
+                "n.",
+                "家务（不能数）"
+              ],
+              [
+                "help … with …",
+                "phr.",
+                "帮助……做……"
+              ],
+              [
+                "on weekends",
+                "phr.",
+                "在周末"
+              ]
+            ]
+          }
         },
         {
           "id": "60",
@@ -4685,7 +4889,64 @@ window.JINAN_PAPERS.push({
               "always adv. 总是"
             ]
           },
-          "stemZh": "我们学校餐厅的食物总是______ (美味的)。"
+          "stemZh": "我们学校餐厅的食物总是______ (美味的)。",
+          "sit": {
+            "fill": "delicious",
+            "en": "The food in our school dining hall is always delicious.",
+            "zh": "我们学校餐厅的食物总是美味的。",
+            "ask": "空格前面是 is always（总是），空格要说食物怎么样，所以缺一个形容词，也就是说东西“怎么样”的词。\n中文提示是“美味的”，对上的词是 delicious。\nis 后面直接用形容词，delicious 的形式不用变。",
+            "parts": [
+              [
+                "The food",
+                "食物",
+                "food 是“食物”，在这里不能一个一个数，所以不加 s，后面用 is。"
+              ],
+              [
+                "in our school dining hall",
+                "我们学校餐厅的",
+                "dining hall 是“餐厅、食堂”。这几个词说明是哪里的食物。"
+              ],
+              [
+                "is always",
+                "总是",
+                "always 是“总是”，放在 is 的后面。"
+              ],
+              [
+                "delicious",
+                "美味的",
+                "delicious 是“美味的”，说明食物怎么样。"
+              ]
+            ],
+            "also": [
+              [
+                "yummy",
+                "也是“好吃的”，多在口语里用"
+              ],
+              [
+                "tasty",
+                "也是“美味的”，由 taste（味道）变来"
+              ]
+            ],
+            "e": "拼写最容易错：写成 delicous，漏掉了 c 后面的 i。可以分成三段记：de、li、cious。",
+            "k": "食物 + is + delicious：……很美味",
+            "w": [
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ],
+              [
+                "dining hall",
+                "phr.",
+                "餐厅；食堂"
+              ],
+              [
+                "always",
+                "adv.",
+                "总是"
+              ]
+            ]
+          }
         },
         {
           "id": "61",
@@ -4706,7 +4967,59 @@ window.JINAN_PAPERS.push({
               "life n. 生活"
             ]
           },
-          "stemZh": "我认为数学在______ (we) 生活中非常有用。"
+          "stemZh": "我认为数学在______ (we) 生活中非常有用。",
+          "sit": {
+            "fill": "our",
+            "en": "I think maths is very useful in our life.",
+            "zh": "我认为数学在我们的生活中非常有用。",
+            "ask": "空格后面是 life（生活），空格要说明这是谁的生活，所以缺的是“谁的”。\n提示词 we 是“我们”，这里要表示“我们的”。\n空格后面有名词 life，所以 we 要变成 our（我们的）。our 后面要接东西的名字，正好对得上。",
+            "parts": [
+              [
+                "I think maths",
+                "我认为数学",
+                "I think 是“我认为”，后面接一句话，说出自己的看法。maths 是“数学”。"
+              ],
+              [
+                "is very useful",
+                "非常有用",
+                "useful 是“有用的”。maths 虽然结尾有 s，却只是一门课，所以用 is。"
+              ],
+              [
+                "in",
+                "在",
+                "in 是“在……里面”。in our life 是“在我们的生活中”。"
+              ],
+              [
+                "our",
+                "我们的",
+                "our 是“我们的”，由 we（我们）变来，后面接 life。"
+              ],
+              [
+                "life",
+                "生活",
+                "life 是“生活”。"
+              ]
+            ],
+            "e": "不要写成 us，也不要写成 ours。us 是“我们”，不是“我们的”。ours 也是“我们的”，但后面不能再接东西的名字，这里后面有 life，要用 our。",
+            "k": "our + 名词：我们的……",
+            "w": [
+              [
+                "our",
+                "pron.",
+                "我们的（后面接名词）"
+              ],
+              [
+                "useful",
+                "adj.",
+                "有用的"
+              ],
+              [
+                "life",
+                "n.",
+                "生活"
+              ]
+            ]
+          }
         },
         {
           "id": "62",
@@ -4727,7 +5040,54 @@ window.JINAN_PAPERS.push({
               "term n. 学期"
             ]
           },
-          "stemZh": "这学期你想______ (join) 什么社团？"
+          "stemZh": "这学期你想______ (join) 什么社团？",
+          "sit": {
+            "fill": "to join",
+            "en": "What club would you like to join this term?",
+            "zh": "这学期你想加入什么社团？",
+            "ask": "空格前面是 would you like（你想要），空格要说想做什么。提示词 join 是动词，意思是“加入”。\n这是问句，would 放到了 you 前面，原来的搭配是 would like（想要）。\nwould like 后面接动词时，要用 to + 动词原形，所以填两个词：to join。",
+            "parts": [
+              [
+                "What club",
+                "什么社团",
+                "What + 名词，是“什么……”。club 是“社团”。问的是社团，所以放在句子最前面。"
+              ],
+              [
+                "would you like",
+                "你想",
+                "would like 是“想要”。变成问句时，would 放到 you 前面。"
+              ],
+              [
+                "to join",
+                "加入",
+                "join 是“加入”，后面接社团、队伍。would like to do 是“想要做某事”，to 后面用动词原形。"
+              ],
+              [
+                "this term",
+                "这学期",
+                "term 是“学期”。this term 是“这学期”，前面不加 in。"
+              ]
+            ],
+            "e": "不要写成 joining，也不要漏掉 to，只写 join。这里的 like 前面有 would，意思是“想要”，后面接动词时，要用 to + 动词原形。",
+            "k": "What + 名词 + would you like to + 动词原形?：你想……什么……？",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "would like",
+                "phr.",
+                "想要（后面接 to + 动词原形）"
+              ],
+              [
+                "term",
+                "n.",
+                "学期"
+              ]
+            ]
+          }
         },
         {
           "id": "63",
@@ -4748,7 +5108,54 @@ window.JINAN_PAPERS.push({
               "There be … ……有……"
             ]
           },
-          "stemZh": "我父亲的书柜里______ (be) 大约 500 本书。"
+          "stemZh": "我父亲的书柜里______ (be) 大约 500 本书。",
+          "sit": {
+            "fill": "are",
+            "en": "There are about 500 books in my father's bookcase.",
+            "zh": "我父亲的书柜里有大约 500 本书。",
+            "ask": "句子用 There（那里）开头，后面是东西和地方，这是“某处有某物”的说法：There be …。空格要填 be 的一种形式。\n填 is 还是 are，看空格后面的东西。about 500 books（大约 500 本书）不止一本，所以用 are。\n句子里没有说过去的词，说的是现在书柜里的情况，所以用 are，不用 were。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和后面的 are 合起来是“有”，这里不翻译成“那里”。"
+              ],
+              [
+                "are",
+                "有",
+                "be 有 am、is、are 几种形式。后面的 books 是复数，用 are。There are 是“（某处）有……”。"
+              ],
+              [
+                "about 500 books",
+                "大约 500 本书",
+                "about 放在数字前面是“大约”。有 500 本，所以 book 加 s。"
+              ],
+              [
+                "in my father's bookcase",
+                "我父亲的书柜里",
+                "father 加上 's 是“父亲的”。bookcase 是“书柜”，在书柜里面用 in。"
+              ]
+            ],
+            "e": "不要写成 is。最后面的 bookcase 虽然只有一个，但用 is 还是 are 要看紧跟在后面的 books，不看地方。也不要写成 have，There 开头的句子表示“有”，不用 have。",
+            "k": "There are + 数字 + 复数名词 + in + 地方",
+            "w": [
+              [
+                "there are",
+                "phr.",
+                "（某处）有……（后面接复数名词）"
+              ],
+              [
+                "about",
+                "adv.",
+                "大约（用在数字前面）"
+              ],
+              [
+                "bookcase",
+                "n.",
+                "书柜"
+              ]
+            ]
+          }
         },
         {
           "id": "64",
@@ -4769,7 +5176,59 @@ window.JINAN_PAPERS.push({
               "meal n. 一餐；饭"
             ]
           },
-          "stemZh": "Fred 每天吃完饭后都刷他的______ (tooth)。"
+          "stemZh": "Fred 每天吃完饭后都刷他的______ (tooth)。",
+          "sit": {
+            "fill": "teeth",
+            "en": "Every day Fred brushes his teeth after having meals.",
+            "zh": "Fred 每天吃完饭后都刷牙。",
+            "ask": "空格前面是 brushes his（刷他的），空格缺的是被刷的东西的名字。提示词 tooth 是“一颗牙齿”。\n刷牙时刷的是所有的牙，不止一颗，所以要用复数。\ntooth 的复数不加 s，是把中间的 oo 变成 ee，写成 teeth，要单独记。",
+            "parts": [
+              [
+                "Every day",
+                "每天",
+                "every day 是“每天”，分成两个词写，说明是经常做的事。"
+              ],
+              [
+                "Fred",
+                "Fred",
+                "Fred 是人名，只有一个人。"
+              ],
+              [
+                "brushes his",
+                "刷",
+                "brush 是“刷”。主语 Fred 是一个人，动词又是 sh 结尾，所以加 es。his（他的）指 Fred 的，中文可以不说出来。"
+              ],
+              [
+                "teeth",
+                "牙",
+                "tooth 是“一颗牙”，复数是 teeth。brush his teeth 是“刷牙”。"
+              ],
+              [
+                "after having meals",
+                "吃完饭后",
+                "after 是“在……之后”，后面接动词时用 -ing 形式，所以 have 变成 having。have meals 是“吃饭”。"
+              ]
+            ],
+            "e": "不要照抄 tooth，也不要写成 tooths。tooth 变复数是把 oo 变成 ee，和 foot（脚）变成 feet 一样。",
+            "k": "brush one's teeth：刷牙（one's 换成 my、his、her 等）；tooth 的复数是 teeth",
+            "w": [
+              [
+                "tooth",
+                "n.",
+                "牙齿（复数是 teeth）"
+              ],
+              [
+                "brush",
+                "v.",
+                "刷"
+              ],
+              [
+                "meal",
+                "n.",
+                "一餐；饭"
+              ]
+            ]
+          }
         },
         {
           "id": "65",
@@ -4790,7 +5249,59 @@ window.JINAN_PAPERS.push({
               "student center 学生中心"
             ]
           },
-          "stemZh": "放学后，Lily 经常在学生中心______ (do) 她的家庭作业。"
+          "stemZh": "放学后，Lily 经常在学生中心______ (do) 她的家庭作业。",
+          "sit": {
+            "fill": "does",
+            "en": "After school, Lily often does her homework at the student center.",
+            "zh": "放学后，Lily 经常在学生中心做她的家庭作业。",
+            "ask": "空格前面是 Lily often（Lily 经常），后面是 her homework（她的家庭作业），中间缺她做的事，也就是动词。提示词 do 是“做”，正好对得上。\noften（经常）说明这件事平时常做，用一般现在时。\n主语 Lily 只有一个人，动词要变。do 结尾是 o，要加 es，写成 does。",
+            "parts": [
+              [
+                "After school",
+                "放学后",
+                "after 是“在……之后”。after school 是“放学后”，school 前面不加 the。"
+              ],
+              [
+                "Lily often",
+                "Lily 经常",
+                "Lily 是人名，只有一个人。often 是“经常”，放在动词前面。"
+              ],
+              [
+                "does",
+                "做",
+                "原形是 do（做）。主语是一个人，所以加 es，写成 does。"
+              ],
+              [
+                "her homework",
+                "她的家庭作业",
+                "her（她的）指 Lily 的。homework 是“家庭作业”，不加 s。do homework 是“做作业”。"
+              ],
+              [
+                "at the student center",
+                "在学生中心",
+                "at 是“在（某个地点）”。student center 是“学生中心”。"
+              ]
+            ],
+            "e": "常见的错有三个：照抄 do；只加 s，写成 dos；写成 did。often（经常）说的是平时的事，不是过去的事，所以不用 did。",
+            "k": "一个人（I 和 you 除外）+ often + 动词加 s 或 es：某人经常做某事",
+            "w": [
+              [
+                "do one's homework",
+                "phr.",
+                "做家庭作业（one's 换成 my、his、her 等）"
+              ],
+              [
+                "often",
+                "adv.",
+                "经常"
+              ],
+              [
+                "after school",
+                "phr.",
+                "放学后"
+              ]
+            ]
+          }
         },
         {
           "id": "66",
@@ -4811,7 +5322,59 @@ window.JINAN_PAPERS.push({
               "band n. 乐队"
             ]
           },
-          "stemZh": "Bob 喜欢演奏______ (music) 乐器，而且他在学校乐队里。"
+          "stemZh": "Bob 喜欢演奏______ (music) 乐器，而且他在学校乐队里。",
+          "sit": {
+            "fill": "musical",
+            "en": "Bob likes playing musical instruments and he's in the school band.",
+            "zh": "Bob 喜欢演奏乐器，而且他在学校乐队里。",
+            "ask": "空格后面是 instruments（器具；乐器），空格要说的是哪一种器具，所以缺一个形容词，也就是说东西“怎么样、哪一类”的词。\n提示词 music 是名词，意思是“音乐”，要变成“音乐的”。\nmusic 后面加 al，写成 musical（音乐的）。musical instruments 是一个搭配，意思是“乐器”。",
+            "parts": [
+              [
+                "Bob likes playing",
+                "Bob 喜欢演奏",
+                "like + 动词 -ing，是“喜欢做某事”。主语 Bob 是一个人，所以 like 加 s。play 在这里是“演奏”。"
+              ],
+              [
+                "musical",
+                "乐",
+                "musical 是“音乐的”，由 music（音乐）加 al 变来。"
+              ],
+              [
+                "instruments",
+                "器",
+                "instrument 是“器具、乐器”，不止一种，所以加 s。musical instruments 合起来是“乐器”。"
+              ],
+              [
+                "and he's",
+                "而且他",
+                "he's 是 he is 的缩写，he（他）指前面的 Bob。and 是“而且”。"
+              ],
+              [
+                "in the school band",
+                "在学校乐队里",
+                "band 是“乐队”。in the school band 是“在学校乐队里”，说明他是乐队的一员。"
+              ]
+            ],
+            "e": "不要照抄 music。英语里“乐器”固定说 musical instrument，前面用 musical。也不要写成 musician，musician 是“音乐家”，说的是人。",
+            "k": "music（音乐）+ al = musical（音乐的）；musical instrument：乐器",
+            "w": [
+              [
+                "musical",
+                "adj.",
+                "音乐的"
+              ],
+              [
+                "musical instrument",
+                "phr.",
+                "乐器"
+              ],
+              [
+                "band",
+                "n.",
+                "乐队"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

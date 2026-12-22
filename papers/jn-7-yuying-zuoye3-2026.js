@@ -321,8 +321,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Linda: Hello! I'm Linda.",
-          "zh": "Linda：你好！我是 Linda。",
+          "en": "Linda: Hello!",
+          "zh": "Linda：你好！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm Linda.",
+          "zh": "我是 Linda。",
           "words": []
         },
         {
@@ -454,8 +460,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Liu Mei: Good morning! I'm Liu Mei.",
-          "zh": "Liu Mei：早上好！我是 Liu Mei。",
+          "en": "Liu Mei: Good morning!",
+          "zh": "Liu Mei：早上好！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I'm Liu Mei.",
+          "zh": "我是 Liu Mei。",
           "words": []
         },
         {
@@ -524,8 +536,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Yukio: Good morning! My name is Yukio, an 8-year-old boy.",
-          "zh": "Yukio：早上好！我叫 Yukio，是一个 8 岁的男孩。",
+          "en": "Yukio: Good morning!",
+          "zh": "Yukio：早上好！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "My name is Yukio, an 8-year-old boy.",
+          "zh": "我叫 Yukio，是一个 8 岁的男孩。",
           "words": [
             {
               "w": "8-year-old",
@@ -2785,8 +2803,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Is it in my schoolbag? No.",
-          "zh": "它在我的书包里吗？不在。",
+          "en": "Is it in my schoolbag?",
+          "zh": "它在我的书包里吗？",
           "words": [
             {
               "w": "schoolbag",
@@ -2794,6 +2812,12 @@ window.JINAN_PAPERS.push({
               "zh": "书包"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "No.",
+          "zh": "不在。",
+          "words": []
         },
         {
           "para": 8,
@@ -2809,8 +2833,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Is it on the desk? No.",
-          "zh": "它在书桌上吗？不在。",
+          "en": "Is it on the desk?",
+          "zh": "它在书桌上吗？",
           "words": [
             {
               "w": "desk",
@@ -2818,6 +2842,12 @@ window.JINAN_PAPERS.push({
               "zh": "书桌；课桌"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "No.",
+          "zh": "不在。",
+          "words": []
         },
         {
           "para": 8,
@@ -4214,7 +4244,59 @@ window.JINAN_PAPERS.push({
               "museum n. 博物馆"
             ]
           },
-          "stemZh": "导游带______ (we) 四处参观这座漂亮的博物馆。"
+          "stemZh": "导游带______ (we) 四处参观这座漂亮的博物馆。",
+          "sit": {
+            "fill": "us",
+            "en": "The guide shows us around the beautiful museum.",
+            "zh": "导游带我们四处参观这座漂亮的博物馆。",
+            "ask": "空格前面是动词 shows（带着看），缺的是带“谁”参观。\n提示词 we 是“我们”，用在动词前面，说明是谁做事。空格在动词 shows 后面，要换成 us（我们）。\nwe 变成 us，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "The guide",
+                "导游",
+                "guide 是“导游”，这里只有一位。"
+              ],
+              [
+                "shows",
+                "带",
+                "show 本来是“给……看”。主语（说的是谁）The guide 只有一个人，所以加 s。"
+              ],
+              [
+                "us",
+                "我们",
+                "us 是“我们”，放在动词 shows 后面。"
+              ],
+              [
+                "around",
+                "四处参观",
+                "around 是“到处、四处”。show + 人 + around，是“带某人四处参观”。"
+              ],
+              [
+                "the beautiful museum",
+                "这座漂亮的博物馆",
+                "beautiful 是“漂亮的”，放在 museum（博物馆）前面。"
+              ]
+            ],
+            "e": "不要填 we，也不要填 our。we 用在动词前面；our 是“我们的”，后面要接人或东西的名字。",
+            "k": "show + 人 + around + 地方：带某人参观某地",
+            "w": [
+              [
+                "us",
+                "pron.",
+                "我们（用在动词后面）"
+              ],
+              [
+                "show sb. around",
+                "phr.",
+                "带某人四处参观"
+              ],
+              [
+                "guide",
+                "n.",
+                "导游"
+              ]
+            ]
+          }
         },
         {
           "id": "62",
@@ -4234,7 +4316,54 @@ window.JINAN_PAPERS.push({
               "glasses n. 眼镜"
             ]
           },
-          "stemZh": "我哥哥（弟弟）的书桌上______ (be) 一副眼镜。"
+          "stemZh": "我哥哥（弟弟）的书桌上______ (be) 一副眼镜。",
+          "sit": {
+            "fill": "is",
+            "en": "There is a pair of glasses on my brother's desk.",
+            "zh": "我哥哥（弟弟）的书桌上有一副眼镜。",
+            "ask": "空格前面是 There，后面是 a pair of glasses（一副眼镜），缺的是动词。There + be 是“（某处）有……”。\n提示词 be 是 am / is / are 的原形。选哪一个，要看空格后面的东西是一个还是不止一个。\n这里先数的是 a pair（一副），只有一副，所以用 is。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 和 is 合起来才是“有”，这里不翻译成“那里”。"
+              ],
+              [
+                "is",
+                "有",
+                "is 的原形是 be。后面是 a pair（一副），只有一副，所以用 is。"
+              ],
+              [
+                "a pair of glasses",
+                "一副眼镜",
+                "pair 是“一副、一双”。眼镜有两个镜片，所以 glasses 总是带 es。a pair of glasses 是“一副眼镜”。"
+              ],
+              [
+                "on my brother's desk",
+                "我哥哥（弟弟）的书桌上",
+                "on 是“在……上”。brother 后面加 's，是“哥哥（弟弟）的”。desk 是“书桌”。"
+              ]
+            ],
+            "e": "不要看到 glasses 就填 are。决定用哪个 be 的是 a pair，一副用 is，两副 two pairs of glasses 才用 are。",
+            "k": "There is a pair of + 复数名词：有一副（一双）……",
+            "w": [
+              [
+                "be",
+                "v.",
+                "是；在 There be 里表示“有”"
+              ],
+              [
+                "a pair of",
+                "phr.",
+                "一副；一双"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜"
+              ]
+            ]
+          }
         },
         {
           "id": "63",
@@ -4254,7 +4383,54 @@ window.JINAN_PAPERS.push({
               "different adj. 不同的"
             ]
           },
-          "stemZh": "我们学校的学生来自不同的______ (country)。"
+          "stemZh": "我们学校的学生来自不同的______ (country)。",
+          "sit": {
+            "fill": "countries",
+            "en": "The students in our school are from different countries.",
+            "zh": "我们学校的学生来自不同的国家。",
+            "ask": "空格前面是 different（不同的），缺的是东西的名字，也就是名词。提示词 country 是“国家”，正好是名词。\n“不同的国家”说明国家不止一个，所以要用复数。\ncountry 最后是 y，y 前面是 r，不是 a、e、i、o、u，所以把 y 换成 i，再加 es，写成 countries。",
+            "parts": [
+              [
+                "The students in our school",
+                "我们学校的学生",
+                "student 是“学生”，不止一个，所以加 s。in our school（在我们学校）放在后面，说明是哪里的学生。"
+              ],
+              [
+                "are from",
+                "来自",
+                "be from 是“来自”。主语（说的是谁）The students 不止一个人，所以用 are。"
+              ],
+              [
+                "different",
+                "不同的",
+                "different 是“不同的”。能比出不同，就不止一个，后面的名词用复数。"
+              ],
+              [
+                "countries",
+                "国家",
+                "countries 是 country（国家）的复数。"
+              ]
+            ],
+            "e": "不要直接填 country，也不要写成 countrys。y 前面是 r，要把 y 换成 i，再加 es。",
+            "k": "different + 复数名词：不同的……",
+            "w": [
+              [
+                "country",
+                "n.",
+                "国家（复数是 countries）"
+              ],
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ]
+            ]
+          }
         },
         {
           "id": "64",
@@ -4275,7 +4451,54 @@ window.JINAN_PAPERS.push({
               "after school 放学后"
             ]
           },
-          "stemZh": "放学后我们需要______ (clean) 我们的教室。"
+          "stemZh": "放学后我们需要______ (clean) 我们的教室。",
+          "sit": {
+            "fill": "to clean",
+            "en": "We need to clean our classroom after school.",
+            "zh": "放学后我们需要打扫我们的教室。",
+            "ask": "空格前面是 need（需要），后面是 our classroom（我们的教室），缺的是需要做的事。提示词 clean（打扫）是动词。\nneed 后面接要做的事时，用 to + 动词原形。\n所以 clean 前面加 to，写成 to clean。",
+            "parts": [
+              [
+                "We need",
+                "我们需要",
+                "need 是“需要”。主语（说的是谁）是 We，动词用原形。"
+              ],
+              [
+                "to clean",
+                "打扫",
+                "clean 是“打扫”。need to + 动词原形，是“需要做某事”。"
+              ],
+              [
+                "our classroom",
+                "我们的教室",
+                "our 是“我们的”，classroom 是“教室”。"
+              ],
+              [
+                "after school",
+                "放学后",
+                "after 是“在……以后”。after school 是“放学后”，中间不加 the。"
+              ]
+            ],
+            "e": "不要直接填 clean。We need clean 里有两个动词挨在一起，中间少了 to。也不要填 cleaning，we（我们）需要去做一件事，用 need to。",
+            "k": "need to + 动词原形：需要做某事",
+            "w": [
+              [
+                "clean",
+                "v.",
+                "打扫"
+              ],
+              [
+                "need to do sth.",
+                "phr.",
+                "需要做某事"
+              ],
+              [
+                "after school",
+                "phr.",
+                "放学后"
+              ]
+            ]
+          }
         },
         {
           "id": "65",
@@ -4295,7 +4518,54 @@ window.JINAN_PAPERS.push({
               "bicycle n. 自行车"
             ]
           },
-          "stemZh": "我们家每个人都______ (have) 一辆不错的自行车。"
+          "stemZh": "我们家每个人都______ (have) 一辆不错的自行车。",
+          "sit": {
+            "fill": "has",
+            "en": "Each of us in my family has a nice bicycle.",
+            "zh": "我们家每个人都有一辆不错的自行车。",
+            "ask": "空格后面是 a nice bicycle（一辆不错的自行车），缺的是动词。提示词 have 是“有”。\n句子说的是现在的情况，用一般现在时。主语（说的是谁）是 Each of us（我们中的每一个人）。\nEach 是“每一个”，一个一个地说，所以当作一个人来看，have 要变成 has。",
+            "parts": [
+              [
+                "Each of us",
+                "每个人",
+                "each 是“每一个”，each of us 是“我们中的每一个人”。of 后面用 us，不用 we。"
+              ],
+              [
+                "in my family",
+                "我们家",
+                "in my family 是“在我家里”，说明“我们”是哪些人。"
+              ],
+              [
+                "has",
+                "都有",
+                "has 的原形是 have（有）。主语 Each 是一个一个地说，所以用 has。"
+              ],
+              [
+                "a nice bicycle",
+                "一辆不错的自行车",
+                "nice 是“不错的、好的”，放在 bicycle（自行车）前面。"
+              ]
+            ],
+            "e": "不要看到 us（我们）就填 have。真正的主语是前面的 Each（每一个），所以用 has。",
+            "k": "Each of + 复数的人或东西 + 动词加 s（have 变 has）",
+            "w": [
+              [
+                "have",
+                "v.",
+                "有（主语只有一个时用 has）"
+              ],
+              [
+                "each of us",
+                "phr.",
+                "我们中的每一个人"
+              ],
+              [
+                "bicycle",
+                "n.",
+                "自行车"
+              ]
+            ]
+          }
         },
         {
           "id": "66",
@@ -4316,7 +4586,54 @@ window.JINAN_PAPERS.push({
               "twice adv. 两次"
             ]
           },
-          "stemZh": "这个______ /lɪtl/ 男孩每天刷两次牙。"
+          "stemZh": "这个______ /lɪtl/ 男孩每天刷两次牙。",
+          "sit": {
+            "fill": "little",
+            "en": "The little boy brushes his teeth twice a day.",
+            "zh": "这个小男孩每天刷两次牙。",
+            "ask": "空格前面是 The（这个），后面是 boy（男孩），缺的是说明男孩怎么样的词，也就是形容词。\n音标 /lɪtl/ 对上的词是 little（小的），“小男孩”意思正好。\n拼写时，中间的 /t/ 写成两个 t，最后的 /l/ 写成 le。放在 boy 前面不用变，直接填。",
+            "parts": [
+              [
+                "The",
+                "这个",
+                "The 在这里指说话的人和听话的人都知道的那个男孩。"
+              ],
+              [
+                "little",
+                "小",
+                "little 是“小的；年幼的”，放在 boy 前面。"
+              ],
+              [
+                "boy",
+                "男孩",
+                "boy 是“男孩”，只有一个。"
+              ],
+              [
+                "brushes his teeth twice a day",
+                "每天刷两次牙",
+                "brush 是“刷”，主语（说的是谁）只有一个男孩，brush 又以 sh 结尾，所以加 es。teeth 是 tooth（牙）的复数。twice a day 是“一天两次”。"
+              ]
+            ],
+            "e": "拼写最容易错。不要少写一个 t，写成 litle；也不要把最后写成 el，写成 littel。",
+            "k": "little + 人：小……，年幼的……",
+            "w": [
+              [
+                "little",
+                "adj.",
+                "小的；年幼的"
+              ],
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙"
+              ],
+              [
+                "twice",
+                "adv.",
+                "两次"
+              ]
+            ]
+          }
         },
         {
           "id": "67",
@@ -4337,7 +4654,54 @@ window.JINAN_PAPERS.push({
               "notebook n. 笔记本"
             ]
           },
-          "stemZh": "把你的______ /mɪ'steɪks/ 记在笔记本里是一个好方法。"
+          "stemZh": "把你的______ /mɪ'steɪks/ 记在笔记本里是一个好方法。",
+          "sit": {
+            "fill": "mistakes",
+            "en": "It's a good way to write down your mistakes in a notebook.",
+            "zh": "把你的错误记在笔记本里是一个好方法。",
+            "ask": "空格前面是 your（你的），后面要接东西的名字，也就是名词。空格里的词，说的是要记到笔记本里的东西。\n音标 /mɪ'steɪk/ 对上的词是 mistake（错误），把错误记下来，意思正好。\n题目给的音标最后还有一个 /s/，说明错误不止一个，所以加 s，写成 mistakes。",
+            "parts": [
+              [
+                "It's a good way",
+                "是一个好方法",
+                "way 是“方法”。It（它）指后面说的那件事：把错误记下来。"
+              ],
+              [
+                "to write down",
+                "记",
+                "write down 是“写下、记下”。to + 动词原形，说出这个好方法是做什么。"
+              ],
+              [
+                "your",
+                "你的",
+                "your 是“你的”，后面接东西的名字。"
+              ],
+              [
+                "mistakes",
+                "错误",
+                "mistake 是“错误”。不止一个，所以加 s。"
+              ],
+              [
+                "in a notebook",
+                "在笔记本里",
+                "in 是“在……里”，notebook 是“笔记本”。"
+              ]
+            ],
+            "e": "不要漏掉最后的 s，写成 mistake，音标最后有 /s/。也不要漏掉 k 后面的 e，写成 mistaks。",
+            "k": "write down your mistakes：把你的错误记下来",
+            "w": [
+              [
+                "mistake",
+                "n.",
+                "错误"
+              ],
+              [
+                "write down",
+                "phr.",
+                "写下；记下"
+              ]
+            ]
+          }
         },
         {
           "id": "69",
@@ -4359,7 +4723,65 @@ window.JINAN_PAPERS.push({
               "school things 学习用品"
             ]
           },
-          "stemZh": "他们把自己的学习用品放在______ (lock) 里。"
+          "stemZh": "他们把自己的学习用品放在______ (lock) 里。",
+          "sit": {
+            "fill": "lockers",
+            "en": "They put their school things in the lockers.",
+            "zh": "他们把自己的学习用品放在储物柜里。",
+            "ask": "空格前面是 in the（在……里），缺的是放东西的地方，要填名词（东西的名字）。\n提示词 lock 是“锁”，学习用品不能放在锁里。lock 后面加 er，变成 locker（带锁的储物柜），意思就通了。\nThey（他们）不止一个人，用的柜子一般也不止一个，所以再加 s，写成 lockers。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They 是“他们”，不止一个人。"
+              ],
+              [
+                "put",
+                "放",
+                "put 是“放”。put + 东西 + in + 地方，是“把某物放在某处里面”。"
+              ],
+              [
+                "their school things",
+                "自己的学习用品",
+                "their 是“他们的”，指 They（他们）自己的。thing 是“东西”，不止一样，所以加 s。"
+              ],
+              [
+                "in the",
+                "在",
+                "in 是“在……里”，后面接放东西的地方。"
+              ],
+              [
+                "lockers",
+                "储物柜",
+                "locker 是“储物柜”，由 lock（锁）加 er 变来。不止一个，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "locker",
+                "当作大家共用一个储物柜，句子也对"
+              ]
+            ],
+            "e": "不要填 lock 或 locks，那是“锁”，里面放不了东西。要先加 er，变成 locker。",
+            "k": "put + 东西 + in + 地方：把……放在……里",
+            "w": [
+              [
+                "locker",
+                "n.",
+                "储物柜"
+              ],
+              [
+                "lock",
+                "n.",
+                "锁"
+              ],
+              [
+                "school things",
+                "phr.",
+                "学习用品"
+              ]
+            ]
+          }
         },
         {
           "id": "70",
@@ -4379,7 +4801,54 @@ window.JINAN_PAPERS.push({
               "the US 美国"
             ]
           },
-          "stemZh": "我妹妹来自美国，但她也______ (speak) 一些中文。"
+          "stemZh": "我妹妹来自美国，但她也______ (speak) 一些中文。",
+          "sit": {
+            "fill": "speaks",
+            "en": "My little sister is from the US, but she speaks some Chinese too.",
+            "zh": "我妹妹来自美国，但她也会说一些中文。",
+            "ask": "空格前面是 she（她），后面是 some Chinese（一些中文），缺的是她做的事，也就是动词。提示词 speak（说）就是动词，说某种语言用 speak。\n前半句用的是 is，说的是现在的情况，所以后半句也用一般现在时。\n主语（说的是谁）she 只有一个人，所以 speak 后面加 s，写成 speaks。",
+            "parts": [
+              [
+                "My little sister is from the US",
+                "我妹妹来自美国",
+                "little sister 是“妹妹”。be from 是“来自”，她只有一个人，所以用 is。the US 是“美国”，前面要加 the。"
+              ],
+              [
+                "but she",
+                "但她",
+                "but 是“但是”，后一句和前一句的意思有转折时用它连起来。she（她）指 My little sister（我妹妹）。"
+              ],
+              [
+                "speaks",
+                "会说",
+                "speak 后面接语言，是“说、会说（某种语言）”。主语 she 只有一个人，所以加 s。"
+              ],
+              [
+                "some Chinese",
+                "一些中文",
+                "Chinese 在这里是“中文”，第一个字母要大写，后面不加 s。"
+              ],
+              [
+                "too",
+                "也",
+                "too 是“也”，放在句子最后。"
+              ]
+            ],
+            "e": "不要直接填 speak，she 后面的动词要加 s。也不要填 speaking，前面没有 is。",
+            "k": "she / he + speaks + 语言：她（他）会说……",
+            "w": [
+              [
+                "speak",
+                "v.",
+                "说（某种语言）"
+              ],
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ]
+            ]
+          }
         },
         {
           "id": "71",
@@ -4399,7 +4868,49 @@ window.JINAN_PAPERS.push({
               "club n. 俱乐部"
             ]
           },
-          "stemZh": "梦想俱乐部里______ (member) 名字，我并不全都知道。"
+          "stemZh": "梦想俱乐部里______ (member) 名字，我并不全都知道。",
+          "sit": {
+            "fill": "members'",
+            "en": "I don't know all the members' names in the Dream Club.",
+            "zh": "梦想俱乐部里成员们的名字，我并不全都知道。",
+            "ask": "空格后面是 names（名字），前面缺的是“谁的”名字。提示词 member 是“成员”，要变成“成员们的”。\nall（所有的）和 names（好几个名字）说明成员不止一个，先加 s，写成 members。\n再表示“……的”。members 最后已经有 s，只加一撇就行，写成 members'。",
+            "parts": [
+              [
+                "I don't know all the",
+                "我并不全都知道",
+                "know 是“知道”，前面加 don't 是“不知道”。all 是“所有的”，not 和 all 放在一起，意思是“不是全都”，有的知道，有的不知道。"
+              ],
+              [
+                "members'",
+                "成员们的",
+                "member 是“成员”。先加 s 表示不止一个，再在 s 后面加一撇，表示“成员们的”。"
+              ],
+              [
+                "names",
+                "名字",
+                "name 是“名字”，每个人都有一个，所以加 s。"
+              ],
+              [
+                "in the Dream Club",
+                "梦想俱乐部里",
+                "club 是“俱乐部”，Dream Club 是这个俱乐部的名字，所以两个词的第一个字母都大写。"
+              ]
+            ],
+            "e": "不要写成 member's，那是“一个成员的”。也不要写成 members，漏了最后那一撇，就没有“的”的意思。",
+            "k": "以 s 结尾的复数名词 + ' + 东西：……们的……",
+            "w": [
+              [
+                "member",
+                "n.",
+                "成员"
+              ],
+              [
+                "club",
+                "n.",
+                "俱乐部；社团"
+              ]
+            ]
+          }
         },
         {
           "id": "72",
@@ -4419,7 +4930,54 @@ window.JINAN_PAPERS.push({
               "apple tree 苹果树"
             ]
           },
-          "stemZh": "______ /jɑːd/ 里有多少棵苹果树？"
+          "stemZh": "______ /jɑːd/ 里有多少棵苹果树？",
+          "sit": {
+            "fill": "yard",
+            "en": "How many apple trees are there in the yard?",
+            "zh": "院子里有多少棵苹果树？",
+            "ask": "空格前面是 in the（在……里），缺的是一个地方的名字，也就是名词。\n音标 /jɑːd/ 对上的词是 yard（院子），院子里有苹果树，意思正好。/j/ 写成 y，/ɑː/ 写成 ar，/d/ 写成 d。\n音标最后没有 /z/ 的音，说明只有一个院子，所以不加 s。",
+            "parts": [
+              [
+                "How many",
+                "多少棵",
+                "How many 是“多少”，问能一个一个数的东西，后面的名词用复数。"
+              ],
+              [
+                "apple trees",
+                "苹果树",
+                "apple 是“苹果”，tree 是“树”。前面有 How many，所以 tree 加 s。"
+              ],
+              [
+                "are there",
+                "有",
+                "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。"
+              ],
+              [
+                "in the",
+                "里",
+                "in 是“在……里”，后面接地方。"
+              ],
+              [
+                "yard",
+                "院子",
+                "yard 是“院子”。"
+              ]
+            ],
+            "e": "拼写最容易错。/j/ 这个音写成字母 y，不要看到音标就写成 jard。也不要漏掉 r，写成 yad。",
+            "k": "How many + 复数名词 + are there in + 地方?",
+            "w": [
+              [
+                "yard",
+                "n.",
+                "院子"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          }
         },
         {
           "id": "73",
@@ -4440,7 +4998,49 @@ window.JINAN_PAPERS.push({
               "Grade 7 七年级"
             ]
           },
-          "stemZh": "他们是二______ /ɡreɪd/ 的学生。"
+          "stemZh": "他们是二______ /ɡreɪd/ 的学生。",
+          "sit": {
+            "fill": "Grade",
+            "en": "They are students of Grade 2.",
+            "zh": "他们是二年级的学生。",
+            "ask": "空格后面是数字 2，前面是 students of（……的学生），缺的词和 2 合起来，说明他们是哪里的学生。\n音标 /ɡreɪd/ 对上的词是 grade（年级）。中间的 /eɪ/ 写成 a，最后还有一个不发音的 e。\ngrade 后面接数字，是一个年级的名称，第一个字母要大写，写成 Grade 2（二年级）。",
+            "parts": [
+              [
+                "They are",
+                "他们是",
+                "They 是“他们”，不止一个人，所以用 are。"
+              ],
+              [
+                "students of",
+                "的学生",
+                "student 是“学生”，不止一个，所以加 s。of 是“……的”，后面说是哪个年级的。"
+              ],
+              [
+                "Grade",
+                "年级",
+                "grade 是“年级”。后面有数字时，G 要大写。"
+              ],
+              [
+                "2",
+                "二",
+                "英文里数字放在 Grade 后面，和中文“二年级”的顺序相反。"
+              ]
+            ],
+            "e": "不要漏掉最后的 e，写成 Grad。G 也要记得大写，因为 Grade 2 是一个年级的名称。",
+            "k": "Grade + 数字：……年级",
+            "w": [
+              [
+                "grade",
+                "n.",
+                "年级"
+              ],
+              [
+                "student",
+                "n.",
+                "学生"
+              ]
+            ]
+          }
         },
         {
           "id": "74",
@@ -4460,7 +5060,49 @@ window.JINAN_PAPERS.push({
               "cup n. 杯子"
             ]
           },
-          "stemZh": "Helen 找不到她的______ /kæp/ 了。"
+          "stemZh": "Helen 找不到她的______ /kæp/ 了。",
+          "sit": {
+            "fill": "cap",
+            "en": "Helen can't find her cap.",
+            "zh": "Helen 找不到她的帽子了。",
+            "ask": "空格前面是 her（她的），后面要接东西的名字，也就是名词。空格里的词，说的是 Helen 找不到的东西。\n音标 /kæp/ 对上的词是 cap（帽子）。/k/ 写成 c，/æ/ 写成 a，/p/ 写成 p。\n音标最后没有 /s/ 的音，说明只有一顶，所以不加 s。",
+            "parts": [
+              [
+                "Helen",
+                "Helen",
+                "Helen 是人名，是一个女孩或女士，所以后面用 her（她的）。"
+              ],
+              [
+                "can't find",
+                "找不到",
+                "can't 是 cannot 的缩写，意思是“不能”。can't 后面的动词用原形，所以是 find（找到）。"
+              ],
+              [
+                "her",
+                "她的",
+                "her（她的）指 Helen 的，后面接东西的名字。"
+              ],
+              [
+                "cap",
+                "帽子",
+                "cap 是“帽子”，多指前面有帽舌的那种。"
+              ]
+            ],
+            "e": "不要写成 kap，/k/ 这个音在这里写成字母 c。也不要写成 cup，cup 是“杯子”，中间的音不一样。",
+            "k": "can't find + 谁的 + 东西：找不到某人的……",
+            "w": [
+              [
+                "cap",
+                "n.",
+                "帽子（多指有帽舌的）"
+              ],
+              [
+                "find",
+                "v.",
+                "找到"
+              ]
+            ]
+          }
         },
         {
           "id": "75",
@@ -4481,7 +5123,59 @@ window.JINAN_PAPERS.push({
               "warm adj. 温暖的"
             ]
           },
-          "stemZh": "很多人认为她的哥哥（弟弟）非常______ /'hænsəm/，因为他有温暖的笑容。"
+          "stemZh": "很多人认为她的哥哥（弟弟）非常______ /'hænsəm/，因为他有温暖的笑容。",
+          "sit": {
+            "fill": "handsome",
+            "en": "Many people think her brother is very handsome because he has a warm smile.",
+            "zh": "很多人认为她的哥哥（弟弟）非常英俊，因为他有温暖的笑容。",
+            "ask": "空格前面是 is very（非常），缺的是说明她哥哥（弟弟）怎么样的词，也就是形容词。\n音标 /'hænsəm/ 对上的词是 handsome（英俊的）。后面说他有温暖的笑容，意思也对得上。\n拼写时要写出 d，这个 d 不发音。最后的 /səm/ 写成 some。前面有 very，直接用原来的样子，不用变。",
+            "parts": [
+              [
+                "Many people think",
+                "很多人认为",
+                "think 是“认为”。people（人们）本身就表示不止一个人，所以 think 不加 s。"
+              ],
+              [
+                "her brother is very",
+                "她的哥哥（弟弟）非常",
+                "brother 是“哥哥”或“弟弟”，只有一个人，所以用 is。very 是“非常”。"
+              ],
+              [
+                "handsome",
+                "英俊",
+                "handsome 是“英俊的”，多用来说男性长得好看。"
+              ],
+              [
+                "because",
+                "因为",
+                "because 是“因为”，后面接一句完整的话，说原因。"
+              ],
+              [
+                "he has a warm smile",
+                "他有温暖的笑容",
+                "he（他）指 her brother（她的哥哥或弟弟），只有一个人，所以用 has（有）。warm 是“温暖的”，smile 是“笑容”。"
+              ]
+            ],
+            "e": "拼写最容易错。d 不发音，但是要写，不要写成 hansome。最后的 e 也不要漏掉，写成 handsom。",
+            "k": "人 + is very + 形容词：某人非常……",
+            "w": [
+              [
+                "handsome",
+                "adj.",
+                "英俊的"
+              ],
+              [
+                "smile",
+                "n.",
+                "笑容；微笑"
+              ],
+              [
+                "warm",
+                "adj.",
+                "温暖的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

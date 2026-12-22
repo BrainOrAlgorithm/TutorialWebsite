@@ -671,14 +671,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "An old woman sees Rose drawing and says, \"Hello! Here's a pen for you.\"",
-          "zh": "一位老奶奶看见 Rose 在画画，就说：“你好！这支笔给你。”",
+          "en": "An old woman sees Rose drawing and says, \"Hello!",
+          "zh": "一位老奶奶看见 Rose 在画画，就说：“你好！",
           "words": [
             {
               "w": "see sb doing sth",
               "pos": "phr.",
               "zh": "看见某人正在做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here's a pen for you.\"",
+          "zh": "这支笔给你。”",
+          "words": [
             {
               "w": "Here's … for you.",
               "pos": "phr.",
@@ -724,8 +731,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Wow!\" she says. \"A magic (有魔力的) pen!\"",
-          "zh": "“哇！”她说，“一支神笔！”",
+          "en": "\"Wow!\" she says.",
+          "zh": "“哇！”她说，",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"A magic (有魔力的) pen!\"",
+          "zh": "“一支神笔！”",
           "words": [
             {
               "w": "magic",
@@ -4305,8 +4318,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Have a nice day. Bye.",
-          "zh": "祝大家今天愉快。再见。",
+          "en": "Have a nice day.",
+          "zh": "祝大家今天愉快。",
           "words": [
             {
               "w": "Have a nice day.",
@@ -4314,6 +4327,12 @@ window.JINAN_PAPERS.push({
               "zh": "祝你今天愉快。"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Bye.",
+          "zh": "再见。",
+          "words": []
         }
       ]
     },
@@ -4341,7 +4360,54 @@ window.JINAN_PAPERS.push({
               "desk 书桌；课桌"
             ]
           },
-          "stemZh": "书桌上______ (be) 一本书和两支钢笔。"
+          "stemZh": "书桌上______ (be) 一本书和两支钢笔。",
+          "sit": {
+            "fill": "is",
+            "en": "There is a book and two pens on the desk.",
+            "zh": "书桌上有一本书和两支钢笔。",
+            "ask": "空格前面是 There，There is 和 There are 都是“（某处）有……”，所以空格要在 is 和 are 里面选。\n用哪一个，看空格后面紧跟着的第一样东西。这里紧跟着的是 a book（一本书），只有一本，所以用 is。\n句子说的是现在书桌上有什么，所以用 is，不用过去式 was。",
+            "parts": [
+              [
+                "There",
+                "",
+                "There 要和后面的 is 合在一起，表示“（某处）有”，这里不是“那里”的意思。"
+              ],
+              [
+                "is",
+                "有",
+                "is 的原形是 be。紧跟着的是 a book（一本书），只有一本，所以用 is。"
+              ],
+              [
+                "a book",
+                "一本书",
+                "a 是“一（本）”，后面的 book（书）不加 s。"
+              ],
+              [
+                "and two pens",
+                "和两支钢笔",
+                "and 是“和”。two（两）大于一，所以 pen（钢笔）加 s。"
+              ],
+              [
+                "on the desk",
+                "书桌上",
+                "on 是“在……上面”，desk 是“书桌”。"
+              ]
+            ],
+            "e": "不要看到一共有三样东西就填 are。要看紧跟着的第一样东西，这里是 a book（一本书）。如果 two pens（两支钢笔）写在前面，才用 are。",
+            "k": "There is / are：看后面紧跟着的第一样东西，一个用 is，多个用 are",
+            "w": [
+              [
+                "there is",
+                "phr.",
+                "（某处）有"
+              ],
+              [
+                "desk",
+                "n.",
+                "书桌"
+              ]
+            ]
+          }
         },
         {
           "id": "47",
@@ -4362,7 +4428,49 @@ window.JINAN_PAPERS.push({
               "middle school 中学"
             ]
           },
-          "stemZh": "______ (she) 妈妈是一名老师。她在一所中学工作。"
+          "stemZh": "______ (she) 妈妈是一名老师。她在一所中学工作。",
+          "sit": {
+            "fill": "Her",
+            "en": "Her mother is a teacher. She works in a middle school.",
+            "zh": "她的妈妈是一名老师。她在一所中学工作。",
+            "ask": "空格后面是 mother（妈妈），是名词，前面缺的是“谁的”妈妈。\n提示词 she 是“她”，要说“她的”，she 变成 her（她的）。\n空格在句子开头，第一个字母要大写，写成 Her。",
+            "parts": [
+              [
+                "Her",
+                "她的",
+                "her 是“她的”，后面接名词。在句子开头，所以 H 大写。"
+              ],
+              [
+                "mother",
+                "妈妈",
+                "mother 是“妈妈”。"
+              ],
+              [
+                "is a teacher",
+                "是一名老师",
+                "妈妈是一个人，所以用 is（是）。teacher 是“老师”，说一个人的工作，前面要加 a。"
+              ],
+              [
+                "She works in a middle school",
+                "她在一所中学工作",
+                "She（她）指这位妈妈，是一个人，所以 work（工作）加 s。middle school 是“中学”。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 She，写成 She mother；忘了大写，写成 her。",
+            "k": "her + 名词：她的……（在句子开头写成 Her）",
+            "w": [
+              [
+                "her",
+                "pron.",
+                "她的"
+              ],
+              [
+                "middle school",
+                "phr.",
+                "中学"
+              ]
+            ]
+          }
         },
         {
           "id": "48",
@@ -4383,7 +4491,49 @@ window.JINAN_PAPERS.push({
               "homework 家庭作业"
             ]
           },
-          "stemZh": "谢谢你______ (help) 我做作业。"
+          "stemZh": "谢谢你______ (help) 我做作业。",
+          "sit": {
+            "fill": "helping",
+            "en": "Thank you for helping me with my homework.",
+            "zh": "谢谢你帮助我做作业。",
+            "ask": "空格前面是 Thank you for（谢谢你……），后面是 me（我），缺的是谢谢对方做了什么事。\nhelp 是“帮助”，意思正好。\nThank you for 后面接动词时，要用 -ing 形式，所以 help 直接加 ing，写成 helping。",
+            "parts": [
+              [
+                "Thank you for",
+                "谢谢你",
+                "Thank you for 后面接感谢的原因，for 不能漏。"
+              ],
+              [
+                "helping",
+                "帮助",
+                "help 是“帮助”。前面有 for，所以加 ing，写成 helping。"
+              ],
+              [
+                "me",
+                "我",
+                "me 是“我”，放在动词后面，说明帮助的是谁。动词后面用 me，不用 I。"
+              ],
+              [
+                "with my homework",
+                "做作业",
+                "help sb. with sth. 是“在某件事上帮助某人”。my 是“我的”，中文里没有说出来。homework 是“家庭作业”，不能数，不加 s。"
+              ]
+            ],
+            "e": "不要填 help 或 to help。for 后面的动词要用 -ing 形式。",
+            "k": "Thank you for + 动词 -ing：谢谢你做某事",
+            "w": [
+              [
+                "help sb. with sth.",
+                "phr.",
+                "在某件事上帮助某人"
+              ],
+              [
+                "homework",
+                "n.",
+                "家庭作业"
+              ]
+            ]
+          }
         },
         {
           "id": "49",
@@ -4404,7 +4554,54 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴"
             ]
           },
-          "stemZh": "我姐姐每天晚上都练习拉______小提琴。"
+          "stemZh": "我姐姐每天晚上都练习拉______小提琴。",
+          "sit": {
+            "fill": "the",
+            "en": "My sister practices playing the violin every evening.",
+            "zh": "我姐姐每天晚上都练习拉小提琴。",
+            "ask": "空格在 playing（演奏）和 violin（小提琴）中间，题目没有给提示词，要想乐器名称前面放哪个小词。\nplay 后面接乐器时，乐器前面加 the：play the violin 是“拉小提琴”。\nplay 后面接球类时不加 the，比如 play basketball（打篮球）。这里是乐器，所以填 the。",
+            "parts": [
+              [
+                "My sister",
+                "我姐姐",
+                "sister 是“姐姐”或“妹妹”，这里译成“姐姐”。"
+              ],
+              [
+                "practices playing",
+                "练习拉",
+                "practice doing sth. 是“练习做某事”，所以 play 加 ing。姐姐是一个人，所以 practice 后面加 s。"
+              ],
+              [
+                "the",
+                "",
+                "play 后面接乐器时，乐器前面加 the。中文没有对应的字。"
+              ],
+              [
+                "violin",
+                "小提琴",
+                "violin 是“小提琴”，是一种乐器。play the violin 是“拉小提琴”。"
+              ],
+              [
+                "every evening",
+                "每天晚上都",
+                "every 是“每一个”，evening 是“晚上”。前面有 every，就不再加 in。"
+              ]
+            ],
+            "e": "不要空着不填。中文说“拉小提琴”，没有对应的字，很容易漏掉 the。也不要填 a，固定搭配是 play the violin。",
+            "k": "play the + 乐器；play + 球类，不加 the",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "practice",
+                "v.",
+                "练习"
+              ]
+            ]
+          }
         },
         {
           "id": "50",
@@ -4424,7 +4621,49 @@ window.JINAN_PAPERS.push({
               "basket 篮子"
             ]
           },
-          "stemZh": "篮子里有三个______ (tomato)。"
+          "stemZh": "篮子里有三个______ (tomato)。",
+          "sit": {
+            "fill": "tomatoes",
+            "en": "There are three tomatoes in the basket.",
+            "zh": "篮子里有三个西红柿。",
+            "ask": "空格前面是 three（三），后面要接东西的名字。提示词 tomato 是“西红柿”，意思正好。\nthree 大于一，所以 tomato 要用复数，也就是表示不止一个的形式。\ntomato 的复数要加 es，写成 tomatoes。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are 是“（某处）有……”。后面的西红柿不止一个，所以用 are。"
+              ],
+              [
+                "three",
+                "三个",
+                "three 是“三”，后面的名词用复数。"
+              ],
+              [
+                "tomatoes",
+                "西红柿",
+                "tomato 是“西红柿”。前面有 three（三），所以用复数，加 es。"
+              ],
+              [
+                "in the basket",
+                "篮子里",
+                "in 是“在……里面”，basket 是“篮子”。"
+              ]
+            ],
+            "e": "不要只加 s，写成 tomatos。tomato 变复数要加 es，potato（土豆）也一样。",
+            "k": "大于一的数字 + 复数名词；tomato、potato 变复数加 es",
+            "w": [
+              [
+                "tomato",
+                "n.",
+                "西红柿（复数 tomatoes）"
+              ],
+              [
+                "basket",
+                "n.",
+                "篮子"
+              ]
+            ]
+          }
         },
         {
           "id": "51",
@@ -4444,7 +4683,49 @@ window.JINAN_PAPERS.push({
               "club 俱乐部；社团"
             ]
           },
-          "stemZh": "Linda 唱歌唱得非常______ (good)。她在学校的歌唱社团里。"
+          "stemZh": "Linda 唱歌唱得非常______ (good)。她在学校的歌唱社团里。",
+          "sit": {
+            "fill": "well",
+            "en": "Linda sings very well. She is in the school singing club.",
+            "zh": "Linda 唱歌唱得非常好。她在学校的歌唱社团里。",
+            "ask": "空格前面的 Linda sings（Linda 唱歌）已经说了谁做什么，very（非常）后面要说的是唱得怎么样。\n提示词 good 是“好的”，用来说人或东西好，比如 a good singer（一名好歌手）。\n这里说的是 sings（唱）这个动作做得好，要用 well（好地）。good 变成 well，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "Linda sings",
+                "Linda 唱歌唱得",
+                "sing 是“唱歌”。Linda 是一个人，说的是平常的情况，所以后面加 s。"
+              ],
+              [
+                "very",
+                "非常",
+                "very 是“非常”，放在 well 前面，说明好到什么程度。"
+              ],
+              [
+                "well",
+                "好",
+                "well 是“好地”，放在动作后面，说这件事做得好。very well 是“非常好”。"
+              ],
+              [
+                "She is in the school singing club",
+                "她在学校的歌唱社团里",
+                "She（她）指 Linda。be in … club 是“在……社团里”。singing club 是“歌唱社团”。"
+              ]
+            ],
+            "e": "不要填 good，也不要写成 goodly。good 说人或东西好，说动作做得好要用 well。",
+            "k": "动词 + very well：某件事做得非常好",
+            "w": [
+              [
+                "well",
+                "adv.",
+                "好地"
+              ],
+              [
+                "club",
+                "n.",
+                "社团"
+              ]
+            ]
+          }
         },
         {
           "id": "52",
@@ -4464,7 +4745,54 @@ window.JINAN_PAPERS.push({
               "on Mondays 在每周一"
             ]
           },
-          "stemZh": "每周一我们______上午 9:00 上英语课。"
+          "stemZh": "每周一我们______上午 9:00 上英语课。",
+          "sit": {
+            "fill": "at",
+            "en": "We have English class at 9:00 a.m. on Mondays.",
+            "zh": "每周一我们在上午 9:00 上英语课。",
+            "ask": "空格后面是 9:00 a.m.（上午 9:00），缺的是放在时间前面的小词，表示“在”。\n说几点几分，前面用 at。说星期几用 on，比如后面的 on Mondays（在每周一）；说上午、月份、年份用 in，比如 in the morning（在上午）。\n空格紧跟着的是 9:00，是几点，所以填 at。at 没有变化。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”。"
+              ],
+              [
+                "have English class",
+                "上英语课",
+                "have class 是“上课”。English 是“英语”，第一个字母大写。"
+              ],
+              [
+                "at",
+                "在",
+                "at 是“在”，用在几点几分前面。"
+              ],
+              [
+                "9:00 a.m.",
+                "上午 9:00",
+                "a.m. 是“上午”，写在几点的后面。"
+              ],
+              [
+                "on Mondays",
+                "每周一",
+                "说星期几前面用 on。Monday 是“星期一”，加 s 表示每个星期一。"
+              ]
+            ],
+            "e": "不要看到 a.m.（上午）就填 in，也不要看到 Mondays（每周一）就填 on。要看空格紧跟着的是什么，9:00 是几点，用 at。",
+            "k": "at + 几点；on + 星期几；in + 上午、月份、年份",
+            "w": [
+              [
+                "at",
+                "prep.",
+                "在（几点）"
+              ],
+              [
+                "a.m.",
+                "abbr.",
+                "上午"
+              ]
+            ]
+          }
         },
         {
           "id": "53",
@@ -4484,7 +4812,54 @@ window.JINAN_PAPERS.push({
               "after dinner 晚饭后"
             ]
           },
-          "stemZh": "我爸爸每天晚饭后都______ (watch) 电视。"
+          "stemZh": "我爸爸每天晚饭后都______ (watch) 电视。",
+          "sit": {
+            "fill": "watches",
+            "en": "My father watches TV after dinner every day.",
+            "zh": "我爸爸每天晚饭后都看电视。",
+            "ask": "空格前面是 My father（我爸爸），后面是 TV（电视），缺的是爸爸做的事。提示词 watch 是“看”，watch TV 是“看电视”。\nevery day（每天）说的是平常总做的事，用一般现在时。\nMy father 是一个人，动词后面要加 s。watch 的词尾是 ch，要加 es，写成 watches。",
+            "parts": [
+              [
+                "My father",
+                "我爸爸",
+                "My 是“我的”，father 是“爸爸”。"
+              ],
+              [
+                "watches",
+                "看",
+                "watch 是“看”。主语是一个人，词尾又是 ch，所以加 es。"
+              ],
+              [
+                "TV",
+                "电视",
+                "watch TV 是“看电视”，TV 前面不加 the。"
+              ],
+              [
+                "after dinner",
+                "晚饭后",
+                "after 是“在……以后”，dinner 是“晚饭”，前面不加 the。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 是“每天”，两个词分开写。"
+              ]
+            ],
+            "e": "常见的错有两个：忘了变，直接填 watch；只加 s，写成 watchs。词尾是 ch 的动词要加 es。",
+            "k": "主语是一个人 + every day：动词加 s，词尾是 ch 的加 es",
+            "w": [
+              [
+                "watch",
+                "v.",
+                "看（电视、比赛）"
+              ],
+              [
+                "watch TV",
+                "phr.",
+                "看电视"
+              ]
+            ]
+          }
         },
         {
           "id": "54",
@@ -4504,7 +4879,54 @@ window.JINAN_PAPERS.push({
               "look like 看起来像"
             ]
           },
-          "stemZh": "—这是______钢笔？\n—它看起来像是 Lily 的。"
+          "stemZh": "—这是______钢笔？\n—它看起来像是 Lily 的。",
+          "sit": {
+            "fill": "Whose",
+            "en": "—Whose pen is this? —It looks like Lily's.",
+            "zh": "—这是谁的钢笔？—它看起来像是 Lily 的。",
+            "ask": "空格后面是 pen（钢笔），要知道问的是钢笔的什么，先看回答。\nB 回答 It looks like Lily's（它看起来像是 Lily 的），说的是钢笔属于谁，所以 A 问的是“谁的”，用 whose（谁的）。\n空格在句子开头，第一个字母要大写，写成 Whose。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "whose 是“谁的”，后面直接接东西的名字。在句子开头，所以 W 大写。"
+              ],
+              [
+                "pen",
+                "钢笔",
+                "pen 是“钢笔”。Whose pen 是“谁的钢笔”，要连在一起放在最前面。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这”。变成问句，is 放到 this 前面。"
+              ],
+              [
+                "It looks like",
+                "它看起来像是",
+                "It（它）指这支钢笔。look like 是“看起来像”，It 只有一个，所以 look 加 s。"
+              ],
+              [
+                "Lily's",
+                "Lily 的",
+                "人名后面加 's，表示“某人的”。Lily's 在这里就是 Lily 的钢笔。"
+              ]
+            ],
+            "e": "不要填 Who's。Who's 是 Who is（是谁）的缩写，和 Whose 读音一样，意思不同。也不要填 Who，它是“谁”，不是“谁的”。",
+            "k": "Whose + 名词 + is this?：这是谁的……？",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "look like",
+                "phr.",
+                "看起来像"
+              ]
+            ]
+          }
         },
         {
           "id": "55",
@@ -4525,7 +4947,54 @@ window.JINAN_PAPERS.push({
               "pencil 铅笔"
             ]
           },
-          "stemZh": "这些铅笔不是我的。它们是______ (you) 铅笔。"
+          "stemZh": "这些铅笔不是我的。它们是______ (you) 铅笔。",
+          "sit": {
+            "fill": "your",
+            "en": "These pencils are not mine. They are your pencils.",
+            "zh": "这些铅笔不是我的。它们是你的铅笔。",
+            "ask": "空格后面是 pencils（铅笔），是东西的名字，前面缺的是“谁的”铅笔。\n提示词 you 是“你”，要说“你的”。\n“你的”有 your 和 yours 两个词。后面还有名词时用 your，后面没有名词时才用 yours。这里后面有 pencils，所以填 your。",
+            "parts": [
+              [
+                "These pencils",
+                "这些铅笔",
+                "these 是“这些”，说的不止一个，所以 pencil（铅笔）加 s。"
+              ],
+              [
+                "are not mine",
+                "不是我的",
+                "mine 是“我的（东西）”，这里就是我的铅笔，后面不再接名词。"
+              ],
+              [
+                "They are",
+                "它们是",
+                "They（它们）指前一句的 These pencils（这些铅笔）。"
+              ],
+              [
+                "your",
+                "你的",
+                "your 是“你的”，后面要接名词。"
+              ],
+              [
+                "pencils",
+                "铅笔#2",
+                "They（它们）说的不止一支，所以 pencil 加 s。"
+              ]
+            ],
+            "e": "不要填 yours。yours 是“你的（东西）”，后面不能再接 pencils（铅笔）。也不要直接填 you，它是“你”，不是“你的”。",
+            "k": "your + 名词；yours 后面不接名词",
+            "w": [
+              [
+                "your",
+                "pron.",
+                "你的（后面接名词）"
+              ],
+              [
+                "mine",
+                "pron.",
+                "我的（东西）"
+              ]
+            ]
+          }
         },
         {
           "id": "56",
@@ -4546,7 +5015,54 @@ window.JINAN_PAPERS.push({
               "grandparent 祖父（母）"
             ]
           },
-          "stemZh": "她想这个周末______ (visit) 她的爷爷奶奶（或外公外婆）。"
+          "stemZh": "她想这个周末______ (visit) 她的爷爷奶奶（或外公外婆）。",
+          "sit": {
+            "fill": "to visit",
+            "en": "She wants to visit her grandparents this weekend.",
+            "zh": "她想这个周末去看望她的爷爷奶奶。",
+            "ask": "空格前面是 wants（想要），后面是 her grandparents（她的爷爷奶奶），缺的是她想做的事。\n提示词 visit 在这里是“看望”，意思正好。\n整个搭配是 want to do sth.（想做某事），to 后面用动词原形，所以填 to visit。",
+            "parts": [
+              [
+                "She wants",
+                "她想",
+                "want 是“想要”。She（她）是一个人，所以后面加 s。"
+              ],
+              [
+                "to visit",
+                "去看望",
+                "visit 后面接人，是“看望”。want 后面接要做的事，用 to + 动词原形。"
+              ],
+              [
+                "her grandparents",
+                "她的爷爷奶奶",
+                "her 是“她的”。grandparents 可以指爷爷奶奶，也可以指外公外婆，说的不止一个人，所以有 s。"
+              ],
+              [
+                "this weekend",
+                "这个周末",
+                "weekend 是“周末”。前面有 this（这个），就不用再加 on 或 at。"
+              ]
+            ],
+            "e": "不要漏掉 to，只填 visit。也不要填 visits，前面已经有动词 wants（想要），s 加在 want 后面就够了。",
+            "k": "want to + 动词原形：想做某事",
+            "w": [
+              [
+                "visit",
+                "v.",
+                "看望；参观"
+              ],
+              [
+                "want to do sth.",
+                "phr.",
+                "想做某事"
+              ],
+              [
+                "grandparent",
+                "n.",
+                "爷爷或奶奶；外公或外婆"
+              ]
+            ]
+          }
         },
         {
           "id": "57",
@@ -4566,7 +5082,54 @@ window.JINAN_PAPERS.push({
               "swimming 游泳"
             ]
           },
-          "stemZh": "Tom 喜欢打篮球，______他不喜欢游泳。"
+          "stemZh": "Tom 喜欢打篮球，______他不喜欢游泳。",
+          "sit": {
+            "fill": "but",
+            "en": "Tom likes playing basketball, but he doesn't like swimming.",
+            "zh": "Tom 喜欢打篮球，但是他不喜欢游泳。",
+            "ask": "空格前后各是一句完整的话，缺的是把两句话连起来的词。\n前一句说 likes（喜欢），后一句说 doesn't like（不喜欢），意思相反，所以用 but（但是）。\nand（和）连接意思一致的两件事，放在这里不合适。but 没有变化，直接填。",
+            "parts": [
+              [
+                "Tom likes",
+                "Tom 喜欢",
+                "like 是“喜欢”。Tom 是一个人，所以后面加 s。"
+              ],
+              [
+                "playing basketball",
+                "打篮球",
+                "like doing sth. 是“喜欢做某事”，所以 play 加 ing。球类名称前面不加 the。"
+              ],
+              [
+                "but",
+                "但是",
+                "but 是“但是”，前后两句的意思相反。"
+              ],
+              [
+                "he doesn't like",
+                "他不喜欢",
+                "he（他）指 Tom。说一个人“不……”，用 doesn't + 动词原形，所以 like 不加 s。"
+              ],
+              [
+                "swimming",
+                "游泳",
+                "swim 是“游泳”。前面有 like（喜欢），所以用 -ing 形式，要双写 m 再加 ing。"
+              ]
+            ],
+            "e": "不要填 and 或 so。and（和）前后意思一致，so（所以）后面说结果，这里前后意思相反，要用 but。",
+            "k": "前后两句意思相反，用 but（但是）连接",
+            "w": [
+              [
+                "but",
+                "conj.",
+                "但是"
+              ],
+              [
+                "like doing sth.",
+                "phr.",
+                "喜欢做某事"
+              ]
+            ]
+          }
         },
         {
           "id": "58",
@@ -4586,7 +5149,54 @@ window.JINAN_PAPERS.push({
               "second 第二"
             ]
           },
-          "stemZh": "这是我妹妹。她______ (second) 岁。"
+          "stemZh": "这是我妹妹。她______ (second) 岁。",
+          "sit": {
+            "fill": "two",
+            "en": "This is my sister. She is two years old.",
+            "zh": "这是我妹妹。她两岁。",
+            "ask": "空格后面是 years old（……岁），前面缺的是数字，说明她几岁。\n提示词 second 是“第二”，说的是排在第几。说几岁要用表示多少的数字，“第二”对应的数字是 two（二）。\ntwo 大于一，后面的 years 也正好加了 s，前后对得上。",
+            "parts": [
+              [
+                "This is my sister",
+                "这是我妹妹",
+                "This is 是“这是”，用来介绍人。sister 是“姐姐”或“妹妹”，只有两岁，所以是“妹妹”。"
+              ],
+              [
+                "She is",
+                "她",
+                "She（她）指 my sister（我妹妹）。英文说几岁要用 is，中文不用说“是”。"
+              ],
+              [
+                "two",
+                "两",
+                "two 是“二”，说岁数时中文说“两岁”。说几岁，用表示多少的数字。"
+              ],
+              [
+                "years old",
+                "岁",
+                "数字 + years old 是“……岁”。two（二）大于一，所以 year（年；岁）加 s。"
+              ]
+            ],
+            "e": "不要直接填 second，它是“第二”，不能用来说几岁。也不要写成 too，它和 two 读音一样，意思是“也”。",
+            "k": "数字 + years old：……岁",
+            "w": [
+              [
+                "two",
+                "num.",
+                "二"
+              ],
+              [
+                "second",
+                "num.",
+                "第二"
+              ],
+              [
+                "years old",
+                "phr.",
+                "……岁"
+              ]
+            ]
+          }
         },
         {
           "id": "59",
@@ -4606,7 +5216,49 @@ window.JINAN_PAPERS.push({
               "every night 每天晚上"
             ]
           },
-          "stemZh": "这是______ (Peter) 最喜欢的书。他每天晚上都读它。"
+          "stemZh": "这是______ (Peter) 最喜欢的书。他每天晚上都读它。",
+          "sit": {
+            "fill": "Peter's",
+            "en": "This is Peter's favorite book. He reads it every night.",
+            "zh": "这是 Peter 最喜欢的书。他每天晚上都读它。",
+            "ask": "空格后面是 favorite book（最喜欢的书），前面缺的是“谁的”。\n提示词是人名 Peter，要说的是“Peter 最喜欢的书”。后一句的 He（他）指的就是 Peter。\n人名后面加 's，表示“某人的”，所以写成 Peter's。",
+            "parts": [
+              [
+                "This is",
+                "这是",
+                "This 是“这”，指这本书，只有一本，所以用 is（是）。"
+              ],
+              [
+                "Peter's",
+                "Peter",
+                "Peter's 是“Peter 的”。中文说“Peter 最喜欢的书”，Peter 后面的“的”省掉了，英文的 's 不能省。"
+              ],
+              [
+                "favorite book",
+                "最喜欢的书",
+                "favorite 是“最喜欢的”，放在名词 book（书）前面。"
+              ],
+              [
+                "He reads it every night",
+                "他每天晚上都读它",
+                "He（他）指 Peter，是一个人，所以 read（读）加 s。it（它）指这本书。every night 是“每天晚上”。"
+              ]
+            ],
+            "e": "常见的错有两个：直接填 Peter，没有变；漏掉 s 前面的那一撇，写成 Peters。",
+            "k": "人名 + 's + 名词：某人的……",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "every night",
+                "phr.",
+                "每天晚上"
+              ]
+            ]
+          }
         },
         {
           "id": "60",
@@ -4627,7 +5279,59 @@ window.JINAN_PAPERS.push({
               "math 数学"
             ]
           },
-          "stemZh": "我想为我的数学课买______橙色的笔记本。"
+          "stemZh": "我想为我的数学课买______橙色的笔记本。",
+          "sit": {
+            "fill": "an",
+            "en": "I want to buy an orange notebook for my math class.",
+            "zh": "我想为我的数学课买一本橙色的笔记本。",
+            "ask": "空格后面是 orange notebook（橙色的笔记本）。notebook 没有加 s，说的是一本，前面缺的是表示“一”的词，在 a 和 an 里面选。\n用哪一个，看紧跟着的那个词开头怎么读。orange（橙色的）开头读的是元音，所以用 an。\n如果没有 orange，就写 a notebook（一本笔记本），因为 notebook 开头读 n 的音，不是元音。",
+            "parts": [
+              [
+                "I want",
+                "我想",
+                "want 是“想要”。主语是 I（我），所以 want 不加 s。"
+              ],
+              [
+                "to buy",
+                "买",
+                "buy 是“买”。want to do sth. 是“想做某事”，to 后面用动词原形。"
+              ],
+              [
+                "an",
+                "一本",
+                "an 是“一（本）”。紧跟着的 orange 开头读元音，所以用 an，不用 a。"
+              ],
+              [
+                "orange notebook",
+                "橙色的笔记本",
+                "orange 在这里是“橙色的”，说明笔记本是什么颜色。notebook 是“笔记本”。"
+              ],
+              [
+                "for my math class",
+                "为我的数学课",
+                "for 是“为了”。math class 是“数学课”。"
+              ]
+            ],
+            "e": "不要填 a。不能只看 notebook（笔记本），要看空格紧跟着的词，这里是 orange，开头读元音，用 an。",
+            "k": "an + 开头读元音的词；a + 开头不读元音的词",
+            "w": [
+              [
+                "an",
+                "art.",
+                "一（个），用在开头读元音的词前面"
+              ],
+              [
+                "orange",
+                "adj.",
+                "橙色的"
+              ],
+              [
+                "notebook",
+                "n.",
+                "笔记本"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

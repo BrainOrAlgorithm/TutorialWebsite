@@ -3982,7 +3982,8 @@ window.JINAN_PAPERS.push({
               "high-speed train 高速列车；高铁",
               "set a world record 创造世界纪录"
             ]
-          }
+          },
+          "stemZh": "那比大多数高速列车都______ (fast)。"
         },
         {
           "id": "67",
@@ -4001,7 +4002,8 @@ window.JINAN_PAPERS.push({
               "unbelievable 难以置信的",
               "achievement 成就"
             ]
-          }
+          },
+          "stemZh": "这真的是______令人难以置信的成就。"
         },
         {
           "id": "68",
@@ -4020,7 +4022,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "give up 放弃"
             ]
-          }
+          },
+          "stemZh": "他们失败了很多次，______他们没有放弃。"
         },
         {
           "id": "69",
@@ -4038,7 +4041,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "break apart 解体；散架"
             ]
-          }
+          },
+          "stemZh": "有一次，他们的无人机在空中以每小时将近 300 千米的速度飞行时______ (break)。"
         },
         {
           "id": "70",
@@ -4057,7 +4061,8 @@ window.JINAN_PAPERS.push({
               "save the data 保存数据",
               "design 设计"
             ]
-          }
+          },
+          "stemZh": "他们保存了数据，并用这些数据______ (make) 下一个设计变得更好。"
         },
         {
           "id": "71",
@@ -4075,7 +4080,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "easily adv. 容易地"
             ]
-          }
+          },
+          "stemZh": "但是如果它太轻，就可能______ (easy) 坏掉。"
         },
         {
           "id": "72",
@@ -4094,7 +4100,8 @@ window.JINAN_PAPERS.push({
               "pay off 取得成功；得到回报",
               "redesign 重新设计"
             ]
-          }
+          },
+          "stemZh": "团队决定使用一些结实但是轻的______ (thing)，比如钛合金和塑料。"
         },
         {
           "id": "73",
@@ -4112,11 +4119,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "barrier n. 障碍"
             ]
-          }
+          },
+          "stemZh": "他们的故事______ (show)，年龄不是障碍。"
         },
         {
           "id": "74",
-          "stem": "They can't succeed ______ their hard work and they believe that working together helped them a lot.",
+          "stem": "They can't succeed ______ their hard work and they believe that working together helped (75) ______ (they) a lot.",
           "answer": "without",
           "accept": [
             "without"
@@ -4131,11 +4139,12 @@ window.JINAN_PAPERS.push({
               "succeed v. 成功",
               "without prep. 没有"
             ]
-          }
+          },
+          "stemZh": "______他们的努力，他们就不能成功，而且他们相信，一起合作给了（75）______ (they) 很多帮助。"
         },
         {
           "id": "75",
-          "stem": "...and they believe that working together helped ______ (they) a lot.",
+          "stem": "They can't succeed (74) ______ their hard work and they believe that working together helped ______ (they) a lot.",
           "answer": "them",
           "accept": [
             "them"
@@ -4150,7 +4159,8 @@ window.JINAN_PAPERS.push({
               "work together 携手合作",
               "help sb. a lot 对某人帮助很大"
             ]
-          }
+          },
+          "stemZh": "（74）______他们的努力，他们就不能成功，而且他们相信，一起合作给了______ (they) 很多帮助。"
         }
       ],
       "translation": [
