@@ -5725,7 +5725,41 @@ window.JINAN_PAPERS.push({
               "What’s this? 这是什么？",
               "It’s a … 它是一个……"
             ]
-          }
+          },
+          "sit": {
+            "en": "It's a guitar.",
+            "zh": "它是一把吉他。",
+            "see": "图里是一把吉他。",
+            "ask": "A 问 What's this, Han Lin?（Han Lin，这是什么？）所以 B 要说出图里东西的名字。看图可以知道是吉他。\nA 用的是 What's（What is），B 也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。A 问的 this（这个）就是图里的东西，回答时用 It（它）代替。"
+              ],
+              [
+                "a guitar",
+                "一把吉他",
+                "guitar 是“吉他”。说“一把”，前面要加 a。guitar 开头读 /g/，不是元音（字母 a、e、i、o、u 常发的那类音），所以用 a，不用 an。"
+              ]
+            ],
+            "also": [
+              [
+                "It's my guitar.",
+                "my guitar 是“我的吉他”。有了 my（我的），前面就不加 a"
+              ]
+            ],
+            "e": "不要写成 It's guitar。吉他能一把一把地数，只有一把时，前面要加 a。guitar 的拼写也容易错，g 后面有一个 u。",
+            "k": "回答这是什么：It's + a / an + 单数名词",
+            "w": [
+              [
+                "guitar",
+                "n.",
+                "吉他"
+              ]
+            ]
+          },
+          "stemZh": "A：Han Lin，这是什么？\nB：______。"
         },
         {
           "id": "57",
@@ -5751,7 +5785,51 @@ window.JINAN_PAPERS.push({
               "grade n. 年级",
               "be in Class …, Grade … 在……年级……班"
             ]
-          }
+          },
+          "sit": {
+            "en": "I'm in Class 2, Grade 7.",
+            "zh": "我在七年级 2 班。",
+            "see": "图里门口挂着一块班牌，上面写着“七年级 2 班”。",
+            "ask": "A 问 Oscar, what class are you in?（奥斯卡，你在哪个班？）所以 B 要说出自己的班级。看图可以知道是七年级 2 班。\nA 用的是 are you，B 说自己，就用 I am。",
+            "parts": [
+              [
+                "I'm in",
+                "我在",
+                "I'm 是 I am 的缩写。说“在哪个班”，班级前面用 in（在……里）。"
+              ],
+              [
+                "Class 2,",
+                "2 班",
+                "class 是“班级”。后面带数字，说的是某一个班，第一个字母 C 要大写。英文先说班，再说年级，中间用逗号隔开。"
+              ],
+              [
+                "Grade 7",
+                "七年级",
+                "grade 是“年级”。后面带数字，第一个字母 G 也要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm in Class Two, Grade Seven.",
+                "数字写成单词 Two 和 Seven，也要大写第一个字母"
+              ]
+            ],
+            "e": "不要按中文的顺序写成 I'm in Grade 7, Class 2。英文说班级时，先说小的班，再说大的年级，和中文相反。也不要漏掉 in。",
+            "k": "回答在哪个班：I'm in Class + 数字, Grade + 数字",
+            "w": [
+              [
+                "class",
+                "n.",
+                "班级"
+              ],
+              [
+                "grade",
+                "n.",
+                "年级"
+              ]
+            ]
+          },
+          "stemZh": "A：奥斯卡，你在哪个班？\nB：______。"
         },
         {
           "id": "58",
@@ -5762,7 +5840,9 @@ window.JINAN_PAPERS.push({
             "Whose fishing rods are those?",
             "Whose are these fishing rods?",
             "Whose are those fishing rods?",
-            "Whose fishing rods are they?"
+            "Whose fishing rods are they?",
+            "Whose fishing poles are these?",
+            "Whose fishing poles are those?"
           ],
           "score": 2,
           "visual": "eng7a_lx_mid_2025_q58",
@@ -5776,7 +5856,55 @@ window.JINAN_PAPERS.push({
               "fishing rod 鱼竿",
               "grandfather n. 祖父；外祖父"
             ]
-          }
+          },
+          "sit": {
+            "en": "Whose fishing rods are these?",
+            "zh": "这些是谁的鱼竿？",
+            "see": "图里有两根鱼竿。",
+            "ask": "B 回答 They are my grandfather's（它们是我爷爷的）。my grandfather's（我爷爷的）说的是东西的主人，所以 A 问的是“谁的”，用 Whose 开头。\nB 说的 They（它们）就是图里的两根鱼竿，所以 A 问的是谁的鱼竿。\nB 用的是 are，所以 A 也用 are。",
+            "parts": [
+              [
+                "Whose fishing rods",
+                "谁的鱼竿",
+                "Whose 是“谁的”，后面直接跟东西。fishing rod 是“鱼竿”，图里有两根，所以 rod 后面加 s。"
+              ],
+              [
+                "are",
+                "是",
+                "fishing rods 是复数，所以用 are，不用 is。"
+              ],
+              [
+                "these",
+                "这些",
+                "these 是“这些”，是 this（这个）的复数。鱼竿有两根，要用 these。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose fishing rods are those?",
+                "those 是“那些”，说离得远一点的东西"
+              ],
+              [
+                "Whose are these fishing rods?",
+                "意思是“这些鱼竿是谁的？”"
+              ]
+            ],
+            "e": "不要写成 Whose fishing rod is this? 图里有两根鱼竿，B 也说 They are（它们是），所以名词要加 s，后面用 are these。也不要把 Whose（谁的）写成 Who's（谁是）。",
+            "k": "问东西是谁的：Whose + 复数名词 + are these?",
+            "w": [
+              [
+                "whose",
+                "adj. & pron.",
+                "谁的"
+              ],
+              [
+                "fishing rod",
+                "n.",
+                "鱼竿"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它们是我爷爷的。"
         },
         {
           "id": "59",
@@ -5789,7 +5917,9 @@ window.JINAN_PAPERS.push({
             "He plays tennis.",
             "He plays tennis on weekends.",
             "Peter often plays tennis.",
-            "Peter often plays tennis on weekends."
+            "Peter often plays tennis on weekends.",
+            "Peter plays tennis.",
+            "Peter plays tennis on weekends."
           ],
           "score": 2,
           "visual": "eng7a_lx_mid_2025_q59",
@@ -5803,7 +5933,60 @@ window.JINAN_PAPERS.push({
               "often adv. 经常",
               "on weekends 在周末"
             ]
-          }
+          },
+          "sit": {
+            "en": "He often plays tennis.",
+            "zh": "他经常打网球。",
+            "see": "图里一个男孩正在挥球拍。球拍的头很大，连着手柄的地方分成两叉，是网球拍。旁边那一小块灰色的东西印得不清楚，看球拍来判断就行。",
+            "ask": "A 问 What does Peter often do on weekends?（彼得周末经常做什么？）所以 B 要说他做的事。看图可以知道是打网球。\noften（经常）和 does 都说明是平时常做的事，所以 B 用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Peter（彼得）。"
+              ],
+              [
+                "often",
+                "经常",
+                "often 是“经常”，放在动词 plays（打）前面。"
+              ],
+              [
+                "plays",
+                "打",
+                "play 后面接球类，是“打；踢”。主语 He 只有一个人，所以动词后面要加 s，写成 plays。"
+              ],
+              [
+                "tennis",
+                "网球",
+                "tennis 是“网球”。play 后面接球类时，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He often plays tennis on weekends.",
+                "加上了时间 on weekends（在周末）"
+              ],
+              [
+                "Peter often plays tennis.",
+                "不用 He，直接写 Peter（彼得）"
+              ]
+            ],
+            "e": "不要写成 He often play tennis。主语 He 只有一个人，play 后面要加 s。也不要写成 plays the tennis。play 后面接球类时不加 the，接乐器时才加 the。",
+            "k": "回答某人经常做什么：He / She + often + 动词加 s 或 es + 其他",
+            "w": [
+              [
+                "play tennis",
+                "phr.",
+                "打网球"
+              ],
+              [
+                "on weekends",
+                "phr.",
+                "在周末"
+              ]
+            ]
+          },
+          "stemZh": "A：彼得周末经常做什么？\nB：______。"
         },
         {
           "id": "60",
@@ -5828,7 +6011,60 @@ window.JINAN_PAPERS.push({
               "sports field 运动场",
               "behind prep. 在……后面"
             ]
-          }
+          },
+          "sit": {
+            "en": "Is there a gym in your school?",
+            "zh": "你们学校有体育馆吗？",
+            "see": "图里是一张学校平面图。最下面是学校大门。左边下面是教学楼，上面是操场；右边下面是艺术馆，上面是体育馆。",
+            "ask": "B 回答 Yes, there is（是的，有）。用 there is 回答，说明 A 用 Is there 开头，问“有没有”。\nB 又说 It's behind the art hall, near the sports field（它在艺术馆后面，靠近操场）。看图，从学校大门往里看，在艺术馆后面、又靠近操场的是体育馆，所以 It（它）指体育馆。\n问的是学校现在的情况，用一般现在时，所以用 is。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“某处有……”。变成问句时，is 放到 there 前面。B 用 there is 回答，所以这里用 is，不用 are。"
+              ],
+              [
+                "a gym",
+                "体育馆",
+                "gym 是“体育馆”。问有没有一座体育馆，前面加 a。"
+              ],
+              [
+                "in your school",
+                "你们学校",
+                "your 是“你们的；你的”。in your school 是“在你们学校里”。"
+              ]
+            ],
+            "also": [
+              [
+                "Is there a gym at your school?",
+                "at your school 也是“在你们学校”"
+              ],
+              [
+                "Is there a gym in the school?",
+                "in the school 是“在这所学校里”"
+              ]
+            ],
+            "e": "不要写成 Where is the gym? B 先回答的是 Yes（是的），所以 A 问的是“有没有”，不是“在哪里”。也不要写成 There is a gym in your school?，变成问句时，Is 要放到 there 前面。",
+            "k": "问某处有没有某物：Is there a + 单数名词 + in + 地点?",
+            "w": [
+              [
+                "gym",
+                "n.",
+                "体育馆"
+              ],
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "near",
+                "prep.",
+                "靠近；在……附近"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，有。它在艺术馆后面，靠近操场。"
         }
       ],
       "handout": {

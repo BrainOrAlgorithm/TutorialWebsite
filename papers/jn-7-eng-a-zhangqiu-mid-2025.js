@@ -1429,9 +1429,7 @@ window.JINAN_PAPERS.push({
             "They are three bottles.",
             "They're three bottles.",
             "They are glass bottles.",
-            "They're glass bottles.",
-            "They are water bottles.",
-            "They're water bottles."
+            "They're glass bottles."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · What are these? 复数应答句型",

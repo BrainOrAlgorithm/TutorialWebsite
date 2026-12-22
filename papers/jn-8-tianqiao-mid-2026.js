@@ -157,7 +157,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "学校为什么改变了旅行活动？",
           "optionsZh": {
-            "A": "科技馆太远了。",
+            "A": "科学博物馆太远了。",
             "B": "4D 电影不开放。",
             "C": "学生们更喜欢历史博物馆。",
             "D": "机器人展因维修而关闭。"
@@ -300,7 +300,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We are going to have a school trip to the city science museum on Saturday, May 13th.",
-          "zh": "5 月 13 日星期六，我们将去市科技馆进行一次学校旅行。",
+          "zh": "5 月 13 日星期六，我们将去市科学博物馆进行一次学校旅行。",
           "words": [
             {
               "w": "be going to",
@@ -939,7 +939,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Huang found this more fun than staying at home.",
-          "zh": "Huang 觉得这比待在家里有趣多了。",
+          "zh": "Huang 觉得这比待在家里更有趣。",
           "words": [
             {
               "w": "find",
@@ -991,7 +991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He was good at doing business and sold four photos for 58 yuan instead of 60 yuan!",
-          "zh": "他很会做生意，四张照片只卖 58 元，而不是 60 元！",
+          "zh": "他很会做生意，四张照片卖了 58 元，而不是 60 元！",
           "words": [
             {
               "w": "be good at",
@@ -1290,7 +1290,7 @@ window.JINAN_PAPERS.push({
             "A": "一些彩纸和剪刀。",
             "B": "那副蓝色的洗碗手套。",
             "C": "关于家务的趣事。",
-            "D": "孩子们的名字和各项家务。"
+            "D": "孩子们的名字和不同的家务。"
           }
         },
         {
@@ -1487,7 +1487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Hazel, Jono and Charlie disliked doing chores (家务活).",
-          "zh": "Hazel、Jono 和 Charlie 不喜欢做家务活。",
+          "zh": "Hazel、Jono 和 Charlie 以前不喜欢做家务活。",
           "words": [
             {
               "w": "dislike",
@@ -1531,7 +1531,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She wrote different chores and children's names on the paper.",
-          "zh": "她在纸上写下了各项家务和孩子们的名字。",
+          "zh": "她在纸上写下了不同的家务和孩子们的名字。",
           "words": [
             {
               "w": "different",
@@ -1577,7 +1577,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every week, the children turn the wheel and do the jobs next to their names.",
-          "zh": "每周孩子们都转动转盘，然后去做自己名字旁边的那项家务。",
+          "zh": "每周孩子们都转动转盘，然后去做自己名字旁边的家务。",
           "words": [
             {
               "w": "turn",
@@ -1725,7 +1725,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They thank their mum for her great idea.",
-          "zh": "他们感谢妈妈想出了这个好主意。",
+          "zh": "他们感谢妈妈想出了这个很棒的主意。",
           "words": [
             {
               "w": "thank sb. for sth.",
@@ -2002,7 +2002,7 @@ window.JINAN_PAPERS.push({
             "A": "年长的蜜蜂滚球更积极。",
             "B": "蜜蜂比猴子聪明。",
             "C": "年轻的蜜蜂喜欢尝试新事物。",
-            "D": "科学家认为所有昆虫都会飞。"
+            "D": "科学家曾经认为所有昆虫都会飞。"
           }
         },
         {
@@ -2209,7 +2209,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Few expected that tiny insects like bees could also have playful moments.",
-          "zh": "几乎没有人料到，像蜜蜂这样的小昆虫也会有爱玩的时候。",
+          "zh": "几乎没有人料到，像蜜蜂这样微小的昆虫也会有爱玩的时候。",
           "words": [
             {
               "w": "few",
@@ -2368,7 +2368,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They could fly straight to get sweet food, or play with colorful wooden balls first and then get their treats.",
-          "zh": "它们可以直接飞过去吃甜食，也可以先玩一会儿彩色木球，然后再去享用美食。",
+          "zh": "它们可以直接飞过去吃甜食，也可以先玩彩色木球，然后再去享用那份美食。",
           "words": [
             {
               "w": "straight",
@@ -2550,7 +2550,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Most painters learn it from famous teachers.",
-          "zh": "大多数画家是跟着学的。"
+          "zh": "大多数画家是跟着著名的老师学习它的。"
         },
         {
           "key": "E",
@@ -2985,7 +2985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They help people feel peaceful and get close to nature.",
-          "zh": "它们让人们感到内心平静，亲近自然。",
+          "zh": "它们帮助人们感到内心平静，亲近自然。",
           "words": [
             {
               "w": "peaceful",
@@ -3002,7 +3002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You can enjoy such great works in many city museums.",
-          "zh": "在许多城市的博物馆里，你都能欣赏到这样的杰作。",
+          "zh": "在许多城市博物馆里，你都能欣赏到这样的杰作。",
           "words": [
             {
               "w": "enjoy",
@@ -3355,7 +3355,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Anna: Gourd (葫芦) festival? Sounds fun. [[47|Where was the festival?]]",
-          "zh": "Anna：葫芦节？听起来很有趣。节日在哪里举办的？",
+          "zh": "Anna：葫芦节？听起来很有趣。那个节日是在哪里举办的？",
           "words": [
             {
               "w": "sound",
@@ -3648,7 +3648,7 @@ window.JINAN_PAPERS.push({
               "journey n. 旅程"
             ]
           },
-          "stemZh": "第 54 空：我们告诉爷爷在车站和我们会合，可是在我们______之后，他和奶奶却不在那儿。",
+          "stemZh": "第 54 空：我们告诉爷爷在车站和我们会合，可是我们______之后，他和奶奶却不在那儿。",
           "optionsZh": {
             "A": "行动；行为",
             "B": "到达；到来",
@@ -3772,7 +3772,7 @@ window.JINAN_PAPERS.push({
               "list v. 列出"
             ]
           },
-          "stemZh": "第 57 空：______我的记性很好，我每晚睡觉前都会把第二天要带到学校的东西列出来。",
+          "stemZh": "第 57 空：______我的记忆力很好，我睡觉前都会把第二天要带到学校的东西列出来。",
           "optionsZh": {
             "A": "因为（连词）；为了",
             "B": "尽管；虽然",
@@ -4064,7 +4064,7 @@ window.JINAN_PAPERS.push({
               "physical exercise 体育锻炼"
             ]
           },
-          "stemZh": "第 64 空：他们喜欢跳舞，所以我在隔壁街区找了一家______。",
+          "stemZh": "第 64 空：他们喜欢跳舞，所以我在隔壁街区找到了一家______。",
           "optionsZh": {
             "A": "市场",
             "B": "图书馆",
@@ -4147,7 +4147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "My grandfather is 72 and last month my grandmother celebrated her 70th birthday.",
-          "zh": "我爷爷 72 岁了，上个月我奶奶刚过了 70 岁生日。",
+          "zh": "我爷爷 72 岁了，上个月我奶奶庆祝了 70 岁生日。",
           "words": [
             {
               "w": "celebrate",
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They knew we were having dinner together [[55|but]] they forgot about the meeting place.",
-          "zh": "他们知道我们要一起吃晚饭，但是忘了碰面的地点。",
+          "zh": "他们知道我们要一起吃晚饭，但是他们忘了碰面的地点。",
           "words": [
             {
               "w": "forget about",
@@ -4337,7 +4337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[57|Although]] my memory is good, I list things to bring to school the next day before I go to bed.",
-          "zh": "尽管我的记性很好，但我每晚睡觉前都会把第二天要带到学校的东西列出来。",
+          "zh": "尽管我的记忆力很好，但我睡觉前都会把第二天要带到学校的东西列出来。",
           "words": [
             {
               "w": "although",
@@ -4400,7 +4400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I talked with the school nurse and [[61|hoped]] she could give me some advice to help my grandparents.",
-          "zh": "我和学校的护士谈了谈，希望她能给我一些帮助爷爷奶奶的建议。",
+          "zh": "我和学校的护士谈了谈，并且希望她能给我一些帮助爷爷奶奶的建议。",
           "words": [
             {
               "w": "nurse",
@@ -4512,7 +4512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They love dancing, so I found a [[64|club]] in the next block.",
-          "zh": "他们喜欢跳舞，所以我在隔壁街区找了一家俱乐部。",
+          "zh": "他们喜欢跳舞，所以我在隔壁街区找到了一家俱乐部。",
           "words": [
             {
               "w": "club",
@@ -4610,7 +4610,8 @@ window.JINAN_PAPERS.push({
               "experience n. 经历",
               "take part in 参加"
             ]
-          }
+          },
+          "stemZh": "第 66 空：对所有参加这次活动的同学来说，这是______难忘的经历。"
         },
         {
           "id": "67",
@@ -4629,7 +4630,8 @@ window.JINAN_PAPERS.push({
               "early in the morning 一大早",
               "neighborhood n. 街区；社区"
             ]
-          }
+          },
+          "stemZh": "第 67 空：我们______一大早在校门口集合，然后一起步行去了附近的社区。"
         },
         {
           "id": "68",
@@ -4649,7 +4651,8 @@ window.JINAN_PAPERS.push({
               "keep sb. doing sth. 让某人一直做某事",
               "as a team 作为一个团队"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我们的班主任笑了笑，决定______ (keep) 我们一直以团队的方式合作。"
         },
         {
           "id": "69",
@@ -4668,7 +4671,8 @@ window.JINAN_PAPERS.push({
               "leave ... behind 把……落下",
               "nobody pron. 没有人"
             ]
-          }
+          },
+          "stemZh": "第 69 空：谁都不应该把别人______ (leave) 在后面。"
         },
         {
           "id": "70",
@@ -4687,7 +4691,8 @@ window.JINAN_PAPERS.push({
               "easily adv. 容易地",
               "finish v. 完成"
             ]
-          }
+          },
+          "stemZh": "第 70 空：我们甚至觉得能______ (easy) 完成打扫。"
         },
         {
           "id": "71",
@@ -4706,7 +4711,8 @@ window.JINAN_PAPERS.push({
               "praise v. 表扬",
               "stop to do sth. 停下来去做某事"
             ]
-          }
+          },
+          "stemZh": "第 71 空：一位老人停下来表扬______ (we)。"
         },
         {
           "id": "72",
@@ -4725,7 +4731,8 @@ window.JINAN_PAPERS.push({
               "tidy adj. 整洁的",
               "much + 比较级 ……得多"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他说我们的花园看起来比以前______ (tidy) 多了。"
         },
         {
           "id": "73",
@@ -4744,7 +4751,8 @@ window.JINAN_PAPERS.push({
               "rule n. 规则",
               "board n. 牌子"
             ]
-          }
+          },
+          "stemZh": "第 73 空：离开之前，我们为花园______ (make) 一块小小的规则牌。"
         },
         {
           "id": "74",
@@ -4764,7 +4772,8 @@ window.JINAN_PAPERS.push({
               "effort n. 努力",
               "whole adj. 整个的"
             ]
-          }
+          },
+          "stemZh": "第 74 空：这次活动让我明白，小小的努力也能给整个社区带来巨大的______ (happy)。"
         },
         {
           "id": "75",
@@ -4786,7 +4795,8 @@ window.JINAN_PAPERS.push({
               "similar adj. 类似的",
               "importance n. 重要性"
             ]
-          }
+          },
+          "stemZh": "第 75 空：我希望我们学校多举办类似的活动，______它们让我们懂得团队合作的重要性。"
         }
       ],
       "handout": {
@@ -5299,7 +5309,8 @@ window.JINAN_PAPERS.push({
                 "总是"
               ]
             ]
-          }
+          },
+          "stemZh": "Tom 总是起床比我更早。"
         },
         {
           "id": "78",
@@ -5533,7 +5544,8 @@ window.JINAN_PAPERS.push({
                 "比"
               ]
             ]
-          }
+          },
+          "stemZh": "Emma 的头发比 Ella 的要更短。"
         },
         {
           "id": "81",
@@ -5760,7 +5772,8 @@ window.JINAN_PAPERS.push({
                 "和……一样……"
               ]
             ]
-          }
+          },
+          "stemZh": "我和 Linda 一样努力。"
         },
         {
           "id": "84",
@@ -6031,7 +6044,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "both",
-              "pos": "adv.",
+              "pos": "pron.",
               "zh": "两者都"
             },
             {

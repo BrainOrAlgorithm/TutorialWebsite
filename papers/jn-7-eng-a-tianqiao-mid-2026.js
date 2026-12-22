@@ -3582,9 +3582,7 @@ window.JINAN_PAPERS.push({
             "How do I spell your name?",
             "How do I spell your name",
             "How can I spell your name?",
-            "How can I spell your name",
-            "How can you spell your name?",
-            "How can you spell your name"
+            "How can I spell your name"
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 询问拼写的特殊疑问句（How do you spell ...?）",
@@ -3652,9 +3650,7 @@ window.JINAN_PAPERS.push({
             "I can't find my glasses.",
             "I can't find my glasses",
             "I cannot find my glasses.",
-            "I cannot find my glasses",
-            "I can't find my pair of glasses.",
-            "I cannot find my pair of glasses."
+            "I cannot find my glasses"
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 情态动词否定式 can't find 与复数名词 glasses",

@@ -2094,8 +2094,6 @@ window.JINAN_PAPERS.push({
             "I visited the food factory.",
             "I visited a food factory last weekend.",
             "I visited the food factory last weekend.",
-            "I went to a factory.",
-            "I went to the factory.",
             "I went to a factory last weekend."
           ],
           "score": 2,

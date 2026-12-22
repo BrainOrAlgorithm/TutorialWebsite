@@ -473,7 +473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Nature Park: Collect autumn leaves, watch different plants, have outdoor nature classes.",
-          "zh": "Nature Park（自然公园）：收集秋天的落叶，观察各种各样的植物，上户外自然课。",
+          "zh": "Nature Park（自然公园）：收集秋天的树叶，观察各种各样的植物，上户外自然课。",
           "words": [
             {
               "w": "collect",
@@ -569,7 +569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Front seats (Row 1 & Row 2): Best view, but the bright stage lights will hurt your eyes.",
-          "zh": "前排座位（第 1、2 排）：视野最好，但明亮的舞台灯光会刺伤你的眼睛。",
+          "zh": "前排座位（第 1、2 排）：视野最好，但明亮的舞台灯光会伤到你的眼睛。",
           "words": [
             {
               "w": "front",
@@ -1128,7 +1128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The kid who lied may be the one that broke the flowers.",
-          "zh": "说谎的那个孩子可能就是弄坏花的人。",
+          "zh": "说谎的那个孩子可能就是折坏花的人。",
           "words": [
             {
               "w": "lie",
@@ -1224,7 +1224,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With love and wisdom, he taught everyone in his family a meaningful lesson about love.",
-          "zh": "凭借爱与智慧，他给家里的每个人上了一堂关于爱的、意义深刻的课。",
+          "zh": "凭借爱与智慧，他给家里的每个人上了一堂关于爱的、有意义的课。",
           "words": [
             {
               "w": "wisdom",
@@ -1501,7 +1501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Spring and Autumn Holidays for Students",
-          "zh": "中小学生的春假与秋假",
+          "zh": "学生的春假与秋假",
           "words": [
             {
               "w": "holiday",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "②The two short breaks usually come in spring and autumn, when the weather is pleasant for outdoor activities.",
-          "zh": "② 这两个短假期通常安排在春季和秋季，那时的天气很适合开展户外活动。",
+          "zh": "② 这两个短假期通常安排在春季和秋季，那时天气宜人，适合开展户外活动。",
           "words": [
             {
               "w": "break",
@@ -1683,7 +1683,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With holidays at different times, parents can spend happy time with their children without sitting in heavy traffic for too long or going to places with too many people during long vacations.",
-          "zh": "由于假期错开在不同的时间，父母可以和孩子共度快乐时光，而不必在长假期间长时间堵在车流中，或者去人太多的地方。",
+          "zh": "由于假期错开在不同的时间，父母可以和孩子共度快乐时光，而不必在长假期间堵在车流中太久，或者去人太多的地方。",
           "words": [
             {
               "w": "spend time with sb.",
@@ -1754,7 +1754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The biggest problem is childcare for working parents, many of whom have no time to look after their kids during the breaks.",
-          "zh": "最大的问题是上班族父母的孩子由谁照看——他们中的许多人在假期里没有时间照顾孩子。",
+          "zh": "最大的问题是上班族父母的孩子由谁照看——这些父母中的许多人在假期里没有时间照顾孩子。",
           "words": [
             {
               "w": "childcare",
@@ -1825,7 +1825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "⑤All in all, spring and autumn holidays are a meaningful step in education reform (改革).",
-          "zh": "⑤ 总而言之，春秋假是教育改革中意义重大的一步。",
+          "zh": "⑤ 总而言之，春秋假是教育改革中有意义的一步。",
           "words": [
             {
               "w": "all in all",
@@ -2335,7 +2335,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "According to the University of California, most cattle weigh between 450 and 650 kilograms, and some can weigh over 800 kilograms.",
-          "zh": "据加利福尼亚大学的资料，大多数牛的体重在 450 到 650 千克之间，有些甚至能超过 800 千克。",
+          "zh": "据加利福尼亚大学的资料，大多数牛的体重在 450 到 650 千克之间，有些能超过 800 千克。",
           "words": [
             {
               "w": "according to",
@@ -2369,7 +2369,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "How cattle carry their weight is important.",
-          "zh": "牛怎样承载自己的体重是很关键的。",
+          "zh": "牛怎样承载自己的体重很重要。",
           "words": [
             {
               "w": "carry",
@@ -2696,7 +2696,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "They advise people to share it and eat small pieces.",
-          "zh": "他们建议人们分着吃，而且只吃小块。"
+          "zh": "他们建议人们分着吃，并且吃小块的。"
         },
         {
           "key": "F",
@@ -3149,7 +3149,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|They advise people to share it and eat small pieces.]]",
-          "zh": "他们建议人们分着吃，每次只吃一小块。",
+          "zh": "他们建议人们分着吃，并且吃小块的。",
           "words": [
             {
               "w": "advise sb. to do sth.",
@@ -3424,7 +3424,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "而且他们取得了进步。",
             "B": "但他们尽力了。",
-            "C": "而且他们不会一起演奏了。",
+            "C": "而且他们不会一起演奏。",
             "D": "但他们不敢相信那件事。"
           }
         }
@@ -3651,7 +3651,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jenny: Then are you ready to go home now?",
-          "zh": "Jenny：那你现在准备回家吗？",
+          "zh": "Jenny：那你现在准备好回家了吗？",
           "words": [
             {
               "w": "be ready to do sth.",
@@ -4393,7 +4393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A thin weak vine (藤蔓) started to climb and get close to it.",
-          "zh": "一根细弱的藤蔓开始向上攀爬，慢慢靠近了它。",
+          "zh": "一根细弱的藤蔓开始向上攀爬，并向它靠近。",
           "words": [
             {
               "w": "thin",
@@ -4464,7 +4464,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It would stop the tree [[53|growing]] taller.",
-          "zh": "它会阻碍大树长得更高。",
+          "zh": "它会阻止大树长得更高。",
           "words": [
             {
               "w": "stop sb./sth. (from) doing",
@@ -4520,7 +4520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As years passed, passers-by all questioned the tree's choice [[55|though]] the vine didn't hurt it until now.",
-          "zh": "随着岁月流逝，尽管藤蔓直到现在都没有伤害过大树，路人们还是都质疑大树的选择。",
+          "zh": "随着岁月流逝，路人们都质疑大树的选择，尽管藤蔓直到现在都没有伤害过它。",
           "words": [
             {
               "w": "pass",
@@ -4667,7 +4667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "No one understood [[60|why]] it did not fall in the storm when many stronger trees did.",
-          "zh": "没有人明白，为什么许多更强壮的树都倒下了，它却没有在暴风雪中倒下。",
+          "zh": "没有人明白，当许多更强壮的树都倒下时，它为什么没有在暴风雪中倒下。",
           "words": [
             {
               "w": "understand",
@@ -4837,7 +4837,8 @@ window.JINAN_PAPERS.push({
               "anyone pron. 任何人",
               "history n. 历史"
             ]
-          }
+          },
+          "stemZh": "______知道我的历史书在哪里吗？"
         },
         {
           "id": "67",
@@ -4857,7 +4858,8 @@ window.JINAN_PAPERS.push({
               "have a fantastic time 玩得很开心",
               "fresh air 新鲜空气"
             ]
-          }
+          },
+          "stemZh": "我们在泰山度过了一段______的时光，还享受了新鲜的空气。"
         },
         {
           "id": "68",
@@ -4877,7 +4879,8 @@ window.JINAN_PAPERS.push({
               "play n. 戏剧",
               "art festival 艺术节"
             ]
-          }
+          },
+          "stemZh": "上周，学生们在学校艺术节上______了一个短剧。"
         },
         {
           "id": "69",
@@ -4897,7 +4900,8 @@ window.JINAN_PAPERS.push({
               "each other 互相",
               "be like 像……"
             ]
-          }
+          },
+          "stemZh": "我们的______就像一个大家庭，大家都互相帮助。"
         },
         {
           "id": "70",
@@ -4917,7 +4921,8 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的",
               "funny adj. 有趣的"
             ]
-          }
+          },
+          "stemZh": "他很文静，但当你了解他以后，他______非常风趣。"
         }
       ],
       "handout": {
@@ -4973,7 +4978,8 @@ window.JINAN_PAPERS.push({
               "arrival n. 到达",
               "be surprised to do 惊讶地做"
             ]
-          }
+          },
+          "stemZh": "第 71 空：我们______ (arrive) 之后，惊讶地发现公园如此美丽。"
         },
         {
           "id": "72",
@@ -4993,7 +4999,8 @@ window.JINAN_PAPERS.push({
               "smell v. 闻到",
               "fresh adj. 清新的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：空气凉爽而干净，我们______ (probable) 能闻到新鲜青草的气味。"
         },
         {
           "id": "73",
@@ -5012,7 +5019,8 @@ window.JINAN_PAPERS.push({
               "rose n. 玫瑰",
               "see sth. doing 看到……正在……"
             ]
-          }
+          },
+          "stemZh": "第 73 空：我们看到一些______ (rose) 在风中摇曳。"
         },
         {
           "id": "74",
@@ -5031,7 +5039,8 @@ window.JINAN_PAPERS.push({
               "peaceful adj. 宁静的",
               "not just 不只是"
             ]
-          }
+          },
+          "stemZh": "第 74 空：公园很宁静，______我们来这里并不只是为了欣赏它。"
         },
         {
           "id": "75",
@@ -5050,7 +5059,8 @@ window.JINAN_PAPERS.push({
               "help (to) do 帮忙做",
               "meaningful adj. 有意义的"
             ]
-          }
+          },
+          "stemZh": "第 75 空：为了让这次旅行有意义，我们去那里______ (help) 清扫公园。"
         },
         {
           "id": "76",
@@ -5069,7 +5079,8 @@ window.JINAN_PAPERS.push({
               "nod one's head 点头",
               "rhythm n. 节奏"
             ]
-          }
+          },
+          "stemZh": "第 76 空：我的朋友 Tom 随着节奏开心地______ (nod) 头。"
         },
         {
           "id": "77",
@@ -5088,7 +5099,8 @@ window.JINAN_PAPERS.push({
               "butterfly n. 蝴蝶",
               "suddenly adv. 突然"
             ]
-          }
+          },
+          "stemZh": "第 77 空：突然，他说：“看！那边有一只蝴蝶______ (fly)。”"
         },
         {
           "id": "78",
@@ -5108,7 +5120,8 @@ window.JINAN_PAPERS.push({
               "excitedly adv. 兴奋地",
               "lovely adj. 美好的"
             ]
-          }
+          },
+          "stemZh": "第 78 空：我转向 Tom，兴奋地说：“真美好啊！我们今天______ (we) 玩得真开心。”"
         },
         {
           "id": "79",
@@ -5127,7 +5140,8 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "much + 比较级 ……得多"
             ]
-          }
+          },
+          "stemZh": "第 79 空：我注意到公园看起来比以前______ (clean) 多了。"
         },
         {
           "id": "80",
@@ -5147,7 +5161,8 @@ window.JINAN_PAPERS.push({
               "experience n. 经历",
               "joy n. 快乐"
             ]
-          }
+          },
+          "stemZh": "第 80 空：这次美好的经历______ (remind) 我们：齐心协力能带来快乐，爱护大自然也很重要。"
         }
       ],
       "handout": {
@@ -5266,7 +5281,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The air was cool and clean, and we could [[72|probably]] smell the fresh grass.",
-          "zh": "空气凉爽而清新，我们大概都能闻到青草的清香。",
+          "zh": "空气凉爽而干净，我们大概能闻到新鲜青草的气味。",
           "words": [
             {
               "w": "probably",
@@ -6208,7 +6223,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The next day, I watched his grandpa play Chinese chess with his dad.",
-          "zh": "第二天，我看李华的爷爷和他爸爸下中国象棋。",
+          "zh": "第二天，我看李华的爷爷和爸爸下中国象棋。",
           "words": [
             {
               "w": "the next day",
@@ -6230,7 +6245,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then his mum taught us how to make mooncakes.",
-          "zh": "接着，他妈妈教我们做月饼。",
+          "zh": "接着，他妈妈教我们怎样做月饼。",
           "words": [
             {
               "w": "teach sb. how to do sth.",
@@ -6320,7 +6335,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Now I'm looking at our photos and writing my diary.",
-          "zh": "此刻，我正看着我们的合影写日记。",
+          "zh": "此刻，我正看着我们的照片写日记。",
           "words": [
             {
               "w": "photo",
@@ -6382,7 +6397,7 @@ window.JINAN_PAPERS.push({
               "quote": "The next day, I watched his grandpa play Chinese chess with his dad."
             },
             {
-              "point": "图④：李华妈妈教我们做月饼",
+              "point": "图④：李华妈妈教我们怎样做月饼",
               "quote": "Then his mum taught us how to make mooncakes."
             },
             {
@@ -6398,7 +6413,7 @@ window.JINAN_PAPERS.push({
               "quote": "When I left, Li Hua's family saw me off at the door."
             },
             {
-              "point": "图⑧：此刻看着合影写日记",
+              "point": "图⑧：此刻看着照片写日记",
               "quote": "Now I'm looking at our photos and writing my diary."
             },
             {
@@ -6594,7 +6609,7 @@ window.JINAN_PAPERS.push({
             "zh": "观看某人做某事",
             "note": "watch sb. doing sth. 看某人正在做某事",
             "inEssay": "I watched his grandpa play Chinese chess with his dad",
-            "inEssayZh": "我看李华的爷爷和他爸爸下中国象棋"
+            "inEssayZh": "我看李华的爷爷和爸爸下中国象棋"
           },
           {
             "w": "Chinese chess",
@@ -6610,7 +6625,7 @@ window.JINAN_PAPERS.push({
             "zh": "教某人怎样做某事",
             "note": "teach 的过去式 taught",
             "inEssay": "his mum taught us how to make mooncakes",
-            "inEssayZh": "他妈妈教我们做月饼"
+            "inEssayZh": "他妈妈教我们怎样做月饼"
           },
           {
             "w": "mooncake",
@@ -6689,13 +6704,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "The next day, I watched his grandpa play Chinese chess with his dad.",
-            "zh": "第二天，我看李华的爷爷和他爸爸下中国象棋。",
+            "zh": "第二天，我看李华的爷爷和爸爸下中国象棋。",
             "pattern": "I watched sb. do sth.（看某人做某事）",
             "note": "看图作文里“我在一旁看”的情景就用它。迁移：I watched my grandpa practise Tai Chi in the park."
           },
           {
             "en": "Then his mum taught us how to make mooncakes.",
-            "zh": "接着，他妈妈教我们做月饼。",
+            "zh": "接着，他妈妈教我们怎样做月饼。",
             "pattern": "sb. taught us how to do sth.",
             "note": "写学习传统习俗、手艺最常用。迁移：My grandma taught me how to make dumplings during the Spring Festival."
           },

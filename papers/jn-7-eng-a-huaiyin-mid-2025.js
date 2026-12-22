@@ -4658,7 +4658,36 @@ window.JINAN_PAPERS.push({
               "piano n. 钢琴",
               "What's this? 这是什么？"
             ]
-          }
+          },
+          "sit": {
+            "en": "It's a piano.",
+            "zh": "它是一架钢琴。",
+            "see": "图里是一架木头颜色的钢琴，前面放着一张凳子。",
+            "ask": "A 问 What's this?（这是什么？）所以 B 要说出图里东西的名字。看图可以知道是钢琴。\nA 用的是 What's（What is），B 也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。A 问的 this（这个）就是图里的东西，回答时用 It（它）代替。"
+              ],
+              [
+                "a piano",
+                "一架钢琴",
+                "piano 是“钢琴”。说“一架”，前面要加 a。piano 开头读 /p/，不是元音（字母 a、e、i、o、u 常发的那类音），所以用 a，不用 an。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 It's piano。钢琴能一架一架地数，只有一架时，前面要加 a。也不要写成 Its a piano，Its 是“它的”，It's 才是“它是”。",
+            "k": "回答这是什么：It's + a / an + 单数名词",
+            "w": [
+              [
+                "piano",
+                "n.",
+                "钢琴"
+              ]
+            ]
+          },
+          "stemZh": "A：这是什么？\nB：______。"
         },
         {
           "id": "54",
@@ -4677,7 +4706,10 @@ window.JINAN_PAPERS.push({
             "What's your favourite Chinese food?",
             "What is your favorite Chinese food?",
             "What is your favourite Chinese food?",
-            "What Chinese food do you like best?"
+            "What Chinese food do you like best?",
+            "What's your favorite dish?",
+            "What's your favourite dish?",
+            "What dish do you like best?"
           ],
           "score": 2,
           "visual": "eng7a_hy_mid_2025_q54",
@@ -4691,7 +4723,50 @@ window.JINAN_PAPERS.push({
               "roast duck 烤鸭",
               "like … best 最喜欢……"
             ]
-          }
+          },
+          "sit": {
+            "en": "What's your favorite food?",
+            "zh": "你最喜欢的食物是什么？",
+            "see": "图里有一盘切好的北京烤鸭，旁边放着薄饼、葱丝、黄瓜条和酱。",
+            "ask": "B 回答 I like Beijing roast duck best（我最喜欢北京烤鸭）。like … best 是“最喜欢……”，所以 A 问的是“最喜欢什么”。\n北京烤鸭是吃的东西，所以 A 问的是最喜欢的食物。\nB 用的是 like（喜欢）的原形，说的是平时的喜好，A 用一般现在时，写 is。",
+            "parts": [
+              [
+                "What's",
+                "是什么",
+                "What's 是 What is 的缩写。问“是什么”，用 What（什么）开头。"
+              ],
+              [
+                "your favorite food",
+                "你最喜欢的食物",
+                "favorite 是“最喜欢的”，也可以写成 favourite。food 是“食物”。B 说的是 I（我），A 问对方，所以用 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "What food do you like best?",
+                "用 like … best（最喜欢）来问，和 B 的话对得上"
+              ],
+              [
+                "What's your favourite Chinese food?",
+                "多了 Chinese（中国的），问的是最喜欢的中国食物"
+              ]
+            ],
+            "e": "不要写成 What's you favorite food? “你的”是 your，you 是“你”。也不要在 favorite 前面再加 best，favorite 本身就是“最喜欢的”。",
+            "k": "问最喜欢的东西：What's your favorite + 名词?",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的（也写成 favourite）"
+              ],
+              [
+                "like … best",
+                "phr.",
+                "最喜欢……"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：我最喜欢北京烤鸭。"
         },
         {
           "id": "55",
@@ -4707,7 +4782,9 @@ window.JINAN_PAPERS.push({
             "Does the boy play chess?",
             "Does he play chess?",
             "Does the boy often play chess?",
-            "Does he often play chess?"
+            "Does he often play chess?",
+            "Does this boy like playing chess?",
+            "Does the boy enjoy playing chess?"
           ],
           "score": 2,
           "visual": "eng7a_hy_mid_2025_q55",
@@ -4720,7 +4797,59 @@ window.JINAN_PAPERS.push({
               "play chess 下（国际象）棋",
               "like doing sth. 喜欢做某事"
             ]
-          }
+          },
+          "sit": {
+            "en": "Does the boy like playing chess?",
+            "zh": "这个男孩喜欢下国际象棋吗？",
+            "see": "图里一个男孩坐在桌子旁边，面前摆着国际象棋，他手里拿着一颗棋子，脸上带着笑。",
+            "ask": "B 回答 Yes, he does（是的）。用 does 回答，说明 A 是用 Does 开头来问的。\nB 说的 he（他）就是图里的男孩。男孩在下国际象棋，还在笑，所以可以问他喜不喜欢下棋。\ndoes 说的是平时的情况，用一般现在时。",
+            "parts": [
+              [
+                "Does the boy",
+                "这个男孩",
+                "问句用 Does 开头，是因为主语 the boy（这个男孩）只有一个人。Does 没有单独的意思，只是帮忙组成问句。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面已经有 Does，所以 like 用原形，不加 s。"
+              ],
+              [
+                "playing chess",
+                "下国际象棋",
+                "play chess 是“下国际象棋”，chess 前面不加 the。like 后面接“做某事”，动词可以加 -ing，所以写成 playing。"
+              ]
+            ],
+            "also": [
+              [
+                "Does he like playing chess?",
+                "用 he（他）代替 the boy"
+              ],
+              [
+                "Does the boy like to play chess?",
+                "like to do 也是“喜欢做某事”"
+              ],
+              [
+                "Does the boy often play chess?",
+                "often 是“经常”，问的是他经不经常下棋"
+              ]
+            ],
+            "e": "不要写成 Does the boy likes playing chess? 前面有了 Does，后面的 like 就用原形。也不要写成 play the chess，棋类前面不加 the。",
+            "k": "问某人喜不喜欢做某事：Does + 某人（一个人，不是 I 和 you）+ like + 动词 -ing …?",
+            "w": [
+              [
+                "play chess",
+                "phr.",
+                "下国际象棋"
+              ],
+              [
+                "like doing",
+                "phr.",
+                "喜欢做某事"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的，他是这样的。"
         },
         {
           "id": "56",
@@ -4748,7 +4877,50 @@ window.JINAN_PAPERS.push({
               "at the back of 在……的后部",
               "classroom n. 教室"
             ]
-          }
+          },
+          "sit": {
+            "en": "Where is the locker?",
+            "zh": "储物柜在哪里？",
+            "see": "图里是一间教室，靠墙立着一排储物柜，其中一个柜门开着，里面放着书。",
+            "ask": "B 回答 At the back of the classroom（在教室的后面）。这是一个地方，所以 A 问的是“在哪里”，用 Where 开头。\n图里画的主要是储物柜，所以 A 问的是储物柜在哪里。\n问的是现在的位置，用一般现在时，所以用 is。",
+            "parts": [
+              [
+                "Where is",
+                "在哪里",
+                "Where 是“哪里”，放在最前面，后面跟 is。答案写的是 locker，没有加 s，是当成一个储物柜来说的，所以用 is。"
+              ],
+              [
+                "the locker",
+                "储物柜",
+                "locker 是“储物柜”。问的是图里的储物柜，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Where are the lockers?",
+                "图里有一排柜子，用复数 lockers 也可以，这时 is 要换成 are"
+              ],
+              [
+                "Where is your locker?",
+                "your locker 是“你的储物柜”"
+              ]
+            ],
+            "e": "不要写成 Where are the locker? 写 are，后面就要用复数 lockers；写 is，后面就用 locker。也不要漏掉 the。",
+            "k": "问某物在哪里：Where is + the + 单数名词?",
+            "w": [
+              [
+                "locker",
+                "n.",
+                "储物柜"
+              ],
+              [
+                "at the back of",
+                "phr.",
+                "在……的后面（在里面靠后的地方）"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：在教室的后面。"
         },
         {
           "id": "57",
@@ -4762,7 +4934,8 @@ window.JINAN_PAPERS.push({
             "They do morning exercises together.",
             "Students do morning exercises.",
             "The students do morning exercises.",
-            "They do morning exercise."
+            "They do morning exercise.",
+            "They do morning exercises to start the day."
           ],
           "score": 2,
           "visual": "eng7a_hy_mid_2025_q57",
@@ -4776,7 +4949,55 @@ window.JINAN_PAPERS.push({
               "start the day 开始一天",
               "playground n. 操场"
             ]
-          }
+          },
+          "sit": {
+            "en": "They do morning exercises.",
+            "zh": "他们做早操。",
+            "see": "图里很多学生穿着校服，排着队站在操场上，一起举起双手做操。",
+            "ask": "A 问 What do students do to start the day?（学生们做什么来开始一天？）所以 B 要说他们做的事。看图，又说到一天的开始，可以知道是做早操。\nA 用的是 do，说的是平时都做的事，所以 B 也用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 students（学生们）。"
+              ],
+              [
+                "do",
+                "做",
+                "do 是“做”。主语 They 不止一个人，所以用原形 do，不用 does。"
+              ],
+              [
+                "morning exercises",
+                "早操",
+                "morning 是“早晨”，exercise 表示“体操”时常用复数，后面加 s。do morning exercises 是固定搭配，意思是“做早操”。"
+              ]
+            ],
+            "also": [
+              [
+                "They do morning exercises on the playground.",
+                "加上地点 on the playground（在操场上）"
+              ],
+              [
+                "Students do morning exercises.",
+                "不用 They，直接写 Students（学生们）"
+              ]
+            ],
+            "e": "不要写成 They morning exercises。这样句子里没有动词，“做”要写成 do。也不要写成 They are doing morning exercises，A 问的是平时做什么，不是现在正在做什么。",
+            "k": "回答平时做什么：They + 动词原形 + 其他",
+            "w": [
+              [
+                "do morning exercises",
+                "phr.",
+                "做早操"
+              ],
+              [
+                "start",
+                "v.",
+                "开始"
+              ]
+            ]
+          },
+          "stemZh": "A：学生们做什么来开始一天？\nB：______。"
         }
       ],
       "handout": {

@@ -4856,6 +4856,58 @@ window.JINAN_PAPERS.push({
               "long noodles 长寿面",
               "usually adv. 通常"
             ]
+          },
+          "sit": {
+            "en": "They usually eat noodles.",
+            "zh": "他们通常吃面条。",
+            "see": "图里有一碗面条，一双筷子正夹着面条。",
+            "ask": "A 问 What do Chinese people usually eat on their birthdays?（中国人过生日时通常吃什么？）所以 B 要说出吃的东西。看图可以知道是面条。\nusually（通常）说明是平时的习惯，用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 Chinese people（中国人）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 eat（吃）前面。"
+              ],
+              [
+                "eat",
+                "吃",
+                "eat 是“吃”。主语 They 不止一个人，所以用原形 eat，不加 s。"
+              ],
+              [
+                "noodles",
+                "面条",
+                "noodle 是“面条”。一碗面里有很多根，所以用复数，加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "They usually eat long noodles.",
+                "long noodles 是“长长的面条”，也就是长寿面"
+              ],
+              [
+                "They have noodles.",
+                "have 在这里也是“吃”，省掉了 usually"
+              ]
+            ],
+            "e": "不要写成 They usually eat noodle。面条不止一根，要写成 noodles。也不要只写 Noodles，题目要求写一个完整的句子。",
+            "k": "回答通常吃什么：They usually eat + 食物",
+            "w": [
+              [
+                "noodle",
+                "n.",
+                "面条（常用复数 noodles）"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
           }
         },
         {
@@ -4877,6 +4929,49 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "be good at 擅长",
               "Can …? ……会……吗？"
+            ]
+          },
+          "sit": {
+            "en": "Can Linda play the guitar?",
+            "zh": "琳达会弹吉他吗？",
+            "see": "图里一个女孩正在弹吉他，旁边写着她的名字 Linda（琳达）。",
+            "ask": "B 回答 Yes, she can（是的，她会）。用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 说的 she（她）就是图里的 Linda（琳达）。\nB 又说 She is very good at it（她很擅长这件事），it 指图里她做的事：弹吉他。",
+            "parts": [
+              [
+                "Can Linda",
+                "琳达会",
+                "can 是“会；能”。变成问句时，Can 放到 Linda（琳达）前面。图里写了名字，所以直接用名字来问。"
+              ],
+              [
+                "play",
+                "弹",
+                "play 后面接乐器，是“弹；演奏”。前面有 Can，所以 play 用原形，不加 s。"
+              ],
+              [
+                "the guitar",
+                "吉他",
+                "guitar 是“吉他”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can Linda play the guitar well?",
+                "多了 well（好），问的是她弹得好不好"
+              ]
+            ],
+            "e": "不要写成 Can Linda plays the guitar? Linda 虽然只有一个人，但是前面有 Can，后面的动词就用原形 play。也不要漏掉 guitar 前面的 the。",
+            "k": "问某人会不会做某事：Can + 某人 + 动词原形 …?",
+            "w": [
+              [
+                "play the guitar",
+                "phr.",
+                "弹吉他"
+              ],
+              [
+                "be good at",
+                "phr.",
+                "擅长"
+              ]
             ]
           }
         },
@@ -4905,6 +5000,53 @@ window.JINAN_PAPERS.push({
               "glasses n. 眼镜",
               "whose pron. 谁的",
               "Peter's Peter 的（东西）"
+            ]
+          },
+          "sit": {
+            "en": "Whose glasses are these?",
+            "zh": "这些是谁的眼镜？",
+            "see": "图里是一副眼镜。图上画的是蓝色，和 B 说的 black（黑色的）不一样，写这句话用不到颜色，不用管它。",
+            "ask": "B 回答 I think they're Peter's（我想它们是彼得的）。Peter's（彼得的）说的是东西的主人，所以 A 问的是“谁的”，用 Whose 开头。\nB 说的 they（它们）就是图里的眼镜，所以 A 问的是谁的眼镜。\nB 用的是 they're（they are），所以 A 也用 are。",
+            "parts": [
+              [
+                "Whose glasses",
+                "谁的眼镜",
+                "Whose 是“谁的”，后面直接跟东西。glasses 是“眼镜”，一副眼镜有两个镜片，所以总是写成复数，后面有 es。"
+              ],
+              [
+                "are",
+                "是",
+                "glasses 是复数，所以用 are，不用 is。"
+              ],
+              [
+                "these",
+                "这些",
+                "these 是“这些”，是 this（这个）的复数。glasses 是复数，要用 these。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose glasses are those?",
+                "those 是“那些”，说离得远一点的东西"
+              ],
+              [
+                "Whose are these glasses?",
+                "意思是“这些眼镜是谁的？”"
+              ]
+            ],
+            "e": "不要写成 Who's glasses are these? Who's 是 Who is（谁是），Whose 才是“谁的”，两个词读音一样。也不要写成 is this，眼镜虽然只有一副，英文里也用复数。",
+            "k": "问东西是谁的：Whose + 复数名词 + are these?",
+            "w": [
+              [
+                "whose",
+                "adj. & pron.",
+                "谁的"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜（总是用复数）"
+              ]
             ]
           }
         },
@@ -4937,6 +5079,57 @@ window.JINAN_PAPERS.push({
               "in front of 在……前面",
               "sports field 运动场"
             ]
+          },
+          "sit": {
+            "en": "It's across from the library.",
+            "zh": "它在图书馆对面。",
+            "see": "图里左下方是运动场，有跑道和草地；右上方是一座楼，门上方写着 Library（图书馆）。",
+            "ask": "A 问 Where is the sports field?（运动场在哪里？）Where（哪里）问的是位置，所以 B 要说运动场在什么地方。\n看图，运动场和图书馆面对着面，所以说“在图书馆对面”。\nA 用的是 is，说的是现在的情况，B 也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 the sports field（运动场）。is 后面接位置时，意思是“在”。"
+              ],
+              [
+                "across from",
+                "对面",
+                "across from 是固定搭配，意思是“在……对面”，两个词都要写。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”。说的是图里那座图书馆，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It's opposite the library.",
+                "opposite 也是“在……对面”，后面不加 from"
+              ],
+              [
+                "It's in front of the library.",
+                "in front of 是“在……前面”"
+              ],
+              [
+                "The sports field is across from the library.",
+                "不用 It，直接写 The sports field（运动场）"
+              ]
+            ],
+            "e": "不要写成 It's across the library。漏了 from，就不是“在……对面”的意思了。也不要写反：A 问的是运动场在哪里，所以 It 指运动场，后面写的是图书馆。",
+            "k": "回答位置：It's + across from + the + 地点",
+            "w": [
+              [
+                "across from",
+                "phr.",
+                "在……对面"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
           }
         },
         {
@@ -4955,7 +5148,8 @@ window.JINAN_PAPERS.push({
             "How many grandchildren do John and Anna have?",
             "How many grandchildren do Anna and John have?",
             "How many grandchildren does John have?",
-            "How many grandchildren does Anna have?"
+            "How many grandchildren does Anna have?",
+            "How many children are there in Tom and Mary's family?"
           ],
           "score": 2,
           "visual": "eng7a_jn25_q51",
@@ -4968,6 +5162,57 @@ window.JINAN_PAPERS.push({
               "How many …? 多少……？",
               "children n. 孩子们（child 的复数）",
               "grandchildren n. 孙辈"
+            ]
+          },
+          "sit": {
+            "en": "How many children do Tom and Mary have?",
+            "zh": "汤姆和玛丽有几个孩子？",
+            "see": "图里是一张家庭关系图。最上面是 John（约翰）和 Anna（安娜），他们下面连着 Kate（凯特）、Ann（安）和 Tom（汤姆）。Tom 和 Mary（玛丽）下面连着 Fred（弗雷德）、Jim（吉姆）和 Peter（彼得）。",
+            "ask": "B 回答 Three（三个），是一个数量，所以 A 问的是“几个”，用 How many 开头。\nB 又说 they are all boys（他们都是男孩）。图里三个都是男孩的，是 Fred、Jim 和 Peter，他们是 Tom 和 Mary 的孩子。\n问的是现在的情况，用一般现在时，所以用 do 来组成问句。",
+            "parts": [
+              [
+                "How many children",
+                "几个孩子",
+                "How many 是“多少；几个”，后面的名词用复数。child（孩子）的复数是 children，这个词要单独记。"
+              ],
+              [
+                "do Tom and Mary",
+                "汤姆和玛丽",
+                "do 没有单独的意思，只是帮忙组成问句，放在主语前面。Tom and Mary 是两个人，所以用 do，不用 does。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”，这里说某人有几个孩子。前面有 do，所以用原形 have。"
+              ]
+            ],
+            "also": [
+              [
+                "How many kids do Tom and Mary have?",
+                "kid 也是“孩子”"
+              ],
+              [
+                "How many children does Tom have?",
+                "只问 Tom 一个人，所以用 does"
+              ],
+              [
+                "How many grandchildren do John and Anna have?",
+                "grandchildren 是“孙子孙女”，约翰和安娜的孙辈也是这三个男孩"
+              ]
+            ],
+            "e": "不要写成 How many childs 或 How many child，复数是 children。也不要问 John 和 Anna 有几个孩子，他们也有三个孩子，可是 Kate 和 Ann 是女孩的名字，和 B 说的“都是男孩”对不上。",
+            "k": "问某人有几个……：How many + 复数名词 + do / does + 某人 + have?",
+            "w": [
+              [
+                "how many",
+                "phr.",
+                "多少；几个（后面接复数名词）"
+              ],
+              [
+                "child",
+                "n.",
+                "孩子（复数是 children）"
+              ]
             ]
           }
         }

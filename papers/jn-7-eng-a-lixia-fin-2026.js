@@ -4718,7 +4718,51 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴",
               "do it well 拉得/做得很好"
             ]
-          }
+          },
+          "sit": {
+            "en": "Can Tony play the violin?",
+            "zh": "托尼会拉小提琴吗？",
+            "see": "图里一个男孩正在拉小提琴，旁边写着他的名字 Tony（托尼）。",
+            "ask": "B 回答 Yes, he can（是的，他会）。用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 说的 he（他）就是图里的 Tony（托尼）。\nB 又说 He does it well（他做得很好），it 指图里他做的事：拉小提琴。",
+            "parts": [
+              [
+                "Can Tony",
+                "托尼会",
+                "can 是“会；能”。变成问句时，Can 放到 Tony（托尼）前面。图里写了名字，所以直接用名字来问。"
+              ],
+              [
+                "play",
+                "拉",
+                "play 后面接乐器，是“演奏”，拉小提琴也用 play。前面有 Can，所以 play 用原形，不加 s。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can Tony play the violin well?",
+                "多了 well（好），问的是他拉得好不好"
+              ]
+            ],
+            "e": "不要写成 Can Tony plays the violin? 前面有 Can，后面的动词就用原形 play。也不要漏掉 violin 前面的 the。",
+            "k": "问某人会不会做某事：Can + 某人 + 动词原形 …?",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "well",
+                "adv.",
+                "好（说明事情做得怎么样）"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：是的，他会。他做得很好。"
         },
         {
           "id": "77",
@@ -4755,7 +4799,55 @@ window.JINAN_PAPERS.push({
               "April 四月",
               "12th / twelfth 第十二"
             ]
-          }
+          },
+          "sit": {
+            "en": "My birthday is on April 12th.",
+            "zh": "我的生日是 4 月 12 日。",
+            "see": "图里是一本台历，上面写着“四月 12”。",
+            "ask": "A 问 When is your birthday, Han Lin?（Han Lin，你的生日是什么时候？）When（什么时候）问的是时间，所以 B 要说出日期。\n看图可以知道是 4 月 12 日。\nA 用的是 is，B 也用 is。",
+            "parts": [
+              [
+                "My birthday",
+                "我的生日",
+                "birthday 是“生日”。A 问的是 your birthday（你的生日），B 说自己，要把 your（你的）换成 my（我的）。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 My birthday（我的生日）只有一个，所以用 is。"
+              ],
+              [
+                "on April 12th",
+                "4 月 12 日",
+                "说具体的某一天，前面用 on。April 是“四月”，第一个字母要大写。12th 是“第十二”，英文说日期常用“第几”，写成 April 12 也可以。这里先写月，再写日。"
+              ]
+            ],
+            "also": [
+              [
+                "It's on April 12th.",
+                "用 It（它）代替 my birthday（我的生日）"
+              ],
+              [
+                "My birthday is on 12th April.",
+                "先写日，再写月，也可以"
+              ]
+            ],
+            "e": "不要写成 My birthday is in April 12th。只说月份时用 in，说到具体哪一天就用 on。也不要把 April 写成 april，月份的第一个字母要大写。",
+            "k": "回答生日是哪天：My birthday is on + 月 + 日",
+            "w": [
+              [
+                "April",
+                "n.",
+                "四月"
+              ],
+              [
+                "birthday",
+                "n.",
+                "生日"
+              ]
+            ]
+          },
+          "stemZh": "A：Han Lin，你的生日是什么时候？\nB：______"
         },
         {
           "id": "78",
@@ -4782,7 +4874,60 @@ window.JINAN_PAPERS.push({
               "yogurt / yoghurt 酸奶（不可数）",
               "a bottle of 一瓶……"
             ]
-          }
+          },
+          "sit": {
+            "en": "How much yogurt do you want?",
+            "zh": "你想要多少酸奶？",
+            "see": "图里有三瓶酸奶，瓶子上写着“酸奶”。",
+            "ask": "B 回答 I want three bottles（我想要三瓶），说的是数量，所以 A 问的是“多少”。\n看图，瓶子里装的是酸奶，所以 A 问的是想要多少酸奶。\nB 用的是 want（想要）的原形，说的是现在的想法，A 也用一般现在时，用 do 来组成问句。",
+            "parts": [
+              [
+                "How much yogurt",
+                "多少酸奶",
+                "yogurt 是“酸奶”，不能一个一个地数，后面不加 s。问不能数的东西有多少，用 How much。"
+              ],
+              [
+                "do you",
+                "你",
+                "do 没有单独的意思，只是帮忙组成问句。主语是 you（你），所以用 do。B 说 I（我），A 问对方就用 you。"
+              ],
+              [
+                "want",
+                "想要",
+                "want 是“想要”，B 的回答里也用了这个词。前面有 do，所以用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How many bottles of yogurt do you want?",
+                "瓶子能一个一个地数，所以问“几瓶”用 How many bottles"
+              ],
+              [
+                "How much yogurt would you like?",
+                "would you like 也是“你想要”，更客气"
+              ]
+            ],
+            "e": "不要写成 How many yogurt do you want? How many 后面要接能数的复数名词，yogurt（酸奶）不能数。想用 How many，就要写成 How many bottles of yogurt（几瓶酸奶）。",
+            "k": "问不能数的东西要多少：How much + 不可数名词 + do you want?",
+            "w": [
+              [
+                "yogurt",
+                "n.",
+                "酸奶（也写成 yoghurt）"
+              ],
+              [
+                "how much",
+                "phr.",
+                "多少（后面接不能数的东西）"
+              ],
+              [
+                "bottle",
+                "n.",
+                "瓶子；一瓶"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：我想要三瓶。"
         },
         {
           "id": "79",
@@ -4810,7 +4955,60 @@ window.JINAN_PAPERS.push({
               "get up 起床",
               "usually 通常"
             ]
-          }
+          },
+          "sit": {
+            "en": "She usually brushes her teeth.",
+            "zh": "她通常刷牙。",
+            "see": "图里一个女孩手里拿着牙刷，正在刷牙。",
+            "ask": "A 问 What does Jane usually do after getting up?（简起床后通常做什么？）所以 B 要说她做的事。看图可以知道是刷牙。\nusually（通常）和 does 都说明是平时的习惯，所以 B 用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Jane（简）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 brushes（刷）前面。"
+              ],
+              [
+                "brushes her teeth",
+                "刷牙",
+                "brush 是“刷”。主语 She 只有一个人，所以动词要变；brush 以 sh 结尾，后面加 es。teeth 是 tooth（牙齿）的复数，要单独记。英文要说清楚刷谁的牙，所以加 her（她的）。"
+              ]
+            ],
+            "also": [
+              [
+                "She usually brushes her teeth after getting up.",
+                "加上了 after getting up（起床以后）"
+              ],
+              [
+                "Jane usually brushes her teeth.",
+                "不用 She，直接写 Jane（简）"
+              ]
+            ],
+            "e": "不要写成 She usually brush her teeth。主语 She 只有一个人，brush 后面要加 es。也不要写成 her tooth，刷的不止一颗牙，要用 teeth。",
+            "k": "回答某人平时做什么：She / He + usually + 动词加 s 或 es + 其他",
+            "w": [
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙"
+              ],
+              [
+                "tooth",
+                "n.",
+                "牙齿（复数是 teeth）"
+              ],
+              [
+                "get up",
+                "phr.",
+                "起床"
+              ]
+            ]
+          },
+          "stemZh": "A：简起床后通常做什么？\nB：______"
         },
         {
           "id": "80",
@@ -4837,7 +5035,60 @@ window.JINAN_PAPERS.push({
               "fun to learn 学起来有趣",
               "favourite subject 最喜欢的学科"
             ]
-          }
+          },
+          "sit": {
+            "en": "Why do you like science?",
+            "zh": "你为什么喜欢科学？",
+            "see": "图里是一本书，封面上写着“科学”。",
+            "ask": "B 用 Because（因为）开头，说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说 I think it is fun to learn（我觉得学起来很有意思），it（它）就是图里的科学。觉得有意思，就是喜欢的原因，所以 A 问的是为什么喜欢科学。\nB 用的是 think（觉得）的原形，说的是现在的想法，A 也用一般现在时。",
+            "parts": [
+              [
+                "Why do you",
+                "你为什么",
+                "Why 是“为什么”，放在最前面。do 没有单独的意思，只是帮忙组成问句，放在 you（你）前面。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 do，所以用原形。"
+              ],
+              [
+                "science",
+                "科学",
+                "science 是“科学”，是一门课的名字，前面不加 the，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why is science your favourite subject?",
+                "意思是“为什么科学是你最喜欢的科目？”"
+              ],
+              [
+                "Why do you like learning science?",
+                "learning science 是“学科学”"
+              ]
+            ],
+            "e": "不要写成 Why you like science? 问句里要有 do，放在 you 前面。也不要写成 Why are you like science?，like（喜欢）是动词，问句用 do 来帮忙，不用 are。",
+            "k": "问喜欢的原因：Why do you like + 名词?",
+            "w": [
+              [
+                "science",
+                "n.",
+                "科学"
+              ],
+              [
+                "why",
+                "adv.",
+                "为什么"
+              ],
+              [
+                "fun",
+                "adj.",
+                "有趣的"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：因为我觉得学起来很有意思。"
         }
       ]
     },

@@ -200,7 +200,7 @@
   w: {
     A: "和第 4 段最后一句说的是同一件事：树木自己有困难时，不会去帮助其他树。",
     B: "第 3 段说的是 Between 80 and 90 percent of trees（80% 到 90% 的树木），不是 All trees（所有的树木）。",
-    C: "最后一段说 far more difficult than we ever imagined（远比我们以往想象的要复杂难懂得多），和“更容易”相反。",
+    C: "最后一段说 far more difficult than we ever imagined（远比我们以往想象的要难懂得多），和“更容易”相反。",
     D: "第 4 段说 trees fight for sunlight, water and food all the time（树木一直在争夺阳光、水和养料），和“不会争夺”相反。" },
   k: "判断正误：把选项和原文核对",
   e: "容易错选 B，因为原文真的说树木连在网上，但只是 80% 到 90%，All（所有的）说得太满。" },
@@ -210,7 +210,7 @@
     ["C|new study","就是这项研究",2,"new study","第 1 段就说到最近的一项 new study（新研究）：树木“交谈”不是为了帮助别的树。","新研究","新研究"],
     ["C|new study","讲它的发现",10,"new study","第 4 段说，牛津大学牵头的这项新研究有不同的说法，后面就讲它发现了什么。","新研究","新研究"],
     ["19|This unexpected study","指的是",10,"new study","最后一段的 This unexpected study（这项出人意料的研究），指的就是第 4 段说的那项新研究。","这项出人意料的研究","新研究"],
-    ["C|tree communication","意思相同",19,"the \"communication\" between trees","最后一段总结说，树木之间的“交流”比我们想的复杂难懂得多。这项研究研究的就是树木交流。","树木交流","树木之间的“交流”"] ],
+    ["C|tree communication","意思相同",19,"the \"communication\" between trees","最后一段总结说，树木之间的“交流”比我们想的难懂得多。这项研究研究的就是树木交流。","树木交流","树木之间的“交流”"] ],
   l: "第 1 段和第 4 到 6 段讲的都是这项新研究，它研究的就是树木交流，所以选 C。",
   w: {
     A: "真菌传播信号只在第 5 段提到，是可能的原因之一，不是全文讲的事。",
@@ -349,10 +349,10 @@
   e: "容易错选 E，因为饺子也和春节有关，但它只讲一样吃的，不能概括整段。" },
 "44": {
   ask: "这一空是第 3 段的最后一句。上一句说除夕夜一家人吃年夜饭，要选的句子得和这个晚上有关。",
-  z: "饺子是这个特殊夜晚的传统美食",
+  z: "饺子是这个特殊夜晚的传统菜肴",
   m: [
     ["E|this special night","指的是",15,"Chinese New Year's Eve","this special night（这个特殊夜晚），指的是上一句里的 Chinese New Year's Eve（除夕夜）。","这个特殊夜晚","除夕夜"],
-    ["E|dish","就是吃的东西",15,"a big dinner","上一句说一家人吃 a big dinner（一顿丰盛的年夜饭）。dish 在这里是“美食”，本句接着说这一晚吃什么。","美食","一顿丰盛的年夜饭"] ],
+    ["E|dish","就是吃的东西",15,"a big dinner","上一句说一家人吃 a big dinner（一顿丰盛的年夜饭）。dish 在这里是“菜肴”，本句接着说这一晚吃什么。","菜肴","一顿丰盛的年夜饭"] ],
   l: "上一句说除夕夜吃年夜饭，本句接着说这一晚吃饺子，所以填 E。",
   w: {
     A: "“它是最美丽的季节”和年夜饭没有关系。这一句填在最后一段的第 45 空。",
@@ -421,7 +421,7 @@
     ["B|never shared our plans","后面的解决办法",7,"share our plans","后面 Jane 说，我们需要经常开会，并 share our plans（分享各自的计划）。以后要做的，就是以前没有做的。","从来没有分享过各自的计划","分享各自的计划"] ],
   l: "后面说的解决办法里有分享计划，说明以前没有分享计划，所以选 B。",
   w: {
-    A: "“很早就完成了项目”是好事，和 the biggest problem（最大的问题）对不上。",
+    A: "“提前完成了项目”是好事，和 the biggest problem（最大的问题）对不上。",
     B: "以前从来没有分享计划，后面才说需要 share our plans（分享各自的计划），前后对得上。",
     C: "“老师大大地表扬了我们”是好事，可是他们只得了 D，Jane 很难过。",
     D: "“我非常喜欢历史”没有说出小组哪里没有做好。" },
@@ -443,7 +443,7 @@
   e: "容易错选 B，因为它和下一句都有 choose（选），但 Jane 说的是应该选组长，还没有选好。" },
 "50": {
   ask: "这一空是 Vincent 说的话。先看 Jane 在上一句提了什么建议，再看 Vincent 在空格后面说的话，是同意还是不同意。",
-  z: "这是个好主意",
+  z: "那是个好主意",
   m: [
     ["____","回应这个建议",9,"I think we should","上一句 Jane 说 I think we should（我认为我们应该），是在提建议。听到建议，就要说这个建议好不好。","","我认为我们应该"],
     ["D|That","指的是",9,"choose a leader","That（那）指的是上一句 Jane 说的办法：choose a leader（选一个组长）。","那","选一个组长"],
@@ -578,7 +578,7 @@
   m: [
     ["However","转折",12,"began to shine","上一句说，Betty 的表演天赋开始显露光芒，这是好事。However（然而）一转，就要说不好的事：新的问题来了。","然而","开始显露光芒"],
     ["____","和空格合在一起",13,"far away","far away 是“离得远”。never far away 是“从来没有离得远”，意思就是问题很快又来了。","","远离"],
-    ["____","新的问题就是",14,"unhappy","下一句说，Betty 的成功让同学 Lisa 很不高兴（unhappy）。这就是新的问题。","","不高兴"] ],
+    ["____","新的问题就是",14,"unhappy","下一句说，Betty 的成功让同学 Lisa 不高兴（unhappy）。这就是新的问题。","","不高兴"] ],
   l: "下一句马上就出现了新问题，说明问题离得不远，所以选 never（从未）。",
   r: "never 是副词，意思是“从未、从不”，放在 were 后面。它本身就有“不”的意思，不用再加 not。",
   w: {
@@ -592,13 +592,13 @@
   z: "讨好",
   m: [
     ["her","指的是",14,"Lisa","本句空格后面的 her（她），指的是上一句里的 Lisa。","她","Lisa"],
-    ["____","Lisa 的心情",14,"unhappy","上一句说，Betty 的成功让 Lisa 很不高兴（unhappy）。please 作动词是“使高兴、讨好”，正好对得上。","","不高兴"],
-    ["Instead of","前后做法不同",15,"showed her true self","Instead of 在这里是“没有做前面这件事，而是做后面这件事”。Betty 做的是展现真实的自己，没有做的就是刻意讨好 Lisa。","没有","展现真实的自己"] ],
-  l: "Betty 没有刻意让 Lisa 高兴，只做真实的自己，所以选 please（讨好）。",
+    ["____","Lisa 的心情",14,"unhappy","上一句说，Betty 的成功让 Lisa 不高兴（unhappy）。please 作动词是“使高兴、讨好”，正好对得上。","","不高兴"],
+    ["Instead of","前后做法不同",15,"showed her true self","Instead of 在这里是“没有做前面这件事，而是做后面这件事”。Betty 做的是展现真实的自己，没有做的就是去讨好 Lisa。","没有","展现真实的自己"] ],
+  l: "Betty 没有试图去讨好 Lisa，只做真实的自己，所以选 please（讨好）。",
   r: "please 在这里是动词“讨好、使高兴”，不是“请”。前面有 to，trying to 后面的动词用原形，所以是 please。",
   w: {
     A: ["v.","show sb. sth. 给某人看某物","Can you show me your new photos?","你能{给}我{看看}你的新照片吗？","show her 后面还要说给她看什么。这里没有说，意思不完整。"],
-    B: ["v.","please sb. 讨好某人；使某人高兴","You don't have to please everyone around you.","你不必{讨好}身边的每一个人。","“没有刻意讨好她”，和后面的“展现真实的自己”前后对得上。"],
+    B: ["v.","please sb. 讨好某人；使某人高兴","You don't have to please everyone around you.","你不必{讨好}身边的每一个人。","“没有试图去讨好她”，和后面的“展现真实的自己”前后对得上。"],
     C: ["v.","miss sb. 想念某人；miss the bus 错过公交车","I will miss my friends during the summer holiday.","暑假里我会{想念}我的朋友。","Lisa 是她的同学，原文没有说两个人分开，谈不上想念。"],
     D: ["v.","teach sb. to do sth. 教某人做某事","My uncle will teach me to swim this summer.","今年夏天，叔叔会{教}我游泳。","原文没有说要教 Lisa 什么，只说 Lisa 不高兴。"] },
   k: "动词辨析：please 作动词",
@@ -621,7 +621,7 @@
   z: "这时",
   m: [
     ["got good results","同一个时候",19,"watched one of her plays","前半句说 Betty 的努力有了好结果，后半句说 Johnson 先生观看了她的演出。两件事在同一个时候，用“当……时”连接。","有了好结果","观看了她的一场戏剧演出"],
-    ["____","好结果就是",20,"invited her to star in his new movie","下一句说，Johnson 先生邀请 Betty 在自己的新电影中担任主演。这就是好结果。他看了演出，才有这个好结果。","","邀请她在自己的新电影中担任主演"] ],
+    ["____","好结果就是",20,"invited her to star in his new movie","下一句说，Johnson 先生邀请 Betty 在他的新电影中担任主演。这就是好结果。他看了演出，才有这个好结果。","","邀请她在他的新电影中担任主演"] ],
   l: "就在 Johnson 先生看演出的时候，好结果来了，所以选 when（当……时）。",
   r: "when 是连词，意思是“当……时”，连接前后两个完整的句子。两边讲的都是过去的事，所以动词用过去式 got 和 watched。",
   w: {
@@ -634,7 +634,7 @@
 "63": {
   z: "欣赏",
   m: [
-    ["____","结果是",20,"invited her to star in his new movie","so much that 是“非常……，于是……”。结果是邀请她在新电影中担任主演，说明他很喜欢她的表演。","","邀请她在自己的新电影中担任主演"],
+    ["____","结果是",20,"invited her to star in his new movie","so much that 是“非常……，于是……”。结果是邀请她在新电影中担任主演，说明他很喜欢她的表演。","","邀请她在他的新电影中担任主演"],
     ["He","指的是",19,"Mr Johnson","本句的 He（他），指的是上一句里的 Mr Johnson（Johnson 先生）。他是镇上的电影制作人，刚看了 Betty 的演出。","他","Johnson 先生"] ],
   l: "很喜欢她的表演，才会邀请她当主演，所以选 enjoyed（欣赏）。",
   r: "enjoyed 是谓语动词，主语是 He，宾语是 her acting（她的表演）。讲过去的事，用一般过去时，enjoy 直接加 ed。",
@@ -665,7 +665,7 @@
   m: [
     ["____","告诉我们道理的",24,"showed us","showed us 是“告诉我们”，后面说了两个道理。能告诉我们道理的，就是前面讲的整个故事。","","告诉我们"],
     ["Her","指的是",23,"Betty","本句的 Her（她的），指的是上一句里的 Betty。整篇文章讲的都是 Betty 的经历，也就是她的故事。","她的","Betty"],
-    ["anyone can be a better person","她就是例子",23,"became more confident than before","上一句说，Betty 变得比以前更加自信。她变得更好了，所以她的故事能说明这个道理。","任何人都可以成为更好的自己","变得比以前更加自信"] ],
+    ["anyone can be a better person","她就是例子",23,"became more confident than before","上一句说，Betty 变得比以前更加自信。她变得更好了，所以她的故事能说明这个道理。","任何人都可以成为更好的人","变得比以前更加自信"] ],
   l: "能告诉我们道理的，是 Betty 从害羞到自信的故事，所以选 story（故事）。",
   r: "story 是可数名词，作句子的主语，谓语动词是 showed。说的是 Betty 一个人的故事，所以用单数。",
   w: {
@@ -749,7 +749,7 @@
   e: "容易填 and 或 after。“一个接一个地”要说 one by one，中间用 by。" },
 "73": {
   ask: "括号里给的是代词 they（它们）。要做的事：看空格是在动词前面还是动词后面，决定用哪一种形式。",
-  z: "",
+  z: "它们",
   m: [
     ["____","前面的动词",12,"cooked","空格在动词 cooked（煮了）后面，是被煮的东西。放在动词后面，要用 them，不能用 they。","","煮了"],
     ["____","指的是",12,"the dumplings","这一空指的是同一句前面的 the dumplings（饺子）。煮的就是刚放进锅里的饺子。","","饺子"] ],
@@ -829,7 +829,7 @@ zw: {
   "sec-gap75|12|hometown": "老家",
   "sec-gap75|14|put up": "贴",
   "sec-gap75|14|couplet": "春联",
-  "sec-gap75|16|dish": "美食",
+  "sec-gap75|16|dish": "菜肴",
   "sec-dialogue|2|topic": "选题",
   "sec-dialogue|3|fail to do sth": "没能",
   "sec-dialogue|4|How come?": "怎么会这样",
@@ -866,8 +866,8 @@ zw: {
   "sec-fill|7|add": "加",
   "sec-fill|8|bowl": "碗",
   "sec-fill|10|piece": "块",
-  "sec-fill|10|make ... into ...": "擀成",
-  "sec-fill|11|fold up": "对折包好",
+  "sec-fill|10|make ... into ...": "做成",
+  "sec-fill|11|fold up": "折起来",
   "sec-fill|12|pot": "锅",
   "sec-fill|12|a few": "几",
   "sec-writing|2|choose": "当选",

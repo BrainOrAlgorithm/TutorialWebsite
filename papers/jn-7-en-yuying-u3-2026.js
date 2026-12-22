@@ -3881,7 +3881,45 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "What is your new school like?"
-          ]
+          ],
+          "sit": {
+            "en": "What is your new school like?",
+            "zh": "你的新学校是什么样的？",
+            "ask": "括号里是问号，所以要写一个问句。词里有 what（什么），问句用它开头。\n词里还有 is 和 like，可以拼成 What is … like?（……是什么样的？）。中间放要问的东西：your new school（你的新学校）。\n问的是学校现在的样子，用一般现在时（说平时或现在的情况），所以用 is。",
+            "parts": [
+              [
+                "What is",
+                "是什么样的",
+                "What（什么）放在问句最前面，后面跟 is。school（学校）只有一所，所以用 is。"
+              ],
+              [
+                "your new school",
+                "你的新学校",
+                "顺序和中文一样：your（你的）+ new（新的）+ school（学校）。"
+              ],
+              [
+                "like",
+                "",
+                "这里的 like 是“像”，不是“喜欢”。What is … like? 合起来问“……是什么样的”，like 放在句子最后。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 What is like your new school? like 要留在句子最后，要问的东西 your new school（你的新学校）放在 is 和 like 中间。",
+            "k": "问某物是什么样的：What is + 某物 + like?",
+            "w": [
+              [
+                "what is … like",
+                "phr.",
+                "……是什么样的"
+              ],
+              [
+                "like",
+                "prep.",
+                "像"
+              ]
+            ]
+          },
+          "stemZh": "76. 学校，什么，新的，像；喜欢，是，你的（？）"
         },
         {
           "num": 77,
@@ -3905,7 +3943,64 @@ window.JINAN_PAPERS.push({
             "There is a gym between the student centre and the library.",
             "There is a student centre between the gym and the library.",
             "There is a student centre between the library and the gym."
-          ]
+          ],
+          "sit": {
+            "en": "There is a library between the gym and the student centre.",
+            "zh": "体育馆和学生活动中心之间有一座图书馆。",
+            "ask": "括号里是句号，所以写一个普通的句子，不是问句。\n词里有 there 和 is，拼成 There is …（某处有……）；又有 between 和 and，拼成 between A and B（在 A 和 B 之间）。\n词里有一个 a、两个 the。先说“有一座什么”，用 a；再说在哪两个地方之间，两个地方前面各用一个 the。",
+            "parts": [
+              [
+                "There is",
+                "有",
+                "There is … 是“某处有……”。后面说的是一座图书馆，只有一座，所以用 is。"
+              ],
+              [
+                "a library",
+                "一座图书馆",
+                "library 是“图书馆”。There is 后面第一次说到一座图书馆，前面用 a（一座）。"
+              ],
+              [
+                "between",
+                "之间",
+                "between 是“在……之间”，要和 and 一起用：between A and B（在 A 和 B 之间）。"
+              ],
+              [
+                "the gym and the student centre",
+                "体育馆和学生活动中心",
+                "gym 是“体育馆”，student centre 是“学生活动中心”。这是两个地方，用 and（和）连起来，前面各加一个 the。"
+              ]
+            ],
+            "also": [
+              [
+                "There is a library between the student centre and the gym.",
+                "两个地方换了先后，意思一样"
+              ],
+              [
+                "There is a gym between the library and the student centre.",
+                "说的是体育馆在中间。题目没有图，这样排也通顺"
+              ]
+            ],
+            "e": "不要写成 There is a library between the gym the student centre。between（在……之间）说的是两个地方，中间要用 and（和）连起来。也不要漏掉第二个 the，题目给了两个 the，都要用上。",
+            "k": "某物在两个地方之间：There is a + 单数名词 + between A and B",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "student centre",
+                "n.",
+                "学生活动中心"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          },
+          "stemZh": "77. 这个，是，一个，和，图书馆，那里，学生，体育馆，这个，中心，在……之间（。）"
         },
         {
           "num": 78,
@@ -3923,7 +4018,55 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "What fun things do you do at school?"
-          ]
+          ],
+          "sit": {
+            "en": "What fun things do you do at school?",
+            "zh": "你在学校做哪些有趣的事？",
+            "ask": "括号里是问号，词里有 what（什么；哪些），所以写一个用 What 开头的问句。\n词里有两个 do：一个帮忙组成问句，放在 you（你）前面；另一个是“做”，放在 you 后面。\n问的是平时在学校做的事，用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "What fun things",
+                "哪些有趣的事",
+                "fun 是“有趣的”，things 是“事情”，thing 加了 s，表示不止一件。What 要和 fun things 连在一起，合起来问“哪些有趣的事”。"
+              ],
+              [
+                "do you",
+                "你",
+                "这个 do 没有“做”的意思，只是帮忙组成问句。主语是 you（你），所以用 do，不用 does。"
+              ],
+              [
+                "do",
+                "做",
+                "这个 do 才是“做”。前面已经有帮忙问问题的 do，这里用原形，不用变。"
+              ],
+              [
+                "at school",
+                "在学校",
+                "at school 是固定搭配，意思是“在学校”，中间不加 the。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 What do you do fun things at school? 问的是“哪些有趣的事”，fun things（有趣的事）要紧跟在 What 后面。也不要只写一个 do，两个 do 的作用不一样，都要写。",
+            "k": "问做哪些事：What + 形容词 + 复数名词 + do you do + 地点?",
+            "w": [
+              [
+                "fun",
+                "adj.",
+                "有趣的"
+              ],
+              [
+                "thing",
+                "n.",
+                "事情；东西"
+              ],
+              [
+                "at school",
+                "phr.",
+                "在学校"
+              ]
+            ]
+          },
+          "stemZh": "78. 你，学校，做，在，什么；哪些，有趣的，做，事情（？）"
         },
         {
           "num": 79,
@@ -3941,7 +4084,45 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "I'd like to tell you about my school."
-          ]
+          ],
+          "sit": {
+            "en": "I'd like to tell you about my school.",
+            "zh": "我想给你讲讲我的学校。",
+            "ask": "括号里是句号，所以写一个普通的句子。I'd 的 I 是“我”，放在句子开头。\n词里有 I'd、like 和 to，拼成 I'd like to …（我想要做……），后面接动词原形（没有变化的动词）tell（告诉）。\n词里还有 tell 和 about，拼成 tell you about …（给你讲关于……的事）。",
+            "parts": [
+              [
+                "I'd like to",
+                "我想",
+                "I'd 是 I would 的缩写。would like to + 动词原形，意思是“想要做某事”，是客气的说法。这里的 like 不是“喜欢”。"
+              ],
+              [
+                "tell you",
+                "给你讲讲",
+                "tell 是“告诉；讲”，后面直接跟听的人 you（你），中间不加 to。前面有 to，所以 tell 用原形。"
+              ],
+              [
+                "about my school",
+                "我的学校",
+                "about 是“关于”，后面接要讲的内容。tell + 人 + about + 事，是“给某人讲某事”。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 I'd like tell to you about my school。to 要放在 like 后面、tell 前面，组成 would like to do（想要做某事）；tell 后面直接跟 you（你）。",
+            "k": "想给某人讲某事：I'd like to tell + 人 + about + 事",
+            "w": [
+              [
+                "would like to do",
+                "phr.",
+                "想要做某事"
+              ],
+              [
+                "tell sb. about sth.",
+                "phr.",
+                "给某人讲某事"
+              ]
+            ]
+          },
+          "stemZh": "79. to（这里没有单独的意思），你，我想，我的，喜欢；想要，学校，告诉，关于（。）"
         },
         {
           "num": 80,
@@ -3960,7 +4141,55 @@ window.JINAN_PAPERS.push({
           "accept": [
             "How is Peter's school similar to yours?",
             "How is Petre's school similar to yours?"
-          ]
+          ],
+          "sit": {
+            "en": "How is Peter's school similar to yours?",
+            "zh": "彼得的学校在哪些方面和你的学校相似？",
+            "ask": "括号里是问号，词里有 how，所以写一个用 How 开头的问句。\n词里有 is、similar 和 to，拼成 be similar to（和……相似），be 在这句里就是 is。相似的两样东西是两所学校，一所放在 similar 前面，一所放在 to 后面。\nPeter's（彼得的）后面要跟 school（学校）；yours 已经是“你的学校”，自己单独放在最后。",
+            "parts": [
+              [
+                "How is",
+                "在哪些方面",
+                "How 本来是“怎样”，这里问“怎样相似”，也就是在哪些方面相似。school（学校）只有一所，所以用 is，变成问句时 is 放到 Peter's school 前面。"
+              ],
+              [
+                "Peter's school",
+                "彼得的学校",
+                "人名后面加 's，是“……的”。Peter's（彼得的）后面跟 school（学校）。"
+              ],
+              [
+                "similar",
+                "相似",
+                "similar 是“相似的”，是形容词，要和 is 一起用。"
+              ],
+              [
+                "to",
+                "和",
+                "similar 后面固定接 to，be similar to 是“和……相似”。这里不用 with。"
+              ],
+              [
+                "yours",
+                "你的学校",
+                "yours 是“你的（东西）”，这里就等于 your school（你的学校），所以后面不再写 school。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 How is yours school similar to Peter's? yours（你的东西）后面不能再跟名词，后面要跟 school（学校）的是 Peter's。另外，原卷把 Peter's 错印成了 Petre's，按 Peter's 理解就行。",
+            "k": "问两样东西哪里相似：How is A similar to B?",
+            "w": [
+              [
+                "be similar to",
+                "phr.",
+                "和……相似"
+              ],
+              [
+                "yours",
+                "pron.",
+                "你的（东西）；你们的（东西）"
+              ]
+            ]
+          },
+          "stemZh": "80. 你的（东西），怎样，和；到，是，学校，相似的，彼得的（？）（注：原卷误印为 Petre's）"
         }
       ],
       "subtitle": "第76–80题，共5小题，每小题1分，满分5分。将所给单词连成语法正确、句意完整、标点规范的句子（注意句首字母大写）。",
@@ -4043,7 +4272,59 @@ window.JINAN_PAPERS.push({
             "The library is opposite the sports field.",
             "It is across from the sports ground.",
             "It's across from the sports ground."
-          ]
+          ],
+          "sit": {
+            "en": "It is across from the sports field.",
+            "zh": "它在运动场对面。",
+            "see": "图里上面是“图书馆”，下面是“运动场”，中间隔着一条路，两个地方正对着。",
+            "ask": "A 问 Where is the library?（图书馆在哪里？）Where（哪里）问的是位置，所以 B 要说图书馆在什么地方。\n看图，图书馆和运动场隔着一条路，正对着，所以说“在运动场对面”。\nA 用的是 is，说的是现在的情况，B 也用一般现在时（说平时或现在的情况）。",
+            "parts": [
+              [
+                "It is",
+                "它在",
+                "It（它）代替 A 句里的 the library（图书馆），只有一座，所以用 is。is 后面接位置时，意思是“在”。"
+              ],
+              [
+                "across from",
+                "对面",
+                "across from 是固定搭配，意思是“在……对面”，两个词都要写。"
+              ],
+              [
+                "the sports field",
+                "运动场",
+                "sports field 是“运动场”，sports 后面有 s。说的是图里那个运动场，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "The library is across from the sports field.",
+                "不用 It，直接写 The library（图书馆）"
+              ],
+              [
+                "It is opposite the sports field.",
+                "opposite 也是“在……对面”，后面不加 from"
+              ],
+              [
+                "It is across from the playground.",
+                "playground 是“操场”，也可以"
+              ]
+            ],
+            "e": "不要写成 It is across the sports field。漏了 from，就不是“在……对面”的意思了。也不要只写 Across from the sports field，要写完整的句子，前面要有 It is。",
+            "k": "回答位置：It is + across from + the + 地点",
+            "w": [
+              [
+                "across from",
+                "phr.",
+                "在……对面"
+              ],
+              [
+                "sports field",
+                "n.",
+                "运动场"
+              ]
+            ]
+          },
+          "stemZh": "A：图书馆在哪里？\nB：______。"
         },
         {
           "num": 82,
@@ -4070,7 +4351,55 @@ window.JINAN_PAPERS.push({
             "Is there a canteen at your school?",
             "Is there a dining room in your school?",
             "Is there a school dining hall?"
-          ]
+          ],
+          "sit": {
+            "en": "Is there a dining hall in your school?",
+            "zh": "你们学校有餐厅吗？",
+            "see": "图里墙上写着“餐厅”，下面坐着很多人。",
+            "ask": "B 回答 Yes, there is one in our school（有，我们学校有一个）。用 there is 回答，说明 A 用 Is there 开头，问“有没有”。\nB 又说 the food there is tasty（那里的饭菜很好吃），there（那里）就是图里的餐厅，所以 A 问的是有没有餐厅。\n问的是学校现在的情况，用一般现在时，所以用 is。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“某处有……”。变成问句时，is 放到 there 前面。B 说的是 one（一个），所以用 is，不用 are。"
+              ],
+              [
+                "a dining hall",
+                "餐厅",
+                "dining hall 是“餐厅；食堂”。问有没有一个餐厅，前面加 a。"
+              ],
+              [
+                "in your school",
+                "你们学校",
+                "B 说的是 our school（我们学校），A 问对方，要把 our（我们的）换成 your（你们的）。"
+              ]
+            ],
+            "also": [
+              [
+                "Is there a canteen in your school?",
+                "canteen 也是“食堂”"
+              ],
+              [
+                "Is there a dining hall at your school?",
+                "at your school 也是“在你们学校”"
+              ]
+            ],
+            "e": "不要写成 There is a dining hall in your school? 变成问句时，Is 要放到 there 前面。也不要用 Do you have 来问，B 用 there is 回答，用 Is there 问才对得上。",
+            "k": "问某处有没有某物：Is there a + 单数名词 + in + 地点?",
+            "w": [
+              [
+                "dining hall",
+                "n.",
+                "餐厅；食堂"
+              ],
+              [
+                "tasty",
+                "adj.",
+                "好吃的"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：有，我们学校有一个。而且那里的饭菜很好吃。"
         },
         {
           "num": 83,
@@ -4100,8 +4429,52 @@ window.JINAN_PAPERS.push({
             "Where is the sports hall?",
             "Where's the sports hall?",
             "Where is the gymnasium?",
-            "Where's the gymnasium?"
-          ]
+            "Where's the gymnasium?",
+            "Where is the gym in your school?"
+          ],
+          "sit": {
+            "en": "Where is the gym?",
+            "zh": "体育馆在哪里？",
+            "see": "图里是一座房子，门上方的牌子上写着“体育馆”。",
+            "ask": "B 回答 It's next to the music hall（它在音乐厅旁边）。next to（在……旁边）说的是位置，所以 A 问的是“在哪里”，用 Where 开头。\nB 说的 It（它）就是图里的体育馆，所以 A 问的是体育馆在哪里。\nB 用的是 It's（It is），A 也用 is。",
+            "parts": [
+              [
+                "Where is",
+                "在哪里",
+                "Where 是“哪里”，问位置时放在最前面，后面跟 is。体育馆只有一座，所以用 is，不用 are。"
+              ],
+              [
+                "the gym",
+                "体育馆",
+                "gym 是“体育馆”。问的是图里那座体育馆，两个人都知道是哪一座，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Where is your school gym?",
+                "your school gym 是“你们学校的体育馆”"
+              ],
+              [
+                "Where is the sports hall?",
+                "sports hall 也是“体育馆”"
+              ]
+            ],
+            "e": "不要写成 Where the gym is? 这是一个问句，is 要放到 the gym 前面。也不要漏掉 gym 前面的 the。",
+            "k": "问某物在哪里：Where is + the + 单数名词?",
+            "w": [
+              [
+                "gym",
+                "n.",
+                "体育馆"
+              ],
+              [
+                "next to",
+                "phr.",
+                "在……旁边"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它在音乐厅旁边。"
         },
         {
           "num": 84,
@@ -4133,7 +4506,55 @@ window.JINAN_PAPERS.push({
             "They raise the Chinese flag every Monday morning.",
             "They have a flag-raising ceremony.",
             "They have a flag-raising ceremony every Monday morning."
-          ]
+          ],
+          "sit": {
+            "en": "They raise the flag.",
+            "zh": "他们升旗。",
+            "see": "图里有一根旗杆，旗杆上有一面国旗，旁边站着几个人。",
+            "ask": "A 问 What do students do every Monday morning?（学生们每周一早上做什么？）所以 B 要说他们做的事。看图可以知道是升旗。\nevery Monday morning（每周一早上）说明这是经常做的事，用一般现在时（说平时常做的事）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 students（学生们）。"
+              ],
+              [
+                "raise",
+                "升",
+                "raise 是“举起；升起”。主语 They 不止一个人，说的又是平时的事，所以动词用原形，不加 s。"
+              ],
+              [
+                "the flag",
+                "旗",
+                "flag 是“旗”。升的是图里那面国旗，前面加 the。raise the flag 是固定搭配，意思是“升旗”。"
+              ]
+            ],
+            "also": [
+              [
+                "They raise the national flag.",
+                "national flag 是“国旗”，说得更清楚"
+              ],
+              [
+                "Students raise the flag every Monday morning.",
+                "不用 They，直接写 Students（学生们），再加上时间"
+              ]
+            ],
+            "e": "不要写成 They are raising the flag。A 问的是每周一早上都做的事，不是现在正在做的事。也不要把 raise 写成 rise，rise 是“自己升起来”，后面不能直接跟 the flag。",
+            "k": "回答平时做什么：They + 动词原形 + 其他",
+            "w": [
+              [
+                "raise the flag",
+                "phr.",
+                "升旗"
+              ],
+              [
+                "raise",
+                "v.",
+                "举起；升起"
+              ]
+            ]
+          },
+          "stemZh": "A：学生们每周一早上做什么？\nB：______。"
         },
         {
           "num": 85,
@@ -4172,7 +4593,69 @@ window.JINAN_PAPERS.push({
             "It's modern and beautiful.",
             "It is very big and modern.",
             "It's very big and modern."
-          ]
+          ],
+          "sit": {
+            "en": "It is large and modern.",
+            "zh": "它很大，也很现代化。",
+            "see": "图里是一栋好几层的大楼，旁边有树。",
+            "ask": "A 问 What's your school like?（你们学校是什么样的？）这里的 like 是“像”，不是“喜欢”。所以 B 要说学校的样子。\n图里的楼又高又大，可以说学校“很大，也很现代化”。\nA 用的是 What's（What is），B 也用 is。",
+            "parts": [
+              [
+                "It is",
+                "它",
+                "It（它）代替 A 句里的 your school（你们学校），只有一所，所以用 is。说一样东西怎么样，用 is + 形容词（说明样子的词），is 不能漏。"
+              ],
+              [
+                "large",
+                "很大",
+                "large 是“大的”，也可以换成 big（大的）。"
+              ],
+              [
+                "and",
+                "也",
+                "and 是“和；而且”，把两个形容词连起来。"
+              ],
+              [
+                "modern",
+                "很现代化",
+                "modern 是“现代化的；新式的”。"
+              ]
+            ],
+            "also": [
+              [
+                "It is big and modern.",
+                "big 也是“大的”"
+              ],
+              [
+                "It is large and beautiful.",
+                "beautiful 是“美丽的”"
+              ],
+              [
+                "My school is large and modern.",
+                "不用 It，直接写 My school（我的学校）"
+              ]
+            ],
+            "e": "不要看到 like 就写 I like my school。A 问的是学校的样子，不是喜不喜欢。也不要漏掉 is，写成 It large and modern。",
+            "k": "回答某物是什么样的：It is + 形容词 + and + 形容词",
+            "w": [
+              [
+                "modern",
+                "adj.",
+                "现代化的"
+              ],
+              [
+                "large",
+                "adj.",
+                "大的"
+              ],
+              [
+                "what is … like",
+                "phr.",
+                "……是什么样的"
+              ]
+            ]
+          },
+          "stemZh": "A：你们学校是什么样的？\nB：______。"
         }
       ],
       "subtitle": "第81–85题，共5小题，每小题2分，满分10分。根据图片情景，用一个完整的英文句子提问或应答。"
