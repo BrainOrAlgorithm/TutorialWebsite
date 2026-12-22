@@ -99,7 +99,7 @@ res = {k: check(i, ROOT) for k, i in items.items()}; alt = {}
 rank = lambda r: (not r["bad"], r["ok"], not r["diff"], r["heard"], {"both": 2, "medium": 1, "small": 1}.get(r["by"], 0), -r["weak"], -r["near"])
 first = sum(r["ok"] for r in res.values()); print(f"{pid}: {len(res)} clips, {first} pass at once", flush=True)
 for n in [*range(1, SEEDS + 1), *(f"L{i}" for i in range(LEADS))]:
-    todo = [k for k, r in res.items() if not r["ok"] and (r["by"] != "phones" or r["bad"] or n in (1, 2, 3)) and (n in range(1, SEEDS + 1) or len(r["ps"]) < 400)]
+    todo = [k for k, r in res.items() if not r["ok"] and (r["by"] != "phones" or r["bad"] or n in (1, 2, 3) or LEADS > 4) and (n in range(1, SEEDS + 1) or len(r["ps"]) < 400)]
     if not todo: break
     t = tempfile.mkdtemp(); json.dump([f"{a}:{b}" for a, b in todo], open(t + "/only.json", "w")); json.dump({f"{a}:{b}": n for a, b in todo}, open(t + "/alt.json", "w"))
     subprocess.run([sys.executable, os.path.join(HERE, "gen_audio.py"), pid, "--only", t + "/only.json", "--alt", t + "/alt.json", "--audio-root", t + "/audio", "--records-dir", t + "/rec", *MODE, *(["--paper-file", PF] if PF else [])],

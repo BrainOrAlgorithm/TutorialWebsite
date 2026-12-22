@@ -28,7 +28,7 @@ SAY = {
     "dandelion": "dˈændəlˌIən", "dandelions": "dˈændəlˌIənz",
     "drawing": "dɹˈɔɪŋ", "drawings": "dɹˈɔɪŋz",                                # the dictionary glues ɔ + ɪ together ("droyng", one syllable)
     "athlete": "ˈæθlˌit", "athletes": "ˈæθlˌits", "athletic": "æθlˈɛTɪk", "athletics": "æθlˈɛTɪks", "simplest": "sˈɪmpləst", "toddler": "tˈɑdləɹ", "toddlers": "tˈɑdləɹz",
-    "experiencing": "ɪkspˈɪɹiənsɪŋ", "ninety": "nˈInti", "barry": "bˈæɹi", "carlos": "kˈɑɹlOs", "townsend": "tˈWnzənd", "westlake": "wˈɛstlˌAk", "birmingham": "bˈɜɹmɪŋəm",
+    "experiencing": "ɪkspˈɪɹiənsɪŋ", "ninety": "nˈInti", "deyang": "dəjˈɑŋ", "barry": "bˈæɹi", "carlos": "kˈɑɹlOs", "townsend": "tˈWnzənd", "westlake": "wˈɛstlˌAk", "birmingham": "bˈɜɹmɪŋəm",
     "photo": "fˈOTˌO", "photos": "fˈOTˌOz",                                    # "fˈOTO" loses its last vowel ("foe")
     "coff": "sˌiˌOˌɛfˈɛf",                                                    # initials of a festival, said letter by letter
 }
@@ -54,6 +54,8 @@ CONTEXT = [
     # read: past where the rule below cannot see it
     ("most kids *read* books to kill time", "ɹˈɛd"), ("until they all *read* the last one", "ɹˈɛd"), ("I *read* it twice", "ɹˈɛd"),
     ("I just *read* the article", "ɹˈɛd"), ("I *read* my speech draft", "ɹˈɛd"),
+    # weak words that were heard as another word ("in a school bag", "in the shop", "what I or an")
+    ("not in *his* schoolbag", "hˌɪz"), ("in *this* shop is fresh", "ðˌɪs"), ("what *a* or an", "ˈA"), ("what a or *an*", "ˈæn"),
 ]
 
 BE = set("am is are was were be been being 'm 're 's get gets got getting gotten".split())
