@@ -703,7 +703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "My friends and I played it for hours every day.",
-          "zh": "我和朋友们每天都要玩上好几个小时。",
+          "zh": "我和朋友们那时每天都玩好几个小时。",
           "words": [
             {
               "w": "for hours",
@@ -775,7 +775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The AI soon made a short and slow piece of music.",
-          "zh": "AI 很快就创作出了一段简短而舒缓的乐曲。",
+          "zh": "AI 很快就创作出了一段简短而缓慢的乐曲。",
           "words": [
             {
               "w": "a piece of music",
@@ -955,7 +955,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这位农民对人生有什么看法？",
           "optionsZh": {
-            "A": "努力工作能解决一切。",
+            "A": "工作能解决一切。",
             "B": "现代生活很平静。",
             "C": "有些事情需要等待。",
             "D": "问题必须被控制。"
@@ -985,7 +985,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物情感（结尾的心情）",
-          "analysis": "**① 读题**：推理判断（情感）题。题干问故事结尾 Mark 的感受 → 找最后一段中描写心情的词句。\n**② 定位**：第 5 段：“He suddenly understood a valuable lesson. ... He left the village with a lighter heart that day. He finally got peace of mind.”（他突然明白了一个宝贵的道理……那天他带着轻松了许多的心情离开了村庄。他终于获得了内心的平静。）\n**③ 推理**：原文信息 1 with a lighter heart（心情轻松了）+ 原文信息 2 got peace of mind（内心平静了）+ 开头他 often feels upset → 烦恼得到了化解，心里得到了安慰 → A 项 Comforted（感到宽慰的）。\n**④ 排除**：B 项 Worried（担心的）——是他来村庄之前的状态，时间错位；C 项 Surprised（惊讶的）——suddenly understood 只是说他“突然明白”，结尾强调的是轻松和平静，不是惊讶；D 项 Proud（自豪的）——文中没有任何让他自豪的事，无中生有。\n**结论**：结尾 Mark 感到释然、宽慰。官方答案：A。",
+          "analysis": "**① 读题**：推理判断（情感）题。题干问故事结尾 Mark 的感受 → 找最后一段中描写心情的词句。\n**② 定位**：第 5 段：“He suddenly understood a valuable lesson. ... He left the village with a lighter heart that day. He finally got peace of mind.”（他突然明白了一个宝贵的道理……那天他带着更轻松的心情离开了村庄。他终于获得了内心的平静。）\n**③ 推理**：原文信息 1 with a lighter heart（心情轻松了）+ 原文信息 2 got peace of mind（内心平静了）+ 开头他 often feels upset → 烦恼得到了化解，心里得到了安慰 → A 项 Comforted（感到宽慰的）。\n**④ 排除**：B 项 Worried（担心的）——是他来村庄之前的状态，时间错位；C 项 Surprised（惊讶的）——suddenly understood 只是说他“突然明白”，结尾强调的是轻松和平静，不是惊讶；D 项 Proud（自豪的）——文中没有任何让他自豪的事，无中生有。\n**结论**：结尾 Mark 感到释然、宽慰。官方答案：A。",
           "handout": {
             "core": "a lighter heart + peace of mind → comforted（宽慰的）。",
             "trap": "Worried 是开头的心情，不是结尾的；suddenly 不等于 surprised。",
@@ -1278,7 +1278,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After a while, he asked, \"How do you stay so calm?",
-          "zh": "过了一会儿，他问道：“您怎么能这样平静呢？",
+          "zh": "过了一会儿，他问道：“您是怎么保持这么平静的呢？",
           "words": [
             {
               "w": "after a while",
@@ -1343,7 +1343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The old farmer smiled and pointed to his farm.",
-          "zh": "老农笑了笑，指着他的农田。",
+          "zh": "老农笑了笑，指着他的农场。",
           "words": [
             {
               "w": "point to",
@@ -1605,7 +1605,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He left the village with a lighter heart that day.",
-          "zh": "那天，他带着轻松了许多的心情离开了村庄。",
+          "zh": "那天，他带着更轻松的心情离开了村庄。",
           "words": [
             {
               "w": "with a light heart",
@@ -1832,7 +1832,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 未来的关注点",
-          "analysis": "**① 读题**：推理判断题。题干问人们在不久的将来可能关注什么，关键词 in the near future → 找文中谈“未来”的句子。\n**② 定位**：第⑤段：“However, these far-away satellites will stay in orbit for a very long time. Maybe one day in the near future, humans will need to send \"space garbage trucks\" to clean them up.”（然而，这些遥远的卫星会在轨道上停留很长时间。也许在不久将来的某一天，人类需要派出“太空垃圾车”去把它们清理掉。）\n**③ 推理**：原文信息 1：废弃卫星会长期留在轨道上 + 原文信息 2：将来需要 send \"space garbage trucks\" to clean them up → 人们可能会致力于研发清理太空垃圾的工具 = A 项 Inventing tools to clear space rubbish（space garbage = space rubbish，clean up = clear）。\n**④ 排除**：B 项 Building new satellites for space research（制造新的科研卫星）、C 项 Improving satellites to work much longer（改进卫星使其工作更久）、D 项 Studying orbits for closer weather satellites（为更近的气象卫星研究轨道）——文中谈到未来时只提到清理太空垃圾，这三项都是无中生有。\n**结论**：将来人们可能要研发清理太空垃圾的工具。官方答案：A。",
+          "analysis": "**① 读题**：推理判断题。题干问人们在不久的将来可能把重点放在什么上，关键词 in the near future → 找文中谈“未来”的句子。\n**② 定位**：第⑤段：“However, these far-away satellites will stay in orbit for a very long time. Maybe one day in the near future, humans will need to send \"space garbage trucks\" to clean them up.”（然而，这些遥远的卫星会在轨道上停留很长时间。也许在不久将来的某一天，人类需要派出“太空垃圾车”去把它们清理掉。）\n**③ 推理**：原文信息 1：废弃卫星会长期留在轨道上 + 原文信息 2：将来需要 send \"space garbage trucks\" to clean them up → 人们可能会致力于研发清理太空垃圾的工具 = A 项 Inventing tools to clear space rubbish（space garbage = space rubbish，clean up = clear）。\n**④ 排除**：B 项 Building new satellites for space research（制造新的科研卫星）、C 项 Improving satellites to work much longer（改进卫星使其工作更久）、D 项 Studying orbits for closer weather satellites（为更近的气象卫星研究轨道）——文中谈到未来时只提到清理太空垃圾，这三项都是无中生有。\n**结论**：将来人们可能要研发清理太空垃圾的工具。官方答案：A。",
           "handout": {
             "core": "space garbage trucks to clean them up → tools to clear space rubbish。",
             "trap": "B、C、D 听起来都像航天发展方向，但原文没有提到，属于无中生有。",
@@ -1843,11 +1843,11 @@ window.JINAN_PAPERS.push({
               "in the near future 在不久的将来"
             ]
           },
-          "stemZh": "在不久的将来，人们可能会关注什么？",
+          "stemZh": "在不久的将来，人们可能会把重点放在什么上？",
           "optionsZh": {
             "A": "发明清理太空垃圾的工具。",
             "B": "建造用于太空研究的新卫星。",
-            "C": "改进卫星，使其工作得更久。",
+            "C": "改进卫星，使其工作的时间长得多。",
             "D": "为距离更近的气象卫星研究轨道。"
           }
         }
@@ -1885,7 +1885,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Where Do Old Satellites Go?",
-          "zh": "旧卫星都去哪儿了？",
+          "zh": "旧卫星会去哪儿？",
           "words": [
             {
               "w": "satellite",
@@ -2495,7 +2495,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 研究结论（最高级的同义替换）",
-          "analysis": "**① 读题**：细节理解题。题干问从《自然·城市》（Nature Cities）发表的研究中能得知什么 → 找第 4 段 a study published in Nature Cities，逐项核对。\n**② 定位**：第 4 段：“In 2025, a study published in Nature Cities shows that just 15 minutes of outdoor time can bring huge positive changes. ... After studying different green spaces, researchers found that urban forests produce the best effects, because they can shelter people from noisy and polluted urban environments.”（2025 年发表在《自然·城市》上的一项研究表明，仅 15 分钟的户外时光就能带来巨大的积极变化……研究人员在研究了不同的绿地后发现，城市森林的效果最好，因为它们能为人们遮挡嘈杂、污染的城市环境。）\n**③ 推理**：urban forests produce the best effects（城市森林产生最好的效果）= C 项 Urban forests benefit people most（城市森林对人最有益）。\n**④ 排除**：A 项 Valley hiking beats city park visits（山谷徒步胜过逛城市公园）——第 3 段 whether you are hiking in wild valleys or resting on a common park bench 说的是在哪儿都可以，而且那是 Richardson 的观点，不是该研究的结论；B 项 Longer outdoor time brings better effects（户外时间越长效果越好）——研究强调 just 15 minutes 就有效，并没有说越久越好，无中生有；D 项 Green spaces help stop noise and pollution（绿地有助于阻止噪音和污染）——原文 shelter people from ... 是让人避开噪音和污染，并不是消除它们，而且说的是 urban forests，不是所有绿地。\n**结论**：研究发现城市森林对人的益处最大。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。题干问从《自然·城市》（Nature Cities）发表的研究中能得知什么 → 找第 4 段 a study published in Nature Cities，逐项核对。\n**② 定位**：第 4 段：“In 2025, a study published in Nature Cities shows that just 15 minutes of outdoor time can bring huge positive changes. ... After studying different green spaces, researchers found that urban forests produce the best effects, because they can shelter people from noisy and polluted urban environments.”（2025 年发表在《自然·城市》上的一项研究表明，仅 15 分钟的户外时光就能带来巨大的积极变化……研究人员在研究了不同的绿地后发现，城市森林的效果最好，因为它们能保护人们免受嘈杂、受污染的城市环境的影响。）\n**③ 推理**：urban forests produce the best effects（城市森林产生最好的效果）= C 项 Urban forests benefit people most（城市森林对人最有益）。\n**④ 排除**：A 项 Valley hiking beats city park visits（山谷徒步胜过逛城市公园）——第 3 段 whether you are hiking in wild valleys or resting on a common park bench 说的是在哪儿都可以，而且那是 Richardson 的观点，不是该研究的结论；B 项 Longer outdoor time brings better effects（户外时间越长效果越好）——研究强调 just 15 minutes 就有效，并没有说越久越好，无中生有；D 项 Green spaces help stop noise and pollution（绿地有助于阻止噪音和污染）——原文 shelter people from ... 是让人避开噪音和污染，并不是消除它们，而且说的是 urban forests，不是所有绿地。\n**结论**：研究发现城市森林对人的益处最大。官方答案：C。",
           "handout": {
             "core": "produce the best effects = benefit people most。",
             "trap": "D 项把 shelter people from noise（让人避开噪音）偷换成 stop noise（阻止噪音）。",
@@ -2769,7 +2769,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the first year, he wrote over 50,000 words of notes, and the total number doubled by the end of the second year.",
-          "zh": "第一年，他写下了五万多字的笔记，到第二年年底，笔记总数翻了一番。",
+          "zh": "第一年，他写下了五万多个单词的笔记，到第二年年底，总词数翻了一番。",
           "words": [
             {
               "w": "note",
@@ -2835,7 +2835,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Today, Richardson has become one of the world's leading researchers on <u>nature connectedness</u>.",
-          "zh": "如今，Richardson 已成为世界上研究“自然联结”的顶尖学者之一。",
+          "zh": "如今，Richardson 已成为世界上“自然联结”方面的顶尖研究者之一。",
           "words": [
             {
               "w": "leading",
@@ -2852,7 +2852,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "现在完成时",
               "part": "has become",
-              "note": "现在完成时表示过去的变化造成现在的结果：他现在已经是顶尖学者。become 是非延续性动词，不能和 for + 一段时间连用。"
+              "note": "现在完成时表示过去的变化造成现在的结果：他现在已经是顶尖研究者。become 是非延续性动词，不能和 for + 一段时间连用。"
             },
             {
               "g": "名词复数·one of + 复数",
@@ -3050,7 +3050,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After studying different green spaces, researchers found that urban forests produce the best effects, because they can shelter people from noisy and polluted urban environments.",
-          "zh": "研究人员在研究了不同的绿地后发现，城市森林的效果最好，因为它们能为人们遮挡嘈杂、污染的城市环境。",
+          "zh": "研究人员在研究了不同的绿地后发现，城市森林的效果最好，因为它们能保护人们免受嘈杂、受污染的城市环境的影响。",
           "words": [
             {
               "w": "urban",
@@ -3290,7 +3290,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Smart learning also makes teaching more effective.",
-          "zh": "智慧学习也让教学变得更加高效。"
+          "zh": "智慧学习也让教学变得更加有效。"
         },
         {
           "key": "E",
@@ -3349,12 +3349,12 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "七选五 · 段首主题句（概括全段）",
-          "analysis": "**① 空格位置**：第 3 段段首，是本段的主题句，要能概括本段内容。\n**② 线索**：空后：“AI systems can mark homework by themselves, examine mistakes and find what knowledge students have not mastered. This saves teachers much time on checking homework. Teachers can use the free time to give one-to-one help and prepare better lessons for the whole class.”（AI 系统能自动批改作业、分析错误、找出学生没有掌握的知识。这为老师节省了大量批改作业的时间。老师可以利用空出来的时间进行一对一辅导、为全班准备更好的课。）——全段都围绕“老师”和“教学”。\n**③ 代入验证**：D 项“Smart learning also makes teaching more effective.”（智慧学习也让教学变得更加高效。）teaching 对应全段的 teachers、mark homework、prepare better lessons；also 表示在第 2 段“对学生的好处”之外再讲“对教学的好处”。连读：智慧学习也让教学更高效。AI 系统能自动批改作业……为老师节省大量时间……总分关系清楚。\n**④ 排除**：E 项讲 learning（学生的学习），与本段的“老师”不符；F 项 For them 放在段首，them 找不到指代对象；C 项讲 AI 解决学习问题，不能概括“帮老师批改作业、节省时间”。\n**结论**：第 43 空是本段主题句，讲智慧学习让教学更高效。官方答案：D。",
+          "analysis": "**① 空格位置**：第 3 段段首，是本段的主题句，要能概括本段内容。\n**② 线索**：空后：“AI systems can mark homework by themselves, examine mistakes and find what knowledge students have not mastered. This saves teachers much time on checking homework. Teachers can use the free time to give one-to-one help and prepare better lessons for the whole class.”（AI 系统能自动批改作业、分析错误、找出学生没有掌握的知识。这为老师节省了大量批改作业的时间。老师可以利用空出来的时间进行一对一辅导、为全班准备更好的课。）——全段都围绕“老师”和“教学”。\n**③ 代入验证**：D 项“Smart learning also makes teaching more effective.”（智慧学习也让教学变得更加有效。）teaching 对应全段的 teachers、mark homework、prepare better lessons；also 表示在第 2 段“对学生的好处”之外再讲“对教学的好处”。连读：智慧学习也让教学更有效。AI 系统能自动批改作业……为老师节省大量时间……总分关系清楚。\n**④ 排除**：E 项讲 learning（学生的学习），与本段的“老师”不符；F 项 For them 放在段首，them 找不到指代对象；C 项讲 AI 解决学习问题，不能概括“帮老师批改作业、节省时间”。\n**结论**：第 43 空是本段主题句，讲智慧学习让教学更有效。官方答案：D。",
           "handout": {
             "core": "段首空 = 主题句：全段讲 teachers → 选含 teaching 的 D；also 表示递进出新的一点。",
             "trap": "E 项也是“好处”，但讲的是学生的学习，与本段话题不符。",
             "vocab": [
-              "effective adj. 高效的",
+              "effective adj. 有效的",
               "mark v. 批改",
               "one-to-one adj. 一对一的"
             ]
@@ -3399,7 +3399,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "七选五 AI 智慧学习 · 衔接线索解题讲义",
         "corePoints": [
-          "文章脉络：现象（花时间多却收效少，仍用老办法）→ 优势一：个性化教育（学生）→ 优势二：让教学更高效（老师）→ 优势三：共享优质资源（偏远、贫困地区）→ 风险与平衡（不能过度依赖 AI）。",
+          "文章脉络：现象（花时间多却收效少，仍用老办法）→ 优势一：个性化教育（学生）→ 优势二：让教学更有效（老师）→ 优势三：共享优质资源（偏远、贫困地区）→ 风险与平衡（不能过度依赖 AI）。",
           "段首主题句（43）：先概括全段内容——本段每句都讲老师、批改作业，主题句就要谈 teaching；also 表示在前一段基础上再加一点。",
           "逻辑词线索：However（41）表转折“明明效果差却仍坚持”；As a result（42）表结果，前因是“AI 调整任务适应每个学生”。",
           "指代线索：For them（44）的 them 回指 Students in poor areas；Such worries（45）概括前文专家的两条担忧。",
@@ -3414,7 +3414,7 @@ window.JINAN_PAPERS.push({
           "personalized 个性化的",
           "in real time 实时地",
           "master 掌握",
-          "effective 高效的",
+          "effective 有效的",
           "resource 资源",
           "uniform 统一的",
           "weaken 削弱",
@@ -3740,12 +3740,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[43|Smart learning also makes teaching more effective.]]",
-          "zh": "智慧学习也让教学变得更加高效。",
+          "zh": "智慧学习也让教学变得更加有效。",
           "words": [
             {
               "w": "effective",
               "pos": "adj.",
-              "zh": "有效的；高效的"
+              "zh": "有效的"
             }
           ],
           "grammar": [
@@ -4326,7 +4326,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 提建议（first ... Then ...）",
-          "analysis": "**① 空格位置**：对话第 5 轮，Cathy 答语的开头，回答 David 的问题“I can't memorize my speech well. Any advice?”（我总背不好演讲稿。你有什么建议吗？）\n**② 线索**：空前问“建议”→ 空格应给出建议；空后：“Then remember the key words. After all, nobody knows your speech except you.”（然后记住关键词。毕竟，除了你自己，没人知道你的演讲稿。）——Then（然后）说明空格是第一步。\n**③ 代入验证**：D 项“Create a speech outline first.”（先列一个演讲提纲。）first ... Then ... 构成先后顺序：先列提纲，再记关键词，正是背演讲稿的好方法。连读：“有什么建议吗？”——“先列一个演讲提纲。然后记住关键词……”\n**④ 排除**：C 项 You must remember each word.（你必须记住每个字。）与空后“记住关键词就行”“反正没人知道你的稿子”相矛盾；A 项 There are 18 speakers in total.（总共有 18 位演讲者。）、B 项 They eat well and sleep well.（他们吃得好、睡得好。）都不是建议，答非所问。\n**结论**：第 49 空给出第一步建议，与 Then 呼应。官方答案：D。",
+          "analysis": "**① 空格位置**：对话第 5 轮，Cathy 答语的开头，回答 David 的问题“I can't memorize my speech well. Any advice?”（我背不好演讲稿。你有什么建议吗？）\n**② 线索**：空前问“建议”→ 空格应给出建议；空后：“Then remember the key words. After all, nobody knows your speech except you.”（然后记住关键词。毕竟，除了你自己，没人知道你的演讲稿。）——Then（然后）说明空格是第一步。\n**③ 代入验证**：D 项“Create a speech outline first.”（先列一个演讲提纲。）first ... Then ... 构成先后顺序：先列提纲，再记关键词，正是背演讲稿的好方法。连读：“有什么建议吗？”——“先列一个演讲提纲。然后记住关键词……”\n**④ 排除**：C 项 You must remember each word.（你必须记住每个字。）与空后“记住关键词就行”“反正没人知道你的稿子”相矛盾；A 项 There are 18 speakers in total.（总共有 18 位演讲者。）、B 项 They eat well and sleep well.（他们吃得好、睡得好。）都不是建议，答非所问。\n**结论**：第 49 空给出第一步建议，与 Then 呼应。官方答案：D。",
           "handout": {
             "core": "Then 前面是第一步：Create a speech outline first → Then remember the key words。",
             "trap": "C 项“记住每个字”与“只记关键词”的思路相矛盾。",
@@ -4587,7 +4587,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "David: One more thing, I can't memorize my speech well. Any advice?",
-          "zh": "David：还有一件事，我总背不好演讲稿。你有什么建议吗？",
+          "zh": "David：还有一件事，我背不好演讲稿。你有什么建议吗？",
           "words": [
             {
               "w": "memorize",
@@ -5166,7 +5166,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · rush to（急切的心情）",
-          "analysis": "**① 语境**：钱终于攒够了，他……到商店，去取那辆心仪的自行车。\n**② 空格要求**：动词过去式，与 to the shop 搭配，并体现他迫不及待的心情（下文 excited）。\n**③ 逐项辨析**：A. flew 飞——不可能坐飞机去商店；B. rushed 冲、急忙赶去——rush to the shop 急忙赶到商店，体现迫不及待；C. moved 移动；搬家——move to 常指“搬到某地”，不合语境；D. drove 开车——James 还是个没有自行车的孩子，不会开车。只有 B 符合。\n**④ 代入验证**：He rushed to the shop to pick up the bicycle he wanted.（他急忙赶到商店，去取他想要的那辆自行车。）\n**结论**：rush to 体现急切的心情。官方答案：B。",
+          "analysis": "**① 语境**：钱终于攒够了，他……到商店，去取那辆心仪的自行车。\n**② 空格要求**：动词过去式，与 to the shop 搭配，并体现他兴奋、急切的心情（下文 excited）。\n**③ 逐项辨析**：A. flew 飞——不可能坐飞机去商店；B. rushed 冲、急忙赶去——rush to the shop 急忙赶到商店，体现迫不及待；C. moved 移动；搬家——move to 常指“搬到某地”，不合语境；D. drove 开车——James 还是个没有自行车的孩子，不会开车。只有 B 符合。\n**④ 代入验证**：He rushed to the shop to pick up the bicycle he wanted.（他急忙赶到商店，去取他想要的那辆自行车。）\n**结论**：rush to 体现急切的心情。官方答案：B。",
           "handout": {
             "core": "rush to the shop 急忙赶去商店，体现迫不及待。",
             "trap": "drove 不符合人物身份：James 是孩子，不会开车。",
@@ -5207,7 +5207,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "副词辨析 · 情感一致（proudly）",
-          "analysis": "**① 语境**：他骑车回家，兴奋地想把新自行车展示给朋友们看。\n**② 空格要求**：副词，修饰 rode home，要与后面 excited to show his new bicycle to his friends 的心情一致；他是靠自己挣钱买到车的。\n**③ 逐项辨析**：A. proudly 自豪地——靠自己三个月的努力买到自行车，又急着向朋友展示，自然很自豪；B. calmly 平静地、C. quietly 安静地——都与 excited 相矛盾；D. safely 安全地——与心情无关，体现不出“急着展示”的情绪。只有 A 符合。\n**④ 代入验证**：He rode home proudly, excited to show his new bicycle to his friends.（他自豪地骑车回家，迫不及待地想把新自行车展示给朋友们看。）\n**结论**：excited + 靠自己挣钱买车 → proudly。官方答案：A。",
+          "analysis": "**① 语境**：他骑车回家，兴奋地想把新自行车展示给朋友们看。\n**② 空格要求**：副词，修饰 rode home，要与后面 excited to show his new bicycle to his friends 的心情一致；他是靠自己挣钱买到车的。\n**③ 逐项辨析**：A. proudly 自豪地——靠自己三个月的努力买到自行车，又急着向朋友展示，自然很自豪；B. calmly 平静地、C. quietly 安静地——都与 excited 相矛盾；D. safely 安全地——与心情无关，体现不出“急着展示”的情绪。只有 A 符合。\n**④ 代入验证**：He rode home proudly, excited to show his new bicycle to his friends.（他自豪地骑车回家，兴奋地想把新自行车展示给朋友们看。）\n**结论**：excited + 靠自己挣钱买车 → proudly。官方答案：A。",
           "handout": {
             "core": "excited to show ... + 用自己的钱买的 → proudly。",
             "trap": "calmly / quietly 与 excited 情绪相反。",
@@ -5216,7 +5216,7 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的"
             ]
           },
-          "stemZh": "第 63 空：他______骑车回家，迫不及待地想把新自行车展示给朋友们看。",
+          "stemZh": "第 63 空：他______骑车回家，兴奋地想把新自行车展示给朋友们看。",
           "optionsZh": {
             "A": "自豪地",
             "B": "平静地",
@@ -5829,7 +5829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "He rode home [[63|proudly]], excited to show his new bicycle to his friends.",
-          "zh": "他自豪地骑车回家，迫不及待地想把新自行车展示给朋友们看。",
+          "zh": "他自豪地骑车回家，兴奋地想把新自行车展示给朋友们看。",
           "words": [
             {
               "w": "proudly",
@@ -5961,7 +5961,8 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古代的",
               "remains n. 遗迹；遗骸"
             ]
-          }
+          },
+          "stemZh": "多年来，他一直在全国各地的建筑工地、路边和河岸______（look）古生物遗迹。"
         },
         {
           "id": "67",
@@ -5981,7 +5982,8 @@ window.JINAN_PAPERS.push({
               "become interested in 对……产生兴趣",
               "Grade Seven 七年级"
             ]
-          }
+          },
+          "stemZh": "倪子杰 2006 年出生于广州，上七年级______开始对化石产生兴趣。"
         },
         {
           "id": "68",
@@ -6001,7 +6003,8 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；靠自己",
               "knowledge n. 知识"
             ]
-          }
+          },
+          "stemZh": "早期没有任何专业人士的帮助，他靠______（he）获取知识。"
         },
         {
           "id": "69",
@@ -6021,7 +6024,8 @@ window.JINAN_PAPERS.push({
               "sample n. 标本",
               "weigh v. 重……"
             ]
-          }
+          },
+          "stemZh": "______父亲的支持，他已经走遍了中国 122 个地方，收集了 7000 多件化石标本，总重超过 7 吨。"
         },
         {
           "id": "70",
@@ -6041,7 +6045,8 @@ window.JINAN_PAPERS.push({
               "leaf n. 叶子",
               "among prep. 在……之中"
             ]
-          }
+          },
+          "stemZh": "他在佛山发现的一块特别的羊蹄甲叶片化石，是他所有发现中______（important）化石之一。"
         },
         {
           "id": "71",
@@ -6060,7 +6065,8 @@ window.JINAN_PAPERS.push({
               "expert n. 专家",
               "research article 研究文章；论文"
             ]
-          }
+          },
+          "stemZh": "他和专家们一起研究这块化石，并______（write）关于它的研究文章。"
         },
         {
           "id": "72",
@@ -6071,7 +6077,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "名词 · 可数名词复数",
-          "analysis": "**① 句子结构**：主干 He got advice ... and took part in research ___（他得到了指导，并参与了科研……），空格是 took part in 的宾语中心词，research 作定语修饰它。\n**② 判断形式**：task（任务）是可数名词；空格前没有 a / the / this 等限定词，单数可数名词不能单独使用，所以要用复数表示泛指“一些科研任务”。\n**③ 得出答案**：task → tasks（直接加 -s）。\n**④ 代入验证**：He got advice from top experts and took part in research tasks.（他得到了顶尖专家的指导，还参与了科研任务。）\n**结论**：官方答案：tasks。",
+          "analysis": "**① 句子结构**：主干 He got advice ... and took part in research ___（他得到了建议，并参与了科研……），空格是 took part in 的宾语中心词，research 作定语修饰它。\n**② 判断形式**：task（任务）是可数名词；空格前没有 a / the / this 等限定词，单数可数名词不能单独使用，所以要用复数表示泛指“一些科研任务”。\n**③ 得出答案**：task → tasks（直接加 -s）。\n**④ 代入验证**：He got advice from top experts and took part in research tasks.（他得到了顶尖专家的建议，还参与了科研任务。）\n**结论**：官方答案：tasks。",
           "handout": {
             "core": "可数名词前没有限定词 → 用复数 tasks。",
             "trap": "research 在这里作定语，真正的中心词是 task，单复数看 task。",
@@ -6080,7 +6086,8 @@ window.JINAN_PAPERS.push({
               "task n. 任务",
               "top adj. 顶尖的"
             ]
-          }
+          },
+          "stemZh": "他得到了顶尖专家的建议，还参与了科研______（task）。"
         },
         {
           "id": "73",
@@ -6100,7 +6107,8 @@ window.JINAN_PAPERS.push({
               "experience n. 经验",
               "challenge n. 挑战"
             ]
-          }
+          },
+          "stemZh": "尽管他有丰富的实践经验，但薄弱的英语给他带来了______很大的挑战。"
         },
         {
           "id": "74",
@@ -6119,7 +6127,8 @@ window.JINAN_PAPERS.push({
               "course n. 课程",
               "further one's studies 深造"
             ]
-          }
+          },
+          "stemZh": "他希望______（finish）更多课程，然后到大学里深造。"
         },
         {
           "id": "75",
@@ -6139,7 +6148,8 @@ window.JINAN_PAPERS.push({
               "lifelong adj. 终身的",
               "reach one's goal 实现目标"
             ]
-          }
+          },
+          "stemZh": "为了实现目标，他所有的空闲时间都将______（put）到他毕生的兴趣和未来的化石研究中。"
         }
       ],
       "handout": {
@@ -6470,7 +6480,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A special Bauhinia leaf fossil he found in Foshan is one of [[70|the most important]] fossils among all his discoveries.",
-          "zh": "他在佛山发现的一块特别的羊蹄甲（紫荆属）叶片化石，是他所有发现中最重要的化石之一。",
+          "zh": "他在佛山发现的一块特别的羊蹄甲叶片化石，是他所有发现中最重要的化石之一。",
           "words": [
             {
               "w": "leaf",
@@ -6550,12 +6560,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He got advice from top experts and took part in research [[72|tasks]].",
-          "zh": "他得到了顶尖专家的指导，还参与了科研任务。",
+          "zh": "他得到了顶尖专家的建议，还参与了科研任务。",
           "words": [
             {
               "w": "advice",
               "pos": "n.",
-              "zh": "建议；指导"
+              "zh": "建议"
             },
             {
               "w": "top",
@@ -6781,7 +6791,8 @@ window.JINAN_PAPERS.push({
               "dictionary n. 字典",
               "by doing sth 通过做某事"
             ]
-          }
+          },
+          "stemZh": "A：Lin Na，你怎样学习新的英语单词？\nB：______。"
         },
         {
           "id": "77",
@@ -6819,7 +6830,8 @@ window.JINAN_PAPERS.push({
               "the number of ……的数量",
               "hunger n. 饥饿"
             ]
-          }
+          },
+          "stemZh": "A：Chen Lei，你为什么最敬佩袁隆平？\nB：______。"
         },
         {
           "id": "78",
@@ -6853,7 +6865,8 @@ window.JINAN_PAPERS.push({
               "go for a picnic 去野餐",
               "together adv. 一起"
             ]
-          }
+          },
+          "stemZh": "A：嗨，Rick。______？\nB：是的，而且我的家人会和我一起去。"
         },
         {
           "id": "79",
@@ -6887,7 +6900,8 @@ window.JINAN_PAPERS.push({
               "sandstorm n. 沙尘暴",
               "plant v. 种植"
             ]
-          }
+          },
+          "stemZh": "A：Sam，村民们为解决沙尘暴做了些什么？\nB：______。"
         },
         {
           "id": "80",
@@ -6916,7 +6930,8 @@ window.JINAN_PAPERS.push({
               "build v. 建造（built）",
               "since then 从那以后"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：1995 年。从那以后，它已成为中国一个重要的火车站。"
         }
       ],
       "handout": {
@@ -6970,7 +6985,8 @@ window.JINAN_PAPERS.push({
               "sweep away 扫走",
               "teamwork n. 团队合作"
             ]
-          }
+          },
+          "stemZh": "参考词汇的中文：临时地；积水；跳远"
         }
       ],
       "handout": {
@@ -6990,7 +7006,7 @@ window.JINAN_PAPERS.push({
           "track 跑道",
           "the long jump 跳远",
           "temporarily 临时地",
-          "worried 着急的",
+          "worried 担心的",
           "as soon as 一……就……",
           "sweep away 扫走",
           "broom 扫帚",
@@ -7105,7 +7121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Students waited under umbrellas, looking worried.",
-          "zh": "同学们撑着伞在雨中等待，看上去很着急。",
+          "zh": "同学们撑着伞在雨中等待，看上去很担心。",
           "words": [
             {
               "w": "umbrella",
@@ -7115,7 +7131,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "worried",
               "pos": "adj.",
-              "zh": "担心的；着急的"
+              "zh": "担心的；担忧的"
             }
           ],
           "grammar": [
@@ -7163,12 +7179,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Soon the runners were ready at the starting line again.",
-          "zh": "很快，运动员们又在起跑线上做好了准备。",
+          "zh": "很快，赛跑选手们又在起跑线上做好了准备。",
           "words": [
             {
               "w": "runner",
               "pos": "n.",
-              "zh": "赛跑者；运动员"
+              "zh": "赛跑者；赛跑选手"
             },
             {
               "w": "be ready",
@@ -7367,7 +7383,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "图①（下）：撑伞等待的同学——用现在分词写神态",
-            "detail": "图①的前景是两个撑伞的同学站在积水的跑道边。写成 Students waited under umbrellas, looking worried. 主句写动作（waited under umbrellas），现在分词短语 looking worried 写伴随的神态（看上去很着急）。looking 的逻辑主语就是 students，用法正确。",
+            "detail": "图①的前景是两个撑伞的同学站在积水的跑道边。写成 Students waited under umbrellas, looking worried. 主句写动作（waited under umbrellas），现在分词短语 looking worried 写伴随的神态（看上去很担心）。looking 的逻辑主语就是 students，用法正确。",
             "write": "Students waited under umbrellas, looking worried.",
             "why": "图中的人物和细节都写到了；分词作伴随状语一句话写出两层意思，是九年级的加分结构。"
           },
@@ -7523,10 +7539,10 @@ window.JINAN_PAPERS.push({
           {
             "w": "worried",
             "pos": "adj.",
-            "zh": "担心的；着急的",
-            "note": "look worried 看上去很着急",
+            "zh": "担心的；担忧的",
+            "note": "look worried 看上去很担心",
             "inEssay": "looking worried",
-            "inEssayZh": "看上去很着急"
+            "inEssayZh": "看上去很担心"
           },
           {
             "w": "as soon as",
@@ -7598,9 +7614,9 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Students waited under umbrellas, looking worried.",
-            "zh": "同学们撑着伞在雨中等待，看上去很着急。",
+            "zh": "同学们撑着伞在雨中等待，看上去很担心。",
             "pattern": "主语 + 谓语, doing …（现在分词作伴随状语）",
-            "note": "分词的逻辑主语要和句子主语一致（是 students 看上去着急）。迁移：The children ran out of the classroom, laughing happily."
+            "note": "分词的逻辑主语要和句子主语一致（是 students 看上去担心）。迁移：The children ran out of the classroom, laughing happily."
           },
           {
             "en": "As soon as the rain stopped, we all swept the water away with brooms.",

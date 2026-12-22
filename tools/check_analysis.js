@@ -84,7 +84,7 @@ for (const f of files) {
     else for (const m of [x.idea, x.answer, ...(x.options || []).map((o) => o.reason), ...(x.steps || []).map((y) => [].concat(y.work, y.why || "").join(""))].join("\n").matchAll(/“([^”]{8,})”/g)) { const y = strip(m[1]).replace(/\*/g, ""); if (y.length > 7 && !m[1].split(/……|\.\.\./).every((z) => all.includes(strip(z).replace(/\*/g, "")))) w.push(`${q.num} 引文不在原卷里：“${m[1].slice(0, 36)}”`); }
     if ((x.knowledge || []).length > (math ? 4 : 2)) w.push(`${q.num} 知识点太多`);
     if ((x.options || []).some((o) => String(o.reason || "").length < 5)) w.push(`${q.num} 有选项理由太短`);
-    if (/绝杀|秒杀|满分模板|名师精析|雷达/.test(t)) e.push(`${q.num} 有口号式用语`);
+    if (/绝杀|秒杀|满分模板|名师精析|雷达(?:定位|扫描)?法/.test(t)) e.push(`${q.num} 有口号式用语`);
   }));
   Object.keys(A.q).forEach((k) => { if (!used.has(k)) e.push(`多余的键 ${k}`); });
   Object.entries(A.s || {}).forEach(([sid, x]) => {

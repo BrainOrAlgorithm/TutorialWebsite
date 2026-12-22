@@ -117,12 +117,12 @@
 "29": {
   ask: "问的是：故事结尾时，Mark 是什么感受。只看最后一段里说他心情的词。",
   m: [
-    ["A|Comforted","心情一样",26,"with a lighter heart","light 在这里是“轻松的”，lighter 是“更轻松的”。Mark 离开村庄时，心情比来的时候轻松了许多。","感到宽慰的","带着轻松了许多的心情"],
+    ["A|Comforted","心情一样",26,"with a lighter heart","light 在这里是“轻松的”，lighter 是“更轻松的”。Mark 离开村庄时，心情比来的时候更轻松了。","感到宽慰的","带着更轻松的心情"],
     ["A|Comforted","心情一样",27,"peace of mind","最后一句说，他得到了 peace of mind（内心的平静）。心里不再烦了，就是感到宽慰。","感到宽慰的","内心的平静"],
     ["27|finally","和开头不一样",2,"often feels upset about his life","finally 是“终于”。故事开头，Mark 常常对生活感到心烦。到了结尾，他终于平静下来了。","终于","常常对自己的生活感到心烦"] ],
   l: "Mark 的心情轻松了，内心也平静了，所以选 A：感到宽慰的。",
   w: {
-    A: "a lighter heart（轻松了许多的心情）和 peace of mind（内心的平静）说的都是心里得到了宽慰。",
+    A: "a lighter heart（更轻松的心情）和 peace of mind（内心的平静）说的都是心里得到了宽慰。",
     B: "担忧是故事开头的心情。结尾时，他的心情已经轻松了。",
     C: "原文说 suddenly understood（突然明白了），说的是他一下子想通了，不是惊讶。",
     D: "原文没有说他自豪，只说他心情轻松、内心平静。" },
@@ -200,7 +200,7 @@
   k: "文章结构：看哪几段是一组",
   e: "容易错选 A，因为 ②③④ 看着像三个部分，但 ② 和 ③ 讲的都是低轨道，只能算一组。" },
 "35": {
-  ask: "问的是：在不久的将来，人们可能会关注什么。找到文章里说到“将来”的那一句，就在第 5 段。",
+  ask: "问的是：在不久的将来，人们可能会把重点放在什么上。找到文章里说到“将来”的那一句，就在第 5 段。",
   m: [
     ["题目|in the near future","就是这个时候",19,"one day in the near future","题目问 in the near future（在不久的将来）。第 5 段这一句说的也是不久将来的某一天，答案就在这里。","在不久的将来","在不久将来的某一天"],
     ["A|space rubbish","意思相同",19,"space garbage","rubbish 和 garbage 都是“垃圾”。所以 space rubbish 和 space garbage 都是“太空垃圾”。","太空垃圾","太空垃圾"],
@@ -210,7 +210,7 @@
   w: {
     A: "和原文的 send “space garbage trucks” to clean them up（派出“太空垃圾车”去把它们清理掉）意思一致。",
     B: "原文没有说要造新卫星，说到将来时，只说也许需要清理旧卫星。",
-    C: "原文没有说要让卫星工作得更久，说到将来时，只说也许需要清理旧卫星。",
+    C: "原文没有说要让卫星工作的时间长得多，说到将来时，只说也许需要清理旧卫星。",
     D: "原文没有说要为气象卫星研究轨道，说到将来时，只说也许需要清理旧卫星。" },
   k: "推断将来：找 in the near future",
   e: "B、C、D 听起来都像航天要做的事，容易凭感觉选，但原文说到将来时没有提到它们。" },
@@ -253,9 +253,9 @@
     A: "原文没有比较山谷和公园。第 3 段说，无论在山谷徒步还是坐在公园长椅上，都要留意身边的细节。",
     B: "原文说 just 15 minutes（仅仅 15 分钟）就能带来巨大的积极变化，没有说时间越长越好。",
     C: "和原文的 urban forests produce the best effects（城市森林的效果最好）意思一样。",
-    D: "原文说城市森林能 shelter people from（为人们遮挡）嘈杂、污染的环境，没有说所有绿地都能阻止噪音和污染。" },
+    D: "原文说城市森林能 shelter people from（保护人们免受）嘈杂、受污染的环境的影响，没有说所有绿地都能阻止噪音和污染。" },
   k: "细节理解：找研究的发现",
-  e: "容易错选 D，因为原文有 noisy and polluted（嘈杂、污染的）。但那是说城市森林能替人遮挡，不是让噪音和污染停下来。" },
+  e: "容易错选 D，因为原文有 noisy and polluted（嘈杂、受污染的）。但那是说城市森林能保护人不受影响，不是让噪音和污染停下来。" },
 "39": {
   ask: "问的是：Richardson 认为，从大自然中获益的真正关键是什么。先在第 3 段找到他说“真正秘诀”的那一句。",
   m: [
@@ -324,12 +324,12 @@
   e: "容易错选 D，因为它也是说好处，但 teaching（教学）说的是老师，这一段讲的是学生学习。" },
 "43": {
   ask: "这一空是第 3 段的第一句，要能把整段话都概括进去。先看这一段后面讲的是谁、得到了什么好处。",
-  z: "智慧学习也让教学变得更加高效",
+  z: "智慧学习也让教学变得更加有效",
   m: [
     ["D|teaching","说的都是老师",16,"saves teachers much time on checking homework","teaching 是“教学”，也就是老师的工作。这一段说 AI 能批改作业，为老师们节省时间，讲的正是老师。","教学","为老师们节省了大量批改作业的时间"],
-    ["D|effective","具体就是",17,"prepare better lessons for the whole class","effective 是“高效的”。老师有了空出来的时间，就能一对一辅导，还能准备更好的课。这就是教学更高效了。","高效","为全班准备更好的课"],
+    ["D|effective","具体就是",17,"prepare better lessons for the whole class","effective 是“有效的”。老师有了空出来的时间，就能一对一辅导，还能准备更好的课。这就是教学更有效了。","有效","为全班准备更好的课"],
     ["D|also","又一个好处",8,"One great advantage","第 2 段已经讲了一大优势，说的是学生的学习。这里用 also（也），说明要讲另一个好处。","也","一大优势"] ],
-  l: "这一段讲的都是 AI 怎样帮老师教学，所以第一句填 D：智慧学习也让教学更加高效。",
+  l: "这一段讲的都是 AI 怎样帮老师教学，所以第一句填 D：智慧学习也让教学更加有效。",
   w: {
     A: "“从你能做的事情开始”和这一段讲的批改作业、备课没有关系，是多出来的选项。",
     B: "“旧的学习方式”是第 1 段的内容，填在第 41 空。",
@@ -425,7 +425,7 @@
   z: "先列一个演讲提纲",
   m: [
     ["____","回答的是",10,"Any advice","上一句 David 问 Any advice?（你有什么建议吗？）。所以这一空要说一个建议。","","你有什么建议吗"],
-    ["D|a speech outline","用来解决它",10,"can't memorize my speech well","David 说他总背不好演讲稿。outline 是“提纲”，把要讲的几点列出来，就容易记住了。","一个演讲提纲","总背不好演讲稿"],
+    ["D|a speech outline","用来解决它",10,"can't memorize my speech well","David 说他背不好演讲稿。outline 是“提纲”，把要讲的几点列出来，就容易记住了。","一个演讲提纲","背不好演讲稿"],
     ["D|first","后面还有一步",11,"Then remember the key words","first 是“先”，Then 是“然后”。先列提纲，然后记住关键词，两步正好连起来。","先","然后记住关键词"] ],
   l: "David 要建议，后面又有“然后”，所以这里是第一步，选 D：先列一个演讲提纲。",
   w: {
@@ -517,7 +517,7 @@
     A: ["n.","tell the truth 说实话","At last, the boy told his mother the truth.","最后，男孩把{真相}告诉了妈妈。","找到真相，不能让他挣到钱。"],
     B: ["n.","find a job 找工作；a part-time job 兼职工作","My brother found a summer job in a bicycle shop.","哥哥在一家自行车店找到了一份暑期{工作}。","有了工作才能挣钱，后面也说到了兼职工作。"],
     C: ["n.","go to the bank 去银行","My parents keep their money in a bank.","我父母把钱存在{银行}里。","上一句说要自己去挣钱，找一家银行不等于自己去挣钱。"],
-    D: ["n.","make an excuse 找借口","He never made an excuse for being late.","他从不为迟到找{借口}。","找借口是为做错的事找理由，和挣钱没有关系。"] },
+    D: ["n.","make an excuse 找借口","He never made an excuse for being late.","他从没为迟到找过{借口}。","找借口是为做错的事找理由，和挣钱没有关系。"] },
   k: "名词辨析：要挣钱，就要找工作",
   e: "容易错选 C，因为银行和钱有关，但上一句说的是 earn（挣），不是去银行取钱。" },
 "56": {
@@ -610,7 +610,7 @@
   m: [
     ["____","钱终于够了",21,"$94","上一句说，他数出了 94 美元。自行车至少要 90 美元，现在钱够了，他就赶着去取车。","","94 美元"],
     ["the bicycle he wanted","早就想要它",9,"really hoped he could have one of his own","第 2 段说，他非常希望自己也能拥有一辆。one（一辆）指自行车。盼了这么久，去取车时就会很急。","他想要的那辆自行车","非常希望自己也能拥有一辆"],
-    ["____","心情很急",23,"excited","下一句说他很 excited（激动），等不及要给朋友们看新车。这和“急忙赶去”的心情一样。","","迫不及待"] ],
+    ["____","心情很急",23,"excited","下一句说他很 excited（兴奋），想把新车给朋友们看。这和“急忙赶去”的心情一样。","","兴奋"] ],
   l: "钱够了，他急着去取早就想要的自行车，所以选 rushed（急忙赶往）。",
   r: "rushed 是谓语动词，主语是 He。故事说的是过去的事，用一般过去时，rush 直接加 ed。",
   w: {
@@ -624,15 +624,15 @@
   z: "自豪地",
   m: [
     ["____","自豪的原因",24,"bought it with his own money","下一句说，这辆自行车是用他自己挣的钱买的。靠自己做到了，所以会感到自豪。","","用自己挣的钱买的"],
-    ["____","心情要一致",23,"excited to show his new bicycle to his friends","后半句说，他激动地想把新自行车给朋友们看。自豪的时候，人才想给别人看。","","迫不及待地想把新自行车展示给朋友们看"],
+    ["____","心情要一致",23,"excited to show his new bicycle to his friends","后半句说，他兴奋地想把新自行车给朋友们看。自豪的时候，人才想给别人看。","","兴奋地想把新自行车展示给朋友们看"],
     ["____","也在说这种心情",25,"that feeling of success","最后一句说到 that feeling of success（这种成功的感觉）。觉得自己成功了，就会自豪。","","这种成功的感觉"] ],
   l: "车是靠自己挣钱买的，他又急着给朋友们看，所以选 proudly（自豪地）。",
   r: "proudly 是副词，修饰动词 rode（骑车），说明他骑车回家时的样子。形容词 proud（自豪的）加 ly，就变成 proudly。",
   w: {
     A: ["adv.","be proud of… 为……感到自豪","She proudly showed her first painting to her parents.","她{自豪地}把自己的第一幅画拿给父母看。","靠自己挣钱买到了车，又想给朋友们看，心情正是自豪。"],
-    B: ["adv.","speak calmly 平静地说","He calmly answered all the questions from the police.","他{平静地}回答了警察的所有问题。","后面说他很 excited（激动），和“平静”正好相反。"],
-    C: ["adv.","sit quietly 安静地坐着","The students were reading quietly in the library.","学生们正在图书馆里{安静地}看书。","后面说他激动地想给朋友们看新车，和“安静”对不上。"],
-    D: ["adv.","get home safely 安全到家","We reached the village safely before it got dark.","天黑以前，我们{安全地}到达了村子。","后面说的是激动的心情，不是路上安不安全。"] },
+    B: ["adv.","speak calmly 平静地说","He calmly answered all the questions from the police.","他{平静地}回答了警察的所有问题。","后面说他很 excited（兴奋），和“平静”正好相反。"],
+    C: ["adv.","sit quietly 安静地坐着","The students were reading quietly in the library.","学生们正在图书馆里{安静地}看书。","后面说他兴奋地想给朋友们看新车，和“安静”对不上。"],
+    D: ["adv.","get home safely 安全到家","We reached the village safely before it got dark.","天黑以前，我们{安全地}到达了村子。","后面说的是兴奋的心情，不是路上安不安全。"] },
   k: "副词辨析：看后面的心情",
   e: "容易错选 D，因为“安全地骑车回家”读着很顺，但后面说的都是他的心情。" },
 "64": {
@@ -787,7 +787,7 @@ zw: {
   "sec-read-b|19|go on": "接着说",
   "sec-read-b|21|certain": "有些",
   "sec-read-b|25|towards": "对",
-  "sec-read-b|26|with a light heart": "带着轻松了许多的心情",
+  "sec-read-b|26|with a light heart": "带着更轻松的心情",
   "sec-read-c|2|last": "运转下去",
   "sec-read-c|7|burn up": "燃烧殆尽",
   "sec-read-c|8|rush": "冲向",
@@ -798,11 +798,11 @@ zw: {
   "sec-read-d|2|mentally": "心",
   "sec-read-d|3|allow sb to do sth": "让他得以",
   "sec-read-d|4|tiny": "细微",
-  "sec-read-d|5|total": "总数",
+  "sec-read-d|5|total": "总",
   "sec-read-d|5|by the end of": "到第二年年底",
   "sec-read-d|7|leading": "顶尖",
   "sec-read-d|9|benefit": "获益",
-  "sec-read-d|12|shelter sb from sth": "为人们遮挡",
+  "sec-read-d|12|shelter sb from sth": "保护人们免受",
   "sec-read-d|14|encourage sb to do sth": "被鼓励",
   "sec-read-d|14|scent": "芳香",
   "sec-read-d|17|widely": "到处",
@@ -845,7 +845,7 @@ zw: {
   "sec-cloze|19|walk": "遛过",
   "sec-cloze|20|no matter how": "不管有多",
   "sec-cloze|22|pick up": "去取",
-  "sec-cloze|23|excited": "迫不及待",
+  "sec-cloze|23|excited": "兴奋",
   "sec-cloze|23|show sth to sb": "展示给",
   "sec-cloze|24|take effort": "花了他很多努力",
   "sec-cloze|24|value": "珍惜",

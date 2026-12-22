@@ -107,7 +107,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 第一轮的特别规定（同义替换）",
-          "analysis": "**① 读题**：细节理解题。题干问参赛者在 Round 1（第一轮）要做的 special thing（特别的事）→ 到 Special Features（特别之处）一栏找与 first round 有关的句子。\n**② 定位**：Special Features 第 1 条：“In the first round, you should hand in your recording without showing your face. Your voice is your only ID!”（在第一轮中，你需要提交自己的录音，并且不露脸。你的声音就是你唯一的身份标识！）\n**③ 推理**：题干 Round 1 = 原文 the first round；原文 hand in your recording（上交你的录音）= 选项 A Provide a recording（提供一段录音），hand in 与 provide 同义替换。\n**④ 排除**：D 项 Show their faces in the video 与原文 without showing your face（不露脸）正好相反；C 项 Sing two complete songs 与原文不符——第一轮只唱“a short piece”（一小段），Notices 第 3 条也只要求“Prepare one complete song”（准备一首完整的歌）；B 项 Bring parents and friends（带上父母和朋友）文中没有提到。\n**结论**：第一轮要提交一段不露脸的录音。官方答案：A。",
+          "analysis": "**① 读题**：细节理解题。题干问参赛者在 Round 1（第一轮）要做的 special thing（特别的事）→ 到 Special Features（特别之处）一栏找与 first round 有关的句子。\n**② 定位**：Special Features 第 1 条：“In the first round, you should hand in your recording without showing your face. Your voice is your only ID!”（在第一轮中，你应该提交自己的录音，并且不露脸。你的声音就是你唯一的身份标识！）\n**③ 推理**：题干 Round 1 = 原文 the first round；原文 hand in your recording（上交你的录音）= 选项 A Provide a recording（提供一段录音），hand in 与 provide 同义替换。\n**④ 排除**：D 项 Show their faces in the video 与原文 without showing your face（不露脸）正好相反；C 项 Sing two complete songs 与原文不符——第一轮只唱“a short piece”（一小段），Notices 第 3 条也只要求“Prepare one complete song”（准备一首完整的歌）；B 项 Bring parents and friends（带上父母和朋友）文中没有提到。\n**结论**：第一轮要提交一段不露脸的录音。官方答案：A。",
           "handout": {
             "core": "hand in your recording = provide a recording（同义替换）。",
             "trap": "D 项与 without showing your face 意思相反；C 项“两首完整歌曲”与 one complete song 矛盾。",
@@ -118,7 +118,7 @@ window.JINAN_PAPERS.push({
               "without doing 没有做……"
             ]
           },
-          "stemZh": "在第一轮中，参赛者需要做什么特别的事？",
+          "stemZh": "在第一轮中，参赛者应该做什么特别的事？",
           "optionsZh": {
             "A": "提供一段录音。",
             "B": "带父母和朋友来。",
@@ -423,7 +423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. In the first round, you should hand in your recording without showing your face.",
-          "zh": "1. 在第一轮中，你需要提交自己的录音，并且不露脸。",
+          "zh": "1. 在第一轮中，你应该提交自己的录音，并且不露脸。",
           "words": [
             {
               "w": "hand in",
@@ -741,9 +741,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物动作意图（laughed softly）",
-          "analysis": "**① 读题**：推理判断（人物意图）题。题干问 Miller 女士在电话里为什么 laughed softly（轻轻地笑），要结合“笑”之前母亲的状态和“笑”之后她说的话来推断。\n**② 定位**：第 2 段：“I held my breath and waited for the worst. But Mrs. Miller laughed softly, \"Well, Brian isn't in trouble. He won praise for his behavior from his class teacher, Ms. White.\"”（我屏住呼吸等着最坏的消息。但 Miller 女士轻轻地笑了：“嗯，Brian 没有惹麻烦。他的表现得到了班主任 White 老师的表扬。”）\n**③ 推理**：笑之前：母亲紧张到屏住呼吸、等着坏消息 → 校长轻笑一声，马上说“Brian isn't in trouble”，接着说出表扬 → 轻笑是为了缓和气氛，让母亲放下心来、高兴起来 = D 项 To cheer the mother up。cheer sb. up 意为“使某人振作、高兴起来”。\n**④ 排除**：A 项 To have fun（为了好玩）、C 项 To play a joke（开个玩笑）——校长打电话是为了告诉家长孩子受到表扬，说的是真事，不是开玩笑或寻开心；B 项 To thank the mother（感谢母亲）——电话内容是表扬 Brian，没有感谢母亲的话。\n**结论**：校长轻笑是为了让紧张的母亲宽心、高兴起来。官方答案：D。",
+          "analysis": "**① 读题**：推理判断（人物意图）题。题干问 Miller 女士在电话里为什么 laughed softly（轻轻地笑），要结合“笑”之前母亲的状态和“笑”之后她说的话来推断。\n**② 定位**：第 2 段：“I held my breath and waited for the worst. But Mrs. Miller laughed softly, \"Well, Brian isn't in trouble. He won praise for his behavior from his class teacher, Ms. White.\"”（我屏住呼吸等着最坏的消息。但 Miller 女士轻轻地笑了：“嗯，Brian 没有惹麻烦。他的表现得到了班主任 White 老师的表扬。”）\n**③ 推理**：笑之前：母亲紧张到屏住呼吸、等着坏消息 → 校长轻笑一声，马上说“Brian isn't in trouble”，接着说出表扬 → 轻笑是为了缓和气氛，让母亲放下心来、高兴起来 = D 项 To cheer the mother up。cheer sb. up 意为“使某人振作、高兴起来”。\n**④ 排除**：A 项 To have fun（为了好玩）、C 项 To play a joke（开个玩笑）——校长打电话是为了告诉家长孩子受到表扬，说的是真事，不是开玩笑或寻开心；B 项 To thank the mother（感谢母亲）——电话内容是表扬 Brian，没有感谢母亲的话。\n**结论**：校长轻笑是为了让紧张的母亲高兴起来。官方答案：D。",
           "handout": {
-            "core": "母亲 held my breath → 校长轻笑 + “Brian isn't in trouble” → 让母亲宽心 = cheer the mother up。",
+            "core": "母亲 held my breath → 校长轻笑 + “Brian isn't in trouble” → 让母亲高兴起来 = cheer the mother up。",
             "trap": "laugh 容易让人联想到“开玩笑”（play a joke），但校长说的是真实的表扬，不是玩笑。",
             "vocab": [
               "softly 轻轻地",
@@ -757,7 +757,7 @@ window.JINAN_PAPERS.push({
             "A": "为了找乐子。",
             "B": "为了感谢这位母亲。",
             "C": "为了开个玩笑。",
-            "D": "为了让这位母亲宽心、高兴起来。"
+            "D": "为了让这位母亲高兴起来。"
           }
         },
         {
@@ -784,7 +784,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "代词指代 · She 指代谁",
-          "analysis": "**① 读题**：代词指代题。题干问第 2 段画线词 She 指谁 → 回到 She 所在句及前一句，找前文出现过的女性人物，再代入检验。\n**② 定位**：前一句：“He won praise for his behavior from his class teacher, Ms. White.”（他的表现得到了班主任 White 老师的表扬。）本句：“She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers,” Mrs. Miller continued.（“她告诉我，Brian 课后留下来帮同学 Vivian 收拾散落的纸张。”Miller 女士接着说。）\n**③ 推理**：这句话是 Miller 女士说的，句中的 me 就是 Miller 女士本人，所以 She 不会是她；前一句刚提到表扬 Brian 的班主任 Ms. White——是 White 老师看到 Brian 帮忙，再告诉了校长 → She = Ms. White，即 C 项。\n**④ 排除**：B 项 Mrs. Miller 是说话人，“She told me”中的 me 才是她；A 项 Brian's mother 是电话另一端的听话人（文中的 I），校长对她说话用 you（We felt you should know that）；D 项 Vivian 是被帮助的同学，在句中作 help 的宾语，不可能是“告诉我”这件事的人。\n**结论**：She 指班主任 White 老师。官方答案：C。",
+          "analysis": "**① 读题**：代词指代题。题干问第 2 段画线词 She 指谁 → 回到 She 所在句及前一句，找前文出现过的女性人物，再代入检验。\n**② 定位**：前一句：“He won praise for his behavior from his class teacher, Ms. White.”（他的表现得到了班主任 White 老师的表扬。）本句：“She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers,” Mrs. Miller continued.（“她告诉我，Brian 课后留下来帮同学 Vivian 收拾一些散落的纸张。”Miller 女士接着说。）\n**③ 推理**：这句话是 Miller 女士说的，句中的 me 就是 Miller 女士本人，所以 She 不会是她；前一句刚提到表扬 Brian 的班主任 Ms. White——是 White 老师看到 Brian 帮忙，再告诉了校长 → She = Ms. White，即 C 项。\n**④ 排除**：B 项 Mrs. Miller 是说话人，“She told me”中的 me 才是她；A 项 Brian's mother 是电话另一端的听话人（文中的 I），校长对她说话用 you（We felt you should know that）；D 项 Vivian 是被帮助的同学，在句中作 help 的宾语，不可能是“告诉我”这件事的人。\n**结论**：She 指班主任 White 老师。官方答案：C。",
           "handout": {
             "core": "指代题先确定说话人（Mrs. Miller = me），再找前一句最近的女性人物 Ms. White。",
             "trap": "误以为 She 是正在说话的校长 Mrs. Miller，忽略了 She told me 中的 me 才是校长。",
@@ -827,7 +827,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（同义替换 give sb. a hand）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干问 Brian 为什么从学校得到了一张 certificate（证书）→ 找他受到表扬的具体行为。\n**② 定位**：第 2 段：“She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers.”（她告诉我，Brian 课后留下来帮同学 Vivian 收拾散落的纸张。）同段后文：“That evening, Brian came home with a small certificate (证书) from school.”\n**③ 推理**：证书来自这次表扬，表扬的原因是帮同学收拾纸张 → 原文 help Vivian, his classmate = 选项 B He gave another student a hand（他帮了另一个同学一把）；give sb. a hand = help sb.。\n**④ 排除**：A 项（考试成绩好）、C 项（足球比赛表现好）、D 项（按时完成作业）文中都没有提到，无中生有；而且第 3 段说学校这个项目关注的是品格，“not only their grades”，A 项更与文章重点不符。\n**结论**：Brian 因帮助同学而获得证书。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问 Brian 为什么从学校得到了一张 certificate（证书）→ 找他受到表扬的具体行为。\n**② 定位**：第 2 段：“She told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers.”（她告诉我，Brian 课后留下来帮同学 Vivian 收拾一些散落的纸张。）同段后文：“That evening, Brian came home with a small certificate (证书) from school.”\n**③ 推理**：证书来自这次表扬，表扬的原因是帮同学收拾纸张 → 原文 help Vivian, his classmate = 选项 B He gave another student a hand（他帮了另一个同学一把）；give sb. a hand = help sb.。\n**④ 排除**：A 项（考试成绩好）、C 项（足球比赛表现好）、D 项（按时完成作业）文中都没有提到，无中生有；而且第 3 段说学校这个项目关注的是品格，“not only their grades”，A 项更与文章重点不符。\n**结论**：Brian 因帮助同学而获得证书。官方答案：B。",
           "handout": {
             "core": "help Vivian, his classmate = give another student a hand。",
             "trap": "A 项“成绩好”与文章强调的“关注品格而不仅是成绩”相悖。",
@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"<u>She</u> told me Brian stayed after class to help Vivian, his classmate, clean up some spilled papers,\" Mrs. Miller continued.",
-          "zh": "“她告诉我，Brian 下课后留了下来，帮他的同学 Vivian 收拾散落一地的纸张。”Miller 女士接着说。",
+          "zh": "“她告诉我，Brian 下课后留了下来，帮他的同学 Vivian 收拾一些散落的纸张。”Miller 女士接着说。",
           "words": [
             {
               "w": "stay after class",
@@ -1609,7 +1609,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · fluid（上下文解释）",
-          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 fluid 的意思 → 看 fluid 所在句和上下文中对这个“过程”的描述。\n**② 定位**：第 5 段：“This is a fluid process and you might move things around several times.”（这是一个 ______ 的过程，你可能要把东西挪来挪去好几次。）下文 Drewett 说：“I go back to my work again and again. It may take a few tries to get it right.”（我一次又一次回头调整作品，可能要试好几次才能弄好。）\n**③ 推理**：and 后半句是对 fluid process 的解释：move things around several times（反复挪动位置）+ again and again（一次又一次）+ a few tries（多次尝试）→ 这个过程不是一次定型，而是不断调整、变化的 → fluid 意为“不固定的、易变的” = C 项 Changing（变化的）。\n**④ 排除**：A 项 Boring（无聊的）与全文“full of fun”“enjoy yourself”矛盾；B 项 Natural（自然的）与“反复挪动”没有对应关系；D 项 Strange（奇怪的）文中没有任何线索。\n**结论**：fluid 在这里意为“不断变化的”。官方答案：C。",
+          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 fluid 的意思 → 看 fluid 所在句和上下文中对这个“过程”的描述。\n**② 定位**：第 5 段：“This is a fluid process and you might move things around several times.”（这是一个 ______ 的过程，你可能要把东西挪来挪去好几次。）下文 Drewett 说：“I go back to my work again and again. It may take a few tries to get it right.”（我会一次又一次地回到我的作品上来，可能要试几次才能把它弄好。）\n**③ 推理**：and 后半句是对 fluid process 的解释：move things around several times（反复挪动位置）+ again and again（一次又一次）+ a few tries（多次尝试）→ 这个过程不是一次定型，而是不断调整、变化的 → fluid 意为“不固定的、易变的” = C 项 Changing（变化的）。\n**④ 排除**：A 项 Boring（无聊的）与全文“full of fun”“enjoy yourself”矛盾；B 项 Natural（自然的）与“反复挪动”没有对应关系；D 项 Strange（奇怪的）文中没有任何线索。\n**结论**：fluid 在这里意为“不断变化的”。官方答案：C。",
           "handout": {
             "core": "fluid process 的解释就在 and 后面：move things around several times → changing。",
             "trap": "不要只凭 fluid 的常见义“液体；流动的”去猜，要看上下文的解释。",
@@ -1732,7 +1732,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：最佳标题题。标题要同时概括全文的话题（写什么）和核心特点（怎么样），不能只对应某一段。\n**② 定位**：第 2 段：“This art form ... is full of fun. One of the best things about magazine collaging is how easy it is to start.”（这种艺术形式充满乐趣……最大的好处之一是入门容易。）同段：“you can start collaging with just a magazine, glue, and a pair of scissors”。末段：“anyone can create their own works with just a few materials and an active imagination.”\n**③ 推理**：话题：magazine collaging 是一种 art form（艺术形式）；特点：easy to start、只需杂志胶水剪刀、anyone can create → 简单 → A 项 A Simple Art Form（一种简单的艺术形式）同时概括了话题和特点。\n**④ 排除**：B 项 A Big Discovery（一项重大发现）——拼贴画是“重新流行”的老爱好，不是新发现；C 项 A Special Magazine（一本特别的杂志）——杂志只是材料，文章并不是介绍某本杂志，以偏概全；D 项 A Beautiful Painting（一幅美丽的画）——拼贴画是剪贴而成而不是绘画，文章介绍的是一种爱好而非某一件作品。\n**结论**：最佳标题是 A Simple Art Form。官方答案：A。",
+          "analysis": "**① 读题**：最佳标题题。标题要同时概括全文的话题（写什么）和核心特点（怎么样），不能只对应某一段。\n**② 定位**：第 2 段：“This art form ... is full of fun. One of the best things about magazine collaging is how easy it is to start.”（这种艺术形式充满乐趣……最好的地方之一，就是它入门非常容易。）同段：“you can start collaging with just a magazine, glue, and a pair of scissors”。末段：“anyone can create their own works with just a few materials and an active imagination.”\n**③ 推理**：话题：magazine collaging 是一种 art form（艺术形式）；特点：easy to start、只需杂志胶水剪刀、anyone can create → 简单 → A 项 A Simple Art Form（一种简单的艺术形式）同时概括了话题和特点。\n**④ 排除**：B 项 A Big Discovery（一项重大发现）——拼贴画是“重新流行”的老爱好，不是新发现；C 项 A Special Magazine（一本特别的杂志）——杂志只是材料，文章并不是介绍某本杂志，以偏概全；D 项 A Beautiful Painting（一幅美丽的画）——拼贴画是剪贴而成而不是绘画，文章介绍的是一种爱好而非某一件作品。\n**结论**：最佳标题是 A Simple Art Form。官方答案：A。",
           "handout": {
             "core": "话题 art form + 特点 easy to start → A Simple Art Form。",
             "trap": "C 项只抓住了高频词 magazine，但杂志只是材料，不是文章的中心。",
@@ -1917,7 +1917,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One of the best things about magazine collaging is how easy it is to start.",
-          "zh": "杂志拼贴画最大的好处之一，就是它入门非常容易。",
+          "zh": "杂志拼贴画最好的地方之一，就是它入门非常容易。",
           "words": [],
           "grammar": [
             {
@@ -1935,7 +1935,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
-          "zh": "和其他需要昂贵材料或专门训练的爱好不同，只要有一本杂志、一些胶水和一把剪刀，你就可以开始做拼贴画了。",
+          "zh": "和其他需要昂贵材料或训练的爱好不同，只要有一本杂志、一些胶水和一把剪刀，你就可以开始做拼贴画了。",
           "words": [
             {
               "w": "unlike",
@@ -2312,7 +2312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I go back to my work again and again.",
-          "zh": "“我会一次又一次地回过头来调整我的作品。",
+          "zh": "“我会一次又一次地回到我的作品上来。",
           "words": [
             {
               "w": "go back to",
@@ -2329,7 +2329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It may take a few tries to get it right.",
-          "zh": "可能要试好几次才能把它弄好。",
+          "zh": "可能要试几次才能把它弄好。",
           "words": [
             {
               "w": "try",
@@ -2382,7 +2382,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
-          "zh": "最后，当一切看起来都满意时，用胶水把它们粘在纸上，你的艺术作品就栩栩如生地呈现出来了。",
+          "zh": "最后，当一切看起来都不错时，用胶水把它们粘在纸上，你的艺术作品就活起来了。",
           "words": [
             {
               "w": "stick",
@@ -2426,7 +2426,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
-          "zh": "杂志拼贴画的重点不在于追求完美，而更在于享受动手制作和自我表达的过程。",
+          "zh": "杂志拼贴画与其说重在追求完美，不如说重在享受动手制作和自我表达的过程。",
           "words": [
             {
               "w": "less about ... more about",
@@ -3573,7 +3573,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 段首主题句（原词复现 + 同义）",
-          "analysis": "**① 空格位置**：第 3 段段首，是本段的主题句，需要概括本段的内容。\n**② 线索**：空后句：“Getting enough rest, eating well, and exercising more are helpful ways to take care of yourself during difficult moments.”（充分休息、好好吃饭、多加锻炼都是在困难时刻照顾好自己的有效方法。）段尾：“These common acts can do wonders for your overall health.”（这些普通的举动会对你的整体健康产生奇效。）——本段列举的都是“照顾自己”的做法。\n**③ 代入验证**：E 项“Acts of self-care may help you overcome challenges too.”（自我关爱的行为也可以帮助你克服挑战。）self-care（自我关爱）= 后句 take care of yourself；Acts 与段尾 These common acts 原词复现；too 表示这是继第 2 段“寻求支持”之后的又一种方法。放在段首总领全段，非常合适。\n**④ 排除**：A 项“Make good use of your time to study more.”（利用好时间多学习）与休息、饮食、锻炼、听音乐等照顾自己的做法无关；G 项讲向他人求助，是第 2 段的话题；F 项讲思维模式，是第 5 段的话题。\n**结论**：第 43 空填段首主题句 E。官方答案：E。",
+          "analysis": "**① 空格位置**：第 3 段段首，是本段的主题句，需要概括本段的内容。\n**② 线索**：空后句：“Getting enough rest, eating well, and exercising more are helpful ways to take care of yourself during difficult moments.”（充分休息、好好吃饭、多加锻炼都是在困难时刻照顾好自己的有益方法。）段尾：“These common acts can do wonders for your overall health.”（这些普通的举动会对你的整体健康产生奇效。）——本段列举的都是“照顾自己”的做法。\n**③ 代入验证**：E 项“Acts of self-care may help you overcome challenges too.”（自我关爱的行为也可能帮助你克服挑战。）self-care（自我关爱）= 后句 take care of yourself；Acts 与段尾 These common acts 原词复现；too 表示这是继第 2 段“寻求支持”之后的又一种方法。放在段首总领全段，非常合适。\n**④ 排除**：A 项“Make good use of your time to study more.”（利用好时间多学习）与休息、饮食、锻炼、听音乐等照顾自己的做法无关；G 项讲向他人求助，是第 2 段的话题；F 项讲思维模式，是第 5 段的话题。\n**结论**：第 43 空填段首主题句 E。官方答案：E。",
           "handout": {
             "core": "Acts of self-care ↔ take care of yourself ↔ These common acts（同义 + 原词复现）。",
             "trap": "A 项“多学习”看似积极，但与本段休息、饮食、锻炼等自我照顾的内容无关。",
@@ -3875,7 +3875,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Acts of self-care may help you overcome challenges too.]]",
-          "zh": "自我关爱的行为也可以帮助你克服挑战。",
+          "zh": "自我关爱的行为也可能帮助你克服挑战。",
           "words": [
             {
               "w": "act",
@@ -3904,7 +3904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Getting enough rest, eating well, and exercising more are helpful ways to take care of yourself during difficult moments.",
-          "zh": "在困难时刻，充分休息、好好吃饭、多加锻炼都是照顾好自己的有效方法。",
+          "zh": "在困难时刻，充分休息、好好吃饭、多加锻炼都是照顾好自己的有益方法。",
           "words": [
             {
               "w": "rest",
@@ -3938,7 +3938,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "According to Healthline, activities like mindful breathing, listening to your favorite music, or going outside to change your focus can also help you a lot.",
-          "zh": "据 Healthline 介绍，像正念呼吸、听自己喜欢的音乐、到户外去转移注意力这样的活动，也能给你很大帮助。",
+          "zh": "据 Healthline 介绍，像正念呼吸、听自己最喜欢的音乐、到户外去转移注意力这样的活动，也能给你很大帮助。",
           "words": [
             {
               "w": "according to",
@@ -4378,12 +4378,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "By following these ways, you are sure to make it.",
-          "zh": "按照这些方法去做，你一定能成功。"
+          "zh": "按照这些方法去做，你一定能做到。"
         },
         {
           "key": "E",
           "text": "Acts of self-care may help you overcome challenges too.",
-          "zh": "照顾好自己的行为也可能帮助你克服挑战。"
+          "zh": "自我关爱的行为也可能帮助你克服挑战。"
         },
         {
           "key": "F",
@@ -4523,7 +4523,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 回答还书方法",
-          "analysis": "**① 空格位置**：李女士答句的开头，回答 David 的问题“Then what about returning?”（那还书呢？）。\n**② 线索**：空前问还书怎么办；空后：“And the robot can work it out for you.”（机器人会帮你处理好。）——And 表示补充，说明空格里是借书人自己要做的一个简单动作，剩下的交给机器人。\n**③ 代入验证**：C 项“Just put your book right here.”（只要把书放在这里就行。）连读：那还书呢？——只要把书放在这里，机器人会帮你处理好。“你只需放书 + 机器人完成其余操作”，回答了怎么还书；David 接着说“that's more convenient”（那就更方便了），也印证了还书非常简单。\n**④ 排除**：A 项“I need your help first.”（我先需要你的帮助）——是李女士在帮 David，不是她需要帮助；B 项“Read as fast as possible.”（尽快读）没有回答怎么还书；D 项“You must keep it yourself.”（你必须自己保管它）与“还书”意思相反。\n**结论**：还书只需把书放在指定位置。官方答案：C。",
+          "analysis": "**① 空格位置**：李女士答句的开头，回答 David 的问题“Then what about returning?”（那还书呢？）。\n**② 线索**：空前问还书怎么办；空后：“And the robot can work it out for you.”（然后机器人就能帮你处理好。）——And 表示补充，说明空格里是借书人自己要做的一个简单动作，剩下的交给机器人。\n**③ 代入验证**：C 项“Just put your book right here.”（只要把书放在这里就行。）连读：那还书呢？——只要把书放在这里，然后机器人就能帮你处理好。“你只需放书 + 机器人完成其余操作”，回答了怎么还书；David 接着说“that's more convenient”（那就更方便了），也印证了还书非常简单。\n**④ 排除**：A 项“I need your help first.”（我先需要你的帮助）——是李女士在帮 David，不是她需要帮助；B 项“Read as fast as possible.”（尽快读）没有回答怎么还书；D 项“You must keep it yourself.”（你必须自己保管它）与“还书”意思相反。\n**结论**：还书只需把书放在指定位置。官方答案：C。",
           "handout": {
             "core": "what about returning? → 说出还书的动作：Just put your book right here.",
             "trap": "D 项 keep it yourself（自己留着）与“还书”意思相反。",
@@ -4801,7 +4801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Ms. Li: [[48|Just put your book right here.]] And the robot can work it out for you.",
-          "zh": "李女士：只要把书放在这里就行。机器人会帮你处理好。",
+          "zh": "李女士：只要把书放在这里就行。然后机器人就能帮你处理好。",
           "words": [
             {
               "w": "right here",
@@ -5014,7 +5014,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "不定代词 · nothing + 比较级表最高级",
-          "analysis": "**① 语境**：童年时作者很享受独处，空格句总结那时的感受：那时候，______比独处更好。\n**② 空格要求**：空格作句子主语，需要一个不定代词；结合前文“being alone never made me afraid”“I enjoyed ... discovering something new on my own”，这句要表达“独处最好”。“否定词 + 比较级”表示最高级的含义：nothing is better than ... = 没有什么比……更好。\n**③ 逐项辨析**：A. something 某事——“某件事比独处好”，与作者享受独处的态度相反；B. anything 任何事——用在肯定句中意为“任何事都比独处好”，意思同样相反；C. everything 一切——“一切都比独处好”，与前文矛盾；D. nothing 没有什么——“没有什么比独处更好”，符合作者童年时对独处的喜爱。只有 D 符合。\n**④ 代入验证**：At that time, nothing was better than spending time alone.（那时候，没有什么比独处更美好了。）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：童年时作者很享受独处，空格句总结那时的感受：那时候，______比独处更好。\n**② 空格要求**：空格作句子主语，需要一个不定代词；结合前文“being alone never made me afraid”“I enjoyed ... discovering something new on my own”，这句要表达“独处最好”。“否定词 + 比较级”表示最高级的含义：nothing is better than ... = 没有什么比……更好。\n**③ 逐项辨析**：A. something 某事——“某件事比独处好”，与作者享受独处的态度相反；B. anything 任何事——用在肯定句中意为“任何事都比独处好”，意思同样相反；C. everything 一切——“一切都比独处好”，与前文矛盾；D. nothing 没有什么——“没有什么比独处更好”，符合作者童年时对独处的喜爱。只有 D 符合。\n**④ 代入验证**：At that time, nothing was better than spending time alone.（那时候，没有什么比独处更好了。）\n**结论**：官方答案：D。",
           "handout": {
             "core": "nothing + 比较级 = 最高级含义（没有什么比……更好）。",
             "trap": "A、B、C 代入后都变成“别的事比独处好”，与前文作者享受独处相反。",
@@ -5140,17 +5140,17 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "连词辨析 · 因果关系（so）",
-          "analysis": "**① 语境**：大学里周围的人都忙着社交，作者也开始动摇：身边的人都忙着交朋友、建立人脉，______我开始怀疑是不是每时每刻都应该和别人在一起。\n**② 空格要求**：空格连接两个分句，要判断前后逻辑。前句：身边人人都忙着社交（原因）；后句：我开始怀疑是否每时每刻都该和别人在一起（结果）。前因后果，用表结果的并列连词。\n**③ 逐项辨析**：A. so 所以——引出结果，符合“看到大家都在社交 → 自己也开始怀疑”；B. but 但是——表转折，而前后并不矛盾；C. or 或者；否则——表选择，不合逻辑；D. because 因为——引出原因，会变成“因为我开始怀疑，所以人人都忙着社交”，因果颠倒。只有 A 符合。\n**④ 代入验证**：Everyone around me seemed busy making friends and building connections, so I began to wonder if every moment should be spent with others.（我身边的每个人似乎都在忙着交朋友、建立人脉，所以我开始怀疑是否每时每刻都应该和别人一起度过。）\n**结论**：官方答案：A。",
+          "analysis": "**① 语境**：大学里周围的人都忙着社交，作者也开始动摇：身边的人都忙着交朋友、建立人脉，______我开始想，是不是每时每刻都应该和别人在一起。\n**② 空格要求**：空格连接两个分句，要判断前后逻辑。前句：身边人人都忙着社交（原因）；后句：我开始想，是不是每时每刻都该和别人在一起（结果）。前因后果，用表结果的并列连词。\n**③ 逐项辨析**：A. so 所以——引出结果，符合“看到大家都在社交 → 自己也开始这样想”；B. but 但是——表转折，而前后并不矛盾；C. or 或者；否则——表选择，不合逻辑；D. because 因为——引出原因，会变成“因为我开始这样想，所以人人都忙着社交”，因果颠倒。只有 A 符合。\n**④ 代入验证**：Everyone around me seemed busy making friends and building connections, so I began to wonder if every moment should be spent with others.（我身边的每个人似乎都在忙着交朋友、建立人脉，所以我开始想，是不是每时每刻都应该和别人一起度过。）\n**结论**：官方答案：A。",
           "handout": {
             "core": "前因后果 → so；先判断哪句是原因、哪句是结果。",
             "trap": "D 项 because 会把因果关系颠倒。",
             "vocab": [
-              "wonder 想知道；怀疑",
+              "wonder 想知道；纳闷",
               "build connections 建立人际关系",
               "be busy doing 忙于做……"
             ]
           },
-          "stemZh": "第 55 空：我身边的每个人似乎都忙着交朋友、建立人脉，______我开始怀疑是否每时每刻都应该和别人一起度过。",
+          "stemZh": "第 55 空：我身边的每个人似乎都忙着交朋友、建立人脉，______我开始想，是不是每时每刻都应该和别人一起度过。",
           "optionsZh": {
             "A": "所以；因此",
             "B": "但是",
@@ -5734,7 +5734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At that time, [[52|nothing]] was better than spending time alone.",
-          "zh": "那时候，没有什么比独处更美好了。",
+          "zh": "那时候，没有什么比独处更好了。",
           "words": [
             {
               "w": "at that time",
@@ -5814,7 +5814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Everyone around me seemed busy making friends and building connections, [[55|so]] I began to wonder if every moment should be spent with others.",
-          "zh": "我身边的每个人似乎都忙着交朋友、建立人脉，所以我开始怀疑是否每时每刻都应该和别人一起度过。",
+          "zh": "我身边的每个人似乎都忙着交朋友、建立人脉，所以我开始想，是不是每时每刻都应该和别人一起度过。",
           "words": [
             {
               "w": "be busy doing sth",
@@ -6237,7 +6237,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般现在时第三人称单数（means）",
-          "analysis": "**① 句子结构**：主语是 the idea（这一理念，指“天人合一”），空格作谓语，that 引导的从句是 mean 的宾语，说明理念的内容。\n**② 判断形式**：时态：这句是客观说明一个理念的含义，用一般现在时（前句 Chinese ones are created 也是一般现在时）；主谓一致：主语 the idea 是第三人称单数，谓语动词要加 -s。\n**③ 得出答案**：mean → means（一般现在时，第三人称单数）。\n**④ 代入验证**：And the idea means that people should live together with nature in a peaceful way.（这一理念的意思是，人们应当与自然和平共处。）\n**结论**：官方答案：means。",
+          "analysis": "**① 句子结构**：主语是 the idea（这一理念，指“天人合一”），空格作谓语，that 引导的从句是 mean 的宾语，说明理念的内容。\n**② 判断形式**：时态：这句是客观说明一个理念的含义，用一般现在时（前句 Chinese ones are created 也是一般现在时）；主谓一致：主语 the idea 是第三人称单数，谓语动词要加 -s。\n**③ 得出答案**：mean → means（一般现在时，第三人称单数）。\n**④ 代入验证**：And the idea means that people should live together with nature in a peaceful way.（而这一理念的意思是，人们应当与自然和平共处。）\n**结论**：官方答案：means。",
           "handout": {
             "core": "客观说明 → 一般现在时；主语 the idea 是单数 → means。",
             "trap": "不要误写成过去式 meant——全段都是一般现在时的客观介绍。",
@@ -6246,7 +6246,8 @@ window.JINAN_PAPERS.push({
               "unity 统一；和谐",
               "peaceful 和平的"
             ]
-          }
+          },
+          "stemZh": "第 66 空：而这一理念______（mean），人们应当与自然和平共处。"
         },
         {
           "id": "67",
@@ -6266,7 +6267,8 @@ window.JINAN_PAPERS.push({
               "pleasant 宜人的",
               "environment 环境"
             ]
-          }
+          },
+          "stemZh": "第 67 空：秉承这一理念，中国园林______（certain）营造出了宜人的环境。"
         },
         {
           "id": "68",
@@ -6286,7 +6288,8 @@ window.JINAN_PAPERS.push({
               "traditional 传统的",
               "designer 设计者"
             ]
-          }
+          },
+          "stemZh": "第 68 空：设计者们用水、石、树木和传统建筑把中国文化______（mix）自然之中。"
         },
         {
           "id": "69",
@@ -6306,7 +6309,8 @@ window.JINAN_PAPERS.push({
               "date back 追溯到",
               "beauty 美"
             ]
-          }
+          },
+          "stemZh": "第 69 空：许多园林的历史可以追溯到几百年前，但它们的美今天依然______（admire）。"
         },
         {
           "id": "70",
@@ -6326,7 +6330,8 @@ window.JINAN_PAPERS.push({
               "amazed 惊叹的",
               "lose oneself in 沉醉于"
             ]
-          }
+          },
+          "stemZh": "第 70 空：当他们______（walk）在园林中时，常常会感到惊叹。"
         },
         {
           "id": "71",
@@ -6346,7 +6351,8 @@ window.JINAN_PAPERS.push({
               "carry 携带；传播",
               "spirit 精神"
             ]
-          }
+          },
+          "stemZh": "第 71 空：多年来，中国园林把这种精神______（carry）许多国家。"
         },
         {
           "id": "72",
@@ -6366,7 +6372,8 @@ window.JINAN_PAPERS.push({
               "museum 博物馆",
               "expert 专家"
             ]
-          }
+          },
+          "stemZh": "第 72 空：……，中国专家帮助在纽约大都会艺术博物馆建造了______名为“明轩”的中式园林，……"
         },
         {
           "id": "73",
@@ -6386,7 +6393,8 @@ window.JINAN_PAPERS.push({
               "another 另一个",
               "create 建造；创造"
             ]
-          }
+          },
+          "stemZh": "第 73 空：……在纽约大都会艺术博物馆，______另一座中国园林也在巴黎建成。"
         },
         {
           "id": "74",
@@ -6406,7 +6414,8 @@ window.JINAN_PAPERS.push({
               "symbol 象征",
               "wisdom 智慧"
             ]
-          }
+          },
+          "stemZh": "第 74 空：如今，中国园林被视为美与智慧的______（symbol）。"
         },
         {
           "id": "75",
@@ -6417,7 +6426,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "形容词比较级 · much 修饰比较级（greener）",
-          "analysis": "**① 句子结构**：which 引导非限制性定语从句，指代前面“60 多座中国园林遍布 40 多个国家”这件事；空格位于 much 和名词 cities 之间，作定语修饰 cities。\n**② 判断形式**：修饰名词要用形容词，green 本身就是形容词；空前的 much 通常不修饰形容词原级（不说 much green cities），而是修饰比较级，意为“……得多”。文意也是比较：中国园林让更多人在本国享受到“绿意更浓的城市”。所以用比较级。\n**③ 得出答案**：green → greener（单音节词，直接加 -er）。\n**④ 代入验证**：..., which makes it possible for more people to enjoy much greener cities in their own countries.（……这让更多的人能够在自己的国家享受到绿意浓得多的城市。）\n**结论**：官方答案：greener。",
+          "analysis": "**① 句子结构**：which 引导非限制性定语从句，指代前面“60 多座中国园林遍布 40 多个国家”这件事；空格位于 much 和名词 cities 之间，作定语修饰 cities。\n**② 判断形式**：修饰名词要用形容词，green 本身就是形容词；空前的 much 通常不修饰形容词原级（不说 much green cities），而是修饰比较级，意为“……得多”。文意也是比较：中国园林让更多人在本国享受到“绿意浓得多的城市”。所以用比较级。\n**③ 得出答案**：green → greener（单音节词，直接加 -er）。\n**④ 代入验证**：..., which makes it possible for more people to enjoy much greener cities in their own countries.（……这让更多的人能够在自己的国家享受到绿意浓得多的城市。）\n**结论**：官方答案：greener。",
           "handout": {
             "core": "much / far / even / a little + 比较级；green → greener。",
             "trap": "不要写成 more green；单音节形容词 green 的比较级直接加 -er。",
@@ -6426,7 +6435,8 @@ window.JINAN_PAPERS.push({
               "much 修饰比较级",
               "make it possible for sb. to do sth. 使某人能够做某事"
             ]
-          }
+          },
+          "stemZh": "第 75 空：……，这让更多的人能够在自己的国家享受到______（green）得多的城市。"
         }
       ],
       "handout": {
@@ -6547,7 +6557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And the idea [[66|means]] that people should live together with nature in a peaceful way.",
-          "zh": "这一理念的意思是，人们应当与自然和平共处。",
+          "zh": "而这一理念的意思是，人们应当与自然和平共处。",
           "words": [
             {
               "w": "mean",
@@ -6858,7 +6868,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "More than 60 Chinese gardens can be found in over 40 countries, which makes it possible for more people to enjoy much [[75|greener]] cities in their own countries.",
-          "zh": "在 40 多个国家可以找到 60 多座中国园林，这让更多的人能够在自己的国家享受到绿意更浓的城市。",
+          "zh": "在 40 多个国家可以找到 60 多座中国园林，这让更多的人能够在自己的国家享受到绿意浓得多的城市。",
           "words": [
             {
               "w": "more than",
@@ -6938,7 +6948,8 @@ window.JINAN_PAPERS.push({
               "take one's seat 坐某人的座位",
               "subway 地铁"
             ]
-          }
+          },
+          "stemZh": "（在地铁上）\nA：您好，奶奶！______。\nB：非常感谢！你真是太好了！"
         },
         {
           "id": "77",
@@ -6971,7 +6982,8 @@ window.JINAN_PAPERS.push({
               "weight n. 重量",
               "weigh v. 重……"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它将近两吨。"
         },
         {
           "id": "78",
@@ -7001,7 +7013,8 @@ window.JINAN_PAPERS.push({
               "make a lantern 做灯笼",
               "beautiful 漂亮的"
             ]
-          }
+          },
+          "stemZh": "A：看 Lucy！______。\nB：哇，它真漂亮啊！"
         },
         {
           "id": "79",
@@ -7033,7 +7046,8 @@ window.JINAN_PAPERS.push({
               "duck 鸭子",
               "farm 农场"
             ]
-          }
+          },
+          "stemZh": "A：亚明，你上周末在农场做了什么？\nB：______。"
         },
         {
           "id": "80",
@@ -7058,7 +7072,8 @@ window.JINAN_PAPERS.push({
               "watch ... on TV 在电视上看……",
               "will 将；会"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，我会的。我明天会在电视上看它们。"
         }
       ],
       "handout": {
@@ -7102,7 +7117,7 @@ window.JINAN_PAPERS.push({
           "结构：补全开头句（点明要讲这组图片）→ 一句背景（春季运动会女子 800 米）→ 按图①②③④依次叙述：152 号领跑、245 号紧随 → 152 号摔倒、245 号立刻停步 → 伸手拉起 → 互相搀扶冲过终点 → 观众欢呼 → 感受 + 观点 + 升华。",
           "四图对应句（范文）：① No. 152 was leading the race, with No. 245 close behind.；② Unluckily, No. 152 suddenly fell over. Instead of running past her, No. 245 stopped at once.；③ She held out her hand and pulled her up.；④ Supporting each other, they crossed the finishing line side by side.",
           "高分句型：with 复合结构（with No. 245 close behind）；Instead of doing …（用“没做什么”衬托善举）；现在分词作状语（Supporting each other, …）；not just … but the one who …（给“冠军”下新定义）。",
-          "感悟要紧扣故事：故事讲的是“停下来扶起对手”，所以观点落在“真正的冠军不丢下别人”“善良和友谊比输赢更重要”。"
+          "感悟要紧扣故事：故事讲的是“停下来扶起对手”，所以观点落在“真正的冠军不丢下别人”“善良和友谊比获胜更重要”。"
         ],
         "vocabulary": [
           "titled 题为……的",
@@ -7285,7 +7300,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Instead of running past her, No. 245 stopped at once.",
-          "zh": "245 号没有趁机从她身边跑过去，而是立刻停了下来。",
+          "zh": "245 号没有从她身边跑过去，而是立刻停了下来。",
           "words": [
             {
               "w": "instead of",
@@ -7442,7 +7457,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Winning matters, but kindness and friendship matter more.",
-          "zh": "输赢固然重要，但善良和友谊更重要。",
+          "zh": "获胜固然重要，但善良和友谊更重要。",
           "words": [
             {
               "w": "matter",
@@ -7602,7 +7617,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 3 段 · 感悟（约 30 词）",
-            "content": "感受 1 句（The story moved me deeply.）→ 观点 1 句（什么是真正的冠军）→ 升华 1 句（善良和友谊比输赢更重要）。",
+            "content": "感受 1 句（The story moved me deeply.）→ 观点 1 句（什么是真正的冠军）→ 升华 1 句（善良和友谊比获胜更重要）。",
             "purpose": "完成第 2 个任务“分享感悟”；观点紧扣故事，不喊空口号。"
           },
           {
@@ -7632,7 +7647,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "图②：意外摔倒 + 立刻停步——写好全文的转折点",
-            "detail": "图②要写两个动作：① 前面的 152 号摔倒；② 后面的 245 号立刻停下。先用 Unluckily 提示“意外”、suddenly 写出“突然”，fall over 就是“摔倒”。第二句是全文最关键的一句：用 Instead of running past her（她没有趁机从旁边跑过去）把“本可以做的事”和“实际做的事”对比起来，再用 at once 对应题目里的“立刻”停步。",
+            "detail": "图②要写两个动作：① 前面的 152 号摔倒；② 后面的 245 号立刻停下。先用 Unluckily 提示“意外”、suddenly 写出“突然”，fall over 就是“摔倒”。第二句是全文最关键的一句：用 Instead of running past her（她没有从 152 号身边跑过去）把“本可以做的事”和“实际做的事”对比起来，再用 at once 对应题目里的“立刻”停步。",
             "write": [
               "Unluckily, No. 152 suddenly fell over.",
               "Instead of running past her, No. 245 stopped at once."
@@ -7662,7 +7677,7 @@ window.JINAN_PAPERS.push({
               "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
               "Winning matters, but kindness and friendship matter more."
             ],
-            "why": "感悟从故事里自然得出：故事讲的是“停下来扶人”，结论就落在“不丢下别人”“善良和友谊比输赢更重要”，与故事严丝合缝，不是贴标签式的口号。"
+            "why": "感悟从故事里自然得出：故事讲的是“停下来扶人”，结论就落在“不丢下别人”“善良和友谊比获胜更重要”，与故事严丝合缝，不是贴标签式的口号。"
           },
           {
             "title": "接上给出的结尾，全文五项自查",
@@ -7860,7 +7875,7 @@ window.JINAN_PAPERS.push({
             "zh": "要紧；有关系",
             "note": "It doesn't matter. 没关系",
             "inEssay": "Winning matters",
-            "inEssayZh": "输赢固然重要"
+            "inEssayZh": "获胜固然重要"
           },
           {
             "w": "kindness",
@@ -7897,7 +7912,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Winning matters, but kindness and friendship matter more.",
-            "zh": "输赢固然重要，但善良和友谊更重要。",
+            "zh": "获胜固然重要，但善良和友谊更重要。",
             "pattern": "A matters, but B matters more.",
             "note": "短句对比收尾，干脆有力，适合放在感悟段最后一句。"
           }

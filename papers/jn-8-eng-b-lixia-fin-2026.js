@@ -831,8 +831,8 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "max (maximum)",
-              "pos": "n.",
-              "zh": "最大量；最大值"
+              "pos": "adj.",
+              "zh": "最大的；最多的"
             },
             {
               "w": "CD",
@@ -1711,7 +1711,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（Frank 说话伤人）",
-          "analysis": "**① 读题**：细节理解（原因）题。问 Frank 为什么让同学们不高兴 → 找第 1 段 Frank 对同学说了什么，以及 upset 出现的句子。\n**② 定位**：第 1 段：“\"Your freckles remind me of strange rocks,\" he told Dotty.”（“你的雀斑让我想起奇怪的石头。”他对 Dotty 说。）“\"Your singing is like screaming,\" Frank told Carol.”（“你唱歌就像在尖叫。”）随后“Dotty covered her face sadly.”“Carol ran away angrily.”“Everyone was upset ...”（大家都很难过……）\n**③ 推理**：Frank 说的都是真实想法，但把雀斑比作“奇怪的石头”、把唱歌说成“尖叫” → Dotty 难过地捂脸、Carol 生气地跑开 → 让同学难过的是他伤人的话 = 选项 B Because he said hurtful words（hurtful 意为“伤人的”）。\n**④ 排除**：A 项“因为他撒谎”——第 1 句“Frank never lied to his schoolmates.”（Frank 从不对同学撒谎），与原文相反；C 项 selfish（自私）、D 项 broke school rules（违反校规）文中都没有提到，无中生有。\n**结论**：Frank 说的话伤了同学的心。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（原因）题。问 Frank 为什么让同学们难过 → 找第 1 段 Frank 对同学说了什么，以及 upset 出现的句子。\n**② 定位**：第 1 段：“\"Your freckles remind me of strange rocks,\" he told Dotty.”（“你的雀斑让我想起奇怪的石头。”他对 Dotty 说。）“\"Your singing is like screaming,\" Frank told Carol.”（“你唱歌就像在尖叫。”）随后“Dotty covered her face sadly.”“Carol ran away angrily.”“Everyone was upset ...”（大家都很难过……）\n**③ 推理**：Frank 说的都是真实想法，但把雀斑比作“奇怪的石头”、把唱歌说成“尖叫” → Dotty 难过地捂脸、Carol 生气地跑开 → 让同学难过的是他伤人的话 = 选项 B Because he said hurtful words（hurtful 意为“伤人的”）。\n**④ 排除**：A 项“因为他撒谎”——第 1 句“Frank never lied to his schoolmates.”（Frank 从不对同学撒谎），与原文相反；C 项 selfish（自私）、D 项 broke school rules（违反校规）文中都没有提到，无中生有。\n**结论**：Frank 说的话伤了同学的心。官方答案：B。",
           "handout": {
             "core": "比喻刺耳（strange rocks / screaming）→ 同学难过、生气 → hurtful words。",
             "trap": "Frank 的问题不是撒谎，而是说真话的方式伤人；A 项与原文第 1 句相反。",
@@ -1722,7 +1722,7 @@ window.JINAN_PAPERS.push({
               "hurtful adj. 伤人的"
             ]
           },
-          "stemZh": "Frank 为什么让同学们不高兴？",
+          "stemZh": "Frank 为什么让同学们难过？",
           "optionsZh": {
             "A": "因为他撒谎。",
             "B": "因为他说了伤人的话。",
@@ -2257,7 +2257,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Like, 'You could have chosen anyone, but you chose me. I feel I'm luckier than anyone else.'\" Echelbarger says.",
-          "zh": "Echelbarger 说：“就好像在说：‘你本可以选择任何人，但你选了我。我觉得自己比任何人都幸运。’”",
+          "zh": "Echelbarger 说：“就好像在说：‘你本可以选择任何人，但你选了我。我觉得自己比其他任何人都幸运。’”",
           "words": [
             {
               "w": "could have done",
@@ -2460,7 +2460,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（被特别选中）",
-          "analysis": "**① 读题**：细节理解（原因）题。问接受者为什么比孩子们预想的更开心 → 找第 3 段“much happier than the givers had predicted”之后的解释。\n**② 定位**：第 3 段：“In fact, they were much happier than the givers had predicted.”紧接着 Echelbarger 描述接受者的心理：“You could have chosen anyone, but you chose me. I feel I'm luckier than anyone else.”（你本可以选择任何人，但你选了我。我觉得自己比任何人都幸运。）\n**③ 推理**：could have chosen anyone, but you chose me（本可以选任何人，却偏偏选了我）+ luckier than anyone else（比谁都幸运）→ 接受者觉得自己是被特别挑选出来的 = 选项 B Because they felt specially chosen。\n**④ 排除**：A 项“他们帮助了赠送者”——是赠送者把铅笔送给了接受者，方向相反；C 项“收到了贵重礼物”——收到的只是一支免费铅笔，开心的原因在于“被选中”，不在于礼物的价值；D 项“发现了自己的优点”文中没有提到，无中生有。\n**结论**：接受者因为觉得自己被特别选中而格外开心。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（原因）题。问接受者为什么比孩子们预想的更开心 → 找第 3 段“much happier than the givers had predicted”之后的解释。\n**② 定位**：第 3 段：“In fact, they were much happier than the givers had predicted.”紧接着 Echelbarger 描述接受者的心理：“You could have chosen anyone, but you chose me. I feel I'm luckier than anyone else.”（你本可以选择任何人，但你选了我。我觉得自己比其他任何人都幸运。）\n**③ 推理**：could have chosen anyone, but you chose me（本可以选任何人，却偏偏选了我）+ luckier than anyone else（比谁都幸运）→ 接受者觉得自己是被特别挑选出来的 = 选项 B Because they felt specially chosen。\n**④ 排除**：A 项“他们帮助了赠送者”——是赠送者把铅笔送给了接受者，方向相反；C 项“收到了贵重礼物”——收到的只是一支免费铅笔，开心的原因在于“被选中”，不在于礼物的价值；D 项“发现了自己的优点”文中没有提到，无中生有。\n**结论**：接受者因为觉得自己被特别选中而格外开心。官方答案：B。",
           "handout": {
             "core": "You could have chosen anyone, but you chose me = felt specially chosen。",
             "trap": "C 项 valuable gifts：礼物只是一支铅笔，开心的原因是“被选中”。",
@@ -2671,7 +2671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For decades (a decade = ten years), the ship sat on the floor of the Atlantic Ocean.",
-          "zh": "几十年来，这艘船一直躺在大西洋的海底。",
+          "zh": "几十年间，这艘船一直躺在大西洋的海底。",
           "words": [
             {
               "w": "decade",
@@ -2693,7 +2693,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At that time, underwater technology was very limited (受限的), making it impossible for humans to search the dark deep ocean.",
-          "zh": "那时候，水下技术非常有限，人类根本不可能在黑暗的深海中进行搜寻。",
+          "zh": "那时候，水下技术非常有限，这使得人类不可能在黑暗的深海中进行搜寻。",
           "words": [
             {
               "w": "underwater",
@@ -2789,7 +2789,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They first used SAR, a sonar tool to find objects on the seafloor, but found nothing after covering 75% of the area.",
-          "zh": "他们先是使用了 SAR——一种用来寻找海底物体的声呐工具，但在搜遍了 75% 的区域之后仍然一无所获。",
+          "zh": "他们先是使用了 SAR——一种用来寻找海底物体的声呐工具，但在搜遍了 75% 的区域之后什么也没找到。",
           "words": [
             {
               "w": "sonar",
@@ -3152,7 +3152,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（水下技术有限）",
-          "analysis": "**① 读题**：细节理解（原因）题。问几十年来是什么让人们难以找到“泰坦尼克号”残骸 → 找第 1 段 For decades 之后说明原因的句子。\n**② 定位**：第 1 段：“At that time, underwater technology was very limited, making it impossible for humans to search the dark deep ocean.”（那时候，水下技术非常有限，人类根本不可能在黑暗的深海中搜寻。）\n**③ 推理**：underwater technology was very limited（水下技术非常有限）= 选项 D Poor underwater technical conditions（水下技术条件差）；后半句 making it impossible ... to search（导致无法搜寻）说明这正是几十年找不到残骸的原因。\n**④ 排除**：A 项“深海区域确实危险”——原文说深海 dark（黑暗）、难以搜寻，原因落在技术有限，并没有说海域危险；B 项“残骸位置完全未知”——原文没有这样说，第 2 段科学家是在一片 100 平方英里的海域里搜寻，说明大致范围是知道的；C 项“事故的记录很少”文中没有提到，无中生有。\n**结论**：几十年找不到残骸是因为水下技术条件太差。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（原因）题。问几十年间是什么让人们难以找到“泰坦尼克号”残骸 → 找第 1 段 For decades 之后说明原因的句子。\n**② 定位**：第 1 段：“At that time, underwater technology was very limited, making it impossible for humans to search the dark deep ocean.”（那时候，水下技术非常有限，这使得人类不可能在黑暗的深海中搜寻。）\n**③ 推理**：underwater technology was very limited（水下技术非常有限）= 选项 D Poor underwater technical conditions（水下技术条件差）；后半句 making it impossible ... to search（导致无法搜寻）说明这正是几十年找不到残骸的原因。\n**④ 排除**：A 项“深海区域确实危险”——原文说深海 dark（黑暗）、难以搜寻，原因落在技术有限，并没有说海域危险；B 项“残骸位置完全未知”——原文没有这样说，第 2 段科学家是在一片 100 平方英里的海域里搜寻，说明大致范围是知道的；C 项“事故的记录很少”文中没有提到，无中生有。\n**结论**：几十年找不到残骸是因为水下技术条件太差。官方答案：D。",
           "handout": {
             "core": "underwater technology was very limited = poor underwater technical conditions。",
             "trap": "B 项“位置完全未知”过于绝对：科学家知道大致的搜寻范围（100 平方英里）。",
@@ -3163,7 +3163,7 @@ window.JINAN_PAPERS.push({
               "limited adj. 有限的"
             ]
           },
-          "stemZh": "几十年来，是什么让寻找“泰坦尼克号”残骸变得困难？",
+          "stemZh": "几十年间，是什么让寻找“泰坦尼克号”残骸变得困难？",
           "optionsZh": {
             "A": "深海区域的真实危险。",
             "B": "残骸位置完全未知。",
@@ -3393,7 +3393,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "They buy many gifts during their trips in China.",
-          "zh": "他们在中国旅行期间买了很多礼物。"
+          "zh": "他们在中国旅行期间会买很多礼物。"
         },
         {
           "key": "D",
@@ -3433,7 +3433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A new trend (风尚) called \"Becoming Chinese\" is popular among foreigners on social media like TikTok in 2026.",
-          "zh": "2026 年，一股名为“变身中国人”（Becoming Chinese）的新风尚在 TikTok 等社交媒体上的外国人中流行起来。",
+          "zh": "2026 年，一股名为“变身中国人”（Becoming Chinese）的新风尚在 TikTok 等社交媒体上的外国人中很流行。",
           "words": [
             {
               "w": "trend",
@@ -3482,7 +3482,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some even joke that people are living in a \"highly Chinese time\".",
-          "zh": "有些人甚至开玩笑说，人们正生活在一个“非常中国的时代”。",
+          "zh": "有些人甚至开玩笑说，人们正生活在一个“非常中国的时期”。",
           "words": [
             {
               "w": "joke",
@@ -3499,7 +3499,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Different from earlier cultural trends, this one is not about Chinese symbols like pandas or the Great Wall.",
-          "zh": "与早先的文化潮流不同，这股风尚无关熊猫、长城这类中国符号。",
+          "zh": "与早先的文化风尚不同，这股风尚与熊猫、长城这类中国符号无关。",
           "words": [
             {
               "w": "be different from",
@@ -3538,7 +3538,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "More foreigners try Chinese ways of keeping healthy, such as washing feet before sleep and practicing Baduanjin.",
-          "zh": "越来越多的外国人尝试中国人的养生方式，比如睡前洗脚、练八段锦。",
+          "zh": "更多的外国人尝试中国人的养生方式，比如睡前洗脚、练八段锦。",
           "words": [
             {
               "w": "keep healthy",
@@ -3830,7 +3830,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Third, easier visa-free trips let more foreigners visit China.",
-          "zh": "第三，越来越便利的免签旅行让更多外国人来到中国。",
+          "zh": "第三，更便利的免签旅行让更多外国人来到中国。",
           "words": [
             {
               "w": "visa-free",
@@ -3952,7 +3952,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "七选五 · 承上启下（not ... → 正面说明）",
-          "analysis": "**① 空格位置**：第 2 段第 2 句，紧跟在段首句之后，承上启下：上句说这股风尚“不是关于什么”，空格要从正面说明它“是关于什么”，并引出下文的具体例子。\n**② 线索**：空前：“Different from earlier cultural trends, this one is not about Chinese symbols like pandas or the Great Wall.”（与早先的文化潮流不同，这股风尚无关熊猫、长城这类中国符号。）空后：“More foreigners try Chinese ways of keeping healthy, such as washing feet before sleep and practicing Baduanjin.”（越来越多的外国人尝试中国人的养生方式，比如睡前洗脚、练八段锦。）——空前用 not about 否定，空格应从正面说明；空后的洗脚、八段锦（以及后面的喝草本茶、吃枸杞）都是日常生活习惯。\n**③ 代入验证**：B 项“It focuses on Chinese daily living habits.”（它关注的是中国人的日常生活习惯。）It 指代上句的 this one（这股风尚）。连读：这股风尚无关熊猫和长城，它关注的是中国人的日常生活习惯——越来越多的外国人尝试睡前洗脚、练八段锦……先总说、再举例，衔接自然。\n**④ 排除**：G 项也讲体验中国文化，但 But now 必须与前文的“过去”形成对比，本空前面没有 In the past 之类的内容；C 项（在中国旅行时买礼物）、E 项（国外学校开设中国文化课）都与“日常生活习惯”无关。\n**结论**：第 41 空从正面点明这股风尚关注日常生活习惯。官方答案：B。",
+          "analysis": "**① 空格位置**：第 2 段第 2 句，紧跟在段首句之后，承上启下：上句说这股风尚“不是关于什么”，空格要从正面说明它“是关于什么”，并引出下文的具体例子。\n**② 线索**：空前：“Different from earlier cultural trends, this one is not about Chinese symbols like pandas or the Great Wall.”（与早先的文化风尚不同，这股风尚与熊猫、长城这类中国符号无关。）空后：“More foreigners try Chinese ways of keeping healthy, such as washing feet before sleep and practicing Baduanjin.”（更多的外国人尝试中国人的养生方式，比如睡前洗脚、练八段锦。）——空前用 not about 否定，空格应从正面说明；空后的洗脚、八段锦（以及后面的喝草本茶、吃枸杞）都是日常生活习惯。\n**③ 代入验证**：B 项“It focuses on Chinese daily living habits.”（它关注的是中国人的日常生活习惯。）It 指代上句的 this one（这股风尚）。连读：这股风尚与熊猫和长城无关，它关注的是中国人的日常生活习惯——更多的外国人尝试睡前洗脚、练八段锦……先总说、再举例，衔接自然。\n**④ 排除**：G 项也讲体验中国文化，但 But now 必须与前文的“过去”形成对比，本空前面没有 In the past 之类的内容；C 项（在中国旅行时买礼物）、E 项（国外学校开设中国文化课）都与“日常生活习惯”无关。\n**结论**：第 41 空从正面点明这股风尚关注日常生活习惯。官方答案：B。",
           "handout": {
             "core": "not about A → 空格说 B（It focuses on ...），再由下文举例。",
             "trap": "G 项的 But now 需要与前文的“过去”对比，放在这里没有对比对象。",
@@ -4006,7 +4006,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 列举顺序（First → Second → Third）+ 代词指代",
-          "analysis": "**① 空格位置**：第 4 段中间，位于 First 与 Third 之间，是文章列举的第二个原因。\n**② 线索**：空前：“First, people around the world are tired of fast life and hope to keep healthy mentally and physically.”（第一，世界各地的人们厌倦了快节奏生活，希望身心都保持健康。）空后：“They change foreigners' outdated ideas about China. Third, easier visa-free trips let more foreigners visit China.”（它们改变了外国人对中国的陈旧看法。第三，越来越便利的免签旅行……）——First、Third 之间缺 Second；空后的 They 是复数代词，空格句中要有一个复数名词供它指代。\n**③ 代入验证**：F 项“Second, short videos on social media show real Chinese daily life.”（第二，社交媒体上的短视频展示了真实的中国日常生活。）Second 补全 First—Second—Third 的顺序；空后的 They 指代 short videos。连读：短视频展示了真实的中国日常生活，它们改变了外国人对中国的陈旧看法——因果衔接紧密。\n**④ 排除**：其余选项都没有 Second 这一序数词，放进来会打断 First—Third 的列举；E 项 Schools 虽然是复数，但“学校开设中国文化课”既没有 Second，也与“改变陈旧看法、社交媒体上的风尚”联系不上。\n**结论**：第 44 空是列举的第二个原因。官方答案：F。",
+          "analysis": "**① 空格位置**：第 4 段中间，位于 First 与 Third 之间，是文章列举的第二个原因。\n**② 线索**：空前：“First, people around the world are tired of fast life and hope to keep healthy mentally and physically.”（第一，世界各地的人们厌倦了快节奏生活，希望身心都保持健康。）空后：“They change foreigners' outdated ideas about China. Third, easier visa-free trips let more foreigners visit China.”（它们改变了外国人对中国的陈旧看法。第三，更便利的免签旅行……）——First、Third 之间缺 Second；空后的 They 是复数代词，空格句中要有一个复数名词供它指代。\n**③ 代入验证**：F 项“Second, short videos on social media show real Chinese daily life.”（第二，社交媒体上的短视频展示了真实的中国日常生活。）Second 补全 First—Second—Third 的顺序；空后的 They 指代 short videos。连读：短视频展示了真实的中国日常生活，它们改变了外国人对中国的陈旧看法——因果衔接紧密。\n**④ 排除**：其余选项都没有 Second 这一序数词，放进来会打断 First—Third 的列举；E 项 Schools 虽然是复数，但“学校开设中国文化课”既没有 Second，也与“改变陈旧看法、社交媒体上的风尚”联系不上。\n**结论**：第 44 空是列举的第二个原因。官方答案：F。",
           "handout": {
             "core": "First ____ Third → 空格必含 Second；They 指代 short videos。",
             "trap": "只找复数名词（如 E 项 Schools）而忽略序数词，会选错。",
@@ -4235,7 +4235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Li Hua: Got it. I don't want to get bored. [[48|What could I talk about?]]",
-          "zh": "李华：明白了。我可不想聊得没意思。那我可以聊些什么呢？",
+          "zh": "李华：明白了。我不想觉得无聊。我可以聊些什么呢？",
           "words": [
             {
               "w": "Got it.",
@@ -4245,7 +4245,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "get bored",
               "pos": "phr.",
-              "zh": "感到无聊；变得乏味"
+              "zh": "感到无聊；变得厌烦"
             },
             {
               "w": "talk about",
@@ -4421,7 +4421,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "您准备好点餐了吗？",
             "B": "你想休息一下吗？",
-            "C": "你会写信吗？",
+            "C": "你要写一封信吗？",
             "D": "你有什么建议吗？"
           }
         },
@@ -4449,7 +4449,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语反推问句（What ... talk about）",
-          "analysis": "**① 空格位置**：李华这一轮话的末尾，是一个问句；后面 Grace 的回答是“Sports and hobbies are both popular topics.”（运动和爱好都是很受欢迎的话题。）\n**② 线索**：空前：“Got it. I don't want to get bored”（明白了。我可不想聊得没意思。原文 bored 后漏印了句号）——上一轮 Grace 说的是“应该避开的话题”，李华接下来自然想知道“可以聊什么”；空后答语给出的是两个“话题”，可以反推问句是在问“聊什么”。\n**③ 代入验证**：B 项“What could I talk about?”（那我可以聊些什么呢？）——“运动和爱好都是很受欢迎的话题。”What ... talk about 问话题，答语给出话题，问答完全对应；而且接在“避开哪些话题”之后，层次清楚。\n**④ 排除**：A 项“Why does he say that?”（他为什么那么说？）问原因；C 项“How did you make it?”（你是怎么做到的？）问方式；D 项“When should we sign up?”（我们应该什么时候报名？）问时间——都与答语“话题”不对应。\n**结论**：答语是话题，问句问“可以聊什么”。官方答案：B。",
+          "analysis": "**① 空格位置**：李华这一轮话的末尾，是一个问句；后面 Grace 的回答是“Sports and hobbies are both popular topics.”（运动和爱好都是很受欢迎的话题。）\n**② 线索**：空前：“Got it. I don't want to get bored”（明白了。我不想觉得无聊。原文 bored 后漏印了句号）——上一轮 Grace 说的是“应该避开的话题”，李华接下来自然想知道“可以聊什么”；空后答语给出的是两个“话题”，可以反推问句是在问“聊什么”。\n**③ 代入验证**：B 项“What could I talk about?”（那我可以聊些什么呢？）——“运动和爱好都是很受欢迎的话题。”What ... talk about 问话题，答语给出话题，问答完全对应；而且接在“避开哪些话题”之后，层次清楚。\n**④ 排除**：A 项“Why does he say that?”（他为什么那么说？）问原因；C 项“How did you make it?”（你是怎么做到的？）问方式；D 项“When should we sign up?”（我们应该什么时候报名？）问时间——都与答语“话题”不对应。\n**结论**：答语是话题，问句问“可以聊什么”。官方答案：B。",
           "handout": {
             "core": "答语给出 topics → 问句 What could I talk about?",
             "trap": "根据答语的内容（话题）判断疑问词，不要只看问句是否通顺。",
@@ -4460,7 +4460,7 @@ window.JINAN_PAPERS.push({
               "topic n. 话题"
             ]
           },
-          "stemZh": "补全第 48 处对话：李华：明白了。我不想聊得很无聊。______",
+          "stemZh": "补全第 48 处对话：李华：明白了。我不想觉得无聊。______",
           "optionsZh": {
             "A": "他为什么那样说？",
             "B": "我可以聊些什么呢？",
@@ -4743,7 +4743,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They wagged their tails weakly when people walked by.",
-          "zh": "有人经过时，它们只是无力地摇摇尾巴。",
+          "zh": "有人经过时，它们无力地摇摇尾巴。",
           "words": [
             {
               "w": "wag",
@@ -4895,7 +4895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, he gave her a lovely cup [[59|with]] a warm message about Sierra on it.",
-          "zh": "首先，他送给她一个可爱的杯子，上面印着一段关于 Sierra 的温馨话语。",
+          "zh": "首先，他送给她一个可爱的杯子，上面有一段关于 Sierra 的温馨话语。",
           "words": [
             {
               "w": "lovely",
@@ -5094,7 +5094,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 情感词（sadness）",
-          "analysis": "**① 语境**：不幸的是，他们自己养的狗 Sierra 几周前死了，Jennifer 陷入了深深的……之中。\n**② 空格要求**：in deep + 名词，表示所处的情绪状态；Unluckily（不幸地）和 died（死了）决定情绪是负面的“悲伤”。后文 Andrew 想让妻子 cheer up（振作起来），送的杯子上印着关于 Sierra 的温馨话语，也说明她在为 Sierra 难过。\n**③ 逐项辨析**：A. happiness 幸福——与“爱犬去世”相反；B. sadness 悲伤——符合失去爱犬的心情；C. fear 恐惧；D. anger 愤怒——爱犬去世引起的不是害怕或生气。只有 B 符合。\n**④ 代入验证**：Unluckily, their own dog Sierra died a few weeks ago, and Jennifer was in deep sadness.（不幸的是，他们自己养的狗 Sierra 几周前去世了，Jennifer 陷入了深深的悲伤之中。）\n**结论**：填 sadness（悲伤）。官方答案：B。",
+          "analysis": "**① 语境**：不幸的是，他们自己养的狗 Sierra 几周前死了，Jennifer 陷入了深深的……之中。\n**② 空格要求**：in deep + 名词，表示所处的情绪状态；Unluckily（不幸地）和 died（死了）决定情绪是负面的“悲伤”。后文 Andrew 想让妻子 cheer up（振作起来），送的杯子上写有关于 Sierra 的温馨话语，也说明她在为 Sierra 难过。\n**③ 逐项辨析**：A. happiness 幸福——与“爱犬去世”相反；B. sadness 悲伤——符合失去爱犬的心情；C. fear 恐惧；D. anger 愤怒——爱犬去世引起的不是害怕或生气。只有 B 符合。\n**④ 代入验证**：Unluckily, their own dog Sierra died a few weeks ago, and Jennifer was in deep sadness.（不幸的是，他们自己养的狗 Sierra 几周前去世了，Jennifer 陷入了深深的悲伤之中。）\n**结论**：填 sadness（悲伤）。官方答案：B。",
           "handout": {
             "core": "Unluckily + died → in deep sadness；后文 cheer up 呼应。",
             "trap": "fear、anger 也是负面情绪，但与“爱犬去世”不对应。",
@@ -5178,7 +5178,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "副词辨析 · 与后文描写一致（quietly）",
-          "analysis": "**① 语境**：Andrew 看到许多无家可归的狗……地坐在笼子里。下文接着描写：有的眼神忧伤，有的又瘦又脏，有人经过时它们只是无力地摇摇尾巴。\n**② 空格要求**：副词修饰 sitting，描写狗坐着的状态；要与后文 sad eyes（眼神忧伤）、thin and dirty（又瘦又脏）、wagged their tails weakly（无力地摇尾巴）这种可怜、没有生气的画面一致。\n**③ 逐项辨析**：A. quietly 安静地、默默地——与无精打采、默默待在笼中的样子一致；B. happily 开心地、C. comfortably 舒服地——与 sad eyes、thin and dirty 矛盾；D. patiently 耐心地——强调“有耐心地等待”，侧重品质，后文描写的重点却是它们的可怜、虚弱，并没有体现“耐心”。只有 A 符合。\n**④ 代入验证**：... Andrew saw many homeless dogs sitting quietly in their cages.（……Andrew 看到许多无家可归的狗静静地坐在笼子里。）\n**结论**：填 quietly（静静地）。官方答案：A。",
+          "analysis": "**① 语境**：Andrew 看到许多无家可归的狗……地坐在笼子里。下文接着描写：有的眼神忧伤，有的又瘦又脏，有人经过时它们无力地摇摇尾巴。\n**② 空格要求**：副词修饰 sitting，描写狗坐着的状态；要与后文 sad eyes（眼神忧伤）、thin and dirty（又瘦又脏）、wagged their tails weakly（无力地摇尾巴）这种可怜、没有生气的画面一致。\n**③ 逐项辨析**：A. quietly 安静地、默默地——与无精打采、默默待在笼中的样子一致；B. happily 开心地、C. comfortably 舒服地——与 sad eyes、thin and dirty 矛盾；D. patiently 耐心地——强调“有耐心地等待”，侧重品质，后文描写的重点却是它们的可怜、虚弱，并没有体现“耐心”。只有 A 符合。\n**④ 代入验证**：... Andrew saw many homeless dogs sitting quietly in their cages.（……Andrew 看到许多无家可归的狗静静地坐在笼子里。）\n**结论**：填 quietly（静静地）。官方答案：A。",
           "handout": {
             "core": "空格描写要与后文 sad eyes / weakly 的可怜画面一致 → quietly。",
             "trap": "happily、comfortably 与后文的 sad、thin and dirty 相矛盾。",
@@ -5389,7 +5389,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "介词辨析 · with 表“带有”",
-          "analysis": "**① 语境**：首先，他送给她一个可爱的杯子，杯子上印着一段关于 Sierra 的温馨话语。\n**② 空格要求**：介词，构成“名词 + with + 名词 + 介词短语”（a cup with a warm message ... on it），表示“带有、印有”；句末的 on it 指“在杯子上”。\n**③ 逐项辨析**：A. with 带有、有；B. to 向、到；C. for 为了、给；D. by 通过、被、在……旁边。“印着一段话的杯子”要用 with 表示附带的特征。只有 A 符合。\n**④ 代入验证**：First, he gave her a lovely cup with a warm message about Sierra on it.（首先，他送给她一个可爱的杯子，上面印着一段关于 Sierra 的温馨话语。）\n**结论**：填 with（带有）。官方答案：A。",
+          "analysis": "**① 语境**：首先，他送给她一个可爱的杯子，杯子上有一段关于 Sierra 的温馨话语。\n**② 空格要求**：介词，构成“名词 + with + 名词 + 介词短语”（a cup with a warm message ... on it），表示“带有、印有”；句末的 on it 指“在杯子上”。\n**③ 逐项辨析**：A. with 带有、有；B. to 向、到；C. for 为了、给；D. by 通过、被、在……旁边。“带有一段话的杯子”要用 with 表示附带的特征。只有 A 符合。\n**④ 代入验证**：First, he gave her a lovely cup with a warm message about Sierra on it.（首先，他送给她一个可爱的杯子，上面有一段关于 Sierra 的温馨话语。）\n**结论**：填 with（带有）。官方答案：A。",
           "handout": {
             "core": "a cup with a message on it：印有文字的杯子（with 表示带有）。",
             "trap": "不要把 for（为了）当成“杯子上写给 Sierra 的”，句中 about Sierra 已说明内容。",
@@ -5771,12 +5771,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Like the boy, I used to believe that [[67|if]] I wanted something, I had to run after it with all my strength.",
-          "zh": "和那个男孩一样，我过去常常认为，如果我想要什么东西，就必须拼尽全力去追逐它。",
+          "zh": "和那个男孩一样，我过去认为，如果我想要什么东西，就必须拼尽全力去追逐它。",
           "words": [
             {
               "w": "used to do sth",
               "pos": "phr.",
-              "zh": "过去常常做某事"
+              "zh": "过去常常做某事；过去曾……（现在不这样了）"
             },
             {
               "w": "run after",
@@ -5798,7 +5798,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I tried hard [[68|to leave]] good impressions on others, sometimes with gifts or nice words.",
-          "zh": "我努力想给别人留下好印象，有时靠送礼物，有时靠说好听的话。",
+          "zh": "我努力想给别人留下好印象，有时靠送礼物或说好听的话。",
           "words": [
             {
               "w": "try hard to do sth",
@@ -5901,7 +5901,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When we grow our kindness, honesty, the right people will come to us.",
-          "zh": "当我们培养自己的善良和诚实时，对的人自然会来到我们身边。",
+          "zh": "当我们培养自己的善良和诚实时，对的人就会来到我们身边。",
           "words": [
             {
               "w": "grow",
@@ -6006,7 +6006,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "From now on, I want to be like [[74|a]] flower — quietly blooming and strongly rooted.",
-          "zh": "从现在起，我想像一朵花一样——安静地绽放，深深地扎根。",
+          "zh": "从现在起，我想像一朵花一样——安静地绽放，牢牢地扎根。",
           "words": [
             {
               "w": "from now on",
@@ -6062,7 +6062,8 @@ window.JINAN_PAPERS.push({
               "pressure n. 压力",
               "without knowing it 不知不觉地"
             ]
-          }
+          },
+          "stemZh": "作为一名每天都面临压力的学生，我常常发现______（me）在不知不觉中“追逐蝴蝶”。"
         },
         {
           "id": "67",
@@ -6075,7 +6076,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "连词 · 条件 / 时间状语从句（if / when）",
-          "analysis": "**① 句子结构**：that 引导 believe 的宾语从句，宾语从句里又包含一个状语从句：______ I wanted something（状语从句）+ I had to run after it with all my strength（主句）。空格引导状语从句，需要填连词。\n**② 判断形式**：前后是“条件 / 时间 → 结果”的关系：想要某样东西（条件、时机），就必须全力去追（结果）→ 用 if（如果）或 when（当……时）；whenever（每当）意思也通。\n**③ 得出答案**：if / when（官方答案两者均可）。\n**④ 代入验证**：Like the boy, I used to believe that if I wanted something, I had to run after it with all my strength.（和那个男孩一样，我过去常常认为，如果我想要什么东西，就必须拼尽全力去追逐它。）\n**结论**：官方答案：if / when。",
+          "analysis": "**① 句子结构**：that 引导 believe 的宾语从句，宾语从句里又包含一个状语从句：______ I wanted something（状语从句）+ I had to run after it with all my strength（主句）。空格引导状语从句，需要填连词。\n**② 判断形式**：前后是“条件 / 时间 → 结果”的关系：想要某样东西（条件、时机），就必须全力去追（结果）→ 用 if（如果）或 when（当……时）；whenever（每当）意思也通。\n**③ 得出答案**：if / when（官方答案两者均可）。\n**④ 代入验证**：Like the boy, I used to believe that if I wanted something, I had to run after it with all my strength.（和那个男孩一样，我过去认为，如果我想要什么东西，就必须拼尽全力去追逐它。）\n**结论**：官方答案：if / when。",
           "handout": {
             "core": "从句是条件或时间 → if / when。",
             "trap": "空格后是完整的句子，不能填 that、what 等引导名词性从句的词；because 表原因，与句意不符。",
@@ -6084,7 +6085,8 @@ window.JINAN_PAPERS.push({
               "run after 追赶；追求",
               "with all one's strength 竭尽全力"
             ]
-          }
+          },
+          "stemZh": "和那个男孩一样，我过去认为，______我想要什么东西，就必须拼尽全力去追逐它。"
         },
         {
           "id": "68",
@@ -6095,7 +6097,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · try (hard) to do",
-          "analysis": "**① 句子结构**：主干是 I tried hard ______ good impressions on others；空格接在 tried hard 之后，作 try 的宾语。\n**② 判断形式**：try to do sth 意为“努力 / 设法做某事”，try doing sth 意为“尝试做某事（看看效果）”。这里是“努力想给别人留下好印象”，用 try hard to do；leave a good impression on sb 意为“给某人留下好印象”。\n**③ 得出答案**：leave → to leave（动词不定式）。\n**④ 代入验证**：I tried hard to leave good impressions on others, sometimes with gifts or nice words.（我努力想给别人留下好印象，有时靠送礼物，有时靠说好听的话。）\n**结论**：官方答案：to leave。",
+          "analysis": "**① 句子结构**：主干是 I tried hard ______ good impressions on others；空格接在 tried hard 之后，作 try 的宾语。\n**② 判断形式**：try to do sth 意为“努力 / 设法做某事”，try doing sth 意为“尝试做某事（看看效果）”。这里是“努力想给别人留下好印象”，用 try hard to do；leave a good impression on sb 意为“给某人留下好印象”。\n**③ 得出答案**：leave → to leave（动词不定式）。\n**④ 代入验证**：I tried hard to leave good impressions on others, sometimes with gifts or nice words.（我努力想给别人留下好印象，有时靠送礼物或说好听的话。）\n**结论**：官方答案：to leave。",
           "handout": {
             "core": "try hard to do sth 努力做某事。",
             "trap": "try doing 是“尝试做某事”，这里强调“努力想做到”，用不定式。",
@@ -6104,7 +6106,8 @@ window.JINAN_PAPERS.push({
               "leave a good impression on sb 给某人留下好印象",
               "impression n. 印象"
             ]
-          }
+          },
+          "stemZh": "我努力想给别人______（leave）好印象，有时靠送礼物或说好听的话。"
         },
         {
           "id": "69",
@@ -6124,7 +6127,8 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到",
               "the more ..., the further ... 越……越……"
             ]
-          }
+          },
+          "stemZh": "但自从读了这个故事，我______（realize）：我越是努力去追，我的目标似乎就离我越远。"
         },
         {
           "id": "70",
@@ -6144,7 +6148,8 @@ window.JINAN_PAPERS.push({
               "deeply adv. 深深地",
               "gardener n. 园丁"
             ]
-          }
+          },
+          "stemZh": "园丁的建议______（deep）影响了我。"
         },
         {
           "id": "71",
@@ -6164,7 +6169,8 @@ window.JINAN_PAPERS.push({
               "instead of 而不是；代替",
               "improve v. 提高；改善"
             ]
-          }
+          },
+          "stemZh": "我们不应该去追逐别人，而应该______（focus）于提升自己……"
         },
         {
           "id": "72",
@@ -6184,7 +6190,8 @@ window.JINAN_PAPERS.push({
               "friendship n. 友谊",
               "dream n. 梦想"
             ]
-          }
+          },
+          "stemZh": "友谊和______（dream）也是如此。"
         },
         {
           "id": "73",
@@ -6204,7 +6211,8 @@ window.JINAN_PAPERS.push({
               "succeed v. 成功",
               "others pron. 别人"
             ]
-          }
+          },
+          "stemZh": "如果我们想要成功，就不要总拿自己______别人比较。"
         },
         {
           "id": "74",
@@ -6215,7 +6223,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "冠词 · 不定冠词 a",
-          "analysis": "**① 句子结构**：I want to be like ______ flower；空格位于单数可数名词 flower 前，作限定词。\n**② 判断形式**：flower 是单数可数名词，前面必须有限定词；这里泛指“像一朵花那样”，用不定冠词；flower 以辅音音素 /f/ 开头，用 a。\n**③ 得出答案**：a（不定冠词，泛指“一朵”）。\n**④ 代入验证**：From now on, I want to be like a flower — quietly blooming and strongly rooted.（从现在起，我想像一朵花一样——安静地绽放，深深地扎根。）\n**结论**：官方答案：a。",
+          "analysis": "**① 句子结构**：I want to be like ______ flower；空格位于单数可数名词 flower 前，作限定词。\n**② 判断形式**：flower 是单数可数名词，前面必须有限定词；这里泛指“像一朵花那样”，用不定冠词；flower 以辅音音素 /f/ 开头，用 a。\n**③ 得出答案**：a（不定冠词，泛指“一朵”）。\n**④ 代入验证**：From now on, I want to be like a flower — quietly blooming and strongly rooted.（从现在起，我想像一朵花一样——安静地绽放，牢牢地扎根。）\n**结论**：官方答案：a。",
           "handout": {
             "core": "单数可数名词泛指 → a / an，看后面单词的首音素。",
             "trap": "不要填 the：这里不是特指哪一朵花，而是泛指“像花一样”。",
@@ -6224,7 +6232,8 @@ window.JINAN_PAPERS.push({
               "bloom v. 开花",
               "rooted adj. 扎根的"
             ]
-          }
+          },
+          "stemZh": "从现在起，我想像______花一样——安静地绽放，牢牢地扎根。"
         },
         {
           "id": "75",
@@ -6245,7 +6254,8 @@ window.JINAN_PAPERS.push({
               "in one's own time 在适当的时候；按自己的节奏",
               "soon adv. 很快"
             ]
-          }
+          },
+          "stemZh": "而在属于它们的时刻，蝴蝶很快就______（arrive）。"
         }
       ],
       "handout": {
@@ -6314,7 +6324,8 @@ window.JINAN_PAPERS.push({
               "stamp n. 邮票",
               "in one's free time 在某人空闲时"
             ]
-          }
+          },
+          "stemZh": "A：你爸爸空闲时通常做什么？\nB：______。"
         },
         {
           "id": "77",
@@ -6346,7 +6357,8 @@ window.JINAN_PAPERS.push({
               "have been to 去过某地",
               "see a dentist 看牙医"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，她已经做过了。她现在感觉好多了。"
         },
         {
           "id": "78",
@@ -6381,7 +6393,8 @@ window.JINAN_PAPERS.push({
               "shake hands 握手",
               "each other 互相"
             ]
-          }
+          },
+          "stemZh": "A：李彤，在中国你们通常怎么跟别人打招呼？\nB：______。"
         },
         {
           "id": "79",
@@ -6414,7 +6427,8 @@ window.JINAN_PAPERS.push({
               "hit v. （风暴等）袭击",
               "play Chinese chess 下象棋"
             ]
-          }
+          },
+          "stemZh": "A：大明，暴雨来袭时你正在做什么？\nB：______。"
         },
         {
           "id": "80",
@@ -6446,7 +6460,8 @@ window.JINAN_PAPERS.push({
               "How long ...? 多长时间……？",
               "work as 作为……工作"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：两年了。他热爱自己的工作。"
         }
       ],
       "handout": {
@@ -6963,7 +6978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In the competition, we held the rope tightly and won first place!",
-          "zh": "比赛中，我们紧紧握住绳子，最终获得了第一名！",
+          "zh": "比赛中，我们紧紧握住绳子，获得了第一名！",
           "words": [
             {
               "w": "competition",

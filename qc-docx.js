@@ -203,7 +203,7 @@
     const rows = [...el.rows], n = Math.max(1, ...rows.map((x) => x.cells.length)), len = Array(n).fill(4);
     // 有配图的格子至少和图一样宽（1 像素 = 15，字宽按 230 算）
     rows.forEach((x) => [...x.cells].forEach((c, i) => { const g = [...c.querySelectorAll(".pic")], t = g.reduce((a, y) => a - y.textContent.length, c.textContent.length); len[i] = Math.max(len[i], Math.min(34, t + 2), ...g.map((y) => Math.ceil(((+y.dataset.w || 260) * 15 + 260) / 230))); }));
-    const sum = len.reduce((a, b) => a + b, 0), full = Math.min(PW - 200, el.classList.contains("score-tbl") ? PW - 200 : sum * 230), W = len.map((x) => Math.round((x / sum) * full)), out = [];
+    const sum = len.reduce((a, b) => a + b, 0), full = Math.min(PW - 200, el.classList.contains("score-tbl") ? PW - 200 : sum * 230), fix = (el.dataset.cols || "").split(",").map(Number), W = fix.length === n && fix.every((x) => x > 0) ? fix.map((x) => Math.round((x / fix.reduce((a, b) => a + b, 0)) * full)) : len.map((x) => Math.round((x / sum) * full)), out = [];
     for (const x of rows) { let o = ""; for (let i = 0; i < n; i++) { const c = x.cells[i], th = c && c.tagName === "TH"; o += cell(c ? await blocks(c, { jc: c.textContent.length > 22 ? "left" : "center", line: 290 }, { ...r, sz: 20, ...(th ? { b: 1 } : {}) }, st) : "", W[i], { shd: th ? "F1F5F9" : "" }); } out.push(o); }
     return tbl(out, W, "64748B");
   }

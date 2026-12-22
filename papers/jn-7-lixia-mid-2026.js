@@ -1291,7 +1291,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它能让人站着不动。",
             "B": "它有助于露出真正的笑容。",
-            "C": "它能让人看起来年轻。",
+            "C": "它能帮助人们看起来年轻。",
             "D": "它能让拍照变快。"
           }
         },
@@ -1598,7 +1598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If someone says \"One, two, three\" and then waits, your smile may become hard and strange.",
-          "zh": "如果有人喊完“一、二、三”之后还一直等着，你的笑容就可能变得僵硬又奇怪。",
+          "zh": "如果有人喊完“一、二、三”，然后等着，你的笑容就可能变得僵硬又奇怪。",
           "words": [
             {
               "w": "wait",
@@ -1941,7 +1941,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 例证的作用（猴子的例子）",
-          "analysis": "**① 读题**：推理判断题（例证作用）。问猴子的例子告诉我们什么 → 例子是为它前面的观点服务的，先找例子前面的观点句。\n**② 定位**：第 4 段：“People can easily understand each other. It works well when we talk with people. But it may not work for animals. For example, many people think a monkey's big smile means it is happy. In fact, this look usually shows worry.”（人与人之间很容易相互理解……但这对动物可能就不管用了。例如，很多人认为猴子咧嘴大笑就表示它很开心。事实上，这种表情通常表示的是担忧。）\n**③ 推理**：观点句 But it may not work for animals（用理解人的方式去理解动物可能行不通）+ 例子（人们把猴子表示担忧的表情误当成开心）→ 我们不容易读懂动物真实的感受 → C 项 We may not know animals' real feelings easily。\n**④ 排除**：A 项 Monkeys often smile when they are happy——原文说这种表情“usually shows worry”，与原文相反；B 项 Monkeys like staying away from all people——原文是 wants to keep away from danger（想远离危险），不是远离所有人，偷换概念；D 项 It is easy for us to talk with different animals——与 it may not work for animals 相反。\n**结论**：猴子的例子说明我们不容易了解动物真实的感受。官方答案：C。",
+          "analysis": "**① 读题**：推理判断题（例证作用）。问猴子的例子告诉我们什么 → 例子是为它前面的观点服务的，先找例子前面的观点句。\n**② 定位**：第 4 段：“People can easily understand each other. It works well when we talk with people. But it may not work for animals. For example, many people think a monkey's big smile means it is happy. In fact, this look usually shows worry.”（人与人之间很容易相互理解……但这对动物可能就不管用了。例如，很多人认为猴子露出大大的笑容就表示它很开心。事实上，这种表情通常表示的是担忧。）\n**③ 推理**：观点句 But it may not work for animals（用理解人的方式去理解动物可能行不通）+ 例子（人们把猴子表示担忧的表情误当成开心）→ 我们不容易读懂动物真实的感受 → C 项 We may not know animals' real feelings easily。\n**④ 排除**：A 项 Monkeys often smile when they are happy——原文说这种表情“usually shows worry”，与原文相反；B 项 Monkeys like staying away from all people——原文是 wants to keep away from danger（想远离危险），不是远离所有人，偷换概念；D 项 It is easy for us to talk with different animals——与 it may not work for animals 相反。\n**结论**：猴子的例子说明我们不容易了解动物真实的感受。官方答案：C。",
           "handout": {
             "core": "例证题看例子前的观点句：But it may not work for animals。",
             "trap": "B 项把 keep away from danger（远离危险）偷换成远离所有人。",
@@ -1984,7 +1984,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "词义猜测 · 上下文推断（bias）",
-          "analysis": "**① 读题**：词义猜测题。问第 4 段画线词 bias 的意思 → 根据上下文推断：先弄清 This 指代什么，再判断这是一种怎样的东西。\n**② 定位**：第 4 段：“For example, many people think a monkey's big smile means it is happy. In fact, this look usually shows worry. ... This is our bias, and we hardly find it in daily life.”（很多人认为猴子咧嘴大笑表示开心，事实上这种表情通常表示担忧……这就是我们的 bias，而我们在日常生活中几乎察觉不到它。）\n**③ 推理**：This 指代前文“人们按照理解人的习惯，把猴子担忧的表情误认为开心”→ 这是一种先入为主、不符合事实的看法；we hardly find it（我们几乎察觉不到）又说明这种看法是人们不知不觉带着的 → bias 意为“偏见”，选 B。\n**④ 排除**：把 A 项“活动”、C 项“符号”、D 项“规则”分别代入原句——“这是我们的活动 / 符号 / 规则，我们在日常生活中几乎察觉不到”——都不能概括“误解猴子的表情”这件事，语义不通。\n**结论**：bias 意为“偏见”。官方答案：B。",
+          "analysis": "**① 读题**：词义猜测题。问第 4 段画线词 bias 的意思 → 根据上下文推断：先弄清 This 指代什么，再判断这是一种怎样的东西。\n**② 定位**：第 4 段：“For example, many people think a monkey's big smile means it is happy. In fact, this look usually shows worry. ... This is our bias, and we hardly find it in daily life.”（很多人认为猴子露出大大的笑容表示开心，事实上这种表情通常表示担忧……这就是我们的 bias，而我们在日常生活中几乎察觉不到它。）\n**③ 推理**：This 指代前文“人们按照理解人的习惯，把猴子担忧的表情误认为开心”→ 这是一种先入为主、不符合事实的看法；we hardly find it（我们几乎察觉不到）又说明这种看法是人们不知不觉带着的 → bias 意为“偏见”，选 B。\n**④ 排除**：把 A 项“活动”、C 项“符号”、D 项“规则”分别代入原句——“这是我们的活动 / 符号 / 规则，我们在日常生活中几乎察觉不到”——都不能概括“误解猴子的表情”这件事，语义不通。\n**结论**：bias 意为“偏见”。官方答案：B。",
           "handout": {
             "core": "This 指代“把猴子担忧的表情误当成开心”→ 先入为主的错误看法 → 偏见。",
             "trap": "不要凭感觉乱猜，要把每个选项代入原句检验是否说得通。",
@@ -2240,7 +2240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They believe animals can have real feelings, and some of these \"people-like\" ideas about animals are true.",
-          "zh": "他们相信动物可以有真实的情感，而且关于动物的一些“像人一样”的看法是对的。",
+          "zh": "他们相信动物可以有真实的情感，而且这些关于动物“像人一样”的看法中，有一些是对的。",
           "words": [
             {
               "w": "believe",
@@ -2362,7 +2362,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For example, many people think a monkey's big smile means it is happy.",
-          "zh": "例如，很多人认为猴子咧嘴大笑就表示它很开心。",
+          "zh": "例如，很多人认为猴子露出大大的笑容就表示它很开心。",
           "words": [
             {
               "w": "for example",
@@ -2597,7 +2597,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 段首句与代词 It 回指",
-          "analysis": "**① 空格位置**：第 2 段段首，是本段的话题句，要引出本段的中心——一本介绍姓氏的书。\n**② 线索**：空后：“It is called Baijiaxing and it tells us about Chinese family names. People wrote it about 1,000 years ago.”（它叫《百家姓》，向我们介绍中国人的姓氏。人们大约在 1000 年前写下了它。）——It 是单数代词，它“叫《百家姓》”“是人们写下的”，说明空格句里必须先出现一本书。\n**③ 代入验证**：E 项“Chinese people usually talk about a famous old book.”（中国人常常谈起一本有名的古书。）a famous old book 正好被后句的 It 回指；old（古老的）与 about 1,000 years ago 呼应。连读：中国人常常谈起一本有名的古书。它叫《百家姓》，向我们介绍中国人的姓氏。衔接紧密。\n**④ 排除**：F 项提到 family trees（家谱），但《百家姓》不是家谱，而且 family trees 是复数，与单数 It 不一致；A 项讲名字、B 项讲起源、C 项讲重要性，都没有出现 It 可以指代的“书”。\n**结论**：第 42 空引出《百家姓》这本古书。官方答案：E。",
+          "analysis": "**① 空格位置**：第 2 段段首，是本段的话题句，要引出本段的中心——一本介绍姓氏的书。\n**② 线索**：空后：“It is called Baijiaxing and it tells us about Chinese family names. People wrote it about 1,000 years ago.”（它叫《百家姓》，向我们介绍中国人的姓氏。人们大约在 1000 年前写下了它。）——It 是单数代词，它“叫《百家姓》”“是人们写下的”，说明空格句里必须先出现一本书。\n**③ 代入验证**：E 项“Chinese people usually talk about a famous old book.”（中国人通常会谈起一本有名的古书。）a famous old book 正好被后句的 It 回指；old（古老的）与 about 1,000 years ago 呼应。连读：中国人通常会谈起一本有名的古书。它叫《百家姓》，向我们介绍中国人的姓氏。衔接紧密。\n**④ 排除**：F 项提到 family trees（家谱），但《百家姓》不是家谱，而且 family trees 是复数，与单数 It 不一致；A 项讲名字、B 项讲起源、C 项讲重要性，都没有出现 It 可以指代的“书”。\n**结论**：第 42 空引出《百家姓》这本古书。官方答案：E。",
           "handout": {
             "core": "a famous old book ↔ It is called Baijiaxing（It 回指书）。",
             "trap": "F 项 family trees 是复数，而且不是《百家姓》，与单数 It 不一致。",
@@ -2691,7 +2691,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "七选五 · 段中承上启下与同义复现（came from ↔ origin）",
-          "analysis": "**① 空格位置**：第 3 段段中，位于“姓氏在历史中不断变化”和两个 Sometimes 句之间，起承上启下的作用。\n**② 线索**：空前：“Chinese family names have a history of more than 4,000 years. They have changed in the history.”（中国人的姓氏有 4000 多年的历史，在历史长河中一直在变化。）空后：“Sometimes, one family name has many origins. Sometimes, lots of names come from the same origin.”（有时一个姓氏有多个起源，有时许多姓氏出自同一个起源。）——空后两句都在讲 origin（起源），而且情况很复杂。\n**③ 代入验证**：B 项“It is not easy to know where they all came from.”（要弄清它们全都来自哪里并不容易。）where they came from 与后文的 origin、come from 同义复现；“不容易”正由后文“一姓多源、多姓同源”的复杂情况来说明。连读：姓氏在历史中不断变化，要弄清它们都来自哪里并不容易——有时一姓多源，有时多姓同源。逻辑通顺。\n**④ 排除**：F 项“家谱里有许多有趣的故事”与起源无关，后文也没有讲故事；G 项讲三字姓数量少，是第 2 段的内容；C 项讲姓氏很重要，与“变化、起源复杂”不衔接。\n**结论**：第 44 空引出姓氏起源复杂的话题。官方答案：B。",
+          "analysis": "**① 空格位置**：第 3 段段中，位于“姓氏在历史中发生了变化”和两个 Sometimes 句之间，起承上启下的作用。\n**② 线索**：空前：“Chinese family names have a history of more than 4,000 years. They have changed in the history.”（中国人的姓氏有 4000 多年的历史，在历史长河中发生了变化。）空后：“Sometimes, one family name has many origins. Sometimes, lots of names come from the same origin.”（有时一个姓氏有多个起源，有时许多姓氏出自同一个起源。）——空后两句都在讲 origin（起源），而且情况很复杂。\n**③ 代入验证**：B 项“It is not easy to know where they all came from.”（要弄清它们全都来自哪里并不容易。）where they came from 与后文的 origin、come from 同义复现；“不容易”正由后文“一姓多源、多姓同源”的复杂情况来说明。连读：姓氏在历史中发生了变化，要弄清它们都来自哪里并不容易——有时一姓多源，有时多姓同源。逻辑通顺。\n**④ 排除**：F 项“家谱里有许多有趣的故事”与起源无关，后文也没有讲故事；G 项讲三字姓数量少，是第 2 段的内容；C 项讲姓氏很重要，与“变化、起源复杂”不衔接。\n**结论**：第 44 空引出姓氏起源复杂的话题。官方答案：B。",
           "handout": {
             "core": "where they came from ↔ origins（同义复现）。",
             "trap": "F 项“家谱故事”与起源无关，后文也没有讲故事。",
@@ -2845,7 +2845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Chinese people usually talk about a famous old book.]]",
-          "zh": "中国人常常谈起一本有名的古书。",
+          "zh": "中国人通常会谈起一本有名的古书。",
           "words": [
             {
               "w": "talk about",
@@ -2960,7 +2960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They have changed in the history.",
-          "zh": "在历史长河中，它们一直在变化。",
+          "zh": "在历史长河中，它们发生了变化。",
           "words": [
             {
               "w": "change",
@@ -3071,7 +3071,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A. Many kids like to talk about their given names.",
-          "zh": "（多余选项）A. 许多孩子喜欢谈论自己的名字。",
+          "zh": "（多余选项）A. 许多孩子喜欢谈论自己的名字（不含姓）。",
           "words": [
             {
               "w": "kid",
@@ -3267,7 +3267,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 询问时间（What time ...?）",
-          "analysis": "**① 空格位置**：Amy 的一整句话，是一个问句；下一轮是 Tom 的回答。\n**② 线索**：空后 Tom 答：“It begins at nine thirty. We can watch it together.”（九点半开始。我们可以一起去看。）——at nine thirty 是一个具体时刻，说明问句在问“几点”。\n**③ 代入验证**：C 项“What time is the meeting?”（比赛是在几点？）What time 用来询问具体时刻，答句 It begins at nine thirty 正好回答了时间，It 指代 the meeting。连读：比赛是在几点？——九点半开始，我们可以一起去看。问答对应。\n**④ 排除**：A 项“What color is his T-shirt?”问颜色，应回答颜色；B 项“How many runners are there?”问数量，应回答数字；D 项“Where is our classroom?”问地点，应回答位置。三项都与 at nine thirty 对不上。\n**结论**：第 48 处询问比赛的时间。官方答案：C。",
+          "analysis": "**① 空格位置**：Amy 的一整句话，是一个问句；下一轮是 Tom 的回答。\n**② 线索**：空后 Tom 答：“It begins at nine thirty. We can watch it together.”（九点半开始。我们可以一起去看。）——at nine thirty 是一个具体时刻，说明问句在问“几点”。\n**③ 代入验证**：C 项“What time is the meeting?”（运动会在几点？）What time 用来询问具体时刻，答句 It begins at nine thirty 正好回答了时间，It 指代 the meeting。连读：运动会在几点？——九点半开始，我们可以一起去看。问答对应。\n**④ 排除**：A 项“What color is his T-shirt?”问颜色，应回答颜色；B 项“How many runners are there?”问数量，应回答数字；D 项“Where is our classroom?”问地点，应回答位置。三项都与 at nine thirty 对不上。\n**结论**：第 48 处询问运动会的时间。官方答案：C。",
           "handout": {
             "core": "at nine thirty（具体时刻）→ What time ...?",
             "trap": "How many 问数量，Where 问地点，What color 问颜色，都与时刻不对应。",
@@ -3321,7 +3321,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它在图书馆后面。",
             "B": "那儿有一些储物柜。",
-            "C": "这是一个漂亮的书包。",
+            "C": "这是一个不错的书包。",
             "D": "书桌在教室里。"
           }
         },
@@ -3349,7 +3349,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 结束语（Let's ... 提出建议）",
-          "analysis": "**① 空格位置**：对话的最后一句，Tom 说完“OK.”之后，用来结束对话。\n**② 线索**：前文 Tom 说比赛九点半开始，“We can watch it together.”（我们可以一起去看）；放包的问题解决后，Amy 说“Sounds good.”（听起来不错）——两人已经商量好，接下来该一起去看比赛了。\n**③ 代入验证**：D 项“Let's go and watch.”（我们去看吧。）Let's ... 用来提出建议，与前文 We can watch it together 呼应。连读：Amy：听起来不错。——Tom：好的，我们去看吧。对话自然结束。\n**④ 排除**：A 项“Thanks for telling me.”应该由得到信息的人说，而告诉 Amy 信息的正是 Tom 自己；B 项“You're welcome.”是对感谢的回答，而 Amy 说的是 Sounds good，并没有道谢；C 项“Sorry, I can't do that.”表示拒绝，与前面的 OK 矛盾。\n**结论**：第 50 处提议一起去看比赛。官方答案：D。",
+          "analysis": "**① 空格位置**：对话的最后一句，Tom 说完“OK.”之后，用来结束对话。\n**② 线索**：前文 Tom 说运动会九点半开始，“We can watch it together.”（我们可以一起去看）；放包的问题解决后，Amy 说“Sounds good.”（听起来不错）——两人已经商量好，接下来该一起去看运动会了。\n**③ 代入验证**：D 项“Let's go and watch.”（我们去看吧。）Let's ... 用来提出建议，与前文 We can watch it together 呼应。连读：Amy：听起来不错。——Tom：好的，我们去看吧。对话自然结束。\n**④ 排除**：A 项“Thanks for telling me.”应该由得到信息的人说，而告诉 Amy 信息的正是 Tom 自己；B 项“You're welcome.”是对感谢的回答，而 Amy 说的是 Sounds good，并没有道谢；C 项“Sorry, I can't do that.”表示拒绝，与前面的 OK 矛盾。\n**结论**：第 50 处提议一起去看运动会。官方答案：D。",
           "handout": {
             "core": "两人商量好一起去看 → Let's go and watch.（提出建议）",
             "trap": "B 项 You're welcome 用来回应感谢，而 Amy 并没有道谢。",
@@ -3372,7 +3372,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "由答句反推问句：He is my classmate, Jack. → Who is ...?（46）；Yes, he is. → Is he ...?（47）；at nine thirty → What time ...?（48）。",
           "看后文照应：We can put our bags there. 中的 there 要求空格句先提到放包的地方（49）。",
-          "结束语看情景：两人已商量好一起去看比赛 → Let's go and watch.（50）。",
+          "结束语看情景：两人已商量好一起去看运动会 → Let's go and watch.（50）。",
           "排除干扰：答语类型对不上（一般疑问句要用 Yes / No 回答，特殊疑问句要回答具体信息）、与前文矛盾（classmate ≠ brother）、与情景不符（课桌在教室里）。"
         ],
         "vocabulary": [
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Amy: [[48|What time is the meeting?]]",
-          "zh": "Amy：比赛是在几点？",
+          "zh": "Amy：运动会在几点？",
           "words": [
             {
               "w": "what time",
@@ -3748,7 +3748,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 感情色彩一致（nice）",
-          "analysis": "**① 语境**：这本书里有许多写给小孩子的故事，作者说它们______，而且能告诉你许多有用的东西。\n**② 空格要求**：and 连接两个并列的部分，后半句 they can tell you many useful things（能告诉你许多有用的东西）是褒义评价，前半句也应是褒义；后文还说“It is very good”。\n**③ 逐项辨析**：A. small 小的——描述大小，不是对故事的评价；B. sad 悲伤的、C. bad 坏的——都是消极色彩，与 useful、very good 不一致；D. nice 好的——褒义，与后文的评价一致。只有 D 符合。\n**④ 代入验证**：They are nice and they can tell you many useful things.（这些故事很好看，还能告诉你许多有用的东西。）\n**结论**：填 nice。官方答案：D。",
+          "analysis": "**① 语境**：这本书里有许多写给小孩子的故事，作者说它们______，而且能告诉你许多有用的东西。\n**② 空格要求**：and 连接两个并列的部分，后半句 they can tell you many useful things（能告诉你许多有用的东西）是褒义评价，前半句也应是褒义；后文还说“It is very good”。\n**③ 逐项辨析**：A. small 小的——描述大小，不是对故事的评价；B. sad 悲伤的、C. bad 坏的——都是消极色彩，与 useful、very good 不一致；D. nice 好的——褒义，与后文的评价一致。只有 D 符合。\n**④ 代入验证**：They are nice and they can tell you many useful things.（这些故事很好，还能告诉你许多有用的东西。）\n**结论**：填 nice。官方答案：D。",
           "handout": {
             "core": "and 连接褒义并列：nice ↔ useful。",
             "trap": "sad、bad 是消极色彩，与 useful、very good 不一致。",
@@ -4119,7 +4119,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · 倡议（start reading）",
-          "analysis": "**① 语境**：作者希望更多的同学能______读书，并说读书时你能去很多新的地方，而且不必走出家门。\n**② 空格要求**：空格是 can 后的动词原形，后接动名词 reading；全文都在讲读书的好处，作者的愿望应该是积极的“开始读书”。\n**③ 逐项辨析**：A. forget 忘记、C. stop 停止——与作者喜爱读书、推荐读书的态度相反；B. start 开始——start reading 意为“开始读书”，符合作者的倡议；D. help 帮助——help reading 搭配不当，意思也说不通。只有 B 符合。\n**④ 代入验证**：I hope more students can start reading.（我希望更多的同学能开始读书。）\n**结论**：填 start。官方答案：B。",
+          "analysis": "**① 语境**：作者希望更多的学生能______读书，并说读书时你能去很多新的地方，而且不必走出家门。\n**② 空格要求**：空格是 can 后的动词原形，后接动名词 reading；全文都在讲读书的好处，作者的愿望应该是积极的“开始读书”。\n**③ 逐项辨析**：A. forget 忘记、C. stop 停止——与作者喜爱读书、推荐读书的态度相反；B. start 开始——start reading 意为“开始读书”，符合作者的倡议；D. help 帮助——help reading 搭配不当，意思也说不通。只有 B 符合。\n**④ 代入验证**：I hope more students can start reading.（我希望更多的学生能开始读书。）\n**结论**：填 start。官方答案：B。",
           "handout": {
             "core": "全文推荐读书 → start reading（开始读书）。",
             "trap": "stop reading（停止读书）与作者的态度相反。",
@@ -4333,7 +4333,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They are [[55|nice]] and they can tell you many useful things.",
-          "zh": "这些故事很好看，还能告诉你许多有用的东西。",
+          "zh": "这些故事很好，还能告诉你许多有用的东西。",
           "words": [
             {
               "w": "useful",
@@ -4597,7 +4597,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I hope more students can [[64|start]] reading.",
-          "zh": "我希望更多的同学能开始读书。",
+          "zh": "我希望更多的学生能开始读书。",
           "words": [
             {
               "w": "hope",
@@ -4694,7 +4694,8 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的",
               "street n. 街道"
             ]
-          }
+          },
+          "stemZh": "第 66 空：她______她的小猫一起住在一条安静的街道上。"
         },
         {
           "id": "67",
@@ -4713,7 +4714,8 @@ window.JINAN_PAPERS.push({
               "food shop 食品店",
               "near prep. 在……附近"
             ]
-          }
+          },
+          "stemZh": "第 67 空：她家附近______（be）一家小食品店。"
         },
         {
           "id": "68",
@@ -4732,7 +4734,8 @@ window.JINAN_PAPERS.push({
               "a piece of bread 一块面包",
               "free adj. 免费的"
             ]
-          }
+          },
+          "stemZh": "第 68 空：每天早上，她都会去这家店，______（get）一块免费的面包。"
         },
         {
           "id": "69",
@@ -4751,7 +4754,8 @@ window.JINAN_PAPERS.push({
               "owner n. 主人；物主",
               "with a smile 面带微笑"
             ]
-          }
+          },
+          "stemZh": "第 69 空：店主是个善良的人，总是微笑着把面包递给______（she）。"
         },
         {
           "id": "70",
@@ -4770,7 +4774,8 @@ window.JINAN_PAPERS.push({
               "poor adj. 贫穷的",
               "wrong adj. 错误的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：他们都认为 White 太太很穷，______他们想错了。"
         },
         {
           "id": "71",
@@ -4789,7 +4794,8 @@ window.JINAN_PAPERS.push({
               "follow v. 跟随",
               "young adj. 年轻的"
             ]
-          }
+          },
+          "stemZh": "第 71 空：一天早上，______年轻女孩跟在 White 太太身后。"
         },
         {
           "id": "72",
@@ -4808,7 +4814,8 @@ window.JINAN_PAPERS.push({
               "park n. 公园",
               "little adj. 小的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：老奶奶走到一个小公园，把面包给了三只小______（cat）。"
         },
         {
           "id": "73",
@@ -4827,7 +4834,8 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "bring v. 带来"
             ]
-          }
+          },
+          "stemZh": "第 73 空：他们把食物带到公园，______（good）地照顾它们。"
         },
         {
           "id": "74",
@@ -4846,7 +4854,8 @@ window.JINAN_PAPERS.push({
               "everyday life 日常生活",
               "others pron. 别人"
             ]
-          }
+          },
+          "stemZh": "第 74 空：在日常生活中，每个人都能为别人______（do）一件小事。"
         },
         {
           "id": "75",
@@ -4865,7 +4874,8 @@ window.JINAN_PAPERS.push({
               "full of 充满……的",
               "make sth. + adj. 使某物变得……"
             ]
-          }
+          },
+          "stemZh": "第 75 空：______（make）世界充满爱，对我们来说是一件美好的事。"
         }
       ],
       "handout": {
@@ -5209,7 +5219,8 @@ window.JINAN_PAPERS.push({
               "color n. 颜色",
               "black adj. 黑色的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它是黑色的。"
         },
         {
           "id": "77",
@@ -5243,7 +5254,8 @@ window.JINAN_PAPERS.push({
               "on weekends 在周末",
               "sister n. 姐姐；妹妹"
             ]
-          }
+          },
+          "stemZh": "A：你姐姐（或妹妹）周末喜欢做什么？\nB：______。"
         },
         {
           "id": "78",
@@ -5268,7 +5280,8 @@ window.JINAN_PAPERS.push({
               "farm n. 农场",
               "How many ...? 多少……？"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：有四只。"
         },
         {
           "id": "79",
@@ -5302,7 +5315,8 @@ window.JINAN_PAPERS.push({
               "mine pron. 我的（东西）",
               "yours pron. 你的（东西）"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，它们不是我的。它们是 Bob 的。"
         },
         {
           "id": "80",
@@ -5337,7 +5351,8 @@ window.JINAN_PAPERS.push({
               "library n. 图书馆",
               "between ... and ... 在……和……之间"
             ]
-          }
+          },
+          "stemZh": "A：打扰一下，教学楼在哪里？\nB：______。"
         }
       ],
       "handout": {
@@ -5391,7 +5406,8 @@ window.JINAN_PAPERS.push({
               "help sb. with sth. 在某方面帮助某人",
               "English Corner 英语角"
             ]
-          }
+          },
+          "stemZh": "亲爱的 Peter：\n欢迎来到我们学校。我是李华。______\n希望你在中国生活愉快。\n你的朋友，\n李华"
         }
       ],
       "handout": {
@@ -5546,7 +5562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Our school life is busy but interesting.",
-          "zh": "我们的校园生活忙碌而有趣。",
+          "zh": "我们的校园生活忙碌但有趣。",
           "words": [
             {
               "w": "school life",
@@ -5634,7 +5650,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can come and join us!",
-          "zh": "你也可以来参加！",
+          "zh": "你可以来加入我们！",
           "words": [
             {
               "w": "join",
@@ -5784,7 +5800,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "校园生活：先总说一句，再点出最喜欢的活动",
-            "detail": "第二段写导图的另一个分支“校园生活”。先用一句总起：Our school life is busy but interesting.（忙碌而有趣），but 连接两个意思相对的形容词。紧接着点出要点：My favourite school activity is the English Corner.——favourite 意思就是“最喜欢的”，本身已含最高级，前面不能再加 most。选英语角，是因为 Peter 来自英国，这个活动和他关系最密切。",
+            "detail": "第二段写导图的另一个分支“校园生活”。先用一句总起：Our school life is busy but interesting.（忙碌但有趣），but 连接两个意思相对的形容词。紧接着点出要点：My favourite school activity is the English Corner.——favourite 意思就是“最喜欢的”，本身已含最高级，前面不能再加 most。选英语角，是因为 Peter 来自英国，这个活动和他关系最密切。",
             "write": [
               "Our school life is busy but interesting.",
               "My favourite school activity is the English Corner."
@@ -5802,7 +5818,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "邀请 Peter，接上给出的结尾",
-            "detail": "这封信是写给即将来交流的 Peter 的，最后发出邀请：You can come and join us!（你也可以来参加！）——come and join 两个动词用 and 连接。这句话一说，后面接给出的结尾 I hope you will enjoy your life in China. 就非常顺：先邀请，再祝愿。",
+            "detail": "这封信是写给即将来交流的 Peter 的，最后发出邀请：You can come and join us!（你可以来加入我们！）——come and join 两个动词用 and 连接。这句话一说，后面接给出的结尾 I hope you will enjoy your life in China. 就非常顺：先邀请，再祝愿。",
             "write": "You can come and join us!",
             "why": "回应“欢迎信”的写作目的，让结尾的祝愿有了着落，全文首尾呼应。"
           },
@@ -5955,7 +5971,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "校园生活",
             "inEssay": "Our school life is busy but interesting.",
-            "inEssayZh": "我们的校园生活忙碌而有趣。"
+            "inEssayZh": "我们的校园生活忙碌但有趣。"
           },
           {
             "w": "favourite",
@@ -5999,7 +6015,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "来参加；来加入",
             "inEssay": "You can come and join us!",
-            "inEssayZh": "你也可以来参加！"
+            "inEssayZh": "你可以来加入我们！"
           }
         ],
         "keySentences": [

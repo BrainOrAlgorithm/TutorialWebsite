@@ -690,6 +690,11 @@
     return { answered: true, correct: userLetter === ansLetter, caseHint: false };
   }
 
+  // 英语大题：交卷或核对以后，才显示文章大意和网站加的标题（做题时会透露答案）
+  function gistOpen(sec) {
+    return isSectionGraded(sec.id) || Boolean(engineState.showAllHandouts && !engineState.mock);
+  }
+
   function isSectionGraded(secId) {
     return engineState.submitted || engineState.checkedSections.has(secId);
   }
@@ -924,6 +929,13 @@
     return { w: m[1].trim(), pos: (m[2] || "").trim(), zh: (m[3] || "").trim() };
   }
 
+  // 讲义里的词没写词性时，用本卷逐句翻译里同一个词的词性
+  function vbPosOf(sec, w) {
+    const k = String(w || "").toLowerCase();
+    for (const s of [sec].concat((engineState.paper && engineState.paper.sections) || [])) for (const t of (s && s.translation) || []) for (const x of t.words || []) if (x.pos && String(x.w || "").toLowerCase() === k) return x.pos;
+    return "";
+  }
+
   // 逐句语法点（translation[*].grammar：[{ g: "定语从句·where", part, note }]）
   function renderGrammarHTML(item) {
     const G = Array.isArray(item.grammar) ? item.grammar : [];
@@ -1145,7 +1157,7 @@
       return `<button type="button" class="${cls}" data-jump-q="${escapeHTML(key)}" title="点击跳转到第 ${numStr} 题">${content}</button>`;
     }
 
-    let html = paras(renderRichText(sec.passage));
+    let html = paras(renderRichText(gistOpen(sec) ? sec.passage : window.QCCore.plainPassage(sec)));
     html = html.replace(/_{2,}(\d+)_{2,}/g, (m, numStr) => buildInlineBlankBtn(numStr, m));
     html = html.replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, (m, lead, numStr) => `${lead}${buildInlineBlankBtn(numStr, m)}`);
     html = html.replace(/\((\d+)\)\s*_{3,}/g, (m, numStr) => buildInlineBlankBtn(numStr, m));
@@ -1421,7 +1433,7 @@
         <button type="button" class="x-hand-h" data-toggle-handout="${escapeHTML(sec.id)}" aria-expanded="${open}"><b>本大题讲义</b><span>${open ? escapeHTML(typo(h.title || "")) : revealed ? "考点、词块与技巧" : "含解题提示，建议做完再看"}</span>${ICO.chev}</button>
         ${open ? `<div class="x-hand-b">
           ${core.length ? `<ul class="x-ul">${core.map((p) => `<li>${renderRichText(p)}</li>`).join("")}</ul>` : ""}
-          ${voc.length ? `<div class="tr-words">${voc.map((v) => { const sp = vbSplitVocab(v); return `<span class="tr-word">${sp ? `<b>${escapeHTML(sp.w)}</b>${sp.pos ? `<i>${escapeHTML(sp.pos)}</i>` : ""}${escapeHTML(sp.zh)}${sayWordHTML(sp.w, sp.pos)}${vbBtnHTML(sec, sp.w, sp.pos, sp.zh, "", "", true)}` : escapeHTML(v)}</span>`; }).join("")}</div>` : ""}
+          ${voc.length ? `<div class="tr-words">${voc.map((v) => { const sp = vbSplitVocab(v); if (sp && !sp.pos) sp.pos = vbPosOf(sec, sp.w); return `<span class="tr-word">${sp ? `<b>${escapeHTML(sp.w)}</b>${sp.pos ? `<i>${escapeHTML(sp.pos)}</i>` : ""}${escapeHTML(sp.zh)}${sayWordHTML(sp.w, sp.pos)}${vbBtnHTML(sec, sp.w, sp.pos, sp.zh, "", "", true)}` : escapeHTML(v)}</span>`; }).join("")}</div>` : ""}
           ${h.tips ? `<div class="x-step is-trap"><b class="x-lab">技巧</b><div><p>${renderRichText(h.tips)}</p></div></div>` : ""}
         </div>` : ""}
       </section>`;
@@ -1632,7 +1644,7 @@
 
   // 大题标题里“（本题共10小题，每小题4分……）”拆成副标题，标题只留“一、选择题”
   function splitSecTitle(sec) {
-    const t = String(sec.title || "");
+    const t = String((!gistOpen(sec) && sec.plainTitle) || sec.title || "");
     const m = t.match(/^(.{2,40}?)\s*[（(]((?:[^（）()]|[（(][^（）()]*[）)])*(?:题|分|选|作答|步骤)(?:[^（）()]|[（(][^（）()]*[）)])*)[）)]\s*$/);
     const note = m ? m[2].replace(/^本(?:大)?题/, "").trim() : "";
     const ins = String(sec.instruction || "").trim();
@@ -1674,7 +1686,7 @@
       body = `<div class="exam-questions-list">${cards.join("")}</div>`;
     }
     const visId = getSectionVisualId(engineState.paper, sec);
-    const secFig = visId ? renderFigure(visId, `${getShortSectionTitle(sec.title)} · 配图`, "section") : "";
+    const secFig = visId ? renderFigure(visId, `${getShortSectionTitle(sec.plainTitle || sec.title)} · 配图`, "section") : "";
     const passage = `<div data-passage="${escapeHTML(sec.id)}">${renderPassageHTML(sec, secIdx)}</div>`;
     const split = Boolean((sec.passage || (secFig && qs.length > 1)) && sec.type !== "writing" && qs.length) && engineState.prefs.splitView;
     const t = splitSecTitle(sec);
@@ -1688,7 +1700,7 @@
         </header>
         ${split ? `<div class="exam-split-grid"><div class="exam-split-left">${secFig}${passage}${renderOptionBank(sec)}</div><div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
-        ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
+        ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
       </section>`;
   }
 
@@ -1696,7 +1708,7 @@
   function renderAnswerSheetInnerHTML(paper, stats) {
     const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥", 7: "⑦", 8: "⑧", 9: "⑨", 10: "⑩" };
     const groups = paper.sections.map((sec) => {
-      const name = escapeHTML(getShortSectionTitle(sec.title));
+      const name = escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title));
       if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w ${(engineState.essays[sec.id] || "").trim() ? "on" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">${(engineState.essays[sec.id] || "").trim() ? "已写草稿" : "去写作"}</button></div>`;
       const graded = isSectionGraded(sec.id);
       return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
@@ -1810,7 +1822,7 @@
     const secHTML = shown.map(({ sec, idx }) => renderSectionCardHTML(sec, idx)).filter(Boolean).join("");
     const sheet = renderAnswerSheetInnerHTML(paper, stats);
     const disp = renderDisplayPanel(paper);
-    const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.title))}<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i></button>`).join("")}`;
+    const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title))}<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i></button>`).join("")}`;
     const time = `<button type="button" class="x-time" data-timer-toggle title="${S.mock && !S.submitted ? "模拟考试剩余时间" : "点击暂停或继续计时"}"${S.mock || S.submitted ? " disabled" : ""}>${ICO.clock}<span data-timer-text>${timerText()}</span></button>`;
     const metaBits = [paper.virtual ? "" : prov.sourceOrg, paper.virtual ? "" : prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${paper.totalScore} 分` : "", `${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
 
@@ -2270,7 +2282,7 @@
   // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
   let docxLoading = null;
   function loadDocx() {
-    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=4"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=5"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
     return Promise.all([docxLoading, loadKatex()]);
   }
   const docPic = (id, w) => {
@@ -2330,8 +2342,8 @@
       if (!qs.length) return "";
     }
     const cn = paper.subject === "语文", sv = getSectionVisualId(paper, sec);
-    let h = `<h2>${escapeHTML(sec.title)}</h2>${sec.instruction ? `<p class="inst">${renderRichText(sec.instruction)}</p>` : ""}${docPicP(sv, 600)}`;
-    if (sec.passage) h += `<div class="passage ${cn ? "kai" : ""}">${renderRichText(sec.passage).replace(/_{2,}(\d+)_{2,}/g, " <u>　$1　</u> ").replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, "$1 <u>　$2　</u> ").replace(/\((\d+)\)\s*_{3,}/g, " <u>　$1　</u> ")}</div>`;
+    let h = `<h2>${escapeHTML((!isFull && sec.plainTitle) || sec.title)}</h2>${sec.instruction ? `<p class="inst">${renderRichText(sec.instruction)}</p>` : ""}${docPicP(sv, 600)}`;
+    if (sec.passage) h += `<div class="passage ${cn ? "kai" : ""}">${renderRichText(isFull ? sec.passage : window.QCCore.plainPassage(sec)).replace(/_{2,}(\d+)_{2,}/g, " <u>　$1　</u> ").replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, "$1 <u>　$2　</u> ").replace(/\((\d+)\)\s*_{3,}/g, " <u>　$1　</u> ")}</div>`;
     if (sec.optionBank && sec.optionBank.length) h += `<div class="opt-bank">${sec.optionBank.map((o) => `<p>${renderRichText(o)}</p>`).join("")}</div>`;
     if (sec.type === "writing") {
       if (blank) h += cn ? '<div class="grid" data-rows="38"></div>' : '<p class="wline"></p>'.repeat(14);

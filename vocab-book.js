@@ -57,6 +57,8 @@
 
   // 例句里高亮这个词（短语取其中的实词；词形变化按前缀匹配）
   const STOP = new Set(["be", "do", "sth", "sb", "one's", "oneself", "the", "a", "an", "to", "of", "in", "on", "at", "for", "with", "and", "or", "sth.", "sb."]);
+  // 例句开头残留的项目符号和序号（“• ”“2. ”）不显示
+  const noLead = (x) => String(x || "").replace(/^\s*(?:[•·●▪]\s*|\d{1,2}\s*[.．、]\s*(?=[A-Za-z"“\u4e00-\u9fff]))/, "");
   function highlight(sentence, w) {
     sentence = String(sentence || "").replace(/'/g, "’"); // 显示用弯撇号
     const text = esc(sentence);
@@ -421,7 +423,7 @@
       <div class="vb-pop-word"><b>${esc(payload.w)}</b>${payload.pos ? ` <i>${esc(payload.pos)}</i>` : ""}</div>
       <label class="vb-pop-label">本页释义${payload.zh ? "" : "（站内词库未收录，可自己填写）"}</label>
       <input type="text" class="vb-pop-input" maxlength="60" value="${esc(payload.zh)}" placeholder="例如：摔倒；跌倒" data-vb-zhinput />
-      ${payload.ex && payload.ex.en ? `<div class="vb-pop-ex">${highlight(payload.ex.en, payload.w)}${payload.ex.zh ? `<div class="vb-pop-exzh">${highlightZh(payload.ex.zh, payload.zh)}</div>` : ""}</div>` : ""}
+      ${payload.ex && payload.ex.en ? `<div class="vb-pop-ex">${highlight(noLead(payload.ex.en), payload.w)}${payload.ex.zh ? `<div class="vb-pop-exzh">${highlightZh(noLead(payload.ex.zh), payload.zh)}</div>` : ""}</div>` : ""}
       <label class="vb-pop-label">放进</label>
       <select class="vb-pop-select" data-vb-bookselect>${store.books.map((b) => `<option value="${esc(b.id)}"${b.id === sug ? " selected" : ""}>${esc(b.name)}</option>`).join("")}</select>
       <div class="vb-pop-actions"><button type="button" class="btn btn-primary btn-xs" data-vb-confirm>加入</button><button type="button" class="btn btn-xs" data-vb-cancel>取消</button></div>`;
@@ -491,8 +493,8 @@
     const more = e.examples.slice(1);
     const exHTML = (x) => `
       <div class="vb-ex">
-        ${x.en ? `<div class="vb-ex-en">${highlight(x.en, e.w)}${saySentHTML(x)}</div>` : ""}
-        ${x.zh ? `<div class="vb-ex-zh">${highlightZh(x.zh, x.wzh || e.zh)}</div>` : ""}
+        ${x.en ? `<div class="vb-ex-en">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}</div>` : ""}
+        ${x.zh ? `<div class="vb-ex-zh">${highlightZh(noLead(x.zh), x.wzh || e.zh)}</div>` : ""}
         ${x.wzh && x.wzh !== e.zh ? `<div class="vb-ex-wzh">本处释义：${esc(x.wzh)}</div>` : ""}
         ${x.paperId ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span>
           <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}" data-vb-oq="${esc(x.q || "")}">${x.q ? `回到第 ${esc(x.q)} 题` : "回到原文"}</button></div>` : ""}
@@ -567,9 +569,9 @@
   function exportDoc(bookId) {
     const list = entriesOf(bookId).slice().sort((a, b) => b.addedAt - a.addedAt);
     const name = bookId === "all" ? "全部单词" : (bookById(bookId) || {}).name || "单词本";
-    const html = `<h1>${esc(name)}</h1><p class="sub-meta">共 ${list.length} 个单词</p><table class="score-tbl"><tr><th>单词</th><th>意思</th><th>例句</th></tr>${list.map((e, i) => {
+    const html = `<h1>${esc(name)}</h1><p class="sub-meta">共 ${list.length} 个单词</p><table class="score-tbl" data-cols="24,22,54"><tr><th>单词</th><th>意思</th><th>例句</th></tr>${list.map((e, i) => {
       const x = e.examples[0] || {};
-      return `<tr><td><p data-jc="left">${i + 1}. <b>${esc(e.w)}</b> <span class="dim">${esc(e.pos || "")}</span></p></td><td><p data-jc="left">${esc(e.zh || "")}</p></td><td>${x.en ? `<p data-jc="left">${highlight(x.en, e.w).replace(/<(\/?)mark>/g, "<$1u>")}</p>` : ""}${x.zh ? `<p data-jc="left"><span class="dim">${highlightZh(x.zh, x.wzh || e.zh).replace(/<(\/?)mark>/g, "<$1u>")}</span></p>` : ""}${x.paperTitle ? `<p data-jc="left"><span class="dim">${esc(x.paperTitle)}</span></p>` : ""}</td></tr>`;
+      return `<tr><td><p data-jc="left">${i + 1}. <b>${esc(e.w)}</b> <span class="dim">${esc(e.pos || "")}</span></p></td><td><p data-jc="left">${esc(e.zh || "")}</p></td><td>${x.en ? `<p data-jc="left">${highlight(noLead(x.en), e.w).replace(/<(\/?)mark>/g, "<$1u>")}</p>` : ""}${x.zh ? `<p data-jc="left"><span class="dim">${highlightZh(noLead(x.zh), x.wzh || e.zh).replace(/<(\/?)mark>/g, "<$1u>")}</span></p>` : ""}${x.paperTitle ? `<p data-jc="left"><span class="dim">${esc(x.paperTitle)}</span></p>` : ""}</td></tr>`;
     }).join("")}</table>`;
     window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => window.QCUI && window.QCUI.toast("Word 没有生成出来，请检查网络后再试"));
   }
@@ -704,13 +706,13 @@
         ${e.pos ? `<div class="vb-rv-pos">${esc(e.pos)}</div>` : ""}
         ${rv.show ? `
           <div class="vb-rv-mean">${esc(e.zh || "（未填写释义）")}</div>
-          ${x.en ? `<div class="vb-rv-ex">${highlight(x.en, e.w)}${saySentHTML(x)}${x.zh ? `<div class="vb-ex-zh">${highlightZh(x.zh, x.wzh || e.zh)}</div>` : ""}</div>` : ""}
+          ${x.en ? `<div class="vb-rv-ex">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}${x.zh ? `<div class="vb-ex-zh">${highlightZh(noLead(x.zh), x.wzh || e.zh)}</div>` : ""}</div>` : ""}
           ${x.paperTitle ? `<div class="vb-rv-src">来自：${esc(x.paperTitle)}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</div>` : ""}
           <div class="vb-rv-actions">
             <button type="button" class="btn vb-rv-no" data-rv-no>不认识</button>
             <button type="button" class="btn btn-primary vb-rv-ok" data-rv-ok>认识</button>
           </div>` : `
-          ${x.en ? `<div class="vb-rv-ex vb-rv-hint">${highlight(x.en, e.w)}${saySentHTML(x)}</div>` : ""}
+          ${x.en ? `<div class="vb-rv-ex vb-rv-hint">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}</div>` : ""}
           <div class="vb-rv-actions"><button type="button" class="btn btn-primary" data-rv-show>看释义</button></div>`}
         <div class="vb-rv-keys">快捷键：空格 = 看释义，← 不认识，→ 认识</div>
       </div>`;
