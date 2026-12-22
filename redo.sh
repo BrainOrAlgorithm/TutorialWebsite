@@ -2,7 +2,7 @@
 # 重录有问题的片段：先证明这台机器能录出一模一样的声音，再一份一份领 redo/ 里的清单。
 # 每段最多换 $SEEDS 个种子，三道检查（两个识别模型 + 逐音素核对）都过的才停，否则取最好的一个。结果在 claude/audio-out 的 redo/<份>/。
 set -uo pipefail
-H=$(cd "$(dirname "$0")" && pwd); W=$1; TOKEN=$GITHUB_RUN_ID; T0=$(date +%s); SEEDS=${SEEDS:-8}
+H=$(cd "$(dirname "$0")" && pwd); W=$1; TOKEN=$GITHUB_RUN_ID; T0=$(date +%s); SEEDS=${SEEDS:-8}; [ -f "$H/redo/env" ] && . "$H/redo/env"
 export HF_HOME=$HOME/tts-env/hf HF_HUB_OFFLINE=1 QC_ROOT=$HOME/papers; PY=$HOME/tts-env/venv/bin/python; T=$HOME/site/tools/tts; O=$HOME/out; G=$HOME/gen; L=/tmp/logs; mkdir -p $L $G/audio $G/rec
 CPU=$(grep -m1 "model name" /proc/cpuinfo | cut -d: -f2 | xargs); echo "worker $W CPU: $CPU"
 case "$CPU" in *6975P*|*6973P*|*8573C*) ;; *) echo "this model does not reproduce the original audio: it records nothing"; exit 0;; esac      # 省时间：已知不合格的型号直接退出
@@ -24,7 +24,7 @@ lane() { while [ $(( $(date +%s) - T0 )) -lt 10800 ]; do
     id=$( (flock 9; cd "$O"; claim) 9>/tmp/out.lock ); [ -z "$id" ] && break
     s=$(date +%s); r=ok; A=(--audio-root $G/audio --records-dir $G/rec --paper-file "$H/redo/$id.js")
     "$PY" $T/gen_audio.py "$id" "${A[@]}" > "$L/$id.gen.log" 2>&1 </dev/null || r="GEN FAIL"
-    [ "$r" = ok ] && { "$PY" $T/listen.py "$id" "${A[@]}" --seeds $SEEDS > "$L/$id.listen.log" 2>&1 </dev/null || r="LISTEN FAIL"; }
+    [ "$r" = ok ] && { "$PY" $T/listen.py "$id" "${A[@]}" --seeds $SEEDS --leads ${LEADS:-4} > "$L/$id.listen.log" 2>&1 </dev/null || r="LISTEN FAIL"; }
     ( flock 9; cd "$O"; sync; mkdir -p log fail done "redo/$id/w" "redo/$id/s"; cp $L/$id.*.log log/
       if [ "$r" = ok ]; then
         "$PY" -c "import json,sys; print('\n'.join(sorted({i['file'] for i in json.load(open(sys.argv[1]))['items']})))" $G/rec/$id.items.json | while read -r f; do cp "$G/$f" "redo/$id/$( [[ $f == audio/w/* ]] && echo w || echo s )/"; done

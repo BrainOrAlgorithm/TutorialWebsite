@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id": "R3-002", "title": "R3-002", "sections": [{"id": "x", "translation": [{"en": "", "words": [{"w": "by one's side", "pos": "phr."}]}, {"en": "Wang Wei: I'm at the theatre in Jinan.", "words": []}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id": "R3-001", "title": "R3-001", "sections": [{"id": "x", "translation": [{"en": "", "words": []}, {"en": "What you will learn:", "words": []}, {"en": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.", "words": []}]}]}];
