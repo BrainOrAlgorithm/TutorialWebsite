@@ -1,0 +1,51 @@
+{
+ "id": "R4-019",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "His",
+   "pos": "pron.",
+   "key": "his~605d486b",
+   "text": "His.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his~605d486b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks",
+   "pos": "n.",
+   "key": "thanks",
+   "text": "thanks.",
+   "ps": "θˈæŋks .",
+   "file": "audio/w/thanks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Suddenly",
+   "pos": "adv.",
+   "key": "suddenly~a7be3711",
+   "text": "Suddenly.",
+   "ps": "sˈʌdᵊnli .",
+   "file": "audio/w/suddenly~a7be3711.opus"
+  },
+  {
+   "kind": "w",
+   "w": "With",
+   "pos": "prep.",
+   "key": "with~8c78dd89",
+   "text": "With.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with~8c78dd89.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You are welcome",
+   "pos": "phr.",
+   "key": "you-are-welcome~a5fddca6",
+   "text": "You are welcome.",
+   "ps": "jˌu ɑɹ wˈɛlkəm .",
+   "file": "audio/w/you-are-welcome~a5fddca6.opus"
+  }
+ ]
+}
