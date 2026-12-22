@@ -1,0 +1,11 @@
+W-004: 161 clips, 155 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN W-004: clips 161 first 155 other seed 0 left 6
+LEFT w as-as~113648cf | as something as something. | Next word, as something is something. / Next word, as something is something. | 0.062 []
+LEFT w as-as~5c82a471 | as something as something. | Next word, as something is something. / Next word, as something is something. | 0.062 []
+LEFT w as-as~aa4488b3 | as something as something. | Next word, as something is something. / Next word, as something is something. | 0.062 []
+LEFT w as-as-possible~ed0b9e80 | as something as possible. | Next word. As something is possible. / Next word as something is possible. | 0.062 []
+LEFT w as-for | as for. | Next word, as for... / Next word, AS4. | 0.0 []
+LEFT w assign | assign. | Next word, a sign. / Next word. Assign. | 0.0 []
