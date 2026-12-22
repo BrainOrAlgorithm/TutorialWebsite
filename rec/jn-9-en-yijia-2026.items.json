@@ -1,0 +1,2105 @@
+{
+ "id": "jn-9-en-yijia-2026",
+ "unknown": [
+  "Brady=bɹˈAdi",
+  "Elisabeth=ᵻlˈɪzəbəθ",
+  "Kalf=kˈælf",
+  "Katie=kˈATi",
+  "Lindsay=lˈɪnzi",
+  "Townsend=tˈWnsɛnd",
+  "Willem=wˈɪləm",
+  "copied=kˈɑpɪd",
+  "pmail=pˈimˈAl",
+  "sallyanns=sˈælɪˌænz"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Learn to massage (按摩) your baby",
+   "key": "f491b810",
+   "text": "Learn to massage your baby.",
+   "file": "audio/s/jn-9-en-yijia-2026/f491b810.opus",
+   "ps": "lˈɜɹn tə məsˈɑʒ jʊɹ bˈAbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Did you know babies love to be massaged?",
+   "key": "80c6c8c4",
+   "text": "Did you know babies love to be massaged?",
+   "file": "audio/s/jn-9-en-yijia-2026/80c6c8c4.opus",
+   "ps": "dˈɪd ju nˈO bˈAbiz lˈʌv tə bi məsˈɑʒd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Massage can improve their sleep quality, build up their body and promote the emotional relationship between parents and them.",
+   "key": "8d3da6f1",
+   "text": "Massage can improve their sleep quality, build up their body and promote the emotional relationship between parents and them.",
+   "file": "audio/s/jn-9-en-yijia-2026/8d3da6f1.opus",
+   "ps": "məsˈɑʒ kæn ɪmpɹˈuv ðɛɹ slˈip kwˈɑləTi , bˈɪld ˌʌp ðɛɹ bˈɑdi ænd pɹəmˈOt ði əmˈOʃᵊnəl ɹəlˈAʃənʃˌɪp bətwˈin pˈɛɹᵊnts ænd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Join us at one of the following classes to learn how to massage your baby.",
+   "key": "604882a5",
+   "text": "Join us at one of the following classes to learn how to massage your baby.",
+   "file": "audio/s/jn-9-en-yijia-2026/604882a5.opus",
+   "ps": "ʤˈYn ˌʌs æt wˈʌn ʌv ðə fˈɑlOɪŋ klˈæsᵻz tə lˈɜɹn hˌW tə məsˈɑʒ jʊɹ bˈAbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "The classes are suitable for parents with babies from newborn to age 1.",
+   "key": "6c6dd837",
+   "text": "The classes are suitable for parents with babies from newborn to age 1.",
+   "file": "audio/s/jn-9-en-yijia-2026/6c6dd837.opus",
+   "ps": "ðə klˈæsᵻz ɑɹ sˈuTəbᵊl fɔɹ pˈɛɹᵊnts wɪð bˈAbiz fɹʌm nˈubˌɔɹn tʊ ˈAʤ wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Classes: October 8: 9:00 am–12:00 pm; October 30: 2:00 pm–5:00 pm; November 17: 6:30 pm–9:30 pm",
+   "key": "03f52ae2",
+   "text": "Classes: October 8: nine a.m. to twelve p.m.; October 30: two p.m. to five p.m.; November 17: six thirty p.m. to nine thirty p.m.",
+   "file": "audio/s/jn-9-en-yijia-2026/03f52ae2.opus",
+   "ps": "klˈæsᵻz : ɑktˈObəɹ ˈAt : nˈIn ˌAˈɛm tə twˈɛlv pˌiˈɛm ; ɑktˈObəɹ θˈɜɹTi : tˈu pˌiˈɛm tə fˈIv pˌiˈɛm ; nOvˈɛmbəɹ sˌɛvəntˈin : sˈɪks θˈɜɹTi pˌiˈɛm tə nˈIn θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "The classes are free, but registration is required.",
+   "key": "43e165e5",
+   "text": "The classes are free, but registration is required.",
+   "file": "audio/s/jn-9-en-yijia-2026/43e165e5.opus",
+   "ps": "ðə klˈæsᵻz ɑɹ fɹˈi , bˌʌt ɹˌɛʤəstɹˈAʃən ɪz ɹəkwˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "To register, send an email to babymassage@wellness.org with your preferred class.",
+   "key": "0072d179",
+   "text": "To register, send an email to babymassage at wellness dot org with your preferred class.",
+   "file": "audio/s/jn-9-en-yijia-2026/0072d179.opus",
+   "ps": "tə ɹˈɛʤəstəɹ , sˈɛnd ɐn ˈimˌAl tə bˌAbiməsˈɑʒ æt wˈɛlnəs dˈɑt ˈɔɹɡ wɪð jʊɹ pɹifˈɜɹd klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Only 12 people, including babies, are allowed per class.",
+   "key": "c4662305",
+   "text": "Only 12 people, including babies, are allowed per class.",
+   "file": "audio/s/jn-9-en-yijia-2026/c4662305.opus",
+   "ps": "ˈOnli twˈɛlv pˈipᵊl , ɪnklˈudɪŋ bˈAbiz , ɑɹ əlˈWd pɜɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Registration is on a first-come, first-served basis.",
+   "key": "29819655",
+   "text": "Registration is on a first-come, first-served basis.",
+   "file": "audio/s/jn-9-en-yijia-2026/29819655.opus",
+   "ps": "ɹˌɛʤəstɹˈAʃən ɪz ˌɔn ɐ fˈɜɹstkˌʌm , fˌɜɹstsˈɜɹvd bˈAsɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "For more information, please call us at 385-1258.",
+   "key": "64edbf2d",
+   "text": "For more information, please call us at three eight five, one two five eight.",
+   "file": "audio/s/jn-9-en-yijia-2026/64edbf2d.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz kˈɔl ˌʌs æt θɹˈi ˈAt fˈIv , wˈʌn tˈu fˈIv ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "To: babymassage@wellness.org",
+   "key": "361af508",
+   "text": "To: babymassage at wellness dot org.",
+   "file": "audio/s/jn-9-en-yijia-2026/361af508.opus",
+   "ps": "tu : bˌAbiməsˈɑʒ æt wˈɛlnəs dˈɑt ˈɔɹɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "From: sallyanns63@pmail.com",
+   "key": "1b33dd19",
+   "text": "From: sallyanns 63 at pmail dot com.",
+   "file": "audio/s/jn-9-en-yijia-2026/1b33dd19.opus",
+   "ps": "fɹˌʌm : sˈælɪˌænz sˈɪksti θɹˈi æt pˈimˈAl dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Date: September 10",
+   "key": "44c7d293",
+   "text": "Date: September 10.",
+   "file": "audio/s/jn-9-en-yijia-2026/44c7d293.opus",
+   "ps": "dˈAt : sɛptˈɛmbəɹ tˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Subject: Learn to massage your baby",
+   "key": "c159e8f4",
+   "text": "Subject: Learn to massage your baby.",
+   "file": "audio/s/jn-9-en-yijia-2026/c159e8f4.opus",
+   "ps": "sˈʌbʤɛkt : lˈɜɹn tə məsˈɑʒ jʊɹ bˈAbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Hi,",
+   "key": "2d5cf822",
+   "text": "Hi.",
+   "file": "audio/s/jn-9-en-yijia-2026/2d5cf822.opus",
+   "ps": "hˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "My name is Sally Grover.",
+   "key": "294c9622",
+   "text": "My name is Sally Grover.",
+   "file": "audio/s/jn-9-en-yijia-2026/294c9622.opus",
+   "ps": "mˌI nˈAm ɪz sˈæli ɡɹˈOvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "I am expecting my baby any day now, and would like to sign up for your class on October 30.",
+   "key": "82435a37",
+   "text": "I am expecting my baby any day now, and would like to sign up for your class on October 30.",
+   "file": "audio/s/jn-9-en-yijia-2026/82435a37.opus",
+   "ps": "ˌI ɐm ɛkspˈɛktɪŋ mI bˈAbi ˈɛni dˈA nˈW , ænd wʊd lˈIk tə sˈIn ˌʌp fɔɹ jʊɹ klˈæs ˌɔn ɑktˈObəɹ θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "My baby will be about one month old by then.",
+   "key": "cc2a953c",
+   "text": "My baby will be about one month old by then.",
+   "file": "audio/s/jn-9-en-yijia-2026/cc2a953c.opus",
+   "ps": "mˌI bˈAbi wɪl bi əbˈWt wˈʌn mˈʌnθ ˈOld bI ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "I am very interested in anything that will help my baby!",
+   "key": "0e510765",
+   "text": "I am very interested in anything that will help my baby!",
+   "file": "audio/s/jn-9-en-yijia-2026/0e510765.opus",
+   "ps": "ˌI ɐm vˈɛɹi ˈɪntɹəstᵻd ɪn ˈɛniθˌɪŋ ðæt wɪl hˈɛlp mI bˈAbi !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Thank you for offering the classes.",
+   "key": "bcc1c84e",
+   "text": "Thank you for offering the classes.",
+   "file": "audio/s/jn-9-en-yijia-2026/bcc1c84e.opus",
+   "ps": "θˈæŋk ju fɔɹ ˈɔfəɹɪŋ ðə klˈæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "I look forward to hearing from you.",
+   "key": "35cd9910",
+   "text": "I look forward to hearing from you.",
+   "file": "audio/s/jn-9-en-yijia-2026/35cd9910.opus",
+   "ps": "ˌI lˈʊk fˈɔɹwəɹd tə hˈɪɹɪŋ fɹʌm ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-a",
+   "en": "Sincerely, Sally Grover",
+   "key": "cafdde1d",
+   "text": "Sincerely, Sally Grover.",
+   "file": "audio/s/jn-9-en-yijia-2026/cafdde1d.opus",
+   "ps": "sɪnsˈɪɹli , sˈæli ɡɹˈOvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "There is a saying, \"He who has never been to the Great Wall is not a true man.\"",
+   "key": "90fc6ea5",
+   "text": "There is a saying, \"He who has never been to the Great Wall is not a true man.\"",
+   "file": "audio/s/jn-9-en-yijia-2026/90fc6ea5.opus",
+   "ps": "ðˌɛɹ ɪz ɐ sˈAɪŋ , “ hˌi hˌu hæz nˈɛvəɹ bɪn tə ðə ɡɹˈAt wˈɔl ɪz nˌɑt ɐ tɹˈu mˈæn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "It describes the big challenge of making a journey to the Great Wall.",
+   "key": "d2626794",
+   "text": "It describes the big challenge of making a journey to the Great Wall.",
+   "file": "audio/s/jn-9-en-yijia-2026/d2626794.opus",
+   "ps": "ˌɪt dəskɹˈIbz ðə bˈɪɡ ʧˈælənʤ ʌv mˈAkɪŋ ɐ ʤˈɜɹni tə ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "It also tells people not to give up.",
+   "key": "d992b980",
+   "text": "It also tells people not to give up.",
+   "file": "audio/s/jn-9-en-yijia-2026/d992b980.opus",
+   "ps": "ˌɪt ˈɔlsO tˈɛlz pˈipᵊl nˌɑt tə ɡˈɪv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "British brothers James and Thomas Lindsay, aged 30 and 23, know the saying very well.",
+   "key": "fc8aed8f",
+   "text": "British brothers James and Thomas Lindsay, aged 30 and 23, know the saying very well.",
+   "file": "audio/s/jn-9-en-yijia-2026/fc8aed8f.opus",
+   "ps": "bɹˈɪTɪʃ bɹˈʌðəɹz ʤˈAmz ænd tˈɑməs lˈɪnzi , ˈAʤd θˈɜɹTi ænd twˈɛnti θɹˈi , nˈO ðə sˈAɪŋ vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "And in 2022, the two brothers spent months running along the Great Wall.",
+   "key": "bc9bbf2a",
+   "text": "And in 2022, the two brothers spent months running along the Great Wall.",
+   "file": "audio/s/jn-9-en-yijia-2026/bc9bbf2a.opus",
+   "ps": "ˌænd ɪn twˈɛnti twˈɛnti tˈu , ðə tˈu bɹˈʌðəɹz spˈɛnt mˈʌnθs ɹˈʌnɪŋ əlˈɔŋ ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "The pair set off from Jiayuguan Pass in Gansu Province on July 15.",
+   "key": "023eb8f9",
+   "text": "The pair set off from Jiayuguan Pass in Gansu Province on July 15.",
+   "file": "audio/s/jn-9-en-yijia-2026/023eb8f9.opus",
+   "ps": "ðə pˈɛɹ sˈɛt ˈɔf fɹʌm ʤjˌɑjˌuɡwˈɑn pˈæs ɪn ɡˌɑnsˈu pɹˈɑvᵊns ˌɔn ʤəlˈI fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "It took the two 131 days of running and walking along the main west-to-east length of the Great Wall to reach Shanhaiguan Pass on November 22.",
+   "key": "23c2f494",
+   "text": "It took the two 131 days of running and walking along the main west-to-east length of the Great Wall to reach Shanhaiguan Pass on November 22.",
+   "file": "audio/s/jn-9-en-yijia-2026/23c2f494.opus",
+   "ps": "ˌɪt tˈʊk ðə tˈu wˈʌn hˈʌndɹəd θˈɜɹTi wˈʌn dˈAz ʌv ɹˈʌnɪŋ ænd wˈɔkɪŋ əlˈɔŋ ðə mˈAn wˈɛsttʊˈist lˈɛŋθ ʌv ðə ɡɹˈAt wˈɔl tə ɹˈiʧ ʃˌɑnhˌIɡwˈɑn pˈæs ˌɔn nOvˈɛmbəɹ twˈɛnti tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Their Great Wall journey covered 3,263 kilometers.",
+   "key": "dff58593",
+   "text": "Their Great Wall journey covered 3,263 kilometers.",
+   "file": "audio/s/jn-9-en-yijia-2026/dff58593.opus",
+   "ps": "ðˌɛɹ ɡɹˈAt wˈɔl ʤˈɜɹni kˈʌvəɹd θɹˈi θˈWzᵊnd tˈu hˈʌndɹəd sˈɪksti θɹˈi kəlˈɑməTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "They are the first known brothers, and Thomas is the youngest person, to succeed in running the wall in one journey.",
+   "key": "113d8f76",
+   "text": "They are the first known brothers, and Thomas is the youngest person, to succeed in running the wall in one journey.",
+   "file": "audio/s/jn-9-en-yijia-2026/113d8f76.opus",
+   "ps": "ðˌA ɑɹ ðə fˈɜɹst nˈOn bɹˈʌðəɹz , ænd tˈɑməs ɪz ðə jˈʌŋɡᵻst pˈɜɹsᵊn , tə səksˈid ɪn ɹˈʌnɪŋ ðə wˈɔl ɪn wˈʌn ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "The two brothers' love for the Great Wall is from their father, William Lindsay.",
+   "key": "71def4cc",
+   "text": "The two brothers' love for the Great Wall is from their father, William Lindsay.",
+   "file": "audio/s/jn-9-en-yijia-2026/71def4cc.opus",
+   "ps": "ðə tˈu bɹˈʌðəɹz lˈʌv fɔɹ ðə ɡɹˈAt wˈɔl ɪz fɹʌm ðɛɹ fˈɑðəɹ , wˈɪljəm lˈɪnzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "William once ran along the wall 37 years ago.",
+   "key": "9e30536d",
+   "text": "William once ran along the wall 37 years ago.",
+   "file": "audio/s/jn-9-en-yijia-2026/9e30536d.opus",
+   "ps": "wˈɪljəm wˈʌns ɹˈæn əlˈɔŋ ðə wˈɔl θˈɜɹTi sˈɛvən jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "He has devoted (奉献) more than 30 years of his life to visiting, studying and protecting the wall.",
+   "key": "09fa753e",
+   "text": "He has devoted more than 30 years of his life to visiting, studying and protecting the wall.",
+   "file": "audio/s/jn-9-en-yijia-2026/09fa753e.opus",
+   "ps": "hˌi hæz dəvˈOTᵻd mˈɔɹ ðən θˈɜɹTi jˈɪɹz ʌv hɪz lˈIf tə vˈɪzɪTɪŋ , stˈʌdiɪŋ ænd pɹətˈɛktɪŋ ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "His actions influenced his two sons.",
+   "key": "41c8422e",
+   "text": "His actions influenced his two sons.",
+   "file": "audio/s/jn-9-en-yijia-2026/41c8422e.opus",
+   "ps": "hˌɪz ˈækʃənz ˈɪnflʊənst hɪz tˈu sˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "They spent most of their weekends walking, taking photos and picking up rubbish from the Great Wall.",
+   "key": "8121b5c5",
+   "text": "They spent most of their weekends walking, taking photos and picking up rubbish from the Great Wall.",
+   "file": "audio/s/jn-9-en-yijia-2026/8121b5c5.opus",
+   "ps": "ðˌA spˈɛnt mˈOst ʌv ðɛɹ wˈikˌɛndz wˈɔkɪŋ , tˈAkɪŋ fˈOTOz ænd pˈɪkɪŋ ˌʌp ɹˈʌbɪʃ fɹʌm ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Compared to their father's journey, the brothers' trip was helped by advanced tools like GPS watches and digital maps.",
+   "key": "2132020e",
+   "text": "Compared to their father's journey, the brothers' trip was helped by advanced tools like GPS watches and digital maps.",
+   "file": "audio/s/jn-9-en-yijia-2026/2132020e.opus",
+   "ps": "kəmpˈɛɹd tə ðɛɹ fˈɑðəɹz ʤˈɜɹni , ðə bɹˈʌðəɹz tɹˈɪp wʌz hˈɛlpt bI ədvˈænst tˈulz lˈIk ʤˌipˌiˈɛs wˈɑʧᵻz ænd dˈɪʤəTᵊl mˈæps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "However, it was still not easy for the two to do that.",
+   "key": "d16223e9",
+   "text": "However, it was still not easy for the two to do that.",
+   "file": "audio/s/jn-9-en-yijia-2026/d16223e9.opus",
+   "ps": "hWˈɛvəɹ , ɪt wʌz stˈɪl nˌɑt ˈizi fɔɹ ðə tˈu tə dˈu ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "They had to go through bad weather and even illnesses.",
+   "key": "56b13d66",
+   "text": "They had to go through bad weather and even illnesses.",
+   "file": "audio/s/jn-9-en-yijia-2026/56b13d66.opus",
+   "ps": "ðˌA hæd tə ɡˌO θɹu bˈæd wˈɛðəɹ ænd ˈivən ˈɪlnəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "Finally, they completed their trip.",
+   "key": "cfa94db8",
+   "text": "Finally, they completed their trip.",
+   "file": "audio/s/jn-9-en-yijia-2026/cfa94db8.opus",
+   "ps": "fˈInᵊli , ðA kəmplˈiTᵻd ðɛɹ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "This experience gave the brothers a deeper understanding of the Great Wall and the history behind it.",
+   "key": "94fa421c",
+   "text": "This experience gave the brothers a deeper understanding of the Great Wall and the history behind it.",
+   "file": "audio/s/jn-9-en-yijia-2026/94fa421c.opus",
+   "ps": "ðˌɪs ɪkspˈɪɹiəns ɡˈAv ðə bɹˈʌðəɹz ɐ dˈipəɹ ˌʌndəɹstˈændɪŋ ʌv ðə ɡɹˈAt wˈɔl ænd ðə hˈɪstəɹi bəhˈInd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-b",
+   "en": "For the two, it is not enough to just go to the Great Wall; they must also love and protect it.",
+   "key": "c1cde8b3",
+   "text": "For the two, it is not enough to just go to the Great Wall; they must also love and protect it.",
+   "file": "audio/s/jn-9-en-yijia-2026/c1cde8b3.opus",
+   "ps": "fˌɔɹ ðə tˈu , ɪt ɪz nˌɑt ɪnˈʌf tə ʤˈʌst ɡˌO tə ðə ɡɹˈAt wˈɔl ; ðA mˈʌst ˈɔlsO lˈʌv ænd pɹətˈɛkt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The Shenzhou XVI team, with their remarkable experiences, generously shared their space stories with the public, offering a fascinating glimpse into the world of space exploration.",
+   "key": "2beef734",
+   "text": "The Shenzhou sixteen team, with their remarkable experiences, generously shared their space stories with the public, offering a fascinating glimpse into the world of space exploration.",
+   "file": "audio/s/jn-9-en-yijia-2026/2beef734.opus",
+   "ps": "ðə ʃˌənʤˈO sˌɪkstˈin tˈim , wɪð ðɛɹ ɹəmˈɑɹkəbᵊl ɪkspˈɪɹiənsᵻz , ʤˈɛnəɹəsli ʃˈɛɹd ðɛɹ spˈAs stˈɔɹiz wɪð ðə pˈʌblɪk , ˈɔfəɹɪŋ ɐ fˈæsənˌATɪŋ ɡlˈɪmps ˈɪntu ðə wˈɜɹld ʌv spˈAs ˌɛkspləɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "The crew consists of three outstanding members.",
+   "key": "fff36acb",
+   "text": "The crew consists of three outstanding members.",
+   "file": "audio/s/jn-9-en-yijia-2026/fff36acb.opus",
+   "ps": "ðə kɹˈu kənsˈɪsts ʌv θɹˈi ˌWtstˈændɪŋ mˈɛmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Jing Haipeng, a highly-skilled pilot, is China's most experienced astronaut.",
+   "key": "9a94468f",
+   "text": "Jing Haipeng, a highly-skilled pilot, is China's most experienced astronaut.",
+   "file": "audio/s/jn-9-en-yijia-2026/9a94468f.opus",
+   "ps": "ʤˈɪŋ hˌIpˈəŋ , ɐ hˌIliskˈɪld pˈIlət , ɪz ʧˈInəz mˈOst ɪkspˈɪɹiənst ˈæstɹənˌɔt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "His calmness and expertise (专业知识) are crucial during the mission.",
+   "key": "617b6cd6",
+   "text": "His calmness and expertise are crucial during the mission.",
+   "file": "audio/s/jn-9-en-yijia-2026/617b6cd6.opus",
+   "ps": "hˌɪz kˈɑmnəs ænd ˌɛkspˌɜɹtˈiz ɑɹ kɹˈuʃᵊl dˈʊɹɪŋ ðə mˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Zhu Yangzhu, an engineer, brings his technical know-how to ensure the smooth operation (运作) of various systems.",
+   "key": "d56ee53e",
+   "text": "Zhu Yangzhu, an engineer, brings his technical know-how to ensure the smooth operation of various systems.",
+   "file": "audio/s/jn-9-en-yijia-2026/d56ee53e.opus",
+   "ps": "ʤˈu jˌɑŋʤˈu , ɐn ˌɛnʤənˈɪɹ , bɹˈɪŋz hɪz tˈɛknəkᵊl nˈOhˌW tʊ ɪnʃˈʊɹ ðə smˈuð ˌɑpəɹˈAʃən ʌv vˈɛɹiəs sˈɪstəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Gui Haichao, China's first civilian (平民) astronaut, represents a new chapter in China's space endeavors, adding a unique perspective to the team.",
+   "key": "0912d6db",
+   "text": "Gui Haichao, China's first civilian astronaut, represents a new chapter in China's space endeavors, adding a unique perspective to the team.",
+   "file": "audio/s/jn-9-en-yijia-2026/0912d6db.opus",
+   "ps": "ɡwˈA hˌIʧˈW , ʧˈInəz fˈɜɹst səvˈɪljən ˈæstɹənˌɔt , ɹˌɛpɹəzˈɛnts ɐ nˈu ʧˈæptəɹ ɪn ʧˈInəz spˈAs ɪndˈɛvəɹz , ˈædɪŋ ɐ jˌunˈik pəɹspˈɛktɪv tə ðə tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "They arrived at China's Tiangong Space Station in May 2023, ready to embark on their five-month space journey.",
+   "key": "a8a649a2",
+   "text": "They arrived at China's Tiangong Space Station in May 2023, ready to embark on their five-month space journey.",
+   "file": "audio/s/jn-9-en-yijia-2026/a8a649a2.opus",
+   "ps": "ðˌA əɹˈIvd æt ʧˈInəz tjˌɛnɡˈʊŋ spˈAs stˈAʃən ɪn mˈA twˈɛnti twˈɛnti θɹˈi , ɹˈɛdi tʊ əmbˈɑɹk ˌɔn ðɛɹ fˌIvmˈʌnθ spˈAs ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Jing Haipeng explained that his main focus was on guiding the ship's direction and overseeing the space station's operations.",
+   "key": "0eb70ff1",
+   "text": "Jing Haipeng explained that his main focus was on guiding the ship's direction and overseeing the space station's operations.",
+   "file": "audio/s/jn-9-en-yijia-2026/0eb70ff1.opus",
+   "ps": "ʤˈɪŋ hˌIpˈəŋ ɪksplˈAnd ðæt hɪz mˈAn fˈOkəs wʌz ˌɔn ɡˈIdɪŋ ðə ʃˈɪps dəɹˈɛkʃən ænd ˌOvəɹsˈiɪŋ ðə spˈAs stˈAʃənz ˌɑpəɹˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Meanwhile, his partners concentrated on their respective fields.",
+   "key": "c06c3ce4",
+   "text": "Meanwhile, his partners concentrated on their respective fields.",
+   "file": "audio/s/jn-9-en-yijia-2026/c06c3ce4.opus",
+   "ps": "mˈinhwˌIl , hɪz pˈɑɹtnəɹz kˈɑnsəntɹˌATᵻd ˌɔn ðɛɹ ɹəspˈɛktɪv fˈildz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "To maintain their well-being in the challenging space environment, they adhered strictly to (坚持) their exercise and eating plans, which were carefully designed to keep both their physical and mental health in top condition.",
+   "key": "710d6104",
+   "text": "To maintain their well-being in the challenging space environment, they adhered strictly to their exercise and eating plans, which were carefully designed to keep both their physical and mental health in top condition.",
+   "file": "audio/s/jn-9-en-yijia-2026/710d6104.opus",
+   "ps": "tə mAntˈAn ðɛɹ wˈɛlbˌiɪŋ ɪn ðə ʧˈælənʤɪŋ spˈAs ənvˈIɹənmᵊnt , ðA ædhˈɪɹd stɹˈɪktli tə ðɛɹ ˈɛksəɹsˌIz ænd ˈiTɪŋ plˈænz , wˌɪʧ wɜɹ kˈɛɹfᵊli dəzˈInd tə kˈip bˈOθ ðɛɹ fˈɪzəkᵊl ænd mˈɛntᵊl hˈɛlθ ɪn tˈɑp kəndˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Engineer Zhu elaborated on the huge challenge they faced: achieving \"zero mistake in daily operations\".",
+   "key": "0e05eff1",
+   "text": "Engineer Zhu elaborated on the huge challenge they faced: achieving \"zero mistake in daily operations\".",
+   "file": "audio/s/jn-9-en-yijia-2026/0e05eff1.opus",
+   "ps": "ˌɛnʤənˈɪɹ ʤˈu əlˈæbəɹˌATᵻd ˌɔn ðə hjˈuʤ ʧˈælənʤ ðA fˈAst : əʧˈivɪŋ “ zˈɪɹO məstˈAk ɪn dˈAli ˌɑpəɹˈAʃənz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "This required quick and effective problem-solving skills, in-depth knowledge of the space station, and professional expertise.",
+   "key": "4fe2958f",
+   "text": "This required quick and effective problem-solving skills, in-depth knowledge of the space station, and professional expertise.",
+   "file": "audio/s/jn-9-en-yijia-2026/4fe2958f.opus",
+   "ps": "ðˌɪs ɹəkwˈIəɹd kwˈɪk ænd əfˈɛktɪv pɹˈɑbləmsˌɑlvɪŋ skˈɪlz , ˌɪndˈɛpθ nˈɑləʤ ʌv ðə spˈAs stˈAʃən , ænd pɹəfˈɛʃᵊnəl ˌɛkspˌɜɹtˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "He emphasized (强调) the power of teamwork, as they constantly checked and reminded one another to ensure the accuracy of every task.",
+   "key": "36c446c0",
+   "text": "He emphasized the power of teamwork, as they constantly checked and reminded one another to ensure the accuracy of every task.",
+   "file": "audio/s/jn-9-en-yijia-2026/36c446c0.opus",
+   "ps": "hˌi ˈɛmfəsˌIzd ðə pˈWəɹ ʌv tˈimwˌɜɹk , æz ðA kˈɑnstᵊntli ʧˈɛkt ænd ɹəmˈIndᵻd wˈʌn ənˈʌðəɹ tʊ ɪnʃˈʊɹ ði ˈækjəɹəsi ʌv ˈɛvəɹi tˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Gui was excited to share that they had completed over 70 space experiments and research projects, bringing back a wealth of valuable samples.",
+   "key": "874955e0",
+   "text": "Gui was excited to share that they had completed over 70 space experiments and research projects, bringing back a wealth of valuable samples.",
+   "file": "audio/s/jn-9-en-yijia-2026/874955e0.opus",
+   "ps": "ɡwˈA wʌz ɪksˈITᵻd tə ʃˈɛɹ ðæt ðA hæd kəmplˈiTᵻd ˈOvəɹ sˈɛvənti spˈAs ɪkspˈɛɹəmənts ænd ɹˈisˌɜɹʧ pɹˈɑʤˌɛkts , bɹˈɪŋɪŋ bˈæk ɐ wˈɛlθ ʌv vˈæljəwəbᵊl sˈæmpᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "His pride in contributing to China's space research was obvious (显而易见的).",
+   "key": "4eb6533e",
+   "text": "His pride in contributing to China's space research was obvious.",
+   "file": "audio/s/jn-9-en-yijia-2026/4eb6533e.opus",
+   "ps": "hˌɪz pɹˈId ɪn kəntɹˈɪbjuTɪŋ tə ʧˈInəz spˈAs ɹˈisˌɜɹʧ wʌz ˈɑbviəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-c",
+   "en": "Chinese astronauts have been progressing gradually and they will find out more and realize even bigger dreams with greater courage and knowledge.",
+   "key": "83a080e7",
+   "text": "Chinese astronauts have been progressing gradually and they will find out more and realize even bigger dreams with greater courage and knowledge.",
+   "file": "audio/s/jn-9-en-yijia-2026/83a080e7.opus",
+   "ps": "ʧˌInˈiz ˈæstɹənˌɔts hæv bɪn pɹəɡɹˈɛsɪŋ ɡɹˈæʤəwəli ænd ðA wɪl fˈInd ˈWt mˈɔɹ ænd ɹˈiəlˌIz ˈivən bˈɪɡəɹ dɹˈimz wɪð ɡɹˈATəɹ kˈɜɹɪʤ ænd nˈɑləʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Having a big lobster (龙虾) meal and lots of fun on the North Shore is a great way to celebrate!",
+   "key": "a354aec0",
+   "text": "Having a big lobster meal and lots of fun on the North Shore is a great way to celebrate!",
+   "file": "audio/s/jn-9-en-yijia-2026/a354aec0.opus",
+   "ps": "hˈævɪŋ ɐ bˈɪɡ lˈɑbstəɹ mˈil ænd lˈɑts ʌv fˈʌn ˌɔn ðə nˈɔɹθ ʃˈɔɹ ɪz ɐ ɡɹˈAt wˈA tə sˈɛləbɹˌAt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "On Oct 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
+   "key": "b818a6fc",
+   "text": "On October 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
+   "file": "audio/s/jn-9-en-yijia-2026/b818a6fc.opus",
+   "ps": "ˌɔn ɑktˈObəɹ tˈɛn , pˈipᵊl ɪn pɹˈɪns ˈɛdwəɹd ˈIlənd , kˈænədə , ɪnʤˈYd ɐ lˈIvli lˈɑbstəɹ pˈɑɹTi tə sˈɛləbɹˌAt ðə lˈɑbstəɹkˌæʧɪŋ sˈizᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Tickets were $125 (about 880 yuan) per person.",
+   "key": "16bd665e",
+   "text": "Tickets were $125 (about 880 yuan) per person.",
+   "file": "audio/s/jn-9-en-yijia-2026/16bd665e.opus",
+   "ps": "tˈɪkəts wɜɹ  wˈʌn hˈʌndɹəd twˈɛnti fˈIv dˈɑləɹz ( əbˈWt ˈAt hˈʌndɹəd ˈATi juˈɑn ) pɜɹ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "People gathered there, chatting and laughing while savoring delicious lobsters.",
+   "key": "5d5b076b",
+   "text": "People gathered there, chatting and laughing while savoring delicious lobsters.",
+   "file": "audio/s/jn-9-en-yijia-2026/5d5b076b.opus",
+   "ps": "pˈipᵊl ɡˈæðəɹd ðˈɛɹ , ʧˈæTɪŋ ænd lˈæfɪŋ wˌIl sˈAvəɹɪŋ dəlˈɪʃəs lˈɑbstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "However, lobster hasn't always been expensive.",
+   "key": "09275ea3",
+   "text": "However, lobster hasn't always been expensive.",
+   "file": "audio/s/jn-9-en-yijia-2026/09275ea3.opus",
+   "ps": "hWˈɛvəɹ , lˈɑbstəɹ hˈæzᵊnt ˈɔlwˌAz bɪn ɪkspˈɛnsɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "In the book Lobster: A Global History by food writer Elisabeth Townsend, lobster was once considered \"survival food\".",
+   "key": "5e10120b",
+   "text": "In the book Lobster: A Global History by food writer Elisabeth Townsend, lobster was once considered \"survival food\".",
+   "file": "audio/s/jn-9-en-yijia-2026/5e10120b.opus",
+   "ps": "ɪn ðə bˈʊk lˈɑbstəɹ : ɐ ɡlˈObᵊl hˈɪstəɹi bI fˈud ɹˈITəɹ ᵻlˈɪzəbəθ tˈWnsɛnd , lˈɑbstəɹ wʌz wˈʌns kənsˈɪdəɹd “ səɹvˈIvᵊl fˈud ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.",
+   "key": "65797960",
+   "text": "It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.",
+   "file": "audio/s/jn-9-en-yijia-2026/65797960.opus",
+   "ps": "ˌɪt wʌz ˈOnli ˈitn wˌɛn pˈipᵊl wɜɹ vˈɛɹi hˈʌŋɡɹi bəkˈʌz ðɛɹ wɜɹ sˌO mˈɛni ʌv ðˌɛm ænd ɪt wˈʌzᵊnt ˈizi tə kˈip ðˌɛm fɹˈɛʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "In fact, some people didn't want to eat lobster because of how scary it looked.",
+   "key": "595180eb",
+   "text": "In fact, some people didn't want to eat lobster because of how scary it looked.",
+   "file": "audio/s/jn-9-en-yijia-2026/595180eb.opus",
+   "ps": "ɪn fˈækt , sˌʌm pˈipᵊl dˈɪdᵊnt wˈɑnt tʊ ˈit lˈɑbstəɹ bəkˈʌz ʌv hˌW skˈɛɹi ɪt lˈʊkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "They thought its strange shape and sharp claws were off-putting.",
+   "key": "04af13a6",
+   "text": "They thought its strange shape and sharp claws were off-putting.",
+   "file": "audio/s/jn-9-en-yijia-2026/04af13a6.opus",
+   "ps": "ðˌA θˈɔt ɪts stɹˈAnʤ ʃˈAp ænd ʃˈɑɹp klˈɔz wɜɹ ˌɔfpˈʊTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "As global sea trade grew, lobster became a favorite among European nobles.",
+   "key": "5f796b79",
+   "text": "As global sea trade grew, lobster became a favorite among European nobles.",
+   "file": "audio/s/jn-9-en-yijia-2026/5f796b79.opus",
+   "ps": "ˌæz ɡlˈObᵊl sˈi tɹˈAd ɡɹˈu , lˈɑbstəɹ bəkˈAm ɐ fˈAvəɹət əmˈʌŋ jˌʊɹəpˈiən nˈObᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Since it had to be shipped alive, only those with wealth and power could afford it.",
+   "key": "f6723d87",
+   "text": "Since it had to be shipped alive, only those with wealth and power could afford it.",
+   "file": "audio/s/jn-9-en-yijia-2026/f6723d87.opus",
+   "ps": "sˈɪns ɪt hæd tə bi ʃˈɪpt əlˈIv , ˈOnli ðOz wɪð wˈɛlθ ænd pˈWəɹ kʊd əfˈɔɹd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "By the 16th and 17th centuries, art began to show how popular it was.",
+   "key": "aeb33a68",
+   "text": "By the 16th and 17th centuries, art began to show how popular it was.",
+   "file": "audio/s/jn-9-en-yijia-2026/aeb33a68.opus",
+   "ps": "bˌI ðə sˌɪkstˈinθ ænd sˌɛvəntˈinθ sˈɛnʧəɹiz , ˈɑɹt bəɡˈæn tə ʃˈO hˌW pˈɑpjələɹ ɪt wʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Still-life painters like Dutch artist Willem Kalf included lobsters in their paintings to show wealthy people's luxurious lifestyle.",
+   "key": "83e9fc06",
+   "text": "Still-life painters like Dutch artist Willem Kalf included lobsters in their paintings to show wealthy people's luxurious lifestyle.",
+   "file": "audio/s/jn-9-en-yijia-2026/83e9fc06.opus",
+   "ps": "stˌɪllˈIf pˈAntəɹz lˈIk dˈʌʧ ˈɑɹTɪst wˈɪləm kˈælf ɪnklˈudᵻd lˈɑbstəɹz ɪn ðɛɹ pˈAntɪŋz tə ʃˈO wˈɛlθi pˈipᵊlz ləɡʒˈʊɹiəs lˈIfstˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "These paintings often described sumptuous banquets (豪华宴会) with lobsters as the centerpiece.",
+   "key": "9eab31c5",
+   "text": "These paintings often described sumptuous banquets with lobsters as the centerpiece.",
+   "file": "audio/s/jn-9-en-yijia-2026/9eab31c5.opus",
+   "ps": "ðˌiz pˈAntɪŋz ˈɔfᵊn dəskɹˈIbd sˈʌmpʧəwəs bˈæŋkwəts wɪð lˈɑbstəɹz æz ðə sˈɛntəɹpˌis ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "By the early 1900s, lobster was a symbol of luxury (奢侈).",
+   "key": "8d3969c9",
+   "text": "By the early 1900s, lobster was a symbol of luxury.",
+   "file": "audio/s/jn-9-en-yijia-2026/8d3969c9.opus",
+   "ps": "bˌI ði ˈɜɹli nˌIntˈin hˈʌndɹədz , lˈɑbstəɹ wʌz ɐ sˈɪmbᵊl ʌv lˈʌkʃəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "It was reported that the rich businessman Diamond Jim Brady ate six or seven lobsters in one sitting.",
+   "key": "08c2e383",
+   "text": "It was reported that the rich businessman Diamond Jim Brady ate six or seven lobsters in one sitting.",
+   "file": "audio/s/jn-9-en-yijia-2026/08c2e383.opus",
+   "ps": "ˌɪt wʌz ɹəpˈɔɹTᵻd ðæt ðə ɹˈɪʧ bˈɪznəsmˌæn dˈIəmənd ʤˈɪm bɹˈAdi ˈAt sˈɪks ɔɹ sˈɛvən lˈɑbstəɹz ɪn wˈʌn sˈɪTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "His indulgence (沉溺) in lobster became a well-known anecdote (轶事), further fueling the perception of lobster as a high-end delicacy.",
+   "key": "9b2c67b6",
+   "text": "His indulgence in lobster became a well-known anecdote, further fueling the perception of lobster as a high-end delicacy.",
+   "file": "audio/s/jn-9-en-yijia-2026/9b2c67b6.opus",
+   "ps": "hˌɪz ɪndˈʌlʤəns ɪn lˈɑbstəɹ bəkˈAm ɐ wˌɛlnˈOn ˈænəkdˌOt , fˈɜɹðəɹ fjˈuᵊlɪŋ ðə pəɹsˈɛpʃən ʌv lˈɑbstəɹ æz ɐ hˌIˈɛnd dˈɛləkəsi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Over time, lobster became widely seen as a special treat.",
+   "key": "5015d3d9",
+   "text": "Over time, lobster became widely seen as a special treat.",
+   "file": "audio/s/jn-9-en-yijia-2026/5015d3d9.opus",
+   "ps": "ˈOvəɹ tˈIm , lˈɑbstəɹ bəkˈAm wˈIdli sˈin æz ɐ spˈɛʃᵊl tɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "People all around the world want to taste it.",
+   "key": "efb230f4",
+   "text": "People all around the world want to taste it.",
+   "file": "audio/s/jn-9-en-yijia-2026/efb230f4.opus",
+   "ps": "pˈipᵊl ˈɔl əɹˈWnd ðə wˈɜɹld wˈɑnt tə tˈAst ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "It also has different meanings in different places: In some cultures, lobster is seen as a symbol of long life because of its curved back while in others it stands for power because of its hard shell.",
+   "key": "7673c1b6",
+   "text": "It also has different meanings in different places: In some cultures, lobster is seen as a symbol of long life because of its curved back while in others it stands for power because of its hard shell.",
+   "file": "audio/s/jn-9-en-yijia-2026/7673c1b6.opus",
+   "ps": "ˌɪt ˈɔlsO hæz dˈɪfəɹənt mˈinɪŋz ɪn dˈɪfəɹənt plˈAsᵻz : ɪn sˌʌm kˈʌlʧəɹz , lˈɑbstəɹ ɪz sˈin æz ɐ sˈɪmbᵊl ʌv lˈɔŋ lˈIf bəkˈʌz ʌv ɪts kˈɜɹvd bˈæk wˌIl ɪn ˈʌðəɹz ɪt stˈændz fɔɹ pˈWəɹ bəkˈʌz ʌv ɪts hˈɑɹd ʃˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-reading-d",
+   "en": "Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse (多样的) cultural values.",
+   "key": "9a24a020",
+   "text": "Lobster isn't just for eating anymore, it has become a cultural symbol representing celebration, luxury and diverse cultural values.",
+   "file": "audio/s/jn-9-en-yijia-2026/9a24a020.opus",
+   "ps": "lˈɑbstəɹ ˈɪzᵊnt ʤˈʌst fɔɹ ˈiTɪŋ ˌɛnimˈɔɹ , ɪt hæz bəkˈʌm ɐ kˈʌlʧəɹəl sˈɪmbᵊl ɹˌɛpɹᵻzˈɛntɪŋ sˌɛləbɹˈAʃən , lˈʌkʃəɹi ænd dəvˈɜɹs kˈʌlʧəɹəl vˈæljuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Do you ever find yourself standing in front of rubbish bins, not sure whether the piece of waste in your hand is recyclable or not?",
+   "key": "66bd964e",
+   "text": "Do you ever find yourself standing in front of rubbish bins, not sure whether the piece of waste in your hand is recyclable or not?",
+   "file": "audio/s/jn-9-en-yijia-2026/66bd964e.opus",
+   "ps": "dˈu ju ˈɛvəɹ fˈInd jəɹsˈɛlf stˈændɪŋ ɪn fɹˈʌnt ʌv ɹˈʌbɪʃ bˈɪnz , nˌɑt ʃˈʊɹ wˈɛðəɹ ðə pˈis ʌv wˈAst ɪn jʊɹ hˈænd ɪz ɹisˈIkləbᵊl ɔɹ nˌɑt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "To solve this problem, four Hong Kong high school students have invented a smart rubbish bin that uses AI to sort the waste.",
+   "key": "443066d5",
+   "text": "To solve this problem, four Hong Kong high school students have invented a smart rubbish bin that uses AI to sort the waste.",
+   "file": "audio/s/jn-9-en-yijia-2026/443066d5.opus",
+   "ps": "tə sˈɑlv ðɪs pɹˈɑbləm , fˈɔɹ hˈɑŋ kˌɑŋ hˈI skˈul stˈudᵊnts hæv ɪnvˈɛntᵻd ɐ smˈɑɹt ɹˈʌbɪʃ bˈɪn ðæt jˈuzᵻz ˈAˌI tə sˈɔɹt ðə wˈAst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "The students named the bin Waste Collection Point.",
+   "key": "bf3bc275",
+   "text": "The students named the bin Waste Collection Point.",
+   "file": "audio/s/jn-9-en-yijia-2026/bf3bc275.opus",
+   "ps": "ðə stˈudᵊnts nˈAmd ðə bˈɪn wˈAst kəlˈɛkʃən pˈYnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Connected to a computer, the bin uses a camera to tell the kind of the waste it receives and sorts it into plastic, paper, glass, or other kinds.",
+   "key": "effab1a0",
+   "text": "Connected to a computer, the bin uses a camera to tell the kind of the waste it receives and sorts it into plastic, paper, glass, or other kinds.",
+   "file": "audio/s/jn-9-en-yijia-2026/effab1a0.opus",
+   "ps": "kənˈɛktᵻd tə ɐ kəmpjˈuTəɹ , ðə bˈɪn jˈuzᵻz ɐ kˈæməɹə tə tˈɛl ðə kˈInd ʌv ðə wˈAst ɪt ɹəsˈivz ænd sˈɔɹts ɪt ˈɪntu plˈæstɪk , pˈApəɹ , ɡlˈæs , ɔɹ ˈʌðəɹ kˈIndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.",
+   "key": "09b13d9b",
+   "text": "To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.",
+   "file": "audio/s/jn-9-en-yijia-2026/09b13d9b.opus",
+   "ps": "tə mˌAk ʃˈʊɹ ðə bˈɪn kæn sˈɔɹt wˈAst kəɹˈɛktli , ðə tˈim tˈɛstᵻd ˈɛvəɹi pɹˈɑdˌʌkt ɪn ðə skˈul ʃˈɑp ænd tˈʊk æt lˈist fˈIv hˈʌndɹəd pˈɪkʧəɹz ʌv ˈiʧ wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "\"To train the AI, we had to take many photos from different angles (角度) so it has a better rate of accuracy,\" said one of the students who built the AI system.",
+   "key": "439def09",
+   "text": "\"To train the AI, we had to take many photos from different angles so it has a better rate of accuracy,\" said one of the students who built the AI system.",
+   "file": "audio/s/jn-9-en-yijia-2026/439def09.opus",
+   "ps": "“ tə tɹˈAn ði ˈAˌI , wi hæd tə tˈAk mˈɛni fˈOTOz fɹʌm dˈɪfəɹənt ˈæŋɡᵊlz sˌO ɪt hæz ɐ bˈɛTəɹ ɹˈAt ʌv ˈækjəɹəsi , ” sˈɛd wˈʌn ʌv ðə stˈudᵊnts hˌu bˈɪlt ði ˈAˌI sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "The idea of the smart bin was born two years ago, when the students were in Grade Ten.",
+   "key": "34cfac1d",
+   "text": "The idea of the smart bin was born two years ago, when the students were in Grade Ten.",
+   "file": "audio/s/jn-9-en-yijia-2026/34cfac1d.opus",
+   "ps": "ði Idˈiə ʌv ðə smˈɑɹt bˈɪn wʌz bˈɔɹn tˈu jˈɪɹz əɡˈO , wˌɛn ðə stˈudᵊnts wɜɹ ɪn ɡɹˈAd tˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "At that time, people from the city crowded into their village because of the COVID-19.",
+   "key": "30cf8eb7",
+   "text": "At that time, people from the city crowded into their village because of the COVID-19.",
+   "file": "audio/s/jn-9-en-yijia-2026/30cf8eb7.opus",
+   "ps": "ˌæt ðˈæt tˈIm , pˈipᵊl fɹʌm ðə sˈɪTi kɹˈWdᵻd ˈɪntu ðɛɹ vˈɪlɪʤ bəkˈʌz ʌv ðə kˈOvˌɪd nˌIntˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "They left behind a lot of rubbish and caused more pollution.",
+   "key": "29ab22ab",
+   "text": "They left behind a lot of rubbish and caused more pollution.",
+   "file": "audio/s/jn-9-en-yijia-2026/29ab22ab.opus",
+   "ps": "ðˌA lˈɛft bəhˈInd ɐ lˈɑt ʌv ɹˈʌbɪʃ ænd kˈɔzd mˈɔɹ pəlˈuʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "\"All the bins were full and there was even rubbish on the mountain,\" the students recalled.",
+   "key": "520e38b0",
+   "text": "\"All the bins were full and there was even rubbish on the mountain,\" the students recalled.",
+   "file": "audio/s/jn-9-en-yijia-2026/520e38b0.opus",
+   "ps": "“ ˈɔl ðə bˈɪnz wɜɹ fˈʊl ænd ðɛɹ wʌz ˈivən ɹˈʌbɪʃ ˌɔn ðə mˈWntᵊn , ” ðə stˈudᵊnts ɹəkˈɔld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "\"Every weekend, we had to join the villagers in picking up the waste.\"",
+   "key": "2fd064f7",
+   "text": "\"Every weekend, we had to join the villagers in picking up the waste.\"",
+   "file": "audio/s/jn-9-en-yijia-2026/2fd064f7.opus",
+   "ps": "“ ˈɛvəɹi wˈikˌɛnd , wi hæd tə ʤˈYn ðə vˈɪlɪʤəɹz ɪn pˈɪkɪŋ ˌʌp ðə wˈAst . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "The students decided to develop a special recycling bin that would encourage people to protect the environment.",
+   "key": "0df64b65",
+   "text": "The students decided to develop a special recycling bin that would encourage people to protect the environment.",
+   "file": "audio/s/jn-9-en-yijia-2026/0df64b65.opus",
+   "ps": "ðə stˈudᵊnts dəsˈIdᵻd tə dəvˈɛləp ɐ spˈɛʃᵊl ɹisˈIkᵊlɪŋ bˈɪn ðæt wʊd ɪnkˈɜɹɪʤ pˈipᵊl tə pɹətˈɛkt ði ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
+   "key": "238b3300",
+   "text": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
+   "file": "audio/s/jn-9-en-yijia-2026/238b3300.opus",
+   "ps": "ɔlðˈO skˈul ˈɛndᵻd æt tˈu pˌiˈɛm , ðə tˈim wʊd kəntˈɪnju tə wˈɜɹk ˌɔn ðɛɹ ɪnvˈɛnʃən ˌʌntˈɪl sˈɪks ɔɹ sˈɛvən pˌiˈɛm æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Even when their school was closed last year, they would still meet and work together online.",
+   "key": "b43e64f0",
+   "text": "Even when their school was closed last year, they would still meet and work together online.",
+   "file": "audio/s/jn-9-en-yijia-2026/b43e64f0.opus",
+   "ps": "ˈivən wˌɛn ðɛɹ skˈul wʌz klˈOzd lˈæst jˈɪɹ , ðA wʊd stˈɪl mˈit ænd wˈɜɹk təɡˈɛðəɹ ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "\"Our bin is now in its third generation.",
+   "key": "9154f354",
+   "text": "\"Our bin is now in its third generation.",
+   "file": "audio/s/jn-9-en-yijia-2026/9154f354.opus",
+   "ps": "“ ˌWəɹ bˈɪn ɪz nˈW ɪn ɪts θˈɜɹd ʤˌɛnəɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Before graduation, we hope it can be widely used in the city.",
+   "key": "7eb8b07c",
+   "text": "Before graduation, we hope it can be widely used in the city.",
+   "file": "audio/s/jn-9-en-yijia-2026/7eb8b07c.opus",
+   "ps": "bəfˈɔɹ ɡɹˌæʤʊˈAʃən , wi hˈOp ɪt kæn bi wˈIdli jˈuzd ɪn ðə sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "key": "dea07c15",
+   "text": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "file": "audio/s/jn-9-en-yijia-2026/dea07c15.opus",
+   "ps": "ðˈɛn ɪt wɪl bi ˈiziəɹ ðən ˈɛvəɹ fɔɹ pˈipᵊl tə ɹisˈIkᵊl ænd pɹətˈɛkt ˌWəɹ ənvˈIɹənmᵊnt , ” ðə stˈudᵊnts sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Hi, Lucy. I heard you took part in a volunteer activity last weekend. How was it?",
+   "key": "d81eac53",
+   "text": "A: Hi, Lucy. I heard you took part in a volunteer activity last weekend. How was it?",
+   "file": "audio/s/jn-9-en-yijia-2026/d81eac53.opus",
+   "ps": "ˈA : hˈI , lˈusi . ˌI hˈɜɹd ju tˈʊk pˈɑɹt ɪn ɐ vˌɑləntˈɪɹ æktˈɪvəTi lˈæst wˈikˌɛnd . hˌW wʌz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Oh, it was really meaningful. We went to an old people's home and spent time with the elderly there.",
+   "key": "dee32786",
+   "text": "B: Oh, it was really meaningful. We went to an old people's home and spent time with the elderly there.",
+   "file": "audio/s/jn-9-en-yijia-2026/dee32786.opus",
+   "ps": "bˈi : ˈO , ɪt wʌz ɹˈiᵊli mˈinɪŋfᵊl . wˌi wˈɛnt tə ɐn ˈOld pˈipᵊlz hˈOm ænd spˈɛnt tˈIm wɪð ði ˈɛldəɹli ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: That sounds great. What did you do there?",
+   "key": "b63d1ca2",
+   "text": "A: That sounds great. What did you do there?",
+   "file": "audio/s/jn-9-en-yijia-2026/b63d1ca2.opus",
+   "ps": "ˈA : ðˈæt sˈWndz ɡɹˈAt . wˌʌt dˈɪd ju dˈu ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Well, we talked with them and listened to their stories. We also played chess with them. They seemed really happy.",
+   "key": "0205f845",
+   "text": "B: Well, we talked with them and listened to their stories. We also played chess with them. They seemed really happy.",
+   "file": "audio/s/jn-9-en-yijia-2026/0205f845.opus",
+   "ps": "bˈi : wˈɛl , wi tˈɔkt wɪð ðˌɛm ænd lˈɪsᵊnd tə ðɛɹ stˈɔɹiz . wˌi ˈɔlsO plˈAd ʧˈɛs wɪð ðˌɛm . ðˌA sˈimd ɹˈiᵊli hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: It must be nice to bring some joy to them. I've been thinking about doing some volunteer work too. But I'm not sure where to start.",
+   "key": "949cf326",
+   "text": "A: It must be nice to bring some joy to them. I've been thinking about doing some volunteer work too. But I'm not sure where to start.",
+   "file": "audio/s/jn-9-en-yijia-2026/949cf326.opus",
+   "ps": "ˈA : ˌɪt mˈʌst bi nˈIs tə bɹˈɪŋ sˌʌm ʤˈY tə ðˌɛm . ˌIv bɪn θˈɪŋkɪŋ əbˈWt dˈuɪŋ sˌʌm vˌɑləntˈɪɹ wˈɜɹk tˈu . bˌʌt ˌIm nˌɑt ʃˈʊɹ wˌɛɹ tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: There are so many chances. For example, you could help out at an animal shelter. Many animals there need love and care.",
+   "key": "9d5f56a0",
+   "text": "B: There are so many chances. For example, you could help out at an animal shelter. Many animals there need love and care.",
+   "file": "audio/s/jn-9-en-yijia-2026/9d5f56a0.opus",
+   "ps": "bˈi : ðˌɛɹ ɑɹ sˌO mˈɛni ʧˈænsᵻz . fˌɔɹ ɪɡzˈæmpəl , ju kʊd hˈɛlp ˈWt æt ɐn ˈænəmᵊl ʃˈɛltəɹ . mˈɛni ˈænəmᵊlz ðɛɹ nˈid lˈʌv ænd kˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: I love animals. That sounds interesting. What do volunteers usually do at an animal shelter?",
+   "key": "5a0d861f",
+   "text": "A: I love animals. That sounds interesting. What do volunteers usually do at an animal shelter?",
+   "file": "audio/s/jn-9-en-yijia-2026/5a0d861f.opus",
+   "ps": "ˈA : ˌI lˈʌv ˈænəmᵊlz . ðˈæt sˈWndz ˈɪntɹəstɪŋ . wˌʌt dˈu vˌɑləntˈɪɹz jˈuʒəwəli dˈu æt ɐn ˈænəmᵊl ʃˈɛltəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: You can help feed the animals, clean their cages, and even take some of the dogs for a walk. Also, you get to know a lot of other animal-loving volunteers.",
+   "key": "1ed54373",
+   "text": "B: You can help feed the animals, clean their cages, and even take some of the dogs for a walk. Also, you get to know a lot of other animal-loving volunteers.",
+   "file": "audio/s/jn-9-en-yijia-2026/1ed54373.opus",
+   "ps": "bˈi : jˌu kæn hˈɛlp fˈid ði ˈænəmᵊlz , klˈin ðɛɹ kˈAʤᵻz , ænd ˈivən tˈAk sˌʌm ʌv ðə dˈɔɡz fɔɹ ɐ wˈɔk . ˈɔlsO , ju ɡɛt tə nˈO ɐ lˈɑt ʌv ˈʌðəɹ ˈænəmᵊllˌʌvɪŋ vˌɑləntˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: That seems like a lot of fun. Do I need any special skills?",
+   "key": "76e4ed2d",
+   "text": "A: That seems like a lot of fun. Do I need any special skills?",
+   "file": "audio/s/jn-9-en-yijia-2026/76e4ed2d.opus",
+   "ps": "ˈA : ðˈæt sˈimz lˈIk ɐ lˈɑt ʌv fˈʌn . dˈu ˌI nˈid ˈɛni spˈɛʃᵊl skˈɪlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Not really. As long as you're patient and love animals, you'll be fine. Why don't you have a try?",
+   "key": "5cd20f82",
+   "text": "B: Not really. As long as you're patient and love animals, you'll be fine. Why don't you have a try?",
+   "file": "audio/s/jn-9-en-yijia-2026/5cd20f82.opus",
+   "ps": "bˈi : nˌɑt ɹˈiᵊli . ˌæz lˈɔŋ æz jʊɹ pˈAʃənt ænd lˈʌv ˈænəmᵊlz , jul bi fˈIn . wˌI dˈOnt ju hæv ɐ tɹˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Okay, I think I'll give it a try. Thanks for the advice, Lucy.",
+   "key": "5161dceb",
+   "text": "A: Okay, I think I'll give it a try. Thanks for the advice, Lucy.",
+   "file": "audio/s/jn-9-en-yijia-2026/5161dceb.opus",
+   "ps": "ˈA : ˌOkˈA , ˌI θˈɪŋk ˌIl ɡˈɪv ɪt ɐ tɹˈI . θˈæŋks fɔɹ ði ədvˈIs , lˈusi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: You're welcome. I'm sure you'll have a great time and make a difference.",
+   "key": "22f935b2",
+   "text": "B: You're welcome. I'm sure you'll have a great time and make a difference.",
+   "file": "audio/s/jn-9-en-yijia-2026/22f935b2.opus",
+   "ps": "bˈi : jˌʊɹ wˈɛlkəm . ˌIm ʃˈʊɹ jul hæv ɐ ɡɹˈAt tˈIm ænd mˌAk ɐ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
+   "key": "16ad85ea",
+   "text": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
+   "file": "audio/s/jn-9-en-yijia-2026/16ad85ea.opus",
+   "ps": "ɪn ʧˈInə , pˈipᵊl jˈuz ði ˈɪdiəm lˌOmˌɑʤjˈW ( “ tə ɹəvˈil ɐ hˈɔɹsᵻz fˈʊt ” ) tə dəskɹˈIb ɐ sˌɪʧəwˈAʃən ɪn wˌɪʧ ɐ sˈikɹət ɪz ɹəvˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a story behind it.",
+   "key": "5bea6446",
+   "text": "There is a story behind it.",
+   "file": "audio/s/jn-9-en-yijia-2026/5bea6446.opus",
+   "ps": "ðˌɛɹ ɪz ɐ stˈɔɹi bəhˈInd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was a time when women with small feet were believed to be more beautiful.",
+   "key": "655b8eb2",
+   "text": "There was a time when women with small feet were believed to be more beautiful.",
+   "file": "audio/s/jn-9-en-yijia-2026/655b8eb2.opus",
+   "ps": "ðˌɛɹ wʌz ɐ tˈIm wˌɛn wˈɪmən wɪð smˈɔl fˈit wɜɹ bəlˈivd tə bi mˈɔɹ bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then young girls would be asked to painfully bind (捆绑) their feet to prevent them from getting bigger.",
+   "key": "8097f019",
+   "text": "Then young girls would be asked to painfully bind their feet to prevent them from getting bigger.",
+   "file": "audio/s/jn-9-en-yijia-2026/8097f019.opus",
+   "ps": "ðˈɛn jˈʌŋ ɡˈɜɹlz wʊd bi ˈæskt tə pˈAnfᵊli bˈInd ðɛɹ fˈit tə pɹivˈɛnt ðˌɛm fɹʌm ɡˈɛTɪŋ bˈɪɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Empress Ma—wife of Zhu Yuanzhang, the first emperor of the Ming Dynasty—refused to bind her feet because she liked to practice martial arts (武术).",
+   "key": "48beed77",
+   "text": "Empress Ma, wife of Zhu Yuanzhang, the first emperor of the Ming Dynasty, refused to bind her feet because she liked to practice martial arts.",
+   "file": "audio/s/jn-9-en-yijia-2026/48beed77.opus",
+   "ps": "ˈɛmpɹəs mˈɑ , wˈIf ʌv ʤˈu jwˌɛnʤˈɑŋ , ðə fˈɜɹst ˈɛmpəɹəɹ ʌv ðə mˈiŋ dˈInəsti , ɹəfjˈuzd tə bˈInd hɜɹ fˈit bəkˈʌz ʃi lˈIkt tə pɹˈæktəs mˈɑɹʃəl ˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "So her feet grew larger than other women's feet.",
+   "key": "22ce434b",
+   "text": "So her feet grew larger than other women's feet.",
+   "file": "audio/s/jn-9-en-yijia-2026/22ce434b.opus",
+   "ps": "sˌO hɜɹ fˈit ɡɹˈu lˈɑɹʤəɹ ðən ˈʌðəɹ wˈɪmənz fˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After she became empress, Ma hid her feet by wearing long gowns (长袍).",
+   "key": "c2a39744",
+   "text": "After she became empress, Ma hid her feet by wearing long gowns.",
+   "file": "audio/s/jn-9-en-yijia-2026/c2a39744.opus",
+   "ps": "ˈæftəɹ ʃi bəkˈAm ˈɛmpɹəs , mˈɑ hˈɪd hɜɹ fˈit bI wˈɛɹɪŋ lˈɔŋ ɡˈWnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One day, when she was sitting in a carriage near a busy street, a strong wind blew her gown up.",
+   "key": "af34b9de",
+   "text": "One day, when she was sitting in a carriage near a busy street, a strong wind blew her gown up.",
+   "file": "audio/s/jn-9-en-yijia-2026/af34b9de.opus",
+   "ps": "wˈʌn dˈA , wˌɛn ʃi wʌz sˈɪTɪŋ ɪn ɐ kˈɛɹɪʤ nˌɪɹ ɐ bˈɪzi stɹˈit , ɐ stɹˈɔŋ wˈɪnd blˈu hɜɹ ɡˈWn ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Taken by surprise, she was not able to hide her feet in time.",
+   "key": "a0e0d498",
+   "text": "Taken by surprise, she was not able to hide her feet in time.",
+   "file": "audio/s/jn-9-en-yijia-2026/a0e0d498.opus",
+   "ps": "tˈAkən bI səɹpɹˈIz , ʃi wʌz nˌɑt ˈAbᵊl tə hˈId hɜɹ fˈit ɪn tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many people saw her feet and quickly spread the word across the country.",
+   "key": "52a37f26",
+   "text": "Many people saw her feet and quickly spread the word across the country.",
+   "file": "audio/s/jn-9-en-yijia-2026/52a37f26.opus",
+   "ps": "mˈɛni pˈipᵊl sˈɔ hɜɹ fˈit ænd kwˈɪkli spɹˈɛd ðə wˈɜɹd əkɹˈɔs ðə kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The idiom loumajiao comes from this story.",
+   "key": "2a22baf7",
+   "text": "The idiom loumajiao comes from this story.",
+   "file": "audio/s/jn-9-en-yijia-2026/2a22baf7.opus",
+   "ps": "ði ˈɪdiəm lˌOmˌɑʤjˈW kˈʌmz fɹʌm ðɪs stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
+   "key": "80117187",
+   "text": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
+   "file": "audio/s/jn-9-en-yijia-2026/80117187.opus",
+   "ps": "hWˈɛvəɹ , ɹˈisˌɜɹʧ ʃˈOz ðæt lˌOmˌɑʤjˈW mˈA hæv ˈækʧəwəli kˈʌm fɹʌm ɐ kˈInd ʌv ˈAnʧənt pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The qilin is a mythical (虚构的) animal that stands for good luck.",
+   "key": "4f6e9103",
+   "text": "The qilin is a mythical animal that stands for good luck.",
+   "file": "audio/s/jn-9-en-yijia-2026/4f6e9103.opus",
+   "ps": "ðə ʧˌilˈin ɪz ɐ mˈɪθəkᵊl ˈænəmᵊl ðæt stˈændz fɔɹ ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
+   "key": "39a89a32",
+   "text": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
+   "file": "audio/s/jn-9-en-yijia-2026/39a89a32.opus",
+   "ps": "ɪn ˈAnʧənt tˈImz , pˈipᵊl wʊd pˈAnt “ ʧˌilˈin skˈɪn ” ˌɔn ɐ lˈɑɹʤ pˈis ʌv klˈɔθ ænd pˌʊt ɪt ˌɔn ɐ hˈɔɹs sˌO ðæt ðə hˈɔɹs wʊd lˈʊk lˈIk ɐ ʧˌilˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, the horse's feet were hard to cover up and could easily be seen.",
+   "key": "d3873651",
+   "text": "However, the horse's feet were hard to cover up and could easily be seen.",
+   "file": "audio/s/jn-9-en-yijia-2026/d3873651.opus",
+   "ps": "hWˈɛvəɹ , ðə hˈɔɹsᵻz fˈit wɜɹ hˈɑɹd tə kˈʌvəɹ ˌʌp ænd kʊd ˈizᵊli bi sˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Gradually, loumajiao came to mean \"revealing a secret\".",
+   "key": "bc6fe411",
+   "text": "Gradually, loumajiao came to mean \"revealing a secret\".",
+   "file": "audio/s/jn-9-en-yijia-2026/bc6fe411.opus",
+   "ps": "ɡɹˈæʤəwəli , lˌOmˌɑʤjˈW kˈAm tə mˈin “ ɹəvˈilɪŋ ɐ sˈikɹət ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In English, the idioms \"spill (泼洒) the beans\" or \"let the cat out of the bag\" have the same meaning.",
+   "key": "d827f785",
+   "text": "In English, the idioms \"spill the beans\" or \"let the cat out of the bag\" have the same meaning.",
+   "file": "audio/s/jn-9-en-yijia-2026/d827f785.opus",
+   "ps": "ɪn ˈɪŋɡlɪʃ , ði ˈɪdiəmz “ spˈɪl ðə bˈinz ” ɔɹ “ lˈɛt ðə kˈæt ˈWt ʌv ðə bˈæɡ ” hæv ðə sˈAm mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "In Ohio, the US, two dogs named Pepper and Cooper found themselves lost and alone on a cold winter's night.",
+   "key": "39f159b0",
+   "text": "In Ohio, the US, two dogs named Pepper and Cooper found themselves lost and alone on a cold winter's night.",
+   "file": "audio/s/jn-9-en-yijia-2026/39f159b0.opus",
+   "ps": "ɪn OhˈIO , ðə jˌuˈɛs , tˈu dˈɔɡz nˈAmd pˈɛpəɹ ænd kˈupəɹ fˈWnd ðəmsˈɛlvz lˈɔst ænd əlˈOn ˌɔn ɐ kˈOld wˈɪntəɹz nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Luckily, a wildlife officer named Gus saw the poor pair on the roadside.",
+   "key": "0b8871ae",
+   "text": "Luckily, a wildlife officer named Gus saw the poor pair on the roadside.",
+   "file": "audio/s/jn-9-en-yijia-2026/0b8871ae.opus",
+   "ps": "lˈʌkəli , ɐ wˈIldlˌIf ˈɔfəsəɹ nˈAmd ɡˈʌs sˈɔ ðə pˈʊɹ pˈɛɹ ˌɔn ðə ɹˈOdsˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Feeling sorry for them, Gus brought them into his truck.",
+   "key": "e98d7a82",
+   "text": "Feeling sorry for them, Gus brought them into his truck.",
+   "file": "audio/s/jn-9-en-yijia-2026/e98d7a82.opus",
+   "ps": "fˈilɪŋ sˈɔɹi fɔɹ ðˌɛm , ɡˈʌs bɹˈɔt ðˌɛm ˈɪntu hɪz tɹˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Gus then called the number on the dogs' tags.",
+   "key": "ba0fa725",
+   "text": "Gus then called the number on the dogs' tags.",
+   "file": "audio/s/jn-9-en-yijia-2026/ba0fa725.opus",
+   "ps": "ɡˈʌs ðˈɛn kˈɔld ðə nˈʌmbəɹ ˌɔn ðə dˈɔɡz tˈæɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"I gave those dogs away,\" a man answered.",
+   "key": "094869b1",
+   "text": "\"I gave those dogs away,\" a man answered.",
+   "file": "audio/s/jn-9-en-yijia-2026/094869b1.opus",
+   "ps": "“ ˌI ɡˈAv ðOz dˈɔɡz əwˈA , ” ɐ mˈæn ˈænsəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"They're not mine anymore.\"",
+   "key": "e901fd68",
+   "text": "\"They're not mine anymore.\"",
+   "file": "audio/s/jn-9-en-yijia-2026/e901fd68.opus",
+   "ps": "“ ðˌɛɹ nˌɑt mˈIn ˌɛnimˈɔɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"Who did you give them to?\" Gus asked.",
+   "key": "7a1aa655",
+   "text": "\"Who did you give them to?\" Gus asked.",
+   "file": "audio/s/jn-9-en-yijia-2026/7a1aa655.opus",
+   "ps": "“ hˌu dˈɪd ju ɡˈɪv ðˌɛm tu ? ” ɡˈʌs ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"I don't know their names,\" the man replied.",
+   "key": "e871c875",
+   "text": "\"I don't know their names,\" the man replied.",
+   "file": "audio/s/jn-9-en-yijia-2026/e871c875.opus",
+   "ps": "“ ˌI dˈOnt nˈO ðɛɹ nˈAmz , ” ðə mˈæn ɹᵻplˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"Well, do you want the dogs back?\"",
+   "key": "d9d54227",
+   "text": "\"Well, do you want the dogs back?\"",
+   "file": "audio/s/jn-9-en-yijia-2026/d9d54227.opus",
+   "ps": "“ wˈɛl , dˈu ju wˈɑnt ðə dˈɔɡz bˈæk ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"No, I can't take care of them.\"",
+   "key": "c2676165",
+   "text": "\"No, I can't take care of them.\"",
+   "file": "audio/s/jn-9-en-yijia-2026/c2676165.opus",
+   "ps": "“ nˈO , ˌI kˈænt tˈAk kˈɛɹ ʌv ðˌɛm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "The man said and hung up.",
+   "key": "ad25fc85",
+   "text": "The man said and hung up.",
+   "file": "audio/s/jn-9-en-yijia-2026/ad25fc85.opus",
+   "ps": "ðə mˈæn sˈɛd ænd hˈʌŋ ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Realizing the dogs had no home, Gus called the dog volunteers, but the office was closed for the day, so he left a message.",
+   "key": "d677c2e0",
+   "text": "Realizing the dogs had no home, Gus called the dog volunteers, but the office was closed for the day, so he left a message.",
+   "file": "audio/s/jn-9-en-yijia-2026/d677c2e0.opus",
+   "ps": "ɹˈiəlˌIzɪŋ ðə dˈɔɡz hæd nˈO hˈOm , ɡˈʌs kˈɔld ðə dˈɔɡ vˌɑləntˈɪɹz , bˌʌt ði ˈɔfəs wʌz klˈOzd fɔɹ ðə dˈA , sˌO hi lˈɛft ɐ mˈɛsɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Then he called his wife Katie.",
+   "key": "9179fc6d",
+   "text": "Then he called his wife Katie.",
+   "file": "audio/s/jn-9-en-yijia-2026/9179fc6d.opus",
+   "ps": "ðˈɛn hi kˈɔld hɪz wˈIf kˈATi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"You can't leave them out in the snowstorm,\" she said.",
+   "key": "b319667d",
+   "text": "\"You can't leave them out in the snowstorm,\" she said.",
+   "file": "audio/s/jn-9-en-yijia-2026/b319667d.opus",
+   "ps": "“ jˌu kˈænt lˈiv ðˌɛm ˈWt ɪn ðə snˈOstˌɔɹm , ” ʃi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"Bring them home.\"",
+   "key": "9258ba86",
+   "text": "\"Bring them home.\"",
+   "file": "audio/s/jn-9-en-yijia-2026/9258ba86.opus",
+   "ps": "“ bɹˈɪŋ ðˌɛm hˈOm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Since they were unable to keep the dogs all the time, they made a temporary shelter (临时住处) for Pepper and Cooper on their porch (门廊).",
+   "key": "871ad46b",
+   "text": "Since they were unable to keep the dogs all the time, they made a temporary shelter for Pepper and Cooper on their porch.",
+   "file": "audio/s/jn-9-en-yijia-2026/871ad46b.opus",
+   "ps": "sˈɪns ðA wɜɹ ˌʌnˈAbᵊl tə kˈip ðə dˈɔɡz ˈɔl ðə tˈIm , ðA mˌAd ɐ tˈɛmpəɹˌɛɹi ʃˈɛltəɹ fɔɹ pˈɛpəɹ ænd kˈupəɹ ˌɔn ðɛɹ pˈɔɹʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "They made sure the dogs had a soft bed, food, and water to stay safe and warm.",
+   "key": "d2722293",
+   "text": "They made sure the dogs had a soft bed, food, and water to stay safe and warm.",
+   "file": "audio/s/jn-9-en-yijia-2026/d2722293.opus",
+   "ps": "ðˌA mˌAd ʃˈʊɹ ðə dˈɔɡz hæd ɐ sˈɔft bˈɛd , fˈud , ænd wˈɔTəɹ tə stˈA sˈAf ænd wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Knowing Pepper and Cooper needed a forever home, Gus and Katie reached out to a special shelter where the pair could stay together.",
+   "key": "482c7fc9",
+   "text": "Knowing Pepper and Cooper needed a forever home, Gus and Katie reached out to a special shelter where the pair could stay together.",
+   "file": "audio/s/jn-9-en-yijia-2026/482c7fc9.opus",
+   "ps": "nˈOɪŋ pˈɛpəɹ ænd kˈupəɹ nˈidᵻd ɐ fəɹˈɛvəɹ hˈOm , ɡˈʌs ænd kˈATi ɹˈiʧt ˈWt tə ɐ spˈɛʃᵊl ʃˈɛltəɹ wˌɛɹ ðə pˈɛɹ kʊd stˈA təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "The shelter workers decided to find them a loving family.",
+   "key": "b607aa40",
+   "text": "The shelter workers decided to find them a loving family.",
+   "file": "audio/s/jn-9-en-yijia-2026/b607aa40.opus",
+   "ps": "ðə ʃˈɛltəɹ wˈɜɹkəɹz dəsˈIdᵻd tə fˈInd ðˌɛm ɐ lˈʌvɪŋ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Days passed, and Katie kept calling the shelter to check on Pepper and Cooper.",
+   "key": "088bb798",
+   "text": "Days passed, and Katie kept calling the shelter to check on Pepper and Cooper.",
+   "file": "audio/s/jn-9-en-yijia-2026/088bb798.opus",
+   "ps": "dˈAz pˈæst , ænd kˈATi kˈɛpt kˈɔlɪŋ ðə ʃˈɛltəɹ tə ʧˈɛk ˌɔn pˈɛpəɹ ænd kˈupəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Soon after Christmas, the two dogs were adopted (领养), as a pair, by a loving family.",
+   "key": "5a911bcf",
+   "text": "Soon after Christmas, the two dogs were adopted, as a pair, by a loving family.",
+   "file": "audio/s/jn-9-en-yijia-2026/5a911bcf.opus",
+   "ps": "sˈun ˈæftəɹ kɹˈɪsməs , ðə tˈu dˈɔɡz wɜɹ ədˈɑptᵻd , æz ɐ pˈɛɹ , bI ɐ lˈʌvɪŋ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Enjoy Sports, Keep Fit!",
+   "key": "08c3c0dc",
+   "text": "Enjoy Sports, Keep Fit!",
+   "file": "audio/s/jn-9-en-yijia-2026/08c3c0dc.opus",
+   "ps": "ɪnʤˈY spˈɔɹts , kˈip fˈɪt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Nowadays, many teenagers spend too much time on screens.",
+   "key": "9c054aec",
+   "text": "Nowadays, many teenagers spend too much time on screens.",
+   "file": "audio/s/jn-9-en-yijia-2026/9c054aec.opus",
+   "ps": "nˈWədˌAz , mˈɛni tˈinˌAʤəɹz spˈɛnd tˈu mˈʌʧ tˈIm ˌɔn skɹˈinz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I think jogging and ball games are the two best choices to help them enjoy sports.",
+   "key": "395b8e6b",
+   "text": "I think jogging and ball games are the two best choices to help them enjoy sports.",
+   "file": "audio/s/jn-9-en-yijia-2026/395b8e6b.opus",
+   "ps": "ˌI θˈɪŋk ʤˈɑɡɪŋ ænd bˈɔl ɡˈAmz ɑɹ ðə tˈu bˈɛst ʧˈYsᵻz tə hˈɛlp ðˌɛm ɪnʤˈY spˈɔɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, jogging is easy for everyone to start.",
+   "key": "c9d6e267",
+   "text": "First, jogging is easy for everyone to start.",
+   "file": "audio/s/jn-9-en-yijia-2026/c9d6e267.opus",
+   "ps": "fˈɜɹst , ʤˈɑɡɪŋ ɪz ˈizi fɔɹ ˈɛvɹiwən tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "It needs no special equipment, and just twenty minutes a day can make us stronger.",
+   "key": "d13ab955",
+   "text": "It needs no special equipment, and just twenty minutes a day can make us stronger.",
+   "file": "audio/s/jn-9-en-yijia-2026/d13ab955.opus",
+   "ps": "ˌɪt nˈidz nˈO spˈɛʃᵊl əkwˈɪpmənt , ænd ʤˈʌst twˈɛnti mˈɪnəts ɐ dˈA kæn mˌAk ˌʌs stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, ball games like basketball and football are great fun.",
+   "key": "c9d8d4cb",
+   "text": "Second, ball games like basketball and football are great fun.",
+   "file": "audio/s/jn-9-en-yijia-2026/c9d8d4cb.opus",
+   "ps": "sˈɛkənd , bˈɔl ɡˈAmz lˈIk bˈæskətbˌɔl ænd fˈʊtbˌɔl ɑɹ ɡɹˈAt fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "The cheers from teammates are so encouraging that we never want to give up.",
+   "key": "2f9c52bb",
+   "text": "The cheers from teammates are so encouraging that we never want to give up.",
+   "file": "audio/s/jn-9-en-yijia-2026/2f9c52bb.opus",
+   "ps": "ðə ʧˈɪɹz fɹʌm tˈimmˌAts ɑɹ sˌO ɪnkˈɜɹɪʤɪŋ ðæt wi nˈɛvəɹ wˈɑnt tə ɡˈɪv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Besides, we can learn teamwork and make new friends.",
+   "key": "ca56c400",
+   "text": "Besides, we can learn teamwork and make new friends.",
+   "file": "audio/s/jn-9-en-yijia-2026/ca56c400.opus",
+   "ps": "bəsˈIdz , wi kæn lˈɜɹn tˈimwˌɜɹk ænd mˌAk nˈu fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let's put down our phones and go outside to exercise for at least an hour every day.",
+   "key": "ca816efe",
+   "text": "Let's put down our phones and go outside to exercise for at least an hour every day.",
+   "file": "audio/s/jn-9-en-yijia-2026/ca816efe.opus",
+   "ps": "lˈɛts pˌʊt dˌWn ˌWəɹ fˈOnz ænd ɡˌO ˌWtsˈId tʊ ˈɛksəɹsˌIz fɔɹ æt lˈist ɐn ˈWəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Enjoy sports, keep fit!",
+   "key": "1764dabc",
+   "text": "Enjoy sports, keep fit!",
+   "file": "audio/s/jn-9-en-yijia-2026/1764dabc.opus",
+   "ps": "ɪnʤˈY spˈɔɹts , kˈip fˈɪt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old man told us a story under a big tree.",
+   "key": "64686255",
+   "text": "The old man told us a story under a big tree.",
+   "file": "audio/s/jn-9-en-yijia-2026/64686255.opus",
+   "ps": "ði ˈOld mˈæn tˈOld ˌʌs ɐ stˈɔɹi ˈʌndəɹ ɐ bˈɪɡ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We read the story of this idiom before class.",
+   "key": "6d942459",
+   "text": "We read the story of this idiom before class.",
+   "file": "audio/s/jn-9-en-yijia-2026/6d942459.opus",
+   "ps": "wˌi ɹˈɛd ðə stˈɔɹi ʌv ðɪs ˈɪdiəm bəfˈɔɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is often a sad story behind an old song.",
+   "key": "b1dec00e",
+   "text": "There is often a sad story behind an old song.",
+   "file": "audio/s/jn-9-en-yijia-2026/b1dec00e.opus",
+   "ps": "ðˌɛɹ ɪz ˈɔfᵊn ɐ sˈæd stˈɔɹi bəhˈInd ɐn ˈOld sˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This story is very popular among the children in our village.",
+   "key": "beeb5c9c",
+   "text": "This story is very popular among the children in our village.",
+   "file": "audio/s/jn-9-en-yijia-2026/beeb5c9c.opus",
+   "ps": "ðˌɪs stˈɔɹi ɪz vˈɛɹi pˈɑpjələɹ əmˈʌŋ ðə ʧˈɪldɹᵊn ɪn ˌWəɹ vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "People in the town thought the long dress was beautiful.",
+   "key": "8e424757",
+   "text": "People in the town thought the long dress was beautiful.",
+   "file": "audio/s/jn-9-en-yijia-2026/8e424757.opus",
+   "ps": "pˈipᵊl ɪn ðə tˈWn θˈɔt ðə lˈɔŋ dɹˈɛs wʌz bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These shoes are soft and comfortable for a long walk.",
+   "key": "a249f292",
+   "text": "These shoes are soft and comfortable for a long walk.",
+   "file": "audio/s/jn-9-en-yijia-2026/a249f292.opus",
+   "ps": "ðˌiz ʃˈuz ɑɹ sˈɔft ænd kˈʌmfəɹTəbᵊl fɔɹ ɐ lˈɔŋ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is convenient for us to go there by bus.",
+   "key": "4ce2dd02",
+   "text": "It is convenient for us to go there by bus.",
+   "file": "audio/s/jn-9-en-yijia-2026/4ce2dd02.opus",
+   "ps": "ˌɪt ɪz kənvˈinjənt fɔɹ ˌʌs tə ɡˌO ðɛɹ bI bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This book is helpful to students who love history.",
+   "key": "7128356d",
+   "text": "This book is helpful to students who love history.",
+   "file": "audio/s/jn-9-en-yijia-2026/7128356d.opus",
+   "ps": "ðˌɪs bˈʊk ɪz hˈɛlpfᵊl tə stˈudᵊnts hˌu lˈʌv hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her hair is much shorter than her sister's.",
+   "key": "dc27cf24",
+   "text": "Her hair is much shorter than her sister's.",
+   "file": "audio/s/jn-9-en-yijia-2026/dc27cf24.opus",
+   "ps": "hˌɜɹ hˈɛɹ ɪz mˈʌʧ ʃˈɔɹTəɹ ðən hɜɹ sˈɪstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My hands are much smaller than my father's hands.",
+   "key": "4b640783",
+   "text": "My hands are much smaller than my father's hands.",
+   "file": "audio/s/jn-9-en-yijia-2026/4b640783.opus",
+   "ps": "mˌI hˈændz ɑɹ mˈʌʧ smˈɔləɹ ðən mI fˈɑðəɹz hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sky grew blacker as the storm came closer.",
+   "key": "e9c04262",
+   "text": "The sky grew blacker as the storm came closer.",
+   "file": "audio/s/jn-9-en-yijia-2026/e9c04262.opus",
+   "ps": "ðə skˈI ɡɹˈu blˈækəɹ æz ðə stˈɔɹm kˈAm klˈOsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My feet are bigger now, so I need new shoes.",
+   "key": "b8739188",
+   "text": "My feet are bigger now, so I need new shoes.",
+   "file": "audio/s/jn-9-en-yijia-2026/b8739188.opus",
+   "ps": "mˌI fˈit ɑɹ bˈɪɡəɹ nˈW , sˌO ˌI nˈid nˈu ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We planned to visit the old palace last weekend.",
+   "key": "9d8cfe06",
+   "text": "We planned to visit the old palace last weekend.",
+   "file": "audio/s/jn-9-en-yijia-2026/9d8cfe06.opus",
+   "ps": "wˌi plˈænd tə vˈɪzət ði ˈOld pˈæləs lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The girl refused to wear those tight shoes.",
+   "key": "c0b78783",
+   "text": "The girl refused to wear those tight shoes.",
+   "file": "audio/s/jn-9-en-yijia-2026/c0b78783.opus",
+   "ps": "ðə ɡˈɜɹl ɹəfjˈuzd tə wˈɛɹ ðOz tˈIt ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He failed to catch the last bus home yesterday.",
+   "key": "77d858ad",
+   "text": "He failed to catch the last bus home yesterday.",
+   "file": "audio/s/jn-9-en-yijia-2026/77d858ad.opus",
+   "ps": "hˌi fˈAld tə kˈæʧ ðə lˈæst bˈʌs hˈOm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She managed to finish the race with a hurt foot.",
+   "key": "5f9bc01a",
+   "text": "She managed to finish the race with a hurt foot.",
+   "file": "audio/s/jn-9-en-yijia-2026/5f9bc01a.opus",
+   "ps": "ʃˌi mˈænɪʤd tə fˈɪnəʃ ðə ɹˈAs wɪð ɐ hˈɜɹt fˈʊt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She bought another pair of shoes for her mother.",
+   "key": "0cd7eb5d",
+   "text": "She bought another pair of shoes for her mother.",
+   "file": "audio/s/jn-9-en-yijia-2026/0cd7eb5d.opus",
+   "ps": "ʃˌi bˈɔt ənˈʌðəɹ pˈɛɹ ʌv ʃˈuz fɔɹ hɜɹ mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her dress was longer than other girls' dresses.",
+   "key": "4676e38f",
+   "text": "Her dress was longer than other girls' dresses.",
+   "file": "audio/s/jn-9-en-yijia-2026/4676e38f.opus",
+   "ps": "hˌɜɹ dɹˈɛs wʌz lˈɔŋɡəɹ ðən ˈʌðəɹ ɡˈɜɹlz dɹˈɛsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She never laughs at others because of their looks.",
+   "key": "a5c44456",
+   "text": "She never laughs at others because of their looks.",
+   "file": "audio/s/jn-9-en-yijia-2026/a5c44456.opus",
+   "ps": "ʃˌi nˈɛvəɹ lˈæfs æt ˈʌðəɹz bəkˈʌz ʌv ðɛɹ lˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The other shoe is under the chair near the door.",
+   "key": "af7676aa",
+   "text": "The other shoe is under the chair near the door.",
+   "file": "audio/s/jn-9-en-yijia-2026/af7676aa.opus",
+   "ps": "ði ˈʌðəɹ ʃˈu ɪz ˈʌndəɹ ðə ʧˈɛɹ nˌɪɹ ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy hid his old shoes behind the door.",
+   "key": "411d2b27",
+   "text": "The boy hid his old shoes behind the door.",
+   "file": "audio/s/jn-9-en-yijia-2026/411d2b27.opus",
+   "ps": "ðə bˈY hˈɪd hɪz ˈOld ʃˈuz bəhˈInd ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The museum showed many old dresses last month.",
+   "key": "d85afc15",
+   "text": "The museum showed many old dresses last month.",
+   "file": "audio/s/jn-9-en-yijia-2026/d85afc15.opus",
+   "ps": "ðə mjuzˈiəm ʃˈOd mˈɛni ˈOld dɹˈɛsᵻz lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He hurt his foot when he played football yesterday.",
+   "key": "46bd4e94",
+   "text": "He hurt his foot when he played football yesterday.",
+   "file": "audio/s/jn-9-en-yijia-2026/46bd4e94.opus",
+   "ps": "hˌi hˈɜɹt hɪz fˈʊt wˌɛn hi plˈAd fˈʊtbˌɔl jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She kept her grandmother's shoes in a small box.",
+   "key": "94fbc55f",
+   "text": "She kept her grandmother's shoes in a small box.",
+   "file": "audio/s/jn-9-en-yijia-2026/94fbc55f.opus",
+   "ps": "ʃˌi kˈɛpt hɜɹ ɡɹˈændmˌʌðəɹz ʃˈuz ɪn ɐ smˈɔl bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Once you hear the story, you will remember the idiom.",
+   "key": "135592e0",
+   "text": "Once you hear the story, you will remember the idiom.",
+   "file": "audio/s/jn-9-en-yijia-2026/135592e0.opus",
+   "ps": "wˈʌns ju hˈɪɹ ðə stˈɔɹi , ju wɪl ɹəmˈɛmbəɹ ði ˈɪdiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Though the wind was strong, they still went out.",
+   "key": "8a82a9a7",
+   "text": "Though the wind was strong, they still went out.",
+   "file": "audio/s/jn-9-en-yijia-2026/8a82a9a7.opus",
+   "ps": "ðˌO ðə wˈɪnd wʌz stɹˈɔŋ , ðA stˈɪl wˈɛnt ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She wore a hat because the sun was very strong.",
+   "key": "9d356805",
+   "text": "She wore a hat because the sun was very strong.",
+   "file": "audio/s/jn-9-en-yijia-2026/9d356805.opus",
+   "ps": "ʃˌi wˈɔɹ ɐ hˈæt bəkˈʌz ðə sˈʌn wʌz vˈɛɹi stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My hat flew away when I was crossing the street.",
+   "key": "3cab15b0",
+   "text": "My hat flew away when I was crossing the street.",
+   "file": "audio/s/jn-9-en-yijia-2026/3cab15b0.opus",
+   "ps": "mˌI hˈæt flˈu əwˈA wˌɛn ˌI wʌz kɹˈɔsɪŋ ðə stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The train arrived on time in spite of the strong wind.",
+   "key": "2859a818",
+   "text": "The train arrived on time in spite of the strong wind.",
+   "file": "audio/s/jn-9-en-yijia-2026/2859a818.opus",
+   "ps": "ðə tɹˈAn əɹˈIvd ˌɔn tˈIm ɪn spˈIt ʌv ðə stɹˈɔŋ wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I met an old friend by chance on a busy street.",
+   "key": "5738b7cb",
+   "text": "I met an old friend by chance on a busy street.",
+   "file": "audio/s/jn-9-en-yijia-2026/5738b7cb.opus",
+   "ps": "ˌI mˈɛt ɐn ˈOld fɹˈɛnd bI ʧˈæns ˌɔn ɐ bˈɪzi stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The doctor came in time and saved the old man.",
+   "key": "8756fc53",
+   "text": "The doctor came in time and saved the old man.",
+   "file": "audio/s/jn-9-en-yijia-2026/8756fc53.opus",
+   "ps": "ðə dˈɑktəɹ kˈAm ɪn tˈIm ænd sˈAvd ði ˈOld mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He said sorry and told me he didn't do it on purpose.",
+   "key": "d95620c8",
+   "text": "He said sorry and told me he didn't do it on purpose.",
+   "file": "audio/s/jn-9-en-yijia-2026/d95620c8.opus",
+   "ps": "hˌi sˈɛd sˈɔɹi ænd tˈOld mˌi hi dˈɪdᵊnt dˈu ɪt ˌɔn pˈɜɹpəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The student copied the new words into his notebook.",
+   "key": "9abcc360",
+   "text": "The student copied the new words into his notebook.",
+   "file": "audio/s/jn-9-en-yijia-2026/9abcc360.opus",
+   "ps": "ðə stˈudᵊnt kˈɑpɪd ðə nˈu wˈɜɹdz ˈɪntu hɪz nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Yesterday he spread the good news around the whole school.",
+   "key": "a39ae459",
+   "text": "Yesterday he spread the good news around the whole school.",
+   "file": "audio/s/jn-9-en-yijia-2026/a39ae459.opus",
+   "ps": "jˈɛstəɹdˌA hi spɹˈɛd ðə ɡˈʊd nˈuz əɹˈWnd ðə hˈOl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather gave me a book about Chinese idioms.",
+   "key": "5eecafa1",
+   "text": "My grandfather gave me a book about Chinese idioms.",
+   "file": "audio/s/jn-9-en-yijia-2026/5eecafa1.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ ɡˈAv mˌi ɐ bˈʊk əbˈWt ʧˌInˈiz ˈɪdiəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We learned many old stories from our history teacher.",
+   "key": "1d65cd4f",
+   "text": "We learned many old stories from our history teacher.",
+   "file": "audio/s/jn-9-en-yijia-2026/1d65cd4f.opus",
+   "ps": "wˌi lˈɜɹnd mˈɛni ˈOld stˈɔɹiz fɹʌm ˌWəɹ hˈɪstəɹi tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The story is short, but it is actually very interesting.",
+   "key": "d1127de8",
+   "text": "The story is short, but it is actually very interesting.",
+   "file": "audio/s/jn-9-en-yijia-2026/d1127de8.opus",
+   "ps": "ðə stˈɔɹi ɪz ʃˈɔɹt , bˌʌt ɪt ɪz ˈækʧəwəli vˈɛɹi ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After three hours, we finally reached the old town.",
+   "key": "b8518117",
+   "text": "After three hours, we finally reached the old town.",
+   "file": "audio/s/jn-9-en-yijia-2026/b8518117.opus",
+   "ps": "ˈæftəɹ θɹˈi ˈWəɹz , wi fˈInᵊli ɹˈiʧt ði ˈOld tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was so dark that I could hardly see the horse.",
+   "key": "c78a1cb9",
+   "text": "It was so dark that I could hardly see the horse.",
+   "file": "audio/s/jn-9-en-yijia-2026/c78a1cb9.opus",
+   "ps": "ˌɪt wʌz sˌO dˈɑɹk ðæt ˌI kʊd hˈɑɹdli sˈi ðə hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody knows exactly when people first used this idiom.",
+   "key": "9f9b60c2",
+   "text": "Nobody knows exactly when people first used this idiom.",
+   "file": "audio/s/jn-9-en-yijia-2026/9f9b60c2.opus",
+   "ps": "nˈObˌɑdi nˈOz ɪɡzˈæktli wˌɛn pˈipᵊl fˈɜɹst jˈuzd ðɪs ˈɪdiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The success of the plan depends on everyone's hard work.",
+   "key": "cf853883",
+   "text": "The success of the plan depends on everyone's hard work.",
+   "file": "audio/s/jn-9-en-yijia-2026/cf853883.opus",
+   "ps": "ðə səksˈɛs ʌv ðə plˈæn dəpˈɛndz ˌɔn ˈɛvɹiwənz hˈɑɹd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The red color on the flag stands for courage.",
+   "key": "9fd8b454",
+   "text": "The red color on the flag stands for courage.",
+   "file": "audio/s/jn-9-en-yijia-2026/9fd8b454.opus",
+   "ps": "ðə ɹˈɛd kˈʌləɹ ˌɔn ðə flˈæɡ stˈændz fɔɹ kˈɜɹɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister always focuses on her homework after dinner.",
+   "key": "f7f70ac2",
+   "text": "My sister always focuses on her homework after dinner.",
+   "file": "audio/s/jn-9-en-yijia-2026/f7f70ac2.opus",
+   "ps": "mˌI sˈɪstəɹ ˈɔlwˌAz fˈOkəsᵻz ˌɔn hɜɹ hˈOmwˌɜɹk ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This kind of horse usually lives to be about thirty.",
+   "key": "2d75c6e4",
+   "text": "This kind of horse usually lives to be about thirty.",
+   "file": "audio/s/jn-9-en-yijia-2026/2d75c6e4.opus",
+   "ps": "ðˌɪs kˈInd ʌv hˈɔɹs jˈuʒəwəli lˈɪvz tə bi əbˈWt θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should learn more about our own culture.",
+   "key": "bdeb8bdc",
+   "text": "We should learn more about our own culture.",
+   "file": "audio/s/jn-9-en-yijia-2026/bdeb8bdc.opus",
+   "ps": "wˌi ʃˌʊd lˈɜɹn mˈɔɹ əbˈWt ˌWəɹ ˈOn kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather could ride a horse when he was six.",
+   "key": "bddffdee",
+   "text": "My grandfather could ride a horse when he was six.",
+   "file": "audio/s/jn-9-en-yijia-2026/bddffdee.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ kʊd ɹˈId ɐ hˈɔɹs wˌɛn hi wʌz sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You must be careful when you stand near a horse.",
+   "key": "03bd4dab",
+   "text": "You must be careful when you stand near a horse.",
+   "file": "audio/s/jn-9-en-yijia-2026/03bd4dab.opus",
+   "ps": "jˌu mˈʌst bi kˈɛɹfᵊl wˌɛn ju stˈænd nˌɪɹ ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When I was young, Grandma would tell me stories at night.",
+   "key": "f4351959",
+   "text": "When I was young, Grandma would tell me stories at night.",
+   "file": "audio/s/jn-9-en-yijia-2026/f4351959.opus",
+   "ps": "wˌɛn ˌI wʌz jˈʌŋ , ɡɹˈændmˌɑ wʊd tˈɛl mˌi stˈɔɹiz æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Also, the story tells us to be honest.",
+   "key": "00172331",
+   "text": "Also, the story tells us to be honest.",
+   "file": "audio/s/jn-9-en-yijia-2026/00172331.opus",
+   "ps": "ˈɔlsO , ðə stˈɔɹi tˈɛlz ˌʌs tə bi ˈɑnəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She didn't go out. Instead, she read at home.",
+   "key": "db739529",
+   "text": "She didn't go out. Instead, she read at home.",
+   "file": "audio/s/jn-9-en-yijia-2026/db739529.opus",
+   "ps": "ʃˌi dˈɪdᵊnt ɡˌO ˈWt . ɪnstˈɛd , ʃi ɹˈɛd æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Besides, the old cloth was too small for the horse.",
+   "key": "9105cf0f",
+   "text": "Besides, the old cloth was too small for the horse.",
+   "file": "audio/s/jn-9-en-yijia-2026/9105cf0f.opus",
+   "ps": "bəsˈIdz , ði ˈOld klˈɔθ wʌz tˈu smˈɔl fɔɹ ðə hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, nobody believed his story at that time.",
+   "key": "d739da08",
+   "text": "However, nobody believed his story at that time.",
+   "file": "audio/s/jn-9-en-yijia-2026/d739da08.opus",
+   "ps": "hWˈɛvəɹ , nˈObˌɑdi bəlˈivd hɪz stˈɔɹi æt ðˈæt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They will present a gift to their teacher tomorrow.",
+   "key": "ae837cdb",
+   "text": "They will present a gift to their teacher tomorrow.",
+   "file": "audio/s/jn-9-en-yijia-2026/ae837cdb.opus",
+   "ps": "ðˌA wɪl pɹizˈɛnt ɐ ɡˈɪft tə ðɛɹ tˈiʧəɹ təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let's meet at the school gate after class.",
+   "key": "ed6472cc",
+   "text": "Let's meet at the school gate after class.",
+   "file": "audio/s/jn-9-en-yijia-2026/ed6472cc.opus",
+   "ps": "lˈɛts mˈit æt ðə skˈul ɡˈAt ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These two words mean the same thing in Chinese.",
+   "key": "f1bc4301",
+   "text": "These two words mean the same thing in Chinese.",
+   "file": "audio/s/jn-9-en-yijia-2026/f1bc4301.opus",
+   "ps": "ðˌiz tˈu wˈɜɹdz mˈin ðə sˈAm θˈɪŋ ɪn ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can decide which story to read first.",
+   "key": "dfd23823",
+   "text": "You can decide which story to read first.",
+   "file": "audio/s/jn-9-en-yijia-2026/dfd23823.opus",
+   "ps": "jˌu kæn dəsˈId wˌɪʧ stˈɔɹi tə ɹˈid fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I learned a new idiom from my teacher today.",
+   "key": "b589edd3",
+   "text": "I learned a new idiom from my teacher today.",
+   "file": "audio/s/jn-9-en-yijia-2026/b589edd3.opus",
+   "ps": "ˌI lˈɜɹnd ɐ nˈu ˈɪdiəm fɹʌm mI tˈiʧəɹ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This town has a special way to celebrate the festival.",
+   "key": "a20c812d",
+   "text": "This town has a special way to celebrate the festival.",
+   "file": "audio/s/jn-9-en-yijia-2026/a20c812d.opus",
+   "ps": "ðˌɪs tˈWn hæz ɐ spˈɛʃᵊl wˈA tə sˈɛləbɹˌAt ðə fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friend and I gave the same answer to the question.",
+   "key": "c61b7ccd",
+   "text": "My friend and I gave the same answer to the question.",
+   "file": "audio/s/jn-9-en-yijia-2026/c61b7ccd.opus",
+   "ps": "mˌI fɹˈɛnd ænd ˌI ɡˈAv ðə sˈAm ˈænsəɹ tə ðə kwˈɛsʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two stories about the horse have different endings.",
+   "key": "3c5cb0a7",
+   "text": "The two stories about the horse have different endings.",
+   "file": "audio/s/jn-9-en-yijia-2026/3c5cb0a7.opus",
+   "ps": "ðə tˈu stˈɔɹiz əbˈWt ðə hˈɔɹs hæv dˈɪfəɹənt ˈɛndɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It begins at 8:00.",
+   "key": "8ea39ba7",
+   "text": "It begins at eight o'clock.",
+   "file": "audio/s/jn-9-en-yijia-2026/8ea39ba7.opus",
+   "ps": "ˌɪt bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It begins at eight o'clock.",
+   "key": "a87cf1be",
+   "text": "It begins at eight o'clock.",
+   "file": "audio/s/jn-9-en-yijia-2026/a87cf1be.opus",
+   "ps": "ˌɪt bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The school begins at 8:00.",
+   "key": "1961786f",
+   "text": "The school begins at eight o'clock.",
+   "file": "audio/s/jn-9-en-yijia-2026/1961786f.opus",
+   "ps": "ðə skˈul bəɡˈɪnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many people are there in your family?",
+   "key": "9da05b94",
+   "text": "How many people are there in your family?",
+   "file": "audio/s/jn-9-en-yijia-2026/9da05b94.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl ɑɹ ðɛɹ ɪn jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many people are in your family?",
+   "key": "a73f8ab6",
+   "text": "How many people are in your family?",
+   "file": "audio/s/jn-9-en-yijia-2026/a73f8ab6.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl ɑɹ ɪn jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many people does your family have?",
+   "key": "2cd6d0de",
+   "text": "How many people does your family have?",
+   "file": "audio/s/jn-9-en-yijia-2026/2cd6d0de.opus",
+   "ps": "hˌW mˈɛni pˈipᵊl dˈʌz jʊɹ fˈæmᵊli hˈæv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is playing the erhu.",
+   "key": "b8590e74",
+   "text": "She is playing the erhu.",
+   "file": "audio/s/jn-9-en-yijia-2026/b8590e74.opus",
+   "ps": "ʃˌi ɪz plˈAɪŋ ði əɹhˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Chen Jie is playing the erhu.",
+   "key": "8d06d128",
+   "text": "Chen Jie is playing the erhu.",
+   "file": "audio/s/jn-9-en-yijia-2026/8d06d128.opus",
+   "ps": "ʧˈən ʤjˈɛ ɪz plˈAɪŋ ði əɹhˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is playing the erhu there.",
+   "key": "2497e3f2",
+   "text": "She is playing the erhu there.",
+   "file": "audio/s/jn-9-en-yijia-2026/2497e3f2.opus",
+   "ps": "ʃˌi ɪz plˈAɪŋ ði əɹhˈu ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He took the subway.",
+   "key": "6549f44b",
+   "text": "He took the subway.",
+   "file": "audio/s/jn-9-en-yijia-2026/6549f44b.opus",
+   "ps": "hˌi tˈʊk ðə sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He got there by subway.",
+   "key": "b03bbee2",
+   "text": "He got there by subway.",
+   "file": "audio/s/jn-9-en-yijia-2026/b03bbee2.opus",
+   "ps": "hˌi ɡɑt ðɛɹ bI sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He took the subway to the theater.",
+   "key": "c5b7c10c",
+   "text": "He took the subway to the theater.",
+   "file": "audio/s/jn-9-en-yijia-2026/c5b7c10c.opus",
+   "ps": "hˌi tˈʊk ðə sˈʌbwˌA tə ðə θˈiəTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever seen lion dances?",
+   "key": "46cad126",
+   "text": "Have you ever seen lion dances?",
+   "file": "audio/s/jn-9-en-yijia-2026/46cad126.opus",
+   "ps": "hˌæv ju ˈɛvəɹ sˈin lˈIən dˈænsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever watched lion dances?",
+   "key": "a7341559",
+   "text": "Have you ever watched lion dances?",
+   "file": "audio/s/jn-9-en-yijia-2026/a7341559.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈɑʧt lˈIən dˈænsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever seen a lion dance?",
+   "key": "7bf1bc2e",
+   "text": "Have you ever seen a lion dance?",
+   "file": "audio/s/jn-9-en-yijia-2026/7bf1bc2e.opus",
+   "ps": "hˌæv ju ˈɛvəɹ sˈin ɐ lˈIən dˈæns ?"
+  }
+ ]
+}
