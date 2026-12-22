@@ -1,0 +1,15 @@
+jn-9-eng-a-sz-mid-2025: 256 clips, 243 pass at once
+  seed 1: 13 tried, 3 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-9-eng-a-sz-mid-2025: clips 256 first 243 other seed 3 left 10
+LEFT s 2a5edcc5 | More American states are pushing to stop using mobile phones in schools because of teachers' caring about students' studies and mental health. | More American states are pushing to stop using mobile phones in schools because of teachers caring about student studies and mental health. / More American states are pushing to stop using mobile phones in schools because of teachers caring about student studies and mental health. | 0.011 []
+LEFT s 2277f408 | "We used tech to share our village's history with everyone!" said Chen Yu, a 16-year-old local boy. | We use tech to share our village's history with everyone," said Chen Yu, a 16-year-old local boy. / We use tech to share our village's history with everyone," said Chen Yu, a 16-year-old local boy. | 0.014 []
+LEFT s 72654faf | I wonder if you have tasted Longjing Tea before. | I wonder if you have tasted lung jing tea before. / I wonder if you have tasted lungjing tea before. | 0.03 []
+LEFT s 3b50a583 | It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou. | It is said that Emperor Qianlong of the Qing Dynasty once visited Surefeng Mountain during his visit to Hangzhou. / It is said that Emperor Qianlong of the Qing Dynasty once visited Shifang Mountain during his visit to Hangzhou. | 0.037 []
+LEFT s 12256dbf | Since then, people have regarded Shifeng Longjing Tea as the tribute tea. | Since then, people have regarded Surefang Longjing Tea as the tribute tea. / Since then, people have regarded surefanglongjing tea as the tribute tea. | 0.041 []
+LEFT s 3aef59eb | Mum cooked dinner, and Dad washed the dishes after that. | Mom cooked dinner, and Dad washed the dishes after that. / Mom cooked dinner, and Dad washed the dishes after that. | 0.027 []
+LEFT s 7b701bb6 | Did David use to be outgoing? | Did David used to be outgoing? / Did David used to be outgoing? | 0.095 []
+LEFT s 901bf32f | Did David use to be talkative? | Did David used to be talkative? / Did David used to be talkative? | 0.091 []
+LEFT s f2bba35f | Did he use to be outgoing? | Did he used to be outgoing? / Did he used to be outgoing? | 0.111 []
+LEFT s a10128d8 | Are your gloves made of cotton? | Are your gloves made of cots? / Are your gloves made of cots? | 0.053 []
