@@ -1,7 +1,7 @@
 """take the re-recorded clips (final/redo/R-*/) into final/audio and final/rec: merge.py [--write]
 A new clip replaces the old one when its text or phonemes changed, or when it is better. The rest that is still not ok is printed for a look by hand."""
 import json,glob,os,shutil,sys,collections
-sys.path.insert(0,'/home/user/tutorialwebsite/tools/tts');import phones as P,mk
+pass
 W='--write' in sys.argv;F='final/';new={};files={};alt={}
 for f in sorted(glob.glob(F+'redo/'+(os.environ.get('RND') or 'R-*')+'/*.listen.json')):
     d=json.load(open(f));r=os.path.dirname(f);alt.update(d['alt'])

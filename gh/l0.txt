@@ -1,0 +1,34 @@
+s 013ff2fc seed 0 | A panda is eating bamboo. 
+s 485e698c seed 2 | Annie: Hmm, just OK. 
+s dd742002 seed L2 | They are the Beijing kite, the Tianjin kite and the Weifang kite. 
+s 49b3aea1 seed 5 | It's like how some might see hard long-distance sports: "Good for you if you lik 
+s de9317c4 seed 0 | What you will learn. 
+s 035b13b0 seed 0 | Cindy: Well, thanks. Have a good day! 
+s 26f38339 seed L2 | "Reading is the key to make their dreams come true," Mrs Goines says. 
+s dea07c15 seed 1 | Then it will be easier than ever for people to recycle and protect our environme 
+s 4c969779 seed L1 | Smart learning with AI is changing students' studies across China. 
+s 8fdcbf6f seed L1 | He won the first prize in men's singles under 14 years old at the ASICS Tennis J 
+s 65355b2e seed 0 | In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Aoy 
+s dfc02169 seed 1 | Chen Jie: Sure! 
+s b7a1d5d6 seed 4 | Before this, most smart cars on the market had Level 2 (L2) driving assistance s 
+s 289d1ddb seed L1 | Gulayier said the train made it easier to hold tourists' attention on his shows. 
+s 2af9f088 seed L0 | Max says, looking at the birds. 
+s 6fd6bdd3 seed 0 | In Chapter 14, they find the entrance to the Earth's centre. 
+s 97443c07 seed 8 | All his anger died away and he rushed towards his home. 
+s e377acbe seed 2 | Mrs Goines says. 
+s 2b7f69a2 seed 0 | "The World Games stage is just the beginning," Wang said with a smile. 
+s 9a24a020 seed 2 | Lobster isn't just for eating anymore, it has become a cultural symbol represent 
+s c3cd0f2e seed 2 | Tom: Sounds interesting. What time shall we meet? 
+s 76534e0c seed 3 | The panda is eating bamboo. 
+s a3c83a30 seed 4 | Next time you pick up your book, you will feel warm and joyful with your own DIY 
+s a540a120 seed 0 | One day, Gongming Yi saw a cow on the farm. 
+w borrowing-guide seed 0 | borrowing guide. 
+s 8527018e seed L3 | People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyan 
+s 3b59a8da seed 0 | Wang Wei: I'm at the theatre in Jinan. 
+s 19849b6c seed L3 | You can call Ms Wu. 
+s 407ef4b0 seed 3 | Hi, I'm Li Hua. 
+s 23b1daf4 seed 1 | On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and  
+s 5f4a8e51 seed 2 | Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on  
+s b00bf997 seed L2 | Hmm, maybe I should take my mom on the next field trip. 
+s d95e1450 seed L0 | A: Yes! 
+Counter({(False, 'ok'): 85, (True, 'ok'): 80, (False, 'left'): 23, (True, 'left'): 10})
