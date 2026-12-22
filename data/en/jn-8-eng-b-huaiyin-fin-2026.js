@@ -78,7 +78,7 @@
     ["B|The feet of the prince","就是这个地方",3,"the feet of the happy prince","这一句说，他准备在快乐王子的脚边睡觉。B 选项说的就是这个地方，只是少写了“快乐”两个字。","王子的脚边","快乐王子的脚边"] ],
   l: "原文说燕子准备在快乐王子的脚边睡觉，所以选 B：王子的脚边。",
   w: {
-    A: "原文没有说山顶，只说燕子在城里看到了王子的雕像，就飞了下来。",
+    A: "原文没有说山顶，只说燕子看到了王子的雕像，就飞了下来。",
     B: "和原文的 at the feet of the happy prince（在快乐王子的脚边）一致。",
     C: "原文没有说房顶，只说燕子飞到了 the statue（雕像）的脚边。",
     D: "原文没有说树枝，只说燕子飞到了 the statue（雕像）的脚边。" },
@@ -136,16 +136,16 @@
     ["B|goes a long way","说的就是作用大",24,"because you help people","go a long way 在这里是“能起很大的作用”。王子说，燕子觉得暖和，是因为他帮助了别人。可见帮助别人，自己也会觉得温暖。","能起很大的作用","因为你帮助了别人"] ],
   l: "燕子帮了别人，自己在冷天也觉得暖和，说明小小的帮助作用很大，所以选 B。",
   w: {
-    A: "原文没有说工作和玩耍，只说燕子去帮助一对贫穷的母子。",
+    A: "原文没有讲努力工作、尽情玩耍的道理，只讲了燕子帮助一对贫穷的母子。",
     B: "故事讲的就是帮助别人，王子最后也说到 you help people（你帮助了别人）。",
     C: "原文没有说笑能治病。故事里王子在流泪，男孩在大声地哭。",
     D: "原文没有说各个地方的风俗，只说帮助别人的事。" },
   k: "推断道理：看故事最后几段",
   e: "容易错选 C，因为故事里的男孩病了（ill），选项里又有“良药”，但原文没有说笑能让他好起来。" },
 "31": {
-  ask: "问的是：什么让 Evans 难以好好学习。到第 1 段找“学习变得困难”那一句，原因就在它前面。",
+  ask: "问的是：什么让 Evans 难以好好学习。到第 1 段找说“学习变得很困难”的那一句，原因就在这句话的前半句。",
   m: [
-    ["题目|hard","意思相同",3,"difficult","题目说他难以好好学习，原文说他的学习变得很困难。hard 和 difficult 在这里都是“困难的”。","难以","很困难"],
+    ["题目|hard","意思相同",3,"difficult","题目说他难以好好学习，原文说他的学习变得很困难。hard 和 difficult 在这里都是“困难的”。","难以","困难"],
     ["题目|makes","前面就是原因",3,"therefore","therefore 是“因此”。它前面说的是原因，后面说的是结果。结果是学习变得困难，所以要看它前面那半句。","让","因此"],
     ["C|eye problems","说的是同一件事",3,"eyes hurt badly","therefore（因此）前面说，Evans 的眼睛疼得厉害。眼睛疼，就是眼睛有毛病。","眼睛有毛病","眼睛疼得厉害"] ],
   l: "Evans 的眼睛疼得厉害，因此学习变得困难，所以选 C：眼睛有毛病。",
@@ -233,7 +233,7 @@
   m: [
     ["题目|Xiao Gai","就是这个机器人",8,"Xiao Gai","这一句说了两个机器人。while（而）前面说的是 Ai Bao，while 后面才是 Xiao Gai，所以只看后半句。","Xiao Gai","Xiao Gai"],
     ["C|Guiding","同一个词变来的",8,"serves as a guide","serves as a guide 是“担任向导”。向导就是带游客参观的人。Guiding（带领）就是由 guide 变来的。","带领","担任向导"],
-    ["C|visitors","为游客做的事",8,"recommending fun places","它还回答问题，告诉游客在哪里拍照，推荐好玩的地方。这些都是向导为游客做的事。","游客","推荐好玩的地方"] ],
+    ["C|visitors","为游客做的事",8,"telling visitors where to take good photos","Xiao Gai 还回答问题，告诉游客在哪里能拍出好照片，推荐好玩的地方。这些都是向导为游客做的事。","游客","告诉游客在哪里能拍出好照片"] ],
   l: "Xiao Gai 担任向导，向导就是带游客参观的，所以选 C：带领游客参观。",
   w: {
     A: "分发饮用水（hands out drinking water）的是 Ai Bao，写在同一句的前半句。",
@@ -299,7 +299,7 @@
     D: "它讲的是生物种类，第 1 段讲的是雨林在哪里。它填在第 43 空。",
     E: "This（这）要指前面说过的一件坏事，这里前面没有坏事。它是多出来的选项。",
     F: "These people（这些人）要指前面说过的人，这里还没有说到人。它填在第 44 空。",
-    G: "热带雨林有很多片，下一句的 them（它们）正好指它们。" },
+    G: "下一句的 them（它们）要指很多片雨林，正好就是这一句里的 tropical rain forests（热带雨林）。" },
   k: "七选五：下一句的 them 指谁",
   e: "容易错选 B，因为它也有 the equator（赤道），但 dry（干燥）和上一句的 wet（潮湿）正好相反。" },
 "42": {
@@ -333,7 +333,7 @@
     B: "它讲的是天气，第 3 段讲的是动物和植物。它是多出来的选项。",
     C: "“采取行动”要放在讲完问题以后，这一段没有讲问题。它填在第 45 空。",
     D: "“生物种类最多”，正好概括这一段的内容。",
-    E: "上一句说雨林有助于保持空气清新，这是好事，不会造成严重的问题。它是多出来的选项。",
+    E: "第 2 段最后一句说，雨林有助于 keep the air clean and fresh（保持空气清洁、清新）。这是好事，不会造成严重的问题。E 是多出来的选项。",
     F: "它讲的是人，这一段讲的是动物和植物。它填在第 44 空。",
     G: "它说的是世界各地的雨林，这一段只说亚马逊雨林里的生物。它填在第 41 空。" },
   k: "七选五：段落第一句要概括全段",
@@ -344,7 +344,7 @@
   m: [
     ["F|These people","指的是",16,"over 400 different local groups","上一句说，那里有 400 多个不同的本地族群。These people（这些人）指的就是这些族群的人。","这些人","400 多个不同的本地族群"],
     ["F|These people","说的是同样的人",18,"They","下一句开头的 They（他们），指的也是 F 选项里的 These people（这些人）。三句话说的是同样的人。","这些人","他们"],
-    ["F|for a long time","接着讲过去",18,"used to stay deep in the forest","used to 是“过去常常”。先说他们已经生活了很长时间，再说他们过去怎样生活，前后就连起来了。","很长时间","过去一直待在森林深处"] ],
+    ["F|for a long time","接着讲过去",18,"used to stay deep in the forest","used to 说的是过去一直这样。先说他们已经生活了很长时间，再说他们过去怎样生活，前后就连起来了。","很长时间","过去一直待在森林深处"] ],
   l: "前后两句说的都是本地族群的人，所以填 F：这些人在雨林里已经生活了很长时间。",
   w: {
     A: "它讲的是雨林在哪些国家，这一段讲的是住在雨林里的人。它填在第 42 空。",
@@ -379,7 +379,7 @@
   m: [
     ["____","听到的是好事",2,"It's amazing","Alice 说，这本书太精彩了。听到别人说一本书很精彩，就可以说“听起来很有意思”。","","这本书太精彩了"],
     ["B|That","指的是",2,"The Old Man and the Sea","B 选项里的 That（那），指的是 Alice 刚读完的这本书：《老人与海》。","","《老人与海》"],
-    ["B|interesting","有兴趣才会问",3,"What's it about","空格后面又问：它讲的是什么？觉得这本书有意思，才会想知道它讲了什么。","有意思","它讲的是什么"] ],
+    ["B|interesting","有兴趣才会问",3,"What's it about","空格后面又问：它讲的是什么？这里的 it（它）就是这本书。觉得这本书有意思，才会想知道书里讲了什么。","有意思","它讲的是什么"] ],
   l: "Alice 说书很精彩，对方又接着问书的内容，所以选 B：听起来很有意思。",
   w: {
     A: "这句话是听到坏消息时说的。Alice 说的是读到一本好书，不是坏消息。",
@@ -398,7 +398,7 @@
   l: "Alice 回答的是故事里的事，所以问的是“故事里发生了什么”，选 A。",
   w: {
     A: "问故事里发生了什么，Alice 正好讲了捕到大鱼、鱼被鲨鱼吃掉。",
-    B: "问的是年纪，要回答多少岁。Alice 没有说渔夫的年纪。",
+    B: "问的是年纪，要回答多少岁。Alice 只说他是老渔夫，没有说他多少岁。",
     C: "问的是什么时候买的，要回答时间。Alice 没有说买书的时间。",
     D: "问的是哪里人，要回答地方。Alice 没有说渔夫是哪里人。" },
   k: "补全对话：看回答，找问句",
@@ -458,7 +458,7 @@
   r: "nervous 是形容词，放在 became（变得）后面，说明主语 She（鸭妈妈）变得怎么样。",
   w: {
     A: ["adj.","be nervous about… 对……感到紧张；get nervous 变得紧张","The little duck got nervous when it heard a strange noise.","小鸭子听到奇怪的声音，变得很{紧张}。","看到狐狸很危险，心里会紧张，正好对得上。"],
-    B: ["adj.","feel encouraged 感到受鼓舞；encourage sb. to do sth. 鼓励某人做某事","She felt encouraged after her mother said, \"Well done!\"","听到妈妈说“做得好”，她感到很受{鼓舞}。","受到鼓舞是听到好话时的感受，鸭妈妈看到的是危险的狐狸。"],
+    B: ["adj.","feel encouraged 感到受鼓舞；encourage sb. to do sth. 鼓励某人做某事","She felt encouraged after her mother said, \"Well done!\"","听到妈妈说“做得好”，她感到很{受鼓舞}。","受到鼓舞是听到好话时的感受，鸭妈妈看到的是危险的狐狸。"],
     C: ["adj.","be confused about… 对……感到困惑","He was confused about the way to the park.","他对去公园的路感到{困惑}。","困惑是不明白怎么回事。她喊了 There's a fox（有狐狸），说明她很明白。"],
     D: ["adj.","be excited about… 对……感到兴奋","The children were excited about their trip to the zoo.","孩子们对这次动物园之行感到很{兴奋}。","兴奋是遇到高兴的事才有的感受，看到狐狸是危险的事。"] },
   k: "形容词辨析：看到狐狸后的心情",
@@ -469,7 +469,7 @@
     ["____","就是这个地方",1,"a lake","文章第一句说，鸭妈妈和小鸭子们正在去湖边的路上。它们本来就要去湖边。","","湖"],
     ["____","孩子们听了就去",4,"the lake","下一句说，小鸭子们朝湖边奔去。妈妈让它们去哪里，它们就去哪里，所以这一空是“湖”。","","湖"] ],
   l: "前面说要去湖边，后面小鸭子们也朝湖边奔去，所以选 lake（湖）。",
-  r: "lake 是可数名词，放在 hurry to（快去）后面，说明去哪里。说的就是前面那一个湖，所以前面用 the，lake 用单数。",
+  r: "lake 是可数名词，放在 hurry to（快到）后面，说明去哪里。说的就是文章第一句里的那个湖，所以前面用 the，lake 用单数。",
   w: {
     A: ["n.","on the beach 在海滩上","We walked along the beach and watched the birds.","我们沿着{海滩}散步，看着那些鸟。","原文没有说海滩，前后两句说的都是 lake（湖）。"],
     B: ["n.","climb the mountain 爬山；at the foot of the mountain 在山脚下","There is a small house at the top of the mountain.","{山}顶上有一座小房子。","原文没有说山，前后两句说的都是 lake（湖）。"],
@@ -499,7 +499,7 @@
   l: "狐狸觉得很容易就能抓住鸭妈妈，心里高兴，所以选 pleased（高兴）。",
   r: "pleased 是形容词，放在 was quite（相当）后面，说明主语 he（狐狸）的心情。",
   w: {
-    A: ["adj.","be surprised at… 对……感到惊讶","I was surprised to see a fox near my house.","看到我家附近有一只狐狸，我很{惊讶}。","下一句说的是他觉得很容易抓住她，这是让他高兴的事，没有说他想不到。"],
+    A: ["adj.","be surprised at… 对……感到惊讶","I was surprised to see a fox near my house.","看到我家附近有一只狐狸，我很{惊讶}。","下一句说的是他觉得很容易抓住她，这是让他高兴的事，没有说他觉得意外。"],
     B: ["adj.","be worried about… 为……担心","The mother was worried about her sick child.","这位妈妈很{担心}她生病的孩子。","狐狸觉得很容易就能抓住她，没有什么要担心的。"],
     C: ["adj.","be pleased with… 对……感到满意","My teacher was pleased to see my new picture.","老师看到我的新画，很{高兴}。","觉得很容易就能抓住她，心里高兴，正好对得上。"],
     D: ["adj.","feel embarrassed 感到尴尬","He felt embarrassed when he fell in front of everyone.","他在大家面前摔倒，觉得很{尴尬}。","尴尬是丢脸时的感受，狐狸这时候没有丢脸。"] },
@@ -550,7 +550,7 @@
 "58": {
   z: "松了一口气",
   m: [
-    ["____","看到孩子安全了",11,"had reached the lake","上一句说，它们已经到了湖边。到了湖边就能躲开狐狸，所以鸭妈妈放松下来。","","已经到了湖边"],
+    ["____","看到孩子安全了",11,"had reached the lake","上一句说，小鸭子们已经到了湖边。鸭妈妈让它们快到湖里去，就是为了躲开狐狸。现在它们到了，她就放松下来。","","已经到了湖边"],
     ["11|they","指的是",11,"her ducklings","they（它们）指的是前半句说的 her ducklings（她的小鸭子们）。","它们","她的小鸭子们"] ],
   l: "孩子们已经到了湖边，鸭妈妈不用再紧张，所以选 relaxed（放松，也就是松了一口气）。",
   r: "relaxed 是形容词，放在 felt（感到）后面，说明主语 She（鸭妈妈）的心情。",
@@ -571,7 +571,7 @@
   w: {
     A: ["n.","take a walk 散步；go for a walk 去散步","It was a long walk from the village to the lake.","从村子{步行}到湖边要走很远。","take a walk 是“散步”，walk 不和 deep（深的）搭配。她也已经停下来了。"],
     B: ["n.","take a look at… 看一看……","The boy had a quick look at the map.","男孩快速地{看}了一眼地图。","take a look 是“看一看”，后面要说看什么，这里没有说。"],
-    C: ["n.","take a rest 休息一下","You need a good rest after such a long trip.","走了这么远的路，你需要好好{休息}。","take a rest 是“休息一下”，rest 一般不和 deep（深的）搭配。"],
+    C: ["n.","take a rest 休息一下","You need a good rest after such a long trip.","这么长的旅途之后，你需要好好{休息}。","take a rest 是“休息一下”，rest 一般不和 deep（深的）搭配。"],
     D: ["n.","take a deep breath 深深地吸一口气；out of breath 上气不接下气","He held his breath when the fox walked past him.","狐狸从他身边走过时，他屏住了{呼吸}。","take a deep breath 是固定的说法，和 deep（深的）正好搭配。"] },
   k: "固定搭配：take a deep breath",
   e: "容易错选 C，因为后面说到 tired（累），但 rest 一般不和 deep 搭配，说她累也只是狐狸的想法。" },
@@ -598,16 +598,16 @@
   r: "as soon as 是连词，把两件紧接着的事连在一起。它后面跟的是先发生的事：the fox came nearby（狐狸靠近）。",
   w: {
     A: ["conj.","so that… 以便……，后面说目的","She spoke loudly so that everyone could hear her.","她大声说话，{以便}每个人都能听见。","so that 后面说的是目的。鸭妈妈飞走，不是为了让狐狸靠近。"],
-    B: ["conj.","not… until… 直到……才……","The children waited by the gate until their mother came.","孩子们在大门旁等着，{直到}妈妈来。","until 前后要有一件一直在做的事，可张开翅膀是一下子就做完的。"],
+    B: ["conj.","not… until… 直到……才……","The children waited by the gate until their mother came.","孩子们在大门旁等着，{直到}妈妈来。","用 until 时，另一件事要能一直做下去。张开翅膀是一下子就做完的，对不上。"],
     C: ["conj.","as soon as… 一……就……","I will call you as soon as I get home.","我{一}到家{就}给你打电话。","狐狸一靠近，她就飞了起来，和 quickly（迅速）对得上。"],
     D: ["conj.","unless… 除非……","You will be late unless you leave right now.","{除非}你现在就走，不然你会迟到。","“除非狐狸靠近，鸭妈妈迅速飞走”，意思说不通。"] },
   k: "连词辨析：两件事紧接着发生",
-  e: "容易错选 B，因为“直到狐狸靠近”读着像通顺，但 quickly（迅速）说明两件事是紧接着发生的。" },
+  e: "容易错选 B，因为“直到狐狸靠近”读着好像通顺，但 quickly（迅速）说明两件事是紧接着发生的。" },
 "62": {
   z: "飞",
   m: [
     ["____","用翅膀做的事",15,"spread her wings","本句前面说，她迅速张开翅膀。张开翅膀以后，接着做的就是飞。","","张开翅膀"],
-    ["____","到了哪里",15,"into the air","into the air 是“到空中”。张开翅膀，又到了空中，就是飞起来了。","","天空"],
+    ["____","到了哪里",15,"into the air","into the air 是“到空中”。张开翅膀，又到了空中，就是飞起来了。","","上了天空"],
     ["____","正好相反",7,"can't fly","第 2 段里，狐狸说她飞不起来。这里她飞上了天空，说明狐狸想错了。","","飞不起来"] ],
   l: "张开翅膀，到了空中，这个动作就是飞，所以选 flew（飞）。",
   r: "flew 是谓语动词，和前面的 spread（张开）用 and 连在一起，主语都是 the mother duck。用一般过去时，fly 的过去式不加 ed，要变成 flew。",
@@ -678,7 +678,7 @@
   ask: "括号里给的是形容词 happy（开心的）。要做的事：看上一句发生了什么，再想小女孩是开心，还是不开心。",
   z: "不开心",
   m: [
-    ["So","原因在上一句",4,"she still couldn't make it","So（所以）后面说的是结果。原因是上一句说的：她还是没能成功。make it 在这里是“成功”。没有成功，就不开心。","所以","还是没能成功"],
+    ["So","原因在上一句",4,"still couldn't make it","So（所以）后面说的是结果。原因是上一句说的：她还是没能成功。make it 在这里是“成功”。没有成功，就不开心。","所以","还是没能成功"],
     ["____","放在它后面",5,"looked","looked 是“看起来”。它后面要用形容词，说明小女孩看起来怎么样。","","看起来"] ],
   l: "她没能成功，看起来是不开心的。happy 要变成意思相反的词，所以填 unhappy（不开心）。",
   r: "unhappy 是形容词，放在 looked（看起来）后面，说明主语 the little girl 的样子。happy 前面加 un，意思就变成相反的“不开心的”。",
@@ -756,7 +756,7 @@
   k: "from … to …：从……到……",
   e: "容易填 in 或 through，因为只看了 travel（传），漏看了后面的 to（到），它们都不能和 to 合成“从……到……”。" },
 "75": {
-  ask: "括号里给的是形容词 kind（善良的）。要做的事：看和它并列的另外两个词是什么词，再决定 kind 怎么变。",
+  ask: "括号里给的是形容词 kind（善良的）。要做的事：看句子里和这一空排在一起的 love（爱）、happiness（快乐）是什么词，再决定 kind 怎么变。",
   z: "善意",
   m: [
     ["____","都要用名词",18,"The love","这句话列出了三样东西：爱、善意和快乐。The love（爱）是名词，这一空也要用名词。","","爱"],
@@ -768,7 +768,7 @@
   e: "容易照抄 kind，因为它也能当名词，但那时的意思是“种类”，放在这里说不通。" },
 zw: {
   "sec-1-g0|4|nearly": "近",
-  "sec-1-g0|4|billion": "亿",
+  "sec-1-g0|4|billion": "30 亿",
   "sec-1-g0|4|lose one's home": "失去了家园",
   "sec-1-g0|4|forest fire": "森林大火",
   "sec-1-g0|5|break out": "发生",

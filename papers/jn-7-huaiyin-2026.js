@@ -3935,7 +3935,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 71,
           "stem": "【图片情景：男孩 Jack 正在拉小提琴】\nA: ________________________?\nB: Yes, he can. He plays it very well.",
-          "answer": "Can Jack play the violin",
+          "answer": "Can Jack play the violin?",
           "analysis": "**① 情境**：图中标注名字 Jack 的男孩正在拉小提琴。B 回答：“Yes, he can. He plays it very well.”（是的，他会。他拉得很好。）\n**② 句型**：答语 Yes, he can. 说明问句是情态动词 can 引导的一般疑问句：Can + 主语 + 动词原形 ...?；主语用图中的人名 Jack（也可用 he）；“拉小提琴”是 play the violin，西洋乐器前要加定冠词 the。\n**③ 参考表达**：Can Jack play the violin? / Can he play the violin? / Can Jack play the violin well?\n官方参考答案：Can Jack play the violin?",
           "knowledgePoint": "情景运用 · 情态动词 can 的一般疑问句",
           "handout": {
@@ -3952,12 +3952,64 @@ window.JINAN_PAPERS.push({
             "Can Jack play the violin well",
             "Can he play the violin well",
             "Can the boy play the violin"
-          ]
+          ],
+          "sit": {
+            "en": "Can Jack play the violin?",
+            "zh": "杰克会拉小提琴吗？",
+            "see": "图里有一个男孩在拉小提琴，旁边写着名字 Jack。",
+            "ask": "B 回答 Yes, he can.（是的，他会。）用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 又说 He plays it very well.（他拉得很好。）He（他）指图里的 Jack（杰克），it（它）指小提琴。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会；能”。变成问句时，can 放到最前面。"
+              ],
+              [
+                "Jack",
+                "杰克",
+                "图里写着名字 Jack，所以问的是他。人名首字母要大写。"
+              ],
+              [
+                "play",
+                "拉",
+                "play 后面接乐器，是“演奏”。拉小提琴、弹钢琴都用 play。前面有 can，所以 play 用原形，不加 s。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接这类乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can he play the violin?",
+                "用 he（他）代替 Jack"
+              ],
+              [
+                "Can Jack play the violin well?",
+                "多了 well（好），问他拉得好不好"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Can Jack plays the violin?，can 后面要用动词原形；写成 play violin，漏了 the。",
+            "k": "问会不会做某事：Can + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "well",
+                "adv.",
+                "好（说事情做得好）"
+              ]
+            ]
+          }
         },
         {
           "num": 72,
           "stem": "【图片情景：一盒酸奶】\nA: ________________________?\nB: 5 yuan.",
-          "answer": "How much is a box of yogurt",
+          "answer": "How much is a box of yogurt?",
           "analysis": "**① 情境**：图中是一盒酸奶（盒子上写着“酸奶”）。B 回答：“5 yuan.”（5 元。）\n**② 句型**：答语是价钱，用 How much 询问价格：How much is + 单数名词?（或 How much does ... cost?）；“一盒酸奶”是 a box of yogurt，中心词 box 是单数，be 动词用 is。\n**③ 参考表达**：How much is a box of yogurt? / How much is the yogurt? / How much does the box of yogurt cost?\n官方参考答案：How much is a box of yogurt?",
           "knowledgePoint": "情景运用 · How much 询问价格",
           "handout": {
@@ -3985,12 +4037,73 @@ window.JINAN_PAPERS.push({
             "What is the price of the yogurt",
             "How much is a box of yoghurt",
             "How much is the yoghurt"
-          ]
+          ],
+          "sit": {
+            "en": "How much is a box of yogurt?",
+            "zh": "一盒酸奶多少钱？",
+            "see": "图里是一盒酸奶，盒子上写着“酸奶”。",
+            "ask": "B 回答 5 yuan.（5 元。）说的是价钱，所以 A 问的是“多少钱”，用 How much 开头。\n看图，A 问的东西是一盒酸奶。问现在的价钱，用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "How much 可以单独用来问价钱，是“多少钱”。"
+              ],
+              [
+                "is",
+                "",
+                "问的是 a box（一盒），只有一盒，所以用 is。问句里 is 放在 How much 后面。"
+              ],
+              [
+                "a box of",
+                "一盒",
+                "box 是“盒子”。a box of + 东西，是“一盒……”，of 不能漏。"
+              ],
+              [
+                "yogurt",
+                "酸奶",
+                "yogurt 是“酸奶”。这里把它当作不能一个一个数的东西，所以后面不加 s，用 a box of 来说“一盒”。"
+              ]
+            ],
+            "also": [
+              [
+                "How much is the yogurt?",
+                "不说“一盒”，直接问这个酸奶"
+              ],
+              [
+                "How much does a box of yogurt cost?",
+                "cost 是动词“花费；值（多少钱）”，所以用 does 来帮忙问"
+              ],
+              [
+                "What's the price of a box of yogurt?",
+                "price 是“价格”，用 What（什么）来问"
+              ]
+            ],
+            "e": "不要写成 How many is a box of yogurt? How many 问的是有几个，问价钱要用 How much。也不要漏掉 of，写成 a box yogurt。",
+            "k": "问价钱：How much is + 一样东西?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "a box of",
+                "phr.",
+                "一盒……"
+              ],
+              [
+                "yogurt",
+                "n.",
+                "酸奶"
+              ]
+            ]
+          }
         },
         {
           "num": 73,
           "stem": "【图片情景：三栋建筑从左到右依次为：餐厅、教学楼、体育馆】\nA: Excuse me, where is the classroom building?\nB: ________________________.",
-          "answer": "It's between the dining hall and the sports hall",
+          "answer": "It's between the dining hall and the sports hall.",
           "analysis": "**① 情境**：图中三栋楼从左到右依次是餐厅、教学楼、体育馆。A 问：“Excuse me, where is the classroom building?”（打扰一下，教学楼在哪里？）\n**② 句型**：问地点，用“It's + 介词短语”回答，一般现在时；教学楼夹在餐厅和体育馆中间，用 between ... and ...（在……和……之间）；餐厅是 dining hall，体育馆是 sports hall 或 gym，前面都要加 the。\n**③ 参考表达**：It's between the dining hall and the sports hall. / It is between the dining hall and the gym. / The classroom building is between the dining hall and the sports hall.\n官方参考答案：It's / It is between the dining hall and the sports hall (the gym).",
           "knowledgePoint": "情景运用 · between ... and ... 表示方位",
           "handout": {
@@ -4027,12 +4140,78 @@ window.JINAN_PAPERS.push({
             "The classroom building is between the sports hall and the canteen",
             "The classroom building is between the canteen and the gym",
             "The classroom building is between the gym and the canteen"
-          ]
+          ],
+          "sit": {
+            "en": "It's between the dining hall and the sports hall.",
+            "zh": "它在餐厅和体育馆之间。",
+            "see": "图里的楼从左到右写着“餐厅”“教学楼”“体育馆”，教学楼在中间。",
+            "ask": "A 问 where is the classroom building?（教学楼在哪里？）where（哪里）问的是位置，所以 B 要说教学楼在什么地方。\n看图，教学楼的左边是餐厅，右边是体育馆，所以它在这两座楼之间。\nA 用了 is，所以 B 也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 the classroom building（教学楼）。这里的 is 是“在”的意思。"
+              ],
+              [
+                "between",
+                "之间",
+                "between 是“在……之间”，说在两个东西的中间。后面分别说出两个东西时，用 and 连起来：between … and …。"
+              ],
+              [
+                "the dining hall",
+                "餐厅",
+                "dining 是“用餐”，hall 是“大厅”，合起来是“餐厅”。前面要加 the。"
+              ],
+              [
+                "and",
+                "和",
+                "between A and B 是“在 A 和 B 之间”，中间用 and（和）连起来。"
+              ],
+              [
+                "the sports hall",
+                "体育馆",
+                "sports 是“体育运动的”，sports hall 是“体育馆”。sports 后面的 s 不能漏，前面也要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It's between the dining hall and the gym.",
+                "gym 也是“体育馆”"
+              ],
+              [
+                "It's between the canteen and the sports hall.",
+                "canteen 是“食堂”，也可以指图里的餐厅"
+              ],
+              [
+                "It's between the sports hall and the dining hall.",
+                "两座楼的先后换一下，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：把 and 写成 with 或 to，between 后面的两个东西要用 and 连起来；漏掉楼名前面的 the，两座楼前面都要加。",
+            "k": "说在两者之间：It's between the + 地点 + and the + 地点.",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "dining hall",
+                "phr.",
+                "餐厅"
+              ],
+              [
+                "sports hall",
+                "phr.",
+                "体育馆"
+              ]
+            ]
+          }
         },
         {
           "num": 74,
           "stem": "【图片情景：男孩 Bob 正在床上睡觉】\nA: ________________________?\nB: Around 10:00 p.m.",
-          "answer": "What time does Bob go to bed",
+          "answer": "What time does Bob go to bed?",
           "analysis": "**① 情境**：图中标注名字 Bob 的男孩正在床上睡觉。B 回答：“Around 10:00 p.m.”（大约晚上 10 点。）\n**② 句型**：答语是具体钟点，用 What time（或 When）提问；问的是 Bob 平时的作息，用一般现在时；主语 Bob 是第三人称单数，借助助动词 does，后面的动词用原形：What time does Bob go to bed?“上床睡觉”是 go to bed。\n**③ 参考表达**：What time does Bob go to bed? / When does Bob usually go to bed? / What time does he go to bed?\n官方参考答案：What time does Bob go to bed?",
           "knowledgePoint": "情景运用 · What time 询问时间（三单助动词 does）",
           "handout": {
@@ -4056,12 +4235,73 @@ window.JINAN_PAPERS.push({
             "When does Bob go to sleep",
             "What time did Bob go to bed last night",
             "When did Bob go to bed last night"
-          ]
+          ],
+          "sit": {
+            "en": "What time does Bob go to bed?",
+            "zh": "鲍勃几点上床睡觉？",
+            "see": "图里有一个男孩闭着眼睛躺在床上睡觉，旁边写着名字 Bob。",
+            "ask": "B 回答 Around 10:00 p.m.（晚上 10 点左右。）说的是几点钟，所以 A 用 What time（几点）来问。\n看图，鲍勃在床上睡觉，所以 A 问的是他几点上床睡觉。\nB 没有说是哪一天，就当作平时的习惯来问，用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "What time",
+                "几点",
+                "What time 是“几点”，问具体的钟点，放在句子最前面。"
+              ],
+              [
+                "does",
+                "",
+                "go 是动词，变成问句要请 do 来帮忙。主语 Bob（鲍勃）只有一个人，所以用 does，放在 Bob 前面。"
+              ],
+              [
+                "Bob",
+                "鲍勃",
+                "图里写着名字 Bob，所以问的是他。人名首字母要大写。"
+              ],
+              [
+                "go to bed",
+                "上床睡觉",
+                "go to bed 是一个整体，意思是“上床睡觉”，bed 前面不加 the。前面有 does，所以 go 用原形，不写 goes。"
+              ]
+            ],
+            "also": [
+              [
+                "When does Bob go to bed?",
+                "When 是“什么时候”，也可以用来问时间"
+              ],
+              [
+                "What time does Bob usually go to bed?",
+                "多了 usually（通常）"
+              ],
+              [
+                "What time did Bob go to bed last night?",
+                "问的是昨天晚上（last night），所以 does 换成 did"
+              ]
+            ],
+            "e": "常见的错有两个：写成 does Bob goes to bed，does 后面要用原形 go；写成 go to the bed，加了 the 就变成“走到那张床那里”。",
+            "k": "问几点做某事：What time does + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "go to bed",
+                "phr.",
+                "上床睡觉"
+              ],
+              [
+                "what time",
+                "phr.",
+                "几点"
+              ],
+              [
+                "around",
+                "adv.",
+                "大约；……左右"
+              ]
+            ]
+          }
         },
         {
           "num": 75,
           "stem": "【图片情景：一位穿白大褂、正在看显微镜的科学家】\nA: What do you want to be in the future?\nB: ________________________.",
-          "answer": "I want to be a scientist",
+          "answer": "I want to be a scientist.",
           "analysis": "**① 情境**：图中一位穿白大褂的人在实验室里用显微镜做研究，是一名科学家。A 问：“What do you want to be in the future?”（你将来想做什么？）\n**② 句型**：问什么答什么：What do you want to be? → I want to be + a / an + 职业；scientist（科学家）以辅音音素开头，用 a。\n**③ 参考表达**：I want to be a scientist. / I want to be a scientist in the future. / I'd like to be a scientist.\n官方参考答案：I want to be a scientist.",
           "knowledgePoint": "情景运用 · want to be + 职业",
           "handout": {
@@ -4083,7 +4323,68 @@ window.JINAN_PAPERS.push({
             "I'm going to be a scientist",
             "I am going to be a scientist",
             "I want to be a scientist when I grow up"
-          ]
+          ],
+          "sit": {
+            "en": "I want to be a scientist.",
+            "zh": "我想成为一名科学家。",
+            "see": "图里有一个穿白大褂的人在看显微镜，桌上有许多试管，他是一名科学家。",
+            "ask": "A 问 What do you want to be in the future?（你将来想做什么？）问的是将来的职业。看图，B 要说自己想成为科学家。\nA 用了 do you want to be，说的是现在的想法，所以 B 用一般现在时（说现在或平时的情况），写 I want to be。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "want to",
+                "想",
+                "want 是“想要”。want to + 动词原形，是“想做某事”，to 不能漏。"
+              ],
+              [
+                "be",
+                "成为",
+                "be 是 am、is、are 的原形。to 后面要用原形，所以写 be。want to be 合起来是“想成为”。"
+              ],
+              [
+                "a scientist",
+                "一名科学家",
+                "scientist 是“科学家”。说一个人的职业，前面要加 a 或 an。scientist 开头读的不是元音（元音是 a、e、i 这类音），所以用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I'd like to be a scientist.",
+                "I'd like to 是 I would like to 的缩写，也是“我想”，说得更客气"
+              ],
+              [
+                "I want to become a scientist.",
+                "become 是“变成；成为”"
+              ],
+              [
+                "I want to be a scientist in the future.",
+                "多了 in the future（将来）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 be，写成 I want to a scientist；漏掉 a，写成 I want to be scientist。",
+            "k": "说想做什么职业：I want to be a / an + 职业.",
+            "w": [
+              [
+                "scientist",
+                "n.",
+                "科学家"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ],
+              [
+                "in the future",
+                "phr.",
+                "将来"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

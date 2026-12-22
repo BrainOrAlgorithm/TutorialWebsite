@@ -4370,7 +4370,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 78,
           "stem": "【图片情景：一个男孩正在敲架子鼓】\n— ________________________?\n— Yes, he can.",
-          "answer": "Can he play the drums",
+          "answer": "Can he play the drums?",
           "analysis": "**① 情境**：图中一个男孩正在敲架子鼓。答语“Yes, he can.”（是的，他会。）\n**② 句型**：答语 Yes, he can. 说明问句是以 Can 开头的一般疑问句，主语为 he：Can he + 动词原形 …?“打鼓”是 play the drums（演奏乐器时乐器前加 the；架子鼓由多面鼓组成，用复数 drums）。\n**③ 参考表达**：Can he play the drums? / Can the boy play the drums?\n官方参考答案：Can he play the drums?",
           "knowledgePoint": "情境运用 · Can 一般疑问句（play the drums）",
           "handout": {
@@ -4434,7 +4434,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 79,
           "stem": "【图片情景：女孩 Lisa 端着插着蜡烛的生日蛋糕】\n— ________________________?\n— She is twelve years old.",
-          "answer": "How old is Lisa",
+          "answer": "How old is Lisa?",
           "analysis": "**① 情境**：图中名叫 Lisa 的女孩端着插着蜡烛的生日蛋糕。答语“She is twelve years old.”（她 12 岁了。）\n**② 句型**：答语说的是年龄，问年龄用“How old + be + 主语?”；主语是 Lisa（第三人称单数），be 动词用 is，一般现在时。\n**③ 参考表达**：How old is Lisa? / How old is she? / How old is the girl?\n官方参考答案：How old is Lisa?",
           "knowledgePoint": "情境运用 · How old 问年龄",
           "handout": {

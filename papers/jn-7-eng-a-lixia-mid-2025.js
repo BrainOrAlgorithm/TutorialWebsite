@@ -1191,7 +1191,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "“I’m the most important animal here. If I don’t crow, the farm will close!” he says loudly.",
-          "zh": "“我是这里最重要的动物。要是我不打鸣，农场就得关门！”他大声说。",
+          "zh": "“我是这里最重要的动物。要是我不打鸣，农场就会关门！”他大声说。",
           "words": [
             {
               "w": "important",
@@ -1230,7 +1230,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When he jumps onto the high field, the sun is already in the sky.",
-          "zh": "当他跳上那块高地时，太阳已经挂在天上了。",
+          "zh": "当他跳上那块高高的场地时，太阳已经挂在天上了。",
           "words": [
             {
               "w": "already",
@@ -2381,7 +2381,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Students aged 6 to 16 spend about two days a week learning outside.",
-          "zh": "6 到 16 岁的学生每周大约有两天在户外学习。",
+          "zh": "6 到 16 岁的学生每周大约有两天在校外学习。",
           "words": [
             {
               "w": "aged",
@@ -3566,7 +3566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sally: Wow! It’s big! [[27|We have only twenty.]]",
-          "zh": "Sally：哇！真是个大班！我们班只有二十个人。",
+          "zh": "Sally：哇！真是个大班！我们只有二十个人。",
           "words": [
             {
               "w": "only",
@@ -3607,7 +3607,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Flora: That’s good. [[28|Do you have new friends?]]",
-          "zh": "Flora：那挺好的。你交到新朋友了吗？",
+          "zh": "Flora：那挺好的。你有新朋友了吗？",
           "words": [
             {
               "w": "That's good.",
@@ -3619,7 +3619,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sally: Of course. Her name is Zoe. We love playing ping-pong together. What about you?",
-          "zh": "Sally：当然啦。她叫 Zoe。我们都喜欢一起打乒乓球。你呢？",
+          "zh": "Sally：当然啦。她叫 Zoe。我们很喜欢一起打乒乓球。你呢？",
           "words": [
             {
               "w": "of course",
@@ -3692,7 +3692,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sally: Cool! Let’s meet up this weekend and talk more!",
-          "zh": "Sally：太酷了！我们这周末见个面，好好聊聊吧！",
+          "zh": "Sally：太酷了！我们这周末见个面，再多聊聊吧！",
           "words": [
             {
               "w": "meet up",
@@ -3796,7 +3796,7 @@ window.JINAN_PAPERS.push({
               "forty-five num. 四十五"
             ]
           },
-          "stemZh": "第 27 空：Sally：哇！真大！______",
+          "stemZh": "第 27 空：Sally：哇！真是个大班！______",
           "optionsZh": {
             "A": "我是一名好老师。",
             "B": "她喜欢骑自行车。",
@@ -4228,7 +4228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "On their [[39|last]] night together, the two friends talk.",
-          "zh": "在一起度过的最后一个晚上，两个好朋友聊起了天。",
+          "zh": "在一起度过的最后一个晚上，两个朋友聊起了天。",
           "words": [
             {
               "w": "last",
@@ -4310,7 +4310,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "[[43|When]] I am sad or have a problem, you’re there to help me.",
-          "zh": "每当我难过或者遇到困难的时候，你总会在我身边帮助我。",
+          "zh": "每当我难过或者遇到困难的时候，你都会在我身边帮助我。",
           "words": [
             {
               "w": "problem",
@@ -4548,7 +4548,7 @@ window.JINAN_PAPERS.push({
               "Chinese adj. 中国的"
             ]
           },
-          "stemZh": "第 33 空：中国女孩 Sun Mei 看到了 Sarah，便朝______走了过去。",
+          "stemZh": "第 33 空：中国女孩孙梅看到了 Sarah，便朝______走了过去。",
           "optionsZh": {
             "A": "我（宾格）",
             "B": "她（宾格）；她的",
@@ -4758,7 +4758,7 @@ window.JINAN_PAPERS.push({
               "dream n. 梦想"
             ]
           },
-          "stemZh": "第 38 空：晚上，她们常常______好几个小时，谈论各自的生活和梦想。",
+          "stemZh": "第 38 空：晚上，她们常常就各自的生活和梦想______好几个小时。",
           "optionsZh": {
             "A": "交谈；谈话",
             "B": "笑；大笑",
@@ -4800,7 +4800,7 @@ window.JINAN_PAPERS.push({
               "the next morning 第二天早上"
             ]
           },
-          "stemZh": "第 39 空：在一起度过的______一个晚上，两个好朋友聊起了天。",
+          "stemZh": "第 39 空：在一起度过的______晚上，两个朋友聊起了天。",
           "optionsZh": {
             "A": "第一",
             "B": "第二",
@@ -4846,7 +4846,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "……的",
             "B": "在（某处、某时）",
-            "C": "为了；因为（thank you for 因……而感谢）",
+            "C": "为了；因为",
             "D": "在……上"
           }
         },
@@ -4926,7 +4926,7 @@ window.JINAN_PAPERS.push({
               "cousin n. 堂（表）兄弟姐妹"
             ]
           },
-          "stemZh": "第 42 空：“能成为你的______，我真是太幸运了！”Sun Mei 说。",
+          "stemZh": "第 42 空：“能成为你的______，我真是太幸运了！”孙梅说。",
           "optionsZh": {
             "A": "姐妹；姐姐；妹妹",
             "B": "同学",
@@ -5152,7 +5152,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many people want [[47|to buy]] the beautiful house, so the price (价格) goes up day by day.",
-          "zh": "很多人都想买这所漂亮的房子，所以房价一天天往上涨。",
+          "zh": "很多人都想买这所漂亮的房子，所以价格一天天往上涨。",
           "words": [
             {
               "w": "want to do sth",
@@ -5179,7 +5179,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The old man plants some flowers in the garden and [[48|drinks]] tea in the living room as usual.",
-          "zh": "老人像往常一样在花园里种种花，在客厅里喝喝茶。",
+          "zh": "老人像往常一样在花园里种些花，在客厅里喝喝茶。",
           "words": [
             {
               "w": "plant",
@@ -5438,7 +5438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "They often read [[55|books]], drink tea, and work in the garden.",
-          "zh": "他们常常一起看书、喝茶，在花园里干活。",
+          "zh": "他们常常看书、喝茶，在花园里干活。",
           "words": [
             {
               "w": "work in the garden",
@@ -5450,7 +5450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "And the old man doesn’t feel lonely anymore.",
-          "zh": "老人再也不感到孤独了。",
+          "zh": "而且老人再也不感到孤独了。",
           "words": [
             {
               "w": "lonely",
@@ -5484,7 +5484,8 @@ window.JINAN_PAPERS.push({
               "sell v. 卖",
               "old people's home 养老院"
             ]
-          }
+          },
+          "stemZh": "第 46 空：因为年纪大了，他需要卖掉______ (he) 房子，住进养老院。"
         },
         {
           "id": "47",
@@ -5504,7 +5505,8 @@ window.JINAN_PAPERS.push({
               "price n. 价格",
               "go up 上涨"
             ]
-          }
+          },
+          "stemZh": "第 47 空：很多人都想______ (buy) 这所漂亮的房子，所以价格一天天往上涨。"
         },
         {
           "id": "48",
@@ -5524,7 +5526,8 @@ window.JINAN_PAPERS.push({
               "as usual 像往常一样",
               "living room 客厅"
             ]
-          }
+          },
+          "stemZh": "第 48 空：老人像往常一样在花园里种些花，在客厅里______ (drink) 茶。"
         },
         {
           "id": "49",
@@ -5544,7 +5547,8 @@ window.JINAN_PAPERS.push({
               "young adj. 年轻的",
               "come to sb 来找某人"
             ]
-          }
+          },
+          "stemZh": "第 49 空：有一天，______年轻人来找他。"
         },
         {
           "id": "50",
@@ -5564,7 +5568,8 @@ window.JINAN_PAPERS.push({
               "only adv. 只",
               "I'd like to … 我想……"
             ]
-          }
+          },
+          "stemZh": "第 50 空：我想买下它。______我只有两万元。"
         },
         {
           "id": "51",
@@ -5584,7 +5589,8 @@ window.JINAN_PAPERS.push({
               "live in 住在……",
               "plant v. 种植"
             ]
-          }
+          },
+          "stemZh": "第 51 空：但如果您把房子卖给我，您可以______ (live) 在这所房子里，在花园里种花……"
         },
         {
           "id": "52",
@@ -5604,7 +5610,8 @@ window.JINAN_PAPERS.push({
               "have tea 喝茶",
               "together adv. 一起"
             ]
-          }
+          },
+          "stemZh": "第 52 空：……在花园里种花，还可以______我喝茶。"
         },
         {
           "id": "53",
@@ -5624,7 +5631,8 @@ window.JINAN_PAPERS.push({
               "well adv. 好地",
               "make sb happy 使某人开心"
             ]
-          }
+          },
+          "stemZh": "第 53 空：我会______ (good) 照顾您，让您开开心心的。"
         },
         {
           "id": "54",
@@ -5644,7 +5652,8 @@ window.JINAN_PAPERS.push({
               "become v. 成为",
               "love n. 爱"
             ]
-          }
+          },
+          "stemZh": "第 54 空：因为我认为，一所房子里______ (be) 爱，才会成为一个家。"
         },
         {
           "id": "55",
@@ -5664,7 +5673,8 @@ window.JINAN_PAPERS.push({
               "drink tea 喝茶",
               "work in the garden 在花园里干活"
             ]
-          }
+          },
+          "stemZh": "第 55 空：他们常常看______ (book)、喝茶，在花园里干活。"
         }
       ],
       "handout": {
@@ -6321,7 +6331,7 @@ window.JINAN_PAPERS.push({
             "zh": "我想要做某事",
             "note": "I'd = I would；比 I want to 更礼貌",
             "inEssay": "I'd like to be your friend",
-            "inEssayZh": "我很想和你做朋友"
+            "inEssayZh": "我想和你做朋友"
           },
           {
             "w": "12-year-old",
@@ -6426,13 +6436,13 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "给某人写信",
             "inEssay": "Please write to me.",
-            "inEssayZh": "请给我回信吧。"
+            "inEssayZh": "请给我写信吧。"
           }
         ],
         "keySentences": [
           {
             "en": "I saw your post on the forum, and I'd like to be your friend.",
-            "zh": "我在论坛上看到了你的帖子，我很想和你做朋友。",
+            "zh": "我在论坛上看到了你的帖子，我想和你做朋友。",
             "pattern": "I saw your …, and I'd like to …",
             "note": "回帖、回信的万能开头：先说看到了什么，再说想做什么。迁移：I saw your e-mail, and I'd like to tell you about my school."
           },
@@ -6474,7 +6484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I saw your post on the forum, and I'd like to be your friend.",
-          "zh": "我在论坛上看到了你的帖子，我很想和你做朋友。",
+          "zh": "我在论坛上看到了你的帖子，我想和你做朋友。",
           "words": [
             {
               "w": "post",
@@ -6665,7 +6675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Please write to me.",
-          "zh": "请给我回信吧。",
+          "zh": "请给我写信吧。",
           "words": [
             {
               "w": "write to sb.",

@@ -138,8 +138,8 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "细节理解 · 费用计算（套票 + 餐饮）",
-          "analysis": "**① 读题**：细节计算题。题干有两个条件：Linda 一家要玩“所有活动”（all the activities），还要“吃东西”（food），问一共要花多少钱 → 找 Price 一行。\n**② 定位**：“Price: $8 for a family to enjoy all the activities; $16 for food for one family”（价格：每个家庭 8 美元即可畅玩所有活动；每个家庭的餐饮费为 16 美元）。\n**③ 推理**：一家人玩所有活动按家庭价 $8 计算，不需要把各单项价格相加；餐饮按家庭价 $16 计算。$8 + $16 = $24 = 选项 C。\n**④ 排除**：A 项 $8 只算了活动费，漏了餐饮费；B 项 $16 只算了餐饮费，漏了活动费；D 项 $28 与海报给出的价格对不上。还要注意：如果把单项价格逐个相加（2 + 2 + 4 + 1 + 2 = 11），就忽略了海报中“$8 for a family to enjoy all the activities”这一家庭价。\n**结论**：活动 $8 + 餐饮 $16 = $24。官方答案：C。",
+          "knowledgePoint": "细节理解 · 费用计算（活动 + 食物）",
+          "analysis": "**① 读题**：细节计算题。题干有两个条件：Linda 一家要玩“所有活动”（all the activities），还要“吃东西”（food），问一共要花多少钱 → 找 Price 一行。\n**② 定位**：“Price: $8 for a family to enjoy all the activities; $16 for food for one family”（价格：每个家庭 8 澳元即可畅玩所有活动；每个家庭的食物费用为 16 澳元）。\n**③ 推理**：一家人玩所有活动按家庭价 $8 计算，不需要把各单项价格相加；餐饮按家庭价 $16 计算。$8 + $16 = $24 = 选项 C。\n**④ 排除**：A 项 $8 只算了活动费，漏了餐饮费；B 项 $16 只算了餐饮费，漏了活动费；D 项 $28 与海报给出的价格对不上。还要注意：如果把单项价格逐个相加（2 + 2 + 4 + 1 + 2 = 11），就忽略了海报中“$8 for a family to enjoy all the activities”这一家庭价。\n**结论**：活动 $8 + 餐饮 $16 = $24。官方答案：C。",
           "handout": {
             "core": "all the activities → $8；food for one family → $16；合计 $24。",
             "trap": "不要把各单项价格相加，海报已给出全家畅玩所有活动的价格 $8。",
@@ -4957,7 +4957,59 @@ window.JINAN_PAPERS.push({
               "What class are you in? 你在哪个班？"
             ]
           },
-          "stemZh": "A: 你在哪个班？\nB: ______。"
+          "stemZh": "A: 你在哪个班？\nB: ______。",
+          "sit": {
+            "en": "I'm in Class 3, Grade 7.",
+            "zh": "我在七年级 3 班。",
+            "see": "图里的教室门口有一块牌子，上面写着“七年级3班”。",
+            "ask": "A 问 What class are you in?（你在哪个班？）B 要说自己在哪个班，看牌子可以知道是七年级 3 班。\nA 用了 are，问的是现在的情况，所以 B 用一般现在时（说现在或平时的情况），写 I'm。",
+            "parts": [
+              [
+                "I'm",
+                "我",
+                "I'm 是 I am 的缩写。A 问 you（你），B 说自己，用 I（我），I 后面用 am。"
+              ],
+              [
+                "in",
+                "在",
+                "in 是“在……里面”，在某个班里就用 in。A 的问句最后也有 in。"
+              ],
+              [
+                "Class 3,",
+                "3 班",
+                "class 是“班级”。英文先说班，再说年级，和中文的顺序相反。后面跟着数字，所以 Class 首字母大写。"
+              ],
+              [
+                "Grade 7",
+                "七年级",
+                "grade 是“年级”。后面跟着数字，所以 Grade 首字母大写。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm in Class Three, Grade Seven.",
+                "数字写成单词也可以，这时 Three 和 Seven 首字母也大写"
+              ],
+              [
+                "We're in Class 3, Grade 7.",
+                "you 也可以是“你们”，所以可以用 We（我们）回答"
+              ]
+            ],
+            "e": "常见的错有两个：照着中文的顺序写成 Grade 7, Class 3，课本上的写法是先写班，再写年级；漏掉 in，写成 I'm Class 3，意思变成了“我是 3 班”。",
+            "k": "说自己在哪个班：I'm in Class + 数字, Grade + 数字.",
+            "w": [
+              [
+                "class",
+                "n.",
+                "班级"
+              ],
+              [
+                "grade",
+                "n.",
+                "年级"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4977,7 +5029,10 @@ window.JINAN_PAPERS.push({
             "He plays Chinese chess.",
             "He usually plays chess with his grandfather.",
             "He usually plays chess with his grandpa.",
-            "He usually plays chess."
+            "He usually plays chess.",
+            "He usually plays Chinese chess with his grandfather on weekends.",
+            "He usually plays Chinese chess with his grandpa on weekends.",
+            "He usually plays Chinese chess on weekends."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般现在时三单（play Chinese chess）",
@@ -4991,7 +5046,73 @@ window.JINAN_PAPERS.push({
               "grandfather n. 爷爷"
             ]
           },
-          "stemZh": "A: Tom 周末通常做什么？\nB: ______。"
+          "stemZh": "A: Tom 周末通常做什么？\nB: ______。",
+          "sit": {
+            "en": "He usually plays Chinese chess with his grandfather.",
+            "zh": "他通常和他爷爷一起下中国象棋。",
+            "see": "图里一位老人和一个男孩面对面坐着，中间放着棋盘，两个人在下棋。",
+            "ask": "A 问 What does Tom usually do on weekends?（汤姆周末通常做什么？）问的是汤姆，图里的男孩就是他。和他下棋的老人，看年纪是他爷爷。两个人下的是中国象棋。\nA 用了 does 和 usually（通常），问的是平时常做的事，所以 B 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 plays 前面。"
+              ],
+              [
+                "plays",
+                "下",
+                "play 后面接棋类，是“下（棋）”。主语 He 只有一个人，所以动词后面要加 s，写成 plays。"
+              ],
+              [
+                "Chinese chess",
+                "中国象棋",
+                "chess 是“棋”，Chinese chess 是“中国象棋”。play 后面接棋类时，中间不加 the。Chinese 首字母要大写。"
+              ],
+              [
+                "with his grandfather",
+                "和他爷爷一起",
+                "with 是“和……一起”。his 是“他的”，grandfather 是“爷爷”。英文把“和谁一起”放在后面说。"
+              ]
+            ],
+            "also": [
+              [
+                "He usually plays Chinese chess with his grandpa.",
+                "grandpa 也是“爷爷”，平时说话更常用"
+              ],
+              [
+                "He usually plays Chinese chess.",
+                "只说下象棋，不说和谁一起"
+              ],
+              [
+                "Tom usually plays Chinese chess with his grandfather.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He usually play，忘了给 play 加 s；写成 play the Chinese chess，棋类前面不加 the。",
+            "k": "说一个人通常做什么：He / She + usually + 动词加 s …",
+            "w": [
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ],
+              [
+                "play Chinese chess",
+                "phr.",
+                "下中国象棋"
+              ],
+              [
+                "on weekends",
+                "phr.",
+                "在周末"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5016,7 +5137,59 @@ window.JINAN_PAPERS.push({
               "all kinds of 各种各样的"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，有。我们在里面放了各种各样的书。"
+          "stemZh": "A: ______？\nB: 是的，有。我们在里面放了各种各样的书。",
+          "sit": {
+            "en": "Is there a bookcase in your classroom?",
+            "zh": "你们教室里有书柜吗？",
+            "see": "图里是一间教室，有黑板和课桌。黑板右边有一个书柜，里面放着书。",
+            "ask": "B 回答 Yes, there is.（是的，有。）说明 A 是用 Is there 开头来问的，问的是“有没有”。\nB 又说 We have all kinds of books in it.（我们在里面放了各种各样的书。）it（它）指放书的东西，看图是教室里的书柜。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“（某处）有……”。变成问句时，is 放到 there 前面。书柜只有一个，所以用 is，和 B 的 there is 对得上。"
+              ],
+              [
+                "a bookcase",
+                "书柜",
+                "book 是“书”，case 是“箱子；盒子”，合起来是“书柜”。这里说一个书柜，前面加 a。"
+              ],
+              [
+                "in your classroom",
+                "你们教室里",
+                "in 是“在……里”，classroom 是“教室”。B 说 We（我们），所以 A 问“你们的”，用 your。"
+              ]
+            ],
+            "also": [
+              [
+                "Is there a bookshelf in your classroom?",
+                "bookshelf 是“书架”"
+              ],
+              [
+                "Is there a bookcase in the classroom?",
+                "把 your（你们的）换成 the，指图里的这间教室"
+              ]
+            ],
+            "e": "不要写成 Do you have a bookcase in your classroom? 用 Do 问，要用 Yes, we do 来答，和 B 的 Yes, there is 对不上。也不要漏掉 bookcase 前面的 a。",
+            "k": "问某处有没有：Is there a + 东西 + in + 地点?",
+            "w": [
+              [
+                "bookcase",
+                "n.",
+                "书柜"
+              ],
+              [
+                "classroom",
+                "n.",
+                "教室"
+              ],
+              [
+                "all kinds of",
+                "phr.",
+                "各种各样的"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5050,7 +5223,59 @@ window.JINAN_PAPERS.push({
               "Excuse me. 打扰一下。"
             ]
           },
-          "stemZh": "A: 打扰一下，______？\nB: 它在艺术楼后面。"
+          "stemZh": "A: 打扰一下，______？\nB: 它在艺术楼后面。",
+          "sit": {
+            "en": "where is the gym?",
+            "zh": "体育馆在哪里？",
+            "see": "图里有两座楼，后面那座写着“体育馆”。",
+            "ask": "A 先说 Excuse me（打扰一下），这是向别人打听事情时说的客气话。\nB 回答 It's behind the art building.（它在艺术楼后面。）说的是位置，所以 A 用 where（哪里）来问。\nIt（它）指 A 要找的地方，看图是体育馆。",
+            "parts": [
+              [
+                "where",
+                "哪里",
+                "where 是“哪里”，问位置。前面有 Excuse me 和逗号，这里不是句子的开头，所以首字母小写。"
+              ],
+              [
+                "is",
+                "在",
+                "is 在这里是“在”的意思。体育馆只有一个，用 is。问句里 is 要放在 the gym 前面。"
+              ],
+              [
+                "the gym",
+                "体育馆",
+                "gym 是“体育馆”。A 要找的是学校里的那座体育馆，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "where is the gymnasium?",
+                "gymnasium 是 gym 的完整写法"
+              ],
+              [
+                "where is the sports hall?",
+                "sports hall 也是“体育馆”"
+              ]
+            ],
+            "e": "常见的错有两个：把 where 写成大写的 Where，前面是逗号，句子还没有结束；写成 where the gym is，直接用 where 来问时，is 要放在 the gym 前面。",
+            "k": "问地方在哪里：Excuse me, where is + 地点?",
+            "w": [
+              [
+                "gym",
+                "n.",
+                "体育馆"
+              ],
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "excuse me",
+                "phr.",
+                "打扰一下；请问"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5081,7 +5306,63 @@ window.JINAN_PAPERS.push({
               "every day 每天"
             ]
           },
-          "stemZh": "A: 你们每天早上做什么？\nB: ______。"
+          "stemZh": "A: 你们每天早上做什么？\nB: ______。",
+          "sit": {
+            "en": "We do exercises in the morning every day.",
+            "zh": "我们每天早上做体操。",
+            "see": "图的左上角写着“做体操”，许多学生在楼前一起做操。",
+            "ask": "A 问 What do you do in the morning every day?（你们每天早上做什么？）看图可以知道，学生们在做体操。\nA 用了 do 和 every day（每天），问的是平时常做的事，所以 B 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "图里是许多学生，所以用 We（我们）回答。you 也可以是“你”，写 I（我）也对。"
+              ],
+              [
+                "do exercises",
+                "做体操",
+                "do 是“做”，主语是 We，用原形 do。exercise 指“体操”时要加 s，do exercises 是“做体操”。"
+              ],
+              [
+                "in the morning",
+                "早上",
+                "in the morning 是“在早上”，三个词是一个整体，中间的 the 不能漏。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every 是“每一”，day 是“天”。两个词要分开写。"
+              ]
+            ],
+            "also": [
+              [
+                "We do exercises every morning.",
+                "every morning 是“每天早上”，前面不加 in"
+              ],
+              [
+                "We do morning exercises every day.",
+                "morning exercises 是“早操”"
+              ],
+              [
+                "I do exercises in the morning every day.",
+                "只说自己，用 I（我）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 We are doing exercises，这是说正在做，A 问的是每天都做的事；把 every day 连写成 everyday，连起来是“日常的”，意思不同。",
+            "k": "说每天早上做什么：We / I + 动词原形 + in the morning every day",
+            "w": [
+              [
+                "do exercises",
+                "phr.",
+                "做体操"
+              ],
+              [
+                "every day",
+                "phr.",
+                "每天"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

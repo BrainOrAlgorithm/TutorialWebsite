@@ -1677,7 +1677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Now, Leo and I are in the classroom.",
-          "zh": "现在，Leo 和我来到了教室。",
+          "zh": "现在，Leo 和我在教室里。",
           "words": []
         },
         {
@@ -2075,7 +2075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.",
-          "zh": "曾祖父母、祖父母和外祖父母、姑姑和姨妈、叔叔和舅舅，还有堂（表）兄弟姐妹，也都是我的家庭成员。",
+          "zh": "曾祖父母、祖父母和外祖父母、姑姑和姨妈、叔叔、伯伯和舅舅，还有堂（表）兄弟姐妹，也都是我的家庭成员。",
           "words": [
             {
               "w": "grandparent",
@@ -2178,7 +2178,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "both",
-              "pos": "adv.",
+              "pos": "pron.",
               "zh": "两者都"
             },
             {
@@ -2203,7 +2203,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Great-grandparents are the parents of their grandparents.",
-          "zh": "曾祖父母就是他们的祖父母的父母。",
+          "zh": "曾祖父母（包括曾外祖父母）就是他们的祖父母和外祖父母的父母。",
           "words": []
         },
         {
@@ -2279,7 +2279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My aunt's and uncles' sons or daughters are my cousins.",
-          "zh": "我姨妈和舅舅、叔叔们的儿子或女儿是我的表（堂）兄弟姐妹。",
+          "zh": "我姨妈和舅舅、叔叔、伯伯的儿子或女儿是我的表（堂）兄弟姐妹。",
           "words": [
             {
               "w": "son",
@@ -2518,7 +2518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It was purple or yellow.",
-          "zh": "它是紫色或黄色的。",
+          "zh": "它当时是紫色或黄色的。",
           "words": [
             {
               "w": "purple",
@@ -2662,7 +2662,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "24. Before 1700, people planted it to make gardens beautiful.",
-          "zh": "24. 1700 年以前，人们种它是为了让花园更漂亮。",
+          "zh": "24. 1700 年以前，人们种它是为了让花园变漂亮。",
           "words": [
             {
               "w": "garden",
@@ -2916,7 +2916,7 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的"
             ]
           },
-          "stemZh": "1700 年以前，人们种它是为了让花园更漂亮。有人认为吃它很危险。但现在大多数人认为吃它既健康又美味。"
+          "stemZh": "1700 年以前，人们种它是为了让花园变漂亮。有人认为吃它很危险。但现在大多数人认为吃它既健康又美味。"
         },
         {
           "id": "25",
@@ -2999,7 +2999,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Are the teachers nice?",
-          "zh": "老师们好吗？"
+          "zh": "老师们友好吗？"
         },
         {
           "key": "B",
@@ -3060,7 +3060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Betty: Wow, that's amazing! [[26|Are the teachers nice?]]",
-          "zh": "Betty：哇，太棒了！那里的老师好吗？",
+          "zh": "Betty：哇，太棒了！老师们友好吗？",
           "words": [
             {
               "w": "amazing",
@@ -3077,7 +3077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Mark: Yes, they are! My Chinese teacher is really kind and always takes us to the library.",
-          "zh": "Mark：是的，他们都很好！我的语文老师特别和蔼，总是带我们去图书馆。",
+          "zh": "Mark：是的，他们很友好！我的语文老师特别和蔼，总是带我们去图书馆。",
           "words": [
             {
               "w": "kind",
@@ -3116,7 +3116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Mark: Of course! I love reading storybooks by the window.",
-          "zh": "Mark：当然！我喜欢坐在窗边看故事书。",
+          "zh": "Mark：当然！我喜欢在窗边看故事书。",
           "words": [
             {
               "w": "of course",
@@ -3138,7 +3138,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Betty: Sounds cool. [[28|Do you have any new friends?]]",
-          "zh": "Betty：听起来很酷。你交到新朋友了吗？",
+          "zh": "Betty：听起来很酷。你有新朋友了吗？",
           "words": [
             {
               "w": "sound",
@@ -3402,7 +3402,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many Chinese students like it very much because it's a warm story about growth (成长) and [[31|friendship]].",
-          "zh": "许多中国学生都非常喜欢这部电影，因为它讲述了一个关于成长和友谊的温暖故事。",
+          "zh": "许多中国学生都非常喜欢这部电影，因为它是一个关于成长和友谊的温暖故事。",
           "words": [
             {
               "w": "warm",
@@ -3466,7 +3466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every day, he does many small jobs.",
-          "zh": "他每天都要干许多零碎的小活儿。",
+          "zh": "他每天都干许多小活儿。",
           "words": [
             {
               "w": "job",
@@ -3517,7 +3517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He asks [[35|other]] small animals for help and he feels happy to [[36|meet]] them.",
-          "zh": "他向其他小动物求助，并且很高兴能结识它们。",
+          "zh": "他向其他小动物求助，并且很高兴能结识他们。",
           "words": [
             {
               "w": "ask sb. for help",
@@ -3539,7 +3539,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They work [[37|together]] as a team to do a good job.",
-          "zh": "他们作为一个团队齐心协力，把事情做得很好。",
+          "zh": "他们作为一个团队一起工作，来把事情做好。",
           "words": [
             {
               "w": "together",
@@ -3561,7 +3561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now the little pig is not afraid of any difficulties (困难) [[38|because]] he can solve (解决) them with his friends' help.",
-          "zh": "现在小猪不再害怕任何困难了，因为有朋友们的帮助，他能解决这些困难。",
+          "zh": "现在小猪不害怕任何困难了，因为在朋友们的帮助下，他能解决这些困难。",
           "words": [
             {
               "w": "be afraid of",
@@ -3699,7 +3699,7 @@ window.JINAN_PAPERS.push({
               "warm adj. 温暖的"
             ]
           },
-          "stemZh": "第 31 空：许多中国学生都非常喜欢它，因为它是一个关于成长和______的温暖故事。",
+          "stemZh": "第 31 空：许多中国学生都非常喜欢这部电影，因为它是一个关于成长和______的温暖故事。",
           "optionsZh": {
             "A": "老师（teacher 的复数）",
             "B": "友谊",
@@ -3867,7 +3867,7 @@ window.JINAN_PAPERS.push({
               "each adj. 每个"
             ]
           },
-          "stemZh": "第 35 空：他向______小动物求助，并且很高兴能结识它们。",
+          "stemZh": "第 35 空：他向______小动物求助，并且很高兴能结识他们。",
           "optionsZh": {
             "A": "其他的；别的",
             "B": "每个；各自的",
@@ -3909,7 +3909,7 @@ window.JINAN_PAPERS.push({
               "call v. 打电话；称呼"
             ]
           },
-          "stemZh": "第 36 空：他向其他小动物求助，并且很高兴能______它们。",
+          "stemZh": "第 36 空：他向其他小动物求助，并且很高兴能______他们。",
           "optionsZh": {
             "A": "打电话给；叫",
             "B": "遇见；结识",
@@ -3951,7 +3951,7 @@ window.JINAN_PAPERS.push({
               "do a good job 干得好"
             ]
           },
-          "stemZh": "第 37 空：他们作为一个团队______工作，把事情做得很好。",
+          "stemZh": "第 37 空：他们作为一个团队______工作，来把事情做好。",
           "optionsZh": {
             "A": "晚；迟",
             "B": "快地",
@@ -3994,7 +3994,7 @@ window.JINAN_PAPERS.push({
               "because conj. 因为"
             ]
           },
-          "stemZh": "第 38 空：现在小猪不害怕任何困难了，______在朋友们的帮助下他能解决它们。",
+          "stemZh": "第 38 空：现在小猪不害怕任何困难了，______在朋友们的帮助下，他能解决这些困难。",
           "optionsZh": {
             "A": "和；而且",
             "B": "但是",
@@ -4141,7 +4141,8 @@ window.JINAN_PAPERS.push({
               "violin n. 小提琴",
               "play the violin 拉小提琴"
             ]
-          }
+          },
+          "stemZh": "（图 1）Peter 现在正在演奏______。"
         },
         {
           "id": "42",
@@ -4161,7 +4162,8 @@ window.JINAN_PAPERS.push({
               "a picture of … 一幅……的画",
               "wall n. 墙"
             ]
-          }
+          },
+          "stemZh": "（图 1）墙上有一幅______的画。"
         },
         {
           "id": "43",
@@ -4182,7 +4184,8 @@ window.JINAN_PAPERS.push({
               "sofa n. 沙发",
               "There is … ……有……"
             ]
-          }
+          },
+          "stemZh": "（图 1）沙发上有一个______。"
         },
         {
           "id": "44",
@@ -4203,7 +4206,8 @@ window.JINAN_PAPERS.push({
               "box n. 盒子",
               "desk n. 书桌；桌子"
             ]
-          }
+          },
+          "stemZh": "（图 1）一个盒子在书桌______。"
         },
         {
           "id": "45",
@@ -4224,7 +4228,8 @@ window.JINAN_PAPERS.push({
               "project n. 项目；课题",
               "do the project 做项目"
             ]
-          }
+          },
+          "stemZh": "（图 1）Helen 正在______上做这个项目。"
         },
         {
           "id": "46",
@@ -4243,7 +4248,8 @@ window.JINAN_PAPERS.push({
               "guitar n. 吉他",
               "play the guitar 弹吉他"
             ]
-          }
+          },
+          "stemZh": "（图 2）Peter 现在正在演奏______。"
         },
         {
           "id": "47",
@@ -4262,7 +4268,8 @@ window.JINAN_PAPERS.push({
               "bird n. 鸟",
               "a picture of … 一幅……的画"
             ]
-          }
+          },
+          "stemZh": "（图 2）墙上有一幅______的画。"
         },
         {
           "id": "48",
@@ -4283,7 +4290,8 @@ window.JINAN_PAPERS.push({
               "cushion n. 靠垫",
               "There are … ……有……（复数）"
             ]
-          }
+          },
+          "stemZh": "（图 2）沙发上有两个______。"
         },
         {
           "id": "49",
@@ -4303,7 +4311,8 @@ window.JINAN_PAPERS.push({
               "bottle n. 瓶子",
               "in the drawer 在抽屉里"
             ]
-          }
+          },
+          "stemZh": "（图 2）一个瓶子在______里。"
         },
         {
           "id": "50",
@@ -4324,7 +4333,8 @@ window.JINAN_PAPERS.push({
               "exercise n. 运动；锻炼",
               "do exercise 做运动"
             ]
-          }
+          },
+          "stemZh": "（图 2）Helen 正在做______。"
         },
         {
           "id": "51",
@@ -4343,7 +4353,8 @@ window.JINAN_PAPERS.push({
               "be from 来自",
               "the US 美国"
             ]
-          }
+          },
+          "stemZh": "Helen 和 Peter ______ (be) 来自美国。"
         },
         {
           "id": "52",
@@ -4362,7 +4373,8 @@ window.JINAN_PAPERS.push({
               "hobby n. 爱好",
               "different adj. 不同的"
             ]
-          }
+          },
+          "stemZh": "Helen 是 Peter 的姐姐（或妹妹）。他们有不同的______ (hobby)。"
         },
         {
           "id": "53",
@@ -4382,7 +4394,8 @@ window.JINAN_PAPERS.push({
               "always adv. 总是",
               "on weekends 在周末"
             ]
-          }
+          },
+          "stemZh": "Helen 喜欢运动，她周末总是和朋友们一起______ (go) 徒步旅行。"
         },
         {
           "id": "54",
@@ -4401,7 +4414,8 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 想要做某事",
               "school band 学校乐队"
             ]
-          }
+          },
+          "stemZh": "Peter 喜欢音乐，他想在学校乐队里______ (play)。"
         },
         {
           "id": "55",
@@ -4420,7 +4434,8 @@ window.JINAN_PAPERS.push({
               "make friends with 和……交朋友",
               "them pron. 他们（宾格）"
             ]
-          }
+          },
+          "stemZh": "你想和______ (they) 交朋友吗？"
         }
       ],
       "handout": {
@@ -4512,7 +4527,8 @@ window.JINAN_PAPERS.push({
                 "眼镜（总是用复数）"
               ]
             ]
-          }
+          },
+          "stemZh": "连词组句：can't（不能）、find（找到）、glasses（眼镜）、I（我）、my（我的） (.)"
         },
         {
           "id": "57",
@@ -4574,7 +4590,8 @@ window.JINAN_PAPERS.push({
                 "怎么；怎样"
               ]
             ]
-          }
+          },
+          "stemZh": "连词组句：do（助动词）、spell（拼写）、how（怎样）、name（名字）、your（你的）、you（你） (?)"
         },
         {
           "id": "58",
@@ -4631,7 +4648,8 @@ window.JINAN_PAPERS.push({
                 "树"
               ]
             ]
-          }
+          },
+          "stemZh": "连词组句：the（这；那）、tree（树）、behind（在……后面）、cat（猫）、Tom's（Tom 的）、is（be 动词，在） (.)"
         },
         {
           "id": "59",
@@ -4698,7 +4716,8 @@ window.JINAN_PAPERS.push({
                 "钓鱼"
               ]
             ]
-          }
+          },
+          "stemZh": "连词组句：fishing（钓鱼）、of（介词）、spend（花费）、father（爸爸）、does（助动词）、your（你的）、time（时间）、lot（许多）、a（一；一个） (?)"
         },
         {
           "id": "60",
@@ -4755,7 +4774,8 @@ window.JINAN_PAPERS.push({
                 "教室"
               ]
             ]
-          }
+          },
+          "stemZh": "连词组句：there（和 be 动词连用，表示“有”）、a（一；一个）、is（be 动词）、whiteboard（白板）、your（你的）、in（在……里）、classroom（教室） (?)"
         }
       ],
       "handout": {
@@ -5096,9 +5116,9 @@ window.JINAN_PAPERS.push({
           {
             "w": "see you soon",
             "pos": "phr.",
-            "zh": "回头见；很快见面",
+            "zh": "很快见面",
             "inEssay": "See you soon!",
-            "inEssayZh": "回头见！"
+            "inEssayZh": "我们很快就能见面了！"
           }
         ],
         "keySentences": [
@@ -5294,12 +5314,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "See you soon!",
-          "zh": "回头见！",
+          "zh": "我们很快就能见面了！",
           "words": [
             {
               "w": "see you soon",
               "pos": "phr.",
-              "zh": "回头见；很快见面"
+              "zh": "很快见面"
             }
           ]
         },
@@ -5361,7 +5381,7 @@ window.JINAN_PAPERS.push({
           "be in the ... club 是……社团的成员",
           "join 加入",
           "after school 放学后",
-          "See you soon! 回头见！"
+          "See you soon! 我们很快就能见面了！"
         ],
         "tips": "60—80 词的作文最怕“写不完要点”或“写超词数”。动笔前先列四个要点，每个分配 2—3 句；写完数一数，正文控制在 60—80 词，本范文 70 词。"
       }

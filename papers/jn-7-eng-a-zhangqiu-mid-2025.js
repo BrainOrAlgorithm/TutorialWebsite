@@ -64,6 +64,13 @@ window.JINAN_PAPERS.push({
               "pen friend 笔友",
               "yellow and white 黄白相间的"
             ]
+          },
+          "stemZh": "莉萨的狗是什么颜色的？",
+          "optionsZh": {
+            "A": "黄白相间。",
+            "B": "棕白相间。",
+            "C": "黑白相间。",
+            "D": "黄黑相间。"
           }
         },
         {
@@ -99,6 +106,13 @@ window.JINAN_PAPERS.push({
               "sheep n. 绵羊（单复数同形）",
               "lovely adj. 可爱的"
             ]
+          },
+          "stemZh": "农场里保罗最喜欢的动物是什么？",
+          "optionsZh": {
+            "A": "奶牛。",
+            "B": "绵羊。",
+            "C": "马。",
+            "D": "兔子。"
           }
         },
         {
@@ -135,7 +149,284 @@ window.JINAN_PAPERS.push({
               "windowsill n. 窗台",
               "bookcase n. 书架；书柜"
             ]
+          },
+          "stemZh": "保罗和艾比有什么共同之处？",
+          "optionsZh": {
+            "A": "他们 14 岁。",
+            "B": "他们来自美国。",
+            "C": "他们是鲍勃的笔友。",
+            "D": "他们认为书是他们的好朋友。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Bob's Three Pen Friends",
+          "zh": "鲍勃的三位笔友",
+          "words": [
+            {
+              "w": "pen friend",
+              "pos": "phr.",
+              "zh": "笔友"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Hello!",
+          "zh": "你们好！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm Bob.",
+          "zh": "我是鲍勃。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm thirteen years old.",
+          "zh": "我 13 岁。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I have three good pen friends.",
+          "zh": "我有三位要好的笔友。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They are Lisa, Paul and Abby.",
+          "zh": "他们是莉萨、保罗和艾比。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "Lisa, 13",
+          "zh": "莉萨，13 岁",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Lisa is a nice Chinese girl.",
+          "zh": "莉萨是一个友善的中国女孩。",
+          "words": [
+            {
+              "w": "nice",
+              "pos": "adj.",
+              "zh": "友善的；好的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She has a yellow and white dog.",
+          "zh": "她有一只黄白相间的狗。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Its name is Lucas.",
+          "zh": "它的名字叫卢卡斯。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is Lisa's good friend.",
+          "zh": "它是莉萨的好朋友。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It can find keys, pencils and some other small things.",
+          "zh": "它能找到钥匙、铅笔和其他一些小东西。",
+          "words": [
+            {
+              "w": "key",
+              "pos": "n.",
+              "zh": "钥匙；关键"
+            },
+            {
+              "w": "other",
+              "pos": "adj.",
+              "zh": "其他的；另外的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "Paul, 12",
+          "zh": "保罗，12 岁",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Paul is from the US.",
+          "zh": "保罗来自美国。",
+          "words": [
+            {
+              "w": "be from",
+              "pos": "phr.",
+              "zh": "来自；是……人"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "His grandpa has a big farm, and there are many kinds of animals there.",
+          "zh": "他爷爷有一个大农场，那里有很多种动物。",
+          "words": [
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            },
+            {
+              "w": "kind",
+              "pos": "n.",
+              "zh": "种类；类型"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "On Saturdays and Sundays, Paul often goes there to help his grandpa.",
+          "zh": "每逢星期六和星期日，保罗经常去那里帮助他爷爷。",
+          "words": [
+            {
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常；常常"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He says his favourite animals on the farm are sheep because sheep are so lovely.",
+          "zh": "他说，农场里他最喜欢的动物是绵羊，因为绵羊非常可爱。",
+          "words": [
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
+              "w": "sheep",
+              "pos": "n.",
+              "zh": "绵羊；羊"
+            },
+            {
+              "w": "lovely",
+              "pos": "adj.",
+              "zh": "可爱的；令人愉快的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "heading": true,
+          "en": "Abby, 14",
+          "zh": "艾比，14 岁",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "This is Abby.",
+          "zh": "这是艾比。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She's from the UK.",
+          "zh": "她来自英国。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Her room is very tidy.",
+          "zh": "她的房间非常整洁。",
+          "words": [
+            {
+              "w": "tidy",
+              "pos": "adj.",
+              "zh": "整洁的；井井有条的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The things are all in the right places.",
+          "zh": "东西全都放在合适的地方。",
+          "words": [
+            {
+              "w": "right",
+              "pos": "adj.",
+              "zh": "合适的；正确的"
+            },
+            {
+              "w": "place",
+              "pos": "n.",
+              "zh": "地方；位置"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The computer is on the desk.",
+          "zh": "电脑在书桌上。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Some flowers are on the windowsill.",
+          "zh": "一些花在窗台上。",
+          "words": [
+            {
+              "w": "windowsill",
+              "pos": "n.",
+              "zh": "窗台"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Her toys are in the box under the bed.",
+          "zh": "她的玩具在床下面的箱子里。",
+          "words": [
+            {
+              "w": "toy",
+              "pos": "n.",
+              "zh": "玩具"
+            },
+            {
+              "w": "under",
+              "pos": "prep.",
+              "zh": "在……下面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "And the books are in the bookcase.",
+          "zh": "另外，书在书柜里。",
+          "words": [
+            {
+              "w": "bookcase",
+              "pos": "n.",
+              "zh": "书柜；书架"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She often tells me good books are her good friends.",
+          "zh": "她经常告诉我，好书是她的好朋友。",
+          "words": []
         }
       ]
     },
@@ -186,7 +477,8 @@ window.JINAN_PAPERS.push({
               "national anthem 国歌",
               "sports field 运动场"
             ]
-          }
+          },
+          "stemZh": "画线短语“sing the national anthem”用中文说是什么意思？"
         },
         {
           "id": "5",
@@ -222,6 +514,13 @@ window.JINAN_PAPERS.push({
               "across from 在……对面",
               "desk drawer 书桌抽屉"
             ]
+          },
+          "stemZh": "智能白板在哪里？",
+          "optionsZh": {
+            "A": "它在黑板旁边。",
+            "B": "它在黑板上。",
+            "C": "它在黑板后面。",
+            "D": "它在黑板对面。"
           }
         },
         {
@@ -256,6 +555,13 @@ window.JINAN_PAPERS.push({
               "dining hall 餐厅；食堂",
               "beef noodles 牛肉面"
             ]
+          },
+          "stemZh": "第 5 段的主要意思是什么？",
+          "optionsZh": {
+            "A": "列出同学们最喜欢的食物。",
+            "B": "表明餐厅有多特别。",
+            "C": "说明作者有多爱吃牛肉面。",
+            "D": "介绍餐厅和里面的食物。"
           }
         },
         {
@@ -291,7 +597,347 @@ window.JINAN_PAPERS.push({
               "all in all 总而言之",
               "sweet memory 美好回忆"
             ]
+          },
+          "stemZh": "我们可以从文章中推断出什么？",
+          "optionsZh": {
+            "A": "这所学校虽然旧，但是很大。",
+            "B": "史密斯先生是一位美术老师。",
+            "C": "我们每天都学唱歌。",
+            "D": "每个星期一我们都在运动场上锻炼。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "My School",
+          "zh": "我的学校",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "This is my school.",
+          "zh": "这是我的学校。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There are many modern buildings.",
+          "zh": "这里有许多现代化的建筑。",
+          "words": [
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代化的；现代的"
+            },
+            {
+              "w": "building",
+              "pos": "n.",
+              "zh": "建筑；楼房"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There is a large sports field next to the school hall.",
+          "zh": "学校礼堂旁边有一个大运动场。",
+          "words": [
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场"
+            },
+            {
+              "w": "next to",
+              "pos": "phr.",
+              "zh": "在……旁边；紧挨着"
+            },
+            {
+              "w": "hall",
+              "pos": "n.",
+              "zh": "礼堂；大厅"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We can do exercise there, like playing basketball, playing tennis and playing football.",
+          "zh": "我们可以在那里锻炼，比如打篮球、打网球和踢足球。",
+          "words": [
+            {
+              "w": "exercise",
+              "pos": "n.",
+              "zh": "锻炼；练习"
+            },
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "比如；像"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Every Monday we raise the flag and **<u>sing the national anthem</u>** there.",
+          "zh": "每个星期一，我们在那里升旗、唱国歌。",
+          "words": [
+            {
+              "w": "raise the flag",
+              "pos": "phr.",
+              "zh": "升旗"
+            },
+            {
+              "w": "national anthem",
+              "pos": "phr.",
+              "zh": "国歌"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's amazing!",
+          "zh": "这真令人惊叹！",
+          "words": [
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "令人惊叹的；了不起的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The classroom building is across from the sports field.",
+          "zh": "教学楼在运动场的对面。",
+          "words": [
+            {
+              "w": "across from",
+              "pos": "phr.",
+              "zh": "在……对面"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We spend most of the time in our classroom.",
+          "zh": "我们大部分时间都在我们的教室里度过。",
+          "words": [
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "度过；花费"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This is my classroom.",
+          "zh": "这是我的教室。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's big and clean.",
+          "zh": "它又大又干净。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There are 45 student desks in the room.",
+          "zh": "教室里有 45 张学生课桌。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We put our things in the desk drawers.",
+          "zh": "我们把自己的东西放在课桌抽屉里。",
+          "words": [
+            {
+              "w": "drawer",
+              "pos": "n.",
+              "zh": "抽屉"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "And the teacher's desk is in front of the blackboard.",
+          "zh": "另外，老师的讲桌在黑板前面。",
+          "words": [
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……前面"
+            },
+            {
+              "w": "blackboard",
+              "pos": "n.",
+              "zh": "黑板"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "There is a smart whiteboard next to the blackboard.",
+          "zh": "黑板旁边有一块智能白板。",
+          "words": [
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "智能的；聪明的"
+            },
+            {
+              "w": "whiteboard",
+              "pos": "n.",
+              "zh": "白板"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The art hall is on the right of the classroom building.",
+          "zh": "美术馆在教学楼的右边。",
+          "words": [
+            {
+              "w": "on the right of",
+              "pos": "phr.",
+              "zh": "在……的右边"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's interesting.",
+          "zh": "它很有趣。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Mr. Smith is so nice.",
+          "zh": "史密斯先生人非常好。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "After showing us some beautiful paintings, he often takes us to play some interesting games about drawing in class.",
+          "zh": "给我们看一些漂亮的画之后，他经常在课上带我们玩一些和画画有关的有趣游戏。",
+          "words": [
+            {
+              "w": "show",
+              "pos": "v.",
+              "zh": "给……看；展示"
+            },
+            {
+              "w": "painting",
+              "pos": "n.",
+              "zh": "画；绘画"
+            },
+            {
+              "w": "in class",
+              "pos": "phr.",
+              "zh": "在课上；在课堂上"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "All in all, I have many sweet memories in the art room.",
+          "zh": "总的来说，我在美术室里有许多美好的回忆。",
+          "words": [
+            {
+              "w": "all in all",
+              "pos": "phr.",
+              "zh": "总的来说；总之"
+            },
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "美好的；甜的"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆；记忆"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The music hall is behind the sports field.",
+          "zh": "音乐厅在运动场后面。",
+          "words": [
+            {
+              "w": "behind",
+              "pos": "prep.",
+              "zh": "在……后面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It's big and clean.",
+          "zh": "它又大又干净。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Every week, we learn to sing songs.",
+          "zh": "每个星期，我们都学唱歌。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We can also play the guitar in it.",
+          "zh": "我们还可以在里面弹吉他。",
+          "words": [
+            {
+              "w": "guitar",
+              "pos": "n.",
+              "zh": "吉他"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The dining hall is next to the sports field.",
+          "zh": "餐厅在运动场旁边。",
+          "words": [
+            {
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "餐厅；食堂"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "There are many kinds of food.",
+          "zh": "那里有很多种食物。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I love the beef noodles.",
+          "zh": "我爱吃那里的牛肉面。",
+          "words": [
+            {
+              "w": "beef",
+              "pos": "n.",
+              "zh": "牛肉"
+            },
+            {
+              "w": "noodle",
+              "pos": "n.",
+              "zh": "面；面条"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "My classmates like jiaozi, baozi and Mapo tofu.",
+          "zh": "我的同学们喜欢吃饺子、包子和麻婆豆腐。",
+          "words": []
         }
       ]
     },
@@ -342,6 +988,13 @@ window.JINAN_PAPERS.push({
               "assistant n. 助手",
               "smart screen 智能屏幕"
             ]
+          },
+          "stemZh": "埃拉是什么？",
+          "optionsZh": {
+            "A": "班里的一名新学生。",
+            "B": "一位人类英语老师。",
+            "C": "一位人工智能助教。",
+            "D": "智能屏幕上的一个游戏。"
           }
         },
         {
@@ -377,6 +1030,13 @@ window.JINAN_PAPERS.push({
               "pronunciation n. 发音",
               "patient adj. 有耐心的"
             ]
+          },
+          "stemZh": "和埃拉一起上课时，主要活动是什么？",
+          "optionsZh": {
+            "A": "学习新的语法。",
+            "B": "做书面练习。",
+            "C": "练习说英语。",
+            "D": "看英语电影。"
           }
         },
         {
@@ -412,6 +1072,13 @@ window.JINAN_PAPERS.push({
               "impossible adj. 不可能的",
               "prepare v. 准备"
             ]
+          },
+          "stemZh": "我们可以从威尔逊女士的话中推断出什么？",
+          "optionsZh": {
+            "A": "她认为教学正在变得不可能。",
+            "B": "她对这项新科技不满意。",
+            "C": "埃拉帮助她更好地了解每个学生。",
+            "D": "埃拉有更多的时间，并且在教学上帮助她。"
           }
         },
         {
@@ -447,6 +1114,13 @@ window.JINAN_PAPERS.push({
               "make a mistake 犯错",
               "confident adj. 自信的"
             ]
+          },
+          "stemZh": "根据第 4 段，下面哪个说法是正确的？",
+          "optionsZh": {
+            "A": "我现在说英语会害羞。",
+            "B": "我的同学们知道我的错误。",
+            "C": "我认为埃拉没有帮助。",
+            "D": "我现在说英语感到更自信了。"
           }
         },
         {
@@ -481,7 +1155,371 @@ window.JINAN_PAPERS.push({
               "technology n. 科技",
               "way of learning 学习方式"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一个害羞的学生",
+            "B": "我们的人类老师，威尔逊女士",
+            "C": "一位有帮助的新“人工智能老师”",
+            "D": "一个有趣的活动"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Our AI English \"Teacher\" Ella",
+          "zh": "我们的人工智能英语“老师”埃拉",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "This term, something exciting happened (发生) in our English class.",
+          "zh": "这学期，我们的英语课上发生了一件令人兴奋的事。",
+          "words": [
+            {
+              "w": "term",
+              "pos": "n.",
+              "zh": "学期"
+            },
+            {
+              "w": "exciting",
+              "pos": "adj.",
+              "zh": "令人兴奋的；使人激动的"
+            },
+            {
+              "w": "happen",
+              "pos": "v.",
+              "zh": "发生"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We welcomed a new \"teacher\" named Ella.",
+          "zh": "我们迎来了一位名叫埃拉的新“老师”。",
+          "words": [
+            {
+              "w": "welcome",
+              "pos": "v.",
+              "zh": "迎来；欢迎"
+            },
+            {
+              "w": "name",
+              "pos": "v.",
+              "zh": "给……取名（named 名叫……的）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But Ella isn't a human—she is an AI (人工智能) teacher.",
+          "zh": "但是埃拉不是人类——她是一位人工智能老师。",
+          "words": [
+            {
+              "w": "human",
+              "pos": "n.",
+              "zh": "人类；人"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Ella lives inside our classroom's smart screen.",
+          "zh": "埃拉住在我们教室的智能屏幕里。",
+          "words": [
+            {
+              "w": "inside",
+              "pos": "prep.",
+              "zh": "在……里面"
+            },
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "智能的；聪明的"
+            },
+            {
+              "w": "screen",
+              "pos": "n.",
+              "zh": "屏幕"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She has a friendly face and a calm voice.",
+          "zh": "她有一张友好的脸，还有平静的声音。",
+          "words": [
+            {
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的"
+            },
+            {
+              "w": "calm",
+              "pos": "adj.",
+              "zh": "平静的；沉着的"
+            },
+            {
+              "w": "voice",
+              "pos": "n.",
+              "zh": "声音；嗓音"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Every Tuesday and Thursday, we have a 20-minute session with her.",
+          "zh": "每个星期二和星期四，我们都和她一起上一节 20 分钟的课。",
+          "words": [
+            {
+              "w": "session",
+              "pos": "n.",
+              "zh": "（一节）课；一段时间"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "During these sessions, we don't learn new grammar rules.",
+          "zh": "在这些课上，我们不学新的语法规则。",
+          "words": [
+            {
+              "w": "grammar",
+              "pos": "n.",
+              "zh": "语法"
+            },
+            {
+              "w": "rule",
+              "pos": "n.",
+              "zh": "规则"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Instead, we practice speaking.",
+          "zh": "相反，我们练习口语。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反；代替"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Ella shows us different situations (情况), like ordering food in a restaurant or asking for directions (方向) on the street.",
+          "zh": "埃拉给我们展示不同的情况，比如在餐馆点餐，或者在街上询问方向。",
+          "words": [
+            {
+              "w": "situation",
+              "pos": "n.",
+              "zh": "情况；处境"
+            },
+            {
+              "w": "order",
+              "pos": "v.",
+              "zh": "点（餐）；订购"
+            },
+            {
+              "w": "ask for directions",
+              "pos": "phr.",
+              "zh": "询问方向；问路"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We speak to her, and she listens and corrects our pronunciation.",
+          "zh": "我们对她说话，她会听，并且纠正我们的发音。",
+          "words": [
+            {
+              "w": "correct",
+              "pos": "v.",
+              "zh": "纠正；改正"
+            },
+            {
+              "w": "pronunciation",
+              "pos": "n.",
+              "zh": "发音"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The best part is that she is very patient.",
+          "zh": "最好的地方是，她非常有耐心。",
+          "words": [
+            {
+              "w": "patient",
+              "pos": "adj.",
+              "zh": "有耐心的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She never gets tired of repeating the correct words.",
+          "zh": "她从来不会对重复正确的单词感到厌烦。",
+          "words": [
+            {
+              "w": "get tired of",
+              "pos": "phr.",
+              "zh": "对……感到厌烦；厌倦"
+            },
+            {
+              "w": "repeat",
+              "pos": "v.",
+              "zh": "重复"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Our human teacher, Ms. Wilson, thinks Ella is a great helper.",
+          "zh": "我们的人类老师威尔逊女士认为，埃拉是一位很棒的帮手。",
+          "words": [
+            {
+              "w": "helper",
+              "pos": "n.",
+              "zh": "帮手；助手"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She says, \"Ella can give each student more chances (机会) to speak.",
+          "zh": "她说：“埃拉可以给每个学生更多开口说话的机会。",
+          "words": [
+            {
+              "w": "chance",
+              "pos": "n.",
+              "zh": "机会；可能性"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In a big class, it's impossible for me to listen to everyone one by one for so long.\"",
+          "zh": "在一个大班里，我不可能花这么长时间一个一个地听每个人说。”",
+          "words": [
+            {
+              "w": "impossible",
+              "pos": "adj.",
+              "zh": "不可能的"
+            },
+            {
+              "w": "one by one",
+              "pos": "phr.",
+              "zh": "一个一个地；依次"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now, Ms. Wilson has more time to prepare (准备) other interesting activities for us.",
+          "zh": "现在，威尔逊女士有更多的时间为我们准备其他有趣的活动。",
+          "words": [
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            },
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I was a little shy to speak English in front of others before.",
+          "zh": "以前，我在别人面前说英语有点害羞。",
+          "words": [
+            {
+              "w": "a little",
+              "pos": "phr.",
+              "zh": "有点；一点儿"
+            },
+            {
+              "w": "shy",
+              "pos": "adj.",
+              "zh": "害羞的；腼腆的"
+            },
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……面前；在……前面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But with Ella, I feel no pressure.",
+          "zh": "但是和埃拉在一起，我感觉不到压力。",
+          "words": [
+            {
+              "w": "pressure",
+              "pos": "n.",
+              "zh": "压力"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If I make a mistake, only Ella knows.",
+          "zh": "如果我犯了错误，只有埃拉知道。",
+          "words": [
+            {
+              "w": "make a mistake",
+              "pos": "phr.",
+              "zh": "犯错误；出错"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now, I feel more confident to speak in front of my classmates and Ms. Wilson.",
+          "zh": "现在，我在同学们和威尔逊女士面前说话时，感到更自信了。",
+          "words": [
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的；有信心的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Technology (科技) is really changing our way of learning!",
+          "zh": "科技真的正在改变我们的学习方式！",
+          "words": [
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "科技；技术"
+            },
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方式；方法"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I love Ella very much.",
+          "zh": "我非常喜爱埃拉。",
+          "words": []
         }
       ]
     },
@@ -501,27 +1539,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The most important thing is to get a good friend."
+          "text": "The most important thing is to get a good friend.",
+          "zh": "最重要的事是交到一个好朋友。"
         },
         {
           "key": "B",
-          "text": "You'll enjoy yourself very much at school."
+          "text": "You'll enjoy yourself very much at school.",
+          "zh": "你在学校里会过得非常开心。"
         },
         {
           "key": "C",
-          "text": "You can take part in different sports or matches."
+          "text": "You can take part in different sports or matches.",
+          "zh": "你可以参加不同的体育运动或者比赛。"
         },
         {
           "key": "D",
-          "text": "There are lots of ways to help you stay happy at school."
+          "text": "There are lots of ways to help you stay happy at school.",
+          "zh": "有很多方法可以帮助你在学校里保持快乐。"
         },
         {
           "key": "E",
-          "text": "You will also find it meaningful to read more books."
+          "text": "You will also find it meaningful to read more books.",
+          "zh": "你还会发现，读更多的书是有意义的。"
         },
         {
           "key": "F",
-          "text": "You will be a good student."
+          "text": "You will be a good student.",
+          "zh": "你会成为一名好学生。"
         }
       ],
       "questions": [
@@ -606,6 +1650,291 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "How to Enjoy Your School Life",
+          "zh": "如何享受你的校园生活",
+          "words": [
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受；喜欢"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "What do you think of your school life?",
+          "zh": "你觉得你的校园生活怎么样？",
+          "words": [
+            {
+              "w": "think of",
+              "pos": "phr.",
+              "zh": "觉得；想起"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Someone says it is very boring because you just have lessons all day.",
+          "zh": "有人说它非常无聊，因为你一整天只是上课。",
+          "words": [
+            {
+              "w": "boring",
+              "pos": "adj.",
+              "zh": "无聊的；乏味的"
+            },
+            {
+              "w": "all day",
+              "pos": "phr.",
+              "zh": "一整天"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But I enjoy my school life a lot.",
+          "zh": "但是我非常享受我的校园生活。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[13|There are lots of ways to help you stay happy at school.]].",
+          "zh": "有很多方法可以帮助你在学校里保持快乐。",
+          "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方法；道路"
+            },
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持；停留"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "First, you should make a lot of friends.",
+          "zh": "第一，你应该交很多朋友。",
+          "words": [
+            {
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You can share your joy (快乐) and sadness (悲伤), enjoy your school days and do everything together with them.",
+          "zh": "你可以和他们一起分享你的快乐和悲伤，享受你的校园时光，做所有的事情。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享；合用"
+            },
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "快乐；高兴"
+            },
+            {
+              "w": "sadness",
+              "pos": "n.",
+              "zh": "悲伤；难过"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[14|The most important thing is to get a good friend.]].",
+          "zh": "最重要的事是交到一个好朋友。",
+          "words": [
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "So you can even share your secrets with him or her.",
+          "zh": "所以你甚至可以和他或她分享你的秘密。",
+          "words": [
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至；连"
+            },
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘密"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, you'd better be in one of your school sports clubs.",
+          "zh": "第二，你最好加入你们学校的其中一个体育俱乐部。",
+          "words": [
+            {
+              "w": "had better",
+              "pos": "phr.",
+              "zh": "最好"
+            },
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "俱乐部；社团"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[15|You can take part in different sports or matches.]].",
+          "zh": "你可以参加不同的体育运动或者比赛。",
+          "words": [
+            {
+              "w": "take part in",
+              "pos": "phr.",
+              "zh": "参加；参与"
+            },
+            {
+              "w": "match",
+              "pos": "n.",
+              "zh": "比赛；火柴"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It doesn't matter who wins (赢) because playing itself is fun.",
+          "zh": "谁赢并不重要，因为运动本身就很有趣。",
+          "words": [
+            {
+              "w": "matter",
+              "pos": "v.",
+              "zh": "重要；要紧"
+            },
+            {
+              "w": "win",
+              "pos": "v.",
+              "zh": "赢；获胜"
+            },
+            {
+              "w": "itself",
+              "pos": "pron.",
+              "zh": "本身；它自己"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Sports will make your school life colourful.",
+          "zh": "体育运动将会让你的校园生活丰富多彩。",
+          "words": [
+            {
+              "w": "colourful",
+              "pos": "adj.",
+              "zh": "丰富多彩的；颜色鲜艳的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Third, you should try to spend more time in reading.",
+          "zh": "第三，你应该尽量花更多的时间在阅读上。",
+          "words": [
+            {
+              "w": "try to",
+              "pos": "phr.",
+              "zh": "尽量；努力"
+            },
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "花（时间、钱）；度过"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If you read more books, you will find reading can give you a lot of happiness.",
+          "zh": "如果你读更多的书，你会发现阅读能给你很多快乐。",
+          "words": [
+            {
+              "w": "happiness",
+              "pos": "n.",
+              "zh": "快乐；幸福"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[16|You will also find it meaningful to read more books.]].",
+          "zh": "你还会发现，读更多的书是有意义的。",
+          "words": [
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Try your best to do the above three things.",
+          "zh": "尽你最大的努力去做上面三件事。",
+          "words": [
+            {
+              "w": "try one's best",
+              "pos": "phr.",
+              "zh": "尽某人最大的努力"
+            },
+            {
+              "w": "above",
+              "pos": "adj.",
+              "zh": "上面的；上述的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[17|You'll enjoy yourself very much at school.]].",
+          "zh": "你在学校里会过得非常开心。",
+          "words": [
+            {
+              "w": "enjoy oneself",
+              "pos": "phr.",
+              "zh": "过得开心；玩得高兴"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You'll love to go to school and maybe want to go to school even at the weekend.",
+          "zh": "你会很喜欢去上学，而且也许就连周末也想去上学。",
+          "words": [
+            {
+              "w": "maybe",
+              "pos": "adv.",
+              "zh": "也许；可能"
+            },
+            {
+              "w": "weekend",
+              "pos": "n.",
+              "zh": "周末"
+            }
+          ]
+        }
       ]
     },
     {
@@ -624,23 +1953,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Healthy school lunch"
+          "text": "Healthy school lunch",
+          "zh": "健康的学校午餐"
         },
         {
           "key": "B",
-          "text": "A busy afternoon"
+          "text": "A busy afternoon",
+          "zh": "一个忙碌的下午"
         },
         {
           "key": "C",
-          "text": "My tidy room"
+          "text": "My tidy room",
+          "zh": "我整洁的房间"
         },
         {
           "key": "D",
-          "text": "A big farm"
+          "text": "A big farm",
+          "zh": "一个大农场"
         },
         {
           "key": "E",
-          "text": "My family photo"
+          "text": "My family photo",
+          "zh": "我的全家福照片"
         }
       ],
       "questions": [
@@ -724,6 +2058,378 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Match the Best Title to Each Passage",
+          "zh": "为每篇短文匹配最佳标题",
+          "words": [
+            {
+              "w": "match",
+              "pos": "v.",
+              "zh": "匹配；相配"
+            },
+            {
+              "w": "title",
+              "pos": "n.",
+              "zh": "标题；题目"
+            },
+            {
+              "w": "passage",
+              "pos": "n.",
+              "zh": "短文；段落"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[18|My family photo]] I'm Lucy from the USA.",
+          "zh": "我的全家福照片　我是来自美国的露西。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here is a photo of my family.",
+          "zh": "这是一张我家人的照片。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Look, the tall man in blue is my father.",
+          "zh": "看，穿蓝色衣服的高个子男人是我的爸爸。",
+          "words": [
+            {
+              "w": "in",
+              "pos": "prep.",
+              "zh": "穿（戴）着；在……里"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He is handsome and he likes soccer.",
+          "zh": "他很英俊，而且他喜欢足球。",
+          "words": [
+            {
+              "w": "handsome",
+              "pos": "adj.",
+              "zh": "英俊的；帅气的"
+            },
+            {
+              "w": "soccer",
+              "pos": "n.",
+              "zh": "足球"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The woman on the left is my mother.",
+          "zh": "左边的女人是我的妈妈。",
+          "words": [
+            {
+              "w": "on the left",
+              "pos": "phr.",
+              "zh": "在左边"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The little boy in the middle is my brother Tom.",
+          "zh": "中间的小男孩是我的弟弟汤姆。",
+          "words": [
+            {
+              "w": "in the middle",
+              "pos": "phr.",
+              "zh": "在中间"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I love my family.",
+          "zh": "我爱我的家人。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[19|My tidy room]] I'm a girl of 14.",
+          "zh": "我整洁的房间　我是一个 14 岁的女孩。",
+          "words": [
+            {
+              "w": "tidy",
+              "pos": "adj.",
+              "zh": "整洁的；井井有条的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In my room, you can see my things in their places.",
+          "zh": "在我的房间里，你可以看到我的东西在它们各自的位置上。",
+          "words": [
+            {
+              "w": "place",
+              "pos": "n.",
+              "zh": "位置；地方"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "There's a clock, a lamp and a computer on my desk.",
+          "zh": "我的书桌上有一个时钟、一盏台灯和一台电脑。",
+          "words": [
+            {
+              "w": "clock",
+              "pos": "n.",
+              "zh": "时钟；钟"
+            },
+            {
+              "w": "lamp",
+              "pos": "n.",
+              "zh": "台灯；灯"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "And my model planes and toys are in the box near my desk.",
+          "zh": "另外，我的飞机模型和玩具在我书桌附近的箱子里。",
+          "words": [
+            {
+              "w": "model",
+              "pos": "n.",
+              "zh": "模型；模特"
+            },
+            {
+              "w": "near",
+              "pos": "prep.",
+              "zh": "在……附近；靠近"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I put all my books in my bookcase.",
+          "zh": "我把我所有的书都放在我的书柜里。",
+          "words": [
+            {
+              "w": "bookcase",
+              "pos": "n.",
+              "zh": "书柜；书架"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[20|Healthy school lunch]] Tony has lunch at school.",
+          "zh": "健康的学校午餐　托尼在学校吃午饭。",
+          "words": [
+            {
+              "w": "healthy",
+              "pos": "adj.",
+              "zh": "健康的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He likes eating fish, rice and vegetables very much.",
+          "zh": "他非常喜欢吃鱼、米饭和蔬菜。",
+          "words": [
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Because he doesn't want to be fat, he doesn't eat ice-cream or desserts after lunch.",
+          "zh": "因为他不想变胖，所以他午饭后不吃冰激凌，也不吃甜点。",
+          "words": [
+            {
+              "w": "fat",
+              "pos": "adj.",
+              "zh": "胖的；肥的"
+            },
+            {
+              "w": "dessert",
+              "pos": "n.",
+              "zh": "甜点；甜食"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead, he has milk and some fruit.",
+          "zh": "相反，他喝牛奶，吃一些水果。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反；代替"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[21|A big farm]] It's a big farm.",
+          "zh": "一个大农场　这是一个大农场。",
+          "words": [
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "There are many kinds of animals.",
+          "zh": "那里有很多种动物。",
+          "words": [
+            {
+              "w": "kind",
+              "pos": "n.",
+              "zh": "种类；类型"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can see pigs, cows, horses, sheep and chickens.",
+          "zh": "你可以看到猪、奶牛、马、绵羊和鸡。",
+          "words": [
+            {
+              "w": "sheep",
+              "pos": "n.",
+              "zh": "绵羊；羊"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The cows are black and white, and they are walking on the grass.",
+          "zh": "奶牛是黑白相间的，它们正在草地上走。",
+          "words": [
+            {
+              "w": "grass",
+              "pos": "n.",
+              "zh": "草地；草"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "There are some little ducks playing happily in the river.",
+          "zh": "有一些小鸭子正在河里快乐地玩耍。",
+          "words": [
+            {
+              "w": "duck",
+              "pos": "n.",
+              "zh": "鸭子"
+            },
+            {
+              "w": "happily",
+              "pos": "adv.",
+              "zh": "快乐地；幸福地"
+            },
+            {
+              "w": "river",
+              "pos": "n.",
+              "zh": "河；江"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[22|A busy afternoon]] I don't like Tuesday.",
+          "zh": "一个忙碌的下午　我不喜欢星期二。",
+          "words": [
+            {
+              "w": "busy",
+              "pos": "adj.",
+              "zh": "忙碌的；繁忙的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "My lunch is from 12:00 to 13:00.",
+          "zh": "我的午饭时间是从 12:00 到 13:00。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Then I have history.",
+          "zh": "然后我上历史课。",
+          "words": [
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史课；历史"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "After it, I have two Chinese classes for two hours.",
+          "zh": "历史课之后，我有两节语文课，共两个小时。",
+          "words": [
+            {
+              "w": "hour",
+              "pos": "n.",
+              "zh": "小时"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "After class, we practice singing for the school art festival.",
+          "zh": "下课后，我们为学校艺术节练习唱歌。",
+          "words": [
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            },
+            {
+              "w": "festival",
+              "pos": "n.",
+              "zh": "节；节日"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "School finishes at 5:00.",
+          "zh": "学校 5:00 放学。",
+          "words": [
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "（学校）放学；结束"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "So I have no time to play basketball with my friends after school.",
+          "zh": "所以放学后，我没有时间和我的朋友们一起打篮球。",
+          "words": [
+            {
+              "w": "after school",
+              "pos": "phr.",
+              "zh": "放学后"
+            }
+          ]
+        }
       ]
     },
     {
@@ -778,6 +2484,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "What about you? 你呢？"
             ]
+          },
+          "optionsZh": {
+            "A": "很高兴见到你！",
+            "B": "你好吗？",
+            "C": "你的电话号码是多少？",
+            "D": "你没事吧？"
           }
         },
         {
@@ -811,6 +2523,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "a photo of one's family 一张全家福照片"
             ]
+          },
+          "optionsZh": {
+            "A": "这是什么？",
+            "B": "这是你的手机吗？",
+            "C": "你怎么拼写它？",
+            "D": "这是一张你家人的照片吗？"
           }
         },
         {
@@ -844,6 +2562,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "lovely adj. 可爱的"
             ]
+          },
+          "optionsZh": {
+            "A": "她是你的妹妹吗？",
+            "B": "那是什么？",
+            "C": "那个女孩是谁？",
+            "D": "她在哪里？"
           }
         },
         {
@@ -878,6 +2602,12 @@ window.JINAN_PAPERS.push({
               "under the chair 在椅子下面",
               "cute adj. 可爱的"
             ]
+          },
+          "optionsZh": {
+            "A": "你的猫在哪里？",
+            "B": "它是你的猫吗？",
+            "C": "她是你的姑姑吗？",
+            "D": "你的妈妈在哪里？"
           }
         },
         {
@@ -911,7 +2641,135 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "What a happy family! 多么幸福的一家人啊！"
             ]
+          },
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "谢谢你。",
+            "C": "祝你今天过得愉快！",
+            "D": "打扰一下。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Lisa's Family Photo",
+          "zh": "莉萨的全家福照片",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Annie: Good morning, Lisa!",
+          "zh": "安妮：早上好，莉萨！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Lisa: Good morning, Annie!",
+          "zh": "莉萨：早上好，安妮！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Annie: [[23|How are you?]]",
+          "zh": "安妮：你好吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Lisa: I'm fine. What about you?",
+          "zh": "莉萨：我很好。你呢？",
+          "words": [
+            {
+              "w": "What about...?",
+              "pos": "phr.",
+              "zh": "……呢；……怎么样"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Annie: I'm OK, thank you. [[24|Is this a photo of your family?]]",
+          "zh": "安妮：我还好，谢谢你。这是一张你家人的照片吗？",
+          "words": [
+            {
+              "w": "photo",
+              "pos": "n.",
+              "zh": "照片"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Lisa: Yes, it is. It's a nice photo. I like it very much.",
+          "zh": "莉萨：是的。这是一张好看的照片。我非常喜欢它。",
+          "words": [
+            {
+              "w": "nice",
+              "pos": "adj.",
+              "zh": "好看的；令人愉快的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Annie: [[25|Who's the girl?]]",
+          "zh": "安妮：那个女孩是谁？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Lisa: She is my sister. She is only three. She is a lovely girl. We all love her.",
+          "zh": "莉萨：她是我的妹妹。她只有 3 岁。她是一个可爱的女孩。我们都爱她。",
+          "words": [
+            {
+              "w": "only",
+              "pos": "adv.",
+              "zh": "只有；仅仅"
+            },
+            {
+              "w": "lovely",
+              "pos": "adj.",
+              "zh": "可爱的；令人愉快的"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Annie: [[26|Where's your cat?]]",
+          "zh": "安妮：你的猫在哪里？",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "Lisa: Look! It's under the chair.",
+          "zh": "莉萨：看！它在椅子下面。",
+          "words": [
+            {
+              "w": "under",
+              "pos": "prep.",
+              "zh": "在……下面"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "Annie: How cute! What a happy family!",
+          "zh": "安妮：多可爱呀！多么幸福的一家人啊！",
+          "words": [
+            {
+              "w": "cute",
+              "pos": "adj.",
+              "zh": "可爱的"
+            }
+          ]
+        },
+        {
+          "para": 12,
+          "en": "Lisa: [[27|Thank you.]]",
+          "zh": "莉萨：谢谢你。",
+          "words": []
         }
       ]
     },
@@ -963,6 +2821,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "Grade Seven 七年级"
             ]
+          },
+          "optionsZh": {
+            "A": "家庭",
+            "B": "课",
+            "C": "学校",
+            "D": "年级"
           }
         },
         {
@@ -996,6 +2860,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "school day 上学日"
             ]
+          },
+          "optionsZh": {
+            "A": "第一个",
+            "B": "满的",
+            "C": "最后一个",
+            "D": "下一个"
           }
         },
         {
@@ -1029,6 +2899,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "classmate n. 同班同学"
             ]
+          },
+          "optionsZh": {
+            "A": "你的；你们的",
+            "B": "我们的",
+            "C": "他的",
+            "D": "她的"
           }
         },
         {
@@ -1062,6 +2938,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "miss v. 想念；思念"
             ]
+          },
+          "optionsZh": {
+            "A": "或者",
+            "B": "而且",
+            "C": "所以",
+            "D": "但是"
           }
         },
         {
@@ -1095,6 +2977,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "tell sb. stories about... 给某人讲关于……的故事"
             ]
+          },
+          "optionsZh": {
+            "A": "和……一起",
+            "B": "关于",
+            "C": "来自",
+            "D": "为了"
           }
         },
         {
@@ -1128,6 +3016,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the same age 同龄"
             ]
+          },
+          "optionsZh": {
+            "A": "天",
+            "B": "星期",
+            "C": "岁；年",
+            "D": "月"
           }
         },
         {
@@ -1161,6 +3055,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "count v. 数数"
             ]
+          },
+          "optionsZh": {
+            "A": "见到",
+            "B": "学习",
+            "C": "帮助",
+            "D": "数数"
           }
         },
         {
@@ -1194,7 +3094,223 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "new friends 新朋友"
             ]
+          },
+          "optionsZh": {
+            "A": "老的；旧的",
+            "B": "新的",
+            "C": "大的",
+            "D": "相同的"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Dora's First Day at a New School",
+          "zh": "多拉在新学校的第一天",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Dora is from America, but she studies in Shanghai now.",
+          "zh": "多拉来自美国，但是她现在在上海学习。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Dora and her parents live near her new school.",
+          "zh": "多拉和她的父母住在她的新学校附近。",
+          "words": [
+            {
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲（或母亲）；家长"
+            },
+            {
+              "w": "near",
+              "pos": "prep.",
+              "zh": "在……附近；靠近"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She is in [[28|Grade]] Seven.",
+          "zh": "她在七年级。",
+          "words": [
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级；成绩等级"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "On her [[29|first]] school day, Dora's classmate Li Ting says to her, \"Hi, I'm Li Ting.",
+          "zh": "在她上学的第一天，多拉的同学李婷对她说：“你好，我是李婷。",
+          "words": [
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Nice to meet you!",
+          "zh": "很高兴见到你！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you like [[30|our]] classroom?\"",
+          "zh": "你喜欢我们的教室吗？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Dora says, \"Yes.",
+          "zh": "多拉说：“喜欢。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[31|But]] I miss (想念) my old class and friends in America.\"",
+          "zh": "但是我想念我以前在美国的班级和朋友们。”",
+          "words": [
+            {
+              "w": "miss",
+              "pos": "v.",
+              "zh": "想念；错过"
+            },
+            {
+              "w": "old",
+              "pos": "adj.",
+              "zh": "以前的；旧的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"Can you tell me some stories [[32|about]] your friends?\" says Li Ting.",
+          "zh": "“你能给我讲一些关于你朋友们的故事吗？”李婷说。",
+          "words": [
+            {
+              "w": "story",
+              "pos": "n.",
+              "zh": "故事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Dora says, \"Yes, of course.",
+          "zh": "多拉说：“好的，当然可以。",
+          "words": [
+            {
+              "w": "of course",
+              "pos": "phr.",
+              "zh": "当然（可以）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I have two good friends at my old school.",
+          "zh": "我在以前的学校有两个好朋友。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They are Lily and Monica.",
+          "zh": "她们是莉莉和莫妮卡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We are the same age.",
+          "zh": "我们年龄相同。",
+          "words": [
+            {
+              "w": "same",
+              "pos": "adj.",
+              "zh": "相同的；同样的"
+            },
+            {
+              "w": "age",
+              "pos": "n.",
+              "zh": "年龄"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We are all thirteen [[33|years]] old.",
+          "zh": "我们都是 13 岁。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We all like sports.",
+          "zh": "我们都喜欢体育运动。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We play basketball every Saturday.\"",
+          "zh": "我们每个星期六都打篮球。”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"It's good to have friends, isn't it?\" says Li Ting.",
+          "zh": "“有朋友是件好事，不是吗？”李婷说。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Dora says, \"Yes, but I can't [[34|see]] them now.\"",
+          "zh": "多拉说：“是的，但是我现在见不到她们。”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "\"Well, it's good to have [[35|new]] friends too,\" Li Ting says.",
+          "zh": "“嗯，有新朋友也是件好事。”李婷说。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "\"We can be friends.",
+          "zh": "“我们可以做朋友。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "And I also like basketball.\"",
+          "zh": "而且我也喜欢篮球。”",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "\"Sure,\" Dora says.",
+          "zh": "“当然可以。”多拉说。",
+          "words": [
+            {
+              "w": "sure",
+              "pos": "adv.",
+              "zh": "当然（可以）；的确"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Now she's happy in the new school.",
+          "zh": "现在她在新学校里很开心。",
+          "words": []
         }
       ]
     },
@@ -1793,7 +3909,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "第52题，满分25分 · 词数100左右",
       "type": "writing",
       "passage": "52. 同学们，进入初中以来，你是不是又结交了许多好朋友？假如你是王华，请你以“**My best friend**”为题，写一篇 100 词左右的英语短文，介绍一下你最好的朋友。\n\n要点：\n1. 介绍好朋友的个人情况（姓名，年龄，班级，年级，外貌，性格，兴趣爱好等）；\n2. 介绍好朋友的家庭成员（祖父母，父母，弟弟，妹妹等）；\n3. 介绍好朋友的学校（学校的样子，科技楼，体育馆，学生中心以及它们的位置等）。\n\n注意：\n1. 必须包含以上所有信息，可在内容提示基础上适当拓展；\n2. 词数 100 左右。文章的标题和开头部分已给出，不计入总词数；\n3. 文章中不得出现任何真实姓名、校名等个人信息，否则不予评分。\n\n**My best friend**\n\nHello! My name is Wang Hua. I have a good friend. _____________________________________________________________",
-      "modelEssay": "**My best friend**\n\nHello! My name is Wang Hua. I have a good friend. His name is Tom Smith, and he is thirteen years old. He is in Class Two, Grade Seven. Tom is tall with short black hair and bright eyes. He is very kind and funny, so everyone likes him. In his free time, he loves playing basketball and playing the guitar.\n\nTom has a big and happy family. There are seven people in his family: his grandparents, his parents, his little brother, his sister and him. They often spend weekends together.\n\nTom's school is big and modern. There is a tall science building across from the library. The gym is next to the sports field, and the student centre is between the library and the gym. Tom loves his family and his school very much!",
+      "modelEssay": "**My best friend**\n\nHello! My name is Wang Hua. I have a good friend. His name is Tom Smith, and he is thirteen years old. He is in Class Two, Grade Seven. Tom is tall with short black hair. He is kind and funny, so everyone likes him. In his free time, he loves playing basketball and playing the guitar.\n\nThere are seven people in Tom's family: his grandparents, parents, little brother, little sister and Tom himself. They often spend weekends together.\n\nTom's school is big and modern. The science building is across from the library. The gym is next to the sports field, and the student centre is between the library and the gym.\n\nI'm lucky to have such a good friend!",
       "handout": {
         "title": "章丘七上期中作文《My best friend》满分写作攻略",
         "corePoints": [
@@ -1812,6 +3928,617 @@ window.JINAN_PAPERS.push({
           "between ... and ... 在……和……之间"
         ],
         "tips": "审题细节极易踩坑：① 注意题目括号里列出的【每一个具体名词】（祖父母、父母、弟弟、妹妹；科技楼、体育馆、学生中心及其位置）都要求“必须包含以上所有信息”，动笔前逐一打钩核对；② 标题和开头已给出不计入词数，正文控制在 100–130 词最稳妥；③ 切勿出现真实同学姓名或学校名称！"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "My best friend",
+          "zh": "我最好的朋友",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Hello!",
+          "zh": "你好！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My name is Wang Hua.",
+          "zh": "我的名字叫王华。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I have a good friend.",
+          "zh": "我有一个好朋友。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "His name is Tom Smith, and he is thirteen years old.",
+          "zh": "他的名字叫汤姆·史密斯，他 13 岁。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He is in Class Two, Grade Seven.",
+          "zh": "他在七年级二班。",
+          "words": [
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级；成绩等级"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Tom is tall with short black hair.",
+          "zh": "汤姆个子高高的，有一头黑色的短发。",
+          "words": [
+            {
+              "w": "tall",
+              "pos": "adj.",
+              "zh": "高的"
+            },
+            {
+              "w": "with",
+              "pos": "prep.",
+              "zh": "有；带有"
+            },
+            {
+              "w": "hair",
+              "pos": "n.",
+              "zh": "头发"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He is kind and funny, so everyone likes him.",
+          "zh": "他善良又风趣，所以大家都喜欢他。",
+          "words": [
+            {
+              "w": "kind",
+              "pos": "adj.",
+              "zh": "善良的；友好的"
+            },
+            {
+              "w": "funny",
+              "pos": "adj.",
+              "zh": "风趣的；好笑的"
+            },
+            {
+              "w": "everyone",
+              "pos": "pron.",
+              "zh": "每个人；大家"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In his free time, he loves playing basketball and playing the guitar.",
+          "zh": "空闲时间里，他很喜欢打篮球和弹吉他。",
+          "words": [
+            {
+              "w": "free time",
+              "pos": "phr.",
+              "zh": "空闲时间"
+            },
+            {
+              "w": "guitar",
+              "pos": "n.",
+              "zh": "吉他"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There are seven people in Tom's family: his grandparents, parents, little brother, little sister and Tom himself.",
+          "zh": "汤姆家里有七口人：他的祖父母、父母、弟弟、妹妹，还有汤姆自己。",
+          "words": [
+            {
+              "w": "grandparent",
+              "pos": "n.",
+              "zh": "祖父；祖母（grandparents 祖父母）"
+            },
+            {
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲（或母亲）；家长"
+            },
+            {
+              "w": "himself",
+              "pos": "pron.",
+              "zh": "他自己"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They often spend weekends together.",
+          "zh": "他们经常在一起过周末。",
+          "words": [
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "度过；花费"
+            },
+            {
+              "w": "weekend",
+              "pos": "n.",
+              "zh": "周末"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Tom's school is big and modern.",
+          "zh": "汤姆的学校又大又现代化。",
+          "words": [
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代化的；现代的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The science building is across from the library.",
+          "zh": "科技楼在图书馆的对面。",
+          "words": [
+            {
+              "w": "science",
+              "pos": "n.",
+              "zh": "科学"
+            },
+            {
+              "w": "building",
+              "pos": "n.",
+              "zh": "建筑；楼房"
+            },
+            {
+              "w": "across from",
+              "pos": "phr.",
+              "zh": "在……对面"
+            },
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The gym is next to the sports field, and the student centre is between the library and the gym.",
+          "zh": "体育馆在运动场旁边，学生中心在图书馆和体育馆之间。",
+          "words": [
+            {
+              "w": "gym",
+              "pos": "n.",
+              "zh": "体育馆；健身房"
+            },
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场"
+            },
+            {
+              "w": "centre",
+              "pos": "n.",
+              "zh": "中心；中央"
+            },
+            {
+              "w": "between",
+              "pos": "prep.",
+              "zh": "在……（两者）之间"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I'm lucky to have such a good friend!",
+          "zh": "有这么好的一个朋友，我真幸运！",
+          "words": [
+            {
+              "w": "lucky",
+              "pos": "adj.",
+              "zh": "幸运的"
+            },
+            {
+              "w": "such",
+              "pos": "adj.",
+              "zh": "这样的；如此的"
+            }
+          ]
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 介绍人物：把“好朋友本人”“他的家人”“他的学校”三样事情依次介绍清楚",
+          "audience": "读这篇短文的老师和同学——他们不认识你的朋友，要靠你的介绍知道他是谁、家里有谁、学校什么样",
+          "person": "介绍朋友用第三人称单数（he / his / him / Tom）；说他一家人用 they；最后说自己的心情用第一人称（I）",
+          "tense": "全文用一般现在时（is, are, likes, loves, spend），因为写的是现在的情况和平时的习惯。主语是 he 或 everyone 时，动词要加 s",
+          "wordLimit": "100 词左右，标题和开头部分已给出，不计入总词数。“左右”按 90–110 词把握",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My best friend",
+            "Hello! My name is Wang Hua. I have a good friend."
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 姓名和年龄",
+              "quote": "His name is Tom Smith, and he is thirteen years old."
+            },
+            {
+              "point": "要点 1 · 班级和年级",
+              "quote": "He is in Class Two, Grade Seven."
+            },
+            {
+              "point": "要点 1 · 外貌",
+              "quote": "Tom is tall with short black hair."
+            },
+            {
+              "point": "要点 1 · 性格",
+              "quote": "He is kind and funny, so everyone likes him."
+            },
+            {
+              "point": "要点 1 · 兴趣爱好",
+              "quote": "In his free time, he loves playing basketball and playing the guitar."
+            },
+            {
+              "point": "要点 2 · 家庭成员（祖父母、父母、弟弟、妹妹）",
+              "quote": "There are seven people in Tom's family: his grandparents, parents, little brother, little sister and Tom himself."
+            },
+            {
+              "point": "要点 3 · 学校的样子",
+              "quote": "Tom's school is big and modern."
+            },
+            {
+              "point": "要点 3 · 科技楼、体育馆、学生中心和它们的位置",
+              "quote": [
+                "The science building is across from the library.",
+                "The gym is next to the sports field, and the student centre is between the library and the gym."
+              ]
+            }
+          ],
+          "notes": [
+            "题目写着“必须包含以上所有信息”：括号里的每一项都要写到。个人情况有姓名、年龄、班级、年级、外貌、性格、爱好；家庭成员有祖父母、父母、弟弟、妹妹；学校有样子、科技楼、体育馆、学生中心和位置。动笔前在卷子上逐项打钩。",
+            "要点 3 写的是“好朋友的学校”，所以用 Tom's school，不要写成 my school。",
+            "“弟弟”“妹妹”要写成 little brother、little sister。只写 sister，别人分不清是姐姐还是妹妹。",
+            "标题和 Hello! My name is Wang Hua. I have a good friend. 已经印在卷子上，直接接着往下写，不用再介绍一遍王华。",
+            "不能写真实姓名和校名：朋友用编的英文名，学校只写 Tom's school，不写校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 朋友本人（开头已给出，自己写约 46 词）",
+            "content": "姓名、年龄 1 句 → 班级、年级 1 句 → 外貌 1 句 → 性格 1 句 → 爱好 1 句。",
+            "purpose": "完成要点 1。这一段要写的小项最多，所以每句只管一两项，按题目括号里的顺序写，不容易漏。"
+          },
+          {
+            "part": "第 2 段 · 朋友的家人（约 22 词）",
+            "content": "一共几口人、都有谁 1 句 → 一家人平时做什么 1 句。",
+            "purpose": "完成要点 2。先说总数，再把家人一个一个列出来；后面补一句周末的事，家人就不只是一串名单。"
+          },
+          {
+            "part": "第 3 段 · 朋友的学校（约 33 词）",
+            "content": "学校的样子 1 句 → 科技楼的位置 1 句 → 体育馆和学生中心的位置 1 句。",
+            "purpose": "完成要点 3。先说整体，再说三个地方各在哪里，读的人能在脑子里画出一张小地图。"
+          },
+          {
+            "part": "第 4 段 · 结尾（8 词）",
+            "content": "说一句自己的心情：有这样的朋友很幸运。",
+            "purpose": "回到标题 My best friend，让文章有头有尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "先审题：把要写的小项列出来，定好人称和时态",
+            "detail": "这道题有三个要点，每个要点的括号里还有好几个小项。先在草稿纸上写三行：① 姓名、年龄、班级、年级、外貌、性格、爱好；② 祖父母、父母、弟弟、妹妹；③ 学校的样子、科技楼、体育馆、学生中心、位置。再定两件事：写的是“他”，所以用 he / his；写的是现在的情况，所以用一般现在时，动词该加 s 的要加 s。",
+            "why": "题目要求“必须包含以上所有信息”，少写一项就少一个要点。先列清单，后面照着写就不会漏。"
+          },
+          {
+            "title": "接着给出的开头，写姓名、年龄、班级、年级",
+            "detail": "卷子上已经写了 I have a good friend.，下一句马上告诉读者这个朋友是谁。姓名和年龄用 and 连成一句：His name is …, and he is thirteen years old. 注意 years 要加 s。班级和年级写成 in Class Two, Grade Seven：英语里先说班、后说年级，和中文“七年级二班”的顺序正好相反；Class、Two、Grade、Seven 四个词的首字母都要大写，中间用逗号隔开。",
+            "write": [
+              "His name is Tom Smith, and he is thirteen years old.",
+              "He is in Class Two, Grade Seven."
+            ],
+            "why": "两句话写完四个小项，紧紧接住上一句的 a good friend，读起来很顺。"
+          },
+          {
+            "title": "写外貌和性格：先写看得见的，再写相处中感觉到的",
+            "detail": "外貌写个子和头发就够了。tall 是形容词，前面用 is；头发是他“有”的东西，用 with 接在后面：with short black hair（有黑色的短头发）。hair 指头发时一般不可数，不加 s，前面也不加 a。性格用两个形容词 kind and funny，再用 so 说出结果：so everyone likes him。everyone 看着像很多人，在语法上却算单数，所以 like 要加 s。",
+            "write": [
+              "Tom is tall with short black hair.",
+              "He is kind and funny, so everyone likes him."
+            ],
+            "why": "用 with 把两个外貌特点放进一句，比连写两句 He is … He has … 更紧凑。so 把“性格好”和“大家喜欢他”连起来，句子之间就有了关系。"
+          },
+          {
+            "title": "写兴趣爱好：love 后面用动词加 ing",
+            "detail": "用 In his free time（在他空闲的时候）开头，句子就不会每次都从 He 开始。love 后面接 playing，两个爱好用 and 连起来，前后都写成 playing 的形式。最容易错的是 the：打球不加 the，写 playing basketball；弹乐器要加 the，写 playing the guitar。",
+            "write": "In his free time, he loves playing basketball and playing the guitar.",
+            "why": "一项运动加一样乐器，内容具体；而且把“球类不加 the、乐器加 the”这两个用法都写对了，老师能看出你的基本功。"
+          },
+          {
+            "title": "写家庭成员：先说总数，再逐个列出来",
+            "detail": "用 There are … people in Tom's family 说有几口人。people 是复数，所以用 are，不用 is。后面写冒号，再把家人列出来，最后一个人前面加 and。列完要数一遍：祖父母 2 人，父母 2 人，弟弟 1 人，妹妹 1 人，加上汤姆自己，正好 7 人，和前面的 seven 对得上。接着补一句他们常做的事，“过周末”用 spend weekends。",
+            "write": [
+              "There are seven people in Tom's family: his grandparents, parents, little brother, little sister and Tom himself.",
+              "They often spend weekends together."
+            ],
+            "why": "一句话把题目括号里的家人全部写到，不会漏。后面那句是题目允许的“适当拓展”，让人感到这一家人很亲近。"
+          },
+          {
+            "title": "写学校：先说整体样子，再说三个地方在哪里",
+            "detail": "先用两个形容词总说：big and modern（又大又现代化）。再写位置，用“地方 + is + 位置词 + 另一个地方”这个句子就行。三个地方用三个不同的位置词：across from（在……对面）、next to（在……旁边）、between … and …（在……和……之间）。后两个地方用 and 连成一句。写完在草稿纸上画一下，看看位置有没有互相矛盾。",
+            "write": [
+              "Tom's school is big and modern.",
+              "The science building is across from the library.",
+              "The gym is next to the sports field, and the student centre is between the library and the gym."
+            ],
+            "why": "题目不只要写出三个地方，还要写“它们的位置”。每个地方都有自己的位置词，这个要点才算写完整；换着用位置词，句子也不重复。"
+          },
+          {
+            "title": "结尾用一句话说心情，回到标题",
+            "detail": "前面都在介绍朋友，最后轮到你说一句心里话。lucky 是“幸运的”，be lucky to do sth. 就是“做某事很幸运”。such a good friend 是“这么好的一个朋友”，注意 a 放在 such 的后面。",
+            "write": "I'm lucky to have such a good friend!",
+            "why": "标题是“我最好的朋友”，结尾说有这样的朋友很幸运，正好和标题、开头接上。只写一句，不占多少词数。"
+          },
+          {
+            "title": "写完检查五件事",
+            "detail": "① 对着草稿纸上的清单，看每个小项有没有写到；② 看动词：he、everyone 后面有没有加 s（loves, likes），There are 后面是不是复数；③ 看大小写：Class Two, Grade Seven 和 Tom Smith 的首字母大写；④ 看词数：自己写的部分有 109 词，在 90–110 词之间；⑤ 看有没有写出真实的姓名或校名。",
+            "why": "漏加 s、忘记大写都是小错，但错一处就可能丢分。用一两分钟检查，这些分都能保住。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照满分的要求",
+            "detail": "满分作文要做到：要点写全，语法和用词准确，句子之间连得上，词数合适，格式和注意事项都照题目来。下面逐条对照。"
+          },
+          {
+            "aspect": "内容 · 要点齐全",
+            "detail": "要点 1 的七个小项用 5 句写完；要点 2 的祖父母、父母、弟弟、妹妹都在一句里列出来，人数也对得上；要点 3 写了学校的样子和三个地方各自的位置。还加了“一起过周末”和“有这样的朋友很幸运”，都和主题有关，没有跑题。"
+          },
+          {
+            "aspect": "语言 · 准确，有变化",
+            "detail": "一般现在时从头用到尾，likes、loves 都加了 s。句子不全是 He is …：有 with 短语（with short black hair）、so 连接的句子、In his free time 开头的句子、There are … 的句子，还有 between … and …。用的都是七年级学过或看得懂的词。"
+          },
+          {
+            "aspect": "结构 · 一段写一件事",
+            "detail": "第 1 段写人，第 2 段写家人，第 3 段写学校，第 4 段写心情，顺序和题目的三个要点一样，老师找要点很容易。每一段的第一句都告诉读者这一段要讲什么。"
+          },
+          {
+            "aspect": "词数与规范",
+            "detail": "自己写的部分有 109 词，符合“100 词左右”。标题和开头照抄，没有改动。人名是编的，没有写校名，符合注意事项第 3 条。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "He like playing basketball. Everyone like him.",
+            "right": "He likes playing basketball. Everyone likes him.",
+            "why": "主语是 he 或 everyone 时，一般现在时的动词要加 s。everyone 意思是“每个人”，在语法上算单数。"
+          },
+          {
+            "wrong": "He can play the basketball and play guitar.",
+            "right": "He can play basketball and play the guitar.",
+            "why": "打球不加 the，弹乐器要加 the，这里正好写反了。"
+          },
+          {
+            "wrong": "He is thirteen year old.",
+            "right": "He is thirteen years old.",
+            "why": "13 岁超过 1 岁，year 要用复数 years。"
+          },
+          {
+            "wrong": "He is in grade seven, class two.",
+            "right": "He is in Class Two, Grade Seven.",
+            "why": "英语里通常先说班级、再说年级；写具体的班和年级时，每个词的首字母都要大写。"
+          },
+          {
+            "wrong": "He is short black hair.",
+            "right": "He has short black hair.",
+            "why": "人不能“是”头发，只能“有”头发，所以用 has；也可以像范文那样写 with short black hair。"
+          },
+          {
+            "wrong": "There is seven people in his family.",
+            "right": "There are seven people in his family.",
+            "why": "people 是复数，前面又有 seven，要用 There are。"
+          },
+          {
+            "wrong": "The gym is next the sports field.",
+            "right": "The gym is next to the sports field.",
+            "why": "“在……旁边”是 next to，两个词要一起用，不能漏掉 to。across from 也一样，不能漏掉 from。"
+          },
+          {
+            "wrong": "家人只写 his parents and his sister",
+            "right": "his grandparents, parents, little brother, little sister",
+            "why": "题目点名要写祖父母、父母、弟弟、妹妹，少一个就漏一项。妹妹要写 little sister，只写 sister 看不出是妹妹。"
+          },
+          {
+            "wrong": "写上自己同学的真名，或写出自己学校的名字",
+            "right": "用编的名字 Tom Smith，学校写 Tom's school",
+            "why": "题目写明，出现真实姓名、校名等个人信息“不予评分”，整篇可能都没有分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "... years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "note": "1 岁写 one year old，2 岁起用 years",
+            "inEssay": "he is thirteen years old",
+            "inEssayZh": "他 13 岁"
+          },
+          {
+            "w": "in Class ..., Grade ...",
+            "pos": "phr.",
+            "zh": "在……年级……班",
+            "note": "先写班、后写年级，首字母大写",
+            "inEssay": "in Class Two, Grade Seven",
+            "inEssayZh": "在七年级二班"
+          },
+          {
+            "w": "with",
+            "pos": "prep.",
+            "zh": "有；带有",
+            "note": "写外貌：with long hair 有一头长发",
+            "inEssay": "with short black hair",
+            "inEssayZh": "有一头黑色的短发"
+          },
+          {
+            "w": "kind",
+            "pos": "adj.",
+            "zh": "善良的；友好的",
+            "note": "作名词时是“种类”：many kinds of animals",
+            "inEssay": "He is kind and funny",
+            "inEssayZh": "他善良又风趣"
+          },
+          {
+            "w": "funny",
+            "pos": "adj.",
+            "zh": "风趣的；好笑的",
+            "note": "由 fun 双写 n 再加 y",
+            "inEssay": "kind and funny",
+            "inEssayZh": "善良又风趣"
+          },
+          {
+            "w": "in one's free time",
+            "pos": "phr.",
+            "zh": "在某人空闲的时候",
+            "note": "one's 换成 my / his / her",
+            "inEssay": "In his free time",
+            "inEssayZh": "在他空闲的时候"
+          },
+          {
+            "w": "love doing sth.",
+            "pos": "phr.",
+            "zh": "很喜欢做某事",
+            "note": "like doing sth. 喜欢做某事",
+            "inEssay": "he loves playing basketball",
+            "inEssayZh": "他很喜欢打篮球"
+          },
+          {
+            "w": "play the guitar",
+            "pos": "phr.",
+            "zh": "弹吉他",
+            "note": "乐器前加 the；球类前不加",
+            "inEssay": "playing the guitar",
+            "inEssayZh": "弹吉他"
+          },
+          {
+            "w": "grandparents",
+            "pos": "n.",
+            "zh": "祖父母；外祖父母",
+            "note": "单数 grandparent 只指其中一位",
+            "inEssay": "his grandparents",
+            "inEssayZh": "他的祖父母"
+          },
+          {
+            "w": "spend",
+            "pos": "v.",
+            "zh": "度过；花费",
+            "inEssay": "spend weekends together",
+            "inEssayZh": "在一起过周末"
+          },
+          {
+            "w": "modern",
+            "pos": "adj.",
+            "zh": "现代化的；现代的",
+            "inEssay": "big and modern",
+            "inEssayZh": "又大又现代化"
+          },
+          {
+            "w": "science building",
+            "pos": "phr.",
+            "zh": "科技楼",
+            "inEssay": "The science building",
+            "inEssayZh": "科技楼"
+          },
+          {
+            "w": "across from",
+            "pos": "phr.",
+            "zh": "在……对面",
+            "inEssay": "across from the library",
+            "inEssayZh": "在图书馆的对面"
+          },
+          {
+            "w": "next to",
+            "pos": "phr.",
+            "zh": "在……旁边；紧挨着",
+            "inEssay": "next to the sports field",
+            "inEssayZh": "在运动场旁边"
+          },
+          {
+            "w": "student centre",
+            "pos": "phr.",
+            "zh": "学生中心",
+            "note": "centre 是英式写法，美式写 center",
+            "inEssay": "the student centre",
+            "inEssayZh": "学生中心"
+          },
+          {
+            "w": "between ... and ...",
+            "pos": "phr.",
+            "zh": "在……和……之间",
+            "inEssay": "between the library and the gym",
+            "inEssayZh": "在图书馆和体育馆之间"
+          },
+          {
+            "w": "lucky",
+            "pos": "adj.",
+            "zh": "幸运的",
+            "note": "名词 luck 运气",
+            "inEssay": "I'm lucky to have such a good friend!",
+            "inEssayZh": "有这么好的一个朋友，我真幸运！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Tom is tall with short black hair.",
+            "zh": "汤姆个子高高的，有一头黑色的短发。",
+            "pattern": "人 + is + 形容词 + with + 外貌特点",
+            "note": "用 with 接着说另一个外貌特点，不用再写一句 He has …。换成别的内容：My sister is short with long hair. / He is thin with big eyes."
+          },
+          {
+            "en": "He is kind and funny, so everyone likes him.",
+            "zh": "他善良又风趣，所以大家都喜欢他。",
+            "pattern": "原因, so + 结果",
+            "note": "so 前面写原因，后面写结果。英语里用了 so，就不再用 because。换成别的内容：She is very friendly, so she has many friends."
+          },
+          {
+            "en": "In his free time, he loves playing basketball and playing the guitar.",
+            "zh": "空闲时间里，他很喜欢打篮球和弹吉他。",
+            "pattern": "In one's free time, 人 + love(s) doing … and doing …",
+            "note": "把时间放在句首，句子开头就有了变化。and 前后的形式要一样，都用 doing。换成别的内容：In her free time, she loves reading books and singing songs."
+          },
+          {
+            "en": "There are seven people in Tom's family: his grandparents, parents, little brother, little sister and Tom himself.",
+            "zh": "汤姆家里有七口人：他的祖父母、父母、弟弟、妹妹，还有汤姆自己。",
+            "pattern": "There are + 数字 + people in one's family: A, B, C and D",
+            "note": "先说总数，冒号后面列出每个人，最后一个人前面加 and。写完数一数，人数要对得上。换成别的内容：There are three people in my family: my father, my mother and me."
+          },
+          {
+            "en": "The gym is next to the sports field, and the student centre is between the library and the gym.",
+            "zh": "体育馆在运动场旁边，学生中心在图书馆和体育馆之间。",
+            "pattern": "地方 A is next to B, and 地方 C is between D and E",
+            "note": "介绍位置时，用 and 把两个地方连成一句。between 后面要写两个地方，中间用 and。换成别的内容：My desk is next to the window, and my bookcase is between the desk and the bed."
+          }
+        ],
+        "officialNote": "原卷参考范文要点齐全，也没有明显的语法错误，但有三处可以写得更好：自己写的部分有 124 词，比“100 词左右”多了不少；题目要写“妹妹”，原文只写 his sister，看不出是姐姐还是妹妹；最后一句说汤姆爱他的家和学校，没有回到“我最好的朋友”这个题目。本范文把 sister 写成 little sister，删去可有可无的词，结尾改成 I'm lucky to have such a good friend!，自己写的部分有 109 词。",
+        "wordCount": "正文 109 词（不含题目已给出的标题和开头）"
       }
     }
   ]

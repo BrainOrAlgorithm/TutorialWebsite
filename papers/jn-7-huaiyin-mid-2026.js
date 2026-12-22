@@ -4465,7 +4465,45 @@ window.JINAN_PAPERS.push({
               "carrot n. 胡萝卜"
             ]
           },
-          "stemZh": "A：这是什么？\nB：______。"
+          "stemZh": "A：这是什么？\nB：______。",
+          "sit": {
+            "en": "It's a carrot.",
+            "zh": "它是一根胡萝卜。",
+            "see": "图里是一根胡萝卜，上面带着叶子。",
+            "ask": "A 问 What's this?（这是什么？）B 要说出图里东西的名称：胡萝卜。\nA 用了 is（What's 是 What is 的缩写），所以 B 也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。A 说 this（这个），回答时用 It（它）代替。"
+              ],
+              [
+                "a",
+                "一根",
+                "说一个东西，名词前面要加 a 或 an。carrot 开头读的不是元音（元音是 a、e、i 这类音），所以用 a。"
+              ],
+              [
+                "carrot",
+                "胡萝卜",
+                "carrot 是“胡萝卜”，中间有两个 r。只有一根，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "This is a carrot.",
+                "用 This is（这是）开头"
+              ]
+            ],
+            "e": "不要写成 It's carrot. 胡萝卜能一根一根数，说一根时前面要加 a。",
+            "k": "回答“这是什么”：It's + a / an + 东西的名称",
+            "w": [
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4493,7 +4531,58 @@ window.JINAN_PAPERS.push({
               "room n. 房间"
             ]
           },
-          "stemZh": "A：你的房间里有什么？\nB：______。"
+          "stemZh": "A：你的房间里有什么？\nB：______。",
+          "sit": {
+            "en": "I have a guitar in my room.",
+            "zh": "我房间里有一把吉他。",
+            "see": "图里是一把吉他。",
+            "ask": "A 问 What do you have in your room?（你房间里有什么？）B 要说自己房间里有什么东西，看图是一把吉他。\nA 用了 do you have，问的是现在的情况，所以 B 用一般现在时（说现在或平时的情况），写 I have。",
+            "parts": [
+              [
+                "I have",
+                "有",
+                "I have 是“我有”。A 问 do you have（你有），B 说自己，把 you 换成 I（我）。主语是 I，所以用 have，不用 has。"
+              ],
+              [
+                "a guitar",
+                "一把吉他",
+                "guitar 是“吉他”。这里说一把，前面加 a。"
+              ],
+              [
+                "in my room",
+                "我房间里",
+                "in 是“在……里”。A 说 your room（你的房间），B 说自己，要把 your（你的）换成 my（我的）。"
+              ]
+            ],
+            "also": [
+              [
+                "I have a guitar.",
+                "A 已经问了房间里，in my room 可以不写"
+              ],
+              [
+                "There is a guitar in my room.",
+                "用 There is（某处有）来说"
+              ],
+              [
+                "I've got a guitar in my room.",
+                "have got 也是“有”，I've 是 I have 的缩写"
+              ]
+            ],
+            "e": "常见的错有两个：照抄问句，写成 in your room，说自己的房间要用 my；写成 There has a guitar，说“某处有”用 There is，不用 has。",
+            "k": "说自己有什么：I have a + 东西 + in + 地点.",
+            "w": [
+              [
+                "guitar",
+                "n.",
+                "吉他"
+              ],
+              [
+                "have",
+                "v.",
+                "有"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4517,7 +4606,54 @@ window.JINAN_PAPERS.push({
               "birthday n. 生日"
             ]
           },
-          "stemZh": "A：______？\nB：她 12 岁。"
+          "stemZh": "A：______？\nB：她 12 岁。",
+          "sit": {
+            "en": "How old is Lucy?",
+            "zh": "露西多大了？",
+            "see": "图里有一个孩子戴着生日帽，坐在生日蛋糕前，旁边站着两个大人。右下角写着名字 Lucy。",
+            "ask": "B 回答 She is 12 years old.（她 12 岁。）说的是年龄，所以 A 用 How old（多大年龄）来问。\nShe（她）指图里过生日的 Lucy（露西）。A 是第一个说话的人，要把名字说出来，B 才知道问的是谁。\nB 用了 is，所以 A 也用 is。",
+            "parts": [
+              [
+                "How old",
+                "多大了",
+                "How 是“多么；怎样”，old 是“……岁的；年老的”。How old 合起来问年龄。"
+              ],
+              [
+                "is",
+                "",
+                "Lucy 只有一个人，所以用 is。问句里 is 要放在 Lucy 前面。"
+              ],
+              [
+                "Lucy",
+                "露西",
+                "图里写着名字 Lucy，所以问的是她。人名首字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "How old is Lucy now?",
+                "多了 now（现在）"
+              ],
+              [
+                "How old is Lucy this year?",
+                "多了 this year（今年）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How old Lucy is?，问句里 is 要放在 Lucy 前面；写成 How old are Lucy?，Lucy 只有一个人，要用 is。",
+            "k": "问一个人的年龄：How old is + 人?",
+            "w": [
+              [
+                "how old",
+                "phr.",
+                "多大年龄"
+              ],
+              [
+                "… years old",
+                "phr.",
+                "……岁"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4559,7 +4695,63 @@ window.JINAN_PAPERS.push({
               "healthy adj. 健康的"
             ]
           },
-          "stemZh": "A：______？\nB：是的。运动让我健康。"
+          "stemZh": "A：______？\nB：是的。运动让我健康。",
+          "sit": {
+            "en": "Do you like playing ping-pong?",
+            "zh": "你喜欢打乒乓球吗？",
+            "see": "图里有两个男孩站在球台两边，手里拿着球拍，正在打乒乓球。",
+            "ask": "B 回答 Yes, I do.（是的。）用 I do 回答，说明 A 是用 Do you 开头来问的。\nB 又说 Sport makes me healthy.（运动使我健康。）图里的运动是打乒乓球，所以 A 问的是“你喜欢打乒乓球吗”。\nB 用了 do，说的是平时的情况，所以 A 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "Do you",
+                "你",
+                "like（喜欢）是动词，变成问句要请 do 来帮忙，放在 you（你）前面。A 是在问 B，所以用 you。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 Do，所以用原形。"
+              ],
+              [
+                "playing",
+                "打",
+                "play 后面接球类运动，是“打（球）”。like 后面再接一个动词时，可以给这个动词加 -ing，写成 playing，也可以写成 to play。"
+              ],
+              [
+                "ping-pong",
+                "乒乓球",
+                "ping-pong 是“乒乓球”。play 后面接球类运动时，中间不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Do you like to play ping-pong?",
+                "like 后面也可以用 to + 动词原形"
+              ],
+              [
+                "Do you often play ping-pong?",
+                "问的是“你经常打乒乓球吗”，often 是“经常”"
+              ],
+              [
+                "Do you enjoy playing ping-pong?",
+                "enjoy 也是“喜欢”，它后面的动词只能加 -ing"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Are you like playing ping-pong?，like 是动词，要用 Do 来问；写成 Do you like play ping-pong?，like 后面的 play 要加 -ing 或者前面加 to。",
+            "k": "问喜不喜欢做某事：Do you like + 动词 -ing …?",
+            "w": [
+              [
+                "play ping-pong",
+                "phr.",
+                "打乒乓球"
+              ],
+              [
+                "healthy",
+                "adj.",
+                "健康的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4582,7 +4774,55 @@ window.JINAN_PAPERS.push({
               "family tree 家庭树"
             ]
           },
-          "stemZh": "A：Sally 是谁？\nB：______。"
+          "stemZh": "A：Sally 是谁？\nB：______。",
+          "sit": {
+            "en": "She is my sister.",
+            "zh": "她是我的姐姐（或妹妹）。",
+            "see": "图里是一张家庭关系图。上面是 dad（爸爸）和 mum（妈妈），下面是 me（我）和 Sally（萨莉）。",
+            "ask": "A 问 Who is Sally?（萨莉是谁？）B 要说萨莉和自己是什么关系。\n图里的 me（我）和 Sally 都连在爸爸妈妈下面，说明两个人是同一对父母的孩子。Sally 是女孩，所以她是“我”的姐姐或妹妹。\nA 用了 is，所以 B 也用 is。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Sally（萨莉），她是女孩，所以用 She。"
+              ],
+              [
+                "is",
+                "是",
+                "She 只有一个人，所以用 is。"
+              ],
+              [
+                "my",
+                "我的",
+                "my 是“我的”，放在 sister 前面。图里写的 me 是“我”，不能直接放在 sister 前面。"
+              ],
+              [
+                "sister",
+                "姐姐（或妹妹）",
+                "sister 可以是“姐姐”，也可以是“妹妹”，英文用同一个词。图里看不出谁大，写 sister 就可以。"
+              ]
+            ],
+            "also": [
+              [
+                "Sally is my sister.",
+                "不用 She，直接写名字"
+              ]
+            ],
+            "e": "不要写成 She is me sister. 说“我的”要用 my，me 是“我”。",
+            "k": "回答某人是谁：She / He is my + 家人的称呼.",
+            "w": [
+              [
+                "sister",
+                "n.",
+                "姐姐；妹妹"
+              ],
+              [
+                "who",
+                "pron.",
+                "谁"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

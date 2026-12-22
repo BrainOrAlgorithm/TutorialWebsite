@@ -4660,7 +4660,9 @@ window.JINAN_PAPERS.push({
             "Glad to meet you, too.",
             "Glad to meet you too.",
             "Pleased to meet you, too.",
-            "Pleased to meet you too."
+            "Pleased to meet you too.",
+            "It's nice to meet you, too.",
+            "It's nice to meet you too."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 初次见面问候应答",
@@ -4672,7 +4674,59 @@ window.JINAN_PAPERS.push({
               "Nice to meet you. 很高兴认识你。",
               "too 也"
             ]
-          }
+          },
+          "sit": {
+            "en": "Nice to meet you, too!",
+            "zh": "我也很高兴认识你！",
+            "see": "图里一个女孩和一个男孩面对面站着，都背着书包，笑着互相挥手。",
+            "ask": "第一个人说 Nice to meet you!（很高兴认识你！）这是第一次见面时说的客气话。\n第二个人要用同样的话来回，再加上“也”，说“我也很高兴认识你”。",
+            "parts": [
+              [
+                "Nice",
+                "很高兴",
+                "nice 是“令人愉快的”。这句话完整的说法是 It's nice to meet you, too.，平时说话常把 It's 省掉，直接用 Nice 开头。"
+              ],
+              [
+                "to meet you,",
+                "认识你",
+                "meet 是“遇见；认识”。to 后面用动词原形，所以写 meet。"
+              ],
+              [
+                "too!",
+                "也",
+                "too 是“也”，放在句子最后。前面的逗号可以写，也可以不写。"
+              ]
+            ],
+            "also": [
+              [
+                "Glad to meet you, too.",
+                "glad 是“高兴的”，意思一样"
+              ],
+              [
+                "Pleased to meet you, too.",
+                "pleased 也是“高兴的”，听起来更正式一点"
+              ],
+              [
+                "Nice to meet you as well.",
+                "as well 也是“也”，前面不用加逗号"
+              ]
+            ],
+            "e": "不要写成 Fine, thank you. 这句是回答 How are you?（你好吗？）的，和 Nice to meet you! 对不上。",
+            "k": "回应“很高兴认识你”：Nice to meet you, too.",
+            "w": [
+              [
+                "meet",
+                "v.",
+                "遇见；认识"
+              ],
+              [
+                "too",
+                "adv.",
+                "也（放在句子最后）"
+              ]
+            ]
+          },
+          "stemZh": "—很高兴认识你！\n—______"
         },
         {
           "id": "62",
@@ -4696,7 +4750,55 @@ window.JINAN_PAPERS.push({
               "eraser 橡皮",
               "in English 用英语"
             ]
-          }
+          },
+          "sit": {
+            "en": "It's an eraser.",
+            "zh": "它是一块橡皮。",
+            "see": "图里是一块橡皮，外面有蓝色的套。",
+            "ask": "第一个人问 What's this in English?（这个用英语怎么说？）第二个人要说出图里东西的英文名称：橡皮。\n问句用了 is（What's 是 What is 的缩写），所以回答也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。问句说 this（这个），回答时用 It（它）代替。"
+              ],
+              [
+                "an",
+                "一块",
+                "说一个东西，名词前面要加 a 或 an。eraser 开头读的是元音（像 e、i 这类音），所以用 an，不用 a。"
+              ],
+              [
+                "eraser",
+                "橡皮",
+                "eraser 是“橡皮”。只有一块，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "This is an eraser.",
+                "用 This is（这是）开头"
+              ],
+              [
+                "It's a rubber.",
+                "rubber 也是“橡皮”，英国人常这样说。它开头读的不是元音，所以用 a"
+              ]
+            ],
+            "e": "常见的错有两个：写成 It's a eraser，eraser 前面要用 an；写成 Its an eraser，It 和 s 中间漏了一撇，Its 的意思是“它的”。",
+            "k": "回答“这是什么”：It's + a / an + 东西的名称",
+            "w": [
+              [
+                "eraser",
+                "n.",
+                "橡皮"
+              ],
+              [
+                "in English",
+                "phr.",
+                "用英语"
+              ]
+            ]
+          },
+          "stemZh": "—这个用英语怎么说？\n—______"
         },
         {
           "id": "63",
@@ -4720,7 +4822,55 @@ window.JINAN_PAPERS.push({
               "under 在……下面",
               "desk 书桌；课桌"
             ]
-          }
+          },
+          "sit": {
+            "en": "It's under the desk.",
+            "zh": "它在课桌下面。",
+            "see": "图里有一张课桌，课桌下面的地上有一本蓝色的书。",
+            "ask": "第一个人问 Where is the book, Lily?（莉莉，那本书在哪里？）Where（哪里）问的是位置，所以莉莉要说书在哪里。\n看图，书在课桌下面。问句用了 is，所以回答也用 is。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）代替问句里的 the book（那本书）。这里的 is 是“在”的意思。"
+              ],
+              [
+                "under",
+                "下面",
+                "under 是“在……下面”，放在 the desk 前面。英文先说“下面”，再说“课桌”，和中文的顺序相反。"
+              ],
+              [
+                "the desk",
+                "课桌",
+                "desk 是“书桌；课桌”。说的是图里的这张课桌，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "The book is under the desk.",
+                "不用 It，直接写 The book（那本书）"
+              ],
+              [
+                "It's on the floor under the desk.",
+                "多了 on the floor（在地板上），说得更细"
+              ]
+            ],
+            "e": "常见的错有两个：写成 on the desk，on 是“在……上面”，和图不一样；写成 under desk，漏了 the。",
+            "k": "回答在哪里：It's + under / on / in + the + 物品",
+            "w": [
+              [
+                "under",
+                "prep.",
+                "在……下面"
+              ],
+              [
+                "desk",
+                "n.",
+                "书桌；课桌"
+              ]
+            ]
+          },
+          "stemZh": "—莉莉，那本书在哪里？\n—______"
         },
         {
           "id": "64",
@@ -4741,7 +4891,61 @@ window.JINAN_PAPERS.push({
               "sheep 绵羊",
               "How many …? 多少……？"
             ]
-          }
+          },
+          "sit": {
+            "en": "How many sheep does Lily have?",
+            "zh": "莉莉有多少只绵羊？",
+            "see": "图里的草地上有两只绵羊。",
+            "ask": "第二个人回答 Lily has two.（莉莉有两只。）two（二）是数量，所以第一个人问的是“多少”，用 How many 开头。\n看图，莉莉有的是绵羊，所以问的是“莉莉有多少只绵羊”。\n回答用了 has，说的是现在的情况，所以问句用一般现在时。",
+            "parts": [
+              [
+                "How many",
+                "多少只",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数（表示不止一个）。"
+              ],
+              [
+                "sheep",
+                "绵羊",
+                "sheep 是“绵羊”。这个词很特别，一只和几只都写 sheep，后面不加 s。"
+              ],
+              [
+                "does",
+                "",
+                "have（有）是动词，变成问句要请 do 来帮忙。主语 Lily（莉莉）只有一个人，所以用 does，放在 Lily 前面。"
+              ],
+              [
+                "Lily",
+                "莉莉",
+                "回答里说的是 Lily，问的也是她。人名首字母要大写。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。前面已经有 does，所以用原形 have，不用 has。"
+              ]
+            ],
+            "also": [
+              [
+                "How many sheep has Lily got?",
+                "has got 也是“有”，英国人常这样说，变成问句时把 has 放到 Lily 前面"
+              ]
+            ],
+            "e": "常见的错有两个：把 sheep 写成 sheeps；写成 does Lily has，does 后面要用原形 have。",
+            "k": "问某人有多少：How many + 复数名词 + does + 主语 + have?",
+            "w": [
+              [
+                "sheep",
+                "n.",
+                "绵羊（一只和几只都写 sheep）"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          },
+          "stemZh": "—______\n—莉莉有两只。"
         },
         {
           "id": "65",
@@ -4758,7 +4962,9 @@ window.JINAN_PAPERS.push({
             "Whose ping pong bats are those?",
             "Whose table tennis bats are these?",
             "Whose table tennis bats are those?",
-            "Whose table tennis bats are they?"
+            "Whose table tennis bats are they?",
+            "Whose are these table tennis bats?",
+            "Whose ping-pong paddles are these?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · Whose 提问（复数物品）",
@@ -4770,7 +4976,69 @@ window.JINAN_PAPERS.push({
               "ping-pong bat 乒乓球拍",
               "whose 谁的"
             ]
-          }
+          },
+          "sit": {
+            "en": "Whose ping-pong bats are these?",
+            "zh": "这些是谁的乒乓球拍？",
+            "see": "图里有两只乒乓球拍，一只红色，一只黑色，旁边有一个白色的乒乓球。",
+            "ask": "第二个人回答 They are Tom's.（它们是汤姆的。）Tom's（汤姆的）说的是东西属于谁，所以第一个人用 Whose（谁的）来问。\nThey are（它们是）说明东西不止一个，图里不止一个的是球拍，所以问的是球拍，动词用 are。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "Whose 是“谁的”，问东西属于谁，后面直接跟东西的名称。"
+              ],
+              [
+                "ping-pong bats",
+                "乒乓球拍",
+                "ping-pong 是“乒乓球”，bat 是“球拍”。图里有两只球拍，所以加 s，写成 bats。"
+              ],
+              [
+                "are",
+                "是",
+                "球拍有两只，回答里也用了 They are（它们是），所以用 are，不用 is。"
+              ],
+              [
+                "these",
+                "这些",
+                "these 是“这些”，指近处不止一个的东西。只有一个时用 this（这个）。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose are these ping-pong bats?",
+                "先问“是谁的”，再说“这些球拍”，意思一样"
+              ],
+              [
+                "Whose table tennis bats are these?",
+                "table tennis 也是“乒乓球”"
+              ],
+              [
+                "Whose ping-pong bats are those?",
+                "those 是“那些”"
+              ]
+            ],
+            "e": "常见的错有两个：把 Whose（谁的）写成 Who's，Who's 是 Who is（谁是）的缩写；写成 bat is this，图里有两只球拍，要写 bats are these。",
+            "k": "问不止一个的东西是谁的：Whose + 复数名词 + are these?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "bat",
+                "n.",
+                "球拍；球棒"
+              ],
+              [
+                "these",
+                "pron.",
+                "这些"
+              ]
+            ]
+          },
+          "stemZh": "—______\n—它们是汤姆的。"
         }
       ],
       "handout": {

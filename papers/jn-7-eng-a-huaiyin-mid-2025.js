@@ -1112,7 +1112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They take me to different worlds and I can learn new things from them.",
-          "zh": "它们带我走进不同的世界，我还能从中学到新知识。",
+          "zh": "它们带我走进不同的世界，我还能从中学到新东西。",
           "words": [
             {
               "w": "different",
@@ -1700,7 +1700,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For some, going to a new school can be both exciting and difficult.",
-          "zh": "对有些人来说，到一所新学校上学可能既令人兴奋，又充满困难。",
+          "zh": "对有些人来说，到一所新学校上学可能既是令人兴奋的，也是困难的。",
           "words": [
             {
               "w": "both … and …",
@@ -1744,7 +1744,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He usually keeps his head down on the way to school.",
-          "zh": "在上学的路上，他总是低着头。",
+          "zh": "在上学的路上，他通常低着头。",
           "words": [
             {
               "w": "keep one's head down",
@@ -1761,7 +1761,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every morning Mrs Qin reads stories to the class.",
-          "zh": "每天早上，Mrs Qin 都给全班同学读故事。",
+          "zh": "每天早上，Qin 夫人都给全班同学读故事。",
           "words": [
             {
               "w": "story",
@@ -1773,7 +1773,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Today, Teng Fei is surprised (感到惊喜的) when Mrs Qin reads a story about Sanmao.",
-          "zh": "今天，当 Mrs Qin 读到一个关于三毛的故事时，Teng Fei 感到很惊喜。",
+          "zh": "今天，当 Qin 夫人读到一个关于三毛的故事时，Teng Fei 感到很惊喜。",
           "words": [
             {
               "w": "surprised",
@@ -1854,7 +1854,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I’m also interested in Sanmao.",
-          "zh": "我也对三毛很感兴趣。",
+          "zh": "我也对三毛感兴趣。",
           "words": [
             {
               "w": "be interested in",
@@ -1934,7 +1934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Teng Fei smiles (微笑).",
-          "zh": "Teng Fei 笑了。",
+          "zh": "Teng Fei 露出了微笑。",
           "words": [
             {
               "w": "smile",
@@ -2035,8 +2035,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "Teng Fei 为什么对三毛了解这么多？",
           "optionsZh": {
-            "A": "Mrs Qin 经常在课上读三毛的故事。",
-            "B": "他对 Mrs Qin 读的故事感到惊喜。",
+            "A": "Qin 夫人经常在课上读三毛的故事。",
+            "B": "他对 Qin 夫人读的故事感到惊喜。",
             "C": "他想和同学们分享这些书。",
             "D": "他爸爸把这些书作为生日礼物送给了他。"
           }
@@ -2078,7 +2078,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "Teng Fei 谈起他的书时感觉怎么样？",
           "optionsZh": {
             "A": "开心的。",
-            "B": "惊讶的。",
+            "B": "惊喜的。",
             "C": "难过的。",
             "D": "担心的。"
           }
@@ -2265,9 +2265,9 @@ window.JINAN_PAPERS.push({
               "zh": "重要的"
             },
             {
-              "w": "lives",
+              "w": "life",
               "pos": "n.",
-              "zh": "生活（life 的复数）"
+              "zh": "生活（复数是 lives）"
             }
           ]
         },
@@ -2542,7 +2542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "They want to listen and help you.",
-          "zh": "他们愿意倾听，也愿意帮助你。",
+          "zh": "他们想倾听，也想帮助你。",
           "words": [
             {
               "w": "listen",
@@ -2738,7 +2738,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "A Home with Love",
-          "zh": "充满爱的家"
+          "zh": "有爱的家"
         },
         {
           "key": "C",
@@ -2823,7 +2823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Then we eat the cake and take a happy photo in our house.",
-          "zh": "接着我们吃蛋糕，还在家里拍了一张快乐的合照。",
+          "zh": "接着我们吃蛋糕，还在家里拍了一张快乐的照片。",
           "words": [
             {
               "w": "take a photo",
@@ -2925,7 +2925,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "25. This year, I am a student in Grade Seven.",
-          "zh": "25. 今年我成了一名七年级的学生。",
+          "zh": "25. 今年我是一名七年级的学生。",
           "words": [
             {
               "w": "grade",
@@ -2985,7 +2985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "26. There is always laughter in my home.",
-          "zh": "26. 我家里总是充满欢声笑语。",
+          "zh": "26. 我家里总是有笑声。",
           "words": [
             {
               "w": "laughter",
@@ -3021,7 +3021,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My sister is in Grade 9 and she often helps me with my homework.",
-          "zh": "姐姐上九年级，她经常帮我做作业。",
+          "zh": "姐姐上九年级，她经常在作业上帮助我。",
           "words": [
             {
               "w": "help sb. with sth.",
@@ -3113,7 +3113,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Her yard is very big and beautiful.",
-          "zh": "她家的院子又大又漂亮。",
+          "zh": "她家的院子非常大，也非常漂亮。",
           "words": [
             {
               "w": "yard",
@@ -3495,7 +3495,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 28 空：\nB：谢谢。______\nA：是的。",
           "optionsZh": {
             "A": "你好吗？",
-            "B": "这是你的全家福吗？",
+            "B": "这是你家的全家福吗？",
             "C": "请问你叫什么名字？",
             "D": "你喜欢弹钢琴吗？"
           }
@@ -3716,7 +3716,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He loves [[33|games]], so he often plays card games, computer games and sports games.",
-          "zh": "他喜欢游戏，所以经常玩纸牌游戏、电脑游戏和体育类游戏。",
+          "zh": "他喜爱游戏，所以经常玩纸牌游戏、电脑游戏和体育类游戏。",
           "words": [
             {
               "w": "card game",
@@ -3755,7 +3755,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There is a race (赛跑) in his class this afternoon, and there are [[35|two]] teams (团队)—the blue team and the red team.",
-          "zh": "今天下午他们班有一场赛跑，分成两支队伍——蓝队和红队。",
+          "zh": "今天下午他们班有一场赛跑，有两支队伍——蓝队和红队。",
           "words": [
             {
               "w": "race",
@@ -3796,7 +3796,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But things don’t go very well.",
-          "zh": "但是事情进展得并不顺利。",
+          "zh": "但是事情进展得不太顺利。",
           "words": [
             {
               "w": "go well",
@@ -3808,7 +3808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Mike doesn’t feel good about his new [[37|shoes]].",
-          "zh": "Mike 穿着新鞋觉得很不舒服。",
+          "zh": "Mike 对他的新鞋感觉不太好。",
           "words": [
             {
               "w": "feel good about",
@@ -3891,7 +3891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "“It’s just a race, and there are a lot of races in our life.",
-          "zh": "“这只是一场比赛，我们的人生中还会有很多比赛。",
+          "zh": "“这只是一场比赛，我们的人生中有很多比赛。",
           "words": [
             {
               "w": "a lot of",
@@ -3982,7 +3982,7 @@ window.JINAN_PAPERS.push({
               "so conj. 所以"
             ]
           },
-          "stemZh": "第 33 空：他喜欢______，所以他经常玩纸牌游戏、电脑游戏和体育类游戏。",
+          "stemZh": "第 33 空：他喜爱______，所以他经常玩纸牌游戏、电脑游戏和体育类游戏。",
           "optionsZh": {
             "A": "动物（animal 的复数）",
             "B": "食物",
@@ -4421,7 +4421,8 @@ window.JINAN_PAPERS.push({
               "keep … tidy 保持……整洁",
               "tidy adj. 整洁的"
             ]
-          }
+          },
+          "stemZh": "你______ (需要) 让你的房间保持整洁。"
         },
         {
           "id": "44",
@@ -4441,7 +4442,8 @@ window.JINAN_PAPERS.push({
               "first name 名",
               "last name 姓"
             ]
-          }
+          },
+          "stemZh": "Bill 的______ (完整的) 名字是 Bill Brown。"
         },
         {
           "id": "45",
@@ -4461,7 +4463,8 @@ window.JINAN_PAPERS.push({
               "mean … to sb. 对某人意味着……",
               "family n. 家；家庭"
             ]
-          }
+          },
+          "stemZh": "家庭对你来说______ (意味) 着什么？"
         },
         {
           "id": "46",
@@ -4481,7 +4484,8 @@ window.JINAN_PAPERS.push({
               "lots of 许多",
               "fish v. 钓鱼"
             ]
-          }
+          },
+          "stemZh": "他______ (花费) 很多时间钓鱼。"
         },
         {
           "id": "47",
@@ -4501,7 +4505,8 @@ window.JINAN_PAPERS.push({
               "shy adj. 害羞的",
               "show oneself 展示自己"
             ]
-          }
+          },
+          "stemZh": "每个人都是______ (特别的)。不要羞于展示你自己。"
         },
         {
           "id": "48",
@@ -4521,7 +4526,8 @@ window.JINAN_PAPERS.push({
               "kind adj. 善良的",
               "all of us 我们所有人"
             ]
-          }
+          },
+          "stemZh": "我的同桌非常友善，我们所有人都喜欢______ (she)。"
         },
         {
           "id": "49",
@@ -4541,7 +4547,8 @@ window.JINAN_PAPERS.push({
               "desk n. 课桌",
               "student n. 学生"
             ]
-          }
+          },
+          "stemZh": "这个房间里______ (be) 40 张学生课桌。"
         },
         {
           "id": "50",
@@ -4561,7 +4568,8 @@ window.JINAN_PAPERS.push({
               "visit v. 看望；拜访",
               "grandparent n. 祖父（母）；外祖父（母）"
             ]
-          }
+          },
+          "stemZh": "Flora 想要在下个月______ (visit) 她的祖父母。"
         },
         {
           "id": "51",
@@ -4581,7 +4589,8 @@ window.JINAN_PAPERS.push({
               "really adv. 真正地；非常",
               "well adv. 好"
             ]
-          }
+          },
+          "stemZh": "她能把钢琴弹得非常______ (good)。"
         },
         {
           "id": "52",
@@ -4602,7 +4611,8 @@ window.JINAN_PAPERS.push({
               "other adj. 其他的",
               "country n. 国家"
             ]
-          }
+          },
+          "stemZh": "中文是中国和其他______ (country) 之间的一座桥梁。"
         }
       ],
       "handout": {
@@ -4882,7 +4892,7 @@ window.JINAN_PAPERS.push({
             "en": "Where is the locker?",
             "zh": "储物柜在哪里？",
             "see": "图里是一间教室，靠墙立着一排储物柜，其中一个柜门开着，里面放着书。",
-            "ask": "B 回答 At the back of the classroom（在教室的后面）。这是一个地方，所以 A 问的是“在哪里”，用 Where 开头。\n图里画的主要是储物柜，所以 A 问的是储物柜在哪里。\n问的是现在的位置，用一般现在时，所以用 is。",
+            "ask": "B 回答 At the back of the classroom（在教室的后部）。这是一个地方，所以 A 问的是“在哪里”，用 Where 开头。\n图里画的主要是储物柜，所以 A 问的是储物柜在哪里。\n问的是现在的位置，用一般现在时，所以用 is。",
             "parts": [
               [
                 "Where is",
@@ -4920,7 +4930,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：______？\nB：在教室的后面。"
+          "stemZh": "A：______？\nB：在教室的后部。"
         },
         {
           "id": "57",

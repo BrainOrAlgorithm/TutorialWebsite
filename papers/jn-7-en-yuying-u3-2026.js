@@ -1802,7 +1802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "There is a large IWB (电子互动白板) in the front of her classroom.",
-          "zh": "她的教室前面有一块大的电子互动白板（IWB）。",
+          "zh": "她的教室里，前面有一块大的电子互动白板（IWB）。",
           "words": [
             {
               "w": "in the front of",
@@ -1894,7 +1894,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Many people in the countryside (乡村) like living in the city.",
-          "zh": "许多乡村的人喜欢住在城市里。"
+          "zh": "乡村里的许多人喜欢住在城市里。"
         },
         {
           "key": "G",
@@ -2075,7 +2075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My day starts early at 7:00 a.m.",
-          "zh": "我的一天从早上 7 点就开始了。",
+          "zh": "我的一天开始得很早，早上 7 点就开始了。",
           "words": [
             {
               "w": "start",
@@ -2537,12 +2537,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Others go to the art room to draw pictures.",
-          "zh": "其他人去美术室画画。",
+          "zh": "另一些人去美术室画画。",
           "words": [
             {
               "w": "others",
               "pos": "pron.",
-              "zh": "其他人"
+              "zh": "另一些人"
             },
             {
               "w": "art room",
@@ -3216,7 +3216,7 @@ window.JINAN_PAPERS.push({
               "give lessons to 给……上课"
             ]
           },
-          "stemZh": "这位老师给______6 岁和 14 岁的学生上课。",
+          "stemZh": "这位老师给 6 岁和 14 岁______的学生上课。",
           "optionsZh": {
             "A": "从（from … to … 从……到……）",
             "B": "在……之间（between … and … 在……和……之间）",
@@ -3274,7 +3274,7 @@ window.JINAN_PAPERS.push({
               "read and write 读书写字"
             ]
           },
-          "stemZh": "它让我们能在车上______读书和写字。”Katie 说。",
+          "stemZh": "“它让我们能在车上______读书和写字。”Katie 说。",
           "optionsZh": {
             "A": "学习",
             "B": "玩；玩耍",
@@ -3323,12 +3323,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They bring school to [[52|them]].",
-          "zh": "它们把学校带到了学生们身边。",
+          "zh": "它们把学校带给了学生们。",
           "words": [
             {
               "w": "bring ... to ...",
               "pos": "phr.",
-              "zh": "把……带到……"
+              "zh": "把……带给……；把……带到……"
             }
           ]
         },
@@ -3358,7 +3358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some can't go to school because they have to work on farms to help [[53|their]] families.",
-          "zh": "有些人上不了学，因为他们不得不在农场干活来帮助家里。",
+          "zh": "有些人上不了学，因为他们不得不在农场干活来帮助他们的家庭。",
           "words": [
             {
               "w": "have to",
@@ -3387,7 +3387,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's not easy for them [[54|to get]] to school.",
-          "zh": "对他们来说，去学校并不容易。",
+          "zh": "对他们来说，到达学校并不容易。",
           "words": [
             {
               "w": "It's + adj. + for sb. + to do sth.",
@@ -3451,7 +3451,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The teacher gives lessons to students [[58|between]] 6 and 14 years old.",
-          "zh": "这位老师给 6 到 14 岁的学生上课。",
+          "zh": "这位老师给 6 岁和 14 岁之间的学生上课。",
           "words": [
             {
               "w": "give lessons to sb",
@@ -3596,7 +3596,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "interesting"
-          ]
+          ],
+          "stemZh": "61. 我们为聚会想一些______ /ˈɪntrəstɪŋ/ 游戏吧。"
         },
         {
           "num": 62,
@@ -3614,7 +3615,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "drawer"
-          ]
+          ],
+          "stemZh": "62. 哦，它们在最上面的______ /drɔː(r)/ 里。快点！"
         },
         {
           "num": 63,
@@ -3632,7 +3634,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "screen"
-          ]
+          ],
+          "stemZh": "63. 长时间盯着电视______ /skriːn/ 看，对我们的眼睛不好。"
         },
         {
           "num": 64,
@@ -3650,7 +3653,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "special"
-          ]
+          ],
+          "stemZh": "64. 为什么不尝尝牛肉馅饼呢？那是今天的______ /ˈspeʃl/。"
         },
         {
           "num": 65,
@@ -3668,7 +3672,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "having"
-          ]
+          ],
+          "stemZh": "65. 今天天气很好！我们一起______ (have) 一次野餐怎么样？"
         },
         {
           "num": 66,
@@ -3686,7 +3691,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "any"
-          ]
+          ],
+          "stemZh": "66. ——杯子里有______ (some) 果汁吗？——不，没有。"
         },
         {
           "num": 67,
@@ -3704,7 +3710,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "yours"
-          ]
+          ],
+          "stemZh": "67. ——这些钢笔是______ (you) 吗？——是的。"
         },
         {
           "num": 68,
@@ -3723,7 +3730,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "teacher's",
             "teachers'"
-          ]
+          ],
+          "stemZh": "68. ______ (teacher) 书桌上有许多新书。"
         },
         {
           "num": 69,
@@ -3743,7 +3751,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "lockers",
             "locker"
-          ]
+          ],
+          "stemZh": "69. 我们学校的学生通常把他们的东西放在______ (lock) 里。"
         },
         {
           "num": 70,
@@ -3762,7 +3771,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "amazing"
-          ]
+          ],
+          "stemZh": "70. 这个男孩多聪明啊！他能用废纸做一些______ (amaze) 手工艺品。"
         },
         {
           "num": 71,
@@ -3780,7 +3790,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "exercises"
-          ]
+          ],
+          "stemZh": "71. 我和姐姐（或妹妹）都喜欢运动。我们每天早上都做______ (体操)。"
         },
         {
           "num": 72,
@@ -3799,7 +3810,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "changes"
-          ]
+          ],
+          "stemZh": "72. 我们的老师每个月都______ (改变) 我们的座位。"
         },
         {
           "num": 73,
@@ -3818,7 +3830,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "notices"
-          ]
+          ],
+          "stemZh": "73. 他在墙上张贴了一些______ (通知)。"
         },
         {
           "num": 74,
@@ -3836,7 +3849,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "important"
-          ]
+          ],
+          "stemZh": "74. 对我们来说，每天吃早餐是______ (重要的)。"
         },
         {
           "num": 75,
@@ -3854,7 +3868,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "buildings"
-          ]
+          ],
+          "stemZh": "75. 北京有许多高大的______ (建筑)。"
         }
       ],
       "subtitle": "第61–75题，共15小题，每小题1分，满分15分。根据音标、括号内所给词的适当形式或汉语提示，在空白处填入一个正确的单词。"

@@ -68,6 +68,13 @@ window.JINAN_PAPERS.push({
               "greeting n. 问候语",
               "town street 镇上街道"
             ]
+          },
+          "stemZh": "杰克在哪里遇见李女士？",
+          "optionsZh": {
+            "A": "在镇上的街道上。",
+            "B": "在公园里。",
+            "C": "在学校图书馆里。",
+            "D": "在运动场上。"
           }
         },
         {
@@ -102,6 +109,13 @@ window.JINAN_PAPERS.push({
               "welcome int. 欢迎",
               "sports field 运动场"
             ]
+          },
+          "stemZh": "杰克说了什么来欢迎爱丽丝？",
+          "optionsZh": {
+            "A": "早上好，爱丽丝！",
+            "B": "很高兴认识你，爱丽丝！",
+            "C": "回头见，爱丽丝！",
+            "D": "嘿，爱丽丝！过得怎么样？"
           }
         },
         {
@@ -136,6 +150,13 @@ window.JINAN_PAPERS.push({
               "ten to ten 9点50分（差10分10点）",
               "PE class 体育课"
             ]
+          },
+          "stemZh": "杰克和爱丽丝几点离开图书馆？",
+          "optionsZh": {
+            "A": "在8:00。",
+            "B": "在9:50。",
+            "C": "在10:00。",
+            "D": "在10:10。"
           }
         },
         {
@@ -171,6 +192,13 @@ window.JINAN_PAPERS.push({
               "Nothing much. 没什么特别的。",
               "my treat 我请客"
             ]
+          },
+          "stemZh": "放学后谁邀请杰克去吃冰激凌？",
+          "optionsZh": {
+            "A": "李女士。",
+            "B": "爱丽丝。",
+            "C": "山姆。",
+            "D": "杰克的妈妈。"
           }
         },
         {
@@ -207,7 +235,527 @@ window.JINAN_PAPERS.push({
               "do well in 在……方面做得好",
               "project n. 课题；项目"
             ]
+          },
+          "stemZh": "杰克告诉他妈妈的消息是什么？",
+          "optionsZh": {
+            "A": "他在街上遇见李女士。",
+            "B": "他有一位新的英语老师。",
+            "C": "他观看一场篮球比赛。",
+            "D": "他的学科成绩很好。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Different Ways to Greet People",
+          "zh": "问候别人的不同方式",
+          "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方式；路"
+            },
+            {
+              "w": "greet",
+              "pos": "v.",
+              "zh": "问候；打招呼"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There are different ways to greet people.",
+          "zh": "问候别人有不同的方式。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Today, let's see what Jack says when he meets others.",
+          "zh": "今天，我们来看看杰克遇见别人时说什么。",
+          "words": [
+            {
+              "w": "meet",
+              "pos": "v.",
+              "zh": "遇见；认识"
+            },
+            {
+              "w": "other",
+              "pos": "pron.",
+              "zh": "别人；其他的人"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We can learn different greetings from him.",
+          "zh": "我们可以从他那里学到不同的问候语。",
+          "words": [
+            {
+              "w": "greeting",
+              "pos": "n.",
+              "zh": "问候语；问候"
+            },
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "从……学到；向……学习"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "(On the town street)",
+          "zh": "（在镇上的街道上）",
+          "words": [
+            {
+              "w": "town",
+              "pos": "n.",
+              "zh": "镇；城镇"
+            },
+            {
+              "w": "street",
+              "pos": "n.",
+              "zh": "街道；马路"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Jack: Good morning, Ms Li!",
+          "zh": "杰克：早上好，李女士！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Ms Li: Good morning, Jack!",
+          "zh": "李女士：早上好，杰克！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Are you going to school?",
+          "zh": "你正要去上学吗？",
+          "words": [
+            {
+              "w": "go to school",
+              "pos": "phr.",
+              "zh": "去上学"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Jack: Yes, Ms Li.",
+          "zh": "杰克：是的，李女士。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "School begins at 8 o'clock.",
+          "zh": "学校8点开始上课。",
+          "words": [
+            {
+              "w": "begin",
+              "pos": "v.",
+              "zh": "开始"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I need to go now.",
+          "zh": "我现在得走了。",
+          "words": [
+            {
+              "w": "need",
+              "pos": "v.",
+              "zh": "得；需要"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "See you, Ms Li!",
+          "zh": "再见，李女士！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Ms Li: See you, Jack!",
+          "zh": "李女士：再见，杰克！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Have a nice day!",
+          "zh": "祝你今天过得愉快！",
+          "words": [
+            {
+              "w": "have a nice day",
+              "pos": "phr.",
+              "zh": "祝你今天过得愉快"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "(In the school library)",
+          "zh": "（在学校图书馆里）",
+          "words": [
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Jack: Hi!",
+          "zh": "杰克：嗨！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Are you the new student?",
+          "zh": "你是那个新来的学生吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Alice: Yes, I'm Alice.",
+          "zh": "爱丽丝：是的，我是爱丽丝。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm new here.",
+          "zh": "我刚来这里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Jack: Nice to meet you, Alice!",
+          "zh": "杰克：很高兴认识你，爱丽丝！",
+          "words": [
+            {
+              "w": "nice to meet you",
+              "pos": "phr.",
+              "zh": "很高兴认识你"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I'm Jack.",
+          "zh": "我是杰克。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Welcome!",
+          "zh": "欢迎！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Alice: Thank you, Jack.",
+          "zh": "爱丽丝：谢谢你，杰克。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Nice to meet you, too!",
+          "zh": "我也很高兴认识你！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Jack: Oh, it's ten to ten.",
+          "zh": "杰克：哦，现在差10分钟10点。",
+          "words": [
+            {
+              "w": "to",
+              "pos": "prep.",
+              "zh": "（几点）差（几分钟）；到"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Let's go to the sports field!",
+          "zh": "我们去运动场吧！",
+          "words": [
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Our PE class will start at 10:00.",
+          "zh": "我们的体育课将在10:00开始。",
+          "words": [
+            {
+              "w": "PE",
+              "pos": "n.",
+              "zh": "体育；体育课"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "heading": true,
+          "en": "(In the park after school)",
+          "zh": "（放学后在公园里）",
+          "words": [
+            {
+              "w": "after school",
+              "pos": "phr.",
+              "zh": "放学后"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sam: Hey, Jack!",
+          "zh": "山姆：嘿，杰克！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You look tired.",
+          "zh": "你看起来累了。",
+          "words": [
+            {
+              "w": "look",
+              "pos": "v.",
+              "zh": "看起来；看"
+            },
+            {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "累的；疲倦的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What's up?",
+          "zh": "怎么了？",
+          "words": [
+            {
+              "w": "What's up",
+              "pos": "phr.",
+              "zh": "怎么了；最近怎么样"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Jack: Nothing much.",
+          "zh": "杰克：没什么大事。",
+          "words": [
+            {
+              "w": "nothing",
+              "pos": "pron.",
+              "zh": "没什么；没有东西"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We had seven lessons today, and I just finished a basketball match in the sports club.",
+          "zh": "我们今天上了7节课，而且我刚刚在体育俱乐部打完一场篮球比赛。",
+          "words": [
+            {
+              "w": "just",
+              "pos": "adv.",
+              "zh": "刚刚；只是"
+            },
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成；结束"
+            },
+            {
+              "w": "match",
+              "pos": "n.",
+              "zh": "比赛；火柴"
+            },
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "俱乐部；社团"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sam: What a busy day!",
+          "zh": "山姆：多么忙碌的一天啊！",
+          "words": [
+            {
+              "w": "busy",
+              "pos": "adj.",
+              "zh": "忙碌的；忙的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's go to have ice cream—my treat!",
+          "zh": "我们去吃冰激凌吧——我请客！",
+          "words": [
+            {
+              "w": "treat",
+              "pos": "n.",
+              "zh": "请客；款待"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Jack: Sounds good!",
+          "zh": "杰克：听起来不错！",
+          "words": [
+            {
+              "w": "sound",
+              "pos": "v.",
+              "zh": "听起来；发出声音"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Thanks, Sam.",
+          "zh": "谢谢你，山姆。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I really need something cold.",
+          "zh": "我真的需要一点凉的东西。",
+          "words": [
+            {
+              "w": "really",
+              "pos": "adv.",
+              "zh": "真的；非常"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "heading": true,
+          "en": "(At home)",
+          "zh": "（在家里）",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Jack: Hi, Mum, I'm back!",
+          "zh": "杰克：嗨，妈妈，我回来了！",
+          "words": [
+            {
+              "w": "be back",
+              "pos": "phr.",
+              "zh": "回来"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Mum: Hey, my boy.",
+          "zh": "妈妈：嘿，儿子。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "How's it going?",
+          "zh": "过得怎么样？",
+          "words": [
+            {
+              "w": "How's it going",
+              "pos": "phr.",
+              "zh": "过得怎么样；情况怎么样"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Jack: Great.",
+          "zh": "杰克：非常好。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I had a really good day.",
+          "zh": "我今天过得真的很好。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Mum: What's new?",
+          "zh": "妈妈：有什么新鲜事吗？",
+          "words": [
+            {
+              "w": "What's new",
+              "pos": "phr.",
+              "zh": "有什么新鲜事"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Jack: There's a new girl in class—she's nice.",
+          "zh": "杰克：班里有一个新来的女孩——她人很好。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I got an A on both my English and science projects.",
+          "zh": "我的英语课题和科学课题都得了A。",
+          "words": [
+            {
+              "w": "both … and …",
+              "pos": "phr.",
+              "zh": "……和……都；两者都"
+            },
+            {
+              "w": "science",
+              "pos": "n.",
+              "zh": "科学"
+            },
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "课题；项目"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Our sports club had a basketball match.",
+          "zh": "我们的体育俱乐部进行了一场篮球比赛。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I played in it!",
+          "zh": "我参加了这场比赛！",
+          "words": [
+            {
+              "w": "play in",
+              "pos": "phr.",
+              "zh": "参加（比赛）；在……里打球"
+            }
+          ]
         }
       ]
     },
@@ -265,7 +813,8 @@ window.JINAN_PAPERS.push({
               "bean n. 豆；豆荚",
               "corn n. 玉米"
             ]
-          }
+          },
+          "stemZh": "下面哪一种在农场上最先长出来？"
         },
         {
           "id": "27",
@@ -299,7 +848,8 @@ window.JINAN_PAPERS.push({
               "safe adj. 安全的（反义词 dangerous）",
               "grasshopper n. 蚂蚱；蝗虫"
             ]
-          }
+          },
+          "stemZh": "第3段中画线的单词“safe”是什么意思？"
         },
         {
           "id": "28",
@@ -334,6 +884,13 @@ window.JINAN_PAPERS.push({
               "pick v. 采摘",
               "leaf n. 叶子（复数 leaves）"
             ]
+          },
+          "stemZh": "到8月中旬时，辛迪一家为什么赶快收小土豆？",
+          "optionsZh": {
+            "A": "小土豆比大土豆尝起来更好。",
+            "B": "他们想做很多土豆沙拉。",
+            "C": "他们想快点把小土豆卖掉。",
+            "D": "蚂蚱开始吃土豆的叶子。"
           }
         },
         {
@@ -372,6 +929,13 @@ window.JINAN_PAPERS.push({
               "by the middle of July = by mid-July 到七月中旬",
               "by the end of August 到八月底"
             ]
+          },
+          "stemZh": "哪一项可以填在空白处？\na. 到6月底。　　b. 爷爷翻土。　　c. 他们收土豆。　　d. 到7月中旬。",
+          "optionsZh": {
+            "A": "①c  ②a  ③b  ④d",
+            "B": "①b  ②d  ③a  ④c",
+            "C": "①b  ②a  ③d  ④c",
+            "D": "①c  ②d  ③b  ④a"
           }
         },
         {
@@ -408,7 +972,324 @@ window.JINAN_PAPERS.push({
               "memory n. 回忆；记忆",
               "forever adv. 永远"
             ]
+          },
+          "stemZh": "这篇文章最好的标题是什么？",
+          "optionsZh": {
+            "A": "爷爷的旧农舍",
+            "B": "爷爷种的蔬菜",
+            "C": "不同的蔬菜怎样生长",
+            "D": "辛迪在农场上的有趣夏天"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Summer on Grandpa's Farm",
+          "zh": "爷爷农场上的夏天",
+          "words": [
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Hello, I'm Cindy.",
+          "zh": "你好，我是辛迪。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Every summer, my parents, my little sister and I go to my grandpa's old farmhouse.",
+          "zh": "每年夏天，我的爸爸妈妈、我的妹妹和我都去我爷爷的旧农舍。",
+          "words": [
+            {
+              "w": "farmhouse",
+              "pos": "n.",
+              "zh": "农舍；农场里的房子"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Grandpa was born here.",
+          "zh": "爷爷出生在这里。",
+          "words": [
+            {
+              "w": "be born",
+              "pos": "phr.",
+              "zh": "出生"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He says when he was a kid, many farmers lived near this house.",
+          "zh": "他说，他还是个孩子的时候，有许多农民住在这座房子附近。",
+          "words": [
+            {
+              "w": "kid",
+              "pos": "n.",
+              "zh": "孩子；小孩"
+            },
+            {
+              "w": "farmer",
+              "pos": "n.",
+              "zh": "农民；农场主"
+            },
+            {
+              "w": "near",
+              "pos": "prep.",
+              "zh": "在……附近；靠近"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But there aren't so many now.",
+          "zh": "但是现在没有那么多了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Mum likes to grow vegetables, so grandpa turns the soil (土) before we get there.",
+          "zh": "妈妈喜欢种蔬菜，所以爷爷在我们到那里之前就翻土。",
+          "words": [
+            {
+              "w": "grow",
+              "pos": "v.",
+              "zh": "种；生长"
+            },
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            },
+            {
+              "w": "turn",
+              "pos": "v.",
+              "zh": "翻；转动"
+            },
+            {
+              "w": "get there",
+              "pos": "phr.",
+              "zh": "到那里"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In late May, we plant onions, potatoes, tomatoes, carrots, beans and corn.",
+          "zh": "5月下旬，我们种下洋葱、土豆、西红柿、胡萝卜、豆子和玉米。",
+          "words": [
+            {
+              "w": "plant",
+              "pos": "v.",
+              "zh": "种；种植"
+            },
+            {
+              "w": "onion",
+              "pos": "n.",
+              "zh": "洋葱"
+            },
+            {
+              "w": "bean",
+              "pos": "n.",
+              "zh": "豆子"
+            },
+            {
+              "w": "corn",
+              "pos": "n.",
+              "zh": "玉米"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "By June's end, weeds (杂草) grow everywhere, so we have a lot of work to do.",
+          "zh": "到6月底，杂草到处生长，所以我们有很多活儿要干。",
+          "words": [
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "到……时；在……之前"
+            },
+            {
+              "w": "end",
+              "pos": "n.",
+              "zh": "末尾；结束"
+            },
+            {
+              "w": "everywhere",
+              "pos": "adv.",
+              "zh": "到处；处处"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Onions grow first.",
+          "zh": "洋葱最先长出来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "By the middle of July, we get a lot of them!",
+          "zh": "到7月中旬，我们收获了很多洋葱！",
+          "words": [
+            {
+              "w": "middle",
+              "pos": "n.",
+              "zh": "中间；中部"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We eat them in salad and egg sandwiches, and give a lot to others.",
+          "zh": "我们把洋葱放在沙拉和鸡蛋三明治里吃，还把很多洋葱送给别人。",
+          "words": [
+            {
+              "w": "salad",
+              "pos": "n.",
+              "zh": "沙拉"
+            },
+            {
+              "w": "sandwich",
+              "pos": "n.",
+              "zh": "三明治"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But where are our carrots and tomatoes?",
+          "zh": "但是我们的胡萝卜和西红柿在哪儿呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Grandpa says grasshoppers (蚂蚱) eat them!",
+          "zh": "爷爷说，蚂蚱把它们吃了！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But the beans are **<u>safe</u>**.",
+          "zh": "但是豆子是安全的。",
+          "words": [
+            {
+              "w": "safe",
+              "pos": "adj.",
+              "zh": "安全的；平安的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "By mid-August, grasshoppers start eating potato leaves.",
+          "zh": "到8月中旬，蚂蚱开始吃土豆的叶子。",
+          "words": [
+            {
+              "w": "start",
+              "pos": "v.",
+              "zh": "开始"
+            },
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "叶子"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We pick the small potatoes fast and make lots of potato salad—small potatoes taste great!",
+          "zh": "我们赶快把小土豆收回来，做很多土豆沙拉——小土豆尝起来很棒！",
+          "words": [
+            {
+              "w": "pick",
+              "pos": "v.",
+              "zh": "收（庄稼）；采摘"
+            },
+            {
+              "w": "taste",
+              "pos": "v.",
+              "zh": "尝起来；品尝"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The corn stays small too, because there are too many weeds.",
+          "zh": "玉米也一直很小，因为杂草太多了。",
+          "words": [
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "一直（保持）；停留"
+            },
+            {
+              "w": "too many",
+              "pos": "phr.",
+              "zh": "太多"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But we still have fun eating our own potatoes, onions, and beans.",
+          "zh": "但是我们吃着自己的土豆、洋葱和豆子，仍然很开心。",
+          "words": [
+            {
+              "w": "still",
+              "pos": "adv.",
+              "zh": "仍然；还"
+            },
+            {
+              "w": "have fun",
+              "pos": "phr.",
+              "zh": "开心；玩得高兴"
+            },
+            {
+              "w": "own",
+              "pos": "adj.",
+              "zh": "自己的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "By the end of August, there is nothing on the farm.",
+          "zh": "到8月底，农场上什么都没有了。",
+          "words": [
+            {
+              "w": "nothing",
+              "pos": "pron.",
+              "zh": "什么都没有；没有东西"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But the fun summer memories here stay with us forever!",
+          "zh": "但是这里有趣的夏日回忆会永远陪着我们！",
+          "words": [
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆；记忆"
+            },
+            {
+              "w": "forever",
+              "pos": "adv.",
+              "zh": "永远"
+            }
+          ]
         }
       ]
     },
@@ -460,6 +1341,13 @@ window.JINAN_PAPERS.push({
               "keep sb. safe 保护某人安全",
               "unless conj. 除非"
             ]
+          },
+          "stemZh": "在一些学校，学生在课间休息时不能做什么？",
+          "optionsZh": {
+            "A": "去洗手间。",
+            "B": "喝点水。",
+            "C": "离开教室。",
+            "D": "和同学聊天。"
           }
         },
         {
@@ -494,6 +1382,13 @@ window.JINAN_PAPERS.push({
               "make loud noise 制造大声噪音",
               "hard = difficult adj. 困难的；艰难的"
             ]
+          },
+          "stemZh": "丁丁觉得他的学校生活怎么样？",
+          "optionsZh": {
+            "A": "困难。",
+            "B": "很棒。",
+            "C": "有趣。",
+            "D": "重要。"
           }
         },
         {
@@ -530,6 +1425,13 @@ window.JINAN_PAPERS.push({
               "besides that 除此之外",
               "nearsightedness n. 近视"
             ]
+          },
+          "stemZh": "多年前，教育部要求学校做什么？",
+          "optionsZh": {
+            "A": "让学生整天待在教室里。",
+            "B": "阻止学生做户外活动。",
+            "C": "给学生20分钟的休息来锻炼。",
+            "D": "确保课间有10分钟的休息。"
           }
         },
         {
@@ -566,6 +1468,13 @@ window.JINAN_PAPERS.push({
               "put up 搭建；安装",
               "slide n. 滑梯"
             ]
+          },
+          "stemZh": "深圳的一所学校建了什么来帮助学生更快地到达操场？",
+          "optionsZh": {
+            "A": "阅读角。",
+            "B": "两个大滑梯。",
+            "C": "新教室。",
+            "D": "户外游戏场地。"
           }
         },
         {
@@ -600,7 +1509,298 @@ window.JINAN_PAPERS.push({
               "stay healthy 保持健康",
               "prepare ... for ... 为……准备……"
             ]
+          },
+          "stemZh": "这篇文章的主要意思是什么？",
+          "optionsZh": {
+            "A": "学生需要休息时间来放松和玩耍。",
+            "B": "中学里给学生定的规定。",
+            "C": "学生在课间需要吃点东西。",
+            "D": "学生们对怎样度过10分钟课间休息的想法。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "10-Minute Breaks Between Classes",
+          "zh": "课间的10分钟休息",
+          "words": [
+            {
+              "w": "break",
+              "pos": "n.",
+              "zh": "休息；课间休息"
+            },
+            {
+              "w": "between",
+              "pos": "prep.",
+              "zh": "在……之间"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Students have 10-minute breaks between classes.",
+          "zh": "学生们在课间有10分钟的休息。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They can exercise, talk with each other and relax at this time.",
+          "zh": "在这段时间，他们可以锻炼、互相聊天和放松。",
+          "words": [
+            {
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼；运动"
+            },
+            {
+              "w": "each other",
+              "pos": "phr.",
+              "zh": "互相；彼此"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松；休息"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But to keep students safe, some schools don't let students leave their classrooms during breaks—unless (除非) they need to go to the bathroom.",
+          "zh": "但是为了保证学生安全，一些学校不让学生在课间休息时离开教室——除非他们需要去洗手间。",
+          "words": [
+            {
+              "w": "keep",
+              "pos": "v.",
+              "zh": "使……保持；保留"
+            },
+            {
+              "w": "leave",
+              "pos": "v.",
+              "zh": "离开；留下"
+            },
+            {
+              "w": "during",
+              "pos": "prep.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "bathroom",
+              "pos": "n.",
+              "zh": "洗手间；浴室"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Ding Ding is a student from a middle school in Beijing.",
+          "zh": "丁丁是北京一所中学的学生。",
+          "words": [
+            {
+              "w": "middle school",
+              "pos": "phr.",
+              "zh": "中学；初中"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He and his classmates can go out to the bathroom, get a drink of water, or play in the classroom.",
+          "zh": "他和他的同学们可以出去上洗手间、喝点水，或者在教室里玩。",
+          "words": [
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
+            },
+            {
+              "w": "get a drink of water",
+              "pos": "phr.",
+              "zh": "喝点水"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But they can't run or make loud noise during breaks.",
+          "zh": "但是他们在课间休息时不能跑，也不能发出很大的吵闹声。",
+          "words": [
+            {
+              "w": "loud",
+              "pos": "adj.",
+              "zh": "大声的；响亮的"
+            },
+            {
+              "w": "noise",
+              "pos": "n.",
+              "zh": "吵闹声；噪音"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"School life becomes really hard.\" says Ding Ding.",
+          "zh": "“学校生活变得真的很艰难。”丁丁说。",
+          "words": [
+            {
+              "w": "become",
+              "pos": "v.",
+              "zh": "变得；成为"
+            },
+            {
+              "w": "hard",
+              "pos": "adj.",
+              "zh": "艰难的；硬的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Years ago, the Ministry of Education (教育部) told schools to make sure students have 10-minute breaks between classes.",
+          "zh": "多年前，教育部要求学校确保学生在课间有10分钟的休息。",
+          "words": [
+            {
+              "w": "ago",
+              "pos": "adv.",
+              "zh": "以前"
+            },
+            {
+              "w": "tell",
+              "pos": "v.",
+              "zh": "要求；告诉"
+            },
+            {
+              "w": "make sure",
+              "pos": "phr.",
+              "zh": "确保；弄清楚"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Besides that, schools should also let students have a 30-minute break every day for exercise.",
+          "zh": "除此之外，学校还应该让学生每天有30分钟的休息来锻炼。",
+          "words": [
+            {
+              "w": "besides",
+              "pos": "prep.",
+              "zh": "除……之外（还有）"
+            },
+            {
+              "w": "should",
+              "pos": "v.",
+              "zh": "应该"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"A rest between classes is important for students.",
+          "zh": "“课间休息对学生很重要。",
+          "words": [
+            {
+              "w": "rest",
+              "pos": "n.",
+              "zh": "休息；剩下的部分"
+            },
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It can help them relax, stay healthy and stop nearsightedness (近视),\" an officer from the ministry says.",
+          "zh": "它可以帮助他们放松、保持健康并防止近视。”教育部的一位官员说。",
+          "words": [
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持；停留"
+            },
+            {
+              "w": "healthy",
+              "pos": "adj.",
+              "zh": "健康的"
+            },
+            {
+              "w": "stop",
+              "pos": "v.",
+              "zh": "防止；停止"
+            },
+            {
+              "w": "officer",
+              "pos": "n.",
+              "zh": "官员；警官"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Many schools in Shanghai, Shenzhen and Guangzhou have prepared fun activities for students to relax during the 10-minute break.",
+          "zh": "上海、深圳和广州的许多学校已经为学生准备了有趣的活动，让他们在10分钟的课间休息时放松。",
+          "words": [
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            },
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Some schools have even made the breaks longer—to 20 minutes.",
+          "zh": "一些学校甚至已经把课间休息加长了——加长到20分钟。",
+          "words": [
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至；连"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "In Shenzhen, many schools have outdoor (户外的) games and reading corners during breaks.",
+          "zh": "在深圳，许多学校在课间休息时有户外的游戏和阅读角。",
+          "words": [
+            {
+              "w": "corner",
+              "pos": "n.",
+              "zh": "角；角落"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "One school even put up two big slides (滑梯) to let students get to the playground faster during breaks.",
+          "zh": "有一所学校甚至搭起了两个大滑梯，让学生在课间休息时更快地到达操场。",
+          "words": [
+            {
+              "w": "put up",
+              "pos": "phr.",
+              "zh": "搭起；张贴"
+            },
+            {
+              "w": "get to",
+              "pos": "phr.",
+              "zh": "到达"
+            },
+            {
+              "w": "playground",
+              "pos": "n.",
+              "zh": "操场；游乐场"
+            }
+          ]
         }
       ]
     },
@@ -621,27 +1821,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It keeps them warm."
+          "text": "It keeps them warm.",
+          "zh": "这让它们保持温暖。"
         },
         {
           "key": "B",
-          "text": "The fat is really important."
+          "text": "The fat is really important.",
+          "zh": "脂肪真的很重要。"
         },
         {
           "key": "C",
-          "text": "Some animals just sleep all winter long."
+          "text": "Some animals just sleep all winter long.",
+          "zh": "一些动物整个冬天都只是睡觉。"
         },
         {
           "key": "D",
-          "text": "But animals know how to live in winter."
+          "text": "But animals know how to live in winter.",
+          "zh": "但是动物知道怎样在冬天生活。"
         },
         {
           "key": "E",
-          "text": "Some animals find food before winter comes."
+          "text": "Some animals find food before winter comes.",
+          "zh": "一些动物在冬天到来之前找到食物。"
         },
         {
           "key": "F",
-          "text": "The weather's warm there and it's easy to find food."
+          "text": "The weather's warm there and it's easy to find food.",
+          "zh": "那里天气暖和，而且容易找到食物。"
         }
       ],
       "questions": [
@@ -728,6 +1934,320 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "How Animals Live in Winter",
+          "zh": "动物怎样在冬天生活",
+          "words": [
+            {
+              "w": "live",
+              "pos": "v.",
+              "zh": "生活；居住"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's very cold in winter and it isn't easy to find food.",
+          "zh": "冬天非常冷，而且不容易找到食物。",
+          "words": [
+            {
+              "w": "easy",
+              "pos": "adj.",
+              "zh": "容易的"
+            },
+            {
+              "w": "find",
+              "pos": "v.",
+              "zh": "找到；发现"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[36|But animals know how to live in winter.]]",
+          "zh": "但是动物知道怎样在冬天生活。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Let's look at how they make it.",
+          "zh": "我们来看看它们是怎样做到的。",
+          "words": [
+            {
+              "w": "make it",
+              "pos": "phr.",
+              "zh": "做到；成功"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some animals just eat and eat.",
+          "zh": "一些动物就是吃了又吃。",
+          "words": [
+            {
+              "w": "just",
+              "pos": "adv.",
+              "zh": "就是；只是"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They eat a lot.",
+          "zh": "它们吃得很多。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Their bodies store (储存) the food as fat (脂肪).",
+          "zh": "它们的身体把食物储存为脂肪。",
+          "words": [
+            {
+              "w": "body",
+              "pos": "n.",
+              "zh": "身体"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[37|It keeps them warm.]]",
+          "zh": "这让它们保持温暖。",
+          "words": [
+            {
+              "w": "keep",
+              "pos": "v.",
+              "zh": "使……保持；保留"
+            },
+            {
+              "w": "warm",
+              "pos": "adj.",
+              "zh": "温暖的；暖和的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "How clever they are!",
+          "zh": "它们多聪明啊！",
+          "words": [
+            {
+              "w": "clever",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They also have more hair.",
+          "zh": "它们还有更多的毛。",
+          "words": [
+            {
+              "w": "hair",
+              "pos": "n.",
+              "zh": "毛；头发"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It will warm them like our winter jackets.",
+          "zh": "这些毛会像我们冬天的夹克一样，让它们暖和。",
+          "words": [
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "像；像……一样"
+            },
+            {
+              "w": "jacket",
+              "pos": "n.",
+              "zh": "夹克；短上衣"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[38|Some animals find food before winter comes.]]",
+          "zh": "一些动物在冬天到来之前找到食物。",
+          "words": [
+            {
+              "w": "before",
+              "pos": "conj.",
+              "zh": "在……之前"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In winter, they are always at their homes and they sleep much of the winter.",
+          "zh": "冬天里，它们总是在自己的家里，而且冬天的大部分时间都在睡觉。",
+          "words": [
+            {
+              "w": "always",
+              "pos": "adv.",
+              "zh": "总是；一直"
+            },
+            {
+              "w": "much of",
+              "pos": "phr.",
+              "zh": "……的大部分"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But on warm days, they get up and eat the food they store.",
+          "zh": "但是在暖和的日子里，它们会起来，吃它们储存的食物。",
+          "words": [
+            {
+              "w": "get up",
+              "pos": "phr.",
+              "zh": "起来；起床"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[39|Some animals just sleep all winter long.]]",
+          "zh": "一些动物整个冬天都只是睡觉。",
+          "words": [
+            {
+              "w": "all winter long",
+              "pos": "phr.",
+              "zh": "整个冬天"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They don't eat at all.",
+          "zh": "它们根本不吃东西。",
+          "words": [
+            {
+              "w": "at all",
+              "pos": "phr.",
+              "zh": "（用在 not 后面）根本；一点也"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Before winter, these animals eat and eat to get fat.",
+          "zh": "冬天之前，这些动物吃了又吃，好让自己变胖。",
+          "words": [
+            {
+              "w": "get",
+              "pos": "v.",
+              "zh": "变得；得到"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When winter comes, they go to sleep.",
+          "zh": "冬天到来时，它们就去睡觉。",
+          "words": [
+            {
+              "w": "go to sleep",
+              "pos": "phr.",
+              "zh": "去睡觉；入睡"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In this way, they don't use much of the fat in their bodies.",
+          "zh": "用这种方法，它们用不了多少身体里的脂肪。",
+          "words": [
+            {
+              "w": "in this way",
+              "pos": "phr.",
+              "zh": "用这种方法；这样"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Some animals fly south for thousands of kilometers.",
+          "zh": "一些动物往南飞几千公里。",
+          "words": [
+            {
+              "w": "south",
+              "pos": "adv.",
+              "zh": "往南；向南"
+            },
+            {
+              "w": "thousands of",
+              "pos": "phr.",
+              "zh": "几千；成千上万的"
+            },
+            {
+              "w": "kilometer",
+              "pos": "n.",
+              "zh": "公里；千米"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[40|The weather's warm there and it's easy to find food.]]",
+          "zh": "那里天气暖和，而且容易找到食物。",
+          "words": [
+            {
+              "w": "weather",
+              "pos": "n.",
+              "zh": "天气"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Usually they go in groups.",
+          "zh": "通常，它们成群地去。",
+          "words": [
+            {
+              "w": "usually",
+              "pos": "adv.",
+              "zh": "通常；经常"
+            },
+            {
+              "w": "in groups",
+              "pos": "phr.",
+              "zh": "成群地；分组"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They come back after winter.",
+          "zh": "冬天过后，它们会回来。",
+          "words": [
+            {
+              "w": "come back",
+              "pos": "phr.",
+              "zh": "回来"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "So, for animals, winter is not a big problem.",
+          "zh": "所以，对动物来说，冬天不是一个大问题。",
+          "words": [
+            {
+              "w": "problem",
+              "pos": "n.",
+              "zh": "问题；难题"
+            }
+          ]
+        }
       ]
     },
     {
@@ -746,23 +2266,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Sports Field"
+          "text": "Sports Field",
+          "zh": "运动场"
         },
         {
           "key": "B",
-          "text": "Classroom Building"
+          "text": "Classroom Building",
+          "zh": "教学楼"
         },
         {
           "key": "C",
-          "text": "Teachers' Building"
+          "text": "Teachers' Building",
+          "zh": "教师楼"
         },
         {
           "key": "D",
-          "text": "School Hall"
+          "text": "School Hall",
+          "zh": "学校礼堂"
         },
         {
           "key": "E",
-          "text": "Dining Hall"
+          "text": "Dining Hall",
+          "zh": "餐厅"
         }
       ],
       "questions": [
@@ -848,6 +2373,270 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Sarah's Treasure Hunt at School",
+          "zh": "萨拉在学校的寻宝游戏",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "One morning, Tony and his friend Sarah play a treasure hunt (寻宝游戏) at school.",
+          "zh": "一天早上，托尼和他的朋友萨拉在学校玩寻宝游戏。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Tony hides (藏) the treasure box and draws a treasure map for Sarah.",
+          "zh": "托尼把宝盒藏起来，还为萨拉画了一张藏宝图。",
+          "words": [
+            {
+              "w": "treasure box",
+              "pos": "phr.",
+              "zh": "宝盒；百宝箱"
+            },
+            {
+              "w": "draw",
+              "pos": "v.",
+              "zh": "画"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"Here is the map, Sarah.",
+          "zh": "“这是地图，萨拉。",
+          "words": [
+            {
+              "w": "map",
+              "pos": "n.",
+              "zh": "地图"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Good luck!\" Tony says.",
+          "zh": "祝你好运！”托尼说。",
+          "words": [
+            {
+              "w": "good luck",
+              "pos": "phr.",
+              "zh": "祝你好运"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With the map, Sarah says, \"I know where the treasure box is—it's next to the school hall.",
+          "zh": "有了地图，萨拉说：“我知道宝盒在哪儿——它在学校礼堂旁边。",
+          "words": [
+            {
+              "w": "next to",
+              "pos": "phr.",
+              "zh": "在……旁边；紧挨着"
+            },
+            {
+              "w": "hall",
+              "pos": "n.",
+              "zh": "礼堂；大厅"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Here I go!\"",
+          "zh": "我出发了！”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "First, Sarah walks on the road.",
+          "zh": "首先，萨拉走在路上。",
+          "words": [
+            {
+              "w": "road",
+              "pos": "n.",
+              "zh": "路；公路"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Then, she sees the teachers' building on her left and the garden on her right.",
+          "zh": "然后，她看见教师楼在她的左边，花园在她的右边。",
+          "words": [
+            {
+              "w": "building",
+              "pos": "n.",
+              "zh": "楼；建筑物"
+            },
+            {
+              "w": "on one's left",
+              "pos": "phr.",
+              "zh": "在某人的左边"
+            },
+            {
+              "w": "garden",
+              "pos": "n.",
+              "zh": "花园；菜园"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Next, she turns left and goes down the road.",
+          "zh": "接着，她左转，沿着这条路走。",
+          "words": [
+            {
+              "w": "turn left",
+              "pos": "phr.",
+              "zh": "左转"
+            },
+            {
+              "w": "go down",
+              "pos": "phr.",
+              "zh": "沿着……走；下去"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She sees the sports field.",
+          "zh": "她看见了运动场。",
+          "words": [
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It is between the teachers' building and the dining hall.",
+          "zh": "运动场在教师楼和餐厅之间。",
+          "words": [
+            {
+              "w": "between … and …",
+              "pos": "phr.",
+              "zh": "在……和……之间"
+            },
+            {
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "餐厅；食堂"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Then, she walks past the dining hall and turn right.",
+          "zh": "然后，她走过餐厅，向右转。",
+          "words": [
+            {
+              "w": "past",
+              "pos": "prep.",
+              "zh": "经过；晚于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She sees the classroom building.",
+          "zh": "她看见了教学楼。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She keeps walking around the building and then to a gym.",
+          "zh": "她继续绕着这座楼走，然后走到一个体育馆。",
+          "words": [
+            {
+              "w": "keep doing",
+              "pos": "phr.",
+              "zh": "继续做；一直做"
+            },
+            {
+              "w": "around",
+              "pos": "prep.",
+              "zh": "绕着；在……周围"
+            },
+            {
+              "w": "gym",
+              "pos": "n.",
+              "zh": "体育馆；健身房"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She turns left and keeps walking.",
+          "zh": "她左转，继续走。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Finally, she sees the school hall and finds the treasure box.",
+          "zh": "最后，她看见了学校礼堂，找到了宝盒。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后；终于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sarah opens the box.",
+          "zh": "萨拉打开盒子。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "There is an apple and a note in it.",
+          "zh": "里面有一个苹果和一张便条。",
+          "words": [
+            {
+              "w": "note",
+              "pos": "n.",
+              "zh": "便条；笔记"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "And the note says, \"Good job, Sarah!",
+          "zh": "而便条上写着：“干得好，萨拉！",
+          "words": [
+            {
+              "w": "say",
+              "pos": "v.",
+              "zh": "写着；说"
+            },
+            {
+              "w": "good job",
+              "pos": "phr.",
+              "zh": "干得好"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now it's your turn to hide the box.\"",
+          "zh": "现在轮到你藏盒子了。”",
+          "words": [
+            {
+              "w": "it's one's turn to do",
+              "pos": "phr.",
+              "zh": "轮到某人做"
+            }
+          ]
+        }
       ]
     },
     {
@@ -875,31 +2664,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "I want to be a man like him."
+          "text": "I want to be a man like him.",
+          "zh": "我想成为一个像他那样的人。"
         },
         {
           "key": "B",
-          "text": "How old is he?"
+          "text": "How old is he?",
+          "zh": "他多大了？"
         },
         {
           "key": "C",
-          "text": "Can you tell me something about him?"
+          "text": "Can you tell me something about him?",
+          "zh": "你能告诉我一些关于他的事吗？"
         },
         {
           "key": "D",
-          "text": "He swims for more than six hours every day."
+          "text": "He swims for more than six hours every day.",
+          "zh": "他每天游泳超过6个小时。"
         },
         {
           "key": "E",
-          "text": "Who is he?"
+          "text": "Who is he?",
+          "zh": "他是谁？"
         },
         {
           "key": "F",
-          "text": "I like swimming too."
+          "text": "I like swimming too.",
+          "zh": "我也喜欢游泳。"
         },
         {
           "key": "G",
-          "text": "How about going swimming together this weekend?"
+          "text": "How about going swimming together this weekend?",
+          "zh": "这个周末一起去游泳怎么样？"
         }
       ],
       "questions": [
@@ -983,6 +2779,207 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "The 15th National Games",
+          "zh": "第15届全运会",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Amy: Hi, Tom! Do you watch the 15th National Games of the PRC (全运会)?",
+          "zh": "艾米：嗨，汤姆！你看中华人民共和国第15届全运会吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Tom: Oh yeah, I love it! And I like Zhang Zhanshuo best.",
+          "zh": "汤姆：哦，是的，我非常喜欢它！而且我最喜欢张展硕。",
+          "words": [
+            {
+              "w": "best",
+              "pos": "adv.",
+              "zh": "最；最好地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Amy: Really? [[46|Can you tell me something about him?]]",
+          "zh": "艾米：真的吗？你能告诉我一些关于他的事吗？",
+          "words": [
+            {
+              "w": "tell",
+              "pos": "v.",
+              "zh": "告诉；讲述"
+            },
+            {
+              "w": "about",
+              "pos": "prep.",
+              "zh": "关于；大约"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Tom: Sure. He is an excellent swimmer.",
+          "zh": "汤姆：当然。他是一名优秀的游泳运动员。",
+          "words": [
+            {
+              "w": "excellent",
+              "pos": "adj.",
+              "zh": "优秀的；极好的"
+            },
+            {
+              "w": "swimmer",
+              "pos": "n.",
+              "zh": "游泳运动员；游泳的人"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Amy: [[47|How old is he?]]",
+          "zh": "艾米：他多大了？",
+          "words": [
+            {
+              "w": "how old",
+              "pos": "phr.",
+              "zh": "多大；几岁"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Tom: He is only 18 years old.",
+          "zh": "汤姆：他只有18岁。",
+          "words": [
+            {
+              "w": "only",
+              "pos": "adv.",
+              "zh": "只；仅仅"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Amy: So young! How can he swim so fast?",
+          "zh": "艾米：这么年轻！他怎么能游得这么快？",
+          "words": [
+            {
+              "w": "young",
+              "pos": "adj.",
+              "zh": "年轻的"
+            },
+            {
+              "w": "fast",
+              "pos": "adv.",
+              "zh": "快；快速地"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Tom: [[48|He swims for more than six hours every day.]]",
+          "zh": "汤姆：他每天游泳超过6个小时。",
+          "words": [
+            {
+              "w": "more than",
+              "pos": "phr.",
+              "zh": "超过；多于"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Amy: He works really hard!",
+          "zh": "艾米：他真的很努力！",
+          "words": [
+            {
+              "w": "work hard",
+              "pos": "phr.",
+              "zh": "努力；努力工作"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "Tom: Yes! [[49|I want to be a man like him.]]",
+          "zh": "汤姆：是的！我想成为一个像他那样的人。",
+          "words": [
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "像；像……一样"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "Amy: Then you need to keep practising.",
+          "zh": "艾米：那么你需要坚持练习。",
+          "words": [
+            {
+              "w": "keep doing",
+              "pos": "phr.",
+              "zh": "坚持做；一直做"
+            },
+            {
+              "w": "practise",
+              "pos": "v.",
+              "zh": "练习；训练"
+            }
+          ]
+        },
+        {
+          "para": 12,
+          "en": "Tom: Yeah. I will try my best!",
+          "zh": "汤姆：是的。我会尽我最大的努力！",
+          "words": [
+            {
+              "w": "try one's best",
+              "pos": "phr.",
+              "zh": "尽某人最大的努力"
+            }
+          ]
+        },
+        {
+          "para": 13,
+          "en": "Amy: I think you can do it. [[50|How about going swimming together this weekend?]]",
+          "zh": "艾米：我认为你能做到。这个周末一起去游泳怎么样？",
+          "words": [
+            {
+              "w": "how about",
+              "pos": "phr.",
+              "zh": "……怎么样"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            },
+            {
+              "w": "weekend",
+              "pos": "n.",
+              "zh": "周末"
+            }
+          ]
+        },
+        {
+          "para": 14,
+          "en": "Tom: Good idea! See you.",
+          "zh": "汤姆：好主意！再见。",
+          "words": [
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1029,6 +3026,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "each other 彼此；互相"
             ]
+          },
+          "optionsZh": {
+            "A": "时间",
+            "B": "钱",
+            "C": "食物",
+            "D": "水"
           }
         },
         {
@@ -1063,6 +3066,12 @@ window.JINAN_PAPERS.push({
               "wish n. 愿望",
               "schoolbag n. 书包"
             ]
+          },
+          "optionsZh": {
+            "A": "短裙",
+            "B": "书",
+            "C": "钢笔",
+            "D": "书包"
           }
         },
         {
@@ -1097,6 +3106,12 @@ window.JINAN_PAPERS.push({
               "birthday gift 生日礼物",
               "a pair of 一双；一对"
             ]
+          },
+          "optionsZh": {
+            "A": "聚会",
+            "B": "蛋糕",
+            "C": "礼物",
+            "D": "卡片"
           }
         },
         {
@@ -1131,6 +3146,12 @@ window.JINAN_PAPERS.push({
               "study hard 努力学习",
               "get good grades 取得好成绩"
             ]
+          },
+          "optionsZh": {
+            "A": "只；仅仅",
+            "B": "努力地",
+            "C": "早",
+            "D": "在外面"
           }
         },
         {
@@ -1165,6 +3186,12 @@ window.JINAN_PAPERS.push({
               "for long hours 长时间地",
               "be worried about 担心……"
             ]
+          },
+          "optionsZh": {
+            "A": "累的",
+            "B": "滑稽的",
+            "C": "激动的",
+            "D": "生气的"
           }
         },
         {
@@ -1199,6 +3226,12 @@ window.JINAN_PAPERS.push({
               "get up 起床",
               "at home 在家"
             ]
+          },
+          "optionsZh": {
+            "A": "看见",
+            "B": "认为",
+            "C": "听见",
+            "D": "发现"
           }
         },
         {
@@ -1232,6 +3265,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "have breakfast 吃早饭"
             ]
+          },
+          "optionsZh": {
+            "A": "早饭",
+            "B": "午饭",
+            "C": "晚饭",
+            "D": "饮料"
           }
         },
         {
@@ -1266,6 +3305,12 @@ window.JINAN_PAPERS.push({
               "note n. 便条；笔记",
               "such a good girl 如此好的一个女孩"
             ]
+          },
+          "optionsZh": {
+            "A": "告诉",
+            "B": "讲（某种语言）；发言",
+            "C": "写着；说",
+            "D": "谈话；交谈"
           }
         },
         {
@@ -1299,6 +3344,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "can't say anything 说不出任何话"
             ]
+          },
+          "optionsZh": {
+            "A": "每件事；一切",
+            "B": "某件事",
+            "C": "任何事；什么（也不）",
+            "D": "没有什么"
           }
         },
         {
@@ -1333,7 +3384,301 @@ window.JINAN_PAPERS.push({
               "feel happy to do sth. 做某事感到幸福开心",
               "such a great mother 如此伟大的一位母亲"
             ]
+          },
+          "optionsZh": {
+            "A": "有魔力的",
+            "B": "特别的",
+            "C": "难过的",
+            "D": "开心的"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "A Red Schoolbag for Ann's Birthday",
+          "zh": "为安的生日准备的红色书包",
+          "words": [
+            {
+              "w": "schoolbag",
+              "pos": "n.",
+              "zh": "书包"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Ann and her mother live in a small house.",
+          "zh": "安和她的妈妈住在一座小房子里。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They don't have much [[51|money]] but they love each other.",
+          "zh": "她们没有很多钱，但是她们爱彼此。",
+          "words": [
+            {
+              "w": "each other",
+              "pos": "phr.",
+              "zh": "彼此；互相"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Next Sunday is Ann's birthday.",
+          "zh": "下个星期天是安的生日。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She has one wish—to get a new [[52|schoolbag]].",
+          "zh": "她有一个愿望——得到一个新书包。",
+          "words": [
+            {
+              "w": "wish",
+              "pos": "n.",
+              "zh": "愿望；希望"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But she doesn't tell her mother.",
+          "zh": "但是她没有告诉她妈妈。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She knows it is difficult for her mother to buy a new one for her.",
+          "zh": "她知道，对她妈妈来说，给她买一个新书包很困难。",
+          "words": [
+            {
+              "w": "difficult",
+              "pos": "adj.",
+              "zh": "困难的；难的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At school, Ann's friends often talk about their birthday [[53|gifts]].",
+          "zh": "在学校，安的朋友们经常谈论他们的生日礼物。",
+          "words": [
+            {
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常；常常"
+            },
+            {
+              "w": "talk about",
+              "pos": "phr.",
+              "zh": "谈论；讨论"
+            },
+            {
+              "w": "gift",
+              "pos": "n.",
+              "zh": "礼物；天赋"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Gina says her mother gives her a pair of beautiful shoes on her birthday.",
+          "zh": "吉娜说，她妈妈在她生日那天送给她一双漂亮的鞋。",
+          "words": [
+            {
+              "w": "a pair of",
+              "pos": "phr.",
+              "zh": "一双；一对"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Mike says his parents buy him a watch on his birthday.",
+          "zh": "迈克说，他爸爸妈妈在他生日那天给他买一块手表。",
+          "words": [
+            {
+              "w": "watch",
+              "pos": "n.",
+              "zh": "手表"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Ann doesn't say anything.",
+          "zh": "安什么也没说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She always studies [[54|hard]] at school and gets good grades.",
+          "zh": "她在学校总是努力学习，而且取得好成绩。",
+          "words": [
+            {
+              "w": "hard",
+              "pos": "adv.",
+              "zh": "努力地；猛烈地"
+            },
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "成绩；年级"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These days, her mother is working for long hours.",
+          "zh": "这些天，她妈妈工作的时间很长。",
+          "words": [
+            {
+              "w": "these days",
+              "pos": "phr.",
+              "zh": "这些天；最近"
+            },
+            {
+              "w": "for long hours",
+              "pos": "phr.",
+              "zh": "（工作等）时间很长；长时间地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She looks very [[55|tired]].",
+          "zh": "妈妈看起来非常累。",
+          "words": [
+            {
+              "w": "look",
+              "pos": "v.",
+              "zh": "看起来；看"
+            },
+            {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "累的；疲倦的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Ann is worried about (担心) her mother.",
+          "zh": "安担心她的妈妈。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "On Sunday morning, Ann gets up at 6:00 and she [[56|finds]] her mother isn't at home.",
+          "zh": "星期天早上，安6:00起床，她发现妈妈不在家。",
+          "words": [
+            {
+              "w": "find",
+              "pos": "v.",
+              "zh": "发现；找到"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She has gone to work.",
+          "zh": "妈妈已经去上班了。",
+          "words": [
+            {
+              "w": "go to work",
+              "pos": "phr.",
+              "zh": "去上班"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When she wants to have [[57|breakfast]], Ann sees a note (便条) and a beautiful red schoolbag on the table.",
+          "zh": "安想吃早饭的时候，看见桌子上有一张便条和一个漂亮的红色书包。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It [[58|says]], \"Happy birthday, my dear daughter.",
+          "zh": "便条上写着：“生日快乐，我亲爱的女儿。",
+          "words": [
+            {
+              "w": "say",
+              "pos": "v.",
+              "zh": "写着；说"
+            },
+            {
+              "w": "dear",
+              "pos": "adj.",
+              "zh": "亲爱的"
+            },
+            {
+              "w": "daughter",
+              "pos": "n.",
+              "zh": "女儿"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You are such a good girl.",
+          "zh": "你是一个这么好的女孩。",
+          "words": [
+            {
+              "w": "such",
+              "pos": "adj.",
+              "zh": "这么；这样的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I hope you can be happy every day.\"",
+          "zh": "我希望你每天都能开心。”",
+          "words": [
+            {
+              "w": "hope",
+              "pos": "v.",
+              "zh": "希望"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Ann can't say [[59|anything]] but cry.",
+          "zh": "安除了哭，什么话也说不出来。",
+          "words": [
+            {
+              "w": "but",
+              "pos": "prep.",
+              "zh": "除了"
+            },
+            {
+              "w": "cry",
+              "pos": "v.",
+              "zh": "哭；喊叫"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She feels [[60|happy]] to have such a great mother.",
+          "zh": "有这样一位了不起的妈妈，她感到开心。",
+          "words": [
+            {
+              "w": "feel",
+              "pos": "v.",
+              "zh": "感到；觉得"
+            },
+            {
+              "w": "great",
+              "pos": "adj.",
+              "zh": "了不起的；极好的"
+            }
+          ]
         }
       ]
     },
@@ -1681,6 +4026,77 @@ window.JINAN_PAPERS.push({
               "the whole family 全家人"
             ]
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Frank's Family Day Out",
+          "zh": "弗兰克的家庭出游日",
+          "words": [
+            {
+              "w": "day out",
+              "pos": "phr.",
+              "zh": "出游日；外出游玩的一天"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In Frank's family, there is a special day called Family Day Out.",
+          "zh": "在弗兰克的家里，有一个特别的日子，叫作家庭出游日。",
+          "words": [
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的；特殊的"
+            },
+            {
+              "w": "call",
+              "pos": "v.",
+              "zh": "叫作；打电话"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They celebrate it on the second Saturday of every month.",
+          "zh": "他们在每个月的第二个星期六庆祝它。",
+          "words": [
+            {
+              "w": "celebrate",
+              "pos": "v.",
+              "zh": "庆祝"
+            },
+            {
+              "w": "month",
+              "pos": "n.",
+              "zh": "月；月份"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's a meaningful time for the whole family to enjoy together, and Frank loves it very much.",
+          "zh": "这是全家人一起享受的有意义的时光，而且弗兰克非常喜欢它。",
+          "words": [
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            },
+            {
+              "w": "whole",
+              "pos": "adj.",
+              "zh": "全部的；整个的"
+            },
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受；喜欢"
+            }
+          ]
         }
       ]
     },
@@ -2077,7 +4493,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数80左右",
       "type": "writing",
       "passage": "学校英语节正在举行主题为“**What I Can Learn from __________**”的微征文比赛。请同学们用英语写一篇短文投稿，作品将张贴在年级走廊并推送校园公众号。征文要求如下：\n\n1. 用一个具体的名词（学科、社团、老师、家人、一次活动等）补全题目。\n2. 围绕你补全的题目，用英语写一篇 80 词左右的短文，内容包括：\n   • 你具体学到了什么本领或品质；\n   • 这项收获怎样帮助你每天学得更好/做得更棒。\n\n注意：\n1. 可以适当增加细节，以使行文连贯；\n2. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "**What I Can Learn from the Basketball Club**\n\nI join the school basketball club this term, and I learn a lot from it.\n\nFirst, I learn how to pass the ball and work closely with my teammates. Basketball is not a one-person game, so teamwork is really important. Second, I learn never to give up when a match becomes hard.\n\nThese lessons help me do better every day. In class, I enjoy working with my classmates on group projects. When I meet difficult maths problems, I stay patient and try again. The basketball club makes me stronger and more confident!",
+      "modelEssay": "**What I Can Learn from the Basketball Club**\n\nI am in the school basketball club, and I learn a lot from it.\n\nFirst, I learn teamwork. Basketball is not a one-person game, so we must pass the ball and work closely together. Second, I learn never to give up, even when we are far behind.\n\nThese lessons help me do better every day. In class, I enjoy doing group projects with my classmates. When a maths problem is hard, I stay patient and try again. The club makes me stronger and more confident!",
       "handout": {
         "title": "市中七上期末微征文《What I Can Learn from ______》满分写作攻略",
         "corePoints": [
@@ -2095,6 +4511,509 @@ window.JINAN_PAPERS.push({
           "confident adj. 自信的"
         ],
         "tips": "审题必避三大扣分雷区：① 忘记在试卷开头把题目横线补全就匆忙开写；② 只写了“学到什么”而漏写第二条要点“怎样帮助你每天学得更好/做得更棒”；③ 切勿出现真实的学校名、班级老师或同学姓名！"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "What I Can Learn from the Basketball Club",
+          "zh": "我能从篮球社团学到什么",
+          "words": [
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "从……学到；向……学习"
+            },
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "社团；俱乐部"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I am in the school basketball club, and I learn a lot from it.",
+          "zh": "我在学校篮球社团里，我从中学到了很多。",
+          "words": [
+            {
+              "w": "a lot",
+              "pos": "phr.",
+              "zh": "很多；非常"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, I learn teamwork.",
+          "zh": "第一，我学会了团队合作。",
+          "words": [
+            {
+              "w": "teamwork",
+              "pos": "n.",
+              "zh": "团队合作；协作"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Basketball is not a one-person game, so we must pass the ball and work closely together.",
+          "zh": "篮球不是一个人的比赛，所以我们必须传球，并且密切配合。",
+          "words": [
+            {
+              "w": "must",
+              "pos": "v.",
+              "zh": "必须；一定"
+            },
+            {
+              "w": "pass",
+              "pos": "v.",
+              "zh": "传；递"
+            },
+            {
+              "w": "closely",
+              "pos": "adv.",
+              "zh": "密切地；仔细地"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起；共同"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, I learn never to give up, even when we are far behind.",
+          "zh": "第二，我学会了永不放弃，即使在我们远远落后的时候。",
+          "words": [
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "即使；甚至"
+            },
+            {
+              "w": "far",
+              "pos": "adv.",
+              "zh": "远远地；很"
+            },
+            {
+              "w": "behind",
+              "pos": "adv.",
+              "zh": "落后；在后面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "These lessons help me do better every day.",
+          "zh": "这些收获帮助我每天都做得更好。",
+          "words": [
+            {
+              "w": "lesson",
+              "pos": "n.",
+              "zh": "收获，经验；课"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In class, I enjoy doing group projects with my classmates.",
+          "zh": "在课堂上，我喜欢和同学们一起做小组课题。",
+          "words": [
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "喜欢；享受"
+            },
+            {
+              "w": "group project",
+              "pos": "phr.",
+              "zh": "小组课题"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When a maths problem is hard, I stay patient and try again.",
+          "zh": "当一道数学题很难的时候，我保持耐心，再试一次。",
+          "words": [
+            {
+              "w": "problem",
+              "pos": "n.",
+              "zh": "（数学等的）题；问题"
+            },
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持；停留"
+            },
+            {
+              "w": "patient",
+              "pos": "adj.",
+              "zh": "有耐心的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The club makes me stronger and more confident!",
+          "zh": "这个社团让我更强壮，也更自信！",
+          "words": [
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强壮的；坚强的"
+            },
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的"
+            }
+          ]
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "微征文（说明自己的收获）：先补全题目，再写“学到了什么”和“怎样帮助我”",
+          "audience": "全校同学和老师——作品会张贴在年级走廊，还会推送到校园公众号",
+          "person": "写自己的收获用第一人称 I / me；说到和队友一起打球时用 we",
+          "tense": "全文用一般现在时（am, learn, is, help, enjoy, stay, makes），因为写的是现在的情况和每天都在做的事",
+          "wordLimit": "80 词左右。按 72–88 词把握，题目那一行不算",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "What I Can Learn from"
+          ],
+          "points": [
+            {
+              "point": "用一个具体的名词补全题目",
+              "quote": "What I Can Learn from the Basketball Club"
+            },
+            {
+              "point": "开头点题：我在哪里、有没有收获",
+              "quote": "I am in the school basketball club, and I learn a lot from it."
+            },
+            {
+              "point": "学到的第一样：团队合作，并说明具体怎么做",
+              "quote": [
+                "First, I learn teamwork.",
+                "Basketball is not a one-person game, so we must pass the ball and work closely together."
+              ]
+            },
+            {
+              "point": "学到的第二样：永不放弃，并说明在什么时候",
+              "quote": "Second, I learn never to give up, even when we are far behind."
+            },
+            {
+              "point": "总说：这些收获每天都在帮助我",
+              "quote": "These lessons help me do better every day."
+            },
+            {
+              "point": "帮助一（对应团队合作）：做小组课题",
+              "quote": "In class, I enjoy doing group projects with my classmates."
+            },
+            {
+              "point": "帮助二（对应永不放弃）：做数学难题",
+              "quote": "When a maths problem is hard, I stay patient and try again."
+            },
+            {
+              "point": "结尾：说出自己的变化",
+              "quote": "The club makes me stronger and more confident!"
+            }
+          ],
+          "notes": [
+            "题目里的横线一定要填，而且要填具体的名词。the Basketball Club、My Mother、My English Class 都可以；只写 a person 或 something 就不具体。",
+            "第 2 条要求里有两件事：学到了什么，怎样帮助你。两件都要写，后一件最容易漏。",
+            "“本领或品质”中间是“或”，写一种也行。写两样、每样一两句，内容更充实，词数也正好。",
+            "不能出现真实的人名、校名。写 the school basketball club、my classmates 就够了，不要写学校名和同学的名字。",
+            "标题里除了 from、the 这类小词，每个词的第一个字母都要大写。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（要自己补全）",
+            "content": "What I Can Learn from + 具体的名词。范文填的是 the Basketball Club。",
+            "purpose": "这是征文的第 1 条要求。后面每一句都要围绕这个名词写。"
+          },
+          {
+            "part": "第 1 段 · 开头（14 词）",
+            "content": "1 句：我在学校篮球社团里，从中学到了很多。",
+            "purpose": "直接回答题目，让读者马上知道你要写什么。"
+          },
+          {
+            "part": "第 2 段 · 学到了什么（33 词）",
+            "content": "First 写团队合作：1 句说学到什么，1 句说为什么要传球、配合。Second 写永不放弃：1 句说清在什么时候也不放弃。",
+            "purpose": "完成“具体学到了什么本领或品质”。每一样后面都带一点打球的细节，读起来才真实。"
+          },
+          {
+            "part": "第 3 段 · 怎样帮助我（38 词）",
+            "content": "1 句总说 → 小组课题 1 句 → 数学难题 1 句 → 结尾 1 句。",
+            "purpose": "完成“怎样帮助你每天学得更好”。两个例子正好对上第 2 段的两样收获。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "先补全题目：选一个你有话可说的名词",
+            "detail": "动笔前先想：我填什么，才写得出两样收获和两个例子？篮球社团好写，因为打球要配合，落后了也要坚持，这些又都能用到学习上。填好以后把整个标题抄在第一行中间：What I Can Learn from the Basketball Club。Basketball 和 Club 的第一个字母要大写，前面的 the 不能丢。",
+            "write": "What I Can Learn from the Basketball Club",
+            "why": "补全题目是征文的第 1 条要求。横线空着，老师就不知道你在写什么，后面的内容也没有中心。"
+          },
+          {
+            "title": "开头一句话点题",
+            "detail": "先说我和这个社团是什么关系：I am in the school basketball club（我在学校篮球社团里）。再用 and 接上收获：I learn a lot from it。it 就是前面的 club，这样不用把 basketball club 再写一遍。注意不要写 I join the club this term：join 是“加入”，加入这件事已经做完了，要用过去式 joined。写 I am in … 说的是现在的情况，简单又不会错。",
+            "write": "I am in the school basketball club, and I learn a lot from it.",
+            "why": "题目问“能学到什么”，第一句就回答“学到很多”，切题快。learn a lot from 又正好照应标题里的 Learn from。"
+          },
+          {
+            "title": "写第一样收获：先说学到什么，再说具体怎么做",
+            "detail": "First 后面用最短的一句说清楚：I learn teamwork（我学会了团队合作）。teamwork 不可数，前面不加 a。但是只说这一个词太空，所以马上补一句打球的细节：篮球不是一个人的比赛，所以我们必须传球、密切配合。so 前面说原因，后面说结果；must 后面跟动词原形，pass 和 work 用 and 连起来，两个都是原形。",
+            "write": [
+              "First, I learn teamwork.",
+              "Basketball is not a one-person game, so we must pass the ball and work closely together."
+            ],
+            "why": "题目要求写“具体”学到了什么。有了“传球、配合”这个细节，“团队合作”就不再是一句空话。"
+          },
+          {
+            "title": "写第二样收获：永不放弃",
+            "detail": "Second 和前面的 First 对应，读的人一看就知道这是第二样。“学会不做某事”写成 learn not to do；never 比 not 语气更强，也放在 to 的前面：learn never to give up。后面加上 even when we are far behind（即使在我们远远落后的时候），说明什么情况下也不放弃。behind 在这里是“（比分）落后”，far 表示落后很多。",
+            "write": "Second, I learn never to give up, even when we are far behind.",
+            "why": "团队合作说的是怎样和别人相处，永不放弃说的是自己的品质，两样不重复。后面带上“落后的时候”，内容就具体了。"
+          },
+          {
+            "title": "转到第二件事：这些收获怎样帮助我",
+            "detail": "新起一段，先写一句总的话。These lessons 指上一段的两样收获，lesson 在这里是“收获、经验”，不是“一节课”。help 后面跟人，再跟动词原形：help me do better。every day 是题目里“每天”的意思，要写上。注意 every day 分开写才是“每天”；连着写的 everyday 是形容词“日常的”。",
+            "write": "These lessons help me do better every day.",
+            "why": "这一句把“学到什么”和“怎样帮助我”连在一起，老师一看就知道你开始写第二个要点了。"
+          },
+          {
+            "title": "举两个学习上的例子，和前面的两样收获一一对上",
+            "detail": "第 1 个例子对应团队合作：课堂上和同学一起做小组课题。enjoy 后面的动词要加 -ing，写 enjoy doing。第 2 个例子对应永不放弃：数学题很难时，保持耐心，再试一次。when 引出“当……的时候”，这半句放在前面时，后面要加逗号。stay 在这里是“保持”，后面直接跟形容词 patient。",
+            "write": [
+              "In class, I enjoy doing group projects with my classmates.",
+              "When a maths problem is hard, I stay patient and try again."
+            ],
+            "why": "题目要求写出这项收获“怎样”帮助你。只写 It helps me a lot 说不清楚；写出课堂上、数学题这两个场合，帮助就看得见了。"
+          },
+          {
+            "title": "结尾说出自己的变化",
+            "detail": "最后一句回到社团：The club makes me stronger and more confident!（这个社团让我更强壮，也更自信！）make 后面跟人，再跟形容词，意思是“让某人变得……”。strong 是短词，比较级加 -er；confident 是长词，前面加 more。主语 The club 是一个，所以 make 要加 s。",
+            "write": "The club makes me stronger and more confident!",
+            "why": "结尾和标题、开头说的是同一个社团，全文前后照应。说出自己的变化，文章也就收住了。"
+          },
+          {
+            "title": "写完检查五件事",
+            "detail": "① 标题的横线填了没有，大小写对不对。② “学到了什么”和“怎样帮助我”是不是都写了。③ 动词是不是都用一般现在时；主语是 The club 时，makes 有没有加 s。④ 有没有写出真实的人名、校名。⑤ 词数：范文正文 85 词，在 72–88 词之间。另外看看 First、Second、In class 后面的逗号有没有漏。",
+            "why": "要点漏一条，扣的分比错一个单词多。先查内容，再查语法和拼写。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：写全所有要点；语法和用词准确、有变化；前后连贯；完全达到写作目的。下面逐条对照，范文都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "题目用 the Basketball Club 补全。学到的写了两样：团队合作、永不放弃。帮助也写了两样：做小组课题、做数学难题。两边一一对应，没有跑题的句子。"
+          },
+          {
+            "aspect": "语言 · 准确而有变化",
+            "detail": "全文没有语法和拼写错误。用到了 so 连接的句子、even when 和 When 引出的“……的时候”、enjoy doing、help sb. do、make sb. + 形容词、比较级 stronger and more confident。有 First, I learn teamwork. 这样的短句，也有十几个词的长句。"
+          },
+          {
+            "aspect": "结构 · 连贯清楚",
+            "detail": "三段：开头点题 → 学到了什么 → 怎样帮助我。First、Second 分出两样收获，These lessons 把第 2 段和第 3 段连起来，In class 引出例子。"
+          },
+          {
+            "aspect": "格式和语气",
+            "detail": "标题完整，大小写正确。用第一人称讲自己的事，语气积极，适合张贴在走廊、推送到公众号。"
+          },
+          {
+            "aspect": "词数与规范",
+            "detail": "正文 85 词，符合“80 词左右”。只写 the school basketball club、my classmates，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "What I Can Learn from __________（横线没有填就开始写正文）",
+            "right": "What I Can Learn from the Basketball Club",
+            "why": "第 1 条要求就是补全题目。题目空着，要点就少了一条，文章也没有中心。"
+          },
+          {
+            "wrong": "I join the school basketball club this term.",
+            "right": "I am in the school basketball club this term. / I joined the school basketball club this term.",
+            "why": "加入社团是已经做完的事，join 要用过去式 joined。想用一般现在时，就写 I am in …，说现在的情况。"
+          },
+          {
+            "wrong": "I learn never give up.",
+            "right": "I learn never to give up.",
+            "why": "learn 后面接另一个动词时要用 to do，never 放在 to 的前面，to 不能丢。"
+          },
+          {
+            "wrong": "I enjoy to do group projects with my classmates.",
+            "right": "I enjoy doing group projects with my classmates.",
+            "why": "enjoy 后面的动词只能加 -ing，不能用 to do。"
+          },
+          {
+            "wrong": "The club makes me more stronger and confidenter.",
+            "right": "The club makes me stronger and more confident.",
+            "why": "stronger 已经是比较级，前面不能再加 more；confident 是长词，比较级要在前面加 more，不能加 -er。"
+          },
+          {
+            "wrong": "只写学到了什么，最后加一句 It helps me a lot. 就结束",
+            "right": "In class, I enjoy doing group projects with my classmates. When a maths problem is hard, I stay patient and try again.",
+            "why": "题目要求写“怎样帮助你每天学得更好”。要写出具体的场合和做法，只说“帮助很大”，这个要点就不充分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "learn a lot from",
+            "pos": "phr.",
+            "zh": "从……中学到很多",
+            "inEssay": "I learn a lot from it",
+            "inEssayZh": "我从中学到了很多"
+          },
+          {
+            "w": "teamwork",
+            "pos": "n.",
+            "zh": "团队合作",
+            "note": "不可数，前面不加 a，后面不加 s",
+            "inEssay": "I learn teamwork",
+            "inEssayZh": "我学会了团队合作"
+          },
+          {
+            "w": "one-person",
+            "pos": "adj.",
+            "zh": "一个人的；单人的",
+            "note": "中间有连字符，person 不加 s",
+            "inEssay": "not a one-person game",
+            "inEssayZh": "不是一个人的比赛"
+          },
+          {
+            "w": "pass the ball",
+            "pos": "phr.",
+            "zh": "传球",
+            "note": "pass the ball to sb. 把球传给某人",
+            "inEssay": "we must pass the ball",
+            "inEssayZh": "我们必须传球"
+          },
+          {
+            "w": "work closely together",
+            "pos": "phr.",
+            "zh": "密切配合；密切合作",
+            "note": "和某人密切合作：work closely with sb.",
+            "inEssay": "work closely together",
+            "inEssayZh": "密切配合"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "放弃做某事：give up doing sth.",
+            "inEssay": "never to give up",
+            "inEssayZh": "永不放弃"
+          },
+          {
+            "w": "far behind",
+            "pos": "phr.",
+            "zh": "远远落后",
+            "inEssay": "even when we are far behind",
+            "inEssayZh": "即使在我们远远落后的时候"
+          },
+          {
+            "w": "lesson",
+            "pos": "n.",
+            "zh": "收获，经验；课",
+            "note": "在这篇里是“收获”，不是“一节课”",
+            "inEssay": "These lessons",
+            "inEssayZh": "这些收获"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "也可以写 help sb. to do sth.",
+            "inEssay": "help me do better",
+            "inEssayZh": "帮助我做得更好"
+          },
+          {
+            "w": "enjoy doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "inEssay": "I enjoy doing group projects",
+            "inEssayZh": "我喜欢做小组课题"
+          },
+          {
+            "w": "group project",
+            "pos": "phr.",
+            "zh": "小组课题",
+            "inEssay": "group projects with my classmates",
+            "inEssayZh": "和同学们一起做的小组课题"
+          },
+          {
+            "w": "stay patient",
+            "pos": "phr.",
+            "zh": "保持耐心",
+            "note": "stay + 形容词：stay healthy 保持健康",
+            "inEssay": "I stay patient",
+            "inEssayZh": "我保持耐心"
+          },
+          {
+            "w": "try again",
+            "pos": "phr.",
+            "zh": "再试一次",
+            "inEssay": "try again",
+            "inEssayZh": "再试一次"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "比较级是 more confident",
+            "inEssay": "stronger and more confident",
+            "inEssayZh": "更强壮，也更自信"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Basketball is not a one-person game, so we must pass the ball and work closely together.",
+            "zh": "篮球不是一个人的比赛，所以我们必须传球，并且密切配合。",
+            "pattern": "原因, so + 结果",
+            "note": "用了 so 就不能再用 because。照着写：The test is important, so we must work hard."
+          },
+          {
+            "en": "Second, I learn never to give up, even when we are far behind.",
+            "zh": "第二，我学会了永不放弃，即使在我们远远落后的时候。",
+            "pattern": "learn never to do sth., even when …",
+            "note": "even when 后面跟一个完整的句子。照着写：I learn never to tell lies, even when I am afraid."
+          },
+          {
+            "en": "These lessons help me do better every day.",
+            "zh": "这些收获帮助我每天都做得更好。",
+            "pattern": "help sb. do sth.",
+            "note": "适合放在“学到什么”和“怎样帮助我”中间，把两部分连起来。照着写：Good habits help me study better."
+          },
+          {
+            "en": "When a maths problem is hard, I stay patient and try again.",
+            "zh": "当一道数学题很难的时候，我保持耐心，再试一次。",
+            "pattern": "When + 句子, 主句",
+            "note": "When 这半句放在前面，后面要加逗号。照着写：When I feel sad, I talk with my mother."
+          },
+          {
+            "en": "The club makes me stronger and more confident!",
+            "zh": "这个社团让我更强壮，也更自信！",
+            "pattern": "make sb. + 形容词（或形容词的比较级）",
+            "note": "适合用来结尾，写自己的变化。照着写：Reading makes me happier and more patient."
+          }
+        ],
+        "officialNote": "原范文内容完整，但有两处要改。第一，I join the school basketball club this term 的时态不对：加入社团是已经做完的事，要用 joined；本范文改成 I am in the school basketball club，说现在的情况。第二，原范文正文有 92 词，比“80 词左右”多了一些；本范文压到 85 词，两样收获和两个例子都保留了，而且一一对应。",
+        "wordCount": "正文 85 词（不含标题）"
       }
     }
   ]

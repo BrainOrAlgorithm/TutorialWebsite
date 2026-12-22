@@ -4156,7 +4156,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 76,
           "stem": "【图片情景：两个小朋友正在下国际象棋】\nA: ________________________?\nB: Yes, I can. I learn it on the Internet.",
-          "answer": "Can you play chess",
+          "answer": "Can you play chess?",
           "analysis": "**① 情境**：图中两个小朋友正在下国际象棋。B 回答“Yes, I can. I learn it on the Internet.”（是的，我会。我是在网上学的。）——A 是在问 B 会不会下国际象棋，答语中的 it 指的就是国际象棋。\n**② 句型**：答语 Yes, I can. 说明问句是“Can you + 动词原形 ...?”的一般疑问句；“下国际象棋”是 play chess，棋类、球类运动前不加冠词 the。\n**③ 参考表达**：Can you play chess? / Can you play chess well?\n官方参考答案：Can you play chess?",
           "knowledgePoint": "情境运用 · 情态动词 can 的一般疑问句",
           "handout": {
@@ -4169,8 +4169,7 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "Can you play chess",
-            "Can you play chess well",
-            "Can you play international chess"
+            "Can you play chess well"
           ],
           "sit": {
             "en": "Can you play chess?",
@@ -4219,7 +4218,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 77,
           "stem": "【图片情景：图书馆对面是学堂餐厅】\nA: Excuse me, where is the dining hall?\nB: ________________________.",
-          "answer": "It's across from the library",
+          "answer": "It's across from the library.",
           "analysis": "**① 情境**：图中图书馆的对面是餐厅。A 问“Excuse me, where is the dining hall?”（打扰一下，餐厅在哪里？），B 要说出餐厅的位置。\n**② 句型**：问地点，用“主语 + be + 方位介词短语”回答，一般现在时；the dining hall 可以用代词 It 代替。按图意，餐厅在图书馆对面，用 across from the library（在图书馆对面）。\n**③ 参考表达**：It's across from the library. / It is across from the library. / The dining hall is across from the library.（官方答案同时给出了 It's next to the library.“在图书馆旁边”的说法，也算正确。）\n官方参考答案：It's across from the library. / It's next to the library.（It's 也可写作 It is）",
           "knowledgePoint": "情境运用 · 问路与方位介词",
           "handout": {
@@ -4234,10 +4233,7 @@ window.JINAN_PAPERS.push({
           "accept": [
             "It's across from the library",
             "It is across from the library",
-            "It's next to the library",
-            "It is next to the library",
             "The dining hall is across from the library",
-            "The dining hall is next to the library",
             "It's opposite the library",
             "It is opposite the library",
             "The dining hall is opposite the library",
@@ -4300,7 +4296,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 78,
           "stem": "【图片情景：厨师们正在厨房做菜】\nA: What club does Peter want to join?\nB: ________________________.",
-          "answer": "He wants to join the cooking club",
+          "answer": "He wants to join the cooking club.",
           "analysis": "**① 情境**：图中厨师们正在厨房里做菜。A 问“What club does Peter want to join?”（Peter 想加入什么俱乐部？），B 要根据图片回答。\n**② 句型**：问句是一般现在时，主语 Peter 是第三人称单数；回答时用代词 He 代替 Peter，去掉助动词 does 后，want 要变成三单形式 wants；want to join ... 意为“想要加入……”；图中是做菜，“烹饪俱乐部”是 the cooking club。\n**③ 参考表达**：He wants to join the cooking club. / Peter wants to join the cooking club. / He would like to join the cooking club.\n官方参考答案：He wants to join the cooking club.",
           "knowledgePoint": "情境运用 · 一般现在时第三人称单数",
           "handout": {
@@ -4379,7 +4375,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 79,
           "stem": "【图片情景：教室里正在上历史课《第九课 秦统一中国》】\nA: ________________________?\nB: Because it's interesting to learn the past.",
-          "answer": "Why do you like history",
+          "answer": "Why do you like history?",
           "analysis": "**① 情境**：图中教室里正在上历史课（课题是“秦统一中国”）。B 回答“Because it's interesting to learn the past.”（因为了解过去很有趣。）\n**② 句型**：答语以 Because 开头说明原因，问句要用 Why 提问；结合图片，问的是为什么喜欢历史（课），用一般现在时：Why do you like history?\n**③ 参考表达**：Why do you like history? / Why do you like history class? / Why is history your favourite subject?\n官方参考答案：Why do you like history?",
           "knowledgePoint": "情境运用 · Why 引导的特殊疑问句",
           "handout": {
@@ -4468,7 +4464,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 80,
           "stem": "【图片情景：一家人在 Happy Birthday 背景前合影拍照】\nA: How do you usually celebrate your birthday, Han Lin?\nB: ________________________.",
-          "answer": "I usually take a photo with my family",
+          "answer": "I usually take a photo with my family.",
           "analysis": "**① 情境**：图中一家人在写有 Happy Birthday 的背景前合影拍照。A 问“How do you usually celebrate your birthday, Han Lin?”（韩林，你通常怎样过生日？）\n**② 句型**：问句用一般现在时并带有 usually，回答也用一般现在时，主语换成 I，可以保留 usually；“和家人拍照”是 take a photo / take photos with my family。\n**③ 参考表达**：I usually take a photo with my family. / I usually take photos with my family. / I usually take pictures with my family.\n官方参考答案：I usually take a photo with my family.（也可用 take photos）",
           "knowledgePoint": "情境运用 · 一般现在时（usually）",
           "handout": {

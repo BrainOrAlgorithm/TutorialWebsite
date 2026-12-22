@@ -2112,7 +2112,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "They have more friends and learn a lot.",
-          "zh": "他们有更多的朋友，也学到了很多东西。"
+          "zh": "他们有更多的朋友，也学到很多东西。"
         },
         {
           "key": "D",
@@ -2134,7 +2134,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "How to Learn Well in Your Junior School",
-          "zh": "如何学好初中课程",
+          "zh": "如何在初中学好",
           "words": [
             {
               "w": "junior school",
@@ -2663,7 +2663,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "My Summer Activities",
-          "zh": "我的暑期活动"
+          "zh": "我夏天的活动"
         },
         {
           "key": "D",
@@ -2709,7 +2709,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "C. My Summer Activities",
-          "zh": "C. 我的暑期活动",
+          "zh": "C. 我夏天的活动",
           "words": [
             {
               "w": "activity",
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "D. Classes, but not in a Classroom",
-          "zh": "D. 不在教室里上的课",
+          "zh": "D. 上课，但不在教室里",
           "words": [
             {
               "w": "classroom",
@@ -2983,7 +2983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "41. Look at these nice photos of school students.",
-          "zh": "41. 看看这些学生们的漂亮照片。",
+          "zh": "41. 看看学生们的这些漂亮照片。",
           "words": [
             {
               "w": "photo",
@@ -3053,7 +3053,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "These students in Turkey are in a forest, studying trees and animals.",
-          "zh": "土耳其的这些学生在森林里研究树木和动物。",
+          "zh": "土耳其的这些学生正在森林里研究树木和动物。",
           "words": [
             {
               "w": "forest",
@@ -3176,7 +3176,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我的个人简介",
             "B": "我最喜欢的一天",
-            "C": "我的暑期活动",
+            "C": "我夏天的活动",
             "D": "上课，但不在教室里",
             "E": "和祖父母一起的周末时光"
           }
@@ -3223,7 +3223,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我的个人简介",
             "B": "我最喜欢的一天",
-            "C": "我的暑期活动",
+            "C": "我夏天的活动",
             "D": "上课，但不在教室里",
             "E": "和祖父母一起的周末时光"
           }
@@ -3270,7 +3270,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我的个人简介",
             "B": "我最喜欢的一天",
-            "C": "我的暑期活动",
+            "C": "我夏天的活动",
             "D": "上课，但不在教室里",
             "E": "和祖父母一起的周末时光"
           }
@@ -3313,11 +3313,11 @@ window.JINAN_PAPERS.push({
               "forest n. 森林"
             ]
           },
-          "stemZh": "看看这些学生们的漂亮照片。英国的学生们正在山里上体育课。他们喜欢滑雪。美国的那些学生正在学校花园里上科学课。他们在那里种植物和花。土耳其的这些学生在森林里研究树木和动物。",
+          "stemZh": "看看学生们的这些漂亮照片。英国的学生们正在山里上体育课。他们喜欢滑雪。美国的那些学生正在学校花园里上科学课。他们在那里种植物和花。土耳其的这些学生正在森林里研究树木和动物。",
           "optionsZh": {
             "A": "我的个人简介",
             "B": "我最喜欢的一天",
-            "C": "我的暑期活动",
+            "C": "我夏天的活动",
             "D": "上课，但不在教室里",
             "E": "和祖父母一起的周末时光"
           }
@@ -3364,7 +3364,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我的个人简介",
             "B": "我最喜欢的一天",
-            "C": "我的暑期活动",
+            "C": "我夏天的活动",
             "D": "上课，但不在教室里",
             "E": "和祖父母一起的周末时光"
           }
@@ -3456,7 +3456,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Mei: My new school is very big and beautiful. There are many modern buildings in it.",
-          "zh": "李梅：我的新学校又大又漂亮。里面有很多现代化的建筑。",
+          "zh": "李梅：我的新学校很大，也很漂亮。里面有很多现代化的建筑。",
           "words": [
             {
               "w": "modern",
@@ -3490,7 +3490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Mei: The art building, because I like drawing. And next to it is a large sports field.",
-          "zh": "李梅：美术楼，因为我喜欢画画。美术楼旁边是一个大运动场。",
+          "zh": "李梅：美术楼，因为我喜欢画画。而且美术楼旁边是一个大运动场。",
           "words": [
             {
               "w": "drawing",
@@ -3631,7 +3631,7 @@ window.JINAN_PAPERS.push({
               "lesson n. 一节课"
             ]
           },
-          "stemZh": "第 43 空（Jason 的开场问句）：嗨，Li Mei！______",
+          "stemZh": "第 43 空（Jason 的开场问句）：嗨，李梅！______",
           "optionsZh": {
             "A": "你的课有多长时间？",
             "B": "你的新学校怎么样？",
@@ -3799,7 +3799,7 @@ window.JINAN_PAPERS.push({
               "Good idea. 好主意。"
             ]
           },
-          "stemZh": "第 47 空（Li Mei 回应 Jason 的道别）：Jason：好的，明天见。/ Li Mei：______",
+          "stemZh": "第 47 空（李梅回应 Jason 的道别）：Jason：好的，明天见。/ 李梅：______",
           "optionsZh": {
             "A": "再见。",
             "B": "打扰一下。",
@@ -3845,7 +3845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Lily's Art Show",
-          "zh": "Lily 的画展",
+          "zh": "Lily 的艺术展",
           "words": [
             {
               "w": "art show",
@@ -3931,7 +3931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Helen gives [[49|her]] a smile and says, \"Don't be afraid, Lily. Just believe in yourself. You're really good at painting!\"",
-          "zh": "Helen 对她微微一笑，说：“别害怕，Lily。要相信你自己。你画画真的很棒！”",
+          "zh": "Helen 给她一个微笑，说：“别害怕，Lily。只要相信你自己就好。你画画真的很棒！”",
           "words": [
             {
               "w": "smile",
@@ -4041,7 +4041,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Finally, the day of the art show comes.",
-          "zh": "终于，画展的日子到了。",
+          "zh": "终于，艺术展的日子到了。",
           "words": [
             {
               "w": "finally",
@@ -4092,7 +4092,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "One of her paintings, a picture of a sunny day, catches people's eyes and becomes the talk of the show.",
-          "zh": "她的一幅画——一幅描绘晴天的画——吸引了人们的目光，成了画展上人们谈论的焦点。",
+          "zh": "她的一幅画——一幅描绘晴天的画——吸引了人们的目光，成了艺术展上人们谈论的焦点。",
           "words": [
             {
               "w": "sunny",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
               "believe in yourself 相信自己"
             ]
           },
-          "stemZh": "第 49 空：Helen 给了______一个微笑，说：“别害怕，Lily。……”",
+          "stemZh": "第 49 空：Helen 给______一个微笑，说：“别害怕，Lily。……”",
           "optionsZh": {
             "A": "我（宾格）",
             "B": "他（宾格）",
@@ -4347,7 +4347,7 @@ window.JINAN_PAPERS.push({
               "a bit 有点儿"
             ]
           },
-          "stemZh": "第 51 空：有时，她没能______合适的颜色，觉得有点难过，……",
+          "stemZh": "第 51 空：有时，她没有______对的颜色，觉得有点难过，……",
           "optionsZh": {
             "A": "数；计算",
             "B": "张贴；邮寄",
@@ -4473,7 +4473,7 @@ window.JINAN_PAPERS.push({
               "the talk of 谈论的焦点"
             ]
           },
-          "stemZh": "第 54 空：很快，她听到人们说她的作品很______。",
+          "stemZh": "第 54 空：很快，她听到人们说她的作品______。",
           "optionsZh": {
             "A": "相似的",
             "B": "有用的",
@@ -4577,7 +4577,8 @@ window.JINAN_PAPERS.push({
               "be on duty 值日；值班",
               "early adv. 早"
             ]
-          }
+          },
+          "stemZh": "当 Tom ______ (值日) 的时候，他早早地去上学。"
         },
         {
           "id": "57",
@@ -4597,7 +4598,8 @@ window.JINAN_PAPERS.push({
               "relaxed adj. 放松的",
               "let sb. do sth. 让某人做某事"
             ]
-          }
+          },
+          "stemZh": "在______ (大自然) 中度过时光能让我们感到放松。"
         },
         {
           "id": "58",
@@ -4617,7 +4619,8 @@ window.JINAN_PAPERS.push({
               "seat n. 座位",
               "every week 每周"
             ]
-          }
+          },
+          "stemZh": "我们每周都______ (变换) 我们在教室里的座位。"
         },
         {
           "id": "59",
@@ -4638,7 +4641,8 @@ window.JINAN_PAPERS.push({
               "chore n. 家庭杂务",
               "on weekends 在周末"
             ]
-          }
+          },
+          "stemZh": "Jane 周末经常帮父母做______ (家务)。"
         },
         {
           "id": "60",
@@ -4660,7 +4664,8 @@ window.JINAN_PAPERS.push({
               "dining hall 餐厅",
               "always adv. 总是"
             ]
-          }
+          },
+          "stemZh": "我们学校餐厅的食物总是______ (美味的)。"
         },
         {
           "id": "61",
@@ -4680,7 +4685,8 @@ window.JINAN_PAPERS.push({
               "our pron. 我们的",
               "life n. 生活"
             ]
-          }
+          },
+          "stemZh": "我认为数学在______ (we) 生活中非常有用。"
         },
         {
           "id": "62",
@@ -4700,7 +4706,8 @@ window.JINAN_PAPERS.push({
               "join v. 加入",
               "term n. 学期"
             ]
-          }
+          },
+          "stemZh": "这学期你想______ (join) 什么社团？"
         },
         {
           "id": "63",
@@ -4720,7 +4727,8 @@ window.JINAN_PAPERS.push({
               "about adv. 大约",
               "There be … ……有……"
             ]
-          }
+          },
+          "stemZh": "我父亲的书柜里______ (be) 大约 500 本书。"
         },
         {
           "id": "64",
@@ -4740,7 +4748,8 @@ window.JINAN_PAPERS.push({
               "brush one's teeth 刷牙",
               "meal n. 一餐；饭"
             ]
-          }
+          },
+          "stemZh": "Fred 每天吃完饭后都刷他的______ (tooth)。"
         },
         {
           "id": "65",
@@ -4760,7 +4769,8 @@ window.JINAN_PAPERS.push({
               "often adv. 经常",
               "student center 学生中心"
             ]
-          }
+          },
+          "stemZh": "放学后，Lily 经常在学生中心______ (do) 她的家庭作业。"
         },
         {
           "id": "66",
@@ -4780,7 +4790,8 @@ window.JINAN_PAPERS.push({
               "instrument n. 乐器",
               "band n. 乐队"
             ]
-          }
+          },
+          "stemZh": "Bob 喜欢演奏______ (music) 乐器，而且他在学校乐队里。"
         }
       ],
       "handout": {
@@ -4908,7 +4919,8 @@ window.JINAN_PAPERS.push({
                 "通常"
               ]
             ]
-          }
+          },
+          "stemZh": "根据所提供的图片，用一个完整的句子提问或应答。\nA: 中国人在生日那天通常吃什么？\nB: ______"
         },
         {
           "id": "68",
@@ -4973,7 +4985,8 @@ window.JINAN_PAPERS.push({
                 "擅长"
               ]
             ]
-          }
+          },
+          "stemZh": "根据所提供的图片，用一个完整的句子提问或应答。\nA: ______\nB: 是的，她会。她非常擅长这个。"
         },
         {
           "id": "69",
@@ -5048,7 +5061,8 @@ window.JINAN_PAPERS.push({
                 "眼镜（总是用复数）"
               ]
             ]
-          }
+          },
+          "stemZh": "根据所提供的图片，用一个完整的句子提问或应答。\nA: ______\nB: 我觉得它们是 Peter 的。他的是黑色的。"
         },
         {
           "id": "70",
@@ -5130,7 +5144,8 @@ window.JINAN_PAPERS.push({
                 "图书馆"
               ]
             ]
-          }
+          },
+          "stemZh": "根据所提供的图片，用一个完整的句子提问或应答。\nA: 打扰一下，运动场在哪里？\nB: ______"
         },
         {
           "id": "71",
@@ -5214,7 +5229,8 @@ window.JINAN_PAPERS.push({
                 "孩子（复数是 children）"
               ]
             ]
-          }
+          },
+          "stemZh": "根据所提供的图片，用一个完整的句子提问或应答。\nA: ______\nB: 三个。而且他们都是男孩。"
         }
       ],
       "handout": {

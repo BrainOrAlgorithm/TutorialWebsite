@@ -68,6 +68,13 @@ window.JINAN_PAPERS.push({
               "weekday 工作日",
               "weekend 周末"
             ]
+          },
+          "stemZh": "你什么时间可以参观这个动物园？",
+          "optionsZh": {
+            "A": "星期一的 8:30。",
+            "B": "星期二的 17:30。",
+            "C": "星期六的 10:00。",
+            "D": "星期日的 18:30。"
           }
         },
         {
@@ -103,6 +110,13 @@ window.JINAN_PAPERS.push({
               "power bank 充电宝",
               "parking lot 停车场"
             ]
+          },
+          "stemZh": "在这个动物园里，你可以免费使用什么？",
+          "optionsZh": {
+            "A": "储物柜和雨衣。",
+            "B": "零食和饮用水。",
+            "C": "Wi-Fi 和停车场。",
+            "D": "城市地图和轮椅。"
           }
         },
         {
@@ -138,6 +152,13 @@ window.JINAN_PAPERS.push({
               "belong to 属于",
               "swimmer 游泳者"
             ]
+          },
+          "stemZh": "关于这些动物，你能了解到什么？",
+          "optionsZh": {
+            "A": "熊猫晚上从不吃东西。",
+            "B": "老虎是游泳好手。",
+            "C": "这个动物园里住着 80 头大象。",
+            "D": "有些种类的企鹅会飞。"
           }
         },
         {
@@ -173,6 +194,13 @@ window.JINAN_PAPERS.push({
               "adult 成年人",
               "pay 支付"
             ]
+          },
+          "stemZh": "如果一个 7 岁的男孩和他的父母去这个动物园，他们要付多少钱？",
+          "optionsZh": {
+            "A": "10 美元。",
+            "B": "15 美元。",
+            "C": "25 美元。",
+            "D": "40 美元。"
           }
         },
         {
@@ -207,7 +235,256 @@ window.JINAN_PAPERS.push({
               "travel guide 旅游指南",
               "biology paper 生物论文"
             ]
+          },
+          "stemZh": "你可能在哪里读到这篇文章？",
+          "optionsZh": {
+            "A": "在旅行指南里。",
+            "B": "在故事书里。",
+            "C": "在科学报告里。",
+            "D": "在生物学论文里。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Come and Visit Greenland Wildlife Zoo!",
+          "zh": "来参观格林兰野生动物园吧！",
+          "words": [
+            {
+              "w": "wildlife",
+              "pos": "n.",
+              "zh": "野生动物"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "Opening hours",
+          "zh": "开放时间",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Weekday: 9:00-17:00",
+          "zh": "工作日：9:00-17:00",
+          "words": [
+            {
+              "w": "weekday",
+              "pos": "n.",
+              "zh": "工作日（星期一至星期五）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Weekend: 8:30-18:00",
+          "zh": "周末：8:30-18:00",
+          "words": []
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "Must-see animal zones",
+          "zh": "必看的动物区",
+          "words": [
+            {
+              "w": "must-see",
+              "pos": "adj.",
+              "zh": "必看的"
+            },
+            {
+              "w": "zone",
+              "pos": "n.",
+              "zh": "区；地带"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "**Elephant Land**: Elephants can live up to be about 80 years old.",
+          "zh": "大象园：大象能活到大约 80 岁。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "**Tiger Hill**: Tigers are good at swimming.",
+          "zh": "老虎山：老虎擅长游泳。",
+          "words": [
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "**Panda House**: Pandas can eat bamboo for 12-16 hours a day.",
+          "zh": "熊猫馆：熊猫一天能吃 12-16 个小时的竹子。",
+          "words": [
+            {
+              "w": "bamboo",
+              "pos": "n.",
+              "zh": "竹子"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "**Snow World**: Penguins belong to the bird group, but they can't fly.",
+          "zh": "雪世界：企鹅属于鸟类，但它们不会飞。",
+          "words": [
+            {
+              "w": "penguin",
+              "pos": "n.",
+              "zh": "企鹅"
+            },
+            {
+              "w": "belong to",
+              "pos": "phr.",
+              "zh": "属于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "heading": true,
+          "en": "Things we provide for free",
+          "zh": "我们免费提供的东西",
+          "words": [
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "for free",
+              "pos": "phr.",
+              "zh": "免费"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Wi-Fi & power banks",
+          "zh": "Wi-Fi 和充电宝",
+          "words": [
+            {
+              "w": "power bank",
+              "pos": "n.",
+              "zh": "充电宝；移动电源"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Zoo maps & guide brochures (册子)",
+          "zh": "动物园地图和导览册子",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "导览；指南"
+            },
+            {
+              "w": "brochure",
+              "pos": "n.",
+              "zh": "册子；小册子"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Lockers, umbrellas & wheelchairs (轮椅)",
+          "zh": "储物柜、雨伞和轮椅",
+          "words": [
+            {
+              "w": "locker",
+              "pos": "n.",
+              "zh": "储物柜"
+            },
+            {
+              "w": "umbrella",
+              "pos": "n.",
+              "zh": "雨伞；伞"
+            },
+            {
+              "w": "wheelchair",
+              "pos": "n.",
+              "zh": "轮椅"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Children's play areas & babycare rooms",
+          "zh": "儿童游戏区和母婴室",
+          "words": [
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "区；区域"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Drinking water stations & parking lots",
+          "zh": "饮水点和停车场",
+          "words": [
+            {
+              "w": "parking lot",
+              "pos": "n.",
+              "zh": "停车场"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "heading": true,
+          "en": "Ticket prices",
+          "zh": "门票价格",
+          "words": [
+            {
+              "w": "price",
+              "pos": "n.",
+              "zh": "价格"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Adult: $15",
+          "zh": "成人：15 美元",
+          "words": [
+            {
+              "w": "adult",
+              "pos": "n.",
+              "zh": "成人；成年人"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Child (6-12): $10",
+          "zh": "儿童（6-12 岁）：10 美元",
+          "words": []
+        },
+        {
+          "para": 6,
+          "heading": true,
+          "en": "Visit www.greenlandani.com for more information.",
+          "zh": "想了解更多信息，请访问 www.greenlandani.com。",
+          "words": [
+            {
+              "w": "information",
+              "pos": "n.",
+              "zh": "信息"
+            }
+          ]
         }
       ]
     },
@@ -258,6 +535,13 @@ window.JINAN_PAPERS.push({
               "speaking skills 口语技能",
               "greeting 问候语"
             ]
+          },
+          "stemZh": "萨姆和作者为什么上中文课？",
+          "optionsZh": {
+            "A": "为了学习修电梯。",
+            "B": "为了教别人英语。",
+            "C": "为了在面包店工作。",
+            "D": "为了更好地和别人交谈。"
           }
         },
         {
@@ -293,6 +577,13 @@ window.JINAN_PAPERS.push({
               "in surprise 惊讶地",
               "at once 立刻；马上"
             ]
+          },
+          "stemZh": "哪个句子填在文中的空白处 ______ 最合适？",
+          "optionsZh": {
+            "A": "萨姆的脸立刻红了。",
+            "B": "她帮助萨姆走出了电梯。",
+            "C": "萨姆写下了正确的词语。",
+            "D": "她给萨姆的班主任打了电话。"
           }
         },
         {
@@ -328,6 +619,13 @@ window.JINAN_PAPERS.push({
               "rush out 冲出",
               "scared 害怕的"
             ]
+          },
+          "stemZh": "在第 2 段中，那位女子的心情是怎样变化的？",
+          "optionsZh": {
+            "A": "高兴→担心→无聊。",
+            "B": "激动→紧张→难过。",
+            "C": "惊讶→不高兴→害怕。",
+            "D": "满怀希望→抱歉→不走运。"
           }
         },
         {
@@ -362,6 +660,13 @@ window.JINAN_PAPERS.push({
               "have enough to eat 吃饱",
               "bring a few laughs 引起一阵笑声"
             ]
+          },
+          "stemZh": "在第 3 段中，作者说“我面包了！”是想表达什么意思？",
+          "optionsZh": {
+            "A": "他买了一些面包。",
+            "B": "他听懂了那个小孩的话。",
+            "C": "他晚饭后吃饱了。",
+            "D": "他喜爱中国食物。"
           }
         },
         {
@@ -397,7 +702,379 @@ window.JINAN_PAPERS.push({
               "lose heart 灰心；泄气",
               "native speaker 母语使用者"
             ]
+          },
+          "stemZh": "这个故事想告诉我们什么？",
+          "optionsZh": {
+            "A": "吃面包能让我们饱。",
+            "B": "学习永远不嫌年纪大。",
+            "C": "没有规则，就没有秩序。",
+            "D": "错误帮助我们学得更好。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Funny Mistakes in Learning Chinese",
+          "zh": "学中文时好笑的错误",
+          "words": [
+            {
+              "w": "mistake",
+              "pos": "n.",
+              "zh": "错误"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "When Sam and I first arrived in China, we took Chinese classes to help us improve speaking skills.",
+          "zh": "萨姆和我刚到中国的时候，我们上了中文课，来帮助我们提高口语能力。",
+          "words": [
+            {
+              "w": "arrive",
+              "pos": "v.",
+              "zh": "到；到达"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进"
+            },
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "能力；技能"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "On the first day of the class, we learned greetings such as “nǐ hǎo ma?”, “nǐ chī fàn le ma?” and “míng tiān jiàn!”, and many more.",
+          "zh": "上课的第一天，我们学了一些问候语，比如“你好吗？”“你吃饭了吗？”和“明天见！”，还有很多别的。",
+          "words": [
+            {
+              "w": "greeting",
+              "pos": "n.",
+              "zh": "问候语；问候"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "比如"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We were excited and couldn't wait to talk with Chinese people.",
+          "zh": "我们很激动，等不及要和中国人说话了。",
+          "words": [
+            {
+              "w": "excited",
+              "pos": "adj.",
+              "zh": "激动的；兴奋的"
+            },
+            {
+              "w": "can't wait to do",
+              "pos": "phr.",
+              "zh": "等不及要做"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "That first night, Sam stepped into a lift (电梯) and found a young woman inside.",
+          "zh": "第一天的那个晚上，萨姆走进一部电梯，发现里面有一位年轻女子。",
+          "words": [
+            {
+              "w": "step into",
+              "pos": "phr.",
+              "zh": "走进"
+            },
+            {
+              "w": "lift",
+              "pos": "n.",
+              "zh": "电梯"
+            },
+            {
+              "w": "inside",
+              "pos": "adv.",
+              "zh": "在里面"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He thought it was the perfect time to practise.",
+          "zh": "他觉得这是练习的绝好时机。",
+          "words": [
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "绝好的；完美的"
+            },
+            {
+              "w": "practise",
+              "pos": "v.",
+              "zh": "练习"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "However, he said “hǎo ma nǐ?” by mistake.",
+          "zh": "然而，他错说成了“好吗你？”。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "by mistake",
+              "pos": "phr.",
+              "zh": "错误地；不小心弄错"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "That woman looked at him in surprise and then smiled. <u> ▲ </u> But he tried again.",
+          "zh": "那位女子惊讶地看着他，然后笑了。______ 但是他又试了一次。",
+          "words": [
+            {
+              "w": "in surprise",
+              "pos": "phr.",
+              "zh": "惊讶地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This time, he said, “chī nǐ fàn le ma?”",
+          "zh": "这一次，他说：“吃你饭了吗？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The woman shot him an angry look and rushed out of the lift.",
+          "zh": "那位女子生气地瞪了他一眼，冲出了电梯。",
+          "words": [
+            {
+              "w": "shoot sb. a look",
+              "pos": "phr.",
+              "zh": "瞪某人一眼"
+            },
+            {
+              "w": "rush",
+              "pos": "v.",
+              "zh": "冲；匆忙跑"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Just as she rushed away, Sam remembered the right thing to say.",
+          "zh": "就在她匆匆跑开的时候，萨姆想起了正确的说法。",
+          "words": [
+            {
+              "w": "just as",
+              "pos": "phr.",
+              "zh": "就在……的时候"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He ran into the street, found the woman, and shouted, “míng tiān jiàn!”",
+          "zh": "他跑到街上，找到那位女子，喊道：“明天见！”",
+          "words": [
+            {
+              "w": "shout",
+              "pos": "v.",
+              "zh": "喊；大声叫"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After hearing the words, the woman was scared.",
+          "zh": "听到这句话以后，那位女子害怕了。",
+          "words": [
+            {
+              "w": "scared",
+              "pos": "adj.",
+              "zh": "害怕的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She ran faster without looking back.",
+          "zh": "她跑得更快了，头也不回。",
+          "words": [
+            {
+              "w": "without",
+              "pos": "prep.",
+              "zh": "不；没有"
+            },
+            {
+              "w": "look back",
+              "pos": "phr.",
+              "zh": "回头看"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I also made funny mistakes.",
+          "zh": "我也犯过好笑的错误。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "One of the first words I learned was “miàn bāo”, which means “bread”.",
+          "zh": "我最先学的词里，有一个是“面包”，意思是“bread”。",
+          "words": [
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意思是；打算"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I love bread, so I used the word a lot.",
+          "zh": "我爱吃面包，所以这个词我用得很多。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "One evening, someone asked if I had enough to eat, and I said, “wǒ miàn bāo le!”",
+          "zh": "一天晚上，有人问我有没有吃饱，我说：“我面包了！”",
+          "words": [
+            {
+              "w": "have enough to eat",
+              "pos": "phr.",
+              "zh": "吃饱；有足够的东西吃"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That brought a few laughs.",
+          "zh": "这句话引来了几声笑。",
+          "words": [
+            {
+              "w": "laugh",
+              "pos": "n.",
+              "zh": "笑声；笑"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "There was another time I asked a kid if he understood me.",
+          "zh": "还有一次，我问一个小孩有没有听懂我的话。",
+          "words": [
+            {
+              "w": "understand",
+              "pos": "v.",
+              "zh": "听懂；理解"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I meant to say, “nǐ míng bai le ma?”",
+          "zh": "我本来想说：“你明白了吗？”",
+          "words": [
+            {
+              "w": "mean to do",
+              "pos": "phr.",
+              "zh": "本来想做；打算做"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, I ended up asking, “nǐ miàn bāo le ma?”",
+          "zh": "然而，我最后问成了：“你面包了吗？”",
+          "words": [
+            {
+              "w": "end up doing",
+              "pos": "phr.",
+              "zh": "最后（做了某事）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I have no idea what that kid thought, but at least he didn't run into the street!",
+          "zh": "我不知道那个小孩是怎么想的，但是至少他没有跑到街上去！",
+          "words": [
+            {
+              "w": "have no idea",
+              "pos": "phr.",
+              "zh": "不知道"
+            },
+            {
+              "w": "at least",
+              "pos": "phr.",
+              "zh": "至少"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Although learning a new language is challenging, Sam and I never lose heart.",
+          "zh": "虽然学习一门新语言很有挑战性，但是萨姆和我从不灰心。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "challenging",
+              "pos": "adj.",
+              "zh": "有挑战性的"
+            },
+            {
+              "w": "lose heart",
+              "pos": "phr.",
+              "zh": "灰心；泄气"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We may still say a few silly things, but we laugh at our mistakes and encourage each other, which brings us closer and closer to speaking like native speakers!",
+          "zh": "我们可能还是会说几句傻话，但是我们会笑一笑自己的错误，互相鼓励，这让我们越来越接近像母语者那样说话！",
+          "words": [
+            {
+              "w": "silly",
+              "pos": "adj.",
+              "zh": "傻的；愚蠢的"
+            },
+            {
+              "w": "laugh at",
+              "pos": "phr.",
+              "zh": "因……而笑；嘲笑"
+            },
+            {
+              "w": "encourage",
+              "pos": "v.",
+              "zh": "鼓励"
+            },
+            {
+              "w": "native speaker",
+              "pos": "n.",
+              "zh": "母语者；说母语的人"
+            }
+          ]
         }
       ]
     },
@@ -447,6 +1124,13 @@ window.JINAN_PAPERS.push({
               "cartoon role 卡通角色",
               "celebrate 庆祝"
             ]
+          },
+          "stemZh": "从第 1 段中，你能了解到关于拼豆的什么信息？",
+          "optionsZh": {
+            "A": "它们通常是用小石头做的。",
+            "B": "它们在年轻人当中受到欢迎。",
+            "C": "学生们在学校学习怎样制作它们。",
+            "D": "这个节日每两年一次，在八月。"
           }
         },
         {
@@ -481,6 +1165,13 @@ window.JINAN_PAPERS.push({
               "get hooked 着迷；上瘾",
               "process 过程"
             ]
+          },
+          "stemZh": "第 2 段中画线的短语“got hooked”是什么意思？",
+          "optionsZh": {
+            "A": "感到疲倦。",
+            "B": "保持放松。",
+            "C": "身体好起来。",
+            "D": "变得感兴趣。"
           }
         },
         {
@@ -516,7 +1207,8 @@ window.JINAN_PAPERS.push({
               "stick together 粘在一起",
               "cool down 冷却"
             ]
-          }
+          },
+          "stemZh": "制作拼豆艺术品的正确步骤顺序是什么？\n① 熨烫珠子。　② 把珠子放在钉板上。　③ 让珠子变凉。　④ 把珠子送给朋友。"
         },
         {
           "id": "34",
@@ -551,6 +1243,13 @@ window.JINAN_PAPERS.push({
               "imagination 想象力",
               "artwork 艺术品"
             ]
+          },
+          "stemZh": "作者可能会同意下面哪一项？",
+          "optionsZh": {
+            "A": "拼豆起初是给孩子们用的。",
+            "B": "拼豆制作起来简单却令人惊叹。",
+            "C": "拼豆开始于美国。",
+            "D": "拼豆有 100 多年的历史。"
           }
         },
         {
@@ -585,7 +1284,422 @@ window.JINAN_PAPERS.push({
               "personal 个人专属的",
               "up close 近看"
             ]
+          },
+          "stemZh": "下面哪一项可以作为这篇文章的最佳标题？",
+          "optionsZh": {
+            "A": "老年人的双手锻炼",
+            "B": "Gunnar Knutsson 的故事",
+            "C": "拼豆的魔力",
+            "D": "世界各地最好的艺术"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "The Magic of Perler Beads",
+          "zh": "拼豆的魔力",
+          "words": [
+            {
+              "w": "magic",
+              "pos": "n.",
+              "zh": "魔力；魔法"
+            },
+            {
+              "w": "bead",
+              "pos": "n.",
+              "zh": "珠子"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Perler beads (珠子), also known as pindou in China, have become one of the most popular handcrafts among young people, especially middle school students.",
+          "zh": "Perler 珠子在中国也叫作拼豆，在年轻人、尤其是中学生当中，它已经成为最受欢迎的手工之一。",
+          "words": [
+            {
+              "w": "be known as",
+              "pos": "phr.",
+              "zh": "叫作；被称为"
+            },
+            {
+              "w": "handcraft",
+              "pos": "n.",
+              "zh": "手工；手工艺"
+            },
+            {
+              "w": "among",
+              "pos": "prep.",
+              "zh": "在……当中"
+            },
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "These days, many spend hours in DIY shops, turning tiny beads into cartoon roles or cute animals.",
+          "zh": "如今，许多人在 DIY 店里花上好几个小时，把小小的珠子变成卡通角色或者可爱的动物。",
+          "words": [
+            {
+              "w": "turn into",
+              "pos": "phr.",
+              "zh": "变成"
+            },
+            {
+              "w": "tiny",
+              "pos": "adj.",
+              "zh": "小小的；极小的"
+            },
+            {
+              "w": "role",
+              "pos": "n.",
+              "zh": "角色"
+            },
+            {
+              "w": "cute",
+              "pos": "adj.",
+              "zh": "可爱的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Perler beads are so popular in the USA that fans even celebrate National Perler Day on every 8 August.",
+          "zh": "拼豆在美国非常受欢迎，以至于爱好者们甚至在每年的 8 月 8 日庆祝全国拼豆日。",
+          "words": [
+            {
+              "w": "fan",
+              "pos": "n.",
+              "zh": "爱好者；迷"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至"
+            },
+            {
+              "w": "celebrate",
+              "pos": "v.",
+              "zh": "庆祝"
+            },
+            {
+              "w": "national",
+              "pos": "adj.",
+              "zh": "全国的；国家的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The story of these beads started in Sweden in 1962.",
+          "zh": "这些珠子的故事 1962 年开始于瑞典。",
+          "words": [
+            {
+              "w": "Sweden",
+              "pos": "n.",
+              "zh": "瑞典"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A man named Gunnar Knutsson created the first pegboard (钉板) for bead art.",
+          "zh": "一个名叫 Gunnar Knutsson 的男人创造了第一块用于珠子艺术的钉板。",
+          "words": [
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创造；创作"
+            },
+            {
+              "w": "pegboard",
+              "pos": "n.",
+              "zh": "钉板"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At first, the activity was just a way for old people to exercise their hands.",
+          "zh": "起初，这项活动只是老年人锻炼双手的一种方法。",
+          "words": [
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初"
+            },
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            },
+            {
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "However, things changed when kids saw their grandparents playing with the colourful beads.",
+          "zh": "然而，当孩子们看到自己的祖父母在玩这些五颜六色的珠子时，情况变了。",
+          "words": [
+            {
+              "w": "grandparent",
+              "pos": "n.",
+              "zh": "祖父或祖母；外祖父或外祖母"
+            },
+            {
+              "w": "colourful",
+              "pos": "adj.",
+              "zh": "五颜六色的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They <u>got hooked</u> and soon found the fun in the process!",
+          "zh": "他们着了迷，很快就在这个过程中找到了乐趣！",
+          "words": [
+            {
+              "w": "get hooked",
+              "pos": "phr.",
+              "zh": "着了迷；上瘾"
+            },
+            {
+              "w": "process",
+              "pos": "n.",
+              "zh": "过程"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "By 1981, these beads had reached California and become popular around the world.",
+          "zh": "到 1981 年，这些珠子已经传到了加利福尼亚，并且在世界各地流行起来。",
+          "words": [
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "到……时；不迟于"
+            },
+            {
+              "w": "reach",
+              "pos": "v.",
+              "zh": "传到；到达"
+            },
+            {
+              "w": "around the world",
+              "pos": "phr.",
+              "zh": "在世界各地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "How do you make Perler art?",
+          "zh": "你怎样制作拼豆艺术品？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It is as easy as ABC.",
+          "zh": "这就像 ABC 一样简单。",
+          "words": [
+            {
+              "w": "as easy as ABC",
+              "pos": "phr.",
+              "zh": "像 ABC 一样简单；非常容易"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, you put the beads on a pegboard to form a shape.",
+          "zh": "首先，你把珠子放在钉板上，组成一个形状。",
+          "words": [
+            {
+              "w": "form",
+              "pos": "v.",
+              "zh": "组成；形成"
+            },
+            {
+              "w": "shape",
+              "pos": "n.",
+              "zh": "形状"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then, you use a warm iron (熨斗) to heat them.",
+          "zh": "然后，你用温热的熨斗给它们加热。",
+          "words": [
+            {
+              "w": "iron",
+              "pos": "n.",
+              "zh": "熨斗；铁"
+            },
+            {
+              "w": "heat",
+              "pos": "v.",
+              "zh": "加热"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The beads become hot and stick together.",
+          "zh": "珠子会变热，粘在一起。",
+          "words": [
+            {
+              "w": "stick together",
+              "pos": "phr.",
+              "zh": "粘在一起"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When they cool down after a few minutes, you have a beautiful piece of art!",
+          "zh": "几分钟后，等它们冷却下来，你就有了一件漂亮的艺术品！",
+          "words": [
+            {
+              "w": "cool down",
+              "pos": "phr.",
+              "zh": "冷却下来；变凉"
+            },
+            {
+              "w": "a piece of",
+              "pos": "phr.",
+              "zh": "一件；一张"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You can put it on your desk or give it to a friend as a lovely gift.",
+          "zh": "你可以把它放在书桌上，或者把它作为一份可爱的礼物送给朋友。",
+          "words": [
+            {
+              "w": "lovely",
+              "pos": "adj.",
+              "zh": "可爱的"
+            },
+            {
+              "w": "gift",
+              "pos": "n.",
+              "zh": "礼物"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Although Perler beads were once seen as a kids' toy, many adults now like to use them to relax after their busy work.",
+          "zh": "虽然拼豆曾经被看作孩子的玩具，但是现在许多成年人喜欢在忙碌的工作之后用它们来放松。",
+          "words": [
+            {
+              "w": "once",
+              "pos": "adv.",
+              "zh": "曾经；一次"
+            },
+            {
+              "w": "be seen as",
+              "pos": "phr.",
+              "zh": "被看作"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They use thousands of beads to create different pictures they like.",
+          "zh": "他们用成千上万颗珠子创作自己喜欢的不同图画。",
+          "words": [
+            {
+              "w": "thousands of",
+              "pos": "phr.",
+              "zh": "成千上万的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Some artists even make huge personal drawings of famous stars.",
+          "zh": "有些艺术家甚至制作著名明星的巨幅个人画像。",
+          "words": [
+            {
+              "w": "artist",
+              "pos": "n.",
+              "zh": "艺术家"
+            },
+            {
+              "w": "huge",
+              "pos": "adj.",
+              "zh": "巨大的"
+            },
+            {
+              "w": "personal",
+              "pos": "adj.",
+              "zh": "个人的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Up close, they are just beads, but from a distance, they look like real photos.",
+          "zh": "近看，它们只是珠子，但是从远处看，它们就像真正的照片。",
+          "words": [
+            {
+              "w": "up close",
+              "pos": "phr.",
+              "zh": "靠近地；在近处"
+            },
+            {
+              "w": "from a distance",
+              "pos": "phr.",
+              "zh": "从远处"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "With a little imagination, even a tiny bead can become a great artwork.",
+          "zh": "只要有一点想象力，就连一颗小小的珠子也能变成一件了不起的艺术品。",
+          "words": [
+            {
+              "w": "imagination",
+              "pos": "n.",
+              "zh": "想象力"
+            },
+            {
+              "w": "artwork",
+              "pos": "n.",
+              "zh": "艺术品"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Why not create your own great artwork today?",
+          "zh": "为什么不在今天就创作一件你自己的了不起的艺术品呢？",
+          "words": [
+            {
+              "w": "why not",
+              "pos": "phr.",
+              "zh": "为什么不"
+            }
+          ]
         }
       ]
     },
@@ -635,6 +1749,13 @@ window.JINAN_PAPERS.push({
               "lend an ear 倾听",
               "miss the chance 错过机会"
             ]
+          },
+          "stemZh": "作者是怎样开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过列数字。",
+            "C": "通过举例子。",
+            "D": "通过问问题。"
           }
         },
         {
@@ -670,6 +1791,13 @@ window.JINAN_PAPERS.push({
               "microphone 麦克风",
               "purr （猫）发出呼噜声"
             ]
+          },
+          "stemZh": "下面哪一项可能不在彼得的“声景”里？",
+          "optionsZh": {
+            "A": "机器的噪音。",
+            "B": "风的呢喃。",
+            "C": "小猫的呼噜声。",
+            "D": "鸟儿甜美的音乐。"
           }
         },
         {
@@ -705,6 +1833,13 @@ window.JINAN_PAPERS.push({
               "note 音符",
               "connect to 与……相连"
             ]
+          },
+          "stemZh": "彼得为什么把他收集到的声音制作成图？",
+          "optionsZh": {
+            "A": "为了用动物的声音做一首歌。",
+            "B": "为了探索我们和大自然的联系。",
+            "C": "为了让动物和昆虫保持安静。",
+            "D": "为了研究怎样提高他的听力。"
           }
         },
         {
@@ -740,6 +1875,13 @@ window.JINAN_PAPERS.push({
               "quality 质量",
               "orchestra 管弦乐队"
             ]
+          },
+          "stemZh": "第 4 段中画线的单词“they”指的是什么？",
+          "optionsZh": {
+            "A": "人们做的一些活动。",
+            "B": "动物发出的一些声音。",
+            "C": "彼得工作过的一些地方。",
+            "D": "彼得录下的一些时刻。"
           }
         },
         {
@@ -774,7 +1916,403 @@ window.JINAN_PAPERS.push({
               "wash over 涌上心头；环绕",
               "take the time to do 花时间做某事"
             ]
+          },
+          "stemZh": "读完这篇文章后，你可能会做什么？",
+          "optionsZh": {
+            "A": "在树林里听雨声。",
+            "B": "在田野里给树叶拍照。",
+            "C": "闭上眼睛休息一下。",
+            "D": "在山顶看星星。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Listening to Nature's Soundscapes",
+          "zh": "倾听大自然的声景",
+          "words": [
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
+            },
+            {
+              "w": "soundscape",
+              "pos": "n.",
+              "zh": "声景（一个地方所有声音组成的“风景”）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Have you ever closed your eyes and just listened to the world around you?",
+          "zh": "你是否曾经闭上眼睛，只是听一听你周围的世界？",
+          "words": [
+            {
+              "w": "ever",
+              "pos": "adv.",
+              "zh": "曾经"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Do we truly hear nature, or do we only see it?",
+          "zh": "我们是真的听到了大自然，还是只看到了它？",
+          "words": [
+            {
+              "w": "truly",
+              "pos": "adv.",
+              "zh": "真的；真正地"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In our busy world, we often forget to lend an ear.",
+          "zh": "在我们忙碌的世界里，我们常常忘记去倾听。",
+          "words": [
+            {
+              "w": "lend an ear",
+              "pos": "phr.",
+              "zh": "倾听"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We look at nature with our eyes, but sometimes we “miss” the chance to hear it.",
+          "zh": "我们用眼睛看大自然，但是有时我们“错过”了听到它的机会。",
+          "words": [
+            {
+              "w": "miss",
+              "pos": "v.",
+              "zh": "错过；想念"
+            },
+            {
+              "w": "chance",
+              "pos": "n.",
+              "zh": "机会"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Peter often takes his microphone into the wild to record the sounds around him.",
+          "zh": "彼得经常带着麦克风走进野外，录下他周围的声音。",
+          "words": [
+            {
+              "w": "microphone",
+              "pos": "n.",
+              "zh": "麦克风；话筒"
+            },
+            {
+              "w": "the wild",
+              "pos": "n.",
+              "zh": "野外"
+            },
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "录下；记录"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He doesn't just want to capture (录制) one bird or one animal; he wants to record everything together.",
+          "zh": "他不只是想录制一只鸟或者一只动物，他想把一切都一起录下来。",
+          "words": [
+            {
+              "w": "capture",
+              "pos": "v.",
+              "zh": "录制；捕捉"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He collects the sounds of birds singing, leaves dancing, wind blowing, and animals moving.",
+          "zh": "他收集鸟儿歌唱、树叶舞动、风吹和动物走动的声音。",
+          "words": [
+            {
+              "w": "collect",
+              "pos": "v.",
+              "zh": "收集"
+            },
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "树叶"
+            },
+            {
+              "w": "blow",
+              "pos": "v.",
+              "zh": "（风）吹"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He calls these collections “soundscapes”, and each one tells a story about a place.",
+          "zh": "他把这些收集来的声音叫作“声景”，每一个声景都讲述着关于一个地方的故事。",
+          "words": [
+            {
+              "w": "collection",
+              "pos": "n.",
+              "zh": "收集来的东西；收藏品"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Back in his workshop, Peter uses a computer to create a picture of all the sounds he collected.",
+          "zh": "回到工作室后，彼得用电脑把他收集到的所有声音制作成一幅图。",
+          "words": [
+            {
+              "w": "workshop",
+              "pos": "n.",
+              "zh": "工作室；车间"
+            },
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "制作；创造"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Every animal, bird, and insect has its own place in this picture, like notes in a song.",
+          "zh": "每一种动物、鸟和昆虫在这幅图里都有自己的位置，就像一首歌里的音符。",
+          "words": [
+            {
+              "w": "insect",
+              "pos": "n.",
+              "zh": "昆虫"
+            },
+            {
+              "w": "own",
+              "pos": "adj.",
+              "zh": "自己的"
+            },
+            {
+              "w": "note",
+              "pos": "n.",
+              "zh": "音符；笔记"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Peter believes that while a picture can tell a story, a soundscape can tell even more.",
+          "zh": "彼得相信，虽然一幅图能讲述一个故事，但是一个声景能讲述的还要更多。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "虽然；当……的时候"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "“Our ears hear the whisper (呢喃) of trees and the call of animals,” he says.",
+          "zh": "“我们的耳朵听到树木的呢喃和动物的叫声，”他说。",
+          "words": [
+            {
+              "w": "whisper",
+              "pos": "n.",
+              "zh": "呢喃；低语"
+            },
+            {
+              "w": "call",
+              "pos": "n.",
+              "zh": "叫声；电话"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "“These sounds hide the secrets of our world, showing how we connect to nature.”",
+          "zh": "“这些声音里藏着我们这个世界的秘密，显示出我们是怎样和大自然相连的。”",
+          "words": [
+            {
+              "w": "hide",
+              "pos": "v.",
+              "zh": "藏；隐藏"
+            },
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘密"
+            },
+            {
+              "w": "connect to",
+              "pos": "phr.",
+              "zh": "和……相连"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, recording sounds today isn't as easy as it used to be.",
+          "zh": "然而，如今录制声音不像过去那么容易了。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "used to",
+              "pos": "phr.",
+              "zh": "过去（常常）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When Peter started over forty years ago, he needed ten hours to get one hour of good sound for a movie.",
+          "zh": "40 多年前彼得刚开始做的时候，他需要 10 个小时才能得到 1 个小时可以用在电影里的好声音。",
+          "words": [
+            {
+              "w": "over",
+              "pos": "prep.",
+              "zh": "多于；超过"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now, because of human activity, it can take him over 1,000 hours to find the same quality.",
+          "zh": "现在，由于人类活动，他可能要花 1,000 多个小时才能找到同样质量的声音。",
+          "words": [
+            {
+              "w": "because of",
+              "pos": "phr.",
+              "zh": "由于；因为"
+            },
+            {
+              "w": "human",
+              "pos": "adj.",
+              "zh": "人类的"
+            },
+            {
+              "w": "quality",
+              "pos": "n.",
+              "zh": "质量"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Some areas where he used to work have become very quiet.",
+          "zh": "他过去工作过的一些地区已经变得非常安静。",
+          "words": [
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "地区"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "<u>They</u> have lost a part of their “orchestra (管弦乐队)” because of our actions though they look the same.",
+          "zh": "虽然它们看起来和原来一样，但是由于我们的行为，它们已经失去了自己“管弦乐队”的一部分。",
+          "words": [
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "失去；丢失"
+            },
+            {
+              "w": "orchestra",
+              "pos": "n.",
+              "zh": "管弦乐队"
+            },
+            {
+              "w": "action",
+              "pos": "n.",
+              "zh": "行为；行动"
+            },
+            {
+              "w": "though",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "So, the next time you are in a forest or a park, try closing your eyes for a moment.",
+          "zh": "所以，下次你在森林或者公园里的时候，试着闭一会儿眼睛。",
+          "words": [
+            {
+              "w": "forest",
+              "pos": "n.",
+              "zh": "森林"
+            },
+            {
+              "w": "try doing",
+              "pos": "phr.",
+              "zh": "试着做"
+            },
+            {
+              "w": "for a moment",
+              "pos": "phr.",
+              "zh": "一会儿"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Listen closely and let the sounds wash over you.",
+          "zh": "仔细听，让这些声音流过你的全身。",
+          "words": [
+            {
+              "w": "closely",
+              "pos": "adv.",
+              "zh": "仔细地；紧密地"
+            },
+            {
+              "w": "wash over",
+              "pos": "phr.",
+              "zh": "（声音、感觉）流过全身；涌上心头"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You might hear the whispers of the wind or the sweet music of birds.",
+          "zh": "你也许会听到风的呢喃，或者鸟儿甜美的音乐。",
+          "words": [
+            {
+              "w": "might",
+              "pos": "v.",
+              "zh": "也许；可能"
+            },
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "甜美的；甜的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Nature has a lot to say if we take the time to listen.",
+          "zh": "如果我们花时间去听，大自然有很多话要说。",
+          "words": [
+            {
+              "w": "take the time to do",
+              "pos": "phr.",
+              "zh": "花时间做"
+            }
+          ]
         }
       ]
     },
@@ -797,31 +2335,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Tense moments teach us life lessons."
+          "text": "Tense moments teach us life lessons.",
+          "zh": "紧张的时刻教给我们人生道理。"
         },
         {
           "key": "B",
-          "text": "This makes us keep reading the story."
+          "text": "This makes us keep reading the story.",
+          "zh": "这让我们继续读这个故事。"
         },
         {
           "key": "C",
-          "text": "Those moments let us listen to parents."
+          "text": "Those moments let us listen to parents.",
+          "zh": "那些时刻让我们听父母的话。"
         },
         {
           "key": "D",
-          "text": "Kids reading fairy tales will fall asleep easily."
+          "text": "Kids reading fairy tales will fall asleep easily.",
+          "zh": "读童话故事的孩子会很容易睡着。"
         },
         {
           "key": "E",
-          "text": "Tense moments are also helpful to our feelings."
+          "text": "Tense moments are also helpful to our feelings.",
+          "zh": "紧张的时刻对我们的情感也有帮助。"
         },
         {
           "key": "F",
-          "text": "So, let's have more fairy tales with tense moments!"
+          "text": "So, let's have more fairy tales with tense moments!",
+          "zh": "所以，让我们有更多带有紧张时刻的童话故事吧！"
         },
         {
           "key": "G",
-          "text": "In fact, these moments do not make the stories bad."
+          "text": "In fact, these moments do not make the stories bad.",
+          "zh": "事实上，这些时刻并不会让故事变得不好。"
         }
       ],
       "questions": [
@@ -906,6 +2451,429 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Why Do Fairy Tales Have Tense Moments?",
+          "zh": "为什么童话故事里有紧张的时刻？",
+          "words": [
+            {
+              "w": "fairy tale",
+              "pos": "n.",
+              "zh": "童话故事"
+            },
+            {
+              "w": "tense",
+              "pos": "adj.",
+              "zh": "紧张的"
+            },
+            {
+              "w": "moment",
+              "pos": "n.",
+              "zh": "时刻；片刻"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Did you find that the main characters are often in danger in most fairy tales?",
+          "zh": "你有没有发现，在大多数童话故事里，主要人物经常处于危险之中？",
+          "words": [
+            {
+              "w": "main",
+              "pos": "adj.",
+              "zh": "主要的"
+            },
+            {
+              "w": "character",
+              "pos": "n.",
+              "zh": "人物；角色"
+            },
+            {
+              "w": "in danger",
+              "pos": "phr.",
+              "zh": "处于危险之中"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Why do these popular stories always have tense (紧张的) moments?",
+          "zh": "为什么这些受欢迎的故事总是有紧张的时刻？",
+          "words": [
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "受欢迎的；流行的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|In fact, these moments do not make the stories bad.]]",
+          "zh": "事实上，这些时刻并不会让故事变得不好。",
+          "words": [
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Instead, they make stories fun and popular, give people useful ideas and help kids grow well.",
+          "zh": "相反，它们让故事有趣又受欢迎，给人们有用的想法，并且帮助孩子们好好成长。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反；代替"
+            },
+            {
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "Tense moments make us keep reading.",
+          "zh": "紧张的时刻让我们继续读下去。",
+          "words": [
+            {
+              "w": "keep doing",
+              "pos": "phr.",
+              "zh": "继续做；一直做"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "A little nervous feeling can bring special excitement to fairy tales.",
+          "zh": "一点点紧张的感觉能给童话故事带来特别的刺激。",
+          "words": [
+            {
+              "w": "nervous",
+              "pos": "adj.",
+              "zh": "紧张的；不安的"
+            },
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的"
+            },
+            {
+              "w": "excitement",
+              "pos": "n.",
+              "zh": "刺激；兴奋"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When we read about characters facing danger, we feel worried and want to know what will happen at last.",
+          "zh": "当我们读到人物面对危险时，我们会感到担心，想知道最后会发生什么。",
+          "words": [
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            },
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的"
+            },
+            {
+              "w": "at last",
+              "pos": "phr.",
+              "zh": "最后；终于"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|This makes us keep reading the story.]]",
+          "zh": "这让我们继续读这个故事。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "With these moments, people look forward to reading the story even more.",
+          "zh": "有了这些时刻，人们就更加期待读这个故事。",
+          "words": [
+            {
+              "w": "look forward to",
+              "pos": "phr.",
+              "zh": "期待；盼望"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "If fairy tales had no tense moments, they would be boring to read.",
+          "zh": "如果童话故事没有紧张的时刻，它们读起来就会很无聊。",
+          "words": [
+            {
+              "w": "boring",
+              "pos": "adj.",
+              "zh": "无聊的；乏味的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "So many old stories are still popular today.",
+          "zh": "所以，许多古老的故事今天仍然受欢迎。",
+          "words": [
+            {
+              "w": "still",
+              "pos": "adv.",
+              "zh": "仍然；还"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[43|Tense moments teach us life lessons.]]",
+          "zh": "紧张的时刻教给我们人生道理。",
+          "words": [
+            {
+              "w": "lesson",
+              "pos": "n.",
+              "zh": "道理；课"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Many fairy tales mean to teach readers lessons about the world as well as themselves, and tense moments are used to help teach these lessons.",
+          "zh": "许多童话故事想要教给读者关于这个世界以及他们自己的道理，而紧张的时刻被用来帮助教这些道理。",
+          "words": [
+            {
+              "w": "mean to do",
+              "pos": "phr.",
+              "zh": "想要做；打算做"
+            },
+            {
+              "w": "as well as",
+              "pos": "phr.",
+              "zh": "以及；和"
+            },
+            {
+              "w": "be used to do",
+              "pos": "phr.",
+              "zh": "被用来做"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Many fairy tales show the difference between good and bad.",
+          "zh": "许多童话故事展示了好与坏的区别。",
+          "words": [
+            {
+              "w": "difference",
+              "pos": "n.",
+              "zh": "区别；不同"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In this way, the readers learn to know the danger around them in daily life.",
+          "zh": "用这种方式，读者学会认识日常生活中自己周围的危险。",
+          "words": [
+            {
+              "w": "in this way",
+              "pos": "phr.",
+              "zh": "用这种方式"
+            },
+            {
+              "w": "daily life",
+              "pos": "n.",
+              "zh": "日常生活"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In Little Red Riding Hood, for example, the lessons of the story are listening to parents and not talking to the people we don't know.",
+          "zh": "例如，在《小红帽》里，故事的道理是听父母的话，不要和我们不认识的人说话。",
+          "words": [
+            {
+              "w": "for example",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "listen to",
+              "pos": "phr.",
+              "zh": "听……的话；听"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "These lessons are simple but true.",
+          "zh": "这些道理简单却真实。",
+          "words": [
+            {
+              "w": "simple",
+              "pos": "adj.",
+              "zh": "简单的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "heading": true,
+          "en": "Tense moments help us become brave (勇敢的).",
+          "zh": "紧张的时刻帮助我们变得勇敢。",
+          "words": [
+            {
+              "w": "brave",
+              "pos": "adj.",
+              "zh": "勇敢的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "[[44|Tense moments are also helpful to our feelings.]]",
+          "zh": "紧张的时刻对我们的情感也有帮助。",
+          "words": [
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "有帮助的"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "情感；感觉"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "When we see characters beat difficulties, we get courage.",
+          "zh": "当我们看到人物战胜困难时，我们就得到了勇气。",
+          "words": [
+            {
+              "w": "beat",
+              "pos": "v.",
+              "zh": "战胜；打败"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
+            {
+              "w": "courage",
+              "pos": "n.",
+              "zh": "勇气"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "We learn to face our own problems bravely.",
+          "zh": "我们学会勇敢地面对自己的问题。",
+          "words": [
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "We finally understand that feeling worried is quite normal.",
+          "zh": "我们终于明白，感到担心是相当正常的。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "终于；最后"
+            },
+            {
+              "w": "quite",
+              "pos": "adv.",
+              "zh": "相当"
+            },
+            {
+              "w": "normal",
+              "pos": "adj.",
+              "zh": "正常的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "We can get over hard times if we keep brave and smart.",
+          "zh": "如果我们保持勇敢和聪明，我们就能度过艰难的时期。",
+          "words": [
+            {
+              "w": "get over",
+              "pos": "phr.",
+              "zh": "度过；克服"
+            },
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Should fairy tales have tense moments?",
+          "zh": "童话故事应该有紧张的时刻吗？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Of course they should!",
+          "zh": "它们当然应该有！",
+          "words": [
+            {
+              "w": "of course",
+              "pos": "phr.",
+              "zh": "当然"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Readers have loved and learned from them for hundreds of years.",
+          "zh": "几百年来，读者一直喜爱它们，并且从它们当中学习。",
+          "words": [
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "从……中学习"
+            },
+            {
+              "w": "hundreds of",
+              "pos": "phr.",
+              "zh": "几百；成百上千的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "[[45|So, let's have more fairy tales with tense moments!]]",
+          "zh": "所以，让我们有更多带有紧张时刻的童话故事吧！",
+          "words": []
+        }
       ]
     },
     {
@@ -961,6 +2929,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "a day to remember 值得铭记的一天"
             ]
+          },
+          "optionsZh": {
+            "A": "很棒！",
+            "B": "时间过得很快。",
+            "C": "太晚了！",
+            "D": "天气变热了。"
           }
         },
         {
@@ -994,6 +2968,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "write a diary 写日记"
             ]
+          },
+          "optionsZh": {
+            "A": "你要去哪里？",
+            "B": "你们学校的旅行是什么时候？",
+            "C": "你现在在做什么？",
+            "D": "是什么让这一天特别？"
           }
         },
         {
@@ -1029,6 +3009,12 @@ window.JINAN_PAPERS.push({
               "red bean mooncake 豆沙月饼",
               "enjoy the moon 赏月"
             ]
+          },
+          "optionsZh": {
+            "A": "我喂了鸭子和鸡。",
+            "B": "我种了一些黄瓜。",
+            "C": "我买了一双新鞋。",
+            "D": "我吃了一些红豆月饼。"
           }
         },
         {
@@ -1062,6 +3048,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "Not really 不算了解；并非如此"
             ]
+          },
+          "optionsZh": {
+            "A": "你知道这个故事吗？",
+            "B": "这是你的乒乓球拍吗？",
+            "C": "你能把灯关掉吗？",
+            "D": "你想要一些梨吗？"
           }
         },
         {
@@ -1097,7 +3089,206 @@ window.JINAN_PAPERS.push({
               "drama club 戏剧社",
               "can't wait to do 迫不及待做某事"
             ]
+          },
+          "optionsZh": {
+            "A": "她一定很瘦。",
+            "B": "我等不及要读它了。",
+            "C": "你应该画一只兔子。",
+            "D": "我们不必完成它。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "The Mid-Autumn Festival",
+          "zh": "中秋节",
+          "words": [
+            {
+              "w": "the Mid-Autumn Festival",
+              "pos": "n.",
+              "zh": "中秋节"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Michelle: Hi there! How's your day going?",
+          "zh": "米歇尔：嗨！你今天过得怎么样？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Xia Tian: Hi, Michelle! [[46|It is great!]] What about you?",
+          "zh": "夏天：嗨，米歇尔！很棒！你呢？",
+          "words": [
+            {
+              "w": "What about you?",
+              "pos": "phr.",
+              "zh": "你呢？"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Michelle: Not bad. [[47|What are you doing now?]]",
+          "zh": "米歇尔：还不错。你现在在做什么？",
+          "words": [
+            {
+              "w": "not bad",
+              "pos": "phr.",
+              "zh": "还不错"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Xia Tian: I'm writing a diary. Today is really a day to remember!",
+          "zh": "夏天：我在写日记。今天真是值得记住的一天！",
+          "words": [
+            {
+              "w": "diary",
+              "pos": "n.",
+              "zh": "日记"
+            },
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "记住；想起"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Michelle: Oh, really? What did you do?",
+          "zh": "米歇尔：哦，真的吗？你做了什么？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Xia Tian: It's the Mid-Autumn Festival. [[48|I ate some red bean mooncakes.]] They were so delicious. We also enjoyed the moon.",
+          "zh": "夏天：今天是中秋节。我吃了一些红豆月饼。它们非常好吃。我们还赏了月。",
+          "words": [
+            {
+              "w": "red bean",
+              "pos": "n.",
+              "zh": "红豆"
+            },
+            {
+              "w": "mooncake",
+              "pos": "n.",
+              "zh": "月饼"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "好吃的；美味的"
+            },
+            {
+              "w": "enjoy the moon",
+              "pos": "phr.",
+              "zh": "赏月"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Michelle: Wow! That sounds fun! Can you tell me more about the festival?",
+          "zh": "米歇尔：哇！那听起来很有趣！你能给我多讲一些关于这个节日的事吗？",
+          "words": [
+            {
+              "w": "sound",
+              "pos": "v.",
+              "zh": "听起来"
+            },
+            {
+              "w": "festival",
+              "pos": "n.",
+              "zh": "节日"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Xia Tian: Of course. There is a famous story called Chang'e Flies to the Moon. [[49|Do you know the story?]]",
+          "zh": "夏天：当然。有一个著名的故事，叫《嫦娥奔月》。你知道这个故事吗？",
+          "words": [
+            {
+              "w": "famous",
+              "pos": "adj.",
+              "zh": "著名的"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Michelle: Not really. What's it about?",
+          "zh": "米歇尔：不太知道。它是关于什么的？",
+          "words": [
+            {
+              "w": "not really",
+              "pos": "phr.",
+              "zh": "不太；不怎么"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "Xia Tian: It's a long story. I just wrote a video script of the story for my drama club. I'll email it to you later.",
+          "zh": "夏天：这是一个很长的故事。我刚刚为我的戏剧社写了这个故事的视频剧本。我晚些时候会用电子邮件把它发给你。",
+          "words": [
+            {
+              "w": "video",
+              "pos": "n.",
+              "zh": "视频"
+            },
+            {
+              "w": "script",
+              "pos": "n.",
+              "zh": "剧本"
+            },
+            {
+              "w": "drama club",
+              "pos": "n.",
+              "zh": "戏剧社"
+            },
+            {
+              "w": "email",
+              "pos": "v.",
+              "zh": "用电子邮件发送"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "Michelle: Great! [[50|I can't wait to read it.]]",
+          "zh": "米歇尔：太好了！我等不及要读它了。",
+          "words": [
+            {
+              "w": "can't wait to do",
+              "pos": "phr.",
+              "zh": "等不及要做"
+            }
+          ]
+        },
+        {
+          "para": 12,
+          "en": "Xia Tian: I believe you will love this story!",
+          "zh": "夏天：我相信你会喜爱这个故事！",
+          "words": [
+            {
+              "w": "believe",
+              "pos": "v.",
+              "zh": "相信"
+            }
+          ]
+        },
+        {
+          "para": 13,
+          "en": "Michelle: Thanks.",
+          "zh": "米歇尔：谢谢。",
+          "words": []
         }
       ]
     },
@@ -1149,6 +3340,12 @@ window.JINAN_PAPERS.push({
               "once upon a time 从前",
               "temper 脾气"
             ]
+          },
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "害怕的",
+            "C": "疲倦的",
+            "D": "生气的"
           }
         },
         {
@@ -1183,6 +3380,12 @@ window.JINAN_PAPERS.push({
               "fall over 摔倒",
               "fill with 充满"
             ]
+          },
+          "optionsZh": {
+            "A": "他的",
+            "B": "她的",
+            "C": "它的",
+            "D": "他们的"
           }
         },
         {
@@ -1217,6 +3420,12 @@ window.JINAN_PAPERS.push({
               "funny 滑稽有趣的",
               "laugh at 嘲笑"
             ]
+          },
+          "optionsZh": {
+            "A": "改变了",
+            "B": "成功了",
+            "C": "笑了",
+            "D": "忘记了"
           }
         },
         {
@@ -1250,6 +3459,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "shout 大喊；吼叫"
             ]
+          },
+          "optionsZh": {
+            "A": "什么",
+            "B": "怎样",
+            "C": "哪里",
+            "D": "什么时候"
           }
         },
         {
@@ -1283,6 +3498,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "give sb. a hard push 狠推某人一把"
             ]
+          },
+          "optionsZh": {
+            "A": "海滩",
+            "B": "草地",
+            "C": "地图",
+            "D": "床"
           }
         },
         {
@@ -1316,6 +3537,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "feel a heavy weight in one's heart 心里沉甸甸的"
             ]
+          },
+          "optionsZh": {
+            "A": "思考",
+            "B": "选择",
+            "C": "睡觉",
+            "D": "猜测"
           }
         },
         {
@@ -1350,6 +3577,12 @@ window.JINAN_PAPERS.push({
               "sunbathe 晒日光浴",
               "drop one's head 低下头"
             ]
+          },
+          "optionsZh": {
+            "A": "头",
+            "B": "头发",
+            "C": "目标",
+            "D": "谷物"
           }
         },
         {
@@ -1383,6 +3616,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "do something wrong 做错事"
             ]
+          },
+          "optionsZh": {
+            "A": "有用的",
+            "B": "错误的",
+            "C": "幸运的",
+            "D": "真实的"
           }
         },
         {
@@ -1417,6 +3656,12 @@ window.JINAN_PAPERS.push({
               "work out 解决；想出",
               "drive sb. to do 驱使某人做某事"
             ]
+          },
+          "optionsZh": {
+            "A": "解决",
+            "B": "照顾",
+            "C": "追赶",
+            "D": "试穿"
           }
         },
         {
@@ -1451,6 +3696,12 @@ window.JINAN_PAPERS.push({
               "smooth 光滑的",
               "pick up 捡起"
             ]
+          },
+          "optionsZh": {
+            "A": "豆子",
+            "B": "球",
+            "C": "糖果",
+            "D": "石头"
           }
         },
         {
@@ -1485,6 +3736,12 @@ window.JINAN_PAPERS.push({
               "wooden 木制的",
               "take a deep breath 深呼吸"
             ]
+          },
+          "optionsZh": {
+            "A": "大声地",
+            "B": "满怀希望地",
+            "C": "有礼貌地",
+            "D": "明亮地"
           }
         },
         {
@@ -1518,6 +3775,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "go down （情绪等）平息；下降"
             ]
+          },
+          "optionsZh": {
+            "A": "如果",
+            "B": "所以",
+            "C": "但是",
+            "D": "并且"
           }
         },
         {
@@ -1552,6 +3815,12 @@ window.JINAN_PAPERS.push({
               "agree 同意",
               "explain 解释"
             ]
+          },
+          "optionsZh": {
+            "A": "解释了",
+            "B": "回答了",
+            "C": "同意了",
+            "D": "认为"
           }
         },
         {
@@ -1586,6 +3855,12 @@ window.JINAN_PAPERS.push({
               "say sorry for 为……道歉",
               "stay close 保持亲密"
             ]
+          },
+          "optionsZh": {
+            "A": "从；来自",
+            "B": "为；因为",
+            "C": "和……一起；带着",
+            "D": "在……上；关于"
           }
         },
         {
@@ -1621,7 +3896,552 @@ window.JINAN_PAPERS.push({
               "noise 噪音",
               "praise 赞扬"
             ]
+          },
+          "optionsZh": {
+            "A": "噪音",
+            "B": "音乐",
+            "C": "声音；嗓音",
+            "D": "表扬"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "The Smooth Stone and Anger",
+          "zh": "光滑的石头与愤怒",
+          "words": [
+            {
+              "w": "smooth",
+              "pos": "adj.",
+              "zh": "光滑的"
+            },
+            {
+              "w": "anger",
+              "pos": "n.",
+              "zh": "愤怒；怒气"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Once upon a time, a little girl named Lila lived in a small village in the forest.",
+          "zh": "从前，一个名叫莉拉的小女孩住在森林里的一个小村庄。",
+          "words": [
+            {
+              "w": "once upon a time",
+              "pos": "phr.",
+              "zh": "从前"
+            },
+            {
+              "w": "village",
+              "pos": "n.",
+              "zh": "村庄"
+            },
+            {
+              "w": "forest",
+              "pos": "n.",
+              "zh": "森林"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She had a bad temper (脾气).",
+          "zh": "她脾气不好。",
+          "words": [
+            {
+              "w": "temper",
+              "pos": "n.",
+              "zh": "脾气"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Small things could make her very [[51|angry]].",
+          "zh": "小事就能让她非常生气。",
+          "words": [
+            {
+              "w": "angry",
+              "pos": "adj.",
+              "zh": "生气的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "One day, Lila and her friend Maya ran happily on the grass.",
+          "zh": "一天，莉拉和她的朋友玛雅在草地上开心地跑着。",
+          "words": [
+            {
+              "w": "grass",
+              "pos": "n.",
+              "zh": "草地；草"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Lila ran so fast that she suddenly fell over.",
+          "zh": "莉拉跑得太快，突然摔倒了。",
+          "words": [
+            {
+              "w": "suddenly",
+              "pos": "adv.",
+              "zh": "突然"
+            },
+            {
+              "w": "fall over",
+              "pos": "phr.",
+              "zh": "摔倒"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It hurt so much that [[52|her]] eyes filled with tears.",
+          "zh": "实在太疼了，她的眼里充满了泪水。",
+          "words": [
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "疼；伤害"
+            },
+            {
+              "w": "fill with",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "tear",
+              "pos": "n.",
+              "zh": "泪水；眼泪"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Maya didn't know Lila was hurt.",
+          "zh": "玛雅不知道莉拉受伤了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She thought Lila was being funny, so she [[53|laughed]].",
+          "zh": "她以为莉拉是在搞笑，所以她笑了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Lila got angry when she saw Maya's happy face.",
+          "zh": "莉拉看到玛雅高兴的脸时，生气了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "“[[54|What]] are you laughing at?” she shouted, and then gave Maya a hard push (推).",
+          "zh": "“你在笑什么？”她大喊，然后用力推了玛雅一把。",
+          "words": [
+            {
+              "w": "laugh at",
+              "pos": "phr.",
+              "zh": "因……而笑；嘲笑"
+            },
+            {
+              "w": "shout",
+              "pos": "v.",
+              "zh": "大喊"
+            },
+            {
+              "w": "push",
+              "pos": "n.",
+              "zh": "推"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Maya fell on the [[55|grass]], started crying, and quickly rushed away.",
+          "zh": "玛雅摔倒在草地上，哭了起来，然后很快跑开了。",
+          "words": [
+            {
+              "w": "rush away",
+              "pos": "phr.",
+              "zh": "匆忙跑开"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That night, Lila couldn't [[56|sleep]].",
+          "zh": "那天夜里，莉拉睡不着。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She kept thinking of Maya's face and felt a heavy weight in her heart.",
+          "zh": "她不停地想起玛雅的脸，感到心里压着很重的东西。",
+          "words": [
+            {
+              "w": "keep doing",
+              "pos": "phr.",
+              "zh": "不停地做；一直做"
+            },
+            {
+              "w": "weight",
+              "pos": "n.",
+              "zh": "重物；重量"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The next morning, she went to her grandpa.",
+          "zh": "第二天早上，她去找她的爷爷。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He was sunbathing in the yard.",
+          "zh": "他正在院子里晒太阳。",
+          "words": [
+            {
+              "w": "sunbathe",
+              "pos": "v.",
+              "zh": "晒太阳"
+            },
+            {
+              "w": "yard",
+              "pos": "n.",
+              "zh": "院子"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Lila dropped her [[57|head]] and said, “Grandpa, every time I get angry, I do something [[58|wrong]].",
+          "zh": "莉拉低下头，说：“爷爷，每次我生气，我都会做错事。",
+          "words": [
+            {
+              "w": "drop",
+              "pos": "v.",
+              "zh": "低下；落下"
+            },
+            {
+              "w": "every time",
+              "pos": "phr.",
+              "zh": "每次"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "What should I do?”",
+          "zh": "我应该怎么办？”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Grandpa took her hand.",
+          "zh": "爷爷拉起她的手。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“Anger is powerful,” the grandpa said.",
+          "zh": "“愤怒是很有力量的，”爷爷说。",
+          "words": [
+            {
+              "w": "powerful",
+              "pos": "adj.",
+              "zh": "有力量的；强大的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "“It seems like a way to [[59|work out]] problems, but it can also drive us to hurt others and ourselves.",
+          "zh": "“它看起来像是解决问题的一种方法，但是它也会驱使我们去伤害别人和我们自己。",
+          "words": [
+            {
+              "w": "seem",
+              "pos": "v.",
+              "zh": "看起来；似乎"
+            },
+            {
+              "w": "work out",
+              "pos": "phr.",
+              "zh": "解决；算出"
+            },
+            {
+              "w": "drive",
+              "pos": "v.",
+              "zh": "驱使；开车"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The key is to learn how to control (控制) it.”",
+          "zh": "关键是学会怎样控制它。”",
+          "words": [
+            {
+              "w": "key",
+              "pos": "n.",
+              "zh": "关键；钥匙"
+            },
+            {
+              "w": "control",
+              "pos": "v.",
+              "zh": "控制"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He picked up a small, smooth [[60|stone]] from the ground and put it in Lila's hand.",
+          "zh": "他从地上捡起一块又小又光滑的石头，把它放在莉拉的手里。",
+          "words": [
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "捡起"
+            },
+            {
+              "w": "stone",
+              "pos": "n.",
+              "zh": "石头"
+            },
+            {
+              "w": "ground",
+              "pos": "n.",
+              "zh": "地面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "“Next time you feel angry inside, hold this stone.",
+          "zh": "“下次你心里感到生气的时候，就握住这块石头。",
+          "words": [
+            {
+              "w": "inside",
+              "pos": "adv.",
+              "zh": "在心里；在里面"
+            },
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "握住；拿着"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Take three deep breaths, and ask yourself, ‘What do I truly want?’”",
+          "zh": "深呼吸三次，然后问问你自己：‘我真正想要的是什么？’”",
+          "words": [
+            {
+              "w": "take a deep breath",
+              "pos": "phr.",
+              "zh": "深呼吸"
+            },
+            {
+              "w": "truly",
+              "pos": "adv.",
+              "zh": "真正地"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "A few days later, her little brother Timo broke the little wooden boat she made.",
+          "zh": "几天后，她的弟弟蒂莫弄坏了她做的小木船。",
+          "words": [
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "弄坏；打破"
+            },
+            {
+              "w": "wooden",
+              "pos": "adj.",
+              "zh": "木头做的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "She wanted to shout [[61|loudly]] again.",
+          "zh": "她又想大声地喊叫。",
+          "words": [
+            {
+              "w": "loudly",
+              "pos": "adv.",
+              "zh": "大声地"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But she remembered what her grandpa said.",
+          "zh": "但是她想起了爷爷说的话。",
+          "words": [
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "想起；记得"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "She took out the stone, held it [[62|and]] took three deep breaths.",
+          "zh": "她拿出那块石头，握住它，并且深呼吸了三次。",
+          "words": [
+            {
+              "w": "take out",
+              "pos": "phr.",
+              "zh": "拿出"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The anger in her heart slowly went down, “Hey, you broke my boat.",
+          "zh": "她心里的愤怒慢慢平息下来，“嘿，你弄坏了我的船。",
+          "words": [
+            {
+              "w": "go down",
+              "pos": "phr.",
+              "zh": "平息；下降"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "That makes me really sad.",
+          "zh": "那让我真的很难过。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Could you please help me build a new one?” Lila said.",
+          "zh": "请你帮我做一艘新的，好吗？”莉拉说。",
+          "words": [
+            {
+              "w": "build",
+              "pos": "v.",
+              "zh": "做；建造"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Timo [[63|agreed]].",
+          "zh": "蒂莫同意了。",
+          "words": [
+            {
+              "w": "agree",
+              "pos": "v.",
+              "zh": "同意"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Together they built a better boat.",
+          "zh": "他们一起做了一艘更好的船。",
+          "words": [
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Later, Lila went to find Maya and said sorry [[64|for]] her mistake.",
+          "zh": "后来，莉拉去找玛雅，为自己的错误道了歉。",
+          "words": [
+            {
+              "w": "say sorry for",
+              "pos": "phr.",
+              "zh": "为……道歉"
+            },
+            {
+              "w": "mistake",
+              "pos": "n.",
+              "zh": "错误"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Maya was glad to hear her words.",
+          "zh": "玛雅听到她的话很高兴。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "They stayed close as before.",
+          "zh": "她们像以前一样保持着亲密的关系。",
+          "words": [
+            {
+              "w": "close",
+              "pos": "adj.",
+              "zh": "亲密的；近的"
+            },
+            {
+              "w": "as before",
+              "pos": "phr.",
+              "zh": "像以前一样"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Walking home, Lila looked at the smooth stone and smiled.",
+          "zh": "走路回家时，莉拉看着那块光滑的石头，笑了。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "She learned that anger cannot control anyone.",
+          "zh": "她明白了，愤怒不能控制任何人。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "It is just a loud [[65|voice]] inside trying to tell us what we really need.",
+          "zh": "它只是心里一个响亮的声音，努力告诉我们，我们真正需要的是什么。",
+          "words": [
+            {
+              "w": "loud",
+              "pos": "adj.",
+              "zh": "响亮的；大声的"
+            },
+            {
+              "w": "voice",
+              "pos": "n.",
+              "zh": "声音；嗓音"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "We can learn to understand our feelings and become better people.",
+          "zh": "我们可以学会理解自己的感受，成为更好的人。",
+          "words": [
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；感觉"
+            }
+          ]
         }
       ]
     },
@@ -1830,6 +4650,466 @@ window.JINAN_PAPERS.push({
               "lead to 通向；带来"
             ]
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Xu Xiake: Walking Across China for His Dream",
+          "zh": "徐霞客：为了他的梦想走遍中国",
+          "words": [
+            {
+              "w": "across",
+              "pos": "prep.",
+              "zh": "遍及；穿过"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "“On May 19, 1613, I left Ninghai through the West Gate.",
+          "zh": "“1613 年 5 月 19 日，我从西门离开了宁海。",
+          "words": [
+            {
+              "w": "through",
+              "pos": "prep.",
+              "zh": "从……通过；穿过"
+            },
+            {
+              "w": "gate",
+              "pos": "n.",
+              "zh": "门；大门"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The sky cleared up and the sun shone brightly.",
+          "zh": "天空放晴了，太阳明亮地照耀着。",
+          "words": [
+            {
+              "w": "clear up",
+              "pos": "phr.",
+              "zh": "放晴"
+            },
+            {
+              "w": "shine",
+              "pos": "v.",
+              "zh": "照耀；发光"
+            },
+            {
+              "w": "brightly",
+              "pos": "adv.",
+              "zh": "明亮地"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "My heart rose at the beauty of the mountains.",
+          "zh": "看到群山的美，我的心情高涨起来。",
+          "words": [
+            {
+              "w": "rise",
+              "pos": "v.",
+              "zh": "高涨；升起"
+            },
+            {
+              "w": "beauty",
+              "pos": "n.",
+              "zh": "美；美丽"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "After walking 15 km, I got to Mount Lianghuang.",
+          "zh": "走了 15 千米后，我到了梁皇山。",
+          "words": [
+            {
+              "w": "get to",
+              "pos": "phr.",
+              "zh": "到；到达"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I [[66|heard]] that tigers hurt many people here these days, so I wanted to stop and stay for the night.”",
+          "zh": "我听说这些天老虎在这里伤了很多人，所以我想停下来，在这里过夜。”",
+          "words": [
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "伤；弄伤"
+            },
+            {
+              "w": "stay for the night",
+              "pos": "phr.",
+              "zh": "过夜"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Xu Xiake wrote these words at the beginning of [[67|his]] travel diaries.",
+          "zh": "徐霞客在他的旅行日记的开头写下了这些话。",
+          "words": [
+            {
+              "w": "at the beginning of",
+              "pos": "phr.",
+              "zh": "在……的开头"
+            },
+            {
+              "w": "diary",
+              "pos": "n.",
+              "zh": "日记"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He lived during the Ming Dynasty (明朝).",
+          "zh": "他生活在明朝时期。",
+          "words": [
+            {
+              "w": "during",
+              "pos": "prep.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "dynasty",
+              "pos": "n.",
+              "zh": "朝代"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "For over 30 years, he recorded everything he saw [[68|on]] his way across China.",
+          "zh": "在 30 多年的时间里，他记录下了他在走遍中国的路上看到的一切。",
+          "words": [
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "记录"
+            },
+            {
+              "w": "on one's way",
+              "pos": "phr.",
+              "zh": "在……的路上"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "His diaries grew to an amazing 400,000 Chinese characters—and that doesn't even count the lost entries.",
+          "zh": "他的日记增加到了惊人的 400,000 个汉字——而这甚至还没有算上丢失的那些日记。",
+          "words": [
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "惊人的"
+            },
+            {
+              "w": "character",
+              "pos": "n.",
+              "zh": "（汉）字；人物"
+            },
+            {
+              "w": "count",
+              "pos": "v.",
+              "zh": "算上；数"
+            },
+            {
+              "w": "entry",
+              "pos": "n.",
+              "zh": "（一则）日记；条目"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Today, every May 19, people [[69|celebrate]] China Tourism Day to remember Xu.",
+          "zh": "如今，每年 5 月 19 日，人们都会庆祝中国旅游日，来纪念徐霞客。",
+          "words": [
+            {
+              "w": "celebrate",
+              "pos": "v.",
+              "zh": "庆祝"
+            },
+            {
+              "w": "tourism",
+              "pos": "n.",
+              "zh": "旅游；旅游业"
+            },
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "纪念；记得"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Xu was born into a rich family in 1587 in Wuxi, Jiangsu.",
+          "zh": "1587 年，徐霞客出生在江苏无锡的一个富裕家庭。",
+          "words": [
+            {
+              "w": "be born into",
+              "pos": "phr.",
+              "zh": "出生在（某种家庭）"
+            },
+            {
+              "w": "rich",
+              "pos": "adj.",
+              "zh": "富裕的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At that time, he never showed much interest in becoming [[70|an]] official.",
+          "zh": "那时，他从来没有对当官表现出多大的兴趣。",
+          "words": [
+            {
+              "w": "at that time",
+              "pos": "phr.",
+              "zh": "那时"
+            },
+            {
+              "w": "interest",
+              "pos": "n.",
+              "zh": "兴趣"
+            },
+            {
+              "w": "official",
+              "pos": "n.",
+              "zh": "官员"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead, he loved reading books about mountains, rivers, and lands.",
+          "zh": "相反，他喜爱读关于山、河和土地的书。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反；代替"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Luckily, his mother encouraged him [[71|to follow]] his dream and explore the world.",
+          "zh": "幸运的是，他的母亲鼓励他追随自己的梦想，并且去探索世界。",
+          "words": [
+            {
+              "w": "luckily",
+              "pos": "adv.",
+              "zh": "幸运的是；幸运地"
+            },
+            {
+              "w": "encourage",
+              "pos": "v.",
+              "zh": "鼓励"
+            },
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "追随；跟随"
+            },
+            {
+              "w": "explore",
+              "pos": "v.",
+              "zh": "探索"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "So Xu started his first trip.",
+          "zh": "所以，徐霞客开始了他的第一次旅行。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Although the road was [[72|dangerous]], he kept going.",
+          "zh": "虽然路途很危险，但是他继续前行。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "dangerous",
+              "pos": "adj.",
+              "zh": "危险的"
+            },
+            {
+              "w": "keep going",
+              "pos": "phr.",
+              "zh": "继续前行；坚持下去"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He often faced bad weather and thieves (盗贼) even stole his things many times.",
+          "zh": "他经常面对坏天气，盗贼甚至很多次偷走了他的东西。",
+          "words": [
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            },
+            {
+              "w": "thief",
+              "pos": "n.",
+              "zh": "盗贼；小偷"
+            },
+            {
+              "w": "steal",
+              "pos": "v.",
+              "zh": "偷"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In his later years, his legs hurt [[73|badly]] because he traveled many places on foot.",
+          "zh": "在他的晚年，他的双腿疼得厉害，因为他步行去过很多地方。",
+          "words": [
+            {
+              "w": "in one's later years",
+              "pos": "phr.",
+              "zh": "在某人的晚年"
+            },
+            {
+              "w": "badly",
+              "pos": "adv.",
+              "zh": "厉害地；严重地"
+            },
+            {
+              "w": "on foot",
+              "pos": "phr.",
+              "zh": "步行"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He could no longer walk, [[74|but]] he still asked others to carry him, hoping to finish his travel.",
+          "zh": "他再也不能走路了，但是他仍然请别人抬着他，希望完成自己的旅行。",
+          "words": [
+            {
+              "w": "no longer",
+              "pos": "phr.",
+              "zh": "再也不；不再"
+            },
+            {
+              "w": "still",
+              "pos": "adv.",
+              "zh": "仍然；还"
+            },
+            {
+              "w": "carry",
+              "pos": "v.",
+              "zh": "抬；搬"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Xu's journeys are famous for more than just adventure (冒险).",
+          "zh": "徐霞客的旅程出名，不只是因为冒险。",
+          "words": [
+            {
+              "w": "journey",
+              "pos": "n.",
+              "zh": "旅程；旅行"
+            },
+            {
+              "w": "be famous for",
+              "pos": "phr.",
+              "zh": "因……而出名"
+            },
+            {
+              "w": "more than",
+              "pos": "phr.",
+              "zh": "不只是；多于"
+            },
+            {
+              "w": "adventure",
+              "pos": "n.",
+              "zh": "冒险"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "His writings are not only travel guides but also true records of nature.",
+          "zh": "他的著作不仅是旅行指南，而且是对大自然的真实记录。",
+          "words": [
+            {
+              "w": "writing",
+              "pos": "n.",
+              "zh": "著作；文字"
+            },
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "指南；导游"
+            },
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They help later explorers understand China's natural world.",
+          "zh": "它们帮助后来的探险家了解中国的自然界。",
+          "words": [
+            {
+              "w": "explorer",
+              "pos": "n.",
+              "zh": "探险家；探索者"
+            },
+            {
+              "w": "natural",
+              "pos": "adj.",
+              "zh": "自然的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "His [[75|experiences]] show that doing what you love can lead to something great.",
+          "zh": "他的经历表明，做你热爱的事能带来了不起的成果。",
+          "words": [
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "经历；经验"
+            },
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "带来；导致"
+            }
+          ]
         }
       ]
     },
@@ -2251,7 +5531,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
       "passage": "旅游能开拓视野、放松身心。每一次出发，都是为了遇见更好的自己。假定你是李华，学校英语社团正在举办以“**Enjoy Travel, Taste Life**”为主题的征文活动，请你结合自身经历，用英语写一篇短文，分享你的一次旅行经历，并谈谈你在旅行中的收获和感悟。\n\n**Enjoy Travel, Taste Life**\n_____________________________________________________________\n\n注意：\n1. 词数 100 左右；\n2. 可适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "**Enjoy Travel, Taste Life**\n\nTravel opens our eyes and relaxes our minds. Last summer, I had an unforgettable trip to Mount Tai with my parents.\n\nWe began climbing early in the morning. At first, I enjoyed the green trees and fresh air along the way. Halfway up, however, my legs hurt badly and I wanted to give up. My parents smiled and encouraged me to keep going step by step. Hours later, we finally reached the top! Standing above the sea of clouds, I felt proud and full of joy.\n\nThrough this trip, I realized that life is like climbing a mountain. If we stay brave and never lose heart, we will always meet a better self. Enjoy travel, and we can taste the beauty of life!",
+      "modelEssay": "**Enjoy Travel, Taste Life**\n\nTravel opens our eyes and relaxes our minds. Last summer, I had an unforgettable trip to Mount Tai with my parents.\n\nWe began climbing early in the morning. At first, I enjoyed the green trees and fresh air. Halfway up, however, my legs hurt badly and I wanted to give up. My parents encouraged me to keep going. Step by step, we finally reached the top! Looking at the sea of clouds, I felt tired but proud.\n\nThis trip taught me that life is like climbing a mountain. If we never lose heart, we will become better people. Enjoy travel, and you will taste the beauty of life!",
       "handout": {
         "title": "历下七下期末《Enjoy Travel, Taste Life》满分写作攻略",
         "corePoints": [
@@ -2268,6 +5548,599 @@ window.JINAN_PAPERS.push({
           "lose heart 灰心；泄气"
         ],
         "tips": "审题注意“分享一次旅行经历 + 谈收获与感悟”双任务缺一不可，切忌通篇流水账只写景点吃喝而忘了结尾升华；同时牢记不可出现真实校名与人名，写登泰山、游海滨或逛博物馆等普适经历最自然稳妥！"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Enjoy Travel, Taste Life",
+          "zh": "享受旅行，品味生活",
+          "words": [
+            {
+              "w": "taste",
+              "pos": "v.",
+              "zh": "品味；尝"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Travel opens our eyes and relaxes our minds.",
+          "zh": "旅行开阔我们的眼界，放松我们的心情。",
+          "words": [
+            {
+              "w": "open one's eyes",
+              "pos": "phr.",
+              "zh": "开阔眼界；使人看清"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "mind",
+              "pos": "n.",
+              "zh": "心情；头脑"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Last summer, I had an unforgettable trip to Mount Tai with my parents.",
+          "zh": "去年夏天，我和父母去泰山进行了一次难忘的旅行。",
+          "words": [
+            {
+              "w": "unforgettable",
+              "pos": "adj.",
+              "zh": "难忘的"
+            },
+            {
+              "w": "trip",
+              "pos": "n.",
+              "zh": "旅行"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We began climbing early in the morning.",
+          "zh": "我们一大早就开始爬山。",
+          "words": [
+            {
+              "w": "begin doing",
+              "pos": "phr.",
+              "zh": "开始做"
+            },
+            {
+              "w": "climb",
+              "pos": "v.",
+              "zh": "爬；攀登"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At first, I enjoyed the green trees and fresh air.",
+          "zh": "起初，我享受着绿树和新鲜的空气。",
+          "words": [
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初"
+            },
+            {
+              "w": "fresh",
+              "pos": "adj.",
+              "zh": "新鲜的"
+            },
+            {
+              "w": "air",
+              "pos": "n.",
+              "zh": "空气"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Halfway up, however, my legs hurt badly and I wanted to give up.",
+          "zh": "然而，爬到一半时，我的双腿疼得厉害，我想要放弃。",
+          "words": [
+            {
+              "w": "halfway",
+              "pos": "adv.",
+              "zh": "在中途；到一半"
+            },
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "疼；弄伤"
+            },
+            {
+              "w": "badly",
+              "pos": "adv.",
+              "zh": "厉害地；严重地"
+            },
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My parents encouraged me to keep going.",
+          "zh": "父母鼓励我继续前行。",
+          "words": [
+            {
+              "w": "encourage",
+              "pos": "v.",
+              "zh": "鼓励"
+            },
+            {
+              "w": "keep going",
+              "pos": "phr.",
+              "zh": "继续前行；坚持下去"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Step by step, we finally reached the top!",
+          "zh": "一步一步地，我们终于到达了山顶！",
+          "words": [
+            {
+              "w": "step by step",
+              "pos": "phr.",
+              "zh": "一步一步地"
+            },
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "终于；最后"
+            },
+            {
+              "w": "reach",
+              "pos": "v.",
+              "zh": "到达"
+            },
+            {
+              "w": "top",
+              "pos": "n.",
+              "zh": "山顶；顶部"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Looking at the sea of clouds, I felt tired but proud.",
+          "zh": "看着云海，我感到疲倦但是自豪。",
+          "words": [
+            {
+              "w": "cloud",
+              "pos": "n.",
+              "zh": "云"
+            },
+            {
+              "w": "proud",
+              "pos": "adj.",
+              "zh": "自豪的；骄傲的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This trip taught me that life is like climbing a mountain.",
+          "zh": "这次旅行教会我：人生就像爬山。",
+          "words": [
+            {
+              "w": "teach",
+              "pos": "v.",
+              "zh": "教会；教"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If we never lose heart, we will become better people.",
+          "zh": "如果我们从不灰心，我们就会成为更好的人。",
+          "words": [
+            {
+              "w": "lose heart",
+              "pos": "phr.",
+              "zh": "灰心；泄气"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Enjoy travel, and you will taste the beauty of life!",
+          "zh": "享受旅行，你就会品味到生活的美！",
+          "words": [
+            {
+              "w": "beauty",
+              "pos": "n.",
+              "zh": "美；美丽"
+            }
+          ]
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "征文短文 · 记叙 + 谈感悟：先讲清楚“我的一次旅行”，再说“我从旅行中得到了什么、想明白了什么”",
+          "audience": "学校英语社团征文活动的读者——老师和同学，他们想看到你自己的真实经历和想法",
+          "person": "讲经历用第一人称（I / we / my parents）；谈感悟用 we（说的是大家共同的道理），最后一句用 you 向读者发出邀请",
+          "tense": "讲旅行经历用一般过去时（had, began, enjoyed, hurt, wanted, encouraged, reached, felt, taught）；讲道理用一般现在时（opens, relaxes, is）；说“只要怎样就会怎样”时，if 从句用一般现在时，主句用一般将来时（will become）",
+          "wordLimit": "100 词左右。“左右”按 90–110 词把握，题目已经给出，不算在内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Enjoy Travel, Taste Life"
+          ],
+          "points": [
+            {
+              "point": "点题：旅行有什么好处",
+              "quote": "Travel opens our eyes and relaxes our minds."
+            },
+            {
+              "point": "交代这次旅行：什么时候、去哪里、和谁去",
+              "quote": "Last summer, I had an unforgettable trip to Mount Tai with my parents."
+            },
+            {
+              "point": "经历①：出发和开始时的心情",
+              "quote": [
+                "We began climbing early in the morning.",
+                "At first, I enjoyed the green trees and fresh air."
+              ]
+            },
+            {
+              "point": "经历②：中途遇到困难",
+              "quote": "Halfway up, however, my legs hurt badly and I wanted to give up."
+            },
+            {
+              "point": "经历③：在鼓励下坚持，最后登顶",
+              "quote": [
+                "My parents encouraged me to keep going.",
+                "Step by step, we finally reached the top!",
+                "Looking at the sea of clouds, I felt tired but proud."
+              ]
+            },
+            {
+              "point": "收获和感悟：人生像爬山，不灰心就会成为更好的人",
+              "quote": [
+                "This trip taught me that life is like climbing a mountain.",
+                "If we never lose heart, we will become better people."
+              ]
+            },
+            {
+              "point": "回扣征文主题",
+              "quote": "Enjoy travel, and you will taste the beauty of life!"
+            }
+          ],
+          "notes": [
+            "题目有两个任务：① 分享一次旅行经历；② 谈收获和感悟。少写一个，就丢掉一大块要点分。",
+            "只写“一次”旅行。不要把去过的几个地方都列出来，一个地方写清楚就够了。",
+            "题目的提示语“开拓视野、放松身心”“遇见更好的自己”就是现成的思路：前一句可以放在开头，后一句可以放在感悟里。",
+            "不得出现真实的人名、校名：同行的人写 my parents、my friends 就行，不写名字。泰山是地名，不是人名、校名，可以写。",
+            "可以换成你自己去过的地方，比如海边、博物馆、古镇。只要还是“开始→遇到困难→解决→感悟”这个顺序，就能照着写。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（约 21 词）",
+            "content": "旅行的好处 1 句 → 时间、地点、同行的人 1 句。",
+            "purpose": "第一句扣住征文主题，第二句把读者带进你的故事。"
+          },
+          {
+            "part": "第 2 段 · 经历（约 56 词）",
+            "content": "出发 1 句 → 开始时的享受 1 句 → 半路想放弃 1 句 → 父母鼓励 1 句 → 登顶 1 句 → 登顶后的感受 1 句。按时间顺序写。",
+            "purpose": "完成第 1 个任务“分享一次旅行经历”。中间写一个困难，后面的感悟才有来处。"
+          },
+          {
+            "part": "第 3 段 · 收获和感悟（约 31 词）",
+            "content": "这次旅行教会我什么 1 句 → 这对做人有什么用 1 句 → 回到题目 1 句。",
+            "purpose": "完成第 2 个任务“谈收获和感悟”，最后一句用上题目里的 Enjoy、travel、taste、life，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "审题：先圈出两个任务，再定一次旅行",
+            "detail": "题目说“分享你的一次旅行经历，并谈谈你在旅行中的收获和感悟”。圈出三个词：一次、经历、收获和感悟。“一次”说明只写一个地方；“经历”说明要写发生了什么，用过去时；“收获和感悟”说明最后要讲你想明白了什么。选材时先想感悟，再选旅行：想写“坚持”，爬山最合适，因为爬山本来就会累、会想放弃。",
+            "why": "先想好结尾要说的道理，中间写什么就清楚了，不会写成一篇只有吃喝玩乐的流水账。"
+          },
+          {
+            "title": "开头第一句：说旅行的好处，扣住主题",
+            "detail": "题目第一句是“旅游能开拓视野、放松身心”，直接把它变成英语：opens our eyes（开阔我们的眼界）and relaxes our minds（放松我们的心情）。travel 在这里是不可数名词，当作单数，所以动词要加 s：opens、relaxes。our 后面的 eyes、minds 用复数，因为说的是很多人。",
+            "write": "Travel opens our eyes and relaxes our minds.",
+            "why": "老师一看第一句就知道你没有跑题。讲的是一般道理，所以用一般现在时。"
+          },
+          {
+            "title": "开头第二句：一句话交代时间、地点、同行的人",
+            "detail": "用 have a trip to + 地点（去某地旅行）这个搭配。Last summer 说明是过去的事，所以 have 变成 had。unforgettable（难忘的）是元音音素开头，前面用 an。最后加 with my parents，说明和谁一起去。",
+            "write": "Last summer, I had an unforgettable trip to Mount Tai with my parents.",
+            "why": "什么时候、去哪里、和谁，三个信息一句话说完，省下词数留给后面的经历。从这一句起，讲经历都用一般过去时。"
+          },
+          {
+            "title": "经历的开始：写什么时候出发、一开始看到了什么",
+            "detail": "先写动作：began climbing（开始爬山），begin 后面可以接 doing，也可以接 to do。再用 At first（起初）写开始时的好心情：enjoyed the green trees and fresh air。景色挑两样写就够了，不用一样一样列。",
+            "write": [
+              "We began climbing early in the morning.",
+              "At first, I enjoyed the green trees and fresh air."
+            ],
+            "why": "At first 告诉读者“后面会有变化”，自然引出下一句的困难。"
+          },
+          {
+            "title": "写出困难：爬到一半，腿疼，想放弃",
+            "detail": "Halfway up（爬到一半时）交代位置，however（然而）放在中间，前后都要有逗号，表示情况变了。my legs hurt badly 是“我的腿疼得厉害”：hurt 的过去式还是 hurt，badly 是副词，用来说明疼的程度。give up 是“放弃”，want 后面接 to do。",
+            "write": "Halfway up, however, my legs hurt badly and I wanted to give up.",
+            "why": "有了困难，故事才有起伏，后面说“不要灰心”才站得住。这一句是全文的转折点，一定要写。"
+          },
+          {
+            "title": "写怎样解决：别人鼓励，自己坚持，最后到达",
+            "detail": "第一句写父母的鼓励：encourage sb. to do sth.（鼓励某人做某事），to 不能丢；keep 后面接 going。第二句用 Step by step（一步一步地）写出过程，用 finally（终于）写出结果。reach 是及物动词，后面直接接地点，不加 to。",
+            "write": [
+              "My parents encouraged me to keep going.",
+              "Step by step, we finally reached the top!"
+            ],
+            "why": "把“困难→鼓励→坚持→成功”写全，老师能看清事情的来龙去脉，“经历”这个要点就完整了。"
+          },
+          {
+            "title": "写登顶后的感受：既有景，又有心情",
+            "detail": "Looking at the sea of clouds 是“看着云海”，用 doing 开头，说明“我感到……”的同时在做什么。看的人和感到的人都是 I，所以可以这样写。后面用 tired but proud（疲倦但是自豪）：两个形容词意思相反，用 but 连起来。",
+            "write": "Looking at the sea of clouds, I felt tired but proud.",
+            "why": "感受真实，不只说 happy。proud 也为下一段的感悟做好了准备。"
+          },
+          {
+            "title": "写收获和感悟：从爬山说到做人",
+            "detail": "第一句用 This trip taught me that …（这次旅行教会我……）点明收获，that 后面是一个完整的句子，所以 is 不能丢；这里的 like 是“像”，后面接 climbing。第二句用 If …, … will … 说出道理：if 从句用一般现在时 lose，主句用 will become。better people 对应题目里的“更好的自己”。",
+            "write": [
+              "This trip taught me that life is like climbing a mountain.",
+              "If we never lose heart, we will become better people."
+            ],
+            "why": "感悟是从上一段的故事里得出来的：爬山时没有放弃，所以人生中也不要灰心。前后对得上，老师就不会觉得是硬加的口号。"
+          },
+          {
+            "title": "结尾回到题目，再检查一遍",
+            "detail": "最后一句用“祈使句 + and + will”：Enjoy travel, and you will taste …，意思是“去做某事，你就会……”。这一句用上了题目里的 Enjoy、travel、taste、life。写完检查五件事：① 经历和感悟是不是都写了；② 讲经历的动词是不是都用了过去式（had, began, enjoyed, hurt, wanted, encouraged, reached, felt）；③ 讲道理的句子是不是用了一般现在时或 will；④ 有没有写人名、校名；⑤ 正文是不是在 90–110 词之间（本文 108 词）。",
+            "write": "Enjoy travel, and you will taste the beauty of life!",
+            "why": "首尾都说旅行的好处，文章就完整了。检查时态和词数，能把不该丢的分拿回来。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完成写作任务，内容要点齐全；语法和用词准确，有变化；上下文连贯；词数合适。下面几条逐一对应。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "两个任务都完成了：第 2 段用 6 句话讲清一次爬山的经历，第 3 段用 3 句话谈收获和感悟。开头和结尾都扣住“Enjoy Travel, Taste Life”。"
+          },
+          {
+            "aspect": "语言 · 准确而有变化",
+            "detail": "没有语法、拼写错误。句子不都是“主语 + 动词”开头：有时间开头（Last summer）、短语开头（Step by step）、doing 开头（Looking at the sea of clouds）、if 从句、that 从句、“祈使句 + and”。搭配准确：have a trip to, encourage sb. to do, keep going, reach the top, lose heart。"
+          },
+          {
+            "aspect": "结构 · 连贯清楚",
+            "detail": "三段：点题→经历→感悟。经历按时间顺序写，At first、Halfway up、however、Step by step、finally 把每一步连起来，读起来不跳。"
+          },
+          {
+            "aspect": "感悟 · 有来处",
+            "detail": "“不灰心”来自“想放弃却坚持下来”的故事，“更好的人”对应题目里的“更好的自己”，不是空口号。"
+          },
+          {
+            "aspect": "词数与规范",
+            "detail": "正文 108 词，在 90–110 词之间；同行的人只写 my parents，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last summer, I have a trip to Mount Tai.",
+            "right": "Last summer, I had a trip to Mount Tai.",
+            "why": "Last summer（去年夏天）是过去的时间，动词要用过去式 had。讲经历的句子全都要用过去时。"
+          },
+          {
+            "wrong": "My legs hurted bad.",
+            "right": "My legs hurt badly.",
+            "why": "hurt 的过去式还是 hurt，没有 hurted。说明“疼得厉害”要用副词 badly，不用形容词 bad。"
+          },
+          {
+            "wrong": "My parents encouraged me keep going.",
+            "right": "My parents encouraged me to keep going.",
+            "why": "固定搭配是 encourage sb. to do sth.，to 不能丢。"
+          },
+          {
+            "wrong": "We finally reached to the top.",
+            "right": "We finally reached the top.",
+            "why": "reach 后面直接接地点，不加 to。用 get 才要加 to：got to the top。"
+          },
+          {
+            "wrong": "This trip taught me that life like climbing a mountain.",
+            "right": "This trip taught me that life is like climbing a mountain.",
+            "why": "这里的 like 是介词“像”，不是动词“喜欢”。句子里必须有动词 is。"
+          },
+          {
+            "wrong": "If we will never lose heart, we will become better people.",
+            "right": "If we never lose heart, we will become better people.",
+            "why": "if 表示“如果”时，从句用一般现在时，主句才用 will。"
+          },
+          {
+            "wrong": "We will meet a better self.",
+            "right": "We will become better people.",
+            "why": "这是照着“遇见更好的自己”一个字一个字翻译的，英语里不这样说。把意思换成“成为更好的人”，又简单又准确。"
+          },
+          {
+            "wrong": "通篇只写看了什么、吃了什么，最后加一句 I was very happy.",
+            "right": "写一个困难和怎样解决，最后用 2～3 句谈收获和感悟",
+            "why": "题目明确要求谈“收获和感悟”。只写 happy 是心情，不是感悟，会丢要点分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "open one's eyes",
+            "pos": "phr.",
+            "zh": "开阔眼界；使人看清",
+            "inEssay": "opens our eyes",
+            "inEssayZh": "开阔我们的眼界"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "note": "relaxed 感到放松的；relaxing 令人放松的",
+            "inEssay": "relaxes our minds",
+            "inEssayZh": "放松我们的心情"
+          },
+          {
+            "w": "have a trip to",
+            "pos": "phr.",
+            "zh": "去……旅行",
+            "note": "过去式 had a trip to",
+            "inEssay": "had an unforgettable trip to Mount Tai",
+            "inEssayZh": "去泰山进行了一次难忘的旅行"
+          },
+          {
+            "w": "unforgettable",
+            "pos": "adj.",
+            "zh": "难忘的",
+            "note": "前面用 an；forget 忘记",
+            "inEssay": "an unforgettable trip",
+            "inEssayZh": "一次难忘的旅行"
+          },
+          {
+            "w": "begin doing sth.",
+            "pos": "phr.",
+            "zh": "开始做某事",
+            "note": "= begin to do sth.；过去式 began",
+            "inEssay": "began climbing early in the morning",
+            "inEssayZh": "一大早就开始爬山"
+          },
+          {
+            "w": "at first",
+            "pos": "phr.",
+            "zh": "起初；刚开始",
+            "inEssay": "At first, I enjoyed the green trees and fresh air.",
+            "inEssayZh": "起初，我享受着绿树和新鲜的空气。"
+          },
+          {
+            "w": "halfway",
+            "pos": "adv.",
+            "zh": "在中途；到一半",
+            "inEssay": "Halfway up",
+            "inEssayZh": "爬到一半时"
+          },
+          {
+            "w": "hurt badly",
+            "pos": "phr.",
+            "zh": "疼得厉害",
+            "note": "hurt 的过去式还是 hurt",
+            "inEssay": "my legs hurt badly",
+            "inEssayZh": "我的双腿疼得厉害"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "I wanted to give up",
+            "inEssayZh": "我想要放弃"
+          },
+          {
+            "w": "encourage sb. to do sth.",
+            "pos": "phr.",
+            "zh": "鼓励某人做某事",
+            "inEssay": "encouraged me to keep going",
+            "inEssayZh": "鼓励我继续前行"
+          },
+          {
+            "w": "keep going",
+            "pos": "phr.",
+            "zh": "继续前行；坚持下去",
+            "note": "keep doing sth. 一直做某事",
+            "inEssay": "to keep going",
+            "inEssayZh": "继续前行"
+          },
+          {
+            "w": "step by step",
+            "pos": "phr.",
+            "zh": "一步一步地",
+            "inEssay": "Step by step",
+            "inEssayZh": "一步一步地"
+          },
+          {
+            "w": "reach the top",
+            "pos": "phr.",
+            "zh": "到达山顶",
+            "note": "reach 后面不加 to",
+            "inEssay": "finally reached the top",
+            "inEssayZh": "终于到达了山顶"
+          },
+          {
+            "w": "the sea of clouds",
+            "pos": "phr.",
+            "zh": "云海",
+            "inEssay": "Looking at the sea of clouds",
+            "inEssayZh": "看着云海"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的；骄傲的",
+            "note": "be proud of … 为……感到自豪",
+            "inEssay": "tired but proud",
+            "inEssayZh": "疲倦但是自豪"
+          },
+          {
+            "w": "lose heart",
+            "pos": "phr.",
+            "zh": "灰心；泄气",
+            "note": "heart 前面不加 my、our",
+            "inEssay": "never lose heart",
+            "inEssayZh": "从不灰心"
+          },
+          {
+            "w": "taste",
+            "pos": "v.",
+            "zh": "品味；尝",
+            "inEssay": "taste the beauty of life",
+            "inEssayZh": "品味到生活的美"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Halfway up, however, my legs hurt badly and I wanted to give up.",
+            "zh": "然而，爬到一半时，我的双腿疼得厉害，我想要放弃。",
+            "pattern": "时间 / 地点, however, 句子（写出情况的变化）",
+            "note": "however 放在句子中间时，前后都要有逗号。迁移：That afternoon, however, it began to rain."
+          },
+          {
+            "en": "Looking at the sea of clouds, I felt tired but proud.",
+            "zh": "看着云海，我感到疲倦但是自豪。",
+            "pattern": "Doing …, 主语 + 动词 …",
+            "note": "前面 doing 的人必须和后面的主语是同一个人（都是 I）。迁移：Walking along the beach, I felt relaxed."
+          },
+          {
+            "en": "This trip taught me that life is like climbing a mountain.",
+            "zh": "这次旅行教会我：人生就像爬山。",
+            "pattern": "… taught me that + 完整的句子",
+            "note": "写收获时很好用，运动会、志愿活动、做饭都能套用。迁移：This game taught me that teamwork is important."
+          },
+          {
+            "en": "If we never lose heart, we will become better people.",
+            "zh": "如果我们从不灰心，我们就会成为更好的人。",
+            "pattern": "If + 一般现在时, 主语 + will do …",
+            "note": "if 从句里不用 will。迁移：If we work hard, we will make progress."
+          },
+          {
+            "en": "Enjoy travel, and you will taste the beauty of life!",
+            "zh": "享受旅行，你就会品味到生活的美！",
+            "pattern": "祈使句（动词原形开头）, and you will …",
+            "note": "意思是“去做某事，你就会……”，适合放在结尾向读者发出邀请。迁移：Read more books, and you will learn more about the world."
+          }
+        ],
+        "officialNote": "原来的范文思路清楚，但有三处要改：① 正文约 123 词，超出“100 词左右”，所以删去了 along the way、Hours later 等可有可无的词，减到 108 词；② meet a better self 是照着中文直译的，英语里不自然，改成 become better people；③ 最后一句前半句是对读者说的 Enjoy travel，后半句却换成了 we can，前后人称不一致，改成 Enjoy travel, and you will …。",
+        "wordCount": "正文 108 词（不含已给出的题目）"
       }
     }
   ]

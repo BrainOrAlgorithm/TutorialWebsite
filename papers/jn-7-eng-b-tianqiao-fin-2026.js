@@ -1302,7 +1302,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He tried to stop floods for nine years, but this way didn't work well.",
-          "zh": "他花了九年时间努力治理洪水，但这种方法效果并不好。",
+          "zh": "他花了九年时间努力制止洪水，但这种方法效果并不好。",
           "words": [
             {
               "w": "try / tried to do sth.",
@@ -1324,7 +1324,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After a few months, the floods kept coming.",
-          "zh": "几个月之后，洪水又接连不断地涌来。",
+          "zh": "几个月之后，洪水还是接连不断地涌来。",
           "words": [
             {
               "w": "a few",
@@ -1358,7 +1358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He did not build walls.",
-          "zh": "他没有修筑高墙。",
+          "zh": "他没有修墙。",
           "words": []
         },
         {
@@ -1396,7 +1396,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He spent many years working for the people.",
-          "zh": "他花了许多年为百姓操劳。",
+          "zh": "他花了许多年为百姓工作。",
           "words": [
             {
               "w": "spend ... (in) doing sth.",
@@ -1535,7 +1535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Yu used his mind and heart to stop the floods.",
-          "zh": "禹用头脑和真心治理了洪水。",
+          "zh": "禹用头脑和真心制止了洪水。",
           "words": [
             {
               "w": "mind",
@@ -1763,7 +1763,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他很明智，懂得顺应自然。",
             "B": "他很少回家。",
-            "C": "他修筑高墙来阻挡洪水。",
+            "C": "他修筑高墙来制止洪水。",
             "D": "他花了九年时间制止洪水。"
           }
         },
@@ -2085,7 +2085,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then the leaves start to slow down and prepare to take a rest.",
-          "zh": "于是叶子开始放慢工作，准备休息。",
+          "zh": "于是叶子开始放慢速度，准备休息。",
           "words": [
             {
               "w": "slow down",
@@ -2532,7 +2532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "People cross busy streets anytime, anywhere.",
-          "zh": "行人随时随地横穿繁忙的街道。",
+          "zh": "人们随时随地横穿繁忙的街道。",
           "words": [
             {
               "w": "cross",
@@ -2559,7 +2559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Things would be out of order and dangerous!",
-          "zh": "一切都会变得混乱不堪、十分危险！",
+          "zh": "一切都会变得混乱又危险！",
           "words": [
             {
               "w": "out of order",
@@ -2885,7 +2885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So, the next time you wait for a green light, remember it's not just a sign or a colour.",
-          "zh": "所以，下次你等绿灯的时候，要记住它不仅仅是一个信号或一种颜色。",
+          "zh": "所以，下次你等绿灯的时候，要记住它不仅仅是一个标志或一种颜色。",
           "words": [
             {
               "w": "the next time",
@@ -2907,7 +2907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's a promise we all make to take care of each other.",
-          "zh": "它是我们大家为了相互关照而许下的承诺。",
+          "zh": "它是我们大家许下的承诺：要相互关照。",
           "words": [
             {
               "w": "promise",
@@ -3215,7 +3215,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "People try hard to find out the real reasons.",
-          "zh": "人们努力去寻找真正的原因。"
+          "zh": "人们努力弄清楚真正的原因。"
         },
         {
           "key": "D",
@@ -3361,7 +3361,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[42|People try hard to find out the real reasons.]]",
-          "zh": "人们努力去寻找真正的原因。",
+          "zh": "人们努力弄清楚真正的原因。",
           "words": [
             {
               "w": "try hard",
@@ -3956,7 +3956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Bob: Sure! It looks exciting but I never try. [[48|Can you teach me?]]",
-          "zh": "Bob：当然！足球看起来很刺激，可我从来没踢过。你能教我吗？",
+          "zh": "Bob：当然！足球看起来很刺激，可我从来没试过。你能教我吗？",
           "words": [
             {
               "w": "exciting",
@@ -4370,7 +4370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One morning, his mum said, \"This has to [[53|stop]], Ethan. You're eating far too much sugar.\"",
-          "zh": "一天早上，妈妈说：“Ethan，这样下去必须停止了。你吃的糖实在太多了。”",
+          "zh": "一天早上，妈妈说：“Ethan，这种情况必须停止了。你吃的糖实在太多了。”",
           "words": [
             {
               "w": "have to",
@@ -4604,7 +4604,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"Your favourite foods are full of sugar and fat.",
-          "zh": "“你最爱吃的东西里全是糖和脂肪。",
+          "zh": "“你最爱吃的东西里满是糖和脂肪。",
           "words": [
             {
               "w": "favourite",
@@ -4687,7 +4687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "His mother became much [[63|angrier]].",
-          "zh": "他妈妈更生气了。",
+          "zh": "他妈妈变得生气多了。",
           "words": [
             {
               "w": "angry",
@@ -4749,7 +4749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "He didn't [[65|mean]] to, but another sharp pain in his teeth made him give in.",
-          "zh": "他本来并不想答应，可牙齿又一阵剧痛，让他只好让步了。",
+          "zh": "他本来并不打算答应，可牙齿又一阵剧痛，让他只好让步了。",
           "words": [
             {
               "w": "mean to do sth.",
@@ -4821,7 +4821,7 @@ window.JINAN_PAPERS.push({
               "sugary adj. 含糖的"
             ]
           },
-          "stemZh": "第 51 空：Ethan 从小就有一颗“甜______”。",
+          "stemZh": "第 51 空：Ethan 从小就有“甜______”。",
           "optionsZh": {
             "A": "牙齿（have a sweet tooth 爱吃甜食）",
             "B": "头",
@@ -4905,7 +4905,7 @@ window.JINAN_PAPERS.push({
               "stop v. 停止"
             ]
           },
-          "stemZh": "第 53 空：“Ethan，这样必须______了。你吃的糖实在太多了。”",
+          "stemZh": "第 53 空：“Ethan，这种情况必须______了。你吃的糖实在太多了。”",
           "optionsZh": {
             "A": "保持；继续",
             "B": "停止",
@@ -5327,7 +5327,7 @@ window.JINAN_PAPERS.push({
               "yogurt n. 酸奶"
             ]
           },
-          "stemZh": "第 63 空：他妈妈变得______得多。",
+          "stemZh": "第 63 空：他妈妈变得______多了。",
           "optionsZh": {
             "A": "更生气的（angry 的比较级）",
             "B": "更安静的（quiet 的比较级）",
@@ -5411,7 +5411,7 @@ window.JINAN_PAPERS.push({
               "pretend v. 假装"
             ]
           },
-          "stemZh": "第 65 空：他本来并不______这样做，可牙齿又一阵剧痛，让他只好让步了。",
+          "stemZh": "第 65 空：他本来并不______答应，可牙齿又一阵剧痛，让他只好让步了。",
           "optionsZh": {
             "A": "假装",
             "B": "发生",
@@ -5472,7 +5472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As a child, her dream was to become a surfer (冲浪者).",
-          "zh": "她小时候的梦想是成为一名冲浪运动员。",
+          "zh": "她小时候的梦想是成为一名冲浪者。",
           "words": [
             {
               "w": "as a child",
@@ -5855,7 +5855,8 @@ window.JINAN_PAPERS.push({
               "surf v. 冲浪",
               "ocean n. 海洋"
             ]
-          }
+          },
+          "stemZh": "第 66 空：在她______ (be) 只有 13 岁的时候，她常和朋友们在海里……冲浪。"
         },
         {
           "id": "67",
@@ -5875,7 +5876,8 @@ window.JINAN_PAPERS.push({
               "often adv. 经常",
               "surf v. 冲浪"
             ]
-          }
+          },
+          "stemZh": "第 67 空：……她常和朋友们在海里______ (happy) 冲浪。"
         },
         {
           "id": "68",
@@ -5895,7 +5897,8 @@ window.JINAN_PAPERS.push({
               "attack v. 袭击",
               "one day 有一天"
             ]
-          }
+          },
+          "stemZh": "第 68 空：有一天，她们正在冲浪时，______鲨鱼袭击了她。"
         },
         {
           "id": "69",
@@ -5915,7 +5918,8 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "either way 两种情况都有可能"
             ]
-          }
+          },
+          "stemZh": "第 69 空：她是该______ (keep) 下去，还是放弃冲浪呢？"
         },
         {
           "id": "70",
@@ -5935,7 +5939,8 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "go surfing 去冲浪"
             ]
-          }
+          },
+          "stemZh": "第 70 空：然而，仅仅 26 ______ (day) 后，她就又去冲浪了。"
         },
         {
           "id": "71",
@@ -5956,7 +5961,8 @@ window.JINAN_PAPERS.push({
               "seem v. 似乎",
               "both adj. 两者都"
             ]
-          }
+          },
+          "stemZh": "第 71 空：即使对一个双臂健全的人来说，这两件事似乎都很难，______ Bethany 做到了。"
         },
         {
           "id": "72",
@@ -5976,7 +5982,8 @@ window.JINAN_PAPERS.push({
               "wave n. 浪",
               "work hard 努力"
             ]
-          }
+          },
+          "stemZh": "第 72 空：她努力奋斗，______ (ride) 梦想的浪潮。"
         },
         {
           "id": "73",
@@ -5996,7 +6003,8 @@ window.JINAN_PAPERS.push({
               "teach sb. to do sth. 教某人做某事",
               "never give up 永不放弃"
             ]
-          }
+          },
+          "stemZh": "第 73 空：她______ (use) 自己的经历教人们永不放弃。"
         },
         {
           "id": "74",
@@ -6016,7 +6024,8 @@ window.JINAN_PAPERS.push({
               "TV show 电视节目",
               "experience n. 经历"
             ]
-          }
+          },
+          "stemZh": "第 74 空：她还上电视节目，讲述______ (she) 经历。"
         },
         {
           "id": "75",
@@ -6036,7 +6045,8 @@ window.JINAN_PAPERS.push({
               "award n. 奖",
               "courage n. 勇气"
             ]
-          }
+          },
+          "stemZh": "第 75 空：2011 年，甚至还有一部______她人生经历的电影。"
         }
       ],
       "handout": {
@@ -6106,6 +6116,64 @@ window.JINAN_PAPERS.push({
               "be afraid of 害怕",
               "fear v. 害怕"
             ]
+          },
+          "stemZh": "A: ______？\nB: 因为它们真的很吓人。",
+          "sit": {
+            "en": "Why don't you like wolves?",
+            "zh": "你为什么不喜欢狼？",
+            "see": "图里并排站着三只狼。",
+            "ask": "B 说 Because they are really scary.（因为它们真的很吓人。）用 Because（因为）回答，说明 A 问的是“为什么”，用 Why 开头。\nthey（它们）指图里的狼。狼很吓人，所以 A 问的是“你为什么不喜欢狼”。\nB 用了 are，说的是平时一直这样，所以 A 也用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "问原因用 Why（为什么），放在句子最前面。B 用 Because（因为）回答，正好对得上。"
+              ],
+              [
+                "don't",
+                "不",
+                "don't 是 do not 的缩写，表示“不”。like（喜欢）是动词，变成问句要请 do 来帮忙。这里问的是“不喜欢”，所以用 don't，放到 you 前面。"
+              ],
+              [
+                "you",
+                "你",
+                "A 在问 B，所以用 you（你）。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 don't，所以 like 用原形。"
+              ],
+              [
+                "wolves",
+                "狼",
+                "wolf（狼）的复数是 wolves：把 f 改成 v，再加 es。复数就是不止一个。说狼这一类动物，用复数，和 B 的 they are（它们是）也对得上。"
+              ]
+            ],
+            "also": [
+              [
+                "Why are you afraid of wolves?",
+                "be afraid of 是“害怕……”。afraid（害怕的）是形容词，所以用 are 来问，不用 do"
+              ],
+              [
+                "Why do you dislike wolves?",
+                "dislike 是“不喜欢”，本身就有“不”的意思，所以前面用 do，不用 don't"
+              ]
+            ],
+            "e": "常见的错有两个：把 wolf 的复数写成 wolfs；写成 Why you don't like wolves? 问句里 don't 要放在 you 前面。",
+            "k": "问为什么不：Why don't you + 动词原形 …?",
+            "w": [
+              [
+                "wolf",
+                "n.",
+                "狼（复数是 wolves）"
+              ],
+              [
+                "scary",
+                "adj.",
+                "吓人的"
+              ]
+            ]
           }
         },
         {
@@ -6120,7 +6188,8 @@ window.JINAN_PAPERS.push({
             "Parking is not allowed",
             "Parking is not allowed here",
             "You can't park here",
-            "You cannot park here"
+            "You cannot park here",
+            "You mustn't park here"
           ],
           "score": 2,
           "visual": "eng7b_tq_fin_2026_q77",
@@ -6134,6 +6203,53 @@ window.JINAN_PAPERS.push({
               "park v. 停车",
               "No Parking 禁止停车",
               "Why not do ...? 为什么不……？"
+            ]
+          },
+          "stemZh": "A: 为什么不在道路右侧停下呢？\nB: 看那个标志。上面写着：“______。”",
+          "sit": {
+            "en": "No Parking",
+            "zh": "禁止停车",
+            "see": "图里的路边立着一个圆形标志，里面有字母 P，P 上画着一条斜线。",
+            "ask": "A 问为什么不停在路的右边。B 说 Look at the sign. It says（看那个标志，上面写着），It（它）指 the sign（标志），所以空格要写这个标志的意思。\n标志里的 P 是 parking（停车）的第一个字母，上面画了一条斜线，表示不允许。合起来是“禁止停车”。",
+            "parts": [
+              [
+                "No",
+                "禁止",
+                "No + 动词的 -ing 形式，是标志牌上常见的写法，表示“禁止做某事”。例如 No Smoking（禁止吸烟）。"
+              ],
+              [
+                "Parking",
+                "停车",
+                "park 当动词用是“停车”。放在 No 后面要加 -ing，变成 parking。标志牌上的词常常首字母大写，所以写成 Parking。"
+              ]
+            ],
+            "also": [
+              [
+                "Don't park here",
+                "用 Don't + 动词原形，直接叫人不要在这里停车"
+              ],
+              [
+                "You can't park here",
+                "can't 是“不可以”，后面用动词原形 park"
+              ],
+              [
+                "Parking is not allowed",
+                "allowed 是“被允许的”，整句是“停车是不允许的”"
+              ]
+            ],
+            "e": "不要写成 No park。放在 No 后面表示“禁止做”，park 要加 -ing。写 Don't 时正好相反，后面用原形：Don't park here。",
+            "k": "标志牌上的“禁止”：No + 动词 -ing",
+            "w": [
+              [
+                "park",
+                "v.",
+                "停车"
+              ],
+              [
+                "sign",
+                "n.",
+                "标志；牌子"
+              ]
             ]
           }
         },
@@ -6166,6 +6282,59 @@ window.JINAN_PAPERS.push({
               "weather n. 天气",
               "rain v. 下雨",
               "cool adj. 凉爽的（比较级 cooler）"
+            ]
+          },
+          "stemZh": "A: ______？\nB: 这里正在下雨，而且比济南凉快。",
+          "sit": {
+            "en": "What's the weather like in Weihai?",
+            "zh": "威海的天气怎么样？",
+            "see": "图的左边是济南，有太阳和云，20℃ 到 35℃。右边是威海，云下面有雨点，18℃ 到 26℃。",
+            "ask": "B 说 It's raining here（这里正在下雨）。图里下雨的是威海，所以 here（这里）指威海。\nB 又说 it's cooler than in Jinan（比济南凉快），说的都是天气，所以 A 问的是“威海的天气怎么样”。\nB 说的是现在的天气，所以 A 用 is 来问。",
+            "parts": [
+              [
+                "What's",
+                "",
+                "What's 是 What is 的缩写。What 要和后面的 like 合起来，才是“怎么样”。the weather（天气）不能数，所以用 is。"
+              ],
+              [
+                "the weather",
+                "天气",
+                "weather 是“天气”，前面要加 the。"
+              ],
+              [
+                "like",
+                "怎么样",
+                "这里的 like 不是“喜欢”，是“像”。What … like 合起来问“什么样”，也就是“怎么样”。"
+              ],
+              [
+                "in Weihai",
+                "威海",
+                "in 后面接城市名，表示“在威海”。地名首字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "How is the weather in Weihai?",
+                "How 本身就是“怎么样”，后面不加 like"
+              ],
+              [
+                "What's the weather like in Weihai today?",
+                "多了 today（今天）"
+              ]
+            ],
+            "e": "不要写成 How's the weather like in Weihai? 用 What 问时要加 like，用 How 问时不加 like。也不要漏掉 in Weihai，因为 B 拿“这里”和济南比，问句要说清楚是哪里。",
+            "k": "问天气：What's the weather like in + 地点?",
+            "w": [
+              [
+                "weather",
+                "n.",
+                "天气"
+              ],
+              [
+                "cool",
+                "adj.",
+                "凉快的（cooler 是“更凉快的”）"
+              ]
             ]
           }
         },
@@ -6210,6 +6379,59 @@ window.JINAN_PAPERS.push({
               "do the dishes 洗碗",
               "kitchen n. 厨房"
             ]
+          },
+          "stemZh": "A: 嗨，妈妈！Anne 在家吗？\nB: 请稍等。______。",
+          "sit": {
+            "en": "She is washing dishes now.",
+            "zh": "她现在正在洗碗。",
+            "see": "图里写着名字 Anne。一个女孩站在水池边，手里拿着盘子在洗。",
+            "ask": "A 问 Is Anne at home?（安妮在家吗？）B 说 Hold on, please.（请稍等。）空格要接着说安妮这时候在做什么，看图可以知道：她正在洗碗。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Anne（安妮），图里是女孩，所以用 She。"
+              ],
+              [
+                "is washing",
+                "正在洗",
+                "wash 是“洗”，后面加 -ing 变成 washing。主语 She 是一个人，所以用 is。is washing 合起来是“正在洗”。"
+              ],
+              [
+                "dishes",
+                "碗",
+                "dish 是“盘子；碗碟”。洗碗时一般不止洗一个，所以用复数。dish 以 sh 结尾，复数加 es，写成 dishes。"
+              ],
+              [
+                "now",
+                "现在",
+                "now 是“现在”，常和现在进行时一起用。这里不写 now，句子也对。"
+              ]
+            ],
+            "also": [
+              [
+                "She is washing the dishes.",
+                "dishes 前面加了 the，没有写 now"
+              ],
+              [
+                "She is doing the dishes now.",
+                "do the dishes 也是“洗碗”，这个说法里一般要带 the"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She washing dishes；写成 She washes dishes，这是说她平时洗碗，不是正在洗。",
+            "k": "正在做某事：主语 + is + 动词 -ing + now",
+            "w": [
+              [
+                "wash dishes",
+                "phr.",
+                "洗碗"
+              ],
+              [
+                "hold on",
+                "phr.",
+                "稍等；（打电话时）别挂断"
+              ]
+            ]
           }
         },
         {
@@ -6240,6 +6462,64 @@ window.JINAN_PAPERS.push({
               "visit v. 参观",
               "go (went) 去",
               "yesterday adv. 昨天"
+            ]
+          },
+          "stemZh": "A: 你昨天做了什么？\nB: ______。",
+          "sit": {
+            "en": "I went to the Science Museum yesterday.",
+            "zh": "我昨天去了科学博物馆。",
+            "see": "图里是一座建筑，上面写着“科学博物馆”，下面还有英文 Science Museum。",
+            "ask": "A 问 What did you do yesterday?（你昨天做了什么？）看图，B 要说自己昨天去了科学博物馆。\nA 用了 did 和 yesterday（昨天），说的是已经发生的事，所以 B 的动词要用过去式（表示过去做的动作）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go（去）的过去式是 went，这个词要单独记。go to + 地点，是“去某地”，to 不能漏。"
+              ],
+              [
+                "the Science Museum",
+                "科学博物馆",
+                "science 是“科学”，museum 是“博物馆”。图上就有这两个英文单词，可以照着写。博物馆的名字前面一般要加 the。"
+              ],
+              [
+                "yesterday",
+                "昨天",
+                "yesterday 是“昨天”，可以放在句子最后，也可以放在最前面。"
+              ]
+            ],
+            "also": [
+              [
+                "I visited the Science Museum yesterday.",
+                "visited 是 visit（参观）的过去式，后面直接接地点，不加 to"
+              ],
+              [
+                "Yesterday I went to the Science Museum.",
+                "把 yesterday 放到最前面"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I go to the Science Museum yesterday，昨天的事要用 went；写成 I went the Science Museum，went 后面漏了 to。",
+            "k": "说过去去了哪里：主语 + went to + 地点 + 过去的时间",
+            "w": [
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ],
+              [
+                "science",
+                "n.",
+                "科学"
+              ],
+              [
+                "go to",
+                "phr.",
+                "去（某地），过去式是 went to"
+              ]
             ]
           }
         }

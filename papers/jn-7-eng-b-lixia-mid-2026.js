@@ -48,7 +48,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This DIY mini-garden is very fun and cute.",
-          "zh": "这个 DIY 迷你小花园既有趣又可爱。",
+          "zh": "这个 DIY 迷你小花园非常有趣，也非常可爱。",
           "words": [
             {
               "w": "mini-garden",
@@ -65,7 +65,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You can turn an old teacup into a beautiful garden with small plants!",
-          "zh": "你可以用小植物把一个旧茶杯变成一座美丽的小花园！",
+          "zh": "你可以用小植物把一个旧茶杯变成一座美丽的花园！",
           "words": [
             {
               "w": "turn ... into ...",
@@ -114,7 +114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's a great way to use old things again.",
-          "zh": "这是一种让旧物重新利用的好方法。",
+          "zh": "这是一种重新利用旧物的好方法。",
           "words": [
             {
               "w": "a great way to do sth.",
@@ -127,7 +127,7 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "heading": true,
           "en": "Make Your Own Teacup Garden Art",
-          "zh": "亲手制作属于你的茶杯微景观艺术",
+          "zh": "制作你自己的茶杯花园艺术",
           "words": [
             {
               "w": "own",
@@ -190,13 +190,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "**Step 2** Put some colourful stones in the teacup.",
-          "zh": "第二步：在茶杯里放一些彩石。",
+          "zh": "第二步：在茶杯里放一些五颜六色的石头。",
           "words": []
         },
         {
           "para": 4,
           "en": "This helps water run away.",
-          "zh": "这有助于多余的水排走。",
+          "zh": "这有助于水排走。",
           "words": [
             {
               "w": "run away",
@@ -449,7 +449,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "25",
           "stem": "Where is the text probably from?",
-          "stemZh": "这篇短文最有可能出自哪里？",
+          "stemZh": "这篇短文很可能出自哪里？",
           "options": [
             {
               "key": "A",
@@ -544,7 +544,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He has a fat tail and moves quickly, but he often feels sad.",
-          "zh": "他有一条蓬松的大尾巴，行动敏捷，但他常常感到难过。",
+          "zh": "他有一条胖乎乎的尾巴，行动敏捷，但他常常感到难过。",
           "words": [
             {
               "w": "tail",
@@ -588,7 +588,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On a sunny morning, the forest animals get together for their yearly \"Forest Olympics\".",
-          "zh": "在一个阳光明媚的早晨，森林里的动物们欢聚一堂，参加一年一度的“森林奥运会”。",
+          "zh": "在一个阳光明媚的早晨，森林里的动物们聚在一起，参加一年一度的“森林奥运会”。",
           "words": [
             {
               "w": "get together",
@@ -622,7 +622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Zoom, the bear, is very strong.",
-          "zh": "大熊 Zoom 力大无穷。",
+          "zh": "大熊 Zoom 非常强壮。",
           "words": []
         },
         {
@@ -650,7 +650,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fiona, the fox, is the fast runner.",
-          "zh": "狐狸 Fiona 是短跑健将。",
+          "zh": "狐狸 Fiona 是跑得很快的选手。",
           "words": [
             {
               "w": "runner",
@@ -703,7 +703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Suddenly, a gust of wind blows Zoom's favourite hat onto a thin, high branch.",
-          "zh": "突然，一阵狂风把 Zoom 最喜欢的帽子吹到了一根又细又高的树枝上。",
+          "zh": "突然，一阵强风把 Zoom 最喜欢的帽子吹到了一根又细又高的树枝上。",
           "words": [
             {
               "w": "suddenly",
@@ -783,7 +783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He is not strong or tall, but he is nimble (灵活的).",
-          "zh": "他既不强壮也不高大，但他非常灵活。",
+          "zh": "他既不强壮也不高大，但他很灵活。",
           "words": [
             {
               "w": "nimble",
@@ -795,7 +795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He jumps to the shaking branch easily.",
-          "zh": "他轻巧地跳上那根摇晃的树枝。",
+          "zh": "他轻松地跳上那根摇晃的树枝。",
           "words": [
             {
               "w": "shaking",
@@ -807,7 +807,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With his small hands, he catches the hat and runs down safely.",
-          "zh": "他用灵巧的小手抓住帽子，平安跑了下来。",
+          "zh": "他用小手抓住帽子，平安跑了下来。",
           "words": [
             {
               "w": "catch",
@@ -1116,7 +1116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In 2016, a video called China's Van Goghs (《中国梵高》) made Dafen village popular.",
-          "zh": "2016 年，一部名为《中国梵高》的纪录片让大芬村走红。",
+          "zh": "2016 年，一部名为《中国梵高》的影片让大芬村走红。",
           "words": [
             {
               "w": "video",
@@ -1139,7 +1139,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "From Van Gogh to Picasso, the village made almost 70% of the world's art copies (复制品).",
-          "zh": "从梵高到毕加索，这个村子生产了全球近 70% 的艺术品复制画。",
+          "zh": "从梵高到毕加索，这个村子生产了全球近 70% 的艺术复制品。",
           "words": [
             {
               "w": "almost",
@@ -1179,7 +1179,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Since 2018, its art sales have gone down.",
-          "zh": "自 2018 年以来，它的画作销量不断下滑。",
+          "zh": "自 2018 年以来，它的艺术品销量下降了。",
           "words": [
             {
               "w": "sale",
@@ -1196,7 +1196,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2020, sales even dropped by half.",
-          "zh": "2020 年，销量甚至腰斩了一半。",
+          "zh": "2020 年，销量甚至下降了一半。",
           "words": [
             {
               "w": "drop by half",
@@ -1271,7 +1271,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And this year, he had his first show in Shenzhen.",
-          "zh": "今年，他在深圳举办了首场个人画展。",
+          "zh": "而今年，他在深圳举办了自己的第一场画展。",
           "words": [
             {
               "w": "show",
@@ -1312,7 +1312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The rest no longer sell cheap copies.",
-          "zh": "剩下的画坊不再售卖廉价复制画。",
+          "zh": "剩下的画坊不再售卖廉价复制品。",
           "words": [
             {
               "w": "the rest",
@@ -1329,7 +1329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They now take high-class orders like painting people's faces, or make their own arts.",
-          "zh": "它们现在承接肖像定制等高端订单，或者创作自己的原创艺术。",
+          "zh": "它们现在承接画人物肖像等高端订单，或者创作自己的原创艺术。",
           "words": [
             {
               "w": "high-class",
@@ -1381,7 +1381,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Dafen village is opening a new and exciting story.",
-          "zh": "大芬村正在翻开崭新而精彩的一页。",
+          "zh": "大芬村正在开启一个崭新而精彩的故事。",
           "words": [
             {
               "w": "exciting",
@@ -1399,7 +1399,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Will it keep changing?",
-          "zh": "它会继续蜕变吗？",
+          "zh": "它会继续变化吗？",
           "words": []
         },
         {
@@ -1486,9 +1486,9 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "大芬村有许多新画坊。",
-            "B": "大芬村遇到了困境并且必须转型。",
+            "B": "大芬村遇到了问题，并且必须改变。",
             "C": "大芬村的艺术品销量变好了。",
-            "D": "大芬村的画师不想工作了。"
+            "D": "大芬村的画师不想工作。"
           },
           "answer": "B",
           "score": 2,
@@ -1695,7 +1695,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "shade",
               "pos": "n.",
-              "zh": "阴凉处；树荫"
+              "zh": "阴影；阴凉处"
             }
           ]
         },
@@ -1891,7 +1891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "This nap culture is also a big business.",
-          "zh": "这种午睡文化也催生了一门大生意。",
+          "zh": "这种午睡文化也是一门大生意。",
           "words": [
             {
               "w": "business",
@@ -1925,7 +1925,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "In Traditional Chinese Medicine, it is believed that taking a nap can be good for health.",
-          "zh": "中医认为，午睡有益健康。",
+          "zh": "中医认为，午睡可以对健康有益。",
           "words": [
             {
               "w": "Traditional Chinese Medicine",
@@ -1942,13 +1942,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Today, health is an important problem for many.",
-          "zh": "如今，健康对许多人来说都是一个重要议题。",
+          "zh": "如今，健康对许多人来说都是一个重要问题。",
           "words": []
         },
         {
           "para": 7,
           "en": "Some choose to do sports while others change their lifestyles by eating healthier or going to bed earlier.",
-          "zh": "有些人选择运动，另一些人则通过更健康地饮食或更早入睡来改变生活方式。",
+          "zh": "有些人选择运动，另一些人则通过更健康地饮食或更早上床睡觉来改变生活方式。",
           "words": [
             {
               "w": "lifestyle",
@@ -1960,7 +1960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "This may be why more and more people are getting to know the value (价值) of an afternoon nap.",
-          "zh": "这或许就是为什么越来越多人开始认识到午睡价值的原因。",
+          "zh": "这或许就是越来越多的人开始认识到午睡价值的原因。",
           "words": [
             {
               "w": "value",
@@ -2213,31 +2213,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Dolphins like to play together."
+          "text": "Dolphins like to play together.",
+          "zh": "海豚喜欢一起玩耍。"
         },
         {
           "key": "B",
-          "text": "Let's learn something about them."
+          "text": "Let's learn something about them.",
+          "zh": "让我们一起来了解一下它们吧。"
         },
         {
           "key": "C",
-          "text": "They also use sounds and body language to talk."
+          "text": "They also use sounds and body language to talk.",
+          "zh": "它们还会用声音和肢体语言来交流。"
         },
         {
           "key": "D",
-          "text": "Most dolphins are small, less than 3 meters long."
+          "text": "Most dolphins are small, less than 3 meters long.",
+          "zh": "大多数海豚体型小，身长不到 3 米。"
         },
         {
           "key": "E",
-          "text": "They both make plans to get the things they want."
+          "text": "They both make plans to get the things they want.",
+          "zh": "两者都会制订计划来获取自己想要的东西。"
         },
         {
           "key": "F",
-          "text": "With dolphins' help, fishermen can catch a lot of fish."
+          "text": "With dolphins' help, fishermen can catch a lot of fish.",
+          "zh": "在海豚的帮助下，渔民可以捕到很多鱼。"
         },
         {
           "key": "G",
-          "text": "Dolphins keep swimming slowly while they are sleeping."
+          "text": "Dolphins keep swimming slowly while they are sleeping.",
+          "zh": "海豚睡觉时会一直慢慢地游动。"
         }
       ],
       "translation": [
@@ -2774,7 +2781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Waiter: OK. Which would you like with your meal, rice or mantou?",
-          "zh": "服务员：好的。主食配米饭还是馒头？",
+          "zh": "服务员：好的。用餐时您想配哪一种，米饭还是馒头？",
           "words": [
             {
               "w": "meal",
@@ -2997,7 +3004,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "你说了算！/ 随你挑！",
+            "A": "凡是你说得出来的都有！",
             "B": "恐怕不行。",
             "C": "不客气。",
             "D": "我不知道。"
@@ -3270,7 +3277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He knows Dad will say he has to work.",
-          "zh": "他知道爸爸又要说得去工作了。",
+          "zh": "他知道爸爸会说自己得去工作。",
           "words": []
         },
         {
@@ -3282,7 +3289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I'm sorry, but I must go to work,\" Dad tells Sam.",
-          "zh": "“对不起，我必须去工作，”爸爸告诉 Sam。",
+          "zh": "“对不起，但我必须去工作，”爸爸告诉 Sam。",
           "words": []
         },
         {
@@ -3348,12 +3355,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sam says in surprise.",
-          "zh": "Sam 惊喜地说。",
+          "zh": "Sam 惊讶地说。",
           "words": [
             {
               "w": "in surprise",
               "pos": "phr.",
-              "zh": "惊讶地；惊喜地"
+              "zh": "惊讶地"
             }
           ]
         },
@@ -3413,7 +3420,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A large black and white panda Yuanbao lies on the ground, looking [[58|worried]].",
-          "zh": "一只黑白相间的大熊猫“元宝”躺在地上，看起来很焦虑不安。",
+          "zh": "一只体型很大、黑白相间的大熊猫元宝躺在地上，看起来很担忧。",
           "words": [
             {
               "w": "worried",
@@ -3519,7 +3526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Sam watches them through the window [[62|carefully]].",
-          "zh": "Sam 透过窗户专注仔细地看着它们。",
+          "zh": "Sam 透过窗户仔细地看着它们。",
           "words": [
             {
               "w": "through",
@@ -3536,7 +3543,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"This is the best Father's Day ever!\" he smiles.",
-          "zh": "“这是最棒的一个父亲节！”他笑着说。",
+          "zh": "“这是有史以来最棒的父亲节！”他笑着说。",
           "words": []
         },
         {
@@ -3718,7 +3725,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "54",
           "stem": "Sam's heart ______. He knows Dad will say he has to work.",
-          "stemZh": "Sam 的心______。他知道爸爸要说他必须去工作了。",
+          "stemZh": "Sam 的心______。他知道爸爸会说自己得去工作。",
           "options": [
             {
               "key": "A",
@@ -3741,7 +3748,7 @@ window.JINAN_PAPERS.push({
             "A": "飞翔",
             "B": "打开",
             "C": "休息",
-            "D": "下沉；落空"
+            "D": "下沉；落下"
           },
           "answer": "D",
           "score": 1,
@@ -3798,7 +3805,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "56",
           "stem": "\"Why don't you come ______ me?\"",
-          "stemZh": "“你为什么不______我一起来呢？”",
+          "stemZh": "“你何不______我去呢？”",
           "options": [
             {
               "key": "A",
@@ -3878,7 +3885,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "58",
           "stem": "A large black and white panda Yuanbao lies on the ground, looking ______.",
-          "stemZh": "一只大黑白熊猫元宝躺在地上，看起来很______。",
+          "stemZh": "一只体型很大、黑白相间的大熊猫元宝躺在地上，看起来很______。",
           "options": [
             {
               "key": "A",
@@ -3901,7 +3908,7 @@ window.JINAN_PAPERS.push({
             "A": "放松的",
             "B": "兴奋的",
             "C": "惊奇的",
-            "D": "担忧的；焦躁不安的"
+            "D": "担忧的；焦虑的"
           },
           "answer": "D",
           "score": 1,
@@ -3919,7 +3926,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "59",
           "stem": "\"This is my patient, Sam. I ______ the panda every day. She is going to have babies.\"",
-          "stemZh": "“Sam，这是我的病人。我每天______这只熊猫。她快要生宝宝了。”",
+          "stemZh": "“Sam，这是我的病人。我每天______这只大熊猫。她快要生宝宝了。”",
           "options": [
             {
               "key": "A",
@@ -4001,7 +4008,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "He cleans them, and ______ them warm formula (配方奶).",
-          "stemZh": "他给它们擦拭干净，并给它们______温热的配方奶。",
+          "stemZh": "他把它们擦拭干净，并给它们______温热的配方奶。",
           "options": [
             {
               "key": "A",
@@ -4083,7 +4090,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "63",
           "stem": "\"This is the best Father's Day ever!\" he smiles. \"You are my ______, Dad!\"",
-          "stemZh": "“这是最棒的父亲节！”他笑着说，“爸爸，你是我的______！”",
+          "stemZh": "“这是有史以来最棒的父亲节！”他笑着说，“爸爸，你是我的______！”",
           "options": [
             {
               "key": "A",
@@ -4242,7 +4249,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Beverly Goines, a grandmother, is doing something truly amazing.",
-          "zh": "老奶奶 Beverly Goines 正在做一件非常了不起的事。",
+          "zh": "老奶奶 Beverly Goines 正在做一件真正了不起的事。",
           "words": [
             {
               "w": "truly",
@@ -4254,7 +4261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She is helping the children in her neighbourhood learn how [[66|to read]] with great love.",
-          "zh": "她满怀关爱地帮助社区里的孩子们学习阅读。",
+          "zh": "她正满怀关爱地帮助自己社区里的孩子们学习如何阅读。",
           "words": [
             {
               "w": "neighbourhood",
@@ -4271,7 +4278,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"One day, some young boys came to [[67|my]] door, hoping to read storybooks together.",
-          "zh": "“有一天，几个小男孩敲响了我家的门，希望能一起读故事书。",
+          "zh": "“有一天，几个小男孩来到我家门口，希望能一起读故事书。",
           "words": [
             {
               "w": "storybook",
@@ -4359,7 +4366,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It tells a [[72|lovely]] story about friendship between two little boys.",
-          "zh": "它讲述了一个关于两个小男孩之间友谊的温馨可爱的故事。",
+          "zh": "它讲述了一个关于两个小男孩之间友谊的美好的故事。",
           "words": [
             {
               "w": "lovely",
@@ -4428,7 +4435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I can always [[75|stay]] right beside the children, cheering them on every step of the way.\"",
-          "zh": "我总会一直守在孩子们身边，为他们前进的每一步加油鼓劲。”",
+          "zh": "我可以一直守在孩子们身边，为他们前进的每一步加油鼓劲。”",
           "words": [
             {
               "w": "cheer sb. on",
@@ -4456,7 +4463,8 @@ window.JINAN_PAPERS.push({
               "learn how to do sth. 学习如何做某事",
               "neighbourhood n. 社区"
             ]
-          }
+          },
+          "stemZh": "她正满怀关爱地帮助自己社区里的孩子们学习如何______ (read)。"
         },
         {
           "id": "67",
@@ -4474,7 +4482,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "storybook n. 故事书"
             ]
-          }
+          },
+          "stemZh": "“有一天，几个小男孩来到______ (I) 家门口，希望能一起读故事书。”"
         },
         {
           "id": "68",
@@ -4492,7 +4501,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "however adv. 然而"
             ]
-          }
+          },
+          "stemZh": "“……希望能一起读故事书。______，我发现他们读得不太好。”"
         },
         {
           "id": "69",
@@ -4510,7 +4520,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "set up 建立；创办"
             ]
-          }
+          },
+          "stemZh": "于是她创办了______俱乐部，帮助孩子们快乐地学习阅读。"
         },
         {
           "id": "70",
@@ -4529,7 +4540,8 @@ window.JINAN_PAPERS.push({
               "pronunciation n. 发音",
               "help sb. with sth. 在某方面帮助某人"
             ]
-          }
+          },
+          "stemZh": "每天都有许多孩子来到她的俱乐部读书。她______ (teach) 他们发音，并帮助他们攻克难词。"
         },
         {
           "id": "71",
@@ -4548,7 +4560,8 @@ window.JINAN_PAPERS.push({
               "from ... to ... 从……到……",
               "by oneself 独自；亲自"
             ]
-          }
+          },
+          "stemZh": "为了让学习更有趣，她还亲自为______ 4 到 11 岁的孩子写了一些书。"
         },
         {
           "id": "72",
@@ -4567,7 +4580,8 @@ window.JINAN_PAPERS.push({
               "lovely adj. 可爱的；美好的",
               "friendship n. 友谊"
             ]
-          }
+          },
+          "stemZh": "它讲述了一个关于两个小男孩之间友谊的______ (love) 故事。"
         },
         {
           "id": "73",
@@ -4586,7 +4600,8 @@ window.JINAN_PAPERS.push({
               "usually adv. 通常",
               "at the end of 在……的末尾"
             ]
-          }
+          },
+          "stemZh": "为了帮助孩子们记住读过的内容，她______ (usual) 会在书的末尾加上一些阅读小贴士。"
         },
         {
           "id": "74",
@@ -4606,7 +4621,8 @@ window.JINAN_PAPERS.push({
               "make one's dream(s) come true 让某人的梦想成真",
               "the key to ……的关键"
             ]
-          }
+          },
+          "stemZh": "“阅读是让他们实现______ (dream) 的钥匙，”Goines 夫人说。"
         },
         {
           "id": "75",
@@ -4625,7 +4641,8 @@ window.JINAN_PAPERS.push({
               "stay right beside 一直守在……身边",
               "cheer sb. on 为某人加油"
             ]
-          }
+          },
+          "stemZh": "“我可以一直______ (stay) 在孩子们身边，为他们前进的每一步加油鼓劲。”"
         }
       ],
       "handout": {
@@ -5211,7 +5228,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第二段：用 Second 衔接，正反两面写透健康饮食",
-            "detail": "本段用 Second, I keep healthy eating habits. 领起，换用动词 keep 避免与上段 have 重复。正面写按时吃早饭（have breakfast on time every day）以及多吃新鲜蔬果和适量肉类（fresh vegetables, fruit and some meat）；反面用 instead of 和 hardly ever 写出克制：喝水代替甜饮料，几乎不吃垃圾食品。",
+            "detail": "本段用 Second, I keep healthy eating habits. 领起，换用动词 keep 避免与上段 have 重复。正面写按时吃早饭（have breakfast on time every day）以及多吃新鲜蔬果、吃一些肉（fresh vegetables, fruit and some meat）；反面用 instead of 和 hardly ever 写出克制：喝水代替甜饮料，几乎不吃垃圾食品。",
             "write": [
               "Second, I keep healthy eating habits.",
               "I have breakfast on time every day. For meals, I eat lots of fresh vegetables, fruit and some meat.",
@@ -5445,7 +5462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For meals, I eat lots of fresh vegetables, fruit and some meat.",
-          "zh": "正餐时，我吃大量新鲜蔬菜、水果和适量肉类。",
+          "zh": "正餐时，我吃大量新鲜蔬菜、水果和一些肉。",
           "words": []
         },
         {
@@ -5496,7 +5513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Let's exercise more, eat well and always put health first!",
-          "zh": "让我们多运动、吃健康餐，永远把健康放在第一位！",
+          "zh": "让我们多运动、吃得健康，永远把健康放在第一位！",
           "words": [
             {
               "w": "put health first",
