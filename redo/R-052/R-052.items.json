@@ -1,0 +1,150 @@
+{
+ "id": "R-052",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "mutton",
+   "pos": "",
+   "key": "mutton",
+   "text": "mutton.",
+   "ps": "mˈʌtᵊn .",
+   "file": "audio/w/mutton.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coating",
+   "pos": "n.",
+   "key": "coating",
+   "text": "coating.",
+   "ps": "kˈOtɪŋ .",
+   "file": "audio/w/coating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the",
+   "pos": "",
+   "key": "the",
+   "text": "the.",
+   "ps": "ðˈʌ .",
+   "file": "audio/w/the.opus"
+  },
+  {
+   "kind": "w",
+   "w": "led",
+   "pos": "v.",
+   "key": "led",
+   "text": "led.",
+   "ps": "lˈɛd .",
+   "file": "audio/w/led.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please come to Jinan Zoo!",
+   "key": "8bcba24f",
+   "text": "Please come to Jinan Zoo!",
+   "file": "audio/s/R-052/8bcba24f.opus",
+   "ps": "plˈiz kˈʌm tə ʤˌinˈɑn zˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Check in.",
+   "key": "82458e90",
+   "text": "Check in.",
+   "file": "audio/s/R-052/82458e90.opus",
+   "ps": "ʧˈɛk ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · The Bicycle Man",
+   "key": "96ab8947",
+   "text": "Cloze. The Bicycle Man.",
+   "file": "audio/s/R-052/96ab8947.opus",
+   "ps": "klˈOz . ðə bˈIsəkəl mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The computer processing these photos is very old.",
+   "key": "b1a6b629",
+   "text": "The computer processing these photos is very old.",
+   "file": "audio/s/R-052/b1a6b629.opus",
+   "ps": "ðə kəmpjˈuTəɹ pɹˈɑsɛsɪŋ ðiz fˈOTˌOz ɪz vˈɛɹi ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Eco-Friendly Student Water Bottle",
+   "key": "c29d2a82",
+   "text": "Passage A. Eco-Friendly Student Water Bottle.",
+   "file": "audio/s/R-052/c29d2a82.opus",
+   "ps": "pˈæsɪʤ ˈA ˌikOfɹˈɛndli stˈudᵊnt wˈɔTəɹ bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She looked at the old photos with sadness in her eyes.",
+   "key": "ef5fdb8c",
+   "text": "She looked at the old photos with sadness in her eyes.",
+   "file": "audio/s/R-052/ef5fdb8c.opus",
+   "ps": "ʃˌi lˈʊkt æt ði ˈOld fˈOTˌOz wɪð sˈædnəs ɪn hɜɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A few months later, our school held a photo competition.",
+   "key": "8f866812",
+   "text": "A few months later, our school held a photo competition.",
+   "file": "audio/s/R-052/8f866812.opus",
+   "ps": "ɐ fjˈu mˈʌnθs lˈATəɹ , ˌWəɹ skˈul hˈɛld ɐ fˈOTˌO kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you want the photos, we can send them to you by email.",
+   "key": "002bdf3c",
+   "text": "If you want the photos, we can send them to you by email.",
+   "file": "audio/s/R-052/002bdf3c.opus",
+   "ps": "ˌɪf ju wˈɑnt ðə fˈOTˌOz , wi kæn sˈɛnd ðˌɛm tə ju bI ˈimˌAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · School Notice Board",
+   "key": "87423bc3",
+   "text": "Passage A. School Notice Board.",
+   "file": "audio/s/R-052/87423bc3.opus",
+   "ps": "pˈæsɪʤ ˈA skˈul nˈOTəs bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "L: Great. I want a green pencil box and this blue schoolbag.",
+   "key": "11b5e744",
+   "text": "L: Great. I want a green pencil box and this blue schoolbag.",
+   "file": "audio/s/R-052/11b5e744.opus",
+   "ps": "ˈɛl : ɡɹˈAt . ˌI wˈɑnt ɐ ɡɹˈin pˈɛnsᵊl bˈɑks ænd ðɪs blˈu skˈulbæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You signed me up for swimming lessons without asking me?\"",
+   "key": "7ca32f4e",
+   "text": "You signed me up for swimming lessons without asking me?\"",
+   "file": "audio/s/R-052/7ca32f4e.opus",
+   "ps": "jˌu sˈInd mˌi ˌʌp fɔɹ swˈɪmɪŋ lˈɛsənz wɪðˈWt ˈæskɪŋ mˌi ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.",
+   "key": "ff528560",
+   "text": "Many people asked the blogger's father for the link to buy it, and it has become such a matchless object.",
+   "file": "audio/s/R-052/ff528560.opus",
+   "ps": "mˈɛni pˈipᵊl ˈæskt ðə blˈɑɡəɹz fˈɑðəɹ fɔɹ ðə lˈɪŋk tə bˈI ɪt , ænd ɪt hæz bəkˈʌm sˈʌʧ ɐ mˈæʧləs ˈɑbʤəkt ."
+  }
+ ]
+}
