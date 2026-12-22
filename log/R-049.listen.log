@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1353.44it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 15010.63it/s]
+R-049: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-049: clips 16 first 10 other seed 2 left 2
+LEFT w messy | messy. | Next word. Messy / Next word, messy. | m a s iː | [('mˈɛsi', 1, 'ɛ', 'a', -5.9)] 0.0 []
+LEFT s e377acbe | Mrs Goines says. | Mrs. Goins says. | m ɪ s ɪ z ɡ oɪ n s ɛ z | [('ɡˈYnz', 3, 'z', '-', -8.8)] 0.0 []

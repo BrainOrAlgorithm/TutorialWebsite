@@ -1,0 +1,153 @@
+{
+ "id": "R-049",
+ "unknown": [
+  "Alvin=ˈælvɪn",
+  "Annie=ˈæni"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "messy",
+   "pos": "",
+   "key": "messy",
+   "text": "messy.",
+   "ps": "mˈɛsi .",
+   "file": "audio/w/messy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people’s home",
+   "pos": "",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people’s home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same ... as",
+   "pos": "phr.",
+   "key": "the-same-as~450e5d6c",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~450e5d6c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it be hard for sb to do sth",
+   "pos": "phr.",
+   "key": "it-be-hard-for-sb-to-do-sth",
+   "text": "it be hard for somebody to do something.",
+   "ps": "ɪt bi hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-be-hard-for-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mrs Goines says.",
+   "key": "e377acbe",
+   "text": "Mrs Goines says.",
+   "file": "audio/s/R-049/e377acbe.opus",
+   "ps": "mˈɪsɪz ɡˈYnz sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Practice every day, and you will improve your drawing.",
+   "key": "fec8d5d2",
+   "text": "Practice every day, and you will improve your drawing.",
+   "file": "audio/s/R-049/fec8d5d2.opus",
+   "ps": "pɹˈæktəs ˈɛvəɹi dˈA , ænd ju wɪl ɪmpɹˈuv jʊɹ dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• Yes, some of them are useful. We should make ourselves better. — 92.9%",
+   "key": "5138ff49",
+   "text": "Yes, some of them are useful. We should make ourselves better. 92.9%.",
+   "file": "audio/s/R-049/5138ff49.opus",
+   "ps": "jˈɛs , sˌʌm ʌv ðˌɛm ɑɹ jˈusfᵊl . wˌi ʃˌʊd mˌAk Wɹsˈɛlvz bˈɛTəɹ . nˈInti tˈu pYnt nˈIn pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He pressed the button and waited for the lift.",
+   "key": "c94952ed",
+   "text": "He pressed the button and waited for the lift.",
+   "file": "audio/s/R-049/c94952ed.opus",
+   "ps": "hˌi pɹˈɛst ðə bˈʌtᵊn ænd wˈATᵻd fɔɹ ðə lˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are two nice photos of my family.",
+   "key": "d9f7ef82",
+   "text": "Here are two nice photos of my family.",
+   "file": "audio/s/R-049/d9f7ef82.opus",
+   "ps": "hˈɪɹ ɑɹ tˈu nˈIs fˈOTˌOz ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are not allowed to take photos.",
+   "key": "9f4354e9",
+   "text": "They are not allowed to take photos.",
+   "file": "audio/s/R-049/9f4354e9.opus",
+   "ps": "ðˌA ɑɹ nˌɑt əlˈWd tə tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Annie: I'm OK, thank you. Is this a photo of your family?",
+   "key": "6c066b06",
+   "text": "Annie: I'm OK, thank you. Is this a photo of your family?",
+   "file": "audio/s/R-049/6c066b06.opus",
+   "ps": "ˈæni : ˌIm ˌOkˈA , θˈæŋk ju . ˌɪz ðɪs ɐ fˈOTˌO ʌv jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please help me hang up the photo?",
+   "key": "9d4a3699",
+   "text": "Could you please help me hang up the photo?",
+   "file": "audio/s/R-049/9d4a3699.opus",
+   "ps": "kˌʊd ju plˈiz hˈɛlp mˌi hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B · The Lost and Found Box",
+   "key": "f03ff0cf",
+   "text": "B. The Lost and Found Box.",
+   "file": "audio/s/R-049/f03ff0cf.opus",
+   "ps": "bˈi ðə lˈɔst ænd fˈWnd bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For more information, call school office at 023-9266-1192.",
+   "key": "81286545",
+   "text": "For more information, call school office at zero two three, nine two six six, one one nine two.",
+   "file": "audio/s/R-049/81286545.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl skˈul ˈɔfəs æt zˈɪɹO tˈu θɹˈi , nˈIn tˈu sˈɪks sˈɪks , wˈʌn wˈʌn nˈIn tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second.",
+   "key": "c7d7b19a",
+   "text": "Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Junior nearly got lost on the second.",
+   "file": "audio/s/R-049/c7d7b19a.opus",
+   "ps": "ðˌɛɹ fˈɜɹst tˈu dˈIvz fˈAld : ˈælvɪn hæd bˈæTəɹi tɹˈʌbᵊl ˌɔn ðə fˈɜɹst tɹˈɪp , ænd ʤˈAsᵊn ʤˈunjəɹ nˈɪɹli ɡɑt lˈɔst ˌɔn ðə sˈɛkənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• Don't have plastic straws (吸管) in drinks.",
+   "key": "ef6a2ddf",
+   "text": "Don't have plastic straws in drinks.",
+   "file": "audio/s/R-049/ef6a2ddf.opus",
+   "ps": "dˈOnt hæv plˈæstɪk stɹˈɔz ɪn dɹˈɪŋks ."
+  }
+ ]
+}
