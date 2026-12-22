@@ -1,0 +1,9 @@
+jn-9-eng-b-lixia-mock2-apr2026: 229 clips, 225 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN jn-9-eng-b-lixia-mock2-apr2026: clips 229 first 225 other seed 0 left 4
+LEFT s 69e585ac | Warning (If it cannot work well): Don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline: four zero zero, eight eight zero, five six seven eight. | Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Call the Service Hotline 400-880-5678. / Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline, 400-880-5678. | 0.131 []
+LEFT s cabc7876 | Jarrod Kyte from Steppes Travel mentioned that there has been a growing rise in need for Namibia. | Jared Kite from Steps Travel mentioned that there has been a growing rise in need for Namibia. / Jared Kite from Steps Travel mentioned that there has been a growing rise in need for Namibia. | 0.031 []
+LEFT s a1a64e2a | The NamibRand Nature Reserve, a Dark Sky Reserve, offers clear views of the Milky Way. | The NAMA brand nature reserve, a dark sky reserve, offers clear views of the Milky Way. / The Nama Brand Nature Reserve, a dark sky reserve, offers clear views of the Milky Way. | 0.033 []
+LEFT s 88064eca | Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous. | Kitty him? I'm not very good at speaking in front of people. That makes me nervous. / Kitty, hum, I'm not very good at speaking in front of people. That makes me nervous. | 0.018 []
