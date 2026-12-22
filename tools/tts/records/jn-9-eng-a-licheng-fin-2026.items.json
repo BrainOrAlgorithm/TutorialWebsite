@@ -100,10 +100,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -145,10 +145,10 @@
    "kind": "w",
    "w": "8-year-old",
    "pos": "adj.",
-   "key": "8-year-old",
+   "key": "8-year-old~6a1ab8e7",
    "text": "8-year-old.",
    "ps": "ˈAt jˈɪɹ ˈOld .",
-   "file": "audio/w/8-year-old.mp3"
+   "file": "audio/w/8-year-old~6a1ab8e7.mp3"
   },
   {
    "kind": "w",
@@ -478,10 +478,10 @@
    "kind": "w",
    "w": "not ... anymore",
    "pos": "",
-   "key": "not-anymore",
+   "key": "not-anymore~c2be15bf",
    "text": "not something anymore.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ˌɛnimˈɔɹ .",
-   "file": "audio/w/not-anymore.mp3"
+   "file": "audio/w/not-anymore~c2be15bf.mp3"
   },
   {
    "kind": "w",
@@ -712,10 +712,10 @@
    "kind": "w",
    "w": "Children's Palace",
    "pos": "n.",
-   "key": "children-s-palace",
+   "key": "children-s-palace~c8f4a50c",
    "text": "Children's Palace.",
    "ps": "ʧˈɪldɹᵊnz pˈæləs .",
-   "file": "audio/w/children-s-palace.mp3"
+   "file": "audio/w/children-s-palace~c8f4a50c.mp3"
   },
   {
    "kind": "w",
@@ -919,10 +919,10 @@
    "kind": "w",
    "w": "e-mail",
    "pos": "v.",
-   "key": "e-mail",
+   "key": "e-mail~98043910",
    "text": "e-mail.",
    "ps": "ˈimˌAl .",
-   "file": "audio/w/e-mail.mp3"
+   "file": "audio/w/e-mail~98043910.mp3"
   },
   {
    "kind": "w",
@@ -946,10 +946,10 @@
    "kind": "w",
    "w": "aged ……",
    "pos": "",
-   "key": "aged",
+   "key": "aged~7b16b150",
    "text": "aged.",
    "ps": "ˈAʤd .",
-   "file": "audio/w/aged.mp3"
+   "file": "audio/w/aged~7b16b150.mp3"
   },
   {
    "kind": "w",
@@ -973,10 +973,10 @@
    "kind": "w",
    "w": "Children's Palace",
    "pos": "",
-   "key": "children-s-palace",
+   "key": "children-s-palace~c8f4a50c",
    "text": "Children's Palace.",
    "ps": "ʧˈɪldɹᵊnz pˈæləs .",
-   "file": "audio/w/children-s-palace.mp3"
+   "file": "audio/w/children-s-palace~c8f4a50c.mp3"
   },
   {
    "kind": "w",
@@ -1207,10 +1207,10 @@
    "kind": "w",
    "w": "Hangzhou-based",
    "pos": "adj.",
-   "key": "hangzhou-based",
+   "key": "hangzhou-based~c2a5d379",
    "text": "Hangzhou-based.",
    "ps": "hæŋʤˈObˌAst .",
-   "file": "audio/w/hangzhou-based.mp3"
+   "file": "audio/w/hangzhou-based~c2a5d379.mp3"
   },
   {
    "kind": "w",
@@ -1243,10 +1243,10 @@
    "kind": "w",
    "w": "four-legged",
    "pos": "adj.",
-   "key": "four-legged",
+   "key": "four-legged~b719d4a0",
    "text": "four-legged.",
    "ps": "fˌɔɹlˈɛɡɪd .",
-   "file": "audio/w/four-legged.mp3"
+   "file": "audio/w/four-legged~b719d4a0.mp3"
   },
   {
    "kind": "w",
@@ -1434,7 +1434,7 @@
    "pos": "phr.",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
@@ -1686,7 +1686,7 @@
    "pos": "",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
@@ -1729,10 +1729,10 @@
    "kind": "w",
    "w": "It's time for sth",
    "pos": "phr.",
-   "key": "it-s-time-for-sth",
+   "key": "it-s-time-for-sth~bd539075",
    "text": "It's time for something.",
    "ps": "ˌɪts tˈIm fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-time-for-sth.mp3"
+   "file": "audio/w/it-s-time-for-sth~bd539075.mp3"
   },
   {
    "kind": "w",
@@ -1882,10 +1882,10 @@
    "kind": "w",
    "w": "fill ... with ...",
    "pos": "phr.",
-   "key": "fill-with",
+   "key": "fill-with~0c5a02c0",
    "text": "fill something with something.",
    "ps": "fˈɪl sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/fill-with.mp3"
+   "file": "audio/w/fill-with~0c5a02c0.mp3"
   },
   {
    "kind": "w",
@@ -1954,19 +1954,19 @@
    "kind": "w",
    "w": "grown-up",
    "pos": "n.",
-   "key": "grown-up",
+   "key": "grown-up~63874816",
    "text": "grown-up.",
    "ps": "ɡɹˈOnˌʌp .",
-   "file": "audio/w/grown-up.mp3"
+   "file": "audio/w/grown-up~63874816.mp3"
   },
   {
    "kind": "w",
    "w": "put one's heart into",
    "pos": "phr.",
-   "key": "put-one-s-heart-into",
+   "key": "put-one-s-heart-into~0b14449a",
    "text": "put one's heart into.",
    "ps": "pˌʊt wˈʌnz hˈɑɹt ˈɪntu .",
-   "file": "audio/w/put-one-s-heart-into.mp3"
+   "file": "audio/w/put-one-s-heart-into~0b14449a.mp3"
   },
   {
    "kind": "w",
@@ -2584,10 +2584,10 @@
    "kind": "w",
    "w": "take ... away",
    "pos": "phr.",
-   "key": "take-away",
+   "key": "take-away~efbbeb7a",
    "text": "take something away.",
    "ps": "tˈAk sˈʌmθˌɪŋ əwˈA .",
-   "file": "audio/w/take-away.mp3"
+   "file": "audio/w/take-away~efbbeb7a.mp3"
   },
   {
    "kind": "w",
@@ -2701,10 +2701,10 @@
    "kind": "w",
    "w": "5-minute",
    "pos": "adj.",
-   "key": "5-minute",
+   "key": "5-minute~94a771c7",
    "text": "5-minute.",
    "ps": "fˈIv mˈɪnət .",
-   "file": "audio/w/5-minute.mp3"
+   "file": "audio/w/5-minute~94a771c7.mp3"
   },
   {
    "kind": "w",
@@ -2854,10 +2854,10 @@
    "kind": "w",
    "w": "prepare ... for ...",
    "pos": "phr.",
-   "key": "prepare-for",
+   "key": "prepare-for~8fde5fab",
    "text": "prepare something for something.",
    "ps": "pɹipˈɛɹ sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/prepare-for.mp3"
+   "file": "audio/w/prepare-for~8fde5fab.mp3"
   },
   {
    "kind": "w",
@@ -3034,19 +3034,19 @@
    "kind": "w",
    "w": "Long time no see.",
    "pos": "phr.",
-   "key": "long-time-no-see",
+   "key": "long-time-no-see~e53f3d82",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see.mp3"
+   "file": "audio/w/long-time-no-see~e53f3d82.mp3"
   },
   {
    "kind": "w",
    "w": "How is it going?",
    "pos": "phr.",
-   "key": "how-is-it-going",
+   "key": "how-is-it-going~a762b3eb",
    "text": "How is it going?",
    "ps": "hˌW ɪz ɪt ɡˈOɪŋ ?",
-   "file": "audio/w/how-is-it-going.mp3"
+   "file": "audio/w/how-is-it-going~a762b3eb.mp3"
   },
   {
    "kind": "w",
@@ -3160,19 +3160,19 @@
    "kind": "w",
    "w": "Would you like to do sth?",
    "pos": "phr.",
-   "key": "would-you-like-to-do-sth",
+   "key": "would-you-like-to-do-sth~950688e0",
    "text": "Would you like to do something?",
    "ps": "wˌʊd ju lˈIk tə dˈu sˈʌmθˌɪŋ ?",
-   "file": "audio/w/would-you-like-to-do-sth.mp3"
+   "file": "audio/w/would-you-like-to-do-sth~950688e0.mp3"
   },
   {
    "kind": "w",
    "w": "I'd like to.",
    "pos": "phr.",
-   "key": "i-d-like-to",
+   "key": "i-d-like-to~6017795b",
    "text": "I'd like to.",
    "ps": "ˌId lˈIk tu .",
-   "file": "audio/w/i-d-like-to.mp3"
+   "file": "audio/w/i-d-like-to~6017795b.mp3"
   },
   {
    "kind": "w",
@@ -3196,19 +3196,19 @@
    "kind": "w",
    "w": "Long time no see",
    "pos": "",
-   "key": "long-time-no-see",
+   "key": "long-time-no-see~fed8c598",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see.mp3"
+   "file": "audio/w/long-time-no-see~fed8c598.mp3"
   },
   {
    "kind": "w",
    "w": "How is it going?",
    "pos": "",
-   "key": "how-is-it-going",
+   "key": "how-is-it-going~a762b3eb",
    "text": "How is it going?",
    "ps": "hˌW ɪz ɪt ɡˈOɪŋ ?",
-   "file": "audio/w/how-is-it-going.mp3"
+   "file": "audio/w/how-is-it-going~a762b3eb.mp3"
   },
   {
    "kind": "w",
@@ -3295,10 +3295,10 @@
    "kind": "w",
    "w": "Would you like to ...?",
    "pos": "",
-   "key": "would-you-like-to",
+   "key": "would-you-like-to~92c21af0",
    "text": "Would you like to?",
    "ps": "wˌʊd ju lˈIk tu ?",
-   "file": "audio/w/would-you-like-to.mp3"
+   "file": "audio/w/would-you-like-to~92c21af0.mp3"
   },
   {
    "kind": "w",
@@ -3934,10 +3934,10 @@
    "kind": "w",
    "w": "make sb + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~95715af6",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~95715af6.mp3"
   },
   {
    "kind": "w",
@@ -3972,7 +3972,7 @@
    "pos": "phr.",
    "key": "used-to-do-sth",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/used-to-do-sth.mp3"
   },
   {
@@ -4042,10 +4042,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -4179,7 +4179,7 @@
    "pos": "",
    "key": "used-to",
    "text": "used to.",
-   "ps": "jˈuzd tu .",
+   "ps": "jˈust tu .",
    "file": "audio/w/used-to.mp3"
   },
   {
@@ -4222,10 +4222,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -4348,10 +4348,10 @@
    "kind": "w",
    "w": "take one's place",
    "pos": "",
-   "key": "take-one-s-place",
+   "key": "take-one-s-place~c7df3bcf",
    "text": "take one's place.",
    "ps": "tˈAk wˈʌnz plˈAs .",
-   "file": "audio/w/take-one-s-place.mp3"
+   "file": "audio/w/take-one-s-place~c7df3bcf.mp3"
   },
   {
    "kind": "w",
@@ -4411,10 +4411,10 @@
    "kind": "w",
    "w": "to-do list",
    "pos": "n.",
-   "key": "to-do-list",
+   "key": "to-do-list~faf8041e",
    "text": "to-do list.",
    "ps": "tədˈu lˈɪst .",
-   "file": "audio/w/to-do-list.mp3"
+   "file": "audio/w/to-do-list~faf8041e.mp3"
   },
   {
    "kind": "w",
@@ -4546,10 +4546,10 @@
    "kind": "w",
    "w": "to-do list",
    "pos": "",
-   "key": "to-do-list",
+   "key": "to-do-list~faf8041e",
    "text": "to-do list.",
    "ps": "tədˈu lˈɪst .",
-   "file": "audio/w/to-do-list.mp3"
+   "file": "audio/w/to-do-list~faf8041e.mp3"
   },
   {
    "kind": "w",
@@ -4663,19 +4663,19 @@
    "kind": "w",
    "w": "be good at doing sth.",
    "pos": "phr.",
-   "key": "be-good-at-doing-sth",
+   "key": "be-good-at-doing-sth~6d3993b2",
    "text": "be good at doing something.",
    "ps": "bi ɡˈʊd æt dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-good-at-doing-sth.mp3"
+   "file": "audio/w/be-good-at-doing-sth~6d3993b2.mp3"
   },
   {
    "kind": "w",
    "w": "not only … but also …",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~8254eaea",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~8254eaea.mp3"
   },
   {
    "kind": "s",
@@ -5017,7 +5017,7 @@
    "key": "8f0081ff",
    "text": "After three days of testing, the robot dog was able to get used to over 80 percent of the road conditions in the scenic area.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/8f0081ff.mp3",
-   "ps": "ˈæftəɹ θɹˈi dˈAz ʌv tˈɛstɪŋ , ðə ɹˈObˌɑt dˈɔɡ wʌz ˈAbᵊl tə ɡɛt jˈuzd tʊ ˈOvəɹ ˈATi pəɹsˈɛnt ʌv ðə ɹˈOd kəndˈɪʃənz ɪn ðə sˈinɪk ˈɛɹiə ."
+   "ps": "ˈæftəɹ θɹˈi dˈAz ʌv tˈɛstɪŋ , ðə ɹˈObˌɑt dˈɔɡ wʌz ˈAbᵊl tə ɡɛt jˈust tʊ ˈOvəɹ ˈATi pəɹsˈɛnt ʌv ðə ɹˈOd kəndˈɪʃənz ɪn ðə sˈinɪk ˈɛɹiə ."
   },
   {
    "kind": "s",
@@ -5035,7 +5035,7 @@
    "key": "75990ee3",
    "text": "\"We are still in the testing stage, and we will further improve the design to start the next round of testing as soon as possible,\" Jin said.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/75990ee3.mp3",
-   "ps": "“ wˌi ɑɹ stˈɪl ɪn ðə tˈɛstɪŋ stˈAʤ , ænd wi wɪl fˈɜɹðəɹ ɪmpɹˈuv ðə dəzˈIn tə stˈɑɹt ðə nˈɛkst ɹˈWnd ʌv tˈɛstɪŋ æz sˈun æz pˈɑsəbᵊl , ” ʤˈɪn sˈɛd ."
+   "ps": "“ wˌi ɑɹ stˈɪl ɪn ðə tˈɛstɪŋ stˈAʤ , ænd wi wɪl fˈɜɹðəɹ ɪmpɹˈuv ðə dəzˈIn tə stˈɑɹt ðə nˈɛkst ɹˈWnd ʌv tˈɛstɪŋ æz sˈun æz pˈɑsəbᵊl , ” ʤˈin sˈɛd ."
   },
   {
    "kind": "s",
@@ -5584,7 +5584,7 @@
    "key": "d1cb1c5d",
    "text": "A: Hi, Maria! Long time no see. How is it going?",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/d1cb1c5d.mp3",
-   "ps": "ˈA : hˈI , mˈɑɹiə ! lˈɔŋ tˈIm nˈO sˈi . hˌW ɪz ɪt ɡˈOɪŋ ?"
+   "ps": "ˈA : hˈI , məɹˈiə ! lˈɔŋ tˈIm nˈO sˈi . hˌW ɪz ɪt ɡˈOɪŋ ?"
   },
   {
    "kind": "s",

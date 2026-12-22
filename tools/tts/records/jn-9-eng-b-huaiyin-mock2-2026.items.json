@@ -2,7 +2,6 @@
  "id": "jn-9-eng-b-huaiyin-mock2-2026",
  "unknown": [
   "Annecy=ˈænəsi",
-  "Bethune=bˈɛθjun",
   "Costain=kˈɔstAn",
   "Davy=dˈAvi",
   "Harriet=hˈæɹiət"
@@ -66,19 +65,19 @@
    "kind": "w",
    "w": "old people's home",
    "pos": "",
-   "key": "old-people-s-home",
+   "key": "old-people-s-home~a008605a",
    "text": "old people's home.",
    "ps": "ˈOld pˈipᵊlz hˈOm .",
-   "file": "audio/w/old-people-s-home.mp3"
+   "file": "audio/w/old-people-s-home~a008605a.mp3"
   },
   {
    "kind": "w",
    "w": "teach sb. to do sth.",
    "pos": "",
-   "key": "teach-sb-to-do-sth",
+   "key": "teach-sb-to-do-sth~2fb56dde",
    "text": "teach somebody to do something.",
    "ps": "tˈiʧ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/teach-sb-to-do-sth.mp3"
+   "file": "audio/w/teach-sb-to-do-sth~2fb56dde.mp3"
   },
   {
    "kind": "w",
@@ -111,10 +110,10 @@
    "kind": "w",
    "w": "something wrong with ……",
    "pos": "",
-   "key": "something-wrong-with",
+   "key": "something-wrong-with~b507400e",
    "text": "something wrong with.",
    "ps": "sˈʌmθˌɪŋ ɹˈɔŋ wɪð .",
-   "file": "audio/w/something-wrong-with.mp3"
+   "file": "audio/w/something-wrong-with~b507400e.mp3"
   },
   {
    "kind": "w",
@@ -219,19 +218,19 @@
    "kind": "w",
    "w": "AM",
    "pos": "adv.",
-   "key": "am",
+   "key": "am~1fd50d13",
    "text": "AM.",
    "ps": "ˌAˈɛm .",
-   "file": "audio/w/am.mp3"
+   "file": "audio/w/am~1fd50d13.mp3"
   },
   {
    "kind": "w",
    "w": "PM",
    "pos": "adv.",
-   "key": "pm",
+   "key": "pm~23fff466",
    "text": "PM.",
    "ps": "pˌiˈɛm .",
-   "file": "audio/w/pm.mp3"
+   "file": "audio/w/pm~23fff466.mp3"
   },
   {
    "kind": "w",
@@ -255,10 +254,10 @@
    "kind": "w",
    "w": "check-up",
    "pos": "n.",
-   "key": "check-up",
+   "key": "check-up~59bf2753",
    "text": "check-up.",
    "ps": "ʧˈɛkˌʌp .",
-   "file": "audio/w/check-up.mp3"
+   "file": "audio/w/check-up~59bf2753.mp3"
   },
   {
    "kind": "w",
@@ -282,10 +281,10 @@
    "kind": "w",
    "w": "eco-friendly",
    "pos": "adj.",
-   "key": "eco-friendly",
+   "key": "eco-friendly~414bd216",
    "text": "eco-friendly.",
    "ps": "ˈikO — fɹˈɛndli .",
-   "file": "audio/w/eco-friendly.mp3"
+   "file": "audio/w/eco-friendly~414bd216.mp3"
   },
   {
    "kind": "w",
@@ -426,10 +425,10 @@
    "kind": "w",
    "w": "check-up",
    "pos": "",
-   "key": "check-up",
+   "key": "check-up~59bf2753",
    "text": "check-up.",
    "ps": "ʧˈɛkˌʌp .",
-   "file": "audio/w/check-up.mp3"
+   "file": "audio/w/check-up~59bf2753.mp3"
   },
   {
    "kind": "w",
@@ -453,10 +452,10 @@
    "kind": "w",
    "w": "eco-friendly",
    "pos": "",
-   "key": "eco-friendly",
+   "key": "eco-friendly~414bd216",
    "text": "eco-friendly.",
    "ps": "ˈikO — fɹˈɛndli .",
-   "file": "audio/w/eco-friendly.mp3"
+   "file": "audio/w/eco-friendly~414bd216.mp3"
   },
   {
    "kind": "w",
@@ -588,10 +587,10 @@
    "kind": "w",
    "w": "refuse",
    "pos": "v.",
-   "key": "refuse_v",
+   "key": "refuse",
    "text": "refuse.",
    "ps": "ɹəfjˈuz .",
-   "file": "audio/w/refuse_v.mp3"
+   "file": "audio/w/refuse.mp3"
   },
   {
    "kind": "w",
@@ -714,10 +713,10 @@
    "kind": "w",
    "w": "put ... on credit",
    "pos": "phr.",
-   "key": "put-on-credit",
+   "key": "put-on-credit~8a23e86a",
    "text": "put something on credit.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˌɔn kɹˈɛdət .",
-   "file": "audio/w/put-on-credit.mp3"
+   "file": "audio/w/put-on-credit~8a23e86a.mp3"
   },
   {
    "kind": "w",
@@ -903,10 +902,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -1416,10 +1415,10 @@
    "kind": "w",
    "w": "make one's way through",
    "pos": "phr.",
-   "key": "make-one-s-way-through",
+   "key": "make-one-s-way-through~ae5e26c7",
    "text": "make one's way through.",
    "ps": "mˌAk wˈʌnz wˈA θɹˈu .",
-   "file": "audio/w/make-one-s-way-through.mp3"
+   "file": "audio/w/make-one-s-way-through~ae5e26c7.mp3"
   },
   {
    "kind": "w",
@@ -1479,10 +1478,10 @@
    "kind": "w",
    "w": "mid-point",
    "pos": "n.",
-   "key": "mid-point",
+   "key": "mid-point~272a85ce",
    "text": "mid-point.",
    "ps": "mˌɪdpˈYnt .",
-   "file": "audio/w/mid-point.mp3"
+   "file": "audio/w/mid-point~272a85ce.mp3"
   },
   {
    "kind": "w",
@@ -1596,10 +1595,10 @@
    "kind": "w",
    "w": "open one's doors to",
    "pos": "phr.",
-   "key": "open-one-s-doors-to",
+   "key": "open-one-s-doors-to~3a710343",
    "text": "open one's doors to.",
    "ps": "ˈOpᵊn wˈʌnz dˈɔɹz tu .",
-   "file": "audio/w/open-one-s-doors-to.mp3"
+   "file": "audio/w/open-one-s-doors-to~3a710343.mp3"
   },
   {
    "kind": "w",
@@ -1668,10 +1667,10 @@
    "kind": "w",
    "w": "keep ... alive",
    "pos": "phr.",
-   "key": "keep-alive",
+   "key": "keep-alive~ffa444f3",
    "text": "keep something alive.",
    "ps": "kˈip sˈʌmθˌɪŋ əlˈIv .",
-   "file": "audio/w/keep-alive.mp3"
+   "file": "audio/w/keep-alive~ffa444f3.mp3"
   },
   {
    "kind": "w",
@@ -1830,10 +1829,10 @@
    "kind": "w",
    "w": "eat one's fill",
    "pos": "phr.",
-   "key": "eat-one-s-fill",
+   "key": "eat-one-s-fill~071af078",
    "text": "eat one's fill.",
    "ps": "ˈit wˈʌnz fˈɪl .",
-   "file": "audio/w/eat-one-s-fill.mp3"
+   "file": "audio/w/eat-one-s-fill~071af078.mp3"
   },
   {
    "kind": "w",
@@ -1866,10 +1865,10 @@
    "kind": "w",
    "w": "peel ... off",
    "pos": "phr.",
-   "key": "peel-off",
+   "key": "peel-off~57303fc8",
    "text": "peel something off.",
    "ps": "pˈil sˈʌmθˌɪŋ ˈɔf .",
-   "file": "audio/w/peel-off.mp3"
+   "file": "audio/w/peel-off~57303fc8.mp3"
   },
   {
    "kind": "w",
@@ -1902,10 +1901,10 @@
    "kind": "w",
    "w": "reddish-purple",
    "pos": "adj.",
-   "key": "reddish-purple",
+   "key": "reddish-purple~504d2ac5",
    "text": "reddish-purple.",
    "ps": "ɹˌɛdɪʃpˈɜɹpᵊl .",
-   "file": "audio/w/reddish-purple.mp3"
+   "file": "audio/w/reddish-purple~504d2ac5.mp3"
   },
   {
    "kind": "w",
@@ -2145,10 +2144,10 @@
    "kind": "w",
    "w": "CD",
    "pos": "n.",
-   "key": "cd",
+   "key": "cd~7ada1982",
    "text": "CD.",
    "ps": "sˌidˈi .",
-   "file": "audio/w/cd.mp3"
+   "file": "audio/w/cd~7ada1982.mp3"
   },
   {
    "kind": "w",
@@ -2244,10 +2243,10 @@
    "kind": "w",
    "w": "in one's own way",
    "pos": "phr.",
-   "key": "in-one-s-own-way",
+   "key": "in-one-s-own-way~0eed4693",
    "text": "in one's own way.",
    "ps": "ɪn wˈʌnz ˈOn wˈA .",
-   "file": "audio/w/in-one-s-own-way.mp3"
+   "file": "audio/w/in-one-s-own-way~0eed4693.mp3"
   },
   {
    "kind": "w",
@@ -2280,10 +2279,10 @@
    "kind": "w",
    "w": "four-thousandths",
    "pos": "num.",
-   "key": "four-thousandths",
+   "key": "four-thousandths~a4026513",
    "text": "four-thousandths.",
    "ps": "fˌɔɹθˈWzᵊnθs .",
-   "file": "audio/w/four-thousandths.mp3"
+   "file": "audio/w/four-thousandths~a4026513.mp3"
   },
   {
    "kind": "w",
@@ -2361,10 +2360,10 @@
    "kind": "w",
    "w": "eat one's fill",
    "pos": "",
-   "key": "eat-one-s-fill",
+   "key": "eat-one-s-fill~071af078",
    "text": "eat one's fill.",
    "ps": "ˈit wˈʌnz fˈɪl .",
-   "file": "audio/w/eat-one-s-fill.mp3"
+   "file": "audio/w/eat-one-s-fill~071af078.mp3"
   },
   {
    "kind": "w",
@@ -2397,10 +2396,10 @@
    "kind": "w",
    "w": "reddish-purple",
    "pos": "",
-   "key": "reddish-purple",
+   "key": "reddish-purple~504d2ac5",
    "text": "reddish-purple.",
    "ps": "ɹˌɛdɪʃpˈɜɹpᵊl .",
-   "file": "audio/w/reddish-purple.mp3"
+   "file": "audio/w/reddish-purple~504d2ac5.mp3"
   },
   {
    "kind": "w",
@@ -2514,10 +2513,10 @@
    "kind": "w",
    "w": "take ... as an example",
    "pos": "phr.",
-   "key": "take-as-an-example",
+   "key": "take-as-an-example~9bc18cd1",
    "text": "take something as an example.",
    "ps": "tˈAk sˈʌmθˌɪŋ æz ɐn ɪɡzˈæmpəl .",
-   "file": "audio/w/take-as-an-example.mp3"
+   "file": "audio/w/take-as-an-example~9bc18cd1.mp3"
   },
   {
    "kind": "w",
@@ -2622,10 +2621,10 @@
    "kind": "w",
    "w": "set ... apart from",
    "pos": "phr.",
-   "key": "set-apart-from",
+   "key": "set-apart-from~24a96f01",
    "text": "set something apart from something.",
    "ps": "sˈɛt sˈʌmθˌɪŋ əpˈɑɹt fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/set-apart-from.mp3"
+   "file": "audio/w/set-apart-from~24a96f01.mp3"
   },
   {
    "kind": "w",
@@ -3009,10 +3008,10 @@
    "kind": "w",
    "w": "set ... apart from",
    "pos": "",
-   "key": "set-apart-from",
+   "key": "set-apart-from~24a96f01",
    "text": "set something apart from something.",
    "ps": "sˈɛt sˈʌmθˌɪŋ əpˈɑɹt fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/set-apart-from.mp3"
+   "file": "audio/w/set-apart-from~24a96f01.mp3"
   },
   {
    "kind": "w",
@@ -3090,10 +3089,10 @@
    "kind": "w",
    "w": "hold sb. back",
    "pos": "",
-   "key": "hold-sb-back",
+   "key": "hold-sb-back~2e155548",
    "text": "hold somebody back.",
    "ps": "hˈOld sˈʌmbədi bˈæk .",
-   "file": "audio/w/hold-sb-back.mp3"
+   "file": "audio/w/hold-sb-back~2e155548.mp3"
   },
   {
    "kind": "w",
@@ -3180,10 +3179,10 @@
    "kind": "w",
    "w": "Canada",
    "pos": "n.",
-   "key": "canada",
+   "key": "canada~5cf10bfb",
    "text": "Canada.",
    "ps": "kˈænədə .",
-   "file": "audio/w/canada.mp3"
+   "file": "audio/w/canada~5cf10bfb.mp3"
   },
   {
    "kind": "w",
@@ -3315,10 +3314,10 @@
    "kind": "w",
    "w": "I can't agree more.",
    "pos": "",
-   "key": "i-can-t-agree-more",
+   "key": "i-can-t-agree-more~c3147310",
    "text": "I can't agree more.",
    "ps": "ˌI kˈænt əɡɹˈi mˈɔɹ .",
-   "file": "audio/w/i-can-t-agree-more.mp3"
+   "file": "audio/w/i-can-t-agree-more~c3147310.mp3"
   },
   {
    "kind": "w",
@@ -3342,10 +3341,10 @@
    "kind": "w",
    "w": "French",
    "pos": "adj.",
-   "key": "french",
+   "key": "french~7cbd6ca5",
    "text": "French.",
    "ps": "fɹˈɛnʧ .",
-   "file": "audio/w/french.mp3"
+   "file": "audio/w/french~7cbd6ca5.mp3"
   },
   {
    "kind": "w",
@@ -3450,10 +3449,10 @@
    "kind": "w",
    "w": "the Silk Road",
    "pos": "phr.",
-   "key": "the-silk-road",
+   "key": "the-silk-road~af783799",
    "text": "the Silk Road.",
    "ps": "ðə sˈɪlk ɹˈOd .",
-   "file": "audio/w/the-silk-road.mp3"
+   "file": "audio/w/the-silk-road~af783799.mp3"
   },
   {
    "kind": "w",
@@ -3702,10 +3701,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -3729,10 +3728,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -3846,10 +3845,10 @@
    "kind": "w",
    "w": "the Silk Road",
    "pos": "",
-   "key": "the-silk-road",
+   "key": "the-silk-road~af783799",
    "text": "the Silk Road.",
    "ps": "ðə sˈɪlk ɹˈOd .",
-   "file": "audio/w/the-silk-road.mp3"
+   "file": "audio/w/the-silk-road~af783799.mp3"
   },
   {
    "kind": "w",
@@ -3963,10 +3962,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "n.",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -4161,10 +4160,10 @@
    "kind": "w",
    "w": "take one's place",
    "pos": "phr.",
-   "key": "take-one-s-place",
+   "key": "take-one-s-place~c7df3bcf",
    "text": "take one's place.",
    "ps": "tˈAk wˈʌnz plˈAs .",
-   "file": "audio/w/take-one-s-place.mp3"
+   "file": "audio/w/take-one-s-place~c7df3bcf.mp3"
   },
   {
    "kind": "w",
@@ -4206,10 +4205,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -4386,10 +4385,10 @@
    "kind": "w",
    "w": "take one's place",
    "pos": "",
-   "key": "take-one-s-place",
+   "key": "take-one-s-place~c7df3bcf",
    "text": "take one's place.",
    "ps": "tˈAk wˈʌnz plˈAs .",
-   "file": "audio/w/take-one-s-place.mp3"
+   "file": "audio/w/take-one-s-place~c7df3bcf.mp3"
   },
   {
    "kind": "w",
@@ -4404,10 +4403,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -4422,19 +4421,19 @@
    "kind": "w",
    "w": "Children's Day",
    "pos": "",
-   "key": "children-s-day",
+   "key": "children-s-day~1ea6d796",
    "text": "Children's Day.",
    "ps": "ʧˈɪldɹᵊnz dˈA .",
-   "file": "audio/w/children-s-day.mp3"
+   "file": "audio/w/children-s-day~1ea6d796.mp3"
   },
   {
    "kind": "w",
    "w": "on June 1st",
    "pos": "",
-   "key": "on-june-1st",
+   "key": "on-june-1st~24ba9d74",
    "text": "on June 1st.",
    "ps": "ˌɔn ʤˈun fˈɜɹst .",
-   "file": "audio/w/on-june-1st.mp3"
+   "file": "audio/w/on-june-1st~24ba9d74.mp3"
   },
   {
    "kind": "w",
@@ -4494,10 +4493,10 @@
    "kind": "w",
    "w": "How high",
    "pos": "",
-   "key": "how-high",
+   "key": "how-high~6f1d827b",
    "text": "How high.",
    "ps": "hˌW hˈI .",
-   "file": "audio/w/how-high.mp3"
+   "file": "audio/w/how-high~6f1d827b.mp3"
   },
   {
    "kind": "w",
@@ -4539,10 +4538,10 @@
    "kind": "w",
    "w": "pick sb. up",
    "pos": "phr.",
-   "key": "pick-sb-up",
+   "key": "pick-sb-up~f4c0d21a",
    "text": "pick somebody up.",
    "ps": "pˈɪk sˈʌmbədi ˌʌp .",
-   "file": "audio/w/pick-sb-up.mp3"
+   "file": "audio/w/pick-sb-up~f4c0d21a.mp3"
   },
   {
    "kind": "w",
@@ -4566,10 +4565,10 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "phr.",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
@@ -4638,10 +4637,10 @@
    "kind": "w",
    "w": "not just ... but ...",
    "pos": "phr.",
-   "key": "not-just-but",
-   "text": "not just something but.",
-   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-just-but.mp3"
+   "key": "not-just-but~ccea45f3",
+   "text": "not just something but something.",
+   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-just-but~ccea45f3.mp3"
   },
   {
    "kind": "w",
@@ -4665,10 +4664,10 @@
    "kind": "w",
    "w": "make sth. + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
   },
   {
    "kind": "w",
@@ -4683,10 +4682,10 @@
    "kind": "w",
    "w": "pick sb. up",
    "pos": "",
-   "key": "pick-sb-up",
+   "key": "pick-sb-up~f4c0d21a",
    "text": "pick somebody up.",
    "ps": "pˈɪk sˈʌmbədi ˌʌp .",
-   "file": "audio/w/pick-sb-up.mp3"
+   "file": "audio/w/pick-sb-up~f4c0d21a.mp3"
   },
   {
    "kind": "w",
@@ -4710,19 +4709,19 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
    "w": "hold sth. over one's head",
    "pos": "",
-   "key": "hold-sth-over-one-s-head",
+   "key": "hold-sth-over-one-s-head~2e914617",
    "text": "hold something over one's head.",
    "ps": "hˈOld sˈʌmθˌɪŋ ˈOvəɹ wˈʌnz hˈɛd .",
-   "file": "audio/w/hold-sth-over-one-s-head.mp3"
+   "file": "audio/w/hold-sth-over-one-s-head~2e914617.mp3"
   },
   {
    "kind": "w",
@@ -4800,19 +4799,19 @@
    "kind": "w",
    "w": "listen to one's worries",
    "pos": "",
-   "key": "listen-to-one-s-worries",
+   "key": "listen-to-one-s-worries~a8e79ba4",
    "text": "listen to one's worries.",
    "ps": "lˈɪsᵊn tə wˈʌnz wˈɜɹiz .",
-   "file": "audio/w/listen-to-one-s-worries.mp3"
+   "file": "audio/w/listen-to-one-s-worries~a8e79ba4.mp3"
   },
   {
    "kind": "w",
    "w": "not just … but …",
    "pos": "",
-   "key": "not-just-but",
-   "text": "not just something but.",
-   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-just-but.mp3"
+   "key": "not-just-but~99bbe433",
+   "text": "not just something but something.",
+   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-just-but~99bbe433.mp3"
   },
   {
    "kind": "w",
@@ -4827,19 +4826,19 @@
    "kind": "w",
    "w": "hold sth. over one's head",
    "pos": "phr.",
-   "key": "hold-sth-over-one-s-head",
+   "key": "hold-sth-over-one-s-head~2e914617",
    "text": "hold something over one's head.",
    "ps": "hˈOld sˈʌmθˌɪŋ ˈOvəɹ wˈʌnz hˈɛd .",
-   "file": "audio/w/hold-sth-over-one-s-head.mp3"
+   "file": "audio/w/hold-sth-over-one-s-head~2e914617.mp3"
   },
   {
    "kind": "w",
    "w": "dry ↔ wet",
    "pos": "adj.",
-   "key": "dry-wet",
+   "key": "dry-wet~26c8674a",
    "text": "dry, wet.",
    "ps": "dɹˈI , wˈɛt .",
-   "file": "audio/w/dry-wet.mp3"
+   "file": "audio/w/dry-wet~26c8674a.mp3"
   },
   {
    "kind": "w",
@@ -4854,19 +4853,19 @@
    "kind": "w",
    "w": "listen to one's worries",
    "pos": "phr.",
-   "key": "listen-to-one-s-worries",
+   "key": "listen-to-one-s-worries~a8e79ba4",
    "text": "listen to one's worries.",
    "ps": "lˈɪsᵊn tə wˈʌnz wˈɜɹiz .",
-   "file": "audio/w/listen-to-one-s-worries.mp3"
+   "file": "audio/w/listen-to-one-s-worries~a8e79ba4.mp3"
   },
   {
    "kind": "w",
    "w": "not just … but …",
    "pos": "phr.",
-   "key": "not-just-but",
-   "text": "not just something but.",
-   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-just-but.mp3"
+   "key": "not-just-but~99bbe433",
+   "text": "not just something but something.",
+   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-just-but~99bbe433.mp3"
   },
   {
    "kind": "s",
@@ -4884,7 +4883,7 @@
    "key": "fe79802e",
    "text": "This weekend, Daxing Community will hold a special charity fair.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/fe79802e.mp3",
-   "ps": "ðˌɪs wˈikˌɛnd , dˈæksɪŋ kəmjˈunəTi wɪl hˈOld ɐ spˈɛʃᵊl ʧˈɛɹəTi fˈɛɹ ."
+   "ps": "ðˌɪs wˈikˌɛnd , dˌɑʃˈiŋ kəmjˈunəTi wɪl hˈOld ɐ spˈɛʃᵊl ʧˈɛɹəTi fˈɛɹ ."
   },
   {
    "kind": "s",
@@ -4918,9 +4917,9 @@
    "sec": "sec-1-g0",
    "en": "Time: 10:00 AM-3:00 PM",
    "key": "c2668dd2",
-   "text": "Time: ten o'clock AM-three o'clock PM.",
+   "text": "Time: ten a.m. to three p.m.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/c2668dd2.mp3",
-   "ps": "tˈIm : tˈɛn əklˈɑk ˌAˈɛmθɹˌi əklˈɑk pˌiˈɛm ."
+   "ps": "tˈIm : tˈɛn ˌAˈɛm tə θɹˈi pˌiˈɛm"
   },
   {
    "kind": "s",
@@ -5163,7 +5162,7 @@
    "key": "d965a5f7",
    "text": "The Yingge dance, also named \"Dance of the Heroes\", has a history dating back to the Ming Dynasty.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/d965a5f7.mp3",
-   "ps": "ðə ˌiŋɡˈʌ dˈæns , ˈɔlsO nˈAmd “ dˈæns ʌv ðə hˈɪɹOz ” , hæz ɐ hˈɪstəɹi dˈATɪŋ bˈæk tə ðə mˈiŋ dˈInəsti ."
+   "ps": "ðə jˌiŋɡˈʌ dˈæns , ˈɔlsO nˈAmd “ dˈæns ʌv ðə hˈɪɹOz ” , hæz ɐ hˈɪstəɹi dˈATɪŋ bˈæk tə ðə mˈiŋ dˈInəsti ."
   },
   {
    "kind": "s",
@@ -5181,7 +5180,7 @@
    "key": "87c2aaa7",
    "text": "It is quite popular in Guangdong Province in South China and Puning is home to over 100 Yingge teams.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/87c2aaa7.mp3",
-   "ps": "ˌɪt ɪz kwˈIt pˈɑpjələɹ ɪn ɡwɑŋdˈʊŋ pɹˈɑvᵊns ɪn sˈWθ ʧˈInə ænd pˈʌnɪŋ ɪz hˈOm tʊ ˈOvəɹ wˈʌn hˈʌndɹəd ˌiŋɡˈʌ tˈimz ."
+   "ps": "ˌɪt ɪz kwˈIt pˈɑpjələɹ ɪn ɡwɑŋdˈʊŋ pɹˈɑvᵊns ɪn sˈWθ ʧˈInə ænd pˌunˈiŋ ɪz hˈOm tʊ ˈOvəɹ wˈʌn hˈʌndɹəd jˌiŋɡˈʌ tˈimz ."
   },
   {
    "kind": "s",
@@ -5190,7 +5189,7 @@
    "key": "39847512",
    "text": "In 2006, Puning Yingge dance was listed as part of China's national intangible cultural heritage.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/39847512.mp3",
-   "ps": "ɪn tˈu θˈWzᵊnd sˈɪks , pˈʌnɪŋ ˌiŋɡˈʌ dˈæns wʌz lˈɪstᵻd æz pˈɑɹt ʌv ʧˈInəz nˈæʃənᵊl ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ."
+   "ps": "ɪn tˈu θˈWzᵊnd sˈɪks , pˌunˈiŋ jˌiŋɡˈʌ dˈæns wʌz lˈɪstᵻd æz pˈɑɹt ʌv ʧˈInəz nˈæʃənᵊl ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ."
   },
   {
    "kind": "s",
@@ -5199,7 +5198,7 @@
    "key": "d3307e05",
    "text": "The Yingge dance usually gets inspiration from The Water Margin, one of China's Four Great Classical Novels.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/d3307e05.mp3",
-   "ps": "ðə ˌiŋɡˈʌ dˈæns jˈuʒəwəli ɡɛts ˌɪnspəɹˈAʃən fɹʌm ðə wˈɔTəɹ mˈɑɹʤən , wˈʌn ʌv ʧˈInəz fˈɔɹ ɡɹˈAt klˈæsəkᵊl nˈɑvᵊlz ."
+   "ps": "ðə jˌiŋɡˈʌ dˈæns jˈuʒəwəli ɡɛts ˌɪnspəɹˈAʃən fɹʌm ðə wˈɔTəɹ mˈɑɹʤən , wˈʌn ʌv ʧˈInəz fˈɔɹ ɡɹˈAt klˈæsəkᵊl nˈɑvᵊlz ."
   },
   {
    "kind": "s",
@@ -5208,7 +5207,7 @@
    "key": "0b9d9200",
    "text": "During main festivals, the sound of Yingge drums fills cities and villages.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/0b9d9200.mp3",
-   "ps": "dˈʊɹɪŋ mˈAn fˈɛstəvᵊlz , ðə sˈWnd ʌv ˌiŋɡˈʌ dɹˈʌmz fˈɪlz sˈɪTiz ænd vˈɪlɪʤᵻz ."
+   "ps": "dˈʊɹɪŋ mˈAn fˈɛstəvᵊlz , ðə sˈWnd ʌv jˌiŋɡˈʌ dɹˈʌmz fˈɪlz sˈɪTiz ænd vˈɪlɪʤᵻz ."
   },
   {
    "kind": "s",
@@ -5271,7 +5270,7 @@
    "key": "bedd979a",
    "text": "During performances, dancers hold the Yingge sticks at their mid-points, shaking them and forming the shape of number 8.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/bedd979a.mp3",
-   "ps": "dˈʊɹɪŋ pəɹfˈɔɹmənsᵻz , dˈænsəɹz hˈOld ðə ˌiŋɡˈʌ stˈɪks æt ðɛɹ mˌɪdpˈYnts , ʃˈAkɪŋ ðˌɛm ænd fˈɔɹmɪŋ ðə ʃˈAp ʌv nˈʌmbəɹ ˈAt ."
+   "ps": "dˈʊɹɪŋ pəɹfˈɔɹmənsᵻz , dˈænsəɹz hˈOld ðə jˌiŋɡˈʌ stˈɪks æt ðɛɹ mˌɪdpˈYnts , ʃˈAkɪŋ ðˌɛm ænd fˈɔɹmɪŋ ðə ʃˈAp ʌv nˈʌmbəɹ ˈAt ."
   },
   {
    "kind": "s",
@@ -5307,7 +5306,7 @@
    "key": "9edcf93e",
    "text": "Traditionally, only adult men could join the Yingge teams.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/9edcf93e.mp3",
-   "ps": "tɹədˈɪʃᵊnəli , ˈOnli ədˈʌlt mˈɛn kʊd ʤˈYn ðə ˌiŋɡˈʌ tˈimz ."
+   "ps": "tɹədˈɪʃᵊnəli , ˈOnli ədˈʌlt mˈɛn kʊd ʤˈYn ðə jˌiŋɡˈʌ tˈimz ."
   },
   {
    "kind": "s",
@@ -5334,7 +5333,7 @@
    "key": "45973946",
    "text": "It is this mix that keeps the heroic spirit of Yingge alive, making it a true \"Dance of the Heroes\".",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/45973946.mp3",
-   "ps": "ˌɪt ɪz ðɪs mˈɪks ðæt kˈips ðə həɹˈOɪk spˈɪɹət ʌv ˌiŋɡˈʌ əlˈIv , mˈAkɪŋ ɪt ɐ tɹˈu “ dˈæns ʌv ðə hˈɪɹOz ” ."
+   "ps": "ˌɪt ɪz ðɪs mˈɪks ðæt kˈips ðə həɹˈOɪk spˈɪɹət ʌv jˌiŋɡˈʌ əlˈIv , mˈAkɪŋ ɪt ɐ tɹˈu “ dˈæns ʌv ðə hˈɪɹOz ” ."
   },
   {
    "kind": "s",
@@ -5883,7 +5882,7 @@
    "key": "f407e8da",
    "text": "Thomas: Norman Bethune is my hero. He was a famous doctor.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/f407e8da.mp3",
-   "ps": "tˈɑməs : nˈɔɹmᵊn bˈɛθjun ɪz mI hˈɪɹO . hˌi wʌz ɐ fˈAməs dˈɑktəɹ ."
+   "ps": "tˈɑməs : nˈɔɹmᵊn bəθjˈun ɪz mI hˈɪɹO . hˌi wʌz ɐ fˈAməs dˈɑktəɹ ."
   },
   {
    "kind": "s",

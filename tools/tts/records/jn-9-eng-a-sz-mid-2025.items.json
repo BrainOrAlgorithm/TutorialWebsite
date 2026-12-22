@@ -13,7 +13,7 @@
    "pos": "",
    "key": "used-to",
    "text": "used to.",
-   "ps": "jˈuzd tu .",
+   "ps": "jˈust tu .",
    "file": "audio/w/used-to.mp3"
   },
   {
@@ -56,10 +56,10 @@
    "kind": "w",
    "w": "a quarter past / to",
    "pos": "",
-   "key": "a-quarter-past-to",
-   "text": "a quarter past.",
-   "ps": "ɐ kwˈɔɹTəɹ pˈæst .",
-   "file": "audio/w/a-quarter-past-to.mp3"
+   "key": "a-quarter-past-to~7cac7856",
+   "text": "a quarter past or to.",
+   "ps": "ɐ kwˈɔɹTəɹ pˈæst ɔɹ tu .",
+   "file": "audio/w/a-quarter-past-to~7cac7856.mp3"
   },
   {
    "kind": "w",
@@ -92,10 +92,10 @@
    "kind": "w",
    "w": "ask sb. for help",
    "pos": "",
-   "key": "ask-sb-for-help",
+   "key": "ask-sb-for-help~1b70a91f",
    "text": "ask somebody for help.",
    "ps": "ˈæsk sˈʌmbədi fɔɹ hˈɛlp .",
-   "file": "audio/w/ask-sb-for-help.mp3"
+   "file": "audio/w/ask-sb-for-help~1b70a91f.mp3"
   },
   {
    "kind": "w",
@@ -263,10 +263,10 @@
    "kind": "w",
    "w": "half-price",
    "pos": "adj.",
-   "key": "half-price",
+   "key": "half-price~82a345d4",
    "text": "half-price.",
    "ps": "hˌæfpɹˈIs .",
-   "file": "audio/w/half-price.mp3"
+   "file": "audio/w/half-price~82a345d4.mp3"
   },
   {
    "kind": "w",
@@ -614,10 +614,10 @@
    "kind": "w",
    "w": "half-price",
    "pos": "",
-   "key": "half-price",
+   "key": "half-price~82a345d4",
    "text": "half-price.",
    "ps": "hˌæfpɹˈIs .",
-   "file": "audio/w/half-price.mp3"
+   "file": "audio/w/half-price~82a345d4.mp3"
   },
   {
    "kind": "w",
@@ -702,15 +702,6 @@
   },
   {
    "kind": "w",
-   "w": "produce",
-   "pos": "",
-   "key": "produce",
-   "text": "produce.",
-   "ps": "pɹədˈus .",
-   "file": "audio/w/produce.mp3"
-  },
-  {
-   "kind": "w",
    "w": "push",
    "pos": "v.",
    "key": "push",
@@ -749,10 +740,10 @@
    "kind": "w",
    "w": "the first ... to do",
    "pos": "phr.",
-   "key": "the-first-to-do",
+   "key": "the-first-to-do~42a0dac2",
    "text": "the first something to do.",
    "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu .",
-   "file": "audio/w/the-first-to-do.mp3"
+   "file": "audio/w/the-first-to-do~42a0dac2.mp3"
   },
   {
    "kind": "w",
@@ -812,10 +803,10 @@
    "kind": "w",
    "w": "phone-free",
    "pos": "adj.",
-   "key": "phone-free",
+   "key": "phone-free~ea0112a4",
    "text": "phone-free.",
    "ps": "fˈOnfɹˌi .",
-   "file": "audio/w/phone-free.mp3"
+   "file": "audio/w/phone-free~ea0112a4.mp3"
   },
   {
    "kind": "w",
@@ -929,10 +920,10 @@
    "kind": "w",
    "w": "spend ... on",
    "pos": "phr.",
-   "key": "spend-on",
+   "key": "spend-on~2b3c9db2",
    "text": "spend something on something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ ˌɔn sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-on.mp3"
+   "file": "audio/w/spend-on~2b3c9db2.mp3"
   },
   {
    "kind": "w",
@@ -983,10 +974,10 @@
    "kind": "w",
    "w": "well-being",
    "pos": "n.",
-   "key": "well-being",
+   "key": "well-being~b216daa3",
    "text": "well-being.",
    "ps": "wˈɛlbˌiɪŋ .",
-   "file": "audio/w/well-being.mp3"
+   "file": "audio/w/well-being~b216daa3.mp3"
   },
   {
    "kind": "w",
@@ -1012,7 +1003,7 @@
    "pos": "phr.",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -1217,10 +1208,10 @@
    "kind": "w",
    "w": "National Day",
    "pos": "phr.",
-   "key": "national-day",
+   "key": "national-day~12de7e4d",
    "text": "National Day.",
    "ps": "nˈæʃənᵊl dˈA .",
-   "file": "audio/w/national-day.mp3"
+   "file": "audio/w/national-day~12de7e4d.mp3"
   },
   {
    "kind": "w",
@@ -1262,10 +1253,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -1505,10 +1496,10 @@
    "kind": "w",
    "w": "French-Chinese",
    "pos": "adj.",
-   "key": "french-chinese",
+   "key": "french-chinese~fe99819b",
    "text": "French-Chinese.",
    "ps": "fɹˌɛnʧʧˌInˈiz .",
-   "file": "audio/w/french-chinese.mp3"
+   "file": "audio/w/french-chinese~fe99819b.mp3"
   },
   {
    "kind": "w",
@@ -1604,10 +1595,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -1883,10 +1874,10 @@
    "kind": "w",
    "w": "butter-side down",
    "pos": "phr.",
-   "key": "butter-side-down",
+   "key": "butter-side-down~bdad4cbb",
    "text": "butter-side down.",
    "ps": "bˈʌTəɹsˌId dˌWn .",
-   "file": "audio/w/butter-side-down.mp3"
+   "file": "audio/w/butter-side-down~bdad4cbb.mp3"
   },
   {
    "kind": "w",
@@ -2207,37 +2198,37 @@
    "kind": "w",
    "w": "push sb. to do",
    "pos": "phr.",
-   "key": "push-sb-to-do",
+   "key": "push-sb-to-do~670cdd62",
    "text": "push somebody to do.",
    "ps": "pˈʊʃ sˈʌmbədi tə dˈu .",
-   "file": "audio/w/push-sb-to-do.mp3"
+   "file": "audio/w/push-sb-to-do~670cdd62.mp3"
   },
   {
    "kind": "w",
    "w": "double-check",
    "pos": "v.",
-   "key": "double-check",
+   "key": "double-check~65c60d51",
    "text": "double-check.",
    "ps": "dˌʌbᵊlʧˈɛk .",
-   "file": "audio/w/double-check.mp3"
+   "file": "audio/w/double-check~65c60d51.mp3"
   },
   {
    "kind": "w",
    "w": "Plan B",
    "pos": "phr.",
-   "key": "plan-b",
+   "key": "plan-b~6541c17c",
    "text": "Plan B.",
    "ps": "plˈæn bˈi",
-   "file": "audio/w/plan-b.mp3"
+   "file": "audio/w/plan-b~6541c17c.mp3"
   },
   {
    "kind": "w",
    "w": "power-off",
    "pos": "n.",
-   "key": "power-off",
+   "key": "power-off~cfe49a36",
    "text": "power-off.",
    "ps": "pˈWəɹˌɔf .",
-   "file": "audio/w/power-off.mp3"
+   "file": "audio/w/power-off~cfe49a36.mp3"
   },
   {
    "kind": "w",
@@ -2387,10 +2378,10 @@
    "kind": "w",
    "w": "butter-side down",
    "pos": "",
-   "key": "butter-side-down",
+   "key": "butter-side-down~bdad4cbb",
    "text": "butter-side down.",
    "ps": "bˈʌTəɹsˌId dˌWn .",
-   "file": "audio/w/butter-side-down.mp3"
+   "file": "audio/w/butter-side-down~bdad4cbb.mp3"
   },
   {
    "kind": "w",
@@ -2477,10 +2468,10 @@
    "kind": "w",
    "w": "double-check",
    "pos": "",
-   "key": "double-check",
+   "key": "double-check~65c60d51",
    "text": "double-check.",
    "ps": "dˌʌbᵊlʧˈɛk .",
-   "file": "audio/w/double-check.mp3"
+   "file": "audio/w/double-check~65c60d51.mp3"
   },
   {
    "kind": "w",
@@ -2738,10 +2729,10 @@
    "kind": "w",
    "w": "the more ..., the stronger ...",
    "pos": "phr.",
-   "key": "the-more-the-stronger",
-   "text": "the more ..., the stronger.",
-   "ps": "ðə mˈɔɹ . . . , ðə stɹˈɔŋɡəɹ .",
-   "file": "audio/w/the-more-the-stronger.mp3"
+   "key": "the-more-the-stronger~3060e7c4",
+   "text": "the more, the stronger.",
+   "ps": "ðə mˈɔɹ , ðə stɹˈɔŋɡəɹ .",
+   "file": "audio/w/the-more-the-stronger~3060e7c4.mp3"
   },
   {
    "kind": "w",
@@ -3188,10 +3179,10 @@
    "kind": "w",
    "w": "What ... for?",
    "pos": "phr.",
-   "key": "what-for",
+   "key": "what-for~fe1ec41b",
    "text": "What something for?",
    "ps": "wˌʌt sˈʌmθˌɪŋ fɔɹ ?",
-   "file": "audio/w/what-for.mp3"
+   "file": "audio/w/what-for~fe1ec41b.mp3"
   },
   {
    "kind": "w",
@@ -3224,10 +3215,10 @@
    "kind": "w",
    "w": "I see.",
    "pos": "phr.",
-   "key": "i-see",
+   "key": "i-see~cf4071cb",
    "text": "I see.",
    "ps": "ˌI sˈi .",
-   "file": "audio/w/i-see.mp3"
+   "file": "audio/w/i-see~cf4071cb.mp3"
   },
   {
    "kind": "w",
@@ -3323,10 +3314,10 @@
    "kind": "w",
    "w": "catch one's eye",
    "pos": "phr.",
-   "key": "catch-one-s-eye",
+   "key": "catch-one-s-eye~93faafc7",
    "text": "catch one's eye.",
-   "ps": "kˈɛʧ wˈʌnz ˈI .",
-   "file": "audio/w/catch-one-s-eye.mp3"
+   "ps": "kˈæʧ wˈʌnz ˈI .",
+   "file": "audio/w/catch-one-s-eye~93faafc7.mp3"
   },
   {
    "kind": "w",
@@ -3386,10 +3377,10 @@
    "kind": "w",
    "w": "can't wait to do",
    "pos": "phr.",
-   "key": "can-t-wait-to-do",
+   "key": "can-t-wait-to-do~2c2361c5",
    "text": "can't wait to do.",
    "ps": "kˈænt wˈAt tə dˈu .",
-   "file": "audio/w/can-t-wait-to-do.mp3"
+   "file": "audio/w/can-t-wait-to-do~2c2361c5.mp3"
   },
   {
    "kind": "w",
@@ -3503,10 +3494,10 @@
    "kind": "w",
    "w": "catch one's eye",
    "pos": "",
-   "key": "catch-one-s-eye",
+   "key": "catch-one-s-eye~93faafc7",
    "text": "catch one's eye.",
-   "ps": "kˈɛʧ wˈʌnz ˈI .",
-   "file": "audio/w/catch-one-s-eye.mp3"
+   "ps": "kˈæʧ wˈʌnz ˈI .",
+   "file": "audio/w/catch-one-s-eye~93faafc7.mp3"
   },
   {
    "kind": "w",
@@ -3710,10 +3701,10 @@
    "kind": "w",
    "w": "play ... through",
    "pos": "phr.",
-   "key": "play-through",
+   "key": "play-through~279eac3c",
    "text": "play something through.",
    "ps": "plˈA sˈʌmθˌɪŋ θɹˈu .",
-   "file": "audio/w/play-through.mp3"
+   "file": "audio/w/play-through~279eac3c.mp3"
   },
   {
    "kind": "w",
@@ -3755,10 +3746,10 @@
    "kind": "w",
    "w": "shake one's head",
    "pos": "phr.",
-   "key": "shake-one-s-head",
+   "key": "shake-one-s-head~7893ad83",
    "text": "shake one's head.",
    "ps": "ʃˈAk wˈʌnz hˈɛd .",
-   "file": "audio/w/shake-one-s-head.mp3"
+   "file": "audio/w/shake-one-s-head~7893ad83.mp3"
   },
   {
    "kind": "w",
@@ -3971,10 +3962,10 @@
    "kind": "w",
    "w": "find one's way out",
    "pos": "phr.",
-   "key": "find-one-s-way-out",
+   "key": "find-one-s-way-out~86bf1e47",
    "text": "find one's way out.",
    "ps": "fˈInd wˈʌnz wˈA ˈWt .",
-   "file": "audio/w/find-one-s-way-out.mp3"
+   "file": "audio/w/find-one-s-way-out~86bf1e47.mp3"
   },
   {
    "kind": "w",
@@ -4097,10 +4088,10 @@
    "kind": "w",
    "w": "shake one's head",
    "pos": "",
-   "key": "shake-one-s-head",
+   "key": "shake-one-s-head~7893ad83",
    "text": "shake one's head.",
    "ps": "ʃˈAk wˈʌnz hˈɛd .",
-   "file": "audio/w/shake-one-s-head.mp3"
+   "file": "audio/w/shake-one-s-head~7893ad83.mp3"
   },
   {
    "kind": "w",
@@ -4277,10 +4268,10 @@
    "kind": "w",
    "w": "It is said that ...",
    "pos": "phr.",
-   "key": "it-is-said-that",
+   "key": "it-is-said-that~ea902ae0",
    "text": "It is said that.",
    "ps": "ˌɪt ɪz sˈɛd ðˈæt .",
-   "file": "audio/w/it-is-said-that.mp3"
+   "file": "audio/w/it-is-said-that~ea902ae0.mp3"
   },
   {
    "kind": "w",
@@ -4304,10 +4295,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -4421,10 +4412,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -4466,10 +4457,10 @@
    "kind": "w",
    "w": "regard ... as ...",
    "pos": "phr.",
-   "key": "regard-as",
+   "key": "regard-as~f297a0f2",
    "text": "regard something as something.",
    "ps": "ɹəɡˈɑɹd sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/regard-as.mp3"
+   "file": "audio/w/regard-as~f297a0f2.mp3"
   },
   {
    "kind": "w",
@@ -4484,10 +4475,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -4502,10 +4493,10 @@
    "kind": "w",
    "w": "high-quality",
    "pos": "adj.",
-   "key": "high-quality",
+   "key": "high-quality~925ef781",
    "text": "high-quality.",
    "ps": "hˌIkwˈɑləTi .",
-   "file": "audio/w/high-quality.mp3"
+   "file": "audio/w/high-quality~925ef781.mp3"
   },
   {
    "kind": "w",
@@ -4592,10 +4583,10 @@
    "kind": "w",
    "w": "It is said that ...",
    "pos": "",
-   "key": "it-is-said-that",
+   "key": "it-is-said-that~ea902ae0",
    "text": "It is said that.",
    "ps": "ˌɪt ɪz sˈɛd ðˈæt .",
-   "file": "audio/w/it-is-said-that.mp3"
+   "file": "audio/w/it-is-said-that~ea902ae0.mp3"
   },
   {
    "kind": "w",
@@ -4664,10 +4655,10 @@
    "kind": "w",
    "w": "regard ... as ...",
    "pos": "",
-   "key": "regard-as",
+   "key": "regard-as~f297a0f2",
    "text": "regard something as something.",
    "ps": "ɹəɡˈɑɹd sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/regard-as.mp3"
+   "file": "audio/w/regard-as~f297a0f2.mp3"
   },
   {
    "kind": "w",
@@ -4718,10 +4709,10 @@
    "kind": "w",
    "w": "between ... and ...",
    "pos": "",
-   "key": "between-and",
-   "text": "between something and.",
-   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/between-and.mp3"
+   "key": "between-and~29eb5772",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~29eb5772.mp3"
   },
   {
    "kind": "w",
@@ -4736,10 +4727,10 @@
    "kind": "w",
    "w": "the Water Festival",
    "pos": "",
-   "key": "the-water-festival",
+   "key": "the-water-festival~e45b2191",
    "text": "the Water Festival.",
    "ps": "ðə wˈɔTəɹ fˈɛstəvᵊl .",
-   "file": "audio/w/the-water-festival.mp3"
+   "file": "audio/w/the-water-festival~e45b2191.mp3"
   },
   {
    "kind": "w",
@@ -4754,10 +4745,10 @@
    "kind": "w",
    "w": "Did ... use to ...? ……",
    "pos": "",
-   "key": "did-use-to",
-   "text": "Did something use to something?",
-   "ps": "dˈɪd sˈʌmθˌɪŋ jˈuz tə sˈʌmθˌɪŋ ?",
-   "file": "audio/w/did-use-to.mp3"
+   "key": "did-use-to~416f06e1",
+   "text": "Did somebody use to do something?",
+   "ps": "dˈɪd sˈʌmbədi jˈus tə dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/did-use-to~416f06e1.mp3"
   },
   {
    "kind": "w",
@@ -4862,10 +4853,10 @@
    "kind": "w",
    "w": "too ... to ...",
    "pos": "phr.",
-   "key": "too-to",
+   "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to.mp3"
+   "file": "audio/w/too-to~9d564aba.mp3"
   },
   {
    "kind": "w",
@@ -5006,10 +4997,10 @@
    "kind": "w",
    "w": "too … to …",
    "pos": "",
-   "key": "too-to",
-   "text": "too something to.",
-   "ps": "tˈu sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/too-to.mp3"
+   "key": "too-to~fc028416",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~fc028416.mp3"
   },
   {
    "kind": "w",
@@ -5042,10 +5033,10 @@
    "kind": "w",
    "w": "turn … into …",
    "pos": "",
-   "key": "turn-into",
-   "text": "turn something into.",
-   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu .",
-   "file": "audio/w/turn-into.mp3"
+   "key": "turn-into~214db4e8",
+   "text": "turn something into something.",
+   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/turn-into~214db4e8.mp3"
   },
   {
    "kind": "w",
@@ -5096,10 +5087,10 @@
    "kind": "w",
    "w": "half the price of ……",
    "pos": "",
-   "key": "half-the-price-of",
+   "key": "half-the-price-of~5375a5e5",
    "text": "half the price of.",
    "ps": "hˈæf ðə pɹˈIs ʌv .",
-   "file": "audio/w/half-the-price-of.mp3"
+   "file": "audio/w/half-the-price-of~5375a5e5.mp3"
   },
   {
    "kind": "w",
@@ -5114,37 +5105,37 @@
    "kind": "w",
    "w": "too … to …",
    "pos": "phr.",
-   "key": "too-to",
-   "text": "too something to.",
-   "ps": "tˈu sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/too-to.mp3"
+   "key": "too-to~fc028416",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~fc028416.mp3"
   },
   {
    "kind": "w",
    "w": "chat with sb. about sth.",
    "pos": "phr.",
-   "key": "chat-with-sb-about-sth",
+   "key": "chat-with-sb-about-sth~dca423a6",
    "text": "chat with somebody about something.",
    "ps": "ʧˈæt wɪð sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
-   "file": "audio/w/chat-with-sb-about-sth.mp3"
+   "file": "audio/w/chat-with-sb-about-sth~dca423a6.mp3"
   },
   {
    "kind": "w",
    "w": "turn … into …",
    "pos": "phr.",
-   "key": "turn-into",
-   "text": "turn something into.",
-   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu .",
-   "file": "audio/w/turn-into.mp3"
+   "key": "turn-into~214db4e8",
+   "text": "turn something into something.",
+   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/turn-into~214db4e8.mp3"
   },
   {
    "kind": "w",
    "w": "five-minute",
    "pos": "adj.",
-   "key": "five-minute",
+   "key": "five-minute~4c568430",
    "text": "five-minute.",
    "ps": "fˌIvmˈɪnət .",
-   "file": "audio/w/five-minute.mp3"
+   "file": "audio/w/five-minute~4c568430.mp3"
   },
   {
    "kind": "w",
@@ -5297,7 +5288,7 @@
    "key": "7a175fb9",
    "text": "Mobile payments (through festival app) only.",
    "file": "audio/s/jn-9-eng-a-sz-mid-2025/7a175fb9.mp3",
-   "ps": "mObˈil pˈAmᵊnts ( θɹu fˈɛstəvᵊl ˈæp ) ˈOnli ."
+   "ps": "mˈObᵊl pˈAmᵊnts ( θɹu fˈɛstəvᵊl ˈæp ) ˈOnli ."
   },
   {
    "kind": "s",
@@ -5313,9 +5304,9 @@
    "sec": "sec-1-g0",
    "en": "COFF will be open from 11:00 A.M. to 6:00 P.M. on August 10 at Central Park.",
    "key": "a0285b4d",
-   "text": "COFF will be open from eleven o'clock A.M. to six o'clock P.M. on August 10 at Central Park.",
+   "text": "COFF will be open from eleven a.m. to six p.m. on August 10 at Central Park.",
    "file": "audio/s/jn-9-eng-a-sz-mid-2025/a0285b4d.mp3",
-   "ps": "kˈɔf wɪl bi ˈOpᵊn fɹʌm əlˈɛvᵊn əklˈɑk ˌAˈɛm tə sˈɪks əklˈɑk pˌiˈɛm ˌɔn ˈɔɡəst tˈɛn æt sˈɛntɹəl pˈɑɹk ."
+   "ps": "sˌiˌOˌɛfˈɛf wɪl bi ˈOpᵊn fɹʌm əlˈɛvᵊn ˌAˈɛm tə sˈɪks pˌiˈɛm ˌɔn ˈɔɡəst tˈɛn æt sˈɛntɹəl pˈɑɹk ."
   },
   {
    "kind": "s",
@@ -5331,9 +5322,9 @@
    "sec": "sec-1-g0",
    "en": "JOIN US! Experience the freshness of organic fruits!",
    "key": "f9ecf054",
-   "text": "JOIN US! Experience the freshness of organic fruits!",
+   "text": "Join us! Experience the freshness of organic fruits!",
    "file": "audio/s/jn-9-eng-a-sz-mid-2025/f9ecf054.mp3",
-   "ps": "ʤˈYn jˌuˈɛs ! ɪkspˈɪɹiəns ðə fɹˈɛʃnəs ʌv ɔɹɡˈænɪk fɹˈuts !"
+   "ps": "ʤˈYn ˌʌs ! ɪkspˈɪɹiəns ðə fɹˈɛʃnəs ʌv ɔɹɡˈænɪk fɹˈuts !"
   },
   {
    "kind": "s",
