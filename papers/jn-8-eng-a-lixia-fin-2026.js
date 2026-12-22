@@ -893,8 +893,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I want to become a butterfly and fly!\" Coco answered.",
-          "zh": "“我想变成蝴蝶，飞起来！”可可回答。",
+          "en": "\"I want to become a butterfly and fly!\"",
+          "zh": "“我想变成蝴蝶，飞起来！”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Coco answered.",
+          "zh": "可可回答。",
           "words": []
         },
         {

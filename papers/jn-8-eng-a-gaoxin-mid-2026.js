@@ -3884,8 +3884,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Hello, old friend.\" Lily smiled at the butterfly.",
-          "zh": "“你好，老朋友。”莉莉对着蝴蝶微笑。",
+          "en": "\"Hello, old friend.\"",
+          "zh": "“你好，老朋友。”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Lily smiled at the butterfly.",
+          "zh": "莉莉对着蝴蝶微笑。",
           "words": [
             {
               "w": "smile at",

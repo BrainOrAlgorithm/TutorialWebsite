@@ -1645,14 +1645,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"This is just the beginning. My team and I will keep helping these animals in our spare time.\"",
-          "zh": "“这只是一个开始。我和我的团队会在业余时间继续帮助这些动物。”",
+          "en": "\"This is just the beginning.",
+          "zh": "“这只是一个开始。",
           "words": [
             {
               "w": "beginning",
               "pos": "n.",
               "zh": "开始；开端"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My team and I will keep helping these animals in our spare time.\"",
+          "zh": "我和我的团队会在业余时间继续帮助这些动物。”",
+          "words": [
             {
               "w": "keep doing sth.",
               "pos": "phr.",
@@ -4546,8 +4553,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"What? Are you sure?\"",
-          "zh": "“什么？你确定吗？”",
+          "en": "\"What?",
+          "zh": "“什么？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Are you sure?\"",
+          "zh": "你确定吗？”",
           "words": [
             {
               "w": "sure",

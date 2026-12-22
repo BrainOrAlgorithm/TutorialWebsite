@@ -270,8 +270,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "heading": true,
-          "en": "TDS is a fun place for kids and parents. Here you can:",
-          "zh": "对孩子和父母来说，TDS 是一个有趣的地方。在这里你们可以：",
+          "en": "TDS is a fun place for kids and parents.",
+          "zh": "对孩子和父母来说，TDS 是一个有趣的地方。",
           "words": [
             {
               "w": "fun",
@@ -279,6 +279,12 @@ window.JINAN_PAPERS.push({
               "zh": "有趣的"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Here you can:",
+          "zh": "在这里你们可以：",
+          "words": []
         },
         {
           "para": 2,

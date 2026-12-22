@@ -1436,8 +1436,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "His mother would comfort him, \"The storm will pass. It always does.\"",
-          "zh": "妈妈总会安慰他：“暴风雨会过去的。它总会过去的。”",
+          "en": "His mother would comfort him, \"The storm will pass.",
+          "zh": "妈妈总会安慰他：“暴风雨会过去的。",
           "words": [
             {
               "w": "comfort",
@@ -1450,6 +1450,12 @@ window.JINAN_PAPERS.push({
               "zh": "过去；结束"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "It always does.\"",
+          "zh": "它总会过去的。”",
+          "words": []
         },
         {
           "para": 2,
@@ -1689,8 +1695,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Follow me! I know a place!\"",
-          "zh": "“跟我来！我知道一个地方！”",
+          "en": "\"Follow me!",
+          "zh": "“跟我来！",
           "words": [
             {
               "w": "follow",
@@ -1698,6 +1704,12 @@ window.JINAN_PAPERS.push({
               "zh": "跟随"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I know a place!\"",
+          "zh": "我知道一个地方！”",
+          "words": []
         },
         {
           "para": 3,
@@ -5954,8 +5966,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Mom! You signed me up for swimming lessons without asking me?\"",
-          "zh": "“妈妈！你没问我一声就给我报了游泳课？”",
+          "en": "\"Mom!",
+          "zh": "“妈妈！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You signed me up for swimming lessons without asking me?\"",
+          "zh": "你没问我一声就给我报了游泳课？”",
           "words": [
             {
               "w": "sign sb up for",
@@ -5971,14 +5989,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Yes. You've been afraid of the water for too long. It's time to face it.\"",
-          "zh": "“是的。你怕水已经怕了太久了。是时候去面对它了。”",
+          "en": "\"Yes.",
+          "zh": "“是的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You've been afraid of the water for too long.",
+          "zh": "你怕水已经怕了太久了。",
           "words": [
             {
               "w": "be afraid of",
               "pos": "phr.",
               "zh": "害怕"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It's time to face it.\"",
+          "zh": "是时候去面对它了。”",
+          "words": [
             {
               "w": "It's time to do sth",
               "pos": "phr.",
@@ -5993,8 +6024,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"You know how [[67|uncomfortable]] I am in the pool! I can't even put my face under water!\"",
-          "zh": "“你知道我在泳池里有多难受！我连把脸放进水里都做不到！”",
+          "en": "\"You know how [[67|uncomfortable]] I am in the pool!",
+          "zh": "“你知道我在泳池里有多难受！",
           "words": [
             {
               "w": "uncomfortable",
@@ -6005,7 +6036,14 @@ window.JINAN_PAPERS.push({
               "w": "pool",
               "pos": "n.",
               "zh": "游泳池"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I can't even put my face under water!\"",
+          "zh": "我连把脸放进水里都做不到！”",
+          "words": [
             {
               "w": "under water",
               "pos": "phr.",
@@ -6015,8 +6053,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Sweetheart, I used to be afraid of trying new things too. But when I let go of my worries, I realized how silly my fears were.\"",
-          "zh": "“宝贝，我以前也害怕尝试新事物。但当我放下担忧后，才意识到那些恐惧有多傻。”",
+          "en": "\"Sweetheart, I used to be afraid of trying new things too.",
+          "zh": "“宝贝，我以前也害怕尝试新事物。",
           "words": [
             {
               "w": "sweetheart",
@@ -6027,7 +6065,14 @@ window.JINAN_PAPERS.push({
               "w": "used to do sth",
               "pos": "phr.",
               "zh": "过去常常做某事；以前"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But when I let go of my worries, I realized how silly my fears were.\"",
+          "zh": "但当我放下担忧后，才意识到那些恐惧有多傻。”",
+          "words": [
             {
               "w": "let go of",
               "pos": "phr.",
@@ -6064,8 +6109,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Okay, Mom. I'll try.\"",
-          "zh": "“好吧，妈妈。我试试。”",
+          "en": "\"Okay, Mom.",
+          "zh": "“好吧，妈妈。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I'll try.\"",
+          "zh": "我试试。”",
           "words": [
             {
               "w": "try",
@@ -6129,8 +6180,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"I was exactly like you at your age. My mom didn't push me—she just sat there every day [[70|until]] I was ready. I'll sit with you too. Take all the time you need.\"",
-          "zh": "“我在你这个年纪时和你一模一样。我妈妈没有逼我——她只是每天坐在那儿，直到我准备好。我也会陪你坐着。你需要多长时间都行，慢慢来。”",
+          "en": "\"I was exactly like you at your age.",
+          "zh": "“我在你这个年纪时和你一模一样。",
           "words": [
             {
               "w": "exactly",
@@ -6141,7 +6192,14 @@ window.JINAN_PAPERS.push({
               "w": "at one's age",
               "pos": "phr.",
               "zh": "在某人这个年纪"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "My mom didn't push me—she just sat there every day [[70|until]] I was ready.",
+          "zh": "我妈妈没有逼我——她只是每天坐在那儿，直到我准备好。",
+          "words": [
             {
               "w": "push",
               "pos": "v.",
@@ -6151,7 +6209,20 @@ window.JINAN_PAPERS.push({
               "w": "until",
               "pos": "conj.",
               "zh": "直到……为止"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I'll sit with you too.",
+          "zh": "我也会陪你坐着。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Take all the time you need.\"",
+          "zh": "你需要多长时间都行，慢慢来。”",
+          "words": [
             {
               "w": "take time",
               "pos": "phr.",

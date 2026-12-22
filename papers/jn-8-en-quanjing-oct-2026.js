@@ -4005,7 +4005,7 @@ window.JINAN_PAPERS.push({
             "D. I went there with my cousin."
           ],
           "answer": "D",
-          "analysis": "**① 空格位置**：Jack 的答语中间，前面是 \"Yes,\"，后面是 \"He was so excited during our journey!\"\n**② 线索**：空前 Tina 问：\"Did you go with anyone?\"（你有和谁一起去吗？）Jack 答 Yes，空格应说明和谁一起去；空后的 He 必须在空格中找到指代的男性同伴，our journey 也说明是结伴而行。\n**③ 代入验证**：D 项“I went there with my cousin.”（我是和我的表（堂）兄弟一起去的。）cousin 为下一句的 He 提供了指代对象：他一路上都特别兴奋。问答、指代都对应。\n**④ 排除**：A 项“I took the plane there.”讲交通方式，没有回答和谁去，He 也找不到指代对象；B 项“I picked some strawberries.”、C 项“I saw some buildings.”都与 Did you go with anyone? 无关。\n**结论**：第 48 空说明同行的人。官方答案：D。",
+          "analysis": "**① 空格位置**：Jack 的答语中间，前面是 \"Yes,\"，后面是 \"He was so excited during our journey!\"\n**② 线索**：空前 Tina 问：\"Did you go with anyone?\"（有人和你一起去吗？）Jack 答 Yes，空格应说明和谁一起去；空后的 He 必须在空格中找到指代的男性同伴，our journey 也说明是结伴而行。\n**③ 代入验证**：D 项“I went there with my cousin.”（我是和我的表（堂）兄弟一起去的。）cousin 为下一句的 He 提供了指代对象：他一路上都特别兴奋。问答、指代都对应。\n**④ 排除**：A 项“I took the plane there.”讲交通方式，没有回答和谁去，He 也找不到指代对象；B 项“I picked some strawberries.”、C 项“I saw some buildings.”都与 Did you go with anyone? 无关。\n**结论**：第 48 空说明同行的人。官方答案：D。",
           "knowledgePoint": "补全对话 · 代词 He 的指代",
           "handout": {
             "core": "Did you go with anyone? → I went there with ...；下句 He 指代 my cousin。",
@@ -4186,7 +4186,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Tina: Oh, Yunnan is a beautiful place. I like the weather there very much. Did you go with anyone?",
-          "zh": "Tina：哦，云南是个美丽的地方。我非常喜欢那里的天气。你有和谁一起去吗？",
+          "zh": "Tina：哦，云南是个美丽的地方。我非常喜欢那里的天气。有人和你一起去吗？",
           "words": [
             {
               "w": "weather",

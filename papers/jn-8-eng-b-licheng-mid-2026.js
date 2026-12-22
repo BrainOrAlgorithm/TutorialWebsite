@@ -4484,8 +4484,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "How [[61|sad]] she would be!\" Li said.",
-          "zh": "她该有多难过啊！”Li 说。",
+          "en": "How [[61|sad]] she would be!\"",
+          "zh": "她该有多难过啊！”",
           "words": [
             {
               "w": "sad",
@@ -4493,6 +4493,12 @@ window.JINAN_PAPERS.push({
               "zh": "难过的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Li said.",
+          "zh": "Li 说。",
+          "words": []
         },
         {
           "para": 3,

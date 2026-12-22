@@ -5404,14 +5404,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Suddenly, he said, \"Look! A butterfly [[77|is flying]] over there.\"",
-          "zh": "突然，他说：“看！那边有一只蝴蝶在飞。”",
+          "en": "Suddenly, he said, \"Look!",
+          "zh": "突然，他说：“看！",
           "words": [
             {
               "w": "suddenly",
               "pos": "adv.",
               "zh": "突然"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "A butterfly [[77|is flying]] over there.\"",
+          "zh": "那边有一只蝴蝶在飞。”",
+          "words": [
             {
               "w": "butterfly",
               "pos": "n.",
@@ -5421,8 +5428,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I turned to Tom and said excitedly, \"How lovely! We are really enjoying [[78|ourselves]] today.\"",
-          "zh": "我转向 Tom，兴奋地说：“真美好啊！我们今天玩得真开心。”",
+          "en": "I turned to Tom and said excitedly, \"How lovely!",
+          "zh": "我转向 Tom，兴奋地说：“真美好啊！",
           "words": [
             {
               "w": "turn to",
@@ -5438,7 +5445,14 @@ window.JINAN_PAPERS.push({
               "w": "lovely",
               "pos": "adj.",
               "zh": "可爱的；美好的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We are really enjoying [[78|ourselves]] today.\"",
+          "zh": "我们今天玩得真开心。”",
+          "words": [
             {
               "w": "enjoy oneself",
               "pos": "phr.",

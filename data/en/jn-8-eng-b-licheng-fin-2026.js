@@ -15,7 +15,7 @@
   k: "细节理解：找描写生活的词",
   e: "容易错选 A，以为农场里动物多，生活就一定忙。原文写的是 quiet（宁静的）。" },
 "22": {
-  ask: "问的是：Li Jun 的妈妈养的是哪一种动物。每一段写一位家人，先找到写妈妈的第 3 段。",
+  ask: "问的是：Li Jun 的妈妈养的是哪一种动物。从第 2 段起，每段主要写不同的家人。先找到写妈妈的第 3 段。",
   m: [
     ["8|She","指的是",7,"Li Jun's mother","第 3 段第二句的 She（她），指的是这一段第一句里的 Li Jun's mother（Li Jun 的妈妈）。","她","Li Jun 妈妈"],
     ["题目|keep","就是这个词",8,"keeps","题目里的 keep 是“养（动物）”。第 3 段第二句说 She keeps…（她养了……），后面写的就是答案。","养","养了"],
@@ -112,7 +112,7 @@
   k: "细节理解：找去广州要带的东西",
   e: "容易错选 C，因为原文说了可以带长袖衬衫，但那是去厦门，不是去广州。" },
 "29": {
-  ask: "问的是：哪一句说得对。每个选项都要核对三样：哪座城市、什么时候、天气怎么样。",
+  ask: "问的是：哪一句说得对。每个选项都要核对三样：哪座城市、什么时候、说的是什么情况。",
   m: [
     ["C|cloudy","就是这个词",5,"cloudy","厦门这一栏第一句说天气 cloudy（多云的）。C 选项用的是同一个词。","多云","多云"],
     ["C|usually","意思差不多",5,"most of the days","C 选项说“通常”，原文说“大多数日子”。大多数日子都这样，就是通常这样。","通常","大多数日子"],
@@ -124,7 +124,7 @@
     B: "原文说很多北方人喜欢到广州过 a warm winter（一个温暖的冬天），是冬天，不是夏天。",
     C: "和原文的 cloudy most of the days（大多数日子多云）意思一样。",
     D: "原文说哈尔滨 snows a lot（经常下雪）。有时会下雨的是广州，不是哈尔滨。" },
-  k: "判断正误：核对城市、时间、天气",
+  k: "判断正误：核对城市、时间、情况",
   e: "容易错选 D，因为原文真的有“有时会下雨”，但那句话写在广州那一栏，不在哈尔滨那一栏。" },
 "30": {
   ask: "问的是：这篇文章主要讲什么。先看开头两句，再看表格上面的标题，标题会告诉你表格写了什么。",
@@ -143,7 +143,7 @@
 "31": {
   ask: "问的是：作者的儿子是怎样处理这些老照片的。先在第 1 段找到 my son（我儿子）那一句。",
   m: [
-    ["题目|The writer's son","就是这个人",4,"my son","题目里的“作者的儿子”，在文章里就是 my son（我儿子）。答案就在写他的这一句里。","作者的儿子","我儿子"],
+    ["题目|the writer's son","就是这个人",4,"my son","题目里的“作者的儿子”，在文章里就是 my son（我儿子）。答案就在写他的这一句里。","作者的儿子","我儿子"],
     ["B|a new app","就是这样东西",4,"a new app","原文说儿子用了 a new app（一款新的应用程序）。B 选项里也是这几个词。","一款新的应用程序","一款新的应用程序"],
     ["B|improved","就是这个词",4,"improve","原文说他用这款应用程序修复并 improve（改善）了一些老照片。B 选项的 improved 是它的过去式。","改善了","改善了"] ],
   l: "儿子用一款新的应用程序改善了老照片，所以选 B。",
@@ -159,7 +159,7 @@
   m: [
     ["题目|as a kid","说的就是",7,"that girl","as a kid 是“小时候”。文章里的 that girl（那个小女孩）指屏保照片里的女孩，也就是小时候的作者。缺的那一段写的就是她。","小时候","那个小女孩"],
     ["B|Coco","就是这只狗",1,"my first dog Coco","编者注里那一句有 hugging Coco（抱着 Coco）。Coco 是谁？文章第一句说，它是作者的第一只狗。B 选项的 held 是“抱着”，和 hugging 意思一样。","Coco","我的第一只狗 Coco"],
-    ["B|read old books","现在还喜欢",8,"reading books on cold winter days","编者注里那一句有 reading an old book（读一本旧书）。这一句说，作者现在仍然喜欢在冬天读书，也能对得上。","读旧书","在寒冷的冬日里读书"] ],
+    ["B|read old books","现在还喜欢",8,"reading books on cold winter days","编者注里那一句有 reading an old book（读一本旧书）。第 2 段又说，作者现在仍然喜欢在寒冷的冬日里读书，也能对得上。","读旧书","在寒冷的冬日里读书"] ],
   l: "依据在缺的那一段：It was how I spent a lot of my winter afternoons as a girl, hugging Coco and reading an old book.（小时候，我的许多个冬日下午就是这样度过的：抱着 Coco，读一本旧书。）所以选 B。",
   w: {
     A: "文章第一句只说老照片上有 Coco。编者注里那一句说的是抱着 Coco 读书，不是拍照。",
@@ -209,12 +209,12 @@
     C: "作者承认自己会变老，还愿意快乐地面对，这就是坦然接受。",
     D: "作者自己说 We can't stop getting older（我们无法阻止自己变老），说明她相信这件事。" },
   k: "推断态度：看作者怎么说变老",
-  e: "容易错选 A，因为原文有 strange（奇怪）。但只是有点儿奇怪，后面马上说可以保持快乐。" },
+  e: "容易错选 A，因为原文有 strange（奇怪）。但只是有点儿奇怪，最后一句又说，可以永远保持快乐。" },
 "36": {
   ask: "问的是：作者用什么办法引出话题。“引出话题”就是文章怎样开头，所以看第 1 段第一句。",
   m: [
     ["C|asking a question","就是在提问",1,"Have you ever wondered","文章第一句是 Have you ever wondered…?（你有没有想过……？），最后是问号。作者是在向读者提问。","提出一个问题","你有没有想过"],
-    ["题目|the topic","要讲的就是",1,"how they cook in a weightless environment","这个问句问的是：航天员怎样在失重的环境中做饭。这正是全文要讲的话题。","话题","他们是如何在失重的环境中做饭的"] ],
+    ["题目|the topic","要讲的就是",1,"how they cook in a weightless environment","这个问句问到了：航天员怎样在失重的环境中做饭。后面几段讲的，也是在太空做饭的事。","话题","他们是如何在失重的环境中做饭的"] ],
   l: "文章一开头就是一个问句，所以选 C：通过提出一个问题。",
   w: {
     A: "文章开头没有讲故事。烤鸡翅的经过到第 4 段才写。",
@@ -251,7 +251,7 @@
     A: "原文没有说封闭系统能让食物更美味，只说它用来收集烟和油。",
     B: "让热空气四处流动的是 a small fan（一个小风扇），不是封闭系统。",
     C: "原文说封闭系统用来 catch smoke and oil（收集烟和油），这样烟和油就不会扩散。",
-    D: "烤箱本身没有问题。是烤箱用来解决在太空做饭的问题。" },
+    D: "原文没有说烤箱有问题，只说造出烤箱是为了 fix these problems（解决这些问题），也就是在太空做饭的难处。" },
   k: "细节理解：找封闭系统的用处",
   e: "容易错选 B，因为这一段也写了让热空气流动，但那是小风扇的用处。" },
 "39": {
@@ -259,13 +259,13 @@
   m: [
     ["17|aroma","从这里来",17,"hot wings came out of the oven","热腾腾的鸡翅刚出炉，aroma 就弥漫了整个空间站。刚烤好的鸡翅会散发出来、又能到处飘的，是香气。","香气","热腾腾的鸡翅出炉"],
     ["17|aroma","说的是同一样",19,"wonderful smell","后面航天员说，他们很喜欢这 wonderful smell（美妙的香味）。smell 是“气味”，说的就是前面的 aroma。","香气","美妙的香味"],
-    ["B|Nice smell","意思相同",19,"wonderful smell","nice 和 wonderful 都是“很好的”，smell 都是“气味”。所以 B 和这里说的是一个意思。","好闻的气味","美妙的香味"] ],
+    ["B|Nice smell","意思相同",19,"wonderful smell","nice（好闻的）和 wonderful（美妙的）都是在夸气味好，smell 就是“气味”。所以 B 和这里说的是一个意思。","好闻的气味","美妙的香味"] ],
   l: "aroma 就是后面说的“美妙的香味”，所以选 B：好闻的气味。",
   w: {
     A: "原文说烤箱里有封闭系统收集烟和油，航天员喜欢的也是香味，不是油。",
     B: "和后面的 the wonderful smell（这美妙的香味）意思一样。",
     C: "taste（味道）要吃到嘴里才知道。原文后面才说 After tasting them（尝过之后）。",
-    D: "原文说航天员 loved（很喜欢）它，浓黑的烟不会让人喜欢。" },
+    D: "原文说航天员 loved the wonderful smell（很喜欢这美妙的香味），浓黑的烟不会让人喜欢。" },
   k: "猜词义：看后面的 smell",
   e: "容易错选 C，因为鸡翅确实很好吃。但这时候鸡翅刚出炉，大家还没有尝。" },
 "40": {
@@ -336,7 +336,7 @@
   k: "七选五：引号里是谁在说话",
   e: "容易错选 E，因为它也有 I think（我认为）。但上一句说的是孩子的未来，不是学习方法。" },
 "44": {
-  ask: "这一空在第 3 段最后，后面有引号，是 Linda Miller 说的最后一句话。先看她前面几句是赞成还是反对。",
+  ask: "这一空在第 3 段最后，后面有引号，是 Linda Miller 说的最后一句话。先看她前面几句，是赞成还是反对家长逼孩子。",
   z: "人们不应该把孩子逼得这么紧",
   m: [
     ["C|shouldn't","也在反对",17,"I don't think that's fair","Linda 说这样不公平。that（这）指前面说的事：送小孩子上各种课，还总和别的孩子比较。她反对这样做，所以说 shouldn't（不应该）。","不应该","我认为这不公平"],
@@ -390,7 +390,7 @@
   m: [
     ["____","下一句的回答",5,"Yes, it is","下一句 Alex 回答 Yes, it is（是的）。回答里用 is，问的时候也要用 Is it 开头，不能用 Does it。","","是的，很热"],
     ["A|hot","真的很热",5,"about 37°C","Alex 接着说大约 37℃。这个温度很高，所以 Susa 问的是热不热，他才会说“是的”。","热","大约 37℃"],
-    ["A|it","说的是",3,"Singapore","前面 Alex 说自己在新加坡。所以 it 说的是新加坡那里的天气。","那里","新加坡"] ],
+    ["A|it","说的是",3,"Singapore","上一句 Alex 说，他们玩得很开心，七月的 Singapore（新加坡）是个好地方。所以 it 说的是新加坡那里的天气。","那里","新加坡"] ],
   l: "用 Is it 提问，天气又很热，所以选 A：那里热吗。",
   w: {
     A: "用 Is it 提问，回答是 Yes, it is（是的）。37℃ 也真的很热。",
@@ -429,11 +429,11 @@
   k: "补全对话：问天气",
   e: "容易错选 A，因为 Susa 后面说了 I like snow（我喜欢雪）。但她第一句先回答的是天气。" },
 "50": {
-  ask: "这一空是 Susa 对 Alex 的回答。先看 Alex 在上一句说了什么看法，再看 Susa 后半句和他一样不一样。",
+  ask: "这一空是 Susa 对 Alex 的回答。先看 Alex 在上一句说了什么看法，再看空格后面 Susa 的看法和他一样不一样。",
   z: "我同意你的看法",
   m: [
     ["B|agree with you","同意的是",11,"interesting","上一句 Alex 说，他觉得打雪仗很 interesting（有意思）。这是他的看法，Susa 要回答同意还是不同意。","同意你的看法","很有意思"],
-    ["It's","指的是",11,"a snowball fight","本句后半句的 It 指的是上一句说的 a snowball fight（打雪仗）。","打雪仗","打雪仗"],
+    ["It's","指的是",11,"a snowball fight","空格后面的 It 指的是上一句说的 a snowball fight（打雪仗）。所以 Susa 说很好玩的，就是打雪仗。","打雪仗","打雪仗"],
     ["____","看法一样",12,"very funny","Susa 说打雪仗 very funny（很好玩），和 Alex 说的“有意思”差不多。看法一样，就是同意。","","很好玩"] ],
   l: "两个人都觉得打雪仗好玩，所以选 B：我同意你的看法。",
   w: {
@@ -442,14 +442,14 @@
     C: "“那太糟糕了”是听到坏消息时说的，打雪仗不是坏消息。",
     D: "“这对我来说很无聊”，可后面又说很好玩，前后矛盾。" },
   k: "补全对话：同意别人的看法",
-  e: "容易只看上一句，觉得同意和不同意都可以。后半句的 very funny（很好玩）才说明她同意。" },
+  e: "容易只看上一句，觉得同意和不同意都可以。空格后面的 very funny（很好玩）才说明她同意。" },
 "51": {
   z: "兴趣",
   m: [
     ["in short videos","固定搭配",2,"showed","英语里固定说 show interest in…（对……表现出兴趣）。空格前面有 showed，后面有 in，正好是这个说法。","对短视频","表现出了"],
     ["____","感兴趣才会这样",2,"asked me to teach them","后半句说，爷爷奶奶请作者教他们记录日常生活中的点滴。他们主动要学，说明他们对短视频很感兴趣。","","让我教他们"] ],
   l: "他们主动请作者来教，说明对短视频感兴趣，所以选 interest（兴趣）。",
-  r: "interest 是名词，作 showed（表现出）的宾语，前面的 great（极大的）修饰它。这里不说有几个，所以用单数。",
+  r: "interest 是名词，作 showed（表现出）的宾语，前面的 great（极大的）修饰它。这里的“兴趣”不能一个一个地数，所以不加 s。",
   w: {
     A: ["n.","a change in… ……方面的变化","There was a big change in my grandparents' life last year.","去年，爷爷奶奶的生活有了很大的{变化}。","“对短视频表现出极大的变化”，意思说不通。"],
     B: ["n.","show interest in… 对……表现出兴趣","My grandma has a great interest in taking photos of flowers.","奶奶对拍花的照片有很大的{兴趣}。","“对短视频表现出极大的兴趣”，和后面主动要学连得上。"],
@@ -467,7 +467,7 @@
   r: "mistakes 是可数名词 mistake 的复数，作句子的主语。失误 one after another（接二连三地）发生，不止一个，所以用复数。",
   w: {
     A: ["n.","make mistakes 犯错误；by mistake 错误地、不小心","Everyone makes mistakes when they learn something new.","学新东西时，每个人都会犯{错误}。","后面写的忘按录制键、对着黑屏说话，都是失误。"],
-    B: ["n.","young people 年轻人；多个人时动词用复数","Many people share their daily life on the Internet.","许多{人}在网上分享自己的日常生活。","happened 是“发生”。人不会“发生”，意思说不通。"],
+    B: ["n.","young people 年轻人；people 作主语时，动词用复数","Many people share their daily life on the Internet.","许多{人}在网上分享自己的日常生活。","happened 是“发生”。人不会“发生”，意思说不通。"],
     C: ["n.","have a good idea 有个好主意","My grandpa had some good ideas for our family video.","爷爷对我们的家庭视频有一些好{想法}。","后面写的是爷爷做错的事，不是他想出的主意。"],
     D: ["n.","make a noise 发出声响","The old phone made strange noises last night.","昨晚，那部旧手机发出了奇怪的{声音}。","后面没有说奇怪的声音，说的是爷爷忘了按录制键。"] },
   k: "名词辨析：看后面的具体例子",
@@ -476,21 +476,21 @@
   z: "滑稽",
   m: [
     ["____","后面在说",8,"made her face look round and funny","下一句说，奶奶打开的滤镜让她的脸看起来又圆又滑稽。funny 是“滑稽的”，这一空也要说滑稽。","","让自己的脸看起来又圆又滑稽"],
-    ["____","大家都笑了",9,"making everyone laugh loudly","后面又说，奶奶发错了照片，逗得大家哈哈大笑。能让大家笑，说明她的表现很滑稽。","","逗得大家哈哈大笑"],
+    ["____","大家都笑了",9,"making everyone laugh loudly","后面又说，奶奶不小心把自己的搞笑照片发到了家庭群里，逗得大家哈哈大笑。能让大家笑，说明她的表现很滑稽。","","逗得大家哈哈大笑"],
     ["even more","和爷爷比",4,"funny","even more 是“更加”，是拿奶奶和爷爷比。第 2 段说爷爷的失误很 funny（好笑的），奶奶就是更加好笑。","更加","好笑的"] ],
   l: "奶奶的脸又圆又滑稽，还逗得大家大笑，所以选 humorously（滑稽地）。",
   r: "humorously 是副词，修饰动词 behaved（表现）。形容词 humorous（幽默的、滑稽的）后面加 ly，就变成副词。",
   w: {
     A: ["adv.","speak humorously 幽默地说话","The old man told the story humorously, and we all laughed.","那位老人{幽默地}讲了这个故事，我们都笑了。","和后面的 funny（滑稽的）、laugh（大笑）意思一致。"],
     B: ["adv.","fight bravely 勇敢地战斗","She bravely stood up and spoke in front of the class.","她{勇敢地}站起来，在全班面前讲话。","后面写的是好笑的事，不是勇敢的事。"],
-    C: ["adv.","live peacefully 平静地生活","The baby is sleeping peacefully in Grandma's arms.","宝宝正在奶奶怀里{平静地}睡着。","后面大家都在哈哈大笑，一点也不平静。"],
+    C: ["adv.","live peacefully 平静地生活","The baby is sleeping peacefully in Grandma's arms.","宝宝正在奶奶怀里{平静地}睡觉。","后面大家都在哈哈大笑，一点也不平静。"],
     D: ["adv.","ask politely 礼貌地问","He politely asked the young man to speak more slowly.","他{礼貌地}请那个年轻人说慢一点。","后面写的是好笑的事，和礼貌没有关系。"] },
   k: "副词辨析：看后面的 funny",
   e: "四个词都是副词，光看这一句选不出来。要往后看，找到 funny（滑稽的）和 laugh（大笑）。" },
 "54": {
   z: "照片",
   m: [
-    ["____","这样拍出来的",8,"turned on special filters","上一句说，奶奶经常打开 special filters（特效滤镜）。滤镜是拍照、拍视频时用的。四个选项里，只有照片和它有关。","","打开特效滤镜"],
+    ["____","这样拍出来的",8,"turned on special filters","上一句说，奶奶经常打开 special filters（特效滤镜）。滤镜是拍照、拍视频时用的。四个选项里，只有照片和滤镜有关。","","打开特效滤镜"],
     ["____","照片上的样子",8,"her face look round and funny","滤镜让她的脸看起来又圆又滑稽。拍成照片发到群里，大家一看就笑了。","","自己的脸看起来又圆又滑稽"],
     ["her","指的是",7,"Grandma","本句的 her（她），指的是这一段第一句里的 Grandma（奶奶）。a photo of her 就是“她自己的一张照片”。","自己","奶奶"] ],
   l: "用滤镜把脸拍得又圆又滑稽，发出去的是照片，所以选 photo（照片）。",
@@ -533,15 +533,16 @@
 "57": {
   z: "仔细",
   m: [
-    ["____","也很用心",13,"guided my grandparents softly","and（并）后面说，作者一路温柔地指导爷爷奶奶。这说明作者很用心，记录的时候也应该是仔细的。","","温柔地指导爷爷奶奶"],
-    ["____","也很认真",14,"corrected mistakes over and over again","下一句说，他们一遍又一遍地改正错误。这也说明，他们做视频很认真、很仔细。","","一遍又一遍地改正错误"] ],
-  l: "一遍遍改错、温柔地指导，说明作者做得很用心，所以选 careful（仔细的）。",
+    ["____","后面接的事",13,"to record the whole process","空格后面接 to record（记录）。be careful to do sth. 是“仔细地做某事”。把整个过程都记录下来，正需要仔细。","","记录下整个过程"],
+    ["____","也很认真",14,"corrected mistakes over and over again","下一句说，他们一遍又一遍地改正错误。这也说明，他们做视频很认真、很仔细。","","一遍又一遍地改正错误"],
+    ["____","也很用心",13,"guided my grandparents softly","and（并）后面说，作者一路温柔地指导爷爷奶奶。这说明作者做这件事很用心。","","温柔地指导爷爷奶奶"] ],
+  l: "记录整个过程需要仔细，后面又一遍遍地改错，所以选 careful（仔细的）。",
   r: "careful 是形容词，放在 was 后面作表语，说明作者是什么样的。be careful to do sth. 是“仔细地做某事”。",
   w: {
     A: ["adj.","be nervous about… 对……感到紧张","I felt nervous before I spoke in front of the camera.","在镜头前讲话之前，我感到很{紧张}。","作者能一路温柔地指导别人，看不出紧张。"],
     B: ["adj.","be quick to do sth. 很快就做某事","She is quick to learn how to use new apps.","她学用新软件学得很{快}。","后面说准备了好几天，还反复改错，做得并不快。"],
     C: ["adj.","be careful to do sth. 仔细地做某事","Be careful to check every word before you send the message.","发消息之前，要{仔细}检查每一个字。","和后面的反复改错、温柔指导一致，都说明很用心。"],
-    D: ["adj.","keep calm 保持镇静","Please stay calm when something goes wrong with the phone.","手机出问题时，请保持{镇静}。","这里没有让人着急的事。英语里一般也不说 be calm to do sth.。"] },
+    D: ["adj.","keep calm 保持镇静","Please stay calm when something goes wrong with the phone.","手机出问题时，请保持{镇静}。","这里没有让人着急的事。英语里一般也没有 be calm to do sth. 这种说法。"] },
   k: "形容词辨析：be careful to do",
   e: "容易错选 D，因为 calm（平静的）和温柔很像。但后面接的是 to record（记录），记录要仔细。" },
 "58": {
@@ -612,7 +613,7 @@
     A: ["conj.","when I was young 我小的时候","When I have free time, I often call my grandparents.","{当}我有空{时}，我常给爷爷奶奶打电话。","“当我们放慢脚步时，就能发现美”，意思通顺。"],
     B: ["conj.","不和 but 连用；though 和 although 意思一样","Though he was tired, he kept practicing with us.","{虽然}他很累，他还是继续和我们一起练习。","“虽然”要求前后意思相反，这里前后并不相反。"],
     C: ["conj.","unless 相当于 if not，如果不……","Unless you practice every day, you will not get better.","{除非}你每天练习，否则你不会进步。","意思会变成“不放慢脚步，才能发现美”，正好说反了。"],
-    D: ["conj.","before dinner 晚饭前","Before you post the video, check it carefully.","{在}发布视频{之前}，要仔细检查一遍。","意思会变成“还没放慢脚步，就能发现美”，不合道理。"] },
+    D: ["conj.","before you go to bed 你睡觉之前","Before you post the video, check it carefully.","{在}发布视频{之前}，要仔细检查一遍。","意思会变成“还没放慢脚步，就能发现美”，不合道理。"] },
   k: "连词辨析：当……时",
   e: "容易错选 C，因为不熟悉 unless。它的意思是“如果不”，填进去意思正好说反。" },
 "63": {
@@ -639,7 +640,7 @@
   l: "美好的回忆会一直留在脑海中，所以选 remain（留下）。",
   r: "remain 是动词，前面有 will（将会），所以用原形，不加 s，也不加 ed。主语是 Such a lovely memory（这段美好的回忆）。",
   w: {
-    A: ["v.","stop doing sth. 停止做某事","The music will stop when you touch this button.","你碰一下这个按钮，音乐就会{停止}。","后面说整个初中时光都在，回忆没有停止。"],
+    A: ["v.","stop doing sth. 停止做某事","The music will stop when you touch this button.","你碰一下这个按钮，音乐就会{停止}。","后面说，整个初中时光里回忆都在，没有停止。"],
     B: ["v.","grow up 长大；grow vegetables 种菜","These trees will grow tall in a few years.","几年后，这些树会{长}得很高。","这里说的是回忆一直都在，不是说它越长越大。"],
     C: ["v.","remain in one's mind 留在某人的脑海中","That happy day will always remain in my memory.","那快乐的一天会永远{留}在我的记忆里。","“回忆一直留在脑海中”，意思通顺，也是固定的说法。"],
     D: ["v.","wait for sb. 等某人","I will wait for you at the school gate.","我会在校门口{等}你。","回忆不会等人，意思说不通。"] },
@@ -847,7 +848,7 @@ zw: {
   "sec-4|8|touch": "点",
   "sec-4|8|round": "圆",
   "sec-4|9|by mistake": "不小心",
-  "sec-4|9|loudly": "哈哈",
+  "sec-4|9|loudly": "大#2",
   "sec-4|12|decide to do": "决定",
   "sec-4|14|over and over again": "一遍又一遍地",
   "sec-4|15|bored": "厌烦",

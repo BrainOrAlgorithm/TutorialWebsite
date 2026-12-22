@@ -410,7 +410,7 @@
   ask: "这一空是 Jack 说的话。先看 Tina 在上一句问了什么，再看本句后面的 He（他）指的是谁。",
   z: "我是和我的表（堂）兄弟一起去的",
   m: [
-    ["____","回答的是",7,"Did you go with anyone","上一句 Tina 问：你有和谁一起去吗？Jack 先说 Yes（是的），接着就要说出和谁一起去。","","你有和谁一起去吗"],
+    ["____","回答的是",7,"Did you go with anyone","上一句 Tina 问：有人和你一起去吗？Jack 先说 Yes（是的），接着就要说出和谁一起去。","","有人和你一起去吗"],
     ["He","指的是",8,"my cousin","后面的 He（他）一路上都特别兴奋。前面要先说出这个人，后面才能叫他“他”。D 选项里的 my cousin（我的表（堂）兄弟）就是他。","他","我的表（堂）兄弟"] ],
   l: "Tina 问和谁一起去，后面又说“他”很兴奋，所以要说出同去的人，选 D。",
   w: {
@@ -845,7 +845,7 @@ zw: {
   "qj-7choose5|27|heartfelt": "真挚",
   "qj-dialogue|4|enjoy oneself": "玩得特别开心",
   "qj-dialogue|5|be glad to do": "很高兴",
-  "qj-dialogue|7|anyone": "谁",
+  "qj-dialogue|7|anyone": "有人",
   "qj-dialogue|8|cousin": "表（堂）兄弟",
   "qj-dialogue|8|during": "上",
   "qj-dialogue|8|journey": "一路",

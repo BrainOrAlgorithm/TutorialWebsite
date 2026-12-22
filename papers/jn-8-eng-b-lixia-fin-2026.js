@@ -1535,8 +1535,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"More... sugar... less... pepper!\" Grandpa coughed as he said.",
-          "zh": "“多……放糖……少……放辣椒！”爷爷一边咳嗽一边说。",
+          "en": "\"More... sugar... less... pepper!\"",
+          "zh": "“多……放糖……少……放辣椒！”",
           "words": [
             {
               "w": "sugar",
@@ -1547,7 +1547,14 @@ window.JINAN_PAPERS.push({
               "w": "pepper",
               "pos": "n.",
               "zh": "辣椒；胡椒"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Grandpa coughed as he said.",
+          "zh": "爷爷一边咳嗽一边说。",
+          "words": [
             {
               "w": "cough",
               "pos": "v.",
@@ -1591,14 +1598,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"So I shouldn't give the truth unless someone asks for it?\" Frank was confused.",
-          "zh": "“那么，除非别人问我要实话，否则我就不该说实话吗？”Frank 糊涂了。",
+          "en": "\"So I shouldn't give the truth unless someone asks for it?\"",
+          "zh": "“那么，除非别人问我要实话，否则我就不该说实话吗？”",
           "words": [
             {
               "w": "unless",
               "pos": "conj.",
               "zh": "除非；如果不"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Frank was confused.",
+          "zh": "Frank 糊涂了。",
+          "words": [
             {
               "w": "confused",
               "pos": "adj.",
@@ -2256,8 +2270,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Like, 'You could have chosen anyone, but you chose me. I feel I'm luckier than anyone else.'\" Echelbarger says.",
-          "zh": "Echelbarger 说：“就好像在说：‘你本可以选择任何人，但你选了我。我觉得自己比其他任何人都幸运。’”",
+          "en": "\"Like, 'You could have chosen anyone, but you chose me.",
+          "zh": "“就好像在说：‘你本可以选择任何人，但你选了我。",
           "words": [
             {
               "w": "could have done",
@@ -2268,13 +2282,26 @@ window.JINAN_PAPERS.push({
               "w": "choose",
               "pos": "v.",
               "zh": "选择（choose-chose-chosen）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I feel I'm luckier than anyone else.'\"",
+          "zh": "我觉得自己比其他任何人都幸运。’”",
+          "words": [
             {
               "w": "lucky",
               "pos": "adj.",
               "zh": "幸运的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Echelbarger says.",
+          "zh": "Echelbarger 说。",
+          "words": []
         },
         {
           "para": 3,
