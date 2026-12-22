@@ -1,0 +1,2287 @@
+{
+ "id": "jn-9-eng-a-zhangqiu-mid-2026",
+ "unknown": [
+  "Gormley=ɡˈɔɹmli",
+  "Ivo=ˈIvO",
+  "Krekel=kɹˈɛkᵊl"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Future Inventors Challenge",
+   "key": "b607d001",
+   "text": "Future Inventors Challenge.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/b607d001.opus",
+   "ps": "fjˈuʧəɹ ɪnvˈɛntəɹz ʧˈælənʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The School Science Club holds this challenge to encourage creative thinking.",
+   "key": "654ce2de",
+   "text": "The School Science Club holds this challenge to encourage creative thinking.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/654ce2de.opus",
+   "ps": "ðə skˈul sˈIəns klˈʌb hˈOldz ðɪs ʧˈælənʤ tʊ ɪnkˈɜɹɪʤ kɹiˈATɪv θˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Students can show their ideas to the whole school.",
+   "key": "832fbf73",
+   "text": "Students can show their ideas to the whole school.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/832fbf73.opus",
+   "ps": "stˈudᵊnts kæn ʃˈO ðɛɹ Idˈiəz tə ðə hˈOl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: Friday, November 14th, 2026, 2:00 p.m. – 5:00 p.m.",
+   "key": "74971d44",
+   "text": "Time: Friday, November 14th, 2026, two p.m. to five p.m.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/74971d44.opus",
+   "ps": "tˈIm : fɹˈIdˌA , nOvˈɛmbəɹ fˌɔɹtˈinθ , twˈɛnti twˈɛnti sˈɪks , tˈu pˌiˈɛm tə fˈIv pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Science Lab",
+   "key": "826ff85b",
+   "text": "Place: School Science Lab.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/826ff85b.opus",
+   "ps": "plˈAs : skˈul sˈIəns lˈæb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Challenge Format (形式)",
+   "key": "6914432a",
+   "text": "Challenge Format.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6914432a.opus",
+   "ps": "ʧˈælənʤ fˈɔɹmˌæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Round 1: Every team shows a small invention and explains what it is used for.",
+   "key": "771c13ce",
+   "text": "Round 1: Every team shows a small invention and explains what it is used for.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/771c13ce.opus",
+   "ps": "ɹˈWnd wˈʌn : ˈɛvəɹi tˈim ʃˈOz ɐ smˈɔl ɪnvˈɛnʃən ænd ɪksplˈAnz wˌʌt ɪt ɪz jˈuzd fɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Round 2: The top 15 teams improve their ideas with help from the judges.",
+   "key": "07c574ad",
+   "text": "Round 2: The top 15 teams improve their ideas with help from the judges.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/07c574ad.opus",
+   "ps": "ɹˈWnd tˈu : ðə tˈɑp fˌɪftˈin tˈimz ɪmpɹˈuv ðɛɹ Idˈiəz wɪð hˈɛlp fɹʌm ðə ʤˈʌʤəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Round 3: The best 5 teams give a final show to win the gold award.",
+   "key": "71806f24",
+   "text": "Round 3: The best 5 teams give a final show to win the gold award.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/71806f24.opus",
+   "ps": "ɹˈWnd θɹˈi : ðə bˈɛst fˈIv tˈimz ɡˈɪv ɐ fˈInᵊl ʃˈO tə wˈɪn ðə ɡˈOld əwˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Special Requirement",
+   "key": "6199796b",
+   "text": "Special Requirement.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6199796b.opus",
+   "ps": "spˈɛʃᵊl ɹəkwˈIəɹmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Your invention must solve a real-life problem at school or at home.",
+   "key": "262a90e1",
+   "text": "Your invention must solve a real-life problem at school or at home.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/262a90e1.opus",
+   "ps": "jˌʊɹ ɪnvˈɛnʃən mˈʌst sˈɑlv ɐ ɹˌiᵊllˈIf pɹˈɑbləm æt skˈul ɔɹ æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You may take part alone or in a group of 2–3 students.",
+   "key": "8c3fe753",
+   "text": "You may take part alone or in a group of 2 to 3 students.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8c3fe753.opus",
+   "ps": "jˌu mˈA tˈAk pˈɑɹt əlˈOn ɔɹ ɪn ɐ ɡɹˈup ʌv tˈu tə θɹˈi stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Prizes",
+   "key": "052840f4",
+   "text": "Prizes.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/052840f4.opus",
+   "ps": "pɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "1st Prize: A smart robot kit.",
+   "key": "14db2b21",
+   "text": "1st Prize: A smart robot kit.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/14db2b21.opus",
+   "ps": "fˈɜɹst pɹˈIz : ɐ smˈɑɹt ɹˈObˌɑt kˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "2nd Prize: A set of science books.",
+   "key": "9621bf11",
+   "text": "2nd Prize: A set of science books.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9621bf11.opus",
+   "ps": "sˈɛkənd pɹˈIz : ɐ sˈɛt ʌv sˈIəns bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "3rd Prize: A 3D printing pen.",
+   "key": "ba706338",
+   "text": "3rd Prize: A 3D printing pen.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ba706338.opus",
+   "ps": "θˈɜɹd pɹˈIz : ɐ θɹˈi dˈi pɹˈɪntɪŋ pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "All participants will receive a Young Inventor badge (奖章).",
+   "key": "3b5998ff",
+   "text": "All participants will receive a Young Inventor badge.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3b5998ff.opus",
+   "ps": "ˈɔl pɑɹtˈɪsəpᵊnts wɪl ɹəsˈiv ɐ jˈʌŋ ɪnvˈɛntəɹ bˈæʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Notes",
+   "key": "0ff01b6a",
+   "text": "Notes.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0ff01b6a.opus",
+   "ps": "nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Open to all Grade 9 students.",
+   "key": "ec211d37",
+   "text": "Open to all Grade 9 students.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ec211d37.opus",
+   "ps": "ˈOpᵊn tʊ ˈɔl ɡɹˈAd nˈIn stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Sign up in the science office before November 7th.",
+   "key": "52366b61",
+   "text": "Sign up in the science office before November 7th.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/52366b61.opus",
+   "ps": "sˈIn ˌʌp ɪn ðə sˈIəns ˈɔfəs bəfˈɔɹ nOvˈɛmbəɹ sˈɛvənθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Bring your model or a clear drawing on the event day.",
+   "key": "f7a3c59a",
+   "text": "Bring your model or a clear drawing on the event day.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f7a3c59a.opus",
+   "ps": "bɹˈɪŋ jʊɹ mˈɑdᵊl ɔɹ ɐ klˈɪɹ dɹˈYŋ ˌɔn ði əvˈɛnt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Arrive 10 minutes before the start.",
+   "key": "0ab041cc",
+   "text": "Arrive 10 minutes before the start.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0ab041cc.opus",
+   "ps": "əɹˈIv tˈɛn mˈɪnəts bəfˈɔɹ ðə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Each team should prepare a one-minute introduction of their invention.",
+   "key": "97250c2e",
+   "text": "Each team should prepare a one-minute introduction of their invention.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/97250c2e.opus",
+   "ps": "ˈiʧ tˈim ʃˌʊd pɹipˈɛɹ ɐ wˌʌnmˈɪnət ˌɪntɹədˈʌkʃən ʌv ðɛɹ ɪnvˈɛnʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Winners will show their works at the school open day.",
+   "key": "3f20c532",
+   "text": "Winners will show their works at the school open day.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3f20c532.opus",
+   "ps": "wˈɪnəɹz wɪl ʃˈO ðɛɹ wˈɜɹks æt ðə skˈul ˈOpᵊn dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Training Memory Like a Muscle",
+   "key": "97421421",
+   "text": "Training Memory Like a Muscle.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/97421421.opus",
+   "ps": "tɹˈAnɪŋ mˈɛməɹi lˈIk ɐ mˈʌsᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Last term, I had a problem that really worried me.",
+   "key": "727303d5",
+   "text": "Last term, I had a problem that really worried me.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/727303d5.opus",
+   "ps": "lˈæst tˈɜɹm , ˌI hæd ɐ pɹˈɑbləm ðæt ɹˈiᵊli wˈɜɹid mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Before every English test, I tried to memorize dozens of new words the night before.",
+   "key": "5a79cad2",
+   "text": "Before every English test, I tried to memorize dozens of new words the night before.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5a79cad2.opus",
+   "ps": "bəfˈɔɹ ˈɛvəɹi ˈɪŋɡlɪʃ tˈɛst , ˌI tɹˈId tə mˈɛməɹˌIz dˈʌzᵊnz ʌv nˈu wˈɜɹdz ðə nˈIt bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "I spent hours reading the word lists again and again, but nothing seemed to stay.",
+   "key": "358699a7",
+   "text": "I spent hours reading the word lists again and again, but nothing seemed to stay.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/358699a7.opus",
+   "ps": "ˌI spˈɛnt ˈWəɹz ɹˈidɪŋ ðə wˈɜɹd lˈɪsts əɡˈɛn ænd əɡˈɛn , bˌʌt nˈʌθɪŋ sˈimd tə stˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "No matter how long I sat at my desk, most of the words disappeared from my mind the next morning.",
+   "key": "9f2d88b6",
+   "text": "No matter how long I sat at my desk, most of the words disappeared from my mind the next morning.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9f2d88b6.opus",
+   "ps": "nˈO mˈæTəɹ hˌW lˈɔŋ ˌI sˈæt æt mI dˈɛsk , mˈOst ʌv ðə wˈɜɹdz dˌɪsəpˈɪɹd fɹʌm mI mˈInd ðə nˈɛkst mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "My grades kept dropping, and I began to doubt my own ability.",
+   "key": "8773f618",
+   "text": "My grades kept dropping, and I began to doubt my own ability.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8773f618.opus",
+   "ps": "mˌI ɡɹˈAdz kˈɛpt dɹˈɑpɪŋ , ænd ˌI bəɡˈæn tə dˈWt mI ˈOn əbˈɪləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "One afternoon, Ms. Lin, my science teacher, noticed my trouble.",
+   "key": "0984e02b",
+   "text": "One afternoon, Ms. Lin, my science teacher, noticed my trouble.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0984e02b.opus",
+   "ps": "wˈʌn ˌæftəɹnˈun , mˈɪz lˈin , mI sˈIəns tˈiʧəɹ , nˈOTəst mI tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "She was known for her patience, so when she asked me to stay after class, I felt hopeful instead of afraid.",
+   "key": "f4e7726b",
+   "text": "She was known for her patience, so when she asked me to stay after class, I felt hopeful instead of afraid.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f4e7726b.opus",
+   "ps": "ʃˌi wʌz nˈOn fɔɹ hɜɹ pˈAʃəns , sˌO wˌɛn ʃi ˈæskt mˌi tə stˈA ˈæftəɹ klˈæs , ˌI fˈɛlt hˈOpfᵊl ɪnstˈɛd ʌv əfɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "She had helped many students before, and I trusted her advice.",
+   "key": "9e328c5e",
+   "text": "She had helped many students before, and I trusted her advice.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9e328c5e.opus",
+   "ps": "ʃˌi hæd hˈɛlpt mˈɛni stˈudᵊnts bəfˈɔɹ , ænd ˌI tɹˈʌstᵻd hɜɹ ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Memory works like a muscle,\" she said with a smile.",
+   "key": "bfe9c26f",
+   "text": "\"Memory works like a muscle,\" she said with a smile.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/bfe9c26f.opus",
+   "ps": "“ mˈɛməɹi wˈɜɹks lˈIk ɐ mˈʌsᵊl , ” ʃi sˈɛd wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"It becomes stronger through daily training, not through cramming at the last minute.\"",
+   "key": "605e6384",
+   "text": "\"It becomes stronger through daily training, not through cramming at the last minute.\"",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/605e6384.opus",
+   "ps": "“ ˌɪt bəkˈʌmz stɹˈɔŋɡəɹ θɹu dˈAli tɹˈAnɪŋ , nˌɑt θɹu kɹˈæmɪŋ æt ðə lˈæst mˈɪnət . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Her words took me by surprise.",
+   "key": "fcc8de54",
+   "text": "Her words took me by surprise.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/fcc8de54.opus",
+   "ps": "hˌɜɹ wˈɜɹdz tˈʊk mˌi bI səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Then Ms. Lin taught me a simple method: review a little each day and link new words to real life.",
+   "key": "224a5c11",
+   "text": "Then Ms. Lin taught me a simple method: review a little each day and link new words to real life.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/224a5c11.opus",
+   "ps": "ðˈɛn mˈɪz lˈin tˈɔt mˌi ɐ sˈɪmpəl mˈɛθəd : ɹəvjˈu ɐ lˈɪTᵊl ˈiʧ dˈA ænd lˈɪŋk nˈu wˈɜɹdz tə ɹˈiᵊl lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "I tried it at once.",
+   "key": "88979d63",
+   "text": "I tried it at once.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/88979d63.opus",
+   "ps": "ˌI tɹˈId ɪt æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "For example, I put sticky notes with English labels on things around my room.",
+   "key": "482af485",
+   "text": "For example, I put sticky notes with English labels on things around my room.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/482af485.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ˌI pˌʊt stˈɪki nˈOts wɪð ˈɪŋɡlɪʃ lˈAbəlz ˌɔn θˈɪŋz əɹˈWnd mI ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At first it felt strange, but soon it became part of my daily life.",
+   "key": "1901536b",
+   "text": "At first it felt strange, but soon it became part of my daily life.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1901536b.opus",
+   "ps": "ˌæt fˈɜɹst ɪt fˈɛlt stɹˈAnʤ , bˌʌt sˈun ɪt bəkˈAm pˈɑɹt ʌv mI dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Little by little, I found I could remember words without feeling stressed.",
+   "key": "7b1a7512",
+   "text": "Little by little, I found I could remember words without feeling stressed.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7b1a7512.opus",
+   "ps": "lˈɪTᵊl bI lˈɪTᵊl , ˌI fˈWnd ˌI kʊd ɹəmˈɛmbəɹ wˈɜɹdz wɪðˈWt fˈilɪŋ stɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "A month later, I got the highest score in the weekly test.",
+   "key": "9b5b8ef9",
+   "text": "A month later, I got the highest score in the weekly test.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9b5b8ef9.opus",
+   "ps": "ɐ mˈʌnθ lˈATəɹ , ˌI ɡɑt ðə hˈIᵻst skˈɔɹ ɪn ðə wˈikli tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "More importantly, I was no longer afraid of tests.",
+   "key": "07a4aee2",
+   "text": "More importantly, I was no longer afraid of tests.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/07a4aee2.opus",
+   "ps": "mˈɔɹ ɪmpˈɔɹTᵊntli , ˌI wʌz nˈO lˈɔŋɡəɹ əfɹˈAd ʌv tˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "When my classmates asked how I had improved, I simply said, \"I trained my memory like a muscle.\"",
+   "key": "576e312d",
+   "text": "When my classmates asked how I had improved, I simply said, \"I trained my memory like a muscle.\"",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/576e312d.opus",
+   "ps": "wˌɛn mI klˈæsmˌAts ˈæskt hˌW ˌI hæd ɪmpɹˈuvd , ˌI sˈɪmpli sˈɛd , “ ˌI tɹˈAnd mI mˈɛməɹi lˈIk ɐ mˈʌsᵊl . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Looking back, I understood that a small, smart habit can bring a big change.",
+   "key": "e0022a3c",
+   "text": "Looking back, I understood that a small, smart habit can bring a big change.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e0022a3c.opus",
+   "ps": "lˈʊkɪŋ bˈæk , ˌI ˌʌndəɹstˈʊd ðæt ɐ smˈɔl , smˈɑɹt hˈæbət kæn bɹˈɪŋ ɐ bˈɪɡ ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "This little change taught me more than any single lesson ever did.",
+   "key": "e9d40bad",
+   "text": "This little change taught me more than any single lesson ever did.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e9d40bad.opus",
+   "ps": "ðˌɪs lˈɪTᵊl ʧˈAnʤ tˈɔt mˌi mˈɔɹ ðən ˈɛni sˈɪŋɡᵊl lˈɛsən ˈɛvəɹ dˈɪd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Learning is not about working harder at the last moment, but about practicing wisely every single day.",
+   "key": "c4788372",
+   "text": "Learning is not about working harder at the last moment, but about practicing wisely every single day.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/c4788372.opus",
+   "ps": "lˈɜɹnɪŋ ɪz nˌɑt əbˈWt wˈɜɹkɪŋ hˈɑɹdəɹ æt ðə lˈæst mˈOmᵊnt , bˌʌt əbˈWt pɹˈæktəsɪŋ wˈIzli ˈɛvəɹi sˈɪŋɡᵊl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "GoodGym: Get Fit by Doing Good",
+   "key": "aa24c26b",
+   "text": "GoodGym: Get Fit by Doing Good.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/aa24c26b.opus",
+   "ps": "ɡˌʊdʤˈɪm : ɡˌɛt fˈɪt bI dˈuɪŋ ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Combining (结合) exercise with community service is the main task of GoodGym, an organization that encourages the UK people to get fit by doing good.",
+   "key": "19ae5872",
+   "text": "Combining exercise with community service is the main task of GoodGym, an organization that encourages the UK people to get fit by doing good.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/19ae5872.opus",
+   "ps": "kəmbˈInɪŋ ˈɛksəɹsˌIz wɪð kəmjˈunəTi sˈɜɹvəs ɪz ðə mˈAn tˈæsk ʌv ɡˌʊdʤˈɪm , ɐn ˌɔɹɡənəzˈAʃən ðæt ɪnkˈɜɹɪʤᵻz ðə jˌukˈA pˈipᵊl tə ɡɛt fˈɪt bI dˈuɪŋ ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Members of it don't need to pay for their exercise.",
+   "key": "d9ae09d8",
+   "text": "Members of it don't need to pay for their exercise.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d9ae09d8.opus",
+   "ps": "mˈɛmbəɹz ʌv ɪt dˈOnt nˈid tə pˈA fɔɹ ðɛɹ ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "All that is needed is their strong wish to walk, run or ride and willingness to do local volunteer work.",
+   "key": "0faec520",
+   "text": "All that is needed is their strong wish to walk, run or ride and willingness to do local volunteer work.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0faec520.opus",
+   "ps": "ˈɔl ðæt ɪz nˈidᵻd ɪz ðɛɹ stɹˈɔŋ wˈɪʃ tə wˈɔk , ɹˈʌn ɔɹ ɹˈId ænd wˈɪlɪŋnəs tə dˈu lˈOkəl vˌɑləntˈɪɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "GoodGym began in 2007 when Ivo Gormley, who set up the organization, started running to send a newspaper to an old person in his neighbourhood.",
+   "key": "a685fca7",
+   "text": "GoodGym began in 2007 when Ivo Gormley, who set up the organization, started running to send a newspaper to an old person in his neighbourhood.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a685fca7.opus",
+   "ps": "ɡˌʊdʤˈɪm bəɡˈæn ɪn tˈu θˈWzᵊnd sˈɛvən wˌɛn ˈIvO ɡˈɔɹmli , hˌu sˈɛt ˌʌp ði ˌɔɹɡənəzˈAʃən , stˈɑɹTᵻd ɹˈʌnɪŋ tə sˈɛnd ɐ nˈuzpˌApəɹ tə ɐn ˈOld pˈɜɹsᵊn ɪn hɪz nˈAbəɹhˌʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "At the time, Gormley wasn't doing any exercise and missed being part of a basketball team.",
+   "key": "1d25feb2",
+   "text": "At the time, Gormley wasn't doing any exercise and missed being part of a basketball team.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1d25feb2.opus",
+   "ps": "ˌæt ðə tˈIm , ɡˈɔɹmli wˈʌzᵊnt dˈuɪŋ ˈɛni ˈɛksəɹsˌIz ænd mˈɪst bˈiɪŋ pˈɑɹt ʌv ɐ bˈæskətbˌɔl tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"I just didn't like the idea of going to a gym.",
+   "key": "53706da7",
+   "text": "\"I just didn't like the idea of going to a gym.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/53706da7.opus",
+   "ps": "“ ˌI ʤˈʌst dˈɪdᵊnt lˈIk ði Idˈiə ʌv ɡˈOɪŋ tə ɐ ʤˈɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "I thought I could do something more useful with my exercise,\" he said.",
+   "key": "3dbee821",
+   "text": "I thought I could do something more useful with my exercise,\" he said.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3dbee821.opus",
+   "ps": "ˌI θˈɔt ˌI kʊd dˈu sˈʌmθˌɪŋ mˈɔɹ jˈusfᵊl wɪð mI ˈɛksəɹsˌIz , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For Gormley, he wanted to make it as easy as possible for people to stay in shape and serve the community.",
+   "key": "5830adba",
+   "text": "For Gormley, he wanted to make it as easy as possible for people to stay in shape and serve the community.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5830adba.opus",
+   "ps": "fˌɔɹ ɡˈɔɹmli , hi wˈɑntᵻd tə mˌAk ɪt æz ˈizi æz pˈɑsəbᵊl fɔɹ pˈipᵊl tə stˈA ɪn ʃˈAp ænd sˈɜɹv ðə kəmjˈunəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"If you are interested, you can have a try,\" Gormley said.",
+   "key": "856aab95",
+   "text": "\"If you are interested, you can have a try,\" Gormley said.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/856aab95.opus",
+   "ps": "“ ˌɪf ju ɑɹ ˈɪntɹəstᵻd , ju kæn hæv ɐ tɹˈI , ” ɡˈɔɹmli sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"You don't have to come back if you don't like it.",
+   "key": "111d00ea",
+   "text": "\"You don't have to come back if you don't like it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/111d00ea.opus",
+   "ps": "“ jˌu dˈOnt hæv tə kˈʌm bˈæk ɪf ju dˈOnt lˈIk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It's a really easy way to take part.\"",
+   "key": "85c6ef52",
+   "text": "It's a really easy way to take part.\"",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/85c6ef52.opus",
+   "ps": "ˌɪts ɐ ɹˈiᵊli ˈizi wˈA tə tˈAk pˈɑɹt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The chance to meet people is a key part that attracts members, Gormley said.",
+   "key": "ba4f523e",
+   "text": "The chance to meet people is a key part that attracts members, Gormley said.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ba4f523e.opus",
+   "ps": "ðə ʧˈæns tə mˈit pˈipᵊl ɪz ɐ kˈi pˈɑɹt ðæt ətɹˈækts mˈɛmbəɹz , ɡˈɔɹmli sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "He said a recent survey showed that many young people wanted to get away from phone screens and to have more in-person communication.",
+   "key": "84a07a87",
+   "text": "He said a recent survey showed that many young people wanted to get away from phone screens and to have more in-person communication.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/84a07a87.opus",
+   "ps": "hˌi sˈɛd ɐ ɹˈisᵊnt sˈɜɹvˌA ʃˈOd ðæt mˈɛni jˈʌŋ pˈipᵊl wˈɑntᵻd tə ɡɛt əwˈA fɹʌm fˈOn skɹˈinz ænd tə hæv mˈɔɹ ɪnpˈɜɹsᵊn kəmjˌunəkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Members of GoodGym sometimes have dinner together when their volunteer work is done.",
+   "key": "4d31f540",
+   "text": "Members of GoodGym sometimes have dinner together when their volunteer work is done.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4d31f540.opus",
+   "ps": "mˈɛmbəɹz ʌv ɡˌʊdʤˈɪm sˈʌmtˌImz hæv dˈɪnəɹ təɡˈɛðəɹ wˌɛn ðɛɹ vˌɑləntˈɪɹ wˈɜɹk ɪz dˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Christian Krekel, from the London School of Economics, spent two years studying if GoodGym's combination of volunteering and exercise can do extra good to mental health.",
+   "key": "29f24bbb",
+   "text": "Christian Krekel, from the London School of Economics, spent two years studying if GoodGym's combination of volunteering and exercise can do extra good to mental health.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/29f24bbb.opus",
+   "ps": "kɹˈɪsʧən kɹˈɛkᵊl , fɹʌm ðə lˈʌndən skˈul ʌv ˌɛkənˈɑmɪks , spˈɛnt tˈu jˈɪɹz stˈʌdiɪŋ ɪf ɡˌʊdʤˈɪmz kˌɑmbənˈAʃən ʌv vˌɑləntˈɪɹɪŋ ænd ˈɛksəɹsˌIz kæn dˈu ˈɛkstɹə ɡˈʊd tə mˈɛntᵊl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"We are very glad to find improvements in all six parts of mental health, with 3,600 members reporting feeling less lonely and more satisfied with their lives.",
+   "key": "cd84100b",
+   "text": "\"We are very glad to find improvements in all six parts of mental health, with 3,600 members reporting feeling less lonely and more satisfied with their lives.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/cd84100b.opus",
+   "ps": "“ wˌi ɑɹ vˈɛɹi ɡlˈæd tə fˈInd ɪmpɹˈuvmənts ɪn ˈɔl sˈɪks pˈɑɹts ʌv mˈɛntᵊl hˈɛlθ , wɪð θɹˈi θˈWzᵊnd sˈɪks hˈʌndɹəd mˈɛmbəɹz ɹᵻpˈɔɹTɪŋ fˈilɪŋ lˈɛs lˈOnli ænd mˈɔɹ sˈæTəsfˌId wɪð ðɛɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "They also feel more closely connected with others,\" Krekel said.",
+   "key": "77e69e6b",
+   "text": "They also feel more closely connected with others,\" Krekel said.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/77e69e6b.opus",
+   "ps": "ðˌA ˈɔlsO fˈil mˈɔɹ klˈOsli kənˈɛktᵻd wɪð ˈʌðəɹz , ” kɹˈɛkᵊl sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Recycling: New Life of Waste Plastic",
+   "key": "a1f18e26",
+   "text": "Recycling: New Life of Waste Plastic.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a1f18e26.opus",
+   "ps": "ɹisˈIkᵊlɪŋ : nˈu lˈIf ʌv wˈAst plˈæstɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Plastic production has been rising since the end of World War II.",
+   "key": "f6d298cd",
+   "text": "Plastic production has been rising since the end of World War two.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f6d298cd.opus",
+   "ps": "plˈæstɪk pɹədˈʌkʃən hæz bɪn ɹˈIzɪŋ sˈɪns ði ˈɛnd ʌv wˈɜɹld wˈɔɹ tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Plastic has greatly influenced modern life.",
+   "key": "8b746a21",
+   "text": "Plastic has greatly influenced modern life.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8b746a21.opus",
+   "ps": "plˈæstɪk hæz ɡɹˈAtli ˈɪnflʊənst mˈɑdəɹn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It is widely used in clothing, electronic goods, cars and healthcare.",
+   "key": "f6ff2211",
+   "text": "It is widely used in clothing, electronic goods, cars and healthcare.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f6ff2211.opus",
+   "ps": "ˌɪt ɪz wˈIdli jˈuzd ɪn klˈOðɪŋ , əlˌɛktɹˈɑnɪk ɡˈʊdz , kˈɑɹz ænd hˈɛlθkˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In fact, plastic is not a single material.",
+   "key": "5d38866b",
+   "text": "In fact, plastic is not a single material.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5d38866b.opus",
+   "ps": "ɪn fˈækt , plˈæstɪk ɪz nˌɑt ɐ sˈɪŋɡᵊl mətˈɪɹiəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "A study shows that 16,000 different chemicals are used in making plastics.",
+   "key": "0519682b",
+   "text": "A study shows that 16,000 different chemicals are used in making plastics.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0519682b.opus",
+   "ps": "ɐ stˈʌdi ʃˈOz ðæt sˌɪkstˈin θˈWzᵊnd dˈɪfəɹənt kˈɛməkᵊlz ɑɹ jˈuzd ɪn mˈAkɪŋ plˈæstɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "When plastic ends up in nature, it can take hundreds of years to break down.",
+   "key": "af1c3c32",
+   "text": "When plastic ends up in nature, it can take hundreds of years to break down.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/af1c3c32.opus",
+   "ps": "wˌɛn plˈæstɪk ˈɛndz ˌʌp ɪn nˈAʧəɹ , ɪt kæn tˈAk hˈʌndɹədz ʌv jˈɪɹz tə bɹˈAk dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It pollutes soil and water.",
+   "key": "8377e659",
+   "text": "It pollutes soil and water.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8377e659.opus",
+   "ps": "ˌɪt pəlˈuts sˈYl ænd wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "People have realized the plastic pollution problem.",
+   "key": "a9599a96",
+   "text": "People have realized the plastic pollution problem.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a9599a96.opus",
+   "ps": "pˈipᵊl hæv ɹˈiəlˌIzd ðə plˈæstɪk pəlˈuʃən pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Thanks to modern recycling technology, we see products made from recycled plastic—from T-shirts to bags to building materials.",
+   "key": "42a80c2a",
+   "text": "Thanks to modern recycling technology, we see products made from recycled plastic, from T-shirts to bags to building materials.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/42a80c2a.opus",
+   "ps": "θˈæŋks tə mˈɑdəɹn ɹisˈIkᵊlɪŋ tɛknˈɑləʤi , wi sˈi pɹˈɑdˌʌkts mˌAd fɹʌm ɹisˈIkᵊld plˈæstɪk , fɹʌm tˈiʃˌɜɹts tə bˈæɡz tə bˈɪldɪŋ mətˈɪɹiəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is the magic of turning waste plastic into valuable products.",
+   "key": "844b1279",
+   "text": "This is the magic of turning waste plastic into valuable products.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/844b1279.opus",
+   "ps": "ðˌɪs ɪz ðə mˈæʤɪk ʌv tˈɜɹnɪŋ wˈAst plˈæstɪk ˈɪntu vˈæljəwəbᵊl pɹˈɑdˌʌkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Scientists are developing more and more effective methods to recycle waste plastic.",
+   "key": "82ec152d",
+   "text": "Scientists are developing more and more effective methods to recycle waste plastic.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/82ec152d.opus",
+   "ps": "sˈIəntɪsts ɑɹ dəvˈɛləpɪŋ mˈɔɹ ænd mˈɔɹ əfˈɛktɪv mˈɛθədz tə ɹisˈIkᵊl wˈAst plˈæstɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For example, researchers break down plastics into reusable chemicals by using heat, pressure and a kind of special water.",
+   "key": "833b4e80",
+   "text": "For example, researchers break down plastics into reusable chemicals by using heat, pressure and a kind of special water.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/833b4e80.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɹəsˈɜɹʧəɹz bɹˈAk dˌWn plˈæstɪks ˈɪntu ɹijˈuzəbᵊl kˈɛməkᵊlz bI jˈuzɪŋ hˈit , pɹˈɛʃəɹ ænd ɐ kˈInd ʌv spˈɛʃᵊl wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Another technology creates a plastic mix to break down waste plastic into oil for new plastics.",
+   "key": "189f206c",
+   "text": "Another technology creates a plastic mix to break down waste plastic into oil for new plastics.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/189f206c.opus",
+   "ps": "ənˈʌðəɹ tɛknˈɑləʤi kɹiˈAts ɐ plˈæstɪk mˈɪks tə bɹˈAk dˌWn wˈAst plˈæstɪk ˈɪntu ˈYl fɔɹ nˈu plˈæstɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Scientists also use electric current (电流) to turn waste plastic into high quality graphene (石墨烯).",
+   "key": "dfd075f6",
+   "text": "Scientists also use electric current to turn waste plastic into high quality graphene.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/dfd075f6.opus",
+   "ps": "sˈIəntɪsts ˈɔlsO jˈuz əlˈɛktɹɪk kˈɜɹənt tə tˈɜɹn wˈAst plˈæstɪk ˈɪntu hˈI kwˈɑləTi ɡɹˈæfˌin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The graphene helps to develop new cancer treatments.",
+   "key": "918298d9",
+   "text": "The graphene helps to develop new cancer treatments.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/918298d9.opus",
+   "ps": "ðə ɡɹˈæfˌin hˈɛlps tə dəvˈɛləp nˈu kˈænsəɹ tɹˈitmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Recycling reduces the need to produce new plastic from oil.",
+   "key": "2c869da0",
+   "text": "Recycling reduces the need to produce new plastic from oil.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/2c869da0.opus",
+   "ps": "ɹisˈIkᵊlɪŋ ɹədˈusᵻz ðə nˈid tə pɹədˈus nˈu plˈæstɪk fɹʌm ˈYl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Besides, it helps to control environmental pollution.",
+   "key": "4a5b871d",
+   "text": "Besides, it helps to control environmental pollution.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4a5b871d.opus",
+   "ps": "bəsˈIdz , ɪt hˈɛlps tə kəntɹˈOl ənvˌIɹənmˈɛntᵊl pəlˈuʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, recycling plastic is not always easy.",
+   "key": "802d5ef3",
+   "text": "However, recycling plastic is not always easy.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/802d5ef3.opus",
+   "ps": "hWˈɛvəɹ , ɹisˈIkᵊlɪŋ plˈæstɪk ɪz nˌɑt ˈɔlwˌAz ˈizi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Different types of waste plastics must be separated and well cleaned.",
+   "key": "6c5c8895",
+   "text": "Different types of waste plastics must be separated and well cleaned.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6c5c8895.opus",
+   "ps": "dˈɪfəɹənt tˈIps ʌv wˈAst plˈæstɪks mˈʌst bi sˈɛpəɹˌATᵻd ænd wˈɛl klˈind ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "China has been stressing the importance of recycling and has taken action to improve it.",
+   "key": "0f2785d4",
+   "text": "China has been stressing the importance of recycling and has taken action to improve it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0f2785d4.opus",
+   "ps": "ʧˈInə hæz bɪn stɹˈɛsɪŋ ði ɪmpˈɔɹtᵊns ʌv ɹisˈIkᵊlɪŋ ænd hæz tˈAkən ˈækʃən tʊ ɪmpɹˈuv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Many schools try to encourage students to recycle properly.",
+   "key": "7b98ac53",
+   "text": "Many schools try to encourage students to recycle properly.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7b98ac53.opus",
+   "ps": "mˈɛni skˈulz tɹˈI tʊ ɪnkˈɜɹɪʤ stˈudᵊnts tə ɹisˈIkᵊl pɹˈɑpəɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For example, students may get an award, such as a small toy or a pencil, for putting empty bottles into smart recycling machines.",
+   "key": "f48dd4c8",
+   "text": "For example, students may get an award, such as a small toy or a pencil, for putting empty bottles into smart recycling machines.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f48dd4c8.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , stˈudᵊnts mˈA ɡɛt ɐn əwˈɔɹd , sˈʌʧ æz ɐ smˈɔl tˈY ɔɹ ɐ pˈɛnsᵊl , fɔɹ pˈʊTɪŋ ˈɛmpti bˈɑTəlz ˈɪntu smˈɑɹt ɹisˈIkᵊlɪŋ məʃˈinz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Factories are encouraged to use recycled materials in their products.",
+   "key": "dab17492",
+   "text": "Factories are encouraged to use recycled materials in their products.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/dab17492.opus",
+   "ps": "fˈæktəɹiz ɑɹ ɪnkˈɜɹɪʤd tə jˈuz ɹisˈIkᵊld mətˈɪɹiəlz ɪn ðɛɹ pɹˈɑdˌʌkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "With each recycled bottle, China moves one step closer to a future where nothing is truly wasted—everything is just waiting for its next use.",
+   "key": "87459bf2",
+   "text": "With each recycled bottle, China moves one step closer to a future where nothing is truly wasted, everything is just waiting for its next use.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/87459bf2.opus",
+   "ps": "wˌɪð ˈiʧ ɹisˈIkᵊld bˈɑTəl , ʧˈInə mˈuvz wˈʌn stˈɛp klˈOsəɹ tə ɐ fjˈuʧəɹ wˌɛɹ nˈʌθɪŋ ɪz tɹˈuli wˈAstᵻd , ˈɛvəɹiθˌɪŋ ɪz ʤˈʌst wˈATɪŋ fɔɹ ɪts nˈɛkst jˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "How Conversations Work: Taking Turns",
+   "key": "8c266004",
+   "text": "How Conversations Work: Taking Turns.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8c266004.opus",
+   "ps": "hˌW kˌɑnvəɹsˈAʃənz wˈɜɹk : tˈAkɪŋ tˈɜɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We use language for all kinds of reasons, but the major one is to talk to each other.",
+   "key": "3049ff4f",
+   "text": "We use language for all kinds of reasons, but the major one is to talk to each other.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3049ff4f.opus",
+   "ps": "wˌi jˈuz lˈæŋɡwɪʤ fɔɹ ˈɔl kˈIndz ʌv ɹˈizᵊnz , bˌʌt ðə mˈAʤəɹ wˈʌn ɪz tə tˈɔk tʊ ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things.",
+   "key": "dd118c56",
+   "text": "We use it to have a chat, play a game, tell jokes, ask for help, and do a thousand other things.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/dd118c56.opus",
+   "ps": "wˌi jˈuz ɪt tə hæv ɐ ʧˈæt , plˈA ɐ ɡˈAm , tˈɛl ʤˈOks , ˈæsk fɔɹ hˈɛlp , ænd dˈu ɐ θˈWzᵊnd ˈʌðəɹ θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "None of these could happen without language.",
+   "key": "74de891e",
+   "text": "None of these could happen without language.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/74de891e.opus",
+   "ps": "nˈʌn ʌv ðiz kʊd hˈæpən wɪðˈWt lˈæŋɡwɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "The everyday use of language is to have conversations with each other.",
+   "key": "50b64409",
+   "text": "The everyday use of language is to have conversations with each other.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/50b64409.opus",
+   "ps": "ði ˈɛvɹidˌA jˈus ʌv lˈæŋɡwɪʤ ɪz tə hæv kˌɑnvəɹsˈAʃənz wɪð ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Having a conversation seems like the most natural thing in the world.",
+   "key": "67a9f4bd",
+   "text": "Having a conversation seems like the most natural thing in the world.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/67a9f4bd.opus",
+   "ps": "hˈævɪŋ ɐ kˌɑnvəɹsˈAʃən sˈimz lˈIk ðə mˈOst nˈæʧəɹᵊl θˈɪŋ ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We don't think twice about it now.",
+   "key": "d483bebf",
+   "text": "We don't think twice about it now.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d483bebf.opus",
+   "ps": "wˌi dˈOnt θˈɪŋk twˈIs əbˈWt ɪt nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "But it wasn't always that way.",
+   "key": "b44ba1ca",
+   "text": "But it wasn't always that way.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/b44ba1ca.opus",
+   "ps": "bˌʌt ɪt wˈʌzᵊnt ˈɔlwˌAz ðˈæt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We had to learn how to do it.",
+   "key": "69a802a2",
+   "text": "We had to learn how to do it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/69a802a2.opus",
+   "ps": "wˌi hæd tə lˈɜɹn hˌW tə dˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We had to learn rules.",
+   "key": "e6f11aa6",
+   "text": "We had to learn rules.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e6f11aa6.opus",
+   "ps": "wˌi hæd tə lˈɜɹn ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "What's the most basic rule of having a successful conversation?",
+   "key": "86adb7c0",
+   "text": "What's the most basic rule of having a successful conversation?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/86adb7c0.opus",
+   "ps": "wˌʌts ðə mˈOst bˈAsɪk ɹˈul ʌv hˈævɪŋ ɐ səksˈɛsfᵊl kˌɑnvəɹsˈAʃən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We take turns.",
+   "key": "8488fca6",
+   "text": "We take turns.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8488fca6.opus",
+   "ps": "wˌi tˈAk tˈɜɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "I speak and then you do and then I do and then you do.",
+   "key": "52f04308",
+   "text": "I speak and then you do and then I do and then you do.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/52f04308.opus",
+   "ps": "ˌI spˈik ænd ðˈɛn ju dˈu ænd ðˈɛn ˌI dˈu ænd ðˈɛn ju dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We don't speak at the same time.",
+   "key": "052a83e4",
+   "text": "We don't speak at the same time.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/052a83e4.opus",
+   "ps": "wˌi dˈOnt spˈik æt ðə sˈAm tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "In an argument, we do sometimes hear a lot of people speaking together.",
+   "key": "4c569f8d",
+   "text": "In an argument, we do sometimes hear a lot of people speaking together.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4c569f8d.opus",
+   "ps": "ɪn ɐn ˈɑɹɡjəmənt , wi dˈu sˈʌmtˌImz hˈɪɹ ɐ lˈɑt ʌv pˈipᵊl spˈikɪŋ təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "But once the argument ends, everyone takes turns again.",
+   "key": "ecc019da",
+   "text": "But once the argument ends, everyone takes turns again.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ecc019da.opus",
+   "ps": "bˌʌt wˈʌns ði ˈɑɹɡjəmənt ˈɛndz , ˈɛvɹiwən tˈAks tˈɜɹnz əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "This is especially important if there are several people taking part in a conversation.",
+   "key": "bca7b130",
+   "text": "This is especially important if there are several people taking part in a conversation.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/bca7b130.opus",
+   "ps": "ðˌɪs ɪz əspˈɛʃəli ɪmpˈɔɹtᵊnt ɪf ðɛɹ ɑɹ sˈɛvəɹəl pˈipᵊl tˈAkɪŋ pˈɑɹt ɪn ɐ kˌɑnvəɹsˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Imagine: you're in the street talking to three other people about the latest film Dear You.",
+   "key": "680721b5",
+   "text": "Imagine: you're in the street talking to three other people about the latest film Dear You.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/680721b5.opus",
+   "ps": "ɪmˈæʤən : jʊɹ ɪn ðə stɹˈit tˈɔkɪŋ tə θɹˈi ˈʌðəɹ pˈipᵊl əbˈWt ðə lˈATᵻst fˈɪlm dˈɪɹ jˌu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Everyone has got something to say about it.",
+   "key": "a70e1430",
+   "text": "Everyone has got something to say about it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a70e1430.opus",
+   "ps": "ˈɛvɹiwən hæz ɡɑt sˈʌmθˌɪŋ tə sˈA əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If it's going to be a successful conversation, then all four of you need to get the chance to have your say.",
+   "key": "4a7c4f66",
+   "text": "If it's going to be a successful conversation, then all four of you need to get the chance to have your say.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4a7c4f66.opus",
+   "ps": "ˌɪf ɪts ɡˈOɪŋ tə bi ɐ səksˈɛsfᵊl kˌɑnvəɹsˈAʃən , ðˈɛn ˈɔl fˈɔɹ ʌv ju nˈid tə ɡɛt ðə ʧˈæns tə hæv jʊɹ sˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If that happens, everyone's happy.",
+   "key": "1559f85f",
+   "text": "If that happens, everyone's happy.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1559f85f.opus",
+   "ps": "ˌɪf ðˈæt hˈæpənz , ˈɛvɹiwənz hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If that doesn't happen, you can end up feeling quite mad.",
+   "key": "6ed0ea38",
+   "text": "If that doesn't happen, you can end up feeling quite mad.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6ed0ea38.opus",
+   "ps": "ˌɪf ðˈæt dˈʌzᵊnt hˈæpən , ju kæn ˈɛnd ˌʌp fˈilɪŋ kwˈIt mˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Turn-taking doesn't come naturally.",
+   "key": "2f226117",
+   "text": "Turn-taking doesn't come naturally.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/2f226117.opus",
+   "ps": "tˌɜɹntˈAkɪŋ dˈʌzᵊnt kˈʌm nˈæʧəɹəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We have to learn how to do it.",
+   "key": "c35bac05",
+   "text": "We have to learn how to do it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/c35bac05.opus",
+   "ps": "wˌi hæv tə lˈɜɹn hˌW tə dˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "And babies start that learning process very early on, during the first year of life.",
+   "key": "71f08244",
+   "text": "And babies start that learning process very early on, during the first year of life.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/71f08244.opus",
+   "ps": "ˌænd bˈAbiz stˈɑɹt ðæt lˈɜɹnɪŋ pɹˈɑsˌɛs vˈɛɹi ˈɜɹli ˌɔn , dˈʊɹɪŋ ðə fˈɜɹst jˈɪɹ ʌv lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "They hear their mother talking... they coo or babble... the mother replies... they coo or babble again... the mother replies again.",
+   "key": "48e4c140",
+   "text": "They hear their mother talking... they coo or babble... the mother replies... they coo or babble again... the mother replies again.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/48e4c140.opus",
+   "ps": "ðˌA hˈɪɹ ðɛɹ mˈʌðəɹ tˈɔkɪŋ . . . ðA kˈu ɔɹ bˈæbᵊl . . . ðə mˈʌðəɹ ɹᵻplˈIz . . . ðA kˈu ɔɹ bˈæbᵊl əɡˈɛn . . . ðə mˈʌðəɹ ɹᵻplˈIz əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Listen-speak-listen-speak-listen.",
+   "key": "7bb916be",
+   "text": "Listen-speak-listen-speak-listen.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7bb916be.opus",
+   "ps": "lˈɪsᵊnspˌiklˈɪsᵊnspˌiklˈɪsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "That's the key of any conversation.",
+   "key": "185cd72a",
+   "text": "That's the key of any conversation.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/185cd72a.opus",
+   "ps": "ðˈæts ðə kˈi ʌv ˈɛni kˌɑnvəɹsˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "We have to learn to be listeners as well as speakers.",
+   "key": "a0474aa5",
+   "text": "We have to learn to be listeners as well as speakers.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a0474aa5.opus",
+   "ps": "wˌi hæv tə lˈɜɹn tə bi lˈɪsᵊnəɹz æz wˈɛl æz spˈikəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Speech about Great Minds",
+   "key": "8e827dea",
+   "text": "Speech about Great Minds.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8e827dea.opus",
+   "ps": "spˈiʧ əbˈWt ɡɹˈAt mˈIndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Hi, Li Hua. You just attended the speech about great minds. What do you think of it?",
+   "key": "7c2f6b81",
+   "text": "A: Hi, Li Hua. You just attended the speech about great minds. What do you think of it?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7c2f6b81.opus",
+   "ps": "ˈA : hˈI , lˈi hwˈɑ . jˌu ʤˈʌst ətˈɛndᵻd ðə spˈiʧ əbˈWt ɡɹˈAt mˈIndz . wˌʌt dˈu ju θˈɪŋk ʌv ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: It is really amazing. I'm deeply moved by those thinkers' stories.",
+   "key": "aee03e69",
+   "text": "B: It is really amazing. I'm deeply moved by those thinkers' stories.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/aee03e69.opus",
+   "ps": "bˈi : ˌɪt ɪz ɹˈiᵊli əmˈAzɪŋ . ˌIm dˈipli mˈuvd bI ðOz θˈɪŋkəɹz stˈɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: What did you use to believe?",
+   "key": "a537cf63",
+   "text": "A: What did you use to believe?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a537cf63.opus",
+   "ps": "ˈA : wˌʌt dˈɪd ju jˈus tə bəlˈiv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I used to think great ideas only belong to geniuses.",
+   "key": "be06fce4",
+   "text": "B: I used to think great ideas only belong to geniuses.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/be06fce4.opus",
+   "ps": "bˈi : ˌI jˈust tə θˈɪŋk ɡɹˈAt Idˈiəz ˈOnli bəlˈɔŋ tə ʤˈinjəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: What do you learn from it now?",
+   "key": "9adb70de",
+   "text": "A: What do you learn from it now?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9adb70de.opus",
+   "ps": "ˈA : wˌʌt dˈu ju lˈɜɹn fɹʌm ɪt nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Now I realize good ideas come from hard work and careful thinking.",
+   "key": "54a03220",
+   "text": "B: Now I realize good ideas come from hard work and careful thinking.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/54a03220.opus",
+   "ps": "bˈi : nˈW ˌI ɹˈiəlˌIz ɡˈʊd Idˈiəz kˈʌm fɹʌm hˈɑɹd wˈɜɹk ænd kˈɛɹfᵊl θˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Do you have any small creative ideas in your daily life?",
+   "key": "f50890d8",
+   "text": "A: Do you have any small creative ideas in your daily life?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f50890d8.opus",
+   "ps": "ˈA : dˈu ju hæv ˈɛni smˈɔl kɹiˈATɪv Idˈiəz ɪn jʊɹ dˈAli lˈIf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Yes. I have an idea for our class waste-recycling box.",
+   "key": "7edb5f92",
+   "text": "B: Yes. I have an idea for our class waste-recycling box.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7edb5f92.opus",
+   "ps": "bˈi : jˈɛs . ˌI hæv ɐn Idˈiə fɔɹ ˌWəɹ klˈæs wˌAstɹisˈIkᵊlɪŋ bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Sounds great! Will you try to make your idea come true?",
+   "key": "7511326c",
+   "text": "A: Sounds great! Will you try to make your idea come true?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7511326c.opus",
+   "ps": "ˈA : sˈWndz ɡɹˈAt ! wˌɪl ju tɹˈI tə mˌAk jʊɹ Idˈiə kˈʌm tɹˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Sure. I will take small steps to test my idea.",
+   "key": "69167b78",
+   "text": "B: Sure. I will take small steps to test my idea.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/69167b78.opus",
+   "ps": "bˈi : ʃˈʊɹ . ˌI wɪl tˈAk smˈɔl stˈɛps tə tˈɛst mI Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The Great Wall: A Cultural Treasure",
+   "key": "2203335b",
+   "text": "The Great Wall: A Cultural Treasure.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/2203335b.opus",
+   "ps": "ðə ɡɹˈAt wˈɔl : ˈA kˈʌlʧəɹəl tɹˈɛʒəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The Great Wall is one of the greatest man-made wonders in the world.",
+   "key": "1cd83abc",
+   "text": "The Great Wall is one of the greatest man-made wonders in the world.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1cd83abc.opus",
+   "ps": "ðə ɡɹˈAt wˈɔl ɪz wˈʌn ʌv ðə ɡɹˈATᵻst mˈænmˌAd wˈʌndəɹz ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was mainly built to protect the country against enemies in ancient times.",
+   "key": "a50076b6",
+   "text": "It was mainly built to protect the country against enemies in ancient times.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a50076b6.opus",
+   "ps": "ˌɪt wʌz mˈAnli bˈɪlt tə pɹətˈɛkt ðə kˈʌntɹi əɡˈɛnst ˈɛnəmiz ɪn ˈAnʧənt tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Thousands of workers spent hundreds of years building this huge project.",
+   "key": "704e7b3e",
+   "text": "Thousands of workers spent hundreds of years building this huge project.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/704e7b3e.opus",
+   "ps": "θˈWzᵊndz ʌv wˈɜɹkəɹz spˈɛnt hˈʌndɹədz ʌv jˈɪɹz bˈɪldɪŋ ðɪs hjˈuʤ pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Most parts of the Great Wall are made of stones and bricks.",
+   "key": "5b626cf8",
+   "text": "Most parts of the Great Wall are made of stones and bricks.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5b626cf8.opus",
+   "ps": "mˈOst pˈɑɹts ʌv ðə ɡɹˈAt wˈɔl ɑɹ mˌAd ʌv stˈOnz ænd bɹˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some sections lie on the high mountains.",
+   "key": "a69d5867",
+   "text": "Some sections lie on the high mountains.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a69d5867.opus",
+   "ps": "sˌʌm sˈɛkʃənz lˈI ˌɔn ðə hˈI mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When you stand on the wall, you can enjoy wonderful views of valleys and hills around you.",
+   "key": "eeb6432a",
+   "text": "When you stand on the wall, you can enjoy wonderful views of valleys and hills around you.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/eeb6432a.opus",
+   "ps": "wˌɛn ju stˈænd ˌɔn ðə wˈɔl , ju kæn ɪnʤˈY wˈʌndəɹfᵊl vjˈuz ʌv vˈæliz ænd hˈɪlz əɹˈWnd ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many visitors feel shocked at how ancient Chinese people complete such a great building without modern machines.",
+   "key": "f5f9c4dc",
+   "text": "Many visitors feel shocked at how ancient Chinese people complete such a great building without modern machines.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f5f9c4dc.opus",
+   "ps": "mˈɛni vˈɪzəTəɹz fˈil ʃˈɑkt æt hˌW ˈAnʧənt ʧˌInˈiz pˈipᵊl kəmplˈit sˈʌʧ ɐ ɡɹˈAt bˈɪldɪŋ wɪðˈWt mˈɑdəɹn məʃˈinz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Today, lots of visitors from home and abroad travel to the Great Wall every year.",
+   "key": "e8b3a3a8",
+   "text": "Today, lots of visitors from home and abroad travel to the Great Wall every year.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e8b3a3a8.opus",
+   "ps": "tədˈA , lˈɑts ʌv vˈɪzəTəɹz fɹʌm hˈOm ænd əbɹˈɔd tɹˈævᵊl tə ðə ɡɹˈAt wˈɔl ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "However, centuries of wind and rain have damaged some parts of the wall.",
+   "key": "2e0c08d6",
+   "text": "However, centuries of wind and rain have damaged some parts of the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/2e0c08d6.opus",
+   "ps": "hWˈɛvəɹ , sˈɛnʧəɹiz ʌv wˈɪnd ænd ɹˈAn hæv dˈæmɪʤd sˌʌm pˈɑɹts ʌv ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some stones are broken or even lost.",
+   "key": "8c9da3bf",
+   "text": "Some stones are broken or even lost.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8c9da3bf.opus",
+   "ps": "sˌʌm stˈOnz ɑɹ bɹˈOkən ɔɹ ˈivən lˈɔst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "People once wrote or drew on the bricks, which did great harm to this cultural relic.",
+   "key": "a145e880",
+   "text": "People once wrote or drew on the bricks, which did great harm to this cultural relic.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a145e880.opus",
+   "ps": "pˈipᵊl wˈʌns ɹˈOt ɔɹ dɹˈu ˌɔn ðə bɹˈɪks , wˌɪʧ dˈɪd ɡɹˈAt hˈɑɹm tə ðɪs kˈʌlʧəɹəl ɹˈɛlɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Luckily, more and more people have realized its value.",
+   "key": "9913d01f",
+   "text": "Luckily, more and more people have realized its value.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9913d01f.opus",
+   "ps": "lˈʌkəli , mˈɔɹ ænd mˈɔɹ pˈipᵊl hæv ɹˈiəlˌIzd ɪts vˈælju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Local governments take action to guard the old wall.",
+   "key": "c862cb09",
+   "text": "Local governments take action to guard the old wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/c862cb09.opus",
+   "ps": "lˈOkəl ɡˈʌvəɹnmənts tˈAk ˈækʃən tə ɡˈɑɹd ði ˈOld wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Experts also give advice on repair work.",
+   "key": "b2cfc575",
+   "text": "Experts also give advice on repair work.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/b2cfc575.opus",
+   "ps": "ˈɛkspˌɜɹts ˈɔlsO ɡˈɪv ədvˈIs ˌɔn ɹəpˈɛɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tourists are asked not to paint or damage any part of it.",
+   "key": "3d14a96d",
+   "text": "Tourists are asked not to paint or damage any part of it.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3d14a96d.opus",
+   "ps": "tˈʊɹɪsts ɑɹ ˈæskt nˌɑt tə pˈAnt ɔɹ dˈæmɪʤ ˈɛni pˈɑɹt ʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The Great Wall is not only a physical wall, but also a sign of the spirit of Chinese people.",
+   "key": "376e8650",
+   "text": "The Great Wall is not only a physical wall, but also a sign of the spirit of Chinese people.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/376e8650.opus",
+   "ps": "ðə ɡɹˈAt wˈɔl ɪz nˌɑt ˈOnli ɐ fˈɪzəkᵊl wˈɔl , bˌʌt ˈɔlsO ɐ sˈIn ʌv ðə spˈɪɹət ʌv ʧˌInˈiz pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It reminds us of our long history and ancient wisdom.",
+   "key": "e494a913",
+   "text": "It reminds us of our long history and ancient wisdom.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e494a913.opus",
+   "ps": "ˌɪt ɹəmˈIndz ˌʌs ʌv ˌWəɹ lˈɔŋ hˈɪstəɹi ænd ˈAnʧənt wˈɪzdəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is our duty to hand down this treasure to later generations.",
+   "key": "14c54427",
+   "text": "It is our duty to hand down this treasure to later generations.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/14c54427.opus",
+   "ps": "ˌɪt ɪz ˌWəɹ dˈuTi tə hˈænd dˌWn ðɪs tɹˈɛʒəɹ tə lˈATəɹ ʤˌɛnəɹˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If we treat it well, future people will also get a chance to admire its beauty.",
+   "key": "eeb66c02",
+   "text": "If we treat it well, future people will also get a chance to admire its beauty.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/eeb66c02.opus",
+   "ps": "ˌɪf wi tɹˈit ɪt wˈɛl , fjˈuʧəɹ pˈipᵊl wɪl ˈɔlsO ɡɛt ɐ ʧˈæns tʊ ədmˈIəɹ ɪts bjˈuTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Digital Technology Protects Traditional Paper-Cutting",
+   "key": "840e286b",
+   "text": "Digital Technology Protects Traditional Paper-Cutting.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/840e286b.opus",
+   "ps": "dˈɪʤəTᵊl tɛknˈɑləʤi pɹətˈɛkts tɹədˈɪʃᵊnəl pˈApəɹkˌʌTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Paper-cutting is one of the most precious traditional Chinese folk arts.",
+   "key": "d819408f",
+   "text": "Paper-cutting is one of the most precious traditional Chinese folk arts.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d819408f.opus",
+   "ps": "pˈApəɹkˌʌTɪŋ ɪz wˈʌn ʌv ðə mˈOst pɹˈɛʃəs tɹədˈɪʃᵊnəl ʧˌInˈiz fˈOk ˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "3D digital technology is a new tool we use now.",
+   "key": "72d4f862",
+   "text": "3D digital technology is a new tool we use now.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/72d4f862.opus",
+   "ps": "θɹˈi dˈi dˈɪʤəTᵊl tɛknˈɑləʤi ɪz ɐ nˈu tˈul wi jˈuz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "In Yangzhou, a group of young artists are using digital technology to protect this old art.",
+   "key": "c70421c4",
+   "text": "In Yangzhou, a group of young artists are using digital technology to protect this old art.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/c70421c4.opus",
+   "ps": "ɪn jˌɑŋʤˈO , ɐ ɡɹˈup ʌv jˈʌŋ ˈɑɹTɪsts ɑɹ jˈuzɪŋ dˈɪʤəTᵊl tɛknˈɑləʤi tə pɹətˈɛkt ðɪs ˈOld ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Wang Na, 28, is an art researcher who works for a local paper-cutting museum.",
+   "key": "c5c6b2d9",
+   "text": "Wang Na, 28, is an art researcher who works for a local paper-cutting museum.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/c5c6b2d9.opus",
+   "ps": "wˈɑŋ nˈɑ , twˈɛnti ˈAt , ɪz ɐn ˈɑɹt ɹəsˈɜɹʧəɹ hˌu wˈɜɹks fɔɹ ɐ lˈOkəl pˈApəɹkˌʌTɪŋ mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "She and her team set up a digital \"storeroom\".",
+   "key": "5c164de6",
+   "text": "She and her team set up a digital \"storeroom\".",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5c164de6.opus",
+   "ps": "ʃˌi ænd hɜɹ tˈim sˈɛt ˌʌp ɐ dˈɪʤəTᵊl “ stˈɔɹɹˌum ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They took photos of thousands of paper-cut works and old patterns into this storeroom.",
+   "key": "283e9826",
+   "text": "They took photos of thousands of paper-cut works and old patterns into this storeroom.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/283e9826.opus",
+   "ps": "ðˌA tˈʊk fˈOTOz ʌv θˈWzᵊndz ʌv pˈApəɹkˌʌt wˈɜɹks ænd ˈOld pˈæTəɹnz ˈɪntu ðɪs stˈɔɹɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Then they made digital models to help computers learn the styles of patterns and collect stories about them.",
+   "key": "82f2713b",
+   "text": "Then they made digital models to help computers learn the styles of patterns and collect stories about them.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/82f2713b.opus",
+   "ps": "ðˈɛn ðA mˌAd dˈɪʤəTᵊl mˈɑdᵊlz tə hˈɛlp kəmpjˈuTəɹz lˈɜɹn ðə stˈIlz ʌv pˈæTəɹnz ænd kəlˈɛkt stˈɔɹiz əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "When people want to learn about a special paper-cut work, it is sent into the computer first and then the system starts its quick check.",
+   "key": "8be7b559",
+   "text": "When people want to learn about a special paper-cut work, it is sent into the computer first and then the system starts its quick check.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8be7b559.opus",
+   "ps": "wˌɛn pˈipᵊl wˈɑnt tə lˈɜɹn əbˈWt ɐ spˈɛʃᵊl pˈApəɹkˌʌt wˈɜɹk , ɪt ɪz sˈɛnt ˈɪntu ðə kəmpjˈuTəɹ fˈɜɹst ænd ðˈɛn ðə sˈɪstəm stˈɑɹts ɪts kwˈɪk ʧˈɛk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The system searches for similar works and stories connected with it in seconds.",
+   "key": "efb81c8d",
+   "text": "The system searches for similar works and stories connected with it in seconds.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/efb81c8d.opus",
+   "ps": "ðə sˈɪstəm sˈɜɹʧᵻz fɔɹ sˈɪmᵊləɹ wˈɜɹks ænd stˈɔɹiz kənˈɛktᵻd wɪð ɪt ɪn sˈɛkəndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Years ago, this work took people lots of hours or even several weeks.",
+   "key": "ded68687",
+   "text": "Years ago, this work took people lots of hours or even several weeks.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ded68687.opus",
+   "ps": "jˈɪɹz əɡˈO , ðɪs wˈɜɹk tˈʊk pˈipᵊl lˈɑts ʌv ˈWəɹz ɔɹ ˈivən sˈɛvəɹəl wˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "\"Digital technology is of great value for paper-cutting lovers, but it cannot replace human artists fully,\" Wang said.",
+   "key": "f7ccd3df",
+   "text": "\"Digital technology is of great value for paper-cutting lovers, but it cannot replace human artists fully,\" Wang said.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f7ccd3df.opus",
+   "ps": "“ dˈɪʤəTᵊl tɛknˈɑləʤi ɪz ʌv ɡɹˈAt vˈælju fɔɹ pˈApəɹkˌʌTɪŋ lˈʌvəɹz , bˌʌt ɪt kənˈɑt ɹəplˈAs hjˈumən ˈɑɹTɪsts fˈʊli , ” wˈɑŋ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The computer stores plenty of patterns, but it isn't good at creating warm new ideas by itself.",
+   "key": "f7d9746c",
+   "text": "The computer stores plenty of patterns, but it isn't good at creating warm new ideas by itself.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f7d9746c.opus",
+   "ps": "ðə kəmpjˈuTəɹ stˈɔɹz plˈɛnti ʌv pˈæTəɹnz , bˌʌt ɪt ˈɪzᵊnt ɡˈʊd æt kɹiˈATɪŋ wˈɔɹm nˈu Idˈiəz bI ɪtsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "In the past few years, digital tools have helped a lot with saving works.",
+   "key": "0e92bff8",
+   "text": "In the past few years, digital tools have helped a lot with saving works.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0e92bff8.opus",
+   "ps": "ɪn ðə pˈæst fjˈu jˈɪɹz , dˈɪʤəTᵊl tˈulz hæv hˈɛlpt ɐ lˈɑt wɪð sˈAvɪŋ wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "However, it hardly tells us what these lovely patterns truly mean.",
+   "key": "d78bf70e",
+   "text": "However, it hardly tells us what these lovely patterns truly mean.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d78bf70e.opus",
+   "ps": "hWˈɛvəɹ , ɪt hˈɑɹdli tˈɛlz ˌʌs wˌʌt ðiz lˈʌvli pˈæTəɹnz tɹˈuli mˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "So people's creativity and feelings are always necessary.",
+   "key": "f105fde2",
+   "text": "So people's creativity and feelings are always necessary.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f105fde2.opus",
+   "ps": "sˌO pˈipᵊlz kɹˌiAtˈɪvəTi ænd fˈilɪŋz ɑɹ ˈɔlwˌAz nˈɛsəsˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Many Grade 9 students have trouble remembering what they have learned.",
+   "key": "6bdb8b7b",
+   "text": "Many Grade 9 students have trouble remembering what they have learned.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6bdb8b7b.opus",
+   "ps": "mˈɛni ɡɹˈAd nˈIn stˈudᵊnts hæv tɹˈʌbᵊl ɹᵻmˈɛmbəɹɪŋ wˌʌt ðA hæv lˈɜɹnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "To help them, our school did a survey on the most effective ways to boost memory.",
+   "key": "1328e372",
+   "text": "To help them, our school did a survey on the most effective ways to boost memory.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1328e372.opus",
+   "ps": "tə hˈɛlp ðˌɛm , ˌWəɹ skˈul dˈɪd ɐ sˈɜɹvˌA ˌɔn ðə mˈOst əfˈɛktɪv wˈAz tə bˈust mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "According to the survey, 45% of the students think connecting new knowledge with old knowledge works best.",
+   "key": "617cddc6",
+   "text": "According to the survey, 45% of the students think connecting new knowledge with old knowledge works best.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/617cddc6.opus",
+   "ps": "əkˈɔɹdɪŋ tə ðə sˈɜɹvˌA , fˈɔɹTi fˈIv pəɹsˈɛnt ʌv ðə stˈudᵊnts θˈɪŋk kənˈɛktɪŋ nˈu nˈɑləʤ wɪð ˈOld nˈɑləʤ wˈɜɹks bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Another 25% prefer taking notes, while 20% believe staying healthy helps the most.",
+   "key": "9cd9a5e3",
+   "text": "Another 25% prefer taking notes, while 20% believe staying healthy helps the most.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9cd9a5e3.opus",
+   "ps": "ənˈʌðəɹ twˈɛnti fˈIv pəɹsˈɛnt pɹifˈɜɹ tˈAkɪŋ nˈOts , wˌIl twˈɛnti pəɹsˈɛnt bəlˈiv stˈAɪŋ hˈɛlθi hˈɛlps ðə mˈOst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Only 10% choose to create images in their minds.",
+   "key": "d0ae8187",
+   "text": "Only 10% choose to create images in their minds.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d0ae8187.opus",
+   "ps": "ˈOnli tˈɛn pəɹsˈɛnt ʧˈuz tə kɹiˈAt ˈɪmɪʤᵻz ɪn ðɛɹ mˈIndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "In my opinion, the first way is the most effective.",
+   "key": "ac3453eb",
+   "text": "In my opinion, the first way is the most effective.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ac3453eb.opus",
+   "ps": "ɪn mI əpˈɪnjᵊn , ðə fˈɜɹst wˈA ɪz ðə mˈOst əfˈɛktɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "When we connect new knowledge with what we already know, it becomes much easier to remember.",
+   "key": "71918607",
+   "text": "When we connect new knowledge with what we already know, it becomes much easier to remember.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/71918607.opus",
+   "ps": "wˌɛn wi kənˈɛkt nˈu nˈɑləʤ wɪð wˌʌt wi ˌɔlɹˈɛdi nˈO , ɪt bəkˈʌmz mˈʌʧ ˈiziəɹ tə ɹəmˈɛmbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "For example, when I learn the word \"careless\", I think of \"care\" and \"careful\".",
+   "key": "69c7c3e0",
+   "text": "For example, when I learn the word \"careless\", I think of \"care\" and \"careful\".",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/69c7c3e0.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , wˌɛn ˌI lˈɜɹn ðə wˈɜɹd “ kˈɛɹləs ” , ˌI θˈɪŋk ʌv “ kˈɛɹ ” ænd “ kˈɛɹfᵊl ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "In this way, I learn a new word and review two old ones.",
+   "key": "9cf3351a",
+   "text": "In this way, I learn a new word and review two old ones.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9cf3351a.opus",
+   "ps": "ɪn ðɪs wˈA , ˌI lˈɜɹn ɐ nˈu wˈɜɹd ænd ɹəvjˈu tˈu ˈOld wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "If we keep doing this, our memory will get better and better.",
+   "key": "6fea5bee",
+   "text": "If we keep doing this, our memory will get better and better.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6fea5bee.opus",
+   "ps": "ˌɪf wi kˈip dˈuɪŋ ðˈɪs , ˌWəɹ mˈɛməɹi wɪl ɡɛt bˈɛTəɹ ænd bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The high wall could stop the enemies from entering the city.",
+   "key": "7251525a",
+   "text": "The high wall could stop the enemies from entering the city.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7251525a.opus",
+   "ps": "ðə hˈI wˈɔl kʊd stˈɑp ði ˈɛnəmiz fɹʌm ˈɛntəɹɪŋ ðə sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We must protect these old buildings from heavy rain.",
+   "key": "642d3a35",
+   "text": "We must protect these old buildings from heavy rain.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/642d3a35.opus",
+   "ps": "wˌi mˈʌst pɹətˈɛkt ðiz ˈOld bˈɪldɪŋz fɹʌm hˈɛvi ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Soldiers had to fight against the enemies day and night.",
+   "key": "28b204ef",
+   "text": "Soldiers had to fight against the enemies day and night.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/28b204ef.opus",
+   "ps": "sˈOlʤəɹz hæd tə fˈIt əɡˈɛnst ði ˈɛnəmiz dˈA ænd nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our soldiers were strong enough to beat the enemies.",
+   "key": "9b30bde6",
+   "text": "Our soldiers were strong enough to beat the enemies.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9b30bde6.opus",
+   "ps": "ˌWəɹ sˈOlʤəɹz wɜɹ stɹˈɔŋ ɪnˈʌf tə bˈit ði ˈɛnəmiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We spent a whole day visiting the old city wall.",
+   "key": "76e6d233",
+   "text": "We spent a whole day visiting the old city wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/76e6d233.opus",
+   "ps": "wˌi spˈɛnt ɐ hˈOl dˈA vˈɪzɪTɪŋ ði ˈOld sˈɪTi wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The workers are checking the old bricks one by one.",
+   "key": "a0412b8c",
+   "text": "The workers are checking the old bricks one by one.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a0412b8c.opus",
+   "ps": "ðə wˈɜɹkəɹz ɑɹ ʧˈɛkɪŋ ði ˈOld bɹˈɪks wˈʌn bI wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They spent ten years building a bridge over the river.",
+   "key": "eb9e8605",
+   "text": "They spent ten years building a bridge over the river.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/eb9e8605.opus",
+   "ps": "ðˌA spˈɛnt tˈɛn jˈɪɹz bˈɪldɪŋ ɐ bɹˈɪʤ ˈOvəɹ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He spent many years studying the history of ancient China.",
+   "key": "aca4d8c9",
+   "text": "He spent many years studying the history of ancient China.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/aca4d8c9.opus",
+   "ps": "hˌi spˈɛnt mˈɛni jˈɪɹz stˈʌdiɪŋ ðə hˈɪstəɹi ʌv ˈAnʧənt ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "From the top of the hill, we can enjoy the sunset.",
+   "key": "763b4ad6",
+   "text": "From the top of the hill, we can enjoy the sunset.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/763b4ad6.opus",
+   "ps": "fɹˌʌm ðə tˈɑp ʌv ðə hˈɪl , wi kæn ɪnʤˈY ðə sˈʌnsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Artists can create beautiful works with paper and scissors.",
+   "key": "93b48d46",
+   "text": "Artists can create beautiful works with paper and scissors.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/93b48d46.opus",
+   "ps": "ˈɑɹTɪsts kæn kɹiˈAt bjˈuTəfəl wˈɜɹks wɪð pˈApəɹ ænd sˈɪzəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Get up early, or you will miss the sunrise.",
+   "key": "05e977c5",
+   "text": "Get up early, or you will miss the sunrise.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/05e977c5.opus",
+   "ps": "ɡˌɛt ˌʌp ˈɜɹli , ɔɹ ju wɪl mˈɪs ðə sˈʌnɹˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One trip can change the way we see history.",
+   "key": "27195313",
+   "text": "One trip can change the way we see history.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/27195313.opus",
+   "ps": "wˈʌn tɹˈɪp kæn ʧˈAnʤ ðə wˈA wi sˈi hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can find many old stones near the village.",
+   "key": "20cc4fb7",
+   "text": "We can find many old stones near the village.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/20cc4fb7.opus",
+   "ps": "wˌi kæn fˈInd mˈɛni ˈOld stˈOnz nˌɪɹ ðə vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It took them three years to complete the work.",
+   "key": "9c0a36eb",
+   "text": "It took them three years to complete the work.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9c0a36eb.opus",
+   "ps": "ˌɪt tˈʊk ðˌɛm θɹˈi jˈɪɹz tə kəmplˈit ðə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to know more about the history of our town.",
+   "key": "e52c1a9a",
+   "text": "I want to know more about the history of our town.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e52c1a9a.opus",
+   "ps": "ˌI wˈɑnt tə nˈO mˈɔɹ əbˈWt ðə hˈɪstəɹi ʌv ˌWəɹ tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Thousands of people visit this ancient temple every summer.",
+   "key": "3d1707d0",
+   "text": "Thousands of people visit this ancient temple every summer.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3d1707d0.opus",
+   "ps": "θˈWzᵊndz ʌv pˈipᵊl vˈɪzət ðɪs ˈAnʧənt tˈɛmpᵊl ˈɛvəɹi sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a small museum in my town.",
+   "key": "2c20b404",
+   "text": "There is a small museum in my town.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/2c20b404.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl mjuzˈiəm ɪn mI tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Beijing is a city with a very long history.",
+   "key": "cfb9ff86",
+   "text": "Beijing is a city with a very long history.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/cfb9ff86.opus",
+   "ps": "bˌAʤˈɪŋ ɪz ɐ sˈɪTi wɪð ɐ vˈɛɹi lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students from abroad come here to learn Chinese.",
+   "key": "3bd4912b",
+   "text": "Many students from abroad come here to learn Chinese.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3bd4912b.opus",
+   "ps": "mˈɛni stˈudᵊnts fɹʌm əbɹˈɔd kˈʌm hˈɪɹ tə lˈɜɹn ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The village lies at the foot of the mountain.",
+   "key": "9471b84e",
+   "text": "The village lies at the foot of the mountain.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9471b84e.opus",
+   "ps": "ðə vˈɪlɪʤ lˈIz æt ðə fˈʊt ʌv ðə mˈWntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy has hurt his leg and can't climb the hill.",
+   "key": "e5429d06",
+   "text": "The boy has hurt his leg and can't climb the hill.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e5429d06.opus",
+   "ps": "ðə bˈY hæz hˈɜɹt hɪz lˈɛɡ ænd kˈænt klˈIm ðə hˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The storm has damaged the roof of the old temple.",
+   "key": "9013ff5d",
+   "text": "The storm has damaged the roof of the old temple.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9013ff5d.opus",
+   "ps": "ðə stˈɔɹm hæz dˈæmɪʤd ðə ɹˈuf ʌv ði ˈOld tˈɛmpᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new road has improved life in the mountain village.",
+   "key": "5cd55699",
+   "text": "The new road has improved life in the mountain village.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5cd55699.opus",
+   "ps": "ðə nˈu ɹˈOd hæz ɪmpɹˈuvd lˈIf ɪn ðə mˈWntᵊn vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Scientists have discovered an ancient city under the sand.",
+   "key": "682f63ed",
+   "text": "Scientists have discovered an ancient city under the sand.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/682f63ed.opus",
+   "ps": "sˈIəntɪsts hæv dəskˈʌvəɹd ɐn ˈAnʧənt sˈɪTi ˈʌndəɹ ðə sˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some old photos are lost, and nobody can find them.",
+   "key": "1668fc3c",
+   "text": "Some old photos are lost, and nobody can find them.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1668fc3c.opus",
+   "ps": "sˌʌm ˈOld fˈOTOz ɑɹ lˈɔst , ænd nˈObˌɑdi kæn fˈInd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old paintings are safe in the museum now.",
+   "key": "9d0b899b",
+   "text": "The old paintings are safe in the museum now.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9d0b899b.opus",
+   "ps": "ði ˈOld pˈAntɪŋz ɑɹ sˈAf ɪn ðə mjuzˈiəm nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These bricks look new, but they are very old.",
+   "key": "1d639f83",
+   "text": "These bricks look new, but they are very old.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1d639f83.opus",
+   "ps": "ðˌiz bɹˈɪks lˈʊk nˈu , bˌʌt ðA ɑɹ vˈɛɹi ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All visitors should help keep the old wall clean.",
+   "key": "d7ee0731",
+   "text": "All visitors should help keep the old wall clean.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/d7ee0731.opus",
+   "ps": "ˈɔl vˈɪzəTəɹz ʃˌʊd hˈɛlp kˈip ði ˈOld wˈɔl klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A walk in the fresh air will do you good.",
+   "key": "8ee2eefc",
+   "text": "A walk in the fresh air will do you good.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8ee2eefc.opus",
+   "ps": "ɐ wˈɔk ɪn ðə fɹˈɛʃ ˈɛɹ wɪl dˈu ju ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Children should learn the difference between right and wrong.",
+   "key": "283346e9",
+   "text": "Children should learn the difference between right and wrong.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/283346e9.opus",
+   "ps": "ʧˈɪldɹᵊn ʃˌʊd lˈɜɹn ðə dˈɪfəɹəns bətwˈin ɹˈIt ænd ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Too much noise can do harm to our ears.",
+   "key": "f04f54cb",
+   "text": "Too much noise can do harm to our ears.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/f04f54cb.opus",
+   "ps": "tˈu mˈʌʧ nˈYz kæn dˈu hˈɑɹm tʊ ˌWəɹ ˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With your help, we finished cleaning the museum.",
+   "key": "dca2a6cb",
+   "text": "With your help, we finished cleaning the museum.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/dca2a6cb.opus",
+   "ps": "wˌɪð jʊɹ hˈɛlp , wi fˈɪnəʃt klˈinɪŋ ðə mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This old book is of great value to our school.",
+   "key": "30b7c44d",
+   "text": "This old book is of great value to our school.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/30b7c44d.opus",
+   "ps": "ðˌɪs ˈOld bˈʊk ɪz ʌv ɡɹˈAt vˈælju tʊ ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The cost of repairing the old bridge was very high.",
+   "key": "42173475",
+   "text": "The cost of repairing the old bridge was very high.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/42173475.opus",
+   "ps": "ðə kˈɔst ʌv ɹᵻpˈɛɹɪŋ ði ˈOld bɹˈɪʤ wʌz vˈɛɹi hˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The price of the ticket is lower in winter.",
+   "key": "9a945c2e",
+   "text": "The price of the ticket is lower in winter.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9a945c2e.opus",
+   "ps": "ðə pɹˈIs ʌv ðə tˈɪkət ɪz lˈOəɹ ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you know the name of this old gate?",
+   "key": "e5156806",
+   "text": "Do you know the name of this old gate?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/e5156806.opus",
+   "ps": "dˈu ju nˈO ðə nˈAm ʌv ðɪs ˈOld ɡˈAt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't forget to bring your camera to the museum.",
+   "key": "def0dbf3",
+   "text": "Don't forget to bring your camera to the museum.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/def0dbf3.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə bɹˈɪŋ jʊɹ kˈæməɹə tə ðə mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Two soldiers guard the gate of the old palace.",
+   "key": "8773490e",
+   "text": "Two soldiers guard the gate of the old palace.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8773490e.opus",
+   "ps": "tˈu sˈOlʤəɹz ɡˈɑɹd ðə ɡˈAt ʌv ði ˈOld pˈæləs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They had to hide the treasure under the ground.",
+   "key": "37a4d4b5",
+   "text": "They had to hide the treasure under the ground.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/37a4d4b5.opus",
+   "ps": "ðˌA hæd tə hˈId ðə tɹˈɛʒəɹ ˈʌndəɹ ðə ɡɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shop will sell postcards of the Great Wall.",
+   "key": "a47f7c76",
+   "text": "The shop will sell postcards of the Great Wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a47f7c76.opus",
+   "ps": "ðə ʃˈɑp wɪl sˈɛl pˈOstkˌɑɹdz ʌv ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please don't touch the paintings on the wall.",
+   "key": "8d9b5864",
+   "text": "Please don't touch the paintings on the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8d9b5864.opus",
+   "ps": "plˈiz dˈOnt tˈʌʧ ðə pˈAntɪŋz ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy was told not to paint on the old wall.",
+   "key": "25820103",
+   "text": "The boy was told not to paint on the old wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/25820103.opus",
+   "ps": "ðə bˈY wʌz tˈOld nˌɑt tə pˈAnt ˌɔn ði ˈOld wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often watch the sun rise from the wall.",
+   "key": "43bf96b9",
+   "text": "We often watch the sun rise from the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/43bf96b9.opus",
+   "ps": "wˌi ˈɔfᵊn wˈɑʧ ðə sˈʌn ɹˈIz fɹʌm ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is hard to climb these high stone steps.",
+   "key": "1eb7fb70",
+   "text": "It is hard to climb these high stone steps.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1eb7fb70.opus",
+   "ps": "ˌɪt ɪz hˈɑɹd tə klˈIm ðiz hˈI stˈOn stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In China, red is a sign of good luck.",
+   "key": "ff9aef4f",
+   "text": "In China, red is a sign of good luck.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ff9aef4f.opus",
+   "ps": "ɪn ʧˈInə , ɹˈɛd ɪz ɐ sˈIn ʌv ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old map hides the secret of a lost city.",
+   "key": "7ca3c1f8",
+   "text": "The old map hides the secret of a lost city.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/7ca3c1f8.opus",
+   "ps": "ði ˈOld mˈæp hˈIdz ðə sˈikɹət ʌv ɐ lˈɔst sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather told me a story about the wall.",
+   "key": "21d1f3a4",
+   "text": "My grandfather told me a story about the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/21d1f3a4.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ tˈOld mˌi ɐ stˈɔɹi əbˈWt ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The trip to Beijing is a happy memory for me.",
+   "key": "a5d46e35",
+   "text": "The trip to Beijing is a happy memory for me.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a5d46e35.opus",
+   "ps": "ðə tɹˈɪp tə bˌAʤˈɪŋ ɪz ɐ hˈæpi mˈɛməɹi fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sign warns visitors of the danger ahead.",
+   "key": "4d50543f",
+   "text": "The sign warns visitors of the danger ahead.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4d50543f.opus",
+   "ps": "ðə sˈIn wˈɔɹnz vˈɪzəTəɹz ʌv ðə dˈAnʤəɹ əhˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our history teacher teaches us about ancient buildings.",
+   "key": "a4bc80fc",
+   "text": "Our history teacher teaches us about ancient buildings.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/a4bc80fc.opus",
+   "ps": "ˌWəɹ hˈɪstəɹi tˈiʧəɹ tˈiʧᵻz ˌʌs əbˈWt ˈAnʧənt bˈɪldɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This photo reminds me of our trip to Xi'an.",
+   "key": "811d03b1",
+   "text": "This photo reminds me of our trip to Xi'an.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/811d03b1.opus",
+   "ps": "ðˌɪs fˈOTO ɹəmˈIndz mˌi ʌv ˌWəɹ tɹˈɪp tʊ ʃˌiˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The guide tells us about the history of the wall.",
+   "key": "fb9df1f6",
+   "text": "The guide tells us about the history of the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/fb9df1f6.opus",
+   "ps": "ðə ɡˈId tˈɛlz ˌʌs əbˈWt ðə hˈɪstəɹi ʌv ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friends and I took photos on the wall.",
+   "key": "8af6d120",
+   "text": "My friends and I took photos on the wall.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/8af6d120.opus",
+   "ps": "mˌI fɹˈɛndz ænd ˌI tˈʊk fˈOTOz ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kids learned about the Great Wall at school.",
+   "key": "1a934bea",
+   "text": "The kids learned about the Great Wall at school.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1a934bea.opus",
+   "ps": "ðə kˈɪdz lˈɜɹnd əbˈWt ðə ɡɹˈAt wˈɔl æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should keep these old stories for future generations.",
+   "key": "cc76ea1b",
+   "text": "We should keep these old stories for future generations.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/cc76ea1b.opus",
+   "ps": "wˌi ʃˌʊd kˈip ðiz ˈOld stˈɔɹiz fɔɹ fjˈuʧəɹ ʤˌɛnəɹˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our town welcomes guests from all over the world.",
+   "key": "be68b85d",
+   "text": "Our town welcomes guests from all over the world.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/be68b85d.opus",
+   "ps": "ˌWəɹ tˈWn wˈɛlkəmz ɡˈɛsts fɹʌm ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Visitors often stop to admire the beautiful old gate.",
+   "key": "463de8b1",
+   "text": "Visitors often stop to admire the beautiful old gate.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/463de8b1.opus",
+   "ps": "vˈɪzəTəɹz ˈɔfᵊn stˈɑp tʊ ədmˈIəɹ ðə bjˈuTəfəl ˈOld ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ancient Chinese people were the first to invent paper.",
+   "key": "65b8a6b2",
+   "text": "Ancient Chinese people were the first to invent paper.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/65b8a6b2.opus",
+   "ps": "ˈAnʧənt ʧˌInˈiz pˈipᵊl wɜɹ ðə fˈɜɹst tʊ ɪnvˈɛnt pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We left home early to avoid the heavy traffic.",
+   "key": "1519f7c7",
+   "text": "We left home early to avoid the heavy traffic.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1519f7c7.opus",
+   "ps": "wˌi lˈɛft hˈOm ˈɜɹli tʊ əvˈYd ðə hˈɛvi tɹˈæfɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It took the artist two years to create this work.",
+   "key": "bea8f089",
+   "text": "It took the artist two years to create this work.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/bea8f089.opus",
+   "ps": "ˌɪt tˈʊk ði ˈɑɹTɪst tˈu jˈɪɹz tə kɹiˈAt ðɪs wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The roads used to be narrow.",
+   "key": "0fada459",
+   "text": "The roads used to be narrow.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0fada459.opus",
+   "ps": "ðə ɹˈOdz jˈust tə bi nˈɛɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They used to be narrow.",
+   "key": "6b809f1d",
+   "text": "They used to be narrow.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/6b809f1d.opus",
+   "ps": "ðˌA jˈust tə bi nˈɛɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The roads used to be dirty.",
+   "key": "1280f8d4",
+   "text": "The roads used to be dirty.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/1280f8d4.opus",
+   "ps": "ðə ɹˈOdz jˈust tə bi dˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The roads used to be rough.",
+   "key": "fcbea58b",
+   "text": "The roads used to be rough.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/fcbea58b.opus",
+   "ps": "ðə ɹˈOdz jˈust tə bi ɹˈʌf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who do you admire the most?",
+   "key": "4425d334",
+   "text": "Who do you admire the most?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4425d334.opus",
+   "ps": "hˌu dˈu ju ədmˈIəɹ ðə mˈOst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who do you look up to the most?",
+   "key": "ff257e17",
+   "text": "Who do you look up to the most?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ff257e17.opus",
+   "ps": "hˌu dˈu ju lˈʊk ˌʌp tə ðə mˈOst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who do you respect the most?",
+   "key": "0d197fc6",
+   "text": "Who do you respect the most?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/0d197fc6.opus",
+   "ps": "hˌu dˈu ju ɹəspˈɛkt ðə mˈOst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who is your favorite historian?",
+   "key": "08b01890",
+   "text": "Who is your favorite historian?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/08b01890.opus",
+   "ps": "hˌu ɪz jʊɹ fˈAvəɹət hɪstˈɔɹiən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He learns physics well by doing experiments.",
+   "key": "3876d410",
+   "text": "He learns physics well by doing experiments.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3876d410.opus",
+   "ps": "hˌi lˈɜɹnz fˈɪzɪks wˈɛl bI dˈuɪŋ ɪkspˈɛɹəmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He learns it by doing experiments.",
+   "key": "ac1aaa0e",
+   "text": "He learns it by doing experiments.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/ac1aaa0e.opus",
+   "ps": "hˌi lˈɜɹnz ɪt bI dˈuɪŋ ɪkspˈɛɹəmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He does experiments.",
+   "key": "5cadde4f",
+   "text": "He does experiments.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5cadde4f.opus",
+   "ps": "hˌi dˈʌz ɪkspˈɛɹəmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They are used to protect our eyes.",
+   "key": "9b41b146",
+   "text": "They are used to protect our eyes.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/9b41b146.opus",
+   "ps": "ðˌA ɑɹ jˈuzd tə pɹətˈɛkt ˌWəɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They are used to protect our eyes from the sun.",
+   "key": "4d8058ad",
+   "text": "They are used to protect our eyes from the sun.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/4d8058ad.opus",
+   "ps": "ðˌA ɑɹ jˈuzd tə pɹətˈɛkt ˌWəɹ ˈIz fɹʌm ðə sˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Sunglasses are used to protect our eyes from strong sunlight.",
+   "key": "5ca6b17b",
+   "text": "Sunglasses are used to protect our eyes from strong sunlight.",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/5ca6b17b.opus",
+   "ps": "sˈʌnɡlˌæsᵻz ɑɹ jˈuzd tə pɹətˈɛkt ˌWəɹ ˈIz fɹʌm stɹˈɔŋ sˈʌnlˌIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had the camera?",
+   "key": "069aa7f0",
+   "text": "How long have you had the camera?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/069aa7f0.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðə kˈæməɹə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you owned this camera?",
+   "key": "3d8053dd",
+   "text": "How long have you owned this camera?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/3d8053dd.opus",
+   "ps": "hˌW lˈɔŋ hæv ju ˈOnd ðɪs kˈæməɹə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you kept the camera?",
+   "key": "b1cfbf89",
+   "text": "How long have you kept the camera?",
+   "file": "audio/s/jn-9-eng-a-zhangqiu-mid-2026/b1cfbf89.opus",
+   "ps": "hˌW lˈɔŋ hæv ju kˈɛpt ðə kˈæməɹə ?"
+  }
+ ]
+}
