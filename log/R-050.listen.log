@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2311.34it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 52791.43it/s]
+R-050: 16 clips, 9 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-050: clips 16 first 9 other seed 3 left 2
+LEFT s 26f38339 | "Reading is the key to make their dreams come true," Mrs Goines says. | Reading is the key to make their dreams come true, Mrs. Goins says. | ɹ iː d ɪ ŋ ɪ z ð ə k iː t ə m eɪ k ð ɛɹ d ɹ iː m z k ʌ m t ɹ uː m ɪ s ɪ z ɡ oɪ n s ɛ z | [('ɡˈYnz', 3, 'z', '-', -9.4)] 0.0 []
+LEFT s 49b3aea1 | It's like how some might see hard long-distance sports: "Good for you if you like that, but it seems too tiring for me." | It's like how some might see hard, long-distance sports. Good for you if you like that, but it seems too tiring for me. | ɪ t s l aɪ k h aʊ s ʌ m m aɪ t s iː h ɑːɹ d l ɔ ŋ d ɪ s t ə n t s p ɔːɹ t s ɡ ʊ d f ɚ j uː ɪ f j uː l aɪ k ð æ t b ʌ ɾ ɪ t s iː m z t uː t aɪ ɹ ɪ ŋ f ɚ m i | [('lˌɔŋdˈɪstᵊns', 9, 's', 't', -5.7)] 0.0 []

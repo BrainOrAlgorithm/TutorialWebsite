@@ -1,0 +1,150 @@
+{
+ "id": "R-050",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "mud",
+   "pos": "",
+   "key": "mud",
+   "text": "mud.",
+   "ps": "mˈʌd .",
+   "file": "audio/w/mud.opus"
+  },
+  {
+   "kind": "w",
+   "w": "some",
+   "pos": "adj.",
+   "key": "some",
+   "text": "some.",
+   "ps": "sˈʌm .",
+   "file": "audio/w/some.opus"
+  },
+  {
+   "kind": "w",
+   "w": "per",
+   "pos": "",
+   "key": "per",
+   "text": "per.",
+   "ps": "pˈɜɹ .",
+   "file": "audio/w/per.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kindergartener",
+   "pos": "n.",
+   "key": "kindergartener",
+   "text": "kindergartener.",
+   "ps": "kˈɪndəɹɡˌɑɹtnəɹ .",
+   "file": "audio/w/kindergartener.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Reading is the key to make their dreams come true,\" Mrs Goines says.",
+   "key": "26f38339",
+   "text": "\"Reading is the key to make their dreams come true,\" Mrs Goines says.",
+   "file": "audio/s/R-050/26f38339.opus",
+   "ps": "“ ɹˈidɪŋ ɪz ðə kˈi tə mˌAk ðɛɹ dɹˈimz kˈʌm tɹˈu , ” mˈɪsɪz ɡˈYnz sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's like how some might see hard long-distance sports: \"Good for you if you like that, but it seems too tiring for me.\"",
+   "key": "49b3aea1",
+   "text": "It's like how some might see hard long-distance sports: \"Good for you if you like that, but it seems too tiring for me.\"",
+   "file": "audio/s/R-050/49b3aea1.opus",
+   "ps": "ˌɪts lˈIk hˌW sˌʌm mˌIt sˈi hˈɑɹd lˌɔŋdˈɪstᵊns spˈɔɹts : “ ɡˈʊd fɔɹ ju ɪf ju lˈIk ðˈæt , bˌʌt ɪt sˈimz tˈu tˈIəɹɪŋ fɔɹ mˌi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These photos draw visitors' attention to the dirty river.",
+   "key": "c2c5a561",
+   "text": "These photos draw visitors' attention to the dirty river.",
+   "file": "audio/s/R-050/c2c5a561.opus",
+   "ps": "ðˌiz fˈOTˌOz dɹˈɔ vˈɪzəTəɹz ətˈɛnʧən tə ðə dˈɜɹTi ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some old family photos were lost during the move.",
+   "key": "93b5dc83",
+   "text": "Some old family photos were lost during the move.",
+   "file": "audio/s/R-050/93b5dc83.opus",
+   "ps": "sˌʌm ˈOld fˈæmᵊli fˈOTˌOz wɜɹ lˈɔst dˈʊɹɪŋ ðə mˈuv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Name: Mary Gates ｜ Age: 12 ｜ Family: Parents and a pet dog ｜ Favourite subject: PE ｜ Favourite colour: Pink",
+   "key": "6c25f080",
+   "text": "Name: Mary Gates . Age: 12 . Family: Parents and a pet dog . Favourite subject: PE . Favourite colour: Pink.",
+   "file": "audio/s/R-050/6c25f080.opus",
+   "ps": "nˈAm : mˈɛɹi ɡˈAts . ˈAʤ : twˈɛlv . fˈæmᵊli : pˈɛɹᵊnts ænd ɐ pˈɛt dˈɔɡ . fˈAvəɹət sˈʌbʤɛkt : pˌi ˈi . fˈAvəɹət kˈʌləɹ : pˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My grandma has a great interest in taking photos of flowers.",
+   "key": "4d469a38",
+   "text": "My grandma has a great interest in taking photos of flowers.",
+   "file": "audio/s/R-050/4d469a38.opus",
+   "ps": "mˌI ɡɹˈændmˌɑ hæz ɐ ɡɹˈAt ˈɪntɹəst ɪn tˈAkɪŋ fˈOTˌOz ʌv flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They took photos, recorded videos, and posted their stories online to share their journey with the world.",
+   "key": "5c9be468",
+   "text": "They took photos, recorded videos, and posted their stories online to share their journey with the world.",
+   "file": "audio/s/R-050/5c9be468.opus",
+   "ps": "ðˌA tˈʊk fˈOTˌOz , ɹəkˈɔɹdᵻd vˈɪdiOz , ænd pˈOstᵻd ðɛɹ stˈɔɹiz ˌɑnlˈIn tə ʃˈɛɹ ðɛɹ ʤˈɜɹni wɪð ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mother has many photos of her old friends.",
+   "key": "05524a4e",
+   "text": "My mother has many photos of her old friends.",
+   "file": "audio/s/R-050/05524a4e.opus",
+   "ps": "mˌI mˈʌðəɹ hæz mˈɛni fˈOTˌOz ʌv hɜɹ ˈOld fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It shortens not only the physical distance but also the \"psychological distance\" between the two places.",
+   "key": "c46f9662",
+   "text": "It shortens not only the physical distance but also the \"psychological distance\" between the two places.",
+   "file": "audio/s/R-050/c46f9662.opus",
+   "ps": "ˌɪt ʃˈɔɹtᵊnz nˌɑt ˈOnli ðə fˈɪzəkᵊl dˈɪstᵊns bˌʌt ˈɔlsO ðə “ sˌIkəlˈɑʤəkᵊl dˈɪstᵊns ” bətwˈin ðə tˈu plˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Riding it is very fun!",
+   "key": "759b2667",
+   "text": "Riding it is very fun!",
+   "file": "audio/s/R-050/759b2667.opus",
+   "ps": "ɹˈIdɪŋ ɪt ɪz vˈɛɹi fˈʌn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Spiders just improved their webs instead!",
+   "key": "82022b47",
+   "text": "Spiders just improved their webs instead!",
+   "file": "audio/s/R-050/82022b47.opus",
+   "ps": "spˈIdəɹz ʤˈʌst ɪmpɹˈuvd ðɛɹ wˈɛbz ɪnstˈɛd !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The daughter was upset because she'd tripped over it many times.",
+   "key": "c1f2987d",
+   "text": "The daughter was upset because she'd tripped over it many times.",
+   "file": "audio/s/R-050/c1f2987d.opus",
+   "ps": "ðə dˈɔTəɹ wʌz ˌʌpsˈɛt bəkˈʌz ʃid tɹˈɪpt ˈOvəɹ ɪt mˈɛni tˈImz ."
+  }
+ ]
+}
