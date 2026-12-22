@@ -1,0 +1,6 @@
+W-061: 160 clips, 159 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+LISTEN W-061: clips 160 first 159 other seed 0 left 1
+LEFT w such-that~d8dac34f | such something that something. | Next word, such something that's something. / Next word, such something, that something. | 0.0 []
