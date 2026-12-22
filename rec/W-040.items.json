@@ -1,0 +1,2175 @@
+{
+ "id": "W-040",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "lying",
+   "pos": "adj.",
+   "key": "lying",
+   "text": "lying.",
+   "ps": "lˈIɪŋ .",
+   "file": "audio/w/lying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lying",
+   "pos": "v.",
+   "key": "lying",
+   "text": "lying.",
+   "ps": "lˈIɪŋ .",
+   "file": "audio/w/lying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lyrics",
+   "pos": "",
+   "key": "lyrics",
+   "text": "lyrics.",
+   "ps": "lˈɪɹɪks .",
+   "file": "audio/w/lyrics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lyrics",
+   "pos": "n.",
+   "key": "lyrics",
+   "text": "lyrics.",
+   "ps": "lˈɪɹɪks .",
+   "file": "audio/w/lyrics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "m²",
+   "pos": "n.",
+   "key": "m~a531b634",
+   "text": "square meter.",
+   "ps": "skwˈɛɹ mˈiTəɹ .",
+   "file": "audio/w/m~a531b634.opus"
+  },
+  {
+   "kind": "w",
+   "w": "machine",
+   "pos": "n.",
+   "key": "machine",
+   "text": "machine.",
+   "ps": "məʃˈin .",
+   "file": "audio/w/machine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "machine",
+   "pos": "",
+   "key": "machine",
+   "text": "machine.",
+   "ps": "məʃˈin .",
+   "file": "audio/w/machine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "machines",
+   "pos": "n.",
+   "key": "machines",
+   "text": "machines.",
+   "ps": "məʃˈinz .",
+   "file": "audio/w/machines.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mad",
+   "pos": "adj.",
+   "key": "mad",
+   "text": "mad.",
+   "ps": "mˈæd .",
+   "file": "audio/w/mad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "madam",
+   "pos": "n.",
+   "key": "madam",
+   "text": "madam.",
+   "ps": "mˈædəm .",
+   "file": "audio/w/madam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "madam",
+   "pos": "",
+   "key": "madam",
+   "text": "madam.",
+   "ps": "mˈædəm .",
+   "file": "audio/w/madam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "made",
+   "pos": "v.",
+   "key": "made",
+   "text": "made.",
+   "ps": "mˌAd .",
+   "file": "audio/w/made.opus"
+  },
+  {
+   "kind": "w",
+   "w": "made of",
+   "pos": "phr.",
+   "key": "made-of",
+   "text": "made of.",
+   "ps": "mˌAd ʌv .",
+   "file": "audio/w/made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magazine",
+   "pos": "n.",
+   "key": "magazine",
+   "text": "magazine.",
+   "ps": "mˈæɡəzˌin .",
+   "file": "audio/w/magazine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magazine",
+   "pos": "",
+   "key": "magazine",
+   "text": "magazine.",
+   "ps": "mˈæɡəzˌin .",
+   "file": "audio/w/magazine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic",
+   "pos": "adj.",
+   "key": "magic",
+   "text": "magic.",
+   "ps": "mˈæʤɪk .",
+   "file": "audio/w/magic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic",
+   "pos": "n.",
+   "key": "magic",
+   "text": "magic.",
+   "ps": "mˈæʤɪk .",
+   "file": "audio/w/magic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic",
+   "pos": "",
+   "key": "magic",
+   "text": "magic.",
+   "ps": "mˈæʤɪk .",
+   "file": "audio/w/magic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic power",
+   "pos": "",
+   "key": "magic-power",
+   "text": "magic power.",
+   "ps": "mˈæʤɪk pˈWəɹ .",
+   "file": "audio/w/magic-power.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic show",
+   "pos": "phr.",
+   "key": "magic-show",
+   "text": "magic show.",
+   "ps": "mˈæʤɪk ʃˈO .",
+   "file": "audio/w/magic-show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magic show",
+   "pos": "",
+   "key": "magic-show",
+   "text": "magic show.",
+   "ps": "mˈæʤɪk ʃˈO .",
+   "file": "audio/w/magic-show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magical",
+   "pos": "adj.",
+   "key": "magical",
+   "text": "magical.",
+   "ps": "mˈæʤəkəl .",
+   "file": "audio/w/magical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magical",
+   "pos": "",
+   "key": "magical",
+   "text": "magical.",
+   "ps": "mˈæʤəkəl .",
+   "file": "audio/w/magical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magically",
+   "pos": "adv.",
+   "key": "magically",
+   "text": "magically.",
+   "ps": "mˈæʤəkᵊli .",
+   "file": "audio/w/magically.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magician",
+   "pos": "n.",
+   "key": "magician",
+   "text": "magician.",
+   "ps": "məʤˈɪʃən .",
+   "file": "audio/w/magician.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magician",
+   "pos": "",
+   "key": "magician",
+   "text": "magician.",
+   "ps": "məʤˈɪʃən .",
+   "file": "audio/w/magician.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magnet",
+   "pos": "n.",
+   "key": "magnet",
+   "text": "magnet.",
+   "ps": "mˈæɡnət .",
+   "file": "audio/w/magnet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magnet",
+   "pos": "",
+   "key": "magnet",
+   "text": "magnet.",
+   "ps": "mˈæɡnət .",
+   "file": "audio/w/magnet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "magnetism",
+   "pos": "n.",
+   "key": "magnetism",
+   "text": "magnetism.",
+   "ps": "mˈæɡnətˌɪzəm .",
+   "file": "audio/w/magnetism.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mailbox",
+   "pos": "n.",
+   "key": "mailbox",
+   "text": "mailbox.",
+   "ps": "mˈAlbˌɑks .",
+   "file": "audio/w/mailbox.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mailbox",
+   "pos": "",
+   "key": "mailbox",
+   "text": "mailbox.",
+   "ps": "mˈAlbˌɑks .",
+   "file": "audio/w/mailbox.opus"
+  },
+  {
+   "kind": "w",
+   "w": "main",
+   "pos": "adj.",
+   "key": "main",
+   "text": "main.",
+   "ps": "mˈAn .",
+   "file": "audio/w/main.opus"
+  },
+  {
+   "kind": "w",
+   "w": "main character",
+   "pos": "phr.",
+   "key": "main-character",
+   "text": "main character.",
+   "ps": "mˈAn kˈɛɹəktəɹ .",
+   "file": "audio/w/main-character.opus"
+  },
+  {
+   "kind": "w",
+   "w": "main character",
+   "pos": "",
+   "key": "main-character",
+   "text": "main character.",
+   "ps": "mˈAn kˈɛɹəktəɹ .",
+   "file": "audio/w/main-character.opus"
+  },
+  {
+   "kind": "w",
+   "w": "main point",
+   "pos": "phr.",
+   "key": "main-point",
+   "text": "main point.",
+   "ps": "mˈAn pˈYnt .",
+   "file": "audio/w/main-point.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mainly",
+   "pos": "adv.",
+   "key": "mainly",
+   "text": "mainly.",
+   "ps": "mˈAnli .",
+   "file": "audio/w/mainly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mainly",
+   "pos": "",
+   "key": "mainly",
+   "text": "mainly.",
+   "ps": "mˈAnli .",
+   "file": "audio/w/mainly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "maintain",
+   "pos": "v.",
+   "key": "maintain",
+   "text": "maintain.",
+   "ps": "mAntˈAn .",
+   "file": "audio/w/maintain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "maintain",
+   "pos": "",
+   "key": "maintain",
+   "text": "maintain.",
+   "ps": "mAntˈAn .",
+   "file": "audio/w/maintain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "major",
+   "pos": "n.",
+   "key": "major",
+   "text": "major.",
+   "ps": "mˈAʤəɹ .",
+   "file": "audio/w/major.opus"
+  },
+  {
+   "kind": "w",
+   "w": "major",
+   "pos": "",
+   "key": "major",
+   "text": "major.",
+   "ps": "mˈAʤəɹ .",
+   "file": "audio/w/major.opus"
+  },
+  {
+   "kind": "w",
+   "w": "major",
+   "pos": "adj.",
+   "key": "major",
+   "text": "major.",
+   "ps": "mˈAʤəɹ .",
+   "file": "audio/w/major.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make",
+   "pos": "v.",
+   "key": "make",
+   "text": "make.",
+   "ps": "mˌAk .",
+   "file": "audio/w/make.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a big difference",
+   "pos": "phr.",
+   "key": "make-a-big-difference",
+   "text": "make a big difference.",
+   "ps": "mˌAk ɐ bˈɪɡ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-big-difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a big difference",
+   "pos": "",
+   "key": "make-a-big-difference",
+   "text": "make a big difference.",
+   "ps": "mˌAk ɐ bˈɪɡ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-big-difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a call",
+   "pos": "",
+   "key": "make-a-call",
+   "text": "make a call.",
+   "ps": "mˌAk ɐ kˈɔl .",
+   "file": "audio/w/make-a-call.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a change",
+   "pos": "phr.",
+   "key": "make-a-change",
+   "text": "make a change.",
+   "ps": "mˌAk ɐ ʧˈAnʤ .",
+   "file": "audio/w/make-a-change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a choice",
+   "pos": "phr.",
+   "key": "make-a-choice",
+   "text": "make a choice.",
+   "ps": "mˌAk ɐ ʧˈYs .",
+   "file": "audio/w/make-a-choice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a comeback",
+   "pos": "phr.",
+   "key": "make-a-comeback",
+   "text": "make a comeback.",
+   "ps": "mˌAk ɐ kˈʌmbˌæk .",
+   "file": "audio/w/make-a-comeback.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a comeback",
+   "pos": "",
+   "key": "make-a-comeback",
+   "text": "make a comeback.",
+   "ps": "mˌAk ɐ kˈʌmbˌæk .",
+   "file": "audio/w/make-a-comeback.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a commitment",
+   "pos": "phr.",
+   "key": "make-a-commitment",
+   "text": "make a commitment.",
+   "ps": "mˌAk ɐ kəmˈɪtmᵊnt .",
+   "file": "audio/w/make-a-commitment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a connection between ... and ...",
+   "pos": "phr.",
+   "key": "make-a-connection-between-and~14818209",
+   "text": "make a connection between something and something.",
+   "ps": "mˌAk ɐ kənˈɛkʃən bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-a-connection-between-and~14818209.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a contribution",
+   "pos": "phr.",
+   "key": "make-a-contribution",
+   "text": "make a contribution.",
+   "ps": "mˌAk ɐ kˌɑntɹəbjˈuʃən .",
+   "file": "audio/w/make-a-contribution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a deal",
+   "pos": "",
+   "key": "make-a-deal",
+   "text": "make a deal.",
+   "ps": "mˌAk ɐ dˈil .",
+   "file": "audio/w/make-a-deal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a deal with",
+   "pos": "phr.",
+   "key": "make-a-deal-with",
+   "text": "make a deal with.",
+   "ps": "mˌAk ɐ dˈil wɪð .",
+   "file": "audio/w/make-a-deal-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a deal with",
+   "pos": "",
+   "key": "make-a-deal-with",
+   "text": "make a deal with.",
+   "ps": "mˌAk ɐ dˈil wɪð .",
+   "file": "audio/w/make-a-deal-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a decision",
+   "pos": "phr.",
+   "key": "make-a-decision",
+   "text": "make a decision.",
+   "ps": "mˌAk ɐ dəsˈɪʒᵊn .",
+   "file": "audio/w/make-a-decision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a decision",
+   "pos": "",
+   "key": "make-a-decision",
+   "text": "make a decision.",
+   "ps": "mˌAk ɐ dəsˈɪʒᵊn .",
+   "file": "audio/w/make-a-decision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a decision to do sth",
+   "pos": "phr.",
+   "key": "make-a-decision-to-do-sth",
+   "text": "make a decision to do something.",
+   "ps": "mˌAk ɐ dəsˈɪʒᵊn tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-a-decision-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference",
+   "pos": "phr.",
+   "key": "make-a-difference",
+   "text": "make a difference.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference",
+   "pos": "",
+   "key": "make-a-difference",
+   "text": "make a difference.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference to",
+   "pos": "phr.",
+   "key": "make-a-difference-to",
+   "text": "make a difference to.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns tu .",
+   "file": "audio/w/make-a-difference-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference to",
+   "pos": "",
+   "key": "make-a-difference-to",
+   "text": "make a difference to.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns tu .",
+   "file": "audio/w/make-a-difference-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a discovery",
+   "pos": "phr.",
+   "key": "make-a-discovery",
+   "text": "make a discovery.",
+   "ps": "mˌAk ɐ dəskˈʌvəɹi .",
+   "file": "audio/w/make-a-discovery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a fire",
+   "pos": "phr.",
+   "key": "make-a-fire",
+   "text": "make a fire.",
+   "ps": "mˌAk ɐ fˈIəɹ .",
+   "file": "audio/w/make-a-fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a friend",
+   "pos": "phr.",
+   "key": "make-a-friend",
+   "text": "make a friend.",
+   "ps": "mˌAk ɐ fɹˈɛnd .",
+   "file": "audio/w/make-a-friend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a house for ...",
+   "pos": "phr.",
+   "key": "make-a-house-for~9cd998b1",
+   "text": "make a house for.",
+   "ps": "mˌAk ɐ hˈWs fɔɹ .",
+   "file": "audio/w/make-a-house-for~9cd998b1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a journey",
+   "pos": "phr.",
+   "key": "make-a-journey",
+   "text": "make a journey.",
+   "ps": "mˌAk ɐ ʤˈɜɹni .",
+   "file": "audio/w/make-a-journey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a lantern",
+   "pos": "",
+   "key": "make-a-lantern",
+   "text": "make a lantern.",
+   "ps": "mˌAk ɐ lˈæntəɹn .",
+   "file": "audio/w/make-a-lantern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a list",
+   "pos": "phr.",
+   "key": "make-a-list",
+   "text": "make a list.",
+   "ps": "mˌAk ɐ lˈɪst .",
+   "file": "audio/w/make-a-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a list",
+   "pos": "",
+   "key": "make-a-list",
+   "text": "make a list.",
+   "ps": "mˌAk ɐ lˈɪst .",
+   "file": "audio/w/make-a-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a list of",
+   "pos": "phr.",
+   "key": "make-a-list-of",
+   "text": "make a list of.",
+   "ps": "mˌAk ɐ lˈɪst ʌv .",
+   "file": "audio/w/make-a-list-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a list of",
+   "pos": "",
+   "key": "make-a-list-of",
+   "text": "make a list of.",
+   "ps": "mˌAk ɐ lˈɪst ʌv .",
+   "file": "audio/w/make-a-list-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a living",
+   "pos": "phr.",
+   "key": "make-a-living",
+   "text": "make a living.",
+   "ps": "mˌAk ɐ lˈɪvɪŋ .",
+   "file": "audio/w/make-a-living.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a living",
+   "pos": "",
+   "key": "make-a-living",
+   "text": "make a living.",
+   "ps": "mˌAk ɐ lˈɪvɪŋ .",
+   "file": "audio/w/make-a-living.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a mess",
+   "pos": "phr.",
+   "key": "make-a-mess",
+   "text": "make a mess.",
+   "ps": "mˌAk ɐ mˈɛs .",
+   "file": "audio/w/make-a-mess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a mess",
+   "pos": "",
+   "key": "make-a-mess",
+   "text": "make a mess.",
+   "ps": "mˌAk ɐ mˈɛs .",
+   "file": "audio/w/make-a-mess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a mistake",
+   "pos": "phr.",
+   "key": "make-a-mistake",
+   "text": "make a mistake.",
+   "ps": "mˌAk ɐ məstˈAk .",
+   "file": "audio/w/make-a-mistake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a mistake",
+   "pos": "",
+   "key": "make-a-mistake",
+   "text": "make a mistake.",
+   "ps": "mˌAk ɐ məstˈAk .",
+   "file": "audio/w/make-a-mistake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a name for oneself",
+   "pos": "phr.",
+   "key": "make-a-name-for-oneself",
+   "text": "make a name for oneself.",
+   "ps": "mˌAk ɐ nˈAm fɔɹ wˌʌnsˈɛlf .",
+   "file": "audio/w/make-a-name-for-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a name for oneself",
+   "pos": "",
+   "key": "make-a-name-for-oneself",
+   "text": "make a name for oneself.",
+   "ps": "mˌAk ɐ nˈAm fɔɹ wˌʌnsˈɛlf .",
+   "file": "audio/w/make-a-name-for-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a plan",
+   "pos": "phr.",
+   "key": "make-a-plan",
+   "text": "make a plan.",
+   "ps": "mˌAk ɐ plˈæn .",
+   "file": "audio/w/make-a-plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a plan",
+   "pos": "",
+   "key": "make-a-plan",
+   "text": "make a plan.",
+   "ps": "mˌAk ɐ plˈæn .",
+   "file": "audio/w/make-a-plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a promise",
+   "pos": "phr.",
+   "key": "make-a-promise",
+   "text": "make a promise.",
+   "ps": "mˌAk ɐ pɹˈɑməs .",
+   "file": "audio/w/make-a-promise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a request",
+   "pos": "phr.",
+   "key": "make-a-request",
+   "text": "make a request.",
+   "ps": "mˌAk ɐ ɹəkwˈɛst .",
+   "file": "audio/w/make-a-request.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a resolution",
+   "pos": "phr.",
+   "key": "make-a-resolution",
+   "text": "make a resolution.",
+   "ps": "mˌAk ɐ ɹˌɛzəlˈuʃən .",
+   "file": "audio/w/make-a-resolution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a resolution",
+   "pos": "",
+   "key": "make-a-resolution",
+   "text": "make a resolution.",
+   "ps": "mˌAk ɐ ɹˌɛzəlˈuʃən .",
+   "file": "audio/w/make-a-resolution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a sound",
+   "pos": "phr.",
+   "key": "make-a-sound",
+   "text": "make a sound.",
+   "ps": "mˌAk ɐ sˈWnd .",
+   "file": "audio/w/make-a-sound.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a study plan",
+   "pos": "",
+   "key": "make-a-study-plan",
+   "text": "make a study plan.",
+   "ps": "mˌAk ɐ stˈʌdi plˈæn .",
+   "file": "audio/w/make-a-study-plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a study plan",
+   "pos": "phr.",
+   "key": "make-a-study-plan",
+   "text": "make a study plan.",
+   "ps": "mˌAk ɐ stˈʌdi plˈæn .",
+   "file": "audio/w/make-a-study-plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a video call",
+   "pos": "phr.",
+   "key": "make-a-video-call",
+   "text": "make a video call.",
+   "ps": "mˌAk ɐ vˈɪdiO kˈɔl .",
+   "file": "audio/w/make-a-video-call.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a video call",
+   "pos": "",
+   "key": "make-a-video-call",
+   "text": "make a video call.",
+   "ps": "mˌAk ɐ vˈɪdiO kˈɔl .",
+   "file": "audio/w/make-a-video-call.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a video call to sb.",
+   "pos": "phr.",
+   "key": "make-a-video-call-to-sb~0e664ff7",
+   "text": "make a video call to somebody.",
+   "ps": "mˌAk ɐ vˈɪdiO kˈɔl tə sˈʌmbədi .",
+   "file": "audio/w/make-a-video-call-to-sb~0e664ff7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a wish",
+   "pos": "",
+   "key": "make-a-wish",
+   "text": "make a wish.",
+   "ps": "mˌAk ɐ wˈɪʃ .",
+   "file": "audio/w/make-a-wish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a wish",
+   "pos": "phr.",
+   "key": "make-a-wish",
+   "text": "make a wish.",
+   "ps": "mˌAk ɐ wˈɪʃ .",
+   "file": "audio/w/make-a-wish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make + 宾语 + adj.",
+   "pos": "phr.",
+   "key": "make-adj~8c8e73fb",
+   "text": "make, something, adjective.",
+   "ps": "mˌAk , sˈʌmθˌɪŋ , ˈæʤəktɪv .",
+   "file": "audio/w/make-adj~8c8e73fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an effort",
+   "pos": "phr.",
+   "key": "make-an-effort",
+   "text": "make an effort.",
+   "ps": "mˌAk ɐn ˈɛfəɹt .",
+   "file": "audio/w/make-an-effort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an effort",
+   "pos": "",
+   "key": "make-an-effort",
+   "text": "make an effort.",
+   "ps": "mˌAk ɐn ˈɛfəɹt .",
+   "file": "audio/w/make-an-effort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an effort to do sth",
+   "pos": "phr.",
+   "key": "make-an-effort-to-do-sth",
+   "text": "make an effort to do something.",
+   "ps": "mˌAk ɐn ˈɛfəɹt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-an-effort-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an order",
+   "pos": "phr.",
+   "key": "make-an-order",
+   "text": "make an order.",
+   "ps": "mˌAk ɐn ˈɔɹdəɹ .",
+   "file": "audio/w/make-an-order.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make better use of",
+   "pos": "phr.",
+   "key": "make-better-use-of",
+   "text": "make better use of.",
+   "ps": "mˌAk bˈɛTəɹ jˈus ʌv .",
+   "file": "audio/w/make-better-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make better use of",
+   "pos": "",
+   "key": "make-better-use-of",
+   "text": "make better use of.",
+   "ps": "mˌAk bˈɛTəɹ jˈus ʌv .",
+   "file": "audio/w/make-better-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make cards",
+   "pos": "phr.",
+   "key": "make-cards",
+   "text": "make cards.",
+   "ps": "mˌAk kˈɑɹdz .",
+   "file": "audio/w/make-cards.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make changes",
+   "pos": "phr.",
+   "key": "make-changes",
+   "text": "make changes.",
+   "ps": "mˌAk ʧˈAnʤᵻz .",
+   "file": "audio/w/make-changes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make changes to",
+   "pos": "phr.",
+   "key": "make-changes-to",
+   "text": "make changes to.",
+   "ps": "mˌAk ʧˈAnʤᵻz tu .",
+   "file": "audio/w/make-changes-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make changes to",
+   "pos": "",
+   "key": "make-changes-to",
+   "text": "make changes to.",
+   "ps": "mˌAk ʧˈAnʤᵻz tu .",
+   "file": "audio/w/make-changes-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make choices",
+   "pos": "phr.",
+   "key": "make-choices",
+   "text": "make choices.",
+   "ps": "mˌAk ʧˈYsᵻz .",
+   "file": "audio/w/make-choices.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make contributions to",
+   "pos": "phr.",
+   "key": "make-contributions-to",
+   "text": "make contributions to.",
+   "ps": "mˌAk kˌɑntɹəbjˈuʃənz tu .",
+   "file": "audio/w/make-contributions-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make decisions",
+   "pos": "phr.",
+   "key": "make-decisions",
+   "text": "make decisions.",
+   "ps": "mˌAk dəsˈɪʒᵊnz .",
+   "file": "audio/w/make-decisions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make decisions",
+   "pos": "",
+   "key": "make-decisions",
+   "text": "make decisions.",
+   "ps": "mˌAk dəsˈɪʒᵊnz .",
+   "file": "audio/w/make-decisions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make discoveries",
+   "pos": "phr.",
+   "key": "make-discoveries",
+   "text": "make discoveries.",
+   "ps": "mˌAk dəskˈʌvəɹiz .",
+   "file": "audio/w/make-discoveries.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make dumplings",
+   "pos": "phr.",
+   "key": "make-dumplings",
+   "text": "make dumplings.",
+   "ps": "mˌAk dˈʌmplɪŋz .",
+   "file": "audio/w/make-dumplings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make dumplings",
+   "pos": "",
+   "key": "make-dumplings",
+   "text": "make dumplings.",
+   "ps": "mˌAk dˈʌmplɪŋz .",
+   "file": "audio/w/make-dumplings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make efforts",
+   "pos": "phr.",
+   "key": "make-efforts",
+   "text": "make efforts.",
+   "ps": "mˌAk ˈɛfəɹts .",
+   "file": "audio/w/make-efforts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make efforts",
+   "pos": "",
+   "key": "make-efforts",
+   "text": "make efforts.",
+   "ps": "mˌAk ˈɛfəɹts .",
+   "file": "audio/w/make-efforts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make efforts to do",
+   "pos": "",
+   "key": "make-efforts-to-do",
+   "text": "make efforts to do.",
+   "ps": "mˌAk ˈɛfəɹts tə dˈu .",
+   "file": "audio/w/make-efforts-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make efforts to do sth",
+   "pos": "phr.",
+   "key": "make-efforts-to-do-sth",
+   "text": "make efforts to do something.",
+   "ps": "mˌAk ˈɛfəɹts tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-efforts-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make every day a good day",
+   "pos": "phr.",
+   "key": "make-every-day-a-good-day",
+   "text": "make every day a good day.",
+   "ps": "mˌAk ˈɛvəɹi dˈA ɐ ɡˈʊd dˈA .",
+   "file": "audio/w/make-every-day-a-good-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make every effort",
+   "pos": "phr.",
+   "key": "make-every-effort",
+   "text": "make every effort.",
+   "ps": "mˌAk ˈɛvəɹi ˈɛfəɹt .",
+   "file": "audio/w/make-every-effort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make excuses",
+   "pos": "phr.",
+   "key": "make-excuses",
+   "text": "make excuses.",
+   "ps": "mˌAk ɪkskjˈusᵻz .",
+   "file": "audio/w/make-excuses.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make eye contact with",
+   "pos": "phr.",
+   "key": "make-eye-contact-with",
+   "text": "make eye contact with.",
+   "ps": "mˌAk ˈI kˈɑntækt wɪð .",
+   "file": "audio/w/make-eye-contact-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make eye contact with",
+   "pos": "",
+   "key": "make-eye-contact-with",
+   "text": "make eye contact with.",
+   "ps": "mˌAk ˈI kˈɑntækt wɪð .",
+   "file": "audio/w/make-eye-contact-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make for",
+   "pos": "phr.",
+   "key": "make-for",
+   "text": "make for.",
+   "ps": "mˌAk fɔɹ .",
+   "file": "audio/w/make-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make friends",
+   "pos": "phr.",
+   "key": "make-friends",
+   "text": "make friends.",
+   "ps": "mˌAk fɹˈɛndz .",
+   "file": "audio/w/make-friends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make friends",
+   "pos": "",
+   "key": "make-friends",
+   "text": "make friends.",
+   "ps": "mˌAk fɹˈɛndz .",
+   "file": "audio/w/make-friends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make friends with",
+   "pos": "",
+   "key": "make-friends-with",
+   "text": "make friends with.",
+   "ps": "mˌAk fɹˈɛndz wɪð .",
+   "file": "audio/w/make-friends-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make friends with",
+   "pos": "phr.",
+   "key": "make-friends-with",
+   "text": "make friends with.",
+   "ps": "mˌAk fɹˈɛndz wɪð .",
+   "file": "audio/w/make-friends-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make full use of",
+   "pos": "phr.",
+   "key": "make-full-use-of",
+   "text": "make full use of.",
+   "ps": "mˌAk fˈʊl jˈus ʌv .",
+   "file": "audio/w/make-full-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make full use of",
+   "pos": "",
+   "key": "make-full-use-of",
+   "text": "make full use of.",
+   "ps": "mˌAk fˈʊl jˈus ʌv .",
+   "file": "audio/w/make-full-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make fun of",
+   "pos": "phr.",
+   "key": "make-fun-of",
+   "text": "make fun of.",
+   "ps": "mˌAk fˈʌn ʌv .",
+   "file": "audio/w/make-fun-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make fun of",
+   "pos": "",
+   "key": "make-fun-of",
+   "text": "make fun of.",
+   "ps": "mˌAk fˈʌn ʌv .",
+   "file": "audio/w/make-fun-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make funny faces",
+   "pos": "phr.",
+   "key": "make-funny-faces",
+   "text": "make funny faces.",
+   "ps": "mˌAk fˈʌni fˈAsᵻz .",
+   "file": "audio/w/make-funny-faces.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make good use of",
+   "pos": "phr.",
+   "key": "make-good-use-of",
+   "text": "make good use of.",
+   "ps": "mˌAk ɡˈʊd jˈus ʌv .",
+   "file": "audio/w/make-good-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make good use of",
+   "pos": "",
+   "key": "make-good-use-of",
+   "text": "make good use of.",
+   "ps": "mˌAk ɡˈʊd jˈus ʌv .",
+   "file": "audio/w/make-good-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make great efforts to do",
+   "pos": "phr.",
+   "key": "make-great-efforts-to-do",
+   "text": "make great efforts to do.",
+   "ps": "mˌAk ɡɹˈAt ˈɛfəɹts tə dˈu .",
+   "file": "audio/w/make-great-efforts-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make history",
+   "pos": "phr.",
+   "key": "make-history",
+   "text": "make history.",
+   "ps": "mˌAk hˈɪstəɹi .",
+   "file": "audio/w/make-history.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make history",
+   "pos": "",
+   "key": "make-history",
+   "text": "make history.",
+   "ps": "mˌAk hˈɪstəɹi .",
+   "file": "audio/w/make-history.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make ... interesting",
+   "pos": "phr.",
+   "key": "make-interesting~2d4e0f93",
+   "text": "make something interesting.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈɪntɹəstɪŋ .",
+   "file": "audio/w/make-interesting~2d4e0f93.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make ... into",
+   "pos": "phr.",
+   "key": "make-into~d7b10e99",
+   "text": "make something into something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-into~d7b10e99.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make ... into ...",
+   "pos": "phr.",
+   "key": "make-into~7d1b5ce7",
+   "text": "make something into something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-into~7d1b5ce7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make … into …",
+   "pos": "phr.",
+   "key": "make-into~783f4db3",
+   "text": "make something into something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-into~783f4db3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it",
+   "pos": "phr.",
+   "key": "make-it",
+   "text": "make it.",
+   "ps": "mˌAk ɪt .",
+   "file": "audio/w/make-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it",
+   "pos": "",
+   "key": "make-it",
+   "text": "make it.",
+   "ps": "mˌAk ɪt .",
+   "file": "audio/w/make-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it + adj. + for sb to do sth",
+   "pos": "phr.",
+   "key": "make-it-adj-for-sb-to-do-sth~95d7bcda",
+   "text": "make it, adjective, for somebody to do something.",
+   "ps": "mˌAk ɪt , ˈæʤəktɪv , fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-adj-for-sb-to-do-sth~95d7bcda.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it + adj. + to do sth",
+   "pos": "phr.",
+   "key": "make-it-adj-to-do-sth~de51a9b4",
+   "text": "make it, adjective, to do something.",
+   "ps": "mˌAk ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-adj-to-do-sth~de51a9b4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it easier for sb. to do sth",
+   "pos": "phr.",
+   "key": "make-it-easier-for-sb-to-do-sth~91530a10",
+   "text": "make it easier for somebody to do something.",
+   "ps": "mˌAk ɪt ˈiziəɹ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-easier-for-sb-to-do-sth~91530a10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it easier for sb. to do sth.",
+   "pos": "phr.",
+   "key": "make-it-easier-for-sb-to-do-sth~03b91f9a",
+   "text": "make it easier for somebody to do something.",
+   "ps": "mˌAk ɪt ˈiziəɹ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-easier-for-sb-to-do-sth~03b91f9a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it easy for sb. to do",
+   "pos": "phr.",
+   "key": "make-it-easy-for-sb-to-do~fc83aef6",
+   "text": "make it easy for somebody to do.",
+   "ps": "mˌAk ɪt ˈizi fɔɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/make-it-easy-for-sb-to-do~fc83aef6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it easy to do",
+   "pos": "phr.",
+   "key": "make-it-easy-to-do",
+   "text": "make it easy to do.",
+   "ps": "mˌAk ɪt ˈizi tə dˈu .",
+   "file": "audio/w/make-it-easy-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it hard to do sth.",
+   "pos": "phr.",
+   "key": "make-it-hard-to-do-sth~348692d4",
+   "text": "make it hard to do something.",
+   "ps": "mˌAk ɪt hˈɑɹd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-hard-to-do-sth~348692d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it possible for sb. to do",
+   "pos": "phr.",
+   "key": "make-it-possible-for-sb-to-do~9e073deb",
+   "text": "make it possible for somebody to do.",
+   "ps": "mˌAk ɪt pˈɑsəbᵊl fɔɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/make-it-possible-for-sb-to-do~9e073deb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it possible for sb to do sth",
+   "pos": "phr.",
+   "key": "make-it-possible-for-sb-to-do-sth",
+   "text": "make it possible for somebody to do something.",
+   "ps": "mˌAk ɪt pˈɑsəbᵊl fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-it-possible-for-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it work",
+   "pos": "phr.",
+   "key": "make-it-work",
+   "text": "make it work.",
+   "ps": "mˌAk ɪt wˈɜɹk .",
+   "file": "audio/w/make-it-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make jokes about",
+   "pos": "phr.",
+   "key": "make-jokes-about",
+   "text": "make jokes about.",
+   "ps": "mˌAk ʤˈOks əbˈWt .",
+   "file": "audio/w/make-jokes-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make landfall",
+   "pos": "phr.",
+   "key": "make-landfall",
+   "text": "make landfall.",
+   "ps": "mˌAk lˈændfˌɔl .",
+   "file": "audio/w/make-landfall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make landfall",
+   "pos": "",
+   "key": "make-landfall",
+   "text": "make landfall.",
+   "ps": "mˌAk lˈændfˌɔl .",
+   "file": "audio/w/make-landfall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make life difficult for sb",
+   "pos": "phr.",
+   "key": "make-life-difficult-for-sb",
+   "text": "make life difficult for somebody.",
+   "ps": "mˌAk lˈIf dˈɪfəkəlt fɔɹ sˈʌmbədi .",
+   "file": "audio/w/make-life-difficult-for-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make life easier",
+   "pos": "phr.",
+   "key": "make-life-easier",
+   "text": "make life easier.",
+   "ps": "mˌAk lˈIf ˈiziəɹ .",
+   "file": "audio/w/make-life-easier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make meals",
+   "pos": "phr.",
+   "key": "make-meals",
+   "text": "make meals.",
+   "ps": "mˌAk mˈilz .",
+   "file": "audio/w/make-meals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make mistakes",
+   "pos": "phr.",
+   "key": "make-mistakes",
+   "text": "make mistakes.",
+   "ps": "mˌAk məstˈAks .",
+   "file": "audio/w/make-mistakes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make mistakes",
+   "pos": "",
+   "key": "make-mistakes",
+   "text": "make mistakes.",
+   "ps": "mˌAk məstˈAks .",
+   "file": "audio/w/make-mistakes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make money",
+   "pos": "phr.",
+   "key": "make-money",
+   "text": "make money.",
+   "ps": "mˌAk mˈʌni .",
+   "file": "audio/w/make-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make money",
+   "pos": "",
+   "key": "make-money",
+   "text": "make money.",
+   "ps": "mˌAk mˈʌni .",
+   "file": "audio/w/make-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make new friends",
+   "pos": "",
+   "key": "make-new-friends",
+   "text": "make new friends.",
+   "ps": "mˌAk nˈu fɹˈɛndz .",
+   "file": "audio/w/make-new-friends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make noise",
+   "pos": "",
+   "key": "make-noise",
+   "text": "make noise.",
+   "ps": "mˌAk nˈYz .",
+   "file": "audio/w/make-noise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make noises",
+   "pos": "phr.",
+   "key": "make-noises",
+   "text": "make noises.",
+   "ps": "mˌAk nˈYzᵻz .",
+   "file": "audio/w/make-noises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make notes",
+   "pos": "phr.",
+   "key": "make-notes",
+   "text": "make notes.",
+   "ps": "mˌAk nˈOts .",
+   "file": "audio/w/make-notes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make notes",
+   "pos": "",
+   "key": "make-notes",
+   "text": "make notes.",
+   "ps": "mˌAk nˈOts .",
+   "file": "audio/w/make-notes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make one's way through",
+   "pos": "phr.",
+   "key": "make-one-s-way-through~ae5e26c7",
+   "text": "make one's way through.",
+   "ps": "mˌAk wˈʌnz wˈA θɹˈu .",
+   "file": "audio/w/make-one-s-way-through~ae5e26c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make one's way to",
+   "pos": "phr.",
+   "key": "make-one-s-way-to~57f07b2b",
+   "text": "make one's way to.",
+   "ps": "mˌAk wˈʌnz wˈA tu .",
+   "file": "audio/w/make-one-s-way-to~57f07b2b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make oneself better",
+   "pos": "phr.",
+   "key": "make-oneself-better",
+   "text": "make oneself better.",
+   "ps": "mˌAk wˌʌnsˈɛlf bˈɛTəɹ .",
+   "file": "audio/w/make-oneself-better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make ... our friends",
+   "pos": "phr.",
+   "key": "make-our-friends~cbe845f6",
+   "text": "make something our friends.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˌWəɹ fɹˈɛndz .",
+   "file": "audio/w/make-our-friends~cbe845f6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make paper-cuts",
+   "pos": "phr.",
+   "key": "make-paper-cuts~813f70ad",
+   "text": "make paper-cuts.",
+   "ps": "mˌAk pˈApəɹkˌʌts .",
+   "file": "audio/w/make-paper-cuts~813f70ad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make plans",
+   "pos": "phr.",
+   "key": "make-plans",
+   "text": "make plans.",
+   "ps": "mˌAk plˈænz .",
+   "file": "audio/w/make-plans.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make plans",
+   "pos": "",
+   "key": "make-plans",
+   "text": "make plans.",
+   "ps": "mˌAk plˈænz .",
+   "file": "audio/w/make-plans.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make possible",
+   "pos": "phr.",
+   "key": "make-possible",
+   "text": "make possible.",
+   "ps": "mˌAk pˈɑsəbᵊl .",
+   "file": "audio/w/make-possible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make predictions",
+   "pos": "phr.",
+   "key": "make-predictions",
+   "text": "make predictions.",
+   "ps": "mˌAk pɹidˈɪkʃənz .",
+   "file": "audio/w/make-predictions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make preparations",
+   "pos": "phr.",
+   "key": "make-preparations",
+   "text": "make preparations.",
+   "ps": "mˌAk pɹˌɛpəɹˈAʃənz .",
+   "file": "audio/w/make-preparations.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make preparations",
+   "pos": "",
+   "key": "make-preparations",
+   "text": "make preparations.",
+   "ps": "mˌAk pɹˌɛpəɹˈAʃənz .",
+   "file": "audio/w/make-preparations.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make preparations for",
+   "pos": "phr.",
+   "key": "make-preparations-for",
+   "text": "make preparations for.",
+   "ps": "mˌAk pɹˌɛpəɹˈAʃənz fɔɹ .",
+   "file": "audio/w/make-preparations-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make progress",
+   "pos": "phr.",
+   "key": "make-progress",
+   "text": "make progress.",
+   "ps": "mˌAk pɹˈɑɡɹəs .",
+   "file": "audio/w/make-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make progress",
+   "pos": "",
+   "key": "make-progress",
+   "text": "make progress.",
+   "ps": "mˌAk pɹˈɑɡɹəs .",
+   "file": "audio/w/make-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make rules",
+   "pos": "",
+   "key": "make-rules",
+   "text": "make rules.",
+   "ps": "mˌAk ɹˈulz .",
+   "file": "audio/w/make-rules.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make rules",
+   "pos": "phr.",
+   "key": "make-rules",
+   "text": "make rules.",
+   "ps": "mˌAk ɹˈulz .",
+   "file": "audio/w/make-rules.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. + adj.",
+   "pos": "phr.",
+   "key": "make-sb-adj~8671bc18",
+   "text": "make somebody.",
+   "ps": "mˌAk sˈʌmbədi .",
+   "file": "audio/w/make-sb-adj~8671bc18.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb + adj.",
+   "pos": "phr.",
+   "key": "make-sb-adj~95715af6",
+   "text": "make somebody.",
+   "ps": "mˌAk sˈʌmbədi .",
+   "file": "audio/w/make-sb-adj~95715af6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb adj.",
+   "pos": "phr.",
+   "key": "make-sb-adj~760b8be1",
+   "text": "make somebody adjective.",
+   "ps": "mˌAk sˈʌmbədi ˈæʤəktɪv .",
+   "file": "audio/w/make-sb-adj~760b8be1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb do",
+   "pos": "phr.",
+   "key": "make-sb-do",
+   "text": "make somebody do.",
+   "ps": "mˌAk sˈʌmbədi dˈu .",
+   "file": "audio/w/make-sb-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. do",
+   "pos": "phr.",
+   "key": "make-sb-do~c8aa534b",
+   "text": "make somebody do.",
+   "ps": "mˌAk sˈʌmbədi dˈu .",
+   "file": "audio/w/make-sb-do~c8aa534b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. do sth.",
+   "pos": "phr.",
+   "key": "make-sb-do-sth~5b26939c",
+   "text": "make somebody do something.",
+   "ps": "mˌAk sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sb-do-sth~5b26939c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb do sth",
+   "pos": "phr.",
+   "key": "make-sb-do-sth",
+   "text": "make somebody do something.",
+   "ps": "mˌAk sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sb-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. do sth.",
+   "pos": "",
+   "key": "make-sb-do-sth~5b26939c",
+   "text": "make somebody do something.",
+   "ps": "mˌAk sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sb-do-sth~5b26939c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. feel + adj.",
+   "pos": "phr.",
+   "key": "make-sb-feel-adj~adbcbab4",
+   "text": "make somebody feel.",
+   "ps": "mˌAk sˈʌmbədi fˈil .",
+   "file": "audio/w/make-sb-feel-adj~adbcbab4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb happy",
+   "pos": "phr.",
+   "key": "make-sb-happy",
+   "text": "make somebody happy.",
+   "ps": "mˌAk sˈʌmbədi hˈæpi .",
+   "file": "audio/w/make-sb-happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. happy",
+   "pos": "phr.",
+   "key": "make-sb-happy~0a7e4940",
+   "text": "make somebody happy.",
+   "ps": "mˌAk sˈʌmbədi hˈæpi .",
+   "file": "audio/w/make-sb-happy~0a7e4940.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. laugh",
+   "pos": "",
+   "key": "make-sb-laugh~758f780f",
+   "text": "make somebody laugh.",
+   "ps": "mˌAk sˈʌmbədi lˈæf .",
+   "file": "audio/w/make-sb-laugh~758f780f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb. laugh",
+   "pos": "phr.",
+   "key": "make-sb-laugh~758f780f",
+   "text": "make somebody laugh.",
+   "ps": "mˌAk sˈʌmbədi lˈæf .",
+   "file": "audio/w/make-sb-laugh~758f780f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb laugh",
+   "pos": "phr.",
+   "key": "make-sb-laugh",
+   "text": "make somebody laugh.",
+   "ps": "mˌAk sˈʌmbədi lˈæf .",
+   "file": "audio/w/make-sb-laugh.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb laugh",
+   "pos": "",
+   "key": "make-sb-laugh",
+   "text": "make somebody laugh.",
+   "ps": "mˌAk sˈʌmbədi lˈæf .",
+   "file": "audio/w/make-sb-laugh.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb sick",
+   "pos": "phr.",
+   "key": "make-sb-sick",
+   "text": "make somebody sick.",
+   "ps": "mˌAk sˈʌmbədi sˈɪk .",
+   "file": "audio/w/make-sb-sick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb/sth do",
+   "pos": "phr.",
+   "key": "make-sb-sth-do~8d0689bf",
+   "text": "make somebody or something do.",
+   "ps": "mˌAk sˈʌmbədi ɔɹ sˈʌmθˌɪŋ dˈu .",
+   "file": "audio/w/make-sb-sth-do~8d0689bf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sb / sth + n.",
+   "pos": "phr.",
+   "key": "make-sb-sth-n~85081523",
+   "text": "make somebody or something.",
+   "ps": "mˌAk sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sb-sth-n~85081523.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sense",
+   "pos": "phr.",
+   "key": "make-sense",
+   "text": "make sense.",
+   "ps": "mˌAk sˈɛns .",
+   "file": "audio/w/make-sense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sense",
+   "pos": "",
+   "key": "make-sense",
+   "text": "make sense.",
+   "ps": "mˌAk sˈɛns .",
+   "file": "audio/w/make-sense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sense of",
+   "pos": "phr.",
+   "key": "make-sense-of",
+   "text": "make sense of.",
+   "ps": "mˌAk sˈɛns ʌv .",
+   "file": "audio/w/make-sense-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sentences",
+   "pos": "phr.",
+   "key": "make-sentences",
+   "text": "make sentences.",
+   "ps": "mˌAk sˈɛntᵊnsᵻz .",
+   "file": "audio/w/make-sentences.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sentences",
+   "pos": "",
+   "key": "make-sentences",
+   "text": "make sentences.",
+   "ps": "mˌAk sˈɛntᵊnsᵻz .",
+   "file": "audio/w/make-sentences.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make small talk",
+   "pos": "phr.",
+   "key": "make-small-talk",
+   "text": "make small talk.",
+   "ps": "mˌAk smˈɔl tˈɔk .",
+   "file": "audio/w/make-small-talk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make small talk",
+   "pos": "",
+   "key": "make-small-talk",
+   "text": "make small talk.",
+   "ps": "mˌAk smˈɔl tˈɔk .",
+   "file": "audio/w/make-small-talk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sounds",
+   "pos": "phr.",
+   "key": "make-sounds",
+   "text": "make sounds.",
+   "ps": "mˌAk sˈWndz .",
+   "file": "audio/w/make-sounds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make space for",
+   "pos": "phr.",
+   "key": "make-space-for",
+   "text": "make space for.",
+   "ps": "mˌAk spˈAs fɔɹ .",
+   "file": "audio/w/make-space-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth. +",
+   "pos": "adj.",
+   "key": "make-sth~b1b85a09",
+   "text": "make something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sth~b1b85a09.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth. + adj.",
+   "pos": "phr.",
+   "key": "make-sth-adj~08bee5a6",
+   "text": "make something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sth-adj~08bee5a6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth + adj.",
+   "pos": "phr.",
+   "key": "make-sth-adj~a75141a4",
+   "text": "make something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sth-adj~a75141a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth adj",
+   "pos": "phr.",
+   "key": "make-sth-adj",
+   "text": "make something adjective.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈæʤəktɪv .",
+   "file": "audio/w/make-sth-adj.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth adj.",
+   "pos": "phr.",
+   "key": "make-sth-adj~c1fdce7b",
+   "text": "make something adjective.",
+   "ps": "mˌAk sˈʌmθˌɪŋ ˈæʤəktɪv .",
+   "file": "audio/w/make-sth-adj~c1fdce7b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth available to sb",
+   "pos": "phr.",
+   "key": "make-sth-available-to-sb",
+   "text": "make something available to somebody.",
+   "ps": "mˌAk sˈʌmθˌɪŋ əvˈAləbᵊl tə sˈʌmbədi .",
+   "file": "audio/w/make-sth-available-to-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth do",
+   "pos": "phr.",
+   "key": "make-sth-do",
+   "text": "make something do.",
+   "ps": "mˌAk sˈʌmθˌɪŋ dˈu .",
+   "file": "audio/w/make-sth-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth do sth",
+   "pos": "phr.",
+   "key": "make-sth-do-sth",
+   "text": "make something do something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sth-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth. happen",
+   "pos": "phr.",
+   "key": "make-sth-happen~c2f3519c",
+   "text": "make something happen.",
+   "ps": "mˌAk sˈʌmθˌɪŋ hˈæpən .",
+   "file": "audio/w/make-sth-happen~c2f3519c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth. happy",
+   "pos": "phr.",
+   "key": "make-sth-happy~960fad06",
+   "text": "make something happy.",
+   "ps": "mˌAk sˈʌmθˌɪŋ hˈæpi .",
+   "file": "audio/w/make-sth-happy~960fad06.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sth look new",
+   "pos": "phr.",
+   "key": "make-sth-look-new",
+   "text": "make something look new.",
+   "ps": "mˌAk sˈʌmθˌɪŋ lˈʊk nˈu .",
+   "file": "audio/w/make-sth-look-new.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sure",
+   "pos": "phr.",
+   "key": "make-sure",
+   "text": "make sure.",
+   "ps": "mˌAk ʃˈʊɹ .",
+   "file": "audio/w/make-sure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sure",
+   "pos": "",
+   "key": "make-sure",
+   "text": "make sure.",
+   "ps": "mˌAk ʃˈʊɹ .",
+   "file": "audio/w/make-sure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make tea",
+   "pos": "phr.",
+   "key": "make-tea",
+   "text": "make tea.",
+   "ps": "mˌAk tˈi .",
+   "file": "audio/w/make-tea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make the bed",
+   "pos": "phr.",
+   "key": "make-the-bed",
+   "text": "make the bed.",
+   "ps": "mˌAk ðə bˈɛd .",
+   "file": "audio/w/make-the-bed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make the most of",
+   "pos": "phr.",
+   "key": "make-the-most-of",
+   "text": "make the most of.",
+   "ps": "mˌAk ðə mˈOst ʌv .",
+   "file": "audio/w/make-the-most-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make the most of",
+   "pos": "",
+   "key": "make-the-most-of",
+   "text": "make the most of.",
+   "ps": "mˌAk ðə mˈOst ʌv .",
+   "file": "audio/w/make-the-most-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make the order",
+   "pos": "phr.",
+   "key": "make-the-order",
+   "text": "make the order.",
+   "ps": "mˌAk ði ˈɔɹdəɹ .",
+   "file": "audio/w/make-the-order.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make the team",
+   "pos": "phr.",
+   "key": "make-the-team",
+   "text": "make the team.",
+   "ps": "mˌAk ðə tˈim .",
+   "file": "audio/w/make-the-team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make time",
+   "pos": "phr.",
+   "key": "make-time",
+   "text": "make time.",
+   "ps": "mˌAk tˈIm .",
+   "file": "audio/w/make-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make time",
+   "pos": "",
+   "key": "make-time",
+   "text": "make time.",
+   "ps": "mˌAk tˈIm .",
+   "file": "audio/w/make-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make time for",
+   "pos": "phr.",
+   "key": "make-time-for",
+   "text": "make time for.",
+   "ps": "mˌAk tˈIm fɔɹ .",
+   "file": "audio/w/make-time-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make time to do",
+   "pos": "phr.",
+   "key": "make-time-to-do",
+   "text": "make time to do.",
+   "ps": "mˌAk tˈIm tə dˈu .",
+   "file": "audio/w/make-time-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up",
+   "pos": "phr.",
+   "key": "make-up",
+   "text": "make up.",
+   "ps": "mˌAk ˌʌp .",
+   "file": "audio/w/make-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up",
+   "pos": "",
+   "key": "make-up",
+   "text": "make up.",
+   "ps": "mˌAk ˌʌp .",
+   "file": "audio/w/make-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up one's mind",
+   "pos": "phr.",
+   "key": "make-up-one-s-mind~9d505116",
+   "text": "make up one's mind.",
+   "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
+   "file": "audio/w/make-up-one-s-mind~9d505116.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up one's mind",
+   "pos": "",
+   "key": "make-up-one-s-mind~9d505116",
+   "text": "make up one's mind.",
+   "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
+   "file": "audio/w/make-up-one-s-mind~9d505116.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make use of",
+   "pos": "phr.",
+   "key": "make-use-of",
+   "text": "make use of.",
+   "ps": "mˌAk jˈus ʌv .",
+   "file": "audio/w/make-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make use of",
+   "pos": "",
+   "key": "make-use-of",
+   "text": "make use of.",
+   "ps": "mˌAk jˈus ʌv .",
+   "file": "audio/w/make-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make use of",
+   "pos": "v. phr.",
+   "key": "make-use-of",
+   "text": "make use of.",
+   "ps": "mˌAk jˈus ʌv .",
+   "file": "audio/w/make-use-of.opus"
+  }
+ ]
+}
