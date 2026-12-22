@@ -1,0 +1,150 @@
+{
+ "id": "R-023",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Chinese chess",
+   "pos": "",
+   "key": "chinese-chess~ce87f1d8",
+   "text": "Chinese chess.",
+   "ps": "ʧˌInˈiz ʧˈɛs .",
+   "file": "audio/w/chinese-chess~ce87f1d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "up",
+   "pos": "adv.",
+   "key": "up",
+   "text": "up.",
+   "ps": "ˈʌp .",
+   "file": "audio/w/up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What if...?",
+   "pos": "phr.",
+   "key": "what-if~dc948849",
+   "text": "What if?",
+   "ps": "wˈʌt ɪf ?",
+   "file": "audio/w/what-if~dc948849.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drank",
+   "pos": "v.",
+   "key": "drank",
+   "text": "drank.",
+   "ps": "dɹˈæŋk .",
+   "file": "audio/w/drank.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many schools in Shanghai, Shenzhen and Guangzhou have prepared fun activities for students to relax during the 10-minute break.",
+   "key": "746697d5",
+   "text": "Many schools in Shanghai, Shenzhen and Guangzhou have prepared fun activities for students to relax during the 10-minute break.",
+   "file": "audio/s/R-023/746697d5.opus",
+   "ps": "mˈɛni skˈulz ɪn ʃæŋhˈI , ʃˌɛnʤˈɛn ænd ɡwˌɑŋʤˈO hæv pɹipˈɛɹd fˈʌn æktˈɪvəTiz fɔɹ stˈudᵊnts tə ɹəlˈæks dˈʊɹɪŋ ðə tˈɛn mˈɪnət bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Others are good at drawing, speaking, or collecting information.",
+   "key": "8e79b4c9",
+   "text": "Others are good at drawing, speaking, or collecting information.",
+   "file": "audio/s/R-023/8e79b4c9.opus",
+   "ps": "ˈʌðəɹz ɑɹ ɡˈʊd æt dɹˈɔɪŋ , spˈikɪŋ , ɔɹ kəlˈɛktɪŋ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou.",
+   "key": "2793f2bd",
+   "text": "Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou.",
+   "file": "audio/s/R-023/2793f2bd.opus",
+   "ps": "ˌɪts ˈOpᵊnɪŋ sˈɛɹəmˌOni wʌz hˈɛld æt ðə ɡwɑŋdˈʊŋ əlˈɪmpɪk spˈɔɹts sˈɛntəɹ ɪn ɡwˌɑŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I spend an hour drawing pictures every weekend.",
+   "key": "e75710a0",
+   "text": "I spend an hour drawing pictures every weekend.",
+   "file": "audio/s/R-023/e75710a0.opus",
+   "ps": "ˌI spˈɛnd ɐn ˈWəɹ dɹˈɔɪŋ pˈɪkʧəɹz ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· Have you ever wanted to build a bridge?",
+   "key": "9ef898fc",
+   "text": "Have you ever wanted to build a bridge?",
+   "file": "audio/s/R-023/9ef898fc.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈɑntᵻd tə bˈɪld ɐ bɹˈɪʤ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of the biggest difficulties is that some schools often replace(替代) P.E. classes with other subjects in practice.",
+   "key": "5409fa32",
+   "text": "One of the biggest difficulties is that some schools often replace P.E. classes with other subjects in practice.",
+   "file": "audio/s/R-023/5409fa32.opus",
+   "ps": "wˈʌn ʌv ðə bˈɪɡᵻst dˈɪfəkəltiz ɪz ðæt sˌʌm skˈulz ˈɔfᵊn ɹəplˈAs pˌi ˈi klˈæsᵻz wɪð ˈʌðəɹ sˈʌbʤɛkts ɪn pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Part of the attraction is that you don't have to be super strong and athletic to pick it up.",
+   "key": "e671d152",
+   "text": "Part of the attraction is that you don't have to be super strong and athletic to pick it up.",
+   "file": "audio/s/R-023/e671d152.opus",
+   "ps": "pˈɑɹt ʌv ði ətɹˈækʃən ɪz ðæt ju dˈOnt hæv tə bi sˈupəɹ stɹˈɔŋ ænd æθlˈɛTɪk tə pˈɪk ɪt ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The kitten slept quietly in a warm box all afternoon.",
+   "key": "63bd08b1",
+   "text": "The kitten slept quietly in a warm box all afternoon.",
+   "file": "audio/s/R-023/63bd08b1.opus",
+   "ps": "ðə kˈɪtᵊn slˈɛpt kwˈIətli ɪn ɐ wˈɔɹm bˈɑks ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She spends lots of her free time drawing and wants to show the lovely pictures at the school art show.",
+   "key": "999f2c2e",
+   "text": "She spends lots of her free time drawing and wants to show the lovely pictures at the school art show.",
+   "file": "audio/s/R-023/999f2c2e.opus",
+   "ps": "ʃˌi spˈɛndz lˈɑts ʌv hɜɹ fɹˈi tˈIm dɹˈɔɪŋ ænd wˈɑnts tə ʃˈO ðə lˈʌvli pˈɪkʧəɹz æt ðə skˈul ˈɑɹt ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Attentions",
+   "key": "f23cbb1e",
+   "text": "Attentions.",
+   "file": "audio/s/R-023/f23cbb1e.opus",
+   "ps": "ətˈɛnʧənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Making tongcao flowers takes many steps.",
+   "key": "73c14c91",
+   "text": "Making tongcao flowers takes many steps.",
+   "file": "audio/s/R-023/73c14c91.opus",
+   "ps": "mˈAkɪŋ tˌʊŋtsˈW flˈWəɹz tˈAks mˈɛni stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, I'd like to introduce Song of Autumn, one of the poems by Liu Yuxi(772-842), a famous poet and writer in the mid-Tang dynasty.",
+   "key": "780575a4",
+   "text": "Today, I'd like to introduce Song of Autumn, one of the poems by Liu Yuxi (seven seventy-two to eight forty-two), a famous poet and writer in the mid-Tang dynasty.",
+   "file": "audio/s/R-023/780575a4.opus",
+   "ps": "tədˈA , ˌId lˈIk tʊ ˌɪntɹədˈus sˈɔŋ ʌv ˈɔTəm , wˈʌn ʌv ðə pˈOəmz bI ljˈO jˌuʃˈi ( sˈɛvən sˈɛvəntitˌu tʊ ˈAt fˈɔɹTitˌu ) , ɐ fˈAməs pˈOət ænd ɹˈITəɹ ɪn ðə mˌɪdtˈæŋ dˈInəsti ."
+  }
+ ]
+}
