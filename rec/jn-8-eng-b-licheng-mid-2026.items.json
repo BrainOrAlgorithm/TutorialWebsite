@@ -1,0 +1,2263 @@
+{
+ "id": "jn-8-eng-b-licheng-mid-2026",
+ "unknown": [
+  "Bodi=bˈOdi",
+  "Dorothy=dˈɔɹəθi",
+  "Gylling=ʤˈɪlɪŋ",
+  "Laszlo=lˈæszlO",
+  "ProtoCycler=pɹˈOTO sˈIkləɹ",
+  "mooncakes=mˈuŋkAks"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "You never know when accidents will happen.",
+   "key": "cb700b75",
+   "text": "You never know when accidents will happen.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cb700b75.opus",
+   "ps": "jˌu nˈɛvəɹ nˈO wˌɛn ˈæksədᵊnts wɪl hˈæpən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "It's important to be ready.",
+   "key": "0e9017cd",
+   "text": "It's important to be ready.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0e9017cd.opus",
+   "ps": "ˌɪts ɪmpˈɔɹtᵊnt tə bi ɹˈɛdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Here are some survival (生存) skills for you when you are in trouble.",
+   "key": "4923a101",
+   "text": "Here are some survival skills for you when you are in trouble.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4923a101.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm səɹvˈIvᵊl skˈɪlz fɔɹ ju wˌɛn ju ɑɹ ɪn tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "You are bitten by a snake.",
+   "key": "3a5488fc",
+   "text": "You are bitten by a snake.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/3a5488fc.opus",
+   "ps": "jˌu ɑɹ bˈɪtn bI ɐ snˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Call 120 for help right away.",
+   "key": "2a9ff6bc",
+   "text": "Call 120 for help right away.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2a9ff6bc.opus",
+   "ps": "kˈɔl wˈʌn hˈʌndɹəd twˈɛnti fɔɹ hˈɛlp ɹˈIt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't try to get the venom (毒液) out with your mouth.",
+   "key": "9129461b",
+   "text": "Don't try to get the venom out with your mouth.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9129461b.opus",
+   "ps": "dˈOnt tɹˈI tə ɡɛt ðə vˈɛnəm ˈWt wɪð jʊɹ mˈWθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "While waiting for help, wash the bite with water.",
+   "key": "71df2b42",
+   "text": "While waiting for help, wash the bite with water.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/71df2b42.opus",
+   "ps": "wˌIl wˈATɪŋ fɔɹ hˈɛlp , wˈɔʃ ðə bˈIt wɪð wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Keep the bitten area still and lower than the heart.",
+   "key": "bcbce81c",
+   "text": "Keep the bitten area still and lower than the heart.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bcbce81c.opus",
+   "ps": "kˈip ðə bˈɪtn ˈɛɹiə stˈɪl ænd lˈOəɹ ðən ðə hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "You are in water with a shark.",
+   "key": "e72f2e4a",
+   "text": "You are in water with a shark.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e72f2e4a.opus",
+   "ps": "jˌu ɑɹ ɪn wˈɔTəɹ wɪð ɐ ʃˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "When it's attacking (攻击) you, hit it in the eyes.",
+   "key": "e3e5938e",
+   "text": "When it's attacking you, hit it in the eyes.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e3e5938e.opus",
+   "ps": "wˌɛn ɪts ətˈækɪŋ ju , hˈɪt ɪt ɪn ði ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "A shark isn't interested in going after food that hits back, so it will probably swim away.",
+   "key": "c8242a6a",
+   "text": "A shark isn't interested in going after food that hits back, so it will probably swim away.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c8242a6a.opus",
+   "ps": "ɐ ʃˈɑɹk ˈɪzᵊnt ˈɪntɹəstᵻd ɪn ɡˈOɪŋ ˈæftəɹ fˈud ðæt hˈɪts bˈæk , sˌO ɪt wɪl pɹˈɑbəbli swˈɪm əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "It's best not to swim alone far from the beach.",
+   "key": "4db5d506",
+   "text": "It's best not to swim alone far from the beach.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4db5d506.opus",
+   "ps": "ˌɪts bˈɛst nˌɑt tə swˈɪm əlˈOn fˈɑɹ fɹʌm ðə bˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "You are face to face with a bear.",
+   "key": "c0fb94b0",
+   "text": "You are face to face with a bear.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c0fb94b0.opus",
+   "ps": "jˌu ɑɹ fˈAs tə fˈAs wɪð ɐ bˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't run away.",
+   "key": "e58c8f5c",
+   "text": "Don't run away.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e58c8f5c.opus",
+   "ps": "dˈOnt ɹˈʌn əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "The bear will go after you.",
+   "key": "195c993d",
+   "text": "The bear will go after you.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/195c993d.opus",
+   "ps": "ðə bˈɛɹ wɪl ɡˌO ˈæftəɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Lie down and play dead.",
+   "key": "fbd7b1fc",
+   "text": "Lie down and play dead.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fbd7b1fc.opus",
+   "ps": "lˈI dˌWn ænd plˈA dˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "The bear might come over and check you.",
+   "key": "09c01ebd",
+   "text": "The bear might come over and check you.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/09c01ebd.opus",
+   "ps": "ðə bˈɛɹ mˌIt kˈʌm ˈOvəɹ ænd ʧˈɛk ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Keep calm.",
+   "key": "d14b9d7f",
+   "text": "Keep calm.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d14b9d7f.opus",
+   "ps": "kˈip kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "With any luck, it will lose interest and leave.",
+   "key": "45ba3af6",
+   "text": "With any luck, it will lose interest and leave.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/45ba3af6.opus",
+   "ps": "wˌɪð ˈɛni lˈʌk , ɪt wɪl lˈuz ˈɪntɹəst ænd lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Your car is going down in the water.",
+   "key": "828a399d",
+   "text": "Your car is going down in the water.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/828a399d.opus",
+   "ps": "jˌʊɹ kˈɑɹ ɪz ɡˈOɪŋ dˌWn ɪn ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "First, open the windows.",
+   "key": "a1e6f1c3",
+   "text": "First, open the windows.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a1e6f1c3.opus",
+   "ps": "fˈɜɹst , ˈOpᵊn ðə wˈɪndOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Then open the doors and get out of the car quickly.",
+   "key": "b27ccfbf",
+   "text": "Then open the doors and get out of the car quickly.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b27ccfbf.opus",
+   "ps": "ðˈɛn ˈOpᵊn ðə dˈɔɹz ænd ɡɛt ˈWt ʌv ðə kˈɑɹ kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "If you can't open the windows, try to break them.",
+   "key": "63f58d4f",
+   "text": "If you can't open the windows, try to break them.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/63f58d4f.opus",
+   "ps": "ˌɪf ju kˈænt ˈOpᵊn ðə wˈɪndOz , tɹˈI tə bɹˈAk ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Stay calm.",
+   "key": "cbf717c7",
+   "text": "Stay calm.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cbf717c7.opus",
+   "ps": "stˈA kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "You are in a storm.",
+   "key": "1358ddf3",
+   "text": "You are in a storm.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1358ddf3.opus",
+   "ps": "jˌu ɑɹ ɪn ɐ stˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't stay in high places or open ground.",
+   "key": "d65e55a1",
+   "text": "Don't stay in high places or open ground.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d65e55a1.opus",
+   "ps": "dˈOnt stˈA ɪn hˈI plˈAsᵻz ɔɹ ˈOpᵊn ɡɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't stand under a tree.",
+   "key": "012e8c0e",
+   "text": "Don't stand under a tree.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/012e8c0e.opus",
+   "ps": "dˈOnt stˈænd ˈʌndəɹ ɐ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "It's better to stand inside a large building than a small one.",
+   "key": "c99f5342",
+   "text": "It's better to stand inside a large building than a small one.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c99f5342.opus",
+   "ps": "ˌɪts bˈɛTəɹ tə stˈænd ɪnsˈId ɐ lˈɑɹʤ bˈɪldɪŋ ðən ɐ smˈɔl wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't pick up a telephone.",
+   "key": "0af7e1de",
+   "text": "Don't pick up a telephone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0af7e1de.opus",
+   "ps": "dˈOnt pˈɪk ˌʌp ɐ tˈɛləfˌOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "A father worked hard to pay for his family's needs.",
+   "key": "2b3b5d36",
+   "text": "A father worked hard to pay for his family's needs.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2b3b5d36.opus",
+   "ps": "ɐ fˈɑðəɹ wˈɜɹkt hˈɑɹd tə pˈA fɔɹ hɪz fˈæmᵊliz nˈidz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "The pressure of working, paying bills (账单) and hosting visiting friends made him feel like he was carrying a heavy bag on his back.",
+   "key": "d31cd0ed",
+   "text": "The pressure of working, paying bills and hosting visiting friends made him feel like he was carrying a heavy bag on his back.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d31cd0ed.opus",
+   "ps": "ðə pɹˈɛʃəɹ ʌv wˈɜɹkɪŋ , pˈAɪŋ bˈɪlz ænd hˈOstɪŋ vˈɪzɪTɪŋ fɹˈɛndz mˌAd hˌɪm fˈil lˈIk hi wʌz kˈɛɹiɪŋ ɐ hˈɛvi bˈæɡ ˌɔn hɪz bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Over time, he became angry easily, shouting at his son and arguing with his wife over small things.",
+   "key": "f9f0830f",
+   "text": "Over time, he became angry easily, shouting at his son and arguing with his wife over small things.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f9f0830f.opus",
+   "ps": "ˈOvəɹ tˈIm , hi bəkˈAm ˈæŋɡɹi ˈizᵊli , ʃˈWTɪŋ æt hɪz sˈʌn ænd ˈɑɹɡjuɪŋ wɪð hɪz wˈIf ˈOvəɹ smˈɔl θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "One evening, the son came up to him with a notebook, \"Dad, can you help me with my schoolwork?\"",
+   "key": "f802df83",
+   "text": "One evening, the son came up to him with a notebook, \"Dad, can you help me with my schoolwork?\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f802df83.opus",
+   "ps": "wˈʌn ˈivnɪŋ , ðə sˈʌn kˈAm ˌʌp tə hˌɪm wɪð ɐ nˈOtbˌʊk , “ dˈæd , kæn ju hˈɛlp mˌi wɪð mI skˈulwˌɜɹk ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Already stressed, the father sent the boy away.",
+   "key": "5c8253ee",
+   "text": "Already stressed, the father sent the boy away.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5c8253ee.opus",
+   "ps": "ˌɔlɹˈɛdi stɹˈɛst , ðə fˈɑðəɹ sˈɛnt ðə bˈY əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Without a word, his son left.",
+   "key": "798982ad",
+   "text": "Without a word, his son left.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/798982ad.opus",
+   "ps": "wɪðˈWt ɐ wˈɜɹd , hɪz sˈʌn lˈɛft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Later, when the father felt a little better, he went to the child's room, finding the boy asleep with homework in hand.",
+   "key": "96bd2e94",
+   "text": "Later, when the father felt a little better, he went to the child's room, finding the boy asleep with homework in hand.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/96bd2e94.opus",
+   "ps": "lˈATəɹ , wˌɛn ðə fˈɑðəɹ fˈɛlt ɐ lˈɪTᵊl bˈɛTəɹ , hi wˈɛnt tə ðə ʧˈIldz ɹˈum , fˈIndɪŋ ðə bˈY əslˈip wɪð hˈOmwˌɜɹk ɪn hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He carefully took the notebook and put it down.",
+   "key": "b5c6a407",
+   "text": "He carefully took the notebook and put it down.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b5c6a407.opus",
+   "ps": "hˌi kˈɛɹfᵊli tˈʊk ðə nˈOtbˌʊk ænd pˌʊt ɪt dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "His eyes fell on the notebook:",
+   "key": "d05fb337",
+   "text": "His eyes fell on the notebook:.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d05fb337.opus",
+   "ps": "hˌɪz ˈIz fˈɛl ˌɔn ðə nˈOtbˌʊk : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Things that don't seem good at first will turn out to be good later",
+   "key": "d0311b5d",
+   "text": "Things that don't seem good at first will turn out to be good later.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d0311b5d.opus",
+   "ps": "θˈɪŋz ðæt dˈOnt sˈim ɡˈʊd æt fˈɜɹst wɪl tˈɜɹn ˈWt tə bi ɡˈʊd lˈATəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I'm thankful for exams because after them, we get summer holidays.",
+   "key": "1ff576c8",
+   "text": "I'm thankful for exams because after them, we get summer holidays.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1ff576c8.opus",
+   "ps": "ˌIm θˈæŋkfᵊl fɔɹ ɪɡzˈæmz bəkˈʌz ˈæftəɹ ðˌɛm , wi ɡɛt sˈʌməɹ hˈɑlədˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I'm thankful for medicine because it helps me get better.",
+   "key": "b4e0d0b1",
+   "text": "I'm thankful for medicine because it helps me get better.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b4e0d0b1.opus",
+   "ps": "ˌIm θˈæŋkfᵊl fɔɹ mˈɛdəsᵊn bəkˈʌz ɪt hˈɛlps mˌi ɡɛt bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I'm thankful for my dad.",
+   "key": "d3a4203f",
+   "text": "I'm thankful for my dad.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d3a4203f.opus",
+   "ps": "ˌIm θˈæŋkfᵊl fɔɹ mI dˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He makes me sad sometimes, but he hugs me and plays with me often.",
+   "key": "ee33ad56",
+   "text": "He makes me sad sometimes, but he hugs me and plays with me often.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ee33ad56.opus",
+   "ps": "hˌi mˌAks mˌi sˈæd sˈʌmtˌImz , bˌʌt hi hˈʌɡz mˌi ænd plˈAz wɪð mˌi ˈɔfᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Tears filled the father's eyes.",
+   "key": "a68b8e4b",
+   "text": "Tears filled the father's eyes.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a68b8e4b.opus",
+   "ps": "tˈɪɹz fˈɪld ðə fˈɑðəɹz ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "For the first time, he saw his life differently:",
+   "key": "6157e2f6",
+   "text": "For the first time, he saw his life differently:.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/6157e2f6.opus",
+   "ps": "fˌɔɹ ðə fˈɜɹst tˈIm , hi sˈɔ hɪz lˈIf dˈɪfəɹəntli : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "\"Paying bills means we have a house.",
+   "key": "9b2d51e4",
+   "text": "\"Paying bills means we have a house.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9b2d51e4.opus",
+   "ps": "“ pˈAɪŋ bˈɪlz mˈinz wi hæv ɐ hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Friends visiting means we are not alone.",
+   "key": "aaf100bf",
+   "text": "Friends visiting means we are not alone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/aaf100bf.opus",
+   "ps": "fɹˈɛndz vˈɪzɪTɪŋ mˈinz wi ɑɹ nˌɑt əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Working hard means I can live better.\"",
+   "key": "0fba6806",
+   "text": "Working hard means I can live better.\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0fba6806.opus",
+   "ps": "wˈɜɹkɪŋ hˈɑɹd mˈinz ˌI kæn lˈɪv bˈɛTəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He kissed his son and said softly, \"Sorry.\"",
+   "key": "f7fac673",
+   "text": "He kissed his son and said softly, \"Sorry.\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f7fac673.opus",
+   "ps": "hˌi kˈɪst hɪz sˈʌn ænd sˈɛd sˈɔftli , “ sˈɔɹi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "The moonlight went through the window, covering them in a gentle glow.",
+   "key": "c7b53480",
+   "text": "The moonlight went through the window, covering them in a gentle glow.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c7b53480.opus",
+   "ps": "ðə mˈunlˌIt wˈɛnt θɹu ðə wˈɪndO , kˈʌvəɹɪŋ ðˌɛm ɪn ɐ ʤˈɛntəl ɡlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "The problems we face in life will continue to weigh us down when we see them hopelessly.",
+   "key": "c0bd7e51",
+   "text": "The problems we face in life will continue to weigh us down when we see them hopelessly.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c0bd7e51.opus",
+   "ps": "ðə pɹˈɑbləmz wi fˈAs ɪn lˈIf wɪl kəntˈɪnju tə wˈA ˌʌs dˌWn wˌɛn wi sˈi ðˌɛm hˈOpləsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "But a hopeful mind will turn them into stepping stones, and we can always find ways out.",
+   "key": "cca26482",
+   "text": "But a hopeful mind will turn them into stepping stones, and we can always find ways out.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cca26482.opus",
+   "ps": "bˌʌt ɐ hˈOpfᵊl mˈInd wɪl tˈɜɹn ðˌɛm ˈɪntu stˈɛpɪŋ stˈOnz , ænd wi kæn ˈɔlwˌAz fˈInd wˈAz ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Dough figurine making (面人制作) is a traditional Chinese art.",
+   "key": "0e6bdee1",
+   "text": "Dough figurine making is a traditional Chinese art.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0e6bdee1.opus",
+   "ps": "dˈO fˌɪɡjəɹˈin mˈAkɪŋ ɪz ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "It has a history of about 2,000 years in China.",
+   "key": "9127650b",
+   "text": "It has a history of about 2,000 years in China.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9127650b.opus",
+   "ps": "ˌɪt hæz ɐ hˈɪstəɹi ʌv əbˈWt tˈu θˈWzᵊnd jˈɪɹz ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Though some people said it might vanish, dough figurine makers are still working very hard to stop it from dying.",
+   "key": "b5ed4803",
+   "text": "Though some people said it might vanish, dough figurine makers are still working very hard to stop it from dying.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b5ed4803.opus",
+   "ps": "ðˌO sˌʌm pˈipᵊl sˈɛd ɪt mˌIt vˈænɪʃ , dˈO fˌɪɡjəɹˈin mˈAkəɹz ɑɹ stˈɪl wˈɜɹkɪŋ vˈɛɹi hˈɑɹd tə stˈɑp ɪt fɹʌm dˈIɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Peng Xiaoping is a great dough figurine making artist.",
+   "key": "b10f10b4",
+   "text": "Peng Xiaoping is a great dough figurine making artist.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b10f10b4.opus",
+   "ps": "pˈəŋ ʃjˌWpˈiŋ ɪz ɐ ɡɹˈAt dˈO fˌɪɡjəɹˈin mˈAkɪŋ ˈɑɹTɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "He also teaches students about traditional art.",
+   "key": "88fdcce9",
+   "text": "He also teaches students about traditional art.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/88fdcce9.opus",
+   "ps": "hˌi ˈɔlsO tˈiʧᵻz stˈudᵊnts əbˈWt tɹədˈɪʃᵊnəl ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "\"I pass on not only the skills, but also the experience of running a business.\" he said.",
+   "key": "d0b6ce2e",
+   "text": "\"I pass on not only the skills, but also the experience of running a business.\" he said.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d0b6ce2e.opus",
+   "ps": "“ ˌI pˈæs ˌɔn nˌɑt ˈOnli ðə skˈɪlz , bˌʌt ˈɔlsO ði ɪkspˈɪɹiəns ʌv ɹˈʌnɪŋ ɐ bˈɪznəs . ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "\"If I only teach them how to make the figurines, my students won't be able to make a living (谋生) from it, and it will not be possible to pass on the traditional art to more people.\"",
+   "key": "69f9c536",
+   "text": "\"If I only teach them how to make the figurines, my students won't be able to make a living from it, and it will not be possible to pass on the traditional art to more people.\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/69f9c536.opus",
+   "ps": "“ ˌɪf ˌI ˈOnli tˈiʧ ðˌɛm hˌW tə mˌAk ðə fˌɪɡjəɹˈinz , mI stˈudᵊnts wOnt bi ˈAbᵊl tə mˌAk ɐ lˈɪvɪŋ fɹʌm ɪt , ænd ɪt wɪl nˌɑt bi pˈɑsəbᵊl tə pˈæs ˌɔn ðə tɹədˈɪʃᵊnəl ˈɑɹt tə mˈɔɹ pˈipᵊl . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Many young people are interested in this traditional art, but they're facing many difficulties.",
+   "key": "8c31aeac",
+   "text": "Many young people are interested in this traditional art, but they're facing many difficulties.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/8c31aeac.opus",
+   "ps": "mˈɛni jˈʌŋ pˈipᵊl ɑɹ ˈɪntɹəstᵻd ɪn ðɪs tɹədˈɪʃᵊnəl ˈɑɹt , bˌʌt ðɛɹ fˈAsɪŋ mˈɛni dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "There are few professional (专业的) classes teaching students about this art.",
+   "key": "a3519b92",
+   "text": "There are few professional classes teaching students about this art.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a3519b92.opus",
+   "ps": "ðˌɛɹ ɑɹ fjˈu pɹəfˈɛʃᵊnəl klˈæsᵻz tˈiʧɪŋ stˈudᵊnts əbˈWt ðɪs ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Also, because of the materials (材料), if dough figurine makers make any mistake, they have to do it all over again.",
+   "key": "35360fbb",
+   "text": "Also, because of the materials, if dough figurine makers make any mistake, they have to do it all over again.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/35360fbb.opus",
+   "ps": "ˈɔlsO , bəkˈʌz ʌv ðə mətˈɪɹiəlz , ɪf dˈO fˌɪɡjəɹˈin mˈAkəɹz mˌAk ˈɛni məstˈAk , ðA hæv tə dˈu ɪt ˈɔl ˈOvəɹ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Peng believes he can teach young people in a new way.",
+   "key": "267a5064",
+   "text": "Peng believes he can teach young people in a new way.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/267a5064.opus",
+   "ps": "pˈəŋ bəlˈivz hi kæn tˈiʧ jˈʌŋ pˈipᵊl ɪn ɐ nˈu wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "\"One of my friends is studying animation (动画) design at university, so I'm thinking about bringing animation and dough figurines together.",
+   "key": "4ddc0c25",
+   "text": "\"One of my friends is studying animation design at university, so I'm thinking about bringing animation and dough figurines together.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4ddc0c25.opus",
+   "ps": "“ wˈʌn ʌv mI fɹˈɛndz ɪz stˈʌdiɪŋ ˌænəmˈAʃən dəzˈIn æt jˌunəvˈɜɹsəTi , sˌO ˌIm θˈɪŋkɪŋ əbˈWt bɹˈɪŋɪŋ ˌænəmˈAʃən ænd dˈO fˌɪɡjəɹˈinz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Making dough figurine cartoons would be an exciting way to pass on the art to young people.\" he said.",
+   "key": "130812a1",
+   "text": "Making dough figurine cartoons would be an exciting way to pass on the art to young people.\" he said.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/130812a1.opus",
+   "ps": "mˈAkɪŋ dˈO fˌɪɡjəɹˈin kɑɹtˈunz wʊd bi ɐn ɪksˈITɪŋ wˈA tə pˈæs ˌɔn ði ˈɑɹt tə jˈʌŋ pˈipᵊl . ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "We are excited about the future of traditional art as dough figurine makers in China continue to look for ways to bring new life to their practice.",
+   "key": "78b616d7",
+   "text": "We are excited about the future of traditional art as dough figurine makers in China continue to look for ways to bring new life to their practice.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/78b616d7.opus",
+   "ps": "wˌi ɑɹ ɪksˈITᵻd əbˈWt ðə fjˈuʧəɹ ʌv tɹədˈɪʃᵊnəl ˈɑɹt æz dˈO fˌɪɡjəɹˈin mˈAkəɹz ɪn ʧˈInə kəntˈɪnju tə lˈʊk fɔɹ wˈAz tə bɹˈɪŋ nˈu lˈIf tə ðɛɹ pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Sometimes animals are so badly injured that common medicine cannot help them.",
+   "key": "e10fc6f3",
+   "text": "Sometimes animals are so badly injured that common medicine cannot help them.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e10fc6f3.opus",
+   "ps": "sˈʌmtˌImz ˈænəmᵊlz ɑɹ sˌO bˈædli ˈɪnʤəɹd ðæt kˈɑmən mˈɛdəsᵊn kənˈɑt hˈɛlp ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "However, animal lovers can still come to save them.",
+   "key": "ab1b8c2a",
+   "text": "However, animal lovers can still come to save them.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ab1b8c2a.opus",
+   "ps": "hWˈɛvəɹ , ˈænəmᵊl lˈʌvəɹz kæn stˈɪl kˈʌm tə sˈAv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In Brazil, a group of them use their knowledge of medicine and computer technology to create man-made body parts for those injured animals.",
+   "key": "29d2bbf6",
+   "text": "In Brazil, a group of them use their knowledge of medicine and computer technology to create man-made body parts for those injured animals.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/29d2bbf6.opus",
+   "ps": "ɪn bɹəzˈɪl , ɐ ɡɹˈup ʌv ðˌɛm jˈuz ðɛɹ nˈɑləʤ ʌv mˈɛdəsᵊn ænd kəmpjˈuTəɹ tɛknˈɑləʤi tə kɹiˈAt mˈænmˌAd bˈɑdi pˈɑɹts fɔɹ ðOz ˈɪnʤəɹd ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The technology is called three-dimensional (3D) printing, which can create all kinds of objects from a cup to a toy truck.",
+   "key": "abf819d0",
+   "text": "The technology is called three-dimensional (3D) printing, which can create all kinds of objects from a cup to a toy truck.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/abf819d0.opus",
+   "ps": "ðə tɛknˈɑləʤi ɪz kˈɔld θɹˌidəmˈɛnʃᵊnᵊl ( θɹˈi dˈi ) pɹˈɪntɪŋ , wˌɪʧ kæn kɹiˈAt ˈɔl kˈIndz ʌv ˈɑbʤəkts fɹʌm ɐ kˈʌp tə ɐ tˈY tɹˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It takes a lot of plastic.",
+   "key": "75d061dd",
+   "text": "It takes a lot of plastic.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/75d061dd.opus",
+   "ps": "ˌɪt tˈAks ɐ lˈɑt ʌv plˈæstɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Now, a Canadian company has solved this problem.",
+   "key": "11d53ffe",
+   "text": "Now, a Canadian company has solved this problem.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/11d53ffe.opus",
+   "ps": "nˈW , ɐ kənˈAdiən kˈʌmpᵊni hæz sˈɑlvd ðɪs pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+   "key": "490018d2",
+   "text": "It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/490018d2.opus",
+   "ps": "ˌɪt hæz ɪnvˈɛntᵻd ðə pɹˈOTO sˈIkləɹ , wˌɪʧ kæn tˈɜɹn wˈAst plˈæstɪk , sˈʌʧ æz bˈɑTəlz , ˈɪntu plˈæstɪk ðæt kæn bi jˈuzd ɪn ɐ θɹˈi dˈi pɹˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Last year, the Brazil team used 3D printing to help a poor tortoise (陆龟), Freddy.",
+   "key": "6542666e",
+   "text": "Last year, the Brazil team used 3D printing to help a poor tortoise, Freddy.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/6542666e.opus",
+   "ps": "lˈæst jˈɪɹ , ðə bɹəzˈɪl tˈim jˈuzd θɹˈi dˈi pɹˈɪntɪŋ tə hˈɛlp ɐ pˈʊɹ tˈɔɹTəs , fɹˈɛdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "A forest fire had burned 85% of her shell, the hardest part of her back.",
+   "key": "b4da9c3e",
+   "text": "A forest fire had burned 85% of her shell, the hardest part of her back.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b4da9c3e.opus",
+   "ps": "ɐ fˈɔɹəst fˈIəɹ hæd bˈɜɹnd ˈATi fˈIv pəɹsˈɛnt ʌv hɜɹ ʃˈɛl , ðə hˈɑɹdɪst pˈɑɹt ʌv hɜɹ bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In other words, her shell was nearly gone.",
+   "key": "63b9e98f",
+   "text": "In other words, her shell was nearly gone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/63b9e98f.opus",
+   "ps": "ɪn ˈʌðəɹ wˈɜɹdz , hɜɹ ʃˈɛl wʌz nˈɪɹli ɡˈɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The whole team worked together to give her another chance at life.",
+   "key": "9300c809",
+   "text": "The whole team worked together to give her another chance at life.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9300c809.opus",
+   "ps": "ðə hˈOl tˈim wˈɜɹkt təɡˈɛðəɹ tə ɡˈɪv hɜɹ ənˈʌðəɹ ʧˈæns æt lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+   "key": "acc5d841",
+   "text": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/acc5d841.opus",
+   "ps": "fˈɜɹst , ðA tˈʊk fˈOTOz ʌv fɹˈɛdi ænd ʌv ɐ hˈɛlθi tˈɔɹTəs wɪð ɐ kəmplˈit ʃˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Then, they used a computer program to design a new shell that would fit her exactly.",
+   "key": "17e7cf0f",
+   "text": "Then, they used a computer program to design a new shell that would fit her exactly.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/17e7cf0f.opus",
+   "ps": "ðˈɛn , ðA jˈuzd ɐ kəmpjˈuTəɹ pɹˈOɡɹˌæm tə dəzˈIn ɐ nˈu ʃˈɛl ðæt wʊd fˈɪt hɜɹ ɪɡzˈæktli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "A 3D printer created the new plastic shell.",
+   "key": "09ddf01a",
+   "text": "A 3D printer created the new plastic shell.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/09ddf01a.opus",
+   "ps": "ɐ θɹˈi dˈi pɹˈɪntəɹ kɹiˈATᵻd ðə nˈu plˈæstɪk ʃˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "After that, the finished shell was attached to (贴附于) Freddy's body.",
+   "key": "c4497608",
+   "text": "After that, the finished shell was attached to Freddy's body.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c4497608.opus",
+   "ps": "ˈæftəɹ ðˈæt , ðə fˈɪnəʃt ʃˈɛl wʌz ətˈæʧt tə fɹˈɛdiz bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The new shell fit well, but the white plastic did not have a natural look.",
+   "key": "fe448749",
+   "text": "The new shell fit well, but the white plastic did not have a natural look.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fe448749.opus",
+   "ps": "ðə nˈu ʃˈɛl fˈɪt wˈɛl , bˌʌt ðə wˈIt plˈæstɪk dˈɪd nˌɑt hæv ɐ nˈæʧəɹᵊl lˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Later, an artist painted the shell so that it looked like a real one.",
+   "key": "fedd7c8b",
+   "text": "Later, an artist painted the shell so that it looked like a real one.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fedd7c8b.opus",
+   "ps": "lˈATəɹ , ɐn ˈɑɹTɪst pˈAntᵻd ðə ʃˈɛl sˌO ðæt ɪt lˈʊkt lˈIk ɐ ɹˈiᵊl wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The results were very fantastic.",
+   "key": "273f5f86",
+   "text": "The results were very fantastic.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/273f5f86.opus",
+   "ps": "ðə ɹəzˈʌlts wɜɹ vˈɛɹi fæntˈæstɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Freddy now lives with the people who helped save her life.",
+   "key": "2ba0288e",
+   "text": "Freddy now lives with the people who helped save her life.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2ba0288e.opus",
+   "ps": "fɹˈɛdi nˈW lˈɪvz wɪð ðə pˈipᵊl hˌu hˈɛlpt sˈAv hɜɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Many people love to listen to music while driving.",
+   "key": "bde18899",
+   "text": "Many people love to listen to music while driving.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bde18899.opus",
+   "ps": "mˈɛni pˈipᵊl lˈʌv tə lˈɪsᵊn tə mjˈuzɪk wˌIl dɹˈIvɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+   "key": "20e0061d",
+   "text": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/20e0061d.opus",
+   "ps": "θˈæŋks tə ðə mjˈuzəkᵊl ɹˈOdz əɹˈWnd ðə wˈɜɹld , dɹˈIvəɹz nˈW dˈOnt nˈid tə tˈɜɹn ðə ɹˈAdiO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "However, they can enjoy music while taking road trips.",
+   "key": "a02604a4",
+   "text": "However, they can enjoy music while taking road trips.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a02604a4.opus",
+   "ps": "hWˈɛvəɹ , ðA kæn ɪnʤˈY mjˈuzɪk wˌIl tˈAkɪŋ ɹˈOd tɹˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "A musical road can create music when a car's tires go over grooves (凹槽) on the road.",
+   "key": "453a1304",
+   "text": "A musical road can create music when a car's tires go over grooves on the road.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/453a1304.opus",
+   "ps": "ɐ mjˈuzəkᵊl ɹˈOd kæn kɹiˈAt mjˈuzɪk wˌɛn ɐ kˈɑɹz tˈIəɹz ɡˌO ˈOvəɹ ɡɹˈuvz ˌɔn ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "key": "7dde876a",
+   "text": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7dde876a.opus",
+   "ps": "tə pɹədˈus bjˈuTəfəl mjˈuzɪk , dɹˈIvəɹz mˈʌst pˈæs ˈOvəɹ ðə ɡɹˈuvz æt ɐ sˈɜɹtn spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Signs often tell drivers the right speed.",
+   "key": "dd0dbc21",
+   "text": "Signs often tell drivers the right speed.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/dd0dbc21.opus",
+   "ps": "sˈInz ˈɔfᵊn tˈɛl dɹˈIvəɹz ðə ɹˈIt spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "The first musical road appeared in Gylling, Denmark, in 1995.",
+   "key": "72fae4cc",
+   "text": "The first musical road appeared in Gylling, Denmark, in 1995.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/72fae4cc.opus",
+   "ps": "ðə fˈɜɹst mjˈuzəkᵊl ɹˈOd əpˈɪɹd ɪn ʤˈɪlɪŋ , dˈɛnmˌɑɹk , ɪn nˌIntˈin nˈIndi fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Since the mid-1990, musical roads have appeared in many different countries.",
+   "key": "067e6938",
+   "text": "Since the mid-1990, musical roads have appeared in many different countries.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/067e6938.opus",
+   "ps": "sˈɪns ðə mˈɪd nˌIntˈin nˈIndi , mjˈuzəkᵊl ɹˈOdz hæv əpˈɪɹd ɪn mˈɛni dˈɪfəɹənt kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "For example, there are many musical roads in China.",
+   "key": "95fbe3aa",
+   "text": "For example, there are many musical roads in China.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/95fbe3aa.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ðɛɹ ɑɹ mˈɛni mjˈuzəkᵊl ɹˈOdz ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "To remind drivers of the incoming music, people mark all the roads with colored musical notes.",
+   "key": "5f3bc04f",
+   "text": "To remind drivers of the incoming music, people mark all the roads with colored musical notes.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5f3bc04f.opus",
+   "ps": "tə ɹəmˈInd dɹˈIvəɹz ʌv ði ˈɪnkˌʌmɪŋ mjˈuzɪk , pˈipᵊl mˈɑɹk ˈɔl ðə ɹˈOdz wɪð kˈʌləɹd mjˈuzəkᵊl nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+   "key": "6d4f9b51",
+   "text": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/6d4f9b51.opus",
+   "ps": "dɹˈIvəɹz kæn dəsˈId wˈɛðəɹ tə ɡˌO ˈOvəɹ ðə ɡɹˈuvz ɔɹ nˌɑt bəkˈʌz ðA ɑɹ sˈɛt ˌɔn ðə sˈId ʌv ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers — Laszlo Bodi.",
+   "key": "7e163ccf",
+   "text": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Bodi.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7e163ccf.opus",
+   "ps": "ɪn hˈʌŋɡəɹi , ðɛɹ ɪz ɐ mjˈuzəkᵊl ɹˈOd ɪn ˈɑnəɹ ʌv wˈʌn ʌv ðə kˈʌntɹiz mˈOst pˈɑpjələɹ mjˈuzəkᵊl pəɹfˈɔɹməɹz , lˈæszlO bˈOdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Bodi was the lead singer for the band.",
+   "key": "ca2cd3f2",
+   "text": "Bodi was the lead singer for the band.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ca2cd3f2.opus",
+   "ps": "bˈOdi wʌz ðə lˈid sˈɪŋəɹ fɔɹ ðə bˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Formed in 1990, the group is still active today.",
+   "key": "59586d21",
+   "text": "Formed in 1990, the group is still active today.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/59586d21.opus",
+   "ps": "fˈɔɹmd ɪn nˌIntˈin nˈIndi , ðə ɡɹˈup ɪz stˈɪl ˈæktɪv tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Sadly, Bodi passed away in 2013.",
+   "key": "1307ce3d",
+   "text": "Sadly, Bodi passed away in 2013.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1307ce3d.opus",
+   "ps": "sˈædli , bˈOdi pˈæst əwˈA ɪn twˈɛnti θˌɜɹtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".",
+   "key": "95335021",
+   "text": "But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/95335021.opus",
+   "ps": "bˌʌt pˈipᵊl stˈɪl ɹəmˈɛmbəɹ hˌɪm æz ðɛɹz ɐ ɹˈOd wˌɛɹ dɹˈIvəɹz kæn hˈɪɹ θˈɜɹTi sˈɛkəndz ʌv ðə sˈɔŋ “ ɹˈOd sˈɪksti sˈɛvən ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Musical roads also help ensure the safety of drivers.",
+   "key": "8b321695",
+   "text": "Musical roads also help ensure the safety of drivers.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/8b321695.opus",
+   "ps": "mjˈuzəkᵊl ɹˈOdz ˈɔlsO hˈɛlp ɪnʃˈʊɹ ðə sˈAfti ʌv dɹˈIvəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+   "key": "9fdae6dc",
+   "text": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9fdae6dc.opus",
+   "ps": "ɪn ˌɪndənˈiʒə , ɐ ɹˈOd plˈAz ðə fˈɜɹst sˈɪks nˈOts ʌv “ hˈæpi bˈɜɹθdˌA ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "The fifth note is a little out of tune, though.",
+   "key": "97402096",
+   "text": "The fifth note is a little out of tune, though.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/97402096.opus",
+   "ps": "ðə fˈɪfθ nˈOt ɪz ɐ lˈɪTᵊl ˈWt ʌv tˈun , ðˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents.",
+   "key": "17af78e9",
+   "text": "This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/17af78e9.opus",
+   "ps": "ðˌɪs “ məstˈAk ” kˈips dɹˈIvəɹz əwˈAk , ænd ɪt hæz ɹədˈust ðə nˈʌmbəɹ ʌv tɹˈæfɪk ˈæksədᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Such is the role of music and musical roads.",
+   "key": "f0965383",
+   "text": "Such is the role of music and musical roads.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f0965383.opus",
+   "ps": "sˈʌʧ ɪz ðə ɹˈOl ʌv mjˈuzɪk ænd mjˈuzəkᵊl ɹˈOdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: Hi, Peter! You look terrible! What's the matter with you?",
+   "key": "3ac7a0f2",
+   "text": "Rachel: Hi, Peter! You look terrible! What's the matter with you?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/3ac7a0f2.opus",
+   "ps": "ɹˈAʧᵊl : hˈI , pˈiTəɹ ! jˌu lˈʊk tˈɛɹəbᵊl ! wˌʌts ðə mˈæTəɹ wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Peter: Hi, Rachel! I cut my finger yesterday.",
+   "key": "a9238ea8",
+   "text": "Peter: Hi, Rachel! I cut my finger yesterday.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a9238ea8.opus",
+   "ps": "pˈiTəɹ : hˈI , ɹˈAʧᵊl ! ˌI kˈʌt mI fˈɪŋɡəɹ jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: I am sorry to hear that. You should be more careful.",
+   "key": "a78f9dd6",
+   "text": "Rachel: I am sorry to hear that. You should be more careful.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a78f9dd6.opus",
+   "ps": "ɹˈAʧᵊl : ˌI ɐm sˈɔɹi tə hˈɪɹ ðˈæt . jˌu ʃˌʊd bi mˈɔɹ kˈɛɹfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Peter: That's true.",
+   "key": "a3462cde",
+   "text": "Peter: That's true.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a3462cde.opus",
+   "ps": "pˈiTəɹ : ðˈæts tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: Did you see a doctor?",
+   "key": "78a5a0da",
+   "text": "Rachel: Did you see a doctor?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/78a5a0da.opus",
+   "ps": "ɹˈAʧᵊl : dˈɪd ju sˈi ɐ dˈɑktəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Peter: Yes, I did. My father drove me to see the doctor.",
+   "key": "196e259c",
+   "text": "Peter: Yes, I did. My father drove me to see the doctor.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/196e259c.opus",
+   "ps": "pˈiTəɹ : jˈɛs , ˌI dˈɪd . mˌI fˈɑðəɹ dɹˈOv mˌi tə sˈi ðə dˈɑktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: What did the doctor do with the cut?",
+   "key": "927a09fc",
+   "text": "Rachel: What did the doctor do with the cut?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/927a09fc.opus",
+   "ps": "ɹˈAʧᵊl : wˌʌt dˈɪd ðə dˈɑktəɹ dˈu wɪð ðə kˈʌt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Peter: He washed the cut and put some medicine on it.",
+   "key": "66cead37",
+   "text": "Peter: He washed the cut and put some medicine on it.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/66cead37.opus",
+   "ps": "pˈiTəɹ : hˌi wˈɔʃt ðə kˈʌt ænd pˌʊt sˌʌm mˈɛdəsᵊn ˌɔn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: Don't touch the water and you will be better soon.",
+   "key": "723670df",
+   "text": "Rachel: Don't touch the water and you will be better soon.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/723670df.opus",
+   "ps": "ɹˈAʧᵊl : dˈOnt tˈʌʧ ðə wˈɔTəɹ ænd ju wɪl bi bˈɛTəɹ sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Peter: OK, I will. Thank you.",
+   "key": "16e139c1",
+   "text": "Peter: OK, I will. Thank you.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/16e139c1.opus",
+   "ps": "pˈiTəɹ : ˌOkˈA , ˌI wˈɪl . θˈæŋk ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Rachel: You're welcome.",
+   "key": "61aa46ed",
+   "text": "Rachel: You're welcome.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/61aa46ed.opus",
+   "ps": "ɹˈAʧᵊl : jˌʊɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Li Qiushuang's parents went to work in Fujian over 20 years ago.",
+   "key": "52ef85bf",
+   "text": "Li Qiushuang's parents went to work in Fujian over 20 years ago.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/52ef85bf.opus",
+   "ps": "lˈi ʧjˌOʃwˈɑŋz pˈɛɹᵊnts wˈɛnt tə wˈɜɹk ɪn fˌuʤjˈɛn ˈOvəɹ twˈɛnti jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Every year before the Spring Festival, they would go back to Chongqing together.",
+   "key": "0094b6b5",
+   "text": "Every year before the Spring Festival, they would go back to Chongqing together.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0094b6b5.opus",
+   "ps": "ˈɛvəɹi jˈɪɹ bəfˈɔɹ ðə spɹˈɪŋ fˈɛstəvᵊl , ðA wʊd ɡˌO bˈæk tə ʧˌʊŋʧˈɪŋ təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "This year, however, Li's grandma wasn't feeling well.",
+   "key": "fddd5f53",
+   "text": "This year, however, Li's grandma wasn't feeling well.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fddd5f53.opus",
+   "ps": "ðˌɪs jˈɪɹ , hWˈɛvəɹ , lˈiz ɡɹˈændmˌɑ wˈʌzᵊnt fˈilɪŋ wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Li's father went home early to look after her, leaving Li's mother alone in Fujian.",
+   "key": "0d6c1464",
+   "text": "Li's father went home early to look after her, leaving Li's mother alone in Fujian.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0d6c1464.opus",
+   "ps": "lˈiz fˈɑðəɹ wˈɛnt hˈOm ˈɜɹli tə lˈʊk ˈæftəɹ hˌɜɹ , lˈivɪŋ lˈiz mˈʌðəɹ əlˈOn ɪn fˌuʤjˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "In a video call, Li's mother said she wouldn't come home for the holiday.",
+   "key": "92cb1338",
+   "text": "In a video call, Li's mother said she wouldn't come home for the holiday.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/92cb1338.opus",
+   "ps": "ɪn ɐ vˈɪdiO kˈɔl , lˈiz mˈʌðəɹ sˈɛd ʃi wˈʊdᵊnt kˈʌm hˈOm fɔɹ ðə hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "For one thing, she wanted to make more money; and for another, it was difficult for her to go back to Chongqing by herself.",
+   "key": "7bb917ec",
+   "text": "For one thing, she wanted to make more money; and for another, it was difficult for her to go back to Chongqing by herself.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7bb917ec.opus",
+   "ps": "fˌɔɹ wˈʌn θˈɪŋ , ʃi wˈɑntᵻd tə mˌAk mˈɔɹ mˈʌni ; ænd fɔɹ ənˈʌðəɹ , ɪt wʌz dˈɪfəkəlt fɔɹ hɜɹ tə ɡˌO bˈæk tə ʧˌʊŋʧˈɪŋ bI həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After hearing her mother's words, Li bought a plane ticket to Fujian.",
+   "key": "614233af",
+   "text": "After hearing her mother's words, Li bought a plane ticket to Fujian.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/614233af.opus",
+   "ps": "ˈæftəɹ hˈɪɹɪŋ hɜɹ mˈʌðəɹz wˈɜɹdz , lˈi bˈɔt ɐ plˈAn tˈɪkət tə fˌuʤjˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She planned to bring her mother back home.",
+   "key": "18c0485e",
+   "text": "She planned to bring her mother back home.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/18c0485e.opus",
+   "ps": "ʃˌi plˈænd tə bɹˈɪŋ hɜɹ mˈʌðəɹ bˈæk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"My mother hardly ever goes out.",
+   "key": "1d7799f4",
+   "text": "\"My mother hardly ever goes out.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1d7799f4.opus",
+   "ps": "“ mˌI mˈʌðəɹ hˈɑɹdli ˈɛvəɹ ɡˈOz ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She doesn't even know how to take a taxi or a bus.",
+   "key": "fdcf7ef9",
+   "text": "She doesn't even know how to take a taxi or a bus.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fdcf7ef9.opus",
+   "ps": "ʃˌi dˈʌzᵊnt ˈivən nˈO hˌW tə tˈAk ɐ tˈæksi ɔɹ ɐ bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "As her daughter, how could I let her spend the Spring Festival alone in another place?",
+   "key": "dd5dd0d3",
+   "text": "As her daughter, how could I let her spend the Spring Festival alone in another place?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/dd5dd0d3.opus",
+   "ps": "ˌæz hɜɹ dˈɔTəɹ , hˌW kʊd ˌI lˈɛt hɜɹ spˈɛnd ðə spɹˈɪŋ fˈɛstəvᵊl əlˈOn ɪn ənˈʌðəɹ plˈAs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "How sad she would be!\"",
+   "key": "c241f0bc",
+   "text": "How sad she would be!\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c241f0bc.opus",
+   "ps": "hˌW sˈæd ʃi wʊd bˈi ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Li said.",
+   "key": "85eb71ff",
+   "text": "Li said.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/85eb71ff.opus",
+   "ps": "lˈi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Li kept it a secret from her mother, hoping to surprise her.",
+   "key": "4e393fc2",
+   "text": "Li kept it a secret from her mother, hoping to surprise her.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4e393fc2.opus",
+   "ps": "lˈi kˈɛpt ɪt ɐ sˈikɹət fɹʌm hɜɹ mˈʌðəɹ , hˈOpɪŋ tə səɹpɹˈIz hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "On the evening of February 9, 2026, Li got off the plane and went to her mother's home in Fujian.",
+   "key": "2de8d0c9",
+   "text": "On the evening of February 9, 2026, Li got off the plane and went to her mother's home in Fujian.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2de8d0c9.opus",
+   "ps": "ˌɔn ði ˈivnɪŋ ʌv fˈɛbjəwˌɛɹi nˈIn , twˈɛnti twˈɛnti sˈɪks , lˈi ɡɑt ˈɔf ðə plˈAn ænd wˈɛnt tə hɜɹ mˈʌðəɹz hˈOm ɪn fˌuʤjˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Standing quietly outside, Li made a video call and she found her mother was eating dinner.",
+   "key": "5b02ea3b",
+   "text": "Standing quietly outside, Li made a video call and she found her mother was eating dinner.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5b02ea3b.opus",
+   "ps": "stˈændɪŋ kwˈIətli ˌWtsˈId , lˈi mˌAd ɐ vˈɪdiO kˈɔl ænd ʃi fˈWnd hɜɹ mˈʌðəɹ wʌz ˈiTɪŋ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After hanging up the phone, she knocked on the door.",
+   "key": "67cb4344",
+   "text": "After hanging up the phone, she knocked on the door.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/67cb4344.opus",
+   "ps": "ˈæftəɹ hˈæŋɪŋ ˌʌp ðə fˈOn , ʃi nˈɑkt ˌɔn ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "When her mother opened the door, she first looked surprised and then couldn't help laughing.",
+   "key": "2302aba6",
+   "text": "When her mother opened the door, she first looked surprised and then couldn't help laughing.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2302aba6.opus",
+   "ps": "wˌɛn hɜɹ mˈʌðəɹ ˈOpᵊnd ðə dˈɔɹ , ʃi fˈɜɹst lˈʊkt səɹpɹˈIzd ænd ðˈɛn kˌʊdᵊnt hˈɛlp lˈæfɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "A teacher gave his students a test.",
+   "key": "6ff53610",
+   "text": "A teacher gave his students a test.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/6ff53610.opus",
+   "ps": "ɐ tˈiʧəɹ ɡˈAv hɪz stˈudᵊnts ɐ tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Most of the students finished all the questions without much effort until they all read the last one.",
+   "key": "5d0d9510",
+   "text": "Most of the students finished all the questions without much effort until they all read the last one.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5d0d9510.opus",
+   "ps": "mˈOst ʌv ðə stˈudᵊnts fˈɪnəʃt ˈɔl ðə kwˈɛsʧᵊnz wɪðˈWt mˈʌʧ ˈɛfəɹt ˌʌntˈɪl ðA ˈɔl ɹˈɛd ðə lˈæst wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "It was \"What is the first name of the woman who cleans the school?\"",
+   "key": "e4c61611",
+   "text": "It was \"What is the first name of the woman who cleans the school?\"",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e4c61611.opus",
+   "ps": "ˌɪt wʌz “ wˌʌt ɪz ðə fˈɜɹst nˈAm ʌv ðə wˈʊmən hˌu klˈinz ðə skˈul ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "All of the students thought that was some kind of joke.",
+   "key": "c2e06a6f",
+   "text": "All of the students thought that was some kind of joke.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c2e06a6f.opus",
+   "ps": "ˈɔl ʌv ðə stˈudᵊnts θˈɔt ðˈæt wʌz sˌʌm kˈInd ʌv ʤˈOk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They had all seen the cleaning woman many times during each day at school, but no one knew her name.",
+   "key": "a502a395",
+   "text": "They had all seen the cleaning woman many times during each day at school, but no one knew her name.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a502a395.opus",
+   "ps": "ðˌA hæd ˈɔl sˈin ðə klˈinɪŋ wˈʊmən mˈɛni tˈImz dˈʊɹɪŋ ˈiʧ dˈA æt skˈul , bˌʌt nˈO wˈʌn nˈu hɜɹ nˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "So all the students handed in the test papers, leaving the last question unanswered.",
+   "key": "419c29f3",
+   "text": "So all the students handed in the test papers, leaving the last question unanswered.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/419c29f3.opus",
+   "ps": "sˌO ˈɔl ðə stˈudᵊnts hˈændᵻd ɪn ðə tˈɛst pˈApəɹz , lˈivɪŋ ðə lˈæst kwˈɛsʧᵊn ˌʌnˈænsəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Just before the class ended, one of the students asked quietly if the last question would count toward the results of the test.",
+   "key": "247d6ebe",
+   "text": "Just before the class ended, one of the students asked quietly if the last question would count toward the results of the test.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/247d6ebe.opus",
+   "ps": "ʤˈʌst bəfˈɔɹ ðə klˈæs ˈɛndᵻd , wˈʌn ʌv ðə stˈudᵊnts ˈæskt kwˈIətli ɪf ðə lˈæst kwˈɛsʧᵊn wʊd kˈWnt tˈɔɹd ðə ɹəzˈʌlts ʌv ðə tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "\"Of course\", said the teacher.",
+   "key": "8a1bc425",
+   "text": "\"Of course\", said the teacher.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/8a1bc425.opus",
+   "ps": "“ ˌʌv kˈɔɹs ” , sˈɛd ðə tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Just a few seconds later, the teacher went on, \"In our lives, you meet many people every day and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".",
+   "key": "9c7dccd5",
+   "text": "Just a few seconds later, the teacher went on, \"In our lives, you meet many people every day and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9c7dccd5.opus",
+   "ps": "ʤˈʌst ɐ fjˈu sˈɛkəndz lˈATəɹ , ðə tˈiʧəɹ wˈɛnt ˌɔn , “ ɪn ˌWəɹ lˈIvz , ju mˈit mˈɛni pˈipᵊl ˈɛvəɹi dˈA ænd ðA ɑɹ ɪmpˈɔɹtᵊnt , sˌO ðA ˈiʧ ɑɹ wˈɜɹθ jʊɹ ətˈɛnʧən ænd kˈɛɹ , ˈivən ɪf ˈɔl ju dˈu ɪz smˈIl ænd sˈA həlˈO ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "All the students realized its importance.",
+   "key": "cf1b70eb",
+   "text": "All the students realized its importance.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cf1b70eb.opus",
+   "ps": "ˈɔl ðə stˈudᵊnts ɹˈiəlˌIzd ɪts ɪmpˈɔɹtᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Over the following days, each of the students tried to find out the name of the cleaner.",
+   "key": "40fc449f",
+   "text": "Over the following days, each of the students tried to find out the name of the cleaner.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/40fc449f.opus",
+   "ps": "ˈOvəɹ ðə fˈɑlOɪŋ dˈAz , ˈiʧ ʌv ðə stˈudᵊnts tɹˈId tə fˈInd ˈWt ðə nˈAm ʌv ðə klˈinəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They all learned that cleaner's name was Dorothy.",
+   "key": "0593d5a7",
+   "text": "They all learned that cleaner's name was Dorothy.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0593d5a7.opus",
+   "ps": "ðˌA ˈɔl lˈɜɹnd ðæt klˈinəɹz nˈAm wʌz dˈɔɹəθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Everyone introduced themselves to the cleaner carefully.",
+   "key": "b6c96ea6",
+   "text": "Everyone introduced themselves to the cleaner carefully.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b6c96ea6.opus",
+   "ps": "ˈɛvɹiwən ˌɪntɹədˈust ðəmsˈɛlvz tə ðə klˈinəɹ kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "And they will never forget the lesson that their teacher gave them.",
+   "key": "e8807090",
+   "text": "And they will never forget the lesson that their teacher gave them.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e8807090.opus",
+   "ps": "ˌænd ðA wɪl nˈɛvəɹ fəɹɡˈɛt ðə lˈɛsən ðæt ðɛɹ tˈiʧəɹ ɡˈAv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Dear Mike,",
+   "key": "08b11a9f",
+   "text": "Dear Mike.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/08b11a9f.opus",
+   "ps": "dˈɪɹ mˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'm sorry to hear that study pressure makes you anxious and tired.",
+   "key": "83d8abeb",
+   "text": "I'm sorry to hear that study pressure makes you anxious and tired.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/83d8abeb.opus",
+   "ps": "ˌIm sˈɔɹi tə hˈɪɹ ðˈæt stˈʌdi pɹˈɛʃəɹ mˌAks ju ˈæŋʃəs ænd tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Don't worry.",
+   "key": "0f085c26",
+   "text": "Don't worry.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0f085c26.opus",
+   "ps": "dˈOnt wˈɜɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Let me tell you how I relax.",
+   "key": "0ae17d9b",
+   "text": "Let me tell you how I relax.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0ae17d9b.opus",
+   "ps": "lˈɛt mˌi tˈɛl ju hˌW ˌI ɹəlˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "When I feel stressed, I usually go jogging after school.",
+   "key": "34a50a60",
+   "text": "When I feel stressed, I usually go jogging after school.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/34a50a60.opus",
+   "ps": "wˌɛn ˌI fˈil stɹˈɛst , ˌI jˈuʒəwəli ɡˌO ʤˈɑɡɪŋ ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I also share my worries with my parents, and they always cheer me up.",
+   "key": "e00f836a",
+   "text": "I also share my worries with my parents, and they always cheer me up.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e00f836a.opus",
+   "ps": "ˌI ˈɔlsO ʃˈɛɹ mI wˈɜɹiz wɪð mI pˈɛɹᵊnts , ænd ðA ˈɔlwˌAz ʧˈɪɹ mˌi ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Here is my advice.",
+   "key": "5c2668e3",
+   "text": "Here is my advice.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5c2668e3.opus",
+   "ps": "hˈɪɹ ɪz mI ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "First, why not play basketball with your friends again?",
+   "key": "34eb1464",
+   "text": "First, why not play basketball with your friends again?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/34eb1464.opus",
+   "ps": "fˈɜɹst , wˌI nˌɑt plˈA bˈæskətbˌɔl wɪð jʊɹ fɹˈɛndz əɡˈɛn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "You used to love it, and it may make you happy again.",
+   "key": "1a662c93",
+   "text": "You used to love it, and it may make you happy again.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1a662c93.opus",
+   "ps": "jˌu jˈust tə lˈʌv ɪt , ænd ɪt mˈA mˌAk ju hˈæpi əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Second, make a study plan and take a short break every hour.",
+   "key": "40d68129",
+   "text": "Second, make a study plan and take a short break every hour.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/40d68129.opus",
+   "ps": "sˈɛkənd , mˌAk ɐ stˈʌdi plˈæn ænd tˈAk ɐ ʃˈɔɹt bɹˈAk ˈɛvəɹi ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Finally, go to bed early, because enough sleep gives you energy.",
+   "key": "b17230db",
+   "text": "Finally, go to bed early, because enough sleep gives you energy.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b17230db.opus",
+   "ps": "fˈInᵊli , ɡˌO tə bˈɛd ˈɜɹli , bəkˈʌz ɪnˈʌf slˈip ɡˈɪvz ju ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I believe you'll feel better soon.",
+   "key": "7308718d",
+   "text": "I believe you'll feel better soon.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7308718d.opus",
+   "ps": "ˌI bəlˈiv jul fˈil bˈɛTəɹ sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Looking forward to your reply!",
+   "key": "32b936d6",
+   "text": "Looking forward to your reply!",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/32b936d6.opus",
+   "ps": "lˈʊkɪŋ fˈɔɹwəɹd tə jʊɹ ɹəplˈI !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Li Hua",
+   "key": "adc1b640",
+   "text": "Li Hua.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/adc1b640.opus",
+   "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Many people eat sweet rice balls at the Lantern Festival.",
+   "key": "bd958e3e",
+   "text": "Many people eat sweet rice balls at the Lantern Festival.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bd958e3e.opus",
+   "ps": "mˈɛni pˈipᵊl ˈit swˈit ɹˈIs bˈɔlz æt ðə lˈæntəɹn fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Our whole family gets together before the Spring Festival every year.",
+   "key": "03b2a07c",
+   "text": "Our whole family gets together before the Spring Festival every year.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/03b2a07c.opus",
+   "ps": "ˌWəɹ hˈOl fˈæmᵊli ɡɛts təɡˈɛðəɹ bəfˈɔɹ ðə spɹˈɪŋ fˈɛstəvᵊl ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The Water Festival is an exciting time for many people in Yunnan.",
+   "key": "ba5d7065",
+   "text": "The Water Festival is an exciting time for many people in Yunnan.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ba5d7065.opus",
+   "ps": "ðə wˈɔTəɹ fˈɛstəvᵊl ɪz ɐn ɪksˈITɪŋ tˈIm fɔɹ mˈɛni pˈipᵊl ɪn junˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We often eat mooncakes and enjoy the moon on Mid-Autumn Day.",
+   "key": "cb7bde43",
+   "text": "We often eat mooncakes and enjoy the moon on Mid-Autumn Day.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cb7bde43.opus",
+   "ps": "wˌi ˈɔfᵊn ˈit mˈuŋkAks ænd ɪnʤˈY ðə mˈun ˌɔn mˌɪdˈɔTəm dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She didn't feel well, so she stayed in bed all day.",
+   "key": "a7d71d4e",
+   "text": "She didn't feel well, so she stayed in bed all day.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a7d71d4e.opus",
+   "ps": "ʃˌi dˈɪdᵊnt fˈil wˈɛl , sˌO ʃi stˈAd ɪn bˈɛd ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The cut on his hand is still very painful.",
+   "key": "e9c1e15f",
+   "text": "The cut on his hand is still very painful.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e9c1e15f.opus",
+   "ps": "ðə kˈʌt ˌɔn hɪz hˈænd ɪz stˈɪl vˈɛɹi pˈAnfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Too much junk food is bad for your health.",
+   "key": "00c362cf",
+   "text": "Too much junk food is bad for your health.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/00c362cf.opus",
+   "ps": "tˈu mˈʌʧ ʤˈʌŋk fˈud ɪz bˈæd fɔɹ jʊɹ hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is risky to drive in such heavy snow.",
+   "key": "0a6150a9",
+   "text": "It is risky to drive in such heavy snow.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0a6150a9.opus",
+   "ps": "ˌɪt ɪz ɹˈɪski tə dɹˈIv ɪn sˈʌʧ hˈɛvi snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Grandma can't see clearly without her glasses.",
+   "key": "343dd146",
+   "text": "Grandma can't see clearly without her glasses.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/343dd146.opus",
+   "ps": "ɡɹˈændmˌɑ kˈænt sˈi klˈɪɹli wɪðˈWt hɜɹ ɡlˈæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My father got home early to cook dinner for us.",
+   "key": "fe6f1ffd",
+   "text": "My father got home early to cook dinner for us.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fe6f1ffd.opus",
+   "ps": "mˌI fˈɑðəɹ ɡɑt hˈOm ˈɜɹli tə kˈʊk dˈɪnəɹ fɔɹ ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The children played happily in the snow with their cousins.",
+   "key": "6e87837c",
+   "text": "The children played happily in the snow with their cousins.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/6e87837c.opus",
+   "ps": "ðə ʧˈɪldɹᵊn plˈAd hˈæpəli ɪn ðə snˈO wɪð ðɛɹ kˈʌzᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please read the words on the bottle carefully before taking the medicine.",
+   "key": "3f7a16b2",
+   "text": "Please read the words on the bottle carefully before taking the medicine.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/3f7a16b2.opus",
+   "ps": "plˈiz ɹˈid ðə wˈɜɹdz ˌɔn ðə bˈɑTəl kˈɛɹfᵊli bəfˈɔɹ tˈAkɪŋ ðə mˈɛdəsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We watched a wonderful show on TV that evening.",
+   "key": "42832997",
+   "text": "We watched a wonderful show on TV that evening.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/42832997.opus",
+   "ps": "wˌi wˈɑʧt ɐ wˈʌndəɹfᵊl ʃˈO ˌɔn tˌivˈi ðˈæt ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My mother has an important meeting this afternoon.",
+   "key": "1f4508a0",
+   "text": "My mother has an important meeting this afternoon.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1f4508a0.opus",
+   "ps": "mˌI mˈʌðəɹ hæz ɐn ɪmpˈɔɹtᵊnt mˈiTɪŋ ðɪs ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My parents will take me to the beach for the holiday.",
+   "key": "40472eac",
+   "text": "My parents will take me to the beach for the holiday.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/40472eac.opus",
+   "ps": "mˌI pˈɛɹᵊnts wɪl tˈAk mˌi tə ðə bˈiʧ fɔɹ ðə hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I have a math test tomorrow, so I must study tonight.",
+   "key": "80c840e6",
+   "text": "I have a math test tomorrow, so I must study tonight.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/80c840e6.opus",
+   "ps": "ˌI hæv ɐ mˈæθ tˈɛst təmˈɑɹO , sˌO ˌI mˈʌst stˈʌdi tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is difficult for Grandpa to use a smartphone.",
+   "key": "07b2e602",
+   "text": "It is difficult for Grandpa to use a smartphone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/07b2e602.opus",
+   "ps": "ˌɪt ɪz dˈɪfəkəlt fɔɹ ɡɹˈændpˌɑ tə jˈuz ɐ smˈɑɹtfˌOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It was easy for us to find the train station.",
+   "key": "c3ef7bdb",
+   "text": "It was easy for us to find the train station.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c3ef7bdb.opus",
+   "ps": "ˌɪt wʌz ˈizi fɔɹ ˌʌs tə fˈInd ðə tɹˈAn stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We had a relaxing weekend at my uncle's house.",
+   "key": "47ee8eb4",
+   "text": "We had a relaxing weekend at my uncle's house.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/47ee8eb4.opus",
+   "ps": "wˌi hæd ɐ ɹəlˈæksɪŋ wˈikˌɛnd æt mI ˈʌŋkəlz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is important for children to spend time with their parents.",
+   "key": "8ad3ff4b",
+   "text": "It is important for children to spend time with their parents.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/8ad3ff4b.opus",
+   "ps": "ˌɪt ɪz ɪmpˈɔɹtᵊnt fɔɹ ʧˈɪldɹᵊn tə spˈɛnd tˈIm wɪð ðɛɹ pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Before going to bed, I always say good night to Mom.",
+   "key": "76a11584",
+   "text": "Before going to bed, I always say good night to Mom.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/76a11584.opus",
+   "ps": "bəfˈɔɹ ɡˈOɪŋ tə bˈɛd , ˌI ˈɔlwˌAz sˈA ɡˈʊd nˈIt tə mˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After finishing his work, Dad took a bus home.",
+   "key": "39a49e3f",
+   "text": "After finishing his work, Dad took a bus home.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/39a49e3f.opus",
+   "ps": "ˈæftəɹ fˈɪnɪʃɪŋ hɪz wˈɜɹk , dˈæd tˈʊk ɐ bˈʌs hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Though it was late, my father was still working.",
+   "key": "f6b80d3c",
+   "text": "Though it was late, my father was still working.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f6b80d3c.opus",
+   "ps": "ðˌO ɪt wʌz lˈAt , mI fˈɑðəɹ wʌz stˈɪl wˈɜɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Whether he will come or not is still a question.",
+   "key": "cb7ca1ae",
+   "text": "Whether he will come or not is still a question.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cb7ca1ae.opus",
+   "ps": "wˈɛðəɹ hi wɪl kˈʌm ɔɹ nˌɑt ɪz stˈɪl ɐ kwˈɛsʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I forgot to call my mother last night.",
+   "key": "9449c69d",
+   "text": "I forgot to call my mother last night.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9449c69d.opus",
+   "ps": "ˌI fəɹɡˈɑt tə kˈɔl mI mˈʌðəɹ lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We planned to visit our grandparents during the winter vacation.",
+   "key": "8e9d9330",
+   "text": "We planned to visit our grandparents during the winter vacation.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/8e9d9330.opus",
+   "ps": "wˌi plˈænd tə vˈɪzət ˌWəɹ ɡɹˈændpˌɛɹənts dˈʊɹɪŋ ðə wˈɪntəɹ vAkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I happened to meet my teacher at the airport.",
+   "key": "ace2c386",
+   "text": "I happened to meet my teacher at the airport.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ace2c386.opus",
+   "ps": "ˌI hˈæpənd tə mˈit mI tˈiʧəɹ æt ði ˈɛɹpˌɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The driver stopped to help an old woman on the road.",
+   "key": "c2ea480d",
+   "text": "The driver stopped to help an old woman on the road.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c2ea480d.opus",
+   "ps": "ðə dɹˈIvəɹ stˈɑpt tə hˈɛlp ɐn ˈOld wˈʊmən ˌɔn ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My grandma sometimes takes a bus to the market.",
+   "key": "11914960",
+   "text": "My grandma sometimes takes a bus to the market.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/11914960.opus",
+   "ps": "mˌI ɡɹˈændmˌɑ sˈʌmtˌImz tˈAks ɐ bˈʌs tə ðə mˈɑɹkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He was so tired that he could hardly walk.",
+   "key": "e90bebdb",
+   "text": "He was so tired that he could hardly walk.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e90bebdb.opus",
+   "ps": "hˌi wʌz sˌO tˈIəɹd ðæt hi kʊd hˈɑɹdli wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My mother always calls me before she goes to work.",
+   "key": "080fad83",
+   "text": "My mother always calls me before she goes to work.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/080fad83.opus",
+   "ps": "mˌI mˈʌðəɹ ˈɔlwˌAz kˈɔlz mˌi bəfˈɔɹ ʃi ɡˈOz tə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My father usually drives to work in the morning.",
+   "key": "c889a1eb",
+   "text": "My father usually drives to work in the morning.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/c889a1eb.opus",
+   "ps": "mˌI fˈɑðəɹ jˈuʒəwəli dɹˈIvz tə wˈɜɹk ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My sister taught me how to cook noodles.",
+   "key": "28a4e2cb",
+   "text": "My sister taught me how to cook noodles.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/28a4e2cb.opus",
+   "ps": "mˌI sˈɪstəɹ tˈɔt mˌi hˌW tə kˈʊk nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I don't know what to buy for my mother.",
+   "key": "1d909e9e",
+   "text": "I don't know what to buy for my mother.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1d909e9e.opus",
+   "ps": "ˌI dˈOnt nˈO wˌʌt tə bˈI fɔɹ mI mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please tell me when to leave for the airport.",
+   "key": "fafec1f5",
+   "text": "Please tell me when to leave for the airport.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fafec1f5.opus",
+   "ps": "plˈiz tˈɛl mˌi wˌɛn tə lˈiv fɔɹ ði ˈɛɹpˌɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I don't know why he looks so worried today.",
+   "key": "18be1539",
+   "text": "I don't know why he looks so worried today.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/18be1539.opus",
+   "ps": "ˌI dˈOnt nˈO wˌI hi lˈʊks sˌO wˈɜɹid tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We will spend the summer holiday at my grandma's house.",
+   "key": "67264a40",
+   "text": "We will spend the summer holiday at my grandma's house.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/67264a40.opus",
+   "ps": "wˌi wɪl spˈɛnd ðə sˈʌməɹ hˈɑlədˌA æt mI ɡɹˈændmˌɑz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Many old people suffer from back pain in winter.",
+   "key": "2096983c",
+   "text": "Many old people suffer from back pain in winter.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2096983c.opus",
+   "ps": "mˈɛni ˈOld pˈipᵊl sˈʌfəɹ fɹʌm bˈæk pˈAn ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You should avoid driving when you feel tired.",
+   "key": "4bcedfc8",
+   "text": "You should avoid driving when you feel tired.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4bcedfc8.opus",
+   "ps": "jˌu ʃˌʊd əvˈYd dɹˈIvɪŋ wˌɛn ju fˈil tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Hurry up, or you will miss the last train home.",
+   "key": "ebd51008",
+   "text": "Hurry up, or you will miss the last train home.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ebd51008.opus",
+   "ps": "hˈɜɹi ˌʌp , ɔɹ ju wɪl mˈɪs ðə lˈæst tɹˈAn hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My father was angry with me for telling a lie.",
+   "key": "0007dc98",
+   "text": "My father was angry with me for telling a lie.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0007dc98.opus",
+   "ps": "mˌI fˈɑðəɹ wʌz ˈæŋɡɹi wɪð mˌi fɔɹ tˈɛlɪŋ ɐ lˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The careless boy left his ticket on the bus.",
+   "key": "0c3e202f",
+   "text": "The careless boy left his ticket on the bus.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/0c3e202f.opus",
+   "ps": "ðə kˈɛɹləs bˈY lˈɛft hɪz tˈɪkət ˌɔn ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The little girl felt sad when her father left home.",
+   "key": "592a4f0e",
+   "text": "The little girl felt sad when her father left home.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/592a4f0e.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl fˈɛlt sˈæd wˌɛn hɜɹ fˈɑðəɹ lˈɛft hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Grandma was happy to see us at the door.",
+   "key": "580fecbe",
+   "text": "Grandma was happy to see us at the door.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/580fecbe.opus",
+   "ps": "ɡɹˈændmˌɑ wʌz hˈæpi tə sˈi ˌʌs æt ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please remember to call your parents every weekend.",
+   "key": "a5817317",
+   "text": "Please remember to call your parents every weekend.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a5817317.opus",
+   "ps": "plˈiz ɹəmˈɛmbəɹ tə kˈɔl jʊɹ pˈɛɹᵊnts ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We will invite all our neighbors to the party.",
+   "key": "736f19da",
+   "text": "We will invite all our neighbors to the party.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/736f19da.opus",
+   "ps": "wˌi wɪl ɪnvˈIt ˈɔl ˌWəɹ nˈAbəɹz tə ðə pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I don't want to disappoint my parents again.",
+   "key": "4775a7a1",
+   "text": "I don't want to disappoint my parents again.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/4775a7a1.opus",
+   "ps": "ˌI dˈOnt wˈɑnt tə dˌɪsəpˈYnt mI pˈɛɹᵊnts əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We want to surprise Mom with a birthday cake.",
+   "key": "eefde80c",
+   "text": "We want to surprise Mom with a birthday cake.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/eefde80c.opus",
+   "ps": "wˌi wˈɑnt tə səɹpɹˈIz mˈɑm wɪð ɐ bˈɜɹθdˌA kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He got off the bus and walked home in the rain.",
+   "key": "636e4072",
+   "text": "He got off the bus and walked home in the rain.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/636e4072.opus",
+   "ps": "hˌi ɡɑt ˈɔf ðə bˈʌs ænd wˈɔkt hˈOm ɪn ðə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They put off the trip because of the heavy snow.",
+   "key": "2025987f",
+   "text": "They put off the trip because of the heavy snow.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/2025987f.opus",
+   "ps": "ðˌA pˌʊt ˈɔf ðə tɹˈɪp bəkˈʌz ʌv ðə hˈɛvi snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I looked for my keys everywhere before leaving home.",
+   "key": "b1f57fb1",
+   "text": "I looked for my keys everywhere before leaving home.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b1f57fb1.opus",
+   "ps": "ˌI lˈʊkt fɔɹ mI kˈiz ˈɛvɹiwˌɛɹ bəfˈɔɹ lˈivɪŋ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The firefighters put out the big fire in two hours.",
+   "key": "01b0218a",
+   "text": "The firefighters put out the big fire in two hours.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/01b0218a.opus",
+   "ps": "ðə fˈIəɹfˌITəɹz pˌʊt ˈWt ðə bˈɪɡ fˈIəɹ ɪn tˈu ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You can take a taxi or wait for the bus.",
+   "key": "bec1d114",
+   "text": "You can take a taxi or wait for the bus.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bec1d114.opus",
+   "ps": "jˌu kæn tˈAk ɐ tˈæksi ɔɹ wˈAt fɔɹ ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She opened the door and smiled at me warmly.",
+   "key": "cee980cf",
+   "text": "She opened the door and smiled at me warmly.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cee980cf.opus",
+   "ps": "ʃˌi ˈOpᵊnd ðə dˈɔɹ ænd smˈIld æt mˌi wˈɔɹmli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I will call you if my train is late.",
+   "key": "fd797fb4",
+   "text": "I will call you if my train is late.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/fd797fb4.opus",
+   "ps": "ˌI wɪl kˈɔl ju ɪf mI tɹˈAn ɪz lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I won't go out unless the rain stops soon.",
+   "key": "bff21b9c",
+   "text": "I won't go out unless the rain stops soon.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bff21b9c.opus",
+   "ps": "ˌI wOnt ɡˌO ˈWt ənlˈɛs ðə ɹˈAn stˈɑps sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Grandpa listens to the radio every morning after breakfast.",
+   "key": "f516ac4f",
+   "text": "Grandpa listens to the radio every morning after breakfast.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/f516ac4f.opus",
+   "ps": "ɡɹˈændpˌɑ lˈɪsᵊnz tə ðə ɹˈAdiO ˈɛvəɹi mˈɔɹnɪŋ ˈæftəɹ bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My mother is talking with Grandma on the phone.",
+   "key": "d76356b0",
+   "text": "My mother is talking with Grandma on the phone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/d76356b0.opus",
+   "ps": "mˌI mˈʌðəɹ ɪz tˈɔkɪŋ wɪð ɡɹˈændmˌɑ ˌɔn ðə fˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She took her new camera to the family party.",
+   "key": "7251f8ec",
+   "text": "She took her new camera to the family party.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7251f8ec.opus",
+   "ps": "ʃˌi tˈʊk hɜɹ nˈu kˈæməɹə tə ðə fˈæmᵊli pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We took a picture together in front of our old house.",
+   "key": "cdeb78f3",
+   "text": "We took a picture together in front of our old house.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cdeb78f3.opus",
+   "ps": "wˌi tˈʊk ɐ pˈɪkʧəɹ təɡˈɛðəɹ ɪn fɹˈʌnt ʌv ˌWəɹ ˈOld hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I have a fever.",
+   "key": "1eabbee7",
+   "text": "I have a fever.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1eabbee7.opus",
+   "ps": "ˌI hæv ɐ fˈivəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I have a temperature.",
+   "key": "858906cf",
+   "text": "I have a temperature.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/858906cf.opus",
+   "ps": "ˌI hæv ɐ tˈɛmpɹəʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I have got a fever.",
+   "key": "a77698f9",
+   "text": "I have got a fever.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a77698f9.opus",
+   "ps": "ˌI hæv ɡɑt ɐ fˈivəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's wrong with you?",
+   "key": "077f60e8",
+   "text": "What's wrong with you?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/077f60e8.opus",
+   "ps": "wˌʌts ɹˈɔŋ wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's the matter with you?",
+   "key": "acc640fb",
+   "text": "What's the matter with you?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/acc640fb.opus",
+   "ps": "wˌʌts ðə mˈæTəɹ wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's wrong?",
+   "key": "91639729",
+   "text": "What's wrong?",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/91639729.opus",
+   "ps": "wˌʌts ɹˈɔŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I forgive you.",
+   "key": "7680438d",
+   "text": "I forgive you.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7680438d.opus",
+   "ps": "ˌI fəɹɡˈɪv ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We will need to do a test.",
+   "key": "9e64944e",
+   "text": "We will need to do a test.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/9e64944e.opus",
+   "ps": "wˌi wɪl nˈid tə dˈu ɐ tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We will need to have a check-up.",
+   "key": "1cc393c3",
+   "text": "We will need to have a check-up.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1cc393c3.opus",
+   "ps": "wˌi wɪl nˈid tə hæv ɐ ʧˈɛkˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We will need to do a check.",
+   "key": "ca0ece12",
+   "text": "We will need to do a check.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/ca0ece12.opus",
+   "ps": "wˌi wɪl nˈid tə dˈu ɐ ʧˈɛk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I should get over the fear.",
+   "key": "1e5a44b8",
+   "text": "I should get over the fear.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1e5a44b8.opus",
+   "ps": "ˌI ʃˌʊd ɡɛt ˈOvəɹ ðə fˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I should overcome this fear.",
+   "key": "7920d26d",
+   "text": "I should overcome this fear.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/7920d26d.opus",
+   "ps": "ˌI ʃˌʊd ˌOvəɹkˈʌm ðɪs fˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "It's the longest river in the world.",
+   "key": "96ea734f",
+   "text": "It's the longest river in the world.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/96ea734f.opus",
+   "ps": "ˌɪts ðə lˈɔŋɡᵻst ɹˈɪvəɹ ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "My hobby helps me to reduce my stress.",
+   "key": "1959567e",
+   "text": "My hobby helps me to reduce my stress.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/1959567e.opus",
+   "ps": "mˌI hˈɑbi hˈɛlps mˌi tə ɹədˈus mI stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "My hobby helps me relieve stress.",
+   "key": "605694e1",
+   "text": "My hobby helps me relieve stress.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/605694e1.opus",
+   "ps": "mˌI hˈɑbi hˈɛlps mˌi ɹəlˈiv stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "My hobby helps me to release stress.",
+   "key": "68ab04b7",
+   "text": "My hobby helps me to release stress.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/68ab04b7.opus",
+   "ps": "mˌI hˈɑbi hˈɛlps mˌi tə ɹəlˈis stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I'm really sorry to let everyone down.",
+   "key": "bea05025",
+   "text": "I'm really sorry to let everyone down.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/bea05025.opus",
+   "ps": "ˌIm ɹˈiᵊli sˈɔɹi tə lˈɛt ˈɛvɹiwən dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I'm really sorry for letting everyone down.",
+   "key": "b93d4faf",
+   "text": "I'm really sorry for letting everyone down.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/b93d4faf.opus",
+   "ps": "ˌIm ɹˈiᵊli sˈɔɹi fɔɹ lˈɛTɪŋ ˈɛvɹiwən dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I'm really sorry that I let everyone down.",
+   "key": "5d421384",
+   "text": "I'm really sorry that I let everyone down.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5d421384.opus",
+   "ps": "ˌIm ɹˈiᵊli sˈɔɹi ðæt ˌI lˈɛt ˈɛvɹiwən dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I'm really sorry to disappoint everyone.",
+   "key": "e4954b11",
+   "text": "I'm really sorry to disappoint everyone.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e4954b11.opus",
+   "ps": "ˌIm ɹˈiᵊli sˈɔɹi tə dˌɪsəpˈYnt ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "That day will always remain in my mind.",
+   "key": "cc4dc84c",
+   "text": "That day will always remain in my mind.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/cc4dc84c.opus",
+   "ps": "ðˈæt dˈA wɪl ˈɔlwˌAz ɹəmˈAn ɪn mI mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I will always remember that day.",
+   "key": "208bddf3",
+   "text": "I will always remember that day.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/208bddf3.opus",
+   "ps": "ˌI wɪl ˈɔlwˌAz ɹəmˈɛmbəɹ ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "That day will stay in my mind forever.",
+   "key": "a0491d2b",
+   "text": "That day will stay in my mind forever.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/a0491d2b.opus",
+   "ps": "ðˈæt dˈA wɪl stˈA ɪn mI mˈInd fəɹˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You won't know how he feels until you talk to him.",
+   "key": "91a37666",
+   "text": "You won't know how he feels until you talk to him.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/91a37666.opus",
+   "ps": "jˌu wOnt nˈO hˌW hi fˈilz ˌʌntˈɪl ju tˈɔk tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You won't know how he feels until you have talked to him.",
+   "key": "e2725d73",
+   "text": "You won't know how he feels until you have talked to him.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/e2725d73.opus",
+   "ps": "jˌu wOnt nˈO hˌW hi fˈilz ˌʌntˈɪl ju hæv tˈɔkt tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You won't understand how he feels until you talk to him.",
+   "key": "5b349c47",
+   "text": "You won't understand how he feels until you talk to him.",
+   "file": "audio/s/jn-8-eng-b-licheng-mid-2026/5b349c47.opus",
+   "ps": "jˌu wOnt ˌʌndəɹstˈænd hˌW hi fˈilz ˌʌntˈɪl ju tˈɔk tə hˌɪm ."
+  }
+ ]
+}
