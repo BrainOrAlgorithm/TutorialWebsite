@@ -235,10 +235,10 @@
    "kind": "w",
    "w": "get ... back",
    "pos": "phr.",
-   "key": "get-back",
+   "key": "get-back~993f1304",
    "text": "get something back.",
    "ps": "ɡɛt sˈʌmθˌɪŋ bˈæk .",
-   "file": "audio/w/get-back.mp3"
+   "file": "audio/w/get-back~993f1304.mp3"
   },
   {
    "kind": "w",
@@ -253,10 +253,10 @@
    "kind": "w",
    "w": "30-minute",
    "pos": "adj.",
-   "key": "30-minute",
+   "key": "30-minute~fbd17aed",
    "text": "30-minute.",
    "ps": "θˈɜɹTi mˈɪnət .",
-   "file": "audio/w/30-minute.mp3"
+   "file": "audio/w/30-minute~fbd17aed.mp3"
   },
   {
    "kind": "w",
@@ -381,7 +381,7 @@
    "pos": "phr.",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -570,7 +570,7 @@
    "pos": "",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -631,10 +631,10 @@
    "kind": "w",
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
-   "key": "one-of-the",
+   "key": "one-of-the~1fbb26da",
    "text": "one of the, superlative, plural noun.",
    "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
-   "file": "audio/w/one-of-the.mp3"
+   "file": "audio/w/one-of-the~1fbb26da.mp3"
   },
   {
    "kind": "w",
@@ -910,10 +910,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -982,10 +982,10 @@
    "kind": "w",
    "w": "never ... again",
    "pos": "phr.",
-   "key": "never-again",
+   "key": "never-again~1193a67f",
    "text": "never something again.",
    "ps": "nˈɛvəɹ sˈʌmθˌɪŋ əɡˈɛn .",
-   "file": "audio/w/never-again.mp3"
+   "file": "audio/w/never-again~1193a67f.mp3"
   },
   {
    "kind": "w",
@@ -1207,10 +1207,10 @@
    "kind": "w",
    "w": "stick one's neck out",
    "pos": "phr.",
-   "key": "stick-one-s-neck-out",
+   "key": "stick-one-s-neck-out~9e547468",
    "text": "stick one's neck out.",
    "ps": "stˈɪk wˈʌnz nˈɛk ˈWt .",
-   "file": "audio/w/stick-one-s-neck-out.mp3"
+   "file": "audio/w/stick-one-s-neck-out~9e547468.mp3"
   },
   {
    "kind": "w",
@@ -1423,10 +1423,10 @@
    "kind": "w",
    "w": "put ... together",
    "pos": "phr.",
-   "key": "put-together",
+   "key": "put-together~478ffa5a",
    "text": "put something together.",
    "ps": "pˌʊt sˈʌmθˌɪŋ təɡˈɛðəɹ .",
-   "file": "audio/w/put-together.mp3"
+   "file": "audio/w/put-together~478ffa5a.mp3"
   },
   {
    "kind": "w",
@@ -1468,10 +1468,10 @@
    "kind": "w",
    "w": "stick one's neck out",
    "pos": "",
-   "key": "stick-one-s-neck-out",
+   "key": "stick-one-s-neck-out~9e547468",
    "text": "stick one's neck out.",
    "ps": "stˈɪk wˈʌnz nˈɛk ˈWt .",
-   "file": "audio/w/stick-one-s-neck-out.mp3"
+   "file": "audio/w/stick-one-s-neck-out~9e547468.mp3"
   },
   {
    "kind": "w",
@@ -1542,7 +1542,7 @@
    "pos": "",
    "key": "invite",
    "text": "invite.",
-   "ps": "ˈɪnvˌIt .",
+   "ps": "ɪnvˈIt .",
    "file": "audio/w/invite.mp3"
   },
   {
@@ -1918,10 +1918,10 @@
    "kind": "w",
    "w": "use ... as ...",
    "pos": "phr.",
-   "key": "use-as",
+   "key": "use-as~878250f4",
    "text": "use something as something.",
    "ps": "jˈuz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/use-as.mp3"
+   "file": "audio/w/use-as~878250f4.mp3"
   },
   {
    "kind": "w",
@@ -2017,10 +2017,10 @@
    "kind": "w",
    "w": "catch one's breath",
    "pos": "phr.",
-   "key": "catch-one-s-breath",
+   "key": "catch-one-s-breath~63d91dc0",
    "text": "catch one's breath.",
-   "ps": "kˈɛʧ wˈʌnz bɹˈɛθ .",
-   "file": "audio/w/catch-one-s-breath.mp3"
+   "ps": "kˈæʧ wˈʌnz bɹˈɛθ .",
+   "file": "audio/w/catch-one-s-breath~63d91dc0.mp3"
   },
   {
    "kind": "w",
@@ -2035,10 +2035,10 @@
    "kind": "w",
    "w": "put ... into ...",
    "pos": "phr.",
-   "key": "put-into",
+   "key": "put-into~63e06ab4",
    "text": "put something into something.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/put-into.mp3"
+   "file": "audio/w/put-into~63e06ab4.mp3"
   },
   {
    "kind": "w",
@@ -2206,10 +2206,10 @@
    "kind": "w",
    "w": "catch one's breath",
    "pos": "",
-   "key": "catch-one-s-breath",
+   "key": "catch-one-s-breath~63d91dc0",
    "text": "catch one's breath.",
-   "ps": "kˈɛʧ wˈʌnz bɹˈɛθ .",
-   "file": "audio/w/catch-one-s-breath.mp3"
+   "ps": "kˈæʧ wˈʌnz bɹˈɛθ .",
+   "file": "audio/w/catch-one-s-breath~63d91dc0.mp3"
   },
   {
    "kind": "w",
@@ -2296,10 +2296,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -2323,10 +2323,10 @@
    "kind": "w",
    "w": "It's time for sb to do sth",
    "pos": "phr.",
-   "key": "it-s-time-for-sb-to-do-sth",
+   "key": "it-s-time-for-sb-to-do-sth~63556a6e",
    "text": "It's time for somebody to do something.",
    "ps": "ˌɪts tˈIm fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-time-for-sb-to-do-sth.mp3"
+   "file": "audio/w/it-s-time-for-sb-to-do-sth~63556a6e.mp3"
   },
   {
    "kind": "w",
@@ -2440,19 +2440,19 @@
    "kind": "w",
    "w": "brush one's teeth",
    "pos": "phr.",
-   "key": "brush-one-s-teeth",
+   "key": "brush-one-s-teeth~3abe44a7",
    "text": "brush one's teeth.",
    "ps": "bɹˈʌʃ wˈʌnz tˈiθ .",
-   "file": "audio/w/brush-one-s-teeth.mp3"
+   "file": "audio/w/brush-one-s-teeth~3abe44a7.mp3"
   },
   {
    "kind": "w",
    "w": "reuse",
    "pos": "v.",
-   "key": "reuse_v",
+   "key": "reuse",
    "text": "reuse.",
    "ps": "ɹijˈuz .",
-   "file": "audio/w/reuse_v.mp3"
+   "file": "audio/w/reuse.mp3"
   },
   {
    "kind": "w",
@@ -2503,10 +2503,10 @@
    "kind": "w",
    "w": "energy-saving",
    "pos": "adj.",
-   "key": "energy-saving",
+   "key": "energy-saving~9735e43e",
    "text": "energy-saving.",
    "ps": "ˈɛnəɹʤisˌAvɪŋ .",
-   "file": "audio/w/energy-saving.mp3"
+   "file": "audio/w/energy-saving~9735e43e.mp3"
   },
   {
    "kind": "w",
@@ -2667,17 +2667,17 @@
    "pos": "",
    "key": "reuse",
    "text": "reuse.",
-   "ps": "ɹijˈus .",
+   "ps": "ɹijˈuz .",
    "file": "audio/w/reuse.mp3"
   },
   {
    "kind": "w",
    "w": "energy-saving",
    "pos": "",
-   "key": "energy-saving",
+   "key": "energy-saving~9735e43e",
    "text": "energy-saving.",
    "ps": "ˈɛnəɹʤisˌAvɪŋ .",
-   "file": "audio/w/energy-saving.mp3"
+   "file": "audio/w/energy-saving~9735e43e.mp3"
   },
   {
    "kind": "w",
@@ -2962,10 +2962,10 @@
    "kind": "w",
    "w": "the Great Wall",
    "pos": "n.",
-   "key": "the-great-wall",
+   "key": "the-great-wall~51fc245f",
    "text": "the Great Wall.",
    "ps": "ðə ɡɹˈAt wˈɔl .",
-   "file": "audio/w/the-great-wall.mp3"
+   "file": "audio/w/the-great-wall~51fc245f.mp3"
   },
   {
    "kind": "w",
@@ -3376,10 +3376,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -3403,10 +3403,10 @@
    "kind": "w",
    "w": "protect ... against ...",
    "pos": "phr.",
-   "key": "protect-against",
-   "text": "protect something against.",
-   "ps": "pɹətˈɛkt sˈʌmθˌɪŋ əɡˈɛnst .",
-   "file": "audio/w/protect-against.mp3"
+   "key": "protect-against~6e0f714f",
+   "text": "protect something against something.",
+   "ps": "pɹətˈɛkt sˈʌmθˌɪŋ əɡˈɛnst sˈʌmθˌɪŋ .",
+   "file": "audio/w/protect-against~6e0f714f.mp3"
   },
   {
    "kind": "w",
@@ -3538,10 +3538,10 @@
    "kind": "w",
    "w": "lead ... to ...",
    "pos": "phr.",
-   "key": "lead-to",
+   "key": "lead-to~0845d998",
    "text": "lead something to something.",
    "ps": "lˈid sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/lead-to.mp3"
+   "file": "audio/w/lead-to~0845d998.mp3"
   },
   {
    "kind": "w",
@@ -3626,15 +3626,6 @@
   },
   {
    "kind": "w",
-   "w": "wind",
-   "pos": "",
-   "key": "wind",
-   "text": "wind.",
-   "ps": "wˈɪnd .",
-   "file": "audio/w/wind.mp3"
-  },
-  {
-   "kind": "w",
    "w": "give up",
    "pos": "",
    "key": "give-up",
@@ -3673,10 +3664,10 @@
    "kind": "w",
    "w": "protect ... against",
    "pos": "",
-   "key": "protect-against",
+   "key": "protect-against~14e244f1",
    "text": "protect something against.",
    "ps": "pɹətˈɛkt sˈʌmθˌɪŋ əɡˈɛnst .",
-   "file": "audio/w/protect-against.mp3"
+   "file": "audio/w/protect-against~14e244f1.mp3"
   },
   {
    "kind": "w",
@@ -3763,10 +3754,10 @@
    "kind": "w",
    "w": "the Broken Bridge",
    "pos": "n.",
-   "key": "the-broken-bridge",
+   "key": "the-broken-bridge~068b412a",
    "text": "the Broken Bridge.",
    "ps": "ðə bɹˈOkən bɹˈɪʤ .",
-   "file": "audio/w/the-broken-bridge.mp3"
+   "file": "audio/w/the-broken-bridge~068b412a.mp3"
   },
   {
    "kind": "w",
@@ -3916,10 +3907,10 @@
    "kind": "w",
    "w": "well-talked-about",
    "pos": "adj.",
-   "key": "well-talked-about",
+   "key": "well-talked-about~90b4c35b",
    "text": "well-talked-about.",
    "ps": "wˌɛltˈɔktəbˈWt .",
-   "file": "audio/w/well-talked-about.mp3"
+   "file": "audio/w/well-talked-about~90b4c35b.mp3"
   },
   {
    "kind": "w",
@@ -3979,19 +3970,19 @@
    "kind": "w",
    "w": "make a connection between ... and ...",
    "pos": "phr.",
-   "key": "make-a-connection-between-and",
-   "text": "make a connection between something and.",
-   "ps": "mˌAk ɐ kənˈɛkʃən bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/make-a-connection-between-and.mp3"
+   "key": "make-a-connection-between-and~14818209",
+   "text": "make a connection between something and something.",
+   "ps": "mˌAk ɐ kənˈɛkʃən bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-a-connection-between-and~14818209.mp3"
   },
   {
    "kind": "w",
    "w": "make sb / sth + n.",
    "pos": "phr.",
-   "key": "make-sb-sth-n",
-   "text": "make somebody.",
-   "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-sth-n.mp3"
+   "key": "make-sb-sth-n~85081523",
+   "text": "make somebody or something.",
+   "ps": "mˌAk sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/make-sb-sth-n~85081523.mp3"
   },
   {
    "kind": "w",
@@ -4105,10 +4096,10 @@
    "kind": "w",
    "w": "well-talked-about",
    "pos": "",
-   "key": "well-talked-about",
+   "key": "well-talked-about~90b4c35b",
    "text": "well-talked-about.",
    "ps": "wˌɛltˈɔktəbˈWt .",
-   "file": "audio/w/well-talked-about.mp3"
+   "file": "audio/w/well-talked-about~90b4c35b.mp3"
   },
   {
    "kind": "w",
@@ -4168,10 +4159,10 @@
    "kind": "w",
    "w": "How much",
    "pos": "",
-   "key": "how-much",
+   "key": "how-much~d909a26a",
    "text": "How much.",
    "ps": "hˌW mˈʌʧ .",
-   "file": "audio/w/how-much.mp3"
+   "file": "audio/w/how-much~d909a26a.mp3"
   },
   {
    "kind": "w",
@@ -4240,10 +4231,10 @@
    "kind": "w",
    "w": "How long",
    "pos": "",
-   "key": "how-long",
+   "key": "how-long~428d21f1",
    "text": "How long.",
    "ps": "hˌW lˈɔŋ .",
-   "file": "audio/w/how-long.mp3"
+   "file": "audio/w/how-long~428d21f1.mp3"
   },
   {
    "kind": "w",
@@ -4303,10 +4294,10 @@
    "kind": "w",
    "w": "used to do sth.",
    "pos": "phr.",
-   "key": "used-to-do-sth",
+   "key": "used-to-do-sth~1d08e53b",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/used-to-do-sth.mp3"
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/used-to-do-sth~1d08e53b.mp3"
   },
   {
    "kind": "w",
@@ -4384,10 +4375,10 @@
    "kind": "w",
    "w": "spend time doing sth.",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~06067970",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~06067970.mp3"
   },
   {
    "kind": "w",
@@ -4429,10 +4420,10 @@
    "kind": "w",
    "w": "talk to sb.",
    "pos": "phr.",
-   "key": "talk-to-sb",
+   "key": "talk-to-sb~ae90ed61",
    "text": "talk to somebody.",
    "ps": "tˈɔk tə sˈʌmbədi .",
-   "file": "audio/w/talk-to-sb.mp3"
+   "file": "audio/w/talk-to-sb~ae90ed61.mp3"
   },
   {
    "kind": "w",
@@ -4675,7 +4666,7 @@
    "key": "bfc70141",
    "text": "Now I read books or do sports instead.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/bfc70141.mp3",
-   "ps": "nˈW ˌI ɹˈɛd bˈʊks ɔɹ dˈu spˈɔɹts ɪnstˈɛd ."
+   "ps": "nˈW ˌI ɹˈid bˈʊks ɔɹ dˈu spˈɔɹts ɪnstˈɛd ."
   },
   {
    "kind": "s",
@@ -5485,7 +5476,7 @@
    "key": "7960662f",
    "text": "Tom: We practice speaking English every afternoon. We often read English books together. Sometimes we also watch English short videos.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/7960662f.mp3",
-   "ps": "tˈɑm : wˌi pɹˈæktəs spˈikɪŋ ˈɪŋɡlɪʃ ˈɛvəɹi ˌæftəɹnˈun . wˌi ˈɔfᵊn ɹˈɛd ˈɪŋɡlɪʃ bˈʊks təɡˈɛðəɹ . sˈʌmtˌImz wi ˈɔlsO wˈɑʧ ˈɪŋɡlɪʃ ʃˈɔɹt vˈɪdiOz ."
+   "ps": "tˈɑm : wˌi pɹˈæktəs spˈikɪŋ ˈɪŋɡlɪʃ ˈɛvəɹi ˌæftəɹnˈun . wˌi ˈɔfᵊn ɹˈid ˈɪŋɡlɪʃ bˈʊks təɡˈɛðəɹ . sˈʌmtˌImz wi ˈɔlsO wˈɑʧ ˈɪŋɡlɪʃ ʃˈɔɹt vˈɪdiOz ."
   },
   {
    "kind": "s",
@@ -5798,18 +5789,18 @@
    "sec": "sec-5",
    "en": "And people have used this name since the Tang Dynasty (618-907).",
    "key": "12eb580b",
-   "text": "And people have used this name since the Tang Dynasty (618 to 907).",
+   "text": "And people have used this name since the Tang Dynasty (six eighteen to nine oh seven).",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/12eb580b.mp3",
-   "ps": "ˌænd pˈipᵊl hæv jˈuzd ðɪs nˈAm sˈɪns ðə tˈɑŋ dˈInəsti ( sˈɪks hˈʌndɹəd ˌAtˈin tə nˈIn hˈʌndɹəd sˈɛvən ) ."
+   "ps": "ˌænd pˈipᵊl hæv jˈuzd ðɪs nˈAm sˈɪns ðə tˈɑŋ dˈInəsti ( sˈɪks ˌAtˈin tə nˈIn ˈO sˈɛvən ) ."
   },
   {
    "kind": "s",
    "sec": "sec-5",
    "en": "In the Song Dynasty (960-1279), the Broken Bridge became a popular sight for visitors.",
    "key": "0a4dabcf",
-   "text": "In the Song Dynasty (nine six zero, one two seven nine), the Broken Bridge became a popular sight for visitors.",
+   "text": "In the Song Dynasty (nine sixty to twelve seventy-nine), the Broken Bridge became a popular sight for visitors.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/0a4dabcf.mp3",
-   "ps": "ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪks zˈɪɹO , wˈʌn tˈu sˈɛvən nˈIn ) , ðə bɹˈOkən bɹˈɪʤ bəkˈAm ɐ pˈɑpjələɹ sˈIt fɔɹ vˈɪzəTəɹz ."
+   "ps": "ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪksti tə twˈɛlv sˈɛvəntinˌIn ) , ðə bɹˈOkən bɹˈɪʤ bəkˈAm ɐ pˈɑpjələɹ sˈIt fɔɹ vˈɪzəTəɹz ."
   },
   {
    "kind": "s",

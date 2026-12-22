@@ -1,10 +1,7 @@
 {
  "id": "jn-9-gaoxin-2026",
  "unknown": [
-  "Dion's=dɪˈɑnz",
-  "Dion=dɪˈɑn",
   "Lopez=lˈOpɛz",
-  "Phyllis=fˈɪliz",
   "Roberta=ɹʌbˈɜɹTə",
   "seafloor=sˈiflɔɹ"
  ],
@@ -31,10 +28,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -148,10 +145,10 @@
    "kind": "w",
    "w": "Children's Palace",
    "pos": "phr.",
-   "key": "children-s-palace",
+   "key": "children-s-palace~c8f4a50c",
    "text": "Children's Palace.",
    "ps": "ʧˈɪldɹᵊnz pˈæləs .",
-   "file": "audio/w/children-s-palace.mp3"
+   "file": "audio/w/children-s-palace~c8f4a50c.mp3"
   },
   {
    "kind": "w",
@@ -382,10 +379,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -481,10 +478,10 @@
    "kind": "w",
    "w": "aged ……",
    "pos": "",
-   "key": "aged",
+   "key": "aged~7b16b150",
    "text": "aged.",
    "ps": "ˈAʤd .",
-   "file": "audio/w/aged.mp3"
+   "file": "audio/w/aged~7b16b150.mp3"
   },
   {
    "kind": "w",
@@ -508,10 +505,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -571,10 +568,10 @@
    "kind": "w",
    "w": "put ... into ...",
    "pos": "phr.",
-   "key": "put-into",
+   "key": "put-into~63e06ab4",
    "text": "put something into something.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/put-into.mp3"
+   "file": "audio/w/put-into~63e06ab4.mp3"
   },
   {
    "kind": "w",
@@ -1003,10 +1000,10 @@
    "kind": "w",
    "w": "It is said that ...",
    "pos": "phr.",
-   "key": "it-is-said-that",
+   "key": "it-is-said-that~ea902ae0",
    "text": "It is said that.",
    "ps": "ˌɪt ɪz sˈɛd ðˈæt .",
-   "file": "audio/w/it-is-said-that.mp3"
+   "file": "audio/w/it-is-said-that~ea902ae0.mp3"
   },
   {
    "kind": "w",
@@ -1174,19 +1171,19 @@
    "kind": "w",
    "w": "hard-working",
    "pos": "adj.",
-   "key": "hard-working",
+   "key": "hard-working~ca0992b2",
    "text": "hard-working.",
    "ps": "hˌɑɹdwˈɜɹkɪŋ .",
-   "file": "audio/w/hard-working.mp3"
+   "file": "audio/w/hard-working~ca0992b2.mp3"
   },
   {
    "kind": "w",
    "w": "kind-hearted",
    "pos": "adj.",
-   "key": "kind-hearted",
+   "key": "kind-hearted~af36258f",
    "text": "kind-hearted.",
    "ps": "kˌIndhˈɑɹTᵻd .",
-   "file": "audio/w/kind-hearted.mp3"
+   "file": "audio/w/kind-hearted~af36258f.mp3"
   },
   {
    "kind": "w",
@@ -1257,7 +1254,7 @@
    "pos": "phr.",
    "key": "used-to-do-sth",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/used-to-do-sth.mp3"
   },
   {
@@ -1372,10 +1369,10 @@
    "kind": "w",
    "w": "Mars",
    "pos": "n.",
-   "key": "mars",
+   "key": "mars~465aa188",
    "text": "Mars.",
    "ps": "mˈɑɹz .",
-   "file": "audio/w/mars.mp3"
+   "file": "audio/w/mars~465aa188.mp3"
   },
   {
    "kind": "w",
@@ -2047,10 +2044,10 @@
    "kind": "w",
    "w": "turn-taking",
    "pos": "n.",
-   "key": "turn-taking",
+   "key": "turn-taking~49562c91",
    "text": "turn-taking.",
    "ps": "tˌɜɹntˈAkɪŋ .",
-   "file": "audio/w/turn-taking.mp3"
+   "file": "audio/w/turn-taking~49562c91.mp3"
   },
   {
    "kind": "w",
@@ -2326,10 +2323,10 @@
    "kind": "w",
    "w": "have one's say",
    "pos": "phr.",
-   "key": "have-one-s-say",
+   "key": "have-one-s-say~0cfe5ce2",
    "text": "have one's say.",
    "ps": "hæv wˈʌnz sˈA .",
-   "file": "audio/w/have-one-s-say.mp3"
+   "file": "audio/w/have-one-s-say~0cfe5ce2.mp3"
   },
   {
    "kind": "w",
@@ -2524,10 +2521,10 @@
    "kind": "w",
    "w": "have one's say",
    "pos": "",
-   "key": "have-one-s-say",
+   "key": "have-one-s-say~0cfe5ce2",
    "text": "have one's say.",
    "ps": "hæv wˈʌnz sˈA .",
-   "file": "audio/w/have-one-s-say.mp3"
+   "file": "audio/w/have-one-s-say~0cfe5ce2.mp3"
   },
   {
    "kind": "w",
@@ -2578,19 +2575,19 @@
    "kind": "w",
    "w": "What's up?",
    "pos": "phr.",
-   "key": "what-s-up",
+   "key": "what-s-up~243188cb",
    "text": "What's up?",
    "ps": "wˌʌts ˌʌp ?",
-   "file": "audio/w/what-s-up.mp3"
+   "file": "audio/w/what-s-up~243188cb.mp3"
   },
   {
    "kind": "w",
    "w": "Guess what?",
    "pos": "phr.",
-   "key": "guess-what",
+   "key": "guess-what~5ba92df9",
    "text": "Guess what?",
    "ps": "ɡˈɛs wˌʌt ?",
-   "file": "audio/w/guess-what.mp3"
+   "file": "audio/w/guess-what~5ba92df9.mp3"
   },
   {
    "kind": "w",
@@ -2614,10 +2611,10 @@
    "kind": "w",
    "w": "the first ... to do sth",
    "pos": "phr.",
-   "key": "the-first-to-do-sth",
+   "key": "the-first-to-do-sth~0342b84b",
    "text": "the first something to do something.",
    "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/the-first-to-do-sth.mp3"
+   "file": "audio/w/the-first-to-do-sth~0342b84b.mp3"
   },
   {
    "kind": "w",
@@ -2650,10 +2647,10 @@
    "kind": "w",
    "w": "keep sth + adj.",
    "pos": "phr.",
-   "key": "keep-sth-adj",
+   "key": "keep-sth-adj~cced22ed",
    "text": "keep something.",
    "ps": "kˈip sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-sth-adj.mp3"
+   "file": "audio/w/keep-sth-adj~cced22ed.mp3"
   },
   {
    "kind": "w",
@@ -2695,10 +2692,10 @@
    "kind": "w",
    "w": "I'd love to.",
    "pos": "phr.",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~0637d940",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~0637d940.mp3"
   },
   {
    "kind": "w",
@@ -2758,19 +2755,19 @@
    "kind": "w",
    "w": "What's up?",
    "pos": "",
-   "key": "what-s-up",
+   "key": "what-s-up~243188cb",
    "text": "What's up?",
    "ps": "wˌʌts ˌʌp ?",
-   "file": "audio/w/what-s-up.mp3"
+   "file": "audio/w/what-s-up~243188cb.mp3"
   },
   {
    "kind": "w",
    "w": "Guess what?",
    "pos": "",
-   "key": "guess-what",
+   "key": "guess-what~5ba92df9",
    "text": "Guess what?",
    "ps": "ɡˈɛs wˌʌt ?",
-   "file": "audio/w/guess-what.mp3"
+   "file": "audio/w/guess-what~5ba92df9.mp3"
   },
   {
    "kind": "w",
@@ -2839,10 +2836,10 @@
    "kind": "w",
    "w": "I'd love to.",
    "pos": "",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~0637d940",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~0637d940.mp3"
   },
   {
    "kind": "w",
@@ -2992,10 +2989,10 @@
    "kind": "w",
    "w": "Is something the matter?",
    "pos": "phr.",
-   "key": "is-something-the-matter",
+   "key": "is-something-the-matter~c864759c",
    "text": "Is something the matter?",
    "ps": "ˌɪz sˈʌmθˌɪŋ ðə mˈæTəɹ ?",
-   "file": "audio/w/is-something-the-matter.mp3"
+   "file": "audio/w/is-something-the-matter~c864759c.mp3"
   },
   {
    "kind": "w",
@@ -3145,19 +3142,19 @@
    "kind": "w",
    "w": "in one's mind",
    "pos": "phr.",
-   "key": "in-one-s-mind",
+   "key": "in-one-s-mind~eaaaccec",
    "text": "in one's mind.",
    "ps": "ɪn wˈʌnz mˈInd .",
-   "file": "audio/w/in-one-s-mind.mp3"
+   "file": "audio/w/in-one-s-mind~eaaaccec.mp3"
   },
   {
    "kind": "w",
    "w": "can't / couldn't wait to do sth",
    "pos": "phr.",
-   "key": "can-t-couldn-t-wait-to-do-sth",
-   "text": "can't.",
-   "ps": "kˈænt .",
-   "file": "audio/w/can-t-couldn-t-wait-to-do-sth.mp3"
+   "key": "can-t-couldn-t-wait-to-do-sth~60ee8d73",
+   "text": "can't or couldn't wait to do something.",
+   "ps": "kˈænt ɔɹ kˌʊdᵊnt wˈAt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/can-t-couldn-t-wait-to-do-sth~60ee8d73.mp3"
   },
   {
    "kind": "w",
@@ -3181,10 +3178,10 @@
    "kind": "w",
    "w": "be sure that ...",
    "pos": "phr.",
-   "key": "be-sure-that",
+   "key": "be-sure-that~6fd4a208",
    "text": "be sure that.",
    "ps": "bi ʃˈʊɹ ðˈæt .",
-   "file": "audio/w/be-sure-that.mp3"
+   "file": "audio/w/be-sure-that~6fd4a208.mp3"
   },
   {
    "kind": "w",
@@ -3217,10 +3214,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -3415,10 +3412,10 @@
    "kind": "w",
    "w": "can't wait to do sth",
    "pos": "",
-   "key": "can-t-wait-to-do-sth",
+   "key": "can-t-wait-to-do-sth~745a6508",
    "text": "can't wait to do something.",
    "ps": "kˈænt wˈAt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/can-t-wait-to-do-sth.mp3"
+   "file": "audio/w/can-t-wait-to-do-sth~745a6508.mp3"
   },
   {
    "kind": "w",
@@ -3703,10 +3700,10 @@
    "kind": "w",
    "w": "keep ... from doing sth",
    "pos": "phr.",
-   "key": "keep-from-doing-sth",
+   "key": "keep-from-doing-sth~0a5e1bb4",
    "text": "keep something from doing something.",
    "ps": "kˈip sˈʌmθˌɪŋ fɹʌm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-from-doing-sth.mp3"
+   "file": "audio/w/keep-from-doing-sth~0a5e1bb4.mp3"
   },
   {
    "kind": "w",
@@ -3766,10 +3763,10 @@
    "kind": "w",
    "w": "spend ... doing sth",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~a6bb6c8f",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~a6bb6c8f.mp3"
   },
   {
    "kind": "w",
@@ -3892,10 +3889,10 @@
    "kind": "w",
    "w": "try one's best to do sth",
    "pos": "phr.",
-   "key": "try-one-s-best-to-do-sth",
+   "key": "try-one-s-best-to-do-sth~fe9efee5",
    "text": "try one's best to do something.",
    "ps": "tɹˈI wˈʌnz bˈɛst tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/try-one-s-best-to-do-sth.mp3"
+   "file": "audio/w/try-one-s-best-to-do-sth~fe9efee5.mp3"
   },
   {
    "kind": "w",
@@ -4081,10 +4078,10 @@
    "kind": "w",
    "w": "How long",
    "pos": "",
-   "key": "how-long",
+   "key": "how-long~428d21f1",
    "text": "How long.",
    "ps": "hˌW lˈɔŋ .",
-   "file": "audio/w/how-long.mp3"
+   "file": "audio/w/how-long~428d21f1.mp3"
   },
   {
    "kind": "w",
@@ -4225,10 +4222,10 @@
    "kind": "w",
    "w": "get … wrong",
    "pos": "phr.",
-   "key": "get-wrong",
+   "key": "get-wrong~9ee1808a",
    "text": "get something wrong.",
    "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
-   "file": "audio/w/get-wrong.mp3"
+   "file": "audio/w/get-wrong~9ee1808a.mp3"
   },
   {
    "kind": "w",
@@ -4261,10 +4258,10 @@
    "kind": "w",
    "w": "avoid doing sth.",
    "pos": "phr.",
-   "key": "avoid-doing-sth",
+   "key": "avoid-doing-sth~29d4d7ee",
    "text": "avoid doing something.",
    "ps": "əvˈYd dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/avoid-doing-sth.mp3"
+   "file": "audio/w/avoid-doing-sth~29d4d7ee.mp3"
   },
   {
    "kind": "w",
@@ -4315,10 +4312,10 @@
    "kind": "w",
    "w": "make sb. + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~8671bc18",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~8671bc18.mp3"
   },
   {
    "kind": "w",
@@ -4387,10 +4384,10 @@
    "kind": "w",
    "w": "get … wrong",
    "pos": "",
-   "key": "get-wrong",
+   "key": "get-wrong~9ee1808a",
    "text": "get something wrong.",
    "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
-   "file": "audio/w/get-wrong.mp3"
+   "file": "audio/w/get-wrong~9ee1808a.mp3"
   },
   {
    "kind": "w",
@@ -4405,10 +4402,10 @@
    "kind": "w",
    "w": "the reason for ……",
    "pos": "",
-   "key": "the-reason-for",
+   "key": "the-reason-for~4b91c2a5",
    "text": "the reason for.",
    "ps": "ðə ɹˈizᵊn fɔɹ .",
-   "file": "audio/w/the-reason-for.mp3"
+   "file": "audio/w/the-reason-for~4b91c2a5.mp3"
   },
   {
    "kind": "w",
@@ -4486,10 +4483,10 @@
    "kind": "w",
    "w": "the reason for …",
    "pos": "phr.",
-   "key": "the-reason-for",
+   "key": "the-reason-for~f57e1e7b",
    "text": "the reason for.",
    "ps": "ðə ɹˈizᵊn fɔɹ .",
-   "file": "audio/w/the-reason-for.mp3"
+   "file": "audio/w/the-reason-for~f57e1e7b.mp3"
   },
   {
    "kind": "s",
@@ -4550,7 +4547,7 @@
    "sec": "sec-read-a",
    "en": "【9:00—10:30 · Chinese Dough Modelling (面塑)】Learn this traditional skill!",
    "key": "2671f5e0",
-   "text": "nine o'clock to ten thirty · Chinese Dough Modelling.Learn this traditional skill!",
+   "text": "nine o'clock to ten thirty · Chinese Dough Modelling. Learn this traditional skill!",
    "file": "audio/s/jn-9-gaoxin-2026/2671f5e0.mp3",
    "ps": "nˈIn əklˈɑk tə tˈɛn θˈɜɹTi  ʧˌInˈiz dˈO mˈɑdᵊlɪŋ . lˈɜɹn ðɪs tɹədˈɪʃᵊnəl skˈɪl !"
   },
@@ -4577,7 +4574,7 @@
    "sec": "sec-read-a",
    "en": "【10:45—12:00 · Rice Paper Making】Discover how to make rice paper (a key material in Chinese art) in the traditional way, using rice grass and other plants.",
    "key": "6c6ba6e6",
-   "text": "ten forty-five to twelve o'clock · Rice Paper Making.Discover how to make rice paper (a key material in Chinese art) in the traditional way, using rice grass and other plants.",
+   "text": "ten forty-five to twelve o'clock · Rice Paper Making. Discover how to make rice paper (a key material in Chinese art) in the traditional way, using rice grass and other plants.",
    "file": "audio/s/jn-9-gaoxin-2026/6c6ba6e6.mp3",
    "ps": "tˈɛn fˌɔɹTifˈIv tə twˈɛlv əklˈɑk  ɹˈIs pˈApəɹ mˈAkɪŋ . dəskˈʌvəɹ hˌW tə mˌAk ɹˈIs pˈApəɹ ( ɐ kˈi mətˈɪɹiəl ɪn ʧˌInˈiz ˈɑɹt ) ɪn ðə tɹədˈɪʃᵊnəl wˈA , jˈuzɪŋ ɹˈIs ɡɹˈæs ænd ˈʌðəɹ plˈænts ."
   },
@@ -4595,9 +4592,9 @@
    "sec": "sec-read-a",
    "en": "【14:00—15:30 · Sugar Painting】Find out the amazing art of sugar painting!",
    "key": "39ad32f5",
-   "text": "fourteen o'clock to fifteen thirty · Sugar Painting.Find out the amazing art of sugar painting!",
+   "text": "two p.m. to three thirty p.m. · Sugar Painting. Find out the amazing art of sugar painting!",
    "file": "audio/s/jn-9-gaoxin-2026/39ad32f5.mp3",
-   "ps": "fˌɔɹtˈin əklˈɑk tə fˌɪftˈin θˈɜɹTi  ʃˈʊɡəɹ pˈAntɪŋ . fˈInd ˈWt ði əmˈAzɪŋ ˈɑɹt ʌv ʃˈʊɡəɹ pˈAntɪŋ !"
+   "ps": "tˈu pˌiˈɛm tə θɹˈi θˈɜɹTi pˌiˈɛm  ʃˈʊɡəɹ pˈAntɪŋ . fˈInd ˈWt ði əmˈAzɪŋ ˈɑɹt ʌv ʃˈʊɡəɹ pˈAntɪŋ !"
   },
   {
    "kind": "s",
@@ -4669,7 +4666,7 @@
    "key": "b4b52871",
    "text": "He saw a little girl, it was Phyllis, running towards his carriage.",
    "file": "audio/s/jn-9-gaoxin-2026/b4b52871.mp3",
-   "ps": "hˌi sˈɔ ɐ lˈɪTᵊl ɡˈɜɹl , ɪt wʌz fˈɪliz , ɹˈʌnɪŋ tˈɔɹdz hɪz kˈɛɹɪʤ ."
+   "ps": "hˌi sˈɔ ɐ lˈɪTᵊl ɡˈɜɹl , ɪt wʌz fˈɪlɪs , ɹˈʌnɪŋ tˈɔɹdz hɪz kˈɛɹɪʤ ."
   },
   {
    "kind": "s",
@@ -4687,7 +4684,7 @@
    "key": "6c89ccb9",
    "text": "\"Please read this,\" Phyllis said, and put a letter into his hand.",
    "file": "audio/s/jn-9-gaoxin-2026/6c89ccb9.mp3",
-   "ps": "“ plˈiz ɹˈid ðˈɪs , ” fˈɪliz sˈɛd , ænd pˌʊt ɐ lˈɛTəɹ ˈɪntu hɪz hˈænd ."
+   "ps": "“ plˈiz ɹˈid ðˈɪs , ” fˈɪlɪs sˈɛd , ænd pˌʊt ɐ lˈɛTəɹ ˈɪntu hɪz hˈænd ."
   },
   {
    "kind": "s",
@@ -4705,7 +4702,7 @@
    "key": "990d7fa8",
    "text": "The old gentleman sat down and read the letter.",
    "file": "audio/s/jn-9-gaoxin-2026/990d7fa8.mp3",
-   "ps": "ði ˈOld ʤˈɛntəlmən sˈæt dˌWn ænd ɹˈid ðə lˈɛTəɹ ."
+   "ps": "ði ˈOld ʤˈɛntəlmən sˈæt dˌWn ænd ɹˈɛd ðə lˈɛTəɹ ."
   },
   {
    "kind": "s",
@@ -4795,7 +4792,7 @@
    "key": "461b030b",
    "text": "The letter was signed by Peter, Roberta and Phyllis.",
    "file": "audio/s/jn-9-gaoxin-2026/461b030b.mp3",
-   "ps": "ðə lˈɛTəɹ wʌz sˈInd bI pˈiTəɹ , ɹʌbˈɜɹTə ænd fˈɪliz ."
+   "ps": "ðə lˈɛTəɹ wʌz sˈInd bI pˈiTəɹ , ɹʌbˈɜɹTə ænd fˈɪlɪs ."
   },
   {
    "kind": "s",
@@ -4858,7 +4855,7 @@
    "key": "5a1b7e84",
    "text": "Dear Peter, Roberta and Phyllis.",
    "file": "audio/s/jn-9-gaoxin-2026/5a1b7e84.mp3",
-   "ps": "dˈɪɹ pˈiTəɹ , ɹʌbˈɜɹTə ænd fˈɪliz ."
+   "ps": "dˈɪɹ pˈiTəɹ , ɹʌbˈɜɹTə ænd fˈɪlɪs ."
   },
   {
    "kind": "s",
@@ -5603,9 +5600,9 @@
    "sec": "sec-dialogue",
    "en": "Lin Tao: Let's meet at the library gate at 4:30 p.m. Don't be late!",
    "key": "9aab4139",
-   "text": "Lin Tao: Let's meet at the library gate at four thirty p.m. Don't be late!",
+   "text": "Lin Tao: Let's meet at the library gate at four thirty p.m. . Don't be late!",
    "file": "audio/s/jn-9-gaoxin-2026/9aab4139.mp3",
-   "ps": "lˈin tˈW : lˈɛts mˈit æt ðə lˈIbɹˌɛɹi ɡˈAt æt fˈɔɹ θˈɜɹTi pˌiˈɛm dˈOnt bi lˈAt !"
+   "ps": "lˈin tˈW : lˈɛts mˈit æt ðə lˈIbɹˌɛɹi ɡˈAt æt fˈɔɹ θˈɜɹTi pˌiˈɛm . dˈOnt bi lˈAt !"
   },
   {
    "kind": "s",
@@ -5614,7 +5611,7 @@
    "key": "585d3e98",
    "text": "Cloze · Dion's Stage Scenery.",
    "file": "audio/s/jn-9-gaoxin-2026/585d3e98.mp3",
-   "ps": "klˈOz  dɪˈɑnz stˈAʤ sˈinəɹi ."
+   "ps": "klˈOz  dˈiˌɑnz stˈAʤ sˈinəɹi ."
   },
   {
    "kind": "s",
@@ -5677,7 +5674,7 @@
    "key": "bb34d542",
    "text": "After I got home that day, Mom asked softly, \"You look a little unhappy, Dion.",
    "file": "audio/s/jn-9-gaoxin-2026/bb34d542.mp3",
-   "ps": "ˈæftəɹ ˌI ɡɑt hˈOm ðˈæt dˈA , mˈɑm ˈæskt sˈɔftli , “ jˌu lˈʊk ɐ lˈɪTᵊl ˌʌnhˈæpi , dɪˈɑn ."
+   "ps": "ˈæftəɹ ˌI ɡɑt hˈOm ðˈæt dˈA , mˈɑm ˈæskt sˈɔftli , “ jˌu lˈʊk ɐ lˈɪTᵊl ˌʌnhˈæpi , dˈiˌɑn ."
   },
   {
    "kind": "s",
@@ -5803,7 +5800,7 @@
    "key": "20d006c0",
    "text": "\"What a wonderful idea, Dion,\" she replied.",
    "file": "audio/s/jn-9-gaoxin-2026/20d006c0.mp3",
-   "ps": "“ wˌʌt ɐ wˈʌndəɹfᵊl Idˈiə , dɪˈɑn , ” ʃi ɹᵻplˈId ."
+   "ps": "“ wˌʌt ɐ wˈʌndəɹfᵊl Idˈiə , dˈiˌɑn , ” ʃi ɹᵻplˈId ."
   },
   {
    "kind": "s",
@@ -5848,7 +5845,7 @@
    "key": "def07ae3",
    "text": "As I walked away backstage, Ms. Lopez came up to me and said, \"On stage, Dion!\"",
    "file": "audio/s/jn-9-gaoxin-2026/def07ae3.mp3",
-   "ps": "ˌæz ˌI wˈɔkt əwˈA bˌækstˈAʤ , mˈɪz lˈOpɛz kˈAm ˌʌp tə mˌi ænd sˈɛd , “ ˌɔn stˈAʤ , dɪˈɑn ! ”"
+   "ps": "ˌæz ˌI wˈɔkt əwˈA bˌækstˈAʤ , mˈɪz lˈOpɛz kˈAm ˌʌp tə mˌi ænd sˈɛd , “ ˌɔn stˈAʤ , dˈiˌɑn ! ”"
   },
   {
    "kind": "s",
@@ -6127,7 +6124,7 @@
    "key": "4ef0d0c2",
    "text": "Second, I read English aloud every morning.",
    "file": "audio/s/jn-9-gaoxin-2026/4ef0d0c2.mp3",
-   "ps": "sˈɛkənd , ˌI ɹˈɛd ˈɪŋɡlɪʃ əlˈWd ˈɛvəɹi mˈɔɹnɪŋ ."
+   "ps": "sˈɛkənd , ˌI ɹˈid ˈɪŋɡlɪʃ əlˈWd ˈɛvəɹi mˈɔɹnɪŋ ."
   },
   {
    "kind": "s",
