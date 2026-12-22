@@ -1,0 +1,21 @@
+jn-9-mokao-sit-2026: 250 clips, 234 pass at once
+  seed 1: 16 tried, 0 now pass
+  seed 2: 16 tried, 0 now pass
+  seed 3: 16 tried, 0 now pass
+LISTEN jn-9-mokao-sit-2026: clips 250 first 234 other seed 3 left 16
+LEFT s 5bef824c | You passed the exam. | You pass the exam. / you pass the exam. | 0.077 []
+LEFT s bae30c7b | How long does it take from Qianfo Mountain to Shandong Museum? | How long does it take from Chen Fa Mountain to Shandong Museum? / How long does it take from Qianfa Mountain to Shandong Museum? | 0.023 []
+LEFT s 82b7844c | How long does it take to get from Qianfo Mountain to Shandong Museum? | How long does it take to get from Chen Fa Mountain to Shandong Museum? / How long does it take to get from Qianfa Mountain to Shandong Museum? | 0.021 []
+LEFT s cb352c48 | How long does it take to get to Shandong Museum from Qianfo Mountain? | How long does it take to get to Shandong Museum from Chen Fa Mountain? / How long does it take to get to Shandong Museum from Qianfa Mountain? | 0.021 []
+LEFT s 27157c58 | Have you ever been to Quancheng Park? | Have you ever been to Quenchung Park? / Have you ever been to Chunchung Park? | 0.16 []
+LEFT s 966d4e40 | Have you been to Quancheng Park? | Have you been to Quenchung Park? / Have you been to Chunchung Park? | 0.19 []
+LEFT s b09b9ccd | Have you ever visited Quancheng Park? | Have you ever visited Quenchung Park? / Have you ever visited Chunchung Park? | 0.148 []
+LEFT s 98e747e5 | How high is Qianfo Mountain? | How high is Chin Pho Mountain? / How high is Chien Fa Mountain? | 0.235 []
+LEFT s 2aaed229 | How high is Qianfo Hill? | How high is Chinfah Hill? / How high is Qianfao Hill? | 0.067 []
+LEFT s 87920f68 | Who did you go to Xueye Lake with? | Who did you go to Schweil Lake with? / Who did you go to Schuyell Lake with? | 0.2 []
+LEFT s 725f10e3 | Who went to Xueye Lake with you? | who went to Shuaia Lake with you. / Who went to Schwaya Lake with you? | 0.211 []
+LEFT s f4211495 | With whom did you go to Xueye Lake? | With whom did you go to Shweil Lake? / With whom did you go to Schuyell Lake? | 0.19 []
+LEFT s d4705aa4 | Could you help me hang the photo on the wall? | Could you help me hang the phone on the wall? / Could you help me hang the phone on the wall? | 0.074 []
+LEFT s 79f7e196 | We will make zongzi. | We will make Zonza. / We will make Zunza. | 0.231 []
+LEFT s 4c9c5d25 | We'll make zongzi together. | We'll make Zonesa together. / We'll make zunze together. | 0.167 []
+LEFT s 2bb571d6 | Tom was walking the dog. | Tam was walking the dog. / Tam was walking the dog. | 0.062 []
