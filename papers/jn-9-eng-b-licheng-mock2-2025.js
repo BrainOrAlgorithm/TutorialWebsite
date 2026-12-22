@@ -7382,14 +7382,14 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "以“Hiking Along the Yellow River”为题向学校英语报投稿：写出徒步黄河的经过和感受，词数100左右",
       "passage": "你校上周组织了一次“徒步黄河”的活动。请根据以下要求，以“Hiking Along the Yellow River”为主题，写一篇短文向学校英语报投稿。\n内容包括：\n1. 徒步黄河的经过；\n2. 徒步黄河后的感受。\n要求：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we enjoyed the fresh air and beautiful scenery. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
+      "modelEssay": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we felt the cool wind and watched the yellow water rushing east. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
       "writingGuide": {
         "task": {
           "genre": "校英语报投稿 · 记叙文（活动记叙）：本质是“一次活动的经过 + 活动后的感受”",
           "audience": "校英语报的读者——全校师生。要让没参加的人读完知道这次徒步做了什么，也能感受到它的意义",
           "person": "第一人称：叙述集体活动用 we / our（我们一起徒步），写个人感受时用 I（I felt proud …）",
-          "tense": "活动发生在上周，经过和感受都用一般过去时（organized, set off, enjoyed, told, were, cheered, finished, was, made, felt, realized）；只有“保护黄河是我们的责任”是不变的事实，宾语从句用一般现在时 it is our duty",
-          "wordLimit": "词数 100 左右，按 90–110 词把握。题目给定的主题 Hiking Along the Yellow River 直接作标题，不计入词数；正文 100 词",
+          "tense": "活动发生在上周，经过和感受都用一般过去时（organized, set off, felt, watched, told, were, cheered, finished, was, made, felt, realized）；只有“保护黄河是我们的责任”是不变的事实，宾语从句用一般现在时 it is our duty",
+          "wordLimit": "词数 100 左右，按 90–110 词把握。题目给定的主题 Hiking Along the Yellow River 直接作标题，不计入词数；正文 104 词",
           "limit": [
             90,
             110
@@ -7406,7 +7406,7 @@ window.JINAN_PAPERS.push({
               "point": "要点 1：徒步黄河的经过（出发 → 途中所见所闻 → 坚持走完）",
               "quote": [
                 "Early in the morning, we set off from the school gate in high spirits.",
-                "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
+                "Walking along the river, we felt the cool wind and watched the yellow water rushing east.",
                 "On the way, our teacher told us stories about our Mother River.",
                 "Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together."
               ]
@@ -7423,7 +7423,7 @@ window.JINAN_PAPERS.push({
           "notes": [
             "题目说活动是“上周”组织的，开头就交代时间（Last Saturday），全文讲经过用一般过去时，不能写成一般现在时或一般将来时。",
             "要点只有两个，但“经过”不能一句带过：要有顺序、有细节——出发 → 途中 → 走完，用 Early in the morning / On the way / after walking ten kilometers 这些时间线索串起来。",
-            "“可以适当增加细节”：沿河的空气和风景、老师讲母亲河的故事、走了十公里、互相加油，都是围绕“徒步黄河”的合理细节，不要扯到与黄河无关的事情上。",
+            "“可以适当增加细节”：河边的风、向东奔流的河水、老师讲母亲河的故事、走了十公里、互相加油，都是围绕“徒步黄河”的合理细节，不要扯到与黄河无关的事情上。",
             "“感受”不要只写一句 I was very happy.，要分层：这次徒步怎么样（累但有意义）→ 对我们的影响（更强壮、更亲近）→ 对黄河的感情（自豪 + 保护的责任）。",
             "不得出现真实的人名、校名：用 our school / our teacher / we，不写具体学校和老师的名字。"
           ]
@@ -7435,8 +7435,8 @@ window.JINAN_PAPERS.push({
             "purpose": "新闻式开头，一句话点题，读者立刻知道要讲什么。"
           },
           {
-            "part": "第 2 段 · 经过（4 句，约 55 词）",
-            "content": "出发（Early in the morning … set off … in high spirits）→ 途中所见（Walking along the river, … fresh air and beautiful scenery）→ 途中所闻（stories about our Mother River）→ 困难与坚持（Although … tired …, we cheered each other on and finished the hike together）。",
+            "part": "第 2 段 · 经过（4 句，60 词）",
+            "content": "出发（Early in the morning … set off … in high spirits）→ 途中所见（Walking along the river, … the yellow water rushing east）→ 途中所闻（stories about our Mother River）→ 困难与坚持（Although … tired …, we cheered each other on and finished the hike together）。",
             "purpose": "完成要点 1；按时间顺序推进，四句各写一个环节，有景、有人、有困难、有坚持。"
           },
           {
@@ -7460,9 +7460,9 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第三步：写途中所见——用现在分词作状语",
-            "detail": "徒步的核心是“沿着河走”。用现在分词短语 Walking along the river 作状语，它的逻辑主语就是主句的 we（是我们在走），然后写看到、感受到的：the fresh air and beautiful scenery。scenery 是不可数名词，不能加 -s。",
-            "write": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
-            "why": "分词作状语让句子紧凑，是九年级作文的语言亮点；写景细节让“徒步黄河”有画面感。"
+            "detail": "徒步的核心是“沿着河走”。用现在分词短语 Walking along the river 作状语，它的逻辑主语就是主句的 we（是我们在走），然后写感觉到什么、看到什么：the cool wind（凉爽的风）和 the yellow water（黄色的河水）。watch 后面用 rushing，说明河水正在奔流。黄河的水是黄的，向东流，这两点一写，读者就知道是黄河，不是别的河。",
+            "write": "Walking along the river, we felt the cool wind and watched the yellow water rushing east.",
+            "why": "分词作状语让句子紧凑。只写 beautiful scenery（美丽的风景），放在哪条河上都行；写出“黄色的河水向东奔流”，才是黄河。"
           },
           {
             "title": "第四步：写途中所闻——加入“母亲河”的细节",
@@ -7488,7 +7488,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第七步：交卷前五项自查",
-            "detail": "① 要点：开头交代活动，经过四句（出发、所见、所闻、坚持），感受三句；② 时态：除了 it is our duty 这个事实，全部用一般过去时，注意不规则动词 set–set、tell–told、feel–felt、bring–brought；③ 词数：正文 100 词（标题不计入）；④ 没有真实人名、校名；⑤ 易错点：although 后不再用 but，scenery 不加 -s，tiring 和 tired 不混用。",
+            "detail": "① 要点：开头交代活动，经过四句（出发、所见、所闻、坚持），感受三句；② 时态：除了 it is our duty 这个事实，全部用一般过去时，注意不规则动词 set–set、tell–told、feel–felt、bring–brought；③ 词数：正文 104 词（标题不计入）；④ 没有真实人名、校名；⑤ 易错点：although 后不再用 but，watched 后面用 rushing，tiring 和 tired 不混用。",
             "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，自查把这几项逐一落实。"
           }
         ],
@@ -7499,7 +7499,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "aspect": "内容要点 · 完整切题",
-            "detail": "经过按时间顺序写了四个环节：出发（set off … in high spirits）、所见（fresh air and beautiful scenery）、所闻（stories about our Mother River）、坚持（cheered each other on and finished the hike together）；感受写了三层：tiring but meaningful、stronger and closer、proud of the Yellow River and our duty to protect it。每一句都围绕“徒步黄河”。"
+            "detail": "经过按时间顺序写了四个环节：出发（set off … in high spirits）、所见（the yellow water rushing east）、所闻（stories about our Mother River）、坚持（cheered each other on and finished the hike together）；感受写了三层：tiring but meaningful、stronger and closer、proud of the Yellow River and our duty to protect it。每一句都围绕“徒步黄河”。"
           },
           {
             "aspect": "语言 · 准确而丰富",
@@ -7515,7 +7515,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "aspect": "字数与规范",
-            "detail": "正文 100 词（标题不计入），符合“100 左右”；全文用 our school / our teacher 指代，没有出现真实人名、校名。"
+            "detail": "正文 104 词（标题不计入），符合“100 左右”；全文用 our school / our teacher 指代，没有出现真实人名、校名。"
           }
         ],
         "pitfalls": [
@@ -7530,14 +7530,14 @@ window.JINAN_PAPERS.push({
             "why": "although 和 but 不能在同一个句子里同时使用，二者只能留一个。"
           },
           {
-            "wrong": "Walking along the river, the scenery was very beautiful.",
-            "right": "Walking along the river, we enjoyed the beautiful scenery.",
-            "why": "现在分词作状语时，它的逻辑主语必须是主句的主语：是“我们”在走，不是“风景”在走。"
+            "wrong": "Walking along the river, the wind felt cool.",
+            "right": "Walking along the river, we felt the cool wind.",
+            "why": "现在分词作状语时，它的逻辑主语必须是主句的主语：是“我们”在走，不是“风”在走。"
           },
           {
-            "wrong": "We enjoyed the fresh air and beautiful sceneries.",
-            "right": "We enjoyed the fresh air and beautiful scenery.",
-            "why": "scenery 是不可数名词，不能加 -s；可数的“景色”用 view / views。"
+            "wrong": "We watched the yellow water rushed east.",
+            "right": "We watched the yellow water rushing east.",
+            "why": "watch sth. doing 是“看着……正在做某事”，后面用 rushing，不能用过去式 rushed。"
           },
           {
             "wrong": "The hike was very tired.",
@@ -7582,19 +7582,18 @@ window.JINAN_PAPERS.push({
             "inEssayZh": "兴高采烈地"
           },
           {
-            "w": "fresh air",
+            "w": "watch sth. doing",
             "pos": "phr.",
-            "zh": "清新的空气",
-            "inEssay": "enjoyed the fresh air",
-            "inEssayZh": "享受着清新的空气"
+            "zh": "看着……正在做某事",
+            "inEssay": "watched the yellow water rushing east",
+            "inEssayZh": "看着黄色的河水向东奔流"
           },
           {
-            "w": "scenery",
-            "pos": "n.",
-            "zh": "风景；景色",
-            "note": "不可数名词",
-            "inEssay": "beautiful scenery",
-            "inEssayZh": "美丽的风景"
+            "w": "rush",
+            "pos": "v.",
+            "zh": "奔流；冲",
+            "inEssay": "rushing east",
+            "inEssayZh": "向东奔流"
           },
           {
             "w": "on the way",
@@ -7685,8 +7684,8 @@ window.JINAN_PAPERS.push({
             "note": "写活动“出发”的万能句，时间、地点、心情一句写全。迁移：At eight o'clock, we set off for the museum in high spirits."
           },
           {
-            "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
-            "zh": "沿着河边走着，我们享受着清新的空气和美丽的风景。",
+            "en": "Walking along the river, we felt the cool wind and watched the yellow water rushing east.",
+            "zh": "走在河边，我们吹着凉爽的风，看着黄色的河水向东奔流。",
             "pattern": "现在分词短语（作状语）, 主句",
             "note": "分词的逻辑主语必须与主句主语一致。迁移：Climbing to the top of the mountain, we saw the whole city."
           },
@@ -7709,8 +7708,8 @@ window.JINAN_PAPERS.push({
             "note": "用 More importantly 递进，把感受升华到责任。迁移：More importantly, I realized it is our duty to save water."
           }
         ],
-        "officialNote": "原卷参考范文全文 125 词（标题外 120 词），超出“100 左右”的要求。本范文按“开头—经过—感受”三段写：经过按出发→途中所见所闻→坚持走完的顺序，感受分三层，正文 100 词。",
-        "wordCount": "正文 100 词（不含题目已给出的部分）"
+        "officialNote": "原卷参考范文全文 125 词（标题外 120 词），超出“100 左右”的要求。这篇范文是我们自己写的，按“开头、经过、感受”三段写，正文 104 词。",
+        "wordCount": "正文 104 词（不含标题）"
       },
       "translation": [
         {
@@ -7779,23 +7778,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
-          "zh": "沿着河边走着，我们享受着清新的空气和美丽的风景。",
+          "en": "Walking along the river, we felt the cool wind and watched the yellow water rushing east.",
+          "zh": "走在河边，我们吹着凉爽的风，看着黄色的河水向东奔流。",
           "words": [
             {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "享受；喜爱"
-            },
-            {
-              "w": "fresh",
+              "w": "cool",
               "pos": "adj.",
-              "zh": "清新的；新鲜的"
+              "zh": "凉爽的"
             },
             {
-              "w": "scenery",
+              "w": "wind",
               "pos": "n.",
-              "zh": "风景；景色（不可数）"
+              "zh": "风"
+            },
+            {
+              "w": "watch sb. / sth. doing",
+              "pos": "phr.",
+              "zh": "看着……正在做某事"
+            },
+            {
+              "w": "rush",
+              "pos": "v.",
+              "zh": "奔流；冲"
+            },
+            {
+              "w": "east",
+              "pos": "adv.",
+              "zh": "向东"
             }
           ],
           "grammar": [
@@ -7803,6 +7812,11 @@ window.JINAN_PAPERS.push({
               "g": "现在分词·作伴随状语",
               "part": "Walking along the river",
               "note": "现在分词短语放在句首作伴随状语，逻辑主语是 we，与主语是主动关系。作文中用这种结构能把两个动作合成一句。"
+            },
+            {
+              "g": "感官动词·watch sth. doing",
+              "part": "watched the yellow water rushing east",
+              "note": "watch 后面用 rushing，表示看着河水正在奔流。felt 和 watched 是两个并列的谓语，都用过去式。"
             }
           ]
         },
@@ -7986,7 +8000,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "你校上周组织了一次“徒步黄河”的活动。请根据以下要求，以“Hiking Along the Yellow River”为主题，写一篇短文向学校英语报投稿。\n内容包括：\n1. 徒步黄河的经过；\n2. 徒步黄河后的感受。\n要求：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we enjoyed the fresh air and beautiful scenery. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
+          "answer": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we felt the cool wind and watched the yellow water rushing east. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
           "score": 25
         }
       ],
@@ -7997,15 +8011,15 @@ window.JINAN_PAPERS.push({
           "结构（三段式）：开头一句交代活动（Last Saturday, our school organized a hiking activity along the Yellow River.）→ 经过四句（出发 → 沿河所见 → 老师讲母亲河的故事 → 累了互相加油、一起走完）→ 感受三句（累但有意义 → 更强壮、更亲近 → 为黄河自豪、保护它是我们的责任）。",
           "经过要有时间线索：Early in the morning / On the way / after walking ten kilometers；感受要分层：评价 → 收获 → 升华。",
           "高分句型：Walking along the river, we …（现在分词作状语）；Although we were tired …, we …（让步状语从句，不再用 but）；It made us stronger and brought us closer.；More importantly, I … realized it is our duty to protect it.",
-          "易错点：scenery 不可数；tiring（令人累的）修饰事物，tired（感到累的）修饰人；set、tell、feel、bring 的过去式 set、told、felt、brought。"
+          "易错点：tiring（令人累的）修饰事物，tired（感到累的）修饰人；set、tell、feel、bring 的过去式 set、told、felt、brought。"
         ],
         "vocabulary": [
           "hike 徒步旅行",
           "organize 组织",
           "set off 出发",
           "in high spirits 兴高采烈",
-          "fresh air 清新的空气",
-          "scenery 风景",
+          "watch sth. doing 看着……正在做某事",
+          "rush 奔流",
           "on the way 一路上",
           "Mother River 母亲河",
           "although 虽然",

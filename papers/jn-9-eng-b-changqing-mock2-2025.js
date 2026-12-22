@@ -5522,17 +5522,17 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头已给出，不计入词数）",
       "passage": "勤俭节约是中华民族的传统美德。为建设节约型校园，学校开展以“勤俭节约从我做起”为主题的征文活动。请你针对校园里存在的浪费现象，用英语写一封倡议书，在学校英文报上投稿。\n内容包括：校园内 2–3 种浪费现象，浪费的危害，节约行为的重要性，倡议的具体做法。\n参考词汇：thrifty 节俭的   virtue 美德\n注意：1. 词数 100 词左右，开头已给出，不计入词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear fellow students,\n    Have you noticed that waste happens every minute in our school? __________________________________________________",
-      "modelEssay": "Dear fellow students,\n    Have you noticed that waste happens every minute in our school? Lights are often left on in empty classrooms, and taps keep running after use. Even worse, much food is thrown away in the dining hall, and paper is used on only one side.\n    Such waste not only uses up limited resources, but also harms our environment. Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature and building a greener campus.\n    Therefore, I call on everyone to take action now. First, remember to turn off lights and taps before leaving. Second, take only what we can eat so no food is wasted. Besides, write on both sides of paper. Let's start with small things and build a thrifty campus together!",
+      "modelEssay": "Dear fellow students,\n    Have you noticed that waste happens every minute in our school? Lights are often left on in empty classrooms, and taps keep running after use. Even worse, much food is thrown away in the dining hall, and paper is used on only one side.\n    Such waste not only uses up limited resources, but also harms our environment. Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature.\n    Therefore, I call on everyone to take action. First, remember to turn off lights and taps before leaving. Second, take only what you can eat so that no food is wasted. Besides, write on both sides of the paper. Let's start small and build a thrifty campus together!",
       "writingGuide": {
         "task": {
           "genre": "应用文 · 英文倡议书（投稿学校英文报，主题“勤俭节约从我做起”）：结构为“浪费现象 → 危害与节约重要性 → 具体倡议做法 + 号召”的三段式",
           "audience": "全校同学（Dear fellow students），语气既真诚恳切又有号召力",
           "person": "第一人称 I 发出倡议（I call on everyone ...），叙述行动与呼吁时用 we / our / Let's，拉近与同学的距离",
           "tense": "全文使用一般现在时，描述校园中普遍存在的浪费现象、阐述道理并提出日常倡议；祈使句用于发出具体行动号召",
-          "wordLimit": "词数 100 词左右，已给开头“Dear fellow students, Have you noticed that waste happens every minute in our school?”不计入词数；正文按 100–120 词把握最稳妥",
+          "wordLimit": "词数 100 词左右，已给开头“Dear fellow students, Have you noticed that waste happens every minute in our school?”不计入词数；正文按 90 到 110 词写最稳妥",
           "limit": [
-            95,
-            125
+            90,
+            110
           ],
           "given": [
             "Dear fellow students,",
@@ -5548,12 +5548,12 @@ window.JINAN_PAPERS.push({
               "quote": "Such waste not only uses up limited resources, but also harms our environment."
             },
             {
-              "point": "要点 3 · 节约行为的重要性（传统美德 + 保护自然、建设绿色校园）",
-              "quote": "Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature and building a greener campus."
+              "point": "要点 3 · 节约行为的重要性（传统美德 + 保护自然）",
+              "quote": "Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature."
             },
             {
               "point": "要点 4 · 倡议的具体做法（关灯关水、光盘行动、双面用纸）与号召",
-              "quote": "First, remember to turn off lights and taps before leaving. Second, take only what we can eat so no food is wasted. Besides, write on both sides of paper. Let's start with small things and build a thrifty campus together!"
+              "quote": "First, remember to turn off lights and taps before leaving. Second, take only what you can eat so that no food is wasted. Besides, write on both sides of the paper. Let's start small and build a thrifty campus together!"
             }
           ],
           "notes": [
@@ -5570,12 +5570,12 @@ window.JINAN_PAPERS.push({
             "purpose": "紧扣开头问句自然展开，完整覆盖“校园内 2–3 种浪费现象”，为后文做法埋下对应伏笔。"
           },
           {
-            "part": "第 2 段 · 浪费危害 + 节约的重要性（3 句，34 词）",
-            "content": "not only ... but also 写出浪费的危害 → 用参考词 thrifty 和 virtue 点明勤俭是中华传统美德 → 说明节约对护自然、建绿色校园的关键作用。",
+            "part": "第 2 段 · 浪费危害 + 节约的重要性（3 句，29 词）",
+            "content": "not only ... but also 写出浪费的危害 → 用参考词 thrifty 和 virtue 点明勤俭是中华传统美德 → 说明节约对保护自然的关键作用。",
             "purpose": "一气呵成完成“危害”与“重要性”两大要点，立意升华。"
           },
           {
-            "part": "第 3 段 · 发出倡议 + 三条具体做法 + 结尾号召（5 句，49 词）",
+            "part": "第 3 段 · 发出倡议 + 三条具体做法 + 结尾号召（5 句，48 词）",
             "content": "Therefore 发出倡议 → First 关灯关水 → Second 按需取餐 → Besides 双面用纸 → Let's 号召共创节约型校园。",
             "purpose": "条理清晰、措施落地，且与第 1 段三大现象严密闭环。"
           }
@@ -5592,29 +5592,29 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第二步：用 not only ... but also 点明浪费危害，并自然融入参考词汇",
-            "detail": "第二段先承接 Such waste（这样的浪费），用 not only uses up limited resources, but also harms our environment 一句写清“耗尽有限资源 + 破坏环境”双重危害。接着立刻用上题目参考词 thrifty 和 virtue：Being thrifty is a traditional Chinese virtue.（动名词短语作主语），再用 Saving resources plays a key role in protecting nature and building a greener campus. 说明节约的现实意义。",
+            "detail": "第二段先承接 Such waste（这样的浪费），用 not only uses up limited resources, but also harms our environment 一句写清“耗尽有限资源 + 破坏环境”双重危害。接着立刻用上题目参考词 thrifty 和 virtue：Being thrifty is a traditional Chinese virtue.（动名词短语作主语），再用 Saving resources plays a key role in protecting nature. 说明节约的现实意义。",
             "write": [
               "Such waste not only uses up limited resources, but also harms our environment.",
               "Being thrifty is a traditional Chinese virtue.",
-              "Saving resources plays a key role in protecting nature and building a greener campus."
+              "Saving resources plays a key role in protecting nature."
             ],
-            "why": "参考词用得恰到好处；动名词主语 + not only ... but also + play a key role in 尽显一档文采。"
+            "why": "两个参考词都自然地用上了；句子也有变化：有 not only ... but also ...，有动名词作主语，还有 play a key role in。"
           },
           {
             "title": "第三步：Therefore 转入倡议，三条具体措施一一回扣前文",
-            "detail": "用 Therefore, I call on everyone to take action now. 亮明倡议书身份。三条具体做法用 First / Second / Besides 分层，并一一对应第 1 段的现象：① 离开前关灯关水（turn off lights and taps before leaving）；② 只拿吃得完的食物，避免浪费（take only what we can eat so no food is wasted，含 what 宾语从句与被动）；③ 双面用纸（write on both sides of paper）。",
+            "detail": "用 Therefore, I call on everyone to take action. 亮明倡议书身份。三条具体做法用 First / Second / Besides 分层，并一一对应第 1 段的现象：① 离开前关灯关水（turn off lights and taps before leaving）；② 只拿吃得完的食物，避免浪费（take only what you can eat so that no food is wasted，what 引导的从句作 take 的宾语，so that 说明目的）；③ 双面用纸（write on both sides of the paper）。",
             "write": [
-              "Therefore, I call on everyone to take action now.",
+              "Therefore, I call on everyone to take action.",
               "First, remember to turn off lights and taps before leaving.",
-              "Second, take only what we can eat so no food is wasted.",
-              "Besides, write on both sides of paper."
+              "Second, take only what you can eat so that no food is wasted.",
+              "Besides, write on both sides of the paper."
             ],
             "why": "举措具体可行，与前文“电、水、粮、纸”四处现象逐一对应，结构严丝合缝。"
           },
           {
             "title": "第四步：一句有力号召收尾，点题“节约型校园”",
-            "detail": "倡议书结尾必须有振奋人心的号召句：Let's start with small things and build a thrifty campus together!（让我们从小事做起，共同建设节约型校园！）再次呼应主题“勤俭节约从我做起”和“建设节约型校园”。",
-            "write": "Let's start with small things and build a thrifty campus together!",
+            "detail": "倡议书结尾必须有振奋人心的号召句：Let's start small and build a thrifty campus together!（让我们从小事做起，共同建设节约型校园！）再次呼应主题“勤俭节约从我做起”和“建设节约型校园”。",
+            "write": "Let's start small and build a thrifty campus together!",
             "why": "首尾呼应，符合倡议书文体特征，令人印象深刻。"
           }
         ],
@@ -5624,16 +5624,16 @@ window.JINAN_PAPERS.push({
             "detail": "① 卷面书写潦草不工整、以致影响交际，酌情扣 1–2 分；拼写错误每个扣 1 分，同样错误不重复计算。② 第一档（21–25 分）：内容符合所给提示，能运用丰富的词汇、短语、句式正确表达个人观点；语句流畅，书写工整，语法错误较少（1–2 处），字数符合要求。③ 第二档（16–20 分）：内容基本符合提示，能运用较丰富的词汇、短语、句式；语句较流畅，语法错误 3–4 处，字数基本符合要求。④ 第三档（11–15 分）：内容基本符合提示，词汇句式较简单，语句尚通顺，有 5–6 处语法错误。⑤ 第四档（6–10 分）：内容部分符合提示，表达不够清楚，语法错误较多，字数不足。⑥ 第五档（0–5 分）：仅写出个别与主题相关的词句或抄写无关内容。"
           },
           {
-            "aspect": "内容要点 · 全面闭环（一档满分基准）",
-            "detail": "完整覆盖全部 4 项要求：① 3 种以上校园浪费（长明灯、长流水、食堂剩饭、单面用纸）；② 浪费危害（耗尽有限资源、破坏环境）；③ 节约重要性（中华传统美德、保护自然、建绿色校园）；④ 3 条针对性倡议做法 + 结尾号召，且精准用上参考词 thrifty 和 virtue。"
+            "aspect": "内容要点 · 一条不少",
+            "detail": "完整覆盖全部 4 项要求：① 3 种以上校园浪费（长明灯、长流水、食堂剩饭、单面用纸）；② 浪费危害（耗尽有限资源、破坏环境）；③ 节约重要性（中华传统美德、保护自然）；④ 3 条针对性倡议做法 + 结尾号召，且精准用上参考词 thrifty 和 virtue。"
           },
           {
             "aspect": "语言与句式 · 丰富准确",
-            "detail": "全文零语法、拼写错误。亮点表达密集：被动语态（are left on / is thrown away / is used / is wasted）、动名词作主语（Being thrifty / Saving resources）、not only ... but also、play a key role in、call on sb. to do、what 引导宾语从句（what we can eat）、before + doing（before leaving）。"
+            "detail": "全文零语法、拼写错误。亮点表达密集：被动语态（are left on / is thrown away / is used / is wasted）、动名词作主语（Being thrifty / Saving resources）、not only ... but also、play a key role in、call on sb. to do、what 引导宾语从句（what you can eat）、before + doing（before leaving）。"
           },
           {
             "aspect": "字数与格式",
-            "detail": "不含已给开头共 116 词，恰处“100 词左右”的黄金高分区间；格式为标准英文倡议书，未出现真实人名、校名。"
+            "detail": "不含题目给出的开头，正文 110 词，符合“100 词左右”；格式是标准的英文倡议书，没有出现真实人名、校名。"
           }
         ],
         "pitfalls": [
@@ -5719,8 +5719,8 @@ window.JINAN_PAPERS.push({
             "w": "call on sb. to do",
             "pos": "phr.",
             "zh": "号召某人做某事",
-            "inEssay": "I call on everyone to take action now",
-            "inEssayZh": "我号召大家立刻行动起来"
+            "inEssay": "I call on everyone to take action",
+            "inEssayZh": "我号召大家行动起来"
           },
           {
             "w": "turn off",
@@ -5741,23 +5741,23 @@ window.JINAN_PAPERS.push({
             "en": "Being thrifty is a traditional Chinese virtue.",
             "zh": "勤俭节约是中华民族的传统美德。",
             "pattern": "Doing sth. is a traditional Chinese virtue.",
-            "note": "一举融合题目全部两个参考词 thrifty 和 virtue，简洁高级。"
+            "note": "一句话用上题目给的两个参考词 thrifty 和 virtue，简洁又准确。"
           },
           {
-            "en": "Saving resources plays a key role in protecting nature and building a greener campus.",
-            "zh": "节约资源在保护自然和建设更绿色的校园方面起着关键作用。",
-            "pattern": "Doing sth. plays a key role in doing A and doing B.",
-            "note": "动名词作主语 + play a key role in doing，是说明“重要性”的万能高分句型。"
+            "en": "Saving resources plays a key role in protecting nature.",
+            "zh": "节约资源对保护自然起着关键作用。",
+            "pattern": "Doing sth. plays a key role in doing sth.",
+            "note": "动名词作主语 + play a key role in doing，说明“为什么重要”时很好用。换一个说法：Reading plays a key role in learning English.（阅读对学英语起着关键作用。）"
           },
           {
-            "en": "Second, take only what we can eat so no food is wasted.",
-            "zh": "其次，只拿我们吃得完的食物，这样就不会浪费任何食物。",
-            "pattern": "take only what we can eat so ...",
+            "en": "Second, take only what you can eat so that no food is wasted.",
+            "zh": "其次，只拿你吃得完的食物，这样就不会有食物被浪费。",
+            "pattern": "take only what you can eat so that ...",
             "note": "what 引导宾语从句作 take 的宾语，简洁写出“光盘行动”核心做法。"
           }
         ],
-        "officialNote": "原卷参考答案写作部分标注为“略”，并附完整 25 分五档官方评分细则。本范文严格对照第一档（21–25 分）标准撰写，不含已给开头共 116 词，全面涵盖浪费现象、危害、重要性、具体做法四大要点，并自然运用全部两个参考词汇（thrifty、virtue）。",
-        "wordCount": "正文 116 词（不含已给开头）"
+        "officialNote": "这篇范文是我们自己写的，原卷答案里没有范文（只写了“略”）。浪费现象、危害、重要性、具体做法四个要点都写到了，两个参考词 thrifty 和 virtue 都用上了，正文 110 词。",
+        "wordCount": "正文 110 词（不含题目已给出的开头）"
       },
       "translation": [
         {
@@ -5859,8 +5859,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Saving resources plays a key role in protecting nature and building a greener campus.",
-          "zh": "节约资源在保护自然和建设更绿色的校园方面起着关键作用。",
+          "en": "Saving resources plays a key role in protecting nature.",
+          "zh": "节约资源对保护自然起着关键作用。",
           "words": [
             {
               "w": "play a key role in",
@@ -5878,8 +5878,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Therefore, I call on everyone to take action now.",
-          "zh": "因此，我号召大家现在就行动起来。",
+          "en": "Therefore, I call on everyone to take action.",
+          "zh": "因此，我号召大家行动起来。",
           "words": [
             {
               "w": "call on sb. to do",
@@ -5907,13 +5907,24 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Second, take only what we can eat so no food is wasted.",
-          "zh": "其次，只拿我们吃得完的食物，这样就不会浪费任何食物。",
-          "words": []
+          "en": "Second, take only what you can eat so that no food is wasted.",
+          "zh": "其次，只拿你吃得完的食物，这样就不会有食物被浪费。",
+          "words": [
+            {
+              "w": "so that",
+              "pos": "phr.",
+              "zh": "以便；这样就"
+            },
+            {
+              "w": "waste",
+              "pos": "v.",
+              "zh": "浪费"
+            }
+          ]
         },
         {
           "para": 3,
-          "en": "Besides, write on both sides of paper.",
+          "en": "Besides, write on both sides of the paper.",
           "zh": "此外，在纸的正反两面都写字。",
           "words": [
             {
@@ -5924,19 +5935,19 @@ window.JINAN_PAPERS.push({
             {
               "w": "both sides",
               "pos": "phr.",
-              "zh": "两面；双方"
+              "zh": "两面"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Let's start with small things and build a thrifty campus together!",
+          "en": "Let's start small and build a thrifty campus together!",
           "zh": "让我们从小事做起，共同建设节约型校园！",
           "words": [
             {
-              "w": "start with",
+              "w": "start small",
               "pos": "phr.",
-              "zh": "从……开始"
+              "zh": "从小事做起"
             },
             {
               "w": "campus",
@@ -5950,7 +5961,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "勤俭节约是中华民族的传统美德。为建设节约型校园，学校开展以“勤俭节约从我做起”为主题的征文活动。请你针对校园里存在的浪费现象，用英语写一封倡议书，在学校英文报上投稿。\n内容包括：校园内 2–3 种浪费现象，浪费的危害，节约行为的重要性，倡议的具体做法。\n参考词汇：thrifty 节俭的   virtue 美德\n注意：1. 词数 100 词左右，开头已给出，不计入词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear fellow students,\n    Have you noticed that waste happens every minute in our school? __________________________________________________",
-          "answer": "Dear fellow students,\n    Have you noticed that waste happens every minute in our school? Lights are often left on in empty classrooms, and taps keep running after use. Even worse, much food is thrown away in the dining hall, and paper is used on only one side.\n    Such waste not only uses up limited resources, but also harms our environment. Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature and building a greener campus.\n    Therefore, I call on everyone to take action now. First, remember to turn off lights and taps before leaving. Second, take only what we can eat so no food is wasted. Besides, write on both sides of paper. Let's start with small things and build a thrifty campus together!",
+          "answer": "Dear fellow students,\n    Have you noticed that waste happens every minute in our school? Lights are often left on in empty classrooms, and taps keep running after use. Even worse, much food is thrown away in the dining hall, and paper is used on only one side.\n    Such waste not only uses up limited resources, but also harms our environment. Being thrifty is a traditional Chinese virtue. Saving resources plays a key role in protecting nature.\n    Therefore, I call on everyone to take action. First, remember to turn off lights and taps before leaving. Second, take only what you can eat so that no food is wasted. Besides, write on both sides of the paper. Let's start small and build a thrifty campus together!",
           "score": 25
         }
       ],
@@ -5958,7 +5969,7 @@ window.JINAN_PAPERS.push({
         "title": "书面表达《勤俭节约从我做起倡议书》满分攻略",
         "corePoints": [
           "审题四要素：① 现象（2–3 种校园浪费：水电、食物、纸张）；② 危害（耗尽资源、污染环境）；③ 重要性（勤俭是传统美德 thrifty / virtue，利于护自然建绿色校园）；④ 具体做法（关灯关水、按需取餐、双面用纸 + 倡议号召）。",
-          "字数控制：开头“Dear fellow students, Have you noticed that waste happens every minute in our school?”不计入词数，正文写 100–120 词最佳（范文正文 116 词）。",
+          "字数控制：开头“Dear fellow students, Have you noticed that waste happens every minute in our school?”不计入词数，正文按 90 到 110 词写（范文正文 110 词）。",
           "高分亮点：自然融入参考词汇 thrifty 与 virtue；第 3 段做法与第 1 段现象一一呼应形成闭环；综合运用被动语态、动名词作主语、not only ... but also 与 what 从句。"
         ],
         "vocabulary": [

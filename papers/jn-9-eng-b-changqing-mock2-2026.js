@@ -5129,17 +5129,17 @@ window.JINAN_PAPERS.push({
       "visualId": "eng9b_cq_ym2_26_q81_mindmap",
       "score": 25,
       "passage": "81. 假定你是李华，你的英国笔友 Mark 了解到，为保障学生身心健康，国家实施“双减”政策 (the \"Double Reduction\" Policy)。因此，学校将 10 分钟课间延长至 15 分钟，并增设 30 分钟大课间。Mark 对此很感兴趣，请给他写封信介绍一下这种变化。\n\n要点提示（见配图思维导图）：\n**Life during breaks** → **Changes** / **Activities** / **Feelings**\n\n注意：\n1. 词数 100 词左右，开头已给出，不计入总词数；\n2. 可以适当增添细节，以使行文连贯；\n3. 文中不得提及考生所在学校及自己的姓名。\n\nDear Mark,\nI'm glad to hear from you and I'd love to tell you about my life during breaks. _____________________________________________________________\n\nYours,\nLi Hua",
-      "modelEssay": "Dear Mark,\n\nI'm glad to hear from you and I'd love to tell you about my life during breaks.\n\nThanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.\n\nWith more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day. During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes. During the long break, we run together on the playground, jump rope, or play basketball.\n\nPersonally, these longer breaks bring me great joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Mark,\n\nI'm glad to hear from you and I'd love to tell you about my life during breaks.\n\nThanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.\n\nWith more free time, we enjoy colorful outdoor activities instead of sitting at our desks. During short breaks, I chat with classmates, stretch my body, or look at trees to rest my eyes. During the long break, we run on the playground, jump rope, or play basketball.\n\nPersonally, these longer breaks bring me joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.\n\nYours,\nLi Hua",
       "writingGuide": {
         "task": {
           "genre": "应用文 · 英文私人书信（向英国笔友介绍“双减”背景下的课间时间改革与课间生活）",
           "audience": "对中国校园新变化充满好奇的英国笔友 Mark；语气亲切自然、分享感强",
           "person": "以第一人称 I / we 为主，自然融入个人与同学的真实校园体验",
           "tense": "介绍已经实施的改革变化用【现在完成时】（has changed / have been extended / has been added）；描写日常课间活动与感受用【一般现在时】（enjoy / chat / run / bring / help）",
-          "wordLimit": "词数 100 词左右（已给开头与结尾不计入总词数），正文续写控制在 100–120 词最佳",
+          "wordLimit": "词数 100 词左右（已给开头与结尾不计入总词数），正文按 90 到 110 词写最稳妥",
           "limit": [
-            95,
-            125
+            90,
+            110
           ],
           "given": [
             "Dear Mark,",
@@ -5154,15 +5154,15 @@ window.JINAN_PAPERS.push({
             },
             {
               "point": "要点 2 · Activities（课间活动）：分层写小课间（聊天、伸展、远眺护眼）与大课间（跑步、跳绳、打篮球）",
-              "quote": "During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes. During the long break, we run together on the playground, jump rope, or play basketball."
+              "quote": "During short breaks, I chat with classmates, stretch my body, or look at trees to rest my eyes. During the long break, we run on the playground, jump rope, or play basketball."
             },
             {
               "point": "要点 3 · Feelings（个人感受）：快乐活力 + 身心健康、增进友谊、课堂更专注",
-              "quote": "Personally, these longer breaks bring me great joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class."
+              "quote": "Personally, these longer breaks bring me joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class."
             }
           ],
           "notes": [
-            "严格对应思维导图三大分支：Changes → Activities → Feelings，三段式一目了然，阅卷老师扫一眼即可给满要点分。",
+            "严格对应思维导图三大分支：Changes → Activities → Feelings，三段式一目了然，阅卷老师一眼就能看清三个要点。",
             "务必准确写出题干给出的两个具体数字变化：10 分钟 → 15 分钟（from 10 to 15 minutes），以及 30 分钟大课间（a 30-minute long break）。",
             "文中不得出现真实校名与真实姓名，落款使用题目指定的 Li Hua。"
           ]
@@ -5174,47 +5174,52 @@ window.JINAN_PAPERS.push({
             "purpose": "紧扣思维导图第一分支 Changes，数据准确、句式高级。"
           },
           {
-            "part": "第 2 段 · Activities（多彩活动，51 词）",
+            "part": "第 2 段 · Activities（多彩活动，47 词）",
             "content": "总起对比“告别整天枯坐书桌” → 分写 short breaks（聊天、伸展、看绿树护眼）与 long break（操场跑步、跳绳、打球）。",
             "purpose": "紧扣第二分支 Activities，小课间与大课间层次分明，画面生动具体。"
           },
           {
-            "part": "第 3 段 · Feelings（真切感受，31 词）",
+            "part": "第 3 段 · Feelings（真切感受，30 词）",
             "content": "用 Personally 引出快乐与活力，并用 Not only ... but also ... 倒装句从“健康、友谊、学习专注度”三维度升华。",
-            "purpose": "紧扣第三分支 Feelings，呼应题干“保障学生身心健康”，完美收束全文。"
+            "purpose": "紧扣第三分支 Feelings，呼应题干“保障学生身心健康”，收住全文。"
           }
         ],
         "steps": [
           {
             "title": "第 1 步：紧扣政策与数字，写清 Changes",
-            "detail": "用 Thanks to the \"Double Reduction\" Policy 自然引入背景。介绍课间延长与增设时，使用现在完成时被动语态 have been extended from 10 to 15 minutes 和 a 30-minute long break has been added，语法地道且档次瞬间拉高。",
+            "detail": "用 Thanks to the \"Double Reduction\" Policy 自然引入背景。介绍课间延长与增设时，使用现在完成时被动语态 have been extended from 10 to 15 minutes 和 a 30-minute long break has been added，语法准确，也说明这些变化已经实现了。",
             "write": "Thanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.",
             "why": "两个核心时间变化完整无遗漏，复合形容词 30-minute（连字符 + 单数）精准规范。"
           },
           {
             "title": "第 2 步：小课间 + 大课间双线展开 Activities",
-            "detail": "先用 instead of sitting at our desks all day 形成今昔对比，再分别写 During short breaks（聊天、伸展、看绿树护眼）和 During the long break（跑步、跳绳、打篮球），动静结合、贴近真实校园生活。",
+            "detail": "先用 instead of sitting at our desks 形成今昔对比，再分别写 During short breaks（聊天、伸展、看绿树护眼）和 During the long break（跑步、跳绳、打篮球），动静结合、贴近真实校园生活。",
             "write": [
-              "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
-              "During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes.",
-              "During the long break, we run together on the playground, jump rope, or play basketball."
+              "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks.",
+              "During short breaks, I chat with classmates, stretch my body, or look at trees to rest my eyes.",
+              "During the long break, we run on the playground, jump rope, or play basketball."
             ],
             "why": "分场景描写让内容充实且逻辑清晰，避免活动词汇堆砌。"
           },
           {
             "title": "第 3 步：亮点倒装句收束 Feelings",
-            "detail": "用 Personally 引出个人感受（joy and energy），结尾祭出中考一档杀手锏——Not only 置于句首的部分倒装句 Not only do they help us..., but they also make us more focused in class，同时呼应身心健康与学习效率。",
+            "detail": "用 Personally 引出个人感受（joy and energy），结尾用 Not only 放在句首的倒装句 Not only do they help us..., but they also make us more focused in class，同时呼应身心健康与学习效率。",
             "write": [
-              "Personally, these longer breaks bring me great joy and energy.",
+              "Personally, these longer breaks bring me joy and energy.",
               "Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class."
             ],
-            "why": "一举涵盖身体健康、人际情感与学习专注三重收获，语言高级零硬伤。"
+            "why": "一句话写出三种收获：身体好，朋友亲，上课专心。"
+          },
+          {
+            "title": "第 4 步：交卷前对照导图查一遍",
+            "detail": "① Changes 里两个数字都写了吗：from 10 to 15 minutes 和 a 30-minute long break；② Activities 里小课间和大课间都写了吗；③ Feelings 写了吗；④ breaks 是复数，前面用 have been；a long break 是一个，前面用 has been；⑤ 有没有写真实的姓名和校名。",
+            "why": "这道题的要点全在导图上，漏一个分支就少一个要点的分。最后对着图看一遍最保险。"
           }
         ],
         "fullMarks": [
           {
             "aspect": "济南中考书面表达评分标准 · 第一档（21–25 分）",
-            "detail": "完整覆盖思维导图全部 3 个要点（Changes / Activities / Feelings）并合理拓展细节；语法结构多样（现在完成时被动语态、instead of doing、Not only 部分倒装）；过渡自然、词数恰当（正文 116 词），完全达成书信交际目的。"
+            "detail": "完整覆盖思维导图全部 3 个要点（Changes / Activities / Feelings）并合理拓展细节；语法结构多样（现在完成时被动语态、instead of doing、Not only 部分倒装）；过渡自然、词数恰当（正文 110 词），完全达成书信交际目的。"
           },
           {
             "aspect": "第二档（16–20 分）与第三档（11–15 分）区分点",
@@ -5232,8 +5237,8 @@ window.JINAN_PAPERS.push({
             "why": "由连字符构成的复合形容词作前置定语时，名词必须用单数形式（30-minute）。"
           },
           {
-            "wrong": "instead of sit at our desks all day",
-            "right": "instead of sitting at our desks all day",
+            "wrong": "instead of sit at our desks",
+            "right": "instead of sitting at our desks",
             "why": "of 是介词，后接动词必须用动名词 sitting。"
           },
           {
@@ -5280,8 +5285,8 @@ window.JINAN_PAPERS.push({
             "w": "instead of doing",
             "pos": "phr.",
             "zh": "而不是做……",
-            "inEssay": "instead of sitting at our desks all day",
-            "inEssayZh": "而不是整天坐在课桌前"
+            "inEssay": "instead of sitting at our desks",
+            "inEssayZh": "而不是坐在课桌前不动"
           },
           {
             "w": "stretch one's body",
@@ -5294,15 +5299,15 @@ window.JINAN_PAPERS.push({
             "w": "rest one's eyes",
             "pos": "phr.",
             "zh": "让眼睛休息",
-            "inEssay": "look at green trees to rest my eyes",
-            "inEssayZh": "眺望绿树放松眼睛"
+            "inEssay": "look at trees to rest my eyes",
+            "inEssayZh": "看看树，让眼睛休息一下"
           },
           {
             "w": "jump rope",
             "pos": "phr.",
             "zh": "跳绳",
             "inEssay": "jump rope, or play basketball",
-            "inEssayZh": "跳绳或打篮球"
+            "inEssayZh": "跳绳或者打篮球"
           },
           {
             "w": "focused",
@@ -5317,11 +5322,11 @@ window.JINAN_PAPERS.push({
             "en": "Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.",
             "zh": "常规课间已从 10 分钟延长至 15 分钟，每天上午还增设了一个 30 分钟的大课间。",
             "pattern": "sth. have/has been extended from A to B, and ... has been added",
-            "note": "现在完成时被动语态，精准高级地呈现政策落地的成果。"
+            "note": "用现在完成时的被动语态，说明这些变化已经实现了。"
           },
           {
-            "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
-            "zh": "有了更多自由时间，我们享受丰富多彩的户外活动，而不是整天坐在课桌前。",
+            "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks.",
+            "zh": "有了更多自由时间，我们可以参加丰富多彩的户外活动，而不是坐在课桌前不动。",
             "pattern": "With ..., we enjoy ... instead of doing ...",
             "note": "介词短语作状语 + instead of doing 对比今昔，简洁有力。"
           },
@@ -5329,10 +5334,10 @@ window.JINAN_PAPERS.push({
             "en": "Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.",
             "zh": "它们不仅帮助我们保持健康、增进友谊，还让我们在课堂上更加专注。",
             "pattern": "Not only + 助动词 + 主语 + 动词原形 ..., but + 主语 + also ...",
-            "note": "一档高分句型，一举总结健康、友谊与学习三大益处。"
+            "note": "一句话总结健康、友谊、学习三个好处。Not only 放在句首时，助动词 do 要提到 they 前面。"
           }
         ],
-        "wordCount": "正文 116 词（不含已给开头与落款）"
+        "wordCount": "正文 110 词（不含题目已给出的开头和落款）"
       },
       "translation": [
         {
@@ -5351,7 +5356,23 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Thanks to the \"Double Reduction\" Policy, our break time has changed a lot.",
           "zh": "多亏了“双减”政策，我们的课间时间发生了很大变化。",
-          "words": []
+          "words": [
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏了；由于"
+            },
+            {
+              "w": "policy",
+              "pos": "n.",
+              "zh": "政策"
+            },
+            {
+              "w": "break",
+              "pos": "n.",
+              "zh": "课间休息"
+            }
+          ]
         },
         {
           "para": 2,
@@ -5379,8 +5400,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day.",
-          "zh": "有了更多自由时间，我们享受丰富多彩的户外活动，而不是整天坐在课桌前。",
+          "en": "With more free time, we enjoy colorful outdoor activities instead of sitting at our desks.",
+          "zh": "有了更多自由时间，我们可以参加丰富多彩的户外活动，而不是坐在课桌前不动。",
           "words": [
             {
               "w": "outdoor",
@@ -5396,8 +5417,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes.",
-          "zh": "小课间时，我常常和同学聊聊天、伸展身体，或者看看绿树放松眼睛。",
+          "en": "During short breaks, I chat with classmates, stretch my body, or look at trees to rest my eyes.",
+          "zh": "小课间，我会和同学聊聊天，伸展一下身体，或者看看树，让眼睛休息一下。",
           "words": [
             {
               "w": "stretch",
@@ -5408,8 +5429,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "During the long break, we run together on the playground, jump rope, or play basketball.",
-          "zh": "大课间时，我们一起在操场上跑步、跳绳或者打篮球。",
+          "en": "During the long break, we run on the playground, jump rope, or play basketball.",
+          "zh": "大课间，我们在操场上跑步、跳绳或者打篮球。",
           "words": [
             {
               "w": "jump rope",
@@ -5420,13 +5441,23 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Personally, these longer breaks bring me great joy and energy.",
-          "zh": "就我个人而言，这些变长的课间给我带来了极大的快乐和活力。",
+          "en": "Personally, these longer breaks bring me joy and energy.",
+          "zh": "就我个人来说，课间变长了，我更快乐，也更有精神。",
           "words": [
             {
               "w": "personally",
               "pos": "adv.",
               "zh": "就个人而言"
+            },
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "快乐"
+            },
+            {
+              "w": "energy",
+              "pos": "n.",
+              "zh": "精力；活力"
             }
           ]
         },
@@ -5448,6 +5479,18 @@ window.JINAN_PAPERS.push({
               "note": "Not only 放在句首修饰整个分句时，主谓需部分倒装，将助动词 do 提至主语 they 之前。"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Yours,",
+          "zh": "你的朋友，",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Li Hua",
+          "zh": "李华",
+          "words": []
         }
       ],
       "questions": [
@@ -5455,7 +5498,7 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "visual": "eng9b_cq_ym2_26_q81_mindmap",
           "stem": "假定你是李华，你的英国笔友 Mark 了解到，为保障学生身心健康，国家实施“双减”政策 (the \"Double Reduction\" Policy)。因此，学校将 10 分钟课间延长至 15 分钟，并增设 30 分钟大课间。Mark 对此很感兴趣，请给他写封信介绍一下这种变化。\n要点提示：Life during breaks → Changes / Activities / Feelings\n注意：1. 词数 100 词左右，开头已给出，不计入总词数；2. 可以适当增添细节，以使行文连贯；3. 文中不得提及考生所在学校及自己的姓名。",
-          "answer": "Dear Mark,\n\nI'm glad to hear from you and I'd love to tell you about my life during breaks.\n\nThanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.\n\nWith more free time, we enjoy colorful outdoor activities instead of sitting at our desks all day. During short breaks, I often chat with classmates, stretch my body, or look at green trees to rest my eyes. During the long break, we run together on the playground, jump rope, or play basketball.\n\nPersonally, these longer breaks bring me great joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.\n\nYours,\nLi Hua",
+          "answer": "Dear Mark,\n\nI'm glad to hear from you and I'd love to tell you about my life during breaks.\n\nThanks to the \"Double Reduction\" Policy, our break time has changed a lot. Regular breaks have been extended from 10 to 15 minutes, and a 30-minute long break has been added every morning.\n\nWith more free time, we enjoy colorful outdoor activities instead of sitting at our desks. During short breaks, I chat with classmates, stretch my body, or look at trees to rest my eyes. During the long break, we run on the playground, jump rope, or play basketball.\n\nPersonally, these longer breaks bring me joy and energy. Not only do they help us stay healthy and build stronger friendships, but they also make us more focused in class.\n\nYours,\nLi Hua",
           "score": 25
         }
       ],
@@ -5476,7 +5519,7 @@ window.JINAN_PAPERS.push({
           "jump rope 跳绳",
           "focused 专注的"
         ],
-        "tips": "正文续写控制在 100–120 词（示范文正文恰为 116 词），段落清晰（变化→活动→感受三段），切忌出现真实校名和个人姓名。"
+        "tips": "正文按 90 到 110 词写（范文正文 110 词），段落清晰（变化→活动→感受三段），切忌出现真实校名和个人姓名。"
       }
     }
   ]

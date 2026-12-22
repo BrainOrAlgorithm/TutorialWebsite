@@ -4077,154 +4077,282 @@ window.JINAN_PAPERS.push({
       "score": 25,
       "visualId": "eng8b_zq_mid_26_writing",
       "passage": "我们的家乡章丘素有“小泉城”的美誉，风光秀美、人杰地灵，积淀着深厚的人文底蕴。为弘扬家乡文化，展现家乡魅力，学校特开展“我为家乡代言”主题活动。请你从明水古城与朱家峪景区中任选一处，为其撰写一篇推介文章，用生动的文字描绘景区特色、彰显独特魅力，助力暑假旅游季，吸引更多游客走进章丘、感受章丘之美。\n\n要求：\n1. 内容充实，突出景区亮点。\n2. 120 词左右。\n3. 文中不得出现真实姓名和学校名称。",
-      "modelEssay": "**Welcome to Mingshui Ancient City**\n\nMy hometown Zhangqiu is widely known as the \"Little Spring City\". If you are planning a trip this summer vacation, Mingshui Ancient City is a must-visit place that will surely amaze you.\n\nFirst, the city is famous for its crystal-clear springs. Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days. Second, it is rich in history and culture. You can visit the former residence of Li Qingzhao, one of China's greatest female poets in the Song Dynasty, and experience her poetic world. What's more, you can take a peaceful boat ride along the stone streets, taste delicious local snacks, and watch wonderful lantern shows at night.\n\nCome and visit Mingshui Ancient City this summer! You are sure to have an unforgettable journey in Zhangqiu.",
+      "modelEssay": "**Welcome to Mingshui Ancient City**\n\nAre you looking for a cool place to visit this summer? Come to Mingshui Ancient City in my hometown Zhangqiu, which is known as the \"Little Spring City\"!\n\nFirst, it is a city of springs. Walk beside Baimai Spring or Moquan Spring, and you will hear the water bubbling up. Put your hands in the stream, and you will feel cool at once. Second, it is full of history. You can visit the former home of Li Qingzhao, one of China's greatest women poets, and read her poems there. What's more, you can take a boat ride, taste local snacks, and enjoy the lantern shows at night.\n\nSpending a day here is like walking into a poem. Pack your bag and come! We are waiting for you!",
       "translation": [
         {
           "para": 0,
           "heading": true,
           "en": "Welcome to Mingshui Ancient City",
-          "zh": "欢迎来到明水古城"
+          "zh": "欢迎来到明水古城",
+          "words": [
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古老的；古代的"
+            }
+          ]
         },
         {
           "para": 1,
-          "en": "My hometown Zhangqiu is widely known as the \"Little Spring City\".",
-          "zh": "我的家乡章丘素有“小泉城”的美誉。",
+          "en": "Are you looking for a cool place to visit this summer?",
+          "zh": "今年夏天，你在找一个凉爽又好玩的地方吗？",
           "words": [
+            {
+              "w": "look for",
+              "pos": "phr.",
+              "zh": "寻找"
+            },
+            {
+              "w": "cool",
+              "pos": "adj.",
+              "zh": "凉爽的；很棒的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·作后置定语",
+              "part": "a cool place to visit",
+              "note": "to visit 放在 place 后面，说明是“用来游玩的”地方。"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Come to Mingshui Ancient City in my hometown Zhangqiu, which is known as the \"Little Spring City\"!",
+          "zh": "到我的家乡章丘来看看明水古城吧！章丘被称为“小泉城”。",
+          "words": [
+            {
+              "w": "hometown",
+              "pos": "n.",
+              "zh": "家乡"
+            },
             {
               "w": "be known as",
               "pos": "phr.",
-              "zh": "作为……而闻名；素有……之称"
-            }
-          ]
-        },
-        {
-          "para": 1,
-          "en": "If you are planning a trip this summer vacation, Mingshui Ancient City is a must-visit place that will surely amaze you.",
-          "zh": "如果你正在计划这个暑假的旅行，明水古城是一处必游胜地，定会令你惊叹。",
-          "words": [
-            {
-              "w": "must-visit",
-              "pos": "adj.",
-              "zh": "必去的；值得一看的"
+              "zh": "被称为；作为……而出名"
             },
             {
-              "w": "amaze",
-              "pos": "v.",
-              "zh": "使惊叹；使惊奇"
-            }
-          ],
-          "grammar": [
-            {
-              "g": "定语从句·that",
-              "part": "a must-visit place that will surely amaze you",
-              "note": "that 引导定语从句修饰 place，提升推介感染力"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "First, the city is famous for its crystal-clear springs.",
-          "zh": "首先，这座古城以清澈见底的泉水闻名。",
-          "words": [
-            {
-              "w": "crystal-clear",
-              "pos": "adj.",
-              "zh": "清澈透明的；晶莹剔透的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
-          "zh": "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便在炎炎夏日也能感到清凉。",
-          "words": [
-            {
-              "w": "bubbling",
-              "pos": "adj.",
-              "zh": "冒泡的；喷涌的"
-            }
-          ],
-          "grammar": [
-            {
-              "g": "现在分词作状语",
-              "part": "Walking beside Baimai Spring and Moquan Spring",
-              "note": "现在分词短语作时间/伴随状语，使句子紧凑地道"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Second, it is rich in history and culture.",
-          "zh": "其次，这里历史文化底蕴深厚。",
-          "words": [
-            {
-              "w": "be rich in",
-              "pos": "phr.",
-              "zh": "富含；有着丰富的……"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "You can visit the former residence of Li Qingzhao, one of China's greatest female poets in the Song Dynasty, and experience her poetic world.",
-          "zh": "你可以探访中国宋代最伟大的女词人之一——李清照的故居，感受她的诗意世界。",
-          "words": [
-            {
-              "w": "former residence",
+              "w": "spring",
               "pos": "n.",
-              "zh": "故居"
-            },
+              "zh": "泉；泉水"
+            }
+          ],
+          "grammar": [
             {
-              "w": "poetic",
-              "pos": "adj.",
-              "zh": "富有诗意的"
+              "g": "非限制性定语从句·which",
+              "part": "which is known as the \"Little Spring City\"",
+              "note": "逗号后面的 which 指章丘，补充说明章丘的美名。"
             }
           ]
         },
         {
           "para": 2,
-          "en": "What's more, you can take a peaceful boat ride along the stone streets, taste delicious local snacks, and watch wonderful lantern shows at night.",
-          "zh": "此外，你还可以沿着石板街来一次宁静的乘船之旅，品尝美味的当地小吃，晚上还能观赏精彩的花灯秀。",
+          "en": "First, it is a city of springs.",
+          "zh": "首先，它是一座泉水之城。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Walk beside Baimai Spring or Moquan Spring, and you will hear the water bubbling up.",
+          "zh": "走在百脉泉或者墨泉旁边，你会听见泉水咕嘟咕嘟往上冒的声音。",
+          "words": [
+            {
+              "w": "beside",
+              "pos": "prep.",
+              "zh": "在……旁边"
+            },
+            {
+              "w": "bubble up",
+              "pos": "phr.",
+              "zh": "（水）冒着泡涌上来"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "祈使句 + and + 将来时",
+              "part": "Walk beside …, and you will hear …",
+              "note": "前半句告诉别人做什么，and 后面说做了以后会怎样，相当于 If you walk …, you will hear …。"
+            },
+            {
+              "g": "感官动词·hear sth. doing",
+              "part": "hear the water bubbling up",
+              "note": "hear 后面用 bubbling，表示听见水正在往上冒。"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Put your hands in the stream, and you will feel cool at once.",
+          "zh": "把手伸进溪水里，你马上就会觉得凉快。",
+          "words": [
+            {
+              "w": "stream",
+              "pos": "n.",
+              "zh": "溪水；小河"
+            },
+            {
+              "w": "at once",
+              "pos": "phr.",
+              "zh": "马上；立刻"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Second, it is full of history.",
+          "zh": "其次，这里到处都是历史。",
+          "words": [
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You can visit the former home of Li Qingzhao, one of China's greatest women poets, and read her poems there.",
+          "zh": "你可以参观李清照的故居，在那里读一读她的词。她是中国最伟大的女词人之一。",
+          "words": [
+            {
+              "w": "former",
+              "pos": "adj.",
+              "zh": "以前的"
+            },
+            {
+              "w": "poet",
+              "pos": "n.",
+              "zh": "诗人"
+            },
+            {
+              "w": "one of the + 最高级 + 复数名词",
+              "pos": "phr.",
+              "zh": "最……的……之一"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "同位语",
+              "part": "Li Qingzhao, one of China's greatest women poets",
+              "note": "逗号后面这一部分说明李清照是谁，外地的游客一看就明白。"
+            },
+            {
+              "g": "one of + 最高级 + 复数名词",
+              "part": "one of China's greatest women poets",
+              "note": "one of 后面的名词要用复数 poets。China's 已经放在前面，就不用再加 the。"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "What's more, you can take a boat ride, taste local snacks, and enjoy the lantern shows at night.",
+          "zh": "而且，你可以坐船游一圈，尝尝当地的小吃，晚上再看看花灯表演。",
           "words": [
             {
               "w": "what's more",
               "pos": "phr.",
-              "zh": "而且；此外"
+              "zh": "而且"
             },
             {
-              "w": "local snacks",
+              "w": "take a boat ride",
+              "pos": "phr.",
+              "zh": "坐船游玩"
+            },
+            {
+              "w": "taste",
+              "pos": "v.",
+              "zh": "品尝"
+            },
+            {
+              "w": "local",
+              "pos": "adj.",
+              "zh": "当地的"
+            },
+            {
+              "w": "snack",
               "pos": "n.",
-              "zh": "当地特色小吃"
+              "zh": "小吃"
+            },
+            {
+              "w": "lantern",
+              "pos": "n.",
+              "zh": "灯笼；花灯"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "三个并列的动词",
+              "part": "take …, taste …, and enjoy …",
+              "note": "三个动词都跟在 can 后面，所以都用原形，最后一个前面加 and。"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Come and visit Mingshui Ancient City this summer!",
-          "zh": "今年夏天，来游览明水古城吧！",
-          "words": []
+          "en": "Spending a day here is like walking into a poem.",
+          "zh": "在这里过上一天，就像走进了一首诗。",
+          "words": [
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "度过"
+            },
+            {
+              "w": "be like",
+              "pos": "phr.",
+              "zh": "像……一样"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动名词·作主语和宾语",
+              "part": "Spending a day here is like walking into a poem",
+              "note": "Spending a day here 是一件事，作主语，所以用 is。like 在这里是“像”，后面的动词也要用 -ing。"
+            }
+          ]
         },
         {
           "para": 3,
-          "en": "You are sure to have an unforgettable journey in Zhangqiu.",
-          "zh": "你在章丘定会收获一段难忘的旅程。",
+          "en": "Pack your bag and come!",
+          "zh": "收拾好行李，来吧！",
           "words": [
             {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "令人难忘的"
+              "w": "pack",
+              "pos": "v.",
+              "zh": "收拾（行李）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We are waiting for you!",
+          "zh": "我们在这里等你！",
+          "words": [
+            {
+              "w": "wait for",
+              "pos": "phr.",
+              "zh": "等待"
             }
           ]
         }
       ],
       "writingGuide": {
-        "wordCount": "约 132 词（紧扣 120 词左右要求）",
+        "wordCount": "正文 127 词（不含标题）",
         "task": {
-          "genre": "家乡景点推介短文（旅游宣传文）",
-          "audience": "暑假来章丘旅游的广大游客与读者",
-          "person": "第一/第二人称结合（My hometown... / You can...）",
-          "tense": "以一般现在时为主，结尾热情邀约可用祈使句/一般将来时",
-          "wordLimit": "120 词左右，严禁出现真实姓名和学校名称",
+          "genre": "推介文章：为家乡的景点做宣传，吸引游客来玩",
+          "audience": "暑假想出去玩的游客。他们没来过章丘，不知道这里有什么",
+          "person": "对游客说话，多用 you（你）；说家乡用 my hometown（我的家乡）和 we（我们）",
+          "tense": "介绍景点用一般现在时；说“来了以后会怎样”用 will；邀请别人用动词原形开头",
+          "wordLimit": "120 词左右。按 108 到 132 词写最稳妥。标题不算",
+          "limit": [
+            108,
+            132
+          ],
           "score": [
             "第一档（21–25 分）：要点齐全，能正确表达自己的看法，句子通顺、有变化，书写工整，语法错误在 3 处以内，字数符合要求。",
             "第二档（16–20 分）：要点基本齐全，句子通顺、有变化，书写工整，语法错误 4–6 处，字数符合要求。",
@@ -4234,72 +4362,312 @@ window.JINAN_PAPERS.push({
             "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"
           ],
           "points": [
-            "二选一明确锁定景区（切忌两处都写得蜻蜓点水）：明水古城（Mingshui Ancient City）或朱家峪景区（Zhujiayu Village）",
-            "完整覆盖所选景区思维导图全部提示词：明水古城须写清【泉水】、【李清照故居】并自主拓展【……】（如摇橹船、古街美食、夜间花灯/打铁花等）；朱家峪须写清【历史悠久的村落】、【石头房子等】并自主拓展【……】（如古石桥古道、民俗文化与宁静田园风光等）",
-            "呼应【助力暑假旅游季】背景，生动描绘感官体验并发出热情邀约"
+            {
+              "point": "选好一处景点，说出它在哪里",
+              "quote": "Come to Mingshui Ancient City in my hometown Zhangqiu, which is known as the \"Little Spring City\"!"
+            },
+            {
+              "point": "图上的亮点①：泉水",
+              "quote": [
+                "First, it is a city of springs.",
+                "Walk beside Baimai Spring or Moquan Spring, and you will hear the water bubbling up.",
+                "Put your hands in the stream, and you will feel cool at once."
+              ]
+            },
+            {
+              "point": "图上的亮点②：李清照故居",
+              "quote": [
+                "Second, it is full of history.",
+                "You can visit the former home of Li Qingzhao, one of China's greatest women poets, and read her poems there."
+              ]
+            },
+            {
+              "point": "图上的“……”：自己补充的亮点",
+              "quote": "What's more, you can take a boat ride, taste local snacks, and enjoy the lantern shows at night."
+            },
+            {
+              "point": "吸引游客来玩",
+              "quote": [
+                "Spending a day here is like walking into a poem.",
+                "Pack your bag and come!",
+                "We are waiting for you!"
+              ]
+            }
+          ],
+          "notes": [
+            "题目说“任选一处”，只写一个景点就够了。两个都写，每一个都写不深。",
+            "图上每个景点有两个提示，后面还有一个“……”。两个提示都要写，“……”要自己补一条。",
+            "题目要求“用生动的文字”。所以不能只写“泉水很美”，要写听见什么、摸到什么。",
+            "题目说“助力暑假旅游季”，文章里要提到夏天。",
+            "想选朱家峪也可以，同样分三层：历史悠久的村子，石头盖的房子和石头铺的路，再自己补一条，比如山里的风景或者农家饭。例如：Zhujiayu Village has a history of over 600 years, and the houses, roads and bridges there are all made of stone.（朱家峪村有六百多年的历史，那里的房子、路和桥都是用石头建的。）"
           ]
         },
         "outline": [
           {
-            "part": "第一段 · 总起点题",
-            "content": "引出“小泉城”章丘美誉，结合暑假出游季点明推介对象（明水古城 / 朱家峪）。"
+            "part": "标题",
+            "content": "Welcome to + 景点的名字。",
+            "purpose": "一看就知道是在请大家来玩。"
           },
           {
-            "part": "第二段 · 分层亮特色",
-            "content": "用 First / Second / What's more 三层展开：必含导图两大要点 + 1处生动拓展亮点（视觉/听觉/美食/体验）。"
+            "part": "第 1 段 · 开头（2 句，28 词）",
+            "content": "先问游客一个问题，再说出景点和“小泉城”的美名。",
+            "purpose": "用问题抓住游客，马上给出答案。"
           },
           {
-            "part": "第三段 · 热情邀约",
-            "content": "用祈使句与祝愿句向游客发出暑假打卡章丘的诚挚邀请。"
+            "part": "第 2 段 · 三个亮点（6 句，79 词）",
+            "content": "First 写泉水，Second 写李清照故居，What's more 写坐船、小吃和花灯。",
+            "purpose": "把图上的提示一条一条写清楚，每条都有游客能做的事。"
+          },
+          {
+            "part": "第 3 段 · 结尾（3 句，20 词）",
+            "content": "打一个比方，再请大家来。",
+            "purpose": "让游客记住这个地方，也想马上出发。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "审题：选一处，再看图上的提示",
+            "detail": "图上左边是明水古城：泉水、李清照故居、……；右边是朱家峪：历史悠久的村落、石头房子等、……。选自己会写的词多的那一处。选好以后，把两个提示圈出来，再在“……”旁边写上自己要补的内容，比如坐船、小吃、花灯。",
+            "why": "提示就是要点。先补好“……”，写的时候就不会卡住，也不会漏。"
+          },
+          {
+            "title": "开头：先问一个问题，再给出答案",
+            "detail": "look for 是“寻找”。cool 有两个意思：“凉快的”和“很棒的”，用在夏天的景点上正好都合适。第二句用 Come to …（来……吧）直接回答，后面的 which is known as … 把题目里的“小泉城”写进来。be known as 是“被称为”。",
+            "write": [
+              "Are you looking for a cool place to visit this summer?",
+              "Come to Mingshui Ancient City in my hometown Zhangqiu, which is known as the \"Little Spring City\"!"
+            ],
+            "why": "宣传文章最怕没人往下看。先问“你在找一个凉快的地方吗”，夏天想出门的人就会想看答案。"
+          },
+          {
+            "title": "写泉水：让人听得见，摸得着",
+            "detail": "先用一句短句说明这一层讲什么。然后用“祈使句 + and + you will …”的句子：走在泉边，你会听见……；把手伸进溪水，你马上会觉得凉快。hear 后面用 bubbling，说明水正在往上冒。",
+            "write": [
+              "First, it is a city of springs.",
+              "Walk beside Baimai Spring or Moquan Spring, and you will hear the water bubbling up.",
+              "Put your hands in the stream, and you will feel cool at once."
+            ],
+            "why": "题目要“生动的文字”。写声音和手上的感觉，比写 The springs are very beautiful（泉水很美）让人更想来。"
+          },
+          {
+            "title": "写李清照故居：说清她是谁",
+            "detail": "former 是“以前的”，former home 就是“故居”。外地游客不一定知道李清照，所以在她名字后面加一句 one of China's greatest women poets。one of 后面的名词用复数 poets。最后说游客在那里能做什么：读她的词。",
+            "write": [
+              "Second, it is full of history.",
+              "You can visit the former home of Li Qingzhao, one of China's greatest women poets, and read her poems there."
+            ],
+            "why": "介绍名人一定要说清他是谁。加上“在那里读她的词”，故居就不只是一座房子了。"
+          },
+          {
+            "title": "补上“……”：一句话写三件好玩的事",
+            "detail": "What's more 是“而且”。take a boat ride（坐船）、taste local snacks（尝小吃）、enjoy the lantern shows（看花灯）三个动词都跟在 can 后面，都用原形。前两个之间用逗号，最后一个前面加 and。",
+            "write": "What's more, you can take a boat ride, taste local snacks, and enjoy the lantern shows at night.",
+            "why": "前面写了看的和听的，这里再写玩的和吃的，还从白天写到了晚上，内容一下子就丰富了。"
+          },
+          {
+            "title": "结尾：打一个比方，再请大家来",
+            "detail": "前面写到了李清照，她是写词的人，所以说“在这里过一天，就像走进了一首诗”。Spending 和 walking 都要加 -ing。最后两句很短：收拾行李来吧，我们等你。",
+            "write": [
+              "Spending a day here is like walking into a poem.",
+              "Pack your bag and come!",
+              "We are waiting for you!"
+            ],
+            "why": "这个比方和前面的李清照连在一起，不是随便写的，所以特别容易让人记住。短句有力量，像真的在招手。"
+          },
+          {
+            "title": "最后检查",
+            "detail": "① 两个提示和“……”都写了吗？② 有没有提到夏天和小泉城？③ and 前后的动词是不是都用对了形式？④ poets 有没有加 s？⑤ 数一数词数。⑥ 有没有写自己的姓名和学校？",
+            "why": "拼写错一个词扣 1 分，漏一个要点扣得更多。花一分钟检查很值得。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "要点写全了",
+            "detail": "泉水、李清照故居都写了，“……”补了坐船、小吃和花灯，还写到了夏天和“小泉城”。"
+          },
+          {
+            "aspect": "写得生动",
+            "detail": "有声音（水往上冒），有手上的感觉（伸手到溪水里），有味道（小吃），有晚上的花灯。"
+          },
+          {
+            "aspect": "始终在对游客说话",
+            "detail": "从 Are you looking for …? 到 We are waiting for you!，每一句都在请人来，符合推介文章的要求。"
+          },
+          {
+            "aspect": "句子有变化",
+            "detail": "有问句，有祈使句 + and + will，有 which 引导的从句，有动名词作主语，也有很短的感叹句。"
+          },
+          {
+            "aspect": "结尾有新意",
+            "detail": "用“走进一首诗”打比方，和前面的李清照连在一起。"
+          },
+          {
+            "aspect": "词数合适",
+            "detail": "正文 127 词，在 108 到 132 词之间。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "两个景点都写，每个只写一两句。",
+            "right": "只选一处，把三个亮点写清楚。",
+            "why": "题目要求“任选一处”，还要“突出亮点”。两处都写就写不深。"
+          },
+          {
+            "wrong": "Zhangqiu is known for the \"Little Spring City\".",
+            "right": "Zhangqiu is known as the \"Little Spring City\".",
+            "why": "be known as 后面是名称，“被称为”；be known for 后面是出名的原因，例如 is known for its springs（因泉水出名）。"
+          },
+          {
+            "wrong": "Li Qingzhao is one of China's greatest women poet.",
+            "right": "Li Qingzhao is one of China's greatest women poets.",
+            "why": "one of 是“……之一”，说明有很多个，后面的名词要用复数 poets。"
+          },
+          {
+            "wrong": "Walk beside the spring, you will hear the water.",
+            "right": "Walk beside the spring, and you will hear the water.",
+            "why": "两句话中间不能只用逗号，要加 and。"
+          },
+          {
+            "wrong": "You can take a boat ride, tasting snacks and enjoy the shows.",
+            "right": "You can take a boat ride, taste snacks and enjoy the shows.",
+            "why": "三个动词都跟在 can 后面，都要用原形。"
+          },
+          {
+            "wrong": "Spend a day here is like walk into a poem.",
+            "right": "Spending a day here is like walking into a poem.",
+            "why": "动词放在句首作主语要加 -ing；like（像）后面的动词也要加 -ing。"
           }
         ],
         "keyVocab": [
           {
-            "w": "be widely known as",
-            "zh": "被广泛称为……；素有……的美誉"
+            "w": "look for",
+            "pos": "phr.",
+            "zh": "寻找",
+            "inEssay": "looking for a cool place",
+            "inEssayZh": "在找一个凉爽又好玩的地方"
           },
           {
-            "w": "a must-visit place",
-            "zh": "必游之地"
+            "w": "hometown",
+            "pos": "n.",
+            "zh": "家乡",
+            "inEssay": "my hometown Zhangqiu",
+            "inEssayZh": "我的家乡章丘"
           },
           {
-            "w": "crystal-clear springs",
-            "zh": "清澈见底的泉水"
+            "w": "be known as",
+            "pos": "phr.",
+            "zh": "被称为",
+            "note": "be known for 是“因……出名”",
+            "inEssay": "is known as the \"Little Spring City\"",
+            "inEssayZh": "被称为“小泉城”"
           },
           {
-            "w": "former residence",
-            "zh": "故居"
+            "w": "spring",
+            "pos": "n.",
+            "zh": "泉；泉水",
+            "note": "spring 还有“春天”的意思",
+            "inEssay": "a city of springs",
+            "inEssayZh": "一座泉水之城"
           },
           {
-            "w": "stone houses and ancient bridges",
-            "zh": "石头房子与古桥（朱家峪适用）"
+            "w": "bubble up",
+            "pos": "phr.",
+            "zh": "（水）冒着泡涌上来",
+            "inEssay": "the water bubbling up",
+            "inEssayZh": "泉水咕嘟咕嘟往上冒"
           },
           {
-            "w": "an unforgettable journey",
-            "zh": "一段难忘的旅程"
+            "w": "at once",
+            "pos": "phr.",
+            "zh": "马上",
+            "inEssay": "feel cool at once",
+            "inEssayZh": "马上就会觉得凉快"
+          },
+          {
+            "w": "be full of",
+            "pos": "phr.",
+            "zh": "充满",
+            "inEssay": "full of history",
+            "inEssayZh": "到处都是历史"
+          },
+          {
+            "w": "former",
+            "pos": "adj.",
+            "zh": "以前的",
+            "inEssay": "the former home of Li Qingzhao",
+            "inEssayZh": "李清照的故居"
+          },
+          {
+            "w": "poet",
+            "pos": "n.",
+            "zh": "诗人",
+            "note": "poem 是“诗”",
+            "inEssay": "one of China's greatest women poets",
+            "inEssayZh": "中国最伟大的女词人之一"
+          },
+          {
+            "w": "what's more",
+            "pos": "phr.",
+            "zh": "而且",
+            "inEssay": "What's more",
+            "inEssayZh": "而且"
+          },
+          {
+            "w": "take a boat ride",
+            "pos": "phr.",
+            "zh": "坐船游玩",
+            "inEssay": "take a boat ride",
+            "inEssayZh": "坐船游一圈"
+          },
+          {
+            "w": "local snacks",
+            "pos": "phr.",
+            "zh": "当地小吃",
+            "inEssay": "taste local snacks",
+            "inEssayZh": "尝尝当地的小吃"
+          },
+          {
+            "w": "lantern show",
+            "pos": "phr.",
+            "zh": "花灯表演",
+            "inEssay": "enjoy the lantern shows at night",
+            "inEssayZh": "晚上再看看花灯表演"
+          },
+          {
+            "w": "pack",
+            "pos": "v.",
+            "zh": "收拾（行李）",
+            "inEssay": "Pack your bag",
+            "inEssayZh": "收拾好行李"
           }
         ],
         "keySentences": [
           {
-            "en": "My hometown Zhangqiu is widely known as the \"Little Spring City\".",
-            "zh": "我的家乡章丘素有“小泉城”的美誉。",
-            "pattern": "be widely known as...",
-            "note": "完美翻译题干“素有‘小泉城’的美誉”，开篇即显功底。"
+            "en": "Are you looking for a cool place to visit this summer?",
+            "zh": "今年夏天，你在找一个凉爽又好玩的地方吗？",
+            "pattern": "Are you looking for …?",
+            "note": "宣传、推荐的文章都可以这样开头。换一个说法：Are you looking for a good book?（你在找一本好书吗？）"
           },
           {
-            "en": "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
-            "zh": "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便在炎炎夏日也能感到清凉。",
-            "pattern": "Doing..., you can... even on hot summer days",
-            "note": "融听觉与触觉于一体，巧妙呼应“暑假旅游季”避暑纳凉卖点！"
+            "en": "Walk beside Baimai Spring or Moquan Spring, and you will hear the water bubbling up.",
+            "zh": "走在百脉泉或者墨泉旁边，你会听见泉水咕嘟咕嘟往上冒的声音。",
+            "pattern": "动词原形 …, and you will …",
+            "note": "换一个说法：Work hard, and you will make progress.（努力学习，你就会进步。）"
           },
           {
-            "en": "If you choose Zhujiayu Village: Built over 600 years ago, Zhujiayu Village is famous for its well-kept stone houses, stone roads and quiet bridges, which make visitors feel like stepping back into ancient times.",
-            "zh": "【选写朱家峪备用高分句】建于600多年前的朱家峪以保存完好的石头房子、石板路与幽静的桥梁闻名，令游客宛如穿越回古代。",
-            "pattern": "Built over... years ago, ... is famous for..., which make visitors feel like doing...",
-            "note": "若考场选写朱家峪，可直接套用此句覆盖“历史悠久的村落 + 石头房子等”双核心要点！"
+            "en": "You can visit the former home of Li Qingzhao, one of China's greatest women poets, and read her poems there.",
+            "zh": "你可以参观李清照的故居，在那里读一读她的词。她是中国最伟大的女词人之一。",
+            "pattern": "人名, one of + 最高级 + 复数名词, …",
+            "note": "换一个说法：We learned about Qian Xuesen, one of China's greatest scientists.（我们了解了钱学森，中国最伟大的科学家之一。）"
+          },
+          {
+            "en": "Spending a day here is like walking into a poem.",
+            "zh": "在这里过上一天，就像走进了一首诗。",
+            "pattern": "Doing … is like doing …",
+            "note": "打比方时很好用。换一个说法：Reading a good book is like talking with a friend.（读一本好书，就像和朋友聊天。）"
           }
         ],
-        "officialNote": "本篇范文严格按章丘区官方一档（21–25分）标准创作，正文约132词，覆盖明水古城思维导图全部提示（泉水、李清照故居及乘船/美食/花灯拓展），并巧妙融入“小泉城”美誉与暑假避暑旅游季元素。"
+        "officialNote": "这篇范文是我们自己写的。图上明水古城的两个提示都写到了，“……”补了坐船、小吃和花灯。正文 127 词，符合“120 词左右”。"
       },
       "handout": {
         "title": "2026章丘八下期中“我为家乡代言”推介作文满分攻略与官方五档评分标准",
