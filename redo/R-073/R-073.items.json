@@ -1,0 +1,152 @@
+{
+ "id": "R-073",
+ "unknown": [
+  "Khalai=kˈɑlI"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "shore",
+   "pos": "",
+   "key": "shore",
+   "text": "shore.",
+   "ps": "ʃˈɔɹ .",
+   "file": "audio/w/shore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as ... as possible",
+   "pos": "phr.",
+   "key": "as-as-possible~ed0b9e80",
+   "text": "as something as possible.",
+   "ps": "ˌæz sˈʌmθˌɪŋ ˌæz pˈɑsəbᵊl .",
+   "file": "audio/w/as-as-possible~ed0b9e80.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be up to",
+   "pos": "phr.",
+   "key": "be-up-to",
+   "text": "be up to.",
+   "ps": "bi ˈʌp tu .",
+   "file": "audio/w/be-up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadder",
+   "pos": "adj.",
+   "key": "sadder",
+   "text": "sadder.",
+   "ps": "sˈædəɹ .",
+   "file": "audio/w/sadder.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is Khalai, a seven-year-old African girl.",
+   "key": "a3571719",
+   "text": "This is Khalai, a seven-year-old African girl.",
+   "file": "audio/s/R-073/a3571719.opus",
+   "ps": "ðˌɪs ɪz kˈɑlI , ɐ sˈɛvənjˌɪɹˈOld ˈæfɹəkən ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The quality standard on the tag(标签) should be GB/T14272-2021.",
+   "key": "7945e87a",
+   "text": "The quality standard on the tag should be GB, T14272-2021.",
+   "file": "audio/s/R-073/7945e87a.opus",
+   "ps": "ðə kwˈɑləTi stˈændəɹd ˌɔn ðə tˈæɡ ʃˌʊd bi ʤˌibˈi , tˈi wˈʌn fˈɔɹ tˈu sˈɛvən tˈu twˈɛnti twˈɛnti wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "could you help me hang up the photo?",
+   "key": "f2d6e75d",
+   "text": "could you help me hang up the photo?",
+   "file": "audio/s/R-073/f2d6e75d.opus",
+   "ps": "kʊd ju hˈɛlp mˌi hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In her free time, she likes drawing and singing.",
+   "key": "49a97230",
+   "text": "In her free time, she likes drawing and singing.",
+   "file": "audio/s/R-073/49a97230.opus",
+   "ps": "ɪn hɜɹ fɹˈi tˈIm , ʃi lˈIks dɹˈɔɪŋ ænd sˈɪŋɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People can also appreciate nature further by taking photos, writing journals or creating artworks.",
+   "key": "45008039",
+   "text": "People can also appreciate nature further by taking photos, writing journals or creating artworks.",
+   "file": "audio/s/R-073/45008039.opus",
+   "ps": "pˈipᵊl kæn ˈɔlsO əpɹˈiʃiˌAt nˈAʧəɹ fˈɜɹðəɹ bI tˈAkɪŋ fˈOTˌOz , ɹˈITɪŋ ʤˈɜɹnᵊlz ɔɹ kɹiˈATɪŋ ˈɑɹtwˌɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every afternoon, he went to Shamian Island to take instant photos (即印相片) for tourists.",
+   "key": "45b3ac95",
+   "text": "Every afternoon, he went to Shamian Island to take instant photos for tourists.",
+   "file": "audio/s/R-073/45b3ac95.opus",
+   "ps": "ˈɛvəɹi ˌæftəɹnˈun , hi wˈɛnt tə ʃˌɑmjˈɛn ˈIlənd tə tˈAk ˈɪnstᵊnt fˈOTˌOz fɔɹ tˈʊɹɪsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No matter how far away from Earth, a delicious hot meal remains one of the simplest and greatest comforts in space.",
+   "key": "eb5743ec",
+   "text": "No matter how far away from Earth, a delicious hot meal remains one of the simplest and greatest comforts in space.",
+   "file": "audio/s/R-073/eb5743ec.opus",
+   "ps": "nˈO mˈæTəɹ hˌW fˈɑɹ əwˈA fɹʌm ˈɜɹθ , ɐ dəlˈɪʃəs hˈɑt mˈil ɹəmˈAnz wˈʌn ʌv ðə sˈɪmpləst ænd ɡɹˈATᵻst kˈʌmfəɹts ɪn spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Toddler was shown to the public at the big American Association for the Advancement of Science meeting in February 2005.",
+   "key": "66776f3d",
+   "text": "Toddler was shown to the public at the big American Association for the Advancement of Science meeting in February 2005.",
+   "file": "audio/s/R-073/66776f3d.opus",
+   "ps": "tˈɑdləɹ wʌz ʃˈOn tə ðə pˈʌblɪk æt ðə bˈɪɡ əmˈɛɹəkᵊn əsˌOsiˈAʃən fɔɹ ði ədvˈænsmᵊnt ʌv sˈIəns mˈiTɪŋ ɪn fˈɛbjəwˌɛɹi tˈu θˈWzᵊnd fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "40. Hi!",
+   "key": "1000654f",
+   "text": "Hi!",
+   "file": "audio/s/R-073/1000654f.opus",
+   "ps": "hˈI !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At your age, I walked to school every day.",
+   "key": "271a179b",
+   "text": "At your age, I walked to school every day.",
+   "file": "audio/s/R-073/271a179b.opus",
+   "ps": "ˌæt jʊɹ ˈAʤ , ˌI wˈɔkt tə skˈul ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To: babymassage@wellness.org",
+   "key": "361af508",
+   "text": "To: babymassage at wellness dot org.",
+   "file": "audio/s/R-073/361af508.opus",
+   "ps": "tu : bˌAbiməsˈɑʒ æt wˈɛlnəs dˈɑt ˈɔɹɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "William: Sure! When is it held?",
+   "key": "0fc36d5d",
+   "text": "William: Sure! When is it held?",
+   "file": "audio/s/R-073/0fc36d5d.opus",
+   "ps": "wˈɪljəm : ʃˈʊɹ ! wˌɛn ɪz ɪt hˈɛld ?"
+  }
+ ]
+}
