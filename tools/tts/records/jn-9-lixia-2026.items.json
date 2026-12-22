@@ -519,10 +519,10 @@
    "kind": "w",
    "w": "middle-aged",
    "pos": "adj.",
-   "key": "middle-aged",
+   "key": "middle-aged~5dcc66d6",
    "text": "middle-aged.",
    "ps": "mˌɪdᵊlˈAʤd .",
-   "file": "audio/w/middle-aged.mp3"
+   "file": "audio/w/middle-aged~5dcc66d6.mp3"
   },
   {
    "kind": "w",
@@ -1491,10 +1491,10 @@
    "kind": "w",
    "w": "far-away",
    "pos": "adj.",
-   "key": "far-away",
+   "key": "far-away~1cc2ade7",
    "text": "far-away.",
    "ps": "fˌɑɹəwˈA .",
-   "file": "audio/w/far-away.mp3"
+   "file": "audio/w/far-away~1cc2ade7.mp3"
   },
   {
    "kind": "w",
@@ -1770,10 +1770,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -1887,10 +1887,10 @@
    "kind": "w",
    "w": "well-being",
    "pos": "n.",
-   "key": "well-being",
+   "key": "well-being~b216daa3",
    "text": "well-being.",
    "ps": "wˈɛlbˌiɪŋ .",
-   "file": "audio/w/well-being.mp3"
+   "file": "audio/w/well-being~b216daa3.mp3"
   },
   {
    "kind": "w",
@@ -2337,10 +2337,10 @@
    "kind": "w",
    "w": "well-being",
    "pos": "",
-   "key": "well-being",
+   "key": "well-being~b216daa3",
    "text": "well-being.",
    "ps": "wˈɛlbˌiɪŋ .",
-   "file": "audio/w/well-being.mp3"
+   "file": "audio/w/well-being~b216daa3.mp3"
   },
   {
    "kind": "w",
@@ -2418,10 +2418,10 @@
    "kind": "w",
    "w": "shelter ... from ...",
    "pos": "",
-   "key": "shelter-from",
+   "key": "shelter-from~16534da2",
    "text": "shelter something from something.",
    "ps": "ʃˈɛltəɹ sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/shelter-from.mp3"
+   "file": "audio/w/shelter-from~16534da2.mp3"
   },
   {
    "kind": "w",
@@ -2652,10 +2652,10 @@
    "kind": "w",
    "w": "at one's own speed",
    "pos": "phr.",
-   "key": "at-one-s-own-speed",
+   "key": "at-one-s-own-speed~a05c5a91",
    "text": "at one's own speed.",
    "ps": "æt wˈʌnz ˈOn spˈid .",
-   "file": "audio/w/at-one-s-own-speed.mp3"
+   "file": "audio/w/at-one-s-own-speed~a05c5a91.mp3"
   },
   {
    "kind": "w",
@@ -2733,10 +2733,10 @@
    "kind": "w",
    "w": "one-to-one",
    "pos": "adj.",
-   "key": "one-to-one",
+   "key": "one-to-one~2389585a",
    "text": "one-to-one.",
    "ps": "wˌʌntəwˈʌn .",
-   "file": "audio/w/one-to-one.mp3"
+   "file": "audio/w/one-to-one~2389585a.mp3"
   },
   {
    "kind": "w",
@@ -2796,10 +2796,10 @@
    "kind": "w",
    "w": "high-quality",
    "pos": "adj.",
-   "key": "high-quality",
+   "key": "high-quality~925ef781",
    "text": "high-quality.",
    "ps": "hˌIkwˈɑləTi .",
-   "file": "audio/w/high-quality.mp3"
+   "file": "audio/w/high-quality~925ef781.mp3"
   },
   {
    "kind": "w",
@@ -2886,10 +2886,10 @@
    "kind": "w",
    "w": "stop sb (from) doing sth",
    "pos": "phr.",
-   "key": "stop-sb-from-doing-sth",
+   "key": "stop-sb-from-doing-sth~fa2aa637",
    "text": "stop somebody from doing something.",
    "ps": "stˈɑp sˈʌmbədi fɹʌm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/stop-sb-from-doing-sth.mp3"
+   "file": "audio/w/stop-sb-from-doing-sth~fa2aa637.mp3"
   },
   {
    "kind": "w",
@@ -2922,10 +2922,10 @@
    "kind": "w",
    "w": "problem-solving",
    "pos": "adj.",
-   "key": "problem-solving",
+   "key": "problem-solving~1b6b8719",
    "text": "problem-solving.",
    "ps": "pɹˈɑbləmsˌɑlvɪŋ .",
-   "file": "audio/w/problem-solving.mp3"
+   "file": "audio/w/problem-solving~1b6b8719.mp3"
   },
   {
    "kind": "w",
@@ -2958,10 +2958,10 @@
    "kind": "w",
    "w": "treat ... as ...",
    "pos": "phr.",
-   "key": "treat-as",
+   "key": "treat-as~db4b86f9",
    "text": "treat something as something.",
    "ps": "tɹˈit sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/treat-as.mp3"
+   "file": "audio/w/treat-as~db4b86f9.mp3"
   },
   {
    "kind": "w",
@@ -3201,19 +3201,19 @@
    "kind": "w",
    "w": "Got it.",
    "pos": "phr.",
-   "key": "got-it",
+   "key": "got-it~bfd77f0c",
    "text": "Got it.",
    "ps": "ɡˌɑt ɪt .",
-   "file": "audio/w/got-it.mp3"
+   "file": "audio/w/got-it~bfd77f0c.mp3"
   },
   {
    "kind": "w",
    "w": "You'd better do sth",
    "pos": "phr.",
-   "key": "you-d-better-do-sth",
+   "key": "you-d-better-do-sth~05b5e269",
    "text": "You'd better do something.",
    "ps": "jˌud bˈɛTəɹ dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/you-d-better-do-sth.mp3"
+   "file": "audio/w/you-d-better-do-sth~05b5e269.mp3"
   },
   {
    "kind": "w",
@@ -3327,10 +3327,10 @@
    "kind": "w",
    "w": "You're welcome.",
    "pos": "phr.",
-   "key": "you-re-welcome",
+   "key": "you-re-welcome~11e9ed12",
    "text": "You're welcome.",
    "ps": "jˌʊɹ wˈɛlkəm .",
-   "file": "audio/w/you-re-welcome.mp3"
+   "file": "audio/w/you-re-welcome~11e9ed12.mp3"
   },
   {
    "kind": "w",
@@ -3561,10 +3561,10 @@
    "kind": "w",
    "w": "of one's own",
    "pos": "phr.",
-   "key": "of-one-s-own",
+   "key": "of-one-s-own~bba625fa",
    "text": "of one's own.",
    "ps": "ʌv wˈʌnz ˈOn .",
-   "file": "audio/w/of-one-s-own.mp3"
+   "file": "audio/w/of-one-s-own~bba625fa.mp3"
   },
   {
    "kind": "w",
@@ -3660,10 +3660,10 @@
    "kind": "w",
    "w": "part-time",
    "pos": "adj.",
-   "key": "part-time",
+   "key": "part-time~0ce1fa32",
    "text": "part-time.",
    "ps": "pˌɑɹttˈIm .",
-   "file": "audio/w/part-time.mp3"
+   "file": "audio/w/part-time~0ce1fa32.mp3"
   },
   {
    "kind": "w",
@@ -3921,10 +3921,10 @@
    "kind": "w",
    "w": "part-time job",
    "pos": "",
-   "key": "part-time-job",
+   "key": "part-time-job~da59df59",
    "text": "part-time job.",
    "ps": "pˌɑɹttˈIm ʤˈɑb .",
-   "file": "audio/w/part-time-job.mp3"
+   "file": "audio/w/part-time-job~da59df59.mp3"
   },
   {
    "kind": "w",
@@ -3993,10 +3993,10 @@
    "kind": "w",
    "w": "19-year-old",
    "pos": "adj.",
-   "key": "19-year-old",
+   "key": "19-year-old~719e99ff",
    "text": "19-year-old.",
    "ps": "nˌIntˈin jˈɪɹ ˈOld .",
-   "file": "audio/w/19-year-old.mp3"
+   "file": "audio/w/19-year-old~719e99ff.mp3"
   },
   {
    "kind": "w",
@@ -4146,10 +4146,10 @@
    "kind": "w",
    "w": "with one's support",
    "pos": "phr.",
-   "key": "with-one-s-support",
+   "key": "with-one-s-support~9af95904",
    "text": "with one's support.",
    "ps": "wɪð wˈʌnz səpˈɔɹt .",
-   "file": "audio/w/with-one-s-support.mp3"
+   "file": "audio/w/with-one-s-support~9af95904.mp3"
   },
   {
    "kind": "w",
@@ -4227,10 +4227,10 @@
    "kind": "w",
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
-   "key": "one-of-the",
+   "key": "one-of-the~1fbb26da",
    "text": "one of the, superlative, plural noun.",
    "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
-   "file": "audio/w/one-of-the.mp3"
+   "file": "audio/w/one-of-the~1fbb26da.mp3"
   },
   {
    "kind": "w",
@@ -4353,10 +4353,10 @@
    "kind": "w",
    "w": "further one's studies",
    "pos": "phr.",
-   "key": "further-one-s-studies",
+   "key": "further-one-s-studies~743cf9aa",
    "text": "further one's studies.",
    "ps": "fˈɜɹðəɹ wˈʌnz stˈʌdiz .",
-   "file": "audio/w/further-one-s-studies.mp3"
+   "file": "audio/w/further-one-s-studies~743cf9aa.mp3"
   },
   {
    "kind": "w",
@@ -4371,19 +4371,19 @@
    "kind": "w",
    "w": "reach one's goal",
    "pos": "phr.",
-   "key": "reach-one-s-goal",
+   "key": "reach-one-s-goal~504690fd",
    "text": "reach one's goal.",
    "ps": "ɹˈiʧ wˈʌnz ɡˈOl .",
-   "file": "audio/w/reach-one-s-goal.mp3"
+   "file": "audio/w/reach-one-s-goal~504690fd.mp3"
   },
   {
    "kind": "w",
    "w": "put ... into ...",
    "pos": "phr.",
-   "key": "put-into",
+   "key": "put-into~63e06ab4",
    "text": "put something into something.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/put-into.mp3"
+   "file": "audio/w/put-into~63e06ab4.mp3"
   },
   {
    "kind": "w",
@@ -4533,10 +4533,10 @@
    "kind": "w",
    "w": "further one's studies",
    "pos": "",
-   "key": "further-one-s-studies",
+   "key": "further-one-s-studies~743cf9aa",
    "text": "further one's studies.",
    "ps": "fˈɜɹðəɹ wˈʌnz stˈʌdiz .",
-   "file": "audio/w/further-one-s-studies.mp3"
+   "file": "audio/w/further-one-s-studies~743cf9aa.mp3"
   },
   {
    "kind": "w",
@@ -4569,10 +4569,10 @@
    "kind": "w",
    "w": "the number of ……",
    "pos": "",
-   "key": "the-number-of",
+   "key": "the-number-of~d9b91a86",
    "text": "the number of.",
    "ps": "ðə nˈʌmbəɹ ʌv .",
-   "file": "audio/w/the-number-of.mp3"
+   "file": "audio/w/the-number-of~d9b91a86.mp3"
   },
   {
    "kind": "w",
@@ -5103,7 +5103,7 @@
    "key": "f6a47768",
    "text": "NUMBERS OF AI USERS.",
    "file": "audio/s/jn-9-lixia-2026/f6a47768.mp3",
-   "ps": "nˈʌmbəɹz ˈʌv ˈAˌI jˌuˌɛsˌiˌɑɹˈɛs ."
+   "ps": "nˈʌmbəɹz ˈʌv ˈAˌI jˈuzəɹz ."
   },
   {
    "kind": "s",
@@ -5958,7 +5958,7 @@
    "key": "6c6a2d51",
    "text": "They read textbooks and do exercises repeatedly without knowing what they really need to improve.",
    "file": "audio/s/jn-9-lixia-2026/6c6a2d51.mp3",
-   "ps": "ðˌA ɹˈɛd tˈɛkstbˌʊks ænd dˈu ˈɛksəɹsˌIzᵻz ɹəpˈiTədli wɪðˈWt nˈOɪŋ wˌʌt ðA ɹˈiᵊli nˈid tʊ ɪmpɹˈuv ."
+   "ps": "ðˌA ɹˈid tˈɛkstbˌʊks ænd dˈu ˈɛksəɹsˌIzᵻz ɹəpˈiTədli wɪðˈWt nˈOɪŋ wˌʌt ðA ɹˈiᵊli nˈid tʊ ɪmpɹˈuv ."
   },
   {
    "kind": "s",
@@ -6597,7 +6597,7 @@
    "key": "ad1e11af",
    "text": "He bought simple tools and read papers online.",
    "file": "audio/s/jn-9-lixia-2026/ad1e11af.mp3",
-   "ps": "hˌi bˈɔt sˈɪmpəl tˈulz ænd ɹˈid pˈApəɹz ˌɑnlˈIn ."
+   "ps": "hˌi bˈɔt sˈɪmpəl tˈulz ænd ɹˈɛd pˈApəɹz ˌɑnlˈIn ."
   },
   {
    "kind": "s",

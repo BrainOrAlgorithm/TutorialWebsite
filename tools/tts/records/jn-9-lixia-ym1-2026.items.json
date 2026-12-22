@@ -29,10 +29,10 @@
    "kind": "w",
    "w": "invite",
    "pos": "v.",
-   "key": "invite_v",
+   "key": "invite",
    "text": "invite.",
    "ps": "ɪnvˈIt .",
-   "file": "audio/w/invite_v.mp3"
+   "file": "audio/w/invite.mp3"
   },
   {
    "kind": "w",
@@ -245,10 +245,10 @@
    "kind": "w",
    "w": "ID",
    "pos": "n.",
-   "key": "id",
+   "key": "id~56e8eb60",
    "text": "ID.",
    "ps": "ˌIdˈi .",
-   "file": "audio/w/id.mp3"
+   "file": "audio/w/id~56e8eb60.mp3"
   },
   {
    "kind": "w",
@@ -425,10 +425,10 @@
    "kind": "w",
    "w": "hand-held",
    "pos": "adj.",
-   "key": "hand-held",
+   "key": "hand-held~d8d36bc8",
    "text": "hand-held.",
    "ps": "hˌændhˈɛld .",
-   "file": "audio/w/hand-held.mp3"
+   "file": "audio/w/hand-held~d8d36bc8.mp3"
   },
   {
    "kind": "w",
@@ -785,10 +785,10 @@
    "kind": "w",
    "w": "as ... as",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~5c82a471",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~5c82a471.mp3"
   },
   {
    "kind": "w",
@@ -974,10 +974,10 @@
    "kind": "w",
    "w": "make up one's mind",
    "pos": "phr.",
-   "key": "make-up-one-s-mind",
+   "key": "make-up-one-s-mind~9d505116",
    "text": "make up one's mind.",
    "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
-   "file": "audio/w/make-up-one-s-mind.mp3"
+   "file": "audio/w/make-up-one-s-mind~9d505116.mp3"
   },
   {
    "kind": "w",
@@ -1217,10 +1217,10 @@
    "kind": "w",
    "w": "make up one's mind",
    "pos": "",
-   "key": "make-up-one-s-mind",
+   "key": "make-up-one-s-mind~9d505116",
    "text": "make up one's mind.",
    "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
-   "file": "audio/w/make-up-one-s-mind.mp3"
+   "file": "audio/w/make-up-one-s-mind~9d505116.mp3"
   },
   {
    "kind": "w",
@@ -1289,10 +1289,10 @@
    "kind": "w",
    "w": "spend (time) doing sth",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~6da2ede3",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~6da2ede3.mp3"
   },
   {
    "kind": "w",
@@ -1460,19 +1460,19 @@
    "kind": "w",
    "w": "make sth + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.mp3"
   },
   {
    "kind": "w",
    "w": "between ... and ...",
    "pos": "phr.",
-   "key": "between-and",
-   "text": "between something and.",
-   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/between-and.mp3"
+   "key": "between-and~29eb5772",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~29eb5772.mp3"
   },
   {
    "kind": "w",
@@ -1658,10 +1658,10 @@
    "kind": "w",
    "w": "one ... the other ...",
    "pos": "phr.",
-   "key": "one-the-other",
-   "text": "one something the other.",
-   "ps": "wˈʌn sˈʌmθˌɪŋ ði ˈʌðəɹ .",
-   "file": "audio/w/one-the-other.mp3"
+   "key": "one-the-other~37db2cf6",
+   "text": "one something the other something.",
+   "ps": "wˈʌn sˈʌmθˌɪŋ ði ˈʌðəɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/one-the-other~37db2cf6.mp3"
   },
   {
    "kind": "w",
@@ -2317,7 +2317,7 @@
    "pos": "phr.",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
@@ -2405,10 +2405,10 @@
    "kind": "w",
    "w": "what about ...?",
    "pos": "phr.",
-   "key": "what-about",
-   "text": "what about?",
-   "ps": "wˌʌt əbˈWt ?",
-   "file": "audio/w/what-about.mp3"
+   "key": "what-about~549d9ebd",
+   "text": "what about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~549d9ebd.mp3"
   },
   {
    "kind": "w",
@@ -2758,7 +2758,7 @@
    "pos": "",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
@@ -2810,10 +2810,10 @@
    "kind": "w",
    "w": "cross-border",
    "pos": "adj.",
-   "key": "cross-border",
+   "key": "cross-border~0a8d1b38",
    "text": "cross-border.",
    "ps": "kɹˈɔsbˌɔɹdəɹ .",
-   "file": "audio/w/cross-border.mp3"
+   "file": "audio/w/cross-border~0a8d1b38.mp3"
   },
   {
    "kind": "w",
@@ -2891,10 +2891,10 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
@@ -2954,10 +2954,10 @@
    "kind": "w",
    "w": "it takes sb (some time) to do sth",
    "pos": "phr.",
-   "key": "it-takes-sb-some-time-to-do-sth",
+   "key": "it-takes-sb-some-time-to-do-sth~8d342162",
    "text": "it takes somebody some time to do something.",
    "ps": "ɪt tˈAks sˈʌmbədi sˌʌm tˈIm tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-takes-sb-some-time-to-do-sth.mp3"
+   "file": "audio/w/it-takes-sb-some-time-to-do-sth~8d342162.mp3"
   },
   {
    "kind": "w",
@@ -2983,7 +2983,7 @@
    "pos": "phr.",
    "key": "used-to-do-sth",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/used-to-do-sth.mp3"
   },
   {
@@ -3134,10 +3134,10 @@
    "kind": "w",
    "w": "the same ... as",
    "pos": "phr.",
-   "key": "the-same-as",
+   "key": "the-same-as~450e5d6c",
    "text": "the same something as something.",
    "ps": "ðə sˈAm sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/the-same-as.mp3"
+   "file": "audio/w/the-same-as~450e5d6c.mp3"
   },
   {
    "kind": "w",
@@ -3332,10 +3332,10 @@
    "kind": "w",
    "w": "cross-border",
    "pos": "",
-   "key": "cross-border",
+   "key": "cross-border~0a8d1b38",
    "text": "cross-border.",
    "ps": "kɹˈɔsbˌɔɹdəɹ .",
-   "file": "audio/w/cross-border.mp3"
+   "file": "audio/w/cross-border~0a8d1b38.mp3"
   },
   {
    "kind": "w",
@@ -3388,7 +3388,7 @@
    "pos": "",
    "key": "used-to",
    "text": "used to.",
-   "ps": "jˈuzd tu .",
+   "ps": "jˈust tu .",
    "file": "audio/w/used-to.mp3"
   },
   {
@@ -3611,10 +3611,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -3647,10 +3647,10 @@
    "kind": "w",
    "w": "like ... better",
    "pos": "phr.",
-   "key": "like-better",
+   "key": "like-better~9d7935c2",
    "text": "like something better.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛTəɹ .",
-   "file": "audio/w/like-better.mp3"
+   "file": "audio/w/like-better~9d7935c2.mp3"
   },
   {
    "kind": "w",
@@ -3710,10 +3710,10 @@
    "kind": "w",
    "w": "can't agree more",
    "pos": "phr.",
-   "key": "can-t-agree-more",
+   "key": "can-t-agree-more~bf76193b",
    "text": "can't agree more.",
    "ps": "kˈænt əɡɹˈi mˈɔɹ .",
-   "file": "audio/w/can-t-agree-more.mp3"
+   "file": "audio/w/can-t-agree-more~bf76193b.mp3"
   },
   {
    "kind": "w",
@@ -3980,19 +3980,19 @@
    "kind": "w",
    "w": "half one's age",
    "pos": "phr.",
-   "key": "half-one-s-age",
+   "key": "half-one-s-age~1ea0ca49",
    "text": "half one's age.",
    "ps": "hˈæf wˈʌnz ˈAʤ .",
-   "file": "audio/w/half-one-s-age.mp3"
+   "file": "audio/w/half-one-s-age~1ea0ca49.mp3"
   },
   {
    "kind": "w",
    "w": "be well-known as",
    "pos": "phr.",
-   "key": "be-well-known-as",
+   "key": "be-well-known-as~dc6a7696",
    "text": "be well-known as.",
    "ps": "bi wˌɛlnˈOn æz .",
-   "file": "audio/w/be-well-known-as.mp3"
+   "file": "audio/w/be-well-known-as~dc6a7696.mp3"
   },
   {
    "kind": "w",
@@ -4016,10 +4016,10 @@
    "kind": "w",
    "w": "nothing ... more than",
    "pos": "phr.",
-   "key": "nothing-more-than",
+   "key": "nothing-more-than~370017a8",
    "text": "nothing something more than.",
    "ps": "nˈʌθɪŋ sˈʌmθˌɪŋ mˈɔɹ ðən .",
-   "file": "audio/w/nothing-more-than.mp3"
+   "file": "audio/w/nothing-more-than~370017a8.mp3"
   },
   {
    "kind": "w",
@@ -4178,10 +4178,10 @@
    "kind": "w",
    "w": "be well into one's seventies",
    "pos": "phr.",
-   "key": "be-well-into-one-s-seventies",
+   "key": "be-well-into-one-s-seventies~10cd2efe",
    "text": "be well into one's seventies.",
    "ps": "bi wˈɛl ˈɪntu wˈʌnz sˈɛvəntiz .",
-   "file": "audio/w/be-well-into-one-s-seventies.mp3"
+   "file": "audio/w/be-well-into-one-s-seventies~10cd2efe.mp3"
   },
   {
    "kind": "w",
@@ -4540,7 +4540,7 @@
    "pos": "n.",
    "key": "immortal",
    "text": "immortal.",
-   "ps": "ɪmmˈɔɹTᵊl .",
+   "ps": "ɪmˈɔɹTᵊl .",
    "file": "audio/w/immortal.mp3"
   },
   {
@@ -4889,10 +4889,10 @@
    "kind": "w",
    "w": "well-known",
    "pos": "adj.",
-   "key": "well-known",
+   "key": "well-known~43d5685b",
    "text": "well-known.",
    "ps": "wˌɛlnˈOn .",
-   "file": "audio/w/well-known.mp3"
+   "file": "audio/w/well-known~43d5685b.mp3"
   },
   {
    "kind": "w",
@@ -5006,10 +5006,10 @@
    "kind": "w",
    "w": "follow one's dream",
    "pos": "phr.",
-   "key": "follow-one-s-dream",
+   "key": "follow-one-s-dream~4e4d0d3d",
    "text": "follow one's dream.",
    "ps": "fˈɑlO wˈʌnz dɹˈim .",
-   "file": "audio/w/follow-one-s-dream.mp3"
+   "file": "audio/w/follow-one-s-dream~4e4d0d3d.mp3"
   },
   {
    "kind": "w",
@@ -5071,7 +5071,7 @@
    "pos": "",
    "key": "immortal",
    "text": "immortal.",
-   "ps": "ɪmmˈɔɹTᵊl .",
+   "ps": "ɪmˈɔɹTᵊl .",
    "file": "audio/w/immortal.mp3"
   },
   {
@@ -5150,10 +5150,10 @@
    "kind": "w",
    "w": "school ID card",
    "pos": "",
-   "key": "school-id-card",
+   "key": "school-id-card~d433e708",
    "text": "school ID card.",
    "ps": "skˈul ˌIdˈi kˈɑɹd .",
-   "file": "audio/w/school-id-card.mp3"
+   "file": "audio/w/school-id-card~d433e708.mp3"
   },
   {
    "kind": "w",
@@ -5222,10 +5222,10 @@
    "kind": "w",
    "w": "the Great Wall",
    "pos": "",
-   "key": "the-great-wall",
+   "key": "the-great-wall~51fc245f",
    "text": "the Great Wall.",
    "ps": "ðə ɡɹˈAt wˈɔl .",
-   "file": "audio/w/the-great-wall.mp3"
+   "file": "audio/w/the-great-wall~51fc245f.mp3"
   },
   {
    "kind": "w",
@@ -5285,10 +5285,10 @@
    "kind": "w",
    "w": "give sb. a chance to do",
    "pos": "phr.",
-   "key": "give-sb-a-chance-to-do",
+   "key": "give-sb-a-chance-to-do~72b277c8",
    "text": "give somebody a chance to do.",
    "ps": "ɡˈɪv sˈʌmbədi ɐ ʧˈæns tə dˈu .",
-   "file": "audio/w/give-sb-a-chance-to-do.mp3"
+   "file": "audio/w/give-sb-a-chance-to-do~72b277c8.mp3"
   },
   {
    "kind": "w",
@@ -5303,10 +5303,10 @@
    "kind": "w",
    "w": "bring sb. closer",
    "pos": "phr.",
-   "key": "bring-sb-closer",
+   "key": "bring-sb-closer~fad418f4",
    "text": "bring somebody closer.",
    "ps": "bɹˈɪŋ sˈʌmbədi klˈOsəɹ .",
-   "file": "audio/w/bring-sb-closer.mp3"
+   "file": "audio/w/bring-sb-closer~fad418f4.mp3"
   },
   {
    "kind": "w",
@@ -5330,10 +5330,10 @@
    "kind": "w",
    "w": "take a bus to …",
    "pos": "phr.",
-   "key": "take-a-bus-to",
+   "key": "take-a-bus-to~2a18247c",
    "text": "take a bus to.",
    "ps": "tˈAk ɐ bˈʌs tu .",
-   "file": "audio/w/take-a-bus-to.mp3"
+   "file": "audio/w/take-a-bus-to~2a18247c.mp3"
   },
   {
    "kind": "w",
@@ -5357,10 +5357,10 @@
    "kind": "w",
    "w": "two-hour",
    "pos": "adj.",
-   "key": "two-hour",
+   "key": "two-hour~6cea5ea2",
    "text": "two-hour.",
    "ps": "tˌuˈWəɹ .",
-   "file": "audio/w/two-hour.mp3"
+   "file": "audio/w/two-hour~6cea5ea2.mp3"
   },
   {
    "kind": "w",
@@ -5492,10 +5492,10 @@
    "kind": "w",
    "w": "give sb. a chance to do",
    "pos": "",
-   "key": "give-sb-a-chance-to-do",
+   "key": "give-sb-a-chance-to-do~72b277c8",
    "text": "give somebody a chance to do.",
    "ps": "ɡˈɪv sˈʌmbədi ɐ ʧˈæns tə dˈu .",
-   "file": "audio/w/give-sb-a-chance-to-do.mp3"
+   "file": "audio/w/give-sb-a-chance-to-do~72b277c8.mp3"
   },
   {
    "kind": "w",
@@ -5528,10 +5528,10 @@
    "kind": "w",
    "w": "two-hour",
    "pos": "",
-   "key": "two-hour",
+   "key": "two-hour~6cea5ea2",
    "text": "two-hour.",
    "ps": "tˌuˈWəɹ .",
-   "file": "audio/w/two-hour.mp3"
+   "file": "audio/w/two-hour~6cea5ea2.mp3"
   },
   {
    "kind": "w",
@@ -6125,7 +6125,7 @@
    "key": "e6197ec1",
    "text": "A few years ago, Tali, an employee in a travel company, went on a work trip to a sunny resort.",
    "file": "audio/s/jn-9-lixia-ym1-2026/e6197ec1.mp3",
-   "ps": "ɐ fjˈu jˈɪɹz əɡˈO , tˈAlˌI , ɐn ˌɛmplˌYˈi ɪn ɐ tɹˈævᵊl kˈʌmpᵊni , wˈɛnt ˌɔn ɐ wˈɜɹk tɹˈɪp tə ɐ sˈʌni ɹəzˈɔɹt ."
+   "ps": "ɐ fjˈu jˈɪɹz əɡˈO , tˈɑli , ɐn ˌɛmplˌYˈi ɪn ɐ tɹˈævᵊl kˈʌmpᵊni , wˈɛnt ˌɔn ɐ wˈɜɹk tɹˈɪp tə ɐ sˈʌni ɹəzˈɔɹt ."
   },
   {
    "kind": "s",
@@ -6188,7 +6188,7 @@
    "key": "8bc2c87b",
    "text": "But within a week, they got used to normal life, making it hard to feel any vacation effect on their mood.",
    "file": "audio/s/jn-9-lixia-ym1-2026/8bc2c87b.mp3",
-   "ps": "bˌʌt wɪðˈɪn ɐ wˈik , ðA ɡɑt jˈuzd tə nˈɔɹmᵊl lˈIf , mˈAkɪŋ ɪt hˈɑɹd tə fˈil ˈɛni vAkˈAʃən əfˈɛkt ˌɔn ðɛɹ mˈud ."
+   "ps": "bˌʌt wɪðˈɪn ɐ wˈik , ðA ɡɑt jˈust tə nˈɔɹmᵊl lˈIf , mˈAkɪŋ ɪt hˈɑɹd tə fˈil ˈɛni vAkˈAʃən əfˈɛkt ˌɔn ðɛɹ mˈud ."
   },
   {
    "kind": "s",
@@ -6818,16 +6818,16 @@
    "key": "f482eeba",
    "text": "Li Bai, The Poet Immortal.",
    "file": "audio/s/jn-9-lixia-ym1-2026/f482eeba.mp3",
-   "ps": "lˈi bˈI , ðə pˈOət ɪmmˈɔɹTᵊl ."
+   "ps": "lˈi bˈI , ðə pˈOət ɪmˈɔɹTᵊl ."
   },
   {
    "kind": "s",
    "sec": "sec-grammar-fill",
    "en": "Li Bai (701-762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
    "key": "56f7e7b6",
-   "text": "Li Bai (701 to 762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
+   "text": "Li Bai (seven oh one to seven sixty-two), who lived during the Tang Dynasty, was a great poet in Chinese history.",
    "file": "audio/s/jn-9-lixia-ym1-2026/56f7e7b6.mp3",
-   "ps": "lˈi bˈI ( sˈɛvən hˈʌndɹəd wˈʌn tə sˈɛvən hˈʌndɹəd sˈɪksti tˈu ) , hˌu lˈɪvd dˈʊɹɪŋ ðə tˈɑŋ dˈInəsti , wʌz ɐ ɡɹˈAt pˈOət ɪn ʧˌInˈiz hˈɪstəɹi ."
+   "ps": "lˈi bˈI ( sˈɛvən ˈO wˈʌn tə sˈɛvən sˈɪkstitˌu ) , hˌu lˈɪvd dˈʊɹɪŋ ðə tˈɑŋ dˈInəsti , wʌz ɐ ɡɹˈAt pˈOət ɪn ʧˌInˈiz hˈɪstəɹi ."
   },
   {
    "kind": "s",
@@ -6854,7 +6854,7 @@
    "key": "b74c2b16",
    "text": "Li Bai was called the \"Poet Immortal\" for his special talent and free spirit.",
    "file": "audio/s/jn-9-lixia-ym1-2026/b74c2b16.mp3",
-   "ps": "lˈi bˈI wʌz kˈɔld ðə “ pˈOət ɪmmˈɔɹTᵊl ” fɔɹ hɪz spˈɛʃᵊl tˈælənt ænd fɹˈi spˈɪɹət ."
+   "ps": "lˈi bˈI wʌz kˈɔld ðə “ pˈOət ɪmˈɔɹTᵊl ” fɔɹ hɪz spˈɛʃᵊl tˈælənt ænd fɹˈi spˈɪɹət ."
   },
   {
    "kind": "s",

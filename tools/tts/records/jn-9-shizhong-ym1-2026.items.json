@@ -1,7 +1,6 @@
 {
  "id": "jn-9-shizhong-ym1-2026",
  "unknown": [
-  "Clara=klˈɑɹɹə",
   "Neil=nˈil",
   "Omdia=ˈɑmdiə",
   "reprogrammed=ɹᵻpɹˈOɡɹæmd"
@@ -209,10 +208,10 @@
    "kind": "w",
    "w": "paper-cut",
    "pos": "n.",
-   "key": "paper-cut",
+   "key": "paper-cut~2cbf5c54",
    "text": "paper-cut.",
    "ps": "pˈApəɹkˌʌt .",
-   "file": "audio/w/paper-cut.mp3"
+   "file": "audio/w/paper-cut~2cbf5c54.mp3"
   },
   {
    "kind": "w",
@@ -380,10 +379,10 @@
    "kind": "w",
    "w": "anti-slip",
    "pos": "adj.",
-   "key": "anti-slip",
+   "key": "anti-slip~79844296",
    "text": "anti-slip.",
    "ps": "ˈæntˌIslˌɪp .",
-   "file": "audio/w/anti-slip.mp3"
+   "file": "audio/w/anti-slip~79844296.mp3"
   },
   {
    "kind": "w",
@@ -542,10 +541,10 @@
    "kind": "w",
    "w": "anti-slip",
    "pos": "",
-   "key": "anti-slip",
+   "key": "anti-slip~79844296",
    "text": "anti-slip.",
    "ps": "ˈæntˌIslˌɪp .",
-   "file": "audio/w/anti-slip.mp3"
+   "file": "audio/w/anti-slip~79844296.mp3"
   },
   {
    "kind": "w",
@@ -1361,10 +1360,10 @@
    "kind": "w",
    "w": "Western",
    "pos": "adj.",
-   "key": "western",
+   "key": "western~a2c76b35",
    "text": "Western.",
    "ps": "wˈɛstəɹn .",
-   "file": "audio/w/western.mp3"
+   "file": "audio/w/western~a2c76b35.mp3"
   },
   {
    "kind": "w",
@@ -1460,10 +1459,10 @@
    "kind": "w",
    "w": "put ... into use",
    "pos": "phr.",
-   "key": "put-into-use",
+   "key": "put-into-use~0625cd81",
    "text": "put something into use.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu jˈus .",
-   "file": "audio/w/put-into-use.mp3"
+   "file": "audio/w/put-into-use~0625cd81.mp3"
   },
   {
    "kind": "w",
@@ -1613,10 +1612,10 @@
    "kind": "w",
    "w": "make sth + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.mp3"
   },
   {
    "kind": "w",
@@ -1739,10 +1738,10 @@
    "kind": "w",
    "w": "reuse",
    "pos": "v.",
-   "key": "reuse_v",
+   "key": "reuse",
    "text": "reuse.",
    "ps": "ɹijˈuz .",
-   "file": "audio/w/reuse_v.mp3"
+   "file": "audio/w/reuse.mp3"
   },
   {
    "kind": "w",
@@ -1946,10 +1945,10 @@
    "kind": "w",
    "w": "hardware / software",
    "pos": "",
-   "key": "hardware-software",
-   "text": "hardware.",
-   "ps": "hˈɑɹdwˌɛɹ .",
-   "file": "audio/w/hardware-software.mp3"
+   "key": "hardware-software~75924b11",
+   "text": "hardware or software.",
+   "ps": "hˈɑɹdwˌɛɹ ɔɹ sˈɔftwˌɛɹ .",
+   "file": "audio/w/hardware-software~75924b11.mp3"
   },
   {
    "kind": "w",
@@ -2099,10 +2098,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -2126,10 +2125,10 @@
    "kind": "w",
    "w": "doesn't just ... also",
    "pos": "phr.",
-   "key": "doesn-t-just-also",
+   "key": "doesn-t-just-also~7ebb17ae",
    "text": "doesn't just something also.",
    "ps": "dˈʌzᵊnt ʤˈʌst sˈʌmθˌɪŋ ˈɔlsO .",
-   "file": "audio/w/doesn-t-just-also.mp3"
+   "file": "audio/w/doesn-t-just-also~7ebb17ae.mp3"
   },
   {
    "kind": "w",
@@ -2198,10 +2197,10 @@
    "kind": "w",
    "w": "not only ... but (also)",
    "pos": "phr.",
-   "key": "not-only-but-also",
+   "key": "not-only-but-also~0632657d",
    "text": "not only something but also.",
    "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "file": "audio/w/not-only-but-also~0632657d.mp3"
   },
   {
    "kind": "w",
@@ -2398,7 +2397,7 @@
    "pos": "phr.",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
@@ -2434,7 +2433,7 @@
    "pos": "",
    "key": "record",
    "text": "record.",
-   "ps": "ɹˈɛkəɹd .",
+   "ps": "ɹəkˈɔɹd .",
    "file": "audio/w/record.mp3"
   },
   {
@@ -2533,17 +2532,17 @@
    "pos": "",
    "key": "get-used-to",
    "text": "get used to.",
-   "ps": "ɡɛt jˈuzd tu .",
+   "ps": "ɡɛt jˈust tu .",
    "file": "audio/w/get-used-to.mp3"
   },
   {
    "kind": "w",
    "w": "self-care",
    "pos": "n.",
-   "key": "self-care",
+   "key": "self-care~ac09fe4f",
    "text": "self-care.",
    "ps": "sˌɛlfkˈɛɹ .",
-   "file": "audio/w/self-care.mp3"
+   "file": "audio/w/self-care~ac09fe4f.mp3"
   },
   {
    "kind": "w",
@@ -2675,10 +2674,10 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
@@ -2783,10 +2782,10 @@
    "kind": "w",
    "w": "win one's heart",
    "pos": "phr.",
-   "key": "win-one-s-heart",
+   "key": "win-one-s-heart~a28c60f7",
    "text": "win one's heart.",
    "ps": "wˈɪn wˈʌnz hˈɑɹt .",
-   "file": "audio/w/win-one-s-heart.mp3"
+   "file": "audio/w/win-one-s-heart~a28c60f7.mp3"
   },
   {
    "kind": "w",
@@ -2891,10 +2890,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -2909,10 +2908,10 @@
    "kind": "w",
    "w": "self-love",
    "pos": "n.",
-   "key": "self-love",
+   "key": "self-love~d1aab526",
    "text": "self-love.",
    "ps": "sˌɛlflˈʌv .",
-   "file": "audio/w/self-love.mp3"
+   "file": "audio/w/self-love~d1aab526.mp3"
   },
   {
    "kind": "w",
@@ -2981,10 +2980,10 @@
    "kind": "w",
    "w": "what's more",
    "pos": "phr.",
-   "key": "what-s-more",
+   "key": "what-s-more~66d19176",
    "text": "what's more.",
    "ps": "wˌʌts mˈɔɹ .",
-   "file": "audio/w/what-s-more.mp3"
+   "file": "audio/w/what-s-more~66d19176.mp3"
   },
   {
    "kind": "w",
@@ -3323,19 +3322,19 @@
    "kind": "w",
    "w": "high-tech",
    "pos": "adj.",
-   "key": "high-tech",
+   "key": "high-tech~2fceb8f0",
    "text": "high-tech.",
    "ps": "hˌItˈɛk .",
-   "file": "audio/w/high-tech.mp3"
+   "file": "audio/w/high-tech~2fceb8f0.mp3"
   },
   {
    "kind": "w",
    "w": "It's said that ...",
    "pos": "phr.",
-   "key": "it-s-said-that",
+   "key": "it-s-said-that~3cc373aa",
    "text": "It's said that.",
    "ps": "ˌɪts sˈɛd ðˈæt .",
-   "file": "audio/w/it-s-said-that.mp3"
+   "file": "audio/w/it-s-said-that~3cc373aa.mp3"
   },
   {
    "kind": "w",
@@ -3440,19 +3439,19 @@
    "kind": "w",
    "w": "can't wait",
    "pos": "phr.",
-   "key": "can-t-wait",
+   "key": "can-t-wait~1d589c57",
    "text": "can't wait.",
    "ps": "kˈænt wˈAt .",
-   "file": "audio/w/can-t-wait.mp3"
+   "file": "audio/w/can-t-wait~1d589c57.mp3"
   },
   {
    "kind": "w",
    "w": "How about doing sth?",
    "pos": "phr.",
-   "key": "how-about-doing-sth",
+   "key": "how-about-doing-sth~68f8289f",
    "text": "How about doing something?",
    "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-about-doing-sth.mp3"
+   "file": "audio/w/how-about-doing-sth~68f8289f.mp3"
   },
   {
    "kind": "w",
@@ -3494,10 +3493,10 @@
    "kind": "w",
    "w": "high-tech",
    "pos": "",
-   "key": "high-tech",
+   "key": "high-tech~2fceb8f0",
    "text": "high-tech.",
    "ps": "hˌItˈɛk .",
-   "file": "audio/w/high-tech.mp3"
+   "file": "audio/w/high-tech~2fceb8f0.mp3"
   },
   {
    "kind": "w",
@@ -3593,10 +3592,10 @@
    "kind": "w",
    "w": "Just right for me.",
    "pos": "",
-   "key": "just-right-for-me",
+   "key": "just-right-for-me~267c8086",
    "text": "Just right for me.",
    "ps": "ʤˈʌst ɹˈIt fɔɹ mˌi .",
-   "file": "audio/w/just-right-for-me.mp3"
+   "file": "audio/w/just-right-for-me~267c8086.mp3"
   },
   {
    "kind": "w",
@@ -3620,10 +3619,10 @@
    "kind": "w",
    "w": "great-aunt",
    "pos": "n.",
-   "key": "great-aunt",
+   "key": "great-aunt~4cfd982d",
    "text": "great-aunt.",
    "ps": "ɡɹˌATˈænt .",
-   "file": "audio/w/great-aunt.mp3"
+   "file": "audio/w/great-aunt~4cfd982d.mp3"
   },
   {
    "kind": "w",
@@ -3746,10 +3745,10 @@
    "kind": "w",
    "w": "spend ... doing sth",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~a6bb6c8f",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~a6bb6c8f.mp3"
   },
   {
    "kind": "w",
@@ -3791,10 +3790,10 @@
    "kind": "w",
    "w": "record",
    "pos": "n.",
-   "key": "record",
+   "key": "record_n",
    "text": "record.",
    "ps": "ɹˈɛkəɹd .",
-   "file": "audio/w/record.mp3"
+   "file": "audio/w/record_n.mp3"
   },
   {
    "kind": "w",
@@ -4115,10 +4114,10 @@
    "kind": "w",
    "w": "great-aunt",
    "pos": "",
-   "key": "great-aunt",
+   "key": "great-aunt~4cfd982d",
    "text": "great-aunt.",
    "ps": "ɡɹˌATˈænt .",
-   "file": "audio/w/great-aunt.mp3"
+   "file": "audio/w/great-aunt~4cfd982d.mp3"
   },
   {
    "kind": "w",
@@ -4241,10 +4240,10 @@
    "kind": "w",
    "w": "National Games",
    "pos": "phr.",
-   "key": "national-games",
+   "key": "national-games~79f5a3ac",
    "text": "National Games.",
    "ps": "nˈæʃənᵊl ɡˈAmz .",
-   "file": "audio/w/national-games.mp3"
+   "file": "audio/w/national-games~79f5a3ac.mp3"
   },
   {
    "kind": "w",
@@ -4430,10 +4429,10 @@
    "kind": "w",
    "w": "keep ... away",
    "pos": "phr.",
-   "key": "keep-away",
+   "key": "keep-away~83ab3e20",
    "text": "keep something away.",
    "ps": "kˈip sˈʌmθˌɪŋ əwˈA .",
-   "file": "audio/w/keep-away.mp3"
+   "file": "audio/w/keep-away~83ab3e20.mp3"
   },
   {
    "kind": "w",
@@ -4592,10 +4591,10 @@
    "kind": "w",
    "w": "National Games",
    "pos": "",
-   "key": "national-games",
+   "key": "national-games~79f5a3ac",
    "text": "National Games.",
    "ps": "nˈæʃənᵊl ɡˈAmz .",
-   "file": "audio/w/national-games.mp3"
+   "file": "audio/w/national-games~79f5a3ac.mp3"
   },
   {
    "kind": "w",
@@ -4673,10 +4672,10 @@
    "kind": "w",
    "w": "keep ... away",
    "pos": "",
-   "key": "keep-away",
+   "key": "keep-away~83ab3e20",
    "text": "keep something away.",
    "ps": "kˈip sˈʌmθˌɪŋ əwˈA .",
-   "file": "audio/w/keep-away.mp3"
+   "file": "audio/w/keep-away~83ab3e20.mp3"
   },
   {
    "kind": "w",
@@ -4763,28 +4762,28 @@
    "kind": "w",
    "w": "movie / film",
    "pos": "",
-   "key": "movie-film",
-   "text": "movie.",
-   "ps": "mˈuvi .",
-   "file": "audio/w/movie-film.mp3"
+   "key": "movie-film~c23cebec",
+   "text": "movie or film.",
+   "ps": "mˈuvi ɔɹ fˈɪlm .",
+   "file": "audio/w/movie-film~c23cebec.mp3"
   },
   {
    "kind": "w",
    "w": "Don't be late.",
    "pos": "",
-   "key": "don-t-be-late",
+   "key": "don-t-be-late~f2c700a8",
    "text": "Don't be late.",
    "ps": "dˈOnt bi lˈAt .",
-   "file": "audio/w/don-t-be-late.mp3"
+   "file": "audio/w/don-t-be-late~f2c700a8.mp3"
   },
   {
    "kind": "w",
    "w": "fridge / refrigerator",
    "pos": "",
-   "key": "fridge-refrigerator",
-   "text": "fridge.",
-   "ps": "fɹˈɪʤ .",
-   "file": "audio/w/fridge-refrigerator.mp3"
+   "key": "fridge-refrigerator~1c220695",
+   "text": "fridge or refrigerator.",
+   "ps": "fɹˈɪʤ ɔɹ ɹəfɹˈɪʤəɹˌATəɹ .",
+   "file": "audio/w/fridge-refrigerator~1c220695.mp3"
   },
   {
    "kind": "w",
@@ -4889,10 +4888,10 @@
    "kind": "w",
    "w": "show sb. how to do",
    "pos": "phr.",
-   "key": "show-sb-how-to-do",
+   "key": "show-sb-how-to-do~9e21f8a5",
    "text": "show somebody how to do.",
    "ps": "ʃˈO sˈʌmbədi hˌW tə dˈu .",
-   "file": "audio/w/show-sb-how-to-do.mp3"
+   "file": "audio/w/show-sb-how-to-do~9e21f8a5.mp3"
   },
   {
    "kind": "w",
@@ -5015,10 +5014,10 @@
    "kind": "w",
    "w": "help sb. do",
    "pos": "phr.",
-   "key": "help-sb-do",
+   "key": "help-sb-do~63d148d8",
    "text": "help somebody do.",
    "ps": "hˈɛlp sˈʌmbədi dˈu .",
-   "file": "audio/w/help-sb-do.mp3"
+   "file": "audio/w/help-sb-do~63d148d8.mp3"
   },
   {
    "kind": "w",
@@ -5078,10 +5077,10 @@
    "kind": "w",
    "w": "call A B",
    "pos": "",
-   "key": "call-a-b",
+   "key": "call-a-b~f34888c8",
    "text": "call A B.",
    "ps": "kˈɔl ɐ bˈi",
-   "file": "audio/w/call-a-b.mp3"
+   "file": "audio/w/call-a-b~f34888c8.mp3"
   },
   {
    "kind": "w",
@@ -5096,10 +5095,10 @@
    "kind": "w",
    "w": "show sb. how to do",
    "pos": "",
-   "key": "show-sb-how-to-do",
+   "key": "show-sb-how-to-do~9e21f8a5",
    "text": "show somebody how to do.",
    "ps": "ʃˈO sˈʌmbədi hˌW tə dˈu .",
-   "file": "audio/w/show-sb-how-to-do.mp3"
+   "file": "audio/w/show-sb-how-to-do~9e21f8a5.mp3"
   },
   {
    "kind": "w",
@@ -5114,10 +5113,10 @@
    "kind": "w",
    "w": "dig-dug",
    "pos": "",
-   "key": "dig-dug",
+   "key": "dig-dug~9a7c12d6",
    "text": "dig-dug.",
    "ps": "dˌɪɡdˈʌɡ .",
-   "file": "audio/w/dig-dug.mp3"
+   "file": "audio/w/dig-dug~9a7c12d6.mp3"
   },
   {
    "kind": "w",
@@ -5177,26 +5176,26 @@
    "kind": "w",
    "w": "call A B",
    "pos": "phr.",
-   "key": "call-a-b",
+   "key": "call-a-b~f34888c8",
    "text": "call A B.",
    "ps": "kˈɔl ɐ bˈi",
-   "file": "audio/w/call-a-b.mp3"
+   "file": "audio/w/call-a-b~f34888c8.mp3"
   },
   {
    "kind": "w",
    "w": "what books can't teach us",
    "pos": "phr.",
-   "key": "what-books-can-t-teach-us",
+   "key": "what-books-can-t-teach-us~201d7413",
    "text": "what books can't teach us.",
    "ps": "wˌʌt bˈʊks kˈænt tˈiʧ ˌʌs .",
-   "file": "audio/w/what-books-can-t-teach-us.mp3"
+   "file": "audio/w/what-books-can-t-teach-us~201d7413.mp3"
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "A · Friendly Shandong · Qilu No. 1",
    "key": "31d59c6c",
-   "text": "A · Friendly Shandong · Qilu No. 1.",
+   "text": "A · Friendly Shandong · Qilu number 1.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/31d59c6c.mp3",
    "ps": "ɐ  fɹˈɛndli ʃˌɑndˈɔŋ  ʧˌilˈu nˈʌmbəɹ wˈʌn ."
   },
@@ -5207,14 +5206,14 @@
    "key": "f7722448",
    "text": "Home, Travel, China Tours.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/f7722448.mp3",
-   "ps": "hˈOm , tɹˈævᵊl , ʧˈInə tˈʊɹ ."
+   "ps": "hˈOm , tɹˈævᵊl , ʧˈInə tˈʊɹz ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "Qilu No. 1 is a tourist train in Shandong, China.",
    "key": "03f6c81b",
-   "text": "Qilu No. 1 is a tourist train in Shandong, China.",
+   "text": "Qilu number 1 is a tourist train in Shandong, China.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/03f6c81b.mp3",
    "ps": "ʧˌilˈu nˈʌmbəɹ wˈʌn ɪz ɐ tˈʊɹɪst tɹˈAn ɪn ʃˌɑndˈɔŋ , ʧˈInə ."
   },
@@ -5963,7 +5962,7 @@
    "key": "965f3b01",
    "text": "As production increases, costs come down.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/965f3b01.mp3",
-   "ps": "ˌæz pɹədˈʌkʃən ˈɪnkɹˌisᵻz , kˈɔsts kˈʌm dˌWn ."
+   "ps": "ˌæz pɹədˈʌkʃən ɪnkɹˈisᵻz , kˈɔsts kˈʌm dˌWn ."
   },
   {
    "kind": "s",
@@ -6152,7 +6151,7 @@
    "key": "4a3aac50",
    "text": "Then, he began using a special recording device called a PUC.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/4a3aac50.mp3",
-   "ps": "ðˈɛn , hi bəɡˈæn jˈuzɪŋ ɐ spˈɛʃᵊl ɹəkˈɔɹdɪŋ dəvˈIs kˈɔld ɐ pˌijˌusˈi ."
+   "ps": "ðˈɛn , hi bəɡˈæn jˈuzɪŋ ɐ spˈɛʃᵊl ɹəkˈɔɹdɪŋ dəvˈIs kˈɔld ɐ pˈʌk ."
   },
   {
    "kind": "s",
@@ -6179,7 +6178,7 @@
    "key": "3fb1257c",
    "text": "Bird Weather gets data from PUCs all over the world.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/3fb1257c.mp3",
-   "ps": "bˈɜɹd wˈɛðəɹ ɡɛts dˈATə fɹʌm pˌijˌusˈiz ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+   "ps": "bˈɜɹd wˈɛðəɹ ɡɛts dˈATə fɹʌm pˈʌks ˈɔl ˈOvəɹ ðə wˈɜɹld ."
   },
   {
    "kind": "s",
@@ -6341,7 +6340,7 @@
    "key": "0b7bdc11",
    "text": "Maybe the birds are getting used to it.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/0b7bdc11.mp3",
-   "ps": "mˈAbi ðə bˈɜɹdz ɑɹ ɡˈɛTɪŋ jˈuzd tʊ ɪt ."
+   "ps": "mˈAbi ðə bˈɜɹdz ɑɹ ɡˈɛTɪŋ jˈust tʊ ɪt ."
   },
   {
    "kind": "s",
@@ -6674,7 +6673,7 @@
    "key": "bf59ee3e",
    "text": "On the back, someone had written: \"Aunt Clara at Monarch Lake, June 1925. She never wanted to leave.\"",
    "file": "audio/s/jn-9-shizhong-ym1-2026/bf59ee3e.mp3",
-   "ps": "ˌɔn ðə bˈæk , sˈʌmwˌʌn hæd ɹˈɪtn : “ ˈænt klˈɑɹɹə æt mˈɑnəɹk lˈAk , ʤˈun nˌIntˈin twˈɛnti fˈIv . ʃˌi nˈɛvəɹ wˈɑntᵻd tə lˈiv . ”"
+   "ps": "ˌɔn ðə bˈæk , sˈʌmwˌʌn hæd ɹˈɪtn : “ ˈænt klˈɛɹə æt mˈɑnəɹk lˈAk , ʤˈun nˌIntˈin twˈɛnti fˈIv . ʃˌi nˈɛvəɹ wˈɑntᵻd tə lˈiv . ”"
   },
   {
    "kind": "s",
@@ -6692,7 +6691,7 @@
    "key": "634a58a6",
    "text": "\"Clara was my great-aunt,\" Mom explained, \"this house was her favorite place as a girl.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/634a58a6.mp3",
-   "ps": "“ klˈɑɹɹə wʌz mI ɡɹˌATˈænt , ” mˈɑm ɪksplˈAnd , “ ðɪs hˈWs wʌz hɜɹ fˈAvəɹət plˈAs æz ɐ ɡˈɜɹl ."
+   "ps": "“ klˈɛɹə wʌz mI ɡɹˌATˈænt , ” mˈɑm ɪksplˈAnd , “ ðɪs hˈWs wʌz hɜɹ fˈAvəɹət plˈAs æz ɐ ɡˈɜɹl ."
   },
   {
    "kind": "s",
