@@ -1,0 +1,14 @@
+jn-8-shizhong-mid-2026: 267 clips, 256 pass at once
+  seed 1: 11 tried, 2 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-8-shizhong-mid-2026: clips 267 first 256 other seed 2 left 9
+LEFT s add46029 | A film called Niu Lai is very popular this year. | A film called Neolai is very popular this year. / A film called Neolai is very popular this year. | 0.059 []
+LEFT s a86ecaa6 | Niu Lai, a newborn calf, is the main character of the film. | Neolai, a newborn calf, is the main character of the film. / Neolai, a newborn calf, is the main character of the film. | 0.053 []
+LEFT s cf80dc2f | The film creates an interesting world where Niu Lai walks on two legs. | The film creates an interesting world, where Neolai walks on two legs. / The film creates an interesting world where Nyolai walks on two legs. | 0.042 []
+LEFT s 074a80e6 | Mr Chen says the reason is not the taste. | Mr. Chun says the reason is not the taste. / Mr Chun, says the reason is not the taste. | 0.034 []
+LEFT s fd270717 | People misjudged the weak vine. | People misjudge the weak vine. / People misjudge the weak vine. | 0.053 []
+LEFT s 3fb0bff7 | Then his mum taught us how to make mooncakes. | then his mom taught us how to make mooncakes. / then his mom taught us how to make mooncakes. | 0.036 []
+LEFT s f42f5e91 | We also visited Baotu Spring and watched the water bubbling up. | We also visited Bautou Spring and watched the water bubbling up. / We also visited Batu Spring and watched the water bubbling up. | 0.044 []
+LEFT s 83b59b64 | The little bird hurt its wing in the storm. | The little bird heard its wing in the storm. / The little bird heard its wing in the storm. | 0.034 []
+LEFT s c6461a85 | Anne has shorter hair than Amanda. | and has shorter hair than Amanda. / and has shorter hair than Amanda. | 0.043 []
