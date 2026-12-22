@@ -1,0 +1,9 @@
+jn-7-eng-b-zhangqiu-fin-2025: 219 clips, 215 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN jn-7-eng-b-zhangqiu-fin-2025: clips 219 first 215 other seed 0 left 4
+LEFT s 6be308bc | Chen Shunqing, a police officer, said, "Today, many criminals use 'AI face-swapping (AI)' to commit online fraud." | Chen Xuanqing, a police officer, said today many criminals use AI face-swapping AI to commit online fraud. / Chen Xunqing, a police officer, said, today many criminals use AI face swapping AI to commit online fraud. | 0.014 []
+LEFT s 44be76cc | Chen Shunqing says. | Chen Xuanqing says. / Chen Xuanqing says. | 0.25 []
+LEFT s 5d1573ed | No fire in forests Camping is a good way to have fun in nature. | No fire in forest camping is a good way to have fun in nature. / No fire in forest camping is a good way to have fun in nature. | 0.023 []
+LEFT s eb25e258 | Peter climbed Mount Huangshan with his parents. | Peter climbed Mount Wanshan with his parents. / Peter climbed Mount Wangshan with his parents. | 0.118 []
