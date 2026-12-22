@@ -1,0 +1,8 @@
+W-051: 153 clips, 149 pass at once
+  seed 1: 4 tried, 1 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-051: clips 153 first 149 other seed 1 left 3
+LEFT w putting | putting. | Next word, pudding. / Next word, Pudding. | 0.2 []
+LEFT w qianfo-mountain~8c9bb936 | Qianfo Mountain. | Next word, Chinfah Mountain. / Next word, Ch'ien Fa Mountain. | 0.364 []
+LEFT w quancheng-park~b26862b7 | Quancheng Park. | Next word. Chwin-Cheng Park. / Next word, Quencheng Park. | 0.091 []
