@@ -1,0 +1,13 @@
+jn-7-en-tianqiao-2026: 246 clips, 237 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 1 now pass
+LISTEN jn-7-en-tianqiao-2026: clips 246 first 237 other seed 1 left 8
+LEFT s 653aee1f | Call Ms Smith at six eight eight, six six two nine for more information. | Call Ms. Smith at 688-6629 for more information. / Call Ms. Smith at 688-6629 for more information. | 0.36 []
+LEFT s 04999425 | Email Mary at ma dot li 8 at happyschool dot com for more information. | Email Mary at ma.lee8 at hapiscool.com for more information. / Email mary at ma.lee8 at hapaschool.com for more information. | 0.137 []
+LEFT s 0af26b2e | Our English teacher Ms Chen writes the sentence on the blackboard and says, "Please write this down." | Our English teacher, Ms. Chen, writes the sentence on the blackboard and says, Please write this down. / Our English teacher Ms. Chen writes the sentence on the blackboard and says, Please write this down. | 0.047 []
+LEFT s 10d843c1 | I look up at Ms Chen. | I look up at Ms. Chen. / I look up at Ms. Chen. | 0.2 []
+LEFT s 36cce352 | "Ms Chen, there's a mistake," I say. | Ms. Chun, there's a mistake, I say. / Ms. Chun, there's a mistake, I say. | 0.19 []
+LEFT s a29a41c5 | For example, if your mum has a cold, give her a cup of water. | For example, if your mom has a cold, give her a cup of water. / For example, if your mom has a cold, give her a cup of water. | 0.023 []
+LEFT s a911dc64 | Our class teacher, Ms Zhao teaches us to work together. | Our class teacher, Ms. Zhao, teaches us to work together. / Our class teacher, Ms. Zhao teaches us to work together. | 0.079 []
+LEFT s 17d7ef44 | We also learn that taking care of plants needs time and love. | We also learned that taking care of plants needs time and love. / We also learned that taking care of plants needs time and love. | 0.024 []
