@@ -1,0 +1,96 @@
+{
+ "id": "R2-008",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chore",
+   "pos": "",
+   "key": "chore",
+   "text": "chore.",
+   "ps": "ʧˈɔɹ .",
+   "file": "audio/w/chore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run on",
+   "pos": "phr.",
+   "key": "run-on",
+   "text": "run on.",
+   "ps": "ɹˈʌn ˌɔn .",
+   "file": "audio/w/run-on.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Flying kites What is the best spring activity to free students' eyes from books and homework?",
+   "key": "0b88edff",
+   "text": "Flying kites. What is the best spring activity to free students' eyes from books and homework?",
+   "file": "audio/s/R2-008/0b88edff.opus",
+   "ps": "flˈIɪŋ kˈIts . wˌʌt ɪz ðə bˈɛst spɹˈɪŋ æktˈɪvəTi tə fɹˈi stˈudᵊnts ˈIz fɹʌm bˈʊks ænd hˈOmwˌɜɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
+   "key": "289d1ddb",
+   "text": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
+   "file": "audio/s/R2-008/289d1ddb.opus",
+   "ps": "ɡulˈɑjiəɹ sˈɛd ðə tɹˈAn mˌAd ɪt ˈiziəɹ tə hˈOld tˈʊɹɪsts ətˈɛnʧən ˌɔn hɪz ʃˈOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I went there by plane.",
+   "key": "4e89df07",
+   "text": "I went there by plane.",
+   "file": "audio/s/R2-008/4e89df07.opus",
+   "ps": "ˌI wˈɛnt ðɛɹ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"See this?\"",
+   "key": "6fa8c409",
+   "text": "\"See this?\"",
+   "file": "audio/s/R2-008/6fa8c409.opus",
+   "ps": "“ sˈi ðˈɪs ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hall IV: Clay Art Location: On the right side of the second floor.",
+   "key": "95ec18a7",
+   "text": "Hall four: Clay Art. Location: On the right side of the second floor.",
+   "file": "audio/s/R2-008/95ec18a7.opus",
+   "ps": "hˈɔl fˈɔɹ : klˈA ˈɑɹt . lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə sˈɛkənd flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hall I: Paper Cutting Location: On the left side of the first floor.",
+   "key": "b7c69802",
+   "text": "Hall one: Paper Cutting. Location: On the left side of the first floor.",
+   "file": "audio/s/R2-008/b7c69802.opus",
+   "ps": "hˈɔl wˈʌn : pˈApəɹ kˈʌTɪŋ . lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə fˈɜɹst flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hall III: Miao Batik (苗族蜡染) Location: On the left side of the second floor.",
+   "key": "e24b22bd",
+   "text": "Hall three: Miao Batik. Location: On the left side of the second floor.",
+   "file": "audio/s/R2-008/e24b22bd.opus",
+   "ps": "hˈɔl θɹˈi : miˈW bətˈik . lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə sˈɛkənd flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I felt down and lonely.",
+   "key": "ff6a82f5",
+   "text": "I felt down and lonely.",
+   "file": "audio/s/R2-008/ff6a82f5.opus",
+   "ps": "ˌI fˈɛlt dˌWn ænd lˈOnli ."
+  }
+ ]
+}

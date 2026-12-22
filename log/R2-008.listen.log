@@ -1,0 +1,17 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2183.40it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33165.21it/s]
+R2-008: 10 clips, 5 pass at once
+  seed 1: 5 tried, 2 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+  seed 4: 3 tried, 0 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+  seed L0: 3 tried, 2 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN R2-008: clips 10 first 5 other seed 5 left 1
+LEFT s 289d1ddb | Gulayier said the train made it easier to hold tourists' attention on his shows. | Gulayar said the train made it easier to hold tourists' attention on his shows. / Güler said the train made it easier to hold tourists' attention on his shows. | ɡ ʊ l aɪ j ɚ s ɛ d ð ə t ɹ eɪ n m eɪ d ɪ t iː z i ɚ t ə h oʊ l d t oːɹ ɹ ɪ s t s ɐ t ɛ n ʃ ə n ɔ n h ɪ ʒ ʃ oʊ z | [('ɡulˈɑjiəɹ', 3, 'ɑ', 'aɪ', -6.1)] 0.073 []
