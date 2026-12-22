@@ -1,0 +1,150 @@
+{
+ "id": "R-035",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "essay",
+   "pos": "n.",
+   "key": "essay",
+   "text": "essay.",
+   "ps": "ˈɛsA .",
+   "file": "audio/w/essay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is …",
+   "pos": "phr.",
+   "key": "this-is~a4437fbb",
+   "text": "This is.",
+   "ps": "ðˈɪs ɪz .",
+   "file": "audio/w/this-is~a4437fbb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "us",
+   "pos": "",
+   "key": "us",
+   "text": "us.",
+   "ps": "ˈʌs .",
+   "file": "audio/w/us.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gentleman",
+   "pos": "",
+   "key": "gentleman",
+   "text": "gentleman.",
+   "ps": "ʤˈɛntəlmən .",
+   "file": "audio/w/gentleman.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chen Jie says autumn is the best season in Beijing.",
+   "key": "a5c66d4c",
+   "text": "Chen Jie says autumn is the best season in Beijing.",
+   "file": "audio/s/R-035/a5c66d4c.opus",
+   "ps": "ʧˈən ʤjˈɛ sˈɛz ˈɔTəm ɪz ðə bˈɛst sˈizᵊn ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most people suppose Xu Fu is just an ordinary cook.",
+   "key": "58ff0973",
+   "text": "Most people suppose Xu Fu is just an ordinary cook.",
+   "file": "audio/s/R-035/58ff0973.opus",
+   "ps": "mˈOst pˈipᵊl səpˈOz ʃjˈu fˈu ɪz ʤˈʌst ɐn ˈɔɹdᵊnˌɛɹi kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the weekend, I like swimming and drawing.",
+   "key": "30a142b8",
+   "text": "At the weekend, I like swimming and drawing.",
+   "file": "audio/s/R-035/30a142b8.opus",
+   "ps": "ˌæt ðə wˈikˌɛnd , ˌI lˈIk swˈɪmɪŋ ænd dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the 1992 Olympics, he was running in the 400-meter semi-final.",
+   "key": "9af279b8",
+   "text": "At the 1992 Olympics, he was running in the 400-meter semi-final.",
+   "file": "audio/s/R-035/9af279b8.opus",
+   "ps": "ˌæt ðə nˌIntˈin nˈInti tˈu əlˈɪmpɪks , hi wʌz ɹˈʌnɪŋ ɪn ðə fˈɔɹ hˈʌndɹəd mˈiTəɹ sˌɛmIfˈInᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The last boy in the photo is my brother.",
+   "key": "cb122e20",
+   "text": "The last boy in the photo is my brother.",
+   "file": "audio/s/R-035/cb122e20.opus",
+   "ps": "ðə lˈæst bˈY ɪn ðə fˈOTˌO ɪz mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When Rao was born in Tongren in 1991, most people there knew nothing about kindergartens.",
+   "key": "1651c3d8",
+   "text": "When Rao was born in Tongren in 1991, most people there knew nothing about kindergartens.",
+   "file": "audio/s/R-035/1651c3d8.opus",
+   "ps": "wˌɛn ɹˈW wʌz bˈɔɹn ɪn tˌʊŋɹˈən ɪn nˌIntˈin nˈInti wˈʌn , mˈOst pˈipᵊl ðɛɹ nˈu nˈʌθɪŋ əbˈWt kˈɪndəɹɡˌɑɹtᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During a video call, criminals often use full face photos.",
+   "key": "4b60b85a",
+   "text": "During a video call, criminals often use full face photos.",
+   "file": "audio/s/R-035/4b60b85a.opus",
+   "ps": "dˈʊɹɪŋ ɐ vˈɪdiO kˈɔl , kɹˈɪmənᵊlz ˈɔfᵊn jˈuz fˈʊl fˈAs fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Talk first, laugh first, and then take the photo.",
+   "key": "e0550052",
+   "text": "Talk first, laugh first, and then take the photo.",
+   "file": "audio/s/R-035/e0550052.opus",
+   "ps": "tˈɔk fˈɜɹst , lˈæf fˈɜɹst , ænd ðˈɛn tˈAk ðə fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is the shirt made of 100% cotton?",
+   "key": "7a73b8fe",
+   "text": "Is the shirt made of 100% cotton?",
+   "file": "audio/s/R-035/7a73b8fe.opus",
+   "ps": "ˌɪz ðə ʃˈɜɹt mˌAd ʌv wˈʌn hˈʌndɹəd pəɹsˈɛnt kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Prizes",
+   "key": "052840f4",
+   "text": "Prizes.",
+   "file": "audio/s/R-035/052840f4.opus",
+   "ps": "pɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The bird hurt its left wing and could not fly.",
+   "key": "15770598",
+   "text": "The bird hurt its left wing and could not fly.",
+   "file": "audio/s/R-035/15770598.opus",
+   "ps": "ðə bˈɜɹd hˈɜɹt ɪts lˈɛft wˈɪŋ ænd kʊd nˌɑt flˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, in Chinese weather is often just “good” or “not good”.",
+   "key": "1121605f",
+   "text": "However, in Chinese weather is often just “good” or “not good”.",
+   "file": "audio/s/R-035/1121605f.opus",
+   "ps": "hWˈɛvəɹ , ɪn ʧˌInˈiz wˈɛðəɹ ɪz ˈɔfᵊn ʤˈʌst “ ɡˈʊd ” ɔɹ “ nˌɑt ɡˈʊd ” ."
+  }
+ ]
+}
