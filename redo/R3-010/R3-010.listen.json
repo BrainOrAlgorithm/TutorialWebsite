@@ -1,0 +1,71 @@
+{
+"id": "R3-010",
+"clips": [
+{
+"kind": "s",
+"key": "5f2bd096",
+"text": "Nose says, \"You are wrong.",
+"ps": "nˈOz sˈɛz , “ jˌu ɑɹ ɹˈɔŋ .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.077,
+"asr": [
+"Noh says you are wrong.",
+"No says you are wrong."
+],
+"said": "n oʊ s ɛ z j uː ɑːɹ ɹ ɑː ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.68,
+"peak": -6.1,
+"level": -22.1,
+"head": -57.9,
+"tail": -84.6,
+"floor": -101.0,
+"pause": 0.09,
+"click": 15.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "035b13b0",
+"text": "Cindy: Well, thanks. Have a good day!",
+"ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Cyndi, well thanks, have a good day."
+],
+"said": "s ɪ n d i w ɛ l θ æ ŋ k s h æ v ɐ ɡ ʊ d d eɪ",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 2.37,
+"peak": -4.6,
+"level": -21.9,
+"head": -76.4,
+"tail": -86.1,
+"floor": -98.9,
+"pause": 0.14,
+"click": 17.0,
+"blip": 0,
+"hiss": [
+[
+"wˈɛl",
+0.78,
+-33.6,
+-38.8
+]
+]
+}
+],
+"alt": {
+"s:5f2bd096": "L0"
+}
+}

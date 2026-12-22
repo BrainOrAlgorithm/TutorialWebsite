@@ -1,0 +1,24 @@
+{
+ "id": "R3-010",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nose says, \"You are wrong.",
+   "key": "5f2bd096",
+   "text": "Nose says, \"You are wrong.",
+   "file": "audio/s/R3-010/5f2bd096.opus",
+   "ps": "nˈOz sˈɛz , “ jˌu ɑɹ ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cindy: Well, thanks. Have a good day!",
+   "key": "035b13b0",
+   "text": "Cindy: Well, thanks. Have a good day!",
+   "file": "audio/s/R3-010/035b13b0.opus",
+   "ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !"
+  }
+ ]
+}
