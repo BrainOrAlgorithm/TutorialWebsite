@@ -49,7 +49,7 @@ for (const id of ids) {
   // 生词在译文里对应的字
   const zw = D.zw || {}; let miss = 0; secs.concat(P.sections.filter((s) => (s.translation || []).length && !secs.includes(s))).forEach((s) => s.translation.forEach((t, i) => (t.words || []).forEach((x) => { const k = `${s.id}|${i + 1}|${x.w}`; if (k in zw) { if (zw[k] && bare(zw[k]).length === 1 && !/#/.test(zw[k]) && String(t.zh).split(zw[k]).length > 2) E.push(`zw “${k}”：“${zw[k]}”在译文里出现好几次，写成 ${zw[k]}#几 说明是第几个`); if (zw[k] && !inZh(t.zh, zw[k])) E.push(`zw “${k}”：“${zw[k]}”不在译文里：${t.zh}`); } else if (t.zh && !w.QCEn.zhOf(x.zh, t.zh)) miss++; }))); if (miss) W.push(`zw：还有 ${miss} 个生词没有对上译文`);
   Object.keys(D).forEach((k) => { if (!known.has(k)) E.push(`多出来的题号：${k}`); });
-  const txt = JSON.stringify(D).match(JARGON); if (txt) E.push("不要用的说法：" + [...new Set(txt)].join("、"));
+  const txt = JSON.stringify(D, (k, v) => (k === "z" ? undefined : v)).match(JARGON); if (txt) E.push("不要用的说法：" + [...new Set(txt)].join("、"));
   console.log(`${E.length ? "✗" : "✓"} ${id}（${n} 题）`); E.forEach((x) => console.log("  " + x)); W.forEach((x) => console.log("  ？" + x)); if (E.length) fail = 1;
 }
 process.exit(fail);

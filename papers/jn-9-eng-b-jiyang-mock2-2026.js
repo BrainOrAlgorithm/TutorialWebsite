@@ -1320,7 +1320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It was such a rainy day and my feet were completely wet!",
-          "zh": "那天真是个雨天，我的脚全湿透了！",
+          "zh": "今天真是个雨天，我的脚全湿透了！",
           "words": [
             {
               "w": "such",
@@ -4950,7 +4950,7 @@ window.JINAN_PAPERS.push({
             "A": "你喜欢马克·吐温吗？",
             "B": "你觉得马克·吐温怎么样？",
             "C": "你觉得这本书怎么样？",
-            "D": "你知道哪些外国作家吗？"
+            "D": "你知道一些外国作家吗？"
           }
         },
         {

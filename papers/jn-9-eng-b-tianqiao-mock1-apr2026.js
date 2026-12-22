@@ -5587,7 +5587,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She was shy and hid in the [[61|corner]], but I sat quietly beside her every day, talking to her patiently and leaving her favorite treats.",
-          "zh": "它很害羞，总是躲在角落里，但我每天都安静地坐在它身边，耐心地和它说话，还给它留下它最爱吃的零食。",
+          "zh": "它很害羞，躲在角落里，但我每天都安静地坐在它身边，耐心地和它说话，还给它留下它最爱吃的零食。",
           "words": [
             {
               "w": "shy",
@@ -6248,7 +6248,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · hide in the corner",
-          "analysis": "**① 语境**：这只小黑猫很害羞，躲在“……”里，但作者每天都安静地坐在它身边。\n**② 空格要求**：空格是名词，与 hid in the 搭配，表示躲藏的地方；害羞、受伤的猫通常缩在角落里，hide in the corner（躲在角落里）是常见表达；下文 sat quietly beside her（坐在它身边）也说明它躲的地方人可以靠近。\n**③ 逐项辨析**：A. wall 墙——in the wall 意为“在墙里面”，猫躲不进墙里；B. door 门——in the door 不合常理；C. corner 角落——hide in the corner 躲在角落里，符合害羞的小猫；D. window 窗户——in the window 意为“在窗口（橱窗）里”，不合语境。只有 C 符合。\n**④ 代入验证**：She was shy and hid in the corner, but I sat quietly beside her every day, talking to her patiently and leaving her favorite treats.（它很害羞，总是躲在角落里，但我每天都安静地坐在它身边，耐心地和它说话，还给它留下它最爱吃的零食。）\n**结论**：填 corner（角落）。官方答案：C。",
+          "analysis": "**① 语境**：这只小黑猫很害羞，躲在“……”里，但作者每天都安静地坐在它身边。\n**② 空格要求**：空格是名词，与 hid in the 搭配，表示躲藏的地方；害羞、受伤的猫通常缩在角落里，hide in the corner（躲在角落里）是常见表达；下文 sat quietly beside her（坐在它身边）也说明它躲的地方人可以靠近。\n**③ 逐项辨析**：A. wall 墙——in the wall 意为“在墙里面”，猫躲不进墙里；B. door 门——in the door 不合常理；C. corner 角落——hide in the corner 躲在角落里，符合害羞的小猫；D. window 窗户——in the window 意为“在窗口（橱窗）里”，不合语境。只有 C 符合。\n**④ 代入验证**：She was shy and hid in the corner, but I sat quietly beside her every day, talking to her patiently and leaving her favorite treats.（它很害羞，躲在角落里，但我每天都安静地坐在它身边，耐心地和它说话，还给它留下它最爱吃的零食。）\n**结论**：填 corner（角落）。官方答案：C。",
           "handout": {
             "core": "shy + hid → 躲在角落里（hide in the corner）。",
             "trap": "介词 in 与 wall / door / window 搭配时意思都不合常理。",

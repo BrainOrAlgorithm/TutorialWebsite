@@ -749,7 +749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She realized that it was normal to lose something we love in our lives. Letting go of the past could lead to new and beautiful experiences in the present.",
-          "zh": "她意识到，人生中失去心爱之物是再正常不过的事。放下过去，才能迎来当下全新而美好的体验。",
+          "zh": "她意识到，人生中失去心爱之物是再正常不过的事。放下过去，就可能迎来当下全新而美好的体验。",
           "words": [
             { "w": "let go of", "pos": "phr.", "zh": "放下；放手" },
             { "w": "lead to", "pos": "phr.", "zh": "带来；通向" }
@@ -1344,7 +1344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|In addition, walking backward is less stressful for our knees.]] It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US. Walking backward also keeps our spines strong, which can help to ease pain in the lower back. This might be why many old people like walking backward.",
-          "zh": "此外，倒走对我们的膝盖压力更小。美国俄勒冈大学的研究人员称，这对经常膝盖疼痛的人很有帮助。倒走还能让我们的脊柱保持强健，有助于缓解下背部疼痛。这或许就是许多老年人喜欢倒走的原因。",
+          "zh": "此外，倒走对我们的膝盖压力更小。美国俄勒冈大学的研究人员称，这可能对经常膝盖疼痛的人有帮助。倒走还能让我们的脊柱保持强健，有助于缓解下背部疼痛。这或许就是许多老年人喜欢倒走的原因。",
           "words": [
             { "w": "stressful", "pos": "adj.", "zh": "有压力的" },
             { "w": "spine", "pos": "n.", "zh": "脊柱" },

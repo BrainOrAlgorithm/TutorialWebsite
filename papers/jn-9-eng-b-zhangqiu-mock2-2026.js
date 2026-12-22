@@ -681,7 +681,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This April, many Chinese students enjoyed their first-ever spring break!",
-          "zh": "今年四月，许多中国学生度过了他们有史以来的第一个春假！",
+          "zh": "今年四月，许多中国学生愉快地度过了他们有史以来的第一个春假！",
           "words": [
             {
               "w": "first-ever",
@@ -6266,7 +6266,7 @@ window.JINAN_PAPERS.push({
               "challenge n. 挑战"
             ]
           },
-          "stemZh": "第 60 空：最后，我们找到了______，并把它修好了。",
+          "stemZh": "第 60 空：最后，我们找到了______，把问题解决了。",
           "optionsZh": {
             "A": "答案",
             "B": "问题",

@@ -1,12 +1,12 @@
 /* 写精讲用的两个小工具，目的是少看、看准。需要本机起着网站（默认 http://127.0.0.1:8123，可用环境变量 BASE 改）。
    node tools/analysis_kit.js pack   <试卷 id> <输出目录>   原卷整理成纯文字 exam.txt（客观题不附答案），配图按题号拼成 fig_*.png
-   node tools/analysis_kit.js review <试卷 id> <输出目录>   原题和精讲逐题并排成 review.txt，精讲里的图解拼成 sol_*.png */
+   node tools/analysis_kit.js review <试卷 id> <输出目录>   原题和精讲逐题并排成 review.txt，精讲里的图解拼成 sol_*.png；最后加 text 只出文字 */
 const fs = require("fs"), path = require("path"), vm = require("vm"), { chromium } = require("playwright");
 const ROOT = path.join(__dirname, ".."), BASE = process.env.BASE || "http://127.0.0.1:8123", [, , mode, id, out] = process.argv;
 fs.mkdirSync(out, { recursive: true });
 const ctx = { window: { JINAN_PAPERS: [] }, console }; vm.createContext(ctx);
-for (const f of [`papers/${id}.js`, mode === "review" ? `analysis/${id}.js` : ""]) if (f) vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), ctx);
-const P = ctx.window.JINAN_PAPERS.find((p) => p.id === id), A = (ctx.window.QC_ANA || {})[id];
+for (const f of [`papers/${id}.js`, mode === "review" && fs.existsSync(path.join(ROOT, `analysis/${id}.js`)) ? `analysis/${id}.js` : ""]) if (f) vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), ctx);
+const P = ctx.window.JINAN_PAPERS.find((p) => p.id === id), A = (ctx.window.QC_ANA || {})[id] || { q: Object.fromEntries(P.sections.flatMap((s) => (s.questions || []).map((q) => [`${s.id}|${q.num}`, q.solution]))) };
 const txt = (t) => String([].concat(t || "").join("\n")).replace(/<br\s*\/?>/g, "\n").replace(/<svg[\s\S]*?<\/svg>/g, "[图]").replace(/<img[^>]*>/g, "[图]").replace(/<(?!\/?(?:u|sup|sub|kai)\b)[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/[ \t]{3,}/g, "  ").replace(/_{4,}/g, "____").replace(/\n{2,}/g, "\n").trim();
 const opt = (o, i) => (typeof o === "string" ? txt(o) : `${o.key || o.label || o.letter || "ABCDEFGH"[i]}. ${txt(o.text || o.content || o.value || o.body || "")}`);
 const nums = {}; P.sections.forEach((s) => (s.questions || []).forEach((q) => { nums[q.num] = (nums[q.num] || 0) + 1; }));
@@ -29,7 +29,7 @@ async function sheets(sel, name, width) {
       const r = e.getBoundingClientRect(); k.style.cssText = `width:${Math.max(150, Math.min(560, Math.round(r.width)))}px;margin:0;float:none;max-width:none`; c.append(k); box.append(c);
     });
     document.body.innerHTML = ""; document.body.style.cssText = "margin:0;background:#fff"; document.body.append(box);
-    await Promise.all([...box.querySelectorAll("img")].map((x) => (x.complete ? 0 : new Promise((r) => { x.onload = x.onerror = r; }))));
+    for (const x of box.querySelectorAll("img")) for (let t = 0; t < 4; t++) { try { await x.decode(); if (x.naturalWidth) break; } catch { const u = x.src; x.removeAttribute("src"); await new Promise((r) => setTimeout(r, 300)); x.src = u; } if (t === 3) x.alt = "图没有加载出来"; }
     return box.children.length;
   }, [sel, width]);
   await p.waitForTimeout(400);
@@ -60,17 +60,18 @@ async function sheets(sel, name, width) {
     P.sections.forEach((s) => {
       L.push(`\n==== ${s.id} ${txt(s.title)}`); if (s.passage) L.push(`〔选文〕\n${txt(s.passage)}`);
       (s.questions || []).forEach((q) => {
-        const x = A.q[keyOf(s, q)] || {}; L.push(`【${keyOf(s, q)}】${txt(q.stem)}`); if ((q.options || []).length) L.push(q.options.map(opt).join("\n"));
-        L.push(`官方答案：${txt(q.answer)}`, `▶答案：${x.answer}`, `　知识点：${kn(x.knowledge)}`); if (x.idea) L.push(`　思路：${x.idea}`);
+        const x = A.q[`${s.id}|${q.num}`] || A.q[keyOf(s, q)] || {}; L.push(`【${keyOf(s, q)}】${txt(q.stem)}`); if ((q.options || []).length) L.push(q.options.map(opt).join("\n"));
+        L.push(`官方答案：${txt(q.answer)}`, `▶答案：${x.answer}`, `　知识点：${kn(x.knowledge)}`); (x.keys || []).forEach((k) => L.push(`　读题：${k.goal ? "〔问〕" : ""}${k.q}${k.src ? `（${k.src}）` : ""} → ${k.m}${(k.at || []).length ? `　@${JSON.stringify(k.at)}` : ""}`)); if (x.idea) L.push(`　思路：${x.idea}`);
         (x.options || []).forEach((o) => L.push(`　${o.key}${o.correct ? "✓" : "✗"} ${o.reason}`)); (x.steps || []).forEach((t, i) => L.push(`　步${i + 1} ${t.title}：${[].concat(t.work || []).join(" ‖ ")}${t.why ? `〔依据〕${t.why}` : ""}`));
-        [["评分", x.scoring], ["易错", x.pitfalls], ["方法", x.summary], ["题目说明", x.stemIssue]].forEach(([k, v]) => { if (v && v.length) L.push(`　${k}：${[].concat(v).join(" ‖ ")}`); });
+        [["关键一步", x.crux], ["结果", x.end && x.end.join(" ")], ["检验", x.check], ["评分", x.scoring], ["易错", x.pitfalls], ["方法", x.summary], ["题目说明", x.stemIssue]].forEach(([k, v]) => { if (v && v.length) L.push(`　${k}：${[].concat(v).join(" ‖ ")}`); });
         (x.figures || []).forEach((f) => L.push(`　图解：${f.caption || ""}；${(f.legend || []).map((g) => g.label).join("；")}`));
       });
       const z = (A.s || {})[s.id]; if (!z) return;
       (z.translation || []).forEach((t) => L.push(`　译 ${t.en}\n　　→ ${t.zh}${(t.words || []).length ? `〔${t.words.map((w) => `${w.w}：${w.zh}`).join("；")}〕` : ""}`));
       if (z.essay) L.push(`\n范文《${z.essay.title}》`, ...z.essay.paras.map(([t, n], i) => `${i + 1}. ${t}\n　　〔点评〕${n || ""}`)); if (z.writingGuide) L.push(`写作指导：${JSON.stringify(z.writingGuide, null, 1).replace(/[{}[\]"]/g, "").replace(/\n\s*,?\s*\n/g, "\n")}`);
     });
-    fs.writeFileSync(path.join(out, "review.txt"), L.join("\n")); const r = await sheets("#examWorkspace .ms-fig-svg", "sol", 1400);
+    fs.writeFileSync(path.join(out, "review.txt"), L.join("\n")); if (process.argv[5] === "text") return console.log(`review.txt ${L.join("\n").length} 字`);
+    const r = await sheets("#examWorkspace .ms-fig-svg", "sol", 1400);
     console.log(`review.txt ${L.join("\n").length} 字；图解 ${r.n} 张，拼成 ${r.files.join(" ") || "0 张"}`); r.bad.forEach((x) => console.log("  图解疑点", x));
   }
 })();

@@ -2,7 +2,28 @@
    “？”开头的是疑点，要逐条看：填空答案与官方写法不同、算式两边算出来不相等、算式没带单位、引号里的话在原卷里找不到、范文重复。
    用法：node tools/check_analysis.js [试卷 id ...] */
 const fs = require("fs"), path = require("path"), vm = require("vm"), ROOT = path.join(__dirname, "..");
-const want = process.argv.slice(2), files = fs.readdirSync(path.join(ROOT, "analysis")).filter((f) => f.endsWith(".js") && (!want.length || want.includes(f.slice(0, -3))));
+const want = process.argv.slice(2), has = new Set(fs.readdirSync(path.join(ROOT, "analysis")).filter((f) => f.endsWith(".js")));
+// 数学早先的解答写在试卷文件的 solution 里，没有 analysis 文件，也一起查
+const files = want.length ? want.map((x) => `${x}.js`) : [...has, ...fs.readdirSync(path.join(ROOT, "papers")).filter((f) => /-math-/.test(f) && !has.has(f) && /"solution": \{/.test(fs.readFileSync(path.join(ROOT, "papers", f), "utf8")))];
+// 读题标色：每个条件的原话、每一处出现的位置都要对得上，而且不能把公式切断
+const whole = (t, x) => { const i = t.indexOf(x); return i >= 0 && !((t.slice(0, i).match(/\$/g) || []).length % 2) && !((x.match(/\$/g) || []).length % 2); };
+function keyErr(num, q, x, cn) {
+  const e = [], K = x.keys || [], S = x.steps || [];
+  if (!K.length) return e;
+  if (K.filter((k) => !k.goal).length > 6) e.push(`${num} 条件超过 6 个`);
+  K.forEach((k) => {
+    if (!k.q || !k.m) return e.push(`${num} 读题里有一条缺 q 或 m`);
+    if (!k.src && !whole(String(q.stem), k.q)) e.push(`${num} 题干里没有这句原话：${k.q}`);
+    if (!cn && !k.goal && !(k.at || []).length) e.push(`${num} 条件“${k.q.slice(0, 20)}”没有写用在哪一步（at）`);
+    (k.at || []).forEach(([w, t]) => {
+      const T = w === "idea" ? [x.idea] : /^[A-H]$/.test(w) ? (x.options || []).filter((o) => o.key === w).map((o) => o.reason) : S[w - 1] ? [].concat(S[w - 1].work || [], S[w - 1].why || "", S[w - 1].title || "") : [];
+      if (!t || !T.some((y) => whole(String(y || ""), t))) e.push(`${num} 第 ${w} 步里找不到：${t}`);
+    });
+  });
+  if (!cn && S.length > 1 && !(x.crux >= 1 && x.crux <= S.length)) e.push(`${num} 没有写关键一步 crux`);
+  if (x.end && !(S[x.end[0] - 1] && [].concat(S[x.end[0] - 1].work || []).some((y) => whole(String(y), x.end[1])))) e.push(`${num} 结果 end 找不到：${x.end[1]}`);
+  return e;
+}
 const strip = (t) => String(t).replace(/<sup>.*?<\/sup>/g, "").replace(/<[^>]+>/g, "").replace(/[\s\u3000①-⑳“”‘’'",，。：；、！？!?;:.…（）()《》\-—|]/g, "");
 const katex = require(path.join(ROOT, "vendor/katex/katex.min.js"));
 // 把 $…$ 里只含数字的算式重算一遍；带字母的跳过
@@ -33,21 +54,24 @@ const essays = {};
 fs.readdirSync(path.join(ROOT, "analysis")).forEach((f) => { const t = fs.readFileSync(path.join(ROOT, "analysis", f), "utf8").match(/essay:\s*\{\s*title:\s*"([^"]+)"/); if (t) (essays[t[1]] = essays[t[1]] || []).push(f.slice(0, -3)); });
 for (const f of files) {
   const id = f.slice(0, -3), ctx = { window: {} }; ctx.window.JINAN_PAPERS = []; vm.createContext(ctx);
-  for (const p of [`papers/${id}.js`, `analysis/${f}`]) vm.runInContext(fs.readFileSync(path.join(ROOT, p), "utf8"), ctx);
-  const P = ctx.window.JINAN_PAPERS.find((x) => x.id === id), A = ctx.window.QC_ANA[id], e = [], w = [], used = new Set();
+  for (const p of [`papers/${id}.js`, has.has(f) ? `analysis/${f}` : ""]) if (p) vm.runInContext(fs.readFileSync(path.join(ROOT, p), "utf8"), ctx);
+  const P = ctx.window.JINAN_PAPERS.find((x) => x.id === id), A = (ctx.window.QC_ANA || {})[id] || { q: Object.fromEntries(P.sections.flatMap((s) => (s.questions || []).filter((q) => q.solution).map((q) => [`${s.id}|${q.num}`, q.solution]))) }, e = [], w = [], used = new Set();
   if (!P || !A) { console.log(id, "缺少试卷或精讲"); bad++; continue; }
-  const phy = /物理/.test(P.subject), all = strip(P.sections.map((s) => [s.title, s.instruction, s.passage, s.optionBank, ...(s.questions || []).map((q) => [q.stem, (q.options || []).map((o) => (typeof o === "string" ? o : Object.values(o).join(""))), q.answer])]).flat(9).join("")).replace(/[*_<>\[\]]/g, "");
+  const phy = /物理|化学/.test(P.subject), math = /数学/.test(P.subject), all = strip(P.sections.map((s) => [s.title, s.instruction, s.passage, s.optionBank, ...(s.questions || []).map((q) => [q.stem, (q.options || []).map((o) => (typeof o === "string" ? o : Object.values(o).join(""))), q.answer])]).flat(9).join("")).replace(/[*_<>\[\]]/g, "");
   P.sections.forEach((s) => (s.questions || []).forEach((q) => {
     const k = A.q[`${s.id}|${q.num}`] ? `${s.id}|${q.num}` : String(q.num), x = A.q[k];
     if (!x) return e.push(`缺第 ${q.num} 题`);
+    e.push(...keyErr(q.num, q, x, /语文/.test(P.subject))); if (!(x.keys || []).length && !/语文/.test(P.subject)) w.push(`${q.num} 没有读题 keys`);
     if (used.has(k)) e.push(`题号重复 ${k}，请改用 "大题id|题号"`); used.add(k);
     if (!x.answer || !(x.knowledge || []).length) e.push(`${q.num} 缺答案或知识点`);
     if ((q.options || []).length) {
-      const norm = (v) => String(v).replace(/[^A-H]/g, "").split("").sort().join("");
+      const norm = (v) => (math ? (String(v).trim().match(/^[A-H]/) || [""])[0] : String(v).replace(/[^A-H]/g, "").split("").sort().join(""));
       if (norm(x.answer) !== norm(q.answer)) e.push(`${q.num} 答案 ${x.answer} ≠ ${q.answer}`);
       if (x.options) {
         const pick = (v) => x.options.filter((o) => o.correct === v).map((o) => o.key).sort().join("");
-        const neg = /不正确|不恰当|错误的|有误|不符合|不属于|不同的一项|没有语病以外|不相符|不合理|不准确|不能/.test(q.stem);
+        const neg = /不正确|不恰当|错误的|有误|不符合|不属于|不同的一项|没有语病以外|不相符|不合理|不准确|不能/.test(strip(String(q.stem)));
+        const no = /(?:不正确|不恰当|错误|有误|不符合|不属于|不相符|不合理|不准确|不能[^，。；]{0,24}|不当)(?:的|的一项|的一组)?(?:是|有|为)?[（(\s　]*[)）]?\s*[。.]?\s*$/.test(strip(String(q.stem)).replace(/[*_]/g, "")); // 选“不正确”的题：答案项写 ✗，说得对的几项写 ✓
+        if (no && norm(q.answer) === pick(true)) e.push(`${q.num} ✓✗ 标反了：✓ 表示这一项说得对，本题要选的是说错的那一项`);
         if (x.options.length !== q.options.length) e.push(`${q.num} 选项数不符`);
         if (norm(q.answer) !== pick(true) && !(neg && norm(q.answer) === pick(false))) e.push(`${q.num} 逐项判断与答案不一致`);
       }
@@ -55,9 +79,10 @@ for (const f of files) {
     const t = JSON.stringify(x); if ((t.match(/\$/g) || []).length % 2) e.push(`${q.num} 公式 $ 不成对`);
     for (const m of t.replace(/\\\\/g, "\\").matchAll(/\$([^$]+)\$/g)) { try { katex.renderToString(m[1], { throwOnError: true, strict: false }); } catch (x) { e.push(`${q.num} 公式写错：${m[1].slice(0, 60)}`); } }
     if (!(q.options || []).length && String(q.answer || "").length <= 40 && !["draw", "self"].includes(q.mode)) { const n = (v) => strip(String(v).replace(/\\(?:text|mathrm)|\\,|[${}_^\\]/g, "").replace(/times/g, "×").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉⁻]/g, (c) => { const i = "⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉".indexOf(c); return i < 0 ? "" : String(i % 10); })).toLowerCase(), a = n(x.answer), b = String(q.answer).split("|").concat(q.accept || []).map(n).filter(Boolean); if (!b.some((y) => a === y || a.includes(y) || y.includes(a))) w.push(`${q.num} 答案“${x.answer}”，官方“${q.answer}”`); }
-    if (phy) sums(t.replace(/\\\\/g, "\\")).forEach((y) => w.push(`${q.num} ${y}`));
+    if (math) sums(t.replace(/\\\\/g, "\\")).filter((y) => /不相等/.test(y)).forEach((y) => w.push(`${q.num} ${y}`));
+    else if (phy) sums(t.replace(/\\\\/g, "\\")).forEach((y) => w.push(`${q.num} ${y}`));
     else for (const m of [x.idea, x.answer, ...(x.options || []).map((o) => o.reason), ...(x.steps || []).map((y) => [].concat(y.work, y.why || "").join(""))].join("\n").matchAll(/“([^”]{8,})”/g)) { const y = strip(m[1]).replace(/\*/g, ""); if (y.length > 7 && !m[1].split(/……|\.\.\./).every((z) => all.includes(strip(z).replace(/\*/g, "")))) w.push(`${q.num} 引文不在原卷里：“${m[1].slice(0, 36)}”`); }
-    if ((x.knowledge || []).length > 2) w.push(`${q.num} 知识点超过 2 条`);
+    if ((x.knowledge || []).length > (math ? 4 : 2)) w.push(`${q.num} 知识点太多`);
     if ((x.options || []).some((o) => String(o.reason || "").length < 5)) w.push(`${q.num} 有选项理由太短`);
     if (/绝杀|秒杀|满分模板|名师精析|雷达/.test(t)) e.push(`${q.num} 有口号式用语`);
   }));

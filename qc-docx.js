@@ -9,7 +9,7 @@
 
   // ---------- 文字的样子 ----------
   const TAG = { STRONG: { b: 1 }, B: { b: 1 }, TH: { b: 1 }, EM: { i: 1 }, I: { i: 1 }, VAR: { i: 1 }, U: { u: "single" }, SUB: { va: "subscript" }, SUP: { va: "superscript" }, MARK: { shd: "FFF0B8" } };
-  const SPAN = { "qc-dot": { em: "dot" }, "qc-wavy": { u: "wave" }, "qc-udouble": { u: "double" }, "qc-kai": { f: KAI }, "qc-song": { f: SONG }, "qc-hei": { f: HEI, b: 1 }, "qc-fang": { f: FANG }, "qc-qbox": { box: 1 }, "alt-ans-note": { c: "64748B" }, "en-gl": { c: "64748B" }, "en-ar": { i: 0, c: "1D4ED8" }, "en-ty": { b: 1, c: "1D4ED8" }, c1: { shd: "FFE7A3" }, c2: { shd: "CFE4FF" }, c3: { shd: "FFD9DD" }, c4: { shd: "E3D8FB" }, c5: { shd: "FFD8B3" }, c6: { shd: "C4ECEC" }, l1: { u: "single", uc: "E0A800" }, l2: { u: "single", uc: "3F7FDB" }, l3: { u: "single", uc: "E0667F" }, l4: { u: "single", uc: "8D68DD" }, l5: { u: "single", uc: "E58A3A" }, l6: { u: "single", uc: "2FA3A3" }, "en-fill": { b: 1, u: "single", c: "047857" }, "ev-n": { b: 1, c: "92400E", va: "superscript" }, big: { b: 1, sz: 22 }, lab: { b: 1, c: "1D4ED8" }, ans: { b: 1, c: "047857" }, bad: { c: "B91C1C" }, dim: { c: "64748B" }, tag: { c: "92400E" }, "wg-wrong": { c: "B91C1C" }, "wg-right": { c: "047857" } };
+  const SPAN = { "qc-dot": { em: "dot" }, "qc-wavy": { u: "wave" }, "qc-udouble": { u: "double" }, "qc-kai": { f: KAI }, "qc-song": { f: SONG }, "qc-hei": { f: HEI, b: 1 }, "qc-fang": { f: FANG }, "qc-qbox": { box: 1 }, "ms-pick": { b: 1, c: "15803D" }, "alt-ans-note": { c: "64748B" }, "en-gl": { c: "64748B" }, "en-ar": { i: 0, c: "1D4ED8" }, kn: { i: 0, b: 1, c: "1D4ED8" }, kg: { shd: "", u: "single" }, ke: { shd: "", b: 1, c: "047857" }, "ms-crux": { b: 1, c: "C2410C" }, "ms-src": { c: "64748B" }, "en-ty": { b: 1, c: "1D4ED8" }, c1: { shd: "FFE7A3" }, c2: { shd: "CFE4FF" }, c3: { shd: "FFD9DD" }, c4: { shd: "E3D8FB" }, c5: { shd: "FFD8B3" }, c6: { shd: "C4ECEC" }, l1: { u: "single", uc: "E0A800" }, l2: { u: "single", uc: "3F7FDB" }, l3: { u: "single", uc: "E0667F" }, l4: { u: "single", uc: "8D68DD" }, l5: { u: "single", uc: "E58A3A" }, l6: { u: "single", uc: "2FA3A3" }, "en-fill": { b: 1, u: "single", c: "047857" }, "ev-n": { b: 1, c: "92400E", va: "superscript" }, big: { b: 1, sz: 22 }, lab: { b: 1, c: "1D4ED8" }, ans: { b: 1, c: "047857" }, bad: { c: "B91C1C" }, dim: { c: "64748B" }, tag: { c: "92400E" }, "wg-wrong": { c: "B91C1C" }, "wg-right": { c: "047857" } };
   const rPr = (r) => `<w:rPr>${r.f ? `<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:eastAsia="${r.f}"/>` : ""}${r.b ? "<w:b/>" : ""}${r.i ? "<w:i/>" : ""}${r.c ? `<w:color w:val="${r.c}"/>` : ""}${r.sz ? `<w:sz w:val="${r.sz}"/><w:szCs w:val="${r.sz}"/>` : ""}${r.hl ? `<w:highlight w:val="${r.hl}"/>` : ""}${r.u ? `<w:u w:val="${r.u}"${r.uc ? ` w:color="${r.uc}"` : ""}/>` : ""}${r.box ? '<w:bdr w:val="single" w:sz="4" w:space="0" w:color="auto"/>' : ""}${r.shd ? `<w:shd w:val="clear" w:color="auto" w:fill="${r.shd}"/>` : ""}${r.va ? `<w:vertAlign w:val="${r.va}"/>` : ""}${r.em ? `<w:em w:val="${r.em}"/>` : ""}</w:rPr>`;
   const run = (t, r) => (t ? ((t = t.replace(/ʼ/g, "’").replace(/（[ \u3000]+）/g, "（\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0）")), `<w:r>${rPr(r)}<w:t xml:space="preserve">${esc(t)}</w:t></w:r>`) : "");
 
@@ -61,9 +61,13 @@
     try {
       const h = window.katex.renderToString(tex, { output: "mathml", throwOnError: true, strict: "ignore", macros: { "\\cong": "\\mathrel{\\text{≌}}", "\\sim": "\\mathrel{\\text{∽}}" } });
       const d = new DOMParser().parseFromString(h, "text/html").querySelector("math");
-      return `<m:oMath>${omml(d)}</m:oMath>`;
+      const lead = /^\s*(?:=|≠|≈|<|>|≤|≥)/.test(d.querySelector("mrow") ? d.querySelector("mrow").textContent : "") ? mt("\u200b", "text") : ""; // 以等号开头的一行：前面垫一个零宽字符，别的软件打开也不会把等号认成别的符号
+      return `<m:oMath>${lead}${omml(d)}</m:oMath>`;
     } catch { return run(tex, {}); }
   }
+
+  // 公式在标了颜色的词句里，底色和字色跟着走
+  const tint = (x, r) => (r.shd || r.c === "047857" ? x.replace(/(<w:rFonts w:ascii="Cambria Math"[^>]*\/>)(<w:sz [^>]*\/><w:szCs [^>]*\/>)/g, `$1${r.c ? `<w:color w:val="${r.c}"/>` : ""}$2${r.shd ? `<w:shd w:val="clear" w:color="auto" w:fill="${r.shd}"/>` : ""}`) : x);
 
   // ---------- 图片 ----------
   const toURL = (b) => new Promise((r) => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(b); });
@@ -96,8 +100,8 @@
     if (n.nodeType === 3) return run(n.data.replace(/[\n\r]+/g, ""), r);
     if (n.nodeType !== 1) return "";
     SZ = r.sz || 21;
-    if (n.dataset && n.dataset.tex !== undefined) return formula(n.dataset.tex);
-    if (n.classList.contains("fr")) return `<m:oMath><m:f><m:num>${mt(n.children[0].textContent, true)}</m:num><m:den>${mt(n.children[1].textContent, true)}</m:den></m:f></m:oMath>`;
+    if (n.dataset && n.dataset.tex !== undefined) return tint(formula(n.dataset.tex), r);
+    if (n.classList.contains("fr")) return tint(`<m:oMath><m:f><m:num>${mt(n.children[0].textContent, true)}</m:num><m:den>${mt(n.children[1].textContent, true)}</m:den></m:f></m:oMath>`, r);
     if (n.classList.contains("tab")) return "<w:r><w:tab/></w:r>";
     if (n.classList.contains("pic")) { try { return await picture(n, st); } catch { return run("（配图没有加载出来）", { c: "B91C1C" }); } }
     let q = { ...r, ...(TAG[n.tagName] || {}) }; if (n.dataset.p) q.shd = "FFF8E1"; if (n.dataset.c && /^[0-9a-f]{6}$/i.test(n.dataset.c)) q.c = n.dataset.c; if (n.classList.contains("en-fill")) q.shd = ""; n.classList.forEach((c) => { if (SPAN[c]) q = { ...q, ...SPAN[c] }; });
@@ -138,7 +142,7 @@
     root.querySelectorAll(".passage mark").forEach((x) => { x.dataset.p = "1"; });
     const D = root.ownerDocument, all = (q, e) => [...(e || root).querySelectorAll(q)], mk = (h, c, tag) => { const x = D.createElement(tag || "p"); if (c) x.className = c; x.innerHTML = h; return x; }, TAB = '<i class="tab"></i>';
     all("figure").forEach((f) => { const g = f.querySelector(".x-fig-in, .ms-fig-svg") || f, m = g.querySelector("svg, img"), cap = f.querySelector("figcaption"); if (!m) return f.remove(); const o = mk("", "", "div"), pic = mk("", "pic", "span"), q = mk(""); pic.dataset.w = String(Math.min(400, parseInt(f.style.getPropertyValue("--fw"), 10) || 330)); pic.append(m); q.dataset.jc = "center"; q.append(pic); o.append(q); if (cap) { const L = all(".ms-legend li", cap).map((x) => { const w = x.querySelector(".ms-swatch"), k = w && w.style.getPropertyValue("--c").trim(); return `<span data-c="${(k || "#64748b").replace("#", "")}">■</span> ${x.lastElementChild.innerHTML}`; }).join("　"), t = cap.querySelector("p"); [L, t ? t.innerHTML : ""].filter(Boolean).forEach((h) => { const c = mk(`<span class="dim">${h}</span>`); c.dataset.jc = "center"; o.append(c); }); } f.replaceWith(o); });
-    all("button, .sr, .say-btn").forEach((x) => x.remove());
+    all("button, .sr, .say-btn").forEach((x) => x.remove()); all(".kn").forEach((x) => { x.textContent += " "; }); all(".ms-to, .x-ansb").forEach((x) => x.before("　")); all(".ms-crux").forEach((x) => { x.textContent = "　【关键一步】"; }); all(".ms-pick").forEach((x) => { x.textContent = "【选它】"; }); all(".ms-src").forEach((x) => { x.textContent = `（${x.textContent}）`; });
     all("i.cn-fen").forEach((x) => x.replaceWith(mk(`（${x.textContent}）`, "dim", "span")));
     // 每一块变成 [类名, 内容] 的列表
     const items = (e) => {
@@ -149,6 +153,7 @@
         flush();
         if (c.contains("cn-pt")) out.push(["row", n.innerHTML]);
         else if (n.tagName === "DL") [...n.children].forEach((d) => { const t = d.querySelector("dt"), v = d.querySelector("dd"); out.push(["row", `${t ? `<b>${t.innerHTML}</b>　` : ""}${v ? v.innerHTML : ""}`]); });
+        else if (c.contains("ms-keys")) [...n.children].forEach((li) => out.push(["row", li.innerHTML]));
         else if (c.contains("ms-steps")) [...n.children].forEach((li) => { const no = li.querySelector(".ms-no"), b = li.lastElementChild; [...b.childNodes].forEach((x) => { if (x.nodeType !== 1) { if (x.nodeType === 3 && x.data.trim()) out.push(["work", esc(x.data)]); return; } if (x.tagName === "H5") out.push(["row", `<b>${no ? `${no.textContent}. ` : ""}${x.innerHTML}</b>`]); else if (x.classList.contains("ms-why")) { const k = x.querySelector("span"); if (k) { k.className = "tag"; k.textContent += "　"; } out.push(["work", x.innerHTML]); } else if (/^(DIV|TABLE|UL)$/.test(x.tagName) && x.querySelector("table, p") || x.tagName === "TABLE") out.push(["", x.outerHTML]); else out.push(["work", x.innerHTML]); }); });
         else if (c.contains("en-ev")) { // 依据句：第几段第几句 → 英文 → 中文
           const b = n.querySelector(".en-loc b"), x = n.querySelector(".en-loc > span"); out.push(["loc", `<b class="lab">${b.innerHTML}</b>${x ? `　<span class="dim">${x.innerHTML}</span>` : ""}`]); out.push(["ev", n.querySelector(".en-s").innerHTML]); const z = n.querySelector(".en-zh"); if (z) out.push(["evz", z.innerHTML]); }
@@ -165,7 +170,7 @@
       }
       flush(); return out;
     };
-    const put = (el, lab, cls, list) => { let first = true; const f = D.createDocumentFragment(); (list.length ? list : [["row", ""]]).forEach(([c, h]) => { if (!c) { if (first) f.append(mk(`<span class="${cls}">${lab}</span>`, "row")); first = false; const d = mk(h, "", "div"); f.append(d); return; } if (/^(ev|evz|so|optc)$/.test(c) && !first) { f.append(mk(h, c)); return; } if (c === "loc") { const y = mk(first ? `<span class="${cls}">${lab}</span>${TAB}${h}` : h, first ? "row" : "row cont"); y.dataset.keep = "1"; f.append(y); first = false; return; } const head = first ? `<span class="${cls}">${lab}</span>` : ""; f.append(mk(c === "work" && !first ? h : c === "row" && !first ? h : `${head}${TAB}${h}`, c === "work" && first ? "row" : c === "row" && !first ? "row cont" : c)); first = false; }); el.replaceWith(f); };
+    const put = (el, lab, cls, list) => { let first = true; const f = D.createDocumentFragment(); (list.length ? list : [["row", ""]]).forEach(([c, h]) => { if (!c) { if (first) { const y = mk(`<span class="${cls}">${lab}</span>`, "row"); y.dataset.keep = "1"; f.append(y); } first = false; const d = mk(h, "", "div"); f.append(d); return; } if (/^(ev|evz|so|optc)$/.test(c) && !first) { f.append(mk(h, c)); return; } if (c === "loc") { const y = mk(first ? `<span class="${cls}">${lab}</span>${TAB}${h}` : h, first ? "row" : "row cont"); y.dataset.keep = "1"; f.append(y); first = false; return; } const head = first ? `<span class="${cls}">${lab}</span>` : ""; f.append(mk(c === "work" && !first ? h : c === "row" && !first ? h : `${head}${TAB}${h}`, c === "work" && first ? "row" : c === "row" && !first ? "row cont" : c)); first = false; }); el.replaceWith(f); };
     all(".x-ana").forEach((a) => {
       all(".x-ans", a).forEach((x) => { const k = x.firstElementChild.textContent; x.firstElementChild.remove(); if (x.children.length === 1 && x.firstElementChild.tagName === "STRONG") x.innerHTML = x.firstElementChild.innerHTML; put(x, k, "ans", items(x)); });
       all(".x-ansfig", a).forEach((x) => { const b = x.querySelector(".x-lab"); if (b) b.replaceWith(mk(`<span class="lab">${b.textContent}</span>`, "row")); });
@@ -193,7 +198,8 @@
   const tbl = (rows, W, line, h) => `<w:tbl><w:tblPr><w:tblW w:w="${W.reduce((a, b) => a + b, 0)}" w:type="dxa"/><w:jc w:val="center"/>${line ? `<w:tblBorders>${["top", "left", "bottom", "right", "insideH", "insideV"].map((k) => border(k, line, 4, 0)).join("")}</w:tblBorders>` : ""}<w:tblLayout w:type="fixed"/><w:tblCellMar><w:left w:w="70" w:type="dxa"/><w:right w:w="70" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>${W.map((w) => `<w:gridCol w:w="${w}"/>`).join("")}</w:tblGrid>${rows.map((r) => `<w:tr><w:trPr><w:cantSplit/>${h ? `<w:trHeight w:val="${h}" w:hRule="exact"/>` : ""}</w:trPr>${r}</w:tr>`).join("")}</w:tbl>${para("", { line: 120 })}`;
   async function table(el, p, r, st) {
     const rows = [...el.rows], n = Math.max(1, ...rows.map((x) => x.cells.length)), len = Array(n).fill(4);
-    rows.forEach((x) => [...x.cells].forEach((c, i) => { len[i] = Math.max(len[i], Math.min(34, c.textContent.trim().length + 2)); }));
+    // 有配图的格子至少和图一样宽（1 像素 = 15，字宽按 230 算）
+    rows.forEach((x) => [...x.cells].forEach((c, i) => { const g = [...c.querySelectorAll(".pic")], t = g.reduce((a, y) => a - y.textContent.length, c.textContent.length); len[i] = Math.max(len[i], Math.min(34, t + 2), ...g.map((y) => Math.ceil(((+y.dataset.w || 260) * 15 + 260) / 230))); }));
     const sum = len.reduce((a, b) => a + b, 0), full = Math.min(PW - 200, el.classList.contains("score-tbl") ? PW - 200 : sum * 230), W = len.map((x) => Math.round((x / sum) * full)), out = [];
     for (const x of rows) { let o = ""; for (let i = 0; i < n; i++) { const c = x.cells[i], th = c && c.tagName === "TH"; o += cell(c ? await blocks(c, { jc: c.textContent.length > 22 ? "left" : "center", line: 290 }, { ...r, sz: 20, ...(th ? { b: 1 } : {}) }, st) : "", W[i], { shd: th ? "F1F5F9" : "" }); } out.push(o); }
     return tbl(out, W, "64748B");

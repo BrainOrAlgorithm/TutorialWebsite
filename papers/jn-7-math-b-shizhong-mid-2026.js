@@ -262,14 +262,33 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "A. $(4x-3y)(3y-4x)$",
             "knowledge": [
-              { "name": "平方差公式的识别标准", "content": "$(a+b)(a-b)=a^2-b^2$：两个二项式相乘时，必须恰好有一组对应项**完全相同**，另一组对应项**互为相反数**。" }
+              {
+                "name": "平方差公式的识别标准",
+                "content": "$(a+b)(a-b)=a^2-b^2$：两个二项式相乘时，必须恰好有一组对应项**完全相同**，另一组对应项**互为相反数**。"
+              }
             ],
             "idea": "逐项把两个括号里的两项对齐比较符号，找出不是“一同、一反”的那一项。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$(4x-3y)(3y-4x)=-(4x-3y)^2$，两项都互为相反数（全反），只能用完全平方公式，不能用平方差公式，符合题意。" },
-              { "key": "B", "correct": false, "reason": "$-4x$ 相同，$+3y$ 与 $-3y$ 互为相反数，可用平方差公式得 $16x^2-9y^2$。" },
-              { "key": "C", "correct": false, "reason": "$2y$ 相同，$-\\dfrac{1}{4}x$ 与 $+\\dfrac{1}{4}x$ 互为相反数，可用平方差公式得 $4y^2-\\dfrac{1}{16}x^2$。" },
-              { "key": "D", "correct": false, "reason": "调整顺序为 $(2x+3y)(2x-3y)$，$2x$ 相同，$\\pm 3y$ 互为相反数，可用平方差公式得 $4x^2-9y^2$。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$(4x-3y)(3y-4x)=-(4x-3y)^2$，两项都互为相反数（全反），只能用完全平方公式，不能用平方差公式，符合题意。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "$-4x$ 相同，$+3y$ 与 $-3y$ 互为相反数，可用平方差公式得 $16x^2-9y^2$。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "$2y$ 相同，$-\\dfrac{1}{4}x$ 与 $+\\dfrac{1}{4}x$ 互为相反数，可用平方差公式得 $4y^2-\\dfrac{1}{16}x^2$。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "调整顺序为 $(2x+3y)(2x-3y)$，$2x$ 相同，$\\pm 3y$ 互为相反数，可用平方差公式得 $4x^2-9y^2$。"
+              }
             ],
             "steps": [
               {
@@ -281,7 +300,9 @@ window.JINAN_PAPERS.push({
               }
             ],
             "check": "展开检验 A 项：$-(16x^2-24xy+9y^2)=-16x^2+24xy-9y^2$，含交叉项 $24xy$，确非平方差 ✓。",
-            "pitfalls": ["错把 $(4x-3y)(3y-4x)$ 看成一正一负套平方差公式；或看漏题干“不能”二字。"],
+            "pitfalls": [
+              "错把 $(4x-3y)(3y-4x)$ 看成一正一负套平方差公式；或看漏题干“不能”二字。"
+            ],
             "summary": "二项式相乘先比两项符号：“一同、一反”平方差，“全同、全反”完全平！"
           }
         },
@@ -308,14 +329,33 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "C. $\\angle B=\\angle D$",
             "knowledge": [
-              { "name": "全等三角形的判定方法", "content": "一般三角形全等判定仅有 $\\text{SSS}$、$\\text{SAS}$、$\\text{ASA}$、$\\text{AAS}$ 四种；$\\text{SSA}$（边边角）与 $\\text{AAA}$（角角角）均**不能**判定三角形全等。" }
+              {
+                "name": "全等三角形的判定方法",
+                "content": "一般三角形全等判定仅有 $\\text{SSS}$、$\\text{SAS}$、$\\text{ASA}$、$\\text{AAS}$ 四种；$\\text{SSA}$（边边角）与 $\\text{AAA}$（角角角）均**不能**判定三角形全等。"
+              }
             ],
             "idea": "标出已有两边 $AD=BC$ 与公共边 $AC=CA$，观察各选项补充的边或角与这两边的相对位置。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$AD\\parallel BC\\Rightarrow \\angle DAC=\\angle BCA$（内错角），满足 $\\text{SAS}$，能判定全等。" },
-              { "key": "B", "correct": false, "reason": "$AB=CD$ 补齐第三边，满足 $\\text{SSS}$，能判定全等。" },
-              { "key": "C", "correct": true, "reason": "$\\angle B=\\angle D$ 是公共边 $AC$ 的对角而非夹角，构成 $\\text{SSA}$，不能判定全等，符合题意。" },
-              { "key": "D", "correct": false, "reason": "$\\angle DAC=\\angle BCA$ 恰好是已知两边的夹角，满足 $\\text{SAS}$，能判定全等。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "$AD\\parallel BC\\Rightarrow \\angle DAC=\\angle BCA$（内错角），满足 $\\text{SAS}$，能判定全等。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "$AB=CD$ 补齐第三边，满足 $\\text{SSS}$，能判定全等。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$\\angle B=\\angle D$ 是公共边 $AC$ 的对角而非夹角，构成 $\\text{SSA}$，不能判定全等，符合题意。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "$\\angle DAC=\\angle BCA$ 恰好是已知两边的夹角，满足 $\\text{SAS}$，能判定全等。"
+              }
             ],
             "steps": [
               {
@@ -328,7 +368,9 @@ window.JINAN_PAPERS.push({
               }
             ],
             "check": "注意 A 项与 D 项本质等价（$AD\\parallel BC\\Rightarrow\\angle DAC=\\angle BCA$），单项选择必同错，直接缩小范围到 B、C ✓。",
-            "pitfalls": ["凭图形看着像平行四边形就误以为 $\\angle B=\\angle D$ 一定能证全等。"],
+            "pitfalls": [
+              "凭图形看着像平行四边形就误以为 $\\angle B=\\angle D$ 一定能证全等。"
+            ],
             "summary": "“添条件判全等”先找公共边/公共角，看到“两边加对角（SSA）”立刻亮红灯！"
           }
         },

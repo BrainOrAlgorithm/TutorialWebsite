@@ -5907,7 +5907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He even followed the TV car for over 100 [[71|kilometers]] in the heavy rain.",
-          "zh": "他甚至在大雨中跟着电视台的车走了 100 多公里。",
+          "zh": "他甚至在大雨中骑着车，跟着电视台的车跑了 100 多公里。",
           "words": [
             {
               "w": "follow",
@@ -6235,7 +6235,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 名词复数",
-          "analysis": "**① 句子结构**：for over 100 ______ 表示跟随的距离，空格是名词，受数词 over 100（一百多）修饰。\n**② 判断形式**：kilometer（千米、公里）是可数名词；over 100 远远大于一，要用复数形式。\n**③ 得出答案**：kilometer → kilometers（直接加 -s；英式拼写 kilometres 同样正确）。\n**④ 代入验证**：He even followed the TV car for over 100 kilometers in the heavy rain.（他甚至在大雨中跟着电视台的车走了 100 多公里。）\n**结论**：官方答案：kilometers。",
+          "analysis": "**① 句子结构**：for over 100 ______ 表示跟随的距离，空格是名词，受数词 over 100（一百多）修饰。\n**② 判断形式**：kilometer（千米、公里）是可数名词；over 100 远远大于一，要用复数形式。\n**③ 得出答案**：kilometer → kilometers（直接加 -s；英式拼写 kilometres 同样正确）。\n**④ 代入验证**：He even followed the TV car for over 100 kilometers in the heavy rain.（他甚至在大雨中骑着车，跟着电视台的车跑了 100 多公里。）\n**结论**：官方答案：kilometers。",
           "handout": {
             "core": "数词大于一 + 可数名词 → 复数。",
             "trap": "over 100 是“一百多”，不要因为 100 是一个整数就用单数。",

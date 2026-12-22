@@ -274,10 +274,26 @@ window.JINAN_PAPERS.push({
             ],
             "idea": "对角条件用三角形内角和 $180^\\circ$ 算出最大角是否为 $90^\\circ$；对边条件验证两短边平方和是否等于最长边平方。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$\\angle A=\\angle B+\\angle C$ 且 $\\angle A+\\angle B+\\angle C=180^\\circ \\Rightarrow 2\\angle A=180^\\circ \\Rightarrow \\angle A=90^\\circ$，是直角三角形。" },
-              { "key": "B", "correct": true, "reason": "设三角为 $3x,4x,5x$，由 $12x=180^\\circ$ 得 $x=15^\\circ$，最大角 $\\angle C=75^\\circ\\ne90^\\circ$，是锐角三角形，不是直角三角形。" },
-              { "key": "C", "correct": false, "reason": "移项得 $b^2+c^2=a^2$，满足勾股定理逆定理，是以 $a$ 为斜边的直角三角形。" },
-              { "key": "D", "correct": false, "reason": "$9^2+40^2=81+1600=1681=41^2$，满足勾股定理逆定理，是直角三角形。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "$\\angle A=\\angle B+\\angle C$ 且 $\\angle A+\\angle B+\\angle C=180^\\circ \\Rightarrow 2\\angle A=180^\\circ \\Rightarrow \\angle A=90^\\circ$，是直角三角形。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "设三角为 $3x,4x,5x$，由 $12x=180^\\circ$ 得 $x=15^\\circ$，最大角 $\\angle C=75^\\circ\\ne90^\\circ$，是锐角三角形，不是直角三角形。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "移项得 $b^2+c^2=a^2$，满足勾股定理逆定理，是以 $a$ 为斜边的直角三角形。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "$9^2+40^2=81+1600=1681=41^2$，满足勾股定理逆定理，是直角三角形。"
+              }
             ],
             "steps": [
               {

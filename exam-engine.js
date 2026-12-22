@@ -78,25 +78,38 @@
 
   // 数学、物理题干里的简单分数写成上下结构，变量与点名用数学斜体，与解析里的公式和印刷试卷保持一致
   const NOT_VAR = new Set(["SAS", "ASA", "AAS", "SSS", "HL", "SSA", "AAA", "SA", "AA", "PK", "AI", "APP", "NBA", "CBA", "VR", "GPS", "KTV", "ETC", "PC", "DNA", "PM", "AM", "AQI"]);
+  let optTalk = false; // 正在排选择题的讲解，而且题里没有用 A～D 给点命名
   function mathy(html) {
     const sub = subjectNow();
     if (sub !== "数学" && sub !== "物理") return html;
+    if (sub === "数学") html = html.replace(/&#39;/g, "'").replace(/&lt;/g, "＜").replace(/&gt;/g, "＞"); // 带撇的字母 A′ 和后面的算式连在一起认
     return html.split(/(<[^>]+>|&[a-z#0-9]+;)/).map((t, i) => {
       if (i % 2 || !t) return t;
       if (sub === "数学") {
-        t = t.replace(/(^|[^\w√)\]²³⁴°′π.\/⁰¹⁻])(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(\d*√\d+|\d{1,4}[a-z]?|[a-zπ]))\/(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(√\d+|\d{1,4}))(?![\w√(\/²³⁴π]|\.\d)/g, (m, a, n1, n2, d1, d2) => (n2 && d2 && +n2 > 1900 && +d2 <= 31 ? m : `${a}\u0001${n1 || n2}\u0002${d1 || d2}\u0003`));
+        if (/ \/\/ /.test(t)) t = t.replace(/([A-Za-z]) \/\/ (?=[A-Za-z])/g, "$1 ∥ ");
+        // 带分数线、根号的算式排成课本上的样子（见 qc-math.js），其余文字照旧
+        const L = window.QCMath ? window.QCMath.split(t) : [[t]];
+        if (L.length > 1 || L[0].length > 1) return L.map(([o, x]) => (x ? `<span class="mx" data-tex="${x.trim().replace(/</g, "&lt;").replace(/>/g, "&gt;")}">${o}</span>` : plainVars(o, sub))).join("");
+      }
+      return plainVars(t, sub);
+    }).join("").replace(/＜/g, "&lt;").replace(/＞/g, "&gt;");
+  }
+  function plainVars(t, sub) {
+      if (sub === "数学") {
+        t = t.replace(/(^|[^\w√)\]²³⁴°′π.\/⁰¹⁻])(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(\d*√\d+|\d{1,4}[a-z]?[²³⁴]?|[a-zπ][²³⁴]?))\/(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(√\d+|\d{1,4}))(?![\w√(\/²³⁴π]|\.\d)/g, (m, a, n1, n2, d1, d2) => (n2 && d2 && +n2 > 1900 && +d2 <= 31 ? m : `${a}\u0001${n1 || n2}\u0002${d1 || d2}\u0003`));
       }
       if (sub === "数学") {
         t = t.replace(/(^|[^A-Za-z])([A-Z]{1,5}|[a-z])(?![A-Za-z])/g, (m, a, v, off, all) => {
           const rest = all.slice(off + m.length), before = all.slice(0, off + a.length);
           if (NOT_VAR.has(v)) return m;
+          if (optTalk && /^[A-D]$/.test(v)) return m;
           if (/^[A-H]$/.test(v) && (/(?:选|项|答案|答)[：:\s]*$/.test(before) || /^\s*(?:[.．、]|选?项|正确|错误|符合|不符|[：:])/.test(rest))) return m;
           if (/^[mgstlhkL]$/.test(v) && /\d\s?$/.test(before) && !/^\s*[\d²³+\-−=×÷<>≤≥),，]/.test(rest)) return m;
           return `${a}\u0004${v}\u0005`;
         });
       }
-      return t.replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>");
-    }).join("");
+      if (sub === "数学") t = t.replace(/(^|[^\w\u0004])(?:\u0004)?S(?:\u0005)?_?(△|平行四边形|四边形|矩形|菱形|正方形|梯形|扇形|阴影|▱)(\u0004?[A-Z]{0,6}\u0005?)/g, (m, a, k, v) => `${a}\u0004S\u0005\u000e${k}${v}\u000f`); // 面积 S△ABC：右边是下标
+      return t.replace(/\u000e/g, "<sub>").replace(/\u000f/g, "</sub>").replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>");
   }
 
   function escapeHTML(str) {
@@ -342,10 +355,33 @@
       .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "");
   }
 
+  // 读题标色：solution.keys 里每个条件一种颜色，题干、读题、步骤里用到它的地方颜色和编号都一样
+  // 标记先换成私用字符再排版，排完换成标签，不会打断公式：\uE011～\uE016 条件 1～6，\uE010 所求，\uE017 结果，\uE01F 结束
+  const KC = (n) => String.fromCharCode(0xe010 + n);
+  const kPut = (t, x, n) => { const s = String(t == null ? "" : t), i = x ? s.indexOf(x) : -1; return i < 0 || s.includes(KC(n) + x) ? s : `${s.slice(0, i)}${KC(n)}${x}\uE01F${s.slice(i + x.length)}`; };
+  const kHTML = (h) => h.replace(/[\uE010-\uE017]/g, (c) => { const n = c.charCodeAt(0) - 0xe010; return n === 7 ? '<mark class="kx ke">' : `<mark class="kx ${n ? `c${n}` : "kg"}"><i class="kn">${n || "问"}</i>`; }).replace(/\uE01F/g, "</mark>");
+  const kList = (s) => { let n = 0; return ((s && s.keys) || []).map((k) => ({ ...k, n: k.goal ? 0 : Math.min(6, ++n) })); };
+  function kSolution(s) {
+    const K = kList(s); if (!K.length && !s.end) return s;
+    const o = { ...s, steps: (s.steps || []).map((x) => ({ ...x, work: [].concat(x.work || []) })), options: (s.options || []).map((x) => ({ ...x })) };
+    const at = ([w, x], n) => {
+      if (w === "idea") o.idea = kPut(o.idea, x, n);
+      else if (/^[A-H]$/.test(w)) { const p = o.options.find((y) => y.key === w); if (p) p.reason = kPut(p.reason, x, n); }
+      else { const t = o.steps[w - 1]; if (!t) return; const i = t.work.findIndex((y) => String(y).includes(x)); if (i >= 0) t.work[i] = kPut(t.work[i], x, n); else if (String(t.why || "").includes(x)) t.why = kPut(t.why, x, n); else t.title = kPut(t.title, x, n); }
+    };
+    K.forEach((k) => (k.at || []).forEach((a) => at(a, k.n)));
+    if (s.end) { const t = o.steps[s.end[0] - 1]; if (t) for (let i = t.work.length - 1; i >= 0; i--) if (String(t.work[i]).includes(s.end[1])) { const j = t.work[i].lastIndexOf(s.end[1]); t.work[i] = `${t.work[i].slice(0, j)}${KC(7)}${s.end[1]}\uE01F${t.work[i].slice(j + s.end[1].length)}`; break; } }
+    return o;
+  }
+  const kStem = (q, stem) => (q.solution && q.solution.keys ? kHTML(renderRichText(kList(q.solution).filter((k) => !k.src).reduce((t, k) => kPut(t, k.q, k.n), String(stem || "")))) : renderRichText(stem));
+
   function renderMathSolutionHTML(q) {
-    const s = q && q.solution;
-    if (!s) return "";
-    const cn = subjectNow() === "语文", T = cn ? renderRichText : renderMathText;
+    if (!q || !q.solution) return "";
+    const s = kSolution(q.solution);
+    optTalk = subjectNow() === "数学" && (q.options || []).length > 1 && !/[A-Z]{2,}|(?:点|∠|△|边|角|圆|⊙|直线|线段)\s*[A-D]|(?:^|[^A-Za-z])[A-D](?=[,，、(（₁₂']|\s*[(（])/.test([q.stem, ...q.options.map((o) => getOptionBody(o))].join("\n").replace(/\\[a-zA-Z]+/g, " "));
+    try {
+    const cn = subjectNow() === "语文", T = (x) => kHTML((cn ? renderRichText : renderMathText)(x));
+    const keys = kList(s).map((k) => `<li>${T(`${KC(k.n)}${k.q}\uE01F`)}${k.src ? `<span class="ms-src">${escapeHTML(k.src)}</span>` : ""}<span class="ms-to">${k.goal ? "" : "→ "}${T(k.m)}</span></li>`).join("");
     const list = (arr) => (Array.isArray(arr) ? arr : arr ? [arr] : []).filter(Boolean);
     const row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : "");
     const ul = (arr) => (list(arr).length === 1 ? `<p>${T(list(arr)[0])}</p>` : list(arr).length ? `<ul class="x-ul">${list(arr).map((x) => `<li>${T(x)}</li>`).join("")}</ul>` : "");
@@ -355,10 +391,11 @@
         <button type="button" class="ms-fig-svg" data-zoom-sol="1" data-zoom-title="第 ${escapeHTML(q.num)} 题解题图" aria-label="放大查看解题图">${sanitizeSolutionSvg(f.svg)}</button>
         ${list(f.legend).length || f.caption ? `<figcaption>${list(f.legend).length ? `<ul class="ms-legend">${list(f.legend).map((l) => `<li><span class="ms-swatch ms-sw-${escapeHTML(l.style || "dash")}" style="--c:${escapeHTML(/^#[0-9a-f]{3,8}$/i.test(l.color || "") ? l.color : "#e11d48")}"></span><span>${T(l.label)}</span></li>`).join("")}</ul>` : ""}${f.caption ? `<p>${T(f.caption)}</p>` : ""}</figcaption>` : ""}
       </figure>`).join("");
-    const opts = list(s.options).map((o) => `<li class="${o.correct ? "ok" : "bad"}"><b>${escapeHTML(o.key)}</b><i>${o.correct ? ICO.check : ICO.cross}<span class="sr">${o.correct ? "正确" : "错误"}</span></i><div>${T(o.reason)}</div></li>`).join("");
+    const picks = String(s.answer || "").match(/^\s*[A-H](?:\s*[、,，]?\s*[A-H])*(?![A-Za-z])/); // 要选的那一项旁边写“选它”：✓✗ 只说这一项讲得对不对
+    const opts = list(s.options).map((o) => `<li class="${o.correct ? "ok" : "bad"}"><b>${escapeHTML(o.key)}</b><i>${o.correct ? ICO.check : ICO.cross}<span class="sr">${o.correct ? "正确" : "错误"}</span></i><div>${picks && picks[0].includes(o.key) ? '<span class="ms-pick">选它</span>' : ""}${T(o.reason)}</div></li>`).join("");
     const steps = list(s.steps).map((st, i) => `
       <li><b class="ms-no">${i + 1}</b><div>
-        <h5>${T(st.title)}</h5>
+        <h5>${T(st.title)}${s.crux === i + 1 ? '<span class="ms-crux">关键一步</span>' : ""}</h5>
         ${list(st.work).map((w) => `<div class="ms-line">${T(w)}</div>`).join("")}
         ${st.why ? `<p class="ms-why"><span>依据</span>${T(st.why)}</p>` : ""}
       </div></li>`).join("");
@@ -366,17 +403,20 @@
       <div class="math-sol">
         ${s.stemIssue ? row("题目说明", `<p>${T(s.stemIssue)}</p>`, "is-note") : ""}
         ${s.answerCheck === "official_wrong" && s.answerNote ? row("答案勘误", `<p>${T(s.answerNote)}</p>`, "is-note") : ""}
+        ${keys ? row(cn ? "审题" : "读题", `<ul class="ms-keys">${keys}</ul>`) : ""}
         ${kn ? row(cn ? "考点" : "知识点", `<dl class="ms-kn">${kn}</dl>`) : ""}
         ${cn ? row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp") : ""}
         ${row("思路", s.idea ? `<p>${T(s.idea)}</p>` : "")}
         ${figs ? row("图解", figs, "is-fig") : ""}
-        ${opts ? row("逐项看", `<ul class="ms-opts">${opts}</ul>`) : ""}
-        ${steps ? row("解答", `<ol class="ms-steps">${steps}</ol>`, "is-steps") : ""}
+        ${(subjectNow() === "数学" ? (r) => r.reverse() : (r) => r)([
+          opts ? row("逐项看", `<ul class="ms-opts">${opts}</ul>`) : "",
+          steps ? row("解答", `<ol class="ms-steps">${steps}</ol>`, "is-steps") : ""]).join("")}
         ${row("检验", s.check ? `<p>${T(s.check)}</p>` : "")}
         ${row("评分", ul(s.scoring))}
         ${row("易错", ul(s.pitfalls), "is-trap")}
         ${cn ? "" : row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp")}
       </div>`;
+    } finally { optTalk = false; }
   }
 
   // ==================== 图标 ====================
@@ -1272,6 +1312,13 @@
     return String(t || "").split(/\n+/).map((x) => `<span class="cn-pt">${renderRichText(x).replace(/（(\d(?:\.\d)?\s*分)）/g, '<i class="cn-fen">$1</i>')}</span>`).join("");
   }
 
+  // 选择题的答案：选项内容不长时跟在字母后面，不用再翻回去找
+  function ansBody(sec, q) {
+    if ((getOptionVisualMap(engineState.paper, sec, q) || {})[String(q.solution.answer).trim()]) return "";
+    const l = String(q.solution.answer).trim(), o = l.length === 1 && (q.options || []).find((x) => getOptionLetter(x) === l), b = o ? String(getOptionBody(o) || "").trim() : "";
+    return b && !/<|\[图|^（?见?图/.test(b) && b.replace(/\\[a-z]+|[${}\\]/g, "").length <= 22 ? `<span class="x-ansb">${renderRichText(b)}</span>` : "";
+  }
+
   function renderAnswerPanel(sec, q, key, res) {
     const listenOnly = isListeningNoScript(sec);
     const pend = isAnswerPending(q);
@@ -1291,7 +1338,7 @@
     const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
     return `
       <div class="x-ana">
-        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>${enOpt && getOptionBody(enOpt) ? `<span class="en-ansx"><span lang="en">${renderRichText(getOptionBody(enOpt))}</span>${enZh ? `<span class="en-gl">${escapeHTML(typo(enZh))}</span>` : ""}</span>` : ""}`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
+        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? `${escapeHTML(q.solution.answer)}${ansBody(sec, q)}` : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>${enOpt && getOptionBody(enOpt) ? `<span class="en-ansx"><span lang="en">${renderRichText(getOptionBody(enOpt))}</span>${enZh ? `<span class="en-gl">${escapeHTML(typo(enZh))}</span>` : ""}</span>` : ""}`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
         ${pend && !listenOnly ? '<p class="x-para">这道题的官方答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
         ${ansVis ? `<div class="x-ansfig"><b class="x-lab">参考作图</b>${renderFigure(ansVis, `第 ${q.num} 题 · 参考作图`, "answer")}</div>` : ""}
         ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
@@ -1322,7 +1369,7 @@
     const visId = getQuestionVisualId(engineState.paper, sec, q);
     const fig = visId ? renderFigure(visId, `第 ${q.num} 题配图`) : "";
     const side = fig.includes("is-side");
-    const stem = renderRichText(fig ? stripPictureSpoiler(q.stem) : q.stem);
+    const stem = (open ? (x) => kStem(q, x) : renderRichText)(fig ? stripPictureSpoiler(q.stem) : q.stem);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
     const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
     return `
@@ -2205,7 +2252,7 @@
   // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
   let docxLoading = null;
   function loadDocx() {
-    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=2"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=3"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
     return Promise.all([docxLoading, loadKatex()]);
   }
   const docPic = (id, w) => {
@@ -2280,7 +2327,7 @@
     } else h += qs.map((q) => {
       const v = getQuestionVisualId(paper, sec, q), pic = v && getIllustrationSVG(v), wide = q.wideVisual;
       const hasOpt = (q.options || []).length > 0;
-      let o = `<p class="q-stem"${pic || hasOpt ? ' data-keep="1"' : ""}><b>${escapeHTML(q.num)}.</b> ${renderRichText(pic ? stripPictureSpoiler(q.stem) : q.stem)}</p>${pic ? docPicP(v, docPicW(v, wide), hasOpt) : ""}${docOptions(sec, q, getOptionVisualMap(paper, sec, q))}`;
+      let o = `<p class="q-stem"${pic || hasOpt ? ' data-keep="1"' : ""}><b>${escapeHTML(q.num)}.</b> ${(blank ? renderRichText : (x) => kStem(q, x))(pic ? stripPictureSpoiler(q.stem) : q.stem)}</p>${pic ? docPicP(v, docPicW(v, wide), hasOpt) : ""}${docOptions(sec, q, getOptionVisualMap(paper, sec, q))}`;
       if (blank && !(q.options || []).length && !/_{3,}|＿{2,}/.test(String(q.stem))) { const n = onlyDraw(q) ? 6 : q.mode === "draw" || q.mode === "self" || String(q.answer || "").length > 40 ? 6 : 1; o += (cn ? '<p class="wline"></p>' : '<p class="blank"></p>').repeat(n); }
       if (!blank) o += docAnswer(sec, q, isWrong ? docMine("你的作答", (answersMap || {})[qKey(sec.id, q.num)]) : "");
       return o;
