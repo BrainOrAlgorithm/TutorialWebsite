@@ -533,7 +533,7 @@
   w: {
     A: ["v.","manage to do sth. 设法做到某事","She managed to find the flower shop without a map.","她没有地图，也{设法}找到了那家花店。","花了力气，把生日打听到了，意思通顺。"],
     B: ["v.","promise to do sth. 承诺做某事；keep a promise 遵守诺言（作名词）","He promised to keep the plan a secret.","他{承诺}会为这个计划保密。","承诺是答应别人去做，原文没有说作者答应过谁。"],
-    C: "“未能打听到生日”，就不能在他特别的日子送花了。",
+    C: ["v.","fail to do sth. 未能做到某事；fail the exam 考试不及格","I failed to finish the card before lunch.","我{未能}在午饭前做完那张卡片。","“未能打听到生日”，就不能在他特别的日子送花了。"],
     D: ["v.","refuse to do sth. 拒绝做某事","She refused to tell us who sent the gift.","她{拒绝}告诉我们是谁送的礼物。","作者是自己想知道罗伊的生日，不会拒绝去打听。"] },
   k: "动词辨析：manage to do sth.",
   e: "四个词后面都能接 to do，只看搭配选不出来。要看意思：作者后来送了花，说明打听到了。" },
@@ -547,8 +547,8 @@
   r: "unexpected 是形容词，修饰前面的 something。形容词修饰 something 时，要放在它的后面。expected 是“预料到的”，前面加 un，变成相反的意思。",
   w: {
     A: ["adj.","be useful for… 对……有用","This book is full of useful ideas for gifts.","这本书里有很多{有用的}送礼点子。","后面讲的是大家都来猜、罗伊到处找人，说的不是有没有用。"],
-    B: "thankful 说的是人心里很感激，不能用来说一件事。“感激的事”说不通。",
-    C: "后面发生的事很特别，大家都来猜是谁送的花，不是平常的事。",
+    B: ["adj.","be thankful for… 对……很感激；be thankful to sb. 感激某人","I am thankful for all the help from my workmates.","我很{感激}同事们给我的所有帮助。","thankful 说的是人心里很感激，不能用来说一件事。“感激的事”说不通。"],
+    C: ["adj.","It is normal to do sth. 做某事很正常","It is normal to feel shy in a new place.","在新地方感到害羞是{正常的}。","后面发生的事很特别，大家都来猜是谁送的花，不是平常的事。"],
     D: ["adj.","an unexpected gift 意想不到的礼物","An unexpected visitor knocked at the door this morning.","今天早上，一位{意想不到的}客人敲了门。","作者只想让罗伊高兴，后来的事都没有想到，最后一句也用了这个词。"] },
   k: "形容词辨析：看最后一句",
   e: "容易错选 B，因为文章里有感谢的内容。但 thankful（感激的）说的是人的心情，不能说一件事。" },
@@ -561,8 +561,8 @@
   l: "每个人都在谈、都在猜的话题，就是热门话题，所以选 hot（热门的）。",
   r: "hot 是形容词，放在名词 topic（话题）前面。a hot topic 是固定的说法，意思是“热门话题”。这里的 hot 不是“热的”。",
   w: {
-    A: "下一句说 Everyone（每个人）都在努力解开这个谜，所以不是私人的话题。",
-    B: "“新话题”读得通。但下一句说每个人都在努力解开这个谜，要说的是关心的人多，不是新。",
+    A: ["adj.","private life 私人生活；in private 私下里","This is a private letter, so please don't read it.","这是一封{私人的}信，所以请不要看。","下一句说 Everyone（每个人）都在努力解开这个谜，所以不是私人的话题。"],
+    B: ["adj.","something new 新鲜的东西","Our new neighbor gave us some flowers yesterday.","昨天，我们的{新}邻居送了我们一些花。","“新话题”读得通。但下一句说每个人都在努力解开这个谜，要说的是关心的人多，不是新。"],
     C: ["adj.","a hot topic 热门话题；hot weather 炎热的天气","The school party is a hot topic in our class.","学校聚会是我们班的{热门}话题。","每个人都在谈、都在猜，正是热门话题。"],
     D: ["adj.","feel thirsty 觉得口渴","The boys felt thirsty after a long football match.","踢完一场很长的足球赛，男孩们觉得{口渴}。","口渴说的是人的感觉，不能用来说话题。"] },
   k: "形容词辨析：a hot topic",
