@@ -1,0 +1,15 @@
+jn-7-en-huaiyin-2026: 233 clips, 222 pass at once
+  seed 1: 11 tried, 0 now pass
+  seed 2: 11 tried, 1 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-7-en-huaiyin-2026: clips 233 first 222 other seed 1 left 10
+LEFT s 0aaa3456 | Cost: $3.50 a time. | cost, $3.50 a time. | 0.0 ['length']
+LEFT s 33b781aa | Cost: $7.50 a time. | cost, $7.50 a time. | 0.0 ['length']
+LEFT s 81286545 | For more information, call school office at zero two three, nine two six six, one one nine two. | For more information, call school office at 023-9266-1192. / For more information, call school office at 023-9266-1192. | 0.242 []
+LEFT s 92671439 | American fashion psychologist, Dawn Karen wrote this book in 2020. | American fashion psychologist Don Caron wrote this book in 2020. / American fashion psychologist, Dawn Karan wrote this book in 2020. | 0.038 []
+LEFT s 203276fb | His cousin Lin Huan still plays basketball outside in a sweater. | His cousin Lean Juan still plays basketball outside in a sweater. / His cousin Lien Huan still plays basketball outside in a sweater. | 0.022 []
+LEFT s 0121d947 | Lin Huan posts back a picture of sunny flowers. | Lean Juan posts back a picture of sunny flowers. / Lean Huan posts back a picture of sunny flowers. | 0.029 []
+LEFT s c7e1a08e | Jinan's Yunba is a new sky train. | Jinan Xiong Ba is a new SkyTrain. / Jinan's Yoonbaa is a new skytrain. | 0.043 []
+LEFT s 759b2667 | Riding it is very fun! | Writing it is very fun. / Writing it is very fun. | 0.062 []
+LEFT s 4413e549 | A: That should be enough. And what snacks should we get? | A, that should be enough, and what snack should we get? / A. That should be enough, and what snack should we get? | 0.031 []
+LEFT s 65a724d0 | The girl tells her mum about the ballet class. | The girl tells her mom about the ballet class. / The girl tells her mom about the ballet class. | 0.033 []
