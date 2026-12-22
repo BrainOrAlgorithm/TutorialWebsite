@@ -1,6 +1,6 @@
 // Usage: node tools/tts/extract.js <paperId> [paperFile]  -> JSON {id, sentences:[{sec,en,key}], words:[{w,pos}]}
 const fs = require('fs'), path = require('path'), vm = require('vm');
-const ROOT = path.resolve(__dirname, '..', '..');   // repository root
+const ROOT = process.env.QC_ROOT || path.resolve(__dirname, '..', '..');   // repository root (QC_ROOT: read papers/ and data/en/ from another checkout)
 const id = process.argv[2];
 const ctx = { window: {}, console };
 vm.createContext(ctx);
@@ -37,4 +37,10 @@ if (fs.existsSync(enFile)) {
     });
   }));
 }
+// 填词、看图写句子、汉译英的讲解（题目里的 sit）：答案句、也可以写的句子、要填的词、生词
+(paper.sections || []).forEach((sec) => (sec.questions || []).forEach((q) => {
+  const d = q.sit; if (!d) return; const addS = (x) => { const en = cleanEn(x); if (en && /[A-Za-z]/.test(en) && !seenS.has(en)) { seenS.add(en); sentences.push({ sec: sec.id, en }); } };
+  addS(d.en || (d.parts || []).map((x) => x[0]).join(' ')); (d.also || []).forEach((x) => addS(x[0]));
+  if (d.fill && !/^[A-G]$/.test(d.fill)) addW(d.fill, ''); (d.w || []).forEach((x) => addW(x[0], x[1]));
+}));
 process.stdout.write(JSON.stringify({ id, title: paper.title, sentences, words }, null, 1));
