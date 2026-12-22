@@ -1,0 +1,60 @@
+{
+ "id": "R4-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "At",
+   "pos": "prep.",
+   "key": "at~56d563a8",
+   "text": "At.",
+   "ps": "ˈæt .",
+   "file": "audio/w/at~56d563a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "After",
+   "pos": "conj.",
+   "key": "after~a7dd3a69",
+   "text": "After.",
+   "ps": "ˈæftəɹ .",
+   "file": "audio/w/after~a7dd3a69.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How long",
+   "pos": "",
+   "key": "how-long~428d21f1",
+   "text": "How long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long~428d21f1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Importantly",
+   "pos": "adv.",
+   "key": "importantly~2551d676",
+   "text": "Importantly.",
+   "ps": "ɪmpˈɔɹTᵊntli .",
+   "file": "audio/w/importantly~2551d676.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Worry",
+   "pos": "n.",
+   "key": "worry~f48c9e06",
+   "text": "Worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry~f48c9e06.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lend",
+   "pos": "v.",
+   "key": "lend~9263b0d8",
+   "text": "Lend.",
+   "ps": "lˈɛnd .",
+   "file": "audio/w/lend~9263b0d8.opus"
+  }
+ ]
+}
