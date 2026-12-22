@@ -1,0 +1,8 @@
+W-066: 158 clips, 155 pass at once
+  seed 1: 3 tried, 0 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-066: clips 158 first 155 other seed 0 left 3
+LEFT w thinks | thinks. | Next word. Thanks. / Next word. Thanks. | 0.2 []
+LEFT w thirsty | thirsty. | Next word. / Next word. | 1.0 ['length']
+LEFT w threaten | threaten. | Next word, threat. / Next word, threat. | 0.2 []

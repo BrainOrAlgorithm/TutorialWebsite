@@ -1,0 +1,2121 @@
+{
+ "id": "W-066",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "themed",
+   "pos": "adj.",
+   "key": "themed",
+   "text": "themed.",
+   "ps": "θˈimd .",
+   "file": "audio/w/themed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "themselves",
+   "pos": "pron.",
+   "key": "themselves",
+   "text": "themselves.",
+   "ps": "ðəmsˈɛlvz .",
+   "file": "audio/w/themselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "then",
+   "pos": "adv.",
+   "key": "then",
+   "text": "then.",
+   "ps": "ðˈɛn .",
+   "file": "audio/w/then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "theory",
+   "pos": "n.",
+   "key": "theory",
+   "text": "theory.",
+   "ps": "θˈɪɹi .",
+   "file": "audio/w/theory.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therapist",
+   "pos": "n.",
+   "key": "therapist",
+   "text": "therapist.",
+   "ps": "θˈɛɹəpɪst .",
+   "file": "audio/w/therapist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therapy",
+   "pos": "n.",
+   "key": "therapy",
+   "text": "therapy.",
+   "ps": "θˈɛɹəpi .",
+   "file": "audio/w/therapy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therapy",
+   "pos": "",
+   "key": "therapy",
+   "text": "therapy.",
+   "ps": "θˈɛɹəpi .",
+   "file": "audio/w/therapy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there",
+   "pos": "adv.",
+   "key": "there",
+   "text": "there.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/there.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there are",
+   "pos": "phr.",
+   "key": "there-are",
+   "text": "there are.",
+   "ps": "ðɛɹ ɑɹ .",
+   "file": "audio/w/there-are.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There are … in …",
+   "pos": "phr.",
+   "key": "there-are-in~8660a32e",
+   "text": "There are something in something.",
+   "ps": "ðˌɛɹ ɑɹ sˈʌmθˌɪŋ ɪn sˈʌmθˌɪŋ .",
+   "file": "audio/w/there-are-in~8660a32e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There are ... people in my family.",
+   "pos": "phr.",
+   "key": "there-are-people-in-my-family~a7dc4191",
+   "text": "There are something people in my family.",
+   "ps": "ðˌɛɹ ɑɹ sˈʌmθˌɪŋ pˈipᵊl ɪn mI fˈæmᵊli .",
+   "file": "audio/w/there-are-people-in-my-family~a7dc4191.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There are ... people in one's family.",
+   "pos": "phr.",
+   "key": "there-are-people-in-one-s-family~656eaa27",
+   "text": "There are something people in one's family.",
+   "ps": "ðˌɛɹ ɑɹ sˈʌmθˌɪŋ pˈipᵊl ɪn wˈʌnz fˈæmᵊli .",
+   "file": "audio/w/there-are-people-in-one-s-family~656eaa27.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there be",
+   "pos": "phr.",
+   "key": "there-be",
+   "text": "there be.",
+   "ps": "ðɛɹ bˈi .",
+   "file": "audio/w/there-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there be",
+   "pos": "",
+   "key": "there-be",
+   "text": "there be.",
+   "ps": "ðɛɹ bˈi .",
+   "file": "audio/w/there-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is",
+   "pos": "phr.",
+   "key": "there-is",
+   "text": "there is.",
+   "ps": "ðɛɹ ɪz .",
+   "file": "audio/w/there-is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is no need for sb. to do",
+   "pos": "phr.",
+   "key": "there-is-no-need-for-sb-to-do~a3942b32",
+   "text": "there is no need for somebody to do.",
+   "ps": "ðɛɹ ɪz nˈO nˈid fɔɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/there-is-no-need-for-sb-to-do~a3942b32.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is no point in doing",
+   "pos": "phr.",
+   "key": "there-is-no-point-in-doing",
+   "text": "there is no point in doing.",
+   "ps": "ðɛɹ ɪz nˈO pˈYnt ɪn dˈuɪŋ .",
+   "file": "audio/w/there-is-no-point-in-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is no point in doing",
+   "pos": "",
+   "key": "there-is-no-point-in-doing",
+   "text": "there is no point in doing.",
+   "ps": "ðɛɹ ɪz nˈO pˈYnt ɪn dˈuɪŋ .",
+   "file": "audio/w/there-is-no-point-in-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there's more to it than that",
+   "pos": "phr.",
+   "key": "there-s-more-to-it-than-that~29d61eba",
+   "text": "there's more to it than that.",
+   "ps": "ðɛɹz mˈɔɹ tʊ ɪt ðən ðˈæt .",
+   "file": "audio/w/there-s-more-to-it-than-that~29d61eba.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There's nothing wrong with...",
+   "pos": "phr.",
+   "key": "there-s-nothing-wrong-with~b86e9b81",
+   "text": "There's nothing wrong with.",
+   "ps": "ðˌɛɹz nˈʌθɪŋ ɹˈɔŋ wɪð .",
+   "file": "audio/w/there-s-nothing-wrong-with~b86e9b81.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There will be ...",
+   "pos": "",
+   "key": "there-will-be~5c387fb2",
+   "text": "There will be.",
+   "ps": "ðˌɛɹ wɪl bˈi .",
+   "file": "audio/w/there-will-be~5c387fb2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "There will be",
+   "pos": "",
+   "key": "there-will-be~3cbe6c74",
+   "text": "There will be.",
+   "ps": "ðˌɛɹ wɪl bˈi .",
+   "file": "audio/w/there-will-be~3cbe6c74.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there will be",
+   "pos": "phr.",
+   "key": "there-will-be",
+   "text": "there will be.",
+   "ps": "ðɛɹ wɪl bˈi .",
+   "file": "audio/w/there-will-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thereafter",
+   "pos": "adv.",
+   "key": "thereafter",
+   "text": "thereafter.",
+   "ps": "ðɛɹˈæftəɹ .",
+   "file": "audio/w/thereafter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therefore",
+   "pos": "adv.",
+   "key": "therefore",
+   "text": "therefore.",
+   "ps": "ðˈɛɹfˌɔɹ .",
+   "file": "audio/w/therefore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therefore",
+   "pos": "",
+   "key": "therefore",
+   "text": "therefore.",
+   "ps": "ðˈɛɹfˌɔɹ .",
+   "file": "audio/w/therefore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thermos",
+   "pos": "n.",
+   "key": "thermos",
+   "text": "thermos.",
+   "ps": "θˈɜɹməs .",
+   "file": "audio/w/thermos.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thermos",
+   "pos": "",
+   "key": "thermos",
+   "text": "thermos.",
+   "ps": "θˈɜɹməs .",
+   "file": "audio/w/thermos.opus"
+  },
+  {
+   "kind": "w",
+   "w": "these",
+   "pos": "pron.",
+   "key": "these",
+   "text": "these.",
+   "ps": "ðˈiz .",
+   "file": "audio/w/these.opus"
+  },
+  {
+   "kind": "w",
+   "w": "these days",
+   "pos": "phr.",
+   "key": "these-days",
+   "text": "these days.",
+   "ps": "ðiz dˈAz .",
+   "file": "audio/w/these-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "these days",
+   "pos": "",
+   "key": "these-days",
+   "text": "these days.",
+   "ps": "ðiz dˈAz .",
+   "file": "audio/w/these-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "they",
+   "pos": "pron.",
+   "key": "they",
+   "text": "they.",
+   "ps": "ðA .",
+   "file": "audio/w/they.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thick",
+   "pos": "adj.",
+   "key": "thick",
+   "text": "thick.",
+   "ps": "θˈɪk .",
+   "file": "audio/w/thick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thick",
+   "pos": "",
+   "key": "thick",
+   "text": "thick.",
+   "ps": "θˈɪk .",
+   "file": "audio/w/thick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thick card paper",
+   "pos": "",
+   "key": "thick-card-paper",
+   "text": "thick card paper.",
+   "ps": "θˈɪk kˈɑɹd pˈApəɹ .",
+   "file": "audio/w/thick-card-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thickness",
+   "pos": "n.",
+   "key": "thickness",
+   "text": "thickness.",
+   "ps": "θˈɪknəs .",
+   "file": "audio/w/thickness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thief",
+   "pos": "n.",
+   "key": "thief",
+   "text": "thief.",
+   "ps": "θˈif .",
+   "file": "audio/w/thief.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thief",
+   "pos": "",
+   "key": "thief",
+   "text": "thief.",
+   "ps": "θˈif .",
+   "file": "audio/w/thief.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thin",
+   "pos": "adj.",
+   "key": "thin",
+   "text": "thin.",
+   "ps": "θˈɪn .",
+   "file": "audio/w/thin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thin",
+   "pos": "",
+   "key": "thin",
+   "text": "thin.",
+   "ps": "θˈɪn .",
+   "file": "audio/w/thin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thin air",
+   "pos": "",
+   "key": "thin-air",
+   "text": "thin air.",
+   "ps": "θˈɪn ˈɛɹ .",
+   "file": "audio/w/thin-air.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thing",
+   "pos": "n.",
+   "key": "thing",
+   "text": "thing.",
+   "ps": "θˈɪŋ .",
+   "file": "audio/w/thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "things",
+   "pos": "n.",
+   "key": "things",
+   "text": "things.",
+   "ps": "θˈɪŋz .",
+   "file": "audio/w/things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think",
+   "pos": "v.",
+   "key": "think",
+   "text": "think.",
+   "ps": "θˈɪŋk .",
+   "file": "audio/w/think.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think about",
+   "pos": "phr.",
+   "key": "think-about",
+   "text": "think about.",
+   "ps": "θˈɪŋk əbˈWt .",
+   "file": "audio/w/think-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think about",
+   "pos": "v. phr.",
+   "key": "think-about",
+   "text": "think about.",
+   "ps": "θˈɪŋk əbˈWt .",
+   "file": "audio/w/think-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think about doing",
+   "pos": "phr.",
+   "key": "think-about-doing",
+   "text": "think about doing.",
+   "ps": "θˈɪŋk əbˈWt dˈuɪŋ .",
+   "file": "audio/w/think-about-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think badly about",
+   "pos": "phr.",
+   "key": "think-badly-about",
+   "text": "think badly about.",
+   "ps": "θˈɪŋk bˈædli əbˈWt .",
+   "file": "audio/w/think-badly-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think for oneself",
+   "pos": "phr.",
+   "key": "think-for-oneself",
+   "text": "think for oneself.",
+   "ps": "θˈɪŋk fɔɹ wˌʌnsˈɛlf .",
+   "file": "audio/w/think-for-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think for oneself",
+   "pos": "",
+   "key": "think-for-oneself",
+   "text": "think for oneself.",
+   "ps": "θˈɪŋk fɔɹ wˌʌnsˈɛlf .",
+   "file": "audio/w/think-for-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think for sb.",
+   "pos": "phr.",
+   "key": "think-for-sb~40827669",
+   "text": "think for somebody.",
+   "ps": "θˈɪŋk fɔɹ sˈʌmbədi .",
+   "file": "audio/w/think-for-sb~40827669.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think hard",
+   "pos": "phr.",
+   "key": "think-hard",
+   "text": "think hard.",
+   "ps": "θˈɪŋk hˈɑɹd .",
+   "file": "audio/w/think-hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think highly of",
+   "pos": "phr.",
+   "key": "think-highly-of",
+   "text": "think highly of.",
+   "ps": "θˈɪŋk hˈIli ʌv .",
+   "file": "audio/w/think-highly-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think in",
+   "pos": "phr.",
+   "key": "think-in",
+   "text": "think in.",
+   "ps": "θˈɪŋk ˈɪn .",
+   "file": "audio/w/think-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think it over",
+   "pos": "v. phr.",
+   "key": "think-it-over",
+   "text": "think it over.",
+   "ps": "θˈɪŋk ɪt ˈOvəɹ .",
+   "file": "audio/w/think-it-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think much about",
+   "pos": "phr.",
+   "key": "think-much-about",
+   "text": "think much about.",
+   "ps": "θˈɪŋk mˈʌʧ əbˈWt .",
+   "file": "audio/w/think-much-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of",
+   "pos": "phr.",
+   "key": "think-of",
+   "text": "think of.",
+   "ps": "θˈɪŋk ʌv .",
+   "file": "audio/w/think-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of",
+   "pos": "",
+   "key": "think-of",
+   "text": "think of.",
+   "ps": "θˈɪŋk ʌv .",
+   "file": "audio/w/think-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of",
+   "pos": "v. phr.",
+   "key": "think-of",
+   "text": "think of.",
+   "ps": "θˈɪŋk ʌv .",
+   "file": "audio/w/think-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of ... as",
+   "pos": "phr.",
+   "key": "think-of-as~3c1f70a2",
+   "text": "think of something as something.",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/think-of-as~3c1f70a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of ... as ...",
+   "pos": "phr.",
+   "key": "think-of-as~f0600e44",
+   "text": "think of something as something.",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/think-of-as~f0600e44.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of ... as ...",
+   "pos": "",
+   "key": "think-of-as~f0600e44",
+   "text": "think of something as something.",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/think-of-as~f0600e44.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think over",
+   "pos": "phr.",
+   "key": "think-over",
+   "text": "think over.",
+   "ps": "θˈɪŋk ˈOvəɹ .",
+   "file": "audio/w/think-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think sth through",
+   "pos": "phr.",
+   "key": "think-sth-through",
+   "text": "think something through.",
+   "ps": "θˈɪŋk sˈʌmθˌɪŋ θɹˈu .",
+   "file": "audio/w/think-sth-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think to oneself",
+   "pos": "phr.",
+   "key": "think-to-oneself",
+   "text": "think to oneself.",
+   "ps": "θˈɪŋk tə wˌʌnsˈɛlf .",
+   "file": "audio/w/think-to-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think twice",
+   "pos": "",
+   "key": "think-twice",
+   "text": "think twice.",
+   "ps": "θˈɪŋk twˈIs .",
+   "file": "audio/w/think-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think twice",
+   "pos": "phr.",
+   "key": "think-twice",
+   "text": "think twice.",
+   "ps": "θˈɪŋk twˈIs .",
+   "file": "audio/w/think-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think up",
+   "pos": "phr.",
+   "key": "think-up",
+   "text": "think up.",
+   "ps": "θˈɪŋk ˌʌp .",
+   "file": "audio/w/think-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think up",
+   "pos": "",
+   "key": "think-up",
+   "text": "think up.",
+   "ps": "θˈɪŋk ˌʌp .",
+   "file": "audio/w/think-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinker",
+   "pos": "n.",
+   "key": "thinker",
+   "text": "thinker.",
+   "ps": "θˈɪŋkəɹ .",
+   "file": "audio/w/thinker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinker",
+   "pos": "",
+   "key": "thinker",
+   "text": "thinker.",
+   "ps": "θˈɪŋkəɹ .",
+   "file": "audio/w/thinker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking",
+   "pos": "v.",
+   "key": "thinking",
+   "text": "thinking.",
+   "ps": "θˈɪŋkɪŋ .",
+   "file": "audio/w/thinking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking",
+   "pos": "n.",
+   "key": "thinking",
+   "text": "thinking.",
+   "ps": "θˈɪŋkɪŋ .",
+   "file": "audio/w/thinking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking of",
+   "pos": "v. phr.",
+   "key": "thinking-of",
+   "text": "thinking of.",
+   "ps": "θˈɪŋkɪŋ ʌv .",
+   "file": "audio/w/thinking-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking pattern",
+   "pos": "n.",
+   "key": "thinking-pattern",
+   "text": "thinking pattern.",
+   "ps": "θˈɪŋkɪŋ pˈæTəɹn .",
+   "file": "audio/w/thinking-pattern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinks",
+   "pos": "v.",
+   "key": "thinks",
+   "text": "thinks.",
+   "ps": "θˈɪŋks .",
+   "file": "audio/w/thinks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinks of",
+   "pos": "v. phr.",
+   "key": "thinks-of",
+   "text": "thinks of.",
+   "ps": "θˈɪŋks ʌv .",
+   "file": "audio/w/thinks-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "third",
+   "pos": "num.",
+   "key": "third",
+   "text": "third.",
+   "ps": "θˈɜɹd .",
+   "file": "audio/w/third.opus"
+  },
+  {
+   "kind": "w",
+   "w": "third",
+   "pos": "n.",
+   "key": "third",
+   "text": "third.",
+   "ps": "θˈɜɹd .",
+   "file": "audio/w/third.opus"
+  },
+  {
+   "kind": "w",
+   "w": "third",
+   "pos": "adv.",
+   "key": "third",
+   "text": "third.",
+   "ps": "θˈɜɹd .",
+   "file": "audio/w/third.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thirsty",
+   "pos": "adj.",
+   "key": "thirsty",
+   "text": "thirsty.",
+   "ps": ".",
+   "file": "audio/w/thirsty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thirteen",
+   "pos": "num.",
+   "key": "thirteen",
+   "text": "thirteen.",
+   "ps": "θˌɜɹtˈin .",
+   "file": "audio/w/thirteen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thirteenth",
+   "pos": "",
+   "key": "thirteenth",
+   "text": "thirteenth.",
+   "ps": "θˌɜɹtˈinθ .",
+   "file": "audio/w/thirteenth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this",
+   "pos": "pron.",
+   "key": "this",
+   "text": "this.",
+   "ps": "ðˈɪs .",
+   "file": "audio/w/this.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is …",
+   "pos": "phr.",
+   "key": "this-is~a4437fbb",
+   "text": "This is.",
+   "ps": "ðˌɪs ɪz .",
+   "file": "audio/w/this-is~a4437fbb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is ...",
+   "pos": "phr.",
+   "key": "this-is~6b3ab179",
+   "text": "This is.",
+   "ps": "ðˌɪs ɪz .",
+   "file": "audio/w/this-is~6b3ab179.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this is because ...",
+   "pos": "phr.",
+   "key": "this-is-because~61cdae65",
+   "text": "this is because.",
+   "ps": "ðɪs ɪz bəkˈʌz .",
+   "file": "audio/w/this-is-because~61cdae65.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is ... speaking.",
+   "pos": "phr.",
+   "key": "this-is-speaking~1455f009",
+   "text": "This is something speaking.",
+   "ps": "ðˌɪs ɪz sˈʌmθˌɪŋ spˈikɪŋ .",
+   "file": "audio/w/this-is-speaking~1455f009.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is ... speaking.",
+   "pos": "",
+   "key": "this-is-speaking~1455f009",
+   "text": "This is something speaking.",
+   "ps": "ðˌɪs ɪz sˈʌmθˌɪŋ spˈikɪŋ .",
+   "file": "audio/w/this-is-speaking~1455f009.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this is the first time (that) ...",
+   "pos": "phr.",
+   "key": "this-is-the-first-time-that~84b25063",
+   "text": "this is the first time that.",
+   "ps": "ðɪs ɪz ðə fˈɜɹst tˈIm ðˈæt .",
+   "file": "audio/w/this-is-the-first-time-that~84b25063.opus"
+  },
+  {
+   "kind": "w",
+   "w": "This is the fourth time that ...",
+   "pos": "phr.",
+   "key": "this-is-the-fourth-time-that~08319bc0",
+   "text": "This is the fourth time that.",
+   "ps": "ðˌɪs ɪz ðə fˈɔɹθ tˈIm ðˈæt .",
+   "file": "audio/w/this-is-the-fourth-time-that~08319bc0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this kind of",
+   "pos": "phr.",
+   "key": "this-kind-of",
+   "text": "this kind of.",
+   "ps": "ðɪs kˈInd ʌv .",
+   "file": "audio/w/this-kind-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this time",
+   "pos": "phr.",
+   "key": "this-time",
+   "text": "this time.",
+   "ps": "ðɪs tˈIm .",
+   "file": "audio/w/this-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "this way",
+   "pos": "phr.",
+   "key": "this-way",
+   "text": "this way.",
+   "ps": "ðɪs wˈA .",
+   "file": "audio/w/this-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thorn",
+   "pos": "n.",
+   "key": "thorn",
+   "text": "thorn.",
+   "ps": "θˈɔɹn .",
+   "file": "audio/w/thorn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "those",
+   "pos": "pron.",
+   "key": "those",
+   "text": "those.",
+   "ps": "ðˈOz .",
+   "file": "audio/w/those.opus"
+  },
+  {
+   "kind": "w",
+   "w": "those aged 12 and older",
+   "pos": "phr.",
+   "key": "those-aged-12-and-older",
+   "text": "those aged 12 and older.",
+   "ps": "ðOz ˈAʤd twˈɛlv ænd ˈOldəɹ .",
+   "file": "audio/w/those-aged-12-and-older.opus"
+  },
+  {
+   "kind": "w",
+   "w": "those who",
+   "pos": "phr.",
+   "key": "those-who",
+   "text": "those who.",
+   "ps": "ðOz hˌu .",
+   "file": "audio/w/those-who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "conj.",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˌO .",
+   "file": "audio/w/though.opus"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "adv.",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˌO .",
+   "file": "audio/w/though.opus"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˌO .",
+   "file": "audio/w/though.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thought",
+   "pos": "v.",
+   "key": "thought",
+   "text": "thought.",
+   "ps": "θˈɔt .",
+   "file": "audio/w/thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thought",
+   "pos": "n.",
+   "key": "thought",
+   "text": "thought.",
+   "ps": "θˈɔt .",
+   "file": "audio/w/thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thought",
+   "pos": "",
+   "key": "thought",
+   "text": "thought.",
+   "ps": "θˈɔt .",
+   "file": "audio/w/thought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thought of",
+   "pos": "v. phr.",
+   "key": "thought-of",
+   "text": "thought of.",
+   "ps": "θˈɔt ʌv .",
+   "file": "audio/w/thought-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thoughtful",
+   "pos": "adj.",
+   "key": "thoughtful",
+   "text": "thoughtful.",
+   "ps": "θˈɔtfᵊl .",
+   "file": "audio/w/thoughtful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thoughtful",
+   "pos": "",
+   "key": "thoughtful",
+   "text": "thoughtful.",
+   "ps": "θˈɔtfᵊl .",
+   "file": "audio/w/thoughtful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thoughtfully",
+   "pos": "adv.",
+   "key": "thoughtfully",
+   "text": "thoughtfully.",
+   "ps": "θˈɔtfᵊli .",
+   "file": "audio/w/thoughtfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thoughtfully",
+   "pos": "",
+   "key": "thoughtfully",
+   "text": "thoughtfully.",
+   "ps": "θˈɔtfᵊli .",
+   "file": "audio/w/thoughtfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thoughts",
+   "pos": "",
+   "key": "thoughts",
+   "text": "thoughts.",
+   "ps": "θˈɔts .",
+   "file": "audio/w/thoughts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thousand",
+   "pos": "num.",
+   "key": "thousand",
+   "text": "thousand.",
+   "ps": "θˈWzᵊnd .",
+   "file": "audio/w/thousand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thousand Buddha Mountain",
+   "pos": "",
+   "key": "thousand-buddha-mountain~342d4aa2",
+   "text": "Thousand Buddha Mountain.",
+   "ps": "θˈWzᵊnd bˈudə mˈWntᵊn .",
+   "file": "audio/w/thousand-buddha-mountain~342d4aa2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thousands of",
+   "pos": "phr.",
+   "key": "thousands-of",
+   "text": "thousands of.",
+   "ps": "θˈWzᵊndz ʌv .",
+   "file": "audio/w/thousands-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thousands of",
+   "pos": "",
+   "key": "thousands-of",
+   "text": "thousands of.",
+   "ps": "θˈWzᵊndz ʌv .",
+   "file": "audio/w/thousands-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thread",
+   "pos": "n.",
+   "key": "thread",
+   "text": "thread.",
+   "ps": "θɹˈɛd .",
+   "file": "audio/w/thread.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thread",
+   "pos": "",
+   "key": "thread",
+   "text": "thread.",
+   "ps": "θɹˈɛd .",
+   "file": "audio/w/thread.opus"
+  },
+  {
+   "kind": "w",
+   "w": "threat",
+   "pos": "n.",
+   "key": "threat",
+   "text": "threat.",
+   "ps": "θɹˈɛt .",
+   "file": "audio/w/threat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "threat",
+   "pos": "",
+   "key": "threat",
+   "text": "threat.",
+   "ps": "θɹˈɛt .",
+   "file": "audio/w/threat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "threaten",
+   "pos": "v.",
+   "key": "threaten",
+   "text": "threaten.",
+   "ps": "θɹˈɛtn .",
+   "file": "audio/w/threaten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three",
+   "pos": "num.",
+   "key": "three",
+   "text": "three.",
+   "ps": "θɹˈi .",
+   "file": "audio/w/three.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-day",
+   "pos": "adj.",
+   "key": "three-day~6dea5cd8",
+   "text": "three-day.",
+   "ps": "θɹˌidˈA .",
+   "file": "audio/w/three-day~6dea5cd8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-dimensional",
+   "pos": "adj.",
+   "key": "three-dimensional~ca572eaf",
+   "text": "three-dimensional.",
+   "ps": "θɹˌidəmˈɛnʃᵊnᵊl .",
+   "file": "audio/w/three-dimensional~ca572eaf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-dimensional",
+   "pos": "",
+   "key": "three-dimensional~ca572eaf",
+   "text": "three-dimensional.",
+   "ps": "θɹˌidəmˈɛnʃᵊnᵊl .",
+   "file": "audio/w/three-dimensional~ca572eaf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-legged race",
+   "pos": "n.",
+   "key": "three-legged-race~30a3cc4b",
+   "text": "three-legged race.",
+   "ps": "θɹˌilˈɛɡɪd ɹˈAs .",
+   "file": "audio/w/three-legged-race~30a3cc4b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-legged race",
+   "pos": "",
+   "key": "three-legged-race~30a3cc4b",
+   "text": "three-legged race.",
+   "ps": "θɹˌilˈɛɡɪd ɹˈAs .",
+   "file": "audio/w/three-legged-race~30a3cc4b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three quarters",
+   "pos": "phr.",
+   "key": "three-quarters",
+   "text": "three quarters.",
+   "ps": "θɹˈi kwˈɔɹTəɹz .",
+   "file": "audio/w/three-quarters.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three quarters",
+   "pos": "",
+   "key": "three-quarters",
+   "text": "three quarters.",
+   "ps": "θɹˈi kwˈɔɹTəɹz .",
+   "file": "audio/w/three-quarters.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three times",
+   "pos": "phr.",
+   "key": "three-times",
+   "text": "three times.",
+   "ps": "θɹˈi tˈImz .",
+   "file": "audio/w/three-times.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three times",
+   "pos": "",
+   "key": "three-times",
+   "text": "three times.",
+   "ps": "θɹˈi tˈImz .",
+   "file": "audio/w/three-times.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three times a week",
+   "pos": "",
+   "key": "three-times-a-week",
+   "text": "three times a week.",
+   "ps": "θɹˈi tˈImz ɐ wˈik .",
+   "file": "audio/w/three-times-a-week.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three times a week",
+   "pos": "phr.",
+   "key": "three-times-a-week",
+   "text": "three times a week.",
+   "ps": "θɹˈi tˈImz ɐ wˈik .",
+   "file": "audio/w/three-times-a-week.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three times faster",
+   "pos": "phr.",
+   "key": "three-times-faster",
+   "text": "three times faster.",
+   "ps": "θɹˈi tˈImz fˈæstəɹ .",
+   "file": "audio/w/three-times-faster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three-wheeler",
+   "pos": "n.",
+   "key": "three-wheeler~5f26a03a",
+   "text": "three-wheeler.",
+   "ps": "θɹˌihwˈiləɹ .",
+   "file": "audio/w/three-wheeler~5f26a03a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "threw",
+   "pos": "v.",
+   "key": "threw",
+   "text": "threw.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/threw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrift store",
+   "pos": "n.",
+   "key": "thrift-store",
+   "text": "thrift store.",
+   "ps": "θɹˈɪft stˈɔɹ .",
+   "file": "audio/w/thrift-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrifty",
+   "pos": "adj.",
+   "key": "thrifty",
+   "text": "thrifty.",
+   "ps": "θɹˈɪfti .",
+   "file": "audio/w/thrifty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrifty",
+   "pos": "",
+   "key": "thrifty",
+   "text": "thrifty.",
+   "ps": "θɹˈɪfti .",
+   "file": "audio/w/thrifty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrilled",
+   "pos": "adj.",
+   "key": "thrilled",
+   "text": "thrilled.",
+   "ps": "θɹˈɪld .",
+   "file": "audio/w/thrilled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrilled",
+   "pos": "",
+   "key": "thrilled",
+   "text": "thrilled.",
+   "ps": "θɹˈɪld .",
+   "file": "audio/w/thrilled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throat",
+   "pos": "n.",
+   "key": "throat",
+   "text": "throat.",
+   "ps": "θɹˈOt .",
+   "file": "audio/w/throat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throat",
+   "pos": "",
+   "key": "throat",
+   "text": "throat.",
+   "ps": "θɹˈOt .",
+   "file": "audio/w/throat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throat singing",
+   "pos": "",
+   "key": "throat-singing",
+   "text": "throat singing.",
+   "ps": "θɹˈOt sˈɪŋɪŋ .",
+   "file": "audio/w/throat-singing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "through",
+   "pos": "prep.",
+   "key": "through",
+   "text": "through.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "through",
+   "pos": "",
+   "key": "through",
+   "text": "through.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "through",
+   "pos": "adv.",
+   "key": "through",
+   "text": "through.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "through one's lens",
+   "pos": "",
+   "key": "through-one-s-lens~76c5999c",
+   "text": "through one's lens.",
+   "ps": "θɹu wˈʌnz lˈɛnz .",
+   "file": "audio/w/through-one-s-lens~76c5999c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throughout",
+   "pos": "prep.",
+   "key": "throughout",
+   "text": "throughout.",
+   "ps": "θɹuˈWt .",
+   "file": "audio/w/throughout.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw",
+   "pos": "v.",
+   "key": "throw",
+   "text": "throw.",
+   "ps": "θɹˈO .",
+   "file": "audio/w/throw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw",
+   "pos": "",
+   "key": "throw",
+   "text": "throw.",
+   "ps": "θɹˈO .",
+   "file": "audio/w/throw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw away",
+   "pos": "phr.",
+   "key": "throw-away",
+   "text": "throw away.",
+   "ps": "θɹˈO əwˈA .",
+   "file": "audio/w/throw-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw away",
+   "pos": "",
+   "key": "throw-away",
+   "text": "throw away.",
+   "ps": "θɹˈO əwˈA .",
+   "file": "audio/w/throw-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw off",
+   "pos": "phr.",
+   "key": "throw-off",
+   "text": "throw off.",
+   "ps": "θɹˈO ˈɔf .",
+   "file": "audio/w/throw-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw off",
+   "pos": "",
+   "key": "throw-off",
+   "text": "throw off.",
+   "ps": "θɹˈO ˈɔf .",
+   "file": "audio/w/throw-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw rubbish",
+   "pos": "",
+   "key": "throw-rubbish",
+   "text": "throw rubbish.",
+   "ps": "θɹˈO ɹˈʌbɪʃ .",
+   "file": "audio/w/throw-rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw rubbish into...",
+   "pos": "",
+   "key": "throw-rubbish-into~3b4a81f4",
+   "text": "throw rubbish into.",
+   "ps": "θɹˈO ɹˈʌbɪʃ ˈɪntu .",
+   "file": "audio/w/throw-rubbish-into~3b4a81f4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throwing",
+   "pos": "v.",
+   "key": "throwing",
+   "text": "throwing.",
+   "ps": "θɹˈOɪŋ .",
+   "file": "audio/w/throwing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thrown",
+   "pos": "v.",
+   "key": "thrown",
+   "text": "thrown.",
+   "ps": "θɹˈOn .",
+   "file": "audio/w/thrown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thunder",
+   "pos": "n.",
+   "key": "thunder",
+   "text": "thunder.",
+   "ps": "θˈʌndəɹ .",
+   "file": "audio/w/thunder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thunder",
+   "pos": "",
+   "key": "thunder",
+   "text": "thunder.",
+   "ps": "θˈʌndəɹ .",
+   "file": "audio/w/thunder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thunderstorm",
+   "pos": "n.",
+   "key": "thunderstorm",
+   "text": "thunderstorm.",
+   "ps": "θˈʌndəɹstˌɔɹm .",
+   "file": "audio/w/thunderstorm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thursday",
+   "pos": "n.",
+   "key": "thursday~99eb4fd7",
+   "text": "Thursday.",
+   "ps": "θˈɜɹzdˌA .",
+   "file": "audio/w/thursday~99eb4fd7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ticket",
+   "pos": "n.",
+   "key": "ticket",
+   "text": "ticket.",
+   "ps": "tˈɪkət .",
+   "file": "audio/w/ticket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ticket",
+   "pos": "",
+   "key": "ticket",
+   "text": "ticket.",
+   "ps": "tˈɪkət .",
+   "file": "audio/w/ticket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tickets",
+   "pos": "n.",
+   "key": "tickets",
+   "text": "tickets.",
+   "ps": "tˈɪkəts .",
+   "file": "audio/w/tickets.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tickle",
+   "pos": "v.",
+   "key": "tickle",
+   "text": "tickle.",
+   "ps": "tˈɪkᵊl .",
+   "file": "audio/w/tickle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tickle",
+   "pos": "",
+   "key": "tickle",
+   "text": "tickle.",
+   "ps": "tˈɪkᵊl .",
+   "file": "audio/w/tickle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tidy",
+   "pos": "",
+   "key": "tidy",
+   "text": "tidy.",
+   "ps": "tˈIdi .",
+   "file": "audio/w/tidy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tidy",
+   "pos": "adj.",
+   "key": "tidy",
+   "text": "tidy.",
+   "ps": "tˈIdi .",
+   "file": "audio/w/tidy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tidy",
+   "pos": "v.",
+   "key": "tidy",
+   "text": "tidy.",
+   "ps": "tˈIdi .",
+   "file": "audio/w/tidy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tie",
+   "pos": "n.",
+   "key": "tie",
+   "text": "tie.",
+   "ps": "tˈI .",
+   "file": "audio/w/tie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tie",
+   "pos": "v.",
+   "key": "tie",
+   "text": "tie.",
+   "ps": "tˈI .",
+   "file": "audio/w/tie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tie",
+   "pos": "",
+   "key": "tie",
+   "text": "tie.",
+   "ps": "tˈI .",
+   "file": "audio/w/tie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiger",
+   "pos": "n.",
+   "key": "tiger",
+   "text": "tiger.",
+   "ps": "tˈIɡəɹ .",
+   "file": "audio/w/tiger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tight",
+   "pos": "adv.",
+   "key": "tight",
+   "text": "tight.",
+   "ps": "tˈIt .",
+   "file": "audio/w/tight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tight",
+   "pos": "adj.",
+   "key": "tight",
+   "text": "tight.",
+   "ps": "tˈIt .",
+   "file": "audio/w/tight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tight",
+   "pos": "",
+   "key": "tight",
+   "text": "tight.",
+   "ps": "tˈIt .",
+   "file": "audio/w/tight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tightly",
+   "pos": "adv.",
+   "key": "tightly",
+   "text": "tightly.",
+   "ps": "tˈItli .",
+   "file": "audio/w/tightly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tightly",
+   "pos": "",
+   "key": "tightly",
+   "text": "tightly.",
+   "ps": "tˈItli .",
+   "file": "audio/w/tightly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "till",
+   "pos": "conj.",
+   "key": "till",
+   "text": "till.",
+   "ps": "tˈɪl .",
+   "file": "audio/w/till.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time",
+   "pos": "n.",
+   "key": "time",
+   "text": "time.",
+   "ps": "tˈIm .",
+   "file": "audio/w/time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time-consuming",
+   "pos": "adj.",
+   "key": "time-consuming~90a2235c",
+   "text": "time-consuming.",
+   "ps": "tˈImkənsˌumɪŋ .",
+   "file": "audio/w/time-consuming~90a2235c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time-consuming",
+   "pos": "",
+   "key": "time-consuming~90a2235c",
+   "text": "time-consuming.",
+   "ps": "tˈImkənsˌumɪŋ .",
+   "file": "audio/w/time-consuming~90a2235c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time flies",
+   "pos": "phr.",
+   "key": "time-flies",
+   "text": "time flies.",
+   "ps": "tˈIm flˈIz .",
+   "file": "audio/w/time-flies.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time flies",
+   "pos": "",
+   "key": "time-flies",
+   "text": "time flies.",
+   "ps": "tˈIm flˈIz .",
+   "file": "audio/w/time-flies.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time limit",
+   "pos": "",
+   "key": "time-limit",
+   "text": "time limit.",
+   "ps": "tˈIm lˈɪmət .",
+   "file": "audio/w/time-limit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time limit",
+   "pos": "n.",
+   "key": "time-limit",
+   "text": "time limit.",
+   "ps": "tˈIm lˈɪmət .",
+   "file": "audio/w/time-limit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time machine",
+   "pos": "n.",
+   "key": "time-machine",
+   "text": "time machine.",
+   "ps": "tˈIm məʃˈin .",
+   "file": "audio/w/time-machine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time machine",
+   "pos": "",
+   "key": "time-machine",
+   "text": "time machine.",
+   "ps": "tˈIm məʃˈin .",
+   "file": "audio/w/time-machine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time-management",
+   "pos": "n.",
+   "key": "time-management~f82b30e0",
+   "text": "time-management.",
+   "ps": "tˌImmˈænɪʤmənt .",
+   "file": "audio/w/time-management~f82b30e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time management",
+   "pos": "phr.",
+   "key": "time-management",
+   "text": "time management.",
+   "ps": "tˈIm mˈænɪʤmənt .",
+   "file": "audio/w/time-management.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time management",
+   "pos": "",
+   "key": "time-management",
+   "text": "time management.",
+   "ps": "tˈIm mˈænɪʤmənt .",
+   "file": "audio/w/time-management.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time management",
+   "pos": "n.",
+   "key": "time-management",
+   "text": "time management.",
+   "ps": "tˈIm mˈænɪʤmənt .",
+   "file": "audio/w/time-management.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time's up",
+   "pos": "phr.",
+   "key": "time-s-up~10c0b7d7",
+   "text": "time's up.",
+   "ps": "tˈImz ˌʌp .",
+   "file": "audio/w/time-s-up~10c0b7d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time's up",
+   "pos": "",
+   "key": "time-s-up~10c0b7d7",
+   "text": "time's up.",
+   "ps": "tˈImz ˌʌp .",
+   "file": "audio/w/time-s-up~10c0b7d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time travel",
+   "pos": "n.",
+   "key": "time-travel",
+   "text": "time travel.",
+   "ps": "tˈIm tɹˈævᵊl .",
+   "file": "audio/w/time-travel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time travel",
+   "pos": "phr.",
+   "key": "time-travel",
+   "text": "time travel.",
+   "ps": "tˈIm tɹˈævᵊl .",
+   "file": "audio/w/time-travel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Time will tell.",
+   "pos": "phr.",
+   "key": "time-will-tell~1f3f1ddf",
+   "text": "Time will tell.",
+   "ps": "tˈIm wɪl tˈɛl .",
+   "file": "audio/w/time-will-tell~1f3f1ddf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Time will tell.",
+   "pos": "",
+   "key": "time-will-tell~1f3f1ddf",
+   "text": "Time will tell.",
+   "ps": "tˈIm wɪl tˈɛl .",
+   "file": "audio/w/time-will-tell~1f3f1ddf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timeline",
+   "pos": "n.",
+   "key": "timeline",
+   "text": "timeline.",
+   "ps": "tˈImlˌIn .",
+   "file": "audio/w/timeline.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timeline",
+   "pos": "",
+   "key": "timeline",
+   "text": "timeline.",
+   "ps": "tˈImlˌIn .",
+   "file": "audio/w/timeline.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timely",
+   "pos": "adj.",
+   "key": "timely",
+   "text": "timely.",
+   "ps": "tˈImli .",
+   "file": "audio/w/timely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timely",
+   "pos": "",
+   "key": "timely",
+   "text": "timely.",
+   "ps": "tˈImli .",
+   "file": "audio/w/timely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timer",
+   "pos": "n.",
+   "key": "timer",
+   "text": "timer.",
+   "ps": "tˈIməɹ .",
+   "file": "audio/w/timer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timer",
+   "pos": "",
+   "key": "timer",
+   "text": "timer.",
+   "ps": "tˈIməɹ .",
+   "file": "audio/w/timer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "times",
+   "pos": "n.",
+   "key": "times",
+   "text": "times.",
+   "ps": "tˈImz .",
+   "file": "audio/w/times.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timetable",
+   "pos": "n.",
+   "key": "timetable",
+   "text": "timetable.",
+   "ps": "tˈImtˌAbᵊl .",
+   "file": "audio/w/timetable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timetable",
+   "pos": "",
+   "key": "timetable",
+   "text": "timetable.",
+   "ps": "tˈImtˌAbᵊl .",
+   "file": "audio/w/timetable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "timing",
+   "pos": "n.",
+   "key": "timing",
+   "text": "timing.",
+   "ps": "tˈImɪŋ .",
+   "file": "audio/w/timing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tin foil",
+   "pos": "n.",
+   "key": "tin-foil",
+   "text": "tin foil.",
+   "ps": "tˈɪn fˈYl .",
+   "file": "audio/w/tin-foil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tin foil",
+   "pos": "",
+   "key": "tin-foil",
+   "text": "tin foil.",
+   "ps": "tˈɪn fˈYl .",
+   "file": "audio/w/tin-foil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiny",
+   "pos": "adj.",
+   "key": "tiny",
+   "text": "tiny.",
+   "ps": "tˈIni .",
+   "file": "audio/w/tiny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiny",
+   "pos": "",
+   "key": "tiny",
+   "text": "tiny.",
+   "ps": "tˈIni .",
+   "file": "audio/w/tiny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tip",
+   "pos": "n.",
+   "key": "tip",
+   "text": "tip.",
+   "ps": "tˈɪp .",
+   "file": "audio/w/tip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tip",
+   "pos": "",
+   "key": "tip",
+   "text": "tip.",
+   "ps": "tˈɪp .",
+   "file": "audio/w/tip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tire",
+   "pos": "n.",
+   "key": "tire",
+   "text": "tire.",
+   "ps": "tˈIəɹ .",
+   "file": "audio/w/tire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tire",
+   "pos": "",
+   "key": "tire",
+   "text": "tire.",
+   "ps": "tˈIəɹ .",
+   "file": "audio/w/tire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tired",
+   "pos": "adj.",
+   "key": "tired",
+   "text": "tired.",
+   "ps": "tˈIəɹd .",
+   "file": "audio/w/tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tired",
+   "pos": "",
+   "key": "tired",
+   "text": "tired.",
+   "ps": "tˈIəɹd .",
+   "file": "audio/w/tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tired from",
+   "pos": "phr.",
+   "key": "tired-from",
+   "text": "tired from.",
+   "ps": "tˈIəɹd fɹʌm .",
+   "file": "audio/w/tired-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiredly",
+   "pos": "adv.",
+   "key": "tiredly",
+   "text": "tiredly.",
+   "ps": "tˈIəɹdli .",
+   "file": "audio/w/tiredly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiredness",
+   "pos": "n.",
+   "key": "tiredness",
+   "text": "tiredness.",
+   "ps": "tˈIəɹdnəs .",
+   "file": "audio/w/tiredness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiring",
+   "pos": "",
+   "key": "tiring",
+   "text": "tiring.",
+   "ps": "tˈIəɹɪŋ .",
+   "file": "audio/w/tiring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiring",
+   "pos": "adj.",
+   "key": "tiring",
+   "text": "tiring.",
+   "ps": "tˈIəɹɪŋ .",
+   "file": "audio/w/tiring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tiring / tired",
+   "pos": "adj.",
+   "key": "tiring-tired~c4dd038b",
+   "text": "tiring or tired.",
+   "ps": "tˈIəɹɪŋ ɔɹ tˈIəɹd .",
+   "file": "audio/w/tiring-tired~c4dd038b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "title",
+   "pos": "n.",
+   "key": "title",
+   "text": "title.",
+   "ps": "tˈITᵊl .",
+   "file": "audio/w/title.opus"
+  },
+  {
+   "kind": "w",
+   "w": "title",
+   "pos": "",
+   "key": "title",
+   "text": "title.",
+   "ps": "tˈITᵊl .",
+   "file": "audio/w/title.opus"
+  },
+  {
+   "kind": "w",
+   "w": "title",
+   "pos": "v.",
+   "key": "title",
+   "text": "title.",
+   "ps": "tˈITᵊl .",
+   "file": "audio/w/title.opus"
+  },
+  {
+   "kind": "w",
+   "w": "titled",
+   "pos": "",
+   "key": "titled",
+   "text": "titled.",
+   "ps": "tˈITᵊld .",
+   "file": "audio/w/titled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "titled",
+   "pos": "adj.",
+   "key": "titled",
+   "text": "titled.",
+   "ps": "tˈITᵊld .",
+   "file": "audio/w/titled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "prep.",
+   "key": "to",
+   "text": "to.",
+   "ps": "tu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "",
+   "key": "to",
+   "text": "to.",
+   "ps": "tu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to a point",
+   "pos": "phr.",
+   "key": "to-a-point",
+   "text": "to a point.",
+   "ps": "tə ɐ pˈYnt .",
+   "file": "audio/w/to-a-point.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to ask",
+   "pos": "v.",
+   "key": "to-ask",
+   "text": "to ask.",
+   "ps": "tʊ ˈæsk .",
+   "file": "audio/w/to-ask.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to be honest",
+   "pos": "phr.",
+   "key": "to-be-honest",
+   "text": "to be honest.",
+   "ps": "tə bi ˈɑnəst .",
+   "file": "audio/w/to-be-honest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to be honest",
+   "pos": "",
+   "key": "to-be-honest",
+   "text": "to be honest.",
+   "ps": "tə bi ˈɑnəst .",
+   "file": "audio/w/to-be-honest.opus"
+  }
+ ]
+}
