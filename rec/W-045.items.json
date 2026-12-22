@@ -1,0 +1,2130 @@
+{
+ "id": "W-045",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "of every five",
+   "pos": "phr.",
+   "key": "of-every-five",
+   "text": "of every five.",
+   "ps": "ʌv ˈɛvəɹi fˈIv .",
+   "file": "audio/w/of-every-five.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of great help",
+   "pos": "phr.",
+   "key": "of-great-help",
+   "text": "of great help.",
+   "ps": "ʌv ɡɹˈAt hˈɛlp .",
+   "file": "audio/w/of-great-help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of great importance",
+   "pos": "phr.",
+   "key": "of-great-importance",
+   "text": "of great importance.",
+   "ps": "ʌv ɡɹˈAt ɪmpˈɔɹtᵊns .",
+   "file": "audio/w/of-great-importance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of great importance",
+   "pos": "",
+   "key": "of-great-importance",
+   "text": "of great importance.",
+   "ps": "ʌv ɡɹˈAt ɪmpˈɔɹtᵊns .",
+   "file": "audio/w/of-great-importance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of old days",
+   "pos": "phr.",
+   "key": "of-old-days",
+   "text": "of old days.",
+   "ps": "ʌv ˈOld dˈAz .",
+   "file": "audio/w/of-old-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of one's own",
+   "pos": "phr.",
+   "key": "of-one-s-own~bba625fa",
+   "text": "of one's own.",
+   "ps": "ʌv wˈʌnz ˈOn .",
+   "file": "audio/w/of-one-s-own~bba625fa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off",
+   "pos": "prep.",
+   "key": "off",
+   "text": "off.",
+   "ps": "ˈɔf .",
+   "file": "audio/w/off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off",
+   "pos": "adv.",
+   "key": "off",
+   "text": "off.",
+   "ps": "ˈɔf .",
+   "file": "audio/w/off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off-peak season",
+   "pos": "phr.",
+   "key": "off-peak-season~c584c1a3",
+   "text": "off-peak season.",
+   "ps": "ˌɔfpˈik sˈizᵊn .",
+   "file": "audio/w/off-peak-season~c584c1a3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off-putting",
+   "pos": "adj.",
+   "key": "off-putting~f5a8dfc2",
+   "text": "off-putting.",
+   "ps": "ˌɔfpˈʊTɪŋ .",
+   "file": "audio/w/off-putting~f5a8dfc2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off-topic",
+   "pos": "adj.",
+   "key": "off-topic~cb8553e4",
+   "text": "off-topic.",
+   "ps": "ˌɔftˈɑpɪk .",
+   "file": "audio/w/off-topic~cb8553e4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off-topic",
+   "pos": "",
+   "key": "off-topic~cb8553e4",
+   "text": "off-topic.",
+   "ps": "ˌɔftˈɑpɪk .",
+   "file": "audio/w/off-topic~cb8553e4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer",
+   "pos": "v.",
+   "key": "offer",
+   "text": "offer.",
+   "ps": "ˈɔfəɹ .",
+   "file": "audio/w/offer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer",
+   "pos": "",
+   "key": "offer",
+   "text": "offer.",
+   "ps": "ˈɔfəɹ .",
+   "file": "audio/w/offer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer sb help",
+   "pos": "",
+   "key": "offer-sb-help",
+   "text": "offer somebody help.",
+   "ps": "ˈɔfəɹ sˈʌmbədi hˈɛlp .",
+   "file": "audio/w/offer-sb-help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer sb sth",
+   "pos": "phr.",
+   "key": "offer-sb-sth",
+   "text": "offer somebody something.",
+   "ps": "ˈɔfəɹ sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/offer-sb-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer sth. to sb.",
+   "pos": "phr.",
+   "key": "offer-sth-to-sb~32e3725e",
+   "text": "offer something to somebody.",
+   "ps": "ˈɔfəɹ sˈʌmθˌɪŋ tə sˈʌmbədi .",
+   "file": "audio/w/offer-sth-to-sb~32e3725e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offered",
+   "pos": "v.",
+   "key": "offered",
+   "text": "offered.",
+   "ps": "ˈɔfəɹd .",
+   "file": "audio/w/offered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "office",
+   "pos": "n.",
+   "key": "office",
+   "text": "office.",
+   "ps": "ˈɔfəs .",
+   "file": "audio/w/office.opus"
+  },
+  {
+   "kind": "w",
+   "w": "office",
+   "pos": "",
+   "key": "office",
+   "text": "office.",
+   "ps": "ˈɔfəs .",
+   "file": "audio/w/office.opus"
+  },
+  {
+   "kind": "w",
+   "w": "office worker",
+   "pos": "phr.",
+   "key": "office-worker",
+   "text": "office worker.",
+   "ps": "ˈɔfəs wˈɜɹkəɹ .",
+   "file": "audio/w/office-worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "officer",
+   "pos": "n.",
+   "key": "officer",
+   "text": "officer.",
+   "ps": ".",
+   "file": "audio/w/officer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offices",
+   "pos": "n.",
+   "key": "offices",
+   "text": "offices.",
+   "ps": "ˈɔfəsᵻz .",
+   "file": "audio/w/offices.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official",
+   "pos": "n.",
+   "key": "official",
+   "text": "official.",
+   "ps": "əfˈɪʃᵊl .",
+   "file": "audio/w/official.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official",
+   "pos": "adj.",
+   "key": "official",
+   "text": "official.",
+   "ps": "əfˈɪʃᵊl .",
+   "file": "audio/w/official.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official",
+   "pos": "",
+   "key": "official",
+   "text": "official.",
+   "ps": "əfˈɪʃᵊl .",
+   "file": "audio/w/official.opus"
+  },
+  {
+   "kind": "w",
+   "w": "officially",
+   "pos": "adv.",
+   "key": "officially",
+   "text": "officially.",
+   "ps": "əfˈɪʃəli .",
+   "file": "audio/w/officially.opus"
+  },
+  {
+   "kind": "w",
+   "w": "officially",
+   "pos": "",
+   "key": "officially",
+   "text": "officially.",
+   "ps": "əfˈɪʃəli .",
+   "file": "audio/w/officially.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offline",
+   "pos": "adj.",
+   "key": "offline",
+   "text": "offline.",
+   "ps": "ˌɔflˈIn .",
+   "file": "audio/w/offline.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offshoot",
+   "pos": "n.",
+   "key": "offshoot",
+   "text": "offshoot.",
+   "ps": "ˈɔfʃˌut .",
+   "file": "audio/w/offshoot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offshoot",
+   "pos": "",
+   "key": "offshoot",
+   "text": "offshoot.",
+   "ps": "ˈɔfʃˌut .",
+   "file": "audio/w/offshoot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "often",
+   "pos": "adv.",
+   "key": "often",
+   "text": "often.",
+   "ps": "ˈɔfᵊn .",
+   "file": "audio/w/often.opus"
+  },
+  {
+   "kind": "w",
+   "w": "often",
+   "pos": "",
+   "key": "often",
+   "text": "often.",
+   "ps": "ˈɔfᵊn .",
+   "file": "audio/w/often.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oil",
+   "pos": "n.",
+   "key": "oil",
+   "text": "oil.",
+   "ps": "ˈYl .",
+   "file": "audio/w/oil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oily",
+   "pos": "adj.",
+   "key": "oily",
+   "text": "oily.",
+   "ps": "ˈYli .",
+   "file": "audio/w/oily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "okay",
+   "pos": "adj.",
+   "key": "okay",
+   "text": "okay.",
+   "ps": "ˌOkˈA .",
+   "file": "audio/w/okay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old",
+   "pos": "adj.",
+   "key": "old",
+   "text": "old.",
+   "ps": "ˈOld .",
+   "file": "audio/w/old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old age",
+   "pos": "n.",
+   "key": "old-age",
+   "text": "old age.",
+   "ps": "ˈOld ˈAʤ .",
+   "file": "audio/w/old-age.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old days",
+   "pos": "phr.",
+   "key": "old-days",
+   "text": "old days.",
+   "ps": "ˈOld dˈAz .",
+   "file": "audio/w/old-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old days",
+   "pos": "",
+   "key": "old-days",
+   "text": "old days.",
+   "ps": "ˈOld dˈAz .",
+   "file": "audio/w/old-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old-fashioned",
+   "pos": "adj.",
+   "key": "old-fashioned~a3b10b1a",
+   "text": "old-fashioned.",
+   "ps": "ˌOldfˈæʃənd .",
+   "file": "audio/w/old-fashioned~a3b10b1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people",
+   "pos": "phr.",
+   "key": "old-people",
+   "text": "old people.",
+   "ps": "ˈOld pˈipᵊl .",
+   "file": "audio/w/old-people.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people's home",
+   "pos": "phr.",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people's home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people's home",
+   "pos": "",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people's home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people's home",
+   "pos": "n.",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people's home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people’s home",
+   "pos": "phr.",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people’s home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old people’s home",
+   "pos": "",
+   "key": "old-people-s-home~a008605a",
+   "text": "old people’s home.",
+   "ps": "ˈOld pˈipᵊlz hˈOm .",
+   "file": "audio/w/old-people-s-home~a008605a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "older",
+   "pos": "adj.",
+   "key": "older",
+   "text": "older.",
+   "ps": "ˈOldəɹ .",
+   "file": "audio/w/older.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oldest",
+   "pos": "adj.",
+   "key": "oldest",
+   "text": "oldest.",
+   "ps": "ˈOldᵻst .",
+   "file": "audio/w/oldest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "olive",
+   "pos": "n.",
+   "key": "olive",
+   "text": "olive.",
+   "ps": "ˈɑləv .",
+   "file": "audio/w/olive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "olive oil",
+   "pos": "phr.",
+   "key": "olive-oil",
+   "text": "olive oil.",
+   "ps": "ˈɑləv ˈYl .",
+   "file": "audio/w/olive-oil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "olive oil",
+   "pos": "",
+   "key": "olive-oil",
+   "text": "olive oil.",
+   "ps": "ˈɑləv ˈYl .",
+   "file": "audio/w/olive-oil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Olympic",
+   "pos": "adj.",
+   "key": "olympic~5fbb9bf8",
+   "text": "Olympic.",
+   "ps": "əlˈɪmpɪk .",
+   "file": "audio/w/olympic~5fbb9bf8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "adj.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˌɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "prep.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˌɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "adv.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˌɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on a bus",
+   "pos": "phr.",
+   "key": "on-a-bus",
+   "text": "on a bus.",
+   "ps": "ˌɔn ɐ bˈʌs .",
+   "file": "audio/w/on-a-bus.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on a quiet street",
+   "pos": "",
+   "key": "on-a-quiet-street",
+   "text": "on a quiet street.",
+   "ps": "ˌɔn ɐ kwˈIət stɹˈit .",
+   "file": "audio/w/on-a-quiet-street.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on a ... street",
+   "pos": "phr.",
+   "key": "on-a-street~9da0b2a8",
+   "text": "on a street.",
+   "ps": "ˌɔn ɐ stɹˈit .",
+   "file": "audio/w/on-a-street~9da0b2a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on all fours",
+   "pos": "phr.",
+   "key": "on-all-fours",
+   "text": "on all fours.",
+   "ps": "ˌɔn ˈɔl fˈɔɹz .",
+   "file": "audio/w/on-all-fours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on all fours",
+   "pos": "",
+   "key": "on-all-fours",
+   "text": "on all fours.",
+   "ps": "ˌɔn ˈɔl fˈɔɹz .",
+   "file": "audio/w/on-all-fours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on average",
+   "pos": "phr.",
+   "key": "on-average",
+   "text": "on average.",
+   "ps": "ˌɔn ˈævəɹɪʤ .",
+   "file": "audio/w/on-average.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on average",
+   "pos": "",
+   "key": "on-average",
+   "text": "on average.",
+   "ps": "ˌɔn ˈævəɹɪʤ .",
+   "file": "audio/w/on-average.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on board",
+   "pos": "phr.",
+   "key": "on-board",
+   "text": "on board.",
+   "ps": "ˌɔn bˈɔɹd .",
+   "file": "audio/w/on-board.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on display",
+   "pos": "phr.",
+   "key": "on-display",
+   "text": "on display.",
+   "ps": "ˌɔn dəsplˈA .",
+   "file": "audio/w/on-display.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on duty",
+   "pos": "",
+   "key": "on-duty",
+   "text": "on duty.",
+   "ps": "ˌɔn dˈuTi .",
+   "file": "audio/w/on-duty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on earth",
+   "pos": "phr.",
+   "key": "on-earth",
+   "text": "on earth.",
+   "ps": "ˌɔn ˈɜɹθ .",
+   "file": "audio/w/on-earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on either side",
+   "pos": "phr.",
+   "key": "on-either-side",
+   "text": "on either side.",
+   "ps": "ˌɔn ˈiðəɹ sˈId .",
+   "file": "audio/w/on-either-side.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on fire",
+   "pos": "phr.",
+   "key": "on-fire",
+   "text": "on fire.",
+   "ps": "ˌɔn fˈIəɹ .",
+   "file": "audio/w/on-fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on fire",
+   "pos": "",
+   "key": "on-fire",
+   "text": "on fire.",
+   "ps": "ˌɔn fˈIəɹ .",
+   "file": "audio/w/on-fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on foot",
+   "pos": "phr.",
+   "key": "on-foot",
+   "text": "on foot.",
+   "ps": "ˌɔn fˈʊt .",
+   "file": "audio/w/on-foot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on foot",
+   "pos": "",
+   "key": "on-foot",
+   "text": "on foot.",
+   "ps": "ˌɔn fˈʊt .",
+   "file": "audio/w/on-foot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on foot",
+   "pos": "prep. phr.",
+   "key": "on-foot",
+   "text": "on foot.",
+   "ps": "ˌɔn fˈʊt .",
+   "file": "audio/w/on-foot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on holiday",
+   "pos": "phr.",
+   "key": "on-holiday",
+   "text": "on holiday.",
+   "ps": "ˌɔn hˈɑlədˌA .",
+   "file": "audio/w/on-holiday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on holiday",
+   "pos": "",
+   "key": "on-holiday",
+   "text": "on holiday.",
+   "ps": "ˌɔn hˈɑlədˌA .",
+   "file": "audio/w/on-holiday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on June 1st",
+   "pos": "",
+   "key": "on-june-1st~24ba9d74",
+   "text": "on June 1st.",
+   "ps": "ˌɔn ʤˈun fˈɜɹst .",
+   "file": "audio/w/on-june-1st~24ba9d74.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on May 15th",
+   "pos": "phr.",
+   "key": "on-may-15th~4795ba2d",
+   "text": "on May 15th.",
+   "ps": "ˌɔn mˈA fˌɪftˈinθ .",
+   "file": "audio/w/on-may-15th~4795ba2d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's back",
+   "pos": "phr.",
+   "key": "on-one-s-back~85982259",
+   "text": "on one's back.",
+   "ps": "ˌɔn wˈʌnz bˈæk .",
+   "file": "audio/w/on-one-s-back~85982259.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's back",
+   "pos": "",
+   "key": "on-one-s-back~85982259",
+   "text": "on one's back.",
+   "ps": "ˌɔn wˈʌnz bˈæk .",
+   "file": "audio/w/on-one-s-back~85982259.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's birthday",
+   "pos": "phr.",
+   "key": "on-one-s-birthday~65abbf03",
+   "text": "on one's birthday.",
+   "ps": "ˌɔn wˈʌnz bˈɜɹθdˌA .",
+   "file": "audio/w/on-one-s-birthday~65abbf03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's left",
+   "pos": "phr.",
+   "key": "on-one-s-left~184b8327",
+   "text": "on one's left.",
+   "ps": "ˌɔn wˈʌnz lˈɛft .",
+   "file": "audio/w/on-one-s-left~184b8327.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's mind",
+   "pos": "phr.",
+   "key": "on-one-s-mind~854bcc0e",
+   "text": "on one's mind.",
+   "ps": "ˌɔn wˈʌnz mˈInd .",
+   "file": "audio/w/on-one-s-mind~854bcc0e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's mind",
+   "pos": "",
+   "key": "on-one-s-mind~854bcc0e",
+   "text": "on one's mind.",
+   "ps": "ˌɔn wˈʌnz mˈInd .",
+   "file": "audio/w/on-one-s-mind~854bcc0e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's own",
+   "pos": "phr.",
+   "key": "on-one-s-own~5cc611e2",
+   "text": "on one's own.",
+   "ps": "ˌɔn wˈʌnz ˈOn .",
+   "file": "audio/w/on-one-s-own~5cc611e2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's own",
+   "pos": "",
+   "key": "on-one-s-own~5cc611e2",
+   "text": "on one's own.",
+   "ps": "ˌɔn wˈʌnz ˈOn .",
+   "file": "audio/w/on-one-s-own~5cc611e2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way",
+   "pos": "phr.",
+   "key": "on-one-s-way~7fc0c5d1",
+   "text": "on one's way.",
+   "ps": "ˌɔn wˈʌnz wˈA .",
+   "file": "audio/w/on-one-s-way~7fc0c5d1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way back",
+   "pos": "phr.",
+   "key": "on-one-s-way-back~61b025ec",
+   "text": "on one's way back.",
+   "ps": "ˌɔn wˈʌnz wˈA bˈæk .",
+   "file": "audio/w/on-one-s-way-back~61b025ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way (from ... to ...)",
+   "pos": "phr.",
+   "key": "on-one-s-way-from-to~fcbd1701",
+   "text": "on one's way from something to something.",
+   "ps": "ˌɔn wˈʌnz wˈA fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/on-one-s-way-from-to~fcbd1701.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way home",
+   "pos": "phr.",
+   "key": "on-one-s-way-home~3c84df10",
+   "text": "on one's way home.",
+   "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
+   "file": "audio/w/on-one-s-way-home~3c84df10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way home",
+   "pos": "",
+   "key": "on-one-s-way-home~3c84df10",
+   "text": "on one's way home.",
+   "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
+   "file": "audio/w/on-one-s-way-home~3c84df10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way to",
+   "pos": "phr.",
+   "key": "on-one-s-way-to~48ab63ae",
+   "text": "on one's way to.",
+   "ps": "ˌɔn wˈʌnz wˈA tu .",
+   "file": "audio/w/on-one-s-way-to~48ab63ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way to",
+   "pos": "",
+   "key": "on-one-s-way-to~48ab63ae",
+   "text": "on one's way to.",
+   "ps": "ˌɔn wˈʌnz wˈA tu .",
+   "file": "audio/w/on-one-s-way-to~48ab63ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on paper",
+   "pos": "phr.",
+   "key": "on-paper",
+   "text": "on paper.",
+   "ps": "ˌɔn pˈApəɹ .",
+   "file": "audio/w/on-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on paper",
+   "pos": "",
+   "key": "on-paper",
+   "text": "on paper.",
+   "ps": "ˌɔn pˈApəɹ .",
+   "file": "audio/w/on-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on purpose",
+   "pos": "phr.",
+   "key": "on-purpose",
+   "text": "on purpose.",
+   "ps": "ˌɔn pˈɜɹpəs .",
+   "file": "audio/w/on-purpose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on purpose",
+   "pos": "prep. phr.",
+   "key": "on-purpose",
+   "text": "on purpose.",
+   "ps": "ˌɔn pˈɜɹpəs .",
+   "file": "audio/w/on-purpose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on sale",
+   "pos": "",
+   "key": "on-sale",
+   "text": "on sale.",
+   "ps": "ˌɔn sˈAl .",
+   "file": "audio/w/on-sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on show",
+   "pos": "phr.",
+   "key": "on-show",
+   "text": "on show.",
+   "ps": "ˌɔn ʃˈO .",
+   "file": "audio/w/on-show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on show",
+   "pos": "",
+   "key": "on-show",
+   "text": "on show.",
+   "ps": "ˌɔn ʃˈO .",
+   "file": "audio/w/on-show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on silent",
+   "pos": "",
+   "key": "on-silent",
+   "text": "on silent.",
+   "ps": "ˌɔn sˈIlənt .",
+   "file": "audio/w/on-silent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on stage",
+   "pos": "phr.",
+   "key": "on-stage",
+   "text": "on stage.",
+   "ps": "ˌɔn stˈAʤ .",
+   "file": "audio/w/on-stage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on Sunday",
+   "pos": "phr.",
+   "key": "on-sunday~932c53ec",
+   "text": "on Sunday.",
+   "ps": "ˌɔn sˈʌndˌA .",
+   "file": "audio/w/on-sunday~932c53ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the back",
+   "pos": "phr.",
+   "key": "on-the-back",
+   "text": "on the back.",
+   "ps": "ˌɔn ðə bˈæk .",
+   "file": "audio/w/on-the-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the desk",
+   "pos": "",
+   "key": "on-the-desk",
+   "text": "on the desk.",
+   "ps": "ˌɔn ðə dˈɛsk .",
+   "file": "audio/w/on-the-desk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the face of it",
+   "pos": "phr.",
+   "key": "on-the-face-of-it",
+   "text": "on the face of it.",
+   "ps": "ˌɔn ðə fˈAs ʌv ɪt .",
+   "file": "audio/w/on-the-face-of-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the face of it",
+   "pos": "",
+   "key": "on-the-face-of-it",
+   "text": "on the face of it.",
+   "ps": "ˌɔn ðə fˈAs ʌv ɪt .",
+   "file": "audio/w/on-the-face-of-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the far side of",
+   "pos": "phr.",
+   "key": "on-the-far-side-of",
+   "text": "on the far side of.",
+   "ps": "ˌɔn ðə fˈɑɹ sˈId ʌv .",
+   "file": "audio/w/on-the-far-side-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the farm",
+   "pos": "phr.",
+   "key": "on-the-farm",
+   "text": "on the farm.",
+   "ps": "ˌɔn ðə fˈɑɹm .",
+   "file": "audio/w/on-the-farm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the first floor",
+   "pos": "phr.",
+   "key": "on-the-first-floor",
+   "text": "on the first floor.",
+   "ps": "ˌɔn ðə fˈɜɹst flˈɔɹ .",
+   "file": "audio/w/on-the-first-floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the first floor",
+   "pos": "",
+   "key": "on-the-first-floor",
+   "text": "on the first floor.",
+   "ps": "ˌɔn ðə fˈɜɹst flˈɔɹ .",
+   "file": "audio/w/on-the-first-floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the Internet",
+   "pos": "",
+   "key": "on-the-internet~cf5d1118",
+   "text": "on the Internet.",
+   "ps": "ˌɔn ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/on-the-internet~cf5d1118.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the Internet",
+   "pos": "phr.",
+   "key": "on-the-internet~cf5d1118",
+   "text": "on the Internet.",
+   "ps": "ˌɔn ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/on-the-internet~cf5d1118.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left",
+   "pos": "phr.",
+   "key": "on-the-left",
+   "text": "on the left.",
+   "ps": "ˌɔn ðə lˈɛft .",
+   "file": "audio/w/on-the-left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left",
+   "pos": "",
+   "key": "on-the-left",
+   "text": "on the left.",
+   "ps": "ˌɔn ðə lˈɛft .",
+   "file": "audio/w/on-the-left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left of",
+   "pos": "phr.",
+   "key": "on-the-left-of",
+   "text": "on the left of.",
+   "ps": "ˌɔn ðə lˈɛft ʌv .",
+   "file": "audio/w/on-the-left-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left of",
+   "pos": "",
+   "key": "on-the-left-of",
+   "text": "on the left of.",
+   "ps": "ˌɔn ðə lˈɛft ʌv .",
+   "file": "audio/w/on-the-left-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left / right of",
+   "pos": "",
+   "key": "on-the-left-right-of~8470b978",
+   "text": "on the left or right of.",
+   "ps": "ˌɔn ðə lˈɛft ɔɹ ɹˈIt ʌv .",
+   "file": "audio/w/on-the-left-right-of~8470b978.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the market",
+   "pos": "phr.",
+   "key": "on-the-market",
+   "text": "on the market.",
+   "ps": "ˌɔn ðə mˈɑɹkət .",
+   "file": "audio/w/on-the-market.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the one hand",
+   "pos": "phr.",
+   "key": "on-the-one-hand",
+   "text": "on the one hand.",
+   "ps": "ˌɔn ðə wˈʌn hˈænd .",
+   "file": "audio/w/on-the-one-hand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the one hand … on the other hand …",
+   "pos": "",
+   "key": "on-the-one-hand-on-the-other-hand~e62cb325",
+   "text": "on the one hand, on the other hand.",
+   "ps": "ˌɔn ðə wˈʌn hˈænd , ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-the-one-hand-on-the-other-hand~e62cb325.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the one hand … on the other hand …",
+   "pos": "phr.",
+   "key": "on-the-one-hand-on-the-other-hand~e62cb325",
+   "text": "on the one hand, on the other hand.",
+   "ps": "ˌɔn ðə wˈʌn hˈænd , ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-the-one-hand-on-the-other-hand~e62cb325.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the other hand",
+   "pos": "phr.",
+   "key": "on-the-other-hand",
+   "text": "on the other hand.",
+   "ps": "ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-the-other-hand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the other hand",
+   "pos": "",
+   "key": "on-the-other-hand",
+   "text": "on the other hand.",
+   "ps": "ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-the-other-hand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the other side of",
+   "pos": "phr.",
+   "key": "on-the-other-side-of",
+   "text": "on the other side of.",
+   "ps": "ˌɔn ði ˈʌðəɹ sˈId ʌv .",
+   "file": "audio/w/on-the-other-side-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the other side of",
+   "pos": "",
+   "key": "on-the-other-side-of",
+   "text": "on the other side of.",
+   "ps": "ˌɔn ði ˈʌðəɹ sˈId ʌv .",
+   "file": "audio/w/on-the-other-side-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the phone",
+   "pos": "phr.",
+   "key": "on-the-phone",
+   "text": "on the phone.",
+   "ps": "ˌɔn ðə fˈOn .",
+   "file": "audio/w/on-the-phone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the phone",
+   "pos": "",
+   "key": "on-the-phone",
+   "text": "on the phone.",
+   "ps": "ˌɔn ðə fˈOn .",
+   "file": "audio/w/on-the-phone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the right",
+   "pos": "phr.",
+   "key": "on-the-right",
+   "text": "on the right.",
+   "ps": "ˌɔn ðə ɹˈIt .",
+   "file": "audio/w/on-the-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the right of",
+   "pos": "phr.",
+   "key": "on-the-right-of",
+   "text": "on the right of.",
+   "ps": "ˌɔn ðə ɹˈIt ʌv .",
+   "file": "audio/w/on-the-right-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the right of",
+   "pos": "",
+   "key": "on-the-right-of",
+   "text": "on the right of.",
+   "ps": "ˌɔn ðə ɹˈIt ʌv .",
+   "file": "audio/w/on-the-right-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the second floor",
+   "pos": "",
+   "key": "on-the-second-floor",
+   "text": "on the second floor.",
+   "ps": "ˌɔn ðə sˈɛkənd flˈɔɹ .",
+   "file": "audio/w/on-the-second-floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the sofa",
+   "pos": "",
+   "key": "on-the-sofa",
+   "text": "on the sofa.",
+   "ps": "ˌɔn ðə sˈOfə .",
+   "file": "audio/w/on-the-sofa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the third floor",
+   "pos": "",
+   "key": "on-the-third-floor",
+   "text": "on the third floor.",
+   "ps": "ˌɔn ðə θˈɜɹd flˈɔɹ .",
+   "file": "audio/w/on-the-third-floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the top of",
+   "pos": "phr.",
+   "key": "on-the-top-of",
+   "text": "on the top of.",
+   "ps": "ˌɔn ðə tˈɑp ʌv .",
+   "file": "audio/w/on-the-top-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the wall",
+   "pos": "phr.",
+   "key": "on-the-wall",
+   "text": "on the wall.",
+   "ps": "ˌɔn ðə wˈɔl .",
+   "file": "audio/w/on-the-wall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the wall",
+   "pos": "",
+   "key": "on-the-wall",
+   "text": "on the wall.",
+   "ps": "ˌɔn ðə wˈɔl .",
+   "file": "audio/w/on-the-wall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way",
+   "pos": "phr.",
+   "key": "on-the-way",
+   "text": "on the way.",
+   "ps": "ˌɔn ðə wˈA .",
+   "file": "audio/w/on-the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way",
+   "pos": "",
+   "key": "on-the-way",
+   "text": "on the way.",
+   "ps": "ˌɔn ðə wˈA .",
+   "file": "audio/w/on-the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way back",
+   "pos": "phr.",
+   "key": "on-the-way-back",
+   "text": "on the way back.",
+   "ps": "ˌɔn ðə wˈA bˈæk .",
+   "file": "audio/w/on-the-way-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way back",
+   "pos": "",
+   "key": "on-the-way-back",
+   "text": "on the way back.",
+   "ps": "ˌɔn ðə wˈA bˈæk .",
+   "file": "audio/w/on-the-way-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way home",
+   "pos": "phr.",
+   "key": "on-the-way-home",
+   "text": "on the way home.",
+   "ps": "ˌɔn ðə wˈA hˈOm .",
+   "file": "audio/w/on-the-way-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way home",
+   "pos": "",
+   "key": "on-the-way-home",
+   "text": "on the way home.",
+   "ps": "ˌɔn ðə wˈA hˈOm .",
+   "file": "audio/w/on-the-way-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way to",
+   "pos": "phr.",
+   "key": "on-the-way-to",
+   "text": "on the way to.",
+   "ps": "ˌɔn ðə wˈA tu .",
+   "file": "audio/w/on-the-way-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way to",
+   "pos": "",
+   "key": "on-the-way-to",
+   "text": "on the way to.",
+   "ps": "ˌɔn ðə wˈA tu .",
+   "file": "audio/w/on-the-way-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on time",
+   "pos": "phr.",
+   "key": "on-time",
+   "text": "on time.",
+   "ps": "ˌɔn tˈIm .",
+   "file": "audio/w/on-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on time",
+   "pos": "",
+   "key": "on-time",
+   "text": "on time.",
+   "ps": "ˌɔn tˈIm .",
+   "file": "audio/w/on-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on time",
+   "pos": "adv. phr.",
+   "key": "on-time",
+   "text": "on time.",
+   "ps": "ˌɔn tˈIm .",
+   "file": "audio/w/on-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on time",
+   "pos": "prep. phr.",
+   "key": "on-time",
+   "text": "on time.",
+   "ps": "ˌɔn tˈIm .",
+   "file": "audio/w/on-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on top",
+   "pos": "phr.",
+   "key": "on-top",
+   "text": "on top.",
+   "ps": "ˌɔn tˈɑp .",
+   "file": "audio/w/on-top.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on top of",
+   "pos": "prep. phr.",
+   "key": "on-top-of",
+   "text": "on top of.",
+   "ps": "ˌɔn tˈɑp ʌv .",
+   "file": "audio/w/on-top-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on top of",
+   "pos": "phr.",
+   "key": "on-top-of",
+   "text": "on top of.",
+   "ps": "ˌɔn tˈɑp ʌv .",
+   "file": "audio/w/on-top-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on top of that",
+   "pos": "phr.",
+   "key": "on-top-of-that",
+   "text": "on top of that.",
+   "ps": "ˌɔn tˈɑp ʌv ðˈæt .",
+   "file": "audio/w/on-top-of-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on TV",
+   "pos": "phr.",
+   "key": "on-tv~aeb2356e",
+   "text": "on TV.",
+   "ps": "ˌɔn tˌivˈi .",
+   "file": "audio/w/on-tv~aeb2356e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on vacation",
+   "pos": "phr.",
+   "key": "on-vacation",
+   "text": "on vacation.",
+   "ps": "ˌɔn vAkˈAʃən .",
+   "file": "audio/w/on-vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on vacation",
+   "pos": "",
+   "key": "on-vacation",
+   "text": "on vacation.",
+   "ps": "ˌɔn vAkˈAʃən .",
+   "file": "audio/w/on-vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on weekends",
+   "pos": "phr.",
+   "key": "on-weekends",
+   "text": "on weekends.",
+   "ps": "ˌɔn wˈikˌɛndz .",
+   "file": "audio/w/on-weekends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on weekends",
+   "pos": "",
+   "key": "on-weekends",
+   "text": "on weekends.",
+   "ps": "ˌɔn wˈikˌɛndz .",
+   "file": "audio/w/on-weekends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once",
+   "pos": "adv.",
+   "key": "once",
+   "text": "once.",
+   "ps": "wˈʌns .",
+   "file": "audio/w/once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once",
+   "pos": "conj.",
+   "key": "once",
+   "text": "once.",
+   "ps": "wˈʌns .",
+   "file": "audio/w/once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once",
+   "pos": "",
+   "key": "once",
+   "text": "once.",
+   "ps": "wˈʌns .",
+   "file": "audio/w/once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once a month",
+   "pos": "phr.",
+   "key": "once-a-month",
+   "text": "once a month.",
+   "ps": "wˈʌns ɐ mˈʌnθ .",
+   "file": "audio/w/once-a-month.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once a week",
+   "pos": "",
+   "key": "once-a-week",
+   "text": "once a week.",
+   "ps": "wˈʌns ɐ wˈik .",
+   "file": "audio/w/once-a-week.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once a week",
+   "pos": "phr.",
+   "key": "once-a-week",
+   "text": "once a week.",
+   "ps": "wˈʌns ɐ wˈik .",
+   "file": "audio/w/once-a-week.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once a year",
+   "pos": "phr.",
+   "key": "once-a-year",
+   "text": "once a year.",
+   "ps": "wˈʌns ɐ jˈɪɹ .",
+   "file": "audio/w/once-a-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once a year",
+   "pos": "",
+   "key": "once-a-year",
+   "text": "once a year.",
+   "ps": "wˈʌns ɐ jˈɪɹ .",
+   "file": "audio/w/once-a-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once more",
+   "pos": "phr.",
+   "key": "once-more",
+   "text": "once more.",
+   "ps": "wˈʌns mˈɔɹ .",
+   "file": "audio/w/once-more.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once upon a time",
+   "pos": "phr.",
+   "key": "once-upon-a-time",
+   "text": "once upon a time.",
+   "ps": "wˈʌns əpˈɑn ɐ tˈIm .",
+   "file": "audio/w/once-upon-a-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once upon a time",
+   "pos": "",
+   "key": "once-upon-a-time",
+   "text": "once upon a time.",
+   "ps": "wˈʌns əpˈɑn ɐ tˈIm .",
+   "file": "audio/w/once-upon-a-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one",
+   "pos": "pron.",
+   "key": "one",
+   "text": "one.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one",
+   "pos": "num.",
+   "key": "one",
+   "text": "one.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one after another",
+   "pos": "phr.",
+   "key": "one-after-another",
+   "text": "one after another.",
+   "ps": "wˈʌn ˈæftəɹ ənˈʌðəɹ .",
+   "file": "audio/w/one-after-another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one after another",
+   "pos": "",
+   "key": "one-after-another",
+   "text": "one after another.",
+   "ps": "wˈʌn ˈæftəɹ ənˈʌðəɹ .",
+   "file": "audio/w/one-after-another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one another",
+   "pos": "phr.",
+   "key": "one-another",
+   "text": "one another.",
+   "ps": "wˈʌn ənˈʌðəɹ .",
+   "file": "audio/w/one-another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one another",
+   "pos": "",
+   "key": "one-another",
+   "text": "one another.",
+   "ps": "wˈʌn ənˈʌðəɹ .",
+   "file": "audio/w/one-another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one another",
+   "pos": "pron.",
+   "key": "one-another",
+   "text": "one another.",
+   "ps": "wˈʌn ənˈʌðəɹ .",
+   "file": "audio/w/one-another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one by one",
+   "pos": "phr.",
+   "key": "one-by-one",
+   "text": "one by one.",
+   "ps": "wˈʌn bI wˈʌn .",
+   "file": "audio/w/one-by-one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one by one",
+   "pos": "",
+   "key": "one-by-one",
+   "text": "one by one.",
+   "ps": "wˈʌn bI wˈʌn .",
+   "file": "audio/w/one-by-one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one day",
+   "pos": "phr.",
+   "key": "one-day",
+   "text": "one day.",
+   "ps": "wˈʌn dˈA .",
+   "file": "audio/w/one-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-day",
+   "pos": "adj.",
+   "key": "one-day~547b23f4",
+   "text": "one-day.",
+   "ps": "wˌʌndˈA .",
+   "file": "audio/w/one-day~547b23f4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one more thing",
+   "pos": "phr.",
+   "key": "one-more-thing",
+   "text": "one more thing.",
+   "ps": "wˈʌn mˈɔɹ θˈɪŋ .",
+   "file": "audio/w/one-more-thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one more thing",
+   "pos": "",
+   "key": "one-more-thing",
+   "text": "one more thing.",
+   "ps": "wˈʌn mˈɔɹ θˈɪŋ .",
+   "file": "audio/w/one-more-thing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of",
+   "pos": "phr.",
+   "key": "one-of",
+   "text": "one of.",
+   "ps": "wˈʌn ʌv .",
+   "file": "audio/w/one-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of ...",
+   "pos": "phr.",
+   "key": "one-of~b9c569d6",
+   "text": "one of.",
+   "ps": "wˈʌn ʌv .",
+   "file": "audio/w/one-of~b9c569d6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-of-a-kind",
+   "pos": "adj.",
+   "key": "one-of-a-kind~55011c92",
+   "text": "one-of-a-kind.",
+   "ps": "wˈʌnʌvɐkˈInd .",
+   "file": "audio/w/one-of-a-kind~55011c92.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-of-a-kind",
+   "pos": "",
+   "key": "one-of-a-kind~55011c92",
+   "text": "one-of-a-kind.",
+   "ps": "wˈʌnʌvɐkˈInd .",
+   "file": "audio/w/one-of-a-kind~55011c92.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the + 最高级 + 复数名词",
+   "pos": "phr.",
+   "key": "one-of-the~1fbb26da",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
+   "file": "audio/w/one-of-the~1fbb26da.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the + 形容词最高级 + 复数名词",
+   "pos": "phr.",
+   "key": "one-of-the~3998946c",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
+   "file": "audio/w/one-of-the~3998946c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the best ways",
+   "pos": "phr.",
+   "key": "one-of-the-best-ways",
+   "text": "one of the best ways.",
+   "ps": "wˈʌn ʌv ðə bˈɛst wˈAz .",
+   "file": "audio/w/one-of-the-best-ways.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the greatest",
+   "pos": "phr.",
+   "key": "one-of-the-greatest",
+   "text": "one of the greatest.",
+   "ps": "wˈʌn ʌv ðə ɡɹˈATᵻst .",
+   "file": "audio/w/one-of-the-greatest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most …",
+   "pos": "",
+   "key": "one-of-the-most~f3598ac2",
+   "text": "one of the most.",
+   "ps": "wˈʌn ʌv ðə mˈOst .",
+   "file": "audio/w/one-of-the-most~f3598ac2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most ...",
+   "pos": "phr.",
+   "key": "one-of-the-most~c8451b20",
+   "text": "one of the most.",
+   "ps": "wˈʌn ʌv ðə mˈOst .",
+   "file": "audio/w/one-of-the-most~c8451b20.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most + adj. + n.",
+   "pos": "phr.",
+   "key": "one-of-the-most-adj-n~adc27fc7",
+   "text": "one of the most, adjective, noun.",
+   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/one-of-the-most-adj-n~adc27fc7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most + adj. + n.（复数）",
+   "pos": "phr.",
+   "key": "one-of-the-most-adj-n~3d481537",
+   "text": "one of the most, adjective, noun.",
+   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/one-of-the-most-adj-n~3d481537.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most important things",
+   "pos": "phr.",
+   "key": "one-of-the-most-important-things",
+   "text": "one of the most important things.",
+   "ps": "wˈʌn ʌv ðə mˈOst ɪmpˈɔɹtᵊnt θˈɪŋz .",
+   "file": "audio/w/one-of-the-most-important-things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most popular",
+   "pos": "phr.",
+   "key": "one-of-the-most-popular",
+   "text": "one of the most popular.",
+   "ps": "wˈʌn ʌv ðə mˈOst pˈɑpjələɹ .",
+   "file": "audio/w/one-of-the-most-popular.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-person",
+   "pos": "adj.",
+   "key": "one-person~2bee1d0b",
+   "text": "one-person.",
+   "ps": "wˌʌnpˈɜɹsᵊn .",
+   "file": "audio/w/one-person~2bee1d0b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one's heart falls",
+   "pos": "",
+   "key": "one-s-heart-falls~622326cb",
+   "text": "one's heart falls.",
+   "ps": "wˈʌnz hˈɑɹt fˈɔlz .",
+   "file": "audio/w/one-s-heart-falls~622326cb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one's own",
+   "pos": "",
+   "key": "one-s-own~797c19e5",
+   "text": "one's own.",
+   "ps": "wˈʌnz ˈOn .",
+   "file": "audio/w/one-s-own~797c19e5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one … the other …",
+   "pos": "",
+   "key": "one-the-other~82df190e",
+   "text": "one, the other.",
+   "ps": "wˈʌn , ði ˈʌðəɹ .",
+   "file": "audio/w/one-the-other~82df190e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one ... the other",
+   "pos": "phr.",
+   "key": "one-the-other~38e38110",
+   "text": "one, the other.",
+   "ps": "wˈʌn , ði ˈʌðəɹ .",
+   "file": "audio/w/one-the-other~38e38110.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one ... the other ...",
+   "pos": "phr.",
+   "key": "one-the-other~37db2cf6",
+   "text": "one, the other.",
+   "ps": "wˈʌn , ði ˈʌðəɹ .",
+   "file": "audio/w/one-the-other~37db2cf6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one … the other …",
+   "pos": "phr.",
+   "key": "one-the-other~82df190e",
+   "text": "one, the other.",
+   "ps": "wˈʌn , ði ˈʌðəɹ .",
+   "file": "audio/w/one-the-other~82df190e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one third",
+   "pos": "phr.",
+   "key": "one-third",
+   "text": "one third.",
+   "ps": "wˈʌn θˈɜɹd .",
+   "file": "audio/w/one-third.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-third",
+   "pos": "n.",
+   "key": "one-third~8b91d69f",
+   "text": "one-third.",
+   "ps": "wˌʌnθˈɜɹd .",
+   "file": "audio/w/one-third~8b91d69f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one time",
+   "pos": "phr.",
+   "key": "one-time",
+   "text": "one time.",
+   "ps": "wˈʌn tˈIm .",
+   "file": "audio/w/one-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-to-one",
+   "pos": "adj.",
+   "key": "one-to-one~2389585a",
+   "text": "one-to-one.",
+   "ps": "wˌʌntəwˈʌn .",
+   "file": "audio/w/one-to-one~2389585a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oneself",
+   "pos": "pron.",
+   "key": "oneself",
+   "text": "oneself.",
+   "ps": "wˌʌnsˈɛlf .",
+   "file": "audio/w/oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ongoing",
+   "pos": "adj.",
+   "key": "ongoing",
+   "text": "ongoing.",
+   "ps": "ˈɔnɡˌOɪŋ .",
+   "file": "audio/w/ongoing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "onion",
+   "pos": "n.",
+   "key": "onion",
+   "text": "onion.",
+   "ps": "ˈʌnjᵊn .",
+   "file": "audio/w/onion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online",
+   "pos": "adj./adv.",
+   "key": "online",
+   "text": "online.",
+   "ps": "ˌɑnlˈIn .",
+   "file": "audio/w/online.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online",
+   "pos": "",
+   "key": "online",
+   "text": "online.",
+   "ps": "ˌɑnlˈIn .",
+   "file": "audio/w/online.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online",
+   "pos": "adj.",
+   "key": "online",
+   "text": "online.",
+   "ps": "ˌɑnlˈIn .",
+   "file": "audio/w/online.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online",
+   "pos": "adv.",
+   "key": "online",
+   "text": "online.",
+   "ps": "ˌɑnlˈIn .",
+   "file": "audio/w/online.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online course",
+   "pos": "phr.",
+   "key": "online-course",
+   "text": "online course.",
+   "ps": "ˌɑnlˈIn kˈɔɹs .",
+   "file": "audio/w/online-course.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online game",
+   "pos": "phr.",
+   "key": "online-game",
+   "text": "online game.",
+   "ps": "ˌɑnlˈIn ɡˈAm .",
+   "file": "audio/w/online-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online safety",
+   "pos": "",
+   "key": "online-safety",
+   "text": "online safety.",
+   "ps": "ˌɑnlˈIn sˈAfti .",
+   "file": "audio/w/online-safety.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online star",
+   "pos": "n.",
+   "key": "online-star",
+   "text": "online star.",
+   "ps": "ˌɑnlˈIn stˈɑɹ .",
+   "file": "audio/w/online-star.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only",
+   "pos": "adv.",
+   "key": "only",
+   "text": "only.",
+   "ps": "ˈOnli .",
+   "file": "audio/w/only.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only",
+   "pos": "",
+   "key": "only",
+   "text": "only.",
+   "ps": "ˈOnli .",
+   "file": "audio/w/only.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only",
+   "pos": "adj.",
+   "key": "only",
+   "text": "only.",
+   "ps": "ˈOnli .",
+   "file": "audio/w/only.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only in this way",
+   "pos": "phr.",
+   "key": "only-in-this-way",
+   "text": "only in this way.",
+   "ps": "ˈOnli ɪn ðɪs wˈA .",
+   "file": "audio/w/only-in-this-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only time can tell",
+   "pos": "phr.",
+   "key": "only-time-can-tell",
+   "text": "only time can tell.",
+   "ps": "ˈOnli tˈIm kæn tˈɛl .",
+   "file": "audio/w/only-time-can-tell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only when ...",
+   "pos": "phr.",
+   "key": "only-when~96fffdf7",
+   "text": "only when.",
+   "ps": "ˈOnli wˌɛn .",
+   "file": "audio/w/only-when~96fffdf7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only when …",
+   "pos": "phr.",
+   "key": "only-when~1adcfe35",
+   "text": "only when.",
+   "ps": "ˈOnli wˌɛn .",
+   "file": "audio/w/only-when~1adcfe35.opus"
+  },
+  {
+   "kind": "w",
+   "w": "onto",
+   "pos": "prep.",
+   "key": "onto",
+   "text": "onto.",
+   "ps": "ˈɑntˌu .",
+   "file": "audio/w/onto.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "adj.",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "v.",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open a door to",
+   "pos": "phr.",
+   "key": "open-a-door-to",
+   "text": "open a door to.",
+   "ps": "ˈOpᵊn ɐ dˈɔɹ tu .",
+   "file": "audio/w/open-a-door-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open area",
+   "pos": "phr.",
+   "key": "open-area",
+   "text": "open area.",
+   "ps": "ˈOpᵊn ˈɛɹiə .",
+   "file": "audio/w/open-area.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open area",
+   "pos": "",
+   "key": "open-area",
+   "text": "open area.",
+   "ps": "ˈOpᵊn ˈɛɹiə .",
+   "file": "audio/w/open-area.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open day",
+   "pos": "phr.",
+   "key": "open-day",
+   "text": "open day.",
+   "ps": "ˈOpᵊn dˈA .",
+   "file": "audio/w/open-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open day",
+   "pos": "",
+   "key": "open-day",
+   "text": "open day.",
+   "ps": "ˈOpᵊn dˈA .",
+   "file": "audio/w/open-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open ground",
+   "pos": "phr.",
+   "key": "open-ground",
+   "text": "open ground.",
+   "ps": "ˈOpᵊn ɡɹˈWnd .",
+   "file": "audio/w/open-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open ground",
+   "pos": "",
+   "key": "open-ground",
+   "text": "open ground.",
+   "ps": "ˈOpᵊn ɡɹˈWnd .",
+   "file": "audio/w/open-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open house",
+   "pos": "phr.",
+   "key": "open-house",
+   "text": "open house.",
+   "ps": "ˈOpᵊn hˈWs .",
+   "file": "audio/w/open-house.opus"
+  }
+ ]
+}
