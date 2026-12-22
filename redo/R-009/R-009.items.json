@@ -1,0 +1,159 @@
+{
+ "id": "R-009",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "broom",
+   "pos": "",
+   "key": "broom",
+   "text": "broom.",
+   "ps": "bɹˈum .",
+   "file": "audio/w/broom.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Shall we ...?",
+   "pos": "",
+   "key": "shall-we~d10d531a",
+   "text": "Shall we?",
+   "ps": "ʃˈæl wi ?",
+   "file": "audio/w/shall-we~d10d531a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... as an example",
+   "pos": "",
+   "key": "take-as-an-example~9bc18cd1",
+   "text": "take something as an example.",
+   "ps": "tˈAk sˈʌmθˌɪŋ ˌæz ɐn ɪɡzˈæmpəl .",
+   "file": "audio/w/take-as-an-example~9bc18cd1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "calf",
+   "pos": "n.",
+   "key": "calf",
+   "text": "calf.",
+   "ps": "kˈæf .",
+   "file": "audio/w/calf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what ... be like",
+   "pos": "phr.",
+   "key": "what-be-like~33a99f6d",
+   "text": "what something be like.",
+   "ps": "wˌʌt sˈʌmθˌɪŋ bi lˈIk .",
+   "file": "audio/w/what-be-like~33a99f6d.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "locker",
+   "key": "e4166335",
+   "text": "locker.",
+   "file": "audio/s/R-009/e4166335.opus",
+   "ps": "lˈɑkəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One such location is the Xiaoxitian Temple where tourists go to the rather beautiful Daxiong Hall, a 100-square-meter building with an amazing 400-year-old sculptures (雕塑).",
+   "key": "f7237b48",
+   "text": "One such location is the Xiaoxitian Temple where tourists go to the rather beautiful Daxiong Hall, a 100-square-meter building with an amazing 400-year-old sculptures.",
+   "file": "audio/s/R-009/f7237b48.opus",
+   "ps": "wˈʌn sˈʌʧ lOkˈAʃən ɪz ðə ʃjˌWʃˌitjˈɛn tˈɛmpᵊl wˌɛɹ tˈʊɹɪsts ɡˌO tə ðə ɹˈæðəɹ bjˈuTəfəl dˌɑʃjˈʊŋ hˈɔl , ɐ wˈʌn hˈʌndɹəd skwˈɛɹ mˈiTəɹ bˈɪldɪŋ wɪð ɐn əmˈAzɪŋ fˈɔɹ hˈʌndɹəd jˈɪɹ ˈOld skˈʌlpʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In this fun game, the AI tries to guess my funny drawings—even bad ones!",
+   "key": "d5f599cb",
+   "text": "In this fun game, the AI tries to guess my funny drawings, even bad ones!",
+   "file": "audio/s/R-009/d5f599cb.opus",
+   "ps": "ɪn ðɪs fˈʌn ɡˈAm , ði ˈAˌI tɹˈIz tə ɡˈɛs mI fˈʌni dɹˈɔɪŋz , ˈivən bˈæd wˈʌnz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He took an old photo from his wallet.",
+   "key": "c42d067a",
+   "text": "He took an old photo from his wallet.",
+   "file": "audio/s/R-009/c42d067a.opus",
+   "ps": "hˌi tˈʊk ɐn ˈOld fˈOTˌO fɹʌm hɪz wˈɑlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What you can do inside:",
+   "key": "c818f26d",
+   "text": "What you can do inside.",
+   "file": "audio/s/R-009/c818f26d.opus",
+   "ps": "wˌʌt ju kæn dˈu ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our PE class will start at 10:00.",
+   "key": "d86eb1fa",
+   "text": "Our PE class will start at ten o'clock.",
+   "file": "audio/s/R-009/d86eb1fa.opus",
+   "ps": "ˌWəɹ pˌi ˈi klˈæs wɪl stˈɑɹt æt tˈɛn əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So far, I have written thirty thank-you letters.",
+   "key": "0bdf5099",
+   "text": "So far, I have written thirty thank-you letters.",
+   "file": "audio/s/R-009/0bdf5099.opus",
+   "ps": "sˌO fˈɑɹ , ˌI hæv ɹˈɪtᵊn θˈɜɹTi θˈæŋkju lˈɛTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Toddler was only as tall as a six-year-old child, and it had no eyes or mouth, just two straight legs and a simple computer brain.",
+   "key": "becc56a0",
+   "text": "Toddler was only as tall as a six-year-old child, and it had no eyes or mouth, just two straight legs and a simple computer brain.",
+   "file": "audio/s/R-009/becc56a0.opus",
+   "ps": "tˈɑdləɹ wʌz ˈOnli æz tˈɔl æz ɐ sˈɪksjˌɪɹˈOld ʧˈIld , ænd ɪt hæd nˈO ˈIz ɔɹ mˈWθ , ʤˈʌst tˈu stɹˈAt lˈɛɡz ænd ɐ sˈɪmpəl kəmpjˈuTəɹ bɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is a photo of my family.",
+   "key": "8a296ea7",
+   "text": "This is a photo of my family.",
+   "file": "audio/s/R-009/8a296ea7.opus",
+   "ps": "ðˌɪs ɪz ɐ fˈOTˌO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "inside",
+   "key": "f749db6d",
+   "text": "inside.",
+   "file": "audio/s/R-009/f749db6d.opus",
+   "ps": "ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It would be great if we organize some family activities from time to time.",
+   "key": "fa08685b",
+   "text": "It would be great if we organize some family activities from time to time.",
+   "file": "audio/s/R-009/fa08685b.opus",
+   "ps": "ˌɪt wʊd bi ɡɹˈAt ɪf wi ˈɔɹɡənˌIz sˌʌm fˈæmᵊli æktˈɪvəTiz fɹʌm tˈIm tə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Teacher: Mr. He",
+   "key": "1e5ffea9",
+   "text": "Teacher: Mr. He.",
+   "file": "audio/s/R-009/1e5ffea9.opus",
+   "ps": "tˈiʧəɹ : mˈɪstəɹ hˈʌ ."
+  }
+ ]
+}
