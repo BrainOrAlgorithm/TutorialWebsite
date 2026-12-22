@@ -1,0 +1,8 @@
+jn-8-eng-b-yuying-mid-2026: 252 clips, 248 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN jn-8-eng-b-yuying-mid-2026: clips 252 first 248 other seed 1 left 3
+LEFT s b5e4f932 | Thiago, Brazil. | Tiago, Brazil. / Tiago, Brazil. | 0.182 []
+LEFT s 52f993c3 | How high is Mount Qomolangma? | How high is Mount Chomalangma? / How high is Mount Chomolongma? | 0.105 []
+LEFT s 66740b6c | What's the height of Mount Qomolangma? | What's the height of Mount Chomolangma? / What's the height of Mount Chomolongma? | 0.083 []
