@@ -1,0 +1,68 @@
+analysis/jn-9-phy-b-tianqiao-ym2-2026.js:256:[1,"水面这个“平面镜”里成的像"]]},{"q":"手机网络上传图片","m":"手机没有用线连着，靠电磁波传�
+analysis/jn-9-phy-b-tianqiao-ym2-2026.js:256:�信息。","at":[[2,"手机利用无线网络上传图片"]]}], crux: 1,/*/k*/ answer: "虚；电磁波", kn
+analysis/jn-9-phy-b-tianqiao-ym2-2026.js:259:    { title: "第二空", work: ["手机利用无线网络上传图片，靠**电磁波**传递信息。"] }],
+data/dict.js:2::["","adj.","老式的；复古的"],"viral":["","adj.","（网络上）迅速走红的"],"virtual":["","adj.","虚拟的"],"virt
+data/en/jn-8-eng-b-lixia-fin-2026.js:408:�想和 him（他）更好地交流。him 指的是李华在网上找到的英国笔友。想交流得更好，所以要问别人
+data/en/jn-8-shizhong-mid-2026.js:63:cal weather and subway maps","第 1 段说，他们可以在网上查看当地的天气和地铁线路图，还能找到订票信
+data/en/jn-9-en-yuying-mock1-2026.js:611:nd more information about the concert online.","你可以在网上找到更多关于音乐会的{信息}。","人们看演出是�
+data/en/jn-9-eng-a-tianqiao-fin-2026.js:560:ind more information about the school online.","你可以在网上找到更多关于这所学校的{信息}。","作者没有给�
+data/en/jn-9-eng-b-changqing-ym1-2025.js:484:��{查阅}这个比赛的规则。","look up 是在书里或网上查东西。当队员是为了比赛，不是为了查比赛。
+data/en/jn-9-eng-b-changqing-ym1-2025.js:582:find more information about the match online.","你可以在网上找到更多关于这场比赛的{信息}。","information 不�
+data/en/jn-9-eng-b-changqing-ym1-2026.js:341:ng 是一个名字，不认识也没关系。前面说过，百度开发了一个名叫“曦灵”的新系统。A 选项里�
+data/en/jn-9-yuying-u3-2026.js:293:e exercises, and digital books","上一句说，学生能在网上找到文章、视频、练习题和电子书。C 选项的 mor
+data/vis/jn-9-cn-b-lixia-ym1-2026.js:1:1\" height=\"238\" alt=\"第23题图：“小小说选刊”微信公众号平台三条网友评论卡片（江西 2025年9月25日、�
+illustrations-hd-overrides.js:6892:�白底超清原卷精裁图（第23题“小小说选刊”微信公众号平台三条网友评论截图卡片：江西/黑龙江/山�
+illustrations-hd-overrides.js:6894:2026/q23_comments.png', '第23题图：“小小说选刊”微信公众号平台三条网友评论卡片（江西 2025年9月25日、�
+p/jn-9-cn-a-lixia-mid-2026.html:5:_</li><li value="5">【留言·传薪火】 （4分）学校公众号推出“赓续长征精神”留言活动。下面是小历
+p/jn-9-cn-b-lixia-ym1-2026.html:5:li value="23">（6分）这篇文章在“小小说选刊”微信公众号平台上刊登后，网友发表了这样的评论，你是
+p/jn-9-gaoxin-2026.html:5:握好的方法与策略，是提高效率的关键。学校微信公众号英语专栏正在开展 Smart Learning, Better Me 征文活
+p/jn-9-licheng-2026.html:5:，体育老师在我们成长中起到重要作用。本校公众号正在面向同学们征集题为“Changes Brought to Me by
+p/jn-9-phy-b-tianqiao-ym2-2026.html:5:”）像；摄影爱好者拍摄白鹭照片后利用手机网络上传图片，是依靠____传递信息。</li><li value="17">
+papers/jn-7-eng-a-shizhong-fin-2026.js:4962:短文投稿，作品将张贴在年级走廊并推送校园公众号。征文要求如下：\n\n1. 用一个具体的名词（�
+papers/jn-7-eng-a-shizhong-fin-2026.js:5150:——作品会张贴在年级走廊，还会推送到校园公众号",
+papers/jn-7-eng-a-shizhong-fin-2026.js:5302:己的事，语气积极，适合张贴在走廊、推送到公众号。"
+papers/jn-7-eng-b-huaiyin-fin-2026.js:2019:��文原文没有收录，这一篇是按题目、答案和 China Daily 2025 年 5 月 16 日的报道补写的，和原卷文字�
+papers/jn-7-suyang-2026.js:4822:      "instruction": "学校公众号新开设“身边的榜样”专栏，请你作为“推荐
+papers/jn-7-suyang-2026.js:5044:          "genre": "介绍人物的短文 · 公众号“身边的榜样”专栏投稿：为好朋友写一份“
+papers/jn-7-suyang-2026.js:5045:          "audience": "学校公众号的读者——全校同学。你是“推荐人”，目的
+papers/jn-7-suyang-2026.js:5126:��—would like to do sth. 比 want to 更礼貌，适合在公众号上对大家说话；my best friend 和 Lin Tao 是同一个
+papers/jn-7-tianqiao-2026.js:4648:      "instruction": "学校英语公众号正在举办以 \"My school life\" 为主题的征文活动�
+papers/jn-7-tianqiao-2026.js:4653:          "审题：给学校英语公众号投稿，主题 My school life；身份是七年级三班的
+papers/jn-7-tianqiao-2026.js:4854:          "audience": "学校英语公众号的读者——全校同学和老师。目的是让读者看
+papers/jn-8-eng-b-jiaxuan-fin-mock1-2026.js:232:于学校生活的报告、给李老师发电子邮件、在网上查找资料。\n**② 听音要点**：对话中可能三件�
+papers/jn-8-eng-b-licheng-fin-2026.js:4369:              "zh": "（网络上的）点赞"
+papers/jn-8-eng-b-licheng-fin-2026.js:4904:              "like n. （网络上的）点赞"
+papers/jn-8-eng-b-lixia-fin-2026.js:4118:          "zh": "李华：挺好的。我刚在网上找到了一个英国笔友！",
+papers/jn-8-shizhong-mid-2026.js:236: the local weather and subway maps too.”（他们可以在网上找到订票信息，还能查看当地的天气和地铁图。
+papers/jn-8-shizhong-mid-2026.js:236:到的出行信息，而且第 1 段说明这些信息是在网上查到的 → 网址中同时含 greencity 和 trip 的 A 项 h
+papers/jn-8-shizhong-mid-2026.js:340:          "zh": "他们可以在网上找到订票信息，也可以查看当地的天气和地铁线
+papers/jn-8-shizhong-mid-2026.js:2835:              "zh": "（网络上）迅速走红的"
+papers/jn-8-tianqiao-mid-2026.js:4015:me Internet research and found some useful help.（我还在网上查了一些资料，找到了一些有用的帮助。）\n**�
+papers/jn-8-tianqiao-mid-2026.js:4025:          "stemZh": "第 63 空：我还在网上查了一些资料，找到了一些______帮助。",
+papers/jn-8-tianqiao-mid-2026.js:4459:          "zh": "我还在网上查了一些资料，找到了一些有用的帮助。",
+papers/jn-9-cn-a-lixia-mid-2026.js:120:hei>【留言·传薪火】</hei></center>\n（4分）学校公众号推出“赓续长征精神”留言活动。下面是小历
+papers/jn-9-cn-b-lixia-ym1-2026.js:4:�框、注释上标、名著结局对比表及第23题高清微信公众号网友评论图，
+papers/jn-9-cn-b-lixia-ym1-2026.js:495:          "公众号网友评论印证题满分铁律（第23题）：**评论�
+papers/jn-9-cn-b-lixia-ym1-2026.js:547:       stem: "（6分）这篇文章在“小小说选刊”微信公众号平台上刊登后，网友发表了这样的评论，你是
+papers/jn-9-en-yuying-mock1-2026.js:4992:              "zh": "（在网络上）迅速走红"
+papers/jn-9-eng-a-changqing-mid-2025.js:5269:�国对多个国家实行了 144 小时过境免签政策，网络上“China Travel”相关视频和“city 不 city”等热�
+papers/jn-9-eng-a-changqing-mid-2025.js:5731:名词“城市”，英语里不能这样当形容词用。网络上的说法不要写进考试作文。"
+papers/jn-9-eng-a-gaoxin-5school-2025.js:633:cially among students）。全段核心围绕他“如何在网络上走红并获得关注”展开，选 B。A 项雕刻工具�
+papers/jn-9-eng-a-shizhong-fin-2026.js:4599:              "zh": "（网络上的）点赞"
+papers/jn-9-eng-b-changqing-ym1-2026.js:2049: shopping. They look and act like real people. For example, Baidu has developed a new system called Xiling. It can help creat
+papers/jn-9-eng-b-changqing-ym1-2026.js:2145:          "analysis": "前两句举例说明百度开发了名为 Xiling（曦灵）的新系统用于打造�
+papers/jn-9-eng-b-changqing-ym1-2026.js:2382:          "en": "For example, Baidu has developed a new system called Xiling.",
+papers/jn-9-eng-b-changqing-ym1-2026.js:2383:          "zh": "例如，百度已经开发了一个名叫“曦灵”的新系统。",
+papers/jn-9-eng-b-shizhong-ym2-2026.js:4762:g) special difficulties that do not exist on the Earth. Liu Weibo, an expert in space life support systems, pointed out that 
+papers/jn-9-eng-b-shizhong-ym2-2026.js:5252:          "en": "Liu Weibo, an expert in space life support systems, pointed out that 
+papers/jn-9-gaoxin-2026.js:6830:握好的方法与策略，是提高效率的关键。学校微信公众号英语专栏正在开展 Smart Learning, Better Me 征文活
+papers/jn-9-gaoxin-2026.js:6834:          "analysis": "**① 审题**：为学校微信公众号英语专栏 Smart Learning, Better Me 征文投稿；第一
+papers/jn-9-gaoxin-2026.js:7132:          "audience": "学校微信公众号英语专栏 Smart Learning, Better Me 的读者——同学
+papers/jn-9-licheng-2026.js:7792:，体育老师在我们成长中起到重要作用。本校公众号正在面向同学们征集题为“Changes Brought to Me by
+papers/jn-9-licheng-2026.js:7813:          "审题要点：① 投给校公众号的短文，标题已给出，照抄且不计入词数；②
+papers/jn-9-licheng-2026.js:8158:          "genre": "说明性记叙文 · 校公众号投稿短文（写“我的成长变化”）：本质是“
+papers/jn-9-licheng-2026.js:8159:          "audience": "学校公众号的读者——全校同学和老师；投稿目的是分享
+papers/jn-9-phy-b-tianqiao-ym2-2026.js:293:”）像；摄影爱好者拍摄白鹭照片后利用手机网络上传图片，是依靠________传递信息。",
+papers/jn-9-yuying-u3-2026.js:6824:          "zh": "这类材料你可以在网上找到很多。",
+papers/jn-9-zhongkao-2026.js:7366:      "passage": "假定你是李华，你校微信公众号发布了学校春季运动会的相关报道，其中一组
+papers/jn-9-zhongkao-2026.js:7805:          "audience": "笔友 Dennis——他在学校公众号上看到这组图片，来信想知道“具体发生了什

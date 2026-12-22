@@ -1,0 +1,4 @@
+发音：说明书和清单脚本改成新的过关检查做法
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro
