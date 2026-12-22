@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1840.15it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 13023.02it/s]
+R-037: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 1 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-037: clips 16 first 10 other seed 1 left 2
+LEFT w four-thousandths~a4026513 | four-thousandths. | Next word, four-thousandths. / Next word, four-thousands. | f oːɹ θ aʊ z ə n d z | [('fˌɔɹθˈWzᵊnθs', 7, 'θ', 'z', -8.1)] 0.0 []
+LEFT s 108a0441 | But how to help them? | But how to help them? | b ʌ t h aʊ ɾ ə h ɛ l p ð ɛ m z | [('ðˌɛm', 2, '+', 'z', -0.1)] 0.0 []

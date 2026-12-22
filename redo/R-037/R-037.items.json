@@ -1,0 +1,152 @@
+{
+ "id": "R-037",
+ "unknown": [
+  "Mina=mˈinə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "four-thousandths",
+   "pos": "num.",
+   "key": "four-thousandths~a4026513",
+   "text": "four-thousandths.",
+   "ps": "fˌɔɹθˈWzᵊnθs .",
+   "file": "audio/w/four-thousandths~a4026513.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why not",
+   "pos": "phr.",
+   "key": "why-not",
+   "text": "why not.",
+   "ps": "wˌI nˈɑt .",
+   "file": "audio/w/why-not.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same … as",
+   "pos": "phr.",
+   "key": "the-same-as~2f9a378e",
+   "text": "the same something as something.",
+   "ps": "ðə sˈAm sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-same-as~2f9a378e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "glad",
+   "pos": "",
+   "key": "glad",
+   "text": "glad.",
+   "ps": "ɡlˈæd .",
+   "file": "audio/w/glad.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But how to help them?",
+   "key": "108a0441",
+   "text": "But how to help them?",
+   "file": "audio/s/R-037/108a0441.opus",
+   "ps": "bˌʌt hˌW tə hˈɛlp ðˌɛm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The light suddenly went out in the middle of dinner.",
+   "key": "62303ece",
+   "text": "The light suddenly went out in the middle of dinner.",
+   "file": "audio/s/R-037/62303ece.opus",
+   "ps": "ðə lˈIt sˈʌdᵊnli wˈɛnt ˈWt ɪn ðə mˈɪdᵊl ʌv dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· It offers small-group studios (工作室) led by professional artists.",
+   "key": "b5419671",
+   "text": "It offers small-group studios led by professional artists.",
+   "file": "audio/s/R-037/b5419671.opus",
+   "ps": "ˌɪt ˈɔfəɹz smˌɔlɡɹˈup stˈudiOz lˈɛd bI pɹəfˈɛʃᵊnəl ˈɑɹTɪsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the afternoon, we have English and PE from 14:00 to 15:30.",
+   "key": "ffb90bcc",
+   "text": "In the afternoon, we have English and PE from two p.m. to three thirty p.m.",
+   "file": "audio/s/R-037/ffb90bcc.opus",
+   "ps": "ɪn ði ˌæftəɹnˈun , wi hæv ˈɪŋɡlɪʃ ænd pˌi ˈi fɹʌm tˈu pˌiˈɛm tə θɹˈi θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She picked a red pencil from the box and started drawing.",
+   "key": "c49d9852",
+   "text": "She picked a red pencil from the box and started drawing.",
+   "file": "audio/s/R-037/c49d9852.opus",
+   "ps": "ʃˌi pˈɪkt ɐ ɹˈɛd pˈɛnsᵊl fɹʌm ðə bˈɑks ænd stˈɑɹTᵻd dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was nothing in the box but an old photo.",
+   "key": "7b6e44e9",
+   "text": "There was nothing in the box but an old photo.",
+   "file": "audio/s/R-037/7b6e44e9.opus",
+   "ps": "ðˌɛɹ wʌz nˈʌθɪŋ ɪn ðə bˈɑks bˌʌt ɐn ˈOld fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd even forgotten that she said she'd do that for me.",
+   "key": "953fe597",
+   "text": "I'd even forgotten that she said she'd do that for me.",
+   "file": "audio/s/R-037/953fe597.opus",
+   "ps": "ˌId ˈivən fəɹɡˈɑtᵊn ðæt ʃi sˈɛd ʃid dˈu ðˈæt fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I take photos of them when they talk or work.",
+   "key": "3395fa45",
+   "text": "I take photos of them when they talk or work.",
+   "file": "audio/s/R-037/3395fa45.opus",
+   "ps": "ˌI tˈAk fˈOTˌOz ʌv ðˌɛm wˌɛn ðA tˈɔk ɔɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lily smiles, \"Most of them buy it for photos and sharing online, not just for eating.\"",
+   "key": "00c51629",
+   "text": "Lily smiles, \"Most of them buy it for photos and sharing online, not just for eating.\"",
+   "file": "audio/s/R-037/00c51629.opus",
+   "ps": "lˈɪli smˈIlz , “ mˈOst ʌv ðˌɛm bˈI ɪt fɔɹ fˈOTˌOz ænd ʃˈɛɹɪŋ ˌɑnlˈIn , nˌɑt ʤˈʌst fɔɹ ˈiTɪŋ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Boring!",
+   "key": "cf0c16af",
+   "text": "Boring!",
+   "file": "audio/s/R-037/cf0c16af.opus",
+   "ps": "bˈɔɹɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call Mina at 6123-8745 (after 6 p.m.)",
+   "key": "36853f9e",
+   "text": "Call Mina at six one two three, eight seven four five (after 6 p.m.).",
+   "file": "audio/s/R-037/36853f9e.opus",
+   "ps": "kˈɔl mˈinə æt sˈɪks wˈʌn tˈu θɹˈi , ˈAt sˈɛvən fˈɔɹ fˈIv ( ˈæftəɹ sˈɪks pˌiˈɛm ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The doctors saved him, and he is still alive today.",
+   "key": "7efb8f05",
+   "text": "The doctors saved him, and he is still alive today.",
+   "file": "audio/s/R-037/7efb8f05.opus",
+   "ps": "ðə dˈɑktəɹz sˈAvd hˌɪm , ænd hi ɪz stˈɪl əlˈIv tədˈA ."
+  }
+ ]
+}
