@@ -1,0 +1,159 @@
+{
+ "id": "R-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "both of us",
+   "pos": "phr.",
+   "key": "both-of-us",
+   "text": "both of us.",
+   "ps": "bˈOθ ʌv ˌʌs .",
+   "file": "audio/w/both-of-us.opus"
+  },
+  {
+   "kind": "w",
+   "w": "AI-powered",
+   "pos": "adj.",
+   "key": "ai-powered~80d2c946",
+   "text": "AI powered.",
+   "ps": "ˈAˌI pˈWəɹd .",
+   "file": "audio/w/ai-powered~80d2c946.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take photos with sb",
+   "pos": "phr.",
+   "key": "take-photos-with-sb",
+   "text": "take photos with somebody.",
+   "ps": "tˈAk fˈOTˌOz wɪð sˈʌmbədi .",
+   "file": "audio/w/take-photos-with-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be well into one's seventies",
+   "pos": "phr.",
+   "key": "be-well-into-one-s-seventies~10cd2efe",
+   "text": "be well into one's seventies.",
+   "ps": "bi wˈɛl ˈɪntu wˈʌnz sˈɛvəntiz .",
+   "file": "audio/w/be-well-into-one-s-seventies~10cd2efe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What a + adj. + n.!",
+   "pos": "phr.",
+   "key": "what-a-adj-n~c36aa2ec",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
+   "file": "audio/w/what-a-adj-n~c36aa2ec.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Yeah!",
+   "key": "c31fdd11",
+   "text": "\"Yeah!",
+   "file": "audio/s/R-006/c31fdd11.opus",
+   "ps": "“ jˈɛə !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He likes sounds and uses natural sounds as part of his music.",
+   "key": "c9fa9941",
+   "text": "He likes sounds and uses natural sounds as part of his music.",
+   "file": "audio/s/R-006/c9fa9941.opus",
+   "ps": "hˌi lˈIks sˈWndz ænd jˈuzᵻz nˈæʧəɹᵊl sˈWndz æz pˈɑɹt ʌv hɪz mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With whom did you go to Xueye Lake?",
+   "key": "f4211495",
+   "text": "With whom did you go to Xueye Lake?",
+   "file": "audio/s/R-006/f4211495.opus",
+   "ps": "wˌɪð hˈum dˈɪd ju ɡˌO tə ʃwˌɛjˈɛ lˈAk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are these gloves made of cotton?",
+   "key": "0202fa26",
+   "text": "Are these gloves made of cotton?",
+   "file": "audio/s/R-006/0202fa26.opus",
+   "ps": "ˌɑɹ ðiz ɡlˈʌvz mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't use flash when taking photos.",
+   "key": "327a876d",
+   "text": "Don't use flash when taking photos.",
+   "file": "audio/s/R-006/327a876d.opus",
+   "ps": "dˈOnt jˈuz flˈæʃ wˌɛn tˈAkɪŋ fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Photos and videos of her are shared online quickly.",
+   "key": "abd732e1",
+   "text": "Photos and videos of her are shared online quickly.",
+   "file": "audio/s/R-006/abd732e1.opus",
+   "ps": "fˈOTˌOz ænd vˈɪdiOz ʌv hɜɹ ɑɹ ʃˈɛɹd ˌɑnlˈIn kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Passing Light Through Old Books",
+   "key": "8ba497a8",
+   "text": "Cloze. Passing Light Through Old Books.",
+   "file": "audio/s/R-006/8ba497a8.opus",
+   "ps": "klˈOz . pˈæsɪŋ lˈIt θɹˌu ˈOld bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Dion's Stage Scenery",
+   "key": "585d3e98",
+   "text": "Cloze. Dion's Stage Scenery.",
+   "file": "audio/s/R-006/585d3e98.opus",
+   "ps": "klˈOz . dˈiˌɑnz stˈAʤ sˈinəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their kindness to children will not soon be forgotten.",
+   "key": "c473265f",
+   "text": "Their kindness to children will not soon be forgotten.",
+   "file": "audio/s/R-006/c473265f.opus",
+   "ps": "ðˌɛɹ kˈIndnəs tə ʧˈɪldɹᵊn wɪl nˌɑt sˈun bi fəɹɡˈɑtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Yes.",
+   "key": "30827d5a",
+   "text": "\"Yes.",
+   "file": "audio/s/R-006/30827d5a.opus",
+   "ps": "“ jˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My telephone number is 612-9314.",
+   "key": "f7732531",
+   "text": "My telephone number is six one two, nine three one four.",
+   "file": "audio/s/R-006/f7732531.opus",
+   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz sˈɪks wˈʌn tˈu , nˈIn θɹˈi wˈʌn fˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, we drink warm water instead of iced drinks, even in summer.",
+   "key": "c077fee0",
+   "text": "First, we drink warm water instead of iced drinks, even in summer.",
+   "file": "audio/s/R-006/c077fee0.opus",
+   "ps": "fˈɜɹst , wi dɹˈɪŋk wˈɔɹm wˈɔTəɹ ɪnstˈɛd ʌv ˈIst dɹˈɪŋks , ˈivən ɪn sˈʌməɹ ."
+  }
+ ]
+}

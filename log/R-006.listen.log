@@ -1,0 +1,16 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2039.37it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 36496.16it/s]
+R-006: 17 clips, 7 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+  seed 4: 10 tried, 0 now pass
+  seed 5: 10 tried, 0 now pass
+  seed 6: 10 tried, 0 now pass
+  seed 7: 10 tried, 0 now pass
+  seed 8: 10 tried, 0 now pass
+LISTEN R-006: clips 17 first 7 other seed 4 left 4
+LEFT w both-of-us | both of us. | Next word. Both of us. / Next word. Both of us. | b oʊ θ ʌ v a s | [] 0.0 ['blip']
+LEFT s c31fdd11 | "Yeah! | Next word, yeah. / Next word. Yeah. | j aː | [('jˈɛə', 1, 'ɛ', 'aː', -5.1)] 0.0 []
+LEFT s c9fa9941 | He likes sounds and uses natural sounds as part of his music. | He likes sounds and uses natural sounds as part of his music. | h iː l aɪ k s aʊ n d z æ n d j uː z ɪ z n æ tʃ ɹ əl s aʊ n d z æ z p ɑːɹ ɾ ʌ v h ɪ z m j uː z ɪ k | [('lˈIks', 3, 's', 'k', -4.9)] 0.0 []
+LEFT s 585d3e98 | Cloze. Dion's Stage Scenery. | Close the onstage scenery. / Close the on-stage scenery. | k l oʊ z d iː ɑː n s t eɪ dʒ s iː n ɚ ɹ i | [('dˈiˌɑnz', 4, 'z', 'n', -9.0)] 0.158 []
