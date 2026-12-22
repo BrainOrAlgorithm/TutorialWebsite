@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2294.48it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 29090.42it/s]
+R-071: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-071: clips 16 first 10 other seed 2 left 2
+LEFT w shoe | shoe. | Next word. Shoe. / Next word, shoe. | s. y5 | [('ʃˈu', 1, 'u', 'y5', -4.1)] 0.0 []
+LEFT s 14d690d5 | Mike: Look! | Mike's look. / Mike, look. | m aɪ k s l ʊ k | [('mˈIk', 2, '+', 's', -0.3)] 0.0 []

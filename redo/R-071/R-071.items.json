@@ -1,0 +1,150 @@
+{
+ "id": "R-071",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "shoe",
+   "pos": "n.",
+   "key": "shoe",
+   "text": "shoe.",
+   "ps": "ʃˈu .",
+   "file": "audio/w/shoe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as ... as ...",
+   "pos": "",
+   "key": "as-as~113648cf",
+   "text": "as something as something.",
+   "ps": "ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/as-as~113648cf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain that ...",
+   "pos": "phr.",
+   "key": "be-certain-that~26a71049",
+   "text": "be certain that.",
+   "ps": "bi sˈɜɹtᵊn ðˈæt .",
+   "file": "audio/w/be-certain-that~26a71049.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rider",
+   "pos": "n.",
+   "key": "rider",
+   "text": "rider.",
+   "ps": "ɹˈIdəɹ .",
+   "file": "audio/w/rider.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: Look!",
+   "key": "14d690d5",
+   "text": "Mike: Look!",
+   "file": "audio/s/R-071/14d690d5.opus",
+   "ps": "mˈIk : lˈʊk !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bring your model or a clear drawing on the event day.",
+   "key": "f7a3c59a",
+   "text": "Bring your model or a clear drawing on the event day.",
+   "file": "audio/s/R-071/f7a3c59a.opus",
+   "ps": "bɹˈɪŋ jʊɹ mˈɑdᵊl ɔɹ ɐ klˈɪɹ dɹˈɔɪŋ ˌɔn ði əvˈɛnt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today I'd like to share my favourite photo with you.",
+   "key": "11838959",
+   "text": "Today I'd like to share my favourite photo with you.",
+   "file": "audio/s/R-071/11838959.opus",
+   "ps": "tədˈA ˌId lˈIk tə ʃˈɛɹ mI fˈAvəɹət fˈOTˌO wɪð ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drawing a horse is difficult for most of us.",
+   "key": "4e5a4f8e",
+   "text": "Drawing a horse is difficult for most of us.",
+   "file": "audio/s/R-071/4e5a4f8e.opus",
+   "ps": "dɹˈɔɪŋ ɐ hˈɔɹs ɪz dˈɪfəkəlt fɔɹ mˈOst ʌv ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In China, the dandelion stands for a strong will because it can survive in hard conditions and travel far with the wind.",
+   "key": "8aacff66",
+   "text": "In China, the dandelion stands for a strong will because it can survive in hard conditions and travel far with the wind.",
+   "file": "audio/s/R-071/8aacff66.opus",
+   "ps": "ɪn ʧˈInə , ðə dˈændəlˌIən stˈændz fɔɹ ɐ stɹˈɔŋ wɪl bəkˈʌz ɪt kæn səɹvˈIv ɪn hˈɑɹd kəndˈɪʃənz ænd tɹˈævᵊl fˈɑɹ wɪð ðə wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lily showed the photo to her mother.",
+   "key": "53e167f1",
+   "text": "Lily showed the photo to her mother.",
+   "file": "audio/s/R-071/53e167f1.opus",
+   "ps": "lˈɪli ʃˈOd ðə fˈOTˌO tə hɜɹ mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A simple photo took about two minutes.",
+   "key": "781469f3",
+   "text": "A simple photo took about two minutes.",
+   "file": "audio/s/R-071/781469f3.opus",
+   "ps": "ɐ sˈɪmpəl fˈOTˌO tˈʊk əbˈWt tˈu mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· Students will use their design skills and the scientific methods they learned in physics class to solve real engineering problems.",
+   "key": "46d9af58",
+   "text": "Students will use their design skills and the scientific methods they learned in physics class to solve real engineering problems.",
+   "file": "audio/s/R-071/46d9af58.opus",
+   "ps": "stˈudᵊnts wɪl jˈuz ðɛɹ dəzˈIn skˈɪlz ænd ðə sˌIəntˈɪfɪk mˈɛθədz ðA lˈɜɹnd ɪn fˈɪzɪks klˈæs tə sˈɑlv ɹˈiᵊl ˌɛnʤənˈɪɹɪŋ pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "teachers'",
+   "key": "d5377e6f",
+   "text": "teachers'",
+   "file": "audio/s/R-071/d5377e6f.opus",
+   "ps": "tˈiʧəɹz"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was good at playing the qixianqin.",
+   "key": "3cb65ba8",
+   "text": "He was good at playing the qixianqin.",
+   "file": "audio/s/R-071/3cb65ba8.opus",
+   "ps": "hˌi wʌz ɡˈʊd æt plˈAɪŋ ðə ʧˌiʃjˌɛnʧˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The students actively answered the teacher's questions.",
+   "key": "1eb47c10",
+   "text": "The students actively answered the teacher's questions.",
+   "file": "audio/s/R-071/1eb47c10.opus",
+   "ps": "ðə stˈudᵊnts ˈæktəvli ˈænsəɹd ðə tˈiʧəɹz kwˈɛsʧᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I heard something being set on the table in front of me.",
+   "key": "dd1b3c3a",
+   "text": "I heard something being set on the table in front of me.",
+   "file": "audio/s/R-071/dd1b3c3a.opus",
+   "ps": "ˌI hˈɜɹd sˈʌmθˌɪŋ bˈiɪŋ sˈɛt ˌɔn ðə tˈAbᵊl ɪn fɹˈʌnt ʌv mˌi ."
+  }
+ ]
+}
