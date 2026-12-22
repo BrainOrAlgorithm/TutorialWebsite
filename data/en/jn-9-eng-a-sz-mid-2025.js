@@ -86,7 +86,7 @@
   m: [
     ["A|numbers","第一个数字",7,"nearly three quarters","three quarters 是“四分之三”。这个数字说明，很多高中老师觉得手机让学生分心，是严重的问题。","数字","近四分之三"],
     ["A|numbers","第二个数字",8,"97%","这个数字说明，在学校用手机的孩子非常多。","数字","97%"],
-    ["A|numbers","第三个数字",9,"about 60 messages","这个数字说明，每个学生一天在上课时间里平均收到多少条消息。","数字","约 60 条消息"],
+    ["A|numbers","第三个数字",9,"about 60 messages","这个数字说明，每个学生一天在校时间里平均收到多少条消息。","数字","约 60 条消息"],
     ["A|numbers","第四个数字",9,"43 minutes","这个数字说明，每个学生平均在手机上花多长时间。","数字","43 分钟"] ],
   l: "第 3 段接连写出了近四分之三、97%、约 60 条、43 分钟。用的办法是列举数字，所以选 A。",
   w: {
@@ -165,7 +165,7 @@
   k: "推断含义：看停留时间的比较",
   e: "容易错选 B，因为普通展览前停留的时间短，但时间短一些，不等于不受欢迎。" },
 "33": {
-  ask: "题目给了 Li Hua 的两个特点：喜欢历史，喜欢动手。要找一家两样都能满足的博物馆。",
+  ask: "题目给了李华的两个特点：喜欢历史，喜欢动手。要找一家两样都能满足的博物馆。",
   m: [
     ["题目|hands-on activities","就是这样的活动",11,"digging for fossils","hands-on 是“亲自动手的”。在上海博物馆，青少年可以试着挖化石，这就是动手的活动。","动手实践的活动","挖掘化石"],
     ["题目|hands-on activities","也要动手",12,"VR repair tasks","repair 是“修理、修复”。青少年通常还会完成 3 项 VR 修复任务，这也是自己动手做。","动手实践的活动","VR（虚拟现实）修复任务"],
@@ -237,9 +237,9 @@
   k: "细节理解：找原因",
   e: "容易错选 B，因为原文有 unluckiness（倒霉事），但原文说的是更容易记住它，不是总是遇到它。" },
 "38": {
-  ask: "问的是：扔吐司的那项研究发现了什么。在第 3 段找到 The result?（结果呢？），答案就在它的下一句。",
+  ask: "问的是：让吐司掉落的那项研究发现了什么。在第 3 段找到 The result?（结果呢？），答案就在它的下一句。",
   m: [
-    ["题目|toast-dropping study","就是这项研究",14,"dropped toast thousands of times","drop 是“让……掉下来”。研究人员把吐司扔了成千上万次，这就是题目说的扔吐司的研究。","扔吐司的研究","把吐司扔了成千上万次"],
+    ["题目|toast-dropping study","就是这项研究",14,"dropped toast thousands of times","drop 是“让……掉下来”。研究人员让吐司掉落了成千上万次，这就是题目说的让吐司掉落的研究。","让吐司掉落的研究","让吐司掉落了成千上万次"],
     ["15|The result","下一句的回答",16,"landed butter-side down","这里先问“结果呢？”，下一句马上回答：吐司黄油面朝下着地的次数有多少。","结果","黄油面朝下着地"],
     ["B|50%","意思相同",16,"about half the time","half 是“一半”。大约一半的次数，就是 50%。","50%","大约有一半的次数"] ],
   l: "吐司大约有一半的次数黄油面朝下，也就是 50%，所以选 B。",
@@ -276,7 +276,7 @@
   w: {
     A: "掉面包、保存电脑里的工作，都是生活里的例子。接着再举例子，和前面的写法一致。",
     B: "原文只引用了墨菲自己的一句话，说明定律的名字怎么来的，没有讲别的名人的观点。",
-    C: "第 3 段已经讲过扔吐司的研究。最后一段讲的是怎样看待小小的失败，不再讲研究。",
+    C: "第 3 段已经讲过让吐司掉落的研究。最后一段讲的是怎样看待小小的失败，不再讲研究。",
     D: "最后一句已经给出了建议：accept it, clean up the mess, and move on（接受它，收拾好残局，然后继续前进）。" },
   k: "推断下文：看写法和最后一句",
   e: "容易错选 D，因为最后一段在问出错后怎么做，但作者在最后一句已经回答完了。" },
@@ -318,7 +318,7 @@
   e: "容易错选 D，因为它也说到了路。但它说的是走得多，路才清晰。这里只走了一次，结果正好相反。" },
 "43": {
   ask: "这一空在第 4 段中间。下一句开头是 This term（这个术语），所以这一空里要先说出一个术语。",
-  z: "科学家们用一个专门的术语来描述大脑的这种变化",
+  z: "科学家们用一个专门的术语来描述大脑的变化",
   m: [
     ["G|a special term","下一句用它代替",15,"This term","term 是“术语”。下一句的 This term（这个术语），指的就是本句的 a special term（一个专门的术语）。","一个专门的术语","这个术语"],
     ["G|brain change","前面说的就是它",13,"the stronger it gets","上一句说，大脑里的连接用得越多，就越牢固。it（它）指 a connection（一个连接）。连接变牢固，就是大脑在变化。","大脑的变化","它就会变得越牢固"],
@@ -375,8 +375,8 @@
   z: "太棒了，令人惊叹",
   m: [
     ["____","回答的是",1,"How's","How's 是 How is，问的是“怎么样”。所以这一空要说假期过得好不好。","","过得怎么样"],
-    ["B|It","指的是",1,"your winter holiday in China","B 选项的 It（它），指的是 Paul 问的 your winter holiday in China（你在中国的寒假）。","它","你在中国的寒假"],
-    ["B|fantastic and amazing","都是夸奖的话",2,"the most unforgettable","Bill 接着说，庙会是 the most unforgettable（最难忘的）。这是高兴的话，所以前面说的也应该是好的感受。","棒极了，令人惊叹","最难忘的"] ],
+    ["B|It","指的是",1,"your winter holiday in China","B 选项的 It（它），指的是 Paul 问的 your winter holiday in China（你在中国的寒假）。","","你在中国的寒假"],
+    ["B|fantastic and amazing","都是夸奖的话",2,"the most unforgettable","Bill 接着说，庙会是 the most unforgettable（最难忘的）。这是高兴的话，所以前面说的也应该是好的感受。","太棒了，令人惊叹","最难忘的"] ],
   l: "Paul 问假期过得怎么样，Bill 先说整个假期很棒，再说最难忘的是庙会，所以选 B。",
   w: {
     A: "“那里的人很友好”只说了人，没有说整个假期过得怎么样。",
@@ -404,12 +404,12 @@
   z: "你确实很喜爱中国文化",
   m: [
     ["____","下一句的回答",6,"Right","Bill 说 Right（没错），表示 Paul 说对了。所以这一空是 Paul 对 Bill 的一个看法。","","没错"],
-    ["C|Chinese culture","包括这几样",6,"The lantern riddles, the lion dances, traditional food and handcrafts","Bill 说出了灯谜、舞狮、传统美食和手工艺品。这些都是中国文化。","中国文化","猜灯谜、舞狮、传统美食和手工艺品"],
+    ["C|Chinese culture","包括这几样",6,"The lantern riddles, the lion dances, traditional food and handcrafts","Bill 说出了灯谜、舞狮、传统食物和手工艺品。这些都是中国文化。","中国文化","灯谜、舞狮、传统食物和手工艺品"],
     ["C|love","意思一致",6,"attracted me","attract 是“吸引”。这些东西都吸引了他，说明他很喜爱。","喜爱","吸引了我"] ],
   l: "Bill 说“没错”，又说中国的传统东西都吸引他。所以 Paul 说的是“你确实很喜爱中国文化”，选 C。",
   w: {
     A: "“我不喜欢拥挤的地方”说的是 Paul 自己。后面 Bill 讲的是吸引他的东西，接不上。",
-    B: "“我以前从没听说过它”也是 Paul 自己的事，Bill 不会回答 Right（没错）。",
+    B: "“我以前从没听过它”也是 Paul 自己的事，Bill 不会回答 Right（没错）。",
     C: "Bill 用 Right（没错）表示同意，再举例子说明自己喜爱中国文化。do 在这里加强语气，意思是“确实”。",
     D: "“票很难买”，后面 Bill 没有说到票，只说到吸引他的东西。" },
   k: "补全对话：看下一句的 Right",
@@ -461,7 +461,7 @@
 "52": {
   z: "生气",
   m: [
-    ["____","前面发生的事",4,"I'll never get this","Noah 练了一遍又一遍还是弹不好，叹气说自己永远也弹不好。这种时候，老师有可能会生气。","","我永远也弹不好这个了"],
+    ["____","前面发生的事",4,"I'll never get this","Noah 练了一遍又一遍还是弹不好，叹气说自己永远也学不会。这种时候，老师有可能会生气。","","我永远也学不会这个了"],
     ["____","后来的做法",6,"placed a chocolate on the piano","老师没有批评他，却把一块巧克力放在钢琴上。这不是生气的人会做的事。","","把一块巧克力放在了钢琴上"],
     ["____","说的话也很温和",8,"The mistake doesn't matter","老师说错误并不重要。这样说话，也说明她没有生气。","","错误并不重要"] ],
   l: "老师放下巧克力，又说错误不重要，说明她没有生气，所以选 angry。",
@@ -491,16 +491,16 @@
 "54": {
   z: "练习",
   m: [
-    ["____","就是这个词",21,"practice notebook","第 6 段说，Noah 看完老师的本子，又看自己的 practice notebook（练习本）。两个本子记的是同一类东西，这一空也用 practice。","","练习本"],
+    ["____","就是这个词",21,"practice notebook","第 6 段说，Noah 看完老师的本子，又看自己的 practice notebook（练习笔记本）。两个本子记的是同一类东西，这一空也用 practice。","","练习笔记本"],
     ["____","里面写的是",14,"full of red corrections","下一句说，早期的笔记上满是红色的批改。练习时才会反复出错、反复改，所以这是练习笔记。","","满是红色的批改"] ],
-  l: "本子里记的是练琴时的错误，和后面 Noah 的练习本是一类，所以选 practice（练习）。",
+  l: "本子里记的是练琴时的错误，和后面 Noah 的练习笔记本是一类，所以选 practice（练习）。",
   r: "practice 在这里是名词，放在名词 notes（笔记）前面，说明是什么样的笔记：practice notes（练习笔记）。",
   w: {
     A: ["n.","in class 在课堂上；after class 下课后","We often sing together in our music class.","我们常常在音乐{课}上一起唱歌。","课堂笔记记的是老师讲的内容。这里记的是她自己哪里弹错了。"],
     B: ["n.","listen to music 听音乐","The soft music made everyone in the room feel calm.","轻柔的{音乐}让房间里的每个人都感到平静。","music notes 的意思是“音符”，和后面写满批改对不上。"],
-    C: ["n.","practice makes perfect 熟能生巧；piano practice 练琴","With more practice, you will play the song better.","多加{练习}，你会把这首曲子弹得更好。","练习笔记记下了练琴时的错误，和后面的 practice notebook（练习本）一致。"],
+    C: ["n.","practice makes perfect 熟能生巧；piano practice 练琴","With more practice, you will play the song better.","多加{练习}，你会把这首曲子弹得更好。","练习笔记记下了练琴时的错误，和后面的 practice notebook（练习笔记本）一致。"],
     D: ["n.","give a performance 表演","Her performance at the school party was wonderful.","她在学校晚会上的{表演}很精彩。","后面写的是反复出错、反复改，这是练习时的事，不是表演。"] },
-  k: "名词辨析：和后面的练习本对应",
+  k: "名词辨析：和后面的练习笔记本对应",
   e: "容易错选 B，因为文章讲的是音乐，但 music notes 是“音符”，不是“音乐笔记”。" },
 "55": {
   z: "弹错了",
@@ -563,7 +563,7 @@
   z: "翻看了",
   m: [
     ["____","看了才会发现",22,"noticed","下一句说，他注意到（noticed）自己的错误在哪里。要先把本子里的内容看一遍，才能注意到这些。","","注意到"],
-    ["____","看的是这个本子",21,"his own practice notebook","他先看老师的本子，再看自己的练习本。本子是用来翻看的。","","自己的练习本"] ],
+    ["____","看的是这个本子",21,"his own practice notebook","他先看老师的本子，再看自己的练习笔记本。本子是用来翻看的。","","自己的练习笔记本"] ],
   l: "看了两个本子，才发现错误总是在哪里，所以选 looked through（翻看）。",
   r: "looked through 是动词短语，作谓语，主语是 Noah。讲过去的事，用一般过去时，look 直接加 ed，through 不变。",
   w: {
@@ -612,7 +612,7 @@
   r: "chocolate 是名词，作 get（得到）的宾语。前面的 the 说明，就是前面说过的那一块。",
   w: {
     A: ["n.","a piece of chocolate 一块巧克力","He shared his chocolate with his best friend.","他和最好的朋友分享了自己的{巧克力}。","巧克力是老师说好要给的奖励，那天他还没有得到。"],
-    B: ["n.","a practice notebook 练习本","She wrote down every mistake in her notebook.","她把每个错误都写在{笔记本}里。","笔记本是老师拿给他看的，没有说要送给他。"],
+    B: ["n.","a practice notebook 练习笔记本","She wrote down every mistake in her notebook.","她把每个错误都写在{笔记本}里。","笔记本是老师拿给他看的，没有说要送给他。"],
     C: ["n.","a piano key 琴键；the key to the door 门的钥匙","Press this key softly, and listen to the sound.","轻轻按下这个{琴键}，听听声音。","上一句说他找到了正确的琴键（the right keys），和“没有得到”相反。"],
     D: ["n.","a bright star 明亮的星星","The teacher drew a small star on my notebook.","老师在我的笔记本上画了一颗小{星星}。","星标在老师自己的笔记本上，没有说要给 Noah。"] },
   k: "名词辨析：找前面说好的奖励",
@@ -686,19 +686,19 @@
   ask: "括号里给的是动词 pick（采摘）。要做的事：看前面的 found 是什么时候的事，再看这个动作是不是正在做。",
   z: "正在采",
   m: [
-    ["____","过去那一刻看到的",9,"found","found 是 find（发现、看到）的过去式，说明这是过去的事。乾隆皇帝看到的那一刻，一些女子正在采茶，所以用过去的“正在做”的形式。","","看到"],
+    ["____","过去那一刻发现的",9,"found","found 是 find（发现）的过去式，说明这是过去的事。乾隆皇帝发现她们的那一刻，她们正在采茶，所以用过去的“正在做”的形式。","","发现"],
     ["____","主语是复数",9,"some ladies","主语是 some ladies（一些女子），不止一个人，所以用 were，不用 was。","","一些女子"] ],
   l: "过去的那一刻正在做的事，用 was / were + 动词 ing，主语是复数，所以填 were picking。",
   r: "were picking 是谓语，主语是 some ladies（一些女子）。过去进行时是“was / were + 动词 ing”，pick 直接加 ing。",
   k: "过去进行时：were + 动词 ing",
-  e: "容易写成 are picking，但前面的 found（看到）是过去的事，要用 were。" },
+  e: "容易写成 are picking，但前面的 found（发现）是过去的事，要用 were。" },
 "69": {
   ask: "括号里给的是 he（他）。要做的事：看句子里还缺不缺东西，再决定 he 要变成什么样子。",
   z: "亲自",
   m: [
     ["He","指的是",8,"Emperor Qianlong","本句开头的 He（他），指的是前面说的 Emperor Qianlong（乾隆皇帝）。","他","乾隆皇帝"],
     ["____","句子已经完整",10,"pick the tea","pick（采）后面已经有了 the tea（茶），不缺东西。最后再加一个词，是为了强调他自己来做。","","采茶"],
-    ["____","前面是别人在采",9,"some ladies","上一句说，是 some ladies（一些女子）在采茶。乾隆看了很感兴趣，决定自己也来采，这就是“亲自”。","","一些女子"] ],
+    ["____","前面是别人在采",9,"some ladies","上一句说，是 some ladies（一些女子）在采茶。乾隆看了非常感兴趣，决定自己也来采，这就是“亲自”。","","一些女子"] ],
   l: "强调“他自己来做”，要用“他自己”这个词，所以填 himself（亲自）。",
   r: "himself 是“他自己”，由 him 加 self 变来。放在句子最后，强调是他亲自做的。",
   k: "反身代词：himself 表示亲自",
@@ -727,7 +727,7 @@
   ask: "这一空没有给词，要自己想。空格后面是 his sleeve（他的袖子），想一想茶叶和袖子是什么关系。",
   z: "从",
   m: [
-    ["____","茶叶放在这里",11,"in his right sleeve","前面说，他把茶叶塞进了右边的袖子里。茶叶在袖子里，香味就是从袖子里散发出来的。","","右边的袖子里"],
+    ["____","茶叶放在这里",11,"in his right sleeve","前面说，他把茶叶放进了右边的袖子里。茶叶在袖子里，香味就是从袖子里散发出来的。","","右边的袖子里"],
     ["____","后面接地方",13,"his sleeve","空格后面的 his sleeve（他的袖子）是香味出来的地方。“从……出来”用 from。","","他袖子里"] ],
   l: "香味是从袖子里来的，所以填 from（从）。说成“袖子里的茶叶”也通，所以填 in 也对。",
   r: "from 是介词，和 his sleeve 组成 from his sleeve（从他袖子里），说明香味从哪里来。",
@@ -795,7 +795,7 @@ zw: {
   "sec-1-g2|20|a sense of": "感#2",
   "sec-1-g3|2|drop": "掉到",
   "sec-1-g3|2|butter-side down": "抹了黄油的那一面朝下",
-  "sec-1-g3|7|upset": "恼火",
+  "sec-1-g3|7|upset": "心烦",
   "sec-1-g3|7|put in": "装",
   "sec-1-g3|7|incorrectly": "错了",
   "sec-1-g3|8|way": "办法",
@@ -834,14 +834,15 @@ zw: {
   "sec-4|20|beauty": "美",
   "sec-4|23|repeat": "反复练习",
   "sec-4|24|deep": "更深",
+  "sec-4|29|find one's way out": "找到自己的出路",
   "sec-5|1|be known as": "又称",
   "sec-5|2|over": "多",
   "sec-5|3|be named after": "名字来源于",
-  "sec-5|6|fragrance": "清香",
+  "sec-5|6|fragrance": "芳香",
   "sec-5|8|dynasty": "朝",
   "sec-5|8|once": "曾",
   "sec-5|9|pick": "采",
-  "sec-5|10|so ... that ...": "很感兴趣，于是",
+  "sec-5|10|so ... that ...": "非常感兴趣，以至于",
   "sec-5|10|decide to do": "决定",
   "sec-5|11|illness": "生病",
   "sec-5|12|as soon as": "一到北京就",

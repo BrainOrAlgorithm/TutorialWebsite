@@ -694,14 +694,14 @@ window.JINAN_PAPERS.push({
           "zh": "招募全体同学参加试镜！",
           "words": [
             {
-              "w": "call for",
-              "pos": "phr.",
-              "zh": "号召；召集"
-            },
-            {
               "w": "audition",
               "pos": "n.",
               "zh": "试镜"
+            },
+            {
+              "w": "call",
+              "pos": "v.",
+              "zh": "召集；召唤"
             }
           ]
         },
@@ -794,7 +794,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Flora, the fast snail",
-          "zh": "Flora——跑得飞快的蜗牛",
+          "zh": "Flora——跑得快的蜗牛",
           "words": [
             {
               "w": "snail",
@@ -835,7 +835,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Not an actor? We also need:",
-          "zh": "不当演员？我们还需要：",
+          "zh": "不是演员？我们还需要：",
           "words": [],
           "heading": true
         },
@@ -866,7 +866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He or she must also prepare things, such as umbrellas, gloves, and ice skates to use in the play.",
-          "zh": "他或她还必须准备剧中要用的道具，比如雨伞、手套和溜冰鞋。",
+          "zh": "他或她还必须准备剧中要用的物品，比如雨伞、手套和溜冰鞋。",
           "words": [
             {
               "w": "prepare",
@@ -936,7 +936,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sound: Someone to make sure every word is heard.",
-          "zh": "音响：需要一个人确保每一句台词都能被听清。",
+          "zh": "音响：需要一个人确保每一个词都能被听到。",
           "words": [
             {
               "w": "make sure",
@@ -1151,7 +1151,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "布景设计组负责做什么？",
           "optionsZh": {
             "A": "控制绿色和蓝色的灯光。",
-            "B": "检查每一句台词是否都能被听清。",
+            "B": "检查是否每一个词都能被听到。",
             "C": "在舞台上指导演员。",
             "D": "准备背景和物品。"
           }
@@ -1232,7 +1232,7 @@ window.JINAN_PAPERS.push({
               "miss v. 错过"
             ]
           },
-          "stemZh": "这篇材料最可能选自哪里？",
+          "stemZh": "这篇材料大概选自哪里？",
           "optionsZh": {
             "A": "一本故事书。",
             "B": "一则学校通知。",
@@ -1448,7 +1448,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It was a cloudy morning.",
-          "zh": "那是一个阴云密布的早晨。",
+          "zh": "那是一个阴天的早晨。",
           "words": [
             {
               "w": "cloudy",
@@ -1644,7 +1644,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Although I only replied \"thank you\", it turned sunny in my heart.",
-          "zh": "虽然我只回了一句“谢谢”，但我的心里一下子变得阳光明媚。",
+          "zh": "虽然我只回了一句“谢谢”，但我的心里变得阳光明媚。",
           "words": [
             {
               "w": "although",
@@ -1683,7 +1683,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When I got home, I rushed to the bathroom and looked in the mirror.",
-          "zh": "一回到家，我就冲进卫生间照镜子。",
+          "zh": "回到家后，我冲进卫生间照镜子。",
           "words": [
             {
               "w": "rush",
@@ -2180,7 +2180,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Wetlands are areas where water covers the soil or is present either at or near the surface of the soil for different periods during the year.",
-          "zh": "湿地是这样一些区域：在一年中的不同时段里，水或是覆盖着土壤，或是存在于土壤表面或靠近表面的地方。",
+          "zh": "湿地是这样一些区域：在一年中长短不一的时段里，水或是覆盖着土壤，或是存在于土壤表面或靠近表面的地方。",
           "words": [
             {
               "w": "area",
@@ -2326,7 +2326,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And wetlands support different kinds of wildlife.",
-          "zh": "而且湿地养育着各种各样的野生动物。",
+          "zh": "而且湿地养育着各种各样的野生动植物。",
           "words": [
             {
               "w": "support",
@@ -2336,7 +2336,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "wildlife",
               "pos": "n.",
-              "zh": "野生动物"
+              "zh": "野生动植物"
             }
           ]
         },
@@ -2643,7 +2643,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Wetlands are important to everything, and we need to take actions to protect them.",
-          "zh": "湿地对一切都至关重要，我们需要采取行动来保护它们。",
+          "zh": "湿地对一切都很重要，我们需要采取行动来保护它们。",
           "words": [
             {
               "w": "take actions",
@@ -2704,7 +2704,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "拯救海洋和湖泊，守护我们的未来。",
             "B": "保护湿地，守护我们共同的未来。",
-            "C": "保护湿地野生动物，守护我们的未来。",
+            "C": "保护湿地野生动植物，守护我们的未来。",
             "D": "减少碳污染，守护我们共享的未来。"
           }
         },
@@ -2747,7 +2747,7 @@ window.JINAN_PAPERS.push({
             "A": "海洋、湿地、森林。",
             "B": "森林、湿地、沙漠。",
             "C": "河流、湖泊、湿地。",
-            "D": "湿地、农田、海洋。"
+            "D": "湿地、农场、海洋。"
           }
         },
         {
@@ -3803,7 +3803,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many teenagers say they feel stressed from time to time.",
-          "zh": "许多青少年说他们时常感到有压力。",
+          "zh": "许多青少年说他们有时会感到有压力。",
           "words": [
             {
               "w": "teenager",
@@ -3871,7 +3871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, doing sports is a great way to reduce stress.",
-          "zh": "首先，做运动是减轻压力的好方法。",
+          "zh": "首先，做运动是减轻压力的一个很好的方法。",
           "words": [
             {
               "w": "reduce",
@@ -4473,7 +4473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Mei: It's a Chinese ink painting of peonies (牡丹). My grandpa gave it to me last week.",
-          "zh": "李梅：这是一幅中国牡丹水墨画。是我爷爷上周送给我的。",
+          "zh": "李梅：这是一幅画着牡丹的中国水墨画。是我爷爷上周送给我的。",
           "words": [
             {
               "w": "ink painting",
@@ -4641,7 +4641,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Li Mei: Sure. It uses soft pink and red colors to make the flowers look lively.",
-          "zh": "李梅：当然可以。这幅画用柔和的粉色和红色，让花朵看起来栩栩如生。",
+          "zh": "李梅：当然可以。这幅画用柔和的粉色和红色，让花朵看起来生气勃勃。",
           "words": [
             {
               "w": "soft",
@@ -4656,7 +4656,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "lively",
               "pos": "adj.",
-              "zh": "生动的；栩栩如生的"
+              "zh": "生气勃勃的；生动的"
             }
           ],
           "grammar": [
@@ -5016,7 +5016,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Because of health problems, she looked [[52|different]] and was often laughed at.",
-          "zh": "由于健康问题，她的长相和别人不一样，经常被人嘲笑。",
+          "zh": "由于健康问题，她看起来和别人不一样，经常被人嘲笑。",
           "words": [
             {
               "w": "because of",
@@ -5050,7 +5050,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And she felt scared, sad, and [[53|lonely]].",
-          "zh": "她感到害怕、难过和孤独。",
+          "zh": "而且她感到害怕、难过和孤独。",
           "words": [
             {
               "w": "scared",
@@ -5067,7 +5067,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then one day our teachers took us all on a field trip to the local post office.",
-          "zh": "后来有一天，老师们带我们全班去当地的邮局实地参观。",
+          "zh": "后来有一天，老师们带我们所有人去当地的邮局实地参观。",
           "words": [
             {
               "w": "field trip",
@@ -5546,7 +5546,7 @@ window.JINAN_PAPERS.push({
               "angry adj. 生气的"
             ]
           },
-          "stemZh": "第 53 空：她感到害怕、难过和______。",
+          "stemZh": "第 53 空：而且她感到害怕、难过和______。",
           "optionsZh": {
             "A": "生气的",
             "B": "孤独的",
@@ -5887,7 +5887,7 @@ window.JINAN_PAPERS.push({
             "A": "幸运的是",
             "B": "突然",
             "C": "令人难过的是；遗憾地",
-            "D": "高兴地；幸运的是"
+            "D": "高兴地；令人高兴的是"
           }
         },
         {
@@ -6187,7 +6187,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He also put his knowledge of Chinese culture in Zisha making, so he soon became well-known [[69|for]] his wonderful products.",
-          "zh": "他还把自己对中国文化的了解融入紫砂制作之中，因此他很快就因精美的作品而闻名。",
+          "zh": "他还把自己对中国文化的了解融入紫砂制作之中，因此他很快就因出色的作品而闻名。",
           "words": [
             {
               "w": "knowledge",
@@ -6221,7 +6221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At the age of 20, he [[70|was invited]] to Shanghai's Lang's Gallery to copy ancient Zisha pot.",
-          "zh": "20 岁时，他受邀到上海的郎氏画廊仿制古代紫砂壶。",
+          "zh": "20 岁时，他受邀到上海的郎氏艺苑仿制古代紫砂壶。",
           "words": [
             {
               "w": "at the age of",
@@ -6265,7 +6265,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His copied products were so excellent that many customers thought they were [[71|more fantastic]] than the originals.",
-          "zh": "他的仿制品如此精美，以至于许多顾客认为它们比原作还要出色。",
+          "zh": "他的仿制品如此优秀，以至于许多顾客认为它们比原作还要出色。",
           "words": [
             {
               "w": "so ... that ...",
@@ -6309,7 +6309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In 1954, Gu helped the government set up the Tangdu Pottery Co.",
-          "zh": "1954 年，顾景舟协助政府创办了汤渡陶业公司。",
+          "zh": "1954 年，顾景舟协助政府创办了汤渡陶业生产合作社。",
           "words": [
             {
               "w": "government",
@@ -6325,6 +6325,11 @@ window.JINAN_PAPERS.push({
               "w": "pottery",
               "pos": "n.",
               "zh": "陶器；陶艺"
+            },
+            {
+              "w": "Co.",
+              "pos": "abbr.",
+              "zh": "公司（这里指合作社）"
             }
           ],
           "grammar": [
@@ -6338,7 +6343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He taught new Zisha makers, and many of his students later became famous in China.",
-          "zh": "他培养新的紫砂艺人，他的许多学生后来都成了全国知名的人物。",
+          "zh": "他教导新的紫砂艺人，他的许多学生后来都成了全国知名的人物。",
           "words": [
             {
               "w": "maker",
@@ -6486,7 +6491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "His story tells us that hard work and innovation can make people become [[75|successful]] in their fields.",
-          "zh": "他的故事告诉我们，勤奋和创新能让人们在各自的领域中取得成功。",
+          "zh": "他的故事告诉我们，勤奋和创新能让人们在各自的领域中变得成功。",
           "words": [
             {
               "w": "hard work",
@@ -6536,7 +6541,8 @@ window.JINAN_PAPERS.push({
               "master n. 大师",
               "Zisha art 紫砂艺术"
             ]
-          }
+          },
+          "stemZh": "第 66 空：顾景舟，中国紫砂艺术的______杰出大师，1915 年出生于江苏省宜兴市上袁村。（填入适当冠词）"
         },
         {
           "id": "67",
@@ -6556,7 +6562,8 @@ window.JINAN_PAPERS.push({
               "start to do / doing 开始做某事",
               "skill n. 技艺；技能"
             ]
-          }
+          },
+          "stemZh": "第 67 空：1933 年，顾景舟开始跟着祖母______ (learn) 紫砂技艺。"
         },
         {
           "id": "68",
@@ -6576,7 +6583,8 @@ window.JINAN_PAPERS.push({
               "technician n. 技师",
               "workshop n. 作坊"
             ]
-          }
+          },
+          "stemZh": "第 68 空：他从家人以及自家作坊里的其他技师那里学会了所有的______ (tradition) 技艺。"
         },
         {
           "id": "69",
@@ -6596,7 +6604,8 @@ window.JINAN_PAPERS.push({
               "product n. 产品；作品",
               "knowledge n. 知识；了解"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他还把自己对中国文化的了解融入紫砂制作之中，因此他很快就______出色的作品而闻名。（填入适当介词）"
         },
         {
           "id": "70",
@@ -6616,7 +6625,8 @@ window.JINAN_PAPERS.push({
               "at the age of 在……岁时",
               "copy v. 复制；仿制"
             ]
-          }
+          },
+          "stemZh": "第 70 空：20 岁时，他______ (invite) 到上海的郎氏艺苑仿制古代紫砂壶。"
         },
         {
           "id": "71",
@@ -6636,7 +6646,8 @@ window.JINAN_PAPERS.push({
               "original n. 原作；原件",
               "customer n. 顾客"
             ]
-          }
+          },
+          "stemZh": "第 71 空：他的仿制品如此优秀，以至于许多顾客认为它们比原作______ (fantastic)。"
         },
         {
           "id": "72",
@@ -6656,7 +6667,8 @@ window.JINAN_PAPERS.push({
               "make contributions to 为……做出贡献",
               "development n. 发展"
             ]
-          }
+          },
+          "stemZh": "第 72 空：到目前为止，他的学生们为中国紫砂艺术的发展______ (make) 重要贡献。"
         },
         {
           "id": "73",
@@ -6676,7 +6688,8 @@ window.JINAN_PAPERS.push({
               "take part in 参加；参与",
               "innovation n. 创新"
             ]
-          }
+          },
+          "stemZh": "第 73 空：1958 年，他参与了紫砂技艺的创新，并______ (design) 许多新工具。"
         },
         {
           "id": "74",
@@ -6696,7 +6709,8 @@ window.JINAN_PAPERS.push({
               "one of the greatest ... 最伟大的……之一",
               "history n. 历史"
             ]
-          }
+          },
+          "stemZh": "第 74 空：他至今仍被认为是历史上最伟大的紫砂______ (master) 之一。"
         },
         {
           "id": "75",
@@ -6716,7 +6730,8 @@ window.JINAN_PAPERS.push({
               "hard work 勤奋",
               "field n. 领域"
             ]
-          }
+          },
+          "stemZh": "第 75 空：他的故事告诉我们，勤奋和创新能让人们在各自的领域中变得______ (success)。"
         }
       ],
       "handout": {
@@ -6789,7 +6804,8 @@ window.JINAN_PAPERS.push({
               "prefer v. 更喜欢",
               "dumpling n. 饺子"
             ]
-          }
+          },
+          "stemZh": "A: 李文小时候喜欢什么？\nB: ______。但是现在她更喜欢饺子。"
         },
         {
           "id": "77",
@@ -6816,7 +6832,8 @@ window.JINAN_PAPERS.push({
               "be used for doing 被用来做……",
               "film n. 电影"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它们是用来看 3D 电影的。"
         },
         {
           "id": "78",
@@ -6846,7 +6863,8 @@ window.JINAN_PAPERS.push({
               "whose pron. 谁的",
               "must be 一定是（推测）"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它一定是 Tony 的。他是这里唯一的小孩子。"
         },
         {
           "id": "79",
@@ -6884,7 +6902,8 @@ window.JINAN_PAPERS.push({
               "wear v. 穿；戴",
               "dress n. 连衣裙"
             ]
-          }
+          },
+          "stemZh": "A: Lily 在聚会上应该穿什么？\nB: ______。"
         },
         {
           "id": "80",
@@ -6914,7 +6933,8 @@ window.JINAN_PAPERS.push({
               "waste paper 废纸",
               "save the earth 拯救地球"
             ]
-          }
+          },
+          "stemZh": "A: 我们能做些什么来拯救地球？\nB: ______。"
         }
       ],
       "handout": {

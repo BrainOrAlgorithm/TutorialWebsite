@@ -1217,7 +1217,7 @@ window.JINAN_PAPERS.push({
               "make sure 确保"
             ]
           },
-          "stemZh": "Lily 成功做出米糕后，发生了什么？",
+          "stemZh": "Lily 成功做出米糕后，她身上发生了什么？",
           "optionsZh": {
             "A": "她永远不再做饭了。",
             "B": "她把米糕送给了朋友们。",
@@ -1601,7 +1601,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Artists use hot sugar to make beautiful pictures of animals, flowers and so on.",
-          "zh": "艺人们用熬热的糖做出动物、花朵等各种漂亮的图案。",
+          "zh": "艺人们用热糖做出动物、花朵等漂亮的图画。",
           "words": [
             {
               "w": "artist",
@@ -1741,7 +1741,7 @@ window.JINAN_PAPERS.push({
               "taste v. 品尝"
             ]
           },
-          "stemZh": "你可以用你的面塑作品做什么？",
+          "stemZh": "你可以怎么处理你的面塑作品？",
           "optionsZh": {
             "A": "把它们留在教室里。",
             "B": "把它们送给老师们。",
@@ -1915,7 +1915,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On Mount Tai in Shandong province, a litter-collecting robot dog has recently been broadcasting (播报) voice messages to remind tourists to protect the environment.",
-          "zh": "在山东省的泰山上，一只收运垃圾的机器狗最近一直在播报语音信息，提醒游客保护环境。",
+          "zh": "在山东省的泰山上，一只收集垃圾的机器狗最近一直在播报语音信息，提醒游客保护环境。",
           "words": [
             {
               "w": "province",
@@ -2077,7 +2077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Jin Da, marketing manager at Unitree Robotics, said that the robot dog, the Unitree B2 industrial four-legged robot, has excellent ability to walk on the steps, keeping balance even on wet or difficult ground, and shows great balance while climbing the mountain.",
-          "zh": "宇树科技的市场经理 Jin Da 说，这只机器狗，也就是宇树 B2 工业级四足机器人，在台阶上行走的能力非常出色，即使在湿滑或难走的地面上也能保持平衡，在爬山时也表现出很强的平衡能力。",
+          "zh": "宇树科技的市场经理 Jin Da 说，这只机器狗，也就是宇树 B2 工业级四足机器人，在台阶上行走的能力非常出色，即使在潮湿或难走的地面上也能保持平衡，在爬山时也表现出很强的平衡能力。",
           "words": [
             {
               "w": "manager",
@@ -2141,7 +2141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It also has great abilities to easily get over barriers(障碍物) like log piles and platforms as high as 40 centimeters.",
-          "zh": "它还能轻松越过木头堆、高达 40 厘米的平台等障碍物。",
+          "zh": "它还有很强的能力，能轻松越过木头堆、高达 40 厘米的平台等障碍物。",
           "words": [
             {
               "w": "get over",
@@ -2576,7 +2576,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇短文主要讲了什么？",
           "optionsZh": {
             "A": "在景区使用机器狗收集垃圾。",
-            "B": "在山东发明的一只机器狗。",
+            "B": "在山东发明一只机器狗。",
             "C": "利用科技改善游客的体验。",
             "D": "泰山环境保护的重要性。"
           }
@@ -2871,7 +2871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Social media(社交媒体) also fills our minds with quick information, leaving little time for deep thinking.",
-          "zh": "社交媒体还用快餐式的信息塞满了我们的头脑，几乎没给深入思考留下时间。",
+          "zh": "社交媒体还用快速的信息塞满了我们的头脑，几乎没给深入思考留下时间。",
           "words": [
             {
               "w": "social media",
@@ -2956,7 +2956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They feel that curiosity is only for children or not useful for grown-ups.",
-          "zh": "他们觉得好奇心只属于孩子，或者对成年人没什么用。",
+          "zh": "他们觉得好奇心只属于孩子，或者对成年人没有用。",
           "words": [
             {
               "w": "grown-up",
@@ -3205,7 +3205,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In school, students who ask questions and get deeper understanding usually get better grades.",
-          "zh": "在学校里，那些爱提问、理解得更深入的学生通常成绩更好。",
+          "zh": "在学校里，那些提出问题、理解得更深入的学生通常成绩更好。",
           "words": [
             {
               "w": "understanding",
@@ -3234,7 +3234,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They also learn to solve problems and welcome challenges.",
-          "zh": "他们还学会了解决问题、迎接挑战。",
+          "zh": "他们还学会了解决问题、乐于接受挑战。",
           "words": [
             {
               "w": "solve",
@@ -3351,7 +3351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Start by asking simple questions every day: \"How does this recipe work?\" \"Why did my friend act that way?\" \"What can I learn from this experience?\"",
-          "zh": "就从每天问一些简单的问题开始吧：“这个菜谱是怎么做出好味道的？”“我的朋友为什么那样做？”“我能从这次经历中学到什么？”",
+          "zh": "就从每天问一些简单的问题开始吧：“这个菜谱是怎样起作用的？”“我的朋友为什么那样做？”“我能从这次经历中学到什么？”",
           "words": [
             {
               "w": "start by doing sth",
@@ -3530,8 +3530,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "下列哪一项不是文中给出的人们长大后失去好奇心的原因？",
           "optionsZh": {
-            "A": "社交媒体上的快餐式信息。",
-            "B": "缺少值得了解的有趣事物。",
+            "A": "社交媒体上的快速的信息。",
+            "B": "缺少可以了解的有趣事物。",
             "C": "学业和家规带来的压力。",
             "D": "认为好奇心对成年人没有帮助的观念。"
           }
@@ -3978,7 +3978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|It is also important to take breaks during your studying.]]",
-          "zh": "在学习过程中适当休息也很重要。",
+          "zh": "在学习过程中休息一下也很重要。",
           "words": [
             {
               "w": "take a break",
@@ -4261,7 +4261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you are tired or hungry, it is much harder to concentrate.",
-          "zh": "如果你累了或者饿了，就更难集中注意力了。",
+          "zh": "如果你累了或者饿了，集中注意力就会难得多。",
           "words": [
             {
               "w": "concentrate",
@@ -4304,7 +4304,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "By taking care of your body, you are also preparing your mind for successful studying.",
-          "zh": "照顾好自己的身体，也就是在让头脑为高效学习做好准备。",
+          "zh": "照顾好自己的身体，同时也是在让头脑为成功的学习做好准备。",
           "words": [
             {
               "w": "take care of",
@@ -4528,7 +4528,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "B: Everything goes well, but I am very busy.",
-          "zh": "B：一切都挺顺利的，就是很忙。",
+          "zh": "B：一切都挺顺利的，但我很忙。",
           "words": [
             {
               "w": "go well",
@@ -4997,7 +4997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On a warm December afternoon, the girls Jordan and Harper were with their mom Jane at Walmart when they [[51|noticed]] a wallet in the parking lot.",
-          "zh": "12 月一个温暖的下午，Jordan 和 Harper 两个女孩正和妈妈 Jane 在沃尔玛，这时她们注意到停车场里有一个钱包。",
+          "zh": "12 月一个温暖的下午，Jordan 和 Harper 两个女孩正和妈妈 Jane 在沃尔玛，这时她们注意到了停车场里的一个钱包。",
           "words": [
             {
               "w": "notice",
@@ -5111,7 +5111,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The girls and Jane talked to security(保安部门) in hopes of finding the [[54|owner]] but had no luck.",
-          "zh": "姐妹俩和 Jane 去找了保安部门，希望能找到失主，但没能找到。",
+          "zh": "姐妹俩和 Jane 找保安部门谈了谈，希望能找到失主，但没能找到。",
           "words": [
             {
               "w": "security",
@@ -5145,7 +5145,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the end, they returned home with great [[55|regret]], leaving the wallet and their phone number as required at security.",
-          "zh": "最后，她们带着深深的遗憾回了家，并按要求把钱包和自己的电话号码留在了保安部门。",
+          "zh": "最后，她们带着极大的遗憾回了家，并按要求把钱包和自己的电话号码留在了保安部门。",
           "words": [
             {
               "w": "in the end",
@@ -5184,7 +5184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next day, the girls and their mom [[56|received]] a call from the wallet owner Lesa Stricklan, who said she was at Walmart buying coats when she realized her wallet had gone [[57|missing]].",
-          "zh": "第二天，姐妹俩和妈妈接到了失主 Lesa Stricklan 打来的电话。她说当时自己正在沃尔玛买外套，发现钱包不见了。",
+          "zh": "第二天，姐妹俩和妈妈接到了失主 Lesa Stricklan 打来的电话。她说当时自己正在沃尔玛买外套，这时她意识到自己的钱包不见了。",
           "words": [
             {
               "w": "receive",
@@ -5266,7 +5266,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Deeply moved by what they had done, Lesa built up a special [[60|tie]] with them.",
-          "zh": "她们的所作所为深深打动了 Lesa，她和她们建立起了一种特殊的情谊。",
+          "zh": "她们的所作所为深深打动了 Lesa，她和她们建立起了一种特殊的联系。",
           "words": [
             {
               "w": "deeply",
@@ -5323,7 +5323,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Jordan and Harper, with their sweet hearts and their decisiveness(果断) to protect what's [[61|good]], had done more than return a wallet.",
-          "zh": "Jordan 和 Harper 怀着一颗善良的心，果断地守护美好的东西，她们所做的远不止归还一个钱包。",
+          "zh": "Jordan 和 Harper 怀着一颗善良的心，果断地守护美好的东西，她们所做的不只是归还一个钱包。",
           "words": [
             {
               "w": "sweet",
@@ -5367,7 +5367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[62|Clearly]], the girls taught us a beautiful lesson about honesty.",
-          "zh": "显然，这两个女孩给我们上了一堂关于诚实的美好一课。",
+          "zh": "显然，这两个女孩给我们上了关于诚实的美好一课。",
           "words": [
             {
               "w": "clearly",
@@ -5425,7 +5425,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And in the end, they got a little something [[64|back]], too: a new grandma and a heart full of [[65|love]] that will last a lifetime.",
-          "zh": "最后，她们也得到了一点小小的回报：一位新奶奶，以及一颗充满爱的心，这份爱将伴随她们一生。",
+          "zh": "而且最后，她们也得到了一点小小的回报：一位新奶奶，以及一颗充满爱的心，这份爱将伴随她们一生。",
           "words": [
             {
               "w": "get sth back",
@@ -5497,7 +5497,7 @@ window.JINAN_PAPERS.push({
               "parking lot 停车场"
             ]
           },
-          "stemZh": "第 51 空：……Jordan 和 Harper 两个女孩正和妈妈 Jane 在沃尔玛，这时她们______停车场里有一个钱包。",
+          "stemZh": "第 51 空：……Jordan 和 Harper 两个女孩正和妈妈 Jane 在沃尔玛，这时她们______了停车场里的一个钱包。",
           "optionsZh": {
             "A": "注意到（notice 的过去式）",
             "B": "离开；留下（leave 的过去式）",
@@ -5623,7 +5623,7 @@ window.JINAN_PAPERS.push({
               "in hopes of 怀着……的希望"
             ]
           },
-          "stemZh": "第 54 空：姐妹俩和 Jane 去找了保安部门，希望能找到______，但没能找到。",
+          "stemZh": "第 54 空：姐妹俩和 Jane 找保安部门谈了谈，希望能找到______，但没能找到。",
           "optionsZh": {
             "A": "钱包",
             "B": "主人；失主",
@@ -5917,7 +5917,7 @@ window.JINAN_PAPERS.push({
               "more than 不只是"
             ]
           },
-          "stemZh": "第 61 空：……怀着一颗善良的心，果断地守护______的东西，她们所做的远不止归还一个钱包。",
+          "stemZh": "第 61 空：……怀着一颗善良的心，果断地守护______的东西，她们所做的不只是归还一个钱包。",
           "optionsZh": {
             "A": "旧的；老的",
             "B": "年轻的",
@@ -5959,7 +5959,7 @@ window.JINAN_PAPERS.push({
               "lesson n. 一课；教训"
             ]
           },
-          "stemZh": "第 62 空：______，这两个女孩给我们上了一堂关于诚实的美好一课。",
+          "stemZh": "第 62 空：______，这两个女孩给我们上了关于诚实的美好一课。",
           "optionsZh": {
             "A": "礼貌地",
             "B": "显然；清楚地",
@@ -6043,7 +6043,7 @@ window.JINAN_PAPERS.push({
               "lifetime n. 一生"
             ]
           },
-          "stemZh": "第 64 空：最后，她们也得到了一点小小的东西（something ______）：一位新奶奶，以及……",
+          "stemZh": "第 64 空：而且最后，她们也得到了一点小小的东西（something ______）：一位新奶奶，以及一颗充满爱的心……",
           "optionsZh": {
             "A": "正确的；右边",
             "B": "剩下的；左边",
@@ -6352,7 +6352,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I used to be shy, but now I talk more freely with others.",
-          "zh": "我以前很害羞，但现在和别人交谈时自在多了。",
+          "zh": "我以前很害羞，但现在和别人交谈时更自在了。",
           "words": [
             {
               "w": "used to do sth",
@@ -6526,7 +6526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It's a wonderful place to enjoy good books and build friendship.",
-          "zh": "那是一个享受好书、建立友谊的好地方。",
+          "zh": "那是一个享受好书、建立友谊的绝佳地方。",
           "words": [
             {
               "w": "wonderful",
@@ -6635,7 +6635,8 @@ window.JINAN_PAPERS.push({
               "our pron. 我们的",
               "ours pron. 我们的（东西）"
             ]
-          }
+          },
+          "stemZh": "第 66 空：______ (we) 英语老师李老师负责这个俱乐部。"
         },
         {
           "id": "67",
@@ -6655,7 +6656,8 @@ window.JINAN_PAPERS.push({
               "interest v. 使感兴趣",
               "encourage sb to do sth 鼓励某人做某事"
             ]
-          }
+          },
+          "stemZh": "第 67 空：她总是鼓励我们______ (read) 自己感兴趣的书。"
         },
         {
           "id": "68",
@@ -6675,7 +6677,8 @@ window.JINAN_PAPERS.push({
               "idea n. 想法",
               "It's great (that) ... ……真好"
             ]
-          }
+          },
+          "stemZh": "第 68 空：在这里，每个人不同的想法都能______ (hear)，这真是太好了。"
         },
         {
           "id": "69",
@@ -6695,7 +6698,8 @@ window.JINAN_PAPERS.push({
               "than before 比以前",
               "make sb + adj. 使某人……"
             ]
-          }
+          },
+          "stemZh": "第 69 空：很多同学说他们喜欢这个故事，这让我比以前______ (happy) 了。"
         },
         {
           "id": "70",
@@ -6715,7 +6719,8 @@ window.JINAN_PAPERS.push({
               "make-made-made 做；制造",
               "learn-learned-learned 学习"
             ]
-          }
+          },
+          "stemZh": "第 70 空：现在，我在读书俱乐部里______ (make) 很多新朋友，也学到了很多新东西。"
         },
         {
           "id": "71",
@@ -6735,7 +6740,8 @@ window.JINAN_PAPERS.push({
               "improvement n. 进步",
               "skill n. 技能"
             ]
-          }
+          },
+          "stemZh": "第 71 空：我的阅读能力提高了很多，写作也有了很大的______ (improve)。"
         },
         {
           "id": "72",
@@ -6755,7 +6761,8 @@ window.JINAN_PAPERS.push({
               "invite sb to do sth 邀请某人做某事",
               "writer n. 作家"
             ]
-          }
+          },
+          "stemZh": "第 72 空：下个月，我们将邀请一位年轻作家给我们做______讲座。"
         },
         {
           "id": "73",
@@ -6775,7 +6782,8 @@ window.JINAN_PAPERS.push({
               "join v. 加入",
               "reading club 读书俱乐部"
             ]
-          }
+          },
+          "stemZh": "第 73 空：我认为每个人______喜欢书，都应该加入一个读书俱乐部。"
         },
         {
           "id": "74",
@@ -6795,7 +6803,8 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心",
               "be sure 确信"
             ]
-          }
+          },
+          "stemZh": "第 74 空：我相信______将来我们在俱乐部里会有更多的乐趣。"
         },
         {
           "id": "75",
@@ -6815,7 +6824,8 @@ window.JINAN_PAPERS.push({
               "discover v. 发现",
               "keep doing sth 坚持做某事"
             ]
-          }
+          },
+          "stemZh": "第 75 空：让我们坚持阅读，一起发现更多有趣的______ (story) 吧！"
         }
       ],
       "handout": {

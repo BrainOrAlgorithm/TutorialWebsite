@@ -42,7 +42,7 @@
   k: "细节理解：找写心情的词",
   e: "容易只看到 cried（哭了），就去选 B 这样不好的心情，漏掉了后面的 happily（高兴地）。" },
 "24": {
-  ask: "问的是：Lily 成功做出米糕以后，又发生了什么。先找到她做成米糕的那一句，再往后找“从那以后”的事。",
+  ask: "问的是：Lily 成功做出米糕以后，她身上又发生了什么。先找到她做成米糕的那一句，再往后找“从那以后”的事。",
   m: [
     ["题目|made the rice cakes successfully","说的是同一件事",11,"made delicious rice cakes","第 2 段最后说，Lily 试了一次又一次，终于做出了美味的米糕。这就是题目说的“成功做出米糕”。答案要在这一句后面找。","成功做出米糕","做出了美味的米糕"],
     ["题目|after","就是这个时候",15,"From then on","From then on 是“从那以后”。在这以前，米糕已经做成了，奶奶也尝过了。所以这一句说的就是成功以后的事。","后","从那以后"],
@@ -196,10 +196,10 @@
 "35": {
   ask: "问的是：这篇短文主要讲了什么。不能只看一段，要找每一段都在说的那件事。",
   m: [
-    ["A|a robot dog for collecting litter","文章讲的就是它",1,"a litter-collecting robot dog","第 1 段一开头就介绍了一只收运垃圾的机器狗。litter 是“垃圾”，后面每一段讲的都是这只机器狗。","机器狗收集垃圾","一只收运垃圾的机器狗"],
+    ["A|a robot dog for collecting litter","文章讲的就是它",1,"a litter-collecting robot dog","第 1 段一开头就介绍了一只收集垃圾的机器狗。litter 是“垃圾”，后面每一段讲的都是这只机器狗。","机器狗收集垃圾","一只收集垃圾的机器狗"],
     ["A|in scenic areas","就在这样的地方",3,"in the Mount Tai scenic area","scenic area 是“景区”。第 3 段说，测试是在泰山景区做的，和 A 选项说的地方一致。","在景区","在泰山景区"],
     ["A|The use","同一个词变来的",8,"usefulness","usefulness（实用性）是由 use（使用）变来的。第 7 段说机器狗有实用性，前面几段讲它能做什么、测试结果怎样。这些讲的都是使用机器狗。","使用","实用性"] ],
-  l: "全文讲的都是在景区用机器狗收运垃圾，所以选 A。",
+  l: "全文讲的都是在景区用机器狗收集垃圾，所以选 A。",
   w: {
     A: "说出了机器狗、收垃圾、景区这三点，和全文的内容一致。",
     B: "原文没有说机器狗是在山东发明的，只说在山东的泰山用它做测试。",
@@ -226,14 +226,14 @@
   m: [
     ["题目|losing curiosity","从这里开始说原因",15,"lose this natural curiosity","第 2 段第一句说，很多人长大后失去了天生的好奇心。原因就写在这一句后面，到第 3 段还在说。","失去好奇心","失去了这种天生的好奇心"],
     ["C|pressures of schoolwork and family rules","原文说过",16,"pressures from schoolwork, family rules, and society","schoolwork 是“学业”，family rules 是“家规”。C 选项说的压力，这一句里都有，所以 C 要排除。","学业和家规带来的压力","来自学业、家规和社会的压力"],
-    ["A|quick information","原文说过",17,"quick information","这一句说，社交媒体用快餐式的信息塞满了我们的头脑。这就是 A 选项说的事，所以 A 要排除。","快餐式信息","快餐式的信息"],
-    ["D|not helpful for adults","原文说过",20,"not useful for grown-ups","第 3 段说有些人有错误的看法，觉得好奇心对成年人没什么用。adults 和 grown-ups 都是“成年人”，所以 D 要排除。","对成年人没有帮助","对成年人没什么用"] ],
-  l: "A、C、D 都能在第 2、3 段找到，只有 B 找不到，所以选 B：缺少值得了解的有趣事物。",
+    ["A|quick information","原文说过",17,"quick information","这一句说，社交媒体用快速的信息塞满了我们的头脑。这就是 A 选项说的事，所以 A 要排除。","快速的信息","快速的信息"],
+    ["D|not helpful for adults","原文说过",20,"not useful for grown-ups","第 3 段说有些人有错误的看法，觉得好奇心对成年人没有用。adults 和 grown-ups 都是“成年人”，所以 D 要排除。","对成年人没有帮助","对成年人没有用"] ],
+  l: "A、C、D 都能在第 2、3 段找到，只有 B 找不到，所以选 B：缺少可以了解的有趣事物。",
   w: {
-    A: "原文第 2 段说过 quick information（快餐式的信息），是文中给出的原因，不能选。",
+    A: "原文第 2 段说过 quick information（快速的信息），是文中给出的原因，不能选。",
     B: "原文没有说有趣的事物太少。最后一句还说 the world is full of answers（这个世界上满是答案）。",
     C: "原文第 2 段说过 pressures（压力），来自学业、家规和社会，是文中给出的原因，不能选。",
-    D: "原文第 3 段说过，有些人觉得好奇心对成年人没什么用（not useful for grown-ups），不能选。" },
+    D: "原文第 3 段说过，有些人觉得好奇心对成年人没有用（not useful for grown-ups），不能选。" },
   k: "细节理解：找没有说过的原因",
   e: "容易错选 D，因为只看了第 2 段。第 3 段用 And（而且）开头，还在接着往下说。" },
 "38": {
@@ -316,7 +316,7 @@
   e: "容易错选 C，因为它也说到了集中注意力，但下一句要关电视、调静音，和听音乐连不上。" },
 "43": {
   ask: "这一空是第 3 段的第一句，要能把整段话都概括进去。先看第 3 段后面一直在说什么。",
-  z: "在学习过程中适当休息也很重要",
+  z: "在学习过程中休息一下也很重要",
   m: [
     ["D|take breaks","就是这个词",11,"without a break","break 是“休息”。下一句说 without a break（不休息）会怎么样，说的就是休息这件事。","休息一下","不休息"],
     ["D|important","为什么重要",11,"make you tired and less productive","下一句说，连续学习几个小时不休息，会让人疲惫，效率也会降低。所以休息很重要。","重要","让你疲惫，效率也会降低"],
@@ -352,13 +352,13 @@
   k: "七选五：整段都在讲目标",
   e: "容易错选 A，因为 This（这）看着能接上一句，但这一段讲的是目标，不是健康。" },
 "45": {
-  ask: "这一空在第 5 段中间。上一句说，人累了或者饿了，就更难集中注意力。下一句说到身体和头脑。要选的句子得把这两句连起来。",
+  ask: "这一空在第 5 段中间。上一句说，人累了或者饿了，集中注意力就会难得多。下一句说到身体和头脑。要选的句子得把这两句连起来。",
   z: "健康的身体和头脑是良好专注力的基础",
   m: [
     ["E|healthy","前面说的做法",20,"make sure you get enough sleep and eat healthy food","这一段第一句说，要睡够，要吃健康的食物。这样做，身体才会健康。","健康的","一定要保证充足的睡眠，吃健康的食物"],
-    ["E|concentration","同一个词变来的",22,"concentrate","上一句说，累了或者饿了，就更难 concentrate（集中注意力）。concentration（专注力）就是由它变来的。","专注力","集中注意力"],
+    ["E|concentration","同一个词变来的",22,"concentrate","上一句说，累了或者饿了，concentrate（集中注意力）就会难得多。concentration（专注力）就是由它变来的。","专注力","集中注意力"],
     ["E|body","下一句接着说",24,"your body","下一句说，照顾好自己的身体。它接的就是本句里的 body（身体）。","身体","自己的身体"],
-    ["E|mind","下一句接着说",24,"mind","下一句又说，这也是在让头脑为高效学习做好准备。它接的就是本句里的 mind（头脑）。","头脑","头脑"] ],
+    ["E|mind","下一句接着说",24,"mind","下一句又说，这同时也是在让头脑为成功的学习做好准备。它接的就是本句里的 mind（头脑）。","头脑","头脑"] ],
   l: "上一句说注意力，下一句说身体和头脑，E 选项里都有，所以填 E。",
   w: {
     A: "This（这）只能指上一句说的事。上一句说的是累了、饿了就难集中注意力，这不会帮你保持健康。它是多出来的选项。",
@@ -449,7 +449,7 @@
   l: "先注意到钱包，再跑过去捡，所以选 noticed（注意到）。",
   r: "noticed 是谓语动词，主语是 they（她们，指两个女孩）。讲过去的事，用一般过去时。notice 以 e 结尾，直接加 d。",
   w: {
-    A: ["v.","notice sb. doing sth. 注意到某人正在做某事","I noticed a small key under my chair after class.","下课后，我{注意到}椅子下面有一把小钥匙。","注意到停车场里有一个钱包，下一句才会跑过去捡，前后连得上。"],
+    A: ["v.","notice sb. doing sth. 注意到某人正在做某事","I noticed a small key under my chair after class.","下课后，我{注意到}椅子下面有一把小钥匙。","注意到了停车场里的一个钱包，下一句才会跑过去捡，前后连得上。"],
     B: ["v.","leave sth. at home 把某物落在家里","She left her umbrella at school yesterday afternoon.","昨天下午，她把雨伞{落}在了学校。","钱包的主人是 Lesa，不是两个女孩把钱包留在那里的。"],
     C: ["v.","lose one's way 迷路","My brother lost his new watch in the park.","我弟弟在公园里{弄丢}了他的新手表。","丢钱包的是 Lesa，两个女孩是捡到钱包的人。"],
     D: ["v.","search for sth. 寻找某物","They searched the whole room but found nothing.","他们{搜查}了整个房间，但什么也没找到。","searched a wallet 是“搜查钱包里面”。“寻找钱包”要说 search for，而且她们不是特意来找钱包的。"] },
@@ -492,7 +492,7 @@
   r: "owner 是可数名词，作 finding（找到）的宾语。它由 own（拥有）加 er 变来，意思是“主人”。钱包的主人只有一个，所以用单数。",
   w: {
     A: ["n.","lose one's wallet 丢钱包","My father keeps some family photos in his wallet.","爸爸在{钱包}里放着几张家人的照片。","钱包已经在她们手里了，不用再找。"],
-    B: ["n.","the owner of… ……的主人","The owner of the lost dog came to our school.","那只走失小狗的{主人}来到了我们学校。","和第 3 段的 the wallet owner（失主）是同一个词。"],
+    B: ["n.","the owner of… ……的主人","The owner of the lost dog came to our school.","那只走失的狗的{主人}来到了我们学校。","和第 3 段的 the wallet owner（失主）是同一个词。"],
     C: ["n.","the reason for… ……的原因","Nobody knows the reason for his strange words.","没有人知道他说那些怪话的{原因}。","她们去保安部门是为了把钱包还给别人，不是去找原因。"],
     D: ["n.","a boy of ten 一个十岁的男孩","A boy in my class found a phone yesterday.","我们班的一个{男孩}昨天捡到了一部手机。","前面没有说到哪个男孩。钱包的主人后来自称 grandma（奶奶），也不是男孩。"] },
   k: "名词辨析：看后面的 owner",
@@ -502,11 +502,11 @@
   m: [
     ["____","因为没有找到",5,"had no luck","上一句说，她们想找到失主，但 had no luck（没能找到）。想做的好事没有做成，回家的时候心里就会觉得遗憾。","","没能找到"] ],
   l: "没有找到失主，心里很遗憾，所以选 regret（遗憾）。",
-  r: "regret 在这里是名词，放在 with great 后面。with great regret 是“带着深深的遗憾”，说明她们回家时的心情。",
+  r: "regret 在这里是名词，放在 with great 后面。with great regret 是“带着极大的遗憾”，说明她们回家时的心情。",
   w: {
     A: ["n.","with care 小心地；take care of… 照顾……","She carried the glass bowl with great care.","她非常{小心}地端着那个玻璃碗。","with great care 是“非常小心地”。这里要说的是没找到失主的心情，不是小心。"],
-    B: ["n.","with regret 遗憾地","He said goodbye to his old friends with great regret.","他带着深深的{遗憾}和老朋友们告别。","没有找到失主，带着遗憾回家，和上一句连得上。"],
-    C: ["n.","have difficulty in doing sth. 做某事有困难","The old man climbed the stairs with great difficulty.","那位老人上楼梯有很大的{困难}。","with great difficulty 是“很费力地”。原文没有说她们回家很费力。"],
+    B: ["n.","with regret 遗憾地","He said goodbye to his old friends with great regret.","他带着极大的{遗憾}和老朋友们告别。","没有找到失主，带着遗憾回家，和上一句连得上。"],
+    C: ["n.","have difficulty in doing sth. 做某事有困难","The old man climbed the stairs with great difficulty.","那位老人非常{困难}地爬上了楼梯。","with great difficulty 是“很费力地”。原文没有说她们回家很费力。"],
     D: ["n.","have the courage to do sth. 有勇气做某事","The girl found the courage to tell the truth.","女孩鼓起{勇气}，说出了真相。","回家不需要勇气，前面也没有说到让人害怕的事。"] },
   k: "名词辨析：看上一句的结果",
   e: "容易错选 A，因为 with great care 很眼熟，但它是“非常小心地”，说的不是没找到失主的心情。" },
@@ -519,7 +519,7 @@
   r: "received 是谓语动词，主语是 the girls and their mom（姐妹俩和妈妈）。讲过去的事，用一般过去时。receive 以 e 结尾，直接加 d。",
   w: {
     A: ["v.","discuss sth. with sb. 和某人讨论某事","We discussed the plan with our teacher after lunch.","午饭后，我们和老师{讨论}了这个计划。","“讨论了一个打来的电话”，和后面 Lesa 说的话连不上。"],
-    B: ["v.","expect to do sth. 期待做某事","She expected a letter from her best friend.","她{期待}着好朋友的来信。","“期待电话”说明电话还没有打来，可后面 Lesa 已经在电话里说话了。"],
+    B: ["v.","expect to do sth. 期待做某事","She expected a letter from her best friend.","她{期待}着最好的朋友的来信。","“期待电话”说明电话还没有打来，可后面 Lesa 已经在电话里说话了。"],
     C: ["v.","refuse to do sth. 拒绝做某事","He refused my help and fixed the bike himself.","他{拒绝}了我的帮助，自己修好了自行车。","拒绝接电话，就听不到 Lesa 说的话了，和后面连不上。"],
     D: ["v.","receive a call from sb. 接到某人的电话","Tom received a call from his uncle last night.","昨晚 Tom {接到}了叔叔打来的电话。","“接到失主打来的电话”，和后面 Lesa 说的话连得上。"] },
   k: "动词辨析：receive a call from",
@@ -547,8 +547,8 @@
   r: "happy 是形容词，放在 was very 后面，说明主语 Lesa 的心情。be happy that… 是“因为……很高兴”，that 后面接让人高兴的事。",
   w: {
     A: ["adj.","be happy with… 对……满意","The old lady was happy to get her bag back.","老奶奶拿回了包，很{高兴}。","钱包有人交上去，是好消息，所以她很高兴。"],
-    B: ["adj.","feel sad 感到难过","The boy looked sad because his dog was lost.","小狗丢了，男孩看起来很{难过}。","钱包有人交上去，是好消息，不会让人难过。"],
-    C: ["adj.","feel sleepy 感到困","I always feel sleepy after a big lunch.","午饭吃得太饱，我总是觉得很{困}。","有人交上钱包，和困不困没有关系。"],
+    B: ["adj.","feel sad 感到难过","The boy looked sad because his dog was lost.","男孩看起来很{难过}，因为他的狗丢了。","钱包有人交上去，是好消息，不会让人难过。"],
+    C: ["adj.","feel sleepy 感到困","I always feel sleepy after a big lunch.","吃完一顿丰盛的午饭后，我总是觉得很{困}。","有人交上钱包，和困不困没有关系。"],
     D: ["adj.","be afraid of… 害怕……","My little sister is afraid of big dogs.","我妹妹{害怕}大狗。","有人交上钱包是好事，没有什么可害怕的。"] },
   k: "形容词辨析：看发生了什么事",
   e: "容易错选 B，因为丢钱包会让人难过，但 that 后面说的是钱包已经有人交上去了。" },
@@ -568,19 +568,19 @@
   k: "名词辨析：看后面的送礼物",
   e: "容易错选 D，因为 express opinions（表达看法）也很常见，但 Lesa 带着礼物来，是为了感谢。" },
 "60": {
-  z: "情谊",
+  z: "联系",
   m: [
-    ["____","具体就是",11,"I'm their grandma","下一句 Lesa 说，现在我是她们的奶奶了。their（她们的）指两个女孩。这说明她们之间有了像家人一样的情谊。","","我是她们的奶奶"],
-    ["____","具体就是",12,"my new grandkids","再下一句 Lesa 又说，她们是我新的孙辈。奶奶和孙辈，说的也是这种特殊的情谊。","","我新的孙辈"] ],
-  l: "Lesa 把两个女孩当成自己的孙辈，她们之间有了特殊的情谊，所以选 tie（情谊）。",
-  r: "tie 在这里是名词，作 built up（建立起）的宾语。前面有 a special（一种特殊的），所以用单数。它在这里不是“领带”，是“联系、情谊”。",
+    ["____","具体就是",11,"I'm their grandma","下一句 Lesa 说，现在我是她们的奶奶了。their（她们的）指两个女孩。这说明她们之间有了像家人一样的联系。","","我是她们的奶奶"],
+    ["____","具体就是",12,"my new grandkids","再下一句 Lesa 又说，她们是我新的孙辈。奶奶和孙辈，说的也是这种特殊的联系。","","我新的孙辈"] ],
+  l: "Lesa 把两个女孩当成自己的孙辈，她们之间有了特殊的联系，所以选 tie（联系）。",
+  r: "tie 在这里是名词，作 built up（建立起）的宾语。前面有 a special（一种特殊的），所以用单数。它在这里不是“领带”，是“联系、纽带”。",
   w: {
-    A: ["n.","ties with… 和……的联系；a red tie 一条红领带","There is a strong tie between the two families.","这两家人之间有很深的{情谊}。","后面 Lesa 说自己是她们的奶奶，说的正是这种情谊。"],
+    A: ["n.","ties with… 和……的联系；a red tie 一条红领带","There is a strong tie between the two families.","这两家人之间有紧密的{联系}。","后面 Lesa 说自己是她们的奶奶，说的正是这种联系。"],
     B: ["n.","follow the rules 遵守规则","There is a new rule about phones in our school.","我们学校有一条关于手机的新{规则}。","Lesa 被她们打动了，不会去和她们定规则。"],
     C: ["n.","join a team 加入一个团队","Our team won the match last Friday afternoon.","上周五下午，我们{队}赢了比赛。","后面说的是奶奶和孙辈，不是一起组成团队。"],
     D: ["n.","after school 放学后","This school has a big library for students.","这所{学校}有一个供学生使用的大图书馆。","原文没有说到建学校的事。"] },
-  k: "名词辨析：tie 是“情谊”",
-  e: "容易不敢选 A，因为只知道 tie 是“领带”，不知道它还有“联系、情谊”的意思。" },
+  k: "名词辨析：tie 是“联系”",
+  e: "容易不敢选 A，因为只知道 tie 是“领带”，不知道它还有“联系、纽带”的意思。" },
 "61": {
   z: "美好的",
   m: [
@@ -591,7 +591,7 @@
   r: "good 是形容词，放在 what's 后面。what's 是 what is 的缩写，what's good 的意思是“美好的东西”，是 protect（守护）的内容。",
   w: {
     A: ["adj.","an old friend 一位老朋友","My grandpa still uses his old radio every morning.","爷爷每天早上还在用那台{旧}收音机。","原文没有说到旧的东西，也看不出是在夸她们。"],
-    B: ["adj.","young people 年轻人","The young woman helped the old man cross the road.","那位{年轻}女子扶着老人过了马路。","“守护年轻的东西”说不通，原文说的是钱包。"],
+    B: ["adj.","young people 年轻人","The young woman helped the old man cross the road.","那位{年轻}女子帮助老人过了马路。","“守护年轻的东西”说不通，原文说的是钱包。"],
     C: ["adj.","be good at… 擅长……","Helping others is always a good thing to do.","帮助别人总是一件{好}事。","守护美好的东西，和前面的 sweet hearts（善良的心）一致。"],
     D: ["adj.","be bad for… 对……有害","We heard some bad news about the lost cat.","关于那只走丢的猫，我们听到了一些{坏}消息。","“守护坏的东西”是批评的话，可作者是在夸她们。"] },
   k: "形容词辨析：前后都在夸奖",
@@ -599,8 +599,8 @@
 "62": {
   z: "显然",
   m: [
-    ["____","前面的事说明了它",13,"had done more than return a wallet","上一句说，她们所做的远不止归还一个钱包。看了前面的事，大家都能清楚地看出，她们很诚实。","","所做的远不止归还一个钱包"],
-    ["____","说的是整句话",14,"taught us a beautiful lesson about honesty","空格后面有逗号，后面是一整句话：给我们上了关于诚实的一课。这一空说明的是整句话，不是某一个动作。","","给我们上了一堂关于诚实的美好一课"] ],
+    ["____","前面的事说明了它",13,"had done more than return a wallet","上一句说，她们所做的不只是归还一个钱包。看了前面的事，大家都能清楚地看出，她们很诚实。","","所做的不只是归还一个钱包"],
+    ["____","说的是整句话",14,"taught us a beautiful lesson about honesty","空格后面有逗号，后面是一整句话：给我们上了关于诚实的一课。这一空说明的是整句话，不是某一个动作。","","给我们上了关于诚实的美好一课"] ],
   l: "从前面的事可以很清楚地看出这一点，所以选 Clearly（很明显）。",
   r: "Clearly 是副词，由形容词 clear 加 ly 变来。它放在句子开头，后面有逗号，说明整句话的意思是“大家都看得很清楚”。",
   w: {
@@ -650,7 +650,7 @@
     A: ["n.","be full of love 充满爱","The children gave the old woman care and love.","孩子们给了那位老奶奶关心和{爱}。","心里充满爱，和前面的新奶奶、善举都连得上。"],
     B: ["n.","have a dream 有一个梦想","His dream is to become a doctor one day.","他的{梦想}是有一天成为一名医生。","原文没有说到梦想。dream 是可数名词，放在 full of 后面也要用复数。"],
     C: ["n.","without doubt 毫无疑问","I have no doubt about his honesty.","对他的诚实，我没有任何{怀疑}。","怀疑是不好的感受，和前面的“回报”连不上。"],
-    D: ["n.","win fame 出名","The singer found fame when she was only sixteen.","那位歌手十六岁时就有了{名气}。","原文没有说她们出名了，说的是有了一位新奶奶。"] },
+    D: ["n.","win fame 出名","The singer found fame when she was only sixteen.","那位歌手年仅十六岁时就有了{名气}。","原文没有说她们出名了，说的是有了一位新奶奶。"] },
   k: "名词辨析：和新奶奶一起得到的",
   e: "容易错选 D，因为做好事有时会出名，但原文说的是新奶奶，心里充满的是爱，不是名气。" },
 "66": {
@@ -778,7 +778,7 @@ zw: {
   "sec-1-g2|2|according to": "表示",
   "sec-1-g2|3|since": "从",
   "sec-1-g2|3|a number of": "多家",
-  "sec-1-g2|4|wet": "湿滑",
+  "sec-1-g2|4|wet": "潮湿",
   "sec-1-g2|5|pile": "堆",
   "sec-1-g2|6|fully": "满",
   "sec-1-g2|6|charge": "充",
@@ -806,10 +806,10 @@ zw: {
   "sec-1-g3|28|instead of": "不会",
   "sec-1-g3|28|curious": "有求知欲的",
   "sec-1-g3|28|work": "工作",
-  "sec-1-g3|31|welcome": "迎接",
+  "sec-1-g3|31|welcome": "乐于接受",
   "sec-1-g3|33|take time to do sth": "花时间",
   "sec-1-g3|35|start by doing sth": "开始",
-  "sec-1-g3|35|act": "做#2",
+  "sec-1-g3|35|act": "做",
   "sec-1-g3|37|be full of": "满是",
   "sec-2|1|find it difficult to do sth": "很难",
   "sec-2|2|distraction": "让人分心的东西",
@@ -843,12 +843,12 @@ zw: {
   "sec-4|5|have no luck": "没能找到",
   "sec-4|6|return": "回了",
   "sec-4|6|as required": "按要求",
-  "sec-4|7|realize": "发现",
+  "sec-4|7|realize": "意识到",
   "sec-4|8|turn in": "交了上去",
   "sec-4|10|moved": "打动了",
-  "sec-4|10|tie": "情谊",
+  "sec-4|10|tie": "联系",
   "sec-4|12|grandkid": "孙辈",
-  "sec-4|13|more than": "远不止",
+  "sec-4|13|more than": "不只是",
   "sec-4|15|act": "举",
   "sec-4|15|kindness": "善",
   "sec-4|16|get sth back": "回报",
@@ -862,7 +862,7 @@ zw: {
   "sec-5|13|invite sb to do sth": "邀请",
   "sec-5|13|give sb a talk": "给我们做一次讲座",
   "sec-5|15|whole": "全",
-  "sec-5|17|wonderful": "好#2",
+  "sec-5|17|wonderful": "绝佳",
   "sec-5|18|be sure": "相信",
   "sec-5|18|have fun": "有更多的乐趣",
   "sec-5|19|keep doing sth": "坚持",

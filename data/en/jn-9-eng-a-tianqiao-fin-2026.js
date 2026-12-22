@@ -22,7 +22,7 @@
   l: "海报说，编剧兼导演是 Ann Core 女士，所以选 C。",
   w: {
     A: "Richard 是戏里的角色，海报上写的是 the slow rabbit（慢吞吞的兔子），不是导演。",
-    B: "Flora 是戏里的角色，海报上写的是 the fast snail（跑得飞快的蜗牛），不是导演。",
+    B: "Flora 是戏里的角色，海报上写的是 the fast snail（跑得快的蜗牛），不是导演。",
     C: "原文说 The writer and director（编剧兼导演）是 Ms Ann Core，和选项一致。",
     D: "James 是戏里的角色，海报上写的是 the serious goose（一本正经的鹅），不是导演。" },
   k: "细节理解：找导演是谁",
@@ -33,13 +33,13 @@
     ["题目|set design","就在这一条",11,"Set Design","题目问的是 set design（布景设计）。第 4 段第一条开头就是 Set Design，要做的事都写在它后面。","布景设计","布景设计"],
     ["D|Prepare backgrounds","说的是同一件事",11,"draw fun winter backgrounds","这一句说，要有人来画有趣的冬日背景。把背景画好，就是准备背景。","准备背景","画有趣的冬日背景"],
     ["12|He or she","指的是",11,"Someone","下一句开头的 He or she（他或她），指的是上一句的 Someone（一个人），也就是做布景设计的人。所以下一句说的还是布景设计的事。","他或她","一个人"],
-    ["D|things","就是这些东西",12,"things, such as umbrellas, gloves, and ice skates","这一句说，这个人还必须准备剧中要用的道具，比如雨伞、手套和溜冰鞋。D 选项的 things（物品）说的就是它们。","物品","道具，比如雨伞、手套和溜冰鞋"] ],
-  l: "布景设计要画背景，还要准备道具，合起来就是“准备背景和物品”，所以选 D。",
+    ["D|things","就是这些东西",12,"things, such as umbrellas, gloves, and ice skates","这一句说，这个人还必须准备剧中要用的物品，比如雨伞、手套和溜冰鞋。D 选项的 things（物品）说的就是它们。","物品","物品，比如雨伞、手套和溜冰鞋"] ],
+  l: "布景设计要画背景，还要准备物品，合起来就是“准备背景和物品”，所以选 D。",
   w: {
     A: "绿色和蓝色的灯光写在 Light（灯光）那一条里，是灯光组的事。",
-    B: "让每一句台词都能被听清，写在 Sound（音响）那一条里，是音响组的事。",
-    C: "原文没有说要在舞台上指导演员，布景设计只说了画背景和准备道具。",
-    D: "和 draw fun winter backgrounds（画有趣的冬日背景）、prepare things（准备道具）都对得上。" },
+    B: "让每一个词都能被听到，写在 Sound（音响）那一条里，是音响组的事。",
+    C: "原文没有说要在舞台上指导演员，布景设计只说了画背景和准备物品。",
+    D: "和 draw fun winter backgrounds（画有趣的冬日背景）、prepare things（准备物品）都对得上。" },
   k: "细节理解：找布景组的工作",
   e: "容易错选 A 或 B，因为海报里都有这两件事，但它们分别是灯光组和音响组的事。" },
 "24": {
@@ -56,7 +56,7 @@
   k: "细节理解：找试镜日期",
   e: "容易错选 C，因为海报里也有 June 6（6 月 6 日），但那是公布角色人选的期限。" },
 "25": {
-  ask: "问的是：这篇材料最可能从哪里选来的。看三点：写给谁看，讲什么事，用什么口气。",
+  ask: "问的是：这篇材料大概是从哪里选来的。看三点：写给谁看，讲什么事，用什么口气。",
   m: [
     ["B|school","讲的是学校的事",1,"THE SCHOOL PLAY","标题是 THE SCHOOL PLAY（校园戏剧），说明讲的是学校里的一件事。","学校","校园戏剧"],
     ["B|school","写给学生看的",2,"all students","第一句说招募 all students（全体同学）参加试镜。可见这是写给学校里的学生看的。","学校","全体同学"],
@@ -104,8 +104,8 @@
   ask: "问的是：Sally 听了 Maddie 的话以后心里是什么感受。要看第 4 段，也就是 Maddie 说完话以后的内容。",
   m: [
     ["题目|after hearing Maddie's words","就是这个时候",19,"replied","replied 是“回了（一句）”。Sally 听完 Maddie 的话，回了一句“谢谢”。所以这一句写的就是她听完以后的心情。","听了 Maddie 的话后","回了"],
-    ["C|Warm","说的是这种心情",19,"it turned sunny in my heart","sunny 本来是说天气晴朗、有太阳。心里变得阳光明媚，就是心里暖暖的。","温暖","我的心里一下子变得阳光明媚"],
-    ["19|it turned sunny in my heart","和前面相反",14,"Clouds","第 3 段说，Maddie 说话以前，Clouds（乌云）填满了 Sally 的心，那时她很紧张。现在心里出了太阳，说明心情变好了。","我的心里一下子变得阳光明媚","乌云"] ],
+    ["C|Warm","说的是这种心情",19,"it turned sunny in my heart","sunny 本来是说天气晴朗、有太阳。心里变得阳光明媚，就是心里暖暖的。","温暖","我的心里变得阳光明媚"],
+    ["19|it turned sunny in my heart","和前面相反",14,"Clouds","第 3 段说，Maddie 说话以前，Clouds（乌云）填满了 Sally 的心，那时她很紧张。现在心里出了太阳，说明心情变好了。","我的心里变得阳光明媚","乌云"] ],
   l: "心里从乌云变成了阳光，说明 Sally 感到温暖，所以选 C。",
   w: {
     A: "难过的心情像乌云。原文说的是 turned sunny（变得阳光明媚），正好相反。",
@@ -152,10 +152,10 @@
   w: {
     A: "原文的主题说的是 Wetlands（湿地），不是 Oceans and Lakes（海洋和湖泊）。",
     B: "和原文 theme（主题）后面的话一字不差。",
-    C: "原文的主题是保护湿地，没有 Wildlife（野生动物）这个词。",
+    C: "原文的主题是保护湿地，没有 Wildlife（野生动植物）这个词。",
     D: "原文的主题是保护湿地，没有说减少 Carbon Pollution（碳污染）。" },
   k: "细节理解：找主题",
-  e: "容易错选 C，因为它也有“保护”和“湿地”，但它多了 Wildlife（野生动物），和原文不一样。" },
+  e: "容易错选 C，因为它也有“保护”和“湿地”，但它多了 Wildlife（野生动植物），和原文不一样。" },
 "32": {
   ask: "问的是：地球的三大生态系统是哪三个。先在第 3 段找到 three（三）和 ecosystems（生态系统）所在的那一句。",
   m: [
@@ -166,7 +166,7 @@
     A: "和原文说的湿地、海洋、森林这三样一样。",
     B: "原文没有说到 deserts（沙漠）。这一项还少了 oceans（海洋）。",
     C: "原文说 rivers, pools and lakes（河流、池塘和湖泊）是湿地里的几种，不是另外的生态系统。这一项还少了海洋和森林。",
-    D: "原文没有说到 farms（农田）。这一项还少了 forests（森林）。" },
+    D: "原文没有说到 farms（农场）。这一项还少了 forests（森林）。" },
   k: "细节理解：找三大生态系统",
   e: "容易错选 C，因为第 3 段也写了河流和湖泊，但它们都属于湿地。" },
 "33": {
@@ -378,7 +378,7 @@
   z: "看起来真不错",
   m: [
     ["____","下一句的回答",4,"Thanks","下一句李梅说 Thanks（谢谢）。Linda 夸了她的画，她才会说谢谢。","","谢谢"],
-    ["C|It","指的是",2,"a Chinese ink painting of peonies","It（它）指的是上一句说的 a Chinese ink painting of peonies（一幅中国牡丹水墨画）。","它","一幅中国牡丹水墨画"],
+    ["C|It","指的是",2,"a Chinese ink painting of peonies","It（它）指的是上一句说的 a Chinese ink painting of peonies（一幅画着牡丹的中国水墨画）。","它","一幅画着牡丹的中国水墨画"],
     ["C|nice","都是在夸这幅画",1,"beautiful","Linda 第一句就说这幅画很漂亮（beautiful）。现在她又说画很不错（nice），前后态度一样。","真不错","漂亮"] ],
   l: "李梅说了“谢谢”，说明 Linda 在夸这幅画，所以选 C：它看起来真不错。",
   w: {
@@ -408,7 +408,7 @@
   z: "这幅画是谁创作的",
   m: [
     ["A|Who","回答的是一个人",8,"An old local artist","下一句李梅说 An old local artist（一位当地的老画家）。回答的是一个人，所以问句要用 Who（谁）来问。","谁","一位当地的老画家"],
-    ["A|this painting","指的是",2,"a Chinese ink painting of peonies","this painting（这幅画），指的是李梅一开始说的那幅中国牡丹水墨画。画是画家创作的，意思连得上。","这幅画","一幅中国牡丹水墨画"] ],
+    ["A|this painting","指的是",2,"a Chinese ink painting of peonies","this painting（这幅画），指的是李梅一开始说的那幅画着牡丹的中国水墨画。画是画家创作的，意思连得上。","这幅画","一幅画着牡丹的中国水墨画"] ],
   l: "李梅回答“一位当地的老画家”，说的是人，所以选 A：这幅画是谁创作的。",
   w: {
     A: "Who（谁）问的是人，李梅回答的是一位老画家，正好对得上。",
@@ -482,7 +482,7 @@
   l: "没有人愿意牵她的手，说明她很孤独，所以选 lonely（孤独的）。",
   r: "lonely 是形容词，和 scared、sad 并列，放在 felt（感到）后面作表语。它以 ly 结尾，但不是副词。",
   w: {
-    A: ["adj.","be angry with sb. 生某人的气","Mum was angry with me because I told a lie.","妈妈很{生气}，因为我撒了谎。","原文没有写她对谁发火。后面写的是没有人愿意牵她的手，说的是孤独。"],
+    A: ["adj.","be angry with sb. 生某人的气","Mum was angry with me because I told a lie.","妈妈对我很{生气}，因为我撒了谎。","原文没有写她对谁发火。后面写的是没有人愿意牵她的手，说的是孤独。"],
     B: ["adj.","feel lonely 感到孤独","The new student felt lonely without any friends at school.","新同学在学校没有朋友，觉得很{孤独}。","和后面的“没有人愿意牵她的手”对得上。"],
     C: ["adj.","be excited about… 对……感到兴奋","All the children were excited about the school trip.","孩子们都为学校组织的旅行感到{兴奋}。","兴奋是好的感受，和前面的害怕、难过放不到一起。"],
     D: ["adj.","be brave enough to do sth. 有勇气做某事","The brave boy stood up and helped the old man.","那个{勇敢的}男孩站起来，帮助了老人。","前面说她感到害怕，勇敢和害怕正好相反。"] },
@@ -601,7 +601,7 @@
     A: ["adv.","Luckily, … 幸运的是，……","Luckily, someone found my lost bag on the bus.","{幸运的是}，有人在公交车上找到了我丢的包。","她去世了，这不是幸运的事，意思相反。"],
     B: ["adv.","Suddenly, … 突然，……","Suddenly, the lights went out and everyone stopped talking.","{突然}灯灭了，大家都不说话了。","她的健康问题伴随一生（life-long），又过了几年才去世，不是突然的事。"],
     C: ["adv.","Sadly, … 令人难过的是，……","Sadly, my old neighbor passed away last winter.","{令人难过的是}，我的老邻居去年冬天去世了。","后面说她去世了，用“令人难过的是”正合适。"],
-    D: ["adv.","live happily 幸福地生活；放在句首可表示“幸运的是”","Happily, the lost boy got home before dark that day.","{幸运的是}，走失的男孩那天天黑前到家了。","她去世了，这不是高兴、幸运的事，意思相反。"] },
+    D: ["adv.","live happily 幸福地生活；放在句首可表示“令人高兴的是”","Happily, the lost boy got home before dark that day.","{令人高兴的是}，走失的男孩那天天黑前到家了。","她去世了，这不是让人高兴的事，意思相反。"] },
   k: "副词辨析：看后面是好事还是坏事",
   e: "容易错选 B，因为“突然去世”听着很顺，但 life-long（伴随一生的）说明她病了很久。" },
 "62": {
@@ -696,8 +696,8 @@
   z: "因#2",
   m: [
     ["____","固定搭配",4,"well-known","be well-known for 是固定的说法：因为……而闻名。这里的 became（变得）和 be 的用法一样。","","闻名"],
-    ["____","闻名的原因",4,"wonderful products","后面的 his wonderful products（他精美的作品），是他闻名的原因。说原因，就用 for。","","精美的作品"] ],
-  l: "因为作品精美而闻名，后面写的是原因，所以填 for（因为）。",
+    ["____","闻名的原因",4,"wonderful products","后面的 his wonderful products（他出色的作品），是他闻名的原因。说原因，就用 for。","","出色的作品"] ],
+  l: "因为作品出色而闻名，后面写的是原因，所以填 for（因为）。",
   r: "for 是介词，放在 well-known 后面，引出闻名的原因。如果后面写的是身份，比如“大师”，才用 as。",
   k: "固定搭配：well-known for",
   e: "容易填 as，但 well-known as 是“作为……而闻名”，后面要接身份，这里接的是作品。" },
@@ -705,7 +705,7 @@
   ask: "括号里给的是动词 invite（邀请）。要做的事：看主语是邀请别人，还是被别人邀请，再看说的是什么时候。",
   z: "受邀",
   m: [
-    ["____","他是被请去的",5,"to Shanghai's Lang's Gallery","主语 he（他）指上一段说的顾景舟。空格后面没有写他邀请了谁，直接说去上海的郎氏画廊。所以是别人请他去，他是“被邀请”的。","","到上海的郎氏画廊"],
+    ["____","他是被请去的",5,"to Shanghai's Lang's Gallery","主语 he（他）指上一段说的顾景舟。空格后面没有写他邀请了谁，直接说去上海的郎氏艺苑。所以是别人请他去，他是“被邀请”的。","","到上海的郎氏艺苑"],
     ["____","说明时间",5,"At the age of 20","At the age of 20 是“20 岁时”。顾景舟 1915 年出生，20 岁是很久以前的事，所以用过去的时态。","","20 岁时"] ],
   l: "他 20 岁时被邀请，是过去的事，又是“被”邀请，所以填 was invited（受邀）。",
   r: "was invited 是谓语，主语是 he。“被……”要用“be 动词 + 过去分词”。过去的事、主语是单数，用 was；invite 以 e 结尾，加 d 变成 invited。",
@@ -757,14 +757,14 @@
   ask: "括号里给的是名词 success（成功）。要做的事：看空格前面的 become，决定 success 要变成什么词。",
   z: "成功",
   m: [
-    ["____","前面的词在提示",13,"become","become 是“变得”，译文里写成了“取得”。变得怎么样，要用形容词来说，所以这里要填形容词“成功的”。","","取得"],
+    ["____","前面的词在提示",13,"become","become 是“变得”。变得怎么样，要用形容词来说，所以这里要填形容词“成功的”。","","变得"],
     ["____","说的是他们",13,"people","make people become … 是“让人们变得……”。这一空说明的是 people（人们）变成了什么样：成功的。","","人们"] ],
   l: "become 后面用形容词，success 加 ful 变成形容词，所以填 successful（成功的）。",
   r: "successful 是形容词，放在 become 后面作表语。名词 success 后面直接加 ful，就变成形容词 successful。",
   k: "名词变形容词：become 后面",
   e: "容易照抄 success，或者写成 succeed（动词“成功”），但 become 后面这里要用形容词。" },
 zw: {
-  "sec-1-g0|2|call for": "招募",
+  "sec-1-g0|2|call": "招募",
   "sec-1-g0|6|slow": "慢吞吞",
   "sec-1-g0|8|serious": "一本正经",
   "sec-1-g0|8|goose": "鹅",
@@ -775,7 +775,7 @@ zw: {
   "sec-1-g1|4|feel sb doing sth": "感觉到人们在偷偷地看",
   "sec-1-g1|8|keep sth + adj.": "留着长发",
   "sec-1-g1|8|cover": "遮住",
-  "sec-1-g1|9|cloudy": "阴云密布",
+  "sec-1-g1|9|cloudy": "阴天的",
   "sec-1-g1|11|right": "就",
   "sec-1-g1|12|instead of": "没有",
   "sec-1-g1|14|through": "从",
@@ -814,7 +814,7 @@ zw: {
   "sec-1-g3|11|certain": "",
   "sec-1-g3|18|opposite": "相反",
   "sec-1-g3|20|wake up": "醒醒",
-  "sec-2|1|from time to time": "时常",
+  "sec-2|1|from time to time": "有时",
   "sec-2|2|cause": "带来",
   "sec-2|8|focus on": "把注意力集中在",
   "sec-2|10|write down": "写进",
@@ -843,10 +843,11 @@ zw: {
   "sec-4|21|bring ... into ...": "带去了",
   "sec-5|1|province": "省",
   "sec-5|2|start doing sth": "开始",
-  "sec-5|4|be well-known for": "因精美的作品而闻名",
+  "sec-5|4|be well-known for": "因出色的作品而闻名",
   "sec-5|5|invite": "受邀",
+  "sec-5|5|gallery": "艺苑",
   "sec-5|5|pot": "壶",
-  "sec-5|6|excellent": "精美",
+  "sec-5|6|excellent": "优秀",
   "sec-5|6|fantastic": "出色",
   "sec-5|7|pottery": "陶业",
   "sec-5|8|maker": "艺人",

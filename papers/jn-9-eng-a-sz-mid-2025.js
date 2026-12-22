@@ -1472,7 +1472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In July, 2024, Virginia became one of a growing number of US states to stop mobile phone use in public schools.",
-          "zh": "2024 年 7 月，弗吉尼亚州也成为越来越多在公立学校禁止使用手机的美国州之一。",
+          "zh": "2024 年 7 月，弗吉尼亚州成为越来越多在公立学校禁止使用手机的美国州之一。",
           "words": [
             {
               "w": "a growing number of",
@@ -1659,7 +1659,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Each student gets about 60 messages on average during school hours in one day and spends 43 minutes on their phone—about the same length as a full class period.",
-          "zh": "每个学生一天在上课时间里平均收到约 60 条消息，并在手机上花费 43 分钟——大约相当于一整节课的时长。",
+          "zh": "每个学生一天在校时间里平均收到约 60 条消息，并在手机上花费 43 分钟——大约相当于一整节课的时长。",
           "words": [
             {
               "w": "on average",
@@ -2780,7 +2780,7 @@ window.JINAN_PAPERS.push({
               "microscope n. 显微镜"
             ]
           },
-          "stemZh": "如果 Li Hua 是个历史迷，并且喜欢动手实践的活动，他可以去哪个博物馆？",
+          "stemZh": "如果李华是个历史迷，并且喜欢动手实践的活动，他可以去哪个博物馆？",
           "optionsZh": {
             "A": "西安博物院",
             "B": "上海博物馆",
@@ -3029,7 +3029,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Instead, it is a funny and often true observation (观察) about human experience.",
-          "zh": "相反，它是对人类经验的一种有趣而且常常很准确的观察。",
+          "zh": "相反，它是对人类经历的一种有趣而且常常正确的观察。",
           "words": [
             {
               "w": "instead",
@@ -3051,7 +3051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It was named after Captain Edward Murphy, an engineer who, in 1949, was upset when a worker put in a sensor (传感器) incorrectly.",
-          "zh": "它是以爱德华·墨菲上尉的名字命名的。他是一名工程师，1949 年，一名工人把传感器装错了，他为此非常恼火。",
+          "zh": "它是以爱德华·墨菲上尉的名字命名的。他是一名工程师，1949 年，一名工人把传感器装错了，他为此感到心烦。",
           "words": [
             {
               "w": "be named after",
@@ -3202,7 +3202,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A study even looked at this.",
-          "zh": "甚至有一项研究专门考察过这一点。",
+          "zh": "甚至有一项研究考察过这一点。",
           "words": [
             {
               "w": "look at",
@@ -3214,7 +3214,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Researchers dropped toast thousands of times.",
-          "zh": "研究人员把吐司扔了成千上万次。",
+          "zh": "研究人员让吐司掉落了成千上万次。",
           "words": [
             {
               "w": "researcher",
@@ -3364,7 +3364,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It pushes us to be careful, double-check our work, and always have a Plan B.",
-          "zh": "它促使我们细心谨慎、反复检查自己的工作，并且总是准备好备用方案。",
+          "zh": "它促使我们细心谨慎、再次检查自己的工作，并且总是准备好备用方案。",
           "words": [
             {
               "w": "push sb. to do",
@@ -3374,7 +3374,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "double-check",
               "pos": "v.",
-              "zh": "反复检查；复查"
+              "zh": "再次检查；复查"
             },
             {
               "w": "Plan B",
@@ -3393,7 +3393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "For example, because a power-off can happen, we might save our computer work often.",
-          "zh": "例如，因为可能会突然断电，我们也许会经常保存电脑里的工作内容。",
+          "zh": "例如，因为可能会断电，我们也许会经常保存电脑里的工作内容。",
           "words": [
             {
               "w": "power-off",
@@ -3668,7 +3668,7 @@ window.JINAN_PAPERS.push({
               "seldom adv. 很少"
             ]
           },
-          "stemZh": "扔吐司的研究发现了什么？",
+          "stemZh": "那项让吐司掉落的研究发现了什么？",
           "optionsZh": {
             "A": "吐司总是黄油面朝上着地。",
             "B": "吐司黄油面朝下着地的概率是 50%。",
@@ -4043,7 +4043,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But if you walk the same path again and again—by practising a math problem, reviewing vocabulary, or playing a song on the piano, the path will be clear, wide, and lasting.",
-          "zh": "但如果你一次又一次地走同一条小路——比如反复练习一道数学题、复习词汇，或者在钢琴上弹奏一首曲子——这条路就会变得清晰、宽阔而且持久。",
+          "zh": "但如果你一次又一次地走同一条小路——通过练习一道数学题、复习词汇，或者在钢琴上弹奏一首曲子——这条路就会变得清晰、宽阔而且持久。",
           "words": [
             {
               "w": "again and again",
@@ -4136,7 +4136,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[43|There's a special term scientists use to describe brain change.]]",
-          "zh": "科学家们用一个专门的术语来描述大脑的这种变化。",
+          "zh": "科学家们用一个专门的术语来描述大脑的变化。",
           "words": [
             {
               "w": "term",
@@ -4451,7 +4451,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So learning isn't just about trying hard—it's about knowing how your brain works and using that to make new knowledge stick.",
-          "zh": "所以，学习不仅仅在于努力——还在于了解你的大脑是如何运作的，并利用这一点让新知识牢牢记住。",
+          "zh": "所以，学习不仅仅在于努力——还在于了解你的大脑是如何运作的，并利用这一点把新知识牢牢记住。",
           "words": [
             {
               "w": "try hard",
@@ -4746,7 +4746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Bill: Right. The lantern riddles, the lion dances, traditional food and handcrafts ... all attracted me.",
-          "zh": "Bill：没错。猜灯谜、舞狮、传统美食和手工艺品……都吸引了我。",
+          "zh": "Bill：没错。灯谜、舞狮、传统食物和手工艺品……都吸引了我。",
           "words": [
             {
               "w": "lantern riddle",
@@ -4778,7 +4778,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Paul: By the way! The folk opera performance in your vlog really caught my eye. [[49|Was there a story behind it?]]",
-          "zh": "Paul：对了！你视频里的那场民间戏曲表演真的吸引了我的目光。它背后有故事吗？",
+          "zh": "Paul：对了！你视频博客里的那场民间戏曲表演真的吸引了我的目光。它背后有故事吗？",
           "words": [
             {
               "w": "by the way",
@@ -4911,7 +4911,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "Bill: I bet you will love it.",
-          "zh": "Bill：我敢肯定你会喜欢的。",
+          "zh": "Bill：我敢肯定你会非常喜欢它的。",
           "words": [
             {
               "w": "bet",
@@ -4959,7 +4959,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 46 空：Bill：______ 春节庙会是最难忘的。",
           "optionsZh": {
             "A": "那里的人很友好。",
-            "B": "它棒极了，令人惊叹。",
+            "B": "太棒了，令人惊叹。",
             "C": "天气又冷风又大。",
             "D": "去那里很方便。"
           }
@@ -5041,10 +5041,10 @@ window.JINAN_PAPERS.push({
               "handcraft n. 手工艺品"
             ]
           },
-          "stemZh": "第 48 空：Paul：我明白了。______ / Bill：没错。猜灯谜……都吸引了我。",
+          "stemZh": "第 48 空：Paul：我明白了。______ / Bill：没错。灯谜……都吸引了我。",
           "optionsZh": {
             "A": "但我不喜欢拥挤的地方。",
-            "B": "我以前从没听说过它。",
+            "B": "我以前从没听过它。",
             "C": "你确实很喜爱中国文化。",
             "D": "票很难买。"
           }
@@ -5274,7 +5274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"I'll never get this,\" he sighed (叹气) after practising the same Mozart phrase over and over again.",
-          "zh": "把莫扎特的同一个乐句练了一遍又一遍之后，他叹气道：“我永远也弹不好这个了。”",
+          "zh": "把莫扎特的同一个乐句练了一遍又一遍之后，他叹气道：“我永远也学不会这个了。”",
           "words": [
             {
               "w": "get",
@@ -5599,7 +5599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Noah [[59|looked through]] the notebook and then his own practice notebook.",
-          "zh": "Noah 翻看了那本笔记本，然后又翻看了自己的练习本。",
+          "zh": "Noah 翻看了那本笔记本，然后又翻看了自己的练习笔记本。",
           "words": [
             {
               "w": "look through",
@@ -5722,7 +5722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "You just had to give it time to find [[64|its]] way out.\"",
-          "zh": "你只是需要给它一些时间，让它自己找到出路。”",
+          "zh": "你只是需要给它一些时间，让它找到自己的出路。”",
           "words": [
             {
               "w": "find one's way out",
@@ -5823,7 +5823,7 @@ window.JINAN_PAPERS.push({
               "key n. 琴键"
             ]
           },
-          "stemZh": "第 51 空：他的手指______足球时那么得心应手，一到钢琴琴键上却全都不听使唤了。",
+          "stemZh": "第 51 空：他的手指______足球，那么得心应手，一到钢琴琴键上却全都不听使唤了。",
           "optionsZh": {
             "A": "在……里面",
             "B": "在……上",
@@ -6117,7 +6117,7 @@ window.JINAN_PAPERS.push({
               "before adv. 以前；之前"
             ]
           },
-          "stemZh": "第 58 空：“美并不在那颗星本身——而在于所有这些______出现的糟糕的笔记页。”",
+          "stemZh": "第 58 空：“美并不在那颗星本身——而在于它______所有这些糟糕的一页页笔记。”",
           "optionsZh": {
             "A": "在……之后；后来",
             "B": "下一个；接下来",
@@ -6159,7 +6159,7 @@ window.JINAN_PAPERS.push({
               "bring back 带回"
             ]
           },
-          "stemZh": "第 59 空：Noah ______那本笔记本，然后是自己的练习本。",
+          "stemZh": "第 59 空：Noah ______那本笔记本，然后是自己的练习笔记本。",
           "optionsZh": {
             "A": "带回来；归还",
             "B": "放下",
@@ -6590,7 +6590,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Longjing Tea is famous for its green color, beautiful shape and fragrance (芳香).",
-          "zh": "龙井茶以其翠绿的颜色、优美的外形和清香而闻名。",
+          "zh": "龙井茶以颜色绿、外形优美和气味芳香而闻名。",
           "words": [
             {
               "w": "be famous for",
@@ -6665,7 +6665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At the foot of the mountain, he found that some ladies [[68|were picking]] the tea.",
-          "zh": "在山脚下，他看到一些女子正在采茶。",
+          "zh": "在山脚下，他发现一些女子正在采茶。",
           "words": [
             {
               "w": "at the foot of",
@@ -6689,7 +6689,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He was so interested that he decided to pick the tea [[69|himself]].",
-          "zh": "他很感兴趣，于是决定亲自采茶。",
+          "zh": "他非常感兴趣，以至于决定亲自采茶。",
           "words": [
             {
               "w": "so ... that ...",
@@ -6718,7 +6718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "While picking the tea, he received the news of his [[70|mother's]] illness, so he put the leaves in his right sleeve (袖子) carelessly and left Hangzhou to Beijing.",
-          "zh": "正在采茶时，他收到了母亲生病的消息，于是随手把茶叶塞进右边的袖子里，离开杭州赶回北京。",
+          "zh": "正在采茶时，他收到了母亲生病的消息，于是随手把茶叶放进右边的袖子里，离开杭州前往北京。",
           "words": [
             {
               "w": "receive",
@@ -6781,7 +6781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When his mother [[71|smelled]] the fragrance of the leaves [[72|from]] his sleeve, she was quite so surprised at such a pleasant smell that she wanted to have a taste right away.",
-          "zh": "当他的母亲闻到从他袖子里散发出的茶叶清香时，她对如此宜人的香气感到非常惊讶，以至于想立刻尝一尝。",
+          "zh": "当他的母亲闻到从他袖子里散发出的茶叶芳香时，她对如此宜人的香气感到非常惊讶，以至于想立刻尝一尝。",
           "words": [
             {
               "w": "smell",
@@ -7015,7 +7015,8 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古老的",
               "southwest n. 西南"
             ]
-          }
+          },
+          "stemZh": "第 66 空：它______ (name) 于浙江杭州西湖西南面一个名叫龙井的古老村庄。"
         },
         {
           "id": "67",
@@ -7036,7 +7037,8 @@ window.JINAN_PAPERS.push({
               "if / whether conj. 是否",
               "taste v. 品尝"
             ]
-          }
+          },
+          "stemZh": "第 67 空：我想知道你以前______品尝过龙井茶。"
         },
         {
           "id": "68",
@@ -7056,7 +7058,8 @@ window.JINAN_PAPERS.push({
               "pick v. 采摘",
               "lady n. 女士"
             ]
-          }
+          },
+          "stemZh": "第 68 空：在山脚下，他发现一些女子______ (pick) 茶。"
         },
         {
           "id": "69",
@@ -7076,7 +7079,8 @@ window.JINAN_PAPERS.push({
               "decide to do 决定做某事",
               "so ... that ... 如此……以至于……"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他非常感兴趣，以至于决定______ (he) 采茶。"
         },
         {
           "id": "70",
@@ -7096,7 +7100,8 @@ window.JINAN_PAPERS.push({
               "receive v. 收到",
               "sleeve n. 袖子"
             ]
-          }
+          },
+          "stemZh": "第 70 空：正在采茶时，他收到了______ (mother) 生病的消息，……"
         },
         {
           "id": "71",
@@ -7117,7 +7122,8 @@ window.JINAN_PAPERS.push({
               "fragrance n. 芳香",
               "pleasant adj. 宜人的"
             ]
-          }
+          },
+          "stemZh": "第 71 空：当他的母亲______ (smell) 茶叶芳香时……"
         },
         {
           "id": "72",
@@ -7138,7 +7144,8 @@ window.JINAN_PAPERS.push({
               "from prep. 来自",
               "in prep. 在……里面"
             ]
-          }
+          },
+          "stemZh": "第 72 空：当他的母亲闻到______他袖子里散发出的茶叶芳香时，……"
         },
         {
           "id": "73",
@@ -7158,7 +7165,8 @@ window.JINAN_PAPERS.push({
               "refreshed adj. 精神恢复的",
               "to one's surprise 令某人惊讶的是"
             ]
-          }
+          },
+          "stemZh": "第 73 空：令所有人惊讶的是，她喝了一杯龙井茶之后，精神______ (complete) 恢复了。"
         },
         {
           "id": "74",
@@ -7178,7 +7186,8 @@ window.JINAN_PAPERS.push({
               "regard ... as ... 把……看作……",
               "tribute tea 贡茶"
             ]
-          }
+          },
+          "stemZh": "第 74 空：从那时起，人们就把狮峰龙井茶______ (regard) 为贡茶。"
         },
         {
           "id": "75",
@@ -7199,7 +7208,8 @@ window.JINAN_PAPERS.push({
               "popularity n. 受欢迎",
               "producer n. 生产者"
             ]
-          }
+          },
+          "stemZh": "第 75 空：它在世界各地日益增长的人气，给它的生产者们带来了______ (proud)。"
         }
       ],
       "handout": {
@@ -7275,7 +7285,8 @@ window.JINAN_PAPERS.push({
               "teach others 教别人",
               "learning pyramid 学习金字塔"
             ]
-          }
+          },
+          "stemZh": "A：Emma 最喜欢的学习方式是什么？\nB：______。"
         },
         {
           "id": "77",
@@ -7315,7 +7326,8 @@ window.JINAN_PAPERS.push({
               "bookstore n. 书店",
               "public restroom 公共厕所"
             ]
-          }
+          },
+          "stemZh": "A：请问你能告诉我停车场在哪里吗？\nB：当然可以。______。"
         },
         {
           "id": "78",
@@ -7350,7 +7362,8 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝",
               "take place 举行"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：在云南。"
         },
         {
           "id": "79",
@@ -7379,7 +7392,8 @@ window.JINAN_PAPERS.push({
               "talkative adj. 健谈的",
               "quiet adj. 安静的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，他过去不是这样。他过去很文静，而且戴眼镜。"
         },
         {
           "id": "80",
@@ -7406,7 +7420,8 @@ window.JINAN_PAPERS.push({
               "cotton n. 棉花",
               "comfortable adj. 舒服的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，它们是。所以它们给人的感觉这么舒服。"
         }
       ],
       "handout": {
@@ -8023,7 +8038,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I hope my ideas will be valuable.",
-          "zh": "希望我的想法对贵公司有价值。",
+          "zh": "希望我的想法会有价值。",
           "words": [
             {
               "w": "valuable",

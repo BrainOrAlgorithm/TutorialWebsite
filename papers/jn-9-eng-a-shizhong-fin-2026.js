@@ -705,7 +705,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Tired of dry lips in winter?",
-          "zh": "冬天嘴唇干燥，你是不是很烦恼？",
+          "zh": "冬天嘴唇干燥，你是不是很厌烦？",
           "words": [
             {
               "w": "be tired of",
@@ -1147,7 +1147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Join us to make your own natural lip balm—fight winter dryness and take home a sweet, useful gift!",
-          "zh": "加入我们，亲手制作属于你自己的天然润唇膏吧——赶走冬日的干燥，再把一份甜蜜又实用的礼物带回家！",
+          "zh": "加入我们，亲手制作属于你自己的天然润唇膏吧——对抗冬日的干燥，再把一份甜蜜又实用的礼物带回家！",
           "words": [
             {
               "w": "join",
@@ -1282,7 +1282,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 自制润唇膏的作用",
-          "analysis": "**① 读题**：细节理解题。问文章告诉了我们自制润唇膏的什么特点 → 关注全文对润唇膏作用、用途、制作时间的描述。\n**② 定位**：开头：“Tired of dry lips in winter? Come to make your own honey lip balm!”（冬天嘴唇干燥，你是不是很烦恼？快来亲手制作蜂蜜润唇膏吧！）结尾：“Join us to make your own natural lip balm—fight winter dryness ...”（加入我们，亲手制作天然润唇膏吧——赶走冬日的干燥……）\n**③ 推理**：开头提出问题“冬天嘴唇干燥”，结尾说润唇膏能 fight winter dryness（对抗冬日的干燥）→ 自制润唇膏能有效解决冬天嘴唇干燥的问题 = D 项 It works well on the problem of dry winter lips（work well on 对……很有效）。\n**④ 排除**：A 项“只供家人使用”——原文 a great gift to share with family 只是说可以作为礼物和家人分享，just（仅仅）过于绝对。B 项“味道比商店买的好”——文中没有拿它和商店里买的润唇膏比较，无中生有。C 项“在家制作不到 30 分钟”——光最后一步冷却就要 30 分钟（Let them cool for 30 minutes），再加上加热、搅拌、倒入容器，总时间一定超过 30 分钟，与原文不符。\n**结论**：自制润唇膏能有效缓解冬天嘴唇干燥。官方答案：D。",
+          "analysis": "**① 读题**：细节理解题。问文章告诉了我们自制润唇膏的什么特点 → 关注全文对润唇膏作用、用途、制作时间的描述。\n**② 定位**：开头：“Tired of dry lips in winter? Come to make your own honey lip balm!”（冬天嘴唇干燥，你是不是很厌烦？快来亲手制作蜂蜜润唇膏吧！）结尾：“Join us to make your own natural lip balm—fight winter dryness ...”（加入我们，亲手制作天然润唇膏吧——对抗冬日的干燥……）\n**③ 推理**：开头提出问题“冬天嘴唇干燥”，结尾说润唇膏能 fight winter dryness（对抗冬日的干燥）→ 自制润唇膏能有效解决冬天嘴唇干燥的问题 = D 项 It works well on the problem of dry winter lips（work well on 对……很有效）。\n**④ 排除**：A 项“只供家人使用”——原文 a great gift to share with family 只是说可以作为礼物和家人分享，just（仅仅）过于绝对。B 项“味道比商店买的好”——文中没有拿它和商店里买的润唇膏比较，无中生有。C 项“在家制作不到 30 分钟”——光最后一步冷却就要 30 分钟（Let them cool for 30 minutes），再加上加热、搅拌、倒入容器，总时间一定超过 30 分钟，与原文不符。\n**结论**：自制润唇膏能有效缓解冬天嘴唇干燥。官方答案：D。",
           "handout": {
             "core": "开头 dry lips in winter + 结尾 fight winter dryness → works well on dry winter lips。",
             "trap": "C 项忽略了冷却就要 30 分钟；A 项 just 过于绝对。",
@@ -1296,7 +1296,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它只是做给家人用的。",
             "B": "它比商店买的味道更好。",
-            "C": "在家制作它只需要不到 30 分钟。",
+            "C": "在家制作它用时不到 30 分钟。",
             "D": "它能很好地解决冬季嘴唇干燥的问题。"
           }
         },
@@ -1566,7 +1566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Out came a very big gray animal—an elephant.",
-          "zh": "里面走出来一头灰色的庞然大物——一头大象。",
+          "zh": "里面走出来一头非常大的灰色动物——一头大象。",
           "words": [
             {
               "w": "gray",
@@ -1657,7 +1657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The emperor thanked the man for the amazing gift.",
-          "zh": "皇帝感谢这个人送来如此令人惊叹的礼物。",
+          "zh": "皇帝感谢这个人送来这份令人惊叹的礼物。",
           "words": [
             {
               "w": "thank sb for sth",
@@ -1927,7 +1927,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "His smart idea helped everyone solve a difficult problem and taught them that wisdom is a great treasure.",
-          "zh": "他聪明的办法帮助大家解决了一个难题，也让他们懂得了智慧是一笔宝贵的财富。",
+          "zh": "他聪明的办法帮助大家解决了一个难题，也让他们懂得了智慧是一笔巨大的财富。",
           "words": [
             {
               "w": "smart",
@@ -2025,7 +2025,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 迁移应用（替代物）",
-          "analysis": "**① 读题**：推理判断题。问除了石头，船上还可以放什么 → 先弄清石头在这个办法里起什么作用，再找能起同样作用的东西。\n**② 定位**：第 7 段：“Next, take the elephant off and fill the boat with stones until it sinks to the same mark. Finally, weigh the stones. That will be the weight of the elephant!”（接着把大象牵下船，往船上装石头，直到船下沉到同一个记号处。最后称这些石头的重量，那就是大象的重量！）\n**③ 推理**：石头起两个作用：一是能一点点往船上加，直到船沉到记号处；二是能分成小份，一份一份地称出重量再加起来。替代物必须同样“有重量、能一点点添加、能分开称量”→ 沙子或大米（Sand or rice）可以一袋一袋地装上船、再一袋一袋地称，完全符合 → D 项。\n**④ 排除**：A 项 Water——水倒进船舱会四处流动，很难准确控制到记号处，也很难再一份份取出来称量，不如沙子、大米方便可行。B 项 Another elephant——另一头大象同样又大又重、无法直接称，问题依旧没解决。C 项 A bigger box——一个大箱子同样太大太重，没法放到秤上称，也不能一点点增减。\n**结论**：能代替石头的应是可以分批装、分批称的沙子或大米。官方答案：D。",
+          "analysis": "**① 读题**：推理判断题。问还可以用什么代替石头放到船上 → 先弄清石头在这个办法里起什么作用，再找能起同样作用的东西。\n**② 定位**：第 7 段：“Next, take the elephant off and fill the boat with stones until it sinks to the same mark. Finally, weigh the stones. That will be the weight of the elephant!”（接着把大象牵下船，往船上装石头，直到船下沉到同一个记号处。最后称这些石头的重量，那就是大象的重量！）\n**③ 推理**：石头起两个作用：一是能一点点往船上加，直到船沉到记号处；二是能分成小份，一份一份地称出重量再加起来。替代物必须同样“有重量、能一点点添加、能分开称量”→ 沙子或大米（Sand or rice）可以一袋一袋地装上船、再一袋一袋地称，完全符合 → D 项。\n**④ 排除**：A 项 Water——水倒进船舱会四处流动，很难准确控制到记号处，也很难再一份份取出来称量，不如沙子、大米方便可行。B 项 Another elephant——另一头大象同样又大又重、无法直接称，问题依旧没解决。C 项 A bigger box——一个大箱子同样太大太重，没法放到秤上称，也不能一点点增减。\n**结论**：能代替石头的应是可以分批装、分批称的沙子或大米。官方答案：D。",
           "handout": {
             "core": "替代物要和石头一样：能一点点加、能分开称。",
             "trap": "B、C 项本身又大又重，同样没法直接称，问题没有解决。",
@@ -2035,7 +2035,7 @@ window.JINAN_PAPERS.push({
               "instead of 代替"
             ]
           },
-          "stemZh": "除了石头，还可以把什么放到船上？",
+          "stemZh": "还可以用什么代替石头放到船上？",
           "optionsZh": {
             "A": "水。",
             "B": "另一头大象。",
@@ -2151,7 +2151,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨大意 · 谚语概括寓意",
-          "analysis": "**① 读题**：主旨（寓意）题。选最能体现故事道理的谚语 → 抓故事的核心：男孩是怎样解决问题的。\n**② 定位**：末段：“But what was truly most valuable was not the elephant—it was the clever thinking of the young boy. His smart idea helped everyone solve a difficult problem and taught them that wisdom is a great treasure.”（真正最珍贵的不是大象，而是小男孩聪明的思考……智慧是一笔宝贵的财富。）\n**③ 推理**：大臣们想直接称大象，都行不通 → 男孩跳出常规，用“等量替换”的新思路（称石头代替称大象）解决了难题 → 故事赞扬的是打破常规、富有创造性的思考 = A 项 Think outside the box（跳出固有思维，创造性地思考）。\n**④ 排除**：B 项 Many hands make light work（人多好办事）——解决问题靠的是男孩一个人的主意，不是人多。C 项 Practice makes perfect（熟能生巧）——文中没有反复练习的情节。D 项 Actions speak louder than words（行动胜于言辞）——男孩恰恰是靠“说出办法”解决问题的，与主旨不符。\n**结论**：故事赞扬跳出常规的聪明思考。官方答案：A。",
+          "analysis": "**① 读题**：主旨（寓意）题。选最能体现故事道理的谚语 → 抓故事的核心：男孩是怎样解决问题的。\n**② 定位**：末段：“But what was truly most valuable was not the elephant—it was the clever thinking of the young boy. His smart idea helped everyone solve a difficult problem and taught them that wisdom is a great treasure.”（真正最珍贵的不是大象，而是小男孩聪明的思考……智慧是一笔巨大的财富。）\n**③ 推理**：大臣们想直接称大象，都行不通 → 男孩跳出常规，用“等量替换”的新思路（称石头代替称大象）解决了难题 → 故事赞扬的是打破常规、富有创造性的思考 = A 项 Think outside the box（跳出固有思维，创造性地思考）。\n**④ 排除**：B 项 Many hands make light work（人多好办事）——解决问题靠的是男孩一个人的主意，不是人多。C 项 Practice makes perfect（熟能生巧）——文中没有反复练习的情节。D 项 Actions speak louder than words（行动胜于言辞）——男孩恰恰是靠“说出办法”解决问题的，与主旨不符。\n**结论**：故事赞扬跳出常规的聪明思考。官方答案：A。",
           "handout": {
             "core": "跳出常规、换个思路解决问题 → Think outside the box。",
             "trap": "解决难题靠的是男孩一个人的智慧，不是“人多力量大”。",
@@ -2879,7 +2879,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The mirror never tells names, so no one feels shy or singled out.",
-          "zh": "镜子从不显示名字，所以没有人会感到难为情或被区别对待。",
+          "zh": "镜子从不显示名字，所以没有人会感到难为情，或觉得自己被单独挑出来。",
           "words": [
             {
               "w": "shy",
@@ -2889,7 +2889,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "single out",
               "pos": "phr.",
-              "zh": "挑出；（被）区别对待"
+              "zh": "单独挑出"
             }
           ],
           "grammar": [
@@ -3173,7 +3173,7 @@ window.JINAN_PAPERS.push({
           "solar energy 太阳能",
           "mood 心情；情绪",
           "upset 难过的",
-          "single out 挑出；区别对待"
+          "single out 单独挑出"
         ],
         "tips": "“共同点”题要求四个人都符合，只要有一个人对不上就排除；出处题注意 post、click、below 等网络用语。"
       }
@@ -3245,7 +3245,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But have you ever wondered how screen time influences reading speed?",
-          "zh": "但是你有没有想过，屏幕使用时间会怎样影响阅读速度呢？",
+          "zh": "但是你有没有想过，屏幕时间会怎样影响阅读速度呢？",
           "words": [
             {
               "w": "wonder",
@@ -3959,10 +3959,10 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "篇章结构 · 行文方式",
-          "analysis": "**① 读题**：篇章结构题。问作者怎样组织全文 → 看开头怎样引出话题、后面几段写了什么。\n**② 定位**：第 1 段：“But have you ever wondered how screen time influences reading speed? A recent study explored this question.”（你有没有想过，屏幕时间会怎样影响阅读速度？最近的一项研究就探讨了这个问题。）第 2—4 段依次介绍研究方法（分组、测试规则）、研究结果（数据与专家解释）以及研究的补充发现和建议。\n**③ 推理**：开头用问句 have you ever wondered ...? 提出问题 → 接着用一项研究（a recent study）来回答这个问题 → C 项 By asking a question and presenting a study（提出问题，再介绍一项研究）。\n**④ 排除**：A 项“讲故事并解释规律”——全文没有故事。B 项“介绍一种工具并描述用法”——电子设备只是背景，文章没有介绍某种工具的用法。D 项“比较两个事物并展示结果”——研究把学生分成四组，不是比较两个事物，而且这只是研究的一部分，不能概括全文结构。\n**结论**：全文先提出问题，再介绍研究。官方答案：C。",
+          "analysis": "**① 读题**：篇章结构题。问作者怎样组织全文 → 看开头怎样引出话题、后面几段写了什么。\n**② 定位**：第 1 段：“But have you ever wondered how screen time influences reading speed? A recent study explored this question.”（你有没有想过，屏幕时间会怎样影响阅读速度？最近的一项研究就探讨了这个问题。）第 2—4 段依次介绍研究方法（分组、测试规则）、研究结果（数据与专家解释）以及研究的补充发现和建议。\n**③ 推理**：开头用问句 have you ever wondered ...? 提出问题 → 接着用一项研究（a recent study）来回答这个问题 → C 项 By asking a question and presenting a study（提出问题，再介绍一项研究）。\n**④ 排除**：A 项“讲故事并解释规律”——全文没有故事。B 项“介绍一种工具并描述用法”——电子设备只是背景，文章没有介绍某种工具的用法。D 项“比较两个物体并展示结果”——研究把学生分成四组，不是比较两个物体，而且这只是研究的一部分，不能概括全文结构。\n**结论**：全文先提出问题，再介绍研究。官方答案：C。",
           "handout": {
             "core": "have you ever wondered ...? + A recent study ... → 提问 + 介绍研究。",
-            "trap": "D 项“比较两个事物”只抓住局部，且文中是四组。",
+            "trap": "D 项“比较两个物体”只抓住局部，且文中是四组。",
             "vocab": [
               "organize v. 组织",
               "present v. 介绍；呈现",
@@ -3974,7 +3974,7 @@ window.JINAN_PAPERS.push({
             "A": "通过讲述一个故事并解释一条规律。",
             "B": "通过介绍一种工具并描述它的用途。",
             "C": "通过提出一个问题并介绍一项研究。",
-            "D": "通过比较两个事物并展示结果。"
+            "D": "通过比较两个物体并展示结果。"
           }
         },
         {
@@ -4059,7 +4059,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "The show at the Games is meaningful.",
-          "zh": "在运动会上的这次展示很有意义。"
+          "zh": "在世运会上的这次展示很有意义。"
         },
         {
           "key": "B",
@@ -4084,7 +4084,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "People in her hometown are good at playing Buda Ball.",
-          "zh": "她家乡的人都擅长打步打球。"
+          "zh": "她家乡的人擅长打步打球。"
         },
         {
           "key": "G",
@@ -4096,7 +4096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A Chinese stick-and-ball game, also called \"Buda Ball\", was popular 1,300 years ago.",
-          "zh": "有一种中国古代的持杖击球游戏，也叫“步打球”，在 1300 年前十分流行。",
+          "zh": "有一种中国的持杖击球游戏，也叫“步打球”，在 1300 年前很流行。",
           "words": [
             {
               "w": "stick-and-ball game",
@@ -4242,7 +4242,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Buda Ball showed up at the World Games held in Chengdu.",
-          "zh": "步打球亮相了在成都举办的世界运动会。",
+          "zh": "步打球在成都举办的世界运动会上亮相了。",
           "words": [
             {
               "w": "show up",
@@ -4344,7 +4344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "From August 7th to August 17th, the Buda Ball corner never emptied.",
-          "zh": "从 8 月 7 日到 8 月 17 日，步打球展示区一直人来人往，从没空过。",
+          "zh": "从 8 月 7 日到 8 月 17 日，步打球展示区从没空过。",
           "words": [
             {
               "w": "from ... to ...",
@@ -4366,7 +4366,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Visitors from many countries said, \"This is so cool! We've never seen a game like this!\"",
-          "zh": "来自许多国家的游客说：“这太酷了！我们从来没见过这样的运动！”",
+          "zh": "来自许多国家的游客说：“这太酷了！我们从来没见过这样的游戏！”",
           "words": [
             {
               "w": "visitor",
@@ -4378,7 +4378,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "现在完成时·经历",
               "part": "We've never seen a game like this",
-              "note": "We've = We have。现在完成时与 never 连用，表示到目前为止的经历：从来没见过这样的运动。"
+              "note": "We've = We have。现在完成时与 never 连用，表示到目前为止的经历：从来没见过这样的游戏。"
             }
           ]
         },
@@ -4419,7 +4419,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"[[43|The show at the Games is meaningful.]]",
-          "zh": "“在世运会上的这次展示意义非凡。",
+          "zh": "“在世运会上的这次展示很有意义。",
           "words": [
             {
               "w": "show",
@@ -4460,7 +4460,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Wang began to pass the sport on years ago.]]",
-          "zh": "Wang 早在多年前就开始传承这项运动了。",
+          "zh": "Wang 多年前就开始传承这项运动了。",
           "words": [
             {
               "w": "pass on",
@@ -4496,7 +4496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She felt sad and didn't want this traditional game to die out.",
-          "zh": "她感到很难过，不希望这项传统运动就此消失。",
+          "zh": "她感到很难过，不希望这项传统游戏消失。",
           "words": [
             {
               "w": "traditional",
@@ -4671,7 +4671,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段首句（时间线索）",
-          "analysis": "**① 空格位置**：第 2 段段首，是本段的总起句，要引出“步打球亮相世运会”这件事。\n**② 线索**：空后：“Buda Ball showed up at the World Games held in Chengdu.”（步打球亮相了在成都举办的世界运动会。）再往后：“From August 7th to August 17th, the Buda Ball corner never emptied.”（从 8 月 7 日到 17 日，步打球展示区一直人来人往。）——本段按时间展开，空格处适合交代“这一时刻是什么时候”。第 1 段末尾说步打球有了 new hope and a brighter future，本段写的正是它迎来的“重要时刻”。\n**③ 代入验证**：C 项“The big moment arrived on August 6th, 2025.”（重要的时刻在 2025 年 8 月 6 日到来了。）连读：重要时刻到来了——步打球亮相世运会——表演者身穿唐装展示玩法——8 月 7 日到 17 日展示区人气不断。时间从 8 月 6 日接到 8 月 7 日—17 日，顺序自然；big moment 正好指“亮相世运会”。\n**④ 排除**：A 项“The show at the Games is meaningful.”是对表演的评价，放在段首时表演还没出现，the Games 也还没交代，顺序不对（它属于第 43 空 Wang 的话）。D 项讲球杖的材料，与“亮相世运会”无关。\n**结论**：第 41 空用具体日期引出“重要时刻”。官方答案：C。",
+          "analysis": "**① 空格位置**：第 2 段段首，是本段的总起句，要引出“步打球亮相世运会”这件事。\n**② 线索**：空后：“Buda Ball showed up at the World Games held in Chengdu.”（步打球在成都举办的世界运动会上亮相了。）再往后：“From August 7th to August 17th, the Buda Ball corner never emptied.”（从 8 月 7 日到 17 日，步打球展示区从没空过。）——本段按时间展开，空格处适合交代“这一时刻是什么时候”。第 1 段末尾说步打球有了 new hope and a brighter future，本段写的正是它迎来的“重要时刻”。\n**③ 代入验证**：C 项“The big moment arrived on August 6th, 2025.”（重要的时刻在 2025 年 8 月 6 日到来了。）连读：重要时刻到来了——步打球亮相世运会——表演者身穿唐装展示玩法——8 月 7 日到 17 日展示区人气不断。时间从 8 月 6 日接到 8 月 7 日—17 日，顺序自然；big moment 正好指“亮相世运会”。\n**④ 排除**：A 项“The show at the Games is meaningful.”是对表演的评价，放在段首时表演还没出现，the Games 也还没交代，顺序不对（它属于第 43 空 Wang 的话）。D 项讲球杖的材料，与“亮相世运会”无关。\n**结论**：第 41 空用具体日期引出“重要时刻”。官方答案：C。",
           "handout": {
             "core": "段首句交代时间：August 6th → 后文 August 7th to 17th。",
             "trap": "A 项是对表演的评价，表演还没出现时不能先评价。",
@@ -4681,7 +4681,7 @@ window.JINAN_PAPERS.push({
               "the World Games 世界运动会"
             ]
           },
-          "stemZh": "请选择填入第 41 空的最佳句子：______ 步打球亮相了在成都举办的世界运动会。"
+          "stemZh": "请选择填入第 41 空的最佳句子：______ 步打球在成都举办的世界运动会上亮相了。"
         },
         {
           "id": "42",
@@ -4689,7 +4689,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 段中句（代词指代 + 承上启下）",
-          "analysis": "**① 空格位置**：第 2 段段中，承接对表演的描写，引出后面观众的热烈反应。\n**② 线索**：空前：“Performers wore colorful Tang-style costumes and showed how to play Buda Ball.”（表演者们身穿色彩鲜艳的唐装，展示了步打球的玩法。）空后：“From August 7th to August 17th, the Buda Ball corner never emptied. Visitors from many countries said, \"This is so cool! ...\"”（展示区一直人来人往，各国游客都说“太酷了！”）——空格句应接着描写表演，并与观众的反应相连。\n**③ 代入验证**：G 项“Their quick, smooth movements had the crowd cheering.”（他们敏捷、流畅的动作让观众欢呼起来。）Their 指代空前的 Performers；movements（动作）承接 showed how to play；the crowd cheering（观众欢呼）又自然引出后文展示区人来人往、游客称赞。\n**④ 排除**：D 项“The stick for buda is made of wood or bamboo.”（球杖是木制或竹制的）虽然和步打球有关，但插在“表演 → 观众反应”之间不衔接。E 项讲 Wang 的信念，此时 Wang 还没出场，She 无所指代。\n**结论**：Their = Performers，承上启下。官方答案：G。",
+          "analysis": "**① 空格位置**：第 2 段段中，承接对表演的描写，引出后面观众的热烈反应。\n**② 线索**：空前：“Performers wore colorful Tang-style costumes and showed how to play Buda Ball.”（表演者们身穿色彩鲜艳的唐装，展示了步打球的玩法。）空后：“From August 7th to August 17th, the Buda Ball corner never emptied. Visitors from many countries said, \"This is so cool! ...\"”（展示区从没空过，来自许多国家的游客说“太酷了！”）——空格句应接着描写表演，并与观众的反应相连。\n**③ 代入验证**：G 项“Their quick, smooth movements had the crowd cheering.”（他们敏捷、流畅的动作让观众欢呼起来。）Their 指代空前的 Performers；movements（动作）承接 showed how to play；the crowd cheering（观众欢呼）又自然引出后文展示区从没空过、游客称赞。\n**④ 排除**：D 项“The stick for buda is made of wood or bamboo.”（球杖是木制或竹制的）虽然和步打球有关，但插在“表演 → 观众反应”之间不衔接。E 项讲 Wang 的信念，此时 Wang 还没出场，She 无所指代。\n**结论**：Their = Performers，承上启下。官方答案：G。",
           "handout": {
             "core": "Their = Performers；movements 承上，crowd cheering 启下。",
             "trap": "D 项与步打球有关，但和“表演 → 观众反应”这条线不衔接。",
@@ -4708,7 +4708,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 引语中的观点句",
-          "analysis": "**① 空格位置**：第 3 段，是传承人 Wang Zhenfang 所说的话的第一句；引号内后一句是“We hope to share the sport with more people around the world.”\n**② 线索**：空前：“Wang Zhenfang ... watched with pride.”（Wang Zhenfang 自豪地看着这一切。）——她为世运会上的表演感到自豪，所以她的话应该是对这次表演的正面评价；空后“我们希望和全世界更多的人分享这项运动”，说明这次表演让她看到了推广的希望。\n**③ 代入验证**：A 项“The show at the Games is meaningful.”（在世运会上的这次展示意义非凡。）连读：她自豪地看着，说：“在世运会上的这次展示意义非凡。我们希望和全世界更多的人分享这项运动。”with pride ↔ meaningful 情感一致；the show 指第 2 段的表演；around the world 与第 2 段 Visitors from many countries 呼应。\n**④ 排除**：F 项“People in her hometown are good at playing Buda Ball.”（她家乡的人都很擅长步打球）与第 4 段“few people knew Buda Ball”（几乎没人知道步打球）矛盾。E 项“She believes ...”用的是第三人称 She，不能出现在 Wang 自己说的话里。\n**结论**：第 43 空是 Wang 对这次表演的评价。官方答案：A。",
+          "analysis": "**① 空格位置**：第 3 段，是传承人 Wang Zhenfang 所说的话的第一句；引号内后一句是“We hope to share the sport with more people around the world.”\n**② 线索**：空前：“Wang Zhenfang ... watched with pride.”（Wang Zhenfang 自豪地看着这一切。）——她为世运会上的表演感到自豪，所以她的话应该是对这次表演的正面评价；空后“我们希望和全世界更多的人分享这项运动”，说明这次表演让她看到了推广的希望。\n**③ 代入验证**：A 项“The show at the Games is meaningful.”（在世运会上的这次展示很有意义。）连读：她自豪地看着，说：“在世运会上的这次展示很有意义。我们希望和全世界更多的人分享这项运动。”with pride ↔ meaningful 情感一致；the show 指第 2 段的表演；around the world 与第 2 段 Visitors from many countries 呼应。\n**④ 排除**：F 项“People in her hometown are good at playing Buda Ball.”（她家乡的人擅长打步打球）与第 4 段“few people knew Buda Ball”（几乎没人知道步打球）矛盾。E 项“She believes ...”用的是第三人称 She，不能出现在 Wang 自己说的话里。\n**结论**：第 43 空是 Wang 对这次表演的评价。官方答案：A。",
           "handout": {
             "core": "with pride → meaningful；the show 指第 2 段的表演。",
             "trap": "引号内是 Wang 自己说的话，不能用第三人称 She。",
@@ -4726,7 +4726,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "七选五 · 段首句（时间照应 At that time）",
-          "analysis": "**① 空格位置**：第 4 段段首，是本段的总起句；本段回顾 Wang 过去推广步打球的经历。\n**② 线索**：空后：“At that time, few people knew Buda Ball. She felt sad and didn't want this traditional game to die out. So she built a free training base ...”（那时候，几乎没有人知道步打球。她很难过……于是她建了一个免费的训练基地……）——At that time（那时）要求空格句先交代一个过去的时间；后文写的都是她为传承步打球所做的事。\n**③ 代入验证**：B 项“Wang began to pass the sport on years ago.”（Wang 早在多年前就开始传承这项运动了。）years ago 正是 At that time 所指的时间；pass the sport on（传承这项运动）概括了后文建基地、带师生训练、发视频推广等内容。\n**④ 排除**：F 项说她家乡的人都擅长步打球，与空后 few people knew Buda Ball 相矛盾。D 项讲球杖材料，后文接不上 At that time。\n**结论**：years ago ↔ At that time，B 项总起全段。官方答案：B。",
+          "analysis": "**① 空格位置**：第 4 段段首，是本段的总起句；本段回顾 Wang 过去推广步打球的经历。\n**② 线索**：空后：“At that time, few people knew Buda Ball. She felt sad and didn't want this traditional game to die out. So she built a free training base ...”（那时候，几乎没有人知道步打球。她很难过……于是她建了一个免费的训练基地……）——At that time（那时）要求空格句先交代一个过去的时间；后文写的都是她为传承步打球所做的事。\n**③ 代入验证**：B 项“Wang began to pass the sport on years ago.”（Wang 多年前就开始传承这项运动了。）years ago 正是 At that time 所指的时间；pass the sport on（传承这项运动）概括了后文建基地、带师生训练、发视频推广等内容。\n**④ 排除**：F 项说她家乡的人擅长打步打球，与空后 few people knew Buda Ball 相矛盾。D 项讲球杖材料，后文接不上 At that time。\n**结论**：years ago ↔ At that time，B 项总起全段。官方答案：B。",
           "handout": {
             "core": "years ago ↔ At that time。",
             "trap": "F 项与 few people knew Buda Ball 相矛盾。",
@@ -4764,7 +4764,7 @@ window.JINAN_PAPERS.push({
           "时间线索：August 6th（41）→ August 7th to August 17th；years ago（44）↔ At that time。",
           "代词线索：Their（42）= Performers；She（45）= Wang；第三人称 She 不能出现在 Wang 自己说的话里（43）。",
           "情感线索：watched with pride ↔ meaningful（43）；just the beginning ↔ will ... one day（45）。",
-          "多余选项：D 项（球杖的材料）偏离叙事主线；F 项（家乡人都擅长步打球）与 few people knew Buda Ball 矛盾。"
+          "多余选项：D 项（球杖的材料）偏离叙事主线；F 项（家乡的人擅长打步打球）与 few people knew Buda Ball 矛盾。"
         ],
         "vocabulary": [
           "curved 弧形的",
@@ -4796,7 +4796,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mike: Hi Li Wei! I just saw your lamp at the \"Old Things New Use\" show. [[46|It looks really amazing!]]",
-          "zh": "Mike：嗨，Li Wei！我刚在“旧物新用”展览上看到了你做的台灯。它看起来真棒！",
+          "zh": "Mike：嗨，Li Wei！我刚在“旧物新用”展览上看到了你的台灯。它看起来真棒！",
           "words": [
             {
               "w": "lamp",
@@ -5069,7 +5069,7 @@ window.JINAN_PAPERS.push({
               "show n. 展览"
             ]
           },
-          "stemZh": "补全第 46 处对话：Mike：嗨，Li Wei！我刚在“旧物新用”展览上看到了你做的台灯。______",
+          "stemZh": "补全第 46 处对话：Mike：嗨，Li Wei！我刚在“旧物新用”展览上看到了你的台灯。______",
           "optionsZh": {
             "A": "它持续了一天！",
             "B": "它看起来真棒！",
@@ -5362,7 +5362,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At lunch, I ate alone in the corner, picking at my food [[53|without]] joy.",
-          "zh": "午饭时，我独自在角落里吃饭，毫无兴致地拨弄着饭菜。",
+          "zh": "午饭时，我独自在角落里吃饭，拨弄着饭菜，没有快乐。",
           "words": [
             {
               "w": "corner",
@@ -5447,7 +5447,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One afternoon, my biology teacher announced a group project: grow one plant, water it regularly (定期的) and [[55|record]] its changes for three months.",
-          "zh": "一天下午，生物老师宣布了一项小组作业：种一株植物，定期给它浇水，并记录它三个月来的变化。",
+          "zh": "一天下午，生物老师宣布了一项小组作业：种一株植物，定期给它浇水，并记录它三个月里的变化。",
           "words": [
             {
               "w": "biology",
@@ -5902,7 +5902,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "I got to know that [[65|hope]] is the secret to growth.",
-          "zh": "我懂得了：希望才是成长的秘诀。",
+          "zh": "我懂得了：希望是成长的秘诀。",
           "words": [
             {
               "w": "get to know",
@@ -6043,7 +6043,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "介词辨析 · without（没有）",
-          "analysis": "**① 语境**：午饭时，作者一个人在角落里吃饭；下一句是“I didn't feel happy at all.”（我一点也不开心。）\n**② 空格要求**：空格是介词，与 joy（快乐）构成介词短语，修饰 picking at my food（没胃口地拨弄着饭菜）；后一句“一点也不开心”提示这里是“毫无兴致”。\n**③ 逐项辨析**：A. without 没有——without joy 毫无乐趣，与 didn't feel happy at all 一致；B. except 除……之外——except joy 说不通；C. against 反对；靠着——against joy 不合逻辑；D. until 直到——表时间，不能与 joy 搭配。只有 A 符合。\n**④ 代入验证**：At lunch, I ate alone in the corner, picking at my food without joy.（午饭时，我独自在角落里吃饭，毫无兴致地拨弄着饭菜。）\n**结论**：without joy 与 didn't feel happy at all 呼应。官方答案：A。",
+          "analysis": "**① 语境**：午饭时，作者一个人在角落里吃饭；下一句是“I didn't feel happy at all.”（我一点也不开心。）\n**② 空格要求**：空格是介词，与 joy（快乐）构成介词短语，修饰 picking at my food（没胃口地拨弄着饭菜）；后一句“一点也不开心”提示这里是“没有快乐”。\n**③ 逐项辨析**：A. without 没有——without joy 没有快乐，与 didn't feel happy at all 一致；B. except 除……之外——except joy 说不通；C. against 反对；靠着——against joy 不合逻辑；D. until 直到——表时间，不能与 joy 搭配。只有 A 符合。\n**④ 代入验证**：At lunch, I ate alone in the corner, picking at my food without joy.（午饭时，我独自在角落里吃饭，拨弄着饭菜，没有快乐。）\n**结论**：without joy 与 didn't feel happy at all 呼应。官方答案：A。",
           "handout": {
             "core": "without joy ↔ didn't feel happy at all。",
             "trap": "except 意为“除……之外”，与 joy 搭配说不通。",
@@ -6053,7 +6053,7 @@ window.JINAN_PAPERS.push({
               "pick at 没胃口地吃"
             ]
           },
-          "stemZh": "第 53 空：午饭时，我独自在角落里吃饭，______乐趣地拨弄着饭菜。",
+          "stemZh": "第 53 空：午饭时，我独自在角落里吃饭，拨弄着饭菜，______快乐。",
           "optionsZh": {
             "A": "没有",
             "B": "除……之外",
@@ -6127,7 +6127,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · record（记录）",
-          "analysis": "**① 语境**：生物老师布置了一项小组作业：种一株植物，定期浇水，并且（ ）它三个月来的变化。\n**② 空格要求**：空格是动词原形，与 grow、water 并列，宾语是 its changes（它的变化）。后文线索：“even stopped writing in my notebook, afraid of \"no change\" lines”——作者要在笔记本上写下变化，说明作业要求是“记录”。\n**③ 逐项辨析**：A. record 记录——record its changes 记录变化，与后文 writing in my notebook 呼应；B. imagine 想象——变化要靠观察，不能靠想象；C. compare 比较——只有一株植物，没有比较对象；D. control 控制——植物的生长变化无法人为控制。只有 A 符合。\n**④ 代入验证**：... grow one plant, water it regularly and record its changes for three months.（……种一株植物，定期给它浇水，并记录它三个月来的变化。）\n**结论**：后文 writing in my notebook → record。官方答案：A。",
+          "analysis": "**① 语境**：生物老师布置了一项小组作业：种一株植物，定期浇水，并且（ ）它三个月里的变化。\n**② 空格要求**：空格是动词原形，与 grow、water 并列，宾语是 its changes（它的变化）。后文线索：“even stopped writing in my notebook, afraid of \"no change\" lines”——作者要在笔记本上写下变化，说明作业要求是“记录”。\n**③ 逐项辨析**：A. record 记录——record its changes 记录变化，与后文 writing in my notebook 呼应；B. imagine 想象——变化要靠观察，不能靠想象；C. compare 比较——只有一株植物，没有比较对象；D. control 控制——植物的生长变化无法人为控制。只有 A 符合。\n**④ 代入验证**：... grow one plant, water it regularly and record its changes for three months.（……种一株植物，定期给它浇水，并记录它三个月里的变化。）\n**结论**：后文 writing in my notebook → record。官方答案：A。",
           "handout": {
             "core": "后文 writing in my notebook → record。",
             "trap": "只有一株植物，谈不上 compare（比较）。",
@@ -6137,7 +6137,7 @@ window.JINAN_PAPERS.push({
               "project n. 课题作业"
             ]
           },
-          "stemZh": "第 55 空：……种一株植物，定期给它浇水，并______它三个月来的变化。",
+          "stemZh": "第 55 空：……种一株植物，定期给它浇水，并______它三个月里的变化。",
           "optionsZh": {
             "A": "记录",
             "B": "想象",
@@ -6547,7 +6547,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · 主旨升华（前后呼应）",
-          "analysis": "**① 语境**：作者从这粒被冷落却从未放弃的种子身上得到启示：（ ）是成长的秘诀。\n**② 空格要求**：空格是名词，作宾语从句的主语，点明全文主旨；前文线索 it reached bravely toward the gray sky as if running after hope（它勇敢地朝着灰蒙蒙的天空伸展，仿佛在追逐希望），以及本段的 never stopped trying（从未停止努力）。\n**③ 逐项辨析**：A. stress 压力——压力不是成长的秘诀，与文章积极的主旨不符；B. risk 风险——文中没有冒险的情节；C. hope 希望——呼应前文 running after hope：种子在灰暗中仍朝着天空和阳光生长；D. training 训练——文中没有训练的内容。只有 C 符合。\n**④ 代入验证**：I got to know that hope is the secret to growth.（我懂得了：希望才是成长的秘诀。）\n**结论**：呼应前文 running after hope → hope。官方答案：C。",
+          "analysis": "**① 语境**：作者从这粒被冷落却从未放弃的种子身上得到启示：（ ）是成长的秘诀。\n**② 空格要求**：空格是名词，作宾语从句的主语，点明全文主旨；前文线索 it reached bravely toward the gray sky as if running after hope（它勇敢地朝着灰蒙蒙的天空伸展，仿佛在追逐希望），以及本段的 never stopped trying（从未停止努力）。\n**③ 逐项辨析**：A. stress 压力——压力不是成长的秘诀，与文章积极的主旨不符；B. risk 风险——文中没有冒险的情节；C. hope 希望——呼应前文 running after hope：种子在灰暗中仍朝着天空和阳光生长；D. training 训练——文中没有训练的内容。只有 C 符合。\n**④ 代入验证**：I got to know that hope is the secret to growth.（我懂得了：希望是成长的秘诀。）\n**结论**：呼应前文 running after hope → hope。官方答案：C。",
           "handout": {
             "core": "前文 running after hope → hope is the secret to growth。",
             "trap": "主旨句要回到前文找呼应词。",
@@ -7021,7 +7021,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "By now, people [[71|have discovered]] that it can take 10 to 15 minutes of good attention to get [[72|into]] it.",
-          "zh": "到目前为止，人们已经发现，需要 10 到 15 分钟的高度专注才能进入这种状态。",
+          "zh": "到目前为止，人们已经发现，可能需要 10 到 15 分钟的高度专注才能进入这种状态。",
           "words": [
             {
               "w": "by now",
@@ -7184,7 +7184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Start by simply practising with an activity you love.",
-          "zh": "可以先从练习一项你喜爱的活动开始。",
+          "zh": "只需先从练习一项你喜爱的活动开始。",
           "words": [
             {
               "w": "start by doing",
@@ -7278,7 +7278,8 @@ window.JINAN_PAPERS.push({
               "be called 被称为",
               "flow n. 心流"
             ]
-          }
+          },
+          "stemZh": "这种快乐而美好的感觉______ (call)“处于心流之中”。"
         },
         {
           "id": "67",
@@ -7298,7 +7299,8 @@ window.JINAN_PAPERS.push({
               "disappear v. 消失",
               "be lost in 沉浸于"
             ]
-          }
+          },
+          "stemZh": "有时你会全身心沉浸在一项活动中，以至于其他一切______ (seem) 都消失了。"
         },
         {
           "id": "68",
@@ -7318,7 +7320,8 @@ window.JINAN_PAPERS.push({
               "challenging adj. 有挑战性的",
               "focus on 专注于"
             ]
-          }
+          },
+          "stemZh": "当你全神贯注于一件有挑战性却______ (enjoy) 的事情时，它就会出现。"
         },
         {
           "id": "69",
@@ -7338,7 +7341,8 @@ window.JINAN_PAPERS.push({
               "avoid v. 避免",
               "worry n. 烦恼"
             ]
-          }
+          },
+          "stemZh": "它还能帮助你更______ (clear) 思考，因为你避开了其他烦恼。"
         },
         {
           "id": "70",
@@ -7357,7 +7361,8 @@ window.JINAN_PAPERS.push({
               "yourself pron. 你自己",
               "prize n. 奖品"
             ]
-          }
+          },
+          "stemZh": "心流让人感觉很好，因为你做事是为了______ (you)，而不是为了奖品，也不是为了让别人高兴。"
         },
         {
           "id": "71",
@@ -7368,7 +7373,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 现在完成时（by now）",
-          "analysis": "**① 句子结构**：主语是 people，空格作谓语，that 引导宾语从句，说明人们发现了什么。\n**② 判断形式**：时间状语 By now（到目前为止）是现在完成时的标志，表示动作对现在造成的结果；主语 people 是复数，助动词用 have。\n**③ 得出答案**：discover → have discovered（现在完成时：have + 过去分词；discover 是规则动词，加 -ed）。\n**④ 代入验证**：By now, people have discovered that it can take 10 to 15 minutes of good attention to get into it.（到目前为止，人们已经发现，需要 10 到 15 分钟的高度专注才能进入这种状态。）\n**结论**：官方答案：have discovered。",
+          "analysis": "**① 句子结构**：主语是 people，空格作谓语，that 引导宾语从句，说明人们发现了什么。\n**② 判断形式**：时间状语 By now（到目前为止）是现在完成时的标志，表示动作对现在造成的结果；主语 people 是复数，助动词用 have。\n**③ 得出答案**：discover → have discovered（现在完成时：have + 过去分词；discover 是规则动词，加 -ed）。\n**④ 代入验证**：By now, people have discovered that it can take 10 to 15 minutes of good attention to get into it.（到目前为止，人们已经发现，可能需要 10 到 15 分钟的高度专注才能进入这种状态。）\n**结论**：官方答案：have discovered。",
           "handout": {
             "core": "By now → 现在完成时；people 是复数 → have discovered。",
             "trap": "不要写成 discovered（一般过去时）或 has discovered。",
@@ -7376,7 +7381,8 @@ window.JINAN_PAPERS.push({
               "by now 到目前为止",
               "discover v. 发现"
             ]
-          }
+          },
+          "stemZh": "到目前为止，人们______ (discover)，可能需要 10 到 15 分钟的高度专注才能……"
         },
         {
           "id": "72",
@@ -7387,7 +7393,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 介词（get into 进入某种状态）",
-          "analysis": "**① 句子结构**：it can take ... to do ... 意为“做某事需要花费……”；空格在 get 与 it 之间，it 指代 flow（心流）。\n**② 判断形式**：括号内没有提示词，根据搭配要填介词；get into 表示“进入（某种状态）”。本句意思是“需要 10 到 15 分钟的专注才能进入心流状态”，与第 1 段的 being \"in the flow\"（处于心流之中）呼应——先 get into，才能 be in。\n**③ 得出答案**：get into it 进入心流状态 → into。\n**④ 代入验证**：... it can take 10 to 15 minutes of good attention to get into it.（……需要 10 到 15 分钟的高度专注才能进入这种状态。）\n**结论**：官方答案：into。",
+          "analysis": "**① 句子结构**：it can take ... to do ... 意为“做某事可能需要花费……”；空格在 get 与 it 之间，it 指代 flow（心流）。\n**② 判断形式**：括号内没有提示词，根据搭配要填介词；get into 表示“进入（某种状态）”。本句意思是“可能需要 10 到 15 分钟的专注才能进入心流状态”，与第 1 段的 being \"in the flow\"（处于心流之中）呼应——先 get into，才能 be in。\n**③ 得出答案**：get into it 进入心流状态 → into。\n**④ 代入验证**：... it can take 10 to 15 minutes of good attention to get into it.（……可能需要 10 到 15 分钟的高度专注才能进入这种状态。）\n**结论**：官方答案：into。",
           "handout": {
             "core": "get into 进入（某种状态）。",
             "trap": "表示“进入某种状态”用 into，不用 in 或 to。",
@@ -7395,7 +7401,8 @@ window.JINAN_PAPERS.push({
               "get into 进入",
               "attention n. 注意力"
             ]
-          }
+          },
+          "stemZh": "……可能需要 10 到 15 分钟的高度专注才能______这种状态。"
         },
         {
           "id": "73",
@@ -7415,7 +7422,8 @@ window.JINAN_PAPERS.push({
               "if conj. 如果",
               "have to 不得不"
             ]
-          }
+          },
+          "stemZh": "______你做一件事是因为你想做，而不是因为你不得不做，那会更有帮助。"
         },
         {
           "id": "74",
@@ -7435,7 +7443,8 @@ window.JINAN_PAPERS.push({
               "bring ... to ... 把……带到……",
               "practice n. 练习"
             ]
-          }
+          },
+          "stemZh": "经过练习，你就能学会把这种美好的感觉______ (bring) 到其他事情中……"
         },
         {
           "id": "75",
@@ -7454,7 +7463,8 @@ window.JINAN_PAPERS.push({
               "activity n. 活动",
               "homework n. 家庭作业"
             ]
-          }
+          },
+          "stemZh": "……让像家庭作业这样的______ (activity) 也变得更有趣。"
         }
       ],
       "handout": {
@@ -7522,7 +7532,8 @@ window.JINAN_PAPERS.push({
               "do a good job 做得好",
               "win first prize 获得一等奖"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：她表现得很好，获得了一等奖。"
         },
         {
           "id": "77",
@@ -7559,7 +7570,8 @@ window.JINAN_PAPERS.push({
               "paper-cutting n. 剪纸",
               "tool n. 工具"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它们一定是陈女士的。我刚才看见她在剪纸。"
         },
         {
           "id": "78",
@@ -7605,7 +7617,8 @@ window.JINAN_PAPERS.push({
               "be in class 在上课",
               "study v. 学习"
             ]
-          }
+          },
+          "stemZh": "A：Jason 没有接我的电话。他在哪儿？\nB：他在上课。______。"
         },
         {
           "id": "79",
@@ -7643,7 +7656,8 @@ window.JINAN_PAPERS.push({
               "dance to 随着……跳舞",
               "headphones n. 耳机"
             ]
-          }
+          },
+          "stemZh": "A：你更喜欢哪种音乐？\nB：______。"
         },
         {
           "id": "80",
@@ -7683,7 +7697,8 @@ window.JINAN_PAPERS.push({
               "hold v. 装；容纳",
               "gift n. 礼物"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它是用来装送给我朋友们的礼物的。"
         }
       ],
       "handout": {
