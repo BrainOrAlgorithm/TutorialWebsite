@@ -1,0 +1,150 @@
+{
+ "id": "R-057",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "P.E.",
+   "pos": "n.",
+   "key": "p-e~caebd444",
+   "text": "P.E.",
+   "ps": "pˌi ˈi",
+   "file": "audio/w/p-e~caebd444.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and so on",
+   "pos": "",
+   "key": "and-so-on",
+   "text": "and so on.",
+   "ps": "ænd sˌO ˈɔn .",
+   "file": "audio/w/and-so-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as",
+   "pos": "prep.",
+   "key": "as",
+   "text": "as.",
+   "ps": "ˈæz .",
+   "file": "audio/w/as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "medal",
+   "pos": "",
+   "key": "medal",
+   "text": "medal.",
+   "ps": "mˈɛdᵊl .",
+   "file": "audio/w/medal.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Say no to drawing Drawing looks nice.",
+   "key": "4b5cb80d",
+   "text": "Say no to drawing Drawing looks nice.",
+   "file": "audio/s/R-057/4b5cb80d.opus",
+   "ps": "sˈA nˈO tə dɹˈɔɪŋ dɹˈɔɪŋ lˈʊks nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Flow often happens when you do something you enjoy and are quite skilled at, like solving a puzzle or drawing.",
+   "key": "abc0dad1",
+   "text": "Flow often happens when you do something you enjoy and are quite skilled at, like solving a puzzle or drawing.",
+   "file": "audio/s/R-057/abc0dad1.opus",
+   "ps": "flˈO ˈɔfᵊn hˈæpənz wˌɛn ju dˈu sˈʌmθˌɪŋ ju ɪnʤˈY ænd ɑɹ kwˈIt skˈɪld æt , lˈIk sˈɑlvɪŋ ɐ pˈʌzᵊl ɔɹ dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Young dandelion leaves are also edible.",
+   "key": "50d11749",
+   "text": "Young dandelion leaves are also edible.",
+   "file": "audio/s/R-057/50d11749.opus",
+   "ps": "jˈʌŋ dˈændəlˌIən lˈivz ɑɹ ˈɔlsO ˈɛdəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a photo of us on my desk.",
+   "key": "c8ebc873",
+   "text": "There is a photo of us on my desk.",
+   "file": "audio/s/R-057/c8ebc873.opus",
+   "ps": "ðˌɛɹ ɪz ɐ fˈOTˌO ʌv ˌʌs ˌɔn mI dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With beauty-filter apps everywhere, highly edited (修过的) photos fill our social media feeds.",
+   "key": "43097e55",
+   "text": "With beauty-filter apps everywhere, highly edited photos fill our social media feeds.",
+   "file": "audio/s/R-057/43097e55.opus",
+   "ps": "wˌɪð bjˌuTifˈɪltəɹ ˈæps ˈɛvɹiwˌɛɹ , hˈIli ˈɛdəTᵻd fˈOTˌOz fˈɪl ˌWəɹ sˈOʃᵊl mˈidiə fˈidz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We each wrote down three friends we wanted to team up with, and I was certain that I'd get my dream group.",
+   "key": "310c5b7c",
+   "text": "We each wrote down three friends we wanted to team up with, and I was certain that I'd get my dream group.",
+   "file": "audio/s/R-057/310c5b7c.opus",
+   "ps": "wˌi ˈiʧ ɹˈOt dˌWn θɹˈi fɹˈɛndz wi wˈɑntᵻd tə tˈim ˌʌp wɪð , ænd ˌI wʌz sˈɜɹtᵊn ðæt ˌId ɡɛt mI dɹˈim ɡɹˈup ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, while carving an ancient warrior (战士), he studied a photo closely and realized that it looked a lot like Ultraman (奥特曼).",
+   "key": "9996b9e1",
+   "text": "For example, while carving an ancient warrior, he studied a photo closely and realized that it looked a lot like Ultraman.",
+   "file": "audio/s/R-057/9996b9e1.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , wˌIl kˈɑɹvɪŋ ɐn ˈAnʧənt wˈɔɹiəɹ , hi stˈʌdid ɐ fˈOTˌO klˈOsli ænd ɹˈiəlˌIzd ðæt ɪt lˈʊkt ɐ lˈɑt lˈIk ˈʌltɹəmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you help me put the photo on the wall?",
+   "key": "21585cb2",
+   "text": "Can you help me put the photo on the wall?",
+   "file": "audio/s/R-057/21585cb2.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi pˌʊt ðə fˈOTˌO ˌɔn ðə wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sadly, the truth is you are actually in an \"information cocoon\" (信息茧房), because you always stick to a few certain subjects that interest you.",
+   "key": "0f3a488d",
+   "text": "Sadly, the truth is you are actually in an \"information cocoon\", because you always stick to a few certain subjects that interest you.",
+   "file": "audio/s/R-057/0f3a488d.opus",
+   "ps": "sˈædli , ðə tɹˈuθ ɪz ju ɑɹ ˈækʧəwəli ɪn ɐn “ ˌɪnfəɹmˈAʃən kəkˈun ” , bəkˈʌz ju ˈɔlwˌAz stˈɪk tə ɐ fjˈu sˈɜɹtᵊn sˈʌbʤɛkts ðæt ˈɪntɹəst ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We also learn that taking care of plants needs time and love.",
+   "key": "17d7ef44",
+   "text": "We also learn that taking care of plants needs time and love.",
+   "file": "audio/s/R-057/17d7ef44.opus",
+   "ps": "wˌi ˈɔlsO lˈɜɹn ðæt tˈAkɪŋ kˈɛɹ ʌv plˈænts nˈidz tˈIm ænd lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Four boys from our class joined the team.",
+   "key": "2f4b1aa5",
+   "text": "Four boys from our class joined the team.",
+   "file": "audio/s/R-057/2f4b1aa5.opus",
+   "ps": "fˈɔɹ bˈYz fɹʌm ˌWəɹ klˈæs ʤˈYnd ðə tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lauder and schoolmate Yangfan Zhang worked with giant danio (大鲌).",
+   "key": "15c2a68c",
+   "text": "Lauder and schoolmate Yangfan Zhang worked with giant danio.",
+   "file": "audio/s/R-057/15c2a68c.opus",
+   "ps": "lˈɔdəɹ ænd skˈulmˌAt jˌɑŋfˈɑn ʤˈɑŋ wˈɜɹkt wɪð ʤˈIənt dˈæniˌO ."
+  }
+ ]
+}
