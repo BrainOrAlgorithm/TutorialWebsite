@@ -1,0 +1,14 @@
+jn-8-eng-a-huaiyin-fin-2026: 242 clips, 233 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-8-eng-a-huaiyin-fin-2026: clips 242 first 233 other seed 1 left 9
+LEFT s 9c483cea | For example, your mum asks you what you would like for breakfast. | For example, your mom asks you what you would like for breakfast. / For example, your mom asks you what you would like for breakfast. | 0.022 []
+LEFT s 76031c44 | So, before you tell your mum what you want to eat, you are talking with yourself. | So, before you tell your mom what you want to eat, you are talking with yourself. / So, before you tell your mom what you want to eat, you are talking with yourself. | 0.02 []
+LEFT s 59785dff | A: Hi! Mario. What are you doing? | Ate Hi Mario, what are you doing? / Hi Mario, what are you doing? | 0.053 []
+LEFT s c903ae52 | B: I'm reading a sports magazine. There's a big report about Zhang Zhanshuo, the swimming winner from Shandong at the 14th National Games! | B. I'm reading a sports magazine. There's a big report about Zhang Janshua, the swimming winner from Shandong at the 14th National Games. / B, I'm reading a sports magazine. There's a big report about Zhang Janshua, the swimming winner from Shandong at the 14th National Games. | 0.021 []
+LEFT s fe24d118 | A: Because I like outer space. And I like the Chinese astronauts Wang Yaping and Wang Haoze. They are my heroes. | A. Because I like outer space. And I like the Chinese astronauts Wang Yaping and Wang Haozi. They are my heroes. / A. Because I like outer space. And I like the Chinese astronauts Wang Yaping and Wang Haozi. They are my heroes. | 0.014 []
+LEFT s ccd02b0c | A: Thank you! You too! I believe you can be a top swimmer like Zhang Zhanshuo. | A. Thank you. You too. I believe you can be a top swimmer like John John Schwab. / A. Thank you. You too. I believe you can be a top swimmer like Zhang Janshua. | 0.043 []
+LEFT s 8fdcbf6f | He won the first prize in men's singles under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August. | He won the first prize in men's singles, under 14 years old, at the Essex Tennis Junior Tour in Guangzhou in late August. / He won the first prize in men's singles, under 14 years old, at the Essex Tennis Junior Tour in Guangzhou in late August. | 0.056 []
+LEFT s 054e0628 | Zhang asked several boys to run and catch the ball. | Jeong asked several boys to run and catch the ball. / Zhang asks several boys to run and catch the ball. | 0.03 []
+LEFT s 306bd1bb | Good Things Jug. | Good things jog. / Good things jog. | 0.1 []
