@@ -5601,7 +5601,55 @@ window.JINAN_PAPERS.push({
               "scarf n. 围巾",
               "silk n. 丝绸"
             ]
-          }
+          },
+          "sit": {
+            "en": "There is a scarf in it.",
+            "zh": "里面有一条围巾。",
+            "see": "图里是一个打开的礼盒，盖子上有蝴蝶结。盒子里装着一条围巾，有一部分搭在盒子外面。",
+            "ask": "A 问 What's in the gift box?（礼盒里有什么？）所以 B 要说出盒子里的东西。\n图里的盒子里是一条围巾。\n说“某个地方有什么”，用 There is 或 There are 开头。只有一条围巾，所以用 There is。",
+            "parts": [
+              [
+                "There is",
+                "有",
+                "There is … 是“（某处）有……”，后面接一个东西。"
+              ],
+              [
+                "a scarf",
+                "一条围巾",
+                "scarf 是“围巾”。只有一条，所以前面加 a。"
+              ],
+              [
+                "in it",
+                "里面",
+                "in 是“在……里面”。it（它）代替 A 句里的 the gift box（礼盒），in it 就是“在礼盒里面”。"
+              ]
+            ],
+            "also": [
+              [
+                "There is a scarf in the gift box.",
+                "不用 it，直接写 the gift box（礼盒）"
+              ],
+              [
+                "There is a silk scarf in it.",
+                "silk scarf 是“丝巾”"
+              ]
+            ],
+            "e": "不要写成 There has a scarf in it。There is 合起来就是“有”，不能再用 has。也不要漏掉 scarf 前面的 a。",
+            "k": "某处有某物：There is + a + 名词 + in + 地方",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "gift box",
+                "phr.",
+                "礼盒"
+              ]
+            ]
+          },
+          "stemZh": "A: 礼盒里有什么？\nB: ______。"
         },
         {
           "id": "82",
@@ -5635,7 +5683,69 @@ window.JINAN_PAPERS.push({
               "short / long hair 短发 / 长发",
               "different adj. 不同的"
             ]
-          }
+          },
+          "sit": {
+            "en": "Anne has shorter hair than Amanda.",
+            "zh": "安妮的头发比阿曼达的短。",
+            "see": "图里有两个女孩。左边是 Anne，头发比较短，只到脖子附近。右边是 Amanda，头发很长，垂到肩膀下面。",
+            "ask": "A 问 How are Anne and Amanda different in appearance?（安妮和阿曼达的外貌有什么不同？）appearance 是“外貌”，所以 B 要说两个人的样子哪里不一样。\n图里最清楚的不同是头发：Anne（安妮）的短，Amanda（阿曼达）的长。\n两个人比，用比较级，也就是表示“更……”的形式，后面加 than（比）。",
+            "parts": [
+              [
+                "Anne has",
+                "安妮的",
+                "has 是“有”，英文说的是“安妮有更短的头发”，中文习惯说“安妮的头发更短”。Anne 是一个人，所以 have 变成 has。"
+              ],
+              [
+                "shorter",
+                "短",
+                "short 是“短的”。两个人比，加 er 变成 shorter，是“更短的”。"
+              ],
+              [
+                "hair",
+                "头发",
+                "hair 是“头发”。说一个人全部的头发时，前面不加 a，后面不加 s。"
+              ],
+              [
+                "than Amanda",
+                "比阿曼达的",
+                "than 是“比”，后面接被比的人 Amanda（阿曼达）。"
+              ]
+            ],
+            "also": [
+              [
+                "Amanda has longer hair than Anne.",
+                "反过来说：阿曼达的头发比安妮的长"
+              ],
+              [
+                "Anne's hair is shorter than Amanda's.",
+                "用 Anne's hair（安妮的头发）开头，后面要写 Amanda's（阿曼达的）"
+              ],
+              [
+                "Anne has short hair but Amanda has long hair.",
+                "分开说两个人的头发，中间用 but（但是）连起来"
+              ]
+            ],
+            "e": "不要写成 Anne have shorter hair，Anne 是一个人，要用 has。如果用 Anne's hair 开头，不要写成 Anne's hair is shorter than Amanda，头发要和头发比，所以要写 Amanda's。",
+            "k": "比头发：A + has + 比较级 + hair + than + B",
+            "w": [
+              [
+                "hair",
+                "n.",
+                "头发"
+              ],
+              [
+                "appearance",
+                "n.",
+                "外貌"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ]
+            ]
+          },
+          "stemZh": "A: 安妮和阿曼达的外貌有什么不同？\nB: ______。"
         },
         {
           "id": "83",
@@ -5675,7 +5785,59 @@ window.JINAN_PAPERS.push({
               "suitcase n. 行李箱",
               "luggage n. 行李"
             ]
-          }
+          },
+          "sit": {
+            "en": "He is packing up his things.",
+            "zh": "他正在收拾他的东西。",
+            "see": "图里一个男孩正在往打开的行李箱里放衣服，旁边还有一个箱子。",
+            "ask": "A 问 Where's Simon?（西蒙在哪里？）B 先回答 He's in his bedroom（他在他的卧室里）。空格要接着说他在那里做什么。\n看图可以知道，Simon（西蒙）正在把衣服放进行李箱，也就是在收拾东西。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He is",
+                "他正在",
+                "He（他）指 A 句里的 Simon（西蒙）。is 后面接 packing，表示“正在”。"
+              ],
+              [
+                "packing up",
+                "收拾",
+                "pack up 是“收拾，把东西装起来”。正在做，所以 pack 加 ing，写成 packing。"
+              ],
+              [
+                "his things",
+                "他的东西",
+                "thing 是“东西”，不止一件，所以加 s。his（他的）说明是西蒙自己的东西。"
+              ]
+            ],
+            "also": [
+              [
+                "He is packing his suitcase.",
+                "suitcase 是“行李箱”，pack his suitcase 是“收拾他的行李箱”"
+              ],
+              [
+                "He is packing up his luggage.",
+                "luggage 是“行李”，后面不加 s"
+              ],
+              [
+                "He is packing his things up.",
+                "把 his things 放在 pack 和 up 中间也可以"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He packing up his things；写成 He packs up his things，这句说的是平时常做的事，图里是正在做。",
+            "k": "正在做某事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "pack up",
+                "phr.",
+                "收拾（东西）"
+              ],
+              [
+                "thing",
+                "n.",
+                "东西"
+              ]
+            ]
+          },
+          "stemZh": "A: 西蒙在哪里？\nB: 他在他的卧室里。______。"
         },
         {
           "id": "84",
@@ -5714,7 +5876,59 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至",
               "of the three 三者之中"
             ]
-          }
+          },
+          "sit": {
+            "en": "Who is the tallest boy?",
+            "zh": "谁是最高的男孩？",
+            "see": "图里站着三个男孩，名字是 Matt、Bob 和 John。中间的 Bob 最高。",
+            "ask": "B 说 Bob is（是鲍勃），回答的是一个人，所以 A 问的是“谁”，用 Who 开头。\nB 又说 He is even 185 cm（他甚至有 185 厘米），说的是身高。图里 Bob（鲍勃）最高，所以 A 问的是谁最高。\n三个人比，用最高级，也就是表示“最……”的形式。",
+            "parts": [
+              [
+                "Who is",
+                "谁是",
+                "Who 是“谁”，用来问人。B 用 Bob is 回答，所以 A 也用 is。"
+              ],
+              [
+                "the tallest",
+                "最高的",
+                "tall 是“高的”。三个人比，加 est 变成 tallest，是“最高的”。最高级前面要加 the。"
+              ],
+              [
+                "boy",
+                "男孩",
+                "boy 是“男孩”。最高的只有一个，所以不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Who is the tallest?",
+                "不写 boy，意思也清楚"
+              ],
+              [
+                "Who is the tallest of the three?",
+                "of the three 是“三个人当中”"
+              ],
+              [
+                "Who is the tallest of the three boys?",
+                "of the three boys 是“这三个男孩当中”，这时 boys 要加 s"
+              ]
+            ],
+            "e": "不要写成 Who is the taller boy。taller 是“更高的”，两个人比才用，图里有三个人，要用 tallest。也不要漏掉 tallest 前面的 the。",
+            "k": "问谁最……：Who is the + 最高级 + 名词?",
+            "w": [
+              [
+                "tall",
+                "adj.",
+                "高的（最高级 tallest）"
+              ],
+              [
+                "even",
+                "adv.",
+                "甚至"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 是鲍勃。他甚至有 185 厘米。"
         },
         {
           "id": "85",
@@ -5733,7 +5947,8 @@ window.JINAN_PAPERS.push({
             "Did you eat any delicious food?",
             "Did you try anything special there?",
             "Did you eat anything special there?",
-            "Did you have any special food?"
+            "Did you have any special food?",
+            "Did you try any local food?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时一般疑问句 + anything special",
@@ -5747,7 +5962,64 @@ window.JINAN_PAPERS.push({
               "Beijing Roast Duck 北京烤鸭",
               "taste v. 尝起来"
             ]
-          }
+          },
+          "sit": {
+            "en": "Did you try anything special?",
+            "zh": "你尝了什么特别的东西吗？",
+            "see": "图里一双手正在用薄饼卷东西。盘子里是烤鸭，旁边有一叠薄饼。",
+            "ask": "B 说 I tried Beijing Roast Duck（我尝了北京烤鸭），所以 A 问的是有没有尝到特别的东西。\nB 用 Yes（是的）回答，所以 A 问的是“有没有、是不是”，不能用 What（什么）开头。\nB 用的 tried 是 try（尝）的过去式，说的是已经发生的事，所以 A 用 Did 开头来问。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问对方过去做没做某事，用 Did you + 动词原形。动词原形就是没有变化的动词。"
+              ],
+              [
+                "try",
+                "尝了",
+                "try 在这里是“尝”。前面的 Did 已经表示过去，所以 try 不变，不写成 tried。"
+              ],
+              [
+                "anything special",
+                "什么特别的东西",
+                "anything 是“什么东西”，常用在问句里。special 是“特别的”，它要放在 anything 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you eat anything special?",
+                "eat 是“吃”"
+              ],
+              [
+                "Did you try anything delicious?",
+                "delicious 是“美味的”"
+              ],
+              [
+                "Did you try any special food?",
+                "用 food（食物）时，special 放在 food 前面，再在前面加 any"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Did you tried，前面有了 Did，后面要用原形 try；写成 special anything，special 要放在 anything 后面。",
+            "k": "问过去做没做：Did you + 动词原形 + anything + 形容词?",
+            "w": [
+              [
+                "try",
+                "v.",
+                "尝；尝试（过去式 tried）"
+              ],
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ],
+              [
+                "anything",
+                "pron.",
+                "什么东西；任何东西"
+              ]
+            ]
+          },
+          "stemZh": "A: 你去旅行了，对吧？______？\nB: 是的。我尝了北京烤鸭。味道好极了。"
         }
       ],
       "handout": {

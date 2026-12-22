@@ -5986,7 +5986,54 @@ window.JINAN_PAPERS.push({
               "twice adv. 两次"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，这本书我已经读过两遍了！"
+          "stemZh": "A: ______？\nB: 是的，这本书我已经读过两遍了！",
+          "sit": {
+            "en": "Have you read The Little Prince?",
+            "zh": "你读过《小王子》吗？",
+            "see": "图里是一本书的封面，上面写着书名 The Little Prince（《小王子》），画着一个围着长围巾的小男孩，旁边有仙人掌。",
+            "ask": "B 回答 Yes, I've read it twice（是的，我已经读过两遍了）。用 Yes 回答，说明 A 问的是“你读过没有”。it（它）指的就是图里的这本书。\nI've read 就是 I have read，是现在完成时（have + 动词的过去分词，说到现在为止做过的事），所以 A 也用它来问，用 Have you 开头。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you 开头。B 用 I've（I have）回答，正好对得上。"
+              ],
+              [
+                "read",
+                "读过",
+                "read 是“读”。它的过去分词写出来还是 read，只是读音变得和 red（红色）一样。前面有 Have，所以这里是过去分词。"
+              ],
+              [
+                "The Little Prince",
+                "《小王子》",
+                "这是书名，照着图上抄。little 是“小的”，prince 是“王子”。每个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever read The Little Prince?",
+                "加上 ever（曾经），放在 you 和 read 中间"
+              ],
+              [
+                "Have you read the book The Little Prince?",
+                "书名前面加上 the book（这本书）"
+              ]
+            ],
+            "e": "不要写成 Do you read The Little Prince? B 用的是 I've read，A 要用 Have you read 来问。也不要写成 readed，read 的过去分词写法不变。",
+            "k": "问读过没有：Have you read + 书名?",
+            "w": [
+              [
+                "prince",
+                "n.",
+                "王子"
+              ],
+              [
+                "twice",
+                "adv.",
+                "两次；两遍"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6021,7 +6068,59 @@ window.JINAN_PAPERS.push({
               "read-read-read 读"
             ]
           },
-          "stemZh": "A: 你最近读了什么？\nB: ______。"
+          "stemZh": "A: 你最近读了什么？\nB: ______。",
+          "sit": {
+            "en": "I have read Journey to the West.",
+            "zh": "我读了《西游记》。",
+            "see": "图里是《西游记》里的人物，他们正在山间赶路，其中一个人骑着白马。",
+            "ask": "A 问 What have you read recently?（你最近读了什么？），所以 B 要说出一本书。图里画的是《西游记》。\nA 用了 have you read，是现在完成时（have + 动词的过去分词，说到现在为止做过的事），所以 B 也用 have read。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "have read",
+                "读了",
+                "read 是“读”，它的过去分词写出来还是 read，读音变得和 red（红色）一样。主语是 I，前面用 have。"
+              ],
+              [
+                "Journey to the West",
+                "《西游记》",
+                "journey 是“旅行”，to the West 是“到西方去”，合起来就是《西游记》的英文名。Journey 和 West 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "I've recently read Journey to the West.",
+                "I've 是 I have 的缩写；recently 是“最近”，可以放在 have 和 read 中间"
+              ],
+              [
+                "I have read the book Journey to the West.",
+                "书名前面加上 the book（这本书）"
+              ]
+            ],
+            "e": "不要写成 I have readed Journey to the West。read 的过去分词写法不变，后面不加 ed。书名里的 the 也不要漏掉。",
+            "k": "说读了什么书：I have read + 书名",
+            "w": [
+              [
+                "Journey to the West",
+                "phr.",
+                "《西游记》"
+              ],
+              [
+                "journey",
+                "n.",
+                "旅行；旅程"
+              ],
+              [
+                "recently",
+                "adv.",
+                "最近"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6052,7 +6151,64 @@ window.JINAN_PAPERS.push({
               "learn from 从……中学习"
             ]
           },
-          "stemZh": "A: ______？\nB: 他学到了许多中文成语。"
+          "stemZh": "A: ______？\nB: 他学到了许多中文成语。",
+          "sit": {
+            "en": "What has he learned from Romance of the Three Kingdoms?",
+            "zh": "他从《三国演义》中学到了什么？",
+            "see": "图里是一本书的封面，上面写着“三国演义”，下面画着三个骑马的人。",
+            "ask": "B 说 He has learned many Chinese idioms（他学到了很多中国成语），说的是学到的东西，所以 A 问的是“他学到了什么”，用 What 开头。\n图里是《三国演义》，所以 A 问的是从这本书里学到了什么。\nB 用了 has learned，是现在完成时（has + 动词的过去分词，说到现在为止做过的事），A 也用它来问。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "many Chinese idioms（很多中国成语）是东西，问“什么”用 What。"
+              ],
+              [
+                "has he",
+                "他",
+                "B 用 He has 回答，A 问的时候把 has 放到 he 前面。he 只有一个人，所以用 has，不用 have。"
+              ],
+              [
+                "learned",
+                "学到了",
+                "learn 是“学、学到”，过去分词是 learned。前面有 has，所以用过去分词。"
+              ],
+              [
+                "from Romance of the Three Kingdoms",
+                "从《三国演义》中",
+                "learn … from … 是固定搭配，意思是“从……中学到……”。书名里 romance 是“传奇故事”，Three Kingdoms 是“三个王国”，也就是“三国”。"
+              ]
+            ],
+            "also": [
+              [
+                "What has he learned from reading Romance of the Three Kingdoms?",
+                "from 后面加上 reading，意思是“从读这本书当中”"
+              ],
+              [
+                "What has he learnt from Romance of the Three Kingdoms?",
+                "learnt 是 learn 过去分词的另一种写法"
+              ]
+            ],
+            "e": "不要写成 What he has learned from …?。这是问句，has 要放到 he 前面。书名里的 Kingdoms 也不要漏掉 s，因为是三个国家。",
+            "k": "问从书里学到什么：What has he learned from + 书名?",
+            "w": [
+              [
+                "learn … from …",
+                "phr.",
+                "从……中学到……"
+              ],
+              [
+                "Romance of the Three Kingdoms",
+                "phr.",
+                "《三国演义》"
+              ],
+              [
+                "idiom",
+                "n.",
+                "成语；习语"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6097,7 +6253,54 @@ window.JINAN_PAPERS.push({
               "interesting adj. 有趣的"
             ]
           },
-          "stemZh": "A: ______？\nB: 它真的很有趣。"
+          "stemZh": "A: ______？\nB: 它真的很有趣。",
+          "sit": {
+            "en": "What do you think of The Three-Body Problem?",
+            "zh": "你觉得《三体》怎么样？",
+            "see": "图里是一本书的封面，上面写着“三体”，下面画着一颗带光环的星球。",
+            "ask": "B 说 It was really interesting（它真的很有趣），说的是对一样东西的看法，所以 A 问的是“你觉得……怎么样”。It（它）指的就是图里的《三体》。\nA 问的是对方现在的看法，用一般现在时，用 do 来问。B 用 was，说的是读这本书时的感觉，所以 A 用 did 来问也可以。",
+            "parts": [
+              [
+                "What",
+                "怎么样",
+                "What do you think of … 是固定搭配，意思是“你觉得……怎么样”，开头用 What，不用 How。"
+              ],
+              [
+                "do you think of",
+                "你觉得",
+                "think 是“想、认为”，后面加 of，再接一样东西，就是“对……有什么看法”。主语是 you，所以用 do 来问，think 用原形。"
+              ],
+              [
+                "The Three-Body Problem",
+                "《三体》",
+                "这是《三体》的英文书名。body 在这里是“物体、天体”，problem 是“问题”。每个词的第一个字母都要大写，Three 和 Body 中间有一条短横线。"
+              ]
+            ],
+            "also": [
+              [
+                "What did you think of The Three-Body Problem?",
+                "do 换成 did，问读的时候觉得怎么样，和 B 的 was 对得上"
+              ],
+              [
+                "How do you like The Three-Body Problem?",
+                "用 like 来问时，开头用 How，意思一样"
+              ]
+            ],
+            "e": "不要写成 How do you think of The Three-Body Problem? 中文说“怎么样”，很容易写成 How。后面是 think of，开头用 What；后面是 like，开头才用 How。",
+            "k": "问看法：What do you think of + 东西? = How do you like + 东西?",
+            "w": [
+              [
+                "think of",
+                "phr.",
+                "认为；对……有看法"
+              ],
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6135,7 +6338,69 @@ window.JINAN_PAPERS.push({
               "choose-chose-chosen 选择"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，她已经为自己的报告选了《三体》。"
+          "stemZh": "A: ______？\nB: 是的，她已经为自己的报告选了《三体》。",
+          "sit": {
+            "en": "Has Linda decided which book to write about for her book report?",
+            "zh": "Linda 决定好她的读书报告写哪本书了吗？",
+            "see": "图里是一份读书报告的封面，上面写着名字 Linda 和“读书报告”。",
+            "ask": "B 回答 Yes, she's picked The Three-Body Problem for her report（是的，她已经为她的报告选好了《三体》）。she（她）指图上的 Linda，说明 A 问的是：Linda 选好写哪本书没有。\nshe's picked 就是 she has picked，是现在完成时（has + 动词的过去分词，说到现在为止做完的事），所以 A 用 Has Linda 开头来问。",
+            "parts": [
+              [
+                "Has Linda",
+                "Linda",
+                "问“某人做好某事没有”，把 has 放到人的前面。Linda 只有一个人，所以用 Has。"
+              ],
+              [
+                "decided",
+                "决定好",
+                "decide 是“决定”，过去分词是 decided。前面有 Has，所以用过去分词。"
+              ],
+              [
+                "which book",
+                "哪本书",
+                "which 是“哪一个”，后面接 book，就是“哪本书”。"
+              ],
+              [
+                "to write about",
+                "写",
+                "write about 是“写关于……的内容”。读书报告写的是关于这本书的内容，所以 about 不能少。which book 后面接 to + 动词原形，表示“要写哪本书”。"
+              ],
+              [
+                "for her book report",
+                "她的读书报告",
+                "for 是“为了”。book report 是“读书报告”，图上写着这四个字。her（她的）指 Linda 的。"
+              ]
+            ],
+            "also": [
+              [
+                "Has Linda chosen a book for her book report?",
+                "chosen 是 choose（选择）的过去分词，意思是“选好一本书了吗”"
+              ],
+              [
+                "Has Linda decided on a book for her book report?",
+                "decide on 是“选定”，后面直接接东西"
+              ]
+            ],
+            "e": "不要写成 Is Linda decided …?。B 句里的 she's 后面是 picked（选好了），这里的 she's 是 she has，不是 she is，所以 A 用 Has 来问。也不要漏掉 write 后面的 about。",
+            "k": "问决定好没有：Has + 人 + decided + which + 名词 + to + 动词原形 …?",
+            "w": [
+              [
+                "decide",
+                "v.",
+                "决定"
+              ],
+              [
+                "book report",
+                "phr.",
+                "读书报告"
+              ],
+              [
+                "pick",
+                "v.",
+                "挑选"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

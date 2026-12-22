@@ -5899,7 +5899,59 @@ window.JINAN_PAPERS.push({
               "metre n. 米"
             ]
           },
-          "stemZh": "A：______？\nB：它高 8848.86 米。"
+          "stemZh": "A：______？\nB：它高 8848.86 米。",
+          "sit": {
+            "en": "How high is Mount Qomolangma?",
+            "zh": "珠穆朗玛峰有多高？",
+            "see": "图里是一座很高的雪山。",
+            "ask": "B 说 It's 8848.86 metres high（它高 8848.86 米），说的是高度，所以 A 问的是“有多高”，用 How high 开头。\n图里是雪山，8848.86 米又是珠穆朗玛峰的高度，所以 It（它）指珠穆朗玛峰，A 要把山的名字说出来。\nIt's 就是 It is，说的是现在的事实，所以 A 也用 is。",
+            "parts": [
+              [
+                "How high",
+                "多高",
+                "high 是“高的”，前面加上 How，How high 就是“多高”。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有多高”，英文用 is，不用 has。山只有一座，所以用 is。这是问句，is 放在山的名字前面。"
+              ],
+              [
+                "Mount Qomolangma",
+                "珠穆朗玛峰",
+                "Mount 是“山、峰”，放在山的名字前面。这是专门的名字，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the height of Mount Qomolangma?",
+                "height 是名词“高度”，这时用 What（什么）来问"
+              ],
+              [
+                "How high is Mount Everest?",
+                "Mount Everest 是珠穆朗玛峰的另一个英文名"
+              ]
+            ],
+            "e": "不要写成 What high is Mount Qomolangma? high 前面用 How，不用 What。另外 Qomolangma 容易拼错，Q 后面直接写 o，中间没有 u。",
+            "k": "问山有多高：How high is + 山的名字?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "Mount Qomolangma",
+                "phr.",
+                "珠穆朗玛峰"
+              ],
+              [
+                "metre",
+                "n.",
+                "米（也写作 meter）"
+              ]
+            ]
+          }
         },
         {
           "id": "82",
@@ -5940,7 +5992,54 @@ window.JINAN_PAPERS.push({
               "free time 空闲时间"
             ]
           },
-          "stemZh": "A：Yaming 在空闲时间做什么？\nB：______。"
+          "stemZh": "A：Yaming 在空闲时间做什么？\nB：______。",
+          "sit": {
+            "en": "He does calligraphy.",
+            "zh": "他练书法。",
+            "see": "图里一个男孩站在桌子旁边，手里拿着毛笔，桌上铺着一张长长的纸，纸上有墨迹。",
+            "ask": "A 问 What does Yaming do in his free time?（Yaming 在空闲时间做什么？）B 要说出他平时做的事，看图可以知道是练书法。\nA 用了 does，问的是平时常做的事，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Yaming。A 句里的 his（他的）说明 Yaming 是男孩。"
+              ],
+              [
+                "does",
+                "练",
+                "do 是“做”，和 calligraphy 放在一起，就是“练书法、写书法”。主语 He 只有一个人，do 要变成 does。"
+              ],
+              [
+                "calligraphy",
+                "书法",
+                "calligraphy 是“书法”，不能一个一个数，所以前面不加 a，后面也不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He likes doing calligraphy.",
+                "意思是“他喜欢练书法”。like 要加 s，后面的 do 写成 doing"
+              ],
+              [
+                "He practices calligraphy.",
+                "practice 是“练习”，主语是 He，所以加 s"
+              ]
+            ],
+            "e": "不要写成 He do calligraphy。主语 He 只有一个人，do 要写成 does。也不要写成 He is doing calligraphy，A 问的是平时做什么，不是现在正在做什么。",
+            "k": "说某人平时做什么：He / She + does + 活动",
+            "w": [
+              [
+                "calligraphy",
+                "n.",
+                "书法"
+              ],
+              [
+                "do calligraphy",
+                "phr.",
+                "练书法；写书法"
+              ]
+            ]
+          }
         },
         {
           "id": "83",
@@ -5968,7 +6067,54 @@ window.JINAN_PAPERS.push({
               "What's the matter with you? 你怎么了？"
             ]
           },
-          "stemZh": "A：你怎么了？\nB：______。"
+          "stemZh": "A：你怎么了？\nB：______。",
+          "sit": {
+            "en": "I have a sore throat.",
+            "zh": "我嗓子疼。",
+            "see": "图里一个长头发的女孩用手按着喉咙。",
+            "ask": "A 问 What's the matter with you?（你怎么了？），所以 B 要说自己哪里不舒服。图里的女孩按着喉咙，说明她嗓子疼。\n说的是现在的情况，用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "have",
+                "",
+                "说自己得了什么病、哪里疼，英文用 have（有）+ 病名，中文里不用说出这个字。主语是 I，所以用 have，不用 has。"
+              ],
+              [
+                "a sore throat",
+                "嗓子疼",
+                "sore 是“疼的”，throat 是“喉咙、嗓子”。a sore throat 是固定搭配，意思是“嗓子疼”，前面的 a 不能少。"
+              ]
+            ],
+            "also": [
+              [
+                "My throat hurts.",
+                "主语换成 My throat（我的嗓子），hurt 是“疼”，后面要加 s"
+              ],
+              [
+                "I've got a sore throat.",
+                "I've got 是 I have got 的缩写，和 I have 意思一样"
+              ]
+            ],
+            "e": "不要写成 I am a sore throat，这样就成了“我是嗓子疼”。说得了什么病，用 have，不用 am。也不要漏掉 a。",
+            "k": "说哪里不舒服：I have + a / an + 病名",
+            "w": [
+              [
+                "sore",
+                "adj.",
+                "疼的"
+              ],
+              [
+                "throat",
+                "n.",
+                "喉咙；嗓子"
+              ]
+            ]
+          }
         },
         {
           "id": "84",
@@ -6000,7 +6146,64 @@ window.JINAN_PAPERS.push({
               "at that time 那时"
             ]
           },
-          "stemZh": "A：______？\nB：我们那时正在一起看书。"
+          "stemZh": "A：______？\nB：我们那时正在一起看书。",
+          "sit": {
+            "en": "What were you doing when the typhoon hit?",
+            "zh": "台风来袭时你们正在做什么？",
+            "see": "图里是从高空往下看到的台风，云转成一个大圈，中间有一个小黑点。",
+            "ask": "B 说 We were reading together at that time（我们那时正在一起看书），说的是正在做的事，所以 A 问的是“你们正在做什么”。\nB 用了 were reading，是过去进行时（was / were + 动词的 -ing 形式，说过去某个时候正在做的事），A 也用它来问。\nat that time（那时）是哪个时候，要看图：台风来的时候。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问“做什么”，用 What 开头。"
+              ],
+              [
+                "were you doing",
+                "你们正在做",
+                "B 用 We（我们）回答，所以这里的 you 是“你们”。说的是过去的事，和 you 一起用的是 were。do 是“做”，正在做，所以写成 doing。"
+              ],
+              [
+                "when",
+                "时",
+                "when 是“当……的时候”，后面接一句话，说清楚是哪个时候。"
+              ],
+              [
+                "the typhoon",
+                "台风",
+                "typhoon 是“台风”。说的是两个人都知道的那一次，所以前面加 the。"
+              ],
+              [
+                "hit",
+                "来袭",
+                "hit 是“袭击”，说台风、暴雨来了可以用它。台风是过去来的，要用过去式，hit 的过去式写法不变，还是 hit。"
+              ]
+            ],
+            "also": [
+              [
+                "What were you doing when the typhoon came?",
+                "came 是 come（来）的过去式"
+              ],
+              [
+                "What were you doing during the typhoon?",
+                "during 是“在……期间”，后面直接接名词"
+              ]
+            ],
+            "e": "不要写成 What are you doing when the typhoon hit? B 用的是 were，说的是过去的事，所以 are 要改成 were。hit 也不要写成 hits 或 hitted。",
+            "k": "问某事发生时正在做什么：What were you doing when + 主语 + 过去式?",
+            "w": [
+              [
+                "typhoon",
+                "n.",
+                "台风"
+              ],
+              [
+                "hit",
+                "v.",
+                "袭击（过去式还是 hit）"
+              ]
+            ]
+          }
         },
         {
           "id": "85",
@@ -6040,7 +6243,64 @@ window.JINAN_PAPERS.push({
               "should modal v. 应该"
             ]
           },
-          "stemZh": "A：Ella 和我昨天吵架了，我该怎么办？\nB：______。"
+          "stemZh": "A：Ella 和我昨天吵架了，我该怎么办？\nB：______。",
+          "sit": {
+            "en": "You should write her a letter.",
+            "zh": "你应该给她写一封信。",
+            "see": "图里有一封写好的信、一个信封和一支钢笔。",
+            "ask": "A 说 Ella and I got into a fight yesterday（Ella 和我昨天吵架了），又问 what should I do?（我该怎么办？），所以 B 要给一个建议。图里是信和笔，建议就是给 Ella 写信。\nA 用 should（应该）来问，B 也用 should 来回答。",
+            "parts": [
+              [
+                "You should",
+                "你应该",
+                "A 问的是 I（我），B 对 A 说话，所以换成 You（你）。should 是“应该”，用来给建议。"
+              ],
+              [
+                "write",
+                "写",
+                "write 是“写”。前面有 should，所以用动词原形。"
+              ],
+              [
+                "her",
+                "给她",
+                "her（她）指 A 句里的 Ella。write + 人 + a letter，是“给某人写信”，人放在动词后面，要用 her，不用 she。"
+              ],
+              [
+                "a letter",
+                "一封信",
+                "letter 是“信”，图里是一封，所以前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You should write a letter to her.",
+                "先说 a letter 再说人，人的前面要加 to"
+              ],
+              [
+                "You could write to her.",
+                "could 是“可以”，语气更客气；write to 某人，就是“给某人写信”"
+              ]
+            ],
+            "e": "不要写成 You should write she a letter。动词 write 后面的“她”要用 her。也不要写成 write a letter her，把人放到后面时，前面要加 to。",
+            "k": "给某人写信：write + 人 + a letter = write a letter to + 人",
+            "w": [
+              [
+                "letter",
+                "n.",
+                "信"
+              ],
+              [
+                "write",
+                "v.",
+                "写"
+              ],
+              [
+                "get into a fight",
+                "phr.",
+                "吵架；打架"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

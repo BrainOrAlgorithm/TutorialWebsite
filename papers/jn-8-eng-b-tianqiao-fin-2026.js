@@ -6032,7 +6032,49 @@ window.JINAN_PAPERS.push({
               "What's the matter with ...? ……怎么了？"
             ]
           },
-          "stemZh": "A: ______？\nB: 他肚子疼。他吃了太多冷的食物。"
+          "stemZh": "A: ______？\nB: 他肚子疼。他吃了太多冷的食物。",
+          "sit": {
+            "en": "What's wrong with Teng Fei?",
+            "zh": "Teng Fei 怎么了？",
+            "see": "图里一个男孩坐在桌子旁边，手放在肚子前面，桌上写着名字 Teng Fei。",
+            "ask": "B 说 He has a stomachache（他肚子疼），说的是哪里不舒服，所以 A 问的是“他怎么了”。\nB 句里的 He（他）就是图里的 Teng Fei。A 先问，所以要把名字说出来。\nB 用 has 说现在的情况，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What's wrong",
+                "怎么了",
+                "What's 是 What is 的缩写。wrong 是“不对劲的、有毛病的”，What's wrong 就是“出了什么毛病”，也就是“怎么了”。"
+              ],
+              [
+                "with Teng Fei",
+                "Teng Fei",
+                "问谁怎么了，就在 wrong 后面加 with + 这个人。What's wrong with … 是一个固定搭配。名字照着图上抄，T 和 F 都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the matter with Teng Fei?",
+                "matter 是名词“问题、麻烦”，前面要加 the"
+              ],
+              [
+                "What's the trouble with Teng Fei?",
+                "trouble 也是名词“麻烦”，前面也要加 the"
+              ]
+            ],
+            "e": "不要写成 What's the wrong with Teng Fei? wrong 是形容词，前面不加 the；换成 matter 或 trouble 时，前面才要加 the。",
+            "k": "问某人怎么了：What's wrong with + 人? = What's the matter with + 人?",
+            "w": [
+              [
+                "wrong",
+                "adj.",
+                "不对劲的；有毛病的"
+              ],
+              [
+                "stomachache",
+                "n.",
+                "肚子疼；胃疼"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6067,7 +6109,59 @@ window.JINAN_PAPERS.push({
               "Lake Baikal 贝加尔湖"
             ]
           },
-          "stemZh": "A: 贝加尔湖有多深？\nB: ______。"
+          "stemZh": "A: 贝加尔湖有多深？\nB: ______。",
+          "sit": {
+            "en": "It is 1,620 meters deep.",
+            "zh": "它有 1620 米深。",
+            "see": "图里画的是湖水从上到下的样子，一条竖线从湖面通到湖底，旁边写着“1620 米”。",
+            "ask": "A 问 How deep is Lake Baikal?（贝加尔湖有多深？），所以 B 要回答深度。图上写着 1620 米。\nA 用了 is，说的是现在的事实，所以 B 也用一般现在时，用 is。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替 A 句里的 Lake Baikal（贝加尔湖）。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有 1620 米深”，英文用 is，不用 has。A 句里用的也是 is。"
+              ],
+              [
+                "1,620 meters",
+                "1620 米",
+                "meter 是“米”，1620 米比 1 米多，所以用复数 meters。"
+              ],
+              [
+                "deep",
+                "深",
+                "deep 是“深的”。说深度时，先说数字和 meters，再说 deep，和中文“1620 米深”的顺序一样。"
+              ]
+            ],
+            "also": [
+              [
+                "It's 1620 meters deep.",
+                "It's 是 It is 的缩写；数字里不写逗号也可以"
+              ],
+              [
+                "Lake Baikal is 1,620 meters deep.",
+                "不用 It，直接写湖的名字"
+              ]
+            ],
+            "e": "常见的错有两个：写成 1,620 meter，忘了加 s；写成 It has 1,620 meters deep。这里的“有”用 is，不用 has。",
+            "k": "回答有多深：主语 + is + 数字 + meters + deep",
+            "w": [
+              [
+                "deep",
+                "adj.",
+                "深的"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6105,7 +6199,49 @@ window.JINAN_PAPERS.push({
               "relaxed adj. 放松的"
             ]
           },
-          "stemZh": "A: 昨天暴风雨来的时候，Lily 正在做什么？\nB: ______。这让她感到放松。"
+          "stemZh": "A: 昨天暴风雨来的时候，Lily 正在做什么？\nB: ______。这让她感到放松。",
+          "sit": {
+            "en": "She was drawing.",
+            "zh": "她正在画画。",
+            "see": "图里一个女孩坐在桌子旁边，低着头，手里拿着笔。旁边写着名字 Lily。",
+            "ask": "A 问 What was Lily doing when the rainstorm came yesterday?（昨天暴风雨来的时候，Lily 正在做什么？）看图，她拿着笔低头在画，所以回答她正在画画。\nB 接着说 It made her relaxed（这让她感到放松），It（这）指的就是她正在做的这件事。\nA 用了 was … doing，问的是过去某个时候正在做的事，所以 B 用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lily。B 后面说的 her（她）也是指 Lily。"
+              ],
+              [
+                "was drawing",
+                "正在画画",
+                "draw 是“画画”。那时正在画，所以写成 drawing。说的是昨天的事，主语 She 只有一个人，所以前面用 was。"
+              ]
+            ],
+            "also": [
+              [
+                "She was painting.",
+                "paint 也是“画画”，多指用颜料画"
+              ],
+              [
+                "She was writing.",
+                "write 是“写字”，变成 writing 时去掉 e。图里的人拿着笔，说她在写字也可以"
+              ]
+            ],
+            "e": "不要写成 She is drawing。A 问的是昨天的事，is 要改成 was。也不要漏掉 was，写成 She drawing。",
+            "k": "过去某个时候正在做：She / He + was + 动词 -ing",
+            "w": [
+              [
+                "draw",
+                "v.",
+                "画画"
+              ],
+              [
+                "relaxed",
+                "adj.",
+                "放松的"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6141,7 +6277,49 @@ window.JINAN_PAPERS.push({
               "by doing 通过……方式"
             ]
           },
-          "stemZh": "A: 在中国，你们怎样和人打招呼？\nB: ______。"
+          "stemZh": "A: 在中国，你们怎样和人打招呼？\nB: ______。",
+          "sit": {
+            "en": "We shake hands.",
+            "zh": "我们握手。",
+            "see": "图里两个人面对面站着，正在握手。",
+            "ask": "A 问 How do you greet people in China?（在中国，你们怎样和人打招呼？）B 要说出打招呼的方式，看图可以知道是握手。\nA 用了 do，问的是平时的习惯，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 句里的 you 指“你们中国人”，B 自己也是其中一个，所以回答用 We（我们）。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake hands 是固定搭配，意思是“握手”。主语是 We，shake 用原形。握手要用到两个人的手，所以用复数 hands。"
+              ]
+            ],
+            "also": [
+              [
+                "We usually shake hands.",
+                "加上 usually（通常），放在动词前面"
+              ],
+              [
+                "We greet people by shaking hands.",
+                "by + 动词的 -ing 形式，表示“用……的方式”"
+              ]
+            ],
+            "e": "不要写成 We are shaking hands。这样说的是“我们现在正在握手”，而 A 问的是平时怎么打招呼。也不要漏掉 hands 的 s。",
+            "k": "说平时怎么做：We + 动词原形",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "greet",
+                "v.",
+                "跟……打招呼；问候"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6166,7 +6344,59 @@ window.JINAN_PAPERS.push({
               "such a + adj. + n. 如此……的……"
             ]
           },
-          "stemZh": "A: ______？\nB: 我已经在那里住了 10 年了。那是一座如此美丽的城市。"
+          "stemZh": "A: ______？\nB: 我已经在那里住了 10 年了。那是一座如此美丽的城市。",
+          "sit": {
+            "en": "How long have you lived in Jinan?",
+            "zh": "你在济南住了多长时间了？",
+            "see": "图里有一座很高的雕塑，是济南泉城广场的“泉标”，周围有楼房。",
+            "ask": "B 说 I've lived there for 10 years（我已经在那里住了 10 年了）。for 10 years 是一段时间，所以 A 问的是“多长时间”，用 How long 开头。\nB 又说那是一座美丽的城市。图里是济南的泉标，所以 there（那里）指济南。\nI've lived 就是 I have lived，是现在完成时（have + 动词的过去分词），从过去住到现在，A 也用它来问。",
+            "parts": [
+              [
+                "How long",
+                "多长时间",
+                "问“多长时间”用 How long。B 用 for 10 years（10 年）来回答，正好对得上。"
+              ],
+              [
+                "have you",
+                "你",
+                "B 用 I've（I have）回答，A 问对方，就把 I 换成 you。这是问句，have 要放到 you 前面。"
+              ],
+              [
+                "lived",
+                "住了",
+                "live 是“住”，过去分词是 lived。前面有 have，所以用过去分词。"
+              ],
+              [
+                "in Jinan",
+                "在济南",
+                "说住在哪个城市，城市前面用 in。Jinan 是城市名，J 要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "How long have you been in Jinan?",
+                "been 是 be 的过去分词，意思是“你在济南多久了”"
+              ],
+              [
+                "How long have you been living in Jinan?",
+                "have been living 表示一直住到现在，还在住"
+              ]
+            ],
+            "e": "不要写成 How long do you live in Jinan? B 用的是 I've lived，A 也要用 have you lived。也不要用 there（那里）代替 in Jinan，A 先问，要把城市名说出来。",
+            "k": "问住了多久：How long have you lived in + 地方?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多长时间"
+              ],
+              [
+                "live",
+                "v.",
+                "住；居住"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

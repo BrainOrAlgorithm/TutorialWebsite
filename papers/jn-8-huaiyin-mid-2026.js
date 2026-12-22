@@ -4829,7 +4829,58 @@ window.JINAN_PAPERS.push({
               "on holiday 度假"
             ]
           },
-          "stemZh": "A：Yaming 去哪里度假了？\nB：______。"
+          "stemZh": "A：Yaming 去哪里度假了？\nB：______。",
+          "sit": {
+            "en": "He went to the Great Wall.",
+            "zh": "他去了长城。",
+            "see": "图里一个男孩站在两个大人中间合影，身后的山上是长城。",
+            "ask": "A 问 Where did Yaming go on holiday?（亚明假期去了哪里？）Where（哪里）问的是地方，所以 B 要说出一个地方。\n看图可以知道，这个地方是长城。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Yaming（亚明）。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go to + 地方，是“去某个地方”。go（去）的过去式是 went，这个词要单独记。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "the Great Wall 是“长城”，是一个地方的名字。前面要加 the，Great 和 Wall 的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "He went to the Great Wall with his parents.",
+                "加上 with his parents（和他的父母一起），图里正好是三个人"
+              ],
+              [
+                "He went to the Great Wall on holiday.",
+                "加上 on holiday（在假期里）"
+              ],
+              [
+                "Yaming went to the Great Wall.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "不要写成 He goes to the Great Wall。A 问的是过去的事（did），要用过去式 went。也不要漏掉 Great Wall 前面的 the。",
+            "k": "回答去了哪里：主语 + went to + 地方",
+            "w": [
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ],
+              [
+                "on holiday",
+                "phr.",
+                "在度假；在假期里"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4868,7 +4919,63 @@ window.JINAN_PAPERS.push({
               "be busy doing sth. 忙于做某事"
             ]
           },
-          "stemZh": "A：______？\nB：对不起，爸爸。我正忙着做作业。"
+          "stemZh": "A：______？\nB：对不起，爸爸。我正忙着做作业。",
+          "sit": {
+            "en": "Could you please help me hang up the photo?",
+            "zh": "请问你能帮我把照片挂起来吗？",
+            "see": "图里一位男士双手拿着一个相框，正往墙上挂。相框里是一张三个人的合照。",
+            "ask": "B 说 Sorry, Dad.（对不起，爸爸。）说明 A 是爸爸。B 又说 I'm busy doing my homework（我正忙着写作业），是在说没空，所以 A 刚才在请 B 帮忙。\n图里的爸爸正在往墙上挂照片，所以他请 B 帮的忙是“把照片挂起来”。\n客气地请人做事，用 Could you please + 动词原形，也就是没有变化的动词。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "Could you please … 是“请问你能……吗”，用来客气地请人做事。这里的 could 不表示过去，只是比 can 更客气。"
+              ],
+              [
+                "help me",
+                "帮我",
+                "help 是“帮助”。前面是 Could you please，所以 help 用原形。“我”放在 help 后面，要用 me，不用 I。"
+              ],
+              [
+                "hang up",
+                "挂起来",
+                "hang up 是“挂起来”。help me + 动词原形，是“帮我做某事”，所以 hang 不变。"
+              ],
+              [
+                "the photo",
+                "照片",
+                "photo 是“照片”。说的就是爸爸手里的这一张，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you help me hang up the photo?",
+                "用 Can 来问，没有 Could 那么客气，也对"
+              ],
+              [
+                "Could you please help me hang the photo on the wall?",
+                "hang … on the wall 是“把……挂在墙上”"
+              ],
+              [
+                "Could you please help me to hang up the photo?",
+                "help me 后面加 to 也可以"
+              ]
+            ],
+            "e": "不要写成 Could you please to help me。Could you please 后面直接接动词原形，不加 to。也不要写成 help I，“帮我”是 help me。",
+            "k": "客气地请人帮忙：Could you please help me + 动词原形 …?",
+            "w": [
+              [
+                "hang up",
+                "phr.",
+                "挂起来"
+              ],
+              [
+                "be busy doing sth.",
+                "phr.",
+                "忙着做某事"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4900,7 +5007,73 @@ window.JINAN_PAPERS.push({
               "famous 著名的"
             ]
           },
-          "stemZh": "A：喜马拉雅山脉为什么这么有名？\nB：______。"
+          "stemZh": "A：喜马拉雅山脉为什么这么有名？\nB：______。",
+          "sit": {
+            "en": "Because it is the highest mountain range in the world.",
+            "zh": "因为它是世界上最高的山脉。",
+            "see": "图里是连在一起的雪山，上面写着“世界最高山脉”。",
+            "ask": "A 问 Why is the Himalayas so famous?（喜马拉雅山脉为什么这么有名？）Why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n图上写着“世界最高山脉”，这就是有名的原因。\n说“最高的”，要用最高级，也就是表示“最……”的形式。A 用的是 is，B 也用 is。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "回答 Why（为什么）用 Because（因为），后面接一个完整的句子。"
+              ],
+              [
+                "it is",
+                "它是",
+                "it（它）代替 the Himalayas（喜马拉雅山脉）。A 用 is，把它看成一条山脉，所以 B 用 it is。"
+              ],
+              [
+                "the highest",
+                "最高的",
+                "high 是“高的”，加 est 变成 highest，是“最高的”。最高级前面要加 the。"
+              ],
+              [
+                "mountain range",
+                "山脉",
+                "mountain 是“山”，range 在这里是“连成一排的山”，合起来是“山脉”。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”，说明是在全世界的范围里比。"
+              ]
+            ],
+            "also": [
+              [
+                "It is the highest mountain range in the world.",
+                "不写 Because，直接说原因"
+              ],
+              [
+                "Because it is the world's highest mountain range.",
+                "the world's 是“世界的”，后面的 highest 前面就不再加 the"
+              ],
+              [
+                "Because the Himalayas are the highest mountains in the world.",
+                "把喜马拉雅山脉看成很多座山，所以用 are 和 mountains"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 highest 前面的 the；写成 the most high，high 这个词很短，最高级直接在后面加 est。",
+            "k": "说原因：Because + 句子；世界上最……的：the + 最高级 + 名词 + in the world",
+            "w": [
+              [
+                "mountain range",
+                "phr.",
+                "山脉"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ],
+              [
+                "famous",
+                "adj.",
+                "有名的"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4935,7 +5108,63 @@ window.JINAN_PAPERS.push({
               "bought（buy 的过去式）买"
             ]
           },
-          "stemZh": "A：你为你妈妈的生日买什么东西了吗？\nB：是的，买了。______。"
+          "stemZh": "A：你为你妈妈的生日买什么东西了吗？\nB：是的，买了。______。",
+          "sit": {
+            "en": "I bought a scarf for her.",
+            "zh": "我给她买了一条围巾。",
+            "see": "图里是一条围巾，上面有蓝色和米色的条纹，两头有穗子。",
+            "ask": "A 问 Did you buy anything for your mother's birthday?（你为你妈妈的生日买什么东西了吗？）B 先回答 Yes, I did（是的，买了），空格要接着说买了什么。\n图里是一条围巾，所以写“我给她买了一条围巾”。\nA 用了 Did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "bought",
+                "买了",
+                "buy（买）的过去式是 bought，这个词要单独记。"
+              ],
+              [
+                "a scarf",
+                "一条围巾",
+                "scarf 是“围巾”。图里只有一条，所以前面加 a。"
+              ],
+              [
+                "for her",
+                "给她",
+                "buy + 东西 + for + 人，是“给某人买某物”。her（她）指 B 的妈妈。for 后面用 her，不用 she。"
+              ]
+            ],
+            "also": [
+              [
+                "I bought her a scarf.",
+                "把人放在前面：buy + 人 + 东西，这时不加 for"
+              ],
+              [
+                "I bought a scarf for my mother.",
+                "不用 her，直接写 my mother（我妈妈）"
+              ],
+              [
+                "I bought a scarf.",
+                "只说买了什么，也能接上 A 的问题"
+              ]
+            ],
+            "e": "不要写成 I buyed a scarf，buy 的过去式不是加 ed，要写 bought。也不要写成 I bought for her a scarf，用 for 的时候，东西要放在前面。",
+            "k": "给某人买某物：buy + 东西 + for + 人，或者 buy + 人 + 东西",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "buy",
+                "v.",
+                "买（过去式 bought）"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4969,7 +5198,68 @@ window.JINAN_PAPERS.push({
               "better（well 的比较级）更好地"
             ]
           },
-          "stemZh": "A：这对双胞胎之间有什么不同？\nB：______。"
+          "stemZh": "A：这对双胞胎之间有什么不同？\nB：______。",
+          "sit": {
+            "en": "Peter sings better than Jack.",
+            "zh": "彼得唱得比杰克好。",
+            "see": "图分成左右两半，左边写着 Peter，右边写着 Jack。两个人都站在台上唱歌。Peter 笑着唱，Jack 看上去很吃力，旁边的音符很乱。",
+            "ask": "A 问 What is the difference between the twins?（这对双胞胎有什么不同？）所以 B 要说出两个人哪里不一样。\n看图可以知道，两个人都在唱歌，Peter（彼得）唱得好，Jack（杰克）唱得不好。\n两个人比，用比较级，也就是表示“更……”的形式，后面加 than（比）。说的是他们平时唱得怎么样，用一般现在时。",
+            "parts": [
+              [
+                "Peter",
+                "彼得",
+                "图里唱得好的是 Peter（彼得），把他放在最前面。"
+              ],
+              [
+                "sings",
+                "唱得",
+                "sing 是“唱歌”。主语 Peter 是一个人，所以动词后面要加 s。"
+              ],
+              [
+                "better",
+                "好",
+                "“唱得好”是 sing well。well（好）的比较级是 better（更好），这个词要单独记。"
+              ],
+              [
+                "than Jack",
+                "比杰克",
+                "than 是“比”，后面接被比的人。"
+              ]
+            ],
+            "also": [
+              [
+                "Peter is better at singing than Jack.",
+                "be good at 是“擅长”，这里 good 变成 better，表示“更擅长”"
+              ],
+              [
+                "Peter is a better singer than Jack.",
+                "singer 是“唱歌的人”，说彼得唱歌更好"
+              ],
+              [
+                "Jack doesn't sing as well as Peter.",
+                "反过来说：杰克唱得没有彼得好"
+              ]
+            ],
+            "e": "不要写成 Peter sings more better than Jack。better 本身就是“更好”，前面不能再加 more。也不要忘了 sing 后面的 s。",
+            "k": "两个人比：A + 动词 + 比较级 + than + B",
+            "w": [
+              [
+                "better",
+                "adv.",
+                "更好（well 的比较级）"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "difference",
+                "n.",
+                "不同；区别"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

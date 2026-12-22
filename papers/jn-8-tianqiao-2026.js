@@ -5616,7 +5616,68 @@ window.JINAN_PAPERS.push({
             "We should pour the milk into the flour.",
             "We need to pour the milk into the flour.",
             "You should pour the milk into the flour."
-          ]
+          ],
+          "sit": {
+            "en": "The next step is to pour the milk into the flour.",
+            "zh": "下一步是把牛奶倒进面粉里。",
+            "see": "图里上面是一个倒牛奶的容器，旁边写着“牛奶”，下面是一个大碗。",
+            "ask": "A 问 What's the next step in making the cake?（做蛋糕的下一步是什么？）所以 B 要说出下一步做什么。\n题目写明了图的内容：把牛奶倒进装有面粉的碗里。这就是下一步要做的事。\nA 用的是 What's，也就是 What is，所以 B 也用 is，是一般现在时。",
+            "parts": [
+              [
+                "The next step is",
+                "下一步是",
+                "next 是“下一个”，step 是“步骤”，合起来是“下一步”。直接用 A 句里的 the next step 开头，再加 is（是）。"
+              ],
+              [
+                "to pour",
+                "倒",
+                "pour 是“倒”。is 后面要接“做某事”，用 to + 动词原形，动词原形就是没有变化的动词。"
+              ],
+              [
+                "the milk",
+                "牛奶",
+                "milk 是“牛奶”，不能一个一个数，所以不加 s。说的是做蛋糕用的牛奶，前面加 the。"
+              ],
+              [
+                "into the flour",
+                "进面粉里",
+                "into 是“到……里面”，flour 是“面粉”。pour … into … 是“把……倒进……里”。"
+              ]
+            ],
+            "also": [
+              [
+                "The next step is to pour the milk into the bowl.",
+                "bowl 是“碗”，说倒进碗里也可以"
+              ],
+              [
+                "The next step is to add the milk to the flour.",
+                "add … to … 是“把……加到……里”"
+              ],
+              [
+                "Pour the milk into the flour.",
+                "直接用动词开头，告诉对方怎么做"
+              ]
+            ],
+            "e": "不要写成 The next step is pour the milk，is 和 pour 都是动词，不能直接连在一起，中间要加 to。也不要把 flour（面粉）写成 flower（花），这两个词读音一样。",
+            "k": "说下一步：The next step is to + 动词原形",
+            "w": [
+              [
+                "pour … into …",
+                "phr.",
+                "把……倒进……里"
+              ],
+              [
+                "flour",
+                "n.",
+                "面粉"
+              ],
+              [
+                "step",
+                "n.",
+                "步骤"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5657,7 +5718,63 @@ window.JINAN_PAPERS.push({
             "could you hang up the photo for me",
             "can you put up the photo for me",
             "could you put up the photo for me"
-          ]
+          ],
+          "sit": {
+            "en": "can you help me hang up the photo?",
+            "zh": "你能帮我把照片挂起来吗？",
+            "see": "图里一个孩子和一位女士站在墙边，正把一个相框往墙上挂。相框里有一张照片。",
+            "ask": "A 先叫了 Tom（汤姆）。B 回答 OK, mom. I'm coming.（好的，妈妈。我来了。）说明 A 是妈妈，她在请 Tom 帮忙，Tom 答应了。\n图里正在往墙上挂照片，所以妈妈请 Tom 帮的忙是“把照片挂起来”。\n请人帮忙，用 Can you help me + 动词原形，也就是没有变化的动词。",
+            "parts": [
+              [
+                "can you",
+                "你能",
+                "Can you … 是“你能……吗”，用来请人做事。前面已经有 Tom 和逗号，所以 can 不用大写。"
+              ],
+              [
+                "help me",
+                "帮我",
+                "help 是“帮助”。can 后面用动词原形，所以 help 不变。“我”放在 help 后面，要用 me，不用 I。"
+              ],
+              [
+                "hang up",
+                "挂起来",
+                "hang up 是“挂起来”。help me + 动词原形，是“帮我做某事”，所以 hang 不变。"
+              ],
+              [
+                "the photo",
+                "照片",
+                "photo 是“照片”。说的就是相框里的这一张，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "could you help me hang up the photo?",
+                "could 比 can 更客气，这里不表示过去"
+              ],
+              [
+                "can you help me put up the photo?",
+                "put up 在这里也是“挂起来”"
+              ],
+              [
+                "can you help me hang the photo on the wall?",
+                "hang … on the wall 是“把……挂在墙上”"
+              ]
+            ],
+            "e": "不要写成 can you help me hanging up the photo。help me 后面用动词原形 hang，写成 to hang 也可以，不能加 ing。",
+            "k": "请人帮忙：Can you help me + 动词原形 …?",
+            "w": [
+              [
+                "hang up",
+                "phr.",
+                "挂起来"
+              ],
+              [
+                "photo",
+                "n.",
+                "照片"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5687,7 +5804,63 @@ window.JINAN_PAPERS.push({
             "I bought a fan.",
             "I bought a fan there.",
             "I got a folding fan."
-          ]
+          ],
+          "sit": {
+            "en": "I bought a folding fan.",
+            "zh": "我买了一把折扇。",
+            "see": "图里是一把打开的折扇，扇面上画着开花的树枝，下面挂着红色的穗子。",
+            "ask": "A 问 Did you buy anything special in Sichuan?（你在四川买了什么特别的东西吗？）B 先回答 Yes（是的），空格要接着说买了什么。\n图里是一把折扇，所以写“我买了一把折扇”。\nA 用了 Did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "bought",
+                "买了",
+                "buy（买）的过去式是 bought，这个词要单独记。"
+              ],
+              [
+                "a folding fan",
+                "一把折扇",
+                "fan 是“扇子”。fold 是“折叠”，folding 是“可以折叠的”，folding fan 就是“折扇”。只有一把，所以前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I bought a beautiful folding fan.",
+                "加上 beautiful（漂亮的）"
+              ],
+              [
+                "I bought a folding fan in Sichuan.",
+                "加上 in Sichuan（在四川）"
+              ],
+              [
+                "I bought a Chinese fan.",
+                "Chinese fan 是“中国扇子”，不会写 folding 时可以这样写"
+              ]
+            ],
+            "e": "不要写成 I buy a folding fan 或者 I buyed a folding fan。说的是过去的事，buy 的过去式是 bought。也不要漏掉前面的 a。",
+            "k": "说买了什么：主语 + bought + a + 东西",
+            "w": [
+              [
+                "folding fan",
+                "phr.",
+                "折扇"
+              ],
+              [
+                "buy",
+                "v.",
+                "买（过去式 bought）"
+              ],
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5712,7 +5885,58 @@ window.JINAN_PAPERS.push({
             "Does Henry run more quickly than Max?",
             "Is Henry as fast as Max?",
             "Is Henry faster than Max?"
-          ]
+          ],
+          "sit": {
+            "en": "Does Henry run as fast as Max?",
+            "zh": "亨利跑得和马克斯一样快吗？",
+            "see": "图里两个男孩在跑步，Max 跑在前面，Henry 跑在后面。",
+            "ask": "B 说 No, Max runs faster than him（不，马克斯跑得比他快）。him（他）指图里跑在后面的 Henry（亨利），所以 A 问的是 Henry 跑得怎么样。\nB 用 No 回答，再说 Max 更快，所以 A 可以问“亨利跑得和马克斯一样快吗”。\nB 用的是 runs，是一般现在时，所以 A 用 Does 开头来问。",
+            "parts": [
+              [
+                "Does Henry",
+                "亨利",
+                "这句话的动词是 run（跑），变成问句时，要在最前面加 Does。Henry 是一个人，所以用 Does，不用 Do。"
+              ],
+              [
+                "run",
+                "跑得",
+                "run 是“跑”。前面已经有 Does，所以 run 用原形，不加 s。"
+              ],
+              [
+                "as fast as Max",
+                "和马克斯一样快",
+                "as … as … 是“和……一样……”。中间的 fast（快）用原来的样子，不能变成 faster。"
+              ]
+            ],
+            "also": [
+              [
+                "Does Henry run faster than Max?",
+                "换一个问法：亨利跑得比马克斯快吗"
+              ],
+              [
+                "Is Henry as fast as Max?",
+                "用 Is 来问，后面就不写 run"
+              ],
+              [
+                "Does Henry run as quickly as Max?",
+                "quickly 也是“快”"
+              ]
+            ],
+            "e": "不要写成 Does Henry runs as fast as Max，前面有了 Does，run 就不加 s。也不要写成 as faster as，两个 as 中间用 fast。",
+            "k": "问是不是一样：Does + A + 动词原形 + as … as + B?",
+            "w": [
+              [
+                "as … as …",
+                "phr.",
+                "和……一样……"
+              ],
+              [
+                "fast",
+                "adv.",
+                "快"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -5746,7 +5970,63 @@ window.JINAN_PAPERS.push({
             "Robots will help people do housework.",
             "Robots will help us do housework.",
             "Robots will do the housework."
-          ]
+          ],
+          "sit": {
+            "en": "There will be more robots.",
+            "zh": "将会有更多的机器人。",
+            "see": "图里的房间里有好几个机器人，有的在拖地，有的推着小车。",
+            "ask": "A 问 What will the future be like?（未来会是什么样子？）所以 B 要说未来会有什么。\n图里有好几个机器人在干活，所以写“将会有更多的机器人”。\nA 用了 will（将会），说的是将来的事，所以 B 也用 will。",
+            "parts": [
+              [
+                "There will be",
+                "将会有",
+                "There is 和 There are 是“有”。说将来会有，就把 is 或 are 换成 will be，写成 There will be。"
+              ],
+              [
+                "more",
+                "更多的",
+                "more 是“更多的”，是 many（许多）的比较级，也就是表示“更……”的形式，意思是比现在多。"
+              ],
+              [
+                "robots",
+                "机器人",
+                "robot 是“机器人”。more 后面的机器人不止一个，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "There will be many robots.",
+                "many 是“许多”"
+              ],
+              [
+                "There will be more and more robots.",
+                "more and more 是“越来越多”"
+              ],
+              [
+                "There will be more robots in the future.",
+                "加上 in the future（在未来）"
+              ]
+            ],
+            "e": "不要写成 There will have more robots。There will be 合起来就是“将会有”，不能用 have。也不要漏掉 robots 的 s。",
+            "k": "说将来会有什么：There will be + 名词",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "future",
+                "n.",
+                "未来；将来"
+              ],
+              [
+                "more",
+                "adj.",
+                "更多的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

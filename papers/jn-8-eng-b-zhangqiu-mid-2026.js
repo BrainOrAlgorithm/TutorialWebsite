@@ -3611,7 +3611,8 @@ window.JINAN_PAPERS.push({
             "Eric is practicing calligraphy.",
             "He is writing calligraphy.",
             "He's writing calligraphy.",
-            "Eric is writing calligraphy."
+            "Eric is writing calligraphy.",
+            "He is practising calligraphy."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在进行时与教材核心词（do calligraphy）",
@@ -3624,7 +3625,54 @@ window.JINAN_PAPERS.push({
               "do calligraphy 练书法"
             ]
           },
-          "stemZh": "A：埃里克在忙什么？\nB：____________________________________________。"
+          "stemZh": "A：埃里克在忙什么？\nB：____________________________________________。",
+          "sit": {
+            "en": "He is doing calligraphy.",
+            "zh": "他正在练书法。",
+            "see": "图里一个男孩坐在桌前，桌上铺着纸，他正在纸上写字。墙上挂着两幅字。",
+            "ask": "A 问 What is Eric up to?（埃里克在忙什么？）be up to 是“在忙什么”，问的是现在正在做的事。\n图里的男孩就是 Eric（埃里克）。他在写字，墙上又挂着字，可以看出他在练书法。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He is",
+                "他正在",
+                "He（他）代替 A 句里的 Eric（埃里克）。He 是一个人，所以用 is。is 后面接 doing，表示“正在”。"
+              ],
+              [
+                "doing",
+                "练",
+                "原形是 do（做）。练书法用 do calligraphy，这里的 do 就是“练”。正在做，所以加 ing，写成 doing。"
+              ],
+              [
+                "calligraphy",
+                "书法",
+                "calligraphy 是“书法”，不能一个一个数，所以前面不加 a，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He is practicing calligraphy.",
+                "practicing 的原形是 practice（练习），去掉 e 再加 ing"
+              ],
+              [
+                "Eric is doing calligraphy.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He doing calligraphy；把 calligraphy 拼错，这个词中间有两个 l，结尾是 phy。",
+            "k": "正在做某事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "do calligraphy",
+                "phr.",
+                "练书法"
+              ],
+              [
+                "be up to",
+                "phr.",
+                "在忙（某事）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -3645,7 +3693,8 @@ window.JINAN_PAPERS.push({
             "I hurt myself when I fell down from my bike.",
             "I hurt myself when I fell off a bike.",
             "I hurt myself when I fell off my bicycle.",
-            "I hurt myself by falling off my bike."
+            "I hurt myself by falling off my bike.",
+            "I fell off my bike and hurt myself."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时不规则动词（fall → fell off）",
@@ -3659,7 +3708,54 @@ window.JINAN_PAPERS.push({
               "hurt oneself 弄伤自己"
             ]
           },
-          "stemZh": "A：你是怎么弄伤自己的？\nB：____________________________________________。"
+          "stemZh": "A：你是怎么弄伤自己的？\nB：____________________________________________。",
+          "sit": {
+            "en": "I fell off my bike.",
+            "zh": "我从自行车上摔下来了。",
+            "see": "图里一个男孩摔倒在地上，旁边倒着一辆自行车。",
+            "ask": "A 问 How did you hurt yourself?（你是怎么受伤的？）所以 B 要说出受伤的原因。\n图里的男孩就是 B，看图可以知道：他从自行车上摔下来了。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "fell off",
+                "摔下来了",
+                "fall off 是“从……上摔下来”。fall（摔、落）的过去式是 fell，这个词要单独记。"
+              ],
+              [
+                "my bike",
+                "自行车",
+                "bike 是“自行车”。bike 前面不能空着，这里加 my（我的），说明是自己的车。写成 a bike 或 the bike 也对。"
+              ]
+            ],
+            "also": [
+              [
+                "I fell off my bicycle.",
+                "bicycle 也是“自行车”，和 bike 意思一样"
+              ],
+              [
+                "I hurt myself when I fell off my bike.",
+                "说得更完整：我从自行车上摔下来的时候受伤了"
+              ]
+            ],
+            "e": "不要写成 I fall off my bike。说的是过去的事，fall 要变成 fell。也不要写成 felt，felt 是 feel（感觉）的过去式。",
+            "k": "说过去发生的事：主语 + 动词的过去式；fall off + 东西",
+            "w": [
+              [
+                "fall off",
+                "phr.",
+                "从……上摔下来"
+              ],
+              [
+                "hurt oneself",
+                "phr.",
+                "弄伤自己；受伤"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -3700,7 +3796,63 @@ window.JINAN_PAPERS.push({
               "face to face adv. 面对面地"
             ]
           },
-          "stemZh": "A：如果劳拉在家里遇到问题，她可以做什么？\nB：____________________________________________。"
+          "stemZh": "A：如果劳拉在家里遇到问题，她可以做什么？\nB：____________________________________________。",
+          "sit": {
+            "en": "She can talk to her mother.",
+            "zh": "她可以和妈妈谈谈。",
+            "see": "图里一个孩子和一位女士坐在沙发上。女士看着孩子，两个人在说话。",
+            "ask": "A 问 What can Laura do if she has problems at home?（如果劳拉在家里遇到问题，她可以做什么？）所以 B 要说出一个办法。\n图里的孩子就是 Laura（劳拉），她在和妈妈说话，所以办法是“和妈妈谈谈”。\nA 用了 can（可以），B 也用 can，后面接动词原形，也就是没有变化的动词。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Laura（劳拉）。"
+              ],
+              [
+                "can",
+                "可以",
+                "can 是“可以、能”。不管主语是谁，can 都不变。"
+              ],
+              [
+                "talk to",
+                "谈谈",
+                "talk to + 人，是“和某人谈谈”。can 后面用动词原形，所以 talk 不加 s。"
+              ],
+              [
+                "her mother",
+                "妈妈",
+                "mother 是“妈妈”。英文要说清楚是谁的妈妈，所以加 her（她的），指 Laura 的。"
+              ]
+            ],
+            "also": [
+              [
+                "She can talk with her mother.",
+                "talk with 也是“和……谈谈”"
+              ],
+              [
+                "She can communicate with her mother.",
+                "communicate with 是“和……交流”"
+              ],
+              [
+                "She can have a face-to-face talk with her mother.",
+                "have a face-to-face talk 是“面对面谈一谈”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 talk her mother，talk 后面接人时要加 to 或 with；给动词加了 s，写成 can talks，can 后面要用动词原形。",
+            "k": "说办法：主语 + can + 动词原形",
+            "w": [
+              [
+                "talk to",
+                "phr.",
+                "和……谈话"
+              ],
+              [
+                "problem",
+                "n.",
+                "问题；难题"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -3717,7 +3869,9 @@ window.JINAN_PAPERS.push({
             "You should go to a dentist and get an X-ray.",
             "You should go to the dentist and get an X-ray.",
             "You should go to see a dentist.",
-            "You should go to see the dentist."
+            "You should go to see the dentist.",
+            "You should go and see a dentist.",
+            "You'd better go to the dentist."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 情态动词 should 提医疗建议（see a dentist）",
@@ -3731,7 +3885,63 @@ window.JINAN_PAPERS.push({
               "get an X-ray 拍 X 光片"
             ]
           },
-          "stemZh": "A：我牙疼。我应该怎么办？\nB：____________________________________________。"
+          "stemZh": "A：我牙疼。我应该怎么办？\nB：____________________________________________。",
+          "sit": {
+            "en": "You should go to the dentist.",
+            "zh": "你应该去看牙医。",
+            "see": "图里一个孩子躺在看牙用的椅子上，旁边有灯、水池和看牙的工具。",
+            "ask": "A 说 I have a toothache（我牙疼），又问 What should I do?（我该怎么办？）所以 B 要给 A 一个建议。\n图里是看牙的地方，所以建议是“去看牙医”。\nA 用 should（应该）来问，B 也用 should 来回答，后面接动词原形，也就是没有变化的动词。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说的是 I（我），B 对着 A 说话，要换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给别人提建议。不管主语是谁，should 都不变。"
+              ],
+              [
+                "go to the dentist",
+                "去看牙医",
+                "dentist 是“牙医”。go to the dentist 是固定搭配，意思是“去看牙医”。dentist 前面的 the 不能漏，写成 a dentist 也对。should 后面用动词原形，所以 go 不变。"
+              ]
+            ],
+            "also": [
+              [
+                "You should see a dentist.",
+                "see a dentist 也是“看牙医”"
+              ],
+              [
+                "You should go to see a dentist.",
+                "go to see 是“去看”"
+              ],
+              [
+                "You should see a dentist and get an X-ray.",
+                "多说了一步：拍一张 X 光片"
+              ]
+            ],
+            "e": "不要写成 You should to go to the dentist。should 后面直接接动词原形，中间不加 to。主语也不要写成 I，因为牙疼的是 A，B 要对 A 说 You（你）。",
+            "k": "提建议：You should + 动词原形",
+            "w": [
+              [
+                "go to the dentist",
+                "phr.",
+                "去看牙医"
+              ],
+              [
+                "dentist",
+                "n.",
+                "牙医"
+              ],
+              [
+                "toothache",
+                "n.",
+                "牙疼"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -3798,7 +4008,64 @@ window.JINAN_PAPERS.push({
               "in size 在面积/大小上"
             ]
           },
-          "stemZh": "A：撒哈拉沙漠有多大？\nB：____________________________________________。"
+          "stemZh": "A：撒哈拉沙漠有多大？\nB：____________________________________________。",
+          "sit": {
+            "en": "It's about 9,000,000 square kilometres in size.",
+            "zh": "它的面积大约是 900 万平方公里。",
+            "see": "图里是一片沙漠，右下角写着“9,000,000 平方公里”。",
+            "ask": "A 问 How big is the Sahara Desert?（撒哈拉沙漠有多大？）How big（多大）问的是大小，所以 B 要回答面积。\n图上已经写了 9,000,000 平方公里，把这个数和单位写成英文。\n沙漠的大小是一个事实，A 用的是 is，B 也用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 the Sahara Desert（撒哈拉沙漠）。"
+              ],
+              [
+                "about",
+                "大约",
+                "about 放在数字前面，是“大约”。"
+              ],
+              [
+                "9,000,000 square kilometres",
+                "900 万平方公里",
+                "square 是“平方的”，kilometre 是“公里”。数量比一多，所以 kilometre 后面加 s。写成 kilometers 也对，那是美国的拼法。"
+              ],
+              [
+                "in size",
+                "面积",
+                "size 是“大小”。in size 放在数字和单位后面，说明这是“面积、大小”。不写 in size，句子也对。"
+              ]
+            ],
+            "also": [
+              [
+                "It's about 9,000,000 square kilometres.",
+                "不写 in size，意思一样"
+              ],
+              [
+                "It's 9,000,000 square kilometres in size.",
+                "不写 about，直接说这个数"
+              ]
+            ],
+            "e": "常见的错是忘了给 kilometre 加 s。如果用单词写数字，要写 nine million（九百万），不要写 nine millions，因为 million 前面有具体的数字时不加 s。",
+            "k": "回答面积：It's about + 数字 + square kilometres in size",
+            "w": [
+              [
+                "square kilometre",
+                "phr.",
+                "平方公里"
+              ],
+              [
+                "about",
+                "adv.",
+                "大约"
+              ],
+              [
+                "size",
+                "n.",
+                "大小；面积"
+              ]
+            ]
+          }
         }
       ]
     },

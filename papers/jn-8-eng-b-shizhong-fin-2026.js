@@ -6241,7 +6241,54 @@ window.JINAN_PAPERS.push({
               "in one's free time 在某人空闲时"
             ]
           },
-          "stemZh": "A：Lin Xia 在空闲时间做什么？\nB：______。"
+          "stemZh": "A：Lin Xia 在空闲时间做什么？\nB：______。",
+          "sit": {
+            "en": "She plays the flute.",
+            "zh": "她吹长笛。",
+            "see": "图里一个扎着马尾辫的女孩正在吹长笛。",
+            "ask": "A 问 What does Lin Xia do in her free time?（Lin Xia 在空闲时间做什么？）B 要说出她平时做的事，看图可以知道是吹长笛。\nA 用了 does，问的是平时常做的事，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lin Xia。A 句里的 her（她的）说明 Lin Xia 是女孩。"
+              ],
+              [
+                "plays",
+                "吹",
+                "play 后面接乐器，是“演奏”，这里是“吹”。主语 She 只有一个人，所以动词后面要加 s，写成 plays。"
+              ],
+              [
+                "the flute",
+                "长笛",
+                "flute 是“长笛、笛子”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "She likes playing the flute.",
+                "意思是“她喜欢吹长笛”。like 要加 s，后面的 play 写成 playing"
+              ],
+              [
+                "She often plays the flute in her free time.",
+                "often 是“经常”，in her free time 是“在她的空闲时间”"
+              ]
+            ],
+            "e": "不要写成 She is playing the flute。图里的女孩虽然正在吹，但 A 问的是她平时做什么，所以用 plays。也不要漏掉 flute 前面的 the。",
+            "k": "说某人平时做什么：She + 动词加 s；play the + 乐器",
+            "w": [
+              [
+                "play the flute",
+                "phr.",
+                "吹长笛"
+              ],
+              [
+                "flute",
+                "n.",
+                "长笛；笛子"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6267,7 +6314,64 @@ window.JINAN_PAPERS.push({
               "the longest 最长的"
             ]
           },
-          "stemZh": "A：______？\nB：不，长江是中国最长的河流。"
+          "stemZh": "A：______？\nB：不，长江是中国最长的河流。",
+          "sit": {
+            "en": "Is the Yellow River the longest river in China?",
+            "zh": "黄河是中国最长的河流吗？",
+            "see": "图里是一座母亲和孩子的雕像，底座上写着“黄河母亲”。",
+            "ask": "B 用 No（不）来回答，说明 A 问的是“是不是”，用 Is 开头。\nB 接着说 the Yangtze River is the longest river in China（长江是中国最长的河流），这是在纠正 A。图里写着“黄河”，所以 A 问的是：黄河是不是最长的。\nB 用了 is，说的是现在的事实，A 也用一般现在时。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "问“是不是”，把 is 放到句子最前面。黄河只有一条，所以用 Is。"
+              ],
+              [
+                "the Yellow River",
+                "黄河",
+                "yellow 是“黄色的”，river 是“河”。河的名字前面要加 the，Yellow 和 River 的第一个字母都要大写。"
+              ],
+              [
+                "the longest river",
+                "最长的河流",
+                "long 是“长的”，后面加 est，longest 就是“最长的”。说“最……的”，前面要加 the。"
+              ],
+              [
+                "in China",
+                "中国",
+                "in China 是“在中国”，说明是在中国的河流里比。"
+              ]
+            ],
+            "also": [
+              [
+                "Is the Yellow River the longest in China?",
+                "省掉 river，意思一样"
+              ],
+              [
+                "Is the Yellow River longer than any other river in China?",
+                "longer than any other river 是“比其他任何一条河都长”，意思也是最长"
+              ]
+            ],
+            "e": "最容易漏掉 the。这句话里有两个 the：河的名字前面一个，longest 前面一个。也不要写成 the most long river，long 这个词很短，直接在后面加 est，不用 most。",
+            "k": "问是不是最……的：Is + 主语 + the + 形容词加 est + 名词 + in …?",
+            "w": [
+              [
+                "the Yellow River",
+                "phr.",
+                "黄河"
+              ],
+              [
+                "the Yangtze River",
+                "phr.",
+                "长江"
+              ],
+              [
+                "long",
+                "adj.",
+                "长的（最长的：longest）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6296,7 +6400,64 @@ window.JINAN_PAPERS.push({
               "at that time 当时"
             ]
           },
-          "stemZh": "A：______？\nB：那时我们正在吃晚饭。"
+          "stemZh": "A：______？\nB：那时我们正在吃晚饭。",
+          "sit": {
+            "en": "What were you doing when the earthquake happened?",
+            "zh": "地震发生时你们正在做什么？",
+            "see": "图里一栋楼房损坏得很厉害，周围堆着倒塌下来的碎块，这是地震后的样子。",
+            "ask": "B 说 We were having dinner at that time（那时我们正在吃晚饭），说的是正在做的事，所以 A 问的是“你们正在做什么”。\nB 用了 were having，是过去进行时（was / were + 动词的 -ing 形式，说过去某个时候正在做的事），A 也用它来问。\nat that time（那时）是哪个时候，要看图：地震发生的时候。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问“做什么”，用 What 开头。"
+              ],
+              [
+                "were you doing",
+                "你们正在做",
+                "B 用 We（我们）回答，所以这里的 you 是“你们”。说的是过去的事，和 you 一起用的是 were。do 是“做”，正在做，所以写成 doing。"
+              ],
+              [
+                "when",
+                "时",
+                "when 是“当……的时候”，后面接一句话，说清楚是哪个时候。"
+              ],
+              [
+                "the earthquake",
+                "地震",
+                "earth 是“大地”，quake 是“震动”，合起来是“地震”。说的是大家都知道的那一次，所以前面加 the。"
+              ],
+              [
+                "happened",
+                "发生",
+                "happen 是“发生”。地震是过去的事，所以加 ed，写成过去式 happened。"
+              ]
+            ],
+            "also": [
+              [
+                "What were you doing when the earthquake hit?",
+                "hit 是“袭击、来袭”，过去式还是 hit"
+              ],
+              [
+                "What were you doing at the time of the earthquake?",
+                "at the time of 是“在……的时候”，后面接名词"
+              ]
+            ],
+            "e": "不要写成 What did you do when the earthquake happened? 这样问的是“地震发生时你们做了什么”，B 回答的是“正在吃”，所以要用 were you doing。",
+            "k": "问某事发生时正在做什么：What were you doing when + 主语 + 过去式?",
+            "w": [
+              [
+                "earthquake",
+                "n.",
+                "地震"
+              ],
+              [
+                "happen",
+                "v.",
+                "发生"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6330,7 +6491,59 @@ window.JINAN_PAPERS.push({
               "bow v. 鞠躬"
             ]
           },
-          "stemZh": "A：美国人通常用鞠躬来问候别人吗？\nB：不，他们不这样做。______。"
+          "stemZh": "A：美国人通常用鞠躬来问候别人吗？\nB：不，他们不这样做。______。",
+          "sit": {
+            "en": "They usually shake hands.",
+            "zh": "他们通常握手。",
+            "see": "图里两只手握在一起。",
+            "ask": "A 问 Do people in the US usually bow to greet others?（美国人通常用鞠躬来问候别人吗？）B 说 No, they don't（不，他们不这样做），所以空格要接着说他们是怎么做的。看图可以知道是握手。\nA 用了 Do 和 usually（通常），说的是平时的习惯，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people in the US（美国人）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 shake 前面。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake hands 是固定搭配，意思是“握手”。主语 They 不止一个人，所以 shake 用原形，不加 s。握手要用到两个人的手，所以用复数 hands。"
+              ]
+            ],
+            "also": [
+              [
+                "They usually greet others by shaking hands.",
+                "by + 动词的 -ing 形式，表示“用……的方式”"
+              ],
+              [
+                "They're supposed to shake hands.",
+                "be supposed to 是“应该”，后面用动词原形，意思是“他们按习惯应该握手”"
+              ]
+            ],
+            "e": "不要写成 They usually shakes hand。They 是“他们”，不止一个人，shake 不加 s；要加 s 的是 hand，写成 hands。",
+            "k": "说一群人的习惯：They usually + 动词原形",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "bow",
+                "v.",
+                "鞠躬"
+              ],
+              [
+                "greet",
+                "v.",
+                "问候；跟……打招呼"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6357,7 +6570,59 @@ window.JINAN_PAPERS.push({
               "novel n. 小说"
             ]
           },
-          "stemZh": "A：______？\nB：是的，有过。我非常喜欢它。"
+          "stemZh": "A：______？\nB：是的，有过。我非常喜欢它。",
+          "sit": {
+            "en": "Have you ever read The Three-Body Problem?",
+            "zh": "你曾经读过《三体》吗？",
+            "see": "图里是一本书的封面，上面写着书名 The Three-Body Problem（《三体》）。",
+            "ask": "B 回答 Yes, I have（是的，有过）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你做过没有”，用现在完成时（have + 动词的过去分词，说到现在为止做过的事）。\nB 又说 I love it so much（我非常喜欢它），it（它）指的就是图里的这本书。对一本书，要问的是“读过没有”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you 开头。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read 是“读”。它的过去分词写出来还是 read，只是读音变得和 red（红色）一样。前面有 Have，所以用过去分词。"
+              ],
+              [
+                "The Three-Body Problem",
+                "《三体》",
+                "这是书名，照着图上抄。每个词的第一个字母都要大写，Three 和 Body 中间有一条短横线。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read The Three-Body Problem?",
+                "不写 ever，意思差不多"
+              ],
+              [
+                "Have you read the book The Three-Body Problem?",
+                "书名前面加上 the book（这本书）"
+              ]
+            ],
+            "e": "不要写成 Did you read The Three-Body Problem? 用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。",
+            "k": "问读过没有：Have you ever read + 书名?",
+            "w": [
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去式和过去分词都写作 read）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

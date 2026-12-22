@@ -6639,7 +6639,64 @@ window.JINAN_PAPERS.push({
               "free time 空闲时间"
             ]
           },
-          "stemZh": "A：嗨，Sam，你空闲时间通常做什么？\nB：______。"
+          "stemZh": "A：嗨，Sam，你空闲时间通常做什么？\nB：______。",
+          "sit": {
+            "en": "I usually practice calligraphy in my free time.",
+            "zh": "我空闲时间通常练书法。",
+            "see": "图里一只手握着毛笔在纸上写字，旁边放着一个装着墨的砚台。",
+            "ask": "A 问 Sam, what do you usually do in your free time?（Sam，你空闲时间通常做什么？）B 就是 Sam，要说自己平时做的事。看图可以知道是练书法。\nA 用了 do 和 usually（通常），问的是平时的习惯，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 practice 前面。"
+              ],
+              [
+                "practice calligraphy",
+                "练书法",
+                "practice 是“练习”，主语是 I，所以用原形，不加 s。calligraphy 是“书法”。"
+              ],
+              [
+                "in my free time",
+                "空闲时间",
+                "in one's free time 是固定搭配，意思是“在某人的空闲时间”。说自己，所以用 my（我的）。"
+              ]
+            ],
+            "also": [
+              [
+                "I usually practise calligraphy.",
+                "practise 是英国的写法，也对；后面的 in my free time 可以不写"
+              ],
+              [
+                "I usually do calligraphy in my free time.",
+                "do calligraphy 是“写书法、练书法”，do 在这里和 practice 意思差不多"
+              ]
+            ],
+            "e": "不要照抄 A 句，写成 in your free time。B 说的是自己，要把 your（你的）换成 my（我的）。另外 calligraphy 中间是两个 l，不要少写一个。",
+            "k": "说自己平时做什么：I usually + 动词原形 + in my free time",
+            "w": [
+              [
+                "calligraphy",
+                "n.",
+                "书法"
+              ],
+              [
+                "practice",
+                "v.",
+                "练习"
+              ],
+              [
+                "free time",
+                "phr.",
+                "空闲时间"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6672,7 +6729,59 @@ window.JINAN_PAPERS.push({
               "feel sick 感觉不舒服"
             ]
           },
-          "stemZh": "A：妈妈，我觉得不舒服。我该怎么办？\nB：______。"
+          "stemZh": "A：妈妈，我觉得不舒服。我该怎么办？\nB：______。",
+          "sit": {
+            "en": "You should take your temperature.",
+            "zh": "你应该量体温。",
+            "see": "图里一个女孩靠在床上，嘴里含着体温计，旁边的圆圈里也画着一支体温计。",
+            "ask": "A 说 I feel sick（我觉得不舒服），又问 What should I do?（我该怎么办？），B 是妈妈，要给一个建议。图里画的是体温计，建议就是量体温。\nA 用 should（应该）来问，B 也用 should 来回答。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说的是 I（我），B 对 A 说话，所以换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给建议。它后面的动词用原形。"
+              ],
+              [
+                "take",
+                "量",
+                "take 的意思很多，和 temperature 放在一起，是“量（体温）”。前面有 should，所以用原形 take。"
+              ],
+              [
+                "your temperature",
+                "体温",
+                "temperature 是“体温、温度”。take one's temperature 是固定搭配，意思是“量体温”，中间要说清楚是谁的。这里是对 A 说，所以用 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "You'd better take your temperature.",
+                "You'd better 是 You had better 的缩写，意思是“你最好”，后面也用动词原形"
+              ],
+              [
+                "You should lie down and take your temperature.",
+                "lie down 是“躺下”，图里的女孩正好在床上"
+              ]
+            ],
+            "e": "不要写成 You should to take your temperature。should 后面直接接动词原形，中间不加 to。也不要漏掉 temperature 前面的 your。",
+            "k": "给建议：You should + 动词原形",
+            "w": [
+              [
+                "take one's temperature",
+                "phr.",
+                "量体温"
+              ],
+              [
+                "temperature",
+                "n.",
+                "体温；温度"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6705,7 +6814,54 @@ window.JINAN_PAPERS.push({
               "height n. 高度"
             ]
           },
-          "stemZh": "A：______？\nB：它高 8848.86 米，是世界上最高的山。"
+          "stemZh": "A：______？\nB：它高 8848.86 米，是世界上最高的山。",
+          "sit": {
+            "en": "How high is Mount Qomolangma?",
+            "zh": "珠穆朗玛峰有多高？",
+            "see": "图里是一座雪山，下面写着山的名字 Mount Qomolangma（珠穆朗玛峰）。",
+            "ask": "B 说 It is 8848.86 meters high（它高 8848.86 米），说的是高度，所以 A 问的是“有多高”，用 How high 开头。\nB 句里的 It（它）就是图里的珠穆朗玛峰，A 要把山的名字说出来。\n山有多高，说的是现在的事实，用一般现在时，B 用了 is，A 也用 is。",
+            "parts": [
+              [
+                "How high",
+                "多高",
+                "high 是“高的”，前面加上 How，How high 就是“多高”。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有多高”，英文用 is，不用 has。山只有一座，所以用 is。这是问句，is 放在山的名字前面。"
+              ],
+              [
+                "Mount Qomolangma",
+                "珠穆朗玛峰",
+                "Mount 是“山、峰”，放在山的名字前面。这是专门的名字，两个词的第一个字母都要大写，可以照图上抄。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the height of Mount Qomolangma?",
+                "height 是名词“高度”，这时用 What（什么）来问"
+              ],
+              [
+                "How high is Mount Everest?",
+                "Mount Everest 是珠穆朗玛峰的另一个英文名"
+              ]
+            ],
+            "e": "不要写成 How high Mount Qomolangma is? 这是问句，is 要放在山的名字前面。",
+            "k": "问山有多高：How high is + 山的名字?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "Mount Qomolangma",
+                "phr.",
+                "珠穆朗玛峰"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6732,7 +6888,59 @@ window.JINAN_PAPERS.push({
               "do yoga 做瑜伽"
             ]
           },
-          "stemZh": "A：Alice，______？\nB：没有，我昨晚练瑜伽了。"
+          "stemZh": "A：Alice，______？\nB：没有，我昨晚练瑜伽了。",
+          "sit": {
+            "en": "did you play the flute last night?",
+            "zh": "你昨晚吹笛子了吗？",
+            "see": "图里一个扎着两条辫子的女孩正在吹笛子。",
+            "ask": "B 回答 No, I did yoga last night（没有，我昨晚练瑜伽了）。用 No 回答，说明 A 问的是“有没有做某事”。看图可以知道，这件事是吹笛子。\nlast night 是“昨晚”，说的是过去的事，所以 A 用一般过去时来问，用 did 开头。\n空格前面已经有 Alice 和逗号，did 不在句子开头，所以 d 用小写。",
+            "parts": [
+              [
+                "did you",
+                "你",
+                "问对方过去有没有做某事，用 did you 开头。"
+              ],
+              [
+                "play",
+                "吹",
+                "play 后面接乐器，是“演奏”，这里是“吹”。前面已经有 did，所以 play 用原形。"
+              ],
+              [
+                "the flute",
+                "笛子",
+                "flute 是“笛子”。play 后面接乐器时，乐器前面要加 the。"
+              ],
+              [
+                "last night",
+                "昨晚",
+                "last 是“上一个”，last night 是“昨晚”，前面不加 in，也不加 at。"
+              ]
+            ],
+            "also": [
+              [
+                "did you play the flute?",
+                "不写 last night 也可以，B 的回答里已经说了是昨晚"
+              ],
+              [
+                "did you play the bamboo flute last night?",
+                "bamboo 是“竹子”，bamboo flute 是“竹笛”"
+              ]
+            ],
+            "e": "不要写成 did you played the flute。前面用了 did，已经表示过去，后面的 play 用原形，不加 ed。也不要漏掉 flute 前面的 the。",
+            "k": "问过去有没有做：Did you + 动词原形 …?",
+            "w": [
+              [
+                "play the flute",
+                "phr.",
+                "吹笛子"
+              ],
+              [
+                "last night",
+                "phr.",
+                "昨晚"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6783,7 +6991,59 @@ window.JINAN_PAPERS.push({
               "Mother's Day 母亲节"
             ]
           },
-          "stemZh": "A：母亲节快到了！Eric 会为他妈妈做点什么吗？\nB：当然。______。"
+          "stemZh": "A：母亲节快到了！Eric 会为他妈妈做点什么吗？\nB：当然。______。",
+          "sit": {
+            "en": "He will give a present to his mother.",
+            "zh": "他会送一份礼物给他妈妈。",
+            "see": "图里一个小男孩正把一个系着蝴蝶结的礼物盒递给妈妈。",
+            "ask": "A 问 Will Eric do anything for his mother?（Eric 会为他妈妈做点什么吗？）B 先说 Of course（当然），空格要接着说 Eric 会做什么。看图可以知道是送礼物。\n母亲节快到了，还没到，说的是以后的事。A 用 Will 来问，B 也用 will + 动词原形。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Eric。"
+              ],
+              [
+                "will give",
+                "会送",
+                "give 是“给、送”。will 是“会、将要”，说以后的事，后面的动词用原形 give。"
+              ],
+              [
+                "a present",
+                "一份礼物",
+                "present 是“礼物”，图里只有一份，前面加 a。"
+              ],
+              [
+                "to his mother",
+                "给他妈妈",
+                "give + 东西 + to + 人，是“把东西送给某人”。his mother 是“他的妈妈”，his（他的）指 Eric 的。"
+              ]
+            ],
+            "also": [
+              [
+                "He will give his mother a present.",
+                "先说人再说东西，中间就不用 to"
+              ],
+              [
+                "He will give a gift to his mother.",
+                "gift 也是“礼物”"
+              ]
+            ],
+            "e": "不要写成 He will gives a present。will 后面的动词用原形，不加 s。也不要写成 give a present his mother，先说东西再说人时，人的前面要有 to。",
+            "k": "送东西给某人：give + 东西 + to + 人 = give + 人 + 东西",
+            "w": [
+              [
+                "present",
+                "n.",
+                "礼物"
+              ],
+              [
+                "give",
+                "v.",
+                "给；送"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

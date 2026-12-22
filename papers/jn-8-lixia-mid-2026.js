@@ -5710,7 +5710,73 @@ window.JINAN_PAPERS.push({
               "bought（buy 的过去式）买"
             ]
           },
-          "stemZh": "A: 你妈妈生日那天，你给她买了什么？\nB: ______。"
+          "stemZh": "A: 你妈妈生日那天，你给她买了什么？\nB: ______。",
+          "sit": {
+            "en": "I bought a scarf for my mother on her birthday.",
+            "zh": "我在妈妈生日那天给她买了一条围巾。",
+            "see": "图里是一条围巾，两头有穗子。",
+            "ask": "A 问 What did you buy for your mother on her birthday?（你妈妈生日那天，你给她买了什么？）所以 B 要说出买的东西。\n图里是一条围巾，所以写“我给她买了一条围巾”。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "bought",
+                "买了",
+                "buy（买）的过去式是 bought，这个词要单独记。"
+              ],
+              [
+                "a scarf",
+                "一条围巾",
+                "scarf 是“围巾”。图里只有一条，所以前面加 a。"
+              ],
+              [
+                "for my mother",
+                "给她",
+                "buy + 东西 + for + 人，是“给某人买某物”。这里的“她”就是 my mother（我妈妈）。A 说 your mother（你妈妈），B 要换成 my mother。"
+              ],
+              [
+                "on her birthday",
+                "在妈妈生日那天",
+                "birthday 是“生日”，是具体的一天，前面用 on。her（她的）指妈妈的。"
+              ]
+            ],
+            "also": [
+              [
+                "I bought my mother a scarf on her birthday.",
+                "把人放在前面：buy + 人 + 东西，这时不加 for"
+              ],
+              [
+                "I bought a scarf for her.",
+                "用 her（她）代替 my mother，后面的时间不说也可以"
+              ],
+              [
+                "I bought a scarf.",
+                "只说买了什么，也能回答 A 的问题"
+              ]
+            ],
+            "e": "不要写成 I buy a scarf 或者 I buyed a scarf。说的是过去的事，buy 的过去式是 bought。也不要漏掉 scarf 前面的 a。",
+            "k": "给某人买某物：bought + 东西 + for + 人",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "buy",
+                "v.",
+                "买（过去式 bought）"
+              ],
+              [
+                "on one's birthday",
+                "phr.",
+                "在某人生日那天"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -5736,7 +5802,8 @@ window.JINAN_PAPERS.push({
             "May I put the flowers by the window?",
             "May I put some flowers near the window?",
             "Could I put some flowers by the window?",
-            "Could I put the flowers by the window?"
+            "Could I put the flowers by the window?",
+            "Can I put some flowers next to the window?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · Can I ...? 请求许可",
@@ -5750,7 +5817,64 @@ window.JINAN_PAPERS.push({
               "put 放"
             ]
           },
-          "stemZh": "A: ______？\nB: 当然可以。奶奶很喜欢它们。"
+          "stemZh": "A: ______？\nB: 当然可以。奶奶很喜欢它们。",
+          "sit": {
+            "en": "Can I put some flowers by the window?",
+            "zh": "我可以在窗边放一些花吗？",
+            "see": "图里一个女孩双手扶着花瓶，花瓶里插满了花，就放在窗户旁边。",
+            "ask": "B 说 Of course you can（你当然可以），说明 A 在问“我可以……吗”，所以用 Can I 开头。\nB 又说 Grandma loves them（奶奶很喜欢它们），them（它们）指图里的花。\n图里的女孩把花放在窗边，所以 A 问的是“我可以在窗边放一些花吗”。",
+            "parts": [
+              [
+                "Can I",
+                "我可以",
+                "Can I … 是“我可以……吗”，用来问别人同不同意。变成问句时，can 放到 I 前面。"
+              ],
+              [
+                "put",
+                "放",
+                "put 是“放”。前面有 can，所以用动词原形，也就是没有变化的动词。"
+              ],
+              [
+                "some flowers",
+                "一些花",
+                "some 是“一些”，flower 是“花”，不止一朵，所以加 s。问别人同不同意、希望对方说可以的时候，用 some，不用 any。"
+              ],
+              [
+                "by the window",
+                "在窗边",
+                "by 在这里是“在……旁边”，window 是“窗户”，合起来是“在窗边”。"
+              ]
+            ],
+            "also": [
+              [
+                "Can I put the flowers near the window?",
+                "near 是“在……附近”。the flowers 指手里的这些花"
+              ],
+              [
+                "May I put some flowers by the window?",
+                "May I … 也是“我可以……吗”，比 Can I 更客气"
+              ]
+            ],
+            "e": "不要写成 Can I to put some flowers。can 后面直接接动词原形，不加 to。也不要写成 a flower，B 说的是 them（它们），不止一朵。",
+            "k": "问可不可以做：Can I + 动词原形 …?",
+            "w": [
+              [
+                "put",
+                "v.",
+                "放"
+              ],
+              [
+                "by the window",
+                "phr.",
+                "在窗边"
+              ],
+              [
+                "of course",
+                "phr.",
+                "当然"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5778,7 +5902,63 @@ window.JINAN_PAPERS.push({
               "healthy 健康的（healthier）"
             ]
           },
-          "stemZh": "A: ______？（用比较级）\nB: 是的，他是。他饮食健康，也经常锻炼，但 Bill 不是这样。"
+          "stemZh": "A: ______？（用比较级）\nB: 是的，他是。他饮食健康，也经常锻炼，但 Bill 不是这样。",
+          "sit": {
+            "en": "Is Tom slimmer than Bill?",
+            "zh": "汤姆比比尔苗条吗？",
+            "see": "图里站着两个男孩，左边的 Bill 比较胖，右边的 Tom 比较瘦。",
+            "ask": "B 说 Yes, he is（是的），用 is 回答，说明 A 是用 Is 开头来问的。\nB 说 he（他）吃得好、锻炼多，又说 but Bill doesn't（但是比尔不是这样），可见 he 不是 Bill（比尔），是图里的 Tom（汤姆）。\n图里 Tom 更瘦。题目要求用比较级，也就是表示“更……”的形式，所以 A 问的是“汤姆比比尔苗条吗”。",
+            "parts": [
+              [
+                "Is Tom",
+                "汤姆",
+                "原来的句子是 Tom is …，变成问句时，is 放到 Tom 前面。"
+              ],
+              [
+                "slimmer",
+                "苗条",
+                "slim 是“苗条的”。两个人比，要用比较级。slim 要先多写一个 m，再加 er，写成 slimmer。"
+              ],
+              [
+                "than Bill",
+                "比比尔",
+                "than 是“比”，后面接被比的人 Bill（比尔）。"
+              ]
+            ],
+            "also": [
+              [
+                "Is Tom thinner than Bill?",
+                "thinner 是 thin（瘦的）的比较级，也要多写一个 n"
+              ],
+              [
+                "Is Tom healthier than Bill?",
+                "healthier 是 healthy（健康的）的比较级，把 y 变成 i 再加 er"
+              ],
+              [
+                "Is Tom much slimmer than Bill?",
+                "much 放在比较级前面，是“……得多”"
+              ]
+            ],
+            "e": "不要写成 Does Tom slimmer than Bill。slimmer 是形容词，不是动词，要用 is 来问，B 也是用 he is 回答的。也不要写成 slimer，少了一个 m。",
+            "k": "问两个人比：Is + A + 比较级 + than + B?",
+            "w": [
+              [
+                "slim",
+                "adj.",
+                "苗条的"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5816,7 +5996,54 @@ window.JINAN_PAPERS.push({
               "scissors 剪刀"
             ]
           },
-          "stemZh": "A: 文文现在正在做什么？\nB: ______。"
+          "stemZh": "A: 文文现在正在做什么？\nB: ______。",
+          "sit": {
+            "en": "She is making paper-cuts.",
+            "zh": "她正在做剪纸。",
+            "see": "图里一个女孩坐在桌前，一只手拿着剪刀，一只手拿着纸，正在剪。桌上放着几张剪好的图案。",
+            "ask": "A 问 What is Wenwen doing now?（文文现在在做什么？）所以 B 要说出她正在做的事。\n图里的女孩就是 Wenwen（文文），看图可以知道，她在做剪纸。\nA 用了 is doing 和 now（现在），所以 B 也用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She is",
+                "她正在",
+                "She（她）代替 A 句里的 Wenwen（文文）。is 后面接 making，表示“正在”。"
+              ],
+              [
+                "making",
+                "做",
+                "原形是 make（做）。正在做，要加 ing。make 结尾的 e 不发音，先去掉 e，再加 ing，写成 making。"
+              ],
+              [
+                "paper-cuts",
+                "剪纸",
+                "paper 是“纸”，cut 是“剪”，paper-cut 是“剪纸作品”。桌上不止一张，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "She is doing paper-cutting.",
+                "paper-cutting 是“剪纸”这件事，前面用 do，后面不加 s"
+              ],
+              [
+                "Wenwen is making paper-cuts.",
+                "不用 She，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She making paper-cuts；忘了去掉 e，写成 makeing。",
+            "k": "正在做某事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "make paper-cuts",
+                "phr.",
+                "做剪纸"
+              ],
+              [
+                "paper-cut",
+                "n.",
+                "剪纸（作品）"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5855,7 +6082,68 @@ window.JINAN_PAPERS.push({
               "among 在……之中"
             ]
           },
-          "stemZh": "A: ______？\nB: 在所有陆地动物中，是猎豹。"
+          "stemZh": "A: ______？\nB: 在所有陆地动物中，是猎豹。",
+          "sit": {
+            "en": "Which animal runs the fastest among all land animals?",
+            "zh": "在所有陆地动物中，哪种动物跑得最快？",
+            "see": "图里是一只正在飞快奔跑的猎豹。",
+            "ask": "B 回答 the cheetah（猎豹），说的是一种动物，所以 A 问的是“哪种动物”，用 Which animal 开头。\nB 还说了 Among all land animals（在所有陆地动物中），是在很多动物里挑一个，所以要用最高级，也就是表示“最……”的形式。\n图里的猎豹正在飞快地跑，所以 A 问的是“跑得最快”。",
+            "parts": [
+              [
+                "Which animal",
+                "哪种动物",
+                "which 是“哪一个、哪一种”，animal 是“动物”。问的是一种，所以 animal 不加 s。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。主语 Which animal 说的是一种动物，所以动词后面要加 s。"
+              ],
+              [
+                "the fastest",
+                "最快",
+                "fast 是“快”，加 est 变成 fastest，是“最快”。这里说的是跑得怎么样，前面的 the 写不写都对。"
+              ],
+              [
+                "among all land animals",
+                "在所有陆地动物中",
+                "among 是“在……之中”，用在三个或更多的里面。land 是“陆地”，all 是“所有的”，所以 animals 加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What animal runs the fastest among all land animals?",
+                "用 What animal（什么动物）来问也可以"
+              ],
+              [
+                "Which land animal runs the fastest?",
+                "把 land（陆地）放到 animal 前面，后面就不用再写 among …"
+              ],
+              [
+                "Which animal runs the fastest?",
+                "范围不写，B 的回答里已经说了"
+              ]
+            ],
+            "e": "不要写成 Which animal does run the fastest。Which animal 就是这句话的主语，后面直接接动词 runs，不用加 does。也不要写成 faster，faster 是“更快”，两个比的时候才用。",
+            "k": "问哪种最……：Which + 名词 + 动词 + the + 最高级 + among …?",
+            "w": [
+              [
+                "among",
+                "prep.",
+                "在……之中"
+              ],
+              [
+                "land",
+                "n.",
+                "陆地"
+              ],
+              [
+                "cheetah",
+                "n.",
+                "猎豹"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

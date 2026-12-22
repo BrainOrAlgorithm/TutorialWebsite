@@ -6325,7 +6325,59 @@ window.JINAN_PAPERS.push({
               "in one's free time 在某人空闲时"
             ]
           },
-          "stemZh": "A：你爸爸空闲时通常做什么？\nB：______。"
+          "stemZh": "A：你爸爸空闲时通常做什么？\nB：______。",
+          "sit": {
+            "en": "He usually collects stamps.",
+            "zh": "他通常集邮。",
+            "see": "图里是一本打开的册子，左页写着“邮票收集册”，右页贴着很多邮票。",
+            "ask": "A 问 What does your father usually do in his free time?（你爸爸空闲时通常做什么？），所以 B 要说出爸爸平时做的事。图里是邮票收集册，说明他集邮。\nA 用了 does 和 usually（通常），问的是平时的习惯，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 your father（你爸爸），不用再说一遍。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，A 句里就有这个词，可以照着用。它放在动词 collects 前面。"
+              ],
+              [
+                "collects stamps",
+                "集邮",
+                "collect 是“收集”。主语 He 只有一个人，所以动词后面要加 s，写成 collects。stamp 是“邮票”，收集的不止一张，所以用复数 stamps。"
+              ]
+            ],
+            "also": [
+              [
+                "My father usually collects stamps.",
+                "不用 He，直接说 My father（我爸爸）"
+              ],
+              [
+                "He likes collecting stamps.",
+                "意思是“他喜欢集邮”。like 要加 s，后面的 collect 写成 collecting"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He usually collect stamps，忘了给 collect 加 s；写成 collects stamp，忘了给 stamp 加 s。",
+            "k": "说某人平时的习惯：He / She + usually + 动词加 s",
+            "w": [
+              [
+                "collect",
+                "v.",
+                "收集"
+              ],
+              [
+                "stamp",
+                "n.",
+                "邮票"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6358,7 +6410,54 @@ window.JINAN_PAPERS.push({
               "see a dentist 看牙医"
             ]
           },
-          "stemZh": "A：______？\nB：是的，她已经做过了。她现在感觉好多了。"
+          "stemZh": "A：______？\nB：是的，她已经做过了。她现在感觉好多了。",
+          "sit": {
+            "en": "Has she been to the dentist?",
+            "zh": "她去看过牙医了吗？",
+            "see": "图里一位戴着口罩的牙医正在给一个孩子检查牙齿。",
+            "ask": "B 回答 Yes, she has（是的，她已经做过了）。用 has 回答，说明 A 是用 Has she 开头来问的，问的是“她做过这件事没有”，用现在完成时（has + 动词的过去分词，说到现在为止做过的事）。\nB 又说 She feels much better now（她现在感觉好多了）。看图可以知道，这件事就是去看牙医。",
+            "parts": [
+              [
+                "Has she",
+                "她",
+                "问“她做过某事没有”，把 has 放到 she 前面。she（她）指图里看牙的孩子，B 句里也用了 she。"
+              ],
+              [
+                "been to",
+                "去看过",
+                "been 是 be 的过去分词。has been to 是固定搭配，表示“去过”，说明人已经去过了，也回来了。"
+              ],
+              [
+                "the dentist",
+                "牙医",
+                "dentist 是“牙医”。go to the dentist 是“去看牙医”，这里说“去过”，就把 go 换成 been。去看牙医时，dentist 前面习惯加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Has she seen a dentist?",
+                "seen 是 see 的过去分词，see a dentist 是“看牙医”"
+              ],
+              [
+                "Has she visited a dentist?",
+                "visit 在这里是“去看（医生）”，过去分词是 visited"
+              ]
+            ],
+            "e": "不要写成 Has she gone to the dentist? gone to 表示人去了还没回来，可是 B 说她现在好多了，说明已经看完牙了。也不要用 Did she 开头，和 B 的 Yes, she has 对不上。",
+            "k": "问去过没有：Has she / Have you + been to + 地方 …?",
+            "w": [
+              [
+                "dentist",
+                "n.",
+                "牙医"
+              ],
+              [
+                "have been to",
+                "phr.",
+                "去过（已经回来了）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6394,7 +6493,54 @@ window.JINAN_PAPERS.push({
               "each other 互相"
             ]
           },
-          "stemZh": "A：李彤，在中国你们通常怎么跟别人打招呼？\nB：______。"
+          "stemZh": "A：李彤，在中国你们通常怎么跟别人打招呼？\nB：______。",
+          "sit": {
+            "en": "We usually shake hands.",
+            "zh": "我们通常握手。",
+            "see": "图里两个背着书包的男生面对面站着，正在握手。",
+            "ask": "A 问 How do you usually greet others in China, Li Tong?（李彤，在中国你们通常怎么跟别人打招呼？）B 要说出打招呼的方式，看图可以知道是握手。\nA 用了 do 和 usually（通常），问的是平时的习惯，所以 B 用一般现在时（说平常的事、习惯用它）。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 句里的 you 指“你们中国人”，B 自己也是其中一个，所以回答用 We（我们）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 shake 前面。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake 是“摇动”，shake hands 是固定搭配，意思是“握手”。主语是 We，shake 用原形。握手要用到两个人的手，所以用复数 hands。"
+              ]
+            ],
+            "also": [
+              [
+                "We usually greet others by shaking hands.",
+                "greet others 是“跟别人打招呼”，by + 动词的 -ing 形式，表示“用……的方式”"
+              ],
+              [
+                "We often shake hands.",
+                "often 是“经常”"
+              ]
+            ],
+            "e": "不要写成 We usually shake hand。hand 要加 s，写成 hands。也不要只写 Shake hands，前面要有主语 We，才是一个完整的句子。",
+            "k": "说平时怎么做：We usually + 动词原形",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "greet",
+                "v.",
+                "跟……打招呼；问候"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6428,7 +6574,54 @@ window.JINAN_PAPERS.push({
               "play Chinese chess 下象棋"
             ]
           },
-          "stemZh": "A：大明，暴雨来袭时你正在做什么？\nB：______。"
+          "stemZh": "A：大明，暴雨来袭时你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was playing Chinese chess.",
+            "zh": "我正在下中国象棋。",
+            "see": "图里一个男孩和一位老人坐在桌子两边下棋，棋盘上摆着一个个扁扁的棋子。",
+            "ask": "A 问 Daming, what were you doing when the rainstorm hit?（大明，暴雨来袭时你正在做什么？）B 要说自己那时正在做的事，看图可以知道是下棋。棋子是扁扁的，所以是中国象棋。\nA 用了 were you doing，问的是过去某个时候正在做的事，所以 B 用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "was playing",
+                "正在下",
+                "play 后面接棋类，是“下棋”。暴雨来袭是过去的事，主语是 I，所以用 was。那时正在下，所以 play 写成 playing。"
+              ],
+              [
+                "Chinese chess",
+                "中国象棋",
+                "chess 单独用时常指“国际象棋”，前面加上 Chinese（中国的），就是“中国象棋”。play 后面接棋类时，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing chess with my grandpa.",
+                "with my grandpa 是“和我爷爷一起”，图里正好有一位老人"
+              ],
+              [
+                "I was playing chess.",
+                "play chess 是“下棋”，没有说清楚是中国象棋"
+              ]
+            ],
+            "e": "不要写成 I am playing Chinese chess。A 问的是暴雨来的那个时候，是过去的事，am 要改成 was。也不要写成 play the chess，棋类前面不加 the。",
+            "k": "过去某个时候正在做：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "Chinese chess",
+                "phr.",
+                "中国象棋"
+              ],
+              [
+                "rainstorm",
+                "n.",
+                "暴雨"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6461,7 +6654,54 @@ window.JINAN_PAPERS.push({
               "work as 作为……工作"
             ]
           },
-          "stemZh": "A：______？\nB：两年了。他热爱自己的工作。"
+          "stemZh": "A：______？\nB：两年了。他热爱自己的工作。",
+          "sit": {
+            "en": "How long has Li Wei been a firefighter?",
+            "zh": "Li Wei 当消防员多长时间了？",
+            "see": "图里是一名穿着消防服、戴着头盔、手里拿着水带的消防员，右上角写着名字 Li Wei。",
+            "ask": "B 回答 For two years（两年了），是一段时间，所以 A 问的是“多长时间”，用 How long 开头。\nB 又说 He loves his job（他热爱自己的工作），说的是工作。图里的 Li Wei 是消防员，所以 A 问他当消防员多长时间了。\n从过去一直当到现在，用现在完成时：has + 动词的过去分词。",
+            "parts": [
+              [
+                "How long",
+                "多长时间",
+                "问“多长时间”用 How long。B 用 for + 一段时间来回答，正好对得上。"
+              ],
+              [
+                "has Li Wei been",
+                "Li Wei 当",
+                "been 是 be 的过去分词，be + 职业，就是“当……、是……”。Li Wei 只有一个人，所以用 has。这是问句，has 要放到 Li Wei 前面。"
+              ],
+              [
+                "a firefighter",
+                "消防员",
+                "firefighter 是“消防员”。说一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Li Wei worked as a firefighter?",
+                "work as 是“做……工作”，worked 是 work 的过去分词"
+              ],
+              [
+                "How long has he been a fireman?",
+                "用 he 代替名字；fireman 也是“消防员”"
+              ]
+            ],
+            "e": "不要写成 How long has Li Wei become a firefighter? become（成为）是一下子就完成的事，不能和“多长时间”放在一起问，要用 been。",
+            "k": "问当了多久：How long + has + 人 + been + a / an + 职业?",
+            "w": [
+              [
+                "firefighter",
+                "n.",
+                "消防员"
+              ],
+              [
+                "how long",
+                "phr.",
+                "多长时间"
+              ]
+            ]
+          }
         }
       ],
       "handout": {
