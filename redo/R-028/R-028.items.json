@@ -1,0 +1,150 @@
+{
+ "id": "R-028",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "cry with joy",
+   "pos": "",
+   "key": "cry-with-joy",
+   "text": "cry with joy.",
+   "ps": "kɹˈI wɪð ʤˈY .",
+   "file": "audio/w/cry-with-joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shake one’s head",
+   "pos": "phr.",
+   "key": "shake-one-s-head~7893ad83",
+   "text": "shake one’s head.",
+   "ps": "ʃˈAk wˈʌnz hˈɛd .",
+   "file": "audio/w/shake-one-s-head~7893ad83.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go",
+   "pos": "v.",
+   "key": "go",
+   "text": "go.",
+   "ps": "ɡˈO .",
+   "file": "audio/w/go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "explorer",
+   "pos": "",
+   "key": "explorer",
+   "text": "explorer.",
+   "ps": "ɪksplˈɔɹəɹ .",
+   "file": "audio/w/explorer.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hey there!",
+   "key": "ef18140a",
+   "text": "Hey there!",
+   "file": "audio/s/R-028/ef18140a.opus",
+   "ps": "hˈA ðˈɛɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I guessed that the animal in the drawing was a cat.",
+   "key": "12384ef4",
+   "text": "I guessed that the animal in the drawing was a cat.",
+   "file": "audio/s/R-028/12384ef4.opus",
+   "ps": "ˌI ɡˈɛst ðæt ði ˈænəmᵊl ɪn ðə dɹˈɔɪŋ wʌz ɐ kˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was drawing.",
+   "key": "0742112b",
+   "text": "I was drawing.",
+   "file": "audio/s/R-028/0742112b.opus",
+   "ps": "ˌI wʌz dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Experiencing a new culture will also help you grow.",
+   "key": "f9f16e75",
+   "text": "Experiencing a new culture will also help you grow.",
+   "file": "audio/s/R-028/f9f16e75.opus",
+   "ps": "ɪkspˈɪɹiənsɪŋ ɐ nˈu kˈʌlʧəɹ wɪl ˈɔlsO hˈɛlp ju ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Students will show their drawings at the art festival.",
+   "key": "85977e40",
+   "text": "Students will show their drawings at the art festival.",
+   "file": "audio/s/R-028/85977e40.opus",
+   "ps": "stˈudᵊnts wɪl ʃˈO ðɛɹ dɹˈɔɪŋz æt ði ˈɑɹt fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The sign says we can't take photos here.",
+   "key": "2e9ebe34",
+   "text": "The sign says we can't take photos here.",
+   "file": "audio/s/R-028/2e9ebe34.opus",
+   "ps": "ðə sˈIn sˈɛz wi kˈænt tˈAk fˈOTˌOz hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Product Information:",
+   "key": "5928cd98",
+   "text": "Product Information.",
+   "file": "audio/s/R-028/5928cd98.opus",
+   "ps": "pɹˈɑdˌʌkt ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Toddler: A Smart Walking Robot",
+   "key": "34fdd29e",
+   "text": "Toddler: A Smart Walking Robot.",
+   "file": "audio/s/R-028/34fdd29e.opus",
+   "ps": "tˈɑdləɹ : ɐ smˈɑɹt wˈɔkɪŋ ɹˈObˌɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015—2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+   "key": "045e3375",
+   "text": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015 to 2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+   "file": "audio/s/R-028/045e3375.opus",
+   "ps": "hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌIntˈin nˈIntiz ænd əɡˈɛn ɪn twˈɛnti fˌɪftˈin tə twˈɛnti sˌɪkstˈin , bˌʌt sˈIəntɪsts nˈOTəst ðæt ðiz hˈit wˈAvz dˈɪdᵊnt ˈɪnflʊəns ðə ɹˈifs æz bˈædli æz ðə fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fees",
+   "key": "3461c070",
+   "text": "Fees.",
+   "file": "audio/s/R-028/3461c070.opus",
+   "ps": "fˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Her kind words touched my heart that cold evening.",
+   "key": "649505de",
+   "text": "Her kind words touched my heart that cold evening.",
+   "file": "audio/s/R-028/649505de.opus",
+   "ps": "hˌɜɹ kˈInd wˈɜɹdz tˈʌʧt mI hˈɑɹt ðæt kˈOld ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I missed my mother very much during the trip.",
+   "key": "ddf16b46",
+   "text": "I missed my mother very much during the trip.",
+   "file": "audio/s/R-028/ddf16b46.opus",
+   "ps": "ˌI mˈɪst mI mˈʌðəɹ vˈɛɹi mˈʌʧ dˈʊɹɪŋ ðə tɹˈɪp ."
+  }
+ ]
+}
