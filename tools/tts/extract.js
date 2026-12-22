@@ -25,4 +25,16 @@ const addW = (w, pos) => { if (!w || !/[A-Za-z]/.test(w)) return; const k = w.to
   const h = sec.handout || {}; (h.vocabulary || []).forEach((v) => { const sp = splitVocab(v); if (sp) addW(sp.w, sp.pos); });
   const g = sec.writingGuide; if (g && Array.isArray(g.keyVocab)) g.keyVocab.forEach((k) => addW(k.w, k.pos || ''));
 });
+// 完形填空的选项词和例句（data/en/<id>.js，写法见 tools/en_guide.md）：w: { A: [词性, 用法, 例句, 译文, 理由] }
+const enFile = path.join(ROOT, 'data', 'en', id + '.js');
+if (fs.existsSync(enFile)) {
+  vm.runInContext(fs.readFileSync(enFile, 'utf8'), ctx); const D = (ctx.window.QC_EN || {})[id] || {};
+  (paper.sections || []).forEach((sec) => (sec.questions || []).forEach((q) => {
+    const no = String(q.num || (String(q.stem || '').match(/第\s*(\d+)\s*空/) || [])[1] || (String(q.id || '').match(/(\d+)$/) || [])[1]), W = (D[no] || {}).w || {};
+    (q.options || []).forEach((o) => {
+      const k = typeof o === 'object' ? o.key : String(o).trim()[0], t = (typeof o === 'object' ? o.text : String(o).replace(/^\s*[A-G]\s*[.．、:]?\s*/, '')).trim(), v = W[k]; if (!Array.isArray(v)) return;
+      addW(t, v[0]); const en = cleanEn(v[2]); if (en && !seenS.has(en)) { seenS.add(en); sentences.push({ sec: sec.id, en }); }
+    });
+  }));
+}
 process.stdout.write(JSON.stringify({ id, title: paper.title, sentences, words }, null, 1));
