@@ -1,0 +1,7 @@
+W-013: 154 clips, 152 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-013: clips 154 first 152 other seed 0 left 2
+LEFT w cloze | cloze. | Next word, close. / Next word, close. | 0.25 []
+LEFT w coating | coating. | Next word, coding. / Next word, coding. | 0.2 []
