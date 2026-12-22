@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2230.22it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 35451.42it/s]
+R-089: 15 clips, 9 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 1 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-089: clips 15 first 9 other seed 1 left 1
+LEFT s 88064eca | Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous. | Kitty him? I'm not very good at speaking in front of people. That makes me nervous. / Kitty, hum, I'm not very good at speaking in front of people. That makes me nervous. | k ɪ ɾ i h ə m aɪ m n ɑː t v ɛ ɹ i ɡ ʊ d æ t s p iː k ɪ ŋ ɪ n f ɹ ʌ n t ʌ v p iː p əl ð æ t m eɪ k s m i n ɜː v ə s | [('hmm', 1, 'm', 'ə', -7.9)] 0.018 []
