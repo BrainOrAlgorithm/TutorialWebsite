@@ -4346,7 +4346,8 @@ window.JINAN_PAPERS.push({
               "live streaming 直播",
               "cloud tourism 云旅游"
             ]
-          }
+          },
+          "stemZh": "44岁的男子查立国是______导游。"
         },
         {
           "id": "67",
@@ -4365,7 +4366,8 @@ window.JINAN_PAPERS.push({
               "sunrise 日出",
               "landscape 风景；地貌"
             ]
-          }
+          },
+          "stemZh": "这不是查立国______ (one) 去黄山旅行。"
         },
         {
           "id": "68",
@@ -4383,7 +4385,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "stay 停留；待"
             ]
-          }
+          },
+          "stemZh": "去年，他在那里待了（stayed there ______）280多天。"
         },
         {
           "id": "69",
@@ -4401,7 +4404,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "amazing 令人惊叹的"
             ]
-          }
+          },
+          "stemZh": "他展示了村庄里美丽的风景，并在抖音上分享了令人惊叹的______ (story)。"
         },
         {
           "id": "70",
@@ -4419,11 +4423,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "catch one's eyes 吸引某人的目光"
             ]
-          }
+          },
+          "stemZh": "查立国的直播如此有趣，以至于去年______ (catch) 许多粉丝的目光。"
         },
         {
           "id": "71",
-          "stem": "\"I enjoy ______ (me) every time I see the beautiful scenery.\"",
+          "stem": "\"I enjoy ______ (me) every time I see the beautiful scenery.",
           "answer": "myself",
           "accept": [
             "myself"
@@ -4438,11 +4443,12 @@ window.JINAN_PAPERS.push({
               "enjoy oneself 玩得开心",
               "scenery 风景；景色"
             ]
-          }
+          },
+          "stemZh": "“每次看到美丽的风景，我都很愉快（enjoy ______ (me)）。"
         },
         {
           "id": "72",
-          "stem": "\"However, many people feel ______ (stress) and in low spirits because of busy life.\"",
+          "stem": "However, many people feel ______ (stress) and in low spirits because of busy life.",
           "answer": "stressed",
           "accept": [
             "stressed"
@@ -4457,11 +4463,12 @@ window.JINAN_PAPERS.push({
               "stressed 有压力的",
               "in low spirits 情绪低落"
             ]
-          }
+          },
+          "stemZh": "然而，许多人因为忙碌的生活感到______ (stress)，情绪低落。"
         },
         {
           "id": "73",
-          "stem": "\"So I hope people can watch it ______ (relax),\" Zha said.",
+          "stem": "So I hope people can watch it ______ (relax),\" Zha said.",
           "answer": "to relax",
           "accept": [
             "to relax"
@@ -4475,7 +4482,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "relax v. 放松"
             ]
-          }
+          },
+          "stemZh": "所以，我希望人们能观看直播______ (relax)。”查立国说。"
         },
         {
           "id": "74",
@@ -4494,7 +4502,8 @@ window.JINAN_PAPERS.push({
               "clearly 清晰地；明确地",
               "suggestion 建议"
             ]
-          }
+          },
+          "stemZh": "但是，有许多事情他们不能______ (clear) 决定。"
         },
         {
           "id": "75",
@@ -4514,7 +4523,8 @@ window.JINAN_PAPERS.push({
               "without thinking twice 毫不犹豫",
               "make a difference 产生影响"
             ]
-          }
+          },
+          "stemZh": "如果人们信任主播，他们毫不犹豫地______ (make) 订单。"
         }
       ],
       "translation": [

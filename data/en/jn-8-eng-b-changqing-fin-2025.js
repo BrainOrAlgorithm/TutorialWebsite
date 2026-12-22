@@ -37,14 +37,14 @@
   k: "听句子：抓住 enough sleep",
   e: "容易把 don't 和 didn't 听混。听到最后的 sleep（睡眠），就能确定是 A。" },
 "4": {
-  ask: "要选出录音里读的是哪一句。先听它是不是问句，再听问的是公共汽车站还是吃晚饭。",
+  ask: "要选出录音里读的是哪一句。先听录音里的句子是不是问句，再听问的是公共汽车站还是吃晚饭。",
   m: [
     ["C|Could I","就是这个开头",8,"Could I","录音开头是 Could I（我可以……吗），这是在问别人自己能不能做某事。","我可以","我可以"],
     ["C|dinner","就是这个词",8,"dinner","录音里说到了 dinner（晚饭）。三个选项里，只有 C 有这个词。","晚饭","晚饭"] ],
   l: "录音问“我可以和我的朋友们出去吃晚饭吗”，和 C 选项一字不差，所以选 C。",
   w: {
-    A: "录音是一个问句。A 不是问句，说的也是不应该迟到（be late）。",
-    B: "它也是问句，但问的是有没有 a bus station（公共汽车站），录音问的是能不能出去吃晚饭。",
+    A: "录音是一个问句，问能不能出去吃晚饭。A 不是问句，说的是不应该迟到（be late）。",
+    B: "B 也是问句，但问的是有没有 a bus station（公共汽车站）。录音问的是能不能出去吃晚饭。",
     C: "和录音一字不差，开头是 Could I，后面说到了晚饭。" },
   k: "听句子：抓住 Could I 和 dinner",
   e: "" },
@@ -55,9 +55,9 @@
     ["B|school","就是这个地方",10,"school","录音最后说的是 school（学校）。三个选项里，只有 B 说到了学校。","学校","学校"] ],
   l: "录音问“从你家到学校有多远”，和 B 选项一字不差，所以选 B。",
   w: {
-    A: "它问的是她应该做什么（What），录音问的是有多远（How far）。",
+    A: "这一句问的是她应该做什么（What），录音问的是有多远（How far）。",
     B: "和录音一字不差，开头是 How far，最后说到学校。",
-    C: "它问的是妈妈昨晚正在做什么（What），录音问的是有多远（How far）。" },
+    C: "这一句问的是妈妈昨晚正在做什么（What），录音问的是有多远（How far）。" },
   k: "听句子：抓住 How far",
   e: "容易错选 C，因为它也有 home（家）这个词，但录音开头是 How far（多远），不是 What。" },
 "6": {
@@ -88,7 +88,7 @@
   ask: "问的是：汤姆现在正在做什么。注意 now（现在）这个词，不要听成他下午要做的事。",
   m: [
     ["题目|now","就是这个词",6,"now","题目问的是 now（现在）。汤姆的话里也有 now，要听的就是这一句。","现在","现在"],
-    ["B|Doing his homework","说的是同一件事",6,"doing my homework","汤姆说他正在 doing my homework（做作业）。他自己说 my（我的），题目里就变成 his（他的）。","做他的作业","做作业"],
+    ["B|Doing his homework","说的是同一件事",6,"doing my homework","汤姆说他正在 doing my homework（做作业）。他自己说 my（我的），B 选项说的是汤姆，就变成 his（他的）。","做他的作业","做作业"],
     ["6|it","指的是",5,"your bedroom","汤姆说今天下午打扫 it（它）。这个 it 指的是妈妈说的 your bedroom（你的卧室）。打扫卧室是下午的事，不是现在。","它","你的卧室"] ],
   l: "汤姆说他现在正在做作业，所以选 B。",
   w: {
@@ -106,7 +106,7 @@
   l: "杰克没有足够的空闲时间弹吉他，所以选 B。",
   w: {
     A: "录音没有说到学英语，杰克说的是没有时间弹吉他。",
-    B: "和杰克说的话一样，只是把 I（我）换成了 He（他）。",
+    B: "和杰克说的是同一件事。杰克说自己，用 I don't（我没有）。选项说杰克，就变成 He doesn't（他没有）。",
     C: "前半句对了，但后半句不对。杰克说的是 play the guitar（弹吉他），没有说和朋友们玩。" },
   k: "听对话：找杰克的问题",
   e: "容易错选 C，因为它和 B 的前半句一模一样，只听前半句就选会选错。" },
@@ -150,12 +150,12 @@
 "13": {
   ask: "问的是：露西这个周末要做什么。只听露西（女士）说自己的打算，不要和保罗的打算弄混。",
   m: [
-    ["A|walk in the mountains","就是这件事",4,"walk in the mountains","露西说，他们打算去山里散步。A 选项的前半部分和它一样。","山里散步","山里散步"],
+    ["A|walk in the mountains","就是这件事",4,"walk in the mountains","露西说，她和表哥杰克打算去山里散步。A 选项的前半部分和这句话一样。","山里散步","山里散步"],
     ["A|visit some old buildings","就是这件事",4,"visit some old buildings","露西又说，如果有时间，还打算参观一些老建筑。A 选项的后半部分说的就是这件事。","参观一些老建筑","参观一些老建筑"],
     ["A|Paris","就是这个地方",2,"Paris","露西前面说过，她这个周末在 Paris（巴黎）。A 选项的地点也对。","巴黎","巴黎"] ],
   l: "露西打算去山里散步，有时间还要参观老建筑，所以选 A。",
   w: {
-    A: "散步、参观老建筑、在巴黎，三处都和露西说的一样。",
+    A: "和露西说的一致：她周末在巴黎，打算去山里散步，有时间还要参观一些老建筑。",
     B: "学习是保罗的打算。他说 I'm going to study（我打算学习），那不是露西的话。",
     C: "录音没有说骑马，露西说的是散步和参观老建筑。" },
   k: "听对话：找露西的打算",
@@ -177,7 +177,7 @@
   ask: "问的是：保罗下周哪一天有测试。听保罗说到 test（测试）时，后面跟着的是星期几。",
   m: [
     ["题目|a test","就是这场测试",7,"a math test","题目问的测试，就是保罗说的 a math test（一场数学测试）。","一场测试","一场数学测试"],
-    ["A|On Monday","就是这一天",7,"on Monday","保罗说测试在 on Monday（星期一）。他们正在说这个周末的事，所以这个星期一就在下周。","在星期一","星期一"] ],
+    ["A|On Monday","就是这一天",7,"on Monday","保罗说，测试的时间是 on Monday（星期一）。他们正在说这个周末的事，所以这个星期一就在下周。","在星期一","星期一"] ],
   l: "保罗说星期一有一场数学测试，所以选 A。",
   w: {
     A: "和保罗说的 on Monday（在星期一）一样。",
@@ -219,10 +219,10 @@
   l: "他们正在电话里聊天，这时火警警报响了，所以选 A。",
   w: {
     A: "和录音里的 the fire alarm sounded（火警警报响了）一字不差。",
-    B: "录音没有说房子着火，只说屋里满是烟（full of smoke），食物烧焦了。",
+    B: "打电话时发生的是火警警报响了。后来迈克跑回厨房，看到满屋是烟（full of smoke），食物烧焦了。录音没有说房子着火。",
     C: "录音里先是警报响，后来邻居才给消防站打电话。打电话聊天时，消防员还没有来。" },
   k: "听短文：找同时发生的事",
-  e: "容易错选 B，因为听到 fire alarm（火警警报）就以为房子着火了，录音只说满屋是烟，食物烧焦了。" },
+  e: "容易错选 B，因为听到 a fire（一场火）和 fire alarm（火警警报），就以为房子着火了。录音只说满屋是烟，食物烧焦了。" },
 "19": {
   ask: "问的是：谁给消防站打了电话。听到 the fire station（消防站）时，注意前面说的是哪个人。",
   m: [
@@ -337,7 +337,7 @@
   m: [
     ["12|We","指的是",10,"the two swans","这几句话是天鹅对乌龟说的，所以 We（我们）指的是 the two swans（两只天鹅）。","我们","两只天鹅"],
     ["A|a stick","就是这根棍子",11,"a stick","天鹅说，会把 a stick（一根棍子）放在乌龟的嘴里。A 选项里也是 a stick（一根棍子）。","一根棍子","一根棍子"],
-    ["A|carried the tortoise","这样带着它",12,"carry the stick in our beaks","天鹅在棍子的两边，用鸟嘴叼着棍子。乌龟用嘴咬住棍子，天鹅一飞，就把乌龟带走了。","带着乌龟","用鸟嘴叼着它"],
+    ["A|carried the tortoise","带着乌龟的办法",12,"carry the stick in our beaks","天鹅在棍子的两边，用鸟嘴叼着棍子。乌龟用嘴咬住棍子，天鹅一飞，就把乌龟带走了。","带着乌龟","用鸟嘴叼着它"],
     ["13|This","指的是",12,"carry the stick in our beaks","This（这）指的是上面说的用棍子的办法。天鹅说，这个办法能让大家一起飞。","这","用鸟嘴叼着它"] ],
   l: "天鹅叼着棍子，乌龟咬着棍子，一起飞走，所以选 A：天鹅用一根棍子带着乌龟。",
   w: {
@@ -365,15 +365,15 @@
   ask: "问的是：乌龟的心情是怎样一步一步变化的。从第 1 段往后看，把写乌龟心情的词按先后找出来。",
   m: [
     ["C|happy","最先是快乐",4,"happily","第 1 段说，它们一起快乐地度过了许多时光。happily（快乐地）是由 happy（快乐的）变来的。","快乐","快乐地"],
-    ["C|worried","接着是担心",9,"worry","第 3 段说，它们三个开始 worry（担心）。乌龟不会飞，大家不知道接下来怎么办。","担心","担心"],
+    ["C|worried","接着是担心",9,"worry","第 3 段说，它们三个开始 worry（担心）。对乌龟来说，飞很困难，它们不确定接下来该做什么。","担心","担心"],
     ["C|sad","然后是难过",16,"sad","第 5 段说，乌龟要离开这个湖，很 sad（难过）。","难过","很难过"],
     ["C|curious","最后是好奇",21,"curiously","第 7 段说，乌龟张开嘴 curiously（好奇地）问话。curiously 是由 curious（好奇的）变来的。","好奇","好奇地"] ],
   l: "先后顺序是快乐、担心、难过、好奇，所以选 C。",
   w: {
-    A: "它从“好奇”开始，到“快乐”结束，和原文的先后完全倒过来了。",
-    B: "它把“担心”放在“快乐”前面，又把“好奇”放在“难过”前面，两处都和原文相反。",
+    A: "这一项从“好奇”开始，到“快乐”结束，和原文的先后完全倒过来了。",
+    B: "这一项把“担心”放在“快乐”前面，又把“好奇”放在“难过”前面，两处都和原文相反。",
     C: "四种心情的先后和第 1、3、5、7 段完全一样。",
-    D: "它把“难过”和“好奇”放在最前面。原文先写快乐和担心，然后才写难过和好奇。" },
+    D: "这一项把“难过”和“好奇”放在最前面。原文先写快乐和担心，然后才写难过和好奇。" },
   k: "细节理解：给心情变化排顺序",
   e: "容易错选 B，因为第 9 段最后又出现了 sad（难过），但那是天鹅的心情，不是乌龟的。" },
 "30": {
@@ -464,7 +464,7 @@
 "36": {
   ask: "问的是：DeepSeek-R1 不能做什么。注意题目里是 can't（不能）。先在第 1 段找它能做什么，剩下的那个就是答案。",
   m: [
-    ["题目|can't","意思相反",3,"can","题目问的是“不能”做什么，原文说的是“能”做什么。所以原文里写到的都要去掉。","不能","能"],
+    ["题目|can't","意思相反",3,"can","题目问的是“不能”做什么，原文说的是“能”做什么。所以原文里写到它能做的事，都要去掉。","不能","能"],
     ["B|Solve math problems","它能做这件事",3,"solve math problems","原文说它能 solve math problems（解数学题），所以 B 去掉。","解数学题","解数学题"],
     ["C|Write code","它能做这件事",3,"write code","原文说它能 write code（写代码），所以 C 去掉。","写代码","写代码"],
     ["A|Answer questions","它能做这件事",3,"answer questions","原文说它能 answer questions（回答问题），所以 A 去掉。只剩下 D 没有写到。","回答问题","回答问题"] ],
@@ -508,7 +508,7 @@
 "39": {
   ask: "问的是：工程师为什么这样说。先看懂这句话的意思，再到前面找 DeepSeek-R1 是怎样给大家用的。",
   m: [
-    ["18|something only rich people can use","和它正好相反",10,"free to use","工程师不希望 AI 成为只有有钱人才能用的东西。所以他们做的 R1 可以 free to use（免费使用），没有钱也能用。","只有有钱人才能用的东西","免费使用"],
+    ["18|something only rich people can use","正好相反",10,"free to use","工程师不希望 AI 成为只有有钱人才能用的东西。所以他们做的 R1 可以 free to use（免费使用），没有钱也能用。","只有有钱人才能用的东西","免费使用"],
     ["A|free","就是这个词",10,"free to use","第 3 段第一句说，DeepSeek-R1 可以免费使用和修改。A 选项的 free（免费的）说的就是这件事。","免费的","免费使用"],
     ["题目|a friend","说的是帮助大家",9,"helping schools and small companies","工程师希望 AI 成为朋友。第 2 段说，R1 的简易版本能帮助学校和小公司。朋友就是会帮助你的。","朋友","帮助学校和小公司"] ],
   l: "他们希望人人都能用上 AI，所以让 R1 免费，这句话是在解释免费的原因，选 A。",
@@ -523,9 +523,9 @@
   ask: "问的是：写这篇文章主要是为了什么。看标题和第 1 段在介绍谁，再看后面几段是不是都在讲它。",
   m: [
     ["B|introduce","介绍的就是它",1,"DeepSeek-R1","标题一开头就是 DeepSeek-R1。后面每一段说的也都和它有关，所以文章是在介绍它。","介绍","DeepSeek-R1"],
-    ["B|from China","就是这家公司",2,"Chinese tech company","第 1 段说，它是一家 Chinese tech company（中国科技公司）做出来的，所以说它来自中国。","来自中国","中国科技公司"],
-    ["B|low-cost","意思相同",3,"costs much less to build","low-cost 是“低成本”，就是花的钱少。原文说造它花的钱要少得多，意思一样。","低成本","造它花的钱要少得多"],
-    ["3|it","指的是",2,"DeepSeek-R1","这一句里的 it（它），指的是上一句说的 DeepSeek-R1。所以花钱少的就是 DeepSeek-R1。","它","DeepSeek-R1"] ],
+    ["B|from China","就是这家公司",2,"Chinese tech company","第 1 段说，DeepSeek-R1 是一家 Chinese tech company（中国科技公司）做出来的，所以说这个模型来自中国。","来自中国","中国科技公司"],
+    ["B|low-cost","意思相同",3,"costs much less","low-cost 是“低成本”，就是花的钱少。原文说 costs much less（花的钱要少得多），意思一样。","低成本","花的钱要少得多"],
+    ["3|it","指的是",2,"DeepSeek-R1","costs much less（花的钱要少得多）前面的 it（它），指的是上一句说的 DeepSeek-R1。所以花钱少的就是 DeepSeek-R1。","它","DeepSeek-R1"] ],
   l: "整篇都在介绍 DeepSeek-R1，它来自中国，成本又低，所以选 B。",
   w: {
     A: "芯片只在第 1 段提到一次：used 2,048 computer chips（用了 2048 块电脑芯片）。原文没有解释芯片怎样工作。",
@@ -558,7 +558,7 @@
   m: [
     ["A|their","指的是",6,"animals","their（它们的）指的是上一句的 animals（动物）。their dancing 就是动物的舞蹈。","它们的","动物"],
     ["A|different","动物是这样的",8,"send information to other animals","下一句说，动物的“舞蹈”是向其他动物传递信息。这就是和人不同的地方。","不同的","向其他动物传递信息"],
-    ["A|different","人是这样的",5,"show feelings about life and love","这一段第一句说，人跳舞是为了表达对生活和爱的感受。动物跳舞是为了传递信息，两种不一样。","不同的","表达对生活和爱的感受"] ],
+    ["A|different","人是这样的",5,"show feelings about life and love","这一段第一句说，人们跳舞时会表达对生活和爱的感受。动物的“舞蹈”是向其他动物传递信息，两种不一样。","不同的","表达对生活和爱的感受"] ],
   l: "人跳舞表达感受，动物跳舞传递信息，两种舞蹈不一样，所以填 A。",
   w: {
     A: "their（它们的）指动物，different（不同的）正好引出下一句的解释。",
@@ -590,13 +590,13 @@
   k: "七选五：also 再加一个好处",
   e: "容易错选 C，因为它也是跳舞的好处，但 C 说的是心情，这里说的是身体。" },
 "44": {
-  ask: "这一空在第 3 段的最后。上一句说跳舞能让你表达感受，让你感觉更好，要选的句子也得说心情。",
+  ask: "这一空在第 3 段的最后。上一句说跳舞能让你表达感受，让你对自己感觉更好，要选的句子也得说心情。",
   z: "如果你因为某件事生气或难过，跳舞能帮助那些感受消失",
   m: [
     ["C|those feelings","指的是",17,"angry or upset","those feelings（那些感受）指的是 C 选项前半句的 angry or upset（生气或难过）。","那些感受","生气或难过"],
     ["C|those feelings","都在说感受",16,"your feelings","上一句说，跳舞给你机会表达 your feelings（你的感受）。C 选项接着说那些不好的感受会怎样。","那些感受","你的感受"],
-    ["C|dancing helps","意思一致",16,"feel better about yourself","上一句说，跳舞能让你感觉更好。不好的感受消失了，人就感觉更好了。","跳舞能帮助","对自己感觉更好"] ],
-  l: "上一句说跳舞让人感觉更好，C 说它能让生气和难过消失，所以填 C。",
+    ["C|dancing helps","意思一致",16,"feel better about yourself","上一句说，跳舞能让你对自己感觉更好。C 选项说不好的感受消失了，人也就感觉更好了。","跳舞能帮助","对自己感觉更好"] ],
+  l: "上一句说跳舞让你对自己感觉更好，C 说跳舞能帮助生气和难过的感受消失，所以填 C。",
   w: {
     A: "their（它们的）指的是动物，这里说的是人的感受。它填在第 2 段的第 42 空。",
     B: "“它是一种社交活动”说的是和别人在一起，和下一段的内容一样。它填在第 45 空。",
@@ -623,7 +623,7 @@
     D: "小孩子听到音乐蹦蹦跳跳，没有说到和别人在一起。它填在第 1 段的第 41 空。",
     E: "“大多数舞蹈是有意义的”没有说到认识人，也没有说到朋友，是多出来的选项。",
     F: "“还让你用到胳膊和腿”是第 3 段讲的身体好处。它填在第 43 空。",
-    G: "它也有 give you a chance（给你一个机会），但说的是赚钱。下一句说的是认识新的人。" },
+    G: "这一项也有 give you a chance（给你一个机会），但说的是赚钱。下一句说的是认识新的人。" },
   k: "七选五：段落第一句要概括全段",
   e: "容易错选 G，因为下一句里也有 give you a chance（给你一个机会），但不是赚钱的机会。" },
 "46": {
@@ -738,7 +738,7 @@
     A: ["n.","count on one's fingers 掰着手指数","She played the piano with all ten fingers.","她用全部十根{手指}弹钢琴。","她没有手臂，也就没有手指可以用。"],
     B: ["n.","wash one's hands 洗手","Please wash your hands before you eat dinner.","吃晚饭前请洗{手}。","她没有手臂，也就没有手可以用。"],
     C: ["n.","hold… in one's arms 把……抱在怀里","Swimming every day made his arms strong.","每天游泳让他的{手臂}变得很有力。","第 1 段明明说她没有手臂，不能用手臂。"],
-    D: ["n.","stand on one's feet 站起来；on foot 步行","My feet hurt after I walked up the mountain.","走上山以后，我的{脚}很疼。","医生教的是脚部练习，她当然是用脚来做事。"] },
+    D: ["n.","get to one's feet 站起来；on foot 步行","My feet hurt after I walked up the mountain.","走上山以后，我的{脚}很疼。","医生教的是脚部练习，她当然是用脚来做事。"] },
   k: "名词辨析：看 foot exercises",
   e: "" },
 "54": {
@@ -774,12 +774,12 @@
   z: "难过",
   m: [
     ["____","并列的内容",7,"lonely","and（和）连接两种心情，后面一个是 lonely（孤独的）。孤独是不好的心情，这一空也应该是不好的心情。","","孤独"],
-    ["which","指的是",7,"names","which（这）指的是前面整件事：孩子们给她起外号。被人起不好听的外号，心里会不好受。","这","外号"] ],
+    ["which","指起外号这件事",7,"names","which（这）指的是前面整件事：孩子们给她起外号。被人起不好听的外号，心里会不好受。","这","外号"] ],
   l: "被起外号，又和“孤独”放在一起，说的是不好的心情，所以选 sad（难过的）。",
   r: "sad 是形容词，放在 feel（感到）后面，说明她的心情。make sb. feel + 形容词，是“让某人感到……”。",
   w: {
     A: ["adj.","be excited about… 对……感到兴奋","The children were excited about the trip to the beach.","孩子们对去海滩的旅行感到很{兴奋}。","兴奋是高兴的心情，和 lonely（孤独的）放在一起不合适。"],
-    B: ["adj.","be happy with… 对……满意","His kind words made me happy all day.","他暖心的话让我一整天都很{高兴}。","被人起外号不会高兴，和 lonely（孤独的）也相反。"],
+    B: ["adj.","be happy with… 对……满意","His kind words made me happy all day.","他暖心的话让我一整天都很{高兴}。","被人起外号不会高兴。高兴是好心情，lonely（孤独的）是不好的心情，放在一起不合适。"],
     C: ["adj.","be surprised at… 对……感到惊讶","We were surprised at how well she could swim.","她游泳游得那么好，我们很{惊讶}。","惊讶是没想到。and 后面是孤独，说明这里要说的是不好受的心情。"],
     D: ["adj.","feel sad about… 为……感到难过","The girl felt sad when nobody talked to her.","没有人和她说话时，女孩感到很{难过}。","难过和孤独都是不好的心情，正好放在一起。"] },
   k: "形容词辨析：和 lonely 并列",
@@ -802,7 +802,7 @@
 "58": {
   z: "脑海",
   m: [
-    ["____","固定搭配",9,"running through","run through one's mind 是“在脑海里闪过”。run 是“跑”，through 是“穿过”，就像一句话从心里跑过去。","","闪过"],
+    ["____","固定搭配",9,"running through","run through one's mind 是“在脑海里闪过”。run 是“跑”，through 是“穿过”，就像一句话从脑海里跑过去。","","闪过"],
     ["____","闪过的是它",9,"a famous saying","闪过的是 a famous saying（一句名言）。她上车时想到了这句话，想事情是在脑海里。","","一句名言"] ],
   l: "一句名言在脑海里闪过，固定说 run through one's mind，所以选 mind（脑海）。",
   r: "mind 是名词，放在介词 through（穿过）后面，前面有 her（她的）。说的是一个人的脑海，所以用单数。",
@@ -812,7 +812,7 @@
     C: ["n.","change one's mind 改变主意；keep… in mind 记住……","The same song kept running through my mind.","同一首歌一直在我{脑海}里回响。","run through one's mind 是“在脑海里闪过”，正好说她想到了一句名言。"],
     D: ["n.","open one's mouth 张开嘴","The doctor asked me to open my mouth.","医生让我张开{嘴}。","句子说的是她记得、想到，没有说她把这句话讲出来。"] },
   k: "固定搭配：在脑海里闪过",
-  e: "容易错选 B，因为 head 也在“头”这个地方，但说想到什么，要记住 run through one's mind。" },
+  e: "容易错选 B，因为 head（头）和“脑海”听着差不多。说一句话在脑海里闪过，要记住 run through one's mind。" },
 "59": {
   z: "放弃了",
   m: [
@@ -822,7 +822,7 @@
   r: "gave up 是动词短语，作谓语，主语是 she。讲过去的事，give 的过去式是 gave。give up 后面的动词要加 ing，所以后面是 using。",
   w: {
     A: ["v. phr.","come up with an idea 想出一个主意","Tom came up with a good idea for the party.","汤姆为聚会{想出}了一个好主意。","假肢她已经用了十一年，不用再“想出”怎样使用。"],
-    B: ["v. phr.","give up doing sth. 放弃做某事","He gave up playing football because of his hurt leg.","因为腿受伤，他{放弃}了踢足球。","“放弃使用假肢”，和后面的“接受自己的不同”接得上。"],
+    B: ["v. phr.","give up doing sth. 放弃做某事","He gave up playing football after he hurt his leg.","腿受伤以后，他{放弃}了踢足球。","“放弃使用假肢”，和后面的“接受自己的不同”接得上。"],
     C: ["v. phr.","put off doing sth. 推迟做某事","They put off the meeting until next Monday.","他们把会议{推迟}到了下周一。","“推迟使用假肢”是说以后再用，可她已经用了十一年。"],
     D: ["v. phr.","fix up a bike 修理好自行车","He fixed up old bikes and gave them to children.","他{修理好}旧自行车，送给孩子们。","修理的是东西。空格后面是 using（使用），是动作，不能“修理好”。"] },
   k: "动词词组辨析：give up doing sth.",
@@ -849,7 +849,7 @@
   l: "同一年里又有一件好事，所以选 also（还）。",
   r: "also 是副词，意思是“还、也”，放在动词 got（获得）前面，表示再加一件事。",
   w: {
-    A: ["adv.","instead of… 代替……","She didn't take the bus and walked to school instead.","她没有坐公共汽车，{而是}走路去上学了。","instead 表示不做这件，做那件。这里两件好事都发生了。"],
+    A: ["adv.","instead of… 代替……","She didn't take the bus. She walked to school instead.","她没有坐公共汽车，{而是}走路去上学了。","instead 表示不做这件，做那件。这里两件好事都发生了。"],
     B: ["adv.","not… yet 还没有……","I haven't finished my foot exercises yet.","我{还}没有做完脚部练习。","yet 常用在带 not 的句子和问句里。这一句说她已经得了奖。"],
     C: ["adv.","Have you ever…? 你曾经……吗？","Have you ever flown in a small plane?","你{曾经}坐过小型飞机吗？","ever 常用在问句里。这里说的是那一年得了奖，不用“曾经”。"],
     D: ["adv.","also like… 也喜欢……；常放在动词前面","My sister also likes swimming in summer.","我姐姐{也}喜欢在夏天游泳。","接受自己是一件好事，得奖又是一件好事，用“还”连接正合适。"] },
@@ -867,18 +867,18 @@
     A: ["v.","say sth. to sb. 对某人说某句话","She has said sorry to her friend twice.","她已经向朋友{说}了两次对不起。","say 后面要接说的内容，这里空格后面直接是 to people，没有内容。"],
     B: ["v.","communicate with sb. 和某人交流","We have communicated with each other by email for years.","多年来，我们一直用电子邮件互相{交流}。","communicate（交流）后面常接 with，这里空格后面是 to。"],
     C: ["v.","speak to sb. 对某人讲话；speak English 说英语","The famous pilot has spoken to our class twice.","那位著名的飞行员已经对我们班{演讲过}两次。","speak to people 是“向人们演讲”，和她出名以后做的事一致。"],
-    D: ["v.","talk with sb. 和某人交谈；talk about… 谈论……","I have talked with my parents about my new school.","我已经和父母{谈}过我的新学校了。","talk 多指两个人聊天。对很多国家的人讲话，用 speak（演讲）更合适。"] },
+    D: ["v.","talk with sb. 和某人交谈；talk about… 谈论……","I have talked with my parents about my new school.","我已经和父母{谈}过我的新学校了。","talk 多指平常聊天。对很多国家的人讲话，用 speak（演讲）更合适。"] },
   k: "动词辨析：说话的四个词",
   e: "容易错选 D，因为 talk 后面也能接 to，但 talk 多指平常聊天，这里说的是对很多人演讲。" },
 "63": {
   z: "当",
   m: [
-    ["kids ask her what happened","这时她就回答",15,"she usually answers","前半句：孩子们问她发生了什么事。后半句：她通常会回答。每次有人问的时候，她就这样回答，所以用“当……的时候”。","孩子们问她发生了什么事","她通常会回答"] ],
-  l: "孩子们问她的时候，她就这样回答，所以选 When（当……的时候）。",
+    ["kids ask her what happened","这时她就回答",15,"she usually answers","前半句：孩子们问她发生了什么事。后半句：她通常会回答。孩子们问的时候，她就回答，所以用“当……的时候”。","孩子们问她发生了什么事","她通常会回答"] ],
+  l: "孩子们问她的时候，她通常就这样回答，所以选 When（当……的时候）。",
   r: "When 是连词，后面接一个完整的句子 kids ask her what happened，说明是什么时候。放在句子开头，所以第一个字母大写。",
   w: {
-    A: ["conj.","when + 句子，表示“当……的时候”","When I feel sad, I always listen to music.","{当}我难过{时}，我总是听音乐。","孩子们问的时候，她就回答，前后是同一个时间。"],
-    B: ["conj.","because + 原因；because of + 名词","Because it was raining, we stayed at home.","{因为}在下雨，我们待在家里。","句子里有 usually（通常），说的是每次被问到时她怎么做，不是在讲原因。"],
+    A: ["conj.","when + 句子，表示“当……的时候”","When I feel sad, I always listen to music.","{当}我难过{时}，我总是听音乐。","孩子们问的时候，她通常就这样回答，前后是同一个时间。"],
+    B: ["conj.","because + 原因；because of + 名词","Because it was raining, we stayed at home.","{因为}在下雨，我们待在家里。","句子里有 usually（通常），说的是孩子们问的时候她通常怎样回答，不是在讲原因。"],
     C: ["conj.","although 不和 but 一起用","Although the boy was tired, he kept running.","{虽然}男孩很累，但他一直在跑。","“虽然”要求前后意思相反。孩子问，她回答，并不相反。"],
     D: ["conj.","unless 相当于 if… not（如果不……）","Unless you practice every day, you won't swim well.","{除非}你每天练习，否则你游不好。","“除非孩子们问她”就是不问才回答，意思说不通。"] },
   k: "连词辨析：when 表示时间",
@@ -893,7 +893,7 @@
   w: {
     A: ["v.","believe in sb. 信任某人","Her parents believed in her from the beginning.","她的父母从一开始就{相信}她。","“相信第一个开飞机的人”，说的就不是她自己了。下一句说是她在开飞机。"],
     B: ["v.","become a doctor 成为医生","He became a teacher after he finished college.","他大学毕业后{成为}了一名老师。","“成为第一个驾驶飞机的没有手臂的人”，意思通顺。"],
-    C: ["v.","drive a car 开车","My father drove us to school that morning.","那天早上，爸爸{开车}送我们去学校。","drive 是开车，后面要接车。这里空格后面是 the first person（第一个人）。"],
+    C: ["v.","drive a car 开车","My father drove his old car to work yesterday.","昨天爸爸{开}着他的旧车去上班。","drive 是“开车”。空格后面是 the first person（第一个人），是人，不是车，意思说不通。"],
     D: ["v.","know… well 很了解……","I knew the answer before the teacher told us.","老师告诉我们之前，我就{知道}答案了。","“知道第一个开飞机的人”，说的是别人。下一句说是她自己在开飞机。"] },
   k: "动词辨析：后面是身份，用 become",
   e: "容易错选 C，因为后面有 plane（飞机）。但开飞机用 fly，空格后面紧跟的是人。" },
@@ -908,7 +908,7 @@
     A: ["adv.","go out 出去；look out 小心","She went out for a walk after dinner.","晚饭后，她{出}去散步了。","out 是“向外”，不能说明飞得多高。"],
     B: ["adv.","take off 起飞；脱下","The bird flew off when it saw me.","鸟一看到我就飞{走}了。","off 是“离开”，后面不能这样接高度。"],
     C: ["adv.","sit down 坐下；slow down 慢下来","The plane came down slowly near the lake.","飞机在湖边慢慢地降了{下来}。","down 是“向下”，可 3048 米很高，应该是往上飞。"],
-    D: ["adv.","up to + 数字，高达、多达","This kind of bird can fly up to 2,000 meters.","这种鸟能飞到{高达} 2000 米的高空。","up to 3,048 meters 是“高达 3048 米”，正好说明飞得多高。"] },
+    D: ["adv.","up to + 数字，高达、多达","The little bird flew up to the top of the tree.","小鸟{向上}飞到了树顶。","up to 3,048 meters 是“高达 3048 米”，正好说明飞得多高。"] },
   k: "副词辨析：up to 加数字",
   e: "容易只想到 take off（起飞）就选 B，但空格前面不是 take，后面是 to 加高度。" },
 "66": {
@@ -937,7 +937,7 @@
   ask: "括号里给的是动词 listen（听）。要做的事：在句子里找表示时间的词，决定用什么时态。",
   z: "一直在听",
   m: [
-    ["5|____","说明时间",5,"For 5 years","For 5 years 是“5 年来”，说的是从 5 年前一直到现在。看到“for + 一段时间”，就想到用 have / has 开头的完成时。","","5 年来"],
+    ["5|____","说明时间",5,"For 5 years","For 5 years 是“5 年来”，说的是从 5 年前一直到现在。一件事从过去一直做到现在，就用 have / has 开头的完成时。","","5 年来"],
     ["5|____","现在还是这样",5,"as you ride my lift","ride（乘坐）用的是现在的形式，不是过去式 rode。说明年轻人现在还在乘这部电梯，老人也还在听。","","你乘我的电梯时"] ],
   l: "5 年来一直在听，现在还在听，主语是 I，所以填 have been listening（一直在听）。填 have listened 也算对。",
   r: "have been listening 是谓语，主语是 I，所以用 have。它叫现在完成进行时，写法是“have been + 动词 ing”，表示从过去一直做到现在。listen 直接加 ing。",
@@ -1020,7 +1020,7 @@ zw: {
   "sec-listen-a|4|sick": "病",
   "sec-listen-b|11|stand": "受",
   "sec-listen-c|2|spend": "过",
-  "sec-listen-c|4|stay with": "住在我表哥杰克那里",
+  "sec-listen-c|4|stay with": "住在",
   "sec-listen-c|6|what about": "呢",
   "sec-listen-d|2|mind": "心上",
   "sec-listen-d|5|ring": "响了",
@@ -1028,10 +1028,10 @@ zw: {
   "sec-listen-d|9|smoke": "烟",
   "sec-listen-d|12|heavy": "浓",
   "sec-listen-d|13|be ashamed of": "羞愧",
-  "sec-listen-d|13|whatever": "无论做什么",
+  "sec-listen-d|13|whatever": "无论",
   "sec-read-b|2|lake": "湖",
   "sec-read-b|6|dry": "干",
-  "sec-read-b|11|place": "放在",
+  "sec-read-b|11|place": "放",
   "sec-read-b|11|mouth": "嘴",
   "sec-read-b|24|save": "救",
   "sec-read-c|3|fall on": "是",
@@ -1064,5 +1064,5 @@ zw: {
   "sec-writing|6|so … that": "太",
   "sec-writing|7|dish": "菜#2",
   "sec-writing|8|meal": "饭",
-  "sec-writing|9|bring joy to": "给我们家带来了快乐" }
+  "sec-writing|9|bring joy to": "带来了快乐" }
 };

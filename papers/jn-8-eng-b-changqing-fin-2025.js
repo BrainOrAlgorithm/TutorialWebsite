@@ -5383,7 +5383,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "(66) ______ young man worked in a big building.",
+          "stem": "______ young man worked in a big building.",
           "answer": "A",
           "accept": [
             "A"
@@ -5397,11 +5397,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "lift n. 电梯"
             ]
-          }
+          },
+          "stemZh": "______年轻人在一座大楼里工作。"
         },
         {
           "id": "67",
-          "stem": "One day, while he (67) ______ (take) the lift, it suddenly stopped and he had to wait for hours.",
+          "stem": "One day, while he ______ (take) the lift, it suddenly stopped and he had to wait for hours.",
           "answer": "was taking",
           "accept": [
             "was taking"
@@ -5416,11 +5417,12 @@ window.JINAN_PAPERS.push({
               "take the lift 乘坐电梯",
               "suddenly 突然地"
             ]
-          }
+          },
+          "stemZh": "一天，他______ (take) 电梯时，电梯突然停了，他不得不等了好几个小时。"
         },
         {
           "id": "68",
-          "stem": "\"For 5 years, I (68) ______ (listen) to you as you ride my lift.",
+          "stem": "An old man who worked in the lift spoke to him, \"For 5 years, I ______ (listen) to you as you ride my lift.",
           "answer": "have been listening|have listened|'ve been listening",
           "accept": [
             "have been listening",
@@ -5437,11 +5439,12 @@ window.JINAN_PAPERS.push({
               "listen to 听……",
               "ride the lift 乘电梯"
             ]
-          }
+          },
+          "stemZh": "一位在电梯里工作的老人对他说：“5 年来，你乘我的电梯时，我______ (listen) 你说话。"
         },
         {
           "id": "69",
-          "stem": "You remind me (69) ______ bees because they never stop working.\"",
+          "stem": "You remind me ______ bees because they never stop working.\"",
           "answer": "of",
           "accept": [
             "of"
@@ -5456,11 +5459,12 @@ window.JINAN_PAPERS.push({
               "remind sb. of sth. 使某人想起某事",
               "bee 蜜蜂"
             ]
-          }
+          },
+          "stemZh": "你让我想起（remind me ______）蜜蜂，因为它们从不停止工作。”"
         },
         {
           "id": "70",
-          "stem": "\"Put a bee in a tall glass (70) ______ (with) a cover on it.",
+          "stem": "\"Put a bee in a tall glass ______ (with) a cover on it.",
           "answer": "without",
           "accept": [
             "without"
@@ -5476,11 +5480,12 @@ window.JINAN_PAPERS.push({
               "cover n. 盖子",
               "look up 抬头看"
             ]
-          }
+          },
+          "stemZh": "“把一只蜜蜂放进一个______ (with) 盖子的高玻璃杯里。"
         },
         {
           "id": "71",
-          "stem": "The bee will not fly out (71) ______ it never looks up.",
+          "stem": "The bee will not fly out ______ it never looks up.",
           "answer": "because",
           "accept": [
             "because"
@@ -5494,11 +5499,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "fly out 飞出去"
             ]
-          }
+          },
+          "stemZh": "蜜蜂不会飞出来，______它从不往上看。"
         },
         {
           "id": "72",
-          "stem": "Then they talked for hours and the young man learned a lot from the old man's (72) ______ (word).",
+          "stem": "Then they talked for hours and the young man learned a lot from the old man's ______ (word).",
           "answer": "words",
           "accept": [
             "words"
@@ -5512,11 +5518,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "learn a lot from 从……中学到很多"
             ]
-          }
+          },
+          "stemZh": "然后他们聊了好几个小时，年轻人从老人的______ (word) 里学到了很多。"
         },
         {
           "id": "73",
-          "stem": "\"No,\" he said. \"I'd like (73) ______ (buy) you dinner.\"",
+          "stem": "\"I'd like ______ (buy) you dinner.\"",
           "answer": "to buy",
           "accept": [
             "to buy"
@@ -5531,11 +5538,12 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 想要做某事",
               "buy sb. dinner 请某人吃晚饭"
             ]
-          }
+          },
+          "stemZh": "“我想______ (buy) 你吃晚饭。”"
         },
         {
           "id": "74",
-          "stem": "The young man put (74) ______ (he) arm around the old man and said...",
+          "stem": "The young man put ______ (he) arm around the old man and said, \"Because you just (75) ______ (teach) me a whole new opinion of the world!\"",
           "answer": "his",
           "accept": [
             "his"
@@ -5549,11 +5557,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "put one's arm around sb. 搂住某人"
             ]
-          }
+          },
+          "stemZh": "年轻人用______ (he) 胳膊搂住老人，说：“因为你刚刚（75）______ (teach) 我一种对世界的全新看法！”"
         },
         {
           "id": "75",
-          "stem": "\"Because you just (75) ______ (teach) me a whole new opinion of the world!\"",
+          "stem": "The young man put (74) ______ (he) arm around the old man and said, \"Because you just ______ (teach) me a whole new opinion of the world!\"",
           "answer": "taught",
           "accept": [
             "taught"
@@ -5568,7 +5577,8 @@ window.JINAN_PAPERS.push({
               "teach（过去式 taught）教；教授",
               "opinion 观点；看法"
             ]
-          }
+          },
+          "stemZh": "年轻人用（74）______ (he) 胳膊搂住老人，说：“因为你刚刚______ (teach) 我一种对世界的全新看法！”"
         }
       ],
       "translation": [
@@ -5593,13 +5603,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "(66) ______ young man worked in a big building.",
+          "en": "[[66|A]] young man worked in a big building.",
           "zh": "一个年轻人在一座大楼里工作。",
           "words": []
         },
         {
           "para": 1,
-          "en": "One day, while he (67) ______ (take) the lift, it suddenly stopped and he had to wait for hours.",
+          "en": "One day, while he [[67|was taking]] the lift, it suddenly stopped and he had to wait for hours.",
           "zh": "一天，他正在乘电梯时，电梯突然停了，他不得不等了好几个小时。",
           "words": [
             {
@@ -5621,7 +5631,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "An old man who worked in the lift spoke to him, \"For 5 years, I (68) ______ (listen) to you as you ride my lift.",
+          "en": "An old man who worked in the lift spoke to him, \"For 5 years, I [[68|have been listening]] to you as you ride my lift.",
           "zh": "一位在电梯里工作的老人对他说：“5 年来，你乘我的电梯时，我一直在听你说话。",
           "words": []
         },
@@ -5633,7 +5643,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "You remind me (69) ______ bees because they never stop working.\"",
+          "en": "You remind me [[69|of]] bees because they never stop working.\"",
           "zh": "你让我想起蜜蜂，因为它们从不停止工作。”",
           "words": [
             {
@@ -5662,7 +5672,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Put a bee in a tall glass (70) ______ (with) a cover on it.",
+          "en": "\"Put a bee in a tall glass [[70|without]] a cover on it.",
           "zh": "“把一只蜜蜂放进一个没有盖子的高玻璃杯里。",
           "words": [
             {
@@ -5674,7 +5684,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The bee will not fly out (71) ______ it never looks up.",
+          "en": "The bee will not fly out [[71|because]] it never looks up.",
           "zh": "蜜蜂不会飞出来，因为它从不往上看。",
           "words": []
         },
@@ -5698,7 +5708,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then they talked for hours and the young man learned a lot from the old man's (72) ______ (word).",
+          "en": "Then they talked for hours and the young man learned a lot from the old man's [[72|words]].",
           "zh": "然后他们聊了好几个小时，年轻人从老人的话里学到了很多。",
           "words": []
         },
@@ -5732,7 +5742,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"I'd like (73) ______ (buy) you dinner.\"",
+          "en": "\"I'd like [[73|to buy]] you dinner.\"",
           "zh": "“我想请你吃晚饭。”",
           "words": [
             {
@@ -5755,7 +5765,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The young man put (74) ______ (he) arm around the old man and said, \"Because you just (75) ______ (teach) me a whole new opinion of the world!\"",
+          "en": "The young man put [[74|his]] arm around the old man and said, \"Because you just [[75|taught]] me a whole new opinion of the world!\"",
           "zh": "年轻人用他的胳膊搂住老人，说：“因为你刚刚教给了我一种对世界的全新看法！”",
           "words": [
             {

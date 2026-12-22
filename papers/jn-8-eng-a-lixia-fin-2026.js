@@ -4385,7 +4385,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "get on a plane 登机"
             ]
-          }
+          },
+          "stemZh": "12月24日，17岁的朱莉安·科普克和妈妈一起登上一架飞机，要去另一座城市______ (meet) 她的爸爸。"
         },
         {
           "id": "67",
@@ -4404,7 +4405,8 @@ window.JINAN_PAPERS.push({
               "thunderstorm n. 雷暴",
               "fall heavily （雨、雪）下得很大"
             ]
-          }
+          },
+          "stemZh": "雨下得______ (heavy)，还刮着强风。"
         },
         {
           "id": "68",
@@ -4423,7 +4425,8 @@ window.JINAN_PAPERS.push({
               "survive v. 幸存；生存",
               "jungle n. 热带丛林"
             ]
-          }
+          },
+          "stemZh": "朱莉安的爸爸是一名科学家，在她小时候，他______ (teach) 她怎样在丛林里生存。"
         },
         {
           "id": "69",
@@ -4441,7 +4444,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "walk along 沿着……走"
             ]
-          }
+          },
+          "stemZh": "她找到了______小河，沿着它慢慢地走。"
         },
         {
           "id": "70",
@@ -4460,7 +4464,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "somewhere safe 安全的地方（形容词后置修饰不定副词）"
             ]
-          }
+          },
+          "stemZh": "她想：“如果我沿着这条河走，它______ (take) 我到某个安全的地方。”"
         },
         {
           "id": "71",
@@ -4480,7 +4485,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "too ... to ... 太……而不能……"
             ]
-          }
+          },
+          "stemZh": "有时她不得不在河里游泳，______河水太深，没法在里面走。"
         },
         {
           "id": "72",
@@ -4498,7 +4504,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "woodcutter n. 伐木工"
             ]
-          }
+          },
+          "stemZh": "朱莉安走了（walked ______）十天。"
         },
         {
           "id": "73",
@@ -4516,7 +4523,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "plane crash 空难"
             ]
-          }
+          },
+          "stemZh": "人们认为，她可能是世界上______ (lucky) 人之一。"
         },
         {
           "id": "74",
@@ -4535,11 +4543,12 @@ window.JINAN_PAPERS.push({
               "film director 电影导演",
               "miss a plane 错过航班"
             ]
-          }
+          },
+          "stemZh": "电影______ (direct) 维尔纳·赫尔佐格有一张乘坐这架飞机的票，但他没赶上飞机。"
         },
         {
           "id": "75",
-          "stem": "Thirty years later, in 2001, he made a documentary film called <em>Wings of Hope</em> about Juliane and her ______ (amaze) story.",
+          "stem": "Thirty years later, in 2001, he made a documentary film called Wings of Hope about Juliane and her ______ (amaze) story.",
           "answer": "amazing",
           "accept": [
             "amazing"
@@ -4554,7 +4563,8 @@ window.JINAN_PAPERS.push({
               "documentary film 纪录片",
               "amazing adj. 令人惊叹的"
             ]
-          }
+          },
+          "stemZh": "三十年后，在2001年，他拍了一部名叫《希望之翼》的纪录片，讲的是朱莉安和她______ (amaze) 故事。"
         }
       ],
       "translation": [

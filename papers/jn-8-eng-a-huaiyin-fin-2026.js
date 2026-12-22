@@ -3934,7 +3934,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "67",
-          "stem": "Our family faced many ______ (difficulty) and challenges last year, (68) ______ the \"Good Things Jug\" gave us confidence and hope.",
+          "stem": "Our family faced many ______ (difficulty) and challenges last year, (68) ______ (difficulty) the \"Good Things Jug\" gave us confidence and hope.",
           "answer": "difficulties",
           "accept": [
             "difficulties"
@@ -3950,11 +3950,11 @@ window.JINAN_PAPERS.push({
               "challenge 挑战"
             ]
           },
-          "stemZh": "去年，我们家面临许多______ (difficulty) 和挑战，（68）______“好事罐”给了我们信心和希望。"
+          "stemZh": "去年，我们家面临许多______ (difficulty) 和挑战，（68）______ (difficulty)“好事罐”给了我们信心和希望。"
         },
         {
           "id": "68",
-          "stem": "Our family faced many (67) ______ (difficulty) and challenges last year, ______ the \"Good Things Jug\" gave us confidence and hope.",
+          "stem": "Our family faced many (67) ______ (difficulty) and challenges last year, ______ (difficulty) the \"Good Things Jug\" gave us confidence and hope.",
           "answer": "but",
           "accept": [
             "but"
@@ -3969,7 +3969,7 @@ window.JINAN_PAPERS.push({
               "confidence 信心"
             ]
           },
-          "stemZh": "去年，我们家面临许多（67）______ (difficulty) 和挑战，______“好事罐”给了我们信心和希望。"
+          "stemZh": "去年，我们家面临许多（67）______ (difficulty) 和挑战，______ (difficulty)“好事罐”给了我们信心和希望。"
         },
         {
           "id": "69",

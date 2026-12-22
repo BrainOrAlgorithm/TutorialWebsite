@@ -4176,7 +4176,8 @@ window.JINAN_PAPERS.push({
               "project 项目",
               "Chinese food 中国美食"
             ]
-          }
+          },
+          "stemZh": "上个月，我们班有______关于中国食物的有趣项目。"
         },
         {
           "id": "67",
@@ -4196,7 +4197,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "excited 兴奋的"
             ]
-          }
+          },
+          "stemZh": "我很兴奋，______我以前从来没有做过饺子。"
         },
         {
           "id": "68",
@@ -4215,7 +4217,8 @@ window.JINAN_PAPERS.push({
               "filling 馅料",
               "ingredient 原料；食材"
             ]
-          }
+          },
+          "stemZh": "我们的老师李女士给我们演示了怎样______ (make) 馅料。"
         },
         {
           "id": "69",
@@ -4233,7 +4236,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "market 市场"
             ]
-          }
+          },
+          "stemZh": "我们从市场______ (buy) 一些蔬菜和肉。"
         },
         {
           "id": "70",
@@ -4252,11 +4256,12 @@ window.JINAN_PAPERS.push({
               "careful 细心的",
               "neatly 整齐地"
             ]
-          }
+          },
+          "stemZh": "切蔬菜的时候，我的朋友汤姆甚至比我______ (careful)。"
         },
         {
           "id": "71",
-          "stem": "Everyone ______ (try) his or her best, and we ______ (feel) proud of our work.",
+          "stem": "Everyone ______ (try) his or her best, and we (72) ______ (feel) proud of our work.",
           "answer": "tried",
           "accept": [
             "tried"
@@ -4271,11 +4276,12 @@ window.JINAN_PAPERS.push({
               "try one's best 尽某人最大努力",
               "teamwork 团队合作"
             ]
-          }
+          },
+          "stemZh": "每个人都______ (try) 自己最大的努力，我们为自己的成果（72）______ (feel) 自豪。"
         },
         {
           "id": "72",
-          "stem": "...and we ______ (feel) proud of our work.",
+          "stem": "Everyone (71) ______ (try) his or her best, and we ______ (feel) proud of our work.",
           "answer": "felt",
           "accept": [
             "felt"
@@ -4289,11 +4295,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "feel proud of 为……感到自豪"
             ]
-          }
+          },
+          "stemZh": "每个人都（71）______ (try) 自己最大的努力，我们为自己的成果______ (feel) 自豪。"
         },
         {
           "id": "73",
-          "stem": "______ (final), our dumplings looked ______ (good) of all the groups.",
+          "stem": "______ (final), our dumplings looked (74) ______ (good) of all the groups.",
           "answer": "Finally",
           "accept": [
             "Finally"
@@ -4307,11 +4314,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "finally 最后；终于"
             ]
-          }
+          },
+          "stemZh": "______ (final)，在所有小组中，我们的饺子看起来是（74）______ (good)。"
         },
         {
           "id": "74",
-          "stem": "Finally, our dumplings looked ______ (good) of all the groups.",
+          "stem": "(73) ______ (final), our dumplings looked ______ (good) of all the groups.",
           "answer": "the best",
           "accept": [
             "the best",
@@ -4327,7 +4335,8 @@ window.JINAN_PAPERS.push({
               "good — better — best",
               "of all the groups 在所有小组中"
             ]
-          }
+          },
+          "stemZh": "（73）______ (final)，在所有小组中，我们的饺子看起来是______ (good)。"
         },
         {
           "id": "75",
@@ -4346,7 +4355,8 @@ window.JINAN_PAPERS.push({
               "not only... but also... 不仅……而且……",
               "be full of 充满"
             ]
-          }
+          },
+          "stemZh": "这些饺子不仅好吃，而且充满了（full ______）爱。"
         }
       ],
       "translation": [
