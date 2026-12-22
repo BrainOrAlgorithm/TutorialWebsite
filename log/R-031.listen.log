@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1375.93it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23056.08it/s]
+R-031: 16 clips, 11 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-031: clips 16 first 11 other seed 1 left 1
+LEFT s dea07c15 | Then it will be easier than ever for people to recycle and protect our environment," the students said. | Then, it will be easier than ever for people to recycle and protect our environment," the student said. / Then it will be easier than ever for people to recycle and protect our environment," the student said. | ð ɛ n ɪ t w əl b iː iː z i ɚ ð æ n ɛ v ɚ f ɚ p iː p əl t ə ɹ i s aɪ k əl æ n d p ɹ ə t ɛ k t ɑːɹ ɹ ɛ n v aɪ ə m ə n t ð ə s t uː d ə n t s ɛ d | [('stˈudᵊnts', 7, 's', 't', -4.1)] 0.014 []

@@ -1,0 +1,152 @@
+{
+ "id": "R-031",
+ "unknown": [
+  "Elisabeth=ᵻlˈɪzəbəθ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "drawing",
+   "pos": "v.",
+   "key": "drawing",
+   "text": "drawing.",
+   "ps": "dɹˈɔɪŋ .",
+   "file": "audio/w/drawing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "conj.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go down",
+   "pos": "",
+   "key": "go-down",
+   "text": "go down.",
+   "ps": "ɡˌO dˈWn .",
+   "file": "audio/w/go-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fisherman",
+   "pos": "",
+   "key": "fisherman",
+   "text": "fisherman.",
+   "ps": "fˈɪʃəɹmən .",
+   "file": "audio/w/fisherman.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like: ping-pong, reading and drawing",
+   "key": "6403e4b9",
+   "text": "I like: ping-pong, reading and drawing.",
+   "file": "audio/s/R-031/6403e4b9.opus",
+   "ps": "ˌI lˈIk : pˈɪŋpˌɔŋ , ɹˈidɪŋ ænd dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "key": "dea07c15",
+   "text": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "file": "audio/s/R-031/dea07c15.opus",
+   "ps": "ðˈɛn ɪt wɪl bi ˈiziəɹ ðən ˈɛvəɹ fɔɹ pˈipᵊl tə ɹisˈIkᵊl ænd pɹətˈɛkt ˌWəɹ ənvˈIɹənmᵊnt , ” ðə stˈudᵊnts sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Therefore, by paying attention to certain signs, one can make simple predictions.",
+   "key": "72f9801d",
+   "text": "Therefore, by paying attention to certain signs, one can make simple predictions.",
+   "file": "audio/s/R-031/72f9801d.opus",
+   "ps": "ðˈɛɹfˌɔɹ , bI pˈAɪŋ ətˈɛnʧən tə sˈɜɹtᵊn sˈInz , wˈʌn kæn mˌAk sˈɪmpəl pɹidˈɪkʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the book Lobster: A Global History by food writer Elisabeth Townsend, lobster was once considered \"survival food\".",
+   "key": "5e10120b",
+   "text": "In the book Lobster: A Global History by food writer Elisabeth Townsend, lobster was once considered \"survival food\".",
+   "file": "audio/s/R-031/5e10120b.opus",
+   "ps": "ɪn ðə bˈʊk lˈɑbstəɹ : ɐ ɡlˈObᵊl hˈɪstəɹi bI fˈud ɹˈITəɹ ᵻlˈɪzəbəθ tˈWnzənd , lˈɑbstəɹ wʌz wˈʌns kənsˈɪdəɹd “ səɹvˈIvᵊl fˈud ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That way, there won't be any shadows obscuring (遮掩) your face in the finished photo.",
+   "key": "965b6f2c",
+   "text": "That way, there won't be any shadows obscuring your face in the finished photo.",
+   "file": "audio/s/R-031/965b6f2c.opus",
+   "ps": "ðˈæt wˈA , ðɛɹ wOnt bi ˈɛni ʃˈædOz əbskjˈʊɹɪŋ jʊɹ fˈAs ɪn ðə fˈɪnəʃt fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can use this phone to take photos.",
+   "key": "1cc3bcb2",
+   "text": "You can use this phone to take photos.",
+   "file": "audio/s/R-031/1cc3bcb2.opus",
+   "ps": "jˌu kæn jˈuz ðɪs fˈOn tə tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They took photos of the beautiful garden.",
+   "key": "14a575d9",
+   "text": "They took photos of the beautiful garden.",
+   "file": "audio/s/R-031/14a575d9.opus",
+   "ps": "ðˌA tˈʊk fˈOTˌOz ʌv ðə bjˈuTəfəl ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B · Sarah's Green Community Project",
+   "key": "4aa545f2",
+   "text": "B. Sarah's Green Community Project.",
+   "file": "audio/s/R-031/4aa545f2.opus",
+   "ps": "bˈi sˈɛɹəz ɡɹˈin kəmjˈunəTi pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John says, \"A button (纽扣) on my jacket is lost.",
+   "key": "413a594f",
+   "text": "John says, \"A button on my jacket is lost.",
+   "file": "audio/s/R-031/413a594f.opus",
+   "ps": "ʤˈɑn sˈɛz , “ ɐ bˈʌtᵊn ˌɔn mI ʤˈækət ɪz lˈɔst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "DeepSeek",
+   "key": "36cafc1b",
+   "text": "DeepSeek.",
+   "file": "audio/s/R-031/36cafc1b.opus",
+   "ps": "dˌipsˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tel: 88865123",
+   "key": "d679a653",
+   "text": "Telephone: eight eight eight six five one two three.",
+   "file": "audio/s/R-031/d679a653.opus",
+   "ps": "tˈɛləfˌOn : ˈAt ˈAt ˈAt sˈɪks fˈIv wˈʌn tˈu θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In many small towns, local people offered them warm drinks and best wishes.",
+   "key": "678bca2a",
+   "text": "In many small towns, local people offered them warm drinks and best wishes.",
+   "file": "audio/s/R-031/678bca2a.opus",
+   "ps": "ɪn mˈɛni smˈɔl tˈWnz , lˈOkəl pˈipᵊl ˈɔfəɹd ðˌɛm wˈɔɹm dɹˈɪŋks ænd bˈɛst wˈɪʃᵻz ."
+  }
+ ]
+}
