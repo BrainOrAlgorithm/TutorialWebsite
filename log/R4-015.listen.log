@@ -1,0 +1,4 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1537.69it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 20819.06it/s]
+R4-015: 6 clips, 6 pass at once
+LISTEN R4-015: clips 6 first 6 other seed 0 left 0

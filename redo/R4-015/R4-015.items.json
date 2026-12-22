@@ -1,0 +1,60 @@
+{
+ "id": "R4-015",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "why",
+   "pos": "adv.",
+   "key": "why",
+   "text": "why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "As",
+   "pos": "conj.",
+   "key": "as~5dd56ead",
+   "text": "As.",
+   "ps": "ˈæz .",
+   "file": "audio/w/as~5dd56ead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Anyone",
+   "pos": "pron.",
+   "key": "anyone~6202c187",
+   "text": "Anyone.",
+   "ps": "ˈɛniwˌʌn .",
+   "file": "audio/w/anyone~6202c187.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Therefore",
+   "pos": "adv.",
+   "key": "therefore~07ccca17",
+   "text": "Therefore.",
+   "ps": "ðˈɛɹfˌɔɹ .",
+   "file": "audio/w/therefore~07ccca17.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what about ...?",
+   "pos": "phr.",
+   "key": "what-about~549d9ebd",
+   "text": "what about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~549d9ebd.opus"
+  }
+ ]
+}
