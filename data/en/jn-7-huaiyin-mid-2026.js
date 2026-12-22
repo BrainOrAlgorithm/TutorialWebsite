@@ -158,7 +158,7 @@
     ["13|this","指的是",12,"go under cars quietly","this（这一点）指的是上一句说的事。上一句说福仔能悄悄钻到汽车底下，还能轻松进入狭小的地方。","这一点","悄悄地钻到汽车底下"],
     ["C|Moving into some places","意思相同",12,"get into small places","get into 是“进入”，moving into 也是“进入”。原文说进入 small places（狭小的地方），C 选项说进入一些地方。","进入一些地方","进入狭小的地方"],
     ["C|freely","意思差不多",12,"easily","easily 是“轻松地”，freely 是“自由地”。说的都是进出这些地方一点也不难。","自由地","轻松地"],
-    ["13|Bigger dogs","和它不一样",10,"My short legs","福仔说 My short legs（我的短腿）让自己变得特别。钻车底、进小地方正好用得上短腿，所以体型更大的狗做不到。","体型更大的狗","我的短腿"] ],
+    ["13|Bigger dogs","和福仔不一样",10,"My short legs","福仔说 My short legs（我的短腿）让自己变得特别。钻车底、进小地方正好用得上短腿，所以体型更大的狗做不到。","体型更大的狗","我的短腿"] ],
   l: "this 指上一句说的钻到车底、进入狭小的地方，所以选 C。",
   w: {
     A: "福仔说 I can't run very fast（我跑得不太快）。它自己也跑不快，和“但是我能”对不上。",
@@ -172,8 +172,8 @@
   m: [
     ["D|on the trainer's back","说的是同一处",15,"puts me on his back","第 3 段说，训练员有时会把福仔放到 his back（他的背）上。his（他的）指的就是训练员的。","训练员的背上","把我放到他的背上"],
     ["16|It","指的是",15,"puts me on his back","It（这）指的是上一句说的事：训练员把福仔放到背上，福仔能从不同的角度看事物。","这","把我放到他的背上"],
-    ["D|likes","意思相同",16,"one of my favourite parts","福仔说，这是 one of my favourite parts（我最喜欢的部分之一）。最喜欢，当然就是 likes（喜欢）。","喜欢","我最喜欢的部分之一"] ],
-  l: "福仔说待在训练员的背上是它最喜欢的部分之一，所以选 D。",
+    ["D|likes","意思相同",16,"one of my favourite parts","福仔说，被放到训练员背上是 one of my favourite parts（我最喜欢的部分之一）。最喜欢，就是 likes（喜欢）。","喜欢","我最喜欢的部分之一"] ],
+  l: "福仔说，待在训练员的背上是这份工作中它最喜欢的部分之一，所以选 D。",
   w: {
     A: "原文只说福仔两个月大时在公园里和主人玩耍（playing with my owner in the park），没有说它在公园里长大。",
     B: "原文说上课是 in the morning and afternoon（上午和下午），不是晚上。",
@@ -241,7 +241,7 @@
   ask: "问的是：第 3 段画线的 come out 是什么意思。先别急着选平时背的意思，要看后面的例子和解释。",
   m: [
     ["12|come out","后面在解释",15,"can be seen in you","这一段最后说，这些基因 can be seen in you（能在你身上被看到）。能被看到，就是“显现”出来了。","显现出来","能在你身上被看到"],
-    ["15|these genes","指的是",14,"the genes of single eyelids","these genes（这些基因）指的是上一句里的 the genes of single eyelids（单眼皮的基因）。父母有这种基因，又把它传给了你。","这些基因","单眼皮的基因"],
+    ["15|these genes","指的是",14,"the genes of single eyelids","these genes（这些基因）指的是上一句里的 the genes of single eyelids（单眼皮的基因）。父母有这种基因，又把它传给了你。","这些基因#2","单眼皮的基因"],
     ["12|not in your parents","例子在这里",13,"your parents have double eyelids","父母是双眼皮，说明单眼皮的基因在父母身上看不出来。这就是“不在父母身上”。","而不是在你父母身上","你的父母都是双眼皮"],
     ["12|in you","例子在这里",13,"you have single eyelids","你是单眼皮，说明单眼皮的基因在你身上看得出来。这就是“在你身上”。","在你身上","你却是单眼皮"] ],
   l: "基因在父母身上看不出来，在你身上能被看到，这就是“显现”，所以选 B。",
@@ -255,9 +255,10 @@
 "39": {
   ask: "问的是：这篇文章主要想说什么。要找能把整篇都包括进去的一项，特别要看最后一段 but（但）后面的话。",
   m: [
-    ["D|cannot decide our future","意思相同",17,"don't decide who we will be","who we will be 是“我们将会成为什么样的人”，说的就是我们的未来。两句话都说基因不能决定它。","不能决定我们的未来","不决定我们将会成为什么样的人"],
+    ["D|cannot decide our future","意思相同",17,"don't decide who we will be","who we will be 是“我们将会成为什么样的人”，说的就是我们的未来。原文和 D 选项都说，基因不能决定我们的未来。","不能决定我们的未来","不决定我们将会成为什么样的人"],
     ["17|they","指的是",17,"Genes","本句 but 后面的 they（它们），指的是本句开头的 Genes（基因）。","它们","基因"],
-    ["D|important","重要在这里",11,"hair colour, eye colour and how tall you can be","第 2 段说，头发颜色、眼睛颜色和身高这样的事都由基因决定。所以说基因很重要。","重要","头发颜色、眼睛颜色以及你能长多高"] ],
+    ["D|important","重要在这里",11,"hair colour, eye colour and how tall you can be","第 2 段说，头发颜色、眼睛颜色和身高这样的事都由基因决定。所以说基因很重要。","重要","头发颜色、眼睛颜色以及你能长多高"],
+    ["D|important","说基因更重要",6,"More importantly","第 1 段在说孩子为什么像父母。先说到习惯，再用 More importantly（更重要的是）说到基因。可见基因很重要。","重要","更重要的是"] ],
   l: "前面讲基因很重要，最后讲基因不能决定我们的未来，两部分合起来就是 D，所以选 D。",
   w: {
     A: "这句话只说了第 2 段和第 3 段的内容，漏掉了最后一段：基因不决定我们会成为什么样的人。",
@@ -301,14 +302,14 @@
   ask: "这一空在第 2 段中间，这一段讲的是风筝。下一句用 They are（它们是）列出了几种风筝，要选的句子得能引出它们。",
   z: "如今有三种著名的风筝",
   m: [
-    ["E|three famous kinds","正好是这三种",10,"the Beijing kite, the Tianjin kite and the Weifang kite","kinds 是“种类”。下一句列出了北京风筝、天津风筝和潍坊风筝，不多不少，正好三种。","三种著名的类型","北京风筝、天津风筝和潍坊风筝"],
+    ["E|three famous kinds","正好是这三种",10,"the Beijing kite, the Tianjin kite and the Weifang kite","kinds 是“类型”，这里说的是风筝的种类。下一句列出了北京风筝、天津风筝和潍坊风筝，不多不少，正好三种。","三种著名的类型","北京风筝、天津风筝和潍坊风筝"],
     ["10|They","指的是",9,"three famous kinds","They（它们）是下一句的第一个词。它指的就是本句说的 three famous kinds（三种著名的风筝）。","它们","三种著名的风筝"] ],
   l: "下一句列出了三种风筝，所以这里先说“如今有三种著名的风筝”，填 E。",
   w: {
     A: "“像古时候的电影”说的是皮影戏，和三种风筝连不上。它填在第 4 段的第 44 空。",
     B: "这里已经在讲风筝了，不用再说“有好玩的游戏”。它填在第 1 段的第 41 空。",
     C: "这一段没有说到冷，和取暖连不上。它填在第 3 段的第 43 空。",
-    D: "这一段只讲风筝一样，These old games（这些古老的游戏）说的是好几样。它填在第 5 段的第 45 空。",
+    D: "这一段只讲风筝这一种游戏，These old games（这些古老的游戏）说的是好几种。它填在第 5 段的第 45 空。",
     E: "three（三）和下一句列出的三种风筝正好对上。" },
   k: "五选五：看下一句列出了几种",
   e: "容易错选 D，因为上一句和 D 里都有 for fun（为了好玩），但下一句列出的是三种风筝。" },
@@ -318,13 +319,13 @@
   m: [
     ["C|get warm","因为冷才要这样",14,"very cold","上一句说冬天 very cold（非常寒冷）。天冷了，人就想 get warm（取暖）。前面是原因，后面是结果，所以本句用 So（所以）开头。","取暖","非常寒冷"],
     ["C|they","指的是",12,"children","they（他们）指的是这一段第一句里的 children（孩子们）。","他们","孩子们"],
-    ["C|it","指的是",12,"a stone ball game","it（它）是单数，指的是这一段第一句里的 a stone ball game（一种石球游戏）。","这个游戏","一种石球游戏"] ],
+    ["C|it","指的是",12,"a stone ball game","it 本来是“它”，在这里就是“这个游戏”。it 指的是这一段第一句里的 a stone ball game（一种石球游戏）。","这个游戏","一种石球游戏"] ],
   l: "冬天很冷，所以孩子们常常玩石球游戏来取暖，填 C。",
   w: {
     A: "“像古时候的电影”和冬天很冷连不上。它填在第 4 段的第 44 空。",
     B: "“有好玩的游戏可以玩”没有说到冷，和上一句连不上。它填在第 1 段的第 41 空。",
     C: "get warm（取暖）和上一句的 very cold（非常寒冷）正好对上。",
-    D: "这一段只讲石球游戏一样，These old games（这些古老的游戏）说的是好几样。它填在第 5 段的第 45 空。",
+    D: "这一段只讲石球游戏这一种，These old games（这些古老的游戏）说的是好几种。它填在第 5 段的第 45 空。",
     E: "“有三种”后面要列出是哪三种，这里后面没有列。它填在第 2 段的第 42 空。" },
   k: "五选五：天冷，所以要取暖",
   e: "容易错选 B，因为它也说到玩游戏，但它和上一句的“冷”没有关系。" },
@@ -340,10 +341,10 @@
     A: "movies（电影）和上一句的幕布、音乐、讲故事都对得上。",
     B: "这里已经在讲皮影戏了，不用再说“有好玩的游戏”。它填在第 1 段的第 41 空。",
     C: "皮影戏是用来看的（Watching），这一段也没有说到冷。它填在第 3 段的第 43 空。",
-    D: "这一段只讲皮影戏一样，These old games（这些古老的游戏）说的是好几样。它填在第 5 段的第 45 空。",
+    D: "这一段只讲皮影戏这一种，These old games（这些古老的游戏）说的是好几种。它填在第 5 段的第 45 空。",
     E: "“有三种”后面要列出是哪三种，这里后面没有列。它填在第 2 段的第 42 空。" },
   k: "五选五：幕布、音乐、故事像电影",
-  e: "容易错选 D，因为它和这一段都有 fun（好玩），但这一段只讲了皮影戏一样。" },
+  e: "容易错选 D，因为它和这一段的第一句都有 fun（好玩、有趣），但这一段只讲了皮影戏这一种。" },
 "45": {
   ask: "这一空是第 5 段的第一句。前面三种游戏都讲完了，下一句说它们有什么好处。要选的句子得能把这些游戏合起来说。",
   z: "这些古老的游戏不只是为了好玩",
@@ -402,7 +403,7 @@
   k: "补全对话：看回答，找问句",
   e: "容易错选 C，因为后面说到了 PE（体育），但 Tom 回答的是 history（历史），不是上课的时间。" },
 "49": {
-  ask: "这一空是 Tom 对李华的回答。先看李华在上一句说了什么，再看 Tom 后半句又问了什么。",
+  ask: "这一空是 Tom 对李华的回答。先看李华在上一句说了什么，再看 Tom 在这一空后面又问了什么。",
   z: "那听起来很有趣",
   m: [
     ["A|That","指的是",9,"play basketball with my classmates","That（那）指的是上一句李华说的事：和同学们一起打篮球。","那","和同学们一起打篮球"],
@@ -441,7 +442,7 @@
     A: ["v.","buy sb. sth. 给某人买某物","I want to buy my mother some flowers for her birthday.","妈妈过生日，我想给她{买}一些花。","走进蛋糕店，就是去买蛋糕，前后连得上。"],
     B: ["v.","make a cake 做蛋糕","My grandma can make a nice cake for us.","奶奶能给我们{做}一个好吃的蛋糕。","“我”走进的是蛋糕店，是去买蛋糕的，不是自己动手做。"],
     C: ["v.","know sb. 认识某人","I know the little boy in the red coat.","我{认识}那个穿红外套的小男孩。","“知道她一个蛋糕”，意思说不通。"],
-    D: ["v.","call sb. 给某人打电话","I often call my grandparents on their birthdays.","爷爷奶奶过生日时，我常常给他们{打电话}。","打电话和后面的“一个大大的生日蛋糕”连不上。"] },
+    D: ["v.","call sb. 给某人打电话","I often call my grandparents on their birthdays.","爷爷奶奶过生日时，我常常给他们{打电话}。","“打电话”和“称呼”都和后面的“一个大大的生日蛋糕”连不上。"] },
   k: "动词辨析：去蛋糕店做什么",
   e: "容易错选 B，因为 make a cake（做蛋糕）很眼熟，但“我”走进的是蛋糕店，是去买的。" },
 "52": {
@@ -463,7 +464,7 @@
   m: [
     ["____","看了很久",5,"the cakes for a long time","空格后面说的是“那些蛋糕”和“很久”。对着蛋糕能做很久的事，就是看。","","那些蛋糕很久"],
     ["____","看完才挑",7,"picks","后面说，最后他 picks（挑了）一个蛋糕。先看很久，再挑一个，前后连得上。","","挑了"] ],
-  l: "小男孩先看着蛋糕很久，最后才挑了一个，所以选 watching（看着）。",
+  l: "小男孩先看了很久，最后才挑了一个蛋糕，所以选 watching（看着）。",
   r: "find sb. doing sth. 是固定的说法：发现某人正在做某事。所以 watch 要加 ing，变成 watching。",
   w: {
     A: ["v.","sell sth. to sb. 把某物卖给某人","The woman is selling cakes and bread in her shop.","那位女士正在店里{卖}蛋糕和面包。","卖蛋糕的是 shopkeeper（店主），小男孩是来买蛋糕的。"],
@@ -484,7 +485,7 @@
     A: ["adj.","look cool 看起来很酷","The boy looks cool in his new coat.","那个男孩穿着新外套，看起来很{酷}。","后面说小男孩没有多少钱，和穿得很酷对不上。"],
     B: ["adj.","an old house 一座旧房子","My father always wears his old shoes to work.","爸爸总是穿着他的{旧}鞋去上班。","没有多少钱，穿旧衣服，前后对得上。"],
     C: ["adj.","a beautiful dress 一条漂亮的连衣裙","She got a beautiful dress on her birthday.","她生日那天得到了一条{漂亮的}连衣裙。","后面说小男孩没有多少钱，和穿得很漂亮对不上。"],
-    D: ["adj.","a funny story 一个有趣的故事","His funny hat made all the children laugh.","他那顶{滑稽的}帽子把孩子们都逗笑了。","原文没有说他的衣服好笑，只说他家里没有多少钱。"] },
+    D: ["adj.","a funny story 一个有趣的故事","His funny hat made all the children laugh.","他那顶{滑稽的}帽子把孩子们都逗笑了。","原文没有说他的衣服好笑，只说他没有多少钱。"] },
   k: "形容词辨析：看后面说的家里情况",
   e: "容易错选 C，因为只看这一句，“漂亮的衣服”也说得通，但后面说他没有多少钱。" },
 "55": {
@@ -504,12 +505,12 @@
 "56": {
   z: "递给",
   m: [
-    ["____","固定搭配",8,"the shopkeeper","空格后面是 money to the shopkeeper（钱……店主）。give sth. to sb. 是固定的说法：把某物给某人。","","店主"],
+    ["____","固定搭配",8,"the shopkeeper","空格后面是 money（钱）和 to the shopkeeper（给店主）。give sth. to sb. 是固定的说法：把某物给某人。","","店主"],
     ["____","同样的说法",23,"give the money to the shopkeeper","最后一段说“我”give the money to the shopkeeper（把钱交给店主），用的是同一个动词 give。","","把钱交给店主"] ],
   l: "“把钱给店主”要说 give money to the shopkeeper，所以选 gives（给）。",
-  r: "gives 是谓语动词，主语是 he（他）。文章用的是一般现在时，主语是单数，所以 give 要加 s。",
+  r: "gives 是谓语动词，主语是 he（他）。文章用的是一般现在时。主语是他、她、它时，动词要加 s，所以 give 变成 gives。",
   w: {
-    A: ["v.","bring sth. to… 把某物带到……","My uncle often brings us cakes from his shop.","叔叔常常从他的店里给我们{带来}蛋糕。","“带来”是从别的地方带到这里。这里是当面把钱交给店主，要用“给”。"],
+    A: ["v.","bring sth. to… 把某物带到……","My uncle often brings us cakes from his shop.","叔叔常常从他的店里给我们{带来}蛋糕。","“带来”是把东西从别的地方带过来。小男孩是当面把钱交给店主，要用“给”。"],
     B: ["v.","give sth. to sb. 把某物给某人","He gives his mom a card on her birthday.","妈妈生日那天，他{给}妈妈一张贺卡。","“把钱给店主”，和后面的 to the shopkeeper 搭配正确。"],
     C: ["v.","spend money on sth. 在某物上花钱","She spends a lot of money on books.","她在书上{花}很多钱。","spend 后面常用 on，不用 to。“把钱花给店主”也说不通。"],
     D: ["v.","move to… 搬到……","My aunt moves the table to the window every winter.","每年冬天，姑姑都把桌子{移}到窗边。","“移动”和“搬家”说的都不是付钱，和店主连不上。"] },
@@ -539,7 +540,7 @@
   r: "but 是连词，连接前后两个完整的句子，表示“但是”。注意：but 和 although（虽然）不能在一句话里同时用。",
   w: {
     A: ["conj.","A and B 甲和乙；连接意思一致的内容","He is kind, and he often helps others.","他很善良，{而且}常常帮助别人。","“而且”连接意思一致的话，这里前后意思相反。"],
-    B: ["conj.","原因 + so + 结果","It was cold, so I put on my coat.","天很冷，{所以}我穿上了外套。","蛋糕要 30 元，不会让他“所以”只有 20 元，不是原因和结果。"],
+    B: ["conj.","原因 + so + 结果","It was cold, so I put on my coat.","天很冷，{所以}我穿上了外套。","他只有 20 元，不是“蛋糕要 30 元”造成的结果，所以不能用“所以”。"],
     C: ["conj.","前后意思相反时用；不和 although 连用","The cake is small, but it looks nice.","这个蛋糕很小，{但是}看起来很不错。","要 30 元，却只有 20 元，前后意思相反。"],
     D: ["conj.","because + 原因；because of + 名词","He is happy because his mother likes the cake.","他很高兴，{因为}妈妈喜欢这个蛋糕。","他只有 20 元，不是蛋糕要 30 元的原因。"] },
   k: "连词辨析：前后意思相反",
@@ -548,7 +549,7 @@
   z: "妈妈",
   m: [
     ["____","回答的是",12,"Who","前面“我”问 Who would you like to buy the birthday cake for（你想给谁买这个生日蛋糕）。Who 是“谁”，这一空就要回答是谁。","","谁"],
-    ["____","下一句用它代替",15,"she","下一句问 she（她）为什么不来买。she 说的是女的，指的就是本句说的这个人，所以不是爸爸。","","她"],
+    ["____","下一句说的是她",15,"she","下一句问 she（她）为什么不来买。she 说的是女的，指的就是本句说的这个人，所以不是爸爸。","","她"],
     ["____","后面说清楚了",17,"My mother","后面小男孩说到 My mother（我妈妈），又说想给她买一个小蛋糕。所以蛋糕是给妈妈的。","","我妈妈"] ],
   l: "这个人是“她”，后面又说蛋糕是给妈妈买的，所以选 mom（妈妈）。",
   r: "mom 是名词，前面的 My 是“我的”，My mom 就是“我妈妈”。说的是一个人，所以用单数。",
@@ -583,7 +584,7 @@
   r: "your 是“你的”，放在 mother's friend（妈妈的朋友）前面，说明是谁的妈妈。",
   w: {
     A: ["pron.","his mother 他的妈妈","The boy gave his mother a small gift.","男孩给了{他的}妈妈一份小礼物。","“我”在对小男孩说话，要说“你的”，不说“他的”。"],
-    B: ["pron.","her daughter 她的女儿","The woman smiled at her little daughter.","那位女士对着{她的}小女儿微笑。","“我”在对小男孩说话，说的是他的妈妈，不是“她的”妈妈。"],
+    B: ["pron.","her daughter 她的女儿","The woman smiled at her little daughter.","那位女士对着{她的}小女儿微笑。","“我”在对小男孩说话，说的是小男孩的妈妈，要用“你的”，不用“她的”。"],
     C: ["pron.","your mother 你的妈妈","Please give this cake to your mother.","请把这个蛋糕交给{你的}妈妈。","当面对小男孩说他的妈妈，就用“你的”。"],
     D: ["pron.","my mother 我的妈妈","I made a card for my mother last night.","昨晚我给{我的}妈妈做了一张贺卡。","“我是我妈妈的朋友”，和买蛋糕给小男孩的妈妈连不上。"] },
   k: "代词辨析：当面说话用“你的”",
@@ -598,7 +599,7 @@
   w: {
     A: ["adv.","look sadly at… 难过地看着……","The boy looked sadly at the empty box.","男孩{难过地}看着那个空盒子。","后面说“我”带着微笑离开，不是难过的心情。"],
     B: ["adv.","work together 一起合作","They ate the birthday cake together at home.","他们在家{一起}吃了生日蛋糕。","说这句话的只有“我”一个人，不是大家一起说。"],
-    C: ["adv.","smile happily 开心地微笑","The children are singing happily at the party.","孩子们正在聚会上{高兴地}唱歌。","和后面的微笑、温暖是一样的好心情。"],
+    C: ["adv.","smile happily 高兴地微笑","The children are singing happily at the party.","孩子们正在聚会上{高兴地}唱歌。","和后面的微笑、温暖是一样的好心情。"],
     D: ["adv.","do well in… 在……方面做得好","My mom cooks well, and we love her food.","妈妈饭做得{好}，我们都爱吃她做的菜。","“我说得很好”是在夸自己会说话，和后面的微笑没有关系。"] },
   k: "副词辨析：看后面的微笑",
   e: "容易错选 A，因为小男孩的事让人难过，但“我”是在说要帮他，后面还带着微笑。" },
@@ -628,7 +629,7 @@
     A: ["adj.","a warm smile 温暖的微笑","Her kind words made me feel warm inside.","她亲切的话让我心里感到{温暖}。","帮助别人后心里暖，和寒冷的天气正好相对。"],
     B: ["adj.","feel cold 觉得冷","My hands were cold after the long walk.","走了很久以后，我的手很{冷}。","冷的是天气。帮助男孩不会让“我”觉得冷。"],
     C: ["adj.","be tired of… 对……厌倦","My mother is often tired after a long day.","忙了一整天，妈妈常常很{累}。","上一句说“我”带着微笑，原文没有说帮忙很累。"],
-    D: ["adj.","keep safe 保证安全","The little girl feels safe with her parents.","小女孩和爸爸妈妈在一起，觉得很{安全}。","文章里没有危险的事，和安全不安全没有关系。"] },
+    D: ["adj.","keep safe 保持安全","The little girl feels safe with her parents.","小女孩和爸爸妈妈在一起，觉得很{安全}。","文章里没有危险的事，和安全不安全没有关系。"] },
   k: "形容词辨析：和寒冷的天气相对",
   e: "容易错选 B，因为后面有 cold（寒冷的），但那说的是天气，这里说的是“我”心里的感受。" },
 "65": {
@@ -695,7 +696,7 @@
   l: "上一句问是谁的书包，这里回答“琳达的书包”，所以填 Linda's（琳达的）。",
   r: "Linda's 放在名词 bag 前面，说明书包是谁的。人名后面直接加 's，就是“某人的”。",
   k: "名词加 's：表示“某人的”",
-  e: "容易写成 Lindas，漏掉了中间的小撇；也不要照抄 Linda，那样就少了“的”。" },
+  e: "容易写成 Lindas，漏掉了 s 前面的小撇（'）；也不要照抄 Linda，那样就少了“的”。" },
 "71": {
   ask: "括号里给的是 she（她）。要做的事：看空格后面是什么词，再决定用“她”还是“她的”。",
   z: "她的",
@@ -710,9 +711,9 @@
   ask: "括号里给的是动词 have（有）。要做的事：看主语是谁，再看说的是什么时候，决定要不要变形。",
   z: "有",
   m: [
-    ["She","指的是",8,"Linda","本句的 She（她）指的是前面说的 Linda（琳达）。琳达是一个人，所以动词要用单数的形式。","她","琳达"],
+    ["She","指的是",8,"Linda","本句的 She（她）指的是前面说的 Linda（琳达）。主语是“她”，动词 have 就要跟着变形。","她","琳达"],
     ["____","时态一样",9,"are","上一句用的是 are（是），是一般现在时。本句接着介绍琳达现在的情况，也用一般现在时。","","是"] ],
-  l: "主语 She 是单数，又是一般现在时，have 要变成 has，所以填 has（有）。",
+  l: "主语是 She（她），又是一般现在时，have 要变成 has，所以填 has（有）。",
   r: "has 是谓语动词，主语是 She（她）。一般现在时里，主语是他、她、它，动词要变形。have 的变法很特别，变成 has。",
   k: "一般现在时：主语是 she，用 has",
   e: "容易照抄 have，忘了主语是 She；也不要写成 haves，没有这个词。" },

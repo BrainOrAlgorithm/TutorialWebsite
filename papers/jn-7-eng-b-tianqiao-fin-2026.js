@@ -4712,7 +4712,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "His mother became much [[63|angrier]].",
-          "zh": "他妈妈变得生气多了。",
+          "zh": "他妈妈更加生气了。",
           "words": [
             {
               "w": "angry",

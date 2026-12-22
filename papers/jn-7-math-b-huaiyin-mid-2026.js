@@ -72,35 +72,84 @@ window.JINAN_PAPERS.push({
             "vocab": ["两直线平行同旁内角互补", "杠杆抽象建模"]
           },
           "solution": {
-            "answer": "A. $100^\\circ$",
+            "answer": "A",
             "knowledge": [
               {
                 "name": "平行线的性质",
                 "content": "两条平行直线被第三条直线所截，**同旁内角互补**，即两角之和等于 $180^\\circ$。"
               }
             ],
-            "idea": "将重力 $G$ 与拉力 $F$ 所在直线看作两条平行线，杠杆作为截线，先判定 $\\angle 1$ 与 $\\angle 2$ 是同旁内角，再用互补关系求 $\\angle 1$。",
+            "idea": "把杠杆看成一条直线，它同时穿过两条竖直线。先认出 $\\angle 1$ 与 $\\angle 2$ 是哪一种角，再算 $\\angle 1$。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$\\angle 1 = 180^\\circ - \\angle 2 = 180^\\circ - 80^\\circ = 100^\\circ$，与图示钝角特征吻合，正确。" },
-              { "key": "B", "correct": false, "reason": "$110^\\circ + 80^\\circ = 190^\\circ \\ne 180^\\circ$，计算错误。" },
-              { "key": "C", "correct": false, "reason": "$120^\\circ + 80^\\circ = 200^\\circ \\ne 180^\\circ$，计算错误。" },
-              { "key": "D", "correct": false, "reason": "$130^\\circ + 80^\\circ = 210^\\circ \\ne 180^\\circ$，计算错误。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "$100^\\circ$ 与 $\\angle 2$ 的 $80^\\circ$ 合起来正好是 $180^\\circ$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$110^\\circ + 80^\\circ = 190^\\circ$，超过了 $180^\\circ$，是做减法时多算了 $10^\\circ$。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$120^\\circ + 80^\\circ = 200^\\circ$，超过了 $180^\\circ$，是做减法时多算了 $20^\\circ$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$130^\\circ + 80^\\circ = 210^\\circ$，超过了 $180^\\circ$，不符合“同旁内角互补”。"
+              }
             ],
             "steps": [
               {
-                "title": "判定角的位置关系并利用平行线性质计算",
+                "title": "认出同旁内角，再求 ∠1",
                 "work": [
-                  "由题意，重力 $G$ 所在直线 $\\parallel$ 拉力 $F$ 所在直线",
-                  "$\\angle 1$ 与 $\\angle 2$ 是这两条平行线被杠杆截出的同旁内角",
-                  "$\\therefore \\angle 1 + \\angle 2 = 180^\\circ$",
-                  "$\\because \\angle 2 = 80^\\circ$，$\\therefore \\angle 1 = 180^\\circ - 80^\\circ = 100^\\circ$"
+                  "$\\because$ 重力 $G$ 所在直线 $\\parallel$ 拉力 $F$ 所在直线（已知）",
+                  "$\\angle 1$ 和 $\\angle 2$ 都在两条竖直线之间，又都在杠杆的下方，是一对同旁内角",
+                  "$\\therefore \\angle 1 + \\angle 2 = 180^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\because \\angle 2 = 80^\\circ$（已知）",
+                  "$\\therefore \\angle 1 = 180^\\circ - 80^\\circ = 100^\\circ$"
                 ],
-                "why": "两直线平行，同旁内角互补。"
+                "why": "题目给了两条平行线，又要求角的度数，所以先看两个角的位置，再选用平行线的哪一条性质。"
               }
             ],
-            "check": "检验：$100^\\circ + 80^\\circ = 180^\\circ$，且图中杠杆向右上倾斜，左侧 $\\angle 1$ 确为钝角 ✓。",
-            "pitfalls": ["把同旁内角互补算错成 $180^\\circ - 80^\\circ = 120^\\circ$ 等低级口算失误。"],
-            "summary": "见到“U”形同侧内部双角 + 平行条件，直接用 $180^\\circ$ 减去已知角。"
+            "pitfalls": [
+              "看到平行线就写 $\\angle 1 = \\angle 2 = 80^\\circ$。看图：$\\angle 1$ 是钝角，$\\angle 2$ 是锐角，这两个角互补，不相等。"
+            ],
+            "summary": "两个角都在平行线之间、又在截线的同一侧时，用 $180^\\circ$ 减去已知的角。",
+            "keys": [
+              {
+                "q": "方向均竖直向下（两力所在直线互相平行）",
+                "m": "两条竖直线互相平行，就能用平行线的性质，找出 $\\angle 1$ 和 $\\angle 2$ 的关系。",
+                "at": [
+                  [
+                    1,
+                    "重力 $G$ 所在直线 $\\parallel$ 拉力 $F$ 所在直线"
+                  ]
+                ]
+              },
+              {
+                "q": "∠2 = 80°",
+                "m": "找到 $\\angle 1$ 和 $\\angle 2$ 的关系后，把 $80^\\circ$ 代进去算。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 2 = 80^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠1 的度数",
+                "m": "先看 $\\angle 1$ 和 $\\angle 2$ 是同位角、内错角还是同旁内角。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore \\angle 1 = 180^\\circ - 80^\\circ = 100^\\circ$"
+            ]
           }
         },
         {
@@ -130,27 +179,60 @@ window.JINAN_PAPERS.push({
                 "content": "如果两个角有公共顶点，并且其中一个角的两边分别是另一个角两边的反向延长线，那么这两个角互为对顶角。"
               }
             ],
-            "idea": "依次检验四个图形中的 $\\angle 1$ 与 $\\angle 2$ 是否同时满足“有公共顶点”和“两边互为反向延长线”。",
+            "idea": "对顶角要满足两条，就按这两条筛两遍：第一遍看顶点，第二遍看边。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$\\angle 1$ 与 $\\angle 2$ 位于水平直线上的两个不同交点，没有公共顶点。" },
-              { "key": "B", "correct": true, "reason": "由两条直线相交于一点而成，有公共顶点且两组对边分别互为反向延长线，是对顶角。" },
-              { "key": "C", "correct": false, "reason": "斜线在交点处发生折弯，$\\angle 1$ 与 $\\angle 2$ 的斜边不共线，不互为反向延长线。" },
-              { "key": "D", "correct": false, "reason": "$\\angle 1$ 与 $\\angle 2$ 顶点分开，没有公共顶点。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "水平线上有两个交点，$\\angle 1$ 的顶点是左边的交点，$\\angle 2$ 的顶点是右边的交点。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "两条直线都是直的，只有一个交点，$\\angle 1$ 和 $\\angle 2$ 在交点的两侧相对。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "两个角的顶点相同，但斜线在交点处拐了弯，它不是一条直线。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "左右两个图形是分开的，两个角的顶点之间有空隙。"
+              }
             ],
             "steps": [
               {
-                "title": "用对顶角两要素逐图筛查",
+                "title": "先看顶点，再看边",
                 "work": [
-                  "筛除无公共顶点的图 A、图 D",
-                  "对比图 B 与图 C：图 C 斜边折弯不共线，唯图 B 两边均互为反向延长线",
-                  "$\\therefore$ 选 B"
+                  "看顶点：图 A、图 D 里，$\\angle 1$ 和 $\\angle 2$ 没有公共顶点，排除",
+                  "看边：图 C 里，$\\angle 1$ 的斜边反向延长后，和 $\\angle 2$ 的斜边不重合，排除",
+                  "图 B 是两条直线相交于一点，$\\angle 1$ 和 $\\angle 2$ 正好相对，两条都满足"
                 ],
-                "why": "对顶角必须是两条直线相交所成，两条边缺一不可地共线。"
+                "why": "看顶点最快，先筛掉两个图；剩下的两个图再用直尺比一比边直不直。"
               }
             ],
-            "check": "拿直尺视觉顺着图 B 两条线延伸，两线均笔直无折弯 ✓。",
-            "pitfalls": ["扫一眼看到图 C 也有公共顶点就误选 C，未细看斜线是否折弯。"],
-            "summary": "判断对顶角先找“X 字形”两笔直交叉线，缺公共顶点或出现折弯一律排除。"
+            "pitfalls": [
+              "看到图 C 的两个角顶点相同，就选了 C，没有看出斜线在交点处拐了弯。用直尺沿斜线比一比就能发现。"
+            ],
+            "summary": "判断对顶角看两条：两个角的顶点是同一个点；两个角是由两条直的线相交得到的。",
+            "keys": [
+              {
+                "q": "∠1 与 ∠2 是对顶角",
+                "m": "对顶角要同时做到两条：顶点是同一个点；每条边反向延长后，正好是另一个角的边。",
+                "at": [
+                  [
+                    1,
+                    "公共顶点"
+                  ],
+                  [
+                    1,
+                    "反向延长"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -173,34 +255,63 @@ window.JINAN_PAPERS.push({
             "vocab": ["垂线段最短", "两点之间线段最短", "两点确定一条直线"]
           },
           "solution": {
-            "answer": "D. 测量跳远成绩",
+            "answer": "D",
             "knowledge": [
               {
-                "name": "三大几何公理/性质对照",
-                "content": "① 经过两点有且只有一条直线（**两点确定一条直线**）；② 两点的所有连线中，线段最短（**两点之间，线段最短**）；③ 连接直线外一点与直线上各点的所有线段中，**垂线段最短**。"
+                "name": "三条容易混的基本事实",
+                "content": "① **两点确定一条直线**：经过两点，能画而且只能画一条直线。② **两点之间，线段最短**：说的是从一个点到另一个点。③ **垂线段最短**：说的是从直线外一点到这条直线。"
               }
             ],
-            "idea": "分辨情境是“点到点”还是“点到直线”：跳远成绩测的是落脚点 $B$ 到起跳线 $l$ 的垂直距离，属于“点到直线”问题。",
+            "idea": "看每个情境说的是“点到点”“点到直线”，还是“用两个点定一条直线”，只有“点到直线”用垂线段最短。",
             "options": [
-              { "key": "A", "correct": false, "reason": "弯曲河道改直是“点 $A$ 到点 $B$”的路径最短，依据“两点之间，线段最短”。" },
-              { "key": "B", "correct": false, "reason": "木板上弹墨线由 $A,B$ 两点定出直线，依据“两点确定一条直线”。" },
-              { "key": "C", "correct": false, "reason": "两钉子固定木条由 $A,B$ 两点定出唯一位置，依据“两点确定一条直线”。" },
-              { "key": "D", "correct": true, "reason": "测量跳远成绩取落地点 $B$ 到起跳线 $l$ 的垂线段 $AB$ 长度，依据“垂线段最短”。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "河道改直，是让从点 $A$ 到点 $B$ 的路程变短，说的是点到点，依据是“两点之间，线段最短”。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "弹墨线是过 $A$、$B$ 两点弹出一条直线，依据是“两点确定一条直线”。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "木条被 $A$、$B$ 两个钉子固定住，依据是“两点确定一条直线”。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "量的是一个点到一条直线的距离，用的正是“垂线段最短”。"
+              }
             ],
             "steps": [
               {
-                "title": "锁定“点到直线”模型",
+                "title": "找“一个点到一条直线”的情境",
                 "work": [
-                  "A：两点之间，线段最短",
-                  "B、C：两点确定一条直线",
-                  "D：点 $B$ 到直线 $l$ 的垂线段 $AB$ 最短，符合题意"
+                  "“垂线段最短”说的是：直线外一点与直线上各点连成的线段中，垂线段最短",
+                  "选项 D 的图中，$B$ 是落地点，$l$ 是起跳线，$AB \\perp l$（图中 $A$ 处有直角符号）",
+                  "跳远成绩量的是点 $B$ 到直线 $l$ 的垂线段 $AB$ 的长，所以选 D"
                 ],
-                "why": "“垂线段最短”必定涉及“直线外一点”和“一条直线”（图中起跳线 $l$ 与落地点 $B$）。"
+                "why": "四个选项里都有两个点，光看点分不出来，要看图里有没有“一条直线”和“垂直”。"
               }
             ],
-            "check": "观察图 D 确有垂直符号标注于起跳线 $l$ 与线段 $AB$ 交点 $A$ 处 ✓。",
-            "pitfalls": ["看到“最短”两字不加区分误选 A（河道改直）。"],
-            "summary": "“点到点最短”选线段，“点到线最短”选垂线段，一字之差决定得分！"
+            "pitfalls": [
+              "看到“最短”就选 A。A 是点到点，用的是“两点之间，线段最短”，不是垂线段。"
+            ],
+            "summary": "点到点，用“两点之间，线段最短”；点到直线，用“垂线段最短”；两个点定住一条线，用“两点确定一条直线”。",
+            "keys": [
+              {
+                "q": "垂线段最短",
+                "m": "垂线段是从直线外一点向这条直线作的垂直线段，所以要找“一个点到一条直线”的情境。",
+                "at": [
+                  [
+                    1,
+                    "垂线段最短"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -224,34 +335,73 @@ window.JINAN_PAPERS.push({
             "vocab": ["三线八角", "同旁内角", "位置关系与数量关系"]
           },
           "solution": {
-            "answer": "B. 同旁内角",
+            "answer": "B",
             "knowledge": [
               {
                 "name": "同旁内角的特征",
                 "content": "两条直线被第三条直线所截，在两被截直线**之间**，且在截线**同一侧**的两个角叫做同旁内角（结构呈“U”字形）。"
               }
             ],
-            "idea": "把两根向上竖起的大拇指描成两条竖直线，把水平对接的食指描成一条水平截线，直接看两角的字母形状（F / Z / U）。",
+            "idea": "先把手势画成三条直线，再看两个角的位置：在两条被截直线的里面还是外面，在截线的同一侧还是两侧。",
             "options": [
-              { "key": "A", "correct": false, "reason": "同位角呈“F”字形，应一个在内部、一个在外部，与图不符。" },
-              { "key": "B", "correct": true, "reason": "两角均在两被截直线（两大拇指）内部且位于截线（食指）上方同侧，呈“U”字形，是同旁内角。" },
-              { "key": "C", "correct": false, "reason": "内错角呈“Z”字形，应分居截线两侧（需一大拇指向上、一大拇指向下）。" },
-              { "key": "D", "correct": false, "reason": "补角描述的是两角和为 $180^\\circ$ 的数量关系，而非位置关系。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "同位角中有一个角在两条被截直线的外面，形状像字母 F，图中两个角都在里面。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "两个角在两根大拇指之间，在食指的同一侧，形状像字母 U。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "内错角分在截线的两侧，形状像字母 Z，需要一根大拇指向上、一根大拇指向下。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "补角说的是两个角的度数和为 $180^\\circ$，是数量关系；题目问的是位置关系。"
+              }
             ],
             "steps": [
               {
-                "title": "抽象三线并识别字母模型",
+                "title": "把手势看成三条线，再判断",
                 "work": [
-                  "被截两线：左右两根向上竖立的大拇指",
-                  "截线：水平相对的两根食指",
-                  "两角在两被截线之间、截线同一侧（上方），构成“U”形 $\\Rightarrow$ 同旁内角"
+                  "被截的两条直线：左右两根竖着的大拇指",
+                  "截线：连成一条的两根食指",
+                  "两个角都在两根大拇指之间，又都在食指的上方",
+                  "$\\therefore$ 这两个角是同旁内角"
                 ],
-                "why": "按定义紧扣“两线之间（内）+ 截线同侧（同旁）”。"
+                "why": "“内”是指在两条被截直线之间，“同旁”是指在截线的同一侧，两点都符合才叫同旁内角。"
               }
             ],
-            "check": "自己伸出双手模仿图示动作，大拇指与食指围出的开口朝上恰好是一个“U”字 ✓。",
-            "pitfalls": ["把位置关系（同旁内角）与数量关系（补角）混淆。"],
-            "summary": "记牢三线八角字母密码：F 同位、Z 内错、U 同旁内。"
+            "pitfalls": [
+              "把“同旁内角”和“补角”混在一起。同旁内角只说位置，两条直线平行时它们才互补。"
+            ],
+            "summary": "同位角的形状像字母 F，内错角像字母 Z，同旁内角像字母 U。",
+            "keys": [
+              {
+                "q": "两大拇指代表被截直线，食指代表截线",
+                "m": "把两根大拇指想成两条直线，把连在一起的两根食指想成穿过它们的第三条直线。",
+                "at": [
+                  [
+                    1,
+                    "被截的两条直线：左右两根竖着的大拇指"
+                  ],
+                  [
+                    1,
+                    "截线：连成一条的两根食指"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "两个角的位置关系",
+                "m": "看两个角在被截直线的里面还是外面，在截线的同侧还是两侧。"
+              }
+            ]
           }
         },
         {
@@ -274,35 +424,63 @@ window.JINAN_PAPERS.push({
             "vocab": ["真命题", "假命题", "举反例", "平行线性质"]
           },
           "solution": {
-            "answer": "C. 两直线平行，同位角相等",
+            "answer": "C",
             "knowledge": [
               {
                 "name": "真命题与假命题",
-                "content": "正确的命题叫真命题；只要能举出一个满足题设但不满足结论的反例，该命题就是假命题。"
+                "content": "正确的命题叫真命题，错误的命题叫假命题。要说明一个命题是假命题，只需举出一个**反例**：条件满足，结论却不成立的例子。"
               }
             ],
-            "idea": "对四个几何陈述逐一检查条件是否完备，尝试为错误陈述构造最简单的反例。",
+            "idea": "逐句检查：条件有没有写全，能不能举出反例。",
             "options": [
-              { "key": "A", "correct": false, "reason": "假命题：缺少前提“两直线平行”，一般相交两直线被截得的同旁内角不互补。" },
-              { "key": "B", "correct": false, "reason": "假命题：例如底 $4$ 高 $3$ 与底 $6$ 高 $2$ 的三角形面积同为 $6$，但它们不全等。" },
-              { "key": "C", "correct": true, "reason": "真命题：这是教材明确给出的平行线性质基本事实。" },
-              { "key": "D", "correct": false, "reason": "假命题：如等边三角形的任意两个 $60^\\circ$ 内角相等，但不是对顶角。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "两条直线不平行时，被第三条直线截出的同旁内角，和就不是 $180^\\circ$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "反例：底 $4$、高 $3$ 的三角形和底 $6$、高 $2$ 的三角形，面积都是 $6$，但不全等。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "这是平行线的性质，条件“两直线平行”写出来了，结论一定成立。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "反例：等边三角形的两个内角都是 $60^\\circ$，相等，但顶点不同，不是对顶角。"
+              }
             ],
             "steps": [
               {
-                "title": "反例排错并确认真命题",
+                "title": "找出三个假命题",
                 "work": [
-                  "A 缺“两直线平行”条件 $\\Rightarrow$ 假",
-                  "B 反例：$(底,高)=(4,3)$ 与 $(6,2)$ 等面积不全等 $\\Rightarrow$ 假",
-                  "D 反例：两直角均 $90^\\circ$ 但无公共顶点 $\\Rightarrow$ 假",
-                  "C 为平行线性质定理 $\\Rightarrow$ 真"
+                  "A 少写了“两直线平行”这个条件，是假命题",
+                  "B、D 都能举出反例（写在“逐项看”里），是假命题",
+                  "C 是平行线的性质，条件写全了，是真命题"
                 ],
-                "why": "真命题必须没有任何反例且前提完整。"
+                "why": "判断真假时，专门去找“条件满足、结论不成立”的例子，找到一个就能排除。"
               }
             ],
-            "check": "复查 C 的题设“两直线平行”与结论“同位角相等”因果完整无误 ✓。",
-            "pitfalls": ["把 A 项当成真命题误选，忘记检查是否带有“两直线平行”这一必要前提。"],
-            "summary": "命题判断三大经典雷区：“同位/内错角相等”“同旁内角互补”没写平行必假，“等面积必全等”必假，“相等角必对顶”必假！"
+            "pitfalls": [
+              "把 A 当成真命题。“同旁内角互补”前面必须有“两直线平行”，少了这个条件就不一定成立。"
+            ],
+            "summary": "同位角相等、内错角相等、同旁内角互补，都要先有“两直线平行”；没写这个条件，就是假命题。",
+            "keys": [
+              {
+                "q": "真命题",
+                "m": "真命题是一定成立的句子；只要能举出一个例子说明它不成立，它就是假命题。",
+                "at": [
+                  [
+                    1,
+                    "是真命题"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -326,34 +504,102 @@ window.JINAN_PAPERS.push({
             "vocab": ["全等三角形对应边相等", "线段差"]
           },
           "solution": {
-            "answer": "B. $3$",
+            "answer": "B",
             "knowledge": [
               {
                 "name": "全等三角形的性质",
                 "content": "全等三角形的**对应边相等**、对应角相等，对应关系按全等式字母位置一一对齐。"
               }
             ],
-            "idea": "由 $\\triangle ABF \\cong \\triangle ACE$ 找出 $AF$ 的对应边 $AE$，再在边 $AB$ 上作差 $BE = AB - AE$。",
+            "idea": "先用全等求出 $AE$，再从 $AB$ 里减去 $AE$。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$2$ 是 $AE$ 的长度，不是 $BE$ 的长度。" },
-              { "key": "B", "correct": true, "reason": "$AE = AF = 2$，故 $BE = AB - AE = 5 - 2 = 3$，正确。" },
-              { "key": "C", "correct": false, "reason": "计算错误。" },
-              { "key": "D", "correct": false, "reason": "$5$ 是 $AB$（及 $AC$）的长度，不是 $BE$ 的长度。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$2$ 是 $AE$ 的长，还要用 $AB$ 减去它才是 $BE$。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "从 $AB$ 里去掉 $AE$，剩下的就是 $BE$。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$4 = 2 + 2$，是把 $AF$ 和 $AE$ 加在一起了，加出来的不是 $BE$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$5$ 是整条边 $AB$ 的长，$BE$ 只是其中一段。"
+              }
             ],
             "steps": [
               {
-                "title": "求对应边 AE 并作差求 BE",
+                "title": "用全等求 AE",
                 "work": [
-                  "$\\because \\triangle ABF \\cong \\triangle ACE$，$\\therefore AE = AF = 2$",
-                  "$\\because AB = 5$，点 $E$ 在边 $AB$ 上",
+                  "$\\because \\triangle ABF \\cong \\triangle ACE$（已知）",
+                  "$\\therefore AE = AF$（全等三角形的对应边相等）",
+                  "$\\because AF = 2$（已知）",
+                  "$\\therefore AE = 2$"
+                ],
+                "why": "要求的 $BE$ 和 $AE$ 都在边 $AB$ 上，所以先求 $AE$。"
+              },
+              {
+                "title": "用 AB 减去 AE",
+                "work": [
+                  "$\\because$ 点 $E$ 在边 $AB$ 上，$AB = 5$（已知）",
                   "$\\therefore BE = AB - AE = 5 - 2 = 3$"
                 ],
-                "why": "全等三角形对应边相等；线段和差关系。"
+                "why": "看图，$AB$ 被点 $E$ 分成 $AE$ 和 $BE$ 两段。"
               }
             ],
-            "check": "同时可得 $AC = AB = 5$，$CF = AC - AF = 3 = BE$，对称一致 ✓。",
-            "pitfalls": ["没看清问题求的是 $BE$ 还是 $AE$，直接选了 $2$。"],
-            "summary": "全等求线段：先按字母顺序找对应边，再回图中看清线段加减关系。"
+            "pitfalls": [
+              "求出 $AE = 2$ 就停下来选 A。题目要的是 $BE$，还差一步减法。"
+            ],
+            "summary": "用全等求线段：先按字母顺序找对应边，再看图中哪些线段要相加、哪些要相减。",
+            "keys": [
+              {
+                "q": "△ABF ≌ △ACE",
+                "m": "按字母顺序对应：$A$ 对 $A$，$B$ 对 $C$，$F$ 对 $E$，所以边 $AF$ 的对应边是 $AE$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\triangle ABF \\cong \\triangle ACE$"
+                  ]
+                ]
+              },
+              {
+                "q": "AB = 5",
+                "m": "$AB$ 是整条边，$AE$ 和 $BE$ 是它的两段。",
+                "at": [
+                  [
+                    2,
+                    "$AB = 5$"
+                  ]
+                ]
+              },
+              {
+                "q": "AF = 2",
+                "m": "由 $AF$ 能得到它的对应边 $AE$ 的长。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AF = 2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "BE 的长",
+                "m": "$BE$ 不是全等三角形的边，要用 $AB$ 减去 $AE$。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore BE = AB - AE = 5 - 2 = 3$"
+            ]
           }
         },
         {
@@ -377,32 +623,113 @@ window.JINAN_PAPERS.push({
             "vocab": ["对顶角桥接", "同位角相等两直线平行", "旋转判定平行"]
           },
           "solution": {
-            "answer": "A. $70^\\circ$",
+            "answer": "A",
             "knowledge": [
-              { "name": "对顶角性质", "content": "对顶角相等。" },
-              { "name": "平行线的判定", "content": "同位角相等，两直线平行。" }
+              {
+                "name": "对顶角性质",
+                "content": "对顶角相等。"
+              },
+              {
+                "name": "平行线的判定",
+                "content": "同位角相等，两直线平行。"
+              }
             ],
-            "idea": "$\\angle 1$ 在 $b$ 下 $c$ 右，$\\angle 2$ 在 $a$ 上 $c$ 左，先取 $\\angle 1$ 的对顶角 $\\angle 3$（位于 $b$ 上 $c$ 左），立即转化为标准的同位角判定。",
+            "idea": "$\\angle 1$ 和 $\\angle 2$ 不是同位角，不能直接用判定方法。先把 $\\angle 1$ 换成它的对顶角 $\\angle 3$，再让 $\\angle 2$ 与 $\\angle 3$ 相等。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$\\angle 2 = \\angle 3 = \\angle 1 = 70^\\circ$，同位角相等得 $a \\parallel b$，正确。" },
-              { "key": "B", "correct": false, "reason": "$80^\\circ \\ne 70^\\circ$，同位角不相等，不能平行。" },
-              { "key": "C", "correct": false, "reason": "$100^\\circ \\ne 70^\\circ$，不能平行。" },
-              { "key": "D", "correct": false, "reason": "$110^\\circ$ 是误将 $\\angle 1$ 与 $\\angle 2$ 当成互补角所得的常见错误。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "这时 $\\angle 2$ 和同位角 $\\angle 3$ 相等。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$80^\\circ$ 比 $\\angle 3$ 大 $10^\\circ$，同位角不相等，$a$ 与 $b$ 不平行。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$100^\\circ$ 比 $\\angle 3$ 大 $30^\\circ$，同位角不相等，$a$ 与 $b$ 不平行。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$110^\\circ = 180^\\circ - 70^\\circ$，是把 $\\angle 1$ 和 $\\angle 2$ 当成互补的角了。"
+              }
             ],
             "steps": [
               {
-                "title": "通过 ∠1 的对顶角桥接至同位角",
+                "title": "把 ∠1 换成它的对顶角 ∠3",
                 "work": [
-                  "设 $\\angle 1$ 的对顶角为 $\\angle 3$（在 $b$ 上方、$c$ 左侧），则 $\\angle 3 = \\angle 1 = 70^\\circ$",
-                  "$\\angle 2$ 与 $\\angle 3$ 均在各自木条上方且在木条 $c$ 左侧，互为同位角",
-                  "当 $\\angle 2 = \\angle 3 = 70^\\circ$ 时，$a \\parallel b$"
+                  "设 $\\angle 1$ 的对顶角为 $\\angle 3$，它在木条 $b$ 上方、木条 $c$ 左侧（图解中蓝色的 $3$）",
+                  "$\\because \\angle 1 = 70^\\circ$（已知）",
+                  "$\\therefore \\angle 3 = \\angle 1 = 70^\\circ$（对顶角相等）"
                 ],
-                "why": "对顶角相等；同位角相等，两直线平行。"
+                "why": "$\\angle 2$ 在木条上方、$c$ 左侧，$\\angle 1$ 在木条下方、$c$ 右侧，位置不同；换成对顶角后位置就一样了。"
+              },
+              {
+                "title": "让同位角相等",
+                "work": [
+                  "$\\angle 2$ 在 $a$ 上方、$c$ 左侧，$\\angle 3$ 在 $b$ 上方、$c$ 左侧，它们是同位角",
+                  "当 $\\angle 2 = \\angle 3 = 70^\\circ$ 时，$a \\parallel b$（同位角相等，两直线平行）"
+                ],
+                "why": "同位角相等，就能判定两条直线平行。"
               }
             ],
-            "check": "直观旋转检验：图中 $a$ 左端向下垂致 $\\angle 2$ 偏大，按虚线箭头顺时针转平至与 $b$ 平行后，$\\angle 2$ 变小为锐角 $70^\\circ$ ✓。",
-            "pitfalls": ["未找对顶角中转，错以为 $\\angle 1$ 与 $\\angle 2$ 互补而误选 D（$110^\\circ$）。"],
-            "summary": "木条旋转判平行：拿笔把 $\\angle 1$ 翻过顶点找对顶角，再对比 $\\angle 2$ 位置，零失误辨清相等还是互补！"
+            "pitfalls": [
+              "没有找对顶角，以为 $\\angle 1$ 与 $\\angle 2$ 互补，用 $180^\\circ - 70^\\circ$ 错选 D。"
+            ],
+            "summary": "两个角的位置不是同位角、内错角、同旁内角时，先用对顶角或邻补角把其中一个角换个位置，再判断平行。",
+            "keys": [
+              {
+                "q": "∠1 = 70°",
+                "m": "$\\angle 1$ 的对顶角也是 $70^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 1 = 70^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "木条 a 与 b 平行",
+                "m": "要让两条直线平行，可以让一对同位角相等。",
+                "at": [
+                  [
+                    2,
+                    "$a \\parallel b$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "当 ∠2 =（  ）时",
+                "m": "在木条 $b$ 那里找一个和 $\\angle 2$ 位置相同的角。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\angle 2 = \\angle 3 = 70^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"85\" x2=\"320\" y2=\"85\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"70\" y1=\"165\" x2=\"320\" y2=\"165\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"225.5\" y1=\"221.4\" x2=\"153.7\" y2=\"24\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><text x=\"334\" y=\"85\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">a</text><text x=\"334\" y=\"165\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">b</text><text x=\"150.7\" y=\"14\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">c</text><path d=\"M169 66.2A20 20 0 0 0 155.9 85\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"148\" y=\"65.5\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><path d=\"M198.2 146.2A20 20 0 0 0 185 165\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"177.1\" y=\"145.5\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><path d=\"M211.8 183.8A20 20 0 0 0 225 165\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"232.9\" y=\"184.5\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text></svg>",
+                "caption": "木条 $a$ 转到与木条 $b$ 平行时的样子（木条画成直线）。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "$\\angle 2$：在 $a$ 上方、$c$ 左侧"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle 1$ 和它的对顶角 $\\angle 3$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -426,34 +753,107 @@ window.JINAN_PAPERS.push({
             "vocab": ["SAS判定", "SSA不能证全等", "同加公共线段"]
           },
           "solution": {
-            "answer": "D. $BE = CF$",
+            "answer": "D",
             "knowledge": [
               {
                 "name": "全等三角形的判定方法",
                 "content": "一般三角形全等的判定方法有 **SSS、SAS、ASA、AAS** 四种，**SSA（边边角）不能判定全等**。"
               }
             ],
-            "idea": "已知一边 $AB=DE$ 和一角 $\\angle B=\\angle DEF$，要证全等可补夹角另一边 $BC=EF$（SAS），或补角 $\\angle A=\\angle D$（ASA）或 $\\angle ACB=\\angle F$（AAS）。观察选项，看哪项能推得其中之一。",
+            "idea": "先看已有的一边一角还缺什么，再看哪个选项能补上。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$AB=DE, AC=DF, \\angle B=\\angle DEF$ 为 SSA（边边角），不能判定三角形全等。" },
-              { "key": "B", "correct": false, "reason": "$AC$ 与 $DE$ 不是对应边，无法证全等。" },
-              { "key": "C", "correct": false, "reason": "$AC \\perp DE$ 无法导出两三角形的对应边或对应角相等。" },
-              { "key": "D", "correct": true, "reason": "由 $BE=CF$ 两边同加 $EC$ 得 $BC=EF$，与 $AB=DE, \\angle B=\\angle DEF$ 构成 SAS，可证 $\\triangle ABC \\cong \\triangle DEF$。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$\\angle B$ 不是 $AB$ 与 $AC$ 的夹角，这样是“边边角”（SSA），不能判定全等。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$DE$ 的对应边是 $AB$，不是 $AC$，这个条件没有给出新的对应边相等。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "垂直只说明 $AC$ 与 $DE$ 相交成 $90^\\circ$，得不出两个三角形还有哪组边或角相等。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "能推出 $BC = EF$，正好补齐 SAS 的三个条件。"
+              }
             ],
             "steps": [
               {
-                "title": "由 BE = CF 转化出对应边 BC = EF",
+                "title": "看还缺什么",
                 "work": [
-                  "$\\because BE = CF$，$\\therefore BE + EC = CF + EC$，即 $BC = EF$",
-                  "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中：$AB = DE$，$\\angle B = \\angle DEF$，$BC = EF$",
-                  "$\\therefore \\triangle ABC \\cong \\triangle DEF\\ (\\text{SAS})$"
+                  "已有一边 $AB = DE$ 和一角 $\\angle B = \\angle DEF$",
+                  "$\\angle B$ 的两条边是 $AB$ 和 $BC$，$\\angle DEF$ 的两条边是 $DE$ 和 $EF$",
+                  "再有 $BC = EF$，就是两边和它们的夹角分别相等，可以用 SAS"
                 ],
-                "why": "利用等式基本性质加公共线段，补足 SAS 判定条件。"
+                "why": "也可以补角：$\\angle A = \\angle D$（ASA）或 $\\angle ACB = \\angle F$（AAS）。四个选项都没有直接写这些条件，要看哪一项能推出来。"
+              },
+              {
+                "title": "由 BE = CF 推出 BC = EF",
+                "work": [
+                  "$\\because BE = CF$",
+                  "$\\therefore BE + EC = CF + EC$（等式两边加同一条线段），即 $BC = EF$",
+                  "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$AB = DE$，$\\angle B = \\angle DEF$，$BC = EF$",
+                  "$\\therefore \\triangle ABC \\cong \\triangle DEF$（SAS）"
+                ],
+                "why": "$BE$、$CF$ 本身不是两个三角形的边，加上公共的 $EC$ 才变成对应边。"
               }
             ],
-            "check": "核对对应顺序：$A\\leftrightarrow D, B\\leftrightarrow E, C\\leftrightarrow F$，夹角 $\\angle B=\\angle E$ 确实夹在 $AB,BC$ 与 $DE,EF$ 之间 ✓。",
-            "pitfalls": ["不画标记盲目凑“两边一角”，中了 A 项 SSA 陷阱。"],
-            "summary": "补全等条件前先标已知，见“一边一角”首想夹边（SAS）和另角（ASA/AAS），共线平移题记住 $BE=CF \\Leftrightarrow BC=EF$。"
+            "pitfalls": [
+              "看到两边一角就选 A。相等的角必须夹在两条相等的边中间才是 SAS；$\\angle B$ 在 $AC$ 的对面，不是夹角。"
+            ],
+            "summary": "补全等条件时，先在图上标出已有的边和角，再看缺哪一个；几个点在一条直线上时，注意加上或减去公共线段。",
+            "keys": [
+              {
+                "q": "点 B、E、C、F 在一条直线上",
+                "m": "$BC$ 和 $EF$ 有一段公共的 $EC$，给 $BE$、$CF$ 都加上 $EC$ 就得到 $BC$、$EF$。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore BE + EC = CF + EC$"
+                  ]
+                ]
+              },
+              {
+                "q": "AB = DE",
+                "m": "已经有一组对应边相等。",
+                "at": [
+                  [
+                    1,
+                    "$AB = DE$"
+                  ],
+                  [
+                    2,
+                    "$AB = DE$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B = ∠DEF",
+                "m": "已经有一组对应角相等。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle B = \\angle DEF$"
+                  ],
+                  [
+                    2,
+                    "$\\angle B = \\angle DEF$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "添加的条件可以是",
+                "m": "先看还缺哪一条边或哪一个角。"
+              }
+            ],
+            "crux": 2
           }
         },
         {
@@ -477,40 +877,117 @@ window.JINAN_PAPERS.push({
             "vocab": ["直角三角形两锐角互余", "角平分线定义", "三角形内角和"]
           },
           "solution": {
-            "answer": "C. $65^\\circ$",
+            "answer": "C",
             "knowledge": [
-              { "name": "三角形内角和定理", "content": "三角形三个内角的和等于 $180^\\circ$；特别地，直角三角形的两个锐角互余。" },
-              { "name": "角平分线的定义", "content": "三角形一个内角的平分线将该内角分成两个相等的角。" }
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和等于 $180^\\circ$；特别地，直角三角形的两个锐角互余。"
+              },
+              {
+                "name": "角平分线的定义",
+                "content": "三角形一个内角的平分线将该内角分成两个相等的角。"
+              }
             ],
-            "idea": "先在 $\\text{Rt}\\triangle ABC$ 中求 $\\angle BAC$，由角平分线求 $\\angle CAD$，再在 $\\text{Rt}\\triangle ACD$ 中求 $\\angle ADC$。",
+            "idea": "先求整个 $\\angle BAC$，再取一半得 $\\angle CAD$，最后在 $\\triangle ACD$ 里求 $\\angle ADC$。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$25^\\circ$ 是 $\\angle CAD$（和 $\\angle BAD$）的度数，不是 $\\angle ADC$。" },
-              { "key": "B", "correct": false, "reason": "$50^\\circ$ 是 $\\angle BAC$ 的度数，不是 $\\angle ADC$。" },
-              { "key": "C", "correct": true, "reason": "$\\angle ADC = 90^\\circ - 25^\\circ = 65^\\circ$，正确。" },
-              { "key": "D", "correct": false, "reason": "计算错误。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$25^\\circ$ 是 $\\angle CAD$，求到第 2 步就停了。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$50^\\circ$ 是 $\\angle BAC$，求到第 1 步就停了。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "$\\angle ADC$ 与 $\\angle CAD$ 是直角三角形 $ACD$ 的两个锐角，和为 $90^\\circ$，对得上。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$70^\\circ = 90^\\circ - 20^\\circ$，是把 $\\angle B = 40^\\circ$ 的一半当成 $\\angle CAD$ 了。$AD$ 平分的是 $\\angle BAC$，不是 $\\angle B$。"
+              }
             ],
             "steps": [
               {
-                "title": "求 ∠BAC 与 ∠CAD",
+                "title": "求 ∠BAC",
                 "work": [
-                  "在 $\\triangle ABC$ 中，$\\angle C = 90^\\circ$，$\\angle B = 40^\\circ$",
-                  "$\\therefore \\angle BAC = 180^\\circ - 90^\\circ - 40^\\circ = 50^\\circ$",
-                  "$\\because AD$ 平分 $\\angle BAC$，$\\therefore \\angle CAD = \\dfrac{1}{2}\\angle BAC = 25^\\circ$"
+                  "在 $\\triangle ABC$ 中，$\\angle C = 90^\\circ$，$\\angle B = 40^\\circ$（已知）",
+                  "$\\therefore \\angle BAC = 180^\\circ - 90^\\circ - 40^\\circ = 50^\\circ$（三角形内角和等于 $180^\\circ$）"
                 ],
-                "why": "三角形内角和及角平分线定义。"
+                "why": "$AD$ 平分的是 $\\angle BAC$，所以先把 $\\angle BAC$ 求出来。"
               },
               {
-                "title": "在 Rt△ACD 中求 ∠ADC",
+                "title": "求 ∠CAD",
                 "work": [
-                  "在 $\\triangle ACD$ 中，$\\angle C = 90^\\circ$",
-                  "$\\therefore \\angle ADC = 180^\\circ - 90^\\circ - 25^\\circ = 65^\\circ$"
+                  "$\\because AD$ 平分 $\\angle BAC$（已知）",
+                  "$\\therefore \\angle CAD = \\dfrac{1}{2}\\angle BAC = \\dfrac{1}{2} \\times 50^\\circ = 25^\\circ$（角平分线的定义）"
                 ],
-                "why": "直角三角形两锐角互余。"
+                "why": "$\\angle CAD$ 是 $\\triangle ACD$ 的一个角，求出它才能求 $\\angle ADC$。"
+              },
+              {
+                "title": "求 ∠ADC",
+                "work": [
+                  "在 $\\triangle ACD$ 中，$\\angle C = 90^\\circ$，$\\angle CAD = 25^\\circ$",
+                  "$\\therefore \\angle ADC = 180^\\circ - 90^\\circ - 25^\\circ = 65^\\circ$（三角形内角和等于 $180^\\circ$）"
+                ],
+                "why": "$\\triangle ACD$ 里已经知道两个角，用内角和求第三个角。"
               }
             ],
-            "check": "另法验算：在 $\\triangle ABD$ 中，$\\angle ADB = 180^\\circ - 40^\\circ - 25^\\circ = 115^\\circ$，邻补角 $\\angle ADC = 180^\\circ - 115^\\circ = 65^\\circ$ ✓。",
-            "pitfalls": ["把求出的中间量 $\\angle CAD = 25^\\circ$ 误当成最终答案选 A。"],
-            "summary": "直角三角形配角平分线导角：先算整角、再折半、最后用 $90^\\circ$ 减，三步稳拿满分。"
+            "check": "换到 $\\triangle ABD$ 里算：$\\angle ADB = 180^\\circ - 40^\\circ - 25^\\circ = 115^\\circ$。$\\angle ADB$ 和 $\\angle ADC$ 合成一个平角，$\\angle ADC = 180^\\circ - 115^\\circ = 65^\\circ$，结果一样。",
+            "pitfalls": [
+              "求出 $50^\\circ$ 或 $25^\\circ$ 就急着选答案。算完要回头看，题目问的是 $\\angle ADC$。"
+            ],
+            "summary": "题目有角平分线时，先求被平分的整个角，再取一半，然后放进三角形里用内角和。",
+            "keys": [
+              {
+                "q": "∠C = 90°",
+                "m": "$\\triangle ABC$ 和 $\\triangle ACD$ 里都有这个直角，两次求角都要用。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle C = 90^\\circ$"
+                  ],
+                  [
+                    3,
+                    "$\\angle C = 90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B = 40°",
+                "m": "知道 $\\angle C$ 和 $\\angle B$，就能求第三个角 $\\angle BAC$。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle B = 40^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "AD 是角平分线",
+                "m": "$AD$ 把 $\\angle BAC$ 分成相等的两半。",
+                "at": [
+                  [
+                    2,
+                    "$\\because AD$ 平分 $\\angle BAC$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠ADC 的度数",
+                "m": "$\\angle ADC$ 在 $\\triangle ACD$ 里，还缺 $\\angle CAD$。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore \\angle ADC = 180^\\circ - 90^\\circ - 25^\\circ = 65^\\circ$"
+            ]
           }
         },
         {
@@ -534,43 +1011,198 @@ window.JINAN_PAPERS.push({
             "vocab": ["设参导角法", "双角平分线垂直模型", "互余角计数防漏"]
           },
           "solution": {
-            "answer": "C. ①②④",
+            "answer": "C",
             "knowledge": [
-              { "name": "平行线 + 角平分线 + 垂线模型", "content": "平角内出现直角 $\\angle CBD=90^\\circ$，两侧角之和恒为 $90^\\circ$，与角平分线结合极易导出另一组角平分线与平行线。" }
+              {
+                "name": "平行线的性质与判定",
+                "content": "两直线平行，内错角相等，同旁内角互补；反过来，内错角相等，两直线平行。题目给平行时用性质求角，要说明平行时用判定。"
+              },
+              {
+                "name": "互余与平角",
+                "content": "两个角的和等于 $90^\\circ$，叫做互余。一个平角是 $180^\\circ$，中间去掉一个直角，剩下两个角的和是 $90^\\circ$。"
+              }
             ],
-            "idea": "引入参数 $x = \\angle ACB = \\angle BCG$、$y = \\angle GBD = \\angle DBE$，先导出 $x + y = 90^\\circ$ 和 $\\angle CBG = x$，再逐一核验 ①②③④。",
+            "idea": "用两个字母表示角：角平分线分出的两对等角，一对记 $x$，一对记 $y$。先证出 $x + y = 90^\\circ$ 和 $\\angle CBG = x$，四个结论就都能用 $x$、$y$ 判断。",
             "options": [
-              { "key": "A", "correct": false, "reason": "漏掉了正确的结论 ④。" },
-              { "key": "B", "correct": false, "reason": "误判 ③ 为正确且漏掉了 ④。" },
-              { "key": "C", "correct": true, "reason": "①②④ 全部正确，③ 错在互余角实际有 $4$ 个而非 $2$ 个。" },
-              { "key": "D", "correct": false, "reason": "误判 ③ 为正确。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "① 和 ② 都对，但漏了 ④。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "③ 是错的，还漏了 ④。数互余的角时只数了点 $B$ 旁边的 $\\angle ABC$、$\\angle CBG$，就会以为 ③ 对。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "①、②、④ 都对，③ 错。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "③ 是错的，漏数了点 $C$ 旁边的 $\\angle BCG$ 和 $\\angle ACB$。"
+              }
             ],
             "steps": [
               {
-                "title": "设参导角，建立全图等角关系",
+                "title": "用 x、y 表示角",
                 "work": [
-                  "由 $CB$ 平分 $\\angle ACF$、$DB$ 平分 $\\angle GBE$，设 $\\angle ACB = \\angle BCG = x$，$\\angle GBD = \\angle DBE = y$",
-                  "$\\because AE \\parallel CF$，$\\therefore \\angle ABC = \\angle BCG = x$（内错角相等）",
-                  "$\\because BD \\perp BC$，$\\therefore \\angle CBD = 90^\\circ$",
-                  "由平角 $\\angle ABE = 180^\\circ$ 得 $\\angle ABC + \\angle DBE = 90^\\circ$，即 $x + y = 90^\\circ$",
-                  "又 $\\angle CBG = \\angle CBD - \\angle GBD = 90^\\circ - y = x$"
+                  "$\\because CB$ 平分 $\\angle ACF$（已知），$\\therefore$ 设 $\\angle ACB = \\angle BCG = x$",
+                  "$\\because DB$ 平分 $\\angle GBE$（已知），$\\therefore$ 设 $\\angle GBD = \\angle DBE = y$",
+                  "$\\because AE \\parallel CF$（已知）",
+                  "$\\therefore \\angle ABC = \\angle BCG = x$（两直线平行，内错角相等）"
                 ],
-                "why": "用 $x, y$ 统一表示所有角，逻辑一步到位。"
+                "why": "图里相等的角很多，用同一个字母表示相等的角，就不容易乱。"
               },
               {
-                "title": "逐条验证 ①②③④",
+                "title": "证出 x + y = 90° 和 ∠CBG = x",
                 "work": [
-                  "① $\\angle ABC = \\angle CBG = x \\Rightarrow BC$ 平分 $\\angle ABG$（**正确**）",
-                  "② $\\angle ACB = \\angle CBG = x \\Rightarrow AC \\parallel BG$（内错角相等，两直线平行，**正确**）",
-                  "③ 与 $\\angle DBE(=y)$ 互余即度数为 $x$ 的角，有 $\\angle ABC, \\angle CBG, \\angle BCG, \\angle ACB$ 共 **$4$ 个** $\\ne 2$ 个（**错误**）",
-                  "④ 由 $AE \\parallel CF$ 得 $\\angle ACF = 180^\\circ - \\alpha \\Rightarrow x = 90^\\circ - \\dfrac{\\alpha}{2} \\Rightarrow y = 90^\\circ - x = \\dfrac{\\alpha}{2}$；再由同旁内角互补得 $\\angle BDF = 180^\\circ - y = 180^\\circ - \\dfrac{\\alpha}{2}$（**正确**）"
+                  "$\\because BD \\perp BC$（已知），$\\therefore \\angle CBD = 90^\\circ$（垂直的定义）",
+                  "$\\angle ABC$、$\\angle CBD$、$\\angle DBE$ 合成平角 $\\angle ABE$，$\\therefore x + 90^\\circ + y = 180^\\circ$",
+                  "$\\therefore x + y = 90^\\circ$",
+                  "$\\because \\angle CBG + \\angle GBD = \\angle CBD$，$\\therefore \\angle CBG = 90^\\circ - y$",
+                  "由 $x + y = 90^\\circ$ 得 $90^\\circ - y = x$，$\\therefore \\angle CBG = x$"
                 ],
-                "why": "④ 亦可先用内错角 $\\angle BDC = \\angle DBE = \\dfrac{\\alpha}{2}$，再由邻补角得 $\\angle BDF = 180^\\circ - \\dfrac{\\alpha}{2}$。"
+                "why": "点 $B$ 在直线 $AE$ 上，这里有一个平角；又有一个直角，两个合起来用就能找到 $x$ 和 $y$ 的关系。"
+              },
+              {
+                "title": "判断 ① 和 ②",
+                "work": [
+                  "①：$\\because \\angle ABC = x$，$\\angle CBG = x$，$\\therefore BC$ 平分 $\\angle ABG$，① 正确",
+                  "②：$\\because \\angle ACB = x$，$\\angle CBG = x$，$\\therefore \\angle ACB = \\angle CBG$",
+                  "$\\therefore AC \\parallel BG$（内错角相等，两直线平行），② 正确"
+                ],
+                "why": "两个结论都和 $\\angle CBG$ 有关，上一步刚求出 $\\angle CBG = x$。"
+              },
+              {
+                "title": "判断 ③",
+                "work": [
+                  "$\\angle DBE = y$，与 $\\angle DBE$ 互余的角等于 $90^\\circ - y$，也就是等于 $x$",
+                  "图中等于 $x$ 的角有 $\\angle ABC$、$\\angle CBG$、$\\angle BCG$、$\\angle ACB$，共 $4$ 个",
+                  "③ 说有 2 个，③ 错误"
+                ],
+                "why": "互余只看度数，不要求两个角挨在一起，所以要在全图里找。"
+              },
+              {
+                "title": "判断 ④",
+                "work": [
+                  "$\\because AE \\parallel CF$（已知），$\\therefore \\angle A + \\angle ACF = 180^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\because \\angle A = \\alpha$（已知），$\\therefore \\angle ACF = 180^\\circ - \\alpha$",
+                  "$\\because \\angle ACF = 2x$，$\\therefore x = \\dfrac{1}{2}(180^\\circ - \\alpha) = 90^\\circ - \\dfrac{\\alpha}{2}$",
+                  "$\\therefore y = 90^\\circ - x = \\dfrac{\\alpha}{2}$",
+                  "$\\angle DBE$ 和 $\\angle BDF$ 是同旁内角，$\\therefore \\angle DBE + \\angle BDF = 180^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\therefore \\angle BDF = 180^\\circ - y = 180^\\circ - \\dfrac{\\alpha}{2}$，④ 正确",
+                  "所以正确的是 ①②④，选 C"
+                ],
+                "why": "要用 $\\alpha$ 表示 $\\angle BDF$，就先用 $\\alpha$ 表示 $x$，再表示 $y$。"
               }
             ],
-            "check": "取特例 $\\alpha = 120^\\circ$：$\\angle ACF = 60^\\circ \\Rightarrow x = 30^\\circ \\Rightarrow y = 60^\\circ$；四个 $30^\\circ$ 角均与 $60^\\circ$ 互余（③ 确错）；$\\angle BDF = 180^\\circ - 60^\\circ = 120^\\circ = 180^\\circ - \\dfrac{120^\\circ}{2}$（④ 确对）✓！",
-            "pitfalls": ["数互余角时只盯顶点 $B$ 附近的角，忘记了全图中还有 $\\angle BCG$ 与 $\\angle ACB$ 同样与 $\\angle DBE$ 互余！"],
-            "summary": "多结论几何压轴题牢记“设字母导全图 + 互余角全图地毯式清点 + 特殊角数值验算”！"
+            "check": "取 $\\alpha = 120^\\circ$ 验 ③、④：$\\angle ACF = 60^\\circ$，$x = 30^\\circ$，$y = 60^\\circ$。图中有 $4$ 个 $30^\\circ$ 的角和 $\\angle DBE$ 互余；$\\angle BDF = 180^\\circ - 60^\\circ = 120^\\circ$，④ 的式子算出来是 $180^\\circ - \\dfrac{120^\\circ}{2} = 120^\\circ$，一样。",
+            "pitfalls": [
+              "数互余的角时只看点 $B$ 旁边，漏掉点 $C$ 旁边的 $\\angle BCG$ 和 $\\angle ACB$，误以为 ③ 正确。"
+            ],
+            "summary": "图里有平行线和两条角平分线时，把相等的角设成同一个字母，求出字母之间的关系，再逐个判断结论。",
+            "keys": [
+              {
+                "q": "AE ∥ CF",
+                "m": "有平行线，就有相等的内错角、互补的同旁内角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AE \\parallel CF$"
+                  ],
+                  [
+                    5,
+                    "$\\because AE \\parallel CF$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠ACF 的平分线 CB",
+                "m": "$\\angle ACB = \\angle BCG$，都记成 $x$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because CB$ 平分 $\\angle ACF$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠GBE 的平分线 DB",
+                "m": "$\\angle GBD = \\angle DBE$，都记成 $y$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because DB$ 平分 $\\angle GBE$"
+                  ]
+                ]
+              },
+              {
+                "q": "BD ⊥ BC",
+                "m": "$\\angle CBD = 90^\\circ$，点 $B$ 处的平角去掉它还剩 $90^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because BD \\perp BC$"
+                  ]
+                ]
+              },
+              {
+                "q": "与 ∠DBE 互余的角有 2 个",
+                "m": "要在整个图里找度数是 $90^\\circ - y$ 的角，不能只看点 $B$ 旁边。",
+                "at": [
+                  [
+                    4,
+                    "互余"
+                  ]
+                ]
+              },
+              {
+                "q": "若 ∠A = α",
+                "m": "从 $\\alpha$ 出发，依次求出 $\\angle ACF$、$x$、$y$。",
+                "at": [
+                  [
+                    5,
+                    "$\\because \\angle A = \\alpha$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "其中正确的有",
+                "m": "四个结论都要判断。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              5,
+              "正确的是 ①②④"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 460 265\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"115.6\" y1=\"75\" x2=\"432\" y2=\"75\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"55\" y1=\"225\" x2=\"432\" y2=\"225\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"115.6\" y1=\"75\" x2=\"55\" y2=\"225\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"55\" y1=\"225\" x2=\"277.4\" y2=\"75\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"277.4\" y1=\"75\" x2=\"216.8\" y2=\"225\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"277.4\" y1=\"75\" x2=\"378.6\" y2=\"225\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><path d=\"M89 225A34 34 0 0 0 83.2 206\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"102.8\" y=\"210.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text><path d=\"M88.2 202.6A40 40 0 0 0 70 187.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"89.6\" y=\"182.3\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text><path d=\"M243.4 75A34 34 0 0 0 249.2 94\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"229.6\" y=\"89.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text><path d=\"M244.2 97.4A40 40 0 0 0 262.4 112.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"242.8\" y=\"117.7\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text><path d=\"M266.1 102.8A30 30 0 0 0 294.2 99.9\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"282.1\" y=\"119.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">y</text><path d=\"M290.8 94.9A24 24 0 0 0 301.4 75\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"93.3\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">y</text><path d=\"M267.4 81.7L274.1 91.7L284.1 84.9\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M110 88.9A15 15 0 0 0 130.6 75\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"131.3\" y=\"98.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">α</text><text x=\"109.6\" y=\"61\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"277.4\" y=\"61\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"444\" y=\"75\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"45\" y=\"239\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"216.8\" y=\"240\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">G</text><text x=\"378.6\" y=\"240\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"444\" y=\"225\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text></svg>",
+                "caption": "相等的角用同一种颜色：四个蓝色的角都等于 $x$，两个红色的角都等于 $y$。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "等于 $x$ 的角：$\\angle ACB$、$\\angle BCG$、$\\angle ABC$、$\\angle CBG$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "等于 $y$ 的角：$\\angle GBD$、$\\angle DBE$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle A = \\alpha$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -614,22 +1246,59 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$40$",
             "knowledge": [
-              { "name": "互余的定义", "content": "如果两个角的和等于 $90^\\circ$（直角），就说这两个角互为余角。" }
-            ],
-            "idea": "直接用 $90^\\circ$ 减去 $\\angle A = 50^\\circ$。",
-            "steps": [
               {
-                "title": "按互余定义计算",
-                "work": [
-                  "$\\because \\angle A$ 与 $\\angle B$ 互余，$\\therefore \\angle A + \\angle B = 90^\\circ$",
-                  "$\\therefore \\angle B = 90^\\circ - 50^\\circ = 40^\\circ$"
-                ],
-                "why": "互余两角之和等于 $90^\\circ$。"
+                "name": "互余的定义",
+                "content": "如果两个角的和等于 $90^\\circ$（直角），就说这两个角互为余角。"
               }
             ],
-            "check": "$50^\\circ + 40^\\circ = 90^\\circ$ ✓。",
-            "pitfalls": ["把“互余”误看成“互补”误填 $130$。"],
-            "summary": "口诀：余 $90^\\circ$、补 $180^\\circ$，看清横线后有无单位再落笔。"
+            "idea": "先写出“互余”的式子，再代入求 $\\angle B$。",
+            "steps": [
+              {
+                "title": "按互余的定义计算",
+                "work": [
+                  "$\\because \\angle A$ 与 $\\angle B$ 互余（已知），$\\therefore \\angle A + \\angle B = 90^\\circ$（互余的定义）",
+                  "$\\because \\angle A = 50^\\circ$（已知）",
+                  "$\\therefore \\angle B = 90^\\circ - 50^\\circ = 40^\\circ$",
+                  "横线后面已经有“度”，所以填 $40$"
+                ],
+                "why": "看到“互余”，就写出两个角的和是多少度。"
+              }
+            ],
+            "pitfalls": [
+              "把“互余”看成“互补”，用 $180^\\circ - 50^\\circ$ 填成 $130$。"
+            ],
+            "summary": "互余的两个角加起来是 $90^\\circ$，互补的两个角加起来是 $180^\\circ$。",
+            "keys": [
+              {
+                "q": "∠A 与 ∠B 互余",
+                "m": "互余就是两个角加起来等于 $90^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle A$ 与 $\\angle B$ 互余"
+                  ]
+                ]
+              },
+              {
+                "q": "∠A = 50°",
+                "m": "代入算式，求另一个角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle A = 50^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠B 的度数",
+                "m": "用 $90^\\circ$ 减去 $\\angle A$。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore \\angle B = 90^\\circ - 50^\\circ = 40^\\circ$"
+            ]
           }
         },
         {
@@ -650,23 +1319,54 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "两直线平行，同位角相等",
             "knowledge": [
-              { "name": "平行线的性质与判定区分", "content": "已知平行推角关系用**性质**（“两直线平行，……”）；已知角关系推平行用**判定**（“……，两直线平行”）。" }
-            ],
-            "idea": "先看图认出 $\\angle 1$ 与 $\\angle 2$ 是同位角，再看清“如果 $AB \\parallel CD$，那么 $\\angle 1 = \\angle 2$”是从平行推角相等，确定用性质。",
-            "steps": [
               {
-                "title": "识别角位与逻辑方向",
-                "work": [
-                  "$\\angle 1$ 与 $\\angle 2$ 构成“F”形，为同位角",
-                  "条件是 $AB \\parallel CD$，结论是 $\\angle 1 = \\angle 2$",
-                  "$\\therefore$ 依据为：两直线平行，同位角相等"
-                ],
-                "why": "“由线推角”对应平行线的性质。"
+                "name": "平行线的性质与判定区分",
+                "content": "已知平行推角关系用**性质**（“两直线平行，……”）；已知角关系推平行用**判定**（“……，两直线平行”）。"
               }
             ],
-            "check": "复读“如果两直线平行，那么同位角相等”与题干“如果 $AB \\parallel CD$，那么 $\\angle 1 = \\angle 2$”完全一致 ✓。",
-            "pitfalls": ["颠倒因果误写成平行线判定“同位角相等，两直线平行”。"],
-            "summary": "顺口溜：“因平行得角，先写平行；因角得平行，后写平行。”"
+            "idea": "先看 $\\angle 1$ 和 $\\angle 2$ 是哪一种角，再看是由平行推出角相等，还是由角相等推出平行。",
+            "steps": [
+              {
+                "title": "看位置，再看谁推出谁",
+                "work": [
+                  "$\\angle 1$ 在 $AB$ 上方、截线右侧，$\\angle 2$ 在 $CD$ 上方、截线右侧，位置相同，是同位角",
+                  "条件是 $AB \\parallel CD$，结论是 $\\angle 1 = \\angle 2$，是由平行推出角相等",
+                  "$\\therefore$ 依据是：两直线平行，同位角相等"
+                ],
+                "why": "平行线的性质和判定说法很像，前后顺序相反，写之前要看清条件是哪一个。"
+              }
+            ],
+            "pitfalls": [
+              "写成“同位角相等，两直线平行”。这是由角推平行的判定，和本题的顺序正好相反。"
+            ],
+            "summary": "条件先写，结论后写：由平行得到角相等，先写“两直线平行”；由角相等得到平行，后写“两直线平行”。",
+            "keys": [
+              {
+                "q": "如果 AB ∥ CD",
+                "m": "“如果”后面是条件。条件是平行，用的就是平行线的性质。",
+                "at": [
+                  [
+                    1,
+                    "条件是 $AB \\parallel CD$"
+                  ]
+                ]
+              },
+              {
+                "q": "那么 ∠1 = ∠2",
+                "m": "“那么”后面是结论。看 $\\angle 1$ 和 $\\angle 2$ 的位置，就知道是哪一条性质。",
+                "at": [
+                  [
+                    1,
+                    "结论是 $\\angle 1 = \\angle 2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "其依据是",
+                "m": "把这条性质完整地写出来。"
+              }
+            ]
           }
         },
         {
@@ -687,22 +1387,67 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$5$",
             "knowledge": [
-              { "name": "三角形中线的面积性质", "content": "三角形的一条中线将原三角形分成两个**等底同高**、面积相等的三角形，各占原三角形面积的 $\\dfrac{1}{2}$。" }
-            ],
-            "idea": "$AD$ 为 $BC$ 边中线，故 $BD = \\dfrac{1}{2}BC$，且 $\\triangle ABD$ 与 $\\triangle ABC$ 同高，面积直接减半。",
-            "steps": [
               {
-                "title": "由中线平分面积直接求解",
-                "work": [
-                  "$\\because AD$ 是 $BC$ 边上的中线，$\\therefore BD = \\dfrac{1}{2}BC$",
-                  "$\\therefore S_{\\triangle ABD} = \\dfrac{1}{2}S_{\\triangle ABC} = \\dfrac{1}{2} \\times 10 = 5$"
-                ],
-                "why": "同高三角形的面积比等于底边之比。"
+                "name": "三角形中线的面积性质",
+                "content": "三角形的一条中线将原三角形分成两个**等底同高**、面积相等的三角形，各占原三角形面积的 $\\dfrac{1}{2}$。"
               }
             ],
-            "check": "$S_{\\triangle ABD} + S_{\\triangle ACD} = 5 + 5 = 10 = S_{\\triangle ABC}$ ✓。",
-            "pitfalls": ["忘记中线平分面积的性质而无从下手。"],
-            "summary": "见“中线求面积”，立刻联想“面积平分”，直接乘以 $\\dfrac{1}{2}$。"
+            "idea": "比较两个三角形的底和高：底是一半，高相同，面积就是一半。",
+            "steps": [
+              {
+                "title": "比较底和高",
+                "work": [
+                  "$\\because AD$ 是 $BC$ 边上的中线（已知），$\\therefore BD = \\dfrac{1}{2}BC$（中线的定义）",
+                  "从点 $A$ 到直线 $BC$ 的高，既是 $\\triangle ABD$ 的高，也是 $\\triangle ABC$ 的高，设它为 $h$"
+                ],
+                "why": "求面积要看底和高，中线正好告诉我们底的关系。"
+              },
+              {
+                "title": "求面积",
+                "work": [
+                  "$S_{\\triangle ABD} = \\dfrac{1}{2} \\cdot BD \\cdot h$，$S_{\\triangle ABC} = \\dfrac{1}{2} \\cdot BC \\cdot h$（三角形的面积公式）",
+                  "$\\because BD$ 是 $BC$ 的一半，$\\therefore S_{\\triangle ABD} = \\dfrac{1}{2}S_{\\triangle ABC}$",
+                  "$\\because S_{\\triangle ABC} = 10$（已知），$\\therefore S_{\\triangle ABD} = \\dfrac{1}{2} \\times 10 = 5$"
+                ],
+                "why": "高相同时，底是几分之几，面积就是几分之几。"
+              }
+            ],
+            "pitfalls": [
+              "以为 $\\triangle ABD$ 和 $\\triangle ACD$ 形状不同，面积就不相等。它们的底 $BD = CD$，高相同，面积一定相等。"
+            ],
+            "summary": "三角形的一条中线把它分成面积相等的两个三角形，各占原来面积的 $\\dfrac{1}{2}$。",
+            "keys": [
+              {
+                "q": "AD 是 BC 边上的中线",
+                "m": "$D$ 是 $BC$ 的中点，$BD$ 是 $BC$ 的一半。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AD$ 是 $BC$ 边上的中线"
+                  ]
+                ]
+              },
+              {
+                "q": "△ABC 的面积为 10",
+                "m": "求出 $\\triangle ABD$ 占 $\\triangle ABC$ 的几分之几后，用 $10$ 去乘。",
+                "at": [
+                  [
+                    2,
+                    "$\\because S_{\\triangle ABC} = 10$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "△ABD 的面积",
+                "m": "比较 $\\triangle ABD$ 和 $\\triangle ABC$ 的底和高。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore S_{\\triangle ABD} = \\dfrac{1}{2} \\times 10 = 5$"
+            ]
           }
         },
         {
@@ -723,23 +1468,59 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$OC \\perp OD$（或垂直）",
             "knowledge": [
-              { "name": "垂直的定义", "content": "两条直线（或射线）相交所成的夹角等于 $90^\\circ$ 时，称它们互相垂直，记作 $OC \\perp OD$。" }
-            ],
-            "idea": "先利用点 $O$ 在直线 $AB$ 上得出平角 $180^\\circ$，求出 $\\angle COD$ 的度数，再判定位置关系。",
-            "steps": [
               {
-                "title": "计算 ∠COD 并判定位置关系",
-                "work": [
-                  "$\\because$ 点 $O$ 在直线 $AB$ 上，$\\therefore \\angle 1 + \\angle COD + \\angle 2 = 180^\\circ$",
-                  "$\\therefore \\angle COD = 180^\\circ - 30^\\circ - 60^\\circ = 90^\\circ$",
-                  "$\\therefore OC \\perp OD$（即 $OC$ 与 $OD$ 互相垂直）"
-                ],
-                "why": "夹角为 $90^\\circ$ 即垂直。"
+                "name": "垂直的定义",
+                "content": "两条直线（或射线）相交所成的夹角等于 $90^\\circ$ 时，称它们互相垂直，记作 $OC \\perp OD$。"
               }
             ],
-            "check": "$30^\\circ + 90^\\circ + 60^\\circ = 180^\\circ$ ✓。",
-            "pitfalls": ["考场上偷懒只填一个“$\\perp$”符号——官方评分细则规定只写“$\\perp$”不得分！"],
-            "summary": "问“位置关系”务必写汉字“垂直”或完整符号式“$OC \\perp OD$”，切忌写残缺符号！"
+            "idea": "先求 $OC$ 和 $OD$ 的夹角 $\\angle COD$，再说它们的位置关系。",
+            "steps": [
+              {
+                "title": "求 ∠COD，再判断",
+                "work": [
+                  "$\\because$ 点 $O$ 在直线 $AB$ 上（已知），$\\therefore \\angle 1 + \\angle COD + \\angle 2 = 180^\\circ$（平角的定义）",
+                  "$\\because \\angle 1 = 30^\\circ$，$\\angle 2 = 60^\\circ$（已知）",
+                  "$\\therefore \\angle COD = 180^\\circ - 30^\\circ - 60^\\circ = 90^\\circ$",
+                  "$\\therefore OC \\perp OD$（垂直的定义）"
+                ],
+                "why": "两条射线的位置关系由它们的夹角决定，所以先求夹角。"
+              }
+            ],
+            "pitfalls": [
+              "只填 $90^\\circ$ 或只填一个符号“$\\perp$”。题目问位置关系，要写“垂直”，或写完整的 $OC \\perp OD$。"
+            ],
+            "summary": "问两条线的位置关系，先求它们的夹角；夹角是 $90^\\circ$，就是垂直。",
+            "keys": [
+              {
+                "q": "点 O 在直线 AB 上",
+                "m": "$\\angle AOB$ 是平角，等于 $180^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because$ 点 $O$ 在直线 $AB$ 上"
+                  ]
+                ]
+              },
+              {
+                "q": "∠1 = 30°，∠2 = 60°",
+                "m": "从 $180^\\circ$ 里减去这两个角，就剩 $\\angle COD$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 1 = 30^\\circ$，$\\angle 2 = 60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "OC 和 OD 的位置关系",
+                "m": "看 $\\angle COD$ 是不是 $90^\\circ$。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore OC \\perp OD$"
+            ]
           }
         },
         {
@@ -759,32 +1540,91 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$11$ 或 $13$",
             "knowledge": [
-              { "name": "三角形三边关系", "content": "三角形任意两边之和大于第三边（简验：两条较短边之和大于最长边即可）。" }
-            ],
-            "idea": "按“$3$ 为腰”与“$5$ 为腰”分两种情形讨论，逐一检验能否构成三角形后再求周长。",
-            "steps": [
               {
-                "title": "情形①：3 为腰，5 为底",
-                "work": [
-                  "三边为 $3, 3, 5$",
-                  "检验三边关系：$3 + 3 = 6 > 5$（能构成三角形）",
-                  "周长 $= 3 + 3 + 5 = 11$"
-                ],
-                "why": "两短边之和大于第三边，成立。"
-              },
-              {
-                "title": "情形②：5 为腰，3 为底",
-                "work": [
-                  "三边为 $5, 5, 3$",
-                  "检验三边关系：$3 + 5 = 8 > 5$（能构成三角形）",
-                  "周长 $= 5 + 5 + 3 = 13$"
-                ],
-                "why": "两短边之和大于最长边，成立。"
+                "name": "三角形三边关系",
+                "content": "三角形任意两边之和大于第三边（简验：两条较短边之和大于最长边即可）。"
               }
             ],
-            "check": "两种情况均严格满足三角形不等式，官方评分细则规定两解缺一不得分 ✓。",
-            "pitfalls": ["忘记分类讨论只写一个结果，整题 $4$ 分全丢。"],
-            "summary": "等腰三角形未指定腰底：必分类、必验边、双解并写！"
+            "idea": "题目没说哪一条是腰，所以分两种情况。每种情况先看三条边能不能围成三角形，再求周长。",
+            "steps": [
+              {
+                "title": "情况①：3 是腰，5 是底",
+                "work": [
+                  "三边为 $3$，$3$，$5$",
+                  "较短的两边之和 $3 + 3 = 6$，$6 > 5$，能围成三角形（三角形任意两边之和大于第三边）",
+                  "周长为 $3 + 3 + 5 = 11$"
+                ],
+                "why": "求周长之前必须先看能不能围成三角形，围不成的要舍去。"
+              },
+              {
+                "title": "情况②：5 是腰，3 是底",
+                "work": [
+                  "三边为 $5$，$5$，$3$",
+                  "较短的两边之和 $3 + 5 = 8$，$8 > 5$，能围成三角形（三角形任意两边之和大于第三边）",
+                  "周长为 $5 + 5 + 3 = 13$",
+                  "两种情况都成立，所以周长为 $11$ 或 $13$"
+                ],
+                "why": "换另一条边当腰，再按同样的办法做一遍。"
+              }
+            ],
+            "pitfalls": [
+              "只想到一种情况，只填 $11$ 或只填 $13$，答案就不完整。"
+            ],
+            "summary": "等腰三角形只告诉两边长、没说谁是腰时，分两种情况，先检验能不能围成三角形，再算周长。",
+            "keys": [
+              {
+                "q": "等腰三角形",
+                "m": "有两条边相等，相等的这两条边叫腰，另一条边叫底。",
+                "at": [
+                  [
+                    "idea",
+                    "哪一条是腰"
+                  ]
+                ]
+              },
+              {
+                "q": "两边长分别为 3 和 5",
+                "m": "没有说谁是腰，$3$ 和 $5$ 都可能是腰，要分两种情况。",
+                "at": [
+                  [
+                    1,
+                    "三边为 $3$，$3$，$5$"
+                  ],
+                  [
+                    2,
+                    "三边为 $5$，$5$，$3$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "它的周长",
+                "m": "把三条边加起来，两种情况各算一次。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "周长为 $11$ 或 $13$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 410 215\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,170 180,170 105,120.3\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"none\"/><polygon points=\"265,170 355,170 310,26.9\" fill=\"#e11d48\" fill-opacity=\"0.14\" stroke=\"none\"/><line x1=\"30\" y1=\"170\" x2=\"180\" y2=\"170\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"180\" y1=\"170\" x2=\"105\" y2=\"120.3\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"105\" y1=\"120.3\" x2=\"30\" y2=\"170\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"265\" y1=\"170\" x2=\"355\" y2=\"170\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"355\" y1=\"170\" x2=\"310\" y2=\"26.9\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"310\" y1=\"26.9\" x2=\"265\" y2=\"170\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"70.8\" y1=\"150.1\" x2=\"64.2\" y2=\"140.1\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"145.8\" y1=\"140.1\" x2=\"139.2\" y2=\"150.1\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"293.2\" y1=\"100.3\" x2=\"281.8\" y2=\"96.7\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"338.2\" y1=\"96.7\" x2=\"326.8\" y2=\"100.3\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"60\" y=\"131.1\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"150\" y=\"131.1\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"105\" y=\"184\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"272\" y=\"92.5\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"349\" y=\"92.5\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"310\" y=\"184\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"105\" y=\"204\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">① 3 是腰，5 是底</text><text x=\"310\" y=\"204\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">② 5 是腰，3 是底</text></svg>",
+                "caption": "两种情况的三角形，标短线的两条边是腰。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "情况①：3 是腰"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "情况②：5 是腰"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -805,33 +1645,123 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$150$",
             "knowledge": [
-              { "name": "平行公理推论", "content": "平行于同一条直线的两条直线互相平行。" },
-              { "name": "平行线拐角模型", "content": "遇到两平行线间的折线拐点，过拐点作已知平行线的平行线，将折角拆分后利用内错角与同旁内角逐步导角。" }
-            ],
-            "idea": "过 $\\angle 2$ 的顶点 $P$ 向左作平行于支撑平台的水平射线 $PQ$，先把 $\\angle 1 = 30^\\circ$ 通过内错角移到 $P$ 处，算出上段角为 $30^\\circ$，再由同旁内角互补求 $\\angle 3$。",
-            "steps": [
               {
-                "title": "过拐点 P 作水平平行辅助线 PQ",
-                "work": [
-                  "设支撑平台直线为 $l_1$，工作篮底部直线为 $l_2$，则 $l_1 \\parallel l_2$",
-                  "过 $\\angle 2$ 顶点 $P$ 向左作射线 $PQ \\parallel l_1$，则 $PQ \\parallel l_1 \\parallel l_2$"
-                ],
-                "why": "平行于同一直线的两条直线互相平行。"
+                "name": "平行于同一条直线的两条直线平行",
+                "content": "如果两条直线都和第三条直线平行，那么这两条直线也互相平行。"
               },
               {
-                "title": "分拆 ∠2 并由同旁内角求 ∠3",
-                "work": [
-                  "由 $PQ \\parallel l_1$ 得下部分角 $= \\angle 1 = 30^\\circ$（内错角相等）",
-                  "故上部分角 $= \\angle 2 - 30^\\circ = 60^\\circ - 30^\\circ = 30^\\circ$",
-                  "由 $PQ \\parallel l_2$ 得 $\\angle 3 + 30^\\circ = 180^\\circ$（同旁内角互补）",
-                  "$\\therefore \\angle 3 = 180^\\circ - 30^\\circ = 150^\\circ$"
-                ],
-                "why": "内错角与同旁内角接力导角。"
+                "name": "平行线中间有拐点时的做法",
+                "content": "两条平行线之间有一条折线时，过折线的拐点作一条平行线，把拐点处的角分成两部分，再分别用平行线的性质。"
               }
             ],
-            "check": "另法验证：延长上臂向下交支撑平台 $l_1$ 于点 $M$，在三角形中该交点处内角 $= \\angle 2 - \\angle 1 = 30^\\circ$（或看外角），其与 $\\angle 3$ 恰构成同旁内角，故 $\\angle 3 = 180^\\circ - 30^\\circ = 150^\\circ$ ✓！",
-            "pitfalls": ["看错 $\\angle 3$ 位置误答锐角 $30$；或忽略横线后自带“度”字。"],
-            "summary": "平行线间有拐点：过拐点画平行线一刀切开，上找同旁内、下找内错角，一步加减秒出 $150^\\circ$！"
+            "idea": "过 $\\angle 2$ 的顶点作一条平行线，把 $\\angle 2$ 分成上下两部分。先求下面的部分，再求上面的部分，最后求 $\\angle 3$。",
+            "steps": [
+              {
+                "title": "过拐点作平行线",
+                "work": [
+                  "给三个顶点起名字：$\\angle 1$ 的顶点叫 $N$，$\\angle 2$ 的顶点叫 $P$，$\\angle 3$ 的顶点叫 $M$（见图解）",
+                  "过点 $P$ 向左作射线 $PQ$，使 $PQ \\parallel$ 支撑平台（图解中红色虚线）",
+                  "$\\because$ 工作篮底部与支撑平台平行（已知）",
+                  "$\\therefore PQ \\parallel$ 工作篮底部（平行于同一条直线的两条直线平行）"
+                ],
+                "why": "$\\angle 1$、$\\angle 2$、$\\angle 3$ 不在同一条截线上，不能直接用平行线的性质。拐点处加一条平行线，就能把它们连起来。"
+              },
+              {
+                "title": "求 ∠2 的上下两部分",
+                "work": [
+                  "$\\because PQ \\parallel$ 支撑平台，$\\therefore \\angle QPN = \\angle 1$（两直线平行，内错角相等）",
+                  "$\\because \\angle 1 = 30^\\circ$（已知），$\\therefore \\angle QPN = 30^\\circ$",
+                  "$\\because \\angle 2 = 60^\\circ$（已知），$\\angle 2 = \\angle MPQ + \\angle QPN$",
+                  "$\\therefore \\angle MPQ = 60^\\circ - 30^\\circ = 30^\\circ$"
+                ],
+                "why": "$\\angle QPN$ 是下面的部分，和已知的 $\\angle 1$ 是内错角，所以先求它。"
+              },
+              {
+                "title": "求 ∠3",
+                "work": [
+                  "$\\because PQ \\parallel$ 工作篮底部，$\\angle 3$ 和 $\\angle MPQ$ 是同旁内角",
+                  "$\\therefore \\angle 3 + \\angle MPQ = 180^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\therefore \\angle 3 = 180^\\circ - 30^\\circ = 150^\\circ$",
+                  "横线后面已经有“度”，所以填 $150$"
+                ],
+                "why": "$\\angle 3$ 和 $\\angle MPQ$ 都在两条平行线之间，又都在 $MP$ 的左下方，是同旁内角。"
+              }
+            ],
+            "check": "换一种作法：延长 $MP$，交支撑平台于点 $K$。在 $\\triangle NPK$ 中，$\\angle NPK = 180^\\circ - 60^\\circ = 120^\\circ$，所以 $\\angle PKN = 180^\\circ - 120^\\circ - 30^\\circ = 30^\\circ$。$\\angle 3$ 和 $\\angle PKN$ 是同旁内角，$\\angle 3 = 180^\\circ - 30^\\circ = 150^\\circ$，结果一样。",
+            "pitfalls": [
+              "求出 $\\angle MPQ = 30^\\circ$ 就填 $30$，把同旁内角当成相等的角。看图，$\\angle 3$ 是钝角，要用 $180^\\circ$ 去减。"
+            ],
+            "summary": "两条平行线之间有折线，就过折线的拐点作平行线，把拐点处的角分成两部分，再用内错角或同旁内角求。",
+            "keys": [
+              {
+                "q": "工作篮的底部与支撑平台平行",
+                "m": "有两条平行线，过中间的拐点再作一条平行线，就能用平行线的性质。",
+                "at": [
+                  [
+                    1,
+                    "工作篮底部与支撑平台平行"
+                  ]
+                ]
+              },
+              {
+                "q": "∠1 = 30°",
+                "m": "用内错角把 $30^\\circ$ 搬到拐点处。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle 1 = 30^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠2 = 60°",
+                "m": "$\\angle 2$ 被作出的平行线分成两部分，减去一部分就得另一部分。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle 2 = 60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠3 的度数",
+                "m": "$\\angle 3$ 与拐点处上面那部分角互补。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore \\angle 3 = 180^\\circ - 30^\\circ = 150^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 255\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"215\" x2=\"350\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"40\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"130\" y1=\"215\" x2=\"268.6\" y2=\"135\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"268.6\" y1=\"135\" x2=\"130\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"268.6\" y1=\"135\" x2=\"55\" y2=\"135\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M160 215A30 30 0 0 0 156 200\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"172.5\" y=\"203.6\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><path d=\"M234.6 135A34 34 0 0 0 239.1 152\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"215.4\" y=\"149.2\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">30°</text><path d=\"M239.1 118A34 34 0 0 0 234.6 135\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"215.4\" y=\"120.8\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">30°</text><path d=\"M110 55A20 20 0 0 0 147.3 65\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"121.2\" y=\"87.8\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"126\" y=\"230\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text><text x=\"281.6\" y=\"135\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"130\" y=\"41\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"42\" y=\"135\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">Q</text><text x=\"268\" y=\"55\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">工作篮底部</text><text x=\"300\" y=\"232\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">支撑平台</text></svg>",
+                "caption": "把工作篮底部、支撑平台和两节支臂画成线，过点 $P$ 作 $PQ$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新作的平行线 $PQ$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle 1$ 和 $\\angle QPN$：内错角，都是 $30^\\circ$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle MPQ = 60^\\circ - 30^\\circ = 30^\\circ$"
+                  },
+                  {
+                    "color": "#d97706",
+                    "style": "mark",
+                    "label": "$\\angle 3$：和 $\\angle MPQ$ 互补"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -880,25 +1810,29 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\angle 2 = 130^\\circ$，$\\angle 3 = 50^\\circ$，$\\angle 4 = 130^\\circ$",
             "knowledge": [
-              { "name": "邻补角与对顶角性质", "content": "两直线相交形成的相邻两角之和为 $180^\\circ$（平角的定义），相对的两角为对顶角且相等。" }
+              {
+                "name": "邻补角与对顶角",
+                "content": "两条直线相交，相邻的两个角合成一个平角，和是 $180^\\circ$；相对的两个角是对顶角，对顶角相等。"
+              }
             ],
-            "idea": "先用 $\\angle 1 + \\angle 2 = 180^\\circ$ 算出 $\\angle 2$，再用对顶角相等分别求出 $\\angle 4$ 和 $\\angle 3$，每步规范标注几何依据。",
+            "idea": "$\\angle 2$ 和 $\\angle 1$ 相邻，先用平角求 $\\angle 2$；$\\angle 4$ 和 $\\angle 2$ 相对，$\\angle 3$ 和 $\\angle 1$ 相对，再用对顶角相等。",
             "steps": [
               {
                 "title": "求 ∠2 的度数（2 分）",
                 "work": [
                   "$\\because \\angle 1 = 50^\\circ$（已知），$\\angle 1 + \\angle 2 = 180^\\circ$（平角的定义）",
-                  "$\\therefore \\angle 2 = 180^\\circ - \\angle 1$（等式的基本性质）$= 180^\\circ - 50^\\circ = 130^\\circ$（等量代换）"
+                  "$\\therefore \\angle 2 = 180^\\circ - \\angle 1$（等式的基本性质）",
+                  "$= 180^\\circ - 50^\\circ = 130^\\circ$（等量代换）"
                 ],
-                "why": "直线 $a$ 上 $\\angle 1$ 与 $\\angle 2$ 组成一个平角。"
+                "why": "看图，$\\angle 1$ 和 $\\angle 2$ 相邻，有一条公共边在直线 $a$ 上，另外两条边合成直线 $b$，所以是一个平角。"
               },
               {
                 "title": "求 ∠4 的度数（2 分）",
                 "work": [
-                  "$\\because \\angle 4 = \\angle 2$（对顶角相等）",
+                  "$\\because \\angle 4 = \\angle 2$（对顶角相等），$\\angle 2 = 130^\\circ$（已求）",
                   "$\\therefore \\angle 4 = 130^\\circ$（等量代换）"
                 ],
-                "why": "$\\angle 4$ 与 $\\angle 2$ 互为对顶角。"
+                "why": "$\\angle 4$ 和 $\\angle 2$ 在交点的上下两边相对。"
               },
               {
                 "title": "求 ∠3 的度数（2 分）",
@@ -906,12 +1840,58 @@ window.JINAN_PAPERS.push({
                   "$\\because \\angle 1 = 50^\\circ$（已知），$\\angle 3 = \\angle 1$（对顶角相等）",
                   "$\\therefore \\angle 3 = 50^\\circ$（等量代换）"
                 ],
-                "why": "$\\angle 3$ 与 $\\angle 1$ 互为对顶角。"
+                "why": "$\\angle 3$ 和 $\\angle 1$ 在交点的左右两边相对。"
               }
             ],
-            "check": "四角之和检验：$50^\\circ + 130^\\circ + 50^\\circ + 130^\\circ = 360^\\circ$（周角）✓。",
-            "pitfalls": ["省略“平角的定义”“对顶角相等”“等量代换”等理由，导致白白被扣 $2$ 分。"],
-            "summary": "相交线求角送分题：过程清晰 + 理由完整 = 稳拿 $6$ 分满分。"
+            "check": "四个角绕交点一周，加起来应该是 $360^\\circ$：$50^\\circ + 130^\\circ + 50^\\circ + 130^\\circ = 360^\\circ$，对得上。",
+            "pitfalls": [
+              "只写算式，不写“平角的定义”“对顶角相等”这些理由，解答就不完整。"
+            ],
+            "summary": "两条直线相交，知道一个角就能求出另外三个：相邻的角用 $180^\\circ$ 去减，相对的角相等。",
+            "keys": [
+              {
+                "q": "两条直线 a、b 相交",
+                "m": "相邻的两个角合成一个平角，相对的两个角是对顶角。",
+                "at": [
+                  [
+                    1,
+                    "平角的定义"
+                  ],
+                  [
+                    2,
+                    "对顶角相等"
+                  ],
+                  [
+                    3,
+                    "对顶角相等"
+                  ]
+                ]
+              },
+              {
+                "q": "∠1 = 50°",
+                "m": "从这个已知角出发求其余三个角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 1 = 50^\\circ$"
+                  ],
+                  [
+                    3,
+                    "$\\because \\angle 1 = 50^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 ∠2、∠3、∠4 的度数",
+                "m": "先看每个角和 $\\angle 1$ 是相邻还是相对。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore \\angle 3 = 50^\\circ$"
+            ]
           }
         },
         {
@@ -931,40 +1911,107 @@ window.JINAN_PAPERS.push({
             "vocab": ["作截线", "同位角数字标注", "内错角三字母表示"]
           },
           "solution": {
-            "answer": "（1）见参考作图，直线 $EF$ 即为所求；（2）见参考作图，$\\angle 1$ 和 $\\angle 2$ 即为所求（答案不唯一）；（3）$\\angle AEF$ 和 $\\angle DFE$（或 $\\angle BEF$ 和 $\\angle CFE$）",
+            "answer": "（1）如图解，直线 $EF$ 即为所求；（2）$\\angle 1$ 和 $\\angle 2$ 是一组同位角（标在图解中，答案不唯一）；（3）$\\angle AEF$ 和 $\\angle DFE$（或 $\\angle BEF$ 和 $\\angle CFE$）",
             "knowledge": [
-              { "name": "同位角与内错角", "content": "两直线被第三条直线所截共形成 $4$ 组同位角（“F”形）与 $2$ 组内错角（“Z”形）；表示顶角处有多条射线的角必须用三个大写字母（顶点字母放中间）或数字/希腊字母。" }
-            ],
-            "idea": "用直尺斜画一条穿过 $AB$ 与 $CD$ 的直线，按要求分别标交点 $E,F$、用数字标一组同位角、用三字母写一组内错角，最后逐问写出结论句。",
-            "steps": [
               {
-                "title": "第（1）问：作截线 EF 并标交点（2 分）",
-                "work": [
-                  "过 $AB$、$CD$ 斜画直线 $EF$（两端出头），标出与 $AB$ 交点 $E$、与 $CD$ 交点 $F$",
-                  "写结论：如图所示，直线 $EF$ 即为所求"
-                ],
-                "why": "直线向两端无限延伸，且 E 必须在 AB 上、F 必须在 CD 上。"
+                "name": "同位角与内错角",
+                "content": "两条直线被第三条直线所截：两个角在被截直线的同一方、又在截线的同一侧，是同位角；两个角在两条被截直线之间、又在截线的两侧，是内错角。"
               },
               {
-                "title": "第（2）问：图中数字标注一组同位角（2 分）",
-                "work": [
-                  "在图中两交点右上方（$AB$ 上方 $EF$ 右侧与 $CD$ 上方 $EF$ 右侧）分别画弧标出数字 $1$、$2$",
-                  "写结论：如图所示，$\\angle 1$ 和 $\\angle 2$ 即为所求"
-                ],
-                "why": "两角均在被截线上方、截线右侧，是一组同位角。"
-              },
-              {
-                "title": "第（3）问：用三字母写出一组内错角（2 分）",
-                "work": [
-                  "在 $AB$ 与 $CD$ 内部、截线 $EF$ 两侧取一对角：$\\angle AEF$ 和 $\\angle DFE$（或 $\\angle BEF$ 和 $\\angle CFE$）",
-                  "写结论：如图所示，$\\angle AEF$ 和 $\\angle DFE$ 即为所求"
-                ],
-                "why": "顶点 $E$、$F$ 处各有 $4$ 个角，不可简写为 $\\angle E$、$\\angle F$，必须用三个字母表示。"
+                "name": "角的表示方法",
+                "content": "一个顶点处有好几个角时，不能只用一个顶点字母，要用三个大写字母（顶点字母写在中间），或者用数字。"
               }
             ],
-            "check": "核对三问要求：交点 $E$ 在 $AB$ 上、$F$ 在 $CD$ 上 ✓；同位角用数字标注在图上 ✓；内错角用三字母表示且顶点 $E,F$ 居中 ✓。",
-            "pitfalls": ["把 $E$ 和 $F$ 标反（标错交点不得分）；或把内错角误写成 $\\angle AEF$ 与 $\\angle CFE$（那是同旁内角！）。"],
-            "summary": "作图题牢记“按字作图 + 图中标全 + 结尾写结论句”，一分不丢！"
+            "idea": "画一条斜着穿过 $AB$ 和 $CD$ 的直线，标好交点。同位角找位置相同的两个角，内错角找夹在两条线中间、左右错开的两个角。",
+            "steps": [
+              {
+                "title": "第（1）问：画直线 EF，标出交点（2 分）",
+                "work": [
+                  "用直尺画一条直线，斜着穿过 $AB$ 和 $CD$，两头都画出去一些（图解中红线）",
+                  "与 $AB$ 的交点标 $E$，与 $CD$ 的交点标 $F$",
+                  "写结论：如图，直线 $EF$ 即为所求"
+                ],
+                "why": "题目要的是直线，直线没有端点，所以两头都要画过交点。"
+              },
+              {
+                "title": "第（2）问：标出一组同位角（2 分）",
+                "work": [
+                  "在 $E$ 点的右上方、$F$ 点的右上方各画小弧线，标上数字 $1$、$2$（图解中蓝色弧线）",
+                  "写结论：如图，$\\angle 1$ 和 $\\angle 2$ 是一组同位角"
+                ],
+                "why": "$\\angle 1$ 在 $AB$ 上方、$EF$ 右侧，$\\angle 2$ 在 $CD$ 上方、$EF$ 右侧，位置相同，所以是同位角。"
+              },
+              {
+                "title": "第（3）问：写出一组内错角（2 分）",
+                "work": [
+                  "$\\angle AEF$ 在 $AB$ 下方、$EF$ 左侧，$\\angle DFE$ 在 $CD$ 上方、$EF$ 右侧",
+                  "两个角都在 $AB$ 和 $CD$ 之间，又分在 $EF$ 的两侧，是内错角",
+                  "写结论：$\\angle AEF$ 和 $\\angle DFE$ 是一组内错角（写 $\\angle BEF$ 和 $\\angle CFE$ 也对）"
+                ],
+                "why": "点 $E$、点 $F$ 处各有 $4$ 个角，写 $\\angle E$、$\\angle F$ 分不清是哪一个，所以用三个字母。"
+              }
+            ],
+            "pitfalls": [
+              "把内错角写成 $\\angle AEF$ 与 $\\angle CFE$。这两个角都在 $EF$ 的左侧，是同旁内角。",
+              "把 $E$ 标在 $CD$ 上、$F$ 标在 $AB$ 上，和题目要求相反。"
+            ],
+            "summary": "找同位角，看“位置相同”；找内错角，看“在两条线中间、左右错开”。作图题最后要写一句结论。",
+            "keys": [
+              {
+                "q": "交直线 AB 于点 E，交直线 CD 于点 F",
+                "m": "$E$ 要标在 $AB$ 上，$F$ 要标在 $CD$ 上，不能标反。",
+                "at": [
+                  [
+                    1,
+                    "与 $AB$ 的交点标 $E$，与 $CD$ 的交点标 $F$"
+                  ]
+                ]
+              },
+              {
+                "q": "同位角（请用数字表示，并标注在图中）",
+                "m": "数字和小弧线都要画在图上，只在旁边写文字不够。",
+                "at": [
+                  [
+                    2,
+                    "画小弧线，标上数字"
+                  ]
+                ]
+              },
+              {
+                "q": "内错角（请用字母表示）",
+                "m": "每个角写三个大写字母，顶点字母写在中间。",
+                "at": [
+                  [
+                    3,
+                    "$\\angle AEF$ 和 $\\angle DFE$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 3,
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 380 225\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"50\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"129\" y1=\"208.7\" x2=\"240.1\" y2=\"16.3\" stroke=\"#e11d48\" stroke-width=\"1.8\" /><path d=\"M231.1 70A22 22 0 0 0 220.1 50.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"240.3\" y=\"52\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><path d=\"M182 155A22 22 0 0 0 171 135.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"191.2\" y=\"137\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><path d=\"M191.1 70A18 18 0 0 0 200.1 85.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"36\" y=\"70\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"344\" y=\"70\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"36\" y=\"155\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"344\" y=\"155\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"197.1\" y=\"57\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"170\" y=\"170\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text></svg>",
+                "caption": "$\\angle DFE$ 就是图中标 $2$ 的角。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "第（1）问画的直线 $EF$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle 1$ 和 $\\angle 2$：一组同位角"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle AEF$：和 $\\angle DFE$ 是一组内错角"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -984,20 +2031,27 @@ window.JINAN_PAPERS.push({
             "vocab": ["三角形的角平分线是线段", "角平分线定义", "三角形内角和"]
           },
           "solution": {
-            "answer": "（1）见参考作图，线段 $AD$ 即为所求；（2）$105^\\circ$",
+            "answer": "（1）如图解，线段 $AD$ 即为所求；（2）$\\angle ADB = 105^\\circ$",
             "knowledge": [
-              { "name": "三角形的角平分线", "content": "三角形一个内角的平分线与这个角的对边相交，顶点和交点之间的**线段**叫做三角形的角平分线。" },
-              { "name": "三角形内角和定理", "content": "三角形三个内角的和等于 $180^\\circ$。" }
+              {
+                "name": "三角形的角平分线",
+                "content": "三角形一个内角的平分线与这个角的对边相交，顶点和交点之间的**线段**叫做三角形的角平分线。"
+              },
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和等于 $180^\\circ$。"
+              }
             ],
-            "idea": "（1）量角器或尺规平分 $\\angle BAC$ 交 $BC$ 于 $D$，只保留线段 $AD$；（2）先算出 $\\angle DAB = 30^\\circ$，再在 $\\triangle ABD$ 中用内角和定理求 $\\angle ADB$。",
+            "idea": "（1）把 $\\angle BAC$ 平分，画到 $BC$ 为止。（2）先求 $\\angle DAB$，再在 $\\triangle ABD$ 中用内角和求 $\\angle ADB$。",
             "steps": [
               {
-                "title": "第（1）问：画线段 AD（2 分）",
+                "title": "第（1）问：画角平分线 AD（2 分）",
                 "work": [
-                  "作 $\\angle BAC$ 的平分线交边 $BC$ 于点 $D$（画成线段 $AD$，标出字母 $D$）",
-                  "如图所示，线段 $AD$ 即为所求"
+                  "把量角器的中心放在点 $A$，$0^\\circ$ 线对准 $AB$，在 $30^\\circ$ 处点一个点（$60^\\circ$ 的一半是 $30^\\circ$）",
+                  "从 $A$ 经过这个点画线，交边 $BC$ 于点 $D$，标上字母 $D$（图解中红线）",
+                  "写结论：如图，线段 $AD$ 即为所求"
                 ],
-                "why": "三角形的角平分线是线段而非射线。"
+                "why": "三角形的角平分线是线段，所以画到 $BC$ 就停，不要画出三角形。"
               },
               {
                 "title": "第（2）问：先求 ∠DAB（2 分）",
@@ -1007,21 +2061,98 @@ window.JINAN_PAPERS.push({
                   "$\\because \\angle BAC = 60^\\circ$（已知）",
                   "$\\therefore \\angle DAB = \\dfrac{1}{2}\\times 60^\\circ = 30^\\circ$（等量代换）"
                 ],
-                "why": "角平分线把 $60^\\circ$ 角平分为两个 $30^\\circ$ 角。"
+                "why": "要求的 $\\angle ADB$ 在 $\\triangle ABD$ 里，已经知道 $\\angle B$，还差 $\\angle DAB$。"
               },
               {
                 "title": "在 △ABD 中求 ∠ADB（2 分）",
                 "work": [
                   "$\\because \\angle B = 45^\\circ$（已知），$\\angle DAB + \\angle B + \\angle ADB = 180^\\circ$（三角形三个内角的和等于 $180^\\circ$）",
                   "$\\therefore \\angle ADB = 180^\\circ - \\angle DAB - \\angle B$（等式的基本性质）",
-                  "$= 180^\\circ - 30^\\circ - 45^\\circ$（等量代换）$= 105^\\circ$"
+                  "$= 180^\\circ - 30^\\circ - 45^\\circ = 105^\\circ$（等量代换）"
                 ],
-                "why": "严格按公式代换并写明每步理由。"
+                "why": "三角形里知道两个角，用内角和求第三个角。"
               }
             ],
-            "check": "另法验证：$\\angle C = 180^\\circ - 60^\\circ - 45^\\circ = 75^\\circ$，在 $\\triangle ACD$ 中 $\\angle ADC = 180^\\circ - 30^\\circ - 75^\\circ = 75^\\circ$，平角邻补得 $\\angle ADB = 180^\\circ - 75^\\circ = 105^\\circ$ ✓。",
-            "pitfalls": ["将线段 $AD$ 画成出头的射线或漏标点 $D$；第（2）问只列算式不写几何推理过程与理由。"],
-            "summary": "三角形三线（高、中线、角平分线）全是**线段**，画到对边就停并立刻标交点字母！"
+            "check": "从另一个三角形算：$\\angle C = 180^\\circ - 60^\\circ - 45^\\circ = 75^\\circ$。在 $\\triangle ACD$ 中，$\\angle ADC = 180^\\circ - 30^\\circ - 75^\\circ = 75^\\circ$。$\\angle ADB$ 和 $\\angle ADC$ 合成平角，$\\angle ADB = 180^\\circ - 75^\\circ = 105^\\circ$，结果一样。",
+            "pitfalls": [
+              "把 $AD$ 画出三角形外面，或忘记标字母 $D$。",
+              "在 $\\triangle ABC$ 里找 $\\angle ADB$，用 $180^\\circ - 60^\\circ - 45^\\circ = 75^\\circ$ 作答，算出来的其实是 $\\angle C$。"
+            ],
+            "summary": "求三角形里的角：先看要求的角在哪个三角形里，再凑齐这个三角形的另外两个角。",
+            "keys": [
+              {
+                "q": "∠BAC = 60°",
+                "m": "角平分线把它分成两个 $30^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle BAC = 60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B = 45°",
+                "m": "$\\angle B$ 是 $\\triangle ABD$ 的一个角，求第三个角时要用。",
+                "at": [
+                  [
+                    3,
+                    "$\\because \\angle B = 45^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "△ABC 的角平分线 AD",
+                "m": "三角形的角平分线是一条线段，从 $A$ 画到边 $BC$ 为止。",
+                "at": [
+                  [
+                    1,
+                    "交边 $BC$ 于点 $D$"
+                  ],
+                  [
+                    2,
+                    "$\\because AD$ 平分 $\\angle BAC$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 ∠ADB 的度数",
+                "m": "$\\angle ADB$ 在 $\\triangle ABD$ 里，先求出另外两个角。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$= 180^\\circ - 30^\\circ - 45^\\circ = 105^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 370 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"205\" x2=\"320\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"320\" y1=\"205\" x2=\"148.8\" y2=\"33.8\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"148.8\" y1=\"33.8\" x2=\"50\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"50\" y1=\"205\" x2=\"221.2\" y2=\"106.2\" stroke=\"#e11d48\" stroke-width=\"1.8\" /><path d=\"M84 205A34 34 0 0 0 79.4 188\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"102.2\" y=\"191\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">30°</text><path d=\"M84.6 185A40 40 0 0 0 70 170.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"92.4\" y=\"162.6\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">30°</text><path d=\"M301.6 186.6A26 26 0 0 0 294 205\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"278.6\" y=\"187.4\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">45°</text><path d=\"M207.3 114.2A16 16 0 0 0 232.5 117.5\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"38\" y=\"213\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"333\" y=\"211\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"148.8\" y=\"20.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"234.2\" y=\"98.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+                "caption": "",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "第（1）问画的角平分线 $AD$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle BAC$ 被分成两个 $30^\\circ$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle B = 45^\\circ$"
+                  },
+                  {
+                    "color": "#d97706",
+                    "style": "mark",
+                    "label": "要求的 $\\angle ADB$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1041,34 +2172,95 @@ window.JINAN_PAPERS.push({
             "vocab": ["引入过渡角", "平角定义", "同位角相等两直线平行"]
           },
           "solution": {
-            "answer": "证明见步骤：标注 $\\angle 2$ 的邻补角 $\\angle 3$，证得 $\\angle 3 = 105^\\circ = \\angle 1$，从而 $a \\parallel b$",
+            "answer": "设 $\\angle 2$ 上方的邻补角为 $\\angle 3$，证得 $\\angle 1 = \\angle 3 = 105^\\circ$，$\\therefore a \\parallel b$（同位角相等，两直线平行）",
             "knowledge": [
-              { "name": "平行线的判定方法", "content": "同位角相等，两直线平行；内错角相等，两直线平行；同旁内角互补，两直线平行。" }
+              {
+                "name": "平行线的判定方法",
+                "content": "同位角相等，两直线平行；内错角相等，两直线平行；同旁内角互补，两直线平行。"
+              }
             ],
-            "idea": "$\\angle 1$ 在直线 $a$ 上方、截线左侧，$\\angle 2$ 在直线 $b$ 下方、截线左侧，两者并非直接的三线八角标准对。在直线 $b$ 上方、截线左侧标出 $\\angle 2$ 的邻补角 $\\angle 3$，将其与 $\\angle 1$ 配成同位角即可一举证平行。",
+            "idea": "$\\angle 1$ 和 $\\angle 2$ 不是同位角、内错角或同旁内角，不能直接判定平行。先把 $\\angle 2$ 换成它的邻补角 $\\angle 3$，$\\angle 3$ 和 $\\angle 1$ 就是同位角。",
             "steps": [
               {
-                "title": "标注过渡角 ∠3 并求其度数（4 分）",
+                "title": "标出 ∠3，求它的度数（4 分）",
                 "work": [
-                  "在图中标出直线 $b$ 上方、截线左侧的角为 $\\angle 3$（见参考作图）",
+                  "在图上把直线 $b$ 上方、截线左侧的角标为 $\\angle 3$（图解中蓝色的 $3$；截线就是斜着穿过 $a$、$b$ 的那条直线）",
                   "$\\because \\angle 2 = 75^\\circ$（已知），$\\angle 3 + \\angle 2 = 180^\\circ$（平角的定义）",
-                  "$\\therefore \\angle 3 = 180^\\circ - \\angle 2$（等式的基本性质）$= 180^\\circ - 75^\\circ = 105^\\circ$（等量代换）"
+                  "$\\therefore \\angle 3 = 180^\\circ - \\angle 2$（等式的基本性质）",
+                  "$= 180^\\circ - 75^\\circ = 105^\\circ$（等量代换）"
                 ],
-                "why": "$\\angle 2$ 与 $\\angle 3$ 组成截线上的一个平角。"
+                "why": "$\\angle 1$ 在 $a$ 的上方，$\\angle 2$ 在 $b$ 的下方。把 $\\angle 2$ 换到 $b$ 的上方，就能和 $\\angle 1$ 比较。"
               },
               {
-                "title": "由同位角相等证得 a ∥ b（4 分）",
+                "title": "用同位角相等证 a ∥ b（4 分）",
                 "work": [
-                  "$\\because \\angle 1 = 105^\\circ$（已知）",
+                  "$\\because \\angle 1 = 105^\\circ$（已知），$\\angle 3 = 105^\\circ$（已求）",
                   "$\\therefore \\angle 1 = \\angle 3$（等量代换）",
                   "$\\therefore a \\parallel b$（同位角相等，两直线平行）"
                 ],
-                "why": "$\\angle 1$ 与 $\\angle 3$ 均位于直线 $a,b$ 上方且在截线左侧，为同位角。"
+                "why": "$\\angle 1$ 在 $a$ 上方、截线左侧，$\\angle 3$ 在 $b$ 上方、截线左侧，位置相同，是同位角。"
               }
             ],
-            "check": "检验：$105^\\circ + 75^\\circ = 180^\\circ$，逻辑链“已知 $\\to$ 平角 $\\to$ 等量代换 $\\to$ 同位角判平行”严丝合缝 ✓。",
-            "pitfalls": ["未在图上标出自己设的 $\\angle 3$；或把“同位角相等，两直线平行”写反成平行线性质。"],
-            "summary": "凡证明引入新数字角，先在图上标清楚，再步步带理由推进！"
+            "pitfalls": [
+              "用了 $\\angle 3$ 却没有在图上标出来，别人不知道是哪个角。",
+              "把理由写成“两直线平行，同位角相等”。平行是要证的结论，不能当条件用。"
+            ],
+            "summary": "要证平行，已知的两个角却不是同位角、内错角、同旁内角时，用邻补角或对顶角把其中一个换个位置。",
+            "keys": [
+              {
+                "q": "∠1 = 105°",
+                "m": "只要在直线 $b$ 那里找到一个也是 $105^\\circ$ 的同位角，就能证平行。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle 1 = 105^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠2 = 75°",
+                "m": "$75^\\circ$ 和 $105^\\circ$ 合起来正好是 $180^\\circ$，提醒我们去找 $\\angle 2$ 的邻补角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 2 = 75^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：a ∥ b",
+                "m": "找一对相等的同位角。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore a \\parallel b$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 370 235\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"50\" y1=\"155\" x2=\"310\" y2=\"155\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"164.5\" y1=\"213\" x2=\"217\" y2=\"16.9\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><path d=\"M208 50.7A20 20 0 0 0 182.8 70\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"181.8\" y=\"43.2\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><path d=\"M185.2 135.7A20 20 0 0 0 160 155\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"159.1\" y=\"128.2\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><path d=\"M154 155A26 26 0 0 0 173.3 180.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"147.3\" y=\"179.7\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"325\" y=\"70\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">a</text><text x=\"325\" y=\"155\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">b</text></svg>",
+                "caption": "",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "$\\angle 1 = 105^\\circ$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle 2 = 75^\\circ$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "新标的 $\\angle 3$，和 $\\angle 2$ 合成平角，和 $\\angle 1$ 是同位角"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1089,39 +2281,92 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "依次为：$\\angle 2$；$\\angle 2$；$\\angle 3$；$\\angle 3$；等量代换（或同角的补角相等）；$a$；$b$；同位角相等，两直线平行",
             "knowledge": [
-              { "name": "定理证明逻辑规范", "content": "证明一个新定理时，只能调用已知条件、定义、基本事实和已证定理，绝不可反过来引用正在证明的结论本身。" }
-            ],
-            "idea": "顺着题目给出的 6 行证明骨架，盯紧每一行括号里的提示（互补定义 $\\to$ 移项 $\\to$ 平角定义 $\\to$ 移项 $\\to$ 等量代换 $\\to$ 同位角判平行）逐空锁定。",
-            "steps": [
               {
-                "title": "前两空：由互补定义列式并移项（2 分）",
-                "work": [
-                  "$\\because \\angle 1$ 与 $\\angle 2$ 互补，$\\therefore \\angle 1 + \\underline{\\angle 2} = 180^\\circ$",
-                  "$\\therefore \\angle 1 = 180^\\circ - \\underline{\\angle 2}$"
-                ],
-                "why": "互补即两角和为 $180^\\circ$，移项得 $\\angle 1$ 的表达式。"
+                "name": "证明定理的要求",
+                "content": "证明一个定理时，只能用已知条件、定义、基本事实和已经证明过的定理，不能用正在证明的这个定理本身。"
               },
               {
-                "title": "第 3—5 空：由平角定义得 ∠3 并等量代换（3 分）",
-                "work": [
-                  "观察 21 题图，$\\angle 3$ 与 $\\angle 2$ 在直线 $c$ 上构成平角，故 $\\underline{\\angle 3} + \\angle 2 = 180^\\circ$",
-                  "移项得 $\\underline{\\angle 3} = 180^\\circ - \\angle 2$",
-                  "$\\therefore \\angle 1 = \\angle 3$（$\\underline{\\text{等量代换}}$ 或 $\\underline{\\text{同角的补角相等}}$）"
-                ],
-                "why": "两角均等于 $180^\\circ - \\angle 2$，故相等。"
-              },
-              {
-                "title": "后三空：由同位角相等得证 a ∥ b（3 分）",
-                "work": [
-                  "由图知 $\\angle 1$ 与 $\\angle 3$ 均在截线 $c$ 右侧及直线 $b,a$ 上方，是同位角",
-                  "$\\therefore \\underline{a} \\parallel \\underline{b}$（$\\underline{\\text{同位角相等，两直线平行}}$）"
-                ],
-                "why": "用公理“同位角相等，两直线平行”完成定理证明。"
+                "name": "平行线的判定（基本事实）",
+                "content": "同位角相等，两直线平行。本题就是用它来证明“同旁内角互补，两直线平行”。"
               }
             ],
-            "check": "通读完整证明 $6$ 行，共 $8$ 空对应 $8$ 分，上下因果严密无循环论证 ✓。",
-            "pitfalls": ["第 $8$ 空误写“同旁内角互补，两直线平行”（陷入循环论证）；或漏填符号“$\\angle$”只写数字 $2,3$。"],
-            "summary": "证明填空题每一空都有上下文“路标”，写完务必从头通读一遍检验连贯性！"
+            "idea": "每一行后面的括号就是提示。证明的路线是：$\\angle 1$ 和 $\\angle 3$ 都等于 $180^\\circ - \\angle 2$，所以 $\\angle 1 = \\angle 3$，再由同位角相等得到平行。",
+            "steps": [
+              {
+                "title": "第 1、2 空：由互补列式（2 分）",
+                "work": [
+                  "$\\because \\angle 1$ 与 $\\angle 2$ 互补（已知）",
+                  "$\\therefore \\angle 1 + \\underline{\\angle 2} = 180^\\circ$（互补的定义）",
+                  "$\\therefore \\angle 1 = 180^\\circ - \\underline{\\angle 2}$（等式的基本性质）"
+                ],
+                "why": "第 1 空后面写着“互补的定义”，所以填和 $\\angle 1$ 互补的角。第 2 空是把等式两边都减去这个角。"
+              },
+              {
+                "title": "第 3、4、5 空：由平角得到 ∠1 = ∠3（3 分）",
+                "work": [
+                  "看图，$\\angle 3$ 和 $\\angle 2$ 在直线 $a$ 的上下两边，合成一个平角",
+                  "$\\because \\underline{\\angle 3} + \\angle 2 = 180^\\circ$（平角的定义）",
+                  "$\\therefore \\underline{\\angle 3} = 180^\\circ - \\angle 2$（等式的基本性质）",
+                  "$\\therefore \\angle 1 = \\angle 3$（$\\underline{\\text{等量代换}}$，也可以写 $\\underline{\\text{同角的补角相等}}$）"
+                ],
+                "why": "$\\angle 1$ 和 $\\angle 3$ 都等于 $180^\\circ - \\angle 2$，所以它们相等。"
+              },
+              {
+                "title": "第 6、7、8 空：由同位角相等得到平行（3 分）",
+                "work": [
+                  "看图，$\\angle 1$ 在 $b$ 上方、$c$ 右侧，$\\angle 3$ 在 $a$ 上方、$c$ 右侧，是同位角",
+                  "$\\therefore \\underline{a} \\parallel \\underline{b}$（$\\underline{\\text{同位角相等，两直线平行}}$）"
+                ],
+                "why": "最后一空不能写“同旁内角互补，两直线平行”，因为这正是要证明的定理。"
+              }
+            ],
+            "pitfalls": [
+              "第 8 空写成“同旁内角互补，两直线平行”，等于用要证明的结论证明它自己。",
+              "填角时漏写符号“$\\angle$”，只写数字 $2$、$3$。"
+            ],
+            "summary": "补全证明时，先看这一行括号里的理由，再看上一行得到了什么，填完从头读一遍，看每一行能不能由前面推出来。",
+            "keys": [
+              {
+                "q": "∠1 与 ∠2 互补（已知）",
+                "m": "互补就是加起来等于 $180^\\circ$，前两空由它得出。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 1$ 与 $\\angle 2$ 互补"
+                  ]
+                ]
+              },
+              {
+                "q": "+ ∠2 = 180°（平角的定义）",
+                "m": "看图找和 $\\angle 2$ 合成平角的角，就是 $\\angle 3$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\underline{\\angle 3} + \\angle 2 = 180^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "同旁内角互补，两直线平行",
+                "m": "这是正要证明的定理，证明过程中不能拿它当理由。",
+                "at": [
+                  [
+                    3,
+                    "不能写“同旁内角互补，两直线平行”"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：a ∥ b",
+                "m": "最后要用一对相等的同位角 $\\angle 1$ 和 $\\angle 3$ 来判定。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore \\underline{a} \\parallel \\underline{b}$"
+            ]
           }
         },
         {
@@ -1143,40 +2388,92 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$25^\\circ$",
             "knowledge": [
-              { "name": "“平行线 + 角平分线”经典组合", "content": "过角平分线上一点作角一边的平行线，必由内错角相等得到一组相等角（进而形成等腰三角形）。" }
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和等于 $180^\\circ$。知道两个角，就能求第三个角。"
+              },
+              {
+                "name": "平行线的性质",
+                "content": "两直线平行，内错角相等。题目给了平行，就找截线两侧的内错角，把角换个位置。"
+              }
             ],
-            "idea": "按“求整角 $\\angle ACB$ $\\to$ 平分得 $\\angle DCB$ $\\to$ 内错角得 $\\angle CDE$”三步清晰书写。",
+            "idea": "倒着想：$\\angle CDE$ 等于 $\\angle DCB$，$\\angle DCB$ 是 $\\angle ACB$ 的一半，$\\angle ACB$ 可以用内角和求。所以先求 $\\angle ACB$，再取一半，最后换成 $\\angle CDE$。",
             "steps": [
               {
-                "title": "利用三角形内角和求 ∠ACB（4 分）",
+                "title": "求 ∠ACB（4 分）",
                 "work": [
-                  "$\\because \\angle A = 60^\\circ$，$\\angle B = 70^\\circ$（已知）",
-                  "$\\angle A + \\angle B + \\angle ACB = 180^\\circ$（三角形三个内角的和等于 $180^\\circ$）",
-                  "$\\therefore \\angle ACB = 180^\\circ - \\angle A - \\angle B = 180^\\circ - 60^\\circ - 70^\\circ = 50^\\circ$"
+                  "$\\because \\angle A = 60^\\circ$，$\\angle B = 70^\\circ$（已知），$\\angle A + \\angle B + \\angle ACB = 180^\\circ$（三角形三个内角的和等于 $180^\\circ$）",
+                  "$\\therefore \\angle ACB = 180^\\circ - \\angle A - \\angle B$（等式的基本性质）",
+                  "$= 180^\\circ - 60^\\circ - 70^\\circ = 50^\\circ$（等量代换）"
                 ],
-                "why": "由已知两内角求第三个内角。"
+                "why": "题目给了 $\\triangle ABC$ 的两个角，第三个角马上能求。"
               },
               {
-                "title": "利用角平分线定义求 ∠DCB（2 分）",
+                "title": "求 ∠DCB（2 分）",
                 "work": [
                   "$\\because CD$ 平分 $\\angle ACB$（已知）",
-                  "$\\therefore \\angle DCB = \\dfrac{1}{2}\\angle ACB$（角平分线的定义）$= \\dfrac{1}{2}\\times 50^\\circ = 25^\\circ$（等量代换）"
+                  "$\\therefore \\angle DCB = \\dfrac{1}{2}\\angle ACB$（角平分线的定义）",
+                  "$= \\dfrac{1}{2}\\times 50^\\circ = 25^\\circ$（等量代换）"
                 ],
-                "why": "角平分线平分已知角。"
+                "why": "$CD$ 分出两个相等的角，选 $\\angle DCB$ 是因为它和 $\\angle CDE$ 是内错角。"
               },
               {
-                "title": "利用平行线内错角相等求 ∠CDE（2 分）",
+                "title": "求 ∠CDE（2 分）",
                 "work": [
                   "$\\because DE \\parallel BC$（已知）",
                   "$\\therefore \\angle CDE = \\angle DCB$（两直线平行，内错角相等）",
                   "$\\therefore \\angle CDE = 25^\\circ$（等量代换）"
                 ],
-                "why": "$CD$ 为截线，$\\angle CDE$ 与 $\\angle DCB$ 构成内错角。"
+                "why": "$CD$ 是截线，$\\angle CDE$ 和 $\\angle DCB$ 在 $DE$ 与 $BC$ 之间，又分在 $CD$ 的两侧，是内错角。"
               }
             ],
-            "check": "另法验证：由 $DE \\parallel BC$ 得同位角 $\\angle AED = \\angle ACB = 50^\\circ$，邻补角 $\\angle DEC = 130^\\circ$，在 $\\triangle CDE$ 中 $\\angle CDE = 180^\\circ - 130^\\circ - 25^\\circ = 25^\\circ$ ✓。",
-            "pitfalls": ["忘写“三角形三个内角的和等于 $180^\\circ$”“角平分线的定义”“两直线平行，内错角相等”等理由，导致白扣 $2$ 分。"],
-            "summary": "内角和 + 角平分线 + 平行线三连击，每一步环环相扣、理由配齐，稳拿 $8$ 分！"
+            "check": "换到 $\\triangle CDE$ 里算：由 $DE \\parallel BC$ 得 $\\angle AED = \\angle ACB = 50^\\circ$（同位角），所以 $\\angle DEC = 180^\\circ - 50^\\circ = 130^\\circ$。$\\angle DCE = 25^\\circ$，$\\angle CDE = 180^\\circ - 130^\\circ - 25^\\circ = 25^\\circ$，结果一样。",
+            "pitfalls": [
+              "把 $\\angle CDE$ 当成 $\\angle ACB$ 的内错角，答成 $50^\\circ$。与 $\\angle CDE$ 是内错角的是 $\\angle DCB$，它只有 $\\angle ACB$ 的一半。"
+            ],
+            "summary": "有角平分线又有平行线时，先求被平分的角，取一半，再用内错角把它换到要求的位置。",
+            "keys": [
+              {
+                "q": "∠A = 60°，∠B = 70°",
+                "m": "三角形里知道两个角，能求第三个角 $\\angle ACB$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle A = 60^\\circ$，$\\angle B = 70^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠ACB 的平分线交 AB 于点 D",
+                "m": "$CD$ 把 $\\angle ACB$ 分成相等的两半。",
+                "at": [
+                  [
+                    2,
+                    "$\\because CD$ 平分 $\\angle ACB$"
+                  ]
+                ]
+              },
+              {
+                "q": "DE ∥ BC",
+                "m": "$\\angle CDE$ 和 $\\angle DCB$ 是内错角，相等。",
+                "at": [
+                  [
+                    3,
+                    "$\\because DE \\parallel BC$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 ∠CDE 的度数",
+                "m": "把 $\\angle CDE$ 换成 $\\angle DCB$ 来求。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore \\angle CDE = 25^\\circ$"
+            ]
           }
         },
         {
@@ -1195,36 +2492,114 @@ window.JINAN_PAPERS.push({
             "vocab": ["先答结论再说理", "同旁内角互补判平行", "两直线平行内错角相等"]
           },
           "solution": {
-            "answer": "（1）$AD \\parallel BC$；（2）$\\angle E = 50^\\circ$",
+            "answer": "（1）$AD \\parallel BC$，理由见步骤 1；（2）$\\angle E = 50^\\circ$",
             "knowledge": [
-              { "name": "平行线的判定与性质综合", "content": "第（1）问“由角推平行”用判定，第（2）问“由平行推角”用性质，注意点 $E$ 在射线 $DC$ 上，故 $AB \\parallel CD$ 等价于 $AB \\parallel DE$。" }
+              {
+                "name": "平行线的判定与性质",
+                "content": "由角推出平行，用判定：同旁内角互补，两直线平行。由平行推出角，用性质：两直线平行，内错角相等。本题第（1）问用判定，第（2）问用性质。"
+              }
             ],
-            "idea": "（1）先答结论 $AD \\parallel BC$，再用对顶角把 $\\angle BFE = 130^\\circ$ 传到内部角 $\\angle AFC$，与 $\\angle DAE = 50^\\circ$ 凑成同旁内角互补 $180^\\circ$；（2）角平分线得 $\\angle BAE = 50^\\circ$，再利用 $AB \\parallel DE$ 内错角相等一步得 $\\angle E$。",
+            "idea": "（1）把 $\\angle BFE$ 换成它的对顶角 $\\angle AFC$，再看 $\\angle DAE + \\angle AFC$ 是不是 $180^\\circ$。（2）先求 $\\angle BAE$，再用内错角得到 $\\angle E$。",
             "steps": [
               {
-                "title": "第（1）问：先答位置关系并用同旁内角互补证明（6 分）",
+                "title": "第（1）问：说明 AD ∥ BC（6 分）",
                 "work": [
-                  "$AD \\parallel BC$（先答结论，占 $1$ 分）",
-                  "理由如下：$\\because \\angle BFE = 130^\\circ$（已知），$\\angle AFC = \\angle BFE$（对顶角相等），$\\therefore \\angle AFC = 130^\\circ$（等量代换）",
+                  "先写结论：$AD \\parallel BC$。理由如下：",
+                  "$\\because \\angle BFE = 130^\\circ$（已知），$\\angle AFC = \\angle BFE$（对顶角相等）",
+                  "$\\therefore \\angle AFC = 130^\\circ$（等量代换）",
                   "$\\because \\angle DAE = 50^\\circ$（已知），$\\therefore \\angle DAE + \\angle AFC = 50^\\circ + 130^\\circ = 180^\\circ$",
                   "$\\therefore AD \\parallel BC$（同旁内角互补，两直线平行）"
                 ],
-                "why": "紧扣对顶角传递与同旁内角互补判定。"
+                "why": "$50^\\circ$ 和 $130^\\circ$ 合起来正好是 $180^\\circ$，提醒我们找同旁内角。$\\angle DAE$ 和 $\\angle AFC$ 都在 $AD$ 与 $BC$ 之间，又都在 $AE$ 的右侧，是同旁内角。"
               },
               {
-                "title": "第（2）问：由角平分线与平行线内错角求 ∠E（4 分）",
+                "title": "第（2）问：求 ∠E（4 分）",
                 "work": [
                   "$\\because AE$ 平分 $\\angle BAD$（已知），$\\therefore \\angle BAE = \\angle DAE$（角平分线的定义）",
                   "$\\because \\angle DAE = 50^\\circ$（已知），$\\therefore \\angle BAE = 50^\\circ$（等量代换）",
-                  "$\\because AB \\parallel CD$（已知），$\\therefore \\angle E = \\angle BAE$（两直线平行，内错角相等）",
+                  "$\\because AB \\parallel CD$（已知），点 $E$ 在射线 $DC$ 上，$\\therefore \\angle E = \\angle BAE$（两直线平行，内错角相等）",
                   "$\\therefore \\angle E = 50^\\circ$（等量代换）"
                 ],
-                "why": "射线 $DC$ 所在直线与直线 $CD$ 为同一条直线，故 $AB \\parallel DE$，截线 $AE$ 产生内错角 $\\angle BAE$ 与 $\\angle E$。"
+                "why": "$AE$ 是截线，$\\angle BAE$ 在 $AE$ 左侧，$\\angle E$（就是 $\\angle AED$）在 $AE$ 右侧，它们夹在 $AB$ 和 $DE$ 之间，是内错角。"
               }
             ],
-            "check": "另法验证：由 $AD \\parallel BC$ 且 $AB \\parallel CD$ 知 $\\angle BAD = 100^\\circ \\Rightarrow \\angle D = 80^\\circ$，在 $\\triangle ADE$ 中 $\\angle E = 180^\\circ - 50^\\circ - 80^\\circ = 50^\\circ$ ✓。",
-            "pitfalls": ["第（1）问漏在开头先写出结论 $AD \\parallel BC$ 被扣 $1$ 分；或把第（1）问的“判定”与第（2）问的“性质”理由写混。"],
-            "summary": "判断说理题格式铁律：**先给明确结论 + 理由如下 + 步步写依据**！"
+            "check": "在 $\\triangle ADE$ 里验第（2）问：$\\angle BAD = 50^\\circ + 50^\\circ = 100^\\circ$，由 $AB \\parallel CD$ 得 $\\angle D = 180^\\circ - 100^\\circ = 80^\\circ$，所以 $\\angle E = 180^\\circ - 50^\\circ - 80^\\circ = 50^\\circ$，结果一样。",
+            "pitfalls": [
+              "第（1）问只写推理，没有先写出“$AD \\parallel BC$”这个判断。题目问的是位置关系，要先回答。",
+              "第（1）问的理由写成“两直线平行，同旁内角互补”。这里是由角推平行，前后不能颠倒。"
+            ],
+            "summary": "“判断并说明理由”的题，先写结论，再写理由；由角推平行用判定，由平行推角用性质。",
+            "keys": [
+              {
+                "q": "∠DAE = 50°",
+                "m": "它和 $\\angle AFC$ 是同旁内角，看它们的和是不是 $180^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle DAE = 50^\\circ$"
+                  ],
+                  [
+                    2,
+                    "$\\because \\angle DAE = 50^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠BFE = 130°",
+                "m": "用对顶角把 $130^\\circ$ 换到 $\\angle AFC$ 上。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle BFE = 130^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 E 是射线 DC 上一点",
+                "m": "$D$、$C$、$E$ 在同一条直线上，所以 $AB \\parallel CD$ 也就是 $AB \\parallel DE$。",
+                "at": [
+                  [
+                    2,
+                    "点 $E$ 在射线 $DC$ 上"
+                  ]
+                ]
+              },
+              {
+                "q": "AB ∥ CD",
+                "m": "有平行线，$\\angle E$ 和 $\\angle BAE$ 是内错角，相等。",
+                "at": [
+                  [
+                    2,
+                    "$\\because AB \\parallel CD$"
+                  ]
+                ]
+              },
+              {
+                "q": "AE 平分 ∠BAD",
+                "m": "$\\angle BAE$ 和 $\\angle DAE$ 相等，都是 $50^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because AE$ 平分 $\\angle BAD$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "AD 与 BC 的位置关系",
+                "m": "看有没有一对同旁内角互补。"
+              },
+              {
+                "goal": true,
+                "q": "求 ∠E 的大小",
+                "m": "把 $\\angle E$ 换成与它相等的内错角。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore \\angle E = 50^\\circ$"
+            ]
           }
         },
         {
@@ -1243,44 +2618,135 @@ window.JINAN_PAPERS.push({
             "vocab": ["同加公共角", "ASA全等判定", "对应顶点顺序", "全等三角形对应边相等"]
           },
           "solution": {
-            "answer": "（1）证明见步骤（$\\text{ASA}$）；（2）$ED = EC$",
+            "answer": "（1）$\\triangle ACE \\cong \\triangle BDE$（ASA）；（2）$ED = EC$",
             "knowledge": [
-              { "name": "全等三角形的 ASA 判定", "content": "两角和它们的**夹边**分别相等的两个三角形全等（简写为“角边角”或 **ASA**）。" },
-              { "name": "同加公共角模型", "content": "共顶点两小角相等时，两端同时加上中间公共角即可转化为两个大三角形的对应内角相等。" }
+              {
+                "name": "全等三角形的判定：ASA",
+                "content": "两角和它们的**夹边**分别相等的两个三角形全等，简写成“角边角”或 ASA。夹边就是这两个角的公共边。"
+              },
+              {
+                "name": "全等三角形的性质",
+                "content": "全等三角形的对应边相等，对应角相等。要证两条线段相等，可以先证它们所在的三角形全等。"
+              }
             ],
-            "idea": "已有 $\\angle A = \\angle B$ 和 $AE = BE$，观察 $AE, BE$ 在 $\\triangle ACE$ 与 $\\triangle BDE$ 中的位置，只需证得它们的另一邻角 $\\angle AEC = \\angle BED$（由 $\\angle 1 = \\angle 2$ 同加公共角 $\\angle AED$）即可按 **ASA** 秒证全等，第（2）问直接由对应边相等得出 $ED = EC$。",
+            "idea": "已有一组角和一组边相等，还缺一组角。先用 $\\angle 1 = \\angle 2$ 证 $\\angle BED = \\angle AEC$，再证全等，最后由全等得到 $ED = EC$。",
             "steps": [
               {
-                "title": "第（1）问第一步：同加公共角证 ∠BED = ∠AEC（2 分）",
+                "title": "第（1）问：证 ∠BED = ∠AEC（2 分）",
                 "work": [
                   "$\\because \\angle 1 = \\angle 2$（已知）",
                   "$\\therefore \\angle 1 + \\angle AED = \\angle 2 + \\angle AED$（等式的基本性质）",
-                  "$\\therefore \\angle BED = \\angle AEC$"
+                  "看图，$\\angle 1 + \\angle AED = \\angle BED$，$\\angle 2 + \\angle AED = \\angle AEC$",
+                  "$\\therefore \\angle BED = \\angle AEC$（等量代换）"
                 ],
-                "why": "由图知 $\\angle 1 + \\angle AED = \\angle BED$，$\\angle 2 + \\angle AED = \\angle AEC$。"
+                "why": "$\\angle 1$ 不是 $\\triangle BDE$ 的内角，$\\angle 2$ 也不是 $\\triangle ACE$ 的内角，不能直接用；都加上中间的 $\\angle AED$ 才能用。"
               },
               {
-                "title": "第（1）问第二步：大括号三条件证 ASA 全等（4 分）",
+                "title": "第（1）问：证两个三角形全等（4 分）",
                 "work": [
-                  "在 $\\triangle ACE$ 和 $\\triangle BDE$ 中：",
-                  "$\\angle A = \\angle B$（已知），$AE = BE$（已知），$\\angle AEC = \\angle BED$（已证）",
-                  "$\\therefore \\triangle ACE \\cong \\triangle BDE\\ (\\text{ASA})$"
+                  "在 $\\triangle ACE$ 和 $\\triangle BDE$ 中（图解中蓝色和红色的三角形）：",
+                  "$\\angle A = \\angle B$（已知）",
+                  "$AE = BE$（已知）",
+                  "$\\angle AEC = \\angle BED$（已证）",
+                  "$\\therefore \\triangle ACE \\cong \\triangle BDE$（ASA）"
                 ],
-                "why": "$AE$ 夹在 $\\angle A$ 与 $\\angle AEC$ 之间，$BE$ 夹在 $\\angle B$ 与 $\\angle BED$ 之间，严格属于 ASA。"
+                "why": "$AE$ 夹在 $\\angle A$ 和 $\\angle AEC$ 中间，$BE$ 夹在 $\\angle B$ 和 $\\angle BED$ 中间，是夹边，所以用 ASA。"
               },
               {
-                "title": "第（2）问：先答数量关系并由全等性质得证（4 分）",
+                "title": "第（2）问：判断 ED 与 EC（4 分）",
                 "work": [
-                  "$ED = EC$（先写结论，占 $1$ 分）",
-                  "理由如下：$\\because \\triangle ACE \\cong \\triangle BDE$（已证）",
-                  "$\\therefore ED = EC$（全等三角形对应边相等）"
+                  "先写结论：$ED = EC$。理由如下：",
+                  "$\\because \\triangle ACE \\cong \\triangle BDE$（已证）",
+                  "$\\therefore ED = EC$（全等三角形的对应边相等）"
                 ],
-                "why": "在 $\\triangle ACE \\cong \\triangle BDE$ 中，$C$ 与 $D$ 对应、$E$ 与 $E$ 对应，故对应边 $EC = ED$。"
+                "why": "按字母顺序，$C$ 对应 $D$，$E$ 对应 $E$，所以 $EC$ 的对应边是 $ED$。"
               }
             ],
-            "check": "检查对应关系：$A\\leftrightarrow B, C\\leftrightarrow D, E\\leftrightarrow E$，可得 $AC=BD, CE=DE, AE=BE$，完全对应 ✓。",
-            "pitfalls": ["把判定依据误写成 AAS 或 SAS；全等符号漏写或字母对应顺序写错；第（2）问开头漏写“$ED = EC$”。"],
-            "summary": "全等证明四大铁律：加公共角、按“角—夹边—角”排大括号、字母严格对应、结论抢先亮明！"
+            "pitfalls": [
+              "直接把 $\\angle 1 = \\angle 2$ 当成两个三角形的对应角去证全等。这两个角都只是大角的一部分，要先加上 $\\angle AED$。",
+              "把 ASA 写成 AAS。相等的边夹在两个角中间，是 ASA。"
+            ],
+            "summary": "两个三角形有重叠时，把相等的角都加上重叠的那个角，就得到三角形的一组对应角。",
+            "keys": [
+              {
+                "q": "∠A = ∠B",
+                "m": "这是要证全等的两个三角形的一组对应角。",
+                "at": [
+                  [
+                    2,
+                    "$\\angle A = \\angle B$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠1 = ∠2",
+                "m": "两个角都加上中间的 $\\angle AED$，就变成三角形的内角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle 1 = \\angle 2$"
+                  ]
+                ]
+              },
+              {
+                "q": "AE = BE",
+                "m": "这是两个三角形的一组对应边。",
+                "at": [
+                  [
+                    2,
+                    "$AE = BE$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：△ACE ≌ △BDE",
+                "m": "已有一角一边，再找一组角。"
+              },
+              {
+                "goal": true,
+                "q": "ED 与 EC 的数量关系",
+                "m": "看它们是不是全等三角形的对应边。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore ED = EC$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 272\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"78.4,238 345.4,238 295,130\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"none\"/><polygon points=\"73,33.5 244.6,238 295,130\" fill=\"#e11d48\" fill-opacity=\"0.14\" stroke=\"none\"/><line x1=\"78.4\" y1=\"238\" x2=\"345.4\" y2=\"238\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"345.4\" y1=\"238\" x2=\"295\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"295\" y1=\"130\" x2=\"78.4\" y2=\"238\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"73\" y1=\"33.5\" x2=\"244.6\" y2=\"238\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"244.6\" y1=\"238\" x2=\"295\" y2=\"130\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"295\" y1=\"130\" x2=\"73\" y2=\"33.5\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><path d=\"M271.2 119.6A26 26 0 0 0 271.7 141.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"256\" y=\"131\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><path d=\"M284 153.6A26 26 0 0 0 306 153.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"295\" y=\"169\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><path d=\"M108.4 238A30 30 0 0 0 105.2 224.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><path d=\"M92.3 56.5A30 30 0 0 0 100.5 45.4\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><line x1=\"187.1\" y1=\"190.5\" x2=\"181.8\" y2=\"179.7\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"191.6\" y1=\"188.3\" x2=\"186.3\" y2=\"177.5\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"179.3\" y1=\"86.2\" x2=\"184.1\" y2=\"75.2\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"183.9\" y1=\"88.2\" x2=\"188.7\" y2=\"77.2\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><text x=\"66.4\" y=\"244\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"62\" y=\"27.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"356.4\" y=\"246\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"244.6\" y=\"253\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"308\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text></svg>",
+                "caption": "两个三角形重叠在一起，重叠部分里的 $\\angle AED$ 是公共角。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle ACE$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle BDE$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle 1 = \\angle 2$"
+                  },
+                  {
+                    "color": "#d97706",
+                    "style": "mark",
+                    "label": "$\\angle A = \\angle B$"
+                  },
+                  {
+                    "color": "#1f2937",
+                    "style": "mark",
+                    "label": "双短线：$AE = BE$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1300,42 +2766,97 @@ window.JINAN_PAPERS.push({
             "vocab": ["两边分别平行的两角", "相等或互补", "过渡角∠3桥接"]
           },
           "solution": {
-            "answer": "（1）$\\angle 1 + \\angle 2 = 180^\\circ$（或互补）；两直线平行，同旁内角互补；$180^\\circ$；（2）$\\angle 1 = \\angle 2$（或相等），证明见步骤；（3）相等或互补",
+            "answer": "（1）$\\angle 1 + \\angle 2 = 180^\\circ$（或互补）；两直线平行，同旁内角互补；$180^\\circ$；（2）$\\angle 1 = \\angle 2$（或相等），证明见步骤 2；（3）相等或互补",
             "knowledge": [
-              { "name": "两边分别平行的两角关系定理", "content": "若一个角的两边与另一个角的两边分别平行，则这两个角**相等或互补**（常用于角度分类讨论填空题）。" }
-            ],
-            "idea": "两组平行线各导一次角，以两射线交点处已标出的 $\\angle 3$ 作为中间桥梁：图 1 为“同位角 + 同旁内角 $\\Rightarrow$ 互补”，图 2 为“内错角 + 内错角 $\\Rightarrow$ 相等”，最后归纳得出一般结论。",
-            "steps": [
               {
-                "title": "第（1）问：结合 25 题图 1 补全互补证明（4 分）",
-                "work": [
-                  "由图 1 知 $\\angle 1$ 为锐角、$\\angle 2$ 为钝角，数量关系为 $\\underline{\\angle 1 + \\angle 2 = 180^\\circ}$（或互补）",
-                  "由 $AB \\parallel EF$，截线 $BC$ 上 $\\angle 1$ 与 $\\angle 3$ 为同旁内角，故依据为 $\\underline{\\text{两直线平行，同旁内角互补}}$",
-                  "把 $\\angle 3 = \\angle 2$ 代入 $\\angle 1 + \\angle 3 = 180^\\circ$ 得 $\\angle 1 + \\angle 2 = \\underline{180^\\circ}$"
-                ],
-                "why": "紧扣 25 题图 1 中 $\\angle 3$ 与 $\\angle 2$ 是同位角、与 $\\angle 1$ 是同旁内角。"
+                "name": "平行线的性质",
+                "content": "两直线平行，同位角相等；两直线平行，内错角相等；两直线平行，同旁内角互补。"
               },
               {
-                "title": "第（2）问：结合 25 题图 2 写出相等证明（6 分）",
+                "name": "两边分别平行的两个角",
+                "content": "一个角的两边与另一个角的两边分别平行，这两个角**相等或互补**。这是本题得出的结论。"
+              }
+            ],
+            "idea": "两个图都用 $\\angle 3$ 作中间量。先看 $\\angle 1$ 和 $\\angle 3$ 的关系，再看 $\\angle 3$ 和 $\\angle 2$ 的关系，合起来就是 $\\angle 1$ 和 $\\angle 2$ 的关系。",
+            "steps": [
+              {
+                "title": "第（1）问：看图 1，补全证明（4 分）",
                 "work": [
-                  "数量关系：$\\underline{\\angle 1 = \\angle 2}$（或相等）",
-                  "证明：$\\because AB \\parallel EF$（已知），$\\therefore \\angle 1 = \\angle 3$（两直线平行，内错角相等）",
+                  "$\\because BC \\parallel DE$（已知），$\\therefore \\angle 3 = \\angle 2$（两直线平行，同位角相等）",
+                  "$\\because AB \\parallel EF$（已知），$\\therefore \\angle 1 + \\angle 3 = 180^\\circ$（$\\underline{\\text{两直线平行，同旁内角互补}}$）",
+                  "$\\therefore \\angle 1 + \\angle 2 = \\underline{180^\\circ}$（等量代换）",
+                  "所以第一个空填 $\\underline{\\angle 1 + \\angle 2 = 180^\\circ}$，也可以填“互补”"
+                ],
+                "why": "图 1 中，$\\angle 1$ 和 $\\angle 3$ 夹在 $AB$ 与 $EF$ 之间，又都在 $BC$ 的上方，是同旁内角。把式子里的 $\\angle 3$ 换成 $\\angle 2$，就得到要填的关系。"
+              },
+              {
+                "title": "第（2）问：看图 2，写出证明（6 分）",
+                "work": [
+                  "数量关系填 $\\underline{\\angle 1 = \\angle 2}$，也可以填“相等”。证明如下：",
+                  "$\\because AB \\parallel EF$（已知），$\\therefore \\angle 1 = \\angle 3$（两直线平行，内错角相等）",
                   "$\\because BC \\parallel DE$（已知），$\\therefore \\angle 3 = \\angle 2$（两直线平行，内错角相等）",
                   "$\\therefore \\angle 1 = \\angle 2$（等量代换）"
                 ],
-                "why": "25 题图 2 中 $\\angle 3$ 在 $BC$ 下方、$EF$ 左侧，分别与 $\\angle 1$、$\\angle 2$ 构成两组标准内错角。"
+                "why": "图 2 中，$\\angle 3$ 在 $BC$ 下方、$EF$ 左侧。$\\angle 1$ 在 $BC$ 上方，和 $\\angle 3$ 分在 $BC$ 两侧；$\\angle 2$ 在 $EF$ 右侧，和 $\\angle 3$ 分在 $EF$ 两侧。所以都是内错角。"
               },
               {
-                "title": "第（3）问：总结一般规律（2 分）",
+                "title": "第（3）问：总结（2 分）",
                 "work": [
-                  "综合图 1（互补）与图 2（相等），这两个角 $\\underline{\\text{相等或互补}}$"
+                  "图 1 中两个角互补，图 2 中两个角相等，所以这两个角 $\\underline{\\text{相等或互补}}$"
                 ],
-                "why": "两解并存，不可遗漏。"
+                "why": "两个图都符合“两边分别平行”，两种结果都要写上。"
               }
             ],
-            "check": "取具体角度检验：图 1 中若 $\\angle 1 = 40^\\circ$，则 $\\angle 3 = 140^\\circ = \\angle 2$（互补）；图 2 中若 $\\angle 1 = 40^\\circ$，则 $\\angle 3 = 40^\\circ = \\angle 2$（相等）✓。",
-            "pitfalls": ["第（2）问未看清 25 题图 2 中 $\\angle 3$ 在 $BC$ 下方，误写成“同位角相等”；或第（2）问忘写括号理由被扣 $1$ 分；或第（3）问漏掉“或互补”。"],
-            "summary": "牢记结论“两边分别平行的两角相等或互补”，后续遇到类似选择填空可直接秒防漏解！"
+            "pitfalls": [
+              "第（2）问把 $\\angle 1$ 和 $\\angle 3$ 说成同位角。图 2 中 $\\angle 3$ 在 $BC$ 的下方，$\\angle 1$ 在 $BC$ 的上方，它们是内错角。",
+              "第（3）问只写“相等”或只写“互补”，漏掉另一种情况。"
+            ],
+            "summary": "两个角的两边分别平行，这两个角相等或互补；做题时画出图，看清是哪一种。",
+            "keys": [
+              {
+                "q": "AB ∥ EF",
+                "m": "用这组平行线，把 $\\angle 1$ 和 $\\angle 3$ 联系起来。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AB \\parallel EF$"
+                  ],
+                  [
+                    2,
+                    "$\\because AB \\parallel EF$"
+                  ]
+                ]
+              },
+              {
+                "q": "BC ∥ DE",
+                "m": "用这组平行线，把 $\\angle 3$ 和 $\\angle 2$ 联系起来。",
+                "at": [
+                  [
+                    1,
+                    "$\\because BC \\parallel DE$"
+                  ],
+                  [
+                    2,
+                    "$\\because BC \\parallel DE$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠1 与 ∠2 的数量关系",
+                "m": "$\\angle 1$ 和 $\\angle 2$ 离得远，用图中标出的 $\\angle 3$ 连起来。"
+              },
+              {
+                "goal": true,
+                "q": "那么这两个角",
+                "m": "把图 1、图 2 的两种结果合在一起。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\underline{\\text{相等或互补}}$"
+            ]
           }
         },
         {
@@ -1356,46 +2877,227 @@ window.JINAN_PAPERS.push({
             "vocab": ["铅笔头模型", "猪蹄模型", "鹰嘴模型", "射线动点双外侧分类"]
           },
           "solution": {
-            "answer": "（1）$120$；（2）$\\angle CPD = \\angle\\alpha + \\angle\\beta$；（3）$\\angle CPD = \\angle\\alpha - \\angle\\beta$ 或 $\\angle CPD = \\angle\\beta - \\angle\\alpha$",
+            "answer": "（1）$120$；（2）$\\angle CPD = \\angle\\alpha + \\angle\\beta$；（3）$\\angle CPD = \\angle\\beta - \\angle\\alpha$（点 $P$ 在射线 $AM$ 上时）或 $\\angle CPD = \\angle\\alpha - \\angle\\beta$（点 $P$ 在线段 $OB$ 上时）",
             "knowledge": [
-              { "name": "平行线拐角三大基本模型", "content": "过拐点作已知平行线的平行线是通法：凸折角（铅笔头）三内角之和为 $360^\\circ$；内凹折角（猪蹄型）等于两锐角之和 $\\alpha+\\beta$；外移折角（鹰嘴型）等于两角之差 $|\\alpha-\\beta|$。" }
-            ],
-            "idea": "（1）严格沿用小明思路“过 $P$ 作 $PE \\parallel AB$”，拆成两对同旁内角求和；（2）把“过拐点作平行线”迁移到图 3（过 $P$ 作 $PF \\parallel AD$ 交 $CD$ 于 $F$），拆成两对内错角求和；（3）在 26 题备用图上分别画出点 $P$ 在射线 $AM$ 上与在线段 $OB$ 上两种位置，均用同一条平行辅助线一秒导出两差式！",
-            "steps": [
               {
-                "title": "第（1）问：按小明思路求 ∠APC（2 分）",
-                "work": [
-                  "过 $P$ 作 $PE \\parallel AB$，由 $AB \\parallel CD$ 得 $PE \\parallel CD$",
-                  "$\\angle APE = 180^\\circ - \\angle PAB = 180^\\circ - 130^\\circ = 50^\\circ$",
-                  "$\\angle CPE = 180^\\circ - \\angle PCD = 180^\\circ - 110^\\circ = 70^\\circ$",
-                  "$\\therefore \\angle APC = \\angle APE + \\angle CPE = 50^\\circ + 70^\\circ = 120^\\circ$（横线填 $120$）"
-                ],
-                "why": "两直线平行，同旁内角互补。"
+                "name": "平行线中间有拐点时的做法",
+                "content": "过拐点作一条直线与已知的平行线平行，把拐点处的角变成两个角的和或差，再用平行线的性质，把这些角换成已知的角。"
               },
               {
-                "title": "第（2）问：点 P 在 A、B 之间，先答结论再作 PF ∥ AD 证明（6 分）",
+                "name": "平行线的性质",
+                "content": "两直线平行，内错角相等；两直线平行，同旁内角互补。"
+              }
+            ],
+            "idea": "三问用同一个方法：过点 $P$ 作平行线。第（1）、（2）问中，这条线在要求的角里面，用加法；第（3）问中，这条线在要求的角外面，用减法。",
+            "steps": [
+              {
+                "title": "第（1）问：按小明的思路求 ∠APC（2 分）",
                 "work": [
-                  "数量关系：$\\angle CPD = \\angle\\alpha + \\angle\\beta$（先答结论，占 $1$ 分）",
-                  "证明：在图 3 中过点 $P$ 作虚线 $PF \\parallel AD$ 交 $CD$ 于点 $F$（见参考作图）",
-                  "$\\therefore \\angle DPF = \\angle ADP$；又 $AD \\parallel BC$，$\\therefore PF \\parallel BC \\Rightarrow \\angle FPC = \\angle BCP$",
+                  "过点 $P$ 作 $PE \\parallel AB$（题目图 2 中的虚线）",
+                  "$\\because AB \\parallel CD$，$\\therefore PE \\parallel CD$（平行于同一条直线的两条直线平行）",
+                  "$\\because PE \\parallel AB$，$\\angle PAB = 130^\\circ$，$\\therefore \\angle APE = 180^\\circ - 130^\\circ = 50^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\because PE \\parallel CD$，$\\angle PCD = 110^\\circ$，$\\therefore \\angle CPE = 180^\\circ - 110^\\circ = 70^\\circ$（两直线平行，同旁内角互补）",
+                  "$\\therefore \\angle APC = \\angle APE + \\angle CPE = 50^\\circ + 70^\\circ = 120^\\circ$，横线上填 $120$"
+                ],
+                "why": "$PE$ 把 $\\angle APC$ 分成上下两个角，每个角都能单独求。"
+              },
+              {
+                "title": "第（2）问：点 P 在 A、B 之间（6 分）",
+                "work": [
+                  "先写结论：$\\angle CPD = \\angle\\alpha + \\angle\\beta$。证明如下：",
+                  "过点 $P$ 作 $PF \\parallel AD$，交 $CD$ 于点 $F$（图解 1 中红色虚线）",
+                  "$\\therefore \\angle DPF = \\angle ADP$（两直线平行，内错角相等）",
+                  "$\\because AD \\parallel BC$，$\\therefore PF \\parallel BC$（平行于同一条直线的两条直线平行）",
+                  "$\\therefore \\angle FPC = \\angle BCP$（两直线平行，内错角相等）",
                   "$\\because \\angle ADP = \\angle\\alpha$，$\\angle BCP = \\angle\\beta$",
                   "$\\therefore \\angle CPD = \\angle DPF + \\angle FPC = \\angle\\alpha + \\angle\\beta$"
                 ],
-                "why": "点 $P$ 位于两平行线 $AD$ 与 $BC$ 之间，辅助线 $PF$ 恰好将 $\\angle CPD$ 分为两个内错角之和。"
+                "why": "点 $P$ 又是两条平行线之间的拐点，所以仿照第（1）问，过点 $P$ 作平行线，把 $\\angle CPD$ 分成两个角。"
               },
               {
-                "title": "第（3）问：点 P 在射线 OM 上 A、B 外侧分两大区域讨论（4 分）",
+                "title": "第（3）问（4 分）情况①：点 P 在 A 的外侧",
                 "work": [
-                  "情形①：点 $P$ 在点 $A$ 外侧（射线 $AM$ 上，不含 $A$），过 $P$ 作 $PF \\parallel AD \\parallel BC$，射线 $PD$ 位于 $\\angle CPF$ 内部 $\\Rightarrow \\angle CPD = \\angle CPF - \\angle DPF = \\angle\\beta - \\angle\\alpha$",
-                  "情形②：点 $P$ 在点 $B$ 外侧（线段 $OB$ 上，不含 $O,B$），过 $P$ 作 $PF \\parallel AD \\parallel BC$，射线 $PC$ 位于 $\\angle DPF$ 内部 $\\Rightarrow \\angle CPD = \\angle DPF - \\angle CPF = \\angle\\alpha - \\angle\\beta$",
-                  "综上，直接写出：$\\angle CPD = \\angle\\alpha - \\angle\\beta$ 或 $\\angle CPD = \\angle\\beta - \\angle\\alpha$"
+                  "点 $P$ 在射线 $AM$ 上（不与 $A$ 重合）",
+                  "过点 $P$ 作 $PF \\parallel AD \\parallel BC$，交直线 $CD$ 于点 $F$（图解 2 中红色虚线）",
+                  "$\\therefore \\angle DPF = \\angle ADP = \\angle\\alpha$，$\\angle CPF = \\angle BCP = \\angle\\beta$（两直线平行，内错角相等）",
+                  "看图解 2，$\\angle CPD = \\angle CPF - \\angle DPF$，$\\therefore \\angle CPD = \\angle\\beta - \\angle\\alpha$"
                 ],
-                "why": "射线 $OM$ 被 $A,B$ 两点截成三段：线段 $OB$、线段 $AB$、射线 $AM$，故外侧必有两段对应两种相减顺序。"
+                "why": "这时点 $P$ 不在 $AD$ 与 $BC$ 之间，$PF$ 在 $\\angle CPD$ 的外面，所以是大角减小角。"
+              },
+              {
+                "title": "第（3）问情况②：点 P 在 B 的外侧",
+                "work": [
+                  "点 $P$ 在线段 $OB$ 上（不与 $O$、$B$ 重合）",
+                  "过点 $P$ 作 $PF \\parallel AD \\parallel BC$，交直线 $CD$ 于点 $F$（图解 3 中红色虚线）",
+                  "$\\therefore \\angle DPF = \\angle ADP = \\angle\\alpha$，$\\angle CPF = \\angle BCP = \\angle\\beta$（两直线平行，内错角相等）",
+                  "看图解 3，$\\angle CPD = \\angle DPF - \\angle CPF$，$\\therefore \\angle CPD = \\angle\\alpha - \\angle\\beta$"
+                ],
+                "why": "点 $P$ 到了 $BC$ 的另一边，这次 $\\angle DPF$ 更大，相减的顺序和情况①相反。"
               }
             ],
-            "check": "解析几何坐标精确验算（取 $D(0,0), C(5,0), O(10,0)$，平行线方向 $(1,2)$，射线 $OM$ 方向 $(-2,1)$，得 $A(2,4), B(6,2)$）：① $P(4,3)$（$AB$ 间）：$\\alpha=26.57^\\circ, \\beta=45.00^\\circ, \\angle CPD=71.57^\\circ=\\alpha+\\beta$ ✓；② $P(0,5)$（射线 $AM$ 上）：$\\alpha=26.57^\\circ, \\beta=71.57^\\circ, \\angle CPD=45.00^\\circ=\\beta-\\alpha$ ✓；③ $P(8,1)$（线段 $OB$ 上）：$\\alpha=56.31^\\circ, \\beta=45.00^\\circ, \\angle CPD=11.31^\\circ=\\alpha-\\beta$ ✓！",
-            "pitfalls": ["第（2）问忘在图上画辅助线 $PF$ 被扣 $1$ 分、或漏先答结论被扣 $1$ 分；第（3）问把“在 $A,B$ 外侧”只理解成“在 $A$ 上方”，漏掉点 $P$ 运动到 $O,B$ 之间的另一半解！"],
-            "summary": "遇到射线动点问“在两点外侧”，立刻把射线画成三段（$O$—$B$、$B$—$A$、$A$—$M$），两外侧一个都不放过，辅以“过 $P$ 作平行线”通法稳夺压轴 $12$ 分！"
+            "check": "想象点 $P$ 慢慢移到点 $A$，$\\angle\\alpha$ 就变成 $0^\\circ$，这时 $\\angle\\alpha + \\angle\\beta$ 和 $\\angle\\beta - \\angle\\alpha$ 都等于 $\\angle\\beta$，第（2）问和情况①接得上。点 $P$ 慢慢移到点 $B$，$\\angle\\beta$ 变成 $0^\\circ$，$\\angle\\alpha + \\angle\\beta$ 和 $\\angle\\alpha - \\angle\\beta$ 都等于 $\\angle\\alpha$，第（2）问和情况②也接得上。",
+            "pitfalls": [
+              "第（3）问只想到点 $P$ 在点 $A$ 的外侧，漏掉点 $P$ 在 $O$、$B$ 之间的情况，少写一个关系式。",
+              "第（2）问用了 $PF$，却没有在图上画出来，也没有写“过点 $P$ 作 $PF \\parallel AD$”。"
+            ],
+            "summary": "平行线之间有拐点，就过拐点作平行线；拐点在两条平行线之间，角相加；拐点在两条平行线外面，角相减。",
+            "keys": [
+              {
+                "q": "AB ∥ CD",
+                "m": "作 $PE \\parallel AB$ 后，$PE$ 也平行于 $CD$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AB \\parallel CD$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠PAB = 130°，∠PCD = 110°",
+                "m": "作出平行线后，$\\angle PAB$ 和 $\\angle APE$、$\\angle PCD$ 和 $\\angle CPE$ 都是同旁内角。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle PAB = 130^\\circ$"
+                  ],
+                  [
+                    1,
+                    "$\\angle PCD = 110^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "过 P 作 PE ∥ AB",
+                "m": "题目教的方法：过拐点作平行线。后两问也用这个方法。",
+                "at": [
+                  [
+                    1,
+                    "过点 $P$ 作 $PE \\parallel AB$"
+                  ],
+                  [
+                    2,
+                    "过点 $P$ 作 $PF \\parallel AD$"
+                  ]
+                ]
+              },
+              {
+                "q": "AD ∥ BC",
+                "m": "作 $PF \\parallel AD$ 后，$PF$ 也平行于 $BC$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because AD \\parallel BC$"
+                  ],
+                  [
+                    3,
+                    "$PF \\parallel AD \\parallel BC$"
+                  ],
+                  [
+                    4,
+                    "$PF \\parallel AD \\parallel BC$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠ADP = ∠α，∠BCP = ∠β",
+                "m": "要求的 $\\angle CPD$ 最后用这两个角表示。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle ADP = \\angle\\alpha$，$\\angle BCP = \\angle\\beta$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 P 在 A、B 两点外侧运动时",
+                "m": "射线 $OM$ 上，$A$ 的外侧是射线 $AM$，$B$ 的外侧是线段 $OB$，要分两种情况。",
+                "at": [
+                  [
+                    3,
+                    "点 $P$ 在射线 $AM$ 上"
+                  ],
+                  [
+                    4,
+                    "点 $P$ 在线段 $OB$ 上"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠CPD、∠α、∠β 之间有何数量关系",
+                "m": "看 $PF$ 在 $\\angle CPD$ 的里面还是外面，在里面就相加，在外面就相减。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$\\therefore \\angle CPD = \\angle\\alpha - \\angle\\beta$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"29.4\" y1=\"205\" x2=\"400\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"66.8\" y1=\"38.4\" x2=\"400\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"44.7\" y1=\"235.6\" x2=\"153.5\" y2=\"18\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"214.7\" y1=\"235.6\" x2=\"318.4\" y2=\"28.2\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"60\" y1=\"205\" x2=\"196\" y2=\"103\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"230\" y1=\"205\" x2=\"196\" y2=\"103\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"196\" y1=\"103\" x2=\"145\" y2=\"205\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M87.2 184.6A34 34 0 0 0 75.2 174.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"90.1\" y=\"168.9\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">α</text><path d=\"M243.4 178.2A30 30 0 0 0 220.5 176.5\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"233\" y=\"162.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">β</text><path d=\"M167.2 124.6A36 36 0 0 0 179.9 135.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M183.5 128A28 28 0 0 0 204.9 129.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><circle cx=\"196\" cy=\"103\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"18.4\" y=\"205\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text><text x=\"56.8\" y=\"32.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"412\" y=\"205\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text><text x=\"74\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"245\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"145\" y=\"66\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"281\" y=\"134\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"202\" y=\"89\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"145\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text></svg>",
+                "caption": "图解 1（第（2）问）：点 $P$ 在 $A$、$B$ 之间，$PF$ 在 $\\angle CPD$ 里面，两个角相加。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "过点 $P$ 作的 $PF \\parallel AD$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle ADP$ 和 $\\angle DPF$，都等于 $\\angle\\alpha$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle BCP$ 和 $\\angle FPC$，都等于 $\\angle\\beta$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 440 245\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30.1\" y1=\"205\" x2=\"400\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"86.8\" y1=\"48.4\" x2=\"400\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"117.8\" y1=\"229.3\" x2=\"202.9\" y2=\"59.2\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"252.8\" y1=\"229.3\" x2=\"329.8\" y2=\"75.4\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"130\" y1=\"205\" x2=\"130\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"265\" y1=\"205\" x2=\"130\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"130\" y1=\"70\" x2=\"62.5\" y2=\"205\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M143.4 178.2A30 30 0 0 0 130 175\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"139.9\" y=\"163.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">α</text><path d=\"M276.6 181.7A26 26 0 0 0 246.6 186.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"258.8\" y=\"166.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">β</text><path d=\"M117.5 95A28 28 0 0 0 130 98\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M111.2 107.6A42 42 0 0 0 159.7 99.7\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"70\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"19.1\" y=\"205\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text><text x=\"76.8\" y=\"42.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"412\" y=\"205\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text><text x=\"144\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"280\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"200\" y=\"94\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"308\" y=\"148\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"136\" y=\"56\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"62.5\" y=\"220\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text></svg>",
+                "caption": "图解 2（第（3）问情况①）：点 $P$ 在射线 $AM$ 上，$\\angle CPF$ 减去 $\\angle DPF$ 就是 $\\angle CPD$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "过点 $P$ 作的 $PF \\parallel AD$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle ADP$ 和 $\\angle DPF$，都等于 $\\angle\\alpha$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle BCP$ 和 $\\angle CPF$，都等于 $\\angle\\beta$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26.2\" y1=\"215\" x2=\"415\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"58.6\" y1=\"36.8\" x2=\"415\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"38.8\" y1=\"247.4\" x2=\"152.2\" y2=\"20.6\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"218.8\" y1=\"247.4\" x2=\"328.6\" y2=\"27.8\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"55\" y1=\"215\" x2=\"307\" y2=\"161\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"235\" y1=\"215\" x2=\"307\" y2=\"161\" stroke=\"#1f2937\" stroke-width=\"1.6\" /><line x1=\"307\" y1=\"161\" x2=\"280\" y2=\"215\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M90.2 207.5A36 36 0 0 0 71.1 182.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"93.7\" y=\"185\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"central\">α</text><path d=\"M256.6 198.8A27 27 0 0 0 247.1 190.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"260.6\" y=\"184.3\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#16a34a\" text-anchor=\"middle\" dominant-baseline=\"central\">β</text><path d=\"M273.8 168.1A34 34 0 0 0 291.8 191.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M287.8 175.4A24 24 0 0 0 296.3 182.5\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><circle cx=\"307\" cy=\"161\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"15.2\" y=\"215\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text><text x=\"48.6\" y=\"30.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"427\" y=\"215\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text><text x=\"69\" y=\"230\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"250\" y=\"230\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"144\" y=\"68\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"288\" y=\"140\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"313\" y=\"147\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"284\" y=\"230\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text></svg>",
+                "caption": "图解 3（第（3）问情况②）：点 $P$ 在线段 $OB$ 上，$\\angle DPF$ 减去 $\\angle CPF$ 就是 $\\angle CPD$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "过点 $P$ 作的 $PF \\parallel AD$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle ADP$ 和 $\\angle DPF$，都等于 $\\angle\\alpha$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle BCP$ 和 $\\angle CPF$，都等于 $\\angle\\beta$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]

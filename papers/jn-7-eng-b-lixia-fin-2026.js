@@ -4467,7 +4467,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "I ______ (hear) that tigers hurt many people here these days, so I wanted to stop and stay for the night.",
+          "stem": "I ______ (hear) that tigers hurt many people here these days, so I wanted to stop and stay for the night.”",
           "answer": "heard",
           "accept": [
             "heard"
@@ -4482,7 +4482,8 @@ window.JINAN_PAPERS.push({
               "clear up （天气）放晴",
               "stay for the night 留宿过夜"
             ]
-          }
+          },
+          "stemZh": "我______ (hear) 这些天老虎在这里伤了很多人，所以我想停下来，在这里过夜。”"
         },
         {
           "id": "67",
@@ -4501,7 +4502,8 @@ window.JINAN_PAPERS.push({
               "at the beginning of 在……开头",
               "travel diary 游记"
             ]
-          }
+          },
+          "stemZh": "徐霞客在______ (he) 旅行日记的开头写下了这些话。"
         },
         {
           "id": "68",
@@ -4520,7 +4522,8 @@ window.JINAN_PAPERS.push({
               "on one's way 在……路上",
               "record 记录"
             ]
-          }
+          },
+          "stemZh": "在 30 多年的时间里，他记录下了他______走遍中国的路上看到的一切。"
         },
         {
           "id": "69",
@@ -4539,7 +4542,8 @@ window.JINAN_PAPERS.push({
               "China Tourism Day 中国旅游日",
               "celebrate 庆祝"
             ]
-          }
+          },
+          "stemZh": "如今，每年 5 月 19 日，人们都会______ (celebrate) 中国旅游日，来纪念徐霞客。"
         },
         {
           "id": "70",
@@ -4558,7 +4562,8 @@ window.JINAN_PAPERS.push({
               "show interest in 对……表现出兴趣",
               "official 官员"
             ]
-          }
+          },
+          "stemZh": "那时，他从来没有对当官（becoming ______ official）表现出多大的兴趣。"
         },
         {
           "id": "71",
@@ -4578,7 +4583,8 @@ window.JINAN_PAPERS.push({
               "follow one's dream 追寻梦想",
               "explore 探索"
             ]
-          }
+          },
+          "stemZh": "幸运的是，他的母亲鼓励他______ (follow) 自己的梦想，并且去探索世界。"
         },
         {
           "id": "72",
@@ -4597,7 +4603,8 @@ window.JINAN_PAPERS.push({
               "dangerous 危险的",
               "keep going 继续前行"
             ]
-          }
+          },
+          "stemZh": "虽然路途很______ (danger)，但是他继续前行。"
         },
         {
           "id": "73",
@@ -4616,7 +4623,8 @@ window.JINAN_PAPERS.push({
               "hurt badly 伤得/疼得严重",
               "on foot 步行"
             ]
-          }
+          },
+          "stemZh": "在他的晚年，他的双腿疼得______ (bad)，因为他步行去过很多地方。"
         },
         {
           "id": "74",
@@ -4636,7 +4644,8 @@ window.JINAN_PAPERS.push({
               "no longer 不再",
               "carry 抬；搬运"
             ]
-          }
+          },
+          "stemZh": "他再也不能走路了，______他仍然请别人抬着他，希望完成自己的旅行。"
         },
         {
           "id": "75",
@@ -4655,7 +4664,8 @@ window.JINAN_PAPERS.push({
               "experience 经历（可数）/ 经验（不可数）",
               "lead to 通向；带来"
             ]
-          }
+          },
+          "stemZh": "他的______ (experience) 表明，做你热爱的事能带来了不起的成果。"
         }
       ],
       "translation": [

@@ -54,7 +54,7 @@
     A: "第 2、3 段提到了九个标志，还说到衣服尺码的 S、M、L，都是具体的例子。",
     B: "Sign 1、Sign 2 里的数字只是标志的编号。作者没有用一串数字来说明标志。",
     C: "原文讲的是每个标志是什么意思（means），没有专门讲为什么要有这些标志。",
-    D: "原文只有两个问句，都是问读者的，一个在第 3 段最后，一个在第 4 段。介绍标志时没有靠提问。" },
+    D: "原文只有两个问句，都是问读者的，一个在第 3 段最后，一个在第 4 段。作者介绍标志主要靠举例子，不是靠提问。" },
   k: "写作方法：看中间两段怎么写",
   e: "容易错选 B，因为文章里有 1、2、3 这些数字。但那只是编号，不是用数字来介绍标志。" },
 "30": {
@@ -74,9 +74,9 @@
 "31": {
   ask: "问的是：电影院着火了，哪个标志能带你快点离开。先在第 3 段找写着“出口”和“火灾”的那一句，再去看图。",
   m: [
-    ["题目|leave","要找的就是它",12,"the way out","题目说要 leave（离开）。离开就要找 the way out（出去的出口）。原文说标志 7 就是出口，上面写着 EXIT。","离开","出去的出口"],
-    ["题目|catches a fire","说的是同一件事",12,"fires","题目说电影院 catches a fire（着火）。原文说的紧急情况里正好有 fires（火灾）。","着火","火灾"],
-    ["12|this","指的是",12,"the way out","this（这）指的是前半句说的事：哪里是入口，哪里是出口。原文说，在火灾这样的紧急情况下，弄清楚这一点非常重要。着火时要出去，就要找出口。","这","出去的出口"] ],
+    ["题目|leave","要找的就是它",12,"the way out","题目说要 leave（离开）。离开就要找 the way out（出去的出口）。原文说标志 7 就是出口。看图，标志 7 上写着 EXIT。","离开","出去的出口"],
+    ["题目|catches a fire","说的是同一件事",12,"fires","题目说电影院 catches a fire（着火）。电影院也是一种建筑物。原文说到建筑物里的紧急情况，正好举了 fires（火灾）。","着火","火灾"],
+    ["12|this","指的是",12,"the way out","this（这）指的是前半句说的事：哪里是入口，哪里是出口。原文说，在火灾这样的紧急情况下，这一点非常重要。着火时要出去，就要找出口。","这#2","出去的出口"] ],
   l: "着火时要离开，就要找出口标志 EXIT，也就是标志 7。它是图 C，所以选 C。",
   w: {
     A: "图 A 是标志 4。它提醒人们减速，当心正在过马路的行人（people crossing the road），不能带人离开电影院。",
@@ -86,7 +86,7 @@
   k: "细节理解：找着火时用的标志",
   e: "容易错选 D，因为 ENTER 和 EXIT 都写在门口。ENTER 是“进入”，EXIT 才是“出口”。" },
 "32": {
-  ask: "问的是：这篇短文的四段是怎样安排的。先弄清每一段在做什么，再看哪个图画得一样。箭头表示先后，括号里的几段是并列的。",
+  ask: "问的是：这篇短文的四段是怎样安排的。先弄清每一段在做什么，再选图。①②③④ 就是第 1、2、3、4 段，箭头表示先后。同一个括号里的几段是并列的，图上画成并排。",
   m: [
     ["题目|the structure","先引出话题",3,"learn some common ones","第 1 段说，我们来学习一些常见的标志吧。这里还没有讲具体的标志，只是告诉大家下面要讲什么。所以 ① 单独放在最前面。","结构","学习一些常见的标志"],
     ["题目|the structure","讲街道上的",4,"On the street","第 2 段开头是 On the street（在街道上），讲的是街道上的标志。","结构","在街道上"],
@@ -117,7 +117,7 @@
 "34": {
   ask: "注意题目里有 NOT（不能）。要找的是第 2 段里没有说到的那一项。把四个选项一个一个和第 2 段核对。",
   m: [
-    ["A|walks slowly and gently","能找到",9,"walk at a gentle (轻柔的) speed","第 2 段说，Digby 学会了以轻柔的速度行走。A 选项说它走路又慢又轻柔，说的就是这个，能找到。","走路又慢又轻柔","以轻柔的速度行走"],
+    ["A|walks slowly and gently","能找到",9,"walk at a gentle (轻柔的) speed","第 2 段说，Digby 学会了以轻柔的速度行走。速度轻柔，就是走得不快，也很轻。A 选项说它走路又慢又轻柔，说的就是这个，能找到。","走路又慢又轻柔","以轻柔的速度行走"],
     ["B|helps Patel get books from shelves","能找到",10,"helps Patel get books from shelves","第 2 段说，它还帮 Patel 从架子上取书。B 选项和原文说的一样，能找到。","帮 Patel 从架子上取书","帮 Patel 从架子上取书"],
     ["C|helps Patel with shopping","能找到",10,"pick out clothes when he goes shopping","第 2 段说，Patel 购物时，Digby 帮他挑选衣服。这就是在帮他购物，能找到。","帮 Patel 购物","在他购物时帮他挑选衣服"],
     ["D|takes Patel to school","原文没说学校",9,"lead Patel along the streets","第 2 段只说 Digby 带着 Patel 沿街前行，没有说带他去学校，也没有说 every day（每天）。这一项找不到。","送 Patel 去学校","带着 Patel 沿街前行"] ],
@@ -154,13 +154,13 @@
     A: "导盲马能工作将近 40 年，导盲犬大约能工作 8 年，和第 4 段一致。",
     B: "第 1 段说 Digby 是 the first guide horse in England（英国第一匹导盲马），不是美国第一匹。American（美国的）只说它是一匹美国马。",
     C: "第 3 段说，Digby 进不了办公室，被带进去时会撞倒东西，Patel 才不得不（has to）和它告别。他还觉得失去了一位朋友，不是不喜欢它。",
-    D: "only at home（只在家里）错了。Digby 带 Patel 沿街前行，后来还帮助盲人参观伦敦的一些著名景点（well-known places in London）。" },
+    D: "only（只）说错了。Digby 不只在家里帮忙。它带 Patel 沿街前行（along the streets），后来还帮助盲人参观伦敦的一些著名景点（well-known places in London）。" },
   k: "判断正误：把选项和原文核对",
   e: "容易错选 B，因为原文有 American horse（美国马），也有 first guide horse（第一匹导盲马）。但“第一匹”说的是在英国。" },
 "37": {
   ask: "问的是：哪一个最适合当这篇短文的标题。先看每一段都在写谁，再看它有什么特别的地方。",
   m: [
-    ["D|Digby","全文写的就是它",4,"Digby","第 1 段从这一句开始介绍 Digby。后面几段写它接受训练、帮助 Patel、和 Patel 告别。标题里就要有它。","Digby","Digby"],
+    ["D|Digby","全文写的就是它",4,"Digby","第 1 段从这一句开始介绍 Digby。后面两段写它接受训练、帮助 Patel、和 Patel 告别。标题里就要有它。","Digby","Digby"],
     ["5|It","指的是",4,"Digby","It（它）指的就是上一句里的 Digby。所以“英国第一匹导盲马”说的就是 Digby。","它","Digby"],
     ["D|Special","特别在这里",5,"the first guide horse in England","Digby 是 the first guide horse in England（英国第一匹导盲马）。“第一匹”，说明它很特别。","特别的","英国第一匹导盲马"],
     ["D|Guide Horse","后面还在写它",16,"gets a new role","第 3 段说，Digby 离开 Patel 以后有了一个新角色，去帮助别的盲人。可见文章一直在写这匹导盲马，不是只写 Patel。","导盲马","有了一个新角色"] ],
@@ -171,14 +171,14 @@
     C: "只有第 2 段说到 Digby 接受了大量训练（receives lots of training），没有教大家怎样训练。",
     D: "名字 Digby、身份 Guide Horse（导盲马）、特点 Special（特别的）都说到了，能包括全文。" },
   k: "选标题：写的是谁，有什么特点",
-  e: "容易错选 C，因为第 2 段提到了 training（训练）。但那只是一句话，不是全文的内容。" },
+  e: "容易错选 C，因为第 2 段提到了 training（训练）。但训练只在第 2 段说到，全文不是在教大家怎样训练。" },
 "38": {
   ask: "这一空在第 1 段的最后。上一句说学生需要睡多久，后面两段说学生睡得晚、起得早。要选的句子得把这两部分连起来。",
   z: "但大多数中国学生睡眠不足",
   m: [
     ["E|But","转折",1,"usually need eight to ten hours' sleep at night","上一句说，学生通常每晚需要 8 到 10 个小时的睡眠，这是应该睡的时间。E 用 But（但）一转，说实际上没有睡够。","但","通常每晚需要 8 到 10 个小时的睡眠"],
     ["E|do not get enough sleep","后面说到原因",5,"have to get up before six every morning","第 2 段说，成千上万的学生每天早上不到六点就得起床。起得这么早，睡眠就容易不足。","睡眠不足","每天早上不到六点就得起床"],
-    ["E|do not get enough sleep","后面说到坏处",6,"without (没有) a good night's sleep","第 3 段说，晚上没睡好，学生可能会更容易疲劳。后面一直在讲睡不好这件事，所以第 1 段要先把“睡眠不足”说出来。","睡眠不足","晚上没睡好"] ],
+    ["E|do not get enough sleep","后面说到坏处",6,"without (没有) a good night's sleep","第 3 段说，晚上没睡好，学生可能会更容易疲劳。后面两段都和睡觉有关，所以第 1 段要先把“睡眠不足”说出来。","睡眠不足","晚上没睡好"] ],
   l: "应该睡 8 到 10 个小时，但实际睡不够，后面再接着讲这件事，所以填 E。",
   w: {
     A: "“养成良好的学习习惯很重要”说的是学习习惯，上一句说的是要睡多久，接不上。它填在第 42 空。",
@@ -249,7 +249,7 @@
   l: "好的学习习惯很重要，所以聪明的学生从不学到很晚，前后连得上，填 A。",
   w: {
     A: "“良好的学习习惯”和下一句的 never study late（从不学习到很晚）说的是一类事，也能接上 So（所以）。",
-    B: "它说的是不要看电视看到太晚。下一句说的是不学习到很晚，一个是看电视，一个是学习，接不上。它是多出来的选项。",
+    B: "它说的是要早点睡，不要看电视看到太晚。下一句说的是不学习到很晚。一个是看电视，一个是学习，接不上。它是多出来的选项。",
     C: "“他们认为自己的孩子学习非常努力”说的是家长的想法，推不出“所以学生从不学习到很晚”。它填在第 39 空。",
     D: "它说的是熬夜的原因，推不出“所以聪明的学生从不学习到很晚”。它填在第 41 空。",
     E: "“大多数中国学生睡眠不足”，推不出“所以聪明的学生从不学习到很晚”。它填在第 38 空。",
@@ -320,12 +320,12 @@
   k: "选标题：看第一句",
   e: "" },
 "47": {
-  ask: "要给这一段短文选标题。先看是谁在说话，再看他想做什么。",
+  ask: "要给这一段短文选标题。先看是谁在说话，再看这个人想做什么。",
   m: [
     ["B|My","说话的人",29,"I'm Li Xuan from Jinan","这一段是李轩在说自己的事，开头就是 I'm Li Xuan from Jinan（我是来自济南的李轩）。所以标题里用 My（我的）。","我","我是来自济南的李轩"],
     ["B|Dream","就是这个词",30,"dream of","这一句说 I dream of being a painter（我梦想成为一名画家）。B 选项里的 Dream 也是“梦想”。","梦想","梦想"],
     ["B|Job","就是这个职业",30,"a painter","a painter 是“一名画家”。画家是一种 Job（职业）。","职业","一名画家"],
-    ["B|Dream","最后又说一次",33,"I can be a good painter in the future","最后一句说，他相信自己将来能成为一名优秀的画家。整段都在讲他的梦想。","梦想","将来我能成为一名优秀的画家"] ],
+    ["B|Dream","最后又说一次",33,"I can be a good painter in the future","最后一句说，李轩相信自己将来能成为一名优秀的画家。整段都在讲李轩的梦想。","梦想","将来我能成为一名优秀的画家"] ],
   l: "李轩梦想成为画家，画家是一种职业，所以标题选 B：我梦想的职业。",
   w: {
     A: "这一段没有说机器人，讲的是李轩想当画家。",
@@ -370,7 +370,7 @@
   m: [
     ["____","下一句的回答",7,"Yes","下一句先回答 Yes（有的）。能用 Yes 回答，说明问的是“有没有、是不是”这样的问题。","","有的"],
     ["D|vegetables","西红柿是蔬菜",7,"some tomatoes","服务员接着说，汤里有 some tomatoes（一些西红柿）。西红柿是蔬菜，所以顾客问的是有没有 vegetables（蔬菜）。","蔬菜","一些西红柿"],
-    ["7|it","指的是",6,"the beef soup","回答最后的 it 指的是 the beef soup（牛肉汤）。in it 就是“在牛肉汤里”。所以问的是牛肉汤里有什么。","汤","牛肉汤#2"] ],
+    ["7|it","指的是",6,"beef soup","回答最后的 it，指的是本句前面顾客刚说的 beef soup（牛肉汤）。in it 就是“在牛肉汤里”。所以问的是牛肉汤里有什么。","汤","牛肉汤"] ],
   l: "服务员回答“有的，汤里有一些西红柿”，所以顾客问的是“牛肉汤里有蔬菜吗”，选 D。",
   w: {
     A: "specials 是“特色菜”。如果问特色菜，服务员就该介绍特色菜。可服务员说的是汤里有西红柿。",
@@ -408,11 +408,11 @@
   k: "补全对话：付钱时说的话",
   e: "容易错选 D，因为看到了 Thank you（谢谢您）。但谢谢在这一空的后面，不能先说“不客气”。" },
 "53": {
-  z: "刷成",
+  z: "刷",
   m: [
     ["____","要变的是颜色",3,"the same color as the vase","这位女士想让卧室变成 the same color as the vase（和花瓶一样的颜色）。让房间变颜色，就要刷漆。","","和花瓶一样的颜色"],
     ["____","做这件事的人",4,"Some painters","下一句来的人是 Some painters（一些油漆匠）。painter 是“油漆匠”，就是由 paint（刷漆）加 er 变来的。油漆匠做的事就是刷漆。","","一些油漆匠"],
-    ["____","就是这个词",12,"painted","最后 Peter 说 I painted the vase（我刷的是花瓶）。painted 是 paint 的过去式，说的也是刷漆。","","刷的"] ],
+    ["____","就是这个词",12,"painted","最后 Peter 说 I painted the vase（我刷的是花瓶）。painted 是 paint 的过去式，说的也是刷漆。","","刷"] ],
   l: "想让卧室变颜色，来做这件事的又是油漆匠，所以是给卧室刷漆，选 paint（刷）。",
   r: "paint 是动词。前面的 wants to（想要做）里有 to，后面的动词用原形，所以是 paint，不加 s，也不加 ed。",
   w: {
@@ -432,13 +432,13 @@
   r: "close 在这里是副词“接近”，修饰动词 comes。come close 是固定的说法，意思是“接近、差一点做到”。enough（足够）要放在 close 的后面。",
   w: {
     A: ["adv.","easily find… 很容易找到……","She can easily find a good painter in this city.","在这座城市，她能{很容易地}找到一位好油漆匠。","“没有人来得足够容易”，意思说不通，也没有说到颜色像不像。"],
-    B: ["adv.","come close 接近；come close to… 接近……","My answer came close, but it was not quite right.","我的答案很{接近}，但不完全对。","“没有一个人调得足够接近”，说的是颜色不够像，和“没有让女士满意”对得上。"],
+    B: ["adv.","come close 接近；come close to… 接近……","My guess came close, but it was not quite right.","我的猜测很{接近}，但不完全对。","“没有一个人调得足够接近”，说的是颜色不够像，和“没有让女士满意”对得上。"],
     C: ["adv.","run quickly 跑得快","The painter washed his brushes quickly after work.","这位油漆匠下班后{很快地}洗好了刷子。","这里说的是颜色准不准，不是调得快不快。"],
-    D: ["adv.","come near 走近；near the door 在门附近","She sat near enough to see the small flowers on the vase.","她坐得够{近}，能看清花瓶上的小花。","near 多说地方离得近。这里说的是颜色很像，要用 come close。"] },
+    D: ["adv.","come near 走近；near the door 在门附近（这里作介词）","She sat near enough to see the small flowers on the vase.","她坐得够{近}，能看清花瓶上的小花。","near 多说地方离得近。这里说的是颜色很像，要用 come close。"] },
   k: "副词辨析：come close 是接近",
   e: "容易错选 D，因为 near 和 close 都有“近”的意思。near 多说地方近，说“差一点做到”要用 come close。" },
 "55": {
-  z: "成功了",
+  z: "成功",
   m: [
     ["he","指的是",5,"a painter named Peter","本句的 he（他），指的是前面来的 a painter named Peter（一位名叫 Peter 的油漆匠）。","他","一位名叫 Peter 的油漆匠"],
     ["____","他说能做到的事",6,"he can mix the color right","上一句说，Peter 很自信，说自己能把颜色调准。本句就要说他有没有做到。","","自己能把颜色调准"],
@@ -446,7 +446,7 @@
   l: "Peter 说能做到，后来女士很满意，说明他成功了，所以选 succeeds（成功）。",
   r: "succeeds 是谓语动词，主语是 he。这个故事用一般现在时来讲，主语 he 是“他”，动词后面要加 s：succeed 变成 succeeds。",
   w: {
-    A: ["v.","succeed in doing sth. 成功做到某事","When she works hard, she always succeeds in the end.","只要努力，她最后总会{成功}。","“他成功了”，和下一句“对结果很满意”对得上。"],
+    A: ["v.","succeed in doing sth. 成功做到某事","When she works hard, she always succeeds in the end.","只要她努力，最后总会{成功}。","“他成功了”，和下一句“对结果很满意”对得上。"],
     B: ["v.","finish doing sth. 做完某事","Peter finishes his work at five every afternoon.","Peter 每天下午五点{做完}工作。","finish 只说做完了，没有说做得好不好。女士满意，是因为他做成了。"],
     C: ["v.","lose one's way 迷路；lose a game 输掉比赛","My brother often loses his keys at school.","我弟弟常常在学校{弄丢}钥匙。","lose 是“失去、输掉”。Peter 让女士很满意，不是输了。"],
     D: ["v.","leave home 离家；leave for… 动身去……","My father leaves home for work at seven every morning.","我爸爸每天早上七点{离开}家去上班。","如果 Peter 离开了，女士就不会对结果满意，也不会给他钱。"] },
@@ -462,8 +462,8 @@
   w: {
     A: ["n.","read books 看书；a book about… 一本关于……的书","He keeps a lot of books in his bedroom.","他在卧室里放了很多{书}。","文章没有说到书。感谢油漆匠，一般不会给很多书。"],
     B: ["n.","make money 挣钱；spend money on… 在……上花钱","She spends a lot of money on beautiful vases.","她花很多{钱}买漂亮的花瓶。","富有的女士给油漆匠很多钱来感谢他，合情合理。"],
-    C: ["n.","fresh vegetables 新鲜蔬菜","My mother buys fresh vegetables in the market every morning.","妈妈每天早上在市场买新鲜的{蔬菜}。","文章没有说到蔬菜。感谢油漆匠，一般不会给很多蔬菜。"],
-    D: ["n.","have a lot of energy 有很多精力","Children have a lot of energy after a good sleep.","好好睡一觉以后，孩子们有很多{精力}。","精力是自己身上的，不能拿来送给别人。"] },
+    C: ["n.","fresh vegetables 新鲜蔬菜","My mother buys fresh vegetables at the market every morning.","妈妈每天早上在市场买新鲜的{蔬菜}。","文章没有说到蔬菜。感谢油漆匠，一般不会给很多蔬菜。"],
+    D: ["n.","have a lot of energy 有很多精力","Children have a lot of energy after a good night's sleep.","晚上睡个好觉以后，孩子们有很多{精力}。","精力是自己身上的，不能拿来送给别人。"] },
   k: "名词辨析：给什么来感谢他",
   e: "容易错选 D，因为 a lot of energy（很多精力）很常见。但精力不能“给”别人当谢礼。" },
 "57": {
@@ -489,12 +489,12 @@
   l: "许多年以后，儿子问起从前的事，After 又能放在时间前面，所以选 After（在……以后）。",
   r: "After 是介词，和后面的 many years 连在一起，说明事情发生的时间。它在句子开头，所以第一个字母大写。",
   w: {
-    A: ["adv.","two years later 两年后；see you later 回头见","Three years later, the painter came back to the town.","三年{后}，那位油漆匠回到了镇上。","later 要放在时间的后面，说 many years later，不能放在 many years 前面。"],
+    A: ["adv.","two years later 两年后；see you later 回头见","Three years later, the painter came back to the town.","三年{后}，那位油漆匠回到了镇上。","和 many years（许多年）这样的一段时间连用时，later 要放在后面，说 many years later，不能放在 many years 前面。"],
     B: ["adv.","two days ago 两天前","My parents bought this house ten years ago.","我爸妈十年{前}买了这座房子。","ago 也要放在时间的后面。它的意思是“以前”，和故事往后发展也对不上。"],
     C: ["prep.","before dinner 晚饭前","Please wash your hands and face before dinner.","晚饭{前}请洗手洗脸。","before 是“在……以前”。儿子问的是已经过去的事，应该是许多年以后。"],
     D: ["prep.","after school 放学后；after + 一段时间 ……以后","After a few days, she got used to her new room.","几天{以后}，她习惯了自己的新房间。","After many years 是“许多年以后”，位置和意思都对。"] },
   k: "介词辨析：after 放在时间前面",
-  e: "容易错选 A，因为 later 也是“以后”。但 later 要放在时间后面，说 many years later。" },
+  e: "容易错选 A，因为 later 也是“以后”。但和一段时间连用时，later 要放在后面，说 many years later。" },
 "59": {
   z: "怎么",
   m: [
@@ -513,7 +513,7 @@
   z: "花瓶",
   m: [
     ["____","两样要一样颜色",10,"those walls to match the vase","儿子问，怎么让那些墙和花瓶配得那么完美。要让两样东西颜色一样，有两个办法：改墙的颜色，或者改花瓶的颜色。","","那些墙和花瓶配得"],
-    ["____","这就是换个角度",13,"in a different light","文章最后说，要 in a different light（换个角度）看问题。别人都想着调出墙的颜色，Peter 换了个角度，去改花瓶的颜色。","","换个角度"],
+    ["____","这就是换个角度",13,"in a different light","文章最后说，如果 in a different light（换个角度）看问题，问题也许会更容易解决。别人都想着调出墙的颜色，Peter 换了个角度，去改花瓶的颜色。","","换个角度"],
     ["13|it","指的是",13,"the problem","最后一句里的 it 指的是 the problem（问题）。在这个故事里，问题就是怎样让墙和花瓶的颜色一样。","问题","问题#2"],
     ["____","这样做很容易",11,"Easy","Peter 说 Easy（很简单）。把墙的颜色调得和花瓶一样很难，把花瓶刷成墙的颜色就容易多了。","","很简单"] ],
   l: "Peter 换了个角度，没有让墙去配花瓶，而是把花瓶刷了，所以选 vase（花瓶）。",
@@ -567,11 +567,11 @@ zw: {
   "sec-5|12|total": "一共",
   "sec-5|13|amount": "一共",
   "sec-5|15|meal": "",
-  "sec-6|3|paint": "刷成",
+  "sec-6|3|paint": "刷",
   "sec-6|4|mix": "调#1",
   "sec-6|5|come along": "来了",
   "sec-6|10|get sth. to do": "让",
-  "sec-6|10|match": "配得",
+  "sec-6|10|match": "配",
   "sec-6|13|in a different light": "换个角度",
   "sec-8-g1|3|from ... to ...": "至",
   "sec-8-g1|4|welcome": "欢迎",

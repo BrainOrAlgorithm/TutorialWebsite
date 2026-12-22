@@ -4468,7 +4468,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "67",
-          "stem": "\"One day, some young boys came to ______ (I) door, hoping to read storybooks together.\"",
+          "stem": "\"One day, some young boys came to ______ (I) door, hoping to read storybooks together.",
           "answer": "my",
           "accept": [
             "my"
@@ -4483,11 +4483,11 @@ window.JINAN_PAPERS.push({
               "storybook n. 故事书"
             ]
           },
-          "stemZh": "“有一天，几个小男孩来到______ (I) 家门口，希望能一起读故事书。”"
+          "stemZh": "“有一天，几个小男孩来到______ (I) 家门口，希望能一起读故事书。"
         },
         {
           "id": "68",
-          "stem": "\"...hoping to read storybooks together. ______, I find they can't read very well.\"",
+          "stem": "______, I find they can't read very well.\"",
           "answer": "However",
           "accept": [
             "However"
@@ -4502,7 +4502,7 @@ window.JINAN_PAPERS.push({
               "however adv. 然而"
             ]
           },
-          "stemZh": "“……希望能一起读故事书。______，我发现他们读得不太好。”"
+          "stemZh": "______，我发现他们读得不太好。”"
         },
         {
           "id": "69",
@@ -4525,7 +4525,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "70",
-          "stem": "Every day, lots of children come to her club to read books. She ______ (teach) them the pronunciation and helps them with difficult words.",
+          "stem": "She ______ (teach) them the pronunciation and helps them with difficult words.",
           "answer": "teaches",
           "accept": [
             "teaches"
@@ -4541,7 +4541,7 @@ window.JINAN_PAPERS.push({
               "help sb. with sth. 在某方面帮助某人"
             ]
           },
-          "stemZh": "每天都有许多孩子来到她的俱乐部读书。她______ (teach) 他们发音，并帮助他们攻克难词。"
+          "stemZh": "她______ (teach) 他们发音，并帮助他们攻克难词。"
         },
         {
           "id": "71",
@@ -4561,7 +4561,7 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；亲自"
             ]
           },
-          "stemZh": "为了让学习更有趣，她还亲自为______ 4 到 11 岁的孩子写了一些书。"
+          "stemZh": "为了让学习更有趣，她还亲自为 4 到 11 岁（______ 4 to 11 years old）的孩子写了一些书。"
         },
         {
           "id": "72",
@@ -4626,7 +4626,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "75",
-          "stem": "\"I can always ______ (stay) right beside the children, cheering them on every step of the way.\"",
+          "stem": "I can always ______ (stay) right beside the children, cheering them on every step of the way.\"",
           "answer": "stay",
           "accept": [
             "stay"
@@ -4642,7 +4642,7 @@ window.JINAN_PAPERS.push({
               "cheer sb. on 为某人加油"
             ]
           },
-          "stemZh": "“我可以一直______ (stay) 在孩子们身边，为他们前进的每一步加油鼓劲。”"
+          "stemZh": "我可以一直______ (stay) 在孩子们身边，为他们前进的每一步加油鼓劲。”"
         }
       ],
       "handout": {

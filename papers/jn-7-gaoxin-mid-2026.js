@@ -4477,7 +4477,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "第 66 空：She ______ (live) in the countryside (乡下) …",
+          "stem": "She ______ (live) in the countryside (乡下) with (67) ______ (she) grandparents.",
           "answer": "lives",
           "accept": [
             "lives"
@@ -4493,11 +4493,11 @@ window.JINAN_PAPERS.push({
               "countryside n. 乡村"
             ]
           },
-          "stemZh": "第 66 空：她……______ (live) 在乡下。"
+          "stemZh": "她和（67）______ (she) 祖父母一起______ (live) 在乡下。"
         },
         {
           "id": "67",
-          "stem": "第 67 空：… in the countryside with ______ (she) grandparents.",
+          "stem": "She (66) ______ (live) in the countryside (乡下) with ______ (she) grandparents.",
           "answer": "her",
           "accept": [
             "her"
@@ -4513,11 +4513,11 @@ window.JINAN_PAPERS.push({
               "her pron. 她的"
             ]
           },
-          "stemZh": "第 67 空：……和______ (she) 祖父母一起……在乡下。"
+          "stemZh": "她和______ (she) 祖父母一起（66）______ (live) 在乡下。"
         },
         {
           "id": "68",
-          "stem": "第 68 空：My friend and her husband ______ (be) in Beijing.",
+          "stem": "My friend and her husband ______ (be) in Beijing.",
           "answer": "are",
           "accept": [
             "are"
@@ -4533,11 +4533,11 @@ window.JINAN_PAPERS.push({
               "be in Beijing 在北京"
             ]
           },
-          "stemZh": "第 68 空：我的朋友和她丈夫______ (be) 在北京。"
+          "stemZh": "我的朋友和她丈夫______ (be) 北京。"
         },
         {
           "id": "69",
-          "stem": "第 69 空：Lucy loves her grandma and spends most of her time ______ (stay) with her.",
+          "stem": "Lucy loves her grandma and spends most of her time ______ (stay) with her.",
           "answer": "staying",
           "accept": [
             "staying"
@@ -4553,11 +4553,11 @@ window.JINAN_PAPERS.push({
               "stay with 和……待在一起"
             ]
           },
-          "stemZh": "第 69 空：Lucy 爱她的奶奶，大部分时间都和奶奶______ (stay) 在一起。"
+          "stemZh": "Lucy 爱她的奶奶，大部分时间都和奶奶______ (stay) 在一起。"
         },
         {
           "id": "70",
-          "stem": "第 70 空：And she really wants ______ (do) something to thank her.",
+          "stem": "And she really wants ______ (do) something to thank her.",
           "answer": "to do",
           "accept": [
             "to do"
@@ -4573,11 +4573,11 @@ window.JINAN_PAPERS.push({
               "thank v. 感谢"
             ]
           },
-          "stemZh": "第 70 空：而且她很想______ (do) 点什么来感谢奶奶。"
+          "stemZh": "而且她很想______ (do) 点什么来感谢奶奶。"
         },
         {
           "id": "71",
-          "stem": "第 71 空：One morning, Ms Lin takes breakfast to ______ (Lucy) room, …",
+          "stem": "One morning, Ms Lin takes breakfast to ______ (Lucy) room, (72) ______ she can't find her granddaughter.",
           "answer": "Lucy's",
           "accept": [
             "Lucy's"
@@ -4593,11 +4593,11 @@ window.JINAN_PAPERS.push({
               "breakfast n. 早餐"
             ]
           },
-          "stemZh": "第 71 空：一天早上，林女士把早餐送到______ (Lucy) 房间，……"
+          "stemZh": "一天早上，林女士把早餐送到 ______ (Lucy) 房间，（72）______她找不到孙女。"
         },
         {
           "id": "72",
-          "stem": "第 72 空：… takes breakfast to … room, ______ she can't find her granddaughter.",
+          "stem": "One morning, Ms Lin takes breakfast to (71) ______ (Lucy) room, ______ she can't find her granddaughter.",
           "answer": "but",
           "accept": [
             "but"
@@ -4613,11 +4613,11 @@ window.JINAN_PAPERS.push({
               "granddaughter n. 孙女"
             ]
           },
-          "stemZh": "第 72 空：……把早餐送到……房间，______她找不到孙女。"
+          "stemZh": "一天早上，林女士把早餐送到 （71）______ (Lucy) 房间，______她找不到孙女。"
         },
         {
           "id": "73",
-          "stem": "第 73 空：\"Lucy, where are you?\" \"I'm ______ the kitchen.\"",
+          "stem": "\"I'm ______ the kitchen.\"",
           "answer": "in",
           "accept": [
             "in"
@@ -4633,11 +4633,11 @@ window.JINAN_PAPERS.push({
               "in the kitchen 在厨房里"
             ]
           },
-          "stemZh": "第 73 空：“Lucy，你在哪儿？”“我______厨房呢。”"
+          "stemZh": "“我______厨房呢。”"
         },
         {
           "id": "74",
-          "stem": "第 74 空：… Lucy says and takes a hamburger (汉堡) with some ______ (vegetable) to her grandma.",
+          "stem": "Lucy says and takes a hamburger (汉堡) with some ______ (vegetable) to her grandma.",
           "answer": "vegetables",
           "accept": [
             "vegetables"
@@ -4653,11 +4653,11 @@ window.JINAN_PAPERS.push({
               "hamburger n. 汉堡"
             ]
           },
-          "stemZh": "第 74 空：……Lucy 说着，把一个夹着一些______ (vegetable) 的汉堡拿给了奶奶。"
+          "stemZh": "Lucy 说着，把一个夹着一些______ (vegetable) 的汉堡拿给了奶奶。"
         },
         {
           "id": "75",
-          "stem": "第 75 空：What ______ nice girl!",
+          "stem": "What ______ nice girl!",
           "answer": "a",
           "accept": [
             "a"
@@ -4673,7 +4673,7 @@ window.JINAN_PAPERS.push({
               "nice adj. 好的；友好的"
             ]
           },
-          "stemZh": "第 75 空：多好的______女孩啊！"
+          "stemZh": "多好的（What ______ nice）女孩啊！"
         }
       ],
       "handout": {

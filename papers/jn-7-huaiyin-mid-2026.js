@@ -4087,7 +4087,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "第 66 空：I ______ (be) a student from Canada.",
+          "stem": "I ______ (be) a student from Canada.",
           "answer": "am",
           "accept": [
             "am"
@@ -4103,11 +4103,11 @@ window.JINAN_PAPERS.push({
               "student n. 学生"
             ]
           },
-          "stemZh": "第 66 空：我______ (be) 一名来自加拿大的学生。"
+          "stemZh": "我______ (be) 一名来自加拿大的学生。"
         },
         {
           "id": "67",
-          "stem": "第 67 空：It is dark blue with ______ orange circle on it.",
+          "stem": "It is dark blue with ______ orange circle on it.",
           "answer": "an",
           "accept": [
             "an"
@@ -4123,11 +4123,11 @@ window.JINAN_PAPERS.push({
               "orange adj. 橙色的"
             ]
           },
-          "stemZh": "第 67 空：它是深蓝色的，上面有______橙色的圆圈。"
+          "stemZh": "它是深蓝色的，上面有______橙色的圆圈。"
         },
         {
           "id": "68",
-          "stem": "第 68 空：I like it ______ blue is my favourite colour.",
+          "stem": "I like it ______ blue is my favourite colour.",
           "answer": "because",
           "accept": [
             "because",
@@ -4145,11 +4145,11 @@ window.JINAN_PAPERS.push({
               "favourite colour 最喜欢的颜色"
             ]
           },
-          "stemZh": "第 68 空：我喜欢它，______蓝色是我最喜欢的颜色。"
+          "stemZh": "我喜欢它，______蓝色是我最喜欢的颜色。"
         },
         {
           "id": "69",
-          "stem": "第 69 空：I usually put it ______ my locker when I am at school.",
+          "stem": "I usually put it ______ my locker when I am at school.",
           "answer": "in",
           "accept": [
             "in",
@@ -4166,11 +4166,11 @@ window.JINAN_PAPERS.push({
               "usually adv. 通常"
             ]
           },
-          "stemZh": "第 69 空：我在学校的时候，通常把它放______我的储物柜。"
+          "stemZh": "我在学校的时候，通常把它放在我的储物柜______。"
         },
         {
           "id": "70",
-          "stem": "第 70 空：It's ______ (Linda) bag.",
+          "stem": "It's ______ (Linda) bag.",
           "answer": "Linda's",
           "accept": [
             "Linda's"
@@ -4186,11 +4186,11 @@ window.JINAN_PAPERS.push({
               "bag n. 包"
             ]
           },
-          "stemZh": "第 70 空：那是______ (Linda) 书包。"
+          "stemZh": "那是______ (Linda) 书包。"
         },
         {
           "id": "71",
-          "stem": "第 71 空：Rabbits are ______ (she) favourite.",
+          "stem": "Rabbits are ______ (she) favourite.",
           "answer": "her",
           "accept": [
             "her"
@@ -4206,11 +4206,11 @@ window.JINAN_PAPERS.push({
               "favourite n. 最喜爱的人或物"
             ]
           },
-          "stemZh": "第 71 空：兔子是______ (she) 最爱。"
+          "stemZh": "兔子是______ (she) 最爱。"
         },
         {
           "id": "72",
-          "stem": "第 72 空：She ______ (have) a green schoolbag with a picture of a rabbit on it.",
+          "stem": "She ______ (have) a green schoolbag with a picture of a rabbit on it.",
           "answer": "has",
           "accept": [
             "has"
@@ -4226,11 +4226,11 @@ window.JINAN_PAPERS.push({
               "schoolbag n. 书包"
             ]
           },
-          "stemZh": "第 72 空：她______ (have) 一个绿色的书包，上面有一幅兔子的图画。"
+          "stemZh": "她______ (have) 一个绿色的书包，上面有一幅兔子的图画。"
         },
         {
           "id": "73",
-          "stem": "第 73 空：She can ______ (draw) beautiful pictures when she is free.",
+          "stem": "She can ______ (draw) beautiful pictures when she is free.",
           "answer": "draw",
           "accept": [
             "draw"
@@ -4246,11 +4246,11 @@ window.JINAN_PAPERS.push({
               "free adj. 空闲的"
             ]
           },
-          "stemZh": "第 73 空：她有空的时候能______ (draw) 漂亮的图画。"
+          "stemZh": "她有空的时候能______ (draw) 漂亮的图画。"
         },
         {
           "id": "74",
-          "stem": "第 74 空：She draws very ______ (good).",
+          "stem": "She draws very ______ (good).",
           "answer": "well",
           "accept": [
             "well"
@@ -4266,11 +4266,11 @@ window.JINAN_PAPERS.push({
               "draw v. 画"
             ]
           },
-          "stemZh": "第 74 空：她画得非常______ (good)。"
+          "stemZh": "她画得非常______ (good)。"
         },
         {
           "id": "75",
-          "stem": "第 75 空：She thinks it's a good way to show her ideas and make ______ (friend).",
+          "stem": "She thinks it's a good way to show her ideas and make ______ (friend).",
           "answer": "friends",
           "accept": [
             "friends"
@@ -4287,7 +4287,7 @@ window.JINAN_PAPERS.push({
               "idea n. 想法"
             ]
           },
-          "stemZh": "第 75 空：她认为这是一个表达自己想法、结交______ (friend) 的好方法。"
+          "stemZh": "她认为这是一个表达自己想法、结交______ (friend) 的好方法。"
         }
       ],
       "handout": {

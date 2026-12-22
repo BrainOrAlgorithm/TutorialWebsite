@@ -121,13 +121,13 @@
   m: [
     ["D|tried by himself","就是妈妈说的",17,"test (试验) it yourself","第 4 段里，小马想起了妈妈的话：不亲自试一试，就永远不会知道。D 选项的 tried by himself（自己试了试），就是照妈妈的话去做。","自己试了试","亲自试一试"],
     ["题目|cross the river","他是这样做的",18,"walked carefully into the river","第 5 段用 So（于是）开头，说小马小心翼翼地走进了河里。他是自己走进去的。","过河","小心翼翼地走进了河里"],
-    ["D|walked through it safely","完全一样",20,"walked through it safely","这一句说他安全地蹚过了河，和 D 选项一字不差。it（它）指的是第 5 段第一句里的 the river（河）。","安全地蹚过了河","安全地蹚过了河"] ],
+    ["D|walked through it safely","完全一样",20,"walked through it safely","这一句说他安全地蹚过了河，和 D 选项的后半句一字不差。it（它）指的是第 5 段第一句里的 the river（河）。","安全地蹚过了河","安全地蹚过了河"] ],
   l: "小马自己走进河里去试，最后安全地蹚过了河，所以选 D。",
   w: {
     A: "原文没有说请牛驮他，他只问了牛河水深不深（Is the river deep）。",
     B: "原文说他 wanted to go back（想回去）。后来他想起了妈妈的话，就走进了河里，没有回家。",
     C: "松鼠说河水很深（very deep），但小马最后还是蹚过了河（walked through it safely）。",
-    D: "和原文的 walked through it safely（安全地蹚过了河）一字不差，他也是自己去试的。" },
+    D: "后半句和原文的 walked through it safely（安全地蹚过了河）一字不差。前半句也对，他是自己走进河里去试的。" },
   k: "细节理解：看故事的结尾",
   e: "容易错选 B，因为原文有 go back（回去），但前面是 wanted to（想要），他只是想，没有真的回去。" },
 "30": {
@@ -208,7 +208,7 @@
     ["A|with your parents","文中说过",4,"talking about it with your parents","第 2 段说，心里不开心时，和父母聊一聊能帮你把事情看得更清楚。A 选项正是和父母在一起。","和父母一起","和父母聊一聊"],
     ["A|Taking an evening walk","可以在",13,"outside in nature","第 3 段说，在户外的大自然中更容易敞开心扉，因为你会感到放松，也更专注。散步也可以在户外，边走边聊。","晚间散步","在户外的大自然中"],
     ["B|sitting far away from each other","意思相反",11,"brings people closer","第 3 段说，一起吃饭能拉近人们之间的距离。B 选项却让大家彼此坐得远远的，正好相反。","彼此坐得远远地","拉近人们之间的距离"] ],
-  l: "晚间散步可以和父母在一起，又在户外，人也放松，适合聊天，所以选 A。",
+  l: "晚间散步能和父母在一起，又能在户外，人也放松，适合聊天，所以选 A。",
   w: {
     A: "和父母在一起，又能在户外放松地走一走，和文中说的好办法最像。",
     B: "原文说一起吃饭能 brings people closer（拉近人们之间的距离），坐得远远的正好相反。",
@@ -279,7 +279,7 @@
   l: "后面说“另一次机会”，说明前面有一次没有成功，所以选 B：这次考试没通过，不要放弃。",
   w: {
     A: "它说生活中不可能没有困难，但没有说哪一次没成功，和 another chance（另一次机会）对不上。它是多出来的选项。",
-    B: "fail（没通过）和 this time（这次），正好和后面的 another chance（另一次机会）相配。",
+    B: "fail to pass（没通过）和 this time（这次），正好和后面的 another chance（另一次机会）相配。",
     C: "They（他们）指的是第 5 段的 my parents（父母），本段没有提到父母。它填在第 40 空。",
     D: "本段讲的是相信自己、更加努力，没有讲向别人求助。它是多出来的选项。",
     E: "它也是鼓励的话，但没有说到失败，和 another chance（另一次机会）对不上。它填在第 37 空。",
@@ -342,7 +342,7 @@
   l: "Nancy 要晒太阳，还要有海滩，只有 A 两样都有，所以选 A。",
   w: {
     A: "这里有 warm sunshine（温暖的阳光）和 beautiful beaches（美丽的海滩），两样都有。",
-    B: "这里讲的是冰和雪（Ice and Snow World），没有海滩。",
+    B: "这里讲的是冰和雪（Ice and Snow World），没有说到海滩。",
     C: "这里有长江（The Yangtze River），可以乘船，但没有说到海滩。",
     D: "这里讲的是平遥古城（Pingyao Ancient City），没有说到海滩。",
     E: "这里讲的是黄山和云海（the Sea of Clouds），没有说到海滩。",
@@ -402,7 +402,7 @@
   l: "Linda 直接说了天气是什么样的，所以问句是“天气怎么样”，选 A。",
   w: {
     A: "What's … like 用来问“怎么样”。问天气怎么样，正好回答“阳光明媚，很暖和”。",
-    B: "它问的是气温，一般要回答多少度。sunny（阳光明媚）说的是天气，不是气温。",
+    B: "它问的是气温，一般要回答多少度。Linda 说的是 sunny and warm（阳光明媚，很暖和），没有说多少度。",
     C: "它问的是玩得开不开心，要先回答 Yes（是）或 No（不）。Linda 说的是天气。",
     D: "它问的是喜不喜欢，要先回答 Yes（是）或 No（不）。Linda 直接说了天气是什么样的。" },
   k: "补全对话：问天气",
@@ -411,7 +411,7 @@
   ask: "这一空接在“我正在读《花木兰》”后面，还是 Linda 说的话。要选的句子要和读这个故事有关，还要让 Lucy 听了说 Cool（真酷）。",
   z: "我正努力多了解一些中文",
   m: [
-    ["D|trying to know more about Chinese","和这件事有关",7,"reading a story named Hua Mulan","本句前半部分说，Linda 正在读《花木兰》。这是一个中国的故事。读中国的故事，可以多了解中文，两句话接得上。","正努力多了解一些中文","正在读一个名叫《花木兰》的故事"],
+    ["D|trying to know more about Chinese","和这件事有关",7,"reading a story named Hua Mulan","空格前面，Linda 说自己正在读《花木兰》。这是一个中国的故事。读中国的故事，可以多了解中文，两句话接得上。","正努力多了解一些中文","正在读一个名叫《花木兰》的故事"],
     ["____","下一句的回应",8,"Cool","下一句 Lucy 听完就说 Cool（真酷）。Linda 说自己在努力多了解中文，Lucy 这样夸她很自然。","","真酷"] ],
   l: "正在读中国的故事，又在努力多了解中文，两句话意思连得上，所以选 D。",
   w: {
@@ -533,7 +533,7 @@
     C: ["v.","find sth. 找到某物；find out 查明","Can you help me find my red pencil?","你能帮我{找到}我的红铅笔吗？","前面刚说天空中没有彩虹，她找不到。"],
     D: ["v.","match… with… 把……和……配对","Please match the pictures with the right words.","请把图片和正确的单词{配对}。","“配对”要有两样东西。这里只有彩虹，意思说不通。"] },
   k: "动词辨析：看后面的 drawing",
-  e: "容易错选 C，因为奶奶说要看到彩虹，但天空中没有彩虹，她只能自己画。" },
+  e: "容易错选 C，因为奶奶说看到彩虹时，雨很快就会停。但天空中没有彩虹，Lily 找不到，只能自己画。" },
 "57": {
   z: "举",
   m: [
@@ -559,7 +559,7 @@
   w: {
     A: ["adv.","two days ago 两天前","I saw a rainbow in the park two days ago.","两天{前}，我在公园里看到了一道彩虹。","ago 是从现在往前算。这里要从举画的时候往后算，不能用它。"],
     B: ["adv.","two hours later 两小时以后","Two hours later, the rain stopped and we went out.","两个小时{以后}，雨停了，我们出了门。","some time later 是“过了一段时间”，正好接上前面举画的事。"],
-    C: ["adv.","very soon 很快；soon after… ……之后不久","The rain will stop soon, so don't worry.","雨{很快}就会停，所以别担心。","soon 是“很快”，不能放在 some time（一段时间）后面表示“过了一段时间”。"],
+    C: ["adv.","very soon 很快；soon after… ……之后不久","Lunch will be ready soon, so please wash your hands.","午饭{很快}就好，请去洗手吧。","soon 是“很快”，不能放在 some time（一段时间）后面表示“过了一段时间”。"],
     D: ["adv.","and then 然后；just then 就在那时","We had lunch first and then went to the park.","我们先吃了午饭，{然后}去了公园。","then 是“然后”，不能放在 some time（一段时间）后面表示“过了一段时间”。"] },
   k: "副词辨析：later 和 ago",
   e: "容易错选 A。some time ago 是“前些时候”，从现在往前算。故事里接着往后讲，要用 later。" },
@@ -567,7 +567,7 @@
   z: "真正的",
   m: [
     ["____","和这个不一样",17,"her picture","上一句说，Lily 开始把 her picture（她的画）放回盒子里。画上的彩虹是她自己画的，不是真的。","","她的画"],
-    ["____","它出现在",18,"in the sky","本句说，这道彩虹在 in the sky（天空中）。天空中的彩虹不是画出来的，是真正的彩虹。","","天空中"] ],
+    ["____","它出现在",18,"in the sky","本句说，这道彩虹是 in the sky（在天空中）的。天空中的彩虹不是画出来的，是真正的彩虹。","","天空中"] ],
   l: "前面是画出来的彩虹，这里是天空中的彩虹，要说它是真的，所以选 real（真正的）。",
   r: "real 是形容词，放在名词 rainbow（彩虹）前面，说明这是什么样的彩虹。",
   w: {
@@ -588,7 +588,7 @@
   w: {
     A: ["adj.","an exciting trip 一次令人兴奋的旅行","We watched an exciting football match on TV last night.","昨晚我们在电视上看了一场{令人兴奋的}足球赛。","彩虹出来了，可以出去踢足球了，这个消息正是令人兴奋的。"],
     B: ["adj.","an interesting book 一本有趣的书","Grandpa told me an interesting story about his school days.","爷爷给我讲了一个{有趣的}故事，说的是他上学时的事。","“有趣的”是说有意思。Lily 一直想出去玩，现在快能去了，用“令人兴奋的”更合适。"],
-    C: ["adj.","a meaningful day 有意义的一天","Helping the old people was a meaningful thing for us.","帮助老人对我们来说是一件{有意义的}事。","“有意义的”是说很有价值。原文没有说看到彩虹有什么价值，只说到 happy（高兴）。"],
+    C: ["adj.","a meaningful day 有意义的一天","Helping old people was a meaningful experience for all of us.","帮助老人对我们大家来说是一次{有意义的}经历。","“有意义的”是说很有价值。原文没有说看到彩虹有什么价值，只说到 happy（高兴）。"],
     D: ["adj.","colourful flowers 色彩鲜艳的花","The children made colourful paper flowers for their teacher.","孩子们给老师做了{色彩鲜艳的}纸花。","彩虹是彩色的，但空格后面是 news（消息），消息没有颜色。"] },
   k: "形容词辨析：什么样的消息",
   e: "容易错选 D，因为彩虹有很多颜色，但这里说的是 news（消息），不是彩虹。" },
@@ -623,7 +623,7 @@ zw: {
   "sec-1-g2|4|talk about": "聊一聊",
   "sec-1-g2|8|amazing": "很棒",
   "sec-1-g2|10|be busy with": "忙于",
-  "sec-1-g2|11|close": "拉近",
+  "sec-1-g2|11|close": "近",
   "sec-1-g2|12|try to do": "尽量",
   "sec-1-g2|17|such as": "比如",
   "sec-1-g2|21|themselves": "自己",

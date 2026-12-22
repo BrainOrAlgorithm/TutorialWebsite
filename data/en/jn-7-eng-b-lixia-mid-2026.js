@@ -7,7 +7,7 @@
     ["A|Small plants","清单里有",7,"Small plants","清单里写着 Small plants（小植物）。A 选项在清单里，不能选。","小植物","小植物"],
     ["C|Colourful stones","清单里有",7,"Colourful stones","清单里写着 Colourful stones（五颜六色的石头）。C 选项在清单里，不能选。","五颜六色的石头","五颜六色的石头"],
     ["D|A hot glue gun","清单里有",7,"A hot glue gun","清单的最后一样就是 A hot glue gun（一把热熔胶枪）。D 选项在清单里，不能选。","一把热熔胶枪","一把热熔胶枪"] ],
-  l: "A、C、D 三样清单里都有，只有纸花找不到。题目问的是“不在”，所以选 B。",
+  l: "A、C、D 三样清单里都有，只有 Paper flowers（纸花）找不到。题目问的是“不在”，所以选 B。",
   w: {
     A: "清单里有 Small plants（小植物），所以不能选。",
     B: "清单里没有 Paper flowers（纸花）这一样，正好是题目要找的“不在”清单里的东西。",
@@ -37,7 +37,7 @@
   l: "原文直接说了放石头的用处，就是让水排走，所以选 D。",
   w: {
     A: "原文没有说石头能给植物提供养分，只说它 helps water run away（有助于水排走）。",
-    B: "石头是五颜六色的，但原文说的用处是 helps water run away（有助于水排走），不是好看。",
+    B: "先放石头的用处，原文写的是 helps water run away（有助于水排走）。小贴士说的 a special look（独特造型），是尝试不同石头和植物的效果，不是先放石头的原因。",
     C: "让茶杯干净靠的是第一步的清洗（Wash your teacup），不是靠放石头。",
     D: "和原文的 helps water run away（有助于水排走）意思一样。" },
   k: "细节理解：找放石头的用处",
@@ -48,7 +48,7 @@
     ["C|This activity","指的是",2,"This DIY mini-garden","C 选项的 This activity（这项活动），指的就是短文里讲的做迷你小花园这件事。","这项活动","这个 DIY 迷你小花园"],
     ["C|have fun","意思一致",2,"very fun","短文一开头就说，这个迷你小花园 very fun（非常有趣）。做有趣的事，就能体验乐趣。","体验乐趣","非常有趣"],
     ["C|kids","从这里看出",16,"ask your mom or dad to help","短文没有直接写“给孩子做”。但是小贴士说，可以请你的爸爸或妈妈帮忙。需要爸爸妈妈帮忙的人，多半是孩子。","孩子们","请爸爸或妈妈帮忙"] ],
-  l: "这个活动很有趣，还提醒读者可以请爸爸妈妈帮忙，可见是给孩子玩的，所以选 C。",
+  l: "短文说这个小花园很有趣，小贴士又说可以请爸爸或妈妈帮忙。可见它是给孩子玩的，所以选 C。",
   w: {
     A: "原文用的是 an old teacup（一个旧茶杯），选项说“必须用新茶杯”，正好相反。",
     B: "原文没有说植物不需要水，只说放石头 helps water run away（有助于水排走）。",
@@ -75,7 +75,7 @@
     ["题目|at the beginning of the story","就看这一段",1,"a small squirrel named Zip","故事的第 1 段先介绍了小松鼠 Zip。题目问的是故事开头，所以就在这一段里找。","在故事开头","一只名叫 Zip 的小松鼠"],
     ["2|He","指的是",1,"a small squirrel named Zip","第二句开头的 He（他），指的就是第一句说的小松鼠 Zip。所以第二句说的是 Zip 的感受。","他","一只名叫 Zip 的小松鼠"],
     ["C|Sad","就是这个词",2,"feels sad","这一句说他 often feels sad（常常感到难过）。C 选项用的就是 sad 这个词。","难过的","感到难过"],
-    ["2|feels sad","后面说了原因",3,"he is too small","后面一句说，Zip 觉得自己普普通通，因为他个头太小了。这就是他难过的原因。","感到难过","他个头太小了"] ],
+    ["2|feels sad","后面说了原因",3,"he is too small","后面一句说，Zip 觉得自己普普通通，因为他个头太小了。从这里可以看出他为什么难过。","感到难过","他个头太小了"] ],
   l: "第 1 段直接说他常常感到难过，所以选 C。",
   w: {
     A: "第 1 段没有说 Zip 兴奋。他开心地跳舞（dances happily）是第 6 段的事，不是开头。",
@@ -119,7 +119,7 @@
   m: [
     ["____","前面在道谢",22,"Thank you, Zip","上一句是“谢谢你，Zip”。说话的是 Zoom，因为 Zip 帮他拿回了帽子。道谢以后，接着说的应该是夸奖的话。","","谢谢你，Zip"],
     ["____","动作很友好",23,"a warm hug","说完这句话，Zoom 给了 Zip 一个温暖的拥抱。可见他说的是好话，不是批评的话。","","一个温暖的拥抱"],
-    ["A|Your body","说的就是",19,"he is nimble","Your body（你的身躯）说的是 Zip 的身体。第 5 段说，他不高大，但是很灵活，所以能轻松跳上树枝。","你的身躯","他很灵活"],
+    ["A|Your body","说的就是",19,"he is nimble","Your body（你的身躯）说的是 Zip 的身体。第 5 段说，他不强壮也不高大，但很灵活。他能轻松跳上树枝，靠的就是这样的身体。","你的身躯","他很灵活"],
     ["____","后面说的道理",25,"being small is not a bad thing","后面说，Zip 终于明白，个头小并不是一件坏事。可见 Zoom 的话是在夸他小小的身体有用。","","个头小并不是一件坏事"] ],
   l: "Zoom 在道谢，也在夸 Zip 的身体有用，所以选 A：你的身躯就是你的力量。",
   w: {
@@ -143,7 +143,7 @@
     C: "“熟能生巧”说的是多练习。原文没有说 Zip 练习过什么。",
     D: "和最后一句的 everyone is special and different（每个人都是独特而不同的）意思一致。" },
   k: "故事的道理：看最后一句",
-  e: "容易错选 B，因为故事里小松鼠帮了大忙，但 the best（最棒的）说得太满，原文说的是每个人都特别。" },
+  e: "容易错选 B，因为故事里小松鼠帮了大忙，但 the best（最棒的）说得太满，原文说的是每个人都独特而不同。" },
 "31": {
   ask: "问的是：2016 年，是什么让大芬村走红的。先在文章里找 2016 年和“走红”。",
   m: [
@@ -206,14 +206,14 @@
   ask: "问的是：大芬村的未来会怎么样。先看最后一段，那里连着问了几个问题，最后一句给了回答。",
   m: [
     ["题目|future","问的就是以后",23,"next","future 是“未来”。最后一段问，大芬村 next（下一步）会变成什么样，说的就是未来。","未来","下一步"],
-    ["24|it","指的是",22,"Dafen village","这个问句里的 it（它），指的是这一段第一句说的 Dafen village（大芬村）。","它","大芬村"],
+    ["24|it","指的是",22,"Dafen village","最后一段问：Will it keep changing?（它会继续变化吗？）。it（它）指的是这一段第一句说的 Dafen village（大芬村）。","它","大芬村"],
     ["C|unknown","意思一致",26,"Only time can tell","最后一句说，唯有时间能给出答案。这就是说，现在还没有人知道结果，也就是“未知”。","未知","唯有时间能给出答案"],
-    ["C|changing","从这里看出",22,"opening a new and exciting story","这一段第一句说，大芬村正在开启一个崭新而精彩的故事。可见它现在正在变化。","变化","开启一个崭新而精彩的故事"] ],
+    ["C|changing","从这里看出",24,"keep changing","最后一段问，大芬村会不会 keep changing（继续变化）。能说“继续”，就说明它现在正在变化。这一段第一句也说，它正在开启一个崭新而精彩的故事。","变化","继续变化"] ],
   l: "村子正在变化，以后会怎样还不知道，所以选 C。",
   w: {
     A: "原文是问句 Or will it be forgotten?（还是会被遗忘？）。这是在问，没有说很快就会被遗忘。",
     B: "原文说大芬村越来越受欢迎（more and more popular），没有说会成为最好的去处。",
-    C: "“未知”对应 Only time can tell（唯有时间能给出答案），“变化”对应正在开启新的故事。",
+    C: "“未知”对应 Only time can tell（唯有时间能给出答案），“变化”对应 keep changing（继续变化）。",
     D: "原文说剩下的画坊 no longer sell cheap copies（不再售卖廉价复制品），和选项相反。" },
   k: "推断未来：看最后一段",
   e: "容易错选 A，因为看到了 forgotten（被遗忘），却没有看清那是一个问句。" },
@@ -242,7 +242,7 @@
     A: "原文说 67.38% 的中国人口 often（经常）午睡，正好对应题目。",
     B: "30.49% 是 sometimes（有时）午睡的人，不是经常午睡的人。",
     C: "2.13% 是 never（从不）午睡的人，和“经常”相反。",
-    D: "60% 出自第 5 段 2022 年的另一项调查，说的是山西、重庆、安徽和广东，不是艾媒咨询的数据。" },
+    D: "60% 出自第 5 段 2022 年的另一项调查，原文是 more than 60%（超过 60%）。它说的是山西、重庆、安徽和广东，不是艾媒咨询的数据。" },
   k: "细节理解：找对应的数字",
   e: "容易错选 B，因为几个数字写在同一句里。要看清数字后面是 often、sometimes 还是 never。" },
 "38": {
@@ -293,7 +293,7 @@
   m: [
     ["____","接着这一句",5,"the same in some ways","上一句说，海豚和人类在某些方面是相同的。到底哪些方面相同，还没有说，所以接下来要带大家去了解。","","在某些方面是相同的"],
     ["B|them","指的是",5,"dolphins","B 选项里的 them（它们），指的是上一句里的 dolphins（海豚）。","它们","海豚"],
-    ["____","引出后面的内容",7,"Dolphins can talk to each other","下面紧跟着第一个小标题：海豚能彼此交谈。后面的三个小标题都在讲海豚，正好就是要“了解”的内容。","","海豚能彼此交谈"] ],
+    ["____","引出后面的内容",7,"Dolphins can talk to each other","下面紧跟着第一个小标题：海豚能彼此交谈。后面一共有三个小标题，都在讲海豚，正好就是要“了解”的内容。","","海豚能彼此交谈"] ],
   l: "前面说有相同的地方，后面开始一条一条讲海豚，所以填 B：让我们一起来了解一下它们吧。",
   w: {
     A: "“海豚喜欢一起玩耍”只是第 3 段的内容，填在第 43 空。",
@@ -309,7 +309,7 @@
   ask: "这一空在第 2 段中间。先看这一段的小标题在讲什么，再看上一句和下一句说的是什么。",
   z: "它们还会用声音和肢体语言来交流",
   m: [
-    ["____","小标题在提示",7,"talk to each other","这一段的小标题说，海豚能彼此交谈。所以这一段的每一句都和“交谈”有关。","","彼此交谈"],
+    ["____","小标题在提示",7,"talk to each other","这一段的小标题说，海豚能彼此交谈。所以这一段主要讲的就是海豚怎样交谈，要选的句子也要和“交谈”有关。","","彼此交谈"],
     ["C|They","指的是",11,"Dolphins","C 选项里的 They（它们），指的是前面说的 Dolphins（海豚）。","它们","海豚"],
     ["C|also","再补充一点",12,"talk about many things","上一句说，海豚会谈论许多事情，讲的是“谈什么”。C 选项用 also（还）再补充一点，讲的是“用什么来谈”。","还","谈论许多事情"],
     ["C|talk","下一句接着说",14,"dolphin conversation","conversation 是“对话”，和 talk（交流）说的是同一件事。下一句接着说，人类要听懂海豚的对话不容易。","交流","海豚的对话"] ],
@@ -322,14 +322,14 @@
     E: "“制订计划”和这一段讲的交谈没有关系，填在第 4 段的第 44 空。",
     F: "这一段没有讲渔民和捕鱼。它填在第 4 段的第 45 空。",
     G: "“睡觉时慢慢地游动”和交谈没有关系，是多出来的选项。" },
-  k: "七选五：整段都在讲交谈",
-  e: "容易错选 E，因为它也用 They both（两者都）开头，但这一段讲的是交谈，不是制订计划。" },
+  k: "七选五：小标题说的是交谈",
+  e: "容易错选 E，因为它也用 They（它们）开头，但这一段讲的是交谈，不是制订计划。" },
 "43": {
   ask: "这一空单独占一行，是第 3 段的小标题。小标题要能概括这一段，所以先看第 3 段讲了什么。",
   z: "海豚喜欢一起玩耍",
   m: [
     ["A|play together","就是这个词",20,"playing together","第 3 段最后一句说到 playing together（一起玩耍）。A 选项的 play together 是同一个说法。","一起玩耍","一起玩耍"],
-    ["A|play together","说的是同一件事",18,"play games with other dolphins","这一句说，它们常常和别的海豚一起玩游戏。这就是一起玩耍。","一起玩耍","一起玩游戏"],
+    ["A|play together","说的是同一件事",18,"play games with other dolphins","这一句说，它们常常和其他海豚一起玩游戏。这就是一起玩耍。","一起玩耍","其他海豚一起玩游戏"],
     ["18|They","指的是",17,"Dolphins","这一句开头的 They（它们），指的是它前面那一句开头的 Dolphins（海豚）。","它们","海豚"],
     ["____","写法一样",21,"Dolphins are good at teamwork","下一个小标题是“海豚擅长团队合作”，用 Dolphins（海豚）开头。A 选项也用 Dolphins 开头，写法一样。","","海豚擅长团队合作"] ],
   l: "第 3 段讲的都是海豚在一起玩，所以小标题填 A：海豚喜欢一起玩耍。",
@@ -474,16 +474,16 @@
 "52": {
   z: "跟着",
   m: [
-    ["____","爸爸不能走路",7,"the wheelchair","第 2 段说，爸爸从床上下到轮椅上。He（他）指的就是爸爸。坐着轮椅，就不能用 walks（步行）。","","轮椅"],
+    ["____","爸爸坐着轮椅",7,"the wheelchair","第 2 段说，爸爸从床上下到轮椅上。He（他）指的就是爸爸。坐着轮椅，就不能用 walks（步行）。","","轮椅"],
     ["____","Sam 在催他",8,"Hurry, Dad","Sam 催爸爸快点去吃早饭。所以是 Sam 带头去厨房，爸爸跟着他。","","快点，爸爸"],
     ["____","后面直接接人",10,"Sam","这一空后面直接就是 Sam 这个人，中间没有别的词。follow 后面可以直接接人，意思是“跟着某人”。","","Sam"] ],
   l: "爸爸坐着轮椅，跟在 Sam 后面去厨房，所以选 follows（跟着）。",
   r: "follows 是谓语动词，主语是 Dad。这个故事用一般现在时来讲，主语是一个人，所以动词加 s。",
   w: {
-    A: ["v.","look at 看；look after 照顾","He looks at his son with a warm smile.","他带着温暖的微笑{看着}儿子。","look 后面要加 at 才能接人，“看 Sam 穿过走廊”也没有说到爸爸在动。"],
+    A: ["v.","look at 看；look after 照顾","He looks at his son with a warm smile.","他带着温暖的微笑{看}着儿子。","look 后面要加 at 才能接人，“看 Sam 穿过走廊”也没有说到爸爸在动。"],
     B: ["v.","walk to… 步行去……","My father walks to work with his friend every morning.","爸爸每天早上和朋友一起{步行}去上班。","爸爸坐着轮椅（wheelchair），不是走着去厨房的。"],
     C: ["v.","follow sb. 跟着某人","The little dog follows me everywhere in the house.","小狗在家里到处{跟着}我。","爸爸跟着 Sam 去厨房，后面直接接人，意思也通顺。"],
-    D: ["v.","turn on 打开；turn around 转过身","He turns the wheelchair and goes back to the kitchen.","他{转动}轮椅，回到厨房。","“转动 Sam”，意思说不通。"] },
+    D: ["v.","turn on 打开；turn around 转过身","He turns the wheelchair around and goes back to the kitchen.","他把轮椅{转}过来，回到厨房。","“转动 Sam”，意思说不通。"] },
   k: "动词辨析：看前面的轮椅",
   e: "容易错选 B，因为去厨房一般要走路，但前面说了爸爸坐在 wheelchair（轮椅）上。" },
 "53": {
@@ -497,7 +497,7 @@
     A: ["n.","make a plan 制订计划","We have many plans for the coming summer holiday.","我们对即将到来的暑假有很多{计划}。","钓鱼、看电影都是今天可以做的事，也就是计划。"],
     B: ["n.","follow the rules 遵守规则","There are many rules in the school library.","学校图书馆里有很多{规则}。","钓鱼、看电影不是规则，回答对不上。"],
     C: ["n.","read books 读书","Dad often buys me books about animals.","爸爸常给我买关于动物的{书}。","爸爸和 Sam 的回答里没有说到书。"],
-    D: ["n.","healthy food 健康的食物","Mum cooks different food for us every weekend.","妈妈每个周末给我们做不同的{食物}。","爸爸和 Sam 回答的是去做什么，不是吃什么。"] },
+    D: ["n.","healthy food 健康的食物","Mum cooks healthy food for us every weekend.","妈妈每个周末给我们做健康的{食物}。","爸爸和 Sam 回答的是去做什么，不是吃什么。"] },
   k: "名词辨析：看后面的回答",
   e: "容易错选 D，因为前面在说松饼，但后面回答的是钓鱼和看电影，不是吃的东西。" },
 "54": {
@@ -511,7 +511,7 @@
   w: {
     A: ["v.","fly to… 飞往……","A little bird flies over the zoo every morning.","每天早上有一只小鸟从动物园上空{飞}过。","英语里不用 heart flies 说失望，Sam 这时是不开心的。"],
     B: ["v.","open the door 开门","The zoo opens at nine o'clock every morning.","动物园每天早上九点{开门}。","“心打开了”不是失望的意思，和后面的不开心对不上。"],
-    C: ["v.","have a rest 休息一下","The panda rests under a big tree after lunch.","午饭后，熊猫在大树下{休息}。","“心休息了”，意思说不通。"],
+    C: ["v.","rest for a while 休息一会儿","The panda rests under a big tree after lunch.","午饭后，熊猫在大树下{休息}。","“心休息了”，意思说不通。"],
     D: ["v.","one's heart falls 心一沉（很失望）；fall down 摔倒","My heart falls when I hear the bad news.","听到这个坏消息，我的心{一沉}。","“心一沉”就是很失望，和后面的不开心一致。"] },
   k: "动词辨析：heart falls 表示失望",
   e: "容易只知道 fall 是“摔倒、落下”，不知道 heart falls 是“心一沉”，说的是很失望。" },
@@ -519,14 +519,14 @@
   z: "重要",
   m: [
     ["____","非去不可",24,"must go to work","爸爸前面说 I must go to work（我必须去工作）。must 是“必须”。今天是父亲节也必须去，可见这项工作很重要。","","必须去工作"],
-    ["this work","后面才说明白",41,"She is going to have babies","this work（这项工作）是什么，第 8 段才说明白：照顾快要生宝宝的大熊猫。She（她）指的是大熊猫元宝。这件事不能等。","这项工作","她快要生宝宝了"] ],
+    ["this work","后面才说明白",41,"She is going to have babies","this work（这项工作）是什么，第 8 段才说明白：照顾快要生宝宝的大熊猫。She（她）指的是大熊猫元宝。可见这项工作很要紧。","这项工作","她快要生宝宝了"] ],
   l: "父亲节也必须去做的工作，一定很重要，所以选 important（重要的）。",
   r: "important 是形容词，放在 is 后面，说明 this work（这项工作）怎么样。前面有 very（非常），形容词用原来的样子。",
   w: {
     A: ["adj.","be interesting to sb. 对某人来说有趣","This book about pandas is very interesting to me.","这本关于熊猫的书对我来说很{有趣}。","爸爸在说明为什么必须去，“有趣”不是必须去的理由。"],
     B: ["adj.","be important to sb. 对某人很重要","Family is the most important thing in my life.","家庭是我生命中最{重要}的东西。","因为工作重要，父亲节也必须去，前后意思通顺。"],
     C: ["adj.","a boring movie 无聊的电影","The movie is so boring that I fall asleep.","这部电影太{无聊}了，我都睡着了。","工作无聊，就更不用在父亲节赶去做，意思不通。"],
-    D: ["adj.","in danger 有危险","It is dangerous to play near the deep river.","在深河边玩耍很{危险}。","爸爸做的是给熊猫喂药、照顾宝宝，原文没有说到危险。"] },
+    D: ["adj.","a dangerous animal 危险的动物","It is dangerous to play near the deep river.","在深河边玩耍很{危险}。","爸爸做的是给熊猫喂药、照顾宝宝，原文没有说到危险。"] },
   k: "形容词辨析：为什么必须去工作",
   e: "容易错选 A，觉得和动物在一起很有趣，但爸爸这里说的是为什么必须去。" },
 "56": {
@@ -609,7 +609,7 @@
   m: [
     ["____","喂的东西是",46,"warm formula","这一空后面的 warm formula 是“温热的配方奶”。奶是给宝宝喝的，所以是“喂”。","","温热的配方奶"],
     ["them","指的是",45,"two small pink panda babies","本句的 them（它们），指的是上一句里的两只小小的粉色熊猫宝宝。刚出生的宝宝要人来喂。","它们","两只小小的粉色熊猫宝宝"],
-    ["____","前后写法一样",46,"cleans","and（并且）前面的动词是 cleans（擦拭干净），加了 s。这一空和它的主语都是 He（他），所以也加 s。","","擦拭干净"] ],
+    ["____","前后写法一样",46,"cleans","and（并且）前面的动词是 cleans（擦拭干净），加了 s。这一空和 cleans 的主语都是 He（他），所以也加 s。","","擦拭干净"] ],
   l: "给熊猫宝宝喂温热的配方奶，所以选 feeds（喂）。",
   r: "feeds 是谓语动词，和 cleans 用 and 连在一起，主语都是 He（爸爸）。这个故事用一般现在时来讲，主语是他，所以 feed 加 s。",
   w: {
@@ -630,7 +630,7 @@
   w: {
     A: ["adv.","eat healthily 健康地饮食","We should eat healthily and exercise every day.","我们应该{健康地}饮食，每天锻炼。","“健康地看着”，意思说不通。"],
     B: ["adv.","shout angrily 生气地大喊","The man shouts angrily at the naughty boys.","那个男人{生气地}朝淘气的男孩们大喊。","下一句说 Sam 笑了，他很高兴，没有生气。"],
-    C: ["adv.","rain heavily 雨下得很大","It is raining heavily, so we stay at home.","雨下得{很大}，所以我们待在家里。","heavily 说的是雨大、东西重，不能说明怎样看。"],
+    C: ["adv.","rain heavily 雨下得很大","It is raining heavily, so we stay at home.","雨下得{很大}，所以我们待在家里。","heavily 常用来说雨、雪下得大，不能说明怎样看。"],
     D: ["adv.","listen carefully 仔细听","Dad looks at the sick animal carefully every morning.","爸爸每天早上{仔细地}查看生病的动物。","仔细地看着可爱的宝宝，意思通顺，和高兴的心情也一致。"] },
   k: "副词辨析：怎样看熊猫宝宝",
   e: "" },
@@ -638,7 +638,7 @@
   z: "超级英雄",
   m: [
     ["____","前面说过这个词",17,"superhero stories","第 3 段说，They（他们俩）都爱看超级英雄故事，指的是 Sam 和爸爸。所以 Sam 用 superhero 来夸爸爸。","","超级英雄故事"],
-    ["____","爸爸做的事",45,"holds two small pink panda babies","第 8 段说，爸爸给元宝喂了药，一小时后就抱着两只熊猫宝宝。Sam 看到了这些，觉得爸爸很了不起。","","怀里抱着两只小小的粉色熊猫宝宝"],
+    ["____","爸爸做的事",45,"holds two small pink panda babies","第 8 段说，爸爸给元宝喂了药，一小时后就抱着两只熊猫宝宝。爸爸做了这么了不起的事，所以 Sam 用超级英雄来夸他。","","怀里抱着两只小小的粉色熊猫宝宝"],
     ["____","正在夸爸爸",50,"the best Father's Day ever","上一句 Sam 说，这是有史以来最棒的父亲节。他很高兴，接着说的就是夸爸爸的话。","","有史以来最棒的父亲节"] ],
   l: "Sam 爱看超级英雄故事，现在觉得爸爸就是超级英雄，所以选 superhero。",
   r: "superhero 是可数名词，放在 my（我的）后面。这里说的是爸爸一个人，所以用单数，不加 s。",
@@ -675,7 +675,7 @@
     A: ["n.","ask a question 问问题","He asks me a question about the baby pandas.","他问了我一个关于熊猫宝宝的{问题}。","下一句说的是美好的记忆，不是问题。"],
     B: ["n.","a birthday gift 生日礼物","I made a small gift for my dad.","我给爸爸做了一件小{礼物}。","美好的记忆就像父亲节送给他的一份礼物，前后意思一致。"],
     C: ["n.","a football match 足球比赛","We watched a football match with Dad last night.","昨晚我们和爸爸一起看了一场足球{比赛}。","看足球赛是前年的事，这个父亲节没有看比赛。"],
-    D: ["n.","take one's order 记下某人点的菜","The waiter takes our order with a smile.","服务员微笑着接了我们的{订单}。","这里没有人买东西或点菜，和美好的记忆也没有关系。"] },
+    D: ["n.","take one's order 记下某人点的菜","The waiter takes our order with a smile.","服务员微笑着记下我们{点的菜}。","这里没有人买东西或点菜，和美好的记忆也没有关系。"] },
   k: "名词辨析：指的是美好的记忆",
   e: "容易错选 C，因为前面说到看足球赛，但那是前年的事，不是这个父亲节的事。" },
 "66": {
@@ -696,7 +696,7 @@
     ["____","说话的人是",5,"Mrs Goines","这几句话是 Goines 夫人说的。她说小男孩来到“我的”门口，指的是她自己家的门。","","Goines 夫人"] ],
   l: "后面有名词 door（门），要说“我的门”，所以填 my（我的）。",
   r: "my 是“我的”，放在名词 door 前面，说明是谁的门。I 是“我”，作主语时用；后面有名词时，I 要变成 my。",
-  k: "人称代词：名词前面用 my",
+  k: "物主代词：名词前面用 my",
   e: "容易填 me 或 mine。me 后面不接名词，mine 后面也不再接名词，只有 my 可以放在 door 前面。" },
 "68": {
   ask: "这一空没有给词，要自己想。先看上一句和本句的意思是一样还是相反，再看空格后面的逗号。",
@@ -726,8 +726,8 @@
   m: [
     ["She","指的是",5,"Mrs Goines","本句的 She（她）指的是 Goines 夫人。She 是一个人，是单数。","她","Goines 夫人"],
     ["____","说明时间",7,"Every day","上一句用 Every day（每天）开头，说的是每天都有的事。每天做的事用一般现在时。","","每天"],
-    ["____","后面的词加了s",8,"helps","and（并且）后面的动词是 helps（帮助），已经加了 s。这一空和它的主语都是 She，写法也要一样。","","帮助"] ],
-  l: "主语 She 是单数，又是每天的事，动词要用加 s 的形式，所以填 teaches（教）。",
+    ["____","后面的词加了s",8,"helps","and（并且）后面的动词是 helps（帮助），已经加了 s。这一空和 helps 的主语都是 She，写法也要一样。","","帮助"] ],
+  l: "主语 She 是单数，说的又是每天的事，动词要加 s 或 es。teach 以 ch 结尾，要加 es，所以填 teaches（教）。",
   r: "teaches 是谓语动词，主语是 She。一般现在时里，主语是“他、她、它”时，动词要加 s。teach 以 ch 结尾，要加 es。",
   k: "一般现在时：主语是她，动词加 es",
   e: "容易写成 teachs。teach 以 ch 结尾，要加 es，不能只加 s。" },
