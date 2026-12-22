@@ -1,0 +1,10 @@
+jn-7-eng-a-shizhong-mid-2025: 197 clips, 191 pass at once
+  seed 1: 6 tried, 1 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN jn-7-eng-a-shizhong-mid-2025: clips 197 first 191 other seed 1 left 5
+LEFT s fb28aa6d | Name: Fred Smith Class: Eight Grade: Seven Birthday: September 10th, 2012. | Name Fred Smith Class 8th Grade, 7th Birthday, September 10, 2012. / Name, Fred Smith Class, 8th Grade, 7th Birthday, September 10th, 2012. | 0.036 []
+LEFT s ac63e90e | A. Mum. B. Dad. C. I'm not sure. D. Others: blank. | A mom, B dad, C I'm not sure, D others blank. / A, mom, B, dad, C, I'm not sure, D, others, blank. | 0.032 []
+LEFT s 768704b4 | Do you know the Chinese film Little monsters of Langlang Mountain? | Do you know the Chinese film, Little Monsters of Long Long Mountain? / Do you know the Chinese film Little Monsters of Long Long Mountain? | 0.07 []
+LEFT s 168fb1e9 | There is a beautiful place, Langlang Mountain. | There is a beautiful place, Long Long Mountain. / There is a beautiful place, Long Long Mountain. | 0.1 []
+LEFT s 954b344a | At last, the little pig knows that even in Langlang Mountain, he can live a happy life. | At last, the little pig knows that even in Long Long Mountain, he can live a happy life. / At last, the little pig knows that even in Long Long Mountain, he can live a happy life. | 0.055 []
