@@ -1,0 +1,150 @@
+{
+ "id": "R-042",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "IQ",
+   "pos": "",
+   "key": "iq~6be90c6f",
+   "text": "IQ.",
+   "ps": "ˌIkjˈu .",
+   "file": "audio/w/iq~6be90c6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "He",
+   "pos": "pron.",
+   "key": "he~5beb31d6",
+   "text": "He.",
+   "ps": "hˈi .",
+   "file": "audio/w/he~5beb31d6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "buy sb sth = buy sth for sb",
+   "pos": "",
+   "key": "buy-sb-sth-buy-sth-for-sb~a8758399",
+   "text": "buy somebody something, buy something for somebody.",
+   "ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ , bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
+   "file": "audio/w/buy-sb-sth-buy-sth-for-sb~a8758399.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How's …? ……",
+   "pos": "",
+   "key": "how-s~971c997c",
+   "text": "How's something?",
+   "ps": "hˌWz sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-s~971c997c.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Don't worry,” Bounce said with a smile. “You can have some of my carrots.”",
+   "key": "4740c51c",
+   "text": "“Don't worry,” Bounce said with a smile. “You can have some of my carrots.”.",
+   "file": "audio/s/R-042/4740c51c.opus",
+   "ps": "“ dˈOnt wˈɜɹi , ” bˈWns sˈɛd wɪð ɐ smˈIl . “ jˌu kæn hæv sˌʌm ʌv mI kˈɛɹəts . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not all birds act the same way toward artificial light.",
+   "key": "5da440cc",
+   "text": "Not all birds act the same way toward artificial light.",
+   "file": "audio/s/R-042/5da440cc.opus",
+   "ps": "nˌɑt ˈɔl bˈɜɹdz ˈækt ðə sˈAm wˈA tˈɔɹd ˌɑɹTəfˈɪʃᵊl lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His 76-day journey was extended to 90 days, covering over 40 cities, including Beijing, Nanjing, and Harbin.",
+   "key": "7fe07481",
+   "text": "His 76-day journey was extended to 90 days, covering over 40 cities, including Beijing, Nanjing, and Harbin.",
+   "file": "audio/s/R-042/7fe07481.opus",
+   "ps": "hˌɪz sˈɛvənti sˈɪks dˈA ʤˈɜɹni wʌz ɪkstˈɛndᵻd tə nˈInti dˈAz , kˈʌvəɹɪŋ ˈOvəɹ fˈɔɹTi sˈɪTiz , ɪnklˈudɪŋ bˌAʤˈɪŋ , nænʤˈɪŋ , ænd hˈɑɹbɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you show me your new photos?",
+   "key": "2d8cb6f6",
+   "text": "Can you show me your new photos?",
+   "file": "audio/s/R-042/2d8cb6f6.opus",
+   "ps": "kˌæn ju ʃˈO mˌi jʊɹ nˈu fˈOTˌOz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Group 3 dropped to 120 WPM, and Group 4 was the slowest at only 90 WPM.",
+   "key": "c457aa2c",
+   "text": "Group 3 dropped to 120 WPM, and Group 4 was the slowest at only 90 WPM.",
+   "file": "audio/s/R-042/c457aa2c.opus",
+   "ps": "ɡɹˈup θɹˈi dɹˈɑpt tə wˈʌn hˈʌndɹəd twˈɛnti dˌʌbᵊljupˌiˈɛm , ænd ɡɹˈup fˈɔɹ wʌz ðə slˈOᵻst æt ˈOnli nˈInti dˌʌbᵊljˌupˌiˈɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is one thing the kids are certain about: they hope to learn more about bicycles from Wang.",
+   "key": "58c84e26",
+   "text": "There is one thing the kids are certain about: they hope to learn more about bicycles from Wang.",
+   "file": "audio/s/R-042/58c84e26.opus",
+   "ps": "ðˌɛɹ ɪz wˈʌn θˈɪŋ ðə kˈɪdz ɑɹ sˈɜɹtᵊn əbˈWt : ðA hˈOp tə lˈɜɹn mˈɔɹ əbˈWt bˈIsəkəlz fɹʌm wˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He believed that success comes from 1% inspiration and 99% perspiration (汗水).",
+   "key": "061296ce",
+   "text": "He believed that success comes from 1% inspiration and 99% perspiration.",
+   "file": "audio/s/R-042/061296ce.opus",
+   "ps": "hˌi bəlˈivd ðæt səksˈɛs kˈʌmz fɹʌm wˈʌn pəɹsˈɛnt ˌɪnspəɹˈAʃən ænd nˈInti nˈIn pəɹsˈɛnt pˌɜɹspəɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xiao Ming sends Lin Huan a photo of a big snowman.",
+   "key": "34d9df5f",
+   "text": "Xiao Ming sends Lin Huan a photo of a big snowman.",
+   "file": "audio/s/R-042/34d9df5f.opus",
+   "ps": "ʃjˈW mˈiŋ sˈɛndz lˈin hwˈɑn ɐ fˈOTˌO ʌv ɐ bˈɪɡ snˈOmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tips for Taking Great Photos",
+   "key": "5afb79c6",
+   "text": "Tips for Taking Great Photos.",
+   "file": "audio/s/R-042/5afb79c6.opus",
+   "ps": "tˈɪps fɔɹ tˈAkɪŋ ɡɹˈAt fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Peter",
+   "key": "8c782229",
+   "text": "Peter.",
+   "file": "audio/s/R-042/8c782229.opus",
+   "ps": "pˈiTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The earth surface temperature has risen about 3.5℃ during the past 100 years.",
+   "key": "074c8e17",
+   "text": "The earth surface temperature has risen about 3.5 degrees Celsius during the past 100 years.",
+   "file": "audio/s/R-042/074c8e17.opus",
+   "ps": "ði ˈɜɹθ sˈɜɹfəs tˈɛmpɹəʧəɹ hæz ɹˈɪzən əbˈWt θɹˈi pYnt fˈIv dəɡɹˈiz sˈɛlsiəs dˈʊɹɪŋ ðə pˈæst wˈʌn hˈʌndɹəd jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He kept calling a TV station to ask for a chance to show his riding skills.",
+   "key": "e2043cd8",
+   "text": "He kept calling a TV station to ask for a chance to show his riding skills.",
+   "file": "audio/s/R-042/e2043cd8.opus",
+   "ps": "hˌi kˈɛpt kˈɔlɪŋ ɐ tˌivˈi stˈAʃən tʊ ˈæsk fɔɹ ɐ ʧˈæns tə ʃˈO hɪz ɹˈIdɪŋ skˈɪlz ."
+  }
+ ]
+}
