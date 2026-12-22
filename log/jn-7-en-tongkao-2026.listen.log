@@ -1,0 +1,15 @@
+jn-7-en-tongkao-2026: 251 clips, 240 pass at once
+  seed 1: 11 tried, 0 now pass
+  seed 2: 11 tried, 1 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-7-en-tongkao-2026: clips 251 first 240 other seed 1 left 10
+LEFT s bd654445 | Email Mr Wang at wang at happymail or call him at zero four one six, three one three nine nine five five for more information. | Email Mr. Wong at Wong at HappyMail or call him at 0416-313-9955 for more information. / Email Mr. Wong at Wong at HAPMAIL or call him at 0416-313-9955 for more information. | 0.333 []
+LEFT s 0b1d133c | Tom: Hello, Ms Jones. I want to join the volunteer group. | Tom, hello, Ms. Jones. I want to join the volunteer group. / Tom, hello, Ms. Jones. I want to join the volunteer group. | 0.077 []
+LEFT s c19be53a | Ms Jones: Good! May I ask you some questions? | Ms. Jones, good. May I ask you some questions? / Ms. Jones, good. May I ask you some questions? | 0.103 []
+LEFT s da9eba8f | Ms Jones: What languages can you speak? | Ms. Jones, what languages can you speak? / Ms. Jones, what languages can you speak? | 0.103 []
+LEFT s e30f1b97 | Ms Jones: OK. Do you have any hobbies? | Ms. Jones, okay. Do you have any hobbies? / Ms. Jones, okay. Do you have any hobbies? | 0.115 []
+LEFT s 223e6612 | Ms Jones: What other things can you do? | Ms. Jones, what other things can you do? / Ms. Jones, what other things can you do? | 0.115 []
+LEFT s 4cc8bb7c | Ms Jones: Can you cook? | Ms. Jones, can you cook? / Ms. Jones, can you cook? | 0.188 []
+LEFT s cba27019 | Ms Jones: Another question... Why do you want to be a volunteer? | Ms. Jones, another question. Why do you want to be a volunteer? / Ms. Jones, another question, why do you want to be a volunteer? | 0.07 []
+LEFT s bec94a38 | Ms Jones: That's great. Everyone in the group will like you. You can be the group member. | Ms. Jones, that's great. Everyone in the group will like you. You can be the group member. / Ms. Jones, that's great. Everyone in the group will like you. You can be the group member. | 0.052 []
+LEFT s e4b72e22 | Seeing Tim's smile, Peter feels warm. | Seeing Tim smile, Peter feels warm. / Seeing Tim smile, Peter feels warm. | 0.04 []
