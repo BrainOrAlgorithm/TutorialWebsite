@@ -1,0 +1,11 @@
+jn-7-eng-a-licheng-fin-2026: 249 clips, 242 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-7-eng-a-licheng-fin-2026: clips 249 first 242 other seed 1 left 6
+LEFT s 939971a7 | He says to his mum, "I have no football shoes." | He says to his mom, I have no football shoes. / He says to his mom, I have no football shoes. | 0.036 []
+LEFT s 9a1ffd2e | You have these shoes," says his mum. | You have these shoes, says his mom. / You have these shoes, says his mom. | 0.05 []
+LEFT s eb10d89f | School finishes at five thirty, and then Eddy gets home. | School finishes at 5.30, and then Eddie gets home. / School finishes at 5.30, and then Eddie gets home. | 0.135 []
+LEFT s ea1c1c14 | My mum wants to buy me new shoes. | My mom wants to buy me new shoes. / My mom wants to buy me new shoes. | 0.048 []
+LEFT s d099870f | My mum goes shopping with my aunt on Saturdays. | My mom goes shopping with my aunt on Saturdays. / My mom goes shopping with my aunt on Saturdays. | 0.032 []
+LEFT s 64d11fe4 | My mum makes two shopping lists every weekend. | My mom makes two shopping lists every weekend. / My mom makes two shopping lists every weekend. | 0.031 []
