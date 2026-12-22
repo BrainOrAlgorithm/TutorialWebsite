@@ -1,0 +1,150 @@
+{
+ "id": "R-083",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "view",
+   "pos": "v.",
+   "key": "view",
+   "text": "view.",
+   "ps": "vjˈu .",
+   "file": "audio/w/view.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whose ...?",
+   "pos": "",
+   "key": "whose~1e85ede6",
+   "text": "Whose?",
+   "ps": "hˈuz ?",
+   "file": "audio/w/whose~1e85ede6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "not as ... as",
+   "pos": "",
+   "key": "not-as-as~b5a33464",
+   "text": "not as something as something.",
+   "ps": "nˌɑt ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-as-as~b5a33464.opus"
+  },
+  {
+   "kind": "w",
+   "w": "suona",
+   "pos": "n.",
+   "key": "suona",
+   "text": "suona.",
+   "ps": "swˌɔnˈɑ .",
+   "file": "audio/w/suona.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The \"AI-powered study rooms\" that are popping up all over the country promise to do just that.",
+   "key": "0d438b8f",
+   "text": "The \"AI powered study rooms\" that are popping up all over the country promise to do just that.",
+   "file": "audio/s/R-083/0d438b8f.opus",
+   "ps": "ði “ ˈAˌI pˈWəɹd stˈʌdi ɹˈumz ” ðæt ɑɹ pˈɑpɪŋ ˌʌp ˈɔl ˈOvəɹ ðə kˈʌntɹi pɹˈɑməs tə dˈu ʤˈʌst ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "MiCO works to provide useful knowledge on migratory connectivity(连通性) to help protect sea animals.",
+   "key": "7ef83e2a",
+   "text": "MiCO works to provide useful knowledge on migratory connectivity to help protect sea animals.",
+   "file": "audio/s/R-083/7ef83e2a.opus",
+   "ps": "mˌikˈO wˈɜɹks tə pɹəvˈId jˈusfᵊl nˈɑləʤ ˌɔn mˈIɡɹətˌɔɹi kənˌɛktˈɪvəTi tə hˈɛlp pɹətˈɛkt sˈi ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I can see a big improvement in your drawing.",
+   "key": "494de38e",
+   "text": "I can see a big improvement in your drawing.",
+   "file": "audio/s/R-083/494de38e.opus",
+   "ps": "ˌI kæn sˈi ɐ bˈɪɡ ɪmpɹˈuvmənt ɪn jʊɹ dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You are here: Home > China > Culture",
+   "key": "e23b6164",
+   "text": "You are here: Home, China, Culture.",
+   "file": "audio/s/R-083/e23b6164.opus",
+   "ps": "jˌu ɑɹ hˈɪɹ : hˈOm , ʧˈInə , kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Students often play sports here during PE class or after school.",
+   "key": "1e5701d7",
+   "text": "Students often play sports here during PE class or after school.",
+   "file": "audio/s/R-083/1e5701d7.opus",
+   "ps": "stˈudᵊnts ˈɔfᵊn plˈA spˈɔɹts hˈɪɹ dˈʊɹɪŋ pˌi ˈi klˈæs ɔɹ ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hang some photos or pictures on walls.",
+   "key": "069942b2",
+   "text": "Hang some photos or pictures on walls.",
+   "file": "audio/s/R-083/069942b2.opus",
+   "ps": "hˈæŋ sˌʌm fˈOTˌOz ɔɹ pˈɪkʧəɹz ˌɔn wˈɔlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the past, college students had few P.E. classes and took little exercise.",
+   "key": "032b0d00",
+   "text": "In the past, college students had few P.E. classes and took little exercise.",
+   "file": "audio/s/R-083/032b0d00.opus",
+   "ps": "ɪn ðə pˈæst , kˈɑlɪʤ stˈudᵊnts hæd fjˈu pˌi ˈi klˈæsᵻz ænd tˈʊk lˈɪTᵊl ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The sick kitten became weaker and stopped eating.",
+   "key": "93617e03",
+   "text": "The sick kitten became weaker and stopped eating.",
+   "file": "audio/s/R-083/93617e03.opus",
+   "ps": "ðə sˈɪk kˈɪtᵊn bəkˈAm wˈikəɹ ænd stˈɑpt ˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "2nd",
+   "key": "5b7efcdf",
+   "text": "2nd.",
+   "file": "audio/s/R-083/5b7efcdf.opus",
+   "ps": "sˈɛkənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, he said “hǎo ma nǐ?” by mistake.",
+   "key": "36ddbcb6",
+   "text": "However, he said “hǎo ma nǐ?” by mistake.",
+   "file": "audio/s/R-083/36ddbcb6.opus",
+   "ps": "hWˈɛvəɹ , hi sˈɛd “ hˈW mˈɑ nˈi ? ” bI məstˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Kuaiban: Traditional Folk Art Alive with the Times",
+   "key": "f3ca3384",
+   "text": "Kuaiban: Traditional Folk Art Alive with the Times.",
+   "file": "audio/s/R-083/f3ca3384.opus",
+   "ps": "kwˌIbˈɑn : tɹədˈɪʃᵊnəl fˈOk ˈɑɹt əlˈIv wɪð ðə tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All the houses on this street have red doors.",
+   "key": "3f715d90",
+   "text": "All the houses on this street have red doors.",
+   "file": "audio/s/R-083/3f715d90.opus",
+   "ps": "ˈɔl ðə hˈWsᵻz ˌɔn ðɪs stɹˈit hæv ɹˈɛd dˈɔɹz ."
+  }
+ ]
+}
