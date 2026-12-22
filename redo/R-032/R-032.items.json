@@ -1,0 +1,150 @@
+{
+ "id": "R-032",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "drawing paper",
+   "pos": "phr.",
+   "key": "drawing-paper",
+   "text": "drawing paper.",
+   "ps": "dɹˈɔɪŋ pˈApəɹ .",
+   "file": "audio/w/drawing-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if not",
+   "pos": "phr.",
+   "key": "if-not",
+   "text": "if not.",
+   "ps": "ɪf nˈɑt .",
+   "file": "audio/w/if-not.opus"
+  },
+  {
+   "kind": "w",
+   "w": "of",
+   "pos": "prep.",
+   "key": "of",
+   "text": "of.",
+   "ps": "ˈʌv .",
+   "file": "audio/w/of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flaw",
+   "pos": "",
+   "key": "flaw",
+   "text": "flaw.",
+   "ps": "flˈɔ .",
+   "file": "audio/w/flaw.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every child in this family likes drawing.",
+   "key": "55ff4b47",
+   "text": "Every child in this family likes drawing.",
+   "file": "audio/s/R-032/55ff4b47.opus",
+   "ps": "ˈɛvəɹi ʧˈIld ɪn ðɪs fˈæmᵊli lˈIks dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The idiom loumajiao comes from this story.",
+   "key": "2a22baf7",
+   "text": "The idiom loumajiao comes from this story.",
+   "file": "audio/s/R-032/2a22baf7.opus",
+   "ps": "ði ˈɪdiəm lˌOmˌɑʤjˈW kˈʌmz fɹʌm ðɪs stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Peter: Did you take any photos?",
+   "key": "573c4e6e",
+   "text": "Peter: Did you take any photos?",
+   "file": "audio/s/R-032/573c4e6e.opus",
+   "ps": "pˈiTəɹ : dˈɪd ju tˈAk ˈɛni fˈOTˌOz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will wear my new shirt on photo day.",
+   "key": "60380de2",
+   "text": "I will wear my new shirt on photo day.",
+   "file": "audio/s/R-032/60380de2.opus",
+   "ps": "ˌI wɪl wˈɛɹ mI nˈu ʃˈɜɹt ˌɔn fˈOTˌO dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Requirements (要求):",
+   "key": "26990808",
+   "text": "Requirements.",
+   "file": "audio/s/R-032/26990808.opus",
+   "ps": "ɹəkwˈIəɹmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "can you help me hang up the photo?",
+   "key": "37ef0638",
+   "text": "can you help me hang up the photo?",
+   "file": "audio/s/R-032/37ef0638.opus",
+   "ps": "kæn ju hˈɛlp mˌi hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By keeping a certain distance (距离) from their neighbors, they protect their young shoots and leaves from damage (损坏).",
+   "key": "a9934684",
+   "text": "By keeping a certain distance from their neighbors, they protect their young shoots and leaves from damage.",
+   "file": "audio/s/R-032/a9934684.opus",
+   "ps": "bˌI kˈipɪŋ ɐ sˈɜɹtᵊn dˈɪstᵊns fɹʌm ðɛɹ nˈAbəɹz , ðA pɹətˈɛkt ðɛɹ jˈʌŋ ʃˈuts ænd lˈivz fɹʌm dˈæmɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, I have found some old photos at home.",
+   "key": "e2212a6a",
+   "text": "Recently, I have found some old photos at home.",
+   "file": "audio/s/R-032/e2212a6a.opus",
+   "ps": "ɹˈisᵊntli , ˌI hæv fˈWnd sˌʌm ˈOld fˈOTˌOz æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He started this job in 1999.",
+   "key": "f836c977",
+   "text": "He started this job in 1999.",
+   "file": "audio/s/R-032/f836c977.opus",
+   "ps": "hˌi stˈɑɹTᵻd ðɪs ʤˈɑb ɪn nˌIntˈin nˈInti nˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jason.",
+   "key": "29281dda",
+   "text": "Jason.",
+   "file": "audio/s/R-032/29281dda.opus",
+   "ps": "ʤˈAsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The team spent only $5.58 million (1/70 of OpenAI's cost) and used 2,048 computer chips (芯片) for two months.",
+   "key": "3594feea",
+   "text": "The team spent only $5.58 million (one seventieth of OpenAI's cost) and used 2,048 computer chips for two months.",
+   "file": "audio/s/R-032/3594feea.opus",
+   "ps": "ðə tˈim spˈɛnt ˈOnli  fˈIv pYnt fˈIv ˈAt mˈɪljᵊn dˈɑləɹz ( wˈʌn dˈɑləɹz sˈɛvəntiəθ ʌv ˌOpᵊnˈAˌIz kˈɔst ) ænd jˈuzd tˈu θˈWzᵊnd fˈɔɹTi ˈAt kəmpjˈuTəɹ ʧˈɪps fɔɹ tˈu mˈʌnθs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will be held in the school hall on July 10th, 2026.",
+   "key": "93d0e721",
+   "text": "It will be held in the school hall on July 10th, 2026.",
+   "file": "audio/s/R-032/93d0e721.opus",
+   "ps": "ˌɪt wɪl bi hˈɛld ɪn ðə skˈul hˈɔl ˌɔn ʤəlˈI tˈɛnθ , twˈɛnti twˈɛnti sˈɪks ."
+  }
+ ]
+}
