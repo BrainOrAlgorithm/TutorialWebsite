@@ -1,0 +1,154 @@
+{
+ "id": "R-074",
+ "unknown": [
+  "Khalai=kˈɑlI",
+  "pmail=pˈimˈAl",
+  "sallyanns=sˈælɪˌænz"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "shorten",
+   "pos": "v.",
+   "key": "shorten",
+   "text": "shorten.",
+   "ps": "ʃˈɔɹtᵊn .",
+   "file": "audio/w/shorten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it",
+   "pos": "pron.",
+   "key": "it",
+   "text": "it.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hˈæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea of clouds",
+   "pos": "",
+   "key": "sea-of-clouds",
+   "text": "sea of clouds.",
+   "ps": "sˈi ʌv klˈWdz .",
+   "file": "audio/w/sea-of-clouds.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Khalai loves all plants.",
+   "key": "c141ce9b",
+   "text": "Khalai loves all plants.",
+   "file": "audio/s/R-074/c141ce9b.opus",
+   "ps": "kˈɑlI lˈʌvz ˈɔl plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "David: What do you want to be?",
+   "key": "4810304c",
+   "text": "David: What do you want to be?",
+   "file": "audio/s/R-074/4810304c.opus",
+   "ps": "dˈAvəd : wˌʌt dˈu ju wˈɑnt tə bˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The silence in the room made the kitten feel safe.",
+   "key": "cde94e76",
+   "text": "The silence in the room made the kitten feel safe.",
+   "file": "audio/s/R-074/cde94e76.opus",
+   "ps": "ðə sˈIləns ɪn ðə ɹˈum mˌAd ðə kˈɪtᵊn fˈil sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The photo paper was expensive, so he was very careful with every photo.",
+   "key": "fd8cc151",
+   "text": "The photo paper was expensive, so he was very careful with every photo.",
+   "file": "audio/s/R-074/fd8cc151.opus",
+   "ps": "ðə fˈOTˌO pˈApəɹ wʌz ɪkspˈɛnsɪv , sˌO hi wʌz vˈɛɹi kˈɛɹfᵊl wɪð ˈɛvəɹi fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She thought of her grandparents when she saw the photo.",
+   "key": "63008b0f",
+   "text": "She thought of her grandparents when she saw the photo.",
+   "file": "audio/s/R-074/63008b0f.opus",
+   "ps": "ʃˌi θˈɔt ʌv hɜɹ ɡɹˈændpˌɛɹənts wˌɛn ʃi sˈɔ ðə fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please help me to hang up the photo?",
+   "key": "d4fa2b2e",
+   "text": "Could you please help me to hang up the photo?",
+   "file": "audio/s/R-074/d4fa2b2e.opus",
+   "ps": "kˌʊd ju plˈiz hˈɛlp mˌi tə hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bob's Family Photo",
+   "key": "b401e002",
+   "text": "Bob's Family Photo.",
+   "file": "audio/s/R-074/b401e002.opus",
+   "ps": "bˈɑbz fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The teacher praised my drawing in front of the class.",
+   "key": "711f3426",
+   "text": "The teacher praised my drawing in front of the class.",
+   "file": "audio/s/R-074/711f3426.opus",
+   "ps": "ðə tˈiʧəɹ pɹˈAzd mI dɹˈɔɪŋ ɪn fɹˈʌnt ʌv ðə klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "chores",
+   "key": "d8d214a3",
+   "text": "chores.",
+   "file": "audio/s/R-074/d8d214a3.opus",
+   "ps": "ʧˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bounce and His Carrots",
+   "key": "3bc5bcd4",
+   "text": "Bounce and His Carrots.",
+   "file": "audio/s/R-074/3bc5bcd4.opus",
+   "ps": "bˈWns ænd hˌɪz kˈɛɹəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From: sallyanns63@pmail.com",
+   "key": "1b33dd19",
+   "text": "From: sallyanns 63 at pmail dot com.",
+   "file": "audio/s/R-074/1b33dd19.opus",
+   "ps": "fɹˌʌm : sˈælɪˌænz sˈɪksti θɹˈi æt pˈimˈAl dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Plastic bottles, empty cans, and broken toys littered the roadside.",
+   "key": "06d7403c",
+   "text": "Plastic bottles, empty cans, and broken toys littered the roadside.",
+   "file": "audio/s/R-074/06d7403c.opus",
+   "ps": "plˈæstɪk bˈɑTəlz , ˈɛmpti kˈænz , ænd bɹˈOkən tˈYz lˈɪTəɹd ðə ɹˈOdsˌId ."
+  }
+ ]
+}
