@@ -4197,7 +4197,8 @@ window.JINAN_PAPERS.push({
               "snowy day 下雪天",
               "happen 发生"
             ]
-          }
+          },
+          "stemZh": "有一个著名的故事，发生______一个下雪天。"
         },
         {
           "id": "67",
@@ -4216,7 +4217,8 @@ window.JINAN_PAPERS.push({
               "hard-working 勤奋的",
               "think deeply 深入思考"
             ]
-          }
+          },
+          "stemZh": "他有很多______ (student)。"
         },
         {
           "id": "68",
@@ -4234,7 +4236,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "find the right answers 找到正确答案"
             ]
-          }
+          },
+          "stemZh": "一天下午，杨时和他的朋友游酢______ (have) 一些问题。"
         },
         {
           "id": "69",
@@ -4252,7 +4255,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "teacher's house 老师的家"
             ]
-          }
+          },
+          "stemZh": "所以，他们去______ (they) 老师的家拜访他。"
         },
         {
           "id": "70",
@@ -4272,7 +4276,8 @@ window.JINAN_PAPERS.push({
               "arrive at 到达（小地点）",
               "disturb 打扰"
             ]
-          }
+          },
+          "stemZh": "当他们到达______房子时，他们发现程颐正在睡觉。"
         },
         {
           "id": "71",
@@ -4291,7 +4296,8 @@ window.JINAN_PAPERS.push({
               "polite 有礼貌的",
               "quietly 安静地"
             ]
-          }
+          },
+          "stemZh": "他们______ (quiet) 站在门口。"
         },
         {
           "id": "72",
@@ -4310,7 +4316,8 @@ window.JINAN_PAPERS.push({
               "blow strongly 猛烈地吹",
               "respect 尊敬"
             ]
-          }
+          },
+          "stemZh": "风猛烈地______ (blow)，让他们感到很冷，但是他们仍然没有离开。"
         },
         {
           "id": "73",
@@ -4329,7 +4336,8 @@ window.JINAN_PAPERS.push({
               "a long time later 过了很久以后",
               "wake up 醒来"
             ]
-          }
+          },
+          "stemZh": "很长时间______ (late)，程颐终于醒了。"
         },
         {
           "id": "74",
@@ -4348,7 +4356,8 @@ window.JINAN_PAPERS.push({
               "ask sb. to do sth. 请某人做某事",
               "surprised 惊讶的"
             ]
-          }
+          },
+          "stemZh": "他感到非常惊讶，赶快请他们______ (come) 温暖的房子里来。"
         },
         {
           "id": "75",
@@ -4367,7 +4376,8 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "thinker 思想家"
             ]
-          }
+          },
+          "stemZh": "在这之后，杨时读很多书，问更多的问题，______从不放弃。"
         }
       ],
       "translation": [

@@ -1557,7 +1557,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "①/② → (③, ④)"
+              "text": "① → ③；② → ④"
             },
             {
               "key": "C",

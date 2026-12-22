@@ -102,7 +102,7 @@
   ask: "问的是：文章里说传统机器人有什么问题。先在第 1 段找到 problem（问题）这个词，再看它后面的话。",
   m: [
     ["题目|problem","就是这个词",5,"a big problem","第 1 段有一句说到 a big problem（一个大问题）。答案就在这句话的后半句。","问题","一个大问题"],
-    ["5|this same quality","指的是",4,"stronger than the human body","this same quality（正是这一特点）指的是前一句说的：比人的身体更强壮。机器太结实，坏了也不容易消失。","正是这一特点","比人的身体更强壮"],
+    ["5|this same quality","指的是",4,"stronger than the human body","this same quality（正是这一特点）指的是前一句说的：比人的身体更强壮。机器这样结实，变成垃圾以后就会长期存在，不容易消失。","正是这一特点","比人的身体更强壮"],
     ["5|it's creating","it 指的是",5,"this same quality","it's creating 里的 it（它），指的就是同一句里的 this same quality（这一特点）。是这个特点在制造电子垃圾。","它正在制造","正是这一特点"],
     ["B|electronic pollution","说的是同一件事",5,"e-waste","e-waste 是“电子垃圾”，e 是 electronic（电子的）的第一个字母。大量电子垃圾长期存在，就会造成电子污染。","电子污染","电子垃圾"] ],
   l: "传统机器人很结实，会变成大量长期存在的电子垃圾，造成污染，所以选 B。",
@@ -130,7 +130,7 @@
 "10": {
   ask: "问的是：第 4 段主要讲新型机器人的哪一方面。这一段只有两句话，看两句话都在说什么。",
   m: [
-    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是第 3 段里 Wei 和 Zhang 做出来的、会自己消失的机器人。","新型机器人","这样的机器人"],
+    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是前面说的、Wei 和 Zhang 用新材料做出来的机器人。它的部件埋进坑里，不到八周就几乎完全消失了。","新型机器人","这样的机器人"],
     ["A|future","从这里看出",18,"expect","expect 是“期望”，下一句的 hope 是“希望”。期望和希望的事都还没有发生，说的是未来。","未来","期望"],
     ["A|uses","第一种用途",18,"deal with dangerous waste","第一句说，这样的机器人可以被用来处理危险废弃物。这是它的一种用途。","用途","处理危险废弃物"],
     ["A|uses","第二种用途",19,"aid doctors in operations","第二句说，希望它能在手术中协助医生。这是它的另一种用途。","用途","在手术中协助医生"] ],
@@ -167,7 +167,7 @@
   w: {
     A: "讲故事要有人物，还要有事情的经过。第 1 段没有这些，只写了大家吃饭时常见的样子。",
     B: "原文有 The fact that…（……这件事），但作者只说这种现象很常见，没有解释它为什么会这样。",
-    C: "第 1 段说的是大家都有的习惯，没有拿某一个人或某一件事来当例子。",
+    C: "第 1 段说的是现在很常见的现象，没有拿某一个人或某一件事来当例子。",
     D: "第一句写的就是饭菜上桌、大家拿出手机的情景。" },
   k: "写作方法：看开头怎样引出话题",
   e: "容易错选 B，因为原文里有 fact（事实）这个词。但作者是在写一个常见的情景，没有解释原因。" },
@@ -256,7 +256,7 @@
   ask: "这一空在第 3 段中间。上一句说哥哥姐姐能帮上忙，下一句说他们的建议有什么好处。中间要填的，就是接下来该怎样做。",
   z: "所以，尽管放心地去向他们求助吧",
   m: [
-    ["A|them","指的是",11,"older brothers, sisters, or cousins","A 选项的 them（他们），指的是上一句里的哥哥、姐姐或堂（表）兄弟姐妹。他们已经上过高中了。","他们","哥哥、姐姐或堂（表）兄弟姐妹"],
+    ["A|them","指的是",11,"older brothers, sisters, or cousins","A 选项的 them（他们），指的是上一句里的哥哥、姐姐或堂（表）兄弟姐妹。他们已经升入高中了。","他们","哥哥、姐姐或堂（表）兄弟姐妹"],
     ["A|So","前面是原因",11,"a great resource","So 是“所以”。上一句说他们是 a great resource（很好的资源），也就是能帮上大忙。因为这样，所以要去找他们。","所以","很好的资源"],
     ["____","求助后得到的",13,"Their advice","下一句的 Their（他们的）指的也是这些哥哥姐姐。先去向他们求助，才会有他们的建议。","","他们的建议"] ],
   l: "他们能帮上忙，所以去向他们求助，再得到他们的建议，前后都连得上，所以填 A。",
@@ -291,7 +291,7 @@
   ask: "这一空在第 5 段的第二句。上一句叫大家保持积极和开放的心态，下一句说要迎接新的挑战和机遇，中间要说明为什么。",
   z: "高中是一个成长与变化的时期",
   m: [
-    ["____","说明原因",20,"Stay positive and open-minded","上一句叫大家保持积极和开放的心态。这一空就要说为什么：因为高中会有很多变化。","","保持积极和开放的心态"],
+    ["____","说明原因",20,"Stay positive and open-minded","上一句叫大家保持积极和开放的心态。这一空就要说为什么：因为高中是一个成长与变化的时期。","","保持积极和开放的心态"],
     ["E|change","带来了这些",22,"new challenges and opportunities","E 选项的 change 是“变化”。有了变化，就会有下一句说的 new challenges and opportunities（新的挑战和机遇）。","变化","新的挑战和机遇"],
     ["E|growth","意思一致",23,"learn from them","这一段最后一句的 them（它们）指前面的 mistakes（错误）。从错误中吸取教训，人就会进步，这就是 growth（成长）。","成长","从中吸取教训"] ],
   l: "高中有成长也有变化，所以要积极地迎接新的挑战，填 E。",
@@ -378,7 +378,7 @@
     B: ["adj.","the same as… 和……一样","My sister and I went to the same kindergarten.","我和姐姐上的是{同一所}幼儿园。","“相同的”要说清和谁相同，这里没有说。"],
     C: ["adj.","next week 下周","The next note from Mom came on Friday morning.","妈妈的{下一}张便条是星期五早上来的。","“世界上下一个幼儿园小朋友”，意思说不通。"],
     D: ["adj.","the best… in the world 世界上最好的……","Mom told me that I was her best friend.","妈妈告诉我，我是她{最好的}朋友。","“世界上最棒的幼儿园小朋友”，是妈妈在夸“我”，和“她爱我”连得上。"] },
-  k: "形容词最高级：the best … in the world",
+  k: "形容词最高级：good 变 best",
   e: "容易错选 A，因为 first 前面也常用 the。但“第一个幼儿园小朋友”不是夸人的话。" },
 "26": {
   z: "度过了",
@@ -389,7 +389,7 @@
   l: "心里焦虑的一天，靠着便条顺利地过完了，所以选 got through（度过）。",
   r: "got through 是动词词组，作谓语，主语是 I。讲过去的事，用一般过去时，get 的过去式是 got，不加 ed。",
   w: {
-    A: ["v. phr.","kick off 开始；开球","The sports meeting kicked off with a song.","运动会以一首歌{拉开了序幕}。","便条是吃点心时才看到的，这时一天早就开始了。"],
+    A: ["v. phr.","kick off 开始；开球","The sports meeting kicked off with a song.","运动会在一首歌中{开始}了。","便条是吃点心时才看到的，这时一天早就开始了。"],
     B: ["v. phr.","mess up 弄糟；搞砸","I messed up the test because I was too nervous.","我太紧张了，把考试{搞砸}了。","搞砸是坏结果，和 smoothly（顺利地）相反。"],
     C: ["v. phr.","get through 度过（不容易的时间）","With her help, I got through that hard week.","有了她的帮助，我{度过}了艰难的那一周。","有焦虑的一天，靠便条顺利度过，前后连得上。"],
     D: ["v. phr.","plan for… 为……做计划","We planned for the trip two months ago.","两个月前，我们就{为}这次旅行{做了计划}。","计划要在事情开始以前做，可这一天已经在过了。"] },
@@ -493,7 +493,7 @@
     B: ["n.","in tears 流着泪","There were tears in her eyes when we said goodbye.","我们道别时，她眼里含着{泪水}。","看完鼓励的话，泪水顺着脸颊流下来，意思通顺。"],
     C: ["n.","in a sweat 出一身汗","Sweat ran down his face after the long race.","长跑比赛后，{汗水}从他脸上流下来。","出汗是因为热或者累，妈妈只是在看便条。"],
     D: ["n.","in the rain 在雨中","Raindrops fell on the window while I was reading.","我看书的时候，{雨滴}落在窗户上。","文章没有说下雨，妈妈脸上不会有雨滴。"] },
-  k: "名词辨析：看 rolled down her cheeks",
+  k: "名词辨析：顺着脸颊滚落的东西",
   e: "容易错选 C，因为汗水也会从脸上流下来。但妈妈是在读鼓励的话，流下来的是眼泪。" },
 "34": {
   z: "心意",
@@ -514,7 +514,7 @@
   z: "老师",
   m: [
     ["____","做的事就是教",19,"taught me","下一句说，这么多年来她 taught me（教会了我，也就是让我明白）。教别人的人，就是老师。","","让我明白"],
-    ["____","说的都是教育",19,"education","下一句还说，education（教育）远远不只是一份工作。所以妈妈不在学校上班，也一样是老师。","","教育"],
+    ["____","说的都是教育",19,"education","下一句还说，education（教育）远远不只是一份工作。可见在“我”心里，妈妈离开了教育行业，也一样是老师。","","教育"],
     ["____","前面也说到",13,"teaching degree","第 4 段说，妈妈重返校园，要拿 teaching degree（教育学位）。这也和当老师有关。","","教育学位"] ],
   l: "妈妈一直在教“我”，全文讲的也都是教育，所以选 teacher（老师）。",
   r: "teacher 是可数名词，前面有 a，所以用单数。它放在 is 和 will always be 后面，说明妈妈是什么人。动词 teach（教）加 er，就是“老师”。",
@@ -598,7 +598,7 @@ zw: {
   "sec-writing|2|I'm writing to tell you about ...": "我写这封邮件，是想跟你介绍一下",
   "sec-writing|3|during": "",
   "sec-writing|3|break": "课间",
-  "sec-writing|3|rope": "绳",
+  "sec-writing|3|rope": "绳#1",
   "sec-writing|4|turn": "摇",
   "sec-writing|4|the others": "其他人",
   "sec-writing|7|strong": "更加深厚" }
