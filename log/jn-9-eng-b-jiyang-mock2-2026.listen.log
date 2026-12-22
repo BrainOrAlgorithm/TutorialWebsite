@@ -1,0 +1,10 @@
+jn-9-eng-b-jiyang-mock2-2026: 251 clips, 244 pass at once
+  seed 1: 7 tried, 2 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN jn-9-eng-b-jiyang-mock2-2026: clips 251 first 244 other seed 2 left 5
+LEFT s 1a1e0d98 | October 9th, Lower Reaches:. | October 9 – Lower reaches. / October 9, lower reaches. | 0.05 []
+LEFT s 949f8ae8 | October 11th, Upper Reaches:. | October 11 – Upper reaches. / October 11, upper reaches. | 0.087 []
+LEFT s 93d0e721 | It will be held in the school hall on July 10th, 2026. | It will be held in the school hall on July 10, 2026. / It will be held in the school hall on July 10, 2026. | 0.021 []
+LEFT s 7f878d72 | You can start with "Quiet Night Thoughts" by Li Bai, which has only twenty characters. | You can start with Quiet Night Thoughts by Levi, which has only 20 characters. / You can start with Quiet Night Thoughts by Levi, which has only 20 characters. | 0.018 []
+LEFT s 8aef8ee8 | We worked together and finished the task on time. | We work together and finish the task on time. / We work together and finish the task on time. | 0.059 []

@@ -1,0 +1,2270 @@
+{
+ "id": "jn-9-eng-b-jiyang-mock2-2026",
+ "unknown": [
+  "Alberini=ˌælbəɹɹˈini",
+  "Bookshop=bˈʊkʃɑp",
+  "Cornell=kɔɹnˈɛl",
+  "Cristina=kɹɪstˈinə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Notice:",
+   "key": "c31601f1",
+   "text": "Notice:.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c31601f1.opus",
+   "ps": "nˈOTəs : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Are mosquitoes (蚊子) driving you crazy?",
+   "key": "cbd69351",
+   "text": "Are mosquitoes driving you crazy?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/cbd69351.opus",
+   "ps": "ˌɑɹ məskˈiTOz dɹˈIvɪŋ ju kɹˈAzi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "This summer, make some mint (薄荷) oil to drive them away!",
+   "key": "af6c73c9",
+   "text": "This summer, make some mint oil to drive them away!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/af6c73c9.opus",
+   "ps": "ðˌɪs sˈʌməɹ , mˌAk sˌʌm mˈɪnt ˈYl tə dɹˈIv ðˌɛm əwˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "This weekend, you can try making mint oil FOR FREE.",
+   "key": "7fdbde74",
+   "text": "This weekend, you can try making mint oil FOR FREE.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7fdbde74.opus",
+   "ps": "ðˌɪs wˈikˌɛnd , ju kæn tɹˈI mˈAkɪŋ mˈɪnt ˈYl fˈɔɹ fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Time: 9:00 a.m.—11:50 a.m. Saturday (April 25)",
+   "key": "0b511ef1",
+   "text": "Time: nine a.m. to eleven fifty a.m. Saturday (April 25).",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0b511ef1.opus",
+   "ps": "tˈIm : nˈIn ˌAˈɛm tʊ əlˈɛvᵊn fˈɪfti ˌAˈɛm sˈæTəɹdˌA ( ˈApɹəl twˈɛnti fˈIv ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Place: Sunshine Community Center",
+   "key": "43abfe67",
+   "text": "Place: Sunshine Community Center.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/43abfe67.opus",
+   "ps": "plˈAs : sˈʌnʃˌIn kəmjˈunəTi sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Please note: We'll get all the tools and materials ready.",
+   "key": "a435f543",
+   "text": "Please note: We'll get all the tools and materials ready.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a435f543.opus",
+   "ps": "plˈiz nˈOt : wˌil ɡɛt ˈɔl ðə tˈulz ænd mətˈɪɹiəlz ɹˈɛdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "For 40 people only.",
+   "key": "a5f95e03",
+   "text": "For 40 people only.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a5f95e03.opus",
+   "ps": "fˌɔɹ fˈɔɹTi pˈipᵊl ˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "First come, first served.",
+   "key": "40f8c582",
+   "text": "First come, first served.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/40f8c582.opus",
+   "ps": "fˈɜɹst kˈʌm , fˈɜɹst sˈɜɹvd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Call Lucy at 34589999 by 7:00 p.m. Friday.",
+   "key": "9259f7df",
+   "text": "Call Lucy at three four five eight nine nine nine nine by seven p.m. Friday.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9259f7df.opus",
+   "ps": "kˈɔl lˈusi æt θɹˈi fˈɔɹ fˈIv ˈAt nˈIn nˈIn nˈIn nˈIn bI sˈɛvən pˌiˈɛm fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Steps: Cut up the mint.",
+   "key": "2311f666",
+   "text": "Steps: Cut up the mint.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2311f666.opus",
+   "ps": "stˈɛps : kˈʌt ˌʌp ðə mˈɪnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Put it into a bottle with olive (橄榄) oil.",
+   "key": "9057d245",
+   "text": "Put it into a bottle with olive oil.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9057d245.opus",
+   "ps": "pˌʊt ɪt ˈɪntu ɐ bˈɑTəl wɪð ˈɑləv ˈYl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Cover the bottle and place it in hot water.",
+   "key": "81cce35b",
+   "text": "Cover the bottle and place it in hot water.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/81cce35b.opus",
+   "ps": "kˈʌvəɹ ðə bˈɑTəl ænd plˈAs ɪt ɪn hˈɑt wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "When the water cools down, move the bottle to a warm area and leave it there for at least two hours.",
+   "key": "8bbbdd5e",
+   "text": "When the water cools down, move the bottle to a warm area and leave it there for at least two hours.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/8bbbdd5e.opus",
+   "ps": "wˌɛn ðə wˈɔTəɹ kˈulz dˌWn , mˈuv ðə bˈɑTəl tə ɐ wˈɔɹm ˈɛɹiə ænd lˈiv ɪt ðɛɹ fɔɹ æt lˈist tˈu ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+   "key": "93a7a1b2",
+   "text": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/93a7a1b2.opus",
+   "ps": "pˈɔɹ ðə mˈɪksʧəɹ ˈɑntˌu ɐ θˈɪn pˈis ʌv kˈɑtn klˈɔθ ˌɔn tˈɑp ʌv ɐ dˈɑɹk bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Let the oil go through the cloth into the bottle.",
+   "key": "abec725e",
+   "text": "Let the oil go through the cloth into the bottle.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/abec725e.opus",
+   "ps": "lˈɛt ði ˈYl ɡˌO θɹu ðə klˈɔθ ˈɪntu ðə bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "October 9th, Lower Reaches:",
+   "key": "1a1e0d98",
+   "text": "October 9th, Lower Reaches:.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/1a1e0d98.opus",
+   "ps": "ɑktˈObəɹ nˈInθ , lˈOəɹ ɹˈiʧᵻz : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Today was the first day of the summer camp.",
+   "key": "dfa0029e",
+   "text": "Today was the first day of the summer camp.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/dfa0029e.opus",
+   "ps": "tədˈA wʌz ðə fˈɜɹst dˈA ʌv ðə sˈʌməɹ kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Ms. Ella asked my classmates and me to watch a river in the forest.",
+   "key": "30bfb136",
+   "text": "Ms. Ella asked my classmates and me to watch a river in the forest.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/30bfb136.opus",
+   "ps": "mˈɪz ˈɛlə ˈæskt mI klˈæsmˌAts ænd mˌi tə wˈɑʧ ɐ ɹˈɪvəɹ ɪn ðə fˈɔɹəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "So we went to the lower reaches.",
+   "key": "9ec6a27f",
+   "text": "So we went to the lower reaches.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9ec6a27f.opus",
+   "ps": "sˌO wi wˈɛnt tə ðə lˈOəɹ ɹˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "It was such a rainy day and my feet were completely wet!",
+   "key": "23b4294f",
+   "text": "It was such a rainy day and my feet were completely wet!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/23b4294f.opus",
+   "ps": "ˌɪt wʌz sˈʌʧ ɐ ɹˈAni dˈA ænd mI fˈit wɜɹ kəmplˈitli wˈɛt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Boring!",
+   "key": "cf0c16af",
+   "text": "Boring!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/cf0c16af.opus",
+   "ps": "bˈɔɹɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Another school task!",
+   "key": "22a67ecc",
+   "text": "Another school task!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/22a67ecc.opus",
+   "ps": "ənˈʌðəɹ skˈul tˈæsk !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I took some photos because I had to.",
+   "key": "d8f0062d",
+   "text": "I took some photos because I had to.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d8f0062d.opus",
+   "ps": "ˌI tˈʊk sˌʌm fˈOTOz bəkˈʌz ˌI hæd tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "October 10th, Middle Reaches:",
+   "key": "336916f8",
+   "text": "October 10th, Middle Reaches:.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/336916f8.opus",
+   "ps": "ɑktˈObəɹ tˈɛnθ , mˈɪdᵊl ɹˈiʧᵻz : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Ms. Ella took us to the side channels (河道) of the middle reaches.",
+   "key": "9638fc50",
+   "text": "Ms. Ella took us to the side channels of the middle reaches.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9638fc50.opus",
+   "ps": "mˈɪz ˈɛlə tˈʊk ˌʌs tə ðə sˈId ʧˈænᵊlz ʌv ðə mˈɪdᵊl ɹˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We found a puddle (水洼) there.",
+   "key": "7305e7d7",
+   "text": "We found a puddle there.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7305e7d7.opus",
+   "ps": "wˌi fˈWnd ɐ pˈʌdᵊl ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Ms. Ella told us to look more closely.",
+   "key": "bf9c34f2",
+   "text": "Ms. Ella told us to look more closely.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/bf9c34f2.opus",
+   "ps": "mˈɪz ˈɛlə tˈOld ˌʌs tə lˈʊk mˈɔɹ klˈOsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I moved nearer.",
+   "key": "00751a7e",
+   "text": "I moved nearer.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/00751a7e.opus",
+   "ps": "ˌI mˈuvd nˈɪɹəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "There were little green balls in the water!",
+   "key": "4f918445",
+   "text": "There were little green balls in the water!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4f918445.opus",
+   "ps": "ðˌɛɹ wɜɹ lˈɪTᵊl ɡɹˈin bˈɔlz ɪn ðə wˈɔTəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I checked my book and found out they are called Volvox algae (团藻).",
+   "key": "94c589f3",
+   "text": "I checked my book and found out they are called Volvox algae.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/94c589f3.opus",
+   "ps": "ˌI ʧˈɛkt mI bˈʊk ænd fˈWnd ˈWt ðA ɑɹ kˈɔld vˈɑlvˌɑks ˈælʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "They can make their own food and produce O2.",
+   "key": "6165abbb",
+   "text": "They can make their own food and produce O2.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6165abbb.opus",
+   "ps": "ðˌA kæn mˌAk ðɛɹ ˈOn fˈud ænd pɹədˈus ˈO tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "How amazing!",
+   "key": "12017a75",
+   "text": "How amazing!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/12017a75.opus",
+   "ps": "hˌW əmˈAzɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Maybe watching closely isn't so bad.",
+   "key": "43689c4f",
+   "text": "Maybe watching closely isn't so bad.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/43689c4f.opus",
+   "ps": "mˈAbi wˈɑʧɪŋ klˈOsli ˈɪzᵊnt sˌO bˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "October 11th, Upper Reaches:",
+   "key": "949f8ae8",
+   "text": "October 11th, Upper Reaches:.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/949f8ae8.opus",
+   "ps": "ɑktˈObəɹ əlˈɛvənθ , ˈʌpəɹ ɹˈiʧᵻz : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Today was our last day at the river.",
+   "key": "2a295407",
+   "text": "Today was our last day at the river.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2a295407.opus",
+   "ps": "tədˈA wʌz ˌWəɹ lˈæst dˈA æt ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "From the mountain top, we watched it turn and bend (弯曲).",
+   "key": "a8b05472",
+   "text": "From the mountain top, we watched it turn and bend.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a8b05472.opus",
+   "ps": "fɹˌʌm ðə mˈWntᵊn tˈɑp , wi wˈɑʧt ɪt tˈɜɹn ænd bˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "\"Why do rivers bend?\" I asked.",
+   "key": "60d83158",
+   "text": "\"Why do rivers bend?\" I asked.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/60d83158.opus",
+   "ps": "“ wˌI dˈu ɹˈɪvəɹz bˈɛnd ? ” ˌI ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Ms. Ella smiled, \"Let's make a model on the sand, so we can learn the rivers' changes along the way.\"",
+   "key": "72a1d81b",
+   "text": "Ms. Ella smiled, \"Let's make a model on the sand, so we can learn the rivers' changes along the way.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/72a1d81b.opus",
+   "ps": "mˈɪz ˈɛlə smˈIld , “ lˈɛts mˌAk ɐ mˈɑdᵊl ˌɔn ðə sˈænd , sˌO wi kæn lˈɜɹn ðə ɹˈɪvəɹz ʧˈAnʤᵻz əlˈɔŋ ðə wˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We dug a path and poured water from our bottles.",
+   "key": "544fb687",
+   "text": "We dug a path and poured water from our bottles.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/544fb687.opus",
+   "ps": "wˌi dˈʌɡ ɐ pˈæθ ænd pˈɔɹd wˈɔTəɹ fɹʌm ˌWəɹ bˈɑTəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Then we learnt that rivers bend because water moves faster on the outside and slower on the inside.",
+   "key": "b672d433",
+   "text": "Then we learnt that rivers bend because water moves faster on the outside and slower on the inside.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b672d433.opus",
+   "ps": "ðˈɛn wi lˈɜɹnt ðæt ɹˈɪvəɹz bˈɛnd bəkˈʌz wˈɔTəɹ mˈuvz fˈæstəɹ ˌɔn ði ˌWtsˈId ænd slˈOəɹ ˌɔn ði ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "In every long river, the start, the middle and the end can feel like completely different worlds.",
+   "key": "0ea613b0",
+   "text": "In every long river, the start, the middle and the end can feel like completely different worlds.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0ea613b0.opus",
+   "ps": "ɪn ˈɛvəɹi lˈɔŋ ɹˈɪvəɹ , ðə stˈɑɹt , ðə mˈɪdᵊl ænd ði ˈɛnd kæn fˈil lˈIk kəmplˈitli dˈɪfəɹənt wˈɜɹldz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Just like a famous writer said, \"Nature is the best teacher.\"",
+   "key": "12cf440a",
+   "text": "Just like a famous writer said, \"Nature is the best teacher.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/12cf440a.opus",
+   "ps": "ʤˈʌst lˈIk ɐ fˈAməs ɹˈITəɹ sˈɛd , “ nˈAʧəɹ ɪz ðə bˈɛst tˈiʧəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Do you have memories from when you were a baby?",
+   "key": "d87f0058",
+   "text": "Do you have memories from when you were a baby?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d87f0058.opus",
+   "ps": "dˈu ju hæv mˈɛməɹiz fɹʌm wˌɛn ju wɜɹ ɐ bˈAbi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Most of us don't have them.",
+   "key": "2345bcd7",
+   "text": "Most of us don't have them.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2345bcd7.opus",
+   "ps": "mˈOst ʌv ˌʌs dˈOnt hæv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "This is called \"childhood amnesia (童年失忆症)\".",
+   "key": "25d8c739",
+   "text": "This is called \"childhood amnesia\".",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/25d8c739.opus",
+   "ps": "ðˌɪs ɪz kˈɔld “ ʧˈIldhˌʊd æmnˈiʒə ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "However, these memories are actually kept in the brain until we become adults, even though we aren't aware of them.",
+   "key": "036da463",
+   "text": "However, these memories are actually kept in the brain until we become adults, even though we aren't aware of them.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/036da463.opus",
+   "ps": "hWˈɛvəɹ , ðiz mˈɛməɹiz ɑɹ ˈækʧəwəli kˈɛpt ɪn ðə bɹˈAn ˌʌntˈɪl wi bəkˈʌm ədˈʌlts , ˈivən ðˌO wi ˌɑɹnt əwˈɛɹ ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Professor Cristina Alberini at New York University found that the experiences learned in infancy (婴幼儿期) are kept as hidden memories.",
+   "key": "fa33ce7d",
+   "text": "Professor Cristina Alberini at New York University found that the experiences learned in infancy are kept as hidden memories.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fa33ce7d.opus",
+   "ps": "pɹəfˈɛsəɹ kɹɪstˈinə ˌælbəɹɹˈini æt nˈu jˈɔɹk jˌunəvˈɜɹsəTi fˈWnd ðæt ði ɪkspˈɪɹiənsᵻz lˈɜɹnd ɪn ˈɪnfənsi ɑɹ kˈɛpt æz hˈɪdᵊn mˈɛməɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "It happens in the hippocampus when an infant's (婴儿的) brain is growing.",
+   "key": "01d5fdc6",
+   "text": "It happens in the hippocampus when an infant's brain is growing.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/01d5fdc6.opus",
+   "ps": "ˌɪt hˈæpənz ɪn ðə hˌɪpəkˈæmpəs wˌɛn ɐn ˈɪnfənts bɹˈAn ɪz ɡɹˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Changes in brain chemicals help this process.",
+   "key": "1ac7a452",
+   "text": "Changes in brain chemicals help this process.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/1ac7a452.opus",
+   "ps": "ʧˈAnʤᵻz ɪn bɹˈAn kˈɛməkᵊlz hˈɛlp ðɪs pɹˈɑsˌɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Alberini did experiments on mice and found that adding some chemicals later can bring back hidden memories.",
+   "key": "ac82a365",
+   "text": "Alberini did experiments on mice and found that adding some chemicals later can bring back hidden memories.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ac82a365.opus",
+   "ps": "ˌælbəɹɹˈini dˈɪd ɪkspˈɛɹəmənts ˌɔn mˈIs ænd fˈWnd ðæt ˈædɪŋ sˌʌm kˈɛməkᵊlz lˈATəɹ kæn bɹˈɪŋ bˈæk hˈɪdᵊn mˈɛməɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "This shows that early memories aren't lost but are kept.",
+   "key": "e1559ca2",
+   "text": "This shows that early memories aren't lost but are kept.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e1559ca2.opus",
+   "ps": "ðˌɪs ʃˈOz ðæt ˈɜɹli mˈɛməɹiz ˌɑɹnt lˈɔst bˌʌt ɑɹ kˈɛpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Although most of us can't remember the things that happened to us when we were little, the age at which each person has their first memory can be different.",
+   "key": "659b37aa",
+   "text": "Although most of us can't remember the things that happened to us when we were little, the age at which each person has their first memory can be different.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/659b37aa.opus",
+   "ps": "ɔlðˈO mˈOst ʌv ˌʌs kˈænt ɹəmˈɛmbəɹ ðə θˈɪŋz ðæt hˈæpənd tʊ ˌʌs wˌɛn wi wɜɹ lˈɪTᵊl , ði ˈAʤ æt wˌɪʧ ˈiʧ pˈɜɹsᵊn hæz ðɛɹ fˈɜɹst mˈɛməɹi kæn bi dˈɪfəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Different backgrounds may explain the difference.",
+   "key": "3bfd1075",
+   "text": "Different backgrounds may explain the difference.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3bfd1075.opus",
+   "ps": "dˈɪfəɹənt bˈækɡɹˌWndz mˈA ɪksplˈAn ðə dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Professor Wang Qi at Cornell University in the US has shown that the earliest memories of Americans date back to around 3.5 years of age, almost six months earlier than in Chinese people.",
+   "key": "4a2c88fe",
+   "text": "Professor Wang Qi at Cornell University in the US has shown that the earliest memories of Americans date back to around 3.5 years of age, almost six months earlier than in Chinese people.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4a2c88fe.opus",
+   "ps": "pɹəfˈɛsəɹ wˈɑŋ ʧˈi æt kɔɹnˈɛl jˌunəvˈɜɹsəTi ɪn ðə jˌuˈɛs hæz ʃˈOn ðæt ði ˈɜɹliᵻst mˈɛməɹiz ʌv əmˈɛɹəkᵊnz dˈAt bˈæk tʊ əɹˈWnd θɹˈi pYnt fˈIv jˈɪɹz ʌv ˈAʤ , ˈɔlmOst sˈɪks mˈʌnθs ˈɜɹliəɹ ðən ɪn ʧˌInˈiz pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Wang said that this is because American people are more self-focused (以自我为中心).",
+   "key": "274d7fad",
+   "text": "Wang said that this is because American people are more self-focused.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/274d7fad.opus",
+   "ps": "wˈɑŋ sˈɛd ðæt ðɪs ɪz bəkˈʌz əmˈɛɹəkᵊn pˈipᵊl ɑɹ mˈɔɹ sˌɛlffˈOkəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "However, in Asia, people play more roles in society and have more relationships with others.",
+   "key": "cbbe089e",
+   "text": "However, in Asia, people play more roles in society and have more relationships with others.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/cbbe089e.opus",
+   "ps": "hWˈɛvəɹ , ɪn ˈAʒə , pˈipᵊl plˈA mˈɔɹ ɹˈOlz ɪn səsˈIəTi ænd hæv mˈɔɹ ɹəlˈAʃənʃˌɪps wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "So it may take more time for Asian babies to remember many details.",
+   "key": "87672e62",
+   "text": "So it may take more time for Asian babies to remember many details.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/87672e62.opus",
+   "ps": "sˌO ɪt mˈA tˈAk mˈɔɹ tˈIm fɔɹ ˈAʒən bˈAbiz tə ɹəmˈɛmbəɹ mˈɛni dətˈAlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "How often parents talk about past experiences with their children can also influence when first memories appear.",
+   "key": "13edb933",
+   "text": "How often parents talk about past experiences with their children can also influence when first memories appear.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/13edb933.opus",
+   "ps": "hˌW ˈɔfᵊn pˈɛɹᵊnts tˈɔk əbˈWt pˈæst ɪkspˈɪɹiənsᵻz wɪð ðɛɹ ʧˈɪldɹᵊn kæn ˈɔlsO ˈɪnflʊəns wˌɛn fˈɜɹst mˈɛməɹiz əpˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "New Zealand's Maori people have their first memories as early as at the age of 2.5.",
+   "key": "cc84e946",
+   "text": "New Zealand's Maori people have their first memories as early as at the age of 2.5.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/cc84e946.opus",
+   "ps": "nˈu zˈiləndz mˈWɹi pˈipᵊl hæv ðɛɹ fˈɜɹst mˈɛməɹiz æz ˈɜɹli æz æt ði ˈAʤ ʌv tˈu pYnt fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "It's because the Maori culture values stories and deep conversations about past events.",
+   "key": "2d53e0e5",
+   "text": "It's because the Maori culture values stories and deep conversations about past events.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2d53e0e5.opus",
+   "ps": "ˌɪts bəkˈʌz ðə mˈWɹi kˈʌlʧəɹ vˈæljuz stˈɔɹiz ænd dˈip kˌɑnvəɹsˈAʃənz əbˈWt pˈæst əvˈɛnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Snow forests make up about 30% of the world's total forest areas.",
+   "key": "de873edd",
+   "text": "Snow forests make up about 30% of the world's total forest areas.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/de873edd.opus",
+   "ps": "snˈO fˈɔɹəsts mˌAk ˌʌp əbˈWt θˈɜɹTi pəɹsˈɛnt ʌv ðə wˈɜɹldz tˈOTᵊl fˈɔɹəst ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "These wonderful woodlands are not as famous as the Amazon or other rain forests, but they are important.",
+   "key": "edffffc4",
+   "text": "These wonderful woodlands are not as famous as the Amazon or other rain forests, but they are important.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/edffffc4.opus",
+   "ps": "ðˌiz wˈʌndəɹfᵊl wˈʊdləndz ɑɹ nˌɑt æz fˈAməs æz ði ˈæməzˌɑn ɔɹ ˈʌðəɹ ɹˈAn fˈɔɹəsts , bˌʌt ðA ɑɹ ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "To mark the International Day of Forests, we report on why they are so important for Earth's health and why they are at risk.",
+   "key": "00f43a9a",
+   "text": "To mark the International Day of Forests, we report on why they are so important for Earth's health and why they are at risk.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/00f43a9a.opus",
+   "ps": "tə mˈɑɹk ði ˌɪntəɹnˈæʃᵊnəl dˈA ʌv fˈɔɹəsts , wi ɹəpˈɔɹt ˌɔn wˌI ðA ɑɹ sˌO ɪmpˈɔɹtᵊnt fɔɹ ˈɜɹθs hˈɛlθ ænd wˌI ðA ɑɹ æt ɹˈɪsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Also known as northern or taiga (针叶林) forests, snow forests are found in the far north of the world, in areas that are quite cold and usually have a lot of snowfall.",
+   "key": "2bc5e249",
+   "text": "Also known as northern or taiga forests, snow forests are found in the far north of the world, in areas that are quite cold and usually have a lot of snowfall.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2bc5e249.opus",
+   "ps": "ˈɔlsO nˈOn æz nˈɔɹðəɹn ɔɹ tˈIɡə fˈɔɹəsts , snˈO fˈɔɹəsts ɑɹ fˈWnd ɪn ðə fˈɑɹ nˈɔɹθ ʌv ðə wˈɜɹld , ɪn ˈɛɹiəz ðæt ɑɹ kwˈIt kˈOld ænd jˈuʒəwəli hæv ɐ lˈɑt ʌv snˈOfˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "They lie across parts of Canada, China, Finland, Japan, Norway, Russia, Sweden and the US.",
+   "key": "e1e0a3a3",
+   "text": "They lie across parts of Canada, China, Finland, Japan, Norway, Russia, Sweden and the US.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e1e0a3a3.opus",
+   "ps": "ðˌA lˈI əkɹˈɔs pˈɑɹts ʌv kˈænədə , ʧˈInə , fˈɪnlənd , ʤəpˈæn , nˈɔɹwA , ɹˈʌʃə , swˈidᵊn ænd ðə jˌuˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Snow forests spread for thousands of miles and cover about 17% of the Earth's total land area.",
+   "key": "f5cc9974",
+   "text": "Snow forests spread for thousands of miles and cover about 17% of the Earth's total land area.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f5cc9974.opus",
+   "ps": "snˈO fˈɔɹəsts spɹˈɛd fɔɹ θˈWzᵊndz ʌv mˈIlz ænd kˈʌvəɹ əbˈWt sˌɛvəntˈin pəɹsˈɛnt ʌv ði ˈɜɹθs tˈOTᵊl lˈænd ˈɛɹiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Snow forests have very cold winters that can last up to six months, but even so, they are home to all kinds of animals.",
+   "key": "eecda5db",
+   "text": "Snow forests have very cold winters that can last up to six months, but even so, they are home to all kinds of animals.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/eecda5db.opus",
+   "ps": "snˈO fˈɔɹəsts hæv vˈɛɹi kˈOld wˈɪntəɹz ðæt kæn lˈæst ˌʌp tə sˈɪks mˈʌnθs , bˌʌt ˈivən sˌO , ðA ɑɹ hˈOm tʊ ˈɔl kˈIndz ʌv ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Animals that live in the snow forests include foxes, hares, mice, and wolves.",
+   "key": "a1ae2553",
+   "text": "Animals that live in the snow forests include foxes, hares, mice, and wolves.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a1ae2553.opus",
+   "ps": "ˈænəmᵊlz ðæt lˈɪv ɪn ðə snˈO fˈɔɹəsts ɪnklˈud fˈɑksᵻz , hˈɛɹz , mˈIs , ænd wˈʊlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In the US and Canada, as many as five billion birds from more than 300 species (物种) live in the forests in the breeding (繁殖) season.",
+   "key": "4c45198d",
+   "text": "In the US and Canada, as many as five billion birds from more than 300 species live in the forests in the breeding season.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4c45198d.opus",
+   "ps": "ɪn ðə jˌuˈɛs ænd kˈænədə , æz mˈɛni æz fˈIv bˈɪljən bˈɜɹdz fɹʌm mˈɔɹ ðən θɹˈi hˈʌndɹəd spˈiʃiz lˈɪv ɪn ðə fˈɔɹəsts ɪn ðə bɹˈidɪŋ sˈizᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Snow forests are facing several threats.",
+   "key": "a4a903fd",
+   "text": "Snow forests are facing several threats.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a4a903fd.opus",
+   "ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Trees are being cut down faster and faster for their wood, which can be used for construction (建设).",
+   "key": "2a86cf16",
+   "text": "Trees are being cut down faster and faster for their wood, which can be used for construction.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2a86cf16.opus",
+   "ps": "tɹˈiz ɑɹ bˈiɪŋ kˈʌt dˌWn fˈæstəɹ ænd fˈæstəɹ fɔɹ ðɛɹ wˈʊd , wˌɪʧ kæn bi jˈuzd fɔɹ kənstɹˈʌkʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Some forests are being cleared to make space for new roads and houses, or to allow coal mining and oil and gas industries to grow.",
+   "key": "150160ee",
+   "text": "Some forests are being cleared to make space for new roads and houses, or to allow coal mining and oil and gas industries to grow.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/150160ee.opus",
+   "ps": "sˌʌm fˈɔɹəsts ɑɹ bˈiɪŋ klˈɪɹd tə mˌAk spˈAs fɔɹ nˈu ɹˈOdz ænd hˈWsᵻz , ɔɹ tʊ əlˈW kˈOl mˈInɪŋ ænd ˈYl ænd ɡˈæs ˈɪndəstɹiz tə ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "All these threaten (威胁) the homes of wildlife.",
+   "key": "9a325a93",
+   "text": "All these threaten the homes of wildlife.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9a325a93.opus",
+   "ps": "ˈɔl ðiz θɹˈɛtn ðə hˈOmz ʌv wˈIldlˌIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+   "key": "d5935692",
+   "text": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d5935692.opus",
+   "ps": "ˌæz ðə wˈɜɹld ɡɛts wˈɔɹməɹ , ðə ɹˈɪsk ʌv fˈIəɹz ɪn snˈO fˈɔɹəsts θɹˈɛtnz hjˈuʤ ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Environmental and wildlife groups around the world are working hard to make snow forests protected areas.",
+   "key": "467cd4dc",
+   "text": "Environmental and wildlife groups around the world are working hard to make snow forests protected areas.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/467cd4dc.opus",
+   "ps": "ənvˌIɹənmˈɛntᵊl ænd wˈIldlˌIf ɡɹˈups əɹˈWnd ðə wˈɜɹld ɑɹ wˈɜɹkɪŋ hˈɑɹd tə mˌAk snˈO fˈɔɹəsts pɹətˈɛktᵻd ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "This means that cutting down trees is controlled in some areas.",
+   "key": "9ca8aab6",
+   "text": "This means that cutting down trees is controlled in some areas.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9ca8aab6.opus",
+   "ps": "ðˌɪs mˈinz ðæt kˈʌTɪŋ dˌWn tɹˈiz ɪz kəntɹˈOld ɪn sˌʌm ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "When wood is needed, replanting plans and careful management help to reduce the bad influence.",
+   "key": "ad191546",
+   "text": "When wood is needed, replanting plans and careful management help to reduce the bad influence.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ad191546.opus",
+   "ps": "wˌɛn wˈʊd ɪz nˈidᵻd , ɹᵻplˈæntɪŋ plˈænz ænd kˈɛɹfᵊl mˈænɪʤmənt hˈɛlp tə ɹədˈus ðə bˈæd ˈɪnflʊəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Wearable technology is more popular than ever.",
+   "key": "86a019c9",
+   "text": "Wearable technology is more popular than ever.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/86a019c9.opus",
+   "ps": "wˈɛɹəbᵊl tɛknˈɑləʤi ɪz mˈɔɹ pˈɑpjələɹ ðən ˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "From smartwatches to health-tracking rings (健康追踪手环), these wearable tools allow us to track heart conditions and more.",
+   "key": "ea9126fb",
+   "text": "From smartwatches to health-tracking rings, these wearable tools allow us to track heart conditions and more.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ea9126fb.opus",
+   "ps": "fɹˌʌm smˈɑɹtwɑʧᵻz tə hˌɛlθtɹˈækɪŋ ɹˈɪŋz , ðiz wˈɛɹəbᵊl tˈulz əlˈW ˌʌs tə tɹˈæk hˈɑɹt kəndˈɪʃənz ænd mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "While these tools often encourage healthier lifestyles and physical activities, they can also lead to an unhealthy dependence.",
+   "key": "26903eba",
+   "text": "While these tools often encourage healthier lifestyles and physical activities, they can also lead to an unhealthy dependence.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/26903eba.opus",
+   "ps": "wˌIl ðiz tˈulz ˈɔfᵊn ɪnkˈɜɹɪʤ hˈɛlθiəɹ lˈIfstˌIlz ænd fˈɪzəkᵊl æktˈɪvəTiz , ðA kæn ˈɔlsO lˈid tə ɐn ˌʌnhˈɛlθi dəpˈɛndᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Many people consider the fitness tracker data (数据) as medical advice.",
+   "key": "ec4fb21d",
+   "text": "Many people consider the fitness tracker data as medical advice.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ec4fb21d.opus",
+   "ps": "mˈɛni pˈipᵊl kənsˈɪdəɹ ðə fˈɪtnəs tɹˈækəɹ dˈATə æz mˈɛdəkᵊl ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "This could lead to unnecessary fear.",
+   "key": "8e1ca681",
+   "text": "This could lead to unnecessary fear.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/8e1ca681.opus",
+   "ps": "ðˌɪs kʊd lˈid tʊ ˌʌnnˈɛsəsˌɛɹi fˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "The more users fixate (热衷于) on the results, the more they train their brains to worry about them.",
+   "key": "b1537c2c",
+   "text": "The more users fixate on the results, the more they train their brains to worry about them.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b1537c2c.opus",
+   "ps": "ðə mˈɔɹ jˈuzəɹz fˈɪksˌAt ˌɔn ðə ɹəzˈʌlts , ðə mˈɔɹ ðA tɹˈAn ðɛɹ bɹˈAnz tə wˈɜɹi əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Then what can we do to deal with the stress caused by these tools?",
+   "key": "0b011242",
+   "text": "Then what can we do to deal with the stress caused by these tools?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0b011242.opus",
+   "ps": "ðˈɛn wˌʌt kæn wi dˈu tə dˈil wɪð ðə stɹˈɛs kˈɔzd bI ðiz tˈulz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "If you catch yourself checking them too often, you should try to break the habit.",
+   "key": "d8a10b33",
+   "text": "If you catch yourself checking them too often, you should try to break the habit.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d8a10b33.opus",
+   "ps": "ˌɪf ju kˈæʧ jəɹsˈɛlf ʧˈɛkɪŋ ðˌɛm tˈu ˈɔfᵊn , ju ʃˌʊd tɹˈI tə bɹˈAk ðə hˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It won't feel comfortable at first, but if you don't take action to stop it, this habit will only grow stronger.",
+   "key": "4070b51d",
+   "text": "It won't feel comfortable at first, but if you don't take action to stop it, this habit will only grow stronger.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4070b51d.opus",
+   "ps": "ˌɪt wOnt fˈil kˈʌmfəɹTəbᵊl æt fˈɜɹst , bˌʌt ɪf ju dˈOnt tˈAk ˈækʃən tə stˈɑp ɪt , ðɪs hˈæbət wɪl ˈOnli ɡɹˈO stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "When the need to check data takes over, just take a break and bring yourself to the present moment.",
+   "key": "12eda697",
+   "text": "When the need to check data takes over, just take a break and bring yourself to the present moment.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/12eda697.opus",
+   "ps": "wˌɛn ðə nˈid tə ʧˈɛk dˈATə tˈAks ˈOvəɹ , ʤˈʌst tˈAk ɐ bɹˈAk ænd bɹˈɪŋ jəɹsˈɛlf tə ðə pɹˈɛzᵊnt mˈOmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Notice what you see, hear and feel around.",
+   "key": "e9cb4f71",
+   "text": "Notice what you see, hear and feel around.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e9cb4f71.opus",
+   "ps": "nˈOTəs wˌʌt ju sˈi , hˈɪɹ ænd fˈil əɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Besides getting over this unhealthy habit, rethinking your relationship with these wearable tools can further reduce stress.",
+   "key": "b5d36619",
+   "text": "Besides getting over this unhealthy habit, rethinking your relationship with these wearable tools can further reduce stress.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b5d36619.opus",
+   "ps": "bəsˈIdz ɡˈɛTɪŋ ˈOvəɹ ðɪs ˌʌnhˈɛlθi hˈæbət , ɹiθˈɪŋkɪŋ jʊɹ ɹəlˈAʃənʃˌɪp wɪð ðiz wˈɛɹəbᵊl tˈulz kæn fˈɜɹðəɹ ɹədˈus stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Reducing your time spent using them and creating tech-free breaks allow for more mindful living.",
+   "key": "9805ca76",
+   "text": "Reducing your time spent using them and creating tech-free breaks allow for more mindful living.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9805ca76.opus",
+   "ps": "ɹᵻdˈusɪŋ jʊɹ tˈIm spˈɛnt jˈuzɪŋ ðˌɛm ænd kɹiˈATɪŋ tˌɛkfɹˈi bɹˈAks əlˈW fɔɹ mˈɔɹ mˈIndfᵊl lˈɪvɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Research shows that reducing screen time has health benefits.",
+   "key": "d372b0ef",
+   "text": "Research shows that reducing screen time has health benefits.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d372b0ef.opus",
+   "ps": "ɹˈisˌɜɹʧ ʃˈOz ðæt ɹᵻdˈusɪŋ skɹˈin tˈIm hæz hˈɛlθ bˈɛnəfɪts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Another effective way is to power up our brain with good sleep.",
+   "key": "be5286df",
+   "text": "Another effective way is to power up our brain with good sleep.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/be5286df.opus",
+   "ps": "ənˈʌðəɹ əfˈɛktɪv wˈA ɪz tə pˈWəɹ ˌʌp ˌWəɹ bɹˈAn wɪð ɡˈʊd slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Instead of depending on a wearable tool to track sleep, focus on a fixed sleep schedule (规律作息).",
+   "key": "9e3725b5",
+   "text": "Instead of depending on a wearable tool to track sleep, focus on a fixed sleep schedule.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9e3725b5.opus",
+   "ps": "ɪnstˈɛd ʌv dᵻpˈɛndɪŋ ˌɔn ɐ wˈɛɹəbᵊl tˈul tə tɹˈæk slˈip , fˈOkəs ˌɔn ɐ fˈɪkst slˈip skˈɛʤˌul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Simple habits — like setting bedtimes and reducing screen time before sleep — can make a big difference.",
+   "key": "404dc67d",
+   "text": "Simple habits, like setting bedtimes and reducing screen time before sleep, can make a big difference.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/404dc67d.opus",
+   "ps": "sˈɪmpəl hˈæbəts , lˈIk sˈɛTɪŋ bˈɛdtˌImz ænd ɹᵻdˈusɪŋ skɹˈin tˈIm bəfˈɔɹ slˈip , kæn mˌAk ɐ bˈɪɡ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "While wearable tools are beneficial, balance is also important.",
+   "key": "a02eeb8d",
+   "text": "While wearable tools are beneficial, balance is also important.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a02eeb8d.opus",
+   "ps": "wˌIl wˈɛɹəbᵊl tˈulz ɑɹ bˌɛnəfˈɪʃᵊl , bˈæləns ɪz ˈɔlsO ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "We need to use them without doing harm to our mental health.",
+   "key": "69143f36",
+   "text": "We need to use them without doing harm to our mental health.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/69143f36.opus",
+   "ps": "wˌi nˈid tə jˈuz ðˌɛm wɪðˈWt dˈuɪŋ hˈɑɹm tʊ ˌWəɹ mˈɛntᵊl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Data is great, necessary and helpful, but we shouldn't be so data-driven that we forget to be human.",
+   "key": "3d286b34",
+   "text": "Data is great, necessary and helpful, but we shouldn't be so data-driven that we forget to be human.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3d286b34.opus",
+   "ps": "dˈATə ɪz ɡɹˈAt , nˈɛsəsˌɛɹi ænd hˈɛlpfᵊl , bˌʌt wi ʃˈʊdᵊnt bi sˌO dˌATədɹˈɪvən ðæt wi fəɹɡˈɛt tə bi hjˈumən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: Hi. Bill! You're reading the novel again.",
+   "key": "31fe810a",
+   "text": "Tom: Hi. Bill! You're reading the novel again.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/31fe810a.opus",
+   "ps": "tˈɑm : hˈI . bˈɪl ! jˌʊɹ ɹˈidɪŋ ðə nˈɑvᵊl əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: Yes, Tom. I'll never be tired of it.",
+   "key": "36bb2a36",
+   "text": "Bill: Yes, Tom. I'll never be tired of it.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/36bb2a36.opus",
+   "ps": "bˈɪl : jˈɛs , tˈɑm . ˌIl nˈɛvəɹ bi tˈIəɹd ʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: How many times have you read it?",
+   "key": "28c63eeb",
+   "text": "Tom: How many times have you read it?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/28c63eeb.opus",
+   "ps": "tˈɑm : hˌW mˈɛni tˈImz hæv ju ɹˈɛd ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: Three times. Every time I read it, I can always learn something new.",
+   "key": "5bfb8298",
+   "text": "Bill: Three times. Every time I read it, I can always learn something new.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/5bfb8298.opus",
+   "ps": "bˈɪl : θɹˈi tˈImz . ˈɛvəɹi tˈIm ˌI ɹˈid ɪt , ˌI kæn ˈɔlwˌAz lˈɜɹn sˈʌmθˌɪŋ nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: Really? Who wrote the book?",
+   "key": "f5048343",
+   "text": "Tom: Really? Who wrote the book?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f5048343.opus",
+   "ps": "tˈɑm : ɹˈiᵊli ? hˌu ɹˈOt ðə bˈʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: Mark Twain. I think he is a great writer. How do you like Mark Twain?",
+   "key": "1e363f21",
+   "text": "Bill: Mark Twain. I think he is a great writer. How do you like Mark Twain?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/1e363f21.opus",
+   "ps": "bˈɪl : mˈɑɹk twˈAn . ˌI θˈɪŋk hi ɪz ɐ ɡɹˈAt ɹˈITəɹ . hˌW dˈu ju lˈIk mˈɑɹk twˈAn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: He is also my favorite foreign writer. Can I look at the book and see if it interests me?",
+   "key": "7df0ed69",
+   "text": "Tom: He is also my favorite foreign writer. Can I look at the book and see if it interests me?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7df0ed69.opus",
+   "ps": "tˈɑm : hˌi ɪz ˈɔlsO mI fˈAvəɹət fˈɔɹən ɹˈITəɹ . kˌæn ˌI lˈʊk æt ðə bˈʊk ænd sˈi ɪf ɪt ˈɪntɹəsts mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: OK, here you are!",
+   "key": "e5aa860e",
+   "text": "Bill: OK, here you are!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e5aa860e.opus",
+   "ps": "bˈɪl : ˌOkˈA , hˈɪɹ ju ɑɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: It's great. I haven't seen such a novel for long. His novels still make sense to people today. Where did you buy it?",
+   "key": "a4b4a2d2",
+   "text": "Tom: It's great. I haven't seen such a novel for long. His novels still make sense to people today. Where did you buy it?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a4b4a2d2.opus",
+   "ps": "tˈɑm : ˌɪts ɡɹˈAt . ˌI hˈævᵊnt sˈin sˈʌʧ ɐ nˈɑvᵊl fɔɹ lˈɔŋ . hˌɪz nˈɑvᵊlz stˈɪl mˌAk sˈɛns tə pˈipᵊl tədˈA . wˌɛɹ dˈɪd ju bˈI ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: In the SISYPHE Bookshop.",
+   "key": "40fedd30",
+   "text": "Bill: In the SISYPHE Bookshop.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/40fedd30.opus",
+   "ps": "bˈɪl : ɪn ði sˈɪsəfi bˈʊkʃɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: Oh, I don't know where it is. Is it far from our school?",
+   "key": "0e0e548f",
+   "text": "Tom: Oh, I don't know where it is. Is it far from our school?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0e0e548f.opus",
+   "ps": "tˈɑm : ˈO , ˌI dˈOnt nˈO wˌɛɹ ɪt ɪz . ˌɪz ɪt fˈɑɹ fɹʌm ˌWəɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bill: No. Only about 1.5 kilometers from our school. It's convenient to go by bike or subway.",
+   "key": "6cf42d5c",
+   "text": "Bill: No. Only about 1.5 kilometers from our school. It's convenient to go by bike or subway.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6cf42d5c.opus",
+   "ps": "bˈɪl : nˈO . ˈOnli əbˈWt wˈʌn pYnt fˈIv kəlˈɑməTəɹz fɹʌm ˌWəɹ skˈul . ˌɪts kənvˈinjənt tə ɡˌO bI bˈIk ɔɹ sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Tom: Oh, I see. I'm riding there to get one, too. Thank you!",
+   "key": "ec1b3e5b",
+   "text": "Tom: Oh, I see. I'm riding there to get one, too. Thank you!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ec1b3e5b.opus",
+   "ps": "tˈɑm : ˈO , ˌI sˈi . ˌIm ɹˈIdɪŋ ðɛɹ tə ɡɛt wˈʌn , tˈu . θˈæŋk ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "One afternoon, Emma and Lisa sat on a park bench without any word, watching people go by.",
+   "key": "23a02766",
+   "text": "One afternoon, Emma and Lisa sat on a park bench without any word, watching people go by.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/23a02766.opus",
+   "ps": "wˈʌn ˌæftəɹnˈun , ˈɛmə ænd lˈisə sˈæt ˌɔn ɐ pˈɑɹk bˈɛnʧ wɪðˈWt ˈɛni wˈɜɹd , wˈɑʧɪŋ pˈipᵊl ɡˌO bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Then, Emma broke the silence.",
+   "key": "73054f9f",
+   "text": "Then, Emma broke the silence.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/73054f9f.opus",
+   "ps": "ðˈɛn , ˈɛmə bɹˈOk ðə sˈIləns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Do you ever wonder why we keep doing the same things day after day?\" Emma asked.",
+   "key": "a2dcc559",
+   "text": "\"Do you ever wonder why we keep doing the same things day after day?\" Emma asked.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a2dcc559.opus",
+   "ps": "“ dˈu ju ˈɛvəɹ wˈʌndəɹ wˌI wi kˈip dˈuɪŋ ðə sˈAm θˈɪŋz dˈA ˈæftəɹ dˈA ? ” ˈɛmə ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Having totally no idea, Lisa asked in doubt, \"What do you mean?\"",
+   "key": "261b5b01",
+   "text": "Having totally no idea, Lisa asked in doubt, \"What do you mean?\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/261b5b01.opus",
+   "ps": "hˈævɪŋ tˈOTəli nˈO Idˈiə , lˈisə ˈæskt ɪn dˈWt , “ wˌʌt dˈu ju mˈin ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Well, every day, we wake up, go to school, come home, and repeat.",
+   "key": "4854a24d",
+   "text": "\"Well, every day, we wake up, go to school, come home, and repeat.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4854a24d.opus",
+   "ps": "“ wˈɛl , ˈɛvəɹi dˈA , wi wˈAk ˌʌp , ɡˌO tə skˈul , kˈʌm hˈOm , ænd ɹəpˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It feels... boring, like we're just finishing the task.\"",
+   "key": "ab001284",
+   "text": "It feels... boring, like we're just finishing the task.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ab001284.opus",
+   "ps": "ˌɪt fˈilz . . . bˈɔɹɪŋ , lˈIk wɪɹ ʤˈʌst fˈɪnɪʃɪŋ ðə tˈæsk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Lisa nodded thoughtfully.",
+   "key": "14ba0227",
+   "text": "Lisa nodded thoughtfully.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/14ba0227.opus",
+   "ps": "lˈisə nˈɑdᵻd θˈɔtfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"I get that.",
+   "key": "d6c81a3d",
+   "text": "\"I get that.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d6c81a3d.opus",
+   "ps": "“ ˌI ɡɛt ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "But isn't there something bigger behind it?",
+   "key": "2b552bb5",
+   "text": "But isn't there something bigger behind it?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2b552bb5.opus",
+   "ps": "bˌʌt ˈɪzᵊnt ðɛɹ sˈʌmθˌɪŋ bˈɪɡəɹ bəhˈInd ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Like, a purpose?\"",
+   "key": "cc9ad38e",
+   "text": "Like, a purpose?\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/cc9ad38e.opus",
+   "ps": "lˈIk , ɐ pˈɜɹpəs ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Then Lisa pointed to a man jogging by happily.",
+   "key": "7e086865",
+   "text": "Then Lisa pointed to a man jogging by happily.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7e086865.opus",
+   "ps": "ðˈɛn lˈisə pˈYntᵻd tə ɐ mˈæn ʤˈɑɡɪŋ bI hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"See that guy?",
+   "key": "9eda9423",
+   "text": "\"See that guy?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9eda9423.opus",
+   "ps": "“ sˈi ðˈæt ɡˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He's running, but he's smiling.",
+   "key": "ed0a9d4a",
+   "text": "He's running, but he's smiling.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ed0a9d4a.opus",
+   "ps": "hˌiz ɹˈʌnɪŋ , bˌʌt hiz smˈIlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Maybe it's not about the running itself, but how he feels about doing it.\"",
+   "key": "9626f387",
+   "text": "Maybe it's not about the running itself, but how he feels about doing it.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9626f387.opus",
+   "ps": "mˈAbi ɪts nˌɑt əbˈWt ðə ɹˈʌnɪŋ ɪtsˈɛlf , bˌʌt hˌW hi fˈilz əbˈWt dˈuɪŋ ɪt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Emma raised an eyebrow (眉毛).",
+   "key": "f251f34c",
+   "text": "Emma raised an eyebrow.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f251f34c.opus",
+   "ps": "ˈɛmə ɹˈAzd ɐn ˈIbɹˌW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"So, you're saying it's about perspective (角度)?\"",
+   "key": "5a357a95",
+   "text": "\"So, you're saying it's about perspective?\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/5a357a95.opus",
+   "ps": "“ sˌO , jʊɹ sˈAɪŋ ɪts əbˈWt pəɹspˈɛktɪv ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Exactly,\" Lisa said.",
+   "key": "b85310b1",
+   "text": "\"Exactly,\" Lisa said.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b85310b1.opus",
+   "ps": "“ ɪɡzˈæktli , ” lˈisə sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Maybe it is not the tasks themselves, but how we see them makes us bored.",
+   "key": "eee6c3cd",
+   "text": "\"Maybe it is not the tasks themselves, but how we see them makes us bored.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/eee6c3cd.opus",
+   "ps": "“ mˈAbi ɪt ɪz nˌɑt ðə tˈæsks ðəmsˈɛlvz , bˌʌt hˌW wi sˈi ðˌɛm mˌAks ˌʌs bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The small things can be important if we find meaning in them.\"",
+   "key": "a53bf3c7",
+   "text": "The small things can be important if we find meaning in them.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a53bf3c7.opus",
+   "ps": "ðə smˈɔl θˈɪŋz kæn bi ɪmpˈɔɹtᵊnt ɪf wi fˈInd mˈinɪŋ ɪn ðˌɛm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Emma thought for a moment.",
+   "key": "520ab88a",
+   "text": "Emma thought for a moment.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/520ab88a.opus",
+   "ps": "ˈɛmə θˈɔt fɔɹ ɐ mˈOmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"But how do you find meaning in something like dealing with schoolwork?\"",
+   "key": "999804ac",
+   "text": "\"But how do you find meaning in something like dealing with schoolwork?\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/999804ac.opus",
+   "ps": "“ bˌʌt hˌW dˈu ju fˈInd mˈinɪŋ ɪn sˈʌmθˌɪŋ lˈIk dˈilɪŋ wɪð skˈulwˌɜɹk ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Lisa smiled, \"Maybe it's a step towards a bigger goal.",
+   "key": "837ebd60",
+   "text": "Lisa smiled, \"Maybe it's a step towards a bigger goal.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/837ebd60.opus",
+   "ps": "lˈisə smˈIld , “ mˈAbi ɪts ɐ stˈɛp tˈɔɹdz ɐ bˈɪɡəɹ ɡˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Life's like a puzzle (拼图).",
+   "key": "5c976fbb",
+   "text": "Life's like a puzzle.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/5c976fbb.opus",
+   "ps": "lˈIfs lˈIk ɐ pˈʌzᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Each piece might seem small or unimportant, but gradually, they are put together and create something meaningful.",
+   "key": "fd516bda",
+   "text": "Each piece might seem small or unimportant, but gradually, they are put together and create something meaningful.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fd516bda.opus",
+   "ps": "ˈiʧ pˈis mˌIt sˈim smˈɔl ɔɹ ˌʌnəmpˈɔɹtᵊnt , bˌʌt ɡɹˈæʤəwəli , ðA ɑɹ pˌʊt təɡˈɛðəɹ ænd kɹiˈAt sˈʌmθˌɪŋ mˈinɪŋfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It's up to us to see the bigger picture.\"",
+   "key": "5edbe8ad",
+   "text": "It's up to us to see the bigger picture.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/5edbe8ad.opus",
+   "ps": "ˌɪts ˌʌp tʊ ˌʌs tə sˈi ðə bˈɪɡəɹ pˈɪkʧəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"So, it's not about changing what we do, but how we see it.\"",
+   "key": "a757b5bf",
+   "text": "\"So, it's not about changing what we do, but how we see it.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a757b5bf.opus",
+   "ps": "“ sˌO , ɪts nˌɑt əbˈWt ʧˈAnʤɪŋ wˌʌt wi dˈu , bˌʌt hˌW wi sˈi ɪt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Emma nodded slowly.",
+   "key": "53dc4ad1",
+   "text": "Emma nodded slowly.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/53dc4ad1.opus",
+   "ps": "ˈɛmə nˈɑdᵻd slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"That's true,\" Lisa said.",
+   "key": "6aeeb832",
+   "text": "\"That's true,\" Lisa said.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6aeeb832.opus",
+   "ps": "“ ðˈæts tɹˈu , ” lˈisə sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"When you change the way you look at something, even the common things can become meaningful.\"",
+   "key": "2f9bcd4f",
+   "text": "\"When you change the way you look at something, even the common things can become meaningful.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2f9bcd4f.opus",
+   "ps": "“ wˌɛn ju ʧˈAnʤ ðə wˈA ju lˈʊk æt sˈʌmθˌɪŋ , ˈivən ðə kˈɑmən θˈɪŋz kæn bəkˈʌm mˈinɪŋfᵊl . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Emma looked around, her eyes getting brighter.",
+   "key": "6af4442a",
+   "text": "Emma looked around, her eyes getting brighter.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6af4442a.opus",
+   "ps": "ˈɛmə lˈʊkt əɹˈWnd , hɜɹ ˈIz ɡˈɛTɪŋ bɹˈITəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"I get it now.",
+   "key": "7e9c9be5",
+   "text": "\"I get it now.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7e9c9be5.opus",
+   "ps": "“ ˌI ɡɛt ɪt nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It's not about the tasks — it's about the meaning we give them.\"",
+   "key": "e2765c5e",
+   "text": "It's not about the tasks, it's about the meaning we give them.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e2765c5e.opus",
+   "ps": "ˌɪts nˌɑt əbˈWt ðə tˈæsks , ɪts əbˈWt ðə mˈinɪŋ wi ɡˈɪv ðˌɛm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "In the busy streets of Shanghai, a young woman wearing traditional Chinese ethnic (民族的) clothing turns heads.",
+   "key": "9ff4da9f",
+   "text": "In the busy streets of Shanghai, a young woman wearing traditional Chinese ethnic clothing turns heads.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9ff4da9f.opus",
+   "ps": "ɪn ðə bˈɪzi stɹˈits ʌv ʃæŋhˈI , ɐ jˈʌŋ wˈʊmən wˈɛɹɪŋ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɛθnɪk klˈOðɪŋ tˈɜɹnz hˈɛdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Her name is Mahoney, an American girl.",
+   "key": "6008323f",
+   "text": "Her name is Mahoney, an American girl.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6008323f.opus",
+   "ps": "hˌɜɹ nˈAm ɪz məhˈOni , ɐn əmˈɛɹəkᵊn ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mahoney has lived in Shanghai since she was a child.",
+   "key": "72dc5e12",
+   "text": "Mahoney has lived in Shanghai since she was a child.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/72dc5e12.opus",
+   "ps": "məhˈOni hæz lˈɪvd ɪn ʃæŋhˈI sˈɪns ʃi wʌz ɐ ʧˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "From folk dance to traditional food, she has always had a deep love for Chinese culture.",
+   "key": "d2233b53",
+   "text": "From folk dance to traditional food, she has always had a deep love for Chinese culture.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d2233b53.opus",
+   "ps": "fɹˌʌm fˈOk dˈæns tə tɹədˈɪʃᵊnəl fˈud , ʃi hæz ˈɔlwˌAz hæd ɐ dˈip lˈʌv fɔɹ ʧˌInˈiz kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The longer she stays in China, the more she loses herself in its beauty.",
+   "key": "e1984c85",
+   "text": "The longer she stays in China, the more she loses herself in its beauty.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e1984c85.opus",
+   "ps": "ðə lˈɔŋɡəɹ ʃi stˈAz ɪn ʧˈInə , ðə mˈɔɹ ʃi lˈuzᵻz həɹsˈɛlf ɪn ɪts bjˈuTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Now her social media series (系列), \"Foreigners Challenge: Wearing All 56 Chinese Ethnic Clothes,\" is popular online.",
+   "key": "b4baa2b4",
+   "text": "Now her social media series, \"Foreigners Challenge: Wearing All 56 Chinese Ethnic Clothes,\" is popular online.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b4baa2b4.opus",
+   "ps": "nˈW hɜɹ sˈOʃᵊl mˈidiə sˈɪɹiz , “ fˈɔɹənəɹz ʧˈælənʤ : wˈɛɹɪŋ ˈɔl fˈɪfti sˈɪks ʧˌInˈiz ˈɛθnɪk klˈOðz , ” ɪz pˈɑpjələɹ ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The series begins with a video of her wearing traditional Mongolian clothing.",
+   "key": "55007839",
+   "text": "The series begins with a video of her wearing traditional Mongolian clothing.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/55007839.opus",
+   "ps": "ðə sˈɪɹiz bəɡˈɪnz wɪð ɐ vˈɪdiO ʌv hɜɹ wˈɛɹɪŋ tɹədˈɪʃᵊnəl mɑŋɡˈOljən klˈOðɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+   "key": "ba05d7a3",
+   "text": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ba05d7a3.opus",
+   "ps": "ˌæz ʃi wˈɔks dˌWn ðə stɹˈit , mˈɛni pˈipᵊl stˈɑp tə tˈAk fˈOTOz wɪð hˌɜɹ , ænd sˌʌm ˈæsk hɜɹ kwˈɛsʧᵊnz tə lˈɜɹn mˈɔɹ əbˈWt wˌʌt ʃiz wˈɛɹɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mahoney explored many other ethnic clothes as well.",
+   "key": "5dab2873",
+   "text": "Mahoney explored many other ethnic clothes as well.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/5dab2873.opus",
+   "ps": "məhˈOni ɪksplˈɔɹd mˈɛni ˈʌðəɹ ˈɛθnɪk klˈOðz æz wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She looked into the culture and history behind the clothes.",
+   "key": "c13fa1aa",
+   "text": "She looked into the culture and history behind the clothes.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c13fa1aa.opus",
+   "ps": "ʃˌi lˈʊkt ˈɪntu ðə kˈʌlʧəɹ ænd hˈɪstəɹi bəhˈInd ðə klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Sometimes, she even traveled to visit the ethnic groups.",
+   "key": "6c13436a",
+   "text": "Sometimes, she even traveled to visit the ethnic groups.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6c13436a.opus",
+   "ps": "sˈʌmtˌImz , ʃi ˈivən tɹˈævəld tə vˈɪzət ði ˈɛθnɪk ɡɹˈups ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mahoney says this challenge isn't just about fashion.",
+   "key": "f64606b1",
+   "text": "Mahoney says this challenge isn't just about fashion.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f64606b1.opus",
+   "ps": "məhˈOni sˈɛz ðɪs ʧˈælənʤ ˈɪzᵊnt ʤˈʌst əbˈWt fˈæʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "It's also about bridging different cultures.",
+   "key": "f2634194",
+   "text": "It's also about bridging different cultures.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f2634194.opus",
+   "ps": "ˌɪts ˈɔlsO əbˈWt bɹˈɪʤɪŋ dˈɪfəɹənt kˈʌlʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "In fact, her friends in the U.S. didn't know much about China's rich traditions until they saw her videos.",
+   "key": "63b48299",
+   "text": "In fact, her friends in the U.S. didn't know much about China's rich traditions until they saw her videos.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/63b48299.opus",
+   "ps": "ɪn fˈækt , hɜɹ fɹˈɛndz ɪn ðə jˌuˈɛs dˈɪdᵊnt nˈO mˈʌʧ əbˈWt ʧˈInəz ɹˈɪʧ tɹədˈɪʃənz ˌʌntˈɪl ðA sˈɔ hɜɹ vˈɪdiOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Lately, Mahoney has started a new \"Foreigners Challenge.\"",
+   "key": "62f1afec",
+   "text": "Lately, Mahoney has started a new \"Foreigners Challenge.\"",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/62f1afec.opus",
+   "ps": "lˈAtli , məhˈOni hæz stˈɑɹTᵻd ɐ nˈu “ fˈɔɹənəɹz ʧˈælənʤ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She wants to try 100 of China's intangible cultural heritages (非物质文化遗产).",
+   "key": "50b57180",
+   "text": "She wants to try 100 of China's intangible cultural heritages.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/50b57180.opus",
+   "ps": "ʃˌi wˈɑnts tə tɹˈI wˈʌn hˈʌndɹəd ʌv ʧˈInəz ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "For her, it is more than fun.",
+   "key": "13a70c63",
+   "text": "For her, it is more than fun.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/13a70c63.opus",
+   "ps": "fˌɔɹ hˌɜɹ , ɪt ɪz mˈɔɹ ðən fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She hopes that her videos will encourage more people to take a closer look at Chinese culture.",
+   "key": "eecd2e25",
+   "text": "She hopes that her videos will encourage more people to take a closer look at Chinese culture.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/eecd2e25.opus",
+   "ps": "ʃˌi hˈOps ðæt hɜɹ vˈɪdiOz wɪl ɪnkˈɜɹɪʤ mˈɔɹ pˈipᵊl tə tˈAk ɐ klˈOsəɹ lˈʊk æt ʧˌInˈiz kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Dear David,",
+   "key": "fbaef00d",
+   "text": "Dear David.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fbaef00d.opus",
+   "ps": "dˈɪɹ dˈAvəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
+   "key": "45a06de0",
+   "text": "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/45a06de0.opus",
+   "ps": "nˈOɪŋ ðæt ju ɑɹ ˈɪntɹəstᵻd ɪn ˌWəɹ skˈul ʧˌInˈiz pˈOətɹi kˌɑmpətˈɪʃən , ˌIm ɹˈITɪŋ tʊ ɪnvˈIt ju tə ʤˈYn ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "It will be held in the school hall on July 10th, 2026.",
+   "key": "93d0e721",
+   "text": "It will be held in the school hall on July 10th, 2026.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/93d0e721.opus",
+   "ps": "ˌɪt wɪl bi hˈɛld ɪn ðə skˈul hˈɔl ˌɔn ʤəlˈI tˈɛnθ , twˈɛnti twˈɛnti sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Learning poems by heart is good exercise for your memory.",
+   "key": "fa5f74e6",
+   "text": "Learning poems by heart is good exercise for your memory.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fa5f74e6.opus",
+   "ps": "lˈɜɹnɪŋ pˈOəmz bI hˈɑɹt ɪz ɡˈʊd ˈɛksəɹsˌIz fɔɹ jʊɹ mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Since many poems tell stories, you can also learn a lot about Chinese culture.",
+   "key": "621d983a",
+   "text": "Since many poems tell stories, you can also learn a lot about Chinese culture.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/621d983a.opus",
+   "ps": "sˈɪns mˈɛni pˈOəmz tˈɛl stˈɔɹiz , ju kæn ˈɔlsO lˈɜɹn ɐ lˈɑt əbˈWt ʧˌInˈiz kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "What's more, you can make friends who love poetry.",
+   "key": "133719a3",
+   "text": "What's more, you can make friends who love poetry.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/133719a3.opus",
+   "ps": "wˌʌts mˈɔɹ , ju kæn mˌAk fɹˈɛndz hˌu lˈʌv pˈOətɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Here are some tips for you.",
+   "key": "2c8f4223",
+   "text": "Here are some tips for you.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2c8f4223.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm tˈɪps fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "First, read a short poem aloud every day.",
+   "key": "3ac82df1",
+   "text": "First, read a short poem aloud every day.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3ac82df1.opus",
+   "ps": "fˈɜɹst , ɹˈid ɐ ʃˈɔɹt pˈOəm əlˈWd ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "You can start with \"Quiet Night Thoughts\" by Li Bai, which has only twenty characters.",
+   "key": "7f878d72",
+   "text": "You can start with \"Quiet Night Thoughts\" by Li Bai, which has only twenty characters.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7f878d72.opus",
+   "ps": "jˌu kæn stˈɑɹt wɪð “ kwˈIət nˈIt θˈɔts ” bI lˈi bˈI , wˌɪʧ hæz ˈOnli twˈɛnti kˈɛɹəktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Second, watch videos online to learn how to read with feeling.",
+   "key": "510a3b8d",
+   "text": "Second, watch videos online to learn how to read with feeling.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/510a3b8d.opus",
+   "ps": "sˈɛkənd , wˈɑʧ vˈɪdiOz ˌɑnlˈIn tə lˈɜɹn hˌW tə ɹˈid wɪð fˈilɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Most importantly, stay calm and confident on stage.",
+   "key": "1bd5d42f",
+   "text": "Most importantly, stay calm and confident on stage.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/1bd5d42f.opus",
+   "ps": "mˈOst ɪmpˈɔɹTᵊntli , stˈA kˈɑm ænd kˈɑnfədᵊnt ˌɔn stˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'd love to practice with you after school.",
+   "key": "2e2579aa",
+   "text": "I'd love to practice with you after school.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2e2579aa.opus",
+   "ps": "ˌId lˈʌv tə pɹˈæktəs wɪð ju ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I hope to see you there!",
+   "key": "c9183a84",
+   "text": "I hope to see you there!",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c9183a84.opus",
+   "ps": "ˌI hˈOp tə sˈi ju ðˈɛɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Li Hua",
+   "key": "adc1b640",
+   "text": "Li Hua.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/adc1b640.opus",
+   "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My brother broke the school record in the long jump.",
+   "key": "d742c59e",
+   "text": "My brother broke the school record in the long jump.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d742c59e.opus",
+   "ps": "mˌI bɹˈʌðəɹ bɹˈOk ðə skˈul ɹˈɛkəɹd ɪn ðə lˈɔŋ ʤˈʌmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The two friends sat in silence for a few minutes.",
+   "key": "e14d5218",
+   "text": "The two friends sat in silence for a few minutes.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e14d5218.opus",
+   "ps": "ðə tˈu fɹˈɛndz sˈæt ɪn sˈIləns fɔɹ ɐ fjˈu mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Every visitor should follow this rule in the park.",
+   "key": "97de0342",
+   "text": "Every visitor should follow this rule in the park.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/97de0342.opus",
+   "ps": "ˈɛvəɹi vˈɪzəTəɹ ʃˌʊd fˈɑlO ðɪs ɹˈul ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He always keeps his promise to his friends.",
+   "key": "c2628546",
+   "text": "He always keeps his promise to his friends.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c2628546.opus",
+   "ps": "hˌi ˈɔlwˌAz kˈips hɪz pɹˈɑməs tə hɪz fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "When you are in doubt, ask your teacher for help.",
+   "key": "2689cb4b",
+   "text": "When you are in doubt, ask your teacher for help.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2689cb4b.opus",
+   "ps": "wˌɛn ju ɑɹ ɪn dˈWt , ˈæsk jʊɹ tˈiʧəɹ fɔɹ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She smiled in relief when she found her keys.",
+   "key": "c921c22a",
+   "text": "She smiled in relief when she found her keys.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c921c22a.opus",
+   "ps": "ʃˌi smˈIld ɪn ɹəlˈif wˌɛn ʃi fˈWnd hɜɹ kˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Small things can bring us great happiness every day.",
+   "key": "9a03410a",
+   "text": "Small things can bring us great happiness every day.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9a03410a.opus",
+   "ps": "smˈɔl θˈɪŋz kæn bɹˈɪŋ ˌʌs ɡɹˈAt hˈæpinəs ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He shouted in anger and walked out of the room.",
+   "key": "be3ef4d6",
+   "text": "He shouted in anger and walked out of the room.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/be3ef4d6.opus",
+   "ps": "hˌi ʃˈWTᵻd ɪn ˈæŋɡəɹ ænd wˈɔkt ˈWt ʌv ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Listening to soft music is relaxing after a long day.",
+   "key": "e81f7423",
+   "text": "Listening to soft music is relaxing after a long day.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e81f7423.opus",
+   "ps": "lˈɪsənɪŋ tə sˈɔft mjˈuzɪk ɪz ɹəlˈæksɪŋ ˈæftəɹ ɐ lˈɔŋ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is surprising that he never feels tired.",
+   "key": "b22585d9",
+   "text": "It is surprising that he never feels tired.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b22585d9.opus",
+   "ps": "ˌɪt ɪz səɹpɹˈIzɪŋ ðæt hi nˈɛvəɹ fˈilz tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Doing the same thing every day can be boring.",
+   "key": "34862644",
+   "text": "Doing the same thing every day can be boring.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/34862644.opus",
+   "ps": "dˈuɪŋ ðə sˈAm θˈɪŋ ˈɛvəɹi dˈA kæn bi bˈɔɹɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The last ten minutes of the game were exciting.",
+   "key": "a81fcca2",
+   "text": "The last ten minutes of the game were exciting.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a81fcca2.opus",
+   "ps": "ðə lˈæst tˈɛn mˈɪnəts ʌv ðə ɡˈAm wɜɹ ɪksˈITɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I thought about it for a long time last night.",
+   "key": "99540a1a",
+   "text": "I thought about it for a long time last night.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/99540a1a.opus",
+   "ps": "ˌI θˈɔt əbˈWt ɪt fɔɹ ɐ lˈɔŋ tˈIm lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My best friend sat behind me on the bus.",
+   "key": "a1cc6d5d",
+   "text": "My best friend sat behind me on the bus.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a1cc6d5d.opus",
+   "ps": "mˌI bˈɛst fɹˈɛnd sˈæt bəhˈInd mˌi ˌɔn ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Emma is kind, so everyone likes to talk with her.",
+   "key": "6ee57678",
+   "text": "Emma is kind, so everyone likes to talk with her.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/6ee57678.opus",
+   "ps": "ˈɛmə ɪz kˈInd , sˌO ˈɛvɹiwən lˈIks tə tˈɔk wɪð hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The man smiled when the children waved to him.",
+   "key": "73fc850e",
+   "text": "The man smiled when the children waved to him.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/73fc850e.opus",
+   "ps": "ðə mˈæn smˈIld wˌɛn ðə ʧˈɪldɹᵊn wˈAvd tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Lisa talked to her teacher about the school trip.",
+   "key": "3114ef74",
+   "text": "Lisa talked to her teacher about the school trip.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3114ef74.opus",
+   "ps": "lˈisə tˈɔkt tə hɜɹ tˈiʧəɹ əbˈWt ðə skˈul tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She wrote to her friend about her new school.",
+   "key": "25aaf1c8",
+   "text": "She wrote to her friend about her new school.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/25aaf1c8.opus",
+   "ps": "ʃˌi ɹˈOt tə hɜɹ fɹˈɛnd əbˈWt hɜɹ nˈu skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He stuck to his plan and ran every morning.",
+   "key": "d573a0d5",
+   "text": "He stuck to his plan and ran every morning.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d573a0d5.opus",
+   "ps": "hˌi stˈʌk tə hɪz plˈæn ænd ɹˈæn ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The boy pointed to the birds in the tree.",
+   "key": "80e0ab55",
+   "text": "The boy pointed to the birds in the tree.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/80e0ab55.opus",
+   "ps": "ðə bˈY pˈYntᵻd tə ðə bˈɜɹdz ɪn ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man is smiling at the children.",
+   "key": "23e7a5c1",
+   "text": "The old man is smiling at the children.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/23e7a5c1.opus",
+   "ps": "ði ˈOld mˈæn ɪz smˈIlɪŋ æt ðə ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Some boys are shouting loudly on the playground.",
+   "key": "167ffccf",
+   "text": "Some boys are shouting loudly on the playground.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/167ffccf.opus",
+   "ps": "sˌʌm bˈYz ɑɹ ʃˈWTɪŋ lˈWdli ˌɔn ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The little girl is crying because she lost her toy.",
+   "key": "451afe15",
+   "text": "The little girl is crying because she lost her toy.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/451afe15.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl ɪz kɹˈIɪŋ bəkˈʌz ʃi lˈɔst hɜɹ tˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please be quiet because the baby is sleeping now.",
+   "key": "a8f476e6",
+   "text": "Please be quiet because the baby is sleeping now.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a8f476e6.opus",
+   "ps": "plˈiz bi kwˈIət bəkˈʌz ðə bˈAbi ɪz slˈipɪŋ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He ran simply because it made him happy.",
+   "key": "61af11a1",
+   "text": "He ran simply because it made him happy.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/61af11a1.opus",
+   "ps": "hˌi ɹˈæn sˈɪmpli bəkˈʌz ɪt mˌAd hˌɪm hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Normally, I walk to school with my best friend.",
+   "key": "2c357cd8",
+   "text": "Normally, I walk to school with my best friend.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2c357cd8.opus",
+   "ps": "nˈɔɹməli , ˌI wˈɔk tə skˈul wɪð mI bˈɛst fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Finally, we finished the big puzzle together.",
+   "key": "ac368d71",
+   "text": "Finally, we finished the big puzzle together.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ac368d71.opus",
+   "ps": "fˈInᵊli , wi fˈɪnəʃt ðə bˈɪɡ pˈʌzᵊl təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Exactly! That is what I want to say,\" he said.",
+   "key": "e3f77222",
+   "text": "\"Exactly! That is what I want to say,\" he said.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e3f77222.opus",
+   "ps": "“ ɪɡzˈæktli ! ðˈæt ɪz wˌʌt ˌI wˈɑnt tə sˈA , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I didn't understand him until he drew a picture.",
+   "key": "ba61f456",
+   "text": "I didn't understand him until he drew a picture.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/ba61f456.opus",
+   "ps": "ˌI dˈɪdᵊnt ˌʌndəɹstˈænd hˌɪm ˌʌntˈɪl hi dɹˈu ɐ pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You will feel happier if you help other people.",
+   "key": "e0da75f3",
+   "text": "You will feel happier if you help other people.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/e0da75f3.opus",
+   "ps": "jˌu wɪl fˈil hˈæpiəɹ ɪf ju hˈɛlp ˈʌðəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It was raining, so we stayed at home.",
+   "key": "c4dc433d",
+   "text": "It was raining, so we stayed at home.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c4dc433d.opus",
+   "ps": "ˌɪt wʌz ɹˈAnɪŋ , sˌO wi stˈAd æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Though the work was hard, he still enjoyed it.",
+   "key": "0664542e",
+   "text": "Though the work was hard, he still enjoyed it.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0664542e.opus",
+   "ps": "ðˌO ðə wˈɜɹk wʌz hˈɑɹd , hi stˈɪl ɪnʤˈYd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We met at the school gate this morning.",
+   "key": "d646edba",
+   "text": "We met at the school gate this morning.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d646edba.opus",
+   "ps": "wˌi mˈɛt æt ðə skˈul ɡˈAt ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They often read books in the quiet park.",
+   "key": "2840b657",
+   "text": "They often read books in the quiet park.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/2840b657.opus",
+   "ps": "ðˌA ˈɔfᵊn ɹˈid bˈʊks ɪn ðə kwˈIət pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We often play basketball together after school.",
+   "key": "b66eb23a",
+   "text": "We often play basketball together after school.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b66eb23a.opus",
+   "ps": "wˌi ˈɔfᵊn plˈA bˈæskətbˌɔl təɡˈɛðəɹ ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The little dog ran towards its owner happily.",
+   "key": "f7379c13",
+   "text": "The little dog ran towards its owner happily.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/f7379c13.opus",
+   "ps": "ðə lˈɪTᵊl dˈɔɡ ɹˈæn tˈɔɹdz ɪts ˈOnəɹ hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The park is full of colorful flowers in spring.",
+   "key": "fec77a5a",
+   "text": "The park is full of colorful flowers in spring.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fec77a5a.opus",
+   "ps": "ðə pˈɑɹk ɪz fˈʊl ʌv kˈʌləɹfᵊl flˈWəɹz ɪn spɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Even a small act of kindness can help others.",
+   "key": "3ac5f40b",
+   "text": "Even a small act of kindness can help others.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/3ac5f40b.opus",
+   "ps": "ˈivən ɐ smˈɔl ˈækt ʌv kˈIndnəs kæn hˈɛlp ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old chair looks ugly, but it is strong.",
+   "key": "9aace71a",
+   "text": "The old chair looks ugly, but it is strong.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9aace71a.opus",
+   "ps": "ði ˈOld ʧˈɛɹ lˈʊks ˈʌɡli , bˌʌt ɪt ɪz stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "This bag is too heavy for the little boy.",
+   "key": "13324ef4",
+   "text": "This bag is too heavy for the little boy.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/13324ef4.opus",
+   "ps": "ðˌɪs bˈæɡ ɪz tˈu hˈɛvi fɔɹ ðə lˈɪTᵊl bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We worked together and finished the task on time.",
+   "key": "8aef8ee8",
+   "text": "We worked together and finished the task on time.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/8aef8ee8.opus",
+   "ps": "wˌi wˈɜɹkt təɡˈɛðəɹ ænd fˈɪnəʃt ðə tˈæsk ˌɔn tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We put the pieces together and saw a beautiful picture.",
+   "key": "0ade68e8",
+   "text": "We put the pieces together and saw a beautiful picture.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0ade68e8.opus",
+   "ps": "wˌi pˌʊt ðə pˈisᵻz təɡˈɛðəɹ ænd sˈɔ ɐ bjˈuTəfəl pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She solved the problem with her friend's help.",
+   "key": "213fc6de",
+   "text": "She solved the problem with her friend's help.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/213fc6de.opus",
+   "ps": "ʃˌi sˈɑlvd ðə pɹˈɑbləm wɪð hɜɹ fɹˈɛndz hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please write down your phone number on this paper.",
+   "key": "57554f19",
+   "text": "Please write down your phone number on this paper.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/57554f19.opus",
+   "ps": "plˈiz ɹˈIt dˌWn jʊɹ fˈOn nˈʌmbəɹ ˌɔn ðɪs pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man walked slowly along the river.",
+   "key": "c4f67c3b",
+   "text": "The old man walked slowly along the river.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c4f67c3b.opus",
+   "ps": "ði ˈOld mˈæn wˈɔkt slˈOli əlˈɔŋ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After school, she went directly to the library.",
+   "key": "95cb5a72",
+   "text": "After school, she went directly to the library.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/95cb5a72.opus",
+   "ps": "ˈæftəɹ skˈul , ʃi wˈɛnt dəɹˈɛktli tə ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He waited impatiently for the bus in the rain.",
+   "key": "37d14cc8",
+   "text": "He waited impatiently for the bus in the rain.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/37d14cc8.opus",
+   "ps": "hˌi wˈATᵻd ɪmpˈAʃəntli fɔɹ ðə bˈʌs ɪn ðə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She opened the letter from the school nervously.",
+   "key": "d7dcf293",
+   "text": "She opened the letter from the school nervously.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d7dcf293.opus",
+   "ps": "ʃˌi ˈOpᵊnd ðə lˈɛTəɹ fɹʌm ðə skˈul nˈɜɹvəsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You can look up new words in a dictionary.",
+   "key": "b68ce0f9",
+   "text": "You can look up new words in a dictionary.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/b68ce0f9.opus",
+   "ps": "jˌu kæn lˈʊk ˌʌp nˈu wˈɜɹdz ɪn ɐ dˈɪkʃənˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please look after my dog when I am away.",
+   "key": "09bcd737",
+   "text": "Please look after my dog when I am away.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/09bcd737.opus",
+   "ps": "plˈiz lˈʊk ˈæftəɹ mI dˈɔɡ wˌɛn ˌI ɐm əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "From here, the two hills look like sleeping cats.",
+   "key": "093ea23c",
+   "text": "From here, the two hills look like sleeping cats.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/093ea23c.opus",
+   "ps": "fɹˌʌm hˈɪɹ , ðə tˈu hˈɪlz lˈʊk lˈIk slˈipɪŋ kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Try to look at the problem in a new way.",
+   "key": "fd069f36",
+   "text": "Try to look at the problem in a new way.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fd069f36.opus",
+   "ps": "tɹˈI tə lˈʊk æt ðə pɹˈɑbləm ɪn ɐ nˈu wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My birthday is a special day for my family.",
+   "key": "d6fb1d1f",
+   "text": "My birthday is a special day for my family.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d6fb1d1f.opus",
+   "ps": "mˌI bˈɜɹθdˌA ɪz ɐ spˈɛʃᵊl dˈA fɔɹ mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We heard a strange noise outside the window.",
+   "key": "26fb81b2",
+   "text": "We heard a strange noise outside the window.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/26fb81b2.opus",
+   "ps": "wˌi hˈɜɹd ɐ stɹˈAnʤ nˈYz ˌWtsˈId ðə wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Riding a bike to school is common in our city.",
+   "key": "88553cc0",
+   "text": "Riding a bike to school is common in our city.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/88553cc0.opus",
+   "ps": "ɹˈIdɪŋ ɐ bˈIk tə skˈul ɪz kˈɑmən ɪn ˌWəɹ sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is difficult to change a bad habit quickly.",
+   "key": "a21dcdc7",
+   "text": "It is difficult to change a bad habit quickly.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a21dcdc7.opus",
+   "ps": "ˌɪt ɪz dˈɪfəkəlt tə ʧˈAnʤ ɐ bˈæd hˈæbət kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The new road is wider than the old one.",
+   "key": "d24626b2",
+   "text": "The new road is wider than the old one.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/d24626b2.opus",
+   "ps": "ðə nˈu ɹˈOd ɪz wˈIdəɹ ðən ði ˈOld wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My shoes got wetter as we walked in the rain.",
+   "key": "bc0c52c0",
+   "text": "My shoes got wetter as we walked in the rain.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/bc0c52c0.opus",
+   "ps": "mˌI ʃˈuz ɡɑt wˈɛTəɹ æz wi wˈɔkt ɪn ðə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The room looks brighter with the new lights.",
+   "key": "4b0308d2",
+   "text": "The room looks brighter with the new lights.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/4b0308d2.opus",
+   "ps": "ðə ɹˈum lˈʊks bɹˈITəɹ wɪð ðə nˈu lˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My schoolbag is heavier than yours today.",
+   "key": "9f34668f",
+   "text": "My schoolbag is heavier than yours today.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9f34668f.opus",
+   "ps": "mˌI skˈulbæɡ ɪz hˈɛviəɹ ðən jˈɔɹz tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She likes noodles for breakfast.",
+   "key": "25677a7f",
+   "text": "She likes noodles for breakfast.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/25677a7f.opus",
+   "ps": "ʃˌi lˈIks nˈudᵊlz fɔɹ bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She likes noodles.",
+   "key": "0d7d6cc5",
+   "text": "She likes noodles.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/0d7d6cc5.opus",
+   "ps": "ʃˌi lˈIks nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She likes eating noodles for breakfast.",
+   "key": "a0ebb4ef",
+   "text": "She likes eating noodles for breakfast.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/a0ebb4ef.opus",
+   "ps": "ʃˌi lˈIks ˈiTɪŋ nˈudᵊlz fɔɹ bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Are there any robots helping in people's homes?",
+   "key": "fd6c04a4",
+   "text": "Are there any robots helping in people's homes?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/fd6c04a4.opus",
+   "ps": "ˌɑɹ ðɛɹ ˈɛni ɹˈObˌɑts hˈɛlpɪŋ ɪn pˈipᵊlz hˈOmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Are there any robots that help in people's homes?",
+   "key": "932ce663",
+   "text": "Are there any robots that help in people's homes?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/932ce663.opus",
+   "ps": "ˌɑɹ ðɛɹ ˈɛni ɹˈObˌɑts ðæt hˈɛlp ɪn pˈipᵊlz hˈOmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Are there any robots in people's homes?",
+   "key": "66895f73",
+   "text": "Are there any robots in people's homes?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/66895f73.opus",
+   "ps": "ˌɑɹ ðɛɹ ˈɛni ɹˈObˌɑts ɪn pˈipᵊlz hˈOmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "How long has Ms. Gao been a teacher at your school?",
+   "key": "26065e04",
+   "text": "How long has Ms. Gao been a teacher at your school?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/26065e04.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɪz ɡˈW bɪn ɐ tˈiʧəɹ æt jʊɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "How long has Ms. Gao taught at your school?",
+   "key": "7d725828",
+   "text": "How long has Ms. Gao taught at your school?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/7d725828.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɪz ɡˈW tˈɔt æt jʊɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "How long has Ms. Gao been at your school?",
+   "key": "8f5e8eed",
+   "text": "How long has Ms. Gao been at your school?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/8f5e8eed.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɪz ɡˈW bɪn æt jʊɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You can buy her a scarf.",
+   "key": "889dee27",
+   "text": "You can buy her a scarf.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/889dee27.opus",
+   "ps": "jˌu kæn bˈI hɜɹ ɐ skˈɑɹf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You can buy a scarf for her.",
+   "key": "48800a3a",
+   "text": "You can buy a scarf for her.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/48800a3a.opus",
+   "ps": "jˌu kæn bˈI ɐ skˈɑɹf fɔɹ hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You should buy her a scarf.",
+   "key": "c0e40704",
+   "text": "You should buy her a scarf.",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/c0e40704.opus",
+   "ps": "jˌu ʃˌʊd bˈI hɜɹ ɐ skˈɑɹf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What is the knife used for?",
+   "key": "8ccc8528",
+   "text": "What is the knife used for?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/8ccc8528.opus",
+   "ps": "wˌʌt ɪz ðə nˈIf jˈuzd fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What is the knife for?",
+   "key": "453cafd5",
+   "text": "What is the knife for?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/453cafd5.opus",
+   "ps": "wˌʌt ɪz ðə nˈIf fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What can the knife be used for?",
+   "key": "bb055287",
+   "text": "What can the knife be used for?",
+   "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/bb055287.opus",
+   "ps": "wˌʌt kæn ðə nˈIf bi jˈuzd fɔɹ ?"
+  }
+ ]
+}
