@@ -1,0 +1,12 @@
+jn-7-eng-a-tianqiao-mid-2026: 245 clips, 237 pass at once
+  seed 1: 8 tried, 1 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+LISTEN jn-7-eng-a-tianqiao-mid-2026: clips 245 first 237 other seed 1 left 7
+LEFT s 6a10d227 | Ann: That's cool. Is this your mum? | And that's cool. Is this your mom? / And that's cool. Is this your mom? | 0.1 []
+LEFT s f8dc811b | Ann: Are these girls your sisters? | And are these girls your sisters? / And are these girls your sisters? | 0.045 []
+LEFT s f48609cc | I've made a good friend called Chen Jie. | I've made a good friend called Chenjia. / I've made a good friend called Chenjia. | 0.087 []
+LEFT s 1caac30d | But in the Chinese calendar, it is Dashu. | But in the Chinese calendar, it is Daxu. / But in the Chinese calendar, it is Daxu. | 0.071 []
+LEFT s e6bab62e | Hot weather comes with Dashu. | Hot weather comes with Doshu. / Hot weather comes with Doshu. | 0.053 []
+LEFT s 33559965 | After that, there is Liqiu on 7 August. | After that, there is Leachio on 7 August. / After that, there is Licio on 7 August. | 0.067 []
+LEFT s 6a967bf7 | China's National Day is on October 1st. | China's National Day is on Oct. 1. / China's national day is on October 1. | 0.138 []
