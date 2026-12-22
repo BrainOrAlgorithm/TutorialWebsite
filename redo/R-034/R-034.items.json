@@ -1,0 +1,150 @@
+{
+ "id": "R-034",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "eraser",
+   "pos": "",
+   "key": "eraser",
+   "text": "eraser.",
+   "ps": "əɹˈAsəɹ .",
+   "file": "audio/w/eraser.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take photos",
+   "pos": "",
+   "key": "take-photos",
+   "text": "take photos.",
+   "ps": "tˈAk fˈOTˌOz .",
+   "file": "audio/w/take-photos.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shall",
+   "pos": "",
+   "key": "shall",
+   "text": "shall.",
+   "ps": "ʃˈæl .",
+   "file": "audio/w/shall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "further one's studies",
+   "pos": "",
+   "key": "further-one-s-studies~743cf9aa",
+   "text": "further one's studies.",
+   "ps": "fˈɜɹðəɹ wˈʌnz stˈʌdiz .",
+   "file": "audio/w/further-one-s-studies~743cf9aa.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I've made a good friend called Chen Jie.",
+   "key": "f48609cc",
+   "text": "I've made a good friend called Chen Jie.",
+   "file": "audio/s/R-034/f48609cc.opus",
+   "ps": "ˌIv mˌAd ɐ ɡˈʊd fɹˈɛnd kˈɔld ʧˈən ʤjˈɛ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Bring them home.\"",
+   "key": "9258ba86",
+   "text": "\"Bring them home.\"",
+   "file": "audio/s/R-034/9258ba86.opus",
+   "ps": "“ bɹˈɪŋ ðˌɛm hˈOm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• cheesecake (95 g): 5 teaspoons",
+   "key": "5d0fe3ab",
+   "text": "cheesecake (95 grams): 5 teaspoons.",
+   "file": "audio/s/R-034/5d0fe3ab.opus",
+   "ps": "ʧˈizkˌAk ( nˈInti fˈIv ɡɹˈæmz  : fˈIv tˈispˌunz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I love this photo not only because it is beautiful, but also because it reminds me that true happiness often hides in the simplest moments.",
+   "key": "6f03151f",
+   "text": "I love this photo not only because it is beautiful, but also because it reminds me that true happiness often hides in the simplest moments.",
+   "file": "audio/s/R-034/6f03151f.opus",
+   "ps": "ˌI lˈʌv ðɪs fˈOTˌO nˌɑt ˈOnli bəkˈʌz ɪt ɪz bjˈuTəfəl , bˌʌt ˈɔlsO bəkˈʌz ɪt ɹəmˈIndz mˌi ðæt tɹˈu hˈæpinəs ˈɔfᵊn hˈIdz ɪn ðə sˈɪmpləst mˈOmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the photo, warm sunlight is shining through the green leaves.",
+   "key": "bd6bf531",
+   "text": "In the photo, warm sunlight is shining through the green leaves.",
+   "file": "audio/s/R-034/bd6bf531.opus",
+   "ps": "ɪn ðə fˈOTˌO , wˈɔɹm sˈʌnlˌIt ɪz ʃˈInɪŋ θɹu ðə ɡɹˈin lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "3. Sugar that is hidden in foods and drinks (by teaspoons shown in the infographic):",
+   "key": "1f55ffe8",
+   "text": "Sugar that is hidden in foods and drinks (by teaspoons shown in the infographic).",
+   "file": "audio/s/R-034/1f55ffe8.opus",
+   "ps": "ʃˈʊɡəɹ ðæt ɪz hˈɪdᵊn ɪn fˈudz ænd dɹˈɪŋks ( bI tˈispˌunz ʃˈOn ɪn ði ˌɪnfOɡɹˈæfɪk ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Thomas Edison and the Light Bulb",
+   "key": "e19b5a4e",
+   "text": "Cloze. Thomas Edison and the Light Bulb.",
+   "file": "audio/s/R-034/e19b5a4e.opus",
+   "ps": "klˈOz . tˈɑməs ˈɛdəsən ænd ðə lˈIt bˈʌlb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Slowly, my photos became better.",
+   "key": "20961f05",
+   "text": "Slowly, my photos became better.",
+   "file": "audio/s/R-034/20961f05.opus",
+   "ps": "slˈOli , mI fˈOTˌOz bəkˈAm bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: Certainly! Come and join us next Saturday!",
+   "key": "718b960e",
+   "text": "Mark: Certainly! Come and join us next Saturday!",
+   "file": "audio/s/R-034/718b960e.opus",
+   "ps": "mˈɑɹk : sˈɜɹtᵊnli ! kˈʌm ænd ʤˈYn ˌʌs nˈɛkst sˈæTəɹdˌA !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom",
+   "key": "fe9b628b",
+   "text": "Tom.",
+   "file": "audio/s/R-034/fe9b628b.opus",
+   "ps": "tˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The best one is about the evening when I cooked dinner for my parents.",
+   "key": "8dc3493c",
+   "text": "The best one is about the evening when I cooked dinner for my parents.",
+   "file": "audio/s/R-034/8dc3493c.opus",
+   "ps": "ðə bˈɛst wˈʌn ɪz əbˈWt ði ˈivnɪŋ wˌɛn ˌI kˈʊkt dˈɪnəɹ fɔɹ mI pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of these leaders, 83% had dogs growing up, 59% had cats, and 37% had other pets, showing many owned more than one type.",
+   "key": "c80fb57a",
+   "text": "Of these leaders, 83% had dogs growing up, 59% had cats, and 37% had other pets, showing many owned more than one type.",
+   "file": "audio/s/R-034/c80fb57a.opus",
+   "ps": "ˌʌv ðiz lˈidəɹz , ˈATi θɹˈi pəɹsˈɛnt hæd dˈɔɡz ɡɹˈOɪŋ ˌʌp , fˈɪfti nˈIn pəɹsˈɛnt hæd kˈæts , ænd θˈɜɹTi sˈɛvən pəɹsˈɛnt hæd ˈʌðəɹ pˈɛts , ʃˈOɪŋ mˈɛni ˈOnd mˈɔɹ ðən wˈʌn tˈIp ."
+  }
+ ]
+}
