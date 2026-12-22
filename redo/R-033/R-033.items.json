@@ -1,0 +1,150 @@
+{
+ "id": "R-033",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "environmental",
+   "pos": "",
+   "key": "environmental",
+   "text": "environmental.",
+   "ps": "ənvˌIɹənmˈɛntᵊl .",
+   "file": "audio/w/environmental.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How",
+   "pos": "adv.",
+   "key": "how~644e442d",
+   "text": "How.",
+   "ps": "hˈW .",
+   "file": "audio/w/how~644e442d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "not so ... as ...",
+   "pos": "phr.",
+   "key": "not-so-as~d90083d0",
+   "text": "not so something as something.",
+   "ps": "nˌɑt sˌO sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-so-as~d90083d0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for a change",
+   "pos": "phr.",
+   "key": "for-a-change",
+   "text": "for a change.",
+   "ps": "fɔɹ ɐ ʧˈAnʤ .",
+   "file": "audio/w/for-a-change.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The father is surprised and his smile is soon gone.",
+   "key": "2f0f7b42",
+   "text": "The father is surprised and his smile is soon gone.",
+   "file": "audio/s/R-033/2f0f7b42.opus",
+   "ps": "ðə fˈɑðəɹ ɪz səɹpɹˈIzd ænd hɪz smˈIl ɪz sˈun ɡˈɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gradually, loumajiao came to mean \"revealing a secret\".",
+   "key": "bc6fe411",
+   "text": "Gradually, loumajiao came to mean \"revealing a secret\".",
+   "file": "audio/s/R-033/bc6fe411.opus",
+   "ps": "ɡɹˈæʤəwəli , lˌOmˌɑʤjˈW kˈAm tə mˈin “ ɹəvˈilɪŋ ɐ sˈikɹət ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every time we look at our faces in the photos, we feel really happy.",
+   "key": "80768bb3",
+   "text": "Every time we look at our faces in the photos, we feel really happy.",
+   "file": "audio/s/R-033/80768bb3.opus",
+   "ps": "ˈɛvəɹi tˈIm wi lˈʊk æt ˌWəɹ fˈAsᵻz ɪn ðə fˈOTˌOz , wi fˈil ɹˈiᵊli hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What matters most is not how we look in a photo, but how we feel about ourselves.",
+   "key": "5f51b486",
+   "text": "What matters most is not how we look in a photo, but how we feel about ourselves.",
+   "file": "audio/s/R-033/5f51b486.opus",
+   "ps": "wˌʌt mˈæTəɹz mˈOst ɪz nˌɑt hˌW wi lˈʊk ɪn ɐ fˈOTˌO , bˌʌt hˌW wi fˈil əbˈWt Wɹsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Class information:",
+   "key": "9197ff45",
+   "text": "Class information.",
+   "file": "audio/s/R-033/9197ff45.opus",
+   "ps": "klˈæs ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, the space station provides more than 190 kinds of food, with the menu changing every 10 days to keep meals balanced and healthy.",
+   "key": "5777c463",
+   "text": "Today, the space station provides more than 190 kinds of food, with the menu changing every 10 days to keep meals balanced and healthy.",
+   "file": "audio/s/R-033/5777c463.opus",
+   "ps": "tədˈA , ðə spˈAs stˈAʃən pɹəvˈIdz mˈɔɹ ðən wˈʌn hˈʌndɹəd nˈInti kˈIndz ʌv fˈud , wɪð ðə mˈɛnju ʧˈAnʤɪŋ ˈɛvəɹi tˈɛn dˈAz tə kˈip mˈilz bˈælənst ænd hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I often send photos to my grandparents in London.",
+   "key": "89776e50",
+   "text": "I often send photos to my grandparents in London.",
+   "file": "audio/s/R-033/89776e50.opus",
+   "ps": "ˌI ˈɔfᵊn sˈɛnd fˈOTˌOz tə mI ɡɹˈændpˌɛɹənts ɪn lˈʌndən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Classroom Buses in India",
+   "key": "4c724f74",
+   "text": "Cloze. Classroom Buses in India.",
+   "file": "audio/s/R-033/4c724f74.opus",
+   "ps": "klˈOz . klˈæsɹˌum bˈʌsᵻz ɪn ˈɪndiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I see it climbing and even take a photo with it.",
+   "key": "9abc2c83",
+   "text": "\"I see it climbing and even take a photo with it.",
+   "file": "audio/s/R-033/9abc2c83.opus",
+   "ps": "“ ˌI sˈi ɪt klˈImɪŋ ænd ˈivən tˈAk ɐ fˈOTˌO wɪð ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why?\"",
+   "key": "359b13b0",
+   "text": "\"Why?\"",
+   "file": "audio/s/R-033/359b13b0.opus",
+   "ps": "“ wˈI ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why?\" asked the old man.",
+   "key": "3306dec4",
+   "text": "\"Why?\" asked the old man.",
+   "file": "audio/s/R-033/3306dec4.opus",
+   "ps": "“ wˌI ? ” ˈæskt ði ˈOld mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We worked together and finished the task on time.",
+   "key": "8aef8ee8",
+   "text": "We worked together and finished the task on time.",
+   "file": "audio/s/R-033/8aef8ee8.opus",
+   "ps": "wˌi wˈɜɹkt təɡˈɛðəɹ ænd fˈɪnəʃt ðə tˈæsk ˌɔn tˈIm ."
+  }
+ ]
+}
