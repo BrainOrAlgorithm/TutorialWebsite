@@ -1,0 +1,152 @@
+{
+ "id": "R-063",
+ "unknown": [
+  "Jono=ʤˈOnO"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "pore",
+   "pos": "n.",
+   "key": "pore",
+   "text": "pore.",
+   "ps": "pˈɔɹ .",
+   "file": "audio/w/pore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "adv.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˈɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seating",
+   "pos": "n.",
+   "key": "seating",
+   "text": "seating.",
+   "ps": "sˈitɪŋ .",
+   "file": "audio/w/seating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oriole",
+   "pos": "n.",
+   "key": "oriole",
+   "text": "oriole.",
+   "ps": "ˈɔɹiˌOl .",
+   "file": "audio/w/oriole.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can call Ms Wu.",
+   "key": "19849b6c",
+   "text": "You can call Ms Wu.",
+   "file": "audio/s/R-063/19849b6c.opus",
+   "ps": "jˌu kæn kˈɔl mˈɪz wˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The soft music made everyone in the room feel calm.",
+   "key": "a8fdf219",
+   "text": "The soft music made everyone in the room feel calm.",
+   "file": "audio/s/R-063/a8fdf219.opus",
+   "ps": "ðə sˈɔft mjˈuzɪk mˌAd ˈɛvɹiwən ɪn ðə ɹˈum fˈil kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dandelions can grow almost anywhere — in grass, on hills, or even through cracks in the pavement.",
+   "key": "47c7b615",
+   "text": "Dandelions can grow almost anywhere, in grass, on hills, or even through cracks in the pavement.",
+   "file": "audio/s/R-063/47c7b615.opus",
+   "ps": "dˈændəlˌIənz kæn ɡɹˈO ˈɔlmOst ˈɛniwˌɛɹ , ɪn ɡɹˈæs , ˌɔn hˈɪlz , ɔɹ ˈivən θɹu kɹˈæks ɪn ðə pˈAvmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When they take photos to record their warm moments, the shop also gets free advertising (广告).",
+   "key": "8a174c7a",
+   "text": "When they take photos to record their warm moments, the shop also gets free advertising.",
+   "file": "audio/s/R-063/8a174c7a.opus",
+   "ps": "wˌɛn ðA tˈAk fˈOTˌOz tə ɹəkˈɔɹd ðɛɹ wˈɔɹm mˈOmᵊnts , ðə ʃˈɑp ˈɔlsO ɡɛts fɹˈi ˈædvəɹtˌIzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage C · Study with Partners Online",
+   "key": "8c377746",
+   "text": "Passage C. Study with Partners Online.",
+   "file": "audio/s/R-063/8c377746.opus",
+   "ps": "pˈæsɪʤ sˈi stˈʌdi wɪð pˈɑɹtnəɹz ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【10:45—12:00 · Rice Paper Making】Discover how to make rice paper (a key material in Chinese art) in the traditional way, using rice grass and other plants.",
+   "key": "6c6ba6e6",
+   "text": "ten forty-five to twelve o'clock. Rice Paper Making. Discover how to make rice paper (a key material in Chinese art) in the traditional way, using rice grass and other plants.",
+   "file": "audio/s/R-063/6c6ba6e6.opus",
+   "ps": "tˈɛn fˌɔɹTifˈIv tə twˈɛlv əklˈɑk . ɹˈIs pˈApəɹ mˈAkɪŋ . dəskˈʌvəɹ hˌW tə mˌAk ɹˈIs pˈApəɹ ( ɐ kˈi mətˈɪɹiəl ɪn ʧˌInˈiz ˈɑɹt ) ɪn ðə tɹədˈɪʃᵊnəl wˈA , jˈuzɪŋ ɹˈIs ɡɹˈæs ænd ˈʌðəɹ plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you help me hang up the photo?",
+   "key": "d9767dd8",
+   "text": "Can you help me hang up the photo?",
+   "file": "audio/s/R-063/d9767dd8.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was nervous before his first photo competition.",
+   "key": "3157da81",
+   "text": "He was nervous before his first photo competition.",
+   "file": "audio/s/R-063/3157da81.opus",
+   "ps": "hˌi wʌz nˈɜɹvəs bəfˈɔɹ hɪz fˈɜɹst fˈOTˌO kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The girl held her drawing up for everyone to see.",
+   "key": "b991a403",
+   "text": "The girl held her drawing up for everyone to see.",
+   "file": "audio/s/R-063/b991a403.opus",
+   "ps": "ðə ɡˈɜɹl hˈɛld hɜɹ dɹˈɔɪŋ ˌʌp fɔɹ ˈɛvɹiwən tə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please call 575-2819 if you come",
+   "key": "35c40cf5",
+   "text": "Please call five seven five, two eight one nine if you come.",
+   "file": "audio/s/R-063/35c40cf5.opus",
+   "ps": "plˈiz kˈɔl fˈIv sˈɛvən fˈIv , tˈu ˈAt wˈʌn nˈIn ɪf ju kˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hazel, Jono and Charlie disliked doing chores (家务活).",
+   "key": "8df6158f",
+   "text": "Hazel, Jono and Charlie disliked doing chores.",
+   "file": "audio/s/R-063/8df6158f.opus",
+   "ps": "hˈAzəl , ʤˈOnO ænd ʧˈɑɹli dɪslˈIkt dˈuɪŋ ʧˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may not know the name khoomei, but you may have heard its unusual sound in a film or TV program.",
+   "key": "7dc88e35",
+   "text": "You may not know the name khoomei, but you may have heard its unusual sound in a film or TV program.",
+   "file": "audio/s/R-063/7dc88e35.opus",
+   "ps": "jˌu mˈA nˌɑt nˈO ðə nˈAm hˈumA , bˌʌt ju mˈA hæv hˈɜɹd ɪts ˌʌnjˈuʒəwəl sˈWnd ɪn ɐ fˈɪlm ɔɹ tˌivˈi pɹˈOɡɹˌæm ."
+  }
+ ]
+}
