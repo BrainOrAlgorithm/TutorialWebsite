@@ -1,0 +1,152 @@
+{
+ "id": "R-048",
+ "unknown": [
+  "Alvin=ˈælvɪn"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Mapo tofu",
+   "pos": "",
+   "key": "mapo-tofu~95b8bb0e",
+   "text": "Mapo tofu.",
+   "ps": "mˌɑpˈɔ tˌOfˈu .",
+   "file": "audio/w/mapo-tofu~95b8bb0e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "photos",
+   "pos": "n.",
+   "key": "photos",
+   "text": "photos.",
+   "ps": "fˈOTˌOz .",
+   "file": "audio/w/photos.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dandelion",
+   "pos": "n.",
+   "key": "dandelion",
+   "text": "dandelion.",
+   "ps": "dˈændəlˌIən .",
+   "file": "audio/w/dandelion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "indoor",
+   "pos": "",
+   "key": "indoor",
+   "text": "indoor.",
+   "ps": "ˌɪndˈɔɹ .",
+   "file": "audio/w/indoor.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Or will it be forgotten?",
+   "key": "c8cc353d",
+   "text": "Or will it be forgotten?",
+   "file": "audio/s/R-048/c8cc353d.opus",
+   "ps": "ˌɔɹ wɪl ɪt bi fəɹɡˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The little girl took her drawing and walked away.",
+   "key": "d26c2fb3",
+   "text": "The little girl took her drawing and walked away.",
+   "file": "audio/s/R-048/d26c2fb3.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl tˈʊk hɜɹ dɹˈɔɪŋ ænd wˈɔkt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast (重播) over 3,000 times.",
+   "key": "b887babf",
+   "text": "Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast over 3,000 times.",
+   "file": "audio/s/R-048/b887babf.opus",
+   "ps": "nˈɪɹli nˈInti pəɹsˈɛnt ʌv ʧˌInˈiz pˈipᵊl wˈɑʧt ɪt æt ðə tˈIm , ænd ɪt hæz bɪn ɹibɹˈɔdkˌæst ˈOvəɹ θɹˈi θˈWzᵊnd tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike likes drawing cars in his free time.",
+   "key": "924d1972",
+   "text": "Mike likes drawing cars in his free time.",
+   "file": "audio/s/R-048/924d1972.opus",
+   "ps": "mˈIk lˈIks dɹˈɔɪŋ kˈɑɹz ɪn hɪz fɹˈi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Certain baby corals change their own metabolisms (新陈代谢) in order to fight the warming waters.",
+   "key": "e80f26c0",
+   "text": "Certain baby corals change their own metabolisms in order to fight the warming waters.",
+   "file": "audio/s/R-048/e80f26c0.opus",
+   "ps": "sˈɜɹtᵊn bˈAbi kˈɔɹəlz ʧˈAnʤ ðɛɹ ˈOn mətˈæbəlˌɪzəmz ɪn ˈɔɹdəɹ tə fˈIt ðə wˈɔɹmɪŋ wˈɔTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we take a photo, we often say a funny word.",
+   "key": "2d50b0f7",
+   "text": "When we take a photo, we often say a funny word.",
+   "file": "audio/s/R-048/2d50b0f7.opus",
+   "ps": "wˌɛn wi tˈAk ɐ fˈOTˌO , wi ˈɔfᵊn sˈA ɐ fˈʌni wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever refused to take photos because you were afraid of your face without filters (滤镜)?",
+   "key": "ee8ed73d",
+   "text": "Have you ever refused to take photos because you were afraid of your face without filters?",
+   "file": "audio/s/R-048/ee8ed73d.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹəfjˈuzd tə tˈAk fˈOTˌOz bəkˈʌz ju wɜɹ əfɹˈAd ʌv jʊɹ fˈAs wɪðˈWt fˈɪltəɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A photo with a real feeling is always a good photo.",
+   "key": "b0fdf1f6",
+   "text": "A photo with a real feeling is always a good photo.",
+   "file": "audio/s/R-048/b0fdf1f6.opus",
+   "ps": "ɐ fˈOTˌO wɪð ɐ ɹˈiᵊl fˈilɪŋ ɪz ˈɔlwˌAz ɐ ɡˈʊd fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even with great effort, certain things will not come early.",
+   "key": "1a9602b3",
+   "text": "Even with great effort, certain things will not come early.",
+   "file": "audio/s/R-048/1a9602b3.opus",
+   "ps": "ˈivən wɪð ɡɹˈAt ˈɛfəɹt , sˈɜɹtᵊn θˈɪŋz wɪl nˌɑt kˈʌm ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She puts some yellow flowers on the teacher's desk.",
+   "key": "829c6a5c",
+   "text": "She puts some yellow flowers on the teacher's desk.",
+   "file": "audio/s/R-048/829c6a5c.opus",
+   "ps": "ʃˌi pˌʊts sˌʌm jˈɛlO flˈWəɹz ˌɔn ðə tˈiʧəɹz dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They took Alvin, a small submersible, and Jason Jr., a tiny robot fixed to Alvin.",
+   "key": "d80b0043",
+   "text": "They took Alvin, a small submersible, and Jason Junior, a tiny robot fixed to Alvin.",
+   "file": "audio/s/R-048/d80b0043.opus",
+   "ps": "ðˌA tˈʊk ˈælvɪn , ɐ smˈɔl səbmˈɜɹsəbəl , ænd ʤˈAsᵊn ʤˈunjəɹ , ɐ tˈIni ɹˈObˌɑt fˈɪkst tʊ ˈælvɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "End Plastic Pollution",
+   "key": "ffd52e48",
+   "text": "End Plastic Pollution.",
+   "file": "audio/s/R-048/ffd52e48.opus",
+   "ps": "ˈɛnd plˈæstɪk pəlˈuʃən ."
+  }
+ ]
+}
