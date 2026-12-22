@@ -1,0 +1,13 @@
+jn-7-eng-a-huaiyin-mid-2025: 208 clips, 200 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN jn-7-eng-a-huaiyin-mid-2025: clips 208 first 200 other seed 1 left 8
+LEFT s e4c15085 | At first, Teng Fei feels sad because he has no one to talk to at the new school. | At first, Tung-Fei feels sad because he has no one to talk to at the new school. / At first, Tung-Fei feels sad because he has no one to talk to at the new school. | 0.02 []
+LEFT s d9eac954 | Every morning Mrs Qin reads stories to the class. | Every morning, Mrs. Cheen reads stories to the class. / Every morning Mrs. Cheen reads stories to the class. | 0.027 []
+LEFT s f00fbe9a | Today, Teng Fei is surprised when Mrs Qin reads a story about Sanmao. | Today, Tang Fei is surprised when Mrs. Qin reads a story about San Mao. / Today, Tung Fei is surprised when Mrs. Qin reads a story about Sanmao. | 0.02 []
+LEFT s cb08921e | Teng Fei knows a lot about Sanmao’s stories, because his father gives him the books to celebrate his 12th birthday. | Tang Fei knows a lot about San Mao's stories, because his father gives him the books to celebrate his 12th birthday. / Tung-Fei knows a lot about Sanmao's stories because his father gives him the books to celebrate his 12th birthday. | 0.013 []
+LEFT s ed3cbd70 | Teng Fei wants to show his books to the class after this class. | Tung-Fei wants to show his books to the class after this class. / Tung-Fei wants to show his books to the class after this class. | 0.024 []
+LEFT s c8d50190 | Chen Jie, one of Teng Fei’s classmates asks. | Chen Jie, one of Tungfei's classmates, asks. / Chen Jie, one of Tang Fei's classmates, asks. | 0.036 []
+LEFT s 98656663 | The friendly name Fei rings in Teng Fei’s ears. | The friendly name Fei rings in Tang Fei's ears. / The friendly name, Fei, rings in Tang Fei's ears. | 0.034 []
+LEFT s 5c6d67b2 | Teng Fei smiles. | Tongue-face smiles. / Tongue face smiles. | 0.2 []
