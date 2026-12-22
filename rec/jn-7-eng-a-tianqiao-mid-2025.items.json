@@ -1,0 +1,2179 @@
+{
+ "id": "jn-7-eng-a-tianqiao-mid-2025",
+ "unknown": [
+  "Davewhite=dˈAvwIt",
+  "Larry=lˈæɹi",
+  "Marcus=mˈɑɹkəs"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Dave White's Information Card",
+   "key": "19341a18",
+   "text": "Dave White's Information Card.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/19341a18.opus",
+   "ps": "dˈAv wˈIts ˌɪnfəɹmˈAʃən kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Hello, boys and girls!",
+   "key": "e869742d",
+   "text": "Hello, boys and girls!",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e869742d.opus",
+   "ps": "həlˈO , bˈYz ænd ɡˈɜɹlz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "I’m Dave White.",
+   "key": "0327e59b",
+   "text": "I’m Dave White.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/0327e59b.opus",
+   "ps": "ˌIm dˈAv wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Here is my information card.",
+   "key": "95cf99ab",
+   "text": "Here is my information card.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/95cf99ab.opus",
+   "ps": "hˈɪɹ ɪz mI ˌɪnfəɹmˈAʃən kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Do you want to be my friend?",
+   "key": "03c263b4",
+   "text": "Do you want to be my friend?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/03c263b4.opus",
+   "ps": "dˈu ju wˈɑnt tə bi mI fɹˈɛnd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Name: Dave White",
+   "key": "24d89d9f",
+   "text": "Name: Dave White.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/24d89d9f.opus",
+   "ps": "nˈAm : dˈAv wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Date of birth (出生日期): 2011-9-1",
+   "key": "fd82ded1",
+   "text": "Date of birth: September 1st, 2011.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/fd82ded1.opus",
+   "ps": "dˈAt ʌv bˈɜɹθ : sɛptˈɛmbəɹ fˈɜɹst , twˈɛnti əlˈɛvᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "From: London, England",
+   "key": "fed5604a",
+   "text": "From: London, England.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/fed5604a.opus",
+   "ps": "fɹˌʌm : lˈʌndən , ˈɪŋɡlənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Now lives in: Beijing, China",
+   "key": "80a024e0",
+   "text": "Now lives in: Beijing, China.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/80a024e0.opus",
+   "ps": "nˈW lˈɪvz ˈɪn : bˌAʤˈɪŋ , ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "School: Bright Hill School",
+   "key": "25164b52",
+   "text": "School: Bright Hill School.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/25164b52.opus",
+   "ps": "skˈul : bɹˈIt hˈɪl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Family: Mum: Jenny White Dad: Mike White",
+   "key": "85aee2fb",
+   "text": "Family: Mum: Jenny White Dad: Mike White.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/85aee2fb.opus",
+   "ps": "fˈæmᵊli : mˈʌm : ʤˈɛni wˈIt dˈæd : mˈIk wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "English teachers → Bright Hill School",
+   "key": "6be924c9",
+   "text": "English teachers, Bright Hill School.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6be924c9.opus",
+   "ps": "ˈɪŋɡlɪʃ tˈiʧəɹz , bɹˈIt hˈɪl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "I like: ping-pong, reading and drawing",
+   "key": "6403e4b9",
+   "text": "I like: ping-pong, reading and drawing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6403e4b9.opus",
+   "ps": "ˌI lˈIk : pˈɪŋpˌɔŋ , ɹˈidɪŋ ænd dɹˈYŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Davewhite@163.com",
+   "key": "b8b807d7",
+   "text": "Davewhite at one six three dot com.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b8b807d7.opus",
+   "ps": "dˈAvwIt æt wˈʌn sˈɪks θɹˈi dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "①I’m Kate.",
+   "key": "86063b10",
+   "text": "I’m Kate.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/86063b10.opus",
+   "ps": "ˌIm kˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Welcome to our school farm.",
+   "key": "69cf6e68",
+   "text": "Welcome to our school farm.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/69cf6e68.opus",
+   "ps": "wˈɛlkəm tʊ ˌWəɹ skˈul fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "It’s big and cool.",
+   "key": "a5b38570",
+   "text": "It’s big and cool.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a5b38570.opus",
+   "ps": "ˌɪts bˈɪɡ ænd kˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "②Look, this is the vegetable garden.",
+   "key": "da1c6cf5",
+   "text": "Look, this is the vegetable garden.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/da1c6cf5.opus",
+   "ps": "lˈʊk , ðɪs ɪz ðə vˈɛʤtəbəl ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "You can see carrots, tomatoes and potatoes.",
+   "key": "623fdebd",
+   "text": "You can see carrots, tomatoes and potatoes.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/623fdebd.opus",
+   "ps": "jˌu kæn sˈi kˈɛɹəts , təmˈATOz ænd pətˈATOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "I like tomatoes very much because they are big and juicy (多汁的).",
+   "key": "4f2129de",
+   "text": "I like tomatoes very much because they are big and juicy.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4f2129de.opus",
+   "ps": "ˌI lˈIk təmˈATOz vˈɛɹi mˈʌʧ bəkˈʌz ðA ɑɹ bˈɪɡ ænd ʤˈusi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "In labour class (劳动课), we are little farmers.",
+   "key": "b1aa1710",
+   "text": "In labour class, we are little farmers.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b1aa1710.opus",
+   "ps": "ɪn lˈAbəɹ klˈæs , wi ɑɹ lˈɪTᵊl fˈɑɹməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We can water and pick the vegetables.",
+   "key": "8c79a78b",
+   "text": "We can water and pick the vegetables.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8c79a78b.opus",
+   "ps": "wˌi kæn wˈɔTəɹ ænd pˈɪk ðə vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "It’s fun.",
+   "key": "5d2d9417",
+   "text": "It’s fun.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5d2d9417.opus",
+   "ps": "ˌɪts fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "One tomato is two yuan.",
+   "key": "4e749f4e",
+   "text": "One tomato is two yuan.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4e749f4e.opus",
+   "ps": "wˈʌn təmˈATO ɪz tˈu juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "One potato is one yuan and one carrot is one yuan, too.",
+   "key": "ad9c52b8",
+   "text": "One potato is one yuan and one carrot is one yuan, too.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ad9c52b8.opus",
+   "ps": "wˈʌn pətˈATO ɪz wˈʌn juˈɑn ænd wˈʌn kˈɛɹət ɪz wˈʌn juˈɑn , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "③There are also many animals.",
+   "key": "4f77d539",
+   "text": "There are also many animals.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4f77d539.opus",
+   "ps": "ðˌɛɹ ɑɹ ˈɔlsO mˈɛni ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We have twelve rabbits, fifty hens, five cows and fifteen horses.",
+   "key": "baeaf4ef",
+   "text": "We have twelve rabbits, fifty hens, five cows and fifteen horses.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/baeaf4ef.opus",
+   "ps": "wˌi hæv twˈɛlv ɹˈæbəts , fˈɪfti hˈɛnz , fˈIv kˈWz ænd fˌɪftˈin hˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We can feed (喂) rabbits with carrots.",
+   "key": "71a05b00",
+   "text": "We can feed rabbits with carrots.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/71a05b00.opus",
+   "ps": "wˌi kæn fˈid ɹˈæbəts wɪð kˈɛɹəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "We can also milk the cows and make a house for the hens.",
+   "key": "2947dbf6",
+   "text": "We can also milk the cows and make a house for the hens.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/2947dbf6.opus",
+   "ps": "wˌi kæn ˈɔlsO mˈɪlk ðə kˈWz ænd mˌAk ɐ hˈWs fɔɹ ðə hˈɛnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Then we can get fresh milk and eggs.",
+   "key": "544e08be",
+   "text": "Then we can get fresh milk and eggs.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/544e08be.opus",
+   "ps": "ðˈɛn wi kæn ɡɛt fɹˈɛʃ mˈɪlk ænd ˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "And we can ride horses in PE class.",
+   "key": "cb618fd4",
+   "text": "And we can ride horses in PE class.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/cb618fd4.opus",
+   "ps": "ˌænd wi kæn ɹˈId hˈɔɹsᵻz ɪn pˌiˈi klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "④Our school farm is so cool and interesting!",
+   "key": "6048a692",
+   "text": "Our school farm is so cool and interesting!",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6048a692.opus",
+   "ps": "ˌWəɹ skˈul fˈɑɹm ɪz sˌO kˈul ænd ˈɪntɹəstɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "What’s your dream school farm like?",
+   "key": "d31583bf",
+   "text": "What’s your dream school farm like?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d31583bf.opus",
+   "ps": "wˌʌts jʊɹ dɹˈim skˈul fˈɑɹm lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Josh has a maths test today.",
+   "key": "0f1e62d4",
+   "text": "Josh has a maths test today.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/0f1e62d4.opus",
+   "ps": "ʤˈɑʃ hæz ɐ mˈæθs tˈɛst tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "He gets up early in the morning.",
+   "key": "221baf29",
+   "text": "He gets up early in the morning.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/221baf29.opus",
+   "ps": "hˌi ɡɛts ˌʌp ˈɜɹli ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "He looks for his blue socks, but he can’t find them.",
+   "key": "f392cdf4",
+   "text": "He looks for his blue socks, but he can’t find them.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f392cdf4.opus",
+   "ps": "hˌi lˈʊks fɔɹ hɪz blˈu sˈɑks , bˌʌt hi kˈænt fˈInd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“Mum!",
+   "key": "ac201a1d",
+   "text": "“Mum!",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ac201a1d.opus",
+   "ps": "“ mˈʌm !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Where are my blue socks?” asks Josh.",
+   "key": "57a74c9c",
+   "text": "Where are my blue socks?” asks Josh.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/57a74c9c.opus",
+   "ps": "wˌɛɹ ɑɹ mI blˈu sˈɑks ? ” ˈæsks ʤˈɑʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“I washed them,” says Mum.",
+   "key": "c8e7bb2b",
+   "text": "“I washed them,” says Mum.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c8e7bb2b.opus",
+   "ps": "“ ˌI wˈɔʃt ðˌɛm , ” sˈɛz mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“They are wet (湿的).”",
+   "key": "bda50173",
+   "text": "“They are wet.”.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/bda50173.opus",
+   "ps": "“ ðˌA ɑɹ wˈɛt . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“I have a maths test today, and I must wear them,” says Josh.",
+   "key": "34de74a1",
+   "text": "“I have a maths test today, and I must wear them,” says Josh.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/34de74a1.opus",
+   "ps": "“ ˌI hæv ɐ mˈæθs tˈɛst tədˈA , ænd ˌI mˈʌst wˈɛɹ ðˌɛm , ” sˈɛz ʤˈɑʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“Every time I wear them, I can get good grades in my test.”",
+   "key": "9a5da96e",
+   "text": "“Every time I wear them, I can get good grades in my test.”.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9a5da96e.opus",
+   "ps": "“ ˈɛvəɹi tˈIm ˌI wˈɛɹ ðˌɛm , ˌI kæn ɡɛt ɡˈʊd ɡɹˈAdz ɪn mI tˈɛst . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“Don’t be silly,” says Mum.",
+   "key": "7ef6647e",
+   "text": "“Don’t be silly,” says Mum.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7ef6647e.opus",
+   "ps": "“ dˈOnt bi sˈɪli , ” sˈɛz mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "“You work hard every day, and you will get good grades in your test.”",
+   "key": "bce24928",
+   "text": "“You work hard every day, and you will get good grades in your test.”.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/bce24928.opus",
+   "ps": "“ jˌu wˈɜɹk hˈɑɹd ˈɛvəɹi dˈA , ænd ju wɪl ɡɛt ɡˈʊd ɡɹˈAdz ɪn jʊɹ tˈɛst . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "At school, Josh finds his friends take their lucky (幸运的) things.",
+   "key": "271d7b96",
+   "text": "At school, Josh finds his friends take their lucky things.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/271d7b96.opus",
+   "ps": "ˌæt skˈul , ʤˈɑʃ fˈIndz hɪz fɹˈɛndz tˈAk ðɛɹ lˈʌki θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Larry takes his yellow card.",
+   "key": "28587efb",
+   "text": "Larry takes his yellow card.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/28587efb.opus",
+   "ps": "lˈæɹi tˈAks hɪz jˈɛlO kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Roger wears his white hat.",
+   "key": "6e7c8952",
+   "text": "Roger wears his white hat.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6e7c8952.opus",
+   "ps": "ɹˈɑʤəɹ wˈɛɹz hɪz wˈIt hˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Bob has his green pen.",
+   "key": "ec1017e2",
+   "text": "Bob has his green pen.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ec1017e2.opus",
+   "ps": "bˈɑb hæz hɪz ɡɹˈin pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Josh is worried (担心的) about his test.",
+   "key": "bd0495e5",
+   "text": "Josh is worried about his test.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/bd0495e5.opus",
+   "ps": "ʤˈɑʃ ɪz wˈɜɹid əbˈWt hɪz tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Now, it’s time for the test.",
+   "key": "7b08239b",
+   "text": "Now, it’s time for the test.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7b08239b.opus",
+   "ps": "nˈW , ɪts tˈIm fɔɹ ðə tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Josh answers all the questions.",
+   "key": "ca0e8ebf",
+   "text": "Josh answers all the questions.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ca0e8ebf.opus",
+   "ps": "ʤˈɑʃ ˈænsəɹz ˈɔl ðə kwˈɛsʧᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Before Josh goes home, his teacher tells him that he gets an A in his test.",
+   "key": "f445c987",
+   "text": "Before Josh goes home, his teacher tells him that he gets an A in his test.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f445c987.opus",
+   "ps": "bəfˈɔɹ ʤˈɑʃ ɡˈOz hˈOm , hɪz tˈiʧəɹ tˈɛlz hˌɪm ðæt hi ɡɛts ɐn ˈA ɪn hɪz tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Josh is so happy.",
+   "key": "c5440ed9",
+   "text": "Josh is so happy.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c5440ed9.opus",
+   "ps": "ʤˈɑʃ ɪz sˌO hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "He tells his mum about that.",
+   "key": "4b39f587",
+   "text": "He tells his mum about that.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4b39f587.opus",
+   "ps": "hˌi tˈɛlz hɪz mˈʌm əbˈWt ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Mum says, “The socks do not make you do well.",
+   "key": "809c855a",
+   "text": "Mum says, “The socks do not make you do well.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/809c855a.opus",
+   "ps": "mˈʌm sˈɛz , “ ðə sˈɑks dˈu nˌɑt mˌAk ju dˈu wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Only you can make yourself do well.”",
+   "key": "6e5d58d2",
+   "text": "Only you can make yourself do well.”.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6e5d58d2.opus",
+   "ps": "ˈOnli ju kæn mˌAk jəɹsˈɛlf dˈu wˈɛl . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Josh thinks his mum is right.",
+   "key": "a17c0c4b",
+   "text": "Josh thinks his mum is right.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a17c0c4b.opus",
+   "ps": "ʤˈɑʃ θˈɪŋks hɪz mˈʌm ɪz ɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Do you want to make new friends?",
+   "key": "78081096",
+   "text": "Do you want to make new friends?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/78081096.opus",
+   "ps": "dˈu ju wˈɑnt tə mˌAk nˈu fɹˈɛndz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "How can you make good ones?",
+   "key": "113c81c1",
+   "text": "How can you make good ones?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/113c81c1.opus",
+   "ps": "hˌW kæn ju mˌAk ɡˈʊd wˈʌnz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The following ways may help you.",
+   "key": "5958a946",
+   "text": "The following ways may help you.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5958a946.opus",
+   "ps": "ðə fˈɑlOɪŋ wˈAz mˈA hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Meet new people",
+   "key": "f57789e7",
+   "text": "Meet new people.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f57789e7.opus",
+   "ps": "mˈit nˈu pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "You can do new activities in your school.",
+   "key": "ac1fa616",
+   "text": "You can do new activities in your school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ac1fa616.opus",
+   "ps": "jˌu kæn dˈu nˈu æktˈɪvəTiz ɪn jʊɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "This gives you time to meet new people.",
+   "key": "da15116c",
+   "text": "This gives you time to meet new people.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/da15116c.opus",
+   "ps": "ðˌɪs ɡˈɪvz ju tˈIm tə mˈit nˈu pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "If you have the same hobby, you may become friends later on.",
+   "key": "61a1c0c9",
+   "text": "If you have the same hobby, you may become friends later on.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/61a1c0c9.opus",
+   "ps": "ˌɪf ju hæv ðə sˈAm hˈɑbi , ju mˈA bəkˈʌm fɹˈɛndz lˈATəɹ ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "So try to talk with them and play with them in your free time.",
+   "key": "86c36435",
+   "text": "So try to talk with them and play with them in your free time.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/86c36435.opus",
+   "ps": "sˌO tɹˈI tə tˈɔk wɪð ðˌɛm ænd plˈA wɪð ðˌɛm ɪn jʊɹ fɹˈi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Spend time with people",
+   "key": "9b42d00b",
+   "text": "Spend time with people.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9b42d00b.opus",
+   "ps": "spˈɛnd tˈIm wɪð pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "To make friends, try to spend time with others.",
+   "key": "2029c7a9",
+   "text": "To make friends, try to spend time with others.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/2029c7a9.opus",
+   "ps": "tə mˌAk fɹˈɛndz , tɹˈI tə spˈɛnd tˈIm wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "This gives you time to get to know each other.",
+   "key": "c6ea0d0d",
+   "text": "This gives you time to get to know each other.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c6ea0d0d.opus",
+   "ps": "ðˌɪs ɡˈɪvz ju tˈIm tə ɡɛt tə nˈO ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Plan time for something fun or interesting, such as going to the movies (电影), going for a walk or having a meal together.",
+   "key": "1832a27f",
+   "text": "Plan time for something fun or interesting, such as going to the movies, going for a walk or having a meal together.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/1832a27f.opus",
+   "ps": "plˈæn tˈIm fɔɹ sˈʌmθˌɪŋ fˈʌn ɔɹ ˈɪntɹəstɪŋ , sˈʌʧ æz ɡˈOɪŋ tə ðə mˈuviz , ɡˈOɪŋ fɔɹ ɐ wˈɔk ɔɹ hˈævɪŋ ɐ mˈil təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Learn to listen",
+   "key": "7c70b589",
+   "text": "Learn to listen.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7c70b589.opus",
+   "ps": "lˈɜɹn tə lˈɪsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "When other people are speaking, listen to them carefully (认真地).",
+   "key": "a88730cb",
+   "text": "When other people are speaking, listen to them carefully.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a88730cb.opus",
+   "ps": "wˌɛn ˈʌðəɹ pˈipᵊl ɑɹ spˈikɪŋ , lˈɪsᵊn tə ðˌɛm kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Don’t stop them or make fun of (取笑) them.",
+   "key": "e561eb87",
+   "text": "Don’t stop them or make fun of them.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e561eb87.opus",
+   "ps": "dˈOnt stˈɑp ðˌɛm ɔɹ mˌAk fˈʌn ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Then they may have a good impression (印象) of you.",
+   "key": "ea331c03",
+   "text": "Then they may have a good impression of you.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ea331c03.opus",
+   "ps": "ðˈɛn ðA mˈA hæv ɐ ɡˈʊd ɪmpɹˈɛʃən ʌv ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "This may give you a start of becoming friends.",
+   "key": "814f25cd",
+   "text": "This may give you a start of becoming friends.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/814f25cd.opus",
+   "ps": "ðˌɪs mˈA ɡˈɪv ju ɐ stˈɑɹt ʌv bəkˈʌmɪŋ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Although（虽然）you can’t change your home often, you can make your home look new.",
+   "key": "86274e2b",
+   "text": "Although you can’t change your home often, you can make your home look new.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/86274e2b.opus",
+   "ps": "ɔlðˈO ju kˈænt ʧˈAnʤ jʊɹ hˈOm ˈɔfᵊn , ju kæn mˌAk jʊɹ hˈOm lˈʊk nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Here are some easy ways to help you have a “new” home.",
+   "key": "d7f1e4fa",
+   "text": "Here are some easy ways to help you have a “new” home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d7f1e4fa.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm ˈizi wˈAz tə hˈɛlp ju hæv ɐ “ nˈu ” hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Keep your home clean.",
+   "key": "52c5cb6f",
+   "text": "Keep your home clean.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/52c5cb6f.opus",
+   "ps": "kˈip jʊɹ hˈOm klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It is an easy way to make your home look new.",
+   "key": "93870696",
+   "text": "It is an easy way to make your home look new.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/93870696.opus",
+   "ps": "ˌɪt ɪz ɐn ˈizi wˈA tə mˌAk jʊɹ hˈOm lˈʊk nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Do you want a comfortable（舒服的）home?",
+   "key": "0b6e6007",
+   "text": "Do you want a comfortable home?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/0b6e6007.opus",
+   "ps": "dˈu ju wˈɑnt ɐ kˈʌmfəɹTəbᵊl hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You need to clean it up first.",
+   "key": "60b57386",
+   "text": "You need to clean it up first.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/60b57386.opus",
+   "ps": "jˌu nˈid tə klˈin ɪt ˌʌp fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Nobody wants to live in a dirty home.",
+   "key": "12b70b47",
+   "text": "Nobody wants to live in a dirty home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/12b70b47.opus",
+   "ps": "nˈObˌɑdi wˈɑnts tə lˈɪv ɪn ɐ dˈɜɹTi hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Keep a pet（宠物）at home.",
+   "key": "ac44fcb1",
+   "text": "Keep a pet at home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ac44fcb1.opus",
+   "ps": "kˈip ɐ pˈɛt æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You can keep a dog or a cat.",
+   "key": "f6cff5f2",
+   "text": "You can keep a dog or a cat.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f6cff5f2.opus",
+   "ps": "jˌu kæn kˈip ɐ dˈɔɡ ɔɹ ɐ kˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Having a dog or a cat can make you happy and healthy.",
+   "key": "7d743aec",
+   "text": "Having a dog or a cat can make you happy and healthy.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7d743aec.opus",
+   "ps": "hˈævɪŋ ɐ dˈɔɡ ɔɹ ɐ kˈæt kæn mˌAk ju hˈæpi ænd hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "When you arrive home, your dog or cat will give you a warm welcome.",
+   "key": "baee9662",
+   "text": "When you arrive home, your dog or cat will give you a warm welcome.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/baee9662.opus",
+   "ps": "wˌɛn ju əɹˈIv hˈOm , jʊɹ dˈɔɡ ɔɹ kˈæt wɪl ɡˈɪv ju ɐ wˈɔɹm wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It is very excited to see you.",
+   "key": "d2dd9dbb",
+   "text": "It is very excited to see you.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d2dd9dbb.opus",
+   "ps": "ˌɪt ɪz vˈɛɹi ɪksˈITᵻd tə sˈi ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It often runs to you and goes around you happily.",
+   "key": "f565b6f6",
+   "text": "It often runs to you and goes around you happily.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f565b6f6.opus",
+   "ps": "ˌɪt ˈɔfᵊn ɹˈʌnz tə ju ænd ɡˈOz əɹˈWnd ju hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Put some plants and flowers in your home.",
+   "key": "f52bf560",
+   "text": "Put some plants and flowers in your home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f52bf560.opus",
+   "ps": "pˌʊt sˌʌm plˈænts ænd flˈWəɹz ɪn jʊɹ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "They can make your home beautiful.",
+   "key": "aff617ca",
+   "text": "They can make your home beautiful.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/aff617ca.opus",
+   "ps": "ðˌA kæn mˌAk jʊɹ hˈOm bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "They can let you have fresh（清新的）air.",
+   "key": "52e8f652",
+   "text": "They can let you have fresh air.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/52e8f652.opus",
+   "ps": "ðˌA kæn lˈɛt ju hæv fɹˈɛʃ ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "They can also make you feel happy.",
+   "key": "53002ad9",
+   "text": "They can also make you feel happy.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/53002ad9.opus",
+   "ps": "ðˌA kæn ˈɔlsO mˌAk ju fˈil hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Hang some photos or pictures on walls.",
+   "key": "069942b2",
+   "text": "Hang some photos or pictures on walls.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/069942b2.opus",
+   "ps": "hˈæŋ sˌʌm fˈOTOz ɔɹ pˈɪkʧəɹz ˌɔn wˈɔlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Why not hang photos of your family on your room wall?",
+   "key": "098d1e3f",
+   "text": "Why not hang photos of your family on your room wall?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/098d1e3f.opus",
+   "ps": "wˌI nˌɑt hˈæŋ fˈOTOz ʌv jʊɹ fˈæmᵊli ˌɔn jʊɹ ɹˈum wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You can also hang pictures of animals and plants.",
+   "key": "9b5a6903",
+   "text": "You can also hang pictures of animals and plants.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9b5a6903.opus",
+   "ps": "jˌu kæn ˈɔlsO hˈæŋ pˈɪkʧəɹz ʌv ˈænəmᵊlz ænd plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "These pictures can make your home warm and beautiful.",
+   "key": "b4583c10",
+   "text": "These pictures can make your home warm and beautiful.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b4583c10.opus",
+   "ps": "ðˌiz pˈɪkʧəɹz kæn mˌAk jʊɹ hˈOm wˈɔɹm ænd bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Then you may think you have a “new” room.",
+   "key": "a3a9b0a5",
+   "text": "Then you may think you have a “new” room.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a3a9b0a5.opus",
+   "ps": "ðˈɛn ju mˈA θˈɪŋk ju hæv ɐ “ nˈu ” ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "E. Put some red things in your home.",
+   "key": "e6d7eaa2",
+   "text": "E. Put some red things in your home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e6d7eaa2.opus",
+   "ps": "ˈi pˌʊt sˌʌm ɹˈɛd θˈɪŋz ɪn jʊɹ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "F. You can ask your parents to buy a new home.",
+   "key": "13d27010",
+   "text": "F. You can ask your parents to buy a new home.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/13d27010.opus",
+   "ps": "ˈɛf jˌu kæn ˈæsk jʊɹ pˈɛɹᵊnts tə bˈI ɐ nˈu hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: Hi, Nick! How are you?",
+   "key": "8a3af34d",
+   "text": "Cindy: Hi, Nick! How are you?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8a3af34d.opus",
+   "ps": "sˈɪndi : hˈI , nˈɪk ! hˌW ɑɹ ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: Hi, Cindy! I’m OK. What about you?",
+   "key": "4f215a65",
+   "text": "Nick: Hi, Cindy! I’m OK. What about you?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4f215a65.opus",
+   "ps": "nˈɪk : hˈI , sˈɪndi ! ˌIm ˌOkˈA . wˌʌt əbˈWt ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: I’m fine. Wow, what’s this?",
+   "key": "68336627",
+   "text": "Cindy: I’m fine. Wow, what’s this?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/68336627.opus",
+   "ps": "sˈɪndi : ˌIm fˈIn . wˈW , wˌʌts ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: It’s a photo of my family.",
+   "key": "f0c33a0b",
+   "text": "Nick: It’s a photo of my family.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f0c33a0b.opus",
+   "ps": "nˈɪk : ˌɪts ɐ fˈOTO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: Who is she?",
+   "key": "12e3d08b",
+   "text": "Cindy: Who is she?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/12e3d08b.opus",
+   "ps": "sˈɪndi : hˌu ɪz ʃi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: She is my little sister.",
+   "key": "f0a1b45e",
+   "text": "Nick: She is my little sister.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f0a1b45e.opus",
+   "ps": "nˈɪk : ʃˌi ɪz mI lˈɪTᵊl sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: She looks so cute. Look at that boy in red. Is he your brother?",
+   "key": "9eed4aa9",
+   "text": "Cindy: She looks so cute. Look at that boy in red. Is he your brother?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9eed4aa9.opus",
+   "ps": "sˈɪndi : ʃˌi lˈʊks sˌO kjˈut . lˈʊk æt ðˈæt bˈY ɪn ɹˈɛd . ˌɪz hi jʊɹ bɹˈʌðəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: No, he isn’t. He’s my cousin.",
+   "key": "fbf4bf01",
+   "text": "Nick: No, he isn’t. He’s my cousin.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/fbf4bf01.opus",
+   "ps": "nˈɪk : nˈO , hi ˈɪzᵊnt . hˌiz mI kˈʌzᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: Oh, I see. What’s his name?",
+   "key": "56e1d3c7",
+   "text": "Cindy: Oh, I see. What’s his name?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/56e1d3c7.opus",
+   "ps": "sˈɪndi : ˈO , ˌI sˈi . wˌʌts hɪz nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: He is Marcus.",
+   "key": "383e3750",
+   "text": "Nick: He is Marcus.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/383e3750.opus",
+   "ps": "nˈɪk : hˌi ɪz mˈɑɹkəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: Can you spell it?",
+   "key": "4af813f1",
+   "text": "Cindy: Can you spell it?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4af813f1.opus",
+   "ps": "sˈɪndi : kˌæn ju spˈɛl ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: OK, M-A-R-C-U-S.",
+   "key": "c933c8c4",
+   "text": "Nick: OK, M-A-R-C-U-S.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c933c8c4.opus",
+   "ps": "nˈɪk : ˌOkˈA , ˌɛmˌAˌɑɹsˈijˈuˈɛs"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Cindy: Well, thanks. Have a good day!",
+   "key": "035b13b0",
+   "text": "Cindy: Well, thanks. Have a good day!",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/035b13b0.opus",
+   "ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Nick: You, too.",
+   "key": "d6191147",
+   "text": "Nick: You, too.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d6191147.opus",
+   "ps": "nˈɪk : jˌu , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I’m Wei Hua.",
+   "key": "770d92d1",
+   "text": "I’m Wei Hua.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/770d92d1.opus",
+   "ps": "ˌIm wˈA hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I live in Beijing.",
+   "key": "e303caf7",
+   "text": "I live in Beijing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e303caf7.opus",
+   "ps": "ˌI lˈɪv ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The Smiths are my new neighbours (邻居).",
+   "key": "30794de0",
+   "text": "The Smiths are my new neighbours.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/30794de0.opus",
+   "ps": "ðə smˈɪθs ɑɹ mI nˈu nˈAbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Let me tell you something about them.",
+   "key": "59ca1d91",
+   "text": "Let me tell you something about them.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/59ca1d91.opus",
+   "ps": "lˈɛt mˌi tˈɛl ju sˈʌmθˌɪŋ əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They just live next to my house.",
+   "key": "3e8c2919",
+   "text": "They just live next to my house.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3e8c2919.opus",
+   "ps": "ðˌA ʤˈʌst lˈɪv nˈɛkst tə mI hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They are from Canada.",
+   "key": "ca8d66e3",
+   "text": "They are from Canada.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ca8d66e3.opus",
+   "ps": "ðˌA ɑɹ fɹʌm kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There are three members in their family.",
+   "key": "909165a1",
+   "text": "There are three members in their family.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/909165a1.opus",
+   "ps": "ðˌɛɹ ɑɹ θɹˈi mˈɛmbəɹz ɪn ðɛɹ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They’re Mr Smith, Mrs Smith and their son Bill.",
+   "key": "ad24e1a2",
+   "text": "They’re Mr Smith, Mrs Smith and their son Bill.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ad24e1a2.opus",
+   "ps": "ðˌɛɹ mˈɪstəɹ smˈɪθ , mˈɪsɪz smˈɪθ ænd ðɛɹ sˈʌn bˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Bill is my new classmate this year.",
+   "key": "947ee802",
+   "text": "Bill is my new classmate this year.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/947ee802.opus",
+   "ps": "bˈɪl ɪz mI nˈu klˈæsmˌAt ðɪs jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We are both in Class 1.",
+   "key": "409a3f20",
+   "text": "We are both in Class 1.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/409a3f20.opus",
+   "ps": "wˌi ɑɹ bˈOθ ɪn klˈæs wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We have four classes in the morning and two in the afternoon.",
+   "key": "1f7b3330",
+   "text": "We have four classes in the morning and two in the afternoon.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/1f7b3330.opus",
+   "ps": "wˌi hæv fˈɔɹ klˈæsᵻz ɪn ðə mˈɔɹnɪŋ ænd tˈu ɪn ði ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We finish school at 4:00 p.m.",
+   "key": "97d1c57a",
+   "text": "We finish school at four p.m.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/97d1c57a.opus",
+   "ps": "wˌi fˈɪnəʃ skˈul æt fˈɔɹ pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Bill really likes sports.",
+   "key": "8d40ade4",
+   "text": "Bill really likes sports.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8d40ade4.opus",
+   "ps": "bˈɪl ɹˈiᵊli lˈIks spˈɔɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He goes to the basketball club every weekend.",
+   "key": "5dc3976d",
+   "text": "He goes to the basketball club every weekend.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5dc3976d.opus",
+   "ps": "hˌi ɡˈOz tə ðə bˈæskətbˌɔl klˈʌb ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Bill is good at English, so he always helps me with my English.",
+   "key": "76b6f012",
+   "text": "Bill is good at English, so he always helps me with my English.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/76b6f012.opus",
+   "ps": "bˈɪl ɪz ɡˈʊd æt ˈɪŋɡlɪʃ , sˌO hi ˈɔlwˌAz hˈɛlps mˌi wɪð mI ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "But he doesn’t like math.",
+   "key": "72b88e14",
+   "text": "But he doesn’t like math.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/72b88e14.opus",
+   "ps": "bˌʌt hi dˈʌzᵊnt lˈIk mˈæθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He thinks it is different from English.",
+   "key": "d2c63d4f",
+   "text": "He thinks it is different from English.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d2c63d4f.opus",
+   "ps": "hˌi θˈɪŋks ɪt ɪz dˈɪfəɹənt fɹʌm ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He can play Chinese chess very well.",
+   "key": "e3b841a1",
+   "text": "He can play Chinese chess very well.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e3b841a1.opus",
+   "ps": "hˌi kæn plˈA ʧˌInˈiz ʧˈɛs vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He also loves Chinese food like Sichuan food, Xi’an food and Guangdong food.",
+   "key": "e40fe20f",
+   "text": "He also loves Chinese food like Sichuan food, Xi’an food and Guangdong food.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e40fe20f.opus",
+   "ps": "hˌi ˈɔlsO lˈʌvz ʧˌInˈiz fˈud lˈIk sˌɪʧwˈɑn fˈud , ʃˌiˈɑn fˈud ænd ɡwɑŋdˈʊŋ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He says they are all delicious.",
+   "key": "60a22e0e",
+   "text": "He says they are all delicious.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/60a22e0e.opus",
+   "ps": "hˌi sˈɛz ðA ɑɹ ˈɔl dəlˈɪʃəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The school dining hall is Bill’s favourite place because there are different kinds of delicious food.",
+   "key": "3b8d5e9d",
+   "text": "The school dining hall is Bill’s favourite place because there are different kinds of delicious food.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3b8d5e9d.opus",
+   "ps": "ðə skˈul dˈInɪŋ hˈɔl ɪz bˈɪlz fˈAvəɹət plˈAs bəkˈʌz ðɛɹ ɑɹ dˈɪfəɹənt kˈIndz ʌv dəlˈɪʃəs fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He loves the life very much in China.",
+   "key": "f134644d",
+   "text": "He loves the life very much in China.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f134644d.opus",
+   "ps": "hˌi lˈʌvz ðə lˈIf vˈɛɹi mˈʌʧ ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "And we have lots of fun together.",
+   "key": "6c876cfc",
+   "text": "And we have lots of fun together.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6c876cfc.opus",
+   "ps": "ˌænd wi hæv lˈɑts ʌv fˈʌn təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I am happy to be with Bill every day.",
+   "key": "5088d1dc",
+   "text": "I am happy to be with Bill every day.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5088d1dc.opus",
+   "ps": "ˌI ɐm hˈæpi tə bi wɪð bˈɪl ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "My name is Jason Lee.",
+   "key": "9101bb27",
+   "text": "My name is Jason Lee.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9101bb27.opus",
+   "ps": "mˌI nˈAm ɪz ʤˈAsᵊn lˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "I have a good friend and his name is Fu Xing.",
+   "key": "c75381b9",
+   "text": "I have a good friend and his name is Fu Xing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c75381b9.opus",
+   "ps": "ˌI hæv ɐ ɡˈʊd fɹˈɛnd ænd hɪz nˈAm ɪz fˈu ʃˈiŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "We are in the same school.",
+   "key": "ff364d43",
+   "text": "We are in the same school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ff364d43.opus",
+   "ps": "wˌi ɑɹ ɪn ðə sˈAm skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Welcome to our school.",
+   "key": "d376a3c8",
+   "text": "Welcome to our school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d376a3c8.opus",
+   "ps": "wˈɛlkəm tʊ ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "It is really beautiful and interesting.",
+   "key": "deb68c2f",
+   "text": "It is really beautiful and interesting.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/deb68c2f.opus",
+   "ps": "ˌɪt ɪz ɹˈiᵊli bjˈuTəfəl ænd ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "You can find a garden with many kinds of flowers in it.",
+   "key": "19728e5a",
+   "text": "You can find a garden with many kinds of flowers in it.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/19728e5a.opus",
+   "ps": "jˌu kæn fˈInd ɐ ɡˈɑɹdən wɪð mˈɛni kˈIndz ʌv flˈWəɹz ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Behind the garden is a library.",
+   "key": "4f187de5",
+   "text": "Behind the garden is a library.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4f187de5.opus",
+   "ps": "bəhˈInd ðə ɡˈɑɹdən ɪz ɐ lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The library is not big.",
+   "key": "a0821328",
+   "text": "The library is not big.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a0821328.opus",
+   "ps": "ðə lˈIbɹˌɛɹi ɪz nˌɑt bˈɪɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "But it’s very nice.",
+   "key": "a5e02200",
+   "text": "But it’s very nice.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a5e02200.opus",
+   "ps": "bˌʌt ɪts vˈɛɹi nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "There are about 6,000 books in it.",
+   "key": "cbc77ef8",
+   "text": "There are about 6,000 books in it.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/cbc77ef8.opus",
+   "ps": "ðˌɛɹ ɑɹ əbˈWt sˈɪks θˈWzᵊnd bˈʊks ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "About 5,000 of them are in Chinese and about 1,000 are in English.",
+   "key": "82f01124",
+   "text": "About 5,000 of them are in Chinese and about 1,000 are in English.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/82f01124.opus",
+   "ps": "əbˈWt fˈIv θˈWzᵊnd ʌv ðˌɛm ɑɹ ɪn ʧˌInˈiz ænd əbˈWt wˈʌn θˈWzᵊnd ɑɹ ɪn ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Miss Wang works in the library.",
+   "key": "8d8f4275",
+   "text": "Miss Wang works in the library.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8d8f4275.opus",
+   "ps": "mˈɪs wˈɑŋ wˈɜɹks ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "There is a computer room in the library.",
+   "key": "c56d28b7",
+   "text": "There is a computer room in the library.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c56d28b7.opus",
+   "ps": "ðˌɛɹ ɪz ɐ kəmpjˈuTəɹ ɹˈum ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The students can use their ID cards to go into the computer room in the library.",
+   "key": "281bdeb6",
+   "text": "The students can use their ID cards to go into the computer room in the library.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/281bdeb6.opus",
+   "ps": "ðə stˈudᵊnts kæn jˈuz ðɛɹ ˌIdˈi kˈɑɹdz tə ɡˌO ˈɪntu ðə kəmpjˈuTəɹ ɹˈum ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "We have classes in the computer room too.",
+   "key": "b92caa51",
+   "text": "We have classes in the computer room too.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b92caa51.opus",
+   "ps": "wˌi hæv klˈæsᵻz ɪn ðə kəmpjˈuTəɹ ɹˈum tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The library is my favorite place.",
+   "key": "ea79a04e",
+   "text": "The library is my favorite place.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ea79a04e.opus",
+   "ps": "ðə lˈIbɹˌɛɹi ɪz mI fˈAvəɹət plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "My classroom is on the first floor in the classroom building.",
+   "key": "5730c863",
+   "text": "My classroom is on the first floor in the classroom building.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5730c863.opus",
+   "ps": "mˌI klˈæsɹˌum ɪz ˌɔn ðə fˈɜɹst flˈɔɹ ɪn ðə klˈæsɹˌum bˈɪldɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Would you like to come to my school?",
+   "key": "7f2917fb",
+   "text": "Would you like to come to my school?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7f2917fb.opus",
+   "ps": "wˌʊd ju lˈIk tə kˈʌm tə mI skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Dear Wendy,",
+   "key": "a00f90fc",
+   "text": "Dear Wendy.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a00f90fc.opus",
+   "ps": "dˈɪɹ wˈɛndi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'm so glad that you will come to China and live with my family.",
+   "key": "952f88a5",
+   "text": "I'm so glad that you will come to China and live with my family.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/952f88a5.opus",
+   "ps": "ˌIm sˌO ɡlˈæd ðæt ju wɪl kˈʌm tə ʧˈInə ænd lˈɪv wɪð mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Let me tell you something about my family and me.",
+   "key": "cda27fda",
+   "text": "Let me tell you something about my family and me.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/cda27fda.opus",
+   "ps": "lˈɛt mˌi tˈɛl ju sˈʌmθˌɪŋ əbˈWt mI fˈæmᵊli ænd mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'm Li Hua.",
+   "key": "7e699705",
+   "text": "I'm Li Hua.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7e699705.opus",
+   "ps": "ˌIm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'm 12 years old and I'm in Grade 7.",
+   "key": "3e756533",
+   "text": "I'm 12 years old and I'm in Grade 7.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3e756533.opus",
+   "ps": "ˌIm twˈɛlv jˈɪɹz ˈOld ænd ˌIm ɪn ɡɹˈAd sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I'm friendly and I like making friends.",
+   "key": "b8e0c1ce",
+   "text": "I'm friendly and I like making friends.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b8e0c1ce.opus",
+   "ps": "ˌIm fɹˈɛndli ænd ˌI lˈIk mˈAkɪŋ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "My hobbies are reading and playing ping-pong.",
+   "key": "32ccb8f7",
+   "text": "My hobbies are reading and playing ping-pong.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/32ccb8f7.opus",
+   "ps": "mˌI hˈɑbiz ɑɹ ɹˈidɪŋ ænd plˈAɪŋ pˈɪŋpˌɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "There are four people in my family: my parents, my little brother and me.",
+   "key": "99363995",
+   "text": "There are four people in my family: my parents, my little brother and me.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/99363995.opus",
+   "ps": "ðˌɛɹ ɑɹ fˈɔɹ pˈipᵊl ɪn mI fˈæmᵊli : mI pˈɛɹᵊnts , mI lˈɪTᵊl bɹˈʌðəɹ ænd mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "My father is a doctor, and my mother is an English teacher.",
+   "key": "f2170d5c",
+   "text": "My father is a doctor, and my mother is an English teacher.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f2170d5c.opus",
+   "ps": "mˌI fˈɑðəɹ ɪz ɐ dˈɑktəɹ , ænd mI mˈʌðəɹ ɪz ɐn ˈɪŋɡlɪʃ tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "My brother is only six.",
+   "key": "c6443d47",
+   "text": "My brother is only six.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c6443d47.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɪz ˈOnli sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "He is cute and likes playing with toy cars.",
+   "key": "86dd2ffd",
+   "text": "He is cute and likes playing with toy cars.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/86dd2ffd.opus",
+   "ps": "hˌi ɪz kjˈut ænd lˈIks plˈAɪŋ wɪð tˈY kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "We have a nice room ready for you.",
+   "key": "e893119d",
+   "text": "We have a nice room ready for you.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e893119d.opus",
+   "ps": "wˌi hæv ɐ nˈIs ɹˈum ɹˈɛdi fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "We can't wait to see you!",
+   "key": "f6a14459",
+   "text": "We can't wait to see you!",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/f6a14459.opus",
+   "ps": "wˌi kˈænt wˈAt tə sˈi ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Li Hua",
+   "key": "adc1b640",
+   "text": "Li Hua.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/adc1b640.opus",
+   "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Our new neighbour is an English teacher from Canada.",
+   "key": "5fa7b34b",
+   "text": "Our new neighbour is an English teacher from Canada.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5fa7b34b.opus",
+   "ps": "ˌWəɹ nˈu nˈAbəɹ ɪz ɐn ˈɪŋɡlɪʃ tˈiʧəɹ fɹʌm kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The Greens are our good friends in Beijing.",
+   "key": "c1c841cd",
+   "text": "The Greens are our good friends in Beijing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c1c841cd.opus",
+   "ps": "ðə ɡɹˈinz ɑɹ ˌWəɹ ɡˈʊd fɹˈɛndz ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I am a student at a middle school in Beijing.",
+   "key": "8999f366",
+   "text": "I am a student at a middle school in Beijing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8999f366.opus",
+   "ps": "ˌI ɐm ɐ stˈudᵊnt æt ɐ mˈɪdᵊl skˈul ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I want to be a basketball player like my brother.",
+   "key": "5cd47570",
+   "text": "I want to be a basketball player like my brother.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5cd47570.opus",
+   "ps": "ˌI wˈɑnt tə bi ɐ bˈæskətbˌɔl plˈAəɹ lˈIk mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My little sister can sing many English songs very well.",
+   "key": "b304b689",
+   "text": "My little sister can sing many English songs very well.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b304b689.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ kæn sˈɪŋ mˈɛni ˈɪŋɡlɪʃ sˈɔŋz vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I often read books about China in the evening.",
+   "key": "0a2f2e0a",
+   "text": "I often read books about China in the evening.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/0a2f2e0a.opus",
+   "ps": "ˌI ˈɔfᵊn ɹˈid bˈʊks əbˈWt ʧˈInə ɪn ði ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please tell me the name of your new friend.",
+   "key": "e7b10d1a",
+   "text": "Please tell me the name of your new friend.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e7b10d1a.opus",
+   "ps": "plˈiz tˈɛl mˌi ðə nˈAm ʌv jʊɹ nˈu fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Bill's parents can speak a little Chinese now.",
+   "key": "7c00cea3",
+   "text": "Bill's parents can speak a little Chinese now.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/7c00cea3.opus",
+   "ps": "bˈɪlz pˈɛɹᵊnts kæn spˈik ɐ lˈɪTᵊl ʧˌInˈiz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My new friend is from a small city in Canada.",
+   "key": "044a2999",
+   "text": "My new friend is from a small city in Canada.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/044a2999.opus",
+   "ps": "mˌI nˈu fɹˈɛnd ɪz fɹʌm ɐ smˈɔl sˈɪTi ɪn kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There are many good restaurants in our city.",
+   "key": "b692365f",
+   "text": "There are many good restaurants in our city.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b692365f.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ɡˈʊd ɹˈɛstəɹənts ɪn ˌWəɹ sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We meet at the school gate every morning.",
+   "key": "47c41fd8",
+   "text": "We meet at the school gate every morning.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/47c41fd8.opus",
+   "ps": "wˌi mˈit æt ðə skˈul ɡˈAt ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There is a map of China on the wall.",
+   "key": "72a85070",
+   "text": "There is a map of China on the wall.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/72a85070.opus",
+   "ps": "ðˌɛɹ ɪz ɐ mˈæp ʌv ʧˈInə ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My new neighbours have two cats and a dog.",
+   "key": "53053300",
+   "text": "My new neighbours have two cats and a dog.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/53053300.opus",
+   "ps": "mˌI nˈu nˈAbəɹz hæv tˈu kˈæts ænd ɐ dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There are three bedrooms in my new house.",
+   "key": "2b57427d",
+   "text": "There are three bedrooms in my new house.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/2b57427d.opus",
+   "ps": "ðˌɛɹ ɑɹ θɹˈi bˈɛdɹˌumz ɪn mI nˈu hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We have four English classes this week.",
+   "key": "ca39e7e7",
+   "text": "We have four English classes this week.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ca39e7e7.opus",
+   "ps": "wˌi hæv fˈɔɹ ˈɪŋɡlɪʃ klˈæsᵻz ðɪs wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Five students in our class can play chess.",
+   "key": "21e996de",
+   "text": "Five students in our class can play chess.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/21e996de.opus",
+   "ps": "fˈIv stˈudᵊnts ɪn ˌWəɹ klˈæs kæn plˈA ʧˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please write your name on the first page.",
+   "key": "66307b31",
+   "text": "Please write your name on the first page.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/66307b31.opus",
+   "ps": "plˈiz ɹˈIt jʊɹ nˈAm ˌɔn ðə fˈɜɹst pˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Mr Smith often plays basketball with his son.",
+   "key": "bc66b883",
+   "text": "Mr Smith often plays basketball with his son.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/bc66b883.opus",
+   "ps": "mˈɪstəɹ smˈɪθ ˈɔfᵊn plˈAz bˈæskətbˌɔl wɪð hɪz sˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Mrs Smith often cooks nice food for her family.",
+   "key": "eb72c120",
+   "text": "Mrs Smith often cooks nice food for her family.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/eb72c120.opus",
+   "ps": "mˈɪsɪz smˈɪθ ˈɔfᵊn kˈʊks nˈIs fˈud fɔɹ hɜɹ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The students put their books on the desks.",
+   "key": "b634dd81",
+   "text": "The students put their books on the desks.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b634dd81.opus",
+   "ps": "ðə stˈudᵊnts pˌʊt ðɛɹ bˈʊks ˌɔn ðə dˈɛsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Every child in this family likes drawing.",
+   "key": "55ff4b47",
+   "text": "Every child in this family likes drawing.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/55ff4b47.opus",
+   "ps": "ˈɛvəɹi ʧˈIld ɪn ðɪs fˈæmᵊli lˈIks dɹˈYŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My brother is in Grade Nine this year.",
+   "key": "29d25fd0",
+   "text": "My brother is in Grade Nine this year.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/29d25fd0.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɪz ɪn ɡɹˈAd nˈIn ðɪs jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My classmate Li Ming often plays chess with me.",
+   "key": "3e8a224b",
+   "text": "My classmate Li Ming often plays chess with me.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3e8a224b.opus",
+   "ps": "mˌI klˈæsmˌAt lˈi mˈiŋ ˈɔfᵊn plˈAz ʧˈɛs wɪð mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My cousin lives in another city with her parents.",
+   "key": "5ff7d768",
+   "text": "My cousin lives in another city with her parents.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5ff7d768.opus",
+   "ps": "mˌI kˈʌzᵊn lˈɪvz ɪn ənˈʌðəɹ sˈɪTi wɪð hɜɹ pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My mother gets up very early in the morning.",
+   "key": "60df9b2d",
+   "text": "My mother gets up very early in the morning.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/60df9b2d.opus",
+   "ps": "mˌI mˈʌðəɹ ɡɛts ˌʌp vˈɛɹi ˈɜɹli ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We play basketball after school in the afternoon.",
+   "key": "10b60d40",
+   "text": "We play basketball after school in the afternoon.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/10b60d40.opus",
+   "ps": "wˌi plˈA bˈæskətbˌɔl ˈæftəɹ skˈul ɪn ði ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Our family often takes a walk in the evening.",
+   "key": "ea777177",
+   "text": "Our family often takes a walk in the evening.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ea777177.opus",
+   "ps": "ˌWəɹ fˈæmᵊli ˈɔfᵊn tˈAks ɐ wˈɔk ɪn ði ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I can see many stars at night in summer.",
+   "key": "b994a65a",
+   "text": "I can see many stars at night in summer.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b994a65a.opus",
+   "ps": "ˌI kæn sˈi mˈɛni stˈɑɹz æt nˈIt ɪn sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I really like the food in our school.",
+   "key": "9e725f16",
+   "text": "I really like the food in our school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/9e725f16.opus",
+   "ps": "ˌI ɹˈiᵊli lˈIk ðə fˈud ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The basketball game this weekend is very exciting.",
+   "key": "58611d71",
+   "text": "The basketball game this weekend is very exciting.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/58611d71.opus",
+   "ps": "ðə bˈæskətbˌɔl ɡˈAm ðɪs wˈikˌɛnd ɪz vˈɛɹi ɪksˈITɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She talks little in class, but she always works hard.",
+   "key": "507c9eb8",
+   "text": "She talks little in class, but she always works hard.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/507c9eb8.opus",
+   "ps": "ʃˌi tˈɔks lˈɪTᵊl ɪn klˈæs , bˌʌt ʃi ˈɔlwˌAz wˈɜɹks hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My English is much better this year than before.",
+   "key": "e22d051f",
+   "text": "My English is much better this year than before.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e22d051f.opus",
+   "ps": "mˌI ˈɪŋɡlɪʃ ɪz mˈʌʧ bˈɛTəɹ ðɪs jˈɪɹ ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Swimming is a good sport for young people.",
+   "key": "b26760ca",
+   "text": "Swimming is a good sport for young people.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b26760ca.opus",
+   "ps": "swˈɪmɪŋ ɪz ɐ ɡˈʊd spˈɔɹt fɔɹ jˈʌŋ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My sister listens to music on the school bus.",
+   "key": "6652f2d5",
+   "text": "My sister listens to music on the school bus.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6652f2d5.opus",
+   "ps": "mˌI sˈɪstəɹ lˈɪsᵊnz tə mjˈuzɪk ˌɔn ðə skˈul bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Many people in Canada are learning Chinese now.",
+   "key": "52e209dd",
+   "text": "Many people in Canada are learning Chinese now.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/52e209dd.opus",
+   "ps": "mˈɛni pˈipᵊl ɪn kˈænədə ɑɹ lˈɜɹnɪŋ ʧˌInˈiz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I read English for half an hour every day.",
+   "key": "92615904",
+   "text": "I read English for half an hour every day.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/92615904.opus",
+   "ps": "ˌI ɹˈid ˈɪŋɡlɪʃ fɔɹ hˈæf ɐn ˈWəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My new schoolbag is similar to yours in colour.",
+   "key": "ff4a86ae",
+   "text": "My new schoolbag is similar to yours in colour.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ff4a86ae.opus",
+   "ps": "mˌI nˈu skˈulbæɡ ɪz sˈɪmᵊləɹ tə jˈɔɹz ɪn kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Our history teacher tells us interesting stories in class.",
+   "key": "60f87aad",
+   "text": "Our history teacher tells us interesting stories in class.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/60f87aad.opus",
+   "ps": "ˌWəɹ hˈɪstəɹi tˈiʧəɹ tˈɛlz ˌʌs ˈɪntɹəstɪŋ stˈɔɹiz ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Life in China is different from life in Canada.",
+   "key": "ac9678ab",
+   "text": "Life in China is different from life in Canada.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ac9678ab.opus",
+   "ps": "lˈIf ɪn ʧˈInə ɪz dˈɪfəɹənt fɹʌm lˈIf ɪn kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The Great Wall is an amazing place to visit.",
+   "key": "14f145c8",
+   "text": "The Great Wall is an amazing place to visit.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/14f145c8.opus",
+   "ps": "ðə ɡɹˈAt wˈɔl ɪz ɐn əmˈAzɪŋ plˈAs tə vˈɪzət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please take an umbrella with you on rainy days.",
+   "key": "281aac99",
+   "text": "Please take an umbrella with you on rainy days.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/281aac99.opus",
+   "ps": "plˈiz tˈAk ɐn ˌʌmbɹˈɛlə wɪð ju ˌɔn ɹˈAni dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My grandfather and I play chess after dinner.",
+   "key": "5d26f169",
+   "text": "My grandfather and I play chess after dinner.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/5d26f169.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ ænd ˌI plˈA ʧˈɛs ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I do my homework with Bill after school.",
+   "key": "e7c1f8ac",
+   "text": "I do my homework with Bill after school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/e7c1f8ac.opus",
+   "ps": "ˌI dˈu mI hˈOmwˌɜɹk wɪð bˈɪl ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I often get good grades in Chinese tests.",
+   "key": "91a7876e",
+   "text": "I often get good grades in Chinese tests.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/91a7876e.opus",
+   "ps": "ˌI ˈɔfᵊn ɡɛt ɡˈʊd ɡɹˈAdz ɪn ʧˌInˈiz tˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Some of my classmates are from other cities.",
+   "key": "000e969d",
+   "text": "Some of my classmates are from other cities.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/000e969d.opus",
+   "ps": "sˌʌm ʌv mI klˈæsmˌAts ɑɹ fɹʌm ˈʌðəɹ sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Both of my parents teach English at this school.",
+   "key": "14c33546",
+   "text": "Both of my parents teach English at this school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/14c33546.opus",
+   "ps": "bˈOθ ʌv mI pˈɛɹᵊnts tˈiʧ ˈɪŋɡlɪʃ æt ðɪs skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My classmates are all good at playing ping-pong.",
+   "key": "d7f6e1b3",
+   "text": "My classmates are all good at playing ping-pong.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/d7f6e1b3.opus",
+   "ps": "mˌI klˈæsmˌAts ɑɹ ˈɔl ɡˈʊd æt plˈAɪŋ pˈɪŋpˌɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You can read any of these books in the library.",
+   "key": "ad2cfcd7",
+   "text": "You can read any of these books in the library.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/ad2cfcd7.opus",
+   "ps": "jˌu kæn ɹˈid ˈɛni ʌv ðiz bˈʊks ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We play chess, and we have lots of fun.",
+   "key": "03e8d51e",
+   "text": "We play chess, and we have lots of fun.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/03e8d51e.opus",
+   "ps": "wˌi plˈA ʧˈɛs , ænd wi hæv lˈɑts ʌv fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It is raining, so we can't play football now.",
+   "key": "cc958414",
+   "text": "It is raining, so we can't play football now.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/cc958414.opus",
+   "ps": "ˌɪt ɪz ɹˈAnɪŋ , sˌO wi kˈænt plˈA fˈʊtbˌɔl nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The dining hall is small, but it is clean.",
+   "key": "b233043a",
+   "text": "The dining hall is small, but it is clean.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b233043a.opus",
+   "ps": "ðə dˈInɪŋ hˈɔl ɪz smˈɔl , bˌʌt ɪt ɪz klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I like my school because the teachers are kind.",
+   "key": "1fc146bb",
+   "text": "I like my school because the teachers are kind.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/1fc146bb.opus",
+   "ps": "ˌI lˈIk mI skˈul bəkˈʌz ðə tˈiʧəɹz ɑɹ kˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My uncle enjoys his quiet life in a small town.",
+   "key": "4eaf04c3",
+   "text": "My uncle enjoys his quiet life in a small town.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4eaf04c3.opus",
+   "ps": "mˌI ˈʌŋkəl ɪnʤˈYz hɪz kwˈIət lˈIf ɪn ɐ smˈɔl tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Playing chess is my favourite activity after school.",
+   "key": "3eef70f5",
+   "text": "Playing chess is my favourite activity after school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/3eef70f5.opus",
+   "ps": "plˈAɪŋ ʧˈɛs ɪz mI fˈAvəɹət æktˈɪvəTi ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The teachers' office is next to our classroom.",
+   "key": "c992ce4f",
+   "text": "The teachers' office is next to our classroom.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c992ce4f.opus",
+   "ps": "ðə tˈiʧəɹz ˈɔfəs ɪz nˈɛkst tʊ ˌWəɹ klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There is a lot of fresh food in the kitchen.",
+   "key": "4bf1503e",
+   "text": "There is a lot of fresh food in the kitchen.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/4bf1503e.opus",
+   "ps": "ðˌɛɹ ɪz ɐ lˈɑt ʌv fɹˈɛʃ fˈud ɪn ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There is a modern library in our new school.",
+   "key": "072fb471",
+   "text": "There is a modern library in our new school.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/072fb471.opus",
+   "ps": "ðˌɛɹ ɪz ɐ mˈɑdəɹn lˈIbɹˌɛɹi ɪn ˌWəɹ nˈu skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I am happy to have a friend like you.",
+   "key": "19983bcc",
+   "text": "I am happy to have a friend like you.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/19983bcc.opus",
+   "ps": "ˌI ɐm hˈæpi tə hæv ɐ fɹˈɛnd lˈIk ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The smart girl can answer all the questions.",
+   "key": "c9e7a168",
+   "text": "The smart girl can answer all the questions.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c9e7a168.opus",
+   "ps": "ðə smˈɑɹt ɡˈɜɹl kæn ˈænsəɹ ˈɔl ðə kwˈɛsʧᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There are many beautiful flowers in the garden.",
+   "key": "6e04faa2",
+   "text": "There are many beautiful flowers in the garden.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6e04faa2.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni bjˈuTəfəl flˈWəɹz ɪn ðə ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "It's on the desk.",
+   "key": "abb9fd11",
+   "text": "It's on the desk.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/abb9fd11.opus",
+   "ps": "ˌɪts ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "The book is on the desk.",
+   "key": "a0d9b606",
+   "text": "The book is on the desk.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a0d9b606.opus",
+   "ps": "ðə bˈʊk ɪz ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "They're carrots.",
+   "key": "fd315f45",
+   "text": "They're carrots.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/fd315f45.opus",
+   "ps": "ðˌɛɹ kˈɛɹəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's the girl's last name?",
+   "key": "acb495da",
+   "text": "What's the girl's last name?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/acb495da.opus",
+   "ps": "wˌʌts ðə ɡˈɜɹlz lˈæst nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's the girl's family name?",
+   "key": "a034ccaa",
+   "text": "What's the girl's family name?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/a034ccaa.opus",
+   "ps": "wˌʌts ðə ɡˈɜɹlz fˈæmᵊli nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's her last name?",
+   "key": "63e66cde",
+   "text": "What's her last name?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/63e66cde.opus",
+   "ps": "wˌʌts hɜɹ lˈæst nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "My class teacher is Ms Gao.",
+   "key": "c760acfa",
+   "text": "My class teacher is Ms Gao.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/c760acfa.opus",
+   "ps": "mˌI klˈæs tˈiʧəɹ ɪz mˈɪz ɡˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She is Ms Gao.",
+   "key": "8be12bf2",
+   "text": "She is Ms Gao.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/8be12bf2.opus",
+   "ps": "ʃˌi ɪz mˈɪz ɡˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Ms Gao is my class teacher.",
+   "key": "051823c6",
+   "text": "Ms Gao is my class teacher.",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/051823c6.opus",
+   "ps": "mˈɪz ɡˈW ɪz mI klˈæs tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is she your cousin?",
+   "key": "39435c48",
+   "text": "Is she your cousin?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/39435c48.opus",
+   "ps": "ˌɪz ʃi jʊɹ kˈʌzᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is this your cousin?",
+   "key": "53090c8c",
+   "text": "Is this your cousin?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/53090c8c.opus",
+   "ps": "ˌɪz ðɪs jʊɹ kˈʌzᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is the girl your cousin?",
+   "key": "62a9fac5",
+   "text": "Is the girl your cousin?",
+   "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/62a9fac5.opus",
+   "ps": "ˌɪz ðə ɡˈɜɹl jʊɹ kˈʌzᵊn ?"
+  }
+ ]
+}

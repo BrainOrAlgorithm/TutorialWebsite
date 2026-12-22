@@ -1,0 +1,16 @@
+jn-7-eng-a-tianqiao-mid-2025: 241 clips, 229 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 1 now pass
+  seed 3: 11 tried, 0 now pass
+LISTEN jn-7-eng-a-tianqiao-mid-2025: clips 241 first 229 other seed 2 left 11
+LEFT s fd82ded1 | Date of birth: September 1st, 2011. | Date of birth, September 1, 2011. / Date of birth, September 1, 2011 | 0.118 []
+LEFT s 85aee2fb | Family: Mum: Jenny White Dad: Mike White. | Family, mom, Jenny White dad, Mike White / Family, Mom, Jenny White Dad, Mike White. | 0.042 []
+LEFT s b8b807d7 | Davewhite at one six three dot com. | davewhiteat163.com / davewhite at 163.com | 0.5 []
+LEFT s 57a74c9c | Where are my blue socks?” asks Josh. | Wear my blue socks, asks Josh. / Wear my blue socks, asks Josh. | 0.095 []
+LEFT s c8e7bb2b | “I washed them,” says Mum. | I wash them, says mom. / I wash them, says Mum. | 0.071 []
+LEFT s 4b39f587 | He tells his mum about that. | He tells his mom about that. / He tells his mom about that. | 0.053 []
+LEFT s 8a3af34d | Cindy: Hi, Nick! How are you? | Cindy Hynek, how are you? / Cindy Hynek, how are you? | 0.062 []
+LEFT s 8d8f4275 | Miss Wang works in the library. | Ms. Wong works in the library. / Miss Wong works in the library. | 0.043 []
+LEFT s c760acfa | My class teacher is Ms Gao. | My class teacher is Ms. Gao. / My class teacher is Ms. Gao. | 0.158 []
+LEFT s 8be12bf2 | She is Ms Gao. | She is Ms. Gao. / She is Ms. Gao. | 0.3 []
+LEFT s 051823c6 | Ms Gao is my class teacher. | Ms. Gao is my class teacher. / Ms. Gao is my class teacher. | 0.158 []
