@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1232.29it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23001.21it/s]
+R-097: 15 clips, 9 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-097: clips 15 first 9 other seed 1 left 2
+LEFT s 35d40f1f | He said books helped him get over his hard time and brought him hope. | He said books helped him get over his hard time and brought him hope. | h iː s ɛ d b ʊ k s h ɛ l p t h ɪ m ɡ ɛ ɾ oʊ v ɚ h ɪ z h ɑːɹ d t aɪ m æ n d b ɹ ɑː ɾ ɪ m h oʊ p | [('hˌɪm', 0, 'h', 'ɪ', -6.2)] 0.0 []
+LEFT s 5bdf07b3 | Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century. | Guide? Yes. They reached Europe through the Maritime Silk Road in the 15th century. | ɡ aɪ d j ɛ s ð eɪ ɹ iː tʃ t j ɔːɹ ɹ ʌ p θ ɹ uː ð ə m æ ɹ ɪ t aɪ m s ɪ l k ɹ oʊ d ɪ n ð ə f ɪ f t iː n θ s ɛ n tʃ ɚ ɹ i | [('jˈʊɹəp', 1, 'ʊ', 'j', -4.6)] 0.0 []

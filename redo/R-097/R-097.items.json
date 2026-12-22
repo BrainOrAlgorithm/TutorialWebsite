@@ -1,0 +1,141 @@
+{
+ "id": "R-097",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "use … as …",
+   "pos": "phr.",
+   "key": "use-as~7f280ac4",
+   "text": "use something as something.",
+   "ps": "jˈuz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/use-as~7f280ac4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cotton cloth",
+   "pos": "",
+   "key": "cotton-cloth",
+   "text": "cotton cloth.",
+   "ps": "kˈɑtᵊn klˈɔθ .",
+   "file": "audio/w/cotton-cloth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "baduanjin",
+   "pos": "",
+   "key": "baduanjin",
+   "text": "baduanjin.",
+   "ps": "bˌɑdwˌɑnʤˈin .",
+   "file": "audio/w/baduanjin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turned down",
+   "pos": "v. phr.",
+   "key": "turned-down",
+   "text": "turned down.",
+   "ps": "tˈɜɹnd dˌWn .",
+   "file": "audio/w/turned-down.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He said books helped him get over his hard time and brought him hope.",
+   "key": "35d40f1f",
+   "text": "He said books helped him get over his hard time and brought him hope.",
+   "file": "audio/s/R-097/35d40f1f.opus",
+   "ps": "hˌi sˈɛd bˈʊks hˈɛlpt hˌɪm ɡɛt ˈOvəɹ hɪz hˈɑɹd tˈIm ænd bɹˈɔt hˌɪm hˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "key": "5bdf07b3",
+   "text": "Guide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.",
+   "file": "audio/s/R-097/5bdf07b3.opus",
+   "ps": "ɡˈId : jˈɛs . ðˌA ɹˈiʧt jˈʊɹəp θɹu ðə mˈɛɹətˌIm sˈɪlk ɹˈOd ɪn ðə fˌɪftˈinθ sˈɛnʧəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you laugh at a joke, the photo catches a real smile.",
+   "key": "4ff8376b",
+   "text": "When you laugh at a joke, the photo catches a real smile.",
+   "file": "audio/s/R-097/4ff8376b.opus",
+   "ps": "wˌɛn ju lˈæf æt ɐ ʤˈOk , ðə fˈOTˌO kˈæʧᵻz ɐ ɹˈiᵊl smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I usually take photos with my family.",
+   "key": "34dde021",
+   "text": "I usually take photos with my family.",
+   "file": "audio/s/R-097/34dde021.opus",
+   "ps": "ˌI jˈuʒəwəli tˈAk fˈOTˌOz wɪð mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I took some photos because I had to.",
+   "key": "d8f0062d",
+   "text": "I took some photos because I had to.",
+   "file": "audio/s/R-097/d8f0062d.opus",
+   "ps": "ˌI tˈʊk sˌʌm fˈOTˌOz bəkˈʌz ˌI hæd tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We often stop to take photos of the flowers.",
+   "key": "dcc3b260",
+   "text": "We often stop to take photos of the flowers.",
+   "file": "audio/s/R-097/dcc3b260.opus",
+   "ps": "wˌi ˈɔfᵊn stˈɑp tə tˈAk fˈOTˌOz ʌv ðə flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "92% said they learned more than in history class.",
+   "key": "778b6670",
+   "text": "92% said they learned more than in history class.",
+   "file": "audio/s/R-097/778b6670.opus",
+   "ps": "nˈInti tˈu pəɹsˈɛnt sˈɛd ðA lˈɜɹnd mˈɔɹ ðən ɪn hˈɪstəɹi klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, he pulled out his drawing book.",
+   "key": "ccb93254",
+   "text": "Finally, he pulled out his drawing book.",
+   "file": "audio/s/R-097/ccb93254.opus",
+   "ps": "fˈInᵊli , hi pˈʊld ˈWt hɪz dɹˈɔɪŋ bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "forests",
+   "key": "b0cd3be9",
+   "text": "forests.",
+   "file": "audio/s/R-097/b0cd3be9.opus",
+   "ps": "fˈɔɹəsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The test was just for fun, why should I take the result seriously?",
+   "key": "1b4e332e",
+   "text": "The test was just for fun, why should I take the result seriously?",
+   "file": "audio/s/R-097/1b4e332e.opus",
+   "ps": "ðə tˈɛst wʌz ʤˈʌst fɔɹ fˈʌn , wˌI ʃˌʊd ˌI tˈAk ðə ɹəzˈʌlt sˈɪɹiəsli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The clouds in the pink evening sky seemed to freeze in place.",
+   "key": "c81c1b2c",
+   "text": "The clouds in the pink evening sky seemed to freeze in place.",
+   "file": "audio/s/R-097/c81c1b2c.opus",
+   "ps": "ðə klˈWdz ɪn ðə pˈɪŋk ˈivnɪŋ skˈI sˈimd tə fɹˈiz ɪn plˈAs ."
+  }
+ ]
+}
