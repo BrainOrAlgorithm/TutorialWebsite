@@ -1,0 +1,164 @@
+{
+ "id": "R-003",
+ "unknown": [
+  "Bryson=bɹˈIsən",
+  "Dereck=dˈɛɹɛk",
+  "Hersh=hˈɜɹʃ",
+  "Kolton=kˈOltən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "arrange",
+   "pos": "v.",
+   "key": "arrange",
+   "text": "arrange.",
+   "ps": "əɹˈAnʤ .",
+   "file": "audio/w/arrange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "are",
+   "pos": "",
+   "key": "are",
+   "text": "are.",
+   "ps": "ˈɑɹ .",
+   "file": "audio/w/are.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make",
+   "pos": "v.",
+   "key": "make",
+   "text": "make.",
+   "ps": "mˈAk .",
+   "file": "audio/w/make.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be on time",
+   "pos": "",
+   "key": "be-on-time",
+   "text": "be on time.",
+   "ps": "bi ˌɔn tˈIm .",
+   "file": "audio/w/be-on-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "weaken",
+   "pos": "",
+   "key": "weaken",
+   "text": "weaken.",
+   "ps": "wˈikən .",
+   "file": "audio/w/weaken.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's between the sports hall and the dining hall.",
+   "key": "d67096f9",
+   "text": "It's between the sports hall and the dining hall.",
+   "file": "audio/s/R-003/d67096f9.opus",
+   "ps": "ˌɪts bətwˈin ðə spˈɔɹts hˈɔl ænd ðə dˈInɪŋ hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ah...!\"",
+   "key": "f9c8f761",
+   "text": "Ah...!\"",
+   "file": "audio/s/R-003/f9c8f761.opus",
+   "ps": "ˈɑ . . . ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, Xu bought and gave away nearly 1,000 books in the following year.",
+   "key": "f11238c1",
+   "text": "So, Xu bought and gave away nearly 1,000 books in the following year.",
+   "file": "audio/s/R-003/f11238c1.opus",
+   "ps": "sˌO , ʃjˈu bˈɔt ænd ɡˈAv əwˈA nˈɪɹli wˈʌn θˈWzᵊnd bˈʊks ɪn ðə fˈɑlOɪŋ jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "C · Biodegradable Cellulose Robots",
+   "key": "c48b778f",
+   "text": "C. Biodegradable Cellulose Robots.",
+   "file": "audio/s/R-003/c48b778f.opus",
+   "ps": "sˈi bˌIOdəɡɹˈAdəbᵊl sˈɛljəlˌOs ɹˈObˌɑts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As a pawnshop (当铺) owner in Minnesota, he received a valuable old photo album with over 30 original pictures.",
+   "key": "3207fcf4",
+   "text": "As a pawnshop owner in Minnesota, he received a valuable old photo album with over 30 original pictures.",
+   "file": "audio/s/R-003/3207fcf4.opus",
+   "ps": "ˌæz ɐ pˈɔnʃˌɑp ˈOnəɹ ɪn mˌɪnəsˈOTə , hi ɹəsˈivd ɐ vˈæljəwəbᵊl ˈOld fˈOTˌO ˈælbəm wɪð ˈOvəɹ θˈɜɹTi əɹˈɪʤənᵊl pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "立冬 · The Beginning of Winter",
+   "key": "ce89bfb6",
+   "text": "The Beginning of Winter.",
+   "file": "audio/s/R-003/ce89bfb6.opus",
+   "ps": "ðə bəɡˈɪnɪŋ ʌv wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "- Day 2: At Green Park — Activities: Playing football; taking photos",
+   "key": "565226ca",
+   "text": "- Day 2: At Green Park, Activities: Playing football; taking photos.",
+   "file": "audio/s/R-003/565226ca.opus",
+   "ps": " dˈA tˈu : ˌæt ɡɹˈin pˈɑɹk , æktˈɪvəTiz : plˈAɪŋ fˈʊtbˌɔl ; tˈAkɪŋ fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom Lee, 14, Canada · 2 hours ago",
+   "key": "e26a44e5",
+   "text": "Tom Lee, 14, Canada. 2 hours ago.",
+   "file": "audio/s/R-003/e26a44e5.opus",
+   "ps": "tˈɑm lˈi , fˌɔɹtˈin , kˈænədə . tˈu ˈWəɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Community Organic Fruit Festival",
+   "key": "e0814a1f",
+   "text": "Passage A. Community Organic Fruit Festival.",
+   "file": "audio/s/R-003/e0814a1f.opus",
+   "ps": "pˈæsɪʤ ˈA kəmjˈunəTi ɔɹɡˈænɪk fɹˈut fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rules",
+   "key": "428b2d80",
+   "text": "Rules.",
+   "file": "audio/s/R-003/428b2d80.opus",
+   "ps": "ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you read, you can go to many new places.",
+   "key": "abe09103",
+   "text": "When you read, you can go to many new places.",
+   "file": "audio/s/R-003/abe09103.opus",
+   "ps": "wˌɛn ju ɹˈid , ju kæn ɡˌO tə mˈɛni nˈu plˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's when three of her students — 7-year-old Kolton Hersh and 6-year-olds Dereck Contreras-Franco and Bryson Doss — immediately realised something was wrong.",
+   "key": "4f9ccab7",
+   "text": "That's when three of her students, 7-year-old Kolton Hersh and 6-year-olds Dereck Contreras-Franco and Bryson Doss, immediately realised something was wrong.",
+   "file": "audio/s/R-003/4f9ccab7.opus",
+   "ps": "ðˈæts wˌɛn θɹˈi ʌv hɜɹ stˈudᵊnts , sˈɛvən jˈɪɹ ˈOld kˈOltən hˈɜɹʃ ænd sˈɪks jˈɪɹ ˈOldz dˈɛɹɛk kəntɹˌɛɹəsfɹˈæŋkO ænd bɹˈIsən dˈɑs , ɪmˈidiətli ɹˈiəlˌIzd sˈʌmθˌɪŋ wʌz ɹˈɔŋ ."
+  }
+ ]
+}

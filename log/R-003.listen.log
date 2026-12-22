@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1717.10it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 21229.88it/s]
+R-003: 17 clips, 10 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 1 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 1 now pass
+  seed 6: 4 tried, 0 now pass
+  seed 7: 4 tried, 0 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-003: clips 17 first 10 other seed 4 left 1
+LEFT s f11238c1 | So, Xu bought and gave away nearly 1,000 books in the following year. | So, she bought and gave away nearly 1,000 books in the following year. / So, she bought and gave away nearly 1,000 books in the following year. | s oʊ ʃ iː b ɑː t æ n d ɡ eɪ v ɐ w eɪ n eɪ l i w ʌ n θ aʊ z ə n d b ʊ k s ɪ n ð ə f ɑː l oʊ ɪ ŋ j ɪɹ | [('ʃjˈu', 2, 'u', 'iː', -5.9)] 0.043 []
