@@ -1,8 +1,8 @@
-发音：换成 Opus 高音质，新的过关检查，改正核对出来的念法
+发音：查停顿和句尾的小杂音，短句改用引子录法，标题和正文分开念
 
-- 单词 48 kbps、句子 32 kbps 的 Opus；引导语、首尾安静和音量统一
-- listen.py：两个识别模型听，查杂声，不过关的换种子重录
-- 改正 70 多处念法（read 的时态、live streaming、人名、拼音、时间区间等）
+- 短句（everyone.、Hi there!）换种子去不掉的杂音，用“引子 + 剪下来”的录法解决
+- 单词的音素核对前面加 “Next word”，不再误报元音
+- Hall I～IV 读 one～four；标题、Location、Writer 等和前后文之间停顿
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

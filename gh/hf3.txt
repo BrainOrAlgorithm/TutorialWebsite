@@ -1,0 +1,377 @@
+s 000791b5	p	d	-33.9	-33.1	5	-12.0	26	Dad bent down to pick the little boy up.
+s 00088c41	z	p	-15.8	-36.3	75	-33.9	40	Price August 10th to August 16th: $20.
+s 0010a2bc	p	æ	-36.8	-38.2	0	-27.3	77	At first, I walked fast and full of energy, but after half a
+s 0017248d	v	ʃ	-44.0	-42.6	80	-16.5	32	She stays at school and practices until five.
+s 001f1f2a	n	b	-51.7	-40.1	45	-32.8	33	By walking to school, we can help keep the air clean.
+s 0028f7ff	A	f	-42.4	-44.1	5	-29.3	92	For example, one might suddenly turn dark and raise a few ar
+s 00316aba	t	O	-18.0	-37.6	130	-30.9	69	Over the past 30 years, the number of curlews in the UK has 
+s 0034c1bb	m	ɪ	-68.3	-51.5	50	-24.7	144	"In countries all across the world, farmers often depend on 
+s 003f52c3	i	s	-40.7	-37.1	25	-14.0	44	So human thinking and understanding are always necessary.
+s 00477a38	ɹ	ʃ	-48.3	-51.4	75	-11.9	44	Xia Tian: I'm writing a diary. Today is really a day to reme
+s 004ea89c	θ	ð	-39.5	-37.9	5	-25.7	36	The doctor talked seriously about my father's health.
+s 00570a55	ɹ	ð	-48.8	-40.5	0	-27.7	90	They could take both pencils home or perform an act of kindn
+s 005ee94d	l	b	-47.7	-42.5	10	-71.2	33	B: I stayed up late last night. I didn't sleep well.
+s 0063610c	z	m	-11.2	-38.9	110	-50.0	26	My favourite food is noodles with eggs.
+s 006d30cd	Y	ð	-37.4	-46.9	0	-28.1	34	There are many kinds of activities you can enjoy.
+s 0073fed7	ʃ	f	-17.5	-41.5	95	-29.6	27	First, I'm going to improve my English.
+s 007aeff7	s	w	-10.6	-39.1	130	-59.5	22	What do you often do after class?
+s 0086a3c2	ɹ	ð	-50.5	-51.0	0	-29.1	58	The heavy rain had helped it break through the soil, and was
+s 008dde9b	O	w	-51.1	-37.0	0	-62.3	62	One day I received a letter from a young woman who was in my
+s 009703c8	p	f	-37.7	-34.9	25	-28.2	45	Finally, Grandma asked her friend Jamie, an expert, for help
+s 009af4df	n	n	-53.4	-45.9	0	-58.3	44	Now people respect Yu and they tell his story to their child
+s 009dbd0e	A	ʃ	-46.6	-40.6	5	-14.0	23	Xiao Fang: Great! How long will she stay?
+s 00a995fa	t	ɪ	-15.2	-34.8	145	-22.3	35	It's normal to arrive on time or a few minutes late.
+s 00b5da12	m	t	-54.6	-41.2	40	-8.8	25	Time: Sunday four to five thirty p.m.
+s 00be265c	O	ɪ	-66.8	-46.8	0	-25.1	48	Instead, it serves as organic fertilizer to help the flower 
+s 00cd3a28	p	ð	-39.2	-32.2	0	-27.6	27	The movie is so boring that I fall asleep.
+s 00d48170	p	A	-35.9	-36.0	120	-26.7	23	A: Hi, Lisa. You look tired. What's up?
+s 00e93070	z	n	-10.5	-36.4	100	-57.5	71	Now, one robot can do the work of many people three times fa
+s 00f41a68	ɹ	ʃ	-56.1	-38.5	15	-12.7	27	She has studied here for more than a year.
+s 00f5dc7c	d	d	-35.0	-51.2	65	-14.8	36	Don't force yourself to read books that make you bored.
+s 0107a968	m	æ	-65.6	-46.8	45	-30.7	53	At first, we kept losing in practice because we didn't pull 
+s 01140556	s	ɪ	-10.9	-42.6	205	-24.8	61	In 1999, Sakorsky was working as a teacher in Luoyang, Henan
+s 011d6925	i	ʃ	-45.5	-39.4	10	-12.2	44	She once said, "Rest when you are tired; study when you have
+s 012a43fe	i	ð	-39.2	-40.0	20	-25.9	47	The light is not bright, but it makes the dark forest warm a
+s 0132fc2d	ɡ	h	-29.8	-43.0	30	-25.9	35	He gave up playing football after he hurt his leg.
+s 01388634	k	ð	-37.0	-41.2	150	-27.2	31	The stars will come out when the sky gets dark.
+s 013c9b7f	l	I	-51.8	-34.9	35	-31.1	21	I am sorry to hear that you are ill.
+s 013ff2fc	u	ɐ	-44.3	-47.3	5	-23.1	17	A panda is eating bamboo.
+s 01487b97	t	h	-14.3	-43.7	105	-24.3	26	Humans walked on all fours at first.
+s 0154af43	i	m	-42.0	-40.7	10	-54.5	30	"Madam, do you need help?" Lisa asked kindly.
+s 0156ce71	f	I	-31.7	-37.3	115	-24.3	26	I'm sure you'll enjoy the Chinese way of life!
+s 0165b284	i	j	-35.8	-33.5	30	-37.9	4	yummy.
+s 017d5945	ð	æ	-33.3	-46.1	105	-22.2	18	And they're certainly smooth.
+s 0184a6af	ɹ	w	-53.2	-49.2	70	-39.0	52	When she plays on the computer, she may explore new ways to 
+s 018ff5a9	t	I	-14.1	-36.5	125	-29.3	15	I am not tall or short.
+s 0195fc6c	k	I	-30.5	-41.3	30	-24.8	33	I don't think success only comes from good luck.
+s 01a20ff8	m	k	-64.6	-45.3	5	-29.0	29	Khalai passes a banana tree on her way home.
+s 01ab0964	ʧ	ð	-18.0	-42.4	0	-25.6	40	The tickets were priced at 1.5 million yuan each.
+s 01b76fa8	d	ə	-24.3	-38.1	80	-20.8	44	Another group of participants was told not to read in bed.
+s 01bd8410	n	m	-48.2	-38.6	45	-60.1	18	Mr White: A policeman.
+s 01c31d69	z	ð	-14.8	-41.5	130	-28.6	33	They have lived in this old house for twenty years.
+s 01d0240a	ɹ	s	-50.7	-36.7	15	-8.8	36	Students can create new games on this computer.
+s 01d5fdc6	ŋ	ɪ	-60.0	-47.5	60	-26.1	45	It happens in the hippocampus when an infant's brain is grow
+s 01de81d0	n	j	-42.9	-39.1	45	-30.9	16	You will be happy to win.
+s 01e40625	z	w	-16.4	-36.9	85	-42.5	46	We should respect the local customs when we visit other plac
+s 01ed7c5a	s	w	-14.2	-39.2	105	-60.9	18	What’s in the pencil box?
+s 01f363ff	ʃ	ɛ	-19.5	-34.4	135	-25.0	25	Every day, your account starts fresh.
+s 0202bf19	v	m	-24.9	-34.6	100	-47.6	15	Mike: What is it made of?
+s 0208d273	i	ɐ	-38.7	-48.8	0	-25.1	39	An old king wanted to choose a new ruler for his country.
+s 02109f7c	z	f	-19.6	-35.2	130	-30.1	42	Fritz thinks it's because people could change it by themselv
+s 0216f2dc	ŋ	ð	-58.4	-40.7	60	-27.4	45	That's why sometimes we feel even more tired after oversleep
+s 02202bb0	z	ð	-14.4	-47.9	100	-50.0	24	There is a lot of fun in the stories.
+s 02241b68	z	t	-18.0	-42.3	150	-26.3	46	Tai Chi has been practiced in China for about 600 years.
+s 02282c43	ɹ	ð	-50.7	-44.5	30	-27.1	36	The villagers want to build a bridge over the river.
+s 02343716	ʤ	I	-16.8	-38.0	0	-27.0	32	I was hungry. But there was nothing in the fridge.
+s 023eb8f9	n	ð	-56.1	-38.7	45	-26.6	52	The pair set off from Jiayuguan Pass in Gansu Province on Ju
+s 024bf597	z	ð	-15.0	-40.6	115	-49.3	57	These days, perler beads have become a popular hobby for man
+s 02566fb1	t	h	-12.4	-46.7	135	-26.2	31	He continued working after a short rest.
+s 026162be	ŋ	ð	-51.0	-39.4	90	-24.6	55	The key is to treat AI as a helpful tool, not a replacement 
+s 0266aeec	ŋ	ʧ	-54.7	-48.5	5	-15.2	57	Children have many "firsts", and these rich, detailed memori
+s 026f8562	i	I	-40.1	-47.9	5	-20.8	28	I improve my English by keeping a diary.
+s 02741fe5	i	ð	-37.5	-41.5	10	-25.3	27	The old man told us about a magic tree.
+s 0279e5e2	l	θ	-39.8	-41.6	10	-24.9	34	Thank you for supporting me when I was in trouble.
+s 028302d1	ɹ	w	-54.9	-40.1	10	-41.1	26	We can save time if we work together.
+s 02967141	ɹ	m	-48.9	-45.3	40	-59.0	29	Many big cities are trying to save water.
+s 029fc84b	m	w	-58.2	-52.0	50	-64.4	20	Welcome to Our AI Classroom.
+s 02a9a0d6	ɹ	w	-53.7	-34.8	35	-62.6	21	We are in the same class this year.
+s 02b0b2e0	ɹ	æ	-55.1	-50.5	5	-27.9	60	As days turned into weeks, Emily couldn't shake the feeling 
+s 02c209bb	u	ð	-48.3	-38.0	30	-29.2	73	They are quite interested in the Folk Song Show and want to 
+s 02cbb75a	v	ð	-34.5	-41.5	110	-27.2	43	The big moment arrived on August 6th, 2025.
+s 02d52714	d	m	-34.5	-43.4	30	-45.2	31	My sister said that she wanted to go outside.
+s 02e5d333	z	t	-14.1	-37.1	90	-15.4	45	Tian Yuan: She is tall and has short hair now. And she wears
+s 02f19ddf	t	h	-13.3	-37.8	55	-32.6	28	"How did you catch such big fish here?" he asked.
+s 02ffe448	n	ð	-52.1	-44.8	75	-28.7	39	That's why young people want to make a new culture of their 
+s 030805fa	ɹ	b	-46.1	-39.5	0	-29.2	97	Besides, AI helps architects work with new tools and sustain
+s 03109371	n	ə	-53.8	-37.1	0	-26.6	74	According to Ni, the model was created by tech businesses us
+s 03163fb0	ɹ	t	-45.7	-34.7	0	-22.0	33	Tom enjoys spelling new words with his sister.
+s 0319658f	O	I	-55.0	-41.4	15	-23.0	19	I usually play the piano.
+s 0327e59b	t	I	-11.4	-40.6	110	-23.4	8	I’m Dave White.
+s 032e6e8b	ɹ	ɐ	-47.0	-40.7	25	-22.2	19	A Letter to Mr Müller.
+s 033eb5c1	ŋ	w	-55.6	-39.3	60	-34.4	22	We both laughed at the funny ending.
+s 03487946	ɹ	w	-50.7	-40.2	25	-33.5	58	When they pulled away, the warm imprint of her arms was left
+s 0359f058	s	ð	-16.7	-47.8	170	-26.4	43	They see crimes every day and their work is sometimes danger
+s 036777db	z	m	-14.6	-40.8	75	-49.1	10	My Life Skills.
+s 036e6310	ŋ	ð	-39.9	-42.8	30	-28.0	37	This is where my grandparents lived when they were young.
+s 03787840	s	m	-13.2	-51.1	180	-62.5	106	Many children fail to reach woods, fields, and other open sp
+s 038360f3	m	s	-61.2	-40.1	55	-9.7	27	Someone left a sports bag in the gym.
+s 03865e67	ɹ	d	-51.2	-48.5	10	-13.3	77	During the Han Dynasty, a brave officer, Zhang Qian, travell
+s 0396df5a	l	p	-48.3	-43.9	0	-26.5	23	Please pass me the bat on the table.
+s 039ccc4f	ŋ	k	-50.7	-38.9	45	-28.6	40	"Can you tell me some stories about your friends?" says Li T
+s 03adb5a3	d	ð	-15.7	-47.5	85	-25.3	54	The mother duck began to walk back and forth, dragging her w
+s 03bafd64	z	ð	-19.8	-37.6	175	-63.6	69	This helps farmers save a lot of time and energy instead of 
+s 03c2d023	z	p	-14.8	-40.6	110	-28.0	105	People from the capital and other places have been coming to
+s 03c8208a	z	f	-16.0	-44.0	95	-31.2	103	First, they used AI tools to study over 2,000 TED Talks, pop
+s 03d0581a	d	k	-20.0	-41.4	65	-30.2	59	Creative Corner: Use coloring books, puzzles and building bl
+s 03d866cb	s	k	-12.5	-37.0	105	-33.8	52	Car drivers nowadays drive so fast that there are more traff
+s 03e52f33	θ	ɪ	-43.8	-35.9	0	-21.4	53	If you want to join, please sign up with Mr Stuart Noble bef
+s 03e8daf5	d	ɪ	-29.7	-41.2	70	-19.7	27	In the book, Sun Wukong has a wild side.
+s 03f1f4b6	s	ð	-13.1	-41.3	95	-27.9	29	The little boy keeps his toys in a big box.
+s 03fd0f9c	O	I	-59.6	-43.6	0	-26.9	21	I bought this new bike two weeks ago.
+s 04050972	t	s	-20.0	-40.1	145	-13.3	57	Second, when kids do housework, they learn to be responsible
+s 041124d3	ɹ	w	-50.7	-40.4	0	-63.3	26	Wash your hands before you have dinner.
+s 041ac343	s	ð	-11.3	-43.8	105	-32.2	22	There was nothing in the old box.
+s 0420c899	s	ð	-13.1	-38.6	155	-26.3	50	The students work in teams and learn how to grow vegetables 
+s 04288cf5	n	p	-57.6	-48.7	45	-28.3	37	Peter finishes his work at five every afternoon.
+s 04337d98	d	b	-24.5	-46.8	60	-32.6	36	But mothers always rush over once hearing the sound.
+s 0436cd5a	t	j	-18.4	-42.0	145	-35.5	45	You can nod or give short responses like "I see" to show you
+s 043d10f5	d	w	-23.5	-48.1	105	-47.6	83	Whether it's listening to music, drawing pictures or playing
+s 044a2999	ə	m	-46.9	-37.5	30	-50.4	32	My new friend is from a small city in Canada.
+s 04579d7d	z	ð	-14.4	-53.7	115	-28.4	86	They find that all of the animals recorded in MiCO face less
+s 045e3375	t	h	-17.1	-43.5	200	-27.3	154	Heat waves warmed up the same Pacific waters in the late 199
+s 046bce1e	A	w	-47.7	-37.7	45	-41.4	60	When we think about good communication, we usually pay atten
+s 0476c77f	z	ə	-15.4	-44.7	75	-27.8	55	Attending a summer program is a good way to improve skills a
+s 0482f9a3	i	ð	-40.9	-38.8	10	-25.2	37	"Then we can buy trees for our neighbourhood with the money!
+s 048c6811	t	s	-15.3	-46.0	110	-10.6	27	Some people doubted his plan at first.
+s 0490a1e2	ŋ	ð	-58.8	-46.4	10	-28.3	37	The school bus was earlier than usual this morning.
+s 04999425	n	i	-50.1	-31.5	10	-22.8	51	Email Mary at ma dot li 8 at happyschool dot com for more in
+s 04a513c0	f	æ	-29.5	-34.7	135	-25.1	61	As the eyes of blind people, guide dogs must know when not t
+s 04af13a6	ŋ	ð	-57.1	-38.4	50	-43.9	38	They thought its strange shape and sharp claws were off-putt
+s 04b9f0f2	s	d	-14.7	-47.9	180	-17.8	79	During the winter holidays and some other vacations, my litt
+s 04c4bca6	i	A	-38.1	-27.6	25	-27.6	34	A · The American Museum of Natural History.
+s 04d1158a	n	I	-50.1	-37.4	50	-28.7	24	I will pick you up at seven fifteen.
+s 04ed2c06	s	ð	-12.9	-46.2	180	-24.8	60	The first step is to stop thinking about your phone and clea
+s 04f5ec25	n	b	-48.0	-47.8	45	-28.3	25	But my favorite is the purple one."
+s 04f935a2	z	ɪ	-18.4	-42.8	185	-27.3	106	It shows that if young people want to truly care for others 
+s 04fe3526	d	w	-33.8	-42.6	75	-40.4	63	With more communication comes interest, and then understandi
+s 05038fcc	i	h	-42.2	-37.7	25	-31.4	24	Her room is always clean and tidy.
+s 05145429	n	j	-54.2	-38.6	0	-32.1	43	You should always try your best to dress according to the oc
+s 0519682b	s	ɐ	-20.1	-41.0	90	-31.9	62	A study shows that 16,000 different chemicals are used in ma
+s 051e568c	i	m	-40.2	-51.5	30	-61.3	36	Music even shows promise in preventing injury.
+s 0523ddfb	t	k	-17.5	-45.9	90	-29.6	46	Color in a picture is more easily noticed if it has a contra
+s 052dcebc	n	m	-54.0	-47.4	60	-48.1	29	My father likes the house with a big garden.
+s 05343649	s	j	-13.0	-37.5	160	-32.3	20	You can bring some long shirts.
+s 0540a4b9	m	l	-62.4	-39.4	55	-53.9	26	Lisa visited a history museum.
+s 0542dbd9	ɹ	s	-39.3	-44.3	5	-13.8	27	So we can exercise a little longer.
+s 0548afc5	z	w	-8.4	-37.0	155	-41.0	39	We have communicated with each other by email for years.
+s 054a3507	i	ɪ	-47.5	-38.5	5	-24.9	28	"It really shows the beauty of technology."
+s 054e0628	l	ʤ	-42.3	-48.1	0	-17.0	33	Zhang asked several boys to run and catch the ball.
+s 0552cf55	z	ð	-17.5	-55.4	110	-28.4	49	They can study, do their homework, and do exercise in the on
+s 055c5d0e	s	ɪ	-12.9	-39.2	110	-24.7	19	It is a great way to relax.
+s 05627472	k	I	-26.7	-38.8	20	-25.7	10	I have a toothache.
+s 05728f8e	ɹ	h	-44.3	-44.2	10	-26.0	27	He took a map and two bottles of water.
+s 057a33e2	p	w	-35.9	-31.6	5	-61.1	21	What an unforgettable trip!
+s 058292d4	A	h	-36.9	-30.5	15	-28.7	2	Hey!
+s 058ad151	k	d	-26.1	-42.0	30	-67.9	24	W: What's your problem, Jack?
+s 059416ae	u	ð	-51.9	-37.8	25	-24.4	29	The walls of her room were painted light blue.
+s 059bd804	t	w	-17.9	-49.6	105	-64.1	22	Where is the ocean's deepest point?
+s 05aa7053	s	ʃ	-16.0	-37.5	125	-14.8	37	She is the first woman to teach a live class from space.
+s 05b71844	d	ð	-26.3	-46.8	70	-24.1	37	The goal is to hit the ball over the net to the other side.
+s 05c388b8	t	t	-18.8	-33.7	155	-12.3	62	Today, however, more young people are learning the technique
+s 05ca27f1	s	ʃ	-17.3	-34.1	125	-13.9	45	She tries to design styles according to the children's inter
+s 05d054a3	m	b	-64.5	-38.2	50	-32.2	37	But now, some of these buildings have a smart AI system.
+s 05d45133	t	ð	-17.6	-36.2	120	-53.5	24	This is my new camera, and I love it.
+s 05d8d61d	s	t	-15.6	-45.4	120	-16.1	33	TDS is a fun place for kids and parents.
+s 05db76dd	t	h	-19.0	-42.5	150	-27.3	51	He often sat alone in his room, wondering if all his efforts
+s 05e79135	s	ɪ	-17.1	-46.0	125	-23.6	15	Is this Helen's purse?
+s 05e93dd8	z	h	-18.9	-41.8	90	-36.7	14	Whose scissors are these?
+s 05ee1526	z	m	-14.3	-45.8	110	-54.6	81	My life became full of people and activities because there w
+s 06009774	s	t	-15.0	-38.7	160	-16.7	46	Tomorrow is Kate’s first day of middle school, and a new ter
+s 0608ab7f	u	h	-60.2	-43.0	5	-28.8	16	Here are two tips for you.
+s 060db18b	t	h	-19.8	-38.6	115	-27.0	32	He still wished to go home but now it was too late.
+s 0613092a	d	d	-24.9	-47.9	75	-4.5	30	Don't give up when you meet a difficult word.
+s 061b366d	s	ð	-12.6	-40.1	115	-27.7	59	They post short videos online, and the clips have already pi
+s 06211887	ʤ	ð	-20.4	-43.7	0	-30.3	36	There wasn't much water left in the desert village.
+s 0624db9f	ŋ	w	-44.3	-40.1	50	-40.8	26	Where do you read English in the morning?
+s 06333870	p	ð	-43.2	-33.9	5	-25.3	38	The dog waited patiently for its owner outside the shop.
+s 06395a80	ɹ	ð	-49.2	-42.0	0	-54.8	11	That's a sweater.
+s 063ee612	d	w	-16.4	-40.9	85	-62.0	39	When was the 2025 Jinan Marathon held?
+s 064dee79	ɹ	m	-49.3	-41.6	0	-50.4	31	My uncle lives in a large house near the river.
+s 0657b8a4	ɹ	k	-45.2	-42.1	50	-17.0	29	Kitty: OK, I got it. What other rules are there?
+s 06627d20	s	d	-16.2	-35.3	145	-68.1	10	Dora says, "Yes.
+s 066a31e8	t	ð	-11.7	-34.9	110	-58.3	24	Then, we drew a picture on the front.
+s 06733e93	ɹ	θ	-50.5	-48.4	25	-21.7	63	Third, please save water during your stay, because our sprin
+s 06807c0b	A	ð	-43.0	-42.9	30	-26.9	57	The opening hours of the restaurant are from seven a.m. to s
+s 0686d8aa	ɹ	I	-54.0	-52.2	20	-24.4	43	I was a little shy to speak English in front of others befor
+s 06976288	A	t	-44.1	-41.4	30	-18.4	34	Tom: He swims for more than six hours every day.
+s 06a2def7	k	ð	-31.6	-39.6	145	-23.4	28	The train arrived at exactly eight o'clock.
+s 06a9b7ba	i	ə	-32.8	-35.2	0	-22.4	21	Americans use "Mom" or "Mommy".
+s 06b638e2	i	ð	-34.1	-47.2	25	-21.5	16	They are Wang Tao and Mary.
+s 06c2b7e1	t	ɛ	-28.9	-42.3	135	-25.9	47	Everyone forgets things sometimes, so I did not think much a
+s 06c6e812	ɹ	w	-53.4	-42.4	45	-51.1	17	We are happy to see you here.
+s 06cd6d15	m	ɪ	-62.5	-43.8	5	-26.5	73	If you understand your thoughts better, you will put yoursel
+s 06d820c7	m	f	-65.3	-45.2	50	-28.5	52	For many students, it has become a meaningful way to spend t
+s 06e654c8	t	ɪ	-15.7	-36.4	135	-26.3	50	It sounded like something he would enjoy: inexpensive and co
+s 06ecab5b	n	t	-56.0	-48.6	80	-14.3	37	Time: two o'clock to three thirty on Saturday afternoon.
+s 06f7c197	l	t	-49.1	-49.7	20	-13.7	41	Today, Rose only uses her magic pen to help poor people.
+s 07017db0	t	m	-21.5	-50.6	140	-50.7	35	My father keeps some family photos in his wallet.
+s 07124a67	O	ð	-59.9	-40.5	40	-25.2	14	The boy said, "I don't know.
+s 072249d5	ð	s	-31.9	-40.0	0	-8.5	27	Some birds do not need much to play with.
+s 072a44cc	ɹ	p	-41.8	-42.3	10	-31.2	19	Put out the fire with water.
+s 073064cf	θ	ɪ	-34.7	-39.7	130	-23.1	15	"It's time for your bath!"
+s 07360eb8	n	t	-49.4	-45.7	0	-12.2	99	Typical characters of the former are Zhang Fei with a black 
+s 0741dbef	i	ð	-42.5	-42.9	5	-26.7	23	There are three people in my family.
+s 0747e762	ɹ	m	-51.6	-41.6	25	-62.7	37	Many visitors want to learn about Chinese culture.
+s 0757d670	z	æ	-10.0	-50.9	160	-24.3	54	At that moment, I fully understood how valuable my father's 
+s 075faa13	i	m	-40.9	-36.7	25	-63.7	57	Many visitors from other countries love it for its quiet and
+s 07645214	m	ð	-55.5	-46.0	70	-68.1	19	This is a picture of my room.
+s 07711c00	n	ð	-52.5	-38.8	0	-31.5	133	The robot volunteers offer several types of services, includ
+s 07771d63	l	w	-54.8	-49.0	20	-42.5	63	We thanked Mr. Lee for making geography lessons so interesti
+s 0780994c	d	ɪ	-28.8	-38.3	0	-19.9	8	It was bad.
+s 07901fd7	ɹ	m	-50.7	-45.8	15	-52.4	44	My grandfather often walks his dog in the park after dinner.
+s 079af75a	ə	æ	-50.1	-39.0	15	-28.7	24	At last, the two swans had an idea.
+s 07a6a594	O	ð	-44.8	-40.5	0	-28.1	37	The study was held at a science museum in Chicago.
+s 07a99182	b	æ	-37.5	-40.0	30	-22.7	38	After a long talk, we decided to start a reading club.
+s 07acf331	n	ʤ	-56.4	-51.5	55	-13.0	79	January 20, 2025, a Chinese tech company named DeepSeek made
+s 07b1c9af	ɹ	j	-48.7	-51.2	40	-35.3	28	Your kind words make me feel like a star.
+s 07b75676	O	m	-38.2	-47.4	5	-55.2	31	Mum will buy a new ball for my brother tomorrow.
+s 07c490f6	s	f	-18.5	-50.3	225	-28.7	21	Fires can destroy forests.
+s 07d1b27c	l	f	-48.2	-50.1	15	-28.8	47	From this, he learns an important lesson from such a little 
+s 07d658d3	z	ð	-17.7	-55.4	85	-29.4	48	The owner said that he could exchange something for time wit
+s 07e21b08	s	h	-13.0	-42.9	105	-25.3	25	He ran quickly to catch the school bus.
+s 07ebca94	t	A	-16.6	-38.9	105	-29.8	33	A: OK. Are there any restaurants for lunch in it?
+s 07f0076d	m	ð	-60.8	-40.1	45	-29.8	62	There is a race in his class this afternoon, and there are t
+s 07f85f6e	s	n	-14.3	-45.9	80	-58.7	20	No fireworks in forests.
+s 07fd6720	z	I	-9.4	-43.3	90	-25.8	25	I make a wish and blow out the candles.
+s 08049e5e	ŋ	s	-58.7	-41.9	50	-14.7	30	Small and soft, it was simple but shining.
+s 080bcebc	l	m	-51.7	-41.0	0	-59.6	27	Match Each Paragraph with the Best Title.
+s 080f96fa	n	ɪ	-51.6	-44.7	40	-23.6	38	If you take good care of yourself, you will get better soon.
+s 08136438	k	l	-30.3	-46.8	30	-44.2	27	Location: Central Community Park.
+s 081ccabb	d	f	-31.9	-44.6	70	-31.8	75	First, trees can't stop sending messages, just like we somet
+s 082422b5	ɹ	m	-48.4	-34.5	35	-45.0	28	My goal is to read twenty books this year.
+s 082eda33	t	I	-18.0	-37.5	120	-27.9	56	I almost gave up, but the cheers from the crowd kept me goin
+s 083b3461	k	d	-27.7	-40.2	30	-13.2	55	During the Spring Festival, people put them on windows and d
+s 083e33db	i	ð	-45.1	-45.1	15	-64.1	64	This island is near Stockholm, the capital of Sweden, but it
+s 084c69f2	s	ɪ	-13.2	-44.2	150	-27.4	79	It'll be at the 2028 Olympics for the first time since the 1
+s 085684a4	m	ɪ	-54.1	-45.3	45	-20.7	27	If it rains tomorrow, we will stay at home.
+s 086e4c99	ɹ	w	-52.6	-42.3	75	-35.8	64	With Mood Mirrors, we could take care of one another and mak
+s 0881c577	k	ð	-28.8	-40.1	25	-25.9	21	The school begins at 8 o'clock.
+s 08860a4d	d	w	-17.0	-40.2	65	-35.9	19	Would you like to be my friend?
+s 0889718a	z	ð	-15.4	-50.9	80	-25.4	37	The baby was sleeping peacefully in her mother's arms.
+s 0894c722	ɹ	ð	-41.8	-38.3	0	-66.3	94	This force only pulls on some metals, such as the doors of t
+s 089fd4ca	ŋ	b	-40.0	-50.0	10	-26.8	44	B: Let's meet at the school gate at eight thirty on Saturday
+s 08a9eaf7	m	I	-64.7	-40.7	85	-27.2	27	I felt a pain in my hand after the game.
+s 08b0db2c	m	I	-69.0	-46.0	85	-30.5	34	I hope to win the singing competition next time.
+s 08b8c518	t	ð	-21.0	-29.6	120	-51.3	25	This time, Tom finds the water sweet.
+s 08c2e383	ŋ	ɪ	-59.0	-37.0	65	-24.5	76	It was reported that the rich businessman Diamond Jim Brady 
+s 08cc145f	ɹ	d	-53.6	-38.4	65	-14.5	51	Difficult things can be hard for us, but they also help us b
+s 08df358e	f	ʌ	-29.0	-35.6	95	-21.5	55	Other AIs need lots of prepared examples, but R1 improves by
+s 08e250f8	ɹ	ɛ	-51.2	-47.9	65	-22.4	42	Every time we get over a difficulty, we become stronger.
+s 08f022e2	ɑ	b	-42.1	-34.1	25	-32.9	49	But one short sound stays nearly the same in almost every co
+s 08f6ba6a	i	ɪ	-39.0	-37.3	0	-17.8	32	In the movie, the superhero saves the whole city.
+s 09031a95	ɹ	h	-52.6	-51.3	15	-25.8	30	He made a small model of a ship out of paper.
+s 09146eca	i	w	-44.0	-41.4	30	-64.9	35	One day, I found him sleeping in a chair, looking lonely.
+s 091ae0b5	l	h	-40.5	-42.3	5	-24.7	10	Who is the girl?
+s 09235e1b	d	ɪ	-32.8	-41.8	75	-23.2	69	It found that birds in bright city areas sing for more time 
+s 09275ea3	v	h	-33.8	-39.2	90	-30.6	36	However, lobster hasn't always been expensive.
+s 09357404	ə	w	-34.6	-42.4	25	-66.0	54	One rainy afternoon, my father came to pick me up from schoo
+s 093ea23c	s	f	-13.9	-42.0	150	-31.6	31	From here, the two hills look like sleeping cats.
+s 094869b1	d	I	-28.8	-40.9	70	-30.2	24	"I gave those dogs away," a man answered.
+s 094f5632	l	w	-46.6	-47.7	10	-40.4	50	When I met my wife, the first thing she asked me was whether
+s 09556f35	z	ʃ	-17.9	-44.1	135	-15.2	65	She also had a small fish pond where she raised several kind
+s 095e32d3	z	ð	-17.4	-41.2	80	-28.4	35	There are many storybooks, novels, and soft chairs.
+s 0962fec6	z	ð	-6.9	-34.4	130	-24.6	22	There are many modern buildings.
+s 096fe675	d	p	-22.5	-41.1	65	-28.8	90	People send in recordings of birdsong and BirdWeather uses a
+s 0981d464	z	p	-14.8	-44.6	135	-32.5	39	People today won't usually have to face such dangers.
+s 098d1e3f	l	w	-34.9	-50.7	5	-59.2	35	Why not hang photos of your family on your room wall?
+s 09974c86	s	æ	-10.4	-41.0	125	-24.5	36	After-school activities are great fun for all of us.
+s 099e3b83	n	h	-55.9	-48.4	75	-24.8	28	He waited until all the camels sat down.
+s 09afeeae	z	w	-18.6	-38.6	100	-43.5	17	We saw some old buildings.
+s 09b7ad82	ɹ	ɪ	-47.7	-42.8	80	-22.5	70	It brings me so much joy and warmth, and I really hope more 
+s 09bd09af	ɹ	ɔ	-46.3	-48.5	0	-31.7	49	On New Year's Eve, all family members get together to have a
+s 09c662ab	z	ɪ	-16.7	-38.6	180	-27.2	31	Inner Communication: Talking with Ourselves.
+s 09d262b9	d	f	-20.7	-38.7	70	-23.9	18	Frank said Grandpa lied.
+s 09d72231	t	h	-24.6	-44.4	140	-32.9	29	Have these changes improved your life a lot?
+s 09ea1e30	O	w	-66.6	-44.6	20	-41.5	39	We cannot answer this question with a simple yes or no.
+s 09ede9f7	p	ɛ	-35.6	-34.7	10	-25.9	34	Ella: Hi, Lin Tao! You look so excited today. What's up?
+s 09f22b2e	s	s	-13.1	-39.3	140	-12.2	18	“Sir, I really love your house.
+s 09f4ca36	ɹ	l	-47.2	-45.8	5	-46.3	26	Lily watched from behind the counter.
+s 09fe6c2b	m	b	-53.2	-36.9	65	-33.0	24	But the disaster broke her dream.
+s 0a0883ff	s	ð	-8.8	-46.9	220	-28.9	37	There are over 400 different local groups.
+s 0a10d033	l	s	-49.9	-38.9	20	-11.6	50	Scared, Tom rushed back to the "Time Bank" and asked the own
+s 0a1871e8	l	ɡ	-50.7	-51.6	15	-28.3	26	Green and blue lights follow each animal.
+s 0a1d1689	z	h	-11.1	-41.4	95	-32.3	23	Have you heard of "Becoming Chinese"?
+s 0a220cf6	θ	ɪ	-36.3	-46.8	90	-28.0	31	It is dangerous to talk with food in your mouth.
+s 0a29461d	n	j	-45.3	-39.4	75	-28.3	28	You can look up the rules of the game online.
+s 0a350b2e	z	A	-8.3	-40.6	135	-21.1	59	Amy: Sure, I did. I took quite a lot of wonderful photos of 
+s 0a3b70c8	m	h	-57.1	-38.6	65	-24.2	27	He usually goes to bed at nine p.m.
+s 0a4a1805	l	k	-48.4	-49.9	10	-27.0	27	Can you tell me why you were late for school?
+s 0a4f5a81	s	W	-16.0	-39.0	125	-38.9	30	Our math teacher is strict with us in class.
+s 0a557ac5	d	ɡ	-23.1	-47.3	80	-24.6	31	Good books can help us learn about the world.
+s 0a6285a5	A	ð	-40.3	-43.5	30	-28.1	59	The increased weight also leads to a larger amount of waste 
+s 0a6fe0ff	l	m	-52.1	-54.6	20	-51.6	41	My brother is active and likes playing outside after school.
+s 0a7ab8d1	t	n	-4.3	-42.5	80	-47.5	7	"No, I won't!
+s 0a81e750	n	f	-49.5	-46.7	0	-32.7	92	For example, they can experience digging bamboo shoots in a 
+s 0a852e46	i	ð	-37.5	-43.6	0	-30.9	43	There have been many changes in our town since 2020.
+s 0a90eb8f	ɹ	ð	-49.4	-34.9	35	-43.8	80	"They are well protected in Costa Rica, but in Nicaragua, pe
+s 0aaa3456	m	k	-66.1	-47.0	45	-34.3	30	Cost: $3.50 a time.
+s 0ab4984f	s	d	-13.0	-35.8	125	-40.0	8	"Drink this.
+s 0ac6c506	s	w	-13.5	-38.6	110	-61.6	15	Why did they fear snakes?
+s 0ae17d9b	s	l	-8.8	-41.4	115	-43.4	19	Let me tell you how I relax.
+s 0af01efe	i	æ	-40.3	-38.7	5	-24.3	26	Anna: Cool! Can you share the photos with me?
+s 0af7e1de	n	d	-48.8	-48.6	40	-9.5	17	Don't pick up a telephone.
+s 0b04aa2f	z	m	-10.7	-37.5	70	-54.4	17	Mike: Congratulations!
+s 0b102346	d	ʃ	-20.9	-44.1	30	-11.9	15	She is from England.
+s 0b1d133c	p	t	-36.1	-45.4	155	-15.0	38	Tom: Hello, Ms Jones. I want to join the volunteer group.
+s 0b287623	n	ɛ	-54.4	-38.6	50	-25.9	39	Everything turns white and the snowflakes shine in the sun.
+s 0b2dcec0	d	b	-19.2	-36.4	70	-32.0	27	But with this new oven, things have changed!
+s 0b419b53	k	ð	-29.2	-42.2	30	-27.0	18	They play soccer every week.
+s 0b511ef1	v	t	-30.0	-42.9	100	-11.8	46	Time: nine a.m. to eleven fifty a.m. Saturday (April 25).
+s 0b609221	t	h	-17.0	-36.9	165	-32.7	19	(HOME . ABOUT . POSTS . CONTACT).
+s 0b647f0e	t	ɪ	-18.3	-40.1	190	-24.1	31	It was late, so he closed the piano and left.
+s 0b6e6007	m	d	-51.5	-41.1	65	-6.5	23	Do you want a comfortable home?
+s 0b7ac399	b	b	-29.7	-39.3	30	-68.7	11	B. My Dream Job.
+s 0b7d7e07	ɑ	ð	-51.4	-50.1	10	-52.0	28	This weekend, Max comes to see Grandma.
+s 0b7f7c94	m	l	-57.1	-43.9	40	-46.7	29	Li Wei: Sure! Let's try together next time!
+s 0b88edff	k	f	-41.6	-51.5	155	-30.7	66	Flying kites What is the best spring activity to free studen
+s 0b91d346	n	t	-53.5	-38.6	55	-19.0	44	Time: July 30 to 31 or August 15 to 16.
+s 0b9e98b7	d	w	-27.4	-41.9	30	-60.5	11	Why are you so sad?
+s 0ba3a999	z	d	-13.7	-50.1	130	-72.0	62	Deep under the Pacific Ocean lie coral reefs colored by some
+s 0bac4463	t	ð	-25.7	-41.2	120	-27.5	28	There was not a star in the sky last night.
+s 0bb7b9af	ɹ	w	-47.2	-43.1	50	-31.7	30	We went for a walk by the lake after dinner.
+s 0bc8acab	W	h	-53.8	-45.1	0	-21.7	23	He is not a lawyer but a writer now.
+s 0bcea61a	O	j	-59.5	-40.4	15	-33.0	22	You are right about the time of the show.
+s 0bdf5099	z	s	-13.5	-45.9	135	-10.4	31	So far, I have written thirty thank-you letters.
+s 0be416cb	k	ð	-35.3	-55.5	30	-29.5	52	These years, I have gained a lot of experience using AI in m
+s 0becbe3d	ɹ	h	-51.2	-44.4	40	-26.4	21	He wants to be a firefighter.
+s 0bfe6a33	m	ð	-65.2	-47.3	50	-27.4	59	The blind man's light shows the way for others, and because 
+s 0c053018	m	ʃ	-61.6	-41.0	45	-14.4	35	She sent me a secret gift without writing her name.
+s 0c0a3051	z	ð	-10.7	-38.5	80	-23.3	15	The not-giving-up does."
+s 0c10447c	ŋ	j	-51.1	-40.0	45	-33.7	17	Your voice is trembling.
+s 0c22bacc	s	t	-15.4	-34.7	75	-19.8	36	Take Your Family to School Day 2026.
+s 0c27601b	z	I	-12.1	-42.2	110	-29.7	44	I never imagined the process would be full of fun and surpri
+s 0c2f1996	m	n	-58.0	-42.0	85	-59.4	26	Never think reading is a waste of time.
+s 0c3e202f	s	ð	-12.0	-42.9	170	-24.7	29	The careless boy left his ticket on the bus.
+s 0c491ce5	s	ɪ	-11.1	-45.5	135	-20.8	28	In a word, family is always there for us.
+s 0c4e1cd7	i	æ	-36.9	-41.4	0	-27.3	46	At the foot of the mountain, he found that some ladies were 
+s 0c555a60	ʤ	ɐ	-19.4	-47.9	10	-27.3	83	A team led by scientist Brandi Pessman at the University of 
+s 0c606347	k	ð	-35.4	-36.4	125	-28.4	45	They use thousands of beads to create different pictures the
+s 0c71bbc5	m	h	-55.6	-46.0	55	-27.6	26	How did the little boy find his way home?
+s 0c7f3829	ɹ	p	-50.1	-39.9	5	-28.0	36	Please read your answers loudly so everyone can hear.
+s 0c89da35	s	n	-9.3	-43.1	115	-55.6	18	Now I know growth is not a race.
+s 0c8e04bf	ŋ	d	-58.7	-39.1	55	-16.4	22	Does Ella enjoy figure skating?
+s 0c9a5d5c	A	s	-43.1	-42.1	5	-9.5	23	Someone cut the grass yesterday.
+s 0ca37ea6	m	m	-54.6	-44.1	45	-49.7	23	My school is not far from my home.
+s 0ca8f74a	n	j	-57.6	-39.4	50	-35.4	30	You should always try to dress for the occasion.
+s 0cbd4931	z	ɪ	-18.3	-38.7	85	-28.0	51	It's important to choose different TCM food for different se
+s 0ccbbada	p	I	-31.2	-41.0	115	-22.3	30	I forgot to put money in the red envelope.
+s 0cd9b82f	n	t	-49.2	-37.7	0	-18.6	118	Tango, Latin or other social dancing require us to move with
+s 0ce2efa6	n	ð	-49.2	-47.1	50	-24.4	29	The game started at three in the afternoon.
+s 0cec088b	t	h	-23.4	-46.3	135	-30.5	37	He studies land resources survey and management.
+s 0cf846c3	s	m	-11.0	-44.8	170	-56.0	37	More importantly, they have genes from their parents.
+s 0d006216	i	ð	-41.3	-44.8	0	-21.2	34	The ground was so wet that we had to climb slowly.
+s 0d07f851	d	ɪ	-22.8	-42.3	60	-28.2	32	Its soft branches waved gently in the wind.
+s 0d133a01	z	ð	-8.2	-37.1	80	-24.2	36	The little boy felt the warmth of his mother's hands.
+s 0d168bed	p	ʃ	-34.1	-37.7	0	-10.8	41	She used her experience to teach people to never give up.
+s 0d21807f	ŋ	j	-48.9	-43.9	15	-35.6	15	Your hands are shaking.
+s 0d2a4fd4	n	ɪ	-53.4	-41.0	30	-26.1	65	In less than twenty-four hours, the dry brown ball turns int
+s 0d2f0133	t	j	-7.3	-36.0	120	-32.1	23	You can look at the map near the gate.
+s 0d361695	d	h	-25.3	-42.4	185	-32.6	37	He slept and ate in the places where few people lived.
+s 0d414016	A	l	-43.7	-36.6	10	-43.8	23	Last Sunday, I had a perfect day!
+s 0d47cee9	s	b	-8.0	-37.4	165	-26.5	26	Be careful, or you may fall down on the ice.
+s 0d4d53d2	O	ð	-55.3	-38.9	0	-62.3	21	"That's why I do this job," said Liu.
+s 0d5502d2	ɹ	d	-49.0	-37.6	0	-12.5	45	David: You're so great. I hope your hometown will be better 
+s 0d5aec60	ŋ	b	-58.6	-39.3	10	-33.7	49	Beach sand is often smooth and rounded, giving people a plea
+s 0d67e4c1	s	ð	-13.7	-38.1	155	-28.1	46	The whole process usually takes about 20 to 30 minutes.
+s 0d707cd3	s	ð	-10.3	-44.9	125	-59.6	19	These are my grandparents.
+s 0d76e570	p	s	-38.5	-31.0	0	-13.4	53	Second, tiny particles of oil and smoke spread everywhere in
+s 0d7c26b2	m	t	-58.8	-40.7	80	-14.0	20	Time: eleven a.m. to two p.m.
+s 0d7ec399	W	æ	-62.9	-41.8	5	-25.8	32	And thanks to you, my English is much better now!”.
+s 0d88dae7	n	t	-48.5	-40.6	45	-17.2	31	Tom stood up and gave his seat to an old man.
+s 0d900c92	d	m	-17.2	-46.4	80	-56.7	23	Make New Friends Around the World.
+s 0d91a848	t	I	-17.7	-41.7	125	-26.1	29	I haven't finished doing my homework yet.
+s 0d9aaf28	m	ð	-58.9	-36.6	85	-25.5	25	The leaves turned yellow when autumn came.
+s 0da02960	s	ɪ	-15.2	-31.5	170	-22.8	49	Exams, homework and relationships with friends can all cause
+s 0da9274b	s	h	-13.6	-38.0	110	-29.1	26	He dropped the ball and lost his chance.
+s 0db35a26	t	ð	-19.7	-37.5	130	-25.8	41	"The birds like to fly into my window because they can't see
+s 0dbb6a28	n	ð	-51.7	-46.0	0	-26.5	24	There are three new messages on my phone.
