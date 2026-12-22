@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "However, a team's success depends on more than that.",
-          "zh": "然而，团队的成功取决于的不只是这一点。"
+          "zh": "然而，团队的成功不只取决于这一点。"
         },
         {
           "key": "E",
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|However, a team's success depends on more than that.]]",
-          "zh": "然而，团队的成功取决于的不只是这一点。",
+          "zh": "然而，团队的成功不只取决于这一点。",
           "words": [
             {
               "w": "success",

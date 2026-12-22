@@ -4554,7 +4554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Today about fifty teachers and students train there every weekend.",
-          "zh": "如今，每个周末都有大约五十生在那里训练。",
+          "zh": "如今，每个周末都有大约五十位师生在那里训练。",
           "words": [
             {
               "w": "train",

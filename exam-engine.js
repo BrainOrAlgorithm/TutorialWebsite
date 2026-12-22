@@ -1694,7 +1694,7 @@
 
   // ==================== 答题卡 ====================
   function renderAnswerSheetInnerHTML(paper, stats) {
-    const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥" };
+    const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥", 7: "⑦", 8: "⑧", 9: "⑨", 10: "⑩" };
     const groups = paper.sections.map((sec) => {
       const name = escapeHTML(getShortSectionTitle(sec.title));
       if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w ${(engineState.essays[sec.id] || "").trim() ? "on" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">${(engineState.essays[sec.id] || "").trim() ? "已写草稿" : "去写作"}</button></div>`;

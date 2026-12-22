@@ -4261,7 +4261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you are tired or hungry, it is much harder to concentrate.",
-          "zh": "如果你又累又饿，就更难集中注意力了。",
+          "zh": "如果你累了或者饿了，就更难集中注意力了。",
           "words": [
             {
               "w": "concentrate",
@@ -5184,7 +5184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next day, the girls and their mom [[56|received]] a call from the wallet owner Lesa Stricklan, who said she was at Walmart buying coats when she realized her wallet had gone [[57|missing]].",
-          "zh": "第二天，姐妹俩和妈妈接到了失主 Lesa Stricklan 打来的电话。她说当时自己正在沃尔玛买外套，突然发现钱包不见了。",
+          "zh": "第二天，姐妹俩和妈妈接到了失主 Lesa Stricklan 打来的电话。她说当时自己正在沃尔玛买外套，发现钱包不见了。",
           "words": [
             {
               "w": "receive",

@@ -3082,7 +3082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The more we like something, the more it will feed us similar topics forever.",
-          "zh": "我们越喜欢某样东西，它就会没完没了地给我们推送越多类似的话题。",
+          "zh": "我们越喜欢某样东西，它就越会没完没了地给我们推送类似的话题。",
           "words": [
             {
               "w": "the more ..., the more ...",
@@ -3217,7 +3217,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sadly, the truth is you are actually in an \"information cocoon\" (信息茧房), because you always stick to a few certain subjects that interest you.",
-          "zh": "可悲的是，事实上你身处“信息茧房”之中，因为你总是局限于少数几个让你感兴趣的话题。",
+          "zh": "可悲的是，事实上你身处“信息茧房”之中，因为你总是局限于少数几个特定的、让你感兴趣的话题。",
           "words": [
             {
               "w": "truth",
@@ -3622,7 +3622,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 写作意图（举例的作用）",
-          "analysis": "**① 读题**：写作意图题。题干问作者在第 4 段为什么提到“你妈妈的手机” → 看这句话前面在讲什么概念或观点。\n**② 定位**：第 4 段：“Sadly, the truth is you are actually in an \"information cocoon\" (信息茧房), because you always stick to a few certain subjects that interest you. Believe it or not, if you unlock your mother's phone, you may find that you two are living in totally different worlds!”（可悲的是，事实上你身处“信息茧房”之中，因为你总是局限于少数几个让你感兴趣的话题。信不信由你，如果你解锁妈妈的手机，你可能会发现你们俩生活在完全不同的世界里！）\n**③ 推理**：前一句提出概念“信息茧房”（只接触自己感兴趣的少数话题）→ 后一句用“你和妈妈手机里的内容完全不同”这个生活中的例子，让读者直观地感受到每个人都被困在自己的信息茧房里 → 目的是解释 information cocoon 这一概念 = 选项 A To explain the idea of \"information cocoon\"。\n**④ 排除**：B 项 To suggest we should share the information（建议我们分享信息）——文中没有这样的建议，无中生有；C 项 To show mothers all have something in common（说明妈妈们都有共同点）——原文强调的是你和妈妈“完全不同”，与此无关；D 项 To show we know nothing about our mother's life（说明我们对妈妈的生活一无所知）——different worlds 指两人手机里接触到的信息世界不同，不是说不了解妈妈的生活，曲解原文。\n**结论**：提到妈妈的手机是为了解释“信息茧房”。官方答案：A。",
+          "analysis": "**① 读题**：写作意图题。题干问作者在第 4 段为什么提到“你妈妈的手机” → 看这句话前面在讲什么概念或观点。\n**② 定位**：第 4 段：“Sadly, the truth is you are actually in an \"information cocoon\" (信息茧房), because you always stick to a few certain subjects that interest you. Believe it or not, if you unlock your mother's phone, you may find that you two are living in totally different worlds!”（可悲的是，事实上你身处“信息茧房”之中，因为你总是局限于少数几个特定的、让你感兴趣的话题。信不信由你，如果你解锁妈妈的手机，你可能会发现你们俩生活在完全不同的世界里！）\n**③ 推理**：前一句提出概念“信息茧房”（只接触自己感兴趣的少数话题）→ 后一句用“你和妈妈手机里的内容完全不同”这个生活中的例子，让读者直观地感受到每个人都被困在自己的信息茧房里 → 目的是解释 information cocoon 这一概念 = 选项 A To explain the idea of \"information cocoon\"。\n**④ 排除**：B 项 To suggest we should share the information（建议我们分享信息）——文中没有这样的建议，无中生有；C 项 To show mothers all have something in common（说明妈妈们都有共同点）——原文强调的是你和妈妈“完全不同”，与此无关；D 项 To show we know nothing about our mother's life（说明我们对妈妈的生活一无所知）——different worlds 指两人手机里接触到的信息世界不同，不是说不了解妈妈的生活，曲解原文。\n**结论**：提到妈妈的手机是为了解释“信息茧房”。官方答案：A。",
           "handout": {
             "core": "例子为前面的概念服务：妈妈的手机 → 解释 information cocoon。",
             "trap": "D 项把“信息世界不同”曲解成“对妈妈的生活一无所知”。",
@@ -6100,7 +6100,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Gu Jingzhou, [[66|a]] great master of Chinese Zisha art, was born in 1915 in Shangyuan Village, Yixing City, Jiangsu Province.",
-          "zh": "顾景舟，一位中国紫砂艺术大师，1915 年出生于江苏省宜兴市上袁村。",
+          "zh": "顾景舟，中国紫砂艺术的一位杰出大师，1915 年出生于江苏省宜兴市上袁村。",
           "words": [
             {
               "w": "master",
@@ -6528,7 +6528,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "冠词 · 不定冠词 a（同位语）",
-          "analysis": "**① 句子结构**：主干是 Gu Jingzhou ... was born in 1915 in Shangyuan Village ...（顾景舟 1915 年出生于……上袁村）；两个逗号之间的“______ great master of Chinese Zisha art”是 Gu Jingzhou 的同位语，说明他的身份；空格位于名词短语 great master 之前，作限定词。\n**② 判断形式**：题目要求填冠词。master（大师）是单数可数名词，前面需要冠词；这里是“一位中国紫砂艺术大师”，表示同类中的一员（紫砂大师不止他一位，下文也说他是 one of the greatest Zisha masters），用不定冠词；紧跟的 great 以辅音音素 /ɡ/ 开头，用 a 而不用 an。\n**③ 得出答案**：单数可数名词 + 泛指“一位” + 后一个词以辅音音素开头 → a。\n**④ 代入验证**：Gu Jingzhou, a great master of Chinese Zisha art, was born in 1915 in Shangyuan Village, Yixing City, Jiangsu Province.（顾景舟，一位中国紫砂艺术大师，1915 年出生于江苏省宜兴市上袁村。）\n**结论**：官方答案：a。",
+          "analysis": "**① 句子结构**：主干是 Gu Jingzhou ... was born in 1915 in Shangyuan Village ...（顾景舟 1915 年出生于……上袁村）；两个逗号之间的“______ great master of Chinese Zisha art”是 Gu Jingzhou 的同位语，说明他的身份；空格位于名词短语 great master 之前，作限定词。\n**② 判断形式**：题目要求填冠词。master（大师）是单数可数名词，前面需要冠词；这里是“一位中国紫砂艺术大师”，表示同类中的一员（紫砂大师不止他一位，下文也说他是 one of the greatest Zisha masters），用不定冠词；紧跟的 great 以辅音音素 /ɡ/ 开头，用 a 而不用 an。\n**③ 得出答案**：单数可数名词 + 泛指“一位” + 后一个词以辅音音素开头 → a。\n**④ 代入验证**：Gu Jingzhou, a great master of Chinese Zisha art, was born in 1915 in Shangyuan Village, Yixing City, Jiangsu Province.（顾景舟，中国紫砂艺术的一位杰出大师，1915 年出生于江苏省宜兴市上袁村。）\n**结论**：官方答案：a。",
           "handout": {
             "core": "单数可数名词泛指“一个 / 一位”→ a / an；看后一个词的首音素。",
             "trap": "a / an 由后一个词的读音决定：great 以辅音音素 /ɡ/ 开头，用 a。",
