@@ -1,0 +1,150 @@
+{
+ "id": "R-039",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "have one's say",
+   "pos": "",
+   "key": "have-one-s-say~0cfe5ce2",
+   "text": "have one's say.",
+   "ps": "hæv wˈʌnz sˈA .",
+   "file": "audio/w/have-one-s-say~0cfe5ce2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a photo of",
+   "pos": "phr.",
+   "key": "take-a-photo-of",
+   "text": "take a photo of.",
+   "ps": "tˈAk ɐ fˈOTˌO ʌv .",
+   "file": "audio/w/take-a-photo-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "our",
+   "pos": "pron.",
+   "key": "our",
+   "text": "our.",
+   "ps": "ˈWəɹ .",
+   "file": "audio/w/our.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grader",
+   "pos": "n.",
+   "key": "grader",
+   "text": "grader.",
+   "ps": "ɡɹˈAdəɹ .",
+   "file": "audio/w/grader.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
+   "key": "8527018e",
+   "text": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
+   "file": "audio/s/R-039/8527018e.opus",
+   "ps": "pˈipᵊl ɪn sˌʌm sˈɪTiz , sˈʌʧ æz ʧˌɑŋʤˈO ɪn ʤiˌɑŋsˈu , ʤˌinˈɑn ɪn ʃˌɑndˈɔŋ ænd dˌʌjˈɑŋ ɪn sˌɪʧwˈɑn kæn tˈAk ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why is Qian Xuesen famous?",
+   "key": "2bb981e2",
+   "text": "Why is Qian Xuesen famous?",
+   "file": "audio/s/R-039/2bb981e2.opus",
+   "ps": "wˌI ɪz ʧjˈɛn ʃwˌɛsˈən fˈAməs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You are bitten by a snake.",
+   "key": "3a5488fc",
+   "text": "You are bitten by a snake.",
+   "file": "audio/s/R-039/3a5488fc.opus",
+   "ps": "jˌu ɑɹ bˈɪtᵊn bI ɐ snˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Completing the Dialogue · 2026 Qilu Spring Auto Show",
+   "key": "1e100bc5",
+   "text": "Completing the Dialogue. 2026 Qilu Spring Auto Show.",
+   "file": "audio/s/R-039/1e100bc5.opus",
+   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . twˈɛnti twˈɛnti sˈɪks ʧˌilˈu spɹˈɪŋ ˈɔTO ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He often forgot to press the record button and kept talking to the dark screen for several minutes.",
+   "key": "9b9a1fc8",
+   "text": "He often forgot to press the record button and kept talking to the dark screen for several minutes.",
+   "file": "audio/s/R-039/9b9a1fc8.opus",
+   "ps": "hˌi ˈɔfᵊn fəɹɡˈɑt tə pɹˈɛs ðə ɹˈɛkəɹd bˈʌtᵊn ænd kˈɛpt tˈɔkɪŋ tə ðə dˈɑɹk skɹˈin fɔɹ sˈɛvəɹəl mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dad looked over my shoulder and saw my drawing.",
+   "key": "aed13d4e",
+   "text": "Dad looked over my shoulder and saw my drawing.",
+   "file": "audio/s/R-039/aed13d4e.opus",
+   "ps": "dˈæd lˈʊkt ˈOvəɹ mI ʃˈOldəɹ ænd sˈɔ mI dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "October 11th, Upper Reaches:",
+   "key": "949f8ae8",
+   "text": "October 11th, Upper Reaches.",
+   "file": "audio/s/R-039/949f8ae8.opus",
+   "ps": "ɑktˈObəɹ əlˈɛvənθ , ˈʌpəɹ ɹˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The students are drawing pictures in the art room.",
+   "key": "f1b493f7",
+   "text": "The students are drawing pictures in the art room.",
+   "file": "audio/s/R-039/f1b493f7.opus",
+   "ps": "ðə stˈudᵊnts ɑɹ dɹˈɔɪŋ pˈɪkʧəɹz ɪn ði ˈɑɹt ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In traditional Chinese medicine, dandelion is believed to help reduce body heat and is good for the liver and eyes.",
+   "key": "bb1653cb",
+   "text": "In traditional Chinese medicine, dandelion is believed to help reduce body heat and is good for the liver and eyes.",
+   "file": "audio/s/R-039/bb1653cb.opus",
+   "ps": "ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn , dˈændəlˌIən ɪz bəlˈivd tə hˈɛlp ɹədˈus bˈɑdi hˈit ænd ɪz ɡˈʊd fɔɹ ðə lˈɪvəɹ ænd ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sign-up",
+   "key": "89ad35de",
+   "text": "Sign-up.",
+   "file": "audio/s/R-039/89ad35de.opus",
+   "ps": "sˈInˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too.",
+   "key": "558d9a57",
+   "text": "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too.",
+   "file": "audio/s/R-039/558d9a57.opus",
+   "ps": "lˈusi bɹˈWn , ˈAʤd twˈɛlv , pˌʊts smˈIlz ˌɔn ðə fˈAsᵻz ʌv kˈɪdz ænd kˈips ðˌɛm vˈɛɹi wˈɔɹm tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Old villages in hot places often have white houses, showing that people long ago knew this secret.",
+   "key": "690f49e4",
+   "text": "Old villages in hot places often have white houses, showing that people long ago knew this secret.",
+   "file": "audio/s/R-039/690f49e4.opus",
+   "ps": "ˈOld vˈɪlɪʤᵻz ɪn hˈɑt plˈAsᵻz ˈɔfᵊn hæv wˈIt hˈWsᵻz , ʃˈOɪŋ ðæt pˈipᵊl lˈɔŋ əɡˈO nˈu ðɪs sˈikɹət ."
+  }
+ ]
+}

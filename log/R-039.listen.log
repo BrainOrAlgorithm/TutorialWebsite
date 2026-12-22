@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1656.52it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24144.14it/s]
+R-039: 16 clips, 8 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 0 now pass
+LISTEN R-039: clips 16 first 8 other seed 2 left 1
+LEFT s 8527018e | People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus. | People in some cities, such as Changzhou and Jiangsu, Jinan and Shandong and Dayang in Sichuan can take the bus. / People in some cities, such as Changzhou and Jiangsu, Jinan in Shandong and Dayang in Sichuan can take the bus. | p iː p əl l ɪ n s ʌ m s ɪ ɾ i z s ʌ tʃ æ z tʃ a ŋ dʒ oʊ æ n d dʒ i j a ŋ s uː dʒ iː n ɑː n æ n ʃ ɑː n d ɔ ŋ æ n d d aɪ j ɔ ŋ ɪ n s ɪ tʃ w a n k æ n t eɪ k ð ə b ʌ s | [('dˌʌjˈɑŋ', 1, 'ʌ', 'aɪ', -4.1)] 0.028 []
