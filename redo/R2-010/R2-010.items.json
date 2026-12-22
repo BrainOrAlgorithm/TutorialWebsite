@@ -1,0 +1,98 @@
+{
+ "id": "R2-010",
+ "unknown": [
+  "Eric=ˈɛɹɪk"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "all day long",
+   "pos": "phr.",
+   "key": "all-day-long",
+   "text": "all day long.",
+   "ps": "ˈɔl dˈA lˈɔŋ .",
+   "file": "audio/w/all-day-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coo",
+   "pos": "v.",
+   "key": "coo",
+   "text": "coo.",
+   "ps": "kˈu .",
+   "file": "audio/w/coo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shell",
+   "pos": "",
+   "key": "shell",
+   "text": "shell.",
+   "ps": "ʃˈɛl .",
+   "file": "audio/w/shell.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Put them together, and you get \"ma\".",
+   "key": "0ea936a4",
+   "text": "Put them together, and you get \"ma\".",
+   "file": "audio/s/R2-010/0ea936a4.opus",
+   "ps": "pˌʊt ðˌɛm təɡˈɛðəɹ , ænd ju ɡɛt “ mˈɑ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The World Games stage is just the beginning,\" Wang said with a smile.",
+   "key": "2b7f69a2",
+   "text": "\"The World Games stage is just the beginning,\" Wang said with a smile.",
+   "file": "audio/s/R2-010/2b7f69a2.opus",
+   "ps": "“ ðə wˈɜɹld ɡˈAmz stˈAʤ ɪz ʤˈʌst ðə bəɡˈɪnɪŋ , ” wˈɑŋ sˈɛd wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Emma: Hello, I'm Emma.",
+   "key": "50f124da",
+   "text": "Emma: Hello, I'm Emma.",
+   "file": "audio/s/R2-010/50f124da.opus",
+   "ps": "ˈɛmə : həlˈO , ˌIm ˈɛmə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eric: Hi, Helen!",
+   "key": "7203c56a",
+   "text": "Eric: Hi, Helen!",
+   "file": "audio/s/R2-010/7203c56a.opus",
+   "ps": "ˈɛɹɪk : hˈI , hˈɛlən !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse (多样的) cultural values.",
+   "key": "9a24a020",
+   "text": "Lobster isn't just for eating anymore, it has become a cultural symbol representing celebration, luxury and diverse cultural values.",
+   "file": "audio/s/R2-010/9a24a020.opus",
+   "ps": "lˈɑbstəɹ ˈɪzᵊnt ʤˈʌst fɔɹ ˈiTɪŋ ˌɛnimˈɔɹ , ɪt hæz bəkˈʌm ɐ kˈʌlʧəɹəl sˈɪmbᵊl ɹˌɛpɹᵻzˈɛntɪŋ sˌɛləbɹˈAʃən , lˈʌkʃəɹi ænd dəvˈɜɹs kˈʌlʧəɹəl vˈæljuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Yeah!",
+   "key": "c31fdd11",
+   "text": "\"Yeah!",
+   "file": "audio/s/R2-010/c31fdd11.opus",
+   "ps": "“ jˈɛə !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Good morning, everyone.",
+   "key": "e40fe6a9",
+   "text": "Good morning, everyone.",
+   "file": "audio/s/R2-010/e40fe6a9.opus",
+   "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən ."
+  }
+ ]
+}
