@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1403.56it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 31512.09it/s]
+R-098: 15 clips, 9 pass at once
+  seed 1: 6 tried, 1 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-098: clips 15 first 9 other seed 2 left 1
+LEFT s 4c3a0324 | "I want to get him in. It was Senior Night." the head coach told reporters. | I want to get him in, it was senior night," the head coach told reporters. | aɪ w ʌ n t ə ɡ ɛ ɾ ɪ m ɪ n ɪ t w ʌ z s iː n j ɚ n aɪ t ð ə h ɛ d k oʊ tʃ t oʊ l d ɹ ᵻ p oːɹ ɾ ɚ z | [('hˌɪm', 0, 'h', 'ɾ', -6.1)] 0.0 []

@@ -1,0 +1,145 @@
+{
+ "id": "R-098",
+ "unknown": [
+  "Julie=ʤˈuli",
+  "artshow88=ˈɑɹtʃO ˈATi ˈAt",
+  "chinaartmuseum=ʧInˈɑɹtmjuzˈiəm"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Why",
+   "pos": "adv.",
+   "key": "why~7b8038d9",
+   "text": "Why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why~7b8038d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up",
+   "pos": "",
+   "key": "make-up",
+   "text": "make up.",
+   "ps": "mˌAk ˈʌp .",
+   "file": "audio/w/make-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy (in) doing sth",
+   "pos": "phr.",
+   "key": "be-busy-in-doing-sth~49dc79d7",
+   "text": "be busy in doing something.",
+   "ps": "bi bˈɪzi ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-in-doing-sth~49dc79d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "two-story",
+   "pos": "adj.",
+   "key": "two-story~af342529",
+   "text": "two-story.",
+   "ps": "tˌustˈɔɹi .",
+   "file": "audio/w/two-story~af342529.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julie: It reminds me that we should exercise more if we want to stay healthy.",
+   "key": "c517b5e4",
+   "text": "Julie: It reminds me that we should exercise more if we want to stay healthy.",
+   "file": "audio/s/R-098/c517b5e4.opus",
+   "ps": "ʤˈuli : ˌɪt ɹəmˈIndz mˌi ðæt wi ʃˌʊd ˈɛksəɹsˌIz mˈɔɹ ɪf wi wˈɑnt tə stˈA hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I want to get him in. It was Senior Night.\" the head coach told reporters,",
+   "key": "4c3a0324",
+   "text": "\"I want to get him in. It was Senior Night.\" the head coach told reporters.",
+   "file": "audio/s/R-098/4c3a0324.opus",
+   "ps": "“ ˌI wˈɑnt tə ɡɛt hˌɪm ˈɪn . ˌɪt wʌz sˈinjəɹ nˈIt . ” ðə hˈɛd kˈOʧ tˈOld ɹəpˈɔɹTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "C · Global Warming and Humpback Whales' Breeding Grounds",
+   "key": "ff51961e",
+   "text": "C. Global Warming and Humpback Whales' Breeding Grounds.",
+   "file": "audio/s/R-098/ff51961e.opus",
+   "ps": "sˈi ɡlˈObᵊl wˈɔɹmɪŋ ænd hˈʌmpbˌæk wˈAlz bɹˈidɪŋ ɡɹˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you. Is this a photo of your family?",
+   "key": "d3774cfe",
+   "text": "B: Thank you. Is this a photo of your family?",
+   "file": "audio/s/R-098/d3774cfe.opus",
+   "ps": "bˈi : θˈæŋk ju . ˌɪz ðɪs ɐ fˈOTˌO ʌv jʊɹ fˈæmᵊli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: We have math, Chinese and PE in the morning.",
+   "key": "13f55946",
+   "text": "Tom: We have math, Chinese and PE in the morning.",
+   "file": "audio/s/R-098/13f55946.opus",
+   "ps": "tˈɑm : wˌi hæv mˈæθ , ʧˌInˈiz ænd pˌi ˈi ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "41. Look at these nice photos of school students.",
+   "key": "2bf0aec4",
+   "text": "Look at these nice photos of school students.",
+   "file": "audio/s/R-098/2bf0aec4.opus",
+   "ps": "lˈʊk æt ðiz nˈIs fˈOTˌOz ʌv skˈul stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He wants to be an athlete.",
+   "key": "df8d0471",
+   "text": "He wants to be an athlete.",
+   "file": "audio/s/R-098/df8d0471.opus",
+   "ps": "hˌi wˈɑnts tə bi ɐn ˈæθlˌit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Schools are now arranging longer break times and \"sweaty\" PE classes to encourage exercise.",
+   "key": "245ab64c",
+   "text": "Schools are now arranging longer break times and \"sweaty\" PE classes to encourage exercise.",
+   "file": "audio/s/R-098/245ab64c.opus",
+   "ps": "skˈulz ɑɹ nˈW əɹˈAnʤɪŋ lˈɔŋɡəɹ bɹˈAk tˈImz ænd “ swˈɛTi ” pˌi ˈi klˈæsᵻz tʊ ɪnkˈɜɹɪʤ ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "until",
+   "key": "bab5214f",
+   "text": "until.",
+   "file": "audio/s/R-098/bab5214f.opus",
+   "ps": "ˌʌntˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hands says, \"I am very important too!",
+   "key": "d723602b",
+   "text": "Hands says, \"I am very important too!",
+   "file": "audio/s/R-098/d723602b.opus",
+   "ps": "hˈændz sˈɛz , “ ˌI ɐm vˈɛɹi ɪmpˈɔɹtᵊnt tˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For any questions, reach out to us through the following methods: Mobile: +861804773340; WeChat: artshow88; Email: culturalshow@chinaartmuseum.com",
+   "key": "e3806e08",
+   "text": "For any questions, reach out to us through the following methods: Mobile: +eight six one eight zero four seven seven three three four zero; WeChat: artshow88; Email: culturalshow at chinaartmuseum dot com.",
+   "file": "audio/s/R-098/e3806e08.opus",
+   "ps": "fˌɔɹ ˈɛni kwˈɛsʧᵊnz , ɹˈiʧ ˈWt tʊ ˌʌs θɹu ðə fˈɑlOɪŋ mˈɛθədz : mˈObᵊl : plˈʌs ˈAt sˈɪks wˈʌn ˈAt zˈɪɹO fˈɔɹ sˈɛvən sˈɛvən θɹˈi θɹˈi fˈɔɹ zˈɪɹO ; wˌiʧˈæt : ˈɑɹtʃO ˈATi ˈAt ; ˈimˌAl : kˈʌlʧəɹəlʃˌO æt ʧInˈɑɹtmjuzˈiəm dˈɑt kˈɑm ."
+  }
+ ]
+}
