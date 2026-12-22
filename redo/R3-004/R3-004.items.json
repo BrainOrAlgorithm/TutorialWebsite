@@ -1,0 +1,24 @@
+{
+ "id": "R3-004",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "reject",
+   "pos": "v.",
+   "key": "reject",
+   "text": "reject.",
+   "ps": "ɹəʤˈɛkt .",
+   "file": "audio/w/reject.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can call Ms Wu.",
+   "key": "19849b6c",
+   "text": "You can call Ms Wu.",
+   "file": "audio/s/R3-004/19849b6c.opus",
+   "ps": "jˌu kæn kˈɔl mˈɪz wˈu ."
+  }
+ ]
+}

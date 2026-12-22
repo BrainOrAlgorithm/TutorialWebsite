@@ -1,0 +1,62 @@
+{
+"id": "R3-004",
+"clips": [
+{
+"kind": "w",
+"key": "reject",
+"text": "reject.",
+"ps": "ɹəʤˈɛkt .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Reject.",
+"Next word. Reject."
+],
+"said": "ɹ ᵻ dʒ ɛ k t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.76,
+"peak": -6.8,
+"level": -21.9,
+"head": -140.0,
+"tail": -83.9,
+"floor": -140.0,
+"pause": 0.04,
+"click": 13.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "19849b6c",
+"text": "You can call Ms Wu.",
+"ps": "jˌu kæn kˈɔl mˈɪz wˈu .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.214,
+"asr": [
+"You can call Ms. Wu.",
+"You can call Ms. Wu."
+],
+"said": "j uː k ə n k ɑː l m ɪ z w ɪ",
+"diff": [],
+"weak": 3.4,
+"bad": [],
+"dur": 1.24,
+"peak": -8.7,
+"level": -22.0,
+"head": -58.0,
+"tail": -82.0,
+"floor": -101.4,
+"pause": 0.01,
+"click": 12.9,
+"blip": 0
+}
+],
+"alt": {
+"s:19849b6c": "L10"
+}
+}
