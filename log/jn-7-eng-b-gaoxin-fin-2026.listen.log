@@ -1,0 +1,19 @@
+jn-7-eng-b-gaoxin-fin-2026: 236 clips, 221 pass at once
+  seed 1: 15 tried, 1 now pass
+  seed 2: 14 tried, 0 now pass
+  seed 3: 14 tried, 0 now pass
+LISTEN jn-7-eng-b-gaoxin-fin-2026: clips 236 first 221 other seed 4 left 14
+LEFT s 7e612d25 | The people are performing shows about Xin Qiji, a great hero from Jinan. | The people are performing shows about Shin Chiji, a great hero from Jinan. / The people are performing shows about Shin Chiji, a great hero from Jinan. | 0.041 []
+LEFT s 472e50c1 | Wang Wei: How about watching Xin Qiji's show first? | Wang Wei, how about watching Xian Qigi's show first? / Wang Wei, how about watching Xin Qi Jie's show first? | 0.094 []
+LEFT s ea12422f | What interesting things can I do in Jinan after I get there? | What interesting things can I do in Genon after I get there? / What interesting things can I do in Genon after I get there? | 0.024 []
+LEFT s 20c4871f | You can visit great places like Baotu Spring and Daming Lake. | You can visit great places like Bautu Spring and Daming Lake. / You can visit great places like Batu Spring and Daming Lake. | 0.045 []
+LEFT s 8527018e | People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus. | People in some cities, such as Changzhou and Jiangsu, Jinan and Shandong and Dayang in Sichuan can take the bus. / People in some cities, such as Changzhou and Jiangsu, Jinan in Shandong and Dayang in Sichuan can take the bus. | 0.028 []
+LEFT s 1bf786da | His name was Xu Xiake. | His name was Shu Shiaka. / His name was Shushyaka. | 0.4 []
+LEFT s 6b8e69f6 | Xu Xiake was from Jiangsu Province. | Xu Xiaco was from Jiangsu Province. / Xu Xiaca was from Jiangsu Province. | 0.04 []
+LEFT s af419049 | But Xu's father often let his son go out and discover the world. | But Shu's father often let his son go out and discover the world. / but Shu's father often let his son go out and discover the world. | 0.022 []
+LEFT s c1c79fd0 | Xu started to travel when he was about 22 years old. | Shue started to travel when he was about 22 years old. / Shue started to travel, when he was about 22 years old. | 0.047 []
+LEFT s ad46f6f5 | Usually Xu traveled on foot. | usually shoe traveled on foot. / usually shoe traveled on foot. | 0.045 []
+LEFT s 2543c95b | He kept a diary while traveling and the book The Travels of Xu Xiake is still popular today! | He kept a diary while traveling, and the book The Travels of Shushaka is still popular today. / He kept a diary while traveling, and the book The Travels of Shushaka is still popular today. | 0.094 []
+LEFT s 3cb65ba8 | He was good at playing the qixianqin. | He was good at playing the qi shan qin. / He was good at playing the Chi-Shan-Chin. | 0.259 []
+LEFT s 1268edf1 | Every summer, when the first watermelons arrived, we went to his store to taste the watermelon. | Every summer, when the first watermelons arrived, we went to a store to taste the watermelon. / Every summer, when the first watermelons arrived, we went to a store to taste the watermelon. | 0.043 []
+LEFT s 271a179b | At your age, I walked to school every day. | At your age, I walk to school every day. / At your age, I walk to school every day. | 0.04 []
