@@ -1,0 +1,51 @@
+{
+ "id": "R4-020",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "If",
+   "pos": "conj.",
+   "key": "if~38e8bc26",
+   "text": "If.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if~38e8bc26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "she",
+   "pos": "pron.",
+   "key": "she",
+   "text": "she.",
+   "ps": "ʃˈi .",
+   "file": "audio/w/she.opus"
+  },
+  {
+   "kind": "w",
+   "w": "To",
+   "pos": "prep.",
+   "key": "to~41f59644",
+   "text": "To.",
+   "ps": "tˈu .",
+   "file": "audio/w/to~41f59644.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Recently",
+   "pos": "adv.",
+   "key": "recently~96995a7d",
+   "text": "Recently.",
+   "ps": "ɹˈisᵊntli .",
+   "file": "audio/w/recently~96995a7d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Clearly",
+   "pos": "adv.",
+   "key": "clearly~4315c169",
+   "text": "Clearly.",
+   "ps": "klˈɪɹli .",
+   "file": "audio/w/clearly~4315c169.opus"
+  }
+ ]
+}
