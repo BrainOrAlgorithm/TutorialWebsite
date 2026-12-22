@@ -1,0 +1,161 @@
+{
+ "id": "R-014",
+ "unknown": [
+  "Omdia=ˈɑmdiə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "busier",
+   "pos": "adj.",
+   "key": "busier",
+   "text": "busier.",
+   "ps": "bˈɪziəɹ .",
+   "file": "audio/w/busier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "athletic",
+   "pos": "",
+   "key": "athletic",
+   "text": "athletic.",
+   "ps": "æθlˈɛTɪk .",
+   "file": "audio/w/athletic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't mind",
+   "pos": "",
+   "key": "don-t-mind~1ba74c4f",
+   "text": "don't mind.",
+   "ps": "dˈOnt mˈInd .",
+   "file": "audio/w/don-t-mind~1ba74c4f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "'d like to do (= would like to do)",
+   "pos": "phr.",
+   "key": "d-like-to-do-would-like-to-do~413fd6ff",
+   "text": "'d like to do, would like to do.",
+   "ps": "d lˈIk tə dˈu , wʊd lˈIk tə dˈu .",
+   "file": "audio/w/d-like-to-do-would-like-to-do~413fd6ff.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Yours sincerely",
+   "pos": "",
+   "key": "yours-sincerely~00763683",
+   "text": "Yours sincerely.",
+   "ps": "jˈɔɹz sɪnsˈɪɹli .",
+   "file": "audio/w/yours-sincerely~00763683.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It will look good on you.\"",
+   "key": "ae4905fa",
+   "text": "\"It will look good on you.\"",
+   "file": "audio/s/R-014/ae4905fa.opus",
+   "ps": "“ ˌɪt wɪl lˈʊk ɡˈʊd ˌɔn ju . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Good morning, everyone.",
+   "key": "e40fe6a9",
+   "text": "Good morning, everyone.",
+   "file": "audio/s/R-014/e40fe6a9.opus",
+   "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to Omdia, about 13,000 humanoid robots were shipped worldwide in 2025.",
+   "key": "cbb8952a",
+   "text": "According to Omdia, about 13,000 humanoid robots were shipped worldwide in 2025.",
+   "file": "audio/s/R-014/cbb8952a.opus",
+   "ps": "əkˈɔɹdɪŋ tʊ ˈɑmdiə , əbˈWt θˌɜɹtˈin θˈWzᵊnd hjˈumənˌYd ɹˈObˌɑts wɜɹ ʃˈɪpt wˈɜɹᵊldwˌId ɪn twˈɛnti twˈɛnti fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some great activities:",
+   "key": "92496b7f",
+   "text": "Here are some great activities.",
+   "file": "audio/s/R-014/92496b7f.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm ɡɹˈAt æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some choices which will certainly bring you cool experience.",
+   "key": "56401c1b",
+   "text": "Here are some choices which will certainly bring you cool experience.",
+   "file": "audio/s/R-014/56401c1b.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm ʧˈYsᵻz wˌɪʧ wɪl sˈɜɹtᵊnli bɹˈɪŋ ju kˈul ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tips:",
+   "key": "8c509df3",
+   "text": "Tips.",
+   "file": "audio/s/R-014/8c509df3.opus",
+   "ps": "tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 1993, Yang left her village and went to Shenzhen, Guangdong.",
+   "key": "60b5612c",
+   "text": "In 1993, Yang left her village and went to Shenzhen, Guangdong.",
+   "file": "audio/s/R-014/60b5612c.opus",
+   "ps": "ɪn nˌIntˈin nˈInti θɹˈi , jˈɑŋ lˈɛft hɜɹ vˈɪlɪʤ ænd wˈɛnt tə ʃˌɛnʤˈɛn , ɡwɑŋdˈʊŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We put some cat photos on the classroom wall.",
+   "key": "e377ea50",
+   "text": "We put some cat photos on the classroom wall.",
+   "file": "audio/s/R-014/e377ea50.opus",
+   "ps": "wˌi pˌʊt sˌʌm kˈæt fˈOTˌOz ˌɔn ðə klˈæsɹˌum wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are lots of things we can do to help:",
+   "key": "52c1f34e",
+   "text": "There are lots of things we can do to help.",
+   "file": "audio/s/R-014/52c1f34e.opus",
+   "ps": "ðˌɛɹ ɑɹ lˈɑts ʌv θˈɪŋz wi kæn dˈu tə hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No.",
+   "key": "523d6bdc",
+   "text": "No.",
+   "file": "audio/s/R-014/523d6bdc.opus",
+   "ps": "nˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We watched the old man make a sugar horse.",
+   "key": "c78a4269",
+   "text": "We watched the old man make a sugar horse.",
+   "file": "audio/s/R-014/c78a4269.opus",
+   "ps": "wˌi wˈɑʧt ði ˈOld mˈæn mˌAk ɐ ʃˈʊɡəɹ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Riding to school is good for your health.",
+   "key": "be985ba0",
+   "text": "Riding to school is good for your health.",
+   "file": "audio/s/R-014/be985ba0.opus",
+   "ps": "ɹˈIdɪŋ tə skˈul ɪz ɡˈʊd fɔɹ jʊɹ hˈɛlθ ."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2447.09it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 28598.29it/s]
+R-014: 17 clips, 9 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 0 now pass
+LISTEN R-014: clips 17 first 9 other seed 2 left 3
+LEFT w busier | busier. | Next word, busier. / Next word, busier. | b ɪ z i ɚ | [] 0.0 ['blip']
+LEFT s ae4905fa | "It will look good on you." | It will look good on you. | ɪ t w ʌ l ʌ k ɡ ʉ d ɑː n j uː ð | [('ju', 1, '+', 'ð', -0.1)] 0.0 []
+LEFT s e40fe6a9 | Good morning, everyone. | Good morning, everyone. | ɡ ə d m ɔːɹ n ɪ ŋ ɛ v ɹ i w ʌ n z | [('ˈɛvɹiwən', 6, '+', 'z', -0.2)] 0.0 []
