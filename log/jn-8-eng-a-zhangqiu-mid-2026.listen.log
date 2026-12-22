@@ -1,0 +1,16 @@
+jn-8-eng-a-zhangqiu-mid-2026: 270 clips, 258 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 1 now pass
+  seed 3: 11 tried, 0 now pass
+LISTEN jn-8-eng-a-zhangqiu-mid-2026: clips 270 first 258 other seed 2 left 11
+LEFT s f44479b3 | Telephone: eight eight nine nine two zero two three. | telephone 889-2023. / Telephone, 889-92023. | 0.286 []
+LEFT s ce6a922c | Price: 3 months (1050 yuan). | Price, three months, $10.50 yuan. / Price, three months, $10.50 yuan. | 0.583 []
+LEFT s f5d220bb | Telephone: eight eight nine nine two one two six. | Telephone, 889-2126. / Telephone 88992126. | 1.143 []
+LEFT s e26ff572 | You have to believe that you can do it," says Ananda Tang-Lee, a 17-year-old girl. | You have to believe that you can do it," says Ananda Tangli, a 17-year-old girl. / You have to believe that you can do it," says Ananda Tangli, a 17-year-old girl. | 0.018 []
+LEFT s 80b46bda | Lei Cha: Tea You Can Eat. | Le Chah tea you can eat. / Lay cha so you can eat. | 0.154 []
+LEFT s 720b19da | But in my hometown in Fujian, there is a special kind of tea that is not drunk from a cup at all, it is eaten. | But in my hometown in Fujian, there is a special kind of tea that is not drunk from a cup at all. It is eat. / But in my hometown in Fujian, there is a special kind of tea that is not drunk from a cup at all. It is eat. | 0.014 []
+LEFT s 7b32ed1a | In some villages, people still say, "A bowl of lei cha a day keeps the doctor away." | In some villages, people still say, a bowl of lei cha dei keeps the doctor away. / In some villages, people still say, a bowl of lei cha dei keeps the doctor away. | 0.02 []
+LEFT s 5164ac4a | "Lei cha is not just tea. | Lechar is not just tea. / Lay char is not just tea. | 0.067 []
+LEFT s ab657301 | Our teacher, Ms Li, showed us how to make the filling. | Our teacher, Ms. Lee, showed us how to make the filling. / Our teacher, Ms. Lee, showed us how to make the filling. | 0.091 []
+LEFT s 348ac42f | Finally, our dumplings looked the best of all the groups. | Finally, our dumplings look the best of all the groups. / Finally, our dumplings look the best of all the groups. | 0.027 []
+LEFT s efee1566 | Ms Li smiled and said, "Cooking brings people together." | Ms. Lee smiled and said, cooking brings people together. / Ms. Lee smiled and said, cooking brings people together. | 0.079 []
