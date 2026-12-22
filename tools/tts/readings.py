@@ -34,9 +34,9 @@ SAY = {
 }
 # a single word read on its own: a clear t instead of the quick American one (liter / leader sound the same otherwise)
 ALONE = {"coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks",
-         "neither": "nˈiːðəɹ", "environmental": "ɪnvˌIɹᵊnmˈɛntᵊl", "four-thousandths": "fˌɔɹθˈWzəndθs", "tang-style": "tˈæŋ stˈIl"}
+         "neither": "nˈiːðəɹ", "environmental": "ɪnvˌIɹᵊnmˈɛntᵊl", "four-thousandths": "fˌɔɹθˈWzəndθs", "tang-style": "tˈæŋ stˈIl", "perfume": "pˈɜɹfjˌum"}
 NAMES = set("yi xu yue tan gui han jin peng tang yang yin".split())
-DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reuse".split()}
+DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reject reuse".split()}
 DEFAULT["excuse"] = "n"
 
 CONTEXT = [

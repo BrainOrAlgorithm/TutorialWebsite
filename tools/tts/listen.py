@@ -1,9 +1,9 @@
 """过关检查（README §5）：每一段都要“听得对、听着干净”，不过关的自动换种子重录。
-Usage: listen.py <id> [--paper-file F] [--audio-root DIR] [--records-dir DIR] [--sentences-only|--words-only] [--seeds N]
+Usage: listen.py <id> [--paper-file F] [--audio-root DIR] [--records-dir DIR] [--sentences-only|--words-only] [--seeds N] [--leads N]
   gen_audio.py 生成之后运行。单词由 small.en 和 medium.en 两个模型各听一遍，两个都要对；句子先用 small.en，对不上的再用 medium.en。
   “对”= 文字相同、只差空格或缩写（wild flowers / wildflowers，you are / you're），或者音标完全相同（son / sun）。
   再逐个音素核对（phones.py，不认识单词，不会把读错的词“自动听对”）：该有的音一个不能少、不能多。
-  声音：开头结尾要安静，没有爆音、长停顿，停顿前面没有“嘶”的小杂音，长度正常。不过关的换 1～N 号种子（默认 3）重录，再不行就用另一句引子录（L0～L3），第一个过关的采用，记在 alt_seeds。
+  声音：开头结尾要安静，没有爆音、长停顿，停顿前面没有“嘶”的小杂音，长度正常。不过关的换 1～N 号种子（默认 3）重录，再不行就用另一句引子录（L0～L3，--leads N 可以多试），第一个过关的采用，记在 alt_seeds。
   识别模型没听对、但逐个音素全部正确的（riding / writing，人名地名），by = "phones"：各个种子里没有更好的就算过关。
   -> <records-dir>/<id>.listen.json：{"clips":[{kind,key,text,ok,by,asr,near,...声音数据}], "alt":{"w:key":n}}；没过关的 ok=false，要人工看。"""
 import json, os, re, shutil, subprocess, sys, tempfile, warnings
@@ -15,7 +15,7 @@ src = open(os.path.join(HERE, "verify.py")).read(); V = {"re": re, "np": np}
 exec(src[src.index("ONES = "):src.index("def load16")], V)                          # n2w(), norm(), wer()
 _arg = lambda n, d: os.path.abspath(sys.argv[sys.argv.index(n) + 1]) if n in sys.argv else d
 AUD = _arg("--audio-root", os.path.abspath(os.path.join(HERE, "..", "..", "audio"))); ROOT = os.path.dirname(AUD)
-REC = _arg("--records-dir", os.path.join(HERE, "records")); PF = _arg("--paper-file", None); pid = sys.argv[1]; SEEDS = int(sys.argv[sys.argv.index("--seeds") + 1]) if "--seeds" in sys.argv else 3
+REC = _arg("--records-dir", os.path.join(HERE, "records")); PF = _arg("--paper-file", None); pid = sys.argv[1]; _int = lambda n, d: int(sys.argv[sys.argv.index(n) + 1]) if n in sys.argv else d; SEEDS, LEADS = _int("--seeds", 3), _int("--leads", 4)
 MODE = [a for a in ("--sentences-only", "--words-only") if a in sys.argv]
 SMALL = ("Systran/faster-whisper-small.en", "d1d751a5f8271d482d14ca55d9e2deeebbae577f")
 MEDIUM = ("Systran/faster-whisper-medium.en", "a29b04bd15381511a9af671baec01072039215e3")
@@ -98,7 +98,7 @@ items = {k: i for k, i in items.items() if not (MODE == ["--sentences-only"] and
 res = {k: check(i, ROOT) for k, i in items.items()}; alt = {}
 rank = lambda r: (not r["bad"], r["ok"], not r["diff"], r["heard"], {"both": 2, "medium": 1, "small": 1}.get(r["by"], 0), -r["weak"], -r["near"])
 first = sum(r["ok"] for r in res.values()); print(f"{pid}: {len(res)} clips, {first} pass at once", flush=True)
-for n in [*range(1, SEEDS + 1), "L0", "L1", "L2", "L3"]:
+for n in [*range(1, SEEDS + 1), *(f"L{i}" for i in range(LEADS))]:
     todo = [k for k, r in res.items() if not r["ok"] and (r["by"] != "phones" or r["bad"] or n in (1, 2, 3)) and (n in range(1, SEEDS + 1) or len(r["ps"]) < 400)]
     if not todo: break
     t = tempfile.mkdtemp(); json.dump([f"{a}:{b}" for a, b in todo], open(t + "/only.json", "w")); json.dump({f"{a}:{b}": n for a, b in todo}, open(t + "/alt.json", "w"))
