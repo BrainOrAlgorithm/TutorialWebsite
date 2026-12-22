@@ -475,6 +475,7 @@ const FIG = {
     { name: "等腰直角三角形", content: "两个锐角都是 $45^\\circ$，两条直角边相等，斜边是直角边的 $\\sqrt{2}$ 倍。" }],
   keys: [
     { q: "将 △ADE 沿 AE 折叠", m: "$AD=AD_1$，$DE=D_1E$，$\\angle DAE=\\angle D_1AE$，$\\angle AED=\\angle AED_1$，$\\angle D=\\angle AD_1E$。", at: [[1, "$\\therefore\\angle DAE=\\angle D_1AE$，$\\angle AD_1E=\\angle D=60^\\circ$（折叠前后对应角相等）"], [2, "$\\because D_1E=DE$，$\\angle AED_1=\\angle AED$（折叠前后对应边、对应角相等）"], [4, "$\\because AD_1=AD=4$，$\\angle D_1AE=\\angle DAE=45^\\circ$（折叠前后对应边、对应角相等）"]] },
+    { q: "∠ABC = 60°", m: "平行四边形的对角相等，$\\angle D$ 也是 $60^\\circ$；邻角互补，$\\angle DAB=120^\\circ$。", at: [[1, "$\\therefore\\angle D=\\angle ABC=60^\\circ$（平行四边形的对角相等）"]] },
     { q: "点 D₁ 恰好落在 AB 边上", m: "$\\angle DAE$ 与 $\\angle D_1AE$ 合起来正好是 $\\angle DAB$。", at: [[1, "$\\because$ 点 $D_1$ 在 $AB$ 上"]] },
     { q: "点 E、F 为 CD 边的三等分点", m: "$DE=EF=FC$，每段都是 $CD$ 的三分之一。", at: [[2, "$\\because E$、$F$ 是 $CD$ 的三等分点"], [3, "$\\because EF=\\dfrac{1}{3}CD$，$CD=AB$"]] },
     { q: "∠DAE = 45°", m: "折叠后又有一个 $45^\\circ$，合起来 $\\angle DAD_1=90^\\circ$。", at: [[4, "$\\because AD_1=AD=4$，$\\angle D_1AE=\\angle DAE=45^\\circ$（折叠前后对应边、对应角相等）"]] },

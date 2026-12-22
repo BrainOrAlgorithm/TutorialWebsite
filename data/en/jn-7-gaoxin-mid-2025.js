@@ -31,8 +31,8 @@
   ask: "问的是：Gregg 的电话号码是多少。先找到 Gregg 那一行，再把号码一位一位地对。",
   m: [
     ["题目|Gregg","就是这个人",9,"Gregg Burns","题目问的是 Gregg。有两个朋友都姓 Burns，要看名字是 Gregg 的那一行。","Gregg","Gregg Burns"],
-    ["题目|phone number","就是这一项",9,"Phone number: 6745382","phone number 是“电话号码”。Gregg 那一行的 Phone number 后面写着 6745382，和 C 选项一样。","电话号码","电话号码：6745382"],
-    ["C|6745382","只差一个数字",7,"6745352","Leo 的号码是 6745352，和 Gregg 的很像。看倒数第二个数字：Gregg 的是 8，Leo 的是 5。","","6745352"] ],
+    ["题目|phone number","就是这一项",9,"Phone number","phone number 是“电话号码”。Gregg 那一行也有 Phone number（电话号码），号码就写在它后面。","电话号码","电话号码"],
+    ["C|6745382","号码一样",9,"6745382","Gregg 的号码是 6745382，和 C 选项每一位都一样。看倒数第二个数字：Gregg 的是 8，Leo 的号码 6745352 是 5。","","6745382"] ],
   l: "Gregg 那一行写着 6745382，所以选 C。",
   w: {
     A: "6745352 是 Leo 的号码，倒数第二个数字是 5。Gregg 的是 8。",
@@ -54,7 +54,7 @@
     C: "来自 China（中国）的是 Gregg，不是 Bernadette。",
     D: "来自 Canada（加拿大）的是 Leo，不是 Bernadette。" },
   k: "细节理解：找来自哪个国家",
-  e: "容易错选 A，因为 the UK（英国）和 the US（美国）只差一个字母，很容易看混。" },
+  e: "容易错选 A。the UK（英国）和 the US（美国）只差一个字母，看混了就会选 England（英格兰）。" },
 "5": {
   ask: "问的是：Teddy 和 Bernadette 有什么一样的地方。要把两个人的信息放在一起比，两个人都符合才算对。",
   m: [
@@ -74,7 +74,7 @@
     ["12|She","指的是",11,"Rose","这一句说的是给别人画东西。句子开头的 She（她），指的是前一句开头的 Rose。","她","Rose"],
     ["题目|for a teacher","就是这几个词",12,"for a teacher","题目问给老师画了什么。这一句里正好有 for a teacher（给一位老师）。","给一位老师","给一位老师"],
     ["C|A notebook","就是这样东西",12,"a notebook","紧挨在 for a teacher 前面的是 a notebook（一个笔记本）。所以给老师画的就是笔记本。","一个笔记本","一个笔记本"] ],
-  l: "这一句说给一位老师画了一个笔记本，所以选 C。",
+  l: "第 3 段说，Rose 给一位老师画了一个笔记本，所以选 C。",
   w: {
     A: "狗是 Rose 拿到笔以后先画的（She draws a dog first），原文没有说是给老师的。",
     B: "玩具是画给小男孩的（a toy for a little boy），不是给老师的。",
@@ -95,7 +95,7 @@
     C: "老奶奶送给 Rose 一支笔（Here's a pen for you），原文没有说她要钱。",
     D: "Rose 给小男孩画了 a toy（一个玩具），原文没有说他要钱。" },
   k: "细节理解：找是谁让她画钱",
-  e: "四个人在故事里都出现过，容易凭印象选。只有国王说到了 money（钱）。" },
+  e: "四个选项里的人在故事里都出现过，容易凭印象选。让 Rose 画钱的只有国王。" },
 "8": {
   ask: "问的是：第 5 段画线的 her（她）是谁。先看国王为什么生气，再看被关进房间的人后来做了什么。",
   m: [
@@ -132,9 +132,9 @@
     ["C|A Magic Pen","最后还在说它",18,"her magic pen","第 6 段说，如今 Rose 只把 her magic pen（她的神笔）用来帮助穷人。故事到最后还在讲神笔。","一支神笔","她的神笔"] ],
   l: "整个故事都在讲这支神笔，所以标题选 C：一支神笔。",
   w: {
-    A: "老奶奶只在第 1 段出来送了一支笔，后面的故事没有再说到她。",
+    A: "老奶奶只在第 1 段出来送了一支笔，后面的故事没有再讲她做了什么。",
     B: "Rose 画了很多东西，原文没有专门讲哪一幅好画。",
-    C: "得到神笔、用神笔帮助穷人、国王想用神笔要钱，讲的都是神笔。",
+    C: "得到神笔、用神笔帮助穷人、国王想让 Rose 用神笔画钱，讲的都是神笔。",
     D: "原文没有说 Rose 高不高，只说她喜欢画画，还用神笔帮助穷人。" },
   k: "选标题：看全文都在讲什么",
   e: "容易错选 A，因为故事一开始就有老奶奶，但她只在第 1 段出现。" },
@@ -183,7 +183,7 @@
 "14": {
   ask: "问的是：第 3 段画线的 homesick 是什么意思。先看这个词由哪两个词合成，再看前后的句子说了什么心情。",
   m: [
-    ["22|homesick","家离得很远",2,"from America","homesick 由 home（家）和 sick（难受的）合成。Linda 来自美国，现在在北京上学，离自己的家很远，可能会想家。","想家","来自美国"],
+    ["22|homesick","家离得很远",2,"from America","homesick 由 home（家）和 sick（生病的；难受的）合成，这里的 sick 是“难受的”。Linda 来自美国，现在在北京上学，离自己的家很远，可能会想家。","想家","来自美国"],
     ["22|homesick","开心的原因",21,"love my host family","前一句说 Linda 爱她的寄宿家庭，后面就说她一点儿也不 homesick。爱现在住的这个家，就不容易因为离开自己的家而难受。","想家","爱我的寄宿家庭"],
     ["22|homesick","和它意思相反",22,"very happy","前半句说她 very happy（很开心），后半句说一点儿也不 homesick。可见 homesick 是一种不开心的感觉。","想家","很开心"] ],
   l: "离家很远，却过得很开心，一点儿也不“想家”，前后正好连得上，所以选 A。",
@@ -216,7 +216,7 @@
     ["题目|How many","问的是数字",4,"16","How many 是“多少”，要找数字。personality types（性格类型）前面的数字是 16。","多少","16"] ],
   l: "测试把人分成 16 种性格类型，所以选 D。",
   w: {
-    A: "2 是第一个字母的种数，只有 I 和 E 两种，不是性格类型的种数。",
+    A: "原文只说第一个字母有 I 和 E 两种，没有说性格类型一共有 2 种。",
     B: "原文最后一段说 the four letters（这四个字母）。4 是字母的个数，不是性格类型的种数。",
     C: "原文没有说到 8，只说测试把人分成 16 personality types（16 种性格类型）。",
     D: "和原文的 16 personality types（16 种性格类型）一致。" },
@@ -241,7 +241,7 @@
   m: [
     ["17|take the result seriously","前半句说理由",17,"just for fun","前半句说测试 just for fun（只是图个乐子）。后半句问“我为什么要这样做呢”，意思是不用这样做。只是好玩的东西，不用认真对待。","把结果当真","只是图个乐子"],
     ["17|take the result seriously","说的是同一件事",14,"listen to what the personality test tells me","Lucy 前面问：我为什么要听性格测试告诉我的那些话呢？她的意思是不用听。作者这句话也是这个意思。","把结果当真","听性格测试告诉我的那些话"],
-    ["16|she was right","说的是这句话",15,"It's just for fun","she was right（她说得对）里的 she（她）指 Lucy。作者同意 Lucy 说的“它只是图个乐子”，所以也觉得不用当真。","她说得对","它只是图个乐子"] ],
+    ["16|she was right","说的是这句话",15,"It's just for fun","she was right（她说得对）里的 she（她）指 Lucy，It（它）指这个性格测试。作者同意 Lucy 的话：测试只是图个乐子。所以作者也觉得不用当真。","她说得对","它只是图个乐子"] ],
   l: "测试只是图个乐子，不用把结果当真，所以 take … seriously 是“认真对待”，选 B。",
   w: {
     A: "放进句子里是“只是图个乐子，我为什么要嘲笑结果呢”，前后意思连不上。",
@@ -254,7 +254,7 @@
   ask: "问的是：关于 MBTI 性格测试，哪一句说得对。作者的看法写在最后一段，把四个选项和这一段核对。",
   m: [
     ["19|it","指的是",18,"the MBTI personality test","最后一段第二句的 it（它），指的是前一句的 the MBTI personality test（MBTI 性格测试）。","它","MBTI 性格测试"],
-    ["D|something you can talk about","意思相同",19,"a thing to talk about","原文说测试可以成为 a thing to talk about（一个聊天的话题）。something 和 a thing 说的都是一样东西，两个说法意思相同。","可以聊的话题","一个聊天的话题"],
+    ["D|something you can talk about","意思相同",19,"a thing to talk about","something 是“某样东西”，a thing 是“一样东西”，后面都接着 talk about（谈论）。原文说测试可以成为聊天的话题，和 D 选项意思相同。","可以聊的话题","一个聊天的话题"],
     ["D|when making friends","意思相同",19,"when you meet new friends","make friends 是“交朋友”，meet new friends 是“结识新朋友”。说的都是认识新朋友的时候。","交朋友时","当你结识新朋友时"] ],
   l: "原文说，结识新朋友时，这个测试可以成为聊天的话题，所以选 D。",
   w: {
@@ -331,7 +331,7 @@
   m: [
     ["____","意思一致",15,"Don't do all the talking","下一句说，不要只顾自己一个人说。自己少说，就是要多听朋友说。","","不要只顾自己一个人说"],
     ["A|listener","同一个词变来的",16,"Listen carefully","再后面说 Listen carefully（认真倾听）。listener（倾听者）就是由 listen（听）加 er 变来的。","倾听者","认真倾听"],
-    ["____","写法一样",18,"Learn to forgive","第 5 段第一句是 Learn to forgive（学会原谅），用动词开头，是一条很短的建议。这一段第一句也应该这样写。","","学会原谅"] ],
+    ["____","写法一样",18,"Learn to forgive","第 5 段第一句是 Learn to forgive（学会原谅），用动词开头，是一条很短的建议。A 选项 Be a good listener（做一个好的倾听者）也用动词 Be 开头，写法一样。","","学会原谅"] ],
   l: "这一段讲的都是听朋友说话，所以第一句填 A：做一个好的倾听者。",
   w: {
     A: "listener（倾听者）和后面的 Listen carefully（认真倾听）讲的是同一件事。",
@@ -409,7 +409,7 @@
   l: "回答的是颜色，问的就是“它是什么颜色的”，所以选 D。",
   w: {
     A: "问“它叫什么名字”，要回答名字，Helen 说的是黑色和白色。",
-    B: "问“你有手表吗”，要用 Yes（是）或 No（不是）回答。对话里也没有说到手表。",
+    B: "问“你有手表吗”，要用 Yes（有）或 No（没有）回答。对话里也没有说到手表。",
     C: "问“你爸爸身体好吗”，要回答好不好。对话里也没有说到爸爸。",
     D: "问“什么颜色”，Helen 回答黑白相间，一问一答正好对上。" },
   k: "补全对话：回答是颜色，就问颜色",
@@ -453,7 +453,7 @@
   w: {
     A: ["conj.","A and B A 和 B","The farm is small, and the house is old.","农场很小，{而且}房子很旧。","and 只是把两件事放在一起，没有说出前面是原因、后面是结果。"],
     B: ["conj.","A, but B A，但是 B；前后意思相反时用","The farm is far away, but I love going there.","农场很远，{但是}我喜欢去那里。","“但是”要求前后意思相反，爷爷独自住着和 Tom 去帮忙并不相反。"],
-    C: ["conj.","because + 原因；because of + 名词","I like the farm because I can see many animals.","我喜欢这个农场，{因为}能看到很多动物。","because 后面要接原因，可这里空格后面是结果，填进去因果就反了。"],
+    C: ["conj.","because + 原因；because of + 名词","I like the farm because I can see many animals there.","我喜欢这个农场，{因为}在那里能看到很多动物。","because 后面要接原因，可这里空格后面是结果，填进去因果就反了。"],
     D: ["conj.","原因 + so + 结果","It was very hot, so we sat under a tree.","天很热，{所以}我们坐在一棵树下。","前面是原因，后面是结果，用“所以”正合适。"] },
   k: "连词辨析：前面是原因，后面是结果",
   e: "容易错选 C。so 和 because 都和因果有关，但 because 后面接原因，这里空格后面是结果。" },
@@ -512,7 +512,7 @@
     A: ["prep.","before breakfast 早饭前","Wash your hands before eating the tomatoes.","吃西红柿{之前}要洗手。","“干完农活之前就坐在河边休息”，先后顺序反了。"],
     B: ["prep.","in the morning 在上午","The chickens are sleeping in the animal yard.","鸡正在动物院子{里}睡觉。","in 表示“在……里”，说不出先干活、后休息的顺序。"],
     C: ["prep.","after school 放学后","We played by the river after finishing our homework.","写完作业{后}，我们在河边玩。","先干完农活，再休息，用“在……之后”正合适。"],
-    D: ["prep.","on weekends 在周末","There is a small bird on the old tree.","那棵老树{上}有一只小鸟。","on 常表示“在……上”。这里只说先干活、后休息，下一句用的也是 After，所以选 After 最合适。"] },
+    D: ["prep.","on weekends 在周末","There are many red apples on the old tree.","那棵老树{上}有许多红苹果。","on 常表示“在……上”。这里只说先干活、后休息，下一句用的也是 After，所以选 After 最合适。"] },
   k: "介词辨析：两件事谁先谁后",
   e: "容易错选 A，把先后弄反了。要先干完活，才坐到河边休息。" },
 "37": {
@@ -524,11 +524,11 @@
   r: "a 和后面的 little 是固定搭配，a little 合起来是“有点儿”，修饰形容词 tired（累的）。这里的 a 不是“一个”的意思。",
   w: {
     A: ["art.","a little + 形容词 有点儿……","There is a small house near the clear river.","清澈的河边有{一}座小房子。","a little tired 是“有点儿累”，和干了一天农活对得上。"],
-    B: ["art.","an hour 一个小时；an apple 一个苹果","Tom eats an apple after lunch every day.","Tom 每天午饭后吃{一}个苹果。","an 用在开头是元音的词前面。little 开头的音是 /l/，是辅音，不能用 an。"],
+    B: ["art.","an hour 一个小时；an apple 一个苹果","Tom eats an apple after lunch every day.","Tom 每天午饭后吃{一}个苹果。","an 用在读音以元音开头的词前面。little 读出来第一个音是 /l/，是辅音，不能用 an。"],
     C: ["art.","play the piano 弹钢琴","The river near the farm is very clean.","农场附近的{那}条河很干净。","英语里说“有点儿累”只用 a little，不说 the little。"],
-    D: ["art.","不填的情况，如 have lunch 吃午饭","We have lunch at home every Sunday.","我们每个星期天都在家吃{午饭}。","不填 a，只剩下 little，就没有“有点儿”的意思了。little 单独用是“几乎没有”。"] },
+    D: ["art.","不填的情况，如 have lunch 吃午饭","We have lunch at home every Sunday.","我们每个星期天都在家吃{午饭}。","不填 a，只剩下 little，就没有“有点儿”的意思了。little 单独用是“几乎没有、几乎不”。"] },
   k: "固定搭配：a little 有点儿",
-  e: "容易错选 D，觉得 little 自己就能表示“有点儿”。没有 a 的 little 意思是“几乎没有”。" },
+  e: "容易错选 D，觉得 little 自己就能表示“有点儿”。没有 a 的 little 意思是“几乎没有、几乎不”。" },
 "38": {
   z: "",
   m: [
@@ -587,7 +587,7 @@
 "42": {
   z: "看到",
   m: [
-    ["her telephone number","就在这上面",14,"on the card","电话号码在 on the card（卡上）。东西在卡上，拿起卡就能“看到”。","她的电话号码","在卡上"],
+    ["her telephone number","就在这上面",14,"on the card","her（她的）指的是上一句说到的 Alice。她的电话号码就在 on the card（卡上）。号码写在卡上，看这张卡就能“看到”。","她的电话号码","在卡上"],
     ["also","又多了一样",13,"A name","also（还）说明又多了一样。上一句说卡上有一个名字（A name）。名字和电话号码，都是在卡上能看到的。","还","一个名字"] ],
   l: "电话号码在卡上，能做的事是看到它，所以选 see（看到）。",
   r: "see 是动词，前面有 can（可以）。can 后面的动词用原形，所以 see 不加 s，也不变成 saw。中间的 also 不影响这一点。",
@@ -637,7 +637,7 @@
   r: "call 是动词，前面有 can（可以），后面的动词用原形，所以 call 不加 s。call 后面直接接人，call Ms Wu 就是“给吴女士打电话”，中间不加 to。",
   w: {
     A: ["v.","read the newspaper 看报","You can read these books in the library.","你可以在图书馆里{读}这些书。","吴女士是人，不是书，不能“读”。"],
-    B: ["v.","help sb. do sth. 帮某人做某事","The kind woman will help you find your bag.","那位好心的女士会{帮}你找包。","是吴女士帮大家找东西，不是大家去帮她。前面给的电话号码也用不上。"],
+    B: ["v.","help sb. do sth. 帮某人做某事","The kind woman will help you find your bag.","那位好心的女士会{帮}你找包。","大家是来向吴女士要丢失的东西，不是来帮她的。前面给的电话号码也用不上。"],
     C: ["v.","stop doing sth. 停止做某事","Please stop talking loudly in the school library.","请{停止}在学校图书馆里大声说话。","“阻止吴女士”说不通，她没有做什么不好的事。"],
     D: ["v.","call sb. 给某人打电话","I will call my mother after school today.","今天放学后我会给妈妈{打电话}。","前面刚说了吴女士的电话号码，正好可以给她打电话。"] },
   k: "动词辨析：有号码，就打电话",

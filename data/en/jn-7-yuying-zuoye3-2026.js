@@ -4,7 +4,7 @@
   ask: "问的是：Linda 来自哪里。先找到 Linda 介绍自己的那一段，再看 from（来自）后面写的是哪个国家。",
   m: [
     ["题目|Linda","就是她",6,"Linda","题目问的是 Linda。第 2 段里她说 I'm Linda（我是 Linda），所以答案要在这一段里找。","Linda","Linda"],
-    ["7|I","指的是",6,"Linda","下面这句 I'm from America 是 Linda 说的，I（我）指的就是 Linda 自己。","我","Linda"],
+    ["7|I","指的是",6,"Linda","I'm from America（我来自美国）这句话是 Linda 说的。开头的 I（我）指的就是 Linda 自己。","我","Linda"],
     ["B|America","就是这个词",7,"America","Linda 说 I'm from America（我来自美国）。from（来自）后面写的 America（美国），就是 B 选项。","美国","美国"] ],
   l: "Linda 自己说“我来自美国”，所以选 B：美国。",
   w: {
@@ -17,8 +17,8 @@
 "22": {
   ask: "问的是：四个人里谁是老师。文章没有直接写“我是老师”，要看谁在给学生上课。",
   m: [
-    ["题目|a teacher","老师才做的事",14,"math lessons","第 3 段说，他用嘻哈音乐让 math lessons（数学课）变得有趣。这些课是他给学生上的，给学生上课的人就是老师。","一名老师","数学课"],
-    ["题目|a teacher","老师才有的",14,"my students","my students 是“我的学生”。他有自己的学生，说明他是老师。","一名老师","学生"],
+    ["题目|a teacher","老师才做的事",14,"math lessons","第 3 段是 John Green 说的话。他说自己经常用嘻哈音乐，让 math lessons（数学课）变得有趣。这些课是他给学生上的，给学生上课的人就是老师。","一名老师","数学课"],
+    ["题目|a teacher","老师才有的",14,"my students","my students 是“我的学生”。John Green 有自己的学生，说明他是老师。","一名老师","学生"],
     ["14|I","指的是",12,"John Green","这句话里的 I（我）是说话的人。第 3 段开头说 My name is John Green（我叫 John Green），所以“我”就是 John Green。","我","John Green"] ],
   l: "John Green 给自己的学生上数学课，所以他是老师，选 B。",
   w: {
@@ -45,7 +45,7 @@
 "24": {
   ask: "问的是：谁来自 Asia（亚洲）。先找出四个人各来自哪里，再想一想哪些地方在亚洲。",
   m: [
-    ["C|Liu Mei","她来自",18,"Hong Kong","第 4 段里 Liu Mei 说 I'm from Hong Kong（我来自香港）。香港是中国的一部分，中国在亚洲，所以她来自亚洲。","Liu Mei","（中国）香港"],
+    ["C|Liu Mei","她来自",18,"Hong Kong","第 4 段里 Liu Mei 说 I'm from Hong Kong（我来自香港）。香港是中国的一部分，中国在亚洲，所以她来自亚洲。","Liu Mei","香港"],
     ["C|Yukio","他来自",26,"Japan","第 5 段里 Yukio 说 I'm from Japan（我来自日本）。日本也在亚洲，所以他也来自亚洲。","Yukio","日本"] ],
   l: "中国香港和日本都在亚洲，所以来自亚洲的是 Liu Mei 和 Yukio，选 C。",
   w: {
@@ -80,7 +80,7 @@
     A: "原文说 my classroom is on the second floor（我的教室在二楼），没有说一楼有教室。",
     B: "原文没有说科学实验室，只说一楼有 The teachers' offices（老师们的办公室）。",
     C: "和原文的 The teachers' offices are on the first floor（老师们的办公室在一楼）一致。",
-    D: "原文说餐厅在 the left of the library（图书馆的左边），没有说它在教学楼里。" },
+    D: "原文说餐厅 on the left of the library（在图书馆的左边），没有说它在教学楼里。" },
   k: "细节理解：找一楼有什么",
   e: "容易错选 A，因为原文也说到了教室，但教室在 the second floor（二楼），不是一楼。" },
 "27": {
@@ -99,7 +99,7 @@
 "28": {
   ask: "问的是：图书馆在哪里。原文没有直接说图书馆在哪里，要看别的地方和图书馆的位置，再反过来想。",
   m: [
-    ["题目|the library","就是这个词",11,"the library","第 3 段说 It's behind the library（它在图书馆后面）。这一句说到了图书馆，可以用它来判断。","图书馆","图书馆"],
+    ["题目|the library","就是这个词",11,"the library","第 3 段说 It's behind the library（它在图书馆后面）。这一句说到了图书馆，就用这一句来判断。","图书馆","图书馆"],
     ["11|It","指的是",10,"the computer room","这一句开头的 It（它），指的是上一句说的 the computer room（电脑室）。所以是电脑室在图书馆后面。","它","电脑室"],
     ["C|In front of","反过来说",11,"behind","behind 是“在……后面”，In front of 是“在……前面”。电脑室在图书馆后面，反过来说，图书馆就在电脑室前面。","前面","后面"] ],
   l: "电脑室在图书馆后面，所以图书馆在电脑室前面，选 C。",
@@ -140,7 +140,7 @@
 "31": {
   ask: "问的是：作者用什么办法开始这篇短文。只要看第 1 段的第一句话是什么样的句子。",
   m: [
-    ["A|asking a question","就是这一句",2,"What","第 1 段第一句用 What（什么）开头，用问号结尾。它问的是：未来的教室是什么样的呢？这就是在提问。","提出一个问题","什么样"] ],
+    ["A|asking a question","就是这一句",2,"What","第 1 段第一句用 What（什么）开头，用问号结尾。它问的是：未来的教室是什么样的呢？这就是在提问。","提出一个问题","什么"] ],
   l: "短文的第一句就是一个问句，所以作者是用提问开始的，选 A。",
   w: {
     A: "第一句 What are the classrooms in the future like?（未来的教室是什么样的呢？）就是一个问题。",
@@ -167,7 +167,7 @@
 "33": {
   ask: "问的是：学生能在交互式课桌上做哪些事。题目给了四件事，要在第 2 段里找，找到的才能选。",
   m: [
-    ["9|on it","指的是",8,"an interactive desk with a screen","on it 是“在它上面”。it（它）指的是上一句的 an interactive desk with a screen（一张带屏幕的交互式课桌）。所以这一句说的就是在课桌上能做的事。","在上面","一张带屏幕的交互式课桌"],
+    ["9|on it","指的是",8,"an interactive desk with a screen","on it 是“在它上面”。it（它）指的是上一句的 an interactive desk with a screen（一张带屏幕的交互式课桌）。所以读书、写作业、和朋友聊天，都是在课桌上做的。","在上面","一张带屏幕的交互式课桌"],
     ["题目|Do homework","就是这件事",9,"do homework","原文说学生在课桌上 do homework（写作业），所以 ① 是对的。","写作业","写作业"],
     ["题目|Read books","就是这件事",9,"read books","原文说学生在课桌上 read books（读书），所以 ③ 是对的。","读书","读书"],
     ["题目|Talk with friends","就是这件事",9,"talk with friends","原文说学生在课桌上 talk with friends（和朋友聊天），所以 ④ 是对的。","和朋友聊天","和朋友聊天"] ],
@@ -180,11 +180,11 @@
   k: "细节理解：课桌上能做的事",
   e: "课桌上有屏幕，容易想到能看电影，就选了有 ② 的选项。但原文没有说到看电影。" },
 "34": {
-  ask: "图上有两个空。第一个空在 Surprised and（惊讶和）后面，填作者的感受。第二个空填作者想在未来的教室里做什么。",
+  ask: "图上有两个空。第一个空在 Surprised and（惊讶和）后面，填作者的感受。第二个空在 The writer wants to（作者想要）后面，填作者想在未来的教室里做什么。",
   m: [
     ["B|happy","就是这个词",14,"happy","图上写着 Surprised and（惊讶和），后面是空格。第 3 段最后一句说 surprised and happy（惊讶和高兴），所以第一个空填 happy。","高兴","高兴"],
-    ["14|this","指的是",13,"children enjoy learning very much","this（这）指的是上一句说的：孩子们非常喜欢学习。图上这一处也写着 Students enjoy learning there（学生们喜欢在那里学习），位置对上了。","此","孩子们非常喜欢学习"],
-    ["B|have classes","就是这个词",18,"have classes","图上说 The writer wants to（作者想要），后面是空格。文章最后一句说 I hope I can have classes（我希望能上课），所以第二个空填 have classes。","上课","上课"] ],
+    ["14|this","指的是",13,"children enjoy learning very much","this（这）指的是上一句说的：孩子们非常喜欢学习。图上 Surprised and 的正下方写着 Students enjoy learning there（学生们喜欢在那里学习），说的也是这件事。","此","孩子们非常喜欢学习"],
+    ["B|have classes","就是这个词",18,"have classes","图上 So cool（真酷）的正下方写着 The writer wants to（作者想要），后面是空格。文章最后一句说 I hope I can have classes（我希望能上课），所以第二个空填 have classes。","上课","上课"] ],
   l: "第一个空是 happy（高兴的），第二个空是 have classes（上课），两个都对的只有 B，所以选 B。",
   w: {
     A: "原文是 surprised and happy（惊讶和高兴），没有说抱歉。戴 VR 眼镜是学生能做的事，不是作者最后说的希望。",
@@ -204,7 +204,7 @@
     A: "文章介绍的是未来的教室里有什么、能做什么，没有讲一个故事。",
     B: "原文没有说音乐，只说了屏幕、课桌和 VR 眼镜这些东西。",
     C: "交互式屏幕（interactive screens）和 VR 眼镜（VR glasses）都是科技产品，适合放在科学版块。",
-    D: "原文没有说电影。文章里的屏幕（screens）是老师上课用的，不是放电影用的。" },
+    D: "原文没有说电影。墙上的屏幕（screens）是老师上课用的，原文没有说用它来放电影。" },
   k: "文章出处：看整篇讲的是什么",
   e: "容易错选 A，因为文章里有 At first（起初）和 Later（后来），但作者说的是自己的想法，主要在介绍未来的教室。" },
 "36": {
@@ -227,7 +227,7 @@
   k: "七选五：回答问句，引出下文",
   e: "容易错选 G，因为它也有 ways（方法），但它只说和家人共度时光，包括不了做家务和说谢谢。" },
 "37": {
-  ask: "这一空在第 2 段中间。上一句说了家庭日可以做的一件事，下一句说这件事有什么好处。要选的句子也要说一件事。",
+  ask: "这一空在第 2 段中间。上一句说了家庭日可以做的一件事，要选的句子要再说一件事。下一句开头的 That（这）说的就是本句这件事，还说了它的好处。",
   z: "我们还可以在晚饭后一起散步",
   m: [
     ["F|also","再加一件事",7,"watch TV together","上一句说，家庭日可以 watch TV together（一起看电视）。F 选项里的 also 是“还”，表示除了看电视，还可以做另一件事。","还","一起看电视"],
@@ -390,16 +390,16 @@
   k: "补全对话：看回答，找问句",
   e: "容易错选 D，因为 Mark 刚说到新学校，但 What 开头的问句不能用 Yes（是的）回答。" },
 "47": {
-  ask: "这一空是 Betty 问的话，Mark 在下一句回答她。先看上一句说到了什么地方，再看 Mark 怎样回答。",
+  ask: "这一空是 Betty 问的话。先看 Mark 在上一句说到了什么地方，再看他在下一句怎样回答。",
   z: "你喜欢在那儿读书吗",
   m: [
-    ["D|there","指的是",5,"the library","上一句 Mark 说，语文老师总是带他们去 the library（图书馆）。D 选项里的 there（那儿）指的就是图书馆。","那儿","图书馆"],
+    ["D|there","指的是",5,"the library","上一句 Mark 说，语文老师总是带 us（我们）去 the library（图书馆）。D 选项里的 there（那儿）指的就是图书馆。","那儿","图书馆"],
     ["____","下一句的回答",7,"Of course","下一句 Mark 说 Of course（当然）。这是在回答“……吗”这样的问句。","","当然"],
     ["D|like","回答的就是它",7,"love","Mark 接着说 I love reading storybooks（我很喜欢读故事书）。他说自己很喜欢，所以 Betty 问的是喜不喜欢读书。","喜欢","很喜欢"] ],
   l: "Mark 回答“当然，我很喜欢读故事书”，所以 Betty 问的是“你喜欢在那儿读书吗”，选 D。",
   w: {
     A: "问的是图书馆整洁不整洁。Mark 说的是自己喜欢读故事书，没有说整洁不整洁。",
-    B: "问“谁”，要回答是哪个人，不能用 Of course（当然）回答。上一句也说了，是老师带他们去的。",
+    B: "问“谁”，要回答是哪个人，不能用 Of course（当然）回答。Mark 在上一句也说了，是语文老师带大家去的。",
     C: "问的是英语书多不多。Mark 说的是喜欢读故事书，没有说英语书。",
     D: "there（那儿）指图书馆，like（喜欢）和下一句的 love（很喜欢）也对得上。" },
   k: "补全对话：看回答，找问句",
@@ -415,7 +415,7 @@
   w: {
     A: "问“喜欢读什么”，不能用 Sure（当然）回答。Mark 在上一句也已经说了，他喜欢读故事书。",
     B: "问有没有新朋友，Mark 说当然有，还介绍了 Oscar，前后连得上。",
-    C: "Oscar 这个名字到下一句才第一次出现，Betty 不会先问到他。Mark 也说了，Oscar 是朋友，不是堂（表）兄弟。",
+    C: "Oscar 这个名字到下一句才第一次出现，Betty 不会先问到他。Mark 介绍 Oscar 时说的是最好的朋友，没有说是堂（表）兄弟。",
     D: "Oscar 这个名字到下一句才第一次出现，Betty 不会先问到他。问“什么”，也不能用 Sure（当然）回答。" },
   k: "补全对话：看回答，找问句",
   e: "容易错选 C，因为下一句有 Oscar，但 Betty 问这句话的时候，Mark 还没有说到 Oscar。" },

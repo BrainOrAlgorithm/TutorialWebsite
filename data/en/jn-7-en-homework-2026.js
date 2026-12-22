@@ -22,7 +22,7 @@
   w: {
     A: ["conj.","A or B 甲或者乙；用在问句里是“还是”","Would you like to read books or sing songs?","你想看书{还是}唱歌？","“熊哥哥或者熊妹妹”是两个里选一个，这样就不够四名成员了。"],
     B: ["conj.","A, B and C 甲、乙和丙","Mama Bear and Papa Bear love their children very much.","熊妈妈{和}熊爸爸非常爱他们的孩子。","把最后一名成员也加进来，正好是四名。"],
-    C: ["conj.","前后意思相反时用","The classroom is small, but it is very tidy.","教室很小，{但是}非常整洁。","这里是在一个一个说家里的成员，前后意思没有相反。"] },
+    C: ["conj.","small but clean 又小又干净；前后意思相反时用","The classroom is small, but it is very tidy.","教室很小，{但是}非常整洁。","这里是在一个一个说家里的成员，前后意思没有相反。"] },
   k: "连词辨析：最后一个前面用 and",
   e: "容易错选 A。or 是“或者”，两个里只算一个，可前面说有四名成员，每一名都要算。" },
 "3": {
@@ -70,7 +70,7 @@
   m: [
     ["____","固定搭配",11,"what is","What is … like? 是固定的问法，意思是“……是什么样的”。句子开头有 what is（是什么），后面就用 like。","","是什么"],
     ["____","也在问怎么样",12,"be fun","下一句问会不会 be fun（好玩）。妹妹是想知道幼儿园怎么样。","","好玩"],
-    ["12|it","指的是",11,"kindergarten","下一句的 it（它），指的是本句的 kindergarten（幼儿园）。两句话问的都是幼儿园。","","幼儿园"] ],
+    ["12|it","指的是",11,"kindergarten","“会好玩吗”这句里的 it（它），指的是本句的 kindergarten（幼儿园）。两句话问的都是幼儿园。","","幼儿园"] ],
   l: "妹妹在问“幼儿园是什么样的”，用 What is … like?，所以选 like。",
   r: "like 在这里是介词“像”，不是动词“喜欢”。它和 what is 合在一起，用来问一样东西是什么样的。",
   w: {
@@ -135,7 +135,7 @@
   z: "兴奋",
   m: [
     ["____","后面说明原因",28,"loves","下一句说，那些活动妹妹全都 loves（喜欢）。既然都喜欢，她的感受就是高兴、兴奋。","","喜欢"],
-    ["28|She","指的是",27,"Sister","下一句的 She（她），指的是本句的 Sister（妹妹）。喜欢这些活动的和感到兴奋的，是同一个人。","她","妹妹"] ],
+    ["28|She","指的是",27,"Sister","“全都喜欢”这句里的 She（她），指的是本句的 Sister（妹妹）。喜欢这些活动的和感到兴奋的，是同一个人。","她","妹妹"] ],
   l: "那些活动妹妹全都喜欢，她感到很兴奋，所以选 excited。",
   r: "excited 是形容词，放在 feels（感到）后面，说明妹妹的感受。说人自己感到兴奋，用 excited。说事情让人兴奋，用 exciting。",
   w: {
@@ -203,7 +203,7 @@
   z: "狗",
   m: [
     ["____","就是它",5,"his dog","后半句说，Robert 带着 his dog（他的狗）出去了。可见要和他一起跑步的，就是他的狗。","","他的狗"],
-    ["have a run","跑步要出门",5,"outside","Robert 说要去 have a run（跑步），说完就 outside（到外面）去了。前后说的是同一件事，带出去的就是一起跑步的。","去跑步","出去"] ],
+    ["have a run","跑步要出门",5,"outside","Robert 说要去 have a run（跑步），说完就带着狗 outside（出去）了。跑步要到外面去，所以带出去的狗，就是和他一起跑步的。","去跑步","出去"] ],
   l: "Robert 带出门的是他的狗，所以和他一起跑步的也是狗，选 dog。",
   r: "dog 是可数名词，前面有 my（我的），后半句也说 his dog（他的狗），只有一只，所以用单数。",
   w: {
@@ -262,7 +262,7 @@
   l: "一个在背单词，一个只是唱歌，做法不一样，用“但是”连接，所以选 But。",
   r: "But 是连词，连接前后两句话，说明后面的情况和前面不一样。它在句子开头，所以 B 要大写。",
   w: {
-    A: ["conj.","前后意思相反时用","It is raining, but the boys still walk to school.","下雨了，{但是}男孩们还是步行去上学。","Frank 在背单词，Robert 只是唱歌，两个人的做法不一样。"],
+    A: ["conj.","tired but happy 累但是开心；前后意思相反时用","It is raining, but the boys still walk to school.","下雨了，{但是}男孩们还是步行去上学。","Frank 在背单词，Robert 只是唱歌，两个人的做法不一样。"],
     B: ["conj.","原因 + so + 结果","I get up late, so I have no time for breakfast.","我起晚了，{所以}没有时间吃早饭。","“所以”后面要接结果。Frank 背单词，不是 Robert 唱歌的原因。"],
     C: ["adv.","first… then… 先……然后……","Frank finishes his homework, and then he plays with Robert.","Frank 写完作业，{然后}和 Robert 一起玩。","“然后”说的是一件事接着一件事。这里比的是两个人在路上的做法。"],
     D: ["conj.","because + 原因","I like Frank because he always helps me.","我喜欢 Frank，{因为}他总是帮助我。","“因为”后面要接原因。Robert 唱歌，不是 Frank 背单词的原因。"] },
@@ -315,7 +315,7 @@
   z: "知道",
   m: [
     ["____","后面接的是",15,"all the answers to the English questions","空格后面是所有英语问题的答案。know the answer（知道答案）是常用的说法。","","所有英语问题的答案"],
-    ["____","前面的原因",12,"spends 30 minutes reading English","第 3 段前面说，Frank 花了 30 分钟读英语。他认真学了，所以知道答案。","","花了 30 分钟读英语"],
+    ["____","前面的原因",12,"spends 30 minutes reading English","第 3 段前面说，Frank 花了 30 分钟读英语。他学了英语，所以知道答案。","","花了 30 分钟读英语"],
     ["____","和他正好相反",17,"Robert doesn't","后面说 But Robert doesn't（但是 Robert 不知道）。doesn't 后面省去了 know the answers（知道答案）。Frank 和他相反，是知道的。","","Robert 不知道"] ],
   l: "Frank 学了英语，所以知道所有的答案，选 knows（知道）。",
   r: "knows 是谓语动词，主语是 Frank。这里用一般现在时，主语是单数，know 后面加 s。",
@@ -465,7 +465,7 @@
   ask: "这一空没有给词，要自己想。先看空格前后是不是两句完整的话，再看这两句话是什么关系。",
   z: "因为",
   m: [
-    ["His favourite subject","后面在说原因",3,"interesting","空格前面说，他最喜欢的科目是语文。空格后面说，他觉得语文很有趣（interesting）。因为有趣，所以喜欢，后面是原因。","他最喜欢的科目","有趣"],
+    ["subject","后面在说原因",3,"interesting","空格前面说，他最喜欢的科目是语文。空格后面说，他觉得语文很有趣（interesting）。因为有趣，所以喜欢，后面是原因。","科目","有趣"],
     ["it","指的是",3,"Chinese","后半句的 it（它），指的是前半句的 Chinese（语文）。前后说的是同一个科目。","语文#2","语文"] ],
   l: "前面是结果，后面是原因，要用“因为”连接，所以填 because。填 since 或 as 也可以。",
   r: "because 是连词，连接前后两个完整的句子，后面接原因。注意：because 和 so 不能在一句话里同时用。",
@@ -507,7 +507,7 @@
   m: [
     ["____","写的人不止一个",6,"students","写故事的是老师的 students（学生们）。学生有很多，写出来的故事也不止一个，所以用复数。","","学生们"],
     ["____","前面没有 a",6,"write","空格紧跟在 write（写）后面，中间没有 a（一个）。story 是可数名词，前面没有 a，就要用复数。","","写"],
-    ["it","指的是",5,"a writing competition","it（它）指的是上一句的 a writing competition（一场写作比赛）。老师希望学生们为这场比赛写故事。","这次比赛","一场写作比赛"] ],
+    ["for it","指的是",5,"a writing competition","for it 里的 it（它）指的是上一句的 a writing competition（一场写作比赛）。老师希望学生们为这场比赛写故事。","这次比赛","一场写作比赛"] ],
   l: "很多学生写很多故事，前面又没有 a，要用复数，所以填 stories（故事）。",
   r: "stories 是可数名词 story 的复数，作动词 write（写）的宾语。story 以“辅音字母 + y”结尾，变 y 为 i 再加 es。",
   k: "名词复数：变 y 为 i 再加 es",
