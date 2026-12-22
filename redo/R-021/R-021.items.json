@@ -1,0 +1,152 @@
+{
+ "id": "R-021",
+ "unknown": [
+  "Mendez=mˈɛndɛz"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chew",
+   "pos": "",
+   "key": "chew",
+   "text": "chew.",
+   "ps": "ʧˈu .",
+   "file": "audio/w/chew.opus"
+  },
+  {
+   "kind": "w",
+   "w": "a photo of my family",
+   "pos": "phr.",
+   "key": "a-photo-of-my-family",
+   "text": "a photo of my family.",
+   "ps": "ɐ fˈOTˌO ʌv mI fˈæmᵊli .",
+   "file": "audio/w/a-photo-of-my-family.opus"
+  },
+  {
+   "kind": "w",
+   "w": "made",
+   "pos": "v.",
+   "key": "made",
+   "text": "made.",
+   "ps": "mˈAd .",
+   "file": "audio/w/made.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do better than",
+   "pos": "phr.",
+   "key": "do-better-than",
+   "text": "do better than.",
+   "ps": "dˈu bˈɛTəɹ ðən .",
+   "file": "audio/w/do-better-than.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My new classmate is good at drawing.",
+   "key": "6433d46e",
+   "text": "My new classmate is good at drawing.",
+   "file": "audio/s/R-021/6433d46e.opus",
+   "ps": "mˌI nˈu klˈæsmˌAt ɪz ɡˈʊd æt dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chen Jie: Sure!",
+   "key": "dfc02169",
+   "text": "Chen Jie: Sure!",
+   "file": "audio/s/R-021/dfc02169.opus",
+   "ps": "ʧˈən ʤjˈɛ : ʃˈʊɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Chapter 14, they find the entrance to the Earth's centre.",
+   "key": "6fd6bdd3",
+   "text": "In Chapter 14, they find the entrance to the Earth's centre.",
+   "file": "audio/s/R-021/6fd6bdd3.opus",
+   "ps": "ɪn ʧˈæptəɹ fˌɔɹtˈin , ðA fˈInd ði ˈɛntɹəns tə ði ˈɜɹθs sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Altogether, they finished 12 dives to take plenty of photos and videos.",
+   "key": "d05622eb",
+   "text": "Altogether, they finished 12 dives to take plenty of photos and videos.",
+   "file": "audio/s/R-021/d05622eb.opus",
+   "ps": "ˌɔltəɡˈɛðəɹ , ðA fˈɪnəʃt twˈɛlv dˈIvz tə tˈAk plˈɛnti ʌv fˈOTˌOz ænd vˈɪdiOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Carlos Mendez, 38, grew up in a working-class community in Houston, Texas.",
+   "key": "e17813a6",
+   "text": "Carlos Mendez, 38, grew up in a working-class community in Houston, Texas.",
+   "file": "audio/s/R-021/e17813a6.opus",
+   "ps": "kˈɑɹlOs mˈɛndɛz , θˈɜɹTi ˈAt , ɡɹˈu ˌʌp ɪn ɐ wˈɜɹkɪŋklˌæs kəmjˈunəTi ɪn hjˈustᵊn , tˈɛksəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Things to do:",
+   "key": "5dab0fc0",
+   "text": "Things to do.",
+   "file": "audio/s/R-021/5dab0fc0.opus",
+   "ps": "θˈɪŋz tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just press this red button if you need help.",
+   "key": "2452216a",
+   "text": "Just press this red button if you need help.",
+   "file": "audio/s/R-021/2452216a.opus",
+   "ps": "ʤˈʌst pɹˈɛs ðɪs ɹˈɛd bˈʌtᵊn ɪf ju nˈid hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · Mike's Four Good Friends",
+   "key": "2a3104c9",
+   "text": "A. Mike's Four Good Friends.",
+   "file": "audio/s/R-021/2a3104c9.opus",
+   "ps": "ˈA mˈIks fˈɔɹ ɡˈʊd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some scientists even think that 91 percent of sea animals haven't been discovered yet.",
+   "key": "993f7478",
+   "text": "Some scientists even think that 91 percent of sea animals haven't been discovered yet.",
+   "file": "audio/s/R-021/993f7478.opus",
+   "ps": "sˌʌm sˈIəntɪsts ˈivən θˈɪŋk ðæt nˈInti wˈʌn pəɹsˈɛnt ʌv sˈi ˈænəmᵊlz hˈævᵊnt bɪn dəskˈʌvəɹd jˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "McDonald's",
+   "key": "de3cf8db",
+   "text": "McDonald's.",
+   "file": "audio/s/R-021/de3cf8db.opus",
+   "ps": "məkdˈɑnəldz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This paper comes from a traditional Chinese medicine called tongtuo wood.",
+   "key": "f1ee4e6d",
+   "text": "This paper comes from a traditional Chinese medicine called tongtuo wood.",
+   "file": "audio/s/R-021/f1ee4e6d.opus",
+   "ps": "ðˌɪs pˈApəɹ kˈʌmz fɹʌm ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn kˈɔld tˌʊŋtwˈɔ wˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Walking backward also keeps our spines strong, which can help to ease pain in the lower back.",
+   "key": "ee18f2fa",
+   "text": "Walking backward also keeps our spines strong, which can help to ease pain in the lower back.",
+   "file": "audio/s/R-021/ee18f2fa.opus",
+   "ps": "wˈɔkɪŋ bˈækwəɹd ˈɔlsO kˈips ˌWəɹ spˈInz stɹˈɔŋ , wˌɪʧ kæn hˈɛlp tʊ ˈiz pˈAn ɪn ðə lˈOəɹ bˈæk ."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1443.82it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 51963.09it/s]
+R-021: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-021: clips 16 first 10 other seed 2 left 3
+LEFT w chew | chew. | Next word, choo. / Next word, chew. | tɕh y5 | [('ʧˈu', 1, 'u', 'y5', -6.3)] 0.0 []
+LEFT s dfc02169 | Chen Jie: Sure! | Chenjia, sure. / Chenjia sure | tʃ a n dʒ j a ʃ uː | [('ʤjˈɛ', 2, 'ɛ', 'a', -5.0)] 0.25 []
+LEFT s 6fd6bdd3 | In Chapter 14, they find the entrance to the Earth's centre. | In Chapter 14, they find the entrance to the Earth Center. / In Chapter 14, they find the entrance to the Earth's center. | ɪ n tʃ æ p t ɚ f oːɹ t iː n ð eɪ f aɪ n d ð ɪ ɛ n t ɹ ə n s t ə ð ɪ ɜː θ s ɛ n t ɚ | [('ˈɜɹθs', 2, 's', '-', -5.0)] 0.0 []
