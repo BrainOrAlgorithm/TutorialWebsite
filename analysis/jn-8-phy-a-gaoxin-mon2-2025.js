@@ -54,7 +54,7 @@ const figMirror = `<svg viewBox="0 0 400 325" xmlns="http://www.w3.org/2000/svg"
 <path d="M188 77 V67 H198 M188 271 V261 H198" stroke="${K}" stroke-width="1.4" fill="none"/>
 <path d="M122 71 V83 M274 71 V83 M146 265 V277 M150 265 V277 M246 265 V277 M250 265 V277" stroke="${B}" stroke-width="1.8" fill="none"/>
 ${arrow(98, 271, 46, 77, K, 2.2)}<line x1="298" y1="271" x2="347.4" y2="86.7" stroke="${R}" stroke-width="2.4" stroke-dasharray="8 5"/><polygon points="350,77 351.8,87.9 343,85.5" fill="${R}"/>
-<text x="24" y="76" font-style="italic" font-size="18">A</text><text x="76" y="290" font-style="italic" font-size="18">B</text><text x="358" y="76" font-size="18" fill="${R}"><tspan font-style="italic">A</tspan>′</text><text x="306" y="290" font-size="18" fill="${R}"><tspan font-style="italic">B</tspan>′</text></svg>`;
+<text x="24" y="76" font-style="italic" font-size="18">A</text><text x="76" y="290" font-style="italic" font-size="18">B</text><text x="358" y="76" font-size="18" fill="${R}"><tspan font-style="italic">A</tspan>'</text><text x="306" y="290" font-size="18" fill="${R}"><tspan font-style="italic">B</tspan>′</text></svg>`;
 
 (window.QC_ANA = window.QC_ANA || {})["jn-8-phy-a-gaoxin-mon2-2025"] = { q: {
 "1": { answer: "B", knowledge: [{ name: "参照物", content: "判断一个物体动没动，要先选另一个物体当标准，这个标准叫参照物。物体相对参照物的位置变了，就是运动；位置没变，就是静止。" }],

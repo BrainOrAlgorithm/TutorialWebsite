@@ -71,13 +71,13 @@ for (const f of files) {
         const pick = (v) => x.options.filter((o) => o.correct === v).map((o) => o.key).sort().join("");
         const neg = /假命题|不正确|不恰当|错误的|有误|不符合|不属于|不同的一项|没有语病以外|不相符|不合理|不准确|不能|不可能|不适合|无法|不一定|不成立|不匹配|不构成|(?<!但)不是|无关|不受|不做功|算错/.test(strip(String(q.stem)));
         const no = /(?:假命题|不正确|不恰当|错误|有误|不符合|不属于|不相符|不合理|不准确|不能[^，。；]{0,24}|(?:不可能|不适合|无法|不属于|不符合)[^，。；]{0,30}|(?:不一定|不构成|不受|(?<!但)不是)[^，。；]{0,16}|不成立|不匹配|无关|不做功的过程|不当)(?:的|的一项|的一组)?(?:是|有|为)?[（(\s　)）。.：:]*$/.test(String(q.stem).replace(/<\/?[a-zA-Z][^>]*>/g, "").replace(/[*_“”]/g, "")); // 选“不正确”的题：答案项写 ✗，说得对的几项写 ✓
-        if (no && norm(q.answer) === pick(true)) e.push(`${q.num} ✓✗ 标反了：✓ 表示这一项说得对，本题要选的是说错的那一项`);
+        if (no && !/个数|几个/.test(q.stem) && norm(q.answer) === pick(true)) e.push(`${q.num} ✓✗ 标反了：✓ 表示这一项说得对，本题要选的是说错的那一项`);
         if (x.options.length !== q.options.length) e.push(`${q.num} 选项数不符`);
         if (norm(q.answer) !== pick(true) && !(neg && norm(q.answer) === pick(false))) e.push(`${q.num} 逐项判断与答案不一致`);
       }
     }
     const t = JSON.stringify(x); if ((t.match(/\$/g) || []).length % 2) e.push(`${q.num} 公式 $ 不成对`);
-    for (const m of t.replace(/\\\\/g, "\\").matchAll(/\$([^$]+)\$/g)) { try { katex.renderToString(m[1], { throwOnError: true, strict: false }); } catch (x) { e.push(`${q.num} 公式写错：${m[1].slice(0, 60)}`); } }
+    for (const m of t.replace(/\\\\/g, "\\").matchAll(/\$([^$]+)\$/g)) { if (/[′″]/.test(m[1])) e.push(`${q.num} 公式里的撇号请写成 '：${m[1].slice(0, 40)}`); try { katex.renderToString(m[1], { throwOnError: true, strict: false }); } catch (x) { e.push(`${q.num} 公式写错：${m[1].slice(0, 60)}`); } }
     if (!(q.options || []).length && String(q.answer || "").length <= 40 && !["draw", "self"].includes(q.mode)) { const n = (v) => strip(String(v).replace(/\\(?:text|mathrm)|\\,|[${}_^\\]/g, "").replace(/times/g, "×").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉⁻]/g, (c) => { const i = "⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉".indexOf(c); return i < 0 ? "" : String(i % 10); })).toLowerCase(), a = n(x.answer), b = String(q.answer).split("|").concat(q.accept || []).map(n).filter(Boolean); if (!b.some((y) => a === y || a.includes(y) || y.includes(a))) w.push(`${q.num} 答案“${x.answer}”，官方“${q.answer}”`); }
     if (math) sums(t.replace(/\\\\/g, "\\")).filter((y) => /不相等/.test(y)).forEach((y) => w.push(`${q.num} ${y}`));
     else if (phy) sums(t.replace(/\\\\/g, "\\")).forEach((y) => w.push(`${q.num} ${y}`));

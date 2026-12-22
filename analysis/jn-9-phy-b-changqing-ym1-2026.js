@@ -135,7 +135,7 @@ const figPar = svg(430, 235,
     { goal: true, q: "钢索的拉力 F₁ 将会", m: "先判断拉力 $F_1$ 的力臂 $l_1$ 怎样变，再判断 $F_1$ 怎样变。" }],
   knowledge: [{ name: "杠杆平衡条件", content: "$F_1l_1=F_2l_2$，即动力×动力臂=阻力×阻力臂。这道题里 $F_1$ 是钢索的拉力，$F_2$ 是桥的重力，$l_1$、$l_2$ 分别是 $F_1$、$F_2$ 的力臂。力臂是从**支点**到力所在直线的垂直距离。" }],
   idea: "把桥面看成杠杆，$O$ 是支点。重力这一边不变，只要看拉力 $F_1$ 的力臂怎样变。",
-  figures: [{ svg: figArm, caption: "$A$ 端右移前后，拉力 $F_1$ 的力臂对比", legend: [{ color: BLU, style: "solid", label: "$A$ 端移动前的钢索和拉力 $F_1$" }, { color: BLU, style: "dashed", label: "移动前 $F_1$ 的力臂 $l_1$" }, { color: RED, style: "solid", label: "$A$ 端右移到 $A′$ 后的钢索和拉力 $F_1′$" }, { color: RED, style: "dashed", label: "右移后的力臂 $l_1′$，比 $l_1$ 长" }] }],
+  figures: [{ svg: figArm, caption: "$A$ 端右移前后，拉力 $F_1$ 的力臂对比", legend: [{ color: BLU, style: "solid", label: "$A$ 端移动前的钢索和拉力 $F_1$" }, { color: BLU, style: "dashed", label: "移动前 $F_1$ 的力臂 $l_1$" }, { color: RED, style: "solid", label: "$A$ 端右移到 $A'$ 后的钢索和拉力 $F_1'$" }, { color: RED, style: "dashed", label: "右移后的力臂 $l_1'$，比 $l_1$ 长" }] }],
   steps: [
     { title: "写出杠杆平衡条件", work: ["$F_1l_1=F_2l_2$", "$l_1$ 是 $O$ 点到钢索 $NA$ 的垂直距离，$l_2$ 是 $OB$ 的长。"], why: "拉力 $F_1$ 沿着钢索，所以 $l_1$ 要量到钢索。重力 $F_2$ 竖直向下，$OB$ 是水平的，正好和 $F_2$ 垂直，所以 $l_2$ 就是 $OB$ 的长。" },
     { title: "看哪些量不变", work: ["$F_2$ 和 $l_2$ 都不变，所以乘积 $F_1l_1$ 也不变。"], why: "桥的重力没有变，重力作用在桥上的 $B$ 点也没有变。" },
