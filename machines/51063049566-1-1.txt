@@ -1,0 +1,3 @@
+Intel(R) Xeon(R) 6973P-C
+CHECK same 81/81, different or extra: 0 []
+SELFTEST PASSED — this machine reproduces the original audio bit for bit
