@@ -1,0 +1,60 @@
+{
+ "id": "R4-005",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Here is ...",
+   "pos": "phr.",
+   "key": "here-is~12a75b1f",
+   "text": "Here is.",
+   "ps": "hˈɪɹ ɪz .",
+   "file": "audio/w/here-is~12a75b1f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Everything",
+   "pos": "pron.",
+   "key": "everything~f0408340",
+   "text": "Everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything~f0408340.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Unless",
+   "pos": "conj.",
+   "key": "unless~eea4dfe3",
+   "text": "Unless.",
+   "ps": "ənlˈɛs .",
+   "file": "audio/w/unless~eea4dfe3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Regret",
+   "pos": "n.",
+   "key": "regret~5e240ffc",
+   "text": "Regret.",
+   "ps": "ɹəɡɹˈɛt .",
+   "file": "audio/w/regret~5e240ffc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Pass",
+   "pos": "v.",
+   "key": "pass~e25b9d38",
+   "text": "Pass.",
+   "ps": "pˈæs .",
+   "file": "audio/w/pass~e25b9d38.opus"
+  }
+ ]
+}
