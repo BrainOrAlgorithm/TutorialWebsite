@@ -1,0 +1,2175 @@
+{
+ "id": "W-054",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "rich",
+   "pos": "adj.",
+   "key": "rich",
+   "text": "rich.",
+   "ps": "ɹˈɪʧ .",
+   "file": "audio/w/rich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rich",
+   "pos": "",
+   "key": "rich",
+   "text": "rich.",
+   "ps": "ɹˈɪʧ .",
+   "file": "audio/w/rich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "richness",
+   "pos": "n.",
+   "key": "richness",
+   "text": "richness.",
+   "ps": "ɹˈɪʧnəs .",
+   "file": "audio/w/richness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riddle",
+   "pos": "n.",
+   "key": "riddle",
+   "text": "riddle.",
+   "ps": "ɹˈɪdᵊl .",
+   "file": "audio/w/riddle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riddle",
+   "pos": "",
+   "key": "riddle",
+   "text": "riddle.",
+   "ps": "ɹˈɪdᵊl .",
+   "file": "audio/w/riddle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride",
+   "pos": "v.",
+   "key": "ride",
+   "text": "ride.",
+   "ps": "ɹˈId .",
+   "file": "audio/w/ride.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride",
+   "pos": "",
+   "key": "ride",
+   "text": "ride.",
+   "ps": "ɹˈId .",
+   "file": "audio/w/ride.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride",
+   "pos": "n.",
+   "key": "ride",
+   "text": "ride.",
+   "ps": "ɹˈId .",
+   "file": "audio/w/ride.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride a bike",
+   "pos": "",
+   "key": "ride-a-bike",
+   "text": "ride a bike.",
+   "ps": "ɹˈId ɐ bˈIk .",
+   "file": "audio/w/ride-a-bike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride a bike",
+   "pos": "phr.",
+   "key": "ride-a-bike",
+   "text": "ride a bike.",
+   "ps": "ɹˈId ɐ bˈIk .",
+   "file": "audio/w/ride-a-bike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride a horse",
+   "pos": "",
+   "key": "ride-a-horse",
+   "text": "ride a horse.",
+   "ps": "ɹˈId ɐ hˈɔɹs .",
+   "file": "audio/w/ride-a-horse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride a horse",
+   "pos": "phr.",
+   "key": "ride-a-horse",
+   "text": "ride a horse.",
+   "ps": "ɹˈId ɐ hˈɔɹs .",
+   "file": "audio/w/ride-a-horse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rider",
+   "pos": "n.",
+   "key": "rider",
+   "text": "rider.",
+   "ps": "ɹˈIdəɹ .",
+   "file": "audio/w/rider.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rides",
+   "pos": "v.",
+   "key": "rides",
+   "text": "rides.",
+   "ps": "ɹˈIdz .",
+   "file": "audio/w/rides.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riding",
+   "pos": "v.",
+   "key": "riding",
+   "text": "riding.",
+   "ps": "ɹˈIdɪŋ .",
+   "file": "audio/w/riding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right",
+   "pos": "adj.",
+   "key": "right",
+   "text": "right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right",
+   "pos": "",
+   "key": "right",
+   "text": "right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right",
+   "pos": "adv.",
+   "key": "right",
+   "text": "right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right after",
+   "pos": "phr.",
+   "key": "right-after",
+   "text": "right after.",
+   "ps": "ɹˈIt ˈæftəɹ .",
+   "file": "audio/w/right-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right away",
+   "pos": "phr.",
+   "key": "right-away",
+   "text": "right away.",
+   "ps": "ɹˈIt əwˈA .",
+   "file": "audio/w/right-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right away",
+   "pos": "",
+   "key": "right-away",
+   "text": "right away.",
+   "ps": "ɹˈIt əwˈA .",
+   "file": "audio/w/right-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right before",
+   "pos": "phr.",
+   "key": "right-before",
+   "text": "right before.",
+   "ps": "ɹˈIt bəfˈɔɹ .",
+   "file": "audio/w/right-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right here",
+   "pos": "phr.",
+   "key": "right-here",
+   "text": "right here.",
+   "ps": "ɹˈIt hˈɪɹ .",
+   "file": "audio/w/right-here.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right now",
+   "pos": "phr.",
+   "key": "right-now",
+   "text": "right now.",
+   "ps": "ɹˈIt nˈW .",
+   "file": "audio/w/right-now.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right now",
+   "pos": "",
+   "key": "right-now",
+   "text": "right now.",
+   "ps": "ɹˈIt nˈW .",
+   "file": "audio/w/right-now.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rim",
+   "pos": "n.",
+   "key": "rim",
+   "text": "rim.",
+   "ps": "ɹˈɪm .",
+   "file": "audio/w/rim.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ring",
+   "pos": "v.",
+   "key": "ring",
+   "text": "ring.",
+   "ps": "ɹˈɪŋ .",
+   "file": "audio/w/ring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ring",
+   "pos": "n.",
+   "key": "ring",
+   "text": "ring.",
+   "ps": "ɹˈɪŋ .",
+   "file": "audio/w/ring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ring",
+   "pos": "",
+   "key": "ring",
+   "text": "ring.",
+   "ps": "ɹˈɪŋ .",
+   "file": "audio/w/ring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ripe",
+   "pos": "adj.",
+   "key": "ripe",
+   "text": "ripe.",
+   "ps": "ɹˈIp .",
+   "file": "audio/w/ripe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ripe",
+   "pos": "",
+   "key": "ripe",
+   "text": "ripe.",
+   "ps": "ɹˈIp .",
+   "file": "audio/w/ripe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise",
+   "pos": "v.",
+   "key": "rise",
+   "text": "rise.",
+   "ps": "ɹˈIz .",
+   "file": "audio/w/rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise",
+   "pos": "",
+   "key": "rise",
+   "text": "rise.",
+   "ps": "ɹˈIz .",
+   "file": "audio/w/rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise",
+   "pos": "n.",
+   "key": "rise",
+   "text": "rise.",
+   "ps": "ɹˈIz .",
+   "file": "audio/w/rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise to the surface",
+   "pos": "",
+   "key": "rise-to-the-surface",
+   "text": "rise to the surface.",
+   "ps": "ɹˈIz tə ðə sˈɜɹfəs .",
+   "file": "audio/w/rise-to-the-surface.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise up",
+   "pos": "phr.",
+   "key": "rise-up",
+   "text": "rise up.",
+   "ps": "ɹˈIz ˌʌp .",
+   "file": "audio/w/rise-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise up",
+   "pos": "",
+   "key": "rise-up",
+   "text": "rise up.",
+   "ps": "ɹˈIz ˌʌp .",
+   "file": "audio/w/rise-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risen",
+   "pos": "v.",
+   "key": "risen",
+   "text": "risen.",
+   "ps": "ɹˈɪzən .",
+   "file": "audio/w/risen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rises",
+   "pos": "v.",
+   "key": "rises",
+   "text": "rises.",
+   "ps": "ɹˈIzᵻz .",
+   "file": "audio/w/rises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rising",
+   "pos": "adj.",
+   "key": "rising",
+   "text": "rising.",
+   "ps": "ɹˈIzɪŋ .",
+   "file": "audio/w/rising.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risk",
+   "pos": "n.",
+   "key": "risk",
+   "text": "risk.",
+   "ps": "ɹˈɪsk .",
+   "file": "audio/w/risk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risks",
+   "pos": "n.",
+   "key": "risks",
+   "text": "risks.",
+   "ps": "ɹˈɪsks .",
+   "file": "audio/w/risks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risky",
+   "pos": "adj.",
+   "key": "risky",
+   "text": "risky.",
+   "ps": "ɹˈɪski .",
+   "file": "audio/w/risky.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risky",
+   "pos": "",
+   "key": "risky",
+   "text": "risky.",
+   "ps": "ɹˈɪski .",
+   "file": "audio/w/risky.opus"
+  },
+  {
+   "kind": "w",
+   "w": "river",
+   "pos": "n.",
+   "key": "river",
+   "text": "river.",
+   "ps": "ɹˈɪvəɹ .",
+   "file": "audio/w/river.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riverside",
+   "pos": "adj.",
+   "key": "riverside",
+   "text": "riverside.",
+   "ps": "ɹˈɪvəɹsˌId .",
+   "file": "audio/w/riverside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "road",
+   "pos": "n.",
+   "key": "road",
+   "text": "road.",
+   "ps": "ɹˈOd .",
+   "file": "audio/w/road.opus"
+  },
+  {
+   "kind": "w",
+   "w": "road condition",
+   "pos": "n.",
+   "key": "road-condition",
+   "text": "road condition.",
+   "ps": "ɹˈOd kəndˈɪʃən .",
+   "file": "audio/w/road-condition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "road trip",
+   "pos": "phr.",
+   "key": "road-trip",
+   "text": "road trip.",
+   "ps": "ɹˈOd tɹˈɪp .",
+   "file": "audio/w/road-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "road trip",
+   "pos": "",
+   "key": "road-trip",
+   "text": "road trip.",
+   "ps": "ɹˈOd tɹˈɪp .",
+   "file": "audio/w/road-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "road work",
+   "pos": "phr.",
+   "key": "road-work",
+   "text": "road work.",
+   "ps": "ɹˈOd wˈɜɹk .",
+   "file": "audio/w/road-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roadside",
+   "pos": "n.",
+   "key": "roadside",
+   "text": "roadside.",
+   "ps": "ɹˈOdsˌId .",
+   "file": "audio/w/roadside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roar",
+   "pos": "v.",
+   "key": "roar",
+   "text": "roar.",
+   "ps": "ɹˈɔɹ .",
+   "file": "audio/w/roar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roar",
+   "pos": "",
+   "key": "roar",
+   "text": "roar.",
+   "ps": "ɹˈɔɹ .",
+   "file": "audio/w/roar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roaring",
+   "pos": "adj.",
+   "key": "roaring",
+   "text": "roaring.",
+   "ps": "ɹˈɔɹɪŋ .",
+   "file": "audio/w/roaring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roaring",
+   "pos": "",
+   "key": "roaring",
+   "text": "roaring.",
+   "ps": "ɹˈɔɹɪŋ .",
+   "file": "audio/w/roaring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roast",
+   "pos": "v.",
+   "key": "roast",
+   "text": "roast.",
+   "ps": "ɹˈOst .",
+   "file": "audio/w/roast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roast",
+   "pos": "",
+   "key": "roast",
+   "text": "roast.",
+   "ps": "ɹˈOst .",
+   "file": "audio/w/roast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roast duck",
+   "pos": "",
+   "key": "roast-duck",
+   "text": "roast duck.",
+   "ps": "ɹˈOst dˈʌk .",
+   "file": "audio/w/roast-duck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "robot",
+   "pos": "n.",
+   "key": "robot",
+   "text": "robot.",
+   "ps": "ɹˈObˌɑt .",
+   "file": "audio/w/robot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "robot",
+   "pos": "",
+   "key": "robot",
+   "text": "robot.",
+   "ps": "ɹˈObˌɑt .",
+   "file": "audio/w/robot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "robotic arm",
+   "pos": "phr.",
+   "key": "robotic-arm",
+   "text": "robotic arm.",
+   "ps": "ɹObˈɑTɪk ˈɑɹm .",
+   "file": "audio/w/robotic-arm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "robotics",
+   "pos": "n.",
+   "key": "robotics",
+   "text": "robotics.",
+   "ps": "ɹObˈɑTɪks .",
+   "file": "audio/w/robotics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "robotics",
+   "pos": "",
+   "key": "robotics",
+   "text": "robotics.",
+   "ps": "ɹObˈɑTɪks .",
+   "file": "audio/w/robotics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rock",
+   "pos": "n.",
+   "key": "rock",
+   "text": "rock.",
+   "ps": "ɹˈɑk .",
+   "file": "audio/w/rock.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rock band",
+   "pos": "phr.",
+   "key": "rock-band",
+   "text": "rock band.",
+   "ps": "ɹˈɑk bˈænd .",
+   "file": "audio/w/rock-band.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rock band",
+   "pos": "",
+   "key": "rock-band",
+   "text": "rock band.",
+   "ps": "ɹˈɑk bˈænd .",
+   "file": "audio/w/rock-band.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rock climbing",
+   "pos": "",
+   "key": "rock-climbing",
+   "text": "rock climbing.",
+   "ps": "ɹˈɑk klˈImɪŋ .",
+   "file": "audio/w/rock-climbing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rock music",
+   "pos": "",
+   "key": "rock-music",
+   "text": "rock music.",
+   "ps": "ɹˈɑk mjˈuzɪk .",
+   "file": "audio/w/rock-music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rocket",
+   "pos": "n.",
+   "key": "rocket",
+   "text": "rocket.",
+   "ps": "ɹˈɑkət .",
+   "file": "audio/w/rocket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rocket",
+   "pos": "",
+   "key": "rocket",
+   "text": "rocket.",
+   "ps": "ɹˈɑkət .",
+   "file": "audio/w/rocket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rode",
+   "pos": "v.",
+   "key": "rode",
+   "text": "rode.",
+   "ps": "ɹˈOd .",
+   "file": "audio/w/rode.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role",
+   "pos": "n.",
+   "key": "role",
+   "text": "role.",
+   "ps": "ɹˈOl .",
+   "file": "audio/w/role.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role",
+   "pos": "",
+   "key": "role",
+   "text": "role.",
+   "ps": "ɹˈOl .",
+   "file": "audio/w/role.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role model",
+   "pos": "phr.",
+   "key": "role-model",
+   "text": "role model.",
+   "ps": "ɹˈOl mˈɑdᵊl .",
+   "file": "audio/w/role-model.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role model",
+   "pos": "",
+   "key": "role-model",
+   "text": "role model.",
+   "ps": "ɹˈOl mˈɑdᵊl .",
+   "file": "audio/w/role-model.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role-playing",
+   "pos": "n.",
+   "key": "role-playing~67bad34a",
+   "text": "role-playing.",
+   "ps": "ɹˌOlplˈAɪŋ .",
+   "file": "audio/w/role-playing~67bad34a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "role-playing",
+   "pos": "",
+   "key": "role-playing~67bad34a",
+   "text": "role-playing.",
+   "ps": "ɹˌOlplˈAɪŋ .",
+   "file": "audio/w/role-playing~67bad34a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll",
+   "pos": "v.",
+   "key": "roll",
+   "text": "roll.",
+   "ps": "ɹˈOl .",
+   "file": "audio/w/roll.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll down",
+   "pos": "phr.",
+   "key": "roll-down",
+   "text": "roll down.",
+   "ps": "ɹˈOl dˌWn .",
+   "file": "audio/w/roll-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll one’s eyes",
+   "pos": "phr.",
+   "key": "roll-one-s-eyes~290bd1ee",
+   "text": "roll one’s eyes.",
+   "ps": "ɹˈOl wˈʌnz ˈIz .",
+   "file": "audio/w/roll-one-s-eyes~290bd1ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll one’s eyes",
+   "pos": "",
+   "key": "roll-one-s-eyes~290bd1ee",
+   "text": "roll one’s eyes.",
+   "ps": "ɹˈOl wˈʌnz ˈIz .",
+   "file": "audio/w/roll-one-s-eyes~290bd1ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll out",
+   "pos": "phr.",
+   "key": "roll-out",
+   "text": "roll out.",
+   "ps": "ɹˈOl ˈWt .",
+   "file": "audio/w/roll-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roll out",
+   "pos": "",
+   "key": "roll-out",
+   "text": "roll out.",
+   "ps": "ɹˈOl ˈWt .",
+   "file": "audio/w/roll-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rolling",
+   "pos": "adj.",
+   "key": "rolling",
+   "text": "rolling.",
+   "ps": "ɹˈOlɪŋ .",
+   "file": "audio/w/rolling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Romance of the Three Kingdoms",
+   "pos": "",
+   "key": "romance-of-the-three-kingdoms~7413f2ee",
+   "text": "Romance of the Three Kingdoms.",
+   "ps": "ɹOmˈæns ʌv ðə θɹˈi kˈɪŋdəmz .",
+   "file": "audio/w/romance-of-the-three-kingdoms~7413f2ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Romance of the Three Kingdoms",
+   "pos": "phr.",
+   "key": "romance-of-the-three-kingdoms~7413f2ee",
+   "text": "Romance of the Three Kingdoms.",
+   "ps": "ɹOmˈæns ʌv ðə θɹˈi kˈɪŋdəmz .",
+   "file": "audio/w/romance-of-the-three-kingdoms~7413f2ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Romance of the Three Kingdoms",
+   "pos": "n.",
+   "key": "romance-of-the-three-kingdoms~7413f2ee",
+   "text": "Romance of the Three Kingdoms.",
+   "ps": "ɹOmˈæns ʌv ðə θɹˈi kˈɪŋdəmz .",
+   "file": "audio/w/romance-of-the-three-kingdoms~7413f2ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "romantic",
+   "pos": "adj.",
+   "key": "romantic",
+   "text": "romantic.",
+   "ps": "ɹOmˈæntɪk .",
+   "file": "audio/w/romantic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roof",
+   "pos": "n.",
+   "key": "roof",
+   "text": "roof.",
+   "ps": "ɹˈuf .",
+   "file": "audio/w/roof.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooftop",
+   "pos": "n.",
+   "key": "rooftop",
+   "text": "rooftop.",
+   "ps": "ɹˈuftˌɑp .",
+   "file": "audio/w/rooftop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooftop",
+   "pos": "",
+   "key": "rooftop",
+   "text": "rooftop.",
+   "ps": "ɹˈuftˌɑp .",
+   "file": "audio/w/rooftop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "room",
+   "pos": "n.",
+   "key": "room",
+   "text": "room.",
+   "ps": "ɹˈum .",
+   "file": "audio/w/room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "room",
+   "pos": "",
+   "key": "room",
+   "text": "room.",
+   "ps": "ɹˈum .",
+   "file": "audio/w/room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "room number",
+   "pos": "n.",
+   "key": "room-number",
+   "text": "room number.",
+   "ps": "ɹˈum nˈʌmbəɹ .",
+   "file": "audio/w/room-number.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooms",
+   "pos": "n.",
+   "key": "rooms",
+   "text": "rooms.",
+   "ps": "ɹˈumz .",
+   "file": "audio/w/rooms.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooster",
+   "pos": "n.",
+   "key": "rooster",
+   "text": "rooster.",
+   "ps": "ɹˈustəɹ .",
+   "file": "audio/w/rooster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooster",
+   "pos": "",
+   "key": "rooster",
+   "text": "rooster.",
+   "ps": "ɹˈustəɹ .",
+   "file": "audio/w/rooster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "root",
+   "pos": "n.",
+   "key": "root",
+   "text": "root.",
+   "ps": "ɹˈut .",
+   "file": "audio/w/root.opus"
+  },
+  {
+   "kind": "w",
+   "w": "root",
+   "pos": "",
+   "key": "root",
+   "text": "root.",
+   "ps": "ɹˈut .",
+   "file": "audio/w/root.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rooted",
+   "pos": "adj.",
+   "key": "rooted",
+   "text": "rooted.",
+   "ps": "ɹˈuTᵻd .",
+   "file": "audio/w/rooted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "roots",
+   "pos": "n.",
+   "key": "roots",
+   "text": "roots.",
+   "ps": "ɹˈuts .",
+   "file": "audio/w/roots.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rope",
+   "pos": "n.",
+   "key": "rope",
+   "text": "rope.",
+   "ps": "ɹˈOp .",
+   "file": "audio/w/rope.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rope skipping",
+   "pos": "phr.",
+   "key": "rope-skipping",
+   "text": "rope skipping.",
+   "ps": "ɹˈOp skˈɪpɪŋ .",
+   "file": "audio/w/rope-skipping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rope skipping",
+   "pos": "",
+   "key": "rope-skipping",
+   "text": "rope skipping.",
+   "ps": "ɹˈOp skˈɪpɪŋ .",
+   "file": "audio/w/rope-skipping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rope skipping",
+   "pos": "n.",
+   "key": "rope-skipping",
+   "text": "rope skipping.",
+   "ps": "ɹˈOp skˈɪpɪŋ .",
+   "file": "audio/w/rope-skipping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rose",
+   "pos": "v.",
+   "key": "rose",
+   "text": "rose.",
+   "ps": "ɹˈOz .",
+   "file": "audio/w/rose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rose",
+   "pos": "n.",
+   "key": "rose",
+   "text": "rose.",
+   "ps": "ɹˈOz .",
+   "file": "audio/w/rose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rough",
+   "pos": "adj.",
+   "key": "rough",
+   "text": "rough.",
+   "ps": "ɹˈʌf .",
+   "file": "audio/w/rough.opus"
+  },
+  {
+   "kind": "w",
+   "w": "round",
+   "pos": "n.",
+   "key": "round",
+   "text": "round.",
+   "ps": "ɹˈWnd .",
+   "file": "audio/w/round.opus"
+  },
+  {
+   "kind": "w",
+   "w": "round",
+   "pos": "adj.",
+   "key": "round",
+   "text": "round.",
+   "ps": "ɹˈWnd .",
+   "file": "audio/w/round.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rounded",
+   "pos": "adj.",
+   "key": "rounded",
+   "text": "rounded.",
+   "ps": "ɹˈWndᵻd .",
+   "file": "audio/w/rounded.opus"
+  },
+  {
+   "kind": "w",
+   "w": "route",
+   "pos": "n.",
+   "key": "route",
+   "text": "route.",
+   "ps": "ɹˈut .",
+   "file": "audio/w/route.opus"
+  },
+  {
+   "kind": "w",
+   "w": "route",
+   "pos": "",
+   "key": "route",
+   "text": "route.",
+   "ps": "ɹˈut .",
+   "file": "audio/w/route.opus"
+  },
+  {
+   "kind": "w",
+   "w": "routine",
+   "pos": "n.",
+   "key": "routine",
+   "text": "routine.",
+   "ps": "ɹutˈin .",
+   "file": "audio/w/routine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "routine",
+   "pos": "adj.",
+   "key": "routine",
+   "text": "routine.",
+   "ps": "ɹutˈin .",
+   "file": "audio/w/routine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "row",
+   "pos": "n.",
+   "key": "row",
+   "text": "row.",
+   "ps": "ɹˈO .",
+   "file": "audio/w/row.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rub",
+   "pos": "v.",
+   "key": "rub",
+   "text": "rub.",
+   "ps": "ɹˈʌb .",
+   "file": "audio/w/rub.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rub",
+   "pos": "",
+   "key": "rub",
+   "text": "rub.",
+   "ps": "ɹˈʌb .",
+   "file": "audio/w/rub.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubber",
+   "pos": "n.",
+   "key": "rubber",
+   "text": "rubber.",
+   "ps": "ɹˈʌbəɹ .",
+   "file": "audio/w/rubber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubber",
+   "pos": "",
+   "key": "rubber",
+   "text": "rubber.",
+   "ps": "ɹˈʌbəɹ .",
+   "file": "audio/w/rubber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "n.",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish bag",
+   "pos": "",
+   "key": "rubbish-bag",
+   "text": "rubbish bag.",
+   "ps": "ɹˈʌbɪʃ bˈæɡ .",
+   "file": "audio/w/rubbish-bag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish bin",
+   "pos": "phr.",
+   "key": "rubbish-bin",
+   "text": "rubbish bin.",
+   "ps": "ɹˈʌbɪʃ bˈɪn .",
+   "file": "audio/w/rubbish-bin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rude",
+   "pos": "adj.",
+   "key": "rude",
+   "text": "rude.",
+   "ps": "ɹˈud .",
+   "file": "audio/w/rude.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rugby",
+   "pos": "n.",
+   "key": "rugby",
+   "text": "rugby.",
+   "ps": "ɹˈʌɡbi .",
+   "file": "audio/w/rugby.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ruin",
+   "pos": "v.",
+   "key": "ruin",
+   "text": "ruin.",
+   "ps": "ɹˈuˌɪn .",
+   "file": "audio/w/ruin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rule",
+   "pos": "n.",
+   "key": "rule",
+   "text": "rule.",
+   "ps": "ɹˈul .",
+   "file": "audio/w/rule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rule",
+   "pos": "",
+   "key": "rule",
+   "text": "rule.",
+   "ps": "ɹˈul .",
+   "file": "audio/w/rule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ruled",
+   "pos": "v.",
+   "key": "ruled",
+   "text": "ruled.",
+   "ps": "ɹˈuld .",
+   "file": "audio/w/ruled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ruler",
+   "pos": "n.",
+   "key": "ruler",
+   "text": "ruler.",
+   "ps": "ɹˈuləɹ .",
+   "file": "audio/w/ruler.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ruler",
+   "pos": "",
+   "key": "ruler",
+   "text": "ruler.",
+   "ps": "ɹˈuləɹ .",
+   "file": "audio/w/ruler.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rules",
+   "pos": "n.",
+   "key": "rules",
+   "text": "rules.",
+   "ps": "ɹˈulz .",
+   "file": "audio/w/rules.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run",
+   "pos": "v.",
+   "key": "run",
+   "text": "run.",
+   "ps": "ɹˈʌn .",
+   "file": "audio/w/run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run",
+   "pos": "",
+   "key": "run",
+   "text": "run.",
+   "ps": "ɹˈʌn .",
+   "file": "audio/w/run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run a business",
+   "pos": "phr.",
+   "key": "run-a-business",
+   "text": "run a business.",
+   "ps": "ɹˈʌn ɐ bˈɪznəs .",
+   "file": "audio/w/run-a-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run a business",
+   "pos": "",
+   "key": "run-a-business",
+   "text": "run a business.",
+   "ps": "ɹˈʌn ɐ bˈɪznəs .",
+   "file": "audio/w/run-a-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run a farm",
+   "pos": "",
+   "key": "run-a-farm",
+   "text": "run a farm.",
+   "ps": "ɹˈʌn ɐ fˈɑɹm .",
+   "file": "audio/w/run-a-farm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run across",
+   "pos": "phr.",
+   "key": "run-across",
+   "text": "run across.",
+   "ps": "ɹˈʌn əkɹˈɔs .",
+   "file": "audio/w/run-across.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run after",
+   "pos": "v. phr.",
+   "key": "run-after",
+   "text": "run after.",
+   "ps": "ɹˈʌn ˈæftəɹ .",
+   "file": "audio/w/run-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run after",
+   "pos": "phr.",
+   "key": "run-after",
+   "text": "run after.",
+   "ps": "ɹˈʌn ˈæftəɹ .",
+   "file": "audio/w/run-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run after",
+   "pos": "",
+   "key": "run-after",
+   "text": "run after.",
+   "ps": "ɹˈʌn ˈæftəɹ .",
+   "file": "audio/w/run-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run around",
+   "pos": "phr.",
+   "key": "run-around",
+   "text": "run around.",
+   "ps": "ɹˈʌn əɹˈWnd .",
+   "file": "audio/w/run-around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run away",
+   "pos": "phr.",
+   "key": "run-away",
+   "text": "run away.",
+   "ps": "ɹˈʌn əwˈA .",
+   "file": "audio/w/run-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run away",
+   "pos": "",
+   "key": "run-away",
+   "text": "run away.",
+   "ps": "ɹˈʌn əwˈA .",
+   "file": "audio/w/run-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run away",
+   "pos": "v. phr.",
+   "key": "run-away",
+   "text": "run away.",
+   "ps": "ɹˈʌn əwˈA .",
+   "file": "audio/w/run-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run away from",
+   "pos": "phr.",
+   "key": "run-away-from",
+   "text": "run away from.",
+   "ps": "ɹˈʌn əwˈA fɹʌm .",
+   "file": "audio/w/run-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run down",
+   "pos": "phr.",
+   "key": "run-down",
+   "text": "run down.",
+   "ps": "ɹˈʌn dˌWn .",
+   "file": "audio/w/run-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run faster than",
+   "pos": "",
+   "key": "run-faster-than",
+   "text": "run faster than.",
+   "ps": "ɹˈʌn fˈæstəɹ ðən .",
+   "file": "audio/w/run-faster-than.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run fastest",
+   "pos": "",
+   "key": "run-fastest",
+   "text": "run fastest.",
+   "ps": "ɹˈʌn fˈæstᵻst .",
+   "file": "audio/w/run-fastest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run into",
+   "pos": "phr.",
+   "key": "run-into",
+   "text": "run into.",
+   "ps": "ɹˈʌn ˈɪntu .",
+   "file": "audio/w/run-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run on",
+   "pos": "phr.",
+   "key": "run-on",
+   "text": "run on.",
+   "ps": "ɹˈʌn ˌɔn .",
+   "file": "audio/w/run-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run out",
+   "pos": "phr.",
+   "key": "run-out",
+   "text": "run out.",
+   "ps": "ɹˈʌn ˈWt .",
+   "file": "audio/w/run-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run out of",
+   "pos": "phr.",
+   "key": "run-out-of",
+   "text": "run out of.",
+   "ps": "ɹˈʌn ˈWt ʌv .",
+   "file": "audio/w/run-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run out of",
+   "pos": "",
+   "key": "run-out-of",
+   "text": "run out of.",
+   "ps": "ɹˈʌn ˈWt ʌv .",
+   "file": "audio/w/run-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run through",
+   "pos": "phr.",
+   "key": "run-through",
+   "text": "run through.",
+   "ps": "ɹˈʌn θɹˈu .",
+   "file": "audio/w/run-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run to",
+   "pos": "phr.",
+   "key": "run-to",
+   "text": "run to.",
+   "ps": "ɹˈʌn tu .",
+   "file": "audio/w/run-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run wild",
+   "pos": "phr.",
+   "key": "run-wild",
+   "text": "run wild.",
+   "ps": "ɹˈʌn wˈIld .",
+   "file": "audio/w/run-wild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "runner",
+   "pos": "n.",
+   "key": "runner",
+   "text": "runner.",
+   "ps": "ɹˈʌnəɹ .",
+   "file": "audio/w/runner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running",
+   "pos": "v.",
+   "key": "running",
+   "text": "running.",
+   "ps": "ɹˈʌnɪŋ .",
+   "file": "audio/w/running.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running race",
+   "pos": "phr.",
+   "key": "running-race",
+   "text": "running race.",
+   "ps": "ɹˈʌnɪŋ ɹˈAs .",
+   "file": "audio/w/running-race.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running race",
+   "pos": "",
+   "key": "running-race",
+   "text": "running race.",
+   "ps": "ɹˈʌnɪŋ ɹˈAs .",
+   "file": "audio/w/running-race.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running shoes",
+   "pos": "n.",
+   "key": "running-shoes",
+   "text": "running shoes.",
+   "ps": "ɹˈʌnɪŋ ʃˈuz .",
+   "file": "audio/w/running-shoes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running track",
+   "pos": "phr.",
+   "key": "running-track",
+   "text": "running track.",
+   "ps": "ɹˈʌnɪŋ tɹˈæk .",
+   "file": "audio/w/running-track.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running track",
+   "pos": "",
+   "key": "running-track",
+   "text": "running track.",
+   "ps": "ɹˈʌnɪŋ tɹˈæk .",
+   "file": "audio/w/running-track.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running water",
+   "pos": "phr.",
+   "key": "running-water",
+   "text": "running water.",
+   "ps": "ɹˈʌnɪŋ wˈɔTəɹ .",
+   "file": "audio/w/running-water.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running water",
+   "pos": "",
+   "key": "running-water",
+   "text": "running water.",
+   "ps": "ɹˈʌnɪŋ wˈɔTəɹ .",
+   "file": "audio/w/running-water.opus"
+  },
+  {
+   "kind": "w",
+   "w": "runs",
+   "pos": "v.",
+   "key": "runs",
+   "text": "runs.",
+   "ps": "ɹˈʌnz .",
+   "file": "audio/w/runs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "runs after",
+   "pos": "v. phr.",
+   "key": "runs-after",
+   "text": "runs after.",
+   "ps": "ɹˈʌnz ˈæftəɹ .",
+   "file": "audio/w/runs-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush",
+   "pos": "v.",
+   "key": "rush",
+   "text": "rush.",
+   "ps": "ɹˈʌʃ .",
+   "file": "audio/w/rush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush",
+   "pos": "",
+   "key": "rush",
+   "text": "rush.",
+   "ps": "ɹˈʌʃ .",
+   "file": "audio/w/rush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush away",
+   "pos": "phr.",
+   "key": "rush-away",
+   "text": "rush away.",
+   "ps": "ɹˈʌʃ əwˈA .",
+   "file": "audio/w/rush-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush hour",
+   "pos": "n.",
+   "key": "rush-hour",
+   "text": "rush hour.",
+   "ps": "ɹˈʌʃ ˈWəɹ .",
+   "file": "audio/w/rush-hour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush hour",
+   "pos": "",
+   "key": "rush-hour",
+   "text": "rush hour.",
+   "ps": "ɹˈʌʃ ˈWəɹ .",
+   "file": "audio/w/rush-hour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush onto",
+   "pos": "",
+   "key": "rush-onto",
+   "text": "rush onto.",
+   "ps": "ɹˈʌʃ ˈɑntˌu .",
+   "file": "audio/w/rush-onto.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush onto",
+   "pos": "phr.",
+   "key": "rush-onto",
+   "text": "rush onto.",
+   "ps": "ɹˈʌʃ ˈɑntˌu .",
+   "file": "audio/w/rush-onto.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush out of",
+   "pos": "phr.",
+   "key": "rush-out-of",
+   "text": "rush out of.",
+   "ps": "ɹˈʌʃ ˈWt ʌv .",
+   "file": "audio/w/rush-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush over",
+   "pos": "phr.",
+   "key": "rush-over",
+   "text": "rush over.",
+   "ps": "ɹˈʌʃ ˈOvəɹ .",
+   "file": "audio/w/rush-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush over",
+   "pos": "",
+   "key": "rush-over",
+   "text": "rush over.",
+   "ps": "ɹˈʌʃ ˈOvəɹ .",
+   "file": "audio/w/rush-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush through",
+   "pos": "phr.",
+   "key": "rush-through",
+   "text": "rush through.",
+   "ps": "ɹˈʌʃ θɹˈu .",
+   "file": "audio/w/rush-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush to",
+   "pos": "",
+   "key": "rush-to",
+   "text": "rush to.",
+   "ps": "ɹˈʌʃ tu .",
+   "file": "audio/w/rush-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush to",
+   "pos": "phr.",
+   "key": "rush-to",
+   "text": "rush to.",
+   "ps": "ɹˈʌʃ tu .",
+   "file": "audio/w/rush-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rushed",
+   "pos": "v.",
+   "key": "rushed",
+   "text": "rushed.",
+   "ps": "ɹˈʌʃt .",
+   "file": "audio/w/rushed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Russia",
+   "pos": "n.",
+   "key": "russia~44101a4c",
+   "text": "Russia.",
+   "ps": "ɹˈʌʃə .",
+   "file": "audio/w/russia~44101a4c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Russian",
+   "pos": "n.",
+   "key": "russian~47592386",
+   "text": "Russian.",
+   "ps": "ɹˈʌʃən .",
+   "file": "audio/w/russian~47592386.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sacrifice",
+   "pos": "v.",
+   "key": "sacrifice",
+   "text": "sacrifice.",
+   "ps": "sˈækɹəfˌIs .",
+   "file": "audio/w/sacrifice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sacrifice",
+   "pos": "",
+   "key": "sacrifice",
+   "text": "sacrifice.",
+   "ps": "sˈækɹəfˌIs .",
+   "file": "audio/w/sacrifice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sad",
+   "pos": "adj.",
+   "key": "sad",
+   "text": "sad.",
+   "ps": "sˈæd .",
+   "file": "audio/w/sad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadder",
+   "pos": "adj.",
+   "key": "sadder",
+   "text": "sadder.",
+   "ps": "sˈædəɹ .",
+   "file": "audio/w/sadder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadly",
+   "pos": "adv.",
+   "key": "sadly",
+   "text": "sadly.",
+   "ps": "sˈædli .",
+   "file": "audio/w/sadly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadness",
+   "pos": "n.",
+   "key": "sadness",
+   "text": "sadness.",
+   "ps": "sˈædnəs .",
+   "file": "audio/w/sadness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadness",
+   "pos": "",
+   "key": "sadness",
+   "text": "sadness.",
+   "ps": "sˈædnəs .",
+   "file": "audio/w/sadness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safari park",
+   "pos": "phr.",
+   "key": "safari-park",
+   "text": "safari park.",
+   "ps": "səfˈɑɹi pˈɑɹk .",
+   "file": "audio/w/safari-park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safe",
+   "pos": "adj.",
+   "key": "safe",
+   "text": "safe.",
+   "ps": "sˈAf .",
+   "file": "audio/w/safe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safe",
+   "pos": "",
+   "key": "safe",
+   "text": "safe.",
+   "ps": "sˈAf .",
+   "file": "audio/w/safe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safely",
+   "pos": "adv.",
+   "key": "safely",
+   "text": "safely.",
+   "ps": "sˈAfli .",
+   "file": "audio/w/safely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safer",
+   "pos": "adj.",
+   "key": "safer",
+   "text": "safer.",
+   "ps": "sˈAfəɹ .",
+   "file": "audio/w/safer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safety",
+   "pos": "n.",
+   "key": "safety",
+   "text": "safety.",
+   "ps": "sˈAfti .",
+   "file": "audio/w/safety.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safety",
+   "pos": "",
+   "key": "safety",
+   "text": "safety.",
+   "ps": "sˈAfti .",
+   "file": "audio/w/safety.opus"
+  },
+  {
+   "kind": "w",
+   "w": "said",
+   "pos": "v.",
+   "key": "said",
+   "text": "said.",
+   "ps": "sˈɛd .",
+   "file": "audio/w/said.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sailor",
+   "pos": "n.",
+   "key": "sailor",
+   "text": "sailor.",
+   "ps": "sˈAləɹ .",
+   "file": "audio/w/sailor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sailor",
+   "pos": "",
+   "key": "sailor",
+   "text": "sailor.",
+   "ps": "sˈAləɹ .",
+   "file": "audio/w/sailor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salad",
+   "pos": "n.",
+   "key": "salad",
+   "text": "salad.",
+   "ps": "sˈæləd .",
+   "file": "audio/w/salad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salad",
+   "pos": "",
+   "key": "salad",
+   "text": "salad.",
+   "ps": "sˈæləd .",
+   "file": "audio/w/salad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sale",
+   "pos": "n.",
+   "key": "sale",
+   "text": "sale.",
+   "ps": "sˈAl .",
+   "file": "audio/w/sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sales",
+   "pos": "n.",
+   "key": "sales",
+   "text": "sales.",
+   "ps": "sˈAlz .",
+   "file": "audio/w/sales.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salesperson",
+   "pos": "",
+   "key": "salesperson",
+   "text": "salesperson.",
+   "ps": "sˈAlzpˌɜɹsᵊn .",
+   "file": "audio/w/salesperson.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saleswoman",
+   "pos": "",
+   "key": "saleswoman",
+   "text": "saleswoman.",
+   "ps": "sˈAlzwˌʊmən .",
+   "file": "audio/w/saleswoman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saleswoman",
+   "pos": "n.",
+   "key": "saleswoman",
+   "text": "saleswoman.",
+   "ps": "sˈAlzwˌʊmən .",
+   "file": "audio/w/saleswoman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salmon",
+   "pos": "n.",
+   "key": "salmon",
+   "text": "salmon.",
+   "ps": "sˈæmən .",
+   "file": "audio/w/salmon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salt",
+   "pos": "n.",
+   "key": "salt",
+   "text": "salt.",
+   "ps": "sˈɔlt .",
+   "file": "audio/w/salt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salty",
+   "pos": "adj.",
+   "key": "salty",
+   "text": "salty.",
+   "ps": "sˈɔlti .",
+   "file": "audio/w/salty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salty",
+   "pos": "",
+   "key": "salty",
+   "text": "salty.",
+   "ps": "sˈɔlti .",
+   "file": "audio/w/salty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "same",
+   "pos": "adj.",
+   "key": "same",
+   "text": "same.",
+   "ps": "sˈAm .",
+   "file": "audio/w/same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "same",
+   "pos": "",
+   "key": "same",
+   "text": "same.",
+   "ps": "sˈAm .",
+   "file": "audio/w/same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sample",
+   "pos": "n.",
+   "key": "sample",
+   "text": "sample.",
+   "ps": "sˈæmpᵊl .",
+   "file": "audio/w/sample.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sample",
+   "pos": "",
+   "key": "sample",
+   "text": "sample.",
+   "ps": "sˈæmpᵊl .",
+   "file": "audio/w/sample.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sanctuary",
+   "pos": "n.",
+   "key": "sanctuary",
+   "text": "sanctuary.",
+   "ps": "sˈæŋkʧʊˌɛɹi .",
+   "file": "audio/w/sanctuary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sand",
+   "pos": "n.",
+   "key": "sand",
+   "text": "sand.",
+   "ps": "sˈænd .",
+   "file": "audio/w/sand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandstorm",
+   "pos": "n.",
+   "key": "sandstorm",
+   "text": "sandstorm.",
+   "ps": "sˈændstˌɔɹm .",
+   "file": "audio/w/sandstorm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandstorm",
+   "pos": "",
+   "key": "sandstorm",
+   "text": "sandstorm.",
+   "ps": "sˈændstˌɔɹm .",
+   "file": "audio/w/sandstorm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandwich",
+   "pos": "n.",
+   "key": "sandwich",
+   "text": "sandwich.",
+   "ps": "sˈændwˌɪʧ .",
+   "file": "audio/w/sandwich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandy",
+   "pos": "adj.",
+   "key": "sandy",
+   "text": "sandy.",
+   "ps": "sˈændi .",
+   "file": "audio/w/sandy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandy",
+   "pos": "",
+   "key": "sandy",
+   "text": "sandy.",
+   "ps": "sˈændi .",
+   "file": "audio/w/sandy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sang",
+   "pos": "v.",
+   "key": "sang",
+   "text": "sang.",
+   "ps": "sˈæŋ .",
+   "file": "audio/w/sang.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sank",
+   "pos": "v.",
+   "key": "sank",
+   "text": "sank.",
+   "ps": "sˈæŋk .",
+   "file": "audio/w/sank.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sat",
+   "pos": "v.",
+   "key": "sat",
+   "text": "sat.",
+   "ps": "sˈæt .",
+   "file": "audio/w/sat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sat down",
+   "pos": "v. phr.",
+   "key": "sat-down",
+   "text": "sat down.",
+   "ps": "sˈæt dˌWn .",
+   "file": "audio/w/sat-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satellite",
+   "pos": "n.",
+   "key": "satellite",
+   "text": "satellite.",
+   "ps": "sˈæTᵊlˌIt .",
+   "file": "audio/w/satellite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satellite",
+   "pos": "",
+   "key": "satellite",
+   "text": "satellite.",
+   "ps": "sˈæTᵊlˌIt .",
+   "file": "audio/w/satellite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfaction",
+   "pos": "",
+   "key": "satisfaction",
+   "text": "satisfaction.",
+   "ps": "sˌæTəsfˈækʃən .",
+   "file": "audio/w/satisfaction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfaction",
+   "pos": "n.",
+   "key": "satisfaction",
+   "text": "satisfaction.",
+   "ps": "sˌæTəsfˈækʃən .",
+   "file": "audio/w/satisfaction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfied",
+   "pos": "adj.",
+   "key": "satisfied",
+   "text": "satisfied.",
+   "ps": "sˈæTəsfˌId .",
+   "file": "audio/w/satisfied.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfied",
+   "pos": "",
+   "key": "satisfied",
+   "text": "satisfied.",
+   "ps": "sˈæTəsfˌId .",
+   "file": "audio/w/satisfied.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfying",
+   "pos": "adj.",
+   "key": "satisfying",
+   "text": "satisfying.",
+   "ps": "sˈæTəsfˌIɪŋ .",
+   "file": "audio/w/satisfying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Saturday",
+   "pos": "n.",
+   "key": "saturday~0e68b936",
+   "text": "Saturday.",
+   "ps": "sˈæTəɹdˌA .",
+   "file": "audio/w/saturday~0e68b936.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sauce",
+   "pos": "n.",
+   "key": "sauce",
+   "text": "sauce.",
+   "ps": "sˈɔs .",
+   "file": "audio/w/sauce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sauce",
+   "pos": "",
+   "key": "sauce",
+   "text": "sauce.",
+   "ps": "sˈɔs .",
+   "file": "audio/w/sauce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save",
+   "pos": "v.",
+   "key": "save",
+   "text": "save.",
+   "ps": "sˈAv .",
+   "file": "audio/w/save.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save",
+   "pos": "",
+   "key": "save",
+   "text": "save.",
+   "ps": "sˈAv .",
+   "file": "audio/w/save.opus"
+  }
+ ]
+}
