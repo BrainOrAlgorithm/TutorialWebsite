@@ -1,0 +1,2 @@
+# bash docpage.sh <id> <大题 id> <要找的字>：下载 Word 转 PDF，把含这句话的页截出来
+cd /tmp/claude-0/s/505180673132/scratchpad/ta; node sitdoc.js $1 $2; cd word; timeout 100 soffice --headless --convert-to pdf $1.docx >/dev/null 2>&1; n=$(pdfinfo $1.pdf | awk '/Pages/{print $2}'); for i in $(seq 1 $n); do if pdftotext -f $i -l $i $1.pdf - 2>/dev/null | grep -q "$3"; then echo "$1 共 $n 页，第 $i 页"; pdftoppm -r 80 -f $i -l $i -png -singlefile $1.pdf hit; break; fi; done

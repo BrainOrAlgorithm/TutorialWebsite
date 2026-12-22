@@ -1,0 +1,4 @@
+const { chromium } = require('playwright'); (async () => { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1100, height: 900 } });
+  await p.goto('http://127.0.0.1:8123/index.html'); await p.evaluate(async () => { await window.QuanchengExamEngine.openPaper('jn-9-chi-b-laiwu-mock1-2026'); }); await p.waitForTimeout(800);
+  const h = await p.evaluateHandle(() => [...document.querySelectorAll('.exam-q-card')].find((c) => c.dataset.qcardKey.endsWith('__5'))); await h.asElement().scrollIntoViewIfNeeded(); await p.waitForTimeout(1200);
+  await h.asElement().screenshot({ path: __dirname + '/lwq5.png' }); console.log(await p.evaluate(() => [...document.querySelectorAll('.exam-q-card img,.exam-q-card svg')].slice(0, 12).map((x) => x.outerHTML.slice(0, 120)).join('\n'))); await b.close(); })();

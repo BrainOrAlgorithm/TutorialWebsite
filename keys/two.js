@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');const [,,part,parts]=process.argv;(async()=>{const b=await chromium.launch();const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://127.0.0.1:8123/index.html');const ids=(await p.evaluate(()=>QCData.index.papers.map(x=>x.id))).filter(x=>/math/.test(x)).filter((x,i)=>i%parts==part);const got={},left={};
+for(const id of ids){await p.evaluate(async i=>{await QuanchengExamEngine.openPaper(i);document.querySelector('[data-toggle-all-ana]').click()},id);await p.waitForTimeout(250);
+const r=await p.evaluate(()=>{const g=[],l=[];document.querySelectorAll('.x-q var').forEach(v=>{if(/^[a-z]{2}$/.test(v.textContent))g.push(v.textContent)});const w=document.createTreeWalker(document.querySelector('.exam-questions-list')||document.body,4);let n;while(n=w.nextNode()){if(n.parentElement.closest('.katex,script,style,var,svg,.mx'))continue;for(const m of n.data.matchAll(/(.{0,8})(?<![A-Za-z])([a-z]{2})(?![A-Za-z])(.{0,8})/g))l.push([m[2],m[0]])}return{g,l}});
+r.g.forEach(x=>got[x]=(got[x]||0)+1);r.l.forEach(([k,x])=>{(left[k]=left[k]||[]).push(x)})}
+console.log(JSON.stringify(got));console.log(Object.entries(left).map(([k,v])=>k+' '+v.length+' '+v.slice(0,2).join(' ¦ ')).join('\n'));await b.close()})()

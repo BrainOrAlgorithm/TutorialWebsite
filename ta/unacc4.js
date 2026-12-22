@@ -1,0 +1,4 @@
+const fs=require('fs');const {load}=require('./lib.js');
+const J=[['jn-7-eng-a-zhangqiu-mid-2025','47',/water bottles/],['jn-7-eng-a-tianqiao-mid-2026','78',/How can you spell/],['jn-7-eng-a-tianqiao-mid-2026','79',/pair of glasses/],['jn-7-eng-b-lixia-mid-2026','77',/sandwiches|bottle of milk/],['jn-7-eng-b-lixia-fin-2026','79',/went to (a|the) factory\.?$/]];
+for(const [id,n,re] of J){const X=load(id);for(const s of X.P.sections)for(const q of s.questions||[]){if(String(q.num||q.id)!==n||!Array.isArray(q.accept)||!q.sit)continue;const a=q.accept.length;q.accept=q.accept.filter(x=>!re.test(x));console.log(id,n,q.answer,'删',a-q.accept.length,re.test(q.answer)?'!!':'',JSON.stringify(q.sit.also||'').match(re)?'also 有':'')}
+const at=X.src.search(/window\.(?:JINAN|EXAM)_PAPERS\.push\(/);fs.writeFileSync(X.f,X.src.slice(0,at)+'window.JINAN_PAPERS.push('+JSON.stringify(X.P,null,2)+');\n')}

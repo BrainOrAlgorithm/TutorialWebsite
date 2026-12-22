@@ -1,0 +1,4 @@
+const fs=require('fs');const {load}=require('./lib.js');
+const J=[['jn-8-eng-a-changqing-mid-2025','76',/^I went to mountains\.?$/],['jn-8-eng-a-changqing-mid-2025','79',/runs not (as|so) fast as/],['jn-8-eng-a-shizhong-fin-2026','82',/sports man/],['jn-8-eng-b-jiaxuan-fin-mock2-2026','79',/^Team work/],['jn-8-eng-b-jiaxuan-mon-apr2026','76',/relax myself/],['jn-8-eng-b-changqing-fin-2025','80',/^For two years\.?$/]];
+for(const [id,n,re] of J){const X=load(id);for(const s of X.P.sections)for(const q of s.questions||[]){if(String(q.num||q.id)!==n||!Array.isArray(q.accept))continue;const a=q.accept.length;q.accept=q.accept.filter(x=>!re.test(x));if(a!==q.accept.length)console.log(id,n,'删',a-q.accept.length);if(q.sit&&q.sit.also)console.log('  also',JSON.stringify(q.sit.also).match(re)?'有':'无')}
+const at=X.src.search(/window\.(?:JINAN|EXAM)_PAPERS\.push\(/);fs.writeFileSync(X.f,X.src.slice(0,at)+'window.JINAN_PAPERS.push('+JSON.stringify(X.P,null,2)+');\n')}

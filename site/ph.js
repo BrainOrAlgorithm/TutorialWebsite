@@ -1,0 +1,4 @@
+const fs=require("fs"),vm=require("vm"),R="/home/user/tw-site/";const C={},S={};const strip=(t)=>{let x=String(t).replace(/[，,、；;]?\s*(?:或直接写出答案)?[（(]?\s*(?:如|例如|例|形如|比如)\s*[:：“"].*$/s,"");return x.trim()};
+for(const f of fs.readdirSync(R+"papers").filter(f=>f.endsWith(".js"))){const c={window:{JINAN_PAPERS:[]},console};vm.createContext(c);try{vm.runInContext(fs.readFileSync(R+"papers/"+f,"utf8"),c)}catch(e){}
+for(const p of c.window.JINAN_PAPERS)for(const s of p.sections||[])for(const q of s.questions||[]){if(!q.placeholder)continue;S[p.subject]=(S[p.subject]||0)+1;const x=strip(q.placeholder);(C[x]??=[]).push(p.id+" "+q.num+" | "+q.placeholder.slice(0,90))}}
+console.log(S);for(const [k,v] of Object.entries(C).sort((a,b)=>b[1].length-a[1].length))console.log(v.length,"["+k.slice(0,150)+"]",v.length<4?"  ← "+v[0]:"")

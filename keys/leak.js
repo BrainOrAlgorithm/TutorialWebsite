@@ -1,0 +1,4 @@
+const { chromium } = require('playwright'); (async () => { const b = await chromium.launch(), p = await (await b.newContext({ viewport: { width: 1200, height: 900 } })).newPage(); await p.goto('http://127.0.0.1:8123/index.html');
+  for (const [id, sec] of [['jn-9-zhongkao-eng-2025', 'sec-read-c'], ['jn-9-eng-b-licheng-ym1-2026', 'sec-read-a'], ['jn-9-eng-b-changqing-mock2-2026', 'sec-1-g1']]) { await p.evaluate((id) => window.QuanchengExamEngine.openPaper(id), id); await p.waitForTimeout(900);
+    console.log(id, await p.evaluate((sec) => { const e = document.querySelector(`[id*="${sec}"]`); const h = [...document.querySelectorAll('h2,h3,.x-sec-h,.x-pass-h')].map((x) => x.textContent.trim().slice(0, 60)); return JSON.stringify([e && e.id, e && e.textContent.slice(0, 160), h.slice(0, 14)]); }, sec)); }
+  await b.close(); })();

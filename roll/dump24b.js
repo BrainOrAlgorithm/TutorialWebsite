@@ -1,0 +1,3 @@
+global.window={};require('/home/user/tw-site/papers/jn-9-zhongkao-phy-2024.js');
+const p=window.JINAN_PAPERS[0];const cut=v=>String(v).replace(/<svg[\s\S]*?<\/svg>/g,'[SVG]').replace(/data:image[^"')]+/g,'[DATA]');
+for(const s of p.sections){console.log('=== ',s.id,s.title,'|',s.instruction,'|',Object.keys(s).join(),s.passage?cut(JSON.stringify(s.passage)):'');for(const q of s.questions){console.log(`[${q.num}] (${q.score}) keys=${Object.keys(q).join()}\n  `+cut(q.stem));if(q.options)console.log('  '+cut(JSON.stringify(q.options)));for(const k of Object.keys(q))if(/fig|img|image|table|hint|note|placeholder/i.test(k))console.log('  ',k,cut(JSON.stringify(q[k])).slice(0,400));}}

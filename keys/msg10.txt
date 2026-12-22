@@ -1,0 +1,8 @@
+八年级英语译文逐句核对全部完成；八年级看图写句、汉译英讲解全部写完
+
+- 译文核对：市中、天桥两套、统考、章丘
+- 新译：槐荫八下期中，历城七上期末、七上期中，历下七上期末
+- 看图题讲解：八年级全部，七年级前三批；删掉几条和图不符的“都算对”写法
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

@@ -1,0 +1,6 @@
+// 题面里有没有把答案写出来：填空题答案原样出现在题干、说明、大题标题里
+const fs=require("fs"),vm=require("vm"),R="/home/user/tw-site/";const all=[];for(const f of fs.readdirSync(R+"papers").filter(f=>f.endsWith(".js"))){const c={window:{JINAN_PAPERS:[]},console};vm.createContext(c);try{vm.runInContext(fs.readFileSync(R+"papers/"+f,"utf8"),c)}catch(e){console.log("ERR",f)}all.push(...c.window.JINAN_PAPERS)}
+const cl=(t)=>String(t).replace(/<[^>]+>/g,"").replace(/[\s_*$（）()，。、；：“”"'？！,.;:?!]/g,"");
+for(const p of all)for(const s of p.sections||[])for(const q of s.questions||[]){const st=String(q.stem||""),a=[].concat(q.answer||[]).join("|");
+ if(/答案[是为：:]\s*\S|正确答案|故选|应选|【解析】|【答案】|官方参考/.test(st+(s.instruction||"")+(s.title||"")+(s.passageTitle||"")))console.log("WORD",p.subject,p.id,q.num,(st+"¦"+(s.instruction||"")+"¦"+(s.title||"")).match(/.{0,20}(答案[是为：:]\s*\S|正确答案|故选|应选|【解析】|【答案】|官方参考).{0,30}/)?.[0]);
+ if(!(q.options||[]).length)for(const v of a.split("|")){const k=cl(v);if(k.length>=3&&k.length<40&&(cl(s.title||"").includes(k)||cl(s.instruction||"").includes(k)))console.log("TITLE",p.subject,p.id,q.num,k,"¦",s.title);if(k.length>=5&&k.length<30&&cl(st).includes(k)&&p.subject!=="英语")console.log("STEM",p.subject,p.id,q.num,k)}}

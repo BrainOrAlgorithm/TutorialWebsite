@@ -1,0 +1,7 @@
+// 看图：node figs.js <patch.js 或 analysis/*.js> <输出.png> [题号,题号]  把里面的 figures 画成一张大图（每张图左上角标题号）
+const fs = require('fs'), vm = require('vm'), { chromium } = require('playwright'); const [, , f, out, ns] = process.argv;
+(async () => {
+  let m; if (/patch/.test(f)) m = require(require('path').resolve(f)); else { const w = {}; w.window = w; vm.createContext(w); vm.runInContext(fs.readFileSync(f, 'utf8'), w); const deep = (o, d) => { if (!o || typeof o !== 'object' || d > 5) return null; const k = Object.keys(o); if (k.some((x) => o[x] && typeof o[x] === 'object' && 'answer' in o[x])) return o; for (const x of k) { const r = deep(o[x], d + 1); if (r) return r; } return null; }; m = deep(w, 0); }
+  const L = []; for (const n in m) if (!ns || ns.split(',').includes(n)) (m[n] && m[n].figures || []).forEach((g, i) => L.push(`<div class=f><b>${n} 题 图${i + 1}</b>${g.svg}<p>${(g.legend || []).map((x) => `<span style="color:${x.color}">■</span>${x.label}`).join('　')}</p></div>`));
+  const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1500, height: 900 } }); await p.setContent(`<style>body{margin:0;display:grid;grid-template-columns:repeat(3,1fr);font:14px sans-serif}.f{border:1px solid #ccc;padding:6px}.f svg{width:460px;height:auto;display:block}p{margin:2px;font-size:12px}</style>${L.join('')}`); await p.screenshot({ path: out, fullPage: true }); await b.close(); console.log(L.length + ' 张图 → ' + out);
+})();

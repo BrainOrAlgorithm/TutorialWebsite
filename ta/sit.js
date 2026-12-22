@@ -1,0 +1,2 @@
+const {load}=require('./lib.js');const X=load('jn-9-eng-b-licheng-mock2-2025');const s=X.P.sections.find(s=>s.id==='sec-2');for(const i of [22,23])console.log(s.translation[i-1].en,'\n',s.translation[i-1].zh);
+for(const id of ['jn-9-eng-b-licheng-ym1-2026','jn-9-zhongkao-eng-2025']){const Y=load(id);const t=Y.P.sections.find(s=>/situ/.test(s.id));console.log('##',id,Object.keys(Y.A).filter(k=>+k>=76));for(const q of t.questions.slice(0,3))console.log(q.num||q.id,q.stem,'|',q.answer,'|',q.knowledgePoint,'\n  ',q.analysis,'\n  ',JSON.stringify(q.handout))}

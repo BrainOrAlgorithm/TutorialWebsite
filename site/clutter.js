@@ -1,0 +1,4 @@
+const fs=require("fs"),vm=require("vm"),R="/home/user/tw-site/";const C={};let n=0;
+for(const f of fs.readdirSync(R+"papers").filter(f=>f.endsWith(".js"))){const c={window:{JINAN_PAPERS:[]},console};vm.createContext(c);try{vm.runInContext(fs.readFileSync(R+"papers/"+f,"utf8"),c)}catch(e){}
+for(const p of c.window.JINAN_PAPERS)for(const s of p.sections||[])for(const q of s.questions||[]){const m=String(q.stem||"").match(/[（(][^（）()]*(?:展开解析|核对|提交后|评分意见|对照|解析查看|草稿纸|自查|自检|详见解析|见解析|直接填|填入|输入|分号|隔开)[^（）()]*(?:[（(][^（）()]*[）)][^（）()]*)*[）)]/g)||[];for(const x of m){n++;const k=x.replace(/\d+/g,"#");(C[k]??=[]).push(p.id+" "+q.num+" ⇒ "+String(q.answer).slice(0,50))}}}
+console.log(n);for(const [k,v] of Object.entries(C).sort((a,b)=>b[1].length-a[1].length))console.log(v.length,k.slice(0,160)," ← "+v[0])

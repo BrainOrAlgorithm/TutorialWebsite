@@ -1,0 +1,2 @@
+// 填进答案后出现两个句号的
+const fs=require('fs'),vm=require('vm');let n=0;for(const f of fs.readdirSync('papers')){const t=fs.readFileSync('papers/'+f,'utf8');if(!/\[\[/.test(t))continue;const w={JINAN_PAPERS:[],EXAM_PAPERS:[]};w.window=w;vm.runInNewContext(t,w);for(const P of [...w.JINAN_PAPERS,...w.EXAM_PAPERS])for(const s of P.sections)for(const r of s.translation||[])if(/[.?!]["”]?\]\]\s*[.?!,]/.test(r.en)){n++;if(n<30)console.log(P.id,s.id,r.en.slice(0,150),'|',r.zh.slice(0,60))}}console.log(n);

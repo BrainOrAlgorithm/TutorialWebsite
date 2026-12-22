@@ -1,0 +1,276 @@
+"""Generate natural word + sentence audio for one paper with Kokoro (af_heart), MP3 VBR q8 mono 24 kHz.
+
+Usage: ttsenv/bin/python tts/gen_audio.py <paperId> [--words-only|--sentences-only] [--force]
+Writes /home/user/tutorialwebsite/audio/w/<slug>.mp3 (shared across papers),
+       /home/user/tutorialwebsite/audio/s/<paperId>/<fnv8>.mp3,
+       tts/out/<paperId>.items.json (what was generated, with the exact TTS text / phonemes).
+"""
+import json, os, re, subprocess, sys, tempfile, warnings
+warnings.filterwarnings("ignore")
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = "/home/user/tutorialwebsite"
+AUD = os.path.join(ROOT, "audio")
+VOICE = "af_heart"
+SPEED_WORD = 0.95
+SPEED_SENT = 0.95
+SR = 24000
+
+# ---------------------------------------------------------------- keys (must match qc-audio.js)
+def norm_sentence(en):
+    s = re.sub(r"[’‘]", "'", en)
+    s = re.sub(r"[“”]", '"', s)
+    return re.sub(r"\s+", " ", s).strip()
+
+def fnv8(s):
+    h = 0x811C9DC5
+    for b in s.encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return "%08x" % h
+
+def word_slug(w):
+    k = w.lower().replace("’", "'").replace("‘", "'")
+    k = re.sub(r"[^a-z0-9]+", "-", k).strip("-")
+    return k[:80]
+
+def pos_class(pos):
+    p = (pos or "").lower().strip()
+    if re.fullmatch(r"(n|v|vt|vi|adj|adv)\.?", p):
+        return {"vt": "v", "vi": "v"}.get(p.rstrip("."), p.rstrip("."))
+    return ""
+
+# ---------------------------------------------------------------- text for speech
+CJK = r"\u3000-\u303f\u3400-\u9fff\uff00-\uffef"
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty".split()
+def n2w(n):
+    if n < 20:
+        return ONES[n]
+    t, o = divmod(n, 10)
+    return TENS[t] + ("" if o == 0 else "-" + ONES[o])
+def clock(m):
+    h, mm, ap = int(m.group(1)), int(m.group(2)), (m.group(3) or "")
+    ap = {"am": "a.m.", "pm": "p.m."}.get(ap.lower(), ap)
+    if h > 23 or mm > 59:
+        return m.group(0)
+    if mm == 0:
+        words = n2w(h) + ("" if ap else " o'clock")
+    elif mm < 10:
+        words = n2w(h) + " oh " + ONES[mm]
+    else:
+        words = n2w(h) + " " + n2w(mm)
+    return words + (" " + ap if ap else "")
+UNITS = {"km": "kilometers", "kg": "kilograms", "cm": "centimeters", "mm": "millimeters", "ml": "milliliters",
+         "m": "meters", "g": "grams", "km/h": "kilometers per hour", "mph": "miles per hour"}
+def numbers_units(s):
+    s = re.sub(r"(\d)\s*(?:℃|°C)", r"\1 degrees Celsius", s)
+    s = re.sub(r"(\d)\s*°F", r"\1 degrees Fahrenheit", s)
+    s = re.sub(r"(\d)\s*°", r"\1 degrees", s)
+    s = re.sub(r"\b(\d{1,2}):(\d{2})(?:\s*(a\.m\.|p\.m\.|am\b|pm\b))?", lambda m: clock(m), s)
+    s = re.sub(r"(\d)\s*(km/h|km|kg|cm|mm|ml|mph|m|g)\b(?!\.\w)", lambda m: m.group(1) + " " + UNITS[m.group(2)], s)
+    return s
+
+def speech_text_sentence(en):
+    s = en
+    s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）]", "", s)   # (参与者) glosses
+    s = re.sub(r"【([^】]*)】", r"\1.", s)
+    s = re.sub(r"^\s*(?:[(（]?\d{1,2}[.)）、]|[\u2460-\u2473])\s*(?=[A-Za-z\"“])", "", s)   # list numbers "2. Sign up" read as "two sign up"
+    s = re.sub(r"[•●▪◆★☆☁✓✔►▶■□◇※]+", " ", s)
+    s = s.replace("｜", ". ").replace("|", ". ")
+    s = re.sub(r"(\d)\s*[–—]\s*(\d)", r"\1 to \2", s)                   # 2–4 people
+    s = re.sub(r"(a\.m\.|p\.m\.)\s*[–—-]\s*", r"\1 to ", s)
+    s = numbers_units(s)
+    s = re.sub(r"\s*[—–]\s*", ", ", s)
+    s = s.replace("&", " and ")
+    s = re.sub(r"[" + CJK + r"]+", " ", s)
+    s = re.sub(r"_{2,}", " ", s)
+    s = re.sub(r"\s+", " ", s).strip(" ,;")
+    if s and s[-1] not in ".!?\"'":
+        s += "."
+    return s
+
+ARTICLES = {"a", "an", "the"}
+def speech_text_word(w):
+    s = w.strip()
+    s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)              # call sb + n.
+    s = re.sub(r"\bsb\.?\s*/\s*sth\.?", "somebody", s)
+    s = re.sub(r"\bsth\.?\s*/\s*sb\.?", "something", s)
+    s = re.sub(r"\bsb\.?'s\b|\bsb's\b", "somebody's", s)
+    s = re.sub(r"\bsb\b\.?", "somebody", s)
+    s = re.sub(r"\bsth\b\.?", "something", s)
+    s = re.sub(r"\bdo\s+somebody\b", "do somebody", s)
+    s = s.replace("…", "...")
+    # "... " placeholders: after an article -> drop; at the end -> drop; elsewhere -> "something"
+    toks = s.split()
+    out = []
+    for i, t in enumerate(toks):
+        if re.fullmatch(r"\.{2,}\??", t):
+            prev = out[-1].lower() if out else ""
+            if i == len(toks) - 1 or prev in ARTICLES:
+                if t.endswith("?") and out:
+                    out[-1] += "?"
+                continue
+            out.append("something" + ("?" if t.endswith("?") else ""))
+        else:
+            out.append(t)
+    s = " ".join(out)
+    if "something" in s and re.search(r"\.{2,}", w) and re.search(r"\b(about|of|as|into|from|to|for|with|at|in|on|out of)$", s):
+        s += " something"
+    s = re.sub(r"[()（）]", "", s)
+    if "/" in s:                                                              # alternatives: take the first
+        s = re.split(r"\s*/\s*", s)[0] if not re.search(r"\w/\w", s) else re.sub(r"(\w+)/\w+", r"\1", s)
+    s = numbers_units(s)
+    s = re.sub(r"[" + CJK + r"]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip(" ,;")
+    if s and s[-1] not in ".!?":
+        s += "."
+    return s
+
+# ---------------------------------------------------------------- audio helpers
+def trim(a, thr_db=-45, pad_s=(0.06, 0.10)):
+    if len(a) == 0:
+        return a
+    env = np.abs(a)
+    thr = 10 ** (thr_db / 20) * max(env.max(), 1e-6)
+    idx = np.where(env > thr)[0]
+    if len(idx) == 0:
+        return a
+    s = max(0, idx[0] - int(pad_s[0] * SR))
+    e = min(len(a), idx[-1] + int(pad_s[1] * SR))
+    a = a[s:e].copy()
+    f = int(0.008 * SR)                       # 8 ms fades, no clicks
+    if len(a) > 2 * f:
+        a[:f] *= np.linspace(0, 1, f)
+        a[-f:] *= np.linspace(1, 0, f)
+    return a
+
+def encode_mp3(a, path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    pcm = (np.clip(a, -1, 1) * 32767).astype("<i2").tobytes()
+    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-c:a", "libmp3lame", "-q:a", "8", "-ar", str(SR), "-ac", "1",
+                    "-map_metadata", "-1", "-id3v2_version", "0", "-write_id3v1", "0", path],
+                   input=pcm, check=True)
+
+# ---------------------------------------------------------------- main
+def main():
+    pid = sys.argv[1]
+    force = "--force" in sys.argv
+    do_w = "--sentences-only" not in sys.argv
+    do_s = "--words-only" not in sys.argv
+    data = json.loads(subprocess.run(["node", os.path.join(HERE, "extract.js"), pid], capture_output=True, text=True, check=True).stdout)
+
+    import torch
+    torch.set_num_threads(int(os.environ.get("TTS_THREADS", "3")))
+    from kokoro import KPipeline
+    pipe = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+    pack = pipe.load_voice(VOICE)
+    model = pipe.model
+
+    sys.path.insert(0, HERE)
+    from pinyin import pinyin_phonemes, SURNAMES
+    TITLES = {"mr", "mrs", "ms", "miss", "dr"}
+    unknown = []
+
+    def g2p(text):
+        ps, toks = pipe.g2p(text)
+        return ps, toks
+
+    def phonemize(text):
+        _, toks = pipe.g2p(text)
+        words = [t for t in toks if re.fullmatch(r"[A-Za-z'’]+", t.text or "")]
+        bad = lambda t: (t.phonemes is None) or ("❓" in (t.phonemes or ""))
+        cap = lambda t: t.text[:1].isupper()
+        pin = {id(t): pinyin_phonemes(t.text.replace("’", "'")) for t in words if cap(t)}
+        mark = set(id(t) for t in words if cap(t) and pin.get(id(t)) and bad(t))
+        changed = True
+        while changed:                                   # spread to neighbouring name parts (Wang Fang, Ms. Li)
+            changed = False
+            for i, t in enumerate(words):
+                if id(t) in mark or not cap(t) or not pin.get(id(t)):
+                    continue
+                prev = words[i - 1] if i else None
+                nxt = words[i + 1] if i + 1 < len(words) else None
+                near = (prev is not None and id(prev) in mark) or (nxt is not None and id(nxt) in mark)
+                titled = prev is not None and prev.text.lower() in TITLES and t.text.lower() in SURNAMES
+                if near or titled:
+                    mark.add(id(t)); changed = True
+        for t in words:
+            if id(t) in mark:
+                t.phonemes = pin[id(t)]
+        for t in words:                                  # accept: clear /æk-/ so learners hear it apart from except /ɪk-/
+            if re.fullmatch(r"(?i)accept(s|ed|ing|able|ance)?", t.text or "") and (t.phonemes or "").startswith("əks"):
+                t.phonemes = "æ" + t.phonemes[1:]
+        for t in toks:
+            if bad(t) and re.search(r"[A-Za-z0-9]", t.text or ""):
+                unknown.append(t.text)
+        return toks
+
+    def synth_tokens(toks, speed):
+        parts = []
+        for gs, ps, tks in pipe.en_tokenize(toks):
+            if not ps:
+                continue
+            out = KPipeline.infer(model, ps[:510], pack, speed)
+            parts.append(out.audio.numpy())
+        return np.concatenate(parts) if parts else np.zeros(0, np.float32)
+
+    def synth_text(text, speed):
+        return synth_tokens(phonemize(text), speed)
+
+    items = []
+    # ---- words (shared folder; heteronyms get a POS-specific file)
+    if do_w:
+        for wd in data["words"]:
+            w, pos = wd["w"], wd["pos"]
+            text = speech_text_word(w)
+            if not re.search(r"[A-Za-z]", text):
+                continue
+            slug = word_slug(w)
+            pc = pos_class(pos)
+            toks_w = phonemize(text)
+            key = slug
+            single = re.fullmatch(r"[A-Za-z'-]+\.", text) is not None
+            if single and pc in ("n", "v", "adj"):
+                carrier = {"n": "the ", "v": "to ", "adj": "very "}[pc]
+                _, toks = g2p(carrier + text)
+                tgt = [t for t in toks if t.text.lower() == text.lower().strip(".")]
+                head = [t for t in toks_w if t.text.lower() == text.lower().strip(".")]
+                if tgt and head and tgt[-1].phonemes and tgt[-1].phonemes != head[0].phonemes:
+                    head[0].phonemes = tgt[-1].phonemes
+                    key = slug + "_" + pc
+            ps = " ".join(t.phonemes or "" for t in toks_w)
+            path = os.path.join(AUD, "w", key + ".mp3")
+            items.append({"kind": "w", "w": w, "pos": pos, "key": key, "text": text, "ps": ps, "file": os.path.relpath(path, ROOT)})
+            if os.path.exists(path) and not force:
+                continue
+            a = synth_tokens(toks_w, SPEED_WORD)
+            encode_mp3(trim(a), path)
+            print("W", key, "|", text, "|", ps, flush=True)
+    # ---- sentences (per paper)
+    if do_s:
+        for st in data["sentences"]:
+            en = st["en"]
+            text = speech_text_sentence(en)
+            if not re.search(r"[A-Za-z]{2,}", text):
+                continue
+            key = fnv8(norm_sentence(en))
+            path = os.path.join(AUD, "s", pid, key + ".mp3")
+            if os.path.exists(path) and not force:
+                items.append({"kind": "s", "sec": st["sec"], "en": en, "key": key, "text": text, "file": os.path.relpath(path, ROOT)})
+                continue
+            toks_s = phonemize(text)
+            items.append({"kind": "s", "sec": st["sec"], "en": en, "key": key, "text": text, "file": os.path.relpath(path, ROOT),
+                          "ps": " ".join((t.phonemes or "") for t in toks_s)})
+            a = synth_tokens(toks_s, SPEED_SENT)
+            encode_mp3(trim(a, pad_s=(0.05, 0.15)), path)
+            print("S", key, "|", text, flush=True)
+    os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
+    print("UNKNOWN TOKENS:", sorted(set(unknown)))
+    json.dump({"id": pid, "unknown": sorted(set(unknown)), "items": items}, open(os.path.join(HERE, "out", pid + ".items.json"), "w"), ensure_ascii=False, indent=1)
+    print("DONE", pid, sum(1 for i in items if i["kind"] == "w"), "words", sum(1 for i in items if i["kind"] == "s"), "sentences")
+
+if __name__ == "__main__":
+    main()

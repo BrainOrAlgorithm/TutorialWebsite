@@ -1,0 +1,14 @@
+// 每套试卷的两种 Word 都生成一遍：XML 能解析、图不缺、网页精讲里的字一个不少
+const {chromium}=require('playwright');const [part,parts]=[+process.argv[2],+process.argv[3]];const ONLY=process.argv[4]?require('fs').readFileSync(process.argv[4],'utf8').trim().split('\n'):null;
+(async()=>{const b=await chromium.launch();let p;const fresh=async()=>{if(p)await p.close();p=await b.newPage();await p.goto('http://127.0.0.1:8123/index.html');await p.waitForFunction(()=>window.QCData&&window.QuanchengExamEngine)};await fresh();
+const ids=(await p.evaluate(()=>(QCData.index.papers||Object.values(QCData.index).find(Array.isArray)).map(x=>x.id))).filter(x=>!ONLY||ONLY.includes(x)).filter((_,i)=>i%parts===part);let n=0,bad=0;
+for(const id of ids){if(n&&n%12===0)await fresh();const r=await p.evaluate(async id=>{const E=QuanchengExamEngine,P=await QCData.load(id);await E.loadDocx();const out=[];
+for(const m of ['blank','full']){const h=E.wordHTML(P,m);let c;try{c=await QCDocx.content(h)}catch(e){out.push(m+' ERR '+e.message);continue}
+const x=new DOMParser().parseFromString(`<w:document ${QCDocx.NS}><w:body>${c.body}</w:body></w:document>`,'text/xml');if(x.querySelector('parsererror'))out.push(m+' XML '+x.querySelector('parsererror').textContent.slice(0,120));
+const D=new DOMParser().parseFromString('<div id=r>'+h+'</div>','text/html').getElementById('r');D.querySelectorAll('button:not(.ms-fig-svg),.sr,svg.i').forEach(e=>e.remove());
+const want=D.querySelectorAll('.pic').length+D.querySelectorAll('figure').length,got=x.getElementsByTagName('w:drawing').length;if(want!==got)out.push(`${m} 图 ${got}/${want}`);
+if(/配图没有加载/.test(c.body))out.push(m+' 图没加载');if(/\\(?:frac|sqrt|text|times|angle|triangle)|\$[^$\d ][^$]{0,40}\$/.test(x.documentElement.textContent))out.push(m+' 公式没转 '+(x.documentElement.textContent.match(/.{10}(?:\\(?:frac|sqrt|text|times|angle|triangle)|\$[^$]{1,40}\$).{10}/)||[])[0]);
+const N=s=>s.replace(/[^\u4e00-\u9fffA-Za-z0-9]/g,'');const T=N(x.documentElement.textContent);D.querySelectorAll('.pic,figure svg,.wg-no,.ms-swatch').forEach(e=>e.remove());let miss=0,ex='';const w=document.createTreeWalker(D,4);let t;while(t=w.nextNode()){if(t.parentElement.closest('.mx'))continue;const s=N(t.data);if(s.length>1&&!T.includes(s)){miss++;ex=ex||t.data.trim().slice(0,50)}}if(miss)out.push(`${m} 少字 ${miss} 处：${ex}`);
+const oc=x.getElementsByTagName('m:oMath').length,lone=[...D.querySelectorAll('.mx')].filter(e=>/^\s*(?:[=<>+\-−×÷±·≠≈≤≥]|\\(?:ne|neq|approx|leq?|geq?|times|div|pm|cdot|lt|gt))\s*$/.test(e.getAttribute('data-tex')||e.textContent)).length,mc=D.querySelectorAll('.mx,.fr').length-lone;if(oc<mc)out.push(`${m} 公式 ${oc}/${mc}`)}
+return out},id).catch(e=>['CRASH '+e.message.slice(0,100)]);n++;if(r.length){bad++;console.log(id,r.join(' | '))}}
+console.log('done',n,'bad',bad);await b.close()})()

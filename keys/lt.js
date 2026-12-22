@@ -1,0 +1,11 @@
+// 题面里含小于号的地方，页面上有没有丢字：把原文里的真标签去掉，和页面显示的文字逐题比较
+const { chromium } = require('playwright'), fs = require('fs'), vm = require('vm'), R = '/home/user/tw-site/';
+const ids = []; const src = {};
+const tag = /<\/?(?:dot|u|b|i|em|strong|sub|sup|br|p|span|div|table|tr|td|th|tbody|thead|img|font|wavy|udouble|qc[-\w]*|kai|song|hei|fang|center|s|del|small|h\d|ul|ol|li|figure|svg|a|mark|code|ruby|rt|hr|col|colgroup|blockquote|caption|pre|underline)\b[^<>]*>/gi;
+for (const f of fs.readdirSync(R + 'papers')) { const c = { window: { JINAN_PAPERS: [] } }; vm.createContext(c); vm.runInContext(fs.readFileSync(R + 'papers/' + f, 'utf8'), c); const id = f.slice(0, -3);
+  c.window.JINAN_PAPERS.forEach((p) => p.sections.forEach((s) => (s.questions || []).forEach((q) => { const T = [q.stem, ...(q.options || []).map((o) => (typeof o === 'string' ? o : o.text || ''))].map(String); if (T.some((t) => /</.test(t.replace(tag, '')))) { (src[id] = src[id] || []).push([`${s.id}__${q.num}`, T.map((t) => t.replace(tag, '')).join('')]); } }))); }
+console.log('含小于号的题', Object.values(src).flat().length, '卷', Object.keys(src).length);
+(async () => { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1000, height: 900 } }); await p.goto('http://127.0.0.1:8123/index.html'); let bad = 0; const L = Object.keys(src), part = +process.argv[2] || 0, parts = +process.argv[3] || 1;
+  for (const id of L.filter((_, i) => i % parts === part)) { await p.evaluate(async (i) => { await window.QuanchengExamEngine.openPaper(i); }, id); await p.waitForTimeout(250); const got = await p.evaluate((ks) => ks.map((k) => { const c = [...document.querySelectorAll('.exam-q-card')].find((x) => x.dataset.qcardKey.endsWith(k)); return c ? c.textContent : null; }), src[id].map((x) => x[0]));
+    src[id].forEach(([k, t], i) => { if (got[i] === null) return console.log('没找到', id, k); const n = (got[i].match(/[<＜]|\\lt|&lt;/g) || []).length, w = (t.match(/</g) || []).length, cn = (x) => (x.match(/[\u4e00-\u9fff]/g) || []).join(''); const seg = cn(t).slice(0, 400), G = cn(got[i]); let miss = ''; for (let j = 0; j + 6 <= seg.length; j += 3) if (!G.includes(seg.slice(j, j + 6))) { miss = seg.slice(j, j + 12); break; } if (n < w || miss) { bad++; console.log('丢字？', id, k, n, w, miss); } }); }
+  console.log('不对的', bad); await b.close(); })();

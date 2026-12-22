@@ -1,0 +1,10 @@
+英语译文逐句核对（先 4 套），精讲再加 5 套，8 套数学按最严标准改过
+
+- 译文核对：两人各自独立查，改正约 80 处，补上填空题和情境对话的中文
+- 做题时不再显示网站加的文章标题和大意（39 道主旨题会因此看到答案），交卷后才显示
+- 四套九年级英语卷补上逐句翻译、生词和作文指导
+- 挤在一行的译文拆成一句一行（7 套）
+- 单词本：词性补全，例句去掉残留序号，Word 表格列宽调匀
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

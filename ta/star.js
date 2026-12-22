@@ -1,0 +1,2 @@
+const fs=require('fs');const {load}=require('./lib.js');const X=load('jn-9-eng-a-jiaxuan-mid-2026');for(const s of X.P.sections)for(const q of s.questions||[])if(/\*\*/.test(q.stemZh||'')){q.stemZh=q.stemZh.replace(/\*\*/g,'');console.log(q.stem,'|',q.stemZh)}
+const at=X.src.search(/window\.(?:JINAN|EXAM)_PAPERS\.push\(/);fs.writeFileSync(X.f,X.src.slice(0,at)+'window.JINAN_PAPERS.push('+JSON.stringify(X.P,null,2)+');\n');

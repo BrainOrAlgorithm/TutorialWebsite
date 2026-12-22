@@ -1,0 +1,2 @@
+const {load}=require('../ta/lib.js');const S=require('./sent.js');const MAP=require('./split_map.js');
+for(const id of process.argv.slice(2))for(const s of load(id).P.sections){if(!s.translation||/对话/.test(s.title.replace(/（.*$/,'')))continue;s.translation.forEach((t,i)=>{const E=S.en(t.en),Z=S.zh(t.zh);if(E.length>1&&E.length===Z.length)console.log(id.slice(5),s.id,i+1,E.map((e,j)=>e.slice(0,34)+' ⇒ '+Z[j].slice(0,22)).join(' ‖ '))})}

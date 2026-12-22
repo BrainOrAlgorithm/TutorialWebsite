@@ -1,0 +1,2 @@
+const {load}=require('./lib.js');const X=load('jn-9-eng-b-gaoxin-ym1-2026');const s=X.P.sections.find(s=>(s.questions||[]).some(q=>+(q.num||q.id)===66));console.log(s.id,s.title,'\npassage:',String(s.passage).slice(0,600));(s.translation||[]).forEach((t,i)=>console.log(i+1,t.en,'\n   ',t.zh));for(const q of s.questions)console.log(q.num,q.answer,'|',q.stem.slice(0,110),'|',q.stemZh,'| z=',X.A[q.num]&&X.A[q.num].z);
+const w=X.P.sections.find(s=>s.modelEssay||s.writingGuide);

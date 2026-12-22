@@ -1,0 +1,9 @@
+九年级语文精讲 35 套全部完成；八年级英语精讲 4 套、九年级物理 4 套、七年级新译 4 套
+
+- 语文：高新、历城 2024 期末，天桥 2025 期中，历城 2025 二模
+- 英语精讲：全景十月、市中八上期末、高新八下期末、槐荫八下期末
+- 物理：长清、历城、历下 2025 期中，高新 2025 月考
+- 英语新译：市中、章丘、历下、章丘七年级共 4 套；待写精讲的几套先把合并的句子拆开
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

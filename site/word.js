@@ -1,0 +1,6 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();const c=await b.newContext({acceptDownloads:true,viewport:{width:1280,height:900}});const p=await c.newPage();const err=[];p.on('pageerror',e=>err.push(e.message));
+for(const id of ['jn-9-cn-b-shizhong-ym1-2026','jn-9-phy-shizhong-ym1-2026']){await p.goto('http://127.0.0.1:8123/#/p/'+id);await p.reload();await p.waitForSelector('.x-q');
+await p.locator('[data-open-export]:visible').first().click();await p.waitForTimeout(400);let d=null;try{[d]=await Promise.all([p.waitForEvent('download',{timeout:12000}),p.locator('#exportModal button').filter({hasText:'含答案解析'}).click()])}catch(e){console.log(e.message.slice(0,200))}
+if(!d){console.log(id,'no download',(await p.locator('#exportModal').innerText()).slice(0,200));continue}
+const f=await d.path(),t=fs.readFileSync(f).toString('utf8');console.log(id,d.suggestedFilename(),t.length,'知识点',(t.match(/【知识点】/g)||[]).length,'写作指导',t.includes('写作指导'),'养锅',t.includes('养锅'),'undefined',(t.match(/undefined|\[object/g)||[]).length,'raw$',(t.match(/\$[^$<]{1,40}\$/g)||[]).length,'**',(t.match(/\*\*/g)||[]).length)}
+console.log('errors',err);await b.close()})()

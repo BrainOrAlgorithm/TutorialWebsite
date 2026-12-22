@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const [w,h] of [[1280,900],[390,844]]){const p=await (await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:1})).newPage();
+for(const id of ['jn-9-cn-b-shizhong-ym1-2026','jn-9-zhongkao-phy-2025']){await p.goto('http://127.0.0.1:8123/#/p/'+id).catch(()=>{});await p.waitForTimeout(2500);
+const r=await p.evaluate(()=>[...document.querySelectorAll('[class*="x-sg"] button')].filter(e=>e.offsetWidth).map(e=>{const s=document.createRange();s.selectNodeContents(e);const a=s.getBoundingClientRect(),c=e.getBoundingClientRect();return [e.textContent,Math.round(a.left-c.left),Math.round(c.right-a.right),Math.round(c.width)]}).filter(x=>x[1]<4||x[2]<4||/[①-⑳]/.test(x[0])).slice(0,8));console.log(w,id,JSON.stringify(r));
+if(w===1280){const s=await p.$('.x-side-sheet');if(s)await s.screenshot({path:'card_'+id+'.png'})}}}await b.close()})()

@@ -1,0 +1,3 @@
+const fs=require('fs'),vm=require('vm');const w={JINAN_PAPERS:[]};w.window=w;for(const f of fs.readdirSync('/home/user/tw-site/papers')){try{vm.runInNewContext(fs.readFileSync('/home/user/tw-site/papers/'+f,'utf8'),w)}catch(e){}}
+const S=require('./sent.js');const out=[];for(const p of w.JINAN_PAPERS.filter(p=>p.subject==='英语')){let a=0,b=0,c=0;for(const s of p.sections){if(!s.translation||/对话/.test(s.title))continue;for(const t of s.translation){a++;const n=S.en(t.en).length;if(n>1){b++;if(n!==S.zh(t.zh).length)c++}}}if(b>a*.15)out.push([p.id,a,b,c])}
+console.log('一行几句的卷子',out.length);console.log(out.map(x=>x.join(' ')).join('\n'));

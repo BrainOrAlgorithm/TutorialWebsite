@@ -1,0 +1,5 @@
+const fs=require("fs"),vm=require("vm"),R="/home/user/tw-site/";const cl=t=>String(t).replace(/<[^>]+>/g,"").replace(/[\s_*$（）()\[\]，。、；：“”"'？！,;:?!]/g,"").toLowerCase();
+for(const f of fs.readdirSync(R+"papers").filter(f=>f.endsWith(".js"))){const c={window:{JINAN_PAPERS:[]},console};vm.createContext(c);try{vm.runInContext(fs.readFileSync(R+"papers/"+f,"utf8"),c)}catch(e){}
+for(const p of c.window.JINAN_PAPERS)for(const s of p.sections||[])for(const q of s.questions||[]){if((q.options||[]).length)continue;const vs=[...new Set([].concat(q.answer||[],q.accept||[]).join("|").split("|").map(cl))].filter(k=>k.length>=2&&k.length<60);
+ const ph=cl(q.placeholder||""),st=String(q.stem||"");for(const k of vs)if(ph.includes(k)){console.log("PH",p.id,q.num,"¦",q.placeholder,"¦",String(q.answer).slice(0,60));break}
+ const m=st.match(/如[:：]?\s?[^，。；如]{1,60}?(?=[）)。；\n]|$)/g)||[];for(const x of m){const a=cl(x.slice(1));if(a.length>=1&&vs.concat(cl(String(q.answer).split("|")[0])).some(k=>k&&(a===k||(a.length>=3&&a.includes(k)&&k.length>=3))))console.log("STEM",p.id,q.num,"¦",x,"¦",String(q.answer).slice(0,60))}}}

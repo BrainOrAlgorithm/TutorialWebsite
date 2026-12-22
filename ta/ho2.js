@@ -1,0 +1,3 @@
+const fs=require('fs');const {R,load}=require('./lib.js');let a=0,b=0,c=[];for(const f of fs.readdirSync(R+'data/vis')){}
+const vm=require('vm');const w={};const x=vm.createContext({window:w});for(const f of fs.readdirSync(R+'papers')){w.JINAN_PAPERS=[];w.EXAM_PAPERS=[];vm.runInContext(fs.readFileSync(R+'papers/'+f,'utf8'),x);for(const P of [].concat(w.JINAN_PAPERS,w.EXAM_PAPERS)){if(P.subject!=='英语'&&!/英语/.test(P.title||''))continue;for(const s of P.sections||[]){if(!(s.type==='writing'||s.type==='essay'||s.modelEssay||s.writingGuide))continue;if(s.handout&&s.writingGuide)a++;else if(s.handout)b++;if(/官方|讲义|满分/.test(s.subtitle||s.title||''))c.push(P.id+'｜'+s.title+'｜'+(s.subtitle||''))}}}
+console.log('作文：讲义+作文指导',a,'只有讲义',b);console.log(c.join('\n'));

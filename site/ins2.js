@@ -1,0 +1,2 @@
+const fs=require("fs"),vm=require("vm"),R="/home/user/tw-site/";for(const f of fs.readdirSync(R+"papers").filter(f=>f.endsWith(".js"))){const c={window:{JINAN_PAPERS:[]},console};vm.createContext(c);try{vm.runInContext(fs.readFileSync(R+"papers/"+f,"utf8"),c)}catch(e){}
+for(const p of c.window.JINAN_PAPERS){if(process.argv[2]&&!p.id.includes(process.argv[2]))continue;for(const s of p.sections||[])console.log(p.id,s.id,"¦",s.title,"¦",s.instruction||"","¦",s.passageTitle||"")}}

@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();await p.goto('http://127.0.0.1:8123/index.html');const [,,A,N]=process.argv;const ids=(await p.evaluate(()=>QC_INDEX.papers.map(x=>x.id))).filter((x,i)=>/math/.test(x)).filter((x,i)=>i%N==A);const o=[];
+for(const id of ids){await p.evaluate(async i=>{await QuanchengExamEngine.openPaper(i);document.querySelector('[data-toggle-all-ana]').click()},id);await p.waitForTimeout(40);
+o.push(...await p.evaluate(id=>[...document.querySelectorAll('.exam-q-card')].filter(c=>/参考作图|参考图/.test(c.textContent)).map(c=>[id,c.dataset.qcardKey.split('__')[1],!!c.querySelector('.ms-fig-svg'),(c.querySelector('.x-stem')||c).textContent.replace(/\s+/g,'').slice(0,46)]),id))}
+console.log(o.length,o.filter(x=>x[2]).length);o.forEach(x=>console.log(x.join(' | ')));await b.close()})()

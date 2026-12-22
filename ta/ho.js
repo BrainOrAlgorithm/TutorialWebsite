@@ -1,0 +1,1 @@
+const {load}=require('./lib.js');for(const i of process.argv.slice(2)){const X=load(i);for(const s of X.P.sections)if(s.handout&&(s.modelEssay||s.writingGuide||s.type==='writing')){console.log('##',i,s.id,s.title,'|',s.subtitle||'');console.log(JSON.stringify(s.handout,null,1).slice(0,2600));console.log('范文:',String(s.modelEssay||(s.questions[0]||{}).answer).slice(0,900))}}

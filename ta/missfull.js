@@ -1,0 +1,1 @@
+const L=require('./lib.js');for(const id of process.argv.slice(2)){const X=L.load(id);const m=L.missing(X);console.log('## '+id);for(const x of m){const n=x.k.split('/q')[1];const q=X.P.sections.flatMap(s=>s.questions||[]).find(q=>String(q.num||q.id)===n);console.log(x.k.replace(/^sec-/,'')+' | '+String(x.en).replace(/\n/g,' ⏎ ')+(q?'  〔'+q.answer+'〕':''))}}

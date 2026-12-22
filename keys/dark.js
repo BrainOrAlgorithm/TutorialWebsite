@@ -1,0 +1,5 @@
+const { chromium } = require('playwright'); const [, , id, ns, w, out] = process.argv;
+(async () => { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: +w, height: 900 }, colorScheme: 'dark' }); p.on('pageerror', (e) => console.log('ERR', e.message));
+  await p.goto('http://127.0.0.1:8123/index.html'); await p.evaluate(() => { document.documentElement.dataset.theme = 'dark'; }); await p.evaluate(async (i) => { await window.QuanchengExamEngine.openPaper(i); document.querySelector('[data-toggle-all-ana]').click(); document.documentElement.dataset.theme = 'dark'; }, id); await p.waitForTimeout(1500); await p.addStyleTag({content:'.x-top,.x-bar,header,footer{position:static!important}'});
+  for (const n of ns.split(',')) { const h = await p.evaluateHandle((n) => [...document.querySelectorAll('.exam-q-card')].find((c) => c.dataset.qcardKey.endsWith('__' + n)), n); await h.asElement().scrollIntoViewIfNeeded(); await p.waitForTimeout(700); await h.asElement().screenshot({ path: `${__dirname}/${out}_${n}.png` }); }
+  await b.close(); })();

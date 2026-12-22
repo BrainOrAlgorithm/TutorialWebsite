@@ -1,0 +1,1 @@
+const {load}=require('./lib.js');for(const id of process.argv.slice(2)){const X=load(id);for(const s of X.P.sections)if(s.handout&&s.writingGuide)for(const p of s.handout.corePoints||[])if(/档|评分/.test(p))console.log(id,p)}

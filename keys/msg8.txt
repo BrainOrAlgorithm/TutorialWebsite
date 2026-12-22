@@ -1,0 +1,4 @@
+英语、数学：进行中的译文核对、看图题和精讲（阶段保存）
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

@@ -1,0 +1,8 @@
+七年级英语译文核对 15 套；全站看图写句、汉译英讲解全部写完
+
+- 核对时同一个词全篇统一译法，删掉原文没有的程度词，补上漏译
+- 看图题：删掉和图不符的“都算对”写法，补上答案缺的标点
+- 精讲已写好的大题不再显示旧讲义；三处合并的句子拆成一句一行
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

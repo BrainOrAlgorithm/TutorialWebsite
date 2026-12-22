@@ -1,0 +1,1 @@
+const {load,missing}=require('./lib.js');for(const i of ['jn-9-zhongkao-eng-2025','jn-9-eng-a-lixia-fin-2026','jn-9-eng-b-licheng-ym1-2026','jn-9-eng-b-gaoxin-ym1-2026']){const X=load(i);console.log('##',i,'缺',missing(X).length);for(const s of X.P.sections)if(/fill/.test(s.id))for(const q of s.questions)console.log(q.num||q.id,q.stemZh)}

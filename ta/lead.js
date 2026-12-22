@@ -1,0 +1,7 @@
+// 找“标题就是答案”的文章，以及中文题干里没去掉的标记
+const fs=require('fs');const {load,R}=require('./lib.js');const N=t=>String(t).replace(/<[^>]+>/g,'').replace(/[’‘]/g,"'").toLowerCase().replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
+for(const f of fs.readdirSync(R+'papers')){if(/math|phy|-cn-|chi|geo|bio|his|che/.test(f))continue;let X;try{X=load(f.replace('.js',''))}catch(e){continue}
+ if(!X||!X.P)try{X=load(f.replace('.js','').replace(/^(jn-\d+)-/,'$1-en-'))}catch(e){continue} if(!X||!X.P||!X.P.sections)continue;const P=X.P;
+ for(const s of P.sections){const ps=String(s.passage||'').split('\n').slice(0,3).map(N),t1=(s.translation||[]).slice(0,1).map(t=>N(t.en));
+  for(const q of s.questions||[]){for(const k of ['stemZh'])if(/\*\*|<u>/.test(q[k]||''))console.log('标记',P.id,s.id,q.num||q.id,q[k].slice(0,80));for(const z of Object.values(q.optionsZh||{}))if(/\*\*/.test(z))console.log('标记',P.id,s.id,q.num||q.id,z);
+   if(/title|标题/i.test(q.stem||'')){const o=(q.options||[]).find(o=>(o.key||String(o)[0])===String(q.answer).trim());if(!o)continue;const v=N(o.text||String(o).replace(/^\s*[A-G]\s*[.．、]?\s*/,''));const hit=[...ps,...t1].find(x=>x&&(x===v||x.replace(/^[a-e] /,'')===v||(v.length>10&&x.length<90&&x.includes(v))));if(hit)console.log('露答案',P.id,s.id,q.num||q.id,'|',o.text,'| 题头行：',JSON.stringify(String(s.passage||'').split('\n').slice(0,3).map(x=>x.slice(0,70))),'| 译1：',(s.translation||[])[0]&&s.translation[0].en.slice(0,70),s.translation&&s.translation[0].heading||'')}}}}

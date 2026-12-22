@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await (await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:1})).newPage();
+await p.goto('http://127.0.0.1:8123/#/p/jn-9-cn-b-shizhong-ym1-2026');await p.waitForTimeout(2500);
+const btn=await p.evaluate(()=>{const e=[...document.querySelectorAll('button')].filter(e=>e.offsetWidth&&/答题卡|题号|\d+\s*\/\s*\d+/.test(e.textContent+(e.getAttribute('aria-label')||'')));e.at(-1).click();return e.map(x=>x.textContent.trim()+'|'+(x.getAttribute('aria-label')||''))});console.log(btn);await p.waitForTimeout(700);
+console.log(await p.evaluate(()=>JSON.stringify([...document.querySelectorAll('.x-sg-n button')].filter(e=>e.offsetWidth).map(e=>{const s=document.createRange();s.selectNodeContents(e);const a=s.getBoundingClientRect(),c=e.getBoundingClientRect();return [e.textContent,Math.round(a.left-c.left),Math.round(c.right-a.right)]}).filter(x=>x[1]<4||x[2]<4||/[①-⑳]/.test(x[0])))));
+await p.screenshot({path:'card_m.png'});await b.close()})()
