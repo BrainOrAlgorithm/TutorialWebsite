@@ -1,0 +1,153 @@
+{
+ "id": "R-040",
+ "unknown": [
+  "Heidi=hˈIdi",
+  "Kimi=kˈɪmi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Hong Kong",
+   "pos": "n.",
+   "key": "hong-kong~3dac1134",
+   "text": "Hong Kong.",
+   "ps": "hˈɑŋ kˌɑŋ .",
+   "file": "audio/w/hong-kong~3dac1134.opus"
+  },
+  {
+   "kind": "w",
+   "w": "won't = will not",
+   "pos": "",
+   "key": "won-t-will-not~7ef3ba7c",
+   "text": "won't, will not.",
+   "ps": "wˈOnt , wɪl nˌɑt .",
+   "file": "audio/w/won-t-will-not~7ef3ba7c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on",
+   "pos": "v. phr.",
+   "key": "get-on",
+   "text": "get on.",
+   "ps": "ɡɛt ˈɔn .",
+   "file": "audio/w/get-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "guzheng",
+   "pos": "n.",
+   "key": "guzheng",
+   "text": "guzheng.",
+   "ps": "ɡˌuʤˈəŋ .",
+   "file": "audio/w/guzheng.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Usually Xu traveled on foot.",
+   "key": "ad46f6f5",
+   "text": "Usually Xu traveled on foot.",
+   "file": "audio/s/R-040/ad46f6f5.opus",
+   "ps": "jˈuʒəwəli ʃjˈu tɹˈævəld ˌɔn fˈʊt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Kimi",
+   "key": "4aecceef",
+   "text": "Kimi.",
+   "file": "audio/s/R-040/4aecceef.opus",
+   "ps": "kˈɪmi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the early 1980s, a huge heat wave turned more than 90 percent of these corals a pale, lifeless white.",
+   "key": "523e45d9",
+   "text": "In the early 1980s, a huge heat wave turned more than 90 percent of these corals a pale, lifeless white.",
+   "file": "audio/s/R-040/523e45d9.opus",
+   "ps": "ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ðən nˈInti pəɹsˈɛnt ʌv ðiz kˈɔɹəlz ɐ pˈAl , lˈIfləs wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Imagine your photo is divided into a three-by-three grid (网格) of boxes.",
+   "key": "44cea7a5",
+   "text": "Imagine your photo is divided into a three-by-three grid of boxes.",
+   "file": "audio/s/R-040/44cea7a5.opus",
+   "ps": "ɪmˈæʤən jʊɹ fˈOTˌO ɪz dəvˈIdᵻd ˈɪntu ɐ θɹˈibIθɹˈi ɡɹˈɪd ʌv bˈɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【9:00—10:30 · Chinese Dough Modelling (面塑)】Learn this traditional skill!",
+   "key": "2671f5e0",
+   "text": "nine o'clock to ten thirty. Chinese Dough Modelling. Learn this traditional skill!",
+   "file": "audio/s/R-040/2671f5e0.opus",
+   "ps": "nˈIn əklˈɑk tə tˈɛn θˈɜɹTi . ʧˌInˈiz dˈO mˈɑdᵊlɪŋ . lˈɜɹn ðɪs tɹədˈɪʃᵊnəl skˈɪl !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Photos of a young tennis player carrying his rackets in a bamboo basket have drawn wide attention online.",
+   "key": "e9b52f1a",
+   "text": "Photos of a young tennis player carrying his rackets in a bamboo basket have drawn wide attention online.",
+   "file": "audio/s/R-040/e9b52f1a.opus",
+   "ps": "fˈOTˌOz ʌv ɐ jˈʌŋ tˈɛnəs plˈAəɹ kˈɛɹiɪŋ hɪz ɹˈækəts ɪn ɐ bˌæmbˈu bˈæskət hæv dɹˈɔn wˈId ətˈɛnʧən ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So next time you see a dandelion, do not just walk past it.",
+   "key": "d9582e84",
+   "text": "So next time you see a dandelion, do not just walk past it.",
+   "file": "audio/s/R-040/d9582e84.opus",
+   "ps": "sˌO nˈɛkst tˈIm ju sˈi ɐ dˈændəlˌIən , dˈu nˌɑt ʤˈʌst wˈɔk pˈæst ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "99% of the bananas we sell and eat today are Cavendish bananas.",
+   "key": "2127f281",
+   "text": "99% of the bananas we sell and eat today are Cavendish bananas.",
+   "file": "audio/s/R-040/2127f281.opus",
+   "ps": "nˈInti nˈIn pəɹsˈɛnt ʌv ðə bənˈænəz wi sˈɛl ænd ˈit tədˈA ɑɹ kˈævəndɪʃ bənˈænəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She took a photo of the cup, finished the tea, and walked back to the counter.",
+   "key": "149e2d56",
+   "text": "She took a photo of the cup, finished the tea, and walked back to the counter.",
+   "file": "audio/s/R-040/149e2d56.opus",
+   "ps": "ʃˌi tˈʊk ɐ fˈOTˌO ʌv ðə kˈʌp , fˈɪnəʃt ðə tˈi , ænd wˈɔkt bˈæk tə ðə kˈWntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "NO!",
+   "key": "58edc501",
+   "text": "NO!",
+   "file": "audio/s/R-040/58edc501.opus",
+   "ps": "nˈO !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most of them said yes, and one girl even shared that she had just finished a science fiction book where aliens planned to attack the earth.",
+   "key": "51518580",
+   "text": "Most of them said yes, and one girl even shared that she had just finished a science fiction book where aliens planned to attack the earth.",
+   "file": "audio/s/R-040/51518580.opus",
+   "ps": "mˈOst ʌv ðˌɛm sˈɛd jˈɛs , ænd wˈʌn ɡˈɜɹl ˈivən ʃˈɛɹd ðæt ʃi hæd ʤˈʌst fˈɪnəʃt ɐ sˈIəns fˈɪkʃən bˈʊk wˌɛɹ ˈAljənz plˈænd tʊ ətˈæk ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Heidi looked surprised.",
+   "key": "8422fcc9",
+   "text": "Heidi looked surprised.",
+   "file": "audio/s/R-040/8422fcc9.opus",
+   "ps": "hˈIdi lˈʊkt səɹpɹˈIzd ."
+  }
+ ]
+}
