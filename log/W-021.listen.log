@@ -1,0 +1,7 @@
+W-021: 146 clips, 144 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-021: clips 146 first 144 other seed 0 left 2
+LEFT w except | except. | Next word. Accept. / Next word, ACCEPT. | 0.167 []
+LEFT w explorer | explorer. | Next word, explore. / Next word, EXPLORER. | 0.0 []
