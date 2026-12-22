@@ -4062,8 +4062,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Where is the ticket from, Charlie?\" Emily asks.",
-          "zh": "“这张彩票是从哪里来的，查理？”艾米丽问。",
+          "en": "\"Where is the ticket from, Charlie?\"",
+          "zh": "“这张彩票是从哪里来的，查理？”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Emily asks.",
+          "zh": "艾米丽问。",
           "words": []
         },
         {

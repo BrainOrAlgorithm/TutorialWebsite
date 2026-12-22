@@ -1519,8 +1519,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Hey there! I'm a detective (侦探).",
-          "zh": "嘿，大家好！我是一名侦探。",
+          "en": "Hey there!",
+          "zh": "嘿，大家好！",
           "words": [
             {
               "w": "Hey there!",
@@ -1528,6 +1528,12 @@ window.JINAN_PAPERS.push({
               "zh": "嘿，你好！（打招呼）"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "I'm a detective (侦探).",
+          "zh": "我是一名侦探。",
+          "words": []
         },
         {
           "para": 3,

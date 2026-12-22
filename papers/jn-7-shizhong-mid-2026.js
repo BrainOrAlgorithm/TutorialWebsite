@@ -657,8 +657,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Why are they so excited?\" I ask.",
-          "zh": "“他们为什么这么激动？”我问。",
+          "en": "\"Why are they so excited?\"",
+          "zh": "“他们为什么这么激动？”",
           "words": [
             {
               "w": "excited",
@@ -666,6 +666,12 @@ window.JINAN_PAPERS.push({
               "zh": "兴奋的；激动的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I ask.",
+          "zh": "我问。",
+          "words": []
         },
         {
           "para": 3,
@@ -1304,8 +1310,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "• What do you think of the computer? Why?",
-          "zh": "你觉得电脑怎么样？为什么？",
+          "en": "• What do you think of the computer?",
+          "zh": "你觉得电脑怎么样？",
           "words": [
             {
               "w": "think of",
@@ -1316,8 +1322,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Mr White: It's really useful. I need it for my work.",
-          "zh": "White 先生：它真的很有用。我工作需要它。",
+          "en": "Why?",
+          "zh": "为什么？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Mr White: It's really useful.",
+          "zh": "White 先生：它真的很有用。",
           "words": [
             {
               "w": "useful",
@@ -1328,14 +1340,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Mrs White: It's quite helpful. I can shop for clothes easily on it.",
-          "zh": "White 太太：它很有帮助。我可以很方便地在电脑上买衣服。",
+          "en": "I need it for my work.",
+          "zh": "我工作需要它。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Mrs White: It's quite helpful.",
+          "zh": "White 太太：它很有帮助。",
           "words": [
             {
               "w": "helpful",
               "pos": "adj.",
               "zh": "有帮助的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I can shop for clothes easily on it.",
+          "zh": "我可以很方便地在电脑上买衣服。",
+          "words": [
             {
               "w": "shop for",
               "pos": "phr.",
@@ -1356,8 +1381,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Annie: Hmm, just OK. But no one plays with me when they are on it.",
-          "zh": "Annie：嗯，还行吧。可是他们用电脑的时候，就没有人陪我玩了。",
+          "en": "Annie: Hmm, just OK.",
+          "zh": "Annie：嗯，还行吧。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "But no one plays with me when they are on it.",
+          "zh": "可是他们用电脑的时候，就没有人陪我玩了。",
           "words": [
             {
               "w": "no one",

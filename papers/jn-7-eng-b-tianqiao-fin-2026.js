@@ -4369,14 +4369,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One morning, his mum said, \"This has to [[53|stop]], Ethan. You're eating far too much sugar.\"",
-          "zh": "一天早上，妈妈说：“Ethan，这种情况必须停止了。你吃的糖实在太多了。”",
+          "en": "One morning, his mum said, \"This has to [[53|stop]], Ethan.",
+          "zh": "一天早上，妈妈说：“Ethan，这种情况必须停止了。",
           "words": [
             {
               "w": "have to",
               "pos": "phr.",
               "zh": "必须；不得不"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You're eating far too much sugar.\"",
+          "zh": "你吃的糖实在太多了。”",
+          "words": [
             {
               "w": "far too much",
               "pos": "phr.",
@@ -4391,8 +4398,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Why? [[54|But]] I love sugar,\" Ethan answered with a bright smile.",
-          "zh": "“为什么？可我就是喜欢糖呀。”Ethan 带着灿烂的笑容回答。",
+          "en": "\"Why?",
+          "zh": "“为什么？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[54|But]] I love sugar,\" Ethan answered with a bright smile.",
+          "zh": "可我就是喜欢糖呀。”Ethan 带着灿烂的笑容回答。",
           "words": [
             {
               "w": "answer",
@@ -4552,8 +4565,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"No, I won't! It's the most terrible thing,\" Ethan said.",
-          "zh": "“不，我不去！那是最可怕的事。”Ethan 说。",
+          "en": "\"No, I won't!",
+          "zh": "“不，我不去！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "It's the most terrible thing,\" Ethan said.",
+          "zh": "那是最可怕的事。”Ethan 说。",
           "words": [
             {
               "w": "terrible",
@@ -4674,8 +4693,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"I don't [[62|agree with]] you!\" Ethan said.",
-          "zh": "“我不同意你的说法！”Ethan 说。",
+          "en": "\"I don't [[62|agree with]] you!\"",
+          "zh": "“我不同意你的说法！”",
           "words": [
             {
               "w": "agree with",
@@ -4683,6 +4702,12 @@ window.JINAN_PAPERS.push({
               "zh": "同意（某人）"
             }
           ]
+        },
+        {
+          "para": 10,
+          "en": "Ethan said.",
+          "zh": "Ethan 说。",
+          "words": []
         },
         {
           "para": 11,
@@ -4703,8 +4728,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "\"That's right. Your dessert will only be yogurt or fresh fruit.\"",
-          "zh": "“没错。以后你的甜点只能是酸奶或新鲜水果。”",
+          "en": "\"That's right.",
+          "zh": "“没错。",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "Your dessert will only be yogurt or fresh fruit.\"",
+          "zh": "以后你的甜点只能是酸奶或新鲜水果。”",
           "words": [
             {
               "w": "dessert",
@@ -4725,14 +4756,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "\"No [[64|sweets]] at all?\" Ethan asked in surprise.",
-          "zh": "“一点甜食都不能吃了吗？”Ethan 惊讶地问。",
+          "en": "\"No [[64|sweets]] at all?\"",
+          "zh": "“一点甜食都不能吃了吗？”",
           "words": [
             {
               "w": "not / no ... at all",
               "pos": "phr.",
               "zh": "一点也不；根本没有"
-            },
+            }
+          ]
+        },
+        {
+          "para": 12,
+          "en": "Ethan asked in surprise.",
+          "zh": "Ethan 惊讶地问。",
+          "words": [
             {
               "w": "in surprise",
               "pos": "phr.",

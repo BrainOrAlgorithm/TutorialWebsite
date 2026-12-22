@@ -146,7 +146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His father, the one behind the tree, is a worker.",
-          "zh": "他的爸爸——站在树后面的那位——是一名工人。",
+          "zh": "他的爸爸——树后面的那位——是一名工人。",
           "words": [
             {
               "w": "behind",
@@ -264,7 +264,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We are good friends.",
-          "zh": "我们都是好朋友。",
+          "zh": "我们是好朋友。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We are all good at music.",
+          "zh": "我们都擅长音乐。",
           "words": [
             {
               "w": "be good at",
@@ -272,12 +278,6 @@ window.JINAN_PAPERS.push({
               "zh": "擅长……"
             }
           ]
-        },
-        {
-          "para": 2,
-          "en": "We are all good at music.",
-          "zh": "我们都擅长音乐。",
-          "words": []
         }
       ],
       "questions": [
@@ -313,6 +313,13 @@ window.JINAN_PAPERS.push({
               "American adj. 美国的；美国人的",
               "America n. 美国"
             ]
+          },
+          "stemZh": "艾伦来自哪里？",
+          "optionsZh": {
+            "A": "美国。",
+            "B": "澳大利亚。",
+            "C": "中国。",
+            "D": "英国。"
           }
         },
         {
@@ -347,7 +354,8 @@ window.JINAN_PAPERS.push({
               "family members 家庭成员",
               "twin n. 双胞胎之一"
             ]
-          }
+          },
+          "stemZh": "小明的全家福照片里有多少人？"
         },
         {
           "id": "23",
@@ -381,6 +389,13 @@ window.JINAN_PAPERS.push({
               "in one's free time 在空闲时间",
               "do some reading 读书；阅读"
             ]
+          },
+          "stemZh": "小明爸爸的爱好是什么？",
+          "optionsZh": {
+            "A": "去钓鱼。",
+            "B": "读点书。",
+            "C": "看电视。",
+            "D": "听音乐。"
           }
         },
         {
@@ -415,6 +430,13 @@ window.JINAN_PAPERS.push({
               "a teacher of Chinese 语文老师",
               "pianist n. 钢琴家"
             ]
+          },
+          "stemZh": "小明妈妈的工作是什么？",
+          "optionsZh": {
+            "A": "一名作家。",
+            "B": "一名老师。",
+            "C": "一名钢琴家。",
+            "D": "一名医生。"
           }
         },
         {
@@ -448,6 +470,13 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sisters' 姐妹们的（以-s结尾复数名词所有格）"
             ]
+          },
+          "stemZh": "可可是谁？",
+          "optionsZh": {
+            "A": "它是艾伦的狗。",
+            "B": "它是小明的猫。",
+            "C": "它是小明妈妈的狗。",
+            "D": "它是小明妹妹们的猫。"
           }
         }
       ]
@@ -550,7 +579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Pigs: They love to play in the mud (泥地).",
-          "zh": "猪——它们喜欢在泥地里玩耍。",
+          "zh": "猪——它们很喜欢在泥地里玩耍。",
           "words": [
             {
               "w": "mud",
@@ -592,7 +621,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Take a small car ride around the farm.",
-          "zh": "乘坐观光小车游览农场。",
+          "zh": "乘坐小车绕农场游览。",
           "words": [
             {
               "w": "take a car ride",
@@ -621,7 +650,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "YOU WILL HAVE A GOOD TIME HERE! — The Green Valley Farm Team",
-          "zh": "你们在这里一定会玩得很开心！——绿谷农场团队",
+          "zh": "你们在这里会玩得很开心！——绿谷农场团队",
           "words": [
             {
               "w": "have a good time",
@@ -663,6 +692,13 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sheep n. 绵羊（单复数同形）"
             ]
+          },
+          "stemZh": "学生们在农场里可以看到什么？",
+          "optionsZh": {
+            "A": "猴子",
+            "B": "鱼",
+            "C": "兔子",
+            "D": "绵羊"
           }
         },
         {
@@ -697,6 +733,13 @@ window.JINAN_PAPERS.push({
               "keep v. 饲养；保持",
               "milk n. 牛奶"
             ]
+          },
+          "stemZh": "农场为什么养奶牛？",
+          "optionsZh": {
+            "A": "为了得到牛奶。",
+            "B": "为了帮忙割草。",
+            "C": "为了用它们的羊毛。",
+            "D": "为了和它们玩耍。"
           }
         },
         {
@@ -731,6 +774,13 @@ window.JINAN_PAPERS.push({
               "ride v. 骑",
               "horse n. 马"
             ]
+          },
+          "stemZh": "在农场里你可以骑哪些动物？",
+          "optionsZh": {
+            "A": "绵羊。",
+            "B": "猪。",
+            "C": "马。",
+            "D": "奶牛。"
           }
         },
         {
@@ -765,6 +815,13 @@ window.JINAN_PAPERS.push({
               "mention v. 提到；说起",
               "pick apples 摘苹果"
             ]
+          },
+          "stemZh": "文中没有提到哪项活动？",
+          "optionsZh": {
+            "A": "喂动物。",
+            "B": "捡鸡蛋。",
+            "C": "摘苹果。",
+            "D": "乘坐小车绕农场游览。"
           }
         },
         {
@@ -799,6 +856,13 @@ window.JINAN_PAPERS.push({
               "take ... with sb. 某人随身携带……",
               "sunglasses n. 太阳镜"
             ]
+          },
+          "stemZh": "学生们需要随身携带什么？",
+          "optionsZh": {
+            "A": "一个包、牛奶和鸡蛋。",
+            "B": "一顶帽子、水和太阳镜。",
+            "C": "一件外套、羊毛和一顶帽子。",
+            "D": "一个瓶子、泥和一个玩具。"
           }
         }
       ]
@@ -824,7 +888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Everyone has one thing he or she likes to do for fun.",
-          "zh": "每个人都有一件自己喜欢做来找乐子的事。",
+          "zh": "每个人都有一件自己喜欢做的、用来消遣的事。",
           "words": [
             {
               "w": "for fun",
@@ -858,7 +922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Others like to play football or go window-shopping where you can see many beautiful things without paying for them.",
-          "zh": "另一些人喜欢踢足球，或者去只逛不买（橱窗购物），那样不用花钱就能欣赏到许多漂亮的东西。",
+          "zh": "另一些人喜欢踢足球，或者去逛商店（只看不买），在那里你不用花钱就能看到许多漂亮的东西。",
           "words": [
             {
               "w": "go window-shopping",
@@ -898,7 +962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I play tennis with all the family.",
-          "zh": "我还和全家人一起打网球。",
+          "zh": "我和全家人一起打网球。",
           "words": [
             {
               "w": "tennis",
@@ -910,13 +974,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I like to collect music books.",
-          "zh": "我喜欢收藏音乐书籍。",
+          "zh": "我喜欢收集音乐书籍。",
           "words": []
         },
         {
           "para": 2,
           "en": "I also collect musical instruments (乐器) from China like erhu, dizi, xiao, suona and pipa.",
-          "zh": "我还收藏来自中国的乐器，如二胡、笛子、箫、唢呐和琵琶。",
+          "zh": "我还收集来自中国的乐器，如二胡、笛子、箫、唢呐和琵琶。",
           "words": [
             {
               "w": "musical instrument",
@@ -946,7 +1010,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I like to go and see my brother in the state (州) of Alaska where fishing is wonderful.",
-          "zh": "我喜欢去阿拉斯加州看望我的兄弟，那里的钓鱼体验棒极了。",
+          "zh": "我喜欢去阿拉斯加州看望我的兄弟，在那里钓鱼棒极了。",
           "words": [
             {
               "w": "state",
@@ -1006,6 +1070,13 @@ window.JINAN_PAPERS.push({
               "collect v. 收集；收藏",
               "go window-shopping 逛橱窗（只看不买）"
             ]
+          },
+          "stemZh": "这篇文章没有谈到哪种爱好？",
+          "optionsZh": {
+            "A": "收集邮票。",
+            "B": "打网球。",
+            "C": "拉二胡。",
+            "D": "去逛商店（只看不买）。"
           }
         },
         {
@@ -1040,6 +1111,13 @@ window.JINAN_PAPERS.push({
               "favourite adj. 最喜爱的",
               "fish v. 钓鱼；捕鱼"
             ]
+          },
+          "stemZh": "作者最喜欢的爱好是什么？",
+          "optionsZh": {
+            "A": "和他的儿子一起打高尔夫。",
+            "B": "在河边钓鱼。",
+            "C": "收集中国乐器。",
+            "D": "收集故事书。"
           }
         },
         {
@@ -1074,6 +1152,13 @@ window.JINAN_PAPERS.push({
               "musical instrument 乐器",
               "piano n. 钢琴"
             ]
+          },
+          "stemZh": "哪种乐器不是来自中国的？",
+          "optionsZh": {
+            "A": "二胡。",
+            "B": "笛子。",
+            "C": "琵琶。",
+            "D": "钢琴。"
           }
         },
         {
@@ -1107,6 +1192,13 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "take a boat = by boat 乘船"
             ]
+          },
+          "stemZh": "作者怎样去那条小河钓鱼？",
+          "optionsZh": {
+            "A": "乘船。",
+            "B": "骑自行车。",
+            "C": "步行。",
+            "D": "乘汽车。"
           }
         },
         {
@@ -1141,6 +1233,13 @@ window.JINAN_PAPERS.push({
               "title n. 标题",
               "hobby n. 业余爱好（复数 hobbies）"
             ]
+          },
+          "stemZh": "哪一个是这篇文章的最佳标题？",
+          "optionsZh": {
+            "A": "钓鱼——我最喜欢的爱好",
+            "B": "爱好",
+            "C": "中国乐器",
+            "D": "阿拉斯加的乐趣"
           }
         }
       ]
@@ -1184,7 +1283,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "②Sometimes your children may not like reading, then you must help them with their reading.",
-          "zh": "②有时你的孩子可能不喜欢阅读，那么你必须帮助他们培养阅读习惯。",
+          "zh": "②有时你的孩子可能不喜欢阅读，那么你必须在阅读方面帮助他们。",
           "words": [
             {
               "w": "help sb. with sth.",
@@ -1214,7 +1313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But how to help them?",
-          "zh": "但具体该如何帮他们呢？",
+          "zh": "但该如何帮他们呢？",
           "words": []
         },
         {
@@ -1298,7 +1397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Listen to their interesting things or difficult subjects at school.",
-          "zh": "倾听他们在学校的趣事或觉得困难的学科。",
+          "zh": "听他们讲学校里有趣的事或难学的学科。",
           "words": [
             {
               "w": "subject",
@@ -1369,6 +1468,13 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "as parents 作为父母"
             ]
+          },
+          "stemZh": "这篇文章是写给谁的？",
+          "optionsZh": {
+            "A": "孩子。",
+            "B": "父母。",
+            "C": "老师。",
+            "D": "同学。"
           }
         },
         {
@@ -1403,6 +1509,13 @@ window.JINAN_PAPERS.push({
               "stop sb. from doing sth. 阻止某人做某事",
               "read to sb. 读给某人听"
             ]
+          },
+          "stemZh": "在阅读方面，父母可以做什么来帮助孩子？",
+          "optionsZh": {
+            "A": "阻止孩子看报纸。",
+            "B": "让孩子大量看电视。",
+            "C": "带孩子去图书馆。",
+            "D": "为孩子读所有的书。"
           }
         },
         {
@@ -1437,6 +1550,13 @@ window.JINAN_PAPERS.push({
               "had better (not) do sth. 最好（不要）做某事",
               "do nothing 什么也不做"
             ]
+          },
+          "stemZh": "当孩子觉得自己的校园生活很无聊时，父母最好不要______。",
+          "optionsZh": {
+            "A": "去学校拜访",
+            "B": "给老师打电话",
+            "C": "什么都不做",
+            "D": "倾听他们"
           }
         },
         {
@@ -1471,6 +1591,13 @@ window.JINAN_PAPERS.push({
               "main idea 主旨大意",
               "school life 校园生活"
             ]
+          },
+          "stemZh": "这篇文章的主旨大意是什么？",
+          "optionsZh": {
+            "A": "学校里有趣的事。",
+            "B": "孩子为什么不喜欢阅读。",
+            "C": "如何打电话与老师交流。",
+            "D": "父母如何在校园生活方面帮助孩子。"
           }
         },
         {
@@ -1509,7 +1636,8 @@ window.JINAN_PAPERS.push({
               "organize v. 组织；构篇",
               "paragraph n. 段落"
             ]
-          }
+          },
+          "stemZh": "这篇文章的结构是怎样的？（①=第 1 段，②=第 2 段，……）"
         }
       ]
     },
@@ -1527,31 +1655,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "My father loves playing football too."
+          "text": "My father loves playing football too.",
+          "zh": "我爸爸也很喜欢踢足球。"
         },
         {
           "key": "B",
-          "text": "My parents and I all love this city."
+          "text": "My parents and I all love this city.",
+          "zh": "我和父母都很喜欢这座城市。"
         },
         {
           "key": "C",
-          "text": "I live in Shanghai with my parents."
+          "text": "I live in Shanghai with my parents.",
+          "zh": "我和父母一起住在上海。"
         },
         {
           "key": "D",
-          "text": "My parents teach English in the same school."
+          "text": "My parents teach English in the same school.",
+          "zh": "我父母在同一所学校教英语。"
         },
         {
           "key": "E",
-          "text": "He loves reading."
+          "text": "He loves reading.",
+          "zh": "他很喜欢阅读。"
         },
         {
           "key": "F",
-          "text": "After class my father often plays football with his students."
+          "text": "After class my father often plays football with his students.",
+          "zh": "课后我爸爸经常和他的学生一起踢足球。"
         },
         {
           "key": "G",
-          "text": "I like living in Shanghai too."
+          "text": "I like living in Shanghai too.",
+          "zh": "我也喜欢住在上海。"
         }
       ],
       "translation": [
@@ -1642,7 +1777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He likes them, and they like him too.",
-          "zh": "他喜欢他们，他们也很喜欢他。",
+          "zh": "他喜欢他们，他们也喜欢他。",
           "words": []
         },
         {
@@ -1690,7 +1825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[45|He loves reading.]]",
-          "zh": "他喜欢阅读。",
+          "zh": "他很喜欢阅读。",
           "words": []
         },
         {
@@ -1882,7 +2017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Nick: [[48|No, he isn't.]] He's my cousin.",
-          "zh": "尼克：不，他不是。他是我的表哥/堂弟。",
+          "zh": "尼克：不，他不是。他是我的堂兄弟（或表兄弟）。",
           "words": [
             {
               "w": "cousin",
@@ -1972,6 +2107,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "a photo of one's family 全家福照片"
             ]
+          },
+          "optionsZh": {
+            "A": "它是什么颜色的？",
+            "B": "这是什么？",
+            "C": "这是一张照片吗？",
+            "D": "它在哪里？"
           }
         },
         {
@@ -2005,6 +2146,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "little sister 小妹妹"
             ]
+          },
+          "optionsZh": {
+            "A": "她是谁？",
+            "B": "她长什么样？",
+            "C": "这个女孩身体好吗？",
+            "D": "她是你的姐妹吗？"
           }
         },
         {
@@ -2038,6 +2185,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cousin n. 堂兄弟/姐妹；表兄弟/姐妹"
             ]
+          },
+          "optionsZh": {
+            "A": "是的，他是。",
+            "B": "不，他不是。",
+            "C": "我不知道。",
+            "D": "这是我的兄弟。"
           }
         },
         {
@@ -2071,6 +2224,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "What's his name? 他叫什么名字？"
             ]
+          },
+          "optionsZh": {
+            "A": "他是马库斯吗？",
+            "B": "他的电话号码是多少？",
+            "C": "这是马库斯的照片吗？",
+            "D": "他叫什么名字？"
           }
         },
         {
@@ -2104,6 +2263,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "spell v. 拼写"
             ]
+          },
+          "optionsZh": {
+            "A": "你爸爸在哪里？",
+            "B": "你能拼写一下吗？",
+            "C": "你是怎么知道这个的？",
+            "D": "我能拼写他的名字。"
           }
         }
       ]
@@ -2143,7 +2308,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I have a (n) [[51|good]] family.",
-          "zh": "我有一个美满和睦的家庭。",
+          "zh": "我有一个好家庭。",
           "words": []
         },
         {
@@ -2185,7 +2350,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And it is [[55|quiet]] and clean.",
-          "zh": "而且这里安静又整洁。",
+          "zh": "而且这里安静又干净。",
           "words": [
             {
               "w": "quiet",
@@ -2221,7 +2386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We can also [[57|exercise]] because there are good gyms.",
-          "zh": "我们还可以锻炼身体，因为这里有很棒的健身房。",
+          "zh": "我们还可以锻炼身体，因为这里有很好的健身房。",
           "words": [
             {
               "w": "gym",
@@ -2244,7 +2409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I have some new [[58|friends]] there.",
-          "zh": "我在那里结交了一些新朋友。",
+          "zh": "我在那里有一些新朋友。",
           "words": []
         },
         {
@@ -2333,7 +2498,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[63|Their]] classes are interesting.",
-          "zh": "他们的课非常有趣。",
+          "zh": "他们的课很有趣。",
           "words": []
         },
         {
@@ -2381,7 +2546,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That's all for now.",
-          "zh": "今天就说到这里。",
+          "zh": "我先说到这里。",
           "words": []
         },
         {
@@ -2423,6 +2588,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "each other 互相；彼此"
             ]
+          },
+          "optionsZh": {
+            "A": "最后的",
+            "B": "中间的",
+            "C": "好的",
+            "D": "老的；旧的"
           }
         },
         {
@@ -2456,6 +2627,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "live in 居住在……"
             ]
+          },
+          "optionsZh": {
+            "A": "发送；寄",
+            "B": "遇见；见面",
+            "C": "帮助",
+            "D": "居住"
           }
         },
         {
@@ -2489,6 +2666,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "only adv. 仅仅；只"
             ]
+          },
+          "optionsZh": {
+            "A": "姐妹",
+            "B": "兄弟",
+            "C": "孩子",
+            "D": "司机"
           }
         },
         {
@@ -2522,6 +2705,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "because conj. 因为"
             ]
+          },
+          "optionsZh": {
+            "A": "所以",
+            "B": "因为",
+            "C": "但是",
+            "D": "或者"
           }
         },
         {
@@ -2556,6 +2745,12 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的",
               "noise n. 噪音"
             ]
+          },
+          "optionsZh": {
+            "A": "短的；矮的",
+            "B": "长的",
+            "C": "安静的",
+            "D": "黑色的"
           }
         },
         {
@@ -2589,6 +2784,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "take a walk 散步"
             ]
+          },
+          "optionsZh": {
+            "A": "照片",
+            "B": "房子",
+            "C": "事情",
+            "D": "歌曲"
           }
         },
         {
@@ -2623,6 +2824,12 @@ window.JINAN_PAPERS.push({
               "exercise v. 锻炼",
               "gym n. 健身房；体育馆"
             ]
+          },
+          "optionsZh": {
+            "A": "知道",
+            "B": "学习",
+            "C": "锻炼",
+            "D": "吃"
           }
         },
         {
@@ -2656,6 +2863,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "have a lot of fun 玩得很开心"
             ]
+          },
+          "optionsZh": {
+            "A": "朋友",
+            "B": "书",
+            "C": "主意；想法",
+            "D": "帽子"
           }
         },
         {
@@ -2690,6 +2903,12 @@ window.JINAN_PAPERS.push({
               "what else 还有什么别的",
               "else adv. 其他的；别的"
             ]
+          },
+          "optionsZh": {
+            "A": "向后；回原处",
+            "B": "结束；在……上方",
+            "C": "一起",
+            "D": "别的；其他"
           }
         },
         {
@@ -2724,6 +2943,12 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "go hiking 去徒步旅行"
             ]
+          },
+          "optionsZh": {
+            "A": "想要",
+            "B": "回答",
+            "C": "说；讲",
+            "D": "花（时间、钱）"
           }
         },
         {
@@ -2758,6 +2983,12 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "school band 学校乐队"
             ]
+          },
+          "optionsZh": {
+            "A": "找到",
+            "B": "弹奏；玩",
+            "C": "有",
+            "D": "拼写"
           }
         },
         {
@@ -2792,6 +3023,12 @@ window.JINAN_PAPERS.push({
               "come from 来自",
               "think of 想起；认为"
             ]
+          },
+          "optionsZh": {
+            "A": "来自",
+            "B": "和……交谈",
+            "C": "想到；想起",
+            "D": "听；倾听"
           }
         },
         {
@@ -2825,6 +3062,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "kind adj. 和蔼的；友善的"
             ]
+          },
+          "optionsZh": {
+            "A": "你的；你们的",
+            "B": "他们的",
+            "C": "他的",
+            "D": "她的"
           }
         },
         {
@@ -2858,6 +3101,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "delicious adj. 美味的；可口的"
             ]
+          },
+          "optionsZh": {
+            "A": "整洁的",
+            "B": "正确的",
+            "C": "美味的",
+            "D": "容易的"
           }
         },
         {
@@ -2892,6 +3141,12 @@ window.JINAN_PAPERS.push({
               "practical adj. 实践的；实用的",
               "IT 信息技术"
             ]
+          },
+          "optionsZh": {
+            "A": "办公室",
+            "B": "中心",
+            "C": "课",
+            "D": "名字"
           }
         }
       ]
@@ -2919,7 +3174,8 @@ window.JINAN_PAPERS.push({
               "be from 来自",
               "the UK 英国"
             ]
-          }
+          },
+          "stemZh": "埃拉和艾玛______ (be) 来自英国。"
         },
         {
           "id": "67",
@@ -2938,7 +3194,8 @@ window.JINAN_PAPERS.push({
               "tomato n. 西红柿（复数 tomatoes）",
               "how many 多少（问可数名词数量）"
             ]
-          }
+          },
+          "stemZh": "—你需要多少个______ (tomato)？\n—只要一个。"
         },
         {
           "id": "68",
@@ -2957,7 +3214,8 @@ window.JINAN_PAPERS.push({
               "whose pron. 谁的",
               "piano n. 钢琴"
             ]
-          }
+          },
+          "stemZh": "—这是谁的钢琴？\n—这是我______ (mother)。"
         },
         {
           "id": "69",
@@ -2976,7 +3234,8 @@ window.JINAN_PAPERS.push({
               "really adv. 真正地；非常",
               "like doing sth. 喜欢做某事"
             ]
-          }
+          },
+          "stemZh": "琳达真的______ (like) 阅读。"
         },
         {
           "id": "70",
@@ -2995,7 +3254,8 @@ window.JINAN_PAPERS.push({
               "can't find 找不到",
               "shoe n. 鞋子（常用复数 shoes）"
             ]
-          }
+          },
+          "stemZh": "辛迪，我找不到我的鞋子了。你看见______ (they) 了吗？"
         },
         {
           "id": "71",
@@ -3014,7 +3274,8 @@ window.JINAN_PAPERS.push({
               "need v. 需要",
               "schoolbag n. 书包"
             ]
-          }
+          },
+          "stemZh": "我现在______ (需要) 一个新书包。"
         },
         {
           "id": "72",
@@ -3033,7 +3294,8 @@ window.JINAN_PAPERS.push({
               "son n. 儿子",
               "daughter n. 女儿"
             ]
-          }
+          },
+          "stemZh": "我叔叔有一个______ (儿子) 和一个女儿。"
         },
         {
           "id": "73",
@@ -3052,7 +3314,8 @@ window.JINAN_PAPERS.push({
               "spell v. 拼写",
               "slowly adv. 慢慢地"
             ]
-          }
+          },
+          "stemZh": "你能为我们慢慢地______ (拼写) 你的名字吗？"
         },
         {
           "id": "74",
@@ -3071,7 +3334,8 @@ window.JINAN_PAPERS.push({
               "have great fun 玩得很开心",
               "school show 校园演出"
             ]
-          }
+          },
+          "stemZh": "我们在学校演出中有很大的______ (乐趣)。"
         },
         {
           "id": "75",
@@ -3090,7 +3354,8 @@ window.JINAN_PAPERS.push({
               "classmate n. 同班同学",
               "the same hobby 相同的爱好"
             ]
-          }
+          },
+          "stemZh": "露西和凯特是______ (同班同学)，而且她们有相同的爱好。"
         }
       ]
     },
@@ -3415,7 +3680,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "— ______？\n（下中国象棋）\n— 是的，他是这样。"
+          "stemZh": "— ______？\n（下中国象棋）\n— 是的，他下。"
         },
         {
           "id": "80",
@@ -3539,7 +3804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "My school is big and modern, with a nice library and a large sports field.",
-          "zh": "我的学校又大又现代，有一座漂亮的图书馆和一个大运动场。",
+          "zh": "我的学校又大又现代，有一座不错的图书馆和一个大运动场。",
           "words": [
             {
               "w": "modern",

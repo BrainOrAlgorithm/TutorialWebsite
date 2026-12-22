@@ -1190,14 +1190,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "“I’m the most important animal here. If I don’t crow, the farm will close!” he says loudly.",
-          "zh": "“我是这里最重要的动物。要是我不打鸣，农场就会关门！”他大声说。",
+          "en": "“I’m the most important animal here.",
+          "zh": "“我是这里最重要的动物。",
           "words": [
             {
               "w": "important",
               "pos": "adj.",
               "zh": "重要的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If I don’t crow, the farm will close!” he says loudly.",
+          "zh": "要是我不打鸣，农场就会关门！”他大声说。",
+          "words": [
             {
               "w": "close",
               "pos": "v.",
@@ -1246,8 +1253,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He cries, “Oh no! I didn’t crow. Why is the sun up?”",
-          "zh": "他叫道：“哦，不！我还没打鸣呢。太阳怎么就升起来了？”",
+          "en": "He cries, “Oh no!",
+          "zh": "他叫道：“哦，不！",
           "words": [
             {
               "w": "cry",
@@ -1255,6 +1262,18 @@ window.JINAN_PAPERS.push({
               "zh": "喊叫；哭"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I didn’t crow.",
+          "zh": "我还没打鸣呢。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Why is the sun up?”",
+          "zh": "太阳怎么就升起来了？”",
+          "words": []
         },
         {
           "para": 3,
@@ -1321,8 +1340,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Just then, the smart old horse comes to Henry, “Everyone on the farm has a job. We are all important in different ways.”",
-          "zh": "就在这时，聪明的老马来到 Henry 身边，说：“农场里每个成员都有自己的工作。我们都以不同的方式发挥着重要作用。”",
+          "en": "Just then, the smart old horse comes to Henry, “Everyone on the farm has a job.",
+          "zh": "就在这时，聪明的老马来到 Henry 身边，说：“农场里每个成员都有自己的工作。",
           "words": [
             {
               "w": "just then",
@@ -1338,7 +1357,14 @@ window.JINAN_PAPERS.push({
               "w": "job",
               "pos": "n.",
               "zh": "工作；职责"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We are all important in different ways.”",
+          "zh": "我们都以不同的方式发挥着重要作用。”",
+          "words": [
             {
               "w": "in different ways",
               "pos": "phr.",
@@ -1830,14 +1856,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For example: “You’re great men. But now you’re in a large forest. Finish the tasks (任务) to get out before 8 o’clock!”",
-          "zh": "例如：“你们都是了不起的人。但现在你们身处一片大森林之中。在 8 点之前完成任务，逃出去吧！”",
+          "en": "For example: “You’re great men.",
+          "zh": "例如：“你们都是了不起的人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But now you’re in a large forest.",
+          "zh": "但现在你们身处一片大森林之中。",
           "words": [
             {
               "w": "forest",
               "pos": "n.",
               "zh": "森林"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Finish the tasks (任务) to get out before 8 o’clock!”",
+          "zh": "在 8 点之前完成任务，逃出去吧！”",
+          "words": [
             {
               "w": "finish",
               "pos": "v.",
@@ -1881,8 +1920,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "You can use a riddle (谜语) like: “I have four legs but I don’t walk. You can sit on me to talk.”",
-          "zh": "你可以用这样一个谜语：“我有四条腿，却不会走路。你可以坐在我身上聊天。”",
+          "en": "You can use a riddle (谜语) like: “I have four legs but I don’t walk.",
+          "zh": "你可以用这样一个谜语：“我有四条腿，却不会走路。",
           "words": [
             {
               "w": "riddle",
@@ -1895,6 +1934,12 @@ window.JINAN_PAPERS.push({
               "zh": "腿"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "You can sit on me to talk.”",
+          "zh": "你可以坐在我身上聊天。”",
+          "words": []
         },
         {
           "para": 3,
@@ -4061,14 +4106,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "“I’m on my way to dinner. Do you want to join me?”",
-          "zh": "“我正要去吃晚饭。你想和我一起去吗？”",
+          "en": "“I’m on my way to dinner.",
+          "zh": "“我正要去吃晚饭。",
           "words": [
             {
               "w": "on one's way to",
               "pos": "phr.",
               "zh": "在去……的路上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Do you want to join me?”",
+          "zh": "你想和我一起去吗？”",
+          "words": [
             {
               "w": "join",
               "pos": "v.",
@@ -4078,14 +4130,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "“Yes, I’d love to!” Sarah says [[34|happily]].",
-          "zh": "“好啊，我很乐意！”Sarah 开心地说。",
+          "en": "“Yes, I’d love to!”",
+          "zh": "“好啊，我很乐意！”",
           "words": [
             {
               "w": "I'd love to.",
               "pos": "phr.",
               "zh": "我很乐意。"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sarah says [[34|happily]].",
+          "zh": "Sarah 开心地说。",
+          "words": [
             {
               "w": "happily",
               "pos": "adv.",
@@ -4280,8 +4339,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "“I’m so lucky to be your [[42|friend]]!” Sun Mei says.",
-          "zh": "“能成为你的朋友，我真是太幸运了！”孙梅说。",
+          "en": "“I’m so lucky to be your [[42|friend]]!”",
+          "zh": "“能成为你的朋友，我真是太幸运了！”",
           "words": [
             {
               "w": "lucky",
@@ -4289,6 +4348,12 @@ window.JINAN_PAPERS.push({
               "zh": "幸运的"
             }
           ]
+        },
+        {
+          "para": 9,
+          "en": "Sun Mei says.",
+          "zh": "孙梅说。",
+          "words": []
         },
         {
           "para": 9,
@@ -4377,8 +4442,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "I’ll miss you!” Sun Mei says.",
-          "zh": "我会想你的！”孙梅说。",
+          "en": "I’ll miss you!”",
+          "zh": "我会想你的！”",
           "words": [
             {
               "w": "miss",
@@ -4388,9 +4453,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 11,
+          "en": "Sun Mei says.",
+          "zh": "孙梅说。",
+          "words": []
+        },
+        {
           "para": 12,
-          "en": "“Me too! See you next time.",
-          "zh": "“我也会想你的！下次见。",
+          "en": "“Me too!",
+          "zh": "“我也会想你的！",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "See you next time.",
+          "zh": "下次见。",
           "words": [
             {
               "w": "See you next time.",

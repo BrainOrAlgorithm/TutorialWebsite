@@ -878,7 +878,7 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "heading": true,
           "en": "Tips (提示):",
-          "zh": "温馨提示：",
+          "zh": "提示：",
           "words": [
             {
               "w": "tip",
@@ -1447,7 +1447,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Before visiting the Animal House, please read the rules first.",
-          "zh": "在参观动物之家之前，请先阅读游园规则。",
+          "zh": "在参观动物之家之前，请先阅读规则。",
           "words": [
             {
               "w": "before doing sth",
@@ -2029,7 +2029,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When the sunflower comes to the end of its life, some of the sunflower seeds fall into the soil and grow into sunflowers the next year.",
-          "zh": "当向日葵走到生命的尽头时，一些葵花籽会落进土里，第二年长成新的向日葵。",
+          "zh": "当向日葵走到生命的尽头时，一些葵花籽会落进土里，第二年长成向日葵。",
           "words": [
             {
               "w": "come to the end of",
@@ -3067,7 +3067,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Mei: My new school is very big and beautiful. There are many modern buildings in it.",
-          "zh": "李梅：我的新学校又大又漂亮。学校里有很多现代化的建筑。",
+          "zh": "李梅：我的新学校非常大，也非常漂亮。学校里有很多现代化的建筑。",
           "words": [
             {
               "w": "modern",
@@ -3101,7 +3101,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Mei: The art building, because I like drawing. And next to it is a large sports field.",
-          "zh": "李梅：艺术楼，因为我喜欢画画。艺术楼旁边是一个很大的运动场。",
+          "zh": "李梅：艺术楼，因为我喜欢画画。而且，艺术楼旁边是一个很大的运动场。",
           "words": [
             {
               "w": "art",
@@ -3726,7 +3726,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It is Saturday today and he doesn't [[32|go to school]].",
-          "zh": "今天是星期六，他不用去上学。",
+          "zh": "今天是星期六，他不去上学。",
           "words": [
             {
               "w": "Saturday",
@@ -3960,7 +3960,8 @@ window.JINAN_PAPERS.push({
               "parents 父母",
               "London 伦敦"
             ]
-          }
+          },
+          "stemZh": "我______我的父母住在伦敦。"
         },
         {
           "id": "42",
@@ -3980,7 +3981,8 @@ window.JINAN_PAPERS.push({
               "find 找到",
               "my 我的"
             ]
-          }
+          },
+          "stemZh": "我找不到______ (I) 新帽子。"
         },
         {
           "id": "43",
@@ -4000,7 +4002,8 @@ window.JINAN_PAPERS.push({
               "family 家；家人",
               "Here are… 这是……"
             ]
-          }
+          },
+          "stemZh": "这里______ (be) 两张我家人的照片。"
         },
         {
           "id": "44",
@@ -4025,7 +4028,8 @@ window.JINAN_PAPERS.push({
               "classroom 教室",
               "outside 在……外面"
             ]
-          }
+          },
+          "stemZh": "教室______有一些储物柜。"
         },
         {
           "id": "45",
@@ -4045,7 +4049,8 @@ window.JINAN_PAPERS.push({
               "at the door 在门口",
               "every day 每天"
             ]
-          }
+          },
+          "stemZh": "我的狗每天都在门口______ (greet) 我。"
         },
         {
           "id": "46",
@@ -4065,7 +4070,8 @@ window.JINAN_PAPERS.push({
               "fish 鱼",
               "very much 非常"
             ]
-          }
+          },
+          "stemZh": "这是______ (Lucy) 猫。它非常喜欢鱼。"
         },
         {
           "id": "47",
@@ -4085,7 +4091,8 @@ window.JINAN_PAPERS.push({
               "notice 通知",
               "wall 墙"
             ]
-          }
+          },
+          "stemZh": "我们在墙上张贴______ (notice)。"
         },
         {
           "id": "48",
@@ -4105,7 +4112,8 @@ window.JINAN_PAPERS.push({
               "farm 农场",
               "on the farm 在农场上"
             ]
-          }
+          },
+          "stemZh": "Peter，你在农场里还能______ (see) 什么？"
         },
         {
           "id": "49",
@@ -4125,7 +4133,8 @@ window.JINAN_PAPERS.push({
               "fishing rod 钓鱼竿",
               "father 父亲"
             ]
-          }
+          },
+          "stemZh": "—这是______鱼竿？\n—是我爸爸的。"
         },
         {
           "id": "50",
@@ -4145,7 +4154,8 @@ window.JINAN_PAPERS.push({
               "play chess 下棋",
               "like doing sth. 喜欢做某事"
             ]
-          }
+          },
+          "stemZh": "David 喜欢和他的朋友们下______ (China) 象棋。"
         },
         {
           "id": "51",
@@ -4165,7 +4175,8 @@ window.JINAN_PAPERS.push({
               "funny 有趣的",
               "again 再一次"
             ]
-          }
+          },
+          "stemZh": "这个故事______ (real) 好笑，我想再读一遍。"
         },
         {
           "id": "52",
@@ -4185,7 +4196,8 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "family 家人"
             ]
-          }
+          },
+          "stemZh": "我哥哥（或弟弟）喜欢给我们全家弹______吉他。"
         },
         {
           "id": "53",
@@ -4205,7 +4217,8 @@ window.JINAN_PAPERS.push({
               "laugh 笑",
               "often 经常"
             ]
-          }
+          },
+          "stemZh": "我的英语老师经常让______ (we) 发笑。"
         },
         {
           "id": "54",
@@ -4225,7 +4238,8 @@ window.JINAN_PAPERS.push({
               "go hiking 去远足",
               "I'd love to. 我很乐意。"
             ]
-          }
+          },
+          "stemZh": "—这个星期日你愿意和我一起______ (go) 徒步吗？\n—好的。我很乐意。"
         },
         {
           "id": "55",
@@ -4247,7 +4261,8 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种",
               "delicious 美味的"
             ]
-          }
+          },
+          "stemZh": "食堂是我最喜欢的地方，______那里有很多种美味的食物。"
         }
       ],
       "handout": {
@@ -4363,7 +4378,8 @@ window.JINAN_PAPERS.push({
               "call sb. … 称呼某人为……",
               "can 可以"
             ]
-          }
+          },
+          "stemZh": "你可以叫我 Emma。"
         },
         {
           "id": "60",
@@ -4602,7 +4618,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I love reading, so there are many books in my bookcase.",
-          "zh": "我爱读书，所以我的书架里有很多书。",
+          "zh": "我爱读书，所以我的书柜里有很多书。",
           "words": [
             {
               "w": "love doing sth.",
@@ -4741,7 +4757,7 @@ window.JINAN_PAPERS.push({
               "quote": "The family photo on my bedroom wall shows my parents, my little sister and me."
             },
             {
-              "point": "图中书架和书本 → 爱读书",
+              "point": "图中书柜和书本 → 爱读书",
               "quote": "I love reading, so there are many books in my bookcase."
             },
             {
@@ -4767,7 +4783,7 @@ window.JINAN_PAPERS.push({
           "notes": [
             "这是看图写作：图片是“我”的卧室，要借房间里的东西说出“我”的生活——家人、爱好、学习、作息，而不是机械地罗列家具。",
             "先看清全家福：照片里有四个人——爸爸、妈妈、一个男孩和一个比他小的女孩。范文以男孩的身份写（my parents, my little sister and me）；如果你把自己当作照片里的女孩，就写 my brother。关键是“四口人、一男孩一女孩”要和照片一致。",
-            "图中物品很多（全家福、书架、书桌、书包、篮球、篮球海报、床、夹克、台灯、闹钟），80 词写不下全部：挑最能说明“我的生活”的几样——全家福、书架、书桌、篮球和海报、闹钟；床、夹克、台灯可以不写。",
+            "图中物品很多（全家福、书柜、书桌、书包、篮球、篮球海报、床、夹克、台灯、闹钟），80 词写不下全部：挑最能说明“我的生活”的几样——全家福、书柜、书桌、篮球和海报、闹钟；床、夹克、台灯可以不写。",
             "用“物品 + 方位介词”把位置和生活连起来：on my bedroom wall、in my bookcase、at my desk、under the desk、on the wall。",
             "题目没有给出开头和结尾，邮件格式要自己写全：Dear Mike, 开头，结尾请他回信，落款 Yours, / Li Hua；不得出现真实的人名、校名。"
           ]
@@ -4785,7 +4801,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 2 段 · 主体：借房间介绍生活（6 句）",
-            "content": "全家福 → 家人；书架 → 爱读书；书桌 → 每晚写作业；篮球 + 海报 → 爱打篮球；闹钟 → 每天早起。按“墙上 → 书架 → 书桌 → 桌下 → 床头”的顺序写。",
+            "content": "全家福 → 家人；书柜 → 爱读书；书桌 → 每晚写作业；篮球 + 海报 → 爱打篮球；闹钟 → 每天早起。按“墙上 → 书柜 → 书桌 → 桌下 → 床头”的顺序写。",
             "purpose": "每样东西对应生活的一个方面，既扣住图片，又完成“介绍自己”的任务。"
           },
           {
@@ -4812,8 +4828,8 @@ window.JINAN_PAPERS.push({
             "why": "一句话既描述了图片，又介绍了家人，还用上了方位介词，人物和图片完全一致。"
           },
           {
-            "title": "书架 → 爱读书：用 so 连接爱好和物品",
-            "detail": "满满一书架的书，说明“我”爱读书。用 so 连接因果：I love reading（原因），so there are many books in my bookcase（结果）。love 后面接 doing；“某处有某物”用 there be，books 是复数，用 there are；“在书架里”用 in my bookcase。",
+            "title": "书柜 → 爱读书：用 so 连接爱好和物品",
+            "detail": "满满一书柜的书，说明“我”爱读书。用 so 连接因果：I love reading（原因），so there are many books in my bookcase（结果）。love 后面接 doing；“某处有某物”用 there be，books 是复数，用 there are；“在书柜里”用 in my bookcase。",
             "write": "I love reading, so there are many books in my bookcase.",
             "why": "爱好和图中物品用 so 连起来，书不再是“家具清单”，而是“我”生活的一部分。"
           },
@@ -4850,7 +4866,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "自查：图片信息、方位介词、三单、字数",
-            "detail": "① 图片信息是否用上：全家福（四口人，有一个妹妹）、书架、书桌、篮球和海报、闹钟；② 方位介词：on my bedroom wall、in my bookcase、at my desk、under the desk、on the wall；③ 三单：shows、wakes；④ love / like 后面接 -ing；⑤ 全文 83 词，在 72–88 词之间；⑥ 没有出现真实的人名、校名。",
+            "detail": "① 图片信息是否用上：全家福（四口人，有一个妹妹）、书柜、书桌、篮球和海报、闹钟；② 方位介词：on my bedroom wall、in my bookcase、at my desk、under the desk、on the wall；③ 三单：shows、wakes；④ love / like 后面接 -ing；⑤ 全文 83 词，在 72–88 词之间；⑥ 没有出现真实的人名、校名。",
             "why": "看图作文最怕“和图不一致”和“只列家具”，自查时重点核对这两点。"
           }
         ],
@@ -4861,7 +4877,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "aspect": "内容要点 · 完整切题",
-            "detail": "图中最能说明“我的生活”的物品都用上了，而且每样东西都对应生活的一个方面：全家福 → 四口之家（my parents, my little sister and me）；书架 → 爱读书；书桌 → 每晚写作业；篮球和海报 → 爱打篮球；闹钟 → 每天六点起床。开头回应“Mike 想了解你的生活”，结尾请他回信。"
+            "detail": "图中最能说明“我的生活”的物品都用上了，而且每样东西都对应生活的一个方面：全家福 → 四口之家（my parents, my little sister and me）；书柜 → 爱读书；书桌 → 每晚写作业；篮球和海报 → 爱打篮球；闹钟 → 每天六点起床。开头回应“Mike 想了解你的生活”，结尾请他回信。"
           },
           {
             "aspect": "语言 · 准确而丰富",
@@ -4869,7 +4885,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "aspect": "结构 · 连贯紧凑",
-            "detail": "开头—主体—结尾三段清楚；主体按“墙上的照片 → 书架 → 书桌 → 桌下的篮球和墙上的海报 → 床头的闹钟”的顺序写，also、so、and 让句子衔接自然，不是机械罗列家具。"
+            "detail": "开头—主体—结尾三段清楚；主体按“墙上的照片 → 书柜 → 书桌 → 桌下的篮球和墙上的海报 → 床头的闹钟”的顺序写，also、so、and 让句子衔接自然，不是机械罗列家具。"
           },
           {
             "aspect": "文体 · 格式 · 语气",
@@ -4965,15 +4981,15 @@ window.JINAN_PAPERS.push({
             "zh": "所以；因此",
             "note": "so 引出结果，不和 because 同时用",
             "inEssay": "so there are many books in my bookcase",
-            "inEssayZh": "所以我的书架里有很多书"
+            "inEssayZh": "所以我的书柜里有很多书"
           },
           {
             "w": "bookcase",
             "pos": "n.",
             "zh": "书架；书柜",
-            "note": "“在书架里”用 in the bookcase",
+            "note": "“在书柜里”用 in the bookcase",
             "inEssay": "in my bookcase",
-            "inEssayZh": "在我的书架里"
+            "inEssayZh": "在我的书柜里"
           },
           {
             "w": "do one's homework",
@@ -5044,7 +5060,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I love reading, so there are many books in my bookcase.",
-            "zh": "我爱读书，所以我的书架里有很多书。",
+            "zh": "我爱读书，所以我的书柜里有很多书。",
             "pattern": "I love doing …, so there are / is … + 地点.",
             "note": "用 so 把爱好和房间里的东西连起来。迁移：I love music, so there is a guitar next to my bed."
           },
@@ -5061,7 +5077,7 @@ window.JINAN_PAPERS.push({
             "note": "代词放在 wake 和 up 之间。迁移：My mother wakes me up at half past six every day."
           }
         ],
-        "officialNote": "原参考范文写的是 I live with my parents and my younger brother，而图中全家福里除了爸爸妈妈，是一个男孩和一个比他小的女孩；原文也没有用到篮球海报、闹钟等图片信息，段落之间空行而不缩进。本范文按图片内容逐项介绍：全家福（四口人）、书架、书桌、篮球和海报、闹钟，全文 83 词。",
+        "officialNote": "原参考范文写的是 I live with my parents and my younger brother，而图中全家福里除了爸爸妈妈，是一个男孩和一个比他小的女孩；原文也没有用到篮球海报、闹钟等图片信息，段落之间空行而不缩进。本范文按图片内容逐项介绍：全家福（四口人）、书柜、书桌、篮球和海报、闹钟，全文 83 词。",
         "wordCount": "全文 83 词"
       }
     }

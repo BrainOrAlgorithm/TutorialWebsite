@@ -966,7 +966,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And the dining hall is on the left of the library.",
-          "zh": "餐厅在图书馆的左边。",
+          "zh": "还有，餐厅在图书馆的左边。",
           "words": [
             {
               "w": "dining hall",
@@ -1193,8 +1193,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "看这张思维导图。我们可以在____▲____处填入哪一项？",
           "optionsZh": {
-            "A": "难过的；戴 VR 眼镜",
-            "B": "开心的；上课",
+            "A": "抱歉的；戴 VR 眼镜",
+            "B": "高兴的；上课",
             "C": "伤心的；参观不同的地方",
             "D": "感兴趣的；交朋友"
           }
@@ -1568,7 +1568,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I hope I can have classes in the future classrooms now!",
-          "zh": "我真希望现在就能在未来的教室里上课！",
+          "zh": "我希望现在就能在未来的教室里上课！",
           "words": [
             {
               "w": "hope",
@@ -2453,7 +2453,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We have cows, chickens and two dogs here.",
-          "zh": "这里有奶牛、鸡和两条狗。",
+          "zh": "我们这里有奶牛、鸡和两条狗。",
           "words": [
             {
               "w": "cow",
@@ -3268,12 +3268,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Betty: Wow, that's amazing! [[46|Are the teachers nice?]]",
-          "zh": "Betty：哇，太棒了！老师们好吗？",
+          "zh": "Betty：哇，太棒了！老师们人好吗？",
           "words": [
             {
               "w": "amazing",
               "pos": "adj.",
-              "zh": "令人惊叹的；太棒了"
+              "zh": "令人惊叹的；极好的"
             },
             {
               "w": "nice",
@@ -3314,7 +3314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mark: Of course! I love reading storybooks by the window.",
-          "zh": "Mark：当然！我喜欢在窗边读故事书。",
+          "zh": "Mark：当然！我很喜欢在窗边读故事书。",
           "words": [
             {
               "w": "of course",
@@ -3336,7 +3336,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Betty: Sounds cool. [[48|Do you have any new friends?]]",
-          "zh": "Betty：听起来很酷。你交到新朋友了吗？",
+          "zh": "Betty：听起来很酷。你有新朋友吗？",
           "words": [
             {
               "w": "sound",
@@ -3375,7 +3375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Betty: A farm? [[49|What can you see on the farm?]]",
-          "zh": "Betty：农场？在农场上能看到什么？",
+          "zh": "Betty：农场？在农场上你能看到什么？",
           "words": [
             {
               "w": "farm",
@@ -3532,7 +3532,7 @@ window.JINAN_PAPERS.push({
               "picture n. 照片；图画"
             ]
           },
-          "stemZh": "第 52 空：这是我家的两张漂亮的______。",
+          "stemZh": "第 52 空：这是我家的两个（张/把）漂亮______。",
           "optionsZh": {
             "A": "单元（unit 的复数）",
             "B": "钥匙（key 的复数）",
@@ -3697,7 +3697,7 @@ window.JINAN_PAPERS.push({
               "sheep n. 绵羊"
             ]
           },
-          "stemZh": "第 56 空：那里有五头黑白相间的奶牛、三只白色的______、十只鸡和六只棕色的鸭子。",
+          "stemZh": "第 56 空：那里有五头黑白相间的奶牛、三只（匹）白色的______、十只鸡和六只棕色的鸭子。",
           "optionsZh": {
             "A": "马（horse 的复数）",
             "B": "猫（cat 的复数）",
@@ -3780,7 +3780,7 @@ window.JINAN_PAPERS.push({
               "listen to music 听音乐"
             ]
           },
-          "stemZh": "第 58 空：我喜欢和叔叔待在一起，______我们经常一起听音乐、讲笑话！",
+          "stemZh": "第 58 空：我喜欢和叔叔待在一起，______我们通常一起听音乐、讲笑话！",
           "optionsZh": {
             "A": "或者；否则",
             "B": "在……之前",
@@ -3822,7 +3822,7 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至"
             ]
           },
-          "stemZh": "第 59 空：我爸爸喜欢读书，我妈妈______喜欢读书。",
+          "stemZh": "第 59 空：我爸爸喜欢读书，我妈妈______喜欢。",
           "optionsZh": {
             "A": "别的；其他的",
             "B": "也",
@@ -3990,7 +3990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He has a big farm [[54|with]] green grass.",
-          "zh": "他有一个长满绿草的大农场。",
+          "zh": "他有一个带有绿草的大农场。",
           "words": [
             {
               "w": "with",
@@ -4104,7 +4104,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I like spending time with my uncle [[58|because]] we usually listen to music and tell jokes together!",
-          "zh": "我喜欢和叔叔待在一起，因为我们经常一起听音乐、讲笑话！",
+          "zh": "我喜欢和叔叔待在一起，因为我们通常一起听音乐、讲笑话！",
           "words": [
             {
               "w": "spend time with",
@@ -4114,7 +4114,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "usually",
               "pos": "adv.",
-              "zh": "通常；经常"
+              "zh": "通常"
             },
             {
               "w": "listen to",
@@ -4213,7 +4213,8 @@ window.JINAN_PAPERS.push({
               "guide n. 导游",
               "museum n. 博物馆"
             ]
-          }
+          },
+          "stemZh": "导游带______ (we) 四处参观这座漂亮的博物馆。"
         },
         {
           "id": "62",
@@ -4232,7 +4233,8 @@ window.JINAN_PAPERS.push({
               "a pair of 一副；一双",
               "glasses n. 眼镜"
             ]
-          }
+          },
+          "stemZh": "我哥哥（弟弟）的书桌上______ (be) 一副眼镜。"
         },
         {
           "id": "63",
@@ -4251,7 +4253,8 @@ window.JINAN_PAPERS.push({
               "country n. 国家",
               "different adj. 不同的"
             ]
-          }
+          },
+          "stemZh": "我们学校的学生来自不同的______ (country)。"
         },
         {
           "id": "64",
@@ -4271,7 +4274,8 @@ window.JINAN_PAPERS.push({
               "clean v. 打扫",
               "after school 放学后"
             ]
-          }
+          },
+          "stemZh": "放学后我们需要______ (clean) 我们的教室。"
         },
         {
           "id": "65",
@@ -4290,7 +4294,8 @@ window.JINAN_PAPERS.push({
               "each of ……中的每一个",
               "bicycle n. 自行车"
             ]
-          }
+          },
+          "stemZh": "我们家每个人都______ (have) 一辆不错的自行车。"
         },
         {
           "id": "66",
@@ -4310,7 +4315,8 @@ window.JINAN_PAPERS.push({
               "brush one's teeth 刷牙",
               "twice adv. 两次"
             ]
-          }
+          },
+          "stemZh": "这个______ /lɪtl/ 男孩每天刷两次牙。"
         },
         {
           "id": "67",
@@ -4330,7 +4336,8 @@ window.JINAN_PAPERS.push({
               "write down 写下",
               "notebook n. 笔记本"
             ]
-          }
+          },
+          "stemZh": "把你的______ /mɪ'steɪks/ 记在笔记本里是一个好方法。"
         },
         {
           "id": "69",
@@ -4351,7 +4358,8 @@ window.JINAN_PAPERS.push({
               "lock n./v. 锁",
               "school things 学习用品"
             ]
-          }
+          },
+          "stemZh": "他们把自己的学习用品放在______ (lock) 里。"
         },
         {
           "id": "70",
@@ -4370,7 +4378,8 @@ window.JINAN_PAPERS.push({
               "speak v. 说（语言）",
               "the US 美国"
             ]
-          }
+          },
+          "stemZh": "我妹妹来自美国，但她也______ (speak) 一些中文。"
         },
         {
           "id": "71",
@@ -4389,7 +4398,8 @@ window.JINAN_PAPERS.push({
               "member n. 成员",
               "club n. 俱乐部"
             ]
-          }
+          },
+          "stemZh": "梦想俱乐部里______ (member) 名字，我并不全都知道。"
         },
         {
           "id": "72",
@@ -4408,7 +4418,8 @@ window.JINAN_PAPERS.push({
               "yard n. 院子",
               "apple tree 苹果树"
             ]
-          }
+          },
+          "stemZh": "______ /jɑːd/ 里有多少棵苹果树？"
         },
         {
           "id": "73",
@@ -4428,7 +4439,8 @@ window.JINAN_PAPERS.push({
               "grade n. 年级",
               "Grade 7 七年级"
             ]
-          }
+          },
+          "stemZh": "他们是二______ /ɡreɪd/ 的学生。"
         },
         {
           "id": "74",
@@ -4447,7 +4459,8 @@ window.JINAN_PAPERS.push({
               "cap n. 帽子",
               "cup n. 杯子"
             ]
-          }
+          },
+          "stemZh": "Helen 找不到她的______ /kæp/ 了。"
         },
         {
           "id": "75",
@@ -4467,7 +4480,8 @@ window.JINAN_PAPERS.push({
               "smile n. 微笑",
               "warm adj. 温暖的"
             ]
-          }
+          },
+          "stemZh": "很多人认为她的哥哥（弟弟）非常______ /'hænsəm/，因为他有温暖的笑容。"
         }
       ],
       "handout": {

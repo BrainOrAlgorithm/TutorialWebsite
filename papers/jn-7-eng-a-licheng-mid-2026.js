@@ -3325,8 +3325,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"Does it look great now?\" Mom asks.",
-          "zh": "“它现在看起来很棒吗？”妈妈问。",
+          "en": "\"Does it look great now?\"",
+          "zh": "“它现在看起来很棒吗？”",
           "words": [
             {
               "w": "great",
@@ -3334,6 +3334,12 @@ window.JINAN_PAPERS.push({
               "zh": "很棒的；伟大的"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "Mom asks.",
+          "zh": "妈妈问。",
+          "words": []
         },
         {
           "para": 9,

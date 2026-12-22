@@ -2917,8 +2917,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "40. Hi! My name's Holly.",
-          "zh": "40. 嗨！我叫 Holly。",
+          "en": "40. Hi!",
+          "zh": "40. 嗨！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "My name's Holly.",
+          "zh": "我叫 Holly。",
           "words": []
         },
         {
@@ -3930,8 +3936,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Helen gives [[49|her]] a smile and says, \"Don't be afraid, Lily. Just believe in yourself. You're really good at painting!\"",
-          "zh": "Helen 给她一个微笑，说：“别害怕，Lily。只要相信你自己就好。你画画真的很棒！”",
+          "en": "Helen gives [[49|her]] a smile and says, \"Don't be afraid, Lily.",
+          "zh": "Helen 给她一个微笑，说：“别害怕，Lily。",
           "words": [
             {
               "w": "smile",
@@ -3942,12 +3948,26 @@ window.JINAN_PAPERS.push({
               "w": "be afraid",
               "pos": "phr.",
               "zh": "害怕"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Just believe in yourself.",
+          "zh": "只要相信你自己就好。",
+          "words": [
             {
               "w": "believe in yourself",
               "pos": "phr.",
               "zh": "相信自己"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You're really good at painting!\"",
+          "zh": "你画画真的很棒！”",
+          "words": [
             {
               "w": "be good at",
               "pos": "phr.",

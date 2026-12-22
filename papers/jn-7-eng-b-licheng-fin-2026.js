@@ -4200,14 +4200,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Not knowing [[53|why]], the bird asks the little flower, \"You're going to die. But why are you still so happy?\"",
-          "zh": "小鸟不知道这是为什么，就问小花：“你就要死了，可为什么还这么快乐呢？”",
+          "en": "Not knowing [[53|why]], the bird asks the little flower, \"You're going to die.",
+          "zh": "小鸟不知道这是为什么，就问小花：“你就要死了。",
           "words": [
             {
               "w": "die",
               "pos": "v.",
               "zh": "死；枯死"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But why are you still so happy?\"",
+          "zh": "可你为什么还这么快乐呢？”",
+          "words": [
             {
               "w": "still",
               "pos": "adv.",

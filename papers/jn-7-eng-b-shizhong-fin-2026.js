@@ -1354,14 +1354,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The cow said, \"Not at all! I cross it every day. It only reaches my knees.\"",
-          "zh": "牛说：“一点儿也不深！我每天都过这条河。水只到我的膝盖。”",
+          "en": "The cow said, \"Not at all!",
+          "zh": "牛说：“一点儿也不深！",
           "words": [
             {
               "w": "not at all",
               "pos": "phr.",
               "zh": "一点儿也不"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I cross it every day.",
+          "zh": "我每天都过这条河。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It only reaches my knees.\"",
+          "zh": "水只到我的膝盖。”",
+          "words": [
             {
               "w": "knee",
               "pos": "n.",
@@ -1394,8 +1407,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"The river is very deep. It almost drowned (淹死) me!\"",
-          "zh": "“这条河很深。它差点儿把我淹死！”",
+          "en": "\"The river is very deep.",
+          "zh": "“这条河很深。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It almost drowned (淹死) me!\"",
+          "zh": "它差点儿把我淹死！”",
           "words": [
             {
               "w": "almost",
@@ -1435,8 +1454,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He wanted to go back, but then he remembered what his mother said \"Don't be afraid to try. You'll never know until you test (试验) it yourself.\"",
-          "zh": "他想回去，但这时他想起了妈妈说过的话：“不要害怕尝试。你不亲自试一试，就永远不会知道。”",
+          "en": "He wanted to go back, but then he remembered what his mother said \"Don't be afraid to try.",
+          "zh": "他想回去，但这时他想起了妈妈说过的话：“不要害怕尝试。",
           "words": [
             {
               "w": "go back",
@@ -1452,7 +1471,14 @@ window.JINAN_PAPERS.push({
               "w": "be afraid to do",
               "pos": "phr.",
               "zh": "害怕做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You'll never know until you test (试验) it yourself.\"",
+          "zh": "你不亲自试一试，就永远不会知道。”",
+          "words": [
             {
               "w": "never ... until ...",
               "pos": "phr.",
@@ -4103,14 +4129,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"The rainbow is out!\" she said. \"Let's play football after lunch!\"",
-          "zh": "“彩虹出来了！”她说，“我们午饭后去踢足球吧！”",
+          "en": "\"The rainbow is out!\" she said.",
+          "zh": "“彩虹出来了！”她说。",
           "words": [
             {
               "w": "be out",
               "pos": "phr.",
               "zh": "出来；出现"
-            },
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "\"Let's play football after lunch!\"",
+          "zh": "“我们午饭后去踢足球吧！”",
+          "words": [
             {
               "w": "let's do",
               "pos": "phr.",

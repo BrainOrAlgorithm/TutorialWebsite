@@ -1882,14 +1882,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Could you tell me everything about the books you know, Fei?” Chen Jie, one of Teng Fei’s classmates asks.",
-          "zh": "Fei，你能把你知道的关于这些书的一切都告诉我吗？”Teng Fei 的一位同学 Chen Jie 问道。",
+          "en": "Could you tell me everything about the books you know, Fei?”",
+          "zh": "Fei，你能把你知道的关于这些书的一切都告诉我吗？”",
           "words": [
             {
               "w": "everything",
               "pos": "pron.",
               "zh": "一切；所有事物"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Chen Jie, one of Teng Fei’s classmates asks.",
+          "zh": "Teng Fei 的一位同学 Chen Jie 问道。",
+          "words": [
             {
               "w": "one of",
               "pos": "phr.",
@@ -3831,14 +3838,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "“Come on. Let’s run together,” a boy stops and says to Mike.",
-          "zh": "“加油！我们一起跑吧。”一个男孩停下来对 Mike 说。",
+          "en": "“Come on.",
+          "zh": "“加油！",
           "words": [
             {
               "w": "come on",
               "pos": "phr.",
               "zh": "加油；来吧"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let’s run together,” a boy stops and says to Mike.",
+          "zh": "我们一起跑吧。”一个男孩停下来对 Mike 说。",
+          "words": [
             {
               "w": "stop",
               "pos": "v.",
@@ -3878,8 +3892,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "[[40|Why]] do you want to help me?” Mike asks.",
-          "zh": "你为什么想帮我？”Mike 问道。",
+          "en": "[[40|Why]] do you want to help me?”",
+          "zh": "你为什么想帮我？”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Mike asks.",
+          "zh": "Mike 问道。",
           "words": []
         },
         {

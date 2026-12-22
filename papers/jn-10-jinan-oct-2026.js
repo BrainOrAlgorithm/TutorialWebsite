@@ -954,7 +954,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This new situation gave me the <u>heebie-jeebies</u>—leaving behind familiar faces to go into a world where strangers came from every corner of the Greenville area was a lot to deal with.",
-          "zh": "这一新处境让我紧张不安——离开熟悉的面孔，走进一个陌生人来自 Greenville 地区各个角落的世界，这对我来说实在难以应对。",
+          "zh": "这一新处境让我紧张不安——离开熟悉的面孔，走进一个世界，那里的陌生人来自 Greenville 地区的各个角落，这对我来说实在难以应对。",
           "words": [
             {
               "w": "give sb the heebie-jeebies",
@@ -1720,7 +1720,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Biodegradable (可生物降解的) robotics often falls under the umbrella of soft robotics, which takes ideas from nature.",
-          "zh": "可生物降解机器人技术通常被归入软体机器人学的范畴，而软体机器人学正是从大自然中汲取灵感的。",
+          "zh": "可生物降解机器人技术常常被归入软体机器人学的范畴，而软体机器人学正是从大自然中汲取灵感的。",
           "words": [
             {
               "w": "robotics",
@@ -2365,7 +2365,7 @@ window.JINAN_PAPERS.push({
             "A": "养成健康饮食习惯的小窍门",
             "B": "社交媒体在平衡饮食中的作用",
             "C": "如何避开网上的虚假信息",
-            "D": "社交媒体影响着我们的饮食选择"
+            "D": "社交媒体影响着我们的食物选择"
           }
         }
       ],
@@ -2401,7 +2401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When plates are set on the table, phones, rather than forks, are at the ready.",
-          "zh": "当饭菜端上餐桌时，人们早早拿在手里准备好的是手机，而不是叉子。",
+          "zh": "当饭菜端上餐桌时，准备就绪的是手机，而不是叉子。",
           "words": [
             {
               "w": "plate",
@@ -2664,7 +2664,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Study author Lily Hawkins said, \"We can use social media as a tool to shape each other's eating behaviour within friend groups and improve public health.\"",
-          "zh": "研究报告的作者 Lily Hawkins 说：“我们可以把社交媒体当作一种工具，在朋友圈子里相互影响彼此的饮食行为，进而改善公众健康。”",
+          "zh": "研究报告的作者 Lily Hawkins 说：“我们可以把社交媒体当作一种工具，在朋友圈子里影响彼此的饮食行为，并改善公众健康。”",
           "words": [
             {
               "w": "author",
@@ -3669,7 +3669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Remember that it's okay to make mistakes and learn from them.",
-          "zh": "要记住，犯错误并从中吸取教训，是完全没关系的。",
+          "zh": "要记住，犯错误并从中吸取教训，是没关系的。",
           "words": [
             {
               "w": "make mistakes",
@@ -3745,7 +3745,7 @@ window.JINAN_PAPERS.push({
               "completely adv. 完全地；彻底地"
             ]
           },
-          "stemZh": "然而，她从未______远离它。",
+          "stemZh": "然而，她从未______远离教育。",
           "optionsZh": {
             "A": "最终；终于",
             "B": "完全地；彻底地",
@@ -4000,7 +4000,7 @@ window.JINAN_PAPERS.push({
               "reach v. 到达；送达"
             ]
           },
-          "stemZh": "即使我去离家很远的______，她的便条依然会送到我手里。",
+          "stemZh": "即使我去了离家很远的______，她的便条依然会送到我手中。",
           "optionsZh": {
             "A": "大学；学院（go to college 上大学）",
             "B": "工作（go to work 去上班）",
@@ -4042,7 +4042,7 @@ window.JINAN_PAPERS.push({
               "unchanged adj. 未改变的"
             ]
           },
-          "stemZh": "尽管我换了专业，也改变了对世界的______，……",
+          "stemZh": "尽管我换了专业，对世界的______也变了，……",
           "optionsZh": {
             "A": "习惯（habit 的复数）",
             "B": "看法；观点（view 的复数）",
@@ -4169,7 +4169,7 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物"
             ]
           },
-          "stemZh": "她一边打开它，一边开心地______……",
+          "stemZh": "她一边打开午餐袋，一边开心地______……",
           "optionsZh": {
             "A": "数；计算（count 的过去式）",
             "B": "低声说；耳语（whisper 的过去式）",
@@ -4211,7 +4211,7 @@ window.JINAN_PAPERS.push({
               "unfold v. 展开"
             ]
           },
-          "stemZh": "……很快就______那张手写的餐巾纸。",
+          "stemZh": "……很快就______了那张手写的餐巾纸。",
           "optionsZh": {
             "A": "扔；投（throw 的过去式）",
             "B": "覆盖；遮盖（cover 的过去式）",
@@ -4611,7 +4611,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Lots of napkin notes came after that.",
-          "zh": "从那以后，一张又一张餐巾纸便条接连而来。",
+          "zh": "从那以后，我又收到了许多餐巾纸便条。",
           "words": [
             {
               "w": "lots of",
@@ -5008,7 +5008,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "During the 15-minute break, my classmates and I skip on the playground with a long rope.",
-          "zh": "课间 15 分钟，我和同学们会拿着一根长绳到操场上跳绳。",
+          "zh": "课间 15 分钟，我和同学们会在操场上用一根长绳跳绳。",
           "words": [
             {
               "w": "during",

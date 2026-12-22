@@ -4328,8 +4328,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Could you please help me build a new one?” Lila said.",
-          "zh": "请你帮我做一艘新的，好吗？”莉拉说。",
+          "en": "Could you please help me build a new one?”",
+          "zh": "请你帮我做一艘新的，好吗？”",
           "words": [
             {
               "w": "build",
@@ -4337,6 +4337,12 @@ window.JINAN_PAPERS.push({
               "zh": "做；建造"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Lila said.",
+          "zh": "莉拉说。",
+          "words": []
         },
         {
           "para": 5,

@@ -796,8 +796,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Eyes says, \"I am the best. I help Lily see everything: her family, her books, and the blue sky.\"",
-          "zh": "眼睛说：“我是最棒的。我帮 Lily 看见一切：她的家人、她的书，还有蓝蓝的天空。”",
+          "en": "Eyes says, \"I am the best.",
+          "zh": "眼睛说：“我是最棒的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I help Lily see everything: her family, her books, and the blue sky.\"",
+          "zh": "我帮 Lily 看见一切：她的家人、她的书，还有蓝蓝的天空。”",
           "words": [
             {
               "w": "help sb. do sth.",
@@ -818,14 +824,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Nose says, \"<u>You</u> are wrong. I am the best. I help Lily smell flowers and food.\"",
-          "zh": "鼻子说：“你错了。我才是最棒的。我帮 Lily 闻到花香和食物的味道。”",
+          "en": "Nose says, \"<u>You</u> are wrong.",
+          "zh": "鼻子说：“你错了。",
           "words": [
             {
               "w": "wrong",
               "pos": "adj.",
               "zh": "错误的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I am the best.",
+          "zh": "我才是最棒的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I help Lily smell flowers and food.\"",
+          "zh": "我帮 Lily 闻到花香和食物的味道。”",
+          "words": [
             {
               "w": "smell",
               "pos": "v.",
@@ -835,8 +854,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Ears says, \"No! I am the best. I help Lily hear music, birds, and her friend's voice.\"",
-          "zh": "耳朵说：“不！我才是最棒的。我帮 Lily 听到音乐、鸟叫声，还有她朋友的声音。”",
+          "en": "Ears says, \"No!",
+          "zh": "耳朵说：“不！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I am the best.",
+          "zh": "我才是最棒的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I help Lily hear music, birds, and her friend's voice.\"",
+          "zh": "我帮 Lily 听到音乐、鸟叫声，还有她朋友的声音。”",
           "words": [
             {
               "w": "hear",
@@ -852,8 +883,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Mouth says, \"Stop! I am the best. I help Lily eat, drink, talk, and smile.\"",
-          "zh": "嘴巴说：“停！我才是最棒的。我帮 Lily 吃东西、喝东西、说话和微笑。”",
+          "en": "Mouth says, \"Stop!",
+          "zh": "嘴巴说：“停！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I am the best.",
+          "zh": "我才是最棒的。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I help Lily eat, drink, talk, and smile.\"",
+          "zh": "我帮 Lily 吃东西、喝东西、说话和微笑。”",
           "words": [
             {
               "w": "talk",
@@ -869,14 +912,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Hands says, \"I am very important too! I help Lily write, play, and hug (拥抱) her mom.\"",
-          "zh": "手说：“我也非常重要！我帮 Lily 写字、玩耍，还有拥抱她的妈妈。”",
+          "en": "Hands says, \"I am very important too!",
+          "zh": "手说：“我也非常重要！",
           "words": [
             {
               "w": "important",
               "pos": "adj.",
               "zh": "重要的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I help Lily write, play, and hug (拥抱) her mom.\"",
+          "zh": "我帮 Lily 写字、玩耍，还有拥抱她的妈妈。”",
+          "words": [
             {
               "w": "hug",
               "pos": "v.",
@@ -915,8 +965,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"You are all important. Lily needs all of you.",
-          "zh": "“你们都很重要。Lily 需要你们每一个。",
+          "en": "\"You are all important.",
+          "zh": "“你们都很重要。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Lily needs all of you.",
+          "zh": "Lily 需要你们每一个。",
           "words": [
             {
               "w": "need",
@@ -3856,8 +3912,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Oh, my boy. Who would you like to buy the birthday cake for?\" I ask.",
-          "zh": "“哦，孩子。你想给谁买这个生日蛋糕呢？”我问。",
+          "en": "\"Oh, my boy.",
+          "zh": "“哦，孩子。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Who would you like to buy the birthday cake for?\"",
+          "zh": "你想给谁买这个生日蛋糕呢？”",
           "words": [
             {
               "w": "would like to do sth.",
@@ -3870,6 +3932,12 @@ window.JINAN_PAPERS.push({
               "zh": "为某人买某物"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "I ask.",
+          "zh": "我问。",
+          "words": []
         },
         {
           "para": 6,
@@ -3932,8 +4000,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"Oh, my boy! I'm [[61|your]] mother's friend.",
-          "zh": "“哦，孩子！我是你妈妈的朋友。",
+          "en": "\"Oh, my boy!",
+          "zh": "“哦，孩子！",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "I'm [[61|your]] mother's friend.",
+          "zh": "我是你妈妈的朋友。",
           "words": []
         },
         {

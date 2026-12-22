@@ -1454,7 +1454,7 @@ window.JINAN_PAPERS.push({
               "potato n. 土豆"
             ]
           },
-          "stemZh": "除了________，你在农场上可以看到很多蔬菜。",
+          "stemZh": "你在农场上可以看到很多蔬菜，除了________。",
           "optionsZh": {
             "A": "胡萝卜",
             "B": "西红柿",
@@ -1747,7 +1747,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "“They are wet (湿的).”",
-          "zh": "“它们还湿着呢。”",
+          "zh": "“它们是湿的。”",
           "words": [
             {
               "w": "wet",
@@ -2352,7 +2352,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So try to talk with them and play with them in your free time.",
-          "zh": "所以，空闲时试着和他们聊聊天、一起玩吧。",
+          "zh": "所以，空闲时尽量和他们聊聊天、一起玩吧。",
           "words": [
             {
               "w": "try to do sth",
@@ -2374,7 +2374,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "**Spend time with people**",
-          "zh": "多和别人相处",
+          "zh": "花时间和别人相处",
           "words": [
             {
               "w": "spend time with",
@@ -2387,7 +2387,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To make friends, try to spend time with others.",
-          "zh": "要交朋友，就试着多和别人待在一起。",
+          "zh": "要交朋友，就尽量花时间和别人待在一起。",
           "words": [
             {
               "w": "others",
@@ -2919,7 +2919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Nobody wants to live in a dirty home.",
-          "zh": "没有人想住在脏乱的家里。",
+          "zh": "没有人想住在肮脏的家里。",
           "words": [
             {
               "w": "nobody",
@@ -3208,7 +3208,7 @@ window.JINAN_PAPERS.push({
               "dirty adj. 脏的"
             ]
           },
-          "stemZh": "请选择填入第 21 空的最佳句子：你想要一个舒适的家吗？______没有人想住在脏乱的家里。"
+          "stemZh": "请选择填入第 21 空的最佳句子：你想要一个舒适的家吗？______没有人想住在肮脏的家里。"
         },
         {
           "id": "22",
@@ -3429,7 +3429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Nick: [[28|No, he isn’t.]] He’s my cousin.",
-          "zh": "Nick：不，他不是。他是我的表兄弟。",
+          "zh": "Nick：不，他不是。他是我的堂（表）兄弟。",
           "words": [
             {
               "w": "cousin",
@@ -3612,7 +3612,7 @@ window.JINAN_PAPERS.push({
               "in red 穿红衣服的"
             ]
           },
-          "stemZh": "补全第 28 处对话：Cindy：他是你的兄弟吗？ / Nick：______他是我的表兄弟。",
+          "stemZh": "补全第 28 处对话：Cindy：他是你的兄弟吗？ / Nick：______他是我的堂（表）兄弟。",
           "optionsZh": {
             "A": "是的，他是。",
             "B": "不，他不是。",
@@ -3758,12 +3758,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The Smiths [[31|are]] my new neighbours (邻居).",
-          "zh": "史密斯一家是我的新邻居。",
+          "zh": "Smith 一家是我的新邻居。",
           "words": [
             {
               "w": "the Smiths",
               "pos": "phr.",
-              "zh": "史密斯一家（the + 姓氏复数）"
+              "zh": "Smith 一家（the + 姓氏复数）"
             },
             {
               "w": "neighbour",
@@ -3775,7 +3775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Let me [[32|tell]] you something about them.",
-          "zh": "让我给你讲讲他们的情况吧。",
+          "zh": "让我告诉你一些关于他们的事情吧。",
           "words": [
             {
               "w": "let sb do sth",
@@ -3838,7 +3838,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They’re Mr Smith, Mrs Smith and [[35|their]] son Bill.",
-          "zh": "他们是史密斯先生、史密斯太太和他们的儿子 Bill。",
+          "zh": "他们是 Smith 先生、Smith 太太和他们的儿子 Bill。",
           "words": [
             {
               "w": "Mrs",
@@ -3871,7 +3871,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "both",
-              "pos": "adv.",
+              "pos": "pron.",
               "zh": "两者都"
             }
           ]
@@ -4524,7 +4524,7 @@ window.JINAN_PAPERS.push({
               "math n. 数学"
             ]
           },
-          "stemZh": "第 40 空：但他不喜欢数学。他认为数学与英语______。",
+          "stemZh": "第 40 空：但他不喜欢数学。他认为数学和英语______。",
           "optionsZh": {
             "A": "相似的",
             "B": "有趣的",
@@ -4608,7 +4608,7 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的"
             ]
           },
-          "stemZh": "第 42 空：他还喜欢中国菜，比如川菜、西安菜和广东菜。他说它们______很好吃。",
+          "stemZh": "第 42 空：他还喜欢中国菜，比如川菜、西安菜和广东菜。他说这些菜______很好吃。",
           "optionsZh": {
             "A": "一些",
             "B": "（两者）都",
@@ -4841,7 +4841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You can find a garden with many [[49|kinds]] of flowers in it.",
-          "zh": "你会看到一个花园，里面有许多种花。",
+          "zh": "你可以找到一个花园，里面有许多种花。",
           "words": [
             {
               "w": "garden",
@@ -5042,7 +5042,8 @@ window.JINAN_PAPERS.push({
               "his pron. 他的",
               "name n. 名字"
             ]
-          }
+          },
+          "stemZh": "第 46 空：我有一个好朋友，______ (he) 名字叫 Fu Xing。"
         },
         {
           "id": "47",
@@ -5061,7 +5062,8 @@ window.JINAN_PAPERS.push({
               "the same 相同的；同一个",
               "school n. 学校"
             ]
-          }
+          },
+          "stemZh": "第 47 空：我们在______同一所学校。"
         },
         {
           "id": "48",
@@ -5080,7 +5082,8 @@ window.JINAN_PAPERS.push({
               "interesting adj. 有趣的",
               "interested adj. 感兴趣的"
             ]
-          }
+          },
+          "stemZh": "第 48 空：它真的又漂亮又______ (interest)。"
         },
         {
           "id": "49",
@@ -5100,7 +5103,8 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种类的",
               "garden n. 花园"
             ]
-          }
+          },
+          "stemZh": "第 49 空：你可以找到一个花园，里面有许多______ (kind) 花。"
         },
         {
           "id": "50",
@@ -5122,7 +5126,8 @@ window.JINAN_PAPERS.push({
               "library n. 图书馆",
               "nice adj. 好的；漂亮的"
             ]
-          }
+          },
+          "stemZh": "第 50 空：图书馆不大。______它非常好。"
         },
         {
           "id": "51",
@@ -5142,7 +5147,8 @@ window.JINAN_PAPERS.push({
               "about adv. 大约",
               "book n. 书"
             ]
-          }
+          },
+          "stemZh": "第 51 空：里面大约______ (be) 6000 本书。"
         },
         {
           "id": "52",
@@ -5161,7 +5167,8 @@ window.JINAN_PAPERS.push({
               "work v. 工作",
               "Miss 小姐（对女老师的称呼）"
             ]
-          }
+          },
+          "stemZh": "第 52 空：王老师在图书馆______ (work)。"
         },
         {
           "id": "53",
@@ -5181,7 +5188,8 @@ window.JINAN_PAPERS.push({
               "computer room 电脑室",
               "have classes 上课"
             ]
-          }
+          },
+          "stemZh": "第 53 空：我们也______电脑室里上课。"
         },
         {
           "id": "54",
@@ -5201,7 +5209,8 @@ window.JINAN_PAPERS.push({
               "floor n. 楼层",
               "classroom building 教学楼"
             ]
-          }
+          },
+          "stemZh": "第 54 空：我的教室在教学楼的______ (one) 楼。"
         },
         {
           "id": "55",
@@ -5220,7 +5229,8 @@ window.JINAN_PAPERS.push({
               "would like to do sth 想要做某事",
               "come v. 来"
             ]
-          }
+          },
+          "stemZh": "第 55 空：你愿意______ (come) 我的学校吗？"
         }
       ],
       "handout": {
@@ -5318,7 +5328,8 @@ window.JINAN_PAPERS.push({
                 "书桌"
               ]
             ]
-          }
+          },
+          "stemZh": "看图补全对话：\nA：书在哪里？\nB：______"
         },
         {
           "id": "57",
@@ -5374,7 +5385,8 @@ window.JINAN_PAPERS.push({
                 "这些"
               ]
             ]
-          }
+          },
+          "stemZh": "看图补全对话：\nA：这些是什么？\nB：______"
         },
         {
           "id": "58",
@@ -5472,7 +5484,8 @@ window.JINAN_PAPERS.push({
                 "名"
               ]
             ]
-          }
+          },
+          "stemZh": "看图补全对话：\nA：______\nB：是 Smith。"
         },
         {
           "id": "59",
@@ -5549,7 +5562,8 @@ window.JINAN_PAPERS.push({
                 "女士（后面跟姓）"
               ]
             ]
-          }
+          },
+          "stemZh": "看图补全对话：\nA：你的班主任是谁？\nB：______"
         },
         {
           "id": "60",
@@ -5613,7 +5627,8 @@ window.JINAN_PAPERS.push({
                 "表姐妹；表兄弟；堂姐妹；堂兄弟"
               ]
             ]
-          }
+          },
+          "stemZh": "看图补全对话：\nA：______\nB：是的，她是。"
         }
       ],
       "handout": {
@@ -5967,14 +5982,14 @@ window.JINAN_PAPERS.push({
             "zh": "为某人准备好某物",
             "note": "ready adj. 准备好的；be ready for 为……做好准备",
             "inEssay": "We have a nice room ready for you.",
-            "inEssayZh": "我们已经为你准备好了一个漂亮的房间。"
+            "inEssayZh": "我们已经为你准备好了一个不错的房间。"
           },
           {
             "w": "can't wait to do sth.",
             "pos": "phr.",
             "zh": "迫不及待地要做某事",
             "inEssay": "We can't wait to see you!",
-            "inEssayZh": "我们都盼着早点见到你！"
+            "inEssayZh": "我们迫不及待想见到你！"
           }
         ],
         "keySentences": [
@@ -6010,7 +6025,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "We have a nice room ready for you.",
-            "zh": "我们已经为你准备好了一个漂亮的房间。",
+            "zh": "我们已经为你准备好了一个不错的房间。",
             "pattern": "We have + 名词 + ready for you.",
             "note": "欢迎客人时很地道的一句话。迁移：We have some Chinese food ready for you."
           }
@@ -6028,7 +6043,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm so glad that you will come to China and live with my family.",
-          "zh": "听说你要来中国，还要住在我家，我真是太高兴了。",
+          "zh": "你要来中国，和我的家人住在一起，我真是太高兴了。",
           "words": [
             {
               "w": "glad",
@@ -6192,7 +6207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We have a nice room ready for you.",
-          "zh": "我们已经为你准备好了一个漂亮的房间。",
+          "zh": "我们已经为你准备好了一个不错的房间。",
           "words": [
             {
               "w": "ready",
@@ -6204,7 +6219,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We can't wait to see you!",
-          "zh": "我们都盼着早点见到你！",
+          "zh": "我们迫不及待想见到你！",
           "words": [
             {
               "w": "can't wait to do sth.",

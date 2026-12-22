@@ -1780,8 +1780,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"When a real person does this, his or her nose or face will change shape.\" Chen Shunqing says.",
-          "zh": "“真人这样做的时候，他或她的鼻子或脸会改变形状。”Chen Shunqing 说。",
+          "en": "\"When a real person does this, his or her nose or face will change shape.\"",
+          "zh": "“真人这样做的时候，他或她的鼻子或脸会改变形状。”",
           "words": [
             {
               "w": "change",
@@ -1794,6 +1794,12 @@ window.JINAN_PAPERS.push({
               "zh": "形状"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Chen Shunqing says.",
+          "zh": "Chen Shunqing 说。",
+          "words": []
         },
         {
           "para": 7,

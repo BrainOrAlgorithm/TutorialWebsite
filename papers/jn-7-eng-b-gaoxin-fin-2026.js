@@ -698,14 +698,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Wang Wei: I'm at the theatre in Jinan. Look! The people are performing (表演) shows about Xin Qiji, a great hero from Jinan. The actors are singing loudly and acting perfectly. They wear colorful ancient clothes.",
-          "zh": "Wang Wei：我在济南的剧院里。看！人们正在表演关于辛弃疾的节目，他是济南的一位大英雄。演员们正在大声歌唱，表演得很完美。他们穿着色彩鲜艳的古装。",
+          "en": "Wang Wei: I'm at the theatre in Jinan.",
+          "zh": "Wang Wei：我在济南的剧院里。",
           "words": [
             {
               "w": "theatre",
               "pos": "n.",
               "zh": "剧院"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Look!",
+          "zh": "看！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The people are performing (表演) shows about Xin Qiji, a great hero from Jinan.",
+          "zh": "人们正在表演关于辛弃疾的节目，他是济南的一位大英雄。",
+          "words": [
             {
               "w": "perform",
               "pos": "v.",
@@ -715,12 +728,26 @@ window.JINAN_PAPERS.push({
               "w": "hero",
               "pos": "n.",
               "zh": "英雄"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The actors are singing loudly and acting perfectly.",
+          "zh": "演员们正在大声歌唱，表演得很完美。",
+          "words": [
             {
               "w": "perfectly",
               "pos": "adv.",
               "zh": "完美地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They wear colorful ancient clothes.",
+          "zh": "他们穿着色彩鲜艳的古装。",
+          "words": [
             {
               "w": "ancient",
               "pos": "adj.",
@@ -730,8 +757,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Lily: Wow, I'm planning to take a trip to Jinan next month. What can I do to learn more about the city before the trip?",
-          "zh": "Lily：哇，我正打算下个月去济南旅行。在旅行之前，我能做些什么来更多地了解这座城市呢？",
+          "en": "Lily: Wow, I'm planning to take a trip to Jinan next month.",
+          "zh": "Lily：哇，我正打算下个月去济南旅行。",
           "words": [
             {
               "w": "plan to do sth",
@@ -742,7 +769,14 @@ window.JINAN_PAPERS.push({
               "w": "take a trip",
               "pos": "phr.",
               "zh": "去旅行"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What can I do to learn more about the city before the trip?",
+          "zh": "在旅行之前，我能做些什么来更多地了解这座城市呢？",
+          "words": [
             {
               "w": "learn more about",
               "pos": "phr.",
@@ -752,8 +786,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Wang Wei: How about watching Xin Qiji's show first? The show tells the story of his life and how he protected (保护) our country.",
-          "zh": "Wang Wei：先去看一场辛弃疾的演出怎么样？这场演出讲述了他的生平故事，以及他是如何保卫我们国家的。",
+          "en": "Wang Wei: How about watching Xin Qiji's show first?",
+          "zh": "Wang Wei：先去看一场辛弃疾的演出怎么样？",
           "words": [
             {
               "w": "How about doing sth?",
@@ -764,7 +798,14 @@ window.JINAN_PAPERS.push({
               "w": "show",
               "pos": "n.",
               "zh": "演出；节目"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The show tells the story of his life and how he protected (保护) our country.",
+          "zh": "这场演出讲述了他的生平故事，以及他是如何保卫我们国家的。",
+          "words": [
             {
               "w": "protect",
               "pos": "v.",
@@ -779,14 +820,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Lily: That sounds great. What interesting things can I do in Jinan after I get there?",
-          "zh": "Lily：听起来很棒。到了济南以后，我可以做些什么有趣的事情呢？",
+          "en": "Lily: That sounds great.",
+          "zh": "Lily：听起来很棒。",
           "words": [
             {
               "w": "sound",
               "pos": "v.",
               "zh": "听起来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "What interesting things can I do in Jinan after I get there?",
+          "zh": "到了济南以后，我可以做些什么有趣的事情呢？",
+          "words": [
             {
               "w": "get there",
               "pos": "phr.",
@@ -796,8 +844,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Wang Wei: Jinan is also famous for its culture, long history and local food. You can visit great places like Baotu Spring and Daming Lake. You can also try popular local snacks such as braised pork (把子肉) and oil twists (油旋).",
-          "zh": "Wang Wei：济南还以它的文化、悠久的历史和当地美食而闻名。你可以去参观趵突泉、大明湖这样的好地方。你还可以尝一尝受欢迎的当地小吃，比如把子肉和油旋。",
+          "en": "Wang Wei: Jinan is also famous for its culture, long history and local food.",
+          "zh": "Wang Wei：济南还以它的文化、悠久的历史和当地美食而闻名。",
           "words": [
             {
               "w": "be famous for",
@@ -813,7 +861,20 @@ window.JINAN_PAPERS.push({
               "w": "local",
               "pos": "adj.",
               "zh": "当地的；地方的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "You can visit great places like Baotu Spring and Daming Lake.",
+          "zh": "你可以去参观趵突泉、大明湖这样的好地方。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "You can also try popular local snacks such as braised pork (把子肉) and oil twists (油旋).",
+          "zh": "你还可以尝一尝受欢迎的当地小吃，比如把子肉和油旋。",
+          "words": [
             {
               "w": "such as",
               "pos": "phr.",
@@ -828,8 +889,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Lily: Nice! I can't wait to start my trip.",
-          "zh": "Lily：太好了！我都迫不及待要开始我的旅行了。",
+          "en": "Lily: Nice!",
+          "zh": "Lily：太好了！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "I can't wait to start my trip.",
+          "zh": "我都迫不及待要开始我的旅行了。",
           "words": [
             {
               "w": "can't wait to do sth",
@@ -1088,8 +1155,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Look! Here comes a cute bus.",
-          "zh": "看！一辆可爱的公交车开过来了。",
+          "en": "Look!",
+          "zh": "看！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here comes a cute bus.",
+          "zh": "一辆可爱的公交车开过来了。",
           "words": [
             {
               "w": "Here comes ...",
@@ -1203,14 +1276,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Don't worry! It's very safe.",
-          "zh": "别担心！它非常安全。",
+          "en": "Don't worry!",
+          "zh": "别担心！",
           "words": [
             {
               "w": "worry",
               "pos": "v.",
               "zh": "担心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's very safe.",
+          "zh": "它非常安全。",
+          "words": [
             {
               "w": "safe",
               "pos": "adj.",
@@ -2851,8 +2931,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Suddenly, he had an idea and thought, \"Everyone loves my music. Why don't I play for this cow?\"",
-          "zh": "突然，他想到一个主意，心想：“大家都喜欢我的音乐。我为什么不给这头牛弹一曲呢？”",
+          "en": "Suddenly, he had an idea and thought, \"Everyone loves my music.",
+          "zh": "突然，他想到一个主意，心想：“大家都喜欢我的音乐。",
           "words": [
             {
               "w": "suddenly",
@@ -2863,7 +2943,14 @@ window.JINAN_PAPERS.push({
               "w": "have an idea",
               "pos": "phr.",
               "zh": "想到一个主意"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Why don't I play for this cow?\"",
+          "zh": "我为什么不给这头牛弹一曲呢？”",
+          "words": [
             {
               "w": "Why don't I ...?",
               "pos": "phr.",
@@ -3995,8 +4082,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The rest? I throw it away.",
-          "zh": "剩下的部分呢？我把它扔掉。",
+          "en": "The rest?",
+          "zh": "剩下的部分呢？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I throw it away.",
+          "zh": "我把它扔掉。",
           "words": []
         },
         {
@@ -4706,8 +4799,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Look! Lots of people [[67|are jogging]] along the street now.",
-          "zh": "看！现在许多人正沿着街道慢跑。",
+          "en": "Look!",
+          "zh": "看！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Lots of people [[67|are jogging]] along the street now.",
+          "zh": "现在许多人正沿着街道慢跑。",
           "words": [
             {
               "w": "lots of",

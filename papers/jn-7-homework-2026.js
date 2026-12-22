@@ -187,7 +187,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "“妈妈，幼儿园______什么？会好玩吗？”",
           "optionsZh": {
             "A": "擅长",
-            "B": "……迟到",
+            "B": "迟到；赶不上（be late for school 上学迟到）",
             "C": "像……一样（what is … like? ……是什么样的？）"
           }
         },
@@ -435,7 +435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every year, the new term [[3|comes]] soon.",
-          "zh": "一年一度，新学期很快又要到来了。",
+          "zh": "每年，新学期都很快就会到来。",
           "words": [
             {
               "w": "term",
@@ -532,7 +532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sister's eyes light up.",
-          "zh": "妹妹的眼睛一下子亮了起来。",
+          "zh": "妹妹的眼睛亮了起来。",
           "words": [
             {
               "w": "light up",
@@ -556,7 +556,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Will it be fun?\"",
-          "zh": "好玩吗？”",
+          "zh": "会好玩吗？”",
           "words": [
             {
               "w": "fun",
@@ -1312,7 +1312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Why not [[120|begin]]?\" his brother Frank says.",
-          "zh": "为什么不现在就开始呢？”他的兄弟 Frank 说。",
+          "zh": "为什么不开始呢？”他的兄弟 Frank 说。",
           "words": [
             {
               "w": "why not do sth",
@@ -1351,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After breakfast, the two boys [[123|walk]] to school.",
-          "zh": "早饭后，兄弟俩步行去上学。",
+          "zh": "早饭后，两个男孩步行去上学。",
           "words": [
             {
               "w": "walk to school",
@@ -1462,7 +1462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The two boys are tired (累的) at night and go to bed [[128|early]].",
-          "zh": "晚上兄弟俩都很累，很早就上床睡觉了。",
+          "zh": "晚上两个男孩都很累，很早就上床睡觉了。",
           "words": [
             {
               "w": "tired",
@@ -1501,7 +1501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He is [[130|excellent]].",
-          "zh": "他表现得非常出色。",
+          "zh": "他很出色。",
           "words": [
             {
               "w": "excellent",
@@ -1754,7 +1754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some parents don't ask their kids to help with housework because they want them to spend more time studying.",
-          "zh": "一些家长不让孩子帮忙做家务，因为他们希望孩子花更多的时间学习。",
+          "zh": "一些家长不要求孩子帮忙做家务，因为他们希望孩子花更多的时间学习。",
           "words": [
             {
               "w": "ask sb to do sth",
@@ -2096,7 +2096,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "an"
-          ]
+          ],
+          "stemZh": "第 427 空：他在学校是______优秀的学生。"
         },
         {
           "num": 428,
@@ -2117,7 +2118,8 @@ window.JINAN_PAPERS.push({
             "because",
             "since",
             "as"
-          ]
+          ],
+          "stemZh": "第 428 空：他最喜欢的科目是语文，______他觉得语文很有趣。"
         },
         {
           "num": 429,
@@ -2135,7 +2137,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "writer"
-          ]
+          ],
+          "stemZh": "第 429 空：他将来想当一名______ (write)。"
         },
         {
           "num": 430,
@@ -2153,7 +2156,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "In"
-          ]
+          ],
+          "stemZh": "第 430 空：______课上，George 的语文老师（431）一场写作比赛。"
         },
         {
           "num": 431,
@@ -2171,7 +2175,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "talks"
-          ]
+          ],
+          "stemZh": "第 431 空：（430）课上，George 的语文老师______ (talk) 一场写作比赛。"
         },
         {
           "num": 432,
@@ -2189,7 +2194,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "stories"
-          ]
+          ],
+          "stemZh": "第 432 空：她希望学生们为这次比赛写______ (story)。"
         },
         {
           "num": 433,
@@ -2207,7 +2213,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "interested"
-          ]
+          ],
+          "stemZh": "第 433 空：George 对写作很______ (interest)。"
         },
         {
           "num": 434,
@@ -2225,7 +2232,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "exciting"
-          ]
+          ],
+          "stemZh": "第 434 空：很快，他写了一个______ (excite) 故事，并把它交给了老师。"
         },
         {
           "num": 435,
@@ -2243,7 +2251,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "tells"
-          ]
+          ],
+          "stemZh": "第 435 空：一周后，老师______ (tell) George，他在比赛中获胜了。"
         },
         {
           "num": 436,
@@ -2261,7 +2270,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "him"
-          ]
+          ],
+          "stemZh": "第 436 空：George 的同学们问______ (he) 怎样才能写出一个好故事。"
         },
         {
           "num": 437,
@@ -2280,7 +2290,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "on",
             "this"
-          ]
+          ],
+          "stemZh": "第 437 空：“如果你们______星期天来我家，我就教你们怎么写。”"
         },
         {
           "num": 438,
@@ -2298,7 +2309,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "His"
-          ]
+          ],
+          "stemZh": "第 438 空：______ (he) 同学们很高兴，他们说：“我们都想（439）！”"
         },
         {
           "num": 439,
@@ -2315,7 +2327,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to go"
-          ]
+          ],
+          "stemZh": "第 439 空：（438）同学们很高兴，他们说：“我们都想______ (go)！”"
         },
         {
           "num": 440,
@@ -2333,7 +2346,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "are"
-          ]
+          ],
+          "stemZh": "第 440 空：星期天，George 家里______ (be) 大约二十个孩子。"
         },
         {
           "num": 441,
@@ -2351,7 +2365,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "useful"
-          ]
+          ],
+          "stemZh": "第 441 空：他的同学们认为这个俱乐部对他们很______ (use)。"
         }
       ],
       "handout": {
@@ -2585,7 +2600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "On Sunday, there [[440|are]] (be) about twenty children in George's house.",
-          "zh": "星期天，George 家里来了大约二十个孩子。",
+          "zh": "星期天，George 家里有大约二十个孩子。",
           "words": [
             {
               "w": "there be",
@@ -2804,7 +2819,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They clean the air, cover the soil and stop the wind.",
-          "zh": "它们净化空气、覆盖土壤、阻挡大风。",
+          "zh": "它们净化空气、覆盖土壤、挡住风。",
           "words": [
             {
               "w": "clean",
@@ -3139,7 +3154,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "挡风",
             "inEssay": "stop the wind",
-            "inEssayZh": "阻挡大风"
+            "inEssayZh": "挡住风"
           },
           {
             "w": "take in",
@@ -3178,7 +3193,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "They clean the air, cover the soil and stop the wind.",
-            "zh": "它们净化空气、覆盖土壤、阻挡大风。",
+            "zh": "它们净化空气、覆盖土壤、挡住风。",
             "pattern": "主语 + 动词短语A, 动词短语B and 动词短语C",
             "note": "同一个主语做几件事，用逗号和 and 连起来，句子简洁。迁移：On weekends, I read books, play football and help my mom."
           },
@@ -3279,7 +3294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On September 22nd, we first walked around the campus to learn about the plants at school.",
-          "zh": "9 月 22 日，我们先在校园里四处走走，了解学校里的植物。",
+          "zh": "9 月 22 日，我们先在校园里四处走了走，了解学校里的植物。",
           "words": [
             {
               "w": "first",
@@ -3634,7 +3649,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "四处走走",
             "inEssay": "walked around the campus",
-            "inEssayZh": "在校园里四处走走"
+            "inEssayZh": "在校园里四处走了走"
           },
           {
             "w": "campus",
@@ -3734,7 +3749,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "On September 22nd, we first walked around the campus to learn about the plants at school.",
-            "zh": "9 月 22 日，我们先在校园里四处走走，了解学校里的植物。",
+            "zh": "9 月 22 日，我们先在校园里四处走了走，了解学校里的植物。",
             "pattern": "On + 日期, sb. first did sth. to do sth.",
             "note": "时间 + 顺序词 + 动作 + 不定式表目的，一句话把活动交代清楚。迁移：Last Sunday, we first went to the museum to learn about Chinese history."
           },

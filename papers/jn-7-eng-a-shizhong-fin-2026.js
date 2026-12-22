@@ -2419,8 +2419,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Good luck!\" Tony says.",
-          "zh": "祝你好运！”托尼说。",
+          "en": "Good luck!\"",
+          "zh": "祝你好运！”",
           "words": [
             {
               "w": "good luck",
@@ -2428,6 +2428,12 @@ window.JINAN_PAPERS.push({
               "zh": "祝你好运"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Tony says.",
+          "zh": "托尼说。",
+          "words": []
         },
         {
           "para": 3,

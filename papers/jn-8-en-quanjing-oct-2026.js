@@ -5425,7 +5425,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "num": 71,
-          "stem": "71. Shanghai Zoo's tiger enclosure is packed with visitors, and it's all thanks to ______ cute female Bengal tiger named Hong Tang or Brown Sugar.",
+          "stem": "Shanghai Zoo's tiger enclosure (围场) is packed with visitors, and it's all thanks to ______ cute female Bengal tiger named Hong Tang or Brown Sugar.",
           "answer": "a",
           "analysis": "**① 句子结构**：it's all thanks to + 名词短语（这都多亏了……），空格位于 cute female Bengal tiger 之前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。tiger 是单数可数名词，前面必须有限定词；这里是第一次提到这只老虎，意为“一只名叫红糖的可爱雌性孟加拉虎”，用不定冠词；紧跟的 cute 以辅音音素 /k/ 开头，用 a 不用 an。\n**③ 得出答案**：单数可数名词 + 首次提及 + 辅音音素开头 → a。\n**④ 代入验证**：Shanghai Zoo's tiger enclosure is packed with visitors, and it's all thanks to a cute female Bengal tiger named Hong Tang or Brown Sugar.（上海动物园的老虎围场挤满了游客，这都多亏了一只名叫“红糖”的可爱雌性孟加拉虎。）\n**结论**：官方答案：a。",
           "knowledgePoint": "阅读填空 · 不定冠词 a",
@@ -5441,11 +5441,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "a"
           ],
-          "stemZh": "71. 上海动物园的老虎围场挤满了游客，这全都要归功于______名叫“红糖”（Hong Tang，英文名 Brown Sugar）的可爱雌性孟加拉虎。"
+          "stemZh": "上海动物园的老虎围场挤满了游客，这全都要归功于______名叫“红糖”（Hong Tang，英文名 Brown Sugar）的可爱雌性孟加拉虎。"
         },
         {
           "num": 72,
-          "stem": "72. Born in August 2024, this little tiger has become ______ (popular) animal in the zoo.",
+          "stem": "Born in August 2024, this little tiger has become ______ (popular) animal in the zoo.",
           "answer": "the most popular",
           "analysis": "**① 句子结构**：主干 this little tiger has become + 表语，空格修饰名词 animal，作定语。\n**② 判断形式**：in the zoo 划定了比较范围（动物园里所有的动物，三者以上）→ 用最高级；popular 是多音节形容词，最高级在前面加 most；名词 animal 前没有冠词，形容词最高级前必须加 the。\n**③ 得出答案**：popular → the most popular。\n**④ 代入验证**：Born in August 2024, this little tiger has become the most popular animal in the zoo.（这只出生于 2024 年 8 月的小老虎，已经成为动物园里最受欢迎的动物。）\n**结论**：官方答案：the most popular。",
           "knowledgePoint": "阅读填空 · 形容词最高级",
@@ -5460,11 +5460,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "the most popular"
           ],
-          "stemZh": "72. 这只小老虎出生于 2024 年 8 月，如今已经成为动物园里______ (popular) 的动物。"
+          "stemZh": "这只小老虎出生于 2024 年 8 月，如今已经成为动物园里______ (popular) 的动物。"
         },
         {
           "num": 73,
-          "stem": "73. Thousands of people come every day just ______ (see) her, including tourists from other places!",
+          "stem": "Thousands of people come every day just ______ (see) her, including tourists from other places!",
           "answer": "to see",
           "analysis": "**① 句子结构**：主语 Thousands of people，谓语 come 已经有了，空格不能再作谓语，要用非谓语动词形式。\n**② 判断形式**：人们每天来动物园“是为了看她”，空格表示 come 的目的 → 用动词不定式 to do 作目的状语；just 意为“只是，就是”，放在不定式前。\n**③ 得出答案**：see → to see。\n**④ 代入验证**：Thousands of people come every day just to see her, including tourists from other places!（每天都有成千上万的人专门来看她，其中还有来自外地的游客！）\n**结论**：官方答案：to see。",
           "knowledgePoint": "阅读填空 · 不定式表目的",
@@ -5479,11 +5479,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "to see"
           ],
-          "stemZh": "73. 每天都有成千上万的人专程来______ (see) 她，其中还包括来自外地的游客！"
+          "stemZh": "每天都有成千上万的人专程来______ (see) 她，其中还包括来自外地的游客！"
         },
         {
           "num": 74,
-          "stem": "74. Many visitors say she looks like a big golden cat ______ she is playful and has a sweet face.",
+          "stem": "Many visitors say she looks like a big golden cat ______ she is playful and has a sweet face.",
           "answer": "because",
           "analysis": "**① 句子结构**：空格前 she looks like a big golden cat 和空格后 she is playful and has a sweet face 都是完整的句子，空格要填连词。\n**② 判断形式**：两句的关系：“活泼爱玩、长着一张可爱的脸”是她“看起来像一只金色大猫”的原因 → 填表示原因的连词 because（as、since 也可表示原因）。\n**③ 得出答案**：表原因 → because。\n**④ 代入验证**：Many visitors say she looks like a big golden cat because she is playful and has a sweet face.（许多游客说她看起来像一只金色的大猫，因为她活泼爱玩，还长着一张可爱的脸。）\n**结论**：官方答案：because。",
           "knowledgePoint": "阅读填空 · 原因状语从句 because",
@@ -5501,11 +5501,11 @@ window.JINAN_PAPERS.push({
             "since",
             "as"
           ],
-          "stemZh": "74. 许多游客说她看起来像一只金色的大猫，______她活泼爱玩，还长着一张可爱的脸。"
+          "stemZh": "许多游客说她看起来像一只金色的大猫，______她活泼爱玩，还长着一张可爱的脸。"
         },
         {
           "num": 75,
-          "stem": "75. Her mom ______ (leave) her when she was born, so zookeepers raised her.",
+          "stem": "Her mom ______ (leave) her when she was born, so zookeepers raised her.",
           "answer": "left",
           "analysis": "**① 句子结构**：主语 Her mom 后缺谓语动词，her 是宾语，when she was born 是时间状语。\n**② 判断形式**：when she was born（她出生时）是过去的时间，后半句 zookeepers raised her 也用过去式 → 谓语用一般过去时；leave 是不规则动词，过去式是 left。\n**③ 得出答案**：leave → left。\n**④ 代入验证**：Her mom left her when she was born, so zookeepers raised her.（她出生时妈妈就丢下了她，所以是饲养员们把她养大的。）\n**结论**：官方答案：left。",
           "knowledgePoint": "阅读填空 · 一般过去时（不规则动词 leave）",
@@ -5521,11 +5521,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "left"
           ],
-          "stemZh": "75. 她一出生，妈妈就______ (leave) 她，所以是饲养员们把她养大的。"
+          "stemZh": "她一出生，妈妈就______ (leave) 她，所以是饲养员们把她养大的。"
         },
         {
           "num": 76,
-          "stem": "76. In March, the zoo moved her to a ______ (large) home, so she has more room to play.",
+          "stem": "In March, the zoo moved her to a ______ (large) home, so she has more room to play.",
           "answer": "larger",
           "analysis": "**① 句子结构**：the zoo moved her to a ______ home，空格在 a 和名词 home 之间，作定语。\n**② 判断形式**：so she has more room to play（这样她就有更多的空间玩耍）说明新家比原来的家“更大”，是两者比较 → 用比较级；large 以不发音的 e 结尾，直接加 -r。前面的 a 也说明不能用最高级（最高级前用 the）。\n**③ 得出答案**：large → larger。\n**④ 代入验证**：In March, the zoo moved her to a larger home, so she has more room to play.（三月，动物园把她搬到了一个更大的家，这样她就有更多的玩耍空间了。）\n**结论**：官方答案：larger。",
           "knowledgePoint": "阅读填空 · 形容词比较级",
@@ -5541,11 +5541,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "larger"
           ],
-          "stemZh": "76. 三月，动物园把她搬到了一个______ (large) 的家，这样她就有更多的空间玩耍了。"
+          "stemZh": "三月，动物园把她搬到了一个______ (large) 的家，这样她就有更多的空间玩耍了。"
         },
         {
           "num": 77,
-          "stem": "77. They cleaned up her new home and added fun things for ______ (she) to climb on and explore.",
+          "stem": "They cleaned up her new home and added fun things for ______ (she) to climb on and explore.",
           "answer": "her",
           "analysis": "**① 句子结构**：added fun things for ______ to climb on and explore，空格在介词 for 之后，是 for sb. to do sth. 结构中的 sb.。\n**② 判断形式**：介词后面的人称代词要用宾格；she 的宾格是 her。\n**③ 得出答案**：she → her。\n**④ 代入验证**：They cleaned up her new home and added fun things for her to climb on and explore.（他们打扫了她的新家，还添置了一些好玩的东西供她攀爬和探索。）\n**结论**：官方答案：her。",
           "knowledgePoint": "阅读填空 · 人称代词宾格",
@@ -5561,11 +5561,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "her"
           ],
-          "stemZh": "77. 他们打扫了她的新家，还添置了一些好玩的东西供______ (she) 攀爬和探索。"
+          "stemZh": "他们打扫了她的新家，还添置了一些好玩的东西供______ (she) 攀爬和探索。"
         },
         {
           "num": 78,
-          "stem": "78. Photos and videos of her are shared online ______ (quick).",
+          "stem": "Photos and videos of her are shared online ______ (quick).",
           "answer": "quickly",
           "analysis": "**① 句子结构**：主语 Photos and videos of her，谓语 are shared（一般现在时的被动语态），online 是状语，空格也作状语。\n**② 判断形式**：修饰动词（are shared）要用副词；quick 是形容词，加 -ly 变成副词 quickly。\n**③ 得出答案**：quick → quickly。\n**④ 代入验证**：Photos and videos of her are shared online quickly.（她的照片和视频在网上被迅速分享。）\n**结论**：官方答案：quickly。",
           "knowledgePoint": "阅读填空 · 副词修饰动词",
@@ -5581,11 +5581,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "quickly"
           ],
-          "stemZh": "78. 她的照片和视频在网上被______ (quick) 分享。"
+          "stemZh": "她的照片和视频在网上被______ (quick) 分享。"
         },
         {
           "num": 79,
-          "stem": "79. They attract more visitors to Shanghai Zoo and teach people the ______ (important) of saving endangered animals.",
+          "stem": "They attract more visitors to Shanghai Zoo and teach people the ______ (important) of saving endangered animals.",
           "answer": "importance",
           "analysis": "**① 句子结构**：teach sb. sth.（教某人某事）中，sth. 就是“the ______ of saving endangered animals”，空格位于 the 和 of 之间，作名词中心词。\n**② 判断形式**：the + 名词 + of 结构，需要名词；important（形容词，重要的）→ importance（名词，重要性），把 -ant 变成 -ance。\n**③ 得出答案**：important → importance。\n**④ 代入验证**：They attract more visitors to Shanghai Zoo and teach people the importance of saving endangered animals.（它们吸引了更多游客来到上海动物园，也让人们认识到拯救濒危动物的重要性。）\n**结论**：官方答案：importance。",
           "knowledgePoint": "阅读填空 · 形容词变名词",
@@ -5601,11 +5601,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "importance"
           ],
-          "stemZh": "79. 这些照片和视频吸引了更多游客来到上海动物园，也让人们认识到拯救濒危动物的______ (important)。"
+          "stemZh": "这些照片和视频吸引了更多游客来到上海动物园，也让人们认识到拯救濒危动物的______ (important)。"
         },
         {
           "num": 80,
-          "stem": "80. Everyone ______ (hope) this will help save animals.",
+          "stem": "Everyone ______ (hope) this will help save animals.",
           "answer": "hopes",
           "analysis": "**① 句子结构**：主语 Everyone 后缺谓语动词，this will help save animals 是 hope 的宾语从句。\n**② 判断形式**：全文描述的是现在的情况（is packed、are shared、attract），用一般现在时；不定代词 everyone 作主语时看作单数，谓语用第三人称单数 → hopes。\n**③ 得出答案**：hope → hopes。\n**④ 代入验证**：Everyone hopes this will help save animals.（每个人都希望这能帮助拯救动物。）\n**结论**：官方答案：hopes。",
           "knowledgePoint": "阅读填空 · 主谓一致（不定代词作主语）",
@@ -5621,7 +5621,7 @@ window.JINAN_PAPERS.push({
           "accept": [
             "hopes"
           ],
-          "stemZh": "80. 每个人都______ (hope) 这能帮助拯救动物。"
+          "stemZh": "每个人都______ (hope) 这能帮助拯救动物。"
         }
       ],
       "subtitle": "共10小题，每小题1分，满分10分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",

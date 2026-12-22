@@ -793,7 +793,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"No. You have money,\" says Rose.",
-          "zh": "“不行。您已经有钱了。”Rose 说。",
+          "zh": "“不行。您有钱。”Rose 说。",
           "words": [
             {
               "w": "money",
@@ -856,7 +856,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Today, Rose only uses her magic pen to help poor people.",
-          "zh": "如今，Rose 只用她的神笔帮助穷人。",
+          "zh": "如今，Rose 只把她的神笔用来帮助穷人。",
           "words": [
             {
               "w": "use … to do",
@@ -1291,7 +1291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We are in the same class, too.",
-          "zh": "我们还在同一个班。",
+          "zh": "我们也在同一个班。",
           "words": [
             {
               "w": "same",
@@ -1684,7 +1684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's part of a popular personality (性格) test called MBTI.",
-          "zh": "这是一项名叫 MBTI 的流行性格测试中的内容。",
+          "zh": "这是一项名叫 MBTI 的流行性格测试的一部分。",
           "words": [
             {
               "w": "part of",
@@ -1745,7 +1745,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People are either \"I\" (they are usually quiet) or \"E\" (they are usually outgoing).",
-          "zh": "人要么是“I”型（他们通常比较安静），要么是“E”型（他们通常比较外向）。",
+          "zh": "人要么是“I”型（他们通常很安静），要么是“E”型（他们通常很外向）。",
           "words": [
             {
               "w": "either … or …",
@@ -1772,7 +1772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But sometimes an \"i-person\" looks outgoing.",
-          "zh": "但有时“i 人”看起来也很外向。",
+          "zh": "但有时“i 人”看起来很外向。",
           "words": [
             {
               "w": "look",
@@ -2506,8 +2506,8 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "above",
-              "pos": "adj.",
-              "zh": "上面的；上述的"
+              "pos": "adv.",
+              "zh": "在上面；在上文"
             },
             {
               "w": "happily",
@@ -2824,7 +2824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Eric: [[28|What's in your bag?]]",
-          "zh": "Eric：你包里装的是什么？",
+          "zh": "Eric：你包里有什么？",
           "words": [
             {
               "w": "bag",
@@ -3169,7 +3169,7 @@ window.JINAN_PAPERS.push({
               "river 河"
             ]
           },
-          "stemZh": "第 36 空：______干完农活，Tom 和爷爷常常坐在河边休息。",
+          "stemZh": "第 36 空：干完农活______，Tom 和爷爷常常坐在河边休息。",
           "optionsZh": {
             "A": "在……之前",
             "B": "在……里",
@@ -3213,7 +3213,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 37 空：干了一天农活后，Tom 觉得有点儿（______ little）累，但很开心。",
           "optionsZh": {
-            "A": "一（个）（a little 一点儿）",
+            "A": "一（个）（用在辅音音素开头的词前）",
             "B": "一（个）（用在元音音素开头的词前）",
             "C": "这；那（定冠词）"
           }
@@ -3534,7 +3534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Near the farm, there's a clear river.",
-          "zh": "农场附近有一条清澈的小河。",
+          "zh": "农场附近有一条清澈的河。",
           "words": [
             {
               "w": "near",
@@ -3690,7 +3690,7 @@ window.JINAN_PAPERS.push({
               "lost things 丢失的东西"
             ]
           },
-          "stemZh": "第 39 空：老师和学生们可以来图书馆，向______询问自己丢失的东西。",
+          "stemZh": "第 39 空：老师和学生们可以来图书馆，向______要自己丢失的东西。",
           "optionsZh": {
             "A": "你；你们",
             "B": "她（宾格）",
@@ -3900,7 +3900,7 @@ window.JINAN_PAPERS.push({
               "whose 谁的"
             ]
           },
-          "stemZh": "第 44 空：但是盒子上没有名字。______是它的主人？",
+          "stemZh": "第 44 空：但是盒子上没有名字。它的主人是______呢？",
           "optionsZh": {
             "A": "谁的",
             "B": "谁",
@@ -3942,7 +3942,7 @@ window.JINAN_PAPERS.push({
               "always 总是；一直"
             ]
           },
-          "stemZh": "第 45 空：我身上有一个电话号码。那是吴女士的。你可以______吴女士。",
+          "stemZh": "第 45 空：我身上有一个电话号码。那是吴女士的号码。你可以______吴女士。",
           "optionsZh": {
             "A": "读",
             "B": "帮助",
@@ -4057,12 +4057,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Teachers and students can come to the library and ask [[39|her]] for their lost things.",
-          "zh": "老师和学生们可以来图书馆，向她询问自己丢失的东西。",
+          "zh": "老师和学生们可以来图书馆，向她要自己丢失的东西。",
           "words": [
             {
               "w": "ask sb for sth",
               "pos": "phr.",
-              "zh": "向某人要 / 询问某物"
+              "zh": "向某人要某物"
             }
           ]
         },
@@ -4340,7 +4340,8 @@ window.JINAN_PAPERS.push({
               "there be 有",
               "desk 书桌；课桌"
             ]
-          }
+          },
+          "stemZh": "书桌上______ (be) 一本书和两支钢笔。"
         },
         {
           "id": "47",
@@ -4360,7 +4361,8 @@ window.JINAN_PAPERS.push({
               "work in 在……工作",
               "middle school 中学"
             ]
-          }
+          },
+          "stemZh": "______ (she) 妈妈是一名老师。她在一所中学工作。"
         },
         {
           "id": "48",
@@ -4380,7 +4382,8 @@ window.JINAN_PAPERS.push({
               "help sb with sth 在某方面帮助某人",
               "homework 家庭作业"
             ]
-          }
+          },
+          "stemZh": "谢谢你______ (help) 我做作业。"
         },
         {
           "id": "49",
@@ -4400,7 +4403,8 @@ window.JINAN_PAPERS.push({
               "violin 小提琴",
               "play the violin 拉小提琴"
             ]
-          }
+          },
+          "stemZh": "我姐姐每天晚上都练习拉______小提琴。"
         },
         {
           "id": "50",
@@ -4419,7 +4423,8 @@ window.JINAN_PAPERS.push({
               "tomato 西红柿",
               "basket 篮子"
             ]
-          }
+          },
+          "stemZh": "篮子里有三个______ (tomato)。"
         },
         {
           "id": "51",
@@ -4438,7 +4443,8 @@ window.JINAN_PAPERS.push({
               "sing well 唱得好",
               "club 俱乐部；社团"
             ]
-          }
+          },
+          "stemZh": "Linda 唱歌唱得非常______ (good)。她在学校的歌唱社团里。"
         },
         {
           "id": "52",
@@ -4457,7 +4463,8 @@ window.JINAN_PAPERS.push({
               "a.m. 上午",
               "on Mondays 在每周一"
             ]
-          }
+          },
+          "stemZh": "每周一我们______上午 9:00 上英语课。"
         },
         {
           "id": "53",
@@ -4476,7 +4483,8 @@ window.JINAN_PAPERS.push({
               "watch TV 看电视",
               "after dinner 晚饭后"
             ]
-          }
+          },
+          "stemZh": "我爸爸每天晚饭后都______ (watch) 电视。"
         },
         {
           "id": "54",
@@ -4495,7 +4503,8 @@ window.JINAN_PAPERS.push({
               "whose 谁的",
               "look like 看起来像"
             ]
-          }
+          },
+          "stemZh": "—这是______钢笔？\n—它看起来像是 Lily 的。"
         },
         {
           "id": "55",
@@ -4515,7 +4524,8 @@ window.JINAN_PAPERS.push({
               "yours 你的（东西）",
               "pencil 铅笔"
             ]
-          }
+          },
+          "stemZh": "这些铅笔不是我的。它们是______ (you) 铅笔。"
         },
         {
           "id": "56",
@@ -4535,7 +4545,8 @@ window.JINAN_PAPERS.push({
               "visit 看望",
               "grandparent 祖父（母）"
             ]
-          }
+          },
+          "stemZh": "她想这个周末______ (visit) 她的爷爷奶奶（或外公外婆）。"
         },
         {
           "id": "57",
@@ -4554,7 +4565,8 @@ window.JINAN_PAPERS.push({
               "play basketball 打篮球",
               "swimming 游泳"
             ]
-          }
+          },
+          "stemZh": "Tom 喜欢打篮球，______他不喜欢游泳。"
         },
         {
           "id": "58",
@@ -4573,7 +4585,8 @@ window.JINAN_PAPERS.push({
               "… years old ……岁",
               "second 第二"
             ]
-          }
+          },
+          "stemZh": "这是我妹妹。她______ (second) 岁。"
         },
         {
           "id": "59",
@@ -4592,7 +4605,8 @@ window.JINAN_PAPERS.push({
               "favorite 最喜欢的",
               "every night 每天晚上"
             ]
-          }
+          },
+          "stemZh": "这是______ (Peter) 最喜欢的书。他每天晚上都读它。"
         },
         {
           "id": "60",
@@ -4612,7 +4626,8 @@ window.JINAN_PAPERS.push({
               "notebook 笔记本",
               "math 数学"
             ]
-          }
+          },
+          "stemZh": "我想为我的数学课买______橙色的笔记本。"
         }
       ],
       "handout": {
@@ -5476,7 +5491,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "结尾：回到新同学，主动帮忙，再致谢",
-            "detail": "这次发言的目的是“帮助新同学快速融入集体”，所以结尾要回到听众身上。先主动提供帮助：If you need any help, just come to me.（如果你需要帮助，尽管来找我）——if 引导条件句，just 表示“尽管、只管”，语气亲切。再表达愿望：I hope we can be good friends soon.（hope 后面直接接一个完整的句子）。最后用发言稿的固定结束语 Thank you! 收尾。",
+            "detail": "这次发言的目的是“帮助新同学快速融入集体”，所以结尾要回到听众身上。先主动提供帮助：If you need any help, just come to me.（如果你需要什么帮助，尽管来找我）——if 引导条件句，just 表示“尽管、只管”，语气亲切。再表达愿望：I hope we can be good friends soon.（hope 后面直接接一个完整的句子）。最后用发言稿的固定结束语 Thank you! 收尾。",
             "write": [
               "If you need any help, just come to me.",
               "I hope we can be good friends soon.",
@@ -5698,7 +5713,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "If you need any help, just come to me.",
-            "zh": "如果你需要帮助，尽管来找我。",
+            "zh": "如果你需要什么帮助，尽管来找我。",
             "pattern": "If you need …, just …",
             "note": "对新同学、新朋友表达友好的结尾句。迁移：If you have any questions, just ask me."
           }

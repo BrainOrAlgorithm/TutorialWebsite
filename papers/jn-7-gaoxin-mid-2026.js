@@ -4855,14 +4855,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"I'm [[73|in]] the kitchen.\" Lucy says and takes a hamburger (汉堡) with some [[74|vegetables]] to her grandma.",
-          "zh": "“我在厨房呢。”Lucy 说着，把一个夹着一些蔬菜的汉堡拿给了奶奶。",
+          "en": "\"I'm [[73|in]] the kitchen.\"",
+          "zh": "“我在厨房呢。”",
           "words": [
             {
               "w": "kitchen",
               "pos": "n.",
               "zh": "厨房"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Lucy says and takes a hamburger (汉堡) with some [[74|vegetables]] to her grandma.",
+          "zh": "Lucy 说着，把一个夹着一些蔬菜的汉堡拿给了奶奶。",
+          "words": [
             {
               "w": "vegetable",
               "pos": "n.",
