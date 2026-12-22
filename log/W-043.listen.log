@@ -1,0 +1,7 @@
+W-043: 151 clips, 149 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-043: clips 151 first 149 other seed 0 left 2
+LEFT w mutton | mutton. | Next word, mutl. / Next word. Mutton. | 0.0 []
+LEFT w mutton-kebab | mutton kebab. | Next word, mutt and kebab. / Next word, mutton kebab. | 0.0 []
