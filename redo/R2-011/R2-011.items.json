@@ -1,0 +1,96 @@
+{
+ "id": "R2-011",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "all winter long",
+   "pos": "phr.",
+   "key": "all-winter-long",
+   "text": "all winter long.",
+   "ps": "ˈɔl wˈɪntəɹ lˈɔŋ .",
+   "file": "audio/w/all-winter-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do kung fu",
+   "pos": "phr.",
+   "key": "do-kung-fu",
+   "text": "do kung fu.",
+   "ps": "dˈu kˈʊŋ fˈu .",
+   "file": "audio/w/do-kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shoe",
+   "pos": "n.",
+   "key": "shoe",
+   "text": "shoe.",
+   "ps": "ʃˈu .",
+   "file": "audio/w/shoe.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They used fake (假的) leaves with force sensors (传感器) to see how strong the ants are when pulling leaves.",
+   "key": "0f494ce3",
+   "text": "They used fake leaves with force sensors to see how strong the ants are when pulling leaves.",
+   "file": "audio/s/R2-011/0f494ce3.opus",
+   "ps": "ðˌA jˈuzd fˈAk lˈivz wɪð fˈɔɹs sˈɛnsəɹz tə sˈi hˌW stɹˈɔŋ ði ˈænts ɑɹ wˌɛn pˈʊlɪŋ lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom was walking the dog.",
+   "key": "2bb571d6",
+   "text": "Tom was walking the dog.",
+   "file": "audio/s/R2-011/2bb571d6.opus",
+   "ps": "tˈɑm wʌz wˈɔkɪŋ ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "10. M: What are you reading?",
+   "key": "5479b135",
+   "text": "M: What are you reading?",
+   "file": "audio/s/R2-011/5479b135.opus",
+   "ps": "ˈɛm : wˌʌt ɑɹ ju ɹˈidɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Peter: About half an hour.",
+   "key": "729382d0",
+   "text": "Peter: About half an hour.",
+   "file": "audio/s/R2-011/729382d0.opus",
+   "ps": "pˈiTəɹ : əbˈWt hˈæf ɐn ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Liu said the hardest part of training is teaching dogs something called \"smart disobedience\".",
+   "key": "9ac9290c",
+   "text": "Liu said the hardest part of training is teaching dogs something called \"smart disobedience\".",
+   "file": "audio/s/R2-011/9ac9290c.opus",
+   "ps": "ljˈO sˈɛd ðə hˈɑɹdɪst pˈɑɹt ʌv tɹˈAnɪŋ ɪz tˈiʧɪŋ dˈɔɡz sˈʌmθˌɪŋ kˈɔld “ smˈɑɹt dˌɪsəbˈidiəns ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Sounds interesting. What time shall we meet?",
+   "key": "c3cd0f2e",
+   "text": "Tom: Sounds interesting. What time shall we meet?",
+   "file": "audio/s/R2-011/c3cd0f2e.opus",
+   "ps": "tˈɑm : sˈWndz ˈɪntɹəstɪŋ . wˌʌt tˈIm ʃˌæl wi mˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Delphi (Level: Teen Oracle III · Questions: 24 · Replies: 112)",
+   "key": "e6e03d0a",
+   "text": "Delphi (Level: Teen Oracle three. Questions: 24. Replies: 112).",
+   "file": "audio/s/R2-011/e6e03d0a.opus",
+   "ps": "dˈɛlfˌI ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl θɹˈi . kwˈɛsʧᵊnz : twˈɛnti fˈɔɹ . ɹᵻplˈIz : wˈʌn hˈʌndɹəd twˈɛlv ) ."
+  }
+ ]
+}
