@@ -1,0 +1,60 @@
+{
+ "id": "R4-004",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Then",
+   "pos": "adv.",
+   "key": "then~654f3596",
+   "text": "Then.",
+   "ps": "ðˈɛn .",
+   "file": "audio/w/then~654f3596.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Ago",
+   "pos": "adv.",
+   "key": "ago~98cbf0fa",
+   "text": "Ago.",
+   "ps": "əɡˈO .",
+   "file": "audio/w/ago~98cbf0fa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Nothing",
+   "pos": "pron.",
+   "key": "nothing~2cea492a",
+   "text": "Nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing~2cea492a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Though",
+   "pos": "conj.",
+   "key": "though~92939712",
+   "text": "Though.",
+   "ps": "ðˈO .",
+   "file": "audio/w/though~92939712.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Trust",
+   "pos": "n.",
+   "key": "trust~8a26b715",
+   "text": "Trust.",
+   "ps": "tɹˈʌst .",
+   "file": "audio/w/trust~8a26b715.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's time to do sth",
+   "pos": "phr.",
+   "key": "it-s-time-to-do-sth~ecad9450",
+   "text": "it's time to do something.",
+   "ps": "ɪts tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-to-do-sth~ecad9450.opus"
+  }
+ ]
+}
