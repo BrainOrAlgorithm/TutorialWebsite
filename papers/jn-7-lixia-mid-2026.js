@@ -3871,7 +3871,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · 原词复现（storybooks → stories）",
-          "analysis": "**① 语境**：作者说坐公交车去另一座城市要花很长时间，但没关系，你可以读故事书；______里有很多乐趣，能让旅途变得很棒。\n**② 空格要求**：the 后接名词；线索是前一句 You can read storybooks（你可以读故事书）——乐趣来自故事书里的故事。\n**③ 逐项辨析**：A. stories 故事——与 storybooks 构成原词复现；B. songs 歌曲、C. jokes 笑话、D. photos 照片——前文都没有提到，与“读故事书”不衔接。只有 A 符合。\n**④ 代入验证**：There is a lot of fun in the stories.（故事里有很多乐趣。）\n**结论**：填 stories。官方答案：A。",
+          "analysis": "**① 语境**：作者说坐长途汽车去另一座城市要花很长时间，但没关系，你可以读故事书；______里有很多乐趣，能让旅途变得很棒。\n**② 空格要求**：the 后接名词；线索是前一句 You can read storybooks（你可以读故事书）——乐趣来自故事书里的故事。\n**③ 逐项辨析**：A. stories 故事——与 storybooks 构成原词复现；B. songs 歌曲、C. jokes 笑话、D. photos 照片——前文都没有提到，与“读故事书”不衔接。只有 A 符合。\n**④ 代入验证**：There is a lot of fun in the stories.（故事里有很多乐趣。）\n**结论**：填 stories。官方答案：A。",
           "handout": {
             "core": "storybooks → stories（原词复现）。",
             "trap": "jokes 虽然也有趣，但前文没有提到笑话。",
@@ -4405,7 +4405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When you go to another city by bus, it may take a long time.",
-          "zh": "当你坐公交车去另一座城市时，可能要花很长时间。",
+          "zh": "当你坐长途汽车去另一座城市时，可能要花很长时间。",
           "words": [
             {
               "w": "another",
@@ -4415,7 +4415,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "by bus",
               "pos": "phr.",
-              "zh": "乘公交车"
+              "zh": "乘公共汽车；乘长途汽车"
             },
             {
               "w": "take",
@@ -4678,7 +4678,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "第 66 空：She lives ______ her little cat on a quiet street.",
+          "stem": "She lives ______ her little cat on a quiet street.",
           "answer": "with",
           "accept": [
             "with"
@@ -4695,11 +4695,11 @@ window.JINAN_PAPERS.push({
               "street n. 街道"
             ]
           },
-          "stemZh": "第 66 空：她______她的小猫一起住在一条安静的街道上。"
+          "stemZh": "她______她的小猫一起住在一条安静的街道上。"
         },
         {
           "id": "67",
-          "stem": "第 67 空：There ______ (be) a small food shop near her home.",
+          "stem": "There ______ (be) a small food shop near her home.",
           "answer": "is",
           "accept": [
             "is"
@@ -4715,11 +4715,11 @@ window.JINAN_PAPERS.push({
               "near prep. 在……附近"
             ]
           },
-          "stemZh": "第 67 空：她家附近______（be）一家小食品店。"
+          "stemZh": "她家附近______ (be) 一家小食品店。"
         },
         {
           "id": "68",
-          "stem": "第 68 空：Every morning, she goes to the shop and ______ (get) one free piece of bread.",
+          "stem": "Every morning, she goes to the shop and ______ (get) one free piece of bread.",
           "answer": "gets",
           "accept": [
             "gets"
@@ -4735,11 +4735,11 @@ window.JINAN_PAPERS.push({
               "free adj. 免费的"
             ]
           },
-          "stemZh": "第 68 空：每天早上，她都会去这家店，______（get）一块免费的面包。"
+          "stemZh": "每天早上，她都会去这家店，______ (get) 一块免费的面包。"
         },
         {
           "id": "69",
-          "stem": "第 69 空：The shop owner is a kind man and always gives ______ (she) the bread with a smile.",
+          "stem": "The shop owner is a kind man and always gives ______ (she) the bread with a smile.",
           "answer": "her",
           "accept": [
             "her"
@@ -4755,11 +4755,11 @@ window.JINAN_PAPERS.push({
               "with a smile 面带微笑"
             ]
           },
-          "stemZh": "第 69 空：店主是个善良的人，总是微笑着把面包递给______（she）。"
+          "stemZh": "店主是个善良的人，总是微笑着把面包递给______ (she)。"
         },
         {
           "id": "70",
-          "stem": "第 70 空：They all think Mrs. White is poor, ______ they are wrong.",
+          "stem": "They all think Mrs. White is poor, ______ they are wrong.",
           "answer": "but",
           "accept": [
             "but"
@@ -4775,11 +4775,11 @@ window.JINAN_PAPERS.push({
               "wrong adj. 错误的"
             ]
           },
-          "stemZh": "第 70 空：他们都认为 White 太太很穷，______他们想错了。"
+          "stemZh": "他们都认为 White 太太很穷，______他们想错了。"
         },
         {
           "id": "71",
-          "stem": "第 71 空：One morning, ______ young girl follows Mrs. White.",
+          "stem": "One morning, ______ young girl follows Mrs. White.",
           "answer": "a",
           "accept": [
             "a"
@@ -4795,11 +4795,11 @@ window.JINAN_PAPERS.push({
               "young adj. 年轻的"
             ]
           },
-          "stemZh": "第 71 空：一天早上，______年轻女孩跟在 White 太太身后。"
+          "stemZh": "一天早上，______年轻女孩跟在 White 太太身后。"
         },
         {
           "id": "72",
-          "stem": "第 72 空：She walks to a small park and gives the bread to three little ______ (cat).",
+          "stem": "She walks to a small park and gives the bread to three little ______ (cat).",
           "answer": "cats",
           "accept": [
             "cats"
@@ -4815,11 +4815,11 @@ window.JINAN_PAPERS.push({
               "little adj. 小的"
             ]
           },
-          "stemZh": "第 72 空：老奶奶走到一个小公园，把面包给了三只小______（cat）。"
+          "stemZh": "老奶奶走到一个小公园，把面包给了三只小______ (cat)。"
         },
         {
           "id": "73",
-          "stem": "第 73 空：They bring food to the park and look after them ______ (good).",
+          "stem": "They bring food to the park and look after them ______ (good).",
           "answer": "well",
           "accept": [
             "well"
@@ -4835,11 +4835,11 @@ window.JINAN_PAPERS.push({
               "bring v. 带来"
             ]
           },
-          "stemZh": "第 73 空：他们把食物带到公园，______（good）地照顾它们。"
+          "stemZh": "他们把食物带到公园，______ (good) 照顾它们。"
         },
         {
           "id": "74",
-          "stem": "第 74 空：Everyone can ______ (do) a little thing for others in everyday life.",
+          "stem": "Everyone can ______ (do) a little thing for others in everyday life.",
           "answer": "do",
           "accept": [
             "do"
@@ -4855,11 +4855,11 @@ window.JINAN_PAPERS.push({
               "others pron. 别人"
             ]
           },
-          "stemZh": "第 74 空：在日常生活中，每个人都能为别人______（do）一件小事。"
+          "stemZh": "在日常生活中，每个人都能为别人______ (do) 一件小事。"
         },
         {
           "id": "75",
-          "stem": "第 75 空：It is nice for us ______ (make) the world full of love.",
+          "stem": "It is nice for us ______ (make) the world full of love.",
           "answer": "to make",
           "accept": [
             "to make"
@@ -4875,7 +4875,7 @@ window.JINAN_PAPERS.push({
               "make sth. + adj. 使某物变得……"
             ]
           },
-          "stemZh": "第 75 空：______（make）世界充满爱，对我们来说是一件美好的事。"
+          "stemZh": "______ (make) 世界充满爱，对我们来说是一件美好的事。"
         }
       ],
       "handout": {

@@ -321,10 +321,6 @@ window.JINAN_PAPERS.push({
                   ]
                 ]
               }
-            ],
-            "end": [
-              1,
-              "$1+1=2$"
             ]
           }
         },
@@ -983,7 +979,7 @@ window.JINAN_PAPERS.push({
               {
                 "key": "B",
                 "correct": false,
-                "reason": "以为每遇到一个中点面积就乘 $2$，算成 $2\\times2\\times2\\times2=16$，就会选它。"
+                "reason": "以为往外每扩大一次，面积就乘 $2$，扩大 $3$ 次算成 $2\\times2\\times2\\times2=16$，就会选它。"
               },
               {
                 "key": "C",
@@ -1520,7 +1516,7 @@ window.JINAN_PAPERS.push({
                 "why": "$\\triangle BEF$ 的两个角已经知道，第三个角就是 $\\angle B$。"
               }
             ],
-            "check": "四边形的内角和是 $360^\\circ$，$\\therefore\\angle D=360^\\circ-110^\\circ-130^\\circ-60^\\circ=60^\\circ$。由 $EG\\parallel AD$、$FG\\parallel DC$，$\\angle EGF$ 应与 $\\angle D$ 相等；折叠又有 $\\angle EGF=\\angle B=60^\\circ$。两边都是 $60^\\circ$，对得上。",
+            "check": "四边形的内角和是 $360^\\circ$，$\\therefore\\angle D=360^\\circ-110^\\circ-130^\\circ-60^\\circ=60^\\circ$。延长 $EG$ 与 $DC$ 相交，由 $EG\\parallel AD$、$FG\\parallel DC$，用两次“两直线平行，同位角相等”，得 $\\angle EGF=\\angle D=60^\\circ$。折叠后 $\\angle EGF=\\angle B$，所以 $\\angle B$ 也是 $60^\\circ$，对得上。",
             "pitfalls": [
               "忘了折痕平分角，直接用 $180^\\circ-110^\\circ-130^\\circ$，会得到负数。$110^\\circ$ 和 $130^\\circ$ 要先各取一半。"
             ],
@@ -2323,7 +2319,7 @@ window.JINAN_PAPERS.push({
                   "$\\therefore QB+QC=QB+QC_1\\ge BC_1$（两点之间，线段最短）",
                   "当 $B$、$Q$、$C_1$ 在一条直线上时，$QB+QC$ 最小，等于 $BC_1$"
                 ],
-                "why": "$B$、$C$ 都在 $l$ 的左边，直接连线碰不到 $l$ 上要找的点。把 $C$ 换成右边的 $C_1$，$QB$ 和 $QC_1$ 就能拉成一条直线。"
+                "why": "$B$、$C$ 都在 $l$ 的左边，线段 $BC$ 碰不到 $l$。把 $C$ 换成右边的 $C_1$，$QB$ 和 $QC_1$ 就能拉成一条直线。"
               }
             ],
             "check": "用圆规检验点 $P_4$、$P_5$：针尖放在 $P_4$，铅笔尖放在点 $A$，转动圆规，正好经过点 $C$；针尖放在 $P_5$ 再做一次，也正好经过点 $C$。",
@@ -2625,7 +2621,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     3,
-                    "$\\angle B'AC'=180^\\circ-140^\\circ-20^\\circ=20^\\circ$"
+                    "$\\therefore\\angle B'AC'=180^\\circ-140^\\circ-20^\\circ=20^\\circ$"
                   ]
                 ]
               },
@@ -2645,7 +2641,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     3,
-                    "$\\angle B'AC'=180^\\circ-140^\\circ-20^\\circ=20^\\circ$"
+                    "$\\therefore\\angle B'AC'=180^\\circ-140^\\circ-20^\\circ=20^\\circ$"
                   ]
                 ]
               },
@@ -2801,7 +2797,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$\\angle ABC=\\angle CDE=90^\\circ$"
+                    "$\\therefore\\angle ABC=\\angle CDE=90^\\circ$"
                   ]
                 ]
               },
@@ -3065,7 +3061,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "（2）作高 LT，求面积",
                 "work": [
-                  "过点 $L$ 作 $LT\\perp OA$，垂足为 $T$（图 1 中红色虚线）",
+                  "过点 $L$ 作 $LT\\perp OA$，垂足为 $T$（解题图中红色虚线）",
                   "$\\because OL$ 平分 $\\angle AOB$，$LK\\perp OB$，$LT\\perp OA$",
                   "$\\therefore LT=LK=4$（角平分线上的点到角两边的距离相等）",
                   "$\\because$ 点 $Q$ 与点 $O$ 重合，$\\therefore QA=OA=6$",
@@ -3154,7 +3150,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     2,
-                    "$QA=OA=6$"
+                    "$\\therefore QA=OA=6$"
                   ]
                 ]
               },
@@ -3182,7 +3178,7 @@ window.JINAN_PAPERS.push({
             "figures": [
               {
                 "svg": "<svg viewBox=\"0 0 400 310\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50.0,280.0 257.88,32.26 302.85,162.09\" fill=\"#2563eb\" fill-opacity=\"0.13\" stroke=\"none\"/><line x1=\"50.0\" y1=\"280.0\" x2=\"257.88\" y2=\"32.26\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"280.0\" x2=\"343.7\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"257.88\" y1=\"32.26\" x2=\"343.7\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"280.0\" x2=\"356.56\" y2=\"137.05\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"302.85\" y1=\"162.09\" x2=\"302.85\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"302.85\" y1=\"162.09\" x2=\"212.53\" y2=\"86.3\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M218.32 79.41 L225.21 85.19 L219.42 92.09\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.4\"/><path d=\"M302.85 271.00 L311.85 271.00 L311.85 280.00\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M84.00 280.00 A34.0 34.0 0 0 0 80.81 265.63\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M84.44 263.94 A38.0 38.0 0 0 0 74.43 250.89\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"257.88\" y=\"24.54\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"351.7\" y=\"299.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"42.0\" y=\"300.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">O(Q)</text><text x=\"316.85\" y=\"175.37\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">L</text><text x=\"302.85\" y=\"300.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">K</text><text x=\"200.53\" y=\"84.58\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">T</text><text x=\"292.85\" y=\"225.67\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">4</text><text x=\"140.94\" y=\"151.75\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">6</text></svg>",
-                "caption": "第 24（2）题图 1：点 $Q$ 与点 $O$ 重合",
+                "caption": "第 24（2）题解题图：点 $Q$ 与点 $O$ 重合",
                 "legend": [
                   {
                     "color": "#e11d48",
@@ -3203,7 +3199,7 @@ window.JINAN_PAPERS.push({
               },
               {
                 "svg": "<svg viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"125.99,183.48 229.48,60.15 188.84,212.93\" fill=\"#2563eb\" fill-opacity=\"0.16\" stroke=\"none\"/><polygon points=\"171.0,280.0 332.0,280.0 188.84,212.93\" fill=\"#2563eb\" fill-opacity=\"0.16\" stroke=\"none\"/><line x1=\"45.0\" y1=\"280.0\" x2=\"265.48\" y2=\"17.25\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"280.0\" x2=\"402.0\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"229.48\" y1=\"60.15\" x2=\"171.0\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"125.99\" y1=\"183.48\" x2=\"332.0\" y2=\"280.0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"280.0\" x2=\"362.21\" y2=\"132.08\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"182.33\" y1=\"125.67\" x2=\"173.14\" y2=\"117.96\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"251.50\" y1=\"286.00\" x2=\"251.50\" y2=\"274.00\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"88.64\" y1=\"237.32\" x2=\"79.45\" y2=\"229.61\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"91.54\" y1=\"233.87\" x2=\"82.35\" y2=\"226.16\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"105.75\" y1=\"286.00\" x2=\"105.75\" y2=\"274.00\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"110.25\" y1=\"286.00\" x2=\"110.25\" y2=\"274.00\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M215.34 77.00 A22.0 22.0 0 0 0 223.82 81.41\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.6\"/><path d=\"M312.08 270.67 A22.0 22.0 0 0 0 310.00 280.00\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"273.48\" y=\"14.53\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"404.0\" y=\"300.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"218.48\" y=\"58.43\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"114.99\" y=\"181.76\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">G</text><text x=\"36.0\" y=\"296.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">O</text><text x=\"171.0\" y=\"300.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">H</text><text x=\"332.0\" y=\"300.28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">F</text><text x=\"197.84\" y=\"235.21\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">P</text></svg>",
-                "caption": "第 24（3）题图 2",
+                "caption": "第 24（3）题解题图",
                 "legend": [
                   {
                     "color": "#2563eb",
@@ -3340,15 +3336,15 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$\\angle ABC=90^\\circ$，$BC=AB=2$"
+                    "$\\therefore\\angle ABC=90^\\circ$，$BC=AB=2$"
                   ],
                   [
                     2,
-                    "$\\angle C=45^\\circ$"
+                    "$\\therefore\\angle C=45^\\circ$"
                   ],
                   [
                     3,
-                    "$\\angle MDN=\\angle FDE=90^\\circ$"
+                    "$\\because\\angle MDN=\\angle FDE=90^\\circ$"
                   ]
                 ]
               },
@@ -3372,7 +3368,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$S_{\\triangle ABC}=\\dfrac12\\times2\\times2=2$"
+                    "$\\therefore S_{\\triangle ABC}=\\dfrac12\\times2\\times2=2$"
                   ]
                 ]
               },

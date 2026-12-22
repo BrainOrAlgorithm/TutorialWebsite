@@ -1702,7 +1702,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[13|There are lots of ways to help you stay happy at school.]].",
+          "en": "[[13|There are lots of ways to help you stay happy at school.]]",
           "zh": "有很多方法可以帮助你在学校里保持快乐。",
           "words": [
             {
@@ -1753,7 +1753,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[14|The most important thing is to get a good friend.]].",
+          "en": "[[14|The most important thing is to get a good friend.]]",
           "zh": "最重要的事是交到一个好朋友。",
           "words": [
             {
@@ -1799,7 +1799,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[15|You can take part in different sports or matches.]].",
+          "en": "[[15|You can take part in different sports or matches.]]",
           "zh": "你可以参加不同的体育运动或者比赛。",
           "words": [
             {
@@ -1879,7 +1879,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[16|You will also find it meaningful to read more books.]].",
+          "en": "[[16|You will also find it meaningful to read more books.]]",
           "zh": "你还会发现，读更多的书是有意义的。",
           "words": [
             {
@@ -1908,7 +1908,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[17|You'll enjoy yourself very much at school.]].",
+          "en": "[[17|You'll enjoy yourself very much at school.]]",
           "zh": "你在学校里会过得非常开心。",
           "words": [
             {
