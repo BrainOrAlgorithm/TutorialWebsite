@@ -268,7 +268,22 @@
     mxFrame = requestAnimationFrame(() => { mxFrame = 0; typesetMath(document); syncEvidence(); });
   }
   // 英语：把已展开的精讲用到的依据句在原文里标出来，段落前标段号
+  // 语文：离这道题最近的文章排在前面（“现代文·主观题”用的是前一大题的文章）
+  function cnBoxes(secs, k, get) {
+    const L = secs.map((s, i) => ({ id: s.id, i })).filter((x) => x.i <= k && secs[x.i].type !== "writing").sort((a, b) => b.i - a.i).slice(0, 4);
+    return L.map((x) => ({ id: x.id, el: get(x.id) })).filter((x) => x.el);
+  }
+  function syncQuotes(root) {
+    const secs = engineState.paper.sections, get = (id) => root.querySelector(`[data-passage="${CSS.escape(id)}"] .exam-passage`), all = new Map();
+    secs.forEach((sec, k) => root.querySelectorAll(`#sec_${CSS.escape(sec.id)} .x-ana`).forEach((ana) => {
+      const hit = findQ(ana.closest(".x-q").id.replace("qcard_", ""));
+      if (!ana._cn) ana._cn = window.QCCn.link(ana, cnBoxes(secs, k, get));
+      ana._cn.forEach((q) => { if (!all.has(q.id)) all.set(q.id, new Map()); const m = all.get(q.id), o = m.get(q.key); if (o) { if (hit && !o.nums.includes(hit.q.num)) o.nums.push(hit.q.num); } else m.set(q.key, { ...q, nums: hit ? [hit.q.num] : [] }); });
+    }));
+    secs.forEach((sec) => { const el = get(sec.id); if (!el) return; const L = [...(all.get(sec.id) || new Map()).values()], sig = L.map((q) => q.key + q.nums + q.c).join(";") || "0"; if (el._ev === sig || (sig === "0" && !el._ev)) return; el._ev = sig; window.QCCn.paint(el, L); });
+  }
   function syncEvidence() {
+    if (window.QCCn && engineState.paper && engineState.paper.subject === "语文") { const r = document.getElementById("examWorkspace"); if (r) syncQuotes(r); return; }
     if (!window.QCEn || !engineState.paper || engineState.paper.subject !== "英语") return;
     const root = document.getElementById("examWorkspace"); if (!root) return;
     engineState.paper.sections.forEach((sec) => {
@@ -292,9 +307,10 @@
   backBtn.addEventListener("click", () => { backBtn.hidden = true; if (backCard && backCard.isConnected) window.scrollTo({ top: backCard.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" }); });
   document.body.append(backBtn);
   document.addEventListener("click", (e) => {
-    const b = e.target.closest && e.target.closest(".en-go"); if (!b) return;
-    const [sid, ii] = b.dataset.evGo.split("|"), root = document.getElementById("examWorkspace");
-    const ms = ii.split(",").flatMap((i) => [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.en-m[data-s="${i}"]`)]);
+    const b = e.target.closest && e.target.closest(".en-go, .cn-q"); if (!b) return;
+    const root = document.getElementById("examWorkspace"), cn = b.dataset.cnGo, [sid, ii] = (cn || b.dataset.evGo).split("|");
+    const ms = cn ? [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.cn-m`)].filter((m) => m.dataset.k.split("\n").includes(cn)) : ii.split(",").flatMap((i) => [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.en-m[data-s="${i}"]`)]);
+    if (!ms.length && cn) return;
     if (!ms.length) { // 七选五：整句都是空格，原文里没有字可标，就跳到那个空
       const hit = findQ(b.closest(".x-q").id.replace("qcard_", "")), box = root.querySelector(`[data-passage="${CSS.escape(sid)}"]`), hole = hit && box && [...box.querySelectorAll("button, u, span, b, i")].find((x) => x.textContent.trim() === String(hit.q.num));
       if (hole) { backCard = b.closest(".x-q"); hole.scrollIntoView({ block: "center", behavior: "smooth" }); hole.classList.remove("q-highlight-flash"); void hole.offsetWidth; hole.classList.add("q-highlight-flash"); setTimeout(() => hole.classList.remove("q-highlight-flash"), 1600); } else UI.toast("原文里没有找到这一句");
@@ -891,6 +907,14 @@
     return hasTranslation(sec) && sec.translation.some((t) => t && Array.isArray(t.grammar) && t.grammar.length);
   }
 
+  // 生词在英文句子和中文译文里画上同一种颜色的线
+  function wordLines(item) {
+    const E = window.QCEn, V = window.QuanchengVocab, zhT = typo(item.zh || "").replace(/\*\*/g, ""), en = renderTransEnglish(item.en); if (!E || !V || !V.matched) return { en, zh: escapeHTML(zhT) };
+    const P = (item.words || []).map((w, k) => ({ c: (k % 6) + 1, en: V.matched(item.en.replace(/\[\[\d+\|([^\]]*)\]\]/g, "$1"), w.w), zh: zhT ? (w.zx != null ? w.zx : E.zhOf(w.zh, zhT)) : "" }));
+    return { en: E.tint(en, P.flatMap((p) => p.en.map((f) => ({ f, c: p.c })))), zh: E.tintZh(zhT, P.filter((p) => p.zh).map((p) => ({ f: p.zh, c: `c${p.c}` })), { t: escapeHTML }) };
+  }
+  const lineCls = (h) => h.replace(/<mark class="c(\d)">/g, '<u class="l$1">').replace(/<\/mark>/g, "</u>");
+
   function renderTranslationHTML(sec) {
     const paras = [];
     let idx = 0;
@@ -906,12 +930,13 @@
       <div class="tr-para">
         ${g.items.map(({ item, i }) => {
           const words = Array.isArray(item.words) && item.words.length
-            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${sayWordHTML(w.w, w.pos)}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
+            ? `<div class="tr-words">${item.words.map((w, k) => `<span class="tr-word"><b class="c${(k % 6) + 1}">${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${sayWordHTML(w.w, w.pos)}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
             : "";
+          const L = wordLines(item);
           return `
             <div class="tr-sent${item.heading ? " tr-heading" : ""}" data-tr-sec="${escapeHTML(sec.id)}" data-tr-i="${i}">
-              <div class="tr-en">${renderTransEnglish(item.en)}${saySentHTML(item.en)}</div>
-              ${item.zh ? `<div class="tr-zh">${escapeHTML(typo(item.zh)).replace(/\*\*/g, "")}</div>` : ""}
+              <div class="tr-en">${L.en}${saySentHTML(item.en)}</div>
+              ${item.zh ? `<div class="tr-zh">${L.zh}</div>` : ""}
               ${renderGrammarHTML(item)}
               ${words}
             </div>`;
@@ -1253,14 +1278,14 @@
     const userVal = String(engineState.answers[key] || "").trim();
     const ansVis = getAnswerVisualId(engineState.paper, sec, q);
     const en = subjectNow() === "英语" && window.QCEn && q.analysis && !q.solution && !listenOnly && !pend;
-    const enBank = en && sec.optionBank && sec.optionBank.length ? sec.optionBank : q.options || [], enOpt = en && /^[A-G]$/.test(String(q.answer || "").trim()) && enBank.find((o) => getOptionLetter(o) === String(q.answer).trim()), enZh = enOpt && q.optionsZh && q.optionsZh[String(q.answer).trim()];
+    const enBank = en && sec.optionBank && sec.optionBank.length ? sec.optionBank : q.options || [], enOpt = en && /^[A-G]$/.test(String(q.answer || "").trim()) && enBank.find((o) => getOptionLetter(o) === String(q.answer).trim()), enZh = enOpt && ((q.optionsZh || {})[String(q.answer).trim()] || ((sec.sharedOptions || []).find((o) => o && o.key === String(q.answer).trim()) || {}).zh);
     const row = (k, body, cls) => `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>`;
-    const kp = String(q.keyPoint || "").trim(), core = String(q.core || "").trim();
+    const X = q.enx || {}, trap = X.e != null ? X.e : q.trap, kp = String(X.k || q.keyPoint || "").trim(), core = String(q.core || "").trim();
     const vocab = q.handout && Array.isArray(q.handout.vocab) ? q.handout.vocab.filter(Boolean) : [];
     const more = listenOnly || q.solution ? "" : [
       kp && !String(q.analysis || "").includes(kp) ? row("考点", `<p>${renderRichText(kp)}</p>`, "is-kp") : "",
       core && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
-      q.trap && !kp.includes(q.trap) ? row("易错", `<p>${renderRichText(q.trap)}</p>`, "is-trap") : "",
+      trap && !kp.includes(trap) ? row("易错", `<p>${renderRichText(trap)}</p>`, "is-trap") : "",
       vocab.length && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
     ].join("");
     const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
@@ -2211,6 +2236,17 @@
   const docMine = (k, v, n) => `<div class="x-step is-trap"><b class="x-lab">${k}</b><div><p>${escapeHTML(v || "未作答")}${n ? `<span class="dim">（${n}）</span>` : ""}</p></div></div>`;
 
   // 英语：Word 的原文里也标出每题的依据句（底色 + 题号）和段号
+  // Word 里的语文：讲解引到的原文在文章里标成浅黄色，前面的小数字是题号
+  function docQuotes(sec, k, h) {
+    const D = new DOMParser().parseFromString(`<body>${h}</body>`, "text/html"), el = D.querySelector(".passage"); if (!el) return h;
+    const secs = engineState.paper.sections, by = new Map(), S = window.QCCn.textMap(el).S;
+    for (let j = k; j < secs.length && (j === k || !secs[j].passage); j++) arr1(secs[j].questions).forEach((q) => { if (!q.solution) return; const a = D.createElement("div"); a.innerHTML = renderMathSolutionHTML(q); window.QCCn.link(a, [{ id: sec.id, S }]).forEach((x) => { const o = by.get(x.key); if (o) { if (!o.nums.includes(q.num)) o.nums.push(q.num); } else by.set(x.key, { ...x, nums: [q.num] }); }); });
+    if (!by.size) return h;
+    window.QCCn.paint(el, [...by.values()]);
+    el.querySelectorAll("mark.cn-m").forEach((m) => { m.className = "en-m"; }); el.querySelectorAll(".cn-n").forEach((s) => { s.className = "ev-n"; });
+    el.insertAdjacentHTML("beforebegin", '<p class="note">浅黄色的词句是精讲里引到的原文，前面的小数字是题号。</p>');
+    return D.body.innerHTML;
+  }
   function docEvidence(sec, h) {
     const D = new DOMParser().parseFromString(`<body>${h}</body>`, "text/html"), el = D.querySelector(".passage"); if (!el) return h;
     const want = new Map(); if (!/完形/.test(sec.title || "")) arr1(sec.questions).forEach((q) => { if (q.analysis) window.QCEn.used(sec, q).forEach((i) => { if (!want.has(i)) want.set(i, new Set()); want.get(i).add(q.num); }); });
@@ -2250,14 +2286,15 @@
       return o;
     }).join("");
     if (isFull && sec.passage && window.QCEn && paper.subject === "英语") h = docEvidence(sec, h);
+    if (isFull && sec.passage && window.QCCn && paper.subject === "语文" && sec.type !== "writing") h = docQuotes(sec, paper.sections.indexOf(sec), h);
     const tr = isFull ? arr1(sec.translation).filter((t) => t && t.en) : [];
-    if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => `<p>${renderTransEnglish(it.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${escapeHTML(it.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w) => `${escapeHTML(w.w)}${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`).join("")}</div>`;
+    if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => { const L = wordLines(it); return `<p>${lineCls(L.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${lineCls(L.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w, k) => `<u class="l${(k % 6) + 1}">${escapeHTML(w.w)}</u>${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`; }).join("")}</div>`;
     const k = !blank && !qs.some((q) => q.solution) && sec.handout;
     if (k) h += `<div class="handout-doc-box"><p class="handout-doc-title">本大题讲义　${escapeHTML(k.title)}</p>${arr1(k.corePoints).map((x) => `<p>· ${renderRichText(x)}</p>`).join("")}${arr1(k.vocabulary).length ? `<p><b>词块</b>　${k.vocabulary.map(escapeHTML).join("；")}</p>` : ""}${k.tips ? `<p><b>技巧</b>　${renderRichText(k.tips)}</p>` : ""}</div>`;
     return h;
   }
 
-  const docKind = (paper, mode) => (mode === "blank" ? "原卷" : mode === "wrong" ? "错题" : (paper.sections || []).some((s) => (s.questions || []).some((q) => q.solution)) ? "原题＋精讲" : "原题＋答案解析");
+  const docKind = (paper, mode) => (mode === "blank" ? "原卷" : mode === "wrong" ? "错题" : (paper.sections || []).some((s) => (s.questions || []).some((q) => q.solution || q.enx)) ? "原题＋精讲" : "原题＋答案解析");
   function docPaper(paper, mode, answersMap, marks) {
     const blank = mode === "blank", secs = paper.sections || [], roman = secs.map((s, i) => (String(s.title || "").match(/^([一二三四五六七八九十]+)[、.]/) || [0, String(i + 1)])[1]);
     const uniq = roman.filter((x, i) => roman.indexOf(x) === i), info = [paper.duration ? `考试时间 ${paper.duration} 分钟` : "", paper.totalScore ? `满分 ${paper.totalScore} 分` : ""].filter(Boolean).join("　");

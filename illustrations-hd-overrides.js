@@ -958,8 +958,7 @@
     '<text x="322" y="161"><tspan font-weight="800" fill="#b45309">④</tspan> 根据这一规定，锁边只是安“刹车”，不是“掉头”。</text>' +
     '<text x="322" y="181"><tspan font-weight="800" fill="#b45309">⑤</tspan> 所以规划纲要规定：宜林则林、宜草则草、宜沙则沙。</text>' +
     '<text x="322" y="201"><tspan font-weight="800" fill="#b45309">⑥</tspan> 沙漠本身是独特生态系统，消灭沙漠=消灭生物群落。</text>' +
-    '<rect x="322" y="216" width="274" height="26" rx="6" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>' +
-    '<text x="459" y="233" text-anchor="middle" font-size="10.8" font-weight="700" fill="#854d0e">提示：关注代词指代与“总—分—结”因果衔接</text></g>', '0 0 620 268', 580);
+    '</g>', '0 0 620 268', 580);
   setSvg(['cn-lx2-q16-flow'],
     '<rect width="620" height="178" rx="12" fill="#fffdf8" stroke="#e2d9c8" stroke-width="1.5"/>' +
     '<text x="310" y="28" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13.5" font-weight="800" fill="#1e3a5f">《西游记》白龙马取经成长轨迹示意图（第 16 题原卷路径）</text>' +

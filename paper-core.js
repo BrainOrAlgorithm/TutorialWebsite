@@ -323,7 +323,8 @@
     if (!src) return "";
     const isMath = subject === "数学" || subject === "物理" || subject === "化学";
     let open = false, prev = "";
-    return src.split(/(<[^>]+>|\$\$?[^$]+\$\$?|_{2,}\d*_*|\[\[\d+\|)/).map((seg, i) => {
+    const segs = src.split(/(<[^>]+>|\$\$?[^$]+\$\$?|_{2,}\d*_*|\[\[\d+\|)/);
+    return segs.map((seg, i) => {
       if (i % 2) { if (seg[0] !== "<") prev = "x"; return seg; }
       let t = seg.replace(RE_HAN_COMMA, (m, a, b) => a + FULL[b]).replace(RE_HAN_PAREN, "$1（$2）").replace(RE_HAN_DOTS, (m, a) => (a || "") + "……").replace(/\.{3}(?!\.)/g, "…").replace(/(\S)\s?--+\s?(?=\S)/g, "$1—");
       let out = "";
@@ -340,6 +341,8 @@
         out += c;
       }
       if (t) prev = t[t.length - 1];
+      if (isMath) { const S = segs; if (i && /^\$/.test(S[i - 1])) out = out.replace(/^ - (?=[\dA-Za-z(√π|]|$)/, " − "); if (/^\$/.test(S[i + 1] || "")) out = out.replace(/([\dA-Za-z²³⁴)\]πα-ω|]) - $/, "$1 − "); }
+      if (isMath) out = out.replace(/([\dA-Za-z²³⁴)\]πα-ω°′|]) - (?=[\dA-Za-z(√π.α-ω|\[])/g, (m, p, off, all) => (/(?:\d:\d\d|(?:19|20)\d\d)$/.test(all.slice(0, off + 1)) ? m : p + " − "));
       if (isMath) out = out.replace(/(^|[\s(（\[=,，、；;<>≤≥+×÷:：/|]|[\dA-Za-z²³⁴)\]πα-ω°′])-(?=[\dA-Za-z(√π.α-ω])/g, (m, a, off, all) => (/(?:19|20)\d\d$/.test(all.slice(0, off + 1)) && /^-?(?:19|20)\d\d/.test(all.slice(off + a.length + 1)) ? m : a + "−"));
       return out;
     }).join("").replace(/[A-Za-z]’(?=[A-Za-z])/g, (m) => m[0] + "ʼ"); // 英文单词里的撇号用窄的那种，不然会被中文标点字体撑宽

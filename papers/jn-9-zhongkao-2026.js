@@ -165,7 +165,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "一把古典吉他。",
             "B": "一台音乐播放器。",
-            "C": "一张民谣音乐 CD。",
+            "C": "一张民乐 CD。",
             "D": "一个音乐盒。"
           }
         },
@@ -6377,7 +6377,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "连词 · 并列连词 and",
-          "analysis": "**① 句子结构**：逗号前是一个完整的句子（主语 Chinese experts + 谓语 helped build ...），空格后又是一个完整的句子（主语 another Chinese garden + 谓语 was created）。\n**② 判断形式**：两个完整的句子之间需要连词。前一句说纽约建了明轩，后一句说巴黎也建了另一座中国园林——another（另一座）和 as well（也）表明两件事是同类的并列关系，都是 For example 举出的例子，用并列连词 and。\n**③ 得出答案**：并列关系 → and。\n**④ 代入验证**：..., Chinese experts helped build a Chinese-style garden named Ming Xuan in the Metropolitan Museum of Art in New York, and another Chinese garden was created in Paris as well.（……中国专家帮助在纽约大都会艺术博物馆建造了一座名为“明轩”的中式园林，另一座中国园林也在巴黎建成。）\n**结论**：官方答案：and。",
+          "analysis": "**① 句子结构**：逗号前是一个完整的句子（主语 Chinese experts + 谓语 helped build ...），空格后又是一个完整的句子（主语 another Chinese garden + 谓语 was created）。\n**② 判断形式**：两个完整的句子之间需要连词。前一句说纽约建了明轩，后一句说巴黎也建了另一座中国园林——another（另一座）和 as well（也）表明两件事是同类的并列关系，都是 For example 举出的例子，用并列连词 and。\n**③ 得出答案**：并列关系 → and。\n**④ 代入验证**：..., Chinese experts helped build a Chinese-style garden named Ming Xuan in the Metropolitan Museum of Art in New York, and another Chinese garden was created in Paris as well.（……中国专家帮助在纽约大都会艺术博物馆建造了一座名为“明轩”的中式园林，并且另一座中国园林也在巴黎建成。）\n**结论**：官方答案：and。",
           "handout": {
             "core": "两个完整句之间要用连词；another + as well → 并列 and。",
             "trap": "前后不是转折关系，不能填 but；as well 是副词，不能连接两个句子。",
@@ -6770,7 +6770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, to show the wonders of Chinese culture, Chinese experts helped build [[72|a]] Chinese-style garden named Ming Xuan in the Metropolitan Museum of Art in New York, [[73|and]] another Chinese garden was created in Paris as well.",
-          "zh": "例如，为了展现中国文化的奇妙之处，中国专家帮助在纽约大都会艺术博物馆建造了一座名为“明轩”的中式园林，另一座中国园林也在巴黎建成。",
+          "zh": "例如，为了展现中国文化的奇妙之处，中国专家帮助在纽约大都会艺术博物馆建造了一座名为“明轩”的中式园林，并且另一座中国园林也在巴黎建成。",
           "words": [
             {
               "w": "wonder",

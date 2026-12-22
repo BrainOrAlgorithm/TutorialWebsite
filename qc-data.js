@@ -45,7 +45,10 @@
   // data/en/<id>.js：英语每道题的线索对应、选项讲解、完形的单词和例句
   function applyEn(p) {
     const a = (window.QC_EN || {})[p.id]; if (!a) return;
-    (p.sections || []).forEach((s) => (s.questions || []).forEach((q) => { if (a[q.num] && (s.translation || []).length) q.enx = a[q.num]; }));
+    (p.sections || []).forEach((s) => {
+      (s.questions || []).forEach((q) => { if (a[q.num] && (s.translation || []).length) q.enx = a[q.num]; });
+      (s.translation || []).forEach((t, i) => (t.words || []).forEach((w) => { const z = (a.zw || {})[`${s.id}|${i + 1}|${w.w}`]; if (z != null) w.zx = z; }));
+    });
   }
   function load(id) {
     const p = byId.get(id);

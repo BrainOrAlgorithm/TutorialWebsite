@@ -158,7 +158,7 @@
   }
   // 阅读题：从“题干 A = 原文 B”“原文 A 对应 B 项 …”里找出成对的英文，给每一对一种颜色
   function pairs(t) {
-    const g = [], re = /([A-Za-z][A-Za-z0-9’'ʼ$%,.\- ]*?)[”"’]?\s*(?:（[^（）]*）)?\s*(?:=|＝|对应(?:的(?:就)?是)?|相当于|就是|也就是|即)\s*(?:(?:题干|原文|选项|文中|题目)(?:中|里)?的?)?\s*(?:[A-G]\s*(?:项|选项)?(?:的|中的)?)?\s*[“"‘]?([A-Za-z][A-Za-z0-9’'ʼ$%,.\- ]*[A-Za-z0-9%])/g;
+    const g = [], re = /([A-Za-z][A-Za-z0-9’'ʼ$%,.\- ]*?)[”"’]?\s*(?:（[^（）]*）)?\s*(?:=|＝|对应(?:的(?:就)?是)?|相当于|就是|也就是|即)\s*(?:(?:题干|原文|选项|文中|题目)(?:中|里)?的?)?\s*(?:[A-G](?![A-Za-z])\s*(?:项|选项)?(?:的|中的)?)?\s*[“"‘]?([A-Za-z][A-Za-z0-9’'ʼ$%,.\- ]*[A-Za-z0-9%])/g;
     const cut = (x) => x.trim().replace(/^[A-G]\s+(?=[A-Z])/, "").replace(/[\s,.\-]+$/, ""); let m;
     while ((m = re.exec(t))) { const a = cut(m[1]), b = cut(m[2]); re.lastIndex = m.index + m[0].length - m[2].length; if (a.length < 3 || b.length < 3) continue; const old = g.find((x) => x.f.toLowerCase() === a.toLowerCase() || x.f.toLowerCase() === b.toLowerCase()), c = old ? old.c : new Set(g.map((x) => x.c)).size + 1; if (c > 4) break; [a, b].forEach((f) => { if (!g.some((x) => x.f.toLowerCase() === f.toLowerCase())) g.push({ f, c }); }); }
     return g;
@@ -167,6 +167,14 @@
   function tintZh(z, g, H) {
     const hit = []; g.forEach(({ f, c }) => { if (!f) return; const k = z.indexOf(f); if (k < 0 || hit.some((h) => k < h[1] && k + f.length > h[0])) return; hit.push([k, k + f.length, c]); });
     hit.sort((x, y) => x[0] - y[0]); let o = "", at = 0; hit.forEach(([x, y, c]) => { o += H.t(z.slice(at, x)) + `<mark class="${c}">${H.t(z.slice(x, y))}</mark>`; at = y; }); return o + H.t(z.slice(at));
+  }
+  // 释义在译文里对应的那几个字：先找原样，再去掉“的、地、使”，再找最长的相同部分（至少两个字、占释义六成）
+  function zhOf(mean, zh) {
+    const P = String(mean || "").replace(/（[^）]*）|\([^)]*\)|\[[^\]]*\]/g, "").split(/[；;，,、/／\s.…]+/).map((x) => x.replace(/[^\u4e00-\u9fff]/g, "")).filter((x) => x.length > 1);
+    for (const p of P) if (zh.includes(p)) return p;
+    for (const p of P) { const q = p.replace(/^(?:使|被|把|将)|(?:的|地|得|了|着)$/g, ""); if (q.length > 1 && zh.includes(q)) return q; }
+    let best = ""; for (const p of P) for (let i = 0; i < p.length; i++) for (let j = p.length; j - i > Math.max(1, best.length); j--) if ((j - i) / p.length >= 0.6 && zh.includes(p.slice(i, j))) { best = p.slice(i, j); break; }
+    return best;
   }
   // 按 data/en 里的线索讲一道题。m：[题目/选项/本句里的词, 关系, 线索句序号, 线索句里的词, 说明, 词的中文, 线索词的中文]
   function explain(sec, q, H, { ix, bl, opts, zh, ans, row, T, lines, place }) {
@@ -190,7 +198,7 @@
     };
     // 1 题目 / 填好后的句子
     const inQ = (w) => M.filter((m) => m.from === w).map((m) => ({ f: m.f, c: m.c, z: m.az })), stemEn = /[A-Za-z]{2}/.test(q.stem || "") && !own;
-    if (stemEn) out.push(row("题目", `<p class="en-s" lang="en">${tint(H.rich(q.stem), inQ("题目"))}</p>${q.stemZh ? `<p class="en-zh">${tintZh(q.stemZh, inQ("题目").map((y) => ({ f: y.z, c: `c${y.c}` })), H)}</p>` : ""}${TT(d.ask)}`));
+    if (stemEn) out.push(row("题目", `<p class="en-s" lang="en">${tint(H.rich(q.stem), inQ("题目"))}</p>${q.stemZh ? `<p class="en-zh">${tintZh(q.stemZh.replace(/<\/?u>/g, ""), inQ("题目").map((y) => ({ f: y.z, c: `c${y.c}` })), H)}</p>` : ""}${TT(d.ask)}`));
     if (own) out.push(row("填好后", card(own, true) + TT(d.ask)));
     // 2 线索：一张卡片一句原文，下面逐条说明哪个词对应哪个词
     const seen = [...new Set(M.map((m) => m.x))].sort((a, b) => (b === own) - (a === own)), shown = new Set(own ? [own] : []);
@@ -212,25 +220,29 @@
     return out.join("");
   }
   function render(sec, q, H) {
-    const seg = split(q.analysis), get = (re) => seg.filter((x) => re.test(x.k)).map((x) => x.t).join("\n"), T = (t) => tint(gloss(H.rich(t)), G), row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : ""), arrows = (x) => { const a = x.split(/\s*→\s*/); if (a.some((y) => !/[\u4e00-\u9fff].*[\u4e00-\u9fff]/.test(y))) return [x]; return a.length > 2 || (a.length === 2 && x.length > 46) ? a.map((y, i) => (i ? `→ ${y}` : y)) : [x]; }, P = (t) => lines(t).map((x) => arrows(x).map((y, i) => `<p${i ? ' class="en-next"' : ""}>${T(y)}</p>`).join("")).join("");
+    const seg = split(q.analysis), get = (re) => seg.filter((x) => re.test(x.k)).map((x) => x.t).join("\n"), T = (t) => tint(gloss(H.rich(t)), G), row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : ""), arrows = (x) => { const a = x.split(/\s*→\s*/); if (a.some((y) => (y.match(/[\u4e00-\u9fff]/g) || []).length < 4)) return [x]; return a.length > 2 || (a.length === 2 && x.length > 46) ? a.map((y, i) => (i ? `→ ${y}` : y)) : [x]; }, P = (t) => lines(t).map((x) => x.replace(/^\s*[：:]\s*/, "")).map((x) => arrows(x).map((y, i) => `<p${i ? ' class="en-next"' : ""}>${T(y)}</p>`).join("")).join("");
     const ix = index(sec), opts = (q.options || []).map((o) => (typeof o === "object" ? { k: o.key, en: o.text } : { k: String(o).trim()[0], en: String(o).replace(/^\s*[A-G]\s*[.．、:]?\s*/, "") })), zh = q.optionsZh || {}, ans = String(q.answer || "").trim();
     if (q.enx && sec.optionBank && sec.optionBank.length) { const z = {}; (sec.sharedOptions || []).forEach((o) => { if (o && o.key) z[o.key] = o.zh; }); opts.length = 0; sec.optionBank.forEach((o) => { const t = typeof o === "object" ? o.text : String(o), k = typeof o === "object" ? o.key : t.trim()[0]; opts.push({ k, en: String(t).replace(/^\s*[A-G]\s*[.．、:]?\s*/, ""), zh: z[k] || "" }); }); }
     const why = get(/推理|代入验证|得出答案/), ev = evidence(sec, q), bl = blank(sec, q), out = [];
     const z0 = q.enx;
     const short = (n) => n && n.length < 26 && /[\u4e00-\u9fff]/.test(n);
     const rest1 = (c) => P([short(c.note) ? "" : c.note, ...c.more].filter((x) => x && /[\u4e00-\u9fff]{4}/.test(x)).join("\n"));
-    let G = [];
+    let G = [], zhG = null;
     const card = (ss, frags, note, zhIn, say, g) => {
       const en = ss.map((s) => (bl && ss.includes(bl.s) && s === bl.s ? bl.s.t.en.replace(new RegExp(`\\[\\[${bl.n}\\|([^\\]]*)\\]\\]`), "\u0001$1\u0002") : s.en)).map(plain).join(" "), z = ss.map((s) => s.zh).filter(Boolean).join("") || zhIn;
       const cs = g || G, has = cs.length && tint(H.t(en), cs) !== H.t(en), fc = (g || []).find((x) => x.f === "____");
       const body = en.includes("\u0001") ? tint(H.t(en).replace("\u0001", `<mark class="en-fill${fc ? ` c${fc.c}` : ""}">`).replace("\u0002", "</mark>"), cs) : has ? tint(H.t(en), cs) : g ? H.t(en) : mark(en, keys(en, frags, why), H);
-      return `<div class="en-ev"><div class="en-loc"><b>${H.t(column(ss, ix) || place(ss, ix))}</b>${note && note.length < 26 && /[\u4e00-\u9fff]/.test(note) ? `<span>${T(note)}</span>` : ""}<button type="button" class="en-go" data-ev-go="${H.t(sec.id)}|${ss.map((s) => ix.list.indexOf(s)).join(",")}">在原文里看</button>${say && H.saySent && ss.length === 1 ? H.saySent(ss[0].t.en) : ""}</div><p class="en-s" lang="en">${body}</p>${z ? `<p class="en-zh">${H.t(z)}</p>` : ""}</div>`;
+      return `<div class="en-ev"><div class="en-loc"><b>${H.t(column(ss, ix) || place(ss, ix))}</b>${note && note.length < 26 && /[\u4e00-\u9fff]/.test(note) ? `<span>${T(note)}</span>` : ""}<button type="button" class="en-go" data-ev-go="${H.t(sec.id)}|${ss.map((s) => ix.list.indexOf(s)).join(",")}">在原文里看</button>${say && H.saySent && ss.length === 1 ? H.saySent(ss[0].t.en) : ""}</div><p class="en-s" lang="en">${body}</p>${z ? `<p class="en-zh">${zhG ? tintZh(z, zhG(z), H) : H.t(z)}</p>` : ""}</div>`;
     };
     // 1 题目在问什么
     const ask = get(/^读题/).replace(/^题干\s*[：:]\s*/, ""), ty = (ask.match(/^([^。“”：]{2,10}题)[。：，]/) || [])[1], stemZh = H.zhShown || /[\u4e00-\u9fff]{4}/.test(q.stem || "") ? "" : q.stemZh;
-    if (ask || stemZh) out.push(row("题目问", (() => { const body = P(ty ? ask.slice(ty.length + 1) : ask), tag = ty ? `<span class="en-ty">${H.t(ty)}</span>` : ""; return stemZh ? `<p class="en-ask">${tag}${H.t(stemZh)}</p>${body}` : body ? body.replace("<p>", `<p>${tag}`) : tag && `<p>${tag}</p>`; })()));
+    if (ask || stemZh) out.push(row("题目问", (() => { const body = P(ty ? ask.slice(ty.length + 1) : ask), tag = ty ? `<span class="en-ty">${H.t(ty)}</span>` : ""; return stemZh ? `<p class="en-ask">${tag}${H.t(stemZh.replace(/<\/?u>/g, ""))}</p>${body}` : body ? body.replace("<p>", `<p>${tag}`) : tag && `<p>${tag}</p>`; })()));
     if (z0) return explain(sec, q, H, { ix, bl, opts, zh, ans, row, T, lines, place: (x) => column([x], ix) || place([x], ix) });
     G = pairs(why.replace(/\*\*/g, ""));
+    const say = new Map(); for (const m of String(q.analysis || "").matchAll(/([A-Za-z][A-Za-z0-9’'ʼ,\- ]*[A-Za-z0-9])[”"’]?\s*（([^（）]*[\u4e00-\u9fff][^（）]*)）/g)) { const k = m[1].trim().toLowerCase(); if (!say.has(k)) say.set(k, m[2]); }
+    const lap = (a, b) => { a = a.toLowerCase(); b = b.toLowerCase(); return a.includes(b) || b.includes(a); };
+    ev.cards.forEach((c) => { const en = c.ss.map((x) => plain(x.en)).join(" "), here = new Set(G.filter((g) => tint(H.t(en), [g]) !== H.t(en)).map((g) => g.c)); keys(en, c.frag, why).forEach((f) => { f = f.replace(/^[\s,.;:]+|[\s,.;:]+$/g, ""); if (!f || G.some((g) => lap(g.f, f))) return; let n = 1; while (n < 6 && (here.has(n) || G.some((g) => g.c === n))) n++; if (here.has(n)) for (n = 1; n < 6 && here.has(n);) n++; here.add(n); G.push({ f, c: n }); }); });
+    zhG = (z) => G.map((g) => { const k = g.f.toLowerCase(), t = say.get(k) || [...say].filter(([x]) => x.length > 3 && (k.includes(x) || x.includes(k))).map((x) => x[1]).join("；"); return { f: t ? zhOf(t, z) : "", c: `c${g.c}` }; });
     const pos = get(/空格位置/);
     // 2 依据
     if (bl && !ev.cards.some((c) => c.ss.includes(bl.s))) out.push(row("原句", card([bl.s], [], "", "")));
@@ -296,5 +308,5 @@
   }
   // 一道题的依据用到哪几句（序号）
   const used = (sec, q) => { const I = index(sec); if (q.enx) { const b = blank(sec, q); return [...new Set([b && b.s, ...(q.enx.m || []).flatMap((x) => [I.all[x[2] - 1], /^\d+\|/.test(x[0]) ? I.all[parseInt(x[0], 10) - 1] : null])])].filter(Boolean).map((x) => I.list.indexOf(x)); } const ix = I, e = evidence(sec, q).cards.flatMap((c) => c.ss), b = blank(sec, q); if (b && !e.includes(b.s)) e.push(b.s); return e.map((x) => ix.list.indexOf(x)); };
-  window.QCEn = { index, sentences, locate, place, split, options, evidence, blank, render, paint, used, norm, plain };
+  window.QCEn = { index, sentences, locate, place, split, options, evidence, blank, render, paint, used, norm, plain, tint, tintZh, zhOf };
 })();
