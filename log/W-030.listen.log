@@ -1,0 +1,7 @@
+W-030: 161 clips, 159 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-030: clips 161 first 159 other seed 0 left 2
+LEFT w have-one-s-say~0cfe5ce2 | have one's say. | Next word. Have one say. / Next word. Have one say. | 0.111 []
+LEFT w have-strengths-in | have strengths in. | Next word, have strength in. / Next word, have strength in. | 0.083 []

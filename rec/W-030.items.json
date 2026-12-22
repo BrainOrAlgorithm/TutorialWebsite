@@ -1,0 +1,2169 @@
+{
+ "id": "W-030",
+ "unknown": [
+  "Heimlich=hˈImlɪk",
+  "headteacher=hˈɛdtiʧəɹ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "have a positive effect on",
+   "pos": "phr.",
+   "key": "have-a-positive-effect-on",
+   "text": "have a positive effect on.",
+   "ps": "hæv ɐ pˈɑzəTɪv əfˈɛkt ˌɔn .",
+   "file": "audio/w/have-a-positive-effect-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a rest",
+   "pos": "phr.",
+   "key": "have-a-rest",
+   "text": "have a rest.",
+   "ps": "hæv ɐ ɹˈɛst .",
+   "file": "audio/w/have-a-rest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a rest",
+   "pos": "",
+   "key": "have-a-rest",
+   "text": "have a rest.",
+   "ps": "hæv ɐ ɹˈɛst .",
+   "file": "audio/w/have-a-rest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a run",
+   "pos": "phr.",
+   "key": "have-a-run",
+   "text": "have a run.",
+   "ps": "hæv ɐ ɹˈʌn .",
+   "file": "audio/w/have-a-run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a run",
+   "pos": "",
+   "key": "have-a-run",
+   "text": "have a run.",
+   "ps": "hæv ɐ ɹˈʌn .",
+   "file": "audio/w/have-a-run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a sharp eye",
+   "pos": "phr.",
+   "key": "have-a-sharp-eye",
+   "text": "have a sharp eye.",
+   "ps": "hæv ɐ ʃˈɑɹp ˈI .",
+   "file": "audio/w/have-a-sharp-eye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a sharp eye",
+   "pos": "",
+   "key": "have-a-sharp-eye",
+   "text": "have a sharp eye.",
+   "ps": "hæv ɐ ʃˈɑɹp ˈI .",
+   "file": "audio/w/have-a-sharp-eye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a snowball fight",
+   "pos": "phr.",
+   "key": "have-a-snowball-fight",
+   "text": "have a snowball fight.",
+   "ps": "hæv ɐ snˈObˌɔl fˈIt .",
+   "file": "audio/w/have-a-snowball-fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a snowball fight",
+   "pos": "",
+   "key": "have-a-snowball-fight",
+   "text": "have a snowball fight.",
+   "ps": "hæv ɐ snˈObˌɔl fˈIt .",
+   "file": "audio/w/have-a-snowball-fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a sore throat",
+   "pos": "",
+   "key": "have-a-sore-throat",
+   "text": "have a sore throat.",
+   "ps": "hæv ɐ sˈɔɹ θɹˈOt .",
+   "file": "audio/w/have-a-sore-throat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a special love for",
+   "pos": "phr.",
+   "key": "have-a-special-love-for",
+   "text": "have a special love for.",
+   "ps": "hæv ɐ spˈɛʃᵊl lˈʌv fɔɹ .",
+   "file": "audio/w/have-a-special-love-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a sweet tooth",
+   "pos": "phr.",
+   "key": "have-a-sweet-tooth",
+   "text": "have a sweet tooth.",
+   "ps": "hæv ɐ swˈit tˈuθ .",
+   "file": "audio/w/have-a-sweet-tooth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a sweet tooth",
+   "pos": "",
+   "key": "have-a-sweet-tooth",
+   "text": "have a sweet tooth.",
+   "ps": "hæv ɐ swˈit tˈuθ .",
+   "file": "audio/w/have-a-sweet-tooth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a swim",
+   "pos": "phr.",
+   "key": "have-a-swim",
+   "text": "have a swim.",
+   "ps": "hæv ɐ swˈɪm .",
+   "file": "audio/w/have-a-swim.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a talk",
+   "pos": "phr.",
+   "key": "have-a-talk",
+   "text": "have a talk.",
+   "ps": "hæv ɐ tˈɔk .",
+   "file": "audio/w/have-a-talk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a talk with",
+   "pos": "phr.",
+   "key": "have-a-talk-with",
+   "text": "have a talk with.",
+   "ps": "hæv ɐ tˈɔk wɪð .",
+   "file": "audio/w/have-a-talk-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a talk with",
+   "pos": "",
+   "key": "have-a-talk-with",
+   "text": "have a talk with.",
+   "ps": "hæv ɐ tˈɔk wɪð .",
+   "file": "audio/w/have-a-talk-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a taste",
+   "pos": "phr.",
+   "key": "have-a-taste",
+   "text": "have a taste.",
+   "ps": "hæv ɐ tˈAst .",
+   "file": "audio/w/have-a-taste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a toothache",
+   "pos": "phr.",
+   "key": "have-a-toothache",
+   "text": "have a toothache.",
+   "ps": "hæv ɐ tˈuθˌAk .",
+   "file": "audio/w/have-a-toothache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a trip to",
+   "pos": "phr.",
+   "key": "have-a-trip-to",
+   "text": "have a trip to.",
+   "ps": "hæv ɐ tɹˈɪp tu .",
+   "file": "audio/w/have-a-trip-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a try",
+   "pos": "phr.",
+   "key": "have-a-try",
+   "text": "have a try.",
+   "ps": "hæv ɐ tɹˈI .",
+   "file": "audio/w/have-a-try.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a try",
+   "pos": "",
+   "key": "have-a-try",
+   "text": "have a try.",
+   "ps": "hæv ɐ tɹˈI .",
+   "file": "audio/w/have-a-try.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a wonderful time",
+   "pos": "phr.",
+   "key": "have-a-wonderful-time",
+   "text": "have a wonderful time.",
+   "ps": "hæv ɐ wˈʌndəɹfᵊl tˈIm .",
+   "file": "audio/w/have-a-wonderful-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a word with",
+   "pos": "phr.",
+   "key": "have-a-word-with",
+   "text": "have a word with.",
+   "ps": "hæv ɐ wˈɜɹd wɪð .",
+   "file": "audio/w/have-a-word-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an argument with",
+   "pos": "phr.",
+   "key": "have-an-argument-with",
+   "text": "have an argument with.",
+   "ps": "hæv ɐn ˈɑɹɡjəmənt wɪð .",
+   "file": "audio/w/have-an-argument-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an argument with",
+   "pos": "",
+   "key": "have-an-argument-with",
+   "text": "have an argument with.",
+   "ps": "hæv ɐn ˈɑɹɡjəmənt wɪð .",
+   "file": "audio/w/have-an-argument-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an easy time doing sth",
+   "pos": "phr.",
+   "key": "have-an-easy-time-doing-sth",
+   "text": "have an easy time doing something.",
+   "ps": "hæv ɐn ˈizi tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-an-easy-time-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an effect on",
+   "pos": "phr.",
+   "key": "have-an-effect-on",
+   "text": "have an effect on.",
+   "ps": "hæv ɐn əfˈɛkt ˌɔn .",
+   "file": "audio/w/have-an-effect-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an effect on",
+   "pos": "",
+   "key": "have-an-effect-on",
+   "text": "have an effect on.",
+   "ps": "hæv ɐn əfˈɛkt ˌɔn .",
+   "file": "audio/w/have-an-effect-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an idea",
+   "pos": "phr.",
+   "key": "have-an-idea",
+   "text": "have an idea.",
+   "ps": "hæv ɐn Idˈiə .",
+   "file": "audio/w/have-an-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an idea",
+   "pos": "",
+   "key": "have-an-idea",
+   "text": "have an idea.",
+   "ps": "hæv ɐn Idˈiə .",
+   "file": "audio/w/have-an-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an influence on",
+   "pos": "phr.",
+   "key": "have-an-influence-on",
+   "text": "have an influence on.",
+   "ps": "hæv ɐn ˈɪnflʊəns ˌɔn .",
+   "file": "audio/w/have-an-influence-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have an influence on",
+   "pos": "",
+   "key": "have-an-influence-on",
+   "text": "have an influence on.",
+   "ps": "hæv ɐn ˈɪnflʊəns ˌɔn .",
+   "file": "audio/w/have-an-influence-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have been to",
+   "pos": "phr.",
+   "key": "have-been-to",
+   "text": "have been to.",
+   "ps": "hæv bɪn tu .",
+   "file": "audio/w/have-been-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have been to",
+   "pos": "",
+   "key": "have-been-to",
+   "text": "have been to.",
+   "ps": "hæv bɪn tu .",
+   "file": "audio/w/have-been-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have breakfast",
+   "pos": "phr.",
+   "key": "have-breakfast",
+   "text": "have breakfast.",
+   "ps": "hæv bɹˈɛkfəst .",
+   "file": "audio/w/have-breakfast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have breakfast",
+   "pos": "",
+   "key": "have-breakfast",
+   "text": "have breakfast.",
+   "ps": "hæv bɹˈɛkfəst .",
+   "file": "audio/w/have-breakfast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have classes",
+   "pos": "phr.",
+   "key": "have-classes",
+   "text": "have classes.",
+   "ps": "hæv klˈæsᵻz .",
+   "file": "audio/w/have-classes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have classes",
+   "pos": "",
+   "key": "have-classes",
+   "text": "have classes.",
+   "ps": "hæv klˈæsᵻz .",
+   "file": "audio/w/have-classes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have clear plans for",
+   "pos": "phr.",
+   "key": "have-clear-plans-for",
+   "text": "have clear plans for.",
+   "ps": "hæv klˈɪɹ plˈænz fɔɹ .",
+   "file": "audio/w/have-clear-plans-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have conversations with",
+   "pos": "",
+   "key": "have-conversations-with",
+   "text": "have conversations with.",
+   "ps": "hæv kˌɑnvəɹsˈAʃənz wɪð .",
+   "file": "audio/w/have-conversations-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have difficulty doing sth.",
+   "pos": "phr.",
+   "key": "have-difficulty-doing-sth~7dc79ae4",
+   "text": "have difficulty doing something.",
+   "ps": "hæv dˈɪfəkəlti dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-difficulty-doing-sth~7dc79ae4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have difficulty doing sth",
+   "pos": "phr.",
+   "key": "have-difficulty-doing-sth",
+   "text": "have difficulty doing something.",
+   "ps": "hæv dˈɪfəkəlti dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-difficulty-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have difficulty doing sth",
+   "pos": "",
+   "key": "have-difficulty-doing-sth",
+   "text": "have difficulty doing something.",
+   "ps": "hæv dˈɪfəkəlti dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-difficulty-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have difficulty in doing",
+   "pos": "",
+   "key": "have-difficulty-in-doing",
+   "text": "have difficulty in doing.",
+   "ps": "hæv dˈɪfəkəlti ɪn dˈuɪŋ .",
+   "file": "audio/w/have-difficulty-in-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have difficulty (in) doing sth",
+   "pos": "phr.",
+   "key": "have-difficulty-in-doing-sth~d4f8206c",
+   "text": "have difficulty in doing something.",
+   "ps": "hæv dˈɪfəkəlti ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-difficulty-in-doing-sth~d4f8206c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have dinner",
+   "pos": "phr.",
+   "key": "have-dinner",
+   "text": "have dinner.",
+   "ps": "hæv dˈɪnəɹ .",
+   "file": "audio/w/have-dinner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have each other's backs",
+   "pos": "phr.",
+   "key": "have-each-other-s-backs~e3d9dc48",
+   "text": "have each other's backs.",
+   "ps": "hæv ˈiʧ ˈʌðəɹz bˈæks .",
+   "file": "audio/w/have-each-other-s-backs~e3d9dc48.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have enough to eat",
+   "pos": "phr.",
+   "key": "have-enough-to-eat",
+   "text": "have enough to eat.",
+   "ps": "hæv ɪnˈʌf tʊ ˈit .",
+   "file": "audio/w/have-enough-to-eat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun",
+   "pos": "phr.",
+   "key": "have-fun",
+   "text": "have fun.",
+   "ps": "hæv fˈʌn .",
+   "file": "audio/w/have-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun",
+   "pos": "",
+   "key": "have-fun",
+   "text": "have fun.",
+   "ps": "hæv fˈʌn .",
+   "file": "audio/w/have-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun doing",
+   "pos": "",
+   "key": "have-fun-doing",
+   "text": "have fun doing.",
+   "ps": "hæv fˈʌn dˈuɪŋ .",
+   "file": "audio/w/have-fun-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun doing",
+   "pos": "phr.",
+   "key": "have-fun-doing",
+   "text": "have fun doing.",
+   "ps": "hæv fˈʌn dˈuɪŋ .",
+   "file": "audio/w/have-fun-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun doing sth",
+   "pos": "phr.",
+   "key": "have-fun-doing-sth",
+   "text": "have fun doing something.",
+   "ps": "hæv fˈʌn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-fun-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun doing sth.",
+   "pos": "phr.",
+   "key": "have-fun-doing-sth~5a57d842",
+   "text": "have fun doing something.",
+   "ps": "hæv fˈʌn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-fun-doing-sth~5a57d842.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun with",
+   "pos": "phr.",
+   "key": "have-fun-with",
+   "text": "have fun with.",
+   "ps": "hæv fˈʌn wɪð .",
+   "file": "audio/w/have-fun-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have fun with",
+   "pos": "",
+   "key": "have-fun-with",
+   "text": "have fun with.",
+   "ps": "hæv fˈʌn wɪð .",
+   "file": "audio/w/have-fun-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have gone to",
+   "pos": "phr.",
+   "key": "have-gone-to",
+   "text": "have gone to.",
+   "ps": "hæv ɡɔn tu .",
+   "file": "audio/w/have-gone-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have got",
+   "pos": "phr.",
+   "key": "have-got",
+   "text": "have got.",
+   "ps": "hæv ɡˈɑt .",
+   "file": "audio/w/have-got.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have great fun",
+   "pos": "phr.",
+   "key": "have-great-fun",
+   "text": "have great fun.",
+   "ps": "hæv ɡɹˈAt fˈʌn .",
+   "file": "audio/w/have-great-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have great fun",
+   "pos": "",
+   "key": "have-great-fun",
+   "text": "have great fun.",
+   "ps": "hæv ɡɹˈAt fˈʌn .",
+   "file": "audio/w/have-great-fun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have—had",
+   "pos": "",
+   "key": "have-had~9fa7ca78",
+   "text": "have—had.",
+   "ps": "hˈæv — hˌæd .",
+   "file": "audio/w/have-had~9fa7ca78.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have … in common",
+   "pos": "",
+   "key": "have-in-common~fe2ced03",
+   "text": "have something in common.",
+   "ps": "hæv sˈʌmθˌɪŋ ɪn kˈɑmən .",
+   "file": "audio/w/have-in-common~fe2ced03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have ... in common",
+   "pos": "",
+   "key": "have-in-common~2ab9402d",
+   "text": "have something in common.",
+   "ps": "hæv sˈʌmθˌɪŋ ɪn kˈɑmən .",
+   "file": "audio/w/have-in-common~2ab9402d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have … in common",
+   "pos": "phr.",
+   "key": "have-in-common~fe2ced03",
+   "text": "have something in common.",
+   "ps": "hæv sˈʌmθˌɪŋ ɪn kˈɑmən .",
+   "file": "audio/w/have-in-common~fe2ced03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have influence on",
+   "pos": "phr.",
+   "key": "have-influence-on",
+   "text": "have influence on.",
+   "ps": "hæv ˈɪnflʊəns ˌɔn .",
+   "file": "audio/w/have-influence-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have lessons",
+   "pos": "phr.",
+   "key": "have-lessons",
+   "text": "have lessons.",
+   "ps": "hæv lˈɛsənz .",
+   "file": "audio/w/have-lessons.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have little interest in",
+   "pos": "phr.",
+   "key": "have-little-interest-in",
+   "text": "have little interest in.",
+   "ps": "hæv lˈɪTᵊl ˈɪntɹəst ˈɪn .",
+   "file": "audio/w/have-little-interest-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have little interest in",
+   "pos": "",
+   "key": "have-little-interest-in",
+   "text": "have little interest in.",
+   "ps": "hæv lˈɪTᵊl ˈɪntɹəst ˈɪn .",
+   "file": "audio/w/have-little-interest-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have long hair",
+   "pos": "",
+   "key": "have-long-hair",
+   "text": "have long hair.",
+   "ps": "hæv lˈɔŋ hˈɛɹ .",
+   "file": "audio/w/have-long-hair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have long hair",
+   "pos": "phr.",
+   "key": "have-long-hair",
+   "text": "have long hair.",
+   "ps": "hæv lˈɔŋ hˈɛɹ .",
+   "file": "audio/w/have-long-hair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have lunch",
+   "pos": "phr.",
+   "key": "have-lunch",
+   "text": "have lunch.",
+   "ps": "hæv lˈʌnʧ .",
+   "file": "audio/w/have-lunch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have lunch",
+   "pos": "",
+   "key": "have-lunch",
+   "text": "have lunch.",
+   "ps": "hæv lˈʌnʧ .",
+   "file": "audio/w/have-lunch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have meetings",
+   "pos": "phr.",
+   "key": "have-meetings",
+   "text": "have meetings.",
+   "ps": "hæv mˈiTɪŋz .",
+   "file": "audio/w/have-meetings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have much in common",
+   "pos": "phr.",
+   "key": "have-much-in-common",
+   "text": "have much in common.",
+   "ps": "hæv mˈʌʧ ɪn kˈɑmən .",
+   "file": "audio/w/have-much-in-common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no …",
+   "pos": "phr.",
+   "key": "have-no~26e7bc72",
+   "text": "have no.",
+   "ps": "hæv nˈO .",
+   "file": "audio/w/have-no~26e7bc72.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no choice",
+   "pos": "phr.",
+   "key": "have-no-choice",
+   "text": "have no choice.",
+   "ps": "hæv nˈO ʧˈYs .",
+   "file": "audio/w/have-no-choice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no choice but to",
+   "pos": "phr.",
+   "key": "have-no-choice-but-to",
+   "text": "have no choice but to.",
+   "ps": "hæv nˈO ʧˈYs bˌʌt tu .",
+   "file": "audio/w/have-no-choice-but-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no choice but to do",
+   "pos": "",
+   "key": "have-no-choice-but-to-do",
+   "text": "have no choice but to do.",
+   "ps": "hæv nˈO ʧˈYs bˌʌt tə dˈu .",
+   "file": "audio/w/have-no-choice-but-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no choice but to do",
+   "pos": "phr.",
+   "key": "have-no-choice-but-to-do",
+   "text": "have no choice but to do.",
+   "ps": "hæv nˈO ʧˈYs bˌʌt tə dˈu .",
+   "file": "audio/w/have-no-choice-but-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no choice but to do sth.",
+   "pos": "phr.",
+   "key": "have-no-choice-but-to-do-sth~a631a309",
+   "text": "have no choice but to do something.",
+   "ps": "hæv nˈO ʧˈYs bˌʌt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-no-choice-but-to-do-sth~a631a309.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no idea",
+   "pos": "phr.",
+   "key": "have-no-idea",
+   "text": "have no idea.",
+   "ps": "hæv nˈO Idˈiə .",
+   "file": "audio/w/have-no-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no idea",
+   "pos": "",
+   "key": "have-no-idea",
+   "text": "have no idea.",
+   "ps": "hæv nˈO Idˈiə .",
+   "file": "audio/w/have-no-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no idea of",
+   "pos": "phr.",
+   "key": "have-no-idea-of",
+   "text": "have no idea of.",
+   "ps": "hæv nˈO Idˈiə ʌv .",
+   "file": "audio/w/have-no-idea-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no idea of",
+   "pos": "",
+   "key": "have-no-idea-of",
+   "text": "have no idea of.",
+   "ps": "hæv nˈO Idˈiə ʌv .",
+   "file": "audio/w/have-no-idea-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no luck",
+   "pos": "phr.",
+   "key": "have-no-luck",
+   "text": "have no luck.",
+   "ps": "hæv nˈO lˈʌk .",
+   "file": "audio/w/have-no-luck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no time to do sth",
+   "pos": "phr.",
+   "key": "have-no-time-to-do-sth",
+   "text": "have no time to do something.",
+   "ps": "hæv nˈO tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-no-time-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have nothing in common",
+   "pos": "phr.",
+   "key": "have-nothing-in-common",
+   "text": "have nothing in common.",
+   "ps": "hæv nˈʌθɪŋ ɪn kˈɑmən .",
+   "file": "audio/w/have-nothing-in-common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have nothing in common",
+   "pos": "",
+   "key": "have-nothing-in-common",
+   "text": "have nothing in common.",
+   "ps": "hæv nˈʌθɪŋ ɪn kˈɑmən .",
+   "file": "audio/w/have-nothing-in-common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have nothing to do with",
+   "pos": "phr.",
+   "key": "have-nothing-to-do-with",
+   "text": "have nothing to do with.",
+   "ps": "hæv nˈʌθɪŋ tə dˈu wɪð .",
+   "file": "audio/w/have-nothing-to-do-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have nothing to do with",
+   "pos": "",
+   "key": "have-nothing-to-do-with",
+   "text": "have nothing to do with.",
+   "ps": "hæv nˈʌθɪŋ tə dˈu wɪð .",
+   "file": "audio/w/have-nothing-to-do-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have one's say",
+   "pos": "phr.",
+   "key": "have-one-s-say~0cfe5ce2",
+   "text": "have one's say.",
+   "ps": "hæv wˈʌnz sˈA .",
+   "file": "audio/w/have-one-s-say~0cfe5ce2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have one's say",
+   "pos": "",
+   "key": "have-one-s-say~0cfe5ce2",
+   "text": "have one's say.",
+   "ps": "hæv wˈʌnz sˈA .",
+   "file": "audio/w/have-one-s-say~0cfe5ce2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have problems doing sth.",
+   "pos": "phr.",
+   "key": "have-problems-doing-sth~2076bdc7",
+   "text": "have problems doing something.",
+   "ps": "hæv pɹˈɑbləmz dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-problems-doing-sth~2076bdc7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have problems doing sth.",
+   "pos": "",
+   "key": "have-problems-doing-sth~2076bdc7",
+   "text": "have problems doing something.",
+   "ps": "hæv pɹˈɑbləmz dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-problems-doing-sth~2076bdc7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sb. as …",
+   "pos": "phr.",
+   "key": "have-sb-as~c99672fa",
+   "text": "have somebody as.",
+   "ps": "hæv sˈʌmbədi æz .",
+   "file": "audio/w/have-sb-as~c99672fa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sb doing sth",
+   "pos": "phr.",
+   "key": "have-sb-doing-sth",
+   "text": "have somebody doing something.",
+   "ps": "hæv sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-sb-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sth do",
+   "pos": "phr.",
+   "key": "have-sth-do",
+   "text": "have something do.",
+   "ps": "hæv sˈʌmθˌɪŋ dˈu .",
+   "file": "audio/w/have-sth-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sth done",
+   "pos": "phr.",
+   "key": "have-sth-done",
+   "text": "have something done.",
+   "ps": "hæv sˈʌmθˌɪŋ dˈʌn .",
+   "file": "audio/w/have-sth-done.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sth ready",
+   "pos": "phr.",
+   "key": "have-sth-ready",
+   "text": "have something ready.",
+   "ps": "hæv sˈʌmθˌɪŋ ɹˈɛdi .",
+   "file": "audio/w/have-sth-ready.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sth. ready for sb.",
+   "pos": "",
+   "key": "have-sth-ready-for-sb~2635a8a1",
+   "text": "have something ready for somebody.",
+   "ps": "hæv sˈʌmθˌɪŋ ɹˈɛdi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/have-sth-ready-for-sb~2635a8a1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have sth. ready for sb.",
+   "pos": "phr.",
+   "key": "have-sth-ready-for-sb~2635a8a1",
+   "text": "have something ready for somebody.",
+   "ps": "hæv sˈʌmθˌɪŋ ɹˈɛdi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/have-sth-ready-for-sb~2635a8a1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have strengths in",
+   "pos": "phr.",
+   "key": "have-strengths-in",
+   "text": "have strengths in.",
+   "ps": "hæv stɹˈɛŋθs ˈɪn .",
+   "file": "audio/w/have-strengths-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have tea",
+   "pos": "phr.",
+   "key": "have-tea",
+   "text": "have tea.",
+   "ps": "hæv tˈi .",
+   "file": "audio/w/have-tea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have the ability to do sth",
+   "pos": "phr.",
+   "key": "have-the-ability-to-do-sth",
+   "text": "have the ability to do something.",
+   "ps": "hæv ði əbˈɪləTi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-the-ability-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have the flu",
+   "pos": "",
+   "key": "have-the-flu",
+   "text": "have the flu.",
+   "ps": "hæv ðə flˈu .",
+   "file": "audio/w/have-the-flu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have time to do sth.",
+   "pos": "phr.",
+   "key": "have-time-to-do-sth~ef53a6d3",
+   "text": "have time to do something.",
+   "ps": "hæv tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-time-to-do-sth~ef53a6d3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "phr.",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to do with",
+   "pos": "phr.",
+   "key": "have-to-do-with",
+   "text": "have to do with.",
+   "ps": "hæv tə dˈu wɪð .",
+   "file": "audio/w/have-to-do-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have too much on one's plate",
+   "pos": "phr.",
+   "key": "have-too-much-on-one-s-plate~d7276fdd",
+   "text": "have too much on one's plate.",
+   "ps": "hæv tˈu mˈʌʧ ˌɔn wˈʌnz plˈAt .",
+   "file": "audio/w/have-too-much-on-one-s-plate~d7276fdd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble",
+   "pos": "phr.",
+   "key": "have-trouble",
+   "text": "have trouble.",
+   "ps": "hæv tɹˈʌbᵊl .",
+   "file": "audio/w/have-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble",
+   "pos": "",
+   "key": "have-trouble",
+   "text": "have trouble.",
+   "ps": "hæv tɹˈʌbᵊl .",
+   "file": "audio/w/have-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble doing",
+   "pos": "phr.",
+   "key": "have-trouble-doing",
+   "text": "have trouble doing.",
+   "ps": "hæv tɹˈʌbᵊl dˈuɪŋ .",
+   "file": "audio/w/have-trouble-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble doing",
+   "pos": "",
+   "key": "have-trouble-doing",
+   "text": "have trouble doing.",
+   "ps": "hæv tɹˈʌbᵊl dˈuɪŋ .",
+   "file": "audio/w/have-trouble-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble doing sth",
+   "pos": "",
+   "key": "have-trouble-doing-sth",
+   "text": "have trouble doing something.",
+   "ps": "hæv tɹˈʌbᵊl dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-trouble-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble doing sth.",
+   "pos": "phr.",
+   "key": "have-trouble-doing-sth~27128fec",
+   "text": "have trouble doing something.",
+   "ps": "hæv tɹˈʌbᵊl dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-trouble-doing-sth~27128fec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble (in) doing sth",
+   "pos": "phr.",
+   "key": "have-trouble-in-doing-sth~2cd47664",
+   "text": "have trouble in doing something.",
+   "ps": "hæv tɹˈʌbᵊl ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-trouble-in-doing-sth~2cd47664.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble with",
+   "pos": "",
+   "key": "have-trouble-with",
+   "text": "have trouble with.",
+   "ps": "hæv tɹˈʌbᵊl wɪð .",
+   "file": "audio/w/have-trouble-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble with",
+   "pos": "phr.",
+   "key": "have-trouble-with",
+   "text": "have trouble with.",
+   "ps": "hæv tɹˈʌbᵊl wɪð .",
+   "file": "audio/w/have-trouble-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble with sth.",
+   "pos": "phr.",
+   "key": "have-trouble-with-sth~ca4d6f75",
+   "text": "have trouble with something.",
+   "ps": "hæv tɹˈʌbᵊl wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-trouble-with-sth~ca4d6f75.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Have you ever ...?",
+   "pos": "",
+   "key": "have-you-ever~bed1bda3",
+   "text": "Have you ever?",
+   "ps": "hˌæv ju ˈɛvəɹ ?",
+   "file": "audio/w/have-you-ever~bed1bda3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Have you ever …?",
+   "pos": "",
+   "key": "have-you-ever~325e9cd1",
+   "text": "Have you ever?",
+   "ps": "hˌæv ju ˈɛvəɹ ?",
+   "file": "audio/w/have-you-ever~325e9cd1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "haven't ... yet",
+   "pos": "phr.",
+   "key": "haven-t-yet~a37967e4",
+   "text": "haven't something yet.",
+   "ps": "hˈævᵊnt sˈʌmθˌɪŋ jˈɛt .",
+   "file": "audio/w/haven-t-yet~a37967e4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "having",
+   "pos": "",
+   "key": "having",
+   "text": "having.",
+   "ps": "hˈævɪŋ .",
+   "file": "audio/w/having.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hawthorn",
+   "pos": "n.",
+   "key": "hawthorn",
+   "text": "hawthorn.",
+   "ps": "hˈɔθˌɔɹn .",
+   "file": "audio/w/hawthorn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hawthorn",
+   "pos": "",
+   "key": "hawthorn",
+   "text": "hawthorn.",
+   "ps": "hˈɔθˌɔɹn .",
+   "file": "audio/w/hawthorn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "haze",
+   "pos": "n.",
+   "key": "haze",
+   "text": "haze.",
+   "ps": "hˈAz .",
+   "file": "audio/w/haze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "He",
+   "pos": "pron.",
+   "key": "he~5beb31d6",
+   "text": "He.",
+   "ps": "hˌi .",
+   "file": "audio/w/he~5beb31d6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head",
+   "pos": "n.",
+   "key": "head",
+   "text": "head.",
+   "ps": "hˈɛd .",
+   "file": "audio/w/head.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head",
+   "pos": "v.",
+   "key": "head",
+   "text": "head.",
+   "ps": "hˈɛd .",
+   "file": "audio/w/head.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head coach",
+   "pos": "phr.",
+   "key": "head-coach",
+   "text": "head coach.",
+   "ps": "hˈɛd kˈOʧ .",
+   "file": "audio/w/head-coach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head out",
+   "pos": "phr.",
+   "key": "head-out",
+   "text": "head out.",
+   "ps": "hˈɛd ˈWt .",
+   "file": "audio/w/head-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head out",
+   "pos": "",
+   "key": "head-out",
+   "text": "head out.",
+   "ps": "hˈɛd ˈWt .",
+   "file": "audio/w/head-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head teacher",
+   "pos": "n.",
+   "key": "head-teacher",
+   "text": "head teacher.",
+   "ps": "hˈɛd tˈiʧəɹ .",
+   "file": "audio/w/head-teacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head teacher",
+   "pos": "phr.",
+   "key": "head-teacher",
+   "text": "head teacher.",
+   "ps": "hˈɛd tˈiʧəɹ .",
+   "file": "audio/w/head-teacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head teacher",
+   "pos": "",
+   "key": "head-teacher",
+   "text": "head teacher.",
+   "ps": "hˈɛd tˈiʧəɹ .",
+   "file": "audio/w/head-teacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head toward",
+   "pos": "phr.",
+   "key": "head-toward",
+   "text": "head toward.",
+   "ps": "hˈɛd tˈɔɹd .",
+   "file": "audio/w/head-toward.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head toward",
+   "pos": "",
+   "key": "head-toward",
+   "text": "head toward.",
+   "ps": "hˈɛd tˈɔɹd .",
+   "file": "audio/w/head-toward.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headache",
+   "pos": "",
+   "key": "headache",
+   "text": "headache.",
+   "ps": "hˈɛdˌAk .",
+   "file": "audio/w/headache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headache",
+   "pos": "n.",
+   "key": "headache",
+   "text": "headache.",
+   "ps": "hˈɛdˌAk .",
+   "file": "audio/w/headache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headphones",
+   "pos": "n.",
+   "key": "headphones",
+   "text": "headphones.",
+   "ps": "hˈɛdfˌOnz .",
+   "file": "audio/w/headphones.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headset",
+   "pos": "n.",
+   "key": "headset",
+   "text": "headset.",
+   "ps": "hˈɛdsˌɛt .",
+   "file": "audio/w/headset.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headset",
+   "pos": "",
+   "key": "headset",
+   "text": "headset.",
+   "ps": "hˈɛdsˌɛt .",
+   "file": "audio/w/headset.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headshot",
+   "pos": "n.",
+   "key": "headshot",
+   "text": "headshot.",
+   "ps": "hˈɛdʃˌɑt .",
+   "file": "audio/w/headshot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headshot",
+   "pos": "",
+   "key": "headshot",
+   "text": "headshot.",
+   "ps": "hˈɛdʃˌɑt .",
+   "file": "audio/w/headshot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headteacher",
+   "pos": "n.",
+   "key": "headteacher",
+   "text": "headteacher.",
+   "ps": "hˈɛdtiʧəɹ .",
+   "file": "audio/w/headteacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "headteacher",
+   "pos": "",
+   "key": "headteacher",
+   "text": "headteacher.",
+   "ps": "hˈɛdtiʧəɹ .",
+   "file": "audio/w/headteacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heal",
+   "pos": "v.",
+   "key": "heal",
+   "text": "heal.",
+   "ps": "hˈil .",
+   "file": "audio/w/heal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healing",
+   "pos": "n.",
+   "key": "healing",
+   "text": "healing.",
+   "ps": "hˈilɪŋ .",
+   "file": "audio/w/healing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healing",
+   "pos": "",
+   "key": "healing",
+   "text": "healing.",
+   "ps": "hˈilɪŋ .",
+   "file": "audio/w/healing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "health",
+   "pos": "n.",
+   "key": "health",
+   "text": "health.",
+   "ps": "hˈɛlθ .",
+   "file": "audio/w/health.opus"
+  },
+  {
+   "kind": "w",
+   "w": "health",
+   "pos": "",
+   "key": "health",
+   "text": "health.",
+   "ps": "hˈɛlθ .",
+   "file": "audio/w/health.opus"
+  },
+  {
+   "kind": "w",
+   "w": "health magazine",
+   "pos": "",
+   "key": "health-magazine",
+   "text": "health magazine.",
+   "ps": "hˈɛlθ mˈæɡəzˌin .",
+   "file": "audio/w/health-magazine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthcare",
+   "pos": "n.",
+   "key": "healthcare",
+   "text": "healthcare.",
+   "ps": "hˈɛlθkˌɛɹ .",
+   "file": "audio/w/healthcare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthcare",
+   "pos": "",
+   "key": "healthcare",
+   "text": "healthcare.",
+   "ps": "hˈɛlθkˌɛɹ .",
+   "file": "audio/w/healthcare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthcare worker",
+   "pos": "phr.",
+   "key": "healthcare-worker",
+   "text": "healthcare worker.",
+   "ps": "hˈɛlθkˌɛɹ wˈɜɹkəɹ .",
+   "file": "audio/w/healthcare-worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthcare worker",
+   "pos": "",
+   "key": "healthcare-worker",
+   "text": "healthcare worker.",
+   "ps": "hˈɛlθkˌɛɹ wˈɜɹkəɹ .",
+   "file": "audio/w/healthcare-worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthier",
+   "pos": "adj.",
+   "key": "healthier",
+   "text": "healthier.",
+   "ps": "hˈɛlθiəɹ .",
+   "file": "audio/w/healthier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthily",
+   "pos": "adv.",
+   "key": "healthily",
+   "text": "healthily.",
+   "ps": "hˈɛlθəli .",
+   "file": "audio/w/healthily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthily",
+   "pos": "",
+   "key": "healthily",
+   "text": "healthily.",
+   "ps": "hˈɛlθəli .",
+   "file": "audio/w/healthily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy",
+   "pos": "adj.",
+   "key": "healthy",
+   "text": "healthy.",
+   "ps": "hˈɛlθi .",
+   "file": "audio/w/healthy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy",
+   "pos": "",
+   "key": "healthy",
+   "text": "healthy.",
+   "ps": "hˈɛlθi .",
+   "file": "audio/w/healthy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy eating",
+   "pos": "",
+   "key": "healthy-eating",
+   "text": "healthy eating.",
+   "ps": "hˈɛlθi ˈiTɪŋ .",
+   "file": "audio/w/healthy-eating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy eating",
+   "pos": "phr.",
+   "key": "healthy-eating",
+   "text": "healthy eating.",
+   "ps": "hˈɛlθi ˈiTɪŋ .",
+   "file": "audio/w/healthy-eating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy living habits",
+   "pos": "",
+   "key": "healthy-living-habits",
+   "text": "healthy living habits.",
+   "ps": "hˈɛlθi lˈɪvɪŋ hˈæbəts .",
+   "file": "audio/w/healthy-living-habits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear",
+   "pos": "v.",
+   "key": "hear",
+   "text": "hear.",
+   "ps": "hˈɪɹ .",
+   "file": "audio/w/hear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear",
+   "pos": "",
+   "key": "hear",
+   "text": "hear.",
+   "ps": "hˈɪɹ .",
+   "file": "audio/w/hear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear about",
+   "pos": "phr.",
+   "key": "hear-about",
+   "text": "hear about.",
+   "ps": "hˈɪɹ əbˈWt .",
+   "file": "audio/w/hear-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear about",
+   "pos": "",
+   "key": "hear-about",
+   "text": "hear about.",
+   "ps": "hˈɪɹ əbˈWt .",
+   "file": "audio/w/hear-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear from",
+   "pos": "phr.",
+   "key": "hear-from",
+   "text": "hear from.",
+   "ps": "hˈɪɹ fɹʌm .",
+   "file": "audio/w/hear-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear from",
+   "pos": "",
+   "key": "hear-from",
+   "text": "hear from.",
+   "ps": "hˈɪɹ fɹʌm .",
+   "file": "audio/w/hear-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear from",
+   "pos": "v. phr.",
+   "key": "hear-from",
+   "text": "hear from.",
+   "ps": "hˈɪɹ fɹʌm .",
+   "file": "audio/w/hear-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear from sb.",
+   "pos": "phr.",
+   "key": "hear-from-sb~a534259e",
+   "text": "hear from somebody.",
+   "ps": "hˈɪɹ fɹʌm sˈʌmbədi .",
+   "file": "audio/w/hear-from-sb~a534259e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear from sb.",
+   "pos": "",
+   "key": "hear-from-sb~a534259e",
+   "text": "hear from somebody.",
+   "ps": "hˈɪɹ fɹʌm sˈʌmbədi .",
+   "file": "audio/w/hear-from-sb~a534259e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear of",
+   "pos": "",
+   "key": "hear-of",
+   "text": "hear of.",
+   "ps": "hˈɪɹ ʌv .",
+   "file": "audio/w/hear-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear of",
+   "pos": "phr.",
+   "key": "hear-of",
+   "text": "hear of.",
+   "ps": "hˈɪɹ ʌv .",
+   "file": "audio/w/hear-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear sb. do sth.",
+   "pos": "phr.",
+   "key": "hear-sb-do-sth~e0c0a8d2",
+   "text": "hear somebody do something.",
+   "ps": "hˈɪɹ sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/hear-sb-do-sth~e0c0a8d2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear sb. doing sth.",
+   "pos": "phr.",
+   "key": "hear-sb-doing-sth~020f2b2c",
+   "text": "hear somebody doing something.",
+   "ps": "hˈɪɹ sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/hear-sb-doing-sth~020f2b2c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear sb doing sth",
+   "pos": "phr.",
+   "key": "hear-sb-doing-sth",
+   "text": "hear somebody doing something.",
+   "ps": "hˈɪɹ sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/hear-sb-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear sb/sth doing",
+   "pos": "phr.",
+   "key": "hear-sb-sth-doing~5ca622d7",
+   "text": "hear somebody or something doing.",
+   "ps": "hˈɪɹ sˈʌmbədi ɔɹ sˈʌmθˌɪŋ dˈuɪŋ .",
+   "file": "audio/w/hear-sb-sth-doing~5ca622d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heard",
+   "pos": "v.",
+   "key": "heard",
+   "text": "heard.",
+   "ps": "hˈɜɹd .",
+   "file": "audio/w/heard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heard of",
+   "pos": "v. phr.",
+   "key": "heard-of",
+   "text": "heard of.",
+   "ps": "hˈɜɹd ʌv .",
+   "file": "audio/w/heard-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hearing",
+   "pos": "n.",
+   "key": "hearing",
+   "text": "hearing.",
+   "ps": "hˈɪɹɪŋ .",
+   "file": "audio/w/hearing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hearing",
+   "pos": "v.",
+   "key": "hearing",
+   "text": "hearing.",
+   "ps": "hˈɪɹɪŋ .",
+   "file": "audio/w/hearing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hearings",
+   "pos": "n.",
+   "key": "hearings",
+   "text": "hearings.",
+   "ps": "hˈɪɹɪŋz .",
+   "file": "audio/w/hearings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hears",
+   "pos": "v.",
+   "key": "hears",
+   "text": "hears.",
+   "ps": "hˈɪɹz .",
+   "file": "audio/w/hears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart",
+   "pos": "n.",
+   "key": "heart",
+   "text": "heart.",
+   "ps": "hˈɑɹt .",
+   "file": "audio/w/heart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart",
+   "pos": "",
+   "key": "heart",
+   "text": "heart.",
+   "ps": "hˈɑɹt .",
+   "file": "audio/w/heart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart in one's mouth",
+   "pos": "phr.",
+   "key": "heart-in-one-s-mouth~c1ccf473",
+   "text": "heart in one's mouth.",
+   "ps": "hˈɑɹt ɪn wˈʌnz mˈWθ .",
+   "file": "audio/w/heart-in-one-s-mouth~c1ccf473.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart in one's mouth",
+   "pos": "",
+   "key": "heart-in-one-s-mouth~c1ccf473",
+   "text": "heart in one's mouth.",
+   "ps": "hˈɑɹt ɪn wˈʌnz mˈWθ .",
+   "file": "audio/w/heart-in-one-s-mouth~c1ccf473.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart rate",
+   "pos": "phr.",
+   "key": "heart-rate",
+   "text": "heart rate.",
+   "ps": "hˈɑɹt ɹˈAt .",
+   "file": "audio/w/heart-rate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart rate",
+   "pos": "",
+   "key": "heart-rate",
+   "text": "heart rate.",
+   "ps": "hˈɑɹt ɹˈAt .",
+   "file": "audio/w/heart-rate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart-to-heart",
+   "pos": "adj.",
+   "key": "heart-to-heart~d751bd92",
+   "text": "heart-to-heart.",
+   "ps": "hˌɑɹttəhˈɑɹt .",
+   "file": "audio/w/heart-to-heart~d751bd92.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart-to-heart talk",
+   "pos": "",
+   "key": "heart-to-heart-talk~326bd5e0",
+   "text": "heart-to-heart talk.",
+   "ps": "hˌɑɹttəhˈɑɹt tˈɔk .",
+   "file": "audio/w/heart-to-heart-talk~326bd5e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart-to-heart talk",
+   "pos": "phr.",
+   "key": "heart-to-heart-talk~326bd5e0",
+   "text": "heart-to-heart talk.",
+   "ps": "hˌɑɹttəhˈɑɹt tˈɔk .",
+   "file": "audio/w/heart-to-heart-talk~326bd5e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart trouble",
+   "pos": "phr.",
+   "key": "heart-trouble",
+   "text": "heart trouble.",
+   "ps": "hˈɑɹt tɹˈʌbᵊl .",
+   "file": "audio/w/heart-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heart trouble",
+   "pos": "",
+   "key": "heart-trouble",
+   "text": "heart trouble.",
+   "ps": "hˈɑɹt tɹˈʌbᵊl .",
+   "file": "audio/w/heart-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartbroken",
+   "pos": "adj.",
+   "key": "heartbroken",
+   "text": "heartbroken.",
+   "ps": "hˈɑɹtbɹˌOkᵊn .",
+   "file": "audio/w/heartbroken.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartbroken",
+   "pos": "",
+   "key": "heartbroken",
+   "text": "heartbroken.",
+   "ps": "hˈɑɹtbɹˌOkᵊn .",
+   "file": "audio/w/heartbroken.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartfelt",
+   "pos": "adj.",
+   "key": "heartfelt",
+   "text": "heartfelt.",
+   "ps": "hˈɑɹtfˌɛlt .",
+   "file": "audio/w/heartfelt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartfelt",
+   "pos": "",
+   "key": "heartfelt",
+   "text": "heartfelt.",
+   "ps": "hˈɑɹtfˌɛlt .",
+   "file": "audio/w/heartfelt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hearts",
+   "pos": "n.",
+   "key": "hearts",
+   "text": "hearts.",
+   "ps": "hˈɑɹts .",
+   "file": "audio/w/hearts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartwarming",
+   "pos": "adj.",
+   "key": "heartwarming",
+   "text": "heartwarming.",
+   "ps": "hˈɑɹtwˌɔɹmɪŋ .",
+   "file": "audio/w/heartwarming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heartwarming",
+   "pos": "",
+   "key": "heartwarming",
+   "text": "heartwarming.",
+   "ps": "hˈɑɹtwˌɔɹmɪŋ .",
+   "file": "audio/w/heartwarming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat",
+   "pos": "v.",
+   "key": "heat",
+   "text": "heat.",
+   "ps": "hˈit .",
+   "file": "audio/w/heat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat",
+   "pos": "n.",
+   "key": "heat",
+   "text": "heat.",
+   "ps": "hˈit .",
+   "file": "audio/w/heat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat",
+   "pos": "",
+   "key": "heat",
+   "text": "heat.",
+   "ps": "hˈit .",
+   "file": "audio/w/heat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat some oil",
+   "pos": "",
+   "key": "heat-some-oil",
+   "text": "heat some oil.",
+   "ps": "hˈit sˌʌm ˈYl .",
+   "file": "audio/w/heat-some-oil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat up",
+   "pos": "phr.",
+   "key": "heat-up",
+   "text": "heat up.",
+   "ps": "hˈit ˌʌp .",
+   "file": "audio/w/heat-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat wave",
+   "pos": "phr.",
+   "key": "heat-wave",
+   "text": "heat wave.",
+   "ps": "hˈit wˈAv .",
+   "file": "audio/w/heat-wave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat wave",
+   "pos": "",
+   "key": "heat-wave",
+   "text": "heat wave.",
+   "ps": "hˈit wˈAv .",
+   "file": "audio/w/heat-wave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heat wave",
+   "pos": "n.",
+   "key": "heat-wave",
+   "text": "heat wave.",
+   "ps": "hˈit wˈAv .",
+   "file": "audio/w/heat-wave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heated",
+   "pos": "adj.",
+   "key": "heated",
+   "text": "heated.",
+   "ps": "hˈiTᵻd .",
+   "file": "audio/w/heated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavier",
+   "pos": "adj.",
+   "key": "heavier",
+   "text": "heavier.",
+   "ps": "hˈɛviəɹ .",
+   "file": "audio/w/heavier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavily",
+   "pos": "adv.",
+   "key": "heavily",
+   "text": "heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavily",
+   "pos": "",
+   "key": "heavily",
+   "text": "heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy",
+   "pos": "adj.",
+   "key": "heavy",
+   "text": "heavy.",
+   "ps": "hˈɛvi .",
+   "file": "audio/w/heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy",
+   "pos": "",
+   "key": "heavy",
+   "text": "heavy.",
+   "ps": "hˈɛvi .",
+   "file": "audio/w/heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy rain",
+   "pos": "phr.",
+   "key": "heavy-rain",
+   "text": "heavy rain.",
+   "ps": "hˈɛvi ɹˈAn .",
+   "file": "audio/w/heavy-rain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy rainfall",
+   "pos": "phr.",
+   "key": "heavy-rainfall",
+   "text": "heavy rainfall.",
+   "ps": "hˈɛvi ɹˈAnfˌɔl .",
+   "file": "audio/w/heavy-rainfall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy schoolwork",
+   "pos": "",
+   "key": "heavy-schoolwork",
+   "text": "heavy schoolwork.",
+   "ps": "hˈɛvi skˈulwˌɜɹk .",
+   "file": "audio/w/heavy-schoolwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy smoke",
+   "pos": "phr.",
+   "key": "heavy-smoke",
+   "text": "heavy smoke.",
+   "ps": "hˈɛvi smˈOk .",
+   "file": "audio/w/heavy-smoke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy traffic",
+   "pos": "phr.",
+   "key": "heavy-traffic",
+   "text": "heavy traffic.",
+   "ps": "hˈɛvi tɹˈæfɪk .",
+   "file": "audio/w/heavy-traffic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy traffic",
+   "pos": "",
+   "key": "heavy-traffic",
+   "text": "heavy traffic.",
+   "ps": "hˈɛvi tɹˈæfɪk .",
+   "file": "audio/w/heavy-traffic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hectare",
+   "pos": "n.",
+   "key": "hectare",
+   "text": "hectare.",
+   "ps": "hˈɛktˌɛɹ .",
+   "file": "audio/w/hectare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hectare",
+   "pos": "",
+   "key": "hectare",
+   "text": "hectare.",
+   "ps": "hˈɛktˌɛɹ .",
+   "file": "audio/w/hectare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hedge",
+   "pos": "n.",
+   "key": "hedge",
+   "text": "hedge.",
+   "ps": "hˈɛʤ .",
+   "file": "audio/w/hedge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hedge",
+   "pos": "",
+   "key": "hedge",
+   "text": "hedge.",
+   "ps": "hˈɛʤ .",
+   "file": "audio/w/hedge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "height",
+   "pos": "",
+   "key": "height",
+   "text": "height.",
+   "ps": "hˈIt .",
+   "file": "audio/w/height.opus"
+  },
+  {
+   "kind": "w",
+   "w": "height",
+   "pos": "n.",
+   "key": "height",
+   "text": "height.",
+   "ps": "hˈIt .",
+   "file": "audio/w/height.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Heimlich Maneuver",
+   "pos": "n.",
+   "key": "heimlich-maneuver~bbab5b2f",
+   "text": "Heimlich Maneuver.",
+   "ps": "hˈImlɪk mənˈuvəɹ .",
+   "file": "audio/w/heimlich-maneuver~bbab5b2f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "held",
+   "pos": "v.",
+   "key": "held",
+   "text": "held.",
+   "ps": "hˈɛld .",
+   "file": "audio/w/held.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Helen's",
+   "pos": "",
+   "key": "helen-s~7ff76917",
+   "text": "Helen's.",
+   "ps": "hˈɛlənz .",
+   "file": "audio/w/helen-s~7ff76917.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helmet",
+   "pos": "",
+   "key": "helmet",
+   "text": "helmet.",
+   "ps": "hˈɛlmət .",
+   "file": "audio/w/helmet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "n.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help do sth.",
+   "pos": "phr.",
+   "key": "help-do-sth~05ad5bc4",
+   "text": "help do something.",
+   "ps": "hˈɛlp dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/help-do-sth~05ad5bc4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help out",
+   "pos": "phr.",
+   "key": "help-out",
+   "text": "help out.",
+   "ps": "hˈɛlp ˈWt .",
+   "file": "audio/w/help-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help out",
+   "pos": "",
+   "key": "help-out",
+   "text": "help out.",
+   "ps": "hˈɛlp ˈWt .",
+   "file": "audio/w/help-out.opus"
+  }
+ ]
+}
