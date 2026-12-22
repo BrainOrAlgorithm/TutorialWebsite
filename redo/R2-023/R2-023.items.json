@@ -1,0 +1,87 @@
+{
+ "id": "R2-023",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bus stop",
+   "pos": "phr.",
+   "key": "bus-stop",
+   "text": "bus stop.",
+   "ps": "bˈʌs stˈɑp .",
+   "file": "audio/w/bus-stop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "later on",
+   "pos": "",
+   "key": "later-on",
+   "text": "later on.",
+   "ps": "lˈATəɹ ˌɔn .",
+   "file": "audio/w/later-on.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
+   "key": "1b50f6b9",
+   "text": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
+   "file": "audio/s/R2-023/1b50f6b9.opus",
+   "ps": "ˌʌnlˈʌkəli , ɐ stɹˈɔŋ stˈɔɹm dəstɹˈYd hɪz ʃˈɪp , ænd ˈɔl ði ˈʌðəɹ sˈAləɹz dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why aren't you writing, Wang Han?\"",
+   "key": "408d4832",
+   "text": "\"Why aren't you writing, Wang Han?\"",
+   "file": "audio/s/R2-023/408d4832.opus",
+   "ps": "“ wˌI ˌɑɹnt ju ɹˈITɪŋ , wˈɑŋ hˈɑn ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not all birds act the same way toward artificial light.",
+   "key": "5da440cc",
+   "text": "Not all birds act the same way toward artificial light.",
+   "file": "audio/s/R2-023/5da440cc.opus",
+   "ps": "nˌɑt ˈɔl bˈɜɹdz ˈækt ðə sˈAm wˈA tˈɔɹd ˌɑɹTəfˈɪʃᵊl lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous.",
+   "key": "88064eca",
+   "text": "Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous.",
+   "file": "audio/s/R2-023/88064eca.opus",
+   "ps": "kˈɪTi : hmm . . . ˌIm nˌɑt vˈɛɹi ɡˈʊd æt spˈikɪŋ ɪn fɹˈʌnt ʌv pˈipᵊl . ðˈæt mˌAks mˌi nˈɜɹvəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Usually Xu traveled on foot.",
+   "key": "ad46f6f5",
+   "text": "Usually Xu traveled on foot.",
+   "file": "audio/s/R2-023/ad46f6f5.opus",
+   "ps": "jˈuʒəwəli ʃjˈu tɹˈævəld ˌɔn fˈʊt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has snowed a lot in our town recently.",
+   "key": "d84cbf1b",
+   "text": "It has snowed a lot in our town recently.",
+   "file": "audio/s/R2-023/d84cbf1b.opus",
+   "ps": "ˌɪt hæz snˈOd ɐ lˈɑt ɪn ˌWəɹ tˈWn ɹˈisᵊntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, Xu bought and gave away nearly 1,000 books in the following year.",
+   "key": "f11238c1",
+   "text": "So, Xu bought and gave away nearly 1,000 books in the following year.",
+   "file": "audio/s/R2-023/f11238c1.opus",
+   "ps": "sˌO , ʃjˈu bˈɔt ænd ɡˈAv əwˈA nˈɪɹli wˈʌn θˈWzᵊnd bˈʊks ɪn ðə fˈɑlOɪŋ jˈɪɹ ."
+  }
+ ]
+}
