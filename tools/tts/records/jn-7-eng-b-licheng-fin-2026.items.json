@@ -11,7 +11,7 @@
    "key": "koala",
    "text": "koala.",
    "ps": "kOˈɑlə .",
-   "file": "audio/w/koala.mp3"
+   "file": "audio/w/koala.opus"
   },
   {
    "kind": "w",
@@ -20,7 +20,7 @@
    "key": "windy",
    "text": "windy.",
    "ps": "wˈɪndi .",
-   "file": "audio/w/windy.mp3"
+   "file": "audio/w/windy.opus"
   },
   {
    "kind": "w",
@@ -29,7 +29,7 @@
    "key": "follow-the-rules",
    "text": "follow the rules.",
    "ps": "fˈɑlO ðə ɹˈulz .",
-   "file": "audio/w/follow-the-rules.mp3"
+   "file": "audio/w/follow-the-rules.opus"
   },
   {
    "kind": "w",
@@ -38,7 +38,7 @@
    "key": "outdoors",
    "text": "outdoors.",
    "ps": "ˌWtdˈɔɹz .",
-   "file": "audio/w/outdoors.mp3"
+   "file": "audio/w/outdoors.opus"
   },
   {
    "kind": "w",
@@ -47,7 +47,7 @@
    "key": "pick-strawberries",
    "text": "pick strawberries.",
    "ps": "pˈɪk stɹˈɔbˌɛɹiz .",
-   "file": "audio/w/pick-strawberries.mp3"
+   "file": "audio/w/pick-strawberries.opus"
   },
   {
    "kind": "w",
@@ -56,7 +56,7 @@
    "key": "gym",
    "text": "gym.",
    "ps": "ʤˈɪm .",
-   "file": "audio/w/gym.mp3"
+   "file": "audio/w/gym.opus"
   },
   {
    "kind": "w",
@@ -65,7 +65,7 @@
    "key": "fly-a-kite",
    "text": "fly a kite.",
    "ps": "flˈI ɐ kˈIt .",
-   "file": "audio/w/fly-a-kite.mp3"
+   "file": "audio/w/fly-a-kite.opus"
   },
   {
    "kind": "w",
@@ -74,7 +74,7 @@
    "key": "tiring",
    "text": "tiring.",
    "ps": "tˈIəɹɪŋ .",
-   "file": "audio/w/tiring.mp3"
+   "file": "audio/w/tiring.opus"
   },
   {
    "kind": "w",
@@ -83,7 +83,7 @@
    "key": "library",
    "text": "library.",
    "ps": "lˈIbɹˌɛɹi .",
-   "file": "audio/w/library.mp3"
+   "file": "audio/w/library.opus"
   },
   {
    "kind": "w",
@@ -92,7 +92,7 @@
    "key": "do-housework",
    "text": "do housework.",
    "ps": "dˈu hˈWswˌɜɹk .",
-   "file": "audio/w/do-housework.mp3"
+   "file": "audio/w/do-housework.opus"
   },
   {
    "kind": "w",
@@ -101,7 +101,7 @@
    "key": "fresh-air",
    "text": "fresh air.",
    "ps": "fɹˈɛʃ ˈɛɹ .",
-   "file": "audio/w/fresh-air.mp3"
+   "file": "audio/w/fresh-air.opus"
   },
   {
    "kind": "w",
@@ -110,7 +110,7 @@
    "key": "cute",
    "text": "cute.",
    "ps": "kjˈut .",
-   "file": "audio/w/cute.mp3"
+   "file": "audio/w/cute.opus"
   },
   {
    "kind": "w",
@@ -119,7 +119,7 @@
    "key": "newspaper",
    "text": "newspaper.",
    "ps": "nˈuzpˌApəɹ .",
-   "file": "audio/w/newspaper.mp3"
+   "file": "audio/w/newspaper.opus"
   },
   {
    "kind": "w",
@@ -128,7 +128,7 @@
    "key": "kitchen",
    "text": "kitchen.",
    "ps": "kˈɪʧᵊn .",
-   "file": "audio/w/kitchen.mp3"
+   "file": "audio/w/kitchen.opus"
   },
   {
    "kind": "w",
@@ -137,7 +137,7 @@
    "key": "doll",
    "text": "doll.",
    "ps": "dˈɑl .",
-   "file": "audio/w/doll.mp3"
+   "file": "audio/w/doll.opus"
   },
   {
    "kind": "w",
@@ -146,7 +146,7 @@
    "key": "boring",
    "text": "boring.",
    "ps": "bˈɔɹɪŋ .",
-   "file": "audio/w/boring.mp3"
+   "file": "audio/w/boring.opus"
   },
   {
    "kind": "w",
@@ -155,7 +155,7 @@
    "key": "outside",
    "text": "outside.",
    "ps": "ˌWtsˈId .",
-   "file": "audio/w/outside.mp3"
+   "file": "audio/w/outside.opus"
   },
   {
    "kind": "w",
@@ -164,7 +164,7 @@
    "key": "cloudy",
    "text": "cloudy.",
    "ps": "klˈWdi .",
-   "file": "audio/w/cloudy.mp3"
+   "file": "audio/w/cloudy.opus"
   },
   {
    "kind": "w",
@@ -173,7 +173,7 @@
    "key": "stay-at-home",
    "text": "stay at home.",
    "ps": "stˈA æt hˈOm .",
-   "file": "audio/w/stay-at-home.mp3"
+   "file": "audio/w/stay-at-home.opus"
   },
   {
    "kind": "w",
@@ -182,7 +182,7 @@
    "key": "grandmother",
    "text": "grandmother.",
    "ps": "ɡɹˈændmˌʌðəɹ .",
-   "file": "audio/w/grandmother.mp3"
+   "file": "audio/w/grandmother.opus"
   },
   {
    "kind": "w",
@@ -191,7 +191,7 @@
    "key": "cook",
    "text": "cook.",
    "ps": "kˈʊk .",
-   "file": "audio/w/cook.mp3"
+   "file": "audio/w/cook.opus"
   },
   {
    "kind": "w",
@@ -200,7 +200,7 @@
    "key": "salad",
    "text": "salad.",
    "ps": "sˈæləd .",
-   "file": "audio/w/salad.mp3"
+   "file": "audio/w/salad.opus"
   },
   {
    "kind": "w",
@@ -209,7 +209,7 @@
    "key": "first",
    "text": "first.",
    "ps": "fˈɜɹst .",
-   "file": "audio/w/first.mp3"
+   "file": "audio/w/first.opus"
   },
   {
    "kind": "w",
@@ -218,7 +218,7 @@
    "key": "would-like-to-do-sth",
    "text": "would like to do something.",
    "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/would-like-to-do-sth.mp3"
+   "file": "audio/w/would-like-to-do-sth.opus"
   },
   {
    "kind": "w",
@@ -227,7 +227,7 @@
    "key": "play-football",
    "text": "play football.",
    "ps": "plˈA fˈʊtbˌɔl .",
-   "file": "audio/w/play-football.mp3"
+   "file": "audio/w/play-football.opus"
   },
   {
    "kind": "w",
@@ -236,7 +236,7 @@
    "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj~a75141a4.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.opus"
   },
   {
    "kind": "w",
@@ -245,7 +245,7 @@
    "key": "weather",
    "text": "weather.",
    "ps": "wˈɛðəɹ .",
-   "file": "audio/w/weather.mp3"
+   "file": "audio/w/weather.opus"
   },
   {
    "kind": "w",
@@ -254,7 +254,7 @@
    "key": "sunny",
    "text": "sunny.",
    "ps": "sˈʌni .",
-   "file": "audio/w/sunny.mp3"
+   "file": "audio/w/sunny.opus"
   },
   {
    "kind": "w",
@@ -263,7 +263,7 @@
    "key": "rainbow",
    "text": "rainbow.",
    "ps": "ɹˈAnbˌO .",
-   "file": "audio/w/rainbow.mp3"
+   "file": "audio/w/rainbow.opus"
   },
   {
    "kind": "w",
@@ -272,7 +272,7 @@
    "key": "get-adj~ea9c2337",
    "text": "get.",
    "ps": "ɡˈɛt .",
-   "file": "audio/w/get-adj~ea9c2337.mp3"
+   "file": "audio/w/get-adj~ea9c2337.opus"
   },
   {
    "kind": "w",
@@ -281,7 +281,7 @@
    "key": "laugh",
    "text": "laugh.",
    "ps": "lˈæf .",
-   "file": "audio/w/laugh.mp3"
+   "file": "audio/w/laugh.opus"
   },
   {
    "kind": "w",
@@ -290,7 +290,7 @@
    "key": "look-around",
    "text": "look around.",
    "ps": "lˈʊk əɹˈWnd .",
-   "file": "audio/w/look-around.mp3"
+   "file": "audio/w/look-around.opus"
   },
   {
    "kind": "w",
@@ -299,7 +299,7 @@
    "key": "sky",
    "text": "sky.",
    "ps": "skˈI .",
-   "file": "audio/w/sky.mp3"
+   "file": "audio/w/sky.opus"
   },
   {
    "kind": "w",
@@ -308,7 +308,7 @@
    "key": "have-an-idea",
    "text": "have an idea.",
    "ps": "hæv ɐn Idˈiə .",
-   "file": "audio/w/have-an-idea.mp3"
+   "file": "audio/w/have-an-idea.opus"
   },
   {
    "kind": "w",
@@ -317,7 +317,7 @@
    "key": "draw",
    "text": "draw.",
    "ps": "dɹˈɔ .",
-   "file": "audio/w/draw.mp3"
+   "file": "audio/w/draw.opus"
   },
   {
    "kind": "w",
@@ -326,7 +326,7 @@
    "key": "come-out",
    "text": "come out.",
    "ps": "kˈʌm ˈWt .",
-   "file": "audio/w/come-out.mp3"
+   "file": "audio/w/come-out.opus"
   },
   {
    "kind": "w",
@@ -335,7 +335,7 @@
    "key": "drive-away",
    "text": "drive away.",
    "ps": "dɹˈIv əwˈA .",
-   "file": "audio/w/drive-away.mp3"
+   "file": "audio/w/drive-away.opus"
   },
   {
    "kind": "w",
@@ -344,7 +344,7 @@
    "key": "cloud",
    "text": "cloud.",
    "ps": "klˈWd .",
-   "file": "audio/w/cloud.mp3"
+   "file": "audio/w/cloud.opus"
   },
   {
    "kind": "w",
@@ -353,7 +353,7 @@
    "key": "get-busy",
    "text": "get busy.",
    "ps": "ɡɛt bˈɪzi .",
-   "file": "audio/w/get-busy.mp3"
+   "file": "audio/w/get-busy.opus"
   },
   {
    "kind": "w",
@@ -362,7 +362,7 @@
    "key": "colour",
    "text": "colour.",
    "ps": "kˈʌləɹ .",
-   "file": "audio/w/colour.mp3"
+   "file": "audio/w/colour.opus"
   },
   {
    "kind": "w",
@@ -371,7 +371,7 @@
    "key": "help-sb-do-sth",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth.opus"
   },
   {
    "kind": "w",
@@ -380,7 +380,7 @@
    "key": "get-it-right",
    "text": "get it right.",
    "ps": "ɡɛt ɪt ɹˈIt .",
-   "file": "audio/w/get-it-right.mp3"
+   "file": "audio/w/get-it-right.opus"
   },
   {
    "kind": "w",
@@ -389,7 +389,7 @@
    "key": "it-takes-for-sb-to-do-sth~c02f7769",
    "text": "It takes something for somebody to do something.",
    "ps": "ˌɪt tˈAks sˈʌmθˌɪŋ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-takes-for-sb-to-do-sth~c02f7769.mp3"
+   "file": "audio/w/it-takes-for-sb-to-do-sth~c02f7769.opus"
   },
   {
    "kind": "w",
@@ -398,7 +398,7 @@
    "key": "finish",
    "text": "finish.",
    "ps": "fˈɪnəʃ .",
-   "file": "audio/w/finish.mp3"
+   "file": "audio/w/finish.opus"
   },
   {
    "kind": "w",
@@ -406,8 +406,8 @@
    "pos": "n.",
    "key": "drawing",
    "text": "drawing.",
-   "ps": "dɹˈYŋ .",
-   "file": "audio/w/drawing.mp3"
+   "ps": "dɹˈɔɪŋ .",
+   "file": "audio/w/drawing.opus"
   },
   {
    "kind": "w",
@@ -416,7 +416,7 @@
    "key": "hold-up",
    "text": "hold up.",
    "ps": "hˈOld ˌʌp .",
-   "file": "audio/w/hold-up.mp3"
+   "file": "audio/w/hold-up.opus"
   },
   {
    "kind": "w",
@@ -425,7 +425,7 @@
    "key": "window",
    "text": "window.",
    "ps": "wˈɪndO .",
-   "file": "audio/w/window.mp3"
+   "file": "audio/w/window.opus"
   },
   {
    "kind": "w",
@@ -434,7 +434,7 @@
    "key": "work",
    "text": "work.",
    "ps": "wˈɜɹk .",
-   "file": "audio/w/work.mp3"
+   "file": "audio/w/work.opus"
   },
   {
    "kind": "w",
@@ -443,7 +443,7 @@
    "key": "some-time-later",
    "text": "some time later.",
    "ps": "sˌʌm tˈIm lˈATəɹ .",
-   "file": "audio/w/some-time-later.mp3"
+   "file": "audio/w/some-time-later.opus"
   },
   {
    "kind": "w",
@@ -452,7 +452,7 @@
    "key": "put-back-into~78af132f",
    "text": "put something back into something.",
    "ps": "pˌʊt sˈʌmθˌɪŋ bˈæk ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/put-back-into~78af132f.mp3"
+   "file": "audio/w/put-back-into~78af132f.opus"
   },
   {
    "kind": "w",
@@ -461,7 +461,7 @@
    "key": "look-out-of",
    "text": "look out of.",
    "ps": "lˈʊk ˈWt ʌv .",
-   "file": "audio/w/look-out-of.mp3"
+   "file": "audio/w/look-out-of.opus"
   },
   {
    "kind": "w",
@@ -470,7 +470,7 @@
    "key": "really",
    "text": "really.",
    "ps": "ɹˈiᵊli .",
-   "file": "audio/w/really.mp3"
+   "file": "audio/w/really.opus"
   },
   {
    "kind": "w",
@@ -479,7 +479,7 @@
    "key": "exciting",
    "text": "exciting.",
    "ps": "ɪksˈITɪŋ .",
-   "file": "audio/w/exciting.mp3"
+   "file": "audio/w/exciting.opus"
   },
   {
    "kind": "w",
@@ -488,7 +488,7 @@
    "key": "news",
    "text": "news.",
    "ps": "nˈuz .",
-   "file": "audio/w/news.mp3"
+   "file": "audio/w/news.opus"
   },
   {
    "kind": "w",
@@ -497,7 +497,7 @@
    "key": "still",
    "text": "still.",
    "ps": "stˈɪl .",
-   "file": "audio/w/still.mp3"
+   "file": "audio/w/still.opus"
   },
   {
    "kind": "w",
@@ -506,7 +506,7 @@
    "key": "be-happy-for-sb",
    "text": "be happy for somebody.",
    "ps": "bi hˈæpi fɔɹ sˈʌmbədi .",
-   "file": "audio/w/be-happy-for-sb.mp3"
+   "file": "audio/w/be-happy-for-sb.opus"
   },
   {
    "kind": "w",
@@ -515,7 +515,7 @@
    "key": "call",
    "text": "call.",
    "ps": "kˈɔl .",
-   "file": "audio/w/call.mp3"
+   "file": "audio/w/call.opus"
   },
   {
    "kind": "w",
@@ -524,7 +524,7 @@
    "key": "go-out",
    "text": "go out.",
    "ps": "ɡˌO ˈWt .",
-   "file": "audio/w/go-out.mp3"
+   "file": "audio/w/go-out.opus"
   },
   {
    "kind": "w",
@@ -533,7 +533,7 @@
    "key": "have-fun",
    "text": "have fun.",
    "ps": "hæv fˈʌn .",
-   "file": "audio/w/have-fun.mp3"
+   "file": "audio/w/have-fun.opus"
   },
   {
    "kind": "w",
@@ -542,7 +542,7 @@
    "key": "boring",
    "text": "boring.",
    "ps": "bˈɔɹɪŋ .",
-   "file": "audio/w/boring.mp3"
+   "file": "audio/w/boring.opus"
   },
   {
    "kind": "w",
@@ -551,7 +551,7 @@
    "key": "cloudy",
    "text": "cloudy.",
    "ps": "klˈWdi .",
-   "file": "audio/w/cloudy.mp3"
+   "file": "audio/w/cloudy.opus"
   },
   {
    "kind": "w",
@@ -560,7 +560,7 @@
    "key": "would-like-to-do",
    "text": "would like to do.",
    "ps": "wʊd lˈIk tə dˈu .",
-   "file": "audio/w/would-like-to-do.mp3"
+   "file": "audio/w/would-like-to-do.opus"
   },
   {
    "kind": "w",
@@ -569,7 +569,7 @@
    "key": "rainbow",
    "text": "rainbow.",
    "ps": "ɹˈAnbˌO .",
-   "file": "audio/w/rainbow.mp3"
+   "file": "audio/w/rainbow.opus"
   },
   {
    "kind": "w",
@@ -578,7 +578,7 @@
    "key": "look-around",
    "text": "look around.",
    "ps": "lˈʊk əɹˈWnd .",
-   "file": "audio/w/look-around.mp3"
+   "file": "audio/w/look-around.opus"
   },
   {
    "kind": "w",
@@ -587,7 +587,7 @@
    "key": "have-an-idea",
    "text": "have an idea.",
    "ps": "hæv ɐn Idˈiə .",
-   "file": "audio/w/have-an-idea.mp3"
+   "file": "audio/w/have-an-idea.opus"
   },
   {
    "kind": "w",
@@ -596,7 +596,7 @@
    "key": "drive-away",
    "text": "drive away.",
    "ps": "dɹˈIv əwˈA .",
-   "file": "audio/w/drive-away.mp3"
+   "file": "audio/w/drive-away.opus"
   },
   {
    "kind": "w",
@@ -605,7 +605,7 @@
    "key": "get-busy",
    "text": "get busy.",
    "ps": "ɡɛt bˈɪzi .",
-   "file": "audio/w/get-busy.mp3"
+   "file": "audio/w/get-busy.opus"
   },
   {
    "kind": "w",
@@ -614,7 +614,7 @@
    "key": "get-it-right",
    "text": "get it right.",
    "ps": "ɡɛt ɪt ɹˈIt .",
-   "file": "audio/w/get-it-right.mp3"
+   "file": "audio/w/get-it-right.opus"
   },
   {
    "kind": "w",
@@ -623,7 +623,7 @@
    "key": "it-takes-for-sb-to-do-sth~c860ba63",
    "text": "It takes something for somebody to do something.",
    "ps": "ˌɪt tˈAks sˈʌmθˌɪŋ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-takes-for-sb-to-do-sth~c860ba63.mp3"
+   "file": "audio/w/it-takes-for-sb-to-do-sth~c860ba63.opus"
   },
   {
    "kind": "w",
@@ -632,7 +632,7 @@
    "key": "hold-up",
    "text": "hold up.",
    "ps": "hˈOld ˌʌp .",
-   "file": "audio/w/hold-up.mp3"
+   "file": "audio/w/hold-up.opus"
   },
   {
    "kind": "w",
@@ -641,7 +641,7 @@
    "key": "exciting",
    "text": "exciting.",
    "ps": "ɪksˈITɪŋ .",
-   "file": "audio/w/exciting.mp3"
+   "file": "audio/w/exciting.opus"
   },
   {
    "kind": "w",
@@ -650,7 +650,7 @@
    "key": "be-happy-for-sb~03b87710",
    "text": "be happy for somebody.",
    "ps": "bi hˈæpi fɔɹ sˈʌmbədi .",
-   "file": "audio/w/be-happy-for-sb~03b87710.mp3"
+   "file": "audio/w/be-happy-for-sb~03b87710.opus"
   },
   {
    "kind": "w",
@@ -659,7 +659,7 @@
    "key": "have-fun",
    "text": "have fun.",
    "ps": "hæv fˈʌn .",
-   "file": "audio/w/have-fun.mp3"
+   "file": "audio/w/have-fun.opus"
   },
   {
    "kind": "w",
@@ -668,7 +668,7 @@
    "key": "stay-fit",
    "text": "stay fit.",
    "ps": "stˈA fˈɪt .",
-   "file": "audio/w/stay-fit.mp3"
+   "file": "audio/w/stay-fit.opus"
   },
   {
    "kind": "w",
@@ -677,7 +677,7 @@
    "key": "aged",
    "text": "aged.",
    "ps": "ˈAʤd .",
-   "file": "audio/w/aged.mp3"
+   "file": "audio/w/aged.opus"
   },
   {
    "kind": "w",
@@ -686,7 +686,7 @@
    "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to~11f10356.mp3"
+   "file": "audio/w/from-to~11f10356.opus"
   },
   {
    "kind": "w",
@@ -695,7 +695,7 @@
    "key": "july~011ca01f",
    "text": "July.",
    "ps": "ʤəlˈI .",
-   "file": "audio/w/july~011ca01f.mp3"
+   "file": "audio/w/july~011ca01f.opus"
   },
   {
    "kind": "w",
@@ -704,7 +704,7 @@
    "key": "august~5ddb609c",
    "text": "August.",
    "ps": "ˈɔɡəst .",
-   "file": "audio/w/august~5ddb609c.mp3"
+   "file": "audio/w/august~5ddb609c.opus"
   },
   {
    "kind": "w",
@@ -713,7 +713,7 @@
    "key": "activity",
    "text": "activity.",
    "ps": "æktˈɪvəTi .",
-   "file": "audio/w/activity.mp3"
+   "file": "audio/w/activity.opus"
   },
   {
    "kind": "w",
@@ -722,7 +722,7 @@
    "key": "centre",
    "text": "centre.",
    "ps": "sˈɛntəɹ .",
-   "file": "audio/w/centre.mp3"
+   "file": "audio/w/centre.opus"
   },
   {
    "kind": "w",
@@ -731,7 +731,7 @@
    "key": "lesson",
    "text": "lesson.",
    "ps": "lˈɛsən .",
-   "file": "audio/w/lesson.mp3"
+   "file": "audio/w/lesson.opus"
   },
   {
    "kind": "w",
@@ -740,7 +740,7 @@
    "key": "special",
    "text": "special.",
    "ps": "spˈɛʃᵊl .",
-   "file": "audio/w/special.mp3"
+   "file": "audio/w/special.opus"
   },
   {
    "kind": "w",
@@ -749,7 +749,7 @@
    "key": "healthy-eating",
    "text": "healthy eating.",
    "ps": "hˈɛlθi ˈiTɪŋ .",
-   "file": "audio/w/healthy-eating.mp3"
+   "file": "audio/w/healthy-eating.opus"
   },
   {
    "kind": "w",
@@ -758,7 +758,7 @@
    "key": "tuesday~fe18fbb0",
    "text": "Tuesday.",
    "ps": "tˈuzdˌA .",
-   "file": "audio/w/tuesday~fe18fbb0.mp3"
+   "file": "audio/w/tuesday~fe18fbb0.opus"
   },
   {
    "kind": "w",
@@ -767,7 +767,7 @@
    "key": "thursday~99eb4fd7",
    "text": "Thursday.",
    "ps": "θˈɜɹzdˌA .",
-   "file": "audio/w/thursday~99eb4fd7.mp3"
+   "file": "audio/w/thursday~99eb4fd7.opus"
   },
   {
    "kind": "w",
@@ -776,7 +776,7 @@
    "key": "week",
    "text": "week.",
    "ps": "wˈik .",
-   "file": "audio/w/week.mp3"
+   "file": "audio/w/week.opus"
   },
   {
    "kind": "w",
@@ -785,7 +785,7 @@
    "key": "month",
    "text": "month.",
    "ps": "mˈʌnθ .",
-   "file": "audio/w/month.mp3"
+   "file": "audio/w/month.opus"
   },
   {
    "kind": "w",
@@ -794,7 +794,7 @@
    "key": "year",
    "text": "year.",
    "ps": "jˈɪɹ .",
-   "file": "audio/w/year.mp3"
+   "file": "audio/w/year.opus"
   },
   {
    "kind": "w",
@@ -803,7 +803,7 @@
    "key": "need",
    "text": "need.",
    "ps": "nˈid .",
-   "file": "audio/w/need.mp3"
+   "file": "audio/w/need.opus"
   },
   {
    "kind": "w",
@@ -812,7 +812,7 @@
    "key": "way",
    "text": "way.",
    "ps": "wˈA .",
-   "file": "audio/w/way.mp3"
+   "file": "audio/w/way.opus"
   },
   {
    "kind": "w",
@@ -821,7 +821,7 @@
    "key": "sign-up",
    "text": "sign up.",
    "ps": "sˈIn ˌʌp .",
-   "file": "audio/w/sign-up.mp3"
+   "file": "audio/w/sign-up.opus"
   },
   {
    "kind": "w",
@@ -830,7 +830,7 @@
    "key": "class",
    "text": "class.",
    "ps": "klˈæs .",
-   "file": "audio/w/class.mp3"
+   "file": "audio/w/class.opus"
   },
   {
    "kind": "w",
@@ -839,7 +839,7 @@
    "key": "last",
    "text": "last.",
    "ps": "lˈæst .",
-   "file": "audio/w/last.mp3"
+   "file": "audio/w/last.opus"
   },
   {
    "kind": "w",
@@ -848,7 +848,7 @@
    "key": "before",
    "text": "before.",
    "ps": "bəfˈɔɹ .",
-   "file": "audio/w/before.mp3"
+   "file": "audio/w/before.opus"
   },
   {
    "kind": "w",
@@ -857,7 +857,7 @@
    "key": "june~e920f785",
    "text": "June.",
    "ps": "ʤˈun .",
-   "file": "audio/w/june~e920f785.mp3"
+   "file": "audio/w/june~e920f785.opus"
   },
   {
    "kind": "w",
@@ -866,7 +866,7 @@
    "key": "member",
    "text": "member.",
    "ps": "mˈɛmbəɹ .",
-   "file": "audio/w/member.mp3"
+   "file": "audio/w/member.opus"
   },
   {
    "kind": "w",
@@ -875,7 +875,7 @@
    "key": "water-bottle",
    "text": "water bottle.",
    "ps": "wˈɔTəɹ bˈɑTəl .",
-   "file": "audio/w/water-bottle.mp3"
+   "file": "audio/w/water-bottle.opus"
   },
   {
    "kind": "w",
@@ -884,7 +884,7 @@
    "key": "stay-fit",
    "text": "stay fit.",
    "ps": "stˈA fˈɪt .",
-   "file": "audio/w/stay-fit.mp3"
+   "file": "audio/w/stay-fit.opus"
   },
   {
    "kind": "w",
@@ -893,7 +893,7 @@
    "key": "aged-11-to-17-11",
    "text": "aged 11 to 17 11.",
    "ps": "ˈAʤd əlˈɛvᵊn tə sˌɛvəntˈin əlˈɛvᵊn .",
-   "file": "audio/w/aged-11-to-17-11.mp3"
+   "file": "audio/w/aged-11-to-17-11.opus"
   },
   {
    "kind": "w",
@@ -902,7 +902,7 @@
    "key": "centre",
    "text": "centre.",
    "ps": "sˈɛntəɹ .",
-   "file": "audio/w/centre.mp3"
+   "file": "audio/w/centre.opus"
   },
   {
    "kind": "w",
@@ -911,7 +911,7 @@
    "key": "lesson",
    "text": "lesson.",
    "ps": "lˈɛsən .",
-   "file": "audio/w/lesson.mp3"
+   "file": "audio/w/lesson.opus"
   },
   {
    "kind": "w",
@@ -920,7 +920,7 @@
    "key": "special",
    "text": "special.",
    "ps": "spˈɛʃᵊl .",
-   "file": "audio/w/special.mp3"
+   "file": "audio/w/special.opus"
   },
   {
    "kind": "w",
@@ -929,7 +929,7 @@
    "key": "healthy-eating",
    "text": "healthy eating.",
    "ps": "hˈɛlθi ˈiTɪŋ .",
-   "file": "audio/w/healthy-eating.mp3"
+   "file": "audio/w/healthy-eating.opus"
   },
   {
    "kind": "w",
@@ -938,7 +938,7 @@
    "key": "sign-up",
    "text": "sign up.",
    "ps": "sˈIn ˌʌp .",
-   "file": "audio/w/sign-up.mp3"
+   "file": "audio/w/sign-up.opus"
   },
   {
    "kind": "w",
@@ -947,7 +947,7 @@
    "key": "last",
    "text": "last.",
    "ps": "lˈæst .",
-   "file": "audio/w/last.mp3"
+   "file": "audio/w/last.opus"
   },
   {
    "kind": "w",
@@ -956,7 +956,7 @@
    "key": "member",
    "text": "member.",
    "ps": "mˈɛmbəɹ .",
-   "file": "audio/w/member.mp3"
+   "file": "audio/w/member.opus"
   },
   {
    "kind": "w",
@@ -965,7 +965,7 @@
    "key": "water-bottle",
    "text": "water bottle.",
    "ps": "wˈɔTəɹ bˈɑTəl .",
-   "file": "audio/w/water-bottle.mp3"
+   "file": "audio/w/water-bottle.opus"
   },
   {
    "kind": "w",
@@ -974,7 +974,7 @@
    "key": "twice-a-week",
    "text": "twice a week.",
    "ps": "twˈIs ɐ wˈik .",
-   "file": "audio/w/twice-a-week.mp3"
+   "file": "audio/w/twice-a-week.opus"
   },
   {
    "kind": "w",
@@ -983,7 +983,7 @@
    "key": "notice",
    "text": "notice.",
    "ps": "nˈOTəs .",
-   "file": "audio/w/notice.mp3"
+   "file": "audio/w/notice.opus"
   },
   {
    "kind": "w",
@@ -992,7 +992,7 @@
    "key": "guide-dog",
    "text": "guide dog.",
    "ps": "ɡˈId dˈɔɡ .",
-   "file": "audio/w/guide-dog.mp3"
+   "file": "audio/w/guide-dog.opus"
   },
   {
    "kind": "w",
@@ -1001,7 +1001,7 @@
    "key": "helpful",
    "text": "helpful.",
    "ps": "hˈɛlpfᵊl .",
-   "file": "audio/w/helpful.mp3"
+   "file": "audio/w/helpful.opus"
   },
   {
    "kind": "w",
@@ -1010,7 +1010,7 @@
    "key": "blind",
    "text": "blind.",
    "ps": "blˈInd .",
-   "file": "audio/w/blind.mp3"
+   "file": "audio/w/blind.opus"
   },
   {
    "kind": "w",
@@ -1019,7 +1019,7 @@
    "key": "everyday",
    "text": "everyday.",
    "ps": "ˈɛvɹidˌA .",
-   "file": "audio/w/everyday.mp3"
+   "file": "audio/w/everyday.opus"
   },
   {
    "kind": "w",
@@ -1028,7 +1028,7 @@
    "key": "much-easier",
    "text": "much easier.",
    "ps": "mˈʌʧ ˈiziəɹ .",
-   "file": "audio/w/much-easier.mp3"
+   "file": "audio/w/much-easier.opus"
   },
   {
    "kind": "w",
@@ -1037,7 +1037,7 @@
    "key": "almost",
    "text": "almost.",
    "ps": "ˈɔlmOst .",
-   "file": "audio/w/almost.mp3"
+   "file": "audio/w/almost.opus"
   },
   {
    "kind": "w",
@@ -1046,7 +1046,7 @@
    "key": "train",
    "text": "train.",
    "ps": "tɹˈAn .",
-   "file": "audio/w/train.mp3"
+   "file": "audio/w/train.opus"
   },
   {
    "kind": "w",
@@ -1055,7 +1055,7 @@
    "key": "owner",
    "text": "owner.",
    "ps": "ˈOnəɹ .",
-   "file": "audio/w/owner.mp3"
+   "file": "audio/w/owner.opus"
   },
   {
    "kind": "w",
@@ -1064,7 +1064,7 @@
    "key": "keep",
    "text": "keep.",
    "ps": "kˈip .",
-   "file": "audio/w/keep.mp3"
+   "file": "audio/w/keep.opus"
   },
   {
    "kind": "w",
@@ -1073,7 +1073,7 @@
    "key": "hard-work",
    "text": "hard work.",
    "ps": "hˈɑɹd wˈɜɹk .",
-   "file": "audio/w/hard-work.mp3"
+   "file": "audio/w/hard-work.opus"
   },
   {
    "kind": "w",
@@ -1082,7 +1082,7 @@
    "key": "volunteer",
    "text": "volunteer.",
    "ps": "vˌɑləntˈɪɹ .",
-   "file": "audio/w/volunteer.mp3"
+   "file": "audio/w/volunteer.opus"
   },
   {
    "kind": "w",
@@ -1091,7 +1091,7 @@
    "key": "look-after",
    "text": "look after.",
    "ps": "lˈʊk ˈæftəɹ .",
-   "file": "audio/w/look-after.mp3"
+   "file": "audio/w/look-after.opus"
   },
   {
    "kind": "w",
@@ -1100,7 +1100,7 @@
    "key": "more-than",
    "text": "more than.",
    "ps": "mˈɔɹ ðən .",
-   "file": "audio/w/more-than.mp3"
+   "file": "audio/w/more-than.opus"
   },
   {
    "kind": "w",
@@ -1109,7 +1109,7 @@
    "key": "during",
    "text": "during.",
    "ps": "dˈʊɹɪŋ .",
-   "file": "audio/w/during.mp3"
+   "file": "audio/w/during.opus"
   },
   {
    "kind": "w",
@@ -1118,7 +1118,7 @@
    "key": "rule",
    "text": "rule.",
    "ps": "ɹˈul .",
-   "file": "audio/w/rule.mp3"
+   "file": "audio/w/rule.opus"
   },
   {
    "kind": "w",
@@ -1127,7 +1127,7 @@
    "key": "get-used-to-doing-sth",
    "text": "get used to doing something.",
    "ps": "ɡɛt jˈust tə dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/get-used-to-doing-sth.mp3"
+   "file": "audio/w/get-used-to-doing-sth.opus"
   },
   {
    "kind": "w",
@@ -1136,7 +1136,7 @@
    "key": "later",
    "text": "later.",
    "ps": "lˈATəɹ .",
-   "file": "audio/w/later.mp3"
+   "file": "audio/w/later.opus"
   },
   {
    "kind": "w",
@@ -1145,7 +1145,7 @@
    "key": "trainer",
    "text": "trainer.",
    "ps": "tɹˈAnəɹ .",
-   "file": "audio/w/trainer.mp3"
+   "file": "audio/w/trainer.opus"
   },
   {
    "kind": "w",
@@ -1154,7 +1154,7 @@
    "key": "skill",
    "text": "skill.",
    "ps": "skˈɪl .",
-   "file": "audio/w/skill.mp3"
+   "file": "audio/w/skill.opus"
   },
   {
    "kind": "w",
@@ -1163,7 +1163,7 @@
    "key": "for-example",
    "text": "for example.",
    "ps": "fɔɹ ɪɡzˈæmpəl .",
-   "file": "audio/w/for-example.mp3"
+   "file": "audio/w/for-example.opus"
   },
   {
    "kind": "w",
@@ -1172,7 +1172,7 @@
    "key": "stay-away-from",
    "text": "stay away from.",
    "ps": "stˈA əwˈA fɹʌm .",
-   "file": "audio/w/stay-away-from.mp3"
+   "file": "audio/w/stay-away-from.opus"
   },
   {
    "kind": "w",
@@ -1181,7 +1181,7 @@
    "key": "dangerous",
    "text": "dangerous.",
    "ps": "dˈAnʤəɹəs .",
-   "file": "audio/w/dangerous.mp3"
+   "file": "audio/w/dangerous.opus"
   },
   {
    "kind": "w",
@@ -1190,7 +1190,7 @@
    "key": "hole",
    "text": "hole.",
    "ps": "hˈOl .",
-   "file": "audio/w/hole.mp3"
+   "file": "audio/w/hole.opus"
   },
   {
    "kind": "w",
@@ -1199,7 +1199,7 @@
    "key": "make-sure",
    "text": "make sure.",
    "ps": "mˌAk ʃˈʊɹ .",
-   "file": "audio/w/make-sure.mp3"
+   "file": "audio/w/make-sure.opus"
   },
   {
    "kind": "w",
@@ -1208,7 +1208,7 @@
    "key": "keep-quiet",
    "text": "keep quiet.",
    "ps": "kˈip kwˈIət .",
-   "file": "audio/w/keep-quiet.mp3"
+   "file": "audio/w/keep-quiet.opus"
   },
   {
    "kind": "w",
@@ -1217,7 +1217,7 @@
    "key": "noisy",
    "text": "noisy.",
    "ps": "nˈYzi .",
-   "file": "audio/w/noisy.mp3"
+   "file": "audio/w/noisy.opus"
   },
   {
    "kind": "w",
@@ -1226,7 +1226,7 @@
    "key": "sudden",
    "text": "sudden.",
    "ps": "sˈʌdᵊn .",
-   "file": "audio/w/sudden.mp3"
+   "file": "audio/w/sudden.opus"
   },
   {
    "kind": "w",
@@ -1235,7 +1235,7 @@
    "key": "not-just",
    "text": "not just.",
    "ps": "nˌɑt ʤˈʌst .",
-   "file": "audio/w/not-just.mp3"
+   "file": "audio/w/not-just.opus"
   },
   {
    "kind": "w",
@@ -1244,7 +1244,7 @@
    "key": "true",
    "text": "true.",
    "ps": "tɹˈu .",
-   "file": "audio/w/true.mp3"
+   "file": "audio/w/true.opus"
   },
   {
    "kind": "w",
@@ -1253,7 +1253,7 @@
    "key": "freedom",
    "text": "freedom.",
    "ps": "fɹˈidəm .",
-   "file": "audio/w/freedom.mp3"
+   "file": "audio/w/freedom.opus"
   },
   {
    "kind": "w",
@@ -1262,7 +1262,7 @@
    "key": "warmth",
    "text": "warmth.",
    "ps": "wˈɔɹmθ .",
-   "file": "audio/w/warmth.mp3"
+   "file": "audio/w/warmth.opus"
   },
   {
    "kind": "w",
@@ -1271,7 +1271,7 @@
    "key": "go-shopping",
    "text": "go shopping.",
    "ps": "ɡˌO ʃˈɑpɪŋ .",
-   "file": "audio/w/go-shopping.mp3"
+   "file": "audio/w/go-shopping.opus"
   },
   {
    "kind": "w",
@@ -1280,7 +1280,7 @@
    "key": "by-oneself",
    "text": "by oneself.",
    "ps": "bI wˌʌnsˈɛlf .",
-   "file": "audio/w/by-oneself.mp3"
+   "file": "audio/w/by-oneself.opus"
   },
   {
    "kind": "w",
@@ -1289,7 +1289,7 @@
    "key": "in-front-of",
    "text": "in front of.",
    "ps": "ɪn fɹˈʌnt ʌv .",
-   "file": "audio/w/in-front-of.mp3"
+   "file": "audio/w/in-front-of.opus"
   },
   {
    "kind": "w",
@@ -1298,7 +1298,7 @@
    "key": "carefully",
    "text": "carefully.",
    "ps": "kˈɛɹfᵊli .",
-   "file": "audio/w/carefully.mp3"
+   "file": "audio/w/carefully.opus"
   },
   {
    "kind": "w",
@@ -1307,7 +1307,7 @@
    "key": "that-s-why~a7656902",
    "text": "That's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why~a7656902.mp3"
+   "file": "audio/w/that-s-why~a7656902.opus"
   },
   {
    "kind": "w",
@@ -1315,8 +1315,8 @@
    "pos": "phr.",
    "key": "see-as~44b120d8",
    "text": "see something as something.",
-   "ps": "sˈi sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/see-as~44b120d8.mp3"
+   "ps": "sˈi sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-as~44b120d8.opus"
   },
   {
    "kind": "w",
@@ -1325,7 +1325,7 @@
    "key": "join",
    "text": "join.",
    "ps": "ʤˈYn .",
-   "file": "audio/w/join.mp3"
+   "file": "audio/w/join.opus"
   },
   {
    "kind": "w",
@@ -1334,7 +1334,7 @@
    "key": "training",
    "text": "training.",
    "ps": "tɹˈAnɪŋ .",
-   "file": "audio/w/training.mp3"
+   "file": "audio/w/training.opus"
   },
   {
    "kind": "w",
@@ -1343,7 +1343,7 @@
    "key": "meaningful",
    "text": "meaningful.",
    "ps": "mˈinɪŋfᵊl .",
-   "file": "audio/w/meaningful.mp3"
+   "file": "audio/w/meaningful.opus"
   },
   {
    "kind": "w",
@@ -1352,7 +1352,7 @@
    "key": "lover",
    "text": "lover.",
    "ps": "lˈʌvəɹ .",
-   "file": "audio/w/lover.mp3"
+   "file": "audio/w/lover.opus"
   },
   {
    "kind": "w",
@@ -1361,7 +1361,7 @@
    "key": "across",
    "text": "across.",
    "ps": "əkɹˈɔs .",
-   "file": "audio/w/across.mp3"
+   "file": "audio/w/across.opus"
   },
   {
    "kind": "w",
@@ -1370,7 +1370,7 @@
    "key": "the-uk~23081ea8",
    "text": "the UK.",
    "ps": "ðə jˌukˈA .",
-   "file": "audio/w/the-uk~23081ea8.mp3"
+   "file": "audio/w/the-uk~23081ea8.opus"
   },
   {
    "kind": "w",
@@ -1379,7 +1379,7 @@
    "key": "guide-dog",
    "text": "guide dog.",
    "ps": "ɡˈId dˈɔɡ .",
-   "file": "audio/w/guide-dog.mp3"
+   "file": "audio/w/guide-dog.opus"
   },
   {
    "kind": "w",
@@ -1388,7 +1388,7 @@
    "key": "blind",
    "text": "blind.",
    "ps": "blˈInd .",
-   "file": "audio/w/blind.mp3"
+   "file": "audio/w/blind.opus"
   },
   {
    "kind": "w",
@@ -1397,7 +1397,7 @@
    "key": "train",
    "text": "train.",
    "ps": "tɹˈAn .",
-   "file": "audio/w/train.mp3"
+   "file": "audio/w/train.opus"
   },
   {
    "kind": "w",
@@ -1406,7 +1406,7 @@
    "key": "owner",
    "text": "owner.",
    "ps": "ˈOnəɹ .",
-   "file": "audio/w/owner.mp3"
+   "file": "audio/w/owner.opus"
   },
   {
    "kind": "w",
@@ -1415,7 +1415,7 @@
    "key": "volunteer",
    "text": "volunteer.",
    "ps": "vˌɑləntˈɪɹ .",
-   "file": "audio/w/volunteer.mp3"
+   "file": "audio/w/volunteer.opus"
   },
   {
    "kind": "w",
@@ -1424,7 +1424,7 @@
    "key": "look-after",
    "text": "look after.",
    "ps": "lˈʊk ˈæftəɹ .",
-   "file": "audio/w/look-after.mp3"
+   "file": "audio/w/look-after.opus"
   },
   {
    "kind": "w",
@@ -1433,7 +1433,7 @@
    "key": "get-used-to-doing",
    "text": "get used to doing.",
    "ps": "ɡɛt jˈust tə dˈuɪŋ .",
-   "file": "audio/w/get-used-to-doing.mp3"
+   "file": "audio/w/get-used-to-doing.opus"
   },
   {
    "kind": "w",
@@ -1442,7 +1442,7 @@
    "key": "trainer",
    "text": "trainer.",
    "ps": "tɹˈAnəɹ .",
-   "file": "audio/w/trainer.mp3"
+   "file": "audio/w/trainer.opus"
   },
   {
    "kind": "w",
@@ -1451,7 +1451,7 @@
    "key": "skill",
    "text": "skill.",
    "ps": "skˈɪl .",
-   "file": "audio/w/skill.mp3"
+   "file": "audio/w/skill.opus"
   },
   {
    "kind": "w",
@@ -1460,7 +1460,7 @@
    "key": "stay-away-from",
    "text": "stay away from.",
    "ps": "stˈA əwˈA fɹʌm .",
-   "file": "audio/w/stay-away-from.mp3"
+   "file": "audio/w/stay-away-from.opus"
   },
   {
    "kind": "w",
@@ -1469,7 +1469,7 @@
    "key": "keep-quiet",
    "text": "keep quiet.",
    "ps": "kˈip kwˈIət .",
-   "file": "audio/w/keep-quiet.mp3"
+   "file": "audio/w/keep-quiet.opus"
   },
   {
    "kind": "w",
@@ -1478,7 +1478,7 @@
    "key": "sudden",
    "text": "sudden.",
    "ps": "sˈʌdᵊn .",
-   "file": "audio/w/sudden.mp3"
+   "file": "audio/w/sudden.opus"
   },
   {
    "kind": "w",
@@ -1487,7 +1487,7 @@
    "key": "freedom",
    "text": "freedom.",
    "ps": "fɹˈidəm .",
-   "file": "audio/w/freedom.mp3"
+   "file": "audio/w/freedom.opus"
   },
   {
    "kind": "w",
@@ -1496,7 +1496,7 @@
    "key": "by-oneself",
    "text": "by oneself.",
    "ps": "bI wˌʌnsˈɛlf .",
-   "file": "audio/w/by-oneself.mp3"
+   "file": "audio/w/by-oneself.opus"
   },
   {
    "kind": "w",
@@ -1505,7 +1505,7 @@
    "key": "meaningful",
    "text": "meaningful.",
    "ps": "mˈinɪŋfᵊl .",
-   "file": "audio/w/meaningful.mp3"
+   "file": "audio/w/meaningful.opus"
   },
   {
    "kind": "w",
@@ -1514,7 +1514,7 @@
    "key": "stay",
    "text": "stay.",
    "ps": "stˈA .",
-   "file": "audio/w/stay.mp3"
+   "file": "audio/w/stay.opus"
   },
   {
    "kind": "w",
@@ -1523,7 +1523,7 @@
    "key": "head",
    "text": "head.",
    "ps": "hˈɛd .",
-   "file": "audio/w/head.mp3"
+   "file": "audio/w/head.opus"
   },
   {
    "kind": "w",
@@ -1532,7 +1532,7 @@
    "key": "become",
    "text": "become.",
    "ps": "bəkˈʌm .",
-   "file": "audio/w/become.mp3"
+   "file": "audio/w/become.opus"
   },
   {
    "kind": "w",
@@ -1541,7 +1541,7 @@
    "key": "again-and-again",
    "text": "again and again.",
    "ps": "əɡˈɛn ænd əɡˈɛn .",
-   "file": "audio/w/again-and-again.mp3"
+   "file": "audio/w/again-and-again.opus"
   },
   {
    "kind": "w",
@@ -1550,7 +1550,7 @@
    "key": "all-the-time",
    "text": "all the time.",
    "ps": "ˈɔl ðə tˈIm .",
-   "file": "audio/w/all-the-time.mp3"
+   "file": "audio/w/all-the-time.opus"
   },
   {
    "kind": "w",
@@ -1559,7 +1559,7 @@
    "key": "earworm",
    "text": "earworm.",
    "ps": "ˈɪɹwˌɜɹm .",
-   "file": "audio/w/earworm.mp3"
+   "file": "audio/w/earworm.opus"
   },
   {
    "kind": "w",
@@ -1568,7 +1568,7 @@
    "key": "may",
    "text": "may.",
    "ps": "mˈA .",
-   "file": "audio/w/may.mp3"
+   "file": "audio/w/may.opus"
   },
   {
    "kind": "w",
@@ -1577,7 +1577,7 @@
    "key": "listen-to",
    "text": "listen to.",
    "ps": "lˈɪsᵊn tu .",
-   "file": "audio/w/listen-to.mp3"
+   "file": "audio/w/listen-to.opus"
   },
   {
    "kind": "w",
@@ -1586,7 +1586,7 @@
    "key": "think-of",
    "text": "think of.",
    "ps": "θˈɪŋk ʌv .",
-   "file": "audio/w/think-of.mp3"
+   "file": "audio/w/think-of.opus"
   },
   {
    "kind": "w",
@@ -1595,7 +1595,7 @@
    "key": "place",
    "text": "place.",
    "ps": "plˈAs .",
-   "file": "audio/w/place.mp3"
+   "file": "audio/w/place.opus"
   },
   {
    "kind": "w",
@@ -1604,7 +1604,7 @@
    "key": "scientist",
    "text": "scientist.",
    "ps": "sˈIəntɪst .",
-   "file": "audio/w/scientist.mp3"
+   "file": "audio/w/scientist.opus"
   },
   {
    "kind": "w",
@@ -1613,7 +1613,7 @@
    "key": "study",
    "text": "study.",
    "ps": "stˈʌdi .",
-   "file": "audio/w/study.mp3"
+   "file": "audio/w/study.opus"
   },
   {
    "kind": "w",
@@ -1622,7 +1622,7 @@
    "key": "find",
    "text": "find.",
    "ps": "fˈInd .",
-   "file": "audio/w/find.mp3"
+   "file": "audio/w/find.opus"
   },
   {
    "kind": "w",
@@ -1631,7 +1631,7 @@
    "key": "easy",
    "text": "easy.",
    "ps": "ˈizi .",
-   "file": "audio/w/easy.mp3"
+   "file": "audio/w/easy.opus"
   },
   {
    "kind": "w",
@@ -1640,7 +1640,7 @@
    "key": "usually",
    "text": "usually.",
    "ps": "jˈuʒəwəli .",
-   "file": "audio/w/usually.mp3"
+   "file": "audio/w/usually.opus"
   },
   {
    "kind": "w",
@@ -1649,7 +1649,7 @@
    "key": "music",
    "text": "music.",
    "ps": "mjˈuzɪk .",
-   "file": "audio/w/music.mp3"
+   "file": "audio/w/music.opus"
   },
   {
    "kind": "w",
@@ -1658,7 +1658,7 @@
    "key": "remember",
    "text": "remember.",
    "ps": "ɹəmˈɛmbəɹ .",
-   "file": "audio/w/remember.mp3"
+   "file": "audio/w/remember.opus"
   },
   {
    "kind": "w",
@@ -1667,7 +1667,7 @@
    "key": "sound",
    "text": "sound.",
    "ps": "sˈWnd .",
-   "file": "audio/w/sound.mp3"
+   "file": "audio/w/sound.opus"
   },
   {
    "kind": "w",
@@ -1676,7 +1676,7 @@
    "key": "change",
    "text": "change.",
    "ps": "ʧˈAnʤ .",
-   "file": "audio/w/change.mp3"
+   "file": "audio/w/change.opus"
   },
   {
    "kind": "w",
@@ -1685,7 +1685,7 @@
    "key": "in-special-ways",
    "text": "in special ways.",
    "ps": "ɪn spˈɛʃᵊl wˈAz .",
-   "file": "audio/w/in-special-ways.mp3"
+   "file": "audio/w/in-special-ways.opus"
   },
   {
    "kind": "w",
@@ -1694,7 +1694,7 @@
    "key": "brain",
    "text": "brain.",
    "ps": "bɹˈAn .",
-   "file": "audio/w/brain.mp3"
+   "file": "audio/w/brain.opus"
   },
   {
    "kind": "w",
@@ -1703,7 +1703,7 @@
    "key": "find-out",
    "text": "find out.",
    "ps": "fˈInd ˈWt .",
-   "file": "audio/w/find-out.mp3"
+   "file": "audio/w/find-out.opus"
   },
   {
    "kind": "w",
@@ -1712,7 +1712,7 @@
    "key": "happen",
    "text": "happen.",
    "ps": "hˈæpən .",
-   "file": "audio/w/happen.mp3"
+   "file": "audio/w/happen.opus"
   },
   {
    "kind": "w",
@@ -1721,7 +1721,7 @@
    "key": "inside",
    "text": "inside.",
    "ps": "ɪnsˈId .",
-   "file": "audio/w/inside.mp3"
+   "file": "audio/w/inside.opus"
   },
   {
    "kind": "w",
@@ -1730,7 +1730,7 @@
    "key": "think-about",
    "text": "think about.",
    "ps": "θˈɪŋk əbˈWt .",
-   "file": "audio/w/think-about.mp3"
+   "file": "audio/w/think-about.opus"
   },
   {
    "kind": "w",
@@ -1739,7 +1739,7 @@
    "key": "part",
    "text": "part.",
    "ps": "pˈɑɹt .",
-   "file": "audio/w/part.mp3"
+   "file": "audio/w/part.opus"
   },
   {
    "kind": "w",
@@ -1748,7 +1748,7 @@
    "key": "start-to-do-sth",
    "text": "start to do something.",
    "ps": "stˈɑɹt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/start-to-do-sth.mp3"
+   "file": "audio/w/start-to-do-sth.opus"
   },
   {
    "kind": "w",
@@ -1757,7 +1757,7 @@
    "key": "understand",
    "text": "understand.",
    "ps": "ˌʌndəɹstˈænd .",
-   "file": "audio/w/understand.mp3"
+   "file": "audio/w/understand.opus"
   },
   {
    "kind": "w",
@@ -1766,7 +1766,7 @@
    "key": "all-kinds-of",
    "text": "all kinds of.",
    "ps": "ˈɔl kˈIndz ʌv .",
-   "file": "audio/w/all-kinds-of.mp3"
+   "file": "audio/w/all-kinds-of.opus"
   },
   {
    "kind": "w",
@@ -1775,7 +1775,7 @@
    "key": "send",
    "text": "send.",
    "ps": "sˈɛnd .",
-   "file": "audio/w/send.mp3"
+   "file": "audio/w/send.opus"
   },
   {
    "kind": "w",
@@ -1784,7 +1784,7 @@
    "key": "message",
    "text": "message.",
    "ps": "mˈɛsɪʤ .",
-   "file": "audio/w/message.mp3"
+   "file": "audio/w/message.opus"
   },
   {
    "kind": "w",
@@ -1793,7 +1793,7 @@
    "key": "memory",
    "text": "memory.",
    "ps": "mˈɛməɹi .",
-   "file": "audio/w/memory.mp3"
+   "file": "audio/w/memory.opus"
   },
   {
    "kind": "w",
@@ -1802,7 +1802,7 @@
    "key": "feeling",
    "text": "feeling.",
    "ps": "fˈilɪŋ .",
-   "file": "audio/w/feeling.mp3"
+   "file": "audio/w/feeling.opus"
   },
   {
    "kind": "w",
@@ -1811,7 +1811,7 @@
    "key": "keep-doing-sth",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth.opus"
   },
   {
    "kind": "w",
@@ -1820,7 +1820,7 @@
    "key": "without-stopping",
    "text": "without stopping.",
    "ps": "wɪðˈWt stˈɑpɪŋ .",
-   "file": "audio/w/without-stopping.mp3"
+   "file": "audio/w/without-stopping.opus"
   },
   {
    "kind": "w",
@@ -1829,7 +1829,7 @@
    "key": "over-and-over",
    "text": "over and over.",
    "ps": "ˈOvəɹ ænd ˈOvəɹ .",
-   "file": "audio/w/over-and-over.mp3"
+   "file": "audio/w/over-and-over.opus"
   },
   {
    "kind": "w",
@@ -1838,7 +1838,7 @@
    "key": "mind",
    "text": "mind.",
    "ps": "mˈInd .",
-   "file": "audio/w/mind.mp3"
+   "file": "audio/w/mind.opus"
   },
   {
    "kind": "w",
@@ -1847,7 +1847,7 @@
    "key": "play",
    "text": "play.",
    "ps": "plˈA .",
-   "file": "audio/w/play.mp3"
+   "file": "audio/w/play.opus"
   },
   {
    "kind": "w",
@@ -1856,7 +1856,7 @@
    "key": "exact",
    "text": "exact.",
    "ps": "ɪɡzˈækt .",
-   "file": "audio/w/exact.mp3"
+   "file": "audio/w/exact.opus"
   },
   {
    "kind": "w",
@@ -1865,7 +1865,7 @@
    "key": "a-long-time-ago",
    "text": "a long time ago.",
    "ps": "ɐ lˈɔŋ tˈIm əɡˈO .",
-   "file": "audio/w/a-long-time-ago.mp3"
+   "file": "audio/w/a-long-time-ago.opus"
   },
   {
    "kind": "w",
@@ -1874,7 +1874,7 @@
    "key": "writing",
    "text": "writing.",
    "ps": "ɹˈITɪŋ .",
-   "file": "audio/w/writing.mp3"
+   "file": "audio/w/writing.opus"
   },
   {
    "kind": "w",
@@ -1883,7 +1883,7 @@
    "key": "useful",
    "text": "useful.",
    "ps": "jˈusfᵊl .",
-   "file": "audio/w/useful.mp3"
+   "file": "audio/w/useful.opus"
   },
   {
    "kind": "w",
@@ -1892,7 +1892,7 @@
    "key": "each-other",
    "text": "each other.",
    "ps": "ˈiʧ ˈʌðəɹ .",
-   "file": "audio/w/each-other.mp3"
+   "file": "audio/w/each-other.opus"
   },
   {
    "kind": "w",
@@ -1900,8 +1900,8 @@
    "pos": "v.",
    "key": "might",
    "text": "might.",
-   "ps": "mˌIt .",
-   "file": "audio/w/might.mp3"
+   "ps": "mˈIt .",
+   "file": "audio/w/might.opus"
   },
   {
    "kind": "w",
@@ -1910,7 +1910,7 @@
    "key": "learn-to-do-sth",
    "text": "learn to do something.",
    "ps": "lˈɜɹn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-to-do-sth.mp3"
+   "file": "audio/w/learn-to-do-sth.opus"
   },
   {
    "kind": "w",
@@ -1919,7 +1919,7 @@
    "key": "important",
    "text": "important.",
    "ps": "ɪmpˈɔɹtᵊnt .",
-   "file": "audio/w/important.mp3"
+   "file": "audio/w/important.opus"
   },
   {
    "kind": "w",
@@ -1928,7 +1928,7 @@
    "key": "no-matter-why",
    "text": "no matter why.",
    "ps": "nˈO mˈæTəɹ wˌI .",
-   "file": "audio/w/no-matter-why.mp3"
+   "file": "audio/w/no-matter-why.opus"
   },
   {
    "kind": "w",
@@ -1937,7 +1937,7 @@
    "key": "unhappy",
    "text": "unhappy.",
    "ps": "ˌʌnhˈæpi .",
-   "file": "audio/w/unhappy.mp3"
+   "file": "audio/w/unhappy.opus"
   },
   {
    "kind": "w",
@@ -1946,7 +1946,7 @@
    "key": "stop",
    "text": "stop.",
    "ps": "stˈɑp .",
-   "file": "audio/w/stop.mp3"
+   "file": "audio/w/stop.opus"
   },
   {
    "kind": "w",
@@ -1955,7 +1955,7 @@
    "key": "stop-doing-sth",
    "text": "stop doing something.",
    "ps": "stˈɑp dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/stop-doing-sth.mp3"
+   "file": "audio/w/stop-doing-sth.opus"
   },
   {
    "kind": "w",
@@ -1964,7 +1964,7 @@
    "key": "stop-from-doing-sth~db2ab8a3",
    "text": "stop something from doing something.",
    "ps": "stˈɑp sˈʌmθˌɪŋ fɹʌm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/stop-from-doing-sth~db2ab8a3.mp3"
+   "file": "audio/w/stop-from-doing-sth~db2ab8a3.opus"
   },
   {
    "kind": "w",
@@ -1973,7 +1973,7 @@
    "key": "disappear",
    "text": "disappear.",
    "ps": "dˌɪsəpˈɪɹ .",
-   "file": "audio/w/disappear.mp3"
+   "file": "audio/w/disappear.opus"
   },
   {
    "kind": "w",
@@ -1982,7 +1982,7 @@
    "key": "by-itself",
    "text": "by itself.",
    "ps": "bI ɪtsˈɛlf .",
-   "file": "audio/w/by-itself.mp3"
+   "file": "audio/w/by-itself.opus"
   },
   {
    "kind": "w",
@@ -1991,7 +1991,7 @@
    "key": "soon",
    "text": "soon.",
    "ps": "sˈun .",
-   "file": "audio/w/soon.mp3"
+   "file": "audio/w/soon.opus"
   },
   {
    "kind": "w",
@@ -2000,7 +2000,7 @@
    "key": "earworm",
    "text": "earworm.",
    "ps": "ˈɪɹwˌɜɹm .",
-   "file": "audio/w/earworm.mp3"
+   "file": "audio/w/earworm.opus"
   },
   {
    "kind": "w",
@@ -2009,7 +2009,7 @@
    "key": "again-and-again",
    "text": "again and again.",
    "ps": "əɡˈɛn ænd əɡˈɛn .",
-   "file": "audio/w/again-and-again.mp3"
+   "file": "audio/w/again-and-again.opus"
   },
   {
    "kind": "w",
@@ -2018,7 +2018,7 @@
    "key": "all-the-time",
    "text": "all the time.",
    "ps": "ˈɔl ðə tˈIm .",
-   "file": "audio/w/all-the-time.mp3"
+   "file": "audio/w/all-the-time.opus"
   },
   {
    "kind": "w",
@@ -2027,7 +2027,7 @@
    "key": "scientist",
    "text": "scientist.",
    "ps": "sˈIəntɪst .",
-   "file": "audio/w/scientist.mp3"
+   "file": "audio/w/scientist.opus"
   },
   {
    "kind": "w",
@@ -2036,7 +2036,7 @@
    "key": "brain",
    "text": "brain.",
    "ps": "bɹˈAn .",
-   "file": "audio/w/brain.mp3"
+   "file": "audio/w/brain.opus"
   },
   {
    "kind": "w",
@@ -2045,7 +2045,7 @@
    "key": "find-out",
    "text": "find out.",
    "ps": "fˈInd ˈWt .",
-   "file": "audio/w/find-out.mp3"
+   "file": "audio/w/find-out.opus"
   },
   {
    "kind": "w",
@@ -2054,7 +2054,7 @@
    "key": "message",
    "text": "message.",
    "ps": "mˈɛsɪʤ .",
-   "file": "audio/w/message.mp3"
+   "file": "audio/w/message.opus"
   },
   {
    "kind": "w",
@@ -2063,7 +2063,7 @@
    "key": "memory",
    "text": "memory.",
    "ps": "mˈɛməɹi .",
-   "file": "audio/w/memory.mp3"
+   "file": "audio/w/memory.opus"
   },
   {
    "kind": "w",
@@ -2072,7 +2072,7 @@
    "key": "keep-doing",
    "text": "keep doing.",
    "ps": "kˈip dˈuɪŋ .",
-   "file": "audio/w/keep-doing.mp3"
+   "file": "audio/w/keep-doing.opus"
   },
   {
    "kind": "w",
@@ -2081,7 +2081,7 @@
    "key": "over-and-over",
    "text": "over and over.",
    "ps": "ˈOvəɹ ænd ˈOvəɹ .",
-   "file": "audio/w/over-and-over.mp3"
+   "file": "audio/w/over-and-over.opus"
   },
   {
    "kind": "w",
@@ -2090,7 +2090,7 @@
    "key": "exact",
    "text": "exact.",
    "ps": "ɪɡzˈækt .",
-   "file": "audio/w/exact.mp3"
+   "file": "audio/w/exact.opus"
   },
   {
    "kind": "w",
@@ -2099,7 +2099,7 @@
    "key": "each-other",
    "text": "each other.",
    "ps": "ˈiʧ ˈʌðəɹ .",
-   "file": "audio/w/each-other.mp3"
+   "file": "audio/w/each-other.opus"
   },
   {
    "kind": "w",
@@ -2108,7 +2108,7 @@
    "key": "no-matter-why",
    "text": "no matter why.",
    "ps": "nˈO mˈæTəɹ wˌI .",
-   "file": "audio/w/no-matter-why.mp3"
+   "file": "audio/w/no-matter-why.opus"
   },
   {
    "kind": "w",
@@ -2117,7 +2117,7 @@
    "key": "stop-from-doing~d92abb8a",
    "text": "stop something from doing.",
    "ps": "stˈɑp sˈʌmθˌɪŋ fɹʌm dˈuɪŋ .",
-   "file": "audio/w/stop-from-doing~d92abb8a.mp3"
+   "file": "audio/w/stop-from-doing~d92abb8a.opus"
   },
   {
    "kind": "w",
@@ -2126,7 +2126,7 @@
    "key": "disappear",
    "text": "disappear.",
    "ps": "dˌɪsəpˈɪɹ .",
-   "file": "audio/w/disappear.mp3"
+   "file": "audio/w/disappear.opus"
   },
   {
    "kind": "w",
@@ -2135,7 +2135,7 @@
    "key": "by-itself",
    "text": "by itself.",
    "ps": "bI ɪtsˈɛlf .",
-   "file": "audio/w/by-itself.mp3"
+   "file": "audio/w/by-itself.opus"
   },
   {
    "kind": "w",
@@ -2144,7 +2144,7 @@
    "key": "traditional",
    "text": "traditional.",
    "ps": "tɹədˈɪʃᵊnəl .",
-   "file": "audio/w/traditional.mp3"
+   "file": "audio/w/traditional.opus"
   },
   {
    "kind": "w",
@@ -2153,7 +2153,7 @@
    "key": "culture",
    "text": "culture.",
    "ps": "kˈʌlʧəɹ .",
-   "file": "audio/w/culture.mp3"
+   "file": "audio/w/culture.opus"
   },
   {
    "kind": "w",
@@ -2162,7 +2162,7 @@
    "key": "treasure",
    "text": "treasure.",
    "ps": "tɹˈɛʒəɹ .",
-   "file": "audio/w/treasure.mp3"
+   "file": "audio/w/treasure.opus"
   },
   {
    "kind": "w",
@@ -2171,7 +2171,7 @@
    "key": "poem",
    "text": "poem.",
    "ps": "pˈOəm .",
-   "file": "audio/w/poem.mp3"
+   "file": "audio/w/poem.opus"
   },
   {
    "kind": "w",
@@ -2180,7 +2180,7 @@
    "key": "paper-cutting~babb0a68",
    "text": "paper-cutting.",
    "ps": "pˈApəɹkˌʌTɪŋ .",
-   "file": "audio/w/paper-cutting~babb0a68.mp3"
+   "file": "audio/w/paper-cutting~babb0a68.opus"
   },
   {
    "kind": "w",
@@ -2189,7 +2189,7 @@
    "key": "festival",
    "text": "festival.",
    "ps": "fˈɛstəvᵊl .",
-   "file": "audio/w/festival.mp3"
+   "file": "audio/w/festival.opus"
   },
   {
    "kind": "w",
@@ -2198,7 +2198,7 @@
    "key": "famous",
    "text": "famous.",
    "ps": "fˈAməs .",
-   "file": "audio/w/famous.mp3"
+   "file": "audio/w/famous.opus"
   },
   {
    "kind": "w",
@@ -2207,7 +2207,7 @@
    "key": "around-the-world",
    "text": "around the world.",
    "ps": "əɹˈWnd ðə wˈɜɹld .",
-   "file": "audio/w/around-the-world.mp3"
+   "file": "audio/w/around-the-world.opus"
   },
   {
    "kind": "w",
@@ -2216,7 +2216,7 @@
    "key": "foreign",
    "text": "foreign.",
    "ps": "fˈɔɹən .",
-   "file": "audio/w/foreign.mp3"
+   "file": "audio/w/foreign.opus"
   },
   {
    "kind": "w",
@@ -2225,7 +2225,7 @@
    "key": "learn-about",
    "text": "learn about.",
    "ps": "lˈɜɹn əbˈWt .",
-   "file": "audio/w/learn-about.mp3"
+   "file": "audio/w/learn-about.opus"
   },
   {
    "kind": "w",
@@ -2234,7 +2234,7 @@
    "key": "however",
    "text": "however.",
    "ps": "hWˈɛvəɹ .",
-   "file": "audio/w/however.mp3"
+   "file": "audio/w/however.opus"
   },
   {
    "kind": "w",
@@ -2243,7 +2243,7 @@
    "key": "believe",
    "text": "believe.",
    "ps": "bəlˈiv .",
-   "file": "audio/w/believe.mp3"
+   "file": "audio/w/believe.opus"
   },
   {
    "kind": "w",
@@ -2252,7 +2252,7 @@
    "key": "share",
    "text": "share.",
    "ps": "ʃˈɛɹ .",
-   "file": "audio/w/share.mp3"
+   "file": "audio/w/share.opus"
   },
   {
    "kind": "w",
@@ -2261,7 +2261,7 @@
    "key": "expert",
    "text": "expert.",
    "ps": "ˈɛkspˌɜɹt .",
-   "file": "audio/w/expert.mp3"
+   "file": "audio/w/expert.opus"
   },
   {
    "kind": "w",
@@ -2270,7 +2270,7 @@
    "key": "idea",
    "text": "idea.",
    "ps": "Idˈiə .",
-   "file": "audio/w/idea.mp3"
+   "file": "audio/w/idea.opus"
   },
   {
    "kind": "w",
@@ -2279,7 +2279,7 @@
    "key": "make-sb-do-sth",
    "text": "make somebody do something.",
    "ps": "mˌAk sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sb-do-sth.mp3"
+   "file": "audio/w/make-sb-do-sth.opus"
   },
   {
    "kind": "w",
@@ -2288,7 +2288,7 @@
    "key": "have-a-try",
    "text": "have a try.",
    "ps": "hæv ɐ tɹˈI .",
-   "file": "audio/w/have-a-try.mp3"
+   "file": "audio/w/have-a-try.opus"
   },
   {
    "kind": "w",
@@ -2297,7 +2297,7 @@
    "key": "be-able-to-do-sth",
    "text": "be able to do something.",
    "ps": "bi ˈAbᵊl tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-able-to-do-sth.mp3"
+   "file": "audio/w/be-able-to-do-sth.opus"
   },
   {
    "kind": "w",
@@ -2306,7 +2306,7 @@
    "key": "cultural",
    "text": "cultural.",
    "ps": "kˈʌlʧəɹəl .",
-   "file": "audio/w/cultural.mp3"
+   "file": "audio/w/cultural.opus"
   },
   {
    "kind": "w",
@@ -2315,7 +2315,7 @@
    "key": "knowledge",
    "text": "knowledge.",
    "ps": "nˈɑləʤ .",
-   "file": "audio/w/knowledge.mp3"
+   "file": "audio/w/knowledge.opus"
   },
   {
    "kind": "w",
@@ -2324,7 +2324,7 @@
    "key": "chinese-class~80e3acd0",
    "text": "Chinese class.",
    "ps": "ʧˌInˈiz klˈæs .",
-   "file": "audio/w/chinese-class~80e3acd0.mp3"
+   "file": "audio/w/chinese-class~80e3acd0.opus"
   },
   {
    "kind": "w",
@@ -2333,7 +2333,7 @@
    "key": "behind",
    "text": "behind.",
    "ps": "bəhˈInd .",
-   "file": "audio/w/behind.mp3"
+   "file": "audio/w/behind.opus"
   },
   {
    "kind": "w",
@@ -2342,7 +2342,7 @@
    "key": "text",
    "text": "text.",
    "ps": "tˈɛkst .",
-   "file": "audio/w/text.mp3"
+   "file": "audio/w/text.opus"
   },
   {
    "kind": "w",
@@ -2351,7 +2351,7 @@
    "key": "write-down",
    "text": "write down.",
    "ps": "ɹˈIt dˌWn .",
-   "file": "audio/w/write-down.mp3"
+   "file": "audio/w/write-down.opus"
   },
   {
    "kind": "w",
@@ -2360,7 +2360,7 @@
    "key": "point",
    "text": "point.",
    "ps": "pˈYnt .",
-   "file": "audio/w/point.mp3"
+   "file": "audio/w/point.opus"
   },
   {
    "kind": "w",
@@ -2369,7 +2369,7 @@
    "key": "much-better",
    "text": "much better.",
    "ps": "mˈʌʧ bˈɛTəɹ .",
-   "file": "audio/w/much-better.mp3"
+   "file": "audio/w/much-better.opus"
   },
   {
    "kind": "w",
@@ -2378,7 +2378,7 @@
    "key": "know-little-about",
    "text": "know little about.",
    "ps": "nˈO lˈɪTᵊl əbˈWt .",
-   "file": "audio/w/know-little-about.mp3"
+   "file": "audio/w/know-little-about.opus"
   },
   {
    "kind": "w",
@@ -2387,7 +2387,7 @@
    "key": "ourselves",
    "text": "ourselves.",
    "ps": "Wɹsˈɛlvz .",
-   "file": "audio/w/ourselves.mp3"
+   "file": "audio/w/ourselves.opus"
   },
   {
    "kind": "w",
@@ -2396,7 +2396,7 @@
    "key": "show",
    "text": "show.",
    "ps": "ʃˈO .",
-   "file": "audio/w/show.mp3"
+   "file": "audio/w/show.opus"
   },
   {
    "kind": "w",
@@ -2405,7 +2405,7 @@
    "key": "social",
    "text": "social.",
    "ps": "sˈOʃᵊl .",
-   "file": "audio/w/social.mp3"
+   "file": "audio/w/social.opus"
   },
   {
    "kind": "w",
@@ -2414,7 +2414,7 @@
    "key": "hold",
    "text": "hold.",
    "ps": "hˈOld .",
-   "file": "audio/w/hold.mp3"
+   "file": "audio/w/hold.opus"
   },
   {
    "kind": "w",
@@ -2423,7 +2423,7 @@
    "key": "enjoy",
    "text": "enjoy.",
    "ps": "ɪnʤˈY .",
-   "file": "audio/w/enjoy.mp3"
+   "file": "audio/w/enjoy.opus"
   },
   {
    "kind": "w",
@@ -2432,7 +2432,7 @@
    "key": "act",
    "text": "act.",
    "ps": "ˈækt .",
-   "file": "audio/w/act.mp3"
+   "file": "audio/w/act.opus"
   },
   {
    "kind": "w",
@@ -2441,7 +2441,7 @@
    "key": "beauty",
    "text": "beauty.",
    "ps": "bjˈuTi .",
-   "file": "audio/w/beauty.mp3"
+   "file": "audio/w/beauty.opus"
   },
   {
    "kind": "w",
@@ -2450,7 +2450,7 @@
    "key": "have-a-good-feeling-about",
    "text": "have a good feeling about.",
    "ps": "hæv ɐ ɡˈʊd fˈilɪŋ əbˈWt .",
-   "file": "audio/w/have-a-good-feeling-about.mp3"
+   "file": "audio/w/have-a-good-feeling-about.opus"
   },
   {
    "kind": "w",
@@ -2459,7 +2459,7 @@
    "key": "online",
    "text": "online.",
    "ps": "ˌɑnlˈIn .",
-   "file": "audio/w/online.mp3"
+   "file": "audio/w/online.opus"
   },
   {
    "kind": "w",
@@ -2468,7 +2468,7 @@
    "key": "wisely",
    "text": "wisely.",
    "ps": "wˈIzli .",
-   "file": "audio/w/wisely.mp3"
+   "file": "audio/w/wisely.opus"
   },
   {
    "kind": "w",
@@ -2477,7 +2477,7 @@
    "key": "short-video~e0ab71fb",
    "text": "short-video.",
    "ps": "ʃˌɔɹtvˈɪdiO .",
-   "file": "audio/w/short-video~e0ab71fb.mp3"
+   "file": "audio/w/short-video~e0ab71fb.opus"
   },
   {
    "kind": "w",
@@ -2486,7 +2486,7 @@
    "key": "be-popular-among",
    "text": "be popular among.",
    "ps": "bi pˈɑpjələɹ əmˈʌŋ .",
-   "file": "audio/w/be-popular-among.mp3"
+   "file": "audio/w/be-popular-among.opus"
   },
   {
    "kind": "w",
@@ -2495,7 +2495,7 @@
    "key": "difficult",
    "text": "difficult.",
    "ps": "dˈɪfəkəlt .",
-   "file": "audio/w/difficult.mp3"
+   "file": "audio/w/difficult.opus"
   },
   {
    "kind": "w",
@@ -2504,7 +2504,7 @@
    "key": "take-time",
    "text": "take time.",
    "ps": "tˈAk tˈIm .",
-   "file": "audio/w/take-time.mp3"
+   "file": "audio/w/take-time.opus"
   },
   {
    "kind": "w",
@@ -2513,7 +2513,7 @@
    "key": "simple",
    "text": "simple.",
    "ps": "sˈɪmpəl .",
-   "file": "audio/w/simple.mp3"
+   "file": "audio/w/simple.opus"
   },
   {
    "kind": "w",
@@ -2522,7 +2522,7 @@
    "key": "sentence",
    "text": "sentence.",
    "ps": "sˈɛntᵊns .",
-   "file": "audio/w/sentence.mp3"
+   "file": "audio/w/sentence.opus"
   },
   {
    "kind": "w",
@@ -2531,7 +2531,7 @@
    "key": "perfectly",
    "text": "perfectly.",
    "ps": "pˈɜɹfəktli .",
-   "file": "audio/w/perfectly.mp3"
+   "file": "audio/w/perfectly.opus"
   },
   {
    "kind": "w",
@@ -2540,7 +2540,7 @@
    "key": "finally",
    "text": "finally.",
    "ps": "fˈInᵊli .",
-   "file": "audio/w/finally.mp3"
+   "file": "audio/w/finally.opus"
   },
   {
    "kind": "w",
@@ -2549,7 +2549,7 @@
    "key": "way-of-thinking",
    "text": "way of thinking.",
    "ps": "wˈA ʌv θˈɪŋkɪŋ .",
-   "file": "audio/w/way-of-thinking.mp3"
+   "file": "audio/w/way-of-thinking.opus"
   },
   {
    "kind": "w",
@@ -2558,7 +2558,7 @@
    "key": "respect",
    "text": "respect.",
    "ps": "ɹəspˈɛkt .",
-   "file": "audio/w/respect.mp3"
+   "file": "audio/w/respect.opus"
   },
   {
    "kind": "w",
@@ -2567,7 +2567,7 @@
    "key": "own",
    "text": "own.",
    "ps": "ˈOn .",
-   "file": "audio/w/own.mp3"
+   "file": "audio/w/own.opus"
   },
   {
    "kind": "w",
@@ -2576,7 +2576,7 @@
    "key": "must-not",
    "text": "must not.",
    "ps": "mˈʌst nˌɑt .",
-   "file": "audio/w/must-not.mp3"
+   "file": "audio/w/must-not.opus"
   },
   {
    "kind": "w",
@@ -2585,7 +2585,7 @@
    "key": "laugh-at",
    "text": "laugh at.",
    "ps": "lˈæf æt .",
-   "file": "audio/w/laugh-at.mp3"
+   "file": "audio/w/laugh-at.opus"
   },
   {
    "kind": "w",
@@ -2594,7 +2594,7 @@
    "key": "habit",
    "text": "habit.",
    "ps": "hˈæbət .",
-   "file": "audio/w/habit.mp3"
+   "file": "audio/w/habit.opus"
   },
   {
    "kind": "w",
@@ -2603,7 +2603,7 @@
    "key": "bring-closer~8d6ec9e5",
    "text": "bring something closer.",
    "ps": "bɹˈɪŋ sˈʌmθˌɪŋ klˈOsəɹ .",
-   "file": "audio/w/bring-closer~8d6ec9e5.mp3"
+   "file": "audio/w/bring-closer~8d6ec9e5.opus"
   },
   {
    "kind": "w",
@@ -2612,7 +2612,7 @@
    "key": "get-along-well",
    "text": "get along well.",
    "ps": "ɡɛt əlˈɔŋ wˈɛl .",
-   "file": "audio/w/get-along-well.mp3"
+   "file": "audio/w/get-along-well.opus"
   },
   {
    "kind": "w",
@@ -2621,7 +2621,7 @@
    "key": "traditional",
    "text": "traditional.",
    "ps": "tɹədˈɪʃᵊnəl .",
-   "file": "audio/w/traditional.mp3"
+   "file": "audio/w/traditional.opus"
   },
   {
    "kind": "w",
@@ -2630,7 +2630,7 @@
    "key": "treasure",
    "text": "treasure.",
    "ps": "tɹˈɛʒəɹ .",
-   "file": "audio/w/treasure.mp3"
+   "file": "audio/w/treasure.opus"
   },
   {
    "kind": "w",
@@ -2639,7 +2639,7 @@
    "key": "paper-cutting~babb0a68",
    "text": "paper-cutting.",
    "ps": "pˈApəɹkˌʌTɪŋ .",
-   "file": "audio/w/paper-cutting~babb0a68.mp3"
+   "file": "audio/w/paper-cutting~babb0a68.opus"
   },
   {
    "kind": "w",
@@ -2648,7 +2648,7 @@
    "key": "foreign",
    "text": "foreign.",
    "ps": "fˈɔɹən .",
-   "file": "audio/w/foreign.mp3"
+   "file": "audio/w/foreign.opus"
   },
   {
    "kind": "w",
@@ -2657,7 +2657,7 @@
    "key": "expert",
    "text": "expert.",
    "ps": "ˈɛkspˌɜɹt .",
-   "file": "audio/w/expert.mp3"
+   "file": "audio/w/expert.opus"
   },
   {
    "kind": "w",
@@ -2666,7 +2666,7 @@
    "key": "have-a-try",
    "text": "have a try.",
    "ps": "hæv ɐ tɹˈI .",
-   "file": "audio/w/have-a-try.mp3"
+   "file": "audio/w/have-a-try.opus"
   },
   {
    "kind": "w",
@@ -2675,7 +2675,7 @@
    "key": "cultural",
    "text": "cultural.",
    "ps": "kˈʌlʧəɹəl .",
-   "file": "audio/w/cultural.mp3"
+   "file": "audio/w/cultural.opus"
   },
   {
    "kind": "w",
@@ -2684,7 +2684,7 @@
    "key": "knowledge",
    "text": "knowledge.",
    "ps": "nˈɑləʤ .",
-   "file": "audio/w/knowledge.mp3"
+   "file": "audio/w/knowledge.opus"
   },
   {
    "kind": "w",
@@ -2693,7 +2693,7 @@
    "key": "write-down",
    "text": "write down.",
    "ps": "ɹˈIt dˌWn .",
-   "file": "audio/w/write-down.mp3"
+   "file": "audio/w/write-down.opus"
   },
   {
    "kind": "w",
@@ -2702,7 +2702,7 @@
    "key": "social-activity",
    "text": "social activity.",
    "ps": "sˈOʃᵊl æktˈɪvəTi .",
-   "file": "audio/w/social-activity.mp3"
+   "file": "audio/w/social-activity.opus"
   },
   {
    "kind": "w",
@@ -2711,7 +2711,7 @@
    "key": "act",
    "text": "act.",
    "ps": "ˈækt .",
-   "file": "audio/w/act.mp3"
+   "file": "audio/w/act.opus"
   },
   {
    "kind": "w",
@@ -2720,7 +2720,7 @@
    "key": "wisely",
    "text": "wisely.",
    "ps": "wˈIzli .",
-   "file": "audio/w/wisely.mp3"
+   "file": "audio/w/wisely.opus"
   },
   {
    "kind": "w",
@@ -2729,7 +2729,7 @@
    "key": "be-popular-among",
    "text": "be popular among.",
    "ps": "bi pˈɑpjələɹ əmˈʌŋ .",
-   "file": "audio/w/be-popular-among.mp3"
+   "file": "audio/w/be-popular-among.opus"
   },
   {
    "kind": "w",
@@ -2738,7 +2738,7 @@
    "key": "respect",
    "text": "respect.",
    "ps": "ɹəspˈɛkt .",
-   "file": "audio/w/respect.mp3"
+   "file": "audio/w/respect.opus"
   },
   {
    "kind": "w",
@@ -2747,7 +2747,7 @@
    "key": "laugh-at",
    "text": "laugh at.",
    "ps": "lˈæf æt .",
-   "file": "audio/w/laugh-at.mp3"
+   "file": "audio/w/laugh-at.opus"
   },
   {
    "kind": "w",
@@ -2756,7 +2756,7 @@
    "key": "get-along-well",
    "text": "get along well.",
    "ps": "ɡɛt əlˈɔŋ wˈɛl .",
-   "file": "audio/w/get-along-well.mp3"
+   "file": "audio/w/get-along-well.opus"
   },
   {
    "kind": "w",
@@ -2765,7 +2765,7 @@
    "key": "this-is-speaking~1455f009",
    "text": "This is something speaking.",
    "ps": "ðˌɪs ɪz sˈʌmθˌɪŋ spˈikɪŋ .",
-   "file": "audio/w/this-is-speaking~1455f009.mp3"
+   "file": "audio/w/this-is-speaking~1455f009.opus"
   },
   {
    "kind": "w",
@@ -2774,7 +2774,7 @@
    "key": "is-that-speaking~2afa89bf",
    "text": "Is that something speaking?",
    "ps": "ˌɪz ðæt sˈʌmθˌɪŋ spˈikɪŋ ?",
-   "file": "audio/w/is-that-speaking~2afa89bf.mp3"
+   "file": "audio/w/is-that-speaking~2afa89bf.opus"
   },
   {
    "kind": "w",
@@ -2783,7 +2783,7 @@
    "key": "long-time-no-see~e53f3d82",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see~e53f3d82.mp3"
+   "file": "audio/w/long-time-no-see~e53f3d82.opus"
   },
   {
    "kind": "w",
@@ -2792,7 +2792,7 @@
    "key": "these-days",
    "text": "these days.",
    "ps": "ðiz dˈAz .",
-   "file": "audio/w/these-days.mp3"
+   "file": "audio/w/these-days.opus"
   },
   {
    "kind": "w",
@@ -2801,7 +2801,7 @@
    "key": "uncle",
    "text": "uncle.",
    "ps": "ˈʌŋkəl .",
-   "file": "audio/w/uncle.mp3"
+   "file": "audio/w/uncle.opus"
   },
   {
    "kind": "w",
@@ -2810,7 +2810,7 @@
    "key": "farm",
    "text": "farm.",
    "ps": "fˈɑɹm .",
-   "file": "audio/w/farm.mp3"
+   "file": "audio/w/farm.opus"
   },
   {
    "kind": "w",
@@ -2819,7 +2819,7 @@
    "key": "a-few",
    "text": "a few.",
    "ps": "ɐ fjˈu .",
-   "file": "audio/w/a-few.mp3"
+   "file": "audio/w/a-few.opus"
   },
   {
    "kind": "w",
@@ -2828,7 +2828,7 @@
    "key": "sound",
    "text": "sound.",
    "ps": "sˈWnd .",
-   "file": "audio/w/sound.mp3"
+   "file": "audio/w/sound.opus"
   },
   {
    "kind": "w",
@@ -2837,7 +2837,7 @@
    "key": "ride-a-bike",
    "text": "ride a bike.",
    "ps": "ɹˈId ɐ bˈIk .",
-   "file": "audio/w/ride-a-bike.mp3"
+   "file": "audio/w/ride-a-bike.opus"
   },
   {
    "kind": "w",
@@ -2846,7 +2846,7 @@
    "key": "ride",
    "text": "ride.",
    "ps": "ɹˈId .",
-   "file": "audio/w/ride.mp3"
+   "file": "audio/w/ride.opus"
   },
   {
    "kind": "w",
@@ -2855,7 +2855,7 @@
    "key": "horse",
    "text": "horse.",
    "ps": "hˈɔɹs .",
-   "file": "audio/w/horse.mp3"
+   "file": "audio/w/horse.opus"
   },
   {
    "kind": "w",
@@ -2864,7 +2864,7 @@
    "key": "cool",
    "text": "cool.",
    "ps": "kˈul .",
-   "file": "audio/w/cool.mp3"
+   "file": "audio/w/cool.opus"
   },
   {
    "kind": "w",
@@ -2873,7 +2873,7 @@
    "key": "warm",
    "text": "warm.",
    "ps": "wˈɔɹm .",
-   "file": "audio/w/warm.mp3"
+   "file": "audio/w/warm.opus"
   },
   {
    "kind": "w",
@@ -2882,7 +2882,7 @@
    "key": "right-now",
    "text": "right now.",
    "ps": "ɹˈIt nˈW .",
-   "file": "audio/w/right-now.mp3"
+   "file": "audio/w/right-now.opus"
   },
   {
    "kind": "w",
@@ -2891,7 +2891,7 @@
    "key": "plan-to-do-sth",
    "text": "plan to do something.",
    "ps": "plˈæn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/plan-to-do-sth.mp3"
+   "file": "audio/w/plan-to-do-sth.opus"
   },
   {
    "kind": "w",
@@ -2900,7 +2900,7 @@
    "key": "indoors",
    "text": "indoors.",
    "ps": "ˈɪndˌɔɹz .",
-   "file": "audio/w/indoors.mp3"
+   "file": "audio/w/indoors.opus"
   },
   {
    "kind": "w",
@@ -2909,7 +2909,7 @@
    "key": "have",
    "text": "have.",
    "ps": "hˈæv .",
-   "file": "audio/w/have.mp3"
+   "file": "audio/w/have.opus"
   },
   {
    "kind": "w",
@@ -2918,7 +2918,7 @@
    "key": "fresh",
    "text": "fresh.",
    "ps": "fɹˈɛʃ .",
-   "file": "audio/w/fresh.mp3"
+   "file": "audio/w/fresh.opus"
   },
   {
    "kind": "w",
@@ -2927,7 +2927,7 @@
    "key": "run",
    "text": "run.",
    "ps": "ɹˈʌn .",
-   "file": "audio/w/run.mp3"
+   "file": "audio/w/run.opus"
   },
   {
    "kind": "w",
@@ -2936,7 +2936,7 @@
    "key": "pick",
    "text": "pick.",
    "ps": "pˈɪk .",
-   "file": "audio/w/pick.mp3"
+   "file": "audio/w/pick.opus"
   },
   {
    "kind": "w",
@@ -2945,7 +2945,7 @@
    "key": "talk-to-you-later~d535b815",
    "text": "Talk to you later.",
    "ps": "tˈɔk tə ju lˈATəɹ .",
-   "file": "audio/w/talk-to-you-later~d535b815.mp3"
+   "file": "audio/w/talk-to-you-later~d535b815.opus"
   },
   {
    "kind": "w",
@@ -2954,7 +2954,7 @@
    "key": "this-is-speaking~1455f009",
    "text": "This is something speaking.",
    "ps": "ðˌɪs ɪz sˈʌmθˌɪŋ spˈikɪŋ .",
-   "file": "audio/w/this-is-speaking~1455f009.mp3"
+   "file": "audio/w/this-is-speaking~1455f009.opus"
   },
   {
    "kind": "w",
@@ -2963,7 +2963,7 @@
    "key": "long-time-no-see~e53f3d82",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see~e53f3d82.mp3"
+   "file": "audio/w/long-time-no-see~e53f3d82.opus"
   },
   {
    "kind": "w",
@@ -2972,7 +2972,7 @@
    "key": "these-days",
    "text": "these days.",
    "ps": "ðiz dˈAz .",
-   "file": "audio/w/these-days.mp3"
+   "file": "audio/w/these-days.opus"
   },
   {
    "kind": "w",
@@ -2981,7 +2981,7 @@
    "key": "a-few",
    "text": "a few.",
    "ps": "ɐ fjˈu .",
-   "file": "audio/w/a-few.mp3"
+   "file": "audio/w/a-few.opus"
   },
   {
    "kind": "w",
@@ -2990,7 +2990,7 @@
    "key": "ride-a-horse",
    "text": "ride a horse.",
    "ps": "ɹˈId ɐ hˈɔɹs .",
-   "file": "audio/w/ride-a-horse.mp3"
+   "file": "audio/w/ride-a-horse.opus"
   },
   {
    "kind": "w",
@@ -2999,7 +2999,7 @@
    "key": "right-now",
    "text": "right now.",
    "ps": "ɹˈIt nˈW .",
-   "file": "audio/w/right-now.mp3"
+   "file": "audio/w/right-now.opus"
   },
   {
    "kind": "w",
@@ -3008,7 +3008,7 @@
    "key": "plan-to-do",
    "text": "plan to do.",
    "ps": "plˈæn tə dˈu .",
-   "file": "audio/w/plan-to-do.mp3"
+   "file": "audio/w/plan-to-do.opus"
   },
   {
    "kind": "w",
@@ -3017,7 +3017,7 @@
    "key": "indoors",
    "text": "indoors.",
    "ps": "ˈɪndˌɔɹz .",
-   "file": "audio/w/indoors.mp3"
+   "file": "audio/w/indoors.opus"
   },
   {
    "kind": "w",
@@ -3026,7 +3026,7 @@
    "key": "fresh",
    "text": "fresh.",
    "ps": "fɹˈɛʃ .",
-   "file": "audio/w/fresh.mp3"
+   "file": "audio/w/fresh.opus"
   },
   {
    "kind": "w",
@@ -3035,7 +3035,7 @@
    "key": "run-a-farm",
    "text": "run a farm.",
    "ps": "ɹˈʌn ɐ fˈɑɹm .",
-   "file": "audio/w/run-a-farm.mp3"
+   "file": "audio/w/run-a-farm.opus"
   },
   {
    "kind": "w",
@@ -3044,7 +3044,7 @@
    "key": "pick",
    "text": "pick.",
    "ps": "pˈɪk .",
-   "file": "audio/w/pick.mp3"
+   "file": "audio/w/pick.opus"
   },
   {
    "kind": "w",
@@ -3053,7 +3053,7 @@
    "key": "talk-to-you-later~d535b815",
    "text": "Talk to you later.",
    "ps": "tˈɔk tə ju lˈATəɹ .",
-   "file": "audio/w/talk-to-you-later~d535b815.mp3"
+   "file": "audio/w/talk-to-you-later~d535b815.opus"
   },
   {
    "kind": "w",
@@ -3062,7 +3062,7 @@
    "key": "look-for",
    "text": "look for.",
    "ps": "lˈʊk fɔɹ .",
-   "file": "audio/w/look-for.mp3"
+   "file": "audio/w/look-for.opus"
   },
   {
    "kind": "w",
@@ -3071,7 +3071,7 @@
    "key": "happiness",
    "text": "happiness.",
    "ps": "hˈæpinəs .",
-   "file": "audio/w/happiness.mp3"
+   "file": "audio/w/happiness.opus"
   },
   {
    "kind": "w",
@@ -3080,7 +3080,7 @@
    "key": "until",
    "text": "until.",
    "ps": "ˌʌntˈɪl .",
-   "file": "audio/w/until.mp3"
+   "file": "audio/w/until.opus"
   },
   {
    "kind": "w",
@@ -3089,7 +3089,7 @@
    "key": "dying",
    "text": "dying.",
    "ps": "dˈIɪŋ .",
-   "file": "audio/w/dying.mp3"
+   "file": "audio/w/dying.opus"
   },
   {
    "kind": "w",
@@ -3098,7 +3098,7 @@
    "key": "be-full-of",
    "text": "be full of.",
    "ps": "bi fˈʊl ʌv .",
-   "file": "audio/w/be-full-of.mp3"
+   "file": "audio/w/be-full-of.opus"
   },
   {
    "kind": "w",
@@ -3107,7 +3107,7 @@
    "key": "smile",
    "text": "smile.",
    "ps": "smˈIl .",
-   "file": "audio/w/smile.mp3"
+   "file": "audio/w/smile.opus"
   },
   {
    "kind": "w",
@@ -3116,7 +3116,7 @@
    "key": "die",
    "text": "die.",
    "ps": "dˈI .",
-   "file": "audio/w/die.mp3"
+   "file": "audio/w/die.opus"
   },
   {
    "kind": "w",
@@ -3125,7 +3125,7 @@
    "key": "dream",
    "text": "dream.",
    "ps": "dɹˈim .",
-   "file": "audio/w/dream.mp3"
+   "file": "audio/w/dream.opus"
   },
   {
    "kind": "w",
@@ -3134,7 +3134,7 @@
    "key": "come-true",
    "text": "come true.",
    "ps": "kˈʌm tɹˈu .",
-   "file": "audio/w/come-true.mp3"
+   "file": "audio/w/come-true.opus"
   },
   {
    "kind": "w",
@@ -3143,7 +3143,7 @@
    "key": "bear",
    "text": "bear.",
    "ps": "bˈɛɹ .",
-   "file": "audio/w/bear.mp3"
+   "file": "audio/w/bear.opus"
   },
   {
    "kind": "w",
@@ -3152,7 +3152,7 @@
    "key": "sweet",
    "text": "sweet.",
    "ps": "swˈit .",
-   "file": "audio/w/sweet.mp3"
+   "file": "audio/w/sweet.opus"
   },
   {
    "kind": "w",
@@ -3161,7 +3161,7 @@
    "key": "see",
    "text": "see.",
    "ps": "sˈi .",
-   "file": "audio/w/see.mp3"
+   "file": "audio/w/see.opus"
   },
   {
    "kind": "w",
@@ -3170,7 +3170,7 @@
    "key": "hope",
    "text": "hope.",
    "ps": "hˈOp .",
-   "file": "audio/w/hope.mp3"
+   "file": "audio/w/hope.opus"
   },
   {
    "kind": "w",
@@ -3179,7 +3179,7 @@
    "key": "heart",
    "text": "heart.",
    "ps": "hˈɑɹt .",
-   "file": "audio/w/heart.mp3"
+   "file": "audio/w/heart.opus"
   },
   {
    "kind": "w",
@@ -3188,7 +3188,7 @@
    "key": "continue-doing-sth",
    "text": "continue doing something.",
    "ps": "kəntˈɪnju dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/continue-doing-sth.mp3"
+   "file": "audio/w/continue-doing-sth.opus"
   },
   {
    "kind": "w",
@@ -3197,7 +3197,7 @@
    "key": "lame",
    "text": "lame.",
    "ps": "lˈAm .",
-   "file": "audio/w/lame.mp3"
+   "file": "audio/w/lame.opus"
   },
   {
    "kind": "w",
@@ -3206,7 +3206,7 @@
    "key": "although",
    "text": "although.",
    "ps": "ɔlðˈO .",
-   "file": "audio/w/although.mp3"
+   "file": "audio/w/although.opus"
   },
   {
    "kind": "w",
@@ -3215,7 +3215,7 @@
    "key": "hurt",
    "text": "hurt.",
    "ps": "hˈɜɹt .",
-   "file": "audio/w/hurt.mp3"
+   "file": "audio/w/hurt.opus"
   },
   {
    "kind": "w",
@@ -3224,7 +3224,7 @@
    "key": "smiling",
    "text": "smiling.",
    "ps": "smˈIlɪŋ .",
-   "file": "audio/w/smiling.mp3"
+   "file": "audio/w/smiling.opus"
   },
   {
    "kind": "w",
@@ -3233,7 +3233,7 @@
    "key": "others",
    "text": "others.",
    "ps": "ˈʌðəɹz .",
-   "file": "audio/w/others.mp3"
+   "file": "audio/w/others.opus"
   },
   {
    "kind": "w",
@@ -3242,7 +3242,7 @@
    "key": "know",
    "text": "know.",
    "ps": "nˈO .",
-   "file": "audio/w/know.mp3"
+   "file": "audio/w/know.opus"
   },
   {
    "kind": "w",
@@ -3251,7 +3251,7 @@
    "key": "suddenly",
    "text": "suddenly.",
    "ps": "sˈʌdᵊnli .",
-   "file": "audio/w/suddenly.mp3"
+   "file": "audio/w/suddenly.opus"
   },
   {
    "kind": "w",
@@ -3260,7 +3260,7 @@
    "key": "spider",
    "text": "spider.",
    "ps": "spˈIdəɹ .",
-   "file": "audio/w/spider.mp3"
+   "file": "audio/w/spider.opus"
   },
   {
    "kind": "w",
@@ -3269,7 +3269,7 @@
    "key": "climb-up",
    "text": "climb up.",
    "ps": "klˈIm ˌʌp .",
-   "file": "audio/w/climb-up.mp3"
+   "file": "audio/w/climb-up.opus"
   },
   {
    "kind": "w",
@@ -3278,7 +3278,7 @@
    "key": "wall",
    "text": "wall.",
    "ps": "wˈɔl .",
-   "file": "audio/w/wall.mp3"
+   "file": "audio/w/wall.opus"
   },
   {
    "kind": "w",
@@ -3287,7 +3287,7 @@
    "key": "fall-off",
    "text": "fall off.",
    "ps": "fˈɔl ˈɔf .",
-   "file": "audio/w/fall-off.mp3"
+   "file": "audio/w/fall-off.opus"
   },
   {
    "kind": "w",
@@ -3296,7 +3296,7 @@
    "key": "halfway",
    "text": "halfway.",
    "ps": "hˌæfwˈA .",
-   "file": "audio/w/halfway.mp3"
+   "file": "audio/w/halfway.opus"
   },
   {
    "kind": "w",
@@ -3305,7 +3305,7 @@
    "key": "even-so",
    "text": "even so.",
    "ps": "ˈivən sˌO .",
-   "file": "audio/w/even-so.mp3"
+   "file": "audio/w/even-so.opus"
   },
   {
    "kind": "w",
@@ -3314,7 +3314,7 @@
    "key": "give-up",
    "text": "give up.",
    "ps": "ɡˈɪv ˌʌp .",
-   "file": "audio/w/give-up.mp3"
+   "file": "audio/w/give-up.opus"
   },
   {
    "kind": "w",
@@ -3323,7 +3323,7 @@
    "key": "in-surprise",
    "text": "in surprise.",
    "ps": "ɪn səɹpɹˈIz .",
-   "file": "audio/w/in-surprise.mp3"
+   "file": "audio/w/in-surprise.opus"
   },
   {
    "kind": "w",
@@ -3332,7 +3332,7 @@
    "key": "fail",
    "text": "fail.",
    "ps": "fˈAl .",
-   "file": "audio/w/fail.mp3"
+   "file": "audio/w/fail.opus"
   },
   {
    "kind": "w",
@@ -3341,7 +3341,7 @@
    "key": "sadness",
    "text": "sadness.",
    "ps": "sˈædnəs .",
-   "file": "audio/w/sadness.mp3"
+   "file": "audio/w/sadness.opus"
   },
   {
    "kind": "w",
@@ -3350,7 +3350,7 @@
    "key": "as-long-as",
    "text": "as long as.",
    "ps": "æz lˈɔŋ æz .",
-   "file": "audio/w/as-long-as.mp3"
+   "file": "audio/w/as-long-as.opus"
   },
   {
    "kind": "w",
@@ -3359,7 +3359,7 @@
    "key": "try",
    "text": "try.",
    "ps": "tɹˈI .",
-   "file": "audio/w/try.mp3"
+   "file": "audio/w/try.opus"
   },
   {
    "kind": "w",
@@ -3368,7 +3368,7 @@
    "key": "realize",
    "text": "realize.",
    "ps": "ɹˈiəlˌIz .",
-   "file": "audio/w/realize.mp3"
+   "file": "audio/w/realize.opus"
   },
   {
    "kind": "w",
@@ -3377,7 +3377,7 @@
    "key": "faith",
    "text": "faith.",
    "ps": "fˈAθ .",
-   "file": "audio/w/faith.mp3"
+   "file": "audio/w/faith.opus"
   },
   {
    "kind": "w",
@@ -3386,7 +3386,7 @@
    "key": "not-any-more~15731c63",
    "text": "not something any more.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ˈɛni mˈɔɹ .",
-   "file": "audio/w/not-any-more~15731c63.mp3"
+   "file": "audio/w/not-any-more~15731c63.opus"
   },
   {
    "kind": "w",
@@ -3395,7 +3395,7 @@
    "key": "truth",
    "text": "truth.",
    "ps": "tɹˈuθ .",
-   "file": "audio/w/truth.mp3"
+   "file": "audio/w/truth.opus"
   },
   {
    "kind": "w",
@@ -3404,7 +3404,7 @@
    "key": "faraway",
    "text": "faraway.",
    "ps": "fˈɑɹəwˌA .",
-   "file": "audio/w/faraway.mp3"
+   "file": "audio/w/faraway.opus"
   },
   {
    "kind": "w",
@@ -3413,7 +3413,7 @@
    "key": "not-but~b534e32d",
    "text": "not something but something.",
    "ps": "nˌɑt sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
-   "file": "audio/w/not-but~b534e32d.mp3"
+   "file": "audio/w/not-but~b534e32d.opus"
   },
   {
    "kind": "w",
@@ -3422,7 +3422,7 @@
    "key": "look-for",
    "text": "look for.",
    "ps": "lˈʊk fɔɹ .",
-   "file": "audio/w/look-for.mp3"
+   "file": "audio/w/look-for.opus"
   },
   {
    "kind": "w",
@@ -3431,7 +3431,7 @@
    "key": "happiness",
    "text": "happiness.",
    "ps": "hˈæpinəs .",
-   "file": "audio/w/happiness.mp3"
+   "file": "audio/w/happiness.opus"
   },
   {
    "kind": "w",
@@ -3440,7 +3440,7 @@
    "key": "dying",
    "text": "dying.",
    "ps": "dˈIɪŋ .",
-   "file": "audio/w/dying.mp3"
+   "file": "audio/w/dying.opus"
   },
   {
    "kind": "w",
@@ -3449,7 +3449,7 @@
    "key": "be-full-of",
    "text": "be full of.",
    "ps": "bi fˈʊl ʌv .",
-   "file": "audio/w/be-full-of.mp3"
+   "file": "audio/w/be-full-of.opus"
   },
   {
    "kind": "w",
@@ -3458,7 +3458,7 @@
    "key": "come-true",
    "text": "come true.",
    "ps": "kˈʌm tɹˈu .",
-   "file": "audio/w/come-true.mp3"
+   "file": "audio/w/come-true.opus"
   },
   {
    "kind": "w",
@@ -3467,7 +3467,7 @@
    "key": "bear-fruit",
    "text": "bear fruit.",
    "ps": "bˈɛɹ fɹˈut .",
-   "file": "audio/w/bear-fruit.mp3"
+   "file": "audio/w/bear-fruit.opus"
   },
   {
    "kind": "w",
@@ -3476,7 +3476,7 @@
    "key": "lame",
    "text": "lame.",
    "ps": "lˈAm .",
-   "file": "audio/w/lame.mp3"
+   "file": "audio/w/lame.opus"
   },
   {
    "kind": "w",
@@ -3485,7 +3485,7 @@
    "key": "hurt",
    "text": "hurt.",
    "ps": "hˈɜɹt .",
-   "file": "audio/w/hurt.mp3"
+   "file": "audio/w/hurt.opus"
   },
   {
    "kind": "w",
@@ -3494,7 +3494,7 @@
    "key": "spider",
    "text": "spider.",
    "ps": "spˈIdəɹ .",
-   "file": "audio/w/spider.mp3"
+   "file": "audio/w/spider.opus"
   },
   {
    "kind": "w",
@@ -3503,7 +3503,7 @@
    "key": "fall-off",
    "text": "fall off.",
    "ps": "fˈɔl ˈɔf .",
-   "file": "audio/w/fall-off.mp3"
+   "file": "audio/w/fall-off.opus"
   },
   {
    "kind": "w",
@@ -3512,7 +3512,7 @@
    "key": "halfway",
    "text": "halfway.",
    "ps": "hˌæfwˈA .",
-   "file": "audio/w/halfway.mp3"
+   "file": "audio/w/halfway.opus"
   },
   {
    "kind": "w",
@@ -3521,7 +3521,7 @@
    "key": "give-up",
    "text": "give up.",
    "ps": "ɡˈɪv ˌʌp .",
-   "file": "audio/w/give-up.mp3"
+   "file": "audio/w/give-up.opus"
   },
   {
    "kind": "w",
@@ -3530,7 +3530,7 @@
    "key": "in-surprise",
    "text": "in surprise.",
    "ps": "ɪn səɹpɹˈIz .",
-   "file": "audio/w/in-surprise.mp3"
+   "file": "audio/w/in-surprise.opus"
   },
   {
    "kind": "w",
@@ -3539,7 +3539,7 @@
    "key": "as-long-as",
    "text": "as long as.",
    "ps": "æz lˈɔŋ æz .",
-   "file": "audio/w/as-long-as.mp3"
+   "file": "audio/w/as-long-as.opus"
   },
   {
    "kind": "w",
@@ -3548,7 +3548,7 @@
    "key": "faith",
    "text": "faith.",
    "ps": "fˈAθ .",
-   "file": "audio/w/faith.mp3"
+   "file": "audio/w/faith.opus"
   },
   {
    "kind": "w",
@@ -3557,7 +3557,7 @@
    "key": "not-any-more~15731c63",
    "text": "not something any more.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ˈɛni mˈɔɹ .",
-   "file": "audio/w/not-any-more~15731c63.mp3"
+   "file": "audio/w/not-any-more~15731c63.opus"
   },
   {
    "kind": "w",
@@ -3565,8 +3565,8 @@
    "pos": "",
    "key": "her",
    "text": "her.",
-   "ps": "hˌɜɹ .",
-   "file": "audio/w/her.mp3"
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
   },
   {
    "kind": "w",
@@ -3575,7 +3575,7 @@
    "key": "be-quiet",
    "text": "be quiet.",
    "ps": "bi kwˈIət .",
-   "file": "audio/w/be-quiet.mp3"
+   "file": "audio/w/be-quiet.opus"
   },
   {
    "kind": "w",
@@ -3584,7 +3584,7 @@
    "key": "potato",
    "text": "potato.",
    "ps": "pətˈATO .",
-   "file": "audio/w/potato.mp3"
+   "file": "audio/w/potato.opus"
   },
   {
    "kind": "w",
@@ -3593,7 +3593,7 @@
    "key": "artist",
    "text": "artist.",
    "ps": "ˈɑɹTɪst .",
-   "file": "audio/w/artist.mp3"
+   "file": "audio/w/artist.opus"
   },
   {
    "kind": "w",
@@ -3602,7 +3602,7 @@
    "key": "weekday",
    "text": "weekday.",
    "ps": "wˈikdˌA .",
-   "file": "audio/w/weekday.mp3"
+   "file": "audio/w/weekday.opus"
   },
   {
    "kind": "w",
@@ -3611,7 +3611,7 @@
    "key": "truth",
    "text": "truth.",
    "ps": "tɹˈuθ .",
-   "file": "audio/w/truth.mp3"
+   "file": "audio/w/truth.opus"
   },
   {
    "kind": "w",
@@ -3620,7 +3620,7 @@
    "key": "lose-one-s-way~af1e3209",
    "text": "lose one's way.",
    "ps": "lˈuz wˈʌnz wˈA .",
-   "file": "audio/w/lose-one-s-way~af1e3209.mp3"
+   "file": "audio/w/lose-one-s-way~af1e3209.opus"
   },
   {
    "kind": "w",
@@ -3629,7 +3629,7 @@
    "key": "decide-to-do",
    "text": "decide to do.",
    "ps": "dəsˈId tə dˈu .",
-   "file": "audio/w/decide-to-do.mp3"
+   "file": "audio/w/decide-to-do.opus"
   },
   {
    "kind": "w",
@@ -3638,7 +3638,7 @@
    "key": "countryside",
    "text": "countryside.",
    "ps": "kˈʌntɹisˌId .",
-   "file": "audio/w/countryside.mp3"
+   "file": "audio/w/countryside.opus"
   },
   {
    "kind": "w",
@@ -3647,7 +3647,7 @@
    "key": "although",
    "text": "although.",
    "ps": "ɔlðˈO .",
-   "file": "audio/w/although.mp3"
+   "file": "audio/w/although.opus"
   },
   {
    "kind": "w",
@@ -3656,7 +3656,7 @@
    "key": "go-for-a-walk",
    "text": "go for a walk.",
    "ps": "ɡˌO fɔɹ ɐ wˈɔk .",
-   "file": "audio/w/go-for-a-walk.mp3"
+   "file": "audio/w/go-for-a-walk.opus"
   },
   {
    "kind": "w",
@@ -3665,7 +3665,7 @@
    "key": "storm",
    "text": "storm.",
    "ps": "stˈɔɹm .",
-   "file": "audio/w/storm.mp3"
+   "file": "audio/w/storm.opus"
   },
   {
    "kind": "w",
@@ -3674,7 +3674,7 @@
    "key": "brightly",
    "text": "brightly.",
    "ps": "bɹˈItli .",
-   "file": "audio/w/brightly.mp3"
+   "file": "audio/w/brightly.opus"
   },
   {
    "kind": "w",
@@ -3683,7 +3683,7 @@
    "key": "farming",
    "text": "farming.",
    "ps": "fˈɑɹmɪŋ .",
-   "file": "audio/w/farming.mp3"
+   "file": "audio/w/farming.opus"
   },
   {
    "kind": "w",
@@ -3692,7 +3692,7 @@
    "key": "exercise",
    "text": "exercise.",
    "ps": "ˈɛksəɹsˌIz .",
-   "file": "audio/w/exercise.mp3"
+   "file": "audio/w/exercise.opus"
   },
   {
    "kind": "w",
@@ -3701,7 +3701,7 @@
    "key": "be-on-vacation",
    "text": "be on vacation.",
    "ps": "bi ˌɔn vAkˈAʃən .",
-   "file": "audio/w/be-on-vacation.mp3"
+   "file": "audio/w/be-on-vacation.opus"
   },
   {
    "kind": "w",
@@ -3710,7 +3710,7 @@
    "key": "swan",
    "text": "swan.",
    "ps": "swˈɑn .",
-   "file": "audio/w/swan.mp3"
+   "file": "audio/w/swan.opus"
   },
   {
    "kind": "w",
@@ -3719,7 +3719,7 @@
    "key": "pretend-to-do",
    "text": "pretend to do.",
    "ps": "pɹitˈɛnd tə dˈu .",
-   "file": "audio/w/pretend-to-do.mp3"
+   "file": "audio/w/pretend-to-do.opus"
   },
   {
    "kind": "w",
@@ -3728,7 +3728,7 @@
    "key": "clothes",
    "text": "clothes.",
    "ps": "klˈOðz .",
-   "file": "audio/w/clothes.mp3"
+   "file": "audio/w/clothes.opus"
   },
   {
    "kind": "w",
@@ -3737,7 +3737,7 @@
    "key": "rush-to",
    "text": "rush to.",
    "ps": "ɹˈʌʃ tu .",
-   "file": "audio/w/rush-to.mp3"
+   "file": "audio/w/rush-to.opus"
   },
   {
    "kind": "w",
@@ -3746,7 +3746,7 @@
    "key": "subway-station",
    "text": "subway station.",
    "ps": "sˈʌbwˌA stˈAʃən .",
-   "file": "audio/w/subway-station.mp3"
+   "file": "audio/w/subway-station.opus"
   },
   {
    "kind": "w",
@@ -3755,7 +3755,7 @@
    "key": "go-on-a-school-trip",
    "text": "go on a school trip.",
    "ps": "ɡˌO ˌɔn ɐ skˈul tɹˈɪp .",
-   "file": "audio/w/go-on-a-school-trip.mp3"
+   "file": "audio/w/go-on-a-school-trip.opus"
   },
   {
    "kind": "w",
@@ -3764,7 +3764,7 @@
    "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to~9d564aba.mp3"
+   "file": "audio/w/too-to~9d564aba.opus"
   },
   {
    "kind": "w",
@@ -3773,7 +3773,7 @@
    "key": "ground",
    "text": "ground.",
    "ps": "ɡɹˈWnd .",
-   "file": "audio/w/ground.mp3"
+   "file": "audio/w/ground.opus"
   },
   {
    "kind": "w",
@@ -3782,7 +3782,7 @@
    "key": "wet",
    "text": "wet.",
    "ps": "wˈɛt .",
-   "file": "audio/w/wet.mp3"
+   "file": "audio/w/wet.opus"
   },
   {
    "kind": "w",
@@ -3790,8 +3790,8 @@
    "pos": "",
    "key": "have-to",
    "text": "have to.",
-   "ps": "hæv tu .",
-   "file": "audio/w/have-to.mp3"
+   "ps": "hˈæv tu .",
+   "file": "audio/w/have-to.opus"
   },
   {
    "kind": "w",
@@ -3800,7 +3800,7 @@
    "key": "slowly",
    "text": "slowly.",
    "ps": "slˈOli .",
-   "file": "audio/w/slowly.mp3"
+   "file": "audio/w/slowly.opus"
   },
   {
    "kind": "w",
@@ -3809,7 +3809,7 @@
    "key": "be-glad-to-do-sth~69347b6d",
    "text": "be glad to do something.",
    "ps": "bi ɡlˈæd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-glad-to-do-sth~69347b6d.mp3"
+   "file": "audio/w/be-glad-to-do-sth~69347b6d.opus"
   },
   {
    "kind": "w",
@@ -3818,7 +3818,7 @@
    "key": "plan-to-do-sth~cbaa6b09",
    "text": "plan to do something.",
    "ps": "plˈæn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/plan-to-do-sth~cbaa6b09.mp3"
+   "file": "audio/w/plan-to-do-sth~cbaa6b09.opus"
   },
   {
    "kind": "w",
@@ -3827,7 +3827,7 @@
    "key": "i-d-like-to-do-sth~afb90ec5",
    "text": "I'd like to do something.",
    "ps": "ˌId lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/i-d-like-to-do-sth~afb90ec5.mp3"
+   "file": "audio/w/i-d-like-to-do-sth~afb90ec5.opus"
   },
   {
    "kind": "w",
@@ -3836,7 +3836,7 @@
    "key": "recommend-sth-to-sb~4c466406",
    "text": "recommend something to somebody.",
    "ps": "ɹˌɛkəmˈɛnd sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/recommend-sth-to-sb~4c466406.mp3"
+   "file": "audio/w/recommend-sth-to-sb~4c466406.opus"
   },
   {
    "kind": "w",
@@ -3845,7 +3845,7 @@
    "key": "lake",
    "text": "lake.",
    "ps": "lˈAk .",
-   "file": "audio/w/lake.mp3"
+   "file": "audio/w/lake.opus"
   },
   {
    "kind": "w",
@@ -3854,7 +3854,7 @@
    "key": "by",
    "text": "by.",
    "ps": "bˈI .",
-   "file": "audio/w/by.mp3"
+   "file": "audio/w/by.opus"
   },
   {
    "kind": "w",
@@ -3863,7 +3863,7 @@
    "key": "willow",
    "text": "willow.",
    "ps": "wˈɪlO .",
-   "file": "audio/w/willow.mp3"
+   "file": "audio/w/willow.opus"
   },
   {
    "kind": "w",
@@ -3872,7 +3872,7 @@
    "key": "lotus",
    "text": "lotus.",
    "ps": "lˈOTəs .",
-   "file": "audio/w/lotus.mp3"
+   "file": "audio/w/lotus.opus"
   },
   {
    "kind": "w",
@@ -3881,7 +3881,7 @@
    "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.opus"
   },
   {
    "kind": "w",
@@ -3890,7 +3890,7 @@
    "key": "take-a-boat",
    "text": "take a boat.",
    "ps": "tˈAk ɐ bˈOt .",
-   "file": "audio/w/take-a-boat.mp3"
+   "file": "audio/w/take-a-boat.opus"
   },
   {
    "kind": "w",
@@ -3899,7 +3899,7 @@
    "key": "everywhere",
    "text": "everywhere.",
    "ps": "ˈɛvɹiwˌɛɹ .",
-   "file": "audio/w/everywhere.mp3"
+   "file": "audio/w/everywhere.opus"
   },
   {
    "kind": "w",
@@ -3907,8 +3907,8 @@
    "pos": "phr.",
    "key": "take-photos",
    "text": "take photos.",
-   "ps": "tˈAk fˈOTOz .",
-   "file": "audio/w/take-photos.mp3"
+   "ps": "tˈAk fˈOTˌOz .",
+   "file": "audio/w/take-photos.opus"
   },
   {
    "kind": "w",
@@ -3917,7 +3917,7 @@
    "key": "relaxed",
    "text": "relaxed.",
    "ps": "ɹəlˈækst .",
-   "file": "audio/w/relaxed.mp3"
+   "file": "audio/w/relaxed.opus"
   },
   {
    "kind": "w",
@@ -3926,7 +3926,7 @@
    "key": "be-proud-of",
    "text": "be proud of.",
    "ps": "bi pɹˈWd ʌv .",
-   "file": "audio/w/be-proud-of.mp3"
+   "file": "audio/w/be-proud-of.opus"
   },
   {
    "kind": "w",
@@ -3935,7 +3935,7 @@
    "key": "hometown",
    "text": "hometown.",
    "ps": "hˈOmtWn .",
-   "file": "audio/w/hometown.mp3"
+   "file": "audio/w/hometown.opus"
   },
   {
    "kind": "w",
@@ -3944,7 +3944,7 @@
    "key": "tip",
    "text": "tip.",
    "ps": "tˈɪp .",
-   "file": "audio/w/tip.mp3"
+   "file": "audio/w/tip.opus"
   },
   {
    "kind": "w",
@@ -3953,7 +3953,7 @@
    "key": "hat",
    "text": "hat.",
    "ps": "hˈæt .",
-   "file": "audio/w/hat.mp3"
+   "file": "audio/w/hat.opus"
   },
   {
    "kind": "w",
@@ -3962,7 +3962,7 @@
    "key": "strong",
    "text": "strong.",
    "ps": "stɹˈɔŋ .",
-   "file": "audio/w/strong.mp3"
+   "file": "audio/w/strong.opus"
   },
   {
    "kind": "w",
@@ -3971,7 +3971,7 @@
    "key": "early-in-the-morning",
    "text": "early in the morning.",
    "ps": "ˈɜɹli ɪn ðə mˈɔɹnɪŋ .",
-   "file": "audio/w/early-in-the-morning.mp3"
+   "file": "audio/w/early-in-the-morning.opus"
   },
   {
    "kind": "w",
@@ -3980,7 +3980,7 @@
    "key": "then",
    "text": "then.",
    "ps": "ðˈɛn .",
-   "file": "audio/w/then.mp3"
+   "file": "audio/w/then.opus"
   },
   {
    "kind": "w",
@@ -3989,7 +3989,7 @@
    "key": "see-you-soon~833bc385",
    "text": "See you soon!",
    "ps": "sˈi ju sˈun !",
-   "file": "audio/w/see-you-soon~833bc385.mp3"
+   "file": "audio/w/see-you-soon~833bc385.opus"
   },
   {
    "kind": "w",
@@ -3998,7 +3998,7 @@
    "key": "recommend-sth-to-sb~4c466406",
    "text": "recommend something to somebody.",
    "ps": "ɹˌɛkəmˈɛnd sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/recommend-sth-to-sb~4c466406.mp3"
+   "file": "audio/w/recommend-sth-to-sb~4c466406.opus"
   },
   {
    "kind": "w",
@@ -4007,7 +4007,7 @@
    "key": "cool",
    "text": "cool.",
    "ps": "kˈul .",
-   "file": "audio/w/cool.mp3"
+   "file": "audio/w/cool.opus"
   },
   {
    "kind": "w",
@@ -4016,7 +4016,7 @@
    "key": "by-the-lake",
    "text": "by the lake.",
    "ps": "bI ðə lˈAk .",
-   "file": "audio/w/by-the-lake.mp3"
+   "file": "audio/w/by-the-lake.opus"
   },
   {
    "kind": "w",
@@ -4025,7 +4025,7 @@
    "key": "willow",
    "text": "willow.",
    "ps": "wˈɪlO .",
-   "file": "audio/w/willow.mp3"
+   "file": "audio/w/willow.opus"
   },
   {
    "kind": "w",
@@ -4034,7 +4034,7 @@
    "key": "lotus-flower",
    "text": "lotus flower.",
    "ps": "lˈOTəs flˈWəɹ .",
-   "file": "audio/w/lotus-flower.mp3"
+   "file": "audio/w/lotus-flower.opus"
   },
   {
    "kind": "w",
@@ -4043,7 +4043,7 @@
    "key": "take-a-boat",
    "text": "take a boat.",
    "ps": "tˈAk ɐ bˈOt .",
-   "file": "audio/w/take-a-boat.mp3"
+   "file": "audio/w/take-a-boat.opus"
   },
   {
    "kind": "w",
@@ -4052,7 +4052,7 @@
    "key": "everywhere",
    "text": "everywhere.",
    "ps": "ˈɛvɹiwˌɛɹ .",
-   "file": "audio/w/everywhere.mp3"
+   "file": "audio/w/everywhere.opus"
   },
   {
    "kind": "w",
@@ -4060,8 +4060,8 @@
    "pos": "",
    "key": "take-photos",
    "text": "take photos.",
-   "ps": "tˈAk fˈOTOz .",
-   "file": "audio/w/take-photos.mp3"
+   "ps": "tˈAk fˈOTˌOz .",
+   "file": "audio/w/take-photos.opus"
   },
   {
    "kind": "w",
@@ -4070,7 +4070,7 @@
    "key": "relaxed",
    "text": "relaxed.",
    "ps": "ɹəlˈækst .",
-   "file": "audio/w/relaxed.mp3"
+   "file": "audio/w/relaxed.opus"
   },
   {
    "kind": "w",
@@ -4079,7 +4079,7 @@
    "key": "be-proud-of",
    "text": "be proud of.",
    "ps": "bi pɹˈWd ʌv .",
-   "file": "audio/w/be-proud-of.mp3"
+   "file": "audio/w/be-proud-of.opus"
   },
   {
    "kind": "w",
@@ -4088,7 +4088,7 @@
    "key": "hometown",
    "text": "hometown.",
    "ps": "hˈOmtWn .",
-   "file": "audio/w/hometown.mp3"
+   "file": "audio/w/hometown.opus"
   },
   {
    "kind": "w",
@@ -4097,7 +4097,7 @@
    "key": "tip",
    "text": "tip.",
    "ps": "tˈɪp .",
-   "file": "audio/w/tip.mp3"
+   "file": "audio/w/tip.opus"
   },
   {
    "kind": "w",
@@ -4106,7 +4106,7 @@
    "key": "strong",
    "text": "strong.",
    "ps": "stɹˈɔŋ .",
-   "file": "audio/w/strong.mp3"
+   "file": "audio/w/strong.opus"
   },
   {
    "kind": "w",
@@ -4115,7 +4115,7 @@
    "key": "early-in-the-morning",
    "text": "early in the morning.",
    "ps": "ˈɜɹli ɪn ðə mˈɔɹnɪŋ .",
-   "file": "audio/w/early-in-the-morning.mp3"
+   "file": "audio/w/early-in-the-morning.opus"
   },
   {
    "kind": "w",
@@ -4124,7 +4124,7 @@
    "key": "would-like-to-do-sth~e6a1561c",
    "text": "would like to do something.",
    "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/would-like-to-do-sth~e6a1561c.mp3"
+   "file": "audio/w/would-like-to-do-sth~e6a1561c.opus"
   },
   {
    "kind": "w",
@@ -4133,7 +4133,7 @@
    "key": "by-the-lake",
    "text": "by the lake.",
    "ps": "bI ðə lˈAk .",
-   "file": "audio/w/by-the-lake.mp3"
+   "file": "audio/w/by-the-lake.opus"
   },
   {
    "kind": "w",
@@ -4142,7 +4142,808 @@
    "key": "lotus-flower",
    "text": "lotus flower.",
    "ps": "lˈOTəs flˈWəɹ .",
-   "file": "audio/w/lotus-flower.mp3"
+   "file": "audio/w/lotus-flower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardly",
+   "pos": "adv.",
+   "key": "hardly",
+   "text": "hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry",
+   "pos": "n.",
+   "key": "worry",
+   "text": "worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "luck",
+   "pos": "n.",
+   "key": "luck",
+   "text": "luck.",
+   "ps": "lˈʌk .",
+   "file": "audio/w/luck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "waste",
+   "pos": "n.",
+   "key": "waste",
+   "text": "waste.",
+   "ps": "wˈAst .",
+   "file": "audio/w/waste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what",
+   "pos": "pron.",
+   "key": "what",
+   "text": "what.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "who",
+   "pos": "pron.",
+   "key": "who",
+   "text": "who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why",
+   "pos": "adv.",
+   "key": "why",
+   "text": "why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why.opus"
+  },
+  {
+   "kind": "w",
+   "w": "where",
+   "pos": "adv.",
+   "key": "where",
+   "text": "where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where.opus"
+  },
+  {
+   "kind": "w",
+   "w": "plan",
+   "pos": "n.",
+   "key": "plan",
+   "text": "plan.",
+   "ps": "plˈæn .",
+   "file": "audio/w/plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "life",
+   "pos": "n.",
+   "key": "life",
+   "text": "life.",
+   "ps": "lˈIf .",
+   "file": "audio/w/life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "question",
+   "pos": "n.",
+   "key": "question",
+   "text": "question.",
+   "ps": "kwˈɛsʧᵊn .",
+   "file": "audio/w/question.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sees",
+   "pos": "v.",
+   "key": "sees",
+   "text": "sees.",
+   "ps": "sˈiz .",
+   "file": "audio/w/sees.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hears",
+   "pos": "v.",
+   "key": "hears",
+   "text": "hears.",
+   "ps": "hˈɪɹz .",
+   "file": "audio/w/hears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tastes",
+   "pos": "v.",
+   "key": "tastes",
+   "text": "tastes.",
+   "ps": "tˈAsts .",
+   "file": "audio/w/tastes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "watches",
+   "pos": "v.",
+   "key": "watches",
+   "text": "watches.",
+   "ps": "wˈɑʧᵻz .",
+   "file": "audio/w/watches.opus"
+  },
+  {
+   "kind": "w",
+   "w": "story",
+   "pos": "n.",
+   "key": "story",
+   "text": "story.",
+   "ps": "stˈɔɹi .",
+   "file": "audio/w/story.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lose",
+   "pos": "v.",
+   "key": "lose",
+   "text": "lose.",
+   "ps": "lˈuz .",
+   "file": "audio/w/lose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bite",
+   "pos": "v.",
+   "key": "bite",
+   "text": "bite.",
+   "ps": "bˈIt .",
+   "file": "audio/w/bite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrong",
+   "pos": "adj.",
+   "key": "wrong",
+   "text": "wrong.",
+   "ps": "ɹˈɔŋ .",
+   "file": "audio/w/wrong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fat",
+   "pos": "adj.",
+   "key": "fat",
+   "text": "fat.",
+   "ps": "fˈæt .",
+   "file": "audio/w/fat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thin",
+   "pos": "adj.",
+   "key": "thin",
+   "text": "thin.",
+   "ps": "θˈɪn .",
+   "file": "audio/w/thin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hill",
+   "pos": "n.",
+   "key": "hill",
+   "text": "hill.",
+   "ps": "hˈɪl .",
+   "file": "audio/w/hill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tree",
+   "pos": "n.",
+   "key": "tree",
+   "text": "tree.",
+   "ps": "tɹˈi .",
+   "file": "audio/w/tree.opus"
+  },
+  {
+   "kind": "w",
+   "w": "chair",
+   "pos": "n.",
+   "key": "chair",
+   "text": "chair.",
+   "ps": "ʧˈɛɹ .",
+   "file": "audio/w/chair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climbing",
+   "pos": "v.",
+   "key": "climbing",
+   "text": "climbing.",
+   "ps": "klˈImɪŋ .",
+   "file": "audio/w/climbing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running",
+   "pos": "v.",
+   "key": "running",
+   "text": "running.",
+   "ps": "ɹˈʌnɪŋ .",
+   "file": "audio/w/running.opus"
+  },
+  {
+   "kind": "w",
+   "w": "walking",
+   "pos": "v.",
+   "key": "walking",
+   "text": "walking.",
+   "ps": "wˈɔkɪŋ .",
+   "file": "audio/w/walking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flying",
+   "pos": "v.",
+   "key": "flying",
+   "text": "flying.",
+   "ps": "flˈIɪŋ .",
+   "file": "audio/w/flying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take up",
+   "pos": "v. phr.",
+   "key": "take-up",
+   "text": "take up.",
+   "ps": "tˈAk ˌʌp .",
+   "file": "audio/w/take-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give up",
+   "pos": "v. phr.",
+   "key": "give-up",
+   "text": "give up.",
+   "ps": "ɡˈɪv ˌʌp .",
+   "file": "audio/w/give-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stay up",
+   "pos": "v. phr.",
+   "key": "stay-up",
+   "text": "stay up.",
+   "ps": "stˈA ˌʌp .",
+   "file": "audio/w/stay-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "set up",
+   "pos": "v. phr.",
+   "key": "set-up",
+   "text": "set up.",
+   "ps": "sˈɛt ˌʌp .",
+   "file": "audio/w/set-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "loss",
+   "pos": "n.",
+   "key": "loss",
+   "text": "loss.",
+   "ps": "lˈɔs .",
+   "file": "audio/w/loss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pain",
+   "pos": "n.",
+   "key": "pain",
+   "text": "pain.",
+   "ps": "pˈAn .",
+   "file": "audio/w/pain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kindness",
+   "pos": "n.",
+   "key": "kindness",
+   "text": "kindness.",
+   "ps": "kˈIndnəs .",
+   "file": "audio/w/kindness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forget",
+   "pos": "v.",
+   "key": "forget",
+   "text": "forget.",
+   "ps": "fəɹɡˈɛt .",
+   "file": "audio/w/forget.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Because",
+   "pos": "conj.",
+   "key": "because~6c4d03fb",
+   "text": "Because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because~6c4d03fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "And",
+   "pos": "conj.",
+   "key": "and~71b5ed46",
+   "text": "And.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and~71b5ed46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meets up",
+   "pos": "v. phr.",
+   "key": "meets-up",
+   "text": "meets up.",
+   "ps": "mˈits ˌʌp .",
+   "file": "audio/w/meets-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looks for",
+   "pos": "v. phr.",
+   "key": "looks-for",
+   "text": "looks for.",
+   "ps": "lˈʊks fɔɹ .",
+   "file": "audio/w/looks-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hangs out",
+   "pos": "v. phr.",
+   "key": "hangs-out",
+   "text": "hangs out.",
+   "ps": "hˈæŋz ˈWt .",
+   "file": "audio/w/hangs-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "runs after",
+   "pos": "v. phr.",
+   "key": "runs-after",
+   "text": "runs after.",
+   "ps": "ɹˈʌnz ˈæftəɹ .",
+   "file": "audio/w/runs-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "her",
+   "pos": "pron.",
+   "key": "her",
+   "text": "her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
+  },
+  {
+   "kind": "w",
+   "w": "those",
+   "pos": "pron.",
+   "key": "those",
+   "text": "those.",
+   "ps": "ðˈOz .",
+   "file": "audio/w/those.opus"
+  },
+  {
+   "kind": "w",
+   "w": "is sleeping",
+   "pos": "",
+   "key": "is-sleeping",
+   "text": "is sleeping.",
+   "ps": "ɪz slˈipɪŋ .",
+   "file": "audio/w/is-sleeping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sleep",
+   "pos": "v.",
+   "key": "sleep",
+   "text": "sleep.",
+   "ps": "slˈip .",
+   "file": "audio/w/sleep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiet",
+   "pos": "adj.",
+   "key": "quiet",
+   "text": "quiet.",
+   "ps": "kwˈIət .",
+   "file": "audio/w/quiet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "potatoes",
+   "pos": "",
+   "key": "potatoes",
+   "text": "potatoes.",
+   "ps": "pətˈATOz .",
+   "file": "audio/w/potatoes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "potato",
+   "pos": "n.",
+   "key": "potato",
+   "text": "potato.",
+   "ps": "pətˈATO .",
+   "file": "audio/w/potato.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for dinner",
+   "pos": "phr.",
+   "key": "for-dinner",
+   "text": "for dinner.",
+   "ps": "fɔɹ dˈɪnəɹ .",
+   "file": "audio/w/for-dinner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "an",
+   "pos": "",
+   "key": "an",
+   "text": "an.",
+   "ps": "ˈæn .",
+   "file": "audio/w/an.opus"
+  },
+  {
+   "kind": "w",
+   "w": "artist",
+   "pos": "n.",
+   "key": "artist",
+   "text": "artist.",
+   "ps": "ˈɑɹTɪst .",
+   "file": "audio/w/artist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "want to be",
+   "pos": "phr.",
+   "key": "want-to-be",
+   "text": "want to be.",
+   "ps": "wˈɑnt tə bˈi .",
+   "file": "audio/w/want-to-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the future",
+   "pos": "phr.",
+   "key": "in-the-future",
+   "text": "in the future.",
+   "ps": "ɪn ðə fjˈuʧəɹ .",
+   "file": "audio/w/in-the-future.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "",
+   "key": "to",
+   "text": "to.",
+   "ps": "tˈu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from … to …",
+   "pos": "phr.",
+   "key": "from-to~9b16f8e2",
+   "text": "from something to something.",
+   "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/from-to~9b16f8e2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "adj.",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "weekday",
+   "pos": "n.",
+   "key": "weekday",
+   "text": "weekday.",
+   "ps": "wˈikdˌA .",
+   "file": "audio/w/weekday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with the help of",
+   "pos": "phr.",
+   "key": "with-the-help-of",
+   "text": "with the help of.",
+   "ps": "wɪð ðə hˈɛlp ʌv .",
+   "file": "audio/w/with-the-help-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lost",
+   "pos": "",
+   "key": "lost",
+   "text": "lost.",
+   "ps": "lˈɔst .",
+   "file": "audio/w/lost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lose one's way",
+   "pos": "phr.",
+   "key": "lose-one-s-way~af1e3209",
+   "text": "lose one's way.",
+   "ps": "lˈuz wˈʌnz wˈA .",
+   "file": "audio/w/lose-one-s-way~af1e3209.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to travel",
+   "pos": "",
+   "key": "to-travel",
+   "text": "to travel.",
+   "ps": "tə tɹˈævᵊl .",
+   "file": "audio/w/to-travel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "decide",
+   "pos": "v.",
+   "key": "decide",
+   "text": "decide.",
+   "ps": "dəsˈId .",
+   "file": "audio/w/decide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "travel",
+   "pos": "v.",
+   "key": "travel",
+   "text": "travel.",
+   "ps": "tɹˈævᵊl .",
+   "file": "audio/w/travel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "countryside",
+   "pos": "n.",
+   "key": "countryside",
+   "text": "countryside.",
+   "ps": "kˈʌntɹisˌId .",
+   "file": "audio/w/countryside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go for a walk",
+   "pos": "phr.",
+   "key": "go-for-a-walk",
+   "text": "go for a walk.",
+   "ps": "ɡˌO fɔɹ ɐ wˈɔk .",
+   "file": "audio/w/go-for-a-walk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brightly",
+   "pos": "adv.",
+   "key": "brightly",
+   "text": "brightly.",
+   "ps": "bɹˈItli .",
+   "file": "audio/w/brightly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shine",
+   "pos": "v.",
+   "key": "shine",
+   "text": "shine.",
+   "ps": "ʃˈIn .",
+   "file": "audio/w/shine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "storm",
+   "pos": "n.",
+   "key": "storm",
+   "text": "storm.",
+   "ps": "stˈɔɹm .",
+   "file": "audio/w/storm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farming",
+   "pos": "n.",
+   "key": "farming",
+   "text": "farming.",
+   "ps": "fˈɑɹmɪŋ .",
+   "file": "audio/w/farming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise",
+   "pos": "v.",
+   "key": "exercise",
+   "text": "exercise.",
+   "ps": "ˈɛksəɹsˌIz .",
+   "file": "audio/w/exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the park",
+   "pos": "phr.",
+   "key": "in-the-park",
+   "text": "in the park.",
+   "ps": "ɪn ðə pˈɑɹk .",
+   "file": "audio/w/in-the-park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on vacation",
+   "pos": "phr.",
+   "key": "on-vacation",
+   "text": "on vacation.",
+   "ps": "ˌɔn vAkˈAʃən .",
+   "file": "audio/w/on-vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "vacation",
+   "pos": "n.",
+   "key": "vacation",
+   "text": "vacation.",
+   "ps": "vAkˈAʃən .",
+   "file": "audio/w/vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swan",
+   "pos": "n.",
+   "key": "swan",
+   "text": "swan.",
+   "ps": "swˈɑn .",
+   "file": "audio/w/swan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "beautiful",
+   "pos": "adj.",
+   "key": "beautiful",
+   "text": "beautiful.",
+   "ps": "bjˈuTəfəl .",
+   "file": "audio/w/beautiful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pretend",
+   "pos": "v.",
+   "key": "pretend",
+   "text": "pretend.",
+   "ps": "pɹitˈɛnd .",
+   "file": "audio/w/pretend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clothes",
+   "pos": "n.",
+   "key": "clothes",
+   "text": "clothes.",
+   "ps": "klˈOðz .",
+   "file": "audio/w/clothes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pretend to do sth.",
+   "pos": "phr.",
+   "key": "pretend-to-do-sth~235f35c6",
+   "text": "pretend to do something.",
+   "ps": "pɹitˈɛnd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/pretend-to-do-sth~235f35c6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush to",
+   "pos": "phr.",
+   "key": "rush-to",
+   "text": "rush to.",
+   "ps": "ɹˈʌʃ tu .",
+   "file": "audio/w/rush-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "subway station",
+   "pos": "phr.",
+   "key": "subway-station",
+   "text": "subway station.",
+   "ps": "sˈʌbwˌA stˈAʃən .",
+   "file": "audio/w/subway-station.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go on a trip",
+   "pos": "phr.",
+   "key": "go-on-a-trip",
+   "text": "go on a trip.",
+   "ps": "ɡˌO ˌɔn ɐ tɹˈɪp .",
+   "file": "audio/w/go-on-a-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school trip",
+   "pos": "phr.",
+   "key": "school-trip",
+   "text": "school trip.",
+   "ps": "skˈul tɹˈɪp .",
+   "file": "audio/w/school-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "too … to …",
+   "pos": "phr.",
+   "key": "too-to~fc028416",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~fc028416.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "phr.",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hˈæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ground",
+   "pos": "n.",
+   "key": "ground",
+   "text": "ground.",
+   "ps": "ɡɹˈWnd .",
+   "file": "audio/w/ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wet",
+   "pos": "adj.",
+   "key": "wet",
+   "text": "wet.",
+   "ps": "wˈɛt .",
+   "file": "audio/w/wet.opus"
   },
   {
    "kind": "s",
@@ -4150,7 +4951,7 @@
    "en": "It's a boring day for Lily.",
    "key": "620ef105",
    "text": "It's a boring day for Lily.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/620ef105.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/620ef105.opus",
    "ps": "ˌɪts ɐ bˈɔɹɪŋ dˈA fɔɹ lˈɪli ."
   },
   {
@@ -4159,7 +4960,7 @@
    "en": "It's raining outside, and it's cloudy.",
    "key": "2a4d2f01",
    "text": "It's raining outside, and it's cloudy.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2a4d2f01.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2a4d2f01.opus",
    "ps": "ˌɪts ɹˈAnɪŋ ˌWtsˈId , ænd ɪts klˈWdi ."
   },
   {
@@ -4168,7 +4969,7 @@
    "en": "Lily is staying at home with her grandmother.",
    "key": "4d7e5094",
    "text": "Lily is staying at home with her grandmother.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4d7e5094.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4d7e5094.opus",
    "ps": "lˈɪli ɪz stˈAɪŋ æt hˈOm wɪð hɜɹ ɡɹˈændmˌʌðəɹ ."
   },
   {
@@ -4177,7 +4978,7 @@
    "en": "Her grandmother is cooking.",
    "key": "6228e487",
    "text": "Her grandmother is cooking.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6228e487.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6228e487.opus",
    "ps": "hˌɜɹ ɡɹˈændmˌʌðəɹ ɪz kˈʊkɪŋ ."
   },
   {
@@ -4186,7 +4987,7 @@
    "en": "She wants to make a fruit salad first.",
    "key": "2c560545",
    "text": "She wants to make a fruit salad first.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2c560545.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2c560545.opus",
    "ps": "ʃˌi wˈɑnts tə mˌAk ɐ fɹˈut sˈæləd fˈɜɹst ."
   },
   {
@@ -4195,7 +4996,7 @@
    "en": "Lily would like to go outside to play football with her friends.",
    "key": "d5b15c5d",
    "text": "Lily would like to go outside to play football with her friends.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d5b15c5d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d5b15c5d.opus",
    "ps": "lˈɪli wʊd lˈIk tə ɡˌO ˌWtsˈId tə plˈA fˈʊtbˌɔl wɪð hɜɹ fɹˈɛndz ."
   },
   {
@@ -4204,7 +5005,7 @@
    "en": "\"Grandma, how can I make the weather sunny?\" she asks.",
    "key": "58ff92af",
    "text": "\"Grandma, how can I make the weather sunny?\" she asks.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58ff92af.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58ff92af.opus",
    "ps": "“ ɡɹˈændmˌɑ , hˌW kæn ˌI mˌAk ðə wˈɛðəɹ sˈʌni ? ” ʃi ˈæsks ."
   },
   {
@@ -4213,7 +5014,7 @@
    "en": "\"If you can see a rainbow (彩虹), the weather will get sunny,\" Grandma laughs.",
    "key": "a2afb497",
    "text": "\"If you can see a rainbow, the weather will get sunny,\" Grandma laughs.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a2afb497.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a2afb497.opus",
    "ps": "“ ˌɪf ju kæn sˈi ɐ ɹˈAnbˌO , ðə wˈɛðəɹ wɪl ɡɛt sˈʌni , ” ɡɹˈændmˌɑ lˈæfs ."
   },
   {
@@ -4222,7 +5023,7 @@
    "en": "Lily looks around, but no rainbows are in the sky.",
    "key": "128a7c20",
    "text": "Lily looks around, but no rainbows are in the sky.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/128a7c20.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/128a7c20.opus",
    "ps": "lˈɪli lˈʊks əɹˈWnd , bˌʌt nˈO ɹˈAnbˌOz ɑɹ ɪn ðə skˈI ."
   },
   {
@@ -4231,7 +5032,7 @@
    "en": "Then she has an idea!",
    "key": "6c1514d5",
    "text": "Then she has an idea!",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6c1514d5.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6c1514d5.opus",
    "ps": "ðˈɛn ʃi hæz ɐn Idˈiə !"
   },
   {
@@ -4240,7 +5041,7 @@
    "en": "She can draw a rainbow, and then it can come out and drive away the clouds.",
    "key": "cd172ebb",
    "text": "She can draw a rainbow, and then it can come out and drive away the clouds.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cd172ebb.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cd172ebb.opus",
    "ps": "ʃˌi kæn dɹˈɔ ɐ ɹˈAnbˌO , ænd ðˈɛn ɪt kæn kˈʌm ˈWt ænd dɹˈIv əwˈA ðə klˈWdz ."
   },
   {
@@ -4249,7 +5050,7 @@
    "en": "Lily gets busy.",
    "key": "df317b63",
    "text": "Lily gets busy.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/df317b63.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/df317b63.opus",
    "ps": "lˈɪli ɡɛts bˈɪzi ."
   },
   {
@@ -4258,7 +5059,7 @@
    "en": "Her grandmother tells her the colours of a rainbow to help her get it right.",
    "key": "540e3048",
    "text": "Her grandmother tells her the colours of a rainbow to help her get it right.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/540e3048.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/540e3048.opus",
    "ps": "hˌɜɹ ɡɹˈændmˌʌðəɹ tˈɛlz hɜɹ ðə kˈʌləɹz ʌv ɐ ɹˈAnbˌO tə hˈɛlp hɜɹ ɡɛt ɪt ɹˈIt ."
   },
   {
@@ -4267,8 +5068,8 @@
    "en": "It takes 20 minutes for Lily to finish her best rainbow drawing.",
    "key": "777dbc03",
    "text": "It takes 20 minutes for Lily to finish her best rainbow drawing.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/777dbc03.mp3",
-   "ps": "ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAnbˌO dɹˈYŋ ."
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/777dbc03.opus",
+   "ps": "ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAnbˌO dɹˈɔɪŋ ."
   },
   {
    "kind": "s",
@@ -4276,7 +5077,7 @@
    "en": "She holds her picture up to the window.",
    "key": "85dd689d",
    "text": "She holds her picture up to the window.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/85dd689d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/85dd689d.opus",
    "ps": "ʃˌi hˈOldz hɜɹ pˈɪkʧəɹ ˌʌp tə ðə wˈɪndO ."
   },
   {
@@ -4285,7 +5086,7 @@
    "en": "It doesn't work.",
    "key": "74abfaef",
    "text": "It doesn't work.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/74abfaef.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/74abfaef.opus",
    "ps": "ˌɪt dˈʌzᵊnt wˈɜɹk ."
   },
   {
@@ -4294,7 +5095,7 @@
    "en": "But some time later, when Lily wants to put her picture back into the box, she looks out of the window, and there really is a rainbow.",
    "key": "310c9dc1",
    "text": "But some time later, when Lily wants to put her picture back into the box, she looks out of the window, and there really is a rainbow.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/310c9dc1.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/310c9dc1.opus",
    "ps": "bˌʌt sˌʌm tˈIm lˈATəɹ , wˌɛn lˈɪli wˈɑnts tə pˌʊt hɜɹ pˈɪkʧəɹ bˈæk ˈɪntu ðə bˈɑks , ʃi lˈʊks ˈWt ʌv ðə wˈɪndO , ænd ðɛɹ ɹˈiᵊli ɪz ɐ ɹˈAnbˌO ."
   },
   {
@@ -4303,7 +5104,7 @@
    "en": "Lily tells the exciting news to her grandma.",
    "key": "0d49408a",
    "text": "Lily tells the exciting news to her grandma.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0d49408a.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0d49408a.opus",
    "ps": "lˈɪli tˈɛlz ði ɪksˈITɪŋ nˈuz tə hɜɹ ɡɹˈændmˌɑ ."
   },
   {
@@ -4312,7 +5113,7 @@
    "en": "Grandma is still cooking, but she is happy for Lily.",
    "key": "d3eac0df",
    "text": "Grandma is still cooking, but she is happy for Lily.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d3eac0df.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d3eac0df.opus",
    "ps": "ɡɹˈændmˌɑ ɪz stˈɪl kˈʊkɪŋ , bˌʌt ʃi ɪz hˈæpi fɔɹ lˈɪli ."
   },
   {
@@ -4321,7 +5122,7 @@
    "en": "Lily calls her friends.",
    "key": "3742f5f0",
    "text": "Lily calls her friends.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3742f5f0.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3742f5f0.opus",
    "ps": "lˈɪli kˈɔlz hɜɹ fɹˈɛndz ."
   },
   {
@@ -4330,7 +5131,7 @@
    "en": "They can go out to have fun after lunch.",
    "key": "742773c3",
    "text": "They can go out to have fun after lunch.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/742773c3.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/742773c3.opus",
    "ps": "ðˌA kæn ɡˌO ˈWt tə hæv fˈʌn ˈæftəɹ lˈʌnʧ ."
   },
   {
@@ -4339,7 +5140,7 @@
    "en": "STAY FIT",
    "key": "a599f5af",
    "text": "STAY FIT.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a599f5af.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a599f5af.opus",
    "ps": "stˈA fˈɪt ."
   },
   {
@@ -4348,7 +5149,7 @@
    "en": "For children aged 11 to 17",
    "key": "97e979c1",
    "text": "For children aged 11 to 17.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/97e979c1.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/97e979c1.opus",
    "ps": "fˌɔɹ ʧˈɪldɹᵊn ˈAʤd əlˈɛvᵊn tə sˌɛvəntˈin ."
   },
   {
@@ -4357,7 +5158,7 @@
    "en": "From 5 July to 30 August",
    "key": "dfb19a61",
    "text": "From 5 July to 30 August.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/dfb19a61.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/dfb19a61.opus",
    "ps": "fɹˌʌm fˈIv ʤəlˈI tə θˈɜɹTi ˈɔɡəst ."
   },
   {
@@ -4366,7 +5167,7 @@
    "en": "Time: 8:30 am—5:30 pm",
    "key": "25bbf992",
    "text": "Time: eight thirty a.m. to five thirty p.m.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/25bbf992.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/25bbf992.opus",
    "ps": "tˈIm : ˈAt θˈɜɹTi ˌAˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm"
   },
   {
@@ -4375,7 +5176,7 @@
    "en": "Place: Star Activity Centre",
    "key": "ac55d86e",
    "text": "Place: Star Activity Centre.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ac55d86e.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ac55d86e.opus",
    "ps": "plˈAs : stˈɑɹ æktˈɪvəTi sˈɛntəɹ ."
   },
   {
@@ -4384,7 +5185,7 @@
    "en": "Our lessons",
    "key": "77a8cf2c",
    "text": "Our lessons.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/77a8cf2c.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/77a8cf2c.opus",
    "ps": "ˌWəɹ lˈɛsənz ."
   },
   {
@@ -4393,7 +5194,7 @@
    "en": "★ There are special lessons about healthy eating on Tuesdays and Thursdays.",
    "key": "ea57b3e3",
    "text": "There are special lessons about healthy eating on Tuesdays and Thursdays.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ea57b3e3.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ea57b3e3.opus",
    "ps": "ðˌɛɹ ɑɹ spˈɛʃᵊl lˈɛsənz əbˈWt hˈɛlθi ˈiTɪŋ ˌɔn tˈuzdˌAz ænd θˈɜɹzdˌAz ."
   },
   {
@@ -4402,7 +5203,7 @@
    "en": "1 week — $15 a child",
    "key": "270f2551",
    "text": "1 week, $15 a child.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/270f2551.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/270f2551.opus",
    "ps": "wˈʌn wˈik ,  fˌɪftˈin dˈɑləɹz ɐ ʧˈIld ."
   },
   {
@@ -4411,7 +5212,7 @@
    "en": "1 month — $45 a child",
    "key": "3e50555a",
    "text": "1 month, $45 a child.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3e50555a.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3e50555a.opus",
    "ps": "wˈʌn mˈʌnθ ,  fˈɔɹTi fˈIv dˈɑləɹz ɐ ʧˈIld ."
   },
   {
@@ -4420,7 +5221,7 @@
    "en": "2 months — $80 a child",
    "key": "4873eb73",
    "text": "2 months, $80 a child.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4873eb73.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4873eb73.opus",
    "ps": "tˈu mˈʌnθs ,  ˈATi dˈɑləɹz ɐ ʧˈIld ."
   },
   {
@@ -4429,7 +5230,7 @@
    "en": "1 year — $360 a child",
    "key": "3ea85a27",
    "text": "1 year, $360 a child.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ea85a27.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ea85a27.opus",
    "ps": "wˈʌn jˈɪɹ ,  θɹˈi hˈʌndɹəd sˈɪksti dˈɑləɹz ɐ ʧˈIld ."
   },
   {
@@ -4438,7 +5239,7 @@
    "en": "You need to know",
    "key": "fb867c20",
    "text": "You need to know.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fb867c20.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fb867c20.opus",
    "ps": "jˌu nˈid tə nˈO ."
   },
   {
@@ -4447,7 +5248,7 @@
    "en": "Ways to sign up (报名): 638-225; come to the centre",
    "key": "72d1e68f",
    "text": "Ways to sign up: six three eight, two two five; come to the centre.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/72d1e68f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/72d1e68f.opus",
    "ps": "wˈAz tə sˈIn ˌʌp : sˈɪks θɹˈi ˈAt , tˈu tˈu fˈIv ; kˈʌm tə ðə sˈɛntəɹ ."
   },
   {
@@ -4456,7 +5257,7 @@
    "en": "*One class lasts one hour.",
    "key": "f54f6766",
    "text": "One class lasts one hour.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f54f6766.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f54f6766.opus",
    "ps": "wˈʌn klˈæs lˈæsts wˈʌn ˈWəɹ ."
   },
   {
@@ -4465,7 +5266,7 @@
    "en": "*Sign up before 28 June.",
    "key": "0d096d8c",
    "text": "Sign up before 28 June.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0d096d8c.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0d096d8c.opus",
    "ps": "sˈIn ˌʌp bəfˈɔɹ twˈɛnti ˈAt ʤˈun ."
   },
   {
@@ -4474,7 +5275,7 @@
    "en": "*Members can get a sports water bottle.",
    "key": "81d27a71",
    "text": "Members can get a sports water bottle.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/81d27a71.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/81d27a71.opus",
    "ps": "mˈɛmbəɹz kæn ɡɛt ɐ spˈɔɹts wˈɔTəɹ bˈɑTəl ."
   },
   {
@@ -4483,7 +5284,7 @@
    "en": "Guide Dogs",
    "key": "535629c2",
    "text": "Guide Dogs.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/535629c2.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/535629c2.opus",
    "ps": "ɡˈId dˈɔɡz ."
   },
   {
@@ -4492,7 +5293,7 @@
    "en": "Guide dogs are special and helpful friends for blind people.",
    "key": "4ec92cca",
    "text": "Guide dogs are special and helpful friends for blind people.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4ec92cca.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4ec92cca.opus",
    "ps": "ɡˈId dˈɔɡz ɑɹ spˈɛʃᵊl ænd hˈɛlpfᵊl fɹˈɛndz fɔɹ blˈInd pˈipᵊl ."
   },
   {
@@ -4501,7 +5302,7 @@
    "en": "They can make people's everyday life much easier.",
    "key": "30ddac4f",
    "text": "They can make people's everyday life much easier.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/30ddac4f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/30ddac4f.opus",
    "ps": "ðˌA kæn mˌAk pˈipᵊlz ˈɛvɹidˌA lˈIf mˈʌʧ ˈiziəɹ ."
   },
   {
@@ -4510,7 +5311,7 @@
    "en": "It takes almost two years to train (训练) a good guide dog before it works with its owner (主人).",
    "key": "7fc90a3d",
    "text": "It takes almost two years to train a good guide dog before it works with its owner.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7fc90a3d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7fc90a3d.opus",
    "ps": "ˌɪt tˈAks ˈɔlmOst tˈu jˈɪɹz tə tɹˈAn ɐ ɡˈʊd ɡˈId dˈɔɡ bəfˈɔɹ ɪt wˈɜɹks wɪð ɪts ˈOnəɹ ."
   },
   {
@@ -4519,7 +5320,7 @@
    "en": "Keeping a guide dog needs lots of love and hard work.",
    "key": "a4002d06",
    "text": "Keeping a guide dog needs lots of love and hard work.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a4002d06.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a4002d06.opus",
    "ps": "kˈipɪŋ ɐ ɡˈId dˈɔɡ nˈidz lˈɑts ʌv lˈʌv ænd hˈɑɹd wˈɜɹk ."
   },
   {
@@ -4528,7 +5329,7 @@
    "en": "When they are small baby dogs, kind volunteer (志愿的) families take them home and look after them for more than one year.",
    "key": "0444a30d",
    "text": "When they are small baby dogs, kind volunteer families take them home and look after them for more than one year.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0444a30d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0444a30d.opus",
    "ps": "wˌɛn ðA ɑɹ smˈɔl bˈAbi dˈɔɡz , kˈInd vˌɑləntˈɪɹ fˈæmᵊliz tˈAk ðˌɛm hˈOm ænd lˈʊk ˈæftəɹ ðˌɛm fɔɹ mˈɔɹ ðən wˈʌn jˈɪɹ ."
   },
   {
@@ -4537,7 +5338,7 @@
    "en": "During this time, the dogs learn easy rules and get used to living with people.",
    "key": "550c9a9d",
    "text": "During this time, the dogs learn easy rules and get used to living with people.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/550c9a9d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/550c9a9d.opus",
    "ps": "dˈʊɹɪŋ ðɪs tˈIm , ðə dˈɔɡz lˈɜɹn ˈizi ɹˈulz ænd ɡɛt jˈust tə lˈɪvɪŋ wɪð pˈipᵊl ."
   },
   {
@@ -4546,7 +5347,7 @@
    "en": "Later, the special trainers teach them useful skills that blind people need most.",
    "key": "a4fcd158",
    "text": "Later, the special trainers teach them useful skills that blind people need most.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a4fcd158.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a4fcd158.opus",
    "ps": "lˈATəɹ , ðə spˈɛʃᵊl tɹˈAnəɹz tˈiʧ ðˌɛm jˈusfᵊl skˈɪlz ðæt blˈInd pˈipᵊl nˈid mˈOst ."
   },
   {
@@ -4555,7 +5356,7 @@
    "en": "For example, they learn to stop on busy streets, stay away from dangerous holes and find safe places on buses.",
    "key": "315f5a09",
    "text": "For example, they learn to stop on busy streets, stay away from dangerous holes and find safe places on buses.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/315f5a09.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/315f5a09.opus",
    "ps": "fˌɔɹ ɪɡzˈæmpəl , ðA lˈɜɹn tə stˈɑp ˌɔn bˈɪzi stɹˈits , stˈA əwˈA fɹʌm dˈAnʤəɹəs hˈOlz ænd fˈInd sˈAf plˈAsᵻz ˌɔn bˈʌsᵻz ."
   },
   {
@@ -4564,7 +5365,7 @@
    "en": "Also, the teachers make sure these dogs can keep quiet when they see big noisy groups of people or hear sudden loud (大声的) noises.",
    "key": "a1b1d9d4",
    "text": "Also, the teachers make sure these dogs can keep quiet when they see big noisy groups of people or hear sudden loud noises.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a1b1d9d4.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a1b1d9d4.opus",
    "ps": "ˈɔlsO , ðə tˈiʧəɹz mˌAk ʃˈʊɹ ðiz dˈɔɡz kæn kˈip kwˈIət wˌɛn ðA sˈi bˈɪɡ nˈYzi ɡɹˈups ʌv pˈipᵊl ɔɹ hˈɪɹ sˈʌdᵊn lˈWd nˈYzᵻz ."
   },
   {
@@ -4573,7 +5374,7 @@
    "en": "Many blind people say guide dogs are not just animals.",
    "key": "f80f740e",
    "text": "Many blind people say guide dogs are not just animals.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f80f740e.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f80f740e.opus",
    "ps": "mˈɛni blˈInd pˈipᵊl sˈA ɡˈId dˈɔɡz ɑɹ nˌɑt ʤˈʌst ˈænəmᵊlz ."
   },
   {
@@ -4582,7 +5383,7 @@
    "en": "They are true friends that bring freedom and warmth.",
    "key": "11915c79",
    "text": "They are true friends that bring freedom and warmth.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/11915c79.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/11915c79.opus",
    "ps": "ðˌA ɑɹ tɹˈu fɹˈɛndz ðæt bɹˈɪŋ fɹˈidəm ænd wˈɔɹmθ ."
   },
   {
@@ -4591,7 +5392,7 @@
    "en": "They could never go shopping or visit parks by themselves before, but now their guide dogs walk in front of them carefully.",
    "key": "ee8f02e8",
    "text": "They could never go shopping or visit parks by themselves before, but now their guide dogs walk in front of them carefully.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ee8f02e8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ee8f02e8.opus",
    "ps": "ðˌA kʊd nˈɛvəɹ ɡˌO ʃˈɑpɪŋ ɔɹ vˈɪzət pˈɑɹks bI ðəmsˈɛlvz bəfˈɔɹ , bˌʌt nˈW ðɛɹ ɡˈId dˈɔɡz wˈɔk ɪn fɹˈʌnt ʌv ðˌɛm kˈɛɹfᵊli ."
   },
   {
@@ -4600,7 +5401,7 @@
    "en": "That's why many blind people see their guide dogs as their families.",
    "key": "0bd6af5b",
    "text": "That's why many blind people see their guide dogs as their families.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0bd6af5b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0bd6af5b.opus",
    "ps": "ðˈæts wˌI mˈɛni blˈInd pˈipᵊl sˈi ðɛɹ ɡˈId dˈɔɡz æz ðɛɹ fˈæmᵊliz ."
   },
   {
@@ -4609,7 +5410,7 @@
    "en": "People know how great guide dogs are, so more people want to join volunteer training work.",
    "key": "836f7517",
    "text": "People know how great guide dogs are, so more people want to join volunteer training work.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/836f7517.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/836f7517.opus",
    "ps": "pˈipᵊl nˈO hˌW ɡɹˈAt ɡˈId dˈɔɡz ɑɹ , sˌO mˈɔɹ pˈipᵊl wˈɑnt tə ʤˈYn vˌɑləntˈɪɹ tɹˈAnɪŋ wˈɜɹk ."
   },
   {
@@ -4618,7 +5419,7 @@
    "en": "Helping train guide dogs is a great and meaningful thing for animal lovers across the UK.",
    "key": "96a9b5d0",
    "text": "Helping train guide dogs is a great and meaningful thing for animal lovers across the UK.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/96a9b5d0.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/96a9b5d0.opus",
    "ps": "hˈɛlpɪŋ tɹˈAn ɡˈId dˈɔɡz ɪz ɐ ɡɹˈAt ænd mˈinɪŋfᵊl θˈɪŋ fɔɹ ˈænəmᵊl lˈʌvəɹz əkɹˈɔs ðə jˌukˈA ."
   },
   {
@@ -4627,7 +5428,7 @@
    "en": "It is fun when a nice song stays in your head.",
    "key": "d7fa89a6",
    "text": "It is fun when a nice song stays in your head.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d7fa89a6.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d7fa89a6.opus",
    "ps": "ˌɪt ɪz fˈʌn wˌɛn ɐ nˈIs sˈɔŋ stˈAz ɪn jʊɹ hˈɛd ."
   },
   {
@@ -4636,7 +5437,7 @@
    "en": "But it becomes bad if the song plays again and again all the time!",
    "key": "6e11f43f",
    "text": "But it becomes bad if the song plays again and again all the time!",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6e11f43f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6e11f43f.opus",
    "ps": "bˌʌt ɪt bəkˈʌmz bˈæd ɪf ðə sˈɔŋ plˈAz əɡˈɛn ænd əɡˈɛn ˈɔl ðə tˈIm !"
   },
   {
@@ -4645,7 +5446,7 @@
    "en": "People call these songs earworms.",
    "key": "1089435d",
    "text": "People call these songs earworms.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1089435d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1089435d.opus",
    "ps": "pˈipᵊl kˈɔl ðiz sˈɔŋz ˈɪɹwˌɜɹmz ."
   },
   {
@@ -4654,7 +5455,7 @@
    "en": "You may have an earworm after you listen to a song.",
    "key": "b7ccf290",
    "text": "You may have an earworm after you listen to a song.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7ccf290.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7ccf290.opus",
    "ps": "jˌu mˈA hæv ɐn ˈɪɹwˌɜɹm ˈæftəɹ ju lˈɪsᵊn tə ɐ sˈɔŋ ."
   },
   {
@@ -4663,7 +5464,7 @@
    "en": "You can also think of the song and get an earworm when you go to the place where you first listened to it.",
    "key": "1ccd813b",
    "text": "You can also think of the song and get an earworm when you go to the place where you first listened to it.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1ccd813b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1ccd813b.opus",
    "ps": "jˌu kæn ˈɔlsO θˈɪŋk ʌv ðə sˈɔŋ ænd ɡɛt ɐn ˈɪɹwˌɜɹm wˌɛn ju ɡˌO tə ðə plˈAs wˌɛɹ ju fˈɜɹst lˈɪsᵊnd tʊ ɪt ."
   },
   {
@@ -4672,7 +5473,7 @@
    "en": "Scientists study earworms for many years.",
    "key": "59bdc40b",
    "text": "Scientists study earworms for many years.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/59bdc40b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/59bdc40b.opus",
    "ps": "sˈIəntɪsts stˈʌdi ˈɪɹwˌɜɹmz fɔɹ mˈɛni jˈɪɹz ."
   },
   {
@@ -4681,7 +5482,7 @@
    "en": "They find some songs are easier to stay in our heads.",
    "key": "76238b25",
    "text": "They find some songs are easier to stay in our heads.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/76238b25.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/76238b25.opus",
    "ps": "ðˌA fˈInd sˌʌm sˈɔŋz ɑɹ ˈiziəɹ tə stˈA ɪn ˌWəɹ hˈɛdz ."
   },
   {
@@ -4690,7 +5491,7 @@
    "en": "First, these songs are usually fast.",
    "key": "5205e401",
    "text": "First, these songs are usually fast.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5205e401.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5205e401.opus",
    "ps": "fˈɜɹst , ðiz sˈɔŋz ɑɹ jˈuʒəwəli fˈæst ."
   },
   {
@@ -4699,7 +5500,7 @@
    "en": "Second, their music is easy to remember.",
    "key": "c1478adc",
    "text": "Second, their music is easy to remember.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c1478adc.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c1478adc.opus",
    "ps": "sˈɛkənd , ðɛɹ mjˈuzɪk ɪz ˈizi tə ɹəmˈɛmbəɹ ."
   },
   {
@@ -4708,7 +5509,7 @@
    "en": "Third, their sound changes in special ways.",
    "key": "4be14162",
    "text": "Third, their sound changes in special ways.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4be14162.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4be14162.opus",
    "ps": "θˈɜɹd , ðɛɹ sˈWnd ʧˈAnʤᵻz ɪn spˈɛʃᵊl wˈAz ."
   },
   {
@@ -4717,7 +5518,7 @@
    "en": "With brain (大脑) pictures, scientists find out what happens inside our heads with earworms.",
    "key": "952c102e",
    "text": "With brain pictures, scientists find out what happens inside our heads with earworms.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/952c102e.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/952c102e.opus",
    "ps": "wˌɪð bɹˈAn pˈɪkʧəɹz , sˈIəntɪsts fˈInd ˈWt wˌʌt hˈæpənz ɪnsˈId ˌWəɹ hˈɛdz wɪð ˈɪɹwˌɜɹmz ."
   },
   {
@@ -4726,7 +5527,7 @@
    "en": "When we listen to music or just think about it, one part of our brain starts to work.",
    "key": "b3d29f28",
    "text": "When we listen to music or just think about it, one part of our brain starts to work.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b3d29f28.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b3d29f28.opus",
    "ps": "wˌɛn wi lˈɪsᵊn tə mjˈuzɪk ɔɹ ʤˈʌst θˈɪŋk əbˈWt ɪt , wˈʌn pˈɑɹt ʌv ˌWəɹ bɹˈAn stˈɑɹts tə wˈɜɹk ."
   },
   {
@@ -4735,7 +5536,7 @@
    "en": "It helps us understand all kinds of sounds.",
    "key": "a5cd883d",
    "text": "It helps us understand all kinds of sounds.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a5cd883d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a5cd883d.opus",
    "ps": "ˌɪt hˈɛlps ˌʌs ˌʌndəɹstˈænd ˈɔl kˈIndz ʌv sˈWndz ."
   },
   {
@@ -4744,7 +5545,7 @@
    "en": "It sends messages to other brain parts about our memories and feelings.",
    "key": "89f17ab8",
    "text": "It sends messages to other brain parts about our memories and feelings.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/89f17ab8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/89f17ab8.opus",
    "ps": "ˌɪt sˈɛndz mˈɛsɪʤᵻz tʊ ˈʌðəɹ bɹˈAn pˈɑɹts əbˈWt ˌWəɹ mˈɛməɹiz ænd fˈilɪŋz ."
   },
   {
@@ -4753,7 +5554,7 @@
    "en": "Some scientists say the brain keeps sending these messages without stopping, so we hear the same song over and over in our mind.",
    "key": "157c6bc1",
    "text": "Some scientists say the brain keeps sending these messages without stopping, so we hear the same song over and over in our mind.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/157c6bc1.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/157c6bc1.opus",
    "ps": "sˌʌm sˈIəntɪsts sˈA ðə bɹˈAn kˈips sˈɛndɪŋ ðiz mˈɛsɪʤᵻz wɪðˈWt stˈɑpɪŋ , sˌO wi hˈɪɹ ðə sˈAm sˈɔŋ ˈOvəɹ ænd ˈOvəɹ ɪn ˌWəɹ mˈInd ."
   },
   {
@@ -4762,7 +5563,7 @@
    "en": "Why does our brain play one song again and again?",
    "key": "6b0aa263",
    "text": "Why does our brain play one song again and again?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6b0aa263.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6b0aa263.opus",
    "ps": "wˌI dˈʌz ˌWəɹ bɹˈAn plˈA wˈʌn sˈɔŋ əɡˈɛn ænd əɡˈɛn ?"
   },
   {
@@ -4771,7 +5572,7 @@
    "en": "People still don't know the exact answer.",
    "key": "298ec105",
    "text": "People still don't know the exact answer.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/298ec105.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/298ec105.opus",
    "ps": "pˈipᵊl stˈɪl dˈOnt nˈO ði ɪɡzˈækt ˈænsəɹ ."
   },
   {
@@ -4780,7 +5581,7 @@
    "en": "A long time ago, people had no writing.",
    "key": "7004dd0b",
    "text": "A long time ago, people had no writing.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7004dd0b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7004dd0b.opus",
    "ps": "ɐ lˈɔŋ tˈIm əɡˈO , pˈipᵊl hæd nˈO ɹˈITɪŋ ."
   },
   {
@@ -4789,7 +5590,7 @@
    "en": "They told useful things to each other with songs.",
    "key": "27a1cf9b",
    "text": "They told useful things to each other with songs.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/27a1cf9b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/27a1cf9b.opus",
    "ps": "ðˌA tˈOld jˈusfᵊl θˈɪŋz tʊ ˈiʧ ˈʌðəɹ wɪð sˈɔŋz ."
   },
   {
@@ -4798,7 +5599,7 @@
    "en": "So our brains might learn to keep songs inside to remember important news.",
    "key": "b2ea9d20",
    "text": "So our brains might learn to keep songs inside to remember important news.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b2ea9d20.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b2ea9d20.opus",
    "ps": "sˌO ˌWəɹ bɹˈAnz mˌIt lˈɜɹn tə kˈip sˈɔŋz ɪnsˈId tə ɹəmˈɛmbəɹ ɪmpˈɔɹtᵊnt nˈuz ."
   },
   {
@@ -4807,7 +5608,7 @@
    "en": "No matter why earworms happen, playing songs again and again can make us unhappy.",
    "key": "fb05a38d",
    "text": "No matter why earworms happen, playing songs again and again can make us unhappy.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fb05a38d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fb05a38d.opus",
    "ps": "nˈO mˈæTəɹ wˌI ˈɪɹwˌɜɹmz hˈæpən , plˈAɪŋ sˈɔŋz əɡˈɛn ænd əɡˈɛn kæn mˌAk ˌʌs ˌʌnhˈæpi ."
   },
   {
@@ -4816,7 +5617,7 @@
    "en": "But we have good ways to stop it.",
    "key": "46f8f3fb",
    "text": "But we have good ways to stop it.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/46f8f3fb.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/46f8f3fb.opus",
    "ps": "bˌʌt wi hæv ɡˈʊd wˈAz tə stˈɑp ɪt ."
   },
   {
@@ -4825,7 +5626,7 @@
    "en": "We can listen to a new song or play games to stop thinking about the old song.",
    "key": "2b480d40",
    "text": "We can listen to a new song or play games to stop thinking about the old song.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2b480d40.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2b480d40.opus",
    "ps": "wˌi kæn lˈɪsᵊn tə ɐ nˈu sˈɔŋ ɔɹ plˈA ɡˈAmz tə stˈɑp θˈɪŋkɪŋ əbˈWt ði ˈOld sˈɔŋ ."
   },
   {
@@ -4834,7 +5635,7 @@
    "en": "Eating what you like also works, because it stops the brain from keeping the song's memory (记忆).",
    "key": "24177354",
    "text": "Eating what you like also works, because it stops the brain from keeping the song's memory.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/24177354.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/24177354.opus",
    "ps": "ˈiTɪŋ wˌʌt ju lˈIk ˈɔlsO wˈɜɹks , bəkˈʌz ɪt stˈɑps ðə bɹˈAn fɹʌm kˈipɪŋ ðə sˈɔŋz mˈɛməɹi ."
   },
   {
@@ -4843,7 +5644,7 @@
    "en": "If you do nothing, the song will disappear by itself soon.",
    "key": "1c7d8197",
    "text": "If you do nothing, the song will disappear by itself soon.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1c7d8197.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1c7d8197.opus",
    "ps": "ˌɪf ju dˈu nˈʌθɪŋ , ðə sˈɔŋ wɪl dˌɪsəpˈɪɹ bI ɪtsˈɛlf sˈun ."
   },
   {
@@ -4852,7 +5653,7 @@
    "en": "That's really good news!",
    "key": "72df0c30",
    "text": "That's really good news!",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/72df0c30.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/72df0c30.opus",
    "ps": "ðˈæts ɹˈiᵊli ɡˈʊd nˈuz !"
   },
   {
@@ -4861,7 +5662,7 @@
    "en": "Traditional (传统的) Chinese culture is the greatest treasure of our country.",
    "key": "2edb73c8",
    "text": "Traditional Chinese culture is the greatest treasure of our country.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2edb73c8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2edb73c8.opus",
    "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz kˈʌlʧəɹ ɪz ðə ɡɹˈATᵻst tɹˈɛʒəɹ ʌv ˌWəɹ kˈʌntɹi ."
   },
   {
@@ -4870,7 +5671,7 @@
    "en": "It has traditional poems, tea culture, paper-cutting and traditional festivals.",
    "key": "762c5abb",
    "text": "It has traditional poems, tea culture, paper-cutting and traditional festivals.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/762c5abb.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/762c5abb.opus",
    "ps": "ˌɪt hæz tɹədˈɪʃᵊnəl pˈOəmz , tˈi kˈʌlʧəɹ , pˈApəɹkˌʌTɪŋ ænd tɹədˈɪʃᵊnəl fˈɛstəvᵊlz ."
   },
   {
@@ -4879,7 +5680,7 @@
    "en": "Now China is famous around the world, and more foreign teenagers want to learn about Chinese culture.",
    "key": "b7615eb0",
    "text": "Now China is famous around the world, and more foreign teenagers want to learn about Chinese culture.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7615eb0.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7615eb0.opus",
    "ps": "nˈW ʧˈInə ɪz fˈAməs əɹˈWnd ðə wˈɜɹld , ænd mˈɔɹ fˈɔɹən tˈinˌAʤəɹz wˈɑnt tə lˈɜɹn əbˈWt ʧˌInˈiz kˈʌlʧəɹ ."
   },
   {
@@ -4888,7 +5689,7 @@
    "en": "However, most middle school students believe that sharing traditional culture is only the job of experts (专家).",
    "key": "10b6b840",
    "text": "However, most middle school students believe that sharing traditional culture is only the job of experts.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/10b6b840.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/10b6b840.opus",
    "ps": "hWˈɛvəɹ , mˈOst mˈɪdᵊl skˈul stˈudᵊnts bəlˈiv ðæt ʃˈɛɹɪŋ tɹədˈɪʃᵊnəl kˈʌlʧəɹ ɪz ˈOnli ðə ʤˈɑb ʌv ˈɛkspˌɜɹts ."
   },
   {
@@ -4897,7 +5698,7 @@
    "en": "This wrong idea makes students not want to have a try.",
    "key": "eda1ff48",
    "text": "This wrong idea makes students not want to have a try.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/eda1ff48.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/eda1ff48.opus",
    "ps": "ðˌɪs ɹˈɔŋ Idˈiə mˌAks stˈudᵊnts nˌɑt wˈɑnt tə hæv ɐ tɹˈI ."
   },
   {
@@ -4906,7 +5707,7 @@
    "en": "Every student is able to share it in easy ways.",
    "key": "e259ad01",
    "text": "Every student is able to share it in easy ways.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e259ad01.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e259ad01.opus",
    "ps": "ˈɛvəɹi stˈudᵊnt ɪz ˈAbᵊl tə ʃˈɛɹ ɪt ɪn ˈizi wˈAz ."
   },
   {
@@ -4915,7 +5716,7 @@
    "en": "First, we should learn cultural knowledge well at school.",
    "key": "fe847c13",
    "text": "First, we should learn cultural knowledge well at school.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fe847c13.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fe847c13.opus",
    "ps": "fˈɜɹst , wi ʃˌʊd lˈɜɹn kˈʌlʧəɹəl nˈɑləʤ wˈɛl æt skˈul ."
   },
   {
@@ -4924,7 +5725,7 @@
    "en": "When we have Chinese classes, we can listen carefully to cultural stories behind texts.",
    "key": "683dece8",
    "text": "When we have Chinese classes, we can listen carefully to cultural stories behind texts.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/683dece8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/683dece8.opus",
    "ps": "wˌɛn wi hæv ʧˌInˈiz klˈæsᵻz , wi kæn lˈɪsᵊn kˈɛɹfᵊli tə kˈʌlʧəɹəl stˈɔɹiz bəhˈInd tˈɛksts ."
   },
   {
@@ -4933,7 +5734,7 @@
    "en": "We can write down important cultural points.",
    "key": "47e4ed5b",
    "text": "We can write down important cultural points.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47e4ed5b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47e4ed5b.opus",
    "ps": "wˌi kæn ɹˈIt dˌWn ɪmpˈɔɹtᵊnt kˈʌlʧəɹəl pˈYnts ."
   },
   {
@@ -4942,7 +5743,7 @@
    "en": "It makes us remember cultural things much better.",
    "key": "2e493244",
    "text": "It makes us remember cultural things much better.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2e493244.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2e493244.opus",
    "ps": "ˌɪt mˌAks ˌʌs ɹəmˈɛmbəɹ kˈʌlʧəɹəl θˈɪŋz mˈʌʧ bˈɛTəɹ ."
   },
   {
@@ -4951,7 +5752,7 @@
    "en": "We cannot share culture well if we know little about it ourselves.",
    "key": "64af3773",
    "text": "We cannot share culture well if we know little about it ourselves.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/64af3773.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/64af3773.opus",
    "ps": "wˌi kənˈɑt ʃˈɛɹ kˈʌlʧəɹ wˈɛl ɪf wi nˈO lˈɪTᵊl əbˈWt ɪt Wɹsˈɛlvz ."
   },
   {
@@ -4960,7 +5761,7 @@
    "en": "Second, we can show traditional culture at social activities.",
    "key": "9b2b0d2a",
    "text": "Second, we can show traditional culture at social activities.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9b2b0d2a.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9b2b0d2a.opus",
    "ps": "sˈɛkənd , wi kæn ʃˈO tɹədˈɪʃᵊnəl kˈʌlʧəɹ æt sˈOʃᵊl æktˈɪvəTiz ."
   },
   {
@@ -4969,7 +5770,7 @@
    "en": "Many places hold cultural activities on weekends.",
    "key": "6e73940d",
    "text": "Many places hold cultural activities on weekends.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6e73940d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6e73940d.opus",
    "ps": "mˈɛni plˈAsᵻz hˈOld kˈʌlʧəɹəl æktˈɪvəTiz ˌɔn wˈikˌɛndz ."
   },
   {
@@ -4978,7 +5779,7 @@
    "en": "We can share how we make paper-cutting or enjoy traditional poems there.",
    "key": "9a6a6e76",
    "text": "We can share how we make paper-cutting or enjoy traditional poems there.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9a6a6e76.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9a6a6e76.opus",
    "ps": "wˌi kæn ʃˈɛɹ hˌW wi mˌAk pˈApəɹkˌʌTɪŋ ɔɹ ɪnʤˈY tɹədˈɪʃᵊnəl pˈOəmz ðˈɛɹ ."
   },
   {
@@ -4987,7 +5788,7 @@
    "en": "These small acts show cultural beauty.",
    "key": "990b8b37",
    "text": "These small acts show cultural beauty.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/990b8b37.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/990b8b37.opus",
    "ps": "ðˌiz smˈɔl ˈækts ʃˈO kˈʌlʧəɹəl bjˈuTi ."
   },
   {
@@ -4996,7 +5797,7 @@
    "en": "People will have a good feeling about these acts.",
    "key": "674ec227",
    "text": "People will have a good feeling about these acts.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/674ec227.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/674ec227.opus",
    "ps": "pˈipᵊl wɪl hæv ɐ ɡˈʊd fˈilɪŋ əbˈWt ðiz ˈækts ."
   },
   {
@@ -5005,7 +5806,7 @@
    "en": "Third, we can share culture online wisely.",
    "key": "c6aca83b",
    "text": "Third, we can share culture online wisely.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c6aca83b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c6aca83b.opus",
    "ps": "θˈɜɹd , wi kæn ʃˈɛɹ kˈʌlʧəɹ ˌɑnlˈIn wˈIzli ."
   },
   {
@@ -5014,7 +5815,7 @@
    "en": "We all know that short-videos are popular among young people.",
    "key": "4e3b1c9f",
    "text": "We all know that short-videos are popular among young people.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4e3b1c9f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4e3b1c9f.opus",
    "ps": "wˌi ˈɔl nˈO ðæt ʃˌɔɹtvˈɪdiOz ɑɹ pˈɑpjələɹ əmˈʌŋ jˈʌŋ pˈipᵊl ."
   },
   {
@@ -5023,7 +5824,7 @@
    "en": "We don't need to make difficult videos.",
    "key": "31676d0c",
    "text": "We don't need to make difficult videos.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/31676d0c.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/31676d0c.opus",
    "ps": "wˌi dˈOnt nˈid tə mˌAk dˈɪfəkəlt vˈɪdiOz ."
   },
   {
@@ -5032,7 +5833,7 @@
    "en": "So sharing online does not take much time.",
    "key": "fe1a9d8b",
    "text": "So sharing online does not take much time.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fe1a9d8b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fe1a9d8b.opus",
    "ps": "sˌO ʃˈɛɹɪŋ ˌɑnlˈIn dˈʌz nˌɑt tˈAk mˈʌʧ tˈIm ."
   },
   {
@@ -5041,7 +5842,7 @@
    "en": "Simple pictures and short sentences work perfectly.",
    "key": "0f812aec",
    "text": "Simple pictures and short sentences work perfectly.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0f812aec.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0f812aec.opus",
    "ps": "sˈɪmpəl pˈɪkʧəɹz ænd ʃˈɔɹt sˈɛntᵊnsᵻz wˈɜɹk pˈɜɹfəktli ."
   },
   {
@@ -5050,7 +5851,7 @@
    "en": "Finally, we need to keep a right way of thinking.",
    "key": "70942477",
    "text": "Finally, we need to keep a right way of thinking.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/70942477.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/70942477.opus",
    "ps": "fˈInᵊli , wi nˈid tə kˈip ɐ ɹˈIt wˈA ʌv θˈɪŋkɪŋ ."
   },
   {
@@ -5059,7 +5860,7 @@
    "en": "We should respect all kinds of cultures from other countries when we show our own culture.",
    "key": "1b8fb033",
    "text": "We should respect all kinds of cultures from other countries when we show our own culture.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1b8fb033.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1b8fb033.opus",
    "ps": "wˌi ʃˌʊd ɹəspˈɛkt ˈɔl kˈIndz ʌv kˈʌlʧəɹz fɹʌm ˈʌðəɹ kˈʌntɹiz wˌɛn wi ʃˈO ˌWəɹ ˈOn kˈʌlʧəɹ ."
   },
   {
@@ -5068,7 +5869,7 @@
    "en": "We must not laugh at different cultural habits.",
    "key": "3ee1c65b",
    "text": "We must not laugh at different cultural habits.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ee1c65b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ee1c65b.opus",
    "ps": "wˌi mˈʌst nˌɑt lˈæf æt dˈɪfəɹənt kˈʌlʧəɹəl hˈæbəts ."
   },
   {
@@ -5077,7 +5878,7 @@
    "en": "Respecting each other brings people closer.",
    "key": "4f9cffda",
    "text": "Respecting each other brings people closer.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4f9cffda.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4f9cffda.opus",
    "ps": "ɹəspˈɛktɪŋ ˈiʧ ˈʌðəɹ bɹˈɪŋz pˈipᵊl klˈOsəɹ ."
   },
   {
@@ -5086,7 +5887,7 @@
    "en": "It also helps people from different countries get along well.",
    "key": "32d24ce6",
    "text": "It also helps people from different countries get along well.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/32d24ce6.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/32d24ce6.opus",
    "ps": "ˌɪt ˈɔlsO hˈɛlps pˈipᵊl fɹʌm dˈɪfəɹənt kˈʌntɹiz ɡɛt əlˈɔŋ wˈɛl ."
   },
   {
@@ -5095,7 +5896,7 @@
    "en": "A: Hello, this is Tom speaking. Is that Bob speaking?",
    "key": "4c12256b",
    "text": "A: Hello, this is Tom speaking. Is that Bob speaking?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4c12256b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4c12256b.opus",
    "ps": "ˈA : həlˈO , ðɪs ɪz tˈɑm spˈikɪŋ . ˌɪz ðˈæt bˈɑb spˈikɪŋ ?"
   },
   {
@@ -5104,7 +5905,7 @@
    "en": "B: Yes, this is Bob. Hi, Tom.",
    "key": "3d3a707a",
    "text": "B: Yes, this is Bob. Hi, Tom.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3d3a707a.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3d3a707a.opus",
    "ps": "bˈi : jˈɛs , ðɪs ɪz bˈɑb . hˈI , tˈɑm ."
   },
   {
@@ -5113,7 +5914,7 @@
    "en": "A: Long time no see. What are you doing these days?",
    "key": "54a4365a",
    "text": "A: Long time no see. What are you doing these days?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/54a4365a.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/54a4365a.opus",
    "ps": "ˈA : lˈɔŋ tˈIm nˈO sˈi . wˌʌt ɑɹ ju dˈuɪŋ ðiz dˈAz ?"
   },
   {
@@ -5122,7 +5923,7 @@
    "en": "B: I'm staying at my uncle's farm with my family for a few days.",
    "key": "d2cfe0a6",
    "text": "B: I'm staying at my uncle's farm with my family for a few days.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d2cfe0a6.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d2cfe0a6.opus",
    "ps": "bˈi : ˌIm stˈAɪŋ æt mI ˈʌŋkəlz fˈɑɹm wɪð mI fˈæmᵊli fɔɹ ɐ fjˈu dˈAz ."
   },
   {
@@ -5131,7 +5932,7 @@
    "en": "A: That sounds nice. Did you ride a bike?",
    "key": "6b73f2ed",
    "text": "A: That sounds nice. Did you ride a bike?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6b73f2ed.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6b73f2ed.opus",
    "ps": "ˈA : ðˈæt sˈWndz nˈIs . dˈɪd ju ɹˈId ɐ bˈIk ?"
   },
   {
@@ -5140,7 +5941,7 @@
    "en": "B: No, I didn't. But I rode a horse yesterday.",
    "key": "501b0467",
    "text": "B: No, I didn't. But I rode a horse yesterday.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/501b0467.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/501b0467.opus",
    "ps": "bˈi : nˈO , ˌI dˈɪdᵊnt . bˌʌt ˌI ɹˈOd ɐ hˈɔɹs jˈɛstəɹdˌA ."
   },
   {
@@ -5149,7 +5950,7 @@
    "en": "A: Wow, it is so cool! And how is the weather there?",
    "key": "a8a2a09f",
    "text": "A: Wow, it is so cool! And how is the weather there?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a8a2a09f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a8a2a09f.opus",
    "ps": "ˈA : wˈW , ɪt ɪz sˌO kˈul ! ˌænd hˌW ɪz ðə wˈɛðəɹ ðˈɛɹ ?"
   },
   {
@@ -5158,7 +5959,7 @@
    "en": "B: It's warm but it's raining right now. So we plan to watch a movie indoors.",
    "key": "b80322df",
    "text": "B: It's warm but it's raining right now. So we plan to watch a movie indoors.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b80322df.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b80322df.opus",
    "ps": "bˈi : ˌɪts wˈɔɹm bˌʌt ɪts ɹˈAnɪŋ ɹˈIt nˈW . sˌO wi plˈæn tə wˈɑʧ ɐ mˈuvi ˈɪndˌɔɹz ."
   },
   {
@@ -5167,7 +5968,7 @@
    "en": "A: Are you having any fresh fruit there?",
    "key": "ff1ff6cb",
    "text": "A: Are you having any fresh fruit there?",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ff1ff6cb.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ff1ff6cb.opus",
    "ps": "ˈA : ˌɑɹ ju hˈævɪŋ ˈɛni fɹˈɛʃ fɹˈut ðˈɛɹ ?"
   },
   {
@@ -5176,7 +5977,7 @@
    "en": "B: Yes. My uncle runs a big fruit farm. He always picks fresh fruit and makes salad for us.",
    "key": "aa4a2112",
    "text": "B: Yes. My uncle runs a big fruit farm. He always picks fresh fruit and makes salad for us.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/aa4a2112.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/aa4a2112.opus",
    "ps": "bˈi : jˈɛs . mˌI ˈʌŋkəl ɹˈʌnz ɐ bˈɪɡ fɹˈut fˈɑɹm . hˌi ˈɔlwˌAz pˈɪks fɹˈɛʃ fɹˈut ænd mˌAks sˈæləd fɔɹ ˌʌs ."
   },
   {
@@ -5185,7 +5986,7 @@
    "en": "A: That's great. Enjoy your time. Talk to you later.",
    "key": "7a9c6397",
    "text": "A: That's great. Enjoy your time. Talk to you later.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7a9c6397.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7a9c6397.opus",
    "ps": "ˈA : ðˈæts ɡɹˈAt . ɪnʤˈY jʊɹ tˈIm . tˈɔk tə ju lˈATəɹ ."
   },
   {
@@ -5194,7 +5995,7 @@
    "en": "B: Thank you. Goodbye.",
    "key": "ab1006eb",
    "text": "B: Thank you. Goodbye.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ab1006eb.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ab1006eb.opus",
    "ps": "bˈi : θˈæŋk ju . ɡˌʊdbˈI ."
   },
   {
@@ -5203,7 +6004,7 @@
    "en": "A bird goes to look for its happiness in other places.",
    "key": "6eec0172",
    "text": "A bird goes to look for its happiness in other places.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6eec0172.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6eec0172.opus",
    "ps": "ɐ bˈɜɹd ɡˈOz tə lˈʊk fɔɹ ɪts hˈæpinəs ɪn ˈʌðəɹ plˈAsᵻz ."
   },
   {
@@ -5212,17 +6013,26 @@
    "en": "It flies and flies until it finally sees a little dying flower, whose face is full of smile.",
    "key": "88b55b6d",
    "text": "It flies and flies until it finally sees a little dying flower, whose face is full of smile.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/88b55b6d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/88b55b6d.opus",
    "ps": "ˌɪt flˈIz ænd flˈIz ˌʌntˈɪl ɪt fˈInᵊli sˈiz ɐ lˈɪTᵊl dˈIɪŋ flˈWəɹ , hˌuz fˈAs ɪz fˈʊl ʌv smˈIl ."
   },
   {
    "kind": "s",
    "sec": "sec-4",
-   "en": "Not knowing why, the bird asks the little flower, \"You're going to die. But why are you still so happy?\"",
-   "key": "ac64b2a2",
-   "text": "Not knowing why, the bird asks the little flower, \"You're going to die. But why are you still so happy?\"",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ac64b2a2.mp3",
-   "ps": "nˌɑt nˈOɪŋ wˌI , ðə bˈɜɹd ˈæsks ðə lˈɪTᵊl flˈWəɹ , “ jˌʊɹ ɡˈOɪŋ tə dˈI . bˌʌt wˌI ɑɹ ju stˈɪl sˌO hˈæpi ? ”"
+   "en": "Not knowing why, the bird asks the little flower, \"You're going to die.",
+   "key": "cbe82733",
+   "text": "Not knowing why, the bird asks the little flower, \"You're going to die.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cbe82733.opus",
+   "ps": "nˌɑt nˈOɪŋ wˌI , ðə bˈɜɹd ˈæsks ðə lˈɪTᵊl flˈWəɹ , “ jˌʊɹ ɡˈOɪŋ tə dˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "But why are you still so happy?\"",
+   "key": "7716f2a6",
+   "text": "But why are you still so happy?\"",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7716f2a6.opus",
+   "ps": "bˌʌt wˌI ɑɹ ju stˈɪl sˌO hˈæpi ? ”"
   },
   {
    "kind": "s",
@@ -5230,7 +6040,7 @@
    "en": "\"Because my dream will come true,\" says the little flower.",
    "key": "b250dfd8",
    "text": "\"Because my dream will come true,\" says the little flower.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b250dfd8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b250dfd8.opus",
    "ps": "“ bəkˈʌz mI dɹˈim wɪl kˈʌm tɹˈu , ” sˈɛz ðə lˈɪTᵊl flˈWəɹ ."
   },
   {
@@ -5239,7 +6049,7 @@
    "en": "\"What is your dream?\"",
    "key": "cc6a691e",
    "text": "\"What is your dream?\"",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cc6a691e.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cc6a691e.opus",
    "ps": "“ wˌʌt ɪz jʊɹ dɹˈim ? ”"
   },
   {
@@ -5248,7 +6058,7 @@
    "en": "\"To bear sweet fruit.\"",
    "key": "47057320",
    "text": "\"To bear sweet fruit.\"",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47057320.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47057320.opus",
    "ps": "“ tə bˈɛɹ swˈit fɹˈut . ”"
   },
   {
@@ -5257,7 +6067,7 @@
    "en": "Then the little bird sees it—happiness is a hope in the heart.",
    "key": "17d867dd",
    "text": "Then the little bird sees it, happiness is a hope in the heart.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/17d867dd.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/17d867dd.opus",
    "ps": "ðˈɛn ðə lˈɪTᵊl bˈɜɹd sˈiz ɪt , hˈæpinəs ɪz ɐ hˈOp ɪn ðə hˈɑɹt ."
   },
   {
@@ -5266,7 +6076,7 @@
    "en": "The bird continues flying and sees a lame (瘸的) duck help a little duck get home.",
    "key": "709e0575",
    "text": "The bird continues flying and sees a lame duck help a little duck get home.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/709e0575.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/709e0575.opus",
    "ps": "ðə bˈɜɹd kəntˈɪnjuz flˈIɪŋ ænd sˈiz ɐ lˈAm dˈʌk hˈɛlp ɐ lˈɪTᵊl dˈʌk ɡɛt hˈOm ."
   },
   {
@@ -5275,7 +6085,7 @@
    "en": "Although its leg is hurt, it has a smiling face.",
    "key": "20f6a3c4",
    "text": "Although its leg is hurt, it has a smiling face.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/20f6a3c4.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/20f6a3c4.opus",
    "ps": "ɔlðˈO ɪts lˈɛɡ ɪz hˈɜɹt , ɪt hæz ɐ smˈIlɪŋ fˈAs ."
   },
   {
@@ -5284,7 +6094,7 @@
    "en": "\"I'm happy because I can help others,\" says the lame duck.",
    "key": "5e1f98ae",
    "text": "\"I'm happy because I can help others,\" says the lame duck.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5e1f98ae.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5e1f98ae.opus",
    "ps": "“ ˌIm hˈæpi bəkˈʌz ˌI kæn hˈɛlp ˈʌðəɹz , ” sˈɛz ðə lˈAm dˈʌk ."
   },
   {
@@ -5293,7 +6103,7 @@
    "en": "So the bird knows it—happiness is a love in the heart.",
    "key": "9ea56948",
    "text": "So the bird knows it, happiness is a love in the heart.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9ea56948.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9ea56948.opus",
    "ps": "sˌO ðə bˈɜɹd nˈOz ɪt , hˈæpinəs ɪz ɐ lˈʌv ɪn ðə hˈɑɹt ."
   },
   {
@@ -5302,7 +6112,7 @@
    "en": "The bird keeps flying and suddenly sees a spider (蜘蛛) climbing up a wall.",
    "key": "05952525",
    "text": "The bird keeps flying and suddenly sees a spider climbing up a wall.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/05952525.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/05952525.opus",
    "ps": "ðə bˈɜɹd kˈips flˈIɪŋ ænd sˈʌdᵊnli sˈiz ɐ spˈIdəɹ klˈImɪŋ ˌʌp ɐ wˈɔl ."
   },
   {
@@ -5311,7 +6121,7 @@
    "en": "The spider falls off the wall halfway, but it keeps climbing again and falls off again.",
    "key": "7742ab80",
    "text": "The spider falls off the wall halfway, but it keeps climbing again and falls off again.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7742ab80.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7742ab80.opus",
    "ps": "ðə spˈIdəɹ fˈɔlz ˈɔf ðə wˈɔl hˌæfwˈA , bˌʌt ɪt kˈips klˈImɪŋ əɡˈɛn ænd fˈɔlz ˈɔf əɡˈɛn ."
   },
   {
@@ -5320,7 +6130,7 @@
    "en": "Even so, the spider doesn't give up.",
    "key": "19e82dc1",
    "text": "Even so, the spider doesn't give up.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/19e82dc1.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/19e82dc1.opus",
    "ps": "ˈivən sˌO , ðə spˈIdəɹ dˈʌzᵊnt ɡˈɪv ˌʌp ."
   },
   {
@@ -5329,7 +6139,7 @@
    "en": "The little bird asks the spider in surprise, \"You fail again and again, why do you have happiness but not sadness on your face?\"",
    "key": "97fbc005",
    "text": "The little bird asks the spider in surprise, \"You fail again and again, why do you have happiness but not sadness on your face?\"",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/97fbc005.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/97fbc005.opus",
    "ps": "ðə lˈɪTᵊl bˈɜɹd ˈæsks ðə spˈIdəɹ ɪn səɹpɹˈIz , “ jˌu fˈAl əɡˈɛn ænd əɡˈɛn , wˌI dˈu ju hæv hˈæpinəs bˌʌt nˌɑt sˈædnəs ˌɔn jʊɹ fˈAs ? ”"
   },
   {
@@ -5338,7 +6148,7 @@
    "en": "\"As long as I never stop trying, I'm able to climb up it.",
    "key": "31d3aa7c",
    "text": "\"As long as I never stop trying, I'm able to climb up it.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/31d3aa7c.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/31d3aa7c.opus",
    "ps": "“ ˌæz lˈɔŋ æz ˌI nˈɛvəɹ stˈɑp tɹˈIɪŋ , ˌIm ˈAbᵊl tə klˈIm ˌʌp ɪt ."
   },
   {
@@ -5347,7 +6157,7 @@
    "en": "Because I keep trying, I'm so happy,\" says the spider.",
    "key": "e27f5a7b",
    "text": "Because I keep trying, I'm so happy,\" says the spider.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e27f5a7b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e27f5a7b.opus",
    "ps": "bəkˈʌz ˌI kˈip tɹˈIɪŋ , ˌIm sˌO hˈæpi , ” sˈɛz ðə spˈIdəɹ ."
   },
   {
@@ -5356,7 +6166,7 @@
    "en": "The little bird realizes it—happiness is a faith (信念) in the heart.",
    "key": "884d15ad",
    "text": "The little bird realizes it, happiness is a faith in the heart.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/884d15ad.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/884d15ad.opus",
    "ps": "ðə lˈɪTᵊl bˈɜɹd ɹˈiəlˌIzᵻz ɪt , hˈæpinəs ɪz ɐ fˈAθ ɪn ðə hˈɑɹt ."
   },
   {
@@ -5365,7 +6175,7 @@
    "en": "So the little bird doesn't look for happiness any more because it has seen the truth—happiness is not in the faraway place but in your own heart.",
    "key": "3a886ef4",
    "text": "So the little bird doesn't look for happiness any more because it has seen the truth, happiness is not in the faraway place but in your own heart.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3a886ef4.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3a886ef4.opus",
    "ps": "sˌO ðə lˈɪTᵊl bˈɜɹd dˈʌzᵊnt lˈʊk fɔɹ hˈæpinəs ˈɛni mˈɔɹ bəkˈʌz ɪt hæz sˈin ðə tɹˈuθ , hˈæpinəs ɪz nˌɑt ɪn ðə fˈɑɹəwˌA plˈAs bˌʌt ɪn jʊɹ ˈOn hˈɑɹt ."
   },
   {
@@ -5374,7 +6184,7 @@
    "en": "Dear Peter,",
    "key": "58ae0b71",
    "text": "Dear Peter.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58ae0b71.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58ae0b71.opus",
    "ps": "dˈɪɹ pˈiTəɹ ."
   },
   {
@@ -5383,7 +6193,7 @@
    "en": "I'm so glad to hear that you're planning to visit Jinan this summer.",
    "key": "ceca728f",
    "text": "I'm so glad to hear that you're planning to visit Jinan this summer.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ceca728f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ceca728f.opus",
    "ps": "ˌIm sˌO ɡlˈæd tə hˈɪɹ ðæt jʊɹ plˈænɪŋ tə vˈɪzət ʤˌinˈɑn ðɪs sˈʌməɹ ."
   },
   {
@@ -5392,7 +6202,7 @@
    "en": "I'd like to recommend Daming Lake to you.",
    "key": "34bbb4e4",
    "text": "I'd like to recommend Daming Lake to you.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/34bbb4e4.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/34bbb4e4.opus",
    "ps": "ˌId lˈIk tə ɹˌɛkəmˈɛnd dˌɑmˈiŋ lˈAk tə ju ."
   },
   {
@@ -5401,7 +6211,7 @@
    "en": "Jinan is hot in summer, but it's cool by the lake.",
    "key": "47b96de8",
    "text": "Jinan is hot in summer, but it's cool by the lake.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47b96de8.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/47b96de8.opus",
    "ps": "ʤˌinˈɑn ɪz hˈɑt ɪn sˈʌməɹ , bˌʌt ɪts kˈul bI ðə lˈAk ."
   },
   {
@@ -5410,7 +6220,7 @@
    "en": "Green willows and pink lotus flowers make it beautiful.",
    "key": "da6dd25d",
    "text": "Green willows and pink lotus flowers make it beautiful.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/da6dd25d.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/da6dd25d.opus",
    "ps": "ɡɹˈin wˈɪlOz ænd pˈɪŋk lˈOTəs flˈWəɹz mˌAk ɪt bjˈuTəfəl ."
   },
   {
@@ -5419,7 +6229,7 @@
    "en": "You can also take a boat on the lake.",
    "key": "4199dbd4",
    "text": "You can also take a boat on the lake.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4199dbd4.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4199dbd4.opus",
    "ps": "jˌu kæn ˈɔlsO tˈAk ɐ bˈOt ˌɔn ðə lˈAk ."
   },
   {
@@ -5428,7 +6238,7 @@
    "en": "Last July, I went there with my parents.",
    "key": "0ee6f89f",
    "text": "Last July, I went there with my parents.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0ee6f89f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0ee6f89f.opus",
    "ps": "lˈæst ʤəlˈI , ˌI wˈɛnt ðɛɹ wɪð mI pˈɛɹᵊnts ."
   },
   {
@@ -5437,8 +6247,8 @@
    "en": "We saw lotus flowers everywhere and took many photos.",
    "key": "b7726d31",
    "text": "We saw lotus flowers everywhere and took many photos.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7726d31.mp3",
-   "ps": "wˌi sˈɔ lˈOTəs flˈWəɹz ˈɛvɹiwˌɛɹ ænd tˈʊk mˈɛni fˈOTOz ."
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7726d31.opus",
+   "ps": "wˌi sˈɔ lˈOTəs flˈWəɹz ˈɛvɹiwˌɛɹ ænd tˈʊk mˈɛni fˈOTˌOz ."
   },
   {
    "kind": "s",
@@ -5446,7 +6256,7 @@
    "en": "I felt relaxed and proud of my hometown.",
    "key": "2d94c593",
    "text": "I felt relaxed and proud of my hometown.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2d94c593.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2d94c593.opus",
    "ps": "ˌI fˈɛlt ɹəlˈækst ænd pɹˈWd ʌv mI hˈOmtWn ."
   },
   {
@@ -5455,7 +6265,7 @@
    "en": "Here are two tips for you.",
    "key": "0608ab7f",
    "text": "Here are two tips for you.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0608ab7f.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0608ab7f.opus",
    "ps": "hˈɪɹ ɑɹ tˈu tˈɪps fɔɹ ju ."
   },
   {
@@ -5464,7 +6274,7 @@
    "en": "First, bring a hat because the sun is strong.",
    "key": "3d47da9b",
    "text": "First, bring a hat because the sun is strong.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3d47da9b.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3d47da9b.opus",
    "ps": "fˈɜɹst , bɹˈɪŋ ɐ hˈæt bəkˈʌz ðə sˈʌn ɪz stɹˈɔŋ ."
   },
   {
@@ -5473,7 +6283,7 @@
    "en": "Second, go there early in the morning.",
    "key": "f24a1838",
    "text": "Second, go there early in the morning.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f24a1838.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f24a1838.opus",
    "ps": "sˈɛkənd , ɡˌO ðɛɹ ˈɜɹli ɪn ðə mˈɔɹnɪŋ ."
   },
   {
@@ -5482,7 +6292,7 @@
    "en": "It isn't so hot then.",
    "key": "f31f15e9",
    "text": "It isn't so hot then.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f31f15e9.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f31f15e9.opus",
    "ps": "ˌɪt ˈɪzᵊnt sˌO hˈɑt ðˈɛn ."
   },
   {
@@ -5491,7 +6301,7 @@
    "en": "See you soon!",
    "key": "833bc385",
    "text": "See you soon!",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/833bc385.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/833bc385.opus",
    "ps": "sˈi ju sˈun !"
   },
   {
@@ -5500,7 +6310,7 @@
    "en": "Yours,",
    "key": "3ddf8235",
    "text": "Yours.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ddf8235.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3ddf8235.opus",
    "ps": "jˈɔɹz ."
   },
   {
@@ -5509,8 +6319,944 @@
    "en": "Li Hua",
    "key": "adc1b640",
    "text": "Li Hua.",
-   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/adc1b640.mp3",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/adc1b640.opus",
    "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The bird suddenly heard a small voice under the tree.",
+   "key": "73c27aac",
+   "text": "The bird suddenly heard a small voice under the tree.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/73c27aac.opus",
+   "ps": "ðə bˈɜɹd sˈʌdᵊnli hˈɜɹd ɐ smˈɔl vˈYs ˈʌndəɹ ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I really like the little flowers in our garden.",
+   "key": "5a8f1491",
+   "text": "I really like the little flowers in our garden.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5a8f1491.opus",
+   "ps": "ˌI ɹˈiᵊli lˈIk ðə lˈɪTᵊl flˈWəɹz ɪn ˌWəɹ ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After a long walk, we finally found a small lake.",
+   "key": "fd298f99",
+   "text": "After a long walk, we finally found a small lake.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fd298f99.opus",
+   "ps": "ˈæftəɹ ɐ lˈɔŋ wˈɔk , wi fˈInᵊli fˈWnd ɐ smˈɔl lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old bird hardly flies in the cold winter.",
+   "key": "721bf398",
+   "text": "The old bird hardly flies in the cold winter.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/721bf398.opus",
+   "ps": "ði ˈOld bˈɜɹd hˈɑɹdli flˈIz ɪn ðə kˈOld wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Her only worry is her grandmother's health.",
+   "key": "09eaf16d",
+   "text": "Her only worry is her grandmother's health.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/09eaf16d.opus",
+   "ps": "hˌɜɹ ˈOnli wˈɜɹi ɪz hɜɹ ɡɹˈændmˌʌðəɹz hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The girl opened the door with a smile.",
+   "key": "10587a37",
+   "text": "The girl opened the door with a smile.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/10587a37.opus",
+   "ps": "ðə ɡˈɜɹl ˈOpᵊnd ðə dˈɔɹ wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "With a little luck, we will see a rainbow today.",
+   "key": "94d42674",
+   "text": "With a little luck, we will see a rainbow today.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/94d42674.opus",
+   "ps": "wˌɪð ɐ lˈɪTᵊl lˈʌk , wi wɪl sˈi ɐ ɹˈAnbˌO tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Playing computer games all day is a waste of time.",
+   "key": "374f7617",
+   "text": "Playing computer games all day is a waste of time.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/374f7617.opus",
+   "ps": "plˈAɪŋ kəmpjˈuTəɹ ɡˈAmz ˈɔl dˈA ɪz ɐ wˈAst ʌv tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I didn't know what to say to the crying boy.",
+   "key": "132bdcb1",
+   "text": "I didn't know what to say to the crying boy.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/132bdcb1.opus",
+   "ps": "ˌI dˈɪdᵊnt nˈO wˌʌt tə sˈA tə ðə kɹˈIɪŋ bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "No one knows who planted the flowers in the park.",
+   "key": "13328b79",
+   "text": "No one knows who planted the flowers in the park.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/13328b79.opus",
+   "ps": "nˈO wˈʌn nˈOz hˌu plˈæntᵻd ðə flˈWəɹz ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She was crying, but nobody knew why.",
+   "key": "e54fa351",
+   "text": "She was crying, but nobody knew why.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e54fa351.opus",
+   "ps": "ʃˌi wʌz kɹˈIɪŋ , bˌʌt nˈObˌɑdi nˈu wˌI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The little bird doesn't know where to find food.",
+   "key": "33d2b3cd",
+   "text": "The little bird doesn't know where to find food.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/33d2b3cd.opus",
+   "ps": "ðə lˈɪTᵊl bˈɜɹd dˈʌzᵊnt nˈO wˌɛɹ tə fˈInd fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We made a plan for our trip to the farm.",
+   "key": "62ed9950",
+   "text": "We made a plan for our trip to the farm.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/62ed9950.opus",
+   "ps": "wˌi mˌAd ɐ plˈæn fɔɹ ˌWəɹ tɹˈɪp tə ðə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man lived a quiet life by the sea.",
+   "key": "2e70e2af",
+   "text": "The old man lived a quiet life by the sea.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2e70e2af.opus",
+   "ps": "ði ˈOld mˈæn lˈɪvd ɐ kwˈIət lˈIf bI ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The teacher answered my question with a smile.",
+   "key": "a0f53ec0",
+   "text": "The teacher answered my question with a smile.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a0f53ec0.opus",
+   "ps": "ðə tˈiʧəɹ ˈænsəɹd mI kwˈɛsʧᵊn wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Her dream is to be a doctor in the future.",
+   "key": "c840ddd2",
+   "text": "Her dream is to be a doctor in the future.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c840ddd2.opus",
+   "ps": "hˌɜɹ dɹˈim ɪz tə bi ɐ dˈɑktəɹ ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Now he sees the importance of helping others.",
+   "key": "2e0447d0",
+   "text": "Now he sees the importance of helping others.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2e0447d0.opus",
+   "ps": "nˈW hi sˈiz ði ɪmpˈɔɹtᵊns ʌv hˈɛlpɪŋ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She hears a bird singing outside every morning.",
+   "key": "5fdb306b",
+   "text": "She hears a bird singing outside every morning.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5fdb306b.opus",
+   "ps": "ʃˌi hˈɪɹz ɐ bˈɜɹd sˈɪŋɪŋ ˌWtsˈId ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He tastes the soup before he adds more salt.",
+   "key": "279b868d",
+   "text": "He tastes the soup before he adds more salt.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/279b868d.opus",
+   "ps": "hˌi tˈAsts ðə sˈup bəfˈɔɹ hi ˈædz mˈɔɹ sˈɔlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My grandfather watches the birds in the park every day.",
+   "key": "94f45a6c",
+   "text": "My grandfather watches the birds in the park every day.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/94f45a6c.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ wˈɑʧᵻz ðə bˈɜɹdz ɪn ðə pˈɑɹk ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Grandma told me a story about a brave duck.",
+   "key": "b7c75435",
+   "text": "Grandma told me a story about a brave duck.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b7c75435.opus",
+   "ps": "ɡɹˈændmˌɑ tˈOld mˌi ɐ stˈɔɹi əbˈWt ɐ bɹˈAv dˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The first rule in our class is to be kind.",
+   "key": "3be9dbad",
+   "text": "The first rule in our class is to be kind.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3be9dbad.opus",
+   "ps": "ðə fˈɜɹst ɹˈul ɪn ˌWəɹ klˈæs ɪz tə bi kˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Her kind words gave me hope on that hard day.",
+   "key": "16bdcf81",
+   "text": "Her kind words gave me hope on that hard day.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/16bdcf81.opus",
+   "ps": "hˌɜɹ kˈInd wˈɜɹdz ɡˈAv mˌi hˈOp ˌɔn ðˈæt hˈɑɹd dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It was just luck that I found the lost key.",
+   "key": "6e4ab68a",
+   "text": "It was just luck that I found the lost key.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6e4ab68a.opus",
+   "ps": "ˌɪt wʌz ʤˈʌst lˈʌk ðæt ˌI fˈWnd ðə lˈɔst kˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I often help my grandmother carry her heavy bags.",
+   "key": "f0578166",
+   "text": "I often help my grandmother carry her heavy bags.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f0578166.opus",
+   "ps": "ˌI ˈɔfᵊn hˈɛlp mI ɡɹˈændmˌʌðəɹ kˈɛɹi hɜɹ hˈɛvi bˈæɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Be careful not to lose your keys on the bus.",
+   "key": "14cf60e4",
+   "text": "Be careful not to lose your keys on the bus.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/14cf60e4.opus",
+   "ps": "bˌi kˈɛɹfᵊl nˌɑt tə lˈuz jʊɹ kˈiz ˌɔn ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The dog is friendly and will not bite you.",
+   "key": "c1c946d8",
+   "text": "The dog is friendly and will not bite you.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c1c946d8.opus",
+   "ps": "ðə dˈɔɡ ɪz fɹˈɛndli ænd wɪl nˌɑt bˈIt ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The ducks play in the water all afternoon.",
+   "key": "73af1a76",
+   "text": "The ducks play in the water all afternoon.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/73af1a76.opus",
+   "ps": "ðə dˈʌks plˈA ɪn ðə wˈɔTəɹ ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Your answer to the second question is wrong.",
+   "key": "58d1cdb7",
+   "text": "Your answer to the second question is wrong.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58d1cdb7.opus",
+   "ps": "jˌʊɹ ˈænsəɹ tə ðə sˈɛkənd kwˈɛsʧᵊn ɪz ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The fat cat sleeps on the chair all day.",
+   "key": "c79886dd",
+   "text": "The fat cat sleeps on the chair all day.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c79886dd.opus",
+   "ps": "ðə fˈæt kˈæt slˈips ˌɔn ðə ʧˈɛɹ ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The thin boy can run faster than his brother.",
+   "key": "c162f376",
+   "text": "The thin boy can run faster than his brother.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c162f376.opus",
+   "ps": "ðə θˈɪn bˈY kæn ɹˈʌn fˈæstəɹ ðən hɪz bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My hand is hurt, so I can't write today.",
+   "key": "4aeac1d7",
+   "text": "My hand is hurt, so I can't write today.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4aeac1d7.opus",
+   "ps": "mˌI hˈænd ɪz hˈɜɹt , sˌO ˌI kˈænt ɹˈIt tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We climbed up a small hill to see the sunrise.",
+   "key": "1efbfa55",
+   "text": "We climbed up a small hill to see the sunrise.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1efbfa55.opus",
+   "ps": "wˌi klˈImd ˌʌp ɐ smˈɔl hˈɪl tə sˈi ðə sˈʌnɹˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "A little bird is singing in the tree.",
+   "key": "946c4d4e",
+   "text": "A little bird is singing in the tree.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/946c4d4e.opus",
+   "ps": "ɐ lˈɪTᵊl bˈɜɹd ɪz sˈɪŋɪŋ ɪn ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "There is a picture of my family on the wall.",
+   "key": "fb2d935f",
+   "text": "There is a picture of my family on the wall.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fb2d935f.opus",
+   "ps": "ðˌɛɹ ɪz ɐ pˈɪkʧəɹ ʌv mI fˈæmᵊli ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The old man sat on a chair near the window.",
+   "key": "330ff0ef",
+   "text": "The old man sat on a chair near the window.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/330ff0ef.opus",
+   "ps": "ði ˈOld mˈæn sˈæt ˌɔn ɐ ʧˈɛɹ nˌɪɹ ðə wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The children kept climbing until they reached the top.",
+   "key": "de17532a",
+   "text": "The children kept climbing until they reached the top.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/de17532a.opus",
+   "ps": "ðə ʧˈɪldɹᵊn kˈɛpt klˈImɪŋ ˌʌntˈɪl ðA ɹˈiʧt ðə tˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My brother kept running in the heavy rain.",
+   "key": "2d9fd3ab",
+   "text": "My brother kept running in the heavy rain.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2d9fd3ab.opus",
+   "ps": "mˌI bɹˈʌðəɹ kˈɛpt ɹˈʌnɪŋ ɪn ðə hˈɛvi ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They kept walking along the river after dinner.",
+   "key": "a739003a",
+   "text": "They kept walking along the river after dinner.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a739003a.opus",
+   "ps": "ðˌA kˈɛpt wˈɔkɪŋ əlˈɔŋ ðə ɹˈɪvəɹ ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The birds kept flying south for many days.",
+   "key": "6634b463",
+   "text": "The birds kept flying south for many days.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6634b463.opus",
+   "ps": "ðə bˈɜɹdz kˈɛpt flˈIɪŋ sˈWθ fɔɹ mˈɛni dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My father wants to take up a new hobby this year.",
+   "key": "2b56e071",
+   "text": "My father wants to take up a new hobby this year.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2b56e071.opus",
+   "ps": "mˌI fˈɑðəɹ wˈɑnts tə tˈAk ˌʌp ɐ nˈu hˈɑbi ðɪs jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Don't give up when you meet a difficult problem.",
+   "key": "65ebd44b",
+   "text": "Don't give up when you meet a difficult problem.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/65ebd44b.opus",
+   "ps": "dˈOnt ɡˈɪv ˌʌp wˌɛn ju mˈit ɐ dˈɪfəkəlt pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Don't stay up playing games on school nights.",
+   "key": "3a027dfa",
+   "text": "Don't stay up playing games on school nights.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3a027dfa.opus",
+   "ps": "dˈOnt stˈA ˌʌp plˈAɪŋ ɡˈAmz ˌɔn skˈul nˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The students want to set up a music club.",
+   "key": "d2700af6",
+   "text": "The students want to set up a music club.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/d2700af6.opus",
+   "ps": "ðə stˈudᵊnts wˈɑnt tə sˈɛt ˌʌp ɐ mjˈuzɪk klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The loss of his old dog made him very sad.",
+   "key": "4beadf98",
+   "text": "The loss of his old dog made him very sad.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/4beadf98.opus",
+   "ps": "ðə lˈɔs ʌv hɪz ˈOld dˈɔɡ mˌAd hˌɪm vˈɛɹi sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He felt a pain in his leg after the match.",
+   "key": "ace0af23",
+   "text": "He felt a pain in his leg after the match.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ace0af23.opus",
+   "ps": "hˌi fˈɛlt ɐ pˈAn ɪn hɪz lˈɛɡ ˈæftəɹ ðə mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Small things can bring us a lot of happiness.",
+   "key": "789aef97",
+   "text": "Small things can bring us a lot of happiness.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/789aef97.opus",
+   "ps": "smˈɔl θˈɪŋz kæn bɹˈɪŋ ˌʌs ɐ lˈɑt ʌv hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Thank you for your kindness to my little sister.",
+   "key": "aca63b58",
+   "text": "Thank you for your kindness to my little sister.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/aca63b58.opus",
+   "ps": "θˈæŋk ju fɔɹ jʊɹ kˈIndnəs tə mI lˈɪTᵊl sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Keep trying, and you will do better next time.",
+   "key": "010c1fc4",
+   "text": "Keep trying, and you will do better next time.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/010c1fc4.opus",
+   "ps": "kˈip tɹˈIɪŋ , ænd ju wɪl dˈu bˈɛTəɹ nˈɛkst tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Don't forget to water the flowers every day.",
+   "key": "266965e4",
+   "text": "Don't forget to water the flowers every day.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/266965e4.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə wˈɔTəɹ ðə flˈWəɹz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My friends and I enjoy playing football after school.",
+   "key": "1e63e9b2",
+   "text": "My friends and I enjoy playing football after school.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1e63e9b2.opus",
+   "ps": "mˌI fɹˈɛndz ænd ˌI ɪnʤˈY plˈAɪŋ fˈʊtbˌɔl ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please stop talking and listen to the teacher.",
+   "key": "84c75ed7",
+   "text": "Please stop talking and listen to the teacher.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/84c75ed7.opus",
+   "ps": "plˈiz stˈɑp tˈɔkɪŋ ænd lˈɪsᵊn tə ðə tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Although it was raining, we still had a good time.",
+   "key": "ecfa3a51",
+   "text": "Although it was raining, we still had a good time.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ecfa3a51.opus",
+   "ps": "ɔlðˈO ɪt wʌz ɹˈAnɪŋ , wi stˈɪl hæd ɐ ɡˈʊd tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Because he works hard, he always gets good grades.",
+   "key": "1cfd0e37",
+   "text": "Because he works hard, he always gets good grades.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1cfd0e37.opus",
+   "ps": "bəkˈʌz hi wˈɜɹks hˈɑɹd , hi ˈɔlwˌAz ɡɛts ɡˈʊd ɡɹˈAdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The flower is beautiful and it smells sweet.",
+   "key": "321db0f2",
+   "text": "The flower is beautiful and it smells sweet.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/321db0f2.opus",
+   "ps": "ðə flˈWəɹ ɪz bjˈuTəfəl ænd ɪt smˈɛlz swˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The wall was high, but the spider was not afraid.",
+   "key": "2d022a6d",
+   "text": "The wall was high, but the spider was not afraid.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2d022a6d.opus",
+   "ps": "ðə wˈɔl wʌz hˈI , bˌʌt ðə spˈIdəɹ wʌz nˌɑt əfɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She meets up with her old friends every weekend.",
+   "key": "bde645ff",
+   "text": "She meets up with her old friends every weekend.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/bde645ff.opus",
+   "ps": "ʃˌi mˈits ˌʌp wɪð hɜɹ ˈOld fɹˈɛndz ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The little cat looks for food every evening.",
+   "key": "ceb91cf8",
+   "text": "The little cat looks for food every evening.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ceb91cf8.opus",
+   "ps": "ðə lˈɪTᵊl kˈæt lˈʊks fɔɹ fˈud ˈɛvəɹi ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My brother often hangs out with his friends after school.",
+   "key": "f41cb87d",
+   "text": "My brother often hangs out with his friends after school.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f41cb87d.opus",
+   "ps": "mˌI bɹˈʌðəɹ ˈɔfᵊn hˈæŋz ˈWt wɪð hɪz fɹˈɛndz ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The dog runs after the ball in the garden.",
+   "key": "b9b3671b",
+   "text": "The dog runs after the ball in the garden.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b9b3671b.opus",
+   "ps": "ðə dˈɔɡ ɹˈʌnz ˈæftəɹ ðə bˈɔl ɪn ðə ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Those are her new pens.",
+   "key": "ba5adfeb",
+   "text": "Those are her new pens.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/ba5adfeb.opus",
+   "ps": "ðˌOz ɑɹ hɜɹ nˈu pˈɛnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Be quiet! The baby is sleeping in the bedroom.",
+   "key": "18047faf",
+   "text": "Be quiet! The baby is sleeping in the bedroom.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/18047faf.opus",
+   "ps": "bˌi kwˈIət ! ðə bˈAbi ɪz slˈipɪŋ ɪn ðə bˈɛdɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Would you like some potatoes for dinner?",
+   "key": "8ed07a0d",
+   "text": "Would you like some potatoes for dinner?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/8ed07a0d.opus",
+   "ps": "wˌʊd ju lˈIk sˌʌm pətˈATOz fɔɹ dˈɪnəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Joey likes painting and wants to be an artist in the future.",
+   "key": "05c7b9c1",
+   "text": "Joey likes painting and wants to be an artist in the future.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/05c7b9c1.opus",
+   "ps": "ʤˈOi lˈIks pˈAntɪŋ ænd wˈɑnts tə bi ɐn ˈɑɹTɪst ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The school is open from 8:00 a.m. to 5:00 p.m. every weekday.",
+   "key": "19468e2c",
+   "text": "The school is open from eight a.m. to five p.m. every weekday.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/19468e2c.opus",
+   "ps": "ðə skˈul ɪz ˈOpᵊn fɹʌm ˈAt ˌAˈɛm tə fˈIv pˌiˈɛm ˈɛvəɹi wˈikdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "until",
+   "key": "bab5214f",
+   "text": "until.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/bab5214f.opus",
+   "ps": "ˌʌntˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "till",
+   "key": "783a87ce",
+   "text": "till.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/783a87ce.opus",
+   "ps": "tˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They finally found out the truth with the help of the teachers.",
+   "key": "7663e455",
+   "text": "They finally found out the truth with the help of the teachers.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/7663e455.opus",
+   "ps": "ðˌA fˈInᵊli fˈWnd ˈWt ðə tɹˈuθ wɪð ðə hˈɛlp ʌv ðə tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "He lost his way in the park last Sunday.",
+   "key": "58b7b783",
+   "text": "He lost his way in the park last Sunday.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/58b7b783.opus",
+   "ps": "hˌi lˈɔst hɪz wˈA ɪn ðə pˈɑɹk lˈæst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "They decided to travel to the countryside.",
+   "key": "32e43d3f",
+   "text": "They decided to travel to the countryside.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/32e43d3f.opus",
+   "ps": "ðˌA dəsˈIdᵻd tə tɹˈævᵊl tə ðə kˈʌntɹisˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Although it is snowing outside, he still goes for a walk with his dog.",
+   "key": "3d434bbc",
+   "text": "Although it is snowing outside, he still goes for a walk with his dog.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/3d434bbc.opus",
+   "ps": "ɔlðˈO ɪt ɪz snˈOɪŋ ˌWtsˈId , hi stˈɪl ɡˈOz fɔɹ ɐ wˈɔk wɪð hɪz dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Though",
+   "key": "92939712",
+   "text": "Though.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/92939712.opus",
+   "ps": "ðˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Even though",
+   "key": "da607da8",
+   "text": "Even though.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/da607da8.opus",
+   "ps": "ˈivən ðˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "After the storm, the sun shines brightly.",
+   "key": "2ab7ba53",
+   "text": "After the storm, the sun shines brightly.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2ab7ba53.opus",
+   "ps": "ˈæftəɹ ðə stˈɔɹm , ðə sˈʌn ʃˈInz bɹˈItli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Farming isn't easy.",
+   "key": "1d251442",
+   "text": "Farming isn't easy.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/1d251442.opus",
+   "ps": "fˈɑɹmɪŋ ˈɪzᵊnt ˈizi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "It isn't easy to farm.",
+   "key": "cab48764",
+   "text": "It isn't easy to farm.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cab48764.opus",
+   "ps": "ˌɪt ˈɪzᵊnt ˈizi tə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Doing farm work isn't easy.",
+   "key": "5dc59d5c",
+   "text": "Doing farm work isn't easy.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5dc59d5c.opus",
+   "ps": "dˈuɪŋ fˈɑɹm wˈɜɹk ˈɪzᵊnt ˈizi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What did you see?",
+   "key": "5dff28cf",
+   "text": "What did you see?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/5dff28cf.opus",
+   "ps": "wˌʌt dˈɪd ju sˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What have you seen?",
+   "key": "c1ddb7e0",
+   "text": "What have you seen?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/c1ddb7e0.opus",
+   "ps": "wˌʌt hæv ju sˈin ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is he exercising in the park?",
+   "key": "015ca7ca",
+   "text": "Is he exercising in the park?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/015ca7ca.opus",
+   "ps": "ˌɪz hi ˈɛksəɹsˌIzɪŋ ɪn ðə pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is he working out in the park?",
+   "key": "9cf6277c",
+   "text": "Is he working out in the park?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/9cf6277c.opus",
+   "ps": "ˌɪz hi wˈɜɹkɪŋ ˈWt ɪn ðə pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Is he doing exercise in the park?",
+   "key": "0c8d8994",
+   "text": "Is he doing exercise in the park?",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0c8d8994.opus",
+   "ps": "ˌɪz hi dˈuɪŋ ˈɛksəɹsˌIz ɪn ðə pˈɑɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We are on vacation here.",
+   "key": "6d518ebb",
+   "text": "We are on vacation here.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/6d518ebb.opus",
+   "ps": "wˌi ɑɹ ˌɔn vAkˈAʃən hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We are on holiday here.",
+   "key": "de2f53c0",
+   "text": "We are on holiday here.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/de2f53c0.opus",
+   "ps": "wˌi ɑɹ ˌɔn hˈɑlədˌA hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We are spending our vacation here.",
+   "key": "fbb52e66",
+   "text": "We are spending our vacation here.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/fbb52e66.opus",
+   "ps": "wˌi ɑɹ spˈɛndɪŋ ˌWəɹ vAkˈAʃən hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "We are having a vacation here.",
+   "key": "2c8d81be",
+   "text": "We are having a vacation here.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/2c8d81be.opus",
+   "ps": "wˌi ɑɹ hˈævɪŋ ɐ vAkˈAʃən hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "He saw three beautiful swans.",
+   "key": "bb53ded0",
+   "text": "He saw three beautiful swans.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/bb53ded0.opus",
+   "ps": "hˌi sˈɔ θɹˈi bjˈuTəfəl swˈɑnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "He has seen three beautiful swans.",
+   "key": "36b849c6",
+   "text": "He has seen three beautiful swans.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/36b849c6.opus",
+   "ps": "hˌi hæz sˈin θɹˈi bjˈuTəfəl swˈɑnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "They pretended to make clothes.",
+   "key": "96e2452b",
+   "text": "They pretended to make clothes.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/96e2452b.opus",
+   "ps": "ðˌA pɹitˈɛndᵻd tə mˌAk klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "They pretend to make clothes.",
+   "key": "a3a5b290",
+   "text": "They pretend to make clothes.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a3a5b290.opus",
+   "ps": "ðˌA pɹitˈɛnd tə mˌAk klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "They pretended to be making clothes.",
+   "key": "a3432c6d",
+   "text": "They pretended to be making clothes.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/a3432c6d.opus",
+   "ps": "ðˌA pɹitˈɛndᵻd tə bi mˈAkɪŋ klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Many people are rushing to the subway station.",
+   "key": "cde2c264",
+   "text": "Many people are rushing to the subway station.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/cde2c264.opus",
+   "ps": "mˈɛni pˈipᵊl ɑɹ ɹˈʌʃɪŋ tə ðə sˈʌbwˌA stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Many people are hurrying to the subway station.",
+   "key": "40958f72",
+   "text": "Many people are hurrying to the subway station.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/40958f72.opus",
+   "ps": "mˈɛni pˈipᵊl ɑɹ hˈɜɹiɪŋ tə ðə sˈʌbwˌA stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Many people are rushing to the metro station.",
+   "key": "80309a66",
+   "text": "Many people are rushing to the metro station.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/80309a66.opus",
+   "ps": "mˈɛni pˈipᵊl ɑɹ ɹˈʌʃɪŋ tə ðə mˈɛtɹO stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Today we went on a school trip to a farm.",
+   "key": "26afa09f",
+   "text": "Today we went on a school trip to a farm.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/26afa09f.opus",
+   "ps": "tədˈA wi wˈɛnt ˌɔn ɐ skˈul tɹˈɪp tə ɐ fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Today we took a school trip to a farm.",
+   "key": "56e0d82b",
+   "text": "Today we took a school trip to a farm.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/56e0d82b.opus",
+   "ps": "tədˈA wi tˈʊk ɐ skˈul tɹˈɪp tə ɐ fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Today we had a school trip to a farm.",
+   "key": "e2667525",
+   "text": "Today we had a school trip to a farm.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/e2667525.opus",
+   "ps": "tədˈA wi hæd ɐ skˈul tɹˈɪp tə ɐ fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "These things are usually too small to see.",
+   "key": "343a0457",
+   "text": "These things are usually too small to see.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/343a0457.opus",
+   "ps": "ðˌiz θˈɪŋz ɑɹ jˈuʒəwəli tˈu smˈɔl tə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "These things are usually so small that we can't see them.",
+   "key": "b42cd2e2",
+   "text": "These things are usually so small that we can't see them.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b42cd2e2.opus",
+   "ps": "ðˌiz θˈɪŋz ɑɹ jˈuʒəwəli sˌO smˈɔl ðæt wi kˈænt sˈi ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "These things are usually too small to be seen.",
+   "key": "b1447412",
+   "text": "These things are usually too small to be seen.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/b1447412.opus",
+   "ps": "ðˌiz θˈɪŋz ɑɹ jˈuʒəwəli tˈu smˈɔl tə bi sˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "The ground was very wet, so we had to climb slowly.",
+   "key": "dfb4a4cb",
+   "text": "The ground was very wet, so we had to climb slowly.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/dfb4a4cb.opus",
+   "ps": "ðə ɡɹˈWnd wʌz vˈɛɹi wˈɛt , sˌO wi hæd tə klˈIm slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "The ground is very wet, so we have to climb slowly.",
+   "key": "8f663b15",
+   "text": "The ground is very wet, so we have to climb slowly.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/8f663b15.opus",
+   "ps": "ðə ɡɹˈWnd ɪz vˈɛɹi wˈɛt , sˌO wi hæv tə klˈIm slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "The ground was so wet that we had to climb slowly.",
+   "key": "0d006216",
+   "text": "The ground was so wet that we had to climb slowly.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/0d006216.opus",
+   "ps": "ðə ɡɹˈWnd wʌz sˌO wˈɛt ðæt wi hæd tə klˈIm slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Because the ground was very wet, we had to climb slowly.",
+   "key": "f44e9a49",
+   "text": "Because the ground was very wet, we had to climb slowly.",
+   "file": "audio/s/jn-7-eng-b-licheng-fin-2026/f44e9a49.opus",
+   "ps": "bəkˈʌz ðə ɡɹˈWnd wʌz vˈɛɹi wˈɛt , wi hæd tə klˈIm slˈOli ."
   }
  ]
 }
