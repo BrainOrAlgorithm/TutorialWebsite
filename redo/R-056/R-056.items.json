@@ -1,0 +1,153 @@
+{
+ "id": "R-056",
+ "unknown": [
+  "Oli=ˈOli",
+  "happyschool=hˈæpɪskˌul"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "oversee",
+   "pos": "v.",
+   "key": "oversee",
+   "text": "oversee.",
+   "ps": "ˌOvəɹsˈi .",
+   "file": "audio/w/oversee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made up of",
+   "pos": "phr.",
+   "key": "be-made-up-of",
+   "text": "be made up of.",
+   "ps": "bi mˌAd ˈʌp ʌv .",
+   "file": "audio/w/be-made-up-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "me",
+   "pos": "pron.",
+   "key": "me",
+   "text": "me.",
+   "ps": "mˈi .",
+   "file": "audio/w/me.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make zongzi",
+   "pos": "",
+   "key": "make-zongzi",
+   "text": "make zongzi.",
+   "ps": "mˌAk dzˌʊŋdzˈə .",
+   "file": "audio/w/make-zongzi.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They also practise with me - just like how you practice counting or drawing!",
+   "key": "6af828ea",
+   "text": "They also practise with me - just like how you practice counting or drawing!",
+   "file": "audio/s/R-056/6af828ea.opus",
+   "ps": "ðˌA ˈɔlsO pɹˈæktəs wɪð mˌi — ʤˈʌst lˈIk hˌW ju pɹˈæktəs kˈWntɪŋ ɔɹ dɹˈɔɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I picked it because it felt like me: common and easily forgotten.",
+   "key": "f6d39415",
+   "text": "I picked it because it felt like me: common and easily forgotten.",
+   "file": "audio/s/R-056/f6d39415.opus",
+   "ps": "ˌI pˈɪkt ɪt bəkˈʌz ɪt fˈɛlt lˈIk mˌi : kˈɑmən ænd ˈizᵊli fəɹɡˈɑtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Volunteer jobs for students",
+   "key": "34422838",
+   "text": "Passage A. Volunteer jobs for students.",
+   "file": "audio/s/R-056/34422838.opus",
+   "ps": "pˈæsɪʤ ˈA vˌɑləntˈɪɹ ʤˈɑbz fɔɹ stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Baseball became a medal sport in the Olympics in 1992, while softball became a medal sport at the 1996 Summer Olympics.",
+   "key": "91efd259",
+   "text": "Baseball became a medal sport in the Olympics in 1992, while softball became a medal sport at the 1996 Summer Olympics.",
+   "file": "audio/s/R-056/91efd259.opus",
+   "ps": "bˈAsbˌɔl bəkˈAm ɐ mˈɛdᵊl spˈɔɹt ɪn ði əlˈɪmpɪks ɪn nˌIntˈin nˈInti tˈu , wˌIl sˈɔftbˌɔl bəkˈAm ɐ mˈɛdᵊl spˈɔɹt æt ðə nˌIntˈin nˈInti sˈɪks sˈʌməɹ əlˈɪmpɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are two photos of my family.",
+   "key": "f7373f73",
+   "text": "Here are two photos of my family.",
+   "file": "audio/s/R-056/f7373f73.opus",
+   "ps": "hˈɪɹ ɑɹ tˈu fˈOTˌOz ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · Friendly Shandong · Qilu No. 1",
+   "key": "31d59c6c",
+   "text": "A. Friendly Shandong. Qilu number 1.",
+   "file": "audio/s/R-056/31d59c6c.opus",
+   "ps": "ˈA fɹˈɛndli ʃˌɑndˈɔŋ . ʧˌilˈu nˈʌmbəɹ wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it.",
+   "key": "93e367b7",
+   "text": "The most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it.",
+   "file": "audio/s/R-056/93e367b7.opus",
+   "ps": "ðə mˈOst ˈIkˌɛʧɪŋ ɹˈObˌɑt ɪz ˈOli , hˌuz lˈIvli dˈæns mˈuvz ətɹˈækt ɐ ɡɹˈAt nˈʌmbəɹ ʌv vˈɪzəTəɹz ænd mˈɛni ʌv ðˌɛm kˈʌm tə tˈAk fˈOTˌOz wɪð ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All he had was $24 and the bicycle he wanted cost at least $90!",
+   "key": "ed812e89",
+   "text": "All he had was $24 and the bicycle he wanted cost at least $90!",
+   "file": "audio/s/R-056/ed812e89.opus",
+   "ps": "ˈɔl hi hæd wʌz  twˈɛnti fˈɔɹ dˈɑləɹz ænd ðə bˈIsəkəl hi wˈɑntᵻd kˈɔst æt lˈist  nˈInti dˈɑləɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look at this nice photo of my family.",
+   "key": "55ade24d",
+   "text": "Look at this nice photo of my family.",
+   "file": "audio/s/R-056/55ade24d.opus",
+   "ps": "lˈʊk æt ðɪs nˈIs fˈOTˌO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Email Mary at ma.li8@happyschool.com for more information.",
+   "key": "04999425",
+   "text": "Email Mary at ma dot li 8 at happyschool dot com for more information.",
+   "file": "audio/s/R-056/04999425.opus",
+   "ps": "ˈimˌAl mˈɛɹi æt mˈɑ dˈɑt lˈi ˈAt æt hˈæpɪskˌul dˈɑt kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chen Jie: Yes, I watched The Animal World last night and learnt a lot of knowledge.",
+   "key": "3a816e7a",
+   "text": "Chen Jie: Yes, I watched The Animal World last night and learnt a lot of knowledge.",
+   "file": "audio/s/R-056/3a816e7a.opus",
+   "ps": "ʧˈən ʤjˈɛ : jˈɛs , ˌI wˈɑʧt ði ˈænəmᵊl wˈɜɹld lˈæst nˈIt ænd lˈɜɹnt ɐ lˈɑt ʌv nˈɑləʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We'll make zongzi together.",
+   "key": "4c9c5d25",
+   "text": "We'll make zongzi together.",
+   "file": "audio/s/R-056/4c9c5d25.opus",
+   "ps": "wˌil mˌAk dzˌʊŋdzˈə təɡˈɛðəɹ ."
+  }
+ ]
+}
