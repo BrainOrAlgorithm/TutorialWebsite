@@ -1,0 +1,159 @@
+{
+ "id": "R-004",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "banks",
+   "pos": "n.",
+   "key": "banks",
+   "text": "banks.",
+   "ps": "bˈæŋks .",
+   "file": "audio/w/banks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What an",
+   "pos": "adj.",
+   "key": "what-an~9c9bca4e",
+   "text": "What an.",
+   "ps": "wˈʌt ɐn .",
+   "file": "audio/w/what-an~9c9bca4e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be on vacation",
+   "pos": "",
+   "key": "be-on-vacation",
+   "text": "be on vacation.",
+   "ps": "bi ˌɔn vAkˈAʃən .",
+   "file": "audio/w/be-on-vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wear out",
+   "pos": "",
+   "key": "wear-out",
+   "text": "wear out.",
+   "ps": "wˈɛɹ ˈWt .",
+   "file": "audio/w/wear-out.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+   "key": "2743ecce",
+   "text": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+   "file": "audio/s/R-004/2743ecce.opus",
+   "ps": "sˌʌm tˈIɡəɹz lˈɪv ɪn zˈuz , ænd sˈIəntɪsts hˈOp tə tˈiʧ ðɛɹ bˈAbiz hˌW tə lˈɪv ɪn ðə wˈIld əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has snowed a lot in our town recently.",
+   "key": "d84cbf1b",
+   "text": "It has snowed a lot in our town recently.",
+   "file": "audio/s/R-004/d84cbf1b.opus",
+   "ps": "ˌɪt hæz snˈOd ɐ lˈɑt ɪn ˌWəɹ tˈWn ɹˈisᵊntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who did you go to Xueye Lake with?",
+   "key": "87920f68",
+   "text": "Who did you go to Xueye Lake with?",
+   "file": "audio/s/R-004/87920f68.opus",
+   "ps": "hˌu dˈɪd ju ɡˌO tə ʃwˌɛjˈɛ lˈAk wɪð ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dialogue · Showing Mike Around the Campus",
+   "key": "6298feda",
+   "text": "Dialogue. Showing Mike Around the Campus.",
+   "file": "audio/s/R-004/6298feda.opus",
+   "ps": "dˈIəlˌɔɡ . ʃˈOɪŋ mˈIk əɹˈWnd ðə kˈæmpəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage D · Murphy's Law",
+   "key": "2b254a3b",
+   "text": "Passage D. Murphy's Law.",
+   "file": "audio/s/R-004/2b254a3b.opus",
+   "ps": "pˈæsɪʤ dˈi mˈɜɹfiz lˈɔ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Inside lay a warm note from Mom written on a napkin (餐巾纸).",
+   "key": "03158775",
+   "text": "Inside lay a warm note from Mom written on a napkin.",
+   "file": "audio/s/R-004/03158775.opus",
+   "ps": "ɪnsˈId lˈA ɐ wˈɔɹm nˈOt fɹʌm mˈɑm ɹˈɪtᵊn ˌɔn ɐ nˈæpkɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She quickly took a photo before the bird flew away.",
+   "key": "d9fad276",
+   "text": "She quickly took a photo before the bird flew away.",
+   "file": "audio/s/R-004/d9fad276.opus",
+   "ps": "ʃˌi kwˈɪkli tˈʊk ɐ fˈOTˌO bəfˈɔɹ ðə bˈɜɹd flˈu əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keep this old photo in a safe place.",
+   "key": "b9c75f8f",
+   "text": "Keep this old photo in a safe place.",
+   "file": "audio/s/R-004/b9c75f8f.opus",
+   "ps": "kˈip ðɪs ˈOld fˈOTˌO ɪn ɐ sˈAf plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.",
+   "key": "179bcde3",
+   "text": "By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.",
+   "file": "audio/s/R-004/179bcde3.opus",
+   "ps": "bˌI ˈædɪŋ sˈɜɹtᵊn pˈɑɹts ʌv ðə dˌiˌɛnˈA fɹʌm ɡlˈOɪŋ mˈʌʃɹˌumz tə təbˈækO plˈænts , ðə sˈIəntɪsts wɜɹ ˈAbᵊl tə kɹiˈAt plˈænts ðæt kʊd mˌAk ðɛɹ ˈOn lusˈɪfəɹənz jˈuzɪŋ ðɪs ˈæsəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why?",
+   "key": "155fabb2",
+   "text": "\"Why?",
+   "file": "audio/s/R-004/155fabb2.opus",
+   "ps": "“ wˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most importantly, they learn that helping makes the world a warmer place.",
+   "key": "2d586ce3",
+   "text": "Most importantly, they learn that helping makes the world a warmer place.",
+   "file": "audio/s/R-004/2d586ce3.opus",
+   "ps": "mˈOst ɪmpˈɔɹTᵊntli , ðA lˈɜɹn ðæt hˈɛlpɪŋ mˌAks ðə wˈɜɹld ɐ wˈɔɹməɹ plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As an old Chinese saying goes, \"Mind in peace gives you coolness.\"",
+   "key": "d3fd7d0d",
+   "text": "As an old Chinese saying goes, \"Mind in peace gives you coolness.\"",
+   "file": "audio/s/R-004/d3fd7d0d.opus",
+   "ps": "ˌæz ɐn ˈOld ʧˌInˈiz sˈAɪŋ ɡˈOz , “ mˈInd ɪn pˈis ɡˈɪvz ju kˈulnəs . ”"
+  }
+ ]
+}

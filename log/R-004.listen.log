@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1827.58it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 22348.54it/s]
+R-004: 17 clips, 8 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+  seed 4: 9 tried, 0 now pass
+  seed 5: 9 tried, 0 now pass
+  seed 6: 9 tried, 0 now pass
+  seed 7: 9 tried, 0 now pass
+  seed 8: 9 tried, 0 now pass
+LISTEN R-004: clips 17 first 8 other seed 3 left 3
+LEFT w banks | banks. | Next word, banks. / Next Word Banks | b æ ŋ k s | [] 0.0 ['blip']
+LEFT s 2743ecce | Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again. | Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again. | s ʌ m t aɪ ɡ ɚ z l ɪ v ɪ n z uː z æ n d s aɪ ə n t ɪ s t h oʊ p t ə t iː tʃ ð ɛɹ b eɪ b i z h aʊ ɾ ə l ɪ v ɪ n ð ə w aɪ l d ə ɡ ɛ n | [('sˈIəntɪsts', 8, 's', 't', -4.8)] 0.0 []
+LEFT s d84cbf1b | It has snowed a lot in our town recently. | It has snowed a lot in our town recently. | ɪ ɾ ɪ z n oʊ d ɐ l ɑː t ɪ n ɑːɹ t aʊ n ɹ iː s ə n t l i | [('snˈOd', 0, 's', '-', -4.9)] 0.0 []
