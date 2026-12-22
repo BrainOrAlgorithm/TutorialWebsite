@@ -1007,22 +1007,22 @@ window.JINAN_PAPERS.push({
             "options": [
               {
                 "key": "A",
-                "correct": false,
+                "correct": true,
                 "reason": "一定正确：$CE\\parallel DF$ 得 $\\angle CED=\\angle EDF$，全等得 $\\angle EDF=\\angle CDE$，所以 $\\angle CED=\\angle CDE$，$CE=CD$。题目要选“不一定正确”的，所以不选 A。"
               },
               {
                 "key": "B",
-                "correct": false,
+                "correct": true,
                 "reason": "一定正确：$BC=BF$、$DC=DF$，$BD$ 垂直平分 $CF$，四边形 $CDFB$ 的对角线互相垂直，面积 $=\\dfrac12CF\\cdot BD$。不选 B。"
               },
               {
                 "key": "C",
-                "correct": false,
+                "correct": true,
                 "reason": "一定正确：$\\triangle CHB\\sim\\triangle ACB$ 得 $BC^2=BH\\cdot AB=\\dfrac12BG\\cdot AB$，即 $2BC^2=BG\\cdot AB$。不选 C。"
               },
               {
                 "key": "D",
-                "correct": true,
+                "correct": false,
                 "reason": "不一定正确：取 $BC=3$，$AC=4$，$AB=5$，算得 $AG=\\dfrac75$，$BD=3\\sqrt5$，两者不相等。所以选 D。"
               }
             ],

@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "You need to do something with the information.",
-          "zh": "你需要用这些信息去做点什么。"
+          "zh": "你需要对这些信息做点什么。"
         },
         {
           "key": "E",
@@ -5414,7 +5414,7 @@ window.JINAN_PAPERS.push({
               "shy adj. 害羞的"
             ]
           },
-          "stemZh": "第 62 空：更多的书回来时，第一页上都带着______。",
+          "stemZh": "第 62 空：越来越多的书回到书角时，第一页上都多了一条______。",
           "optionsZh": {
             "A": "回复；答复",
             "B": "封面；盖子",

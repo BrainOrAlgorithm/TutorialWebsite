@@ -268,20 +268,41 @@ window.JINAN_PAPERS.push({
             ],
             "idea": "核对四个选项哪些由平移性质必然保证，哪些依赖特殊平移距离。",
             "options": [
-              { "key": "A", "correct": false, "reason": "平移不改变图形的形状和大小，故 $\\triangle ABC \\cong \\triangle DEF$ 一定正确。" },
-              { "key": "B", "correct": false, "reason": "由对应角相等得 $\\angle DEF = \\angle ABC = 90^\\circ$，一定正确。" },
-              { "key": "C", "correct": true, "reason": "$CF$ 是平移距离而 $EC = BC - BE$，只有当 $BE = \\dfrac{1}{2}BC$ 时才有 $EC = CF$，一般不一定成立。" },
-              { "key": "D", "correct": false, "reason": "$B$ 与 $E$、$C$ 与 $F$ 均为对应点，故 $BE = CF$（均等于平移距离），一定正确。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "平移不改变图形的形状和大小，故 $\\triangle ABC \\cong \\triangle DEF$ 一定正确。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "由对应角相等得 $\\angle DEF = \\angle ABC = 90^\\circ$，一定正确。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$CF$ 是平移距离而 $EC = BC - BE$，只有当 $BE = \\dfrac{1}{2}BC$ 时才有 $EC = CF$，一般不一定成立。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "$B$ 与 $E$、$C$ 与 $F$ 均为对应点，故 $BE = CF$（均等于平移距离），一定正确。"
+              }
             ],
             "steps": [
               {
                 "title": "举反例验证 C 不一定成立",
-                "work": ["设 $BC = 5$，向右平移距离 $BE = CF = 4$", "此时 $EC = BC - BE = 5 - 4 = 1 \\ne 4 = CF$"],
+                "work": [
+                  "设 $BC = 5$，向右平移距离 $BE = CF = 4$",
+                  "此时 $EC = BC - BE = 5 - 4 = 1 \\ne 4 = CF$"
+                ],
                 "why": "平移距离可以任意取正数，因此 $EC$ 与 $CF$ 一般不相等。"
               }
             ],
             "check": "由 $BC = EF$ 同减公共段 $EC$ 亦立得 $BE = CF$（D 恒成立），唯独 C 依赖特例 ✓。",
-            "pitfalls": ["审题漏看“不一定”三个字而误选 A/B/D。"],
+            "pitfalls": [
+              "审题漏看“不一定”三个字而误选 A/B/D。"
+            ],
             "summary": "沿底边平移两个三角形记住黄金关系：$BE = CF =$ 平移距离，而重叠段 $EC$ 随平移距离变化。"
           }
         },

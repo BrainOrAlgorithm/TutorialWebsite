@@ -3551,7 +3551,7 @@ window.JINAN_PAPERS.push({
             "D. How long have you been like this?"
           ],
           "answer": "A",
-          "analysis": "**① 空格位置**：对话开头，Kate 打完招呼后的问句，下一句是 Peter 的回答。\n**② 线索**：空后 Peter 答：“I'm working on my project about great inventors. I have to share it in class next week.”（我在做一个关于伟大发明家的课题，下周我得在班上分享。）——用现在进行时说“最近正在做的事”，所以空格应问“你在忙什么”。\n**③ 代入验证**：A 项“What are you doing these days?”（你这些天在忙什么？）What are you doing ↔ I'm working on，时态一致；these days 与“下周要分享的课题”也相符。连读：“嗨，Peter。你这些天在忙什么？”——“我在做一个关于伟大发明家的课题。”\n**④ 排除**：B 项 What's the matter with you?（你怎么了？）——问身体或情绪上的问题，而 Peter 回答的是在做课题；何况 Kate 到下一轮才说 you look worried。C 项 What is your secret to sharing?（你分享的秘诀是什么？）——答句没有讲秘诀。D 项 How long have you been like this?（你这样多久了？）——问持续时间，答句中没有时间。\n**结论**：第 46 处问对方近来在做什么。官方答案：A。",
+          "analysis": "**① 空格位置**：对话开头，Kate 打完招呼后的问句，下一句是 Peter 的回答。\n**② 线索**：空后 Peter 答：“I'm working on my project about great inventors. I have to share it in class next week.”（我在做一个关于伟大发明家的课题，下周我得在班上分享。）——用现在进行时说“最近正在做的事”，所以空格应问“你在忙什么”。\n**③ 代入验证**：A 项“What are you doing these days?”（你这些天在做什么？）What are you doing ↔ I'm working on，时态一致；these days 与“下周要分享的课题”也相符。连读：“嗨，Peter。你这些天在做什么？”——“我在做一个关于伟大发明家的课题。”\n**④ 排除**：B 项 What's the matter with you?（你怎么了？）——问身体或情绪上的问题，而 Peter 回答的是在做课题；何况 Kate 到下一轮才说 you look worried。C 项 What is your secret to sharing?（你分享的秘诀是什么？）——答句没有讲秘诀。D 项 How long have you been like this?（你这样多久了？）——问持续时间，答句中没有时间。\n**结论**：第 46 处问对方近来在做什么。官方答案：A。",
           "knowledgePoint": "补全对话 · 问答对应（现在进行时问近况）",
           "handout": {
             "core": "I'm working on ... ↔ What are you doing these days?（进行时问答对应）。",
@@ -3718,7 +3718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Kate: Hi, Peter. [[46|What are you doing these days?]]",
-          "zh": "Kate：嗨，Peter。你这些天在忙什么？",
+          "zh": "Kate：嗨，Peter。你这些天在做什么？",
           "words": [
             {
               "w": "these days",
@@ -4815,7 +4815,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She may press buttons, and in that [[61|process]], she sometimes ends up [[62|teaching]] me things!",
-          "zh": "她可能会乱按按钮，而在这个过程中，她有时最后反倒教会了我一些东西！",
+          "zh": "她可能会按按钮，而在这个过程中，她有时最后反倒教会了我一些东西！",
           "words": [
             {
               "w": "press",

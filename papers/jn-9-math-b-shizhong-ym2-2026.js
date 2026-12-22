@@ -1034,22 +1034,22 @@ window.JINAN_PAPERS.push({
             "options": [
               {
                 "key": "A",
-                "correct": false,
+                "correct": true,
                 "reason": "由作图得 $\\triangle ABE$ 是等边三角形，$\\angle ABE=60^\\circ$ 一定成立，所以 A 不是答案。"
               },
               {
                 "key": "B",
-                "correct": true,
+                "correct": false,
                 "reason": "由相似可推出 $\\dfrac{EF}{BF}=\\dfrac{CE}{BC}$，它一般不等于 $\\dfrac{BC}{AB}$。反例：$\\angle ABC=90^\\circ$，$AB=\\sqrt3$，$BC=1$ 时，$\\dfrac{EF}{BF}=1$，$\\dfrac{BC}{AB}=\\dfrac{1}{\\sqrt3}$，不相等。所以 B 不一定正确，选 B。"
               },
               {
                 "key": "C",
-                "correct": false,
+                "correct": true,
                 "reason": "$\\triangle AEF\\sim\\triangle ACE$ 得 $AE^2=AF\\cdot AC$，又 $AE=BE$，所以 $BE^2=AF\\cdot AC$ 一定成立，不是答案。"
               },
               {
                 "key": "D",
-                "correct": false,
+                "correct": true,
                 "reason": "可证 $\\angle ACE=60^\\circ=\\angle ACB$，所以 $AC$ 平分 $\\angle BCE$ 一定成立，不是答案。"
               }
             ],

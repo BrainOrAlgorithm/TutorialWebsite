@@ -28,7 +28,7 @@ const strip = (t) => String(t).replace(/<sup>.*?<\/sup>/g, "").replace(/<\/?[a-z
 const katex = require(path.join(ROOT, "vendor/katex/katex.min.js"));
 // 把 $…$ 里只含数字的算式重算一遍；带字母的跳过
 function value(t) {
-  let x = t.replace(/\\(?:text|mathrm|rm)\s*\{[^{}]*\}(?:\^\{?-?\d\}?)?/g, "").replace(/\\[,;:! ]|\\quad|\s|~/g, "").replace(/\\(?:times|cdot)/g, "*").replace(/\\div/g, "/").replace(/\\left|\\right/g, "").replace(/\^\{?\\circ\}?/g, "").replace(/\\%/g, "*0.01");
+  let x = t.replace(/\\(?:text|mathrm|rm)\s*\{[^{}]*\}(?:\^\{?-?\d\}?)?/g, "").replace(/\\[,;:! ]|\\quad|\s|~/g, "").replace(/\\(?:times|cdot)/g, "*").replace(/\\div/g, "/").replace(/\\left|\\right/g, "").replace(/\^\{?\\circ\}?/g, "").replace(/(\d+(?:\.\d+)?)\\%/g, "($1*0.01)").replace(/\\%/g, "*0.01");
   for (let i = 0; i < 4; i++) x = x.replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, "(($1)/($2))");
   x = x.replace(/\^\{([^{}]*)\}/g, "**($1)").replace(/\^(\d)/g, "**$1").replace(/[（]/g, "(").replace(/[）]/g, ")").replace(/(\d|\))\(/g, "$1*(");
   if (!/^[\d.+\-*/()]+$/.test(x) || !/\d/.test(x)) return null;
@@ -69,8 +69,8 @@ for (const f of files) {
       if (norm(x.answer) !== norm(q.answer)) e.push(`${q.num} 答案 ${x.answer} ≠ ${q.answer}`);
       if (x.options) {
         const pick = (v) => x.options.filter((o) => o.correct === v).map((o) => o.key).sort().join("");
-        const neg = /不正确|不恰当|错误的|有误|不符合|不属于|不同的一项|没有语病以外|不相符|不合理|不准确|不能/.test(strip(String(q.stem)));
-        const no = /(?:不正确|不恰当|错误|有误|不符合|不属于|不相符|不合理|不准确|不能[^，。；]{0,24}|不当)(?:的|的一项|的一组)?(?:是|有|为)?[（(\s　]*[)）]?\s*[。.]?\s*$/.test(strip(String(q.stem)).replace(/[*_]/g, "")); // 选“不正确”的题：答案项写 ✗，说得对的几项写 ✓
+        const neg = /不正确|不恰当|错误的|有误|不符合|不属于|不同的一项|没有语病以外|不相符|不合理|不准确|不能|不可能|不适合|无法|不一定|不成立|不匹配|不构成|(?<!但)不是|无关|不受|不做功|算错/.test(strip(String(q.stem)));
+        const no = /(?:不正确|不恰当|错误|有误|不符合|不属于|不相符|不合理|不准确|不能[^，。；]{0,24}|(?:不可能|不适合|无法|不属于|不符合)[^，。；]{0,30}|(?:不一定|不构成|不受|(?<!但)不是)[^，。；]{0,16}|不成立|不匹配|无关|不做功的过程|不当)(?:的|的一项|的一组)?(?:是|有|为)?[（(\s　)）。.：:]*$/.test(String(q.stem).replace(/<\/?[a-zA-Z][^>]*>/g, "").replace(/[*_“”]/g, "")); // 选“不正确”的题：答案项写 ✗，说得对的几项写 ✓
         if (no && norm(q.answer) === pick(true)) e.push(`${q.num} ✓✗ 标反了：✓ 表示这一项说得对，本题要选的是说错的那一项`);
         if (x.options.length !== q.options.length) e.push(`${q.num} 选项数不符`);
         if (norm(q.answer) !== pick(true) && !(neg && norm(q.answer) === pick(false))) e.push(`${q.num} 逐项判断与答案不一致`);

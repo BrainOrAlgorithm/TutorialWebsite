@@ -233,10 +233,26 @@ window.JINAN_PAPERS.push({
             ],
             "idea": "结合第 $4$ 题图可知点 $D$ 在直角边 $AC$ 上（原卷文字“边 $BC$”为“边 $AC$”的笔误），$BC\\perp AC$，利用“垂线段最短”得出 $BD\\ge BC=3$，即可锁定唯一不可能的值。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$2<3$，违背 $BD\\ge BC=3$，因此 $BD$ 的长度不可能是 $2$，符合题意。" },
-              { "key": "B", "correct": false, "reason": "$4>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $4$。" },
-              { "key": "C", "correct": false, "reason": "$6>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $6$。" },
-              { "key": "D", "correct": false, "reason": "$8>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $8$。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$2<3$，违背 $BD\\ge BC=3$，因此 $BD$ 的长度不可能是 $2$，符合题意。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "$4>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $4$。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "$6>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $6$。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "$8>3$，当边 $AC$ 足够长时 $BD$ 可以取到 $8$。"
+              }
             ],
             "steps": [
               {
@@ -250,7 +266,9 @@ window.JINAN_PAPERS.push({
               }
             ],
             "check": "当 $D$ 与 $C$ 重合时 $BD=3$；当 $D$ 向 $A$ 移动时 $BD$ 严格大于 $3$，永远不可能等于 $2$ ✓。",
-            "pitfalls": ["未结合图形审题而纠结于原卷题干笔误；遇到类似情况结合图形和唯一选项结构可迅速确认。"],
+            "pitfalls": [
+              "未结合图形审题而纠结于原卷题干笔误；遇到类似情况结合图形和唯一选项结构可迅速确认。"
+            ],
             "summary": "见到“直角三角形 + 另一直角边上动点 + 长度不可能”立刻条件反射“垂线段最短 ⇒ $BD\\ge BC$”！"
           }
         },

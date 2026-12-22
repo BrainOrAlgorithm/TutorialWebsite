@@ -719,22 +719,22 @@ window.JINAN_PAPERS.push({
             "options": [
               {
                 "key": "A",
-                "correct": false,
+                "correct": true,
                 "reason": "$a=0$ 时方程为 $-2x+\\dfrac14=0$，解得 $x=\\dfrac18$，有解，所以 $a$ 可以是 $0$。"
               },
               {
                 "key": "B",
-                "correct": false,
+                "correct": true,
                 "reason": "$a=2$ 时 $\\Delta=4-2=2>0$，有两个不相等的实数根，所以 $a$ 可以是 $2$。"
               },
               {
                 "key": "C",
-                "correct": false,
+                "correct": true,
                 "reason": "$a=4$ 时 $\\Delta=4-4=0$，有两个相等的实数根 $x_1=x_2=\\dfrac14$，所以 $a$ 可以是 $4$。"
               },
               {
                 "key": "D",
-                "correct": true,
+                "correct": false,
                 "reason": "$a=6$ 时 $\\Delta=4-6=-2<0$，方程没有实数根，所以 $a$ 不可能是 $6$。"
               }
             ],

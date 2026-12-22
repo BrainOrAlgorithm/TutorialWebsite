@@ -193,10 +193,26 @@ window.JINAN_PAPERS.push({
             ],
             "idea": "检验每一项两边所加、所乘的数是否恒正或恒负，特别警惕含字母的 $x^2$ 在 $x=0$ 时等于 $0$。",
             "options": [
-              { "key": "A", "correct": false, "reason": "由 $a<b$ 两边同加 $8$，不等号方向不变，恒有 $a+8<b+8$。" },
-              { "key": "B", "correct": false, "reason": "由 $a<b$ 两边同乘 $-1$ 得 $-a>-b$，再加 $4$ 得 $4-a>4-b$，恒成立。" },
-              { "key": "C", "correct": false, "reason": "由 $a<b$ 两边同乘正数 $5$，不等号方向不变，恒有 $5a<5b$。" },
-              { "key": "D", "correct": true, "reason": "未限定 $x\\ne 0$：当 $x=0$ 时 $x^2=0$，此时 $ax^2=0=bx^2$，故 $ax^2<bx^2$ **不一定成立**。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "由 $a<b$ 两边同加 $8$，不等号方向不变，恒有 $a+8<b+8$。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "由 $a<b$ 两边同乘 $-1$ 得 $-a>-b$，再加 $4$ 得 $4-a>4-b$，恒成立。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "由 $a<b$ 两边同乘正数 $5$，不等号方向不变，恒有 $5a<5b$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "未限定 $x\\ne 0$：当 $x=0$ 时 $x^2=0$，此时 $ax^2=0=bx^2$，故 $ax^2<bx^2$ **不一定成立**。"
+              }
             ],
             "steps": [
               {
@@ -209,7 +225,9 @@ window.JINAN_PAPERS.push({
               }
             ],
             "check": "对照 A、B、C 三项对任意实数 $a<b$ 均无反例，唯一存在反例 $x=0$ 的只有 D ✓。",
-            "pitfalls": ["习惯性认为 $x^2>0$，忽略 $x=0$ 时 $x^2=0$ 的临界情况。"],
+            "pitfalls": [
+              "习惯性认为 $x^2>0$，忽略 $x=0$ 时 $x^2=0$ 的临界情况。"
+            ],
             "summary": "见到不等式两边同乘 $x^2$、$|x|$、$c^2$，立刻警觉“等于 $0$”这个头号命题陷阱！"
           }
         },

@@ -4493,7 +4493,7 @@ window.JINAN_PAPERS.push({
               "called adj. 名叫……的"
             ]
           },
-          "stemZh": "第 55 空：在博物馆里，有一件名为 Shevegen Sands 的______。",
+          "stemZh": "第 55 空：在博物馆里，有一幅名叫《Shevegen Sands》的______。",
           "optionsZh": {
             "A": "海报",
             "B": "模型",

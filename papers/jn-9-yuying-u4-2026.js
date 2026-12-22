@@ -4537,7 +4537,7 @@ window.JINAN_PAPERS.push({
               "series 系列"
             ]
           },
-          "stemZh": "第 51 空：她凭借自己的 TikTok 系列视频“Becoming Chinese”获得了全世界的______。",
+          "stemZh": "第 51 空：她凭借自己的 TikTok 系列视频“Becoming Chinese”引起了全世界的______。",
           "optionsZh": {
             "A": "机会",
             "B": "信任",
@@ -4957,7 +4957,7 @@ window.JINAN_PAPERS.push({
               "Spring Festival 春节"
             ]
           },
-          "stemZh": "第 61 空：她想给儿媳送一个红包，来表达她最好的______。",
+          "stemZh": "第 61 空：她想给儿媳送一个红包，来表达自己最美好的______。",
           "optionsZh": {
             "A": "赞扬；表扬",
             "B": "祝愿；祝福（wish 的复数）",

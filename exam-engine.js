@@ -95,6 +95,7 @@
     }).join("").replace(/＜/g, "&lt;").replace(/＞/g, "&gt;");
   }
   function plainVars(t, sub) {
+      if (sub === "数学") t = t.replace(/([a-z])\u0304/g, "\u0010$1\u0011"); // 平均数 x̄：横线要压在字母上，交给公式去画
       if (sub === "数学") {
         t = t.replace(/(^|[^\w√)\]²³⁴°′π.\/⁰¹⁻])(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(\d*√\d+|\d{1,4}[a-z]?[²³⁴]?|[a-zπ][²³⁴]?))\/(?:\(([^()（）/\u4e00-\u9fff]{1,14})\)|(√\d+|\d{1,4}))(?![\w√(\/²³⁴π]|\.\d)/g, (m, a, n1, n2, d1, d2) => (n2 && d2 && +n2 > 1900 && +d2 <= 31 ? m : `${a}\u0001${n1 || n2}\u0002${d1 || d2}\u0003`));
       }
@@ -104,13 +105,13 @@
           if (NOT_VAR.has(v)) return m;
           if (/^(?:a[mnt]|[bm]y)$/.test(v) && !/[=+\-−–×<>＜＞≤≥≠^²³(（]\s*\d*$/.test(before) && !/^\s*[=+\-−–²³<>＜＞≤≥≠]/.test(rest)) return m; // kx、ab 这类字母相乘也排斜体；am、by 等像单词的，旁边有运算符号才算。cm、km 是单位，不在名单里
           if (optTalk && /^[A-D]$/.test(v)) return m;
-          if (/^[A-H]$/.test(v) && (/(?:选|项|答案|答)[：:\s]*$/.test(before) || /^\s*(?:[.．、]|选?项|正确|错误|符合|不符|[：:])/.test(rest))) return m;
+          if (/^[A-H]$/.test(v) && (/(?:选|项|答案|答|图)[：:\s]*$/.test(before) || /^\s*(?:[.．、]|选?项|正确|错误|符合|不符|[：:])/.test(rest))) return m;
           if (/^[mgstlhkL]$/.test(v) && /\d\s?$/.test(before) && !/^\s*[\d²³+\-−=×÷<>≤≥),，]/.test(rest)) return m;
           return `${a}\u0004${v}\u0005`;
         });
       }
       if (sub === "数学") t = t.replace(/(^|[^\w\u0004])(?:\u0004)?S(?:\u0005)?_?(△|平行四边形|四边形|矩形|菱形|正方形|梯形|扇形|阴影|▱)(\u0004?[A-Z]{0,6}\u0005?)/g, (m, a, k, v) => `${a}\u0004S\u0005\u000e${k}${v}\u000f`); // 面积 S△ABC：右边是下标
-      return t.replace(/\u000e/g, "<sub>").replace(/\u000f/g, "</sub>").replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>");
+      return t.replace(/\u000e/g, "<sub>").replace(/\u000f/g, "</sub>").replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>").replace(/\u0010(?:<var>)?([a-z])(?:<\/var>)?\u0011/g, '<span class="mx" data-tex="\\bar{$1}">$1\u0304</span>');
   }
 
   function escapeHTML(str) {
@@ -243,6 +244,20 @@
     });
     return katexLoading;
   }
+  // 排公式之前：方程组里有分数时把行距拉开；很长的一串数、很长的方括号允许在逗号、加号处换行
+  function roomy(x) {
+    if (/\\begin\{(?:cases|aligned|array)/.test(x)) return /\\[dt]?frac/.test(x) ? x.replace(/\\\\(?!\[)/g, "\\\\[.6em]") : x;
+    if (x.length < 32) return x;
+    x = x.replace(/\\left([[(])((?:(?!\\left|\\right|frac).)*)\\right([\])])/g, (m, a, c, b) => (c.length > 30 ? `\\bigl${a}${c}\\bigr${b}` : m));
+    let d = 0, o = "";
+    for (let i = 0; i < x.length; i++) {
+      const c = x[i], cmd = c === "\\" && /^\\(?:left|right|[a-zA-Z]+|.)/.exec(x.slice(i))[0];
+      if (cmd) { if (cmd === "\\left") d++; else if (cmd === "\\right") d--; o += cmd; i += cmd.length - 1; continue; }
+      if (/[{([]/.test(c)) d++; else if (/[})\]]/.test(c)) d--;
+      o += c === "," && d === 0 ? ",\\allowbreak " : c;
+    }
+    return o;
+  }
   function typesetMath(root) {
     const els = (root || document).querySelectorAll(".mx:not(.mx-done)");
     if (!els.length) return;
@@ -250,7 +265,7 @@
       els.forEach((el) => {
         if (el.classList.contains("mx-done")) return;
         try {
-          window.katex.render(el.getAttribute("data-tex") || "", el, {
+          window.katex.render(roomy(el.getAttribute("data-tex") || ""), el, {
             throwOnError: false, strict: "ignore", displayMode: el.classList.contains("mx-display"), macros: { ...KATEX_MACROS }
           });
         } catch (e) { /* 保留原始文本 */ }
@@ -270,9 +285,11 @@
       const k = el.querySelector(".katex:not(.is-wide)"), box = el.closest("p, dd, dt, li, h5, .ms-line, .x-stem, .x-opt-t, .x-ans, div");
       if (!k || !box) return;
       const lim = box.getBoundingClientRect().right + 1;
-      if ([...k.querySelectorAll(".base")].some((x) => x.getBoundingClientRect().right > lim)) wide.push(k);
+      let over = 0; k.querySelectorAll(".base").forEach((x) => { const r = x.getBoundingClientRect(); if (r.right > lim) over = Math.max(over, r.width / (lim - 2 - box.getBoundingClientRect().left)); });
+      if (over) wide.push([k, over]);
     });
-    wide.forEach((k) => k.classList.add("is-wide"));
+    // 只长一点点的，字缩小一点就放得下；长得多的才左右滑动
+    wide.forEach(([k, over]) => (over < 1.22 ? (k.style.fontSize = (1.1 / Math.max(over, 1) * 0.985).toFixed(3) + "em") : k.classList.add("is-wide")));
   }
   // 公式字体到位后宽度会变，再量一次
   if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", () => markWide(document.querySelectorAll(".mx-done")));
@@ -1324,7 +1341,7 @@
     const listenOnly = isListeningNoScript(sec);
     const pend = isAnswerPending(q);
     const userVal = String(engineState.answers[key] || "").trim();
-    const ansVis = getAnswerVisualId(engineState.paper, sec, q);
+    const ansVis = q.solution && (q.solution.figures || []).length ? "" : getAnswerVisualId(engineState.paper, sec, q); // 精讲里有新画的图解，就不再放旧的参考图
     const en = subjectNow() === "英语" && window.QCEn && q.analysis && !q.solution && !listenOnly && !pend;
     const enBank = en && sec.optionBank && sec.optionBank.length ? sec.optionBank : q.options || [], enOpt = en && /^[A-G]$/.test(String(q.answer || "").trim()) && enBank.find((o) => getOptionLetter(o) === String(q.answer).trim()), enZh = enOpt && ((q.optionsZh || {})[String(q.answer).trim()] || ((sec.sharedOptions || []).find((o) => o && o.key === String(q.answer).trim()) || {}).zh);
     const row = (k, body, cls) => `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>`;

@@ -594,22 +594,22 @@ window.JINAN_PAPERS.push({
             "options": [
               {
                 "key": "A",
-                "correct": false,
+                "correct": true,
                 "reason": "两边同时加上 $n$，由等式的性质 1，一定成立，不符合题意。"
               },
               {
                 "key": "B",
-                "correct": false,
+                "correct": true,
                 "reason": "由 $x=y$ 得 $y=x$，两边同时减去 $m$ 得 $y-m=x-m$，由等式的性质 1，一定成立，不符合题意。"
               },
               {
                 "key": "C",
-                "correct": false,
+                "correct": true,
                 "reason": "两边同时乘 $b$，由等式的性质 2，乘任何数（包括 $0$）都成立，不符合题意。"
               },
               {
                 "key": "D",
-                "correct": true,
+                "correct": false,
                 "reason": "两边同时除以 $a$，要求 $a\\ne0$，但题目没有这个条件；当 $a=0$ 时 $\\dfrac x0$、$\\dfrac y0$ 都没有意义，所以不一定成立，符合题意。"
               }
             ],
