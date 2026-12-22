@@ -1,0 +1,627 @@
+{
+ "id": "W-074",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Xueye Lake",
+   "pos": "",
+   "key": "xueye-lake~482c19f6",
+   "text": "Xueye Lake.",
+   "ps": "ʃwˌɛjˈɛ lˈAk .",
+   "file": "audio/w/xueye-lake~482c19f6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yard",
+   "pos": "n.",
+   "key": "yard",
+   "text": "yard.",
+   "ps": "jˈɑɹd .",
+   "file": "audio/w/yard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yard",
+   "pos": "",
+   "key": "yard",
+   "text": "yard.",
+   "ps": "jˈɑɹd .",
+   "file": "audio/w/yard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yard sale",
+   "pos": "phr.",
+   "key": "yard-sale",
+   "text": "yard sale.",
+   "ps": "jˈɑɹd sˈAl .",
+   "file": "audio/w/yard-sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yard sale",
+   "pos": "",
+   "key": "yard-sale",
+   "text": "yard sale.",
+   "ps": "jˈɑɹd sˈAl .",
+   "file": "audio/w/yard-sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yards",
+   "pos": "n.",
+   "key": "yards",
+   "text": "yards.",
+   "ps": "jˈɑɹdz .",
+   "file": "audio/w/yards.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yawn",
+   "pos": "v.",
+   "key": "yawn",
+   "text": "yawn.",
+   "ps": "jˈɔn .",
+   "file": "audio/w/yawn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year",
+   "pos": "n.",
+   "key": "year",
+   "text": "year.",
+   "ps": "jˈɪɹ .",
+   "file": "audio/w/year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year after year",
+   "pos": "phr.",
+   "key": "year-after-year",
+   "text": "year after year.",
+   "ps": "jˈɪɹ ˈæftəɹ jˈɪɹ .",
+   "file": "audio/w/year-after-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year after year",
+   "pos": "",
+   "key": "year-after-year",
+   "text": "year after year.",
+   "ps": "jˈɪɹ ˈæftəɹ jˈɪɹ .",
+   "file": "audio/w/year-after-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year-long",
+   "pos": "adj.",
+   "key": "year-long~a48700bd",
+   "text": "year-long.",
+   "ps": "jˌɪɹlˈɔŋ .",
+   "file": "audio/w/year-long~a48700bd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "…-year-old",
+   "pos": "adj.",
+   "key": "year-old~39226a83",
+   "text": "...-year-old.",
+   "ps": ". . . jˌɪɹˈOld .",
+   "file": "audio/w/year-old~39226a83.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yearly",
+   "pos": "adj.",
+   "key": "yearly",
+   "text": "yearly.",
+   "ps": "jˈɪɹli .",
+   "file": "audio/w/yearly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yearly",
+   "pos": "",
+   "key": "yearly",
+   "text": "yearly.",
+   "ps": "jˈɪɹli .",
+   "file": "audio/w/yearly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "years",
+   "pos": "n.",
+   "key": "years",
+   "text": "years.",
+   "ps": "jˈɪɹz .",
+   "file": "audio/w/years.opus"
+  },
+  {
+   "kind": "w",
+   "w": "... years old",
+   "pos": "phr.",
+   "key": "years-old~1ebba136",
+   "text": "something years old.",
+   "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
+   "file": "audio/w/years-old~1ebba136.opus"
+  },
+  {
+   "kind": "w",
+   "w": "... years old ……",
+   "pos": "",
+   "key": "years-old~74a7e2e2",
+   "text": "something years old.",
+   "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
+   "file": "audio/w/years-old~74a7e2e2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "… years old",
+   "pos": "phr.",
+   "key": "years-old~7e7f907c",
+   "text": "something years old.",
+   "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
+   "file": "audio/w/years-old~7e7f907c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "… years old ……",
+   "pos": "",
+   "key": "years-old~ffd138fc",
+   "text": "something years old.",
+   "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
+   "file": "audio/w/years-old~ffd138fc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "years old",
+   "pos": "phr.",
+   "key": "years-old",
+   "text": "years old.",
+   "ps": "jˈɪɹz ˈOld .",
+   "file": "audio/w/years-old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yellow",
+   "pos": "adj.",
+   "key": "yellow",
+   "text": "yellow.",
+   "ps": "jˈɛlO .",
+   "file": "audio/w/yellow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yesterday",
+   "pos": "",
+   "key": "yesterday",
+   "text": "yesterday.",
+   "ps": "jˈɛstəɹdˌA .",
+   "file": "audio/w/yesterday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yesterday",
+   "pos": "adv.",
+   "key": "yesterday",
+   "text": "yesterday.",
+   "ps": "jˈɛstəɹdˌA .",
+   "file": "audio/w/yesterday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yet",
+   "pos": "adv.",
+   "key": "yet",
+   "text": "yet.",
+   "ps": "jˈɛt .",
+   "file": "audio/w/yet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yet",
+   "pos": "conj.",
+   "key": "yet",
+   "text": "yet.",
+   "ps": "jˈɛt .",
+   "file": "audio/w/yet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yet",
+   "pos": "",
+   "key": "yet",
+   "text": "yet.",
+   "ps": "jˈɛt .",
+   "file": "audio/w/yet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yield",
+   "pos": "n.",
+   "key": "yield",
+   "text": "yield.",
+   "ps": "jˈild .",
+   "file": "audio/w/yield.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yoga",
+   "pos": "n.",
+   "key": "yoga",
+   "text": "yoga.",
+   "ps": "jˈOɡə .",
+   "file": "audio/w/yoga.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yogurt",
+   "pos": "n.",
+   "key": "yogurt",
+   "text": "yogurt.",
+   "ps": "jˈOɡəɹt .",
+   "file": "audio/w/yogurt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yogurt",
+   "pos": "",
+   "key": "yogurt",
+   "text": "yogurt.",
+   "ps": "jˈOɡəɹt .",
+   "file": "audio/w/yogurt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you",
+   "pos": "pron.",
+   "key": "you",
+   "text": "you.",
+   "ps": "ju .",
+   "file": "audio/w/you.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You are welcome.",
+   "pos": "phr.",
+   "key": "you-are-welcome~d6a22a18",
+   "text": "You are welcome.",
+   "ps": "jˌu ɑɹ wˈɛlkəm .",
+   "file": "audio/w/you-are-welcome~d6a22a18.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You are welcome.",
+   "pos": "",
+   "key": "you-are-welcome~d6a22a18",
+   "text": "You are welcome.",
+   "ps": "jˌu ɑɹ wˈɛlkəm .",
+   "file": "audio/w/you-are-welcome~d6a22a18.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you are welcome",
+   "pos": "phr.",
+   "key": "you-are-welcome",
+   "text": "you are welcome.",
+   "ps": "ju ɑɹ wˈɛlkəm .",
+   "file": "audio/w/you-are-welcome.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you'd better",
+   "pos": "phr.",
+   "key": "you-d-better~28dbf317",
+   "text": "you'd better.",
+   "ps": "jud bˈɛTəɹ .",
+   "file": "audio/w/you-d-better~28dbf317.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You'd better do sth",
+   "pos": "phr.",
+   "key": "you-d-better-do-sth~05b5e269",
+   "text": "You'd better do something.",
+   "ps": "jˌud bˈɛTəɹ dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/you-d-better-do-sth~05b5e269.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You're welcome.",
+   "pos": "phr.",
+   "key": "you-re-welcome~11e9ed12",
+   "text": "You're welcome.",
+   "ps": "jˌʊɹ wˈɛlkəm .",
+   "file": "audio/w/you-re-welcome~11e9ed12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You're welcome.",
+   "pos": "",
+   "key": "you-re-welcome~11e9ed12",
+   "text": "You're welcome.",
+   "ps": "jˌʊɹ wˈɛlkəm .",
+   "file": "audio/w/you-re-welcome~11e9ed12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young",
+   "pos": "adj.",
+   "key": "young",
+   "text": "young.",
+   "ps": "jˈʌŋ .",
+   "file": "audio/w/young.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young",
+   "pos": "n.",
+   "key": "young",
+   "text": "young.",
+   "ps": "jˈʌŋ .",
+   "file": "audio/w/young.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young at heart",
+   "pos": "phr.",
+   "key": "young-at-heart",
+   "text": "young at heart.",
+   "ps": "jˈʌŋ æt hˈɑɹt .",
+   "file": "audio/w/young-at-heart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young at heart",
+   "pos": "",
+   "key": "young-at-heart",
+   "text": "young at heart.",
+   "ps": "jˈʌŋ æt hˈɑɹt .",
+   "file": "audio/w/young-at-heart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young tree",
+   "pos": "phr.",
+   "key": "young-tree",
+   "text": "young tree.",
+   "ps": "jˈʌŋ tɹˈi .",
+   "file": "audio/w/young-tree.opus"
+  },
+  {
+   "kind": "w",
+   "w": "younger brother",
+   "pos": "phr.",
+   "key": "younger-brother",
+   "text": "younger brother.",
+   "ps": "jˈʌŋɡəɹ bɹˈʌðəɹ .",
+   "file": "audio/w/younger-brother.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youngster",
+   "pos": "n.",
+   "key": "youngster",
+   "text": "youngster.",
+   "ps": "jˈʌŋstəɹ .",
+   "file": "audio/w/youngster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your",
+   "pos": "pron.",
+   "key": "your",
+   "text": "your.",
+   "ps": "jʊɹ .",
+   "file": "audio/w/your.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your",
+   "pos": "",
+   "key": "your",
+   "text": "your.",
+   "ps": "jʊɹ .",
+   "file": "audio/w/your.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your own",
+   "pos": "phr.",
+   "key": "your-own",
+   "text": "your own.",
+   "ps": "jʊɹ ˈOn .",
+   "file": "audio/w/your-own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yours",
+   "pos": "",
+   "key": "yours",
+   "text": "yours.",
+   "ps": "jˈɔɹz .",
+   "file": "audio/w/yours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yours",
+   "pos": "pron.",
+   "key": "yours",
+   "text": "yours.",
+   "ps": "jˈɔɹz .",
+   "file": "audio/w/yours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Yours sincerely",
+   "pos": "phr.",
+   "key": "yours-sincerely~00763683",
+   "text": "Yours sincerely.",
+   "ps": "jˈɔɹz sɪnsˈɪɹli .",
+   "file": "audio/w/yours-sincerely~00763683.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Yours sincerely",
+   "pos": "",
+   "key": "yours-sincerely~00763683",
+   "text": "Yours sincerely.",
+   "ps": "jˈɔɹz sɪnsˈɪɹli .",
+   "file": "audio/w/yours-sincerely~00763683.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yourself",
+   "pos": "pron.",
+   "key": "yourself",
+   "text": "yourself.",
+   "ps": "jəɹsˈɛlf .",
+   "file": "audio/w/yourself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yourselves",
+   "pos": "pron.",
+   "key": "yourselves",
+   "text": "yourselves.",
+   "ps": "jɔɹsˈɛlvz .",
+   "file": "audio/w/yourselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youth",
+   "pos": "n.",
+   "key": "youth",
+   "text": "youth.",
+   "ps": "jˈuθ .",
+   "file": "audio/w/youth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youth",
+   "pos": "",
+   "key": "youth",
+   "text": "youth.",
+   "ps": "jˈuθ .",
+   "file": "audio/w/youth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yuan",
+   "pos": "n.",
+   "key": "yuan",
+   "text": "yuan.",
+   "ps": "juˈɑn .",
+   "file": "audio/w/yuan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zebra line",
+   "pos": "phr.",
+   "key": "zebra-line",
+   "text": "zebra line.",
+   "ps": "zˈibɹə lˈIn .",
+   "file": "audio/w/zebra-line.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zebra line",
+   "pos": "",
+   "key": "zebra-line",
+   "text": "zebra line.",
+   "ps": "zˈibɹə lˈIn .",
+   "file": "audio/w/zebra-line.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Zisha art",
+   "pos": "",
+   "key": "zisha-art~245411eb",
+   "text": "Zisha art.",
+   "ps": "dzˌəʃˈɑ ˈɑɹt .",
+   "file": "audio/w/zisha-art~245411eb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zodiac",
+   "pos": "n.",
+   "key": "zodiac",
+   "text": "zodiac.",
+   "ps": "zˈOdiˌæk .",
+   "file": "audio/w/zodiac.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zodiac",
+   "pos": "",
+   "key": "zodiac",
+   "text": "zodiac.",
+   "ps": "zˈOdiˌæk .",
+   "file": "audio/w/zodiac.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zombie",
+   "pos": "n.",
+   "key": "zombie",
+   "text": "zombie.",
+   "ps": "zˈɑmbi .",
+   "file": "audio/w/zombie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zone",
+   "pos": "n.",
+   "key": "zone",
+   "text": "zone.",
+   "ps": "zˈOn .",
+   "file": "audio/w/zone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zongzi",
+   "pos": "n.",
+   "key": "zongzi",
+   "text": "zongzi.",
+   "ps": "dzˌʊŋdzˈə .",
+   "file": "audio/w/zongzi.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zoo",
+   "pos": "n.",
+   "key": "zoo",
+   "text": "zoo.",
+   "ps": "zˈu .",
+   "file": "audio/w/zoo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zoo",
+   "pos": "",
+   "key": "zoo",
+   "text": "zoo.",
+   "ps": "zˈu .",
+   "file": "audio/w/zoo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zookeeper",
+   "pos": "n.",
+   "key": "zookeeper",
+   "text": "zookeeper.",
+   "ps": "zˈukˌipəɹ .",
+   "file": "audio/w/zookeeper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zookeeper",
+   "pos": "",
+   "key": "zookeeper",
+   "text": "zookeeper.",
+   "ps": "zˈukˌipəɹ .",
+   "file": "audio/w/zookeeper.opus"
+  }
+ ]
+}

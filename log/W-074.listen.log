@@ -1,0 +1,9 @@
+W-074: 49 clips, 45 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN W-074: clips 49 first 45 other seed 0 left 4
+LEFT w xueye-lake~482c19f6 | Xueye Lake. | Next word, Shueya Lake. / Next word, Shwelek. | 0.667 []
+LEFT w yours-sincerely~00763683 | Yours sincerely. | Next word, you're sincerely. / Next Word Yours Sincerely | 0.0 []
+LEFT w yuan | yuan. | Next word, you won. / Next word. Yuan. | 0.0 []
+LEFT w zongzi | zongzi. | Next word, zong za. / Next word, zunze. | 0.2 []
