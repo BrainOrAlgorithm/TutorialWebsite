@@ -1,0 +1,143 @@
+{
+ "id": "R-093",
+ "unknown": [
+  "Sakorsky=sækˈɔɹski"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "think of ... as ...",
+   "pos": "",
+   "key": "think-of-as~f0600e44",
+   "text": "think of something as something.",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/think-of-as~f0600e44.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see ... as",
+   "pos": "phr.",
+   "key": "see-as~96e970ee",
+   "text": "see something as something.",
+   "ps": "sˈi sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-as~96e970ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for a while",
+   "pos": "",
+   "key": "for-a-while",
+   "text": "for a while.",
+   "ps": "fɔɹ ɐ wˈIl .",
+   "file": "audio/w/for-a-while.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the latter",
+   "pos": "n.",
+   "key": "the-latter",
+   "text": "the latter.",
+   "ps": "ðə lˈæTəɹ .",
+   "file": "audio/w/the-latter.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, she is more outgoing than me, while I am quieter and better at drawing.",
+   "key": "31d85920",
+   "text": "However, she is more outgoing than me, while I am quieter and better at drawing.",
+   "file": "audio/s/R-093/31d85920.opus",
+   "ps": "hWˈɛvəɹ , ʃi ɪz mˈɔɹ ˈWtɡˌOɪŋ ðən mˌi , wˌIl ˌI ɐm kwˈIəTəɹ ænd bˈɛTəɹ æt dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A panda is eating bamboo.",
+   "key": "013ff2fc",
+   "text": "A panda is eating bamboo.",
+   "file": "audio/s/R-093/013ff2fc.opus",
+   "ps": "ɐ pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The teacher told us when to hand in our photos.",
+   "key": "16f23c3f",
+   "text": "The teacher told us when to hand in our photos.",
+   "file": "audio/s/R-093/16f23c3f.opus",
+   "ps": "ðə tˈiʧəɹ tˈOld ˌʌs wˌɛn tə hˈænd ˈɪn ˌWəɹ fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everyone cheered and took photos to record the wonderful moment.",
+   "key": "fa47eb54",
+   "text": "Everyone cheered and took photos to record the wonderful moment.",
+   "file": "audio/s/R-093/fa47eb54.opus",
+   "ps": "ˈɛvɹiwən ʧˈɪɹd ænd tˈʊk fˈOTˌOz tə ɹəkˈɔɹd ðə wˈʌndəɹfᵊl mˈOmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 1999, Sakorsky was working as a teacher in Luoyang, Henan Province.",
+   "key": "01140556",
+   "text": "In 1999, Sakorsky was working as a teacher in Luoyang, Henan Province.",
+   "file": "audio/s/R-093/01140556.opus",
+   "ps": "ɪn nˌIntˈin nˈInti nˈIn , sækˈɔɹski wʌz wˈɜɹkɪŋ æz ɐ tˈiʧəɹ ɪn lwˌɔjˈɑŋ , hənˈɑn pɹˈɑvᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells (细胞) in hair roots die.",
+   "key": "9d5996a7",
+   "text": "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells in hair roots die.",
+   "file": "audio/s/R-093/9d5996a7.opus",
+   "ps": "bˌʌt sˈIəntɪsts æt wˈɛstlˌAk jˌunəvˈɜɹsəTi ɪn ʧˈInə fˈWnd ðæt ɪn mˈIs , ðɪs kˈInd ʌv fˈæstɪŋ kæn mˌAk spˈɛʃᵊl sˈɛlz ɪn hˈɛɹ ɹˈuts dˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a photo of my family on the wall.",
+   "key": "fd2c3ca5",
+   "text": "There is a photo of my family on the wall.",
+   "file": "audio/s/R-093/fd2c3ca5.opus",
+   "ps": "ðˌɛɹ ɪz ɐ fˈOTˌO ʌv mI fˈæmᵊli ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We wrote down their names and took photos.",
+   "key": "d806781d",
+   "text": "We wrote down their names and took photos.",
+   "file": "audio/s/R-093/d806781d.opus",
+   "ps": "wˌi ɹˈOt dˌWn ðɛɹ nˈAmz ænd tˈʊk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hello!",
+   "key": "aa21c9de",
+   "text": "Hello!",
+   "file": "audio/s/R-093/aa21c9de.opus",
+   "ps": "həlˈO !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B. It's a city called Ice City.",
+   "key": "abc5db83",
+   "text": "B. It's a city called Ice City.",
+   "file": "audio/s/R-093/abc5db83.opus",
+   "ps": "bˈi ˌɪts ɐ sˈɪTi kˈɔld ˈIs sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Teacher: Miss Yang | Tel: 120-1643856",
+   "key": "ea374ce0",
+   "text": "Teacher: Miss Yang . Telephone: one two zero, one six four three eight five six.",
+   "file": "audio/s/R-093/ea374ce0.opus",
+   "ps": "tˈiʧəɹ : mˈɪs jˈɑŋ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , wˈʌn sˈɪks fˈɔɹ θɹˈi ˈAt fˈIv sˈɪks ."
+  }
+ ]
+}
