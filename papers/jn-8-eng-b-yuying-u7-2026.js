@@ -655,7 +655,7 @@ window.JINAN_PAPERS.push({
           "pop music 流行音乐",
           "country music 乡村音乐",
           "rock music 摇滚乐",
-          "record 唱片",
+          "record n. 唱片",
           "action movie 动作片",
           "comedy 喜剧",
           "science fiction 科幻",

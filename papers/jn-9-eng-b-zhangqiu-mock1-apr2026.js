@@ -5888,7 +5888,7 @@ window.JINAN_PAPERS.push({
           "come into sight 映入眼帘",
           "be impressed by 被……打动",
           "grandeur 壮丽",
-          "wind 蜿蜒",
+          "wind v. 蜿蜒",
           "give up 放弃",
           "deskmate 同桌",
           "encourage 鼓励",

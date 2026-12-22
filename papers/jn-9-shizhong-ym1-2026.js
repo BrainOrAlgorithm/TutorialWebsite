@@ -5560,7 +5560,7 @@ window.JINAN_PAPERS.push({
           "great-aunt 姑婆；姨婆",
           "hear of 听说",
           "look through 翻阅",
-          "record 记录；档案",
+          "record n. 记录；档案",
           "be about to do 即将做",
           "give up 放弃",
           "stare at 盯着看",

@@ -172,6 +172,21 @@ tools/tts/.venv/bin/python tools/tts/verify.py jn-9-zhongkao-2026
   然后重新校对。
 - 读得没错：不用处理。
 
+**第 4 步：查识别模型查不出来的错误**
+
+Whisper 校对有两个盲区：它拿来对比的是**转换以后**的朗读文本，所以“把年份读成电话号码”这种转换错误它看不出来；
+它还会自动“听对”，把读错的词写成正确的拼写（例如 `read` 过去时、现在时读反了，它照样写 read）。所以还要跑：
+
+```bash
+tools/tts/.venv/bin/python tools/tts/check_readings.py
+```
+
+它把全部试卷里每个词的音标列出来做三项检查，约 2 分钟：
+
+1. **改写**：列出朗读文本和原文不一样的句子和词条，逐条看改得对不对；
+2. **词典**：每个词的音标和 CMU 发音词典比较，列出对不上的（弱读、变体、中文人名对不上是正常的，其余的写进 `readings.py`）；
+3. **多音词**：同一个词出现两种读音时，把每一处的上下文列出来（read、live、use、record、close 等），逐条核对。
+
 规则改了以后，**所有**音频（包括自检）都可能受影响：改完必须重新生成 `selftest/expected.json`，
 并在提交说明里写清楚。
 
@@ -238,13 +253,18 @@ tools/tts/run_all.sh ids.txt
 3. 对结果的 UTF-8 字节做 **FNV-1a 32 位哈希**（初值 `0x811C9DC5`，乘数 `0x01000193`），
    写成 8 位小写十六进制，就是文件名。
 
-**单词/短语** → `audio/w/<slug>.mp3`
+**单词/短语** → `audio/w/<键>.mp3`（`word_key` = `qc-audio.js` 的 `wordKeys`）
 
 - slug：转小写，弯撇号换直撇号，非字母数字的连续字符换成 `-`，去掉首尾 `-`，最多 80 个字符。
-  例如 `take part in` → `take-part-in.mp3`。
+- 词条规范化以后**只含小写字母、数字和单个空格**时，键就是 slug。例如 `take part in` → `take-part-in.mp3`。
+- 其他词条（有省略号、撇号、大写、斜杠、加号等），键是 `slug~哈希`，哈希是词条原文的 FNV-1a（算法同上）。
+  例如 `learn … from …` → `learn-from~xxxxxxxx.mp3`。
+  原因：`learn from` 和 `learn … from …` 的 slug 相同、读法不同，以前后生成的会盖掉先生成的。
+- 网站找不到 `slug~哈希` 时，只有“仅首字母大写”的词条（`Catch`）才会退回小写词条的录音。
 - **同形异音词**：单个词且词性是名词/动词/形容词时，脚本分别在 “the …”/“to …”/“very …” 后面注一次音。
   如果和默认读音不同，就另存为 `<slug>_n` / `_v` / `_adj`。例如 record 的动词读音存为 `record_v.mp3`。
   网站播放时先找带词性的文件，没有再找不带词性的。
+- 试卷里没标词性的多音词，不带词性的文件读哪一种由 `readings.py` 的 `DEFAULT` 决定（例如 `refuse 拒绝` 读动词）。
 
 **清单** `audio/manifest.js`
 
@@ -271,7 +291,7 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
 
 ## 11. 文字是怎样变成朗读内容的（全部处理规则）
 
-以下规则全部在 `gen_audio.py` 里。改任何一条都会改变生成结果，见第 5 节末尾。
+文字规则在 `gen_audio.py`，读音规则在 `readings.py` 和 `pinyin.py`。改任何一条都会改变生成结果，见第 5 节末尾。
 
 **句子**（`speech_text_sentence`）
 
@@ -293,21 +313,39 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
   `4×100` → 4 by 100；`#33` → number 33；`m²` → square meters。
 - 删掉 `*书名*` 的星号、`[ ]`、☑☐♡▲△⚠☀✕ 等符号；箭头换成逗号停顿，括号里只有箭头时整个删掉。
 - 完形填空留下的 `a(n)` 按后一个词的首字母读成 an 或 a。
+- 括号里中英文混排的只留英文：`(BCI脑机接口)` → (BCI)。去掉注释时，后面紧跟字母的留一个空格。
+- 填空后括号里的提示词不读：`He wants to be a writer (write)` → a writer（`drop_hint`）。
+- 原文故意留空的地方（`____`、`▲`）读 blank。
+- 日期、年份：`2012-9-10` → September 10th, 2012；生卒年 `(960-1279)` → nine sixty to twelve seventy-nine；
+  `206 BC-AD 220` 中间读 to；`20-20-20` 逐个读。没写 a.m./p.m. 的 13～23 点读成 “two p.m.” 这种说法。
+- `10:00 AM`、`9 A.M.`、`8 am` 统一成 a.m./p.m.；`9:00 a.m.–12:00 p.m.` 中间读 to；`17th - 20th` 读 to。
+- `No. 3` → number three；`Shenzhou XXI`、`Chart I` 的罗马数字读成数字；`109/244/153`、区号 `0531` 逐位读；`-20` → minus 20。
+- `JOIN US` 之类大写的 US 是 “us”，不读字母；`Sir/Madam` → Sir or Madam。
 - 个别没法用通用规则读好的整句，写在 `SPECIAL_S` 表里（例如 BMI 公式）。
 
 **单词/短语**（`speech_text_word`）
 
 - `sb.` → somebody，`sth.` → something，`sb.'s` → somebody's。
 - 结尾的 `+ n.` / `+ doing` 之类的说明去掉。
-- 省略号占位：在冠词后或结尾时去掉，在中间时读作 something。
-- `A/B` 二选一时只读第一个；去掉括号。
-- 句型里的 `+ adj.` / `+ n.` 等占位：在结尾时去掉；在中间时读出名称并用逗号停顿，
+- 省略号占位读作 something：`between ... and ...` → between something and something。冠词后面的、
+  整个词条里唯一一个而且在结尾的，去掉。
+- 疑问句型：`How much ...?` → How much?；`How about ...?` → How about something?；`Why don't we ...?` → Why don't we?
+- `A / B` 两种说法都读：`hamburger / burger` → hamburger or burger；`sb/sth` → somebody or something。
+- 括号：可省略的词直接连着读（`help (to) do` → help to do）；`(= …)` 和全称前面加停顿（`DIY (do it yourself)`）。
+- 句型里的 `+ adj.` / `+ n.` 等占位：只有一个而且在结尾时去掉；其他情况读出名称并用逗号停顿，
   例如 `find it + adj. + to do sth` → find it, adjective, to do something。
   中文占位词按 `GRAM` 表读成英文（时间 → time，宾语 → something，比较级 → comparative 等）。
 - 词条后面误带的词性和中文（`68-year-old adj. 68岁的`）去掉；`sp.` → somewhere；`↔` → 逗号停顿。
 
-**读音修正**（`phonemize`）
+**读音修正**（`phonemize`，表格在 `readings.py`）
 
+- 和 CMU 发音词典逐词比较后，词典注音有错的词写在 `SAY`（obstacle、installation、mouths、Fujian、Shenzhen 等）。
+- **read**：读 /riːd/ 还是 /red/ 由 `fix_read` 看前后的词决定（have read、he read → /red/；I often read、to read → /riːd/），
+  不用词性标注的结果，因为它经常把两者弄反。
+- **used to**：`used to do`（过去常常）和 `be/get used to`（习惯于）读 /juːst/；`be used to do`（被用来做）读 /juːzd/（`fix_used`）。
+- 其他多音词（close、live、content、projects、increase 等）读错的地方，按句子写在 `CONTEXT` 表里，用 `*` 标出那个词。
+- 单独出现的常见中文姓（Yang、Xu、Yin、Peng 等，见 `NAMES`）按拼音读。
+- 全大写的普通单词（USERS、TOM'S）按单词读，不逐个读字母。
 - **中文人名、地名**按英语母语者读拼音的方式注音（`pinyin.py`，最多 3 个音节，最后一个音节重读）。
   只在下面几种情况才用拼音读法：
   - 英语词典里查不到的大写词；
@@ -339,12 +377,14 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
 
 ## 12. 铁律与已有音频的说明
 
-1. **已有的 MP3 永远不重新生成、不覆盖。** 网站上的文件就是原版。`gen_audio.py` 默认跳过已存在的文件，不要随便加 `--force`。
+1. **读对了的 MP3 永远不重新生成、不覆盖。** 网站上的文件就是原版。只有确认读错的才删掉重做。`gen_audio.py` 默认跳过已存在的文件，不要随便加 `--force`。
 2. 生成任何要上网站的音频前，先跑 `selftest.py`，必须 `SELFTEST PASSED`。
 3. 不换模型、不换音色、不改语速和任何参数。要改，必须先得到网站负责人同意。
 4. **2026-12-20 加入“固定种子 + 固定线程 + AVX2”之前**生成、并且已经上线的音频，是用旧方法生成的：
    中考 2026 那套的 180 句和 450 个单词。它们用的是同一个模型、同一个音色、同样的语速和规则，
-   **听起来是同一个声音**，但无法逐字节重新生成出来。所以它们作为原版永久保存在仓库里，按第 1 条永远不重新生成。
+   **听起来是同一个声音**，但无法逐字节重新生成出来。所以它们作为原版永久保存在仓库里，按第 1 条不重新生成。
+   例外：2026-12-22 查出 3 段读错（`be used to doing` 两个词条、“I was used to hearing…” 一句，/juːst/ 读成了 /juːzd/），
+   以及 33 个含省略号、撇号等的词条要换成带哈希的文件名，这些已经用新方法重做。
    当时还没上线的旧方法音频已经全部删掉，用新方法重新生成。除上面这些原版外，其余每一段音频都可以在
    任何满足第 2 节的机器上逐字节重现。
 5. 可以同时开两个生成进程（例如两套试卷并行，各用 2 个线程）。两个进程碰巧生成同一个单词时，
@@ -359,6 +399,8 @@ window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 �
 | `verify.py` | 用 Whisper 转写校对 |
 | `extract.js` | 从 `papers/<试卷>.js` 取出要读的句子和单词 |
 | `pinyin.py` | 中文拼音 → 英语式读音 |
+| `readings.py` | 读音修正表：词典注错的词、多音词、逐句指定的读法 |
+| `check_readings.py` | 列出全部改写、和词典对不上的音标、多音词的上下文，供人工核对 |
 | `build_manifest.py` | 重建 `audio/manifest.js` |
 | `run_all.sh` | 批量“生成 → 校对” |
 | `selftest.py`、`selftest/paper.js`、`selftest/expected.json` | 逐字节自检 |

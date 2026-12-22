@@ -13,8 +13,8 @@ FINALS = {
     "ue": "wɛ", "ve": "wɛ", "van": "wɛn", "vn": "jun",
 }
 # y/w spellings
-YW = {"yi": "i", "ya": "jɑ", "ye": "jɛ", "yao": "jW", "you": "jO", "yan": "jɛn", "yin": "in", "yang": "jɑŋ",
-      "ying": "iŋ", "yong": "jʊŋ", "yu": "ju", "yue": "jwɛ", "yuan": "jwɛn", "yun": "jun",
+YW = {"yi": "ji", "ya": "jɑ", "ye": "jɛ", "yao": "jW", "you": "jO", "yan": "jɛn", "yin": "jin", "yang": "jɑŋ",
+      "ying": "jiŋ", "yong": "jʊŋ", "yu": "ju", "yue": "jwɛ", "yuan": "jwɛn", "yun": "jun",
       "wu": "wu", "wa": "wɑ", "wo": "wɔ", "wai": "wI", "wei": "wA", "wan": "wɑn", "wen": "wən", "wang": "wɑŋ", "weng": "wəŋ"}
 VOWELS = set("ɑɔʌiuIAWOəɛæʊɜ")
 # every syllable that exists in Mandarin (initial -> finals): "Kevin", "Mia", "Louise" are not made of these
@@ -56,6 +56,7 @@ SAY = {
     "neha": "nˈAhɑ", "oroqen": "ˌɔɹOʧˈɛn", "qomolangma": "ʧˌOmOlˈɑŋmə", "saint-exupéry": "sˌæntˌɛɡzupɛɹˈi",
     "steinberger": "stˈInbɜɹɡəɹ", "thiago": "tiˈɑɡO", "vitale": "vɪtˈɑli", "voisot": "vwɑzˈO", "loic": "lOˈik",
     "humblot": "ʌmblˈO", "wilde": "wˈIld", "zajonc": "zˈIəns", "friederike": "fɹˌidəɹˈikə", "aoyus": "ˌWjˈuz", "macao": "məkˈW",
+    "sisyphe": "sˈɪsəfi", "nicobo": "nˈikObˌO", "zxmoto": "zˌiˌɛksmˈOTO", "fisu": "fˈisu", "puc": "pˈʌk",
     "self-centredness": "sˌɛlfsˈɛntəɹdnəs",
 }
 

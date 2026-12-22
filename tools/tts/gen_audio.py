@@ -95,6 +95,13 @@ def word_slug(w):
     k = re.sub(r"[^a-z0-9]+", "-", k).strip("-")
     return k[:80]
 
+def word_key(w):
+    """File key of a word/phrase. Only plain lower-case words ("learn from") use the bare slug; anything else
+    ("learn ... from ...", "How often?", "it's") adds a hash of the exact entry, so that two entries that are read
+    differently can never share one file (README §9)."""
+    n = norm_sentence(w)
+    return word_slug(n) if re.fullmatch(r"[a-z0-9]+(?: [a-z0-9]+)*", n) else word_slug(n) + "~" + fnv8(n)
+
 def pos_class(pos):
     p = (pos or "").lower().strip()
     if re.fullmatch(r"(n|v|vt|vi|adj|adv)\.?", p):
@@ -104,7 +111,7 @@ def pos_class(pos):
 # ---------------------------------------------------------------- text for speech
 CJK = r"\u3000-\u303f\u3400-\u9fff\uff00-\uffef"
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
-TENS = "_ _ twenty thirty forty fifty".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 def n2w(n):
     if n < 20:
         return ONES[n]
@@ -115,6 +122,8 @@ def clock(m):
     ap = {"am": "a.m.", "pm": "p.m."}.get(ap.lower(), ap)
     if h > 23 or mm > 59:
         return m.group(0)
+    if h > 12 and not ap:                                                     # 14:00 -> two p.m.
+        h, ap = h - 12, "p.m."
     if mm == 0:
         words = n2w(h) + ("" if ap else " o'clock")
     elif mm < 10:
@@ -122,6 +131,22 @@ def clock(m):
     else:
         words = n2w(h) + " " + n2w(mm)
     return words + (" " + ap if ap else "")
+def year_words(n):
+    """960 -> nine sixty, 907 -> nine oh seven, 1279 -> twelve seventy-nine"""
+    h, r = divmod(int(n), 100)
+    return n2w(h) + (" hundred" if r == 0 else " oh " + ONES[r] if r < 10 else " " + n2w(r))
+ORDINAL = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}
+MONTH_NAMES = "January February March April May June July August September October November December".split()
+def say_date(m):                                                              # 2012-9-10 -> September 10th, 2012
+    y, mo, d = (int(x) for x in m.groups())
+    if not (1 <= mo <= 12 and 1 <= d <= 31):
+        return m.group(0)
+    return f"{MONTH_NAMES[mo - 1]} {d}{ORDINAL.get(d, 'th')}, {y}"
+def say_life_years(m):                                                        # (960-1279), (701-762): years, not a phone number
+    a, b = int(m.group(1)), int(m.group(2))
+    return f"({year_words(a)} to {year_words(b)})" if 200 <= a < b < 2000 else m.group(0)
+ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10, "XI": 11, "XII": 12, "XIII": 13,
+         "XIV": 14, "XV": 15, "XVI": 16, "XVII": 17, "XVIII": 18, "XIX": 19, "XX": 20, "XXI": 21, "XXII": 22, "XXIII": 23, "XXIV": 24, "XXV": 25}
 UNITS = {"km": "kilometers", "kg": "kilograms", "cm": "centimeters", "mm": "millimeters", "ml": "milliliters",
          "m": "meters", "g": "grams", "km/h": "kilometers per hour", "mph": "miles per hour"}
 def numbers_units(s):
@@ -154,12 +179,12 @@ def say_address(m):
 def say_phone(m):
     g = m.group(0)
     before = m.string[max(0, m.start() - 24):m.start()]
-    if sum(c.isdigit() for c in g) < 7 and not re.search(r"(?i)(call|phone|tel|hotline|number|at)\W*$", before):
+    if sum(c.isdigit() for c in g) < 7 and not re.search(r"(?i)(call|phone|tel|hotline|number|sign up|at)\W*$", before):
         return g                                                              # 100-200 people: a range, not a phone number
     return ", ".join(say_digits(x) for x in g.split("-") if x)
 def say_yuan(m):
     i, d = m.group(1).replace(",", ""), (m.group(2) or "").rstrip("0")
-    return i + ("." + d if d else "") + " yuan"
+    return (f"{int(i):,}" if len(i) > 3 else i) + ("." + d if d else "") + " yuan"
 PER = r"(person|people|day|night|hour|month|year|week|kg|ticket|time|piece|bottle|box|pair|set|class|lesson|family|room)\b"
 SPECIAL_S = {   # whole sentences no general rule can read well
     "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)²":
@@ -182,11 +207,38 @@ def say_abbr(s):
     s = re.sub(r"\bN\$\s*([\d,.]*\d(?:\s*(?:million|billion|thousand))?)", r"\1 Namibian dollars", s)
     return s.replace("Guangdong-Hong Kong-Macao", "Guangdong Hong Kong Macao")
 
+HINT_FORMS = {("him", "he"), ("his", "he"), ("her", "she"), ("me", "i"), ("us", "we"), ("them", "they"), ("are", "be"), ("is", "be"),
+              ("am", "be"), ("was", "be"), ("were", "be"), ("better", "good"), ("went", "go")}
+def drop_hint(m):                                                             # filled-in blank with its given word: writer (write) -> writer
+    a, h = m.group(1).lower(), m.group(2)
+    return m.group(1) if a[:2] == h[:2] or (a, h) in HINT_FORMS else m.group(0)
+
 def speech_text_sentence(en):
     s = say_abbr(en)
-    s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）]", "", s)   # (参与者) glosses
+    s = re.sub(r"[（(]([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*)[,，;；]?\s*[" + CJK + r"]+[)）]", r" (\1)", s)   # (BCI脑机接口): keep the English
+    s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）](?=([A-Za-z0-9])?)", lambda m: " " if m.group(1) else "", s)   # (参与者) glosses
     s = SPECIAL_S.get(s.strip(), s)
-    s = re.sub(r"【([^】]*)】", r"\1.", s)
+    s = re.sub(r"\b([A-Za-z]+) \(([a-z]+)\)", drop_hint, s)
+    s = re.sub(r"_{2,}\s*[▲△]?\s*_*|(?<=\w )[▲△](?=\s*[,.;!?])", " blank ", s)      # a blank left open in the text
+    s = re.sub(r'"\s*blank\s*"', '"blank"', s)
+    s = re.sub(r" blank (?=[,.;!?])", " blank", s)
+    s = re.sub(r"【([^】]*)】(?=(\w)?)", lambda m: m.group(1) + (". " if m.group(2) else "."), s)
+    s = re.sub(r"(\d)\s*[aA]\.?[mM]\b\.?", r"\1 a.m.", s)                       # 8 am, 10:00 AM, 9 A.M.
+    s = re.sub(r"(\d)\s*[pP]\.?[mM]\b\.?", r"\1 p.m.", s)
+    s = re.sub(r"\b(JOIN|CONTACT|ABOUT|FOLLOW|CALL|HELP|VISIT|WITH) US\b", lambda m: m.group(1).capitalize() + " us", s)   # not "U S"
+    s = re.sub(r"\b(Shenzhou|Tiangong|War|Chart|Part|Unit|Chapter|Type|Phase) ([IVX]+)\b",
+               lambda m: m.group(1) + " " + (n2w(ROMAN[m.group(2)]) if m.group(2) in ROMAN else m.group(2)), s)   # Shenzhou XXI
+    s = re.sub(r"\bN[oO]\.\s*(?=\d)", "number ", s)                          # No.3 High School
+    s = re.sub(r"\b((?:19|20)\d\d)-(\d{1,2})-(\d{1,2})\b", say_date, s)
+    s = re.sub(r"\b(\d{1,2})-(\d{1,2})-(\d{1,2})\b", lambda m: " ".join(n2w(int(x)) for x in m.groups()), s)   # the 20-20-20 rule
+    s = re.sub(r"\((\d{3,4})\s*[-–—]\s*(\d{3,4})\)", say_life_years, s)
+    s = re.sub(r"\b(\d{3}) BC\b", lambda m: year_words(m.group(1)) + " BC", s)
+    s = re.sub(r"\bAD (\d{3})\b", lambda m: "AD " + year_words(m.group(1)), s)
+    s = re.sub(r"\b(BC|AD)\s*[-–—]\s*(?=AD|\d)", r"\1 to ", s)
+    s = re.sub(r"\b\d{3}(?:/\d{3}){2,}\b", lambda m: ", ".join(say_digits(x) for x in m.group(0).split("/")), s)   # 109/244/153
+    s = re.sub(r"(\d(?:st|nd|rd|th))\s*[-–—]\s*(?=\d|[A-Z][a-z]+ \d)", r"\1 to ", s)   # August 17th - 20th
+    s = re.sub(r"(\d{1,2}:\d\d(?:\s*[ap]\.m\.)?|\d\s*[ap]\.m\.)\s*[-–—~]\s*(?=\d)", r"\1 to ", s)   # 9:00 a.m.–12:00 p.m., 2:00 - 3:30 p.m.
+    s = re.sub(r"\b(\d{1,2}):00 to (?=\d{1,2}:\d\d\s*[ap]\.m\.)", lambda m: n2w(int(m.group(1))) + " to ", s)   # ten to eleven thirty a.m.
     s = re.sub(r"^\s*(?:[(（]?\d{1,2}[.)）、]|[\u2460-\u2473])\s*(?=[A-Za-z\"“])", "", s)   # list numbers "2. Sign up" read as "two sign up"
     s = re.sub(r"[•●▪◆★☆☁✓✔►▶■□◇※☑☐♡▲△⚠☀✕*]+", " ", s)                # bullets, boxes, *Title* stars
     s = re.sub(r"\[([^\]]*)\]", r"\1", s)
@@ -194,10 +246,14 @@ def speech_text_sentence(en):
     s = re.sub(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*|\bwww\.[\w-]+(?:\.[\w-]+)+", say_address, s)   # before numbers: amy20@...
     s = re.sub(r"(?<![\d.,])(?!(?:1[5-9]|20)\d\d-(?:1[5-9]|20)\d\d\b)\d{3,4}(?:-\d{3,8}){1,2}(?![\d])", say_phone, s)   # 688-6629
     s = re.sub(r"(?<![\d.,])\d{7,}(?!\d|[.,]\d)", lambda m: say_digits(m.group(0)), s)     # 87652190
+    s = re.sub(r"(?<![\d.,:\-])0\d{2,}(?![\d-]|[.,:]\d)", lambda m: say_digits(m.group(0)), s)   # "0531 Teen Maker"
     s = re.sub(r"[¥￥]\s*(\d[\d,]*)(?:\.(\d+))?", say_yuan, s)                # ¥25 -> 25 yuan (not "yen")
     s = re.sub(r"(?<=\d)\s*/\s*" + PER, r" per \1", s)
     s = re.sub(r"(?<=yuan)\s*/\s*" + PER, r" per \1", s)
+    s = re.sub(r"(?<=[a-z])/(?=person\b)", " per ", s)                       # 17.1 teaspoons/person
+    s = re.sub(r"\b(Sir)/(Madam)\b", r"\1 or \2", s)
     s = re.sub(r"\s+/\s*|\s*/\s+", ", ", s)                                 # Magic show / Face painting
+    s = re.sub(r"(?<=[A-Za-z])/(?=[A-Za-z])", ", ", s)                        # (read/clean)
     s = re.sub(r"\s*~\s*", " to ", s)                                        # 10~17, 12°C~16°C
     s = re.sub(r"(?<![\d.-])(\d{1,4})-(\d{1,4})(?![\d-])", r"\1 to \2", s)   # May 1-5, 10-16 members
     s = re.sub(r"<\s*(?=\d)", "less than ", s)
@@ -213,12 +269,15 @@ def speech_text_sentence(en):
     s = re.sub(r"\ba\(n\)\s+(?=([A-Za-z]))", lambda m: "an " if m.group(1) in "aeiouAEIOU" else "a ", s)   # a(n) outgoing -> an outgoing
     s = re.sub(r"(\d)\s*[–—]\s*(\d)", r"\1 to \2", s)                   # 2–4 people
     s = re.sub(r"(a\.m\.|p\.m\.)\s*[–—-]\s*", r"\1 to ", s)
+    s = re.sub(r"(?<![\w.)\-–])[-−–](?=\d)", "minus ", s)                   # -20°C
     s = numbers_units(s)
     s = re.sub(r"\s*[—–]\s*", ", ", s)
     s = s.replace("&", " and ")
     s = re.sub(r"[" + CJK + r"]+", " ", s)
     s = re.sub(r"_{2,}", " ", s)
-    s = re.sub(r"([.!?:;])\s*,\s*", r"\1 ", s)
+    s = re.sub(r"(?<!\.m)([.!?:;])\s*,\s*", r"\1 ", s)
+    s = re.sub(r"([ap]\.m\.)\.", r"\1", s)
+    s = re.sub(r"(\b[ap]\.m\.|\betc\.)\s+(?=[A-Z])(?!(?:" + "|".join(list(DAYS.values()) + MONTH_NAMES) + r")\b)", r"\1 . ", s)   # sentence break after p.m.
     s = re.sub(r",(\s*,)+", ",", s)
     s = re.sub(r"\s+", " ", s).strip(" ,;")
     if s and s[-1] not in ".!?\"'":
@@ -229,9 +288,21 @@ ARTICLES = {"a", "an", "the"}
 GRAM = {"时间": "time", "形容词最高级": "superlative", "形容词比较级": "comparative", "宾语": "something", "名词": "noun", "复数名词": "plural noun", "介词短语": "prepositional phrase",
         "最高级": "superlative", "比较级": "comparative", "助动词": "auxiliary verb", "主语": "subject", "形容词": "adjective",
         "副词": "adverb", "动词": "verb", "动词原形": "base verb"}
+QUESTION = re.compile(r"^((?:How (?:much|many|old|high|long|far|often|tall|big|heavy|soon|wide|deep))|(?:What (?:time|colou?r|day|size|kind)))\s*(?:\.{2,}|…+)\s*\?.*$", re.I)
+FULL_FORMS = {"do it yourself", "telephone", "maximum", "have been to"}        # DIY (do it yourself): the bracket is a second way to say it
 def speech_text_word(w):
-    s = w.strip()
-    s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)              # call sb + n.
+    s = QUESTION.sub(r"\1?", w.strip())                                        # How much ...? -> How much?
+    if re.match(r"Did (?:\.{2,}|…) use to", s):
+        return "Did somebody use to do something?"
+    if re.fullmatch(r"the more (?:\.{2,}|…)\s*, the (?:\.{2,}|…)", s):
+        return "the more something, the something."
+    if re.search(r"(?:\.{2,}|…|\?).*\s…{2,}$", s):                              # "How about ...? ……": the dots after the entry belong to its Chinese
+        s = re.sub(r"\s…{2,}$", "", s)
+    if s.count("+") == 1:                                                     # "what a + adj. + n." keeps every slot
+        s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)          # call sb + n.
+    s = s.replace("…", "...")
+    s = re.sub(r"(?<=[A-Za-z])\.{2,}(?=[A-Za-z\s]|$)", " ...", s)               # turn...into... -> turn ... into ...
+    s = re.sub(r"(?<!\.)\.{2,}(?=[A-Za-z])", "... ", s)
     s = re.sub(r"\s*[↔→]\s*", ", ", s)                                        # dry ↔ wet
     s = re.sub(r"\bsp\b\.?", "somewhere", s)                                   # take sb to sp.
     s = re.sub(r"^m²\.?$", "square meter", s)
@@ -239,37 +310,39 @@ def speech_text_word(w):
         s = re.sub(r"^(.*?[A-Za-z]{2}.*?)\s+(?:n|v|vt|vi|adj|adv|prep|conj|pron|num)\.\s+\S.*$", r"\1", s)
     for zh in sorted(GRAM, key=len, reverse=True):                            # + 时间 + / + 比较级 ...: say the slot's name
         s = s.replace(zh, " " + GRAM[zh] + " ")
-    s = re.sub(r"\badj\.", "adjective", s)
-    s = re.sub(r"\badv\.", "adverb", s)
+    s = re.sub(r"\badj\b\.?", "adjective", s)
+    s = re.sub(r"\badv\b\.?", "adverb", s)
     s = re.sub(r"\bn\.", "noun", s)
     s = re.sub(r"\bv\.", "verb", s)
     s = re.sub(r"\s*\+\s*", ", ", s)                                           # find it + adj. + to do -> find it, adjective, to do
-    s = re.sub(r"\bsb\.?\s*/\s*sth\.?", "somebody", s)
-    s = re.sub(r"\bsth\.?\s*/\s*sb\.?", "something", s)
+    s = re.sub(r"\s*/\s*(?=[A-Za-z'’])", " or ", s) if "/" in s else s        # "hamburger / burger", "a/an", "sb/sth": every form is read
+    s = re.sub(r"^(\S+(?: \S+)?) or (\S+(?: \S+)?) or ", r"\1, \2 or ", s)      # fix, repair or mend
     s = re.sub(r"\bsb\.?'s\b|\bsb's\b", "somebody's", s)
     s = re.sub(r"\bsb\b\.?", "somebody", s)
     s = re.sub(r"\bsth\b\.?", "something", s)
     s = re.sub(r"\bdo\s+somebody\b", "do somebody", s)
     s = s.replace("…", "...")
     # "... " placeholders: after an article -> drop; at the end -> drop; elsewhere -> "something"
-    toks = s.split()
+    s = re.sub(r"^(the [a-z]+) \.{2,}\s*, (the [a-z]+) \.{2,}$", r"\1, \2", s)   # the more ..., the better ... -> the more, the better
+    toks = re.sub(r"\.{2,}\s*([,;:])", r"...\1", s).split()
     out = []
     for i, t in enumerate(toks):
-        if re.fullmatch(r"\.{2,}\??", t):
+        if re.fullmatch(r"\.{2,}[?,;:)]?", t):
             prev = out[-1].lower() if out else ""
-            if i == len(toks) - 1 or prev in ARTICLES:
+            many = sum(bool(re.fullmatch(r"\.{2,}[!?,;:)]?", x)) for x in toks) > 1   # between ... and ... -> between something and something
+            keep = many or " ".join(toks[max(0, i - 2):i]) in ("answer to", "happened to") or (   # the answer to something
+                t.endswith("?") and prev in ("about", "of", "with", "like", "is", "was", "be", "do", "doing", "how's"))   # How about something? but: Why don't we?
+            if (i == len(toks) - 1 and (not keep or prev == "there")) or prev in ARTICLES:
                 if t.endswith("?") and out:
                     out[-1] += "?"
                 continue
-            out.append("something" + ("?" if t.endswith("?") else ""))
+            out.append("something" + t.lstrip("."))
         else:
             out.append(t)
     s = " ".join(out)
     if "something" in s and re.search(r"\.{2,}", w) and re.search(r"\b(about|of|as|into|from|to|for|with|at|in|on|out of)$", s):
         s += " something"
-    s = re.sub(r"[()（）]", "", s)
-    if "/" in s:                                                              # alternatives: take the first
-        s = re.split(r"\s*/\s*", s)[0] if not re.search(r"\w/\w", s) else re.sub(r"(\w+)/\w+", r"\1", s)
+    s = re.sub(r"\s*[(（](=\s*)?([^()（）]*)[)）]", lambda m: (", " if m.group(1) or m.group(2) in FULL_FORMS else " ") + m.group(2), s).strip()
     s = numbers_units(s)
     s = re.sub(r"[" + CJK + r"]+", " ", s)
     s = re.sub(r"\s*\.{2,}\s*([!?])\s*$", r"\1", s)                             # n. ...!
@@ -334,7 +407,9 @@ def main():
     model = pipe.model
 
     sys.path.insert(0, HERE)
-    from pinyin import pinyin_phonemes, SURNAMES, LOWER_PINYIN, SAY
+    import readings
+    from pinyin import pinyin_phonemes, SURNAMES, LOWER_PINYIN, SAY as SAY_NAMES
+    SAY = {**SAY_NAMES, **readings.SAY}
     TITLES = {"mr", "mrs", "ms", "miss", "dr"}
     unknown = []
     from misaki import en as misaki_en
@@ -375,6 +450,8 @@ def main():
             if (nxt is not None and adjacent(t, nxt) and cap(nxt) and pin.get(id(nxt)) and t.text.lower() in SURNAMES
                     and (t.text.lower(), nxt.text.lower()) not in NOT_NAMES):
                 mark.add(id(t)); mark.add(id(nxt))
+            if t.text.lower() in readings.NAMES:         # Peng believes ..., Han and Tang clothes
+                mark.add(id(t))
             # Tang Dynasty
             if nxt is not None and adjacent(t, nxt) and nxt.text == "Dynasty":
                 mark.add(id(t))
@@ -399,12 +476,19 @@ def main():
             if low[i:i + 4] == ["ni", "chi", "le", "ma"]:
                 for t in words[i:i + 4]:
                     t.phonemes = pinyin_phonemes(t.text); mark.add(id(t))
+        for t in toks:                                   # HOW TO USE, USERS, TOM'S: words in capitals, not initials
+            if re.fullmatch(r"[A-Z]{4,}(?:['’]S)?|[A-Z]{3}['’]S", t.text or "") and id(t) not in mark:
+                lo = [x for x in g0(t.text.lower())[1]]
+                if len(lo) == 1 and lo[0].phonemes and "❓" not in lo[0].phonemes:
+                    t.phonemes = lo[0].phonemes; mark.add(id(t))
         for t in words:                                  # Ms without a dot: /mɪz/, not "M S"
             if t.text == "Ms":
                 t.phonemes = "mˈɪz"; mark.add(id(t))
         for t in words:                                  # accept: clear /æk-/ so learners hear it apart from except /ɪk-/
             if re.fullmatch(r"(?i)accept(s|ed|ing|able|ance)?", t.text or "") and (t.phonemes or "").startswith("əks"):
                 t.phonemes = "æ" + t.phonemes[1:]
+        for t, p in readings.apply(text, toks):           # read, used to, close, live ...: depends on the sentence
+            t.phonemes = p
         for t in toks:
             if bad(t) and id(t) not in mark and re.search(r"[A-Za-z0-9]", t.text or ""):
                 unknown.append(f"{t.text}={t.phonemes}")
@@ -453,6 +537,8 @@ def main():
         for line in sys.stdin:
             line = line.strip()
             if line:
+                if os.environ["PS_TEST"] == "tokens":               # input: finished speech text; output: every token
+                    print(json.dumps([[t.text, t.phonemes, t.tag] for t in phonemize(line)], ensure_ascii=False)); continue
                 print(line, "->", " ".join((t.phonemes or "") for t in phonemize(speech_text_sentence(line))))
         print("UNKNOWN:", sorted(set(unknown))); return
     items = []
@@ -463,18 +549,22 @@ def main():
             text = speech_text_word(w)
             if not re.search(r"[A-Za-z]", text):
                 continue
-            slug = word_slug(w)
+            slug = word_key(w)
             pc = pos_class(pos)
             all_w, toks_w = word_tokens(text)
             key = slug
             single = re.fullmatch(r"[A-Za-z'-]+\.", text) is not None
-            if single and pc in ("n", "v", "adj"):
-                carrier = {"n": "the ", "v": "to ", "adj": "very "}[pc]
-                toks = phonemize(carrier + text)
-                tgt = [t for t in toks if t.text.lower() == text.lower().strip(".")]
-                head = [t for t in toks_w if t.text.lower() == text.lower().strip(".")]
-                if tgt and head and tgt[-1].phonemes and tgt[-1].phonemes != head[0].phonemes:
-                    head[0].phonemes = tgt[-1].phonemes
+            if single:
+                bare = text.lower().strip(".")
+                def sense(cls):                          # how the word is read as a noun / verb / adjective
+                    x = [t for t in phonemize({"n": "the ", "v": "to ", "adj": "very "}[cls] + text) if t.text.lower() == bare]
+                    return x[-1].phonemes if x else None
+                head = [t for t in toks_w if t.text.lower() == bare]
+                if head and bare in readings.DEFAULT:
+                    head[0].phonemes = sense(readings.DEFAULT[bare])
+                p = sense(pc) if head and pc in ("n", "v", "adj") else None
+                if p and p != head[0].phonemes:
+                    head[0].phonemes = p
                     key = slug + "_" + pc
             ps = " ".join(t.phonemes or "" for t in toks_w)
             path = os.path.join(AUD, "w", key + ".mp3")
@@ -491,7 +581,7 @@ def main():
         for st in data["sentences"]:
             en = st["en"]
             text = speech_text_sentence(en)
-            if not re.search(r"[A-Za-z]{2,}", text):
+            if not re.search(r"[A-Za-z]{2,}", text) or text.strip(" .") == "blank":
                 continue
             key = fnv8(norm_sentence(en))
             path = os.path.join(AUD, "s", pid, key + ".mp3")
