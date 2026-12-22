@@ -22,8 +22,8 @@
     ["D|Learn about Chinese culture","也能了解文化",12,"Watch old cultural shows","在那里还可以观看古老的文化表演。看这些表演，也能了解文化。","了解中国文化","观看古老的文化表演"] ],
   l: "听中国古代文化故事、看文化表演，都是在了解中国文化，所以选 D。",
   w: {
-    A: "上自然课（have outdoor nature classes）是自然公园的活动，不是历史博物馆的。",
-    B: "观察植物（watch different plants）也是自然公园的活动，不是历史博物馆的。",
+    A: "上户外自然课（have outdoor nature classes）是自然公园的活动，不是历史博物馆的。",
+    B: "观察各种各样的植物（watch different plants）也是自然公园的活动，不是历史博物馆的。",
     C: "历史博物馆的提示写着 No photos（禁止拍照），和“给展品拍照”正好相反。",
     D: "和原文的 listen to old Chinese culture stories（聆听中国古代文化故事）说的是同一件事。" },
   k: "细节理解：找历史博物馆的活动",
@@ -160,7 +160,7 @@
   m: [
     ["题目|bring good news","就是这几个词",8,"bring good news","题目里的 bring good news（带来好消息），就在第 3 段第一句。接着往下看，就是原因。","带来好消息","带来了好消息"],
     ["D|spend enjoyable time with their children","意思相同",9,"spend happy time with their children","enjoyable 是“愉快的”，happy 是“快乐的”，意思一样。其他的词两边都相同。","和孩子共度愉快的时光","和孩子共度快乐时光"],
-    ["D|more easily","更容易的原因",9,"sitting in heavy traffic for too long","这句话在它前面写了 without（没有、不用）。不用在车流里堵太久，也不用去人太多的地方，陪孩子就更容易了。","更容易地","堵在车流中太久"] ],
+    ["D|more easily","更容易的原因",9,"without","without 在这里是“不必、不用”。父母不用在车流里堵太久，也不用去人太多的地方。这样，陪孩子就更容易了。","更容易地","不必"] ],
   l: "假期错开了，父母不用堵车太久，更容易和孩子共度愉快的时光，所以选 D。",
   w: {
     A: "第 2 段说学生 Instead of staying indoors with textbooks all day（不必整天待在室内捧着课本），和“整天在家写作业”相反。",
@@ -189,7 +189,7 @@
   m: [
     ["题目|the writer think of","作者的评价",15,"a meaningful step","最后一段说，春秋假是教育改革中有意义的一步。meaningful（有意义的）是夸奖的词，说明作者觉得它好。","作者如何看待","有意义的一步"],
     ["16|They","指的是",15,"spring and autumn holidays","最后一句的 They（它们），指的是上一句的 spring and autumn holidays（春秋假）。这一句还在说春秋假。","它们","春秋假"],
-    ["A|for them","也在说好的方面",16,"care more about","最后一句说，春秋假表明学校和社会更加关心学生。这也是好的方面。be for 在这里是“支持”，不是“为了”。","支持它们","更加关心"] ],
+    ["A|for them","也在说好的方面",16,"care more about","be for 在这里是“支持”，不是“为了”，them（它们）指春秋假。最后一句说，学校和社会更加关心学生的身心健康和全面发展。这也是好的方面，说明作者支持春秋假。","支持它们","更加关心"] ],
   l: "作者说春秋假有意义，还说了它好的方面，可见他支持，所以选 A。",
   w: {
     A: "be for 是“支持”。作者说春秋假是 a meaningful step（有意义的一步），正说明他支持。",
@@ -201,7 +201,7 @@
 "35": {
   ask: "问的是：在哪里可以读到这篇文章。先想全文讲的是哪一方面的事，再看它放在哪里合适。",
   m: [
-    ["D|education","就是这个词",15,"education reform","最后一段说，春秋假是教育改革中有意义的一步。education（教育）和 D 选项用的是同一个词。","教育","教育改革"],
+    ["D|education","就是这个词",15,"education reform","最后一段说，春秋假是教育改革中有意义的一步。这一句和 D 选项里都有 education（教育）这个词。","教育","教育改革"],
     ["D|education","讲的是学生",2,"primary and middle school students","第 1 段说的是中小学生的春假和秋假。学生放假的事，也属于教育。","教育","中小学生"],
     ["D|forum","适合大家讨论",2,"a hot topic across China","forum 是“论坛”，是大家讨论事情的地方。春秋假是全国热议的话题，放在论坛里正合适。","论坛","全国热议的话题"] ],
   l: "文章讲的是中小学生放假的事，属于教育话题，所以选 D：在网上教育论坛上。",
@@ -215,7 +215,7 @@
 "36": {
   ask: "问的是：单词 industrious 是什么意思。不认识它没关系，第 1 段里这个词的下一句就在解释它。",
   m: [
-    ["7|This","指的是",6,"they show the spirit of being industrious","第 1 段最后一句开头的 This is because 是“这是因为”。This（这）指的是前面说的，牛体现了 industrious 的精神。所以最后一句说的就是原因。","这","它们还体现了勤劳的精神"],
+    ["7|This","指的是",6,"they show the spirit of being industrious","第 1 段最后一句开头的 This is because 是“这是因为”。This（这）指的是上一句说的，牛体现了 industrious 的精神。所以最后一句说的就是原因。","这","它们还体现了勤劳的精神"],
     ["题目|industrious","后面在解释",7,"spend most of their time on farm work","原因之一是，牛把大部分时间都花在农活上。大部分时间都在干活，说明牛很勤劳。","industrious","把大部分时间都花在农活上"],
     ["A|hard-working","意思相同",7,"work so hard for people","原因之二是，没有其他农场动物像牛这样，年复一年地为人们辛苦劳作。work hard 是“努力干活”，hard-working 就是由它变来的。","勤劳的","为人们辛苦劳作"] ],
   l: "牛把大部分时间花在农活上，又很辛苦，这就是勤劳，所以选 A：勤劳的。",
@@ -246,6 +246,7 @@
   z: "体重并不是唯一的原因",
   m: [
     ["B|Weight","前面讲的原因",11,"their heavy weight","第 2 段说，一个主要原因是它们的体重很大。第 3 段接着讲牛怎样承载体重。前面讲的都是体重。","体重","它们的体重很大"],
+    ["B|not the only reason","熊就是例子",18,"also big","下一句说，许多熊体型也很大。再下一句又说，它们（熊）常常站起来。熊又大又重也能站，说明原因不只是体重。","并不是唯一的原因","体型也很大"],
     ["B|not the only reason","另一个原因",21,"The secret is in the \"feet\"","第 4 段说，秘密就在“脚”上。脚是体重以外的另一个原因，所以说体重不是唯一的原因。","并不是唯一的原因","秘密就在“脚”上"],
     ["____","两个原因合起来",25,"along with the heavy weight","第 4 段最后一句的 This（这一点），指牛只用“脚”的尖端走路。along with 是“再加上”。脚的原因再加上体重，说明原因不止一个。","","再加上沉重的体重"] ],
   l: "前面讲体重，后面讲脚，中间要说“体重并不是唯一的原因”，所以选 B。",
@@ -289,12 +290,12 @@
   z: "武汉的一家食品厂最近正忙着生产蛋挞",
   m: [
     ["F|A food factory in Wuhan","第一次说到它",6,"The factory","下一句的 The factory 是“这家工厂”，说明前面已经说过它。F 选项的 A food factory（一家食品厂）正是第一次说到它。","武汉的一家食品厂","这家工厂"],
-    ["F|tarts","指的是它",6,"them","下一句的 them（它们）是复数，指的就是 F 选项里的 tarts（蛋挞）。","蛋挞","蛋挞"],
+    ["F|tarts","就是后面的它们",6,"them","下一句的 them（它们）是复数，指的就是 F 选项里的 tarts（蛋挞）。","蛋挞","蛋挞"],
     ["F|busy","忙成这样",8,"start at 6 a.m. and reply to messages until 2 a.m.","这一段最后说，工人们常常早上 6 点就开工，回复消息一直到凌晨 2 点。这说明工厂真的很忙。","忙","早上 6 点就开工，回复消息一直到凌晨 2 点"] ],
   l: "这里要第一次说出工厂，还要说到蛋挞，所以填 F：武汉的一家食品厂正忙着生产蛋挞。",
   w: {
     A: "“是它特殊的社交价值”说的是受欢迎的原因，填在第 3 段的第 42 空。",
-    B: "它说的是 the factory（这家工厂），可前面还没有说过是哪一家。这一段讲的是各地的订单，也没有说有人去参观。",
+    B: "它说的是 the factory（这家工厂），可前面还没有说过是哪一家。这一段讲的是工厂卖得多、工人很忙，没有说有人去参观。",
     C: "“医生说能量太高”讲的是健康，填在第 4 段的第 44 空。",
     D: "“医生说甜食带来快乐”和工厂没有关系，是多出来的选项。",
     E: "They（他们）指医生，这里还没有说到医生。它填在第 4 段的第 45 空。",
@@ -345,7 +346,7 @@
   m: [
     ["C|too much energy","意思相同",18,"too much heat","这一段说蛋挞有 too much heat（热量太高），几乎相当于一顿甚至两顿饭。energy（能量）和 heat（热量）在这里说的是同一件事。","能量（热量）太高了","热量太高了"],
     ["C|However","转折",9,"so popular","前面一段讲蛋挞这么受欢迎，这一段开始讲它热量太高。意思转了个弯，所以用 However（然而）。","然而","这么受欢迎"],
-    ["C|doctors","后面用它代替",19,"They","后面第 45 空那一句开头的 They（他们），指的就是这里的 doctors（医生）。所以这里要先说出医生。","医生","他们"] ],
+    ["C|doctors","就是后面的他们",19,"They","后面第 45 空那一句开头的 They（他们），指的就是这里的 doctors（医生）。所以这里要先说出医生。","医生","他们"] ],
   l: "前面讲受欢迎，后面讲热量太高，意思转了弯，所以填 C：然而，医生说它的能量太高了。",
   w: {
     A: "“是它特殊的社交价值”说的是受欢迎的原因，填在第 3 段的第 42 空。",
@@ -370,7 +371,7 @@
     A: "“是它特殊的社交价值”说的是受欢迎的原因，填在第 3 段的第 42 空。",
     B: "“许多人去参观工厂”不是怎样吃的建议，是多出来的选项。",
     C: "它说能量太高，要放在这一段最前面，后面几句再来说明。它填在第 44 空。",
-    D: "它说甜食能带来快乐，可前后都在提醒大家别吃太多，接不上。它是多出来的选项。",
+    D: "它说甜食能带来快乐。可上一句说热量太高，下一句说孩子们不应该吃太多，接不上。它是多出来的选项。",
     E: "They（他们）指医生，分着吃、吃小块，正是怎样吃的建议。",
     F: "“武汉的食品厂很忙”是第 2 段的内容，填在第 41 空。",
     G: "它是陈先生的话，讲的是温馨的时光，不是医生的建议。它填在第 3 段的第 43 空。" },
@@ -457,9 +458,9 @@
   r: "sorry 是形容词，放在 felt（感到）后面，说明别的植物心里的感受。feel sorry for… 的意思是“为……感到惋惜、难过”。",
   w: {
     A: ["adj.","be happy to do sth. 高兴做某事","The children were happy to sit under the big tree.","孩子们坐在大树下，很{高兴}。","别的植物认为大树正在被伤害，不会为它高兴。"],
-    B: ["adj.","feel sorry for… 为……感到惋惜","We felt sorry for the old tree after the storm.","暴风雨过后，我们都为那棵老树感到{惋惜}。","别的植物认为藤蔓在伤害大树，替大树惋惜，意思通顺，也和 for 搭配。"],
+    B: ["adj.","feel sorry for… 为……感到惋惜","We felt sorry for the old tree after the storm.","暴风雨过后，我们为那棵老树感到{惋惜}。","别的植物认为藤蔓在伤害大树，替大树惋惜，意思通顺，也和 for 搭配。"],
     C: ["adj.","be angry with sb. 生某人的气","The farmer was angry with the boys for breaking his trees.","男孩们弄断了农夫的树，农夫很{生气}。","“生某人的气”说 be angry with sb.。大树没有做错事，别的植物不用生它的气。"],
-    D: ["adj.","be tired of… 对……厌倦","He was tired after climbing the hill all morning.","爬了一上午的山，他觉得很{疲倦}。","疲倦就是累。别的植物累不累，和藤蔓伤害大树没有关系。"] },
+    D: ["adj.","feel tired 感到疲倦","He was tired after climbing the hill all morning.","爬了一上午的山，他觉得很{疲倦}。","疲倦就是累。别的植物累不累，和藤蔓伤害大树没有关系。"] },
   k: "形容词辨析：feel sorry for",
   e: "容易错选 C，觉得藤蔓做了坏事，别人会生气。但这句话说的是对大树的感受，不是对藤蔓的。" },
 "52": {
@@ -499,16 +500,16 @@
   l: "风想吹走藤蔓，藤蔓却还在，说明没有成功，所以选 worked（起作用）。",
   r: "worked 是谓语动词，主语是 it（风想吹走藤蔓这件事）。讲过去的事，用一般过去时，work 直接加 ed。work 在这里不是“工作”，是“起作用、成功”。",
   w: {
-    A: ["v.","fail the exam 考试不及格","He failed many times, but he never gave up.","他{失败}了很多次，但从不放弃。","never failed 是“从来没有失败”，意思是每次都把藤蔓吹走了，和下一句相反。"],
+    A: ["v.","fail the exam 考试不及格","He failed many times, but he never gave up.","他{失败}了很多次，但从未放弃。","never failed 是“从来没有失败”，意思是每次都把藤蔓吹走了，和下一句相反。"],
     B: ["v.","start to do sth. 开始做某事","The wind started to blow hard in the evening.","傍晚，风{开始}猛烈地刮起来。","前面说风 tried（试过了），就不会是“从来没有开始”。"],
     C: ["v.","work well 效果好","I tried a new way to save the plant, and it worked.","我试了一个新办法来救这株植物，结果{起作用}了。","“从来没有起作用”，就是没有把藤蔓吹走，和下一句藤蔓还留着对得上。"],
-    D: ["v.","leave for… 动身去……","The birds left the forest before the winter came.","冬天来临之前，鸟儿们{离开}了森林。","这里要说的是风的办法有没有用，不是谁离开了没有。"] },
+    D: ["v.","leave for… 动身去……","The birds left the forest before winter came.","冬天来临之前，鸟儿们{离开}了森林。","这里要说的是风的办法有没有用，不是谁离开了没有。"] },
   k: "动词辨析：work 表示起作用",
   e: "容易错选 A，因为没吹走就是失败。但前面有 never（从来没有），never failed 是“从来没有失败”，意思反了。" },
 "55": {
   z: "尽管",
   m: [
-    ["questioned the tree's choice","指的是",8,"let the vine stay","the tree's choice 是“大树的选择”，指的是上一句说的事：大树任由藤蔓留在身边。路人们都觉得这样做不对。","质疑大树的选择","任由藤蔓留在身边"],
+    ["questioned the tree's choice","指的是",8,"let the vine stay","the tree's choice 是“大树的选择”，指的是上一句说的事：大树任由藤蔓留在身边。路人们都怀疑这个选择对不对。","质疑大树的选择","任由藤蔓留在身边"],
     ["questioned the tree's choice","事实却相反",9,"the vine didn't hurt it until now","路人们质疑大树，可事实是，藤蔓直到现在都没有伤害过它。it（它）指大树。有这样的事实，路人还是质疑，所以用“尽管”。","质疑大树的选择","藤蔓直到现在都没有伤害过它"],
     ["____","后面还在担心",10,"They believed","下一句接着讲路人的看法，They（他们）指的就是路人。可见这句话的重点是路人在质疑，空格后面只是补充一个事实。","","他们认为"] ],
   l: "藤蔓没有伤害大树，路人却还是质疑，所以选 though（尽管）。",
@@ -529,7 +530,7 @@
   r: "finally 是副词，修饰动词 kill（害死），说的是到最后会怎么样。形容词 final（最后的）后面加 ly，就变成副词 finally。",
   w: {
     A: ["adv.","finally + 动词 最终做到……","After three hours of walking, we finally reached the forest.","走了三个小时以后，我们{最终}到达了森林。","到现在都没有伤害，路人担心的是以后，用“最终”正合适。"],
-    B: ["adv.","run quickly 跑得快","The snow quickly covered the small path in the forest.","大雪{迅速地}盖住了森林里的小路。","过了这么多年都没有伤害到大树，说“迅速地害死它”对不上。"],
+    B: ["adv.","run quickly 跑得快","The snow quickly covered the small path in the forest.","雪{迅速地}盖住了森林里的小路。","过了这么多年都没有伤害到大树，说“迅速地害死它”对不上。"],
     C: ["adv.","stop suddenly 突然停下","The sky suddenly became dark before the storm.","暴风雨来临前，天空{突然}变暗了。","原文没有说会发生什么突然的事。路人担心的是时间长了以后的结果。"],
     D: ["adv.","win easily 轻松获胜","A strong man can easily break a thin stick.","强壮的人很{容易}就能折断一根细棍子。","藤蔓又细又弱，大树很强大，藤蔓不能很容易就害死它。"] },
   k: "副词辨析：说最后的结果",
@@ -586,7 +587,7 @@
   w: {
     A: ["adv.","when to do sth. 什么时候做某事","Nobody knows when the old tree was planted.","没有人知道这棵老树是{什么时候}种下的。","时间已经说了，就是 in the storm（在暴风雪中），不用再问什么时候。"],
     B: ["adv.","where to go 去哪里","Can you tell me where the birds spend the winter?","你能告诉我鸟儿们{在哪里}过冬吗？","这里说的是老树没有倒下，和“在哪里”没有关系。"],
-    C: ["adv.","how to do sth. 怎样做某事","The scientist showed us how plants drink water.","科学家告诉我们植物是{怎样}喝水的。","“怎样”问的是方法。后面科学家说的是老树没有倒的原因，要用“为什么”。"],
+    C: ["adv.","how to do sth. 怎样做某事","The scientist showed us how plants drink water.","科学家向我们展示了植物是{怎样}喝水的。","“怎样”问的是方法。后面科学家说的是老树没有倒的原因，要用“为什么”。"],
     D: ["adv.","That's why… 这就是……的原因","I want to know why leaves turn yellow in autumn.","我想知道秋天树叶{为什么}会变黄。","人们不明白老树没有倒的原因，后面科学家也说出了原因。"] },
   k: "连接词辨析：问的是原因",
   e: "容易错选 C。how 问的是方法，why 问的是原因，后面科学家说的是原因。" },
@@ -631,7 +632,7 @@
   w: {
     A: ["n.","keep a secret 保守秘密","The old forest has a secret that nobody knows.","这片古老的森林有一个没人知道的{秘密}。","unnoticed 是“不起眼的”，不是“保密的”。前面说的是藤蔓保护大树，和秘密没有关系。"],
     B: ["n.","win a prize 获奖","She won a prize for her picture of the forest.","她画的森林得了{奖}。","藤蔓不是谁发给大树的奖品，它是来保护大树的。"],
-    C: ["n.","have an interest in… 对……感兴趣","The boy shows great interest in trees and flowers.","这个男孩对花草树木表现出很大的{兴趣}。","“大树最大的兴趣”说不通，前面说的是藤蔓保护大树。"],
+    C: ["n.","have an interest in… 对……感兴趣","The boy shows great interest in trees and flowers.","这个男孩对树木和花朵表现出很大的{兴趣}。","“大树最大的兴趣”说不通，前面说的是藤蔓保护大树。"],
     D: ["n.","a good helper 好帮手","My little brother is a good helper in the garden.","在花园里，我弟弟是个好{帮手}。","藤蔓稳固大树、保护大树，正是大树的帮手。"] },
   k: "名词辨析：藤蔓对大树的作用",
   e: "容易错选 A，因为 unnoticed（不起眼的）让人想到秘密。但前面说的是藤蔓怎样保护大树。" },
@@ -639,7 +640,7 @@
   z: "意味着",
   m: [
     ["being weak","说的就是它",19,"the weak vine","being weak 是“柔弱”。故事里柔弱的，就是 the weak vine（这根柔弱的藤蔓）。","柔弱","这根柔弱的藤蔓"],
-    ["being useless","事实正好相反",20,"the tree's greatest helper","上一句说，它原来是大树最大的帮手。能帮上大忙，就不是无用的。所以柔弱不等于无用，“不等于”就是“不意味着”。","无用","大树最大的帮手"] ],
+    ["being useless","事实正好相反",20,"the tree's greatest helper","上一句说，藤蔓原来是大树最大的帮手。能帮上大忙，就不是无用的。所以柔弱不等于无用，“不等于”就是“不意味着”。","无用","大树最大的帮手"] ],
   l: "藤蔓柔弱，却是大树最大的帮手，所以柔弱不意味着无用，选 mean（意味着）。",
   r: "mean 是谓语动词，主语是 being weak（柔弱）。前面有 does not，后面的动词用原形，所以 mean 不加 s。mean 后面接动词 ing，意思是“意味着……”。",
   w: {

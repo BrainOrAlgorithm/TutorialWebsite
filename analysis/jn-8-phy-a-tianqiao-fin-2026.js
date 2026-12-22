@@ -233,7 +233,7 @@ var fig27 = svg(360, 240,
   idea: "先换算单位，再和生活里见过的东西比。",
   options: [
     { key: "A", correct: false, reason: "4kg 相当于 8 瓶 500mL 的矿泉水，课本没有这么重。八年级物理课本的质量只有几百克，也就是零点几千克。" },
-    { key: "B", correct: true, reason: "$36\\,\\text{km/h}=10\\,\\text{m/s}$，就是 10s 跑 100m。世界顶尖的短跑运动员能达到这个速度。" },
+    { key: "B", correct: true, reason: "$36\\,\\text{km/h}=10\\,\\text{m/s}$，就是 10s 跑 100m。世界顶尖的短跑运动员能达到这个速度。男子百米世界纪录是 9.58s，平均速度约 10.4m/s，和 10m/s 很接近，所以这个估计符合实际。" },
     { key: "C", correct: true, reason: "$m=\\dfrac{G}{g}=\\dfrac{500\\,\\text{N}}{10\\,\\text{N/kg}}=50\\,\\text{kg}$，和八年级学生的质量相符。" },
     { key: "D", correct: true, reason: "脉搏 1min 约跳 75 次，跳一次用 $\\dfrac{60\\,\\text{s}}{75}=0.8\\,\\text{s}$，跳 10 次大约用 $10\\times0.8\\,\\text{s}=8\\,\\text{s}$。" }],
   pitfalls: ["体重说的是重力，单位是 N；质量的单位是 kg。500N 对应的是 50kg，不是 500kg。"],

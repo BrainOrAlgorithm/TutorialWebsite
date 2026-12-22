@@ -150,7 +150,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     2,
-                    "$\\therefore 5$ 的算术平方根是 $\\sqrt5$"
+                    "算术平方根"
                   ]
                 ]
               }
@@ -2023,7 +2023,7 @@ window.JINAN_PAPERS.push({
                   "$\\angle OAM=\\angle NAM$（$AM$ 平分 $\\angle BAO$）",
                   "$AM=AM$（公共边）",
                   "$\\therefore \\triangle AOM\\cong\\triangle ANM$（AAS）",
-                  "$\\therefore MN=MO=m$，$AN=AO=6$"
+                  "$\\therefore MN=MO=m$，$AN=AO=6$（全等三角形的对应边相等）"
                 ],
                 "why": "两个直角三角形有一组相等的锐角，还有公共边 $AM$，条件够证全等。"
               },
@@ -2985,7 +2985,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "（2）列方程组",
                 "work": [
-                  "$\\begin{cases}x+y=10&①\\\\3x+2y=24&②\\end{cases}$"
+                  "$\\begin{cases}x+y=10\\quad\\text{①}\\\\3x+2y=24\\quad\\text{②}\\end{cases}$"
                 ],
                 "why": "一个大球升高 $3$ cm，$x$ 个升高 $3x$ cm；一个小球升高 $2$ cm，$y$ 个升高 $2y$ cm。"
               },
@@ -3709,7 +3709,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     8,
-                    "$BE=BC$"
+                    "$\\because BE=BC$"
                   ]
                 ]
               },
