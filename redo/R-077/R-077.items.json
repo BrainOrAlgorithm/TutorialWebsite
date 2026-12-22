@@ -1,0 +1,152 @@
+{
+ "id": "R-077",
+ "unknown": [
+  "boomerasking=bˈuməɹɹˌæskɪŋ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "tells",
+   "pos": "v.",
+   "key": "tells",
+   "text": "tells.",
+   "ps": "tˈɛlz .",
+   "file": "audio/w/tells.opus"
+  },
+  {
+   "kind": "w",
+   "w": "describe ... as",
+   "pos": "phr.",
+   "key": "describe-as~7d733116",
+   "text": "describe something as something.",
+   "ps": "dəskɹˈIb sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/describe-as~7d733116.opus"
+  },
+  {
+   "kind": "w",
+   "w": "makes",
+   "pos": "v.",
+   "key": "makes",
+   "text": "makes.",
+   "ps": "mˈAks .",
+   "file": "audio/w/makes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sing better than",
+   "pos": "",
+   "key": "sing-better-than",
+   "text": "sing better than.",
+   "ps": "sˈɪŋ bˈɛTəɹ ðən .",
+   "file": "audio/w/sing-better-than.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In China, people say \"Qie zi!\"",
+   "key": "cd65f2ae",
+   "text": "In China, people say \"Qie zi!\"",
+   "file": "audio/s/R-077/cd65f2ae.opus",
+   "ps": "ɪn ʧˈInə , pˈipᵊl sˈA “ ʧjˈɛ dzˈə ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Costs:",
+   "key": "26ec6ad1",
+   "text": "Costs.",
+   "file": "audio/s/R-077/26ec6ad1.opus",
+   "ps": "kˈɔsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【What is self-acceptance?】",
+   "key": "62c9035f",
+   "text": "What is self-acceptance?",
+   "file": "audio/s/R-077/62c9035f.opus",
+   "ps": "wˌʌt ɪz sˌɛlfəksˈɛptᵊns ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · Join Us for an Exploration of Chinese Arts!",
+   "key": "b767b5cd",
+   "text": "A. Join Us for an Exploration of Chinese Arts!",
+   "file": "audio/s/R-077/b767b5cd.opus",
+   "ps": "ˈA ʤˈYn ˌʌs fɔɹ ɐn ˌɛkspləɹˈAʃən ʌv ʧˌInˈiz ˈɑɹts !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The little boy was drawing a picture of his family.",
+   "key": "1edee31f",
+   "text": "The little boy was drawing a picture of his family.",
+   "file": "audio/s/R-077/1edee31f.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz dɹˈɔɪŋ ɐ pˈɪkʧəɹ ʌv hɪz fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The poem \"Drinking Wine\" was written after he left his job and started living in the countryside.",
+   "key": "e6bebcb3",
+   "text": "The poem \"Drinking Wine\" was written after he left his job and started living in the countryside.",
+   "file": "audio/s/R-077/e6bebcb3.opus",
+   "ps": "ðə pˈOəm “ dɹˈɪŋkɪŋ wˈIn ” wʌz ɹˈɪtᵊn ˈæftəɹ hi lˈɛft hɪz ʤˈɑb ænd stˈɑɹTᵻd lˈɪvɪŋ ɪn ðə kˈʌntɹisˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Brother Bear is good at drawing pictures of animals.",
+   "key": "82f49370",
+   "text": "Brother Bear is good at drawing pictures of animals.",
+   "file": "audio/s/R-077/82f49370.opus",
+   "ps": "bɹˈʌðəɹ bˈɛɹ ɪz ɡˈʊd æt dɹˈɔɪŋ pˈɪkʧəɹz ʌv ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our teachers will take photos for you.",
+   "key": "84e95b42",
+   "text": "Our teachers will take photos for you.",
+   "file": "audio/s/R-077/84e95b42.opus",
+   "ps": "ˌWəɹ tˈiʧəɹz wɪl tˈAk fˈOTˌOz fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "7th",
+   "key": "481f434a",
+   "text": "7th.",
+   "file": "audio/s/R-077/481f434a.opus",
+   "ps": "sˈɛvənθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last weekend, I went to Baotu Spring Park in Jinan to do some research.",
+   "key": "e115dc8e",
+   "text": "Last weekend, I went to Baotu Spring Park in Jinan to do some research.",
+   "file": "audio/s/R-077/e115dc8e.opus",
+   "ps": "lˈæst wˈikˌɛnd , ˌI wˈɛnt tə bˌWtˈu spɹˈɪŋ pˈɑɹk ɪn ʤˌinˈɑn tə dˈu sˌʌm ɹˈisˌɜɹʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The qilin is a mythical (虚构的) animal that stands for good luck.",
+   "key": "4f6e9103",
+   "text": "The qilin is a mythical animal that stands for good luck.",
+   "file": "audio/s/R-077/4f6e9103.opus",
+   "ps": "ðə ʧˌilˈin ɪz ɐ mˈɪθəkᵊl ˈænəmᵊl ðæt stˈændz fɔɹ ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But compared with these ways we try to hide our self-centredness, boomerasking may be worse because it reduces the benefits of asking questions.",
+   "key": "ab42aab4",
+   "text": "But compared with these ways we try to hide our self-centredness, boomerasking may be worse because it reduces the benefits of asking questions.",
+   "file": "audio/s/R-077/ab42aab4.opus",
+   "ps": "bˌʌt kəmpˈɛɹd wɪð ðiz wˈAz wi tɹˈI tə hˈId ˌWəɹ sˌɛlfsˈɛntəɹdnəs , bˈuməɹɹˌæskɪŋ mˈA bi wˈɜɹs bəkˈʌz ɪt ɹədˈusᵻz ðə bˈɛnəfɪts ʌv ˈæskɪŋ kwˈɛsʧᵊnz ."
+  }
+ ]
+}
