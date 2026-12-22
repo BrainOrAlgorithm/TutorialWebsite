@@ -6361,7 +6361,63 @@ window.JINAN_PAPERS.push({
               "summer n. 夏天"
             ]
           },
-          "stemZh": "A: 你为什么喜欢夏天？\nB: ______。"
+          "stemZh": "A: 你为什么喜欢夏天？\nB: ______。",
+          "sit": {
+            "en": "Because I can eat ice cream.",
+            "zh": "因为我能吃冰淇淋。",
+            "see": "图里有一个女孩趴在桌边，手里拿着冰淇淋。",
+            "ask": "A 问 Why do you like summer?（你为什么喜欢夏天？）Why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n看图可以知道，原因是能吃冰淇淋。\nA 用的是 do … like，说的是平时的情况，所以 B 也说平时的情况，用 can（能）+ 动词原形（词典里的写法）。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Because 是“因为”，用来回答 Why（为什么）。后面要接一个完整的句子，有主语（句子说的是谁），也有动词。"
+              ],
+              [
+                "I can",
+                "我能",
+                "A 问的是 you（你），B 回答时换成 I（我）。can 是“能、可以”。"
+              ],
+              [
+                "eat",
+                "吃",
+                "can 后面的动词用原形，所以写 eat，不加 s，也不加 ing。"
+              ],
+              [
+                "ice cream",
+                "冰淇淋",
+                "ice cream 是“冰淇淋”。这里说的是这种食物，不去数有几个，所以前面不加 an，后面也不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Because I can have ice cream.",
+                "have 也有“吃”的意思"
+              ],
+              [
+                "Because I like eating ice cream.",
+                "意思是“因为我喜欢吃冰淇淋”，like 后面用 eating，也可以用 to eat"
+              ],
+              [
+                "Because I can eat lots of ice cream.",
+                "多了 lots of（很多）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉主语，写成 Because can eat ice cream；写成 I can eating ice cream，can 后面要用动词原形 eat。",
+            "k": "回答原因：Because + 主语 + can + 动词原形",
+            "w": [
+              [
+                "because",
+                "conj.",
+                "因为"
+              ],
+              [
+                "ice cream",
+                "n.",
+                "冰淇淋"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6398,7 +6454,59 @@ window.JINAN_PAPERS.push({
               "grow up 长大"
             ]
           },
-          "stemZh": "A: Bob 长大后想当什么？\nB: ______。"
+          "stemZh": "A: Bob 长大后想当什么？\nB: ______。",
+          "sit": {
+            "en": "He wants to be an engineer.",
+            "zh": "他想当一名工程师。",
+            "see": "图里的人戴着安全帽，站在工地上看图纸，身后有塔吊和高楼。",
+            "ask": "A 问 What does Bob want to be when he grows up?（鲍勃长大后想当什么？）问的是职业，看图可以知道是工程师。\nA 用的是 does … want，说的是现在的想法，所以 B 也用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Bob（鲍勃）。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to + 动词原形，是“想做某事”。want to be 是“想当”，后面接职业。主语 He 只有一个人，所以 want 后面要加 s；to 后面的 be 用原形。"
+              ],
+              [
+                "an engineer",
+                "一名工程师",
+                "engineer 是“工程师”。说一个人的职业，前面要加 a 或 an。用 a 还是 an 要看读音，engineer 开头读 /e/，是元音，所以用 an。"
+              ]
+            ],
+            "also": [
+              [
+                "He wants to be an architect.",
+                "architect 是“建筑师”，也符合图，前面同样用 an"
+              ],
+              [
+                "He wants to become an engineer.",
+                "become 是“成为”，和 be 意思差不多"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 He want to be；把 an engineer 写成 a engineer。",
+            "k": "说想当什么：He / She wants to be + a / an + 职业",
+            "w": [
+              [
+                "engineer",
+                "n.",
+                "工程师"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6439,7 +6547,54 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝"
             ]
           },
-          "stemZh": "A: 你们家将怎样庆祝端午节？\nB: ______。"
+          "stemZh": "A: 你们家将怎样庆祝端午节？\nB: ______。",
+          "sit": {
+            "en": "We will make zongzi.",
+            "zh": "我们会包粽子。",
+            "see": "图里一家人围在桌边，低着头，手里都在包东西，桌上放着碗。",
+            "ask": "A 问 How will your family celebrate the Dragon Boat Festival?（你们家将怎样庆祝端午节？）B 要说出打算做的事。端午节一家人围着桌子动手，是在包粽子。\nA 用了 will（会、将要），说的是以后的事，所以 B 也用 will + 动词原形。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 your family（你们家），B 说自己一家人，所以用 We（我们）。"
+              ],
+              [
+                "will",
+                "会",
+                "will 是“会、将要”，说以后的事。不管主语是谁，will 都不变。"
+              ],
+              [
+                "make zongzi",
+                "包粽子",
+                "“包粽子”就是做粽子，用 make（做）。will 后面用动词原形，所以写 make。粽子可以直接用拼音 zongzi，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We'll make zongzi together.",
+                "多了 together（一起）"
+              ],
+              [
+                "We will make rice dumplings.",
+                "rice dumplings 也可以指“粽子”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 will，写成 We make zongzi，和 A 问的以后的事对不上；写成 We will making zongzi，will 后面要用动词原形 make。",
+            "k": "说以后要做的事：We will + 动词原形",
+            "w": [
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ],
+              [
+                "the Dragon Boat Festival",
+                "phr.",
+                "端午节"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6477,7 +6632,68 @@ window.JINAN_PAPERS.push({
               "cover an area of 占地面积为"
             ]
           },
-          "stemZh": "A: ______？\nB: 青海湖。它的面积是 4,340 平方千米。"
+          "stemZh": "A: ______？\nB: 青海湖。它的面积是 4,340 平方千米。",
+          "sit": {
+            "en": "Which is the largest lake in China?",
+            "zh": "中国最大的湖是哪个？",
+            "see": "图里比较了四个湖的面积。青海湖是 4340 平方千米，另外三个湖是 2933、2432 和 2425，青海湖最大。",
+            "ask": "B 回答 Qinghai Lake（青海湖），说出的是一个湖，所以 A 问的是“哪个湖”，用 Which（哪个）开头。\nB 接着说了面积，图里又拿四个湖来比，青海湖的数字最大。青海湖是中国最大的湖，所以 A 问的是“中国最大的湖是哪个”。\n说的是事实，用一般现在时（说现在的情况或事实）。",
+            "parts": [
+              [
+                "Which",
+                "哪个",
+                "Which 是“哪个”，用来从几个里面问出一个。"
+              ],
+              [
+                "is",
+                "是",
+                "问的是一个湖，所以用 is。问句里 is 紧跟在 Which 后面。"
+              ],
+              [
+                "the largest lake",
+                "最大的湖",
+                "large 是“大的”。三个或三个以上放在一起比，说“最大的”，就在 large 后面加 st，写成 largest（这种表示“最……”的形式叫最高级），前面要加 the。lake 是“湖”。"
+              ],
+              [
+                "in China",
+                "中国",
+                "in China 是“在中国”，说明是在哪个范围里比。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the largest lake in China?",
+                "用 What（什么）开头也可以"
+              ],
+              [
+                "Which lake is the largest in China?",
+                "把 lake 放到 Which 后面，意思是“哪个湖最大”"
+              ],
+              [
+                "Which is the biggest lake in China?",
+                "biggest 是 big（大的）的最高级，要多写一个 g，再加 est"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 largest（最大的）前面的 the；写成 the most large lake，large 的最高级是在后面加 st，写成 largest，不用 most。",
+            "k": "问哪个最……：Which is the + 形容词最高级 + 名词 + in + 地方?",
+            "w": [
+              [
+                "large",
+                "adj.",
+                "大的（最高级 largest）"
+              ],
+              [
+                "lake",
+                "n.",
+                "湖"
+              ],
+              [
+                "area",
+                "n.",
+                "面积"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6497,7 +6713,9 @@ window.JINAN_PAPERS.push({
             "How long ago did your father plant the tree?",
             "How long ago did your father plant this tree?",
             "How long ago was the tree planted?",
-            "How long ago was this tree planted?"
+            "How long ago was this tree planted?",
+            "When did your dad plant the tree?",
+            "When did your dad plant this tree?"
           ],
           "score": 2,
           "visual": "eng9b_tq_mock3_2026_q80",
@@ -6512,7 +6730,64 @@ window.JINAN_PAPERS.push({
               "be born 出生"
             ]
           },
-          "stemZh": "A: ______？\nB: 15 年前。我出生的时候，我爸爸种下了它。"
+          "stemZh": "A: ______？\nB: 15 年前。我出生的时候，我爸爸种下了它。",
+          "sit": {
+            "en": "When did your father plant the tree?",
+            "zh": "你爸爸是什么时候种这棵树的？",
+            "see": "图里有一座房子，房子前面有一棵大树。",
+            "ask": "B 回答 15 years ago（15 年前），是一个时间，所以 A 问的是“什么时候”，用 When 开头。\nB 又说 My father planted it when I was born（我出生的时候，我爸爸种下了它），it（它）指图里的树，所以 A 问的是“你爸爸什么时候种的树”。\nB 用了 planted，它是 plant（种）的过去式，说明是过去的事，A 问的时候要用 did。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，用来问时间，放在句子最前面。"
+              ],
+              [
+                "did your father",
+                "你爸爸",
+                "问过去的事，用 did，放在主语前面。B 说的是 my father（我爸爸），A 问对方，要换成 your father（你爸爸）。"
+              ],
+              [
+                "plant",
+                "种",
+                "plant 在这里是动词，意思是“种（植物）”。前面已经有 did 表示过去，所以 plant 用原形，不加 ed。"
+              ],
+              [
+                "the tree",
+                "这棵树",
+                "tree 是“树”。说的是图里的那一棵，两个人都知道，所以前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the tree planted?",
+                "意思是“这棵树是什么时候种的”，树是被种的，用 was + 过去分词 planted"
+              ],
+              [
+                "When did your father plant this tree?",
+                "the 换成 this（这）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 When did your father planted the tree?，用了 did，后面的动词要变回原形 plant；把 your father（你爸爸）写成 my father（我爸爸），那是 B 的说法。",
+            "k": "问过去做某事的时间：When did + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种植"
+              ],
+              [
+                "be born",
+                "phr.",
+                "出生"
+              ],
+              [
+                "ago",
+                "adv.",
+                "以前"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

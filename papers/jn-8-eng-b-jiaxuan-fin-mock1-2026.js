@@ -5819,6 +5819,62 @@ window.JINAN_PAPERS.push({
               "shake hands 握手",
               "just adv. 只；仅仅"
             ]
+          },
+          "sit": {
+            "en": "We usually just say \"hello\" or shake hands.",
+            "zh": "我们通常只说“你好”或者握手。",
+            "ask": "谁：我们。做什么：说“你好”，或者握手。两个动作用 or（或者）连起来。\n“通常”说的是平时的习惯，所以用一般现在时。主语是 We（我们），动词用原形，不加 s。",
+            "parts": [
+              [
+                "We usually",
+                "我们通常",
+                "usually 是“通常”，放在动词 say（说）前面。"
+              ],
+              [
+                "just say",
+                "只说",
+                "just 在这里是“只；仅仅”，放在 say 前面。say 是“说”，后面直接接说出来的话。主语是 We（我们），所以 say 用原形。"
+              ],
+              [
+                "\"hello\"",
+                "“你好”",
+                "hello 是“你好”。这是嘴里说出来的话，所以加引号。"
+              ],
+              [
+                "or",
+                "或者",
+                "or 是“或者”，把 say（说）和 shake（握）两个动作连起来，前后两个动词都用原形。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake 是“握；摇”，shake hands 是固定搭配“握手”。握手要两个人的手，所以 hand（手）后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We usually only say \"hello\" or shake hands.",
+                "only 也是“只”，和 just 意思一样"
+              ],
+              [
+                "We normally just say \"hello\" or shake hands.",
+                "normally 是“通常；一般”，可以代替 usually"
+              ]
+            ],
+            "e": "常见的错有两个：写成 shake hand，漏了 s；写成 We are usually just say，多了 are。say（说）本身就是动词，前面不用再加 are。",
+            "k": "说平时的习惯：主语 + usually + 动词原形（主语是 I、we、you、they 时）",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
           }
         },
         {
@@ -5843,6 +5899,52 @@ window.JINAN_PAPERS.push({
               "luck n. 运气",
               "unlucky adj. 不幸的；倒霉的",
               "What + n.! 多么……啊！"
+            ]
+          },
+          "sit": {
+            "en": "What luck on my unlucky day!",
+            "zh": "这么倒霉的一天，竟还有这等好运！",
+            "ask": "这句话是在感叹“运气真好”，不是在问问题。感叹一样东西，用 What + 名词开头。\n先写感叹的内容“这等好运”，再写是在哪一天“这么倒霉的一天”。\n这种感叹句可以只留最要紧的词，后面不写动词，所以不用考虑时态。",
+            "parts": [
+              [
+                "What luck",
+                "这等好运",
+                "What + 名词放在句首，用来感叹。luck 是“运气；好运”，What luck 就是“多好的运气”，也就是“竟有这等好运”。运气不能一个一个数，所以前面不加 a，后面不加 s。"
+              ],
+              [
+                "on",
+                "",
+                "说“在某一天”，day（天）前面用 on（在）。"
+              ],
+              [
+                "my unlucky day",
+                "这么倒霉的一天",
+                "unlucky 是“倒霉的；不幸的”。lucky 是“幸运的”，前面加 un 意思就反过来了。my 是“我的”，说的是我自己倒霉的这一天。"
+              ]
+            ],
+            "also": [
+              [
+                "What luck on such an unlucky day!",
+                "such an unlucky day 是“这么倒霉的一天”，更贴近中文。unlucky 开头是元音，所以用 an"
+              ],
+              [
+                "What good luck on this unlucky day!",
+                "luck 前面加了 good（好的），my 换成 this（这）"
+              ]
+            ],
+            "e": "不要写成 What a luck。luck（运气）不能数，前面不加 a。也不要写成 How luck，How 后面接的是形容词或副词，luck 是名词，要用 What。",
+            "k": "感叹不能数的东西：What（+ 形容词）+ 不可数名词，前面不加 a",
+            "w": [
+              [
+                "luck",
+                "n.",
+                "运气；好运"
+              ],
+              [
+                "unlucky",
+                "adj.",
+                "倒霉的；不幸的"
+              ]
             ]
           }
         },
@@ -5875,6 +5977,56 @@ window.JINAN_PAPERS.push({
               "when conj. 当……时",
               "past continuous 过去进行时"
             ]
+          },
+          "sit": {
+            "en": "What were you doing when it snowed heavily?",
+            "zh": "下大雪的时候，你正在做什么？",
+            "ask": "问的是“你正在做什么”，用 What（什么）开头。后面再用 when（当……的时候）带出“下大雪”。\n中文没有写时间，答案把下大雪当成过去的事。问那个时候你手上正在做什么，用过去进行时：was / were + 动词的 -ing 形式。\n“下大雪”也是过去的事，用一般过去时，动词变成过去式。",
+            "parts": [
+              [
+                "What were you doing",
+                "你正在做什么",
+                "原来的顺序是 you were doing（你当时正在做），变成问句时，were 放到 you 前面。主语是 you（你），所以用 were，不用 was。do 是“做”，正在做，写成 doing。"
+              ],
+              [
+                "when",
+                "的时候",
+                "when 是“当……的时候”，后面接一个完整的小句子，要有主语和动词。"
+              ],
+              [
+                "it snowed heavily",
+                "下大雪",
+                "说天气用 it 作主语，这里的 it 不翻译成“它”。snow 在这里是动词“下雪”，说的是过去，所以加 ed，写成 snowed。heavily 是“大量地；猛烈地”，由 heavy（重的；大的）变来：y 变成 i，再加 ly。它放在 snowed 后面，说雪下得大。"
+              ]
+            ],
+            "also": [
+              [
+                "What were you doing when it was snowing heavily?",
+                "was snowing 是“当时正在下雪”，强调雪正下着"
+              ],
+              [
+                "What were you doing when it snowed hard?",
+                "hard 在这里也是“猛烈地”，说雪下得大"
+              ],
+              [
+                "When it snowed heavily, what were you doing?",
+                "把“下大雪的时候”放到前面，中间要加逗号"
+              ]
+            ],
+            "e": "不要写成 What did you doing。doing（正在做）前面要用 were。也不要写成 it snowed heavy，说雪下得怎么样，要用 heavily，不用 heavy。",
+            "k": "问过去某个时候正在做什么：What were you doing when + 主语 + 动词过去式",
+            "w": [
+              [
+                "heavily",
+                "adv.",
+                "（雨、雪下得）大"
+              ],
+              [
+                "snow",
+                "v.",
+                "下雪"
+              ]
+            ]
           }
         },
         {
@@ -5904,6 +6056,62 @@ window.JINAN_PAPERS.push({
               "normal adj. 正常的",
               "on time 准时",
               "a few minutes late 晚几分钟"
+            ]
+          },
+          "sit": {
+            "en": "It's normal to be on time or a few minutes late.",
+            "zh": "准时或晚到几分钟都是正常的。",
+            "ask": "这句话说的是“做某事是正常的”，用 It's + 形容词 + to + 动词原形。\n“某事”有两件：准时，或者晚到几分钟，用 or（或）连起来。\n说的是一般的情况，不是某一次，所以用一般现在时，写 It's。",
+            "parts": [
+              [
+                "It's normal",
+                "都是正常的",
+                "It's 是 It is 的缩写。normal 是“正常的”。这里的 It 不翻译，它先占住开头的位置，指的是后面 to 带出来的那件事。"
+              ],
+              [
+                "to be on time",
+                "准时",
+                "on time 是固定搭配“准时”。它不是动词，所以前面要有 be。to 后面用动词原形，写成 to be。"
+              ],
+              [
+                "or",
+                "或",
+                "or 是“或者”，连起“准时”和“晚到几分钟”。后半句和前面共用 to be，所以不用再写一遍。"
+              ],
+              [
+                "a few minutes late",
+                "晚到几分钟",
+                "a few 是“几个”，后面接复数名词，所以 minute（分钟）要加 s。late 是“晚的；迟到的”。晚了多久，要把时间放在 late 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "It's normal to arrive on time or a few minutes late.",
+                "arrive 是“到达”，用它就不用 be"
+              ],
+              [
+                "Being on time or a few minutes late is normal.",
+                "把两件事放到句首作主语，be 要变成 Being"
+              ]
+            ],
+            "e": "不要写成 late a few minutes。英文是先说几分钟，再说晚：a few minutes late。也不要漏掉 be，写成 to on time。",
+            "k": "做某事是……的：It's + 形容词 + to + 动词原形",
+            "w": [
+              [
+                "on time",
+                "phr.",
+                "准时"
+              ],
+              [
+                "normal",
+                "adj.",
+                "正常的"
+              ],
+              [
+                "a few",
+                "phr.",
+                "几个（后面接复数名词）"
+              ]
             ]
           }
         },
@@ -5939,6 +6147,52 @@ window.JINAN_PAPERS.push({
               "silly adj. 愚蠢的",
               "something pron. 某事"
             ]
+          },
+          "sit": {
+            "en": "I'm worried about doing something silly.",
+            "zh": "我担心自己会做蠢事。",
+            "ask": "谁：我。怎么样：担心。担心什么：做蠢事。\n说的是我现在的心情，所以用一般现在时，写 I'm。",
+            "parts": [
+              [
+                "I'm worried about",
+                "我担心",
+                "I'm 是 I am 的缩写。worried 是形容词“担心的”，前面要有 am。be worried about 是固定搭配“担心……”，后面接担心的事。"
+              ],
+              [
+                "doing",
+                "自己会做",
+                "do 是“做”。about 后面接动词时，动词要用 -ing 形式，所以写成 doing。做的人就是我自己，不用再写一遍。"
+              ],
+              [
+                "something silly",
+                "蠢事",
+                "something 是“某件事”，silly 是“愚蠢的”。形容词要放在 something 后面，所以是 something silly。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm worried that I will do something silly.",
+                "that 后面接完整的小句子，会做的事还没发生，用 will do"
+              ],
+              [
+                "I'm worried about doing something stupid.",
+                "stupid 也是“愚蠢的”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 about do，about 后面的动词要用 doing；写成 silly something，silly（愚蠢的）要放在 something（某件事）后面。",
+            "k": "担心做某事：be worried about + 动词 -ing；something + 形容词",
+            "w": [
+              [
+                "be worried about",
+                "phr.",
+                "担心……"
+              ],
+              [
+                "silly",
+                "adj.",
+                "愚蠢的"
+              ]
+            ]
           }
         },
         {
@@ -5965,7 +6219,58 @@ window.JINAN_PAPERS.push({
               "heard（hear 的过去分词）"
             ]
           },
-          "stemZh": "汉译英：Peter 曾经听说过这本书吗？"
+          "stemZh": "汉译英：Peter 曾经听说过这本书吗？",
+          "sit": {
+            "en": "Has Peter ever heard of this book?",
+            "zh": "Peter 曾经听说过这本书吗？",
+            "ask": "谁：Peter。做什么：听说过这本书。句末是“吗”，所以要写成问句。\n“曾经……过”问的是到现在为止有没有这个经历，用现在完成时：have / has + 动词的过去分词（动词的一种变化形式，跟在 have / has 后面用）。",
+            "parts": [
+              [
+                "Has Peter",
+                "Peter",
+                "原来的顺序是 Peter has heard（Peter 听说过），变成问句时，has 放到 Peter 前面。Peter 是一个人，所以用 has，不用 have。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，问有没有做过时常用，放在 Peter 和动词中间。"
+              ],
+              [
+                "heard of",
+                "听说过",
+                "hear 是“听见”，hear of 是固定搭配“听说”。前面有 has，所以用过去分词 heard，这个词要单独记。"
+              ],
+              [
+                "this book",
+                "这本书",
+                "this 是“这；这个”，book 是“书”。只有一本，book 不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Has Peter heard of this book before?",
+                "不用 ever，在句末用 before（以前）"
+              ],
+              [
+                "Has Peter ever heard about this book?",
+                "hear about 也是“听说”"
+              ]
+            ],
+            "e": "不要写成 Has Peter ever hear of this book。Has 后面的动词要用过去分词 heard。也不要漏掉 of，heard this book 就成了“听见这本书”。",
+            "k": "问有没有做过：Has + 一个人 + ever + 过去分词 …?",
+            "w": [
+              [
+                "hear of",
+                "phr.",
+                "听说（过去分词 heard of）"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          }
         },
         {
           "id": "82",
@@ -5993,6 +6298,62 @@ window.JINAN_PAPERS.push({
               "How long 多长时间",
               "volunteer n. 志愿者；v. 自愿做",
               "work as 担任"
+            ]
+          },
+          "sit": {
+            "en": "How long has he been a volunteer at the museum?",
+            "zh": "他在博物馆做志愿者多久了？",
+            "ask": "谁：他。做什么：在博物馆做志愿者。问的是“多久了”，用 How long 开头。\n他从过去开始做，一直做到现在，所以用现在完成时：has + 动词的过去分词。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "how long 问一件事持续了多长时间，放在句首。"
+              ],
+              [
+                "has he",
+                "他",
+                "he 是“他”，只有一个人，所以用 has。这是问句，has 放到 he 前面。"
+              ],
+              [
+                "been a volunteer",
+                "做志愿者",
+                "be a volunteer 是“是一名志愿者”，也就是“做志愿者”。前面有 has，be 要变成过去分词 been。volunteer 是“志愿者”，一个人，前面加 a。"
+              ],
+              [
+                "at the museum",
+                "在博物馆",
+                "museum 是“博物馆”。at the museum 是“在博物馆”，用 in 也可以。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has he worked as a volunteer at the museum?",
+                "work as 是“担任；做……工作”"
+              ],
+              [
+                "How long has he volunteered at the museum?",
+                "volunteer 也可以作动词“做志愿者”，过去分词是 volunteered"
+              ]
+            ],
+            "e": "不要写成 How long has he become a volunteer。become 是“变成”，一下子就完成了，不能持续，和“多久了”对不上。要用 been。",
+            "k": "问做了多久：How long + has + he / she + 过去分词 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "volunteer",
+                "n.",
+                "志愿者"
+              ],
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ]
             ]
           }
         },
@@ -6027,6 +6388,57 @@ window.JINAN_PAPERS.push({
               "defeat v. 打败",
               "The Old Man and the Sea《老人与海》"
             ]
+          },
+          "sit": {
+            "en": "A man can be destroyed but not defeated.",
+            "zh": "一个人可以被毁灭，但绝不能被打败。",
+            "ask": "谁：一个人。怎么样：可以被毁灭，但绝不能被打败。中间用 but（但是）连起来。\n两处都有“被”，说明这个人是承受动作的一方，用 be + 动词的过去分词。\n前面有“可以”（can），can 后面用动词原形，所以写成 can be + 过去分词。",
+            "parts": [
+              [
+                "A man",
+                "一个人",
+                "man 在这里指“人”，不只是说男人。一个人，前面加 A。"
+              ],
+              [
+                "can be destroyed",
+                "可以被毁灭",
+                "can 是“可以；能”，后面用动词原形 be。destroy 是“毁灭”，“被毁灭”要用过去分词 destroyed，直接加 ed。"
+              ],
+              [
+                "but",
+                "但",
+                "but 是“但是”，说明后面的意思和前面相反。"
+              ],
+              [
+                "not defeated",
+                "绝不能被打败",
+                "defeat 是“打败”，过去分词是 defeated。前面已经写过 can be，这里省掉，只留 not（不），意思就是“不能被打败”。中文的“绝”字，答案没有单独写出来，想写出来可以把 not 换成 never（绝不）。"
+              ]
+            ],
+            "also": [
+              [
+                "A man can be destroyed but never defeated.",
+                "never 是“绝不”，更贴近中文的“绝”字"
+              ],
+              [
+                "A man can be destroyed but can't be defeated.",
+                "后半句写完整，can't be defeated 是“不能被打败”"
+              ]
+            ],
+            "e": "不要写成 can destroyed，漏了 be；也不要写成 can be destroy，漏了 ed。“被毁灭”是 be destroyed，be 和 ed 两样都要有。",
+            "k": "可以被……：主语 + can be + 过去分词",
+            "w": [
+              [
+                "destroy",
+                "v.",
+                "毁灭；毁坏"
+              ],
+              [
+                "defeat",
+                "v.",
+                "打败；战胜"
+              ]
+            ]
           }
         },
         {
@@ -6055,6 +6467,62 @@ window.JINAN_PAPERS.push({
               "one of …之一",
               "volunteer v. 做志愿者",
               "for a long time 很长时间"
+            ]
+          },
+          "sit": {
+            "en": "One of my friends has volunteered here for a long time.",
+            "zh": "我的一个朋友已经在这里做了很长时间志愿工作了。",
+            "ask": "谁：我的一个朋友。做什么：在这里做志愿工作。做了多久：很长时间。\n“已经……做了很长时间”是从过去一直做到现在，所以用现在完成时：has + 动词的过去分词。",
+            "parts": [
+              [
+                "One of my friends",
+                "我的一个朋友",
+                "one of 是“……中的一个”，后面要用复数名词，所以 friend（朋友）加 s。意思是我的朋友里的一个。"
+              ],
+              [
+                "has",
+                "已经",
+                "has + 过去分词，表示从过去做到现在。主语说的是 One（一个），只有一个人，所以用 has，不用 have。"
+              ],
+              [
+                "volunteered",
+                "志愿工作",
+                "volunteer 在这里是动词“做志愿工作”。前面有 has，所以用过去分词 volunteered，直接加 ed。"
+              ],
+              [
+                "here",
+                "在这里",
+                "here 就是“在这里”，前面不用再加 in 或 at。"
+              ],
+              [
+                "for a long time",
+                "很长时间",
+                "for + 一段时间，表示持续了多久。a long time 是“很长时间”。"
+              ]
+            ],
+            "also": [
+              [
+                "A friend of mine has volunteered here for a long time.",
+                "a friend of mine 也是“我的一个朋友”"
+              ],
+              [
+                "One of my friends has been a volunteer here for a long time.",
+                "volunteer 在这里是名词“志愿者”，has 后面要写 been a volunteer"
+              ]
+            ],
+            "e": "常见的错有两个：写成 One of my friend，one of 后面要用复数 friends；写成 One of my friends have，说的是其中一个人，要用 has。",
+            "k": "……中的一个：One of + 复数名词 + has …；做了多久：for + 一段时间",
+            "w": [
+              [
+                "volunteer",
+                "v.",
+                "自愿做；做志愿工作"
+              ],
+              [
+                "for a long time",
+                "phr.",
+                "很长时间"
+              ]
             ]
           }
         },
@@ -6087,6 +6555,62 @@ window.JINAN_PAPERS.push({
               "drive home 开车回家",
               "strong wind 大风",
               "start v. 开始"
+            ]
+          },
+          "sit": {
+            "en": "We were driving home when the strong winds started.",
+            "zh": "我们正开车回家的时候，大风开始刮起来了。",
+            "ask": "这里有两件事：我们正开车回家；大风开始刮起来了。用 when（当……的时候）连起来。\n开车回家是当时正在做的事，用过去进行时：was / were + 动词的 -ing 形式。\n大风刮起来是中间突然发生的事，用一般过去时，动词用过去式。",
+            "parts": [
+              [
+                "We were driving",
+                "我们正开车",
+                "drive 是“开车”，去掉末尾的 e 再加 ing，写成 driving。主语 We（我们）不止一个人，说的又是过去，所以用 were。"
+              ],
+              [
+                "home",
+                "回家",
+                "drive home 是“开车回家”。home 在这里就是“往家去”，前面不加 to。"
+              ],
+              [
+                "when",
+                "的时候",
+                "when 是“当……的时候”，放在突然发生的那件事前面。"
+              ],
+              [
+                "the strong winds",
+                "大风",
+                "strong 是“强的”，wind 是“风”。英文说“大风”用 strong，不用 big。“大风”常写成复数 strong winds，写 the strong wind 也对。"
+              ],
+              [
+                "started",
+                "开始刮起来了",
+                "start 是“开始”。大风刮起来是已经发生的事，所以加 ed，写成 started。"
+              ]
+            ],
+            "also": [
+              [
+                "We were driving home when the strong wind began to blow.",
+                "began 是 begin（开始）的过去式，blow 是“刮”"
+              ],
+              [
+                "We were driving home when a strong wind started to blow.",
+                "a strong wind 是“一阵大风”"
+              ]
+            ],
+            "e": "不要写成 driving to home。home（回家）前面不加 to。也不要把“大风”写成 big winds，要写 strong winds。",
+            "k": "正在做某事时，另一件事发生了：主语 + was / were + 动词 -ing + when + 主语 + 动词过去式",
+            "w": [
+              [
+                "drive home",
+                "phr.",
+                "开车回家"
+              ],
+              [
+                "strong wind",
+                "phr.",
+                "大风"
+              ]
             ]
           }
         }

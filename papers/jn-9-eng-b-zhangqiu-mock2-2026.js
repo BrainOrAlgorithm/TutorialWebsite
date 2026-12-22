@@ -7376,7 +7376,59 @@ window.JINAN_PAPERS.push({
               "favorite adj. 最喜欢的"
             ]
           },
-          "stemZh": "A: 你最喜欢的蔬菜是什么？\nB: ______。"
+          "stemZh": "A: 你最喜欢的蔬菜是什么？\nB: ______。",
+          "sit": {
+            "en": "My favorite vegetable is carrots.",
+            "zh": "我最喜欢的蔬菜是胡萝卜。",
+            "see": "图里有几根胡萝卜。",
+            "ask": "A 问 What's your favorite vegetable?（你最喜欢的蔬菜是什么？）B 要说出一种蔬菜，看图可以知道是胡萝卜。\nA 用的是 What's，也就是 What is，说的是现在的情况，所以 B 也用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "My favorite vegetable",
+                "我最喜欢的蔬菜",
+                "A 问的是 your（你的），B 回答时换成 My（我的）。favorite 是“最喜欢的”，本身就有“最”的意思，前面不再加 most。vegetable 是“蔬菜”。"
+              ],
+              [
+                "is",
+                "是",
+                "主语（句子说的是什么）My favorite vegetable（我最喜欢的蔬菜）说的是一种蔬菜，所以用 is。"
+              ],
+              [
+                "carrots",
+                "胡萝卜",
+                "carrot 是“胡萝卜”。说的是这一类蔬菜，不是某一根，所以加 s，写成 carrots。"
+              ]
+            ],
+            "also": [
+              [
+                "I like carrots best.",
+                "like … best 是“最喜欢……”"
+              ],
+              [
+                "Carrots are my favorite vegetable.",
+                "把胡萝卜放在前面，主语 Carrots 是复数，所以用 are"
+              ]
+            ],
+            "e": "常见的错有两个：carrot 不加 s，写成 is carrot，胡萝卜能一根一根数，不能什么都不加、只写 carrot；写成 My favorite vegetable are carrots，动词要跟着前面的 vegetable（蔬菜）走，用 is。",
+            "k": "说最喜欢的东西：My favorite + 名词 + is + 东西",
+            "w": [
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "vegetable",
+                "n.",
+                "蔬菜"
+              ],
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7408,7 +7460,63 @@ window.JINAN_PAPERS.push({
               "What ... like? ……怎么样？"
             ]
           },
-          "stemZh": "A: 这些天很热。______？\nB: 明天会下雨。"
+          "stemZh": "A: 这些天很热。______？\nB: 明天会下雨。",
+          "sit": {
+            "en": "What will the weather be like?",
+            "zh": "天气会怎么样？",
+            "see": "图里有云，云下面在下雨。",
+            "ask": "A 先说 It's hot these days（这些天很热），说的是天气。B 回答 It will be rainy tomorrow（明天会下雨），说的也是天气，所以空格问的是“天气会怎么样”。\nB 用了 will（会、将要），说的是明天，还没有到，所以 A 也用 will 来问。",
+            "parts": [
+              [
+                "What",
+                "怎么样",
+                "What 和句子最后的 like 连在一起用，What … like 是“……怎么样”。"
+              ],
+              [
+                "will",
+                "会",
+                "will 是“会、将要”，说以后的事。问句里 will 放在主语前面。"
+              ],
+              [
+                "the weather",
+                "天气",
+                "weather 是“天气”。说的是当地的天气，两个人都知道，所以前面用 the。"
+              ],
+              [
+                "be like",
+                "",
+                "like 在这里是“像”，不是“喜欢”，和前面的 What 合起来问“怎么样”。will 后面用动词原形（词典里的写法），is 的原形是 be，所以写 be like。"
+              ]
+            ],
+            "also": [
+              [
+                "What will the weather be like tomorrow?",
+                "多了 tomorrow（明天）"
+              ],
+              [
+                "How will the weather be tomorrow?",
+                "用 How（怎么样）来问，最后就不写 like"
+              ],
+              [
+                "What's the weather going to be like?",
+                "be going to 也表示以后的事"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How will the weather be like?，用了 How 就不写 like，用了 What 才写 like；写成 What is the weather like?，这句话问的是现在的天气，和 B 的 will 对不上。",
+            "k": "问以后的天气：What will the weather be like + 时间?",
+            "w": [
+              [
+                "weather",
+                "n.",
+                "天气"
+              ],
+              [
+                "rainy",
+                "adj.",
+                "下雨的；多雨的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7421,7 +7529,8 @@ window.JINAN_PAPERS.push({
             "Who did you visit Xueye Lake with?",
             "Who did you travel to Xueye Lake with?",
             "Who did you go to Xueye Lake with last weekend?",
-            "Who went to Xueye Lake with you last weekend?"
+            "Who went to Xueye Lake with you last weekend?",
+            "Whom did you go to Xueye Lake with?"
           ],
           "score": 2,
           "visual": "eng9b_zq_m2_q78",
@@ -7436,7 +7545,64 @@ window.JINAN_PAPERS.push({
               "family n. 家人"
             ]
           },
-          "stemZh": "A: ______？\nB: 我和家人一起去了那里。"
+          "stemZh": "A: ______？\nB: 我和家人一起去了那里。",
+          "sit": {
+            "en": "Who did you go to Xueye Lake with?",
+            "zh": "你和谁一起去了雪野湖？",
+            "see": "图里是湖边的风景，右下角写着“雪野湖”。",
+            "ask": "B 回答 I went there with my family（我和家人一起去了那里），说的是和谁一起去的，所以 A 问的是“和谁”，用 Who（谁）开头。\nthere（那里）指图里的雪野湖，A 的问句里要把这个地名写出来。\nB 用了 went，它是 go（去）的过去式，说明是过去的事，A 问的时候要用 did。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "Who 是“谁”，用来问人，放在句子最前面。"
+              ],
+              [
+                "did you",
+                "你",
+                "问过去的事，用 did，放在主语 you 前面。B 说的是 I（我），A 问对方，用 you（你）。"
+              ],
+              [
+                "go to",
+                "去了",
+                "go to + 地方，是“去某地”。前面已经有 did 表示过去，所以 go 用原形。"
+              ],
+              [
+                "Xueye Lake",
+                "雪野湖",
+                "雪野用拼音 Xueye，湖是 Lake。这是地名，两个词的第一个字母都要大写。"
+              ],
+              [
+                "with",
+                "和",
+                "with 是“和……一起”。with 后面本来要写人，现在人变成了 Who，放到了最前面，with 就留在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Who went to Xueye Lake with you?",
+                "意思是“谁和你一起去了雪野湖”，这时 Who 是主语，不用 did，直接用 went"
+              ],
+              [
+                "With whom did you go to Xueye Lake?",
+                "把 with 也放到最前面，这时 Who 要写成 whom"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 with，写成 Who did you go to Xueye Lake?，就没有“和谁一起”的意思了；写成 Who did you went to，用了 did，后面要用原形 go。",
+            "k": "问和谁一起去：Who did you go to + 地方 + with?",
+            "w": [
+              [
+                "with",
+                "prep.",
+                "和……一起"
+              ],
+              [
+                "lake",
+                "n.",
+                "湖"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7541,7 +7707,59 @@ window.JINAN_PAPERS.push({
               "Could you please ...? 请你……好吗？"
             ]
           },
-          "stemZh": "A: Tom，______？\nB: 好的，妈妈。我这就来。"
+          "stemZh": "A: Tom，______？\nB: 好的，妈妈。我这就来。",
+          "sit": {
+            "en": "Could you help me put up the photo?",
+            "zh": "你能帮我把照片挂起来吗？",
+            "see": "图里一个男孩正把一个相框往墙上挂，旁边有一位女士，手伸向男孩那边。",
+            "ask": "B 回答 Sure, mom. I'm coming（好的，妈妈，我这就来）。说明 A 是妈妈，她在请 Tom（汤姆）帮忙。\n看图可以知道，要帮的忙是把照片挂到墙上。\n客气地请人帮忙，用 Could you + 动词原形。这里的 could 表示客气，说的不是过去的事。",
+            "parts": [
+              [
+                "Could you",
+                "你能",
+                "Could you …? 是“你能……吗”，用来客气地请别人做事。"
+              ],
+              [
+                "help me",
+                "帮我",
+                "help 是“帮助”。Could you 后面用动词原形，所以写 help。说话的是妈妈自己，帮的是“我”，help 后面用 me，不用 I。"
+              ],
+              [
+                "put up",
+                "挂起来",
+                "put up 是固定搭配，这里是“挂起、张贴”。help me 后面直接用动词原形 put，写 to put up 也对。"
+              ],
+              [
+                "the photo",
+                "照片",
+                "photo 是“照片”。说的是图里的那一张，前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please help me hang up the photo?",
+                "多了 please（请），hang up 也是“挂起来”"
+              ],
+              [
+                "Could you help me hang the photo on the wall?",
+                "hang … on the wall 是“把……挂在墙上”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 help me putting up，help me（帮我）后面不能用 putting，要用动词原形 put；空格前面是 Tom 和逗号，句子还没有结束，所以写进空格时 could 的 c 要小写。",
+            "k": "客气地请人帮忙：Could you help me + 动词原形 …?",
+            "w": [
+              [
+                "put up",
+                "phr.",
+                "挂起；张贴"
+              ],
+              [
+                "photo",
+                "n.",
+                "照片"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7595,7 +7813,69 @@ window.JINAN_PAPERS.push({
               "planet n. 行星（the earth 地球）"
             ]
           },
-          "stemZh": "A: 你为什么加入环保社团？\nB: ______。"
+          "stemZh": "A: 你为什么加入环保社团？\nB: ______。",
+          "sit": {
+            "en": "Because I want to help protect the earth.",
+            "zh": "因为我想帮忙保护地球。",
+            "see": "图里有一个地球，上面和下面各有一只手护着它。",
+            "ask": "A 问 Why do you join the environment club?（你为什么加入环保社团？）Why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n图里两只手护着地球，说明原因是想保护地球。\nA 用的是 do，说的是现在的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Because 是“因为”，用来回答 Why（为什么）。后面要接一个完整的句子。"
+              ],
+              [
+                "I want to",
+                "我想",
+                "A 问的是 you（你），B 回答时用 I（我）。want to + 动词原形，是“想做某事”。"
+              ],
+              [
+                "help",
+                "帮忙",
+                "help 是“帮忙、帮助”。前面有 want to，所以用原形。"
+              ],
+              [
+                "protect",
+                "保护",
+                "protect 是“保护”。help 后面可以直接接动词原形，所以写 protect。"
+              ],
+              [
+                "the earth",
+                "地球",
+                "earth 是“地球”。地球只有一个，前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Because I want to help save the earth.",
+                "save 是“拯救”"
+              ],
+              [
+                "Because I want to help protect our planet.",
+                "planet 是“行星”，our planet（我们的星球）指的就是地球"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 I want help protect，want（想）后面接动词时要有 to；写成 Because of I want to，because of 后面不能接句子，这里只用 Because。",
+            "k": "回答原因：Because I want to + 动词原形",
+            "w": [
+              [
+                "protect",
+                "v.",
+                "保护"
+              ],
+              [
+                "the earth",
+                "phr.",
+                "地球"
+              ],
+              [
+                "environment",
+                "n.",
+                "环境"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

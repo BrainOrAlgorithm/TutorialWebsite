@@ -7142,7 +7142,63 @@ window.JINAN_PAPERS.push({
               "fruit n. 水果"
             ]
           },
-          "stemZh": "A: ______？\nB: 当然。我喜爱所有的水果。"
+          "stemZh": "A: ______？\nB: 当然。我喜爱所有的水果。",
+          "sit": {
+            "en": "Would you like some bananas?",
+            "zh": "你想要一些香蕉吗？",
+            "see": "图里是一串香蕉。",
+            "ask": "B 回答 Sure.（当然。）是在答应对方，所以 A 是在问 B 要不要某样东西。\nB 又说 I love all fruit.（我喜爱所有的水果。）看图，A 问的水果是香蕉。\n客气地问别人要不要，用 Would you like …?",
+            "parts": [
+              [
+                "Would you like",
+                "你想要",
+                "Would you like …? 是“你想要……吗？”，比 Do you want …? 更客气。Would 放在最前面。"
+              ],
+              [
+                "some",
+                "一些",
+                "some 是“一些”。请别人吃东西，希望对方答应时，问句里也用 some，不用 any。"
+              ],
+              [
+                "bananas",
+                "香蕉",
+                "banana 是“香蕉”。前面有 some（一些），不止一根，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Would you like a banana?",
+                "只问要不要一根，用 a"
+              ],
+              [
+                "Would you like to eat some bananas?",
+                "would like to 后面接动词原形 eat（吃）"
+              ],
+              [
+                "Do you like bananas?",
+                "问的是喜不喜欢香蕉"
+              ]
+            ],
+            "e": "不要写成 Would you like some banana?，some 后面的 banana 要加 s。加动词时，不要写成 Would you like eat some bananas?，eat 前面要有 to。",
+            "k": "客气地问要不要：Would you like some + 东西?",
+            "w": [
+              [
+                "would like",
+                "phr.",
+                "想要"
+              ],
+              [
+                "banana",
+                "n.",
+                "香蕉"
+              ],
+              [
+                "fruit",
+                "n.",
+                "水果"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7164,7 +7220,9 @@ window.JINAN_PAPERS.push({
             "I visited a tea museum.",
             "We visited a tea museum.",
             "I had a great time at the Tea Museum.",
-            "I had fun at the Tea Museum."
+            "I had fun at the Tea Museum.",
+            "I had a good time at the Tea Museum.",
+            "We had a good time at the Tea Museum."
           ],
           "score": 2,
           "visual": "tq_g9_m1_apr2026_q77",
@@ -7179,7 +7237,63 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心"
             ]
           },
-          "stemZh": "A: Tom，你在学校组织的旅行中玩得开心吗？\nB: 是的，爸爸。______。"
+          "stemZh": "A: Tom，你在学校组织的旅行中玩得开心吗？\nB: 是的，爸爸。______。",
+          "sit": {
+            "en": "I went to the Tea Museum.",
+            "zh": "我去了茶博物馆。",
+            "see": "图里是一栋楼的大门，门的上方写着“茶博物馆”。",
+            "ask": "A 是爸爸，他问 Tom, did you have fun on your school trip?（Tom，你在学校组织的旅行中玩得开心吗？）B 是 Tom，他先回答 Yes（是的），空格接着说去了哪里。看图，是茶博物馆。\nA 用了 did，说的是过去的事，所以 B 用一般过去时，动词写成过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "Tom 说自己，用 I（我）。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go（去）的过去式是 went，这个词要单独记。go to + 地点，是“去某地”，这里的 to 不能漏。"
+              ],
+              [
+                "the Tea Museum",
+                "茶博物馆",
+                "tea 是“茶”，museum 是“博物馆”。这是一个地方的名字，所以 Tea 和 Museum 开头都要大写。前面加 the，指图里的这一座。"
+              ]
+            ],
+            "also": [
+              [
+                "We went to the Tea Museum.",
+                "和同学一起去的，用 We（我们）"
+              ],
+              [
+                "I visited the Tea Museum.",
+                "visit 是“参观”，后面直接接地点，不加 to"
+              ],
+              [
+                "I went to the Tea Museum with my classmates.",
+                "多说了“和我的同学一起”"
+              ]
+            ],
+            "e": "不要写成 I go to the Tea Museum。旅行已经结束了，要用过去式 went。也不要漏掉 to，写成 I went the Tea Museum。",
+            "k": "说去了哪里：主语 + went to + 地点",
+            "w": [
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ],
+              [
+                "school trip",
+                "phr.",
+                "学校组织的旅行"
+              ],
+              [
+                "have fun",
+                "phr.",
+                "玩得开心"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7211,7 +7325,68 @@ window.JINAN_PAPERS.push({
               "grandparents n. 祖父母；外祖父母"
             ]
           },
-          "stemZh": "A: ______？\nB: 一周一次。我每周六都去那里。"
+          "stemZh": "A: ______？\nB: 一周一次。我每周六都去那里。",
+          "sit": {
+            "en": "How often do you visit your grandparents?",
+            "zh": "你多久看望一次爷爷奶奶？",
+            "see": "图里有一个背着书包的女孩走进门，笑着挥手。屋里有两位老人，正高兴地迎接她。",
+            "ask": "B 回答 Once a week.（一周一次。）说的是多久一次，所以 A 用 How often 开头来问。\nB 又说 I go there every Saturday.（我每周六都去那里。）there（那里）指图里两位老人的家，所以问的是看望爷爷奶奶。\nB 用的 go（去）是一般现在时，说的是平时的习惯，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "How often 是“多久（一次）”，问一件事隔多长时间做一次。回答可以用 once a week（一周一次）。"
+              ],
+              [
+                "do you",
+                "你",
+                "句子里的动词是 visit（看望），用一般现在时来问，要在 you（你）前面加 do。do 只用来帮助提问，中文里没有对应的字。"
+              ],
+              [
+                "visit",
+                "看望",
+                "visit 是“看望”，后面直接接人，不加 to。前面有 do，所以用原形。"
+              ],
+              [
+                "your grandparents",
+                "爷爷奶奶",
+                "grandparents 指爷爷奶奶，也可以指外公外婆。有两个人，所以后面加 s。your 是“你的”。"
+              ]
+            ],
+            "also": [
+              [
+                "How often do you go to see your grandparents?",
+                "go to see 是“去看望”"
+              ],
+              [
+                "How often do you go to your grandparents' home?",
+                "问多久去一次爷爷奶奶家，grandparents' 是“爷爷奶奶的”"
+              ],
+              [
+                "How often do you visit your grandpa and grandma?",
+                "把爷爷和奶奶分开说"
+              ]
+            ],
+            "e": "不要用 How long 开头，How long 问的是持续多久，回答不会是 Once a week。也不要漏掉 do，写成 How often you visit your grandparents?",
+            "k": "问多久一次：How often do you + 动词原形 …?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "grandparents",
+                "n.",
+                "爷爷奶奶；外公外婆"
+              ],
+              [
+                "once a week",
+                "phr.",
+                "一周一次"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7248,7 +7423,59 @@ window.JINAN_PAPERS.push({
               "keep v. 饲养；保留"
             ]
           },
-          "stemZh": "A: Anne，你养这只狗多久了？\nB: 从 2024 年 4 月开始。______。"
+          "stemZh": "A: Anne，你养这只狗多久了？\nB: 从 2024 年 4 月开始。______。",
+          "sit": {
+            "en": "I have had it for two years.",
+            "zh": "我养它两年了。",
+            "see": "图里是一只小狗，上方写着时间：从 2024.4 到 2026.4。",
+            "ask": "A 问 How long have you had the dog, Anne?（Anne，你养这只狗多久了？）B 已经说了 Since April 2024.（从 2024 年 4 月开始。）空格再说一共养了多久。\n看图，从 2024 年 4 月到 2026 年 4 月，正好是两年。\nA 用 have you had 来问，是现在完成时：have / has + 过去分词（动词和 have、has 连用时的形式），所以 B 也用现在完成时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "have had",
+                "养",
+                "had 是 have（有；养）的过去分词。前面的 have 是现在完成时要用的，没有“有”的意思。两个词合起来表示从过去养到现在。"
+              ],
+              [
+                "it",
+                "它",
+                "it（它）代替 A 句里的 the dog（这只狗）。"
+              ],
+              [
+                "for two years",
+                "两年了",
+                "for + 一段时间，表示持续了多久。two 是“两”，不止一年，所以 year 后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I have had the dog for two years.",
+                "不用 it，直接写 the dog"
+              ],
+              [
+                "I have kept it for two years.",
+                "kept 是 keep（饲养）的过去分词"
+              ]
+            ],
+            "e": "不要写成 I have bought it for two years。买是一下子就完成的事，不能持续两年，要用 had。也不要写成 since two years，since 后面接开始的时间，for 后面才接一段时间。",
+            "k": "说持续了多久：主语 + have / has + 过去分词 + for + 一段时间",
+            "w": [
+              [
+                "have",
+                "v.",
+                "有；养（过去分词 had）"
+              ],
+              [
+                "for",
+                "prep.",
+                "（后面接一段时间）持续……"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7262,7 +7489,9 @@ window.JINAN_PAPERS.push({
             "When was the Jinan Yellow River Bridge completed?",
             "When was the Jinan Yellow River Bridge finished?",
             "When did they build the Jinan Yellow River Bridge?",
-            "When did people build the Jinan Yellow River Bridge?"
+            "When did people build the Jinan Yellow River Bridge?",
+            "In what year was the Jinan Yellow River Bridge built?",
+            "In which year was the Jinan Yellow River Bridge built?"
           ],
           "score": 2,
           "visual": "tq_g9_m1_apr2026_q80",
@@ -7277,7 +7506,68 @@ window.JINAN_PAPERS.push({
               "Asia n. 亚洲"
             ]
           },
-          "stemZh": "A: 真酷！______？\nB: 在 1982 年。它是当时亚洲最大的一座。"
+          "stemZh": "A: 真酷！______？\nB: 在 1982 年。它是当时亚洲最大的一座。",
+          "sit": {
+            "en": "When was the Jinan Yellow River Bridge built?",
+            "zh": "济南黄河大桥是什么时候建成的？",
+            "see": "图里是一座大桥，有高高的桥塔和很多拉索。左上角写着 Jinan Yellow River Bridge（济南黄河大桥）。",
+            "ask": "B 回答 In 1982.（在 1982 年。）是时间，所以 A 问的是“什么时候”，用 When 开头。\nB 又说 It was the largest one in Asia at that time.（它是当时亚洲最大的一座。）It（它）指图里的济南黄河大桥。\n桥是被人建的，要用 be + 过去分词。1982 年是过去，所以 be 写成 was。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，放在句子最前面。"
+              ],
+              [
+                "was",
+                "是",
+                "桥只有一座，又是过去的事，所以用 was。变成问句时，was 放到桥的名字前面。"
+              ],
+              [
+                "the Jinan Yellow River Bridge",
+                "济南黄河大桥",
+                "Yellow River 是“黄河”，bridge 是“桥”。这是桥的名字，所以 Jinan、Yellow、River、Bridge 开头都要大写。前面加 the，指图里的这座桥。"
+              ],
+              [
+                "built",
+                "建成",
+                "build（建造）的过去分词是 built。was … built 是“被建造”，因为桥不会自己建自己。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the bridge built?",
+                "只说“这座桥”，不写全名"
+              ],
+              [
+                "When did people build the Jinan Yellow River Bridge?",
+                "主语换成 people（人们），前面用 did，build 用原形"
+              ],
+              [
+                "When was the Jinan Yellow River Bridge completed?",
+                "complete 是“完成”，completed 是过去分词"
+              ]
+            ],
+            "e": "不要写成 When did the Jinan Yellow River Bridge build?，这样成了“桥去建造”。也不要写成 was … build，was 后面要用过去分词 built，最后一个字母是 t。",
+            "k": "问什么时候建的：When was + 建筑 + built?",
+            "w": [
+              [
+                "build",
+                "v.",
+                "建造（过去分词 built）"
+              ],
+              [
+                "bridge",
+                "n.",
+                "桥"
+              ],
+              [
+                "the Yellow River",
+                "phr.",
+                "黄河"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

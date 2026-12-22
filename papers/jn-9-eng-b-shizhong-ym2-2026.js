@@ -5494,7 +5494,8 @@ window.JINAN_PAPERS.push({
             "Does that wallet belong to Helen?",
             "Does the purse belong to Helen?",
             "Does this purse belong to Helen?",
-            "Does that purse belong to Helen?"
+            "Does that purse belong to Helen?",
+            "Is the wallet Helen's?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般疑问句与名词所有格 / belong to",
@@ -5508,7 +5509,58 @@ window.JINAN_PAPERS.push({
               "belong to 属于"
             ]
           },
-          "stemZh": "A: ______？\nB: 不，它不是海伦的。它是我的。"
+          "stemZh": "A: ______？\nB: 不，它不是海伦的。它是我的。",
+          "sit": {
+            "en": "Is this wallet Helen's?",
+            "zh": "这个钱包是海伦的吗？",
+            "see": "图里是一个打开的钱包。",
+            "ask": "B 说 No, it's not Helen's. It's mine.（不，它不是海伦的。它是我的。）说明 A 问的是“是不是海伦的”。\nit（它）指图里的钱包。\nB 用 No 开头，后面用的是 is，所以 A 把 Is 放在最前面来问。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "问“是不是”，把 Is 放到句子最前面。钱包只有一个，所以用 Is，不用 Are。"
+              ],
+              [
+                "this wallet",
+                "这个钱包",
+                "wallet 是“钱包”。this 是“这个”，后面接一个东西。"
+              ],
+              [
+                "Helen's",
+                "海伦的",
+                "人名后面加 's，是“某人的”。Helen's 就是“海伦的”，后面可以不再写 wallet。"
+              ]
+            ],
+            "also": [
+              [
+                "Is this Helen's wallet?",
+                "把 Helen's（海伦的）放到 wallet 前面"
+              ],
+              [
+                "Is that wallet Helen's?",
+                "that 是“那个”"
+              ],
+              [
+                "Is this purse Helen's?",
+                "purse 也是“钱包”，多指女士用的"
+              ]
+            ],
+            "e": "最容易漏掉 's，写成 Is this wallet Helen?，意思成了“这个钱包是海伦这个人吗”。说东西是谁的，名字后面要加 's。",
+            "k": "问东西是不是某人的：Is this + 东西 + 人名's?",
+            "w": [
+              [
+                "wallet",
+                "n.",
+                "钱包"
+              ],
+              [
+                "mine",
+                "pron.",
+                "我的（东西）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -5524,7 +5576,8 @@ window.JINAN_PAPERS.push({
             "There is a panda eating bamboo!",
             "A giant panda is eating bamboo.",
             "The giant panda is eating bamboo.",
-            "There is a giant panda eating bamboo."
+            "There is a giant panda eating bamboo.",
+            "A cute panda is eating bamboo."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在进行时（Look! + be doing）",
@@ -5537,7 +5590,63 @@ window.JINAN_PAPERS.push({
               "bamboo 竹子（不可数）"
             ]
           },
-          "stemZh": "A: 看！______\nB: 哇，真可爱！我们给它拍几张照片吧。"
+          "stemZh": "A: 看！______\nB: 哇，真可爱！我们给它拍几张照片吧。",
+          "sit": {
+            "en": "A panda is eating bamboo.",
+            "zh": "一只熊猫正在吃竹子。",
+            "see": "图里有一只大熊猫，面前是一大堆竹子，它正在吃。",
+            "ask": "A 先说 Look!（看！）是叫对方看眼前正在发生的事，所以用现在进行时：am / is / are + 动词的 -ing 形式。\nB 说 how cute（真可爱），还要给 it（它）拍照。it 指的就是图里的熊猫。\n看图，熊猫正在吃竹子。",
+            "parts": [
+              [
+                "A panda",
+                "一只熊猫",
+                "panda 是“熊猫”。第一次说到它，只有一只，前面用 A（一只）。"
+              ],
+              [
+                "is eating",
+                "正在吃",
+                "eat 是“吃”，正在做，所以加 -ing 写成 eating。前面还要有 is，因为熊猫只有一只。"
+              ],
+              [
+                "bamboo",
+                "竹子",
+                "bamboo 是“竹子”。说吃的竹子时，后面不加 s，前面也不用加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "There is a panda eating bamboo.",
+                "There is 是“有”，说“有一只熊猫在吃竹子”，这时 eating 前面不再加 is"
+              ],
+              [
+                "A giant panda is eating bamboo.",
+                "giant panda 是“大熊猫”"
+              ],
+              [
+                "The panda is eating bamboo.",
+                "用 The，指眼前的这只熊猫"
+              ]
+            ],
+            "e": "不要漏掉 is，写成 A panda eating bamboo。也不要写成 A panda eats bamboo，eats 说的是平时的习惯，这里说的是眼前正在吃。",
+            "k": "Look! 后面说眼前的事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "panda",
+                "n.",
+                "熊猫"
+              ],
+              [
+                "bamboo",
+                "n.",
+                "竹子"
+              ],
+              [
+                "take photos of",
+                "phr.",
+                "给……拍照"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5561,7 +5670,10 @@ window.JINAN_PAPERS.push({
             "You got a high score on the math test.",
             "You did well on the math test.",
             "You did really well on the math test.",
-            "You passed the math test."
+            "You passed the math test.",
+            "You did very well.",
+            "You did very well on the test.",
+            "You did well on the test."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时（祝贺考试高分）",
@@ -5574,7 +5686,63 @@ window.JINAN_PAPERS.push({
               "do a good job 做得很好"
             ]
           },
-          "stemZh": "A: 李老师，您能告诉我昨天的数学考试我考得怎么样吗？\nB: 恭喜你，星宇！______"
+          "stemZh": "A: 李老师，您能告诉我昨天的数学考试我考得怎么样吗？\nB: 恭喜你，星宇！______",
+          "sit": {
+            "en": "You got a high score.",
+            "zh": "你得了高分。",
+            "see": "图里有一个学生，双手拿着一张卷子，举在胸前。",
+            "ask": "A 问李老师，自己昨天的数学考试考得怎么样。B 就是李老师，他说 Congratulations（恭喜你），说明考得很好，空格要说出这个好成绩。\n考试是昨天的事，A 也用了 did，所以 B 用一般过去时，动词写成过去式。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "老师对着学生说话，用 You（你）。"
+              ],
+              [
+                "got",
+                "得了",
+                "get（得到）的过去式是 got。成绩已经得到了，所以用过去式。"
+              ],
+              [
+                "a high score",
+                "高分",
+                "high 是“高的”，score 是“分数”。“得高分”是 get a high score，high 前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You did well.",
+                "do well 是“考得好”，did 是 do 的过去式"
+              ],
+              [
+                "You got a good grade.",
+                "grade 是“成绩”，good grade 是“好成绩”"
+              ],
+              [
+                "You passed the exam.",
+                "pass 是“通过”，说考试及格了"
+              ]
+            ],
+            "e": "不要写成 You get a high score。考试是昨天的事，要用过去式 got。用 did 来写的时候，写 You did well，不要写成 You did good。",
+            "k": "说考得好：You got a + high / good + score；You did well.",
+            "w": [
+              [
+                "score",
+                "n.",
+                "分数"
+              ],
+              [
+                "get a high score",
+                "phr.",
+                "得高分"
+              ],
+              [
+                "congratulations",
+                "n.",
+                "祝贺；恭喜"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5589,7 +5757,8 @@ window.JINAN_PAPERS.push({
             "Have you finished reading this book yet?",
             "Have you finished reading the book yet?",
             "Have you finished this book yet?",
-            "Have you finished the book yet?"
+            "Have you finished the book yet?",
+            "Have you read the whole book?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在完成时（Have you finished doing...?）",
@@ -5602,7 +5771,69 @@ window.JINAN_PAPERS.push({
               "halfway through 进行到一半"
             ]
           },
-          "stemZh": "A: ______？\nB: 还没有，不过我已经看了一半多了。我真的很喜爱这本书！"
+          "stemZh": "A: ______？\nB: 还没有，不过我已经看了一半多了。我真的很喜爱这本书！",
+          "sit": {
+            "en": "Have you finished reading this book?",
+            "zh": "你读完这本书了吗？",
+            "see": "图里是一本打开的书。",
+            "ask": "B 回答 Not yet, but I'm more than halfway through.（还没有，不过我已经看了一半多了。）说明 A 问的是“看完了没有”。\nB 又说 I really love this book!（我真的很喜爱这本书！）所以问的就是这本书。\n问到现在为止做完了没有，用现在完成时：have + 过去分词（动词和 have、has 连用时的形式）。",
+            "parts": [
+              [
+                "Have",
+                "了吗",
+                "问“做完了没有”，用 Have + 人 + 过去分词。变成问句时，Have 放到最前面。"
+              ],
+              [
+                "you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "finished",
+                "完",
+                "finish 是“完成”。前面有 Have，所以用过去分词 finished。"
+              ],
+              [
+                "reading",
+                "读",
+                "read 是“读”。finish 后面接动词时，动词要加 -ing，finish reading 就是“读完”。"
+              ],
+              [
+                "this book",
+                "这本书",
+                "this 是“这”，指图里的这本书。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you finished this book?",
+                "不写 reading 也可以，对着书说，就是“看完”"
+              ],
+              [
+                "Have you finished reading the book yet?",
+                "yet 放在问句最后，是“已经”的意思"
+              ]
+            ],
+            "e": "不要写成 Have you finished to read this book? 或 Have you finished read this book? finish 后面的动词要加 -ing，写成 reading。",
+            "k": "问做完了没有：Have you finished + 动词 -ing …?",
+            "w": [
+              [
+                "finish doing",
+                "phr.",
+                "做完……"
+              ],
+              [
+                "not yet",
+                "phr.",
+                "还没有"
+              ],
+              [
+                "halfway",
+                "adv.",
+                "到一半"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5615,7 +5846,8 @@ window.JINAN_PAPERS.push({
             "How long does it take to get from Qianfo Mountain to Shandong Museum?",
             "How long does it take to go from Qianfo Mountain to Shandong Museum?",
             "How long does it take to go to Shandong Museum from Qianfo Mountain?",
-            "How long does it take to travel from Qianfo Mountain to Shandong Museum?"
+            "How long does it take to travel from Qianfo Mountain to Shandong Museum?",
+            "How much time does it take to get from Qianfo Mountain to Shandong Museum?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问路程耗时（How long does it take...?）",
@@ -5629,7 +5861,64 @@ window.JINAN_PAPERS.push({
               "in total 总共"
             ]
           },
-          "stemZh": "A: ______？\nB: 总共大约需要 24 分钟。"
+          "stemZh": "A: ______？\nB: 总共大约需要 24 分钟。",
+          "sit": {
+            "en": "How long does it take from Qianfo Mountain to Shandong Museum?",
+            "zh": "从千佛山到山东博物馆需要多长时间？",
+            "see": "图里是一张出行路线图。上面的地点是千佛山，最下面的地点是山东博物馆。左边有走路和坐车的小图标。",
+            "ask": "B 回答 It takes about 24 minutes in total.（总共大约需要 24 分钟。）是花的时间，所以 A 问的是“需要多长时间”，用 How long 开头。\n看图，是从千佛山到山东博物馆的路线，所以把起点和终点写进去。\nB 用的 takes（花费）是一般现在时，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "How long",
+                "多长时间",
+                "How long 是“多长时间”，放在句子最前面。"
+              ],
+              [
+                "does it take",
+                "需要",
+                "take 在这里是“花费（时间）”。英文里说花多少时间，常用 it 和 take 连在一起，这个 it 不指具体的东西，中文里不用说出来。问句在 it 前面加了 does，所以 take 用原形，不加 s。"
+              ],
+              [
+                "from Qianfo Mountain",
+                "从千佛山",
+                "from 是“从”，后面写起点。Mountain 是“山”。这是一个地方的名字，所以 Qianfo 和 Mountain 开头都要大写。"
+              ],
+              [
+                "to Shandong Museum",
+                "到山东博物馆",
+                "to 是“到”，后面写终点。museum 是“博物馆”。from … to … 是“从……到……”。"
+              ]
+            ],
+            "also": [
+              [
+                "How long does it take to get from Qianfo Mountain to Shandong Museum?",
+                "多了 to get，说“从千佛山到达山东博物馆”"
+              ],
+              [
+                "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+                "先说终点，再说起点"
+              ]
+            ],
+            "e": "不要用 How far 开头，How far 问的是有多远，B 回答的是时间。也不要写成 How long does it takes，前面有 does，take 就用原形。",
+            "k": "问路上花多长时间：How long does it take from + 起点 + to + 终点?",
+            "w": [
+              [
+                "take",
+                "v.",
+                "花费（时间）"
+              ],
+              [
+                "from … to …",
+                "phr.",
+                "从……到……"
+              ],
+              [
+                "in total",
+                "phr.",
+                "总共"
+              ]
+            ]
+          }
         }
       ]
     },

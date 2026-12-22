@@ -6796,7 +6796,58 @@ window.JINAN_PAPERS.push({
               "ballet 芭蕾舞"
             ]
           },
-          "stemZh": "A：______？\nB：她喜欢能跟着跳舞的音乐。"
+          "stemZh": "A：______？\nB：她喜欢能跟着跳舞的音乐。",
+          "sit": {
+            "en": "What kind of music does Lily like?",
+            "zh": "Lily 喜欢哪种音乐？",
+            "see": "图里有一个女孩穿着舞裙，正在跳舞。图的右下角写着 Lily，是她的名字。",
+            "ask": "B 说 She likes music that she can dance to.（她喜欢能跟着跳舞的音乐。）说的是一类音乐，所以 A 要问“喜欢哪种音乐”。\nB 句里的 She（她）指图里的 Lily，所以 A 问的是 Lily。\nB 用的 likes（喜欢）是一般现在时，说的是平时的喜好，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "What kind of music",
+                "哪种音乐",
+                "kind 是“种类”，What kind of … 是“哪一种……”，后面接名词 music（音乐）。要问的内容放在句子最前面。"
+              ],
+              [
+                "does Lily",
+                "Lily",
+                "句子里的动词是 like（喜欢），用一般现在时来问，要在 Lily 前面加 does。Lily 是一个人，可以换成 she（她），所以用 does，不用 do。does 只用来帮助提问，中文里没有对应的字。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "前面已经有 does，like（喜欢）就用原形，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What music does Lily like?",
+                "省掉 kind of，直接问“什么音乐”"
+              ],
+              [
+                "What kind of music does Lily enjoy?",
+                "enjoy 也是“喜欢”"
+              ],
+              [
+                "What kind of music does she like?",
+                "用 she（她）代替 Lily"
+              ]
+            ],
+            "e": "不要写成 What kind of music does Lily likes? 前面有 does，like 后面就不再加 s。也不要漏掉 does，写成 What kind of music Lily likes?",
+            "k": "问喜欢哪一种：What kind of + 名词 + does + 一个人 + like?",
+            "w": [
+              [
+                "kind",
+                "n.",
+                "种类"
+              ],
+              [
+                "dance to",
+                "phr.",
+                "跟着（音乐）跳舞"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6808,7 +6859,9 @@ window.JINAN_PAPERS.push({
             "It's a sweater in English.",
             "It is a sweater in English.",
             "That's a sweater.",
-            "That is a sweater."
+            "That is a sweater.",
+            "It's a jumper.",
+            "It is a jumper."
           ],
           "score": 2,
           "visual": "eng9b_lc_mock2_2026_q77",
@@ -6822,7 +6875,54 @@ window.JINAN_PAPERS.push({
               "in English 用英语"
             ]
           },
-          "stemZh": "A：嗨，Grace！那个用英语怎么说？\nB：______。"
+          "stemZh": "A：嗨，Grace！那个用英语怎么说？\nB：______。",
+          "sit": {
+            "en": "It's a sweater.",
+            "zh": "它是一件毛衣。",
+            "see": "图里是一件高领的长袖毛衣，胸前有条纹。",
+            "ask": "A 问 What's that in English?（那个用英语怎么说？）B 要说出图里这样东西的英文名称。\n图里是一件毛衣。A 用 What's（是什么）来问，B 就用“它是……”来回答，用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 that（那个）。It 只有一个，所以用 is。"
+              ],
+              [
+                "a",
+                "一件",
+                "毛衣只有一件，前面要加 a（一件）。sweater 开头读的是辅音，所以用 a，不用 an。"
+              ],
+              [
+                "sweater",
+                "毛衣",
+                "sweater 是“毛衣”。只有一件，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "It is a sweater.",
+                "不缩写也可以"
+              ],
+              [
+                "That's a sweater.",
+                "用 That（那个）开头，意思差不多"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 It's sweater；拼错单词，把 sweater 写成 sweeter。sweeter 是“更甜的”，中间是 ee；sweater（毛衣）中间是 ea。",
+            "k": "回答“这是什么”：It's + a / an + 一样东西",
+            "w": [
+              [
+                "sweater",
+                "n.",
+                "毛衣"
+              ],
+              [
+                "in English",
+                "phr.",
+                "用英语"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6848,7 +6948,8 @@ window.JINAN_PAPERS.push({
             "I must do the dishes.",
             "I must do housework.",
             "I've got to wash the dishes.",
-            "I have got to wash the dishes."
+            "I have got to wash the dishes.",
+            "I have to help wash the dishes."
           ],
           "score": 2,
           "visual": "eng9b_lc_mock2_2026_q78",
@@ -6863,7 +6964,54 @@ window.JINAN_PAPERS.push({
               "see a film 看电影"
             ]
           },
-          "stemZh": "A：晚饭后你想和我一起看场电影吗？\nB：对不起，______。"
+          "stemZh": "A：晚饭后你想和我一起看场电影吗？\nB：对不起，______。",
+          "sit": {
+            "en": "I have to wash the dishes.",
+            "zh": "我得洗碗。",
+            "see": "图里有一个女孩站在水池前，手伸进水池里洗东西。水池里有泡沫，旁边有水龙头。",
+            "ask": "A 问 Would you like to see a film with me after dinner?（晚饭后你想和我一起看场电影吗？）B 先说 Sorry（对不起），说明去不了，空格要说去不了的理由。\n时间是晚饭后，图里的女孩又在水池前洗东西，所以理由是要洗碗。\n“得做某事”用 have to + 动词原形。",
+            "parts": [
+              [
+                "I have to",
+                "我得",
+                "have to 是“不得不；得”，表示这件事非做不可。主语是 I（我），所以用 have，不用 has。"
+              ],
+              [
+                "wash",
+                "洗",
+                "wash 是“洗”。have to 后面的动词用原形，所以不加 -ing，也不加 -ed。"
+              ],
+              [
+                "the dishes",
+                "碗",
+                "dish 是“盘子”，复数加 es，写成 dishes。the dishes 指饭后要洗的碗和盘子，wash the dishes 就是“洗碗”。"
+              ]
+            ],
+            "also": [
+              [
+                "I have to do the dishes.",
+                "do the dishes 也是“洗碗”"
+              ],
+              [
+                "I have to do some housework.",
+                "housework 是“家务”，不直接说洗碗，说要做家务"
+              ]
+            ],
+            "e": "不要写成 I have to washing the dishes。have to 后面用动词原形 wash。也不要写成 I am washing the dishes，A 问的是晚饭后的安排，不是现在正在做什么。",
+            "k": "说去不了的理由：Sorry, I have to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "不得不；得"
+              ],
+              [
+                "wash the dishes",
+                "phr.",
+                "洗碗"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6876,7 +7024,8 @@ window.JINAN_PAPERS.push({
             "I was playing tennis at the time.",
             "I was playing tennis outside.",
             "I was playing tennis when it rained.",
-            "I was playing tennis when it started to rain."
+            "I was playing tennis when it started to rain.",
+            "When it rained, I was playing tennis."
           ],
           "score": 2,
           "visual": "eng9b_lc_mock2_2026_q79",
@@ -6890,7 +7039,54 @@ window.JINAN_PAPERS.push({
               "tennis racket 网球拍"
             ]
           },
-          "stemZh": "A：下雨的时候你正在做什么？\nB：______。"
+          "stemZh": "A：下雨的时候你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was playing tennis.",
+            "zh": "我正在打网球。",
+            "see": "图里有一个女孩，一只手拿着网球拍，另一只手伸向上方的球，正在打网球。",
+            "ask": "A 问 What were you doing when it rained?（下雨的时候你正在做什么？）B 要说出那时正在做的事，看图是打网球。\nA 用了 were you doing（你正在做），问的是过去那个时候正在做什么，所以 B 也用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "was playing",
+                "正在打",
+                "play 后面接球类，是“打”。说过去某个时候正在做，用 was / were + -ing。主语是 I，所以用 was，play 加 -ing 写成 playing。"
+              ],
+              [
+                "tennis",
+                "网球",
+                "tennis 是“网球”。play 后面接球类时，中间不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing tennis at that time.",
+                "加上 at that time（那时）"
+              ],
+              [
+                "I was playing tennis when it rained.",
+                "把“下雨的时候”也说出来"
+              ]
+            ],
+            "e": "不要写成 I am playing tennis。下雨是过去的事，am 要换成 was。也不要写成 I was play tennis，was 后面的 play 要加 -ing。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing；play + 球类",
+            "w": [
+              [
+                "play tennis",
+                "phr.",
+                "打网球"
+              ],
+              [
+                "tennis",
+                "n.",
+                "网球"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6905,7 +7101,9 @@ window.JINAN_PAPERS.push({
             "How long has she been teaching?",
             "How long has the woman been a teacher?",
             "How long have you taught?",
-            "How long has she taught?"
+            "How long has she taught?",
+            "How long have you been working as a teacher?",
+            "How long has she been working as a teacher?"
           ],
           "score": 2,
           "visual": "eng9b_lc_mock2_2026_q80",
@@ -6920,7 +7118,63 @@ window.JINAN_PAPERS.push({
               "be a teacher 当老师"
             ]
           },
-          "stemZh": "A：______？\nB：从 2016 年到现在。"
+          "stemZh": "A：______？\nB：从 2016 年到现在。",
+          "sit": {
+            "en": "How long have you been a teacher?",
+            "zh": "你当老师多久了？",
+            "see": "图里有一位女士，胸前拿着书，抬起一只手，像在讲课，是一位老师。",
+            "ask": "B 回答 Since 2016.（从 2016 年到现在。）说的是从什么时候一直到现在，所以 A 问的是“多久了”，用 How long 开头。\n图里是一位老师，所以问的是“当老师多久了”。\n从过去一直到现在，用现在完成时：have / has + 过去分词（动词和 have、has 连用时的形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "How long 是“多久”，问一件事持续了多长时间。B 用 Since 2016 回答，正好对得上。"
+              ],
+              [
+                "have you",
+                "你",
+                "现在完成时变成问句时，have 放到 you（你）前面。"
+              ],
+              [
+                "been",
+                "当",
+                "been 是 be（是）的过去分词，前面有 have，所以用 been。“是老师”就是“当老师”。"
+              ],
+              [
+                "a teacher",
+                "老师",
+                "teacher 是“老师”。说一个人是老师，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has she been a teacher?",
+                "向别人问图里的老师，用 she（她），have 要换成 has"
+              ],
+              [
+                "How long have you worked as a teacher?",
+                "work as 是“做……工作”，worked 是过去分词"
+              ],
+              [
+                "How long have you been teaching?",
+                "teach 是“教书”，have been teaching 表示从过去一直教到现在"
+              ]
+            ],
+            "e": "不要写成 When did you become a teacher? 这样问的是哪一年开始当的，回答要用 In 2016，和 B 的 Since 2016 对不上。也不要漏掉 been，写成 How long have you a teacher?",
+            "k": "问持续了多久：How long have / has + 人 + 过去分词 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "since",
+                "prep.",
+                "自从……（一直到现在）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

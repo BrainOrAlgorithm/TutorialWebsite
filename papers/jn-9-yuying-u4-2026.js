@@ -6632,7 +6632,58 @@ window.JINAN_PAPERS.push({
               "chicken 小鸡"
             ]
           },
-          "stemZh": "A：你有什么记忆方面的问题？\nB：______。"
+          "stemZh": "A：你有什么记忆方面的问题？\nB：______。",
+          "sit": {
+            "en": "I often mix up \"kitchen\" and \"chicken\".",
+            "zh": "我经常把 kitchen 和 chicken 弄混。",
+            "see": "图里一个男孩用手托着头在想事情。他头顶左边画着厨房，写着 kitchen（厨房）；右边画着小鸡，写着 chicken（鸡）。",
+            "ask": "A 问 What memory problem do you have?（你有什么记忆方面的问题？）看图可以知道，男孩分不清 kitchen（厨房）和 chicken（鸡）这两个单词，因为它们长得很像。\nA 用的是 do，说的是平时的情况，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I often",
+                "我经常",
+                "A 问的是 you（你），B 回答时换成 I（我）。often 是“经常”，放在动词前面。"
+              ],
+              [
+                "mix up",
+                "弄混",
+                "mix up 是固定搭配，意思是“弄混、混淆”。主语（句子说的是谁）是 I，所以 mix 用原形（词典里的写法）。"
+              ],
+              [
+                "\"kitchen\" and \"chicken\"",
+                "kitchen 和 chicken",
+                "mix up A and B 是“把 A 和 B 弄混”，中间用 and（和）连接。这里说的是两个单词，所以加了引号，不加引号也可以。"
+              ]
+            ],
+            "also": [
+              [
+                "I often mix up kitchen with chicken.",
+                "and 换成 with，mix up A with B 也是“把 A 和 B 弄混”"
+              ],
+              [
+                "I often get kitchen and chicken mixed up.",
+                "get A and B mixed up 也是“把 A 和 B 弄混”"
+              ],
+              [
+                "I sometimes mix up kitchen and chicken.",
+                "often（经常）换成 sometimes（有时）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I am often mix up，句子里已经有动词 mix，前面不加 am；把两个单词拼错，kitchen（厨房）是 k 开头，中间有 tch，chicken（鸡）是 ch 开头，中间有 ck。",
+            "k": "说经常弄混：I often mix up + A + and + B",
+            "w": [
+              [
+                "mix up",
+                "phr.",
+                "弄混；混淆"
+              ],
+              [
+                "memory",
+                "n.",
+                "记忆；记忆力"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6667,7 +6718,63 @@ window.JINAN_PAPERS.push({
               "miss 错过"
             ]
           },
-          "stemZh": "A：______？\nB：不，我没有。我太健忘了，错过了它。"
+          "stemZh": "A：______？\nB：不，我没有。我太健忘了，错过了它。",
+          "sit": {
+            "en": "Did you attend the lecture?",
+            "zh": "你去听那场讲座了吗？",
+            "see": "图里有一个人站在讲台后面讲话，旁边有一块大屏幕，台下坐着很多人。",
+            "ask": "B 回答 No, I didn't（不，我没有）。用 didn't 回答，说明 A 是用 Did you 开头来问的，问的是过去的事。\nB 又说 I was too forgetful and missed it（我太健忘了，错过了它），it（它）指图里的这场讲座，所以 A 问的是“你去听讲座了吗”。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问过去的事，用 Did 开头。B 用 I didn't 回答，正好对得上。"
+              ],
+              [
+                "attend",
+                "去听",
+                "attend 是“参加、出席”，attend the lecture 就是“去听讲座”。前面有 Did，所以用原形，不加 ed。"
+              ],
+              [
+                "the lecture",
+                "那场讲座",
+                "lecture 是“讲座”。说的是两个人都知道的那一场，前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you go to the lecture?",
+                "go to the lecture 是“去听讲座”"
+              ],
+              [
+                "Did you listen to the lecture?",
+                "listen to 是“听”，to 不能漏"
+              ],
+              [
+                "Did you attend the talk?",
+                "talk 在这里也是“讲座、报告”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Did you attended the lecture?，用了 Did，后面的动词要用原形；写成 attend to the lecture，attend（参加）后面直接接活动，不加 to。",
+            "k": "问过去做没做某事：Did you + 动词原形 …?",
+            "w": [
+              [
+                "attend",
+                "v.",
+                "参加；出席"
+              ],
+              [
+                "lecture",
+                "n.",
+                "讲座"
+              ],
+              [
+                "miss",
+                "v.",
+                "错过"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6703,7 +6810,68 @@ window.JINAN_PAPERS.push({
               "take notes 记笔记"
             ]
           },
-          "stemZh": "A：他妈妈给了他什么建议？\nB：______。"
+          "stemZh": "A：他妈妈给了他什么建议？\nB：______。",
+          "sit": {
+            "en": "She advised him to write it down.",
+            "zh": "她建议他把它写下来。",
+            "see": "图里男孩手里拿着本子，妈妈在旁边指着本子，正在和他说话。",
+            "ask": "A 问 What advice did his mother give him?（他妈妈给了他什么建议？）B 要说出妈妈让他做的事，看图可以知道，是把要记的事写在本子上。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）指 A 句里的 his mother（他妈妈）。"
+              ],
+              [
+                "advised",
+                "建议",
+                "advise 是动词“建议”。说的是过去的事，所以在后面加 d，写成 advised。"
+              ],
+              [
+                "him",
+                "他",
+                "him 是“他”，指图里的男孩。放在动词 advised 后面，用 him，不用 he。"
+              ],
+              [
+                "to write it down",
+                "把它写下来",
+                "advise + 人 + to + 动词原形，是“建议某人做某事”。write down 是“写下”，it（它）指要记住的事，要放在 write 和 down 中间。"
+              ]
+            ],
+            "also": [
+              [
+                "She told him to write it down.",
+                "told 是 tell（告诉）的过去式，tell + 人 + to 是“让某人做某事”"
+              ],
+              [
+                "She advised him to take notes.",
+                "take notes 是“记笔记”"
+              ],
+              [
+                "She suggested that he write it down.",
+                "suggest 也是“建议”，用 that 接一个句子，句子里的 write 用原形"
+              ]
+            ],
+            "e": "常见的错有两个：写成 write down it，it 要放在 write 和 down 中间；写成 She adviced him，advice 是名词“建议”，动词是 advise，过去式是 advised。",
+            "k": "建议某人做某事：advise + 人 + to + 动词原形",
+            "w": [
+              [
+                "advise",
+                "v.",
+                "建议"
+              ],
+              [
+                "advice",
+                "n.",
+                "建议"
+              ],
+              [
+                "write down",
+                "phr.",
+                "写下；记下"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6727,7 +6895,9 @@ window.JINAN_PAPERS.push({
             "Can you tell me the way to the library?",
             "Could you please tell me how to get to the teaching building?",
             "Could you tell me the way to the teaching building?",
-            "Could you please tell me how to get to the building?"
+            "Could you please tell me how to get to the building?",
+            "Could you please tell me how I can get to the school hall?",
+            "Can you tell me the way to the school hall?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 礼貌问路（Could you please tell me how to get to ...?）",
@@ -6741,7 +6911,69 @@ window.JINAN_PAPERS.push({
               "walk straight 直走"
             ]
           },
-          "stemZh": "A：______？\nB：当然。一直往前走，你就会看到它。"
+          "stemZh": "A：______？\nB：当然。一直往前走，你就会看到它。",
+          "sit": {
+            "en": "Could you please tell me how to get to the school hall?",
+            "zh": "请问你能告诉我怎么去学校礼堂吗？",
+            "see": "图里是一条很直的路，路边有树，路的尽头有一栋楼。",
+            "ask": "B 回答 Of course（当然），是答应帮忙。又说 Walk straight, and you will see it（一直往前走，你就会看到它），是在指路，所以 A 在问路。\nit（它）指 A 要去的地方。图上没有写这个地方的名字，参考答案写的是 the school hall（学校礼堂）。\n客气地问路，用 Could you please tell me …。这里的 could 表示客气，说的不是过去的事。",
+            "parts": [
+              [
+                "Could you",
+                "你能",
+                "Could you …? 是“你能……吗”，用来客气地请别人帮忙。"
+              ],
+              [
+                "please",
+                "请问",
+                "please 是“请”，放在 you 和动词中间，让问话更客气。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”。Could you 后面用动词原形。说话的人自己是“我”，放在 tell 后面用 me。"
+              ],
+              [
+                "how to get to",
+                "怎么去",
+                "how to + 动词原形，是“怎样做某事”。get to + 地方，是“到达某地”，后面的 to 不能漏。"
+              ],
+              [
+                "the school hall",
+                "学校礼堂",
+                "hall 是“大厅、礼堂”，school hall 是“学校礼堂”。说的是学校里的那一个，前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you tell me the way to the school hall?",
+                "the way to + 地方，是“去某地的路”"
+              ],
+              [
+                "Could you please tell me where the school hall is?",
+                "意思是“学校礼堂在哪里”，is 要放在最后"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 get 后面的 to，写成 how to get the school hall；写成 Could you tell me how can I get to，前面已经是问句，后面要用正常的顺序：how I can get to。",
+            "k": "客气地问路：Could you please tell me how to get to + 地方?",
+            "w": [
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ],
+              [
+                "hall",
+                "n.",
+                "礼堂；大厅"
+              ],
+              [
+                "straight",
+                "adv.",
+                "笔直地"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6777,7 +7009,59 @@ window.JINAN_PAPERS.push({
               "forget 忘记"
             ]
           },
-          "stemZh": "A：______？\nB：因为我奶奶忘了我是谁。"
+          "stemZh": "A：______？\nB：因为我奶奶忘了我是谁。",
+          "sit": {
+            "en": "Why are you so sad?",
+            "zh": "你为什么这么难过？",
+            "see": "图里一个男孩靠在窗边，低着头，看上去很难过。",
+            "ask": "B 回答 Because …（因为……），说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说 my grandma forgets who I am（我奶奶忘了我是谁），说的是自己的事，图里的男孩又很难过，所以 A 问的是“你为什么这么难过”。\nB 用了 forgets（忘记），是一般现在时，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，用来问原因。B 用 Because 回答，正好对得上。"
+              ],
+              [
+                "are you",
+                "你",
+                "说一个人难过，用 am / is / are + sad。主语是 you，所以用 are。变成问句时，are 放到 you 前面。"
+              ],
+              [
+                "so",
+                "这么",
+                "so 是“这么、如此”，放在形容词（说明人或东西怎么样的词）前面。不写 so，句子也对。"
+              ],
+              [
+                "sad",
+                "难过",
+                "sad 是形容词，意思是“难过的”，前面要有 are。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do you look so sad?",
+                "look 是“看起来”，它是动词，所以前面用 do，不用 are"
+              ],
+              [
+                "Why are you so upset?",
+                "upset 也是“难过的、心烦的”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Why you are so sad?，问句里 are 要放到 you 前面；写成 Why do you so sad?，sad 是形容词，不是动词，要用 are，不用 do。",
+            "k": "问为什么这么……：Why are you so + 形容词?",
+            "w": [
+              [
+                "sad",
+                "adj.",
+                "难过的"
+              ],
+              [
+                "forget",
+                "v.",
+                "忘记"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

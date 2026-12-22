@@ -7113,7 +7113,54 @@ window.JINAN_PAPERS.push({
               "schoolbag n. 书包"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的。它在我的书包里。"
+          "stemZh": "A: ______？\nB: 是的。它在我的书包里。",
+          "sit": {
+            "en": "Do you have a ping-pong bat?",
+            "zh": "你有乒乓球拍吗？",
+            "see": "图里是一只乒乓球拍。",
+            "ask": "B 回答 Yes, I do（是的，我有）。用 do 回答，说明 A 是用 Do you 开头来问的。\nB 又说 It's in my schoolbag（它在我的书包里），It（它）指图里的乒乓球拍，所以 A 问的是“你有乒乓球拍吗”。\n问的是现在有没有，B 也用了 do，所以用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "Do you",
+                "你",
+                "主语（句子说的是谁）是 you（你），动词是 have（有）。这样的句子变成问句，要在最前面加 Do。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。前面有 Do，have 用原形（词典里的写法），不用变。"
+              ],
+              [
+                "a ping-pong bat",
+                "乒乓球拍",
+                "ping-pong 是“乒乓球”，bat 是“球拍”。这里说一只球拍，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Do you have a ping-pong bat with you?",
+                "多了 with you，问的是“你身上带着乒乓球拍吗”"
+              ],
+              [
+                "Do you have a ping-pong racket?",
+                "racket 也是“球拍”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Are you have a ping-pong bat?，句子里已经有动词 have（有），问句要用 Do 开头，不用 Are；漏掉 ping-pong bat（乒乓球拍）前面的 a。",
+            "k": "问对方有没有某物：Do you have + a + 东西?",
+            "w": [
+              [
+                "ping-pong bat",
+                "phr.",
+                "乒乓球拍"
+              ],
+              [
+                "schoolbag",
+                "n.",
+                "书包"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7167,7 +7214,54 @@ window.JINAN_PAPERS.push({
               "on the third floor 在三楼"
             ]
           },
-          "stemZh": "A: 打扰一下。______？\nB: 是的，有。它在三楼。"
+          "stemZh": "A: 打扰一下。______？\nB: 是的，有。它在三楼。",
+          "sit": {
+            "en": "Is there a toy store in the mall?",
+            "zh": "商场里有玩具店吗？",
+            "see": "图里是一家玩具店，招牌上写着 Toys（玩具），门口坐着一只很大的玩具熊。旁边还有别的店，像是在商场里。",
+            "ask": "B 回答 Yes, there is（是的，有）。用 there is 回答，说明 A 是用 Is there 开头来问的，问的是“某处有没有某物”。\nB 又说 It's on the third floor（它在三楼），It（它）指图里的玩具店。图里的店像是在商场里，所以 A 问的是“商场里有玩具店吗”。\nB 用的是 is，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“（某处）有……”。变成问句时，is 放到 there 前面，写成 Is there。"
+              ],
+              [
+                "a toy store",
+                "玩具店",
+                "toy 是“玩具”，store 是“商店”，合起来是“玩具店”。问的是一家店，前面加 a，动词用 is。"
+              ],
+              [
+                "in the mall",
+                "商场里",
+                "in 是“在……里”，mall 是“商场”。地点放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Is there a toy store in this building?",
+                "把地点换成 this building（这栋楼）"
+              ],
+              [
+                "Is there a toy store here?",
+                "把地点换成 here（这里），here 前面不加 in"
+              ]
+            ],
+            "e": "不要写成 Does there have a toy store in the mall?，说“某处有某物”用 there is，不用 have（有）。也不要漏掉 toy store（玩具店）前面的 a。",
+            "k": "问某处有没有某物：Is there a + 东西 + 地点?",
+            "w": [
+              [
+                "toy store",
+                "phr.",
+                "玩具店"
+              ],
+              [
+                "mall",
+                "n.",
+                "商场；购物中心"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7204,7 +7298,54 @@ window.JINAN_PAPERS.push({
               "begin to rain 开始下雨"
             ]
           },
-          "stemZh": "A: 开始下雨的时候，Tom 正在做什么？\nB: ______。"
+          "stemZh": "A: 开始下雨的时候，Tom 正在做什么？\nB: ______。",
+          "sit": {
+            "en": "He was ice skating.",
+            "zh": "他当时正在滑冰。",
+            "see": "图里的人穿着冰鞋，在冰面上滑冰，旁边写着名字 Tom（汤姆）。",
+            "ask": "A 问 What was Tom doing when it began to rain?（开始下雨的时候，汤姆正在做什么？）B 要说出汤姆那时正在做的事，看图可以知道是滑冰。\nA 用了 was … doing，说的是过去某个时候正在做的事，所以 B 也用过去进行时：was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "was 是 is 的过去式（说过去的事用的形式）。说的是下雨那时候的事，所以用 was。主语 He 只有一个人，不用 were。"
+              ],
+              [
+                "ice skating",
+                "滑冰",
+                "ice 是“冰”，skate 是“滑冰”，ice skate 合起来也是“滑冰”。前面有 was，表示正在做，所以 skate 去掉结尾的 e，加 ing，写成 skating。"
+              ]
+            ],
+            "also": [
+              [
+                "He was skating.",
+                "省掉 ice，skate 本身就有“滑冰”的意思"
+              ],
+              [
+                "He was skating when it began to rain.",
+                "把“开始下雨的时候”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He is ice skating，is 说的是现在，A 问的是过去；漏掉 was，写成 He ice skating。",
+            "k": "过去某个时候正在做：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "ice skate",
+                "phr.",
+                "滑冰"
+              ],
+              [
+                "begin",
+                "v.",
+                "开始（过去式 began）"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7241,7 +7382,59 @@ window.JINAN_PAPERS.push({
               "park n. 公园"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的。它真的很漂亮！"
+          "stemZh": "A: ______？\nB: 是的。它真的很漂亮！",
+          "sit": {
+            "en": "Have you ever been to Quancheng Park?",
+            "zh": "你曾经去过泉城公园吗？",
+            "see": "图里是一座公园的大门，上面写着“泉城公园”四个字。",
+            "ask": "B 回答 Yes, I have（是的，我去过）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你做过某事没有”。\nB 又说 It is really beautiful!（它真的很漂亮！）It（它）指图里的泉城公园，所以 A 问的是“你去过泉城公园吗”。\n问到现在为止有没有去过，用现在完成时：have + 动词的过去分词（动词的一种形式，可以和 have、was 连用）。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。have been to + 地方，是“去过某地”，人已经回来了。"
+              ],
+              [
+                "Quancheng Park",
+                "泉城公园",
+                "泉城用拼音 Quancheng，公园是 Park。这是一个公园的名字，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you been to Quancheng Park?",
+                "省掉 ever，意思一样"
+              ],
+              [
+                "Have you ever visited Quancheng Park?",
+                "visited 是 visit（参观）的过去分词，后面不加 to"
+              ]
+            ],
+            "e": "不要写成 Have you ever gone to Quancheng Park?，have gone to 是“去了那里，还没回来”，问“去过没有”要用 have been to。",
+            "k": "问去过没有：Have you ever been to + 地方?",
+            "w": [
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7277,7 +7470,63 @@ window.JINAN_PAPERS.push({
               "painting n. 画；绘画"
             ]
           },
-          "stemZh": "A: 关于这幅画，你知道些什么？\nB: ______。"
+          "stemZh": "A: 关于这幅画，你知道些什么？\nB: ______。",
+          "sit": {
+            "en": "It was painted by Xu Beihong.",
+            "zh": "它是徐悲鸿画的。",
+            "see": "图里是一幅画，画着好几匹马，右下角写着 by Xu Beihong（徐悲鸿画的）。",
+            "ask": "A 问 What do you know about the painting?（关于这幅画，你知道些什么？）图上写着作者的名字，所以 B 可以说这幅画是谁画的。\n画早就画好了，说的是过去的事，所以动词要用过去的形式。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替 A 句里的 the painting（这幅画）。"
+              ],
+              [
+                "was painted",
+                "画的",
+                "paint 是“用颜料画”，过去分词是 painted。画是被人画出来的，所以用 was + 过去分词，表示“被画”。It 只有一个，又是过去的事，所以用 was。"
+              ],
+              [
+                "by Xu Beihong",
+                "徐悲鸿",
+                "by 是“由、被”，后面写画画的人。中国人名用拼音，姓 Xu 和名 Beihong 分开写，第一个字母都大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Xu Beihong painted it.",
+                "把人放在前面，意思是“徐悲鸿画了它”，这时不用 was"
+              ],
+              [
+                "It was drawn by Xu Beihong.",
+                "drawn 是 draw（画）的过去分词"
+              ],
+              [
+                "It's a painting by Xu Beihong.",
+                "意思是“它是徐悲鸿的一幅画”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 was，写成 It painted by Xu Beihong，It painted 的意思就成了“这幅画自己在画画”；写成 It was paint by Xu Beihong，was 后面要用过去分词 painted。",
+            "k": "说某物是谁做的：东西 + was + 过去分词 + by + 人",
+            "w": [
+              [
+                "paint",
+                "v.",
+                "（用颜料）画"
+              ],
+              [
+                "painting",
+                "n.",
+                "画"
+              ],
+              [
+                "by",
+                "prep.",
+                "由；被"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -5912,6 +5912,37 @@ window.JINAN_PAPERS.push({
               "voluntary adj. 自愿的",
               "volunteer n. 志愿者 v. 自愿做"
             ]
+          },
+          "sit": {
+            "en": "It is voluntary.",
+            "zh": "它是自愿性的。",
+            "ask": "谁：它。怎么样：是自愿性的。这句话说的是“它是什么样的”，没有动作，用 is + 形容词。\n说的是一般的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It 是“它”，指前面说过的某件事。放在句首，第一个字母大写。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 It（它）只有一个，所以“是”用 is。"
+              ],
+              [
+                "voluntary",
+                "自愿性的",
+                "voluntary 是形容词“自愿的”，放在 is 后面，说明这件事是什么样的。"
+              ]
+            ],
+            "e": "不要写成 It is volunteer。volunteer 是名词“志愿者”或动词“自愿做”。“自愿的”是形容词，要写 voluntary。",
+            "k": "说某物是什么样的：It is + 形容词",
+            "w": [
+              [
+                "voluntary",
+                "adj.",
+                "自愿的；志愿的"
+              ]
+            ]
           }
         },
         {
@@ -5940,6 +5971,62 @@ window.JINAN_PAPERS.push({
               "attack v. 袭击",
               "the earth 地球"
             ]
+          },
+          "sit": {
+            "en": "The aliens are planning to attack the earth.",
+            "zh": "外星人正在计划袭击地球。",
+            "ask": "谁：外星人。做什么：计划袭击地球。\n“正在”说明现在进行中，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "The aliens",
+                "外星人",
+                "alien 是“外星人”。这里说的不止一个，所以加 s。前面加 The，指的是那群外星人。"
+              ],
+              [
+                "are planning",
+                "正在计划",
+                "plan 是“计划”，加 ing 时要多写一个 n，写成 planning。主语 aliens 是复数，所以用 are。"
+              ],
+              [
+                "to attack",
+                "袭击",
+                "attack 是“袭击；攻击”。plan to do 是固定搭配“计划做某事”，所以 attack 前面要有 to，attack 用原形。"
+              ],
+              [
+                "the earth",
+                "地球",
+                "earth 是“地球”，前面加 the。attack 后面直接接袭击的对象，不用再加别的词。"
+              ]
+            ],
+            "also": [
+              [
+                "Aliens are planning to attack Earth.",
+                "前面不加 the，直接用复数 Aliens。Earth 大写时，也可以不加 the"
+              ],
+              [
+                "The aliens are making plans to attack the earth.",
+                "make plans to do 也是“计划做某事”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 planing，少了一个 n；写成 planning attack，漏了 to。计划做某事是 plan to do。",
+            "k": "正在计划做某事：am / is / are + planning to + 动词原形",
+            "w": [
+              [
+                "plan to do sth",
+                "phr.",
+                "计划做某事"
+              ],
+              [
+                "attack",
+                "v.",
+                "袭击；攻击"
+              ],
+              [
+                "alien",
+                "n.",
+                "外星人"
+              ]
+            ]
           }
         },
         {
@@ -5950,7 +6037,9 @@ window.JINAN_PAPERS.push({
             "That makes everything we do worthwhile.",
             "That makes everything that we do worthwhile.",
             "That makes all we do worthwhile.",
-            "That makes all that we do worthwhile."
+            "That makes all that we do worthwhile.",
+            "That makes everything we have done worthwhile.",
+            "That makes everything we've done worthwhile."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · make + 宾语 + 形容词；省略 that 的定语从句",
@@ -5962,6 +6051,62 @@ window.JINAN_PAPERS.push({
               "worthwhile adj. 值得做的",
               "make sth + adj. 使某物……",
               "everything we do 我们所做的一切"
+            ]
+          },
+          "sit": {
+            "en": "That makes everything we do worthwhile.",
+            "zh": "那让我们所做的一切都值得。",
+            "ask": "谁：那（件事）。做什么：让一切都值得。用 make + 东西 + 形容词，意思是“让某物变得怎么样”。\n什么样的一切：“我们所做的”。英文里这部分要放在“一切”的后面。\n说的是一般的看法，所以用一般现在时。",
+            "parts": [
+              [
+                "That",
+                "那",
+                "That 是“那；那件事”，指前面说过的事，在这里作主语。"
+              ],
+              [
+                "makes",
+                "让",
+                "make 在这里是“使；让”。主语 That（那）只有一件事，所以动词后面加 s，写成 makes。"
+              ],
+              [
+                "everything",
+                "一切",
+                "everything 是“一切；所有的事”，就是被“让”的东西，紧跟在 makes 后面。"
+              ],
+              [
+                "we do",
+                "我们所做的",
+                "we 是“我们”，do 是“做”。这两个词放在 everything 后面，说明是哪些事，中间省掉了 that。"
+              ],
+              [
+                "worthwhile",
+                "都值得",
+                "worthwhile 是形容词“值得的”，放在最后，说明“一切”变得怎么样。"
+              ]
+            ],
+            "also": [
+              [
+                "That makes everything that we do worthwhile.",
+                "把省掉的 that 写出来，意思一样"
+              ],
+              [
+                "That makes all we do worthwhile.",
+                "all 在这里也是“一切”"
+              ]
+            ],
+            "e": "不要照中文的顺序写成 That makes we do everything worthwhile。“我们所做的”要放在 everything（一切）后面。worthwhile（值得的）前面也不要加 is，makes 已经是这句话的动词了。",
+            "k": "让某物变得怎么样：make + 某物 + 形容词",
+            "w": [
+              [
+                "worthwhile",
+                "adj.",
+                "值得的"
+              ],
+              [
+                "make",
+                "v.",
+                "使；让"
+              ]
             ]
           }
         },
@@ -5990,6 +6135,62 @@ window.JINAN_PAPERS.push({
               "rescue n. 营救",
               "successful adj. 成功的"
             ]
+          },
+          "sit": {
+            "en": "Teamwork is the key to a successful rescue.",
+            "zh": "团队合作是成功救援的关键。",
+            "ask": "谁：团队合作。是什么：成功救援的关键。用“A is B”（A 是 B）的句子。\n英文先说“关键”，再说是什么事的关键，和中文的顺序相反。\n说的是一个道理，所以用一般现在时。",
+            "parts": [
+              [
+                "Teamwork",
+                "团队合作",
+                "team 是“团队”，work 是“工作”，合成一个词 teamwork，意思是“团队合作”。它不能一个一个数，不加 a，也不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "teamwork 不能数，动词按一个来算，所以用 is。"
+              ],
+              [
+                "the key to",
+                "的关键",
+                "key 是“关键”，the key to 是固定搭配“……的关键”。这里用 to，后面接名词。"
+              ],
+              [
+                "a successful rescue",
+                "成功救援",
+                "successful 是形容词“成功的”，放在名词前面。rescue 在这里是名词“救援”，说一次救援，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Teamwork is the key to successful rescues.",
+                "rescues 用复数，前面就不加 a"
+              ],
+              [
+                "Working together is the key to a successful rescue.",
+                "working together 是“一起合作”"
+              ]
+            ],
+            "e": "不要把 the key to 写成 the key of，“……的关键”要用 to。也不要写成 a success rescue，success 是名词“成功”，这里要用形容词 successful（成功的）。",
+            "k": "……是……的关键：主语 + is the key to + 名词",
+            "w": [
+              [
+                "the key to",
+                "phr.",
+                "……的关键"
+              ],
+              [
+                "teamwork",
+                "n.",
+                "团队合作"
+              ],
+              [
+                "rescue",
+                "n.",
+                "救援"
+              ]
+            ]
           }
         },
         {
@@ -6017,6 +6218,67 @@ window.JINAN_PAPERS.push({
               "already adv. 已经",
               "lend v. 借出"
             ]
+          },
+          "sit": {
+            "en": "She has already borrowed this book from the library.",
+            "zh": "她已经从图书馆借到这本书了。",
+            "ask": "谁：她。做什么：借到这本书。从哪里：从图书馆。\n“已经……了”说明事情做完了，书现在在她手里，所以用现在完成时：has + 动词的过去分词。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She 是“她”，作主语，放在句首。"
+              ],
+              [
+                "has already",
+                "已经",
+                "already 是“已经”，放在 has 和过去分词中间。主语 She（她）只有一个人，所以用 has，不用 have。"
+              ],
+              [
+                "borrowed",
+                "借到",
+                "borrow 是“借进来”。前面有 has，所以用过去分词 borrowed，直接加 ed。"
+              ],
+              [
+                "this book",
+                "这本书",
+                "this 是“这；这个”，book 是“书”。只有一本，book 不加 s。"
+              ],
+              [
+                "from the library",
+                "从图书馆",
+                "from 是“从”，library 是“图书馆”。borrow … from … 是固定搭配“从……借……”。"
+              ]
+            ],
+            "also": [
+              [
+                "She has borrowed this book from the library already.",
+                "already 也可以放在句末"
+              ],
+              [
+                "She has already borrowed the book from the library.",
+                "用 the book，也能指这本书"
+              ]
+            ],
+            "e": "不要把 borrowed 写成 lent。lent 是 lend 的过去分词，lend 是“借出去”。她是把书借进来，要用 borrow。",
+            "k": "从……借……：borrow + 东西 + from + 地方 / 人；已经做了：has already + 过去分词",
+            "w": [
+              [
+                "borrow … from …",
+                "phr.",
+                "从……借……"
+              ],
+              [
+                "already",
+                "adv.",
+                "已经"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
           }
         },
         {
@@ -6038,6 +6300,62 @@ window.JINAN_PAPERS.push({
               "teach sb not to do sth 教某人不要做某事",
               "doubt v. 怀疑",
               "myself pron. 我自己"
+            ]
+          },
+          "sit": {
+            "en": "This book teaches me not to doubt myself.",
+            "zh": "这本书教导我不要怀疑自己。",
+            "ask": "谁：这本书。做什么：教导我。教我什么：不要怀疑自己。\n教某人不要做某事，用 teach + 人 + not to + 动词原形。\n说的是这本书一直讲的道理，所以用一般现在时。",
+            "parts": [
+              [
+                "This book",
+                "这本书",
+                "This 是“这；这个”，book 是“书”。只有一本，book 不加 s。"
+              ],
+              [
+                "teaches me",
+                "教导我",
+                "teach 是“教”。主语是 This book（这本书），只有一本，所以动词要变。teach 以 ch 结尾，加 es，写成 teaches。动词后面的“我”用 me，不用 I。"
+              ],
+              [
+                "not to doubt",
+                "不要怀疑",
+                "doubt 是“怀疑”。teach me to do 是“教我做某事”，“教我不要做”就在 to 前面加 not。to 后面用动词原形。"
+              ],
+              [
+                "myself",
+                "自己",
+                "怀疑的人是“我”，被怀疑的也是“我”，所以用 myself（我自己）。"
+              ]
+            ],
+            "also": [
+              [
+                "This book has taught me not to doubt myself.",
+                "taught 是 teach 的过去分词，has taught 强调我已经学到了"
+              ],
+              [
+                "This book taught me not to doubt myself.",
+                "taught 在这里是 teach 的过去式，当成过去的事来说"
+              ]
+            ],
+            "e": "不要写成 teaches me don't doubt myself。这里的“不要”是 not to，不是 don't。也不要写成 doubt me，“我怀疑我自己”要用 myself。",
+            "k": "教某人不要做某事：teach + 人 + not to + 动词原形",
+            "w": [
+              [
+                "teach sb not to do sth",
+                "phr.",
+                "教某人不要做某事"
+              ],
+              [
+                "doubt",
+                "v.",
+                "怀疑"
+              ],
+              [
+                "myself",
+                "pron.",
+                "我自己"
+              ]
             ]
           }
         },
@@ -6065,6 +6383,62 @@ window.JINAN_PAPERS.push({
               "decide v. 决定",
               "which book to write about 写哪本书",
               "report n. 报告"
+            ]
+          },
+          "sit": {
+            "en": "Have you decided which book to write about for your report?",
+            "zh": "你确定好要用来写报告的书了吗？",
+            "ask": "谁：你。做什么：确定好了吗。确定什么：写报告要用哪本书。\n“确定好……了吗”问的是到现在这件事定了没有，所以用现在完成时，把 Have 放在最前面来问。\n“要用来写报告的书”还没定下来，换个说法就是“要写哪本书”，用 which book to write about。",
+            "parts": [
+              [
+                "Have you decided",
+                "你确定好",
+                "decide 是“决定”。前面有 have，所以用过去分词 decided。decide 以 e 结尾，只加 d。这是问句，Have 放到 you（你）前面。"
+              ],
+              [
+                "which book",
+                "的书",
+                "which 是“哪一个”，which book 是“哪本书”。还没确定是哪一本，所以用 which。"
+              ],
+              [
+                "to write about",
+                "要用来写",
+                "write about 是“写关于……的内容”。which book 后面接 to + 动词原形，表示“要写哪本书”。"
+              ],
+              [
+                "for your report",
+                "报告",
+                "report 是“报告”，for 是“为了”，合起来是“为了你的报告”。问的是对方，所以用 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you decided which book to use for your report?",
+                "use 是“用”，直接说要用哪本书"
+              ],
+              [
+                "Have you decided which book to write your report on?",
+                "write your report on 是“写关于……的报告”，on 不能漏"
+              ]
+            ],
+            "e": "不要漏掉 about。write a book 是“自己写一本书”，write about a book 才是“写关于一本书的内容”。Have 后面也不要写成 decide，要用过去分词 decided。",
+            "k": "决定好做哪个了吗：Have you decided which + 名词 + to + 动词原形 …?",
+            "w": [
+              [
+                "decide",
+                "v.",
+                "决定"
+              ],
+              [
+                "write about",
+                "phr.",
+                "写关于……的内容"
+              ],
+              [
+                "report",
+                "n.",
+                "报告"
+              ]
             ]
           }
         },
@@ -6110,6 +6484,67 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "plant n. 植物"
             ]
+          },
+          "sit": {
+            "en": "Unfortunately, there was no one to take care of the plants in the garden.",
+            "zh": "不幸的是，园中植物无人照料。",
+            "ask": "“无人照料”就是“没有人来照料”。说“没有人”，用 There be 的句子：there was no one。\n照料什么：园中的植物，也就是花园里的植物。\n中文没有写时间，答案当成过去的事来说，用一般过去时 was。当成现在的事，用 is 也对。",
+            "parts": [
+              [
+                "Unfortunately,",
+                "不幸的是",
+                "unfortunately 是“不幸的是；可惜”，放在句首，后面加逗号。"
+              ],
+              [
+                "there was no one",
+                "无人",
+                "there was 是“（过去）有”，no one 是“没有人”。no one 按一个人来算，所以用 was，不用 were。"
+              ],
+              [
+                "to take care of",
+                "照料",
+                "take care of 是固定搭配“照顾；照料”。前面加 to，说明没有人来做什么。to 后面用动词原形 take。"
+              ],
+              [
+                "the plants",
+                "植物",
+                "plant 在这里是名词“植物”。园子里的植物不止一棵，所以加 s。"
+              ],
+              [
+                "in the garden",
+                "园中",
+                "garden 是“花园；园子”，in 是“在……里”。英文把地点放在“植物”后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Unfortunately, there was nobody to look after the plants in the garden.",
+                "nobody 也是“没有人”，look after 也是“照料”"
+              ],
+              [
+                "Unfortunately, there is no one to take care of the plants in the garden.",
+                "用 is，当成现在的事来说"
+              ]
+            ],
+            "e": "不要写成 there was no one take care of，前面已经有动词 was 了，take 前面要加 to。也不要写成 there wasn't no one，no one 已经是“没有人”，不用再加 not。",
+            "k": "没有人来做某事：there is / was no one to + 动词原形",
+            "w": [
+              [
+                "unfortunately",
+                "adv.",
+                "不幸的是；可惜"
+              ],
+              [
+                "take care of",
+                "phr.",
+                "照顾；照料"
+              ],
+              [
+                "plant",
+                "n.",
+                "植物"
+              ]
+            ]
           }
         },
         {
@@ -6144,6 +6579,67 @@ window.JINAN_PAPERS.push({
               "help sb (to) do sth 帮助某人做某事",
               "stay active 保持活力"
             ]
+          },
+          "sit": {
+            "en": "I exercise with the elderly to help them stay active.",
+            "zh": "我陪老人们锻炼，帮他们保持活力。",
+            "ask": "谁：我。做什么：陪老人们锻炼，也就是和老人们一起锻炼。\n为什么这样做：帮他们保持活力。说做事的目的，用 to + 动词原形。\n说的是经常做的事，所以用一般现在时，主语是 I（我），动词用原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，作主语，什么时候都要大写。"
+              ],
+              [
+                "exercise",
+                "锻炼",
+                "exercise 在这里是动词“锻炼”。主语是 I（我），动词用原形，不加 s。"
+              ],
+              [
+                "with the elderly",
+                "陪老人们",
+                "with 是“和……一起”，在这里就是“陪”。the elderly 是“老人们”，the + 形容词可以指一类人，后面不加 s。"
+              ],
+              [
+                "to help them",
+                "帮他们",
+                "to help 说明锻炼的目的是“为了帮”。them 是“他们”，指前面的 the elderly（老人们）。动词后面用 them，不用 they。"
+              ],
+              [
+                "stay active",
+                "保持活力",
+                "stay 在这里是“保持”，后面接形容词。active 是形容词“有活力的”。help + 人 + 动词原形，是“帮某人做某事”，所以 stay 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "I exercise with elderly people to help them stay active.",
+                "elderly people 也是“老人们”，前面可以不加 the"
+              ],
+              [
+                "I exercise with the elderly and help them keep active.",
+                "用 and 连接两个动作，keep 也是“保持”"
+              ]
+            ],
+            "e": "不要写成 the elderlies，the elderly 本身就指很多老人，不加 s。也不要写成 stay actively，stay（保持）后面要用形容词 active。",
+            "k": "做某事来帮某人保持……：主语 + 动词 + to help + 人 + stay + 形容词",
+            "w": [
+              [
+                "the elderly",
+                "phr.",
+                "老人们"
+              ],
+              [
+                "stay active",
+                "phr.",
+                "保持活力"
+              ],
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ]
+            ]
           }
         },
         {
@@ -6166,7 +6662,8 @@ window.JINAN_PAPERS.push({
             "He has been working as a volunteer here since the summer vacation started.",
             "Since the summer vacation started, he has been volunteering here.",
             "Since the summer vacation began, he has been volunteering here.",
-            "Since the summer holiday started, he has been volunteering here."
+            "Since the summer holiday started, he has been volunteering here.",
+            "He has worked as a volunteer here since the summer vacation started."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 现在完成进行时 + since 引导的时间状语从句",
@@ -6178,6 +6675,67 @@ window.JINAN_PAPERS.push({
               "volunteer v. 做志愿者",
               "since conj. 自从",
               "summer vacation 暑假"
+            ]
+          },
+          "sit": {
+            "en": "He has been volunteering here since the summer vacation started.",
+            "zh": "从暑假开始，他就一直在这儿做志愿者。",
+            "ask": "谁：他。做什么：在这儿做志愿者。从什么时候：从暑假开始。\n“从……开始，一直……”是从过去做到现在，还在做，所以用现在完成进行时：has been + 动词的 -ing 形式。\n“暑假开始”是过去的事，用一般过去时，动词用过去式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，作主语。英文先说他做什么，再说从什么时候开始。"
+              ],
+              [
+                "has been",
+                "就一直",
+                "has been 后面接动词的 -ing 形式，表示从过去到现在一直在做。主语 He（他）只有一个人，所以用 has。"
+              ],
+              [
+                "volunteering",
+                "做志愿者",
+                "volunteer 在这里是动词“做志愿者”。前面有 has been，所以加 ing。"
+              ],
+              [
+                "here",
+                "在这儿",
+                "here 就是“在这儿”，前面不用加 in 或 at。"
+              ],
+              [
+                "since the summer vacation started",
+                "从暑假开始",
+                "since 是“自从”，后面接开始的时间。summer vacation 是“暑假”。start 是“开始”，暑假开始是过去的事，所以写成 started。"
+              ]
+            ],
+            "also": [
+              [
+                "He has been volunteering here since the summer holiday began.",
+                "holiday 也是“假期”，began 是 begin（开始）的过去式"
+              ],
+              [
+                "He has been volunteering here since the beginning of the summer vacation.",
+                "the beginning of 是“……的开始”，后面接名词"
+              ]
+            ],
+            "e": "不要写成 He is volunteering here since。有 since（自从），说明是从过去做到现在，前面要用 has been volunteering。也不要把 started 写成 starts，暑假是过去开始的。",
+            "k": "从……开始一直做：主语 + has / have been + 动词 -ing + since + 主语 + 动词过去式",
+            "w": [
+              [
+                "since",
+                "conj.",
+                "自从……以来"
+              ],
+              [
+                "volunteer",
+                "v.",
+                "做志愿者；自愿做"
+              ],
+              [
+                "summer vacation",
+                "phr.",
+                "暑假"
+              ]
             ]
           }
         }

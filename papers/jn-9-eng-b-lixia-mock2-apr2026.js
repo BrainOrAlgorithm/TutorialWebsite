@@ -7284,7 +7284,63 @@ window.JINAN_PAPERS.push({
               "feel soft 摸起来柔软"
             ]
           },
-          "stemZh": "A：______？\nB：30 元。它们摸起来很柔软。"
+          "stemZh": "A：______？\nB：30 元。它们摸起来很柔软。",
+          "sit": {
+            "en": "How much are the gloves?",
+            "zh": "这副手套多少钱？",
+            "see": "图里是一副手套。",
+            "ask": "B 回答 30 yuan.（30 元。）是价钱，所以 A 问的是“多少钱”，用 How much 开头。\nB 又说 They feel soft.（它们摸起来很柔软。）They（它们）指的就是图里的手套。\n问现在卖多少钱，用一般现在时。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "How much 用来问价钱，是“多少钱”，放在句子最前面。"
+              ],
+              [
+                "are",
+                "",
+                "are 是 be 的一种形式，中文里不用说出来。gloves（手套）是复数，所以用 are，不用 is。变成问句时，are 放到 the gloves 前面。"
+              ],
+              [
+                "the gloves",
+                "这副手套",
+                "glove 是“一只手套”，一副有两只，所以加 s，写成 gloves。前面加 the，指图里的这副。"
+              ]
+            ],
+            "also": [
+              [
+                "How much do the gloves cost?",
+                "cost 是“值（多少钱）”，用 cost 来问时，the gloves 前面要加 do"
+              ],
+              [
+                "What's the price of the gloves?",
+                "price 是“价格”，问的是“手套的价格是多少”"
+              ],
+              [
+                "How much are these gloves?",
+                "用 these（这些）代替 the"
+              ]
+            ],
+            "e": "不要写成 How much is the gloves? gloves 是复数，要用 are。也不要用 How many 开头，How many 问的是有几个，不是多少钱。",
+            "k": "问价钱：How much are + 复数名词?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "glove",
+                "n.",
+                "手套"
+              ],
+              [
+                "soft",
+                "adj.",
+                "柔软的"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7340,7 +7396,68 @@ window.JINAN_PAPERS.push({
               "buy sth for sb / buy sb sth 给某人买某物"
             ]
           },
-          "stemZh": "A：你妈妈生日那天，你给她买了什么特别的东西吗？\nB：是的，我买了。______。"
+          "stemZh": "A：你妈妈生日那天，你给她买了什么特别的东西吗？\nB：是的，我买了。______。",
+          "sit": {
+            "en": "I bought some flowers for my mom on her birthday.",
+            "zh": "妈妈生日那天，我给妈妈买了一些花。",
+            "see": "图里是一束花。",
+            "ask": "A 问 Did you buy anything special for your mom on her birthday?（你妈妈生日那天，你给她买了什么特别的东西吗？）B 先说 Yes, I did.（是的，我买了。）空格要说买了什么，看图是花。\nA 用了 Did，说的是过去的事，所以 B 用一般过去时，动词写成过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "bought",
+                "买了",
+                "buy（买）的过去式是 bought，这个词要单独记。事情已经发生，所以用过去式。"
+              ],
+              [
+                "some flowers",
+                "一些花",
+                "some 是“一些”。花不止一朵，所以 flower 后面加 s。"
+              ],
+              [
+                "for my mom",
+                "给妈妈",
+                "buy … for + 人，是“给某人买……”。A 说的是 your mom（你的妈妈），B 说自己的妈妈，要换成 my mom（我的妈妈），中文里可以只说“妈妈”。"
+              ],
+              [
+                "on her birthday",
+                "妈妈生日那天",
+                "birthday 是“生日”。说“在某一天”，前面用 on。her 是“她的”，指妈妈的。英文里把这一块放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I bought some flowers.",
+                "只说买了什么，也是完整的句子"
+              ],
+              [
+                "I bought her flowers.",
+                "buy + 人 + 东西，中间不用 for"
+              ],
+              [
+                "I bought flowers for her.",
+                "用 her（她）代替 my mom，也没有写 some"
+              ]
+            ],
+            "e": "不要写成 I buy some flowers，也不要写成 buyed。A 用 Did 问过去的事，buy 的过去式是 bought。也不要漏掉 flowers 后面的 s。",
+            "k": "说给谁买了什么：主语 + bought + 东西 + for + 人",
+            "w": [
+              [
+                "buy … for …",
+                "phr.",
+                "给……买……（过去式 bought）"
+              ],
+              [
+                "special",
+                "adj.",
+                "特别的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7386,7 +7503,9 @@ window.JINAN_PAPERS.push({
             "Will robots read kids books?",
             "Will robots read kids stories?",
             "Will robots read children books?",
-            "Will robots read children stories?"
+            "Will robots read children stories?",
+            "Will robots be able to read stories to children?",
+            "Will robots tell stories to children?"
           ],
           "score": 2,
           "visual": "lx_g9_m2_apr2026_q78",
@@ -7401,7 +7520,68 @@ window.JINAN_PAPERS.push({
               "be sure to do 一定会做"
             ]
           },
-          "stemZh": "A：______？\nB：是的，它们会的。它们将来一定会给父母们提供很大的帮助。"
+          "stemZh": "A：______？\nB：是的，它们会的。它们将来一定会给父母们提供很大的帮助。",
+          "sit": {
+            "en": "Will robots read stories to children?",
+            "zh": "机器人会给孩子们读故事吗？",
+            "see": "图里有一个机器人拿着打开的书，几个孩子坐在地上围着它听。",
+            "ask": "B 回答 Yes, they will.（是的，它们会的。）用 will 回答，说明 A 是用 Will 开头来问的，问的是将来会不会。\nthey（它们）不止一个，指的是机器人，所以 A 句里要写复数 robots。\nB 又说 They are sure to offer parents great help in the future.（它们将来一定会给父母们提供很大的帮助。）看图，机器人帮忙做的事是给孩子们读故事。",
+            "parts": [
+              [
+                "Will",
+                "会",
+                "will 是“会；将要”，说将来的事。变成问句时，Will 放到最前面。"
+              ],
+              [
+                "robots",
+                "机器人",
+                "robot 是“机器人”。这里说的是很多机器人，所以加 s，B 才用 they（它们）来代替。"
+              ],
+              [
+                "read stories",
+                "读故事",
+                "read 是“读”，前面有 Will，所以用原形。story（故事）变复数时，把 y 改成 i 再加 es，写成 stories。"
+              ],
+              [
+                "to children",
+                "给孩子们",
+                "read … to + 人，是“给某人读……”。child（孩子）的复数是 children，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Will robots read books to children?",
+                "read books 是“读书”"
+              ],
+              [
+                "Will robots read stories to kids?",
+                "kids 也是“孩子们”"
+              ],
+              [
+                "Will robots read books to children in the future?",
+                "多加了 in the future（将来）"
+              ]
+            ],
+            "e": "不要写成 Do robots read stories to children? 用 Do 问，就要用 do 回答，和 B 的 Yes, they will 对不上。也不要把 children 写成 childrens，children 本身就是复数。",
+            "k": "问将来会不会：Will + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "read … to …",
+                "phr.",
+                "给……读……"
+              ],
+              [
+                "offer",
+                "v.",
+                "提供"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7445,7 +7625,9 @@ window.JINAN_PAPERS.push({
             "That machine is used to clean the floors.",
             "That machine is used for cleaning the floors.",
             "It can sweep the floor.",
-            "It can clean the floor."
+            "It can clean the floor.",
+            "We use it to sweep the floor.",
+            "People use it to sweep the floor."
           ],
           "score": 2,
           "visual": "lx_g9_m2_apr2026_q79",
@@ -7460,7 +7642,64 @@ window.JINAN_PAPERS.push({
               "sweep the floor 扫地"
             ]
           },
-          "stemZh": "A：那台机器有什么用途？\nB：______。"
+          "stemZh": "A：那台机器有什么用途？\nB：______。",
+          "sit": {
+            "en": "It's used to sweep the floor.",
+            "zh": "它是用来扫地的。",
+            "see": "图里是一台圆形的机器，机器的上方写着“扫地机器人”。",
+            "ask": "A 问 What's the use of that machine?（那台机器有什么用途？）B 要说出它是用来做什么的。\n图里写着“扫地机器人”，用途就是扫地。\n机器的用途一直是这样，所以用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它是",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 that machine（那台机器）。"
+              ],
+              [
+                "used to",
+                "用来",
+                "used 是 use（使用）的过去分词，放在 is 后面，表示“被使用”。机器是被人用的，所以用 is used，is 在前面的 It's 里。整个搭配是 is used to + 动词原形，“被用来做某事”。"
+              ],
+              [
+                "sweep",
+                "扫",
+                "sweep 是“扫”。这里的 to 后面接动词原形，所以不加 -ing。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面；地板”。sweep the floor 就是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "It's used for sweeping the floor.",
+                "for 后面的动词要加 -ing"
+              ],
+              [
+                "It's used to clean the floor.",
+                "clean 是“打扫干净”"
+              ]
+            ],
+            "e": "不要漏掉 is，写成 It used to sweep the floor，那是“它过去常常扫地”的意思。也不要写成 It's used to sweeping the floor，说用途时，to 后面用原形，for 后面才加 -ing。",
+            "k": "说用途：It's used to + 动词原形；It's used for + 动词 -ing",
+            "w": [
+              [
+                "be used to do",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "use",
+                "n.",
+                "用途"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7503,7 +7742,58 @@ window.JINAN_PAPERS.push({
               "bike / bicycle 自行车"
             ]
           },
-          "stemZh": "A：嗨，Peter。昨晚 7 点我给你打了电话，你没有接。\nB：哦。______。"
+          "stemZh": "A：嗨，Peter。昨晚 7 点我给你打了电话，你没有接。\nB：哦。______。",
+          "sit": {
+            "en": "I was fixing my bike.",
+            "zh": "我正在修我的自行车。",
+            "see": "图里有一个男孩蹲在自行车的后轮旁边，正在修车。",
+            "ask": "A 说 I called you at 7 last night and you didn't pick up.（昨晚 7 点我给你打了电话，你没有接。）B 要解释为什么没接，就是说那时正在做什么。看图，是在修自行车。\n昨晚 7 点是过去的一个时间，说那时正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 说的是自己，用 I（我）。"
+              ],
+              [
+                "was fixing",
+                "正在修",
+                "fix 是“修理”，加 -ing 写成 fixing。说过去那个时候正在做，前面要有 was 或 were，主语是 I，所以用 was。"
+              ],
+              [
+                "my bike",
+                "我的自行车",
+                "bike 是“自行车”。my 是“我的”，放在 bike 前面，就不再加 a 或 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was mending my bike.",
+                "mend 也是“修理”"
+              ],
+              [
+                "I was fixing up my bike.",
+                "fix up 也是“修理”"
+              ],
+              [
+                "I was fixing the bike.",
+                "用 the bike，指图里的那辆自行车"
+              ]
+            ],
+            "e": "不要写成 I am fixing my bike。昨晚 7 点是过去，am 要换成 was。也不要写成 I fixed my bike，这句是说修过车了，没有说出 7 点那时正忙着修。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing",
+            "w": [
+              [
+                "fix",
+                "v.",
+                "修理"
+              ],
+              [
+                "pick up",
+                "phr.",
+                "接（电话）"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

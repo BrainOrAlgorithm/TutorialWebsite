@@ -7105,7 +7105,49 @@ window.JINAN_PAPERS.push({
               "on the sofa 在沙发上"
             ]
           },
-          "stemZh": "A：书在哪里？\nB：______。"
+          "stemZh": "A：书在哪里？\nB：______。",
+          "sit": {
+            "en": "They are on the sofa.",
+            "zh": "它们在沙发上。",
+            "see": "图里是一张沙发，沙发上放着几本书。",
+            "ask": "A 问 Where are the books?（书在哪里？）B 要说出书的位置。看图，书在沙发上。\nA 用的是 are，问的是现在在哪里，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "A 句里已经说过 the books（这些书），回答时用 They（它们）代替。书不止一本，所以不用 It（它）。"
+              ],
+              [
+                "are",
+                "在",
+                "are 是 be 的一种形式，后面接地点时是“在”。主语 They 是复数，所以用 are。"
+              ],
+              [
+                "on the sofa",
+                "沙发上",
+                "on 是“在……上面”，书放在沙发的面上，所以用 on。sofa 是“沙发”，前面加 the，指图里的这张。"
+              ]
+            ],
+            "also": [
+              [
+                "The books are on the sofa.",
+                "不用 They，直接写 The books"
+              ],
+              [
+                "They are on the couch.",
+                "couch 也是“沙发”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 It is on the sofa，书有好几本，要用 They are；只写 On the sofa，题目要写一个完整的句子，不能少了主语和 are。",
+            "k": "回答在哪里：They are + on / in / under + 地方",
+            "w": [
+              [
+                "sofa",
+                "n.",
+                "沙发"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7135,7 +7177,8 @@ window.JINAN_PAPERS.push({
             "Did you switch the light off before you left the room?",
             "Did you switch the lights off?",
             "Did you switch the lights off when you left the room?",
-            "Did you switch the lights off before you left the room?"
+            "Did you switch the lights off before you left the room?",
+            "Did you remember to turn off the light?"
           ],
           "score": 2,
           "visual": "eng9b_lx_mock2_2026_q77",
@@ -7150,7 +7193,68 @@ window.JINAN_PAPERS.push({
               "save electricity 节约用电"
             ]
           },
-          "stemZh": "A：______？\nB：是的，我做了。这样能省电。"
+          "stemZh": "A：______？\nB：是的，我做了。这样能省电。",
+          "sit": {
+            "en": "Did you turn off the light?",
+            "zh": "你关灯了吗？",
+            "see": "图里有一根手指按着墙上的开关，旁边画着一个灯泡，灯泡上打了叉，意思是把灯关掉。",
+            "ask": "B 回答 Yes, I did.（是的，我做了。）用 did 回答，说明 A 是用 Did 开头来问的，问的是过去做没做。\nB 又说 It can save electricity.（这样能省电。）看图，省电的办法就是关灯。",
+            "parts": [
+              [
+                "Did",
+                "了吗",
+                "问过去做了没有，把 Did 放在句子最前面。B 用 did 回答，正好对得上。"
+              ],
+              [
+                "you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "turn off",
+                "关",
+                "turn off 是“关掉（灯、电器）”。前面已经有 Did，所以 turn 用原形，不写 turned。"
+              ],
+              [
+                "the light",
+                "灯",
+                "light 是“灯”。前面加 the，指两个人都知道的那盏灯。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you turn the light off?",
+                "off 也可以放到 the light 后面"
+              ],
+              [
+                "Did you turn off the lights?",
+                "lights 是复数，指不止一盏灯"
+              ],
+              [
+                "Did you turn off the light when you left the room?",
+                "多说了“你离开房间的时候”"
+              ]
+            ],
+            "e": "不要写成 Did you turned off the light? 前面有 Did，turn 就用原形。也不要写成 turn on，turn on 是“打开”，意思正好相反。",
+            "k": "问过去做了没有：Did you + 动词原形 …?",
+            "w": [
+              [
+                "turn off",
+                "phr.",
+                "关掉（灯、电器）"
+              ],
+              [
+                "save",
+                "v.",
+                "节约"
+              ],
+              [
+                "electricity",
+                "n.",
+                "电"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7162,7 +7266,10 @@ window.JINAN_PAPERS.push({
             "Dave is going to be a pilot.",
             "He will be a pilot.",
             "He'll be a pilot.",
-            "Dave will be a pilot."
+            "Dave will be a pilot.",
+            "He wants to be a pilot.",
+            "Dave wants to be a pilot.",
+            "He is going to become a pilot."
           ],
           "score": 2,
           "visual": "eng9b_lx_mock2_2026_q78",
@@ -7177,7 +7284,64 @@ window.JINAN_PAPERS.push({
               "be going to 打算；将要"
             ]
           },
-          "stemZh": "A：Dave 打算当厨师吗？\nB：不是。______。"
+          "stemZh": "A：Dave 打算当厨师吗？\nB：不是。______。",
+          "sit": {
+            "en": "He is going to be a pilot.",
+            "zh": "他打算当飞行员。",
+            "see": "图里是一架飞机，左上角写着名字 Dave。",
+            "ask": "A 问 Is Dave going to be a cook?（Dave 打算当厨师吗？）B 说 No（不是），空格要说出 Dave 打算当什么。\n图里画的是飞机，对应的职业是飞行员。\nA 用 be going to 问以后的打算，所以 B 也用 be going to 来回答。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Dave。"
+              ],
+              [
+                "is going to",
+                "打算",
+                "be going to 是“打算；将要”，说以后的事。主语 He 是一个人，所以 be 写成 is。"
+              ],
+              [
+                "be",
+                "当",
+                "be 在这里是“当；成为”。going to 后面用动词原形，所以写 be，不写 is。"
+              ],
+              [
+                "a pilot",
+                "飞行员",
+                "pilot 是“飞行员”。说一个人的职业，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He will be a pilot.",
+                "will 也表示将来，后面同样接 be"
+              ],
+              [
+                "Dave is going to be a pilot.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "最容易漏掉 be，写成 He is going to a pilot。说以后的打算时，going to 后面要有动词，“当飞行员”是 be a pilot。也不要漏掉 pilot 前面的 a。",
+            "k": "说以后打算当什么：主语 + is going to be + a / an + 职业",
+            "w": [
+              [
+                "pilot",
+                "n.",
+                "飞行员"
+              ],
+              [
+                "be going to",
+                "phr.",
+                "打算；将要"
+              ],
+              [
+                "cook",
+                "n.",
+                "厨师"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7193,7 +7357,11 @@ window.JINAN_PAPERS.push({
             "How long has she been playing the violin?",
             "How long has she learned the violin?",
             "How long has she learnt the violin?",
-            "How long has she been learning the violin?"
+            "How long has she been learning the violin?",
+            "How long has Lin Hui been practicing the violin?",
+            "How long has she been practicing the violin?",
+            "How long has Lin Hui been practising the violin?",
+            "How long has she been practising the violin?"
           ],
           "score": 2,
           "visual": "eng9b_lx_mock2_2026_q79",
@@ -7208,7 +7376,68 @@ window.JINAN_PAPERS.push({
               "music club 音乐社"
             ]
           },
-          "stemZh": "A：______？\nB：6 年了。她现在在学校的音乐俱乐部里。"
+          "stemZh": "A：______？\nB：6 年了。她现在在学校的音乐俱乐部里。",
+          "sit": {
+            "en": "How long has Lin Hui played the violin?",
+            "zh": "Lin Hui 拉小提琴多久了？",
+            "see": "图里有一个女孩在拉小提琴，旁边写着她的名字 Lin Hui。",
+            "ask": "B 回答 For 6 years.（6 年了。）是一段时间，所以 A 问的是“多久了”，用 How long 开头。\nB 又说 She is in the school music club now.（她现在在学校的音乐俱乐部里。）She（她）指图里的 Lin Hui，她在拉小提琴。\n从 6 年前一直拉到现在，用现在完成时：has + 过去分词（动词和 have、has 连用时的形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久了",
+                "How long 是“多久”，问一件事持续了多长时间。B 用 For 6 years 回答，正好对得上。"
+              ],
+              [
+                "has Lin Hui",
+                "Lin Hui",
+                "现在完成时变成问句时，has 放到人的前面。Lin Hui 是一个人，所以用 has，不用 have。"
+              ],
+              [
+                "played",
+                "拉",
+                "play 后面接乐器，是“演奏”，这里就是“拉”。前面有 has，所以用过去分词 played。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Lin Hui been playing the violin?",
+                "has been playing 强调从过去一直拉到现在"
+              ],
+              [
+                "How long has Lin Hui learned the violin?",
+                "learned 是 learn（学）的过去分词，问学了多久"
+              ],
+              [
+                "How long has she played the violin?",
+                "用 she（她）代替 Lin Hui"
+              ]
+            ],
+            "e": "不要写成 How long did Lin Hui play the violin? 用 did 问，是说以前拉过一段时间，没有说到现在。B 说的是到现在已经 6 年了，所以用 has played。也不要漏掉 violin 前面的 the。",
+            "k": "问持续了多久：How long has + 一个人 + 过去分词 …?",
+            "w": [
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ],
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7230,7 +7459,11 @@ window.JINAN_PAPERS.push({
             "We're supposed to knock on the door.",
             "We're supposed to knock on the door first.",
             "We're supposed to knock at the door.",
-            "We're supposed to knock at the door first."
+            "We're supposed to knock at the door first.",
+            "We should knock on the door.",
+            "You should knock on the door.",
+            "We should knock on the door first.",
+            "You should knock on the door first."
           ],
           "score": 2,
           "visual": "eng9b_lx_mock2_2026_q80",
@@ -7245,7 +7478,68 @@ window.JINAN_PAPERS.push({
               "enter v. 进入"
             ]
           },
-          "stemZh": "A：进入 Green 先生的办公室之前，我们应该做什么？\nB：______。"
+          "stemZh": "A：进入 Green 先生的办公室之前，我们应该做什么？\nB：______。",
+          "sit": {
+            "en": "We are supposed to knock on the door.",
+            "zh": "我们应该敲门。",
+            "see": "图里有一个扎着马尾的学生站在门前，抬起一只手，正要敲门。",
+            "ask": "A 问 What are we supposed to do before entering Mr. Green's office?（进入 Green 先生的办公室之前，我们应该做什么？）B 要说出应该做的事。看图，是敲门。\nA 用 are we supposed to do（我们应该做）来问，B 用同样的说法回答：把 We 放回 are 前面，再把 do（做）换成“敲门”。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），B 也是其中一个，所以用 We（我们）回答。"
+              ],
+              [
+                "are supposed to",
+                "应该",
+                "be supposed to 是“应该”，后面接动词原形。主语 We 是复数，所以 be 写成 are。"
+              ],
+              [
+                "knock on",
+                "敲",
+                "knock 是“敲”，敲门时后面要加 on，整个搭配是 knock on the door。前面是 to，所以 knock 用原形。"
+              ],
+              [
+                "the door",
+                "门",
+                "door 是“门”。前面加 the，指办公室的那扇门。"
+              ]
+            ],
+            "also": [
+              [
+                "You are supposed to knock on the door.",
+                "B 对着 A 说“你们应该”，主语换成 You"
+              ],
+              [
+                "You are supposed to knock at the door.",
+                "knock at the door 也是“敲门”"
+              ],
+              [
+                "We are supposed to knock on the door first.",
+                "多加了 first（先）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 on，写成 knock the door；漏掉 are，写成 We supposed to knock on the door。",
+            "k": "说应该做什么：主语 + am / is / are supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to",
+                "phr.",
+                "应该"
+              ],
+              [
+                "knock on the door",
+                "phr.",
+                "敲门"
+              ],
+              [
+                "enter",
+                "v.",
+                "进入"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

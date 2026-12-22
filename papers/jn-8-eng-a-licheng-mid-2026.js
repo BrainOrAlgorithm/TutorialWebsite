@@ -5691,7 +5691,7 @@ window.JINAN_PAPERS.push({
             "note": "写感悟时用得上。换成社区服务：This experience taught me to be patient and help others."
           }
         ],
-        "officialNote": "原来的范文要点齐全，这里改了四处：① 正文 101 词，比“90 词左右”多了一些，现在是 98 词；② 开头的 Last holiday 没说清是哪个假期，改成 During the summer holiday；③ joined a farming activity 搭配不好，“参加活动”一般用 take part in，join 多用在加入社团、队伍上，这里直接写 worked on a farm，更简单也不会错；④ 原文从“干活很累”到“现在不浪费”之间没有说明白原因，加了 When I learned that … 这一句，把经历和变化连起来。",
+        "officialNote": "原来的范文要点齐全，这里主要改了四处：① 正文 101 词，比“90 词左右”多了一些，现在是 98 词；② 开头的 Last holiday 没说清是哪个假期，改成 During the summer holiday；③ joined a farming activity 搭配不好，“参加活动”一般用 take part in，join 多用在加入社团、队伍上，这里直接写 worked on a farm，更简单也不会错；④ 原文从“干活很累”到“现在不浪费”之间没有说明白原因，加了 When I learned that … 这一句，把经历和变化连起来。",
         "wordCount": "正文 98 词（不含题目已给出的标题）"
       }
     }

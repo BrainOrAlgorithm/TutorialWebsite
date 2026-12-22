@@ -6295,7 +6295,54 @@ window.JINAN_PAPERS.push({
               "ski jumping 跳台滑雪"
             ]
           },
-          "stemZh": "A: ______？\nB: 不，她喜欢跳台滑雪。"
+          "stemZh": "A: ______？\nB: 不，她喜欢跳台滑雪。",
+          "sit": {
+            "en": "Does Ella like figure skating?",
+            "zh": "埃拉喜欢花样滑冰吗？",
+            "see": "图里的人张开双臂，身体斜着，正在做一个运动动作，旁边写着名字 Ella（埃拉）。",
+            "ask": "B 回答 No, she likes ski jumping（不，她喜欢跳台滑雪）。she（她）指图里的 Ella（埃拉）。用 No 开头，说明 A 猜的是另一项运动，参考答案写的是花样滑冰。\nB 用的是 likes（喜欢），是一般现在时（说平时的情况），主语（句子说的是谁）只有一个人，所以 A 用 Does 开头来问。",
+            "parts": [
+              [
+                "Does Ella",
+                "埃拉",
+                "主语 Ella（埃拉）只有一个人，动词是 like（喜欢），变成问句时，在最前面加 Does。人名第一个字母要大写。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "B 句里是 likes。问句前面已经有 Does，like 就变回原形，不加 s。"
+              ],
+              [
+                "figure skating",
+                "花样滑冰",
+                "figure 在这里指滑出来的花样，skating 是“滑冰”，合起来就是“花样滑冰”，是固定的运动名称。"
+              ]
+            ],
+            "also": [
+              [
+                "Does Ella enjoy figure skating?",
+                "enjoy 是“喜欢、享受”"
+              ],
+              [
+                "Does Ella like skating?",
+                "只说 skating（滑冰）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Does Ella likes figure skating?，用了 Does，like 就不加 s；写成 Is Ella like figure skating?，like（喜欢）是动词，问句用 Does，不用 Is。",
+            "k": "问他或她喜不喜欢：Does + 人 + like + 运动?",
+            "w": [
+              [
+                "figure skating",
+                "phr.",
+                "花样滑冰"
+              ],
+              [
+                "ski jumping",
+                "phr.",
+                "跳台滑雪"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6330,7 +6377,63 @@ window.JINAN_PAPERS.push({
               "event 比赛项目"
             ]
           },
-          "stemZh": "A: 大家都在期待什么项目？\nB: ______。"
+          "stemZh": "A: 大家都在期待什么项目？\nB: ______。",
+          "sit": {
+            "en": "Everybody is looking forward to the pull-up.",
+            "zh": "大家都在期待引体向上。",
+            "see": "图里的人双手抓着单杠，身体挂在下面，在做引体向上。",
+            "ask": "A 问 What event is everybody looking forward to?（大家都在期待什么项目？）B 要说出项目的名字，看图可以知道是引体向上。\nA 用的是 is … looking，所以 B 也用现在进行时：is + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "Everybody",
+                "大家都",
+                "everybody 是“每个人、大家”。它说的虽然是很多人，后面的动词却按一个人来用。"
+              ],
+              [
+                "is looking forward to",
+                "在期待",
+                "look forward to 是固定搭配，意思是“期待、盼望”。正在期待，所以用 is + looking。主语 Everybody 按一个人算，所以用 is。"
+              ],
+              [
+                "the pull-up",
+                "引体向上",
+                "pull 是“拉”，up 是“向上”，pull-up 就是“引体向上”，中间有一个短横。"
+              ]
+            ],
+            "also": [
+              [
+                "Everyone is looking forward to pull-ups.",
+                "everyone 也是“每个人”，pull-ups 是复数，泛指这种运动，前面不加 the"
+              ],
+              [
+                "Everybody is looking forward to doing pull-ups.",
+                "意思是“大家都在期待做引体向上”，to 后面用 doing"
+              ],
+              [
+                "They are looking forward to the pull-up.",
+                "用 They（他们）代替 everybody，动词就要用 are"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Everybody are looking，everybody（大家）后面要用 is；写成 looking forward to do pull-ups，look forward to 后面的动词要加 ing，写成 doing。",
+            "k": "说期待什么：主语 + am / is / are + looking forward to + 名词 / 动词 -ing",
+            "w": [
+              [
+                "look forward to",
+                "phr.",
+                "期待；盼望"
+              ],
+              [
+                "pull-up",
+                "n.",
+                "引体向上"
+              ],
+              [
+                "event",
+                "n.",
+                "比赛项目"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6361,7 +6464,64 @@ window.JINAN_PAPERS.push({
               "Sports Day 运动会"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，我会的。"
+          "stemZh": "A: ______？\nB: 是的，我会的。",
+          "sit": {
+            "en": "Will you take part in the sit-and-reach on Sports Day?",
+            "zh": "你会在运动会那天参加坐位体前屈吗？",
+            "see": "图上写着 Sports Day（运动会），下面画着一个人坐着，腿向前伸，身体向前弯，是坐位体前屈的动作。",
+            "ask": "B 回答 Yes, I will（是的，我会的）。用 will 回答，说明 A 是用 Will you 开头来问的，问的是以后的事。\n图里有 Sports Day（运动会）和坐位体前屈，所以 A 问的是“你会在运动会那天参加坐位体前屈吗”。",
+            "parts": [
+              [
+                "Will you",
+                "你会",
+                "will 是“会、将要”，说以后的事。变成问句时，Will 放到 you 前面。"
+              ],
+              [
+                "take part in",
+                "参加",
+                "take part in 是固定搭配，意思是“参加（活动）”。Will you 后面用动词原形，所以写 take。"
+              ],
+              [
+                "the sit-and-reach",
+                "坐位体前屈",
+                "sit 是“坐”，reach 是“伸手去够”。坐着伸手向前够，就是“坐位体前屈”，三个词中间用短横连起来。"
+              ],
+              [
+                "on Sports Day",
+                "在运动会那天",
+                "Sports Day 是“运动会”，指开运动会的那一天。说“在某一天”用 on。Sports 结尾有 s，两个词的第一个字母都大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Will you join the sit-and-reach on Sports Day?",
+                "join 也是“参加”，只用一个词，不用 take part in"
+              ],
+              [
+                "Will you do the sit-and-reach on Sports Day?",
+                "do 是“做”，意思是“你会做坐位体前屈吗”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 in，写成 take part the sit-and-reach；写成 in Sports Day，Sports Day 是一天，前面用 on。",
+            "k": "问以后会不会做：Will you + 动词原形 … + on + 某一天?",
+            "w": [
+              [
+                "take part in",
+                "phr.",
+                "参加"
+              ],
+              [
+                "Sports Day",
+                "phr.",
+                "运动会"
+              ],
+              [
+                "sit-and-reach",
+                "n.",
+                "坐位体前屈"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6386,7 +6546,59 @@ window.JINAN_PAPERS.push({
               "badge 徽章"
             ]
           },
-          "stemZh": "A: ______？\nB: 它们是在北京举行的。"
+          "stemZh": "A: ______？\nB: 它们是在北京举行的。",
+          "sit": {
+            "en": "Where were the 2022 Winter Olympics held?",
+            "zh": "2022 年冬奥会是在哪里举行的？",
+            "see": "图里有一块牌子，上面写着 2022 Winter Olympics（2022 年冬奥会）。",
+            "ask": "B 回答 in Beijing（在北京），是一个地点，所以 A 问的是“在哪里”，用 Where 开头。\nThey（它们）指图里写的 2022 年冬奥会，A 的问句里要把它写出来。\nB 用的是 were held（被举行），说的是过去的事，A 问的时候也用 were 和 held。",
+            "parts": [
+              [
+                "Where",
+                "在哪里",
+                "Where 是“在哪里”，用来问地点。它已经有“在”的意思，前面不加 in。"
+              ],
+              [
+                "were",
+                "是",
+                "were 是 are 的过去式。冬奥会已经开过了，主语又是复数，所以用 were。变成问句时，were 放到主语前面。"
+              ],
+              [
+                "the 2022 Winter Olympics",
+                "2022 年冬奥会",
+                "winter 是“冬天”，the Winter Olympics 是“冬奥会”，结尾有 s，是复数。年份 2022 放在 the 后面。Winter 和 Olympics 的第一个字母都大写。"
+              ],
+              [
+                "held",
+                "举行",
+                "hold 是“举行”，过去分词（动词的一种形式，可以和 were、have 连用）是 held。冬奥会是被人举办的，所以用 were + 过去分词，表示“被举行”。"
+              ]
+            ],
+            "also": [
+              [
+                "Where were the 2022 Winter Olympic Games held?",
+                "the Olympic Games 也是“奥运会”，Games 要加 s"
+              ],
+              [
+                "Where were the Winter Olympics held in 2022?",
+                "把年份放到最后，前面加 in"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Where did the 2022 Winter Olympics held?，冬奥会是被举办的，要用 were + held，不用 did；漏掉最后的 held（举行）。",
+            "k": "问某活动在哪里举行的：Where was / were + 活动 + held?",
+            "w": [
+              [
+                "hold",
+                "v.",
+                "举行（过去式和过去分词都是 held）"
+              ],
+              [
+                "the Winter Olympics",
+                "phr.",
+                "冬奥会"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6413,7 +6625,59 @@ window.JINAN_PAPERS.push({
               "make sb. excited 使某人兴奋"
             ]
           },
-          "stemZh": "A: ______？\nB: 因为它让他感到兴奋。"
+          "stemZh": "A: ______？\nB: 因为它让他感到兴奋。",
+          "sit": {
+            "en": "Why does Li Lei like boxing?",
+            "zh": "李雷为什么喜欢拳击？",
+            "see": "图里一个男孩戴着拳击手套，摆出打拳的姿势，旁边写着名字 Li Lei（李雷）。",
+            "ask": "B 回答 Because it makes him excited（因为它让他感到兴奋），说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nhim（他）指图里的李雷，it（它）指拳击。拳击让他兴奋，所以 A 问的是“李雷为什么喜欢拳击”。\nB 用的是 makes（使），是一般现在时，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，用来问原因。B 用 Because 回答，正好对得上。"
+              ],
+              [
+                "does Li Lei",
+                "李雷",
+                "主语 Li Lei（李雷）只有一个人，动词是 like（喜欢），变成问句时，在主语前面加 does。人名里姓和名分开写，第一个字母都大写。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "前面已经有 does，所以 like 用原形，不加 s。"
+              ],
+              [
+                "boxing",
+                "拳击",
+                "boxing 是“拳击”，是运动的名称，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Why does Li Lei enjoy boxing?",
+                "enjoy 是“喜欢、享受”"
+              ],
+              [
+                "Why does Li Lei like to box?",
+                "box 在这里是动词“打拳”，like to + 动词原形是“喜欢做某事”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Why does Li Lei likes boxing?，用了 does，like 就不加 s；写成 Why Li Lei likes boxing?，漏掉了 does。",
+            "k": "问他或她为什么喜欢：Why does + 人 + like + 运动?",
+            "w": [
+              [
+                "boxing",
+                "n.",
+                "拳击"
+              ],
+              [
+                "excited",
+                "adj.",
+                "兴奋的；激动的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

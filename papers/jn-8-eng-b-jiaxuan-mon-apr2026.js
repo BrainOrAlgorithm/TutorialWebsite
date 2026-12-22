@@ -5580,6 +5580,57 @@ window.JINAN_PAPERS.push({
               "play the flute 吹长笛",
               "relax v. 放松"
             ]
+          },
+          "sit": {
+            "en": "I play the flute to relax.",
+            "zh": "我吹长笛来放松。",
+            "ask": "谁：我。做什么：吹长笛。为什么：来放松。说做事的目的，用 to + 动词原形。\n说的是平时的习惯，所以用一般现在时，主语是 I（我），动词用原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，作主语，什么时候都要大写。"
+              ],
+              [
+                "play",
+                "吹",
+                "play 后面接乐器，是“演奏”。吹长笛、弹钢琴都用 play。主语是 I（我），所以用原形。"
+              ],
+              [
+                "the flute",
+                "长笛",
+                "flute 是“长笛”。play 后面接乐器时，乐器前面要加 the。"
+              ],
+              [
+                "to relax",
+                "来放松",
+                "relax 是“放松”。to + 动词原形放在后面，说明做这件事是为了什么。"
+              ]
+            ],
+            "also": [
+              [
+                "I play the flute in order to relax.",
+                "in order to 也是“为了”，后面同样接动词原形"
+              ],
+              [
+                "I relax by playing the flute.",
+                "by + 动词 -ing 是“通过做某事”，意思是我靠吹长笛来放松"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 flute 前面的 the，写成 play flute；写成 for relax，“为了放松”要用 to relax。",
+            "k": "做某事来……：主语 + 动词 + to + 动词原形；play the + 乐器",
+            "w": [
+              [
+                "play the flute",
+                "phr.",
+                "吹长笛"
+              ],
+              [
+                "relax",
+                "v.",
+                "放松"
+              ]
+            ]
           }
         },
         {
@@ -5587,7 +5638,8 @@ window.JINAN_PAPERS.push({
           "stem": "你是怎么伤到自己的？",
           "answer": "How did you hurt yourself?",
           "accept": [
-            "How did you hurt yourself?"
+            "How did you hurt yourself?",
+            "How did you injure yourself?"
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · How 引导的特殊疑问句 + hurt oneself",
@@ -5598,6 +5650,47 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "hurt oneself 伤到自己",
               "yourself pron. 你自己"
+            ]
+          },
+          "sit": {
+            "en": "How did you hurt yourself?",
+            "zh": "你是怎么伤到自己的？",
+            "ask": "谁：你。做什么：伤到自己。问的是“怎么”，用 How 开头。\n已经伤到了，是过去的事，所以用一般过去时。问句用 did 来帮忙，后面的动词用原形。",
+            "parts": [
+              [
+                "How",
+                "怎么",
+                "How 是“怎么；怎样”，问事情是怎样发生的，放在句首。"
+              ],
+              [
+                "did you",
+                "你",
+                "问过去的事，用 did 放在 you（你）前面。did 已经说明是过去，后面的动词就用原形。"
+              ],
+              [
+                "hurt",
+                "伤到",
+                "hurt 是“使受伤；弄伤”。它的原形和过去式都写作 hurt。这里前面有 did，用的是原形。"
+              ],
+              [
+                "yourself",
+                "自己",
+                "受伤的人和弄伤的人都是“你”，所以用 yourself（你自己）。"
+              ]
+            ],
+            "e": "不要写成 How did you hurt you，“伤到你自己”要用 yourself。也不要写成 How do you hurt yourself，已经发生的事要用 did。",
+            "k": "问过去怎么做的：How did + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "hurt oneself",
+                "phr.",
+                "伤到自己"
+              ],
+              [
+                "yourself",
+                "pron.",
+                "你自己"
+              ]
             ]
           }
         },
@@ -5621,6 +5714,52 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be hard on sb 对某人苛刻",
               "be strict with sb 对某人严格"
+            ]
+          },
+          "sit": {
+            "en": "Don't be too hard on yourself!",
+            "zh": "别对自己太苛刻了！",
+            "ask": "这句话是劝对方“别……”，用 Don't 开头，不用写主语。\n“苛刻”用形容词 hard。形容词前面要有 be，所以是 Don't be + 形容词。",
+            "parts": [
+              [
+                "Don't be",
+                "别",
+                "Don't 是“别；不要”，后面用动词原形。hard（苛刻的）是形容词，不是动词，所以中间要加 be。"
+              ],
+              [
+                "too hard",
+                "太苛刻了",
+                "too 是“太”，放在形容词前面。hard 在这里是“苛刻的；严厉的”。"
+              ],
+              [
+                "on yourself",
+                "对自己",
+                "be hard on 是固定搭配“对……苛刻”，所以用 on。劝的是“你”，“自己”就是 yourself（你自己）。"
+              ]
+            ],
+            "also": [
+              [
+                "Don't be too strict with yourself!",
+                "strict 是“严格的”，后面用 with，不用 on"
+              ],
+              [
+                "Don't be too hard on yourselves!",
+                "yourselves 是“你们自己”，对好几个人说时用"
+              ]
+            ],
+            "e": "不要漏掉 be，写成 Don't too hard。Don't 后面要有动词，hard（苛刻的）不是动词。",
+            "k": "劝别人别……：Don't be + 形容词；对……苛刻：be hard on + 人",
+            "w": [
+              [
+                "be hard on",
+                "phr.",
+                "对……苛刻"
+              ],
+              [
+                "yourself",
+                "pron.",
+                "你自己"
+              ]
             ]
           }
         },
@@ -5649,7 +5788,58 @@ window.JINAN_PAPERS.push({
               "fall to the ground 倒在地上"
             ]
           },
-          "stemZh": "James 惊叫着扑倒在地。"
+          "stemZh": "James 惊叫着扑倒在地。",
+          "sit": {
+            "en": "James cried out and fell to the ground.",
+            "zh": "James 惊叫着扑倒在地。",
+            "ask": "谁：James。做什么：惊叫，扑倒在地。两个动作用 and（并且）连起来。\n讲的是已经发生的一件事，所以用一般过去时，两个动词都用过去式。",
+            "parts": [
+              [
+                "James",
+                "James",
+                "人名照抄，第一个字母大写。"
+              ],
+              [
+                "cried out",
+                "惊叫着",
+                "cry out 是固定搭配“大声喊叫；惊叫”。cry 的过去式是把 y 变成 i，再加 ed，写成 cried。"
+              ],
+              [
+                "and",
+                "",
+                "and 是“并且”，把两个动作连起来。两个动作都是 James 做的，后面不用再写一遍主语。"
+              ],
+              [
+                "fell to the ground",
+                "扑倒在地",
+                "fall 是“倒下；跌倒”，过去式是 fell，要单独记。ground 是“地面”，fall to the ground 是“倒在地上”。"
+              ]
+            ],
+            "also": [
+              [
+                "James fell to the ground with a cry.",
+                "with a cry 是“随着一声叫喊”，放在后面，说明他倒下时叫了一声"
+              ],
+              [
+                "James cried out and fell on the ground.",
+                "to 换成 on，on the ground 是“在地上”"
+              ]
+            ],
+            "e": "不要把 fell 写成 falled 或 felt。fall（倒下）的过去式是 fell，felt 是 feel（感觉）的过去式。两个动词要一致，cried 用了过去式，fell 也要用过去式。",
+            "k": "过去连着做了两件事：主语 + 动词过去式 + and + 动词过去式",
+            "w": [
+              [
+                "cry out",
+                "phr.",
+                "大声喊叫；惊叫"
+              ],
+              [
+                "fall to the ground",
+                "phr.",
+                "倒在地上"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5672,6 +5862,62 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至",
               "smell n. 气味",
               "ink n. 墨水；墨汁"
+            ]
+          },
+          "sit": {
+            "en": "I even like the smell of ink!",
+            "zh": "我甚至喜欢墨汁的味道！",
+            "ask": "谁：我。怎么样：甚至喜欢。喜欢什么：墨汁的味道。\n说的是我现在的喜好，所以用一般现在时，主语是 I（我），动词用原形。",
+            "parts": [
+              [
+                "I even",
+                "我甚至",
+                "even 是“甚至”，放在动词 like（喜欢）前面。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。主语是 I（我），用原形，不加 s。"
+              ],
+              [
+                "the smell",
+                "味道",
+                "smell 在这里是名词“气味”。说的是墨汁的那种气味，所以前面加 the。"
+              ],
+              [
+                "of ink",
+                "墨汁的",
+                "ink 是“墨水；墨汁”，不能一个一个数，不加 s。of 是“……的”，英文先说“味道”，再说是什么东西的味道。"
+              ]
+            ],
+            "also": [
+              [
+                "I even love the smell of ink!",
+                "love 是“很喜欢；爱”，语气比 like 强一点"
+              ],
+              [
+                "I even enjoy the smell of ink!",
+                "enjoy 是“喜欢；享受”"
+              ]
+            ],
+            "e": "不要把“味道”写成 taste。taste 是嘴里尝到的味道，墨汁的味道是鼻子闻到的，要用 smell。",
+            "k": "什么东西的气味：the smell of + 东西；甚至做某事：主语 + even + 动词",
+            "w": [
+              [
+                "smell",
+                "n.",
+                "气味"
+              ],
+              [
+                "ink",
+                "n.",
+                "墨水；墨汁"
+              ],
+              [
+                "even",
+                "adv.",
+                "甚至"
+              ]
             ]
           }
         },
@@ -5700,6 +5946,57 @@ window.JINAN_PAPERS.push({
               "point n. 点",
               "ocean n. 海洋"
             ]
+          },
+          "sit": {
+            "en": "Where is the deepest point of the ocean?",
+            "zh": "海洋的最深点在哪里？",
+            "ask": "问的是“在哪里”，用 Where 开头。要找的东西是“海洋的最深点”。\n“最深”是和所有的地方比，用形容词的最高级（表示“最……”的形式）。\n问的是一直不变的事实，所以用一般现在时，写 is。",
+            "parts": [
+              [
+                "Where is",
+                "在哪里",
+                "Where 是“哪里”，放在句首。问的是一个点，所以用 is。这是问句，is 放到“最深点”前面。"
+              ],
+              [
+                "the deepest point",
+                "最深点",
+                "deep 是“深的”，后面加 est 变成 deepest，意思是“最深的”。说“最……”时，前面要加 the。point 是“点；地点”。"
+              ],
+              [
+                "of the ocean",
+                "海洋的",
+                "ocean 是“海洋”。of 是“……的”，英文先说“最深点”，再说是哪里的。"
+              ]
+            ],
+            "also": [
+              [
+                "Where is the deepest point in the ocean?",
+                "in the ocean 是“在海洋里”"
+              ],
+              [
+                "Where is the ocean's deepest point?",
+                "the ocean's 是“海洋的”，放到前面，deepest 前就不再加 the"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 deepest point；写成 Where the deepest point is，问句里 is 要紧跟在 Where 后面。",
+            "k": "问最……的地方在哪里：Where is the + 形容词最高级 + 名词 …?",
+            "w": [
+              [
+                "deep",
+                "adj.",
+                "深的（最高级 deepest）"
+              ],
+              [
+                "ocean",
+                "n.",
+                "海洋"
+              ],
+              [
+                "point",
+                "n.",
+                "点；地点"
+              ]
+            ]
           }
         },
         {
@@ -5721,6 +6018,57 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "protect v. 保护",
               "at all costs 不惜一切代价"
+            ]
+          },
+          "sit": {
+            "en": "We should protect them at all costs.",
+            "zh": "我们应该不惜一切代价保护它们。",
+            "ask": "谁：我们。做什么：应该保护它们。怎样保护：不惜一切代价。\n“应该”用 should，后面接动词原形。英文把“不惜一切代价”放在句末。",
+            "parts": [
+              [
+                "We should",
+                "我们应该",
+                "should 是“应该”，不管主语是谁，写法都不变。"
+              ],
+              [
+                "protect",
+                "保护",
+                "protect 是“保护”。前面有 should，所以用动词原形。"
+              ],
+              [
+                "them",
+                "它们",
+                "them 是“它们”，放在动词 protect（保护）后面，不用 they。they 是作主语时用的。"
+              ],
+              [
+                "at all costs",
+                "不惜一切代价",
+                "cost 是“代价”。at all costs 是固定搭配“不惜一切代价”，all（所有的）后面用复数 costs。"
+              ]
+            ],
+            "also": [
+              [
+                "We should protect them at any cost.",
+                "any 是“任何”，后面的 cost 不加 s"
+              ],
+              [
+                "We ought to protect them at all costs.",
+                "ought to 也是“应该”，后面也接动词原形"
+              ]
+            ],
+            "e": "常见的错有两个：写成 should to protect，should 后面不加 to；写成 at all cost，这个搭配里 cost 要加 s。",
+            "k": "应该做某事：主语 + should + 动词原形；不惜一切代价：at all costs",
+            "w": [
+              [
+                "at all costs",
+                "phr.",
+                "不惜一切代价"
+              ],
+              [
+                "protect",
+                "v.",
+                "保护"
+              ]
             ]
           }
         },
@@ -5761,6 +6109,62 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "get better 好转"
             ]
+          },
+          "sit": {
+            "en": "If you take good care of yourself, you will get better soon.",
+            "zh": "如果你能好好照顾自己，你将很快会变得更好。",
+            "ask": "前半句是条件：如果你能好好照顾自己，用 If（如果）开头。后半句是结果：你很快会变得更好。\n结果是将来的事，用 will + 动词原形。\nIf 后面的条件虽然也没发生，但要用一般现在时，不用 will。",
+            "parts": [
+              [
+                "If you",
+                "如果你能",
+                "If 是“如果”，后面接一个完整的小句子，要有主语和动词。中文的“能”可以不写，写成 If you can 也对。"
+              ],
+              [
+                "take good care of yourself,",
+                "好好照顾自己",
+                "take care of 是“照顾”，中间加 good，就是“好好照顾”。照顾的是“你自己”，用 yourself。前半句写完要加逗号。"
+              ],
+              [
+                "you will",
+                "你将",
+                "will 是“将；会”，说的是将来的结果，后面接动词原形。"
+              ],
+              [
+                "get better",
+                "变得更好",
+                "get 在这里是“变得”。better 是“更好的”，是 good（好的）和 well（身体好的）的比较级，也就是表示“更……”的形式。"
+              ],
+              [
+                "soon",
+                "很快",
+                "soon 是“很快；不久”，放在句末。"
+              ]
+            ],
+            "also": [
+              [
+                "If you can take good care of yourself, you will get better soon.",
+                "把“能”写出来，用 can"
+              ],
+              [
+                "If you look after yourself well, you will get better soon.",
+                "look after 也是“照顾”，“好好”用 well，放在 yourself 后面"
+              ]
+            ],
+            "e": "不要写成 If you will take good care of yourself。If（如果）带出的条件用一般现在时，will 只放在说结果的那一句里。",
+            "k": "如果……就会……：If + 主语 + 动词（一般现在时）, 主语 + will + 动词原形",
+            "w": [
+              [
+                "take good care of",
+                "phr.",
+                "好好照顾"
+              ],
+              [
+                "get better",
+                "phr.",
+                "变得更好；好转"
+              ]
+            ]
           }
         },
         {
@@ -5788,7 +6192,58 @@ window.JINAN_PAPERS.push({
               "think v. 认为"
             ]
           },
-          "stemZh": "他认为 AI 可以成为帮助人们的好方式。"
+          "stemZh": "他认为 AI 可以成为帮助人们的好方式。",
+          "sit": {
+            "en": "He thinks AI can be a good way to help people.",
+            "zh": "他认为 AI 可以成为帮助人们的好方式。",
+            "ask": "谁：他。做什么：认为。认为什么：AI 可以成为帮助人们的好方式。\n说的是他现在的看法，所以用一般现在时。\n英文先说“好方式”，再说是做什么的方式，和中文的顺序相反。",
+            "parts": [
+              [
+                "He thinks",
+                "他认为",
+                "think 是“认为；想”。主语 He（他）只有一个人，所以动词后面加 s。thinks 后面可以直接接他的看法，中间省掉了 that。"
+              ],
+              [
+                "AI can be",
+                "AI 可以成为",
+                "can 是“可以；能”，后面用动词原形 be。be 在这里是“成为；是”。AI（人工智能）两个字母都要大写。"
+              ],
+              [
+                "a good way",
+                "好方式",
+                "way 是“方式；方法”，good 是“好的”。这里说一种方式，前面加 a。"
+              ],
+              [
+                "to help people",
+                "帮助人们的",
+                "a way to do 是“做某事的方式”，所以用 to + 动词原形 help（帮助）。people 是“人们”，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He thinks AI can be a good way of helping people.",
+                "way 后面也可以用 of + 动词 -ing"
+              ],
+              [
+                "He believes that AI can be a good way to help people.",
+                "believe 是“相信；认为”，that 写出来也可以"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He think，漏了 s；写成 AI can is，can 后面要用 be，不用 is。",
+            "k": "认为……是做某事的好方式：主语 + think(s) + … + can be a good way to + 动词原形",
+            "w": [
+              [
+                "a good way to do sth",
+                "phr.",
+                "做某事的好方式"
+              ],
+              [
+                "think",
+                "v.",
+                "认为；想"
+              ]
+            ]
+          }
         },
         {
           "id": "85",
@@ -5816,6 +6271,62 @@ window.JINAN_PAPERS.push({
               "not ... until ... 直到……才……",
               "talk to sb 和某人谈话",
               "feel v. 感觉"
+            ]
+          },
+          "sit": {
+            "en": "You won't know how he feels until you talk to him.",
+            "zh": "直到你和他谈谈，你才会知道他的感受。",
+            "ask": "“直到……才……”用 not … until …。意思是：没和他谈之前，你不会知道。所以前半句要写成“不会知道”。\n“不会知道”说的是将来，用 won't + 动词原形。\nuntil（直到）后面虽然也是将来的事，但要用一般现在时，不用 will。",
+            "parts": [
+              [
+                "You won't know",
+                "你才会知道",
+                "won't 是 will not 的缩写，意思是“不会”。know 是“知道”，跟在 won't 后面用原形。中文说“才会知道”，英文要用“不会知道”和 until 搭配。"
+              ],
+              [
+                "how he feels",
+                "他的感受",
+                "意思是“他感觉怎么样”。这里不是在提问，所以顺序是先 he（他）再 feels。feel 是“感觉”，主语 he 只有一个人，加 s。"
+              ],
+              [
+                "until",
+                "直到",
+                "until 是“直到……为止”。前面的 won't 里有 not（不），和 until 合起来就是“直到……才……”。"
+              ],
+              [
+                "you talk to him",
+                "你和他谈谈",
+                "talk to 是“和……谈话”。until 后面用一般现在时，主语是 you（你），所以 talk 用原形。to 后面的“他”用 him，不用 he。"
+              ]
+            ],
+            "also": [
+              [
+                "You won't know his feelings until you talk to him.",
+                "his feelings 是“他的感受”，feeling 要用复数"
+              ],
+              [
+                "You won't know how he feels until you talk with him.",
+                "talk with 也是“和……谈话”"
+              ]
+            ],
+            "e": "常见的错有两个：漏了 not，写成 You will know … until，这样就不是“直到……才……”了；写成 how does he feel，这里不是提问，要写 how he feels。",
+            "k": "直到……才……：主语 + won't + 动词原形 + until + 主语 + 动词（一般现在时）",
+            "w": [
+              [
+                "not … until …",
+                "phr.",
+                "直到……才……"
+              ],
+              [
+                "talk to",
+                "phr.",
+                "和……谈话"
+              ],
+              [
+                "feel",
+                "v.",
+                "感觉"
+              ]
             ]
           }
         }

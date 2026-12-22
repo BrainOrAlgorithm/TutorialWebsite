@@ -71,7 +71,7 @@ window.JINAN_PAPERS.push({
               "years old ……岁"
             ]
           },
-          "stemZh": "谁可以参加这两个营？",
+          "stemZh": "谁两个营都可以参加？",
           "optionsZh": {
             "A": "一个四岁的男孩。",
             "B": "一个六岁的女孩。",
@@ -655,7 +655,7 @@ window.JINAN_PAPERS.push({
             "A": "它的主人住在村子里。",
             "B": "它因为长在路边而长得更好。",
             "C": "它的果子属于那些孩子。",
-            "D": "某个人早先的付出让他们今天受益。"
+            "D": "某个人早先的劳动今天帮到了他们。"
           }
         },
         {
@@ -779,7 +779,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这个故事的主旨大意是什么？",
           "optionsZh": {
             "A": "两个人的智慧胜过一个人（三个臭皮匠，顶个诸葛亮）。",
-            "B": "我们的付出能帮助我们可能永远不会遇见的人。",
+            "B": "我们的劳动能帮助我们可能永远不会遇见的人。",
             "C": "东好西好，还是家最好。",
             "D": "我们各不相同，但团结在一起就能更强大。"
           }
@@ -829,7 +829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One summer afternoon, I helped Grandpa plant a small fruit tree beside the village road.",
-          "zh": "一个夏日的午后，我帮爷爷在村边的路旁种了一棵小果树。",
+          "zh": "一个夏日的午后，我帮爷爷在村里的路旁种了一棵小果树。",
           "words": [
             {
               "w": "help sb do sth",
@@ -851,7 +851,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The sun was hot, and I wanted to finish quickly.",
-          "zh": "太阳很毒，我想快点干完。",
+          "zh": "太阳晒得很热，我想快点干完。",
           "words": [
             {
               "w": "finish",
@@ -1023,7 +1023,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"But we both rested under it today.\"",
-          "zh": "“但我们今天都在它下面歇过凉。”",
+          "zh": "“但我们俩今天都在它下面休息过。”",
           "words": [
             {
               "w": "both",
@@ -1269,7 +1269,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 4 段中画线词 anxious 是什么意思？",
           "optionsZh": {
             "A": "高兴的。",
-            "B": "担心的；焦虑的。",
+            "B": "担心的。",
             "C": "惊讶的。",
             "D": "平静的。"
           }
@@ -1498,7 +1498,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They can be busy cities, quiet beaches, or mountain villages.",
-          "zh": "它们可能是繁华的城市、安静的海滩，或者山村。",
+          "zh": "它们可能是热闹的城市、安静的海滩，或者山村。",
           "words": [
             {
               "w": "busy",
@@ -2209,7 +2209,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Start by making a list of all the things you like about yourself.",
-          "zh": "先从列一张清单开始，写下你喜欢的自己身上的所有方面。",
+          "zh": "先从列一张清单开始，写下自己身上所有你喜欢的方面。",
           "words": [
             {
               "w": "start by doing sth",
@@ -2226,7 +2226,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Maybe you're good at cooking, or you are easy to talk to.",
-          "zh": "也许你擅长做饭，或者你很好相处、跟人聊得来。",
+          "zh": "也许你擅长做饭，或者跟你聊天很轻松。",
           "words": [
             {
               "w": "be easy to talk to",
@@ -2255,7 +2255,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Think up ways to treat yourself, such as taking a long shower, watching your favorite film, or eating delicious ice-cream.",
-          "zh": "想出一些犒劳自己的办法，比如好好地洗个长长的澡、看一部你最喜欢的电影，或者吃美味的冰淇淋。",
+          "zh": "想出一些犒劳自己的办法，比如洗个长长的澡、看一部你最喜欢的电影，或者吃美味的冰淇淋。",
           "words": [
             {
               "w": "think up",
@@ -2350,7 +2350,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "Keeping the mountain clean is a difficult job because of so many visitors.",
-          "zh": "因为游客太多，保持山上清洁是一项困难的工作。"
+          "zh": "因为有这么多游客，保持山上清洁是一项困难的工作。"
         }
       ],
       "questions": [
@@ -2504,7 +2504,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They can walk, run, and carry things like real dogs.",
-          "zh": "它们能像真正的狗一样走、跑，还能搬运东西。",
+          "zh": "它们能像真正的狗一样走、跑和搬运东西。",
           "words": [
             {
               "w": "carry",
@@ -2562,7 +2562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|Keeping the mountain clean is a difficult job because of so many visitors.]]",
-          "zh": "因为游客太多，保持山上清洁是一项困难的工作。",
+          "zh": "因为有这么多游客，保持山上清洁是一项困难的工作。",
           "words": [
             {
               "w": "keep ... clean",
@@ -2698,7 +2698,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I see it climbing and even take a photo with it.",
-          "zh": "“我看到它在爬山，还和它合了影。",
+          "zh": "“我看到它在爬山，甚至还和它合了影。",
           "words": [
             {
               "w": "see sb doing sth",
@@ -3344,7 +3344,7 @@ window.JINAN_PAPERS.push({
             "A": "分钟（minute 的复数）",
             "B": "小时（hour 的复数）",
             "C": "天；日（day 的复数）",
-            "D": "月（month 的复数）"
+            "D": "个月（month 的复数）"
           }
         },
         {
@@ -3504,7 +3504,7 @@ window.JINAN_PAPERS.push({
               "competition 比赛"
             ]
           },
-          "stemZh": "第 57 空：几个月后，老师带男孩______他的第一场比赛。",
+          "stemZh": "第 57 空：几个月后，老师带男孩______他的第一次比赛。",
           "optionsZh": {
             "A": "为了；对于",
             "B": "到；向",
@@ -3752,7 +3752,7 @@ window.JINAN_PAPERS.push({
               "second 第二"
             ]
           },
-          "stemZh": "第 63 空：“你能赢有______原因。”老师说。",
+          "stemZh": "第 63 空：“你能赢有______个原因。”老师说。",
           "optionsZh": {
             "A": "一",
             "B": "二；两",
@@ -3794,7 +3794,7 @@ window.JINAN_PAPERS.push({
               "stop 阻止"
             ]
           },
-          "stemZh": "第 64 空：第二，你的对手要阻止那一招，唯一的办法就是______你的左臂。",
+          "stemZh": "第 64 空：而第二，你的对手要阻止那一招，唯一的办法就是______你的左臂。",
           "optionsZh": {
             "A": "拉；拖",
             "B": "移动",
@@ -3918,7 +3918,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The boy began lessons with a judo teacher.",
-          "zh": "男孩开始跟着一位柔道老师学习。",
+          "zh": "男孩开始跟着一位柔道老师上课。",
           "words": [
             {
               "w": "lesson",
@@ -3983,7 +3983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Shouldn't I learn [[55|more]] moves?\"",
-          "zh": "难道我不该多学几招吗？”",
+          "zh": "难道我不该学更多的招式吗？”",
           "words": [
             {
               "w": "more",
@@ -3995,7 +3995,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"This is the only move you'll ever need to know,\" the teacher answered.",
-          "zh": "“这是你唯一需要会的一招。”老师回答说。",
+          "zh": "“这是你今后唯一需要会的一招。”老师回答说。",
           "words": [
             {
               "w": "the only",
@@ -4119,7 +4119,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "The referee (裁判) wanted to stop the match because he didn't want [[61|anything]] to go wrong.",
-          "zh": "裁判想停止比赛，因为他不想出任何差错。",
+          "zh": "裁判想停止比赛，因为他不想让任何事出差错。",
           "words": [
             {
               "w": "referee",
@@ -4220,7 +4220,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "And second, the only way to stop that move for your opponent is to [[64|pull]] your left arm.\"",
-          "zh": "第二，你的对手要阻止那一招，唯一的办法就是拉住你的左臂。”",
+          "zh": "而第二，你的对手要阻止那一招，唯一的办法就是拉住你的左臂。”",
           "words": [
             {
               "w": "the only way to do sth",
@@ -4273,7 +4273,8 @@ window.JINAN_PAPERS.push({
               "magic power 魔力",
               "owner 主人"
             ]
-          }
+          },
+          "stemZh": "第 66 空：这枚戒指______ (usual)，因为它有魔力，能帮助它的主人过上富裕的生活。"
         },
         {
           "id": "67",
@@ -4292,7 +4293,8 @@ window.JINAN_PAPERS.push({
               "what to do 做什么；怎么办",
               "poorer and poorer 越来越穷"
             ]
-          }
+          },
+          "stemZh": "第 67 空：他们不知道该做______。"
         },
         {
           "id": "68",
@@ -4311,7 +4313,8 @@ window.JINAN_PAPERS.push({
               "decide to do sth. 决定做某事",
               "get sth. back 找回某物"
             ]
-          }
+          },
+          "stemZh": "第 68 空：最后，狗决定把戒指______ (get) 回来……"
         },
         {
           "id": "69",
@@ -4332,7 +4335,8 @@ window.JINAN_PAPERS.push({
               "idea 主意",
               "at last 最后"
             ]
-          }
+          },
+          "stemZh": "第 69 空：最后，狗决定把戒指找回来，猫喜欢______主意。"
         },
         {
           "id": "70",
@@ -4351,7 +4355,8 @@ window.JINAN_PAPERS.push({
               "journey 旅程",
               "begin one's journey 踏上旅程"
             ]
-          }
+          },
+          "stemZh": "第 70 空：它俩离开了家，踏上了______ (they) 旅程。"
         },
         {
           "id": "71",
@@ -4370,7 +4375,8 @@ window.JINAN_PAPERS.push({
               "on one's back 在背上",
               "swim far 游得远"
             ]
-          }
+          },
+          "stemZh": "第 71 空：猫游不远，所以狗把它驮在背______。"
         },
         {
           "id": "72",
@@ -4390,7 +4396,8 @@ window.JINAN_PAPERS.push({
               "without doing 没有做……",
               "noise 声音；噪音"
             ]
-          }
+          },
+          "stemZh": "第 72 空：猫______ (quiet) 走进一家商店，没发出一点声音，找到了那枚戒指。"
         },
         {
           "id": "73",
@@ -4410,7 +4417,8 @@ window.JINAN_PAPERS.push({
               "rooftop 房顶",
               "arrive home 到家"
             ]
-          }
+          },
+          "stemZh": "第 73 空：猫能从房顶上跑过去，所以它比狗______ (early) 到家。"
         },
         {
           "id": "74",
@@ -4429,7 +4437,8 @@ window.JINAN_PAPERS.push({
               "give sth. to sb. 把某物给某人",
               "couple 夫妻"
             ]
-          }
+          },
+          "stemZh": "第 74 空：它把戒指______ (give) 夫妻俩。"
         },
         {
           "id": "75",
@@ -4449,7 +4458,8 @@ window.JINAN_PAPERS.push({
               "from then on 从那以后",
               "bark at 对……吠叫"
             ]
-          }
+          },
+          "stemZh": "第 75 空：夫妻俩把狗赶出了家门。猫只是坐在那里，说了______ (something)。"
         }
       ],
       "handout": {
@@ -4582,7 +4592,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They didn't know [[67|what]] to do.",
-          "zh": "他们不知道该怎么办。",
+          "zh": "他们不知道该做什么。",
           "words": []
         },
         {
@@ -4594,7 +4604,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At last, the dog decided [[68|to get]] the ring back and the cat liked [[69|the]] idea.",
-          "zh": "最后，狗决定把戒指找回来，猫也很赞成这个主意。",
+          "zh": "最后，狗决定把戒指找回来，猫喜欢这个主意。",
           "words": [
             {
               "w": "at last",
@@ -4818,7 +4828,8 @@ window.JINAN_PAPERS.push({
               "the Great Wall 长城",
               "on holiday 度假"
             ]
-          }
+          },
+          "stemZh": "A：Yaming 去哪里度假了？\nB：______。"
         },
         {
           "id": "77",
@@ -4856,7 +4867,8 @@ window.JINAN_PAPERS.push({
               "Could you please ...? 请你……好吗？",
               "be busy doing sth. 忙于做某事"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：对不起，爸爸。我正忙着做作业。"
         },
         {
           "id": "78",
@@ -4887,7 +4899,8 @@ window.JINAN_PAPERS.push({
               "the highest 最高的",
               "famous 著名的"
             ]
-          }
+          },
+          "stemZh": "A：喜马拉雅山脉为什么这么有名？\nB：______。"
         },
         {
           "id": "79",
@@ -4921,7 +4934,8 @@ window.JINAN_PAPERS.push({
               "scarf 围巾",
               "bought（buy 的过去式）买"
             ]
-          }
+          },
+          "stemZh": "A：你为你妈妈的生日买什么东西了吗？\nB：是的，买了。______。"
         },
         {
           "id": "80",
@@ -4954,7 +4968,8 @@ window.JINAN_PAPERS.push({
               "difference 差异",
               "better（well 的比较级）更好地"
             ]
-          }
+          },
+          "stemZh": "A：这对双胞胎之间有什么不同？\nB：______。"
         }
       ],
       "handout": {
@@ -5132,7 +5147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I put in too much salt and even burned the eggs.",
-          "zh": "我放了太多盐，甚至把鸡蛋炒煳了。",
+          "zh": "我放了太多盐，甚至把鸡蛋烧煳了。",
           "words": [
             {
               "w": "put in",
@@ -5237,7 +5252,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This experience made me understand how hard my parents work.",
-          "zh": "这次经历让我明白了父母有多辛苦。",
+          "zh": "这次经历让我明白了父母工作有多辛苦。",
           "words": [
             {
               "w": "make sb. do sth.",
@@ -5367,7 +5382,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "写克服：However 转折 + 具体办法",
-            "detail": "用 However 一转：I didn't give up.（没有放弃）。光说“不放弃”还不够，还要写出“怎么做的”：I watched a cooking video and tried again carefully. 看视频学做法是同学们真实会用的办法；carefully 和上一句的“放多了盐、炒煳了鸡蛋”形成对比，说明这一次学会了细心。",
+            "detail": "用 However 一转：I didn't give up.（没有放弃）。光说“不放弃”还不够，还要写出“怎么做的”：I watched a cooking video and tried again carefully. 看视频学做法是同学们真实会用的办法；carefully 和上一句的“放多了盐、烧煳了鸡蛋”形成对比，说明这一次学会了细心。",
             "write": [
               "However, I didn't give up.",
               "I watched a cooking video and tried again carefully."
@@ -5376,7 +5391,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "写成功：用 Finally 收住经过",
-            "detail": "Finally, a bowl of hot tomato and egg noodles was ready. Finally 与前面的 At first、However 连成一条清楚的时间线。a bowl of（一碗）后接 noodles，hot 写出“热腾腾”；西红柿鸡蛋面是家常饭，真实可信，也和上一句“炒鸡蛋”对得上。",
+            "detail": "Finally, a bowl of hot tomato and egg noodles was ready. Finally 与前面的 At first、However 连成一条清楚的时间线。a bowl of（一碗）后接 noodles，hot 写出“热腾腾”；西红柿鸡蛋面是家常饭，真实可信，也和前面烧煳的“鸡蛋”对得上。",
             "write": "Finally, a bowl of hot tomato and egg noodles was ready.",
             "why": "经过部分“开始—转折—结果”完整，阅卷老师读起来很顺。"
           },
@@ -5525,7 +5540,7 @@ window.JINAN_PAPERS.push({
             "zh": "烧焦；烧煳",
             "note": "过去式 burned / burnt",
             "inEssay": "even burned the eggs",
-            "inEssayZh": "甚至把鸡蛋炒煳了"
+            "inEssayZh": "甚至把鸡蛋烧煳了"
           },
           {
             "w": "give up",
@@ -5561,7 +5576,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "使某人做某事",
             "inEssay": "This experience made me understand how hard my parents work.",
-            "inEssayZh": "这次经历让我明白了父母有多辛苦。"
+            "inEssayZh": "这次经历让我明白了父母工作有多辛苦。"
           },
           {
             "w": "help sb. with sth.",
@@ -5575,7 +5590,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "At first, everything went wrong. I put in too much salt and even burned the eggs.",
-            "zh": "一开始，一切都不顺利。我放了太多盐，甚至把鸡蛋炒煳了。",
+            "zh": "一开始，一切都不顺利。我放了太多盐，甚至把鸡蛋烧煳了。",
             "pattern": "At first, everything went wrong. + 具体细节（too much …, even …）",
             "note": "先概括、再举细节，困难写得具体。迁移：At first, everything went wrong. I lost my way and even missed the last bus."
           },
@@ -5593,7 +5608,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "This experience made me understand how hard my parents work.",
-            "zh": "这次经历让我明白了父母有多辛苦。",
+            "zh": "这次经历让我明白了父母工作有多辛苦。",
             "pattern": "This experience made me understand + how / what 引导的宾语从句",
             "note": "成长类作文的点题句，宾语从句用陈述语序。迁移：This trip made me understand how beautiful our hometown is."
           }

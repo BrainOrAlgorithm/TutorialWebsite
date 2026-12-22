@@ -6987,7 +6987,64 @@ window.JINAN_PAPERS.push({
               "by doing sth. 通过做某事"
             ]
           },
-          "stemZh": "A：你是怎样学习物理的？\nB：______。"
+          "stemZh": "A：你是怎样学习物理的？\nB：______。",
+          "sit": {
+            "en": "I study physics by doing experiments.",
+            "zh": "我通过做实验学习物理。",
+            "see": "图里两个男生坐在桌子两边，桌上放着实验用的东西，两人正在动手做实验。",
+            "ask": "A 问 How do you study physics?（你是怎样学习物理的？）How（怎样）问的是方法，看图可以知道，方法是做实验。\nA 用的是 do … study，说的是平时的情况，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答时换成 I（我）。"
+              ],
+              [
+                "study physics",
+                "学习物理",
+                "study 是“学习”，physics 是“物理”。主语（句子说的是谁）是 I，所以 study 用原形（词典里的写法）。physics 结尾的 s 是这个词本来就有的，不能去掉。"
+              ],
+              [
+                "by",
+                "通过",
+                "by 是“通过……的方法”，用来说怎样做。"
+              ],
+              [
+                "doing experiments",
+                "做实验",
+                "do experiments 是“做实验”。by 后面的动词要加 ing，所以 do 写成 doing。experiment（实验）不止做一个，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I study it by doing experiments.",
+                "用 it（它）代替 physics（物理）"
+              ],
+              [
+                "I learn physics by doing experiments.",
+                "learn 也是“学、学习”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 by do experiments，by 后面的动词要加 ing；写成 by doing experiment，experiment（实验）要加 s。",
+            "k": "说做事的方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "physics",
+                "n.",
+                "物理"
+              ],
+              [
+                "experiment",
+                "n.",
+                "实验"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7017,7 +7074,63 @@ window.JINAN_PAPERS.push({
               "make timelines 制作时间轴"
             ]
           },
-          "stemZh": "A：______？\nB：通过制作时间轴。"
+          "stemZh": "A：______？\nB：通过制作时间轴。",
+          "sit": {
+            "en": "How do you study history?",
+            "zh": "你是怎样学习历史的？",
+            "see": "图里是一张整理知识点的图，从中间向四周分出很多条线，每条线后面都写着字。",
+            "ask": "B 回答 By making timelines（通过制作时间轴）。By + 动词的 -ing 形式，说的是方法，所以 A 问的是“怎样”，用 How 开头。\n时间轴是把发生过的事按时间先后排好，学历史时常用，所以 A 问的是怎样学历史。\n说的是平时的学习方法，用一般现在时。",
+            "parts": [
+              [
+                "How",
+                "怎样",
+                "How 是“怎样”，用来问方法。B 用 By making … 回答，正好对得上。"
+              ],
+              [
+                "do you",
+                "你",
+                "主语是 you（你），动词是 study（学习），变成问句时，在 you 前面加 do。"
+              ],
+              [
+                "study",
+                "学习",
+                "study 是“学习”。前面有 do，所以用原形。"
+              ],
+              [
+                "history",
+                "历史",
+                "history 是“历史”，是一门学科。学科前面不加 a，也不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you learn history?",
+                "learn 也是“学、学习”"
+              ],
+              [
+                "How do you review history?",
+                "review 是“复习”"
+              ],
+              [
+                "How can you study history well?",
+                "意思是“你怎样才能学好历史”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 do，写成 How you study history?；写成 What do you study history?，What 是“什么”，问方法要用 How。",
+            "k": "问学习方法：How do you study + 学科?",
+            "w": [
+              [
+                "history",
+                "n.",
+                "历史"
+              ],
+              [
+                "timeline",
+                "n.",
+                "时间轴"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7053,7 +7166,68 @@ window.JINAN_PAPERS.push({
               "the best way to do sth. 做某事的最好方法"
             ]
           },
-          "stemZh": "A：提高口语的最好方法是什么？\nB：______。"
+          "stemZh": "A：提高口语的最好方法是什么？\nB：______。",
+          "sit": {
+            "en": "The best way is to have conversations with friends.",
+            "zh": "最好的方法是和朋友对话。",
+            "see": "图里一个男孩和一个女孩坐在长椅上聊天，男孩说的是 How was your weekend?（你周末过得怎么样？）",
+            "ask": "A 问 What is the best way to improve speaking?（提高口语的最好方法是什么？）B 要说出一个方法，看图可以知道，是和朋友对话。\nA 用的是 is，说的是平时的情况，所以 B 也用 is。",
+            "parts": [
+              [
+                "The best way",
+                "最好的方法",
+                "way 是“方法”。best 是 good（好的）的最高级，也就是表示“最……”的形式，意思是“最好的”，前面要加 the。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 The best way（最好的方法）只有一个，所以用 is。"
+              ],
+              [
+                "to have conversations",
+                "对话",
+                "conversation 是“对话”，have conversations 是“对话、交谈”。前面已经有动词 is，后面再说要做的事，就用 to + 动词原形，写成 to have。"
+              ],
+              [
+                "with friends",
+                "和朋友",
+                "with 是“和……一起”。friend（朋友）不止一个，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "The best way is having conversations with friends.",
+                "is 后面也可以用 having"
+              ],
+              [
+                "The best way is to talk with friends.",
+                "talk with 是“和……交谈”"
+              ],
+              [
+                "The best way to improve speaking is to have conversations with friends.",
+                "把“提高口语”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 The best way is have conversations，is 后面不能直接接 have，要写 to have 或 having；写成 have conversation，要么加 s，要么前面加 a。",
+            "k": "说最好的方法：The best way is to + 动词原形",
+            "w": [
+              [
+                "have a conversation with",
+                "phr.",
+                "和……对话"
+              ],
+              [
+                "improve",
+                "v.",
+                "提高；改进"
+              ],
+              [
+                "way",
+                "n.",
+                "方法"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7091,7 +7265,59 @@ window.JINAN_PAPERS.push({
               "practice v. 练习"
             ]
           },
-          "stemZh": "A：______？\nB：不，我不这样做。我通常大声朗读来练习英语。"
+          "stemZh": "A：______？\nB：不，我不这样做。我通常大声朗读来练习英语。",
+          "sit": {
+            "en": "Do you practice English by reading notes?",
+            "zh": "你是通过看笔记来练习英语的吗？",
+            "see": "图里一个女孩在看手里的本子，旁边画出了写满字的一页笔记。",
+            "ask": "B 回答 No, I don't（不，我不这样做）。用 don't 回答，说明 A 是用 Do you 开头来问的。\nB 又说 I usually read aloud to practice English（我通常大声朗读来练习英语），说的是练英语的方法。看图可以知道，A 问的是另一个方法：看笔记。\nB 说的是 usually（通常），是平时的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "Do you",
+                "你",
+                "主语是 you（你），动词是 practice（练习），变成问句时，在最前面加 Do。"
+              ],
+              [
+                "practice English",
+                "练习英语",
+                "practice 是“练习”。前面有 Do，所以用原形。B 句里也有 practice English，可以照着写。"
+              ],
+              [
+                "by reading notes",
+                "通过看笔记",
+                "by 是“通过……的方法”，后面的动词要加 ing，所以 read（读、看）写成 reading。note 是“笔记”，不止一条，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Do you practice English by taking notes?",
+                "take notes 是“记笔记”"
+              ],
+              [
+                "Do you learn English by reading notes?",
+                "learn 是“学、学习”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 by read notes，by 后面的动词要加 ing；写成 Are you practice English，句子里已经有动词 practice（练习），问句要用 Do 开头。",
+            "k": "问是不是用某种方法：Do you + 动词原形 … by + 动词 -ing?",
+            "w": [
+              [
+                "practice",
+                "v.",
+                "练习"
+              ],
+              [
+                "note",
+                "n.",
+                "笔记"
+              ],
+              [
+                "read aloud",
+                "phr.",
+                "大声朗读"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7126,7 +7352,63 @@ window.JINAN_PAPERS.push({
               "find it difficult to do sth. 觉得做某事难"
             ]
           },
-          "stemZh": "A：你觉得学英语难在什么地方？\nB：______。"
+          "stemZh": "A：你觉得学英语难在什么地方？\nB：______。",
+          "sit": {
+            "en": "I find grammar difficult.",
+            "zh": "我觉得语法难。",
+            "see": "图里一个男孩坐在书桌前，手抓着头，皱着眉，面前放着书，周围飘着很多卡片。",
+            "ask": "A 问 What do you find difficult about learning English?（你觉得学英语难在什么地方？）B 要说出学英语时觉得难的一样东西。图里的男孩看着书发愁，参考答案写的是语法。\nA 用的是 do … find，说的是现在的情况，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I find",
+                "我觉得",
+                "find 平时是“找到”，这里是“觉得”。find + 东西 + 形容词（说明东西怎么样的词），是“觉得某样东西怎么样”。主语是 I，所以 find 用原形。"
+              ],
+              [
+                "grammar",
+                "语法",
+                "grammar 是“语法”。这里说的是整个语法，前面不加 a，后面也不加 s。"
+              ],
+              [
+                "difficult",
+                "难",
+                "difficult 是形容词，意思是“难的”。它说的是 grammar（语法）怎么样，所以放在 grammar 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "I find it difficult to learn grammar.",
+                "it 先占住位置，真正难的事写在后面：to learn grammar（学语法）"
+              ],
+              [
+                "I find learning grammar difficult.",
+                "意思是“我觉得学语法难”，动词 learn 要写成 learning"
+              ],
+              [
+                "I find grammar hard.",
+                "hard 也是“难的”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I find difficult grammar，顺序反了，要先写东西，再写它怎么样；写成 I find learn grammar difficult，learn（学）放在这里要写成 learning。",
+            "k": "说觉得某样东西怎么样：I find + 东西 + 形容词",
+            "w": [
+              [
+                "find",
+                "v.",
+                "觉得；认为"
+              ],
+              [
+                "grammar",
+                "n.",
+                "语法"
+              ],
+              [
+                "difficult",
+                "adj.",
+                "难的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

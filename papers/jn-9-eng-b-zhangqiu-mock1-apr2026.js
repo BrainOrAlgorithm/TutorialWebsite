@@ -6576,7 +6576,59 @@ window.JINAN_PAPERS.push({
               "How much ...? 多少钱"
             ]
           },
-          "stemZh": "A：______？\nB：两双三美元。"
+          "stemZh": "A：______？\nB：两双三美元。",
+          "sit": {
+            "en": "How much are these socks?",
+            "zh": "这些袜子多少钱？",
+            "see": "图里是一双袜子。",
+            "ask": "B 回答 Three dollars for two pairs（两双三美元），说的是价钱，所以 A 问的是“多少钱”，用 How much 开头。\n看图可以知道，问的是袜子的价钱。\n问的是现在卖多少钱，用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "问价钱用 How much，放在句子最前面。"
+              ],
+              [
+                "are",
+                "",
+                "主语（句子说的是什么）是 these socks（这些袜子），是复数（不止一个），所以用 are，不用 is。问句里 are 放在主语前面。"
+              ],
+              [
+                "these socks",
+                "这些袜子",
+                "sock 是“一只袜子”。袜子成双，所以加 s，写成 socks。these 是“这些”，后面接复数名词。"
+              ]
+            ],
+            "also": [
+              [
+                "How much do these socks cost?",
+                "用动词 cost（花费、值多少钱）来问，前面用 do"
+              ],
+              [
+                "What's the price of these socks?",
+                "price 是“价格”，问价格用 What，不用 How much"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How much is these socks?，socks（袜子）是复数，要用 are；写成 How many are these socks?，How many 问的是数量，不是价钱。",
+            "k": "问价钱：How much are + 复数名词?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "sock",
+                "n.",
+                "短袜"
+              ],
+              [
+                "pair",
+                "n.",
+                "一双；一对"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6621,7 +6673,54 @@ window.JINAN_PAPERS.push({
               "dinner n. 晚饭"
             ]
           },
-          "stemZh": "A：爸爸，我妈妈在哪儿？\nB：在厨房里。______。"
+          "stemZh": "A：爸爸，我妈妈在哪儿？\nB：在厨房里。______。",
+          "sit": {
+            "en": "She is cooking.",
+            "zh": "她正在做饭。",
+            "see": "图里有一位系着围裙的女士，正拿着锅铲炒菜，锅里冒着热气。",
+            "ask": "A 问 Dad, where's my mum?（爸爸，我妈妈在哪儿？）B 先回答 In the kitchen（在厨房里）。空格要接着说妈妈在那里做什么，看图可以知道是在做饭。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）指 A 句里的 my mum（我妈妈）。"
+              ],
+              [
+                "is",
+                "正在",
+                "主语 She 只有一个人，所以用 is。is 和后面的 cooking 合起来，表示“正在做”。"
+              ],
+              [
+                "cooking",
+                "做饭",
+                "cook 是“做饭”。正在做，所以加 ing，写成 cooking。"
+              ]
+            ],
+            "also": [
+              [
+                "She is cooking dinner.",
+                "多了 dinner（晚饭），意思是“正在做晚饭”"
+              ],
+              [
+                "She is making dinner.",
+                "make dinner 也是“做晚饭”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She cooking；写成 She cooks，这句话说的是平时做饭，不是现在正在做。",
+            "k": "正在做某事：She / He + is + 动词 -ing",
+            "w": [
+              [
+                "cook",
+                "v.",
+                "做饭；烹饪"
+              ],
+              [
+                "kitchen",
+                "n.",
+                "厨房"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6652,7 +6751,64 @@ window.JINAN_PAPERS.push({
               "these days 现在；目前"
             ]
           },
-          "stemZh": "A：______？\nB：不，我没有。这些天我戴着它们。"
+          "stemZh": "A：______？\nB：不，我没有。这些天我戴着它们。",
+          "sit": {
+            "en": "Did you use to wear glasses?",
+            "zh": "你以前戴眼镜吗？",
+            "see": "图里有一个男孩，戴着圆圆的眼镜。",
+            "ask": "B 回答 No, I didn't（不，我没有）。用 didn't 回答，说明 A 是用 Did you 开头来问的，问的是过去的事。\nB 又说 I wear them these days（这些天我戴着它们），them（它们）指图里的眼镜。现在戴，以前不戴，所以 A 问的是“你以前戴眼镜吗”。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问过去的事，用 Did 开头。B 用 I didn't 回答，正好对得上。"
+              ],
+              [
+                "use to",
+                "以前",
+                "used to + 动词原形（词典里的写法），说的是“以前经常这样，现在不这样了”。问句前面已经有 Did 表示过去，所以 used 变回 use。"
+              ],
+              [
+                "wear",
+                "戴",
+                "wear 是“穿、戴”。use to 后面用动词原形，所以写 wear。"
+              ],
+              [
+                "glasses",
+                "眼镜",
+                "glasses 是“眼镜”。眼镜有两个镜片，所以总是写成复数，结尾有 es。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you wear glasses before?",
+                "用 before 来说“以前”，不用 use to"
+              ],
+              [
+                "Did you wear glasses in the past?",
+                "in the past 是“在过去”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Did you used to wear glasses?，前面有 Did，used 要变回 use；写成 wear glass，glass 是“玻璃、玻璃杯”，眼镜是 glasses。",
+            "k": "问以前是不是这样：Did you use to + 动词原形 …?",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常；以前（问句里写 use to）"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿；戴"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6691,7 +6847,60 @@ window.JINAN_PAPERS.push({
               "suggestion n. 建议"
             ]
           },
-          "stemZh": "A：______？\nB：用来帮助我们获得有用的建议。"
+          "stemZh": "A：______？\nB：用来帮助我们获得有用的建议。",
+          "sit": {
+            "en": "What is the app used for?",
+            "zh": "这个应用是用来做什么的？",
+            "see": "图里有一个女孩的头像，像是应用的图标，下面写着 An app（一个应用程序）。",
+            "ask": "B 回答 For helping us get useful suggestions（用来帮助我们获得有用的建议），说的是用处，所以 A 问的是“用来做什么”。\nB 用 For 开头回答，A 的问句里也要有 for。\n图里写着 An app（一个应用程序），所以问的是这个应用。说的是现在的情况，用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，问的是用处，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 the app（这个应用）只有一个，所以用 is。问句里 is 放在主语前面。"
+              ],
+              [
+                "the app",
+                "这个应用",
+                "app 是“应用程序”。说的是图里的这一个，前面用 the。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "use 是“用”，过去分词（动词的一种形式，可以和 is、have 连用）是 used。应用是被人用的，所以用 is + used，表示“被用”。be used for 是固定搭配，意思是“被用来做……”。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the app for?",
+                "省掉 used，意思是“这个应用是干什么用的”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 for，写成 What is the app used?；写成 What is the app use for?，is 后面要用过去分词 used。",
+            "k": "问用处：What is + 东西 + used for?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "app",
+                "n.",
+                "应用程序"
+              ],
+              [
+                "suggestion",
+                "n.",
+                "建议"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6723,7 +6932,68 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物"
             ]
           },
-          "stemZh": "A：______？\nB：两年了。这是我妈妈送的生日礼物。"
+          "stemZh": "A：______？\nB：两年了。这是我妈妈送的生日礼物。",
+          "sit": {
+            "en": "How long have you had the scarf?",
+            "zh": "你有这条围巾多久了？",
+            "see": "图里是一条围巾，上面有星星和爱心图案。",
+            "ask": "B 回答 For 2 years（两年了），是一段时间，所以 A 问的是“多久”，用 How long 开头。\nB 又说 It's a birthday gift from my mom（这是我妈妈送的生日礼物），It（它）指图里的围巾，所以 A 问的是“你有这条围巾多久了”。\n从过去一直到现在都有，用现在完成时：have + 动词的过去分词。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "How long 是“多久、多长时间”，用来问一段时间。B 用 For 2 years 回答，正好对得上。"
+              ],
+              [
+                "have you",
+                "你",
+                "现在完成时变成问句，have 放到 you 前面。这个 have 只帮忙表示时态，不是“有”。"
+              ],
+              [
+                "had",
+                "有",
+                "这个词才是“有”。have（有）的过去分词是 had。前面有 have you，所以用过去分词。"
+              ],
+              [
+                "the scarf",
+                "这条围巾",
+                "scarf 是“围巾”。说的是图里的这一条，前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long have you had this scarf?",
+                "the 换成 this（这）"
+              ],
+              [
+                "How long have you kept the scarf?",
+                "kept 是 keep（保留）的过去分词"
+              ],
+              [
+                "How long have you owned the scarf?",
+                "owned 是 own（拥有）的过去分词"
+              ]
+            ],
+            "e": "不要写成 How long have you bought the scarf?，buy（买）是一下子就做完的事，不能持续两年，所以不能和 How long 一起用。要换成能一直持续的 have（有），过去分词是 had。",
+            "k": "问有某物多久了：How long have you had + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "gift",
+                "n.",
+                "礼物"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

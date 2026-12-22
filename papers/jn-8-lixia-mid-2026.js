@@ -402,7 +402,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Use the film prop (道具) bag to make your videos better",
-          "zh": "使用电影道具包让你的视频更出彩",
+          "zh": "使用电影道具包让你的视频变得更好",
           "words": [
             {
               "w": "prop",
@@ -499,7 +499,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Important Notes",
-          "zh": "注意事项",
+          "zh": "重要注意事项",
           "words": [
             {
               "w": "note",
@@ -1620,7 +1620,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She began to look closely at daily life and found a common problem: many people waste water without even noticing it.",
-          "zh": "她开始仔细观察日常生活，发现了一个普遍存在的问题：许多人浪费了水，自己却根本没有察觉。",
+          "zh": "她开始仔细观察日常生活，发现了一个普遍存在的问题：许多人浪费了水，自己甚至都没有察觉。",
           "words": [
             {
               "w": "closely",
@@ -2631,7 +2631,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They hope this knowledge may one day help crops, such as vegetables and grains, grow better when there is not enough water.",
-          "zh": "他们希望这些知识有朝一日能帮助蔬菜、谷物等农作物在缺水时长得更好。",
+          "zh": "他们希望这些知识有朝一日或许能帮助蔬菜、谷物等农作物在缺水时长得更好。",
           "words": [
             {
               "w": "one day",
@@ -2658,7 +2658,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The plant shows us that even a small plant can have a surprising way to survive in difficult situations.",
-          "zh": "这种植物向我们表明，即使是一株小小的植物，也能有令人惊叹的方法在艰难的处境中生存下来。",
+          "zh": "这种植物向我们表明，即使是一株小小的植物，也能有令人惊讶的方法在艰难的处境中生存下来。",
           "words": [
             {
               "w": "surprising",
@@ -2707,7 +2707,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "The above skills will help you in school and in life.",
-          "zh": "以上这些技能会在学习和生活中帮助你。"
+          "zh": "以上这些技能会在学校和生活中帮助你。"
         },
         {
           "key": "E",
@@ -2717,7 +2717,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Some students are good at organizing and writing ideas.",
-          "zh": "有些学生擅长组织和撰写想法。"
+          "zh": "有些学生擅长整理想法并把想法写下来。"
         },
         {
           "key": "G",
@@ -2987,7 +2987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|Some students are good at organizing and writing ideas.]]",
-          "zh": "有些学生擅长组织和撰写想法。",
+          "zh": "有些学生擅长整理想法并把想法写下来。",
           "words": [
             {
               "w": "be good at",
@@ -3321,7 +3321,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Good group work can be fun and useful.",
-          "zh": "好的小组合作既有趣又有用。",
+          "zh": "好的小组合作可以既有趣又有用。",
           "words": []
         },
         {
@@ -3361,7 +3361,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[45|The above skills will help you in school and in life.]]",
-          "zh": "以上这些技能会在学习和生活中帮助你。",
+          "zh": "以上这些技能会在学校和生活中帮助你。",
           "words": [
             {
               "w": "above",
@@ -4345,7 +4345,7 @@ window.JINAN_PAPERS.push({
               "calm 平静的"
             ]
           },
-          "stemZh": "第 62 空：当我不能很快取得好成绩时，我就感到______。",
+          "stemZh": "第 62 空：当我不能很快取得好成绩时，我就会感到______。",
           "optionsZh": {
             "A": "放松的",
             "B": "平静的；镇静的",
@@ -4513,7 +4513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Cloze · The Pace of Bamboo and Growth",
-          "zh": "完形填空：竹子的节奏与成长",
+          "zh": "完形填空：竹子与成长的节奏",
           "words": [
             {
               "w": "pace",
@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He just sat beside me and showed me [[55|how]] he worked.",
-          "zh": "他只是坐在我身边，给我演示他是怎么做的。",
+          "zh": "他只是坐在我身边，给我演示他是怎样干活的。",
           "words": [
             {
               "w": "beside",
@@ -4871,7 +4871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Little by little, I learned to control my strength.",
-          "zh": "渐渐地，我学会了控制自己的力道。",
+          "zh": "渐渐地，我学会了控制自己的力气。",
           "words": [
             {
               "w": "little by little",
@@ -4939,7 +4939,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In my school life, I always wanted fast [[61|progress]].",
-          "zh": "在学校生活中，我总是想要快速进步。",
+          "zh": "在学校生活中，我总是想要快速的进步。",
           "words": [
             {
               "w": "progress",
@@ -5031,7 +5031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Every small, careful effort brings us [[64|closer]] to our goals.",
-          "zh": "每一次小小的、用心的努力，都让我们离目标更近一步。",
+          "zh": "每一次小小的、用心的努力，都让我们离目标更近。",
           "words": [
             {
               "w": "effort",
@@ -5104,7 +5104,8 @@ window.JINAN_PAPERS.push({
               "traditional 传统的",
               "snack 小吃"
             ]
-          }
+          },
+          "stemZh": "第 66 空：作为______热爱传统小吃的英国游客，我很高兴能尝到一种用新鲜山楂串在签子上做成的特别的中国美食。"
         },
         {
           "id": "67",
@@ -5124,7 +5125,8 @@ window.JINAN_PAPERS.push({
               "be full of 充满",
               "colourful 五颜六色的"
             ]
-          }
+          },
+          "stemZh": "第 67 空：市场上满是______ (colour) 小吃。"
         },
         {
           "id": "68",
@@ -5143,7 +5145,8 @@ window.JINAN_PAPERS.push({
               "invite 邀请",
               "stick 签子"
             ]
-          }
+          },
+          "stemZh": "第 68 空：然后，亚明拿来两根签子，邀请我自己______ (make) 一串。"
         },
         {
           "id": "69",
@@ -5162,7 +5165,8 @@ window.JINAN_PAPERS.push({
               "at first 起初",
               "shake (shook) 颤抖"
             ]
-          }
+          },
+          "stemZh": "第 69 空：起初，因为我的手抖得厉害，我______ (something) 好看的也做不出来。"
         },
         {
           "id": "70",
@@ -5182,7 +5186,8 @@ window.JINAN_PAPERS.push({
               "mind 介意",
               "not ... at all 一点也不"
             ]
-          }
+          },
+          "stemZh": "第 70 空：第一次尝试时我弄得一团糟，______亚明一点也不介意。"
         },
         {
           "id": "71",
@@ -5201,7 +5206,8 @@ window.JINAN_PAPERS.push({
               "politely 礼貌地",
               "in a circle 转圈"
             ]
-          }
+          },
+          "stemZh": "第 71 空：相反，他礼貌地笑了笑，给我演示怎样______ (slow) 转着圈移动签子。"
         },
         {
           "id": "72",
@@ -5220,7 +5226,8 @@ window.JINAN_PAPERS.push({
               "careful 细心的",
               "cover ... with ... 用……覆盖"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他给每颗山楂裹糖的时候，比我______ (careful) 得多。"
         },
         {
           "id": "73",
@@ -5241,7 +5248,8 @@ window.JINAN_PAPERS.push({
               "spin (spun) 旋转",
               "make it 成功"
             ]
-          }
+          },
+          "stemZh": "第 73 空：练习了两次之后，我把另一串放______糖锅，然后迅速转动它，这一次我成功了。"
         },
         {
           "id": "74",
@@ -5261,7 +5269,8 @@ window.JINAN_PAPERS.push({
               "take a bite 咬一口",
               "with great joy 非常高兴地"
             ]
-          }
+          },
+          "stemZh": "第 74 空：我咬下第一大口时，糖的味道棒极了，亚明也非常高兴地______ (nod)。"
         },
         {
           "id": "75",
@@ -5280,7 +5289,8 @@ window.JINAN_PAPERS.push({
               "unforgettable 难忘的",
               "memory 回忆"
             ]
-          }
+          },
+          "stemZh": "第 75 空：这段经历成了我这次旅行中最难忘的______ (memory) 之一。"
         }
       ],
       "handout": {
@@ -5344,7 +5354,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As [[66|a]] visitor from the UK who loved traditional snacks, I was happy to taste a special Chinese treat made of fresh hawthorns (山楂) on a stick.",
-          "zh": "作为一名热爱传统小吃的英国游客，我很高兴能尝到一种特色中国美食——用新鲜山楂串在签子上做成的冰糖葫芦。",
+          "zh": "作为一名热爱传统小吃的英国游客，我很高兴能尝到一种用新鲜山楂串在签子上做成的特别的中国美食。",
           "words": [
             {
               "w": "visitor",
@@ -5420,7 +5430,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt like I could almost taste the sweet sugar coating.",
-          "zh": "我感觉自己几乎已经尝到了那层甜甜的糖衣。",
+          "zh": "我感觉自己几乎能尝到那层甜甜的糖衣。",
           "words": [
             {
               "w": "feel like",
@@ -5699,7 +5709,8 @@ window.JINAN_PAPERS.push({
               "scarf 围巾",
               "bought（buy 的过去式）买"
             ]
-          }
+          },
+          "stemZh": "A: 你妈妈生日那天，你给她买了什么？\nB: ______。"
         },
         {
           "id": "77",
@@ -5738,7 +5749,8 @@ window.JINAN_PAPERS.push({
               "by the window 在窗边",
               "put 放"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 当然可以。奶奶很喜欢它们。"
         },
         {
           "id": "78",
@@ -5765,7 +5777,8 @@ window.JINAN_PAPERS.push({
               "thin 瘦的（thinner）",
               "healthy 健康的（healthier）"
             ]
-          }
+          },
+          "stemZh": "A: ______？（用比较级）\nB: 是的，他是。他饮食健康，也经常锻炼，但 Bill 不是这样。"
         },
         {
           "id": "79",
@@ -5802,7 +5815,8 @@ window.JINAN_PAPERS.push({
               "paper-cutting 剪纸（艺术）",
               "scissors 剪刀"
             ]
-          }
+          },
+          "stemZh": "A: 文文现在正在做什么？\nB: ______。"
         },
         {
           "id": "80",
@@ -5840,7 +5854,8 @@ window.JINAN_PAPERS.push({
               "land animal 陆地动物",
               "among 在……之中"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 在所有陆地动物中，是猎豹。"
         }
       ],
       "handout": {
@@ -6005,7 +6020,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
-          "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起来攻克它。”",
+          "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起努力解决它吧。”",
           "words": [
             {
               "w": "beside",
@@ -6020,7 +6035,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "work on",
               "pos": "phr.",
-              "zh": "致力于；努力改进"
+              "zh": "致力于；努力解决"
             }
           ]
         },
@@ -6391,7 +6406,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "致力于；努力解决",
             "inEssay": "Let's work on it together.",
-            "inEssayZh": "我们一起来攻克它。"
+            "inEssayZh": "我们一起努力解决它吧。"
           },
           {
             "w": "help sb. with sth.",
@@ -6470,7 +6485,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
-            "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起来攻克它。”",
+            "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起努力解决它吧。”",
             "pattern": "sb. + 动作 + and said, \"Don't worry. Let's …\"",
             "note": "动作 + 直接引语写人物，比 She helped me 生动。迁移：My mum held my hand and said, \"Don't be afraid. Let's try again.\""
           },

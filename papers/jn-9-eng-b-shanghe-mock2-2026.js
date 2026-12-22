@@ -6405,7 +6405,58 @@ window.JINAN_PAPERS.push({
               "blue adj. 蓝色的"
             ]
           },
-          "stemZh": "A: ______？ / B: 它是蓝色的。"
+          "stemZh": "A: ______？ / B: 它是蓝色的。",
+          "sit": {
+            "en": "What color is the sweater?",
+            "zh": "这件毛衣是什么颜色的？",
+            "see": "图里是一件长袖毛衣。",
+            "ask": "B 回答 It's blue.（它是蓝色的。）说的是颜色，所以 A 问的是“什么颜色”，用 What color 开头。\nIt（它）指图里的毛衣。\nB 用的是 is，说的是现在的样子，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What color",
+                "什么颜色",
+                "color 是“颜色”，What color 是“什么颜色”。这两个词要连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "毛衣只有一件，所以用 is。变成问句时，is 放到 the sweater 前面。"
+              ],
+              [
+                "the sweater",
+                "这件毛衣",
+                "sweater 是“毛衣”。前面加 the，指图里的这件。"
+              ]
+            ],
+            "also": [
+              [
+                "What color is your sweater?",
+                "your 是“你的”，问对方的毛衣"
+              ],
+              [
+                "What's the color of the sweater?",
+                "the color of … 是“……的颜色”"
+              ],
+              [
+                "What colour is the sweater?",
+                "colour 是英国的拼写，意思一样"
+              ]
+            ],
+            "e": "不要把 color 和 What 分开，写成 What is color the sweater? 也不要写成 What color are the sweater?，毛衣只有一件，要用 is。",
+            "k": "问颜色：What color is + 一样东西?",
+            "w": [
+              [
+                "color",
+                "n.",
+                "颜色"
+              ],
+              [
+                "sweater",
+                "n.",
+                "毛衣"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6427,7 +6478,10 @@ window.JINAN_PAPERS.push({
             "Mike rode his bike to school.",
             "Mike rode a bike to school.",
             "Mike got to school by bike.",
-            "Mike went to school by bike."
+            "Mike went to school by bike.",
+            "He went there by bike.",
+            "He got there by bike.",
+            "He cycled to school."
           ],
           "score": 2,
           "visual": "eng9b_sh_mock2_2026_q77",
@@ -6442,7 +6496,68 @@ window.JINAN_PAPERS.push({
               "get to school 到校"
             ]
           },
-          "stemZh": "A: Mike 昨天是怎么去学校的？ / B: ______。"
+          "stemZh": "A: Mike 昨天是怎么去学校的？ / B: ______。",
+          "sit": {
+            "en": "He rode his bike to school.",
+            "zh": "他是骑自行车去学校的。",
+            "see": "图里有一个背着书包的男孩正在骑自行车。",
+            "ask": "A 问 How did Mike get to school yesterday?（Mike 昨天是怎么去学校的？）How（怎样）问的是去的方式，看图可以知道是骑自行车。\nA 用了 did 和 yesterday（昨天），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Mike。"
+              ],
+              [
+                "rode",
+                "骑",
+                "ride（骑）的过去式是 rode，这个词要单独记。"
+              ],
+              [
+                "his bike",
+                "自行车",
+                "bike 是“自行车”。his 是“他的”，说的是 Mike 自己的车，中文里可以不说。英文里 bike 前面要有 his、a 或 the，不能什么都不加。"
+              ],
+              [
+                "to school",
+                "去学校",
+                "to 是“到；去”。去上学用 to school，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He went to school by bike.",
+                "by bike 是“骑自行车”，went 是 go（去）的过去式"
+              ],
+              [
+                "He got to school by bike.",
+                "get to 是“到达”，got 是 get 的过去式"
+              ],
+              [
+                "He rode a bike to school.",
+                "a bike 是“一辆自行车”"
+              ]
+            ],
+            "e": "不要写成 He rides his bike to school。昨天的事要用过去式 rode。用 by 的时候，写 by bike，不要写成 by his bike 或 by a bike。",
+            "k": "说怎么去的：主语 + rode + 车 + to + 地方；went to + 地方 + by bike",
+            "w": [
+              [
+                "ride",
+                "v.",
+                "骑（过去式 rode）"
+              ],
+              [
+                "by bike",
+                "phr.",
+                "骑自行车"
+              ],
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6452,7 +6567,9 @@ window.JINAN_PAPERS.push({
             "What does Mary look like?",
             "What does she look like?",
             "What kind of hair does Mary have?",
-            "What kind of hair does she have?"
+            "What kind of hair does she have?",
+            "What is Mary's hair like?",
+            "What's Mary's hair like?"
           ],
           "score": 2,
           "visual": "eng9b_sh_mock2_2026_q78",
@@ -6467,7 +6584,54 @@ window.JINAN_PAPERS.push({
               "What ... like? ……怎么样？"
             ]
           },
-          "stemZh": "A: ______？ / B: 她留着长长的直发。"
+          "stemZh": "A: ______？ / B: 她留着长长的直发。",
+          "sit": {
+            "en": "What does Mary look like?",
+            "zh": "Mary 长什么样子？",
+            "see": "图里有一个女孩，头发又长又直。右上角写着她的名字 Mary。",
+            "ask": "B 回答 She has long straight hair.（她留着长长的直发。）说的是外表，所以 A 问的是“长什么样子”。\nShe（她）指图里的 Mary。\nB 用的 has（有）是一般现在时，所以 A 也用一般现在时来问。",
+            "parts": [
+              [
+                "What",
+                "什么样子",
+                "What 和后面的 look like 连起来用，问“长什么样子”。What 放在句子最前面。"
+              ],
+              [
+                "does Mary",
+                "Mary",
+                "句子里的动词是 look（看起来），用一般现在时来问，要在 Mary 前面加 does。Mary 是一个人，可以换成 she（她），所以用 does，不用 do。does 只用来帮助提问，中文里没有对应的字。"
+              ],
+              [
+                "look like",
+                "长",
+                "look like 是“看起来像……”，和 What 一起用来问人的长相。前面有 does，所以 look 用原形，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What does she look like?",
+                "用 she（她）代替 Mary"
+              ],
+              [
+                "What kind of hair does Mary have?",
+                "只问头发，问的是“留着什么样的头发”"
+              ]
+            ],
+            "e": "不要写成 What is Mary like? 这句多用来问性格，不是专门问长相。也不要写成 What does Mary looks like?，前面有 does，look 就用原形。",
+            "k": "问长相：What does + 一个人 + look like?",
+            "w": [
+              [
+                "look like",
+                "phr.",
+                "看起来像；长得……"
+              ],
+              [
+                "straight",
+                "adj.",
+                "直的"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6488,7 +6652,9 @@ window.JINAN_PAPERS.push({
             "Sam is the winner.",
             "Sam's the winner.",
             "Sam won the race.",
-            "Sam won the running race."
+            "Sam won the running race.",
+            "Sam ran faster than him.",
+            "Sam ran faster than Tom."
           ],
           "score": 2,
           "visual": "eng9b_sh_mock2_2026_q79",
@@ -6503,7 +6669,68 @@ window.JINAN_PAPERS.push({
               "faster than 比……快"
             ]
           },
-          "stemZh": "A: Tom 是这场赛跑的获胜者吗？ / B: 不，他不是。______。"
+          "stemZh": "A: Tom 是这场赛跑的获胜者吗？ / B: 不，他不是。______。",
+          "sit": {
+            "en": "Sam runs faster than him.",
+            "zh": "Sam 跑得比他快。",
+            "see": "图里有两个男孩在跑步，都朝左边跑。标着 Sam 的男孩在前面，标着 Tom 的男孩在后面。",
+            "ask": "A 问 Is Tom the winner of the running race?（Tom 是这场赛跑的获胜者吗？）B 说 No, he isn't.（不，他不是。）空格要说明为什么不是。\n看图，Sam 跑在 Tom 前面，所以说“Sam 跑得比他快”。\n两个人比较，用比较级（表示“更……”的形式）加 than（比）。A 用的是 Is，B 也用一般现在时。",
+            "parts": [
+              [
+                "Sam",
+                "Sam",
+                "跑在前面的是 Sam，所以用 Sam 开头。"
+              ],
+              [
+                "runs",
+                "跑得",
+                "run 是“跑”。Sam 是一个人，说的是“他”，一般现在时的动词后面要加 s。"
+              ],
+              [
+                "faster",
+                "快",
+                "fast 是“快”，加 er 写成 faster，是“更快”。"
+              ],
+              [
+                "than him",
+                "比他",
+                "than 是“比”，放在比较的人前面。him（他）指 Tom。he（他）放到 than 后面，平时多写成 him。"
+              ]
+            ],
+            "also": [
+              [
+                "Sam is faster than him.",
+                "用 is faster，说“Sam 比他更快”"
+              ],
+              [
+                "Sam runs faster than Tom.",
+                "不用 him，直接写名字 Tom"
+              ],
+              [
+                "Sam runs faster than he does.",
+                "than 后面写成 he does，does 代替 runs"
+              ]
+            ],
+            "e": "不要写成 Sam runs more faster than him。faster 已经是“更快”，前面不能再加 more（更）。也不要把两个人写反，跑在前面的是 Sam。",
+            "k": "两个人比较：A + 动词 + 比较级 + than + B",
+            "w": [
+              [
+                "fast",
+                "adv.",
+                "快地（比较级 faster）"
+              ],
+              [
+                "than",
+                "prep.",
+                "比"
+              ],
+              [
+                "winner",
+                "n.",
+                "获胜者"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6535,7 +6762,68 @@ window.JINAN_PAPERS.push({
               "at that time 在那时"
             ]
           },
-          "stemZh": "A: 昨天下午 4:00 雨下得很大。你注意到了吗？ / B: 真的吗？______。"
+          "stemZh": "A: 昨天下午 4:00 雨下得很大。你注意到了吗？ / B: 真的吗？______。",
+          "sit": {
+            "en": "I was playing the piano at that time.",
+            "zh": "那时我正在弹钢琴。",
+            "see": "图里有一个女孩坐在凳子上，双手放在琴键上，正在弹钢琴。",
+            "ask": "A 说昨天下午 4:00 雨下得很大，又问 Did you notice it?（你注意到了吗？）B 说 Really?（真的吗？）说明 B 没有注意到下雨，空格要说 B 那时正在做什么。\n看图，是在弹钢琴。\n昨天下午 4:00 是过去的一个时间，说那时正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 回答自己，用 I（我）。"
+              ],
+              [
+                "was playing",
+                "正在弹",
+                "play 后面接乐器，是“演奏”，这里就是“弹”。说过去那个时候正在做，用 was + playing。主语是 I，所以用 was。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "piano 是“钢琴”。play 后面接乐器时，乐器前面要加 the。"
+              ],
+              [
+                "at that time",
+                "那时",
+                "at that time 是“在那时”，指昨天下午 4:00。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing the piano.",
+                "不写 at that time 也可以"
+              ],
+              [
+                "I was practicing the piano at that time.",
+                "practice 是“练习”，说正在练钢琴"
+              ],
+              [
+                "I was playing the piano at 4:00 yesterday afternoon.",
+                "把具体时间说出来"
+              ]
+            ],
+            "e": "不要写成 I am playing the piano at that time。昨天的事是过去，am 要换成 was。也不要漏掉 piano 前面的 the。",
+            "k": "说过去那时正在做什么：I was + 动词 -ing + at that time",
+            "w": [
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "at that time",
+                "phr.",
+                "在那时"
+              ],
+              [
+                "notice",
+                "v.",
+                "注意到"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

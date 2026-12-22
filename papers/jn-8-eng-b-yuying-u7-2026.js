@@ -820,7 +820,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "An imaginative adventure tale about three kids' wonderful trips in Never-Never Land with the ageless boy Peter Pan, with 2 tapes included.",
-          "zh": "这是一个充满想象力的冒险故事，讲述了三个孩子和永远长不大的男孩 Peter Pan 一起在梦幻岛（Never-Never Land）的奇妙旅程，随书附赠 2 盘磁带。",
+          "zh": "这是一个充满想象力的冒险故事，讲述了三个孩子和永远长不大的男孩彼得·潘一起在梦幻岛（Never-Never Land）的奇妙旅程，随书附带 2 盘磁带。",
           "words": [
             {
               "w": "imaginative",
@@ -927,7 +927,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sick orphan Mary explores her uncle's house bravely and a locked garden, reviving the house and hidden garden via hope, friendship and nature.",
-          "zh": "体弱多病的孤儿 Mary 勇敢地探索了叔叔家的大宅和一座上了锁的花园，凭借希望、友谊和大自然的力量，让这座宅子和隐秘的花园重新焕发生机。",
+          "zh": "体弱多病的孤儿 Mary 勇敢地探索了姑父家的宅子和一座上了锁的花园，凭借希望、友谊和大自然的力量，让这座宅子和隐秘的花园重新焕发生机。",
           "words": [
             {
               "w": "orphan",
@@ -1121,7 +1121,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "这四本书我们都能在书店里买到",
             "B": "有两本书附带磁带",
-            "C": "其中三本书是 Frances Hodgson Burnett 写的",
+            "C": "其中三本书是弗朗西丝·霍奇森·伯内特写的",
             "D": "这些书在书店里比在网上便宜"
           }
         },
@@ -1962,7 +1962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That made him the best person to translate the story.",
-          "zh": "这使他成为翻译这部小说的最佳人选。",
+          "zh": "这使他成为翻译这个故事的最佳人选。",
           "words": [
             {
               "w": "translate",
@@ -2003,7 +2003,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Foreign readers like the English version (版本).",
-          "zh": "外国读者很喜欢这个英文版本。",
+          "zh": "外国读者喜欢这个英文版本。",
           "words": [
             {
               "w": "foreign",
@@ -2085,7 +2085,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His work has helped English speakers enjoy the movie.",
-          "zh": "他的翻译工作帮助讲英语的人欣赏这部电影。",
+          "zh": "他的翻译工作已经帮助讲英语的人欣赏到了这部电影。",
           "words": [
             {
               "w": "help sb do sth",
@@ -2160,7 +2160,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She wanted to bring the book to more people.",
-          "zh": "她想把这本书介绍给更多的人。",
+          "zh": "她想把这本书带给更多的人。",
           "words": [
             {
               "w": "bring sth to sb",
@@ -2563,7 +2563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It is also called \"conditional automation\".",
-          "zh": "它也被称为“有条件自动驾驶”。",
+          "zh": "它也被称为“有条件自动化”。",
           "words": [
             {
               "w": "conditional",
@@ -3351,7 +3351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you tell a librarian what you have read before and what you liked or disliked about it, they will suggest some possible books for you to try.",
-          "zh": "如果你告诉图书管理员你以前读过什么书，以及你喜欢或不喜欢它的哪些地方，他们就会推荐一些你可以尝试的书。",
+          "zh": "如果你告诉图书管理员你以前读过什么书，以及你喜欢或不喜欢它的哪些地方，他们就会推荐一些可能合适的书让你试一试。",
           "words": [
             {
               "w": "dislike",
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Give a new style a chance and you may enter a whole new world of reading.",
-          "zh": "给新的类型一个机会，你也许会进入一个全新的阅读世界。",
+          "zh": "给新的风格一个机会，你也许会进入一个全新的阅读世界。",
           "words": [
             {
               "w": "chance",
@@ -3506,7 +3506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "There are usually short reviews on the covers of books.",
-          "zh": "书的封面上通常会有简短的评论。",
+          "zh": "书的封面上通常会有简短的书评。",
           "words": [
             {
               "w": "cover",
@@ -4470,7 +4470,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He learned to grow corn, make tools and build a strong house to [[56|protect]] himself from danger.",
-          "zh": "他学会了种玉米、做工具，还建造了一座坚固的房子来保护自己免受危险。",
+          "zh": "他学会了种玉米、做工具，还学会了建造一座坚固的房子来保护自己免受危险。",
           "words": [
             {
               "w": "corn",
@@ -4541,7 +4541,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He worked [[58|harder]] than anyone else to improve his life.",
-          "zh": "为了改善自己的生活，他比任何人都更加努力。",
+          "zh": "为了改善自己的生活，他干得比其他任何人都更努力。",
           "words": [
             {
               "w": "improve",
@@ -4969,7 +4969,7 @@ window.JINAN_PAPERS.push({
               "tool n. 工具"
             ]
           },
-          "stemZh": "第 56 空：他学会了种玉米、做工具，还建造了一座坚固的房子来______自己免受危险。",
+          "stemZh": "第 56 空：他学会了种玉米、做工具，还学会了建造一座坚固的房子来______自己免受危险。",
           "optionsZh": {
             "A": "保护",
             "B": "杀死",
@@ -5137,7 +5137,7 @@ window.JINAN_PAPERS.push({
               "several adj. 几个"
             ]
           },
-          "stemZh": "第 60 空：几年后，他从一些坏人手中救下了一个人，并______他 Friday（星期五）。",
+          "stemZh": "第 60 空：几年后，他从一些坏人手中救下了一个人，并______他“星期五”。",
           "optionsZh": {
             "A": "称呼；把……叫作（call 的过去式）",
             "B": "谈话；说话（talk 的过去式）",
@@ -5731,7 +5731,8 @@ window.JINAN_PAPERS.push({
               "introduce v. 介绍",
               "introduction n. 介绍"
             ]
-          }
+          },
+          "stemZh": "第 66 空：下面是对他的______ (introduce)。"
         },
         {
           "id": "67",
@@ -5751,7 +5752,8 @@ window.JINAN_PAPERS.push({
               "since then 从那时起",
               "stand-stood-stood 站；矗立"
             ]
-          }
+          },
+          "stemZh": "第 67 空：从那时起，他就一直______ (stand) 在一座小镇上。"
         },
         {
           "id": "68",
@@ -5772,7 +5774,8 @@ window.JINAN_PAPERS.push({
               "feed oneself 养活自己",
               "not ... at all 根本不"
             ]
-          }
+          },
+          "stemZh": "第 68 空：镇上的大多数人都非常贫穷，一天______一天下来，他们甚至根本养活不了自己。"
         },
         {
           "id": "69",
@@ -5791,7 +5794,8 @@ window.JINAN_PAPERS.push({
               "want to do sth 想要做某事",
               "get to one's feet 站起来"
             ]
-          }
+          },
+          "stemZh": "第 69 空：王子想______ (get) 起来，可是他做不到。"
         },
         {
           "id": "70",
@@ -5810,7 +5814,8 @@ window.JINAN_PAPERS.push({
               "give away 赠送；捐赠",
               "the poor 穷人"
             ]
-          }
+          },
+          "stemZh": "第 70 空：一只小鸟帮他把身上的金子送给了______穷人。"
         },
         {
           "id": "71",
@@ -5830,7 +5835,8 @@ window.JINAN_PAPERS.push({
               "on one's way back 在回去的路上",
               "situation n. 情况"
             ]
-          }
+          },
+          "stemZh": "第 71 空：小鸟正在回家的路上，这时王子叫住了它，向它______ (state) 情况。"
         },
         {
           "id": "72",
@@ -5849,7 +5855,8 @@ window.JINAN_PAPERS.push({
               "lose one's life 丧生",
               "lose-lost-lost 失去"
             ]
-          }
+          },
+          "stemZh": "第 72 空：小鸟在帮助穷人的时候______ (lose) 生命。"
         },
         {
           "id": "73",
@@ -5869,7 +5876,8 @@ window.JINAN_PAPERS.push({
               "dead adj. 死的",
               "die v. 死"
             ]
-          }
+          },
+          "stemZh": "第 73 空：它的______ (die) 让王子的心碎成了两半……"
         },
         {
           "id": "74",
@@ -5889,7 +5897,8 @@ window.JINAN_PAPERS.push({
               "break ... into ... 把……打碎成……",
               "half n. 一半（复数 halves）"
             ]
-          }
+          },
+          "stemZh": "第 74 空：它的死让王子的心碎成了两半，他也对自己的人生______ (doubt)。"
         },
         {
           "id": "75",
@@ -5909,7 +5918,8 @@ window.JINAN_PAPERS.push({
               "valuable adj. 珍贵的",
               "on earth 在世界上"
             ]
-          }
+          },
+          "stemZh": "第 75 空：……一位天使来到小镇，选中了______ (they)，视为世界上最珍贵的两样东西。"
         }
       ],
       "handout": {
@@ -5975,7 +5985,8 @@ window.JINAN_PAPERS.push({
               "Have you ever ...? 你曾经……吗？",
               "twice adv. 两次"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，这本书我已经读过两遍了！"
         },
         {
           "id": "77",
@@ -6009,7 +6020,8 @@ window.JINAN_PAPERS.push({
               "recently adv. 最近",
               "read-read-read 读"
             ]
-          }
+          },
+          "stemZh": "A: 你最近读了什么？\nB: ______。"
         },
         {
           "id": "78",
@@ -6039,7 +6051,8 @@ window.JINAN_PAPERS.push({
               "idiom n. 成语；习语",
               "learn from 从……中学习"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 他学到了许多中文成语。"
         },
         {
           "id": "79",
@@ -6083,7 +6096,8 @@ window.JINAN_PAPERS.push({
               "What do you think of ...? 你认为……怎么样？",
               "interesting adj. 有趣的"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它真的很有趣。"
         },
         {
           "id": "80",
@@ -6120,7 +6134,8 @@ window.JINAN_PAPERS.push({
               "decide v. 决定",
               "choose-chose-chosen 选择"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，她已经为自己的报告选了《三体》。"
         }
       ],
       "handout": {
@@ -6255,7 +6270,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "情节第二句：写最关键的相遇和道理——宾语从句 + 情态动词被动",
-            "detail": "全书最核心的情节，是狐狸成为小王子的朋友，并告诉他那句名言。用 becomes his friend and teaches him that … 两个并列谓语把“相遇”和“学到道理”连起来；that 引导宾语从句，交代教了什么。名言的意思是“最重要的东西用眼睛看不见，只有用心才能看见”，写成 the most important things can only be seen with the heart：can be seen 是情态动词的被动语态，only 放在 can 后面，强调“只有……才能”。",
+            "detail": "全书最核心的情节，是狐狸成为小王子的朋友，并让他明白那句名言的道理。用 becomes his friend and teaches him that … 两个并列谓语把“相遇”和“学到道理”连起来；that 引导宾语从句，交代教了什么。名言的意思是“最重要的东西用眼睛看不见，只有用心才能看见”，写成 the most important things can only be seen with the heart：can be seen 是情态动词的被动语态，only 放在 can 后面，强调“只有……才能”。",
             "write": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
             "why": "情节停在“明白道理”这一点上，既讲清了核心情节，又自然过渡到第 3 段的感悟；最高级 the most important 也是八年级的重点结构。"
           },
@@ -6495,7 +6510,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
-            "zh": "在地球上，一只睿智的狐狸成了他的朋友，并告诉他：最重要的东西只有用心才能看见。",
+            "zh": "在地球上，一只睿智的狐狸成了他的朋友，并让他明白：最重要的东西只有用心才能看见。",
             "pattern": "… teaches sb. that + 句子；… can only be done …（情态动词被动）",
             "note": "teach sb. that … 引出书中的道理。迁移：This book teaches us that success can only be achieved by hard work."
           },
@@ -6613,7 +6628,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
-          "zh": "在地球上，一只睿智的狐狸成了他的朋友，并告诉他：最重要的东西只有用心才能看见。",
+          "zh": "在地球上，一只睿智的狐狸成了他的朋友，并让他明白：最重要的东西只有用心才能看见。",
           "words": [
             {
               "w": "the Earth",
