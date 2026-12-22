@@ -1,0 +1,17 @@
+jn-7-eng-a-shizhong-fin-2026: 249 clips, 237 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+LISTEN jn-7-eng-a-shizhong-fin-2026: clips 249 first 237 other seed 1 left 12
+LEFT s a7d1e88f | Jack: Good morning, Ms Li! | Jack, good morning, Ms. Lee. / Jack. Good morning, Miss Lee. | 0.111 []
+LEFT s 98e9001f | Ms Li: Good morning, Jack! | Ms. Lee, good morning, Jack. / Miss Lee. Good morning, Jack. | 0.111 []
+LEFT s 5888fa40 | Jack: Yes, Ms Li. | Jack, yes, Ms. Lee. / Jack, yes Ms. Lee. | 0.25 []
+LEFT s a56ba39d | See you, Ms Li! | See you, Ms. Lee. / See you, Ms. Lee. | 0.3 []
+LEFT s 407a71dc | Ms Li: See you, Jack! | Ms. Lee, see you, Jack. / Ms. Lee, see you, Jack. | 0.231 []
+LEFT s e8f32905 | Jack: Hi, Mum, I'm back! | Jack, hi mom, I'm back. / Jack, hi mom, I'm back. | 0.077 []
+LEFT s 31ea2c8c | Mum: Hey, my boy. | Mom, hey, my boy. / Mom, hey, my boy. | 0.111 []
+LEFT s ab1fca63 | Mum: What's new? | Mom, what's new? / Mom, what's new? | 0.111 []
+LEFT s d8f60ddb | Tom: Oh yeah, I love it! And I like Zhang Zhanshuo best. | Tom, oh yeah, I love it. And I like John John Schwab best. / Tom, oh yeah, I love it. And I like Zhang Janshua best. | 0.059 []
+LEFT s 21c2b8ef | Ann can't say anything but cry. | and can't say anything but cry. / and can't say anything but cry. | 0.05 []
+LEFT s 2054f8ca | The children opened their gifts with big smiles. | The children open their gifts with big smiles. / The children open their gifts with big smiles. | 0.032 []
+LEFT s b4630308 | He finds his keys are not in his schoolbag. | He finds his keys are not in a school bag. / He finds his keys are not in a school bag. | 0.1 []
