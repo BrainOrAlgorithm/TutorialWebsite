@@ -1,0 +1,22 @@
+jn-9-eng-b-tianqiao-mock1-apr2026: 256 clips, 238 pass at once
+  seed 1: 18 tried, 1 now pass
+  seed 2: 17 tried, 0 now pass
+  seed 3: 17 tried, 0 now pass
+LISTEN jn-9-eng-b-tianqiao-mock1-apr2026: clips 256 first 238 other seed 3 left 17
+LEFT s ffd52e48 | End Plastic Pollution. | and plastic pollution. / and plastic pollution. | 0.059 []
+LEFT s ef6a2ddf | Don't have plastic straws in drinks. | Don't have plastic straws and drinks. / don't have plastic straws and drinks. | 0.074 []
+LEFT s c1f2987d | The daughter was upset because she'd tripped over it many times. | The daughter was upset because she tripped over it many times. / The daughter was upset because she tripped over it many times. | 0.024 []
+LEFT s f679a28e | Wu Hongbo, a visitor from Dalian, recently used AI to plan a tour of Shanxi. | Wu Hongba, a visitor from Dalian, recently used AI to plan a tour of Shanxi. / Wu Hongba, a visitor from Dalian, recently used AI to plan a tour of Shaanxi. | 0.018 []
+LEFT s 8aae1c37 | As a martial arts novel fan, Wu had long dreamed of visiting Yanmen Pass, a part of the Great Wall featured in his favorite stories. | As a martial arts novel fan, Wu had long dreamed of visiting Yen Men Pass, a part of the Great Wall featured in his favorite stories. / As a martial arts novel fan, Wu had long dreamed of visiting Yen Men Pass, a part of the Great Wall featured in his favorite stories. | 0.011 []
+LEFT s 24364e50 | Liu Xilei, a visitor from Hebei province, did not ask for a human tour guide when he visited the Jinci Temple in Taiyuan. | Leo Shilei, a visitor from Habei Province, did not ask for a human tour guide when he visited the Jinsa Temple in Taiyuan. / Leo Shille, a visitor from Hubei province, did not ask for a human tour guide when he visited the Jinsa Temple in Taiyuan. | 0.07 []
+LEFT s b1dfb273 | Instead, he used the AI chatbot Doubao as his tour guide. | Instead, he used the AI chatbot DoBao as his tour guide. / Instead, he used the AI Chatbot Dobao as his tour guide. | 0.027 []
+LEFT s e77f60bf | Liu said he learned a lot about the temple's history, buildings and culture. | Leo said he learned a lot about the temple's history, buildings, and culture. / Leo said he learned a lot about the temple's history, buildings, and culture. | 0.038 []
+LEFT s 9600b974 | The travel app Mafengwo has started an "AI Local Guide" programme. | The travel app Moffingua has started an AI Local Guide program. / The travel app Mofengwa has started an AI local guide program. | 0.065 []
+LEFT s 17a2e234 | "These AI tour guides show the true spirit of a city." said Mafengwo's Sun Yunlei. | These A.I. tour guides show the true spirit of a city," said Mafangwa's Swen Yunlei. / These AI tour guides show the true spirit of a city, said Ma Feng-Hua's Swen Yun-Lei. | 0.173 []
+LEFT s c2403f5b | Adam: Hi! Yaming. Who is the person you admire the most? | Adam Haidt-Yamim. Who is the person you admire the most? / Adam Hight-Yaming. Who is the person you admire the most? | 0.028 []
+LEFT s 77f27144 | Yaming: My favorite person is Mozi. | Yamming, my favorite person is Madza. / Yaming, my favorite person is Madza. | 0.12 []
+LEFT s 367b5ba0 | Adam: Thanks for telling me so much about Mozi. | Adam, thanks for telling me so much about Modza. / Adam, thanks for telling me so much about Modza. | 0.094 []
+LEFT s cb7b4950 | I'm writing to invite you to the Open Day at the Quancheng Study in our community. | I'm writing to invite you to the open day at the Quan Chung Study in our community. / I'm writing to invite you to the open day at the Chunchung Study in our community. | 0.073 []
+LEFT s 9609e113 | When was the Jinan Yellow River Bridge built? | When was the Genon Yellow River Bridge built? / When was the Genon Yellow River Bridge built? | 0.033 []
+LEFT s 8b4e507e | When did people build the Jinan Yellow River Bridge? | When did people build the Genon Yellow River Bridge? / When did people build the Genome Yellow River Bridge? | 0.059 []
+LEFT s 2e5a321c | When was the Jinan Yellow River Bridge completed? | When was the Genon, Yellow River Bridge completed? / When was the Genon Yellow River Bridge completed? | 0.029 []
