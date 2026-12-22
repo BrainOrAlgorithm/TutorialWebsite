@@ -1,0 +1,152 @@
+{
+ "id": "R-030",
+ "unknown": [
+  "Betty=bˈɛTi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "do kung fu",
+   "pos": "phr.",
+   "key": "do-kung-fu",
+   "text": "do kung fu.",
+   "ps": "dˈu kˈʊŋ fˈu .",
+   "file": "audio/w/do-kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of ... as",
+   "pos": "phr.",
+   "key": "think-of-as~3c1f70a2",
+   "text": "think of something as something.",
+   "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/think-of-as~3c1f70a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's ... like?",
+   "pos": "phr.",
+   "key": "what-s-like~acac49b3",
+   "text": "What's something like?",
+   "ps": "wˌʌts sˈʌmθˌɪŋ lˈIk ?",
+   "file": "audio/w/what-s-like~acac49b3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fireman",
+   "pos": "n.",
+   "key": "fireman",
+   "text": "fireman.",
+   "ps": "fˈIəɹmən .",
+   "file": "audio/w/fireman.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Betty: Lucky you! Do you like reading there?",
+   "key": "066924d1",
+   "text": "Betty: Lucky you! Do you like reading there?",
+   "file": "audio/s/R-030/066924d1.opus",
+   "ps": "bˈɛTi : lˈʌki ju ! dˈu ju lˈIk ɹˈidɪŋ ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse (多样的) cultural values.",
+   "key": "9a24a020",
+   "text": "Lobster isn't just for eating anymore, it has become a cultural symbol representing celebration, luxury and diverse cultural values.",
+   "file": "audio/s/R-030/9a24a020.opus",
+   "ps": "lˈɑbstəɹ ˈɪzᵊnt ʤˈʌst fɔɹ ˈiTɪŋ ˌɛnimˈɔɹ , ɪt hæz bəkˈʌm ɐ kˈʌlʧəɹəl sˈɪmbᵊl ɹˌɛpɹᵻzˈɛntɪŋ sˌɛləbɹˈAʃən , lˈʌkʃəɹi ænd dəvˈɜɹs kˈʌlʧəɹəl vˈæljuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People aren't allowed to take photos in the museum.",
+   "key": "50dc5704",
+   "text": "People aren't allowed to take photos in the museum.",
+   "file": "audio/s/R-030/50dc5704.opus",
+   "ps": "pˈipᵊl ˌɑɹnt əlˈWd tə tˈAk fˈOTˌOz ɪn ðə mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can take photos or videos except in the theaters, but you can't sell photos without the museum's agreement.",
+   "key": "c1ce8b53",
+   "text": "You can take photos or videos except in the theaters, but you can't sell photos without the museum's agreement.",
+   "file": "audio/s/R-030/c1ce8b53.opus",
+   "ps": "jˌu kæn tˈAk fˈOTˌOz ɔɹ vˈɪdiOz ɪksˈɛpt ɪn ðə θˈiəTəɹz , bˌʌt ju kˈænt sˈɛl fˈOTˌOz wɪðˈWt ðə mjuzˈiəmz əɡɹˈimᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unlike regular holidays, schools give little or no written homework during spring break.",
+   "key": "b2dca610",
+   "text": "Unlike regular holidays, schools give little or no written homework during spring break.",
+   "file": "audio/s/R-030/b2dca610.opus",
+   "ps": "ˌʌnlˈIk ɹˈɛɡjələɹ hˈɑlədˌAz , skˈulz ɡˈɪv lˈɪTᵊl ɔɹ nˈO ɹˈɪtᵊn hˈOmwˌɜɹk dˈʊɹɪŋ spɹˈɪŋ bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "May I put some photos on the table?",
+   "key": "8bbd90c2",
+   "text": "May I put some photos on the table?",
+   "file": "audio/s/R-030/8bbd90c2.opus",
+   "ps": "mˈA ˌI pˌʊt sˌʌm fˈOTˌOz ˌɔn ðə tˈAbᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· At the Snow Farm Summer, you are not a student.",
+   "key": "d4d0d09c",
+   "text": "At the Snow Farm Summer, you are not a student.",
+   "file": "audio/s/R-030/d4d0d09c.opus",
+   "ps": "ˌæt ðə snˈO fˈɑɹm sˈʌməɹ , ju ɑɹ nˌɑt ɐ stˈudᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some students used mirrors, and some used photos.",
+   "key": "caf39931",
+   "text": "Some students used mirrors, and some used photos.",
+   "file": "audio/s/R-030/caf39931.opus",
+   "ps": "sˌʌm stˈudᵊnts jˈuzd mˈɪɹəɹz , ænd sˌʌm jˈuzd fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\".",
+   "key": "05d333be",
+   "text": "For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\".",
+   "file": "audio/s/R-030/05d333be.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪf ju mˈit sˈʌmwˌʌn hˌu sˈɛz “ hˈI , ˌIm kˈɑɹlOs ” , dˈOnt ʤˈʌst sˈA “ həlˈO ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Doubao",
+   "key": "6825bcab",
+   "text": "Doubao.",
+   "file": "audio/s/R-030/6825bcab.opus",
+   "ps": "dˌObˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, our dumplings looked the best of all the groups.",
+   "key": "348ac42f",
+   "text": "Finally, our dumplings looked the best of all the groups.",
+   "file": "audio/s/R-030/348ac42f.opus",
+   "ps": "fˈInᵊli , ˌWəɹ dˈʌmplɪŋz lˈʊkt ðə bˈɛst ʌv ˈɔl ðə ɡɹˈups ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"James Williams' son\"—these three words opened the door to these adults' respect and trust.",
+   "key": "3ad37199",
+   "text": "\"James Williams' son\", these three words opened the door to these adults' respect and trust.",
+   "file": "audio/s/R-030/3ad37199.opus",
+   "ps": "“ ʤˈAmz wˈɪljəmz sˈʌn ” , ðiz θɹˈi wˈɜɹdz ˈOpᵊnd ðə dˈɔɹ tə ðiz ədˈʌlts ɹəspˈɛkt ænd tɹˈʌst ."
+  }
+ ]
+}
