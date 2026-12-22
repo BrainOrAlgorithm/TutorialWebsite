@@ -77,23 +77,65 @@ window.JINAN_PAPERS.push({
                 "content": "对于分式 $\\dfrac{A}{B}$，分式有意义 $\\iff$ 分母 $B \\ne 0$，与分子 $A$ 的取值无关。"
               }
             ],
-            "idea": "直接令分母 $x - 1 \\ne 0$，解出 $x$ 的取值范围即可。",
+            "idea": "只看分母：让分母 $x - 1$ 不等于 $0$，再解出 $x$。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$x > 1$ 只是 $x \\ne 1$ 的一部分，$x < 1$ 时分母也不为 $0$。" },
-              { "key": "B", "correct": false, "reason": "$x < 1$ 遗漏了 $x > 1$ 的情形。" },
-              { "key": "C", "correct": true, "reason": "由分母 $x - 1 \\ne 0$ 解得 $x \\ne 1$，完全正确。" },
-              { "key": "D", "correct": false, "reason": "$x = 0$ 时分式值为 $0$，分母为 $-1 \\ne 0$，分式依然有意义。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "只说了一部分。$x = 0$ 时分母是 $-1$，不等于 $0$，分式也有意义，可是 $0$ 不大于 $1$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "只说了一部分。$x = 2$ 时分母是 $1$，不等于 $0$，分式也有意义，可是 $2$ 不小于 $1$。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "分母 $x - 1$ 只在 $x = 1$ 时等于 $0$，去掉 $1$ 这一个数就行。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "把分子当成了分母。$x = 0$ 时分母是 $-1$，分式的值是 $0$，仍然有意义。"
+              }
             ],
             "steps": [
               {
-                "title": "列分母不为零的不等式",
-                "work": ["由题意得 $x - 1 \\ne 0$", "解得 $x \\ne 1$"],
-                "why": "分母等于 $0$ 时除法无意义。"
+                "title": "让分母不等于 0",
+                "work": [
+                  "$\\because$ 分式 $\\dfrac{x}{x - 1}$ 有意义",
+                  "$\\therefore$ 分母 $x - 1 \\ne 0$（分母等于 $0$ 时不能做除法）",
+                  "$\\therefore x \\ne 1$（两边同时加 $1$）"
+                ],
+                "why": "题目说“有意义”，就只看分母，不看分子。"
               }
             ],
-            "check": "代入 $x = 0$ 得 $\\dfrac{0}{-1} = 0$ 有意义；代入 $x = 1$ 分母为 $0$ 无意义 ✓。",
-            "pitfalls": ["把“分式有意义”与“分式值为 0”或“二次根式有意义”混淆。"],
-            "summary": "分式有意义只盯分母不为 $0$，第一题稳稳拿分。"
+            "pitfalls": [
+              "看到分子是 $x$，就写 $x \\ne 0$，误选 D。分子等于 $0$ 时，分式的值是 $0$，不是没有意义。"
+            ],
+            "summary": "求分式有意义的条件：写出“分母 $\\ne 0$”，解出字母不能取的数。",
+            "keys": [
+              {
+                "q": "有意义",
+                "m": "分式有意义，就是分母不等于 $0$。",
+                "at": [
+                  [
+                    1,
+                    "$x - 1 \\ne 0$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "实数 x 的取值范围",
+                "m": "找出 $x$ 不能取哪个数。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore x \\ne 1$"
+            ]
           }
         },
         {
@@ -123,23 +165,79 @@ window.JINAN_PAPERS.push({
                 "content": "把一个多项式化成几个**整式**的**积**的形式，叫做把这个多项式因式分解（与整式乘法互为逆变形）。"
               }
             ],
-            "idea": "逐项核对“左多项式、右整式积、恒等变形”三条标准。",
+            "idea": "先记住因式分解的两条标准，再拿四个选项的右边去对。",
             "options": [
-              { "key": "A", "correct": true, "reason": "由平方差公式将多项式 $9 - a^2$ 化为整式 $(3 + a)$ 与 $(3 - a)$ 的积，正确。" },
-              { "key": "B", "correct": false, "reason": "右边 $x(x - 3) + 1$ 末尾仍有 $+1$，整体是和而非积。" },
-              { "key": "C", "correct": false, "reason": "由积化为多项式，这是整式乘法，与因式分解方向相反。" },
-              { "key": "D", "correct": false, "reason": "右边因式 $1 + \\dfrac{1}{x}$ 含分式，不是整式，不符合因式分解定义。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "右边是两个整式相乘，而且乘开后等于左边。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "右边 $x(x - 3) + 1$ 最后还要加 $1$，是相加，不是相乘。只看到前面有括号相乘，就会误选它。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "方向反了：左边是相乘，右边是相加减，这是整式乘法。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "右边虽然是相乘，但因式 $1 + \\dfrac{1}{x}$ 的分母里有字母 $x$，是分式，不是整式。"
+              }
             ],
             "steps": [
               {
-                "title": "对照定义逐项排除",
-                "work": ["$9 - a^2 = 3^2 - a^2 = (3 + a)(3 - a)$，左右均为整式且右边为乘积形式"],
-                "why": "严格检验右侧是否全部由整式相乘构成。"
+                "title": "用两条标准检查右边",
+                "work": [
+                  "因式分解要满足两条：① 右边是相乘的形式；② 相乘的每个式子都是整式（分母里没有字母）",
+                  "A：$9 - a^2 = 3^2 - a^2 = (3 + a)(3 - a)$（平方差公式）",
+                  "A 的右边是 $(3 + a)(3 - a)$，是两个整式相乘，两条都满足"
+                ],
+                "why": "“因式分解”说的是把和、差的形式变成乘积的形式，所以先看右边最后一步是不是乘法。"
               }
             ],
-            "check": "展开 A 项右边：$(3 + a)(3 - a) = 9 - a^2$，恒等成立 ✓。",
-            "pitfalls": ["忽视 D 项中 $\\dfrac{1}{x}$ 不是整式而误以为 D 也是因式分解。"],
-            "summary": "辨别因式分解默念口诀：“和差化整积，分式一律踢”。"
+            "check": "把 A 的右边乘开：$(3 + a)(3 - a) = 9 - 3a + 3a - a^2 = 9 - a^2$，和左边一样。",
+            "pitfalls": [
+              "看到右边有括号相乘就选，没有注意 D 里的 $\\dfrac{1}{x}$ 是分式，误选 D。"
+            ],
+            "summary": "判断因式分解看右边：是不是相乘，每个因式是不是整式。",
+            "keys": [
+              {
+                "q": "从左到右的变形",
+                "m": "等号左边是变形前，右边是变形后；判断时看右边的样子。",
+                "at": [
+                  [
+                    1,
+                    "A 的右边是 $(3 + a)(3 - a)$"
+                  ],
+                  [
+                    "C",
+                    "左边是相乘，右边是相加减"
+                  ]
+                ]
+              },
+              {
+                "q": "因式分解",
+                "m": "右边必须是几个整式相乘。",
+                "at": [
+                  [
+                    1,
+                    "① 右边是相乘的形式"
+                  ],
+                  [
+                    "B",
+                    "是相加，不是相乘"
+                  ],
+                  [
+                    "D",
+                    "是分式，不是整式"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -169,27 +267,67 @@ window.JINAN_PAPERS.push({
                 "content": "① 取各项系数的最大公约数；② 取各项都含有的相同字母；③ 取相同字母的最低次幂，三者乘积即为公因式。"
               }
             ],
-            "idea": "分别对比两项 $a^3b$ 与 $-ab^2c$ 的字母组成和最低次数。",
+            "idea": "按“系数、字母、次数”的顺序，比较两项有什么相同。",
             "options": [
-              { "key": "A", "correct": false, "reason": "漏掉了公共字母 $b$，未提尽。" },
-              { "key": "B", "correct": false, "reason": "漏掉了公共字母 $a$，未提尽。" },
-              { "key": "C", "correct": false, "reason": "第一项 $a^3b$ 不含字母 $c$，故 $c$ 不是公因式的因式。" },
-              { "key": "D", "correct": true, "reason": "公共字母 $a, b$ 的最低次幂均为 $1$，最大公因式为 $ab$。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "只提了 $a$，括号里剩 $a^2b - b^2c$，两项还都有 $b$，没有提完。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "只提了 $b$，括号里剩 $a^3 - abc$，两项还都有 $a$，没有提完。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "第一项 $a^3b$ 里没有 $c$，$c$ 不是两项都有的字母。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "$a$、$b$ 两项都有，最低次数都是 $1$。"
+              }
             ],
             "steps": [
               {
-                "title": "按“系数—字母—指数”提取公因式",
+                "title": "依次看系数、字母、次数",
                 "work": [
-                  "两项分别为 $a^3b$ 和 $-ab^2c$",
-                  "共有字母为 $a, b$，最低次数均为 $1$",
-                  "$\\therefore$ 公因式为 $ab$，即 $a^3b - ab^2c = ab(a^2 - bc)$"
+                  "系数：$1$ 和 $-1$，公因数只有 $1$，不用写",
+                  "字母：$a^3b$ 和 $-ab^2c$ 都含有字母 $a$、$b$；$c$ 只在第二项里，不取",
+                  "次数：$a^3$ 与 $a$ 中次数低的是 $a$，$b$ 与 $b^2$ 中次数低的是 $b$",
+                  "$\\therefore$ 公因式是 $ab$"
                 ],
-                "why": "提取 $ab$ 后剩余括号内 $a^2$ 与 $-bc$ 无公共因式，说明已提尽。"
+                "why": "公因式要能整除每一项，所以只取两项都有的字母，而且取次数低的。"
               }
             ],
-            "check": "验证展开：$ab(a^2 - bc) = a^3b - ab^2c$，且 $(a^2, bc)$ 互质 ✓。",
-            "pitfalls": ["误把最高次幂当公因式，或忽略第一项不含 $c$ 误选 C。"],
-            "summary": "提完公因式后顺手看一眼括号里的剩余项，确认再无公因子即可。"
+            "check": "把 $ab$ 提出来：$a^3b - ab^2c = ab(a^2 - bc)$。括号里的 $a^2$ 和 $bc$ 没有相同的字母，说明已经提完。",
+            "pitfalls": [
+              "把只在一项里出现的 $c$ 也写进公因式，误选 C。"
+            ],
+            "summary": "找公因式：系数取最大公约数，字母取各项都有的，次数取最低的。",
+            "keys": [
+              {
+                "q": "a³b - ab²c",
+                "m": "这个多项式有两项：$a^3b$ 和 $-ab^2c$。两项都有的字母才能放进公因式。",
+                "at": [
+                  [
+                    1,
+                    "$a^3b$ 和 $-ab^2c$ 都含有字母 $a$、$b$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "公因式",
+                "m": "要取全：两项都有的字母都要取，每个字母取最低的次数。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore$ 公因式是 $ab$"
+            ]
           }
         },
         {
@@ -219,23 +357,57 @@ window.JINAN_PAPERS.push({
                 "content": "在平面内，把一个图形绕着某一个点旋转 $180^\\circ$，如果旋转后的图形能与原来的图形完全重合，那么这个图形叫做中心对称图形。"
               }
             ],
-            "idea": "将四幅 AI 图标分别在脑中（或倒转视角）旋转 $180^\\circ$，观察轮廓与明暗结构是否完全重合。",
+            "idea": "把四个图一个一个地想象成倒过来，方向或深浅变了的就排除。",
             "options": [
-              { "key": "A", "correct": false, "reason": "人物头像上下不对称，倒转 $180^\\circ$ 后头朝下，不重合。" },
-              { "key": "B", "correct": true, "reason": "六瓣循环互锁结构每旋转 $60^\\circ$ 即重合，故旋转 $180^\\circ$ 后完全重合，是中心对称图形。" },
-              { "key": "C", "correct": false, "reason": "双环左上浅灰、右下墨黑且穿插不对称，旋转 $180^\\circ$ 后不能重合。" },
-              { "key": "D", "correct": false, "reason": "鲸鱼造型头尾方向明确，倒转 $180^\\circ$ 后形态倒置，不重合。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "倒过来以后头朝下，和原图不一样。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "$6$ 个花瓣形状相同、围成一圈，倒过来还是原来的样子。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "两个环左上方是浅灰色，倒过来以后浅灰色跑到了右下方，和原图不一样。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "倒过来以后，鲸鱼的尾巴从右上方跑到了左下方，和原图不一样。"
+              }
             ],
             "steps": [
               {
-                "title": "逐图检验 180° 旋转重合性",
-                "work": ["B 项图形具有 $6$ 次旋转对称性，最小正旋转角为 $\\dfrac{360^\\circ}{6} = 60^\\circ$", "因为 $180^\\circ = 3 \\times 60^\\circ$，所以绕中心旋转 $180^\\circ$ 后与原图完全重合"],
-                "why": "凡具有偶数重旋转对称（$2, 4, 6, \\dots$ 次对称）的图形必为中心对称图形。"
+                "title": "看 B 图转 180° 后是否重合",
+                "work": [
+                  "B 图由 $6$ 个形状相同的花瓣围成一圈，每转 $360^\\circ \\div 6 = 60^\\circ$ 就和原图重合一次",
+                  "$180^\\circ = 3 \\times 60^\\circ$，转 $180^\\circ$ 正好转过 $3$ 个花瓣，和原图重合",
+                  "$\\therefore$ B 图是中心对称图形"
+                ],
+                "why": "一圈有 $6$ 个相同的花瓣，$6$ 是偶数，转半圈时花瓣正好落在对面花瓣的位置上。"
               }
             ],
-            "check": "将图 B 倒置观察，六个花瓣及内部正六边形孔洞与原图完全一致 ✓。",
-            "pitfalls": ["误以为中心对称图形必须是轴对称图形，从而错排 B 项。"],
-            "summary": "“倒转 $180^\\circ$ 验中心对称”，遇到偶数瓣旋转花纹（如 6 瓣图 B）直接锁定答案。"
+            "check": "把试卷倒过来看，就是把图转了 $180^\\circ$：只有 B 图和原来一样。",
+            "pitfalls": [
+              "把中心对称和轴对称弄混。轴对称是沿一条直线对折后重合，中心对称是转 $180^\\circ$ 后重合。B 图对折后不重合，但转 $180^\\circ$ 后重合。"
+            ],
+            "summary": "判断中心对称图形，把纸倒过来看，和原来一样的就是。",
+            "keys": [
+              {
+                "q": "中心对称图形",
+                "m": "把图形转半圈（$180^\\circ$），和原来完全重合的才是。",
+                "at": [
+                  [
+                    1,
+                    "转 $180^\\circ$ 正好转过 $3$ 个花瓣"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -266,44 +438,90 @@ window.JINAN_PAPERS.push({
                 "content": "① 平移前后两个图形全等；② 对应角相等、对应线段平行且相等；③ 连接各组对应点的线段平行（或在同一直线上）且相等，其长度即为平移距离。"
               }
             ],
-            "idea": "核对四个选项哪些由平移性质必然保证，哪些依赖特殊平移距离。",
+            "idea": "先弄清 $EC$ 和 $CF$ 各是哪一段，再举一个例子看它们会不会不相等。",
             "options": [
               {
                 "key": "A",
                 "correct": true,
-                "reason": "平移不改变图形的形状和大小，故 $\\triangle ABC \\cong \\triangle DEF$ 一定正确。"
+                "reason": "平移只改变位置，不改变形状和大小，两个三角形全等。"
               },
               {
                 "key": "B",
                 "correct": true,
-                "reason": "由对应角相等得 $\\angle DEF = \\angle ABC = 90^\\circ$，一定正确。"
+                "reason": "$\\angle DEF$ 是由 $\\angle ABC = 90^\\circ$ 平移得到的，大小不变。"
               },
               {
                 "key": "C",
                 "correct": false,
-                "reason": "$CF$ 是平移距离而 $EC = BC - BE$，只有当 $BE = \\dfrac{1}{2}BC$ 时才有 $EC = CF$，一般不一定成立。"
+                "reason": "$EC$ 是两条底边重叠的一段。平移得越远，$EC$ 越短，$CF$ 越长，不能保证相等。"
               },
               {
                 "key": "D",
                 "correct": true,
-                "reason": "$B$ 与 $E$、$C$ 与 $F$ 均为对应点，故 $BE = CF$（均等于平移距离），一定正确。"
+                "reason": "$BE$ 是点 $B$ 移动的距离，$CF$ 是点 $C$ 移动的距离，都是平移的距离，一定相等。"
               }
             ],
             "steps": [
               {
-                "title": "举反例验证 C 不一定成立",
+                "title": "弄清 EC 和 CF 各是什么",
                 "work": [
-                  "设 $BC = 5$，向右平移距离 $BE = CF = 4$",
-                  "此时 $EC = BC - BE = 5 - 4 = 1 \\ne 4 = CF$"
+                  "$CF$ 是点 $C$ 移到点 $F$ 的距离，也就是平移的距离",
+                  "$EC$ 是 $BC$ 去掉 $BE$ 剩下的一段，$EC = BC - BE$"
                 ],
-                "why": "平移距离可以任意取正数，因此 $EC$ 与 $CF$ 一般不相等。"
+                "why": "A、B、D 都能由平移的性质直接得到，只有 C 里的 $EC$ 不是对应点之间的距离。"
+              },
+              {
+                "title": "举例说明 EC 和 CF 可以不相等",
+                "work": [
+                  "设 $BC = 5$，平移的距离 $BE = CF = 4$（$5$ 和 $4$ 是自己取的数）",
+                  "$EC = BC - BE = 5 - 4 = 1$",
+                  "$\\because 1 \\ne 4$，$\\therefore EC \\ne CF$，C 不一定正确"
+                ],
+                "why": "要说明一个结论“不一定正确”，举出一个不成立的例子就够了。"
               }
             ],
-            "check": "由 $BC = EF$ 同减公共段 $EC$ 亦立得 $BE = CF$（D 恒成立），唯独 C 依赖特例 ✓。",
+            "check": "再取一个例子：$BC = 5$，$BE = CF = 2.5$，这时 $EC = 5 - 2.5 = 2.5$，$EC = CF$。可见 C 有时对、有时不对。",
             "pitfalls": [
-              "审题漏看“不一定”三个字而误选 A/B/D。"
+              "漏看“不一定”三个字，把一定正确的 A、B 或 D 选上。"
             ],
-            "summary": "沿底边平移两个三角形记住黄金关系：$BE = CF =$ 平移距离，而重叠段 $EC$ 随平移距离变化。"
+            "summary": "平移题先找对应点：对应点之间的距离都等于平移的距离；重叠的那一段会随平移的远近改变。",
+            "keys": [
+              {
+                "q": "Rt△ABC",
+                "m": "题图里直角在点 $B$，所以 $\\angle ABC = 90^\\circ$。",
+                "at": [
+                  [
+                    "B",
+                    "$\\angle ABC = 90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "沿直角边 BC 所在的直线向右平移",
+                "m": "点 $A$、$B$、$C$ 分别移到 $D$、$E$、$F$，三个点移动的距离一样长。",
+                "at": [
+                  [
+                    1,
+                    "$CF$ 是点 $C$ 移到点 $F$ 的距离"
+                  ],
+                  [
+                    "D",
+                    "都是平移的距离"
+                  ]
+                ]
+              },
+              {
+                "q": "不一定正确",
+                "m": "要找有时对、有时不对的那一项。",
+                "at": [
+                  [
+                    2,
+                    "C 不一定正确"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2
           }
         },
         {
@@ -330,31 +548,86 @@ window.JINAN_PAPERS.push({
             "answer": "A. $(1, -2)$",
             "knowledge": [
               {
-                "name": "平行四边形的中心对称性",
-                "content": "平行四边形是中心对称图形，其对称中心为两条对角线的交点，每组对角顶点关于该交点对称。"
+                "name": "平行四边形的对角线",
+                "content": "平行四边形的对角线互相平分，两条对角线的交点是每条对角线的中点。"
               },
               {
-                "name": "关于原点对称的坐标规律",
-                "content": "点 $P(x, y)$ 关于原点 $O(0, 0)$ 对称的点为 $P'(-x, -y)$。"
+                "name": "关于原点对称的点的坐标",
+                "content": "点 $P(x, y)$ 关于原点对称的点是 $P'(-x, -y)$：横、纵坐标都变成相反数。"
               }
             ],
-            "idea": "由对角线交点为原点直接判定点 $A$ 与点 $C$ 关于原点对称，将 $A(-1, 2)$ 横纵坐标同时取相反数。",
+            "idea": "由对角线互相平分，得到点 $A$、$C$ 关于原点对称，再把 $A$ 的两个坐标都变号。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$A(-1, 2)$ 横纵坐标同时取相反数得 $C(1, -2)$，落在第四象限，与图完全吻合。" },
-              { "key": "B", "correct": false, "reason": "位于第二象限，与图中点 $C$ 在第四象限矛盾。" },
-              { "key": "C", "correct": false, "reason": "误将横纵坐标数字互换，正确应为 $(1, -2)$。" },
-              { "key": "D", "correct": false, "reason": "$(-1, -2)$ 是点 $A$ 关于 $x$ 轴的对称点，在第三象限。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "横坐标 $-1$ 变成 $1$，纵坐标 $2$ 变成 $-2$，两个都变号。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "把横、纵坐标调换了位置，又都变了号。关于原点对称只变号，不调换。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "只把横、纵坐标调换了位置，没有变号。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "只把纵坐标变了号，横坐标没有变，这是点 $A$ 关于 $x$ 轴对称的点。"
+              }
             ],
             "steps": [
               {
-                "title": "利用原点中心对称求点 C 坐标",
-                "work": ["$\\because \\square ABCD$ 的对角线交于原点 $O(0, 0)$", "$\\therefore$ 点 $C$ 与点 $A(-1, 2)$ 关于原点对称", "$\\therefore C(1, -2)$"],
-                "why": "也可以由中点公式 $\\left(\\dfrac{-1 + x_C}{2}, \\dfrac{2 + y_C}{2}\\right) = (0, 0)$ 求出 $x_C = 1, y_C = -2$。"
+                "title": "由对角线互相平分求点 C",
+                "work": [
+                  "$\\because$ 四边形 $ABCD$ 是平行四边形，对角线 $AC$、$BD$ 相交于原点 $O$",
+                  "$\\therefore OA = OC$，且 $A$、$O$、$C$ 在一条直线上（平行四边形的对角线互相平分）",
+                  "$\\therefore$ 点 $C$ 与点 $A$ 关于原点对称",
+                  "$\\because A(-1, 2)$",
+                  "$\\therefore C(1, -2)$（关于原点对称的两个点，横、纵坐标都互为相反数）"
+                ],
+                "why": "题目给的是对角线的交点，就想到对角线互相平分。"
               }
             ],
-            "check": "检验中点：$\\left(\\dfrac{-1 + 1}{2}, \\dfrac{2 + (-2)}{2}\\right) = (0, 0)$，且 $(1, -2)$ 确实在第四象限 ✓。",
-            "pitfalls": ["把“关于原点对称”错记为“关于 $x$ 轴对称”或错把 $x, y$ 互换。"],
-            "summary": "平行四边形对角线交点在原点 $\\Rightarrow$ 相对顶点坐标直接双双变号。"
+            "check": "从点 $A(-1, 2)$ 走到原点：向右 $1$、向下 $2$。从原点再向右 $1$、向下 $2$，正好到 $(1, -2)$。",
+            "pitfalls": [
+              "把“关于原点对称”记成只变一个坐标的符号，写成 $(-1, -2)$，误选 D。"
+            ],
+            "summary": "平行四边形的对角线交点在原点时，相对的两个顶点横、纵坐标都互为相反数。",
+            "keys": [
+              {
+                "q": "□ABCD 的对角线交点在原点",
+                "m": "平行四边形的对角线互相平分，所以原点 $O$ 是 $AC$ 的中点。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore OA = OC$"
+                  ]
+                ]
+              },
+              {
+                "q": "A(-1, 2)",
+                "m": "把两个坐标都变成相反数，就是点 $C$ 的坐标。",
+                "at": [
+                  [
+                    1,
+                    "$\\because A(-1, 2)$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "点 C 的坐标",
+                "m": "先弄清点 $C$ 和点 $A$ 的位置有什么关系。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore C(1, -2)$"
+            ]
           }
         },
         {
@@ -384,23 +657,67 @@ window.JINAN_PAPERS.push({
                 "content": "分式除以分式，把除式的分子、分母颠倒位置后，与被除式相乘：$\\dfrac{a}{b} \\div \\dfrac{c}{d} = \\dfrac{a}{b} \\cdot \\dfrac{d}{c}$。"
               }
             ],
-            "idea": "将除法转化为乘法，再约去公因式 $(m - 2)$ 和 $m$。",
+            "idea": "先把除法变成乘法，再约分。",
             "options": [
-              { "key": "A", "correct": false, "reason": "公因式 $(m - 2)$ 在分子分母中已完全约去。" },
-              { "key": "B", "correct": false, "reason": "把分子与分母写反了，分母 $m^2$ 次数高于分子 $m$。" },
-              { "key": "C", "correct": true, "reason": "$\\dfrac{m - 2}{m^2} \\cdot \\dfrac{m}{m - 2} = \\dfrac{1}{m}$，正确。" },
-              { "key": "D", "correct": false, "reason": "约分对象弄错。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "分子、分母里各有一个 $m - 2$，已经约去，不会留在结果里。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "把分子、分母弄反了。分母 $m^2$ 比分子多一个 $m$，约分后 $m$ 留在分母里。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "约分后分子剩 $1$，分母剩一个 $m$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "约去的是 $m - 2$，留在分母里的是 $m$，这里弄反了。"
+              }
             ],
             "steps": [
               {
-                "title": "除化乘并约分",
-                "work": ["$\\dfrac{m - 2}{m^2} \\div \\dfrac{m - 2}{m} = \\dfrac{m - 2}{m^2} \\cdot \\dfrac{m}{m - 2} = \\dfrac{1}{m}$"],
-                "why": "分子分母同除以 $m(m - 2)$。"
+                "title": "把除法变成乘法，再约分",
+                "work": [
+                  "$\\dfrac{m - 2}{m^2} \\div \\dfrac{m - 2}{m}$",
+                  "$= \\dfrac{m - 2}{m^2} \\cdot \\dfrac{m}{m - 2}$（除以一个分式，等于乘它的倒数）",
+                  "$= \\dfrac{(m - 2) \\cdot m}{m \\cdot m \\cdot (m - 2)}$（$m^2 = m \\cdot m$）",
+                  "$= \\dfrac{1}{m}$（分子、分母约去 $m - 2$ 和一个 $m$）"
+                ],
+                "why": "除号前后的分子都是 $m - 2$，把后一个分式颠倒以后，正好能约去。"
               }
             ],
-            "check": "代特值 $m = 3$ 验算：原式 $= \\dfrac{1}{9} \\div \\dfrac{1}{3} = \\dfrac{1}{3} = \\dfrac{1}{m}$ ✓。",
-            "pitfalls": ["分子全部约完后忘记保留 $1$，或把 $\\dfrac{1}{m}$ 误写成 $m$。"],
-            "summary": "分式化简选择可用特值（如 $m = 3$）两秒复查，零失误！"
+            "check": "取 $m = 3$：原式 $= \\dfrac{1}{9} \\div \\dfrac{1}{3} = \\dfrac{1}{9} \\times 3 = \\dfrac{1}{3}$，和 $\\dfrac{1}{m}$ 的值一样。",
+            "pitfalls": [
+              "分子全部约完后忘了写 $1$，把 $\\dfrac{1}{m}$ 写成 $m$，误选 B。"
+            ],
+            "summary": "分式相除：先颠倒相乘，再约分；分子约完了要写 $1$。",
+            "keys": [
+              {
+                "q": "÷",
+                "m": "除以一个分式，等于乘它的倒数：把除号后面的分式上下颠倒。",
+                "at": [
+                  [
+                    1,
+                    "$= \\dfrac{m - 2}{m^2} \\cdot \\dfrac{m}{m - 2}$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "化简",
+                "m": "分子、分母相同的因式要全部约去。"
+              }
+            ],
+            "end": [
+              1,
+              "$= \\dfrac{1}{m}$"
+            ]
           }
         },
         {
@@ -435,31 +752,105 @@ window.JINAN_PAPERS.push({
                 "content": "等腰直角三角形的两个锐角均为 $45^\\circ$。"
               }
             ],
-            "idea": "从图中读出 $\\angle B = 90^\\circ$ 得 $\\angle BAC = 45^\\circ$，再利用旋转角 $\\angle B'AB = 60^\\circ$ 与角的和差关系直接相加。",
+            "idea": "$AB$ 把 $\\angle B'AC$ 分成两个角，分别求出来再相加。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$95^\\circ$ 计算错误。" },
-              { "key": "B", "correct": false, "reason": "$100^\\circ$ 计算错误。" },
-              { "key": "C", "correct": false, "reason": "$110^\\circ$ 计算错误。" },
-              { "key": "D", "correct": true, "reason": "$\\angle B'AC = \\angle B'AB + \\angle BAC = 60^\\circ + 45^\\circ = 105^\\circ$，正确。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$95^\\circ - 60^\\circ = 35^\\circ$，要把三角尺的锐角当成 $35^\\circ$ 才会得到，而锐角是 $45^\\circ$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$100^\\circ - 60^\\circ = 40^\\circ$，要把三角尺的锐角当成 $40^\\circ$ 才会得到，而锐角是 $45^\\circ$。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$110^\\circ - 60^\\circ = 50^\\circ$，要把三角尺的锐角当成 $50^\\circ$ 才会得到，而锐角是 $45^\\circ$。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "旋转角 $60^\\circ$ 加上三角尺的锐角 $45^\\circ$，正好是 $105^\\circ$。"
+              }
             ],
             "steps": [
               {
-                "title": "求原三角尺锐角 ∠BAC 与旋转角 ∠B'AB",
+                "title": "求 ∠BAC 和 ∠B'AB",
                 "work": [
-                  "由图知 $\\triangle ABC$ 为等腰直角三角形且 $\\angle B = 90^\\circ$，$\\therefore \\angle BAC = 45^\\circ$",
-                  "由顺时针旋转 $60^\\circ$ 得旋转角 $\\angle B'AB = 60^\\circ$"
+                  "$\\because \\triangle ABC$ 是等腰直角三角形，$\\angle B = 90^\\circ$（由题图）",
+                  "$\\therefore \\angle BAC = 45^\\circ$（图中蓝色的角）",
+                  "$\\because AB$ 绕点 $A$ 顺时针旋转 $60^\\circ$ 得到 $AB'$",
+                  "$\\therefore \\angle B'AB = 60^\\circ$（图中红色的角，对应边的夹角等于旋转角）"
                 ],
-                "why": "$AB$ 绕点 $A$ 顺时针转到 $AB'$ 所扫过的角即为旋转角。"
+                "why": "旋转角要找一对对应边：$AB$ 转到 $AB'$，所以是 $\\angle B'AB$。"
               },
               {
-                "title": "求 ∠B'AC",
-                "work": ["$\\angle B'AC = \\angle B'AB + \\angle BAC = 60^\\circ + 45^\\circ = 105^\\circ$"],
-                "why": "从图可见 $AB$ 位于 $AB'$ 与 $AC$ 之间，两角直接相加。"
+                "title": "把两个角相加",
+                "work": [
+                  "由图可知，$AB$ 在 $AB'$ 和 $AC$ 之间",
+                  "$\\therefore \\angle B'AC = \\angle B'AB + \\angle BAC$",
+                  "$= 60^\\circ + 45^\\circ = 105^\\circ$"
+                ],
+                "why": "$\\angle B'AC$ 的两条边 $AB'$、$AC$ 不是对应边，不能直接得出，要用 $AB$ 分开。"
               }
             ],
-            "check": "另解验证：$\\angle C'AC = 60^\\circ$，$\\angle B'AC' = 45^\\circ$，故 $\\angle B'AC = \\angle B'AC' + \\angle C'AC = 45^\\circ + 60^\\circ = 105^\\circ$ ✓。",
-            "pitfalls": ["看反旋转方向或漏看直角在点 $B$ 处。"],
-            "summary": "旋转角度题看清旋转方向与图形叠放关系，两条路径（$B'AB + BAC$ 与 $B'AC' + C'AC$）互验最保险。"
+            "check": "换一条路算：$AC$ 转到 $AC'$，所以 $\\angle C'AC = 60^\\circ$；$\\angle B'AC' = \\angle BAC = 45^\\circ$。$45^\\circ + 60^\\circ = 105^\\circ$，结果一样。",
+            "pitfalls": [
+              "以为 $\\angle B'AC$ 就是旋转角，写成 $60^\\circ$。旋转角是 $AB$ 和 $AB'$ 的夹角，或者 $AC$ 和 $AC'$ 的夹角。"
+            ],
+            "summary": "旋转求角：先找对应边的夹角（等于旋转角），再和图形里已知的角相加或相减。",
+            "keys": [
+              {
+                "q": "等腰直角三角尺 ABC",
+                "m": "题图里直角在点 $B$，另外两个角都是 $45^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore \\angle BAC = 45^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "绕顶点 A 顺时针旋转 60°",
+                "m": "$AB$ 转到了 $AB'$，这两条边的夹角就是旋转角 $60^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore \\angle B'AB = 60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠B'AC 的度数",
+                "m": "看它由哪两个角拼成。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$= 60^\\circ + 45^\\circ = 105^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"150,30 212.7,155.2 337.9,92.5\" fill=\"#2563eb\" fill-opacity=\"0.13\"/><polygon points=\"150,30 72.9,146.9 189.8,223.9\" fill=\"#e11d48\" fill-opacity=\"0.08\"/><line x1=\"150\" y1=\"30\" x2=\"212.7\" y2=\"155.2\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"212.7\" y1=\"155.2\" x2=\"337.9\" y2=\"92.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"337.9\" y1=\"92.5\" x2=\"150\" y2=\"30\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"30\" x2=\"72.9\" y2=\"146.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"72.9\" y1=\"146.9\" x2=\"189.8\" y2=\"223.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"189.8\" y1=\"223.9\" x2=\"150\" y2=\"30\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M208.7 147.1 L216.7 143.1 L220.7 151.2\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M77.9 139.4 L85.4 144.3 L80.4 151.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M131.3 58.4 A34.0 34.0 0 0 0 165.2 60.4\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"129\" y=\"93\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">60°</text><path d=\"M172.4 74.7 A50.0 50.0 0 0 0 197.4 45.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"201.4\" y=\"79.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">45°</text><text x=\"150\" y=\"21\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"212.7\" y=\"178.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"351.9\" y=\"99.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"56.9\" y=\"153.9\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B'</text><text x=\"193.8\" y=\"244.9\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C'</text></svg>",
+                "caption": "$\\angle B'AC$ 由两部分拼成：红色的 $\\angle B'AB$ 和蓝色的 $\\angle BAC$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "旋转角 $\\angle B'AB = 60^\\circ$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "三角尺的锐角 $\\angle BAC = 45^\\circ$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -486,45 +877,156 @@ window.JINAN_PAPERS.push({
             "answer": "B. $(\\sqrt{5} - 1, 2)$",
             "knowledge": [
               {
-                "name": "角平分线的尺规作图",
-                "content": "以角顶点为圆心画弧交两边于 $D, E$，再分别以 $D, E$ 为圆心、大于 $\\dfrac{1}{2}DE$ 长为半径画弧交于 $F$，则射线 $OF$ 平分 $\\angle AOB$。"
+                "name": "作角平分线",
+                "content": "以角的顶点为圆心画弧，交角的两边于两点；再分别以这两点为圆心、同样的半径画弧，两弧相交。从顶点出发、经过这个交点的射线平分这个角。"
               },
               {
-                "name": "平行线 + 角平分线 = 等腰三角形",
-                "content": "若 $AC \\parallel OB$ 且 $OG$ 平分 $\\angle AOB$，则 $\\angle AGO = \\angle BOG = \\angle AOG \\Rightarrow AG = OA$。"
+                "name": "平行线遇到角平分线",
+                "content": "角平分线给出一对相等的角，平行线给出一对相等的内错角，合起来能得到一个等腰三角形。"
+              },
+              {
+                "name": "勾股定理",
+                "content": "直角三角形中，两条直角边的平方和等于斜边的平方。已知两条直角边，可以求斜边。"
               }
             ],
-            "idea": "识别出 $OF$ 是 $\\angle AOB$ 的角平分线后，结合 $AC \\parallel OB$ 立刻推出 $AG = OA = \\sqrt{5}$，再从点 $A(-1, 2)$ 向右平移 $\\sqrt{5}$ 个单位即得点 $G$ 坐标。",
+            "idea": "先说明 $AG = OA$，再用勾股定理求出 $OA$，最后从点 $A$ 往右数 $AG$ 这么长，得到点 $G$ 的横坐标。",
             "options": [
-              { "key": "A", "correct": false, "reason": "把 $AG = \\sqrt{5}$ 误当成了点 $G$ 到 $y$ 轴的距离，漏减了 $AH = 1$。" },
-              { "key": "B", "correct": true, "reason": "$x_G = x_A + AG = -1 + \\sqrt{5} = \\sqrt{5} - 1$，$y_G = 2$，完全正确。" },
-              { "key": "C", "correct": false, "reason": "误用 $x_C - \\sqrt{5} = 4 - \\sqrt{5}$ 计算。" },
-              { "key": "D", "correct": false, "reason": "误用 $OB - \\sqrt{5} = 5 - \\sqrt{5}$ 计算。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$\\sqrt{5}$ 是 $AG$ 的长，是从点 $A$ 量起的。横坐标要从 $y$ 轴量起，还要减去 $AH = 1$。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "横坐标等于 $HG$ 的长，纵坐标和点 $A$ 相同。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "从点 $C(4, 2)$ 往左数了 $\\sqrt{5}$。可是 $\\sqrt{5}$ 是 $AG$ 的长，应该从点 $A$ 往右数。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$AC = OB = 5$，$5 - \\sqrt{5}$ 是线段 $CG$ 的长，不是点 $G$ 的横坐标。"
+              }
             ],
             "steps": [
               {
-                "title": "识别尺规作图并证 AG = OA",
+                "title": "由作图得到相等的角",
                 "work": [
-                  "由作图可知 $OF$ 平分 $\\angle AOB$，$\\therefore \\angle AOG = \\angle BOG$",
-                  "在 $\\square AOBC$ 中，$AC \\parallel OB$，$\\therefore \\angle AGO = \\angle BOG$",
-                  "$\\therefore \\angle AGO = \\angle AOG \\Rightarrow AG = OA$"
+                  "由作图步骤可知，射线 $OF$ 是 $\\angle AOB$ 的平分线",
+                  "$\\therefore \\angle AOG = \\angle BOG$（角平分线的定义）"
                 ],
-                "why": "内错角传递将角平分线转化为 $\\triangle AOG$ 的两个底角相等。"
+                "why": "在角的两边上截取 $D$、$E$，再画两条弧相交，这就是作角平分线的方法。"
               },
               {
-                "title": "勾股定理求 OA 并计算点 G 坐标",
+                "title": "说明 AG = OA",
                 "work": [
-                  "设 $AC$ 交 $y$ 轴于点 $H$，由 $A(-1, 2)$ 得 $AH = 1, OH = 2$",
-                  "在 $\\text{Rt}\\triangle AOH$ 中，$OA = \\sqrt{1^2 + 2^2} = \\sqrt{5}$，故 $AG = \\sqrt{5}$",
-                  "$\\therefore HG = AG - AH = \\sqrt{5} - 1$",
-                  "又点 $G$ 在第一象限且纵坐标与 $A$ 相同，$\\therefore G(\\sqrt{5} - 1, 2)$"
+                  "$\\because$ 四边形 $AOBC$ 是平行四边形",
+                  "$\\therefore AC \\parallel OB$（平行四边形的对边平行）",
+                  "$\\therefore \\angle AGO = \\angle BOG$（两直线平行，内错角相等）",
+                  "$\\because \\angle AOG = \\angle BOG$（第 1 步）",
+                  "$\\therefore \\angle AGO = \\angle AOG$（都等于 $\\angle BOG$）",
+                  "$\\therefore AG = OA$（等角对等边）"
                 ],
-                "why": "利用与 $y$ 轴的交点 $H(0, 2)$，点 $G$ 的横坐标即为线段 $HG$ 的长。"
+                "why": "点 $G$ 的位置由 $AG$ 的长决定，$AG$ 不好直接求，就找一条和它相等的线段。"
+              },
+              {
+                "title": "用勾股定理求 OA",
+                "work": [
+                  "设 $AC$ 与 $y$ 轴的交点是 $H$。$\\because AC \\parallel OB$，$OB$ 在 $x$ 轴上，$\\therefore AC \\perp y$ 轴，$\\angle AHO = 90^\\circ$",
+                  "$\\because A(-1, 2)$，$\\therefore AH = 1$，$OH = 2$",
+                  "在 $\\text{Rt}\\triangle AOH$ 中，$OA = \\sqrt{AH^2 + OH^2} = \\sqrt{1^2 + 2^2} = \\sqrt{5}$（勾股定理）"
+                ],
+                "why": "已知点的坐标求它到原点的距离，就用坐标轴作出一个直角三角形。"
+              },
+              {
+                "title": "求点 G 的坐标",
+                "work": [
+                  "$AG = OA = \\sqrt{5}$（第 2 步和第 3 步）",
+                  "$HG = AG - AH = \\sqrt{5} - 1$",
+                  "点 $G$ 在 $y$ 轴右侧，$\\therefore$ 点 $G$ 的横坐标是 $\\sqrt{5} - 1$",
+                  "$AC$ 与 $x$ 轴平行，$\\therefore$ 点 $G$ 的纵坐标和点 $A$ 一样，是 $2$",
+                  "$\\therefore G(\\sqrt{5} - 1, 2)$"
+                ],
+                "why": "横坐标是点到 $y$ 轴的距离，所以要用 $HG$，不能用 $AG$。"
               }
             ],
-            "check": "校验点 $G(\\sqrt{5}-1, 2)$ 是否在线段 $AC$ 上：$C(4, 2)$，$\\sqrt{5} - 1 \\approx 1.236 \\in (-1, 4)$ ✓；且检验向量夹角 $\\cos\\angle AOG = \\dfrac{-1(\\sqrt{5}-1)+4}{\\sqrt{5}\\sqrt{10-2\\sqrt{5}}} = \\dfrac{\\sqrt{5}-1}{\\sqrt{10-2\\sqrt{5}}} = \\cos\\angle BOG$ ✓！",
-            "pitfalls": ["忘记点 $A$ 在第二象限（$x_A = -1$），把 $AG = \\sqrt{5}$ 直接写成点 $G$ 的横坐标而误选 A！"],
-            "summary": "在坐标系里求水平线段端点坐标，牢记“右端点横坐标 = 左端点横坐标 + 线段长”，一秒避开 A 项大坑！"
+            "pitfalls": [
+              "忘了点 $A$ 在 $y$ 轴左侧，把 $AG = \\sqrt{5}$ 直接当成点 $G$ 的横坐标，误选 A。"
+            ],
+            "summary": "看到“角平分线”和“平行线”同时出现，先找等腰三角形；求坐标时，线段要从坐标轴量起。",
+            "keys": [
+              {
+                "q": "平行四边形 AOBC",
+                "m": "对边平行，$AC \\parallel OB$，能得到一对相等的内错角。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore AC \\parallel OB$"
+                  ]
+                ]
+              },
+              {
+                "q": "两弧在 ∠AOB 内交于点 F",
+                "m": "①②③ 是作角平分线的步骤，射线 $OF$ 平分 $\\angle AOB$。",
+                "at": [
+                  [
+                    1,
+                    "射线 $OF$ 是 $\\angle AOB$ 的平分线"
+                  ]
+                ]
+              },
+              {
+                "q": "A(-1, 2)",
+                "m": "点 $A$ 到 $y$ 轴的距离是 $1$，到 $x$ 轴的距离是 $2$，用勾股定理能求出 $OA$。",
+                "at": [
+                  [
+                    3,
+                    "$\\because A(-1, 2)$"
+                  ],
+                  [
+                    4,
+                    "点 $G$ 的纵坐标和点 $A$ 一样"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "点 G 的坐标",
+                "m": "先求 $AG$ 的长，再看点 $G$ 离 $y$ 轴多远。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$\\therefore G(\\sqrt{5} - 1, 2)$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"10.8\" y1=\"195\" x2=\"428.4\" y2=\"195\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M428.4 195 L419.4 199 L419.4 191 Z\" fill=\"#1f2937\"/><line x1=\"92\" y1=\"226.9\" x2=\"92\" y2=\"15.2\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M92 15.2 L96 24.2 L88 24.2 Z\" fill=\"#1f2937\"/><text x=\"426.4\" y=\"214\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"104\" y=\"24.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"82\" y=\"212\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><polygon points=\"34,79 92,195 163.7,79\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><line x1=\"92\" y1=\"195\" x2=\"34\" y2=\"79\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"79\" x2=\"324\" y2=\"79\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"324\" y1=\"79\" x2=\"382\" y2=\"195\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"92\" y1=\"195\" x2=\"194.1\" y2=\"29.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"44.5\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"199\" y=\"51.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">F</text><circle cx=\"63.5\" cy=\"137.9\" r=\"2.6\" fill=\"#1f2937\"/><circle cx=\"155.8\" cy=\"195\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"50.5\" y=\"145.9\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"155.8\" y=\"214\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><path d=\"M83.1 177.1 A20.0 20.0 0 0 1 102.5 178\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M104.6 174.6 A24.0 24.0 0 0 1 116 195\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M145.7 79 A18.0 18.0 0 0 0 154.2 94.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"79\" x2=\"92\" y2=\"79\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"124.9\" y1=\"84\" x2=\"124.9\" y2=\"74\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"129.9\" y1=\"84\" x2=\"129.9\" y2=\"74\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"55.8\" y1=\"111.5\" x2=\"46.9\" y2=\"116\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"53.6\" y1=\"107\" x2=\"44.6\" y2=\"111.5\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"79\" r=\"3\" fill=\"#2563eb\"/><text x=\"103\" y=\"73\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">H</text><text x=\"63\" y=\"73\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">1</text><circle cx=\"163.7\" cy=\"79\" r=\"3\" fill=\"#e11d48\"/><text x=\"22\" y=\"78\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"336\" y=\"78\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"382\" y=\"214\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"177.7\" y=\"97\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">G</text></svg>",
+                "caption": "三个绿色的角相等，所以 $AG = OA$；从 $A$ 往右数 $AG$ 这么长，就到点 $G$。",
+                "legend": [
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "相等的角：$\\angle AOG = \\angle BOG = \\angle AGO$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "相等的边：$AG = OA = \\sqrt{5}$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "$AH = 1$（$H$ 是 $AC$ 与 $y$ 轴的交点）"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -550,41 +1052,96 @@ window.JINAN_PAPERS.push({
             "answer": "A. $-1$",
             "knowledge": [
               {
-                "name": "互为倒数代入分式的对称性",
-                "content": "对分式 $f(x) = \\dfrac{x^2 - 1}{x^2 + 1}$，分子分母同乘 $x^2$ 即可发现 $f\\left(\\dfrac{1}{x}\\right) = \\dfrac{1 - x^2}{1 + x^2} = -f(x)$，即 $f(x) + f\\left(\\dfrac{1}{x}\\right) = 0$。"
+                "name": "互为倒数的两个数代入同一个分式",
+                "content": "对分式 $\\dfrac{x^2 - 1}{x^2 + 1}$，把 $x$ 换成 $\\dfrac{1}{x}$，值变成原来的相反数。所以互为倒数的两个数代入后，两个值相加得 $0$。"
               }
             ],
-            "idea": "把给定的 $x$ 按“互为倒数”两两配对相加，再单独计算未被配对（或自配对）的 $x = 1$ 与 $x = 0$。",
+            "idea": "先用 $2$ 和 $\\dfrac{1}{2}$ 试一试，发现相加得 $0$；再说明每一对倒数都这样；最后算剩下的 $1$、$0$、$1$。",
             "options": [
-              { "key": "A", "correct": true, "reason": "所有倒数对之和为 $0$，$x = 1$ 对应值为 $0$，仅剩 $x = 0$ 时值为 $-1$，总和为 $-1$。" },
-              { "key": "B", "correct": false, "reason": "误以为每对之和为 $1$。" },
-              { "key": "C", "correct": false, "reason": "误算每对之和及项数。" },
-              { "key": "D", "correct": false, "reason": "误将 $x$ 的取值直接叠加。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "成对的值全部抵消，只剩 $x = 0$ 时的值 $-1$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$2026$ 是最大的 $x$，不是求和的结果。每一对的和都是 $0$，加多少对还是 $0$。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "分子 $x^2 - 1$ 总比分母 $x^2 + 1$ 小，每个值都小于 $1$。正的值只有 $x = 2$ 到 $x = 2026$ 这 $2025$ 个，加起来不可能到 $2027$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "把 $2026$ 和 $\\dfrac{1}{2026}$ 这两个 $x$ 直接相加了，没有代入分式。"
+              }
             ],
             "steps": [
               {
-                "title": "证明互为倒数的两项分式值互为相反数",
+                "title": "拿 2 和 1/2 试一试",
                 "work": [
-                  "设 $f(x) = \\dfrac{x^2 - 1}{x^2 + 1}$，对任意 $a \\ne 0$：",
-                  "$f\\left(\\dfrac{1}{a}\\right) = \\dfrac{\\dfrac{1}{a^2} - 1}{\\dfrac{1}{a^2} + 1} = \\dfrac{1 - a^2}{1 + a^2} = -\\dfrac{a^2 - 1}{a^2 + 1} = -f(a)$",
-                  "$\\therefore f(a) + f\\left(\\dfrac{1}{a}\\right) = 0$"
+                  "$x = 2$ 时，$\\dfrac{2^2 - 1}{2^2 + 1} = \\dfrac{3}{5}$",
+                  "$x = \\dfrac{1}{2}$ 时，$\\dfrac{\\frac{1}{4} - 1}{\\frac{1}{4} + 1} = \\dfrac{1 - 4}{1 + 4} = -\\dfrac{3}{5}$（分子、分母同乘 $4$）",
+                  "$\\dfrac{3}{5} + \\left(-\\dfrac{3}{5}\\right) = 0$"
                 ],
-                "why": "分子分母同乘 $a^2$ 消去繁分式，立刻显现相反数结构。"
+                "why": "数太多，不能一个一个算。题目把整数和它们的倒数都列了出来，就先拿一对倒数试。"
               },
               {
-                "title": "配对抵消并求总和",
+                "title": "说明每一对倒数都相加得 0",
                 "work": [
-                  "$\\left[f(2026) + f\\left(\\dfrac{1}{2026}\\right)\\right] + \\cdots + \\left[f(2) + f\\left(\\dfrac{1}{2}\\right)\\right] = 0$",
-                  "$f(1) = \\dfrac{1 - 1}{1 + 1} = 0$（出现两次仍为 $0 + 0 = 0$）",
-                  "$f(0) = \\dfrac{0 - 1}{0 + 1} = -1$",
-                  "$\\therefore$ 总和 $= 0 + 0 + (-1) = -1$"
+                  "设 $a$ 是 $2$ 到 $2026$ 中的任意一个整数",
+                  "$x = a$ 时，分式的值是 $\\dfrac{a^2 - 1}{a^2 + 1}$",
+                  "$x = \\dfrac{1}{a}$ 时，分式的值是 $\\dfrac{\\frac{1}{a^2} - 1}{\\frac{1}{a^2} + 1} = \\dfrac{1 - a^2}{1 + a^2}$（分子、分母同乘 $a^2$）",
+                  "两个分式的分母相同，分子 $a^2 - 1$ 与 $1 - a^2$ 互为相反数",
+                  "$\\therefore \\dfrac{a^2 - 1}{a^2 + 1} + \\dfrac{1 - a^2}{1 + a^2} = 0$，每一对倒数的两个值相加都是 $0$"
                 ],
-                "why": "精准清点每一项，确保没有遗漏 $x = 0$ 和重复出现的 $x = 1$。"
+                "why": "一对成立不能说明对对成立，用字母 $a$ 代替数，就把所有的对都说明了。"
+              },
+              {
+                "title": "算剩下的 1、0、1，再求和",
+                "work": [
+                  "$x = 1$ 时，$\\dfrac{1^2 - 1}{1^2 + 1} = \\dfrac{0}{2} = 0$；$1$ 出现两次，两个值都是 $0$",
+                  "$x = 0$ 时，$\\dfrac{0^2 - 1}{0^2 + 1} = \\dfrac{-1}{1} = -1$",
+                  "所有倒数对的和是 $0$，再加上这三个值：",
+                  "总和 $= 0 + 0 + 0 + (-1) = -1$"
+                ],
+                "why": "$1$ 的倒数是它自己，$0$ 没有倒数，所以这三个数要单独算。"
               }
             ],
-            "check": "缩小规模到 $n = 2$（取 $2, 1, 0, 1, \\dfrac{1}{2}$）手算验算：$f(2) = \\dfrac{3}{5}$，$f(1) = 0$，$f(0) = -1$，$f(1) = 0$，$f\\left(\\dfrac{1}{2}\\right) = -\\dfrac{3}{5}$，相加 $= \\dfrac{3}{5} + 0 - 1 + 0 - \\dfrac{3}{5} = -1$ ✓！",
-            "pitfalls": ["遗漏了序列中间夹着的 $x = 0$ 而错以为总和是 $0$；或化简繁分式 $f\\left(\\dfrac{1}{a}\\right)$ 时丢掉负号。"],
-            "summary": "选择题压轴规律求和题，先算 $f(a) + f\\left(\\dfrac{1}{a}\\right)$ 定规律，再缩到 $n = 2$ 手算 5 秒钟核对，百分百准确！"
+            "check": "把题目缩小，只取 $2$、$1$、$0$、$1$、$\\dfrac{1}{2}$ 五个数：$\\dfrac{3}{5} + 0 + (-1) + 0 + \\left(-\\dfrac{3}{5}\\right) = -1$，结果也是 $-1$。",
+            "pitfalls": [
+              "漏掉夹在中间的 $x = 0$，以为全部抵消，把总和写成 $0$。"
+            ],
+            "summary": "很多个数代入求和，先找能抵消的一对（常见的是互为倒数），再单独算配不上对的数。",
+            "keys": [
+              {
+                "q": "2026，2025，2024，…，2，1，0，1，1/2，1/3，…，1/2024，1/2025，1/2026",
+                "m": "$2$ 和 $\\dfrac{1}{2}$、$3$ 和 $\\dfrac{1}{3}$，一直到 $2026$ 和 $\\dfrac{1}{2026}$，都互为倒数，可以配成对；剩下 $1$、$0$、$1$ 三个数。",
+                "at": [
+                  [
+                    2,
+                    "每一对倒数的两个值相加都是 $0$"
+                  ],
+                  [
+                    3,
+                    "$1$ 出现两次"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "所得结果相加之和",
+                "m": "不用一个一个算，先找能抵消的。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$= 0 + 0 + 0 + (-1) = -1$"
+            ]
           }
         }
       ]
@@ -627,15 +1184,49 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$x(x - 4)$",
             "knowledge": [
-              { "name": "提公因式法", "content": "$ma + mb = m(a + b)$。" }
+              {
+                "name": "提公因式法",
+                "content": "$ma + mb = m(a + b)$。"
+              }
             ],
-            "idea": "两项 $x^2$ 与 $-4x$ 的公因式为 $x$，直接提取即可。",
+            "idea": "找出两项都有的因式，提到括号外面。",
             "steps": [
-              { "title": "提取公因式 x", "work": ["$x^2 - 4x = x(x - 4)$"], "why": "剩余因式 $(x - 4)$ 为一次整式，不能再分解。" }
+              {
+                "title": "提公因式 x",
+                "work": [
+                  "$x^2 - 4x$",
+                  "$= x \\cdot x - 4 \\cdot x$（两项都有 $x$）",
+                  "$= x(x - 4)$（提公因式 $x$）"
+                ],
+                "why": "因式分解先看有没有公因式。"
+              }
             ],
-            "check": "展开验算：$x(x - 4) = x^2 - 4x$ ✓。",
-            "pitfalls": ["看漏一次项的 $x$，错套平方差公式写成 $(x + 2)(x - 2)$。"],
-            "summary": "送分填空，提完公因式顺手展开口算复验一次。"
+            "check": "乘开：$x(x - 4) = x \\cdot x - x \\cdot 4 = x^2 - 4x$，和原式一样。",
+            "pitfalls": [
+              "看到 $4$ 就套平方差公式，写成 $(x + 2)(x - 2)$。$(x + 2)(x - 2) = x^2 - 4$，而本题第二项是 $4x$，带着字母 $x$。"
+            ],
+            "summary": "因式分解先提公因式，提完把括号乘开检查一遍。",
+            "keys": [
+              {
+                "q": "x² - 4x",
+                "m": "两项 $x^2$ 和 $-4x$ 都含有字母 $x$，可以提出来。",
+                "at": [
+                  [
+                    1,
+                    "$= x \\cdot x - 4 \\cdot x$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "因式分解",
+                "m": "写成几个整式相乘的形式。"
+              }
+            ],
+            "end": [
+              1,
+              "$= x(x - 4)$"
+            ]
           }
         },
         {
@@ -655,15 +1246,50 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$3$",
             "knowledge": [
-              { "name": "分式值为零的条件", "content": "$\\dfrac{A}{B} = 0 \\iff A = 0$ 且 $B \\ne 0$。" }
+              {
+                "name": "分式值为零的条件",
+                "content": "$\\dfrac{A}{B} = 0 \\iff A = 0$ 且 $B \\ne 0$。"
+              }
             ],
-            "idea": "令分子 $m - 3 = 0$ 求出 $m$，再代入分母 $m + 1$ 检验不为 $0$。",
+            "idea": "由分子等于 $0$ 求出 $m$，再看这个 $m$ 会不会让分母等于 $0$。",
             "steps": [
-              { "title": "列分子为零与分母非零条件", "work": ["$m - 3 = 0$ 且 $m + 1 \\ne 0$", "解得 $m = 3$ 且 $m \\ne -1$", "$\\therefore m = 3$"], "why": "满足分子为 $0$ 且分母 $4 \\ne 0$。" }
+              {
+                "title": "分子等于 0，再检查分母",
+                "work": [
+                  "$\\because$ 分式 $\\dfrac{m - 3}{m + 1}$ 的值为 $0$",
+                  "$\\therefore m - 3 = 0$，且 $m + 1 \\ne 0$（分子为 $0$，分母不为 $0$）",
+                  "由 $m - 3 = 0$，得 $m = 3$",
+                  "把 $m = 3$ 代入分母：$m + 1 = 3 + 1 = 4 \\ne 0$，满足",
+                  "$\\therefore m = 3$"
+                ],
+                "why": "$0$ 除以一个不是 $0$ 的数才等于 $0$，所以分母也要看。"
+              }
             ],
-            "check": "代入 $m = 3$：$\\dfrac{3 - 3}{3 + 1} = \\dfrac{0}{4} = 0$ ✓。",
-            "pitfalls": ["把分母为 $0$ 的 $m = -1$ 混入答案。"],
-            "summary": "分子 $= 0$ 定候选，分母 $\\ne 0$ 把好关。"
+            "pitfalls": [
+              "让分母等于 $0$，写成 $m = -1$。$m = -1$ 时分式没有意义，不是值为 $0$。"
+            ],
+            "summary": "分式的值为 $0$：分子等于 $0$ 求出字母，再代入分母，确认分母不是 $0$。",
+            "keys": [
+              {
+                "q": "值为 0",
+                "m": "分子等于 $0$，同时分母不等于 $0$，两条都要满足。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore m - 3 = 0$，且 $m + 1 \\ne 0$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "m 的值",
+                "m": "由分子求出 $m$，再代入分母检查。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore m = 3$"
+            ]
           }
         },
         {
@@ -684,23 +1310,98 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$1$",
             "knowledge": [
-              { "name": "平移距离的线段表示", "content": "$\\triangle ABC$ 沿射线 $BC$ 平移得到 $\\triangle A_1B_1C_1$ 时，$BB_1 = CC_1 =$ 平移距离。" }
-            ],
-            "idea": "点 $B_1$ 在线段 $BC$ 上（原卷图未印字母 $B_1$，即 $B$ 与 $C$ 之间的底边交点），利用 $BC_1 = BB_1 + B_1C + CC_1$ 一步求解。",
-            "steps": [
               {
-                "title": "利用平移距离求 B₁C",
-                "work": [
-                  "由平移性质得 $BB_1 = CC_1 = 5$",
-                  "由图知 $B, B_1, C, C_1$ 顺次共线，$\\therefore BC_1 = BB_1 + B_1C + CC_1$",
-                  "$\\therefore B_1C = BC_1 - BB_1 - CC_1 = 11 - 5 - 5 = 1$"
-                ],
-                "why": "总长 $BC_1$ 恰好由两段等长的平移距离与中间重叠段 $B_1C$ 拼成。"
+                "name": "平移的性质",
+                "content": "平移时，每个点移动的距离都相等，都等于平移的距离。"
               }
             ],
-            "check": "校验原底边长：$BC = BB_1 + B_1C = 5 + 1 = 6$，$B_1C_1 = B_1C + CC_1 = 1 + 5 = 6 = BC$ ✓。",
-            "pitfalls": ["只减去一个 $5$ 误写成 $11 - 5 = 6$（算成了 $BC$ 而非 $B_1C$）。"],
-            "summary": "遇平移求重叠段，画数轴标出 $B - B_1 - C - C_1$，两头各减一次平移距离即出结果。"
+            "idea": "先在图上找到点 $B_1$，再从总长 $BC_1$ 里减去两头的两段。",
+            "steps": [
+              {
+                "title": "在图上找到点 B₁",
+                "work": [
+                  "点 $B_1$ 是点 $B$ 平移后的位置，在线段 $BC$ 上（图中红色的点）",
+                  "从左到右依次是 $B$、$B_1$、$C$、$C_1$"
+                ],
+                "why": "先排好四个点的顺序，才知道总长由哪几段组成。"
+              },
+              {
+                "title": "从总长里减去两头",
+                "work": [
+                  "$BB_1 = CC_1 = 5$（平移时，每个点移动的距离都相等）",
+                  "$BC_1 = BB_1 + B_1C + CC_1$",
+                  "$\\therefore B_1C = BC_1 - BB_1 - CC_1$",
+                  "$= 11 - 5 - 5 = 1$"
+                ],
+                "why": "总长里有两段平移的距离，一段在左边，一段在右边，都要减去。"
+              }
+            ],
+            "check": "平移前底边 $BC = 5 + 1 = 6$，平移后底边 $B_1C_1 = 1 + 5 = 6$，一样长，符合平移。",
+            "pitfalls": [
+              "只减去一个 $5$，得到 $11 - 5 = 6$。这是 $BC$ 的长，不是 $B_1C$ 的长。"
+            ],
+            "summary": "沿底边平移求重叠的一段：先排好点的顺序，再从总长里减去两个平移的距离。",
+            "stemIssue": "题图上没有标出字母 $B_1$。$B_1$ 是平移后的三角形左下角的顶点，在点 $B$ 和点 $C$ 之间。",
+            "keys": [
+              {
+                "q": "沿射线 BC 的方向平移",
+                "m": "平移后的点 $B_1$、$C_1$ 还在直线 $BC$ 上。",
+                "at": [
+                  [
+                    1,
+                    "从左到右依次是 $B$、$B_1$、$C$、$C_1$"
+                  ]
+                ]
+              },
+              {
+                "q": "平移距离是 5",
+                "m": "点 $B$ 移到 $B_1$，点 $C$ 移到 $C_1$，都移动了 $5$。",
+                "at": [
+                  [
+                    2,
+                    "$BB_1 = CC_1 = 5$"
+                  ]
+                ]
+              },
+              {
+                "q": "BC₁ = 11",
+                "m": "这是从最左边的点 $B$ 到最右边的点 $C_1$ 的总长。",
+                "at": [
+                  [
+                    2,
+                    "$= 11 - 5 - 5 = 1$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "B₁C",
+                "m": "它是两个三角形的底边重叠的一段。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$= 11 - 5 - 5 = 1$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 255\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"185.6\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"190\" x2=\"216\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"216\" y1=\"190\" x2=\"185.6\" y2=\"22\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"345.6\" y1=\"22\" x2=\"184\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"190\" x2=\"376\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"376\" y1=\"190\" x2=\"345.6\" y2=\"22\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"190\" x2=\"184\" y2=\"190\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"216\" y1=\"190\" x2=\"376\" y2=\"190\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"184\" y1=\"190\" x2=\"216\" y2=\"190\" stroke=\"#e11d48\" stroke-width=\"3.4\"/><circle cx=\"184\" cy=\"190\" r=\"3.4\" fill=\"#e11d48\"/><text x=\"16\" y=\"209\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"180\" y=\"211\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">B₁</text><text x=\"221\" y=\"211\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"382\" y=\"209\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C₁</text><text x=\"183.6\" y=\"15\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"345.6\" y=\"15\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A₁</text><text x=\"104\" y=\"209\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#2563eb\">5</text><text x=\"296\" y=\"209\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#2563eb\">5</text><line x1=\"24\" y1=\"230\" x2=\"376\" y2=\"230\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"24\" y1=\"234.8\" x2=\"24\" y2=\"225.2\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><line x1=\"376\" y1=\"234.8\" x2=\"376\" y2=\"225.2\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"200\" y=\"248\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"16\" fill=\"#1f2937\">11</text></svg>",
+                "caption": "按题目给的长度画的图：总长 $11$ 减去两头的蓝色线段，剩下的就是红色的 $B_1C$。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "平移的距离：$BB_1 = CC_1 = 5$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "要求的 $B_1C$（点 $B_1$ 在题图上没有标出）"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -720,31 +1421,111 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$m < 1$ 且 $m \\ne \\dfrac{1}{2}$",
             "knowledge": [
-              { "name": "含参分式方程有解的条件", "content": "分式方程化为整式方程求出的根必须使最简公分母不为 $0$；若使分母为 $0$，则为增根，原方程无解。" }
-            ],
-            "idea": "先去分母解出 $x = 2 - 2m$，再联立 $x > 0$（解为正数）与 $x \\ne 1$（非增根）两个限制条件求 $m$ 的范围。",
-            "steps": [
               {
-                "title": "去分母用 m 表示 x",
-                "work": [
-                  "方程两边同乘 $(x - 1)$ 得：$x - 2(x - 1) = 2m$",
-                  "去括号移项得：$x - 2x + 2 = 2m \\Rightarrow -x = 2m - 2 \\Rightarrow x = 2 - 2m$"
-                ],
-                "why": "注意常数项 $-2$ 也要乘以最简公分母 $(x - 1)$。"
+                "name": "分式方程的解",
+                "content": "分式方程去分母后得到的解，如果让分母等于 $0$，就不是原方程的解，要去掉。"
               },
               {
-                "title": "联立“解为正数”与“非增根”双条件",
-                "work": [
-                  "由解为正数得：$2 - 2m > 0 \\Rightarrow m < 1$",
-                  "由分母不为 $0$ 得：$x \\ne 1 \\Rightarrow 2 - 2m \\ne 1 \\Rightarrow m \\ne \\dfrac{1}{2}$",
-                  "$\\therefore m$ 的取值范围是 $m < 1$ 且 $m \\ne \\dfrac{1}{2}$"
-                ],
-                "why": "当 $m = \\dfrac{1}{2}$ 时整式方程解得 $x = 1$ 为增根，原分式方程无解，故必须挖掉该点！"
+                "name": "不等式的性质",
+                "content": "不等式两边同乘或同除以一个负数，不等号的方向要改变。"
               }
             ],
-            "check": "代值验算：① 取 $m = \\dfrac{1}{2}$，方程为 $\\dfrac{x}{x - 1} - 2 = \\dfrac{1}{x - 1} \\Rightarrow \\dfrac{x - 1}{x - 1} = 2 \\Rightarrow 1 = 2$ 无解，确须排除；② 取 $m = 0$，得 $x = 2 > 0$，代入左边 $\\dfrac{2}{1} - 2 = 0 =$ 右边 ✓！",
-            "pitfalls": ["忘记排除增根漏写 $m \\ne \\dfrac{1}{2}$；或去分母时漏乘常数项 $-2$ 错写成 $x - 2 = 2m$。"],
-            "summary": "见“分式方程解为正/负数”立刻条件反射写两行：① 解的不等式；② 分母 $\\ne 0$ 挖增根！"
+            "idea": "把 $m$ 当成已知数，解出 $x$；再列两个条件：$x$ 是正数，$x$ 不让分母等于 $0$。",
+            "steps": [
+              {
+                "title": "用 m 表示 x",
+                "work": [
+                  "方程两边同乘 $x - 1$，得 $x - 2(x - 1) = 2m$",
+                  "去括号，得 $x - 2x + 2 = 2m$",
+                  "移项，得 $x - 2x = 2m - 2$",
+                  "合并同类项，得 $-x = 2m - 2$",
+                  "系数化为 $1$，得 $x = 2 - 2m$"
+                ],
+                "why": "题目说的是“解”的条件，所以先把解 $x$ 求出来，$m$ 暂时当成一个已知的数。"
+              },
+              {
+                "title": "由解是正数列不等式",
+                "work": [
+                  "$\\because$ 方程的解为正数，$\\therefore x > 0$",
+                  "即 $2 - 2m > 0$",
+                  "移项，得 $-2m > -2$",
+                  "两边同除以 $-2$，得 $m < 1$（除以负数，不等号要改变方向）"
+                ],
+                "why": "“正数”就是大于 $0$ 的数。"
+              },
+              {
+                "title": "去掉让分母等于 0 的情况",
+                "work": [
+                  "$\\because$ 分母 $x - 1 \\ne 0$，$\\therefore x \\ne 1$",
+                  "即 $2 - 2m \\ne 1$",
+                  "移项，得 $-2m \\ne -1$",
+                  "两边同除以 $-2$，得 $m \\ne \\dfrac{1}{2}$",
+                  "$\\dfrac{1}{2}$ 比 $1$ 小，在 $m < 1$ 的范围里，要单独去掉",
+                  "$\\therefore m < 1$ 且 $m \\ne \\dfrac{1}{2}$"
+                ],
+                "why": "$x = 1$ 也是正数，可它让分母等于 $0$，不是原方程的解。"
+              }
+            ],
+            "check": "取 $m = 0$：$x = 2 - 0 = 2$，代入原方程，左边 $= \\dfrac{2}{1} - 2 = 0$，右边 $= \\dfrac{0}{1} = 0$，成立，而且 $2 > 0$。取 $m = \\dfrac{1}{2}$：$x = 2 - 1 = 1$，分母 $x - 1 = 0$，原方程无解，所以要去掉 $\\dfrac{1}{2}$。",
+            "pitfalls": [
+              "只写 $m < 1$，漏掉 $m \\ne \\dfrac{1}{2}$。",
+              "去分母时，中间的 $-2$ 忘了乘 $x - 1$，写成 $x - 2 = 2m$。"
+            ],
+            "summary": "已知分式方程的解是正数（或负数），要写两个条件：解的正负，以及分母不等于 $0$。",
+            "keys": [
+              {
+                "q": "x / (x - 1) - 2 = 2m / (x - 1)",
+                "m": "分母是 $x - 1$，所以两边同乘 $x - 1$，而且 $x$ 不能等于 $1$。",
+                "at": [
+                  [
+                    1,
+                    "方程两边同乘 $x - 1$"
+                  ],
+                  [
+                    3,
+                    "$\\therefore x \\ne 1$"
+                  ]
+                ]
+              },
+              {
+                "q": "解为正数",
+                "m": "求出来的 $x$ 要大于 $0$。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore x > 0$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "m 的取值范围",
+                "m": "先用 $m$ 表示 $x$，再由 $x$ 满足的条件求 $m$。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore m < 1$ 且 $m \\ne \\dfrac{1}{2}$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 96\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"11\" y1=\"58\" x2=\"389\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M389 58 L380 62 L380 54 Z\" fill=\"#1f2937\"/><line x1=\"110\" y1=\"58\" x2=\"110\" y2=\"51.7\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"110\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">-1</text><line x1=\"200\" y1=\"58\" x2=\"200\" y2=\"51.7\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">0</text><line x1=\"290\" y1=\"58\" x2=\"290\" y2=\"51.7\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"290\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">1</text><text x=\"245\" y=\"81\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"17\" fill=\"#e11d48\">½</text><line x1=\"290\" y1=\"58\" x2=\"290\" y2=\"32.8\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"32.8\" x2=\"20\" y2=\"32.8\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"290\" cy=\"58\" r=\"4.5\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"245\" cy=\"58\" r=\"4.5\" fill=\"#fff\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><circle cx=\"245\" cy=\"32.8\" r=\"4.5\" fill=\"#fff\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"385\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">m</text></svg>",
+                "caption": "$m$ 可以取 $1$ 左边的数，但要去掉 $\\dfrac{1}{2}$ 这一个点。空心圆圈表示取不到。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "$m < 1$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "去掉的点：$m = \\dfrac{1}{2}$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -765,44 +1546,167 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\dfrac{7}{2}$（或 $3.5$）",
             "knowledge": [
-              { "name": "瓜豆原理（定角定比旋转轨迹）", "content": "若主动点 $D$ 在直线上运动，线段 $BD$ 绕定点 $B$ 旋转定角 $120^\\circ$ 得 $BE$，则从动点 $E$ 的运动轨迹是一条定直线（即原直线绕定点 $B$ 同向旋转 $120^\\circ$ 所得直线）。" },
-              { "name": "垂线段最短与含 30° 角的直角三角形", "content": "直线外一点到直线上动点的最短距离为垂线段长；在直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半。" }
-            ],
-            "idea": "用特殊点 $D = O(0, 0)$ 的对应点 $E_0$ 配合手拉手全等 $\\triangle BDO \\cong \\triangle BEE_0$ 一举锁定点 $E$ 的直线轨迹 $l'$（过 $E_0$ 且垂直于 $BE_0$）；再找到 $l'$ 与 $x$ 轴的交点 $P(6, 0)$，在含 $30^\\circ$ 角的 $\\text{Rt}\\triangle CEP$ 中一秒算出 $CE_{\\min} = \\dfrac{1}{2}CP = \\dfrac{7}{2}$！",
-            "steps": [
               {
-                "title": "求点 B 坐标，取特殊位置 D = O 构造手拉手全等定轨迹",
-                "work": [
-                  "在 $y = -\\sqrt{3}x + 2\\sqrt{3}$ 中，令 $y = 0$ 得 $x = 2$，$\\therefore B(2, 0)$，$OB = 2$",
-                  "将线段 $BO$ 绕点 $B$ 逆时针旋转 $120^\\circ$ 得到 $BE_0$，则 $BE_0 = BO = 2$，$\\angle OBE_0 = 120^\\circ$",
-                  "对 $y$ 轴上任意点 $D$，由 $BD = BE$，$BO = BE_0$，$\\angle OBD = \\angle E_0BE$，得 $\\triangle BDO \\cong \\triangle BEE_0\\ (\\text{SAS})$",
-                  "$\\therefore \\angle BE_0E = \\angle BOD = 90^\\circ$，即动点 $E$ 恒在过 $E_0$ 且垂直于 $BE_0$ 的定直线 $l'$ 上"
-                ],
-                "why": "选取原点 $O$ 作为特殊位置，直接利用坐标轴垂直 $\\angle BOD = 90^\\circ$，证明轨迹极其简洁！"
+                "name": "旋转的性质",
+                "content": "旋转前后的图形全等，对应边相等，对应角相等；对应点与旋转中心所连线段的夹角等于旋转角。"
               },
               {
-                "title": "求轨迹直线 l' 与 x 轴的交点 P 坐标",
-                "work": [
-                  "设直线 $l'$ 交 $x$ 轴正半轴于点 $P$",
-                  "$\\because \\angle OBE_0 = 120^\\circ$，$\\therefore \\angle PBE_0 = 180^\\circ - 120^\\circ = 60^\\circ$",
-                  "在 $\\text{Rt}\\triangle BE_0P$ 中，$\\angle BE_0P = 90^\\circ$，$\\therefore \\angle P = 30^\\circ$",
-                  "$\\therefore BP = 2BE_0 = 2 \\times 2 = 4$，故 $P(2 + 4, 0) = (6, 0)$"
-                ],
-                "why": "直角三角形中 $30^\\circ$ 对边 $BE_0 = 2$，斜边 $BP$ 立即翻倍得 $4$。"
+                "name": "垂线段最短",
+                "content": "直线外一点与直线上各点连接的所有线段中，垂线段最短。求“定点到直线上动点的最短距离”时用它。"
               },
               {
-                "title": "由垂线段最短求 CE 的最小值",
-                "work": [
-                  "已知 $C(-1, 0)$，$P(6, 0)$ 均在 $x$ 轴上，$\\therefore CP = 6 - (-1) = 7$",
-                  "由垂线段最短，当 $CE \\perp l'$ 时，$CE$ 取得最小值",
-                  "在 $\\text{Rt}\\triangle CEP$ 中，$\\angle CPE = 30^\\circ$，$\\therefore CE_{\\min} = \\dfrac{1}{2}CP = \\dfrac{7}{2}$"
-                ],
-                "why": "无需联立任何一次函数解析式或使用两点距离公式，纯几何两步解出！"
+                "name": "含 30° 角的直角三角形",
+                "content": "直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半。"
               }
             ],
-            "check": "代数坐标独立复算：轨迹直线 $l'$ 过 $P(6, 0)$ 且倾角 $30^\\circ$，方程为 $y = \\dfrac{\\sqrt{3}}{3}(x - 6) = \\dfrac{\\sqrt{3}}{3}x - 2\\sqrt{3}$；过 $C(-1, 0)$ 作垂线 $y = -\\sqrt{3}(x + 1)$，联立解得垂足 $E\\left(\\dfrac{3}{4}, -\\dfrac{7\\sqrt{3}}{4}\\right)$，距离 $CE = \\sqrt{\\left(\\dfrac{7}{4}\\right)^2 + \\left(-\\dfrac{7\\sqrt{3}}{4}\\right)^2} = \\dfrac{7}{4}\\sqrt{1 + 3} = \\dfrac{7}{2}$ ✓！",
-            "pitfalls": ["把 $C(-1, 0)$ 到 $P(6, 0)$ 的距离误算成 $6 - 1 = 5$；或忽略 $D$ 可在 $y$ 轴正负半轴全线运动导致怀疑垂足是否可达（实测取最小值时 $D\\left(0, \\dfrac{3\\sqrt{3}}{2}\\right)$ 就在 $y$ 轴正半轴，完全可达！）。"],
-            "summary": "遇到“$y$ 轴动点 + 绕 $x$ 轴定点旋转 $120^\\circ$”求最值，用 $D = O$ 构直角、交 $x$ 轴定 $P$、再用 $30^\\circ$ 斜边一半，5 行无痛拿下填空压轴！"
+            "idea": "先找出点 $E$ 始终在哪条直线上动，再求这条直线与 $x$ 轴的交点 $P$，最后在含 $30^\\circ$ 角的直角三角形里求 $CE$ 的最小值。",
+            "steps": [
+              {
+                "title": "求点 B 的坐标",
+                "work": [
+                  "在 $y = -\\sqrt{3}x + 2\\sqrt{3}$ 中，令 $y = 0$，得 $-\\sqrt{3}x + 2\\sqrt{3} = 0$",
+                  "解得 $x = 2$",
+                  "$\\therefore B(2, 0)$，$OB = 2$"
+                ],
+                "why": "旋转中心是点 $B$，先把它的位置定下来。"
+              },
+              {
+                "title": "找出点 E 在哪条直线上动",
+                "work": [
+                  "把 $\\triangle BOD$ 绕点 $B$ 逆时针旋转 $120^\\circ$：点 $D$ 转到点 $E$，点 $O$ 转到的位置记作 $E_0$（见图解 1）",
+                  "$\\therefore \\triangle BE_0E \\cong \\triangle BOD$（旋转前后的图形全等）",
+                  "$\\therefore BE_0 = BO = 2$，$\\angle BE_0E = \\angle BOD = 90^\\circ$；旋转角 $\\angle OBE_0 = 120^\\circ$",
+                  "点 $B$、$O$ 都不动，$\\therefore$ 点 $E_0$ 也不动",
+                  "$\\because \\angle BE_0E = 90^\\circ$，$\\therefore$ 点 $E$ 始终在过点 $E_0$ 且垂直于 $BE_0$ 的直线上，这条直线记作 $l'$（图中红色虚线）"
+                ],
+                "why": "点 $D$ 在动，点 $O$ 不动，$\\angle BOD$ 一直是直角。把这个直角一起转过去，点 $E$ 的路线就定下来了。点 $D$ 与 $O$ 重合时，点 $E$ 就是 $E_0$，也在 $l'$ 上。"
+              },
+              {
+                "title": "求直线 l' 与 x 轴的交点 P",
+                "work": [
+                  "设直线 $l'$ 与 $x$ 轴交于点 $P$（见图解 2）",
+                  "$\\angle PBE_0 = 180^\\circ - \\angle OBE_0 = 180^\\circ - 120^\\circ = 60^\\circ$（平角是 $180^\\circ$）",
+                  "在 $\\text{Rt}\\triangle BE_0P$ 中，$\\angle BE_0P = 90^\\circ$",
+                  "$\\therefore \\angle BPE_0 = 90^\\circ - 60^\\circ = 30^\\circ$（直角三角形的两个锐角互余）",
+                  "$\\therefore BP = 2BE_0 = 2 \\times 2 = 4$（$30^\\circ$ 角所对的直角边等于斜边的一半）"
+                ],
+                "why": "点 $C$ 在 $x$ 轴上，找到 $l'$ 与 $x$ 轴的交点 $P$，就能把 $CP$ 当作直角三角形的斜边。"
+              },
+              {
+                "title": "用垂线段最短求最小值",
+                "work": [
+                  "$\\because C(-1, 0)$，$\\therefore OC = 1$",
+                  "$CP = OC + OB + BP = 1 + 2 + 4 = 7$",
+                  "点 $E$ 在直线 $l'$ 上动，$\\therefore$ 当 $CE \\perp l'$ 时，$CE$ 最短（垂线段最短）",
+                  "这时在 $\\text{Rt}\\triangle CEP$ 中，$\\angle CEP = 90^\\circ$，$\\angle CPE = 30^\\circ$",
+                  "$\\therefore CE = \\dfrac{1}{2}CP = \\dfrac{1}{2} \\times 7 = \\dfrac{7}{2}$（$30^\\circ$ 角所对的直角边等于斜边的一半）",
+                  "$\\therefore CE$ 长度的最小值是 $\\dfrac{7}{2}$"
+                ],
+                "why": "点 $C$ 是定点，点 $E$ 在一条直线上动，这正是“垂线段最短”。点 $D$ 走遍 $y$ 轴，点 $E$ 就走遍 $l'$，所以垂足的位置一定能取到。"
+              }
+            ],
+            "check": "取一个位置比一比：点 $D$ 在原点时，点 $E$ 就是 $E_0$。过 $E_0$ 作 $x$ 轴的垂线，垂足为 $Q$，由 $BE_0 = 2$、$\\angle QBE_0 = 60^\\circ$，得 $BQ = 1$，$E_0Q = \\sqrt{3}$，$CQ = 1 + 2 + 1 = 4$，$CE_0 = \\sqrt{4^2 + (\\sqrt{3})^2} = \\sqrt{19}$。$\\sqrt{19}$ 大于 $4$，比 $\\dfrac{7}{2}$ 大，符合“最小”。",
+            "pitfalls": [
+              "以为点 $E$ 在圆上动。$BE = BD$，$BD$ 的长度随点 $D$ 改变，所以点 $E$ 的路线不是圆，是直线。",
+              "点 $C$ 在原点左边，$OC$ 要加上。写成 $CP = 6 - 1 = 5$ 就错了，应是 $6 + 1 = 7$。"
+            ],
+            "summary": "一个点由另一个在直线上动的点旋转得到，它的路线也是一条直线；找到这条直线，再用垂线段最短。",
+            "keys": [
+              {
+                "q": "直线 y = -√3x + 2√3 交 y 轴于 A，交 x 轴于 B",
+                "m": "令 $y = 0$，就能求出点 $B$ 的坐标。",
+                "at": [
+                  [
+                    1,
+                    "令 $y = 0$"
+                  ]
+                ]
+              },
+              {
+                "q": "D 为 y 轴上一动点",
+                "m": "点 $D$ 怎样动，$\\angle BOD$ 都是 $90^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\angle BE_0E = \\angle BOD = 90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "把线段 BD 绕 B 点逆时针旋转 120° 得到线段 BE",
+                "m": "点 $E$ 由点 $D$ 旋转得到。把 $\\triangle BOD$ 整个旋转，就能看出点 $E$ 在哪条线上动。",
+                "at": [
+                  [
+                    2,
+                    "绕点 $B$ 逆时针旋转 $120^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "C(-1, 0)",
+                "m": "点 $C$ 是定点，在 $x$ 轴上，能求出它到点 $P$ 的距离。",
+                "at": [
+                  [
+                    4,
+                    "$\\because C(-1, 0)$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "CE 长度的最小值",
+                "m": "先弄清点 $E$ 在哪条直线上动，再用垂线段最短。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$\\therefore CE = \\dfrac{1}{2}CP = \\dfrac{1}{2} \\times 7 = \\dfrac{7}{2}$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 420 385\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"5.1\" y1=\"210\" x2=\"409.3\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M409.3 210 L400.3 214 L400.3 206 Z\" fill=\"#1f2937\"/><line x1=\"85\" y1=\"386.2\" x2=\"85\" y2=\"5.6\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M85 5.6 L89 14.6 L81 14.6 Z\" fill=\"#1f2937\"/><text x=\"407.3\" y=\"229\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"97\" y=\"14.6\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"74\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><polygon points=\"179,210 85,210 85,155.7\" fill=\"#2563eb\" fill-opacity=\"0.16\"/><polygon points=\"179,210 226,291.4 179,318.5\" fill=\"#e11d48\" fill-opacity=\"0.16\"/><line x1=\"75.6\" y1=\"30.9\" x2=\"249.5\" y2=\"332.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"210\" x2=\"85\" y2=\"155.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"155.7\" x2=\"179\" y2=\"210\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"179\" y1=\"210\" x2=\"179\" y2=\"318.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"210\" x2=\"179\" y2=\"318.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"75.6\" y1=\"378.2\" x2=\"395.2\" y2=\"193.7\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"179\" y1=\"210\" x2=\"226\" y2=\"291.4\" stroke=\"#e11d48\" stroke-width=\"2.4\"/><path d=\"M94 210 L94 201 L85 201\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M221.5 283.6 L213.7 288.1 L218.2 295.9\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.4\"/><circle cx=\"226\" cy=\"291.4\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"179\" cy=\"318.5\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"85\" cy=\"155.7\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"38\" cy=\"210\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"179\" cy=\"210\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"85\" cy=\"47.2\" r=\"3\" fill=\"#1f2937\"/><text x=\"98\" y=\"50.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"73\" y=\"155.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"34\" y=\"229\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"189\" y=\"204\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"183\" y=\"340.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><text x=\"249\" y=\"304.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">E₀</text><text x=\"311.3\" y=\"232.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">l'</text></svg>",
+                "caption": "图解 1：把蓝色的 $\\triangle BOD$ 绕点 $B$ 逆时针转 $120^\\circ$，得到红色的 $\\triangle BE_0E$。点 $E$ 总在红色虚线 $l'$ 上。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle BOD$，$\\angle BOD = 90^\\circ$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle BE_0E$，$\\angle BE_0E = 90^\\circ$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "点 $E$ 所在的直线 $l'$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 420 265\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"5.1\" y1=\"58\" x2=\"409.3\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M409.3 58 L400.3 62 L400.3 54 Z\" fill=\"#1f2937\"/><line x1=\"85\" y1=\"234.2\" x2=\"85\" y2=\"13.4\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M85 13.4 L89 22.4 L81 22.4 Z\" fill=\"#1f2937\"/><text x=\"407.3\" y=\"77\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"97\" y=\"22.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"74\" y=\"75\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><polygon points=\"38,58 120.2,200.5 367,58\" fill=\"#16a34a\" fill-opacity=\"0.13\"/><line x1=\"38\" y1=\"58\" x2=\"367\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"75.6\" y1=\"226.2\" x2=\"395.2\" y2=\"41.7\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"179\" y1=\"58\" x2=\"226\" y2=\"139.4\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"38\" y1=\"58\" x2=\"120.2\" y2=\"200.5\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><path d=\"M115.8 192.7 L123.5 188.2 L128 196\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><path d=\"M221.5 131.6 L229.3 127.1 L233.8 134.9\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.4\"/><path d=\"M327 58 A40.0 40.0 0 0 0 332.4 78\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"309\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">30°</text><path d=\"M187 71.9 A16.0 16.0 0 0 0 195 58\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"208\" y=\"79\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">60°</text><circle cx=\"38\" cy=\"58\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"179\" cy=\"58\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"226\" cy=\"139.4\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"367\" cy=\"58\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"120.2\" cy=\"200.5\" r=\"3\" fill=\"#16a34a\"/><text x=\"34\" y=\"51\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"179\" y=\"51\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"369\" y=\"51\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">P</text><text x=\"238\" y=\"157.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">E₀</text><text x=\"130.2\" y=\"219.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\">E</text><text x=\"178.6\" y=\"189\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">l'</text><text x=\"193.5\" y=\"106.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">2</text><text x=\"273\" y=\"52\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">4</text></svg>",
+                "caption": "图解 2：$CE$ 与直线 $l'$ 垂直时最短。$\\angle CPE = 30^\\circ$，所以 $CE$ 是 $CP$ 的一半。",
+                "legend": [
+                  {
+                    "color": "#16a34a",
+                    "style": "solid",
+                    "label": "最短的 $CE$，$CE \\perp l'$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "$BE_0$ 和直线 $l'$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle PBE_0 = 60^\\circ$，$\\angle BPE_0 = 30^\\circ$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -849,15 +1753,49 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(x + 3)(x - 3)$",
             "knowledge": [
-              { "name": "平方差公式", "content": "$a^2 - b^2 = (a + b)(a - b)$。" }
+              {
+                "name": "平方差公式",
+                "content": "$a^2 - b^2 = (a + b)(a - b)$。"
+              }
             ],
-            "idea": "将 $9$ 写成 $3^2$，直接逆用平方差公式。",
+            "idea": "两项没有公因式，又是平方相减，用平方差公式。",
             "steps": [
-              { "title": "套用平方差公式", "work": ["$x^2 - 9 = x^2 - 3^2 = (x + 3)(x - 3)$"], "why": "平方差公式分解至一次整式即彻底分解。" }
+              {
+                "title": "用平方差公式",
+                "work": [
+                  "$x^2 - 9$",
+                  "$= x^2 - 3^2$（$9 = 3^2$）",
+                  "$= (x + 3)(x - 3)$（平方差公式）"
+                ],
+                "why": "只有两项，中间是减号，两项又都能写成平方，就想到平方差公式。"
+              }
             ],
-            "check": "展开验算：$(x + 3)(x - 3) = x^2 - 9$ ✓。",
-            "pitfalls": ["写成 $(x - 3)^2$ 混淆完全平方与平方差。"],
-            "summary": "基础送分题，一步到位。"
+            "check": "乘开：$(x + 3)(x - 3) = x^2 - 3x + 3x - 9 = x^2 - 9$，和原式一样。",
+            "pitfalls": [
+              "写成 $(x - 3)^2$。$(x - 3)^2 = x^2 - 6x + 9$，和 $x^2 - 9$ 不相等。"
+            ],
+            "summary": "两项平方相减，用平方差公式：写成两数的和乘两数的差。",
+            "keys": [
+              {
+                "q": "x² - 9",
+                "m": "$9$ 就是 $3^2$，这是两个数的平方相减。",
+                "at": [
+                  [
+                    1,
+                    "$= x^2 - 3^2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "因式分解",
+                "m": "写成几个整式相乘的形式。"
+              }
+            ],
+            "end": [
+              1,
+              "$= (x + 3)(x - 3)$"
+            ]
           }
         },
         {
@@ -877,16 +1815,58 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$y(x - 4)^2$",
             "knowledge": [
-              { "name": "完全平方公式", "content": "$a^2 - 2ab + b^2 = (a - b)^2$。" }
+              {
+                "name": "提公因式法",
+                "content": "$ma + mb + mc = m(a + b + c)$。每一项都有相同的因式时，先用它。"
+              },
+              {
+                "name": "完全平方公式",
+                "content": "$a^2 - 2ab + b^2 = (a - b)^2$。三项中有两项是平方，另一项是这两个数乘积的 $2$ 倍时使用。"
+              }
             ],
-            "idea": "三项都含有公因式 $y$，先提 $y$ 后括号里正好是完全平方式 $x^2 - 8x + 16$。",
+            "idea": "先提公因式 $y$，再看括号里剩下的三项能不能用完全平方公式。",
             "steps": [
-              { "title": "第一步：提公因式 y", "work": ["$x^2y - 8xy + 16y = y(x^2 - 8x + 16)$"], "why": "有公因式必先提取。" },
-              { "title": "第二步：套完全平方公式", "work": ["$= y(x - 4)^2$"], "why": "$x^2 - 2 \\cdot x \\cdot 4 + 4^2 = (x - 4)^2$。" }
+              {
+                "title": "提公因式 y",
+                "work": [
+                  "$x^2y - 8xy + 16y$",
+                  "$= y(x^2 - 8x + 16)$（三项都有 $y$）"
+                ],
+                "why": "因式分解先提公因式，提完以后括号里的式子更简单。"
+              },
+              {
+                "title": "用完全平方公式",
+                "work": [
+                  "$x^2 - 8x + 16 = x^2 - 2 \\cdot x \\cdot 4 + 4^2$",
+                  "$= (x - 4)^2$（完全平方公式）",
+                  "$\\therefore$ 原式 $= y(x - 4)^2$"
+                ],
+                "why": "括号里有三项，首项是 $x^2$，末项 $16 = 4^2$，中间的 $8x$ 正好是 $2 \\cdot x \\cdot 4$。"
+              }
             ],
-            "check": "展开验算：$y(x - 4)^2 = y(x^2 - 8x + 16) = x^2y - 8xy + 16y$ ✓。",
-            "pitfalls": ["只提公因式未继续分解，或中间符号错写成 $y(x + 4)^2$。"],
-            "summary": "有公因式先提出来，括号里三项立刻检查首尾平方与中间两倍积。"
+            "check": "乘开：$y(x - 4)^2 = y(x^2 - 8x + 16) = x^2y - 8xy + 16y$，和原式一样。",
+            "pitfalls": [
+              "只提出 $y$ 就停下，写成 $y(x^2 - 8x + 16)$，没有分解完。",
+              "中间一项是 $-8x$，括号里要写减号，写成 $y(x + 4)^2$ 就错了。"
+            ],
+            "summary": "先提公因式，再看括号里能不能用公式，直到不能再分解。",
+            "keys": [
+              {
+                "q": "x²y - 8xy + 16y",
+                "m": "三项都有字母 $y$，先提出来；括号里再看能不能用公式。",
+                "at": [
+                  [
+                    1,
+                    "$x^2y - 8xy + 16y$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$= y(x - 4)^2$"
+            ]
           }
         },
         {
@@ -906,23 +1886,59 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\dfrac{1}{a - 1}$",
             "knowledge": [
-              { "name": "分式乘除化简步骤", "content": "先将各分子、分母能因式分解的分解因式，再把除法化为乘法并约去公因式。" }
-            ],
-            "idea": "把 $a^2 - 2a + 1$ 分解成 $(a - 1)^2$，除法化乘法后一次性约去 $(a - 2)$ 与 $(a - 1)$。",
-            "steps": [
               {
-                "title": "除变乘、分解因式并约分",
-                "work": [
-                  "原式 $= \\dfrac{a - 1}{a - 2} \\cdot \\dfrac{a - 2}{a^2 - 2a + 1}$",
-                  "$= \\dfrac{a - 1}{a - 2} \\cdot \\dfrac{a - 2}{(a - 1)^2}$",
-                  "$= \\dfrac{1}{a - 1}$"
-                ],
-                "why": "分子分母同除以 $(a - 2)(a - 1)$。"
+                "name": "分式乘除化简步骤",
+                "content": "先将各分子、分母能因式分解的分解因式，再把除法化为乘法并约去公因式。"
               }
             ],
-            "check": "代特值 $a = 3$ 验算：原式 $= \\dfrac{2}{1} \\div \\dfrac{4}{1} = \\dfrac{1}{2}$；化简结果 $\\dfrac{1}{3 - 1} = \\dfrac{1}{2}$ ✓。",
-            "pitfalls": ["忘写分子的 $1$ 误答 $a - 1$。"],
-            "summary": "先分解再约分，最后用 $a = 3$（避开 $1, 2$）两秒验算。"
+            "idea": "先把除法变成乘法，再把能分解的分解，最后约分。",
+            "steps": [
+              {
+                "title": "除法变乘法，分解后约分",
+                "work": [
+                  "原式 $= \\dfrac{a - 1}{a - 2} \\cdot \\dfrac{a - 2}{a^2 - 2a + 1}$（除以一个分式，等于乘它的倒数）",
+                  "$= \\dfrac{a - 1}{a - 2} \\cdot \\dfrac{a - 2}{(a - 1)^2}$（完全平方公式：$a^2 - 2a + 1 = (a - 1)^2$）",
+                  "$= \\dfrac{1}{a - 1}$（约去 $a - 2$ 和一个 $a - 1$）"
+                ],
+                "why": "只有相乘的因式才能约分，所以要先把 $a^2 - 2a + 1$ 写成乘积。"
+              }
+            ],
+            "check": "取 $a = 3$：原式 $= \\dfrac{2}{1} \\div \\dfrac{4}{1} = \\dfrac{1}{2}$；化简结果 $\\dfrac{1}{3 - 1} = \\dfrac{1}{2}$，两个值一样。",
+            "pitfalls": [
+              "分子约完后忘了写 $1$，答成 $a - 1$。"
+            ],
+            "summary": "分式乘除：先颠倒相乘，再分解因式，最后约分。",
+            "keys": [
+              {
+                "q": "÷",
+                "m": "把除号后面的分式上下颠倒，除法变成乘法。",
+                "at": [
+                  [
+                    1,
+                    "$= \\dfrac{a - 1}{a - 2} \\cdot \\dfrac{a - 2}{a^2 - 2a + 1}$"
+                  ]
+                ]
+              },
+              {
+                "q": "a² - 2a + 1",
+                "m": "这是 $(a - 1)^2$，分解以后才能和分子约分。",
+                "at": [
+                  [
+                    1,
+                    "$a^2 - 2a + 1 = (a - 1)^2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "化简",
+                "m": "约到分子、分母没有公因式为止。"
+              }
+            ],
+            "end": [
+              1,
+              "$= \\dfrac{1}{a - 1}$"
+            ]
           }
         },
         {
@@ -942,24 +1958,68 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\dfrac{1}{x - 1}$",
             "knowledge": [
-              { "name": "分式加减化简优先策略", "content": "若某个分式的分子、分母已有公因式，先约分往往能瞬间化为同分母分式，大幅简化计算。" }
-            ],
-            "idea": "把第一项分子 $x^2 + 2x + 1 = (x + 1)^2$、分母 $x^2 - 1 = (x + 1)(x - 1)$ 先约去 $(x + 1)$，再与 $-\\dfrac{x}{x - 1}$ 做同分母减法。",
-            "steps": [
               {
-                "title": "将第一项因式分解并约分",
-                "work": ["$\\dfrac{x^2 + 2x + 1}{x^2 - 1} = \\dfrac{(x + 1)^2}{(x + 1)(x - 1)} = \\dfrac{x + 1}{x - 1}$"],
-                "why": "约分后两项分母完全相同，均为 $x - 1$。"
+                "name": "分式的约分",
+                "content": "把分子、分母分解因式，再约去相同的因式。做加减法之前先看能不能约分，分母会变简单。"
               },
               {
-                "title": "同分母分式相减",
-                "work": ["原式 $= \\dfrac{x + 1}{x - 1} - \\dfrac{x}{x - 1} = \\dfrac{x + 1 - x}{x - 1} = \\dfrac{1}{x - 1}$"],
-                "why": "分子直接相减，分母不变，已是最简分式。"
+                "name": "同分母分式相减",
+                "content": "分母不变，把分子相减：$\\dfrac{a}{c} - \\dfrac{b}{c} = \\dfrac{a - b}{c}$。"
               }
             ],
-            "check": "代特值 $x = 2$ 验算：原式 $= \\dfrac{4 + 4 + 1}{4 - 1} - \\dfrac{2}{1} = 3 - 2 = 1$；化简结果 $\\dfrac{1}{2 - 1} = 1$ ✓。",
-            "pitfalls": ["通分后写成 $\\dfrac{x + 1}{x^2 - 1}$ 忘记约去公因式 $(x + 1)$ 导致结果不是最简分式。"],
-            "summary": "分式结果必须检查能否再因式分解约分，确保化到最简！"
+            "idea": "先把第一个分式约分，两个分式的分母就相同了，再相减。",
+            "steps": [
+              {
+                "title": "把第一个分式约分",
+                "work": [
+                  "$\\dfrac{x^2 + 2x + 1}{x^2 - 1}$",
+                  "$= \\dfrac{(x + 1)^2}{(x + 1)(x - 1)}$（分子用完全平方公式，分母用平方差公式）",
+                  "$= \\dfrac{x + 1}{x - 1}$（约去一个 $x + 1$）"
+                ],
+                "why": "第二个分式的分母是 $x - 1$，而 $x^2 - 1$ 分解后含有 $x - 1$，所以先分解看看。"
+              },
+              {
+                "title": "同分母相减",
+                "work": [
+                  "原式 $= \\dfrac{x + 1}{x - 1} - \\dfrac{x}{x - 1}$",
+                  "$= \\dfrac{x + 1 - x}{x - 1}$（分母不变，分子相减）",
+                  "$= \\dfrac{1}{x - 1}$"
+                ],
+                "why": "两个分母已经相同，不用再通分。"
+              }
+            ],
+            "check": "取 $x = 2$：原式 $= \\dfrac{4 + 4 + 1}{4 - 1} - \\dfrac{2}{1} = 3 - 2 = 1$；化简结果 $\\dfrac{1}{2 - 1} = 1$，两个值一样。",
+            "pitfalls": [
+              "不先约分，直接通分，算到 $\\dfrac{x + 1}{x^2 - 1}$ 就停下。分子、分母还有公因式 $x + 1$，要约成 $\\dfrac{1}{x - 1}$。"
+            ],
+            "summary": "分式加减前先看每个分式能不能约分，约分后分母常常就相同了。",
+            "keys": [
+              {
+                "q": "(x² + 2x + 1) / (x² - 1)",
+                "m": "分子、分母都能分解，约分后分母变成 $x - 1$。",
+                "at": [
+                  [
+                    1,
+                    "$\\dfrac{x^2 + 2x + 1}{x^2 - 1}$"
+                  ]
+                ]
+              },
+              {
+                "q": "- x / (x - 1)",
+                "m": "它的分母就是 $x - 1$，和约分后的第一个分式分母相同，可以直接相减。",
+                "at": [
+                  [
+                    2,
+                    "$= \\dfrac{x + 1}{x - 1} - \\dfrac{x}{x - 1}$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$= \\dfrac{1}{x - 1}$"
+            ]
           }
         },
         {
@@ -978,36 +2038,111 @@ window.JINAN_PAPERS.push({
             "vocab": ["平行四边形对边平行且相等", "内错角相等", "ASA全等判定"]
           },
           "solution": {
-            "answer": "证明见步骤：由 $\\square ABCD$ 得 $AD = BC$、$AD \\parallel BC \\Rightarrow \\angle ADE = \\angle CBF$，再由 ASA 证 $\\triangle ADE \\cong \\triangle CBF$，即得 $AE = CF$",
+            "answer": "证明见步骤：由 $AD = BC$、$AD \\parallel BC$ 和已知条件，证 $\\triangle ADE \\cong \\triangle CBF\\ (\\text{ASA})$，得 $AE = CF$",
             "knowledge": [
-              { "name": "平行四边形的性质", "content": "平行四边形的对边平行且相等。" },
-              { "name": "全等三角形的判定（ASA）", "content": "两角及其夹边分别相等的两个三角形全等。" }
-            ],
-            "idea": "要证 $AE = CF$，只需证它们所在的 $\\triangle ADE$ 与 $\\triangle CBF$ 全等；平行四边形免费赠送夹边 $AD = BC$ 与内错角 $\\angle ADE = \\angle CBF$，加上已知 $\\angle DAE = \\angle BCF$ 刚好凑齐 ASA！",
-            "steps": [
               {
-                "title": "由平行四边形性质导出边、角条件",
-                "work": [
-                  "$\\because$ 四边形 $ABCD$ 是平行四边形",
-                  "$\\therefore AD = BC$，$AD \\parallel BC$",
-                  "$\\therefore \\angle ADE = \\angle CBF$（两直线平行，内错角相等）"
-                ],
-                "why": "一条平行四边形条件同时提供了相等的对边与相等的内错角。"
+                "name": "平行四边形的性质",
+                "content": "平行四边形的对边平行且相等。"
               },
               {
-                "title": "用 ASA 证 △ADE ≌ △CBF 并得出结论",
+                "name": "全等三角形的判定（ASA）",
+                "content": "两角和它们的夹边分别相等的两个三角形全等。"
+              }
+            ],
+            "idea": "要证两条线段相等，先找它们所在的两个三角形。已经有一对角，再由平行四边形找一对边和另一对角。",
+            "steps": [
+              {
+                "title": "由平行四边形得到一对边和一对角",
+                "work": [
+                  "$\\because$ 四边形 $ABCD$ 是平行四边形",
+                  "$\\therefore AD = BC$，$AD \\parallel BC$（平行四边形的对边平行且相等）",
+                  "$\\therefore \\angle ADB = \\angle CBD$（两直线平行，内错角相等）",
+                  "$\\because$ 点 $E$、$F$ 在 $BD$ 上",
+                  "$\\therefore \\angle ADE = \\angle CBF$"
+                ],
+                "why": "已知只给了一对相等的角，证全等还缺两个条件，都要从平行四边形里找。"
+              },
+              {
+                "title": "证全等，得到 AE = CF",
                 "work": [
                   "在 $\\triangle ADE$ 和 $\\triangle CBF$ 中：",
                   "$\\begin{cases} \\angle DAE = \\angle BCF \\\\ AD = CB \\\\ \\angle ADE = \\angle CBF \\end{cases}$",
                   "$\\therefore \\triangle ADE \\cong \\triangle CBF\\ (\\text{ASA})$",
-                  "$\\therefore AE = CF$"
+                  "$\\therefore AE = CF$（全等三角形的对应边相等）"
                 ],
-                "why": "全等三角形对应边相等，证明完毕。"
+                "why": "$AD$ 夹在 $\\angle DAE$ 和 $\\angle ADE$ 中间，$CB$ 夹在 $\\angle BCF$ 和 $\\angle CBF$ 中间，正好是“角边角”。"
               }
             ],
-            "check": "检查判定公理：相等的两角 $\\angle DAE$ 与 $\\angle ADE$ 的夹边正是 $AD$，严格满足 ASA ✓。",
-            "pitfalls": ["把全等条件误写成 SAS，或把对应字母次序写乱（如写成 $\\triangle ADE \\cong \\triangle BCF$）。"],
-            "summary": "平行四边形里的证明题，第一句必写“对边平行且相等”，90% 的全等条件就已就位。"
+            "pitfalls": [
+              "把理由写成 SAS。这里相等的是两个角和它们的夹边，应写 ASA。",
+              "对应顶点写乱。$A$ 对 $C$、$D$ 对 $B$、$E$ 对 $F$，要写成 $\\triangle ADE \\cong \\triangle CBF$。"
+            ],
+            "summary": "证两条线段相等，先找它们所在的两个三角形，再用平行四边形的对边和内错角凑全等的条件。",
+            "keys": [
+              {
+                "q": "四边形 ABCD 是平行四边形",
+                "m": "对边平行且相等，能得到一对相等的边和一对相等的内错角。",
+                "at": [
+                  [
+                    1,
+                    "$\\because$ 四边形 $ABCD$ 是平行四边形"
+                  ]
+                ]
+              },
+              {
+                "q": "在对角线 BD 上取两点 E，F",
+                "m": "点 $E$、$F$ 在 $BD$ 上，所以 $\\angle ADE$ 就是 $\\angle ADB$，$\\angle CBF$ 就是 $\\angle CBD$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because$ 点 $E$、$F$ 在 $BD$ 上"
+                  ]
+                ]
+              },
+              {
+                "q": "∠DAE = ∠BCF",
+                "m": "这是 $\\triangle ADE$ 和 $\\triangle CBF$ 里的一对角。",
+                "at": [
+                  [
+                    2,
+                    "$\\begin{cases} \\angle DAE = \\angle BCF \\\\ AD = CB \\\\ \\angle ADE = \\angle CBF \\end{cases}$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：AE = CF",
+                "m": "$AE$ 在 $\\triangle ADE$ 里，$CF$ 在 $\\triangle CBF$ 里，证这两个三角形全等。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore AE = CF$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 420 215\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"105,22.5 30,175 124.5,133.8\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"305,175 380,22.5 285.5,63.7\" fill=\"#2563eb\" fill-opacity=\"0.14\"/><line x1=\"105\" y1=\"22.5\" x2=\"380\" y2=\"22.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"380\" y1=\"22.5\" x2=\"305\" y2=\"175\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"175\" x2=\"30\" y2=\"175\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"175\" x2=\"105\" y2=\"22.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"175\" x2=\"380\" y2=\"22.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"22.5\" x2=\"124.5\" y2=\"133.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"175\" x2=\"285.5\" y2=\"63.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M96.2 40.4 A20.0 20.0 0 0 0 108.5 42.2\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M313.8 157.1 A20.0 20.0 0 0 0 301.5 155.3\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M40.6 153.5 A24.0 24.0 0 0 1 52 165.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M42.1 150.3 A27.5 27.5 0 0 1 55.2 164\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M369.4 44 A24.0 24.0 0 0 1 358 32.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M367.9 47.2 A27.5 27.5 0 0 1 354.8 33.5\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"63\" y1=\"96.5\" x2=\"72\" y2=\"101\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"347\" y1=\"101\" x2=\"338\" y2=\"96.5\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"99\" y=\"15.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"388\" y=\"17.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"309\" y=\"195\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"20\" y=\"190\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"130.5\" y=\"152.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><text x=\"279.5\" y=\"55.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">F</text></svg>",
+                "caption": "要证 $AE = CF$，就证左边的 $\\triangle ADE$ 和右边的 $\\triangle CBF$ 全等。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "已知相等的角：$\\angle DAE = \\angle BCF$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "内错角：$\\angle ADE = \\angle CBF$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "夹边：$AD = CB$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1027,28 +2162,89 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "化简结果为 $\\dfrac{2}{x - 2}$；当 $x = 3$ 时，原式 $= 2$",
             "knowledge": [
-              { "name": "分式混合运算顺序", "content": "先算括号里的加减（通分），再算乘除（除变乘、分解因式后约分），最后代入求值。" }
-            ],
-            "idea": "括号内化为 $\\dfrac{2}{x + 2}$，除式分子用平方差、分母用完全平方公式分解后颠倒相乘约分。",
-            "steps": [
               {
-                "title": "化简分式",
-                "work": [
-                  "原式 $= \\dfrac{x + 2 - x}{x + 2} \\div \\dfrac{(x + 2)(x - 2)}{(x + 2)^2}$",
-                  "$= \\dfrac{2}{x + 2} \\cdot \\dfrac{(x + 2)^2}{(x + 2)(x - 2)}$",
-                  "$= \\dfrac{2}{x - 2}$"
-                ],
-                "why": "分子 $(x + 2)^2$ 与分母两个 $(x + 2)$ 恰好全部约去，非常简洁。"
-              },
-              {
-                "title": "代入 x = 3 求值",
-                "work": ["当 $x = 3$ 时，原式 $= \\dfrac{2}{3 - 2} = 2$"],
-                "why": "检验 $x = 3$ 使原式所有分母及除式分子均不为 $0$，代入合法。"
+                "name": "分式混合运算顺序",
+                "content": "先算括号里的加减（通分），再算乘除（除变乘、分解因式后约分），最后代入求值。"
               }
             ],
-            "check": "直接将 $x = 3$ 代入原式验算：$\\left(1 - \\dfrac{3}{5}\\right) \\div \\dfrac{9 - 4}{9 + 12 + 4} = \\dfrac{2}{5} \\div \\dfrac{5}{25} = \\dfrac{2}{5} \\times 5 = 2$ ✓！",
-            "pitfalls": ["未先化简直接代入求值会丢掉化简步骤分；或约分时只约掉一个 $(x + 2)$ 漏约第二个。"],
-            "summary": "先化简再求值题一定把 $x = 3$ 代回最原始题干手算一遍，两头结果一致就 100% 满分！"
+            "idea": "先算括号里的减法，再把除法变成乘法约分，最后代入 $x = 3$。",
+            "steps": [
+              {
+                "title": "算括号里的减法",
+                "work": [
+                  "$1 - \\dfrac{x}{x + 2} = \\dfrac{x + 2}{x + 2} - \\dfrac{x}{x + 2}$（把 $1$ 写成分母是 $x + 2$ 的分式）",
+                  "$= \\dfrac{x + 2 - x}{x + 2}$（分母不变，分子相减）",
+                  "$= \\dfrac{2}{x + 2}$"
+                ],
+                "why": "有括号，先算括号里的。"
+              },
+              {
+                "title": "把除法变成乘法，再约分",
+                "work": [
+                  "$\\dfrac{x^2 - 4}{x^2 + 4x + 4} = \\dfrac{(x + 2)(x - 2)}{(x + 2)^2}$（分子用平方差公式，分母用完全平方公式）",
+                  "原式 $= \\dfrac{2}{x + 2} \\div \\dfrac{(x + 2)(x - 2)}{(x + 2)^2}$",
+                  "$= \\dfrac{2}{x + 2} \\cdot \\dfrac{(x + 2)^2}{(x + 2)(x - 2)}$（除以一个分式，等于乘它的倒数）",
+                  "$= \\dfrac{2}{x - 2}$（分子、分母约去两个 $x + 2$）"
+                ],
+                "why": "先分解因式，才看得出能约去什么。"
+              },
+              {
+                "title": "代入 x = 3",
+                "work": [
+                  "当 $x = 3$ 时，$x + 2 = 5$，$x - 2 = 1$，都不等于 $0$，可以代入",
+                  "原式 $= \\dfrac{2}{3 - 2} = 2$"
+                ],
+                "why": "代入前先看分母会不会等于 $0$，不会才能代入。"
+              }
+            ],
+            "check": "把 $x = 3$ 直接代入原题：$\\left(1 - \\dfrac{3}{5}\\right) \\div \\dfrac{9 - 4}{9 + 12 + 4} = \\dfrac{2}{5} \\div \\dfrac{5}{25} = \\dfrac{2}{5} \\times 5 = 2$，结果一样。",
+            "pitfalls": [
+              "不化简，直接代入求值。题目要求“先化简”，这样会丢掉化简的分。",
+              "只约去一个 $x + 2$，漏约另一个。"
+            ],
+            "summary": "分式化简求值：先算括号，再把除法变成乘法约分，最后代入数。",
+            "keys": [
+              {
+                "q": "1 - x / (x + 2)",
+                "m": "括号里先算。把 $1$ 写成 $\\dfrac{x + 2}{x + 2}$，就能和后面的分式相减。",
+                "at": [
+                  [
+                    1,
+                    "$1 - \\dfrac{x}{x + 2} = \\dfrac{x + 2}{x + 2} - \\dfrac{x}{x + 2}$"
+                  ]
+                ]
+              },
+              {
+                "q": "(x² - 4) / (x² + 4x + 4)",
+                "m": "分子是平方差，分母是完全平方，分解后能约分。",
+                "at": [
+                  [
+                    2,
+                    "$\\dfrac{x^2 - 4}{x^2 + 4x + 4} = \\dfrac{(x + 2)(x - 2)}{(x + 2)^2}$"
+                  ]
+                ]
+              },
+              {
+                "q": "x = 3",
+                "m": "化简完再代入，计算最简单。",
+                "at": [
+                  [
+                    3,
+                    "当 $x = 3$ 时"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "先化简，再求值",
+                "m": "化简的过程和求值的过程都要写。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$= \\dfrac{2}{3 - 2} = 2$"
+            ]
           }
         },
         {
@@ -1068,31 +2264,62 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$x = 1$",
             "knowledge": [
-              { "name": "解分式方程的基本步骤", "content": "① 找最简公分母去分母；② 解整式方程；③ 把解代入最简公分母检验是否为 $0$；④ 写出结论。" }
-            ],
-            "idea": "本题两边均为单个分式，两边同乘 $2x(x + 3)$（即交叉相乘）立得一元一次方程。",
-            "steps": [
               {
-                "title": "去分母并解整式方程",
-                "work": [
-                  "方程两边同乘 $2x(x + 3)$ 得：$x + 3 = 4x$",
-                  "移项得：$-3x = -3$",
-                  "解得：$x = 1$"
-                ],
-                "why": "去分母将分式方程转化为整式方程。"
-              },
-              {
-                "title": "检验并下结论",
-                "work": [
-                  "检验：当 $x = 1$ 时，$2x(x + 3) = 2 \\times 1 \\times (1 + 3) = 8 \\ne 0$",
-                  "$\\therefore x = 1$ 是原分式方程的解"
-                ],
-                "why": "最简公分母不为 $0$ 说明不是增根。"
+                "name": "解分式方程的基本步骤",
+                "content": "① 找最简公分母去分母；② 解整式方程；③ 把解代入最简公分母检验是否为 $0$；④ 写出结论。"
               }
             ],
-            "check": "代入原方程：左边 $= \\dfrac{1}{2}$，右边 $= \\dfrac{2}{4} = \\dfrac{1}{2}$，左边 $=$ 右边 ✓。",
-            "pitfalls": ["忘写检验过程被扣步骤分。"],
-            "summary": "去分母—求解—检验，三步缺一不可。"
+            "idea": "去掉分母，变成学过的一元一次方程，解出 $x$ 后再检验。",
+            "steps": [
+              {
+                "title": "去分母，解整式方程",
+                "work": [
+                  "方程两边同乘 $2x(x + 3)$：",
+                  "左边：$\\dfrac{1}{2x} \\cdot 2x(x + 3) = x + 3$",
+                  "右边：$\\dfrac{2}{x + 3} \\cdot 2x(x + 3) = 4x$",
+                  "$\\therefore x + 3 = 4x$",
+                  "移项，得 $x - 4x = -3$",
+                  "合并同类项，得 $-3x = -3$",
+                  "系数化为 $1$，得 $x = 1$"
+                ],
+                "why": "有分母的方程不好解，乘上两个分母的积，两边的分母就都约掉了。"
+              },
+              {
+                "title": "检验",
+                "work": [
+                  "当 $x = 1$ 时，$2x(x + 3) = 2 \\times 1 \\times (1 + 3) = 8 \\ne 0$",
+                  "$\\therefore x = 1$ 是原方程的解"
+                ],
+                "why": "去分母时乘的式子如果等于 $0$，求出的 $x$ 就不能用，所以要代入检查。"
+              }
+            ],
+            "check": "代入原方程：左边 $= \\dfrac{1}{2 \\times 1} = \\dfrac{1}{2}$，右边 $= \\dfrac{2}{1 + 3} = \\dfrac{1}{2}$，两边相等。",
+            "pitfalls": [
+              "解出 $x = 1$ 就结束，没有写检验。检验是解分式方程必须有的一步。"
+            ],
+            "summary": "解分式方程三步：去分母，解整式方程，检验分母是否为 $0$。",
+            "keys": [
+              {
+                "q": "1 / (2x) = 2 / (x + 3)",
+                "m": "两个分母是 $2x$ 和 $x + 3$，两边同乘 $2x(x + 3)$，就没有分母了。",
+                "at": [
+                  [
+                    1,
+                    "方程两边同乘 $2x(x + 3)$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "解方程",
+                "m": "分式方程解完一定要检验分母。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore x = 1$ 是原方程的解"
+            ]
           }
         },
         {
@@ -1112,33 +2339,79 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "原分式方程无解（$x = 2$ 为增根）",
             "knowledge": [
-              { "name": "互为相反数的分母处理", "content": "$\\dfrac{1}{2 - x} = -\\dfrac{1}{x - 2}$，转化后最简公分母即为 $(x - 2)$。" },
-              { "name": "分式方程的增根", "content": "整式方程的解若使原分式方程的最简公分母等于 $0$，则是增根，必须舍去。" }
-            ],
-            "idea": "将右边分母 $2 - x$ 转化为 $-(x - 2)$，再去分母求解并严格检验分母是否为 $0$。",
-            "steps": [
               {
-                "title": "转化相反数分母并去分母",
-                "work": [
-                  "原方程化为 $\\dfrac{1 - x}{x - 2} + 2 = -\\dfrac{1}{x - 2}$",
-                  "两边同乘 $(x - 2)$ 得：$1 - x + 2(x - 2) = -1$",
-                  "去括号得：$1 - x + 2x - 4 = -1$",
-                  "移项合并得：$x = 2$"
-                ],
-                "why": "注意右边 $\\dfrac{1}{2 - x}$ 乘以 $(x - 2)$ 得 $-1$，常数项 $+2$ 乘以 $(x - 2)$ 得 $+2(x - 2)$。"
+                "name": "互为相反数的分母",
+                "content": "$2 - x = -(x - 2)$，所以 $\\dfrac{1}{2 - x} = -\\dfrac{1}{x - 2}$。遇到相反的分母，先提出负号，化成相同的分母。"
               },
               {
-                "title": "检验判增根并作答",
-                "work": [
-                  "检验：当 $x = 2$ 时，$x - 2 = 0$",
-                  "$\\therefore x = 2$ 是原方程的增根，原分式方程无解"
-                ],
-                "why": "分母为 $0$ 时原方程无意义，故原方程无解。"
+                "name": "增根",
+                "content": "去分母后求出的根，如果让原方程的分母等于 $0$，就叫增根，要舍去，它不是原方程的解。"
               }
             ],
-            "check": "另法秒验：将两分式移到同侧得 $\\dfrac{1 - x + 1}{x - 2} + 2 = 0 \\Rightarrow \\dfrac{2 - x}{x - 2} + 2 = 0 \\Rightarrow -1 + 2 = 0 \\Rightarrow 1 = 0$（对一切 $x \\ne 2$ 恒不成立），故原方程确实无解 ✓！",
-            "pitfalls": ["右边忘记变号错写成 $+1$（会误算出 $x = 4$）；或算出 $x = 2$ 未验根直接写解为 $x = 2$。"],
-            "summary": "看到 $x - 2$ 和 $2 - x$ 并排出现，先提负号再乘 $(x - 2)$，最后必验分母！"
+            "idea": "先把右边的分母化成 $x - 2$，再去分母求出 $x$，最后检验分母。",
+            "steps": [
+              {
+                "title": "化成相同的分母，再去分母",
+                "work": [
+                  "$\\because 2 - x = -(x - 2)$，$\\therefore \\dfrac{1}{2 - x} = -\\dfrac{1}{x - 2}$",
+                  "原方程化为 $\\dfrac{1 - x}{x - 2} + 2 = -\\dfrac{1}{x - 2}$",
+                  "两边同乘 $x - 2$，得 $1 - x + 2(x - 2) = -1$"
+                ],
+                "why": "两个分母只差一个负号，化成一样以后，两边只要乘 $x - 2$。"
+              },
+              {
+                "title": "解整式方程",
+                "work": [
+                  "去括号，得 $1 - x + 2x - 4 = -1$",
+                  "合并同类项，得 $x - 3 = -1$",
+                  "移项，得 $x = -1 + 3$",
+                  "$\\therefore x = 2$"
+                ],
+                "why": "去掉分母后就是一元一次方程，按步骤解。"
+              },
+              {
+                "title": "检验",
+                "work": [
+                  "当 $x = 2$ 时，分母 $x - 2 = 2 - 2 = 0$",
+                  "$\\therefore x = 2$ 是增根，要舍去",
+                  "$\\therefore$ 原方程无解"
+                ],
+                "why": "$x = 2$ 让分母等于 $0$，原方程的分式没有意义。"
+              }
+            ],
+            "check": "换一种做法：把右边移到左边，得 $\\dfrac{1 - x}{x - 2} + \\dfrac{1}{x - 2} + 2 = 0$，前两项合起来是 $\\dfrac{2 - x}{x - 2} = -1$，左边就是 $-1 + 2$，等于 $1$，不可能等于 $0$，所以无解。",
+            "pitfalls": [
+              "右边忘了变号，写成 $1 - x + 2(x - 2) = 1$，会得到 $x = 4$。",
+              "求出 $x = 2$ 后没有检验，直接当成解。"
+            ],
+            "summary": "分母互为相反数时先提出负号；求出 $x$ 后代入分母，等于 $0$ 就是增根，方程无解。",
+            "keys": [
+              {
+                "q": "(1 - x) / (x - 2) + 2",
+                "m": "分母是 $x - 2$；中间的 $2$ 没有分母，去分母时也要乘 $x - 2$。",
+                "at": [
+                  [
+                    1,
+                    "$1 - x + 2(x - 2) = -1$"
+                  ]
+                ]
+              },
+              {
+                "q": "1 / (2 - x)",
+                "m": "$2 - x$ 和 $x - 2$ 互为相反数，提出负号就能变成相同的分母。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore \\dfrac{1}{2 - x} = -\\dfrac{1}{x - 2}$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore$ 原方程无解"
+            ]
           }
         },
         {
@@ -1159,23 +2432,102 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "作图见步骤（$A_1(-4, 4), B_1(-2, 3), C_1(-3, 1)$）；点 $C_1$ 坐标为 $(-3, 1)$",
             "knowledge": [
-              { "name": "坐标系点的平移规律", "content": "点 $(x, y)$ 向左平移 $a$ 个单位、向上平移 $b$ 个单位后得到 $(x - a, y + b)$。" }
-            ],
-            "idea": "先从网格中准确读出 $A, B, C$ 的坐标，按 $(x - 1, y + 5)$ 算出三个新顶点坐标再描点连线。",
-            "steps": [
               {
-                "title": "读出原顶点坐标并应用平移法则",
-                "work": [
-                  "由图知 $A(-3, -1)$，$B(-1, -2)$，$C(-2, -4)$",
-                  "上移 $5$、左移 $1$ 得：$A_1(-4, 4)$，$B_1(-2, 3)$，$C_1(-3, 1)$",
-                  "顺次连接 $A_1, B_1, C_1$ 即得 $\\triangle A_1B_1C_1$"
-                ],
-                "why": "左移横坐标减 $1$，上移纵坐标加 $5$。"
+                "name": "坐标系点的平移规律",
+                "content": "点 $(x, y)$ 向左平移 $a$ 个单位、向上平移 $b$ 个单位后得到 $(x - a, y + b)$。"
               }
             ],
-            "check": "校验边长不变：$A_1C_1 = \\sqrt{1^2 + 3^2} = \\sqrt{10} = AC$，$B_1C_1 = \\sqrt{1^2 + 2^2} = \\sqrt{5} = BC$ ✓。",
-            "pitfalls": ["把“上 5 左 1”看错成“左 5 上 1”或把 $C(-2, -4)$ 读错成 $(-2, -3)$。"],
-            "summary": "网格平移作图先列三点坐标表，再描点连线，一步零出错。"
+            "idea": "先读出三个顶点的坐标，再算出平移后的坐标，最后描点、连线。",
+            "steps": [
+              {
+                "title": "读出三个顶点的坐标",
+                "work": [
+                  "由题图读出 $A(-3, -1)$，$B(-1, -2)$，$C(-2, -4)$"
+                ],
+                "why": "平移图形，只要平移它的三个顶点。"
+              },
+              {
+                "title": "算出平移后的坐标，再画图",
+                "work": [
+                  "每个顶点都是横坐标减 $1$，纵坐标加 $5$：",
+                  "$A_1(-3 - 1, -1 + 5)$，即 $A_1(-4, 4)$",
+                  "$B_1(-1 - 1, -2 + 5)$，即 $B_1(-2, 3)$",
+                  "$C_1(-2 - 1, -4 + 5)$，即 $C_1(-3, 1)$",
+                  "描出点 $A_1$、$B_1$、$C_1$，顺次连接，得到 $\\triangle A_1B_1C_1$（图中红色三角形）"
+                ],
+                "why": "向左、向右改变横坐标，向上、向下改变纵坐标。"
+              }
+            ],
+            "check": "数方格：从 $A$ 到 $B$ 是向右 $2$ 格、向下 $1$ 格；从 $A_1(-4, 4)$ 向右 $2$ 格、向下 $1$ 格，正好到 $B_1(-2, 3)$，图形没有变形。",
+            "pitfalls": [
+              "把方向和坐标弄混，横坐标加 $5$、纵坐标减 $1$。上下平移改的是纵坐标，左右平移改的是横坐标。"
+            ],
+            "summary": "格点图形平移：先算出每个顶点的新坐标，再描点连线。",
+            "keys": [
+              {
+                "q": "点 A 的坐标是 (-3, -1)",
+                "m": "用它对准坐标轴上的数，再读出 $B$、$C$ 的坐标。",
+                "at": [
+                  [
+                    1,
+                    "$A(-3, -1)$"
+                  ]
+                ]
+              },
+              {
+                "q": "沿 y 轴正方向向上平移 5 个单位长度",
+                "m": "向上平移，纵坐标加 $5$，横坐标不变。",
+                "at": [
+                  [
+                    2,
+                    "纵坐标加 $5$"
+                  ]
+                ]
+              },
+              {
+                "q": "沿 x 轴负方向向左平移 1 个单位长度",
+                "m": "向左平移，横坐标减 $1$，纵坐标不变。",
+                "at": [
+                  [
+                    2,
+                    "横坐标减 $1$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "点 C₁ 坐标是",
+                "m": "点 $C_1$ 是由点 $C$ 平移得到的。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$C_1(-3, 1)$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 360 415\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"372\" x2=\"30\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"62\" y1=\"372\" x2=\"62\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"94\" y1=\"372\" x2=\"94\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"126\" y1=\"372\" x2=\"126\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"158\" y1=\"372\" x2=\"158\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"190\" y1=\"372\" x2=\"190\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"222\" y1=\"372\" x2=\"222\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"254\" y1=\"372\" x2=\"254\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"286\" y1=\"372\" x2=\"286\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"318\" y1=\"372\" x2=\"318\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"372\" x2=\"318\" y2=\"372\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"340\" x2=\"318\" y2=\"340\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"308\" x2=\"318\" y2=\"308\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"276\" x2=\"318\" y2=\"276\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"244\" x2=\"318\" y2=\"244\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"212\" x2=\"318\" y2=\"212\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"180\" x2=\"318\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"148\" x2=\"318\" y2=\"148\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"116\" x2=\"318\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"84\" x2=\"318\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"52\" x2=\"318\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"20\" x2=\"318\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"23.6\" y1=\"212\" x2=\"335.6\" y2=\"212\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M335.6 212 L326.6 216 L326.6 208 Z\" fill=\"#1f2937\"/><line x1=\"222\" y1=\"378.4\" x2=\"222\" y2=\"2.4\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M222 2.4 L226 11.4 L218 11.4 Z\" fill=\"#1f2937\"/><text x=\"333.6\" y=\"231\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"234\" y=\"11.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"231\" y=\"228\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1f2937\">O</text><text x=\"30\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−6</text><text x=\"62\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−5</text><text x=\"94\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−4</text><text x=\"126\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−3</text><text x=\"190\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−1</text><text x=\"254\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"286\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">2</text><text x=\"318\" y=\"227\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">3</text><text x=\"231\" y=\"377\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−5</text><text x=\"231\" y=\"345\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−4</text><text x=\"231\" y=\"313\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−3</text><text x=\"231\" y=\"281\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−2</text><text x=\"231\" y=\"185\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"231\" y=\"153\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">2</text><text x=\"231\" y=\"121\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">3</text><text x=\"231\" y=\"89\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">4</text><text x=\"231\" y=\"57\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">5</text><polygon points=\"126,244 190,276 158,340\" fill=\"#1f2937\" fill-opacity=\"0.08\"/><line x1=\"126\" y1=\"244\" x2=\"190\" y2=\"276\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"276\" x2=\"158\" y2=\"340\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"340\" x2=\"126\" y2=\"244\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><polygon points=\"94,84 158,116 126,180\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><line x1=\"94\" y1=\"84\" x2=\"158\" y2=\"116\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"116\" x2=\"126\" y2=\"180\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"180\" x2=\"94\" y2=\"84\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"340\" x2=\"158\" y2=\"182.6\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"158\" y1=\"180\" x2=\"129.2\" y2=\"180\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M129.2 180 L138.2 176 L138.2 184 Z\" fill=\"#2563eb\"/><circle cx=\"126\" cy=\"244\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"190\" cy=\"276\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"158\" cy=\"340\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"94\" cy=\"84\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"158\" cy=\"116\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"126\" cy=\"180\" r=\"3\" fill=\"#e11d48\"/><text x=\"115\" y=\"245\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"201\" y=\"276\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"156\" y=\"360\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"84\" y=\"79\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A₁</text><text x=\"171\" y=\"115\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">B₁</text><text x=\"113\" y=\"193\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">C₁</text><text x=\"173\" y=\"201\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">上5</text><text x=\"143\" y=\"197\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">左1</text></svg>",
+                "caption": "黑色的 $\\triangle ABC$ 先向上 $5$ 格、再向左 $1$ 格，得到红色的 $\\triangle A_1B_1C_1$。蓝线画的是点 $C$ 走的路。",
+                "legend": [
+                  {
+                    "color": "#1f2937",
+                    "style": "solid",
+                    "label": "原来的 $\\triangle ABC$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "平移后的 $\\triangle A_1B_1C_1$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "dash",
+                    "label": "点 $C$ 走到点 $C_1$ 的路线"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1193,25 +2545,116 @@ window.JINAN_PAPERS.push({
             "vocab": ["绕定点旋转90°", "逆时针旋转", "L形格点旋转法"]
           },
           "solution": {
-            "answer": "作图见步骤（$A_2(-3, 1)$ 与 $C_1$ 重合，$B_1(-2, 3)$，$C_2(0, 2)$）；点 $C_2$ 坐标为 $(0, 2)$",
+            "answer": "作图见图解（$A_2(-3, 1)$ 与 $C_1$ 重合，$C_2(0, 2)$，点 $B_1$ 不动）；点 $C_2$ 坐标为 $(0, 2)$",
             "knowledge": [
-              { "name": "绕定点逆时针旋转 90° 的坐标规律", "content": "点 $P(x_0 + \\Delta x, y_0 + \\Delta y)$ 绕中心 $O_0(x_0, y_0)$ 逆时针旋转 $90^\\circ$，得到 $P'(x_0 - \\Delta y, y_0 + \\Delta x)$。" }
-            ],
-            "idea": "以 $B_1(-2, 3)$ 为临时原点，把 $B_1A_1$ 和 $B_1C_1$ 两条格点直角边（L 形路径）分别逆时针转 $90^\\circ$，精准定位 $A_2$ 与 $C_2$。",
-            "steps": [
               {
-                "title": "求 A₁、C₁ 绕 B₁(-2, 3) 逆时针旋转 90° 后的对应点",
-                "work": [
-                  "从 $B_1(-2, 3)$ 到 $A_1(-4, 4)$：左 $2$ 上 $1$，逆时针转 $90^\\circ$ 为下 $2$ 左 $1$ $\\Rightarrow A_2(-3, 1)$（与 $C_1$ 重合）",
-                  "从 $B_1(-2, 3)$ 到 $C_1(-3, 1)$：左 $1$ 下 $2$，逆时针转 $90^\\circ$ 为下 $1$ 右 $2$ $\\Rightarrow C_2(-2 + 2, 3 - 1) = (0, 2)$",
-                  "顺次连接 $A_2, B_1, C_2$ 即得 $\\triangle A_2B_1C_2$"
-                ],
-                "why": "方向对应：上 $\\to$ 左 $\\to$ 下 $\\to$ 右 $\\to$ 上（逆时针循环）。"
+                "name": "旋转的性质",
+                "content": "旋转时，旋转中心不动；每个点到旋转中心的距离不变，对应点与旋转中心所连线段的夹角等于旋转角。"
+              },
+              {
+                "name": "格点逆时针转 90° 的方向变化",
+                "content": "向上变成向左，向左变成向下，向下变成向右，向右变成向上，走的格数不变。"
               }
             ],
-            "check": "检验垂直与模长：$\\overrightarrow{B_1C_1} = (-1, -2)$，$\\overrightarrow{B_1C_2} = (2, -1)$，点积 $(-1)(2) + (-2)(-1) = 0$（垂直），叉积 $(-1)(-1) - (-2)(2) = +5 > 0$（确为逆时针），且 $|B_1C_1| = |B_1C_2| = \\sqrt{5}$ ✓！",
-            "pitfalls": ["看反顺/逆时针方向误把 $C_2$ 算成 $(-4, 4)$；或误以为绕原点 $O$ 旋转而非绕点 $B_1$ 旋转。"],
-            "summary": "格点绕定点逆时针转 $90^\\circ$ 默念方向轮：“上变左、左变下、下变右、右变上”，一秒落笔绝不错！"
+            "idea": "先看从 $B_1$ 到每个顶点横着走几格、竖着走几格，再把这两段路都逆时针转 $90^\\circ$。",
+            "steps": [
+              {
+                "title": "求点 C₂",
+                "work": [
+                  "从 $B_1(-2, 3)$ 走到 $C_1(-3, 1)$：向下 $2$ 格，再向左 $1$ 格（图中蓝色虚线）",
+                  "逆时针转 $90^\\circ$ 后，向下变成向右，向左变成向下",
+                  "$\\therefore$ 从 $B_1(-2, 3)$ 走到 $C_2$：向右 $2$ 格，再向下 $1$ 格（图中绿色虚线）",
+                  "$C_2(-2 + 2, 3 - 1)$，即 $C_2(0, 2)$"
+                ],
+                "why": "斜线段不好直接转，换成沿方格走的横、竖两段，就能数格子。"
+              },
+              {
+                "title": "求点 A₂，再画图",
+                "work": [
+                  "从 $B_1(-2, 3)$ 走到 $A_1(-4, 4)$：向左 $2$ 格，再向上 $1$ 格",
+                  "逆时针转 $90^\\circ$ 后，向左变成向下，向上变成向左",
+                  "$\\therefore$ 从 $B_1(-2, 3)$ 走到 $A_2$：向下 $2$ 格，再向左 $1$ 格",
+                  "$A_2(-2 - 1, 3 - 2)$，即 $A_2(-3, 1)$，正好和点 $C_1$ 重合",
+                  "顺次连接 $A_2$、$B_1$、$C_2$，得到 $\\triangle A_2B_1C_2$（图中红色三角形）"
+                ],
+                "why": "点 $B_1$ 是旋转中心，不用转，只要再求出 $A_2$ 就能画图。"
+              }
+            ],
+            "check": "把三角板的直角顶点放在 $B_1$，一条直角边对准 $B_1C_1$，另一条直角边正好对准 $B_1C_2$，说明转了 $90^\\circ$。",
+            "pitfalls": [
+              "转成了顺时针，得到 $C_2(-4, 4)$。",
+              "绕原点旋转。题目说的是绕点 $B_1$ 旋转，格数要从 $B_1$ 数起。"
+            ],
+            "summary": "格点旋转 $90^\\circ$：把从旋转中心到顶点的路分成横、竖两段，两段都转 $90^\\circ$，再数格子。",
+            "keys": [
+              {
+                "q": "$A_1(-4, 4)$，$B_1(-2, 3)$，$C_1(-3, 1)$",
+                "src": "第 (1) 问的结论",
+                "m": "从 $B_1$ 数到另外两个顶点，要走几格。",
+                "at": [
+                  [
+                    1,
+                    "从 $B_1(-2, 3)$ 走到 $C_1(-3, 1)$"
+                  ],
+                  [
+                    2,
+                    "从 $B_1(-2, 3)$ 走到 $A_1(-4, 4)$"
+                  ]
+                ]
+              },
+              {
+                "q": "绕点 B₁ 逆时针旋转 90°",
+                "m": "点 $B_1$ 不动，另外两个顶点都绕着 $B_1$ 转，转的方向和钟表指针相反。",
+                "at": [
+                  [
+                    1,
+                    "逆时针转 $90^\\circ$ 后"
+                  ],
+                  [
+                    2,
+                    "逆时针转 $90^\\circ$ 后"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "点 C₂ 的坐标",
+                "m": "点 $C_2$ 是由点 $C_1$ 旋转得到的。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              1,
+              "$C_2(0, 2)$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 390 300\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"32\" y1=\"265\" x2=\"32\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"78\" y1=\"265\" x2=\"78\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"124\" y1=\"265\" x2=\"124\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"170\" y1=\"265\" x2=\"170\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"265\" x2=\"216\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"262\" y1=\"265\" x2=\"262\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"308\" y1=\"265\" x2=\"308\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"354\" y1=\"265\" x2=\"354\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"265\" x2=\"354\" y2=\"265\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"219\" x2=\"354\" y2=\"219\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"173\" x2=\"354\" y2=\"173\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"127\" x2=\"354\" y2=\"127\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"81\" x2=\"354\" y2=\"81\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"35\" x2=\"354\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"22.8\" y1=\"265\" x2=\"372.4\" y2=\"265\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M372.4 265 L363.4 269 L363.4 261 Z\" fill=\"#1f2937\"/><line x1=\"262\" y1=\"274.2\" x2=\"262\" y2=\"16.6\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M262 16.6 L266 25.6 L258 25.6 Z\" fill=\"#1f2937\"/><text x=\"370.4\" y=\"284\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"274\" y=\"25.6\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"271\" y=\"281\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1f2937\">O</text><text x=\"32\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−5</text><text x=\"78\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−4</text><text x=\"124\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−3</text><text x=\"170\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−2</text><text x=\"216\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−1</text><text x=\"308\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"354\" y=\"280\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">2</text><text x=\"271\" y=\"224\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"271\" y=\"132\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">3</text><text x=\"271\" y=\"86\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">4</text><text x=\"271\" y=\"40\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">5</text><polygon points=\"78,81 170,127 124,219\" fill=\"#1f2937\" fill-opacity=\"0.08\"/><line x1=\"78\" y1=\"81\" x2=\"170\" y2=\"127\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"127\" x2=\"124\" y2=\"219\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"124\" y1=\"219\" x2=\"78\" y2=\"81\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><polygon points=\"124,219 170,127 262,173\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><line x1=\"124\" y1=\"219\" x2=\"170\" y2=\"127\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"127\" x2=\"262\" y2=\"173\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"262\" y1=\"173\" x2=\"124\" y2=\"219\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"219\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"219\" x2=\"124\" y2=\"219\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"127\" x2=\"262\" y2=\"127\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"262\" y1=\"127\" x2=\"262\" y2=\"173\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M158.4 150.3 A26.0 26.0 0 0 0 193.3 138.6\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><circle cx=\"78\" cy=\"81\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"170\" cy=\"127\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"124\" cy=\"219\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"262\" cy=\"173\" r=\"3\" fill=\"#e11d48\"/><text x=\"68\" y=\"76\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A₁</text><text x=\"175\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B₁</text><text x=\"100\" y=\"236\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C₁(A₂)</text><text x=\"277\" y=\"185\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">C₂</text><text x=\"157\" y=\"202\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">下2</text><text x=\"147\" y=\"236\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">左1</text><text x=\"220\" y=\"122\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\">右2</text><text x=\"279\" y=\"155\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\">下1</text></svg>",
+                "caption": "蓝色的走法“下 $2$ 左 $1$”逆时针转 $90^\\circ$，变成绿色的走法“右 $2$ 下 $1$”，走到的点就是 $C_2$。",
+                "legend": [
+                  {
+                    "color": "#1f2937",
+                    "style": "solid",
+                    "label": "$\\triangle A_1B_1C_1$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "旋转后的 $\\triangle A_2B_1C_2$（$A_2$ 与 $C_1$ 重合）"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "dash",
+                    "label": "从 $B_1$ 到 $C_1$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "dash",
+                    "label": "从 $B_1$ 到 $C_2$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1231,24 +2674,84 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(-1, -1)$",
             "knowledge": [
-              { "name": "中点坐标公式与中心对称", "content": "两点 $P(x_1, y_1)$ 与 $Q(x_2, y_2)$ 的对称中心就是线段 $PQ$ 的中点 $\\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$。" }
-            ],
-            "idea": "直接将 $C(-2, -4)$ 与 $C_2(0, 2)$ 代入中点坐标公式即可。",
-            "steps": [
               {
-                "title": "代入中点坐标公式求对称中心",
-                "work": [
-                  "已知 $C(-2, -4)$，$C_2(0, 2)$",
-                  "对称中心横坐标：$x = \\dfrac{-2 + 0}{2} = -1$",
-                  "对称中心纵坐标：$y = \\dfrac{-4 + 2}{2} = -1$",
-                  "$\\therefore$ 对称中心的坐标是 $(-1, -1)$"
-                ],
-                "why": "对称中心平分任意一对对应点的连线。"
+                "name": "中心对称的性质",
+                "content": "成中心对称的两个点，它们的连线经过对称中心，并且被对称中心平分。"
+              },
+              {
+                "name": "中点的坐标",
+                "content": "两点 $(x_1, y_1)$、$(x_2, y_2)$ 所连线段的中点是 $\\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$。"
               }
             ],
-            "check": "校验向量：从 $C(-2, -4)$ 到 $(-1, -1)$ 是 $(+1, +3)$，再走 $(+1, +3)$ 恰好到达 $C_2(0, 2)$ ✓！",
-            "pitfalls": ["分子错写成相减而非相加。"],
-            "summary": "求两点对称中心 $\\iff$ 求中点，相加除以 $2$ 即可。"
+            "idea": "把求对称中心换成求线段 $CC_2$ 的中点。",
+            "steps": [
+              {
+                "title": "求线段 CC₂ 的中点",
+                "work": [
+                  "对称中心是线段 $CC_2$ 的中点（对应点的连线被对称中心平分）",
+                  "$\\because C(-2, -4)$，$C_2(0, 2)$",
+                  "$\\therefore$ 中点的横坐标是 $\\dfrac{-2 + 0}{2} = -1$",
+                  "中点的纵坐标是 $\\dfrac{-4 + 2}{2} = -1$",
+                  "$\\therefore$ 对称中心的坐标是 $(-1, -1)$"
+                ],
+                "why": "两个点关于一点中心对称，这一点就在它们正中间。"
+              }
+            ],
+            "check": "数方格：从 $C(-2, -4)$ 向右 $1$ 格、向上 $3$ 格到 $(-1, -1)$；再向右 $1$ 格、向上 $3$ 格，正好到 $C_2(0, 2)$。",
+            "pitfalls": [
+              "把两个坐标相减再除以 $2$。求中点要相加再除以 $2$。"
+            ],
+            "summary": "求两个点的对称中心，就是求它们所连线段的中点：坐标相加，再除以 $2$。",
+            "keys": [
+              {
+                "q": "点 C、C₂ 关于某点中心对称",
+                "m": "对称中心就是线段 $CC_2$ 的中点。",
+                "at": [
+                  [
+                    1,
+                    "对称中心是线段 $CC_2$ 的中点"
+                  ]
+                ]
+              },
+              {
+                "q": "$C(-2, -4)$，$C_2(0, 2)$",
+                "src": "题图和第 (2) 问的结论",
+                "m": "用这两个点的坐标求中点。",
+                "at": [
+                  [
+                    1,
+                    "$\\because C(-2, -4)$，$C_2(0, 2)$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "对称中心的坐标",
+                "m": "横坐标、纵坐标分别求。"
+              }
+            ],
+            "end": [
+              1,
+              "$(-1, -1)$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 370 330\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"298\" x2=\"40\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"74\" y1=\"298\" x2=\"74\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"108\" y1=\"298\" x2=\"108\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"142\" y1=\"298\" x2=\"142\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"176\" y1=\"298\" x2=\"176\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"210\" y1=\"298\" x2=\"210\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"244\" y1=\"298\" x2=\"244\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"278\" y1=\"298\" x2=\"278\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"312\" y1=\"298\" x2=\"312\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"298\" x2=\"312\" y2=\"298\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"264\" x2=\"312\" y2=\"264\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"230\" x2=\"312\" y2=\"230\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"196\" x2=\"312\" y2=\"196\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"162\" x2=\"312\" y2=\"162\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"128\" x2=\"312\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"94\" x2=\"312\" y2=\"94\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"60\" x2=\"312\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"26\" x2=\"312\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"33.2\" y1=\"128\" x2=\"329\" y2=\"128\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M329 128 L320 132 L320 124 Z\" fill=\"#1f2937\"/><line x1=\"210\" y1=\"304.8\" x2=\"210\" y2=\"9\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M210 9 L214 18 L206 18 Z\" fill=\"#1f2937\"/><text x=\"327\" y=\"147\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"222\" y=\"18\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"219\" y=\"144\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1f2937\">O</text><text x=\"40\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−5</text><text x=\"74\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−4</text><text x=\"108\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−3</text><text x=\"142\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−2</text><text x=\"244\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"278\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">2</text><text x=\"312\" y=\"143\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">3</text><text x=\"219\" y=\"303\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−5</text><text x=\"219\" y=\"269\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−4</text><text x=\"219\" y=\"235\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−3</text><text x=\"219\" y=\"201\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">−2</text><text x=\"219\" y=\"99\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">1</text><text x=\"219\" y=\"31\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"11\" fill=\"#6b7280\">3</text><polygon points=\"108,162 176,196 142,264\" fill=\"#1f2937\" fill-opacity=\"0.06\"/><line x1=\"108\" y1=\"162\" x2=\"176\" y2=\"196\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"176\" y1=\"196\" x2=\"142\" y2=\"264\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"142\" y1=\"264\" x2=\"108\" y2=\"162\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"142\" y1=\"264\" x2=\"210\" y2=\"60\" stroke=\"#e11d48\" stroke-width=\"2\"/><line x1=\"142\" y1=\"264\" x2=\"176\" y2=\"264\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"176\" y1=\"264\" x2=\"176\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"176\" y1=\"162\" x2=\"210\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"210\" y1=\"162\" x2=\"210\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><circle cx=\"142\" cy=\"264\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"210\" cy=\"60\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"176\" cy=\"162\" r=\"4\" fill=\"#e11d48\"/><text x=\"97\" y=\"165\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"188\" y=\"203\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"132\" y=\"279\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"225\" y=\"61\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C₂</text><text x=\"143\" y=\"157\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">(−1, −1)</text></svg>",
+                "caption": "红点是 $CC_2$ 的中点。从 $C$ 到红点、从红点到 $C_2$，走法都是向右 $1$ 格、向上 $3$ 格。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "线段 $CC_2$ 和它的中点（对称中心）"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "dash",
+                    "label": "向右 $1$ 格、向上 $3$ 格"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1268,33 +2771,82 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "篮球的单价为 $60$ 元，足球的单价为 $50$ 元",
             "knowledge": [
-              { "name": "数量 = 总价 ÷ 单价", "content": "题目给出“用 $300$ 元买篮球的数量 = 用 $250$ 元买足球的数量”，直接用该等量关系列分式方程。" }
-            ],
-            "idea": "设足球单价为 $x$ 元（或设篮球单价为 $x$ 元），列出 $\\dfrac{300}{x + 10} = \\dfrac{250}{x}$ 求解并双重检验。",
-            "steps": [
               {
-                "title": "设未知数列分式方程",
-                "work": [
-                  "设足球的单价为 $x$ 元，则篮球的单价为 $(x + 10)$ 元",
-                  "由题意得：$\\dfrac{300}{x + 10} = \\dfrac{250}{x}$"
-                ],
-                "why": "两笔预算除以各自单价所得购买数量相等。"
-              },
-              {
-                "title": "解方程、双重检验并求篮球单价",
-                "work": [
-                  "两边同乘 $x(x + 10)$ 得：$300x = 250(x + 10)$",
-                  "化简得：$50x = 2500 \\Rightarrow x = 50$",
-                  "经检验，$x = 50$ 是原分式方程的解，且符合题意",
-                  "篮球单价：$x + 10 = 60$（元）",
-                  "答：篮球的单价为 $60$ 元，足球的单价为 $50$ 元。"
-                ],
-                "why": "算完别忘加 $10$ 得出篮球单价。"
+                "name": "数量、总价、单价的关系",
+                "content": "数量 $=$ 总价 $\\div$ 单价。题目说“数量相等”，就分别写出两个数量，用等号连起来。"
               }
             ],
-            "check": "带回原题核对：篮球比足球贵 $60 - 50 = 10$ 元 ✓；$300 \\div 60 = 5$ 个篮球，$250 \\div 50 = 5$ 个足球，数量相等 ✓！",
-            "pitfalls": ["忘写“经检验”丢步骤分；或把篮球和足球价格答反。"],
-            "summary": "分式方程应用题算完反代入文字核对数量，两秒确认完全无误。"
+            "idea": "设足球的单价为 $x$ 元，分别写出篮球和足球的数量，让它们相等。",
+            "steps": [
+              {
+                "title": "设未知数，列方程",
+                "work": [
+                  "设足球的单价为 $x$ 元，则篮球的单价为 $(x + 10)$ 元",
+                  "篮球的数量是 $\\dfrac{300}{x + 10}$ 个，足球的数量是 $\\dfrac{250}{x}$ 个（数量 $=$ 总价 $\\div$ 单价）",
+                  "由两个数量相等，得 $\\dfrac{300}{x + 10} = \\dfrac{250}{x}$"
+                ],
+                "why": "题目里有一句“数量相等”，方程就从这句话来。"
+              },
+              {
+                "title": "解方程",
+                "work": [
+                  "两边同乘 $x(x + 10)$，得 $300x = 250(x + 10)$",
+                  "去括号，得 $300x = 250x + 2500$",
+                  "移项，得 $300x - 250x = 2500$",
+                  "合并同类项，得 $50x = 2500$",
+                  "系数化为 $1$，得 $x = 50$"
+                ],
+                "why": "两边同乘两个分母的积，分母就都约掉了。"
+              },
+              {
+                "title": "检验并作答",
+                "work": [
+                  "当 $x = 50$ 时，$x(x + 10) = 50 \\times 60 = 3000 \\ne 0$",
+                  "$\\therefore x = 50$ 是原方程的解，单价是正数，符合题意",
+                  "篮球的单价：$x + 10 = 50 + 10 = 60$（元）",
+                  "答：篮球的单价为 $60$ 元，足球的单价为 $50$ 元。"
+                ],
+                "why": "$x$ 设的是足球的单价，还要加 $10$ 才是篮球的单价。"
+              }
+            ],
+            "check": "代回题目：$300 \\div 60 = 5$（个），$250 \\div 50 = 5$（个），数量相等；$60 - 50 = 10$（元），正好贵 $10$ 元。",
+            "pitfalls": [
+              "没有写检验。分式方程的应用题也要检验。",
+              "求出 $x = 50$ 后，把它当成篮球的单价。$x$ 设的是足球的单价。"
+            ],
+            "summary": "分式方程应用题：找出“相等”的那句话，两边分别写成分式；解完要检验，再答题目问的量。",
+            "keys": [
+              {
+                "q": "篮球的单价比足球的单价贵 10 元",
+                "m": "设足球单价为 $x$ 元，篮球单价就是 $(x + 10)$ 元。",
+                "at": [
+                  [
+                    1,
+                    "篮球的单价为 $(x + 10)$ 元"
+                  ]
+                ]
+              },
+              {
+                "q": "用 300 元购买的篮球数量与用 250 元购买的足球数量相等",
+                "m": "两个数量相等，就能列出方程。",
+                "at": [
+                  [
+                    1,
+                    "$\\dfrac{300}{x + 10} = \\dfrac{250}{x}$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求篮球和足球的单价",
+                "m": "两个单价都要答。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "篮球的单价为 $60$ 元，足球的单价为 $50$ 元"
+            ]
           }
         },
         {
@@ -1314,31 +2866,83 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "最多能购买 $30$ 个篮球",
             "knowledge": [
-              { "name": "不等式关键词翻译", "content": "“不超过” $\\iff \\le$；求解最大购买数量时注意未知数需取最大整数值。" }
+              {
+                "name": "列一元一次不等式",
+                "content": "“不超过”“至多”用 $\\le$，“不少于”“至少”用 $\\ge$。求个数时，结果要取整数。"
+              }
             ],
-            "idea": "设购买篮球 $m$ 个，则足球为 $(50 - m)$ 个，利用第(1)问单价列“总费用 $\\le 2800$”求解即可。",
+            "idea": "用 $m$ 表示总费用，让总费用小于或等于 $2800$ 元，解不等式得到 $m$ 的最大值。",
             "steps": [
               {
-                "title": "设未知数并列一元一次不等式",
+                "title": "设未知数，列不等式",
                 "work": [
                   "设购买篮球 $m$ 个，则购买足球 $(50 - m)$ 个",
-                  "由题意得：$60m + 50(50 - m) \\le 2800$"
+                  "篮球花 $60m$ 元，足球花 $50(50 - m)$ 元",
+                  "由总费用不超过 $2800$ 元，得 $60m + 50(50 - m) \\le 2800$"
                 ],
-                "why": "总费用 $=$ 篮球费用 $+$ 足球费用，且“不超过”取 $\\le$。"
+                "why": "“不超过”说明是不等关系，要列不等式，不是方程。"
               },
               {
                 "title": "解不等式并作答",
                 "work": [
-                  "$60m + 2500 - 50m \\le 2800$",
-                  "$10m \\le 300 \\Rightarrow m \\le 30$",
+                  "去括号，得 $60m + 2500 - 50m \\le 2800$",
+                  "移项，得 $60m - 50m \\le 2800 - 2500$",
+                  "合并同类项，得 $10m \\le 300$",
+                  "两边同除以 $10$，得 $m \\le 30$",
+                  "$\\because m$ 是整数，$\\therefore m$ 最大取 $30$",
                   "答：最多能购买 $30$ 个篮球。"
                 ],
-                "why": "$30$ 恰好为整数，即为最大可购买数量。"
+                "why": "$m \\le 30$ 包括 $30$，所以最大就是 $30$。"
               }
             ],
-            "check": "校验边界：买 $30$ 个篮球、$20$ 个足球总费用 $= 30 \\times 60 + 20 \\times 50 = 1800 + 1000 = 2800$ 元（刚好不超预算）；若买 $31$ 个则需 $2810$ 元超支 ✓！",
-            "pitfalls": ["把“不超过”误列成 $<$ 导致多减 $1$ 错答 $29$ 个。"],
-            "summary": "算术鸡兔同笼亦可两秒秒验：全买足球花 $2500$ 元，余 $300$ 元每换一个篮球多花 $10$ 元，最多换 $300 \\div 10 = 30$ 个！"
+            "check": "买 $30$ 个篮球、$20$ 个足球：$60 \\times 30 + 50 \\times 20 = 2800$（元），刚好够。买 $31$ 个篮球、$19$ 个足球：$60 \\times 31 + 50 \\times 19 = 2810$（元），超过了。",
+            "pitfalls": [
+              "把“不超过”写成 $<$，得到 $m < 30$，答成 $29$ 个。"
+            ],
+            "summary": "看到“不超过”“最多”，设未知数列不等式，再取符合条件的最大整数。",
+            "keys": [
+              {
+                "q": "购买篮球和足球共 50 个",
+                "m": "设买篮球 $m$ 个，足球就是 $(50 - m)$ 个。",
+                "at": [
+                  [
+                    1,
+                    "购买足球 $(50 - m)$ 个"
+                  ]
+                ]
+              },
+              {
+                "q": "总费用不超过 2800 元",
+                "m": "“不超过”就是小于或等于，用 $\\le$。",
+                "at": [
+                  [
+                    1,
+                    "$60m + 50(50 - m) \\le 2800$"
+                  ]
+                ]
+              },
+              {
+                "q": "篮球的单价为 $60$ 元，足球的单价为 $50$ 元",
+                "src": "第 (1) 问的结论",
+                "m": "用单价乘个数，算出买两种球各花多少钱。",
+                "at": [
+                  [
+                    1,
+                    "篮球花 $60m$ 元，足球花 $50(50 - m)$ 元"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "最多能购买多少个篮球",
+                "m": "求 $m$ 能取的最大整数。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore m$ 最大取 $30$"
+            ]
           }
         },
         {
@@ -1358,23 +2962,56 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(x + y)(a + x - y)$",
             "knowledge": [
-              { "name": "四项式“二二分组”法", "content": "两两分组后分别提公因式或用平方差，使两组产生共同因式，再整体提取公因式。" }
-            ],
-            "idea": "把含 $a$ 的前两项分为一组，把构成平方差的后两项分为一组，两组都将出现公共因式 $(x + y)$。",
-            "steps": [
               {
-                "title": "二二分组并二次提公因式",
-                "work": [
-                  "$ax + ay + x^2 - y^2 = (ax + ay) + (x^2 - y^2)$",
-                  "$= a(x + y) + (x + y)(x - y)$",
-                  "$= (x + y)(a + x - y)$"
-                ],
-                "why": "两组提取 $(x + y)$ 后剩 $a + (x - y) = a + x - y$。"
+                "name": "分组分解法（两项一组）",
+                "content": "四项没有共同的公因式时，把它们两项一组分开，每组分别分解；如果两组出现相同的因式，再把它提出来。"
               }
             ],
-            "check": "展开验算：$(x + y)(a + x - y) = ax + x^2 - xy + ay + xy - y^2 = ax + ay + x^2 - y^2$ ✓。",
-            "pitfalls": ["分组错误把 $ax$ 与 $x^2$ 配对得 $x(a + x) + y(a - y)$ 走入死胡同。"],
-            "summary": "四项式见到“无交叉项的 $x^2 - y^2$”，十有八九二二分组！"
+            "idea": "把前两项分成一组，后两项分成一组，分别分解，再提相同的因式。",
+            "steps": [
+              {
+                "title": "分组，分别分解，再提公因式",
+                "work": [
+                  "$ax + ay + x^2 - y^2$",
+                  "$= (ax + ay) + (x^2 - y^2)$（前两项一组，后两项一组）",
+                  "$= a(x + y) + (x + y)(x - y)$（前一组提 $a$，后一组用平方差公式）",
+                  "$= (x + y)[a + (x - y)]$（两部分都有 $x + y$，提出来）",
+                  "$= (x + y)(a + x - y)$"
+                ],
+                "why": "$x^2 - y^2$ 分解后有 $x + y$，$ax + ay$ 提出 $a$ 后也有 $x + y$，所以这样分组。"
+              }
+            ],
+            "check": "乘开：$(x + y)(a + x - y) = ax + x^2 - xy + ay + xy - y^2 = ax + ay + x^2 - y^2$，和原式一样。",
+            "pitfalls": [
+              "做到 $a(x + y) + (x + y)(x - y)$ 就停下。这时最后一步还是相加，不是因式分解，要再提出 $x + y$。"
+            ],
+            "summary": "四项的式子先试着两项一组，看分解后两组有没有相同的因式。",
+            "keys": [
+              {
+                "q": "分组分解法",
+                "m": "先把项分成几组，每组分别分解，再看各组之间有没有公因式。",
+                "at": [
+                  [
+                    1,
+                    "$= (ax + ay) + (x^2 - y^2)$"
+                  ]
+                ]
+              },
+              {
+                "q": "ax + ay + x² - y²",
+                "m": "前两项都有 $a$，后两项是平方差，两组分解后都有 $x + y$。",
+                "at": [
+                  [
+                    1,
+                    "$= a(x + y) + (x + y)(x - y)$"
+                  ]
+                ]
+              }
+            ],
+            "end": [
+              1,
+              "$= (x + y)(a + x - y)$"
+            ]
           }
         },
         {
@@ -1394,23 +3031,54 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(a - 2 + b)(a - 2 - b)$（或 $(a + b - 2)(a - b - 2)$）",
             "knowledge": [
-              { "name": "四项式“三一分组”法", "content": "将其中三项凑成完全平方式，再与第四项（平方项）利用平方差公式继续分解。" }
-            ],
-            "idea": "把 $a^2, -4a, +4$ 聚成一组化为 $(a - 2)^2$，再减去 $b^2$ 用平方差公式。",
-            "steps": [
               {
-                "title": "重新分组并套用公式",
-                "work": [
-                  "$a^2 - b^2 - 4a + 4 = (a^2 - 4a + 4) - b^2$",
-                  "$= (a - 2)^2 - b^2$",
-                  "$= (a - 2 + b)(a - 2 - b)$"
-                ],
-                "why": "完全平方与平方差公式接力分解彻底。"
+                "name": "分组分解法（三项一组）",
+                "content": "四项中有三项能组成完全平方，就把这三项放一组写成平方，再和剩下的一项用平方差公式。"
               }
             ],
-            "check": "展开验算：$[(a - 2) + b][(a - 2) - b] = (a - 2)^2 - b^2 = a^2 - 4a + 4 - b^2$ ✓。",
-            "pitfalls": ["把 $(a - 2)^2 - b^2$ 错分解成 $(a - 2 + b)(a + 2 - b)$ 乱变括号内符号。"],
-            "summary": "四项式见到一次项 $-4a$ 必想“三一分组”凑完全平方！"
+            "idea": "像题目里的例子那样，先凑出一个完全平方，再用平方差公式。",
+            "steps": [
+              {
+                "title": "重新分组，凑完全平方",
+                "work": [
+                  "$a^2 - b^2 - 4a + 4$",
+                  "$= (a^2 - 4a + 4) - b^2$（把含 $a$ 的项和 $4$ 放在一组）",
+                  "$= (a - 2)^2 - b^2$（完全平方公式）"
+                ],
+                "why": "式子里有 $-4a$ 和 $4$，和 $a^2$ 放在一起正好是 $(a - 2)^2$。"
+              },
+              {
+                "title": "用平方差公式",
+                "work": [
+                  "$(a - 2)^2 - b^2$",
+                  "$= [(a - 2) + b][(a - 2) - b]$（平方差公式，把 $a - 2$ 看成一个整体）",
+                  "$= (a - 2 + b)(a - 2 - b)$"
+                ],
+                "why": "现在只有两项，都是平方，中间是减号。"
+              }
+            ],
+            "check": "取 $a = 5$、$b = 1$：原式 $= 25 - 1 - 20 + 4 = 8$；结果 $(5 - 2 + 1)(5 - 2 - 1) = 4 \\times 2 = 8$，两个值一样。",
+            "pitfalls": [
+              "按前两项一组、后两项一组来分，得到 $(a + b)(a - b) - 4(a - 1)$，两部分没有相同的因式，做不下去。这时要换一种分组。"
+            ],
+            "summary": "四项的式子两项一组做不下去，就找三项凑完全平方，再用平方差公式。",
+            "keys": [
+              {
+                "q": "a² - b² - 4a + 4",
+                "m": "$a^2$、$-4a$、$4$ 这三项放在一起是完全平方，$-b^2$ 单独留下。",
+                "at": [
+                  [
+                    1,
+                    "$= (a^2 - 4a + 4) - b^2$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$= (a - 2 + b)(a - 2 - b)$"
+            ]
           }
         },
         {
@@ -1430,34 +3098,78 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\triangle ABC$ 是等腰三角形",
             "knowledge": [
-              { "name": "因式分解判三角形形状", "content": "将三边关系式化为因式乘积等于 $0$ 的形式，再结合边长正数性及“两边之和大于第三边”判定恒正因式，锁定等边关系。" }
-            ],
-            "idea": "把含 $a, b$ 的二次三项式凑成 $(a - b)^2$，含 $c$ 的两项提公因式 $c(a - b)$，再提公因式 $(a - b)$，最后用 $a + c > b$ 排掉 $(a - b + c) = 0$。",
-            "steps": [
               {
-                "title": "分组因式分解",
-                "work": [
-                  "$a^2 + b^2 + ac - bc - 2ab = 0$",
-                  "$(a^2 - 2ab + b^2) + (ac - bc) = 0$",
-                  "$(a - b)^2 + c(a - b) = 0$",
-                  "$(a - b)(a - b + c) = 0$"
-                ],
-                "why": "“三二分组”后公共因式 $(a - b)$ 水到渠成。"
+                "name": "乘积等于 0",
+                "content": "几个式子相乘等于 $0$，其中至少有一个等于 $0$。"
               },
               {
-                "title": "结合三角形三边关系判定形状",
-                "work": [
-                  "$\\because a, b, c$ 是 $\\triangle ABC$ 的三边长，$\\therefore a + c > b$",
-                  "$\\therefore a - b + c > 0$（即 $a - b + c \\ne 0$）",
-                  "$\\therefore a - b = 0$，即 $a = b$",
-                  "$\\therefore \\triangle ABC$ 是等腰三角形"
-                ],
-                "why": "由两因式积为 $0$ 且其一严格大于 $0$，必得另一因式为 $0$。"
+                "name": "三角形的三边关系",
+                "content": "三角形任意两边之和大于第三边。用它可以说明某个式子不可能等于 $0$。"
               }
             ],
-            "check": "代特例验证：取等腰三角形 $a = b = 5, c = 6$，代入左边 $25 + 25 + 30 - 30 - 50 = 0$ ✓！",
-            "pitfalls": ["漏写“由三角形两边之和大于第三边得 $a - b + c > 0$”而导致推理不严密扣分；或误以为能推出等边三角形。"],
-            "summary": "五项式含 $-2ab$ 先锁 $(a - b)^2$，分解出 $(a - b)(a - b + c) = 0$ 后牢记祭出“三角形三边关系”封口！"
+            "idea": "先把左边分解因式，再用三边关系说明其中一个因式不等于 $0$，那么另一个因式等于 $0$。",
+            "steps": [
+              {
+                "title": "把左边分解因式",
+                "work": [
+                  "$\\because a^2 + b^2 + ac - bc - 2ab = 0$",
+                  "$\\therefore (a^2 - 2ab + b^2) + (ac - bc) = 0$（把 $a^2$、$-2ab$、$b^2$ 放在一组，$ac$、$-bc$ 放在一组）",
+                  "$\\therefore (a - b)^2 + c(a - b) = 0$（前一组用完全平方公式，后一组提 $c$）",
+                  "$\\therefore (a - b)(a - b + c) = 0$（提公因式 $a - b$）"
+                ],
+                "why": "式子里有 $a^2$、$b^2$ 和 $-2ab$，正好能凑成 $(a - b)^2$。"
+              },
+              {
+                "title": "用三边关系判断形状",
+                "work": [
+                  "$\\because a$、$b$、$c$ 是 $\\triangle ABC$ 三边的边长",
+                  "$\\therefore a + c > b$（三角形两边之和大于第三边）",
+                  "$\\therefore a - b + c > 0$，不等于 $0$",
+                  "$\\because (a - b)(a - b + c) = 0$，$\\therefore a - b = 0$",
+                  "$\\therefore a = b$",
+                  "$\\therefore \\triangle ABC$ 是等腰三角形（有两边相等的三角形是等腰三角形）"
+                ],
+                "why": "两个因式中有一个不等于 $0$，等于 $0$ 的就只能是另一个。"
+              }
+            ],
+            "check": "取一个等腰三角形试试：$a = b = 5$，$c = 6$，$25 + 25 + 30 - 30 - 50 = 0$，满足题目的等式。",
+            "pitfalls": [
+              "没有说明 $a - b + c$ 不等于 $0$，直接写 $a = b$，理由不完整。",
+              "写成等边三角形。这里只得到 $a = b$，不知道 $c$ 和它们是否相等。"
+            ],
+            "summary": "由三边的等式判断三角形的形状：先分解成乘积等于 $0$，再用三边关系去掉不可能等于 $0$ 的因式。",
+            "keys": [
+              {
+                "q": "a² + b² + ac - bc - 2ab = 0",
+                "m": "左边能分解成两个式子相乘。乘积等于 $0$，至少有一个式子等于 $0$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because a^2 + b^2 + ac - bc - 2ab = 0$"
+                  ]
+                ]
+              },
+              {
+                "q": "a，b，c 分别是 △ABC 三边的边长",
+                "m": "三角形两边之和大于第三边，所以 $a + c > b$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because a$、$b$、$c$ 是 $\\triangle ABC$ 三边的边长"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "判断 △ABC 的形状",
+                "m": "看能不能推出有两条边相等。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore \\triangle ABC$ 是等腰三角形"
+            ]
           }
         },
         {
@@ -1478,22 +3190,68 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$C(0, 1)$，$D(-1, 0)$",
             "knowledge": [
-              { "name": "一次函数与坐标轴交点", "content": "直线 $y = kx + b$ 与 $y$ 轴交于 $(0, b)$，与 $x$ 轴交于 $\\left(-\\dfrac{b}{k}, 0\\right)$。" }
-            ],
-            "idea": "对照图 1 确认 $C$ 在 $y$ 轴上、$D$ 在 $x$ 轴上，分别令 $x = 0$ 与 $y = 0$ 求解。",
-            "steps": [
               {
-                "title": "分别令 x = 0、y = 0 求交点",
-                "work": [
-                  "由图 1 知点 $C$ 在 $y$ 轴上，令 $x = 0$ 得 $y = 1$，$\\therefore C(0, 1)$",
-                  "点 $D$ 在 $x$ 轴上，令 $y = 0$ 得 $x + 1 = 0 \\Rightarrow x = -1$，$\\therefore D(-1, 0)$"
-                ],
-                "why": "注意严格对应图中标注的点 $C$ 与点 $D$。"
+                "name": "一次函数图象与坐标轴的交点",
+                "content": "$y$ 轴上的点横坐标是 $0$，$x$ 轴上的点纵坐标是 $0$。求与 $y$ 轴的交点，令 $x = 0$；求与 $x$ 轴的交点，令 $y = 0$。"
               }
             ],
-            "check": "由 $C(0, 1), D(-1, 0)$ 得 $OC = OD = 1$，故 $\\triangle COD$ 是等腰直角三角形，直线 $l$ 与 $x$ 轴正方向夹角确为 $45^\\circ$，与第(2)问完全衔接 ✓！",
-            "pitfalls": ["未看图 1 误把 $C$ 当成 $x$ 轴交点写成 $C(-1, 0), D(0, 1)$。"],
-            "summary": "先看图确认字母在哪个轴上，再代 $0$ 求解，两分稳收。"
+            "idea": "先看图 1 分清 $C$、$D$ 各在哪条轴上，再分别代入 $0$。",
+            "steps": [
+              {
+                "title": "分别令 x = 0、y = 0",
+                "work": [
+                  "点 $C$ 在 $y$ 轴上，令 $x = 0$，得 $y = 0 + 1 = 1$",
+                  "$\\therefore C(0, 1)$",
+                  "点 $D$ 在 $x$ 轴上，令 $y = 0$，得 $0 = x + 1$，解得 $x = -1$",
+                  "$\\therefore D(-1, 0)$"
+                ],
+                "why": "坐标轴上的点有一个坐标是 $0$，代入直线的解析式就能求出另一个坐标。"
+              }
+            ],
+            "check": "看图 1：点 $C$ 在原点上方，点 $D$ 在原点左边，和求出的坐标相符。",
+            "pitfalls": [
+              "没有看图，把 $C$、$D$ 弄反，写成 $C(-1, 0)$、$D(0, 1)$。"
+            ],
+            "summary": "求直线与坐标轴的交点：与 $y$ 轴相交令 $x = 0$，与 $x$ 轴相交令 $y = 0$。",
+            "keys": [
+              {
+                "q": "直线 l：y = x + 1",
+                "m": "把 $x = 0$ 或 $y = 0$ 代入，就能求出和坐标轴的交点。",
+                "at": [
+                  [
+                    1,
+                    "$y = 0 + 1 = 1$"
+                  ],
+                  [
+                    1,
+                    "$0 = x + 1$"
+                  ]
+                ]
+              },
+              {
+                "q": "直线 l 与坐标轴分别交于点 C，D 两点",
+                "m": "看图 1：$C$ 在 $y$ 轴上，$D$ 在 $x$ 轴上。",
+                "at": [
+                  [
+                    1,
+                    "点 $C$ 在 $y$ 轴上"
+                  ],
+                  [
+                    1,
+                    "点 $D$ 在 $x$ 轴上"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 C、D 两点的坐标",
+                "m": "两个点都要写出坐标。"
+              }
+            ],
+            "end": [
+              1,
+              "$\\therefore D(-1, 0)$"
+            ]
           }
         },
         {
@@ -1515,34 +3273,143 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\sqrt{2} \\le t \\le 4\\sqrt{2}$",
             "knowledge": [
-              { "name": "沿倾角 45° 直线平移的坐标变换", "content": "沿 $y = x + 1$ 正方向（右上）平移 $t$ 单位：$(x, y) \\mapsto \\left(x + \\dfrac{\\sqrt{2}}{2}t, y + \\dfrac{\\sqrt{2}}{2}t\\right)$；沿反方向（左下）平移 $t$ 单位：$(x, y) \\mapsto \\left(x - \\dfrac{\\sqrt{2}}{2}t, y - \\dfrac{\\sqrt{2}}{2}t\\right)$。" },
-              { "name": "线段与 y 轴相交的充要条件", "content": "线段两端点横坐标满足 $x_1 \\le 0 \\le x_2$（含端点在 $y$ 轴上的临界情形）。" }
-            ],
-            "idea": "先排除向右上平移（永远在 $y$ 轴右侧无交点），再写出向左下平移 $t$ 单位后 $A', B'$ 的横坐标，分别令 $x_{B'} = 0$ 和 $x_{A'} = 0$ 锁定两个临界值 $t = \\sqrt{2}$ 与 $t = 4\\sqrt{2}$。",
-            "steps": [
               {
-                "title": "判定平移方向并写出 A'、B' 坐标",
-                "work": [
-                  "$\\because A(4, 0), B(1, 3)$ 均在 $y$ 轴右侧，若沿直线 $l$ 同向（右上）平移，则 $x_{A'} > 4 > 0, x_{B'} > 1 > 0$，与 $y$ 轴无交点",
-                  "$\\therefore$ 需沿直线 $l$ 反方向（左下方）平移距离 $t$",
-                  "此时 $A'\\left(4 - \\dfrac{\\sqrt{2}}{2}t, -\\dfrac{\\sqrt{2}}{2}t\\right)$，$B'\\left(1 - \\dfrac{\\sqrt{2}}{2}t, 3 - \\dfrac{\\sqrt{2}}{2}t\\right)$"
-                ],
-                "why": "由题干给出的 1 个单位平移 $\\dfrac{\\sqrt{2}}{2}$，反向平移 $t$ 单位即横纵坐标均减 $\\dfrac{\\sqrt{2}}{2}t$。"
+                "name": "沿直线 l 平移时坐标的变化",
+                "content": "沿直线 $y = x + 1$ 向右上平移 $t$ 个单位，横、纵坐标都加 $\\dfrac{\\sqrt{2}}{2}t$；向左下平移 $t$ 个单位，横、纵坐标都减 $\\dfrac{\\sqrt{2}}{2}t$。"
               },
               {
-                "title": "由线段与 y 轴有交点求 t 的取值范围",
-                "work": [
-                  "当点 $B'$ 落在 $y$ 轴上时，$1 - \\dfrac{\\sqrt{2}}{2}t = 0 \\Rightarrow t = \\sqrt{2}$",
-                  "当点 $A'$ 落在 $y$ 轴上时，$4 - \\dfrac{\\sqrt{2}}{2}t = 0 \\Rightarrow t = 4\\sqrt{2}$",
-                  "线段 $A'B'$ 与 $y$ 轴有交点 $\\iff 1 - \\dfrac{\\sqrt{2}}{2}t \\le 0 \\le 4 - \\dfrac{\\sqrt{2}}{2}t$",
-                  "解得 $\\sqrt{2} \\le t \\le 4\\sqrt{2}$"
-                ],
-                "why": "两临界值之间（含端点）线段 $A'B'$ 横跨 $y$ 轴，必与 $y$ 轴有唯一交点。"
+                "name": "线段与 y 轴有交点",
+                "content": "线段的两个端点分别在 $y$ 轴两侧，或有端点在 $y$ 轴上时，线段与 $y$ 轴有交点。"
               }
             ],
-            "check": "代入检验：$t = \\sqrt{2}$ 时 $B'(0, 2)$ 在 $y$ 轴上，$A'(3, -1)$；$t = 4\\sqrt{2}$ 时 $A'(0, -4)$ 在 $y$ 轴上，$B'(-3, -1)$；取中间值 $t = 2\\sqrt{2}$ 时 $B'(-1, 1), A'(2, -2)$ 线段过原点 $(0, 0)$ 与 $y$ 轴相交 ✓！",
-            "pitfalls": ["忘写等号错答 $\\sqrt{2} < t < 4\\sqrt{2}$；或把 $\\dfrac{\\sqrt{2}}{2}t = 1$ 解错成 $t = \\dfrac{\\sqrt{2}}{2}$。"],
-            "summary": "线段与 $y$ 轴相交，只算两头端点过 $y$ 轴的临界值并取闭区间即可！"
+            "idea": "先判断往哪个方向平移才会碰到 $y$ 轴，再求点 $B'$ 和点 $A'$ 到达 $y$ 轴时的 $t$。",
+            "steps": [
+              {
+                "title": "排除向右上平移",
+                "work": [
+                  "$A(4, 0)$，$B(1, 3)$ 都在 $y$ 轴右侧",
+                  "向右上平移 $t$ 个单位后，点 $A'$ 的横坐标是 $4 + \\dfrac{\\sqrt{2}}{2}t$，点 $B'$ 的横坐标是 $1 + \\dfrac{\\sqrt{2}}{2}t$",
+                  "$\\because t > 0$，$\\therefore$ 这两个横坐标都大于 $0$，线段 $A'B'$ 全在 $y$ 轴右侧，与 $y$ 轴没有交点",
+                  "$\\therefore$ 只能向左下平移"
+                ],
+                "why": "题目说方向可以是“同向或反向”，两个方向都要想到，再去掉不可能的。"
+              },
+              {
+                "title": "写出向左下平移后的横坐标",
+                "work": [
+                  "向左下平移 $t$ 个单位，横坐标减少 $\\dfrac{\\sqrt{2}}{2}t$",
+                  "点 $A'$ 的横坐标是 $4 - \\dfrac{\\sqrt{2}}{2}t$",
+                  "点 $B'$ 的横坐标是 $1 - \\dfrac{\\sqrt{2}}{2}t$",
+                  "点 $B'$ 的横坐标总比点 $A'$ 的小，$\\therefore$ 点 $B'$ 先到 $y$ 轴，点 $A'$ 后到 $y$ 轴"
+                ],
+                "why": "有没有碰到 $y$ 轴，只和横坐标有关，所以不用管纵坐标。"
+              },
+              {
+                "title": "求两个端点到达 y 轴时的 t",
+                "work": [
+                  "点 $B'$ 刚到 $y$ 轴时（图中红色线段）：$1 - \\dfrac{\\sqrt{2}}{2}t = 0$",
+                  "解得 $t = \\dfrac{2}{\\sqrt{2}} = \\sqrt{2}$",
+                  "点 $A'$ 刚到 $y$ 轴时（图中蓝色线段）：$4 - \\dfrac{\\sqrt{2}}{2}t = 0$",
+                  "解得 $t = \\dfrac{8}{\\sqrt{2}} = 4\\sqrt{2}$",
+                  "从点 $B'$ 到 $y$ 轴开始，到点 $A'$ 到 $y$ 轴为止，线段 $A'B'$ 都与 $y$ 轴有交点；端点在 $y$ 轴上也算有交点",
+                  "$\\therefore \\sqrt{2} \\le t \\le 4\\sqrt{2}$"
+                ],
+                "why": "线段是慢慢移过 $y$ 轴的，只要找到“刚碰到”和“快离开”两个位置。"
+              }
+            ],
+            "check": "取 $t = 2\\sqrt{2}$（在范围内）：$\\dfrac{\\sqrt{2}}{2}t = 2$，点 $A'$ 的横坐标是 $4 - 2 = 2$，点 $B'$ 的横坐标是 $1 - 2 = -1$，一个在右、一个在左，线段与 $y$ 轴有交点。取 $t = 5\\sqrt{2}$（在范围外）：横坐标是 $4 - 5 = -1$ 和 $1 - 5 = -4$，都在左侧，没有交点。",
+            "pitfalls": [
+              "漏写等号，写成 $\\sqrt{2} < t < 4\\sqrt{2}$。端点落在 $y$ 轴上时，也有交点。"
+            ],
+            "summary": "线段平移后与坐标轴有交点：求出两个端点到达这条轴的时刻，取它们之间的范围，两头包括在内。",
+            "keys": [
+              {
+                "q": "$A(4, 0)$，$B(1, 3)$",
+                "src": "大题干",
+                "m": "线段 $AB$ 开始时全在 $y$ 轴右侧。",
+                "at": [
+                  [
+                    1,
+                    "$A(4, 0)$，$B(1, 3)$"
+                  ]
+                ]
+              },
+              {
+                "q": "平移 1 个单位时，该点横、纵坐标均增加 √2/2 个单位",
+                "m": "平移 $t$ 个单位，横坐标就改变 $\\dfrac{\\sqrt{2}}{2}t$。",
+                "at": [
+                  [
+                    1,
+                    "$4 + \\dfrac{\\sqrt{2}}{2}t$"
+                  ],
+                  [
+                    2,
+                    "横坐标减少 $\\dfrac{\\sqrt{2}}{2}t$"
+                  ]
+                ]
+              },
+              {
+                "q": "平移方向与直线 l 同向或反向",
+                "m": "向右上、向左下两个方向都要考虑。",
+                "at": [
+                  [
+                    1,
+                    "向右上平移"
+                  ],
+                  [
+                    2,
+                    "向左下平移"
+                  ]
+                ]
+              },
+              {
+                "q": "线段 A'B' 与 y 轴有交点",
+                "m": "$y$ 轴上的点横坐标是 $0$，所以盯住点 $A'$、$B'$ 的横坐标什么时候等于 $0$。",
+                "at": [
+                  [
+                    3,
+                    "点 $B'$ 刚到 $y$ 轴时"
+                  ],
+                  [
+                    3,
+                    "点 $A'$ 刚到 $y$ 轴时"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 t 的取值范围",
+                "m": "找出刚开始有交点和最后有交点的两个时刻。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore \\sqrt{2} \\le t \\le 4\\sqrt{2}$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"289,228 175,114 61,228 175,342\" fill=\"#16a34a\" fill-opacity=\"0.13\"/><line x1=\"11.6\" y1=\"190\" x2=\"380.2\" y2=\"190\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M380.2 190 L371.2 194 L371.2 186 Z\" fill=\"#1f2937\"/><line x1=\"175\" y1=\"387.6\" x2=\"175\" y2=\"11.4\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M175 11.4 L179 20.4 L171 20.4 Z\" fill=\"#1f2937\"/><text x=\"378.2\" y=\"209\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"187\" y=\"20.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"186\" y=\"207\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><line x1=\"15.4\" y1=\"311.6\" x2=\"300.4\" y2=\"26.6\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"310.4\" y=\"33.6\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">l</text><line x1=\"327\" y1=\"190\" x2=\"213\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"289\" y1=\"228\" x2=\"175\" y2=\"114\" stroke=\"#e11d48\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"342\" x2=\"61\" y2=\"228\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"213\" y1=\"76\" x2=\"179.6\" y2=\"109.4\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><path d=\"M179.6 109.4 L183.1 100.2 L188.8 105.9 Z\" fill=\"#9ca3af\"/><line x1=\"327\" y1=\"190\" x2=\"293.6\" y2=\"223.4\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><path d=\"M293.6 223.4 L297.1 214.2 L302.8 219.9 Z\" fill=\"#9ca3af\"/><circle cx=\"327\" cy=\"190\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"213\" cy=\"76\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"289\" cy=\"228\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"175\" cy=\"114\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"175\" cy=\"342\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"61\" cy=\"228\" r=\"3\" fill=\"#2563eb\"/><text x=\"333\" y=\"183\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"225\" y=\"75\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"302\" y=\"241\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A'</text><text x=\"161\" y=\"113\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">B'</text><text x=\"190\" y=\"353\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">A'</text><text x=\"51\" y=\"247\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">B'</text><text x=\"303\" y=\"259\" text-anchor=\"start\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">t = √2</text><text x=\"209\" y=\"353\" text-anchor=\"start\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">t = 4√2</text></svg>",
+                "caption": "线段 $AB$ 往左下平移。从红色位置到蓝色位置，线段 $A'B'$ 都与 $y$ 轴有交点。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "点 $B'$ 刚到 $y$ 轴，$t = \\sqrt{2}$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "点 $A'$ 刚到 $y$ 轴，$t = 4\\sqrt{2}$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$A'B'$ 与 $y$ 轴有交点时扫过的地方"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1561,47 +3428,169 @@ window.JINAN_PAPERS.push({
             "vocab": ["造桥选址模型", "将军饮马模型", "关于45°直线对称", "原卷印错勘误"]
           },
           "solution": {
-            "answer": "存在；按原卷图 4（及考场勘误）四边形 $OMNA$ 周长的最小值为 $4 + \\sqrt{2} + 2\\sqrt{5}$",
+            "answer": "存在，四边形 $OMNA$ 周长的最小值为 $4 + \\sqrt{2} + 2\\sqrt{5}$",
             "knowledge": [
-              { "name": "“造桥选址”平移法", "content": "定长动线段 $MN$ 在定直线 $l$ 上滑动求 $OM + NA$ 最值，将定点 $A$ 沿向量 $\\overrightarrow{NM}$ 平移得 $A_1$，构造平行四边形转化 $NA = MA_1$，化双动点为单动点 $M$。" },
-              { "name": "关于倾角 45° 直线 y = x + 1 的对称捷径", "content": "点 $(x, y)$ 关于直线 $y = x + 1$ 对称的点为 $(y - 1, x + 1)$；特别地，原点 $O(0, 0)$ 的对称点就是 $O'(-1, 1)$！" }
-            ],
-            "idea": "先厘清原卷文字误印（图 4 标示的是四边形 $OMNA$，非 $OMNB$）；再按“拆定边 $(OA + MN = 4 + \\sqrt{2})$ → 沿 $\\overrightarrow{NM}$ 平移 $A$ 得 $A_1(3, -1)$ → 作对称点 $A_2(-2, 4)$（或 $O'(-1, 1)$）连线段求最值 $2\\sqrt{5}$”三步严密求解。",
-            "steps": [
               {
-                "title": "说明原卷排版勘误并拆解四边形 OMNA 周长",
-                "work": [
-                  "【勘误说明】原卷题干误将动点 $M, N$ 印为 $P, Q$，并将“四边形 $OMNA$”误印为“四边形 $OMNB$”；结合图 4 明确标示的顶点 $O, M, N, A$（无点 $B$）及考场勘误，实际所求为四边形 $OMNA$ 的最小周长",
-                  "$C_{\\text{四边形}OMNA} = OM + MN + NA + OA$",
-                  "其中 $OA = 4$，$MN = \\sqrt{2}$ 为定值，故只需求 $OM + NA$ 的最小值"
-                ],
-                "why": "若字面按 $B(1, 3)$ 计算，$O, B$ 分居 $l$ 两侧，平移后交点使边 $MN$ 与 $OB$ 自交，确证题意为四边形 $OMNA$。"
+                "name": "平行四边形的判定和性质",
+                "content": "一组对边平行且相等的四边形是平行四边形；平行四边形的对边相等。用它可以把一条线段换到另一个位置。"
               },
               {
-                "title": "“造桥选址”平移 A 至 A₁，转化 NA = MA₁",
-                "work": [
-                  "由第(2)问，沿直线 $l$ 反方向（射线 $NM$ 方向）平移 $\\sqrt{2}$ 个单位，横、纵坐标均减少 $\\dfrac{\\sqrt{2}}{2} \\times \\sqrt{2} = 1$ 个单位",
-                  "将点 $A(4, 0)$ 向左平移 $1$ 个单位、向下平移 $1$ 个单位得点 $A_1(3, -1)$，连接 $MA_1$",
-                  "则 $AA_1 \\parallel MN$ 且 $AA_1 = MN = \\sqrt{2}$，四边形 $MNAA_1$ 为平行四边形，$\\therefore NA = MA_1$",
-                  "$\\therefore OM + NA = OM + MA_1$"
-                ],
-                "why": "把两个联动动点 $M, N$ 成功归约到单个动点 $M$ 上。"
-              },
-              {
-                "title": "“将军饮马”作对称点求 (OM + MA₁) 最小值并汇总周长",
-                "work": [
-                  "作点 $A_1(3, -1)$ 关于直线 $l: y = x + 1$ 的对称点 $A_2$（过 $A_1$ 作垂直于 $l$ 的直线 $y = -x + 2$，与 $l$ 交于中点 $\\left(\\dfrac{1}{2}, \\dfrac{3}{2}\\right)$）",
-                  "由中点坐标公式得 $A_2(-2, 4)$，且 $MA_1 = MA_2$",
-                  "$\\therefore OM + MA_1 = OM + MA_2 \\ge OA_2$（当 $O, M, A_2$ 共线时取等号）",
-                  "$OA_2 = \\sqrt{(-2 - 0)^2 + (4 - 0)^2} = \\sqrt{20} = 2\\sqrt{5}$",
-                  "$\\therefore$ 四边形 $OMNA$ 周长的最小值为 $4 + \\sqrt{2} + 2\\sqrt{5}$"
-                ],
-                "why": "另法：直接作 $O(0, 0)$ 关于 $y = x + 1$ 的对称点 $O'(-1, 1)$，得 $O'A_1 = \\sqrt{(3 + 1)^2 + (-1 - 1)^2} = 2\\sqrt{5}$，更快捷！"
+                "name": "两点之间，线段最短",
+                "content": "求 $OM + MA_1$ 这样的和的最小值时，如果两个定点在直线同侧，先作其中一个点关于直线的对称点，再连成一条线段。"
               }
             ],
-            "check": "直接求出取等点坐标验算：直线 $OA_2: y = -2x$ 与 $y = x + 1$ 交于 $M\\left(-\\dfrac{1}{3}, \\dfrac{2}{3}\\right)$，$N\\left(\\dfrac{2}{3}, \\dfrac{5}{3}\\right)$；算得 $OM = \\dfrac{\\sqrt{5}}{3}$，$NA = \\sqrt{\\left(\\dfrac{10}{3}\\right)^2 + \\left(\\dfrac{5}{3}\\right)^2} = \\dfrac{5\\sqrt{5}}{3}$，相加 $OM + NA = \\dfrac{6\\sqrt{5}}{3} = 2\\sqrt{5}$，且 $O, M, N, A$ 严格构成凸四边形 ✓！",
-            "pitfalls": ["算出折线最短值 $2\\sqrt{5}$ 后忘记加上定边 $OA = 4$ 和 $MN = \\sqrt{2}$；或把沿 $NM$ 平移 $\\sqrt{2}$ 错算成横纵各减 $\\sqrt{2}$ 而非各减 $1$！"],
-            "summary": "压轴第 24 题三大阶梯环环相扣：第(1)问定 45° 直线、第(2)问铺垫 $\\dfrac{\\sqrt{2}}{2}$ 平移法则、第(3)问让 $MN = \\sqrt{2}$ 恰好平移整数 $(1, 1)$，出题设计十分精巧！"
+            "idea": "周长里 $OA$、$MN$ 不变，只要求 $OM + NA$ 最小。先把 $NA$ 平移成 $MA_1$，再作点 $O$ 关于直线 $l$ 的对称点，把两段拼成一条线段。",
+            "steps": [
+              {
+                "title": "分清哪些边不变",
+                "work": [
+                  "四边形 $OMNA$ 的周长 $= OM + MN + NA + OA$",
+                  "其中 $OA = 4$，$MN = \\sqrt{2}$，这两条边的长度不变",
+                  "$\\therefore$ 只要求 $OM + NA$ 的最小值"
+                ],
+                "why": "求最小值先去掉不变的部分，只看会变的。"
+              },
+              {
+                "title": "把 NA 换成 MA₁",
+                "work": [
+                  "从点 $N$ 到点 $M$，是沿直线 $l$ 向左下平移 $\\sqrt{2}$ 个单位",
+                  "横、纵坐标各减少 $\\dfrac{\\sqrt{2}}{2} \\times \\sqrt{2} = 1$（第 (2) 问给出的规律）",
+                  "把点 $A(4, 0)$ 也这样平移，得到 $A_1(4 - 1, 0 - 1)$，即 $A_1(3, -1)$（见图解 1）",
+                  "$\\therefore AA_1 \\parallel NM$，$AA_1 = NM$（平移的性质）",
+                  "$\\therefore$ 四边形 $MNAA_1$ 是平行四边形（一组对边平行且相等的四边形是平行四边形）",
+                  "$\\therefore NA = MA_1$（平行四边形的对边相等）",
+                  "$\\therefore OM + NA = OM + MA_1$"
+                ],
+                "why": "$OM$ 和 $NA$ 中间隔着 $MN$，接不起来。把 $NA$ 平移到从点 $M$ 出发，两条线段就在点 $M$ 接上了。"
+              },
+              {
+                "title": "求点 O 关于直线 l 的对称点 O'",
+                "work": [
+                  "点 $O$、$A_1$ 在直线 $l$ 的同侧，作点 $O$ 关于直线 $l$ 的对称点 $O'$，连接 $O'C$、$O'D$（见图解 2）",
+                  "$\\because C(0, 1)$，$D(-1, 0)$，$\\therefore OC = OD = 1$",
+                  "$\\because \\angle COD = 90^\\circ$，$\\therefore \\angle OCD = 45^\\circ$（等腰直角三角形的锐角是 $45^\\circ$）",
+                  "由对称，$O'C = OC = 1$，$\\angle O'CD = \\angle OCD = 45^\\circ$",
+                  "$\\therefore \\angle OCO' = 45^\\circ + 45^\\circ = 90^\\circ$，$O'C \\perp y$ 轴",
+                  "点 $O'$ 在点 $C(0, 1)$ 左边 $1$ 个单位，$\\therefore O'(-1, 1)$"
+                ],
+                "why": "两个定点在直线同侧时，连线碰不到直线上的点 $M$。把其中一个点翻到另一侧，才能用“两点之间，线段最短”。"
+              },
+              {
+                "title": "求最小值",
+                "work": [
+                  "$\\because$ 点 $M$ 在直线 $l$ 上，$\\therefore OM = O'M$（对称轴上的点到两个对称点的距离相等）",
+                  "$\\therefore OM + MA_1 = O'M + MA_1 \\ge O'A_1$（两点之间，线段最短）",
+                  "当点 $M$ 在线段 $O'A_1$ 上时，$OM + MA_1$ 最小，等于 $O'A_1$",
+                  "$O'(-1, 1)$ 与 $A_1(3, -1)$ 的横坐标相差 $3 - (-1) = 4$，纵坐标相差 $1 - (-1) = 2$",
+                  "$\\therefore O'A_1 = \\sqrt{4^2 + 2^2} = \\sqrt{20} = 2\\sqrt{5}$（勾股定理）",
+                  "$\\therefore$ 四边形 $OMNA$ 周长的最小值是 $4 + \\sqrt{2} + 2\\sqrt{5}$"
+                ],
+                "why": "最后别忘了把第 1 步里不变的 $OA$、$MN$ 加回来。"
+              }
+            ],
+            "check": "取一个位置比一比：点 $M$ 在 $C(0, 1)$ 时，$N(1, 2)$，$OM = 1$，$NA = \\sqrt{(4 - 1)^2 + 2^2} = \\sqrt{13}$，$OM + NA = 1 + \\sqrt{13} \\approx 4.61$；而 $2\\sqrt{5} \\approx 4.47$，确实更小。",
+            "pitfalls": [
+              "算出 $2\\sqrt{5}$ 就当成答案，忘了加上 $OA = 4$ 和 $MN = \\sqrt{2}$。",
+              "平移点 $A$ 时，横、纵坐标各减了 $\\sqrt{2}$。$\\sqrt{2}$ 是沿直线 $l$ 移动的距离，横、纵坐标各减少的是 $1$。"
+            ],
+            "summary": "一条定长线段在直线上滑动求最小值：先平移，让两段接在同一个点上；再作对称点，连成一条线段。",
+            "stemIssue": "题目这一问的文字写的是点 $P$、$Q$ 和四边形 $OMNB$，但图 4 中的动点是 $M$、$N$，四边形的四个顶点是 $O$、$M$、$N$、$A$，图上没有点 $B$。这里按图 4 求四边形 $OMNA$ 周长的最小值。",
+            "keys": [
+              {
+                "q": "$A(4, 0)$",
+                "src": "大题干",
+                "m": "$OA = 4$，这条边不变。",
+                "at": [
+                  [
+                    1,
+                    "$OA = 4$"
+                  ],
+                  [
+                    2,
+                    "点 $A(4, 0)$"
+                  ]
+                ]
+              },
+              {
+                "q": "保持 MN = √2",
+                "m": "$MN$ 的长不变。沿直线 $l$ 移动 $\\sqrt{2}$，横、纵坐标正好各改变 $1$。",
+                "at": [
+                  [
+                    1,
+                    "$MN = \\sqrt{2}$"
+                  ],
+                  [
+                    2,
+                    "$\\dfrac{\\sqrt{2}}{2} \\times \\sqrt{2} = 1$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 M、N 在直线 l 上滑动",
+                "m": "两个点一起动，先把 $NA$ 换成从点 $M$ 出发的线段，只剩一个动点 $M$。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore OM + NA = OM + MA_1$"
+                  ]
+                ]
+              },
+              {
+                "q": "$C(0, 1)$，$D(-1, 0)$",
+                "src": "第 (1) 问的结论",
+                "m": "用来求点 $O$ 关于直线 $l$ 的对称点。",
+                "at": [
+                  [
+                    3,
+                    "$\\because C(0, 1)$，$D(-1, 0)$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "四边形 OMNA 周长的最小值",
+                "m": "把会变的两条边 $OM$、$NA$ 拼到一条线段上。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$4 + \\sqrt{2} + 2\\sqrt{5}$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 430 340\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"11\" y1=\"232\" x2=\"413\" y2=\"232\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M413 232 L404 236 L404 228 Z\" fill=\"#1f2937\"/><line x1=\"125\" y1=\"328\" x2=\"125\" y2=\"10\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M125 10 L129 19 L121 19 Z\" fill=\"#1f2937\"/><text x=\"411\" y=\"251\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"137\" y=\"19\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"116\" y=\"250\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><line x1=\"17\" y1=\"280\" x2=\"269\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"279\" y=\"35\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">l</text><polygon points=\"146,151 206,91 365,232 305,292\" fill=\"#2563eb\" fill-opacity=\"0.13\"/><line x1=\"125\" y1=\"232\" x2=\"146\" y2=\"151\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"146\" y1=\"151\" x2=\"206\" y2=\"91\" stroke=\"#1f2937\" stroke-width=\"2.6\"/><line x1=\"206\" y1=\"91\" x2=\"365\" y2=\"232\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"125\" y1=\"232\" x2=\"365\" y2=\"232\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"365\" y1=\"232\" x2=\"305\" y2=\"292\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"146\" y1=\"151\" x2=\"305\" y2=\"292\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"280.3\" y1=\"163.6\" x2=\"286.9\" y2=\"156.1\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"284.1\" y1=\"166.9\" x2=\"290.7\" y2=\"159.4\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"220.3\" y1=\"223.6\" x2=\"226.9\" y2=\"216.1\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"224.1\" y1=\"226.9\" x2=\"230.7\" y2=\"219.4\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"146\" cy=\"151\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"206\" cy=\"91\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"365\" cy=\"232\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"305\" cy=\"292\" r=\"3\" fill=\"#e11d48\"/><text x=\"134\" y=\"148\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"202\" y=\"82\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"373\" y=\"226\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"309\" y=\"313\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A₁</text></svg>",
+                "caption": "图解 1：把点 $A$ 平移到 $A_1$，四边形 $MNAA_1$ 是平行四边形，$NA$ 就换成了 $MA_1$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新添的 $AA_1$、$MA_1$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "平行四边形 $MNAA_1$，$NA = MA_1$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 430 320\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"11\" y1=\"212\" x2=\"413\" y2=\"212\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M413 212 L404 216 L404 208 Z\" fill=\"#1f2937\"/><line x1=\"125\" y1=\"308\" x2=\"125\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M125 14 L129 23 L121 23 Z\" fill=\"#1f2937\"/><text x=\"411\" y=\"231\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"137\" y=\"23\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text><text x=\"116\" y=\"230\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><line x1=\"17\" y1=\"260\" x2=\"251\" y2=\"26\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"261\" y=\"33\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">l</text><line x1=\"125\" y1=\"212\" x2=\"105\" y2=\"172\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"105\" y1=\"172\" x2=\"165\" y2=\"112\" stroke=\"#1f2937\" stroke-width=\"2.6\"/><line x1=\"165\" y1=\"112\" x2=\"365\" y2=\"212\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"125\" y1=\"212\" x2=\"365\" y2=\"212\" stroke=\"#1f2937\" stroke-width=\"2\"/><line x1=\"365\" y1=\"212\" x2=\"305\" y2=\"272\" stroke=\"#9ca3af\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"152\" x2=\"305\" y2=\"272\" stroke=\"#e11d48\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"152\" x2=\"125\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"152\" x2=\"65\" y2=\"212\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M117 152 L117 160 L125 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"105\" cy=\"172\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"165\" cy=\"112\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"365\" cy=\"212\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"125\" cy=\"152\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"65\" cy=\"212\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"305\" cy=\"272\" r=\"3\" fill=\"#e11d48\"/><circle cx=\"65\" cy=\"152\" r=\"3\" fill=\"#e11d48\"/><text x=\"55\" y=\"147\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">O'</text><text x=\"309\" y=\"293\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A₁</text><text x=\"88\" y=\"185\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"161\" y=\"103\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"373\" y=\"206\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"137\" y=\"158\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"74\" y=\"231\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text></svg>",
+                "caption": "图解 2：$O'$ 是点 $O$ 关于直线 $l$ 的对称点。点 $M$ 在线段 $O'A_1$ 上时，$OM + MA_1$ 最小，等于 $O'A_1$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "$O'A_1$，长 $2\\sqrt{5}$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "dash",
+                    "label": "$O'C$、$O'D$，用来求点 $O'$ 的坐标"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1623,25 +3612,124 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "第一空：$\\triangle EAG$；第二空：$EF = BE + DF$",
             "knowledge": [
-              { "name": "正方形 45° 半角模型", "content": "正方形 $ABCD$ 中，$E, F$ 分别在 $BC, CD$ 上且 $\\angle EAF = 45^\\circ$，必有 $EF = BE + DF$。" }
-            ],
-            "idea": "旋转 $\\triangle ADF$ 至 $\\triangle ABG$ 把分散的两角 $\\angle DAF$ 与 $\\angle BAE$ 拼成一个完整的 $45^\\circ$ 角 $\\angle GAE$，从而由 SAS 证全等。",
-            "steps": [
               {
-                "title": "导出 △EAG ≌ △EAF 及线段关系",
-                "work": [
-                  "由旋转得 $AG = AF$，$BG = DF$，$\\angle BAG = \\angle DAF$，$\\angle ABG = \\angle D = 90^\\circ$",
-                  "$\\because \\angle ABG + \\angle ABC = 180^\\circ$，$\\therefore G, B, E$ 三点共线",
-                  "$\\angle GAE = \\angle BAG + \\angle BAE = \\angle DAF + \\angle BAE = 90^\\circ - 45^\\circ = 45^\\circ = \\angle EAF$",
-                  "在 $\\triangle EAG$ 与 $\\triangle EAF$ 中：$AE = AE, \\angle GAE = \\angle EAF, AG = AF \\Rightarrow \\triangle EAG \\cong \\triangle EAF\\ (\\text{SAS})$",
-                  "$\\therefore EF = EG = BE + BG = BE + DF$"
-                ],
-                "why": "顶点严格对应：$E \\leftrightarrow E, A \\leftrightarrow A, G \\leftrightarrow F$。"
+                "name": "旋转的性质",
+                "content": "旋转前后的图形全等，对应边相等，对应角相等。"
+              },
+              {
+                "name": "全等三角形的判定（SAS）",
+                "content": "两边和它们的夹角分别相等的两个三角形全等。"
               }
             ],
-            "check": "特例验算：设正方形边长 $6$，$BE = 2, DF = 3$，算得 $\\tan\\angle BAE = \\dfrac{1}{3}, \\tan\\angle DAF = \\dfrac{1}{2} \\Rightarrow \\angle BAE + \\angle DAF = 45^\\circ \\Rightarrow \\angle EAF = 45^\\circ$；此时 $CE = 4, CF = 3 \\Rightarrow EF = \\sqrt{4^2 + 3^2} = 5 = 2 + 3 = BE + DF$ ✓！",
-            "pitfalls": ["第一空顶点顺序写错（如写成 $\\triangle AGE \\cong \\triangle EAF$）。"],
-            "summary": "记住“3-4-5”勾股半角特例（边长 $6$、截段 $2$ 和 $3$、斜边 $5$），半角结论永久不忘！"
+            "idea": "旋转后 $DF$ 变成 $BG$，和 $BE$ 接成一条线段 $GE$。再证 $\\triangle EAG$ 和 $\\triangle EAF$ 全等，得到 $GE = EF$。",
+            "steps": [
+              {
+                "title": "由旋转得到相等的边和角",
+                "work": [
+                  "$\\because \\triangle ABG$ 由 $\\triangle ADF$ 旋转得到",
+                  "$\\therefore AG = AF$，$BG = DF$，$\\angle BAG = \\angle DAF$，$\\angle ABG = \\angle D$（对应边、对应角相等）",
+                  "$\\because$ 四边形 $ABCD$ 是正方形，$\\therefore \\angle D = \\angle ABC = 90^\\circ$",
+                  "$\\therefore \\angle ABG + \\angle ABC = 90^\\circ + 90^\\circ = 180^\\circ$",
+                  "$\\therefore G$、$B$、$E$ 三点在一条直线上"
+                ],
+                "why": "$BE$ 和 $DF$ 不在一起，没法相加。旋转把 $DF$ 移到 $BE$ 旁边，还要说明它们接成的是一条直线。"
+              },
+              {
+                "title": "证 △EAG ≌ △EAF",
+                "work": [
+                  "$\\angle BAE + \\angle DAF = \\angle BAD - \\angle EAF = 90^\\circ - 45^\\circ = 45^\\circ$",
+                  "$\\therefore \\angle GAE = \\angle BAG + \\angle BAE = \\angle DAF + \\angle BAE = 45^\\circ$",
+                  "$\\therefore \\angle GAE = \\angle EAF$",
+                  "在 $\\triangle EAG$ 和 $\\triangle EAF$ 中：",
+                  "$\\begin{cases} AG = AF \\\\ \\angle GAE = \\angle EAF \\\\ AE = AE \\end{cases}$",
+                  "$\\therefore \\triangle EAG \\cong \\triangle EAF\\ (\\text{SAS})$"
+                ],
+                "why": "已经有 $AG = AF$ 和公共边 $AE$，只差夹角相等。"
+              },
+              {
+                "title": "写出线段的关系",
+                "work": [
+                  "$\\because \\triangle EAG \\cong \\triangle EAF$，$\\therefore EG = EF$（全等三角形的对应边相等）",
+                  "$\\because EG = BE + BG$，$BG = DF$",
+                  "$\\therefore EF = BE + DF$"
+                ],
+                "why": "$EG$ 由 $BE$ 和 $BG$ 组成，把 $BG$ 换回 $DF$，就得到三条线段的关系。"
+              }
+            ],
+            "check": "画一个边长 $6$ cm 的正方形，在 $BC$ 上取 $BE = 2$ cm，在 $CD$ 上取 $DF = 3$ cm，用量角器量得 $\\angle EAF = 45^\\circ$，用尺量得 $EF = 5$ cm，正好是 $2 + 3$。",
+            "pitfalls": [
+              "第一空的字母顺序写乱。后面写的是 $\\triangle EAF$，$G$ 与 $F$ 对应，所以前面要写 $\\triangle EAG$。"
+            ],
+            "summary": "大角里面有一个等于它一半的角，而且大角的两边相等时，把一侧的三角形旋转到另一侧，拼出全等三角形。",
+            "keys": [
+              {
+                "q": "四边形 ABCD 是正方形",
+                "m": "$AB = AD$，每个角都是 $90^\\circ$，所以旋转后 $AD$ 能和 $AB$ 重合。",
+                "at": [
+                  [
+                    1,
+                    "$\\because$ 四边形 $ABCD$ 是正方形"
+                  ],
+                  [
+                    2,
+                    "$\\angle BAE + \\angle DAF = \\angle BAD - \\angle EAF = 90^\\circ - 45^\\circ = 45^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠EAF = 45°",
+                "m": "$\\angle BAD = 90^\\circ$，去掉 $45^\\circ$，剩下的 $\\angle BAE + \\angle DAF$ 也是 $45^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore \\angle GAE = \\angle EAF$"
+                  ]
+                ]
+              },
+              {
+                "q": "将 △ADF 绕点 A 顺时针旋转 90° 得到 △ABG",
+                "m": "两个三角形全等，对应的边和角都相等。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\triangle ABG$ 由 $\\triangle ADF$ 旋转得到"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "他的结论应是",
+                "m": "写出 $EF$、$BE$、$DF$ 三条线段的数量关系。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore EF = BE + DF$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 380 260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"120,35 300,35 300,100.5\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><polygon points=\"120,35 120,215 54.5,215\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><polygon points=\"120,35 204,215 300,100.5\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><line x1=\"120\" y1=\"35\" x2=\"120\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"215\" x2=\"300\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"215\" x2=\"300\" y2=\"35\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"35\" x2=\"120\" y2=\"35\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"204\" y2=\"215\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"215\" x2=\"300\" y2=\"100.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"300\" y2=\"100.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"54.5\" y2=\"215\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"54.5\" y1=\"215\" x2=\"120\" y2=\"215\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M120 206 L129 206 L129 215\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M291 35 L291 44 L300 44\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><path d=\"M154 35 A34.0 34.0 0 0 1 152 46.6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M120 69 A34.0 34.0 0 0 1 108.4 67\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M130.1 56.7 A24.0 24.0 0 0 0 142.6 43.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"148\" y=\"70\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">45°</text><text x=\"116\" y=\"27\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"308\" y=\"30\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"120\" y=\"235\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"308\" y=\"234\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"204\" y=\"235\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><text x=\"312\" y=\"105.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">F</text><text x=\"48.5\" y=\"235\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">G</text><line x1=\"295\" y1=\"65.2\" x2=\"305\" y2=\"65.2\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"70.2\" x2=\"305\" y2=\"70.2\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"84.8\" y1=\"220\" x2=\"84.8\" y2=\"210\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"89.8\" y1=\"220\" x2=\"89.8\" y2=\"210\" stroke=\"#16a34a\" stroke-width=\"1.8\"/></svg>",
+                "caption": "绿色的 $\\triangle ADF$ 转到左边，变成 $\\triangle ABG$，$DF$ 就和 $BE$ 接成了一条线段 $GE$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "旋转后新添的 $AG$、$BG$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$\\triangle ADF$ 和转过去的 $\\triangle ABG$，$DF = BG$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle EAF$，$\\angle EAF = 45^\\circ$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1660,41 +3748,124 @@ window.JINAN_PAPERS.push({
             "vocab": ["对角互补证共线", "旋转拼角", "一般半角模型"]
           },
           "solution": {
-            "answer": "仍然成立（$EF = BE + DF$），证明见步骤",
+            "answer": "仍然成立，$EF = BE + DF$，理由见步骤",
             "knowledge": [
-              { "name": "一般半角模型的三大充要构件", "content": "① 公共顶点两侧邻边相等（$AB = AD$）；② 两底角互补（$\\angle B + \\angle D = 180^\\circ$，保证旋转后三点共线）；③ 中间锐角等于顶角一半（$\\angle EAF = \\dfrac{1}{2}\\angle BAD$）。" }
-            ],
-            "idea": "完全复刻第(1)问的旋转法（或延长 $CB$ 至 $G$ 使 $BG = DF$ 证全等），核心是用 $\\angle B + \\angle D = 180^\\circ$ 严格证明点 $G, B, E$ 三点共线，再由 SAS 证 $\\triangle EAG \\cong \\triangle EAF$。",
-            "steps": [
               {
-                "title": "旋转 △ADF 至 △ABG 并证明 G、B、E 三点共线",
-                "work": [
-                  "$\\because AB = AD$，将 $\\triangle ADF$ 绕点 $A$ 顺时针旋转使 $AD$ 与 $AB$ 重合，得到 $\\triangle ABG$",
-                  "由旋转性质得：$AG = AF$，$BG = DF$，$\\angle BAG = \\angle DAF$，$\\angle ABG = \\angle D$",
-                  "$\\because \\angle ABC + \\angle D = 180^\\circ$，$\\therefore \\angle ABC + \\angle ABG = 180^\\circ$",
-                  "$\\therefore$ 点 $G, B, E$ 三点共线"
-                ],
-                "why": "“对角互补”正是在非直角情形下依然能把 $BE$ 与 $BG$ 拼成一条直线的根本保证！"
+                "name": "旋转的性质",
+                "content": "旋转前后的图形全等，对应边相等，对应角相等。"
               },
               {
-                "title": "导证夹角相等并用 SAS 证 △EAG ≌ △EAF",
-                "work": [
-                  "$\\because \\angle EAF = \\dfrac{1}{2}\\angle BAD$，$\\therefore \\angle BAE + \\angle DAF = \\angle BAD - \\angle EAF = \\dfrac{1}{2}\\angle BAD = \\angle EAF$",
-                  "$\\therefore \\angle GAE = \\angle BAG + \\angle BAE = \\angle DAF + \\angle BAE = \\angle EAF$",
-                  "在 $\\triangle EAG$ 与 $\\triangle EAF$ 中：$\\begin{cases} AG = AF \\\\ \\angle GAE = \\angle EAF \\\\ AE = AE \\end{cases}$",
-                  "$\\therefore \\triangle EAG \\cong \\triangle EAF\\ (\\text{SAS})$"
-                ],
-                "why": "由全等立即得出对应边 $EG = EF$。"
-              },
-              {
-                "title": "等量代换得结论",
-                "work": ["$\\therefore EF = EG = BE + BG = BE + DF$，故结论仍然成立"],
-                "why": "三点共线保证了 $EG = BE + BG$ 严格成立。"
+                "name": "全等三角形的判定（SAS）",
+                "content": "两边和它们的夹角分别相等的两个三角形全等。"
               }
             ],
-            "check": "对照半角模型三要素：邻边相等 $AB = AD$ ✓、对角互补 $\\angle B + \\angle D = 180^\\circ$ ✓、半角 $\\angle EAF = \\dfrac{1}{2}\\angle BAD$ ✓，逻辑无懈可击！",
-            "pitfalls": ["不证 $G, B, E$ 三点共线就直接写 $EG = BE + BG$（逻辑断层必扣 1–2 分！）。"],
-            "summary": "从正方形推广到一般四边形，唯一升级的语句就是把 $90^\\circ + 90^\\circ = 180^\\circ$ 替换为 $\\angle ABC + \\angle ABG = \\angle B + \\angle D = 180^\\circ$！"
+            "idea": "照第 (1) 问的办法，把 $\\triangle ADF$ 旋转到 $AB$ 旁边。不同的是这里没有直角，要用 $\\angle B + \\angle D = 180^\\circ$ 说明 $G$、$B$、$E$ 在一条直线上。",
+            "steps": [
+              {
+                "title": "旋转 △ADF，说明 G、B、E 在一条直线上",
+                "work": [
+                  "$\\because AB = AD$，$\\therefore$ 可以把 $\\triangle ADF$ 绕点 $A$ 顺时针旋转 $\\angle BAD$ 的度数，使 $AD$ 与 $AB$ 重合，得到 $\\triangle ABG$（图中左边绿色的三角形）",
+                  "$\\therefore AG = AF$，$BG = DF$，$\\angle BAG = \\angle DAF$，$\\angle ABG = \\angle D$（对应边、对应角相等）",
+                  "$\\because \\angle ABC + \\angle D = 180^\\circ$（已知）",
+                  "$\\therefore \\angle ABC + \\angle ABG = 180^\\circ$",
+                  "$\\therefore G$、$B$、$E$ 三点在一条直线上"
+                ],
+                "why": "后面要用 $EG = BE + BG$，只有三点在一条直线上才成立，所以必须先证。"
+              },
+              {
+                "title": "证 △EAG ≌ △EAF",
+                "work": [
+                  "$\\because \\angle EAF = \\dfrac{1}{2}\\angle BAD$",
+                  "$\\therefore \\angle BAE + \\angle DAF = \\angle BAD - \\angle EAF = \\dfrac{1}{2}\\angle BAD$",
+                  "$\\therefore \\angle BAE + \\angle DAF = \\angle EAF$",
+                  "$\\because \\angle GAE = \\angle BAG + \\angle BAE = \\angle DAF + \\angle BAE$",
+                  "$\\therefore \\angle GAE = \\angle EAF$",
+                  "在 $\\triangle EAG$ 和 $\\triangle EAF$ 中：",
+                  "$\\begin{cases} AG = AF \\\\ \\angle GAE = \\angle EAF \\\\ AE = AE \\end{cases}$",
+                  "$\\therefore \\triangle EAG \\cong \\triangle EAF\\ (\\text{SAS})$"
+                ],
+                "why": "角的度数不知道也没关系，只要说明两个角都是 $\\angle BAD$ 的一半。"
+              },
+              {
+                "title": "写出结论",
+                "work": [
+                  "$\\therefore EG = EF$（全等三角形的对应边相等）",
+                  "$\\because EG = BE + BG$，$BG = DF$",
+                  "$\\therefore EF = BE + DF$",
+                  "$\\therefore$ 上述结论仍然成立"
+                ],
+                "why": "把 $BG$ 换回 $DF$，和第 (1) 问的结论一样。"
+              }
+            ],
+            "pitfalls": [
+              "没有证明 $G$、$B$、$E$ 在一条直线上，就写 $EG = BE + BG$，理由不完整。"
+            ],
+            "summary": "条件变了，方法不变：两边相等能旋转，对角的和是 $180^\\circ$ 能接成直线，半角能证全等。",
+            "keys": [
+              {
+                "q": "AB = AD",
+                "m": "旋转后 $AD$ 能和 $AB$ 重合。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AB = AD$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B + ∠D = 180°",
+                "m": "旋转后 $\\angle D$ 接到 $\\angle B$ 旁边，合起来是平角，$G$、$B$、$E$ 就在一条直线上。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle ABC + \\angle D = 180^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠EAF = (1/2)∠BAD",
+                "m": "剩下的 $\\angle BAE + \\angle DAF$ 也是 $\\angle BAD$ 的一半，和 $\\angle EAF$ 相等。",
+                "at": [
+                  [
+                    2,
+                    "$\\because \\angle EAF = \\dfrac{1}{2}\\angle BAD$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "上述结论是否仍然成立",
+                "m": "“上述结论”是第 (1) 问的 $EF = BE + DF$，要先判断，再证明。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore EF = BE + DF$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 430 250\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"166.4,30.5 347,30.5 372.3,125.4\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><polygon points=\"166.4,30.5 120,205 21.8,205\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><polygon points=\"166.4,30.5 206.1,205 372.3,125.4\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><line x1=\"166.4\" y1=\"30.5\" x2=\"120\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"205\" x2=\"393.5\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"393.5\" y1=\"205\" x2=\"347\" y2=\"30.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"347\" y1=\"30.5\" x2=\"166.4\" y2=\"30.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"166.4\" y1=\"30.5\" x2=\"206.1\" y2=\"205\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"206.1\" y1=\"205\" x2=\"372.3\" y2=\"125.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"166.4\" y1=\"30.5\" x2=\"372.3\" y2=\"125.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"166.4\" y1=\"30.5\" x2=\"21.8\" y2=\"205\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"21.8\" y1=\"205\" x2=\"120\" y2=\"205\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M198.4 30.5 A32.0 32.0 0 0 1 195.5 43.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M158.2 61.4 A32.0 32.0 0 0 1 146 55.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M171.3 51.9 A22.0 22.0 0 0 0 186.4 39.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"354.2\" y1=\"76.8\" x2=\"363.9\" y2=\"74.2\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"355.5\" y1=\"81.6\" x2=\"365.1\" y2=\"79\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"68.4\" y1=\"210\" x2=\"68.4\" y2=\"200\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"73.4\" y1=\"210\" x2=\"73.4\" y2=\"200\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"256.7\" y1=\"35.5\" x2=\"256.7\" y2=\"25.5\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"133.7\" y1=\"133.9\" x2=\"143.4\" y2=\"136.5\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><text x=\"162.4\" y=\"22.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"355\" y=\"25.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"120\" y=\"225\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"401.5\" y=\"224\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"206.1\" y=\"225\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><text x=\"384.3\" y=\"130.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">F</text><text x=\"15.8\" y=\"225\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">G</text></svg>",
+                "caption": "$AB = AD$，所以绿色的 $\\triangle ADF$ 能转到左边变成 $\\triangle ABG$；$\\angle B + \\angle D = 180^\\circ$，所以 $G$、$B$、$E$ 在一条直线上。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "旋转后新添的 $AG$、$BG$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$\\triangle ADF$ 和转过去的 $\\triangle ABG$，$DF = BG$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle EAF$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1715,38 +3886,193 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$100$ 海里",
             "knowledge": [
-              { "name": "方位角的反向与平行性质", "content": "过各地点的南北方向线互相平行：若 $A$ 在 $O$ 北偏西 $30^\\circ$，则 $O$ 在 $A$ 南偏东 $30^\\circ$；若 $B$ 在 $O$ 南偏东 $70^\\circ$，则 $O$ 在 $B$ 北偏西 $70^\\circ$。" },
-              { "name": "半角模型实际迁移", "content": "核实“$OA = OB$、$\\angle OAC + \\angle OBD = 180^\\circ$、$\\angle COD = \\dfrac{1}{2}\\angle AOB$”后，直接得到 $CD = AC + BD$。" }
-            ],
-            "idea": "先把所有方位角精准折算成几何内角（$\\angle AOB = 140^\\circ$、$\\angle OAC = 60^\\circ$、$\\angle OBD = 120^\\circ$），验证完全契合第(2)问【触类旁通】的三大条件，再由“路程 $=$ 速度 $\\times$ 时间”算出 $AC = 60, BD = 40$ 并相加得 $CD = 100$ 海里。",
-            "steps": [
               {
-                "title": "利用方位角计算 ∠AOB、∠OAC、∠OBD",
-                "work": [
-                  "由 $A$ 在 $O$ 北偏西 $30^\\circ$、$B$ 在 $O$ 南偏东 $70^\\circ$，得：",
-                  "$\\angle AOB = 30^\\circ + (180^\\circ - 70^\\circ) = 140^\\circ$",
-                  "$\\because \\angle COD = 70^\\circ$，$\\therefore \\angle COD = \\dfrac{1}{2}\\angle AOB$",
-                  "由平行线内错角，$OA$ 在 $A$ 处沿南偏东 $30^\\circ$，$AC$ 沿正东方向，$\\therefore \\angle OAC = 90^\\circ - 30^\\circ = 60^\\circ$",
-                  "同理，$BO$ 在 $B$ 处沿北偏西 $70^\\circ$，$BD$ 沿北偏东 $50^\\circ$，$\\therefore \\angle OBD = 70^\\circ + 50^\\circ = 120^\\circ$",
-                  "$\\therefore \\angle OAC + \\angle OBD = 60^\\circ + 120^\\circ = 180^\\circ$"
-                ],
-                "why": "这一步用无可辩驳的方位角计算证明了图 4 严格满足半角模型的全部前提。"
+                "name": "方位角",
+                "content": "北偏西 $30^\\circ$，是从正北方向往西转 $30^\\circ$。各个地点的正北方向互相平行，所以从 $O$ 看 $A$ 是北偏西 $30^\\circ$，从 $A$ 看 $O$ 就是南偏东 $30^\\circ$。"
               },
               {
-                "title": "应用【触类旁通】半角模型求 CD",
-                "work": [
-                  "已知 $OA = OB$，结合 $\\angle OAC + \\angle OBD = 180^\\circ$ 及 $\\angle COD = \\dfrac{1}{2}\\angle AOB$",
-                  "将 $\\triangle OBD$ 绕点 $O$ 顺时针旋转 $140^\\circ$ 使 $OB$ 与 $OA$ 重合，同第(2)问【触类旁通】可得：$CD = AC + BD$",
-                  "计算两舰 $2$ 小时航程：$AC = 30 \\times 2 = 60$（海里），$BD = 20 \\times 2 = 40$（海里）",
-                  "$\\therefore CD = 60 + 40 = 100$（海里）",
-                  "答：此时两舰之间的距离 $CD$ 为 $100$ 海里。"
-                ],
-                "why": "延长 $AC$ 与 $BD$ 相交于点 $P$（$\\angle APB = 360^\\circ - 140^\\circ - 60^\\circ - 120^\\circ = 40^\\circ$），$OAPB$ 正是第(2)问中的四边形，结论直接无缝落地！"
+                "name": "旋转的性质",
+                "content": "旋转前后的图形全等，对应边相等，对应角相等。"
               }
             ],
-            "check": "几何可实现性严密复核：旋转拼接后在 $\\triangle OCD'$ 中，$D'A = BD = 40$，$AC = 60$，$CD' = 100$，高 $h = \\dfrac{\\sqrt{3}}{2}OA$；当 $OA$ 连续从 $0$ 增至 $+\\infty$ 时 $\\angle COD'$ 从 $180^\\circ$ 连续递减到 $0^\\circ$，必存在唯一正距离 $OA$ 精准达成 $\\angle COD = 70^\\circ$，此时恒有 $CD = CD' = 100$ 海里 ✓！",
-            "pitfalls": ["把 $\\angle AOB$ 误算成 $30^\\circ + 70^\\circ = 100^\\circ$（忽略了一个偏北一个偏南！）；或只写答案 $100$ 而未写出导角验证互补与半角的过程。"],
-            "summary": "阅读长情境大题沉住气：把方位角画在“十字方向标”上，逐一核对第(2)问的三个条件，压轴 5 分手到擒来！"
+            "idea": "先由方位角求出三个角，看出图形符合第 (2) 问的条件；再用旋转证明 $CD = AC + BD$；最后用速度乘时间算出 $AC$、$BD$。",
+            "steps": [
+              {
+                "title": "求 ∠AOB，看它和 ∠COD 的关系",
+                "work": [
+                  "在点 $O$ 处，从正北向西转 $30^\\circ$ 到 $OA$",
+                  "从正北向东转 $180^\\circ - 70^\\circ = 110^\\circ$ 到 $OB$",
+                  "$\\therefore \\angle AOB = 30^\\circ + 110^\\circ = 140^\\circ$",
+                  "$\\because \\angle COD = 70^\\circ$，$\\therefore \\angle COD = \\dfrac{1}{2}\\angle AOB$",
+                  "$\\angle AOC + \\angle BOD = \\angle AOB - \\angle COD = 140^\\circ - 70^\\circ = 70^\\circ$"
+                ],
+                "why": "一个角从正北量，一个角从正南量，要先都换成从正北量，才能相加。"
+              },
+              {
+                "title": "求 ∠OAC 与 ∠OBD",
+                "work": [
+                  "各处的南北方向线互相平行，$\\therefore AO$ 在 $A$ 处是南偏东 $30^\\circ$（两直线平行，内错角相等）",
+                  "$AC$ 的方向是正东，正南与正东的夹角是 $90^\\circ$，$\\therefore \\angle OAC = 90^\\circ - 30^\\circ = 60^\\circ$",
+                  "$BO$ 在 $B$ 处是北偏西 $70^\\circ$（两直线平行，内错角相等）",
+                  "$BD$ 的方向是北偏东 $50^\\circ$，$\\therefore \\angle OBD = 70^\\circ + 50^\\circ = 120^\\circ$",
+                  "$\\therefore \\angle OAC + \\angle OBD = 60^\\circ + 120^\\circ = 180^\\circ$"
+                ],
+                "why": "第 (2) 问需要一对角的和是 $180^\\circ$，这里对应的就是 $\\angle OAC$ 和 $\\angle OBD$。"
+              },
+              {
+                "title": "旋转 △OBD",
+                "work": [
+                  "$\\because OA = OB$，$\\angle AOB = 140^\\circ$，$\\therefore$ 可以把 $\\triangle OBD$ 绕点 $O$ 逆时针旋转 $140^\\circ$，使 $OB$ 与 $OA$ 重合，点 $D$ 转到的位置记作 $D'$（图中左上方红色的三角形）",
+                  "$\\therefore OD' = OD$，$AD' = BD$，$\\angle AOD' = \\angle BOD$，$\\angle OAD' = \\angle OBD = 120^\\circ$（对应边、对应角相等）",
+                  "$\\because \\angle OAD' + \\angle OAC = 120^\\circ + 60^\\circ = 180^\\circ$，$\\therefore D'$、$A$、$C$ 三点在一条直线上",
+                  "$\\angle COD' = \\angle AOC + \\angle AOD' = \\angle AOC + \\angle BOD = 70^\\circ$（用第 1 步的结果）",
+                  "$\\therefore \\angle COD' = \\angle COD$"
+                ],
+                "why": "$AC$ 和 $BD$ 隔得很远，把 $\\triangle OBD$ 转到 $OA$ 旁边，$BD$ 就和 $AC$ 接成一条线段。"
+              },
+              {
+                "title": "证全等，得到 CD = AC + BD",
+                "work": [
+                  "在 $\\triangle COD'$ 和 $\\triangle COD$ 中：",
+                  "$\\begin{cases} OD' = OD \\\\ \\angle COD' = \\angle COD \\\\ OC = OC \\end{cases}$",
+                  "$\\therefore \\triangle COD' \\cong \\triangle COD\\ (\\text{SAS})$",
+                  "$\\therefore CD = CD'$（全等三角形的对应边相等）",
+                  "$\\because CD' = AC + AD'$，$AD' = BD$",
+                  "$\\therefore CD = AC + BD$"
+                ],
+                "why": "这和第 (2) 问证 $EF = BE + DF$ 的办法一样，只是字母换了。"
+              },
+              {
+                "title": "用速度和时间求出 CD",
+                "work": [
+                  "$AC = 30 \\times 2 = 60$（海里），$BD = 20 \\times 2 = 40$（海里）（路程 $=$ 速度 $\\times$ 时间）",
+                  "$\\therefore CD = 60 + 40 = 100$（海里）",
+                  "答：此时两舰之间的距离 $CD$ 是 $100$ 海里。"
+                ],
+                "why": "两舰都行驶了 $2$ 小时，路程就是 $AC$ 和 $BD$ 的长。"
+              }
+            ],
+            "pitfalls": [
+              "把 $\\angle AOB$ 算成 $30^\\circ + 70^\\circ = 100^\\circ$。$30^\\circ$ 是从正北量的，$70^\\circ$ 是从正南量的，不能直接相加。",
+              "没有证明 $CD = AC + BD$，直接写 $60 + 40 = 100$，理由不完整。"
+            ],
+            "summary": "方位角应用题：先把方位角换成图形里的角，再看符合前面哪一问的条件，用同样的方法解。",
+            "keys": [
+              {
+                "q": "位于 O 点北偏西 30° 的 A 处",
+                "m": "从正北向西转 $30^\\circ$ 是 $OA$ 的方向，用来求 $\\angle AOB$ 和 $\\angle OAC$。",
+                "at": [
+                  [
+                    1,
+                    "从正北向西转 $30^\\circ$ 到 $OA$"
+                  ],
+                  [
+                    2,
+                    "$\\therefore AO$ 在 $A$ 处是南偏东 $30^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "位于 O 点南偏东 70° 的 B 处",
+                "m": "从正南向东转 $70^\\circ$ 是 $OB$ 的方向，用来求 $\\angle AOB$ 和 $\\angle OBD$。",
+                "at": [
+                  [
+                    1,
+                    "$180^\\circ - 70^\\circ = 110^\\circ$"
+                  ],
+                  [
+                    2,
+                    "$BO$ 在 $B$ 处是北偏西 $70^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "OA = OB",
+                "m": "把 $\\triangle OBD$ 旋转后，$OB$ 能和 $OA$ 重合。",
+                "at": [
+                  [
+                    3,
+                    "$\\because OA = OB$"
+                  ]
+                ]
+              },
+              {
+                "q": "以 30 海里/小时的速度向正东方向全速机动",
+                "m": "$AC$ 的方向是正东，行驶 $2$ 小时能求出 $AC$ 的长。",
+                "at": [
+                  [
+                    2,
+                    "$AC$ 的方向是正东"
+                  ],
+                  [
+                    5,
+                    "$AC = 30 \\times 2 = 60$"
+                  ]
+                ]
+              },
+              {
+                "q": "以 20 海里/小时的速度沿北偏东 50° 方向前出",
+                "m": "$BD$ 的方向是北偏东 $50^\\circ$，行驶 $2$ 小时能求出 $BD$ 的长。",
+                "at": [
+                  [
+                    2,
+                    "$BD$ 的方向是北偏东 $50^\\circ$"
+                  ],
+                  [
+                    5,
+                    "$BD = 20 \\times 2 = 40$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠COD = 70°",
+                "m": "它正好是 $\\angle AOB$ 的一半，可以用第 (2) 问的方法。",
+                "at": [
+                  [
+                    1,
+                    "$\\because \\angle COD = 70^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "两舰之间的距离 CD",
+                "m": "想办法说明 $CD = AC + BD$。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              5,
+              "$\\therefore CD = 60 + 40 = 100$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 460 300\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"190,185 339.4,239.4 405.3,184.1\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><polygon points=\"190,185 110.5,47.3 24.5,47.3\" fill=\"#e11d48\" fill-opacity=\"0.14\"/><line x1=\"129.8\" y1=\"185\" x2=\"254.5\" y2=\"185\" stroke=\"#9ca3af\" stroke-width=\"1\"/><line x1=\"190\" y1=\"262.4\" x2=\"190\" y2=\"86.1\" stroke=\"#9ca3af\" stroke-width=\"1.2\"/><path d=\"M190 86.1 L194 95.1 L186 95.1 Z\" fill=\"#9ca3af\"/><line x1=\"296.4\" y1=\"239.4\" x2=\"391\" y2=\"239.4\" stroke=\"#9ca3af\" stroke-width=\"1\"/><line x1=\"339.4\" y1=\"269.5\" x2=\"339.4\" y2=\"162\" stroke=\"#9ca3af\" stroke-width=\"1.2\"/><path d=\"M339.4 162 L343.4 171 L335.4 171 Z\" fill=\"#9ca3af\"/><line x1=\"110.5\" y1=\"47.3\" x2=\"110.5\" y2=\"146.2\" stroke=\"#9ca3af\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><line x1=\"110.5\" y1=\"47.3\" x2=\"190\" y2=\"185\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"185\" x2=\"239.5\" y2=\"47.3\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"185\" x2=\"405.3\" y2=\"184.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"185\" x2=\"339.4\" y2=\"239.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110.5\" y1=\"47.3\" x2=\"239.5\" y2=\"47.3\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"339.4\" y1=\"239.4\" x2=\"405.3\" y2=\"184.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"239.5\" y1=\"47.3\" x2=\"405.3\" y2=\"184.1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"190\" y1=\"185\" x2=\"24.5\" y2=\"47.3\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"110.5\" y1=\"47.3\" x2=\"24.5\" y2=\"47.3\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M173 155.6 A34.0 34.0 0 0 1 190 151\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">30°</text><path d=\"M190 205 A20.0 20.0 0 0 0 208.8 191.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"211\" y=\"221\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">70°</text><path d=\"M339.4 215.4 A24.0 24.0 0 0 1 357.8 224\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"352.4\" y=\"208.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">50°</text><path d=\"M119.5 62.9 A18.0 18.0 0 0 0 128.5 47.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"139.1\" y=\"68.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\">60°</text><path d=\"M96.5 47.3 A14.0 14.0 0 0 0 117.5 59.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"81.5\" y=\"69.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\">120°</text><circle cx=\"110.5\" cy=\"47.3\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"239.5\" cy=\"47.3\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"190\" cy=\"185\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"339.4\" cy=\"239.4\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"405.3\" cy=\"184.1\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"24.5\" cy=\"47.3\" r=\"3\" fill=\"#e11d48\"/><text x=\"110.5\" y=\"39.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"243.5\" y=\"39.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"418.3\" y=\"189.1\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"351.4\" y=\"258.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"178\" y=\"203\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"20.5\" y=\"39.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">D'</text><text x=\"175\" y=\"42.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">60</text><text x=\"67.5\" y=\"42.3\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">40</text><text x=\"386.4\" y=\"224.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">40</text></svg>",
+                "caption": "把 $\\triangle OBD$ 绕点 $O$ 逆时针转 $140^\\circ$，得到左上方的 $\\triangle OAD'$。$D'$、$A$、$C$ 在一条直线上，$CD = CD'$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle OBD$ 和转过去的 $\\triangle OAD'$，$BD = AD'$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新添的 $OD'$、$AD'$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "题目给的方位角"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle OAC = 60^\\circ$，$\\angle OAD' = 120^\\circ$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]

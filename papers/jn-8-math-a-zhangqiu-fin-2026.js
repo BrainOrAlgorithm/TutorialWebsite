@@ -645,7 +645,7 @@ window.JINAN_PAPERS.push({
             ],
             "figures": [
               {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\"><rect width=\"380\" height=\"260\" fill=\"#ffffff\"/><polygon points=\"213.4,52 75.4,236 305.4,236\" fill=\"#fff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"124.16\" y1=\"128.82\" x2=\"218\" y2=\"199.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"190.4\" y1=\"261.3\" x2=\"190.4\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"282.03\" y1=\"132.69\" x2=\"159.54\" y2=\"193.93\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"149.2,137.6 155.6,142.4 150.8,148.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><polyline points=\"198.4,236 198.4,228 190.4,228\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><polyline points=\"255.82,136.84 248.67,140.42 252.24,147.58\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"213.4\" y2=\"52\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"207.97\" y1=\"109.82\" x2=\"198.13\" y2=\"108.03\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"75.4\" y2=\"236\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"124.91\" y1=\"205.65\" x2=\"129.39\" y2=\"214.6\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"305.4\" y2=\"236\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"251.41\" y1=\"214.6\" x2=\"255.89\" y2=\"205.65\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"190.4\" cy=\"178.5\" r=\"3.4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"213.4\" y=\"43\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"62.4\" y=\"247\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"318.4\" y=\"247\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"170.4\" y=\"182.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">O</text></svg>",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 268\"><rect width=\"380\" height=\"268\" fill=\"#ffffff\"/><polygon points=\"213.4,52 75.4,236 305.4,236\" fill=\"#fff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"124.16\" y1=\"128.82\" x2=\"218\" y2=\"199.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"190.4\" y1=\"261.3\" x2=\"190.4\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"282.03\" y1=\"132.69\" x2=\"159.54\" y2=\"193.93\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"149.2,137.6 155.6,142.4 150.8,148.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><polyline points=\"198.4,236 198.4,228 190.4,228\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><polyline points=\"255.82,136.84 248.67,140.42 252.24,147.58\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"213.4\" y2=\"52\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"207.97\" y1=\"109.82\" x2=\"198.13\" y2=\"108.03\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"75.4\" y2=\"236\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"124.91\" y1=\"205.65\" x2=\"129.39\" y2=\"214.6\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"190.4\" y1=\"178.5\" x2=\"305.4\" y2=\"236\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"251.41\" y1=\"214.6\" x2=\"255.89\" y2=\"205.65\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"190.4\" cy=\"178.5\" r=\"3.4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"213.4\" y=\"43\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"62.4\" y=\"247\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"318.4\" y=\"247\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"170.4\" y=\"182.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">O</text></svg>",
                 "legend": [
                   {
                     "color": "#2563eb",
@@ -1076,7 +1076,7 @@ window.JINAN_PAPERS.push({
             ],
             "figures": [
               {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\"><rect width=\"420\" height=\"150\" fill=\"#ffffff\"/><line x1=\"-7.2\" y1=\"100\" x2=\"429.6\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"429.6,100 421.15,96.91 421.15,103.09\" fill=\"#1f2937\"/><line x1=\"24\" y1=\"95\" x2=\"24\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"24\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−4</text><line x1=\"76\" y1=\"95\" x2=\"76\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"76\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−3</text><line x1=\"128\" y1=\"95\" x2=\"128\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"128\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−2</text><line x1=\"180\" y1=\"95\" x2=\"180\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"180\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−1</text><line x1=\"232\" y1=\"95\" x2=\"232\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"232\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">0</text><line x1=\"284\" y1=\"95\" x2=\"284\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"284\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">1</text><line x1=\"336\" y1=\"95\" x2=\"336\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"336\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">2</text><line x1=\"388\" y1=\"95\" x2=\"388\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"388\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">3</text><polygon points=\"76,100 76,55.8 128,55.8 128,100\" fill=\"#16a34a\" fill-opacity=\"0.16\" stroke=\"none\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"76\" y1=\"55.8\" x2=\"128\" y2=\"55.8\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"100\" x2=\"76\" y2=\"55.8\" stroke=\"#16a34a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"128\" y1=\"100\" x2=\"128\" y2=\"55.8\" stroke=\"#16a34a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"55.8\" r=\"4.5\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"128\" cy=\"55.8\" r=\"4.5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"102\" y=\"43.8\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#16a34a\">m 在这一段</text><line x1=\"336\" y1=\"100\" x2=\"336\" y2=\"55.8\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"336\" y1=\"55.8\" x2=\"141\" y2=\"55.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"336\" cy=\"55.8\" r=\"4.5\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"252.8\" y=\"43.8\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#2563eb\">x &lt; 2</text><circle cx=\"128\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"232\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"284\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/></svg>",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 150\"><rect width=\"410\" height=\"150\" fill=\"#ffffff\"/><line x1=\"4.4\" y1=\"100\" x2=\"390.8\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"390.8,100 382.35,96.91 382.35,103.09\" fill=\"#1f2937\"/><line x1=\"32\" y1=\"95\" x2=\"32\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"32\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−4</text><line x1=\"78\" y1=\"95\" x2=\"78\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"78\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−3</text><line x1=\"124\" y1=\"95\" x2=\"124\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"124\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−2</text><line x1=\"170\" y1=\"95\" x2=\"170\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"170\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">−1</text><line x1=\"216\" y1=\"95\" x2=\"216\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"216\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">0</text><line x1=\"262\" y1=\"95\" x2=\"262\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"262\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">1</text><line x1=\"308\" y1=\"95\" x2=\"308\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"308\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">2</text><line x1=\"354\" y1=\"95\" x2=\"354\" y2=\"100\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"354\" y=\"119\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#1f2937\">3</text><polygon points=\"78,100 78,60.9 124,60.9 124,100\" fill=\"#16a34a\" fill-opacity=\"0.16\" stroke=\"none\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"78\" y1=\"60.9\" x2=\"124\" y2=\"60.9\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"78\" y1=\"100\" x2=\"78\" y2=\"60.9\" stroke=\"#16a34a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"100\" x2=\"124\" y2=\"60.9\" stroke=\"#16a34a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"78\" cy=\"60.9\" r=\"4.5\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"60.9\" r=\"4.5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"101\" y=\"48.9\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#16a34a\">m 在这一段</text><line x1=\"308\" y1=\"100\" x2=\"308\" y2=\"60.9\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"308\" y1=\"60.9\" x2=\"135.5\" y2=\"60.9\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"308\" cy=\"60.9\" r=\"4.5\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"234.4\" y=\"48.9\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"13\" fill=\"#2563eb\">x &lt; 2</text><circle cx=\"124\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"216\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"262\" cy=\"100\" r=\"4.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/></svg>",
                 "legend": [
                   {
                     "color": "#e11d48",
@@ -1220,11 +1220,11 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$CD$ 平分外角 $\\angle ACF$"
+                    "$\\because CD$ 平分外角 $\\angle ACF$"
                   ],
                   [
                     4,
-                    "$CD$ 平分 $\\angle ACF$"
+                    "$\\because CD$ 平分 $\\angle ACF$"
                   ]
                 ]
               },
@@ -1349,7 +1349,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$n$ 为正整数"
+                    "$\\because n$ 为正整数"
                   ]
                 ]
               },
@@ -1594,7 +1594,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$AD$ 平分 $\\angle BAC$"
+                    "$\\because AD$ 平分 $\\angle BAC$"
                   ]
                 ]
               },
@@ -1618,7 +1618,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     2,
-                    "$\\dfrac12\\times3.6\\times2$"
+                    "$=\\dfrac12\\times3.6\\times2$"
                   ]
                 ]
               },
@@ -1714,14 +1714,15 @@ window.JINAN_PAPERS.push({
               {
                 "title": "看 D、P 是不是真的在线段上",
                 "work": [
-                  "在 $\\text{Rt}\\triangle A'OD$ 中，$\\angle DA'O=45^\\circ$，$\\therefore OD=OA'=3$；$OC=6$，$3<6$，所以 $D$ 在线段 $OC$ 上",
+                  "在 $\\text{Rt}\\triangle A'OD$ 中，$\\angle DA'O=\\angle PA'B=45^\\circ$，$\\therefore\\angle A'DO=45^\\circ$，$OD=OA'=3$（等角对等边）",
+                  "$OC=6$，$3<6$，所以 $D$ 在线段 $OC$ 上",
                   "$PB=A'P=\\dfrac{9\\sqrt2}{2}=4.5\\sqrt2$，$BC=\\sqrt{6^2+6^2}=6\\sqrt2$，$4.5\\sqrt2<6\\sqrt2$，所以 $P$ 在线段 $BC$ 上",
                   "$\\therefore PD+DA$ 的最小值是 $\\dfrac{9\\sqrt2}{2}$"
                 ],
                 "why": "题目说 $D$、$P$ 在线段上动，位置跑到线段外面的话，这个最小值就取不到。"
               }
             ],
-            "check": "用面积再算一次：$\\triangle A'BC$ 的面积是 $\\dfrac12\\times9\\times6=27$；把 $BC=6\\sqrt2$ 当底，高就是 $27\\times2\\div6\\sqrt2=\\dfrac{9}{\\sqrt2}=\\dfrac{9\\sqrt2}{2}$，和 $A'P$ 一样。",
+            "check": "用面积再算一次 $A'P$：$\\triangle A'BC$ 以 $A'B=9$ 为底、$OC=6$ 为高，面积是 $\\dfrac12\\times9\\times6=27$；换成以 $BC=6\\sqrt2$ 为底，高就是 $A'P=\\dfrac{2\\times27}{6\\sqrt2}=\\dfrac{9}{\\sqrt2}=\\dfrac{9\\sqrt2}{2}$，结果一样。",
             "pitfalls": [
               "作了对称点，仍用 $AB=6-3=3$ 去算。垂线段是从 $A'$ 作的，要用 $A'B=9$。",
               "答案写成 $\\dfrac{9}{\\sqrt2}$。分母里有根号，要化成 $\\dfrac{9\\sqrt2}{2}$。"
@@ -1783,7 +1784,7 @@ window.JINAN_PAPERS.push({
             ],
             "figures": [
               {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\"><rect width=\"430\" height=\"300\" fill=\"#ffffff\"/><polygon points=\"56,250 204.5,101.5 353,250\" fill=\"#e11d48\" fill-opacity=\"0.08\" stroke=\"none\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"16.4\" y1=\"250\" x2=\"419\" y2=\"250\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"419,250 410.55,246.91 410.55,253.09\" fill=\"#1f2937\"/><line x1=\"155\" y1=\"289.6\" x2=\"155\" y2=\"9.1\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"155,9.1 151.91,17.55 158.09,17.55\" fill=\"#1f2937\"/><line x1=\"125.3\" y1=\"22.3\" x2=\"386\" y2=\"283\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"250\" x2=\"155\" y2=\"151\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"151\" x2=\"204.5\" y2=\"101.5\" stroke=\"#e11d48\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"151\" x2=\"254\" y2=\"250\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"109.04\" y1=\"204.04\" x2=\"101.96\" y2=\"196.96\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"200.96\" y1=\"204.04\" x2=\"208.04\" y2=\"196.96\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polyline points=\"198.14,107.86 204.5,114.23 210.86,107.86\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.2\"/><path d=\"M 336.03 233.03 A 24 24 0 0 0 329 250\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"315\" y=\"245\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"12\" fill=\"#16a34a\">45°</text><circle cx=\"56\" cy=\"250\" r=\"3\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"254\" cy=\"250\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><circle cx=\"155\" cy=\"151\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><circle cx=\"204.5\" cy=\"101.5\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"52\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A′</text><text x=\"254\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"351\" y=\"272\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"141\" y=\"55\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"142\" y=\"148\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"216.5\" y=\"96.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">P</text><text x=\"144\" y=\"269\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"417\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"142\" y=\"17.1\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text></svg>",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\"><rect width=\"430\" height=\"300\" fill=\"#ffffff\"/><polygon points=\"56,250 204.5,101.5 353,250\" fill=\"#e11d48\" fill-opacity=\"0.08\" stroke=\"none\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"16.4\" y1=\"250\" x2=\"419\" y2=\"250\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"419,250 410.55,246.91 410.55,253.09\" fill=\"#1f2937\"/><line x1=\"155\" y1=\"289.6\" x2=\"155\" y2=\"9.1\" stroke=\"#1f2937\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"155,9.1 151.91,17.55 158.09,17.55\" fill=\"#1f2937\"/><line x1=\"125.3\" y1=\"22.3\" x2=\"386\" y2=\"283\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"250\" x2=\"155\" y2=\"151\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"151\" x2=\"204.5\" y2=\"101.5\" stroke=\"#e11d48\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"151\" x2=\"254\" y2=\"250\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"109.04\" y1=\"204.04\" x2=\"101.96\" y2=\"196.96\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"200.96\" y1=\"204.04\" x2=\"208.04\" y2=\"196.96\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polyline points=\"198.14,107.86 204.5,114.23 210.86,107.86\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.2\"/><path d=\"M 336.03 233.03 A 24 24 0 0 0 329 250\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"315\" y=\"245\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, Noto Serif CJK SC, serif\" font-size=\"12\" fill=\"#16a34a\">45°</text><circle cx=\"56\" cy=\"250\" r=\"3\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><circle cx=\"254\" cy=\"250\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><circle cx=\"155\" cy=\"151\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><circle cx=\"204.5\" cy=\"101.5\" r=\"2.6\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"52\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A′</text><text x=\"254\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"351\" y=\"272\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"142\" y=\"66\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"142\" y=\"148\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"216.5\" y=\"96.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">P</text><text x=\"144\" y=\"269\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"417\" y=\"271\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">x</text><text x=\"142\" y=\"17.1\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">y</text></svg>",
                 "caption": "图中的 $D$、$P$ 画在取到最小值时的位置。",
                 "legend": [
                   {
@@ -1894,7 +1895,7 @@ window.JINAN_PAPERS.push({
             "check": "用计算器分别按原式和结果：（1）都约等于 $2.121$；（2）都约等于 $7.072$。",
             "pitfalls": [
               "把 $(2\\sqrt3)^2$ 算成 $2\\times3=6$，忘了 $2$ 也要平方。",
-              "把 $(2\\sqrt3-1)^2$ 写成 $12-1$，漏了中间的 $-4\\sqrt3$，最后的 $1$ 也应当加。"
+              "把 $(2\\sqrt3-1)^2$ 写成 $12-1$。完全平方公式有三项，中间的 $-4\\sqrt3$ 不能漏，最后一项是 $+1$。"
             ],
             "summary": "二次根式加减，先化最简再合并；有平方或“和乘差”时，先用乘法公式。",
             "keys": [
@@ -2100,11 +2101,11 @@ window.JINAN_PAPERS.push({
             "knowledge": [
               {
                 "name": "平行线的性质与判定",
-                "content": "两直线平行 $\\Rightarrow$ 同位角相等、内错角相等、同旁内角互补；反之，内错角相等 $\\Rightarrow$ 两直线平行。"
+                "content": "性质（已知平行，得到角的关系）：两直线平行，同位角相等、内错角相等、同旁内角互补。判定（已知角的关系，得到平行）：同位角相等、内错角相等或同旁内角互补，两直线平行。"
               },
               {
                 "name": "同角的补角相等",
-                "content": "若 $\\angle1+\\angle3=180^\\circ$ 且 $\\angle1+\\angle2=180^\\circ$，则 $\\angle3=\\angle2$。"
+                "content": "两个角都和同一个角互补，这两个角就相等。"
               }
             ],
             "idea": "（1）找到都与 $\\angle1$ 互补的两个角，证明内错角相等。（2）按 $\\angle A\\to\\angle GDB\\to\\angle2\\to\\angle ACD$ 的顺序，把 $40^\\circ$ 一个一个传过去，最后乘 $2$。",
@@ -2397,7 +2398,7 @@ window.JINAN_PAPERS.push({
                 "title": "（1）求对称点，作图",
                 "work": [
                   "由网格读出 $A(-4,1)$，$B(-3,3)$，$C(-1,2)$",
-                  "它们关于 $y$ 轴的对称点是 $A_1(4,1)$，$B_1(3,3)$，$C_1(1,2)$（横坐标变成相反数，纵坐标不变）",
+                  "这三个点关于 $y$ 轴的对称点是 $A_1(4,1)$，$B_1(3,3)$，$C_1(1,2)$（横坐标变成相反数，纵坐标不变）",
                   "描出 $A_1$、$B_1$、$C_1$，顺次连接，得到 $\\triangle A_1B_1C_1$（图 1 中蓝色三角形）"
                 ],
                 "why": "三角形的对称图形，只要找到三个顶点的对称点就能画出来。"
@@ -2481,7 +2482,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     3,
-                    "$PA+PC=PA+PC_1$"
+                    "$\\therefore PA+PC=PA+PC_1$"
                   ]
                 ]
               },
@@ -2813,7 +2814,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     2,
-                    "$a\\ge1$，$60-a\\ge1$"
+                    "$\\therefore a\\ge1$，$60-a\\ge1$"
                   ]
                 ]
               },
@@ -2823,7 +2824,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     2,
-                    "$60-a\\le2a$"
+                    "$\\therefore60-a\\le2a$"
                   ]
                 ]
               },
@@ -2897,7 +2898,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "$y_1=150\\times0.9\\times x$"
+                    "$y_1=150\\times0.9\\times x=135x$"
                   ],
                   [
                     1,
@@ -2949,7 +2950,7 @@ window.JINAN_PAPERS.push({
             "crux": 2,
             "end": [
               2,
-              "$10<x<20$"
+              "人数多于 $10$ 人、少于 $20$ 人时，方案一更优惠；正好 $20$ 人时，两种方案一样；多于 $20$ 人时，方案二更优惠"
             ],
             "figures": [
               {
@@ -3085,7 +3086,7 @@ window.JINAN_PAPERS.push({
                   ],
                   [
                     2,
-                    "$OB=6$"
+                    "$\\therefore OB=6$"
                   ]
                 ]
               },
@@ -3254,7 +3255,7 @@ window.JINAN_PAPERS.push({
               {
                 "title": "（2）证全等，求 FD",
                 "work": [
-                  "$\\because\\angle DAC=60^\\circ$，小于 $\\angle FAC=90^\\circ$，$\\therefore$ 点 $D$ 在 $F$、$C$ 之间",
+                  "由图 3，点 $D$ 在 $C$ 的左边；$\\angle DAC=60^\\circ$，小于 $\\angle FAC=90^\\circ$，所以点 $D$ 在 $F$、$C$ 之间",
                   "$\\angle FAD=90^\\circ-60^\\circ=30^\\circ$，$\\angle CAE=90^\\circ-60^\\circ=30^\\circ$，$\\therefore\\angle FAD=\\angle CAE$",
                   "又 $AF=AC$，$AD=AE$，$\\therefore\\triangle FAD\\cong\\triangle CAE$（SAS）",
                   "$\\therefore FD=CE=4$（全等三角形的对应边相等）"
@@ -3327,7 +3328,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     2,
-                    "$\\angle BAC+\\angle CAD=\\angle DAE+\\angle CAD$"
+                    "$\\therefore\\angle BAC+\\angle CAD=\\angle DAE+\\angle CAD$"
                   ]
                 ]
               },
@@ -3385,12 +3386,17 @@ window.JINAN_PAPERS.push({
                   {
                     "color": "#e11d48",
                     "style": "fill",
-                    "label": "$\\triangle BAD$，$BD$ 画成红色粗线"
+                    "label": "$\\triangle BAD$"
                   },
                   {
                     "color": "#2563eb",
                     "style": "fill",
-                    "label": "$\\triangle CAE$，与红色三角形全等，所以 $CE=BD$"
+                    "label": "$\\triangle CAE$，与红色三角形全等"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "红色粗线：$BD=CE$"
                   },
                   {
                     "color": "#16a34a",

@@ -4,7 +4,7 @@
   ask: "问的是：画线的单词 directions 是什么意思。不认识没关系，先看这句话在说什么东西，再看平面图左下角的那个图标。",
   m: [
     ["3|directions","箭头表示的是",3,"four-way arrow","这句话说，four-way arrow（四向箭头）表示四个 directions。箭头是用来指方向的。平面图左下角就画着这个箭头，它指着上、下、左、右四边。","方向","四向箭头"],
-    ["A|方向","放在这里通顺",2,"a map of a school","文章开头说，这是一所学校的平面图。看平面图要先分清东、西、南、北，所以图上会画一个表示方向的箭头。","","一所学校的平面图"] ],
+    ["A|方向","平面图上要标",2,"a map of a school","文章开头说，这是一所学校的平面图。看平面图要先分清东、西、南、北，所以图上会画一个表示方向的箭头。","","一所学校的平面图"] ],
   l: "箭头指着四边，表示的是四个方向，所以 directions 的意思是“方向”，选 A。",
   w: {
     A: "箭头就是用来指方向的，“四向箭头表示四个方向”读得通。",
@@ -19,11 +19,11 @@
     ["题目|in front of you","就是这几个词",4,"in front of you","题目里的 in front of you 是“你的前面”，这一句里也有。这一句说，你的前面有 a tall building（一座高高的楼）。","你的前面","你的前面"],
     ["5|it","指的是",4,"a tall building","下一句说学生们在 it 里面吃午饭。it（它）指的就是上一句的 a tall building（一座高高的楼）。","这座楼","一座高高的楼"],
     ["C|dining hall","在这里吃饭",5,"have lunch","学生们在这座楼里 have lunch（吃午饭）。吃午饭的地方，就是 dining hall（餐厅）。","餐厅","吃午饭"] ],
-  l: "你前面的那座楼是学生吃午饭的地方，也就是餐厅，所以选 C。平面图上，那个小人也正站在 Dining Hall（餐厅）门前。",
+  l: "你前面的那座楼是学生吃午饭的地方，也就是餐厅，所以选 C。平面图上的小人代表“你”，他也正站在 Dining Hall（餐厅）门前。",
   w: {
     A: "classroom（教室）是上课的地方。原文说学生在这座楼里 have lunch（吃午饭）。",
     B: "sports field（运动场）是一块场地，不是楼。原文说前面是 a tall building（一座高高的楼）。",
-    C: "学生在里面 have lunch（吃午饭），正是餐厅。图上的小人也站在餐厅门前。",
+    C: "学生在里面 have lunch（吃午饭），正是餐厅。图上代表“你”的小人也站在餐厅门前。",
     D: "gym（体育馆）是运动的地方，在图的右上角。原文说学生在这座楼里 have lunch（吃午饭）。" },
   k: "细节理解：前面的楼是什么地方",
   e: "容易只看到 a tall building（一座高高的楼）就随便选一座楼。要接着看下一句的 have lunch（吃午饭）。" },
@@ -36,7 +36,7 @@
   w: {
     A: "in front of 是“在……前面”。图上，图书馆前面是 Classroom Building（教学楼），学生中心在图书馆的右边。",
     B: "across from 是“在……对面”。图上，教师楼在左边，学生中心在最上面一排，它们不是面对面。",
-    C: "图中间的大片地方是 Sports Field（运动场）。学生中心在最上面一排，不在学校中间。",
+    C: "图中间偏左的大片地方是 Sports Field（运动场）。学生中心在最上面一排，不在学校中间。",
     D: "between A and B 是“在 A 和 B 之间”。图上，学生中心左边是图书馆，右边是体育馆。" },
   k: "看图找位置：between A and B",
   e: "容易错选 A，因为学生中心离图书馆很近。但它在图书馆旁边，不在图书馆前面。" },
@@ -121,17 +121,17 @@
   ask: "问的是：画线的那句话是什么意思。这句话是在打比方，要看它前面说妈妈怎么样，后面说孩子怎么样。",
   m: [
     ["14|read English stories","孩子也爱读",16,"like reading too","画线句的上一句说，妈妈喜欢给孩子们读英语故事。下一句说，孩子们也都喜欢阅读。too 是“也”，说明孩子和妈妈一样。","读英语故事","也都喜欢阅读"],
-    ["14|She","指的是",13,"my mother","She（她）指的是前面一句的 my mother（我妈妈）。所以爱读故事的是 Fred 的妈妈。","她","我妈妈"],
+    ["14|She","指的是",13,"my mother","She（她）指的是第 7 段第一句的 my mother（我妈妈）。所以给孩子们读英语故事的，是 Fred 的妈妈。","她","我妈妈"],
     ["15|The apple","比作孩子",16,"My sister and I","苹果是从树上长出来的，就像孩子是父母生的。所以这里的苹果，说的是孩子，也就是 Fred 和他的姐姐（或妹妹）。","苹果","我和姐姐（或妹妹）"],
     ["15|the tree","比作妈妈",13,"my mother","树上长出苹果，就像妈妈生了孩子。所以这里的树，说的是妈妈。苹果落下来离树不远，就是说孩子和妈妈很像。","树","我妈妈"] ],
-  l: "妈妈爱读书，孩子也爱读书，孩子很像妈妈，所以画线句的意思是“有其母必有其子”，选 D。",
+  l: "妈妈喜欢给孩子们读英语故事，孩子们也都喜欢阅读。孩子很像妈妈，所以画线句的意思是“有其母必有其子”，选 D。",
   w: {
     A: "“人不可貌相”是说不能只看外表。画线句的前后都没有说人的长相。",
     B: "“赠人玫瑰，手有余香”是说帮助别人，自己也快乐。画线句的前后没有说帮助别人。",
     C: "“一天一苹果，医生远离我”是说吃苹果对身体好。这里的苹果只是打比方，没有说吃苹果。",
-    D: "妈妈喜欢读故事，孩子们也喜欢阅读，孩子像妈妈，意思正好对上。" },
+    D: "妈妈喜欢给孩子们读英语故事，孩子们也喜欢阅读。孩子像妈妈，意思正好对上。" },
   k: "猜句意：看画线句的前后两句",
-  e: "容易错选 C，因为画线句和 C 里都有“苹果”。但前后两句说的是妈妈和孩子都爱阅读。" },
+  e: "容易错选 C，因为画线句和 C 里都有“苹果”。但前后两句说的是妈妈喜欢读故事，孩子也喜欢阅读。" },
 "11": {
   ask: "问的是：生日贺卡上面有什么。先在第 2 段找到说贺卡是什么样子的那一句。",
   m: [
@@ -148,8 +148,8 @@
 "12": {
   ask: "问的是：他们在什么地方发现了线索。先找到说“发现线索”的那一句，再往前找他们当时在哪里。",
   m: [
-    ["题目|the clue","就是这条线索",8,"a clue","第 3 段说，生日贺卡不在 it 里面，但是我们发现了 a clue（一条线索）。","线索","一条线索"],
-    ["8|it","指的是",7,"his bookcase","it（它）指的是上一句的 his bookcase（他的书柜）。他们去书柜里找贺卡，贺卡不在，却发现了线索。线索卡 1 上面也写着，它是在书柜里找到的。","书柜","书柜"],
+    ["题目|the clue","就是这条线索",8,"a clue","第 3 段说，生日贺卡不在 it（指书柜）里面，但是我们发现了 a clue（一条线索）。","线索","一条线索"],
+    ["8|it","指的是",7,"his bookcase","it（它）指的是上一句的 his bookcase（他的书柜）。贺卡不在书柜里，他们却发现了线索。图里线索卡 1 的上方也写着 found in the bookcase（在书柜里找到的）。","书柜","书柜"],
     ["D|In the bedroom","就是这个地方",4,"in Leo's bedroom","第 2 段第一句说，现在我在 Leo 的卧室里。他们就在卧室里看这个书柜，所以线索是在卧室里发现的。","在卧室里","在 Leo 的卧室里"] ],
   l: "线索在书柜里，书柜在 Leo 的卧室里，所以他们是在卧室里发现线索的，选 D。",
   w: {
@@ -188,7 +188,7 @@
     C: "原文没有说 Leo 的同学。那本书在教室里，不等于线索是同学写的。",
     D: "和线索卡 2 最后写的 Your sister, Mia（你的姐姐或妹妹 Mia）一致。" },
   k: "推断：把两张线索卡合起来看",
-  e: "容易错选 B 或 C，因为蓝色的书在教室里。但要看卡片最后写的名字，那里写的是姐姐（或妹妹）。" },
+  e: "容易错选 B 或 C，因为蓝色的书在教室里。但要看线索卡 2 最后写的名字，那里写的是姐姐（或妹妹）。" },
 "15": {
   ask: "题目给了四件事，要按故事里发生的先后排好。从第 3 段开始往下读，每读到一件事，就记下它的字母。",
   m: [
@@ -210,7 +210,7 @@
   m: [
     ["E|my grandparents","后面就在介绍",5,"two grandfathers","后面说“我”有 two grandfathers（两位祖父），接着又介绍了他们是谁。grandparents 是“祖父母和外祖父母”，两位祖父就在里面。","我的祖父母和外祖父母","两位祖父（爷爷和外公）"],
     ["E|The parents of my mother and father","后面一个个说",6,"my father's father","后面说到了爸爸的爸爸、妈妈的爸爸、爸爸的妈妈、妈妈的妈妈。这四个人合起来，就是“妈妈和爸爸的父母”。","我妈妈和爸爸的父母","我爸爸的爸爸"],
-    ["____","写法一样",16,"are my uncles","第 4 段第一句先说谁是 uncles（舅舅、叔叔、伯伯），再说有几个。第 2 段也一样，先说谁是 grandparents，再一个个介绍。","","是我的舅舅或叔叔、伯伯"] ],
+    ["____","写法一样",16,"are my uncles","第 4 段第一句先说谁是 uncles（舅舅、叔叔、伯伯），后面才说有几个。第 2 段也一样，第一句先说谁是 grandparents（祖父母和外祖父母），后面再一个个介绍。","","是我的舅舅或叔叔、伯伯"] ],
   l: "第 2 段介绍的是祖父母和外祖父母，第一句要先说清他们是谁，所以填 E。",
   w: {
     A: "They（她们）放在这里，前面找不到指的是谁。它说的是两位祖母，填在这一段最后的第 17 空。",
@@ -219,7 +219,7 @@
     D: "它说的是曾祖父母，是第 3 段的内容，填在第 18 空。",
     E: "先说清谁是祖父母和外祖父母，后面再一个个介绍，正好接上。" },
   k: "选句填空：每段第一句要说清话题",
-  e: "容易错选 A，因为它说的也是祖母。但 They（她们）前面要先有人，不能放在一段的开头。" },
+  e: "容易错选 A，因为它说的也是祖母。但 They（她们）前面要先说到两个人，这里前面还没有说到。" },
 "17": {
   ask: "这一空是第 2 段的最后一句。先看紧挨着的前两句介绍了谁，再选句子。",
   z: "她们两位都是我的祖母（奶奶和外婆）",
@@ -241,7 +241,7 @@
   z: "我也不太了解我的曾祖父母",
   m: [
     ["D|my great-grandparents","说的是同一种人",13,"their great-grandparents","第 3 段说的是 great-grandparents（曾祖父母）。五个选项里，只有 D 说到了 great-grandparents。","我的曾祖父母","自己的曾祖父母"],
-    ["D|either","前面也说了不",13,"don't know","either 是“也”，用在有 not（不）的句子里。第 3 段第一句说，许多人 don't know（不了解）曾祖父母。所以这里说“我也不了解”。","也","不了解"] ],
+    ["D|either","前面也说不了解",13,"don't know","either 是“也”，用在有 not（不）的句子里。第 3 段第一句说，许多人 don't know（不了解）曾祖父母。所以这里说“我也不了解”。","也","不了解"] ],
   l: "许多人都不了解曾祖父母，“我”也不太了解，所以填 D。",
   w: {
     A: "它说的是祖母，这一段讲的是曾祖父母。它填在第 2 段的第 17 空。",
@@ -362,7 +362,7 @@
   z: "老师们友好吗",
   m: [
     ["____","下一句的回答",4,"Yes","Mark 在下一句说 Yes, they are!（是的，他们很友好！）用 Yes（是的）来回答，说明本句问的是“是不是”。用 Are 开头的问句就可以这样回答。","","是的"],
-    ["A|the teachers","下一句用它代替",4,"they","下一句的 they（他们）指的就是本句的 the teachers（老师们）。Mark 接着又说到了 My Chinese teacher（我的语文老师），说明问的是老师。","老师们","他们"],
+    ["A|the teachers","就是下一句的",4,"they","下一句的 they（他们）指的就是本句的 the teachers（老师们）。Mark 接着又说到了 My Chinese teacher（我的语文老师），说明问的是老师。","老师们","他们"],
     ["A|nice","意思相同",4,"kind","Mark 说语文老师 really kind（特别和蔼）。kind 和 nice 意思差不多，都是说老师对人好。","友好","和蔼"] ],
   l: "Mark 回答 Yes, they are!，又夸老师和蔼，所以 Betty 问的是老师们友好吗，填 A。",
   w: {
@@ -450,13 +450,13 @@
 "31": {
   z: "友谊",
   m: [
-    ["____","后面讲的就是它",12,"with his friends' help","第 3 段说，小猪在朋友们的帮助下，能解决困难。朋友之间互相帮助，这就是友谊。","","在朋友们的帮助下"],
-    ["____","后面讲的就是它",11,"work together as a team","第 3 段还说，They（他们）作为一个团队一起工作。They 指的是小猪和其他小动物。大家一起做事，讲的也是友谊。","","作为一个团队一起工作"] ],
+    ["____","后面讲的是友谊",12,"with his friends' help","第 3 段说，小猪在朋友们的帮助下，能解决困难。朋友之间互相帮助，这就是友谊。","","在朋友们的帮助下"],
+    ["____","后面讲的是友谊",11,"work together as a team","第 3 段还说，They（他们）作为一个团队一起工作。They 指的是小猪和其他小动物。大家一起做事，讲的也是友谊。","","作为一个团队一起工作"] ],
   l: "故事里讲的是小猪和朋友们一起做事、互相帮助，所以选 friendship（友谊）。",
-  r: "friendship 是名词。它和 growth（成长）用 and（和）连在一起，都放在 about（关于）的后面。friend（朋友）后面加 ship，就变成 friendship（友谊）。",
+  r: "friendship 是名词。它和 growth（成长）用 and（和）连在一起，都放在 about（关于）的后面。friend（朋友）后面加 ship，就变成 friendship（友谊）。友谊在这里不能一个一个地数，所以不加 s。",
   w: {
-    A: ["n.","a Chinese teacher 语文老师；Teachers' Day 教师节","The teachers in our school are kind to every student.","我们学校的{老师们}对每个学生都很和蔼。","整个故事里没有老师，讲的是小猪和其他小动物。"],
-    B: ["n.","a story about friendship 关于友谊的故事","Friendship helps the little animals get through hard times.","{友谊}帮助小动物们度过困难的时光。","后面讲朋友们一起工作、互相帮助，正是友谊。"],
+    A: ["n.","a Chinese teacher 语文老师；Teachers' Day 教师节","The teachers in our school are kind to every student.","我们学校的{老师们}对每个学生都很和蔼。","文章里没有说到老师，讲的是小猪和其他小动物。"],
+    B: ["n.","a story about friendship 关于友谊的故事","Friendship is very important to these little animals.","{友谊}对这些小动物来说非常重要。","后面讲朋友们一起工作、互相帮助，正是友谊。"],
     C: ["n.","a big family 一个大家庭；family members 家庭成员","The pig in my story has a big family.","我故事里的小猪有一个大{家庭}。","故事里没有说到小猪的家人，只说到了他的 friends（朋友们）。"],
     D: ["n.","a new student 一名新学生；middle school students 中学生","Many students watch this film with their friends.","许多{学生}和朋友一起看这部电影。","students（学生）是喜欢看这部电影的人，不是故事里讲的内容。"] },
   k: "名词辨析：看后文讲了什么",
@@ -464,7 +464,7 @@
 "32": {
   z: "地方",
   m: [
-    ["____","后面说的就是它",4,"Langlang Mountain","空格后面有一条长横线，横线后面写着 Langlang Mountain（浪浪山）。这是在告诉我们，空格说的就是浪浪山。山是一个地方。","","浪浪山"],
+    ["____","后面说出名字",4,"Langlang Mountain","空格后面有一条长横线，横线后面写着 Langlang Mountain（浪浪山）。这是在告诉我们，空格说的就是浪浪山。山是一个地方。","","浪浪山"],
     ["____","下一句的那里",5,"there","下一句说，一只小猪住在 there（那里）。there 指的就是本句说的这个美丽的地方。","","那里"] ],
   l: "浪浪山是一座山，四个词里只有“地方”能用来说山，所以选 place。",
   r: "place 是可数名词，放在 There is（有）的后面。前面有 a，说的是一个，所以用单数。beautiful（美丽的）放在它前面修饰它。",
@@ -478,14 +478,14 @@
 "33": {
   z: "住",
   m: [
-    ["there","指的是",4,"Langlang Mountain","there（那里）指的是上一句的 Langlang Mountain（浪浪山）。所以本句说的是，小猪和浪浪山有什么关系。","那里","浪浪山"],
-    ["____","下一句在解释",6,"in the mountain","下一句说，他是 in the mountain（山里）的一只小动物。这说明小猪平时就在山里生活。","","山里"],
+    ["there","指的是",4,"Langlang Mountain","there（那里）指的是上一句的 Langlang Mountain（浪浪山）。所以本句说的是，一只小猪在浪浪山怎么样。","那里","浪浪山"],
+    ["____","下一句在解释",6,"in the mountain","下一句的 He（他）就是这只小猪。下一句说，他是 in the mountain（山里）的一只小动物。这说明小猪平时就在山里生活。","","山里"],
     ["____","后来才想离开",8,"leave the mountain","后面说，他想 leave the mountain（离开大山）。想离开，说明他现在就住在山里。","","离开大山"] ],
   l: "小猪是山里的小动物，他就住在浪浪山，所以选 lives。",
-  r: "lives 是谓语动词，主语是 A little pig（一只小猪）。这里说的是平时的情况，用一般现在时。主语是一个，live 后面加 s，变成 lives。",
+  r: "lives 是谓语动词，主语是 A little pig（一只小猪）。这里说的是平时的情况，用一般现在时。主语是第三人称单数，也就是可以换成“他、她、它”的一个，所以 live 后面加 s，变成 lives。",
   w: {
     A: ["v.","live in + 地方 住在某地；live a happy life 过幸福的生活","My best friend lives near a mountain with many trees.","我最好的朋友{住}在一座有很多树的山附近。","“一只小猪住在那里”，和下一句“山里的一只小动物”对得上。"],
-    B: ["v.","go to + 地方 去某地；go home 回家","My brother goes to the park with his friends.","我弟弟和朋友们一起{去}公园。","“去那里”说明他本来不在那里。可下一句说，他就是山里的小动物。"],
+    B: ["v.","go to + 地方 去某地；go home 回家","My brother goes to the park with his friends every Sunday.","我弟弟每个星期天都和朋友们一起{去}公园。","“去那里”说明他本来不在那里。可下一句说，他就是山里的小动物。"],
     C: ["v.","study hard 努力学习","Tom studies hard because he wants to be a doctor.","Tom {学习}很努力，因为他想当医生。","原文没有说小猪在山里学习，只说他每天干许多小活儿。"],
     D: ["v.","play football 踢足球；play with sb. 和某人一起玩","She plays in the garden after school every day.","她每天放学后在花园里{玩}。","下一句说他是山里的小动物，说的是他在哪里生活，不是在玩。"] },
   k: "动词辨析：看下一句的解释",
@@ -494,10 +494,10 @@
   z: "想",
   m: [
     ["But","转折",7,"many small jobs","上一句说，他每天都干 many small jobs（许多小活儿）。But（但是）后面要说不一样的事：他心里有别的想法。","但","许多小活儿"],
-    ["____","固定搭配",8,"to leave the mountain","want to do sth. 是“想要做某事”。空格后面正好是 to leave the mountain（离开大山）。","","离开大山"],
+    ["____","固定搭配",8,"to leave the mountain","want to do sth. 是“想要做某事”。空格后面正好是 to leave the mountain（离开大山）。needs 和 likes 后面也能接 to，所以还要看意思。","","离开大山"],
     ["____","这是他的心愿",8,"to see new things","他离开大山，是为了 to see new things（去看看新鲜事物）。这是他心里想做的事，所以用“想”。","","去看看新鲜事物"] ],
   l: "离开大山去看新鲜事物，是小猪心里想做的事，所以选 wants（想）。",
-  r: "wants 是谓语动词，主语是 he（他，指小猪）。这里用一般现在时，主语是一个，want 后面加 s。want 后面接 to，再接动词原形 leave。",
+  r: "wants 是谓语动词，主语是 he（他，指小猪）。这里用一般现在时，he 是第三人称单数，所以 want 后面加 s。want 后面接 to，再接动词原形 leave。",
   w: {
     A: ["v.","need to do sth. 需要做某事","He needs to finish the work before lunch today.","他今天{需要}在午饭前做完这项工作。","“需要离开”是说不走不行。原文说的是他想去看看新鲜事物，没有说不走不行。"],
     B: ["v.","help sb. (to) do sth. 帮助某人做某事","The little monkey helps his friends every day.","小猴子每天都{帮助}他的朋友们。","“帮助离开大山”，没有说帮助谁，意思不通。"],
@@ -516,7 +516,7 @@
     A: ["adj.","other + 复数名词 其他的……","Tom and the other boys are cleaning the classroom.","Tom 和{其他}男孩正在打扫教室。","小猪自己也是小动物，“其他小动物”就是除他以外的小动物。"],
     B: ["adj.","each + 单数名词 每一个……","Each animal in the story has its own dream.","故事里的{每}只动物都有自己的梦想。","each 后面要接单数名词。这里的 animals 是复数，不能用 each。"],
     C: ["adj.","not any 没有任何；any 常用在否定句和疑问句里","There aren't any trees on that small mountain.","那座小山上没有{任何}树。","any 常用在否定句和疑问句里。这里是肯定句，说的是小猪以外的小动物。"],
-    D: ["adj.","most people 大多数人；most of them 他们中的大多数","Most students in my class like films about animals.","我们班{大多数}学生喜欢关于动物的电影。","“大多数”是说超过一半。原文没有说小猪找了多少只小动物。"] },
+    D: ["adj.","most people 大多数人；most animals 大多数动物","Most students in my class like films about animals.","我们班{大多数}学生喜欢关于动物的电影。","“大多数”是说超过一半。原文没有说小猪找了多少只小动物。"] },
   k: "形容词辨析：other 加复数名词",
   e: "容易错选 B，因为“每只小动物”听着也通顺。但 each 后面只能接单数，这里是 animals。" },
 "36": {
@@ -557,8 +557,8 @@
   l: "空格后面说的是小猪不害怕的原因，所以选 because（因为）。",
   r: "because 是连词，把前后两个句子连起来，后面接原因。注意：because 和 so 不能在一句话里同时用。",
   w: {
-    A: ["conj.","A and B A 和 B","The little pig is kind, and everyone likes him.","小猪很善良，{而且}大家都喜欢他。","and 只是把两件事连起来，说不出他为什么不害怕。"],
-    B: ["conj.","前后意思相反时用；not A but B 不是 A 而是 B","The mountain is high, but we are not tired.","这座山很高，{但是}我们不累。","“但是”前后的意思要相反。不害怕困难和能解决困难，意思不相反。"],
+    A: ["conj.","A and B A 和 B","The mountain has many tall trees and beautiful flowers.","这座山上有许多大树{和}美丽的花。","and 只是把两件事连起来，说不出他为什么不害怕。"],
+    B: ["conj.","前后意思相反时用；old but useful 旧但是有用","The mountain is high, but we are not tired.","这座山很高，{但是}我们不累。","“但是”前后的意思要相反。不害怕困难和能解决困难，意思不相反。"],
     C: ["conj.","原因 + so + 结果","It was raining, so we stayed at home.","当时在下雨，{所以}我们待在家里。","so 后面要接结果。这里空格后面是原因，填进去就反了。"],
     D: ["conj.","结果 + because + 原因","I like this film because it is really warm.","我喜欢这部电影，{因为}它真的很温暖。","后面说他能解决困难，正是他不害怕的原因。"] },
   k: "连词辨析：后面是原因",
@@ -567,10 +567,10 @@
   z: "明白了",
   m: [
     ["____","明白的是这件事",13,"he can live a happy life","that 后面是一个完整的句子：即使在浪浪山，他也能过上幸福的生活。这是一个道理，是小猪最后“明白”的事。","","他也能过上幸福的生活"],
-    ["At last","和开头不一样了",8,"leave the mountain","第 2 段说，小猪想 leave the mountain（离开大山）。At last（最后），他知道在浪浪山也能幸福。他的想法变了，说明他明白了。","最后","离开大山"],
+    ["At last","和开头不一样了",8,"leave the mountain","第 2 段说，小猪想 leave the mountain（离开大山）。At last（最后），他觉得在浪浪山也能过得幸福。他的想法和开头不一样了，说明他明白了一件事。","最后","离开大山"],
     ["____","下一句也这样说",14,"finds his own value","下一句说，他找到了自己的价值。这也是说，小猪弄懂了以前不懂的事。","","找到了自己的价值"] ],
   l: "小猪最后明白了一个道理：在浪浪山也能过得幸福，所以选 knows（明白）。",
-  r: "knows 是谓语动词，主语是 the little pig（小猪）。这个故事用一般现在时来讲，主语是一个，know 后面加 s。knows 后面的 that 引出他明白了什么。",
+  r: "knows 是谓语动词，主语是 the little pig（小猪）。这个故事用一般现在时来讲。小猪可以换成“他”，是第三人称单数，所以 know 后面加 s。knows 后面的 that 引出他明白了什么。",
   w: {
     A: ["v.","know that… 知道……、明白……","Now she knows that good friends help each other.","现在她{明白}了，好朋友会互相帮助。","后面的 that 引出一个道理，正是小猪明白的事。"],
     B: ["v.","mean that… 意味着……；What does it mean? 它是什么意思？","The red light means that you must stop.","红灯{意味着}你必须停下来。","means 用来解释一句话或一件事的意思。这里没有要解释的话，说的是小猪懂得了什么。"],
