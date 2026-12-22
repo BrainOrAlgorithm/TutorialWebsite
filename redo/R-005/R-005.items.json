@@ -1,0 +1,159 @@
+{
+ "id": "R-005",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bend",
+   "pos": "",
+   "key": "bend",
+   "text": "bend.",
+   "ps": "bˈɛnd .",
+   "file": "audio/w/bend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mutton kebab",
+   "pos": "",
+   "key": "mutton-kebab",
+   "text": "mutton kebab.",
+   "ps": "mˈʌtᵊn kəbˈɑb .",
+   "file": "audio/w/mutton-kebab.opus"
+  },
+  {
+   "kind": "w",
+   "w": "some of …",
+   "pos": "phr.",
+   "key": "some-of~c8512462",
+   "text": "some of.",
+   "ps": "sˈʌm ʌv .",
+   "file": "audio/w/some-of~c8512462.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be weak in",
+   "pos": "",
+   "key": "be-weak-in",
+   "text": "be weak in.",
+   "ps": "bi wˈik ˈɪn .",
+   "file": "audio/w/be-weak-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What a + adj. + n. …!",
+   "pos": "phr.",
+   "key": "what-a-adj-n~e95b8c88",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
+   "file": "audio/w/what-a-adj-n~e95b8c88.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After dinner Max starts cleaning the table, but Grandma stops him.",
+   "key": "13e8fa0c",
+   "text": "After dinner Max starts cleaning the table, but Grandma stops him.",
+   "file": "audio/s/R-005/13e8fa0c.opus",
+   "ps": "ˈæftəɹ dˈɪnəɹ mˈæks stˈɑɹts klˈinɪŋ ðə tˈAbᵊl , bˌʌt ɡɹˈændmˌɑ stˈɑps hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Sure, I'd love to. When and where shall we meet?",
+   "key": "cadf369a",
+   "text": "A: Sure, I'd love to. When and where shall we meet?",
+   "file": "audio/s/R-005/cadf369a.opus",
+   "ps": "ˈA : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃˌæl wi mˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who went to Xueye Lake with you?",
+   "key": "725f10e3",
+   "text": "Who went to Xueye Lake with you?",
+   "file": "audio/s/R-005/725f10e3.opus",
+   "ps": "hˌu wˈɛnt tə ʃwˌɛjˈɛ lˈAk wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The owner smiled and answered, \"Certainly, but you must give me a period of your youth.\"",
+   "key": "5138ba6b",
+   "text": "The owner smiled and answered, \"Certainly, but you must give me a period of your youth.\"",
+   "file": "audio/s/R-005/5138ba6b.opus",
+   "ps": "ði ˈOnəɹ smˈIld ænd ˈænsəɹd , “ sˈɜɹtᵊnli , bˌʌt ju mˈʌst ɡˈɪv mˌi ɐ pˈɪɹiəd ʌv jʊɹ jˈuθ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Mei: The art building, because I like drawing. And next to it is a large sports field.",
+   "key": "e46461d8",
+   "text": "Li Mei: The art building, because I like drawing. And next to it is a large sports field.",
+   "file": "audio/s/R-005/e46461d8.opus",
+   "ps": "lˈi mˈA : ði ˈɑɹt bˈɪldɪŋ , bəkˈʌz ˌI lˈIk dɹˈɔɪŋ . ˌænd nˈɛkst tʊ ɪt ɪz ɐ lˈɑɹʤ spˈɔɹts fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why not change all the buttons on the jacket?\" says Alan.",
+   "key": "7e0f9f94",
+   "text": "\"Why not change all the buttons on the jacket?\" says Alan.",
+   "file": "audio/s/R-005/7e0f9f94.opus",
+   "ps": "“ wˌI nˌɑt ʧˈAnʤ ˈɔl ðə bˈʌtᵊnz ˌɔn ðə ʤˈækət ? ” sˈɛz ˈælən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · Visiting Grandparents' Farm",
+   "key": "f90b6a80",
+   "text": "A. Visiting Grandparents' Farm.",
+   "file": "audio/s/R-005/f90b6a80.opus",
+   "ps": "ˈA vˈɪzɪTɪŋ ɡɹˈændpˌɛɹənts fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can try drawing first, and then create the final one on the drawing paper.",
+   "key": "516654e2",
+   "text": "You can try drawing first, and then create the final one on the drawing paper.",
+   "file": "audio/s/R-005/516654e2.opus",
+   "ps": "jˌu kæn tɹˈI dɹˈɔɪŋ fˈɜɹst , ænd ðˈɛn kɹiˈAt ðə fˈInᵊl wˈʌn ˌɔn ðə dɹˈɔɪŋ pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She took a quick look at the old photo.",
+   "key": "a28d0cdc",
+   "text": "She took a quick look at the old photo.",
+   "file": "audio/s/R-005/a28d0cdc.opus",
+   "ps": "ʃˌi tˈʊk ɐ kwˈɪk lˈʊk æt ði ˈOld fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Me?",
+   "key": "d732db88",
+   "text": "\"Me?",
+   "file": "audio/s/R-005/d732db88.opus",
+   "ps": "“ mˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim loves Chinese music. He can play erhu very well.",
+   "key": "601c846b",
+   "text": "Jim loves Chinese music. He can play erhu very well.",
+   "file": "audio/s/R-005/601c846b.opus",
+   "ps": "ʤˈɪm lˈʌvz ʧˌInˈiz mjˈuzɪk . hˌi kæn plˈA əɹhˈu vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Miss Green is teaching us how to stay safe at school.",
+   "key": "765b9b4b",
+   "text": "Miss Green is teaching us how to stay safe at school.",
+   "file": "audio/s/R-005/765b9b4b.opus",
+   "ps": "mˈɪs ɡɹˈin ɪz tˈiʧɪŋ ˌʌs hˌW tə stˈA sˈAf æt skˈul ."
+  }
+ ]
+}
