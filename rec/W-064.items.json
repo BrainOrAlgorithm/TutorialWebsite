@@ -1,0 +1,2168 @@
+{
+ "id": "W-064",
+ "unknown": [
+  "Tel=tˈɛl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "task",
+   "pos": "n.",
+   "key": "task",
+   "text": "task.",
+   "ps": "tˈæsk .",
+   "file": "audio/w/task.opus"
+  },
+  {
+   "kind": "w",
+   "w": "task",
+   "pos": "",
+   "key": "task",
+   "text": "task.",
+   "ps": "tˈæsk .",
+   "file": "audio/w/task.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "v.",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "n.",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste + adj.",
+   "pos": "phr.",
+   "key": "taste-adj~7de04f02",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste-adj~7de04f02.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste great",
+   "pos": "",
+   "key": "taste-great",
+   "text": "taste great.",
+   "ps": "tˈAst ɡɹˈAt .",
+   "file": "audio/w/taste-great.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tasted",
+   "pos": "v.",
+   "key": "tasted",
+   "text": "tasted.",
+   "ps": "tˈAstᵻd .",
+   "file": "audio/w/tasted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tasteless",
+   "pos": "adj.",
+   "key": "tasteless",
+   "text": "tasteless.",
+   "ps": "tˈAstləs .",
+   "file": "audio/w/tasteless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tasteless",
+   "pos": "",
+   "key": "tasteless",
+   "text": "tasteless.",
+   "ps": "tˈAstləs .",
+   "file": "audio/w/tasteless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tastes",
+   "pos": "v.",
+   "key": "tastes",
+   "text": "tastes.",
+   "ps": "tˈAsts .",
+   "file": "audio/w/tastes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tasty",
+   "pos": "",
+   "key": "tasty",
+   "text": "tasty.",
+   "ps": "tˈAsti .",
+   "file": "audio/w/tasty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tasty",
+   "pos": "adj.",
+   "key": "tasty",
+   "text": "tasty.",
+   "ps": "tˈAsti .",
+   "file": "audio/w/tasty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taught",
+   "pos": "v.",
+   "key": "taught",
+   "text": "taught.",
+   "ps": "tˈɔt .",
+   "file": "audio/w/taught.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taught",
+   "pos": "",
+   "key": "taught",
+   "text": "taught.",
+   "ps": "tˈɔt .",
+   "file": "audio/w/taught.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taxi",
+   "pos": "n.",
+   "key": "taxi",
+   "text": "taxi.",
+   "ps": "tˈæksi .",
+   "file": "audio/w/taxi.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea",
+   "pos": "n.",
+   "key": "tea",
+   "text": "tea.",
+   "ps": "tˈi .",
+   "file": "audio/w/tea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea bag",
+   "pos": "phr.",
+   "key": "tea-bag",
+   "text": "tea bag.",
+   "ps": "tˈi bˈæɡ .",
+   "file": "audio/w/tea-bag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea bag",
+   "pos": "",
+   "key": "tea-bag",
+   "text": "tea bag.",
+   "ps": "tˈi bˈæɡ .",
+   "file": "audio/w/tea-bag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea museum",
+   "pos": "",
+   "key": "tea-museum",
+   "text": "tea museum.",
+   "ps": "tˈi mjuzˈiəm .",
+   "file": "audio/w/tea-museum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach",
+   "pos": "v.",
+   "key": "teach",
+   "text": "teach.",
+   "ps": "tˈiʧ .",
+   "file": "audio/w/teach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach",
+   "pos": "",
+   "key": "teach",
+   "text": "teach.",
+   "ps": "tˈiʧ .",
+   "file": "audio/w/teach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach oneself",
+   "pos": "phr.",
+   "key": "teach-oneself",
+   "text": "teach oneself.",
+   "ps": "tˈiʧ wˌʌnsˈɛlf .",
+   "file": "audio/w/teach-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach oneself",
+   "pos": "",
+   "key": "teach-oneself",
+   "text": "teach oneself.",
+   "ps": "tˈiʧ wˌʌnsˈɛlf .",
+   "file": "audio/w/teach-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach others",
+   "pos": "",
+   "key": "teach-others",
+   "text": "teach others.",
+   "ps": "tˈiʧ ˈʌðəɹz .",
+   "file": "audio/w/teach-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. a lesson",
+   "pos": "phr.",
+   "key": "teach-sb-a-lesson~d05e7b34",
+   "text": "teach somebody a lesson.",
+   "ps": "tˈiʧ sˈʌmbədi ɐ lˈɛsən .",
+   "file": "audio/w/teach-sb-a-lesson~d05e7b34.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb about sth",
+   "pos": "phr.",
+   "key": "teach-sb-about-sth",
+   "text": "teach somebody about something.",
+   "ps": "tˈiʧ sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-about-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. how to do",
+   "pos": "",
+   "key": "teach-sb-how-to-do~1e5cb72f",
+   "text": "teach somebody how to do.",
+   "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu .",
+   "file": "audio/w/teach-sb-how-to-do~1e5cb72f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. how to do",
+   "pos": "phr.",
+   "key": "teach-sb-how-to-do~1e5cb72f",
+   "text": "teach somebody how to do.",
+   "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu .",
+   "file": "audio/w/teach-sb-how-to-do~1e5cb72f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. how to do sth.",
+   "pos": "phr.",
+   "key": "teach-sb-how-to-do-sth~320873e8",
+   "text": "teach somebody how to do something.",
+   "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-how-to-do-sth~320873e8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb how to do sth",
+   "pos": "phr.",
+   "key": "teach-sb-how-to-do-sth",
+   "text": "teach somebody how to do something.",
+   "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-how-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. how to do sth.",
+   "pos": "",
+   "key": "teach-sb-how-to-do-sth~320873e8",
+   "text": "teach somebody how to do something.",
+   "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-how-to-do-sth~320873e8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb not to do sth",
+   "pos": "phr.",
+   "key": "teach-sb-not-to-do-sth",
+   "text": "teach somebody not to do something.",
+   "ps": "tˈiʧ sˈʌmbədi nˌɑt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-not-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. sth.",
+   "pos": "phr.",
+   "key": "teach-sb-sth~df1dd62c",
+   "text": "teach somebody something.",
+   "ps": "tˈiʧ sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-sth~df1dd62c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. that ...",
+   "pos": "phr.",
+   "key": "teach-sb-that~6bf6d9fe",
+   "text": "teach somebody that.",
+   "ps": "tˈiʧ sˈʌmbədi ðˈæt .",
+   "file": "audio/w/teach-sb-that~6bf6d9fe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. that …",
+   "pos": "phr.",
+   "key": "teach-sb-that~6cdee824",
+   "text": "teach somebody that.",
+   "ps": "tˈiʧ sˈʌmbədi ðˈæt .",
+   "file": "audio/w/teach-sb-that~6cdee824.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb to do",
+   "pos": "phr.",
+   "key": "teach-sb-to-do",
+   "text": "teach somebody to do.",
+   "ps": "tˈiʧ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/teach-sb-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. to do",
+   "pos": "phr.",
+   "key": "teach-sb-to-do~84ab0f99",
+   "text": "teach somebody to do.",
+   "ps": "tˈiʧ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/teach-sb-to-do~84ab0f99.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb to do sth",
+   "pos": "phr.",
+   "key": "teach-sb-to-do-sth",
+   "text": "teach somebody to do something.",
+   "ps": "tˈiʧ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. to do sth.",
+   "pos": "phr.",
+   "key": "teach-sb-to-do-sth~2fb56dde",
+   "text": "teach somebody to do something.",
+   "ps": "tˈiʧ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-to-do-sth~2fb56dde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. to do sth.",
+   "pos": "",
+   "key": "teach-sb-to-do-sth~2fb56dde",
+   "text": "teach somebody to do something.",
+   "ps": "tˈiʧ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/teach-sb-to-do-sth~2fb56dde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. what to do",
+   "pos": "phr.",
+   "key": "teach-sb-what-to-do~8d6f3639",
+   "text": "teach somebody what to do.",
+   "ps": "tˈiʧ sˈʌmbədi wˌʌt tə dˈu .",
+   "file": "audio/w/teach-sb-what-to-do~8d6f3639.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teacher",
+   "pos": "n.",
+   "key": "teacher",
+   "text": "teacher.",
+   "ps": "tˈiʧəɹ .",
+   "file": "audio/w/teacher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teacher's",
+   "pos": "",
+   "key": "teacher-s~08b6819f",
+   "text": "teacher's.",
+   "ps": "tˈiʧəɹz .",
+   "file": "audio/w/teacher-s~08b6819f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teachers",
+   "pos": "n.",
+   "key": "teachers",
+   "text": "teachers.",
+   "ps": "tˈiʧəɹz .",
+   "file": "audio/w/teachers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teachers' building",
+   "pos": "",
+   "key": "teachers-building~e018350d",
+   "text": "teachers' building.",
+   "ps": "tˈiʧəɹz bˈɪldɪŋ .",
+   "file": "audio/w/teachers-building~e018350d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaches",
+   "pos": "v.",
+   "key": "teaches",
+   "text": "teaches.",
+   "ps": "tˈiʧᵻz .",
+   "file": "audio/w/teaches.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaching",
+   "pos": "n.",
+   "key": "teaching",
+   "text": "teaching.",
+   "ps": "tˈiʧɪŋ .",
+   "file": "audio/w/teaching.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaching",
+   "pos": "v.",
+   "key": "teaching",
+   "text": "teaching.",
+   "ps": "tˈiʧɪŋ .",
+   "file": "audio/w/teaching.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaching building",
+   "pos": "phr.",
+   "key": "teaching-building",
+   "text": "teaching building.",
+   "ps": "tˈiʧɪŋ bˈɪldɪŋ .",
+   "file": "audio/w/teaching-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaching building",
+   "pos": "",
+   "key": "teaching-building",
+   "text": "teaching building.",
+   "ps": "tˈiʧɪŋ bˈɪldɪŋ .",
+   "file": "audio/w/teaching-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teacup",
+   "pos": "n.",
+   "key": "teacup",
+   "text": "teacup.",
+   "ps": "tˈikˌʌp .",
+   "file": "audio/w/teacup.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team",
+   "pos": "n.",
+   "key": "team",
+   "text": "team.",
+   "ps": "tˈim .",
+   "file": "audio/w/team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team",
+   "pos": "",
+   "key": "team",
+   "text": "team.",
+   "ps": "tˈim .",
+   "file": "audio/w/team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team building",
+   "pos": "phr.",
+   "key": "team-building",
+   "text": "team building.",
+   "ps": "tˈim bˈɪldɪŋ .",
+   "file": "audio/w/team-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team-building",
+   "pos": "adj.",
+   "key": "team-building~9f2a54a7",
+   "text": "team-building.",
+   "ps": "tˌimbˈɪldɪŋ .",
+   "file": "audio/w/team-building~9f2a54a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team-building",
+   "pos": "",
+   "key": "team-building~9f2a54a7",
+   "text": "team-building.",
+   "ps": "tˌimbˈɪldɪŋ .",
+   "file": "audio/w/team-building~9f2a54a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team spirit",
+   "pos": "phr.",
+   "key": "team-spirit",
+   "text": "team spirit.",
+   "ps": "tˈim spˈɪɹət .",
+   "file": "audio/w/team-spirit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team spirit",
+   "pos": "",
+   "key": "team-spirit",
+   "text": "team spirit.",
+   "ps": "tˈim spˈɪɹət .",
+   "file": "audio/w/team-spirit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team sport",
+   "pos": "phr.",
+   "key": "team-sport",
+   "text": "team sport.",
+   "ps": "tˈim spˈɔɹt .",
+   "file": "audio/w/team-sport.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team sport",
+   "pos": "",
+   "key": "team-sport",
+   "text": "team sport.",
+   "ps": "tˈim spˈɔɹt .",
+   "file": "audio/w/team-sport.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team up with",
+   "pos": "phr.",
+   "key": "team-up-with",
+   "text": "team up with.",
+   "ps": "tˈim ˌʌp wɪð .",
+   "file": "audio/w/team-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team up with",
+   "pos": "",
+   "key": "team-up-with",
+   "text": "team up with.",
+   "ps": "tˈim ˌʌp wɪð .",
+   "file": "audio/w/team-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teammate",
+   "pos": "n.",
+   "key": "teammate",
+   "text": "teammate.",
+   "ps": "tˈimmˌAt .",
+   "file": "audio/w/teammate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teammate",
+   "pos": "",
+   "key": "teammate",
+   "text": "teammate.",
+   "ps": "tˈimmˌAt .",
+   "file": "audio/w/teammate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teammates",
+   "pos": "n.",
+   "key": "teammates",
+   "text": "teammates.",
+   "ps": "tˈimmˌAts .",
+   "file": "audio/w/teammates.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork",
+   "pos": "n.",
+   "key": "teamwork",
+   "text": "teamwork.",
+   "ps": "tˈimwˌɜɹk .",
+   "file": "audio/w/teamwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork",
+   "pos": "",
+   "key": "teamwork",
+   "text": "teamwork.",
+   "ps": "tˈimwˌɜɹk .",
+   "file": "audio/w/teamwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tear",
+   "pos": "n.",
+   "key": "tear",
+   "text": "tear.",
+   "ps": "tˈɪɹ .",
+   "file": "audio/w/tear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tear",
+   "pos": "",
+   "key": "tear",
+   "text": "tear.",
+   "ps": "tˈɪɹ .",
+   "file": "audio/w/tear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tears",
+   "pos": "n.",
+   "key": "tears",
+   "text": "tears.",
+   "ps": "tˈɪɹz .",
+   "file": "audio/w/tears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tease",
+   "pos": "v.",
+   "key": "tease",
+   "text": "tease.",
+   "ps": "tˈiz .",
+   "file": "audio/w/tease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tease",
+   "pos": "",
+   "key": "tease",
+   "text": "tease.",
+   "ps": "tˈiz .",
+   "file": "audio/w/tease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaspoon",
+   "pos": "n.",
+   "key": "teaspoon",
+   "text": "teaspoon.",
+   "ps": "tˈispˌun .",
+   "file": "audio/w/teaspoon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaspoon",
+   "pos": "",
+   "key": "teaspoon",
+   "text": "teaspoon.",
+   "ps": "tˈispˌun .",
+   "file": "audio/w/teaspoon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tech",
+   "pos": "n.",
+   "key": "tech",
+   "text": "tech.",
+   "ps": "tˈɛk .",
+   "file": "audio/w/tech.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tech",
+   "pos": "",
+   "key": "tech",
+   "text": "tech.",
+   "ps": "tˈɛk .",
+   "file": "audio/w/tech.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tech business",
+   "pos": "phr.",
+   "key": "tech-business",
+   "text": "tech business.",
+   "ps": "tˈɛk bˈɪznəs .",
+   "file": "audio/w/tech-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tech-free",
+   "pos": "adj.",
+   "key": "tech-free~7db4456a",
+   "text": "tech-free.",
+   "ps": "tˌɛkfɹˈi .",
+   "file": "audio/w/tech-free~7db4456a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technical",
+   "pos": "adj.",
+   "key": "technical",
+   "text": "technical.",
+   "ps": "tˈɛknəkᵊl .",
+   "file": "audio/w/technical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technical",
+   "pos": "",
+   "key": "technical",
+   "text": "technical.",
+   "ps": "tˈɛknəkᵊl .",
+   "file": "audio/w/technical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technician",
+   "pos": "n.",
+   "key": "technician",
+   "text": "technician.",
+   "ps": "tɛknˈɪʃən .",
+   "file": "audio/w/technician.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technician",
+   "pos": "",
+   "key": "technician",
+   "text": "technician.",
+   "ps": "tɛknˈɪʃən .",
+   "file": "audio/w/technician.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technique",
+   "pos": "n.",
+   "key": "technique",
+   "text": "technique.",
+   "ps": "tɛknˈik .",
+   "file": "audio/w/technique.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technique",
+   "pos": "",
+   "key": "technique",
+   "text": "technique.",
+   "ps": "tɛknˈik .",
+   "file": "audio/w/technique.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technology",
+   "pos": "n.",
+   "key": "technology",
+   "text": "technology.",
+   "ps": "tɛknˈɑləʤi .",
+   "file": "audio/w/technology.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technology",
+   "pos": "",
+   "key": "technology",
+   "text": "technology.",
+   "ps": "tɛknˈɑləʤi .",
+   "file": "audio/w/technology.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technology park",
+   "pos": "phr.",
+   "key": "technology-park",
+   "text": "technology park.",
+   "ps": "tɛknˈɑləʤi pˈɑɹk .",
+   "file": "audio/w/technology-park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teen",
+   "pos": "n.",
+   "key": "teen",
+   "text": "teen.",
+   "ps": "tˈin .",
+   "file": "audio/w/teen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teenage",
+   "pos": "adj.",
+   "key": "teenage",
+   "text": "teenage.",
+   "ps": "tˈinˌAʤ .",
+   "file": "audio/w/teenage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teenage",
+   "pos": "",
+   "key": "teenage",
+   "text": "teenage.",
+   "ps": "tˈinˌAʤ .",
+   "file": "audio/w/teenage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teenager",
+   "pos": "n.",
+   "key": "teenager",
+   "text": "teenager.",
+   "ps": "tˈinˌAʤəɹ .",
+   "file": "audio/w/teenager.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teenager",
+   "pos": "",
+   "key": "teenager",
+   "text": "teenager.",
+   "ps": "tˈinˌAʤəɹ .",
+   "file": "audio/w/teenager.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teeth",
+   "pos": "",
+   "key": "teeth",
+   "text": "teeth.",
+   "ps": "tˈiθ .",
+   "file": "audio/w/teeth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Tel (telephone)",
+   "pos": "n.",
+   "key": "tel-telephone~19872649",
+   "text": "Tel, telephone.",
+   "ps": "tˈɛl , tˈɛləfˌOn .",
+   "file": "audio/w/tel-telephone~19872649.opus"
+  },
+  {
+   "kind": "w",
+   "w": "telephone",
+   "pos": "n.",
+   "key": "telephone",
+   "text": "telephone.",
+   "ps": "tˈɛləfˌOn .",
+   "file": "audio/w/telephone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "telephone number",
+   "pos": "",
+   "key": "telephone-number",
+   "text": "telephone number.",
+   "ps": "tˈɛləfˌOn nˈʌmbəɹ .",
+   "file": "audio/w/telephone-number.opus"
+  },
+  {
+   "kind": "w",
+   "w": "telephone number",
+   "pos": "phr.",
+   "key": "telephone-number",
+   "text": "telephone number.",
+   "ps": "tˈɛləfˌOn nˈʌmbəɹ .",
+   "file": "audio/w/telephone-number.opus"
+  },
+  {
+   "kind": "w",
+   "w": "telescope",
+   "pos": "n.",
+   "key": "telescope",
+   "text": "telescope.",
+   "ps": "tˈɛləskˌOp .",
+   "file": "audio/w/telescope.opus"
+  },
+  {
+   "kind": "w",
+   "w": "telescope",
+   "pos": "",
+   "key": "telescope",
+   "text": "telescope.",
+   "ps": "tˈɛləskˌOp .",
+   "file": "audio/w/telescope.opus"
+  },
+  {
+   "kind": "w",
+   "w": "television",
+   "pos": "n.",
+   "key": "television",
+   "text": "television.",
+   "ps": "tˈɛləvˌɪʒən .",
+   "file": "audio/w/television.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell",
+   "pos": "v.",
+   "key": "tell",
+   "text": "tell.",
+   "ps": "tˈɛl .",
+   "file": "audio/w/tell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell a joke",
+   "pos": "phr.",
+   "key": "tell-a-joke",
+   "text": "tell a joke.",
+   "ps": "tˈɛl ɐ ʤˈOk .",
+   "file": "audio/w/tell-a-joke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell a lie",
+   "pos": "",
+   "key": "tell-a-lie",
+   "text": "tell a lie.",
+   "ps": "tˈɛl ɐ lˈI .",
+   "file": "audio/w/tell-a-lie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell a story",
+   "pos": "phr.",
+   "key": "tell-a-story",
+   "text": "tell a story.",
+   "ps": "tˈɛl ɐ stˈɔɹi .",
+   "file": "audio/w/tell-a-story.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell apart",
+   "pos": "phr.",
+   "key": "tell-apart",
+   "text": "tell apart.",
+   "ps": "tˈɛl əpˈɑɹt .",
+   "file": "audio/w/tell-apart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell jokes",
+   "pos": "phr.",
+   "key": "tell-jokes",
+   "text": "tell jokes.",
+   "ps": "tˈɛl ʤˈOks .",
+   "file": "audio/w/tell-jokes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell jokes",
+   "pos": "",
+   "key": "tell-jokes",
+   "text": "tell jokes.",
+   "ps": "tˈɛl ʤˈOks .",
+   "file": "audio/w/tell-jokes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell on sb",
+   "pos": "phr.",
+   "key": "tell-on-sb",
+   "text": "tell on somebody.",
+   "ps": "tˈɛl ˌɔn sˈʌmbədi .",
+   "file": "audio/w/tell-on-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell on sb.",
+   "pos": "",
+   "key": "tell-on-sb~f457c952",
+   "text": "tell on somebody.",
+   "ps": "tˈɛl ˌɔn sˈʌmbədi .",
+   "file": "audio/w/tell-on-sb~f457c952.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. about",
+   "pos": "phr.",
+   "key": "tell-sb-about~d3147dca",
+   "text": "tell somebody about.",
+   "ps": "tˈɛl sˈʌmbədi əbˈWt .",
+   "file": "audio/w/tell-sb-about~d3147dca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb about sth",
+   "pos": "phr.",
+   "key": "tell-sb-about-sth",
+   "text": "tell somebody about something.",
+   "ps": "tˈɛl sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-about-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. about sth.",
+   "pos": "",
+   "key": "tell-sb-about-sth~72b34337",
+   "text": "tell somebody about something.",
+   "ps": "tˈɛl sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-about-sth~72b34337.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. about sth.",
+   "pos": "phr.",
+   "key": "tell-sb-about-sth~72b34337",
+   "text": "tell somebody about something.",
+   "ps": "tˈɛl sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-about-sth~72b34337.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. how to do sth.",
+   "pos": "phr.",
+   "key": "tell-sb-how-to-do-sth~034534e8",
+   "text": "tell somebody how to do something.",
+   "ps": "tˈɛl sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-how-to-do-sth~034534e8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb not to do sth",
+   "pos": "phr.",
+   "key": "tell-sb-not-to-do-sth",
+   "text": "tell somebody not to do something.",
+   "ps": "tˈɛl sˈʌmbədi nˌɑt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-not-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. something about …",
+   "pos": "phr.",
+   "key": "tell-sb-something-about~80b7d9b2",
+   "text": "tell somebody something about something.",
+   "ps": "tˈɛl sˈʌmbədi sˈʌmθˌɪŋ əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-something-about~80b7d9b2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb sth",
+   "pos": "phr.",
+   "key": "tell-sb-sth",
+   "text": "tell somebody something.",
+   "ps": "tˈɛl sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. that …",
+   "pos": "phr.",
+   "key": "tell-sb-that~f7cbf124",
+   "text": "tell somebody that.",
+   "ps": "tˈɛl sˈʌmbədi ðˈæt .",
+   "file": "audio/w/tell-sb-that~f7cbf124.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb that ...",
+   "pos": "phr.",
+   "key": "tell-sb-that~9d29f88a",
+   "text": "tell somebody that.",
+   "ps": "tˈɛl sˈʌmbədi ðˈæt .",
+   "file": "audio/w/tell-sb-that~9d29f88a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. the truth",
+   "pos": "phr.",
+   "key": "tell-sb-the-truth~84b15669",
+   "text": "tell somebody the truth.",
+   "ps": "tˈɛl sˈʌmbədi ðə tɹˈuθ .",
+   "file": "audio/w/tell-sb-the-truth~84b15669.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. the truth",
+   "pos": "",
+   "key": "tell-sb-the-truth~84b15669",
+   "text": "tell somebody the truth.",
+   "ps": "tˈɛl sˈʌmbədi ðə tɹˈuθ .",
+   "file": "audio/w/tell-sb-the-truth~84b15669.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb to do",
+   "pos": "phr.",
+   "key": "tell-sb-to-do",
+   "text": "tell somebody to do.",
+   "ps": "tˈɛl sˈʌmbədi tə dˈu .",
+   "file": "audio/w/tell-sb-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. to do sth.",
+   "pos": "phr.",
+   "key": "tell-sb-to-do-sth~33381ede",
+   "text": "tell somebody to do something.",
+   "ps": "tˈɛl sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-to-do-sth~33381ede.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb to do sth",
+   "pos": "phr.",
+   "key": "tell-sb-to-do-sth",
+   "text": "tell somebody to do something.",
+   "ps": "tˈɛl sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. to do sth",
+   "pos": "phr.",
+   "key": "tell-sb-to-do-sth~b075a844",
+   "text": "tell somebody to do something.",
+   "ps": "tˈɛl sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-to-do-sth~b075a844.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell stories",
+   "pos": "phr.",
+   "key": "tell-stories",
+   "text": "tell stories.",
+   "ps": "tˈɛl stˈɔɹiz .",
+   "file": "audio/w/tell-stories.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the difference between ... and ...",
+   "pos": "phr.",
+   "key": "tell-the-difference-between-and~ab0b32b5",
+   "text": "tell the difference between something and something.",
+   "ps": "tˈɛl ðə dˈɪfəɹəns bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-the-difference-between-and~ab0b32b5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the time",
+   "pos": "phr.",
+   "key": "tell-the-time",
+   "text": "tell the time.",
+   "ps": "tˈɛl ðə tˈIm .",
+   "file": "audio/w/tell-the-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the truth",
+   "pos": "",
+   "key": "tell-the-truth",
+   "text": "tell the truth.",
+   "ps": "tˈɛl ðə tɹˈuθ .",
+   "file": "audio/w/tell-the-truth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the truth",
+   "pos": "phr.",
+   "key": "tell-the-truth",
+   "text": "tell the truth.",
+   "ps": "tˈɛl ðə tɹˈuθ .",
+   "file": "audio/w/tell-the-truth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tells",
+   "pos": "v.",
+   "key": "tells",
+   "text": "tells.",
+   "ps": ".",
+   "file": "audio/w/tells.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temper",
+   "pos": "n.",
+   "key": "temper",
+   "text": "temper.",
+   "ps": "tˈɛmpəɹ .",
+   "file": "audio/w/temper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temper",
+   "pos": "",
+   "key": "temper",
+   "text": "temper.",
+   "ps": "tˈɛmpəɹ .",
+   "file": "audio/w/temper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temperature",
+   "pos": "n.",
+   "key": "temperature",
+   "text": "temperature.",
+   "ps": "tˈɛmpɹəʧəɹ .",
+   "file": "audio/w/temperature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temperature",
+   "pos": "",
+   "key": "temperature",
+   "text": "temperature.",
+   "ps": "tˈɛmpɹəʧəɹ .",
+   "file": "audio/w/temperature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temple",
+   "pos": "n.",
+   "key": "temple",
+   "text": "temple.",
+   "ps": "tˈɛmpᵊl .",
+   "file": "audio/w/temple.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temple fair",
+   "pos": "phr.",
+   "key": "temple-fair",
+   "text": "temple fair.",
+   "ps": "tˈɛmpᵊl fˈɛɹ .",
+   "file": "audio/w/temple-fair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temple fair",
+   "pos": "",
+   "key": "temple-fair",
+   "text": "temple fair.",
+   "ps": "tˈɛmpᵊl fˈɛɹ .",
+   "file": "audio/w/temple-fair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temporarily",
+   "pos": "adv.",
+   "key": "temporarily",
+   "text": "temporarily.",
+   "ps": "tˈɛmpəɹˌɛɹəli .",
+   "file": "audio/w/temporarily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temporarily",
+   "pos": "",
+   "key": "temporarily",
+   "text": "temporarily.",
+   "ps": "tˈɛmpəɹˌɛɹəli .",
+   "file": "audio/w/temporarily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temporary",
+   "pos": "adj.",
+   "key": "temporary",
+   "text": "temporary.",
+   "ps": "tˈɛmpəɹˌɛɹi .",
+   "file": "audio/w/temporary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temporary",
+   "pos": "",
+   "key": "temporary",
+   "text": "temporary.",
+   "ps": "tˈɛmpəɹˌɛɹi .",
+   "file": "audio/w/temporary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tempting",
+   "pos": "adj.",
+   "key": "tempting",
+   "text": "tempting.",
+   "ps": "tˈɛmptɪŋ .",
+   "file": "audio/w/tempting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tempting",
+   "pos": "",
+   "key": "tempting",
+   "text": "tempting.",
+   "ps": "tˈɛmptɪŋ .",
+   "file": "audio/w/tempting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis",
+   "pos": "n.",
+   "key": "tennis",
+   "text": "tennis.",
+   "ps": "tˈɛnəs .",
+   "file": "audio/w/tennis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis",
+   "pos": "",
+   "key": "tennis",
+   "text": "tennis.",
+   "ps": "tˈɛnəs .",
+   "file": "audio/w/tennis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis ball",
+   "pos": "",
+   "key": "tennis-ball",
+   "text": "tennis ball.",
+   "ps": "tˈɛnəs bˈɔl .",
+   "file": "audio/w/tennis-ball.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis racket",
+   "pos": "",
+   "key": "tennis-racket",
+   "text": "tennis racket.",
+   "ps": "tˈɛnəs ɹˈækət .",
+   "file": "audio/w/tennis-racket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis racket",
+   "pos": "phr.",
+   "key": "tennis-racket",
+   "text": "tennis racket.",
+   "ps": "tˈɛnəs ɹˈækət .",
+   "file": "audio/w/tennis-racket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tens of thousands of",
+   "pos": "phr.",
+   "key": "tens-of-thousands-of",
+   "text": "tens of thousands of.",
+   "ps": "tˈɛnz ʌv θˈWzᵊndz ʌv .",
+   "file": "audio/w/tens-of-thousands-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tens of thousands of",
+   "pos": "",
+   "key": "tens-of-thousands-of",
+   "text": "tens of thousands of.",
+   "ps": "tˈɛnz ʌv θˈWzᵊndz ʌv .",
+   "file": "audio/w/tens-of-thousands-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tense",
+   "pos": "adj.",
+   "key": "tense",
+   "text": "tense.",
+   "ps": "tˈɛns .",
+   "file": "audio/w/tense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tense",
+   "pos": "n.",
+   "key": "tense",
+   "text": "tense.",
+   "ps": "tˈɛns .",
+   "file": "audio/w/tense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tense",
+   "pos": "",
+   "key": "tense",
+   "text": "tense.",
+   "ps": "tˈɛns .",
+   "file": "audio/w/tense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tent",
+   "pos": "n.",
+   "key": "tent",
+   "text": "tent.",
+   "ps": "tˈɛnt .",
+   "file": "audio/w/tent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tent",
+   "pos": "",
+   "key": "tent",
+   "text": "tent.",
+   "ps": "tˈɛnt .",
+   "file": "audio/w/tent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "term",
+   "pos": "n.",
+   "key": "term",
+   "text": "term.",
+   "ps": "tˈɜɹm .",
+   "file": "audio/w/term.opus"
+  },
+  {
+   "kind": "w",
+   "w": "term",
+   "pos": "",
+   "key": "term",
+   "text": "term.",
+   "ps": "tˈɜɹm .",
+   "file": "audio/w/term.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terraced field",
+   "pos": "phr.",
+   "key": "terraced-field",
+   "text": "terraced field.",
+   "ps": "tˈɛɹəst fˈild .",
+   "file": "audio/w/terraced-field.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terrible",
+   "pos": "adj.",
+   "key": "terrible",
+   "text": "terrible.",
+   "ps": "tˈɛɹəbᵊl .",
+   "file": "audio/w/terrible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terrible",
+   "pos": "",
+   "key": "terrible",
+   "text": "terrible.",
+   "ps": "tˈɛɹəbᵊl .",
+   "file": "audio/w/terrible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terribly",
+   "pos": "adv.",
+   "key": "terribly",
+   "text": "terribly.",
+   "ps": "tˈɛɹəbli .",
+   "file": "audio/w/terribly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terribly",
+   "pos": "",
+   "key": "terribly",
+   "text": "terribly.",
+   "ps": "tˈɛɹəbli .",
+   "file": "audio/w/terribly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "territorial",
+   "pos": "adj.",
+   "key": "territorial",
+   "text": "territorial.",
+   "ps": "tˌɛɹətˈɔɹiəl .",
+   "file": "audio/w/territorial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "test",
+   "pos": "n.",
+   "key": "test",
+   "text": "test.",
+   "ps": "tˈɛst .",
+   "file": "audio/w/test.opus"
+  },
+  {
+   "kind": "w",
+   "w": "test",
+   "pos": "",
+   "key": "test",
+   "text": "test.",
+   "ps": "tˈɛst .",
+   "file": "audio/w/test.opus"
+  },
+  {
+   "kind": "w",
+   "w": "test",
+   "pos": "v.",
+   "key": "test",
+   "text": "test.",
+   "ps": "tˈɛst .",
+   "file": "audio/w/test.opus"
+  },
+  {
+   "kind": "w",
+   "w": "test paper",
+   "pos": "phr.",
+   "key": "test-paper",
+   "text": "test paper.",
+   "ps": "tˈɛst pˈApəɹ .",
+   "file": "audio/w/test-paper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tested",
+   "pos": "v.",
+   "key": "tested",
+   "text": "tested.",
+   "ps": "tˈɛstᵻd .",
+   "file": "audio/w/tested.opus"
+  },
+  {
+   "kind": "w",
+   "w": "testing",
+   "pos": "adj.",
+   "key": "testing",
+   "text": "testing.",
+   "ps": "tˈɛstɪŋ .",
+   "file": "audio/w/testing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "testing ground",
+   "pos": "phr.",
+   "key": "testing-ground",
+   "text": "testing ground.",
+   "ps": "tˈɛstɪŋ ɡɹˈWnd .",
+   "file": "audio/w/testing-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "text",
+   "pos": "n.",
+   "key": "text",
+   "text": "text.",
+   "ps": "tˈɛkst .",
+   "file": "audio/w/text.opus"
+  },
+  {
+   "kind": "w",
+   "w": "text",
+   "pos": "v.",
+   "key": "text",
+   "text": "text.",
+   "ps": "tˈɛkst .",
+   "file": "audio/w/text.opus"
+  },
+  {
+   "kind": "w",
+   "w": "text",
+   "pos": "",
+   "key": "text",
+   "text": "text.",
+   "ps": "tˈɛkst .",
+   "file": "audio/w/text.opus"
+  },
+  {
+   "kind": "w",
+   "w": "text message",
+   "pos": "phr.",
+   "key": "text-message",
+   "text": "text message.",
+   "ps": "tˈɛkst mˈɛsɪʤ .",
+   "file": "audio/w/text-message.opus"
+  },
+  {
+   "kind": "w",
+   "w": "text message",
+   "pos": "",
+   "key": "text-message",
+   "text": "text message.",
+   "ps": "tˈɛkst mˈɛsɪʤ .",
+   "file": "audio/w/text-message.opus"
+  },
+  {
+   "kind": "w",
+   "w": "textbook",
+   "pos": "n.",
+   "key": "textbook",
+   "text": "textbook.",
+   "ps": "tˈɛkstbˌʊk .",
+   "file": "audio/w/textbook.opus"
+  },
+  {
+   "kind": "w",
+   "w": "textbook",
+   "pos": "",
+   "key": "textbook",
+   "text": "textbook.",
+   "ps": "tˈɛkstbˌʊk .",
+   "file": "audio/w/textbook.opus"
+  },
+  {
+   "kind": "w",
+   "w": "texture",
+   "pos": "n.",
+   "key": "texture",
+   "text": "texture.",
+   "ps": "tˈɛksʧəɹ .",
+   "file": "audio/w/texture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thailand",
+   "pos": "n.",
+   "key": "thailand~b9e13756",
+   "text": "Thailand.",
+   "ps": "tˈIlˌænd .",
+   "file": "audio/w/thailand~b9e13756.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than",
+   "pos": "prep.",
+   "key": "than",
+   "text": "than.",
+   "ps": "ðən .",
+   "file": "audio/w/than.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than",
+   "pos": "conj.",
+   "key": "than",
+   "text": "than.",
+   "ps": "ðən .",
+   "file": "audio/w/than.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than before",
+   "pos": "phr.",
+   "key": "than-before",
+   "text": "than before.",
+   "ps": "ðən bəfˈɔɹ .",
+   "file": "audio/w/than-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than ever",
+   "pos": "phr.",
+   "key": "than-ever",
+   "text": "than ever.",
+   "ps": "ðən ˈɛvəɹ .",
+   "file": "audio/w/than-ever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than ever",
+   "pos": "",
+   "key": "than-ever",
+   "text": "than ever.",
+   "ps": "ðən ˈɛvəɹ .",
+   "file": "audio/w/than-ever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than ever before",
+   "pos": "phr.",
+   "key": "than-ever-before",
+   "text": "than ever before.",
+   "ps": "ðən ˈɛvəɹ bəfˈɔɹ .",
+   "file": "audio/w/than-ever-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than ever before",
+   "pos": "",
+   "key": "than-ever-before",
+   "text": "than ever before.",
+   "ps": "ðən ˈɛvəɹ bəfˈɔɹ .",
+   "file": "audio/w/than-ever-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than expected",
+   "pos": "phr.",
+   "key": "than-expected",
+   "text": "than expected.",
+   "ps": "ðən ɪkspˈɛktᵻd .",
+   "file": "audio/w/than-expected.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than I expected",
+   "pos": "phr.",
+   "key": "than-i-expected~0114075f",
+   "text": "than I expected.",
+   "ps": "ðən ˌI ɪkspˈɛktᵻd .",
+   "file": "audio/w/than-i-expected~0114075f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than planned",
+   "pos": "phr.",
+   "key": "than-planned",
+   "text": "than planned.",
+   "ps": "ðən plˈænd .",
+   "file": "audio/w/than-planned.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than usual",
+   "pos": "phr.",
+   "key": "than-usual",
+   "text": "than usual.",
+   "ps": "ðən jˈuʒəwəl .",
+   "file": "audio/w/than-usual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than usual",
+   "pos": "",
+   "key": "than-usual",
+   "text": "than usual.",
+   "ps": "ðən jˈuʒəwəl .",
+   "file": "audio/w/than-usual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank",
+   "pos": "v.",
+   "key": "thank",
+   "text": "thank.",
+   "ps": "θˈæŋk .",
+   "file": "audio/w/thank.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank ... for",
+   "pos": "phr.",
+   "key": "thank-for~43ba9e72",
+   "text": "thank something for something.",
+   "ps": "θˈæŋk sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-for~43ba9e72.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb. for doing sth.",
+   "pos": "phr.",
+   "key": "thank-sb-for-doing-sth~64eff177",
+   "text": "thank somebody for doing something.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-sb-for-doing-sth~64eff177.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb for doing sth",
+   "pos": "",
+   "key": "thank-sb-for-doing-sth",
+   "text": "thank somebody for doing something.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-sb-for-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb. for sth.",
+   "pos": "phr.",
+   "key": "thank-sb-for-sth~c3fd415e",
+   "text": "thank somebody for something.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-sb-for-sth~c3fd415e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb. for sth.",
+   "pos": "",
+   "key": "thank-sb-for-sth~c3fd415e",
+   "text": "thank somebody for something.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-sb-for-sth~c3fd415e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb for sth",
+   "pos": "phr.",
+   "key": "thank-sb-for-sth",
+   "text": "thank somebody for something.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-sb-for-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for ...",
+   "pos": "phr.",
+   "key": "thank-you-for~dc5ba1e9",
+   "text": "thank you for.",
+   "ps": "θˈæŋk ju fɔɹ .",
+   "file": "audio/w/thank-you-for~dc5ba1e9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for ...",
+   "pos": "",
+   "key": "thank-you-for~dc5ba1e9",
+   "text": "thank you for.",
+   "ps": "θˈæŋk ju fɔɹ .",
+   "file": "audio/w/thank-you-for~dc5ba1e9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for",
+   "pos": "phr.",
+   "key": "thank-you-for",
+   "text": "thank you for.",
+   "ps": "θˈæŋk ju fɔɹ .",
+   "file": "audio/w/thank-you-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for doing",
+   "pos": "",
+   "key": "thank-you-for-doing",
+   "text": "thank you for doing.",
+   "ps": "θˈæŋk ju fɔɹ dˈuɪŋ .",
+   "file": "audio/w/thank-you-for-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for doing sth",
+   "pos": "phr.",
+   "key": "thank-you-for-doing-sth",
+   "text": "thank you for doing something.",
+   "ps": "θˈæŋk ju fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-you-for-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank you for doing sth.",
+   "pos": "phr.",
+   "key": "thank-you-for-doing-sth~08e969b5",
+   "text": "thank you for doing something.",
+   "ps": "θˈæŋk ju fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thank-you-for-doing-sth~08e969b5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank-you note",
+   "pos": "phr.",
+   "key": "thank-you-note~c274f5cf",
+   "text": "thank-you note.",
+   "ps": "θˈæŋk — ju nˈOt .",
+   "file": "audio/w/thank-you-note~c274f5cf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankful",
+   "pos": "adj.",
+   "key": "thankful",
+   "text": "thankful.",
+   "ps": "θˈæŋkfᵊl .",
+   "file": "audio/w/thankful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankful",
+   "pos": "",
+   "key": "thankful",
+   "text": "thankful.",
+   "ps": "θˈæŋkfᵊl .",
+   "file": "audio/w/thankful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankfully",
+   "pos": "adv.",
+   "key": "thankfully",
+   "text": "thankfully.",
+   "ps": "θˈæŋkfᵊli .",
+   "file": "audio/w/thankfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankfulness",
+   "pos": "n.",
+   "key": "thankfulness",
+   "text": "thankfulness.",
+   "ps": "θˈæŋkfəlnəs .",
+   "file": "audio/w/thankfulness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankfulness",
+   "pos": "",
+   "key": "thankfulness",
+   "text": "thankfulness.",
+   "ps": "θˈæŋkfəlnəs .",
+   "file": "audio/w/thankfulness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanking",
+   "pos": "v.",
+   "key": "thanking",
+   "text": "thanking.",
+   "ps": "θˈæŋkɪŋ .",
+   "file": "audio/w/thanking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thanks",
+   "pos": "n.",
+   "key": "thanks~05024ed0",
+   "text": "Thanks.",
+   "ps": "θˈæŋks .",
+   "file": "audio/w/thanks~05024ed0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks for",
+   "pos": "phr.",
+   "key": "thanks-for",
+   "text": "thanks for.",
+   "ps": "θˈæŋks fɔɹ .",
+   "file": "audio/w/thanks-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks for doing sth.",
+   "pos": "phr.",
+   "key": "thanks-for-doing-sth~f72a4b5d",
+   "text": "thanks for doing something.",
+   "ps": "θˈæŋks fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thanks-for-doing-sth~f72a4b5d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks for doing sth",
+   "pos": "phr.",
+   "key": "thanks-for-doing-sth",
+   "text": "thanks for doing something.",
+   "ps": "θˈæŋks fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/thanks-for-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thanks for sharing.",
+   "pos": "",
+   "key": "thanks-for-sharing~77a5020f",
+   "text": "Thanks for sharing.",
+   "ps": "θˈæŋks fɔɹ ʃˈɛɹɪŋ .",
+   "file": "audio/w/thanks-for-sharing~77a5020f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "phr.",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thanks to",
+   "pos": "prep. phr.",
+   "key": "thanks-to~af120a79",
+   "text": "Thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to~af120a79.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that",
+   "pos": "pron.",
+   "key": "that",
+   "text": "that.",
+   "ps": "ðˈæt .",
+   "file": "audio/w/that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that",
+   "pos": "conj.",
+   "key": "that",
+   "text": "that.",
+   "ps": "ðˈæt .",
+   "file": "audio/w/that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That is because ...",
+   "pos": "phr.",
+   "key": "that-is-because~0df6d256",
+   "text": "That is because.",
+   "ps": "ðˈæt ɪz bəkˈʌz .",
+   "file": "audio/w/that-is-because~0df6d256.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that is to say",
+   "pos": "phr.",
+   "key": "that-is-to-say",
+   "text": "that is to say.",
+   "ps": "ðˈæt ɪz tə sˈA .",
+   "file": "audio/w/that-is-to-say.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That is why ...",
+   "pos": "phr.",
+   "key": "that-is-why~8d765508",
+   "text": "That is why.",
+   "ps": "ðˈæt ɪz wˌI .",
+   "file": "audio/w/that-is-why~8d765508.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that kind of",
+   "pos": "phr.",
+   "key": "that-kind-of",
+   "text": "that kind of.",
+   "ps": "ðˈæt kˈInd ʌv .",
+   "file": "audio/w/that-kind-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's all.",
+   "pos": "phr.",
+   "key": "that-s-all~79549925",
+   "text": "That's all.",
+   "ps": "ðˈæts ˈɔl .",
+   "file": "audio/w/that-s-all~79549925.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's because ...",
+   "pos": "phr.",
+   "key": "that-s-because~5daa8190",
+   "text": "That's because.",
+   "ps": "ðˈæts bəkˈʌz .",
+   "file": "audio/w/that-s-because~5daa8190.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's good.",
+   "pos": "phr.",
+   "key": "that-s-good~cb222c8f",
+   "text": "That's good.",
+   "ps": "ðˈæts ɡˈʊd .",
+   "file": "audio/w/that-s-good~cb222c8f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's it.",
+   "pos": "phr.",
+   "key": "that-s-it~f1bf6d13",
+   "text": "That's it.",
+   "ps": "ðˈæts ɪt .",
+   "file": "audio/w/that-s-it~f1bf6d13.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's right.",
+   "pos": "phr.",
+   "key": "that-s-right~a1ef9c1a",
+   "text": "That's right.",
+   "ps": "ðˈæts ɹˈIt .",
+   "file": "audio/w/that-s-right~a1ef9c1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's right.",
+   "pos": "",
+   "key": "that-s-right~a1ef9c1a",
+   "text": "That's right.",
+   "ps": "ðˈæts ɹˈIt .",
+   "file": "audio/w/that-s-right~a1ef9c1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's very kind of you.",
+   "pos": "",
+   "key": "that-s-very-kind-of-you~ee983850",
+   "text": "That's very kind of you.",
+   "ps": "ðˈæts vˈɛɹi kˈInd ʌv ju .",
+   "file": "audio/w/that-s-very-kind-of-you~ee983850.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's why ...",
+   "pos": "phr.",
+   "key": "that-s-why~a7656902",
+   "text": "That's why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~a7656902.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's why ...",
+   "pos": "",
+   "key": "that-s-why~a7656902",
+   "text": "That's why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~a7656902.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that's why",
+   "pos": "phr.",
+   "key": "that-s-why~cfef4864",
+   "text": "that's why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~cfef4864.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That’s why ...",
+   "pos": "phr.",
+   "key": "that-s-why~a7656902",
+   "text": "That’s why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~a7656902.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's why …",
+   "pos": "",
+   "key": "that-s-why~8f968008",
+   "text": "That's why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~8f968008.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's why …",
+   "pos": "phr.",
+   "key": "that-s-why~8f968008",
+   "text": "That's why.",
+   "ps": "ðˈæts wˌI .",
+   "file": "audio/w/that-s-why~8f968008.opus"
+  }
+ ]
+}

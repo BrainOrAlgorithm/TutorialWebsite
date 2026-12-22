@@ -1,0 +1,11 @@
+W-064: 168 clips, 159 pass at once
+  seed 1: 9 tried, 2 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 1 now pass
+LISTEN W-064: clips 168 first 159 other seed 4 left 6
+LEFT w tells | tells. | Next word. / Next word. | 1.0 ['length']
+LEFT w than | than. | Next word. Then. / Next word. Then. | 0.333 []
+LEFT w than-before | than before. | Next word. Then before. / Next word than before. | 0.0 []
+LEFT w than-expected | than expected. | Next word, then expected. / Next word, then expected. | 0.083 []
+LEFT w than-planned | than planned. | Next word. Then planned. / Next word, then planned. | 0.125 []
+LEFT w thanking | thanking. | Next word, thinking. / Next Word Thanking | 0.0 []
