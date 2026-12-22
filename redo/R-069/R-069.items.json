@@ -1,0 +1,150 @@
+{
+ "id": "R-069",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "seal",
+   "pos": "n.",
+   "key": "seal",
+   "text": "seal.",
+   "ps": "sˈiᵊl .",
+   "file": "audio/w/seal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as for",
+   "pos": "",
+   "key": "as-for",
+   "text": "as for.",
+   "ps": "æz fˈɔɹ .",
+   "file": "audio/w/as-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˈɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Quancheng Park",
+   "pos": "",
+   "key": "quancheng-park~b26862b7",
+   "text": "Quancheng Park.",
+   "ps": "ʧwˌɛnʧˈəŋ pˈɑɹk .",
+   "file": "audio/w/quancheng-park~b26862b7.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is drawing a big cake for her mom.",
+   "key": "d6db0963",
+   "text": "She is drawing a big cake for her mom.",
+   "file": "audio/s/R-069/d6db0963.opus",
+   "ps": "ʃˌi ɪz dɹˈɔɪŋ ɐ bˈɪɡ kˈAk fɔɹ hɜɹ mˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· You can have drawing/painting classes in the studios.",
+   "key": "88a1bf15",
+   "text": "You can have drawing, painting classes in the studios.",
+   "file": "audio/s/R-069/88a1bf15.opus",
+   "ps": "jˌu kæn hæv dɹˈɔɪŋ , pˈAntɪŋ klˈæsᵻz ɪn ðə stˈudiOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Normally, our PE class starts at ten o'clock.",
+   "key": "ecec752d",
+   "text": "Normally, our PE class starts at ten o'clock.",
+   "file": "audio/s/R-069/ecec752d.opus",
+   "ps": "nˈɔɹməli , ˌWəɹ pˌi ˈi klˈæs stˈɑɹts æt tˈɛn əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No photos.",
+   "key": "ac40e9c3",
+   "text": "No photos.",
+   "file": "audio/s/R-069/ac40e9c3.opus",
+   "ps": "nˈO fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here you can:",
+   "key": "43b01ff8",
+   "text": "Here you can.",
+   "file": "audio/s/R-069/43b01ff8.opus",
+   "ps": "hˈɪɹ ju kˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the back, someone had written: \"Aunt Clara at Monarch (帝王) Lake, June 1925. She never wanted to leave.\"",
+   "key": "bf59ee3e",
+   "text": "On the back, someone had written: \"Aunt Clara at Monarch Lake, June 1925. She never wanted to leave.\"",
+   "file": "audio/s/R-069/bf59ee3e.opus",
+   "ps": "ˌɔn ðə bˈæk , sˈʌmwˌʌn hæd ɹˈɪtᵊn : “ ˈænt klˈɛɹə æt mˈɑnəɹk lˈAk , ʤˈun nˌIntˈin twˈɛnti fˈIv . ʃˌi nˈɛvəɹ wˈɑntᵻd tə lˈiv . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dandelions: More Than Just a Weed",
+   "key": "075d023e",
+   "text": "Dandelions: More Than Just a Weed.",
+   "file": "audio/s/R-069/075d023e.opus",
+   "ps": "dˈændəlˌIənz : mˈɔɹ ðˌən ʤˈʌst ɐ wˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Posing for professional photos.",
+   "key": "c6a48332",
+   "text": "Posing for professional photos.",
+   "file": "audio/s/R-069/c6a48332.opus",
+   "ps": "pˈOzɪŋ fɔɹ pɹəfˈɛʃᵊnəl fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wow!",
+   "key": "99cd055f",
+   "text": "Wow!",
+   "file": "audio/s/R-069/99cd055f.opus",
+   "ps": "wˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Take a small car ride around the farm.",
+   "key": "ca9f17f6",
+   "text": "Take a small car ride around the farm.",
+   "file": "audio/s/R-069/ca9f17f6.opus",
+   "ps": "tˈAk ɐ smˈɔl kˈɑɹ ɹˈId əɹˈWnd ðə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From the experiment, we learn that memory shapes our habits.",
+   "key": "2032ff72",
+   "text": "From the experiment, we learn that memory shapes our habits.",
+   "file": "audio/s/R-069/2032ff72.opus",
+   "ps": "fɹˌʌm ði ɪkspˈɛɹəmənt , wi lˈɜɹn ðæt mˈɛməɹi ʃˈAps ˌWəɹ hˈæbəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some young musicians are also combining khoomei with modern styles such as jazz and electronic music.",
+   "key": "1385f513",
+   "text": "Some young musicians are also combining khoomei with modern styles such as jazz and electronic music.",
+   "file": "audio/s/R-069/1385f513.opus",
+   "ps": "sˌʌm jˈʌŋ mjuzˈɪʃənz ɑɹ ˈɔlsO kəmbˈInɪŋ hˈumA wɪð mˈɑdəɹn stˈIlz sˈʌʧ æz ʤˈæz ænd əlˌɛktɹˈɑnɪk mjˈuzɪk ."
+  }
+ ]
+}
