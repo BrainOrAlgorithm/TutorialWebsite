@@ -1,0 +1,10 @@
+W-017: 160 clips, 155 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN W-017: clips 160 first 155 other seed 0 left 5
+LEFT w depended-on | depended on. | Next word, depended on. / Next word. Dependent on. | 0.0 []
+LEFT w dependence | dependence. | Next word, dependents. / Next word. Dependence. | 0.0 []
+LEFT w determine-to-do | determine to do. | Next word, determine to do. / Next word, determined to do. | 0.0 []
+LEFT w determine-to-do-sth~5b42ee55 | determine to do something. | Next word. Determined to do something. / Next word. Determine to do something. | 0.0 []
+LEFT w did-use-to~416f06e1 | Did somebody use to do something? | Next word. Did somebody used to do something? / Next word. Did somebody used to do something? | 0.087 []
