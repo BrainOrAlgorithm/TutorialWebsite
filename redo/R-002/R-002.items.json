@@ -1,0 +1,159 @@
+{
+ "id": "R-002",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "around the corner",
+   "pos": "",
+   "key": "around-the-corner",
+   "text": "around the corner.",
+   "ps": "əɹˈWnd ðə kˈɔɹnəɹ .",
+   "file": "audio/w/around-the-corner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "they",
+   "pos": "pron.",
+   "key": "they",
+   "text": "they.",
+   "ps": "ðˈA .",
+   "file": "audio/w/they.opus"
+  },
+  {
+   "kind": "w",
+   "w": "accept ... as",
+   "pos": "phr.",
+   "key": "accept-as~35b9275d",
+   "text": "accept something as something.",
+   "ps": "æksˈɛpt sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/accept-as~35b9275d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be on duty",
+   "pos": "phr.",
+   "key": "be-on-duty",
+   "text": "be on duty.",
+   "ps": "bi ˌɔn dˈuTi .",
+   "file": "audio/w/be-on-duty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wants",
+   "pos": "v.",
+   "key": "wants",
+   "text": "wants.",
+   "ps": "wˈɑnts .",
+   "file": "audio/w/wants.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "*Cost: $7.50 a time",
+   "key": "33b781aa",
+   "text": "Cost: $7.50 a time.",
+   "file": "audio/s/R-002/33b781aa.opus",
+   "ps": "kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drink: Tea, Milk",
+   "key": "d142e1d0",
+   "text": "Drink: Tea, Milk.",
+   "file": "audio/s/R-002/d142e1d0.opus",
+   "ps": "dɹˈɪŋk : tˈi , mˈɪlk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday.",
+   "key": "b28ec76d",
+   "text": "Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday.",
+   "file": "audio/s/R-002/b28ec76d.opus",
+   "ps": "ˌAtjˈɪɹˈOld wˈɑŋ sˌəjwˈɛn wʌz θɹˈɪld tə vˈɪzət ɐ sˈIəns mjuzˈiəm ɪn həfˈA ˌɔn ðə fˈɜɹst dˈA ʌv hɪz hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Tom, 14 · 1 hour ago】Actually, I don't plan much.",
+   "key": "f29572a2",
+   "text": "Tom, 14. 1 hour ago. Actually, I don't plan much.",
+   "file": "audio/s/R-002/f29572a2.opus",
+   "ps": "tˈɑm , fˌɔɹtˈin wˈʌn ˈWəɹ əɡˈO . ˈækʧəwəli , ˌI dˈOnt plˈæn mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All of the students in my class like PE.",
+   "key": "8e6f1b87",
+   "text": "All of the students in my class like PE.",
+   "file": "audio/s/R-002/8e6f1b87.opus",
+   "ps": "ˈɔl ʌv ðə stˈudᵊnts ɪn mI klˈæs lˈIk pˌi ˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My grandmother left me an old ring and some photos.",
+   "key": "692f6277",
+   "text": "My grandmother left me an old ring and some photos.",
+   "file": "audio/s/R-002/692f6277.opus",
+   "ps": "mˌI ɡɹˈændmˌʌðəɹ lˈɛft mˌi ɐn ˈOld ɹˈɪŋ ænd sˌʌm fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I saw a bird picture in a magazine and hoped to take photos like that.",
+   "key": "4541b5eb",
+   "text": "I saw a bird picture in a magazine and hoped to take photos like that.",
+   "file": "audio/s/R-002/4541b5eb.opus",
+   "ps": "ˌI sˈɔ ɐ bˈɜɹd pˈɪkʧəɹ ɪn ɐ mˈæɡəzˌin ænd hˈOpt tə tˈAk fˈOTˌOz lˈIk ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· For 8th—12th graders from July 15 to July 20.",
+   "key": "5d57215f",
+   "text": "For 8th to 12th graders from July 15 to July 20.",
+   "file": "audio/s/R-002/5d57215f.opus",
+   "ps": "fˌɔɹ ˈAθ tə twˈɛlfθ ɡɹˈAdəɹz fɹʌm ʤəlˈI fˌɪftˈin tə ʤəlˈI twˈɛnti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you hang up the photo?",
+   "key": "4afdfcc9",
+   "text": "Can you hang up the photo?",
+   "file": "audio/s/R-002/4afdfcc9.opus",
+   "ps": "kˌæn ju hˈæŋ ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tickets",
+   "key": "9241e6c2",
+   "text": "Tickets.",
+   "file": "audio/s/R-002/9241e6c2.opus",
+   "ps": "tˈɪkəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please call us at 8675-2341 if you want to know more information.",
+   "key": "fce5fcd0",
+   "text": "Please call us at eight six seven five, two three four one if you want to know more information.",
+   "file": "audio/s/R-002/fce5fcd0.opus",
+   "ps": "plˈiz kˈɔl ˌʌs æt ˈAt sˈɪks sˈɛvən fˈIv , tˈu θɹˈi fˈɔɹ wˈʌn ɪf ju wˈɑnt tə nˈO mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm sooooo tired—I feel sleepy every day, all the time.",
+   "key": "1636a83f",
+   "text": "I'm sooooo tired, I feel sleepy every day, all the time.",
+   "file": "audio/s/R-002/1636a83f.opus",
+   "ps": "ˌIm sˈO tˈIəɹd , ˌI fˈil slˈipi ˈɛvəɹi dˈA , ˈɔl ðə tˈIm ."
+  }
+ ]
+}

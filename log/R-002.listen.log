@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2150.56it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 34350.32it/s]
+R-002: 17 clips, 9 pass at once
+  seed 1: 8 tried, 1 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-002: clips 17 first 9 other seed 2 left 3
+LEFT s 33b781aa | Cost: $7.50 a time. | cost, $7.50 a time. | k ɑː s t s ɛ v ə n d ɑː l ɚ z æ n d f ɪ f t i s ɛ n t s ɐ t aɪ m | [] 0.0 ['length']
+LEFT s d142e1d0 | Drink: Tea, Milk. | Drink tea milk. | d ɹ ɪ ŋ k s t iː m ɪ l k | [('dɹˈɪŋk', 4, '+', 's', -0.0)] 0.0 []
+LEFT s b28ec76d | Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday. | Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday. | eɪ t j ɪɹ ɹ oʊ l d w ɑː ŋ s aɪ w ɛ n w ʌ z θ ɹ ɪ l d t ə v ɪ z ɪ t ɐ s aɪ n s m j uː z iː ə m ɪ n h ə f eɪ ɔ n ð ə f ɜː s d eɪ ʌ v h ɪ z h ɑː l ə d eɪ | [('sˌəjwˈɛn', 1, 'ə', 'aɪ', -5.0)] 0.0 []
