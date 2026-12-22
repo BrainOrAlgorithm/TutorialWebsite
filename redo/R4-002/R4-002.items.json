@@ -1,0 +1,60 @@
+{
+ "id": "R4-002",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Sorry",
+   "pos": "adj.",
+   "key": "sorry~ed28de2a",
+   "text": "Sorry.",
+   "ps": "sˈɔɹi .",
+   "file": "audio/w/sorry~ed28de2a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "All",
+   "pos": "pron.",
+   "key": "all~75afe364",
+   "text": "All.",
+   "ps": "ˈɔl .",
+   "file": "audio/w/all~75afe364.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Anything",
+   "pos": "pron.",
+   "key": "anything~023e8617",
+   "text": "Anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything~023e8617.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Still",
+   "pos": "adv.",
+   "key": "still~6dbf9171",
+   "text": "Still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still~6dbf9171.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Also",
+   "pos": "adv.",
+   "key": "also~4ef3b372",
+   "text": "Also.",
+   "ps": "ˈɔlsO .",
+   "file": "audio/w/also~4ef3b372.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Generally",
+   "pos": "adv.",
+   "key": "generally~33c25bd4",
+   "text": "Generally.",
+   "ps": "ʤˈɛnəɹəli .",
+   "file": "audio/w/generally~33c25bd4.opus"
+  }
+ ]
+}
