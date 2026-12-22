@@ -1,0 +1,152 @@
+{
+ "id": "R-043",
+ "unknown": [
+  "Robotarium=ɹˌObətˈɛɹiəm"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "It's said that ...",
+   "pos": "phr.",
+   "key": "it-s-said-that~3cc373aa",
+   "text": "It's said that.",
+   "ps": "ˌɪts sˈɛd ðˈæt .",
+   "file": "audio/w/it-s-said-that~3cc373aa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain about",
+   "pos": "phr.",
+   "key": "be-certain-about",
+   "text": "be certain about.",
+   "ps": "bi sˈɜɹtᵊn əbˈWt .",
+   "file": "audio/w/be-certain-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "photo shoot",
+   "pos": "phr.",
+   "key": "photo-shoot",
+   "text": "photo shoot.",
+   "ps": "fˈOTˌO ʃˈut .",
+   "file": "audio/w/photo-shoot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How was ...?",
+   "pos": "phr.",
+   "key": "how-was~424187db",
+   "text": "How was something?",
+   "ps": "hˌW wʌz sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-was~424187db.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every village has a kindergarten now.",
+   "key": "affd8531",
+   "text": "Every village has a kindergarten now.",
+   "file": "audio/s/R-043/affd8531.opus",
+   "ps": "ˈɛvəɹi vˈɪlɪʤ hæz ɐ kˈɪndəɹɡˌɑɹtᵊn nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Growing up in Luoyang, a city in Henan province known for its cultural relics (文物) and historical sites, Shen often used his compass to carve chalk into miniature versions (微缩版本) of cultural relics and ancient buildings he saw in history books or around Luoyang.",
+   "key": "3128442e",
+   "text": "Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang.",
+   "file": "audio/s/R-043/3128442e.opus",
+   "ps": "ɡɹˈOɪŋ ˌʌp ɪn lwˌɔjˈɑŋ , ɐ sˈɪTi ɪn hənˈɑn pɹˈɑvᵊns nˈOn fɔɹ ɪts kˈʌlʧəɹəl ɹˈɛlɪks ænd hɪstˈɔɹəkᵊl sˈIts , ʃˈɛn ˈɔfᵊn jˈuzd hɪz kˈʌmpəs tə kˈɑɹv ʧˈɔk ˈɪntu mˈɪniəʧˌʊɹ vˈɜɹʒənz ʌv kˈʌlʧəɹəl ɹˈɛlɪks ænd ˈAnʧənt bˈɪldɪŋz hi sˈɔ ɪn hˈɪstəɹi bˈʊks ɔɹ əɹˈWnd lwˌɔjˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The system, developed by researchers at the National Robotarium in Edinburgh, can calculate (计算) the number of flowers on fruit trees from photos taken by a smart phone.",
+   "key": "fd4c2a96",
+   "text": "The system, developed by researchers at the National Robotarium in Edinburgh, can calculate the number of flowers on fruit trees from photos taken by a smart phone.",
+   "file": "audio/s/R-043/fd4c2a96.opus",
+   "ps": "ðə sˈɪstəm , dəvˈɛləpt bI ɹəsˈɜɹʧəɹz æt ðə nˈæʃənᵊl ɹˌObətˈɛɹiəm ɪn ˈɛdənbəɹə , kæn kˈælkjəlˌAt ðə nˈʌmbəɹ ʌv flˈWəɹz ˌɔn fɹˈut tɹˈiz fɹʌm fˈOTˌOz tˈAkən bI ɐ smˈɑɹt fˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Barry felt great pity for Clark, and he took from his bag some food that he kept for later, and wanted to give it to the poor man.",
+   "key": "d1b88eb6",
+   "text": "Barry felt great pity for Clark, and he took from his bag some food that he kept for later, and wanted to give it to the poor man.",
+   "file": "audio/s/R-043/d1b88eb6.opus",
+   "ps": "bˈæɹi fˈɛlt ɡɹˈAt pˈɪTi fɔɹ klˈɑɹk , ænd hi tˈʊk fɹʌm hɪz bˈæɡ sˌʌm fˈud ðæt hi kˈɛpt fɔɹ lˈATəɹ , ænd wˈɑntᵻd tə ɡˈɪv ɪt tə ðə pˈʊɹ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Along the way, they took many photos of the mountains.",
+   "key": "6c7ca597",
+   "text": "Along the way, they took many photos of the mountains.",
+   "file": "audio/s/R-043/6c7ca597.opus",
+   "ps": "əlˈɔŋ ðə wˈA , ðA tˈʊk mˈɛni fˈOTˌOz ʌv ðə mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many young people are excited to buy it and share photos online.",
+   "key": "6aaf1005",
+   "text": "Many young people are excited to buy it and share photos online.",
+   "file": "audio/s/R-043/6aaf1005.opus",
+   "ps": "mˈɛni jˈʌŋ pˈipᵊl ɑɹ ɪksˈITᵻd tə bˈI ɪt ænd ʃˈɛɹ fˈOTˌOz ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What is more, dandelions are not just pretty — they are useful too.",
+   "key": "28451fcc",
+   "text": "What is more, dandelions are not just pretty, they are useful too.",
+   "file": "audio/s/R-043/28451fcc.opus",
+   "ps": "wˌʌt ɪz mˈɔɹ , dˈændəlˌIənz ɑɹ nˌɑt ʤˈʌst pɹˈɪTi , ðA ɑɹ jˈusfᵊl tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tips: ✓ All indoors; ✓ Good choice on rainy days; ✕ No photos.",
+   "key": "23c39e7e",
+   "text": "Tips: All indoors; Good choice on rainy days; No photos.",
+   "file": "audio/s/R-043/23c39e7e.opus",
+   "ps": "tˈɪps : ˈɔl ˈɪndˌɔɹz ; ɡˈʊd ʧˈYs ˌɔn ɹˈAni dˈAz ; nˈO fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drawing is a good way to show your love for nature.",
+   "key": "e8e38db9",
+   "text": "Drawing is a good way to show your love for nature.",
+   "file": "audio/s/R-043/e8e38db9.opus",
+   "ps": "dɹˈɔɪŋ ɪz ɐ ɡˈʊd wˈA tə ʃˈO jʊɹ lˈʌv fɔɹ nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Cricket】",
+   "key": "f9d9f785",
+   "text": "Cricket.",
+   "file": "audio/s/R-043/f9d9f785.opus",
+   "ps": "kɹˈɪkɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We learn that people can do a lot of harm to the Earth without realizing it.",
+   "key": "21bbbda7",
+   "text": "We learn that people can do a lot of harm to the Earth without realizing it.",
+   "file": "audio/s/R-043/21bbbda7.opus",
+   "ps": "wˌi lˈɜɹn ðæt pˈipᵊl kæn dˈu ɐ lˈɑt ʌv hˈɑɹm tə ði ˈɜɹθ wɪðˈWt ɹˈiəlˌIzɪŋ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My brother asked me why Grandpa looked so sad.",
+   "key": "ffacfe78",
+   "text": "My brother asked me why Grandpa looked so sad.",
+   "file": "audio/s/R-043/ffacfe78.opus",
+   "ps": "mˌI bɹˈʌðəɹ ˈæskt mˌi wˌI ɡɹˈændpˌɑ lˈʊkt sˌO sˈæd ."
+  }
+ ]
+}

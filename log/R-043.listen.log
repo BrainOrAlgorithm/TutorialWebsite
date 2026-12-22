@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2295.73it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 44770.78it/s]
+R-043: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 1 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-043: clips 16 first 9 other seed 3 left 1
+LEFT s 3128442e | Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang. | Growing up in Luoyang, a city in Henan Province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang. | ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɚ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n i ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɚ ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l aɪ j ɑː ŋ | [('lwˌɔjˈɑŋ', 2, 'ɔ', 'aɪ', -5.3)] 0.0 []
