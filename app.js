@@ -89,7 +89,7 @@
   }
   function row(p) {
     const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
-    const tags = [f.includes("s") ? "分步解答" : "", f.includes("t") ? "逐句翻译" : "", f.includes("p") ? "部分答案待补" : ""].filter(Boolean);
+    const tags = [f.includes("s") ? (p.subject === "语文" ? "逐题精讲" : "分步解答") : "", f.includes("t") ? "逐句翻译" : "", f.includes("p") ? "部分答案待补" : ""].filter(Boolean);
     return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
       <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
         <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((t) => `<em>${t}</em>`).join("")}</p></div>

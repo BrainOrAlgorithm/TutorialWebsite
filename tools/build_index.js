@@ -82,7 +82,9 @@ const index = all.map((p) => {
   FIELDS.forEach((k) => { if (p[k] !== undefined && p[k] !== "" && p[k] !== null) m[k] = p[k]; });
   m.n = [c.qCount, c.writingCount, c.visualCount, (p.sections || []).length];
   const secs = p.sections || [];
-  m.f = (secs.some((s) => (s.questions || []).some((q) => q.solution)) ? "s" : "")       // 数学分步精解
+  const anaF = `analysis/${p.id}.js`, ana = fs.existsSync(path.join(ROOT, anaF)) ? rd(anaF) : ""; // 精讲内容，打开试卷时一起加载
+  if (ana) m.ana = hash(ana);
+  m.f = (ana || secs.some((s) => (s.questions || []).some((q) => q.solution)) ? "s" : "")       // 分步精解
     + (secs.some((s) => (s.translation || []).length) ? "t" : "")                         // 逐句翻译
     + (secs.some((s) => (s.translation || []).some((x) => (x.grammar || []).length)) ? "g" : "")
     + (secs.some((s) => s.writingGuide) ? "w" : "")

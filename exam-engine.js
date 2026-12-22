@@ -121,6 +121,7 @@
     return mathy(richText(str));
   }
   function richText(str) {
+    if (/(?:^|\n|>) {4}(?=[^\s])/.test(str) && subjectNow() === "语文") str = String(str).replace(/(^|\n|>) {4,}(?=[^\s])/g, "$1\u3000\u3000"); // 原卷的首行缩进
     let safe = escapeHTML(typo(str));
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
     safe = safe.replace(/&lt;dot&gt;([\s\S]*?)&lt;\/dot&gt;/gi, '<span class="qc-dot">$1</span>');
@@ -290,7 +291,7 @@
   function renderMathSolutionHTML(q) {
     const s = q && q.solution;
     if (!s) return "";
-    const T = renderMathText;
+    const cn = subjectNow() === "语文", T = cn ? renderRichText : renderMathText;
     const list = (arr) => (Array.isArray(arr) ? arr : arr ? [arr] : []).filter(Boolean);
     const row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : "");
     const ul = (arr) => (list(arr).length === 1 ? `<p>${T(list(arr)[0])}</p>` : list(arr).length ? `<ul class="x-ul">${list(arr).map((x) => `<li>${T(x)}</li>`).join("")}</ul>` : "");
@@ -311,7 +312,8 @@
       <div class="math-sol">
         ${s.stemIssue ? row("题目说明", `<p>${T(s.stemIssue)}</p>`, "is-note") : ""}
         ${s.answerCheck === "official_wrong" && s.answerNote ? row("答案勘误", `<p>${T(s.answerNote)}</p>`, "is-note") : ""}
-        ${kn ? row("知识点", `<dl class="ms-kn">${kn}</dl>`) : ""}
+        ${kn ? row(cn ? "考点" : "知识点", `<dl class="ms-kn">${kn}</dl>`) : ""}
+        ${cn ? row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp") : ""}
         ${row("思路", s.idea ? `<p>${T(s.idea)}</p>` : "")}
         ${figs ? row("图解", figs, "is-fig") : ""}
         ${opts ? row("逐项看", `<ul class="ms-opts">${opts}</ul>`) : ""}
@@ -319,7 +321,7 @@
         ${row("检验", s.check ? `<p>${T(s.check)}</p>` : "")}
         ${row("评分", ul(s.scoring))}
         ${row("易错", ul(s.pitfalls), "is-trap")}
-        ${row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp")}
+        ${cn ? "" : row("方法", s.summary ? `<p>${T(s.summary)}</p>` : "", "is-kp")}
       </div>`;
   }
 
@@ -795,7 +797,7 @@
   }
 
   function renderTransEnglish(str) {
-    let safe = escapeHTML(typo(str, "英语"));
+    let safe = escapeHTML(typo(str, subjectNow() === "语文" ? "语文" : "英语"));
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
     safe = safe.replace(/\[\[(\d+)\|([^\]]+?)\]\]/g, '<span class="tr-fill"><span class="tr-fill-num">$1</span>$2</span>');
     safe = safe.replace(/\*\*([\s\S]+?)\*\*/g, "<strong>$1</strong>").replace(/\*\*/g, "");
@@ -814,7 +816,7 @@
 
   function vbBtnHTML(sec, w, pos, zh, en, enzh, find) {
     const word = String(w || "").trim();
-    if (!word || !sec) return "";
+    if (!word || !sec || subjectNow() === "语文") return "";
     const vb = window.QuanchengVocab;
     const saved = Boolean(vb && vb.isSaved && vb.isSaved(word));
     const tip = saved ? "已在单词本中（点击管理）" : "加入单词本";
@@ -1087,7 +1089,7 @@
     const l = html.split(/(?:<br\s*\/?>\s*){2,}/).filter((x) => x.trim());
     if (!cn) return l.join('<span class="pg"></span>');
     const t = l.length > 1 && l[0].replace(/<[^>]+>/g, "").length < 26 && !/[。！？；]$/.test(l[0]) ? `<p class="pt">${l.shift().replace(/<br\s*\/?>/g, "<br>")}</p>` : "";
-    return t + l.map((x) => `<p class="pi">${x}</p>`).join("");
+    return t + l.map((x) => `<p class="pi">${x.replace(/^(?:\s|<br\s*\/?>)+/, "")}</p>`).join("");
   }
 
   // ==================== 题目 ====================
@@ -1213,6 +1215,11 @@
       }).join("")}</div>`;
   }
 
+  // 语文答案：一点一行，分值单独标出来
+  function cnAnswer(t) {
+    return String(t || "").split(/\n+/).map((x) => `<span class="cn-pt">${renderRichText(x).replace(/（(\d(?:\.\d)?\s*分)）/g, '<i class="cn-fen">$1</i>')}</span>`).join("");
+  }
+
   function renderAnswerPanel(sec, q, key, res) {
     const listenOnly = isListeningNoScript(sec);
     const pend = isAnswerPending(q);
@@ -1230,7 +1237,7 @@
     const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
     return `
       <div class="x-ana">
-        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
+        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
         ${pend && !listenOnly ? '<p class="x-para">这道题的官方答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
         ${ansVis ? `<div class="x-ansfig"><b class="x-lab">参考作图</b>${renderFigure(ansVis, `第 ${q.num} 题 · 参考作图`, "answer")}</div>` : ""}
         ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
@@ -1450,9 +1457,40 @@
       </div>`;
   }
 
+  // ==================== 语文作文：范文旁批与写作指导 ====================
+  function renderCnEssayHTML(sec, notes) {
+    const e = sec.essay;
+    return `<div class="cne ${notes ? "is-notes" : ""}"><p class="pt">${escapeHTML(e.title)}</p>${e.paras.map(([t, n]) => `<div class="cne-p"><p class="pi">${renderRichText(t)}</p>${notes && n ? `<p class="cne-n">${renderRichText(n)}</p>` : ""}</div>`).join("")}</div>`;
+  }
+  function renderCnGuideHTML(sec) {
+    const g = sec.writingGuide, T = renderRichText;
+    const row = (k, body) => (body ? `<div class="x-step"><b class="x-lab">${k}</b><div>${body}</div></div>` : "");
+    const ps = (a) => (Array.isArray(a) ? a : a ? [a] : []);
+    const ul = (a) => (ps(a).length > 1 ? `<ul class="x-ul">${ps(a).map((x) => `<li>${T(x)}</li>`).join("")}</ul>` : ps(a).length ? `<p>${T(ps(a)[0])}</p>` : "");
+    const kv = (a, k, v) => ps(a).map((x) => `<div><dt>${T(x[k])}</dt><dd>${T(x[v])}${x.quote ? `<q>${T(x.quote)}</q>` : ""}${x.why ? `<span>${T(x.why)}</span>` : ""}</dd></div>`).join("");
+    const block = (n, h, body) => `<section class="wg-block"><h4 class="wg-h"><span class="wg-no">${n}</span>${h}</h4>${body}</section>`;
+    const t = g.task || {};
+    let n = 0;
+    return `<div class="writing-guide cn-guide">
+      ${block(++n, "审题立意", row("材料", ul(t.meaning)) + row("题眼", ul(t.core)) + row("立意", ul(t.theme)) + row("易偏题", ul(t.traps)))}
+      ${block(++n, "选材：这个题可以写什么", `<dl class="cn-kv">${kv(g.ideas, "title", "stuff")}</dl>${g.choice ? `<p class="cn-note">${T(g.choice)}</p>` : ""}`)}
+      ${block(++n, "构思：全文怎么安排", `<ol class="cn-ol">${ps(g.outline).map((o) => `<li><b>${T(o.part)}</b><div>${T(o.content)}${o.purpose ? `<span>${T(o.purpose)}</span>` : ""}</div></li>`).join("")}</ol>`)}
+      ${block(++n, "用到的写作方法", `<dl class="cn-kv">${kv(g.methods, "name", "effect")}</dl>`)}
+      ${block(++n, "为什么能得满分", `<dl class="cn-kv">${kv(g.fullMarks, "aspect", "detail")}</dl>`)}
+      ${ps(g.reuse).length ? block(++n, "这篇还能用在哪些题目", ul(g.reuse)) : ""}
+      ${ps(g.pitfalls).length ? block(++n, "容易丢分的地方", ul(g.pitfalls)) : ""}
+    </div>`;
+  }
+  const isCnGuide = (sec) => Boolean(sec.essay && sec.writingGuide && sec.writingGuide.ideas);
+
   function renderWritingGuidePrintHTML(sec) {
     const g = sec.writingGuide;
     if (!g || typeof g !== "object") return "";
+    if (isCnGuide(sec)) {
+      const t = g.task || {}, L = (a) => (Array.isArray(a) ? a : a ? [a] : []).map((x) => wgText(x)).join("；");
+      const li = (a, f) => (a || []).map((x) => `<p>${f(x)}</p>`).join("");
+      return `<div class="ans-block"><p class="ans-title">【写作指导】</p><p><strong>题眼：</strong>${L(t.core)}</p><p><strong>立意：</strong>${L(t.theme)}</p><p><strong>构思：</strong></p>${li(g.outline, (o) => `${wgText(o.part)}：${wgText(o.content)}`)}<p><strong>写作方法：</strong></p>${li(g.methods, (m) => `${wgText(m.name)}：${wgText(m.effect)}`)}<p><strong>为什么能得满分：</strong></p>${li(g.fullMarks, (m) => `${wgText(m.aspect)}：${wgText(m.detail)}`)}</div>`;
+    }
     const t = g.task || {};
     let h = `<div class="ans-block"><p class="ans-title">【写作思路】</p>`;
     const facts = [["文体", t.genre], ["写作对象", t.audience], ["人称", t.person], ["时态", t.tense], ["词数", t.wordLimit]].filter((f) => f[1]);
@@ -1481,13 +1519,14 @@
     if (show) {
       const speakKey = `essay_${sec.id}`, isSpeaking = engineState.speakingKey === speakKey;
       const trOn = hasTranslation(sec) && isTranslationOn(sec);
+      const noteOn = Boolean(sec.essay) && isTranslationOn(sec);
       model = `
           <div class="model-essay-card">
             <div class="passage-toolbar"><span class="passage-bar-label">参考范文${sec.writingGuide && sec.writingGuide.wordCount ? `<small>${escapeHTML(String(sec.writingGuide.wordCount))}</small>` : ""}</span>
-              <div class="passage-bar-actions">${hasTranslation(sec) ? `<button type="button" class="x-tool tr-toggle ${trOn ? "on" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${trOn ? "只看英文" : "逐句翻译"}</button>` : ""}${trOn ? grammarToggleHTML(sec) : ""}${readAllBtnHTML(sec, 0) || (cn ? "" : `<button type="button" class="x-tool ${isSpeaking ? "on" : ""}" data-speak-key="${escapeHTML(speakKey)}" data-speak-essay="${escapeHTML(sec.id)}" data-speak-label="听范文">${isSpeaking ? `${ICO.pause}停止朗读` : `${ICO.sound}听范文`}</button>`)}</div></div>
-            <div class="model-essay-body ${trOn ? "exam-passage-bilingual" : "exam-passage"}">${trOn ? renderTranslationHTML(sec) : paras(renderRichText(sec.modelEssay || ""))}</div>
+              <div class="passage-bar-actions">${sec.essay ? `<button type="button" class="x-tool tr-toggle ${noteOn ? "on" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${noteOn ? "只看范文" : "看逐段点评"}</button>` : ""}${hasTranslation(sec) ? `<button type="button" class="x-tool tr-toggle ${trOn ? "on" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${trOn ? "只看英文" : "逐句翻译"}</button>` : ""}${trOn ? grammarToggleHTML(sec) : ""}${readAllBtnHTML(sec, 0) || (cn ? "" : `<button type="button" class="x-tool ${isSpeaking ? "on" : ""}" data-speak-key="${escapeHTML(speakKey)}" data-speak-essay="${escapeHTML(sec.id)}" data-speak-label="听范文">${isSpeaking ? `${ICO.pause}停止朗读` : `${ICO.sound}听范文`}</button>`)}</div></div>
+            <div class="model-essay-body ${trOn ? "exam-passage-bilingual" : "exam-passage"}">${sec.essay ? renderCnEssayHTML(sec, noteOn) : trOn ? renderTranslationHTML(sec) : paras(renderRichText(sec.modelEssay || ""))}</div>
           </div>
-          ${renderWritingGuideHTML(sec)}`;
+          ${isCnGuide(sec) ? renderCnGuideHTML(sec) : renderWritingGuideHTML(sec)}`;
     }
     return `
       <div class="writing-workspace">

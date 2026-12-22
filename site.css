@@ -9,18 +9,18 @@
   --brand: #1456c8; --brand-d: #0f479f; --brand-w: #ecf2fd; --on-brand: #fff;
   --ok: #0f7a55; --ok-w: #e9f6f0; --ok-l: #a9dac6; --bad: #c2352b; --bad-w: #fdf0ee; --bad-l: #efb9b3; --part: #96610a; --part-w: #fcf4e2; --part-l: #e9cf96;
   --mark: #fff0b8; --shadow: 0 1px 2px rgba(24, 33, 54, .05); --pop: 0 12px 36px rgba(24, 33, 54, .16), 0 2px 6px rgba(24, 33, 54, .08);
-  --ui: "QC Inter", "PingFang SC", "QC Sans", "Microsoft YaHei", system-ui, sans-serif;
-  --en: "QC Serif", "PingFang SC", "QC Sans", Georgia, "Microsoft YaHei", serif;
-  --en-in: "QC Serif Word", "QC Inter", "PingFang SC", "QC Sans", "Microsoft YaHei", sans-serif;
+  --ui: "QC Inter", "QC Punct", "PingFang SC", "QC Sans", "Microsoft YaHei", system-ui, sans-serif;
+  --en: "QC Serif", "QC Punct", "PingFang SC", "QC Sans", Georgia, "Microsoft YaHei", serif;
+  --en-in: "QC Serif Word", "QC Inter", "QC Punct", "PingFang SC", "QC Sans", "Microsoft YaHei", sans-serif;
   --song: "QC Song", "Songti SC", "STSong", "SimSun", serif;
   --kai: "QC Kai", "Kaiti SC", "STKaiti", "KaiTi", serif;
   --fang: "FangSong", "STFangsong", "QC Song", serif;
   color-scheme: light;
 }
 @media (pointer: coarse) {
-  :root { --ui: "QC Inter", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
-    --en: "QC Serif", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", Georgia, serif;
-    --en-in: "QC Serif Word", "QC Inter", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", sans-serif; }
+  :root { --ui: "QC Inter", "QC Punct", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+    --en: "QC Serif", "QC Punct", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", Georgia, serif;
+    --en-in: "QC Serif Word", "QC Inter", "QC Punct", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", sans-serif; }
 }
 :root[data-theme="paper"] {
   --ink: #37301f; --ink2: #62583f; --ink3: #857a5f; --line: #e6dcc3; --line2: #d5c9aa; --bg: #f1e9d6; --card: #fbf6ea; --soft: #f5eedd; --hover: #efe6d0;
@@ -35,7 +35,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; overflow-y: scroll; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.65 var(--ui); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; text-autospace: normal; text-spacing-trim: trim-start; line-break: strict; overflow-wrap: break-word; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.65 var(--ui); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-spacing-trim: trim-start; text-rendering: optimizeLegibility; text-autospace: normal; text-spacing-trim: trim-start; line-break: strict; overflow-wrap: break-word; }
 h1, h2, h3, h4, h5, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 h1, h2, h3, h4, h5, b, strong, th { font-weight: 600; }
@@ -333,7 +333,7 @@ var { font-family: "QC Math", "KaTeX_Math", "Times New Roman", serif; font-style
 .wg-table-wrap, .qc-md-table-wrap { overflow-x: auto; } .wg-vocab { width: 100%; border-collapse: collapse; } .wg-vocab th { text-align: left; color: var(--ink3); font-size: 13.5px; font-weight: 500; } .wg-vocab th, .wg-vocab td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; } .wg-vocab td:first-child { white-space: nowrap; } .wg-use-en, .wg-sent-en { font-family: var(--en); }
 
 /* ---------- 原卷标记 ---------- */
-.qc-dot { text-emphasis: filled dot; text-emphasis-position: under right; -webkit-text-emphasis: filled dot; -webkit-text-emphasis-position: under; } .qc-wavy { text-decoration: underline wavy 1.2px; text-underline-offset: 4px; } .qc-udouble { text-decoration: underline double; text-underline-offset: 3px; } u { text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.qc-dot { padding-bottom: .22em; background: radial-gradient(circle at 50% 50%, currentColor 1.5px, transparent 2.1px) 0 100% / 1em .3em repeat-x; -webkit-box-decoration-break: clone; box-decoration-break: clone; } .qc-wavy { text-decoration: underline wavy 1.2px; text-underline-offset: 4px; } .qc-udouble { text-decoration: underline double; text-underline-offset: 3px; } u { text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .qc-kai { font-family: var(--kai); } .qc-song { font-family: var(--song); } .qc-hei { font-family: var(--ui); font-weight: 600; } .qc-fang { font-family: var(--fang); }
 .qc-qbox { display: inline-block; min-width: 1.3em; padding: 0 2px; margin: 0 2px; border: 1.2px solid currentColor; text-align: center; line-height: 1.2; font-size: .92em; }
 .qc-box, .qc-dbox { margin: 10px 0 12px; padding: 13px 18px; border: 1.2px solid var(--ink2); font-family: var(--kai); line-height: 1.9; } .qc-dbox { border-style: dashed; } .qc-center { text-align: center; margin: 5px 0; } .qc-right { text-align: right; margin: 4px 0 6px; font-size: .93em; } .qc-note { margin-top: 9px; padding-top: 8px; border-top: 1px dotted var(--line2); font-size: .91em; line-height: 1.75; font-family: var(--fang); }
@@ -401,3 +401,12 @@ var { font-family: "QC Math", "KaTeX_Math", "Times New Roman", serif; font-style
 .sp h2 { margin: 26px 0 8px; font-size: 18px; } .sp h3 { margin: 16px 0 6px; font-size: 15.5px; } .sp ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 6px 26px; } .sp ul a { display: inline-block; padding: 4px 0; } .sp-q { padding-left: 2.2em; list-style: decimal; line-height: 1.85; color: var(--ink2); } .sp .btn { text-decoration: none; }
 @media (max-width: 720px) { .sp ul { grid-template-columns: 1fr; } }
 .exam-workspace { overflow-x: clip; }
+/* 语文：答案分点标分、范文旁批、写作指导 */
+.cn-pt { display: block; } .cn-pt + .cn-pt { margin-top: 5px; } .cn-fen { display: inline-block; margin-left: 5px; padding: 0 7px; border-radius: 6px; background: var(--ok-w); color: var(--ok); font: 600 12.5px/1.75 var(--ui); font-style: normal; white-space: nowrap; }
+.exam-workspace[data-subject="语文"] .tr-en { font-family: var(--kai); } .exam-workspace[data-subject="语文"] .tr-word b { font-family: var(--kai); font-weight: 600; } .exam-workspace[data-subject="语文"] .tr-word { padding-right: 10px; }
+.cne { font-family: var(--kai); font-size: calc(var(--fs, 17px) + 1px); line-height: 2; } .cne .pt { font-size: 1.12em; font-family: var(--song); } .cne-p + .cne-p { margin-top: .35em; } .cne.is-notes .cne-p + .cne-p { margin-top: 1.1em; } .cne strong { font-weight: inherit; background: linear-gradient(transparent 64%, var(--mark) 0); }
+.cne-n { margin-top: 5px; padding-left: 13px; border-left: 2px solid var(--ok-l); font: 400 calc(var(--fs, 17px) - 2px)/1.85 var(--ui); color: var(--ink2); }
+.cn-guide .x-step + .x-step { margin-top: 11px; } .cn-kv { display: grid; gap: 13px; } .cn-kv > div { display: grid; grid-template-columns: 8.2em minmax(0, 1fr); gap: 4px 16px; } .cn-kv dt { font-weight: 600; } .cn-kv q, .cn-kv span, .cn-ol span { display: block; margin-top: 3px; color: var(--ink2); font-size: .94em; } .cn-kv q { quotes: none; font-family: var(--kai); font-size: 1em; color: var(--ink); padding-left: 12px; border-left: 2px solid var(--line2); }
+.cn-ol { counter-reset: n; display: grid; gap: 12px; } .cn-ol li { counter-increment: n; display: grid; grid-template-columns: 8.2em minmax(0, 1fr); gap: 4px 16px; } .cn-ol b { font-weight: 600; } .cn-ol b::before { content: counter(n) ". "; color: var(--brand); } .cn-note { margin-top: 13px; color: var(--ink2); }
+@media (max-width: 720px) { .cn-kv > div, .cn-ol li { grid-template-columns: minmax(0, 1fr); } }
+@supports not (text-spacing-trim: normal) { body { font-feature-settings: "chws"; } }

@@ -30,13 +30,25 @@
       document.head.appendChild(s);
     });
   }
+  // analysis/<id>.js 里的精讲内容（解析、逐句翻译、作文指导）并进试卷对象，不改动试卷原文件
+  function applyAna(p) {
+    const a = (window.QC_ANA || {})[p.id];
+    if (!a || p._ana) return;
+    p._ana = true;
+    (p.sections || []).forEach((s) => {
+      const x = a.s && a.s[s.id];
+      if (s.handout && !a.keepHandout) delete s.handout; // 逐题精讲已包含，旧讲义不再重复显示
+      if (x) { Object.assign(s, x); if (x.essay) s.modelEssay = [x.essay.title, ...x.essay.paras.map((y) => y[0].replace(/\*\*/g, ""))].join("\n\n"); }
+      (s.questions || []).forEach((q) => { const y = a.q && (a.q[`${s.id}|${q.num}`] || a.q[q.num]); if (y) q.solution = y; });
+    });
+  }
   function load(id) {
     const p = byId.get(id);
     if (!p) return Promise.reject(new Error("没有找到这套试卷"));
     if (p._full && (p._ready || p._extra)) { window.QCCore.normalizePaper(p); return Promise.resolve(p); }
     if (pending.has(id)) return pending.get(id);
-    const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null])
-      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; window.QCCore.normalizePaper(p); pending.delete(id); return p; })
+    const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null, p.ana ? script(`analysis/${id}.js?v=${p.ana}`).catch(() => null) : null])
+      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); pending.delete(id); return p; })
       .catch((e) => { pending.delete(id); throw e; });
     pending.set(id, job);
     return job;

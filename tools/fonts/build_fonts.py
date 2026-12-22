@@ -68,6 +68,37 @@ def kai_ttf():
         for q in parts: os.remove(q)
     return p
 
+# 标点单独成片：同一段文字里的标点都来自同一个文件，浏览器才能把“”，“（ 之类相邻标点之间多余的半格空白收掉
+PUNC = "，。、；：？！“”‘’（）《》〈〉【】「」『』〔〕…—·"
+def punct(src, dst):
+    """切出标点，按字形的墨迹在左半格还是右半格，写入 halt（半格）和 chws（相邻标点收紧）两个特性"""
+    from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
+    from fontTools.pens.boundsPen import BoundsPen
+    f = TTFont(src); o = subset.Options(); o.layout_features = ["locl"]; o.hinting = False; o.desubroutinize = True; o.glyph_names = True
+    s = subset.Subsetter(o); s.populate(unicodes=[ord(c) for c in PUNC] + [0x4e00]); s.subset(f)
+    gs, cm, em = f.getGlyphSet(), f.getBestCmap(), f["head"].unitsPerEm; h = em // 2; L, R = [], []
+    for c in PUNC:
+        g = cm.get(ord(c)); p = BoundsPen(gs)
+        if not g or f["hmtx"][g][0] != em: continue
+        gs[g].draw(p); x0, _, x1, _ = p.bounds
+        (L if x1 <= h * 1.04 else R if x0 >= h * .96 else []).append(g)
+    j = " ".join
+    addOpenTypeFeaturesFromString(f, f"""languagesystem DFLT dflt; languagesystem hani dflt; languagesystem latn dflt;
+@L=[{j(L)}]; @R=[{j(R)}];
+feature halt {{ pos @L <0 0 {-h} 0>; pos @R <{-h} 0 {-h} 0>; }} halt;
+feature chws {{ pos @L' <0 0 {-h} 0> [@L @R]; pos @R @R' <{-h} 0 {-h} 0>; }} chws;""", tables=["GPOS"])
+    f.flavor = "woff2"; f.save(dst); print(os.path.basename(dst), "左", len(L), "右", len(R), "/", len(PUNC))
+
+def punct_css(ex):
+    css = ["/* punct */"]
+    r = rng([c for c in PUNC])
+    for tag, src, fams in (("p-sans4", ex("noto-sans-sc", "400Regular", "*.ttf"), [("QC Punct", "100 500"), ("QC Sans", "400")]), ("p-sans6", ex("noto-sans-sc", "600SemiBold", "*.ttf"), [("QC Punct", "600 900"), ("QC Sans", "600 700")]),
+                           ("p-song5", ex("noto-serif-sc", "500Medium", "*.ttf"), [("QC Song", "400 500")]), ("p-song7", ex("noto-serif-sc", "700Bold", "*.ttf"), [("QC Song", "600 700")]),
+                           ("p-song4", ex("noto-serif-sc", "400Regular", "*.ttf"), [("QC Kai", "400 700")])):
+        punct(src, os.path.join(OUT, tag + ".woff2"))
+        css += [f'@font-face{{font-family:"{n}";font-weight:{w};font-display:swap;src:url({tag}.woff2) format("woff2");unicode-range:{r}}}' for n, w in fams]
+    return css
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for f in glob.glob(os.path.join(OUT, "*")): os.remove(f)
@@ -102,9 +133,13 @@ def main():
                 else:
                     css.append(f'@font-face{{font-family:"QC Serif";font-style:{st};font-weight:200 900;font-display:swap;src:url({n}) format("woff2");unicode-range:{ur}}}')
                     if sub == "latin": css.append(f'@font-face{{font-family:"QC Serif Word";font-style:{st};font-weight:200 900;font-display:swap;src:url({n}) format("woff2");unicode-range:{LETTERS}}}')
-    # 文楷的弯引号是窄的，中文里会挤在一起，引号改用宋体的全角字形
-    css.append('/* quotes */@font-face{font-family:"QC Kai";font-weight:400 700;font-display:swap;src:url(song5-0.woff2) format("woff2");unicode-range:U+2018-2019,U+201C-201D}')
+    css += punct_css(ex)       # 放在最后，覆盖前面切片里的标点；文楷的弯引号是窄的，标点统一用宋体的全角字形
     open(os.path.join(OUT, "fonts.css"), "w", encoding="utf-8").write("\n".join(css) + "\n")
     print({k: round(v / 1e6, 2) for k, v in tot.items()}, "MB;", len(sl), "slices")
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    if "--punct" in sys.argv:      # 只重做标点
+        ex = lambda n, w, f: glob.glob(os.path.join(SRC, f"*expo-google-fonts*{n}", w, f))[0]
+        p = os.path.join(OUT, "fonts.css"); old = re.split(r"/\* (?:quotes|punct) \*/", open(p, encoding="utf-8").read())[0].rstrip()
+        open(p, "w", encoding="utf-8").write("\n".join([old] + punct_css(ex)) + "\n")
+    else: main()

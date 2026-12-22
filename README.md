@@ -45,3 +45,11 @@ node tools/build_pages.js
 ```bash
 python3 -m http.server 8123
 ```
+
+## 逐题精讲（analysis/）
+
+`analysis/<试卷 id>.js` 存放这套试卷的精讲内容，打开试卷时自动并入，不改动 `papers/` 里的原卷文件。样例：`analysis/jn-9-cn-b-shizhong-ym1-2026.js`（语文）、`analysis/jn-9-phy-shizhong-ym1-2026.js`（物理）。
+
+- `q["题号"]`：`answer` 答案；`knowledge` 只写与这道题最贴合的考点；`idea` 思路；`options` 逐项判断；`steps` 解题步骤；`scoring` 评分；`pitfalls` 易错；`summary` 方法；`figures` 图解；`stemIssue` 原卷有误时的说明。两个大题题号相同时，键写成 `大题 id|题号`。
+- `s["大题 id"]`：`translation` 文言文、古诗逐句翻译；`essay` 作文范文与逐段点评；`writingGuide` 审题、选材、构思、写法、满分理由。
+- 写完运行 `node tools/check_analysis.js <试卷 id>`（查漏题、答案与逐项判断是否一致、译文与原文是否对得上），再运行 `node tools/build_index.js`。
