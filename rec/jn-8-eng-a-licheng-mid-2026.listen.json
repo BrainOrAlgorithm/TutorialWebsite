@@ -3303,15 +3303,18 @@
 "asr": [
 "I remember an elderly man."
 ],
+"said": "aɪ ɹ ᵻ m ɛ m b ɚ ɹ ɐ n ɛ l d ɚ l i m æ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.93,
-"peak": -4.4,
-"level": -21.8,
-"head": -71.1,
-"tail": -88.2,
-"floor": -100.2,
-"pause": 0.09,
-"click": 21.7,
+"dur": 1.77,
+"peak": -5.8,
+"level": -21.9,
+"head": -70.1,
+"tail": -84.9,
+"floor": -101.0,
+"pause": 0.05,
+"click": 25.9,
 "blip": 0
 },
 {
@@ -3388,7 +3391,7 @@
 "key": "35d40f1f",
 "text": "He said books helped him get over his hard time and brought him hope.",
 "ps": "hˌi sˈɛd bˈʊks hˈɛlpt hˌɪm ɡɛt ˈOvəɹ hɪz hˈɑɹd tˈIm ænd bɹˈɔt hˌɪm hˈOp .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -3396,25 +3399,17 @@
 "He said books helped him get over his hard time and brought him hope."
 ],
 "said": "h iː s ɛ d b ʊ k s h ɛ l p t h ɪ m ɡ ɛ ɾ oʊ v ɚ h ɪ z h ɑːɹ d t aɪ m æ n d b ɹ ɑː ɾ ɪ m h oʊ p",
-"diff": [
-[
-"hˌɪm",
-0,
-"h",
-"ɪ",
--6.2
-]
-],
-"weak": 6.2,
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.61,
-"peak": -6.3,
-"level": -22.1,
+"dur": 3.3,
+"peak": -6.8,
+"level": -22.0,
 "head": -63.1,
-"tail": -84.4,
-"floor": -89.9,
-"pause": 0.28,
-"click": 32.4,
+"tail": -83.9,
+"floor": -95.7,
+"pause": 0.07,
+"click": 27.0,
 "blip": 0
 },
 {
@@ -6387,6 +6382,7 @@
 "alt": {
 "s:9748acac": 1,
 "s:cbd1f125": 1,
-"s:35d40f1f": 5
+"s:5d648b41": "L0",
+"s:35d40f1f": "L0"
 }
 }

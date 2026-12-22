@@ -2238,14 +2238,25 @@
 "key": "borrowing-guide",
 "text": "borrowing guide.",
 "ps": "bˈɑɹəwɪŋ ɡˈId .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, borrowing guide.",
-"Next Word. Borrowing Guide."
+"Next Word Borrowing Guide"
 ],
+"said": "b ɑːɹ ɹ oʊ ɪ ŋ ɡ aɪ d",
+"diff": [
+[
+"bˈɑɹəwɪŋ",
+3,
+"ə",
+"oʊ",
+-4.2
+]
+],
+"weak": 4.2,
 "bad": [],
 "dur": 1.05,
 "peak": -6.9,
@@ -2454,7 +2465,7 @@
 "key": "both-of-us",
 "text": "both of us.",
 "ps": "bˈOθ ʌv ˌʌs .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2465,9 +2476,7 @@
 "said": "b oʊ θ ʌ v a s",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.88,
 "peak": -5.0,
 "level": -21.8,
@@ -2476,7 +2485,7 @@
 "floor": -140.0,
 "pause": 0.06,
 "click": 15.9,
-"blip": 0.04
+"blip": 0
 },
 {
 "kind": "w",
@@ -2603,20 +2612,18 @@
 "key": "boulder",
 "text": "boulder.",
 "ps": "bˈOldəɹ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word. Boulder.",
-"Next word. Boulder."
+"Next word, bolder."
 ],
 "said": "b oʊ l d ɚ",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.76,
 "peak": -7.0,
 "level": -21.8,
@@ -2625,7 +2632,7 @@
 "floor": -140.0,
 "pause": 0.05,
 "click": 28.7,
-"blip": 0.03
+"blip": 0
 },
 {
 "kind": "w",

@@ -273,15 +273,18 @@
 "asr": [
 "Will it be fun?"
 ],
+"said": "w ɪ l ɪ t b iː f ʌ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.13,
-"peak": -6.0,
-"level": -22.0,
-"head": -63.4,
+"dur": 0.97,
+"peak": -6.1,
+"level": -21.6,
+"head": -56.8,
 "tail": -84.7,
-"floor": -101.8,
-"pause": 0.01,
-"click": 14.5,
+"floor": -102.4,
+"pause": 0.02,
+"click": 12.8,
 "blip": 0
 },
 {
@@ -4814,6 +4817,7 @@
 }
 ],
 "alt": {
-"s:2048eb56": 1
+"s:2048eb56": 1,
+"s:274fd42f": "L0"
 }
 }

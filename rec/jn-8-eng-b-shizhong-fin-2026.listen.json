@@ -4122,33 +4122,25 @@
 "key": "e40fe6a9",
 "text": "Good morning, everyone.",
 "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Good morning, everyone."
 ],
-"said": "ɡ ə d m ɔːɹ n ɪ ŋ ɛ v ɹ i w ʌ n z",
-"diff": [
-[
-"ˈɛvɹiwən",
-6,
-"+",
-"z",
--0.2
-]
-],
-"weak": 0.2,
+"said": "ɡ ə d m ɔːɹ n ɪ ŋ ɛ v ɹ i w ʌ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.53,
-"peak": -2.7,
+"dur": 1.46,
+"peak": -4.6,
 "level": -22.0,
-"head": -68.4,
-"tail": -88.2,
-"floor": -101.2,
-"pause": 0.11,
-"click": 14.0,
+"head": -73.4,
+"tail": -86.1,
+"floor": -101.1,
+"pause": 0.09,
+"click": 15.9,
 "blip": 0
 },
 {
@@ -6175,6 +6167,7 @@
 }
 ],
 "alt": {
-"s:36836a32": 1
+"s:36836a32": 1,
+"s:e40fe6a9": "L0"
 }
 }

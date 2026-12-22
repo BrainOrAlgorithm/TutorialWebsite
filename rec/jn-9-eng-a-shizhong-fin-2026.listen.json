@@ -55,33 +55,25 @@
 "key": "1949d336",
 "text": "Come to make your own honey lip balm!",
 "ps": "kˈʌm tə mˌAk jʊɹ ˈOn hˈʌni lˈɪp bˈɑlm !",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Come to make your own honey lip balm."
 ],
-"said": "k ʌ m t ə m eɪ k j ɜː ɹ oʊ n h ʌ n i l ɪ p b ɑː m z",
-"diff": [
-[
-"bˈɑlm",
-3,
-"+",
-"z",
--0.1
-]
-],
-"weak": 0.1,
+"said": "k ʌ m t ə m eɪ k j ɹ oʊ n h a n i l ɪ p b ɑː m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.89,
-"peak": -8.0,
-"level": -22.1,
-"head": -63.9,
-"tail": -82.7,
-"floor": -100.1,
-"pause": 0.11,
-"click": 24.8,
+"dur": 1.8,
+"peak": -8.7,
+"level": -22.0,
+"head": -70.4,
+"tail": -82.1,
+"floor": -100.8,
+"pause": 0.1,
+"click": 23.5,
 "blip": 0
 },
 {
@@ -279,34 +271,26 @@
 "key": "27d5e43b",
 "text": "To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday.",
 "ps": "tə bˈʊk jʊɹ spˈɑt , plˈiz kˈɔl ˈænə æt sˈɪks sˈɛvən ˈAt , nˈIn wˈʌn tˈu bI sˈɪks pˌiˈɛm ˌɔn sˈæTəɹdˌA .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.226,
 "asr": [
 "To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday.",
 "To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday."
 ],
-"said": "t ə b ʊ k j ɚ s p ɑː t p l iː z k ɑː l æ n ɚ ɹ æ t s ɪ k s ɛ v ə n eɪ t n aɪ n w ʌ n t uː b aɪ s ɪ k s p iː ɛ m ɔ n s æ ɾ ɚ d eɪ",
-"diff": [
-[
-"ˈænə",
-2,
-"+",
-"ɹ",
--0.3
-]
-],
-"weak": 0.3,
+"said": "t ə b ʊ k j ɚ s p ɑː t p l iː z k ɑː l æ n ɚ æ t s ɪ k s ɛ v ə n eɪ t n aɪ n w ʌ n t uː b aɪ s ɪ k s p iː ɛ m ɔ n s æ ɾ ɚ d eɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 5.9,
-"peak": -6.4,
-"level": -21.9,
-"head": -68.2,
-"tail": -84.3,
-"floor": -84.3,
-"pause": 0.38,
-"click": 22.4,
+"peak": -5.7,
+"level": -22.0,
+"head": -73.8,
+"tail": -85.0,
+"floor": -81.2,
+"pause": 0.34,
+"click": 18.6,
 "blip": 0
 },
 {
@@ -4168,33 +4152,25 @@
 "key": "ed0ff4d4",
 "text": "Good morning, everyone!",
 "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən !",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Good morning, everyone."
 ],
-"said": "ɡ ə d m ɔːɹ n ɪ ŋ ɛ v ɹ i w ʌ n z",
-"diff": [
-[
-"ˈɛvɹiwən",
-6,
-"+",
-"z",
--0.1
-]
-],
-"weak": 0.1,
+"said": "ɡ ə d m ɔːɹ n ɪ ŋ ɛ v ɹ i w ʌ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.51,
-"peak": -3.4,
+"dur": 1.43,
+"peak": -4.4,
 "level": -21.9,
-"head": -71.2,
-"tail": -87.3,
+"head": -74.0,
+"tail": -86.3,
 "floor": -101.2,
-"pause": 0.11,
-"click": 16.6,
+"pause": 0.05,
+"click": 14.5,
 "blip": 0
 },
 {
@@ -6232,6 +6208,8 @@
 "s:3eef3cca": 1,
 "s:1eddef42": 2,
 "s:d5707215": 1,
-"s:ed0ff4d4": 3
+"s:1949d336": "L0",
+"s:27d5e43b": "L0",
+"s:ed0ff4d4": "L0"
 }
 }

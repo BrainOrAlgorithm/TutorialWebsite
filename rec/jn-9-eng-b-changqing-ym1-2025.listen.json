@@ -2824,17 +2824,20 @@
 "by": "small",
 "near": 0.0,
 "asr": [
-"A. You are welcome."
+"A, you are welcome."
 ],
+"said": "eɪ j uː w ɑːɹ w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.39,
-"peak": -7.2,
-"level": -21.8,
-"head": -65.5,
-"tail": -97.6,
-"floor": -105.0,
-"pause": 0.04,
-"click": 11.7,
+"peak": -8.3,
+"level": -21.9,
+"head": -64.9,
+"tail": -96.3,
+"floor": -104.6,
+"pause": 0.03,
+"click": 13.7,
 "blip": 0
 },
 {
@@ -5633,6 +5636,7 @@
 }
 ],
 "alt": {
-"s:45da937e": 1
+"s:45da937e": 1,
+"s:36d0e5a3": 4
 }
 }

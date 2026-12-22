@@ -5366,15 +5366,18 @@
 "asr": [
 "Time with your family is more valuable than money."
 ],
+"said": "t aɪ m w ɪ θ j ɜː f æ m ə l i ɪ z m oːɹ v æ l j ʊ b əl ð ə n m ʌ n i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.04,
-"peak": -6.5,
+"peak": -6.1,
 "level": -22.0,
-"head": -67.6,
-"tail": -84.2,
-"floor": -92.0,
+"head": -69.0,
+"tail": -84.7,
+"floor": -93.2,
 "pause": 0.3,
-"click": 18.1,
+"click": 19.1,
 "blip": 0
 },
 {
@@ -5981,6 +5984,7 @@
 "s:e95c5ae4": 1,
 "s:9a1b7ccc": 2,
 "s:337efaa0": 2,
-"s:792d5031": 4
+"s:792d5031": 4,
+"s:8fcd7201": 1
 }
 }

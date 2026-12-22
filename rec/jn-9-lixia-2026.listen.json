@@ -2404,12 +2404,12 @@
 "text": "Smart learning with AI is changing students' studies across China.",
 "ps": "smˈɑɹt lˈɜɹnɪŋ wɪð ˈAˌI ɪz ʧˈAnʤɪŋ stˈudᵊnts stˈʌdiz əkɹˈɔs ʧˈInə .",
 "ok": false,
-"heard": false,
-"by": "",
-"near": 0.022,
+"heard": true,
+"by": "medium",
+"near": 0.0,
 "asr": [
 "Smart learning with AI is changing student studies across China.",
-"Smart Learning with AI is changing student studies across China."
+"Smart Learning with AI is changing students' studies across China."
 ],
 "said": "s m ɑːɹ t l ɜː n ɪ ŋ w ɪ ð eɪ aɪ ɪ z tʃ eɪ n dʒ ɪ ŋ s t uː d ə n t s t ʌ d i z ɐ k ɹ ɑː s tʃ aɪ n ɐ",
 "diff": [
@@ -2418,19 +2418,19 @@
 7,
 "s",
 "t",
--5.9
+-4.3
 ]
 ],
-"weak": 5.9,
+"weak": 4.3,
 "bad": [],
-"dur": 3.97,
-"peak": -5.9,
+"dur": 3.93,
+"peak": -5.5,
 "level": -21.9,
-"head": -73.2,
-"tail": -84.9,
-"floor": -87.9,
-"pause": 0.33,
-"click": 15.0,
+"head": -63.6,
+"tail": -85.3,
+"floor": -87.2,
+"pause": 0.13,
+"click": 16.1,
 "blip": 0
 },
 {
@@ -4340,15 +4340,18 @@
 "asr": [
 "On the first morning, heavy rain poured down."
 ],
+"said": "ɔ n ð ə f ɜː s t m oːɹ n ɪ ŋ h ɛ v i ɹ eɪ n p oːɹ d d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.67,
-"peak": -5.7,
-"level": -22.0,
-"head": -67.0,
-"tail": -85.0,
-"floor": -95.8,
-"pause": 0.23,
-"click": 17.5,
+"dur": 2.5,
+"peak": -6.0,
+"level": -21.9,
+"head": -65.6,
+"tail": -84.8,
+"floor": -99.8,
+"pause": 0.08,
+"click": 16.1,
 "blip": 0
 },
 {
@@ -6249,7 +6252,8 @@
 ],
 "alt": {
 "s:daee84aa": 2,
-"s:4c969779": 3,
-"s:e616e001": 1
+"s:e616e001": 1,
+"s:4c969779": "L1",
+"s:c46e05bb": "L0"
 }
 }

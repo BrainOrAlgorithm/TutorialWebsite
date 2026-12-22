@@ -3974,26 +3974,26 @@
 "asr": [
 "She spent weeks searching online maps, reading local history books, and asking old neighbors."
 ],
-"said": "ʃ iː s p ɛ n t w iː k s ɜː tʃ ɪ ŋ ɑː n l aɪ n m æ p s ɹ iː d ɪ ŋ l oʊ k əl h ɪ s t ɚ ɹ i b ʊ k s æ n d æ s k ɪ ŋ oʊ l d n eɪ b ɚ z",
+"said": "ʃ iː s p ɛ n t w iː k s ɜː tʃ ɪ ŋ ɔ n l aɪ n m æ p s ɹ iː d ɪ ŋ l oʊ k əl h ɪ s t ɚ ɹ i b ʊ k s æ n d æ s k ɪ ŋ oʊ l d n eɪ b ɚ z",
 "diff": [
 [
 "wˈiks",
 3,
 "s",
-"k",
--4.6
+"-",
+-4.2
 ]
 ],
-"weak": 4.6,
+"weak": 4.2,
 "bad": [],
-"dur": 5.61,
-"peak": -2.2,
-"level": -21.9,
-"head": -74.5,
-"tail": -88.5,
-"floor": -84.7,
-"pause": 0.35,
-"click": 21.0,
+"dur": 5.51,
+"peak": -2.4,
+"level": -22.0,
+"head": -70.8,
+"tail": -88.3,
+"floor": -83.1,
+"pause": 0.14,
+"click": 22.9,
 "blip": 0
 },
 {
@@ -4592,7 +4592,7 @@
 "by": "small",
 "near": 0.0,
 "asr": [
-"In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Ao Yu is considered a symbol of good luck."
+"In Lingnan culture, southern China, including Guangdong, Guangxi, and Hainan, Ao Yu is considered a symbol of good luck."
 ],
 "said": "ɪ n l iː n ɑː n k ʌ l tʃ ɚ s ʌ ð ɚ n tʃ aɪ n ɐ ɪ ŋ k l uː d ɪ ŋ ɡ w a ŋ d oʊ ŋ ɡ w a ŋ ʃ iː æ n d h aɪ n ɑː n aʊ j uː ɪ z k ə n s ɪ d ɚ d ɐ s ɪ m b əl ʌ v ɡ ʊ d l ʌ k",
 "diff": [
@@ -6960,6 +6960,6 @@
 "s:9fcd8102": 1,
 "s:31d59c6c": 3,
 "s:cbb8952a": 1,
-"s:14abf7c9": 3
+"s:14abf7c9": "L3"
 }
 }

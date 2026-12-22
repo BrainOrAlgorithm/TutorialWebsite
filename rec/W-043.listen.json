@@ -2852,35 +2852,27 @@
 "kind": "w",
 "key": "neither",
 "text": "neither.",
-"ps": "nˈiðəɹ .",
-"ok": false,
+"ps": "nˈiːðəɹ .",
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, neither.",
-"Next word Neither"
+"Next word, neither."
 ],
-"said": "n aɪ ð ɚ",
-"diff": [
-[
-"nˈiðəɹ",
-1,
-"i",
-"aɪ",
--5.5
-]
-],
-"weak": 5.5,
+"said": "n iː ð ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.71,
-"peak": -7.5,
-"level": -21.9,
+"dur": 0.74,
+"peak": -10.9,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.4,
+"tail": -79.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.4,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -3374,17 +3366,20 @@
 "near": 0.0,
 "asr": [
 "Next word, newborn.",
-"Next Word Newborn"
+"Next word, newborn."
 ],
+"said": "n uː b ɔːɹ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
+"dur": 0.84,
 "peak": -9.0,
-"level": -21.9,
+"level": -21.8,
 "head": -140.0,
-"tail": -81.7,
+"tail": -81.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.8,
+"click": 24.9,
 "blip": 0
 },
 {
@@ -3654,6 +3649,7 @@
 ],
 "alt": {
 "w:mud": 1,
-"w:must-see~3b2227a2": 2
+"w:must-see~3b2227a2": 2,
+"w:newborn": "L0"
 }
 }

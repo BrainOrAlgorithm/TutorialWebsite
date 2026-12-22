@@ -908,15 +908,18 @@
 "Next word. How long?",
 "Next word. How long."
 ],
+"said": "h aʊ l ɔ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.87,
-"peak": -6.2,
+"dur": 0.83,
+"peak": -7.0,
 "level": -22.0,
 "head": -140.0,
-"tail": -84.5,
+"tail": -83.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.8,
+"click": 8.1,
 "blip": 0
 },
 {
@@ -932,15 +935,18 @@
 "Next word. How long?",
 "Next word. How long."
 ],
+"said": "h aʊ l ɔ ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.82,
-"peak": -5.7,
-"level": -21.9,
+"peak": -5.9,
+"level": -21.7,
 "head": -140.0,
-"tail": -85.0,
+"tail": -84.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.3,
+"click": 10.8,
 "blip": 0
 },
 {
@@ -4245,6 +4251,8 @@
 }
 ],
 "alt": {
-"w:ill": 1
+"w:ill": 1,
+"w:how-long": "L0",
+"w:how-long~09c0ea50": 5
 }
 }

@@ -2663,15 +2663,18 @@
 "Next word. Belong.",
 "Next word. Belong."
 ],
+"said": "b ᵻ l ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.73,
-"peak": -7.5,
-"level": -21.8,
+"peak": -7.9,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.2,
+"tail": -82.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 18.6,
+"click": 18.8,
 "blip": 0
 },
 {
@@ -2823,20 +2826,18 @@
 "key": "bend",
 "text": "bend.",
 "ps": "bˈɛnd .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, bend.",
-"Next word, bend."
+"Next word. Bend."
 ],
 "said": "b ɛ n d",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.7,
 "peak": -7.8,
 "level": -21.8,
@@ -2845,7 +2846,7 @@
 "floor": -140.0,
 "pause": 0.04,
 "click": 10.6,
-"blip": 0.03
+"blip": 0
 },
 {
 "kind": "w",
@@ -3412,15 +3413,18 @@
 "Next word, big and modern.",
 "Next word, big and modern."
 ],
+"said": "b ɪ ɡ æ n d m ɑː d ɚ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.1,
-"peak": -10.4,
-"level": -21.9,
+"peak": -10.1,
+"level": -21.8,
 "head": -140.0,
-"tail": -80.1,
+"tail": -80.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.1,
+"click": 13.9,
 "blip": 0
 },
 {
@@ -3785,6 +3789,8 @@
 }
 ],
 "alt": {
-"w:bicycle": 3
+"w:bicycle": 3,
+"w:belong": 5,
+"w:big-and-modern": 5
 }
 }

@@ -3867,33 +3867,25 @@
 "key": "b43feb22",
 "text": "Two reporters asked the owner about his strange business.",
 "ps": "tˈu ɹəpˈɔɹTəɹz ˈæskt ði ˈOnəɹ əbˈWt hɪz stɹˈAnʤ bˈɪznəs .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Two reporters asked the owner about his strange business."
 ],
-"said": "t uː ɹ ᵻ p ɔːɹ ɾ ɚ z æ s k ð ɪ oʊ n ɚ ɹ ɐ b aʊ ɾ ɪ z s t ɹ eɪ n dʒ b ɪ z n ə s",
-"diff": [
-[
-"hɪz",
-0,
-"h",
-"ɪ",
--6.8
-]
-],
-"weak": 6.8,
+"said": "t uː ɹ ᵻ p ɔːɹ ɾ ɚ z æ s k ð ɪ oʊ n ɚ ɹ ɐ b aʊ ɾ h ɪ z s t ɹ eɪ n dʒ b ɪ z n ɪ s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 3.16,
-"peak": -3.3,
-"level": -21.9,
-"head": -69.0,
-"tail": -87.4,
-"floor": -90.9,
-"pause": 0.06,
-"click": 26.6,
+"peak": -2.2,
+"level": -22.3,
+"head": -86.0,
+"tail": -88.6,
+"floor": -99.0,
+"pause": 0.05,
+"click": 26.2,
 "blip": 0
 },
 {
@@ -5609,6 +5601,6 @@
 "s:3aa5237b": 1,
 "s:ba22af4f": 1,
 "s:7cc6513c": 6,
-"s:b43feb22": 2
+"s:b43feb22": "L0"
 }
 }

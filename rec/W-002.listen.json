@@ -3257,15 +3257,18 @@
 "Next word, all along.",
 "Next word. All along."
 ],
+"said": "ɑː l ə l ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.87,
-"peak": -6.8,
-"level": -21.8,
+"peak": -7.8,
+"level": -21.9,
 "head": -140.0,
-"tail": -98.4,
+"tail": -98.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 9.9,
+"click": 10.6,
 "blip": 0
 },
 {
@@ -3353,15 +3356,18 @@
 "Next word, all day long.",
 "Next word. All day long."
 ],
+"said": "ɑː l d eɪ l ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.08,
-"peak": -5.2,
-"level": -21.5,
+"dur": 1.11,
+"peak": -6.0,
+"level": -21.8,
 "head": -140.0,
-"tail": -85.5,
+"tail": -84.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.7,
+"click": 10.2,
 "blip": 0
 },
 {
@@ -3822,6 +3828,8 @@
 }
 ],
 "alt": {
-"w:advise": 1
+"w:advise": 1,
+"w:all-along": 2,
+"w:all-day-long": "L0"
 }
 }

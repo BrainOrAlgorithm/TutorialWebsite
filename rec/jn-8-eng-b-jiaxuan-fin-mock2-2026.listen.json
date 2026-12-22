@@ -2445,15 +2445,18 @@
 "asr": [
 "Be your welcome."
 ],
+"said": "b iː j ɔːɹ w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.39,
-"peak": -5.7,
+"peak": -6.3,
 "level": -21.9,
-"head": -70.4,
-"tail": -85.1,
+"head": -65.4,
+"tail": -84.5,
 "floor": -101.4,
 "pause": 0.04,
-"click": 17.9,
+"click": 17.1,
 "blip": 0
 },
 {
@@ -5840,6 +5843,7 @@
 }
 ],
 "alt": {
+"s:1fe9e24c": 5,
 "s:97443c07": 8
 }
 }

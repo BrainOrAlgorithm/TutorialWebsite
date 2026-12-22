@@ -36,15 +36,18 @@
 "asr": [
 "Instead of buying one, why not make your own?"
 ],
+"said": "ɪ n s t ɛ d ʌ v b aɪ ɪ ŋ w ʌ n w aɪ n ɑː t m eɪ k j ɚ ɹ oʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.53,
-"peak": -6.1,
-"level": -22.0,
-"head": -71.5,
-"tail": -84.7,
-"floor": -97.5,
-"pause": 0.21,
-"click": 20.0,
+"dur": 2.33,
+"peak": -6.5,
+"level": -21.9,
+"head": -77.3,
+"tail": -84.3,
+"floor": -102.6,
+"pause": 0.07,
+"click": 20.2,
 "blip": 0
 },
 {
@@ -5480,6 +5483,7 @@
 }
 ],
 "alt": {
+"s:83027bcd": "L0",
 "s:a3c83a30": 4
 }
 }

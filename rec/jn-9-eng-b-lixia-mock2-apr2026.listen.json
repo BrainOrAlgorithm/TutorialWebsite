@@ -2291,33 +2291,32 @@
 "text": "Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous.",
 "ps": "kˈɪTi : hmm . . . ˌIm nˌɑt vˈɛɹi ɡˈʊd æt spˈikɪŋ ɪn fɹˈʌnt ʌv pˈipᵊl . ðˈæt mˌAks mˌi nˈɜɹvəs .",
 "ok": false,
-"heard": false,
-"by": "",
-"near": 0.018,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"Kitty him? I'm not very good at speaking in front of people. That makes me nervous.",
-"Kitty, hum, I'm not very good at speaking in front of people. That makes me nervous."
+"Kitty, hmm? I'm not very good at speaking in front of people. That makes me nervous."
 ],
-"said": "k ɪ ɾ i h ə m aɪ m n ɑː t v ɛ ɹ i ɡ ʊ d æ t s p iː k ɪ ŋ ɪ n f ɹ ʌ n t ʌ v p iː p əl ð æ t m eɪ k s m i n ɜː v ə s",
+"said": "k ɪ ɾ i h uː aɪ m n ɑː t v ɛ ɹ i ɡ ʊ d æ t s p iː k ɪ ŋ ɪ n f ɹ ʌ n t ʌ v p iː p əl ð æ t m eɪ k s m i n ɜː v ə s",
 "diff": [
 [
 "hmm",
 1,
 "m",
-"ə",
--7.9
+"uː",
+-6.5
 ]
 ],
-"weak": 7.9,
+"weak": 9.5,
 "bad": [],
-"dur": 4.84,
-"peak": -6.6,
-"level": -22.0,
-"head": -70.7,
-"tail": -84.2,
-"floor": -87.2,
-"pause": 0.33,
-"click": 25.8,
+"dur": 4.97,
+"peak": -4.8,
+"level": -21.9,
+"head": -74.9,
+"tail": -86.0,
+"floor": -87.0,
+"pause": 0.31,
+"click": 28.0,
 "blip": 0
 },
 {
@@ -5289,5 +5288,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:88064eca": "L0"
+}
 }

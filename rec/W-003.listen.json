@@ -14,15 +14,18 @@
 "Next word, all winter long.",
 "Next word, all winter long."
 ],
+"said": "ɑː l w ɪ n t ɚ l ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.19,
-"peak": -5.4,
-"level": -21.8,
+"dur": 1.22,
+"peak": -5.5,
+"level": -21.7,
 "head": -140.0,
-"tail": -85.3,
-"floor": -140.0,
+"tail": -85.2,
+"floor": -115.3,
 "pause": 0.01,
-"click": 17.7,
+"click": 13.5,
 "blip": 0
 },
 {
@@ -609,7 +612,7 @@
 "key": "am~1fd50d13",
 "text": "AM.",
 "ps": "ˌAˈɛm .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -617,26 +620,18 @@
 "Next word, AM.",
 "Next word, A-M."
 ],
-"said": "eː ʔ a m",
-"diff": [
-[
-"ˌAˈɛm",
-1,
-"ɛ",
-"a",
--5.3
-]
-],
-"weak": 5.3,
+"said": "eɪ ɛ m",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.78,
-"peak": -5.6,
-"level": -22.0,
+"peak": -5.8,
+"level": -21.8,
 "head": -140.0,
-"tail": -100.7,
+"tail": -99.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 9.7,
+"click": 9.3,
 "blip": 0
 },
 {
@@ -3896,7 +3891,7 @@
 }
 ],
 "alt": {
-"w:am~1fd50d13": 1,
-"w:around-the-corner": 1
+"w:around-the-corner": 1,
+"w:all-winter-long": "L0"
 }
 }

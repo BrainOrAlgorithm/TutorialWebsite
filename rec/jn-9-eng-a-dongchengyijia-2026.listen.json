@@ -1687,33 +1687,25 @@
 "key": "5da440cc",
 "text": "Not all birds act the same way toward artificial light.",
 "ps": "nˌɑt ˈɔl bˈɜɹdz ˈækt ðə sˈAm wˈA tˈɔɹd ˌɑɹTəfˈɪʃᵊl lˈIt .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Not all birds act the same way toward artificial light."
 ],
-"said": "n ɑː t ɔː l b ɜː d z æ k t ð ə s eɪ m w eɪ t w ɔːɹ d ɑːɹ ɾ ɪ f ɪ ʃ əl l aɪ t",
-"diff": [
-[
-"tˈɔɹd",
-0,
-"+",
-"w",
--0.3
-]
-],
-"weak": 0.3,
+"said": "n ɑː t ɔː l b ɜː d z æ k t ð ə s eɪ m w eɪ t ɔːɹ d ɑːɹ ɾ ɪ f ɪ ʃ əl l aɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.22,
-"peak": -3.8,
-"level": -21.9,
-"head": -61.4,
-"tail": -87.0,
-"floor": -90.0,
+"dur": 3.15,
+"peak": -2.3,
+"level": -21.8,
+"head": -63.5,
+"tail": -88.5,
+"floor": -92.5,
 "pause": 0.06,
-"click": 26.4,
+"click": 18.3,
 "blip": 0
 },
 {
@@ -5558,6 +5550,6 @@
 ],
 "alt": {
 "s:49fefbd7": 6,
-"s:5da440cc": 2
+"s:5da440cc": "L0"
 }
 }

@@ -2103,20 +2103,18 @@
 "key": "buildings",
 "text": "buildings.",
 "ps": "bˈɪldɪŋz .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, buildings.",
-"Next word, buildings."
+"Next word. Buildings."
 ],
 "said": "b ɪ l d ɪ ŋ z",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.89,
 "peak": -8.0,
 "level": -21.7,
@@ -2125,7 +2123,7 @@
 "floor": -140.0,
 "pause": 0.05,
 "click": 22.8,
-"blip": 0.04
+"blip": 0
 },
 {
 "kind": "w",
@@ -2348,7 +2346,7 @@
 "key": "burn-up",
 "text": "burn up.",
 "ps": "bˈɜɹn ˌʌp .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2359,9 +2357,7 @@
 "said": "b ɜː n a p",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.79,
 "peak": -8.3,
 "level": -21.9,
@@ -2370,7 +2366,7 @@
 "floor": -140.0,
 "pause": 0.07,
 "click": 21.7,
-"blip": 0.03
+"blip": 0
 },
 {
 "kind": "w",
@@ -2527,20 +2523,20 @@
 "near": 0.0,
 "asr": [
 "Next word, bus stop.",
-"Next word, bus stop."
+"Next Word Bus Stop"
 ],
 "said": "b ʌ s t ɑː p",
 "diff": [],
-"weak": 0,
+"weak": 4.0,
 "bad": [],
 "dur": 0.83,
-"peak": -5.7,
-"level": -21.5,
+"peak": -5.5,
+"level": -21.8,
 "head": -140.0,
-"tail": -85.0,
+"tail": -85.2,
 "floor": -140.0,
 "pause": 0.06,
-"click": 25.2,
+"click": 22.3,
 "blip": 0
 },
 {
@@ -2548,34 +2544,26 @@
 "key": "bush",
 "text": "bush.",
 "ps": "bˈʊʃ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, bush.",
-"Next word, bush."
+"Next word, Bush."
 ],
-"said": "b ɑ ʃ",
-"diff": [
-[
-"bˈʊʃ",
-1,
-"ʊ",
-"ɑ",
--6.7
-]
-],
-"weak": 6.7,
+"said": "b ʊ ʃ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.63,
-"peak": -6.0,
+"peak": -6.1,
 "level": -22.0,
 "head": -140.0,
 "tail": -84.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 22.0,
+"click": 25.4,
 "blip": 0
 },
 {
@@ -2583,7 +2571,7 @@
 "key": "busier",
 "text": "busier.",
 "ps": "bˈɪziəɹ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2594,9 +2582,7 @@
 "said": "b ɪ z i ɚ",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.75,
 "peak": -8.6,
 "level": -22.0,
@@ -2605,7 +2591,7 @@
 "floor": -140.0,
 "pause": 0.05,
 "click": 19.0,
-"blip": 0.04
+"blip": 0
 },
 {
 "kind": "w",
@@ -3584,34 +3570,26 @@
 "key": "by-one-s-side~9f5e48a5",
 "text": "by one's side.",
 "ps": "bI wˈʌnz sˈId .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.111,
 "asr": [
 "Next word, by one side.",
 "Next word, by one side."
 ],
 "said": "b aɪ w ʌ n s aɪ d",
-"diff": [
-[
-"wˈʌnz",
-3,
-"z",
-"-",
--7.7
-]
-],
-"weak": 7.7,
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.01,
-"peak": -6.9,
-"level": -22.0,
+"peak": -6.6,
+"level": -21.9,
 "head": -140.0,
-"tail": -83.9,
+"tail": -84.2,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.1,
+"click": 14.3,
 "blip": 0
 },
 {
@@ -3882,8 +3860,7 @@
 "alt": {
 "w:burnt": 1,
 "w:build-habits~4283c224": 2,
-"w:bus-stop": 3,
-"w:bush": 3,
-"w:by-one-s-side~9f5e48a5": 2
+"w:bus-stop": 5,
+"w:by-one-s-side~9f5e48a5": 6
 }
 }

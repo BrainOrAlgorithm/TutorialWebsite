@@ -235,25 +235,28 @@
 {
 "kind": "s",
 "key": "85aee2fb",
-"text": "Family: Mum: Jenny White Dad: Mike White.",
-"ps": "fˈæmᵊli : mˈʌm : ʤˈɛni wˈIt dˈæd : mˈIk wˈIt .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.042,
+"text": "Family: Mum: Jenny White. Dad: Mike White.",
+"ps": "fˈæmᵊli : mˈʌm : ʤˈɛni wˈIt . dˈæd : mˈIk wˈIt .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
 "asr": [
-"Family, mom, Jenny White dad, Mike White",
-"Family, Mom, Jenny White Dad, Mike White."
+"Family Mom Jenny White, Dad Mike White",
+"Family Mum Jenny White, Dad Mike White"
 ],
+"said": "f æ m ə l i m ʌ m dʒ ɛ n i w aɪ t d æ d m aɪ k w aɪ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.71,
-"peak": -6.8,
-"level": -21.9,
-"head": -63.6,
-"tail": -83.9,
-"floor": -95.7,
-"pause": 0.09,
-"click": 11.6,
+"dur": 2.9,
+"peak": -6.7,
+"level": -22.0,
+"head": -61.5,
+"tail": -84.0,
+"floor": -97.5,
+"pause": 0.25,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -2569,14 +2572,19 @@
 "key": "035b13b0",
 "text": "Cindy: Well, thanks. Have a good day!",
 "ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Cyndi, well thanks, have a good day."
 ],
-"bad": [],
+"said": "s ɪ n d i w ɛ l θ æ ŋ k s h æ v ɐ ɡ ʊ d d eɪ",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
 "dur": 2.37,
 "peak": -4.6,
 "level": -21.9,
@@ -2585,7 +2593,15 @@
 "floor": -98.9,
 "pause": 0.14,
 "click": 17.0,
-"blip": 0
+"blip": 0,
+"hiss": [
+[
+"wˈɛl",
+0.78,
+-33.6,
+-38.8
+]
+]
 },
 {
 "kind": "s",
@@ -5594,6 +5610,7 @@
 ],
 "alt": {
 "s:7ef6647e": 2,
-"s:c8e7bb2b": 1
+"s:c8e7bb2b": 1,
+"s:85aee2fb": 1
 }
 }

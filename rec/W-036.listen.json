@@ -3378,7 +3378,7 @@
 "key": "kung-fu",
 "text": "kung fu.",
 "ps": "kˈʊŋ fˈu .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3386,26 +3386,18 @@
 "Next word, kung fu.",
 "Next word, kung fu."
 ],
-"said": "k ɔ ŋ f ø l",
-"diff": [
-[
-"fˈu",
-1,
-"u",
-"ø",
--4.6
-]
-],
-"weak": 4.6,
+"said": "k ɔ ŋ f uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.79,
-"peak": -8.1,
-"level": -21.9,
+"peak": -8.0,
+"level": -21.8,
 "head": -140.0,
 "tail": -82.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.2,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -3973,18 +3965,21 @@
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word. Lantern.",
-"Next word. Lantern."
+"Next word, lantern.",
+"Next word, lantern."
 ],
+"said": "l æ n t ɚ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.82,
 "peak": -7.2,
-"level": -21.8,
+"level": -21.9,
 "head": -140.0,
 "tail": -83.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.4,
+"click": 13.4,
 "blip": 0
 },
 {
@@ -4061,6 +4056,6 @@
 }
 ],
 "alt": {
-"w:kung-fu": 8
+"w:lantern~bfc87fcf": 1
 }
 }

@@ -76,24 +76,27 @@
 {
 "kind": "s",
 "key": "4743c270",
-"text": "A LITTLE PRINCESS Writer: Frances Hodgson Burnett.",
-"ps": "ɐ lˈɪTᵊl pɹˈɪnsɛs ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt .",
+"text": "A LITTLE PRINCESS. Writer: Frances Hodgson Burnett.",
+"ps": "ɐ lˈɪTᵊl pɹˈɪnsɛs . ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"A Little Princess writer, Frances Hodgson Burnett."
+"A Little Princess, writer Frances Hodgson Burnett."
 ],
+"said": "ɐ l ɪ ɾ əl p ɹ ɪ n s ɛ s ɹ aɪ ɾ ɚ f ɹ æ n s ɪ s h ɑː dʒ s ə n b ɚ n ɛ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.09,
-"peak": -6.5,
-"level": -22.0,
-"head": -67.3,
-"tail": -84.3,
-"floor": -96.0,
-"pause": 0.28,
-"click": 17.2,
+"dur": 3.38,
+"peak": -5.5,
+"level": -21.9,
+"head": -62.2,
+"tail": -85.2,
+"floor": -92.0,
+"pause": 0.27,
+"click": 25.1,
 "blip": 0
 },
 {
@@ -169,28 +172,28 @@
 {
 "kind": "s",
 "key": "b23b2eb1",
-"text": "PETER PAN Writer: J.M Barrie.",
-"ps": "pˈiTəɹ pˈæn ɹˈITəɹ : ʤˌAˈɛm bˈæɹi .",
+"text": "PETER PAN. Writer: J.M Barrie.",
+"ps": "pˈiTəɹ pˈæn . ɹˈITəɹ : ʤˌAˈɛm bˈæɹi .",
 "ok": true,
 "heard": true,
 "by": "medium",
 "near": 0.0,
 "asr": [
-"Peter Pan Rider, J.M. Barry.",
-"Peter Pan Writer, J.M. Barrie"
+"Peter Pan, writer J.M. Barry.",
+"Peter Pan, writer J.M. Barrie."
 ],
 "said": "p iː ɾ ɚ p æ n ɹ aɪ ɾ ɚ dʒ eɪ ɛ m b æ ɹ i",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 2.26,
-"peak": -8.3,
+"dur": 2.51,
+"peak": -4.2,
 "level": -22.0,
-"head": -65.3,
-"tail": -82.4,
-"floor": -99.9,
-"pause": 0.23,
-"click": 19.7,
+"head": -70.3,
+"tail": -86.5,
+"floor": -99.2,
+"pause": 0.25,
+"click": 18.8,
 "blip": 0
 },
 {
@@ -242,25 +245,27 @@
 {
 "kind": "s",
 "key": "a9fc4d87",
-"text": "UNCLE TOM'S CABIN Writer: Harriet Beecher Stowe.",
-"ps": "ˈʌŋkəl tˈɑmz kˈæbən ɹˈITəɹ : hˈæɹiət bˈiʧəɹ stˈO .",
+"text": "UNCLE TOM'S CABIN. Writer: Harriet Beecher Stowe.",
+"ps": "ˈʌŋkəl tˈɑmz kˈæbən . ɹˈITəɹ : hˈæɹiət bˈiʧəɹ stˈO .",
 "ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Uncle Tom's cabin rider, Harriet Beecher Stowe.",
-"Uncle Tom's Cabin Writer, Harriet Beecher Stowe"
+"Uncle Tom's Cabin, writer Harriet Beecher Stowe."
 ],
+"said": "ʌ ŋ k əl t ɑː m z k æ b ɪ n ɹ aɪ ɾ ɚ h ɛ ɹ i ə t b iː tʃ ɚ s t oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.06,
-"peak": -7.7,
-"level": -22.0,
-"head": -64.7,
-"tail": -83.1,
-"floor": -94.3,
-"pause": 0.29,
-"click": 22.3,
+"dur": 3.31,
+"peak": -5.9,
+"level": -22.1,
+"head": -68.7,
+"tail": -84.9,
+"floor": -93.1,
+"pause": 0.28,
+"click": 17.9,
 "blip": 0
 },
 {
@@ -312,24 +317,27 @@
 {
 "kind": "s",
 "key": "b29dedfe",
-"text": "THE SECRET GARDEN Writer: Frances Hodgson Burnett.",
-"ps": "ðə sˈikɹət ɡˈɑɹdən ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt .",
+"text": "THE SECRET GARDEN. Writer: Frances Hodgson Burnett.",
+"ps": "ðə sˈikɹət ɡˈɑɹdən . ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"The Secret Garden writer, Frances Hodgson Burnett."
+"The Secret Garden, writer, Frances Hodgson Burnett."
 ],
+"said": "ð ə s iː k ɹ ɪ t ɡ ɑːɹ d ə n ɹ aɪ ɾ ɚ f ɹ æ n s ɪ s h ɑː dʒ s ə n b ɚ n ɛ t",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.21,
-"peak": -6.6,
+"dur": 3.39,
+"peak": -6.1,
 "level": -22.1,
-"head": -63.9,
-"tail": -84.2,
-"floor": -93.7,
-"pause": 0.28,
-"click": 16.0,
+"head": -62.8,
+"tail": -84.6,
+"floor": -91.2,
+"pause": 0.2,
+"click": 17.8,
 "blip": 0
 },
 {
@@ -1312,7 +1320,7 @@
 "near": 0.053,
 "asr": [
 "On the movie review website Rotten Tomatoes, nudgeaw has a rating of 88 percent.",
-"On the movie review website, Rotten Tomatoes, Najah has a rating of 88%."
+"On the movie review website, Rotten Tomatoes, Naja has a rating of 88%."
 ],
 "said": "ɔ n ð ə m uː v i ɹ ᵻ v j uː w ɛ b s aɪ t ɹ ɑː t t ə m eɪ ɾ oʊ z n ʌ dʒ ɑː h æ z ɐ ɹ eɪ ɾ ɪ ŋ ʌ v eɪ ɾ i eɪ t p ɚ s ɛ n t",
 "diff": [
@@ -3171,33 +3179,25 @@
 "key": "1b50f6b9",
 "text": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
 "ps": "ˌʌnlˈʌkəli , ɐ stɹˈɔŋ stˈɔɹm dəstɹˈYd hɪz ʃˈɪp , ænd ˈɔl ði ˈʌðəɹ sˈAləɹz dˈId .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Unluckily, a strong storm destroyed his ship, and all the other sailors died."
 ],
-"said": "ʌ n l ʌ k ə l i ɐ s t ɹ ɑː ŋ s t ɔːɹ m d ɪ s t ɹ oːɹ d ɐ ʃ ɪ p æ n d ɔː l ð i ʌ ð ɚ s eɪ l ɚ z d aɪ d",
-"diff": [
-[
-"hɪz",
-0,
-"h",
-"d",
--7.2
-]
-],
-"weak": 7.2,
+"said": "ʌ n l ʌ k ə l i ɐ s t ɹ ɑː ŋ s t ɔːɹ m d ɪ s t ɹ oɪ d h ɪ z ʃ ʃ ɪ p æ n d ɔː ð ɪ ʌ ð ɚ s eɪ l ɚ z d aɪ d",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.57,
-"peak": -4.8,
+"dur": 4.66,
+"peak": -4.7,
 "level": -22.0,
-"head": -70.7,
-"tail": -85.9,
-"floor": -83.7,
-"pause": 0.34,
-"click": 20.3,
+"head": -71.1,
+"tail": -86.0,
+"floor": -82.9,
+"pause": 0.13,
+"click": 22.2,
 "blip": 0
 },
 {
@@ -6012,9 +6012,8 @@
 ],
 "alt": {
 "s:965343e8": 3,
-"s:b23b2eb1": 4,
 "s:eb2a53b6": 1,
 "s:b7a1d5d6": 4,
-"s:1b50f6b9": 1
+"s:1b50f6b9": "L0"
 }
 }

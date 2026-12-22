@@ -2412,7 +2412,7 @@
 "key": "check-in~77dd6ba1",
 "text": "check-in.",
 "ps": "ʧˈɛkˌɪn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2420,17 +2420,9 @@
 "Next word. Check-in.",
 "Next word. Check-in."
 ],
-"said": "tʃ a k i n",
-"diff": [
-[
-"ʧˈɛkˌɪn",
-1,
-"ɛ",
-"a",
--5.4
-]
-],
-"weak": 5.4,
+"said": "tʃ ɛ k ɪ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.76,
 "peak": -3.6,
@@ -2447,7 +2439,7 @@
 "key": "check-in",
 "text": "check in.",
 "ps": "ʧˈɛk ˈɪn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2455,17 +2447,9 @@
 "Next word. Check in.",
 "Next word. Check in."
 ],
-"said": "tʃ a k i n",
-"diff": [
-[
-"ʧˈɛk",
-1,
-"ɛ",
-"a",
--5.6
-]
-],
-"weak": 5.6,
+"said": "tʃ ɛ k ɪ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.75,
 "peak": -4.9,
@@ -3058,34 +3042,26 @@
 "key": "chef",
 "text": "chef.",
 "ps": "ʃˈɛf .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
 "Next word, chef.",
-"Next word, Chef."
+"Next Word Chef"
 ],
-"said": "ʃ a f",
-"diff": [
-[
-"ʃˈɛf",
-1,
-"ɛ",
-"a",
--4.2
-]
-],
-"weak": 4.2,
+"said": "ʃ æ f",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.71,
-"peak": -5.3,
+"peak": -5.4,
 "level": -22.0,
 "head": -140.0,
-"tail": -85.5,
+"tail": -85.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 10.5,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -3165,7 +3141,7 @@
 "key": "chess",
 "text": "chess.",
 "ps": "ʧˈɛs .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3173,17 +3149,9 @@
 "Next word, chess.",
 "Next word, chess."
 ],
-"said": "tʃ a s",
-"diff": [
-[
-"ʧˈɛs",
-1,
-"ɛ",
-"a",
--6.0
-]
-],
-"weak": 6.0,
+"said": "tʃ ɛ s",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.65,
 "peak": -1.5,
@@ -3248,7 +3216,7 @@
 "key": "chew",
 "text": "chew.",
 "ps": "ʧˈu .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3256,26 +3224,18 @@
 "Next word, choo.",
 "Next word, chew."
 ],
-"said": "tɕh y5",
-"diff": [
-[
-"ʧˈu",
-1,
-"u",
-"y5",
--6.3
-]
-],
-"weak": 6.3,
+"said": "tʃ uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.59,
-"peak": -7.6,
-"level": -21.5,
+"peak": -7.8,
+"level": -21.7,
 "head": -140.0,
-"tail": -83.1,
+"tail": -82.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.8,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -3283,7 +3243,7 @@
 "key": "chew-on",
 "text": "chew on.",
 "ps": "ʧˈu ˌɔn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3291,26 +3251,18 @@
 "Next word, chew on.",
 "Next word, chew on."
 ],
-"said": "tʃ i aː n",
-"diff": [
-[
-"ʧˈu",
-1,
-"u",
-"i",
--4.2
-]
-],
-"weak": 4.2,
+"said": "tʃ uː ɑː n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.83,
-"peak": -10.1,
+"peak": -10.2,
 "level": -21.9,
 "head": -140.0,
-"tail": -80.7,
+"tail": -80.5,
 "floor": -140.0,
 "pause": 0.01,
-"click": 10.9,
+"click": 11.8,
 "blip": 0
 },
 {
@@ -3698,9 +3650,5 @@
 "blip": 0
 }
 ],
-"alt": {
-"w:chef": 1,
-"w:chew": 3,
-"w:chew-on": 3
-}
+"alt": {}
 }

@@ -2606,33 +2606,25 @@
 "key": "ae4905fa",
 "text": "\"It will look good on you.\"",
 "ps": "“ ˌɪt wɪl lˈʊk ɡˈʊd ˌɔn ju . ”",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "It will look good on you."
 ],
-"said": "ɪ t w ʌ l ʌ k ɡ ʉ d ɑː n j uː ð",
-"diff": [
-[
-"ju",
-1,
-"+",
-"ð",
--0.1
-]
-],
-"weak": 0.1,
+"said": "ɪ t w ʌ l ʌ k ɡ ʉ d ɑː n j uː",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.39,
-"peak": -8.0,
-"level": -21.9,
-"head": -57.5,
-"tail": -82.7,
-"floor": -101.4,
-"pause": 0.08,
-"click": 14.1,
+"dur": 1.2,
+"peak": -8.8,
+"level": -22.0,
+"head": -79.4,
+"tail": -81.9,
+"floor": -101.5,
+"pause": 0.09,
+"click": 11.1,
 "blip": 0
 },
 {
@@ -2693,15 +2685,18 @@
 "asr": [
 "I want a better one."
 ],
+"said": "aɪ w ɔ n t ɐ b ɛ ɾ ɚ w ʌ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.36,
-"peak": -7.9,
+"dur": 1.2,
+"peak": -4.6,
 "level": -22.0,
-"head": -65.0,
-"tail": -82.8,
-"floor": -101.4,
+"head": -69.1,
+"tail": -86.1,
+"floor": -101.5,
 "pause": 0.01,
-"click": 19.6,
+"click": 16.3,
 "blip": 0
 },
 {
@@ -4531,33 +4526,25 @@
 "key": "a64d2713",
 "text": "Let me count them.",
 "ps": "lˈɛt mˌi kˈWnt ðˌɛm .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Let me count them."
 ],
-"said": "l ɛ t m i k aʊ n t ð ɛ m z",
-"diff": [
-[
-"ðˌɛm",
-2,
-"+",
-"z",
--0.0
-]
-],
-"weak": -0.0,
+"said": "l ɛ t m i k aʊ n t ð ɛ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.2,
-"peak": -8.4,
+"dur": 1.05,
+"peak": -6.7,
 "level": -21.9,
 "head": -56.0,
-"tail": -82.3,
-"floor": -101.4,
+"tail": -84.0,
+"floor": -101.8,
 "pause": 0.04,
-"click": 8.6,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -5023,7 +5010,8 @@
 ],
 "alt": {
 "s:76a01c53": 1,
-"s:ae4905fa": 1,
-"s:a64d2713": 1
+"s:ae4905fa": "L0",
+"s:e97f8185": "L0",
+"s:a64d2713": "L0"
 }
 }

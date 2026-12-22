@@ -185,15 +185,18 @@
 "Next word, year long.",
 "Next word. Year-long."
 ],
+"said": "j ɪɹ l ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.86,
-"peak": -8.7,
-"level": -21.8,
+"dur": 0.85,
+"peak": -9.1,
+"level": -21.9,
 "head": -140.0,
-"tail": -82.0,
+"tail": -81.7,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.8,
+"click": 11.6,
 "blip": 0
 },
 {
@@ -1128,34 +1131,26 @@
 "key": "zongzi",
 "text": "zongzi.",
 "ps": "dzˌʊŋdzˈə .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.2,
 "asr": [
-"Next word, Zhongzi.",
+"Next word, zong za.",
 "Next word, zunze."
 ],
-"said": "tɕ onɡ5 ts iɑ5",
-"diff": [
-[
-"dzˌʊŋdzˈə",
-6,
-"ə",
-"iɑ5",
--8.3
-]
-],
-"weak": 12.0,
+"said": "z ɔ̃ ŋ z ɑː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.86,
-"peak": -6.8,
+"peak": -6.7,
 "level": -21.8,
 "head": -140.0,
-"tail": -84.0,
+"tail": -83.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.0,
+"click": 13.6,
 "blip": 0
 },
 {
@@ -1209,6 +1204,6 @@
 ],
 "alt": {
 "w:xueye-lake~482c19f6": 5,
-"w:zongzi": 6
+"w:year-long~a48700bd": "L0"
 }
 }

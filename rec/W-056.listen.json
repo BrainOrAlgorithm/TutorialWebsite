@@ -3180,7 +3180,7 @@
 "key": "shall",
 "text": "shall.",
 "ps": "ʃˈæl .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3188,26 +3188,18 @@
 "Next word, shal.",
 "Next word, shall."
 ],
-"said": "ʃ ɑu5",
-"diff": [
-[
-"ʃˈæl",
-1,
-"æ",
-"j",
--6.3
-]
-],
-"weak": 6.3,
+"said": "ʃ æ l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.68,
-"peak": -5.7,
+"peak": -5.8,
 "level": -21.9,
 "head": -140.0,
-"tail": -85.0,
+"tail": -84.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.2,
+"click": 14.0,
 "blip": 0
 },
 {
@@ -3749,7 +3741,6 @@
 }
 ],
 "alt": {
-"w:shall": 4,
 "w:shaped-like": 1
 }
 }

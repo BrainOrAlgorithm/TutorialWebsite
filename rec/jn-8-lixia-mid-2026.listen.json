@@ -4606,15 +4606,18 @@
 "asr": [
 "I am Li Hua."
 ],
+"said": "aɪ ʌ m l iː h w a",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.05,
-"peak": -6.2,
+"peak": -6.1,
 "level": -22.0,
-"head": -67.9,
-"tail": -84.5,
+"head": -67.7,
+"tail": -84.6,
 "floor": -101.8,
 "pause": 0.01,
-"click": 13.5,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -6691,6 +6694,7 @@
 ],
 "alt": {
 "s:a9846483": 1,
-"s:fe633e53": 3
+"s:fe633e53": 3,
+"s:e22d4a4b": 1
 }
 }

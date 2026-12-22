@@ -656,35 +656,27 @@
 "kind": "w",
 "key": "four-thousandths~a4026513",
 "text": "four-thousandths.",
-"ps": "fˌɔɹθˈWzᵊnθs .",
-"ok": false,
-"heard": false,
-"by": "small",
+"ps": "fˌɔɹθˈWzəndθs .",
+"ok": true,
+"heard": true,
+"by": "both",
 "near": 0.0,
 "asr": [
 "Next word, four-thousandths.",
-"Next word, four-thousands."
+"Next word, four-thousandths."
 ],
-"said": "f oːɹ θ aʊ z ə n d z",
-"diff": [
-[
-"fˌɔɹθˈWzᵊnθs",
-7,
-"θ",
-"z",
--8.1
-]
-],
-"weak": 8.1,
+"said": "f ɔːɹ θ aʊ z ə n θ s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.08,
-"peak": -5.8,
+"dur": 1.17,
+"peak": -4.9,
 "level": -21.8,
 "head": -140.0,
-"tail": -85.0,
-"floor": -134.9,
+"tail": -85.9,
+"floor": -135.0,
 "pause": 0.01,
-"click": 12.2,
+"click": 18.0,
 "blip": 0
 },
 {

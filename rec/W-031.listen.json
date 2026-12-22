@@ -3767,18 +3767,21 @@
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, hormone.",
-"Next word, hormone."
+"Next word. Hormone.",
+"Next word. Hormone."
 ],
+"said": "h ɔːɹ m oʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.74,
-"peak": -8.1,
-"level": -21.8,
+"dur": 0.78,
+"peak": -7.9,
+"level": -21.9,
 "head": -140.0,
-"tail": -82.6,
+"tail": -82.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.5,
+"click": 11.0,
 "blip": 0
 },
 {
@@ -3831,6 +3834,7 @@
 }
 ],
 "alt": {
-"w:hong-kong~3dac1134": 2
+"w:hong-kong~3dac1134": 2,
+"w:hormone": "L0"
 }
 }

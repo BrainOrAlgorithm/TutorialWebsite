@@ -2548,33 +2548,25 @@
 "key": "4c3a0324",
 "text": "\"I want to get him in. It was Senior Night.\" the head coach told reporters.",
 "ps": "“ ˌI wˈɑnt tə ɡɛt hˌɪm ˈɪn . ˌɪt wʌz sˈinjəɹ nˈIt . ” ðə hˈɛd kˈOʧ tˈOld ɹəpˈɔɹTəɹz .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "I want to get him in, it was senior night,\" the head coach told reporters."
 ],
-"said": "aɪ w ʌ n t ə ɡ ɛ ɾ ɪ m ɪ n ɪ t w ʌ z s iː n j ɚ n aɪ t ð ə h ɛ d k oʊ tʃ t oʊ l d ɹ ᵻ p oːɹ ɾ ɚ z",
-"diff": [
-[
-"hˌɪm",
-0,
-"h",
-"ɾ",
--6.1
-]
-],
-"weak": 6.1,
+"said": "aɪ w ʌ n t ə ɡ ɛ ɾ ɪ m ɪ n ɪ t w ʌ z s iː n j ɚ n aɪ t ð ə h ɛ d k oʊ tʃ t oʊ l d ɹ ᵻ p ɔːɹ ɾ ɚ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.2,
-"peak": -7.6,
-"level": -22.1,
-"head": -63.9,
-"tail": -83.1,
-"floor": -90.7,
-"pause": 0.47,
-"click": 17.5,
+"dur": 4.3,
+"peak": -3.8,
+"level": -21.9,
+"head": -68.1,
+"tail": -86.9,
+"floor": -93.3,
+"pause": 0.51,
+"click": 22.0,
 "blip": 0
 },
 {
@@ -5213,7 +5205,7 @@
 }
 ],
 "alt": {
-"s:4c3a0324": 7,
-"s:79f7e196": 8
+"s:79f7e196": 8,
+"s:4c3a0324": "L0"
 }
 }

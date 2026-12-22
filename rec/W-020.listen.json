@@ -2933,8 +2933,8 @@
 "kind": "w",
 "key": "environmental",
 "text": "environmental.",
-"ps": "ənvˌIɹənmˈɛntᵊl .",
-"ok": false,
+"ps": "ɪnvˌIɹᵊnmˈɛntᵊl .",
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2942,23 +2942,15 @@
 "Next word, environmental.",
 "Next word, environmental."
 ],
-"said": "ɛ n v aɪ ɹ ə m ɛ n t əl",
-"diff": [
-[
-"ənvˌIɹənmˈɛntᵊl",
-6,
-"n",
-"-",
--5.6
-]
-],
-"weak": 5.6,
+"said": "ɪ n v aɪ ɹ ə n m ɛ n t əl",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.08,
-"peak": -6.4,
+"dur": 1.11,
+"peak": -6.1,
 "level": -21.8,
 "head": -140.0,
-"tail": -84.4,
+"tail": -86.5,
 "floor": -140.0,
 "pause": 0.01,
 "click": 15.3,
@@ -3161,34 +3153,26 @@
 "key": "eraser",
 "text": "eraser.",
 "ps": "əɹˈAsəɹ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, eraser.",
+"Next word. Eraser.",
 "Next word, eraser."
 ],
 "said": "ɐ ɹ eɪ s ɚ",
-"diff": [
-[
-"^",
-0,
-"+",
-"ɐ",
--0.3
-]
-],
-"weak": 0.3,
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.82,
+"dur": 0.83,
 "peak": -6.4,
-"level": -21.7,
+"level": -21.9,
 "head": -140.0,
 "tail": -84.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 16.7,
+"click": 12.7,
 "blip": 0
 },
 {
@@ -3463,7 +3447,7 @@
 }
 ],
 "alt": {
-"w:environmental": 2,
-"w:essay": 5
+"w:essay": 5,
+"w:eraser": "L2"
 }
 }

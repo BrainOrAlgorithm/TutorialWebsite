@@ -482,26 +482,26 @@
 "asr": [
 "Growing up in Luoyang, a city in Henan Province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang."
 ],
-"said": "ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɚ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n i ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɚ ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l aɪ j ɑː ŋ",
+"said": "ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n ɪ ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l w aɪ j ɑː ŋ",
 "diff": [
 [
 "lwˌɔjˈɑŋ",
 2,
 "ɔ",
 "aɪ",
--5.3
+-4.8
 ]
 ],
-"weak": 9.0,
+"weak": 8.5,
 "bad": [],
-"dur": 16.48,
-"peak": -6.2,
-"level": -21.9,
-"head": -71.9,
-"tail": -84.5,
-"floor": -83.4,
-"pause": 0.55,
-"click": 25.1,
+"dur": 15.87,
+"peak": -5.4,
+"level": -22.0,
+"head": -51.5,
+"tail": -85.3,
+"floor": -76.3,
+"pause": 0.34,
+"click": 30.4,
 "blip": 0
 },
 {
@@ -5401,6 +5401,6 @@
 ],
 "alt": {
 "s:a66fa31d": 3,
-"s:3128442e": 2
+"s:3128442e": "L2"
 }
 }

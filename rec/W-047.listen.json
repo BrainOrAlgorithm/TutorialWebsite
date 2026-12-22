@@ -566,18 +566,18 @@
 "Next word, palm.",
 "Next word, palm."
 ],
-"said": "p ɑː m d",
+"said": "p ɑː l m",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 0.72,
-"peak": -9.7,
-"level": -21.7,
+"dur": 0.73,
+"peak": -9.0,
+"level": -21.9,
 "head": -140.0,
-"tail": -80.8,
+"tail": -81.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.3,
+"click": 38.6,
 "blip": 0
 },
 {
@@ -3087,7 +3087,7 @@
 "key": "pen-pal",
 "text": "pen pal.",
 "ps": "pˈɛn pˈæl .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -3096,25 +3096,17 @@
 "Next word, pen pal."
 ],
 "said": "p ɛ n p aʊ l",
-"diff": [
-[
-"pˈæl",
-1,
-"æ",
-"aʊ",
--5.5
-]
-],
-"weak": 5.5,
+"diff": [],
+"weak": 3.5,
 "bad": [],
 "dur": 0.88,
-"peak": -8.0,
+"peak": -7.8,
 "level": -21.9,
 "head": -140.0,
-"tail": -82.8,
+"tail": -83.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 16.9,
+"click": 17.4,
 "blip": 0
 },
 {
@@ -3602,7 +3594,6 @@
 }
 ],
 "alt": {
-"w:palm": 1,
-"w:pen-pal": 2
+"w:palm": "L0"
 }
 }

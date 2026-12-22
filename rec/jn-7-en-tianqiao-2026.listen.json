@@ -736,22 +736,25 @@
 "text": "\"Why aren't you writing, Wang Han?\"",
 "ps": "“ wˌI ˌɑɹnt ju ɹˈITɪŋ , wˈɑŋ hˈɑn ? ”",
 "ok": true,
-"heard": true,
-"by": "medium",
-"near": 0.0,
+"heard": false,
+"by": "phones",
+"near": 0.05,
 "asr": [
-"Why aren't you writing Wong Hand?",
-"Why aren't you writing Wang Han?"
+"Why aren't you writing Wong Han?",
+"Why aren't you writing Wong Han?"
 ],
+"said": "w aɪ ɑːɹ n t uː ɹ aɪ ɾ ɪ ŋ w a ŋ h ɑː n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.84,
-"peak": -8.5,
+"dur": 1.79,
+"peak": -7.8,
 "level": -22.0,
-"head": -62.4,
-"tail": -82.2,
-"floor": -98.9,
-"pause": 0.07,
-"click": 15.0,
+"head": -60.4,
+"tail": -83.0,
+"floor": -101.1,
+"pause": 0.01,
+"click": 12.0,
 "blip": 0
 },
 {
@@ -929,15 +932,18 @@
 "asr": [
 "Well done, Wang Han."
 ],
+"said": "w ɛ l d a n w a ŋ h ɔ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.46,
-"peak": -7.2,
-"level": -22.0,
-"head": -65.1,
-"tail": -83.6,
+"dur": 1.48,
+"peak": -7.0,
+"level": -22.1,
+"head": -63.2,
+"tail": -83.8,
 "floor": -101.2,
 "pause": 0.01,
-"click": 15.3,
+"click": 18.1,
 "blip": 0
 },
 {
@@ -2757,20 +2763,20 @@
 "mˈæks",
 3,
 "s",
-"k",
--5.8
+"-",
+-4.9
 ]
 ],
-"weak": 5.8,
+"weak": 4.9,
 "bad": [],
-"dur": 3.92,
-"peak": -5.6,
-"level": -21.8,
-"head": -69.6,
-"tail": -85.2,
-"floor": -86.2,
-"pause": 0.35,
-"click": 28.6,
+"dur": 3.85,
+"peak": -3.0,
+"level": -21.9,
+"head": -72.8,
+"tail": -87.7,
+"floor": -86.9,
+"pause": 0.05,
+"click": 30.2,
 "blip": 0
 },
 {
@@ -3058,34 +3064,26 @@
 "key": "c31fdd11",
 "text": "\"Yeah!",
 "ps": "“ jˈɛə !",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, yeah.",
+"Next word. Yeah.",
 "Next word. Yeah."
 ],
-"said": "j aː",
-"diff": [
-[
-"jˈɛə",
-1,
-"ɛ",
-"aː",
--5.1
-]
-],
-"weak": 5.1,
+"said": "j ɑː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.71,
-"peak": -7.7,
-"level": -21.5,
-"head": -61.1,
-"tail": -83.0,
-"floor": -103.5,
+"peak": -7.9,
+"level": -21.6,
+"head": -62.3,
+"tail": -82.9,
+"floor": -103.4,
 "pause": 0.01,
-"click": 16.6,
+"click": 14.2,
 "blip": 0
 },
 {
@@ -3215,26 +3213,26 @@
 "asr": [
 "Max says, looking at the birds."
 ],
-"said": "m æ k s ɛ z l ʊ k ɪ ŋ æ t ə b ɜː d z",
+"said": "m æ k s ɛ z l ʊ k ɪ ŋ æ t ð ə b ɜː d z",
 "diff": [
 [
 "mˈæks",
 3,
 "s",
 "k",
--6.0
+-5.3
 ]
 ],
-"weak": 6.0,
+"weak": 5.3,
 "bad": [],
-"dur": 2.01,
-"peak": -7.4,
-"level": -21.9,
-"head": -62.2,
-"tail": -83.3,
-"floor": -100.5,
-"pause": 0.12,
-"click": 17.7,
+"dur": 1.91,
+"peak": -4.2,
+"level": -22.0,
+"head": -61.3,
+"tail": -86.5,
+"floor": -100.8,
+"pause": 0.07,
+"click": 29.4,
 "blip": 0
 },
 {
@@ -5738,8 +5736,10 @@
 }
 ],
 "alt": {
-"s:408d4832": 3,
-"s:13e8fa0c": 5,
-"s:c31fdd11": 8
+"s:408d4832": "L0",
+"s:abb305ff": "L0",
+"s:13e8fa0c": "L0",
+"s:c31fdd11": 3,
+"s:2af9f088": "L0"
 }
 }

@@ -835,15 +835,18 @@
 "asr": [
 "They do not walk into me or make me fall down."
 ],
+"said": "ð eɪ d uː n ɑː t w ɑː k ɪ n t ə m i ɔːɹ m eɪ k m i f ɑː l d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.74,
-"peak": -8.3,
+"dur": 2.43,
+"peak": -7.8,
 "level": -22.0,
-"head": -60.0,
-"tail": -82.5,
-"floor": -94.4,
-"pause": 0.2,
-"click": 15.2,
+"head": -65.6,
+"tail": -82.9,
+"floor": -98.7,
+"pause": 0.07,
+"click": 19.4,
 "blip": 0
 },
 {
@@ -2972,33 +2975,25 @@
 "key": "f927d0b1",
 "text": "Judy: See you then!",
 "ps": "ʤˈudi : sˈi ju ðˈɛn !",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Judy, see you then."
 ],
-"said": "dʒ uː r i s i j uː ð a n",
-"diff": [
-[
-"ðˈɛn",
-1,
-"ɛ",
-"a",
--5.6
-]
-],
-"weak": 5.6,
+"said": "dʒ uː r i s iː j uː ð a n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.48,
+"dur": 1.35,
 "peak": -7.2,
-"level": -22.2,
-"head": -67.3,
+"level": -22.1,
+"head": -66.7,
 "tail": -83.5,
-"floor": -101.0,
-"pause": 0.07,
-"click": 13.4,
+"floor": -101.4,
+"pause": 0.01,
+"click": 15.2,
 "blip": 0
 },
 {
@@ -6284,7 +6279,8 @@
 ],
 "alt": {
 "s:9d8b1465": 2,
-"s:f927d0b1": 1,
+"s:17cd85d6": "L0",
+"s:f927d0b1": "L0",
 "s:407ef4b0": 3
 }
 }

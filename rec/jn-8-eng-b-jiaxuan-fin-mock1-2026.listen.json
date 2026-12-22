@@ -1291,33 +1291,25 @@
 "key": "c9fa9941",
 "text": "He likes sounds and uses natural sounds as part of his music.",
 "ps": "hˌi lˈIks sˈWndz ænd jˈuzᵻz nˈæʧəɹᵊl sˈWndz æz pˈɑɹt ʌv hɪz mjˈuzɪk .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "He likes sounds and uses natural sounds as part of his music."
 ],
-"said": "h iː l aɪ k s aʊ n d z æ n d j uː z ɪ z n æ tʃ ɹ əl s aʊ n d z æ z p ɑːɹ ɾ ʌ v h ɪ z m j uː z ɪ k",
-"diff": [
-[
-"lˈIks",
-3,
-"s",
-"k",
--4.9
-]
-],
-"weak": 4.9,
+"said": "h iː l aɪ k s aʊ n d z æ n d j uː z ᵻ z n æ tʃ ɹ əl s aʊ n d z æ z p ɑːɹ t ʌ v h ɪ z m j uː z ɪ k",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.0,
-"peak": -6.3,
+"dur": 3.9,
+"peak": -5.9,
 "level": -22.0,
-"head": -64.8,
-"tail": -84.4,
-"floor": -89.7,
-"pause": 0.32,
-"click": 18.5,
+"head": -67.3,
+"tail": -84.8,
+"floor": -89.6,
+"pause": 0.16,
+"click": 19.2,
 "blip": 0
 },
 {
@@ -5945,8 +5937,8 @@
 ],
 "alt": {
 "s:33c05e00": 7,
-"s:c9fa9941": 3,
 "s:1d95b1c1": 2,
-"s:5cfd9368": 2
+"s:5cfd9368": 2,
+"s:c9fa9941": "L0"
 }
 }

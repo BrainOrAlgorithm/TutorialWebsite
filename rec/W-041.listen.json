@@ -3120,34 +3120,26 @@
 "key": "messy",
 "text": "messy.",
 "ps": "mˈɛsi .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word. Messy",
+"Next word, messy.",
 "Next word, messy."
 ],
-"said": "m a s iː",
-"diff": [
-[
-"mˈɛsi",
-1,
-"ɛ",
-"a",
--5.9
-]
-],
-"weak": 5.9,
+"said": "m ɛ s i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.73,
 "peak": -4.0,
-"level": -21.8,
+"level": -21.9,
 "head": -140.0,
-"tail": -86.7,
+"tail": -86.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.8,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -3656,7 +3648,6 @@
 }
 ],
 "alt": {
-"w:mapo-tofu~95b8bb0e": 3,
-"w:messy": 1
+"w:mapo-tofu~95b8bb0e": 3
 }
 }

@@ -639,15 +639,18 @@
 "asr": [
 "They don't break her window from then on."
 ],
+"said": "ð eɪ d oʊ n t b ɹ eɪ k h ɚ w ɪ n d oʊ f ɹ ʌ m ð ɛ n ɑː n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.95,
-"peak": -8.6,
-"level": -22.0,
-"head": -59.4,
-"tail": -82.1,
-"floor": -99.3,
+"dur": 1.91,
+"peak": -8.5,
+"level": -21.9,
+"head": -76.4,
+"tail": -82.3,
+"floor": -103.3,
 "pause": 0.03,
-"click": 12.2,
+"click": 21.4,
 "blip": 0
 },
 {
@@ -5751,6 +5754,7 @@
 }
 ],
 "alt": {
-"s:02109f7c": 2
+"s:02109f7c": 2,
+"s:0d502844": "L0"
 }
 }

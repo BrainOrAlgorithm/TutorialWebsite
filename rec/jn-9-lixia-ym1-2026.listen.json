@@ -1065,15 +1065,18 @@
 "asr": [
 "Now, the Earth is getting warmer and warmer, and this is mainly caused by human activities, such as driving cars, running factories, and using coal, oil, and gas for energy."
 ],
+"said": "n aʊ ð ɪ ɜː θ ɪ z ɡ ɛ ɾ ɪ ŋ w oːɹ m ɚ æ n d w oːɹ m ɚ æ n d ð ɪ s ɪ z m eɪ n l i k ɑː z d b aɪ h uː m ə n æ k t ɪ v ɪ ɾ i z s ʌ tʃ æ z d ɹ aɪ v ɪ ŋ k ɑːɹ z ɹ ʌ n ɪ ŋ f æ k t ɚ ɹ i z æ n d j uː z ɪ ŋ k oʊ l oːɹ əl l æ n d ɡ æ s f ɚ ɛ n ɚ dʒ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 11.49,
-"peak": -4.6,
+"peak": -4.3,
 "level": -22.0,
-"head": -59.3,
-"tail": -86.1,
-"floor": -81.5,
+"head": -60.7,
+"tail": -86.5,
+"floor": -81.4,
 "pause": 0.43,
-"click": 18.1,
+"click": 19.3,
 "blip": 0
 },
 {
@@ -4317,15 +4320,18 @@
 "asr": [
 "My memory is poor, so I write everything down."
 ],
+"said": "m aɪ m ɛ m ɚ ɹ i ɪ z p uː s oʊ aɪ ɹ aɪ t ɛ v ɹ i θ ɪ ŋ d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.92,
-"peak": -6.5,
-"level": -22.0,
-"head": -61.5,
-"tail": -84.2,
-"floor": -92.9,
+"peak": -6.4,
+"level": -21.9,
+"head": -61.8,
+"tail": -84.3,
+"floor": -92.7,
 "pause": 0.23,
-"click": 20.7,
+"click": 20.6,
 "blip": 0
 },
 {
@@ -5692,6 +5698,8 @@
 }
 ],
 "alt": {
-"s:8213bf8d": 2
+"s:8213bf8d": 2,
+"s:594c7be3": 3,
+"s:59bfdfcf": 1
 }
 }

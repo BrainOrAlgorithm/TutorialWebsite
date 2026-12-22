@@ -1211,7 +1211,7 @@
 "key": "2743ecce",
 "text": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
 "ps": "sˌʌm tˈIɡəɹz lˈɪv ɪn zˈuz , ænd sˈIəntɪsts hˈOp tə tˈiʧ ðɛɹ bˈAbiz hˌW tə lˈɪv ɪn ðə wˈIld əɡˈɛn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -1219,25 +1219,17 @@
 "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again."
 ],
 "said": "s ʌ m t aɪ ɡ ɚ z l ɪ v ɪ n z uː z æ n d s aɪ ə n t ɪ s t h oʊ p t ə t iː tʃ ð ɛɹ b eɪ b i z h aʊ ɾ ə l ɪ v ɪ n ð ə w aɪ l d ə ɡ ɛ n",
-"diff": [
-[
-"sˈIəntɪsts",
-8,
-"s",
-"t",
--4.8
-]
-],
-"weak": 4.8,
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 5.41,
-"peak": -4.7,
-"level": -21.9,
-"head": -77.1,
-"tail": -86.1,
-"floor": -81.3,
-"pause": 0.37,
-"click": 27.6,
+"dur": 5.36,
+"peak": -4.8,
+"level": -22.0,
+"head": -67.7,
+"tail": -85.9,
+"floor": -78.8,
+"pause": 0.05,
+"click": 34.6,
 "blip": 0
 },
 {
@@ -4900,7 +4892,7 @@
 }
 ],
 "alt": {
-"s:2743ecce": 8,
-"s:ceadf643": 6
+"s:ceadf643": 6,
+"s:2743ecce": "L0"
 }
 }

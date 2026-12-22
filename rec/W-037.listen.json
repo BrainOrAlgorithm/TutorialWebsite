@@ -590,15 +590,18 @@
 "Next word. Later on.",
 "Next word. Later on."
 ],
+"said": "l eɪ ɾ ɚ ɹ ɑː n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.89,
-"peak": -7.7,
-"level": -21.7,
+"dur": 0.88,
+"peak": -8.7,
+"level": -22.1,
 "head": -140.0,
-"tail": -83.0,
+"tail": -82.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.2,
+"click": 13.4,
 "blip": 0
 },
 {
@@ -3897,6 +3900,7 @@
 }
 ],
 "alt": {
-"w:led-to": 2
+"w:led-to": 2,
+"w:later-on": "L0"
 }
 }

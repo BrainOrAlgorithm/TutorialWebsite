@@ -681,34 +681,26 @@
 "key": "9ac9290c",
 "text": "Liu said the hardest part of training is teaching dogs something called \"smart disobedience\".",
 "ps": "ljˈO sˈɛd ðə hˈɑɹdɪst pˈɑɹt ʌv tɹˈAnɪŋ ɪz tˈiʧɪŋ dˈɔɡz sˈʌmθˌɪŋ kˈɔld “ smˈɑɹt dˌɪsəbˈidiəns ” .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.031,
 "asr": [
 "Leo said the hardest part of training is teaching dogs something called smart disobedience.",
 "Leo said the hardest part of training is teaching dogs something called smart disobedience."
 ],
-"said": "l i oʊ s æ d ð ə h ɑːɹ d ɪ s t p ɑːɹ ɾ ʌ v t ɹ eɪ n ɪ ŋ ɪ z t iː tʃ ɪ ŋ d ɑː ɡ s ʌ m θ ɪ ŋ k ɔː l d s m ɑːɹ t d ɪ s ə b iː d i ə n s",
-"diff": [
-[
-"dˈɔɡz",
-3,
-"z",
-"-",
--8.2
-]
-],
-"weak": 8.2,
+"said": "l oʊ s ɛ d ð ə h ɑːɹ d ɪ s t p ɑːɹ ɾ ʌ v t ɹ eɪ n ɪ ŋ ɪ z t iː tʃ ɪ ŋ d ɑː ɡ z s ʌ m θ ɪ ŋ k ɑː l d s m ɑːɹ t d ɪ s ə b iː d i ə n s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 5.43,
-"peak": -3.9,
+"dur": 5.33,
+"peak": -4.4,
 "level": -22.0,
-"head": -66.0,
-"tail": -86.9,
-"floor": -87.4,
-"pause": 0.27,
-"click": 16.3,
+"head": -65.1,
+"tail": -86.3,
+"floor": -82.3,
+"pause": 0.2,
+"click": 21.5,
 "blip": 0
 },
 {
@@ -5773,7 +5765,7 @@
 "alt": {
 "s:6bd337fc": 2,
 "s:7d87a32a": 2,
-"s:9ac9290c": 6,
+"s:9ac9290c": "L0",
 "s:12476d1e": 4
 }
 }

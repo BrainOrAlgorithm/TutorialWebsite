@@ -34,18 +34,21 @@
 "by": "medium",
 "near": 0.0,
 "asr": [
-"Lily, where you now Wang Wei?",
+"Lily, where you now wang way?",
 "Lily, where are you now, Wang Wei?"
 ],
+"said": "l ɪ l i w ɜː j uː n aʊ w ʌ ŋ w eɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.85,
-"peak": -7.1,
-"level": -21.9,
-"head": -54.9,
-"tail": -83.6,
+"dur": 2.0,
+"peak": -8.4,
+"level": -22.0,
+"head": -58.6,
+"tail": -82.3,
 "floor": -100.8,
-"pause": 0.13,
-"click": 13.7,
+"pause": 0.19,
+"click": 15.1,
 "blip": 0
 },
 {
@@ -53,14 +56,19 @@
 "key": "3b59a8da",
 "text": "Wang Wei: I'm at the theatre in Jinan.",
 "ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Wang Wei, I'm at the theater in Jinan."
 ],
-"bad": [],
+"said": "w ɑː ŋ w eɪ aɪ m æ t ð ə θ iː ɾ ɚ ɹ ɪ n dʒ iː n ɑː n d",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
 "dur": 2.48,
 "peak": -8.2,
 "level": -22.0,
@@ -69,7 +77,15 @@
 "floor": -99.2,
 "pause": 0.25,
 "click": 12.5,
-"blip": 0
+"blip": 0,
+"hiss": [
+[
+"ʤˌinˈɑn",
+2.24,
+-26.8,
+-39.4
+]
+]
 },
 {
 "kind": "s",
@@ -822,33 +838,32 @@
 "text": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
 "ps": "pˈipᵊl ɪn sˌʌm sˈɪTiz , sˈʌʧ æz ʧˌɑŋʤˈO ɪn ʤiˌɑŋsˈu , ʤˌinˈɑn ɪn ʃˌɑndˈɔŋ ænd dˌʌjˈɑŋ ɪn sˌɪʧwˈɑn kæn tˈAk ðə bˈʌs .",
 "ok": false,
-"heard": false,
-"by": "",
-"near": 0.028,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"People in some cities, such as Changzhou and Jiangsu, Jinan and Shandong and Dayang in Sichuan can take the bus.",
-"People in some cities, such as Changzhou and Jiangsu, Jinan in Shandong and Dayang in Sichuan can take the bus."
+"People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Dayang in Sichuan can take the bus."
 ],
-"said": "p iː p əl l ɪ n s ʌ m s ɪ ɾ i z s ʌ tʃ æ z tʃ a ŋ dʒ oʊ æ n d dʒ i j a ŋ s uː dʒ iː n ɑː n æ n ʃ ɑː n d ɔ ŋ æ n d d aɪ j ɔ ŋ ɪ n s ɪ tʃ w a n k æ n t eɪ k ð ə b ʌ s",
+"said": "p iː p əl l ɪ n s ʌ m s ɪ ɾ i z s ʌ tʃ æ z tʃ a ŋ dʒ oʊ ɛ n d dʒ i a ŋ s uː dʒ iː n ɑː n ɪ n ʃ a n d ɔ ŋ æ n d d aɪ j ɔ ŋ ɪ n d s ɪ tʃ w a n k æ n t eɪ k ð ə b ʌ s",
 "diff": [
 [
 "dˌʌjˈɑŋ",
 1,
 "ʌ",
 "aɪ",
--4.1
+-5.1
 ]
 ],
-"weak": 4.1,
+"weak": 5.1,
 "bad": [],
-"dur": 6.89,
-"peak": -7.1,
+"dur": 6.91,
+"peak": -7.5,
 "level": -22.0,
-"head": -65.7,
-"tail": -83.6,
-"floor": -85.3,
-"pause": 0.37,
-"click": 18.9,
+"head": -68.0,
+"tail": -83.2,
+"floor": -82.0,
+"pause": 0.25,
+"click": 22.3,
 "blip": 0
 },
 {
@@ -1320,34 +1335,26 @@
 "key": "ad46f6f5",
 "text": "Usually Xu traveled on foot.",
 "ps": "jˈuʒəwəli ʃjˈu tɹˈævəld ˌɔn fˈʊt .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.045,
 "asr": [
 "usually shoe traveled on foot.",
 "usually shoe traveled on foot."
 ],
-"said": "j uː ʒ uː ə l i ʃ iː t ɹ æ v əl d ɔ n f ʊ t",
-"diff": [
-[
-"ʃjˈu",
-2,
-"u",
-"-",
--4.1
-]
-],
-"weak": 4.1,
+"said": "j uː ʒ əl l i ʃ iː t ɹ æ v əl d ɔ n f ʊ t",
+"diff": [],
+"weak": 3.4,
 "bad": [],
-"dur": 2.04,
-"peak": -7.5,
-"level": -21.9,
-"head": -65.5,
-"tail": -83.2,
-"floor": -99.9,
+"dur": 1.97,
+"peak": -7.3,
+"level": -22.0,
+"head": -71.8,
+"tail": -83.5,
+"floor": -100.9,
 "pause": 0.06,
-"click": 16.0,
+"click": 12.6,
 "blip": 0
 },
 {
@@ -2766,15 +2773,18 @@
 "asr": [
 "Bernie had a lot of money."
 ],
+"said": "b ɜː n i h æ d ɐ l ɑː ɾ ʌ v m ʌ n i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.53,
-"peak": -8.1,
+"peak": -7.8,
 "level": -21.9,
-"head": -62.4,
-"tail": -82.6,
+"head": -61.1,
+"tail": -82.9,
 "floor": -101.1,
 "pause": 0.01,
-"click": 20.0,
+"click": 22.3,
 "blip": 0
 },
 {
@@ -2994,17 +3004,20 @@
 "by": "small",
 "near": 0.0,
 "asr": [
-"Now, I remember again."
+"Now I remember again."
 ],
+"said": "n aʊ aɪ ɹ ᵻ m ɛ m b ɚ ɹ ɐ ɡ ɛ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.66,
-"peak": -5.5,
-"level": -21.9,
-"head": -60.7,
-"tail": -100.9,
-"floor": -104.5,
-"pause": 0.11,
-"click": 17.9,
+"dur": 1.55,
+"peak": -5.3,
+"level": -22.0,
+"head": -58.4,
+"tail": -85.4,
+"floor": -101.1,
+"pause": 0.06,
+"click": 21.2,
 "blip": 0
 },
 {
@@ -5501,7 +5514,11 @@
 "s:20c4871f": 1,
 "s:af419049": 1,
 "s:e34a1d86": 1,
-"s:ad46f6f5": 4,
-"s:1268edf1": 1
+"s:1268edf1": 1,
+"s:ed740f88": "L0",
+"s:8527018e": "L3",
+"s:ad46f6f5": "L0",
+"s:173d0b82": 1,
+"s:0997fbd9": "L0"
 }
 }

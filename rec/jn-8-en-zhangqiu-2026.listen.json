@@ -3181,33 +3181,25 @@
 "key": "1341d0a2",
 "text": "New Year, New Me.",
 "ps": "nˈu jˈɪɹ , nˈu mˌi .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "New Year, New Me."
 ],
-"said": "n uː j əɪ n uː m ɨ",
-"diff": [
-[
-"jˈɪɹ",
-1,
-"ɪɹ",
-"j",
--4.7
-]
-],
-"weak": 4.7,
+"said": "n uː j ɪɹ n uː m i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.16,
-"peak": -9.3,
-"level": -22.0,
-"head": -64.1,
-"tail": -81.5,
+"peak": -9.8,
+"level": -21.9,
+"head": -55.1,
+"tail": -80.9,
 "floor": -101.8,
 "pause": 0.01,
-"click": 11.9,
+"click": 11.5,
 "blip": 0
 },
 {
@@ -5162,6 +5154,6 @@
 ],
 "alt": {
 "s:a0731e51": 5,
-"s:1341d0a2": 1
+"s:1341d0a2": "L0"
 }
 }

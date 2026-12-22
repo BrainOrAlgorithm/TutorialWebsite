@@ -2464,13 +2464,13 @@
 "weak": 0,
 "bad": [],
 "dur": 1.97,
-"peak": -3.1,
-"level": -21.9,
+"peak": -3.5,
+"level": -22.0,
 "head": -140.0,
-"tail": -87.7,
+"tail": -87.4,
 "floor": -106.8,
 "pause": 0.09,
-"click": 14.8,
+"click": 17.1,
 "blip": 0
 },
 {
@@ -3957,6 +3957,7 @@
 "w:weaken": 5,
 "w:what-a-an-adj-n~cfb164ee": 1,
 "w:what-be-like~33a99f6d": 3,
-"w:what-is-are-like~16bb2d92": 1
+"w:what-is-are-like~16bb2d92": 1,
+"w:what-a-an-adj-n~5908f99b": 4
 }
 }

@@ -328,33 +328,25 @@
 "key": "870219c8",
 "text": "School Clubs.",
 "ps": "skˈul klˈʌbz .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"School Clubs."
+"school clubs"
 ],
-"said": "ɪ s k uː l k l ʌ b z",
-"diff": [
-[
-"^",
-0,
-"+",
-"ɪ",
--0.2
-]
-],
-"weak": 0.2,
+"said": "s k uː l k l ʌ b z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.06,
-"peak": -8.2,
-"level": -21.9,
-"head": -69.7,
-"tail": -82.5,
+"dur": 1.07,
+"peak": -8.1,
+"level": -21.7,
+"head": -64.5,
+"tail": -82.7,
 "floor": -101.8,
-"pause": 0.02,
-"click": 12.2,
+"pause": 0.03,
+"click": 13.2,
 "blip": 0
 },
 {
@@ -5288,6 +5280,7 @@
 }
 ],
 "alt": {
-"s:e46461d8": 6
+"s:e46461d8": 6,
+"s:870219c8": "L0"
 }
 }

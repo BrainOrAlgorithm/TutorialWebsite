@@ -3680,35 +3680,27 @@
 "kind": "w",
 "key": "tang-style~2f26ad45",
 "text": "Tang-style.",
-"ps": "tˌæŋstˈIl .",
-"ok": false,
-"heard": false,
-"by": "medium",
+"ps": "tˈæŋ stˈIl .",
+"ok": true,
+"heard": true,
+"by": "both",
 "near": 0.0,
 "asr": [
-"Next word, tank style.",
+"Next word, Tang Style.",
 "Next word, Tang style."
 ],
 "said": "t eɪ ŋ s t aɪ l",
-"diff": [
-[
-"tˌæŋstˈIl",
-1,
-"æ",
-"eɪ",
--4.2
-]
-],
-"weak": 4.2,
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.88,
-"peak": -6.4,
-"level": -21.6,
+"dur": 0.95,
+"peak": -5.2,
+"level": -21.8,
 "head": -140.0,
-"tail": -84.3,
+"tail": -85.5,
 "floor": -140.0,
 "pause": 0.01,
-"click": 13.7,
+"click": 12.9,
 "blip": 0
 },
 {

@@ -3542,15 +3542,18 @@
 "Next word, get something wrong.",
 "Next word, get something wrong."
 ],
+"said": "ɡ ɛ t s ʌ m θ ɪ ŋ ɹ ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.17,
-"peak": -7.6,
+"peak": -7.5,
 "level": -21.8,
 "head": -140.0,
-"tail": -83.2,
+"tail": -83.3,
 "floor": -140.0,
 "pause": 0.02,
-"click": 24.6,
+"click": 22.3,
 "blip": 0
 },
 {
@@ -4013,5 +4016,7 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"w:get-wrong~9ee1808a": 1
+}
 }

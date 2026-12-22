@@ -3068,15 +3068,18 @@
 "asr": [
 "It went viral quickly."
 ],
+"said": "ɪ t w ɛ n t v aɪ ɹ əl k w ɪ k l i",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.41,
-"peak": -6.7,
-"level": -21.9,
-"head": -64.6,
-"tail": -84.0,
-"floor": -101.2,
-"pause": 0.03,
-"click": 14.6,
+"dur": 1.32,
+"peak": -6.6,
+"level": -22.0,
+"head": -58.2,
+"tail": -84.1,
+"floor": -101.4,
+"pause": 0.04,
+"click": 9.2,
 "blip": 0
 },
 {
@@ -5609,6 +5612,7 @@
 "s:96170548": 1,
 "s:0725d244": 2,
 "s:cb4b1ff3": 3,
-"s:58ff0973": 5
+"s:58ff0973": 5,
+"s:e9027b00": "L0"
 }
 }

@@ -1074,29 +1074,29 @@
 "by": "",
 "near": 0.073,
 "asr": [
-"Goliath said the train made it easier to hold tourists' attention on his shows.",
+"Gulayar said the train made it easier to hold tourists' attention on his shows.",
 "Güler said the train made it easier to hold tourists' attention on his shows."
 ],
-"said": "ɡ ʊ l aɪ j ɚ s ɛ d ð ə t ɹ eɪ n m eɪ d ɪ t iː z i ɚ t ə h oʊ l d t oːɹ ɹ ɪ s t ɐ t ɛ n ʃ ə n ɔ n h ɪ z ʃ oʊ z",
+"said": "ɡ ʊ l aɪ j ɚ s ɛ d ð ə t ɹ eɪ n m eɪ d ɪ t iː z i ɚ t ə h oʊ l d t oːɹ ɹ ɪ s t s ɐ t ɛ n ʃ ə n ɔ n h ɪ ʒ ʃ oʊ z",
 "diff": [
 [
 "ɡulˈɑjiəɹ",
 3,
 "ɑ",
 "aɪ",
--6.4
+-6.1
 ]
 ],
-"weak": 6.4,
+"weak": 6.1,
 "bad": [],
-"dur": 4.4,
-"peak": -5.1,
+"dur": 4.37,
+"peak": -4.7,
 "level": -21.9,
-"head": -67.6,
-"tail": -85.6,
-"floor": -85.1,
-"pause": 0.11,
-"click": 17.6,
+"head": -66.2,
+"tail": -86.0,
+"floor": -87.3,
+"pause": 0.09,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -1202,7 +1202,7 @@
 "by": "",
 "near": 0.075,
 "asr": [
-"Professor Xiao Fang from Beijing Normal University shares Güliar's opinion on the new use of ICH trains.",
+"Professor Xiao Fang from Beijing Normal University shares Goliath's opinion on the new use of ICH trains.",
 "Professor Xiao Fang from Beijing Normal University shares Goliath's opinion on the new use of ICH trains."
 ],
 "said": "p ɹ ə f ɛ s ɚ ʃ j aʊ f ɑː ŋ f ɹ ʌ m b eɪ dʒ ɪ ŋ n oːɹ m əl j uː n ɪ v ɜː s ɪ ɾ i ʃ ɛ z ɡ ʊ l aɪ j ɚ z ɐ p ɪ n j ə n ɔ n ð ə n uː j uː s ʌ v aɪ s iː eɪ tʃ ʃ t ɹ eɪ n z",
@@ -2653,23 +2653,26 @@
 "key": "b24bf363",
 "text": "Li Lei: You are welcome.",
 "ps": "lˈi lˈA : jˌu ɑɹ wˈɛlkəm .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.071,
 "asr": [
-"Lele, you are welcomed.",
+"Lele, you are welcome.",
 "Lele, you are welcome."
 ],
+"said": "l iː l eɪ j uː ɑːɹ w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.66,
-"peak": -7.8,
+"dur": 1.61,
+"peak": -8.4,
 "level": -21.9,
-"head": -56.8,
-"tail": -83.0,
+"head": -57.6,
+"tail": -82.4,
 "floor": -101.0,
-"pause": 0.08,
-"click": 12.5,
+"pause": 0.07,
+"click": 12.3,
 "blip": 0
 },
 {
@@ -5565,9 +5568,10 @@
 "s:b40af294": 1,
 "s:ca1de114": 2,
 "s:dfe22d31": 2,
+"s:b12b2851": 4,
 "s:23b1daf4": 1,
-"s:289d1ddb": 5,
+"s:289d1ddb": "L1",
 "s:5f4a8e51": 2,
-"s:b12b2851": 4
+"s:b24bf363": "L0"
 }
 }

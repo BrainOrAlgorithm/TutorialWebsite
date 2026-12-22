@@ -190,7 +190,7 @@
 "key": "de9317c4",
 "text": "What you will learn.",
 "ps": "wˌʌt ju wɪl lˈɜɹn .",
-"ok": true,
+"ok": false,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -200,7 +200,9 @@
 "said": "w ʌ t j uː w ɪ l ɜː n d",
 "diff": [],
 "weak": 0,
-"bad": [],
+"bad": [
+"hiss"
+],
 "dur": 1.08,
 "peak": -7.2,
 "level": -22.1,
@@ -209,7 +211,15 @@
 "floor": -101.9,
 "pause": 0.01,
 "click": 11.9,
-"blip": 0
+"blip": 0,
+"hiss": [
+[
+"lˈɜɹn",
+0.82,
+-28.1,
+-40.2
+]
+]
 },
 {
 "kind": "s",

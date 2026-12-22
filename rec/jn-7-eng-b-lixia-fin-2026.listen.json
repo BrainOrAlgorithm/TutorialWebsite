@@ -374,7 +374,7 @@
 "key": "df6bf3b1",
 "text": "Adult: $15.",
 "ps": "ədˈʌlt :  fˌɪftˈin dˈɑləɹz .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -384,9 +384,7 @@
 "said": "ɐ d ʌ l t f ɪ f t iː n d ɑː l ɚ z",
 "diff": [],
 "weak": 0,
-"bad": [
-"length"
-],
+"bad": [],
 "dur": 1.75,
 "peak": -7.1,
 "level": -21.9,

@@ -3474,15 +3474,18 @@
 "asr": [
 "I felt down and lonely."
 ],
+"said": "aɪ f ɛ l t d aʊ n æ n d l oʊ n l i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.54,
-"peak": -3.0,
-"level": -21.9,
-"head": -68.3,
-"tail": -87.7,
+"peak": -3.5,
+"level": -22.0,
+"head": -66.1,
+"tail": -87.2,
 "floor": -101.2,
 "pause": 0.04,
-"click": 14.4,
+"click": 13.8,
 "blip": 0
 },
 {
@@ -6735,6 +6738,7 @@
 "s:c530edf1": 2,
 "s:bd53d898": 2,
 "s:a6a5f2a6": 3,
-"s:52de021c": 1
+"s:52de021c": 1,
+"s:ff6a82f5": 1
 }
 }

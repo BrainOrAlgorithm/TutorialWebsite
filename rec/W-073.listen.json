@@ -873,7 +873,7 @@
 "key": "wool",
 "text": "wool.",
 "ps": "wˈʊl .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -881,26 +881,18 @@
 "Next word, wool.",
 "Next word, wool."
 ],
-"said": "w ɑː",
-"diff": [
-[
-"wˈʊl",
-1,
-"ʊ",
-"-",
--5.6
-]
-],
-"weak": 5.6,
+"said": "w əl l",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.61,
-"peak": -7.0,
+"dur": 0.6,
+"peak": -6.7,
 "level": -21.7,
 "head": -140.0,
-"tail": -105.8,
+"tail": -106.8,
 "floor": -140.0,
 "pause": 0.01,
-"click": 16.9,
+"click": 17.6,
 "blip": 0
 },
 {
@@ -3316,15 +3308,18 @@
 "Next word. Write it down.",
 "Next word. Write it down."
 ],
+"said": "ɹ aɪ ɾ ɪ t d aʊ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.93,
-"peak": -4.1,
-"level": -21.7,
+"peak": -4.0,
+"level": -21.6,
 "head": -140.0,
-"tail": -87.3,
+"tail": -86.8,
 "floor": -140.0,
 "pause": 0.03,
-"click": 11.0,
+"click": 11.4,
 "blip": 0
 },
 {
@@ -3679,15 +3674,18 @@
 "Next word. Wrong.",
 "Next word. Wrong."
 ],
+"said": "ɹ ɑː ŋ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.69,
 "peak": -6.7,
-"level": -22.0,
+"level": -22.1,
 "head": -140.0,
 "tail": -84.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.1,
+"click": 10.9,
 "blip": 0
 },
 {
@@ -3764,6 +3762,7 @@
 }
 ],
 "alt": {
-"w:wool": 2
+"w:write-it-down": 2,
+"w:wrong": 1
 }
 }

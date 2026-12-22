@@ -794,34 +794,26 @@
 "key": "cb352c48",
 "text": "How long does it take to get to Shandong Museum from Qianfo Mountain?",
 "ps": "hˌW lˈɔŋ dˈʌz ɪt tˈAk tə ɡɛt tə ʃˌɑndˈɔŋ mjuzˈiəm fɹʌm ʧjˌɛnfˈɔ mˈWntᵊn ?",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
-"near": 0.021,
+"by": "phones",
+"near": 0.083,
 "asr": [
-"How long does it take to get to Shandong Museum from Chen Fa Mountain?",
-"How long does it take to get to Shandong Museum from Qianfa Mountain?"
+"How long does it take to get to Shandong Museum from Changfa Mountain?",
+"How long does it take to get to Shandong Museum from Chien Fa Mountain?"
 ],
-"said": "h aʊ l ɔ ŋ d ʌ z ɪ t eɪ k t ə ɡ ɛ t ə ʃ ɑː n d ɔ ŋ m j uː z iː ə m f ɹ ʌ m tʃ æ n f ɑː m aʊ n t ə n",
-"diff": [
-[
-"ʧjˌɛnfˈɔ",
-1,
-"j",
-"æ",
--4.8
-]
-],
-"weak": 4.8,
+"said": "h aʊ l ɔ ŋ d ʌ z ɪ t eɪ k t ə ɡ ɛ t ə ʃ ɑː n d ɔ ŋ m j uː z iː ə m f ɹ ʌ m tʃ ɛ n f ɑː m aʊ n t ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.93,
-"peak": -6.3,
+"dur": 3.69,
+"peak": -6.2,
 "level": -22.0,
-"head": -63.9,
-"tail": -84.5,
-"floor": -86.5,
-"pause": 0.21,
-"click": 17.1,
+"head": -65.2,
+"tail": -85.5,
+"floor": -89.8,
+"pause": 0.05,
+"click": 19.6,
 "blip": 0
 },
 {
@@ -5730,34 +5722,25 @@
 "key": "2bb571d6",
 "text": "Tom was walking the dog.",
 "ps": "tˈɑm wʌz wˈɔkɪŋ ðə dˈɔɡ .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.062,
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"Tam was walking the dog.",
-"Tam was walking the dog."
+"Tom was walking the dog."
 ],
-"said": "t æ m w ʌ z w ɑː k ɪ ŋ ð ə d ɑː ɡ",
-"diff": [
-[
-"tˈɑm",
-1,
-"ɑ",
-"æ",
--4.1
-]
-],
-"weak": 4.1,
+"said": "t ɑː m w ʌ z w ɑː k ɪ ŋ ð ə d ɑː ɡ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.58,
-"peak": -7.4,
-"level": -22.1,
-"head": -63.3,
-"tail": -83.3,
+"dur": 1.57,
+"peak": -7.9,
+"level": -22.0,
+"head": -67.5,
+"tail": -82.9,
 "floor": -101.2,
 "pause": 0.02,
-"click": 13.5,
+"click": 14.7,
 "blip": 0
 },
 {
@@ -5837,6 +5820,7 @@
 "s:725f10e3": 4,
 "s:f4211495": 3,
 "s:79f7e196": 8,
-"s:2bb571d6": 6
+"s:cb352c48": "L0",
+"s:2bb571d6": "L0"
 }
 }

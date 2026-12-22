@@ -4858,33 +4858,25 @@
 "key": "d84cbf1b",
 "text": "It has snowed a lot in our town recently.",
 "ps": "ˌɪt hæz snˈOd ɐ lˈɑt ɪn ˌWəɹ tˈWn ɹˈisᵊntli .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "It has snowed a lot in our town recently."
 ],
-"said": "ɪ ɾ ɪ z n oʊ d ɐ l ɑː t ɪ n ɑːɹ t aʊ n ɹ iː s ə n t l i",
-"diff": [
-[
-"snˈOd",
-0,
-"s",
-"-",
--4.9
-]
-],
-"weak": 4.9,
+"said": "ɪ ɾ h ɐ z n oʊ d ɐ l ɑː t ɪ n ɑːɹ t aʊ n ɹ iː s ə n t l i",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.26,
-"peak": -5.3,
+"dur": 2.24,
+"peak": -6.6,
 "level": -22.0,
-"head": -67.7,
-"tail": -85.4,
-"floor": -97.3,
-"pause": 0.05,
-"click": 18.7,
+"head": -67.8,
+"tail": -84.1,
+"floor": -99.6,
+"pause": 0.02,
+"click": 15.8,
 "blip": 0
 },
 {
@@ -5651,6 +5643,6 @@
 "s:4648c4ca": 1,
 "s:f0dd28e3": 1,
 "s:1968ac57": 1,
-"s:d84cbf1b": 5
+"s:d84cbf1b": "L2"
 }
 }

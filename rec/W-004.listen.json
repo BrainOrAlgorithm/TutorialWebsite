@@ -89,15 +89,18 @@
 "Next word, arrival.",
 "Next word, Arrival."
 ],
+"said": "ɚ ɹ aɪ v əl",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.77,
-"peak": -6.3,
+"peak": -6.9,
 "level": -21.7,
 "head": -140.0,
-"tail": -84.4,
+"tail": -83.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 14.2,
+"click": 14.0,
 "blip": 0
 },
 {
@@ -3903,6 +3906,7 @@
 }
 ],
 "alt": {
-"w:arrange": 1
+"w:arrange": 1,
+"w:arrival": 1
 }
 }

@@ -2670,34 +2670,25 @@
 "key": "f7a5b8c5",
 "text": "Tom: Thank you. I will have a try.",
 "ps": "tˈɑm : θˈæŋk ju . ˌI wɪl hæv ɐ tɹˈI .",
-"ok": false,
+"ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Toms, thank you. I will have a try.",
 "Tom, thank you, I will have a try."
 ],
-"said": "t ɑː m z θ ɛ ŋ k j uː aɪ w ʊ l h æ v ɐ t ɹ aɪ",
-"diff": [
-[
-"tˈɑm",
-2,
-"+",
-"z",
--0.2
-]
-],
-"weak": 0.2,
+"said": "t ɑː m θ ɛ ŋ k j uː aɪ w əl l h æ v ɐ t ɹ aɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.22,
-"peak": -4.4,
-"level": -22.1,
-"head": -68.7,
-"tail": -86.4,
-"floor": -100.2,
-"pause": 0.15,
-"click": 15.8,
+"dur": 2.27,
+"peak": -5.8,
+"level": -22.0,
+"head": -66.3,
+"tail": -85.0,
+"floor": -100.5,
+"pause": 0.13,
+"click": 16.5,
 "blip": 0
 },
 {
@@ -5559,9 +5550,9 @@
 ],
 "alt": {
 "s:076139a6": 1,
-"s:f7a5b8c5": 5,
 "s:62303ece": 4,
 "s:1f3c6d03": 3,
-"s:2bb981e2": 8
+"s:2bb981e2": 8,
+"s:f7a5b8c5": "L0"
 }
 }

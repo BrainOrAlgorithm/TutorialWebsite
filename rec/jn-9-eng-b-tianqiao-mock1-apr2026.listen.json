@@ -2960,21 +2960,23 @@
 "ps": "jˌɑmˈiŋ : jˌu ɑɹ wˈɛlkəm .",
 "ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Yaming, you are welcomed.",
 "Yaming, you are welcome."
 ],
+"said": "j ɑː m i ŋ j uː ɑːɹ w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.62,
-"peak": -8.2,
+"dur": 1.68,
+"peak": -8.4,
 "level": -22.0,
-"head": -58.3,
-"tail": -82.5,
+"head": -65.4,
+"tail": -82.3,
 "floor": -101.0,
-"pause": 0.09,
-"click": 12.9,
+"pause": 0.15,
+"click": 12.7,
 "blip": 0
 },
 {
@@ -5956,6 +5958,7 @@
 "alt": {
 "s:46f9bcd4": 1,
 "s:cb7b4950": 1,
-"s:c2403f5b": 2
+"s:c2403f5b": 2,
+"s:8d76e775": "L0"
 }
 }

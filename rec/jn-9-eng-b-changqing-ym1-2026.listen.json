@@ -99,23 +99,35 @@
 "text": "Li: We live and learn.",
 "ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn .",
 "ok": false,
-"heard": false,
-"by": "",
-"near": 0.143,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"Flee, we live and learn.",
-"Glee, we live and learned."
+"Lee, we live and learn."
 ],
-"bad": [],
-"dur": 1.49,
-"peak": -8.5,
-"level": -22.0,
-"head": -58.7,
-"tail": -82.2,
+"said": "l iː w iː l ɪ v æ n l ɜː n d",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 1.5,
+"peak": -9.5,
+"level": -22.1,
+"head": -58.2,
+"tail": -81.2,
 "floor": -101.2,
-"pause": 0.06,
-"click": 10.8,
-"blip": 0
+"pause": 0.11,
+"click": 10.1,
+"blip": 0,
+"hiss": [
+[
+"lˈɜɹn",
+1.25,
+-28.8,
+-42.5
+]
+]
 },
 {
 "kind": "s",
@@ -1907,26 +1919,26 @@
 "asr": [
 "Hmm, maybe I should take my mom on the next field trip."
 ],
-"said": "h ə m m eɪ b i aɪ ʃ ə d t eɪ k m aɪ m ɑː m ɔ n ə n ɛ k s t f iː l d t ɹ ɪ p",
+"said": "h m m eɪ b i aɪ ʃ ə d t eɪ k m aɪ m ɑː m ɔ n ð ə n ɛ k s t f iː l d t ɹ ɪ p",
 "diff": [
 [
 "hmm",
 1,
 "m",
-"ə",
--8.0
+"ɪ",
+-6.6
 ]
 ],
-"weak": 8.0,
+"weak": 6.6,
 "bad": [],
-"dur": 3.05,
-"peak": -8.1,
-"level": -22.0,
-"head": -58.2,
-"tail": -82.6,
-"floor": -89.6,
-"pause": 0.13,
-"click": 29.5,
+"dur": 3.0,
+"peak": -6.8,
+"level": -22.1,
+"head": -62.0,
+"tail": -83.9,
+"floor": -97.1,
+"pause": 0.07,
+"click": 19.7,
 "blip": 0
 },
 {
@@ -5567,5 +5579,8 @@
 "blip": 0
 }
 ],
-"alt": {}
+"alt": {
+"s:7a4c743d": "L0",
+"s:b00bf997": "L2"
+}
 }

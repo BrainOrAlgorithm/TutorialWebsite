@@ -3878,17 +3878,20 @@
 "by": "small",
 "near": 0.0,
 "asr": [
-"You will regret leaving your bike in the rain."
+"you will regret leaving your bike in the rain."
 ],
+"said": "j uː w əl ɹ ᵻ ɡ ɹ ɛ t l iː v ɪ ŋ j ɜː b aɪ k ɪ n ð ə ɹ eɪ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.31,
-"peak": -8.2,
+"dur": 2.17,
+"peak": -7.6,
 "level": -22.0,
-"head": -57.4,
-"tail": -82.6,
-"floor": -98.4,
-"pause": 0.13,
-"click": 21.4,
+"head": -61.6,
+"tail": -83.1,
+"floor": -100.6,
+"pause": 0.04,
+"click": 15.4,
 "blip": 0
 },
 {
@@ -5297,6 +5300,7 @@
 ],
 "alt": {
 "s:85d9a4cd": 2,
-"s:0034c1bb": 7
+"s:0034c1bb": 7,
+"s:89790ecf": "L3"
 }
 }

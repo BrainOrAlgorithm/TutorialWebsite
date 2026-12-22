@@ -146,28 +146,28 @@
 {
 "kind": "s",
 "key": "fb28aa6d",
-"text": "Name: Fred Smith Class: Eight Grade: Seven Birthday: September 10th, 2012.",
-"ps": "nˈAm : fɹˈɛd smˈɪθ klˈæs : ˈAt ɡɹˈAd : sˈɛvən bˈɜɹθdˌA : sɛptˈɛmbəɹ tˈɛnθ , twˈɛnti twˈɛlv .",
+"text": "Name: Fred Smith. Class: Eight. Grade: Seven. Birthday: September 10th, 2012.",
+"ps": "nˈAm : fɹˈɛd smˈɪθ . klˈæs : ˈAt . ɡɹˈAd : sˈɛvən . bˈɜɹθdˌA : sɛptˈɛmbəɹ tˈɛnθ , twˈɛnti twˈɛlv .",
 "ok": true,
 "heard": false,
 "by": "phones",
-"near": 0.036,
+"near": 0.018,
 "asr": [
-"Name Fred Smith Class 8th Grade, 7th Birthday, September 10, 2012.",
-"Name, Fred Smith Class, 8th Grade, 7th Birthday, September 10th, 2012."
+"Name Fred Smith, Class 8, Grade 7, Birthday, September 10, 2012.",
+"Name Fred Smith, Class 8, Grade 7, Birthday, September 10, 2012."
 ],
 "said": "n eɪ m f ɹ ɛ d s m ɪ θ k l æ s eɪ t ɡ ɹ eɪ d s ɛ v ə n b ɜː θ d eɪ s ɛ p t ɛ m b ɚ t ɛ n θ t w ɛ n i t w ɛ l v",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 5.74,
-"peak": -6.1,
+"dur": 6.2,
+"peak": -4.8,
 "level": -21.9,
-"head": -63.7,
-"tail": -84.6,
-"floor": -85.0,
-"pause": 0.31,
-"click": 25.0,
+"head": -64.1,
+"tail": -86.0,
+"floor": -89.0,
+"pause": 0.28,
+"click": 22.4,
 "blip": 0
 },
 {
@@ -521,34 +521,25 @@
 "key": "ef18140a",
 "text": "Hey there!",
 "ps": "hˈA ðˈɛɹ !",
-"ok": false,
+"ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"TAY THERE!",
 "Hey there."
 ],
-"said": "t eɪ ð ɛ ɹ",
-"diff": [
-[
-"hˈA",
-0,
-"h",
-"t",
--7.2
-]
-],
-"weak": 7.2,
+"said": "h eɪ ð ɛ ɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -9.7,
-"level": -22.0,
-"head": -64.1,
-"tail": -81.1,
+"dur": 0.8,
+"peak": -7.4,
+"level": -21.7,
+"head": -58.3,
+"tail": -83.3,
 "floor": -102.4,
 "pause": 0.01,
-"click": 7.5,
+"click": 12.2,
 "blip": 0
 },
 {
@@ -4600,6 +4591,7 @@
 "alt": {
 "s:8059e987": 1,
 "s:b5b027f2": 1,
-"s:066924d1": 2
+"s:066924d1": 2,
+"s:ef18140a": "L0"
 }
 }

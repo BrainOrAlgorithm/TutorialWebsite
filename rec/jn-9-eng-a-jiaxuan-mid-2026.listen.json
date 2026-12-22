@@ -4,8 +4,8 @@
 {
 "kind": "s",
 "key": "56277a39",
-"text": "Welcome to China's Art Museum Are you interested in Chinese intangible cultural heritage?",
-"ps": "wˈɛlkəm tə ʧˈInəz ˈɑɹt mjuzˈiəm ˌɑɹ ju ˈɪntɹəstᵻd ɪn ʧˌInˈiz ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ?",
+"text": "Welcome to China's Art Museum. Are you interested in Chinese intangible cultural heritage?",
+"ps": "wˈɛlkəm tə ʧˈInəz ˈɑɹt mjuzˈiəm . ˌɑɹ ju ˈɪntɹəstᵻd ɪn ʧˌInˈiz ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ?",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -13,15 +13,18 @@
 "asr": [
 "Welcome to China's Art Museum. Are you interested in Chinese intangible cultural heritage?"
 ],
+"said": "w ɛ l k ə m t ə tʃ aɪ n ə z ɑːɹ t m j uː z iː ə m ɑːɹ j uː ɪ n t ɹ ə s t ᵻ d ɪ n tʃ aɪ n iː z ɪ n t æ n dʒ ə b əl k ʌ l tʃ ɚ ɹ əl h ɛ ɹ ɪ ɾ ɪ dʒ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 5.67,
-"peak": -3.4,
+"dur": 5.85,
+"peak": -3.7,
 "level": -22.0,
-"head": -67.3,
-"tail": -87.4,
-"floor": -85.5,
-"pause": 0.44,
-"click": 31.1,
+"head": -70.2,
+"tail": -87.1,
+"floor": -86.2,
+"pause": 0.52,
+"click": 28.8,
 "blip": 0
 },
 {
@@ -73,24 +76,27 @@
 {
 "kind": "s",
 "key": "e24b22bd",
-"text": "Hall III: Miao Batik Location: On the left side of the second floor.",
-"ps": "hˈɔl ˌIˌIˈI : miˈW bətˈik lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə sˈɛkənd flˈɔɹ .",
+"text": "Hall three: Miao Batik. Location: On the left side of the second floor.",
+"ps": "hˈɔl θɹˈi : miˈW bətˈik . lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə sˈɛkənd flˈɔɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Hall I-I-I, Meow Batik location, on the left side of the second floor."
+"Hall 3 Meow Batik. Location on the left side of the second floor."
 ],
+"said": "h aʊ l θ ɹ iː m iː aʊ l b ə t iː k l oʊ k eɪ ʃ ə n ɔ n ð ə l ɛ f t s aɪ d ʌ v ð ə s ɛ k ə n d f l oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.86,
-"peak": -7.2,
-"level": -21.9,
-"head": -64.3,
-"tail": -83.6,
-"floor": -85.2,
+"dur": 4.67,
+"peak": -5.2,
+"level": -22.0,
+"head": -62.2,
+"tail": -85.5,
+"floor": -86.3,
 "pause": 0.41,
-"click": 17.0,
+"click": 14.1,
 "blip": 0
 },
 {
@@ -142,24 +148,27 @@
 {
 "kind": "s",
 "key": "95ec18a7",
-"text": "Hall IV: Clay Art Location: On the right side of the second floor.",
-"ps": "hˈɔl ˌIvˈi : klˈA ˈɑɹt lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə sˈɛkənd flˈɔɹ .",
+"text": "Hall four: Clay Art. Location: On the right side of the second floor.",
+"ps": "hˈɔl fˈɔɹ : klˈA ˈɑɹt . lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə sˈɛkənd flˈɔɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Hall IV, Clay Art Location, on the right side of the second floor."
+"Hall 4 Clay Art, location on the right side of the second floor."
 ],
+"said": "h ɑː l f ɔːɹ k l eɪ ɑːɹ t l oʊ k eɪ ʃ ə n ɔ n ð ə ɹ aɪ t s aɪ d ʌ v ð ə s ɛ k ə n d f l oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.33,
-"peak": -4.1,
-"level": -21.9,
-"head": -68.8,
-"tail": -86.7,
-"floor": -87.3,
-"pause": 0.34,
-"click": 19.2,
+"dur": 4.57,
+"peak": -6.4,
+"level": -22.0,
+"head": -66.9,
+"tail": -84.3,
+"floor": -86.9,
+"pause": 0.38,
+"click": 13.2,
 "blip": 0
 },
 {
@@ -211,25 +220,27 @@
 {
 "kind": "s",
 "key": "b7c69802",
-"text": "Hall I: Paper Cutting Location: On the left side of the first floor.",
-"ps": "hˈɔl ˈI : pˈApəɹ kˈʌTɪŋ lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə fˈɜɹst flˈɔɹ .",
+"text": "Hall one: Paper Cutting. Location: On the left side of the first floor.",
+"ps": "hˈɔl wˈʌn : pˈApəɹ kˈʌTɪŋ . lOkˈAʃən : ˌɔn ðə lˈɛft sˈId ʌv ðə fˈɜɹst flˈɔɹ .",
 "ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Halleye Paper Cutting Location, on the left side of the first floor.",
-"Holleye Paper Cutting Location on the left side of the first floor."
+"Hall 1 Paper Cutting, location on the left side of the first floor."
 ],
+"said": "h ɑː l w ʌ n p eɪ p ɚ k ʌ ɾ ɪ ŋ l oʊ k eɪ ʃ ə n ɔ n ð ə l ɛ f t s aɪ d ʌ v ð ə f ɜː s t f l oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.29,
-"peak": -6.7,
+"dur": 4.62,
+"peak": -6.3,
 "level": -22.0,
-"head": -63.8,
-"tail": -84.0,
-"floor": -85.9,
+"head": -65.6,
+"tail": -84.4,
+"floor": -86.1,
 "pause": 0.41,
-"click": 34.0,
+"click": 22.5,
 "blip": 0
 },
 {
@@ -281,24 +292,27 @@
 {
 "kind": "s",
 "key": "2f5a036d",
-"text": "Hall II: Tea Art Location: On the right side of the first floor.",
-"ps": "hˈɔl ˌIˈI : tˈi ˈɑɹt lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə fˈɜɹst flˈɔɹ .",
+"text": "Hall two: Tea Art. Location: On the right side of the first floor.",
+"ps": "hˈɔl tˈu : tˈi ˈɑɹt . lOkˈAʃən : ˌɔn ðə ɹˈIt sˈId ʌv ðə fˈɜɹst flˈɔɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Hall II T Art Location, on the right side of the first floor."
+"Hall 2 T Art, location, on the right side of the first floor."
 ],
+"said": "h ɑː l t uː t iː ɑːɹ t l oʊ k eɪ ʃ ə n ɔ n ð ə ɹ aɪ t s aɪ d ʌ v ð ə f ɜː s t f l oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.08,
-"peak": -5.7,
+"dur": 4.09,
+"peak": -4.9,
 "level": -21.9,
-"head": -64.8,
-"tail": -85.1,
-"floor": -86.0,
-"pause": 0.38,
-"click": 16.0,
+"head": -62.2,
+"tail": -85.8,
+"floor": -86.4,
+"pause": 0.29,
+"click": 13.9,
 "blip": 0
 },
 {
@@ -2173,26 +2187,26 @@
 "asr": [
 "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory."
 ],
-"said": "ɹ ɪ s ɜː tʃ ɚ z f ɹ ʌ m ɛ m aɪ t iː f aʊ n d ð æ t s ɪ ŋ ɪ ŋ ɪ n ɐ k w aɪ ɚ m eɪ ɹ ᵻ d uː s l oʊ n l i n ə s æ n d ɪ ŋ k ɹ iː s ɪ n t ɹ ə s t ɪ n l aɪ f ɐ m ʌ ŋ d aɪ v ɜː s oʊ l d ɚ ɹ ɐ d ɔ l t s ɪ ŋ k l uː d ɪ ŋ ð oʊ z w ɪ ð ɑː l t aɪ m ɚ z d ɪ z iː z h uː l ɑː s t s ʌ m m ɛ m ɚ ɹ i",
+"said": "ɹ ᵻ s ɜː tʃ ɚ z f ɹ ʌ m ɛ m aɪ t iː f aʊ n d ð æ t s ɪ ŋ ɪ ŋ ɪ n ɐ k w aɪ ɚ m eɪ ɹ ᵻ d uː s l oʊ n l i n ə s æ n d ɪ ŋ k ɹ iː s ɪ n t ɹ ə s t ɪ n l aɪ f ɐ m ʌ ŋ d aɪ v ɜː s oʊ l d ɚ ɹ ɐ d ɔ l t s ɪ ŋ k l uː d ɪ ŋ ð oʊ z w ɪ ð ɑː l t t aɪ m ɚ z d ɪ z iː z h uː l ɑː s t s ʌ m m ɛ m ɚ ɹ i",
 "diff": [
 [
 "dəvˈɜɹs",
 1,
 "ə",
 "aɪ",
--5.4
+-4.7
 ]
 ],
-"weak": 5.4,
+"weak": 4.7,
 "bad": [],
-"dur": 12.95,
-"peak": -3.6,
-"level": -22.0,
-"head": -65.7,
-"tail": -87.1,
-"floor": -79.5,
-"pause": 0.47,
-"click": 15.5,
+"dur": 12.52,
+"peak": -4.0,
+"level": -21.9,
+"head": -70.5,
+"tail": -86.7,
+"floor": -74.9,
+"pause": 0.3,
+"click": 14.4,
 "blip": 0
 },
 {
@@ -6166,6 +6180,6 @@
 ],
 "alt": {
 "s:c9a41a1e": 2,
-"s:a59d625d": 1
+"s:a59d625d": "L2"
 }
 }

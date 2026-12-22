@@ -318,7 +318,7 @@
 "key": "iq~6be90c6f",
 "text": "IQ.",
 "ps": "ˌIkjˈu .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -326,26 +326,18 @@
 "Next word, IQ.",
 "Next word, IQ."
 ],
-"said": "aɪ k i",
-"diff": [
-[
-"ˌIkjˈu",
-3,
-"u",
-"i",
--4.2
-]
-],
-"weak": 4.2,
+"said": "aɪ k uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.72,
-"peak": -1.9,
+"peak": -2.6,
 "level": -21.5,
 "head": -140.0,
-"tail": -88.8,
+"tail": -88.1,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.0,
+"click": 14.0,
 "blip": 0
 },
 {
@@ -2936,7 +2928,7 @@
 "key": "joy",
 "text": "joy.",
 "ps": "ʤˈY .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2944,26 +2936,18 @@
 "Next word, joy.",
 "Next word, joy."
 ],
-"said": "dʒ uɨ",
-"diff": [
-[
-"ʤˈY",
-1,
-"Y",
-"uɨ",
--4.3
-]
-],
-"weak": 4.3,
+"said": "dʒ oɪ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.62,
-"peak": -9.0,
+"peak": -9.1,
 "level": -22.0,
 "head": -140.0,
-"tail": -81.8,
+"tail": -81.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.3,
+"click": 12.4,
 "blip": 0
 },
 {
@@ -4409,8 +4393,6 @@
 ],
 "alt": {
 "w:is-something-the-matter~c864759c": 1,
-"w:iq~6be90c6f": 1,
-"w:it-s-said-that~3cc373aa": 3,
-"w:joy": 8
+"w:it-s-said-that~3cc373aa": 3
 }
 }

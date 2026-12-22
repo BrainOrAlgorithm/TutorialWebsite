@@ -899,18 +899,18 @@
 "asr": [
 "at home."
 ],
-"said": "æ t h oʊ m",
+"said": "æ t h oː m",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 0.89,
-"peak": -3.0,
-"level": -22.1,
-"head": -71.7,
-"tail": -87.7,
-"floor": -102.5,
+"dur": 0.83,
+"peak": -2.0,
+"level": -24.5,
+"head": -82.3,
+"tail": -88.8,
+"floor": -111.9,
 "pause": 0.01,
-"click": 11.6,
+"click": 21.7,
 "blip": 0
 },
 {
@@ -942,23 +942,26 @@
 "key": "31ea2c8c",
 "text": "Mum: Hey, my boy.",
 "ps": "mˈʌm : hˈA , mI bˈY .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.111,
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
 "asr": [
 "Mom, hey, my boy.",
-"Mom, hey, my boy."
+"Mum, hey my boy."
 ],
+"said": "m ʌ m h əɪ m aɪ b uɨ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.59,
-"peak": -7.7,
+"dur": 1.51,
+"peak": -8.2,
 "level": -21.9,
-"head": -66.7,
-"tail": -83.1,
-"floor": -101.2,
-"pause": 0.12,
-"click": 26.1,
+"head": -60.8,
+"tail": -82.5,
+"floor": -101.3,
+"pause": 0.11,
+"click": 25.0,
 "blip": 0
 },
 {
@@ -2357,15 +2360,18 @@
 "asr": [
 "They don't eat at all."
 ],
+"said": "ð eɪ d ɔ̃ t iː ɾ ɛ ɾ ɑː l",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.23,
-"peak": -8.7,
-"level": -22.1,
-"head": -60.2,
-"tail": -82.0,
-"floor": -101.4,
+"dur": 1.06,
+"peak": -8.4,
+"level": -21.7,
+"head": -76.5,
+"tail": -82.3,
+"floor": -107.8,
 "pause": 0.01,
-"click": 19.6,
+"click": 16.3,
 "blip": 0
 },
 {
@@ -4780,34 +4786,26 @@
 "key": "b4630308",
 "text": "He finds his keys are not in his schoolbag.",
 "ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hɪz skˈulbæɡ .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.1,
 "asr": [
 "He finds his keys are not in a school bag.",
 "He finds his keys are not in a school bag."
 ],
-"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n ɐ s k uː l b æ ɡ",
-"diff": [
-[
-"hɪz",
-0,
-"h",
-"n",
--10.8
-]
-],
-"weak": 10.8,
+"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n ə s k uː l b æ ɡ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.35,
-"peak": -5.8,
+"dur": 2.27,
+"peak": -3.9,
 "level": -21.7,
-"head": -64.8,
-"tail": -85.0,
-"floor": -99.5,
-"pause": 0.04,
-"click": 24.3,
+"head": -65.3,
+"tail": -86.8,
+"floor": -99.9,
+"pause": 0.05,
+"click": 15.0,
 "blip": 0
 },
 {
@@ -5094,33 +5092,25 @@
 "key": "56f0390d",
 "text": "The boy in this story has a magic pen.",
 "ps": "ðə bˈY ɪn ðɪs stˈɔɹi hæz ɐ mˈæʤɪk pˈɛn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "The boy in this story has a magic pen."
 ],
-"said": "ð ə b oːɹ ɪ n ð ɪ s t oʊ ɹ i h æ z ɐ m æ dʒ ɪ k p ɛ n",
-"diff": [
-[
-"ðɪs",
-2,
-"s",
-"-",
--5.3
-]
-],
-"weak": 8.2,
+"said": "ð ə b oːɹ ɪ n ð ɪ s t ɔːɹ ɹ i h æ z ɐ m æ dʒ ɪ k p ɛ n",
+"diff": [],
+"weak": 3.0,
 "bad": [],
-"dur": 2.17,
-"peak": -6.2,
+"dur": 2.15,
+"peak": -7.0,
 "level": -21.9,
-"head": -61.7,
-"tail": -84.5,
-"floor": -100.0,
+"head": -68.4,
+"tail": -83.7,
+"floor": -100.2,
 "pause": 0.05,
-"click": 26.9,
+"click": 24.4,
 "blip": 0
 },
 {
@@ -5797,11 +5787,13 @@
 ],
 "alt": {
 "s:a7d1e88f": 2,
-"s:e7e77b60": 1,
 "s:746697d5": 1,
 "s:d5b10823": 2,
 "s:468f33dc": 6,
-"s:b4630308": 1,
-"s:56f0390d": 2
+"s:e7e77b60": "L0",
+"s:31ea2c8c": "L0",
+"s:f69716e3": "L0",
+"s:b4630308": "L0",
+"s:56f0390d": "L2"
 }
 }

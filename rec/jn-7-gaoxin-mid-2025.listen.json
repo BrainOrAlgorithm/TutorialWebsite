@@ -2195,34 +2195,25 @@
 "key": "7203c56a",
 "text": "Eric: Hi, Helen!",
 "ps": "ˈɛɹɪk : hˈI , hˈɛlən !",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.182,
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"Eric Heitelen",
-"Eric Heithellen."
+"Eric High-Helen."
 ],
-"said": "ɛ ɹ ɪ k h aɪ s h ɛ l ə n",
-"diff": [
-[
-"hˈI",
-1,
-"+",
-"s",
--0.3
-]
-],
-"weak": 0.3,
+"said": "ɛ ɹ ɪ k h aɪ h ɛ l ə n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.4,
-"peak": -7.5,
-"level": -22.0,
-"head": -62.4,
-"tail": -83.2,
-"floor": -101.2,
-"pause": 0.04,
-"click": 17.8,
+"dur": 1.33,
+"peak": -5.4,
+"level": -21.9,
+"head": -68.4,
+"tail": -85.3,
+"floor": -101.4,
+"pause": 0.05,
+"click": 18.3,
 "blip": 0
 },
 {
@@ -2425,15 +2416,18 @@
 "asr": [
 "Helen, you're welcome."
 ],
+"said": "h ɛ l ə n j ɔːɹ w ɛ l k ə m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.44,
-"peak": -8.3,
+"dur": 1.39,
+"peak": -7.1,
 "level": -22.0,
-"head": -69.3,
-"tail": -82.4,
-"floor": -101.1,
-"pause": 0.04,
-"click": 13.8,
+"head": -61.5,
+"tail": -83.6,
+"floor": -101.4,
+"pause": 0.06,
+"click": 13.4,
 "blip": 0
 },
 {
@@ -2999,23 +2993,26 @@
 "key": "8b9bb2ff",
 "text": "Ms Wu is a worker in the library.",
 "ps": "mˈɪz wˈu ɪz ɐ wˈɜɹkəɹ ɪn ðə lˈIbɹˌɛɹi .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.115,
 "asr": [
 "Ms. Wu is a worker in the library.",
 "Ms. Wu is a worker in the library."
 ],
+"said": "m ɪ z w uː ɪ z ɐ w ɜː k ɚ ɹ ɪ n ð ə l aɪ b ɹ ɛ ɹ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.41,
-"peak": -7.6,
+"peak": -7.2,
 "level": -22.0,
-"head": -62.9,
-"tail": -83.1,
+"head": -65.7,
+"tail": -83.5,
 "floor": -98.3,
 "pause": 0.19,
-"click": 27.7,
+"click": 30.7,
 "blip": 0
 },
 {
@@ -3472,28 +3469,28 @@
 "near": 0.214,
 "asr": [
 "You can call Ms. Wu.",
-"You can call Mizwoo."
+"You can call Ms. Wu."
 ],
-"said": "j uː k æ n k ɑː l m h ɪ z w ɪ l",
+"said": "j uː k ə n k ɑː l m h ɪ z w ɪ l",
 "diff": [
 [
 "wˈu",
 1,
 "u",
 "ɪ",
--5.5
+-4.7
 ]
 ],
-"weak": 5.5,
+"weak": 4.7,
 "bad": [],
-"dur": 1.36,
-"peak": -8.7,
+"dur": 1.24,
+"peak": -8.8,
 "level": -22.0,
-"head": -55.8,
-"tail": -82.1,
-"floor": -101.5,
+"head": -57.5,
+"tail": -81.9,
+"floor": -101.4,
 "pause": 0.01,
-"click": 11.6,
+"click": 11.7,
 "blip": 0
 },
 {
@@ -5992,6 +5989,9 @@
 "s:ab8d2537": 1,
 "s:6114336e": 3,
 "s:78e2e907": 2,
-"s:19849b6c": 7
+"s:7203c56a": "L0",
+"s:c0ceb6d4": "L0",
+"s:8b9bb2ff": 1,
+"s:19849b6c": "L3"
 }
 }

@@ -648,24 +648,27 @@
 {
 "kind": "s",
 "key": "0b88edff",
-"text": "Flying kites What is the best spring activity to free students' eyes from books and homework?",
-"ps": "flˈIɪŋ kˈIts wˌʌt ɪz ðə bˈɛst spɹˈɪŋ æktˈɪvəTi tə fɹˈi stˈudᵊnts ˈIz fɹʌm bˈʊks ænd hˈOmwˌɜɹk ?",
+"text": "Flying kites. What is the best spring activity to free students' eyes from books and homework?",
+"ps": "flˈIɪŋ kˈIts . wˌʌt ɪz ðə bˈɛst spɹˈɪŋ æktˈɪvəTi tə fɹˈi stˈudᵊnts ˈIz fɹʌm bˈʊks ænd hˈOmwˌɜɹk ?",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Flying Kites, what is the best spring activity to free students' eyes from books and homework?"
+"Flying Kites. What is the best spring activity to free students' eyes from books and homework?"
 ],
+"said": "f l aɪ ɪ ŋ k aɪ t s w ʌ ɾ ɪ z ð ə b ɛ s t s p ɹ ɪ ŋ æ k t ɪ v ᵻ ɾ i t ə f ɹ iː s t uː d ə n t s aɪ z f ɹ ʌ m b ʊ k s æ n d h oʊ m w ɜː k",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 5.38,
-"peak": -6.9,
-"level": -21.9,
-"head": -59.1,
-"tail": -83.8,
-"floor": -82.4,
-"pause": 0.33,
-"click": 24.6,
+"dur": 5.53,
+"peak": -4.5,
+"level": -21.8,
+"head": -54.9,
+"tail": -86.2,
+"floor": -86.8,
+"pause": 0.5,
+"click": 18.4,
 "blip": 0
 },
 {
@@ -787,24 +790,27 @@
 {
 "kind": "s",
 "key": "4dd4676c",
-"text": "Enjoying flowers In spring, many flowers are blooming.",
-"ps": "ɛnʤˈYɪŋ flˈWəɹz ɪn spɹˈɪŋ , mˈɛni flˈWəɹz ɑɹ blˈumɪŋ .",
+"text": "Enjoying flowers. In spring, many flowers are blooming.",
+"ps": "ɛnʤˈYɪŋ flˈWəɹz . ɪn spɹˈɪŋ , mˈɛni flˈWəɹz ɑɹ blˈumɪŋ .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Enjoying flowers in spring, many flowers are blooming."
+"Enjoying flowers. In spring, many flowers are blooming."
 ],
+"said": "ɛ n dʒ oɪ ɪ ŋ f l aʊ ɚ z ɪ n s p ɹ ɪ ŋ m ɛ n i f l aʊ ɚ z ɑːɹ b l uː m ɪ ŋ",
+"diff": [],
+"weak": 2.7,
 "bad": [],
-"dur": 3.25,
-"peak": -7.6,
+"dur": 3.49,
+"peak": -6.7,
 "level": -21.9,
-"head": -70.9,
-"tail": -83.2,
-"floor": -93.5,
-"pause": 0.3,
-"click": 22.1,
+"head": -69.9,
+"tail": -84.1,
+"floor": -91.4,
+"pause": 0.36,
+"click": 17.8,
 "blip": 0
 },
 {
@@ -951,34 +957,25 @@
 "key": "0293d83c",
 "text": "Hi there!",
 "ps": "hˈI ðˈɛɹ !",
-"ok": false,
+"ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Tie there.",
-"Hi there."
+"Hi there!"
 ],
-"said": "t aɪ ð eɪ ɹ",
-"diff": [
-[
-"hˈI",
-0,
-"h",
-"t",
--7.1
-]
-],
-"weak": 7.1,
+"said": "h aɪ ð eɪ ɹ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.83,
-"peak": -9.5,
-"level": -22.3,
-"head": -65.8,
-"tail": -81.3,
-"floor": -102.4,
+"dur": 0.79,
+"peak": -6.3,
+"level": -22.0,
+"head": -60.6,
+"tail": -84.5,
+"floor": -103.4,
 "pause": 0.01,
-"click": 6.8,
+"click": 12.1,
 "blip": 0
 },
 {
@@ -1987,24 +1984,27 @@
 {
 "kind": "s",
 "key": "3cf2dc6d",
-"text": "No littering Juice is nice when you get tired on a beach.",
-"ps": "nˈO lˈɪTəɹɪŋ ʤˈus ɪz nˈIs wˌɛn ju ɡɛt tˈIəɹd ˌɔn ɐ bˈiʧ .",
+"text": "No littering. Juice is nice when you get tired on a beach.",
+"ps": "nˈO lˈɪTəɹɪŋ . ʤˈus ɪz nˈIs wˌɛn ju ɡɛt tˈIəɹd ˌɔn ɐ bˈiʧ .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"No littering juice is nice when you get tired on a beach."
+"No littering. Juice is nice when you get tired on a beach."
 ],
+"said": "n oʊ l ɪ ɾ ɚ ɹ ɪ ŋ dʒ uː s ɪ z n aɪ s w ɛ n j uː ɡ ɛ t t aɪ ɚ d ɔ n ɐ b iː tʃ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 3.42,
-"peak": -6.4,
-"level": -22.0,
-"head": -61.7,
-"tail": -84.3,
-"floor": -90.2,
-"pause": 0.25,
-"click": 24.6,
+"dur": 3.46,
+"peak": -7.2,
+"level": -22.1,
+"head": -60.2,
+"tail": -83.6,
+"floor": -93.7,
+"pause": 0.34,
+"click": 23.9,
 "blip": 0
 },
 {
@@ -2102,27 +2102,27 @@
 {
 "kind": "s",
 "key": "4b5cb80d",
-"text": "Say no to drawing Drawing looks nice.",
-"ps": "sˈA nˈO tə dɹˈɔɪŋ dɹˈɔɪŋ lˈʊks nˈIs .",
+"text": "Say no to drawing. Drawing looks nice.",
+"ps": "sˈA nˈO tə dɹˈɔɪŋ . dɹˈɔɪŋ lˈʊks nˈIs .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Say no to drawing, drawing looks nice."
+"Say no to drawing. Drawing looks nice."
 ],
 "said": "s eɪ n oʊ t ə d ɹ ɑː ɪ ŋ d ɹ ɑː ɪ ŋ l ʊ k s n aɪ s",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 2.17,
-"peak": -4.6,
+"dur": 2.52,
+"peak": -5.8,
 "level": -22.0,
-"head": -71.4,
-"tail": -86.1,
-"floor": -100.1,
-"pause": 0.03,
-"click": 14.5,
+"head": -68.9,
+"tail": -84.9,
+"floor": -99.9,
+"pause": 0.26,
+"click": 12.9,
 "blip": 0
 },
 {
@@ -2223,8 +2223,8 @@
 {
 "kind": "s",
 "key": "25411848",
-"text": "Just look with your eyes It is nice to see animal friends in nature.",
-"ps": "ʤˈʌst lˈʊk wɪð jʊɹ ˈIz ˌɪt ɪz nˈIs tə sˈi ˈænəmᵊl fɹˈɛndz ɪn nˈAʧəɹ .",
+"text": "Just look with your eyes. It is nice to see animal friends in nature.",
+"ps": "ʤˈʌst lˈʊk wɪð jʊɹ ˈIz . ˌɪt ɪz nˈIs tə sˈi ˈænəmᵊl fɹˈɛndz ɪn nˈAʧəɹ .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2232,15 +2232,18 @@
 "asr": [
 "Just look with your eyes, it is nice to see animal friends in nature."
 ],
+"said": "dʒ ʌ s t l ʊ k w ɪ ð j ɚ ɹ aɪ z ɪ ɾ ɪ z n aɪ s t ə s iː æ n ɪ m əl f ɹ ɛ n d z ɪ n n eɪ tʃ ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.0,
-"peak": -6.6,
+"dur": 3.98,
+"peak": -6.2,
 "level": -21.9,
-"head": -70.1,
-"tail": -84.1,
-"floor": -87.3,
-"pause": 0.3,
-"click": 13.6,
+"head": -68.5,
+"tail": -84.6,
+"floor": -87.9,
+"pause": 0.36,
+"click": 13.7,
 "blip": 0
 },
 {
@@ -2338,36 +2341,27 @@
 {
 "kind": "s",
 "key": "5d1573ed",
-"text": "No fire in forests Camping is a good way to have fun in nature.",
-"ps": "nˈO fˈIəɹ ɪn fˈɔɹəsts kˈæmpɪŋ ɪz ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ .",
-"ok": false,
-"heard": false,
-"by": "",
-"near": 0.023,
+"text": "No fire in forests. Camping is a good way to have fun in nature.",
+"ps": "nˈO fˈIəɹ ɪn fˈɔɹəsts . kˈæmpɪŋ ɪz ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"No fire in forest camping is a good way to have fun in nature.",
-"No fire in forest camping is a good way to have fun in nature."
+"No fire in forests. Camping is a good way to have fun in nature."
 ],
-"said": "n oʊ f aɪ ɹ ɪ n f oːɹ ɹ ɪ s t k æ m p ɪ ŋ ɪ z ɐ ɡ ʊ d w eɪ t ə h æ v f ʌ n ɪ n n eɪ tʃ ɚ",
-"diff": [
-[
-"fˈɔɹəsts",
-6,
-"s",
-"t",
--6.0
-]
-],
-"weak": 6.0,
+"said": "n oʊ f aɪ ɚ ɹ ɪ n f oːɹ ɹ ɪ s t s k æ m p ɪ ŋ ɪ z ɐ ɡ ʊ d w eɪ t ə h æ v f ʌ n ɪ n n eɪ tʃ ɚ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.04,
-"peak": -6.0,
+"dur": 4.26,
+"peak": -5.6,
 "level": -21.9,
-"head": -63.7,
-"tail": -84.8,
-"floor": -87.0,
-"pause": 0.35,
-"click": 17.1,
+"head": -64.6,
+"tail": -85.1,
+"floor": -85.5,
+"pause": 0.38,
+"click": 16.3,
 "blip": 0
 },
 {
@@ -2442,24 +2436,27 @@
 {
 "kind": "s",
 "key": "4d4e89e2",
-"text": "Be a nice person You're not the only one in nature, so please be nice to other visitors.",
-"ps": "bˌi ɐ nˈIs pˈɜɹsᵊn jˌʊɹ nˌɑt ði ˈOnli wˈʌn ɪn nˈAʧəɹ , sˌO plˈiz bi nˈIs tʊ ˈʌðəɹ vˈɪzəTəɹz .",
+"text": "Be a nice person. You're not the only one in nature, so please be nice to other visitors.",
+"ps": "bˌi ɐ nˈIs pˈɜɹsᵊn . jˌʊɹ nˌɑt ði ˈOnli wˈʌn ɪn nˈAʧəɹ , sˌO plˈiz bi nˈIs tʊ ˈʌðəɹ vˈɪzəTəɹz .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Be a nice person, you're not the only one in nature, so please be nice to other visitors."
+"Be a nice person. You're not the only one in nature, so please be nice to other visitors."
 ],
+"said": "b iː ɐ n aɪ s p ɜː s ə n j ɔːɹ n ɑː t ð ɪ oʊ n l i w ʌ n ɪ n n eɪ tʃ ɚ s oʊ p l iː z b iː n aɪ s t ə ʌ ð ɚ v ɪ z ɪ ɾ ɚ z",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 5.0,
-"peak": -7.0,
+"dur": 5.18,
+"peak": -6.2,
 "level": -21.9,
-"head": -68.2,
-"tail": -83.8,
-"floor": -86.2,
-"pause": 0.36,
-"click": 17.9,
+"head": -70.0,
+"tail": -84.6,
+"floor": -87.0,
+"pause": 0.45,
+"click": 22.0,
 "blip": 0
 },
 {
@@ -5112,6 +5109,6 @@
 }
 ],
 "alt": {
-"s:0293d83c": 5
+"s:0293d83c": "L0"
 }
 }

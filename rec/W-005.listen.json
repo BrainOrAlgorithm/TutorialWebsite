@@ -2826,7 +2826,7 @@
 "key": "banks",
 "text": "banks.",
 "ps": "bˈæŋks .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2837,9 +2837,7 @@
 "said": "b æ ŋ k s",
 "diff": [],
 "weak": 0,
-"bad": [
-"blip"
-],
+"bad": [],
 "dur": 0.71,
 "peak": -4.5,
 "level": -21.5,
@@ -2848,7 +2846,7 @@
 "floor": -140.0,
 "pause": 0.04,
 "click": 13.2,
-"blip": 0.03
+"blip": 0
 },
 {
 "kind": "w",

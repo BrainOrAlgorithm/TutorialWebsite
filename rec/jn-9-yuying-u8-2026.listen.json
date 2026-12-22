@@ -1843,15 +1843,18 @@
 "asr": [
 "Besides, local schools and community groups can visit these farms and learn about green farming and energy."
 ],
+"said": "b ɪ s aɪ d z l oʊ k əl s k uː l z æ n d k ə m j uː n ᵻ ɾ i ɡ ɹ uː p s k æ n v ɪ z ɪ t ð iː z f ɑːɹ m z æ n d l ɜː n ɐ b aʊ t ɡ ɹ iː n f ɑːɹ m ɪ ŋ æ n d ɛ n ɚ dʒ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 6.91,
-"peak": -5.3,
+"peak": -6.2,
 "level": -22.0,
-"head": -69.0,
-"tail": -85.4,
+"head": -68.5,
+"tail": -84.5,
 "floor": -84.5,
 "pause": 0.27,
-"click": 15.0,
+"click": 15.8,
 "blip": 0
 },
 {
@@ -3635,33 +3638,25 @@
 "key": "2793f2bd",
 "text": "Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou.",
 "ps": "ˌɪts ˈOpᵊnɪŋ sˈɛɹəmˌOni wʌz hˈɛld æt ðə ɡwɑŋdˈʊŋ əlˈɪmpɪk spˈɔɹts sˈɛntəɹ ɪn ɡwˌɑŋʤˈO .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Its opening ceremony was held at the Guangdong Olympic Sports Center in Guangzhou."
+"Its opening ceremony was held at the Guangdong Olympic Sports Centre in Guangzhou."
 ],
-"said": "ɪ t s oʊ p ə n ɪ ŋ s ɛ ɹ ɪ m oʊ n i w ʌ z h ɛ l d æ t ə ɡ w a ŋ d ʊ ŋ ɐ l ɪ m p ɪ k s p oːɹ t s ɛ n t ɚ ɪ n ɡ w a n dʒ aʊ",
-"diff": [
-[
-"spˈɔɹts",
-4,
-"s",
-"t",
--6.5
-]
-],
-"weak": 6.5,
+"said": "ɪ t s oʊ p ə n ɪ ŋ s ɛ ɹ ɪ m oʊ n i w ʌ z h ɛ l d æ t ð ə ɡ w a ŋ d ʊ ŋ ə l ɪ m p ɪ k s p oːɹ t s ɛ n t ɚ ɪ n ɡ w ɑː n dʒ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 4.98,
-"peak": -5.9,
-"level": -21.9,
-"head": -73.5,
-"tail": -84.8,
-"floor": -85.9,
-"pause": 0.22,
-"click": 28.6,
+"dur": 4.81,
+"peak": -7.4,
+"level": -22.0,
+"head": -65.8,
+"tail": -83.4,
+"floor": -82.8,
+"pause": 0.12,
+"click": 32.3,
 "blip": 0
 },
 {
@@ -4941,7 +4936,7 @@
 "key": "ec1c7ad9",
 "text": "Please give the flowers some water every morning.",
 "ps": "plˈiz ɡˈɪv ðə flˈWəɹz sˌʌm wˈɔTəɹ ˈɛvəɹi mˈɔɹnɪŋ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -4949,25 +4944,17 @@
 "Please give the flowers some water every morning."
 ],
 "said": "p l iː z ɡ ɪ v ð ə f l aʊ ɚ s ʌ m w ɑː ɾ ɚ ɛ v ɹ i m ɔːɹ n ɪ ŋ",
-"diff": [
-[
-"flˈWəɹz",
-4,
-"z",
-"-",
--7.0
-]
-],
-"weak": 7.0,
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.65,
-"peak": -8.0,
+"dur": 2.63,
+"peak": -6.3,
 "level": -21.8,
-"head": -65.4,
-"tail": -82.8,
-"floor": -93.7,
-"pause": 0.1,
-"click": 15.2,
+"head": -71.2,
+"tail": -84.4,
+"floor": -99.3,
+"pause": 0.08,
+"click": 14.3,
 "blip": 0
 },
 {
@@ -6038,6 +6025,9 @@
 "s:73ff7488": 2,
 "s:f9d9f785": 3,
 "s:1695d726": 1,
-"s:3d6be9b0": 7
+"s:3d6be9b0": 7,
+"s:d8e5e0a3": 1,
+"s:2793f2bd": "L0",
+"s:ec1c7ad9": "L0"
 }
 }

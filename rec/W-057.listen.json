@@ -201,7 +201,7 @@
 "key": "shell",
 "text": "shell.",
 "ps": "ʃˈɛl .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -209,26 +209,18 @@
 "Next word, shell.",
 "Next word, shell."
 ],
-"said": "ʃ aː l",
-"diff": [
-[
-"ʃˈɛl",
-1,
-"ɛ",
-"aː",
--4.4
-]
-],
-"weak": 4.4,
+"said": "ʃ ɛ l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.66,
-"peak": -4.8,
+"peak": -4.9,
 "level": -21.9,
 "head": -140.0,
 "tail": -85.9,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.1,
+"click": 12.0,
 "blip": 0
 },
 {
@@ -596,7 +588,7 @@
 "key": "shoe",
 "text": "shoe.",
 "ps": "ʃˈu .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -604,26 +596,18 @@
 "Next word. Shoe.",
 "Next word, shoe."
 ],
-"said": "s. y5",
-"diff": [
-[
-"ʃˈu",
-1,
-"u",
-"y5",
--4.1
-]
-],
-"weak": 4.1,
+"said": "ʃ uː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.65,
-"peak": -7.3,
-"level": -21.7,
+"peak": -7.2,
+"level": -21.5,
 "head": -140.0,
-"tail": -78.1,
+"tail": -78.3,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.6,
+"click": 11.3,
 "blip": 0
 },
 {
@@ -655,7 +639,7 @@
 "key": "shook",
 "text": "shook.",
 "ps": "ʃˈʊk .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -663,26 +647,18 @@
 "Next word. Shook.",
 "Next word, shook."
 ],
-"said": "ʃ a k",
-"diff": [
-[
-"ʃˈʊk",
-1,
-"ʊ",
-"a",
--6.4
-]
-],
-"weak": 6.4,
+"said": "ʃ ʊ k",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.65,
-"peak": -5.7,
+"peak": -5.3,
 "level": -21.8,
 "head": -140.0,
-"tail": -85.0,
+"tail": -85.4,
 "floor": -140.0,
 "pause": 0.07,
-"click": 16.6,
+"click": 17.0,
 "blip": 0
 },
 {
@@ -3795,9 +3771,6 @@
 }
 ],
 "alt": {
-"w:shot-put": 2,
-"w:shell": 5,
-"w:shoe": 3,
-"w:shook": 6
+"w:shot-put": 2
 }
 }

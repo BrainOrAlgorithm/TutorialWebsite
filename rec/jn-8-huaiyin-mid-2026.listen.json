@@ -5559,15 +5559,18 @@
 "asr": [
 "Yaming went to the Great Wall."
 ],
+"said": "j ɑː m ɪ ŋ w ɛ n t ə ð ə ɡ ɹ eɪ t w ɑː l",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.71,
-"peak": -7.9,
-"level": -21.9,
-"head": -51.6,
-"tail": -82.8,
+"dur": 1.65,
+"peak": -8.8,
+"level": -21.8,
+"head": -66.3,
+"tail": -81.9,
 "floor": -101.0,
 "pause": 0.02,
-"click": 14.1,
+"click": 15.3,
 "blip": 0
 },
 {
@@ -5954,6 +5957,7 @@
 "alt": {
 "s:cf1540ad": 7,
 "s:9e274b14": 4,
-"s:dfc02169": 1
+"s:dfc02169": 1,
+"s:ac9cb64d": "L0"
 }
 }

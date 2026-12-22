@@ -5514,15 +5514,18 @@
 "asr": [
 "It is big and modern."
 ],
+"said": "ɪ ɾ ɪ z b ɪ ɡ æ n d m ɑː d ɚ n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.45,
-"peak": -9.4,
+"peak": -9.7,
 "level": -21.9,
-"head": -63.5,
-"tail": -81.3,
-"floor": -101.2,
+"head": -64.2,
+"tail": -81.0,
+"floor": -101.1,
 "pause": 0.08,
-"click": 17.4,
+"click": 15.6,
 "blip": 0
 },
 {
@@ -5573,6 +5576,7 @@
 }
 ],
 "alt": {
-"s:2a7d5d5a": 5
+"s:2a7d5d5a": 5,
+"s:57cb34f8": 1
 }
 }

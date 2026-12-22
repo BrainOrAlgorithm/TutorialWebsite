@@ -219,23 +219,26 @@
 "key": "439d0cc8",
 "text": "For example, it's hard to memorize one zero nine two four four one five three.",
 "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪts hˈɑɹd tə mˈɛməɹˌIz wˈʌn zˈɪɹO nˈIn tˈu fˈɔɹ fˈɔɹ wˈʌn fˈIv θɹˈi .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.667,
 "asr": [
 "For example, it's hard to memorize 109244153.",
 "For example, it's hard to memorize 109244153."
 ],
+"said": "f ɜː ɹ ɛ ɡ z æ m p əl ɪ t s h ɑːɹ d t ə m ɛ m ɚ ɹ aɪ z w ʌ n z ɪ ɹ oʊ n aɪ n t uː f oːɹ f oʊ w ʌ n f aɪ v θ ɹ i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 4.92,
-"peak": -6.2,
-"level": -21.9,
+"peak": -6.1,
+"level": -21.8,
 "head": -58.8,
-"tail": -84.6,
-"floor": -82.7,
+"tail": -84.7,
+"floor": -83.0,
 "pause": 0.32,
-"click": 24.6,
+"click": 20.0,
 "blip": 0
 },
 {
@@ -2699,15 +2702,18 @@
 "asr": [
 "B. Why do you like him?"
 ],
+"said": "b iː w aɪ d ʉ j uː l aɪ k h ɪ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.46,
-"peak": -6.9,
-"level": -21.8,
-"head": -57.6,
-"tail": -83.8,
-"floor": -101.2,
-"pause": 0.05,
-"click": 14.4,
+"dur": 1.56,
+"peak": -6.5,
+"level": -21.9,
+"head": -60.3,
+"tail": -81.7,
+"floor": -108.9,
+"pause": 0.12,
+"click": 14.8,
 "blip": 0
 },
 {
@@ -5756,6 +5762,8 @@
 }
 ],
 "alt": {
-"s:8cabc972": 2
+"s:8cabc972": 2,
+"s:439d0cc8": 1,
+"s:d3022931": "L0"
 }
 }

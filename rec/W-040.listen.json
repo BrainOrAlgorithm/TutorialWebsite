@@ -1100,18 +1100,21 @@
 "by": "both",
 "near": 0.0,
 "asr": [
-"Next word, make a lantern.",
+"Next word. Make a lantern.",
 "Next word, make a lantern."
 ],
+"said": "m eɪ k ɐ l æ n t ɚ n",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.03,
-"peak": -6.6,
-"level": -22.0,
+"dur": 1.05,
+"peak": -6.4,
+"level": -21.9,
 "head": -140.0,
-"tail": -84.1,
-"floor": -139.3,
+"tail": -84.4,
+"floor": -136.2,
 "pause": 0.01,
-"click": 10.6,
+"click": 9.7,
 "blip": 0
 },
 {
@@ -4149,6 +4152,7 @@
 }
 ],
 "alt": {
-"w:make-sense": 3
+"w:make-sense": 3,
+"w:make-a-lantern": "L0"
 }
 }

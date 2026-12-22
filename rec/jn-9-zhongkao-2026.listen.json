@@ -2715,33 +2715,25 @@
 "key": "df010514",
 "text": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
 "ps": "mˈɪz lˈi : ʃˈʊɹ . jˌu kæn tɹˈI ðɪs smˈɑɹt bˈʊk bˈɑɹəwɪŋ ænd ɹᵻtˈɜɹnɪŋ sˈɪstəm .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Ms. Lee, sure, you can try this smart book borrowing and returning system."
 ],
-"said": "m ɪ z l i ʃ uː j uː k ə n t ɹ aɪ ð ɪ s s m ɑːɹ t b ʊ k b ɑːɹ ɹ oʊ ɪ ŋ æ n d ɹ ᵻ t ɜː n ɪ ŋ s ɪ s t ə m",
-"diff": [
-[
-"bˈɑɹəwɪŋ",
-3,
-"ə",
-"oʊ",
--4.4
-]
-],
-"weak": 4.4,
+"said": "m ɪ z l iː ʃ uː j uː k ə n t ɹ aɪ ð ɪ s s m ɑːɹ t b ʊ k b ɑːɹ ɹ oʊ ɪ ŋ æ n d ɹ ᵻ t ɜː n ɪ ŋ s ɪ s t ə m",
+"diff": [],
+"weak": 4.0,
 "bad": [],
-"dur": 4.56,
+"dur": 4.58,
 "peak": -6.1,
-"level": -21.9,
-"head": -62.8,
-"tail": -84.6,
-"floor": -86.2,
-"pause": 0.42,
-"click": 32.8,
+"level": -22.0,
+"head": -65.7,
+"tail": -84.7,
+"floor": -86.7,
+"pause": 0.21,
+"click": 22.3,
 "blip": 0
 },
 {
@@ -2963,15 +2955,18 @@
 "asr": [
 "Being alone doesn't mean being lonely."
 ],
+"said": "b iː ɪ ŋ ɐ l oʊ n d ʌ z ə n t m iː n b iː ɪ ŋ l oʊ n l i",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 2.05,
-"peak": -6.8,
-"level": -22.0,
-"head": -66.4,
-"tail": -84.0,
-"floor": -99.0,
+"peak": -7.5,
+"level": -22.1,
+"head": -65.6,
+"tail": -83.1,
+"floor": -99.1,
 "pause": 0.01,
-"click": 17.6,
+"click": 16.3,
 "blip": 0
 },
 {
@@ -5916,6 +5911,7 @@
 "s:18621aa1": 1,
 "s:dd32d9c8": 1,
 "s:2d83d3f9": 1,
-"s:df010514": 5
+"s:df010514": "L0",
+"s:63c04f98": 1
 }
 }

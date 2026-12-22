@@ -2396,15 +2396,18 @@
 "Next word. Run on.",
 "Next word, run on."
 ],
+"said": "ɹ ʌ n ɑː n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.84,
-"peak": -6.2,
-"level": -21.7,
+"peak": -6.6,
+"level": -21.8,
 "head": -140.0,
-"tail": -98.6,
+"tail": -98.2,
 "floor": -140.0,
 "pause": 0.01,
-"click": 12.9,
+"click": 15.3,
 "blip": 0
 },
 {
@@ -3900,6 +3903,7 @@
 }
 ],
 "alt": {
-"w:sadder": 2
+"w:sadder": 2,
+"w:run-on": 1
 }
 }

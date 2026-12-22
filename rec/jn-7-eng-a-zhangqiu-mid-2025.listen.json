@@ -2525,24 +2525,27 @@
 {
 "kind": "s",
 "key": "7f9ee52d",
-"text": "Healthy school lunch Tony has lunch at school.",
-"ps": "hˈɛlθi skˈul lˈʌnʧ tˈOni hæz lˈʌnʧ æt skˈul .",
+"text": "Healthy school lunch. Tony has lunch at school.",
+"ps": "hˈɛlθi skˈul lˈʌnʧ . tˈOni hæz lˈʌnʧ æt skˈul .",
 "ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
-"Healthy School Lunch Tony has lunch at school."
+"Healthy School Lunch. Tony has lunch at school."
 ],
+"said": "h ɛ l θ i s k uː l l ʌ n tʃ t oʊ n i h æ z l ʌ n tʃ æ t s k uː l",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.59,
-"peak": -4.3,
+"dur": 2.99,
+"peak": -5.6,
 "level": -21.9,
-"head": -68.4,
-"tail": -86.4,
-"floor": -98.2,
-"pause": 0.04,
-"click": 17.2,
+"head": -61.3,
+"tail": -85.2,
+"floor": -93.4,
+"pause": 0.3,
+"click": 15.6,
 "blip": 0
 },
 {
@@ -2617,8 +2620,8 @@
 {
 "kind": "s",
 "key": "76f22376",
-"text": "A big farm It's a big farm.",
-"ps": "ɐ bˈɪɡ fˈɑɹm ˌɪts ɐ bˈɪɡ fˈɑɹm .",
+"text": "A big farm. It's a big farm.",
+"ps": "ɐ bˈɪɡ fˈɑɹm . ˌɪts ɐ bˈɪɡ fˈɑɹm .",
 "ok": true,
 "heard": true,
 "by": "small",
@@ -2626,15 +2629,18 @@
 "asr": [
 "A big farm, it's a big farm."
 ],
+"said": "ɐ b ɪ ɡ f ɑːɹ m ɪ t s ɐ b ɪ ɡ f ɑːɹ m",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.77,
-"peak": -6.3,
-"level": -21.9,
-"head": -63.9,
-"tail": -84.4,
-"floor": -101.0,
-"pause": 0.01,
-"click": 14.6,
+"dur": 1.94,
+"peak": -6.9,
+"level": -22.0,
+"head": -62.7,
+"tail": -83.9,
+"floor": -100.7,
+"pause": 0.12,
+"click": 12.7,
 "blip": 0
 },
 {
@@ -3787,15 +3793,18 @@
 "asr": [
 "My name is Wang Hua."
 ],
+"said": "m aɪ n eɪ m ɪ z w a ŋ k w a",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.51,
 "peak": -8.9,
-"level": -22.0,
-"head": -58.6,
+"level": -22.1,
+"head": -62.3,
 "tail": -81.8,
 "floor": -101.2,
 "pause": 0.01,
-"click": 16.8,
+"click": 19.7,
 "blip": 0
 },
 {
@@ -5423,6 +5432,7 @@
 }
 ],
 "alt": {
-"s:e1ea4d2d": 1
+"s:e1ea4d2d": 1,
+"s:fe78e1b7": 3
 }
 }

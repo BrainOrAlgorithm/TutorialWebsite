@@ -239,34 +239,25 @@
 "key": "14d690d5",
 "text": "Mike: Look!",
 "ps": "mˈIk : lˈʊk !",
-"ok": false,
+"ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"Mike's look.",
 "Mike, look."
 ],
-"said": "m aɪ k s l ʊ k",
-"diff": [
-[
-"mˈIk",
-2,
-"+",
-"s",
--0.3
-]
-],
-"weak": 0.3,
+"said": "m aɪ k l ʌ k",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.05,
-"peak": -9.2,
-"level": -22.0,
-"head": -69.2,
-"tail": -81.5,
+"dur": 1.02,
+"peak": -7.8,
+"level": -21.7,
+"head": -58.9,
+"tail": -82.9,
 "floor": -101.8,
-"pause": 0.06,
-"click": 13.2,
+"pause": 0.07,
+"click": 13.7,
 "blip": 0
 },
 {
@@ -5227,8 +5218,8 @@
 "alt": {
 "s:f06c786d": 1,
 "s:97839f99": 5,
-"s:14d690d5": 8,
 "s:4e6baa30": 7,
-"s:e46461d8": 6
+"s:e46461d8": 6,
+"s:14d690d5": "L0"
 }
 }

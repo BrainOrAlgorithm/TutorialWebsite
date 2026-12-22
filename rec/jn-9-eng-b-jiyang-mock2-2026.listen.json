@@ -271,15 +271,18 @@
 "asr": [
 "Put it into a bottle with olive oil."
 ],
+"said": "p ʊ ɾ ɪ ɾ ɪ n t uː ɐ b ɑː ɾ əl w ɪ ð ɑː l ɪ v oɪ l",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.97,
-"peak": -4.9,
-"level": -22.0,
-"head": -65.9,
-"tail": -85.8,
-"floor": -100.4,
+"peak": -5.3,
+"level": -21.9,
+"head": -65.8,
+"tail": -85.4,
+"floor": -99.1,
 "pause": 0.05,
-"click": 19.2,
+"click": 17.8,
 "blip": 0
 },
 {
@@ -5845,6 +5848,7 @@
 "s:274d7fad": 1,
 "s:336916f8": 8,
 "s:2d53e0e5": 3,
+"s:9057d245": 4,
 "s:a4a903fd": 8
 }
 }

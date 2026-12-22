@@ -4607,18 +4607,18 @@
 "asr": [
 "I went there by plane."
 ],
-"said": "aɪ w ɛ n t ð ɛɹ b aɪ p l eɪ n d",
+"said": "aɪ w ɛ n t ð ɛɹ b aɪ p l eɪ n",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 1.41,
-"peak": -7.2,
+"dur": 1.31,
+"peak": -6.1,
 "level": -21.9,
-"head": -57.1,
-"tail": -83.5,
-"floor": -101.3,
-"pause": 0.02,
-"click": 17.8,
+"head": -63.3,
+"tail": -84.7,
+"floor": -101.4,
+"pause": 0.03,
+"click": 16.1,
 "blip": 0
 },
 {
@@ -5133,6 +5133,6 @@
 "alt": {
 "s:2497e3f2": 3,
 "s:7cbce8ab": 1,
-"s:4e89df07": 2
+"s:4e89df07": "L0"
 }
 }

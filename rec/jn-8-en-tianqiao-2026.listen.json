@@ -193,7 +193,7 @@
 "key": "506ac669",
 "text": "First aid: 33.90%.",
 "ps": "fˈɜɹst ˈAd : θˈɜɹTi θɹˈi pYnt nˈIn pəɹsˈɛnt .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -203,9 +203,7 @@
 "said": "f ɜː s t eɪ d θ ɜː ɾ i θ ɹ iː p oɪ n t n aɪ n p ɚ s ɛ n t",
 "diff": [],
 "weak": 0,
-"bad": [
-"length"
-],
+"bad": [],
 "dur": 2.67,
 "peak": -6.2,
 "level": -22.0,

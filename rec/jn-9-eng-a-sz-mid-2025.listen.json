@@ -3143,41 +3143,25 @@
 "key": "6fa8c409",
 "text": "\"See this?\"",
 "ps": "“ sˈi ðˈɪs ? ”",
-"ok": false,
+"ok": true,
 "heard": true,
-"by": "medium",
+"by": "small",
 "near": 0.0,
 "asr": [
-"I see this.",
 "See this."
 ],
-"said": "a s iː ð a s",
-"diff": [
-[
-"ðˈɪs",
-1,
-"ɪ",
-"a",
--5.5
-],
-[
-"^",
-0,
-"+",
-"a",
--0.7
-]
-],
-"weak": 6.2,
+"said": "s iː ð ɪ s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 0.91,
-"peak": -7.0,
-"level": -21.9,
-"head": -62.1,
-"tail": -83.7,
+"dur": 0.83,
+"peak": -4.7,
+"level": -22.0,
+"head": -61.4,
+"tail": -86.0,
 "floor": -102.4,
 "pause": 0.01,
-"click": 7.0,
+"click": 12.8,
 "blip": 0
 },
 {
@@ -3695,34 +3679,26 @@
 "key": "3b50a583",
 "text": "It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou.",
 "ps": "ˌɪt ɪz sˈɛd ðæt ˈɛmpəɹəɹ ʧjˌɛnlˈʊŋ ʌv ðə ʧˈiŋ dˈInəsti wˈʌns vˈɪzɪTᵻd ʃˌɜɹfˈəŋ mˈWntᵊn dˈʊɹɪŋ hɪz vˈɪzət tə hæŋʤˈO .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.037,
 "asr": [
-"It is said that Emperor Qianlong of the Qing Dynasty once visited Surefeng Mountain during his visit to Hangzhou.",
-"It is said that Emperor Qianlong of the Qing Dynasty once visited Shifang Mountain during his visit to Hangzhou."
+"It is said that Emperor Qianlong of the Qing Dynasty once visited Surefang Mountain during his visit to Hangzhou.",
+"It is said that Emperor Qianlong of the Qing dynasty once visited Shifang Mountain during his visit to Hangzhou."
 ],
-"said": "ɪ ɾ ɪ z s ɛ d ð æ t ɛ m p ɹ ɚ tʃ æ n l ʊ ŋ ʌ v ð ə tʃ iː ŋ d aɪ n ə s t i w ʌ n s v ɪ z ɪ ɾ ᵻ d ʃ ɜː f ʌ ŋ m aʊ n t ə n d ɜː ɹ ɪ ŋ h ɪ z v ɪ z ɪ t t ə h æ ŋ dʒ oʊ",
-"diff": [
-[
-"ʧjˌɛnlˈʊŋ",
-1,
-"j",
-"æ",
--6.6
-]
-],
-"weak": 6.6,
+"said": "ɪ ɾ ɪ z s ɛ d ð æ t ɛ m p ɹ ɚ tʃ æ n l ʊ ŋ ʌ v ð ə tʃ iː ŋ d aɪ n ə s t i w ʌ n s v ɪ z ɪ ɾ ᵻ d ʃ ɜː f ʌ ŋ m aʊ n t ə n d ɜː ɹ ɪ ŋ h ɪ z v ɪ z ɪ t ə h æ ŋ dʒ oʊ",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 6.86,
-"peak": -5.7,
+"dur": 6.72,
+"peak": -6.2,
 "level": -22.0,
-"head": -68.7,
-"tail": -85.1,
-"floor": -82.5,
-"pause": 0.43,
-"click": 15.2,
+"head": -64.0,
+"tail": -84.5,
+"floor": -79.5,
+"pause": 0.15,
+"click": 16.2,
 "blip": 0
 },
 {
@@ -5980,8 +5956,8 @@
 "s:99d849b9": 1,
 "s:2a5edcc5": 5,
 "s:8430e00f": 2,
-"s:6fa8c409": 1,
-"s:3b50a583": 6,
-"s:a8fdf219": 3
+"s:a8fdf219": 3,
+"s:6fa8c409": "L0",
+"s:3b50a583": "L0"
 }
 }

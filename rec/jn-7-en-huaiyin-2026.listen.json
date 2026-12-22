@@ -52,7 +52,7 @@
 "key": "0aaa3456",
 "text": "Cost: $3.50 a time.",
 "ps": "kˈɔst :  θɹˈi dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -62,9 +62,7 @@
 "said": "k ɑː s t θ ɹ iː d ɑː l ɚ z æ n d f ɪ f t i s ɛ n s ɐ t aɪ m",
 "diff": [],
 "weak": 0,
-"bad": [
-"length"
-],
+"bad": [],
 "dur": 2.65,
 "peak": -4.6,
 "level": -22.0,
@@ -195,7 +193,7 @@
 "key": "33b781aa",
 "text": "Cost: $7.50 a time.",
 "ps": "kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
@@ -205,9 +203,7 @@
 "said": "k ɑː s t s ɛ v ə n d ɑː l ɚ z æ n d f ɪ f t i s ɛ n t s ɐ t aɪ m",
 "diff": [],
 "weak": 0,
-"bad": [
-"length"
-],
+"bad": [],
 "dur": 2.9,
 "peak": -5.6,
 "level": -22.0,

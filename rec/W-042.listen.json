@@ -2249,15 +2249,18 @@
 "Next word. More of A than B.",
 "Next word. More of A than B."
 ],
+"said": "m oːɹ ɹ ʌ v eɪ ð ə n b iː",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 1.22,
+"dur": 1.23,
 "peak": -7.0,
 "level": -21.9,
 "head": -140.0,
 "tail": -83.7,
-"floor": -115.2,
+"floor": -115.3,
 "pause": 0.01,
-"click": 16.0,
+"click": 14.8,
 "blip": 0
 },
 {
@@ -3685,6 +3688,7 @@
 ],
 "alt": {
 "w:minds": 1,
-"w:mountain-top": 1
+"w:mountain-top": 1,
+"w:more-of-a-than-b~9a8ae5bb": 3
 }
 }

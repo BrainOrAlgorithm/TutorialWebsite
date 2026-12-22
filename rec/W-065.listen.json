@@ -54,7 +54,7 @@
 "key": "the",
 "text": "the.",
 "ps": "ðˈʌ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -62,26 +62,18 @@
 "Next word, the.",
 "Next word, the."
 ],
-"said": "ð ɑː",
-"diff": [
-[
-"ðˈʌ",
-1,
-"ʌ",
-"ɑː",
--6.1
-]
-],
-"weak": 6.1,
+"said": "ð ʌ",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.58,
-"peak": -7.7,
-"level": -21.9,
+"peak": -7.4,
+"level": -21.6,
 "head": -140.0,
-"tail": -77.6,
+"tail": -83.4,
 "floor": -140.0,
 "pause": 0.01,
-"click": 17.6,
+"click": 18.3,
 "blip": 0
 },
 {
@@ -3907,15 +3899,18 @@
 "Next word, the way we learn.",
 "Next word. The way we learn."
 ],
+"said": "ð ə w eɪ w iː l ɜː n",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 1.04,
-"peak": -8.5,
-"level": -21.9,
+"peak": -8.7,
+"level": -21.7,
 "head": -140.0,
-"tail": -82.1,
+"tail": -82.0,
 "floor": -140.0,
 "pause": 0.01,
-"click": 11.1,
+"click": 11.8,
 "blip": 0
 },
 {
@@ -4359,6 +4354,6 @@
 ],
 "alt": {
 "w:the-yangtze-river~699127ec": 3,
-"w:the": 7
+"w:the-way-we-learn": 2
 }
 }

@@ -2154,7 +2154,7 @@
 "key": "putonghua~97682ee2",
 "text": "Putonghua.",
 "ps": "pˌutˌɔŋhwˈɑ .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "both",
 "near": 0.0,
@@ -2162,26 +2162,18 @@
 "Next word, Putonghua.",
 "Next word, Putonghua."
 ],
-"said": "ph u5 th a5 ŋ w ɑ5",
-"diff": [
-[
-"pˌutˌɔŋhwˈɑ",
-7,
-"ɑ",
-"ɑ5",
--6.6
-]
-],
-"weak": 6.6,
+"said": "p uː t ɔ ŋ w ɑː",
+"diff": [],
+"weak": 0,
 "bad": [],
 "dur": 0.85,
-"peak": -7.7,
+"peak": -8.1,
 "level": -21.9,
 "head": -140.0,
-"tail": -83.1,
+"tail": -82.6,
 "floor": -140.0,
 "pause": 0.01,
-"click": 15.0,
+"click": 14.4,
 "blip": 0
 },
 {
@@ -3708,7 +3700,6 @@
 ],
 "alt": {
 "w:put-yourself-in-others-shoes~d0c68c66": 1,
-"w:putonghua~97682ee2": 1,
 "w:qianfo-mountain~8c9bb936": 7
 }
 }
