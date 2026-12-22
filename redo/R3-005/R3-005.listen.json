@@ -1,0 +1,67 @@
+{
+"id": "R3-005",
+"clips": [
+{
+"kind": "w",
+"key": "reject",
+"text": "reject.",
+"ps": "ɹəʤˈɛkt .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Reject.",
+"Next word. Reject."
+],
+"said": "ɹ ᵻ dʒ ɛ k t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.76,
+"peak": -6.8,
+"level": -21.9,
+"head": -140.0,
+"tail": -83.9,
+"floor": -140.0,
+"pause": 0.04,
+"click": 13.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "013ff2fc",
+"text": "A panda is eating bamboo.",
+"ps": "ɐ pˈændə ɪz ˈiTɪŋ bˌæmbˈu .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A panda is eating bamboo."
+],
+"said": "ɐ p æ n d ɚ ɹ ɪ z iː ɾ ɪ ŋ b æ m b uː",
+"diff": [
+[
+"pˈændə",
+4,
+"+",
+"ɹ",
+-0.1
+]
+],
+"weak": 0.1,
+"bad": [],
+"dur": 1.65,
+"peak": -4.1,
+"level": -21.9,
+"head": -67.6,
+"tail": -86.6,
+"floor": -100.3,
+"pause": 0.03,
+"click": 17.3,
+"blip": 0
+}
+],
+"alt": {}
+}

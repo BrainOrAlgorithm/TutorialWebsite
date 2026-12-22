@@ -1,0 +1,24 @@
+{
+ "id": "R3-005",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "reject",
+   "pos": "",
+   "key": "reject",
+   "text": "reject.",
+   "ps": "ɹəʤˈɛkt .",
+   "file": "audio/w/reject.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A panda is eating bamboo.",
+   "key": "013ff2fc",
+   "text": "A panda is eating bamboo.",
+   "file": "audio/s/R3-005/013ff2fc.opus",
+   "ps": "ɐ pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  }
+ ]
+}
