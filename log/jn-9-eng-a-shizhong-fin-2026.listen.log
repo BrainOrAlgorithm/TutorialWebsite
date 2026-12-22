@@ -1,0 +1,11 @@
+jn-9-eng-a-shizhong-fin-2026: 267 clips, 259 pass at once
+  seed 1: 8 tried, 1 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-9-eng-a-shizhong-fin-2026: clips 267 first 259 other seed 2 left 6
+LEFT s 27d5e43b | To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday. | To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday. / To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday. | 0.226 []
+LEFT s 5622c989 | Performers wore colorful Tang-style costumes and showed how to play Buda Ball. | Performers wore colorful Tang-style costumes and showed how to play Buddha Ball. / performers wore colorful Tang-style costumes and showed how to play Buddha ball. | 0.018 []
+LEFT s 87d73f48 | Wang Zhenfang, one of the youngest official inheritors of Buda Ball, watched with pride. | Wang Jinfang, one of the youngest official inheritors of Budabol, watched with pride. / Wang Jinfang, one of the youngest official inheritors of Buda Ball, watched with pride. | 0.033 []
+LEFT s 880974f3 | At that time, few people knew Buda Ball. | At that time, few people knew Buddha Ball. / At that time, few people knew Buddha Ball. | 0.04 []
+LEFT s 08f4a3cc | She believes Buda Ball will belong to everyone one day. | She believes Bouda Ball will belong to everyone one day. / She believes Buddha Ball will belong to everyone one day. | 0.026 []
+LEFT s f6d39415 | I picked it because it felt like me: common and easily forgotten. | I picked it because it felt like me, common and easily forgot. / I picked it because it felt like me, common and easily forgot. | 0.024 []
