@@ -1,0 +1,7 @@
+W-047: 149 clips, 147 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-047: clips 149 first 147 other seed 0 left 2
+LEFT w pe~2c0000fe | PE. | Next word, P. / Next word, P. | 0.333 []
+LEFT w pe-class~4e5c4e4a | PE class. | Next word, PE class. / Next word, P-Class. | 0.0 []
