@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2198.27it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 35529.33it/s]
+R-026: 16 clips, 11 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-026: clips 16 first 11 other seed 2 left 2
+LEFT s b4630308 | He finds his keys are not in his schoolbag. | He finds his keys are not in a school bag. / He finds his keys are not in a school bag. | h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n ɐ s k uː l b æ ɡ | [('hɪz', 0, 'h', 'n', -10.8)] 0.1 []
+LEFT s df010514 | Ms. Li: Sure. You can try this smart book borrowing and returning system. | Ms. Lee, sure, you can try this smart book borrowing and returning system. | m ɪ z l i ʃ uː j uː k ə n t ɹ aɪ ð ɪ s s m ɑːɹ t b ʊ k b ɑːɹ ɹ oʊ ɪ ŋ æ n d ɹ ᵻ t ɜː n ɪ ŋ s ɪ s t ə m | [('bˈɑɹəwɪŋ', 3, 'ə', 'oʊ', -4.4)] 0.0 []

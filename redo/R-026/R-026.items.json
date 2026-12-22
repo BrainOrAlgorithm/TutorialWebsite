@@ -1,0 +1,150 @@
+{
+ "id": "R-026",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "cotton",
+   "pos": "",
+   "key": "cotton",
+   "text": "cotton.",
+   "ps": "kˈɑtᵊn .",
+   "file": "audio/w/cotton.opus"
+  },
+  {
+   "kind": "w",
+   "w": "near",
+   "pos": "adj.",
+   "key": "near",
+   "text": "near.",
+   "ps": "nˈɪɹ .",
+   "file": "audio/w/near.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go up",
+   "pos": "",
+   "key": "go-up",
+   "text": "go up.",
+   "ps": "ɡˌO ˈʌp .",
+   "file": "audio/w/go-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "erhu",
+   "pos": "n.",
+   "key": "erhu",
+   "text": "erhu.",
+   "ps": "əɹhˈu .",
+   "file": "audio/w/erhu.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He finds his keys are not in his schoolbag.",
+   "key": "b4630308",
+   "text": "He finds his keys are not in his schoolbag.",
+   "file": "audio/s/R-026/b4630308.opus",
+   "ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hɪz skˈulbæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children are drawing, and their mother is helping them.",
+   "key": "0576158c",
+   "text": "The children are drawing, and their mother is helping them.",
+   "file": "audio/s/R-026/0576158c.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ɑɹ dɹˈɔɪŋ , ænd ðɛɹ mˈʌðəɹ ɪz hˈɛlpɪŋ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "key": "df010514",
+   "text": "Ms. Li: Sure. You can try this smart book borrowing and returning system.",
+   "file": "audio/s/R-026/df010514.opus",
+   "ps": "mˈɪz lˈi : ʃˈʊɹ . jˌu kæn tɹˈI ðɪs smˈɑɹt bˈʊk bˈɑɹəwɪŋ ænd ɹᵻtˈɜɹnɪŋ sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A dandelion has several special features.",
+   "key": "2ddc34fa",
+   "text": "A dandelion has several special features.",
+   "file": "audio/s/R-026/2ddc34fa.opus",
+   "ps": "ɐ dˈændəlˌIən hæz sˈɛvəɹəl spˈɛʃᵊl fˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Luckily, my son used a new app to restore (恢复) and improve some of the old photos.",
+   "key": "cf7be165",
+   "text": "Luckily, my son used a new app to restore and improve some of the old photos.",
+   "file": "audio/s/R-026/cf7be165.opus",
+   "ps": "lˈʌkəli , mI sˈʌn jˈuzd ɐ nˈu ˈæp tə ɹəstˈɔɹ ænd ɪmpɹˈuv sˌʌm ʌv ði ˈOld fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They even avoid having their photos taken by others.",
+   "key": "1fb3e229",
+   "text": "They even avoid having their photos taken by others.",
+   "file": "audio/s/R-026/1fb3e229.opus",
+   "ps": "ðˌA ˈivən əvˈYd hˈævɪŋ ðɛɹ fˈOTˌOz tˈAkən bI ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dialogue · Grandma's Old Days",
+   "key": "05cc4760",
+   "text": "Dialogue. Grandma's Old Days.",
+   "file": "audio/s/R-026/05cc4760.opus",
+   "ps": "dˈIəlˌɔɡ . ɡɹˈændmˌɑz ˈOld dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If young people have a high sense of responsibility, their parents are certainly glad to see them do what they like to.",
+   "key": "d9db213c",
+   "text": "If young people have a high sense of responsibility, their parents are certainly glad to see them do what they like to.",
+   "file": "audio/s/R-026/d9db213c.opus",
+   "ps": "ˌɪf jˈʌŋ pˈipᵊl hæv ɐ hˈI sˈɛns ʌv ɹəspˌɑnsəbˈɪləTi , ðɛɹ pˈɛɹᵊnts ɑɹ sˈɜɹtᵊnli ɡlˈæd tə sˈi ðˌɛm dˈu wˌʌt ðA lˈIk tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most of them said that in their experiences, they were influenced by the scared voice and faces of those who met snakes, but weren't bitten by snakes.",
+   "key": "d7c93188",
+   "text": "Most of them said that in their experiences, they were influenced by the scared voice and faces of those who met snakes, but weren't bitten by snakes.",
+   "file": "audio/s/R-026/d7c93188.opus",
+   "ps": "mˈOst ʌv ðˌɛm sˈɛd ðæt ɪn ðɛɹ ɪkspˈɪɹiənsᵻz , ðA wɜɹ ˈɪnflʊənst bI ðə skˈɛɹd vˈYs ænd fˈAsᵻz ʌv ðOz hˌu mˈɛt snˈAks , bˌʌt wˌɜɹnt bˈɪtᵊn bI snˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Mom!",
+   "key": "5fe64b4b",
+   "text": "\"Mom!",
+   "file": "audio/s/R-026/5fe64b4b.opus",
+   "ps": "“ mˈɑm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Earlier research found that these canals help move air and food to the lotus plant's underwater parts while helping the plant stay in the mud.",
+   "key": "e61d9f7f",
+   "text": "Earlier research found that these canals help move air and food to the lotus plant's underwater parts while helping the plant stay in the mud.",
+   "file": "audio/s/R-026/e61d9f7f.opus",
+   "ps": "ˈɜɹliəɹ ɹˈisˌɜɹʧ fˈWnd ðæt ðiz kənˈælz hˈɛlp mˈuv ˈɛɹ ænd fˈud tə ðə lˈOTəs plˈænts ˌʌndəɹwˈɔTəɹ pˈɑɹts wˌIl hˈɛlpɪŋ ðə plˈænt stˈA ɪn ðə mˈʌd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I learnt the skill quickly!",
+   "key": "9b9dd22f",
+   "text": "I learnt the skill quickly!",
+   "file": "audio/s/R-026/9b9dd22f.opus",
+   "ps": "ˌI lˈɜɹnt ðə skˈɪl kwˈɪkli !"
+  }
+ ]
+}
