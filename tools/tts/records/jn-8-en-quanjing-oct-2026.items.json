@@ -4841,6 +4841,672 @@
    "file": "audio/w/share-with-sb~44523c99.mp3"
   },
   {
+   "kind": "w",
+   "w": "how",
+   "pos": "adv.",
+   "key": "how",
+   "text": "how.",
+   "ps": "hˌW .",
+   "file": "audio/w/how.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "what",
+   "pos": "pron.",
+   "key": "what",
+   "text": "what.",
+   "ps": "wˌʌt .",
+   "file": "audio/w/what.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "when",
+   "pos": "adv.",
+   "key": "when",
+   "text": "when.",
+   "ps": "wˌɛn .",
+   "file": "audio/w/when.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "where",
+   "pos": "adv.",
+   "key": "where",
+   "text": "where.",
+   "ps": "wˌɛɹ .",
+   "file": "audio/w/where.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "between",
+   "pos": "prep.",
+   "key": "between",
+   "text": "between.",
+   "ps": "bətwˈin .",
+   "file": "audio/w/between.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "across",
+   "pos": "prep.",
+   "key": "across",
+   "text": "across.",
+   "ps": "əkɹˈɔs .",
+   "file": "audio/w/across.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "behind",
+   "pos": "prep.",
+   "key": "behind",
+   "text": "behind.",
+   "ps": "bəhˈInd .",
+   "file": "audio/w/behind.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "smaller",
+   "pos": "adj.",
+   "key": "smaller",
+   "text": "smaller.",
+   "ps": "smˈɔləɹ .",
+   "file": "audio/w/smaller.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bigger",
+   "pos": "adj.",
+   "key": "bigger",
+   "text": "bigger.",
+   "ps": "bˈɪɡəɹ .",
+   "file": "audio/w/bigger.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "taller",
+   "pos": "adj.",
+   "key": "taller",
+   "text": "taller.",
+   "ps": "tˈɔləɹ .",
+   "file": "audio/w/taller.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "greener",
+   "pos": "adj.",
+   "key": "greener",
+   "text": "greener.",
+   "ps": "ɡɹˈinəɹ .",
+   "file": "audio/w/greener.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ɪf .",
+   "file": "audio/w/if.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "before",
+   "pos": "conj.",
+   "key": "before",
+   "text": "before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "laugh at",
+   "pos": "v. phr.",
+   "key": "laugh-at",
+   "text": "laugh at.",
+   "ps": "lˈæf æt .",
+   "file": "audio/w/laugh-at.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take away",
+   "pos": "v. phr.",
+   "key": "take-away",
+   "text": "take away.",
+   "ps": "tˈAk əwˈA .",
+   "file": "audio/w/take-away.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cut down",
+   "pos": "v. phr.",
+   "key": "cut-down",
+   "text": "cut down.",
+   "ps": "kˈʌt dˌWn .",
+   "file": "audio/w/cut-down.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "care for",
+   "pos": "v. phr.",
+   "key": "care-for",
+   "text": "care for.",
+   "ps": "kˈɛɹ fɔɹ .",
+   "file": "audio/w/care-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "quickly",
+   "pos": "adv.",
+   "key": "quickly",
+   "text": "quickly.",
+   "ps": "kwˈɪkli .",
+   "file": "audio/w/quickly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "quietly",
+   "pos": "adv.",
+   "key": "quietly",
+   "text": "quietly.",
+   "ps": "kwˈIətli .",
+   "file": "audio/w/quietly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "happily",
+   "pos": "adv.",
+   "key": "happily",
+   "text": "happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "days",
+   "pos": "n.",
+   "key": "days",
+   "text": "days.",
+   "ps": "dˈAz .",
+   "file": "audio/w/days.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "weeks",
+   "pos": "n.",
+   "key": "weeks",
+   "text": "weeks.",
+   "ps": "wˈiks .",
+   "file": "audio/w/weeks.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "months",
+   "pos": "n.",
+   "key": "months",
+   "text": "months.",
+   "ps": "mˈʌnθs .",
+   "file": "audio/w/months.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "years",
+   "pos": "n.",
+   "key": "years",
+   "text": "years.",
+   "ps": "jˈɪɹz .",
+   "file": "audio/w/years.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Anything",
+   "pos": "pron.",
+   "key": "anything~023e8617",
+   "text": "Anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything~023e8617.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Something",
+   "pos": "pron.",
+   "key": "something~4a1c720b",
+   "text": "Something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something~4a1c720b.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Nothing",
+   "pos": "pron.",
+   "key": "nothing~2cea492a",
+   "text": "Nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing~2cea492a.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Everything",
+   "pos": "pron.",
+   "key": "everything~f0408340",
+   "text": "Everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything~f0408340.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "surprised",
+   "pos": "adj.",
+   "key": "surprised",
+   "text": "surprised.",
+   "ps": "səɹpɹˈIzd .",
+   "file": "audio/w/surprised.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "upset",
+   "pos": "adj.",
+   "key": "upset",
+   "text": "upset.",
+   "ps": "ˌʌpsˈɛt .",
+   "file": "audio/w/upset.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "relaxed",
+   "pos": "adj.",
+   "key": "relaxed",
+   "text": "relaxed.",
+   "ps": "ɹəlˈækst .",
+   "file": "audio/w/relaxed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "interested",
+   "pos": "adj.",
+   "key": "interested",
+   "text": "interested.",
+   "ps": "ˈɪntɹəstᵻd .",
+   "file": "audio/w/interested.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "decide",
+   "pos": "v.",
+   "key": "decide",
+   "text": "decide.",
+   "ps": "dəsˈId .",
+   "file": "audio/w/decide.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "use",
+   "pos": "v.",
+   "key": "use_v",
+   "text": "use.",
+   "ps": "jˈuz .",
+   "file": "audio/w/use_v.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "remember",
+   "pos": "v.",
+   "key": "remember",
+   "text": "remember.",
+   "ps": "ɹəmˈɛmbəɹ .",
+   "file": "audio/w/remember.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wall",
+   "pos": "n.",
+   "key": "wall",
+   "text": "wall.",
+   "ps": "wˈɔl .",
+   "file": "audio/w/wall.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "corner",
+   "pos": "n.",
+   "key": "corner",
+   "text": "corner.",
+   "ps": "kˈɔɹnəɹ .",
+   "file": "audio/w/corner.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "person",
+   "pos": "n.",
+   "key": "person",
+   "text": "person.",
+   "ps": "pˈɜɹsᵊn .",
+   "file": "audio/w/person.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "stop",
+   "pos": "v.",
+   "key": "stop",
+   "text": "stop.",
+   "ps": "stˈɑp .",
+   "file": "audio/w/stop.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "break",
+   "pos": "v.",
+   "key": "break",
+   "text": "break.",
+   "ps": "bɹˈAk .",
+   "file": "audio/w/break.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cause",
+   "pos": "v.",
+   "key": "cause",
+   "text": "cause.",
+   "ps": "kˈɔz .",
+   "file": "audio/w/cause.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "food",
+   "pos": "n.",
+   "key": "food",
+   "text": "food.",
+   "ps": "fˈud .",
+   "file": "audio/w/food.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "water",
+   "pos": "n.",
+   "key": "water",
+   "text": "water.",
+   "ps": "wˈɔTəɹ .",
+   "file": "audio/w/water.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "warmth",
+   "pos": "n.",
+   "key": "warmth",
+   "text": "warmth.",
+   "ps": "wˈɔɹmθ .",
+   "file": "audio/w/warmth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "result",
+   "pos": "n.",
+   "key": "result",
+   "text": "result.",
+   "ps": "ɹəzˈʌlt .",
+   "file": "audio/w/result.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "example",
+   "pos": "n.",
+   "key": "example",
+   "text": "example.",
+   "ps": "ɪɡzˈæmpəl .",
+   "file": "audio/w/example.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "solved",
+   "pos": "v.",
+   "key": "solved",
+   "text": "solved.",
+   "ps": "sˈɑlvd .",
+   "file": "audio/w/solved.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "found",
+   "pos": "v.",
+   "key": "found",
+   "text": "found.",
+   "ps": "fˈWnd .",
+   "file": "audio/w/found.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "protected",
+   "pos": "v.",
+   "key": "protected",
+   "text": "protected.",
+   "ps": "pɹətˈɛktᵻd .",
+   "file": "audio/w/protected.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "corrected",
+   "pos": "v.",
+   "key": "corrected",
+   "text": "corrected.",
+   "ps": "kəɹˈɛktᵻd .",
+   "file": "audio/w/corrected.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "especially",
+   "pos": "adv.",
+   "key": "especially",
+   "text": "especially.",
+   "ps": "əspˈɛʃəli .",
+   "file": "audio/w/especially.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "need to do",
+   "pos": "phr.",
+   "key": "need-to-do",
+   "text": "need to do.",
+   "ps": "nˈid tə dˈu .",
+   "file": "audio/w/need-to-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "connection",
+   "pos": "n.",
+   "key": "connection",
+   "text": "connection.",
+   "ps": "kənˈɛkʃən .",
+   "file": "audio/w/connection.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "between … and …",
+   "pos": "phr.",
+   "key": "between-and~09f68e06",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~09f68e06.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "skill",
+   "pos": "n.",
+   "key": "skill",
+   "text": "skill.",
+   "ps": "skˈɪl .",
+   "file": "audio/w/skill.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "planned",
+   "pos": "",
+   "key": "planned",
+   "text": "planned.",
+   "ps": "plˈænd .",
+   "file": "audio/w/planned.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "plan",
+   "pos": "v.",
+   "key": "plan",
+   "text": "plan.",
+   "ps": "plˈæn .",
+   "file": "audio/w/plan.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "go hiking",
+   "pos": "phr.",
+   "key": "go-hiking",
+   "text": "go hiking.",
+   "ps": "ɡˌO hˈIkɪŋ .",
+   "file": "audio/w/go-hiking.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "heavily",
+   "pos": "adv.",
+   "key": "heavily",
+   "text": "heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "adv.",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bus stop",
+   "pos": "phr.",
+   "key": "bus-stop",
+   "text": "bus stop.",
+   "ps": "bˈʌs stˈɑp .",
+   "file": "audio/w/bus-stop.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "less",
+   "pos": "adv.",
+   "key": "less",
+   "text": "less.",
+   "ps": "lˈɛs .",
+   "file": "audio/w/less.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "in trouble",
+   "pos": "phr.",
+   "key": "in-trouble",
+   "text": "in trouble.",
+   "ps": "ɪn tɹˈʌbᵊl .",
+   "file": "audio/w/in-trouble.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "play the flute",
+   "pos": "phr.",
+   "key": "play-the-flute",
+   "text": "play the flute.",
+   "ps": "plˈA ðə flˈut .",
+   "file": "audio/w/play-the-flute.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "last night",
+   "pos": "phr.",
+   "key": "last-night",
+   "text": "last night.",
+   "ps": "lˈæst nˈIt .",
+   "file": "audio/w/last-night.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fast",
+   "pos": "adv.",
+   "key": "fast",
+   "text": "fast.",
+   "ps": "fˈæst .",
+   "file": "audio/w/fast.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "short",
+   "pos": "adj.",
+   "key": "short",
+   "text": "short.",
+   "ps": "ʃˈɔɹt .",
+   "file": "audio/w/short.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "than",
+   "pos": "prep.",
+   "key": "than",
+   "text": "than.",
+   "ps": "ðən .",
+   "file": "audio/w/than.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "feed",
+   "pos": "v.",
+   "key": "feed",
+   "text": "feed.",
+   "ps": "fˈid .",
+   "file": "audio/w/feed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at once",
+   "pos": "phr.",
+   "key": "at-once",
+   "text": "at once.",
+   "ps": "æt wˈʌns .",
+   "file": "audio/w/at-once.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "special",
+   "pos": "adj.",
+   "key": "special",
+   "text": "special.",
+   "ps": "spˈɛʃᵊl .",
+   "file": "audio/w/special.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "v.",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.mp3"
+  },
+  {
    "kind": "s",
    "sec": "qj-read-a",
    "en": "Tea Garden Draws Tourists",
@@ -4947,6 +5613,15 @@
    "text": "He said he was happy to work there.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/73220c91.mp3",
    "ps": "hˌi sˈɛd hi wʌz hˈæpi tə wˈɜɹk ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-read-a",
+   "en": "“Extinct” Wildflower Found in Ecuador",
+   "key": "f14a19ab",
+   "text": "“Extinct” Wildflower Found in Ecuador.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/f14a19ab.mp3",
+   "ps": "“ ɪkstˈɪŋkt ” wˈIldflˌWəɹ fˈWnd ɪn ˈɛkwədˌɔɹ ."
   },
   {
    "kind": "s",
@@ -6405,6 +7080,726 @@
    "text": "This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/b61f771f.mp3",
    "ps": "ðˌɪs mˈɛməɹi tˈɔt mˌi ðə tɹˈu mˈinɪŋ ʌv hˈOm : ɪt ɪz nˌɑt ʤˈʌst ɐ hˈWs , bˌʌt ɐ plˈAs wˌɛɹ wi ʃˈɛɹ wˈɜɹk ænd ʤˈY wɪð ðə pˈipᵊl wi lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy wanted to know how the plant grew so big.",
+   "key": "1c63c97c",
+   "text": "The boy wanted to know how the plant grew so big.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/1c63c97c.mp3",
+   "ps": "ðə bˈY wˈɑntᵻd tə nˈO hˌW ðə plˈænt ɡɹˈu sˌO bˈɪɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The son didn't know what his father wanted to show him.",
+   "key": "89cf7b9a",
+   "text": "The son didn't know what his father wanted to show him.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/89cf7b9a.mp3",
+   "ps": "ðə sˈʌn dˈɪdᵊnt nˈO wˌʌt hɪz fˈɑðəɹ wˈɑntᵻd tə ʃˈO hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Nobody told him when he should water the plant.",
+   "key": "c98f0c5e",
+   "text": "Nobody told him when he should water the plant.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c98f0c5e.mp3",
+   "ps": "nˈObˌɑdi tˈOld hˌɪm wˌɛn hi ʃˌʊd wˈɔTəɹ ðə plˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy asked where he should plant the small tree.",
+   "key": "8c40c8cc",
+   "text": "The boy asked where he should plant the small tree.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/8c40c8cc.mp3",
+   "ps": "ðə bˈY ˈæskt wˌɛɹ hi ʃˌʊd plˈænt ðə smˈɔl tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "There is a small garden between the two houses.",
+   "key": "cba81dfc",
+   "text": "There is a small garden between the two houses.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/cba81dfc.mp3",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl ɡˈɑɹdən bətwˈin ðə tˈu hˈWsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "It was warm inside the room, so the flowers opened early.",
+   "key": "b5d8bbc1",
+   "text": "It was warm inside the room, so the flowers opened early.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/b5d8bbc1.mp3",
+   "ps": "ˌɪt wʌz wˈɔɹm ɪnsˈId ðə ɹˈum , sˌO ðə flˈWəɹz ˈOpᵊnd ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy walked across the garden to see his plant.",
+   "key": "0a1e705a",
+   "text": "The boy walked across the garden to see his plant.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/0a1e705a.mp3",
+   "ps": "ðə bˈY wˈɔkt əkɹˈɔs ðə ɡˈɑɹdən tə sˈi hɪz plˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The old man grew some vegetables behind his house.",
+   "key": "4d8d5004",
+   "text": "The old man grew some vegetables behind his house.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/4d8d5004.mp3",
+   "ps": "ði ˈOld mˈæn ɡɹˈu sˌʌm vˈɛʤtəbəlz bəhˈInd hɪz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "My plant looks smaller than the one in your garden.",
+   "key": "af549e71",
+   "text": "My plant looks smaller than the one in your garden.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/af549e71.mp3",
+   "ps": "mˌI plˈænt lˈʊks smˈɔləɹ ðən ðə wˈʌn ɪn jʊɹ ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "This tree is bigger than the one near the gate.",
+   "key": "b81fdf39",
+   "text": "This tree is bigger than the one near the gate.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/b81fdf39.mp3",
+   "ps": "ðˌɪs tɹˈi ɪz bˈɪɡəɹ ðən ðə wˈʌn nˌɪɹ ðə ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy is taller than his father now.",
+   "key": "b1ed8a31",
+   "text": "The boy is taller than his father now.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/b1ed8a31.mp3",
+   "ps": "ðə bˈY ɪz tˈɔləɹ ðən hɪz fˈɑðəɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The leaves look greener after the heavy rain.",
+   "key": "25c95bdd",
+   "text": "The leaves look greener after the heavy rain.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/25c95bdd.mp3",
+   "ps": "ðə lˈivz lˈʊk ɡɹˈinəɹ ˈæftəɹ ðə hˈɛvi ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The plant will die if nobody gives it water.",
+   "key": "3983acad",
+   "text": "The plant will die if nobody gives it water.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/3983acad.mp3",
+   "ps": "ðə plˈænt wɪl dˈI ɪf nˈObˌɑdi ɡˈɪvz ɪt wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy kept waiting though he was very tired.",
+   "key": "81b7dbf2",
+   "text": "The boy kept waiting though he was very tired.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/81b7dbf2.mp3",
+   "ps": "ðə bˈY kˈɛpt wˈATɪŋ ðˌO hi wʌz vˈɛɹi tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "I put the flower by the window because it needs light.",
+   "key": "65275691",
+   "text": "I put the flower by the window because it needs light.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/65275691.mp3",
+   "ps": "ˌI pˌʊt ðə flˈWəɹ bI ðə wˈɪndO bəkˈʌz ɪt nˈidz lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Please water the flowers before you go to school.",
+   "key": "f74141ec",
+   "text": "Please water the flowers before you go to school.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/f74141ec.mp3",
+   "ps": "plˈiz wˈɔTəɹ ðə flˈWəɹz bəfˈɔɹ ju ɡˌO tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "We shouldn't laugh at people who make mistakes.",
+   "key": "34658d4f",
+   "text": "We shouldn't laugh at people who make mistakes.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/34658d4f.mp3",
+   "ps": "wˌi ʃˈʊdᵊnt lˈæf æt pˈipᵊl hˌu mˌAk məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Please take away the dead leaves on the ground.",
+   "key": "2d5b8576",
+   "text": "Please take away the dead leaves on the ground.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/2d5b8576.mp3",
+   "ps": "plˈiz tˈAk əwˈA ðə dˈɛd lˈivz ˌɔn ðə ɡɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "People shouldn't cut down the old trees in the village.",
+   "key": "c0835e53",
+   "text": "People shouldn't cut down the old trees in the village.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c0835e53.mp3",
+   "ps": "pˈipᵊl ʃˈʊdᵊnt kˈʌt dˌWn ði ˈOld tɹˈiz ɪn ðə vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "It takes a lot of time to care for these plants.",
+   "key": "3a8f5e60",
+   "text": "It takes a lot of time to care for these plants.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/3a8f5e60.mp3",
+   "ps": "ˌɪt tˈAks ɐ lˈɑt ʌv tˈIm tə kˈɛɹ fɔɹ ðiz plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The small plant grew quickly in the spring rain.",
+   "key": "c064cb7e",
+   "text": "The small plant grew quickly in the spring rain.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c064cb7e.mp3",
+   "ps": "ðə smˈɔl plˈænt ɡɹˈu kwˈɪkli ɪn ðə spɹˈɪŋ ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The father stood quietly beside the big tree.",
+   "key": "2ee258d7",
+   "text": "The father stood quietly beside the big tree.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/2ee258d7.mp3",
+   "ps": "ðə fˈɑðəɹ stˈʊd kwˈIətli bəsˈId ðə bˈɪɡ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The children played happily under the tree all afternoon.",
+   "key": "99cd4a15",
+   "text": "The children played happily under the tree all afternoon.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/99cd4a15.mp3",
+   "ps": "ðə ʧˈɪldɹᵊn plˈAd hˈæpəli ˈʌndəɹ ðə tɹˈi ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The farmer waited patiently for his trees to grow.",
+   "key": "a7228225",
+   "text": "The farmer waited patiently for his trees to grow.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a7228225.mp3",
+   "ps": "ðə fˈɑɹməɹ wˈATᵻd pˈAʃᵊntli fɔɹ hɪz tɹˈiz tə ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy watered his plant every two days.",
+   "key": "7d5c1063",
+   "text": "The boy watered his plant every two days.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/7d5c1063.mp3",
+   "ps": "ðə bˈY wˈɔTəɹd hɪz plˈænt ˈɛvəɹi tˈu dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "It didn't rain for two weeks, so the leaves turned yellow.",
+   "key": "270258d9",
+   "text": "It didn't rain for two weeks, so the leaves turned yellow.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/270258d9.mp3",
+   "ps": "ˌɪt dˈɪdᵊnt ɹˈAn fɔɹ tˈu wˈiks , sˌO ðə lˈivz tˈɜɹnd jˈɛlO ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "My father was away from home for six months.",
+   "key": "9bb05ce7",
+   "text": "My father was away from home for six months.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/9bb05ce7.mp3",
+   "ps": "mˌI fˈɑðəɹ wʌz əwˈA fɹʌm hˈOm fɔɹ sˈɪks mˈʌnθs ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "It takes many years for a small tree to grow tall.",
+   "key": "130a3c29",
+   "text": "It takes many years for a small tree to grow tall.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/130a3c29.mp3",
+   "ps": "ˌɪt tˈAks mˈɛni jˈɪɹz fɔɹ ɐ smˈɔl tɹˈi tə ɡɹˈO tˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Anything can happen to a small plant outside.",
+   "key": "6bb36f20",
+   "text": "Anything can happen to a small plant outside.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/6bb36f20.mp3",
+   "ps": "ˈɛniθˌɪŋ kæn hˈæpən tə ɐ smˈɔl plˈænt ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Something bad happened to the old tree last night.",
+   "key": "c2f1a7bc",
+   "text": "Something bad happened to the old tree last night.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c2f1a7bc.mp3",
+   "ps": "sˈʌmθˌɪŋ bˈæd hˈæpənd tə ði ˈOld tɹˈi lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Nothing is wrong with the plant by the window.",
+   "key": "ce123985",
+   "text": "Nothing is wrong with the plant by the window.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/ce123985.mp3",
+   "ps": "nˈʌθɪŋ ɪz ɹˈɔŋ wɪð ðə plˈænt bI ðə wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Everything in the garden looks beautiful in spring.",
+   "key": "e30eb294",
+   "text": "Everything in the garden looks beautiful in spring.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/e30eb294.mp3",
+   "ps": "ˈɛvəɹiθˌɪŋ ɪn ðə ɡˈɑɹdən lˈʊks bjˈuTəfəl ɪn spɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "She was surprised to find flowers in the snow.",
+   "key": "95bc38a8",
+   "text": "She was surprised to find flowers in the snow.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/95bc38a8.mp3",
+   "ps": "ʃˌi wʌz səɹpɹˈIzd tə fˈInd flˈWəɹz ɪn ðə snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "He was upset because his favorite plant died.",
+   "key": "e24f5e09",
+   "text": "He was upset because his favorite plant died.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/e24f5e09.mp3",
+   "ps": "hˌi wʌz ˌʌpsˈɛt bəkˈʌz hɪz fˈAvəɹət plˈænt dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "I feel relaxed when I walk among the trees.",
+   "key": "4b1c51f9",
+   "text": "I feel relaxed when I walk among the trees.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/4b1c51f9.mp3",
+   "ps": "ˌI fˈil ɹəlˈækst wˌɛn ˌI wˈɔk əmˈʌŋ ðə tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "My brother is interested in growing vegetables.",
+   "key": "b7cc167a",
+   "text": "My brother is interested in growing vegetables.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/b7cc167a.mp3",
+   "ps": "mˌI bɹˈʌðəɹ ɪz ˈɪntɹəstᵻd ɪn ɡɹˈOɪŋ vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "We must decide where to put this big plant.",
+   "key": "69365bfc",
+   "text": "We must decide where to put this big plant.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/69365bfc.mp3",
+   "ps": "wˌi mˈʌst dəsˈId wˌɛɹ tə pˌʊt ðɪs bˈɪɡ plˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "You can use this box to grow some flowers.",
+   "key": "a116b90c",
+   "text": "You can use this box to grow some flowers.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a116b90c.mp3",
+   "ps": "jˌu kæn jˈuz ðɪs bˈɑks tə ɡɹˈO sˌʌm flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Please remember to water the plants every morning.",
+   "key": "47048fb6",
+   "text": "Please remember to water the plants every morning.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/47048fb6.mp3",
+   "ps": "plˈiz ɹəmˈɛmbəɹ tə wˈɔTəɹ ðə plˈænts ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "I can't understand why the leaves turned yellow so early.",
+   "key": "86c78f67",
+   "text": "I can't understand why the leaves turned yellow so early.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/86c78f67.mp3",
+   "ps": "ˌI kˈænt ˌʌndəɹstˈænd wˌI ðə lˈivz tˈɜɹnd jˈɛlO sˌO ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "There is a picture of a tree on the wall.",
+   "key": "35122e40",
+   "text": "There is a picture of a tree on the wall.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/35122e40.mp3",
+   "ps": "ðˌɛɹ ɪz ɐ pˈɪkʧəɹ ʌv ɐ tɹˈi ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Spring is the best season to plant trees.",
+   "key": "44851795",
+   "text": "Spring is the best season to plant trees.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/44851795.mp3",
+   "ps": "spɹˈɪŋ ɪz ðə bˈɛst sˈizᵊn tə plˈænt tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "She put the small plant in the corner of the room.",
+   "key": "9fa3c29d",
+   "text": "She put the small plant in the corner of the room.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/9fa3c29d.mp3",
+   "ps": "ʃˌi pˌʊt ðə smˈɔl plˈænt ɪn ðə kˈɔɹnəɹ ʌv ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Every person in the family helped to water the garden.",
+   "key": "a9b6a5fb",
+   "text": "Every person in the family helped to water the garden.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a9b6a5fb.mp3",
+   "ps": "ˈɛvəɹi pˈɜɹsᵊn ɪn ðə fˈæmᵊli hˈɛlpt tə wˈɔTəɹ ðə ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Nothing can stop a strong plant from growing.",
+   "key": "e61efe3a",
+   "text": "Nothing can stop a strong plant from growing.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/e61efe3a.mp3",
+   "ps": "nˈʌθɪŋ kæn stˈɑp ɐ stɹˈɔŋ plˈænt fɹʌm ɡɹˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The ball may break the window of the old house.",
+   "key": "b33cb257",
+   "text": "The ball may break the window of the old house.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/b33cb257.mp3",
+   "ps": "ðə bˈɔl mˈA bɹˈAk ðə wˈɪndO ʌv ði ˈOld hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Strong winds can cause a lot of trouble in spring.",
+   "key": "00126b78",
+   "text": "Strong winds can cause a lot of trouble in spring.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/00126b78.mp3",
+   "ps": "stɹˈɔŋ wˈɪndz kæn kˈɔz ɐ lˈɑt ʌv tɹˈʌbᵊl ɪn spɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "You can feel the cold wind when you stand outside.",
+   "key": "919e3bcb",
+   "text": "You can feel the cold wind when you stand outside.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/919e3bcb.mp3",
+   "ps": "jˌu kæn fˈil ðə kˈOld wˈɪnd wˌɛn ju stˈænd ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The birds look for food in the old tree every day.",
+   "key": "8f5c6fd4",
+   "text": "The birds look for food in the old tree every day.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/8f5c6fd4.mp3",
+   "ps": "ðə bˈɜɹdz lˈʊk fɔɹ fˈud ɪn ði ˈOld tɹˈi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Don't give the plant too much water in winter.",
+   "key": "21e2d4ee",
+   "text": "Don't give the plant too much water in winter.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/21e2d4ee.mp3",
+   "ps": "dˈOnt ɡˈɪv ðə plˈænt tˈu mˈʌʧ wˈɔTəɹ ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Most flowers need plenty of sunlight to grow well.",
+   "key": "3280471d",
+   "text": "Most flowers need plenty of sunlight to grow well.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/3280471d.mp3",
+   "ps": "mˈOst flˈWəɹz nˈid plˈɛnti ʌv sˈʌnlˌIt tə ɡɹˈO wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "We could feel the warmth of the sun on our faces.",
+   "key": "a9ed6a75",
+   "text": "We could feel the warmth of the sun on our faces.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a9ed6a75.mp3",
+   "ps": "wˌi kʊd fˈil ðə wˈɔɹmθ ʌv ðə sˈʌn ˌɔn ˌWəɹ fˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "Hard work is the key to a good life.",
+   "key": "fb5e2b28",
+   "text": "Hard work is the key to a good life.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/fb5e2b28.mp3",
+   "ps": "hˈɑɹd wˈɜɹk ɪz ðə kˈi tə ɐ ɡˈʊd lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The boy was happy with the result of the exam.",
+   "key": "993c8712",
+   "text": "The boy was happy with the result of the exam.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/993c8712.mp3",
+   "ps": "ðə bˈY wʌz hˈæpi wɪð ðə ɹəzˈʌlt ʌv ði ɪɡzˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The little boy asked about the meaning of the word.",
+   "key": "c2efa3cd",
+   "text": "The little boy asked about the meaning of the word.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c2efa3cd.mp3",
+   "ps": "ðə lˈɪTᵊl bˈY ˈæskt əbˈWt ðə mˈinɪŋ ʌv ðə wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The teacher gave us an example to explain the word.",
+   "key": "9a9d8f99",
+   "text": "The teacher gave us an example to explain the word.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/9a9d8f99.mp3",
+   "ps": "ðə tˈiʧəɹ ɡˈAv ˌʌs ɐn ɪɡzˈæmpəl tʊ ɪksplˈAn ðə wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "They have solved many problems in the garden this year.",
+   "key": "05b47eb5",
+   "text": "They have solved many problems in the garden this year.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/05b47eb5.mp3",
+   "ps": "ðˌA hæv sˈɑlvd mˈɛni pɹˈɑbləmz ɪn ðə ɡˈɑɹdən ðɪs jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "I have found a better place for these young trees.",
+   "key": "cfc15a53",
+   "text": "I have found a better place for these young trees.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/cfc15a53.mp3",
+   "ps": "ˌI hæv fˈWnd ɐ bˈɛTəɹ plˈAs fɔɹ ðiz jˈʌŋ tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "The villagers have protected this old tree for years.",
+   "key": "1f060853",
+   "text": "The villagers have protected this old tree for years.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/1f060853.mp3",
+   "ps": "ðə vˈɪlɪʤəɹz hæv pɹətˈɛktᵻd ðɪs ˈOld tɹˈi fɔɹ jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-cloze",
+   "en": "She has corrected all the mistakes in her homework.",
+   "key": "c39e5d01",
+   "text": "She has corrected all the mistakes in her homework.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/c39e5d01.mp3",
+   "ps": "ʃˌi hæz kəɹˈɛktᵻd ˈɔl ðə məstˈAks ɪn hɜɹ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-wordbank",
+   "en": "Winter is cold here, especially in January. You need to wear warm clothes.",
+   "key": "61467dd0",
+   "text": "Winter is cold here, especially in January. You need to wear warm clothes.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/61467dd0.mp3",
+   "ps": "wˈɪntəɹ ɪz kˈOld hˈɪɹ , əspˈɛʃəli ɪn ʤˈænjəwˌɛɹi . jˌu nˈid tə wˈɛɹ wˈɔɹm klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-wordbank",
+   "en": "Some teachers believe there is a clear connection between reading and better writing skills.",
+   "key": "ee5248c5",
+   "text": "Some teachers believe there is a clear connection between reading and better writing skills.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/ee5248c5.mp3",
+   "ps": "sˌʌm tˈiʧəɹz bəlˈiv ðɛɹ ɪz ɐ klˈɪɹ kənˈɛkʃən bətwˈin ɹˈidɪŋ ænd bˈɛTəɹ ɹˈITɪŋ skˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-wordbank",
+   "en": "We planned to go hiking this Friday, but it rained heavily.",
+   "key": "95b9dbf2",
+   "text": "We planned to go hiking this Friday, but it rained heavily.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/95b9dbf2.mp3",
+   "ps": "wˌi plˈænd tə ɡˌO hˈIkɪŋ ðɪs fɹˈIdˌA , bˌʌt ɪt ɹˈAnd hˈɛvəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-wordbank",
+   "en": "She waited at the bus stop until the last bus finally came.",
+   "key": "8256b6f5",
+   "text": "She waited at the bus stop until the last bus finally came.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/8256b6f5.mp3",
+   "ps": "ʃˌi wˈATᵻd æt ðə bˈʌs stˈɑp ˌʌntˈɪl ðə lˈæst bˈʌs fˈInᵊli kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-wordbank",
+   "en": "My friend talks less than me, but she always listens carefully when I'm in trouble.",
+   "key": "a1b15b26",
+   "text": "My friend talks less than me, but she always listens carefully when I'm in trouble.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a1b15b26.mp3",
+   "ps": "mˌI fɹˈɛnd tˈɔks lˈɛs ðən mˌi , bˌʌt ʃi ˈɔlwˌAz lˈɪsᵊnz kˈɛɹfᵊli wˌɛn ˌIm ɪn tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "I played the flute.",
+   "key": "feeba2a0",
+   "text": "I played the flute.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/feeba2a0.mp3",
+   "ps": "ˌI plˈAd ðə flˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "I played the flute last night.",
+   "key": "06b4f1f6",
+   "text": "I played the flute last night.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/06b4f1f6.mp3",
+   "ps": "ˌI plˈAd ðə flˈut lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "I practiced playing the flute.",
+   "key": "59a38a9e",
+   "text": "I practiced playing the flute.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/59a38a9e.mp3",
+   "ps": "ˌI pɹˈæktəst plˈAɪŋ ðə flˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Who runs the fastest?",
+   "key": "e30f67c3",
+   "text": "Who runs the fastest?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/e30f67c3.mp3",
+   "ps": "hˌu ɹˈʌnz ðə fˈæstᵻst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Who runs fastest?",
+   "key": "1266ef1e",
+   "text": "Who runs fastest?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/1266ef1e.mp3",
+   "ps": "hˌu ɹˈʌnz fˈæstᵻst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Who runs the fastest of the three?",
+   "key": "825cc015",
+   "text": "Who runs the fastest of the three?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/825cc015.mp3",
+   "ps": "hˌu ɹˈʌnz ðə fˈæstᵻst ʌv ðə θɹˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Li Kai is shorter than Zhang Hua.",
+   "key": "d88a77c5",
+   "text": "Li Kai is shorter than Zhang Hua.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/d88a77c5.mp3",
+   "ps": "lˈi kˈI ɪz ʃˈɔɹTəɹ ðən ʤˈɑŋ hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Li Kai is quieter than Zhang Hua.",
+   "key": "77c99eaf",
+   "text": "Li Kai is quieter than Zhang Hua.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/77c99eaf.mp3",
+   "ps": "lˈi kˈI ɪz kwˈIəTəɹ ðən ʤˈɑŋ hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Li Kai is not as tall as Zhang Hua.",
+   "key": "ac09659b",
+   "text": "Li Kai is not as tall as Zhang Hua.",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/ac09659b.mp3",
+   "ps": "lˈi kˈI ɪz nˌɑt æz tˈɔl æz ʤˈɑŋ hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Could you please feed the fish?",
+   "key": "7be7dc43",
+   "text": "Could you please feed the fish?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/7be7dc43.mp3",
+   "ps": "kˌʊd ju plˈiz fˈid ðə fˈɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Can you feed the fish?",
+   "key": "65bdc95e",
+   "text": "Can you feed the fish?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/65bdc95e.mp3",
+   "ps": "kˌæn ju fˈid ðə fˈɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Could you please help me feed the fish?",
+   "key": "8109710e",
+   "text": "Could you please help me feed the fish?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/8109710e.mp3",
+   "ps": "kˌʊd ju plˈiz hˈɛlp mˌi fˈid ðə fˈɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Did you eat anything special?",
+   "key": "ee938d99",
+   "text": "Did you eat anything special?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/ee938d99.mp3",
+   "ps": "dˈɪd ju ˈit ˈɛniθˌɪŋ spˈɛʃᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Did you taste anything special?",
+   "key": "387d255c",
+   "text": "Did you taste anything special?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/387d255c.mp3",
+   "ps": "dˈɪd ju tˈAst ˈɛniθˌɪŋ spˈɛʃᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "qj-situation",
+   "en": "Did you eat any special food?",
+   "key": "a93480fb",
+   "text": "Did you eat any special food?",
+   "file": "audio/s/jn-8-en-quanjing-oct-2026/a93480fb.mp3",
+   "ps": "dˈɪd ju ˈit ˈɛni spˈɛʃᵊl fˈud ?"
   }
  ]
 }
