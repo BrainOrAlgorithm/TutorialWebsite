@@ -1,0 +1,14 @@
+jn-7-huaiyin-mid-2026: 234 clips, 225 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-7-huaiyin-mid-2026: clips 234 first 225 other seed 0 left 9
+LEFT s 1f0d8829 | My favourite place is Baotu Spring. | My favorite place is about to spring. / My favorite place is bout to spring. | 0.12 []
+LEFT s fa4a990f | My favourite food is Bazi Meat. | My favorite food is bodza meat. / My favorite food is badza meat. | 0.095 []
+LEFT s 497a472d | Eyes says, "I am the best. | I says I am the best. / I says I am the best. | 0.071 []
+LEFT s 5f2bd096 | Nose says, "You are wrong. | No says you are wrong. / No says you are wrong. | 0.077 []
+LEFT s f5402d08 | Ears says, "No! | Ear says no. / Ear says no. | 0.125 []
+LEFT s d723602b | Hands says, "I am very important too! | Han says, I am very important too. / Hand says, I am very important too. | 0.04 []
+LEFT s db45f2e6 | Hi, I'm Fu Zai, a little corgi. | Hi, I'm Foodzai, a little corgi. / Hi, I'm Foodzai, a little corgi. | 0.056 []
+LEFT s d0cade4b | Tom: Hi, Li Hua! Nice to meet you! | Tom Hailehua, nice to meet you. / Tom Hailehua. Nice to meet you. | 0.143 []
+LEFT s 25e6f7dc | "My mom, madam." | My mom madamed. / My mom madamed. | 0.3 []
