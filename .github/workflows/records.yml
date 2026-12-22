@@ -1,0 +1,39 @@
+# 泉城题库 · 逐套核对：每套试卷要读的每一段都有音频，一段不缺（不录音）。改 RECORDS 这个文件并推送就会运行，结果在 claude/audio-out 的 records/ 和 missing/。
+name: 逐套核对
+on:
+  push:
+    branches: [claude/audio-run]
+    paths: [RECORDS]
+permissions:
+  contents: write
+concurrency:
+  group: audio-records
+  cancel-in-progress: true
+jobs:
+  setup:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+  records:
+    needs: setup
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+      - run: bash records.sh ${{ matrix.part }} 20
+        env:
+          GH_TOKEN: ${{ github.token }}
