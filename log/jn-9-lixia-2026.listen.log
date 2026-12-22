@@ -1,0 +1,8 @@
+jn-9-lixia-2026: 269 clips, 265 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN jn-9-lixia-2026: clips 269 first 265 other seed 1 left 3
+LEFT s 4c969779 | Smart learning with AI is changing students' studies across China. | Smart learning with AI is changing student studies across China. / Smart Learning with AI is changing student studies across China. | 0.022 []
+LEFT s 14f17336 | Ni Zijie: A 19-Year-Old Fossil Researcher. | Nied Zijieh, a 19-year-old fossil researcher. / Need Zajja, a 19-year-old fossil researcher. | 0.129 []
+LEFT s 9a3c54fa | Ni Zijie, a 19-year-old student from Hubei Land Resources Vocational College, has achieved surprising progress in fossil research. | Nied Zujie, a 19-year-old student from Hubei Land Resources Vocational College, has achieved surprising progress in fossil research. / Ni Zajie, a 19-year-old student from Hubei Land Resources Vocational College, has achieved surprising progress in fossil research. | 0.011 []
