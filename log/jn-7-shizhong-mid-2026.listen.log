@@ -1,0 +1,11 @@
+jn-7-shizhong-mid-2026: 225 clips, 219 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-7-shizhong-mid-2026: clips 225 first 219 other seed 0 left 6
+LEFT s cfccfb01 | If you want to know more, please call five five two, three three six. | If you want to know more, please call 552-336. / If you want to know more, please call 552-336. | 0.325 []
+LEFT s 1ef189f7 | I ask Doubao and learn that this big tart is factory-made. | I ask DoBao and learn that this big tart is factory-made. / I asked Dobaou and learned that this big tart is factory made. | 0.15 []
+LEFT s 485e698c | Annie: Hmm, just OK. | Annie, I'm just okay. / Annie, I'm just okay. | 0.154 []
+LEFT s 2c00cf15 | Ms Li often uses it to show us the locations of different countries, so we know where each country is on the map. | Ms. Lee often uses it to show us the locations of different countries, so we know where each country is on the map. / Misley often uses it to show us the locations of different countries, so we know where each country is on the map. | 0.04 []
+LEFT s 2d586ce3 | Most importantly, they learn that helping makes the world a warmer place. | Most importantly, they learned that helping makes the world a warmer place. / Most importantly, they learned that helping makes the world a warmer place. | 0.02 []
+LEFT s 601c846b | Jim loves Chinese music. He can play erhu very well. | Jim loves Chinese music. He can play or hoo very well. / Jim loves Chinese music. He can play our hoo very well. | 0.027 []
