@@ -1,0 +1,24 @@
+{
+ "id": "R3-009",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The bread in this shop is fresh and delicious.",
+   "key": "f9252397",
+   "text": "The bread in this shop is fresh and delicious.",
+   "file": "audio/s/R3-009/f9252397.opus",
+   "ps": "ðə bɹˈɛd ɪn ðˌɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Snow forests are facing several threats.",
+   "key": "a4a903fd",
+   "text": "Snow forests are facing several threats.",
+   "file": "audio/s/R3-009/a4a903fd.opus",
+   "ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts ."
+  }
+ ]
+}
