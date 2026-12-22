@@ -1,0 +1,150 @@
+{
+ "id": "R-025",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "coo",
+   "pos": "v.",
+   "key": "coo",
+   "text": "coo.",
+   "ps": "kˈu .",
+   "file": "audio/w/coo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "made of",
+   "pos": "phr.",
+   "key": "made-of",
+   "text": "made of.",
+   "ps": "mˈAd ʌv .",
+   "file": "audio/w/made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to make",
+   "pos": "",
+   "key": "to-make",
+   "text": "to make.",
+   "ps": "tə mˈAk .",
+   "file": "audio/w/to-make.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eaves",
+   "pos": "n.",
+   "key": "eaves",
+   "text": "eaves.",
+   "ps": "ˈivz .",
+   "file": "audio/w/eaves.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Good idea! See you.",
+   "key": "468f33dc",
+   "text": "Tom: Good idea! See you.",
+   "file": "audio/s/R-025/468f33dc.opus",
+   "ps": "tˈɑm : ɡˈʊd Idˈiə ! sˈi ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two reporters asked the owner about his strange business.",
+   "key": "b43feb22",
+   "text": "Two reporters asked the owner about his strange business.",
+   "file": "audio/s/R-025/b43feb22.opus",
+   "ps": "tˈu ɹəpˈɔɹTəɹz ˈæskt ði ˈOnəɹ əbˈWt hɪz stɹˈAnʤ bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many good choices for you in this shop.",
+   "key": "3d6be9b0",
+   "text": "There are many good choices for you in this shop.",
+   "file": "audio/s/R-025/3d6be9b0.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ɡˈʊd ʧˈYsᵻz fɔɹ ju ɪn ðɪs ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One photo cost 18 yuan.",
+   "key": "59aee4e0",
+   "text": "One photo cost 18 yuan.",
+   "file": "audio/s/R-025/59aee4e0.opus",
+   "ps": "wˈʌn fˈOTˌO kˈɔst ˌAtˈin juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On their way home, Sister keeps thinking: \"Maybe kindergarten is a wonderful new start.\"",
+   "key": "30950e73",
+   "text": "On their way home, Sister keeps thinking: \"Maybe kindergarten is a wonderful new start.\"",
+   "file": "audio/s/R-025/30950e73.opus",
+   "ps": "ˌɔn ðɛɹ wˈA hˈOm , sˈɪstəɹ kˈips θˈɪŋkɪŋ : “ mˈAbi kˈɪndəɹɡˌɑɹtᵊn ɪz ɐ wˈʌndəɹfᵊl nˈu stˈɑɹt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage B · Reshaping School Grounds",
+   "key": "bcfb4eb7",
+   "text": "Passage B. Reshaping School Grounds.",
+   "file": "audio/s/R-025/bcfb4eb7.opus",
+   "ps": "pˈæsɪʤ bˈi ɹᵻʃˈApɪŋ skˈul ɡɹˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It said:",
+   "key": "940ea59d",
+   "text": "It said.",
+   "file": "audio/s/R-025/940ea59d.opus",
+   "ps": "ˌɪt sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you have a first-degree burn, follow these steps:",
+   "key": "8495f025",
+   "text": "If you have a first-degree burn, follow these steps.",
+   "file": "audio/s/R-025/8495f025.opus",
+   "ps": "ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For drawing: 160",
+   "key": "946ea781",
+   "text": "For drawing: 160.",
+   "file": "audio/s/R-025/946ea781.opus",
+   "ps": "fˌɔɹ dɹˈɔɪŋ : wˈʌn hˈʌndɹəd sˈɪksti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Contact",
+   "key": "73ac94c3",
+   "text": "Contact.",
+   "file": "audio/s/R-025/73ac94c3.opus",
+   "ps": "kˈɑntækt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I cleaned the desks and put the books back.",
+   "key": "75f8581f",
+   "text": "I cleaned the desks and put the books back.",
+   "file": "audio/s/R-025/75f8581f.opus",
+   "ps": "ˌI klˈind ðə dˈɛsks ænd pˌʊt ðə bˈʊks bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is another example, in Liu's essay An Eulogium on a Humble Cell (《陋室铭》), with less than 100 words, he shows a lively picture of his humble cell.",
+   "key": "ce37f303",
+   "text": "Here is another example, in Liu's essay An Eulogium on a Humble Cell, with less than 100 words, he shows a lively picture of his humble cell.",
+   "file": "audio/s/R-025/ce37f303.opus",
+   "ps": "hˈɪɹ ɪz ənˈʌðəɹ ɪɡzˈæmpəl , ɪn ljˈOz ˈɛsA ɐn julˈOʤiəm ˌɔn ɐ hˈʌmbᵊl sˈɛl , wɪð lˈɛs ðən wˈʌn hˈʌndɹəd wˈɜɹdz , hi ʃˈOz ɐ lˈIvli pˈɪkʧəɹ ʌv hɪz hˈʌmbᵊl sˈɛl ."
+  }
+ ]
+}

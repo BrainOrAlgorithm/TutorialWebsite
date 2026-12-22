@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1752.01it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 18067.33it/s]
+R-025: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 1 now pass
+  seed 7: 6 tried, 1 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-025: clips 16 first 9 other seed 4 left 2
+LEFT w coo | coo. | Next word, coo. / Next word, coup. | kh i.5 | [('kˈu', 1, 'u', 'i.5', -6.3)] 0.0 []
+LEFT s b43feb22 | Two reporters asked the owner about his strange business. | Two reporters asked the owner about his strange business. | t uː ɹ ᵻ p ɔːɹ ɾ ɚ z æ s k ð ɪ oʊ n ɚ ɹ ɐ b aʊ ɾ ɪ z s t ɹ eɪ n dʒ b ɪ z n ə s | [('hɪz', 0, 'h', 'ɪ', -6.8)] 0.0 []
