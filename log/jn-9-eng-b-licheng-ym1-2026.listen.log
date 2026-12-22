@@ -1,0 +1,8 @@
+jn-9-eng-b-licheng-ym1-2026: 267 clips, 263 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 1 now pass
+LISTEN jn-9-eng-b-licheng-ym1-2026: clips 267 first 263 other seed 1 left 3
+LEFT s cf9006ec | We'll take you to the police station. | will take you to the police station. / will take you to the police station. | 0.043 []
+LEFT s 690f49e4 | Old villages in hot places often have white houses, showing that people long ago knew this secret. | Old villages and hot places often have white houses, showing that people long ago knew the secret. / Old villages and hot places often have white houses, showing that people long ago knew the secret. | 0.063 []
+LEFT s aeca55f5 | A volunteer of Jinan. | A volunteer of Genon. / a volunteer of Genome. | 0.125 []
