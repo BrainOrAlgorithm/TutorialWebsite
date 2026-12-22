@@ -1,0 +1,23 @@
+jn-7-eng-b-lixia-fin-2026: 285 clips, 266 pass at once
+  seed 1: 19 tried, 1 now pass
+  seed 2: 18 tried, 0 now pass
+  seed 3: 18 tried, 0 now pass
+LISTEN jn-7-eng-b-lixia-fin-2026: clips 285 first 266 other seed 2 left 18
+LEFT s df6bf3b1 | Adult: $15. | Adult, $15. | 0.0 ['length']
+LEFT s d0564b3c | Visit www dot greenlandani dot com for more information. | Visit www.greenlandani.com for more information. / Visit www.greenlandani.com for more information. | 0.102 []
+LEFT s bd6e1bac | On the first day of the class, we learned greetings such as “nǐ hǎo ma?”, “nǐ chī fàn le ma?” and “míng tiān jiàn!”, and many more. | On the first day of the class, we learned greetings such as Ni Hao Ma, Ni Chur Fan Le Ma, and Ming Tian Jian, and many more. / On the first day of the class, we learned greetings such as Ni Hao Ma, Ni Qu Fan Le Ma, and Ming Tian Jian, and many more. | 0.051 []
+LEFT s 36ddbcb6 | However, he said “hǎo ma nǐ?” by mistake. | However, he said, how money by mistake. / However, he said haumani by mistake. | 0.08 []
+LEFT s 6e2a782e | This time, he said, “chī nǐ fàn le ma?”. | This time, he said, Czerny von le Ma. / This time, he said, Cherney Fonlema. | 0.227 []
+LEFT s 033c3a62 | He ran into the street, found the woman, and shouted, “míng tiān jiàn!”. | He ran into the street, found the woman, and shouted, Ming Tian Jian. / He ran into the street, found the woman, and shouted, Ming Tianjian. | 0.043 []
+LEFT s 9ec5ff99 | One of the first words I learned was “miàn bāo”, which means “bread”. | One of the first words I learned was mianbao, which means bread. / One of the first words I learned was mian bao, which means bread. | 0.047 []
+LEFT s 7907c649 | I love bread, so I used the word a lot. | I love bread, so I use the word a lot. / I love bread, so I use the word a lot. | 0.04 []
+LEFT s 328736fb | One evening, someone asked if I had enough to eat, and I said, “wǒ miàn bāo le!”. | One evening, someone asked if I had enough to eat and I said, wam yen bao le. / One evening, someone asked if I had enough to eat, and I said, Huamián bao le. | 0.102 []
+LEFT s 41c2549a | However, I ended up asking, “nǐ miàn bāo le ma?”. | However, I ended up asking, Ni Mian Bao Le Ma. / However, I ended up asking, Ni Mian Bao Le Ma. | 0.065 []
+LEFT s b22c10da | Perler beads, also known as pindou in China, have become one of the most popular handcrafts among young people, especially middle school students. | Perler beads, also known as pinto in China, have become one of the most popular handcrafts among young people, especially middle school students. / Perler beads, also known as pindo in China, have become one of the most popular hand crafts among young people, especially middle school students. | 0.01 []
+LEFT s a0e3f835 | Xu Xiake: Walking Across China for His Dream. | Xuxiaka, walking across China for his dream. / Xu Xiaca, walking across China for his dream. | 0.033 []
+LEFT s 640b0b1f | After walking 15 kilometers, I got to Mount Lianghuang. | After walking 15 kilometers, I got to Mount Leong-Wang. / After walking 15 kilometers, I got to Mt. Leung Wong. | 0.205 []
+LEFT s 0a2a48f6 | Xu Xiake wrote these words at the beginning of his travel diaries. | Xu Xiaca wrote these words at the beginning of his travel diaries. / Xu Xiaca wrote these words at the beginning of his travel diaries. | 0.023 []
+LEFT s 93b7001e | So Xu started his first trip. | So Shoo started his first trip. / So Shu started his first trip. | 0.043 []
+LEFT s f7a79128 | Xu's journeys are famous for more than just adventure. | Shoe's Journeys are famous for more than just adventure. / Shoe's journeys are famous for more than just adventure. | 0.027 []
+LEFT s 22768a62 | Step by step, we finally reached the top! | Step by step, we finally reach the top. / Step by step, we finally reach the top. | 0.038 []
+LEFT s c410ad20 | The stars shone brightly in the night sky. | The star is shown brightly in the night sky. / the star is shown brightly in the night sky. | 0.038 []
