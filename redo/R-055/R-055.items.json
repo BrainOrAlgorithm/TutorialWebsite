@@ -1,0 +1,150 @@
+{
+ "id": "R-055",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "oily",
+   "pos": "adj.",
+   "key": "oily",
+   "text": "oily.",
+   "ps": "ˈYli .",
+   "file": "audio/w/oily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "treat ... as ...",
+   "pos": "",
+   "key": "treat-as~db4b86f9",
+   "text": "treat something as something.",
+   "ps": "tɹˈit sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/treat-as~db4b86f9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "consider ... as ...",
+   "pos": "",
+   "key": "consider-as~9c769746",
+   "text": "consider something as something.",
+   "ps": "kənsˈɪdəɹ sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/consider-as~9c769746.opus"
+  },
+  {
+   "kind": "w",
+   "w": "listened to",
+   "pos": "v. phr.",
+   "key": "listened-to",
+   "text": "listened to.",
+   "ps": "lˈɪsᵊnd tu .",
+   "file": "audio/w/listened-to.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "① Hi there!",
+   "key": "0293d83c",
+   "text": "Hi there!",
+   "file": "audio/s/R-055/0293d83c.opus",
+   "ps": "hˈI ðˈɛɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The World Games stage is just the beginning,\" Wang said with a smile.",
+   "key": "2b7f69a2",
+   "text": "\"The World Games stage is just the beginning,\" Wang said with a smile.",
+   "file": "audio/s/R-055/2b7f69a2.opus",
+   "ps": "“ ðə wˈɜɹld ɡˈAmz stˈAʤ ɪz ʤˈʌst ðə bəɡˈɪnɪŋ , ” wˈɑŋ sˈɛd wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Competitors (参赛者): 4,000+ athletes from 100+ countries",
+   "key": "16b1f033",
+   "text": "Competitors: 4,000+ athletes from 100+ countries.",
+   "file": "audio/s/R-055/16b1f033.opus",
+   "ps": "kəmpˈɛTəTəɹz : fˈɔɹ θˈWzᵊnd plˈʌs ˈæθlˌits fɹʌm wˈʌn hˈʌndɹəd plˈʌs kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One afternoon, Lily sat in the backyard, holding the photo and feeling disappointed, about to give up.",
+   "key": "25efe69b",
+   "text": "One afternoon, Lily sat in the backyard, holding the photo and feeling disappointed, about to give up.",
+   "file": "audio/s/R-055/25efe69b.opus",
+   "ps": "wˈʌn ˌæftəɹnˈun , lˈɪli sˈæt ɪn ðə bˌækjˈɑɹd , hˈOldɪŋ ðə fˈOTˌO ænd fˈilɪŋ dˌɪsəpˈYntᵻd , əbˈWt tə ɡˈɪv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Leo, 15 · 7 hours ago】I make a to-do list every morning.",
+   "key": "be8f0f98",
+   "text": "Leo, 15. 7 hours ago. I make a to-do list every morning.",
+   "file": "audio/s/R-055/be8f0f98.opus",
+   "ps": "lˈiO , fˌɪftˈin sˈɛvən ˈWəɹz əɡˈO . ˌI mˌAk ɐ tədˈu lˈɪst ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These spaces only allow certain colors to reach our eyes — a perfect example of structural color.",
+   "key": "4b8095bf",
+   "text": "These spaces only allow certain colors to reach our eyes, a perfect example of structural color.",
+   "file": "audio/s/R-055/4b8095bf.opus",
+   "ps": "ðˌiz spˈAsᵻz ˈOnli əlˈW sˈɜɹtᵊn kˈʌləɹz tə ɹˈiʧ ˌWəɹ ˈIz , ɐ pˈɜɹfəkt ɪɡzˈæmpəl ʌv stɹˈʌkʧəɹəl kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+   "key": "4b5ca2bf",
+   "text": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+   "file": "audio/s/R-055/4b5ca2bf.opus",
+   "ps": "ðə fˈæmᵊli fˈOTˌO ˌɔn mI bˈɛdɹˌum wˈɔl ʃˈOz mI pˈɛɹᵊnts , mI lˈɪTᵊl sˈɪstəɹ ænd mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even today, we hear people complaining about a lack of \"standards (标准)\" in spoken and written English.",
+   "key": "4c612c5b",
+   "text": "Even today, we hear people complaining about a lack of \"standards\" in spoken and written English.",
+   "file": "audio/s/R-055/4c612c5b.opus",
+   "ps": "ˈivən tədˈA , wi hˈɪɹ pˈipᵊl kəmplˈAnɪŋ əbˈWt ɐ lˈæk ʌv “ stˈændəɹdz ” ɪn spˈOkən ænd ɹˈɪtᵊn ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Emma, 13 · 3 hours ago】My problem is that I get distracted (分心的) easily by video games.",
+   "key": "13e6fa6e",
+   "text": "Emma, 13. 3 hours ago. My problem is that I get distracted easily by video games.",
+   "file": "audio/s/R-055/13e6fa6e.opus",
+   "ps": "ˈɛmə , θˌɜɹtˈin . θɹˈi ˈWəɹz əɡˈO . mˌI pɹˈɑbləm ɪz ðæt ˌI ɡɛt dəstɹˈæktᵻd ˈizᵊli bI vˈɪdiO ɡˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call Ms Smith at 688-6629 for more information.",
+   "key": "653aee1f",
+   "text": "Call Ms Smith at six eight eight, six six two nine for more information.",
+   "file": "audio/s/R-055/653aee1f.opus",
+   "ps": "kˈɔl mˈɪz smˈɪθ æt sˈɪks ˈAt ˈAt , sˈɪks sˈɪks tˈu nˈIn fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "④Unlike Cheng, 22-year-old Sun is not sure of the blind box travel.",
+   "key": "9e274b14",
+   "text": "Unlike Cheng, 22-year-old Sun is not sure of the blind box travel.",
+   "file": "audio/s/R-055/9e274b14.opus",
+   "ps": "ˌʌnlˈIk ʧˈəŋ , twˈɛnti tˈu jˈɪɹ ˈOld sˈʌn ɪz nˌɑt ʃˈʊɹ ʌv ðə blˈInd bˈɑks tɹˈævᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My classmates watched the game on TV together.",
+   "key": "b86c8bf5",
+   "text": "My classmates watched the game on TV together.",
+   "file": "audio/s/R-055/b86c8bf5.opus",
+   "ps": "mˌI klˈæsmˌAts wˈɑʧt ðə ɡˈAm ˌɔn tˌivˈi təɡˈɛðəɹ ."
+  }
+ ]
+}

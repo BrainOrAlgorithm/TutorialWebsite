@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1672.15it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24320.79it/s]
+R-055: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-055: clips 16 first 9 other seed 3 left 2
+LEFT s 0293d83c | Hi there! | Tie there. / Hi there. | t aɪ ð eɪ ɹ | [('hˈI', 0, 'h', 't', -7.1)] 0.0 []
+LEFT s 2b7f69a2 | "The World Games stage is just the beginning," Wang said with a smile. | The world game stage is just the beginning, Wang said with a smile. / The World Games stage is just the beginning, Wang said with a smile. | ð ə w ɜː l d ɡ eɪ m s t eɪ dʒ ɪ z dʒ ʌ s t ð ə b ɪ ɡ ɪ n ɪ ŋ w ɑː ŋ s ɛ d w ɪ ð ɐ s m aɪ l | [('ɡˈAmz', 3, 'z', '-', -8.7)] 0.0 []
