@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1006.31it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 16236.66it/s]
+R-019: 16 clips, 9 pass at once
+  seed 1: 7 tried, 2 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-019: clips 16 first 9 other seed 5 left 2
+LEFT w chef | chef. | Next word, chef. / Next word, Chef. | ʃ a f | [('ʃˈɛf', 1, 'ɛ', 'a', -4.2)] 0.0 []
+LEFT s 1b50f6b9 | Unluckily, a strong storm destroyed his ship, and all the other sailors died. | Unluckily, a strong storm destroyed his ship, and all the other sailors died. | ʌ n l ʌ k ə l i ɐ s t ɹ ɑː ŋ s t ɔːɹ m d ɪ s t ɹ oːɹ d ɐ ʃ ɪ p æ n d ɔː l ð i ʌ ð ɚ s eɪ l ɚ z d aɪ d | [('hɪz', 0, 'h', 'd', -7.2)] 0.0 []
