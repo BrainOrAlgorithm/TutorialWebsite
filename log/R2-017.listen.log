@@ -1,0 +1,19 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1281.62it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 20149.39it/s]
+R2-017: 10 clips, 0 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 1 now pass
+  seed 4: 9 tried, 1 now pass
+  seed 5: 7 tried, 1 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+  seed L0: 6 tried, 2 now pass
+  seed L1: 3 tried, 0 now pass
+  seed L2: 3 tried, 0 now pass
+  seed L3: 3 tried, 0 now pass
+LISTEN R2-017: clips 10 first 0 other seed 10 left 3
+LEFT s 14abf7c9 | She spent weeks searching online maps, reading local history books, and asking old neighbors. | She spent weeks searching online maps, reading local history books, and asking old neighbors. | ʃ iː s p ɛ n t w iː k s ɜː tʃ ɪ ŋ ɔ n l aɪ n m æ p s ɹ iː d ɪ ŋ l oʊ k əl h ɪ s t ɚ ɹ i b ʊ k s æ n d æ s k ɪ ŋ oʊ l d n eɪ b ɚ z | [('wˈiks', 3, 's', '-', -4.2)] 0.0 []
+LEFT s 7fbf957d | Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them. | Oceans cover about 71% of the Earth's surface, but there's still a lot we don't know about them. | oʊ ʃ ə n z k ʌ v ɚ ɹ ɐ b aʊ t s ɛ v ə n d i w ʌ n p ɚ s ɛ n t ʌ v ð i ɜː θ s ɜː f ɪ s b ʌ t ɛ s t ɪ l ɐ l ɑː t w iː d oʊ t n oʊ ɐ b aʊ ð ɛ m | [('ˈɜɹθs', 2, 's', '-', -4.4)] 0.0 []
+LEFT s eb2a53b6 | On the movie review website RottenTomatoes, Ne Zha has a rating of 88 percent. | On the movie review website Rotten Tomatoes, nudgeaw has a rating of 88 percent. / On the movie review website, Rotten Tomatoes, Naja has a rating of 88%. | ɔ n ð ə m uː v i ɹ ᵻ v j uː w ɛ b s aɪ t ɹ ɑː t t ə m eɪ ɾ oʊ z n ʌ dʒ ɑː h æ z ɐ ɹ eɪ ɾ ɪ ŋ ʌ v eɪ ɾ i eɪ t p ɚ s ɛ n t | [('ɹˌɑtntəmˈATOz', 3, 'n', 't', -5.9)] 0.053 []

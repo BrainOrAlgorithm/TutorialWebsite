@@ -1,0 +1,96 @@
+{
+ "id": "R2-017",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "big and modern",
+   "pos": "",
+   "key": "big-and-modern",
+   "text": "big and modern.",
+   "ps": "bˈɪɡ ænd mˈɑdəɹn .",
+   "file": "audio/w/big-and-modern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how long",
+   "pos": "phr.",
+   "key": "how-long",
+   "text": "how long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what a/an + adj. + n.",
+   "pos": "phr.",
+   "key": "what-a-an-adj-n~5908f99b",
+   "text": "what a or an, adjective, noun.",
+   "ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/what-a-an-adj-n~5908f99b.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She spent weeks searching online maps, reading local history books, and asking old neighbors.",
+   "key": "14abf7c9",
+   "text": "She spent weeks searching online maps, reading local history books, and asking old neighbors.",
+   "file": "audio/s/R2-017/14abf7c9.opus",
+   "ps": "ʃˌi spˈɛnt wˈiks sˈɜɹʧɪŋ ˌɑnlˈIn mˈæps , ɹˈidɪŋ lˈOkəl hˈɪstəɹi bˈʊks , ænd ˈæskɪŋ ˈOld nˈAbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: You are welcome.",
+   "key": "36d0e5a3",
+   "text": "A: You are welcome.",
+   "file": "audio/s/R2-017/36d0e5a3.opus",
+   "ps": "ˈA : jˌu ɑɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, the earth is getting warmer and warmer, and this is mainly caused by human activities, such as driving cars, running factories, and using coal, oil and gas for energy.",
+   "key": "594c7be3",
+   "text": "Now, the earth is getting warmer and warmer, and this is mainly caused by human activities, such as driving cars, running factories, and using coal, oil and gas for energy.",
+   "file": "audio/s/R2-017/594c7be3.opus",
+   "ps": "nˈW , ði ˈɜɹθ ɪz ɡˈɛTɪŋ wˈɔɹməɹ ænd wˈɔɹməɹ , ænd ðɪs ɪz mˈAnli kˈɔzd bI hjˈumən æktˈɪvəTiz , sˈʌʧ æz dɹˈIvɪŋ kˈɑɹz , ɹˈʌnɪŋ fˈæktəɹiz , ænd jˈuzɪŋ kˈOl , ˈYl ænd ɡˈæs fɔɹ ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them.",
+   "key": "7fbf957d",
+   "text": "Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them.",
+   "file": "audio/s/R2-017/7fbf957d.opus",
+   "ps": "ˈOʃənz kˈʌvəɹ əbˈWt sˈɛvənti wˈʌn pəɹsˈɛnt ʌv ði ˈɜɹθs sˈɜɹfəs , bˌʌt ðɛɹz stˈɪl ɐ lˈɑt wi dˈOnt nˈO əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let me count them.",
+   "key": "a64d2713",
+   "text": "Let me count them.",
+   "file": "audio/s/R2-017/a64d2713.opus",
+   "ps": "lˈɛt mˌi kˈWnt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+   "key": "cb352c48",
+   "text": "How long does it take to get to Shandong Museum from Qianfo Mountain?",
+   "file": "audio/s/R2-017/cb352c48.opus",
+   "ps": "hˌW lˈɔŋ dˈʌz ɪt tˈAk tə ɡɛt tə ʃˌɑndˈɔŋ mjuzˈiəm fɹʌm ʧjˌɛnfˈɔ mˈWntᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the movie review (影评) website RottenTomatoes, Ne Zha has a rating (评分) of 88 percent.",
+   "key": "eb2a53b6",
+   "text": "On the movie review website RottenTomatoes, Ne Zha has a rating of 88 percent.",
+   "file": "audio/s/R2-017/eb2a53b6.opus",
+   "ps": "ˌɔn ðə mˈuvi ɹəvjˈu wˈɛbsˌIt ɹˌɑtntəmˈATOz , nˈʌ ʤˈɑ hæz ɐ ɹˈATɪŋ ʌv ˈATi ˈAt pəɹsˈɛnt ."
+  }
+ ]
+}
