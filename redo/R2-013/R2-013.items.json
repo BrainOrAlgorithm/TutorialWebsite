@@ -1,0 +1,98 @@
+{
+ "id": "R2-013",
+ "unknown": [
+  "MelindaT=məlˈɪndə tˈi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "arrival",
+   "pos": "",
+   "key": "arrival",
+   "text": "arrival.",
+   "ps": "əɹˈIvəl .",
+   "file": "audio/w/arrival.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eraser",
+   "pos": "",
+   "key": "eraser",
+   "text": "eraser.",
+   "ps": "əɹˈAsəɹ .",
+   "file": "audio/w/eraser.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sink / sank",
+   "pos": "v.",
+   "key": "sink-sank~487ce37e",
+   "text": "sink or sank.",
+   "ps": "sˈɪŋk ɔɹ sˈæŋk .",
+   "file": "audio/w/sink-sank~487ce37e.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
+   "key": "12476d1e",
+   "text": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
+   "file": "audio/s/R2-013/12476d1e.opus",
+   "ps": "jˈɪɹz lˈATəɹ , wˌɛn hɪz tˈælənt wʌz pɹˈAzd bI pˈipᵊl , hi ˈɔlwˌAz sˈɛd , “ ˌIm stˈɪl ʤˈʌst ʧˈin ʧˈiŋz stˈudᵊnt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Growing up in Luoyang, a city in Henan province known for its cultural relics (文物) and historical sites, Shen often used his compass to carve chalk into miniature versions (微缩版本) of cultural relics and ancient buildings he saw in history books or around Luoyang.",
+   "key": "3128442e",
+   "text": "Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang.",
+   "file": "audio/s/R2-013/3128442e.opus",
+   "ps": "ɡɹˈOɪŋ ˌʌp ɪn lwˌɔjˈɑŋ , ɐ sˈɪTi ɪn hənˈɑn pɹˈɑvᵊns nˈOn fɔɹ ɪts kˈʌlʧəɹəl ɹˈɛlɪks ænd hɪstˈɔɹəkᵊl sˈIts , ʃˈɛn ˈɔfᵊn jˈuzd hɪz kˈʌmpəs tə kˈɑɹv ʧˈɔk ˈɪntu mˈɪniəʧˌʊɹ vˈɜɹʒənz ʌv kˈʌlʧəɹəl ɹˈɛlɪks ænd ˈAnʧənt bˈɪldɪŋz hi sˈɔ ɪn hˈɪstəɹi bˈʊks ɔɹ əɹˈWnd lwˌɔjˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "MelindaT (Level: Teen Oracle I · Questions: 18 · Replies: 76)",
+   "key": "563ce500",
+   "text": "MelindaT (Level: Teen Oracle one. Questions: 18. Replies: 76).",
+   "file": "audio/s/R2-013/563ce500.opus",
+   "ps": "məlˈɪndə tˈi ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl wˈʌn . kwˈɛsʧᵊnz : ˌAtˈin . ɹᵻplˈIz : sˈɛvənti sˈɪks ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A big farm It's a big farm.",
+   "key": "76f22376",
+   "text": "A big farm. It's a big farm.",
+   "file": "audio/s/R2-013/76f22376.opus",
+   "ps": "ɐ bˈɪɡ fˈɑɹm . ˌɪts ɐ bˈɪɡ fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Snow forests are facing several threats.",
+   "key": "a4a903fd",
+   "text": "Snow forests are facing several threats.",
+   "file": "audio/s/R2-013/a4a903fd.opus",
+   "ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We find a long line of people waiting.",
+   "key": "c5821dee",
+   "text": "We find a long line of people waiting.",
+   "file": "audio/s/R2-013/c5821dee.opus",
+   "ps": "wˌi fˈInd ɐ lˈɔŋ lˈIn ʌv pˈipᵊl wˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Enjoying Being Alone",
+   "key": "e842d7e8",
+   "text": "Enjoying Being Alone.",
+   "file": "audio/s/R2-013/e842d7e8.opus",
+   "ps": "ɛnʤˈYɪŋ bˈiɪŋ əlˈOn ."
+  }
+ ]
+}

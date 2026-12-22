@@ -1,0 +1,311 @@
+{
+"id": "R2-013",
+"clips": [
+{
+"kind": "w",
+"key": "arrival",
+"text": "arrival.",
+"ps": "əɹˈIvəl .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word, arrival.",
+"Next word, Arrival."
+],
+"said": "ɚ ɹ aɪ v əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.77,
+"peak": -6.9,
+"level": -21.7,
+"head": -140.0,
+"tail": -83.6,
+"floor": -140.0,
+"pause": 0.01,
+"click": 14.0,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "eraser",
+"text": "eraser.",
+"ps": "əɹˈAsəɹ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Eraser.",
+"Next word, eraser."
+],
+"said": "ɐ ɹ eɪ s ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.83,
+"peak": -6.4,
+"level": -21.9,
+"head": -140.0,
+"tail": -84.4,
+"floor": -140.0,
+"pause": 0.01,
+"click": 12.7,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "sink-sank~487ce37e",
+"text": "sink or sank.",
+"ps": "sˈɪŋk ɔɹ sˈæŋk .",
+"ok": false,
+"heard": false,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Next word, sink or sink.",
+"Next word. Sink or sank."
+],
+"said": "s ɪ ŋ k ɔːɹ s ɪ ŋ k",
+"diff": [
+[
+"sˈæŋk",
+1,
+"æ",
+"ɪ",
+-4.7
+]
+],
+"weak": 4.7,
+"bad": [],
+"dur": 1.18,
+"peak": -6.8,
+"level": -21.9,
+"head": -140.0,
+"tail": -83.9,
+"floor": -140.0,
+"pause": 0.02,
+"click": 11.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "12476d1e",
+"text": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
+"ps": "jˈɪɹz lˈATəɹ , wˌɛn hɪz tˈælənt wʌz pɹˈAzd bI pˈipᵊl , hi ˈɔlwˌAz sˈɛd , “ ˌIm stˈɪl ʤˈʌst ʧˈin ʧˈiŋz stˈudᵊnt . ”",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.015,
+"asr": [
+"Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student.",
+"Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student."
+],
+"said": "j ɪɹ z l eɪ ɾ ɚ w ɛ n h ɪ z t æ l ə n t w ʌ z p ɹ eɪ z d b aɪ p iː p əl h iː ɔː l w eɪ z s ɛ d aɪ m s t ɪ l dʒ ʌ s t tʃ iː n tʃ iː ŋ s t uː d ə n t",
+"diff": [
+[
+"ʧˈiŋz",
+3,
+"z",
+"ŋ",
+-8.1
+]
+],
+"weak": 8.1,
+"bad": [],
+"dur": 5.89,
+"peak": -3.0,
+"level": -21.9,
+"head": -66.5,
+"tail": -87.7,
+"floor": -84.3,
+"pause": 0.43,
+"click": 25.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3128442e",
+"text": "Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang.",
+"ps": "ɡɹˈOɪŋ ˌʌp ɪn lwˌɔjˈɑŋ , ɐ sˈɪTi ɪn hənˈɑn pɹˈɑvᵊns nˈOn fɔɹ ɪts kˈʌlʧəɹəl ɹˈɛlɪks ænd hɪstˈɔɹəkᵊl sˈIts , ʃˈɛn ˈɔfᵊn jˈuzd hɪz kˈʌmpəs tə kˈɑɹv ʧˈɔk ˈɪntu mˈɪniəʧˌʊɹ vˈɜɹʒənz ʌv kˈʌlʧəɹəl ɹˈɛlɪks ænd ˈAnʧənt bˈɪldɪŋz hi sˈɔ ɪn hˈɪstəɹi bˈʊks ɔɹ əɹˈWnd lwˌɔjˈɑŋ .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Growing up in Luoyang, a city in Henan Province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang."
+],
+"said": "ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n ɪ ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l w aɪ j ɑː ŋ",
+"diff": [
+[
+"lwˌɔjˈɑŋ",
+2,
+"ɔ",
+"aɪ",
+-4.8
+]
+],
+"weak": 8.5,
+"bad": [],
+"dur": 15.87,
+"peak": -5.4,
+"level": -22.0,
+"head": -51.5,
+"tail": -85.3,
+"floor": -76.3,
+"pause": 0.34,
+"click": 30.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "563ce500",
+"text": "MelindaT (Level: Teen Oracle one. Questions: 18. Replies: 76).",
+"ps": "məlˈɪndə tˈi ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl wˈʌn . kwˈɛsʧᵊnz : ˌAtˈin . ɹᵻplˈIz : sˈɛvənti sˈɪks ) .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Melinda T. Level, Teen Oracle 1. Questions 18. Replies 76."
+],
+"said": "m ə l ɪ n d ə t iː l ɛ v əl t iː n ɔːɹ ɹ ɪ k əl w a n k w ɛ s tʃ ə n z eɪ t iː n ɹ ᵻ p l aɪ z s ɛ v ə n i s ɪ k s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.89,
+"peak": -2.5,
+"level": -22.0,
+"head": -69.8,
+"tail": -88.2,
+"floor": -95.2,
+"pause": 0.49,
+"click": 14.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "76f22376",
+"text": "A big farm. It's a big farm.",
+"ps": "ɐ bˈɪɡ fˈɑɹm . ˌɪts ɐ bˈɪɡ fˈɑɹm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A big farm, it's a big farm."
+],
+"said": "ɐ b ɪ ɡ f ɑːɹ m ɪ t s ɐ b ɪ ɡ f ɑːɹ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.94,
+"peak": -6.9,
+"level": -22.0,
+"head": -62.7,
+"tail": -83.9,
+"floor": -100.7,
+"pause": 0.12,
+"click": 12.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a4a903fd",
+"text": "Snow forests are facing several threats.",
+"ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Snow forests are facing several threats."
+],
+"said": "s n oʊ f ɔːɹ ɹ ɪ s t ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s",
+"diff": [
+[
+"fˈɔɹəsts",
+6,
+"s",
+"t",
+-4.9
+]
+],
+"weak": 4.9,
+"bad": [],
+"dur": 2.35,
+"peak": -7.1,
+"level": -21.8,
+"head": -68.1,
+"tail": -83.7,
+"floor": -100.0,
+"pause": 0.06,
+"click": 14.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c5821dee",
+"text": "We find a long line of people waiting.",
+"ps": "wˌi fˈInd ɐ lˈɔŋ lˈIn ʌv pˈipᵊl wˈATɪŋ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"we find a long line of people waiting."
+],
+"said": "w iː f aɪ n d ɐ l ɔ ŋ l aɪ n ʌ v p iː p əl w eɪ ɾ ɪ ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.1,
+"peak": -5.4,
+"level": -21.8,
+"head": -63.5,
+"tail": -85.4,
+"floor": -100.7,
+"pause": 0.06,
+"click": 16.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "e842d7e8",
+"text": "Enjoying Being Alone.",
+"ps": "ɛnʤˈYɪŋ bˈiɪŋ əlˈOn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"enjoying being alone."
+],
+"said": "ɛ n dʒ oɪ ɪ ŋ b iː ɪ ŋ ɐ l oʊ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.45,
+"peak": -9.0,
+"level": -22.0,
+"head": -64.7,
+"tail": -81.8,
+"floor": -101.2,
+"pause": 0.01,
+"click": 18.1,
+"blip": 0
+}
+],
+"alt": {
+"w:arrival": 1,
+"w:sink-sank~487ce37e": "L1",
+"s:e842d7e8": 1,
+"s:3128442e": "L2",
+"s:c5821dee": "L0",
+"s:12476d1e": 4,
+"s:a4a903fd": 8,
+"w:eraser": "L2"
+}
+}

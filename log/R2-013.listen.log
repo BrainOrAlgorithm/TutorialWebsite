@@ -1,0 +1,20 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 580.50it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26882.09it/s]
+R2-013: 10 clips, 2 pass at once
+  seed 1: 8 tried, 2 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+  seed L0: 6 tried, 1 now pass
+  seed L1: 5 tried, 0 now pass
+  seed L2: 5 tried, 1 now pass
+  seed L3: 4 tried, 0 now pass
+LISTEN R2-013: clips 10 first 2 other seed 8 left 4
+LEFT w sink-sank~487ce37e | sink or sank. | Next word, sink or sink. / Next word. Sink or sank. | s ɪ ŋ k ɔːɹ s ɪ ŋ k | [('sˈæŋk', 1, 'æ', 'ɪ', -4.7)] 0.0 []
+LEFT s 12476d1e | Years later, when his talent was praised by people, he always said, "I'm still just Qin Qing's student." | Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student. / Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student. | j ɪɹ z l eɪ ɾ ɚ w ɛ n h ɪ z t æ l ə n t w ʌ z p ɹ eɪ z d b aɪ p iː p əl h iː ɔː l w eɪ z s ɛ d aɪ m s t ɪ l dʒ ʌ s t tʃ iː n tʃ iː ŋ s t uː d ə n t | [('ʧˈiŋz', 3, 'z', 'ŋ', -8.1)] 0.015 []
+LEFT s 3128442e | Growing up in Luoyang, a city in Henan province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang. | Growing up in Luoyang, a city in Henan Province known for its cultural relics and historical sites, Shen often used his compass to carve chalk into miniature versions of cultural relics and ancient buildings he saw in history books or around Luoyang. | ɡ ɹ oʊ ɪ ŋ ʌ p ɪ n l w aɪ j ɑː ŋ ɐ s ɪ ɾ i æ n h ə n ɑː n p ɹ ɑː v ɪ n s n oʊ n f ɜː ɹ ɪ t s k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d h ɪ s t oːɹ ɹ ɪ k əl s aɪ t s ʃ ɛ n ɑː f t ə n j uː z d h ɪ z k ʌ m p ə s t ə k ɑːɹ v tʃ ɑː k ɪ n t ə m ɪ n ɪ ə tʃ ɔːɹ v ɜː ʒ ə n z ʌ v k ʌ l tʃ ɹ əl ɹ ɛ l ɪ k s æ n d eɪ n tʃ ə n t b ɪ l d ɪ ŋ z h iː s ɑː ɪ n h ɪ s t ɹ i b ʊ k s ɔːɹ ɐ ɹ aʊ n d l w aɪ j ɑː ŋ | [('lwˌɔjˈɑŋ', 2, 'ɔ', 'aɪ', -4.8)] 0.0 []
+LEFT s a4a903fd | Snow forests are facing several threats. | Snow forests are facing several threats. | s n oʊ f ɔːɹ ɹ ɪ s t ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s | [('fˈɔɹəsts', 6, 's', 't', -4.9)] 0.0 []
