@@ -4402,7 +4402,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "She went to the park with her grandparents.",
             "zh": "她和爷爷奶奶一起去了公园。",
-            "see": "图印得太黑，只能大致看出有树和人影，左上角写着 Ella。官方答案说的是 grandparents（爷爷奶奶）。",
+            "see": "图里有三个人在公园里，中间的小女孩是 Ella。她左右两边是头发花白的爷爷和奶奶，三个人手拉着手。（原图印得太黑看不清，这幅图是照答案重新画的。）",
             "ask": "A 问 Who did Ella go to the park with last weekend?（Ella 上周末和谁一起去的公园？）Who … with 问的是“和谁一起”，所以 B 要说出一起去的人：她的爷爷奶奶。\nA 用了 did 和 last weekend（上周末），说的是过去的事，所以 B 的动词要用过去式。",
             "parts": [
               [
@@ -4493,7 +4493,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "Could you please sweep the floor?",
             "zh": "请你扫一下地，可以吗？",
-            "see": "图印得很不清楚，看不出人在做什么。官方答案说的是 sweep the floor（扫地）。",
+            "see": "图里有一个男孩拿着扫帚，正在把地上的碎纸和灰尘扫到一起，旁边放着簸箕。他在扫地。（原图印得太黑看不清，这幅图是照答案重新画的。）",
             "ask": "B 回答 Sorry, I have to make the bed（对不起，我得整理床铺）。先说 Sorry，再说自己有别的家务，说明 A 在请 B 做一件家务，B 没有答应。这件家务要看图来定，官方答案是扫地。\n客气地请别人做事，用 Could you please … ? 来问。",
             "parts": [
               [
@@ -4586,7 +4586,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "We should cut up the tomatoes.",
             "zh": "我们应该把西红柿切碎。",
-            "see": "图印得太黑，看不清细节。A 句里已经说了是 tomatoes（西红柿），官方答案说的是把西红柿切碎。",
+            "see": "图里有一块案板，一只手按着西红柿，另一只手拿着刀在切。案板上已经有切好的片和小块。（原图印得太黑看不清，这幅图是照答案重新画的。）",
             "ask": "A 问 What should we do with the tomatoes?（我们应该怎么处理这些西红柿？）B 要说出怎么做：把西红柿切碎。\nA 用了 should we（我们应该），所以 B 用 We should（我们应该）来回答。",
             "parts": [
               [
@@ -4752,7 +4752,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "What will the future be like?",
             "zh": "未来会是什么样子？",
-            "see": "图里是密密麻麻的一大群人。图印得比较黑，只能看出人很多。",
+            "see": "图里是一座城市：后面是高楼和列车，前面站着密密麻麻的一大群人。（原图印得太黑看不清，这幅图是照答案重新画的。）",
             "ask": "B 回答 There will be more people in cities in the future（未来城市里会有更多的人）。B 在说未来的样子，所以 A 问的是“未来会是什么样子”。\nB 用了 will（会）和 in the future（在未来），说的是以后的事，所以 A 也用 will 来问。",
             "parts": [
               [

@@ -1496,7 +1496,7 @@
 
   // 2026.06 高新区八年级下册期末英语真题 (1:1 超清原图 5/5：Q76-80 情景运用)
   setImg(['eng8b_gx_fin_2026_q76'], 'assets/exams/eng8b-gx-fin-2026/q76.png', 'A bouquet of flowers', 240);
-  setImg(['eng8b_gx_fin_2026_q77'], 'assets/exams/eng8b-gx-fin-2026/q77.png', 'Volunteer sorting waste', 240);
+  setImg('eng8b_gx_fin_2026_q77', 'assets/exams/eng8b-gx-fin-2026/q77_redraw.png?v=1', '第77题图：志愿者和四个垃圾桶', 320);
   setImg(['eng8b_gx_fin_2026_q78'], 'assets/exams/eng8b-gx-fin-2026/q78.png', 'The Old Man and the Sea by Hemingway', 240);
   setImg(['eng8b_gx_fin_2026_q79'], 'assets/exams/eng8b-gx-fin-2026/q79.png', 'Two men shaking hands', 240);
   setImg(['eng8b_gx_fin_2026_q80'], 'assets/exams/eng8b-gx-fin-2026/q80.png', 'English teacher Ella at ABC blackboard', 250);
@@ -4968,11 +4968,11 @@
   setImg('eng8a_hy_fin_26_read_a', 'assets/exams/eng8a-hy-fin-2026/read_a.png', '阅读A篇：Eat Well, Feel Great! 健康饮食指南图文海报', 560);
   setImg('eng8a_hy_fin_26_q23', 'assets/exams/eng8a-hy-fin-2026/q23.png', '第23题图', 220);
   setImg('eng8a_hy_fin_26_q38', 'assets/exams/eng8a-hy-fin-2026/q38.png', '第38题图：一天中人体皮质醇水平变化曲线图', 480);
-  setImg('eng8a_hy_fin_26_q76', 'assets/exams/eng8a-hy-fin-2026/q76.png', '第76题图', 220);
-  setImg('eng8a_hy_fin_26_q77', 'assets/exams/eng8a-hy-fin-2026/q77.png', '第77题图', 220);
-  setImg('eng8a_hy_fin_26_q78', 'assets/exams/eng8a-hy-fin-2026/q78.png', '第78题图', 220);
+  setImg('eng8a_hy_fin_26_q76', 'assets/exams/eng8a-hy-fin-2026/q76_redraw.png?v=1', '第76题图：小女孩和爷爷奶奶在公园', 320);
+  setImg('eng8a_hy_fin_26_q77', 'assets/exams/eng8a-hy-fin-2026/q77_redraw.png?v=1', '第77题图：男孩拿着扫帚', 320);
+  setImg('eng8a_hy_fin_26_q78', 'assets/exams/eng8a-hy-fin-2026/q78_redraw.png?v=1', '第78题图：案板上的西红柿和刀', 320);
   setImg('eng8a_hy_fin_26_q79', 'assets/exams/eng8a-hy-fin-2026/q79.png', '第79题图', 220);
-  setImg('eng8a_hy_fin_26_q80', 'assets/exams/eng8a-hy-fin-2026/q80.png', '第80题图', 220);
+  setImg('eng8a_hy_fin_26_q80', 'assets/exams/eng8a-hy-fin-2026/q80_redraw.png?v=1', '第80题图：高楼前面有很多人', 320);
   // === #246 2026年11月济南市历城区八年级上学期期中英语真题（3幅1:1原卷超清插图） ===
   setImg('eng8a_lc_mid_26_read_b', 'assets/exams/eng8a-lc-mid-2026/read_b.png', '阅读理解B篇原卷信息海报：The Folk Art Museum 传统民俗艺术博物馆参观指南', 560);
   setImg('eng8a_lc_mid_26_read_c', 'assets/exams/eng8a-lc-mid-2026/read_c.png', '阅读理解C篇原卷插图：奇幻童书封面与男孩飞鸟', 220);
@@ -4991,11 +4991,11 @@
   setImg('eng8a_gx_mid_26_writing_mindmap', 'assets/exams/eng8a-gx-mid-2026/writing_mindmap.png', '作文思维导图：我的好朋友', 520);
   // === #248 2026年4月济南市槐荫区八年级下学期期中英语真题（6幅1:1原卷超清插图） ===
   setImg('eng8b_hy_mid_26_read_a', 'assets/exams/eng8b-hy-mid-2026/read_a.png', '阅读理解A篇：FIRST AID FOR BURNS 烧伤急救指南图表', 560);
-  setImg('eng8b_hy_mid_26_q76',    'assets/exams/eng8b-hy-mid-2026/q76.png',    '第76题图', 230);
+  setImg('eng8b_hy_mid_26_q76', 'assets/exams/eng8b-hy-mid-2026/q76_redraw.png?v=1', '第76题图：雪山上的运动', 320);
   setImg('eng8b_hy_mid_26_q77',    'assets/exams/eng8b-hy-mid-2026/q77.png',    '第77题图', 230);
   setImg('eng8b_hy_mid_26_q78',    'assets/exams/eng8b-hy-mid-2026/q78.png',    '第78题图', 230);
   setImg('eng8b_hy_mid_26_q79',    'assets/exams/eng8b-hy-mid-2026/q79.png',    '第79题图', 230);
-  setImg('eng8b_hy_mid_26_q80',    'assets/exams/eng8b-hy-mid-2026/q80.png',    '第80题图', 230);
+  setImg('eng8b_hy_mid_26_q80', 'assets/exams/eng8b-hy-mid-2026/q80_redraw.png?v=1', '第80题图：两个男孩面对面大声说话', 320);
   // === #249 2025年12月济南高新区五校联考九年级上学期英语真题（10幅1:1原卷超清插图） ===
   setImg('eng9a_gx_5sc_25_read_a', 'assets/exams/eng9a-gx-5school-2025/read_a.png', '阅读理解A篇：Palmolive Soap 与 Lightning Freezer 两则复古英文商品广告', 560);
   setImg('eng9a_gx_5sc_25_q35_a',  'assets/exams/eng9a-gx-5school-2025/q35_a.png',  '第35题选项A篇章结构图', 150);
