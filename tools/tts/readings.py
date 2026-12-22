@@ -54,6 +54,7 @@ CONTEXT = [
     # read: past where the rule below cannot see it
     ("most kids *read* books to kill time", "ɹˈɛd"), ("until they all *read* the last one", "ɹˈɛd"), ("I *read* it twice", "ɹˈɛd"),
     ("I just *read* the article", "ɹˈɛd"), ("I *read* my speech draft", "ɹˈɛd"),
+    ("Snow *forests* are", "fˈɔɹəsts "),                                    # the extra blank keeps the plural s apart from "are"
     # weak words that were heard as another word ("in a school bag", "in the shop", "what I or an")
     ("not in *his* schoolbag", "hˌɪz"), ("in *this* shop is fresh", "ðˌɪs"), ("what *a* or an", "ˈA"), ("what a or *an*", "ˈæn"),
 ]
