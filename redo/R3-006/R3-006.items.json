@@ -1,0 +1,24 @@
+{
+ "id": "R3-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "sink / sank",
+   "pos": "v.",
+   "key": "sink-sank~487ce37e",
+   "text": "sink or sank.",
+   "ps": "sˈɪŋk ɔɹ sˈæŋk .",
+   "file": "audio/w/sink-sank~487ce37e.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The panda is eating bamboo.",
+   "key": "76534e0c",
+   "text": "The panda is eating bamboo.",
+   "file": "audio/s/R3-006/76534e0c.opus",
+   "ps": "ðə pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  }
+ ]
+}
