@@ -1,9 +1,9 @@
 """自检（README §4）：确认本机环境能生成和原版“一模一样”的音频（逐字节相同）。
 
 Usage: tools/tts/.venv/bin/python tools/tts/selftest.py
-  1) checks Python / package / ffmpeg / LAME versions and the model files (sha256),
+  1) checks Python / package / ffmpeg versions and the model files (sha256),
   2) generates the clips of selftest/paper.js into a temporary folder with gen_audio.py,
-  3) compares the sha256 of every MP3 with selftest/expected.json.
+  3) compares the sha256 of every clip with selftest/expected.json.
 Exit code 0 and "SELFTEST PASSED" = this machine reproduces the original audio bit for bit.
 Do NOT "fix" a failure by rewriting expected.json: a failure means the environment differs (README §7).
 """
@@ -62,11 +62,9 @@ if r.returncode != 0:
     print(r.stdout[-2000:], r.stderr[-3000:])
     sys.exit("SELFTEST FAILED: gen_audio.py did not run")
 got = {}
-for p in sorted(glob.glob(os.path.join(aud, "**", "*.mp3"), recursive=True)):
+for p in sorted(glob.glob(os.path.join(aud, "**", "*.opus"), recursive=True)):
     data = open(p, "rb").read()
     got[os.path.relpath(p, aud)] = hashlib.sha256(data).hexdigest()
-    if b"LAME3.100" not in data:
-        fail(f"{os.path.relpath(p, aud)}: MP3 not written by LAME 3.100")
 
 if "--write-expected" in sys.argv:            # maintainers only, on the reference machine
     json.dump(got, open(EXPECTED, "w"), indent=1, sort_keys=True)

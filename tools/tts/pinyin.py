@@ -44,10 +44,12 @@ VALID = {k: set(v.split()) for k, v in {
 }.items()}
 # Western / other names that happen to be spelled with real pinyin syllables: read as English
 NOT_PINYIN = set("""linda luke julie heidi annie katie lesa neha maman mina lila maren anika karina rica kakeya wadongo bodi
-menlo""".split())
+menlo amanda dana luca alia timo sheibani juliane""".split())
 # Chinese words written in lower case in the papers (a lower-case word is otherwise never read as pinyin)
 LOWER_PINYIN = set("""guzheng erhu suona ruan qixianqin qilin zongzi jiaozi jianzi baduanjin cuju loumajiao xianhan wenpan
-zi fu wang ceng""".split())
+zi fu wang ceng kuaiban mantou pindou pingshu xiangsheng xiao tongcao tongtuo dizi baozi ren""".split())
+# pinyin with tone marks, as written in the papers
+TONED = set("chī nǐ fàn míng miàn bāo wǒ hǎo tiān jiàn".split())
 # dictionary has no entry and the fallback guesses these wrong: say them the way people do
 SAY = {
     "alejo": "əlˈAhO", "aston": "ˈæstən", "alxa": "ˈɑlʃɑ", "antoine": "æntwˈɑn", "csikszentmihalyi": "ʧˌiksɛntmihˈIi",

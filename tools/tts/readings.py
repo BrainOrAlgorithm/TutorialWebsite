@@ -17,10 +17,18 @@ SAY = {
     "ginkgohill": "ɡˈɪŋkOhˌɪl", "elderlycenter": "ˈɛldəɹlisˌɛntəɹ",
     "fujian": "fˌuʤjˈɛn", "dalian": "dˌɑljˈɛn", "shenzhen": "ʃˌɛnʤˈɛn", "yaming": "jˌɑmˈiŋ", "daming": "dˌɑmˈiŋ", "daxing": "dˌɑʃˈiŋ",
     "puning": "pˌunˈiŋ", "anna": "ˈænə", "clara": "klˈɛɹə", "tours": "tˈʊɹz", "jarrod": "ʤˈæɹəd", "unnoticed": "ˌʌnnˈOTᵻst",
+    "amanda": "əmˈændə", "dana": "dˈAnə", "luca": "lˈukə", "alia": "ˈɑliə", "timo": "tˈimO", "sheibani": "ʃAbˈɑni", "juliane": "ʤˌuliˈæn",
+    "koepcke": "kˈɛpkə", "kail": "kˈAl", "paige": "pˈAʤ", "chenault": "ʃənˈO", "goghs": "ɡˈOz", "goines": "ɡˈYnz", "jaya": "ʤˈIə",
+    "douglas": "dˈʌɡləs", "lucas": "lˈukəs", "maría": "məɹˈiə", "hofstadter": "hˈɔfstˌætəɹ", "contreras-franco": "kəntɹˌɛɹəsfɹˈæŋkO",
+    "asics": "ˈæsɪks", "palmolive": "pˌɑmˈɑlɪv", "iimedia": "ˌIˌImˈidiə", "culturalshow": "kˈʌlʧəɹəlʃˌO", "ultraman": "ˈʌltɹəmˌæn",
+    "affects": "əfˈɛkts", "disguise": "dɪsɡˈIz", "typed": "tˈIpt", "vera": "vˈɛɹə", "sooooo": "sˈO", "18th": "ˌAtˈinθ",
+    "first-degree": "fˌɜɹstdəɡɹˈi", "third-degree": "θˌɜɹddəɡɹˈi", "luoyang": "lwˌɔjˈɑŋ", "yantai": "jˌɛntˈI", "lingling": "lˌiŋlˈiŋ",
+    "xinjiang": "ʃˌinʤjˈɑŋ", "ren": "ɹˈən", "hutong": "hˌutˈʊŋ", "hutongs": "hˌutˈʊŋz",
     "coff": "sˌiˌOˌɛfˈɛf",                                                    # initials of a festival, said letter by letter
 }
 NAMES = set("yi xu yue tan gui han jin peng tang yang yin".split())
 DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reuse".split()}
+DEFAULT["excuse"] = "n"
 
 CONTEXT = [
     ("holiday comes to a *close*", "klˈOz"), ("*close* unneeded browser tabs", "klˈOz"),
@@ -29,6 +37,11 @@ CONTEXT = [
     ("fully *reuses* rainwater", "ɹijˈuzᵻz"), ("production *increases*,", "ɪnkɹˈisᵻz"), ("*increase* by.", "ɪnkɹˈis"),
     ("*graduate* from", "ɡɹˈæʤəwˌAt"), ("*separate* A from", "sˈɛpəɹˌAt"),
     ("the fish *used* to swim", "jˈuzd"),                                    # the energy (that) the fish used, in order to swim
+    ("FIRST *AID* FOR", "ˈAd"), ("*Live* Streaming", "lˈIv"), ("*live* streaming", "lˈIv"), ("listen to music, *use* earphones", "jˈuz"),
+    ("the wind *read* your", "ɹˈid"), ("When we *read* about characters", "ɹˈid"),
+    ("such hard things until I *read* If", "ɹˈɛd"), ("since I *read* that book", "ɹˈɛd"), ("when I *read* the end of the story", "ɹˈɛd"),
+    ("I *read* a science book and a storybook", "ɹˈɛd"), ("We *read* the story of this idiom before", "ɹˈɛd"),
+    ("I *read* a book about life at university", "ɹˈɛd"), ("I *read* three books during the winter", "ɹˈɛd"),
     # read: past where the rule below cannot see it
     ("most kids *read* books to kill time", "ɹˈɛd"), ("until they all *read* the last one", "ɹˈɛd"), ("I *read* it twice", "ɹˈɛd"),
     ("I just *read* the article", "ɹˈɛd"), ("I *read* my speech draft", "ɹˈɛd"),
@@ -39,7 +52,7 @@ HAVE = set("have has had 've haven't hasn't hadn't having".split())
 BASE = set("to will would can could shall should may might must do does did 'll 'd let let's please cannot don't doesn't didn't won't "
            "can't couldn't wouldn't shouldn't n't help or and".split())
 SKIP = set("often usually always sometimes never also just only even ever once almost easily still already not n't really quickly "
-           "then both all secretly carefully actually".split())
+           "then both all secretly carefully actually hardly recently".split())
 PAST = set("yesterday last ago once".split())
 PLURAL = set("i we you they".split())
 READ, READ_PAST = "ɹˈid", "ɹˈɛd"

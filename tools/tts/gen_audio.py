@@ -1,16 +1,18 @@
 """泉城题库 · 自制英语发音生成脚本（单词 + 句子），详细说明见同目录 README.md。
 
 Generate word + sentence audio for one paper with Kokoro-82M (voice af_heart, speed 0.95),
-MP3 VBR q8, mono, 24 kHz.  Output is bit-for-bit reproducible: every clip is synthesised with
+Opus (words 48 kbps, sentences 32 kbps), mono, 24 kHz.  Output is bit-for-bit reproducible: every clip is synthesised with
 its own fixed random seed, a fixed thread count and CPU kernels capped at AVX2 (see README §6).
 
 Usage (run from anywhere):
   tools/tts/.venv/bin/python tools/tts/gen_audio.py <paperId> [--words-only|--sentences-only]
          [--force] [--changed|--dry] [--paper-file F] [--audio-root DIR] [--records-dir DIR]
-Writes <audio-root>/w/<slug>.mp3            (word clips, shared by all papers)
-       <audio-root>/s/<paperId>/<fnv8>.mp3  (sentence clips, one folder per paper)
+         [--only F] [--alt F]
+  --only F: JSON list of "w:<key>" / "s:<key>": generate only these clips.  --alt F: JSON map {"w:<key>": n}, see alt_seeds.json.
+Writes <audio-root>/w/<slug>.opus            (word clips, shared by all papers)
+       <audio-root>/s/<paperId>/<fnv8>.opus  (sentence clips, one folder per paper)
        <records-dir>/<paperId>.items.json   (exactly what was spoken for every clip: text + phonemes)
-Existing MP3 files are never overwritten unless --force is given.
+Existing clips are never overwritten unless --force is given.
 """
 import os, sys
 
@@ -38,6 +40,9 @@ def _arg(name, default):
 AUD = _arg("--audio-root", os.path.join(ROOT, "audio"))
 RECORDS = _arg("--records-dir", os.path.join(HERE, "records"))
 PAPER_FILE = _arg("--paper-file", None)
+ONLY = _arg("--only", None)
+ALT_FILE = _arg("--alt", os.path.join(HERE, "alt_seeds.json"))
+EXT = ".opus"
 VOICE = "af_heart"
 SPEED_WORD = 0.95
 SPEED_SENT = 0.95
@@ -87,8 +92,10 @@ def fnv8(s):
     return "%08x" % h
 
 def clip_seed(kind, key):
-    """Each clip gets its own fixed random seed, derived from its file key (README §6)."""
-    return int(fnv8(kind + ":" + key), 16)
+    """Each clip gets its own fixed random seed, derived from its file key (README §6).
+    A clip that did not pass the listening check with seed 0 uses seed number n (alt_seeds.json)."""
+    n = ALT.get(kind + ":" + key, 0)
+    return int(fnv8(kind + ":" + key + (f"#{n}" if n else "")), 16)
 
 def word_slug(w):
     k = w.lower().replace("’", "'").replace("‘", "'")
@@ -213,8 +220,16 @@ def drop_hint(m):                                                             # 
     a, h = m.group(1).lower(), m.group(2)
     return m.group(1) if a[:2] == h[:2] or (a, h) in HINT_FORMS else m.group(0)
 
+TONES = str.maketrans("āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ", "aaaaeeeeiiiioooouuuuvvvv")
 def speech_text_sentence(en):
-    s = say_abbr(en)
+    s = re.sub(r"-{2,}", "–", en)                                             # 2:00 p.m. -- 5:00 p.m.
+    s = re.sub(r"^\s*\d+\.\s*_{2,}\s+(?=[A-Z].*\.\s*$)", "", s)               # "41. ______ Taking action ... families.": a whole sentence follows the blank
+    s = re.sub(r"\b1/70 of\b", "one seventieth of", s)
+    s = re.sub(r"\bShenzhou-(?=\d)", "Shenzhou ", s)
+    s = re.sub(r"(?<=[a-z]{2})\((?=[A-Za-z0-9]{2})", " (", s)                  # Liu Yuxi(772-842)
+    s = re.sub(r"(\d) mins?\b\.?", r"\1 minutes", s)
+    s = re.sub(r"\bRd\.(?=\s+[A-Z])", "Road,", s)
+    s = say_abbr(s)
     s = re.sub(r"[（(]([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*)[,，;；]?\s*[" + CJK + r"]+[)）]", r" (\1)", s)   # (BCI脑机接口): keep the English
     s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）](?=([A-Za-z0-9])?)", lambda m: " " if m.group(1) else "", s)   # (参与者) glosses
     s = SPECIAL_S.get(s.strip(), s)
@@ -240,7 +255,7 @@ def speech_text_sentence(en):
     s = re.sub(r"(\d{1,2}:\d\d(?:\s*[ap]\.m\.)?|\d\s*[ap]\.m\.)\s*[-–—~]\s*(?=\d)", r"\1 to ", s)   # 9:00 a.m.–12:00 p.m., 2:00 - 3:30 p.m.
     s = re.sub(r"\b(\d{1,2}):00 to (?=\d{1,2}:\d\d\s*[ap]\.m\.)", lambda m: n2w(int(m.group(1))) + " to ", s)   # ten to eleven thirty a.m.
     s = re.sub(r"^\s*(?:[(（]?\d{1,2}[.)）、]|[\u2460-\u2473])\s*(?=[A-Za-z\"“])", "", s)   # list numbers "2. Sign up" read as "two sign up"
-    s = re.sub(r"[•●▪◆★☆☁✓✔►▶■□◇※☑☐♡▲△⚠☀✕*]+", " ", s)                # bullets, boxes, *Title* stars
+    s = re.sub(r"(?:[•●▪◆★☆☁☕✓✔►▶■□◇※☑☐♡▲△⚠☀✕*]|√(?!\s*\d))+", " ", s)                # bullets, boxes, *Title* stars
     s = re.sub(r"\[([^\]]*)\]", r"\1", s)
     s = s.replace("｜", ". ").replace("|", ". ")
     s = re.sub(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*|\bwww\.[\w-]+(?:\.[\w-]+)+", say_address, s)   # before numbers: amy20@...
@@ -266,7 +281,7 @@ def speech_text_sentence(en):
     s = re.sub(r"(\d)\s*m²", r"\1 square meters", s)
     s = re.sub(r"\(\s*[↔↕←→↑↓]+\s*\)", "", s)
     s = re.sub(r"\s*[↔↕←→↑↓]+\s*", ", ", s)
-    s = re.sub(r"\ba\(n\)\s+(?=([A-Za-z]))", lambda m: "an " if m.group(1) in "aeiouAEIOU" else "a ", s)   # a(n) outgoing -> an outgoing
+    s = re.sub(r"\ba ?\((?:an|n)\)\s+(?=([A-Za-z]))", lambda m: "an " if m.group(1) in "aeiouAEIOU" else "a ", s)   # a(n) outgoing -> an outgoing
     s = re.sub(r"(\d)\s*[–—]\s*(\d)", r"\1 to \2", s)                   # 2–4 people
     s = re.sub(r"(a\.m\.|p\.m\.)\s*[–—-]\s*", r"\1 to ", s)
     s = re.sub(r"(?<![\w.)\-–])[-−–](?=\d)", "minus ", s)                   # -20°C
@@ -289,6 +304,8 @@ GRAM = {"时间": "time", "形容词最高级": "superlative", "形容词比较�
         "最高级": "superlative", "比较级": "comparative", "助动词": "auxiliary verb", "主语": "subject", "形容词": "adjective",
         "副词": "adverb", "动词": "verb", "动词原形": "base verb"}
 QUESTION = re.compile(r"^((?:How (?:much|many|old|high|long|far|often|tall|big|heavy|soon|wide|deep))|(?:What (?:time|colou?r|day|size|kind)))\s*(?:\.{2,}|…+)\s*\?.*$", re.I)
+PAIRS = [("for one thing", "for another"), ("on the one hand", "on the other hand"), ("at some times", "at other times"), ("some", "others"),
+         ("one", "the other"), ("the more", "the more")]                      # one ... the other ...: only the fixed words are read
 FULL_FORMS = {"do it yourself", "telephone", "maximum", "have been to"}        # DIY (do it yourself): the bracket is a second way to say it
 def speech_text_word(w):
     s = QUESTION.sub(r"\1?", w.strip())                                        # How much ...? -> How much?
@@ -298,6 +315,10 @@ def speech_text_word(w):
         return "the more something, the something."
     if re.search(r"(?:\.{2,}|…|\?).*\s…{2,}$", s):                              # "How about ...? ……": the dots after the entry belong to its Chinese
         s = re.sub(r"\s…{2,}$", "", s)
+    for a, b in PAIRS:
+        s = re.sub(rf"^{a} ?(?:\.{{2,}}|…+)\s*,?\s*{b}(?:\s*(?:\.{{2,}}|…+))?$", f"{a}, {b}", s)
+    s = re.sub(r"\bNo\.\s*(?=\d)", "number ", s)
+    s = re.sub(r"^cm\.?$", "centimeter", s)
     if s.count("+") == 1:                                                     # "what a + adj. + n." keeps every slot
         s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)          # call sb + n.
     s = s.replace("…", "...")
@@ -340,7 +361,7 @@ def speech_text_word(w):
         else:
             out.append(t)
     s = " ".join(out)
-    if "something" in s and re.search(r"\.{2,}", w) and re.search(r"\b(about|of|as|into|from|to|for|with|at|in|on|out of)$", s):
+    if "something" in s and re.search(r"\.{2,}|…", w) and re.search(r"\b(about|of|as|into|from|to|for|with|at|in|out of)$|^(?:spend|focus) .* on$", s):   # but: leave ... on, from ... on
         s += " something"
     s = re.sub(r"\s*[(（](=\s*)?([^()（）]*)[)）]", lambda m: (", " if m.group(1) or m.group(2) in FULL_FORMS else " ") + m.group(2), s).strip()
     s = numbers_units(s)
@@ -354,32 +375,38 @@ def speech_text_word(w):
     return s
 
 # ---------------------------------------------------------------- audio helpers
-def trim(a, thr_db=-45, pad_s=(0.06, 0.10)):
-    if len(a) == 0:
-        return a
-    env = np.abs(a)
-    thr = 10 ** (thr_db / 20) * max(env.max(), 1e-6)
-    idx = np.where(env > thr)[0]
-    if len(idx) == 0:
-        return a
-    s = max(0, idx[0] - int(pad_s[0] * SR))
-    e = min(len(a), idx[-1] + int(pad_s[1] * SR))
-    a = a[s:e].copy()
-    f = int(0.008 * SR)                       # 8 ms fades, no clicks
-    if len(a) > 2 * f:
-        a[:f] *= np.linspace(0, 1, f)
-        a[-f:] *= np.linspace(1, 0, f)
-    return a
+LEVEL_DB, PEAK_DB = -22.0, -1.5                 # every clip gets the same speaking level (plain gain, no compression)
 
-def encode_mp3(a, path):
+def finish(a, pad_s, thr_db=-45):
+    """Cut the silence at both ends, put exactly pad_s seconds of silence there, set the speaking level."""
+    env = np.abs(a)
+    idx = np.where(env > 10 ** (thr_db / 20) * max(env.max(), 1e-6))[0] if len(a) else []
+    if len(idx) == 0:
+        raise RuntimeError("no sound")
+    on, off = idx[0], idx[-1] + 1
+    s, e = max(0, on - int(0.03 * SR)), min(len(a), off + int(0.10 * SR))    # keep the soft beginning and the natural ending
+    x = a[s:e].astype(np.float64)
+    fi, fo = min(on - s, int(0.008 * SR)), min(e - off, int(0.03 * SR))        # fades lie outside the word itself: no clicks, nothing lost
+    if fi: x[:fi] *= np.linspace(0, 1, fi)
+    if fo: x[-fo:] *= np.linspace(1, 0, fo)
+    n = len(x) // 480
+    rms = np.sqrt((x[:n * 480].reshape(n, 480) ** 2).mean(1)) if n else np.array([np.sqrt((x ** 2).mean())])
+    level = np.sqrt((rms[rms > rms.max() * 0.05] ** 2).mean())
+    x *= min(10 ** (LEVEL_DB / 20) / level, 10 ** (PEAK_DB / 20) / np.abs(x).max())
+    pre, post = int(pad_s[0] * SR) - (on - s), int(pad_s[1] * SR) - (e - off)
+    return np.concatenate([np.zeros(max(0, pre)), x, np.zeros(max(0, post))]).astype(np.float32)
+
+def encode(a, path, kbps):
+    """Opus: at 32-48 kbps hardly distinguishable from the model's own waveform (PESQ 4.45-4.55 of 4.64; the MP3 setting used before: 3.7)."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    pcm = (np.clip(a, -1, 1) * 32767).astype("<i2").tobytes()
-    tmp = f"{path}.{os.getpid()}.part"           # write to a temp file, then rename: a half-written MP3 never exists
-    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                    "-c:a", "libmp3lame", "-q:a", "8", "-ar", str(SR), "-ac", "1",
-                    "-map_metadata", "-1", "-id3v2_version", "0", "-write_id3v1", "0", "-f", "mp3", tmp],
-                   input=pcm, check=True)
+    tmp = f"{path}.{os.getpid()}.part"           # write to a temp file, then rename: a half-written clip never exists
+    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-c:a", "libopus", "-b:a", f"{kbps}k", "-application", "audio", "-frame_duration", "20", "-page_duration", "2000000",
+                    "-map_metadata", "-1", "-fflags", "+bitexact", "-flags:a", "+bitexact", "-f", "ogg", tmp],
+                   input=a.astype("<f4").tobytes(), check=True)
     os.replace(tmp, path)
+
+ALT = json.load(open(ALT_FILE)) if os.path.exists(ALT_FILE) else {}
 
 # ---------------------------------------------------------------- main
 def main():
@@ -408,7 +435,7 @@ def main():
 
     sys.path.insert(0, HERE)
     import readings
-    from pinyin import pinyin_phonemes, SURNAMES, LOWER_PINYIN, SAY as SAY_NAMES
+    from pinyin import pinyin_phonemes, SURNAMES, LOWER_PINYIN, TONED, SAY as SAY_NAMES
     SAY = {**SAY_NAMES, **readings.SAY}
     TITLES = {"mr", "mrs", "ms", "miss", "dr"}
     unknown = []
@@ -432,6 +459,7 @@ def main():
             p = pinyin_phonemes(m.group(1) if m else w)
             return (p + "z") if (p and m) else p
         pin = {id(t): pin_of(t.text) for t in words if cap(t) or t.text in LOWER_PINYIN}
+        base = lambda t: re.sub(r"['’]s$", "", t.text.lower())
         mark = set(id(t) for t in words if pin.get(id(t)) and bad(t))      # unknown words that are pinyin: Wang's, guzheng, erhu
         pos_in = {id(t): k for k, t in enumerate(toks)}
         adjacent = lambda a, b: pos_in[id(b)] == pos_in[id(a)] + 1        # no punctuation between
@@ -450,7 +478,7 @@ def main():
             if (nxt is not None and adjacent(t, nxt) and cap(nxt) and pin.get(id(nxt)) and t.text.lower() in SURNAMES
                     and (t.text.lower(), nxt.text.lower()) not in NOT_NAMES):
                 mark.add(id(t)); mark.add(id(nxt))
-            if t.text.lower() in readings.NAMES:         # Peng believes ..., Han and Tang clothes
+            if base(t) in readings.NAMES:                # Xu's        # Peng believes ..., Han and Tang clothes
                 mark.add(id(t))
             # Tang Dynasty
             if nxt is not None and adjacent(t, nxt) and nxt.text == "Dynasty":
@@ -481,6 +509,12 @@ def main():
                 lo = [x for x in g0(t.text.lower())[1]]
                 if len(lo) == 1 and lo[0].phonemes and "❓" not in lo[0].phonemes:
                     t.phonemes = lo[0].phonemes; mark.add(id(t))
+        for i, t in enumerate(toks):
+            m = re.sub(r"[^a-z]", "", (t.text or "").lower().translate(TONES))
+            if (t.text or "").lower() != (t.text or "").lower().translate(TONES) and (t.text or "") in TONED:   # nǐ hǎo, míng tiān jiàn
+                t.phonemes = pinyin_phonemes(m); mark.add(id(t))
+            if t.text == "No." and not re.match(r"\d", (toks[i + 1].text or "") if i + 1 < len(toks) else ""):   # "No. We will go to a farm.": not "number"
+                t.phonemes = "nˈO."; mark.add(id(t))
         for t in words:                                  # Ms without a dot: /mɪz/, not "M S"
             if t.text == "Ms":
                 t.phonemes = "mˈɪz"; mark.add(id(t))
@@ -508,9 +542,9 @@ def main():
         return synth_tokens(phonemize(text), speed, seed)
 
     # Words: a word read entirely on its own comes out unnatural (edge breaths, "face"->"vase", "since"->"sinsa").
-    # So each word is read as the second sentence after a short lead-in, "Say the word. <word>.",
+    # So each word is read as the second sentence after a short lead-in, "Now, listen to this one. <word>.",
     # and cut out at the pause between the two sentences (located with the model's own phoneme timestamps).
-    LEAD = "Say the word."
+    LEAD = "Now, listen to this one."              # leaves the longest clean pause before the word (2026-12-22 test: at least 145 ms)
     lead_n = len(phonemize(LEAD))
 
     def word_tokens(text):
@@ -528,7 +562,7 @@ def main():
         a = out.audio.numpy()
         t_end = tks[lead_n - 1].end_ts; t_start = tks[lead_n].start_ts
         cut = int(((t_end + t_start) / 2) * SR)
-        fr = 240; lo = max(0, cut - 2880); hi = max(lo + 1, min(len(a) - fr, cut + 2880))
+        fr = 240; lo = max(0, cut - 3600); hi = max(lo + 1, min(len(a) - fr, cut + 3600))
         e = [(float(np.sqrt(np.mean(a[i:i + fr] ** 2))), i) for i in range(lo, hi, 120)]
         cut = min(e)[1] + fr // 2
         return a[cut:]
@@ -541,6 +575,7 @@ def main():
                     print(json.dumps([[t.text, t.phonemes, t.tag] for t in phonemize(line)], ensure_ascii=False)); continue
                 print(line, "->", " ".join((t.phonemes or "") for t in phonemize(speech_text_sentence(line))))
         print("UNKNOWN:", sorted(set(unknown))); return
+    only = set(json.load(open(ONLY))) if ONLY else None
     items = []
     # ---- words (shared folder; heteronyms get a POS-specific file)
     if do_w:
@@ -567,14 +602,16 @@ def main():
                     head[0].phonemes = p
                     key = slug + "_" + pc
             ps = " ".join(t.phonemes or "" for t in toks_w)
-            path = os.path.join(AUD, "w", key + ".mp3")
+            path = os.path.join(AUD, "w", key + EXT)
             items.append({"kind": "w", "w": w, "pos": pos, "key": key, "text": text, "ps": ps, "file": os.path.relpath(path, os.path.dirname(AUD))})
+            if only is not None and "w:" + key not in only:
+                continue
             if os.path.exists(path) and not force and (not changed_only or prev.get(items[-1]["file"]) == (text, ps)):
                 continue
             if dry:
                 print("CHANGED W", key, "|", text, "|", prev.get(items[-1]["file"], (None, None))[1], "->", ps, flush=True); continue
             a = synth_word(all_w, SPEED_WORD, clip_seed("w", key))
-            encode_mp3(trim(a), path)
+            encode(finish(a, (0.08, 0.15)), path, 48)
             print("W", key, "|", text, "|", ps, flush=True)
     # ---- sentences (per paper)
     if do_s:
@@ -584,16 +621,18 @@ def main():
             if not re.search(r"[A-Za-z]{2,}", text) or text.strip(" .") == "blank":
                 continue
             key = fnv8(norm_sentence(en))
-            path = os.path.join(AUD, "s", pid, key + ".mp3")
+            path = os.path.join(AUD, "s", pid, key + EXT)
             toks_s = phonemize(text)
             ps = " ".join((t.phonemes or "") for t in toks_s)
             items.append({"kind": "s", "sec": st["sec"], "en": en, "key": key, "text": text, "file": os.path.relpath(path, os.path.dirname(AUD)), "ps": ps})
+            if only is not None and "s:" + key not in only:
+                continue
             if os.path.exists(path) and not force and (not changed_only or prev.get(items[-1]["file"]) == (text, ps)):
                 continue
             if dry:
                 print("CHANGED S", key, "|", text, "\n   old:", prev.get(items[-1]["file"]), "\n   new:", ps, flush=True); continue
             a = synth_tokens(toks_s, SPEED_SENT, clip_seed("s", key))
-            encode_mp3(trim(a, pad_s=(0.05, 0.15)), path)
+            encode(finish(a, (0.06, 0.18)), path, 32)
             print("S", key, "|", text, flush=True)
     os.makedirs(RECORDS, exist_ok=True)
     print("UNKNOWN TOKENS:", sorted(set(unknown)))

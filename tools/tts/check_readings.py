@@ -1,14 +1,17 @@
 """List every reading a person should look at (README §5, step 4).  Whisper cannot find these mistakes: it compares with
 the text after conversion, and it "hears" the right word even when the wrong sound was made.
 
-Usage: tools/tts/.venv/bin/python tools/tts/check_readings.py [out_dir]        (default: tools/tts/logs/readings)
+Usage: tools/tts/.venv/bin/python tools/tts/check_readings.py <ids-file> [out_dir]        (one paper id per line; default out_dir: tools/tts/logs/readings)
   rewrites.txt   sentences / entries whose spoken text is not simply the printed text
   dictionary.txt words whose phonemes differ from the CMU Pronouncing Dictionary (needs: uv pip install cmudict)
+  unknown.txt    words that are not in CMUdict (names, pinyin, new words), with their phonemes
+  tokens.json    every text with its words and phonemes
   two_ways.txt   words read in more than one way, with the words around every occurrence
 """
 import collections, glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(HERE, "logs", "readings")
+IDS = sys.argv[1]
+OUT = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.join(HERE, "logs", "readings")
 os.makedirs(OUT, exist_ok=True)
 
 def rules():                                          # the text rules of gen_audio.py, without loading the model
@@ -19,10 +22,10 @@ def rules():                                          # the text rules of gen_au
     return g
 
 g = rules(); S, W = {}, {}
-for f in sorted(glob.glob(os.path.join(HERE, "records", "*.items.json"))):
-    for i in json.load(open(f, encoding="utf-8"))["items"]:
-        if i["kind"] == "s": S.setdefault(i["en"], g["speech_text_sentence"](i["en"]))
-        else: W.setdefault(i["w"], g["speech_text_word"](i["w"]))
+for pid in open(IDS).read().split():                   # everything that is read aloud, taken from the papers themselves
+    d = json.loads(subprocess.run(["node", os.path.join(HERE, "extract.js"), pid], capture_output=True, text=True, check=True).stdout)
+    for i in d["sentences"]: S.setdefault(i["en"], g["speech_text_sentence"](i["en"]))
+    for i in d["words"]: W.setdefault(i["w"], g["speech_text_word"](i["w"]))
 plain = lambda x: re.sub(r"[^a-z0-9']+", " ", g["norm_sentence"](x).lower()).strip()
 with open(os.path.join(OUT, "rewrites.txt"), "w", encoding="utf-8") as f:
     for a, b in list(S.items()) + list(W.items()):
@@ -31,7 +34,7 @@ with open(os.path.join(OUT, "rewrites.txt"), "w", encoding="utf-8") as f:
 # ---- phonemes of every token, four processes
 lines = [x for x in dict.fromkeys(list(S.values()) + list(W.values())) if x.strip()]
 parts = [lines[i::4] for i in range(4)]; env = {**os.environ, "PS_TEST": "tokens", "OMP_NUM_THREADS": "1"}
-some = os.path.basename(sorted(glob.glob(os.path.join(HERE, "records", "*.items.json")))[0])[:-11]
+some = open(IDS).read().split()[0]
 ps = [subprocess.Popen([sys.executable, os.path.join(HERE, "gen_audio.py"), some], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                        stderr=subprocess.DEVNULL, text=True, env=env) for _ in parts]
 import threading
@@ -40,6 +43,7 @@ def run(k): res[k] = [json.loads(l) for l in ps[k].communicate("\n".join(parts[k
 th = [threading.Thread(target=run, args=(k,)) for k in range(4)]; [t.start() for t in th]; [t.join() for t in th]
 assert all(len(r) == len(p) for r, p in zip(res, parts)), "token output is incomplete"
 toks = [t for r in res for t in r]
+json.dump([[l, T] for k in range(4) for l, T in zip(parts[k], res[k])], open(os.path.join(OUT, "tokens.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
 two = collections.defaultdict(lambda: collections.defaultdict(list)); count = collections.Counter(); example = {}
 for T in toks:
@@ -87,4 +91,7 @@ if entries:
             w = t.lower().replace("’", "'").strip("'"); d = [cmu(x) for x in entries.get(w, [])]
             if d and norm(p) not in {norm(x) for x in d}: n += 1; f.write(f"{t} {p} | CMU: {' / '.join(d)} | x{c} | {example[(t, p)]}\n")
     print("dictionary.txt:", n, "words to look at")
+    with open(os.path.join(OUT, "unknown.txt"), "w", encoding="utf-8") as f:
+        for (t, p), c in sorted(count.items(), key=lambda x: x[0][0].lower()):
+            if t.lower().replace("’", "'").strip("'") not in entries: f.write(f"{t} {p} x{c} | {example[(t, p)]}\n")
 print("written to", OUT)
