@@ -1,0 +1,60 @@
+{
+ "id": "R4-011",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "where",
+   "pos": "adv.",
+   "key": "where",
+   "text": "where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Certainly",
+   "pos": "adv.",
+   "key": "certainly~fe461bf2",
+   "text": "Certainly.",
+   "ps": "sˈɜɹtᵊnli .",
+   "file": "audio/w/certainly~fe461bf2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Although",
+   "pos": "conj.",
+   "key": "although~ef63b5b3",
+   "text": "Although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although~ef63b5b3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whoever",
+   "pos": "pron.",
+   "key": "whoever",
+   "text": "whoever.",
+   "ps": "huˈɛvəɹ .",
+   "file": "audio/w/whoever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Carefully",
+   "pos": "adv.",
+   "key": "carefully~125c6958",
+   "text": "Carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully~125c6958.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Give away",
+   "pos": "v. phr.",
+   "key": "give-away~3b45db36",
+   "text": "Give away.",
+   "ps": "ɡˈɪv əwˈA .",
+   "file": "audio/w/give-away~3b45db36.opus"
+  }
+ ]
+}
