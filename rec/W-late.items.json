@@ -1,0 +1,1113 @@
+{
+ "id": "W-late",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "here comes ...",
+   "pos": "phr.",
+   "key": "here-comes~b7733764",
+   "text": "here comes.",
+   "ps": "hˈɪɹ kˈʌmz .",
+   "file": "audio/w/here-comes~b7733764.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "he",
+   "pos": "pron.",
+   "key": "he",
+   "text": "he.",
+   "ps": "hˈi .",
+   "file": "audio/w/he.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Maybe",
+   "pos": "adv.",
+   "key": "maybe~b338c84b",
+   "text": "Maybe.",
+   "ps": "mˈAbi .",
+   "file": "audio/w/maybe~b338c84b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Secretly",
+   "pos": "adv.",
+   "key": "secretly~a518203a",
+   "text": "Secretly.",
+   "ps": "sˈikɹətli .",
+   "file": "audio/w/secretly~a518203a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Gradually",
+   "pos": "adv.",
+   "key": "gradually~6f7ac1f2",
+   "text": "Gradually.",
+   "ps": "ɡɹˈæʤəwəli .",
+   "file": "audio/w/gradually~6f7ac1f2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Sorry",
+   "pos": "adj.",
+   "key": "sorry~ed28de2a",
+   "text": "Sorry.",
+   "ps": "sˈɔɹi .",
+   "file": "audio/w/sorry~ed28de2a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "All",
+   "pos": "pron.",
+   "key": "all~75afe364",
+   "text": "All.",
+   "ps": "ˈɔl .",
+   "file": "audio/w/all~75afe364.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Anything",
+   "pos": "pron.",
+   "key": "anything~023e8617",
+   "text": "Anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything~023e8617.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Still",
+   "pos": "adv.",
+   "key": "still~6dbf9171",
+   "text": "Still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still~6dbf9171.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Also",
+   "pos": "adv.",
+   "key": "also~4ef3b372",
+   "text": "Also.",
+   "ps": "ˈɔlsO .",
+   "file": "audio/w/also~4ef3b372.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Generally",
+   "pos": "adv.",
+   "key": "generally~33c25bd4",
+   "text": "Generally.",
+   "ps": "ʤˈɛnəɹəli .",
+   "file": "audio/w/generally~33c25bd4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "So",
+   "pos": "conj.",
+   "key": "so~42026237",
+   "text": "So.",
+   "ps": "sˈO .",
+   "file": "audio/w/so~42026237.opus"
+  },
+  {
+   "kind": "w",
+   "w": "One",
+   "pos": "pron.",
+   "key": "one~1cb1b18f",
+   "text": "One.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/one~1cb1b18f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Something",
+   "pos": "pron.",
+   "key": "something~4a1c720b",
+   "text": "Something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something~4a1c720b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Soon",
+   "pos": "adv.",
+   "key": "soon~6888da12",
+   "text": "Soon.",
+   "ps": "sˈun .",
+   "file": "audio/w/soon~6888da12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "surf the Internet",
+   "pos": "phr.",
+   "key": "surf-the-internet~7664d18b",
+   "text": "surf the Internet.",
+   "ps": "sˈɜɹf ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/surf-the-internet~7664d18b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Open Day",
+   "pos": "",
+   "key": "open-day~abe7b917",
+   "text": "Open Day.",
+   "ps": "ˈOpᵊn dˈA .",
+   "file": "audio/w/open-day~abe7b917.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Then",
+   "pos": "adv.",
+   "key": "then~654f3596",
+   "text": "Then.",
+   "ps": "ðˈɛn .",
+   "file": "audio/w/then~654f3596.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Ago",
+   "pos": "adv.",
+   "key": "ago~98cbf0fa",
+   "text": "Ago.",
+   "ps": "əɡˈO .",
+   "file": "audio/w/ago~98cbf0fa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Nothing",
+   "pos": "pron.",
+   "key": "nothing~2cea492a",
+   "text": "Nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing~2cea492a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Though",
+   "pos": "conj.",
+   "key": "though~92939712",
+   "text": "Though.",
+   "ps": "ðˈO .",
+   "file": "audio/w/though~92939712.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Trust",
+   "pos": "n.",
+   "key": "trust~8a26b715",
+   "text": "Trust.",
+   "ps": "tɹˈʌst .",
+   "file": "audio/w/trust~8a26b715.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it's time to do sth",
+   "pos": "phr.",
+   "key": "it-s-time-to-do-sth~ecad9450",
+   "text": "it's time to do something.",
+   "ps": "ɪts tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-s-time-to-do-sth~ecad9450.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Here is ...",
+   "pos": "phr.",
+   "key": "here-is~12a75b1f",
+   "text": "Here is.",
+   "ps": "hˈɪɹ ɪz .",
+   "file": "audio/w/here-is~12a75b1f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Everything",
+   "pos": "pron.",
+   "key": "everything~f0408340",
+   "text": "Everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything~f0408340.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Unless",
+   "pos": "conj.",
+   "key": "unless~eea4dfe3",
+   "text": "Unless.",
+   "ps": "ənlˈɛs .",
+   "file": "audio/w/unless~eea4dfe3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Regret",
+   "pos": "n.",
+   "key": "regret~5e240ffc",
+   "text": "Regret.",
+   "ps": "ɹəɡɹˈɛt .",
+   "file": "audio/w/regret~5e240ffc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Pass",
+   "pos": "v.",
+   "key": "pass~e25b9d38",
+   "text": "Pass.",
+   "ps": "pˈæs .",
+   "file": "audio/w/pass~e25b9d38.opus"
+  },
+  {
+   "kind": "w",
+   "w": "At",
+   "pos": "prep.",
+   "key": "at~56d563a8",
+   "text": "At.",
+   "ps": "ˈæt .",
+   "file": "audio/w/at~56d563a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "After",
+   "pos": "conj.",
+   "key": "after~a7dd3a69",
+   "text": "After.",
+   "ps": "ˈæftəɹ .",
+   "file": "audio/w/after~a7dd3a69.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How long",
+   "pos": "",
+   "key": "how-long~428d21f1",
+   "text": "How long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long~428d21f1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Importantly",
+   "pos": "adv.",
+   "key": "importantly~2551d676",
+   "text": "Importantly.",
+   "ps": "ɪmpˈɔɹTᵊntli .",
+   "file": "audio/w/importantly~2551d676.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Worry",
+   "pos": "n.",
+   "key": "worry~f48c9e06",
+   "text": "Worry.",
+   "ps": "wˈɜɹi .",
+   "file": "audio/w/worry~f48c9e06.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lend",
+   "pos": "v.",
+   "key": "lend~9263b0d8",
+   "text": "Lend.",
+   "ps": "lˈɛnd .",
+   "file": "audio/w/lend~9263b0d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "In",
+   "pos": "prep.",
+   "key": "in~40e8c8be",
+   "text": "In.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in~40e8c8be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "who",
+   "pos": "pron.",
+   "key": "who",
+   "text": "who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Next",
+   "pos": "adv.",
+   "key": "next~dce2da08",
+   "text": "Next.",
+   "ps": "nˈɛkst .",
+   "file": "audio/w/next~dce2da08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Normally",
+   "pos": "adv.",
+   "key": "normally~1cfe6579",
+   "text": "Normally.",
+   "ps": "nˈɔɹməli .",
+   "file": "audio/w/normally~1cfe6579.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Energy",
+   "pos": "n.",
+   "key": "energy~17278db5",
+   "text": "Energy.",
+   "ps": "ˈɛnəɹʤi .",
+   "file": "audio/w/energy~17278db5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Leave",
+   "pos": "v.",
+   "key": "leave~fa2f3260",
+   "text": "Leave.",
+   "ps": "lˈiv .",
+   "file": "audio/w/leave~fa2f3260.opus"
+  },
+  {
+   "kind": "w",
+   "w": "For",
+   "pos": "prep.",
+   "key": "for~0f7e1b30",
+   "text": "For.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for~0f7e1b30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Because",
+   "pos": "conj.",
+   "key": "because~6c4d03fb",
+   "text": "Because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because~6c4d03fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "However",
+   "pos": "adv.",
+   "key": "however~a5a5d43d",
+   "text": "However.",
+   "ps": "hWˈɛvəɹ .",
+   "file": "audio/w/however~a5a5d43d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Nervously",
+   "pos": "adv.",
+   "key": "nervously~20aacc2e",
+   "text": "Nervously.",
+   "ps": "nˈɜɹvəsli .",
+   "file": "audio/w/nervously~20aacc2e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Pleased",
+   "pos": "adj.",
+   "key": "pleased~fb82b4a5",
+   "text": "Pleased.",
+   "ps": "plˈizd .",
+   "file": "audio/w/pleased~fb82b4a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Look at",
+   "pos": "v. phr.",
+   "key": "look-at~10246477",
+   "text": "Look at.",
+   "ps": "lˈʊk æt .",
+   "file": "audio/w/look-at~10246477.opus"
+  },
+  {
+   "kind": "w",
+   "w": "On",
+   "pos": "prep.",
+   "key": "on~60e47df0",
+   "text": "On.",
+   "ps": "ˈɔn .",
+   "file": "audio/w/on~60e47df0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "And",
+   "pos": "conj.",
+   "key": "and~71b5ed46",
+   "text": "And.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and~71b5ed46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Instead",
+   "pos": "adv.",
+   "key": "instead~77f12f91",
+   "text": "Instead.",
+   "ps": "ɪnstˈɛd .",
+   "file": "audio/w/instead~77f12f91.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why don't you ...?",
+   "pos": "phr.",
+   "key": "why-don-t-you~6fcde38b",
+   "text": "why don't you?",
+   "ps": "wˌI dˈOnt ju ?",
+   "file": "audio/w/why-don-t-you~6fcde38b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Surprised",
+   "pos": "adj.",
+   "key": "surprised~586fc67a",
+   "text": "Surprised.",
+   "ps": "səɹpɹˈIzd .",
+   "file": "audio/w/surprised~586fc67a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Look for",
+   "pos": "v. phr.",
+   "key": "look-for~e513d031",
+   "text": "Look for.",
+   "ps": "lˈʊk fɔɹ .",
+   "file": "audio/w/look-for~e513d031.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what",
+   "pos": "pron.",
+   "key": "what",
+   "text": "what.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Finally",
+   "pos": "adv.",
+   "key": "finally~ccb51748",
+   "text": "Finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally~ccb51748.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Until",
+   "pos": "conj.",
+   "key": "until~62eafbef",
+   "text": "Until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until~62eafbef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Usually",
+   "pos": "adv.",
+   "key": "usually~343ab1b2",
+   "text": "Usually.",
+   "ps": "jˈuʒəwəli .",
+   "file": "audio/w/usually~343ab1b2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Encouraged",
+   "pos": "v.",
+   "key": "encouraged~ecb5011a",
+   "text": "Encouraged.",
+   "ps": "ɪnkˈɜɹɪʤd .",
+   "file": "audio/w/encouraged~ecb5011a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Give out",
+   "pos": "v. phr.",
+   "key": "give-out~d4ee87d8",
+   "text": "Give out.",
+   "ps": "ɡˈɪv ˈWt .",
+   "file": "audio/w/give-out~d4ee87d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "where",
+   "pos": "adv.",
+   "key": "where",
+   "text": "where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Certainly",
+   "pos": "adv.",
+   "key": "certainly~fe461bf2",
+   "text": "Certainly.",
+   "ps": "sˈɜɹtᵊnli .",
+   "file": "audio/w/certainly~fe461bf2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Although",
+   "pos": "conj.",
+   "key": "although~ef63b5b3",
+   "text": "Although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although~ef63b5b3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whoever",
+   "pos": "pron.",
+   "key": "whoever",
+   "text": "whoever.",
+   "ps": "huˈɛvəɹ .",
+   "file": "audio/w/whoever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Carefully",
+   "pos": "adv.",
+   "key": "carefully~125c6958",
+   "text": "Carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully~125c6958.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Give away",
+   "pos": "v. phr.",
+   "key": "give-away~3b45db36",
+   "text": "Give away.",
+   "ps": "ɡˈɪv əwˈA .",
+   "file": "audio/w/give-away~3b45db36.opus"
+  },
+  {
+   "kind": "w",
+   "w": "when",
+   "pos": "adv.",
+   "key": "when",
+   "text": "when.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Hardly",
+   "pos": "adv.",
+   "key": "hardly~6446816b",
+   "text": "Hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly~6446816b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Luckily",
+   "pos": "adv.",
+   "key": "luckily~15202c24",
+   "text": "Luckily.",
+   "ps": "lˈʌkəli .",
+   "file": "audio/w/luckily~15202c24.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Probably",
+   "pos": "adv.",
+   "key": "probably~b8524e5e",
+   "text": "Probably.",
+   "ps": "pɹˈɑbəbli .",
+   "file": "audio/w/probably~b8524e5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "western",
+   "pos": "adj.",
+   "key": "western",
+   "text": "western.",
+   "ps": "wˈɛstəɹn .",
+   "file": "audio/w/western.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Luck",
+   "pos": "n.",
+   "key": "luck~773c3f90",
+   "text": "Luck.",
+   "ps": "lˈʌk .",
+   "file": "audio/w/luck~773c3f90.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how",
+   "pos": "adv.",
+   "key": "how",
+   "text": "how.",
+   "ps": "hˈW .",
+   "file": "audio/w/how.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Hers",
+   "pos": "",
+   "key": "hers~b767d48d",
+   "text": "Hers.",
+   "ps": "hˈɜɹz .",
+   "file": "audio/w/hers~b767d48d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Surely",
+   "pos": "adv.",
+   "key": "surely~76bce267",
+   "text": "Surely.",
+   "ps": "ʃˈʊɹli .",
+   "file": "audio/w/surely~76bce267.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Beijing Roast Duck",
+   "pos": "",
+   "key": "beijing-roast-duck~9bc78325",
+   "text": "Beijing Roast Duck.",
+   "ps": "bˌAʤˈɪŋ ɹˈOst dˈʌk .",
+   "file": "audio/w/beijing-roast-duck~9bc78325.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Happily",
+   "pos": "adv.",
+   "key": "happily~f02911ca",
+   "text": "Happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily~f02911ca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Money",
+   "pos": "n.",
+   "key": "money~b34b4bef",
+   "text": "Money.",
+   "ps": "mˈʌni .",
+   "file": "audio/w/money~b34b4bef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Her",
+   "pos": "",
+   "key": "her~573f252c",
+   "text": "Her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her~573f252c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How often",
+   "pos": "",
+   "key": "how-often~4366b0d9",
+   "text": "How often.",
+   "ps": "hˌW ˈɔfᵊn .",
+   "file": "audio/w/how-often~4366b0d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Actually",
+   "pos": "adv.",
+   "key": "actually~8dbc1488",
+   "text": "Actually.",
+   "ps": "ˈækʧəwəli .",
+   "file": "audio/w/actually~8dbc1488.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Someone",
+   "pos": "pron.",
+   "key": "someone~cbacf9bb",
+   "text": "Someone.",
+   "ps": "sˈʌmwˌʌn .",
+   "file": "audio/w/someone~cbacf9bb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what's up",
+   "pos": "phr.",
+   "key": "what-s-up~341fe736",
+   "text": "what's up.",
+   "ps": "wˌʌts ˈʌp .",
+   "file": "audio/w/what-s-up~341fe736.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Courage",
+   "pos": "n.",
+   "key": "courage~6a95facf",
+   "text": "Courage.",
+   "ps": "kˈɜɹɪʤ .",
+   "file": "audio/w/courage~6a95facf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why",
+   "pos": "adv.",
+   "key": "why",
+   "text": "why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "As",
+   "pos": "conj.",
+   "key": "as~5dd56ead",
+   "text": "As.",
+   "ps": "ˈæz .",
+   "file": "audio/w/as~5dd56ead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Anyone",
+   "pos": "pron.",
+   "key": "anyone~6202c187",
+   "text": "Anyone.",
+   "ps": "ˈɛniwˌʌn .",
+   "file": "audio/w/anyone~6202c187.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Therefore",
+   "pos": "adv.",
+   "key": "therefore~07ccca17",
+   "text": "Therefore.",
+   "ps": "ðˈɛɹfˌɔɹ .",
+   "file": "audio/w/therefore~07ccca17.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what about ...?",
+   "pos": "phr.",
+   "key": "what-about~549d9ebd",
+   "text": "what about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~549d9ebd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "earth",
+   "pos": "n.",
+   "key": "earth",
+   "text": "earth.",
+   "ps": "ˈɜɹθ .",
+   "file": "audio/w/earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whose",
+   "pos": "",
+   "key": "whose~6208a3a3",
+   "text": "Whose.",
+   "ps": "hˈuz .",
+   "file": "audio/w/whose~6208a3a3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "internet user",
+   "pos": "phr.",
+   "key": "internet-user",
+   "text": "internet user.",
+   "ps": "ˈɪntəɹnˌɛt jˈuzəɹ .",
+   "file": "audio/w/internet-user.opus"
+  },
+  {
+   "kind": "w",
+   "w": "No one",
+   "pos": "pron.",
+   "key": "no-one~62b86ee6",
+   "text": "No one.",
+   "ps": "nˈO wˈʌn .",
+   "file": "audio/w/no-one~62b86ee6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lastly",
+   "pos": "adv.",
+   "key": "lastly~14c74182",
+   "text": "Lastly.",
+   "ps": "lˈæstli .",
+   "file": "audio/w/lastly~14c74182.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Your",
+   "pos": "pron.",
+   "key": "your~67d07dca",
+   "text": "Your.",
+   "ps": "jˈʊɹ .",
+   "file": "audio/w/your~67d07dca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It",
+   "pos": "pron.",
+   "key": "it~46e8d230",
+   "text": "It.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it~46e8d230.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Naturally",
+   "pos": "adv.",
+   "key": "naturally~3671adf5",
+   "text": "Naturally.",
+   "ps": "nˈæʧəɹəli .",
+   "file": "audio/w/naturally~3671adf5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Yet",
+   "pos": "conj.",
+   "key": "yet~baa44135",
+   "text": "Yet.",
+   "ps": "jˈɛt .",
+   "file": "audio/w/yet~baa44135.opus"
+  },
+  {
+   "kind": "w",
+   "w": "During",
+   "pos": "prep.",
+   "key": "during~954ed8a8",
+   "text": "During.",
+   "ps": "dˈʊɹɪŋ .",
+   "file": "audio/w/during~954ed8a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Their",
+   "pos": "pron.",
+   "key": "their~71b8ae07",
+   "text": "Their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their~71b8ae07.opus"
+  },
+  {
+   "kind": "w",
+   "w": "They",
+   "pos": "pron.",
+   "key": "they~584f211f",
+   "text": "They.",
+   "ps": "ðˈA .",
+   "file": "audio/w/they~584f211f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Especially",
+   "pos": "adv.",
+   "key": "especially~5826c4c4",
+   "text": "Especially.",
+   "ps": "əspˈɛʃəli .",
+   "file": "audio/w/especially~5826c4c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "By",
+   "pos": "prep.",
+   "key": "by~53ddadb4",
+   "text": "By.",
+   "ps": "bˈI .",
+   "file": "audio/w/by~53ddadb4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Simply",
+   "pos": "adv.",
+   "key": "simply~9f33941b",
+   "text": "Simply.",
+   "ps": "sˈɪmpli .",
+   "file": "audio/w/simply~9f33941b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "His",
+   "pos": "pron.",
+   "key": "his~605d486b",
+   "text": "His.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his~605d486b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks",
+   "pos": "n.",
+   "key": "thanks",
+   "text": "thanks.",
+   "ps": "θˈæŋks .",
+   "file": "audio/w/thanks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Suddenly",
+   "pos": "adv.",
+   "key": "suddenly~a7be3711",
+   "text": "Suddenly.",
+   "ps": "sˈʌdᵊnli .",
+   "file": "audio/w/suddenly~a7be3711.opus"
+  },
+  {
+   "kind": "w",
+   "w": "With",
+   "pos": "prep.",
+   "key": "with~8c78dd89",
+   "text": "With.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with~8c78dd89.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You are welcome",
+   "pos": "phr.",
+   "key": "you-are-welcome~a5fddca6",
+   "text": "You are welcome.",
+   "ps": "jˌu ɑɹ wˈɛlkəm .",
+   "file": "audio/w/you-are-welcome~a5fddca6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "If",
+   "pos": "conj.",
+   "key": "if~38e8bc26",
+   "text": "If.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if~38e8bc26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "she",
+   "pos": "pron.",
+   "key": "she",
+   "text": "she.",
+   "ps": "ʃˈi .",
+   "file": "audio/w/she.opus"
+  },
+  {
+   "kind": "w",
+   "w": "To",
+   "pos": "prep.",
+   "key": "to~41f59644",
+   "text": "To.",
+   "ps": "tˈu .",
+   "file": "audio/w/to~41f59644.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Recently",
+   "pos": "adv.",
+   "key": "recently~96995a7d",
+   "text": "Recently.",
+   "ps": "ɹˈisᵊntli .",
+   "file": "audio/w/recently~96995a7d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Clearly",
+   "pos": "adv.",
+   "key": "clearly~4315c169",
+   "text": "Clearly.",
+   "ps": "klˈɪɹli .",
+   "file": "audio/w/clearly~4315c169.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Our",
+   "pos": "pron.",
+   "key": "our~0ba65dd9",
+   "text": "Our.",
+   "ps": "ˈWəɹ .",
+   "file": "a/w/our~0ba65dd9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Family",
+   "pos": "n.",
+   "key": "family~c46f8f49",
+   "text": "Family.",
+   "ps": "fˈæmᵊli .",
+   "file": "a/w/family~c46f8f49.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Lesson",
+   "pos": "n.",
+   "key": "lesson~62a5fca1",
+   "text": "Lesson.",
+   "ps": "lˈɛsən .",
+   "file": "a/w/lesson~62a5fca1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "School",
+   "pos": "n.",
+   "key": "school~e7df7fe9",
+   "text": "School.",
+   "ps": "skˈul .",
+   "file": "a/w/school~e7df7fe9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why not do sth.?",
+   "pos": "phr.",
+   "key": "why-not-do-sth~e6cb03ef",
+   "text": "why not do something?",
+   "ps": "wˌI nˌɑt dˈu sˈʌmθˌɪŋ ?",
+   "file": "a/w/why-not-do-sth~e6cb03ef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Spring",
+   "pos": "n.",
+   "key": "spring~d643be8c",
+   "text": "Spring.",
+   "ps": "spɹˈɪŋ .",
+   "file": "a/w/spring~d643be8c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Water",
+   "pos": "n.",
+   "key": "water~d63556b0",
+   "text": "Water.",
+   "ps": "wˈɔTəɹ .",
+   "file": "a/w/water~d63556b0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whether",
+   "pos": "conj.",
+   "key": "whether~92405d82",
+   "text": "Whether.",
+   "ps": "wˈɛðəɹ .",
+   "file": "a/w/whether~92405d82.opus"
+  }
+ ]
+}
