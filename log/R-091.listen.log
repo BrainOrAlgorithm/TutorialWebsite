@@ -1,0 +1,12 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1648.27it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 22824.39it/s]
+R-091: 15 clips, 10 pass at once
+  seed 1: 5 tried, 1 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 1 now pass
+  seed 4: 3 tried, 0 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+LISTEN R-091: clips 15 first 10 other seed 3 left 0

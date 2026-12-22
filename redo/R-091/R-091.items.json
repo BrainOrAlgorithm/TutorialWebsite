@@ -1,0 +1,141 @@
+{
+ "id": "R-091",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "what if",
+   "pos": "",
+   "key": "what-if",
+   "text": "what if.",
+   "ps": "wˈʌt ɪf .",
+   "file": "audio/w/what-if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "…-year-old",
+   "pos": "adj.",
+   "key": "year-old~39226a83",
+   "text": "year-old.",
+   "ps": "jˌɪɹˈOld .",
+   "file": "audio/w/year-old~39226a83.opus"
+  },
+  {
+   "kind": "w",
+   "w": "her",
+   "pos": "",
+   "key": "her",
+   "text": "her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanking",
+   "pos": "v.",
+   "key": "thanking",
+   "text": "thanking.",
+   "ps": "θˈæŋkɪŋ .",
+   "file": "audio/w/thanking.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maya felt very happy that her small robot could encourage so many people.",
+   "key": "efa0808b",
+   "text": "Maya felt very happy that her small robot could encourage so many people.",
+   "file": "audio/s/R-091/efa0808b.opus",
+   "ps": "mˈIə fˈɛlt vˈɛɹi hˈæpi ðæt hɜɹ smˈɔl ɹˈObˌɑt kʊd ɪnkˈɜɹɪʤ sˌO mˈɛni pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We walked to the park together after lunch.",
+   "key": "2ac34a6f",
+   "text": "We walked to the park together after lunch.",
+   "file": "audio/s/R-091/2ac34a6f.opus",
+   "ps": "wˌi wˈɔkt tə ðə pˈɑɹk təɡˈɛðəɹ ˈæftəɹ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+   "key": "acc5d841",
+   "text": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+   "file": "audio/s/R-091/acc5d841.opus",
+   "ps": "fˈɜɹst , ðA tˈʊk fˈOTˌOz ʌv fɹˈɛdi ænd ʌv ɐ hˈɛlθi tˈɔɹTəs wɪð ɐ kəmplˈit ʃˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I can't find the same button.",
+   "key": "a4a14881",
+   "text": "I can't find the same button.",
+   "file": "audio/s/R-091/a4a14881.opus",
+   "ps": "ˌI kˈænt fˈInd ðə sˈAm bˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So moving hands can make the full face photos shake.",
+   "key": "3cef8f81",
+   "text": "So moving hands can make the full face photos shake.",
+   "file": "audio/s/R-091/3cef8f81.opus",
+   "ps": "sˌO mˈuvɪŋ hˈændz kæn mˌAk ðə fˈʊl fˈAs fˈOTˌOz ʃˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Delphi (Level: Teen Oracle III · Questions: 24 · Replies: 112)",
+   "key": "e6e03d0a",
+   "text": "Delphi (Level: Teen Oracle III. Questions: 24. Replies: 112).",
+   "file": "audio/s/R-091/e6e03d0a.opus",
+   "ps": "dˈɛlfˌI ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˌIˌIˈI . kwˈɛsʧᵊnz : twˈɛnti fˈɔɹ . ɹᵻplˈIz : wˈʌn hˈʌndɹəd twˈɛlv ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A better way is to talk to the person before the photo.",
+   "key": "df65ab4b",
+   "text": "A better way is to talk to the person before the photo.",
+   "file": "audio/s/R-091/df65ab4b.opus",
+   "ps": "ɐ bˈɛTəɹ wˈA ɪz tə tˈɔk tə ðə pˈɜɹsᵊn bəfˈɔɹ ðə fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grandma keeps a photo of our family on her desk.",
+   "key": "c55005f2",
+   "text": "Grandma keeps a photo of our family on her desk.",
+   "file": "audio/s/R-091/c55005f2.opus",
+   "ps": "ɡɹˈændmˌɑ kˈips ɐ fˈOTˌO ʌv ˌWəɹ fˈæmᵊli ˌɔn hɜɹ dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Mum!",
+   "key": "ac201a1d",
+   "text": "“Mum!",
+   "file": "audio/s/R-091/ac201a1d.opus",
+   "ps": "“ mˈʌm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The stars shone brightly in the night sky.",
+   "key": "c410ad20",
+   "text": "The stars shone brightly in the night sky.",
+   "file": "audio/s/R-091/c410ad20.opus",
+   "ps": "ðə stˈɑɹz ʃˈOn bɹˈItli ɪn ðə nˈIt skˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Teacher: Mr. He | Tel: 120-6238526",
+   "key": "9cbbd13c",
+   "text": "Teacher: Mr. He . Telephone: one two zero, six two three eight five two six.",
+   "file": "audio/s/R-091/9cbbd13c.opus",
+   "ps": "tˈiʧəɹ : mˈɪstəɹ hˈʌ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , sˈɪks tˈu θɹˈi ˈAt fˈIv tˈu sˈɪks ."
+  }
+ ]
+}
