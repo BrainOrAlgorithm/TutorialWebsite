@@ -1,0 +1,8 @@
+W-008: 157 clips, 153 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 1 now pass
+LISTEN W-008: clips 157 first 153 other seed 1 left 3
+LEFT w be-weak-in | be weak in. | Next word, be weak in. / Next word. Beweeken. | 0.0 []
+LEFT w be-well-into-one-s-seventies~10cd2efe | be well into one's seventies. | Next word. Be well into 170s. / Next word Be well into 170s | 0.333 []
+LEFT w bend | bend. | Next word, bend. / Next word, bend. | 0.0 ['blip']
