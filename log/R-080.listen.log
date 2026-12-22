@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2109.10it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 41310.71it/s]
+R-080: 16 clips, 9 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-080: clips 16 first 9 other seed 3 left 2
+LEFT s 485e698c | Annie: Hmm, just OK. | Annie, I'm just okay. / Annie, I'm just okay. | æ n i h ə m dʒ ʌ s t oʊ k eɪ | [('hmm', 1, 'm', 'ə', -6.1)] 0.154 []
+LEFT s 23b1daf4 | On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument. | On the ICH train, Gulayir, dressed in traditional clothes, sang folk songs and his partner played the orochenja harp, a musical instrument. / On the ICH train, Gulayir, dressed in traditional clothes, sang folk songs and his partner played the Orochenja harp, a musical instrument. | ɔ n i aɪ s iː eɪ tʃ t ɹ eɪ n ɡ ʊ l aɪ j ɚ d ɹ ɛ s t ɪ n t ɹ ə d ɪ ʃ ə n əl k l oʊ ð z s æ ŋ f oʊ k s ɑː ŋ z æ n d h ɪ z p ɑːɹ t n ɚ p l eɪ d ð i ɔːɹ ɹ oʊ tʃ ɛ n dʒ ɑː h ɑːɹ p ɐ m j uː z ɪ k əl ɪ n s t ɹ ə m ə n t | [('ɡulˈɑjiəɹ', 3, 'ɑ', 'aɪ', -5.8)] 0.059 []

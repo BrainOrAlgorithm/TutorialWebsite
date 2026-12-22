@@ -1,0 +1,152 @@
+{
+ "id": "R-080",
+ "unknown": [
+  "Annie=ˈæni"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "till",
+   "pos": "conj.",
+   "key": "till",
+   "text": "till.",
+   "ps": "tˈɪl .",
+   "file": "audio/w/till.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if so",
+   "pos": "phr.",
+   "key": "if-so",
+   "text": "if so.",
+   "ps": "ɪf sˈO .",
+   "file": "audio/w/if-so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to",
+   "pos": "",
+   "key": "get-to",
+   "text": "get to.",
+   "ps": "ɡˈɛt tu .",
+   "file": "audio/w/get-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spends",
+   "pos": "v.",
+   "key": "spends",
+   "text": "spends.",
+   "ps": "spˈɛndz .",
+   "file": "audio/w/spends.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Annie: Hmm, just OK.",
+   "key": "485e698c",
+   "text": "Annie: Hmm, just OK.",
+   "file": "audio/s/R-080/485e698c.opus",
+   "ps": "ˈæni : hmm , ʤˈʌst ˌOkˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
+   "key": "23b1daf4",
+   "text": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
+   "file": "audio/s/R-080/23b1daf4.opus",
+   "ps": "ˌɔn ði ˌIsˌiˈAʧ tɹˈAn , ɡulˈɑjiəɹ , dɹˈɛst ɪn tɹədˈɪʃᵊnəl klˈOðz , sˈæŋ fˈOk sˈɔŋz ænd hɪz pˈɑɹtnəɹ plˈAd ði ˌɔɹOʧˈɛn ʤˈɔ hˈɑɹp , ɐ mjˈuzəkᵊl ˈɪnstɹəmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This brightens the natural darkness and can fool animals into thinking it is daytime for longer than it is.",
+   "key": "aff9b46e",
+   "text": "This brightens the natural darkness and can fool animals into thinking it is daytime for longer than it is.",
+   "file": "audio/s/R-080/aff9b46e.opus",
+   "ps": "ðˌɪs bɹˈItᵊnz ðə nˈæʧəɹᵊl dˈɑɹknəs ænd kæn fˈul ˈænəmᵊlz ˈɪntu θˈɪŋkɪŋ ɪt ɪz dˈAtˌIm fɔɹ lˈɔŋɡəɹ ðən ɪt ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ad 2 · Pure Ice Cream",
+   "key": "dd778864",
+   "text": "Ad 2. Pure Ice Cream.",
+   "file": "audio/s/R-080/dd778864.opus",
+   "ps": "ˈæd tˈu . pjˈʊɹ ˈIs kɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What to prepare:",
+   "key": "48d807cf",
+   "text": "What to prepare.",
+   "file": "audio/s/R-080/48d807cf.opus",
+   "ps": "wˌʌt tə pɹipˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "C · Welcome to the Animal House",
+   "key": "d43211e3",
+   "text": "C. Welcome to the Animal House.",
+   "file": "audio/s/R-080/d43211e3.opus",
+   "ps": "sˈi wˈɛlkəm tə ði ˈænəmᵊl hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, Carlos lives with his family in Austin, Texas.",
+   "key": "b86b3c3a",
+   "text": "Now, Carlos lives with his family in Austin, Texas.",
+   "file": "audio/s/R-080/b86b3c3a.opus",
+   "ps": "nˈW , kˈɑɹlOs lˈɪvz wɪð hɪz fˈæmᵊli ɪn ˈɔstən , tˈɛksəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "key": "7dde876a",
+   "text": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "file": "audio/s/R-080/7dde876a.opus",
+   "ps": "tə pɹədˈus bjˈuTəfəl mjˈuzɪk , dɹˈIvəɹz mˈʌst pˈæs ˈOvəɹ ðə ɡɹˈuvz æt ɐ sˈɜɹtᵊn spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Visitors",
+   "key": "92843e36",
+   "text": "Visitors.",
+   "file": "audio/s/R-080/92843e36.opus",
+   "ps": "vˈɪzəTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can also think of the song and get an earworm when you go to the place where you first listened to it.",
+   "key": "1ccd813b",
+   "text": "You can also think of the song and get an earworm when you go to the place where you first listened to it.",
+   "file": "audio/s/R-080/1ccd813b.opus",
+   "ps": "jˌu kæn ˈɔlsO θˈɪŋk ʌv ðə sˈɔŋ ænd ɡɛt ɐn ˈɪɹwˌɜɹm wˌɛn ju ɡˌO tə ðə plˈAs wˌɛɹ ju fˈɜɹst lˈɪsᵊnd tʊ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't forget to bring your erhu tomorrow morning.",
+   "key": "40ec5859",
+   "text": "Don't forget to bring your erhu tomorrow morning.",
+   "file": "audio/s/R-080/40ec5859.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə bɹˈɪŋ jʊɹ əɹhˈu təmˈɑɹO mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Paintings like this can make history come alive, because they show how artists changed their minds while painting,\" said Karen's mom, but Karen wasn't listening.",
+   "key": "44ef0e7d",
+   "text": "\"Paintings like this can make history come alive, because they show how artists changed their minds while painting,\" said Karen's mom, but Karen wasn't listening.",
+   "file": "audio/s/R-080/44ef0e7d.opus",
+   "ps": "“ pˈAntɪŋz lˈIk ðɪs kæn mˌAk hˈɪstəɹi kˈʌm əlˈIv , bəkˈʌz ðA ʃˈO hˌW ˈɑɹTɪsts ʧˈAnʤd ðɛɹ mˈIndz wˌIl pˈAntɪŋ , ” sˈɛd kˈɛɹənz mˈɑm , bˌʌt kˈɛɹən wˈʌzᵊnt lˈɪsənɪŋ ."
+  }
+ ]
+}
