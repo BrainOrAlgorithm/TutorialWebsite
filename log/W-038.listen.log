@@ -1,0 +1,8 @@
+W-038: 157 clips, 154 pass at once
+  seed 1: 3 tried, 0 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-038: clips 157 first 154 other seed 0 left 3
+LEFT w lie-in | lie in. | Next word, lion. / Next word, lion. | 0.25 []
+LEFT w listened-to | listened to. | Next word. Listen to. / Next word. Listen to. | 0.143 []
+LEFT w liter | liter. | Next word, leader. / Next word, leader. | 0.2 []
