@@ -5785,7 +5785,6 @@ window.JINAN_PAPERS.push({
           "answer": "Can I put some flowers by the window?",
           "accept": [
             "Can I put some flowers by the window?",
-            "Can I put a bottle of flowers by the window?",
             "Can I put some flowers in grandma's room?",
             "Can I put some flowers in her room?",
             "Can I put some flowers in the room?",

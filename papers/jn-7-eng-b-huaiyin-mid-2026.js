@@ -4608,7 +4608,65 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的",
               "dislike v. 不喜欢"
             ]
-          }
+          },
+          "sit": {
+            "en": "Why don't you like wolves?",
+            "zh": "你为什么不喜欢狼？",
+            "see": "图里有两只狼，右上角的圆圈里画着“×”，表示不喜欢。",
+            "ask": "B 回答 Because they're very dangerous（因为它们非常危险）。用 Because（因为）回答，说明 A 问的是原因，用 Why 开头。\nB 说的 they（它们）指图里的狼。图上画着“×”，所以问的是“为什么不喜欢”。\n说的是平时喜欢不喜欢，所以用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "why 是“为什么”，问原因时放在句子最前面。"
+              ],
+              [
+                "don't",
+                "不",
+                "don't 是 do not 的缩写。问句里 don't 要放到 you 前面。"
+              ],
+              [
+                "you",
+                "你",
+                "A 在问对方的想法，所以用 you（你）。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 don't，like 用原形（动词本来的样子）。"
+              ],
+              [
+                "wolves",
+                "狼",
+                "wolf 是“狼”。说这一类动物用复数，要把 f 变成 v，再加 es，写成 wolves。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do you dislike wolves?",
+                "dislike 是“不喜欢”，自己就有“不”的意思，所以前面用 do，不用 don't"
+              ],
+              [
+                "Why don't you like wolves at all?",
+                "at all 和 not 一起用，是“一点也不”"
+              ]
+            ],
+            "e": "常见的错有两个：把 wolves 写成 wolfs；写成 Why you don't like wolves?，问句里 don't 要放在 you 前面。",
+            "k": "问为什么不：Why don't you + 动词原形 …?",
+            "w": [
+              [
+                "wolf",
+                "n.",
+                "狼（复数是 wolves）"
+              ],
+              [
+                "dangerous",
+                "adj.",
+                "危险的"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 因为它们非常危险。"
         },
         {
           "id": "73",
@@ -4644,7 +4702,60 @@ window.JINAN_PAPERS.push({
               "be good for 对……有好处",
               "bird n. 鸟"
             ]
-          }
+          },
+          "sit": {
+            "en": "Can I feed the birds?",
+            "zh": "我可以喂鸟吗？",
+            "see": "图里是一个禁止标志：圆圈里有一只手正在喂一只鸟，上面有一道斜线，表示不能喂鸟。",
+            "ask": "B 回答 No, you can't（不，你不可以）。用 can't 回答，说明 A 是用 Can 开头来问的，问的是可不可以做。\nB 又说 It's not good for them（这对它们不好）。them（它们）指图里说的鸟，所以 A 问的是喂鸟的事。",
+            "parts": [
+              [
+                "Can",
+                "可以",
+                "can 在这里是“可以”。问可不可以做某事，把 Can 放在句子最前面。"
+              ],
+              [
+                "I",
+                "我",
+                "B 说的是 you（你），所以 A 问的是自己，用 I（我）。"
+              ],
+              [
+                "feed",
+                "喂",
+                "feed 是“喂”。前面有 Can，feed 用原形（动词本来的样子）。"
+              ],
+              [
+                "the birds",
+                "鸟",
+                "bird 是“鸟”。B 用 them（它们）来说，不止一只，所以加 s。说的是眼前的那些鸟，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can we feed the birds?",
+                "把 I 换成 we（我们）"
+              ],
+              [
+                "Could I feed the birds?",
+                "用 Could 问，说得更客气，B 还是可以用 can't 回答"
+              ]
+            ],
+            "e": "不要写成 Can I feed the bird? 图里虽然只画了一只，但 B 用的是 them（它们），所以要写复数 birds。",
+            "k": "问可不可以做某事：Can I + 动词原形 …?",
+            "w": [
+              [
+                "feed",
+                "v.",
+                "喂"
+              ],
+              [
+                "be good for",
+                "phr.",
+                "对……有好处"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 不，你不可以。这对它们不好。"
         },
         {
           "id": "74",
@@ -4670,7 +4781,65 @@ window.JINAN_PAPERS.push({
               "three times a week 一周三次",
               "baseball n. 棒球"
             ]
-          }
+          },
+          "sit": {
+            "en": "How often does Steve play baseball?",
+            "zh": "史蒂夫多久打一次棒球？",
+            "see": "图里有一个男孩正在挥棒打棒球，旁边写着他的名字 Steve。",
+            "ask": "B 回答 Three times a week（一周三次），说的是隔多久做一次，所以 A 用 How often 开头。\n图里写着名字 Steve（史蒂夫），他在打棒球，所以问的是他打棒球的事。\n“一周三次”是平时的习惯，所以用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "How often 是“多久一次”，问隔多长时间做一次。"
+              ],
+              [
+                "does",
+                "",
+                "变成问句时，Steve 前面要加一个词。Steve 只有一个人，所以加 does，不加 do。does 不用翻译。"
+              ],
+              [
+                "Steve",
+                "史蒂夫",
+                "图里给了名字，A 要先把名字说出来，对方才知道问的是谁。"
+              ],
+              [
+                "play",
+                "打",
+                "play 后面接球类，是“打”球。前面有 does，play 用原形（动词本来的样子），不加 s。"
+              ],
+              [
+                "baseball",
+                "棒球",
+                "baseball 是“棒球”。球类前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How many times a week does Steve play baseball?",
+                "How many times a week 是“一周几次”，直接问次数"
+              ],
+              [
+                "How many times does Steve play baseball a week?",
+                "意思一样，a week（一周）放在句子最后"
+              ]
+            ],
+            "e": "不要写成 How often does Steve plays baseball? 前面用了 does，后面的 play 就不再加 s。",
+            "k": "问他多久做一次：How often does + 人名 + 动词原形 …?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "play baseball",
+                "phr.",
+                "打棒球"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 一周三次。"
         },
         {
           "id": "75",
@@ -4710,7 +4879,60 @@ window.JINAN_PAPERS.push({
               "noodles n. 面条",
               "would like 想要"
             ]
-          }
+          },
+          "sit": {
+            "en": "I would like noodles.",
+            "zh": "我想要面条。",
+            "see": "图里左边是面条，右边是饺子。面条下面打了“√”。",
+            "ask": "A 问 Would you like dumplings or noodles?（你想要饺子还是面条？）or 是“还是”，要从两样里选一样来回答。\n图里“√”打在面条下面，所以选面条。\nA 用 would like（想要）来问，B 也用 would like 回答。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "would like",
+                "想要",
+                "would like 合起来是“想要”，比 want（想要）更客气。不管主语是谁，would 都不变。"
+              ],
+              [
+                "noodles",
+                "面条",
+                "noodle 是“面条”。一碗面条里有很多根，所以用复数 noodles。"
+              ]
+            ],
+            "also": [
+              [
+                "I'd like some noodles.",
+                "I'd 是 I would 的缩写，some 是“一些”"
+              ],
+              [
+                "Noodles, please.",
+                "点餐时的简单说法，please 是“请”"
+              ]
+            ],
+            "e": "不要回答 Yes, I would。A 是让你在两样里选一样，要直接说出选哪一样。也不要写成 I like noodles，那是“我喜欢面条”，不是“我想要”。",
+            "k": "说想要什么：I would like + 食物",
+            "w": [
+              [
+                "would like",
+                "phr.",
+                "想要"
+              ],
+              [
+                "noodle",
+                "n.",
+                "面条（常用复数 noodles）"
+              ],
+              [
+                "dumpling",
+                "n.",
+                "饺子"
+              ]
+            ]
+          },
+          "stemZh": "A: 你想要饺子还是面条？\nB: ______。"
         },
         {
           "id": "76",
@@ -4740,7 +4962,8 @@ window.JINAN_PAPERS.push({
             "She uses an app to exercise.",
             "She exercises by using an app.",
             "She works out by using an exercise app.",
-            "She works out with an exercise app."
+            "She works out with an exercise app.",
+            "She uses a fitness app to exercise."
           ],
           "score": 2,
           "visual": "eng7b_hy_mid_2026_q76",
@@ -4755,7 +4978,60 @@ window.JINAN_PAPERS.push({
               "work out 锻炼",
               "by doing sth. 通过做某事"
             ]
-          }
+          },
+          "sit": {
+            "en": "She uses an exercise app.",
+            "zh": "她用一款运动 App。",
+            "see": "图里有一个人正在做运动，旁边有一部很大的手机，屏幕上是一个个锻炼动作的小图。",
+            "ask": "A 问 How does Jenny exercise?（珍妮是怎么锻炼的？）How（怎样）问的是锻炼的方式，看图可以知道，她用手机上的运动 App。\nA 用了 does，说的是平时的习惯，所以 B 用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Jenny（珍妮）。"
+              ],
+              [
+                "uses",
+                "用",
+                "use 是“用”。主语 She 只有一个人，所以后面加 s，写成 uses。"
+              ],
+              [
+                "an exercise app",
+                "一款运动 App",
+                "exercise 是“运动”，app 是手机上的应用软件。exercise 读出来，第一个音是元音 /e/，所以前面用 an，不用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "She uses an exercise app to exercise.",
+                "加上 to exercise（来锻炼），说清楚用它做什么"
+              ],
+              [
+                "She exercises with an exercise app.",
+                "用 exercises（锻炼）做动词，with 是“用”"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 use 加 s，写成 She use；写成 a exercise app，这里要用 an。",
+            "k": "说用什么：She uses + a / an + 东西",
+            "w": [
+              [
+                "use",
+                "v.",
+                "使用"
+              ],
+              [
+                "exercise",
+                "n. / v.",
+                "运动；锻炼"
+              ],
+              [
+                "app",
+                "n.",
+                "应用软件"
+              ]
+            ]
+          },
+          "stemZh": "A: 珍妮是怎么锻炼的？\nB: ______。"
         }
       ],
       "handout": {

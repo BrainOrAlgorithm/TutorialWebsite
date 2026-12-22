@@ -65,6 +65,13 @@ window.JINAN_PAPERS.push({
               "blister 水泡",
               "layer 层"
             ]
+          },
+          "stemZh": "二度烧伤的一个迹象是什么？",
+          "optionsZh": {
+            "A": "只有皮肤发红。",
+            "B": "不疼。",
+            "C": "皮肤发黑。",
+            "D": "小水泡。"
           }
         },
         {
@@ -100,6 +107,13 @@ window.JINAN_PAPERS.push({
               "burn cream 烫伤膏",
               "running water 流动水"
             ]
+          },
+          "stemZh": "下面哪样东西我们不能用来处理烧伤？",
+          "optionsZh": {
+            "A": "油。",
+            "B": "芦荟。",
+            "C": "布。",
+            "D": "水。"
           }
         },
         {
@@ -135,7 +149,8 @@ window.JINAN_PAPERS.push({
               "instruction 说明；医嘱",
               "electricity 电"
             ]
-          }
+          },
+          "stemZh": "根据文章内容，我们可以做什么来防止自己被烧伤？\n① 远离火。\n② 不要独自用电。\n③ 吃药时按照说明。\n④ 不要直接碰热水。"
         },
         {
           "id": "24",
@@ -169,6 +184,13 @@ window.JINAN_PAPERS.push({
               "at once 立刻；马上",
               "serious 严重的"
             ]
+          },
+          "stemZh": "如果这些建议不管用，我们应该怎么做？",
+          "optionsZh": {
+            "A": "拨打110。",
+            "B": "去医院。",
+            "C": "请朋友帮忙。",
+            "D": "吃一些药。"
           }
         },
         {
@@ -203,7 +225,346 @@ window.JINAN_PAPERS.push({
               "first aid 急救",
               "health care 健康护理；医疗保健"
             ]
+          },
+          "stemZh": "这篇文章可能出自报纸的哪个版块？",
+          "optionsZh": {
+            "A": "医疗保健。",
+            "B": "科学研究。",
+            "C": "体育新闻。",
+            "D": "旅行生活。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "FIRST AID FOR BURNS",
+          "zh": "烧伤急救",
+          "words": [
+            {
+              "w": "first aid",
+              "pos": "phr.",
+              "zh": "急救"
+            },
+            {
+              "w": "burn",
+              "pos": "n.",
+              "zh": "烧伤；烫伤"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Degrees (等级) of Burns",
+          "zh": "烧伤的等级",
+          "words": [
+            {
+              "w": "degree",
+              "pos": "n.",
+              "zh": "等级；程度"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "First-degree burn: Only hurts the top layer (层) of skin (皮肤).",
+          "zh": "一度烧伤：只伤到皮肤的最上面一层。",
+          "words": [
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "伤到；使疼痛"
+            },
+            {
+              "w": "layer",
+              "pos": "n.",
+              "zh": "层"
+            },
+            {
+              "w": "skin",
+              "pos": "n.",
+              "zh": "皮肤"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "You'll see red skin, feel a little pain.",
+          "zh": "你会看到皮肤发红，感到有一点儿疼。",
+          "words": [
+            {
+              "w": "pain",
+              "pos": "n.",
+              "zh": "疼；痛苦"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Second-degree burn: Hurts deeper skin.",
+          "zh": "二度烧伤：伤到更深层的皮肤。",
+          "words": [
+            {
+              "w": "deep",
+              "pos": "adj.",
+              "zh": "深的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Small blisters (水泡) may appear and pain is stronger.",
+          "zh": "可能会出现小水泡，疼痛也更强烈。",
+          "words": [
+            {
+              "w": "appear",
+              "pos": "v.",
+              "zh": "出现；似乎"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Third-degree burn: Hurts all layers of skin.",
+          "zh": "三度烧伤：伤到皮肤的所有层。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The skin may turn black or white, and you might not feel much pain.",
+          "zh": "皮肤可能会变黑或变白，而且你可能感觉不到太多疼痛。",
+          "words": [
+            {
+              "w": "turn",
+              "pos": "v.",
+              "zh": "变；转动"
+            },
+            {
+              "w": "might",
+              "pos": "v.",
+              "zh": "可能"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "How to deal with the burns",
+          "zh": "怎样处理烧伤",
+          "words": [
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "处理；对付"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If you have a first-degree burn, follow these steps:",
+          "zh": "如果你是一度烧伤，请按照下面这些步骤做：",
+          "words": [
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "按照；跟随"
+            },
+            {
+              "w": "step",
+              "pos": "n.",
+              "zh": "步骤；脚步"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "① Cool the burnt area under cool running water.",
+          "zh": "① 在流动的凉水下给烧伤的部位降温。",
+          "words": [
+            {
+              "w": "cool",
+              "pos": "v.",
+              "zh": "降温；使变凉"
+            },
+            {
+              "w": "burnt",
+              "pos": "adj.",
+              "zh": "烧伤的；烧焦的"
+            },
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "部位；地区"
+            },
+            {
+              "w": "running water",
+              "pos": "phr.",
+              "zh": "流动的水；自来水"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "② Take off the watch and any clothing unless stuck to the burn.",
+          "zh": "② 摘下手表，脱掉所有衣物，除非衣物粘在了烧伤的地方。",
+          "words": [
+            {
+              "w": "take off",
+              "pos": "phr.",
+              "zh": "摘下；脱掉"
+            },
+            {
+              "w": "clothing",
+              "pos": "n.",
+              "zh": "衣物；服装"
+            },
+            {
+              "w": "unless",
+              "pos": "conj.",
+              "zh": "除非；如果不"
+            },
+            {
+              "w": "stuck",
+              "pos": "adj.",
+              "zh": "粘住的；卡住的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "③ Put on a burn cream or aloe vera (芦荟).",
+          "zh": "③ 涂上烧伤膏或芦荟。",
+          "words": [
+            {
+              "w": "put on",
+              "pos": "phr.",
+              "zh": "涂上；穿上"
+            },
+            {
+              "w": "cream",
+              "pos": "n.",
+              "zh": "药膏；奶油"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Don't use ice, eggs or oil—they can make the burn worse.",
+          "zh": "不要用冰、鸡蛋或油——它们会让烧伤变得更严重。",
+          "words": [
+            {
+              "w": "worse",
+              "pos": "adj.",
+              "zh": "更严重的；更坏的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "④ Cover the burnt area with a clean cloth to keep it clean.",
+          "zh": "④ 用一块干净的布盖住烧伤的部位，让它保持干净。",
+          "words": [
+            {
+              "w": "cover",
+              "pos": "v.",
+              "zh": "盖住；覆盖"
+            },
+            {
+              "w": "cloth",
+              "pos": "n.",
+              "zh": "布；布料"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If the burn is serious, call 120 or go to the hospital at once.",
+          "zh": "如果烧伤严重，拨打120，或者马上去医院。",
+          "words": [
+            {
+              "w": "serious",
+              "pos": "adj.",
+              "zh": "严重的；严肃的"
+            },
+            {
+              "w": "at once",
+              "pos": "phr.",
+              "zh": "马上；立刻"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "Attentions",
+          "zh": "注意事项",
+          "words": [
+            {
+              "w": "attention",
+              "pos": "n.",
+              "zh": "注意；注意力"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Avoid touching hot water directly.",
+          "zh": "避免直接碰热水。",
+          "words": [
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避免；避开"
+            },
+            {
+              "w": "directly",
+              "pos": "adv.",
+              "zh": "直接；直接地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Stay away from fire.",
+          "zh": "远离火。",
+          "words": [
+            {
+              "w": "stay away from",
+              "pos": "phr.",
+              "zh": "远离；不靠近"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Take medicine under instructions.",
+          "zh": "按照说明吃药。",
+          "words": [
+            {
+              "w": "take medicine",
+              "pos": "phr.",
+              "zh": "吃药"
+            },
+            {
+              "w": "instruction",
+              "pos": "n.",
+              "zh": "说明；指示"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Be careful when using electricity.",
+          "zh": "用电时要小心。",
+          "words": [
+            {
+              "w": "electricity",
+              "pos": "n.",
+              "zh": "电；电力"
+            }
+          ]
         }
       ]
     },
@@ -254,6 +615,13 @@ window.JINAN_PAPERS.push({
               "trainer 驯兽师；教练",
               "nearby 在附近"
             ]
+          },
+          "stemZh": "男人向谁询问了大象的事？",
+          "optionsZh": {
+            "A": "一位医生。",
+            "B": "一位饲养员。",
+            "C": "一位驯兽师。",
+            "D": "一位游客。"
           }
         },
         {
@@ -288,6 +656,13 @@ window.JINAN_PAPERS.push({
               "break free 挣脱；获得自由",
               "hold 拴住；控制"
             ]
+          },
+          "stemZh": "大象为什么没有尝试弄断绳子？",
+          "optionsZh": {
+            "A": "它们非常害怕驯兽师。",
+            "B": "它们认为绳子仍然能拴住自己。",
+            "C": "它们喜欢住在营地里。",
+            "D": "它们太老了，逃不了。"
           }
         },
         {
@@ -322,6 +697,13 @@ window.JINAN_PAPERS.push({
               "speechless 说不出话的",
               "shocked 震惊的"
             ]
+          },
+          "stemZh": "听到回答后，男人有什么感受？",
+          "optionsZh": {
+            "A": "震惊。",
+            "B": "生气。",
+            "C": "疲倦。",
+            "D": "兴奋。"
           }
         },
         {
@@ -356,6 +738,13 @@ window.JINAN_PAPERS.push({
               "failure 失败",
               "stop sb. from doing sth. 阻止某人做某事"
             ]
+          },
+          "stemZh": "最后一段中画线的单词“it”指的是什么？",
+          "optionsZh": {
+            "A": "学习。",
+            "B": "成功。",
+            "C": "失败。",
+            "D": "经历。"
           }
         },
         {
@@ -390,7 +779,341 @@ window.JINAN_PAPERS.push({
               "give up doing sth. 放弃做某事",
               "put oneself in others' shoes 设身处地为他人着想"
             ]
+          },
+          "stemZh": "作者想告诉我们什么道理？",
+          "optionsZh": {
+            "A": "健康掌握在我们自己手中。",
+            "B": "我为人人，人人为我。",
+            "C": "跌倒七次，站起来八次。",
+            "D": "站在别人的角度想问题。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "The Elephants and the Small Rope",
+          "zh": "大象和细绳",
+          "words": [
+            {
+              "w": "rope",
+              "pos": "n.",
+              "zh": "绳；绳子"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A man walked into an elephant camp.",
+          "zh": "一个男人走进了一个大象营地。",
+          "words": [
+            {
+              "w": "camp",
+              "pos": "n.",
+              "zh": "营地；野营"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He found that the elephants were not in cages (笼子) or tied (系) with heavy chains (铁链).",
+          "zh": "他发现，大象没有关在笼子里，也没有用沉重的铁链系着。",
+          "words": [
+            {
+              "w": "cage",
+              "pos": "n.",
+              "zh": "笼子"
+            },
+            {
+              "w": "tie",
+              "pos": "v.",
+              "zh": "系；捆"
+            },
+            {
+              "w": "heavy",
+              "pos": "adj.",
+              "zh": "沉重的；重的"
+            },
+            {
+              "w": "chain",
+              "pos": "n.",
+              "zh": "铁链；链子"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Only a small rope was tied to one of their legs.",
+          "zh": "只有一根细绳系在它们的一条腿上。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "This small rope stopped them from running away.",
+          "zh": "这根细绳阻止了它们逃跑。",
+          "words": [
+            {
+              "w": "stop ... from",
+              "pos": "phr.",
+              "zh": "阻止……做某事"
+            },
+            {
+              "w": "run away",
+              "pos": "phr.",
+              "zh": "逃跑；跑开"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The man looked at the elephants.",
+          "zh": "男人看着这些大象。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He wondered why the elephants didn't break the rope and run away?",
+          "zh": "他想知道，大象为什么不弄断绳子逃跑。",
+          "words": [
+            {
+              "w": "wonder",
+              "pos": "v.",
+              "zh": "想知道；感到疑惑"
+            },
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "弄断；打破"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He thought elephants could do so, but they didn't try at all.",
+          "zh": "他认为大象能够这样做，但它们根本没有尝试。",
+          "words": [
+            {
+              "w": "at all",
+              "pos": "phr.",
+              "zh": "根本；一点儿也"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Wanting to know the reason, he asked a trainer nearby.",
+          "zh": "因为想知道原因，他问了附近的一位驯兽师。",
+          "words": [
+            {
+              "w": "reason",
+              "pos": "n.",
+              "zh": "原因；理由"
+            },
+            {
+              "w": "trainer",
+              "pos": "n.",
+              "zh": "驯兽师；教练"
+            },
+            {
+              "w": "nearby",
+              "pos": "adv.",
+              "zh": "附近；在附近"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"When they were young and small, we used the same kind of rope to tie them.",
+          "zh": "“它们年幼、个头小的时候，我们用同一种绳子系着它们。",
+          "words": [
+            {
+              "w": "the same kind of",
+              "pos": "phr.",
+              "zh": "同一种"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "At that age, it was enough to hold them.",
+          "zh": "在那个年纪，这种绳子就足够拴住它们了。",
+          "words": [
+            {
+              "w": "age",
+              "pos": "n.",
+              "zh": "年纪；年龄"
+            },
+            {
+              "w": "enough",
+              "pos": "adj.",
+              "zh": "足够的"
+            },
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "拴住；抓住"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "As they grew up, they still believed that they couldn't get away.",
+          "zh": "随着它们长大，它们仍然相信自己逃不掉。",
+          "words": [
+            {
+              "w": "grow up",
+              "pos": "phr.",
+              "zh": "长大；成长"
+            },
+            {
+              "w": "still",
+              "pos": "adv.",
+              "zh": "仍然；还"
+            },
+            {
+              "w": "get away",
+              "pos": "phr.",
+              "zh": "逃掉；离开"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They believed the rope could still hold them, so they never tried to break free,\" the trainer answered.",
+          "zh": "它们相信绳子仍然能拴住自己，所以从来没有尝试挣脱。”驯兽师回答。",
+          "words": [
+            {
+              "w": "break free",
+              "pos": "phr.",
+              "zh": "挣脱；摆脱束缚"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The man was speechless and surprised.",
+          "zh": "男人说不出话来，也很惊讶。",
+          "words": [
+            {
+              "w": "speechless",
+              "pos": "adj.",
+              "zh": "说不出话的"
+            },
+            {
+              "w": "surprised",
+              "pos": "adj.",
+              "zh": "惊讶的；吃惊的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "These animals could have broken free whenever they wanted, but because of their past, they believed it was impossible.",
+          "zh": "只要想，这些动物本来随时都可以挣脱，但是因为过去的经历，它们相信那是不可能的。",
+          "words": [
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "随时；无论什么时候"
+            },
+            {
+              "w": "past",
+              "pos": "n.",
+              "zh": "过去的经历；过去"
+            },
+            {
+              "w": "impossible",
+              "pos": "adj.",
+              "zh": "不可能的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "How many of us think like these elephants?",
+          "zh": "我们当中有多少人像这些大象一样思考？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Some believe we cannot do something simply because we couldn't do it before?",
+          "zh": "有些人相信我们做不到某件事，仅仅因为我们以前没能做到。",
+          "words": [
+            {
+              "w": "simply",
+              "pos": "adv.",
+              "zh": "仅仅；简单地"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Failure is part of learning.",
+          "zh": "失败是学习的一部分。",
+          "words": [
+            {
+              "w": "failure",
+              "pos": "n.",
+              "zh": "失败"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "<u>It</u> shouldn't stop us from growing.",
+          "zh": "它不应该阻止我们成长。",
+          "words": [
+            {
+              "w": "grow",
+              "pos": "v.",
+              "zh": "成长；生长"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "If we failed once or a few times, it doesn't mean we can never succeed.",
+          "zh": "如果我们失败了一次或几次，这并不意味着我们永远不能成功。",
+          "words": [
+            {
+              "w": "fail",
+              "pos": "v.",
+              "zh": "失败；不及格"
+            },
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意味着；意思是"
+            },
+            {
+              "w": "succeed",
+              "pos": "v.",
+              "zh": "成功"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "We should never give up trying even when we experience failure in life.",
+          "zh": "即使在生活中经历失败，我们也绝不应该放弃尝试。",
+          "words": [
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            },
+            {
+              "w": "even when",
+              "pos": "phr.",
+              "zh": "即使在……时"
+            },
+            {
+              "w": "experience",
+              "pos": "v.",
+              "zh": "经历；体验"
+            }
+          ]
         }
       ]
     },
@@ -441,6 +1164,13 @@ window.JINAN_PAPERS.push({
               "calling 使命感；天职",
               "degree 学位"
             ]
+          },
+          "stemZh": "是什么让陈胜想在养老院工作？",
+          "optionsZh": {
+            "A": "他的成长经历。",
+            "B": "他爷爷奶奶的话。",
+            "C": "他的教育背景。",
+            "D": "他在医院的培训。"
           }
         },
         {
@@ -475,6 +1205,13 @@ window.JINAN_PAPERS.push({
               "quit 辞职；放弃",
               "change one's mind 改变主意"
             ]
+          },
+          "stemZh": "刚开始工作时，陈胜想做什么？",
+          "optionsZh": {
+            "A": "要求更高的工资。",
+            "B": "放弃他的工作。",
+            "C": "搬到另一座城市。",
+            "D": "学习更多的医疗技能。"
           }
         },
         {
@@ -509,6 +1246,13 @@ window.JINAN_PAPERS.push({
               "convenient 方便的",
               "medical care 医疗护理"
             ]
+          },
+          "stemZh": "得到陈胜的照顾后，李爷爷感觉怎么样？",
+          "optionsZh": {
+            "A": "他感觉比以前更糟。",
+            "B": "他想和别人聊天。",
+            "C": "他感到像在家里一样温暖。",
+            "D": "他感到无聊，想要离开。"
           }
         },
         {
@@ -544,6 +1288,13 @@ window.JINAN_PAPERS.push({
               "cheer sb. up 使某人振作",
               "warm-hearted 热心肠的"
             ]
+          },
+          "stemZh": "下面哪一项最能描述陈胜？",
+          "optionsZh": {
+            "A": "勇敢而严格。",
+            "B": "诚实而自信。",
+            "C": "外向而幽默。",
+            "D": "热心而乐于助人。"
           }
         },
         {
@@ -578,7 +1329,376 @@ window.JINAN_PAPERS.push({
               "make every effort to do sth. 竭尽全力做某事",
               "patience 耐心"
             ]
+          },
+          "stemZh": "这篇文章最好的标题是什么？",
+          "optionsZh": {
+            "A": "怎样照顾老年人。",
+            "B": "养老院里的方便生活。",
+            "C": "一个年轻人对老年人的爱。",
+            "D": "养老院工作人员的辛苦工作。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "A Young Man's Love for the Elderly",
+          "zh": "一个年轻人对老年人的爱",
+          "words": [
+            {
+              "w": "the elderly",
+              "pos": "phr.",
+              "zh": "老年人；上了年纪的人"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "For Chen Sheng, a young man in Meitan, Guizhou Province, caring for the old is more than a job—it's a calling in his heart.",
+          "zh": "对贵州省湄潭的年轻人陈胜来说，照顾老人不只是一份工作——它是他心中的使命。",
+          "words": [
+            {
+              "w": "province",
+              "pos": "n.",
+              "zh": "省；省份"
+            },
+            {
+              "w": "care for",
+              "pos": "phr.",
+              "zh": "照顾；关心"
+            },
+            {
+              "w": "more than",
+              "pos": "phr.",
+              "zh": "不只是；多于"
+            },
+            {
+              "w": "calling",
+              "pos": "n.",
+              "zh": "使命；使命感"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Chen Sheng grew up with his grandparents, and his dream was to take care of more elderly people.",
+          "zh": "陈胜和爷爷奶奶一起长大，他的梦想是照顾更多的老年人。",
+          "words": [
+            {
+              "w": "grow up",
+              "pos": "phr.",
+              "zh": "长大；成长"
+            },
+            {
+              "w": "take care of",
+              "pos": "phr.",
+              "zh": "照顾；处理"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "After graduating in 2017 with a degree in healthcare, Chen Sheng completed eight months of training in a local hospital and started to work in a nursing home (养老院).",
+          "zh": "2017年，陈胜毕业，获得了医疗保健专业的学位。之后，他在一家当地医院完成了8个月的培训，开始在一家养老院工作。",
+          "words": [
+            {
+              "w": "graduate",
+              "pos": "v.",
+              "zh": "毕业"
+            },
+            {
+              "w": "degree",
+              "pos": "n.",
+              "zh": "学位；程度"
+            },
+            {
+              "w": "complete",
+              "pos": "v.",
+              "zh": "完成"
+            },
+            {
+              "w": "local",
+              "pos": "adj.",
+              "zh": "当地的；本地的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In his early working days, what he met was more difficult than expected.",
+          "zh": "在他刚工作的那些日子里，他遇到的情况比预想的更困难。",
+          "words": [
+            {
+              "w": "expect",
+              "pos": "v.",
+              "zh": "预想；期待"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He got up at 6 a.m. to help with morning tasks.",
+          "zh": "他早上6点起床，去帮忙做早晨的各项工作。",
+          "words": [
+            {
+              "w": "task",
+              "pos": "n.",
+              "zh": "工作；任务"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He provided full bedside care, especially for the elderly who had to stay in bed all the time.",
+          "zh": "他提供全面的床边护理，尤其是为那些不得不一直卧床的老年人。",
+          "words": [
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "bedside",
+              "pos": "adj.",
+              "zh": "床边的"
+            },
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；总是"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Often, his day didn't end until 11 p.m. He wanted to quit at first, but after a period, the warmth and trust he received from the elderly changed his mind.",
+          "zh": "他的一天常常要到晚上11点才结束。起初他想辞职，但过了一段时间，他从老人们那里得到的温暖和信任改变了他的想法。",
+          "words": [
+            {
+              "w": "until",
+              "pos": "prep.",
+              "zh": "到……才；直到"
+            },
+            {
+              "w": "quit",
+              "pos": "v.",
+              "zh": "辞职；放弃"
+            },
+            {
+              "w": "trust",
+              "pos": "n.",
+              "zh": "信任"
+            },
+            {
+              "w": "change one's mind",
+              "pos": "phr.",
+              "zh": "改变想法；改变主意"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Using his medical knowledge, Chen Sheng takes care of the elderly in a proper way, including physical examining, health guidance, advice on food and so on.",
+          "zh": "陈胜运用自己的医学知识，用恰当的方式照顾老年人，包括身体检查、健康指导、饮食建议等等。",
+          "words": [
+            {
+              "w": "medical",
+              "pos": "adj.",
+              "zh": "医学的；医疗的"
+            },
+            {
+              "w": "proper",
+              "pos": "adj.",
+              "zh": "恰当的；合适的"
+            },
+            {
+              "w": "including",
+              "pos": "prep.",
+              "zh": "包括；包含"
+            },
+            {
+              "w": "guidance",
+              "pos": "n.",
+              "zh": "指导；引导"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"I arrived at the nursing home with lots of illnesses and could only lie on the bed.",
+          "zh": "“我来到养老院的时候有很多病，只能躺在床上。",
+          "words": [
+            {
+              "w": "illness",
+              "pos": "n.",
+              "zh": "病；疾病"
+            },
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺；说谎"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After two months of good care by Chen Sheng, I was able to walk again by myself.",
+          "zh": "陈胜好好照顾了我两个月，之后我又能自己走路了。",
+          "words": [
+            {
+              "w": "be able to",
+              "pos": "phr.",
+              "zh": "能；能够"
+            },
+            {
+              "w": "by oneself",
+              "pos": "phr.",
+              "zh": "自己；独自"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Life here is very convenient from daily services to good medical care, just like at home,\" said Grandpa Li.",
+          "zh": "从日常服务到良好的医疗护理，这里的生活非常方便，就像在家里一样。”李爷爷说。",
+          "words": [
+            {
+              "w": "convenient",
+              "pos": "adj.",
+              "zh": "方便的；便利的"
+            },
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "日常的；每天的"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Besides medical care, Chen Sheng also gives emotional support.",
+          "zh": "除了医疗护理，陈胜还给予情感上的支持。",
+          "words": [
+            {
+              "w": "besides",
+              "pos": "prep.",
+              "zh": "除了……（还有）"
+            },
+            {
+              "w": "emotional",
+              "pos": "adj.",
+              "zh": "情感上的；情绪的"
+            },
+            {
+              "w": "support",
+              "pos": "n.",
+              "zh": "支持；帮助"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He always cheers the elderly people up in time when they are upset.",
+          "zh": "老人们难过的时候，他总是及时让他们振作起来。",
+          "words": [
+            {
+              "w": "cheer up",
+              "pos": "phr.",
+              "zh": "（使）振作起来；（使）高兴起来"
+            },
+            {
+              "w": "in time",
+              "pos": "phr.",
+              "zh": "及时"
+            },
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "难过的；心烦的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Grandma Sun likes to talk with Chen Sheng every day and always shares the things she considers valuable.",
+          "zh": "孙奶奶喜欢每天和陈胜聊天，而且总是分享她认为宝贵的东西。",
+          "words": [
+            {
+              "w": "consider",
+              "pos": "v.",
+              "zh": "认为；考虑"
+            },
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "宝贵的；值钱的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Grandma Sun feels warm and happy because of Chen Sheng.",
+          "zh": "因为陈胜，孙奶奶感到温暖和快乐。",
+          "words": [
+            {
+              "w": "because of",
+              "pos": "phr.",
+              "zh": "因为；由于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Her family thanks him for his patience and great love.",
+          "zh": "她的家人感谢陈胜的耐心和大爱。",
+          "words": [
+            {
+              "w": "patience",
+              "pos": "n.",
+              "zh": "耐心"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "More old people need care now.",
+          "zh": "现在，更多的老人需要照顾。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "So more and more young people, including those born after 2000, come to work in nursing homes.",
+          "zh": "所以，越来越多的年轻人，包括2000年以后出生的人，来到养老院工作。",
+          "words": [
+            {
+              "w": "be born",
+              "pos": "phr.",
+              "zh": "出生"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They are making every effort to take good care of the elderly and make them live happy lives.",
+          "zh": "他们正在尽一切努力好好照顾老年人，让老人们过上幸福的生活。",
+          "words": [
+            {
+              "w": "make every effort",
+              "pos": "phr.",
+              "zh": "尽一切努力"
+            }
+          ]
         }
       ]
     },
@@ -631,6 +1751,13 @@ window.JINAN_PAPERS.push({
               "reasonably 理性地",
               "depend on 取决于"
             ]
+          },
+          "stemZh": "青少年为什么会有强烈的情绪变化？",
+          "optionsZh": {
+            "A": "因为他们的大脑正在发育。",
+            "B": "因为他们的身体正在变得疲劳。",
+            "C": "因为他们喜欢户外运动。",
+            "D": "因为他们信任自己的父母。"
           }
         },
         {
@@ -666,6 +1793,13 @@ window.JINAN_PAPERS.push({
               "have a great influence on 对……有重大影响",
               "lead to 导致"
             ]
+          },
+          "stemZh": "根据文章，下面哪一项不正确？",
+          "optionsZh": {
+            "A": "荷尔蒙影响青少年的情绪。",
+            "B": "压力常常造成情绪变化。",
+            "C": "青少年在意朋友们的想法。",
+            "D": "父母不常有高标准。"
           }
         },
         {
@@ -701,6 +1835,13 @@ window.JINAN_PAPERS.push({
               "feel blue 感到沮丧",
               "fit in 融入"
             ]
+          },
+          "stemZh": "我们能从文章中推断出什么？",
+          "optionsZh": {
+            "A": "青少年不担心朋友们的看法。",
+            "B": "成年人更善于控制情绪。",
+            "C": "做运动让青少年感到忧伤。",
+            "D": "和别人交谈会带来更多的压力。"
           }
         },
         {
@@ -735,6 +1876,13 @@ window.JINAN_PAPERS.push({
               "temporary adj. 暂时的；短暂的",
               "manage one's moods 管理情绪"
             ]
+          },
+          "stemZh": "最后一段中画线的单词“temporary”是什么意思？",
+          "optionsZh": {
+            "A": "严重的。",
+            "B": "必要的。",
+            "C": "短暂的。",
+            "D": "有害的。"
           }
         },
         {
@@ -769,7 +1917,453 @@ window.JINAN_PAPERS.push({
               "emotional changes 情绪变化",
               "go through 经历"
             ]
+          },
+          "stemZh": "这篇文章主要讲的是什么？",
+          "optionsZh": {
+            "A": "在学校交朋友的方法。",
+            "B": "青少年情绪变化的原因。",
+            "C": "控制情绪的困难。",
+            "D": "身体健康的重要性。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Why Teenagers Have Strong Mood Changes",
+          "zh": "青少年为什么会有强烈的情绪变化",
+          "words": [
+            {
+              "w": "teenager",
+              "pos": "n.",
+              "zh": "青少年"
+            },
+            {
+              "w": "mood",
+              "pos": "n.",
+              "zh": "情绪；心情"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Have you ever wondered why teenagers often have strong mood (情绪) changes?",
+          "zh": "你是否曾经想知道，青少年为什么常常有强烈的情绪变化？",
+          "words": [
+            {
+              "w": "wonder",
+              "pos": "v.",
+              "zh": "想知道；感到疑惑"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Why do you feel happy one minute and angry the next?",
+          "zh": "为什么你前一分钟感到高兴，后一分钟就感到生气？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In fact, these sudden feelings are not your fault, and they mainly depend on your brain.",
+          "zh": "事实上，这些突然出现的感受不是你的错，它们主要取决于你的大脑。",
+          "words": [
+            {
+              "w": "sudden",
+              "pos": "adj.",
+              "zh": "突然的"
+            },
+            {
+              "w": "fault",
+              "pos": "n.",
+              "zh": "错；过错"
+            },
+            {
+              "w": "mainly",
+              "pos": "adv.",
+              "zh": "主要；大部分"
+            },
+            {
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "取决于；依靠"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "During adolescence (青春期), your brain is going through a \"system upgrade (升级)\".",
+          "zh": "在青春期，你的大脑正在经历一次“系统升级”。",
+          "words": [
+            {
+              "w": "go through",
+              "pos": "phr.",
+              "zh": "经历；通过"
+            },
+            {
+              "w": "system",
+              "pos": "n.",
+              "zh": "系统；体系"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The part of the brain that controls feelings develops faster than the part that controls thinking and decision-making.",
+          "zh": "大脑中控制感受的部分，比控制思考和做决定的部分发育得更快。",
+          "words": [
+            {
+              "w": "control",
+              "pos": "v.",
+              "zh": "控制；管理"
+            },
+            {
+              "w": "develop",
+              "pos": "v.",
+              "zh": "发育；发展"
+            },
+            {
+              "w": "decision-making",
+              "pos": "n.",
+              "zh": "做决定；决策"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This means that teenagers often act with strong emotions before they can think reasonably.",
+          "zh": "这意味着，青少年常常在能够理智地思考之前，就带着强烈的情绪行动了。",
+          "words": [
+            {
+              "w": "act",
+              "pos": "v.",
+              "zh": "行动；表演"
+            },
+            {
+              "w": "emotion",
+              "pos": "n.",
+              "zh": "情绪；情感"
+            },
+            {
+              "w": "reasonably",
+              "pos": "adv.",
+              "zh": "理智地；合理地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Hormones (荷尔蒙) also play a big role in this process.",
+          "zh": "荷尔蒙也在这个过程中起着很大的作用。",
+          "words": [
+            {
+              "w": "play a role in",
+              "pos": "phr.",
+              "zh": "在……中起作用"
+            },
+            {
+              "w": "process",
+              "pos": "n.",
+              "zh": "过程；进程"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The levels of hormones change fast during these years, and they have a great influence on your mood.",
+          "zh": "在这些年里，荷尔蒙的水平变化很快，它们对你的情绪有很大的影响。",
+          "words": [
+            {
+              "w": "level",
+              "pos": "n.",
+              "zh": "水平；级别"
+            },
+            {
+              "w": "have an influence on",
+              "pos": "phr.",
+              "zh": "对……有影响"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As a result, you may get upset more easily than before.",
+          "zh": "因此，你可能会比以前更容易心烦。",
+          "words": [
+            {
+              "w": "as a result",
+              "pos": "phr.",
+              "zh": "因此；结果"
+            },
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "心烦的；难过的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Besides, heavy pressure is a common reason.",
+          "zh": "此外，沉重的压力是一个常见的原因。",
+          "words": [
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
+            },
+            {
+              "w": "pressure",
+              "pos": "n.",
+              "zh": "压力"
+            },
+            {
+              "w": "common",
+              "pos": "adj.",
+              "zh": "常见的；共同的"
+            },
+            {
+              "w": "reason",
+              "pos": "n.",
+              "zh": "原因；理由"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Teenagers often face stress from schoolwork and high expectations, which can easily lead to mood changes.",
+          "zh": "青少年常常面对来自功课和高期望的压力，这很容易导致情绪变化。",
+          "words": [
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对；面向"
+            },
+            {
+              "w": "stress",
+              "pos": "n.",
+              "zh": "压力；紧张"
+            },
+            {
+              "w": "expectation",
+              "pos": "n.",
+              "zh": "期望；期待"
+            },
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "导致；通向"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Another reason is that teenagers care more about what their friends think.",
+          "zh": "另一个原因是，青少年更在意朋友们的想法。",
+          "words": [
+            {
+              "w": "care about",
+              "pos": "phr.",
+              "zh": "在意；关心"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You want to fit in and be accepted.",
+          "zh": "你想要融入集体，并且被接受。",
+          "words": [
+            {
+              "w": "fit in",
+              "pos": "phr.",
+              "zh": "融入集体；适应"
+            },
+            {
+              "w": "accept",
+              "pos": "v.",
+              "zh": "接受；认可"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "This can cause stress and worry, especially when you feel like you don't belong.",
+          "zh": "这可能会造成压力和担忧，尤其是当你觉得自己不属于这个集体的时候。",
+          "words": [
+            {
+              "w": "cause",
+              "pos": "v.",
+              "zh": "造成；引起"
+            },
+            {
+              "w": "worry",
+              "pos": "n.",
+              "zh": "担忧；烦恼"
+            },
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            },
+            {
+              "w": "belong",
+              "pos": "v.",
+              "zh": "属于；适应"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "But there are many useful ways to deal with these emotional changes.",
+          "zh": "但是，有许多有用的方法来应对这些情绪变化。",
+          "words": [
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "应对；处理"
+            },
+            {
+              "w": "emotional",
+              "pos": "adj.",
+              "zh": "情绪的；情感的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "First, you should understand that they're normal, because almost everyone goes through this period.",
+          "zh": "第一，你应该明白这些变化是正常的，因为几乎每个人都会经历这个时期。",
+          "words": [
+            {
+              "w": "normal",
+              "pos": "adj.",
+              "zh": "正常的；一般的"
+            },
+            {
+              "w": "almost",
+              "pos": "adv.",
+              "zh": "几乎；差不多"
+            },
+            {
+              "w": "period",
+              "pos": "n.",
+              "zh": "时期；一段时间"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Second, talk to someone you trust, such as a parent, teacher or close friend.",
+          "zh": "第二，和你信任的人聊聊，比如爸爸或妈妈、老师或者亲密的朋友。",
+          "words": [
+            {
+              "w": "trust",
+              "pos": "v.",
+              "zh": "信任；相信"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "比如；例如"
+            },
+            {
+              "w": "close",
+              "pos": "adj.",
+              "zh": "亲密的；近的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Sharing your true feelings can really help you feel better.",
+          "zh": "分享你真实的感受真的能帮助你感觉更好。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享；共用"
+            },
+            {
+              "w": "true",
+              "pos": "adj.",
+              "zh": "真实的；真的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Third, take part in activities that bring you joy, like your hobbies or outdoor sport.",
+          "zh": "第三，参加能给你带来快乐的活动，比如你的爱好或者户外运动。",
+          "words": [
+            {
+              "w": "take part in",
+              "pos": "phr.",
+              "zh": "参加；参与"
+            },
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "快乐；高兴"
+            },
+            {
+              "w": "outdoor",
+              "pos": "adj.",
+              "zh": "户外的；室外的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "These activities can help you relax and manage your moods in a better way.",
+          "zh": "这些活动能帮助你放松，并且用更好的方式管理你的情绪。",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松；休息"
+            },
+            {
+              "w": "manage",
+              "pos": "v.",
+              "zh": "管理；设法做到"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Remember, your brain is still developing.",
+          "zh": "记住，你的大脑仍然在发育。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "These emotional changes are <u>temporary</u>.",
+          "zh": "这些情绪变化是暂时的。",
+          "words": [
+            {
+              "w": "temporary",
+              "pos": "adj.",
+              "zh": "暂时的；临时的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "As you get older and wiser, you will be better at controlling your emotions.",
+          "zh": "随着你年龄变大、变得更有智慧，你会更善于控制自己的情绪。",
+          "words": [
+            {
+              "w": "wise",
+              "pos": "adj.",
+              "zh": "有智慧的；明智的"
+            },
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "善于；擅长"
+            }
+          ]
         }
       ]
     },
@@ -790,31 +2384,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It can make friendship stronger."
+          "text": "It can make friendship stronger.",
+          "zh": "它能让友谊更牢固。"
         },
         {
           "key": "B",
-          "text": "It can be such a valuable experience."
+          "text": "It can be such a valuable experience.",
+          "zh": "它可以是一次如此宝贵的经历。"
         },
         {
           "key": "C",
-          "text": "But loneliness is not the same as being alone."
+          "text": "But loneliness is not the same as being alone.",
+          "zh": "但是，孤独和独处不一样。"
         },
         {
           "key": "D",
-          "text": "Being alone can help you know yourself better."
+          "text": "Being alone can help you know yourself better.",
+          "zh": "独处能帮助你更好地了解自己。"
         },
         {
           "key": "E",
-          "text": "When you are alone, there are no noises around you."
+          "text": "When you are alone, there are no noises around you.",
+          "zh": "独处的时候，你的周围没有噪音。"
         },
         {
           "key": "F",
-          "text": "Others choose to watch movies alone or travel alone."
+          "text": "Others choose to watch movies alone or travel alone.",
+          "zh": "另一些人选择独自看电影或者独自旅行。"
         },
         {
           "key": "G",
-          "text": "We should try to stay with others as much as possible."
+          "text": "We should try to stay with others as much as possible.",
+          "zh": "我们应该努力尽可能多地和别人待在一起。"
         }
       ],
       "questions": [
@@ -899,6 +2500,344 @@ window.JINAN_PAPERS.push({
             ]
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Enjoying Being Alone",
+          "zh": "享受独处",
+          "words": [
+            {
+              "w": "alone",
+              "pos": "adj.",
+              "zh": "独处的；独自的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Many people are afraid of being alone.",
+          "zh": "许多人害怕独处。",
+          "words": [
+            {
+              "w": "be afraid of",
+              "pos": "phr.",
+              "zh": "害怕；担心"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They think it means they are not popular or have no friends.",
+          "zh": "他们认为，这意味着自己不受欢迎，或者没有朋友。",
+          "words": [
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意味着；意思是"
+            },
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "受欢迎的；流行的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But being alone is not a bad thing.",
+          "zh": "但是，独处不是一件坏事。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[41|It can be such a valuable experience.]]",
+          "zh": "它可以是一次如此宝贵的经历。",
+          "words": [
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "宝贵的；值钱的"
+            },
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "经历；经验"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "These days, enjoying one's own company (陪伴) is becoming a popular lifestyle among young people.",
+          "zh": "如今，享受自己对自己的陪伴，正在成为年轻人当中一种流行的生活方式。",
+          "words": [
+            {
+              "w": "these days",
+              "pos": "phr.",
+              "zh": "如今；这些天"
+            },
+            {
+              "w": "company",
+              "pos": "n.",
+              "zh": "陪伴；公司"
+            },
+            {
+              "w": "lifestyle",
+              "pos": "n.",
+              "zh": "生活方式"
+            },
+            {
+              "w": "among",
+              "pos": "prep.",
+              "zh": "在……当中"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some of them enjoy eating alone.",
+          "zh": "他们当中的一些人喜欢独自吃饭。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[42|Others choose to watch movies alone or travel alone.]]",
+          "zh": "另一些人选择独自看电影或者独自旅行。",
+          "words": [
+            {
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择；挑选"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They find that being alone allows them to do what they want, without worrying about others' opinions.",
+          "zh": "他们发现，独处让他们可以做自己想做的事，不用担心别人的看法。",
+          "words": [
+            {
+              "w": "allow",
+              "pos": "v.",
+              "zh": "让；允许"
+            },
+            {
+              "w": "without",
+              "pos": "prep.",
+              "zh": "不；没有"
+            },
+            {
+              "w": "worry about",
+              "pos": "phr.",
+              "zh": "担心；担忧"
+            },
+            {
+              "w": "opinion",
+              "pos": "n.",
+              "zh": "看法；意见"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[43|Being alone can help you know yourself better.]]",
+          "zh": "独处能帮助你更好地了解自己。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When you are alone, you can think about your dreams, goals and feelings.",
+          "zh": "独处的时候，你可以思考自己的梦想、目标和感受。",
+          "words": [
+            {
+              "w": "goal",
+              "pos": "n.",
+              "zh": "目标；球门"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；感觉"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You can also discover what you really like and dislike.",
+          "zh": "你还可以发现自己真正喜欢什么、不喜欢什么。",
+          "words": [
+            {
+              "w": "discover",
+              "pos": "v.",
+              "zh": "发现"
+            },
+            {
+              "w": "dislike",
+              "pos": "v.",
+              "zh": "不喜欢；讨厌"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Having a clear idea of who you are is important for personal growth.",
+          "zh": "清楚地知道自己是怎样的人，对个人成长很重要。",
+          "words": [
+            {
+              "w": "have a clear idea of",
+              "pos": "phr.",
+              "zh": "清楚地知道"
+            },
+            {
+              "w": "personal",
+              "pos": "adj.",
+              "zh": "个人的；私人的"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "成长；增长"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Being alone also helps you focus.",
+          "zh": "独处还能帮助你集中注意力。",
+          "words": [
+            {
+              "w": "focus",
+              "pos": "v.",
+              "zh": "集中注意力；聚焦"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|When you are alone, there are no noises around you.]]",
+          "zh": "独处的时候，你的周围没有噪音。",
+          "words": [
+            {
+              "w": "noise",
+              "pos": "n.",
+              "zh": "噪音；声音"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Many great works of art and science were created by people who spent a lot of time alone.",
+          "zh": "许多伟大的艺术作品和科学成果，都是由花了大量时间独处的人创造的。",
+          "words": [
+            {
+              "w": "work",
+              "pos": "n.",
+              "zh": "作品；成果"
+            },
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创造；创作"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Some people worry that being alone will make them lonely.",
+          "zh": "有些人担心，独处会让他们孤独。",
+          "words": [
+            {
+              "w": "lonely",
+              "pos": "adj.",
+              "zh": "孤独的；寂寞的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[45|But loneliness is not the same as being alone.]]",
+          "zh": "但是，孤独和独处不一样。",
+          "words": [
+            {
+              "w": "loneliness",
+              "pos": "n.",
+              "zh": "孤独；寂寞"
+            },
+            {
+              "w": "the same as",
+              "pos": "phr.",
+              "zh": "和……一样"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Loneliness is a feeling of sadness, while being alone is a situation of being by yourself.",
+          "zh": "孤独是一种悲伤的感受，而独处是一种自己一个人的状态。",
+          "words": [
+            {
+              "w": "sadness",
+              "pos": "n.",
+              "zh": "悲伤；难过"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "而；当……的时候"
+            },
+            {
+              "w": "situation",
+              "pos": "n.",
+              "zh": "状态；情况"
+            },
+            {
+              "w": "by oneself",
+              "pos": "phr.",
+              "zh": "自己一个人；独自"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You can be alone and happy, or with others and feel lonely.",
+          "zh": "你可以独处而且很快乐，或者和别人在一起却感到孤独。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Next time you have some free time, try being alone.",
+          "zh": "下次你有一些空闲时间的时候，试着独处吧。",
+          "words": [
+            {
+              "w": "free time",
+              "pos": "phr.",
+              "zh": "空闲时间"
+            },
+            {
+              "w": "try doing",
+              "pos": "phr.",
+              "zh": "试着做"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "You might be surprised at how much you enjoy it.",
+          "zh": "你可能会对自己有多么享受独处感到惊讶。",
+          "words": [
+            {
+              "w": "might",
+              "pos": "v.",
+              "zh": "可能"
+            },
+            {
+              "w": "be surprised at",
+              "pos": "phr.",
+              "zh": "对……感到惊讶"
+            }
+          ]
+        }
       ]
     },
     {
@@ -955,6 +2894,12 @@ window.JINAN_PAPERS.push({
               "stay up late 熬夜",
               "pressure 压力"
             ]
+          },
+          "optionsZh": {
+            "A": "它让我真的很开心。",
+            "B": "这是我的荣幸。",
+            "C": "听到这件事我很难过。",
+            "D": "由你决定。"
           }
         },
         {
@@ -989,6 +2934,12 @@ window.JINAN_PAPERS.push({
               "get enough rest 得到充足休息",
               "habit 习惯"
             ]
+          },
+          "optionsZh": {
+            "A": "你应该早点睡觉。",
+            "B": "你需要喝更多的水。",
+            "C": "你必须现在睡觉。",
+            "D": "你应该去医院。"
           }
         },
         {
@@ -1023,6 +2974,12 @@ window.JINAN_PAPERS.push({
               "by the way 顺便问一下",
               "plan to do sth. 计划做某事"
             ]
+          },
+          "optionsZh": {
+            "A": "这架钢琴多少钱？",
+            "B": "你明天的计划是什么？",
+            "C": "你的生日是什么时候？",
+            "D": "你为什么喜欢运动？"
           }
         },
         {
@@ -1057,6 +3014,12 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 愿意做某事",
               "forget worries 忘却烦恼"
             ]
+          },
+          "optionsZh": {
+            "A": "你想和我一起去吗？",
+            "B": "你更喜欢哪个公园？",
+            "C": "你会弹钢琴吗？",
+            "D": "你怎么去那里？"
           }
         },
         {
@@ -1091,7 +3054,218 @@ window.JINAN_PAPERS.push({
               "It's a deal! 一言为定！",
               "park gate 公园门口"
             ]
+          },
+          "optionsZh": {
+            "A": "没错！",
+            "B": "我不知道那件事。",
+            "C": "太糟糕了！",
+            "D": "一言为定！"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Relaxing in the Park",
+          "zh": "在公园里放松",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松；休息"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Hi, Amy. You look tired. What happened?",
+          "zh": "A：嗨，艾米。你看起来很累。发生什么事了？",
+          "words": [
+            {
+              "w": "happen",
+              "pos": "v.",
+              "zh": "发生；碰巧"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "B: I stayed up late last night. I didn't sleep well.",
+          "zh": "B：我昨晚熬夜到很晚。我没有睡好。",
+          "words": [
+            {
+              "w": "stay up",
+              "pos": "phr.",
+              "zh": "熬夜；不睡觉"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "A: [[46|I'm sorry to hear that.]] What did you do?",
+          "zh": "A：听到这件事我很难过。你做什么了？",
+          "words": [
+            {
+              "w": "sorry",
+              "pos": "adj.",
+              "zh": "难过的；抱歉的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "B: I was so busy preparing for my piano lesson. I'm feeling a lot of pressure.",
+          "zh": "B：我当时非常忙，忙着为我的钢琴课做准备。我感到压力很大。",
+          "words": [
+            {
+              "w": "be busy doing",
+              "pos": "phr.",
+              "zh": "忙着做某事"
+            },
+            {
+              "w": "prepare for",
+              "pos": "phr.",
+              "zh": "为……做准备"
+            },
+            {
+              "w": "pressure",
+              "pos": "n.",
+              "zh": "压力"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "A: [[47|You should sleep early.]] If you don't get enough rest, you will feel even more tired tomorrow.",
+          "zh": "A：你应该早点睡觉。如果你得不到足够的休息，明天你会感到更加累。",
+          "words": [
+            {
+              "w": "enough",
+              "pos": "adj.",
+              "zh": "足够的"
+            },
+            {
+              "w": "rest",
+              "pos": "n.",
+              "zh": "休息；剩余部分"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "更加；甚至"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "B: You're right. I know I need to change my habit and stop staying up so late. I'll go to bed early tonight.",
+          "zh": "B：你说得对。我知道我需要改变我的习惯，不再熬夜到这么晚。今晚我会早点上床睡觉。",
+          "words": [
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "A: By the way, [[48|What's your plan for tomorrow?]]",
+          "zh": "A：顺便问一下，你明天的计划是什么？",
+          "words": [
+            {
+              "w": "by the way",
+              "pos": "phr.",
+              "zh": "顺便问一下；顺便说一下"
+            },
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划；打算"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "B: I plan to go to the park to enjoy flowers and take a walk.",
+          "zh": "B：我计划去公园赏花、散步。",
+          "words": [
+            {
+              "w": "take a walk",
+              "pos": "phr.",
+              "zh": "散步"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "A: Sounds great! Nature can make you relaxed.",
+          "zh": "A：听起来很棒！大自然能让你放松。",
+          "words": [
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然；本性"
+            },
+            {
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "放松的；自在的"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "B: I think so. A walk in the park can help forget worries. [[49|Would you like to go with me?]]",
+          "zh": "B：我也这么认为。在公园里散步能帮助忘掉烦恼。你想和我一起去吗？",
+          "words": [
+            {
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘掉；忘记"
+            },
+            {
+              "w": "worry",
+              "pos": "n.",
+              "zh": "烦恼；担忧"
+            },
+            {
+              "w": "would like to",
+              "pos": "phr.",
+              "zh": "想；想要"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "A: Sure, I'd love to. When and where shall we meet?",
+          "zh": "A：当然，我很乐意。我们什么时候、在哪里见面？",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "B: Let's meet at the park gate at 9:00 tomorrow morning.",
+          "zh": "B：我们明天早上9:00在公园门口见面吧。",
+          "words": [
+            {
+              "w": "gate",
+              "pos": "n.",
+              "zh": "门口；大门"
+            }
+          ]
+        },
+        {
+          "para": 13,
+          "en": "A: OK. [[50|It's a deal!]]",
+          "zh": "A：好的。一言为定！",
+          "words": [
+            {
+              "w": "It's a deal.",
+              "pos": "phr.",
+              "zh": "一言为定；就这么定了"
+            }
+          ]
         }
       ]
     },
@@ -1143,6 +3317,12 @@ window.JINAN_PAPERS.push({
               "open space 开阔的空地",
               "hand-made 手工制作的"
             ]
+          },
+          "optionsZh": {
+            "A": "允许",
+            "B": "跟着",
+            "C": "推",
+            "D": "请求；问"
           }
         },
         {
@@ -1177,6 +3357,12 @@ window.JINAN_PAPERS.push({
               "all the way 一路上",
               "excited 兴奋的"
             ]
+          },
+          "optionsZh": {
+            "A": "惊讶的",
+            "B": "特别的",
+            "C": "幸运的",
+            "D": "兴奋的"
           }
         },
         {
@@ -1211,6 +3397,12 @@ window.JINAN_PAPERS.push({
               "with pride 自豪地",
               "perfect for 非常适合……"
             ]
+          },
+          "optionsZh": {
+            "A": "徒步旅行",
+            "B": "滑冰",
+            "C": "放风筝；飞",
+            "D": "划船"
           }
         },
         {
@@ -1245,6 +3437,12 @@ window.JINAN_PAPERS.push({
               "direction 方向",
               "suddenly 突然地"
             ]
+          },
+          "optionsZh": {
+            "A": "幸运地",
+            "B": "突然",
+            "C": "当然",
+            "D": "事实上"
           }
         },
         {
@@ -1279,6 +3477,12 @@ window.JINAN_PAPERS.push({
               "lose control of 失去对……的控制",
               "fall into 掉进"
             ]
+          },
+          "optionsZh": {
+            "A": "联系；接触",
+            "B": "视力；看见",
+            "C": "平衡",
+            "D": "控制"
           }
         },
         {
@@ -1313,6 +3517,12 @@ window.JINAN_PAPERS.push({
               "with difficulty 费力地；艰难地",
               "manage to do sth. 设法做成某事"
             ]
+          },
+          "optionsZh": {
+            "A": "困难；费力",
+            "B": "疼痛",
+            "C": "压力",
+            "D": "惊讶"
           }
         },
         {
@@ -1347,6 +3557,12 @@ window.JINAN_PAPERS.push({
               "fall off 脱落；掉下来",
               "disappointment 失望"
             ]
+          },
+          "optionsZh": {
+            "A": "改变",
+            "B": "放松",
+            "C": "沉下去；落下",
+            "D": "打开"
           }
         },
         {
@@ -1381,6 +3597,12 @@ window.JINAN_PAPERS.push({
               "comfort v. 安慰",
               "stick—stuck 粘贴"
             ]
+          },
+          "optionsZh": {
+            "A": "买",
+            "B": "找到",
+            "C": "做",
+            "D": "画"
           }
         },
         {
@@ -1415,6 +3637,12 @@ window.JINAN_PAPERS.push({
               "tail 尾巴",
               "tool 工具"
             ]
+          },
+          "optionsZh": {
+            "A": "头",
+            "B": "尾巴",
+            "C": "脚",
+            "D": "翅膀"
           }
         },
         {
@@ -1448,6 +3676,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "calmly 冷静地"
             ]
+          },
+          "optionsZh": {
+            "A": "曾经",
+            "B": "从不",
+            "C": "有时",
+            "D": "总是"
           }
         },
         {
@@ -1482,6 +3716,12 @@ window.JINAN_PAPERS.push({
               "work out 成功发展；解决",
               "repair 修理"
             ]
+          },
+          "optionsZh": {
+            "A": "顺利解决",
+            "B": "出去；离开",
+            "C": "出来；出版",
+            "D": "查明；弄清"
           }
         },
         {
@@ -1516,6 +3756,12 @@ window.JINAN_PAPERS.push({
               "cheerfully 欢快地",
               "lift 托起；举起"
             ]
+          },
+          "optionsZh": {
+            "A": "更慢",
+            "B": "更高",
+            "C": "更低",
+            "D": "更快"
           }
         },
         {
@@ -1550,6 +3796,12 @@ window.JINAN_PAPERS.push({
               "set（太阳）落山",
               "head back home 动身回家"
             ]
+          },
+          "optionsZh": {
+            "A": "到；向",
+            "B": "在（某处）",
+            "C": "在……里面",
+            "D": "回；返回"
           }
         },
         {
@@ -1584,6 +3836,12 @@ window.JINAN_PAPERS.push({
               "on one's way 在某人去/回……的路上",
               "turn out 结果是；证明是"
             ]
+          },
+          "optionsZh": {
+            "A": "她的",
+            "B": "它的",
+            "C": "他们的",
+            "D": "我们的"
           }
         },
         {
@@ -1618,7 +3876,443 @@ window.JINAN_PAPERS.push({
               "not... until... 直到……才……",
               "try one's best 竭尽全力"
             ]
+          },
+          "optionsZh": {
+            "A": "虽然",
+            "B": "如果",
+            "C": "直到……才",
+            "D": "自从；因为"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Rising Again Like a Kite",
+          "zh": "像风筝一样再次升起",
+          "words": [
+            {
+              "w": "rise",
+              "pos": "v.",
+              "zh": "升起；起来"
+            },
+            {
+              "w": "kite",
+              "pos": "n.",
+              "zh": "风筝"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "David got a special gift on his birthday—a hand-made kite with a long tail.",
+          "zh": "大卫在生日那天得到了一份特别的礼物——一只带有长尾巴的手工风筝。",
+          "words": [
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的；特殊的"
+            },
+            {
+              "w": "hand-made",
+              "pos": "adj.",
+              "zh": "手工的；手工制作的"
+            },
+            {
+              "w": "tail",
+              "pos": "n.",
+              "zh": "尾巴"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "That afternoon, he took the kite and [[51|followed]] his grandpa to an open space.",
+          "zh": "那天下午，他拿着风筝，跟着爷爷来到一片空地。",
+          "words": [
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "跟着；遵循"
+            },
+            {
+              "w": "open space",
+              "pos": "phr.",
+              "zh": "空地；开阔的地方"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He was so [[52|excited]] that he sang all the way.",
+          "zh": "他太兴奋了，一路上都在唱歌。",
+          "words": [
+            {
+              "w": "so ... that",
+              "pos": "phr.",
+              "zh": "太……，以至于……"
+            },
+            {
+              "w": "excited",
+              "pos": "adj.",
+              "zh": "兴奋的；激动的"
+            },
+            {
+              "w": "all the way",
+              "pos": "phr.",
+              "zh": "一路上；自始至终"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The wind was strong that day, perfect for [[53|flying]].",
+          "zh": "那天风很大，非常适合放风筝。",
+          "words": [
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "非常适合的；完美的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "David let the kite go and watched with pride as it danced beautifully in the sky.",
+          "zh": "大卫放开风筝，自豪地看着它在空中优美地舞动。",
+          "words": [
+            {
+              "w": "let ... go",
+              "pos": "phr.",
+              "zh": "放开；松手"
+            },
+            {
+              "w": "pride",
+              "pos": "n.",
+              "zh": "自豪；骄傲"
+            },
+            {
+              "w": "beautifully",
+              "pos": "adv.",
+              "zh": "优美地；漂亮地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[54|Suddenly]], the wind changed its direction.",
+          "zh": "突然，风改变了方向。",
+          "words": [
+            {
+              "w": "suddenly",
+              "pos": "adv.",
+              "zh": "突然"
+            },
+            {
+              "w": "direction",
+              "pos": "n.",
+              "zh": "方向；方位"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "David lost [[55|control]] of the kite, and it fell into a tree.",
+          "zh": "大卫失去了对风筝的控制，风筝掉到了一棵树上。",
+          "words": [
+            {
+              "w": "lose control of",
+              "pos": "phr.",
+              "zh": "失去对……的控制"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With much [[56|difficulty]], they managed to get back the kite.",
+          "zh": "他们费了很大的力气，才设法把风筝拿了回来。",
+          "words": [
+            {
+              "w": "with difficulty",
+              "pos": "phr.",
+              "zh": "费力地；困难地"
+            },
+            {
+              "w": "manage to",
+              "pos": "phr.",
+              "zh": "设法做到"
+            },
+            {
+              "w": "get back",
+              "pos": "phr.",
+              "zh": "拿回；取回"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, its tail fell off.",
+          "zh": "然而，它的尾巴掉了。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而；不过"
+            },
+            {
+              "w": "fall off",
+              "pos": "phr.",
+              "zh": "掉；脱落"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "David's heart [[57|dropped]].",
+          "zh": "大卫的心沉了下去。",
+          "words": [
+            {
+              "w": "drop",
+              "pos": "v.",
+              "zh": "沉下去；落下"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Noticing his disappointment, his grandpa comforted him softly, \"Come on.",
+          "zh": "注意到他的失望，爷爷轻声安慰他说：“振作点。",
+          "words": [
+            {
+              "w": "notice",
+              "pos": "v.",
+              "zh": "注意到"
+            },
+            {
+              "w": "disappointment",
+              "pos": "n.",
+              "zh": "失望"
+            },
+            {
+              "w": "comfort",
+              "pos": "v.",
+              "zh": "安慰"
+            },
+            {
+              "w": "softly",
+              "pos": "adv.",
+              "zh": "轻声地；温柔地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I'll [[58|make]] one for you.\"",
+          "zh": "我会给你做一条。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They went to a nearby shop.",
+          "zh": "他们去了附近的一家商店。",
+          "words": [
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "David's grandpa borrowed some tools, cut a paper [[59|tail]] and stuck it to the kite.",
+          "zh": "大卫的爷爷借了一些工具，剪了一条纸尾巴，把它粘在风筝上。",
+          "words": [
+            {
+              "w": "borrow",
+              "pos": "v.",
+              "zh": "借；借入"
+            },
+            {
+              "w": "tool",
+              "pos": "n.",
+              "zh": "工具"
+            },
+            {
+              "w": "stick ... to",
+              "pos": "phr.",
+              "zh": "把……粘在……上"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"Things break [[60|sometimes]], just like this kite.",
+          "zh": "“东西有时会坏，就像这只风筝一样。",
+          "words": [
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "坏；打破"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But face them calmly and everything will [[61|work out]],\" his grandpa said.",
+          "zh": "但是，平静地面对它们，一切都会顺利解决的。”爷爷说。",
+          "words": [
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对；面向"
+            },
+            {
+              "w": "calmly",
+              "pos": "adv.",
+              "zh": "平静地；冷静地"
+            },
+            {
+              "w": "work out",
+              "pos": "phr.",
+              "zh": "顺利解决；进展顺利"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The minute the kite was repaired, David hurried out and let the wind lift the kite again.",
+          "zh": "风筝一修好，大卫就急忙跑出去，让风再次把风筝托起来。",
+          "words": [
+            {
+              "w": "the minute",
+              "pos": "phr.",
+              "zh": "一……就……"
+            },
+            {
+              "w": "repair",
+              "pos": "v.",
+              "zh": "修好；修理"
+            },
+            {
+              "w": "hurry",
+              "pos": "v.",
+              "zh": "急忙；赶快"
+            },
+            {
+              "w": "lift",
+              "pos": "v.",
+              "zh": "托起；举起"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It flew even [[62|higher]]!",
+          "zh": "它甚至飞得更高了！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "David ran after the kite cheerfully all the afternoon.",
+          "zh": "整个下午，大卫都开心地追着风筝跑。",
+          "words": [
+            {
+              "w": "run after",
+              "pos": "phr.",
+              "zh": "追着……跑；追赶"
+            },
+            {
+              "w": "cheerfully",
+              "pos": "adv.",
+              "zh": "开心地；高兴地"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "When the sun began to set, they headed [[63|back]] home.",
+          "zh": "太阳开始落山的时候，他们动身回家。",
+          "words": [
+            {
+              "w": "set",
+              "pos": "v.",
+              "zh": "（太阳）落山；放置"
+            },
+            {
+              "w": "head",
+              "pos": "v.",
+              "zh": "动身前往；朝……去"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "On [[64|their]] way, David said to his grandpa, \"I never thought the kite would be fixed, but it turned out much stronger.\"",
+          "zh": "在他们回去的路上，大卫对爷爷说：“我从没想过风筝会修好，但结果它变得结实多了。”",
+          "words": [
+            {
+              "w": "on one's way",
+              "pos": "phr.",
+              "zh": "在……的路上"
+            },
+            {
+              "w": "fix",
+              "pos": "v.",
+              "zh": "修好；修理"
+            },
+            {
+              "w": "turn out",
+              "pos": "phr.",
+              "zh": "结果是；原来是"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "结实的；坚强的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "His grandpa nodded, \"Being strong is not about never falling.",
+          "zh": "爷爷点点头，说：“坚强不在于从不跌倒。",
+          "words": [
+            {
+              "w": "nod",
+              "pos": "v.",
+              "zh": "点头"
+            },
+            {
+              "w": "fall",
+              "pos": "v.",
+              "zh": "跌倒；落下"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "It is about always rising again.",
+          "zh": "它在于总是再次站起来。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "You won't know what will happen [[65|until]] you try your best!\"",
+          "zh": "直到你尽了最大的努力，你才会知道将会发生什么！”",
+          "words": [
+            {
+              "w": "not ... until",
+              "pos": "phr.",
+              "zh": "直到……才"
+            },
+            {
+              "w": "try one's best",
+              "pos": "phr.",
+              "zh": "尽最大的努力"
+            }
+          ]
         }
       ]
     },
@@ -1821,6 +4515,320 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响"
             ]
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Cloud Tourism: Live Streaming Mount Huangshan",
+          "zh": "云旅游：直播黄山",
+          "words": [
+            {
+              "w": "tourism",
+              "pos": "n.",
+              "zh": "旅游；旅游业"
+            },
+            {
+              "w": "live streaming",
+              "pos": "phr.",
+              "zh": "直播"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Now, people take trips by watching live streaming (直播) on Douyin, Bilibili and others.",
+          "zh": "现在，人们通过在抖音、哔哩哔哩和其他平台上观看直播来旅行。",
+          "words": [
+            {
+              "w": "take a trip",
+              "pos": "phr.",
+              "zh": "旅行；去旅行"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This is called \"cloud tourism\".",
+          "zh": "这叫作“云旅游”。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Zha Liguo, a 44-year-old man, is [[66|a]] guide.",
+          "zh": "44岁的男子查立国是一名导游。",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "导游；指南"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "During the May Day holiday, Zha took a group of visitors to Mount Huangshan and enjoyed sunrises there.",
+          "zh": "五一假期期间，查立国带着一群游客去了黄山，并在那里欣赏了日出。",
+          "words": [
+            {
+              "w": "during",
+              "pos": "prep.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "a group of",
+              "pos": "phr.",
+              "zh": "一群；一组"
+            },
+            {
+              "w": "visitor",
+              "pos": "n.",
+              "zh": "游客；来访者"
+            },
+            {
+              "w": "sunrise",
+              "pos": "n.",
+              "zh": "日出"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A lot of people like him by watching his live streaming on their phones.",
+          "zh": "很多人通过在手机上观看他的直播喜欢上了他。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It was not Zha's [[67|first]] trip to Mount Huangshan.",
+          "zh": "这不是查立国第一次去黄山旅行。",
+          "words": [
+            {
+              "w": "trip",
+              "pos": "n.",
+              "zh": "旅行；行程"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Last year, he stayed there [[68|for]] over 280 days.",
+          "zh": "去年，他在那里待了280多天。",
+          "words": [
+            {
+              "w": "over",
+              "pos": "prep.",
+              "zh": "多于；在……上方"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He showed the beautiful landscape in the villages and shared amazing [[69|stories]] on Douyin.",
+          "zh": "他展示了村庄里美丽的风景，并在抖音上分享了令人惊叹的故事。",
+          "words": [
+            {
+              "w": "landscape",
+              "pos": "n.",
+              "zh": "风景；景色"
+            },
+            {
+              "w": "village",
+              "pos": "n.",
+              "zh": "村庄；乡村"
+            },
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享；共用"
+            },
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "令人惊叹的；了不起的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Zha's live streaming was so interesting that it [[70|caught]] many fans' eyes last year.",
+          "zh": "查立国的直播如此有趣，以至于去年吸引了许多粉丝的目光。",
+          "words": [
+            {
+              "w": "catch one's eye",
+              "pos": "phr.",
+              "zh": "吸引某人的目光"
+            },
+            {
+              "w": "fan",
+              "pos": "n.",
+              "zh": "粉丝；扇子"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"I enjoy [[71|myself]] every time I see the beautiful scenery.",
+          "zh": "“每次看到美丽的风景，我都很愉快。",
+          "words": [
+            {
+              "w": "enjoy oneself",
+              "pos": "phr.",
+              "zh": "过得愉快；玩得开心"
+            },
+            {
+              "w": "scenery",
+              "pos": "n.",
+              "zh": "风景；景色"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, many people feel [[72|stressed]] and in low spirits because of busy life.",
+          "zh": "然而，许多人因为忙碌的生活感到有压力，情绪低落。",
+          "words": [
+            {
+              "w": "stressed",
+              "pos": "adj.",
+              "zh": "有压力的；紧张的"
+            },
+            {
+              "w": "in low spirits",
+              "pos": "phr.",
+              "zh": "情绪低落"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "So I hope people can watch it [[73|to relax]],\" Zha said.",
+          "zh": "所以，我希望人们能观看直播来放松。”查立国说。",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松；休息"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Usually, people need to spend much time preparing for a long trip.",
+          "zh": "通常，人们需要花很多时间为一次长途旅行做准备。",
+          "words": [
+            {
+              "w": "usually",
+              "pos": "adv.",
+              "zh": "通常；一般"
+            },
+            {
+              "w": "prepare for",
+              "pos": "phr.",
+              "zh": "为……做准备"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But they can't decide many things [[74|clearly]].",
+          "zh": "但是，有许多事情他们不能清楚地决定。",
+          "words": [
+            {
+              "w": "decide",
+              "pos": "v.",
+              "zh": "决定"
+            },
+            {
+              "w": "clearly",
+              "pos": "adv.",
+              "zh": "清楚地；清晰地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "For example, they think it's tiring for them to decide how to go or what to eat.",
+          "zh": "例如，他们认为，决定怎么去或者吃什么，对自己来说很累人。",
+          "words": [
+            {
+              "w": "tiring",
+              "pos": "adj.",
+              "zh": "累人的；令人疲倦的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The \"cloud tourism\" really helps them a lot because it offers many suggestions.",
+          "zh": "“云旅游”真的帮了他们很多，因为它提供许多建议。",
+          "words": [
+            {
+              "w": "offer",
+              "pos": "v.",
+              "zh": "提供；主动给予"
+            },
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What's more, the \"cloud tourism\" also makes a difference to the local business.",
+          "zh": "而且，“云旅游”对当地的生意也有影响。",
+          "words": [
+            {
+              "w": "what's more",
+              "pos": "phr.",
+              "zh": "而且；更重要的是"
+            },
+            {
+              "w": "make a difference to",
+              "pos": "phr.",
+              "zh": "对……有影响"
+            },
+            {
+              "w": "local",
+              "pos": "adj.",
+              "zh": "当地的；本地的"
+            },
+            {
+              "w": "business",
+              "pos": "n.",
+              "zh": "生意；商业"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If people trust the live streamers, they [[75|will make]] an order without thinking twice.",
+          "zh": "如果人们信任主播，他们会毫不犹豫地下单。",
+          "words": [
+            {
+              "w": "trust",
+              "pos": "v.",
+              "zh": "信任；相信"
+            },
+            {
+              "w": "live streamer",
+              "pos": "phr.",
+              "zh": "主播"
+            },
+            {
+              "w": "make an order",
+              "pos": "phr.",
+              "zh": "下单；订购"
+            },
+            {
+              "w": "without thinking twice",
+              "pos": "phr.",
+              "zh": "毫不犹豫地；不多想"
+            }
+          ]
         }
       ]
     },
@@ -2258,7 +5266,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 不少于100词",
       "type": "writing",
       "passage": "你校校刊英语专栏正在开展以 **What makes me happy?** 为主题的征文活动。请从丰富的业余活动，健康的生活习惯，积极的人际沟通等方面，写一篇英语短文投稿。\n\n要求：\n1. 包含以上要点，可适当发挥，语句通顺；\n2. 不少于 100 词（开头已给出，不计入总词数；）\n3. 文中不得出现真实人名和校名。",
-      "modelEssay": "**What Makes Me Happy?**\n\nHappiness is like warm sunshine that lights up our daily lives. For me, true happiness comes from simple yet meaningful things around me.\n\nFirst, rich after-school activities bring me endless joy. Whenever I finish my homework, I love playing basketball with my classmates or reading interesting storybooks. These hobbies help me relax and forget the stress from study.\n\nSecond, healthy living habits keep me energetic and cheerful every day. I always go to bed early instead of staying up late, eat plenty of fresh fruit and vegetables, and exercise regularly. A strong and healthy body naturally brings a bright mood.\n\nMost importantly, positive communication with others warms my heart. Whenever I feel upset or meet difficulties, I talk openly with my parents and close friends. Sharing my feelings and listening to them makes me feel understood and loved.\n\nAll in all, colorful hobbies, healthy habits, and sincere communication together make my life full of happiness.",
+      "modelEssay": "**What Makes Me Happy?**\n\nMany small things in daily life make me happy.\n\nFirst, my hobbies bring me joy. After school, I often play basketball with my classmates. On weekends, I enjoy reading storybooks. These activities help me relax and forget my worries.\n\nSecond, healthy habits keep me cheerful. I eat plenty of fruit and vegetables. Instead of staying up late, I go to bed before ten, so I feel full of energy every morning.\n\nMost importantly, communicating with others warms my heart. When I do badly in a test, I share my feelings with my parents, and they always cheer me up. I also listen to my friends when they are upset.\n\nHappiness is not hard to find. Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!",
       "handout": {
         "title": "槐荫八下期中征文《What makes me happy?》满分写作攻略",
         "corePoints": [
@@ -2275,6 +5283,668 @@ window.JINAN_PAPERS.push({
           "feel understood and loved 感到被理解与被关爱"
         ],
         "tips": "审清文体为校刊英语专栏投稿，通篇以第一人称和【一般现在时】为主；务必覆盖全部三个提示方面并适当补充 1～2 句具体事例或感受，字数控制在 120～150 词左右，严禁出现真实姓名与校名！"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "What Makes Me Happy?",
+          "zh": "什么让我快乐？",
+          "words": [
+            {
+              "w": "make",
+              "pos": "v.",
+              "zh": "使；让"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Many small things in daily life make me happy.",
+          "zh": "日常生活中的许多小事都让我快乐。",
+          "words": [
+            {
+              "w": "daily life",
+              "pos": "phr.",
+              "zh": "日常生活"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, my hobbies bring me joy.",
+          "zh": "第一，我的爱好给我带来快乐。",
+          "words": [
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            },
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "快乐；高兴"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After school, I often play basketball with my classmates.",
+          "zh": "放学后，我常常和同学们打篮球。",
+          "words": [
+            {
+              "w": "after school",
+              "pos": "phr.",
+              "zh": "放学后"
+            },
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同班同学"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "On weekends, I enjoy reading storybooks.",
+          "zh": "周末，我喜欢读故事书。",
+          "words": [
+            {
+              "w": "on weekends",
+              "pos": "phr.",
+              "zh": "在周末"
+            },
+            {
+              "w": "enjoy doing",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            },
+            {
+              "w": "storybook",
+              "pos": "n.",
+              "zh": "故事书"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These activities help me relax and forget my worries.",
+          "zh": "这些活动帮助我放松，忘掉烦恼。",
+          "words": [
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松；休息"
+            },
+            {
+              "w": "worry",
+              "pos": "n.",
+              "zh": "烦恼；担忧"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, healthy habits keep me cheerful.",
+          "zh": "第二，健康的习惯让我保持快乐的心情。",
+          "words": [
+            {
+              "w": "healthy",
+              "pos": "adj.",
+              "zh": "健康的"
+            },
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            },
+            {
+              "w": "cheerful",
+              "pos": "adj.",
+              "zh": "快乐的；高兴的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I eat plenty of fruit and vegetables.",
+          "zh": "我吃大量的水果和蔬菜。",
+          "words": [
+            {
+              "w": "plenty of",
+              "pos": "phr.",
+              "zh": "大量的；充足的"
+            },
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning.",
+          "zh": "我不熬夜，而是在十点前上床睡觉，所以我每天早上都感到精力充沛。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "stay up",
+              "pos": "phr.",
+              "zh": "熬夜；不睡觉"
+            },
+            {
+              "w": "full of",
+              "pos": "phr.",
+              "zh": "充满……的"
+            },
+            {
+              "w": "energy",
+              "pos": "n.",
+              "zh": "精力；能量"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Most importantly, communicating with others warms my heart.",
+          "zh": "最重要的是，和别人沟通温暖了我的心。",
+          "words": [
+            {
+              "w": "most importantly",
+              "pos": "phr.",
+              "zh": "最重要的是"
+            },
+            {
+              "w": "communicate with",
+              "pos": "phr.",
+              "zh": "和……沟通；和……交流"
+            },
+            {
+              "w": "warm",
+              "pos": "v.",
+              "zh": "使温暖；使暖和"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+          "zh": "考试考得不好的时候，我会和爸爸妈妈说说自己的感受，他们总是让我振作起来。",
+          "words": [
+            {
+              "w": "do badly in",
+              "pos": "phr.",
+              "zh": "在……方面做得不好；考得不好"
+            },
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享；共用"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；感觉"
+            },
+            {
+              "w": "cheer up",
+              "pos": "phr.",
+              "zh": "（使）振作起来；（使）高兴起来"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I also listen to my friends when they are upset.",
+          "zh": "朋友们难过的时候，我也会听他们倾诉。",
+          "words": [
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "难过的；心烦的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Happiness is not hard to find.",
+          "zh": "快乐并不难找。",
+          "words": [
+            {
+              "w": "happiness",
+              "pos": "n.",
+              "zh": "快乐；幸福"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!",
+          "zh": "享受你的爱好，健康地生活，和别人聊聊天，你也会快乐的！",
+          "words": [
+            {
+              "w": "healthily",
+              "pos": "adv.",
+              "zh": "健康地"
+            }
+          ]
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "校刊征文 · 说明自己的情况和看法：回答“什么让我快乐”，从三个方面分别说清楚",
+          "audience": "校刊英语专栏的读者，也就是学校里的老师和同学",
+          "person": "写自己用第一人称（I / my / me）；最后一句对读者说话，用 you / your",
+          "tense": "全文用一般现在时，因为写的是平时的习惯和一直这样的看法；只有最后半句用 will（you will be happy），说的是以后会怎样",
+          "wordLimit": "不少于 100 词，开头已给出，不计入总词数。写到 110–135 词比较稳妥：够数，也不会因为写得太长而多出错",
+          "limit": [
+            100,
+            135
+          ],
+          "given": [
+            "What Makes Me Happy?"
+          ],
+          "points": [
+            {
+              "point": "点题：直接回答“什么让我快乐”",
+              "quote": "Many small things in daily life make me happy."
+            },
+            {
+              "point": "要点一：丰富的业余活动（至少写两项，再说它们带来什么）",
+              "quote": [
+                "First, my hobbies bring me joy.",
+                "After school, I often play basketball with my classmates.",
+                "On weekends, I enjoy reading storybooks.",
+                "These activities help me relax and forget my worries."
+              ]
+            },
+            {
+              "point": "要点二：健康的生活习惯（吃得好、睡得早，再说有什么好处）",
+              "quote": [
+                "Second, healthy habits keep me cheerful.",
+                "I eat plenty of fruit and vegetables.",
+                "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning."
+              ]
+            },
+            {
+              "point": "要点三：积极的人际沟通（我向别人说心里话，我也听别人说）",
+              "quote": [
+                "Most importantly, communicating with others warms my heart.",
+                "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+                "I also listen to my friends when they are upset."
+              ]
+            },
+            {
+              "point": "总结：说出对快乐的看法，把三个方面再点一遍",
+              "quote": [
+                "Happiness is not hard to find.",
+                "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!"
+              ]
+            }
+          ],
+          "notes": [
+            "题目点名要写三个方面：业余活动、生活习惯、人际沟通。三个方面都要写，每个方面至少写两句，少写一个就缺一个要点。",
+            "每个方面都要和“快乐”连起来。只写“我打篮球、我早睡”还不够，要写出它给我带来了什么，比如 bring me joy、keep me cheerful、warms my heart。",
+            "“开头已给出，不计入总词数”：考试时卷面上给的开头照抄，自己写的部分要够 100 词。这篇范文去掉标题和第 1 段，还有 121 词，也够数。",
+            "不能出现真实人名和校名。写 my classmates、my parents、my friends 就可以，不用给人起名字。",
+            "题目写的是“可适当发挥”，所以可以自己加细节，比如几点睡觉、什么时候和爸爸妈妈聊天。细节要像真事，不要太离奇。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（1 句，9 词）",
+            "content": "直接回答题目：日常生活中的许多小事让我快乐。",
+            "purpose": "题目问“什么让我快乐”，第一句就回答，读的人马上知道你要写什么。如果卷面给出了开头，就照抄卷面的，再接着写第 2 段。"
+          },
+          {
+            "part": "第 2 段 · 业余活动（4 句，30 词）",
+            "content": "爱好给我带来快乐 → 放学后打篮球 → 周末读故事书 → 这些活动让我放松、忘掉烦恼。",
+            "purpose": "完成要点一。先说看法，再举两个活动，最后说好处。"
+          },
+          {
+            "part": "第 3 段 · 生活习惯（3 句，32 词）",
+            "content": "健康的习惯让我心情好 → 多吃水果蔬菜 → 不熬夜，十点前睡，所以早上有精神。",
+            "purpose": "完成要点二。一句写吃，一句写睡，用 so 说出好处。"
+          },
+          {
+            "part": "第 4 段 · 人际沟通（3 句，38 词）",
+            "content": "和别人沟通让我心里温暖 → 考得不好时向爸爸妈妈说感受 → 朋友难过时我也听他们说。",
+            "purpose": "完成要点三。沟通是两个人的事，既写我说，也写我听，内容才完整。"
+          },
+          {
+            "part": "第 5 段 · 结尾（2 句，21 词）",
+            "content": "快乐不难找 → 对读者说：享受爱好、健康生活、多和别人聊天，你也会快乐。",
+            "purpose": "把三个方面合在一起收尾，和开头呼应；对读者说一句话，也符合校刊投稿的身份。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "先审题：圈出三个方面，定好人称和时态",
+            "detail": "动笔前先在题目上圈出三个词：业余活动、生活习惯、人际沟通。这就是中间三段，一段写一个，不会漏。题目问的是 me（我），所以用 I、my、me 来写。写的是平时的情况，所以用一般现在时，动词用原形；主语是 he、she、it 或者一件事的时候，动词要加 s。",
+            "why": "内容要点是打分时先看的。先分好段再写，三个要点就都有了，时态也不会一会儿现在、一会儿过去。"
+          },
+          {
+            "title": "开头：用一句话直接回答题目",
+            "detail": "题目是 What Makes Me Happy?，第一句就用题目里的 make me happy 来回答。make 后面先放人，再放形容词：make + me + happy，意思是“让我快乐”。主语是 many small things（许多小事），是复数，所以 make 不加 s。如果卷面已经给了开头，就照抄，不要改动。",
+            "write": "Many small things in daily life make me happy.",
+            "why": "一句话就切题。用题目里的词来回答，既不会跑题，也不容易写错。"
+          },
+          {
+            "title": "第一个方面：业余活动，先说看法，再举两个例子",
+            "detail": "先用 First 开头，说爱好给我带来快乐：bring me joy 是“给我带来快乐”。接着举两个活动，一个是运动，一个是阅读，这样就写出了题目说的“丰富”。两个活动用不同的时间开头：After school（放学后）、On weekends（在周末）。注意 enjoy 后面的动词要加 ing，写成 enjoy reading。",
+            "write": [
+              "First, my hobbies bring me joy.",
+              "After school, I often play basketball with my classmates.",
+              "On weekends, I enjoy reading storybooks."
+            ],
+            "why": "只写一个活动，看不出“丰富”。写两个不同的活动，再配上时间，内容就具体了。"
+          },
+          {
+            "title": "说出这些活动的好处，和“快乐”连起来",
+            "detail": "用 These activities（这些活动）指前面的打篮球和读书，不用把它们再说一遍。help me 后面直接跟动词原形：help me relax and forget，两个动词用 and 连起来，形式要一样。my worries 是“我的烦恼”，worry 变复数要把 y 改成 i，再加 es。",
+            "write": "These activities help me relax and forget my worries.",
+            "why": "题目问的是“什么让我快乐”，不是“我有什么爱好”。加上这一句，才算回答了题目。"
+          },
+          {
+            "title": "第二个方面：健康的习惯，一句写吃，一句写睡",
+            "detail": "用 Second 接着写。keep me cheerful 是“让我保持快乐的心情”，和 make me happy 的用法一样，都是动词 + 人 + 形容词，换一种说法就不重复。吃的方面写 plenty of fruit and vegetables（大量的水果和蔬菜）。睡的方面用 Instead of staying up late（不熬夜）开头，后面写真正做的事 go to bed before ten，再用 so 引出好处。Instead of 后面的动词要加 ing。",
+            "write": [
+              "Second, healthy habits keep me cheerful.",
+              "I eat plenty of fruit and vegetables.",
+              "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning."
+            ],
+            "why": "写出“十点前睡”这样的细节，比只写 I have good habits 具体得多。前面一个短句，后面一个长句，读起来也有变化。"
+          },
+          {
+            "title": "第三个方面：人际沟通，写出我说和我听",
+            "detail": "用 Most importantly（最重要的是）开头，告诉读者这一点最重要。communicate with others 是“和别人沟通”，放在句子开头作主语时，要写成 communicating；它算一件事，所以 warm 要加 s。接着写一件具体的事：考得不好时，把感受告诉爸爸妈妈，他们让我振作起来。cheer me up 里，me 要放在 cheer 和 up 中间。最后写朋友难过时，我也听他们说。",
+            "write": [
+              "Most importantly, communicating with others warms my heart.",
+              "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+              "I also listen to my friends when they are upset."
+            ],
+            "why": "只写 I talk with others 太空。写清楚什么时候、和谁、说什么、结果怎样，“积极的沟通”就看得见了。两个 when 的句子，一个放在前面，一个放在后面，句子也不单调。"
+          },
+          {
+            "title": "结尾：说出看法，再对读者说一句话",
+            "detail": "先用一个短句说看法：快乐不难找。这里要用名词 happiness 作主语，不能用 happy。最后一句对读者说：做这三件事，你也会快乐。句子的样子是“动词原形开头的话, and you will …”，意思是“你这样做，就会……”。三件事 enjoy your hobbies、live healthily、talk with others 正好对应中间三段。",
+            "write": [
+              "Happiness is not hard to find.",
+              "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!"
+            ],
+            "why": "结尾把三个要点收在一起，和开头呼应，文章就完整了。这是给校刊写的稿子，对读者说一句话很合适。"
+          },
+          {
+            "title": "写完检查五件事",
+            "detail": "① 三个方面是不是都写了，每个方面是不是都说到了快乐；② 全文是不是一般现在时，warms 有没有加 s；③ enjoy reading、Instead of staying 的 ing 有没有写；④ 除去卷面给出的开头，自己写的够不够 100 词；⑤ 有没有写出真实的人名、校名，每句开头有没有大写。",
+            "why": "这五件事是最容易丢分的地方，花一两分钟检查一遍，就能少丢分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档的要求是：完成写作任务，要点齐全；语法和用词准确，有变化；前后连贯；能达到写作的目的。下面几条逐一对照。"
+          },
+          {
+            "aspect": "内容要点 · 三个方面都写到",
+            "detail": "业余活动写了打篮球和读故事书，生活习惯写了多吃水果蔬菜和早睡，人际沟通写了向爸爸妈妈说感受和听朋友说话。三段长短差不多，没有哪一个方面只写一句就过去。"
+          },
+          {
+            "aspect": "切题 · 每一段都说到快乐",
+            "detail": "每一段的第一句都在回答“什么让我快乐”：bring me joy、keep me cheerful、warms my heart。三种说法意思相近，但没有重复用 happy。"
+          },
+          {
+            "aspect": "语言 · 准确，有变化",
+            "detail": "没有语法和拼写错误。句子有短有长：有 Happiness is not hard to find 这样的短句，也有带 Instead of、so、when 的长句，还有动词加 ing 作主语的句子（communicating with others …）。用的都是初中学过的词。"
+          },
+          {
+            "aspect": "结构 · 清楚连贯",
+            "detail": "先回答题目，再分三段写，最后总结。First、Second、Most importantly 把三段的先后和轻重交代清楚；These activities、also、so 把前后的句子连起来。"
+          },
+          {
+            "aspect": "词数和规范",
+            "detail": "正文 130 词，超过了 100 词的要求；去掉第 1 段还有 121 词，也够数。没有出现真实人名和校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Playing basketball makes me happily.",
+            "right": "Playing basketball makes me happy.",
+            "why": "make 后面跟“人 + 形容词”，表示“让某人怎么样”。happily 是副词，不能放在这里。"
+          },
+          {
+            "wrong": "I enjoy to read storybooks.",
+            "right": "I enjoy reading storybooks.",
+            "why": "enjoy 后面的动词要加 ing，不能用 to do。"
+          },
+          {
+            "wrong": "Instead of stay up late, I go to bed early.",
+            "right": "Instead of staying up late, I go to bed early.",
+            "why": "of 是介词，介词后面的动词要加 ing。"
+          },
+          {
+            "wrong": "I often communicate my parents.",
+            "right": "I often communicate with my parents.",
+            "why": "communicate 后面不能直接跟人，要先加 with，表示“和某人沟通”。"
+          },
+          {
+            "wrong": "I have many health habits.",
+            "right": "I have many healthy habits.",
+            "why": "health 是名词“健康”，healthy 才是形容词“健康的”。放在 habits 前面要用形容词。"
+          },
+          {
+            "wrong": "Happy is not hard to find.",
+            "right": "Happiness is not hard to find.",
+            "why": "句子的主语要用名词。happy 是形容词，名词是 happiness，要把 y 改成 i，再加 ness。"
+          },
+          {
+            "wrong": "只写爱好，写了七八句；生活习惯和人际沟通各写半句",
+            "right": "三个方面各写一段，每段三四句",
+            "why": "题目列了三个方面，每个方面都要写清楚。有一个方面太少，就算要点没写全。"
+          },
+          {
+            "wrong": "把卷面给出的开头也算进去，自己只写了 80 多个词",
+            "right": "除去给出的开头，自己写的部分至少 100 词",
+            "why": "题目写明“开头已给出，不计入总词数”，词数不够会扣分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "make sb. happy",
+            "pos": "phr.",
+            "zh": "让某人快乐",
+            "note": "make + 人 + 形容词",
+            "inEssay": "Many small things in daily life make me happy.",
+            "inEssayZh": "日常生活中的许多小事都让我快乐。"
+          },
+          {
+            "w": "daily life",
+            "pos": "phr.",
+            "zh": "日常生活",
+            "inEssay": "in daily life",
+            "inEssayZh": "在日常生活中"
+          },
+          {
+            "w": "bring sb. joy",
+            "pos": "phr.",
+            "zh": "给某人带来快乐",
+            "note": "过去式 brought",
+            "inEssay": "my hobbies bring me joy",
+            "inEssayZh": "我的爱好给我带来快乐"
+          },
+          {
+            "w": "enjoy doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "note": "后面的动词加 ing",
+            "inEssay": "I enjoy reading storybooks",
+            "inEssayZh": "我喜欢读故事书"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "inEssay": "help me relax",
+            "inEssayZh": "帮助我放松"
+          },
+          {
+            "w": "worry",
+            "pos": "n.",
+            "zh": "烦恼；担忧",
+            "note": "复数 worries",
+            "inEssay": "forget my worries",
+            "inEssayZh": "忘掉我的烦恼"
+          },
+          {
+            "w": "habit",
+            "pos": "n.",
+            "zh": "习惯",
+            "inEssay": "healthy habits",
+            "inEssayZh": "健康的习惯"
+          },
+          {
+            "w": "cheerful",
+            "pos": "adj.",
+            "zh": "快乐的；高兴的",
+            "inEssay": "keep me cheerful",
+            "inEssayZh": "让我保持快乐的心情"
+          },
+          {
+            "w": "plenty of",
+            "pos": "phr.",
+            "zh": "大量的；充足的",
+            "note": "可数名词复数和不可数名词前面都能用",
+            "inEssay": "plenty of fruit and vegetables",
+            "inEssayZh": "大量的水果和蔬菜"
+          },
+          {
+            "w": "instead of",
+            "pos": "phr.",
+            "zh": "而不是；代替",
+            "note": "后面的动词加 ing",
+            "inEssay": "Instead of staying up late",
+            "inEssayZh": "不熬夜，而是……"
+          },
+          {
+            "w": "stay up late",
+            "pos": "phr.",
+            "zh": "熬夜到很晚",
+            "inEssay": "staying up late",
+            "inEssayZh": "熬夜到很晚"
+          },
+          {
+            "w": "full of energy",
+            "pos": "phr.",
+            "zh": "精力充沛",
+            "inEssay": "I feel full of energy every morning",
+            "inEssayZh": "我每天早上都感到精力充沛"
+          },
+          {
+            "w": "most importantly",
+            "pos": "phr.",
+            "zh": "最重要的是",
+            "note": "放在句子开头，后面加逗号",
+            "inEssay": "Most importantly",
+            "inEssayZh": "最重要的是"
+          },
+          {
+            "w": "communicate with",
+            "pos": "phr.",
+            "zh": "和……沟通；和……交流",
+            "note": "名词 communication",
+            "inEssay": "communicating with others",
+            "inEssayZh": "和别人沟通"
+          },
+          {
+            "w": "do badly in",
+            "pos": "phr.",
+            "zh": "在……方面做得不好；考得不好",
+            "note": "反过来说是 do well in",
+            "inEssay": "do badly in a test",
+            "inEssayZh": "考试考得不好"
+          },
+          {
+            "w": "share ... with",
+            "pos": "phr.",
+            "zh": "和……分享",
+            "inEssay": "share my feelings with my parents",
+            "inEssayZh": "和爸爸妈妈说说我的感受"
+          },
+          {
+            "w": "cheer sb. up",
+            "pos": "phr.",
+            "zh": "让某人振作起来；让某人高兴起来",
+            "note": "me、him、them 这类词要放在 cheer 和 up 中间",
+            "inEssay": "they always cheer me up",
+            "inEssayZh": "他们总是让我振作起来"
+          },
+          {
+            "w": "upset",
+            "pos": "adj.",
+            "zh": "难过的；心烦的",
+            "inEssay": "when they are upset",
+            "inEssayZh": "在他们难过的时候"
+          },
+          {
+            "w": "happiness",
+            "pos": "n.",
+            "zh": "快乐；幸福",
+            "note": "形容词 happy",
+            "inEssay": "Happiness is not hard to find.",
+            "inEssayZh": "快乐并不难找。"
+          },
+          {
+            "w": "healthily",
+            "pos": "adv.",
+            "zh": "健康地",
+            "note": "形容词 healthy，名词 health",
+            "inEssay": "live healthily",
+            "inEssayZh": "健康地生活"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Many small things in daily life make me happy.",
+            "zh": "日常生活中的许多小事都让我快乐。",
+            "pattern": "主语 + make + 人 + 形容词",
+            "note": "表示“让某人怎么样”。换个话题也能用：The good news makes us excited.（这个好消息让我们很兴奋。）"
+          },
+          {
+            "en": "Instead of staying up late, I go to bed before ten, so I feel full of energy every morning.",
+            "zh": "我不熬夜，而是在十点前上床睡觉，所以我每天早上都感到精力充沛。",
+            "pattern": "Instead of doing sth., I …, so …",
+            "note": "先说不做什么，再说做什么，最后说好处。换个话题也能用：Instead of taking a bus, I walk to school, so I am getting stronger.（我不坐公交车，而是走路上学，所以身体越来越结实。）"
+          },
+          {
+            "en": "Most importantly, communicating with others warms my heart.",
+            "zh": "最重要的是，和别人沟通温暖了我的心。",
+            "pattern": "动词 ing 短语作主语 + 动词第三人称单数形式",
+            "note": "一件事作主语，动词要加 s。换个话题也能用：Reading books opens my eyes.（读书让我开阔眼界。）"
+          },
+          {
+            "en": "When I do badly in a test, I share my feelings with my parents, and they always cheer me up.",
+            "zh": "考试考得不好的时候，我会和爸爸妈妈说说自己的感受，他们总是让我振作起来。",
+            "pattern": "When …, I …, and they …",
+            "note": "用 when 交代什么时候，后面写我做什么、别人做什么。换个话题也能用：When I have trouble with maths, I ask my teacher for help, and she always explains it patiently.（数学遇到困难时，我向老师求助，她总是耐心地讲解。）"
+          },
+          {
+            "en": "Enjoy your hobbies, live healthily and talk with others, and you will be happy, too!",
+            "zh": "享受你的爱好，健康地生活，和别人聊聊天，你也会快乐的！",
+            "pattern": "动词原形开头的句子, and you will …",
+            "note": "表示“你这样做，就会……”，适合放在结尾。换个话题也能用：Work hard, and you will make progress.（努力学习，你就会进步。）"
+          }
+        ],
+        "officialNote": "原来的范文三个方面都写到了，但有几处英语不自然或有错，所以重新写了一篇。① rich after-school activities 是照着中文“丰富的活动”逐字翻译的，英语里一般说 all kinds of activities；② the stress from study 应该说 the stress from schoolwork；③ A strong and healthy body naturally brings a bright mood 搭配不自然，直接说 keep me cheerful 就清楚；④ Sharing my feelings and listening to them makes me … 说的是两件事，动词用 make 更稳妥，而且“听别人说”也不会让“我”觉得被理解，意思连不上。新范文去掉了这些地方，用词更简单，每个方面都有具体的事。",
+        "wordCount": "正文 130 词（不含标题）；去掉第 1 段是 121 词"
       }
     }
   ]

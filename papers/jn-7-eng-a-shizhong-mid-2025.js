@@ -4475,6 +4475,43 @@ window.JINAN_PAPERS.push({
               "can't 不能",
               "find v. 找到"
             ]
+          },
+          "sit": {
+            "en": "I can't find my glasses.",
+            "zh": "我找不到我的眼镜了。",
+            "ask": "括号里是句号，所以要排成一个普通的句子，不是问句。\n先找谁：I（我）；再找做什么：can't find（找不到）；最后找什么东西：my glasses（我的眼镜）。\n英文的顺序就是：谁 + 做什么 + 什么东西。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，是做事的人，放在句子最前面。I 在哪里都要大写。"
+              ],
+              [
+                "can't find",
+                "找不到",
+                "can't 是 cannot 的缩写，意思是“不能”。find 是“找到”。can't 后面的动词用原形，所以 find 不变。"
+              ],
+              [
+                "my glasses",
+                "我的眼镜",
+                "my 是“我的”，要放在东西前面。glasses 是“眼镜”，眼镜有两个镜片，所以总是用复数（表示不止一个的写法），写成 glasses。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 My glasses can't find I。中文可以说“我的眼镜找不到了”，可是英文里找东西的是“我”，所以 I 要放在最前面，my glasses 放在 find 后面。",
+            "k": "说做不到某事：某人 + can't + 动词原形 + 东西",
+            "w": [
+              [
+                "find",
+                "v.",
+                "找到"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜（总是用复数）"
+              ]
+            ]
           }
         },
         {
@@ -4494,6 +4531,48 @@ window.JINAN_PAPERS.push({
               "spell v. 拼写",
               "How do you spell …? ……怎么拼写？",
               "name n. 名字"
+            ]
+          },
+          "sit": {
+            "en": "How do you spell your name?",
+            "zh": "你怎么拼写你的名字？",
+            "ask": "括号里是问号，所以要排成问句。How（怎么）是用来提问的词，放在最前面。\n再找谁：you（你）；做什么：spell（拼写）；拼写什么：your name（你的名字）。\n剩下的 do 是帮忙变成问句的，放在 you 前面。",
+            "parts": [
+              [
+                "How",
+                "怎么",
+                "how 是“怎么”，问做事的方法，放在句子最前面，第一个字母大写。"
+              ],
+              [
+                "do you",
+                "你",
+                "you 是“你”。spell 是动词，变成问句时请 do 来帮忙，放在 you 前面。do 在这里没有自己的意思。"
+              ],
+              [
+                "spell",
+                "拼写",
+                "spell 是“拼写”，就是把字母一个一个说出来或写出来。前面有 do，spell 用原形，不变。"
+              ],
+              [
+                "your name",
+                "你的名字",
+                "your 是“你的”，要放在 name（名字）前面。"
+              ]
+            ],
+            "also": [],
+            "e": "常见的错有两个：把 do 放错地方，写成 How you do spell your name?；把 you 和 your 写反。you 是“你”，放在 spell 前面；your 是“你的”，放在 name 前面。",
+            "k": "问怎么做：How do you + 动词原形 …?",
+            "w": [
+              [
+                "spell",
+                "v.",
+                "拼写"
+              ],
+              [
+                "how",
+                "adv.",
+                "怎么；怎样"
+              ]
             ]
           }
         },
@@ -4515,6 +4594,43 @@ window.JINAN_PAPERS.push({
               "tree n. 树",
               "Tom's 汤姆的（名词所有格）"
             ]
+          },
+          "sit": {
+            "en": "Tom's cat is behind the tree.",
+            "zh": "汤姆的猫在树后面。",
+            "ask": "括号里是句号，所以要排成一个普通的句子。词里有 is 和 behind（在……后面），说的是什么东西在哪里。\n先找什么东西：Tom's 是“汤姆的”，后面跟 cat（猫），就是 Tom's cat（汤姆的猫）。\n再找在哪里：behind the tree（在树后面）。",
+            "parts": [
+              [
+                "Tom's cat",
+                "汤姆的猫",
+                "人名后面加 's，表示“……的”，Tom's 就是“汤姆的”。它后面要马上跟东西，所以是 Tom's cat。"
+              ],
+              [
+                "is",
+                "在",
+                "is 后面接地方时，意思是“在”。猫只有一只，所以用 is。"
+              ],
+              [
+                "behind the tree",
+                "树后面",
+                "behind 是“在……后面”，要放在 the tree（那棵树）前面。英文是先说“后面”，再说“树”，和中文顺序相反。"
+              ]
+            ],
+            "also": [],
+            "e": "不要照中文的顺序写成 Tom's cat is the tree behind，behind 要放在 the tree 前面。另外，The cat is behind Tom's tree 也用上了全部单词，但意思变成了“猫在汤姆的树后面”，和答案不同。平时更常说“谁的猫”，所以把 Tom's 和 cat 放在一起。",
+            "k": "说某物在哪里：某物 + is + behind / in / on + the + 地方",
+            "w": [
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "tree",
+                "n.",
+                "树"
+              ]
+            ]
           }
         },
         {
@@ -4535,6 +4651,53 @@ window.JINAN_PAPERS.push({
               "a lot of 许多",
               "fishing n. 钓鱼"
             ]
+          },
+          "sit": {
+            "en": "Does your father spend a lot of time fishing?",
+            "zh": "你爸爸花很多时间钓鱼吗？",
+            "ask": "括号里是问号，词里有 does，没有 what（什么）、how（怎么）这样的词，所以是用 Yes 或 No 回答的问句，用 Does 开头。\n再找谁：your father（你爸爸）；做什么：spend（花）；花什么：a lot of time（很多时间）；花在什么事上：fishing（钓鱼）。",
+            "parts": [
+              [
+                "Does your father",
+                "你爸爸",
+                "your father 是“你爸爸”，相当于 he（他），所以请 does 来帮忙变成问句，放在最前面。问 you（你）时才用 do。does 在这里没有自己的意思。"
+              ],
+              [
+                "spend",
+                "花",
+                "spend 是“花（时间或钱）”。前面已经有 Does，spend 用原形，不加 s。"
+              ],
+              [
+                "a lot of time",
+                "很多时间",
+                "a lot of 是“很多”，三个词要连在一起，后面跟 time（时间）。"
+              ],
+              [
+                "fishing",
+                "钓鱼",
+                "spend + 时间 + 动词的 -ing 形式，是“花时间做某事”，所以这里用 fishing，它的原形是 fish（钓鱼）。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 Does your father spend fishing a lot of time? 中文和英文在这里顺序一样，先说花多少时间 a lot of time，再说做什么 fishing。",
+            "k": "问某人是否花时间做某事：Does + 某人 + spend + 时间 + 动词 -ing?",
+            "w": [
+              [
+                "spend",
+                "v.",
+                "花（时间或钱）"
+              ],
+              [
+                "a lot of",
+                "phr.",
+                "很多；许多"
+              ],
+              [
+                "fish",
+                "v.",
+                "钓鱼"
+              ]
+            ]
           }
         },
         {
@@ -4554,6 +4717,43 @@ window.JINAN_PAPERS.push({
               "whiteboard n. 白板",
               "Is there …? ……有……吗？",
               "classroom n. 教室"
+            ]
+          },
+          "sit": {
+            "en": "Is there a whiteboard in your classroom?",
+            "zh": "你的教室里有一块白板吗？",
+            "ask": "括号里是问号，所以要排成问句。词里有 there 和 is，There is … 是“（某处）有……”，变成问句时把 is 放到 there 前面。\n再找有什么：a whiteboard（一块白板）；在哪里：in your classroom（在你的教室里），放在句子最后。",
+            "parts": [
+              [
+                "Is there",
+                "有",
+                "There is … 是“（某处）有……”。变成问句时，is 放到 there 前面，写成 Is there。白板只有一块，所以用 is。"
+              ],
+              [
+                "a whiteboard",
+                "一块白板",
+                "whiteboard 是“白板”，由 white（白色的）和 board（板）合成一个词。a 是“一块”，放在它前面。"
+              ],
+              [
+                "in your classroom",
+                "你的教室里",
+                "in 是“在……里面”，your classroom 是“你的教室”。说地方的这一块放在句子最后。"
+              ]
+            ],
+            "also": [],
+            "e": "不要写成 There is a whiteboard in your classroom? 括号里是问号，要排成问句，is 一定要放到 there 前面。",
+            "k": "问某处有没有某物：Is there + a + 东西 + in + 地方?",
+            "w": [
+              [
+                "whiteboard",
+                "n.",
+                "白板"
+              ],
+              [
+                "classroom",
+                "n.",
+                "教室"
+              ]
             ]
           }
         }

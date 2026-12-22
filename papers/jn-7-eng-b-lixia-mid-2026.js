@@ -4681,7 +4681,60 @@ window.JINAN_PAPERS.push({
               "be from = come from 来自",
               "tiger n. 老虎"
             ]
-          }
+          },
+          "sit": {
+            "en": "Where are the tigers from?",
+            "zh": "老虎来自哪里？",
+            "see": "图里有两只老虎，一只趴着，一只站着。",
+            "ask": "B 回答 They are from China（它们来自中国），说的是来自什么地方，所以 A 问的是“来自哪里”，用 Where 开头。\nB 说的 They（它们）指图里的两只老虎，所以 A 要把“老虎”说出来。\nB 用的是 are from，所以 A 也用 are 和 from，用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "Where",
+                "哪里",
+                "where 是“哪里”，问地方时放在句子最前面。"
+              ],
+              [
+                "are",
+                "",
+                "are 和后面的 from 合起来是“来自”。老虎有两只，所以用 are。问句里 are 放到 the tigers 前面。"
+              ],
+              [
+                "the tigers",
+                "老虎",
+                "tiger 是“老虎”。图里有两只，所以加 s。说的是图里的这两只，前面加 the。"
+              ],
+              [
+                "from",
+                "来自",
+                "be from 是“来自”。Where 已经放到最前面，from 留在句子最后，不能漏。"
+              ]
+            ],
+            "also": [
+              [
+                "Where do the tigers come from?",
+                "come from 也是“来自”，这时用 do 来问，不用 are"
+              ],
+              [
+                "Where are these tigers from?",
+                "these 是“这些”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 from；把两种问法混在一起，写成 Where are the tigers come from? 用 are 就只写 from，用 do 才写 come from。",
+            "k": "问来自哪里：Where are + 复数名词 + from?",
+            "w": [
+              [
+                "be from",
+                "phr.",
+                "来自"
+              ],
+              [
+                "tiger",
+                "n.",
+                "老虎"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 它们来自中国。"
         },
         {
           "id": "77",
@@ -4738,7 +4791,70 @@ window.JINAN_PAPERS.push({
               "a box of milk 一盒牛奶",
               "for breakfast 作为早餐"
             ]
-          }
+          },
+          "sit": {
+            "en": "I have a sandwich and some milk for breakfast.",
+            "zh": "我早餐吃一个三明治，喝一些牛奶。",
+            "see": "图里有一个三明治和一盒牛奶，盒子上写着“牛奶”。",
+            "ask": "A 问 What do you have for breakfast, Steve?（你早餐吃什么，史蒂夫？）B 就是 Steve，要说出自己吃的东西，看图可以知道是三明治和牛奶。\nA 用的是 do … have，说的是平时的习惯，所以 B 用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "have",
+                "吃",
+                "have 在这里是“吃，喝”。主语是 I（我），所以 have 不用变。"
+              ],
+              [
+                "a sandwich",
+                "一个三明治",
+                "sandwich 是“三明治”，图里有一个，前面加 a。"
+              ],
+              [
+                "and some milk",
+                "喝一些牛奶",
+                "and 是“和”。have 也管着 milk（牛奶），中文要说“喝”。milk 不能一个一个数，所以用 some（一些），后面不加 s。"
+              ],
+              [
+                "for breakfast",
+                "早餐",
+                "for breakfast 是“当早餐”。A 句里有这个词组，回答时照着写在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I have a sandwich and a box of milk for breakfast.",
+                "a box of milk 是“一盒牛奶”"
+              ],
+              [
+                "I have a sandwich and milk for breakfast.",
+                "milk 前面的 some（一些）可以不写"
+              ]
+            ],
+            "e": "不要写成 a milk，也不要写成 milks。milk 不能一个一个数，要写 some milk（一些牛奶）或 a box of milk（一盒牛奶）。",
+            "k": "说早餐吃什么：I have + 食物 + for breakfast",
+            "w": [
+              [
+                "have",
+                "v.",
+                "吃；喝"
+              ],
+              [
+                "for breakfast",
+                "phr.",
+                "当早餐"
+              ],
+              [
+                "sandwich",
+                "n.",
+                "三明治"
+              ]
+            ]
+          },
+          "stemZh": "A: 你早餐吃什么，史蒂夫？\nB: ______。"
         },
         {
           "id": "78",
@@ -4788,7 +4904,55 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "sign n. 标志；标牌"
             ]
-          }
+          },
+          "sit": {
+            "en": "Don't take photos.",
+            "zh": "不要拍照。",
+            "see": "图里是一个禁止标志：圆圈里有一台照相机，上面有一道斜线，表示不能拍照。",
+            "ask": "A 先说 Excuse me, sir（打扰一下，先生）。B 道歉说 I didn't notice the sign（我没有注意到这个标志）。\nthe sign（这个标志）就是图里的禁止拍照标志，说明 B 刚才在拍照，所以 A 要告诉他：不要拍照。",
+            "parts": [
+              [
+                "Don't",
+                "不要",
+                "叫别人不要做某事，用 Don't 开头。话是直接对着对方说的，所以不用写 you（你）。"
+              ],
+              [
+                "take photos",
+                "拍照",
+                "take photos 是“拍照”。Don't 后面的动词用原形（动词本来的样子），所以写 take。这里不是说哪一张照片，photo（照片）用复数，直接加 s，写成 photos。"
+              ]
+            ],
+            "also": [
+              [
+                "No photos.",
+                "标志牌上常见的短句，意思是“禁止拍照”"
+              ],
+              [
+                "Don't take any pictures.",
+                "picture 也是“照片”。any 是“任何”，常和 not 一起用，Don't 就是 Do not 的缩写"
+              ]
+            ],
+            "e": "不要写成 Don't taking photos，也不要写成 Not take photos。叫别人不要做某事，要用 Don't，后面接动词原形 take。",
+            "k": "叫别人不要做某事：Don't + 动词原形",
+            "w": [
+              [
+                "take photos",
+                "phr.",
+                "拍照"
+              ],
+              [
+                "notice",
+                "v.",
+                "注意到"
+              ],
+              [
+                "sign",
+                "n.",
+                "标志"
+              ]
+            ]
+          },
+          "stemZh": "A: 打扰一下，先生。______。\nB: 对不起。我没有注意到这个标志。"
         },
         {
           "id": "79",
@@ -4817,7 +4981,60 @@ window.JINAN_PAPERS.push({
               "lose weight 减肥",
               "want to do sth. 想要做某事"
             ]
-          }
+          },
+          "sit": {
+            "en": "She wants to jump rope.",
+            "zh": "她想跳绳。",
+            "see": "图里有一个女孩正在跳绳。",
+            "ask": "A 问 What does Chen Jie want to do to lose weight?（陈洁想做什么来减肥？）看图可以知道，她想跳绳。\nA 用的是 does … want to do，说的是现在的想法，所以 B 用一般现在时（说现在的情况），也用 want to 来回答。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Chen Jie（陈洁）。"
+              ],
+              [
+                "wants to",
+                "想",
+                "want to 是“想做”，后面接要做的事。主语 She 只有一个人，所以 want 后面加 s，写成 wants。"
+              ],
+              [
+                "jump rope",
+                "跳绳",
+                "jump 是“跳”，rope 是“绳子”，合起来是“跳绳”。to 后面的动词用原形（动词本来的样子），所以 jump 不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "She wants to skip rope.",
+                "skip rope 也是“跳绳”"
+              ],
+              [
+                "She wants to jump rope to lose weight.",
+                "加上 to lose weight（为了减肥）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 She want to；漏掉 to，写成 She wants jump rope。",
+            "k": "说想做什么：She wants to + 动词原形",
+            "w": [
+              [
+                "jump rope",
+                "phr.",
+                "跳绳"
+              ],
+              [
+                "want to",
+                "phr.",
+                "想做"
+              ],
+              [
+                "lose weight",
+                "phr.",
+                "减肥"
+              ]
+            ]
+          },
+          "stemZh": "A: 陈洁想做什么来减肥？\nB: ______。"
         },
         {
           "id": "80",
@@ -4844,7 +5061,60 @@ window.JINAN_PAPERS.push({
               "robot n. 机器人",
               "do kung fu 打功夫"
             ]
-          }
+          },
+          "sit": {
+            "en": "What can the robot do?",
+            "zh": "机器人会做什么？",
+            "see": "图里有一个机器人，正在摆功夫的动作。",
+            "ask": "B 回答 It can do kung fu（它会功夫），说的是会做的事，所以 A 问的是“会做什么”，用 What 开头。\nB 说的 It（它）指图里的机器人，所以 A 要把“机器人”说出来。\nB 用了 can（会），所以 A 也用 can 来问。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”，问做什么事时放在句子最前面。"
+              ],
+              [
+                "can",
+                "会",
+                "can 在这里是“会，能”。问句里 can 放到 the robot 前面。不管主语是谁，can 都不变。"
+              ],
+              [
+                "the robot",
+                "机器人",
+                "robot 是“机器人”。说的是图里的这一个，前面加 the。"
+              ],
+              [
+                "do",
+                "做",
+                "do 是“做”。前面有 can，do 用原形（动词本来的样子），不写成 does。"
+              ]
+            ],
+            "also": [
+              [
+                "What can this robot do?",
+                "this 是“这个”"
+              ],
+              [
+                "What sport can the robot do?",
+                "What sport 是“什么运动”，问得更具体"
+              ]
+            ],
+            "e": "不要写成 What does the robot can do? 有了 can，就不再加 does，直接把 can 放到 the robot 前面。",
+            "k": "问会做什么：What can + 主语 + do?",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "do kung fu",
+                "phr.",
+                "练功夫"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 它会功夫。"
         }
       ],
       "handout": {

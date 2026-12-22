@@ -4949,7 +4949,55 @@ window.JINAN_PAPERS.push({
               "do the dishes 洗碗",
               "dish n. 盘；碟（复数 dishes）"
             ]
-          }
+          },
+          "sit": {
+            "en": "He is washing the dishes.",
+            "zh": "他正在洗碗。",
+            "see": "图里有一个男孩，头上冒着汗，一只手扶着盘子，另一只手拿着布在擦洗。",
+            "ask": "A 问 What is Tony doing now?（托尼现在正在做什么？）看图可以知道，他正在洗碗。\nA 用了 is doing（正在做）和 now（现在），所以 B 用现在进行时（说正在做的事）：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tony（托尼）。"
+              ],
+              [
+                "is washing",
+                "正在洗",
+                "wash 是“洗”，直接加 ing，写成 washing。He 只有一个人，前面用 is。"
+              ],
+              [
+                "the dishes",
+                "碗",
+                "dish 是“盘子”。the dishes 指要洗的碗和盘子，不止一个，所以用复数。dish 以 sh 结尾，加 es。"
+              ]
+            ],
+            "also": [
+              [
+                "He is doing the dishes.",
+                "do the dishes 也是“洗碗”"
+              ],
+              [
+                "Tony is washing the dishes.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He washing the dishes；把 dishes 写成 dishs，sh 结尾的词变复数要加 es。",
+            "k": "正在做某事：He is + 动词 -ing",
+            "w": [
+              [
+                "wash the dishes",
+                "phr.",
+                "洗碗"
+              ],
+              [
+                "dish",
+                "n.",
+                "盘子；碟子"
+              ]
+            ]
+          },
+          "stemZh": "A: 托尼现在正在做什么？\nB: ______。"
         },
         {
           "id": "77",
@@ -4982,7 +5030,60 @@ window.JINAN_PAPERS.push({
               "rain v. 下雨",
               "outside adv. 在外面"
             ]
-          }
+          },
+          "sit": {
+            "en": "No, it isn't. It's sunny.",
+            "zh": "不，没有下雨。是晴天。",
+            "see": "图里有一个笑着的大太阳。",
+            "ask": "A 问 Is it raining outside?（外面在下雨吗？）图里是大太阳，没有下雨，所以先用 No 回答。\n图里画了太阳，所以再说一句现在的天气：晴天。\nA 用 Is 开头来问，所以 B 用 isn't 回答。",
+            "parts": [
+              [
+                "No",
+                "不",
+                "no 是“不”。A 问的是“……吗”，先回答是或不是，后面用逗号隔开。"
+              ],
+              [
+                "it isn't",
+                "没有下雨",
+                "it 指天气，中文可以不说。isn't 是 is not 的缩写。A 句里已经说过 raining（下雨），回答时可以省掉。"
+              ],
+              [
+                "It's",
+                "是",
+                "It's 是 It is 的缩写。It 指天气，英文要写出来，中文可以不说。"
+              ],
+              [
+                "sunny",
+                "晴天",
+                "sun 是“太阳”，把 n 写两遍再加 y，变成形容词 sunny，意思是“晴朗的”。"
+              ]
+            ],
+            "also": [
+              [
+                "No, it's not. It's sunny.",
+                "it's not 和 it isn't 意思一样"
+              ],
+              [
+                "No, it isn't. It's a sunny day.",
+                "a sunny day 是“一个晴天”"
+              ]
+            ],
+            "e": "不要写成 No, it doesn't。A 用 Is 来问，就要用 isn't 回答。也不要写成 It's sun，说天气要用形容词 sunny。",
+            "k": "回答 Is it …?：No, it isn't. It's + 天气的形容词",
+            "w": [
+              [
+                "sunny",
+                "adj.",
+                "晴朗的"
+              ],
+              [
+                "outside",
+                "adv.",
+                "在外面"
+              ]
+            ]
+          },
+          "stemZh": "A: 外面在下雨吗？\nB: ______。"
         },
         {
           "id": "78",
@@ -5012,7 +5113,55 @@ window.JINAN_PAPERS.push({
               "go v. 去（过去式 went）",
               "visit v. 参观"
             ]
-          }
+          },
+          "sit": {
+            "en": "I went to the science museum.",
+            "zh": "我去了科学博物馆。",
+            "see": "图里是一座有柱子和三角形屋顶的建筑，上面写着“科学博物馆”。",
+            "ask": "A 问 Where did you go last weekend?（你上周末去了哪里？）B 要说出自己去的地方，看图可以知道是科学博物馆。\nA 用了 did 和 last weekend（上周末），说的是已经过去的事，所以 B 的动词要用过去式（表示过去做的）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go（去）的过去式是 went，要单独记。后面接 the science museum（科学博物馆）这样的地方，中间要加 to。"
+              ],
+              [
+                "the science museum",
+                "科学博物馆",
+                "science 是“科学”，museum 是“博物馆”。说的是图里的这一座，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I visited the science museum.",
+                "visited 是“参观了”，后面直接接地方，不加 to"
+              ],
+              [
+                "I went to the science museum last weekend.",
+                "加上 last weekend（上周末）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I go to the science museum，A 问的是上周末，要用过去式 went；写成 I visited to the science museum，visited 后面不加 to。",
+            "k": "说过去去了哪里：I went to + 地方",
+            "w": [
+              [
+                "science museum",
+                "phr.",
+                "科学博物馆"
+              ],
+              [
+                "went",
+                "v.",
+                "去（go 的过去式）"
+              ]
+            ]
+          },
+          "stemZh": "A: 你上周末去了哪里？\nB: ______。"
         },
         {
           "id": "79",
@@ -5056,7 +5205,70 @@ window.JINAN_PAPERS.push({
               "locker n. 储物柜",
               "bring v. 带来"
             ]
-          }
+          },
+          "sit": {
+            "en": "Can we bring our mobile phones to school?",
+            "zh": "我们可以把手机带到学校吗？",
+            "see": "图里是一个禁止标志：圆圈里有一只手在点手机，上面有一道斜线。",
+            "ask": "B 回答 No, we can't（不，我们不可以）。用 can't 回答，说明 A 是用 Can 开头来问的，问的是可不可以做。\nB 又说 We must keep them in our lockers（我们必须把它们放在我们的储物柜里）。them（它们）指图里的手机，所以 A 问的是手机的事。",
+            "parts": [
+              [
+                "Can",
+                "可以",
+                "can 在这里是“可以”。问可不可以做某事，把 Can 放在句子最前面。"
+              ],
+              [
+                "we",
+                "我们",
+                "B 回答时说的是 we（我们），所以 A 问的也是 we。"
+              ],
+              [
+                "bring",
+                "带",
+                "bring 是“带来”。前面有 Can，bring 用原形（动词本来的样子）。"
+              ],
+              [
+                "our mobile phones",
+                "手机",
+                "mobile phone 是“手机”。B 用 them（它们）来说，不止一部，所以加 s。our 是“我们的”，中文可以不说。"
+              ],
+              [
+                "to school",
+                "到学校",
+                "bring … to … 是“把……带到……”。to school 是“到学校”，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can we bring our phones to class?",
+                "phone 也可以指手机，to class 是“到课堂上”"
+              ],
+              [
+                "Can we bring mobile phones into the classroom?",
+                "into the classroom 是“进教室”"
+              ]
+            ],
+            "e": "不要写成 Can we bring our mobile phone to school? B 用的是 them（它们），所以手机要写成复数 phones。Can 后面也不要加 to，不能写成 Can we to bring。",
+            "k": "问可不可以做某事：Can we + 动词原形 …?",
+            "w": [
+              [
+                "mobile phone",
+                "n.",
+                "手机"
+              ],
+              [
+                "bring",
+                "v.",
+                "带来"
+              ],
+              [
+                "locker",
+                "n.",
+                "储物柜"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 不，我们不可以。我们必须把它们放在我们的储物柜里。"
         },
         {
           "id": "80",
@@ -5088,7 +5300,60 @@ window.JINAN_PAPERS.push({
               "keep fit 保持健康",
               "because conj. 因为"
             ]
-          }
+          },
+          "sit": {
+            "en": "Why does Alice jump rope?",
+            "zh": "爱丽丝为什么跳绳？",
+            "see": "图里有一个女孩正在跳绳，旁边写着她的名字 Alice。",
+            "ask": "B 回答 Because it helps her keep fit（因为它能帮助她保持健康）。用 Because（因为）回答，说明 A 问的是原因，用 Why 开头。\nB 说的 her（她）指图里的 Alice（爱丽丝），it（它）指跳绳，所以 A 问的是爱丽丝为什么跳绳。\nB 用 helps，说的是平时的情况，所以 A 用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "why 是“为什么”，问原因时放在句子最前面。"
+              ],
+              [
+                "does",
+                "",
+                "变成问句时，Alice 前面要加一个词。Alice 只有一个人，所以加 does，不加 do。does 不用翻译。"
+              ],
+              [
+                "Alice",
+                "爱丽丝",
+                "图里给了名字，A 先说出名字，B 才能用 her（她）来代替。"
+              ],
+              [
+                "jump rope",
+                "跳绳",
+                "jump 是“跳”，rope 是“绳子”，合起来是“跳绳”。前面有 does，jump 用原形（动词本来的样子），不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why does Alice like jumping rope?",
+                "问的是“为什么喜欢跳绳”，like（喜欢）后面可以接 jumping"
+              ],
+              [
+                "Why does Alice skip rope?",
+                "skip rope 也是“跳绳”"
+              ]
+            ],
+            "e": "不要写成 Why does Alice jumps rope? 前面用了 does，后面的 jump 就不再加 s。也不要漏掉 does，写成 Why Alice jumps rope?",
+            "k": "问他或她为什么做某事：Why does + 人名 + 动词原形 …?",
+            "w": [
+              [
+                "jump rope",
+                "phr.",
+                "跳绳"
+              ],
+              [
+                "keep fit",
+                "phr.",
+                "保持健康"
+              ]
+            ]
+          },
+          "stemZh": "A: ______？\nB: 因为它能帮助她保持健康。"
         }
       ],
       "handout": {

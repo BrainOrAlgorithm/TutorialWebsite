@@ -3471,6 +3471,43 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "colour / color n. 颜色"
             ]
+          },
+          "sit": {
+            "en": "What colour is it?",
+            "zh": "它是什么颜色的？",
+            "ask": "先找说的是什么：“它”，用 it。再找问什么：“什么颜色”，用 What colour，放在最前面。\n问的是现在的情况，用一般现在时，“是”用 is。",
+            "parts": [
+              [
+                "What colour",
+                "什么颜色",
+                "what 是“什么”，colour 是“颜色”。两个词要连在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "is 是“是”。it 只有一个，所以用 is。问句里 is 放到 it 前面。"
+              ],
+              [
+                "it",
+                "它",
+                "it 是“它”，指说的那样东西。"
+              ]
+            ],
+            "also": [
+              [
+                "What color is it?",
+                "color 是美国人的写法，少一个 u，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 What colour it is?，问句里 is 要放在 it 前面；把 What colour 拆开，写成 What is it colour?",
+            "k": "问颜色：What colour is / are + 东西?",
+            "w": [
+              [
+                "colour",
+                "n.",
+                "颜色（也可以写成 color）"
+              ]
+            ]
           }
         },
         {
@@ -3490,6 +3527,48 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "uncle n. 叔叔；舅舅",
               "farm n. 农场"
+            ]
+          },
+          "sit": {
+            "en": "This is my uncle's farm.",
+            "zh": "这是我叔叔的农场。",
+            "ask": "先找说的是什么：“这”，用 This。再找“这”是什么：“我叔叔的农场”。\n说的是现在的情况，用一般现在时，“是”用 is。",
+            "parts": [
+              [
+                "This",
+                "这",
+                "this 是“这，这个”，指离自己近的一样东西。放在句首，第一个字母大写。"
+              ],
+              [
+                "is",
+                "是",
+                "is 是“是”。this 说的是一个东西，所以用 is。"
+              ],
+              [
+                "my uncle's",
+                "我叔叔的",
+                "my 是“我的”，uncle 是“叔叔”。uncle 后面加 's，表示“叔叔的”。"
+              ],
+              [
+                "farm",
+                "农场",
+                "farm 是“农场”，跟在 my uncle's 后面，说明是谁的农场。前面有了 my uncle's，就不再加 a 或 the。"
+              ]
+            ],
+            "also": [],
+            "e": "不要漏掉 's，写成 This is my uncle farm。“叔叔的”里有一个“的”字，uncle 后面要加 's。",
+            "k": "介绍某人的东西：This is + 人's + 东西",
+            "w": [
+              [
+                "uncle",
+                "n.",
+                "叔叔；舅舅；伯伯"
+              ],
+              [
+                "farm",
+                "n.",
+                "农场"
+              ]
             ]
           }
         },
@@ -3516,6 +3595,53 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "spell v. 拼写；用字母拼"
             ]
+          },
+          "sit": {
+            "en": "How do you spell your name?",
+            "zh": "怎么拼写你的名字？",
+            "ask": "先找问什么：“怎么”，用 How，放在最前面。再找做什么：“拼写你的名字”，用 spell your name。\n中文没有说谁来拼写，英文要补出来。这句话是问对方的，所以补上 you（你）。\n问的是一般的情况，用一般现在时。",
+            "parts": [
+              [
+                "How",
+                "怎么",
+                "how 是“怎么”，问做事的方法，放在句子最前面。"
+              ],
+              [
+                "do you",
+                "",
+                "中文里没有说出“你”，英文要补上 you（你）。spell 是动词，变成问句时请 do 来帮忙，放在 you 前面。"
+              ],
+              [
+                "spell",
+                "拼写",
+                "spell 是“拼写”。前面有 do，spell 用原形，不变。"
+              ],
+              [
+                "your name",
+                "你的名字",
+                "your 是“你的”，name 是“名字”。your 要放在 name 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "How do I spell your name?",
+                "把 you（你）换成 I（我），意思是“我要怎么拼写你的名字”"
+              ]
+            ],
+            "e": "不要照中文一个词一个词地写成 How to spell your name? 它没有说出谁来拼写，不是完整的问句。要写 How do you spell …?。",
+            "k": "问怎么拼写：How do you spell + 名字或单词?",
+            "w": [
+              [
+                "spell",
+                "v.",
+                "拼写"
+              ],
+              [
+                "name",
+                "n.",
+                "名字"
+              ]
+            ]
           }
         },
         {
@@ -3540,6 +3666,43 @@ window.JINAN_PAPERS.push({
               "can't find 找不到",
               "glasses n. 眼镜（常用复数）"
             ]
+          },
+          "sit": {
+            "en": "I can't find my glasses.",
+            "zh": "我找不到我的眼镜了。",
+            "ask": "先找谁：“我”，用 I。再找做什么：“找不到”，就是“不能找到”，用 can't find。找不到什么：“我的眼镜”，用 my glasses。\n说的是现在找不到，所以用 can't（不能），不用说过去的 couldn't（那时不能）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，放在句子最前面，在哪里都要大写。"
+              ],
+              [
+                "can't find",
+                "找不到",
+                "can't 是 cannot 的缩写，意思是“不能”。find 是“找到”。can't 后面的动词用原形，所以 find 不变。"
+              ],
+              [
+                "my glasses",
+                "我的眼镜",
+                "my 是“我的”。glasses 是“眼镜”，眼镜有两个镜片，所以总是用复数（表示不止一个的写法），写成 glasses。"
+              ]
+            ],
+            "also": [],
+            "e": "常见的错有两个：把 glasses 写成 glass，glass 是“玻璃；玻璃杯”；把 find 写成 look for，look for 是“寻找”，说的是找的动作，“找到”要用 find。",
+            "k": "说找不到某物：某人 + can't find + 东西",
+            "w": [
+              [
+                "find",
+                "v.",
+                "找到"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜（总是用复数）"
+              ]
+            ]
           }
         },
         {
@@ -3563,6 +3726,43 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "class teacher 班主任"
             ]
+          },
+          "sit": {
+            "en": "Who is your class teacher?",
+            "zh": "你的班主任是谁？",
+            "ask": "先找问什么：“谁”，用 Who，放在最前面。再找说的是哪个人：“你的班主任”，用 your class teacher。\n问的是现在的情况，用一般现在时，“是”用 is。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "who 是“谁”，用来问人。中文的“谁”在最后，英文的 Who 要放在最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "is 是“是”。班主任只有一个人，所以用 is。"
+              ],
+              [
+                "your class teacher",
+                "你的班主任",
+                "your 是“你的”。class 是“班级”，teacher 是“老师”，class teacher 就是“班主任”。"
+              ]
+            ],
+            "also": [],
+            "e": "常见的错有两个：照中文的顺序写成 Your class teacher is who?；把 Who is 写成 Whose。Whose 是“谁的”，这里问的是“是谁”，要写 Who is，缩写是 Who's。",
+            "k": "问某人是谁：Who is + 某人?",
+            "w": [
+              [
+                "class teacher",
+                "phr.",
+                "班主任"
+              ],
+              [
+                "who",
+                "pron.",
+                "谁"
+              ]
+            ]
           }
         },
         {
@@ -3577,7 +3777,9 @@ window.JINAN_PAPERS.push({
             "There are a lot of kinds of food in the supermarket.",
             "There are a lot of kinds of food in the supermarket",
             "There are lots of kinds of food in the supermarket.",
-            "There are lots of kinds of food in the supermarket"
+            "There are lots of kinds of food in the supermarket",
+            "In the supermarket, there are many kinds of food.",
+            "There are many types of food in the supermarket."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · There be 句型与短语 many kinds of",
@@ -3588,6 +3790,58 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "many kinds of 许多种类的",
               "supermarket n. 超市"
+            ]
+          },
+          "sit": {
+            "en": "There are many kinds of food in the supermarket.",
+            "zh": "超市里有许多种类的食物。",
+            "ask": "这句话说的是“某个地方有某样东西”，用 There is 或 There are 开头。\n有什么：“许多种类的食物”，用 many kinds of food。种类不止一个，所以用 There are。\n在哪里：“超市里”，用 in the supermarket，放在句子最后。",
+            "parts": [
+              [
+                "There are",
+                "有",
+                "There are … 是“（某处）有……”。后面的 kinds（种类）不止一种，所以用 are，不用 is。"
+              ],
+              [
+                "many kinds of",
+                "许多种类的",
+                "many 是“许多”。kind 是“种类”，许多种类就不止一种，所以要加 s，写成 kinds。of 后面接东西，many kinds of 就是“许多种类的”。"
+              ],
+              [
+                "food",
+                "食物",
+                "food 是“食物”。它是所有食物的总称，一般不加 s。"
+              ],
+              [
+                "in the supermarket",
+                "超市里",
+                "in 是“在……里面”，supermarket 是“超市”。说地方的这一块放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "There are lots of kinds of food in the supermarket.",
+                "lots of 也是“许多”，代替 many"
+              ]
+            ],
+            "e": "常见的错有两个：照中文写成 In the supermarket have many kinds of food，“某处有某物”要用 There are；忘了给 kind 加 s，写成 many kind of food。",
+            "k": "说某处有许多种东西：There are many kinds of + 东西 + in + 地方",
+            "w": [
+              [
+                "kind",
+                "n.",
+                "种类"
+              ],
+              [
+                "supermarket",
+                "n.",
+                "超市"
+              ],
+              [
+                "food",
+                "n.",
+                "食物"
+              ]
             ]
           }
         },
@@ -3601,7 +3855,8 @@ window.JINAN_PAPERS.push({
             "My favorite place is the Great Wall.",
             "My favorite place is the Great Wall",
             "The Great Wall is my favourite place.",
-            "The Great Wall is my favorite place."
+            "The Great Wall is my favorite place.",
+            "The place I like best is the Great Wall."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 专有名词 the Great Wall 的定冠词与大写规范",
@@ -3612,6 +3867,57 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "favourite / favorite adj. 最喜欢的",
               "the Great Wall 长城"
+            ]
+          },
+          "sit": {
+            "en": "My favourite place is the Great Wall.",
+            "zh": "我最喜欢的地方是长城。",
+            "ask": "先找说的是什么：“我最喜欢的地方”，用 My favourite place。再找这个地方是哪里：“长城”，用 the Great Wall。\n说的是现在的情况，用一般现在时，“是”用 is。",
+            "parts": [
+              [
+                "My favourite place",
+                "我最喜欢的地方",
+                "my 是“我的”，favourite 是“最喜欢的”，place 是“地方”。顺序和中文一样：先写 my，再写 favourite，最后写 place。"
+              ],
+              [
+                "is",
+                "是",
+                "is 是“是”。最喜欢的地方只有一个，所以用 is。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "great 是“伟大的”，wall 是“墙”，the Great Wall 就是“长城”。它是一个地方的专有名称，G 和 W 要大写。这个名称本身就带 the，不能漏掉。"
+              ]
+            ],
+            "also": [
+              [
+                "The Great Wall is my favourite place.",
+                "把长城放到前面，意思是“长城是我最喜欢的地方”"
+              ],
+              [
+                "My favorite place is the Great Wall.",
+                "favorite 是美国人的写法，少一个 u"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，或者写成小写的 great wall；写成 My like place。like 是动词“喜欢”，不能放在 place 前面表示“最喜欢的”，“最喜欢的”要用 favourite。",
+            "k": "说最喜欢的……：My favourite + 东西 + is + 名称",
+            "w": [
+              [
+                "favourite",
+                "adj.",
+                "最喜欢的（也可以写成 favorite）"
+              ],
+              [
+                "place",
+                "n.",
+                "地方"
+              ],
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ]
             ]
           }
         },
@@ -3634,6 +3940,53 @@ window.JINAN_PAPERS.push({
               "play basketball 打篮球",
               "with sb. 和某人一起"
             ]
+          },
+          "sit": {
+            "en": "She often plays basketball with me.",
+            "zh": "她经常和我打篮球。",
+            "ask": "先找谁：“她”，用 She。再找做什么：“打篮球”，用 play basketball。和谁一起：“和我”，用 with me。\n“经常”说明是平时常做的事，用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "she 是“她”，是做事的人，放在最前面。"
+              ],
+              [
+                "often",
+                "经常",
+                "often 是“经常”，放在动词 plays 前面。"
+              ],
+              [
+                "plays basketball",
+                "打篮球",
+                "play basketball 是“打篮球”，说打什么球时，球的名称前面不加 the。主语（做事的人）是 She（她），说的又是平时常做的事，所以 play 后面要加 s，写成 plays。"
+              ],
+              [
+                "with me",
+                "和我",
+                "with 是“和……一起”。with 后面的“我”要用 me，不用 I。这一块放在句子最后。"
+              ]
+            ],
+            "also": [],
+            "e": "常见的错有三个：忘了加 s，写成 She often play；把 with me 写成 with I；照中文的顺序写成 She often with me plays basketball。with me 要放在最后。",
+            "k": "经常和某人做某事：She / He + often + 动词（加 s 或 es） + with + 人",
+            "w": [
+              [
+                "often",
+                "adv.",
+                "经常"
+              ],
+              [
+                "play basketball",
+                "phr.",
+                "打篮球"
+              ],
+              [
+                "with",
+                "prep.",
+                "和……一起"
+              ]
+            ]
           }
         },
         {
@@ -3652,7 +4005,9 @@ window.JINAN_PAPERS.push({
             "Across from the library, there is a student centre.",
             "Across from the library, there is a student center.",
             "Across from the library is a student centre.",
-            "Across from the library is a student center."
+            "Across from the library is a student center.",
+            "There's a student centre opposite the library.",
+            "There's a student center opposite the library."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · There is 句型与方位介词短语 across from",
@@ -3664,6 +4019,61 @@ window.JINAN_PAPERS.push({
               "student centre / center 学生中心",
               "across from 在……对面",
               "library n. 图书馆"
+            ]
+          },
+          "sit": {
+            "en": "There is a student centre across from the library.",
+            "zh": "在图书馆对面有一个学生中心。",
+            "ask": "这句话说的是“某个地方有某样东西”，用 There is 或 There are 开头。\n有什么：“一个学生中心”，只有一个，所以用 There is。\n在哪里：“在图书馆对面”，用 across from the library，放在句子最后。",
+            "parts": [
+              [
+                "There is",
+                "有",
+                "There is … 是“（某处）有……”。学生中心只有一个，所以用 is，不用 are。"
+              ],
+              [
+                "a student centre",
+                "一个学生中心",
+                "student 是“学生”，centre 是“中心”。a 是“一个”，放在 student 前面。"
+              ],
+              [
+                "across from the library",
+                "在图书馆对面",
+                "across from 是固定搭配，意思是“在……对面”，后面接地方。library 是“图书馆”。这一块放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "There is a student centre opposite the library.",
+                "opposite 一个词就是“在……对面”，后面不用加 from"
+              ],
+              [
+                "Across from the library, there is a student centre.",
+                "把地方放到最前面，后面加逗号"
+              ],
+              [
+                "There is a student center across from the library.",
+                "center 是美国人的写法，字母 e 和 r 换了位置"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 from，写成 across the library，“在……对面”要写完整的 across from；用 have 来写“有”，“某处有某物”要用 There is。",
+            "k": "说某物在某处对面：There is + a + 东西 + across from + 地方",
+            "w": [
+              [
+                "across from",
+                "phr.",
+                "在……对面"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "centre",
+                "n.",
+                "中心（也可以写成 center）"
+              ]
             ]
           }
         },
@@ -3692,6 +4102,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "spend time doing sth. 花时间做某事",
               "a lot of 许多；大量"
+            ]
+          },
+          "sit": {
+            "en": "Does your father spend a lot of time reading?",
+            "zh": "你的爸爸花很多时间阅读吗？",
+            "ask": "先找谁：“你的爸爸”，用 your father。再找做什么：“花很多时间阅读”，用 spend a lot of time reading。\n句子最后有“吗”，是用 Yes 或 No 回答的问句。说的是平时的情况，用一般现在时，“你的爸爸”相当于 he（他），所以用 Does 开头。",
+            "parts": [
+              [
+                "Does your father",
+                "你的爸爸",
+                "your father 是“你的爸爸”，相当于 he（他），所以请 does 来帮忙变成问句，放在最前面。问 you（你）时才用 do。does 在这里没有自己的意思。"
+              ],
+              [
+                "spend",
+                "花",
+                "spend 是“花（时间或钱）”。前面已经有 Does，spend 用原形，不加 s。"
+              ],
+              [
+                "a lot of time",
+                "很多时间",
+                "a lot of 是“很多”，后面跟 time（时间）。time 在这里指时间，不能一个一个数，所以不加 s。"
+              ],
+              [
+                "reading",
+                "阅读",
+                "spend + 时间 + 动词的 -ing 形式，是“花时间做某事”，所以 read（阅读）要写成 reading。"
+              ]
+            ],
+            "also": [
+              [
+                "Does your father spend much time reading?",
+                "much 也是“很多”，后面接不能一个一个数的东西，比如 time"
+              ],
+              [
+                "Does your dad spend lots of time reading?",
+                "dad 也是“爸爸”，lots of 也是“很多”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Does your father spends，前面有了 Does，spend 就不加 s；写成 spend a lot of time read，time 后面的动词要用 reading。",
+            "k": "问某人是否花时间做某事：Does + 某人 + spend + 时间 + 动词 -ing?",
+            "w": [
+              [
+                "spend",
+                "v.",
+                "花（时间或钱）"
+              ],
+              [
+                "a lot of",
+                "phr.",
+                "很多；许多"
+              ],
+              [
+                "read",
+                "v.",
+                "阅读"
+              ]
             ]
           }
         }

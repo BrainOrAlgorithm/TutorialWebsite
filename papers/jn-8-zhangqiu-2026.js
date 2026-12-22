@@ -269,7 +269,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "According to a report, about 41.1% of Chinese men and 27.7% of Chinese women are overweight or obese.",
-          "zh": "据一份报告显示，大约 41.1% 的中国男性和 27.7% 的中国女性超重或肥胖。",
+          "zh": "根据一份报告，大约 41.1% 的中国男性和 27.7% 的中国女性超重或肥胖。",
           "words": [
             {
               "w": "according to",
@@ -676,7 +676,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "\"I can't believe the robot can make delicious food.",
-          "zh": "“我真不敢相信机器人能做出这么美味的饭菜。",
+          "zh": "“我不敢相信机器人能做出美味的饭菜。",
           "words": [
             {
               "w": "believe",
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Food and other dishes are 6-10 yuan.",
-          "zh": "主食和其他菜品的价格在 6 到 10 元之间。",
+          "zh": "食物和其他菜品的价格在 6 到 10 元之间。",
           "words": [
             {
               "w": "other",
@@ -1229,7 +1229,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "最后一段的主旨大意是什么？",
           "optionsZh": {
-            "A": "现代技术能轻松地让外卖饭菜保持温热。",
+            "A": "现代技术有助于轻松地让外卖饭菜保持温热。",
             "B": "宋代人很善于解决问题。",
             "C": "温盘是一种让外卖饭菜保持温热的特殊工具。",
             "D": "热水在中国古代的外卖中被广泛使用。"
@@ -1299,7 +1299,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Today, food delivery (外卖) is an important part of our daily lives.",
-          "zh": "如今，外卖是我们日常生活中很重要的一部分。",
+          "zh": "如今，外卖是我们日常生活中重要的一部分。",
           "words": [
             {
               "w": "food delivery",
@@ -1899,7 +1899,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "作者为什么说火星上的生活会更好？",
           "optionsZh": {
             "A": "因为那里的食物会更美味。",
-            "B": "因为学生们将在那里上网络学校。",
+            "B": "因为那里的学生们将在网上学校上学。",
             "C": "因为人们会享受太空旅行。",
             "D": "因为所有的电脑都将连上互联网。"
           }
@@ -2050,7 +2050,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, by 2100, spaceships can take us to get to Mars in two or three days!",
-          "zh": "然而，到 2100 年，宇宙飞船只用两三天就能把我们送到火星！",
+          "zh": "然而，到 2100 年，宇宙飞船用两三天就能把我们送到火星！",
           "words": [
             {
               "w": "however",
@@ -2156,7 +2156,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Third, there is a problem for us to live on Mars.",
-          "zh": "第三，我们在火星上生活还存在一个问题。",
+          "zh": "第三，我们在火星上生活存在一个问题。",
           "words": [
             {
               "w": "problem",
@@ -2241,7 +2241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To stop this, humans on Mars have to wear special shoes to make themselves heavier.",
-          "zh": "为了防止这种情况发生，火星上的人必须穿上特制的鞋子，让自己变得更重。",
+          "zh": "为了防止这种情况发生，火星上的人必须穿上特殊的鞋子，让自己变得更重。",
           "words": [
             {
               "w": "stop",
@@ -2833,7 +2833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She helps different people.",
-          "zh": "她帮助各种各样的人。",
+          "zh": "她帮助不同的人。",
           "words": [
             {
               "w": "different",
@@ -2998,7 +2998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It will give free classes and special cards.",
-          "zh": "成都还将提供免费的课程，并发放专门的证件。",
+          "zh": "成都将提供免费的课程，并发放专门的证件。",
           "words": [
             {
               "w": "free",
@@ -4644,7 +4644,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "first"
-          ]
+          ],
+          "stemZh": "第 66 空：上学期，我______ (one) 次参加了演讲比赛。"
         },
         {
           "num": 67,
@@ -4663,7 +4664,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "that"
-          ]
+          ],
+          "stemZh": "第 67 空：起初，我如此担心，______想要放弃。"
         },
         {
           "num": 68,
@@ -4681,7 +4683,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "my"
-          ]
+          ],
+          "stemZh": "第 68 空：但是我的老师李老师告诉我，我应该尽______ (I) 最大的努力。"
         },
         {
           "num": 69,
@@ -4699,7 +4702,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "With"
-          ]
+          ],
+          "stemZh": "第 69 空：______李老师的帮助下，我开始做准备。"
         },
         {
           "num": 70,
@@ -4718,7 +4722,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "stuck"
-          ]
+          ],
+          "stemZh": "第 70 空：有时我很累，想要放弃，但我______ (stick) 下来。"
         },
         {
           "num": 71,
@@ -4737,7 +4742,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "practising",
             "practicing"
-          ]
+          ],
+          "stemZh": "第 71 空：我坚持不懈地______ (practise)。"
         },
         {
           "num": 72,
@@ -4756,7 +4762,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "importance"
-          ]
+          ],
+          "stemZh": "第 72 空：李老师经常提醒我肢体语言的______ (important)。"
         },
         {
           "num": 73,
@@ -4775,7 +4782,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "Finally"
-          ]
+          ],
+          "stemZh": "第 73 空：______ (final)，虽然我没有获得一等奖，但我学到了很多。"
         },
         {
           "num": 74,
@@ -4794,7 +4802,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "more confident"
-          ]
+          ],
+          "stemZh": "第 74 空：这次经历让我比以前______ (confident) 了。"
         },
         {
           "num": 75,
@@ -4814,7 +4823,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "will take",
             "am going to take"
-          ]
+          ],
+          "stemZh": "第 75 空：将来我______ (take) 更多像这样的活动。"
         }
       ],
       "handout": {
@@ -4884,7 +4894,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At first, I was so worried [[67|that]] I wanted to give up.",
-          "zh": "起初，我非常担心，甚至想要放弃。",
+          "zh": "起初，我如此担心，以至于想要放弃。",
           "words": [
             {
               "w": "at first",
@@ -4913,7 +4923,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But my teacher, Miss Li, told me that I should try [[68|my]] best.",
-          "zh": "但是我的老师李老师告诉我，我应该尽最大的努力。",
+          "zh": "但是我的老师李老师告诉我，我应该尽我最大的努力。",
           "words": [
             {
               "w": "try one's best",
@@ -5297,7 +5307,8 @@ window.JINAN_PAPERS.push({
                 "需要"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一把汤匙里盛着一块黄油】\nA：我们需要多少黄油？\nB：______。"
         },
         {
           "num": 77,
@@ -5381,7 +5392,8 @@ window.JINAN_PAPERS.push({
                 "长大"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一位戴帽子手举相机拍照的摄影师】\nA：你长大后想当什么？\nB：______。"
         },
         {
           "num": 78,
@@ -5470,7 +5482,8 @@ window.JINAN_PAPERS.push({
                 "锻炼"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一名消防员正在用水枪灭火】\nA：______？\nB：我打算每天锻炼身体。"
         },
         {
           "num": 79,
@@ -5576,7 +5589,8 @@ window.JINAN_PAPERS.push({
                 "把……挂到墙上"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一个大人和一个孩子一起往墙上挂相框】\nA：______？\nB：当然！"
         }
       ],
       "handout": {
@@ -5883,7 +5897,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "I believe that if I keep going, I'll see a new me at the end of 2026!",
-          "zh": "我相信，只要我坚持下去，到 2026 年底我就会看到一个全新的自己！",
+          "zh": "我相信，如果我坚持下去，到 2026 年底我就会看到一个新的自己！",
           "words": [
             {
               "w": "believe",
@@ -6202,7 +6216,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "坚持下去；继续努力",
             "inEssay": "if I keep going",
-            "inEssayZh": "只要我坚持下去"
+            "inEssayZh": "如果我坚持下去"
           },
           {
             "w": "at the end of",
@@ -6233,7 +6247,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I believe that if I keep going, I'll see a new me at the end of 2026!",
-            "zh": "我相信，只要我坚持下去，到 2026 年底我就会看到一个全新的自己！",
+            "zh": "我相信，如果我坚持下去，到 2026 年底我就会看到一个新的自己！",
             "pattern": "I believe that if I …, I'll …",
             "note": "结尾表决心的万能句，注意 if 从句“主将从现”。迁移：I believe that if I work hard, I'll make great progress."
           }

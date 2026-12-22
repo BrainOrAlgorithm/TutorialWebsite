@@ -352,7 +352,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sam happily walked away to pick the small apples.",
-          "zh": "Sam 高高兴兴地走过去摘那些小苹果了。",
+          "zh": "Sam 高高兴兴地走开，去摘那些小苹果了。",
           "words": [
             {
               "w": "happily",
@@ -458,7 +458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As the apples became soft, the kitchen began to smell so sweet.",
-          "zh": "随着苹果慢慢变软，厨房里开始飘出甜甜的香味。",
+          "zh": "随着苹果变软，厨房开始闻起来特别香甜。",
           "words": [
             {
               "w": "as",
@@ -638,7 +638,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Dad held a spoon to Molly's mouth, and she tasted just a little.",
-          "zh": "爸爸把一把勺子递到 Molly 嘴边，她才尝了一点点。",
+          "zh": "爸爸把一把勺子递到 Molly 嘴边，她只尝了一点点。",
           "words": [
             {
               "w": "hold",
@@ -898,7 +898,7 @@ window.JINAN_PAPERS.push({
             "A": "变得更瘦。",
             "B": "出现牙齿问题。",
             "C": "记忆力好。",
-            "D": "没有忧虑。"
+            "D": "不焦虑。"
           }
         },
         {
@@ -923,7 +923,7 @@ window.JINAN_PAPERS.push({
               "menu n. 菜单"
             ]
           },
-          "stemZh": "这篇短文可能出自哪里？",
+          "stemZh": "这篇短文很可能出自哪里？",
           "optionsZh": {
             "A": "一份体育报纸。",
             "B": "一份菜单。",
@@ -966,7 +966,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "【Dangerously Sweet: Sugar】",
-          "zh": "【甜蜜的危险：糖】",
+          "zh": "【甜得危险：糖】",
           "words": [
             {
               "w": "dangerously",
@@ -1818,7 +1818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As this technology gets better, space tickets might become less expensive.",
-          "zh": "随着这项技术越来越成熟，太空船票可能会变得更便宜。",
+          "zh": "随着这项技术越来越好，太空船票可能会变得更便宜。",
           "words": [
             {
               "w": "technology",
@@ -2259,7 +2259,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It will probably take several months before a change—like getting up half an hour earlier than ever before to exercise—turns into a habit.",
-          "zh": "一种改变——比如比以往早起半小时去锻炼——可能要过好几个月才会变成习惯。",
+          "zh": "一种改变——比如比以往早起半小时去锻炼——很可能要过好几个月才会变成习惯。",
           "words": [
             {
               "w": "probably",
@@ -2298,7 +2298,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's because your brain needs some time to get used to the idea that the new thing you're doing is a part of your life.",
-          "zh": "这是因为你的大脑需要一些时间去适应这样一个观念：你正在做的这件新事情已经成为你生活的一部分。",
+          "zh": "这是因为你的大脑需要一些时间去适应这样一个观念：你正在做的这件新事情是你生活的一部分。",
           "words": [
             {
               "w": "That's because ...",
@@ -2342,7 +2342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Repeating goals helps you stick to them.",
-          "zh": "反复重温目标能帮助你坚持下去。",
+          "zh": "重复说出目标能帮助你坚持下去。",
           "words": [
             {
               "w": "repeat",
@@ -2528,7 +2528,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It may take a few tries to achieve your goals.",
-          "zh": "实现目标可能需要尝试好几次。",
+          "zh": "实现目标可能需要尝试几次。",
           "words": [
             {
               "w": "try",
@@ -3114,7 +3114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zhou Yu: [[45|You can find differences in old Chinese poems.]]",
-          "zh": "Zhou Yu：你可以在中国古诗中发现南北的差异。",
+          "zh": "Zhou Yu：你可以在中国古诗中发现差异。",
           "words": [
             {
               "w": "poem",
@@ -3287,7 +3287,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "补全第 46 处对话：Nick：嗨，Tina。我想办一场班级派对。______",
           "optionsZh": {
-            "A": "你能帮我筹办它吗？",
+            "A": "你能帮我筹办吗？",
             "B": "你要去哪里？",
             "C": "你打算怎么做？",
             "D": "你什么时候来这儿？"
@@ -3345,7 +3345,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "补全第 48 处对话：Tina：好的。______",
           "optionsZh": {
-            "A": "我们要让大家自带食物吗？",
+            "A": "我们要让大家带食物来吗？",
             "B": "他会说英语吗？",
             "C": "他们昨天玩得开心吗？",
             "D": "我们能带一些人去那儿吗？"
@@ -3464,7 +3464,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Tina: Sure, Nick. I can help you. [[47|When are you going to have it?]]",
-          "zh": "Tina：当然可以，Nick。我能帮你。你打算什么时候办？",
+          "zh": "Tina：当然可以，Nick。我能帮你。你打算什么时候举办？",
           "words": [
             {
               "w": "be going to do",
@@ -3502,7 +3502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tina: OK. [[48|Should we ask people to bring food?]]",
-          "zh": "Tina：好的。我们要让大家自带食物吗？",
+          "zh": "Tina：好的。我们要让大家带食物来吗？",
           "words": [
             {
               "w": "ask sb. to do",
@@ -3637,7 +3637,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Nick: The games will be exciting.",
-          "zh": "Nick：这些游戏一定会很精彩。",
+          "zh": "Nick：这些游戏会很精彩。",
           "words": [
             {
               "w": "exciting",
@@ -4023,7 +4023,7 @@ window.JINAN_PAPERS.push({
               "polite adj. 礼貌的"
             ]
           },
-          "stemZh": "第 63 空：她感到______——长大了。",
+          "stemZh": "第 63 空：她觉得自己______——长大了。",
           "optionsZh": {
             "A": "厌烦的；无聊的",
             "B": "错误的；不对劲的",
@@ -4081,7 +4081,7 @@ window.JINAN_PAPERS.push({
               "introduce v. 介绍"
             ]
           },
-          "stemZh": "第 65 空：“是的，我们会的。只要我们______彼此，就总会好起来的。”",
+          "stemZh": "第 65 空：“是的，我们会的。如果我们______彼此，就会一直好好的。”",
           "optionsZh": {
             "A": "使平静",
             "B": "发展；培养",
@@ -4198,7 +4198,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She knew Dad maybe expected her to [[52|look after]] her sister.",
-          "zh": "她知道，爸爸大概希望她照顾好妹妹。",
+          "zh": "她知道，爸爸大概希望她照顾妹妹。",
           "words": [
             {
               "w": "expect sb. to do",
@@ -4492,7 +4492,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"Everything will be all right and we can [[62|make]] it.\"",
-          "zh": "“一切都会好起来的，我们一定能挺过去。”",
+          "zh": "“一切都会好起来的，我们能挺过去。”",
           "words": [
             {
               "w": "all right",
@@ -4593,7 +4593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Yes, we will. If we [[65|love]] each other, we'll always be all right.\"",
-          "zh": "“是的，我们会的。只要我们彼此相爱，就总会好起来的。”",
+          "zh": "“是的，我们会的。如果我们彼此相爱，就会一直好好的。”",
           "words": [
             {
               "w": "each other",
@@ -4662,7 +4662,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "richer"
-          ]
+          ],
+          "stemZh": "第 66 空：他总说，我们现在比以前______ (rich) 多了，但过去的生活比现在更好。"
         },
         {
           "num": 67,
@@ -4680,7 +4681,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "cities"
-          ]
+          ],
+          "stemZh": "第 67 空：如今，______ (city) 里到处都是汽车。"
         },
         {
           "num": 68,
@@ -4700,7 +4702,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "is getting",
             "gets"
-          ]
+          ],
+          "stemZh": "第 68 空：一些城市的交通也______ (get) 越来越糟糕。"
         },
         {
           "num": 69,
@@ -4718,7 +4721,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "with"
-          ]
+          ],
+          "stemZh": "第 69 空：越来越多的人总是______低着头看手机。"
         },
         {
           "num": 70,
@@ -4737,7 +4741,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "of"
-          ]
+          ],
+          "stemZh": "第 70 空：他们______有些人甚至在手机上和别人聊得很开心。"
         },
         {
           "num": 71,
@@ -4755,7 +4760,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "a"
-          ]
+          ],
+          "stemZh": "第 71 空：White 先生的孙子是______中学生。"
         },
         {
           "num": 72,
@@ -4774,7 +4780,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "less"
-          ]
+          ],
+          "stemZh": "第 72 空：他要到凌晨才睡着，花在写作业上的时间也______ (little) 了。"
         },
         {
           "num": 73,
@@ -4793,7 +4800,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "told"
-          ]
+          ],
+          "stemZh": "第 73 空：昨天，孙子的老师______ (tell) White 先生，他的孙子又一次考试不及格。"
         },
         {
           "num": 74,
@@ -4811,7 +4819,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "him"
-          ]
+          ],
+          "stemZh": "第 74 空：White 先生对______ (he) 非常生气。"
         },
         {
           "num": 75,
@@ -4830,7 +4839,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "but"
-          ]
+          ],
+          "stemZh": "第 75 空：White 先生认为，过去的生活简单而快乐，______现在已经变了很多。"
         }
       ],
       "handout": {
@@ -4960,7 +4970,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The traffic in some cities [[68|is getting]] worse and worse, too.",
-          "zh": "一些城市的交通也变得越来越糟糕。",
+          "zh": "一些城市的交通也正变得越来越糟糕。",
           "words": [
             {
               "w": "traffic",
@@ -5260,7 +5270,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Yesterday, his teacher [[73|told]] Mr. White that his grandson failed (失败) another test.",
-          "zh": "昨天，他的老师告诉 White 先生，他的孙子又一次考试不及格。",
+          "zh": "昨天，孙子的老师告诉 White 先生，他的孙子又一次考试不及格。",
           "words": [
             {
               "w": "tell",

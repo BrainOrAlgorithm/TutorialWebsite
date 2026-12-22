@@ -1859,7 +1859,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "This unexpected study shows that the \"communication\" between trees is far more difficult than we ever imagined.",
-          "zh": "这项出人意料的研究表明，树木之间的“交流”远比我们以往想象的要复杂难懂得多。",
+          "zh": "这项出人意料的研究表明，树木之间的“交流”远比我们以往想象的要难懂得多。",
           "words": [
             {
               "w": "unexpected",
@@ -3288,7 +3288,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|Jiaozi is a traditional dish for this special night.]]",
-          "zh": "饺子是这个特殊夜晚的传统美食。",
+          "zh": "饺子是这个特殊夜晚的传统菜肴。",
           "words": [
             {
               "w": "traditional",
@@ -3432,7 +3432,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Jiaozi is a traditional dish for this special night.",
-          "zh": "饺子是这个特殊夜晚的传统美食。"
+          "zh": "饺子是这个特殊夜晚的传统菜肴。"
         },
         {
           "key": "F",
@@ -3533,7 +3533,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "补全第 48 处对话：Jane：没有。那就是最大的问题。______",
           "optionsZh": {
-            "A": "我们很早就完成了项目。",
+            "A": "我们提前完成了项目。",
             "B": "我们从来没有分享过各自的计划。",
             "C": "老师大大地表扬了我们。",
             "D": "我非常喜欢历史。"
@@ -3834,7 +3834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Vincent: [[50|That's a good idea.]] Then you can make sure the project goes well.",
-          "zh": "Vincent：这是个好主意。这样你们就能确保项目进展顺利了。",
+          "zh": "Vincent：那是个好主意。这样你们就能确保项目进展顺利了。",
           "words": [
             {
               "w": "idea",
@@ -4237,7 +4237,7 @@ window.JINAN_PAPERS.push({
               "star in 主演"
             ]
           },
-          "stemZh": "第 63 空：他非常______她的表演，于是邀请她在自己的新电影中担任主演。",
+          "stemZh": "第 63 空：他非常______她的表演，于是邀请她在他的新电影中担任主演。",
           "optionsZh": {
             "A": "欣赏；喜爱（enjoy 的过去式）",
             "B": "影响（influence 的过去式）",
@@ -4644,7 +4644,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Betty's success made one of her classmates, Lisa, unhappy.",
-          "zh": "Betty 的成功让她的一个同学 Lisa 很不高兴。",
+          "zh": "Betty 的成功让她的一个同学 Lisa 不高兴。",
           "words": [
             {
               "w": "success",
@@ -4668,7 +4668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Instead of trying to [[60|please]] her, Betty simply kept being friendly and showed her true self.",
-          "zh": "Betty 没有刻意去讨好她，只是一直保持友善，展现真实的自己。",
+          "zh": "Betty 没有试图去讨好她，只是一直保持友善，展现真实的自己。",
           "words": [
             {
               "w": "instead of",
@@ -4800,7 +4800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He [[63|enjoyed]] her acting so much that he invited her to star in his new movie.",
-          "zh": "他非常欣赏她的表演，于是邀请她在自己的新电影中担任主演。",
+          "zh": "他非常欣赏她的表演，于是邀请她在他的新电影中担任主演。",
           "words": [
             {
               "w": "so ... that ...",
@@ -4887,7 +4887,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Her [[65|story]] showed us that a great friend can help a lot and that anyone can be a better person.",
-          "zh": "她的故事告诉我们：一个好朋友能给人很大的帮助，而且任何人都可以成为更好的自己。",
+          "zh": "她的故事告诉我们：一个好朋友能给人很大的帮助，而且任何人都可以成为更好的人。",
           "words": [
             {
               "w": "story",
@@ -4937,7 +4937,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "most popular"
-          ]
+          ],
+          "stemZh": "第 66 空：饺子是中国______ (popular) 的食物之一。"
         },
         {
           "num": 67,
@@ -4955,7 +4956,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to make"
-          ]
+          ],
+          "stemZh": "第 67 空：昨天，我决定为家人______ (make) 这种美食。"
         },
         {
           "num": 68,
@@ -4973,7 +4975,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "taught"
-          ]
+          ],
+          "stemZh": "第 68 空：第二，妈妈______ (teach) 我把肉和蔬菜切碎……"
         },
         {
           "num": 69,
@@ -4991,7 +4994,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "easily"
-          ]
+          ],
+          "stemZh": "第 69 空：……这样我就能用这些碎块______ (easy) 调好饺子馅……"
         },
         {
           "num": 70,
@@ -5009,7 +5013,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "Third"
-          ]
+          ],
+          "stemZh": "第 70 空：______ (three)，我把调好的饺子馅放进碗里。"
         },
         {
           "num": 71,
@@ -5027,7 +5032,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "pieces"
-          ]
+          ],
+          "stemZh": "第 71 空：第五，我把面团切成小______ (piece)，然后把它们做成圆形的。"
         },
         {
           "num": 72,
@@ -5045,7 +5051,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "by"
-          ]
+          ],
+          "stemZh": "第 72 空：第六，我把馅一个______一个地放在饺子皮的中间……"
         },
         {
           "num": 73,
@@ -5063,7 +5070,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "them"
-          ]
+          ],
+          "stemZh": "第 73 空：最后，我把饺子放进锅里，把______ (they) 煮了几分钟。"
         },
         {
           "num": 74,
@@ -5083,7 +5091,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "Although",
             "Though"
-          ]
+          ],
+          "stemZh": "第 74 空：______第一次包饺子对我来说很难，但我仍然体会到了烹饪的乐趣。"
         },
         {
           "num": 75,
@@ -5101,7 +5110,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "an"
-          ]
+          ],
+          "stemZh": "第 75 空：而且我觉得那是______有趣的经历。"
         }
       ],
       "handout": {
@@ -5373,7 +5383,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fourth, I was going to make the dough (面团).",
-          "zh": "第四，我要和面团了。",
+          "zh": "第四，我准备做面团。",
           "words": [
             {
               "w": "fourth",
@@ -5397,7 +5407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fifth, I cut the dough into small [[71|pieces]], and then made them into round ones.",
-          "zh": "第五，我把面团切成小块，然后把它们擀成圆形的面皮。",
+          "zh": "第五，我把面团切成小块，然后把它们做成圆形的。",
           "words": [
             {
               "w": "cut ... into ...",
@@ -5436,7 +5446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sixth, I put the filling in the center of a dumpling wrapper one [[72|by]] one, and folded the dumpling wrappers up.",
-          "zh": "第六，我把馅一个接一个地放在饺子皮的中间，再把饺子皮对折包好。",
+          "zh": "第六，我把馅一个接一个地放在饺子皮的中间，再把饺子皮折起来。",
           "words": [
             {
               "w": "center",
@@ -5465,7 +5475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Lastly, I put the dumplings into the pot and cooked [[73|them]] for a few minutes.",
-          "zh": "最后，我把饺子放进锅里，煮了几分钟。",
+          "zh": "最后，我把饺子放进锅里，把它们煮了几分钟。",
           "words": [
             {
               "w": "lastly",
@@ -5677,7 +5687,8 @@ window.JINAN_PAPERS.push({
                 "步骤"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：把牛奶倒入装有面粉的碗中】\nA: 做这个蛋糕的下一步是什么？\nB: ______。"
         },
         {
           "num": 77,
@@ -5774,7 +5785,8 @@ window.JINAN_PAPERS.push({
                 "照片"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：妈妈让 Tom 帮忙往墙上挂相框照片】\nA: Tom，______？\nB: 好的，妈妈。我这就来。"
         },
         {
           "num": 78,
@@ -5860,7 +5872,8 @@ window.JINAN_PAPERS.push({
                 "特别的"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一把中国传统折扇】\nA: 你在四川买了什么特别的东西吗？\nB: 是的。______。"
         },
         {
           "num": 79,
@@ -5936,7 +5949,8 @@ window.JINAN_PAPERS.push({
                 "快"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：田径跑道上 Max 跑在 Henry 前面】\nA: ______？\nB: 不，Max 跑得比他快。"
         },
         {
           "num": 80,
@@ -6026,7 +6040,8 @@ window.JINAN_PAPERS.push({
                 "更多的"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：未来室内有很多机器人正在服务与打扫】\nA: 未来会是什么样子？\nB: ______。"
         }
       ],
       "handout": {

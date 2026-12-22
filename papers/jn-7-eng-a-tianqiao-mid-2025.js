@@ -5280,6 +5280,44 @@ window.JINAN_PAPERS.push({
               "on the desk 在书桌上",
               "Where is ...? ……在哪里？"
             ]
+          },
+          "sit": {
+            "en": "It's on the desk.",
+            "zh": "它在书桌上。",
+            "see": "图里有一张书桌，桌面上放着一本黄色的书。",
+            "ask": "A 问 Where is the book?（书在哪里？）Where（哪里）问的是地方，看图可以知道：书在书桌上。\nA 用的是 is，问的是现在在哪里，所以 B 也用 is 回答。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）代替 A 句里的 the book（书），书只有一本，所以用 It 和 is。is 后面接地方时，意思是“在”。"
+              ],
+              [
+                "on the desk",
+                "书桌上",
+                "on 是“在……上面”，书挨着桌面放着，所以用 on。desk 是“书桌”，说的是图里的这张，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "The book is on the desk.",
+                "不用 It，直接写 The book（书）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 It on the desk；把 on 写成 in。in the desk 是“在书桌里面”，图里的书在桌面上，要用 on。",
+            "k": "回答一样东西在哪里：It's + on / in + the + 地方",
+            "w": [
+              [
+                "on",
+                "prep.",
+                "在……上面"
+              ],
+              [
+                "desk",
+                "n.",
+                "书桌"
+              ]
+            ]
           }
         },
         {
@@ -5302,6 +5340,39 @@ window.JINAN_PAPERS.push({
               "carrot n. 胡萝卜",
               "these pron. 这些",
               "What are these? 这些是什么？"
+            ]
+          },
+          "sit": {
+            "en": "They're carrots.",
+            "zh": "它们是胡萝卜。",
+            "see": "图里有几根橙色的胡萝卜，带着绿色的叶子。",
+            "ask": "A 问 What are these?（这些是什么？）What（什么）问的是东西的名称，看图可以知道是胡萝卜。\nA 用了 are 和 these（这些），说明东西不止一个，所以 B 用 They are 来回答。",
+            "parts": [
+              [
+                "They're",
+                "它们是",
+                "They're 是 They are 的缩写。They（它们）代替 A 句里的 these（这些）。胡萝卜不止一根，所以用 are，不用 is。"
+              ],
+              [
+                "carrots",
+                "胡萝卜",
+                "carrot 是“胡萝卜”。图里不止一根，所以后面要加 s，写成 carrots。"
+              ]
+            ],
+            "also": [],
+            "e": "常见的错有两个：忘了加 s，写成 They're carrot；写成 It's a carrot（它是一根胡萝卜）。A 问的是 these（这些），图里也不止一根，要用 They're 和 carrots。",
+            "k": "回答“这些是什么”：They're + 复数名词（表示不止一个东西的词）",
+            "w": [
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ],
+              [
+                "these",
+                "pron.",
+                "这些"
+              ]
             ]
           }
         },
@@ -5338,7 +5409,9 @@ window.JINAN_PAPERS.push({
             "What is the girl's surname?",
             "What’s her surname?",
             "What's her surname?",
-            "What is her surname?"
+            "What is her surname?",
+            "What's this girl's last name?",
+            "What is this girl's last name?"
           ],
           "score": 2,
           "visual": "eng7a_tq_mid_2025_q58",
@@ -5351,6 +5424,53 @@ window.JINAN_PAPERS.push({
               "last name 姓",
               "family name 姓",
               "first name 名"
+            ]
+          },
+          "sit": {
+            "en": "What's the girl's last name?",
+            "zh": "这个女孩的姓是什么？",
+            "see": "图里是一个女孩，图下面写着她的名字 Linda Smith（琳达·史密斯）。",
+            "ask": "B 回答 It's Smith（它是史密斯）。图下面写的是 Linda Smith，英文名字是名在前、姓在后，所以 Linda 是名，Smith 是姓。\nB 只说了姓，It（它）指的就是这个姓，所以 A 问的是“这个女孩的姓是什么”，用 What 开头。",
+            "parts": [
+              [
+                "What's",
+                "是什么",
+                "What's 是 What is 的缩写。what 是“什么”，放在句子最前面。姓只有一个，所以用 is。"
+              ],
+              [
+                "the girl's",
+                "这个女孩的",
+                "the girl 指图里的这个女孩，girl 是“女孩”，后面加 's 表示“……的”。这个 's 和 What's 里的 's 不一样，What's 里的 's 是 is（是）。"
+              ],
+              [
+                "last name",
+                "姓",
+                "last 是“最后的”，name 是“名字”。英文名字里姓放在最后，所以 last name 就是“姓”。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the girl's family name?",
+                "family name 也是“姓”，family 是“家庭”"
+              ],
+              [
+                "What's her last name?",
+                "用 her（她的）代替 the girl's（这个女孩的）"
+              ]
+            ],
+            "e": "不要写成 What's the girl's name?（这个女孩叫什么名字？）。B 只回答了 Smith，这是姓，所以 name 前面要加 last。也不要漏掉 girl 后面的 's。",
+            "k": "问某人的姓：What's + 某人的 + last name?",
+            "w": [
+              [
+                "last name",
+                "phr.",
+                "姓"
+              ],
+              [
+                "first name",
+                "phr.",
+                "名"
+              ]
             ]
           }
         },
@@ -5382,6 +5502,53 @@ window.JINAN_PAPERS.push({
               "Ms 女士（用于女性姓氏前）",
               "Who is ...? ……是谁？"
             ]
+          },
+          "sit": {
+            "en": "My class teacher is Ms Gao.",
+            "zh": "我的班主任是高老师。",
+            "see": "图里是一位戴眼镜的女老师，手里拿着一根细细的教鞭，图下面写着 Ms Gao（高老师）。",
+            "ask": "A 问 Who is your class teacher?（你的班主任是谁？）Who（谁）问的是人，图下面写着 Ms Gao，所以 B 回答：我的班主任是高老师。\nA 用的是 is，说的是现在的情况，所以 B 也用 is。",
+            "parts": [
+              [
+                "My class teacher",
+                "我的班主任",
+                "A 问的是 your（你的），B 说自己的，要换成 my（我的）。class 是“班级”，teacher 是“老师”，class teacher 就是“班主任”。"
+              ],
+              [
+                "is",
+                "是",
+                "is 是“是”。班主任只有一个人，所以用 is。"
+              ],
+              [
+                "Ms Gao",
+                "高老师",
+                "Ms 是“女士”，用来称呼女的，后面跟姓。Gao 是姓“高”。称呼女老师就用 Ms + 姓，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "She is Ms Gao.",
+                "用 She（她）代替 My class teacher"
+              ],
+              [
+                "Ms Gao is my class teacher.",
+                "把 Ms Gao 放到前面，意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 A 句，写成 Your class teacher is Ms Gao，B 说的是自己的老师，要用 My；把高老师写成 Teacher Gao，英文称呼老师不用 Teacher + 姓，女老师用 Ms + 姓。",
+            "k": "回答某人是谁：某人 + is + Ms / Mr + 姓",
+            "w": [
+              [
+                "class teacher",
+                "phr.",
+                "班主任"
+              ],
+              [
+                "Ms",
+                "n.",
+                "女士（后面跟姓）"
+              ]
+            ]
           }
         },
         {
@@ -5408,6 +5575,43 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cousin n. 堂（表）兄弟姐妹",
               "Is she ...? 她是……吗？"
+            ]
+          },
+          "sit": {
+            "en": "Is she your cousin?",
+            "zh": "她是你的表姐吗？",
+            "see": "图里是一个女孩，图下面写着“表姐”。",
+            "ask": "B 回答 Yes, she is（是的，她是）。用 Yes 和 is 回答，说明 A 是用 Is 开头来问的，问的是图里的“她”。\n图下面写着“表姐”，所以 A 问的是“她是你的表姐吗”。",
+            "parts": [
+              [
+                "Is she",
+                "她是",
+                "she（她）指图里的女孩。“她是”本来是 she is，变成问句时，is 放到 she 前面。"
+              ],
+              [
+                "your cousin",
+                "你的表姐",
+                "your 是“你的”，A 在问对方，所以用 your。cousin 可以指表姐、表妹、表哥、表弟，也可以指堂兄弟姐妹，英文都用这一个词。"
+              ]
+            ],
+            "also": [
+              [
+                "Is this your cousin?",
+                "用 this（这）指图里的女孩"
+              ],
+              [
+                "Is the girl your cousin?",
+                "the girl 是“这个女孩”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She is your cousin?，问句要把 Is 放到 she 前面；把表姐写成 sister。sister 指亲姐妹，表姐要用 cousin。",
+            "k": "问某人是不是……：Is she / he + your + 身份?",
+            "w": [
+              [
+                "cousin",
+                "n.",
+                "表姐妹；表兄弟；堂姐妹；堂兄弟"
+              ]
             ]
           }
         }

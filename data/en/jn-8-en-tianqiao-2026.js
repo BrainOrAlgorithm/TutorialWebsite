@@ -641,7 +641,7 @@
   w: {
     A: ["v.","enjoy doing sth. 喜欢做某事","Everyone enjoyed her singing at the school party.","在学校的联欢会上，大家都很{欣赏}她的歌声。","非常欣赏她的表演，于是邀请她当主演，前后连得上。"],
     B: ["v.","influence sb. 影响某人","My grandfather influenced me a lot when I was young.","我小时候，爷爷深深地{影响}了我。","原文只说 Johnson 先生看了演出，没有说他影响 Betty 怎样表演，也说明不了为什么邀请她。"],
-    C: ["v.","improve one's English 提高英语水平","I improved my English by reading every day.","我每天坚持阅读，{提高}了英语水平。","原文没有说他帮 Betty 提高表演水平，只说他观看了演出。"],
+    C: ["v.","improve one's English 提高英语水平","I improved my English by reading every day.","我通过每天阅读，{提高}了英语水平。","原文没有说他帮 Betty 提高表演水平，只说他观看了演出。"],
     D: ["v.","waste time 浪费时间","He wasted two hours playing computer games.","他玩电脑游戏，{浪费}了两个小时。","浪费是不好的意思，和“邀请她当主演”对不上。"] },
   k: "动词辨析：看 so much that 后的结果",
   e: "容易错选 C，因为后面的结果很好，就以为他提高了她的表演，但他只是观看了演出。" },

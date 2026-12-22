@@ -5263,7 +5263,55 @@ window.JINAN_PAPERS.push({
               "bicycle n. 自行车",
               "helmet n. 头盔"
             ]
-          }
+          },
+          "sit": {
+            "en": "He is riding a bike.",
+            "zh": "他正在骑自行车。",
+            "see": "图里有一个男孩，背着书包，正在骑自行车。",
+            "ask": "A 问 What is Tom doing?（汤姆正在做什么？）看图可以知道，他正在骑自行车。\nA 用的是 is doing（正在做），所以 B 也用现在进行时（说正在做的事）：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Tom（汤姆）。汤姆是男孩，所以用 He。"
+              ],
+              [
+                "is riding",
+                "正在骑",
+                "ride 是“骑”。变成 -ing 形式时，先去掉最后的 e，再加 ing，写成 riding。He 只有一个人，前面用 is。"
+              ],
+              [
+                "a bike",
+                "自行车",
+                "bike 是“自行车”。ride a bike 是“骑自行车”，图里是一辆，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Tom is riding a bike.",
+                "不用 He，直接写名字"
+              ],
+              [
+                "He is riding a bicycle.",
+                "bicycle 也是“自行车”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He riding a bike；忘了去掉 e，写成 rideing。",
+            "k": "正在做某事：He is + 动词 -ing",
+            "w": [
+              [
+                "ride a bike",
+                "phr.",
+                "骑自行车"
+              ],
+              [
+                "ride",
+                "v.",
+                "骑"
+              ]
+            ]
+          },
+          "stemZh": "—汤姆正在做什么？\n—______。"
         },
         {
           "id": "77",
@@ -5290,7 +5338,65 @@ window.JINAN_PAPERS.push({
               "three times a week 一周三次",
               "play basketball 打篮球"
             ]
-          }
+          },
+          "sit": {
+            "en": "How often do you play basketball?",
+            "zh": "你多久打一次篮球？",
+            "see": "图里有一个男孩举着手，正在把篮球投向篮筐。",
+            "ask": "B 回答 I play it three times a week（我一周打三次）。three times a week（一周三次）说的是隔多久做一次，所以 A 用 How often 开头。\nB 说的 it（它）指图里的篮球，所以 A 要把 basketball（篮球）说出来。\nB 用 play，说的是平时的习惯，所以 A 用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "How often 是“多久一次”，问隔多长时间做一次。回答是“一周三次”这样的话时，就用它来问。"
+              ],
+              [
+                "do you",
+                "你",
+                "B 说的是 I（我），A 问对方，要用 you（你）。变成问句时，you 前面加 do，do 不用翻译。"
+              ],
+              [
+                "play",
+                "打",
+                "play 后面接球类，是“打”球。前面有 do，play 用原形（动词本来的样子）。"
+              ],
+              [
+                "basketball",
+                "篮球",
+                "basketball 是“篮球”。球类前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How many times a week do you play basketball?",
+                "How many times a week 是“一周几次”，直接问次数"
+              ],
+              [
+                "How often do you usually play basketball?",
+                "加上 usually（通常）"
+              ]
+            ],
+            "e": "不要写成 How long do you play basketball? How long 问的是“多长时间”，B 说的是一周三次，要用 How often。也不要漏掉 do，写成 How often you play basketball?",
+            "k": "问多久一次：How often do you + 动词原形 …?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "three times a week",
+                "phr.",
+                "一周三次"
+              ],
+              [
+                "basketball",
+                "n.",
+                "篮球"
+              ]
+            ]
+          },
+          "stemZh": "—______？\n—我一周打三次。"
         },
         {
           "id": "78",
@@ -5322,7 +5428,50 @@ window.JINAN_PAPERS.push({
               "sunny adj. 晴朗的",
               "hot adj. 炎热的"
             ]
-          }
+          },
+          "sit": {
+            "en": "How is the weather?",
+            "zh": "天气怎么样？",
+            "see": "图里有一个大太阳，旁边有一支温度计。",
+            "ask": "B 回答 It's sunny and hot（晴朗又炎热），说的是天气，所以 A 问的是“天气怎么样”。\nB 用 It's，说的是现在的情况，所以 A 用一般现在时（说现在的情况），用 is。",
+            "parts": [
+              [
+                "How is",
+                "怎么样",
+                "how 是“怎么样”，放在句子最前面。weather（天气）不能一个一个数，所以用 is，不用 are。问句里 is 放到 the weather 前面。"
+              ],
+              [
+                "the weather",
+                "天气",
+                "weather 是“天气”。问当地的天气，前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the weather like?",
+                "用 What 开头时，最后要有 like，合起来也是“怎么样”"
+              ],
+              [
+                "How is the weather today?",
+                "加上 today（今天）"
+              ]
+            ],
+            "e": "不要把两种问法混在一起，写成 How is the weather like? 用 How 开头，后面不加 like；用 What 开头，后面才要加 like。",
+            "k": "问天气：How is the weather? 或 What is the weather like?",
+            "w": [
+              [
+                "weather",
+                "n.",
+                "天气"
+              ],
+              [
+                "sunny",
+                "adj.",
+                "晴朗的"
+              ]
+            ]
+          },
+          "stemZh": "—______？\n—晴朗又炎热。"
         },
         {
           "id": "79",
@@ -5352,7 +5501,55 @@ window.JINAN_PAPERS.push({
               "kite n. 风筝",
               "last weekend 上周末"
             ]
-          }
+          },
+          "sit": {
+            "en": "He flew a kite.",
+            "zh": "他放了风筝。",
+            "see": "图里有一个男孩，手里拉着线，正在放风筝。",
+            "ask": "A 问 What did Sam do last weekend?（萨姆上周末做了什么？）看图可以知道，他放了风筝。\nA 用了 did 和 last weekend（上周末），说的是已经过去的事，所以 B 的动词要用过去式（表示过去做的）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Sam（萨姆）。"
+              ],
+              [
+                "flew",
+                "放了",
+                "fly（放飞）的过去式是 flew，这个词变得没有规律，要单独记。"
+              ],
+              [
+                "a kite",
+                "风筝",
+                "kite 是“风筝”。图里是一只，前面加 a。fly a kite 是“放风筝”。"
+              ]
+            ],
+            "also": [
+              [
+                "He flew kites.",
+                "kites 是复数，前面就不加 a"
+              ],
+              [
+                "He went to fly a kite.",
+                "went to fly 是“去放”，went 已经是过去式，to 后面的 fly 用原形"
+              ]
+            ],
+            "e": "不要写成 He flied a kite。fly 的过去式不是加 ed，要写 flew。也不要写成 He flies a kite，A 问的是上周末的事。",
+            "k": "说过去做的事：He + 动词过去式 + …",
+            "w": [
+              [
+                "fly a kite",
+                "phr.",
+                "放风筝"
+              ],
+              [
+                "flew",
+                "v.",
+                "放飞（fly 的过去式）"
+              ]
+            ]
+          },
+          "stemZh": "—萨姆上周末做了什么？\n—______。"
         },
         {
           "id": "80",
@@ -5380,7 +5577,60 @@ window.JINAN_PAPERS.push({
               "read v. 读（过去式 read）",
               "book n. 书"
             ]
-          }
+          },
+          "sit": {
+            "en": "Did you read Little Women?",
+            "zh": "你读《小妇人》了吗？",
+            "see": "图里是一本书的封面，书名是 LITTLE WOMEN（《小妇人》）。",
+            "ask": "B 回答 No, I didn't read it（没有，我没有读它）。用 didn't 回答，说明 A 是用 Did 开头来问的，问的是过去的事。\nB 说的 it（它）指图里的这本书，所以 A 要把书名说出来。",
+            "parts": [
+              [
+                "Did",
+                "了吗",
+                "问过去有没有做某事，把 Did 放在句子最前面。B 用 didn't（did not 的缩写）回答，正好对得上。"
+              ],
+              [
+                "you",
+                "你",
+                "B 说的是 I（我），A 问对方，要用 you（你）。"
+              ],
+              [
+                "read",
+                "读",
+                "read 是“读”。前面有 Did，这里的 read 是原形（动词本来的样子）。它的过去式也写成 read，只是读音不同。"
+              ],
+              [
+                "Little Women",
+                "《小妇人》",
+                "这是书名，两个单词的第一个字母都要大写。women 是 woman（女人）的复数。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you read the book Little Women?",
+                "加上 the book（这本书），说清楚是一本书"
+              ],
+              [
+                "Did you read Little Women yesterday?",
+                "加上 yesterday（昨天）"
+              ]
+            ],
+            "e": "不要写成 Do you read Little Women? B 用 didn't 回答，问句要用 Did。书名也不要写成 little women，第一个字母要大写。",
+            "k": "问过去有没有做：Did you + 动词原形 …?",
+            "w": [
+              [
+                "read",
+                "v.",
+                "读（过去式也是 read）"
+              ],
+              [
+                "Little Women",
+                "n.",
+                "《小妇人》（书名）"
+              ]
+            ]
+          },
+          "stemZh": "—______？\n—没有，我没有读它。"
         }
       ],
       "handout": {

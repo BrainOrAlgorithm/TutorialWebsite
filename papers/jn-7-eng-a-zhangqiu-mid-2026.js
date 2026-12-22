@@ -3125,7 +3125,51 @@ window.JINAN_PAPERS.push({
               "carrot n. 胡萝卜",
               "those pron. 那些"
             ]
-          }
+          },
+          "sit": {
+            "en": "They are carrots.",
+            "zh": "它们是胡萝卜。",
+            "see": "图里有两根带叶子的胡萝卜。",
+            "ask": "A 问 What are those?（那些是什么？）those（那些）指图里的东西，看图可以知道是胡萝卜。\nA 用的是 are（是），说的是眼前的东西，所以 B 也用 are 回答，用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "A 句里的 those（那些）指不止一个东西，回答时用 They（它们）代替。"
+              ],
+              [
+                "are",
+                "是",
+                "They（它们）不止一个，所以“是”用 are，不用 is。"
+              ],
+              [
+                "carrots",
+                "胡萝卜",
+                "carrot 是“胡萝卜”。图里有两根，要用复数（表示不止一个），所以后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "They are two carrots.",
+                "加上 two（两根），把数量也说出来"
+              ]
+            ],
+            "e": "不要写成 They are carrot。They（它们）不止一个，carrot 后面要加 s。也不要写成 It is a carrot，A 问的是 those（那些），图里也有两根。",
+            "k": "回答“那些是什么”：They are + 复数名词",
+            "w": [
+              [
+                "carrot",
+                "n.",
+                "胡萝卜"
+              ],
+              [
+                "those",
+                "pron.",
+                "那些"
+              ]
+            ]
+          },
+          "stemZh": "— 那些是什么？\n— ______。"
         },
         {
           "id": "77",
@@ -3159,7 +3203,51 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in Class 1, Grade 7 在七年级一班"
             ]
-          }
+          },
+          "sit": {
+            "en": "I'm in Class 1, Grade 7.",
+            "zh": "我在七年级 1 班。",
+            "see": "图里是教室门上的牌子，写着“七年级1班”。",
+            "ask": "A 问 Oscar, what class are you in?（奥斯卡，你在哪个班？）B 就是 Oscar，要说自己在哪个班。\n牌子上写着“七年级1班”，所以班级和年级都要写出来。\nA 用的是 are，问的是现在的情况，所以 B 用一般现在时（说现在的情况）。",
+            "parts": [
+              [
+                "I'm in",
+                "我在",
+                "A 问的是 you（你），B 说自己，用 I（我）。I 后面用 am，I'm 是 I am 的缩写。说“在几班”，前面用 in。"
+              ],
+              [
+                "Class 1",
+                "1 班",
+                "class 是“班级”。后面跟着数字，说的是具体哪个班，所以 Class 的第一个字母要大写。"
+              ],
+              [
+                "Grade 7",
+                "七年级",
+                "grade 是“年级”，后面跟着数字，第一个字母也要大写。英文先写小的（班），再写大的（年级），中间用逗号隔开。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm in Class One, Grade Seven.",
+                "数字写成单词 One（一）和 Seven（七），第一个字母也要大写"
+              ]
+            ],
+            "e": "常见的错有两个：照着中文的顺序写成 Grade 7, Class 1，英文要先写班，再写年级；class 和 grade 的第一个字母忘了大写。",
+            "k": "说自己在几年级几班：I'm in Class + 数字, Grade + 数字",
+            "w": [
+              [
+                "class",
+                "n.",
+                "班级"
+              ],
+              [
+                "grade",
+                "n.",
+                "年级"
+              ]
+            ]
+          },
+          "stemZh": "— 奥斯卡，你在哪个班？\n— ______。"
         },
         {
           "id": "78",
@@ -3194,7 +3282,55 @@ window.JINAN_PAPERS.push({
               "play football / soccer 踢足球",
               "every week 每周"
             ]
-          }
+          },
+          "sit": {
+            "en": "They play football every week.",
+            "zh": "他们每周都踢足球。",
+            "see": "图里有两个穿球衣的男孩，正在球门前踢足球。",
+            "ask": "A 问 What do Mike and his friend do every week?（迈克和他的朋友每周做什么？）看图可以知道，他们踢足球。\nevery week（每周）说的是经常做的事，所以用一般现在时（说平时经常做的事）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 Mike and his friend（迈克和他的朋友）。"
+              ],
+              [
+                "play football",
+                "踢足球",
+                "play 后面接球类，football（足球）前面不加 the。主语 They 是两个人，所以 play 用原形（动词本来的样子），后面不加 s。"
+              ],
+              [
+                "every week",
+                "每周都",
+                "every 是“每一个”，week 是“周”。A 句里有这个词组，回答时照着写在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Mike and his friend play football every week.",
+                "不用 They，直接写出是谁"
+              ],
+              [
+                "They play soccer every week.",
+                "soccer 也是“足球”"
+              ]
+            ],
+            "e": "不要写成 They plays football。They（他们）是两个人，play 后面不加 s。也不要写成 play the football，球类前面不加 the。",
+            "k": "说经常做的事：They + 动词原形 + every week；play + 球类",
+            "w": [
+              [
+                "play football",
+                "phr.",
+                "踢足球"
+              ],
+              [
+                "every week",
+                "phr.",
+                "每周"
+              ]
+            ]
+          },
+          "stemZh": "— 迈克和他的朋友每周做什么？\n— ______。"
         },
         {
           "id": "79",
@@ -3226,7 +3362,60 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "play Chinese chess 下中国象棋"
             ]
-          }
+          },
+          "sit": {
+            "en": "Does he play Chinese chess?",
+            "zh": "他下中国象棋吗？",
+            "see": "图里是一盘中国象棋，棋盘上摆着棋子。",
+            "ask": "B 回答 Yes, he does（是的，他是这样）。用 Yes 和 does 回答，说明 A 是用 Does 开头来问的。\nB 说的是 he（他），题目又给了“下中国象棋”，所以 A 问的是“他下中国象棋吗”。\ndoes 是一般现在时（说平时的情况）里用的词，所以问的是平时下不下。",
+            "parts": [
+              [
+                "Does",
+                "吗",
+                "问他平时做不做某事，把 Does 放在句子最前面。主语 he（他）只有一个人，所以用 Does，不用 Do。B 用 does 回答，正好对得上。"
+              ],
+              [
+                "he",
+                "他",
+                "B 回答时说的是 he（他），所以问的也是 he。"
+              ],
+              [
+                "play",
+                "下",
+                "play 后面接棋类，是“下”棋。前面已经有 Does，play 用原形（动词本来的样子），不加 s。"
+              ],
+              [
+                "Chinese chess",
+                "中国象棋",
+                "Chinese 是“中国的”，第一个字母要大写。chess 是“棋”。棋类前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Does he like playing Chinese chess?",
+                "问的是“他喜欢下中国象棋吗”，like（喜欢）后面可以接 playing"
+              ],
+              [
+                "Does he often play Chinese chess?",
+                "加上 often（经常），问他是不是经常下"
+              ]
+            ],
+            "e": "不要写成 Does he plays Chinese chess? 前面用了 Does，后面的 play 就不再加 s。也不要用 Is 或 Can 开头，和 B 的 Yes, he does 对不上。",
+            "k": "问他平时做不做某事：Does he + 动词原形 …?",
+            "w": [
+              [
+                "play Chinese chess",
+                "phr.",
+                "下中国象棋"
+              ],
+              [
+                "chess",
+                "n.",
+                "国际象棋；棋"
+              ]
+            ]
+          },
+          "stemZh": "— ______？\n（下中国象棋）\n— 是的，他是这样。"
         },
         {
           "id": "80",
@@ -3262,7 +3451,60 @@ window.JINAN_PAPERS.push({
               "behind prep. 在……后面",
               "classroom building 教学楼"
             ]
-          }
+          },
+          "sit": {
+            "en": "Where is the library?",
+            "zh": "图书馆在哪里？",
+            "see": "图里是一座楼，墙上写着“图书馆”，门前有台阶。",
+            "ask": "B 回答 It's behind the classroom building（它在教学楼后面），说的是一个位置，所以 A 问的是“在哪里”，用 Where 开头。\nB 说的 It（它）就是图里的图书馆，所以 A 要把“图书馆”说出来。\nB 用 It's（它是，它在）回答，说的是现在的情况，所以 A 用一般现在时的 is。",
+            "parts": [
+              [
+                "Where",
+                "哪里",
+                "where 是“哪里”，问地方时放在句子最前面。"
+              ],
+              [
+                "is",
+                "在",
+                "图书馆只有一座，所以用 is。问句里 is 放到 the library 前面。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”。说的是两个人都知道的那一座，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Where is the school library?",
+                "加上 school（学校），说清楚是学校的图书馆"
+              ],
+              [
+                "Where is your library?",
+                "your 是“你们的”，问的是你们的图书馆"
+              ]
+            ],
+            "e": "不要写成 Where the library is? 单独问一句话时，is 要放在 the library 前面。也不要漏掉 library 前面的 the。",
+            "k": "问在哪里：Where is + 地方或东西?",
+            "w": [
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "classroom building",
+                "phr.",
+                "教学楼"
+              ]
+            ]
+          },
+          "stemZh": "— ______？\n— 它在教学楼后面。"
         }
       ]
     },
