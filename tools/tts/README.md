@@ -178,6 +178,7 @@ Whisper 校对有两个盲区：它拿来对比的是**转换以后**的朗读�
 它还会自动“听对”，把读错的词写成正确的拼写（例如 `read` 过去时、现在时读反了，它照样写 read）。所以还要跑：
 
 ```bash
+uv pip install --python tools/tts/.venv/bin/python --no-deps cmudict==1.1.3   # 只有这一步要用的词典，不影响生成结果
 tools/tts/.venv/bin/python tools/tts/check_readings.py
 ```
 
