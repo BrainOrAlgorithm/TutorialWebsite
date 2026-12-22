@@ -1,0 +1,152 @@
+{
+ "id": "R-029",
+ "unknown": [
+  "cha=ʧˈɑ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "digital",
+   "pos": "",
+   "key": "digital",
+   "text": "digital.",
+   "ps": "dˈɪʤəTᵊl .",
+   "file": "audio/w/digital.opus"
+  },
+  {
+   "kind": "w",
+   "w": "up to",
+   "pos": "",
+   "key": "up-to",
+   "text": "up to.",
+   "ps": "ˈʌp tu .",
+   "file": "audio/w/up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make for",
+   "pos": "phr.",
+   "key": "make-for",
+   "text": "make for.",
+   "ps": "mˈAk fɔɹ .",
+   "file": "audio/w/make-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finds",
+   "pos": "v.",
+   "key": "finds",
+   "text": "finds.",
+   "ps": "fˈIndz .",
+   "file": "audio/w/finds.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.",
+   "key": "b5b027f2",
+   "text": "Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.",
+   "file": "audio/s/R-029/b5b027f2.opus",
+   "ps": "ɡɹˌAtɡɹˈændpˌɛɹᵊnts , ɡɹˈændpˌɛɹənts , ˈænts , ˈʌŋkəlz ænd kˈʌzᵊnz ɑɹ mI fˈæmᵊli mˈɛmbəɹz , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hi,",
+   "key": "2d5cf822",
+   "text": "Hi.",
+   "file": "audio/s/R-029/2d5cf822.opus",
+   "ps": "hˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I went there by plane.",
+   "key": "4e89df07",
+   "text": "I went there by plane.",
+   "file": "audio/s/R-029/4e89df07.opus",
+   "ps": "ˌI wˈɛnt ðɛɹ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"But an AI-made face can't do this.\"",
+   "key": "bb1c9aee",
+   "text": "\"But an AI made face can't do this.\"",
+   "file": "audio/s/R-029/bb1c9aee.opus",
+   "ps": "“ bˌʌt ɐn ˈAˌI mˌAd fˈAs kˈænt dˈu ðˈɪs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "· The National Teen Leadership Program includes leadership exercises and speech training.",
+   "key": "39e17a3a",
+   "text": "The National Teen Leadership Program includes leadership exercises and speech training.",
+   "file": "audio/s/R-029/39e17a3a.opus",
+   "ps": "ðə nˈæʃənᵊl tˈin lˈidəɹʃˌɪp pɹˈOɡɹˌæm ɪnklˈudz lˈidəɹʃˌɪp ˈɛksəɹsˌIzᵻz ænd spˈiʧ tɹˈAnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please help me hang the photo on the wall?",
+   "key": "9a5c2708",
+   "text": "Could you please help me hang the photo on the wall?",
+   "file": "audio/s/R-029/9a5c2708.opus",
+   "ps": "kˌʊd ju plˈiz hˈɛlp mˌi hˈæŋ ðə fˈOTˌO ˌɔn ðə wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The letter said:",
+   "key": "a295c791",
+   "text": "The letter said.",
+   "file": "audio/s/R-029/a295c791.opus",
+   "ps": "ðə lˈɛTəɹ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "2. Follow its voice instructions like \"Stand clear\" or \"Press the button to shock (电击).\"",
+   "key": "dfdc4f47",
+   "text": "Follow its voice instructions like \"Stand clear\" or \"Press the button to shock.\"",
+   "file": "audio/s/R-029/dfdc4f47.opus",
+   "ps": "fˈɑlO ɪts vˈYs ɪnstɹˈʌkʃənz lˈIk “ stˈænd klˈɪɹ ” ɔɹ “ pɹˈɛs ðə bˈʌtᵊn tə ʃˈɑk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Little one, you will begin your kindergarten (幼儿园) life soon.",
+   "key": "aa130b3b",
+   "text": "\"Little one, you will begin your kindergarten life soon.",
+   "file": "audio/s/R-029/aa130b3b.opus",
+   "ps": "“ lˈɪTᵊl wˈʌn , ju wɪl bəɡˈɪn jʊɹ kˈɪndəɹɡˌɑɹtᵊn lˈIf sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Timetable",
+   "key": "78410b58",
+   "text": "Timetable.",
+   "file": "audio/s/R-029/78410b58.opus",
+   "ps": "tˈImtˌAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In some villages, people still say, \"A bowl of lei cha a day keeps the doctor away.\"",
+   "key": "7b32ed1a",
+   "text": "In some villages, people still say, \"A bowl of lei cha a day keeps the doctor away.\"",
+   "file": "audio/s/R-029/7b32ed1a.opus",
+   "ps": "ɪn sˌʌm vˈɪlɪʤᵻz , pˈipᵊl stˈɪl sˈA , “ ɐ bˈOl ʌv lˈA ʧˈɑ ɐ dˈA kˈips ðə dˈɑktəɹ əwˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call 555-1234.",
+   "key": "2d5f1ba3",
+   "text": "Call five five five, one two three four.",
+   "file": "audio/s/R-029/2d5f1ba3.opus",
+   "ps": "kˈɔl fˈIv fˈIv fˈIv , wˈʌn tˈu θɹˈi fˈɔɹ ."
+  }
+ ]
+}
