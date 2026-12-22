@@ -244,6 +244,15 @@
  },
  {
   "kind": "w",
+  "key": "look-forward-to",
+  "text": "look forward to.",
+  "asr": "Next word, look forward to.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
   "key": "carry",
   "text": "carry.",
   "asr": "Next word, carry.",
@@ -403,6 +412,15 @@
   "wer": 0.0,
   "dur": 1.07,
   "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "lead",
+  "text": "lead.",
+  "asr": "Next word. Lead.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3120
  },
  {
   "kind": "w",
@@ -1378,6 +1396,15 @@
  },
  {
   "kind": "w",
+  "key": "think-of",
+  "text": "think of.",
+  "asr": "Next word. Think of.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
   "key": "be-chosen-as",
   "text": "be chosen as.",
   "asr": "Next word, be chosen as.",
@@ -1411,6 +1438,447 @@
   "wer": 0.0,
   "dur": 1.39,
   "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "lazy",
+  "text": "lazy.",
+  "asr": "Next word, lazy.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "loud",
+  "text": "loud.",
+  "asr": "Next word, loud.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "funny",
+  "text": "funny.",
+  "asr": "Next word, funny.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "talked-to",
+  "text": "talked to.",
+  "asr": "Next word, talk to.",
+  "wer": 0.5,
+  "dur": 0.74,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "agreed-with",
+  "text": "agreed with.",
+  "asr": "Next word, agreed with.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "looked-for",
+  "text": "looked for.",
+  "asr": "Next word, looked for.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "learned-from",
+  "text": "learned from.",
+  "asr": "Next word, learned from.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "son",
+  "text": "son.",
+  "asr": "Next word, sun.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "teacher",
+  "text": "teacher.",
+  "asr": "Next word, teacher.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "mother",
+  "text": "mother.",
+  "asr": "Next word, mother.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "friend",
+  "text": "friend.",
+  "asr": "Next word, friend.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "awful",
+  "text": "awful.",
+  "asr": "Next word, awful.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "clever",
+  "text": "clever.",
+  "asr": "Next word, clever.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "boring",
+  "text": "boring.",
+  "asr": "Next word. Boring.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "wait",
+  "text": "wait.",
+  "asr": "Next word. Wait.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "help",
+  "text": "help.",
+  "asr": "Next word. Help.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2664
+ },
+ {
+  "kind": "w",
+  "key": "spare",
+  "text": "spare.",
+  "asr": "Next word. Spare.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "duty",
+  "text": "duty.",
+  "asr": "Next word, duty.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "news",
+  "text": "news.",
+  "asr": "Next word, news.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "songs",
+  "text": "songs.",
+  "asr": "Next word. Songs.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "wishes",
+  "text": "wishes.",
+  "asr": "Next word. Wishes.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "hunting",
+  "text": "hunting.",
+  "asr": "Next word. Hunting.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "searching",
+  "text": "searching.",
+  "asr": "Next word, searching.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "describing",
+  "text": "describing.",
+  "asr": "Next word. Describing.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "performing",
+  "text": "performing.",
+  "asr": "Next word. Performing.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "always",
+  "text": "always.",
+  "asr": "Next word. Always.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "usually",
+  "text": "usually.",
+  "asr": "Next word, usually.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "never",
+  "text": "never.",
+  "asr": "Next word, never.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "sometimes",
+  "text": "sometimes.",
+  "asr": "Next word. Sometimes.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "miss",
+  "text": "miss.",
+  "asr": "Next word, miss.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "teach",
+  "text": "teach.",
+  "asr": "Next word, teach.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "bored",
+  "text": "bored.",
+  "asr": "Next word. Board.",
+  "wer": 1.0,
+  "dur": 0.6,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "nervous",
+  "text": "nervous.",
+  "asr": "Next word. Nervous.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "calm",
+  "text": "calm.",
+  "asr": "Next word. Comm.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "if",
+  "text": "if.",
+  "asr": "Next word. If.",
+  "wer": 0.0,
+  "dur": 0.45,
+  "bytes": 2184
+ },
+ {
+  "kind": "w",
+  "key": "when",
+  "text": "when.",
+  "asr": "Next word, when.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2496
+ },
+ {
+  "kind": "w",
+  "key": "before",
+  "text": "before.",
+  "asr": "Next word, before.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "enjoyed",
+  "text": "enjoyed.",
+  "asr": "Next word, enjoyed.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "influenced",
+  "text": "influenced.",
+  "asr": "Next word, influenced.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "improved",
+  "text": "improved.",
+  "asr": "Next word, improved.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "wasted",
+  "text": "wasted.",
+  "asr": "Next word, wasted.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "wisely",
+  "text": "wisely.",
+  "asr": "Next word, wisely.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "pour-into~a356cbcb",
+  "text": "pour something into something.",
+  "asr": "Next word, pour something into something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7968
+ },
+ {
+  "kind": "w",
+  "key": "buy",
+  "text": "buy.",
+  "asr": "Next word, bye.",
+  "wer": 1.0,
+  "dur": 0.6,
+  "bytes": 2616
+ },
+ {
+  "kind": "w",
+  "key": "special",
+  "text": "special.",
+  "asr": "Next word, special.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "as-as~aa4488b3",
+  "text": "as something as something.",
+  "asr": "Next word, as something is something.",
+  "wer": 0.25,
+  "dur": 1.17,
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "fast",
+  "text": "fast.",
+  "asr": "Next word, fast.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "future",
+  "text": "future.",
+  "asr": "Next word, future.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "more",
+  "text": "more.",
+  "asr": "Next word. More.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2712
  },
  {
   "kind": "s",
@@ -2797,5 +3265,725 @@
   "wer": 0.0,
   "dur": 0.88,
   "bytes": 4272
+ },
+ {
+  "kind": "s",
+  "key": "4049e808",
+  "text": "The lazy boy never cleans his room at weekends.",
+  "asr": "The lazy boy never cleans his room at weekends.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "fbbbf55b",
+  "text": "My little sister is too shy to speak in class.",
+  "asr": "My little sister is too shy to speak in class.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "319b49cd",
+  "text": "The music next door was too loud last night.",
+  "asr": "The music next door was too loud last night.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "d7b904fa",
+  "text": "Our English teacher often tells us funny stories.",
+  "asr": "Our English teacher often tells us funny stories.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 14280
+ },
+ {
+  "kind": "s",
+  "key": "dd8f6300",
+  "text": "She talked to her new neighbor for an hour yesterday.",
+  "asr": "She talked to her new neighbor for an hour yesterday.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "d5a47b93",
+  "text": "I agreed with my friend about the plan.",
+  "asr": "I agreed with my friend about the plan.",
+  "wer": 0.0,
+  "dur": 2.13,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "3a7d00f8",
+  "text": "We looked for the lost cat all afternoon.",
+  "asr": "We looked for the lost cat all afternoon.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "7f0c0129",
+  "text": "The new girl learned from her classmates every day.",
+  "asr": "The new girl learned from her classmates every day.",
+  "wer": 0.0,
+  "dur": 2.79,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "8b87685e",
+  "text": "Their son is good at playing basketball.",
+  "asr": "Their son is good at playing basketball.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10368
+ },
+ {
+  "kind": "s",
+  "key": "41ebe7fb",
+  "text": "Our teacher always encourages us to ask questions.",
+  "asr": "Our teacher always encourages us to ask questions.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14760
+ },
+ {
+  "kind": "s",
+  "key": "1f422617",
+  "text": "My mother grows many flowers in our garden.",
+  "asr": "My mother grows many flowers in our garden.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 12288
+ },
+ {
+  "kind": "s",
+  "key": "eee21c4e",
+  "text": "A good friend listens to you when you are sad.",
+  "asr": "A good friend listens to you when you're sad.",
+  "wer": 0.2,
+  "dur": 2.24,
+  "bytes": 11256
+ },
+ {
+  "kind": "s",
+  "key": "47532ec6",
+  "text": "The weather was awful, so we stayed at home.",
+  "asr": "The weather was awful, so we stayed at home.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "ea42d441",
+  "text": "The clever boy answered all the questions quickly.",
+  "asr": "The Clever Boy answered all the questions quickly.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "5c024878",
+  "text": "My cousin is outgoing and makes friends easily.",
+  "asr": "My cousin is outgoing and makes friends easily.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "9f4d93eb",
+  "text": "The film was so boring that I fell asleep.",
+  "asr": "The film was so boring that I fell asleep.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "f0109fc6",
+  "text": "Please wait for me at the school gate.",
+  "asr": "Please wait for me at the school gate.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "4b050161",
+  "text": "One kind word can change a person's life.",
+  "asr": "One kind word can change a person's life.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "02a2bc43",
+  "text": "I want to help my grandma with the cooking.",
+  "asr": "I want to help my grandma with the cooking.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "b015a9a5",
+  "text": "Can you spare ten minutes to talk with me?",
+  "asr": "Can you spare 10 minutes to talk with me?",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "953974f8",
+  "text": "She has the ability to learn new things quickly.",
+  "asr": "She has the ability to learn new things quickly.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12840
+ },
+ {
+  "kind": "s",
+  "key": "7d877559",
+  "text": "I had a strange feeling about the old house.",
+  "asr": "I had a strange feeling about the old house.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "cc92de0c",
+  "text": "We solved the problem together after class.",
+  "asr": "We solve the problem together after class.",
+  "wer": 0.143,
+  "dur": 2.62,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "592f5d6e",
+  "text": "It is our duty to keep the park clean.",
+  "asr": "It is our duty to keep the park clean.",
+  "wer": 0.0,
+  "dur": 2.16,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "212a458e",
+  "text": "I heard the good news on the radio.",
+  "asr": "I heard the good news on the radio.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "72345166",
+  "text": "The children sang two songs at the party.",
+  "asr": "The children sang two songs at the party.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "e3741035",
+  "text": "His warm words made me feel much better.",
+  "asr": "His warm words made me feel much better.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 11688
+ },
+ {
+  "kind": "s",
+  "key": "745ef79f",
+  "text": "She sent me her best wishes on my birthday.",
+  "asr": "She sent me her best wishes on my birthday.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11712
+ },
+ {
+  "kind": "s",
+  "key": "bd420e96",
+  "text": "Long ago, people lived by hunting and fishing.",
+  "asr": "Long ago, people lived by hunting and fishing.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "2eae71ad",
+  "text": "They spent two hours searching for the missing key.",
+  "asr": "They spent two hours searching for the missing key.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "2ed52d0d",
+  "text": "She is good at describing people in her stories.",
+  "asr": "She is good at describing people in her stories.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "46622565",
+  "text": "He felt nervous before performing on the stage.",
+  "asr": "He felt nervous before performing on the stage.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "86684a0f",
+  "text": "She always helps others when they are in trouble.",
+  "asr": "She always helps others when they are in trouble.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "d2eed79f",
+  "text": "I usually walk to school with my neighbor.",
+  "asr": "I usually walk to school with my neighbor.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "c38080f2",
+  "text": "He has never been to a theater before.",
+  "asr": "He has never been to a theater before.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 10968
+ },
+ {
+  "kind": "s",
+  "key": "7910c524",
+  "text": "Sometimes I feel shy in front of strangers.",
+  "asr": "Sometimes I feel shy in front of strangers.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "2d8cb6f6",
+  "text": "Can you show me your new photos?",
+  "asr": "Can you show me your new photos?",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "64e8fe7a",
+  "text": "You don't have to please everyone around you.",
+  "asr": "You don't have to please everyone around you.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "d285d22a",
+  "text": "I will miss my friends during the summer holiday.",
+  "asr": "I will miss my friends during the summer holiday.",
+  "wer": 0.0,
+  "dur": 2.64,
+  "bytes": 12792
+ },
+ {
+  "kind": "s",
+  "key": "e6a1dc1f",
+  "text": "My uncle will teach me to swim this summer.",
+  "asr": "My uncle will teach me to swim this summer.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "4d6c1f8f",
+  "text": "I felt bored because there was nothing to do.",
+  "asr": "I felt bored because there was nothing to do.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "4b99130f",
+  "text": "She was nervous before her first piano lesson.",
+  "asr": "She was nervous before her first piano lesson.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 13344
+ },
+ {
+  "kind": "s",
+  "key": "69d14166",
+  "text": "Listening to soft music helps me stay calm.",
+  "asr": "Listening to soft music helps me stay calm.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "efcc1c7a",
+  "text": "After a good sleep, I felt fresh this morning.",
+  "asr": "After a good sleep, I felt fresh this morning.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "085684a4",
+  "text": "If it rains tomorrow, we will stay at home.",
+  "asr": "If it rains tomorrow, we will stay at home.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "d9fea730",
+  "text": "When I got home, my mother was making dinner.",
+  "asr": "When I got home, my mother was making dinner.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "041124d3",
+  "text": "Wash your hands before you have dinner.",
+  "asr": "Wash your hands before you have dinner.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9720
+ },
+ {
+  "kind": "s",
+  "key": "a95dfee9",
+  "text": "Although he was tired, he kept working.",
+  "asr": "Although he was tired, he kept working.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "86f0aa04",
+  "text": "Everyone enjoyed her singing at the school party.",
+  "asr": "Everyone enjoyed her singing at the school party.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "b82d17ce",
+  "text": "My grandfather influenced me a lot when I was young.",
+  "asr": "My grandfather influenced me a lot when I was young.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "4c6aa278",
+  "text": "I improved my English by reading every day.",
+  "asr": "I improved my English by reading every day.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "6839b5d7",
+  "text": "He wasted two hours playing computer games.",
+  "asr": "He wasted two hours playing computer games.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "cb69996d",
+  "text": "She can easily carry the heavy box upstairs.",
+  "asr": "She can easily carry the heavy box upstairs.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "db5e252b",
+  "text": "I could hardly hear him because of the noise.",
+  "asr": "I could hardly hear him because of the noise.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "b6fd86c1",
+  "text": "After three tries, he finally passed the test.",
+  "asr": "After three tries, he finally passed the test.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "519edb24",
+  "text": "We should use our time and money wisely.",
+  "asr": "We should use our time and money wisely.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "a3a5d23d",
+  "text": "We made a plan for our summer trip.",
+  "asr": "We made a plan for our summer trip.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9624
+ },
+ {
+  "kind": "s",
+  "key": "1baa7439",
+  "text": "The story of the brave boy moved us all.",
+  "asr": "The story of the Brave Boy moved us all.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "1366eb03",
+  "text": "The little cat in the tree was in danger.",
+  "asr": "The little cat in the tree was in danger.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11280
+ },
+ {
+  "kind": "s",
+  "key": "6f23ba7c",
+  "text": "Thank you for your care during my illness.",
+  "asr": "Thank you for your care during my illness.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "9da98c01",
+  "text": "The next step is to pour the milk into the flour.",
+  "asr": "The next step is to pour the milk into the flour.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "c619f8f3",
+  "text": "The next step is to pour the milk into the bowl.",
+  "asr": "The next step is to pour the milk into the bowl.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12552
+ },
+ {
+  "kind": "s",
+  "key": "784a05bf",
+  "text": "The next step is to add the milk to the flour.",
+  "asr": "The next step is to add the milk to the flour.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12144
+ },
+ {
+  "kind": "s",
+  "key": "983e318e",
+  "text": "Pour the milk into the flour.",
+  "asr": "Pour the milk into the flour.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8136
+ },
+ {
+  "kind": "s",
+  "key": "37ef0638",
+  "text": "can you help me hang up the photo?",
+  "asr": "Can you help me hang up the photo?",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "f2d6e75d",
+  "text": "could you help me hang up the photo?",
+  "asr": "Could you help me hang up the photo?",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "692f055b",
+  "text": "can you help me put up the photo?",
+  "asr": "Can you help me put up the photo?",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8424
+ },
+ {
+  "kind": "s",
+  "key": "d03c1a97",
+  "text": "can you help me hang the photo on the wall?",
+  "asr": "Can you help me hang the phone on the wall?",
+  "wer": 0.1,
+  "dur": 2.04,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "dbaa09ea",
+  "text": "I bought a folding fan.",
+  "asr": "I bought a folding fan.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "72aae1af",
+  "text": "I bought a beautiful folding fan.",
+  "asr": "I bought a beautiful folding fan.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "e44b7408",
+  "text": "I bought a folding fan in Sichuan.",
+  "asr": "I bought a folding fan in Sichuan.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "336b97d4",
+  "text": "I bought a Chinese fan.",
+  "asr": "I bought a Chinese fan.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7056
+ },
+ {
+  "kind": "s",
+  "key": "85082ae6",
+  "text": "Does Henry run as fast as Max?",
+  "asr": "Does Henry run as fast as Max?",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "d734066e",
+  "text": "Does Henry run faster than Max?",
+  "asr": "Does Henry run faster than Max?",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "15d356e6",
+  "text": "Is Henry as fast as Max?",
+  "asr": "Is Henry as fast as Max?",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "3b21dc4e",
+  "text": "Does Henry run as quickly as Max?",
+  "asr": "Does Henry run as quickly as Max?",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "1041e734",
+  "text": "There will be more robots.",
+  "asr": "There will be more robots.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6720
+ },
+ {
+  "kind": "s",
+  "key": "391c0d8a",
+  "text": "There will be many robots.",
+  "asr": "There will be many robots.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7032
+ },
+ {
+  "kind": "s",
+  "key": "f7167388",
+  "text": "There will be more and more robots.",
+  "asr": "There will be more and more robots.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8328
+ },
+ {
+  "kind": "s",
+  "key": "60d632d5",
+  "text": "There will be more robots in the future.",
+  "asr": "there will be more robots in the future.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9384
  }
 ]
