@@ -1,0 +1,96 @@
+{
+ "id": "R2-021",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "buildings",
+   "pos": "",
+   "key": "buildings",
+   "text": "buildings.",
+   "ps": "bˈɪldɪŋz .",
+   "file": "audio/w/buildings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kung fu",
+   "pos": "",
+   "key": "kung-fu",
+   "text": "kung fu.",
+   "ps": "kˈʊŋ fˈu .",
+   "file": "audio/w/kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year-long",
+   "pos": "adj.",
+   "key": "year-long~a48700bd",
+   "text": "year-long.",
+   "ps": "jˌɪɹlˈɔŋ .",
+   "file": "audio/w/year-long~a48700bd.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come to make your own honey lip balm (唇膏)!",
+   "key": "1949d336",
+   "text": "Come to make your own honey lip balm!",
+   "file": "audio/s/R2-021/1949d336.opus",
+   "ps": "kˈʌm tə mˌAk jʊɹ ˈOn hˈʌni lˈɪp bˈɑlm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No littering Juice is nice when you get tired on a beach.",
+   "key": "3cf2dc6d",
+   "text": "No littering. Juice is nice when you get tired on a beach.",
+   "file": "audio/s/R2-021/3cf2dc6d.opus",
+   "ps": "nˈO lˈɪTəɹɪŋ . ʤˈus ɪz nˈIs wˌɛn ju ɡɛt tˈIəɹd ˌɔn ɐ bˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No fire in forests Camping is a good way to have fun in nature.",
+   "key": "5d1573ed",
+   "text": "No fire in forests. Camping is a good way to have fun in nature.",
+   "file": "audio/s/R2-021/5d1573ed.opus",
+   "ps": "nˈO fˈIəɹ ɪn fˈɔɹəsts . kˈæmpɪŋ ɪz ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "School Clubs",
+   "key": "870219c8",
+   "text": "School Clubs.",
+   "file": "audio/s/R2-021/870219c8.opus",
+   "ps": "skˈul klˈʌbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yaming went to the Great Wall.",
+   "key": "ac9cb64d",
+   "text": "Yaming went to the Great Wall.",
+   "file": "audio/s/R2-021/ac9cb64d.opus",
+   "ps": "jˌɑmˈiŋ wˈɛnt tə ðə ɡɹˈAt wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Oh, my boy!",
+   "key": "d4258b85",
+   "text": "\"Oh, my boy!",
+   "file": "audio/s/R2-021/d4258b85.opus",
+   "ps": "“ ˈO , mI bˈY !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lily: Where are you now, Wang Wei?",
+   "key": "ed740f88",
+   "text": "Lily: Where are you now, Wang Wei?",
+   "file": "audio/s/R2-021/ed740f88.opus",
+   "ps": "lˈɪli : wˌɛɹ ɑɹ ju nˈW , wˈɑŋ wˈA ?"
+  }
+ ]
+}
