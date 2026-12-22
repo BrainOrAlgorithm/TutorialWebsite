@@ -1,0 +1,2175 @@
+{
+ "id": "W-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "be afraid",
+   "pos": "phr.",
+   "key": "be-afraid",
+   "text": "be afraid.",
+   "ps": "bi əfɹˈAd .",
+   "file": "audio/w/be-afraid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid",
+   "pos": "",
+   "key": "be-afraid",
+   "text": "be afraid.",
+   "ps": "bi əfɹˈAd .",
+   "file": "audio/w/be-afraid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid of",
+   "pos": "phr.",
+   "key": "be-afraid-of",
+   "text": "be afraid of.",
+   "ps": "bi əfɹˈAd ʌv .",
+   "file": "audio/w/be-afraid-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid of",
+   "pos": "",
+   "key": "be-afraid-of",
+   "text": "be afraid of.",
+   "ps": "bi əfɹˈAd ʌv .",
+   "file": "audio/w/be-afraid-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid of doing",
+   "pos": "",
+   "key": "be-afraid-of-doing",
+   "text": "be afraid of doing.",
+   "ps": "bi əfɹˈAd ʌv dˈuɪŋ .",
+   "file": "audio/w/be-afraid-of-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid of doing sth.",
+   "pos": "phr.",
+   "key": "be-afraid-of-doing-sth~8b74d3d0",
+   "text": "be afraid of doing something.",
+   "ps": "bi əfɹˈAd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-of-doing-sth~8b74d3d0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid of making mistakes",
+   "pos": "",
+   "key": "be-afraid-of-making-mistakes",
+   "text": "be afraid of making mistakes.",
+   "ps": "bi əfɹˈAd ʌv mˈAkɪŋ məstˈAks .",
+   "file": "audio/w/be-afraid-of-making-mistakes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid (that)",
+   "pos": "phr.",
+   "key": "be-afraid-that~d0e02845",
+   "text": "be afraid that.",
+   "ps": "bi əfɹˈAd ðˈæt .",
+   "file": "audio/w/be-afraid-that~d0e02845.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid that",
+   "pos": "phr.",
+   "key": "be-afraid-that",
+   "text": "be afraid that.",
+   "ps": "bi əfɹˈAd ðˈæt .",
+   "file": "audio/w/be-afraid-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do",
+   "pos": "phr.",
+   "key": "be-afraid-to-do",
+   "text": "be afraid to do.",
+   "ps": "bi əfɹˈAd tə dˈu .",
+   "file": "audio/w/be-afraid-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do",
+   "pos": "",
+   "key": "be-afraid-to-do",
+   "text": "be afraid to do.",
+   "ps": "bi əfɹˈAd tə dˈu .",
+   "file": "audio/w/be-afraid-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do sth.",
+   "pos": "phr.",
+   "key": "be-afraid-to-do-sth~f6c05bea",
+   "text": "be afraid to do something.",
+   "ps": "bi əfɹˈAd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-to-do-sth~f6c05bea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do sth",
+   "pos": "phr.",
+   "key": "be-afraid-to-do-sth",
+   "text": "be afraid to do something.",
+   "ps": "bi əfɹˈAd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do sth.",
+   "pos": "",
+   "key": "be-afraid-to-do-sth~f6c05bea",
+   "text": "be afraid to do something.",
+   "ps": "bi əfɹˈAd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-to-do-sth~f6c05bea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be against",
+   "pos": "",
+   "key": "be-against",
+   "text": "be against.",
+   "ps": "bi əɡˈɛnst .",
+   "file": "audio/w/be-against.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be aged",
+   "pos": "phr.",
+   "key": "be-aged",
+   "text": "be aged.",
+   "ps": "bi ˈAʤd .",
+   "file": "audio/w/be-aged.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be all about",
+   "pos": "phr.",
+   "key": "be-all-about",
+   "text": "be all about.",
+   "ps": "bi ˈɔl əbˈWt .",
+   "file": "audio/w/be-all-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed",
+   "pos": "",
+   "key": "be-allowed",
+   "text": "be allowed.",
+   "ps": "bi əlˈWd .",
+   "file": "audio/w/be-allowed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to",
+   "pos": "phr.",
+   "key": "be-allowed-to",
+   "text": "be allowed to.",
+   "ps": "bi əlˈWd tu .",
+   "file": "audio/w/be-allowed-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to",
+   "pos": "",
+   "key": "be-allowed-to",
+   "text": "be allowed to.",
+   "ps": "bi əlˈWd tu .",
+   "file": "audio/w/be-allowed-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to do",
+   "pos": "phr.",
+   "key": "be-allowed-to-do",
+   "text": "be allowed to do.",
+   "ps": "bi əlˈWd tə dˈu .",
+   "file": "audio/w/be-allowed-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to do",
+   "pos": "",
+   "key": "be-allowed-to-do",
+   "text": "be allowed to do.",
+   "ps": "bi əlˈWd tə dˈu .",
+   "file": "audio/w/be-allowed-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to do sth.",
+   "pos": "",
+   "key": "be-allowed-to-do-sth~0d9086db",
+   "text": "be allowed to do something.",
+   "ps": "bi əlˈWd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-allowed-to-do-sth~0d9086db.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to do sth.",
+   "pos": "phr.",
+   "key": "be-allowed-to-do-sth~0d9086db",
+   "text": "be allowed to do something.",
+   "ps": "bi əlˈWd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-allowed-to-do-sth~0d9086db.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be allowed to do sth",
+   "pos": "phr.",
+   "key": "be-allowed-to-do-sth",
+   "text": "be allowed to do something.",
+   "ps": "bi əlˈWd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-allowed-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be amazed at",
+   "pos": "phr.",
+   "key": "be-amazed-at",
+   "text": "be amazed at.",
+   "ps": "bi əmˈAzd æt .",
+   "file": "audio/w/be-amazed-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be amazed at",
+   "pos": "",
+   "key": "be-amazed-at",
+   "text": "be amazed at.",
+   "ps": "bi əmˈAzd æt .",
+   "file": "audio/w/be-amazed-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be amazed by",
+   "pos": "phr.",
+   "key": "be-amazed-by",
+   "text": "be amazed by.",
+   "ps": "bi əmˈAzd bˈI .",
+   "file": "audio/w/be-amazed-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be angry at",
+   "pos": "phr.",
+   "key": "be-angry-at",
+   "text": "be angry at.",
+   "ps": "bi ˈæŋɡɹi æt .",
+   "file": "audio/w/be-angry-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be angry with",
+   "pos": "phr.",
+   "key": "be-angry-with",
+   "text": "be angry with.",
+   "ps": "bi ˈæŋɡɹi wɪð .",
+   "file": "audio/w/be-angry-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be angry with",
+   "pos": "",
+   "key": "be-angry-with",
+   "text": "be angry with.",
+   "ps": "bi ˈæŋɡɹi wɪð .",
+   "file": "audio/w/be-angry-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be angry with sb",
+   "pos": "phr.",
+   "key": "be-angry-with-sb",
+   "text": "be angry with somebody.",
+   "ps": "bi ˈæŋɡɹi wɪð sˈʌmbədi .",
+   "file": "audio/w/be-angry-with-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be ashamed of",
+   "pos": "phr.",
+   "key": "be-ashamed-of",
+   "text": "be ashamed of.",
+   "ps": "bi əʃˈAmd ʌv .",
+   "file": "audio/w/be-ashamed-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be asked to do sth.",
+   "pos": "phr.",
+   "key": "be-asked-to-do-sth~a5bb3f43",
+   "text": "be asked to do something.",
+   "ps": "bi ˈæskt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-asked-to-do-sth~a5bb3f43.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be attached to",
+   "pos": "phr.",
+   "key": "be-attached-to",
+   "text": "be attached to.",
+   "ps": "bi ətˈæʧt tu .",
+   "file": "audio/w/be-attached-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be attached to",
+   "pos": "",
+   "key": "be-attached-to",
+   "text": "be attached to.",
+   "ps": "bi ətˈæʧt tu .",
+   "file": "audio/w/be-attached-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be available to",
+   "pos": "phr.",
+   "key": "be-available-to",
+   "text": "be available to.",
+   "ps": "bi əvˈAləbᵊl tu .",
+   "file": "audio/w/be-available-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be available to",
+   "pos": "",
+   "key": "be-available-to",
+   "text": "be available to.",
+   "ps": "bi əvˈAləbᵊl tu .",
+   "file": "audio/w/be-available-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be aware of",
+   "pos": "phr.",
+   "key": "be-aware-of",
+   "text": "be aware of.",
+   "ps": "bi əwˈɛɹ ʌv .",
+   "file": "audio/w/be-aware-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be aware of",
+   "pos": "",
+   "key": "be-aware-of",
+   "text": "be aware of.",
+   "ps": "bi əwˈɛɹ ʌv .",
+   "file": "audio/w/be-aware-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be away",
+   "pos": "phr.",
+   "key": "be-away",
+   "text": "be away.",
+   "ps": "bi əwˈA .",
+   "file": "audio/w/be-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be away",
+   "pos": "",
+   "key": "be-away",
+   "text": "be away.",
+   "ps": "bi əwˈA .",
+   "file": "audio/w/be-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be away from",
+   "pos": "phr.",
+   "key": "be-away-from",
+   "text": "be away from.",
+   "ps": "bi əwˈA fɹʌm .",
+   "file": "audio/w/be-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be away from",
+   "pos": "",
+   "key": "be-away-from",
+   "text": "be away from.",
+   "ps": "bi əwˈA fɹʌm .",
+   "file": "audio/w/be-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be back",
+   "pos": "phr.",
+   "key": "be-back",
+   "text": "be back.",
+   "ps": "bi bˈæk .",
+   "file": "audio/w/be-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be back to",
+   "pos": "phr.",
+   "key": "be-back-to",
+   "text": "be back to.",
+   "ps": "bi bˈæk tu .",
+   "file": "audio/w/be-back-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be bad for",
+   "pos": "phr.",
+   "key": "be-bad-for",
+   "text": "be bad for.",
+   "ps": "bi bˈæd fɔɹ .",
+   "file": "audio/w/be-bad-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be bad for",
+   "pos": "",
+   "key": "be-bad-for",
+   "text": "be bad for.",
+   "ps": "bi bˈæd fɔɹ .",
+   "file": "audio/w/be-bad-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be based on",
+   "pos": "phr.",
+   "key": "be-based-on",
+   "text": "be based on.",
+   "ps": "bi bˈAst ˌɔn .",
+   "file": "audio/w/be-based-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be based on",
+   "pos": "",
+   "key": "be-based-on",
+   "text": "be based on.",
+   "ps": "bi bˈAst ˌɔn .",
+   "file": "audio/w/be-based-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be basic to",
+   "pos": "phr.",
+   "key": "be-basic-to",
+   "text": "be basic to.",
+   "ps": "bi bˈAsɪk tu .",
+   "file": "audio/w/be-basic-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be / become interested in",
+   "pos": "phr.",
+   "key": "be-become-interested-in~f78e4940",
+   "text": "be or become interested in.",
+   "ps": "bi ɔɹ bəkˈʌm ˈɪntɹəstᵻd ˈɪn .",
+   "file": "audio/w/be-become-interested-in~f78e4940.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be believed to be",
+   "pos": "phr.",
+   "key": "be-believed-to-be",
+   "text": "be believed to be.",
+   "ps": "bi bəlˈivd tə bˈi .",
+   "file": "audio/w/be-believed-to-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be best at",
+   "pos": "phr.",
+   "key": "be-best-at",
+   "text": "be best at.",
+   "ps": "bi bˈɛst æt .",
+   "file": "audio/w/be-best-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born",
+   "pos": "phr.",
+   "key": "be-born",
+   "text": "be born.",
+   "ps": "bi bˈɔɹn .",
+   "file": "audio/w/be-born.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born",
+   "pos": "",
+   "key": "be-born",
+   "text": "be born.",
+   "ps": "bi bˈɔɹn .",
+   "file": "audio/w/be-born.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born in",
+   "pos": "phr.",
+   "key": "be-born-in",
+   "text": "be born in.",
+   "ps": "bi bˈɔɹn ˈɪn .",
+   "file": "audio/w/be-born-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born into",
+   "pos": "phr.",
+   "key": "be-born-into",
+   "text": "be born into.",
+   "ps": "bi bˈɔɹn ˈɪntu .",
+   "file": "audio/w/be-born-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born to do sth.",
+   "pos": "phr.",
+   "key": "be-born-to-do-sth~b94458da",
+   "text": "be born to do something.",
+   "ps": "bi bˈɔɹn tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-born-to-do-sth~b94458da.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born with",
+   "pos": "phr.",
+   "key": "be-born-with",
+   "text": "be born with.",
+   "ps": "bi bˈɔɹn wɪð .",
+   "file": "audio/w/be-born-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born with",
+   "pos": "",
+   "key": "be-born-with",
+   "text": "be born with.",
+   "ps": "bi bˈɔɹn wɪð .",
+   "file": "audio/w/be-born-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be built",
+   "pos": "",
+   "key": "be-built",
+   "text": "be built.",
+   "ps": "bi bˈɪlt .",
+   "file": "audio/w/be-built.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be built in",
+   "pos": "",
+   "key": "be-built-in",
+   "text": "be built in.",
+   "ps": "bi bˈɪlt ˈɪn .",
+   "file": "audio/w/be-built-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy at work",
+   "pos": "phr.",
+   "key": "be-busy-at-work",
+   "text": "be busy at work.",
+   "ps": "bi bˈɪzi æt wˈɜɹk .",
+   "file": "audio/w/be-busy-at-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy at work",
+   "pos": "",
+   "key": "be-busy-at-work",
+   "text": "be busy at work.",
+   "ps": "bi bˈɪzi æt wˈɜɹk .",
+   "file": "audio/w/be-busy-at-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing",
+   "pos": "phr.",
+   "key": "be-busy-doing",
+   "text": "be busy doing.",
+   "ps": "bi bˈɪzi dˈuɪŋ .",
+   "file": "audio/w/be-busy-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing",
+   "pos": "",
+   "key": "be-busy-doing",
+   "text": "be busy doing.",
+   "ps": "bi bˈɪzi dˈuɪŋ .",
+   "file": "audio/w/be-busy-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing sth",
+   "pos": "phr.",
+   "key": "be-busy-doing-sth",
+   "text": "be busy doing something.",
+   "ps": "bi bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing sth.",
+   "pos": "phr.",
+   "key": "be-busy-doing-sth~5ddaac7b",
+   "text": "be busy doing something.",
+   "ps": "bi bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-doing-sth~5ddaac7b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing sth.",
+   "pos": "",
+   "key": "be-busy-doing-sth~5ddaac7b",
+   "text": "be busy doing something.",
+   "ps": "bi bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-doing-sth~5ddaac7b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy (in) doing sth",
+   "pos": "phr.",
+   "key": "be-busy-in-doing-sth~49dc79d7",
+   "text": "be busy in doing something.",
+   "ps": "bi bˈɪzi ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-in-doing-sth~49dc79d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy with",
+   "pos": "phr.",
+   "key": "be-busy-with",
+   "text": "be busy with.",
+   "ps": "bi bˈɪzi wɪð .",
+   "file": "audio/w/be-busy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy with",
+   "pos": "",
+   "key": "be-busy-with",
+   "text": "be busy with.",
+   "ps": "bi bˈɪzi wɪð .",
+   "file": "audio/w/be-busy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be busy with sth",
+   "pos": "phr.",
+   "key": "be-busy-with-sth",
+   "text": "be busy with something.",
+   "ps": "bi bˈɪzi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-with-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be called",
+   "pos": "phr.",
+   "key": "be-called",
+   "text": "be called.",
+   "ps": "bi kˈɔld .",
+   "file": "audio/w/be-called.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be called",
+   "pos": "",
+   "key": "be-called",
+   "text": "be called.",
+   "ps": "bi kˈɔld .",
+   "file": "audio/w/be-called.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful",
+   "pos": "phr.",
+   "key": "be-careful",
+   "text": "be careful.",
+   "ps": "bi kˈɛɹfᵊl .",
+   "file": "audio/w/be-careful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful",
+   "pos": "",
+   "key": "be-careful",
+   "text": "be careful.",
+   "ps": "bi kˈɛɹfᵊl .",
+   "file": "audio/w/be-careful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful to do",
+   "pos": "phr.",
+   "key": "be-careful-to-do",
+   "text": "be careful to do.",
+   "ps": "bi kˈɛɹfᵊl tə dˈu .",
+   "file": "audio/w/be-careful-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful to do",
+   "pos": "",
+   "key": "be-careful-to-do",
+   "text": "be careful to do.",
+   "ps": "bi kˈɛɹfᵊl tə dˈu .",
+   "file": "audio/w/be-careful-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful with",
+   "pos": "phr.",
+   "key": "be-careful-with",
+   "text": "be careful with.",
+   "ps": "bi kˈɛɹfᵊl wɪð .",
+   "file": "audio/w/be-careful-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful with",
+   "pos": "",
+   "key": "be-careful-with",
+   "text": "be careful with.",
+   "ps": "bi kˈɛɹfᵊl wɪð .",
+   "file": "audio/w/be-careful-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be careful with money",
+   "pos": "phr.",
+   "key": "be-careful-with-money",
+   "text": "be careful with money.",
+   "ps": "bi kˈɛɹfᵊl wɪð mˈʌni .",
+   "file": "audio/w/be-careful-with-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be caused by",
+   "pos": "phr.",
+   "key": "be-caused-by",
+   "text": "be caused by.",
+   "ps": "bi kˈɔzd bˈI .",
+   "file": "audio/w/be-caused-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be caused by",
+   "pos": "",
+   "key": "be-caused-by",
+   "text": "be caused by.",
+   "ps": "bi kˈɔzd bˈI .",
+   "file": "audio/w/be-caused-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be centered around",
+   "pos": "phr.",
+   "key": "be-centered-around",
+   "text": "be centered around.",
+   "ps": "bi sˈɛntəɹd əɹˈWnd .",
+   "file": "audio/w/be-centered-around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be centered around",
+   "pos": "",
+   "key": "be-centered-around",
+   "text": "be centered around.",
+   "ps": "bi sˈɛntəɹd əɹˈWnd .",
+   "file": "audio/w/be-centered-around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain about",
+   "pos": "phr.",
+   "key": "be-certain-about",
+   "text": "be certain about.",
+   "ps": "bi sˈɜɹtn əbˈWt .",
+   "file": "audio/w/be-certain-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain that ...",
+   "pos": "phr.",
+   "key": "be-certain-that~26a71049",
+   "text": "be certain that.",
+   "ps": "bi sˈɜɹtn ðˈæt .",
+   "file": "audio/w/be-certain-that~26a71049.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain that",
+   "pos": "",
+   "key": "be-certain-that",
+   "text": "be certain that.",
+   "ps": "bi sˈɜɹtn ðˈæt .",
+   "file": "audio/w/be-certain-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain to do sth",
+   "pos": "phr.",
+   "key": "be-certain-to-do-sth",
+   "text": "be certain to do something.",
+   "ps": "bi sˈɜɹtn tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-certain-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain to do sth",
+   "pos": "",
+   "key": "be-certain-to-do-sth",
+   "text": "be certain to do something.",
+   "ps": "bi sˈɜɹtn tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-certain-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be chosen",
+   "pos": "",
+   "key": "be-chosen",
+   "text": "be chosen.",
+   "ps": "bi ʧˈOzᵊn .",
+   "file": "audio/w/be-chosen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be chosen",
+   "pos": "phr.",
+   "key": "be-chosen",
+   "text": "be chosen.",
+   "ps": "bi ʧˈOzᵊn .",
+   "file": "audio/w/be-chosen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be chosen as",
+   "pos": "",
+   "key": "be-chosen-as",
+   "text": "be chosen as.",
+   "ps": "bi ʧˈOzᵊn æz .",
+   "file": "audio/w/be-chosen-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be chosen as",
+   "pos": "phr.",
+   "key": "be-chosen-as",
+   "text": "be chosen as.",
+   "ps": "bi ʧˈOzᵊn æz .",
+   "file": "audio/w/be-chosen-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be close to",
+   "pos": "phr.",
+   "key": "be-close-to",
+   "text": "be close to.",
+   "ps": "bi klˈOs tu .",
+   "file": "audio/w/be-close-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be close to nature",
+   "pos": "",
+   "key": "be-close-to-nature",
+   "text": "be close to nature.",
+   "ps": "bi klˈOs tə nˈAʧəɹ .",
+   "file": "audio/w/be-close-to-nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be close to nature",
+   "pos": "phr.",
+   "key": "be-close-to-nature",
+   "text": "be close to nature.",
+   "ps": "bi klˈOs tə nˈAʧəɹ .",
+   "file": "audio/w/be-close-to-nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be closed for repairs",
+   "pos": "phr.",
+   "key": "be-closed-for-repairs",
+   "text": "be closed for repairs.",
+   "ps": "bi klˈOzd fɔɹ ɹəpˈɛɹz .",
+   "file": "audio/w/be-closed-for-repairs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be closed for repairs",
+   "pos": "",
+   "key": "be-closed-for-repairs",
+   "text": "be closed for repairs.",
+   "ps": "bi klˈOzd fɔɹ ɹəpˈɛɹz .",
+   "file": "audio/w/be-closed-for-repairs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be combined with",
+   "pos": "phr.",
+   "key": "be-combined-with",
+   "text": "be combined with.",
+   "ps": "bi kəmbˈInd wɪð .",
+   "file": "audio/w/be-combined-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be combined with",
+   "pos": "",
+   "key": "be-combined-with",
+   "text": "be combined with.",
+   "ps": "bi kəmbˈInd wɪð .",
+   "file": "audio/w/be-combined-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be coming",
+   "pos": "phr.",
+   "key": "be-coming",
+   "text": "be coming.",
+   "ps": "bi kˈʌmɪŋ .",
+   "file": "audio/w/be-coming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be common to",
+   "pos": "phr.",
+   "key": "be-common-to",
+   "text": "be common to.",
+   "ps": "bi kˈɑmən tu .",
+   "file": "audio/w/be-common-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be common to",
+   "pos": "",
+   "key": "be-common-to",
+   "text": "be common to.",
+   "ps": "bi kˈɑmən tu .",
+   "file": "audio/w/be-common-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be confident that",
+   "pos": "phr.",
+   "key": "be-confident-that",
+   "text": "be confident that.",
+   "ps": "bi kˈɑnfədᵊnt ðˈæt .",
+   "file": "audio/w/be-confident-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be confused about",
+   "pos": "phr.",
+   "key": "be-confused-about",
+   "text": "be confused about.",
+   "ps": "bi kənfjˈuzd əbˈWt .",
+   "file": "audio/w/be-confused-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be connected to",
+   "pos": "phr.",
+   "key": "be-connected-to",
+   "text": "be connected to.",
+   "ps": "bi kənˈɛktᵻd tu .",
+   "file": "audio/w/be-connected-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be connected to",
+   "pos": "",
+   "key": "be-connected-to",
+   "text": "be connected to.",
+   "ps": "bi kənˈɛktᵻd tu .",
+   "file": "audio/w/be-connected-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be connected with",
+   "pos": "phr.",
+   "key": "be-connected-with",
+   "text": "be connected with.",
+   "ps": "bi kənˈɛktᵻd wɪð .",
+   "file": "audio/w/be-connected-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered",
+   "pos": "phr.",
+   "key": "be-considered",
+   "text": "be considered.",
+   "ps": "bi kənsˈɪdəɹd .",
+   "file": "audio/w/be-considered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered",
+   "pos": "",
+   "key": "be-considered",
+   "text": "be considered.",
+   "ps": "bi kənsˈɪdəɹd .",
+   "file": "audio/w/be-considered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered (as)",
+   "pos": "phr.",
+   "key": "be-considered-as~2d3ecbb9",
+   "text": "be considered as.",
+   "ps": "bi kənsˈɪdəɹd æz .",
+   "file": "audio/w/be-considered-as~2d3ecbb9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered as",
+   "pos": "phr.",
+   "key": "be-considered-as",
+   "text": "be considered as.",
+   "ps": "bi kənsˈɪdəɹd æz .",
+   "file": "audio/w/be-considered-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered as",
+   "pos": "",
+   "key": "be-considered-as",
+   "text": "be considered as.",
+   "ps": "bi kənsˈɪdəɹd æz .",
+   "file": "audio/w/be-considered-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be considered (to be) …",
+   "pos": "phr.",
+   "key": "be-considered-to-be~928c6b43",
+   "text": "be considered to be.",
+   "ps": "bi kənsˈɪdəɹd tə bˈi .",
+   "file": "audio/w/be-considered-to-be~928c6b43.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be covered with",
+   "pos": "phr.",
+   "key": "be-covered-with",
+   "text": "be covered with.",
+   "ps": "bi kˈʌvəɹd wɪð .",
+   "file": "audio/w/be-covered-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be covered with",
+   "pos": "",
+   "key": "be-covered-with",
+   "text": "be covered with.",
+   "ps": "bi kˈʌvəɹd wɪð .",
+   "file": "audio/w/be-covered-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be crazy about",
+   "pos": "phr.",
+   "key": "be-crazy-about",
+   "text": "be crazy about.",
+   "ps": "bi kɹˈAzi əbˈWt .",
+   "file": "audio/w/be-crazy-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be crazy about",
+   "pos": "",
+   "key": "be-crazy-about",
+   "text": "be crazy about.",
+   "ps": "bi kɹˈAzi əbˈWt .",
+   "file": "audio/w/be-crazy-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be crowded with",
+   "pos": "phr.",
+   "key": "be-crowded-with",
+   "text": "be crowded with.",
+   "ps": "bi kɹˈWdᵻd wɪð .",
+   "file": "audio/w/be-crowded-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be crowded with",
+   "pos": "",
+   "key": "be-crowded-with",
+   "text": "be crowded with.",
+   "ps": "bi kɹˈWdᵻd wɪð .",
+   "file": "audio/w/be-crowded-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be curious about",
+   "pos": "phr.",
+   "key": "be-curious-about",
+   "text": "be curious about.",
+   "ps": "bi kjˈʊɹiəs əbˈWt .",
+   "file": "audio/w/be-curious-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be curious about",
+   "pos": "",
+   "key": "be-curious-about",
+   "text": "be curious about.",
+   "ps": "bi kjˈʊɹiəs əbˈWt .",
+   "file": "audio/w/be-curious-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be defeated by",
+   "pos": "",
+   "key": "be-defeated-by",
+   "text": "be defeated by.",
+   "ps": "bi dəfˈiTᵻd bˈI .",
+   "file": "audio/w/be-defeated-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be designed for",
+   "pos": "phr.",
+   "key": "be-designed-for",
+   "text": "be designed for.",
+   "ps": "bi dəzˈInd fɔɹ .",
+   "file": "audio/w/be-designed-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be designed for",
+   "pos": "",
+   "key": "be-designed-for",
+   "text": "be designed for.",
+   "ps": "bi dəzˈInd fɔɹ .",
+   "file": "audio/w/be-designed-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be designed to do",
+   "pos": "phr.",
+   "key": "be-designed-to-do",
+   "text": "be designed to do.",
+   "ps": "bi dəzˈInd tə dˈu .",
+   "file": "audio/w/be-designed-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be designed to do",
+   "pos": "",
+   "key": "be-designed-to-do",
+   "text": "be designed to do.",
+   "ps": "bi dəzˈInd tə dˈu .",
+   "file": "audio/w/be-designed-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be determined to do",
+   "pos": "phr.",
+   "key": "be-determined-to-do",
+   "text": "be determined to do.",
+   "ps": "bi dətˈɜɹmənd tə dˈu .",
+   "file": "audio/w/be-determined-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be determined to do",
+   "pos": "",
+   "key": "be-determined-to-do",
+   "text": "be determined to do.",
+   "ps": "bi dətˈɜɹmənd tə dˈu .",
+   "file": "audio/w/be-determined-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be different for",
+   "pos": "phr.",
+   "key": "be-different-for",
+   "text": "be different for.",
+   "ps": "bi dˈɪfəɹənt fɔɹ .",
+   "file": "audio/w/be-different-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be different from",
+   "pos": "phr.",
+   "key": "be-different-from",
+   "text": "be different from.",
+   "ps": "bi dˈɪfəɹənt fɹʌm .",
+   "file": "audio/w/be-different-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be different from",
+   "pos": "",
+   "key": "be-different-from",
+   "text": "be different from.",
+   "ps": "bi dˈɪfəɹənt fɹʌm .",
+   "file": "audio/w/be-different-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be different in",
+   "pos": "phr.",
+   "key": "be-different-in",
+   "text": "be different in.",
+   "ps": "bi dˈɪfəɹənt ˈɪn .",
+   "file": "audio/w/be-different-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be different in",
+   "pos": "",
+   "key": "be-different-in",
+   "text": "be different in.",
+   "ps": "bi dˈɪfəɹənt ˈɪn .",
+   "file": "audio/w/be-different-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be disappointed with",
+   "pos": "phr.",
+   "key": "be-disappointed-with",
+   "text": "be disappointed with.",
+   "ps": "bi dˌɪsəpˈYntᵻd wɪð .",
+   "file": "audio/w/be-disappointed-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be disappointed with",
+   "pos": "",
+   "key": "be-disappointed-with",
+   "text": "be disappointed with.",
+   "ps": "bi dˌɪsəpˈYntᵻd wɪð .",
+   "file": "audio/w/be-disappointed-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be divided into",
+   "pos": "phr.",
+   "key": "be-divided-into",
+   "text": "be divided into.",
+   "ps": "bi dəvˈIdᵻd ˈɪntu .",
+   "file": "audio/w/be-divided-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be divided into",
+   "pos": "",
+   "key": "be-divided-into",
+   "text": "be divided into.",
+   "ps": "bi dəvˈIdᵻd ˈɪntu .",
+   "file": "audio/w/be-divided-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be done with",
+   "pos": "phr.",
+   "key": "be-done-with",
+   "text": "be done with.",
+   "ps": "bi dˈʌn wɪð .",
+   "file": "audio/w/be-done-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be drawn to",
+   "pos": "phr.",
+   "key": "be-drawn-to",
+   "text": "be drawn to.",
+   "ps": "bi dɹˈɔn tu .",
+   "file": "audio/w/be-drawn-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be dressed in",
+   "pos": "phr.",
+   "key": "be-dressed-in",
+   "text": "be dressed in.",
+   "ps": "bi dɹˈɛst ˈɪn .",
+   "file": "audio/w/be-dressed-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be dressed in",
+   "pos": "",
+   "key": "be-dressed-in",
+   "text": "be dressed in.",
+   "ps": "bi dɹˈɛst ˈɪn .",
+   "file": "audio/w/be-dressed-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be eager to",
+   "pos": "",
+   "key": "be-eager-to",
+   "text": "be eager to.",
+   "ps": "bi ˈiɡəɹ tu .",
+   "file": "audio/w/be-eager-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be eager to do sth",
+   "pos": "phr.",
+   "key": "be-eager-to-do-sth",
+   "text": "be eager to do something.",
+   "ps": "bi ˈiɡəɹ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-eager-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be easy for sb. to do",
+   "pos": "",
+   "key": "be-easy-for-sb-to-do~63484a5e",
+   "text": "be easy for somebody to do.",
+   "ps": "bi ˈizi fɔɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/be-easy-for-sb-to-do~63484a5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be easy for sb. to do sth.",
+   "pos": "phr.",
+   "key": "be-easy-for-sb-to-do-sth~81fb3d63",
+   "text": "be easy for somebody to do something.",
+   "ps": "bi ˈizi fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-easy-for-sb-to-do-sth~81fb3d63.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be easy on",
+   "pos": "phr.",
+   "key": "be-easy-on",
+   "text": "be easy on.",
+   "ps": "bi ˈizi ˌɔn .",
+   "file": "audio/w/be-easy-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be easy to do",
+   "pos": "phr.",
+   "key": "be-easy-to-do",
+   "text": "be easy to do.",
+   "ps": "bi ˈizi tə dˈu .",
+   "file": "audio/w/be-easy-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be easy to talk to",
+   "pos": "phr.",
+   "key": "be-easy-to-talk-to",
+   "text": "be easy to talk to.",
+   "ps": "bi ˈizi tə tˈɔk tu .",
+   "file": "audio/w/be-easy-to-talk-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be equipped with",
+   "pos": "phr.",
+   "key": "be-equipped-with",
+   "text": "be equipped with.",
+   "ps": "bi əkwˈɪpt wɪð .",
+   "file": "audio/w/be-equipped-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be equipped with",
+   "pos": "",
+   "key": "be-equipped-with",
+   "text": "be equipped with.",
+   "ps": "bi əkwˈɪpt wɪð .",
+   "file": "audio/w/be-equipped-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be excited about",
+   "pos": "phr.",
+   "key": "be-excited-about",
+   "text": "be excited about.",
+   "ps": "bi ɪksˈITᵻd əbˈWt .",
+   "file": "audio/w/be-excited-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be excited about",
+   "pos": "",
+   "key": "be-excited-about",
+   "text": "be excited about.",
+   "ps": "bi ɪksˈITᵻd əbˈWt .",
+   "file": "audio/w/be-excited-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be excited to do sth",
+   "pos": "phr.",
+   "key": "be-excited-to-do-sth",
+   "text": "be excited to do something.",
+   "ps": "bi ɪksˈITᵻd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-excited-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be excited to do sth.",
+   "pos": "phr.",
+   "key": "be-excited-to-do-sth~8c24a7cd",
+   "text": "be excited to do something.",
+   "ps": "bi ɪksˈITᵻd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-excited-to-do-sth~8c24a7cd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be expected to",
+   "pos": "phr.",
+   "key": "be-expected-to",
+   "text": "be expected to.",
+   "ps": "bi ɪkspˈɛktᵻd tu .",
+   "file": "audio/w/be-expected-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be expected to",
+   "pos": "",
+   "key": "be-expected-to",
+   "text": "be expected to.",
+   "ps": "bi ɪkspˈɛktᵻd tu .",
+   "file": "audio/w/be-expected-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be expected to do",
+   "pos": "phr.",
+   "key": "be-expected-to-do",
+   "text": "be expected to do.",
+   "ps": "bi ɪkspˈɛktᵻd tə dˈu .",
+   "file": "audio/w/be-expected-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be expected to do sth",
+   "pos": "phr.",
+   "key": "be-expected-to-do-sth",
+   "text": "be expected to do something.",
+   "ps": "bi ɪkspˈɛktᵻd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-expected-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be expecting a baby",
+   "pos": "",
+   "key": "be-expecting-a-baby",
+   "text": "be expecting a baby.",
+   "ps": "bi ɛkspˈɛktɪŋ ɐ bˈAbi .",
+   "file": "audio/w/be-expecting-a-baby.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be exposed to",
+   "pos": "phr.",
+   "key": "be-exposed-to",
+   "text": "be exposed to.",
+   "ps": "bi ɪkspˈOzd tu .",
+   "file": "audio/w/be-exposed-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be exposed to",
+   "pos": "",
+   "key": "be-exposed-to",
+   "text": "be exposed to.",
+   "ps": "bi ɪkspˈOzd tu .",
+   "file": "audio/w/be-exposed-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be faced with",
+   "pos": "phr.",
+   "key": "be-faced-with",
+   "text": "be faced with.",
+   "ps": "bi fˈAst wɪð .",
+   "file": "audio/w/be-faced-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be faced with",
+   "pos": "",
+   "key": "be-faced-with",
+   "text": "be faced with.",
+   "ps": "bi fˈAst wɪð .",
+   "file": "audio/w/be-faced-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be familiar with",
+   "pos": "phr.",
+   "key": "be-familiar-with",
+   "text": "be familiar with.",
+   "ps": "bi fəmˈɪljəɹ wɪð .",
+   "file": "audio/w/be-familiar-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be familiar with",
+   "pos": "",
+   "key": "be-familiar-with",
+   "text": "be familiar with.",
+   "ps": "bi fəmˈɪljəɹ wɪð .",
+   "file": "audio/w/be-familiar-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be famous as",
+   "pos": "phr.",
+   "key": "be-famous-as",
+   "text": "be famous as.",
+   "ps": "bi fˈAməs æz .",
+   "file": "audio/w/be-famous-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be famous as",
+   "pos": "",
+   "key": "be-famous-as",
+   "text": "be famous as.",
+   "ps": "bi fˈAməs æz .",
+   "file": "audio/w/be-famous-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be famous for",
+   "pos": "phr.",
+   "key": "be-famous-for",
+   "text": "be famous for.",
+   "ps": "bi fˈAməs fɔɹ .",
+   "file": "audio/w/be-famous-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be famous for",
+   "pos": "",
+   "key": "be-famous-for",
+   "text": "be famous for.",
+   "ps": "bi fˈAməs fɔɹ .",
+   "file": "audio/w/be-famous-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be far from",
+   "pos": "phr.",
+   "key": "be-far-from",
+   "text": "be far from.",
+   "ps": "bi fˈɑɹ fɹʌm .",
+   "file": "audio/w/be-far-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be far from",
+   "pos": "",
+   "key": "be-far-from",
+   "text": "be far from.",
+   "ps": "bi fˈɑɹ fɹʌm .",
+   "file": "audio/w/be-far-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be / feel proud of",
+   "pos": "phr.",
+   "key": "be-feel-proud-of~cdb03bf2",
+   "text": "be or feel proud of.",
+   "ps": "bi ɔɹ fˈil pɹˈWd ʌv .",
+   "file": "audio/w/be-feel-proud-of~cdb03bf2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be/feel proud of",
+   "pos": "",
+   "key": "be-feel-proud-of~3e08ef08",
+   "text": "be or feel proud of.",
+   "ps": "bi ɔɹ fˈil pɹˈWd ʌv .",
+   "file": "audio/w/be-feel-proud-of~3e08ef08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be filled with",
+   "pos": "phr.",
+   "key": "be-filled-with",
+   "text": "be filled with.",
+   "ps": "bi fˈɪld wɪð .",
+   "file": "audio/w/be-filled-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be filled with",
+   "pos": "",
+   "key": "be-filled-with",
+   "text": "be filled with.",
+   "ps": "bi fˈɪld wɪð .",
+   "file": "audio/w/be-filled-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be fitted with",
+   "pos": "phr.",
+   "key": "be-fitted-with",
+   "text": "be fitted with.",
+   "ps": "bi fˈɪTᵻd wɪð .",
+   "file": "audio/w/be-fitted-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be folded and cut with scissors",
+   "pos": "",
+   "key": "be-folded-and-cut-with-scissors",
+   "text": "be folded and cut with scissors.",
+   "ps": "bi fˈOldᵻd ænd kˈʌt wɪð sˈɪzəɹz .",
+   "file": "audio/w/be-folded-and-cut-with-scissors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be fond of",
+   "pos": "phr.",
+   "key": "be-fond-of",
+   "text": "be fond of.",
+   "ps": "bi fˈɑnd ʌv .",
+   "file": "audio/w/be-fond-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be fond of",
+   "pos": "",
+   "key": "be-fond-of",
+   "text": "be fond of.",
+   "ps": "bi fˈɑnd ʌv .",
+   "file": "audio/w/be-fond-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for",
+   "pos": "",
+   "key": "be-for",
+   "text": "be for.",
+   "ps": "bi fɔɹ .",
+   "file": "audio/w/be-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for",
+   "pos": "phr.",
+   "key": "be-for",
+   "text": "be for.",
+   "ps": "bi fɔɹ .",
+   "file": "audio/w/be-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for sb.",
+   "pos": "phr.",
+   "key": "be-for-sb~f2e14662",
+   "text": "be for somebody.",
+   "ps": "bi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-for-sb~f2e14662.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for sb.",
+   "pos": "",
+   "key": "be-for-sb~f2e14662",
+   "text": "be for somebody.",
+   "ps": "bi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-for-sb~f2e14662.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be for sb",
+   "pos": "phr.",
+   "key": "be-for-sb",
+   "text": "be for somebody.",
+   "ps": "bi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-for-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be free to do",
+   "pos": "phr.",
+   "key": "be-free-to-do",
+   "text": "be free to do.",
+   "ps": "bi fɹˈi tə dˈu .",
+   "file": "audio/w/be-free-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be friendly to",
+   "pos": "phr.",
+   "key": "be-friendly-to",
+   "text": "be friendly to.",
+   "ps": "bi fɹˈɛndli tu .",
+   "file": "audio/w/be-friendly-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be friends with",
+   "pos": "phr.",
+   "key": "be-friends-with",
+   "text": "be friends with.",
+   "ps": "bi fɹˈɛndz wɪð .",
+   "file": "audio/w/be-friends-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be friends with sb.",
+   "pos": "",
+   "key": "be-friends-with-sb~c0de6c26",
+   "text": "be friends with somebody.",
+   "ps": "bi fɹˈɛndz wɪð sˈʌmbədi .",
+   "file": "audio/w/be-friends-with-sb~c0de6c26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be from",
+   "pos": "phr.",
+   "key": "be-from",
+   "text": "be from.",
+   "ps": "bi fɹʌm .",
+   "file": "audio/w/be-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be from",
+   "pos": "",
+   "key": "be-from",
+   "text": "be from.",
+   "ps": "bi fɹʌm .",
+   "file": "audio/w/be-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be from / come from",
+   "pos": "",
+   "key": "be-from-come-from~53bdbba9",
+   "text": "be from or come from.",
+   "ps": "bi fɹʌm ɔɹ kˈʌm fɹʌm .",
+   "file": "audio/w/be-from-come-from~53bdbba9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be full of",
+   "pos": "phr.",
+   "key": "be-full-of",
+   "text": "be full of.",
+   "ps": "bi fˈʊl ʌv .",
+   "file": "audio/w/be-full-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be full of",
+   "pos": "",
+   "key": "be-full-of",
+   "text": "be full of.",
+   "ps": "bi fˈʊl ʌv .",
+   "file": "audio/w/be-full-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be full of challenges",
+   "pos": "",
+   "key": "be-full-of-challenges",
+   "text": "be full of challenges.",
+   "ps": "bi fˈʊl ʌv ʧˈælənʤᵻz .",
+   "file": "audio/w/be-full-of-challenges.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be full of energy",
+   "pos": "",
+   "key": "be-full-of-energy",
+   "text": "be full of energy.",
+   "ps": "bi fˈʊl ʌv ˈɛnəɹʤi .",
+   "file": "audio/w/be-full-of-energy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be/get busy doing",
+   "pos": "phr.",
+   "key": "be-get-busy-doing~87fb9f8f",
+   "text": "be or get busy doing.",
+   "ps": "bi ɔɹ ɡɛt bˈɪzi dˈuɪŋ .",
+   "file": "audio/w/be-get-busy-doing~87fb9f8f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be given sth.",
+   "pos": "phr.",
+   "key": "be-given-sth~704f6512",
+   "text": "be given something.",
+   "ps": "bi ɡˈɪvən sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-given-sth~704f6512.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be glad that ...",
+   "pos": "phr.",
+   "key": "be-glad-that~06c34acd",
+   "text": "be glad that.",
+   "ps": "bi ɡlˈæd ðˈæt .",
+   "file": "audio/w/be-glad-that~06c34acd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be glad to do",
+   "pos": "phr.",
+   "key": "be-glad-to-do",
+   "text": "be glad to do.",
+   "ps": "bi ɡlˈæd tə dˈu .",
+   "file": "audio/w/be-glad-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be glad to do",
+   "pos": "",
+   "key": "be-glad-to-do",
+   "text": "be glad to do.",
+   "ps": "bi ɡlˈæd tə dˈu .",
+   "file": "audio/w/be-glad-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be glad to do sth.",
+   "pos": "phr.",
+   "key": "be-glad-to-do-sth~69347b6d",
+   "text": "be glad to do something.",
+   "ps": "bi ɡlˈæd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-glad-to-do-sth~69347b6d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be glad to hear",
+   "pos": "phr.",
+   "key": "be-glad-to-hear",
+   "text": "be glad to hear.",
+   "ps": "bi ɡlˈæd tə hˈɪɹ .",
+   "file": "audio/w/be-glad-to-hear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be going to",
+   "pos": "phr.",
+   "key": "be-going-to",
+   "text": "be going to.",
+   "ps": "bi ɡˈOɪŋ tu .",
+   "file": "audio/w/be-going-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be going to",
+   "pos": "",
+   "key": "be-going-to",
+   "text": "be going to.",
+   "ps": "bi ɡˈOɪŋ tu .",
+   "file": "audio/w/be-going-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be going to do",
+   "pos": "phr.",
+   "key": "be-going-to-do",
+   "text": "be going to do.",
+   "ps": "bi ɡˈOɪŋ tə dˈu .",
+   "file": "audio/w/be-going-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be going to do",
+   "pos": "",
+   "key": "be-going-to-do",
+   "text": "be going to do.",
+   "ps": "bi ɡˈOɪŋ tə dˈu .",
+   "file": "audio/w/be-going-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be going to do sth.",
+   "pos": "phr.",
+   "key": "be-going-to-do-sth~e5f27429",
+   "text": "be going to do something.",
+   "ps": "bi ɡˈOɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-going-to-do-sth~e5f27429.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be gone",
+   "pos": "phr.",
+   "key": "be-gone",
+   "text": "be gone.",
+   "ps": "bi ɡˈɔn .",
+   "file": "audio/w/be-gone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at",
+   "pos": "phr.",
+   "key": "be-good-at",
+   "text": "be good at.",
+   "ps": "bi ɡˈʊd æt .",
+   "file": "audio/w/be-good-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at",
+   "pos": "",
+   "key": "be-good-at",
+   "text": "be good at.",
+   "ps": "bi ɡˈʊd æt .",
+   "file": "audio/w/be-good-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at doing",
+   "pos": "",
+   "key": "be-good-at-doing",
+   "text": "be good at doing.",
+   "ps": "bi ɡˈʊd æt dˈuɪŋ .",
+   "file": "audio/w/be-good-at-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at doing sth.",
+   "pos": "",
+   "key": "be-good-at-doing-sth~6d3993b2",
+   "text": "be good at doing something.",
+   "ps": "bi ɡˈʊd æt dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-good-at-doing-sth~6d3993b2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at doing sth.",
+   "pos": "phr.",
+   "key": "be-good-at-doing-sth~6d3993b2",
+   "text": "be good at doing something.",
+   "ps": "bi ɡˈʊd æt dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-good-at-doing-sth~6d3993b2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good for",
+   "pos": "phr.",
+   "key": "be-good-for",
+   "text": "be good for.",
+   "ps": "bi ɡˈʊd fɔɹ .",
+   "file": "audio/w/be-good-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good for",
+   "pos": "",
+   "key": "be-good-for",
+   "text": "be good for.",
+   "ps": "bi ɡˈʊd fɔɹ .",
+   "file": "audio/w/be-good-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good with",
+   "pos": "phr.",
+   "key": "be-good-with",
+   "text": "be good with.",
+   "ps": "bi ɡˈʊd wɪð .",
+   "file": "audio/w/be-good-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good with",
+   "pos": "",
+   "key": "be-good-with",
+   "text": "be good with.",
+   "ps": "bi ɡˈʊd wɪð .",
+   "file": "audio/w/be-good-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be grateful for",
+   "pos": "phr.",
+   "key": "be-grateful-for",
+   "text": "be grateful for.",
+   "ps": "bi ɡɹˈAtfᵊl fɔɹ .",
+   "file": "audio/w/be-grateful-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy for sb",
+   "pos": "phr.",
+   "key": "be-happy-for-sb",
+   "text": "be happy for somebody.",
+   "ps": "bi hˈæpi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-happy-for-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy for sb.",
+   "pos": "",
+   "key": "be-happy-for-sb~03b87710",
+   "text": "be happy for somebody.",
+   "ps": "bi hˈæpi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-happy-for-sb~03b87710.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy for sb.",
+   "pos": "phr.",
+   "key": "be-happy-for-sb~03b87710",
+   "text": "be happy for somebody.",
+   "ps": "bi hˈæpi fɔɹ sˈʌmbədi .",
+   "file": "audio/w/be-happy-for-sb~03b87710.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy to do",
+   "pos": "phr.",
+   "key": "be-happy-to-do",
+   "text": "be happy to do.",
+   "ps": "bi hˈæpi tə dˈu .",
+   "file": "audio/w/be-happy-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy to do sth",
+   "pos": "phr.",
+   "key": "be-happy-to-do-sth",
+   "text": "be happy to do something.",
+   "ps": "bi hˈæpi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-happy-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy with",
+   "pos": "phr.",
+   "key": "be-happy-with",
+   "text": "be happy with.",
+   "ps": "bi hˈæpi wɪð .",
+   "file": "audio/w/be-happy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be happy with",
+   "pos": "",
+   "key": "be-happy-with",
+   "text": "be happy with.",
+   "ps": "bi hˈæpi wɪð .",
+   "file": "audio/w/be-happy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on",
+   "pos": "phr.",
+   "key": "be-hard-on",
+   "text": "be hard on.",
+   "ps": "bi hˈɑɹd ˌɔn .",
+   "file": "audio/w/be-hard-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on",
+   "pos": "",
+   "key": "be-hard-on",
+   "text": "be hard on.",
+   "ps": "bi hˈɑɹd ˌɔn .",
+   "file": "audio/w/be-hard-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on oneself",
+   "pos": "phr.",
+   "key": "be-hard-on-oneself",
+   "text": "be hard on oneself.",
+   "ps": "bi hˈɑɹd ˌɔn wˌʌnsˈɛlf .",
+   "file": "audio/w/be-hard-on-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on oneself",
+   "pos": "",
+   "key": "be-hard-on-oneself",
+   "text": "be hard on oneself.",
+   "ps": "bi hˈɑɹd ˌɔn wˌʌnsˈɛlf .",
+   "file": "audio/w/be-hard-on-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on sb",
+   "pos": "",
+   "key": "be-hard-on-sb",
+   "text": "be hard on somebody.",
+   "ps": "bi hˈɑɹd ˌɔn sˈʌmbədi .",
+   "file": "audio/w/be-hard-on-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be hard on sb",
+   "pos": "phr.",
+   "key": "be-hard-on-sb",
+   "text": "be hard on somebody.",
+   "ps": "bi hˈɑɹd ˌɔn sˈʌmbədi .",
+   "file": "audio/w/be-hard-on-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be harmful to",
+   "pos": "phr.",
+   "key": "be-harmful-to",
+   "text": "be harmful to.",
+   "ps": "bi hˈɑɹmfᵊl tu .",
+   "file": "audio/w/be-harmful-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be harmful to",
+   "pos": "",
+   "key": "be-harmful-to",
+   "text": "be harmful to.",
+   "ps": "bi hˈɑɹmfᵊl tu .",
+   "file": "audio/w/be-harmful-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be heavy with",
+   "pos": "phr.",
+   "key": "be-heavy-with",
+   "text": "be heavy with.",
+   "ps": "bi hˈɛvi wɪð .",
+   "file": "audio/w/be-heavy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be heavy with",
+   "pos": "",
+   "key": "be-heavy-with",
+   "text": "be heavy with.",
+   "ps": "bi hˈɛvi wɪð .",
+   "file": "audio/w/be-heavy-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be held",
+   "pos": "",
+   "key": "be-held",
+   "text": "be held.",
+   "ps": "bi hˈɛld .",
+   "file": "audio/w/be-held.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be held",
+   "pos": "phr.",
+   "key": "be-held",
+   "text": "be held.",
+   "ps": "bi hˈɛld .",
+   "file": "audio/w/be-held.opus"
+  }
+ ]
+}
