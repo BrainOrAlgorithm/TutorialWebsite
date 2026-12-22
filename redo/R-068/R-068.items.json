@@ -1,0 +1,150 @@
+{
+ "id": "R-068",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "say yes to",
+   "pos": "phr.",
+   "key": "say-yes-to",
+   "text": "say yes to.",
+   "ps": "sˈA jˈɛs tu .",
+   "file": "audio/w/say-yes-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kitten",
+   "pos": "n.",
+   "key": "kitten",
+   "text": "kitten.",
+   "ps": "kˈɪtᵊn .",
+   "file": "audio/w/kitten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made of",
+   "pos": "",
+   "key": "be-made-of",
+   "text": "be made of.",
+   "ps": "bi mˈAd ʌv .",
+   "file": "audio/w/be-made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Qianfo Mountain",
+   "pos": "",
+   "key": "qianfo-mountain~8c9bb936",
+   "text": "Qianfo Mountain.",
+   "ps": "ʧjˌɛnfˈɔ mˈWntᵊn .",
+   "file": "audio/w/qianfo-mountain~8c9bb936.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are the Beijing kite, the Tianjin kite and the Weifang kite.",
+   "key": "dd742002",
+   "text": "They are the Beijing kite, the Tianjin kite and the Weifang kite.",
+   "file": "audio/s/R-068/dd742002.opus",
+   "ps": "ðˌA ɑɹ ðə bˌAʤˈɪŋ kˈIt , ðə tjˌɛnʤˈɪn kˈIt ænd ðə wˌAfˈɑŋ kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not all birds act in the same way toward artificial light.",
+   "key": "126d53d1",
+   "text": "Not all birds act in the same way toward artificial light.",
+   "file": "audio/s/R-068/126d53d1.opus",
+   "ps": "nˌɑt ˈɔl bˈɜɹdz ˈækt ɪn ðə sˈAm wˈA tˈɔɹd ˌɑɹTəfˈɪʃᵊl lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whether it's listening to music, drawing pictures or playing video games, hobbies are perfect for relaxing your mind.",
+   "key": "043d10f5",
+   "text": "Whether it's listening to music, drawing pictures or playing video games, hobbies are perfect for relaxing your mind.",
+   "file": "audio/s/R-068/043d10f5.opus",
+   "ps": "wˈɛðəɹ ɪts lˈɪsənɪŋ tə mjˈuzɪk , dɹˈɔɪŋ pˈɪkʧəɹz ɔɹ plˈAɪŋ vˈɪdiO ɡˈAmz , hˈɑbiz ɑɹ pˈɜɹfəkt fɔɹ ɹəlˈæksɪŋ jʊɹ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They take photos to remember the trip.",
+   "key": "e4bbf943",
+   "text": "They take photos to remember the trip.",
+   "file": "audio/s/R-068/e4bbf943.opus",
+   "ps": "ðˌA tˈAk fˈOTˌOz tə ɹəmˈɛmbəɹ ðə tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: I agree. The athletes trained hard and showed great team spirit.",
+   "key": "76b26df5",
+   "text": "B: I agree. The athletes trained hard and showed great team spirit.",
+   "file": "audio/s/R-068/76b26df5.opus",
+   "ps": "bˈi : ˌI əɡɹˈi . ði ˈæθlˌits tɹˈAnd hˈɑɹd ænd ʃˈOd ɡɹˈAt tˈim spˈɪɹət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He has never eaten food like this before.",
+   "key": "f6c27491",
+   "text": "He has never eaten food like this before.",
+   "file": "audio/s/R-068/f6c27491.opus",
+   "ps": "hˌi hæz nˈɛvəɹ ˈitᵊn fˈud lˈIk ðɪs bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some recent photos of our school play.",
+   "key": "508686aa",
+   "text": "Here are some recent photos of our school play.",
+   "file": "audio/s/R-068/508686aa.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm ɹˈisᵊnt fˈOTˌOz ʌv ˌWəɹ skˈul plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My second photo was better than the first one.",
+   "key": "18c6eefa",
+   "text": "My second photo was better than the first one.",
+   "file": "audio/s/R-068/18c6eefa.opus",
+   "ps": "mˌI sˈɛkənd fˈOTˌO wʌz bˈɛTəɹ ðən ðə fˈɜɹst wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "yoghurt",
+   "key": "8ff681e7",
+   "text": "yoghurt.",
+   "file": "audio/s/R-068/8ff681e7.opus",
+   "ps": "jˈOɡəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“I washed them,” says Mum.",
+   "key": "c8e7bb2b",
+   "text": "“I washed them,” says Mum.",
+   "file": "audio/s/R-068/c8e7bb2b.opus",
+   "ps": "“ ˌI wˈɔʃt ðˌɛm , ” sˈɛz mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So he put tea leaves into small silk bags instead.",
+   "key": "451c5528",
+   "text": "So he put tea leaves into small silk bags instead.",
+   "file": "audio/s/R-068/451c5528.opus",
+   "ps": "sˌO hi pˌʊt tˈi lˈivz ˈɪntu smˈɔl sˈɪlk bˈæɡz ɪnstˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Khoomei has also reached wider audiences through films and television programs.",
+   "key": "8b7f962e",
+   "text": "Khoomei has also reached wider audiences through films and television programs.",
+   "file": "audio/s/R-068/8b7f962e.opus",
+   "ps": "hˈumA hæz ˈɔlsO ɹˈiʧt wˈIdəɹ ˈɔdiənsᵻz θɹu fˈɪlmz ænd tˈɛləvˌɪʒən pɹˈOɡɹˌæmz ."
+  }
+ ]
+}
