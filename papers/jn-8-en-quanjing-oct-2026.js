@@ -27,7 +27,7 @@ window.JINAN_PAPERS.push({
       "visualId": "en8-qj-oct-readA",
       "passage": [
         "【Tea Garden Draws Tourists】The mountain village of Wugongling, in China's Anhui Province, has become a tourist attraction because of its stepped tea garden. Starting in the 1960s, the villagers spent 13 years building steps on the mountainside so they could grow tea plants there. The village was once poor but now interests lots of tourists. The garden has a viewing platform (观赏台), walkways and a visitor center.",
-        "【A Worker Wanted for Antarctic Post Office】The planet's most faraway post office, Port Lockroy in Antarctica, needs people to work there for five months. Tasks would include running the gift shop and counting penguins living there. There is no running water, and it is very cold all the time. The wind is often strong, and in winter, the sun doesn't come out for many weeks. Though life there is not easy, Laurenm Elliot, who worked there in 2019, described it as \"the most magical place in the world\". He said he was happy to work there.",
+        "【A Worker Wanted for Antarctic Post Office】The planet's most faraway post office, Port Lockroy in Antarctica, needs people to work there for five months. Tasks would include running the gift shop and counting penguins living there. There is no running water, and it is very cold all the time. The wind is often strong, and in winter, the sun doesn't come out for many weeks. Though life there is not easy, Lauren Elliot, who worked there in 2019, described it as \"the most magical place in the world\". He said he was happy to work there.",
         "【____________】A wildflower that was thought to be extinct (灭绝的) has been found, 40 years after it was last seen. It was thought to have died out after forests were cut down and made into farmland. However, scientists in the Centinela area in Ecuador (厄瓜多尔) found the flower again and are now working to protect the species."
       ],
       "handout": {
@@ -120,13 +120,13 @@ window.JINAN_PAPERS.push({
           "num": 23,
           "stem": "From the second piece of news, we can know that __________.",
           "options": [
-            "A. Laurenm Elliot had bad working experiences there",
+            "A. Lauren Elliot had bad working experiences there",
             "B. the living condition there is difficult",
             "C. workers must stay there for at least a full year",
             "D. many people want to get the job"
           ],
           "answer": "B",
-          "analysis": "**① 读题**：细节理解题。范围是第二则新闻（南极邮局），需要逐项与原文核对。\n**② 定位**：第二则第 3–4 句：\"There is no running water, and it is very cold all the time. The wind is often strong, and in winter, the sun doesn't come out for many weeks.\" 第 5 句：\"Though life there is not easy, Laurenm Elliot ... described it as 'the most magical place in the world'.\"\n**③ 推理**：没有自来水 + 一直很冷 + 常刮大风 + 冬天好几周见不到太阳 → 原文自己总结为 life there is not easy（那里的生活不容易）= B the living condition there is difficult（那里的生活条件很艰苦）。\n**④ 排除**：A——Laurenm Elliot 称那里是“世界上最神奇的地方”，还说 \"he was happy to work there\"，与“糟糕的工作经历”相反；C——原文第 1 句是 \"needs people to work there for five months\"（工作五个月），不是至少一整年，数字错误；D——文中没有提到有多少人想要这份工作，无中生有。\n**结论**：南极邮局的生活条件艰苦。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。范围是第二则新闻（南极邮局），需要逐项与原文核对。\n**② 定位**：第二则第 3–4 句：\"There is no running water, and it is very cold all the time. The wind is often strong, and in winter, the sun doesn't come out for many weeks.\" 第 5 句：\"Though life there is not easy, Lauren Elliot ... described it as 'the most magical place in the world'.\"\n**③ 推理**：没有自来水 + 一直很冷 + 常刮大风 + 冬天好几周见不到太阳 → 原文自己总结为 life there is not easy（那里的生活不容易）= B the living condition there is difficult（那里的生活条件很艰苦）。\n**④ 排除**：A——Lauren Elliot 称那里是“世界上最神奇的地方”，还说 \"he was happy to work there\"，与“糟糕的工作经历”相反；C——原文第 1 句是 \"needs people to work there for five months\"（工作五个月），不是至少一整年，数字错误；D——文中没有提到有多少人想要这份工作，无中生有。\n**结论**：南极邮局的生活条件艰苦。官方答案：B。",
           "knowledgePoint": "细节理解 · 归纳工作地的生活条件",
           "handout": {
             "core": "把几个具体细节（无自来水、严寒、大风、极夜）归纳为 life there is not easy。",
@@ -139,7 +139,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "从第二则新闻中，我们可以知道__________。",
           "optionsZh": {
-            "A": "Laurenm Elliot 在那里有过糟糕的工作经历",
+            "A": "Lauren Elliot 在那里有过糟糕的工作经历",
             "B": "那里的生活条件很艰苦",
             "C": "工作人员必须在那里待至少整整一年",
             "D": "很多人想得到这份工作"
@@ -498,8 +498,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Though life there is not easy, Laurenm Elliot, who worked there in 2019, described it as \"the most magical place in the world\".",
-          "zh": "虽然那里的生活并不轻松，但 2019 年在那里工作过的 Laurenm Elliot 却把它形容为“世界上最神奇的地方”。",
+          "en": "Though life there is not easy, Lauren Elliot, who worked there in 2019, described it as \"the most magical place in the world\".",
+          "zh": "虽然那里的生活并不轻松，但 2019 年在那里工作过的 Lauren Elliot 却把它形容为“世界上最神奇的地方”。",
           "words": [
             {
               "w": "though",
@@ -526,7 +526,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "定语从句·who",
               "part": "who worked there in 2019",
-              "note": "who 引导定语从句，修饰人名 Laurenm Elliot，说明他是“2019 年在那里工作过的”人；用逗号隔开，是补充说明。"
+              "note": "who 引导定语从句，修饰人名 Lauren Elliot，说明这个人是“2019 年在那里工作过的”人；用逗号隔开，是补充说明。"
             },
             {
               "g": "最高级·in 表范围",

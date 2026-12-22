@@ -3004,7 +3004,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "January 20, 2025, a Chinese tech company named DeepSeek made a new AI called DeepSeek-R1. This smart program can solve math problems, write code (代码), and answer questions like top models such as OpenAI's GPT-4, but it costs much less to build. The team spent only $5.58 million (1/70 of OpenAI's cost) and used 2,048 computer chips (芯片) for two months. This shows that good ideas can beat big money.",
         "DeepSeek-R1 learns by trying many times and getting better, like how students practice maths. Other AIs need lots of prepared examples, but R1 <b><u>improves by itself</u></b>. For example, in a global math test, it got 79.8% right, slightly higher than OpenAI's model (模型). A simple version of R1 can even run on low-cost computers, helping schools and small companies.",
-        "DeepSeek-R1 is free to use and change. On its first day online, over 19,000 programmers worldwide started projects to study it. A German scientist said experiments (实验) with R1 cost 10 instead of 300 with other AIs. Even Meta (a famous U.S. tech company) top scientist said, \"This kind of free AI could change the world.\"",
+        "DeepSeek-R1 is free to use and change. On its first day online, over 19,000 programmers worldwide started projects to study it. A German scientist said experiments (实验) with R1 cost $10 instead of $300 with other AIs. Even Meta (a famous U.S. tech company) top scientist said, \"This kind of free AI could change the world.\"",
         "US tech companies are worried. Meta plans to spend over $65 billion on AI research. Experts say China is catching up fast. A report in <i>Nature</i> magazine called R1 a \"big step forward\", proving that smart ideas beat expensive tools.",
         "As a DeepSeek engineer said, \"We want AI to be a friend, not something only rich people can use.\" With R1, China shows the world that great things come from new ideas and hard work, not just money."
       ],
@@ -3451,8 +3451,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A German scientist said experiments (实验) with R1 cost 10 instead of 300 with other AIs.",
-          "zh": "一位德国科学家说，用 R1 做实验花 10（美元），而不是用其他 AI 时的 300（美元）。",
+          "en": "A German scientist said experiments (实验) with R1 cost $10 instead of $300 with other AIs.",
+          "zh": "一位德国科学家说，用 R1 做实验花 10 美元，而用其他 AI 要花 300 美元。",
           "words": [
             {
               "w": "German",

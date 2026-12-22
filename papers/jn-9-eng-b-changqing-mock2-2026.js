@@ -2598,7 +2598,7 @@ window.JINAN_PAPERS.push({
       "title": "III. 阅读理解 · 七选五（倒走的神奇益处）",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
-      "passage": "**阅读七选五**\n\nIs there a way to quickly recall information just before taking an exam? ____41____ Scientist from the university of Rochampton in the UK said this activity can help people improve their short-term memory.\n\nResearchers asked 114 volunteers to watch a video. After watching the video, the volunteers were divided into three groups. ____42____ The second group walked 10 meters backwards. The third group stood in one place. All the groups were then asked 20 questions about what they saw in the video. The scientists found that the backward-walking group got two more answers correct on average(平均) than the other two groups.\n\nThis suggests that the link between the concepts of time and space is important on how our minds form memories. \"Time is really expressed through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail. When you walk backward, you see things from a different angle. ____43____\n\nAnd walking backward is also good for the rest of our body. ____44____ This can help us improve our fitness, according to New Scientist. Walking backward uses more energy in a short time and burns more calories(卡路里).\n\n____45____ It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US. Walking backward also keeps our spines strong, which can help to ease pain in the lower back. This might be why many old people like walking backward.",
+      "passage": "**阅读七选五**\n\nIs there a way to quickly recall information just before taking an exam? ____41____ Scientist from the university of Roehampton in the UK said this activity can help people improve their short-term memory.\n\nResearchers asked 114 volunteers to watch a video. After watching the video, the volunteers were divided into three groups. ____42____ The second group walked 10 meters backwards. The third group stood in one place. All the groups were then asked 20 questions about what they saw in the video. The scientists found that the backward-walking group got two more answers correct on average(平均) than the other two groups.\n\nThis suggests that the link between the concepts of time and space is important on how our minds form memories. \"Time is really expressed through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail. When you walk backward, you see things from a different angle. ____43____\n\nAnd walking backward is also good for the rest of our body. ____44____ This can help us improve our fitness, according to New Scientist. Walking backward uses more energy in a short time and burns more calories(卡路里).\n\n____45____ It could be helpful for people who often have pain in their knees, according to researchers from the University of Oregon in the US. Walking backward also keeps our spines strong, which can help to ease pain in the lower back. This might be why many old people like walking backward.",
       "sharedOptions": [
         {
           "key": "A",
@@ -2657,7 +2657,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Scientist from the university of Rochampton in the UK said this activity can help people improve their short-term memory.",
+          "en": "Scientist from the university of Roehampton in the UK said this activity can help people improve their short-term memory.",
           "zh": "英国罗汉普顿大学的科学家表示，这项活动可以帮助人们提升短期记忆力。",
           "words": [
             {
@@ -2819,7 +2819,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It could be helpful for people who often have pain in their knees, according to researchers from the University of Orgeon in the US.",
+          "en": "It could be helpful for people who often have pain in their knees, according to researchers from the University of Oregon in the US.",
           "zh": "美国俄勒冈大学的研究人员称，这可能对经常膝盖疼痛的人有帮助。",
           "words": []
         },
