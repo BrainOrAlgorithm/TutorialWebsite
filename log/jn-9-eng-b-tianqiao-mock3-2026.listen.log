@@ -1,0 +1,11 @@
+jn-9-eng-b-tianqiao-mock3-2026: 224 clips, 218 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-9-eng-b-tianqiao-mock3-2026: clips 224 first 218 other seed 1 left 6
+LEFT s ff528560 | Many people asked the blogger's father for the link to buy it, and it has become such a matchless object. | Many people ask the blogger's father for the link to buy it, and it has become such a matchless object. / Many people ask the blogger's father for the link to buy it, and it has become such a matchless object. | 0.014 []
+LEFT s e88495fb | Linda: Sure. It's 58 Chang'an Road. | Linda Schor, it's 58 Chang'an Road. / Linda Schur. It's 58 Chang'an Road. | 0.038 []
+LEFT s 308c4f0e | Linda: It's six two five four, nine nine five seven. | Linda, it's 6254-9957. / Linda, it's 6254-9957. | 0.353 []
+LEFT s b86c8bf5 | My classmates watched the game on TV together. | My classmates watch the game on TV together. / My classmates watch the game on TV together. | 0.031 []
+LEFT s 79f7e196 | We will make zongzi. | We will make Zonza. / We will make Zunza. | 0.231 []
+LEFT s 4c9c5d25 | We'll make zongzi together. | We'll make Zonesa together. / We'll make zunze together. | 0.167 []
