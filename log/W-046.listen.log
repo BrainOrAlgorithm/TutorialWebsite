@@ -1,0 +1,9 @@
+W-046: 143 clips, 139 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN W-046: clips 143 first 139 other seed 2 left 4
+LEFT w oriole | oriole. | Next word, Oreol. / Next word, oriel. | 0.2 []
+LEFT w oversee | oversee. | Next word. / Next word. | 1.0 ['length']
+LEFT w p-e~caebd444 | P.E. | Next word, PE. / Next word. P | 0.0 []
+LEFT w p-e-class~944c1cf4 | P.E. class. | Next word, P class. / Next word, PE class. | 0.0 []
