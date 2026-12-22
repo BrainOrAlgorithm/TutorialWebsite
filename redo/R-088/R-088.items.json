@@ -1,0 +1,143 @@
+{
+ "id": "R-088",
+ "unknown": [
+  "le=lə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "zongzi",
+   "pos": "n.",
+   "key": "zongzi",
+   "text": "zongzi.",
+   "ps": "dzˌʊŋdzˈə .",
+   "file": "audio/w/zongzi.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go for",
+   "pos": "phr.",
+   "key": "go-for",
+   "text": "go for.",
+   "ps": "ɡˈO fɔɹ .",
+   "file": "audio/w/go-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "written",
+   "pos": "adj.",
+   "key": "written",
+   "text": "written.",
+   "ps": "ɹˈɪtᵊn .",
+   "file": "audio/w/written.opus"
+  },
+  {
+   "kind": "w",
+   "w": "than before",
+   "pos": "phr.",
+   "key": "than-before",
+   "text": "than before.",
+   "ps": "ðən bəfˈɔɹ .",
+   "file": "audio/w/than-before.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bella didn't want to do that because she also had much schoolwork to do.",
+   "key": "941b00e0",
+   "text": "Bella didn't want to do that because she also had much schoolwork to do.",
+   "file": "audio/s/R-088/941b00e0.opus",
+   "ps": "bˈɛlə dˈɪdᵊnt wˈɑnt tə dˈu ðˈæt bəkˈʌz ʃi ˈɔlsO hæd mˈʌʧ skˈulwˌɜɹk tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
+   "key": "a3c83a30",
+   "text": "Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
+   "file": "audio/s/R-088/a3c83a30.opus",
+   "ps": "nˈɛkst tˈIm ju pˈɪk ˌʌp jʊɹ bˈʊk , ju wɪl fˈil wˈɔɹm ænd ʤˈYfəl wɪð jʊɹ ˈOn dˌiˌIwˈI bˈʊkmˌɑɹk bəsˈId ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will take some time and practice to become a smart AI user, but that effort will serve you better than just sitting in an \"AI-powered study room\".",
+   "key": "c2286749",
+   "text": "It will take some time and practice to become a smart AI user, but that effort will serve you better than just sitting in an \"AI powered study room\".",
+   "file": "audio/s/R-088/c2286749.opus",
+   "ps": "ˌɪt wɪl tˈAk sˌʌm tˈIm ænd pɹˈæktəs tə bəkˈʌm ɐ smˈɑɹt ˈAˌI jˈuzəɹ , bˌʌt ðˈæt ˈɛfəɹt wɪl sˈɜɹv ju bˈɛTəɹ ðən ʤˈʌst sˈɪTɪŋ ɪn ɐn “ ˈAˌI pˈWəɹd stˈʌdi ɹˈum ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is this shirt made of cotton?",
+   "key": "b17ac3c9",
+   "text": "Is this shirt made of cotton?",
+   "file": "audio/s/R-088/b17ac3c9.opus",
+   "ps": "ˌɪz ðɪs ʃˈɜɹt mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ai Bao hands out drinking water and snacks, while Xiao Gai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places.",
+   "key": "e14a464c",
+   "text": "Ai Bao hands out drinking water and snacks, while Xiao Gai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places.",
+   "file": "audio/s/R-088/e14a464c.opus",
+   "ps": "ˈI bˈW hˈændz ˈWt dɹˈɪŋkɪŋ wˈɔTəɹ ænd snˈæks , wˌIl ʃjˈW ɡˈI sˈɜɹvz æz ɐ ɡˈId , ˈænsəɹɪŋ kwˈɛsʧᵊnz əbˈWt ðə pˈɑɹk , tˈɛlɪŋ vˈɪzəTəɹz wˌɛɹ tə tˈAk ɡˈʊd fˈOTˌOz , ænd ɹˌɛkəmˈɛndɪŋ fˈʌn plˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I usually take a family photo.",
+   "key": "1aa841a5",
+   "text": "I usually take a family photo.",
+   "file": "audio/s/R-088/1aa841a5.opus",
+   "ps": "ˌI jˈuʒəwəli tˈAk ɐ fˈæmᵊli fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I found an old photo between two pages.",
+   "key": "00bd593a",
+   "text": "I found an old photo between two pages.",
+   "file": "audio/s/R-088/00bd593a.opus",
+   "ps": "ˌI fˈWnd ɐn ˈOld fˈOTˌO bətwˈin tˈu pˈAʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, she was painting with a drawing program.",
+   "key": "606b17c4",
+   "text": "In fact, she was painting with a drawing program.",
+   "file": "audio/s/R-088/606b17c4.opus",
+   "ps": "ɪn fˈækt , ʃi wʌz pˈAntɪŋ wɪð ɐ dɹˈɔɪŋ pɹˈOɡɹˌæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "laptop",
+   "key": "5b9dcc2d",
+   "text": "laptop.",
+   "file": "audio/s/R-088/5b9dcc2d.opus",
+   "ps": "lˈæptˌɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, I ended up asking, “nǐ miàn bāo le ma?”",
+   "key": "41c2549a",
+   "text": "However, I ended up asking, “nǐ miàn bāo le ma?”.",
+   "file": "audio/s/R-088/41c2549a.opus",
+   "ps": "hWˈɛvəɹ , ˌI ˈɛndᵻd ˌʌp ˈæskɪŋ , “ nˈi mjˈɛn bˈW lə mˈɑ ? ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I supposed that he had already gone home.",
+   "key": "d1895f3a",
+   "text": "I supposed that he had already gone home.",
+   "file": "audio/s/R-088/d1895f3a.opus",
+   "ps": "ˌI səpˈOzd ðæt hi hæd ˌɔlɹˈɛdi ɡɔn hˈOm ."
+  }
+ ]
+}
