@@ -1,0 +1,8 @@
+W-016: 152 clips, 148 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-016: clips 152 first 148 other seed 1 left 3
+LEFT w crowd-into | crowd into. | Next word. Crowd in two. / Next word, Crowden II. | 0.0 []
+LEFT w d-like-to-do-would-like-to-do~413fd6ff | 'd like to do, would like to do. | Next word, like to do would like to do. / Next word, like to do what like to do. | 0.056 []
+LEFT w dandelion | dandelion. | Next word, dandelion. / Next Word Dandlion | 0.0 []
