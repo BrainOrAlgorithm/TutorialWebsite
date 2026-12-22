@@ -3459,6 +3459,44 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "play basketball well 篮球打得好"
             ]
+          },
+          "stemZh": "我能把篮球打得______ (good)。",
+          "sit": {
+            "fill": "well",
+            "en": "I can play basketball well.",
+            "zh": "我能把篮球打得很好。",
+            "ask": "空格前面的 I can play basketball（我能打篮球）已经是一句完整的话，空格要说的是打得怎么样。\n提示词 good 是“好的”，用来说一个人或一样东西好，比如 a good player（一名好球员）。\n这里说的是 play（打）这个动作做得好，要用 well（好地）。good 变成 well，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，说的是说话的人自己。"
+              ],
+              [
+                "can play basketball",
+                "能把篮球打得",
+                "can 是“能、会”，后面的动词用原形，所以是 play。play basketball 是“打篮球”，球类名称前面不加 the。"
+              ],
+              [
+                "well",
+                "很好",
+                "well 是“好地”，放在动作后面，说这件事做得好。"
+              ]
+            ],
+            "e": "不要填 good，也不要写成 goodly。good 说人或东西好，说动作做得好要用 well。",
+            "k": "动词 + well：某件事做得好",
+            "w": [
+              [
+                "well",
+                "adv.",
+                "好地"
+              ],
+              [
+                "play basketball",
+                "phr.",
+                "打篮球"
+              ]
+            ]
           }
         },
         {
@@ -3478,7 +3516,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "favorite sport 最喜欢的运动"
             ]
-          }
+          },
+          "stemZh": "______ (she) 最喜欢的运动是篮球。"
         },
         {
           "id": "63",
@@ -3496,7 +3535,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "on the wall 在墙上"
             ]
-          }
+          },
+          "stemZh": "看！墙上有______画。"
         },
         {
           "id": "64",
@@ -3515,7 +3555,8 @@ window.JINAN_PAPERS.push({
               "live in 居住在……",
               "with one's parents 和父母一起"
             ]
-          }
+          },
+          "stemZh": "Emma 和她的父母一起住______中国。"
         },
         {
           "id": "65",
@@ -3534,7 +3575,8 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 想要做某事",
               "on the farm 在农场上"
             ]
-          }
+          },
+          "stemZh": "我想要______ (see) 农场上的动物。"
         },
         {
           "id": "66",
@@ -3553,7 +3595,8 @@ window.JINAN_PAPERS.push({
               "tall building 高楼",
               "in the city 在城市里"
             ]
-          }
+          },
+          "stemZh": "这座城市里______ (be) 许多高楼。"
         },
         {
           "id": "67",
@@ -3572,7 +3615,8 @@ window.JINAN_PAPERS.push({
               "often adv. 经常",
               "in summer 在夏天"
             ]
-          }
+          },
+          "stemZh": "夏天，Jim 经常和他的父母一起______ (swim)。"
         },
         {
           "id": "68",
@@ -3589,6 +3633,49 @@ window.JINAN_PAPERS.push({
             "trap": "牢记“辅音 + y 才变 i 加 es”，key 前面是元音字母 e，绝不可写成 keies！",
             "vocab": [
               "key n. 钥匙；关键"
+            ]
+          },
+          "stemZh": "—我的______ (key) 在哪里？—它们在你的包里。",
+          "sit": {
+            "fill": "keys",
+            "en": "—Where are my keys? —They are in your bag.",
+            "zh": "—我的钥匙在哪里？—它们在你的包里。",
+            "ask": "空格前面是 my（我的），后面要接东西的名字。提示词 key 是“钥匙”，意思正好。\n前面用的是 are，回答用的是 They（它们），说明钥匙不止一把。\n不止一把，key 后面要加 s，写成 keys。",
+            "parts": [
+              [
+                "Where are",
+                "在哪里",
+                "Where 是“在哪里”，问地方。后面说的东西不止一个，所以用 are，不用 is。"
+              ],
+              [
+                "my",
+                "我的",
+                "my（我的）后面接东西的名字。"
+              ],
+              [
+                "keys",
+                "钥匙",
+                "key 是“钥匙”，不止一把，后面加 s。key 的 y 前面是 e，直接加 s，不用变成 ies。"
+              ],
+              [
+                "They are",
+                "它们",
+                "They（它们）指上一句的 my keys（我的钥匙）。"
+              ],
+              [
+                "in your bag",
+                "在你的包里",
+                "in 是“在……里面”。A 说 my（我的），B 回答时换成 your（你的）。"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 key；把 y 变成 ies，写成 kies。",
+            "k": "are / They 说明不止一个，名词要加 s",
+            "w": [
+              [
+                "key",
+                "n.",
+                "钥匙"
+              ]
             ]
           }
         },
@@ -3608,7 +3695,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "like doing sth. 喜欢做某事"
             ]
-          }
+          },
+          "stemZh": "这些书是我______ (sister)。她非常喜欢阅读。"
         },
         {
           "id": "70",
@@ -3627,7 +3715,8 @@ window.JINAN_PAPERS.push({
               "Mapo tofu 麻婆豆腐",
               "delicious adj. 美味的"
             ]
-          }
+          },
+          "stemZh": "一些人不喜欢吃麻婆豆腐，______我认为它很美味。"
         }
       ]
     },

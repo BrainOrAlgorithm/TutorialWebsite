@@ -3818,7 +3818,8 @@ window.JINAN_PAPERS.push({
               "art teacher 美术老师",
               "in the future 在将来"
             ]
-          }
+          },
+          "stemZh": "Sally 将来想当一名美术老师。"
         },
         {
           "id": "67",
@@ -3840,7 +3841,8 @@ window.JINAN_PAPERS.push({
               "sheep n. 绵羊（复数仍为 sheep）",
               "on the farm 在农场上"
             ]
-          }
+          },
+          "stemZh": "农场上有许多绵羊。"
         },
         {
           "id": "68",
@@ -3861,7 +3863,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in the same class 在同一个班"
             ]
-          }
+          },
+          "stemZh": "Bob 和我在同一个班。"
         },
         {
           "id": "69",
@@ -3884,7 +3887,8 @@ window.JINAN_PAPERS.push({
               "in the morning 在上午；在早上",
               "begin v. 开始"
             ]
-          }
+          },
+          "stemZh": "我的学校早上 8:00 开始上课。"
         },
         {
           "id": "70",
@@ -3908,7 +3912,8 @@ window.JINAN_PAPERS.push({
               "on the second floor 在二楼",
               "music room 音乐教室"
             ]
-          }
+          },
+          "stemZh": "音乐教室在二楼。"
         }
       ]
     },
@@ -3941,7 +3946,8 @@ window.JINAN_PAPERS.push({
               "stay in 停留在……",
               "book club 读书社团"
             ]
-          }
+          },
+          "stemZh": "弗兰克一家在______待 2.5 个小时。"
         },
         {
           "id": "72",
@@ -3962,7 +3968,8 @@ window.JINAN_PAPERS.push({
               "spend money on sth. 在某物上花钱",
               "a bowl of noodles 一碗面条"
             ]
-          }
+          },
+          "stemZh": "弗兰克一家在午餐上一共花______元。"
         },
         {
           "id": "73",
@@ -3983,7 +3990,8 @@ window.JINAN_PAPERS.push({
               "go boating 去划船",
               "take photos 拍照"
             ]
-          }
+          },
+          "stemZh": "弗兰克在公园里划船，还______。"
         },
         {
           "id": "74",
@@ -4011,7 +4019,8 @@ window.JINAN_PAPERS.push({
               "get back home 回到家",
               "by bus 乘公交车"
             ]
-          }
+          },
+          "stemZh": "弗兰克大约在______回到家。"
         },
         {
           "id": "75",
@@ -4031,7 +4040,8 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝",
               "the whole family 全家人"
             ]
-          }
+          },
+          "stemZh": "弗兰克非常喜欢家庭出游日，因为它对他来说是______的。"
         }
       ],
       "translation": [

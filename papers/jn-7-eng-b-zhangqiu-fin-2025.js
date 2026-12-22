@@ -3311,7 +3311,8 @@ window.JINAN_PAPERS.push({
               "respect v. 尊重",
               "local custom 当地风俗"
             ]
-          }
+          },
+          "stemZh": "我们去别的地方时，应该______ (尊重) 当地的习俗。"
         },
         {
           "id": "38",
@@ -3329,7 +3330,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "swimmer n. 游泳者"
             ]
-          }
+          },
+          "stemZh": "大象非常喜欢在水里玩。它们是很棒的______ (游泳者)。"
         },
         {
           "id": "39",
@@ -3348,7 +3350,8 @@ window.JINAN_PAPERS.push({
               "balanced adj. 均衡的",
               "diet n. 饮食"
             ]
-          }
+          },
+          "stemZh": "为了保持健康，我们应该有______ (均衡的) 饮食。"
         },
         {
           "id": "40",
@@ -3367,7 +3370,8 @@ window.JINAN_PAPERS.push({
               "brightly adv. 明亮地",
               "light v. 照亮"
             ]
-          }
+          },
+          "stemZh": "天很黑，但是月亮______ (明亮地) 照亮道路。"
         },
         {
           "id": "41",
@@ -3387,7 +3391,8 @@ window.JINAN_PAPERS.push({
               "among prep. 在……之中",
               "common adj. 常见的；普遍的"
             ]
-          }
+          },
+          "stemZh": "我认为在年轻人______ (在……之中)，一些不好的饮食习惯很常见。"
         },
         {
           "id": "42",
@@ -3405,7 +3410,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
-          }
+          },
+          "stemZh": "我爸爸鼓励我每天______ (exercise)。"
         },
         {
           "id": "43",
@@ -3424,7 +3430,8 @@ window.JINAN_PAPERS.push({
               "be late for 迟到",
               "unhappy adj. 不高兴的"
             ]
-          }
+          },
+          "stemZh": "我上学迟到了，这让我的老师______ (happy)。"
         },
         {
           "id": "44",
@@ -3443,7 +3450,8 @@ window.JINAN_PAPERS.push({
               "shopping mall 购物中心",
               "at the moment 此刻"
             ]
-          }
+          },
+          "stemZh": "现在是下午三点。Sandy 在新的购物中心______ (shop)。"
         },
         {
           "id": "45",
@@ -3462,7 +3470,8 @@ window.JINAN_PAPERS.push({
               "thought n. 想法；思想（复数 thoughts）",
               "twin n. 双胞胎之一"
             ]
-          }
+          },
+          "stemZh": "Tina 和 Tara 是双胞胎，但是她们的______ (think) 相当不同。"
         },
         {
           "id": "46",
@@ -3480,7 +3489,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "leave sth. + 地点 把某物忘在某处（过去式 left）"
             ]
-          }
+          },
+          "stemZh": "今天早上，Green 先生把他的钥匙______ (leave) 在车里。他经常这样做。"
         },
         {
           "id": "47",
@@ -3498,7 +3508,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "enjoy oneself 玩得开心；过得愉快"
             ]
-          }
+          },
+          "stemZh": "Steven 昨晚去了他朋友的生日聚会，在那里______ (he) 玩得很开心。"
         }
       ]
     },

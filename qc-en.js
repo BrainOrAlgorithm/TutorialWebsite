@@ -308,16 +308,16 @@
   }
   // 一道题的依据用到哪几句（序号）
   const used = (sec, q) => { const I = index(sec); if (q.enx) { const b = blank(sec, q); return [...new Set([b && b.s, ...(q.enx.m || []).flatMap((x) => [I.all[x[2] - 1], /^\d+\|/.test(x[0]) ? I.all[parseInt(x[0], 10) - 1] : null])])].filter(Boolean).map((x) => I.list.indexOf(x)); } const ix = I, e = evidence(sec, q).cards.flatMap((c) => c.ss), b = blank(sec, q); if (b && !e.includes(b.s)) e.push(b.s); return e.map((x) => ix.list.indexOf(x)); };
-  // 看图写句子、汉译英：q.sit = { see 图里有什么, ask 从对话想到什么, zh 整句中文, parts:[[英文块, 中文, 为什么这样写]], also:[[别的写法, 说明]], e 易错, k 考点, w:[[词, 词性, 中文]] }
+  // 看图写句子、汉译英、单句填词：q.sit = { fill 填进去的词（只有填词的题有）, see 图里有什么, ask 从对话想到什么, zh 整句中文, parts:[[英文块, 中文, 为什么这样写]], also:[[别的写法, 说明]], e 易错, k 考点, w:[[词, 词性, 中文]] }
   function sit(q, H, mine) {
     const d = q.sit, T = (x) => H.rich(String(x || "").replace(/([A-Za-z])'(?=[A-Za-z])/g, "$1’")), P = d.parts || [], row = (k, body, cls) => (body ? `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>` : ""), ps = (t) => String(t || "").split("\n").filter(Boolean).map((x) => `<p>${T(x)}</p>`).join("");
     let en = "", at = 0; const full = String(d.en || P.map((x) => x[0]).join(" "));
-    P.forEach(([f], i) => { const k = full.indexOf(f, at); if (k < 0) return; en += H.t(full.slice(at, k)) + `<mark class="c${(i % 6) + 1}">${H.t(f)}</mark>`; at = k + f.length; }); en += H.t(full.slice(at));
+    P.forEach(([f], i) => { const k = full.indexOf(f, at); if (k < 0) return; en += H.t(full.slice(at, k)) + `<mark class="c${(i % 6) + 1}${d.fill && f === d.fill ? " is-fill" : ""}">${H.t(f)}</mark>`; at = k + f.length; }); en += H.t(full.slice(at));
     const zh = tintZh(d.zh, P.map(([, z], i) => ({ f: z, c: `c${(i % 6) + 1}` })), H), say = (x) => (H.saySent ? H.saySent(x) : "");
-    return row("答案", `<p class="en-s st-a" lang="en">${en}${say(full)}</p><p class="en-zh">${zh}</p>${mine ? `<p class="st-mine">你的答案：<span lang="en">${H.t(mine)}</span></p>` : ""}`, "is-sit")
+    return row("答案", `${d.fill ? `<p class="st-fill" lang="en">${H.t(d.fill)}${/^[A-G]$/.test(d.fill) || !H.sayWord ? "" : H.sayWord(d.fill, "")}</p>` : ""}<p class="en-s st-a" lang="en">${en}${say(full)}</p><p class="en-zh">${zh}</p>${mine ? `<p class="st-mine">你的答案：<span lang="en">${H.t(mine)}</span></p>` : ""}`, "is-sit")
       + row("看图", ps(d.see)) + row("想一想", ps(d.ask))
-      + row("拼句子", `<div class="st-parts">${P.map(([f, z, why], i) => `<div><p class="en-pr"><span class="en-ch"><mark class="c${(i % 6) + 1}" lang="en">${H.t(f)}</mark>${z ? `<small>${H.t(z.replace(/#\d$/, ""))}</small>` : ""}</span></p>${ps(why)}</div>`).join("")}</div>`)
-      + row("也可以写", (d.also || []).map(([x, y]) => `<p class="st-also"><span lang="en">${H.t(x)}</span>${say(x)}${y ? `<small>${T(y)}</small>` : ""}</p>`).join(""))
+      + row(d.fill ? "读懂句子" : "拼句子", `<div class="st-parts">${P.map(([f, z, why], i) => `<div><p class="en-pr"><span class="en-ch"><mark class="c${(i % 6) + 1}" lang="en">${H.t(f)}</mark>${z ? `<small>${H.t(z.replace(/#\d$/, ""))}</small>` : ""}</span></p>${ps(why)}</div>`).join("")}</div>`)
+      + row(d.fill ? "也可以填" : "也可以写", (d.also || []).map(([x, y]) => `<p class="st-also"><span lang="en">${H.t(x)}</span>${say(x)}${y ? `<small>${T(y)}</small>` : ""}</p>`).join(""))
       + row("易错", ps(d.e), "is-trap") + row("考点", ps(d.k), "is-kp")
       + row("生词", (d.w || []).length ? `<div class="tr-words">${d.w.map(([w, pos, z]) => `<span class="tr-word"><b lang="en">${H.t(w)}</b>${pos ? `<i>${H.t(pos)}</i>` : ""}${H.t(z)}${H.sayWord ? H.sayWord(w, pos) : ""}${H.vb ? H.vb(w, pos, z, full, d.zh) : ""}</span>`).join("")}</div>` : "");
   }

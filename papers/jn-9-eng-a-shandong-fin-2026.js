@@ -3626,7 +3626,8 @@ window.JINAN_PAPERS.push({
               "communicate with 与……交流",
               "make noises 发出声音"
             ]
-          }
+          },
+          "stemZh": "动物怎样打招呼？"
         },
         {
           "id": "62",
@@ -3647,7 +3648,8 @@ window.JINAN_PAPERS.push({
               "chimpanzee 黑猩猩",
               "put one's arms up 举起手臂"
             ]
-          }
+          },
+          "stemZh": "有危险的时候，黑猩猩做什么？"
         },
         {
           "id": "63",
@@ -3670,7 +3672,8 @@ window.JINAN_PAPERS.push({
               "expect 期望；预料",
               "researcher 研究人员"
             ]
-          }
+          },
+          "stemZh": "来自 CETI 的研究人员期待什么？"
         },
         {
           "id": "64",
@@ -3694,7 +3697,8 @@ window.JINAN_PAPERS.push({
               "translate... into... 把……翻译成……",
               "artificial intelligence 人工智能"
             ]
-          }
+          },
+          "stemZh": "根据第 3 段，科学家们会用 AI 学习什么？"
         },
         {
           "id": "65",
@@ -3720,7 +3724,8 @@ window.JINAN_PAPERS.push({
               "fascinating 迷人的；极有趣的",
               "treat v. 治疗；医治"
             ]
-          }
+          },
+          "stemZh": "用恰当的词语把第 4 段中的句子补充完整。（我们会知道我们的宠物是否生病了，还会知道它们身体的哪个部位在疼。这意味着______。）"
         }
       ],
       "translation": [

@@ -4705,7 +4705,8 @@ window.JINAN_PAPERS.push({
               "keep a diary 写日记",
               "improve 提高"
             ]
-          }
+          },
+          "stemZh": "A：你是怎样提高英语的？\nB：______。"
         },
         {
           "id": "77",
@@ -4745,7 +4746,8 @@ window.JINAN_PAPERS.push({
               "bookstore 书店",
               "get to 到达"
             ]
-          }
+          },
+          "stemZh": "A：打扰一下。______？\nB：当然可以。你可以乘公共汽车去那里。"
         },
         {
           "id": "78",
@@ -4790,7 +4792,8 @@ window.JINAN_PAPERS.push({
               "put up 张贴；挂起",
               "Spring Festival couplets 春联"
             ]
-          }
+          },
+          "stemZh": "A：春节期间，人们通常做什么？\nB：______。"
         },
         {
           "id": "79",
@@ -4827,7 +4830,8 @@ window.JINAN_PAPERS.push({
               "ride a bike 骑自行车",
               "take the subway 乘地铁"
             ]
-          }
+          },
+          "stemZh": "A：Teng Fei 怎样去学校？\nB：______。但是现在他乘地铁。"
         },
         {
           "id": "80",
@@ -4861,7 +4865,8 @@ window.JINAN_PAPERS.push({
               "cap 鸭舌帽",
               "leaf (pl. leaves) 树叶"
             ]
-          }
+          },
+          "stemZh": "A：真漂亮！______？\nB：它是用树叶做的。"
         }
       ]
     },

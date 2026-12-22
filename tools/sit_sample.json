@@ -1,42 +1,335 @@
-{"jn-9-zhongkao-eng-2025":{
-"sec-situation|76":{
- "en":"It begins at 8 o'clock.","zh":"学校 8 点钟开始上课。",
- "see":"图里是一栋教学楼，楼顶有一个钟。钟上的时间是 8 点整。",
- "ask":"A 问的是 What time（几点），所以 B 要回答一个时间：8 点钟开始上课。\nA 用的是 does … begin，说的是每天都这样，所以 B 也用一般现在时。",
- "parts":[["It","学校","A 句里已经说过 the school（学校），回答时用 It（它）代替，不用再说一遍。"],["begins","开始上课","原形是 begin（开始）。主语 It 是“它”，只有一个，所以动词后面要加 s，写成 begins。"],["at 8 o'clock","8 点钟","说“在几点”，前面用 at。o'clock 是“……点钟”，只用在整点后面。"]],
- "also":[["It begins at eight o'clock.","8 写成单词 eight 也可以"],["The school begins at 8 o'clock.","不用 It，直接写 The school"]],
- "e":"常见的错有两个：忘了给 begin 加 s；只写 At 8 o'clock。题目要求写一个完整的句子，所以要有主语 It 和动词 begins。",
- "k":"回答时间：主语 + 动词 + at + 几点","w":[["begin","v.","开始"],["o'clock","adv.","……点钟"]]},
-"sec-situation|77":{
- "en":"How many people are there in your family?","zh":"你家里有多少人？",
- "see":"图里是一家人坐在沙发上合影，一共有 6 个人。",
- "ask":"B 回答 Six（六个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\nB 接着说 I love my big family（我爱我的大家庭），说的是自己家，所以 A 问的是“你家里有多少人”。",
- "parts":[["How many","多少","问能一个一个数的东西有多少，用 How many，后面的名词用复数。"],["people","人","people 是“人们”，本身就表示不止一个人，后面不加 s。"],["are there","有","There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。people 是复数，所以用 are，不用 is。"],["in your family","你家里","B 说的是 my family（我的家），A 问对方，要把 my（我的）换成 your（你的）。"]],
- "also":[["How many people are in your family?","省掉 there，意思一样"],["How many family members are there in your family?","family members 是“家庭成员”"]],
- "e":"不要写成 How many people is there。people 虽然没有 s，却是复数，动词用 are。",
- "k":"问数量：How many + 复数名词 + are there …?","w":[["how many","phr.","多少（后面接复数名词）"],["family","n.","家；家庭"]]},
-"sec-situation|78":{
- "en":"She's playing the erhu.","zh":"她正在拉二胡。",
- "see":"图里有一个女孩坐在凳子上，手里拿着二胡和弓，正在拉二胡。",
- "ask":"A 问 Where is Chen Jie?（陈洁在哪里？）B 先回答 In the music room（在音乐教室）。空格要接着说她在那里做什么，看图可以知道：她正在拉二胡。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
- "parts":[["She's","她正在","She's 是 She is 的缩写。She（她）指 A 句里的 Chen Jie（陈洁）。is 后面接 playing，表示“正在”。"],["playing","拉","play 后面接乐器，是“演奏”。拉二胡、弹钢琴都用 play。正在做，所以写成 playing。"],["the erhu","二胡","play 后面接乐器时，乐器前面要加 the。"]],
- "also":[["She is playing the erhu.","不缩写也可以"],["Chen Jie is playing the erhu.","不用 She，直接写名字"]],
- "e":"常见的错有两个：漏掉 is，写成 She playing；漏掉 erhu 前面的 the。",
- "k":"正在做某事：is + 动词 -ing；play the + 乐器","w":[["play the erhu","phr.","拉二胡"]]},
-"sec-situation|79":{
- "en":"He went there by subway.","zh":"他是坐地铁去那里的。",
- "see":"图里是地铁站台，旁边停着地铁，有人在站台上。",
- "ask":"A 问 How did Eric get to the theater?（埃里克是怎么到剧院的？）How（怎样）问的是去的方式，看图可以知道是坐地铁。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
- "parts":[["He","他","He（他）代替 A 句里的 Eric（埃里克）。"],["went","去","go（去）的过去式是 went，这个词要单独记。"],["there","那里","there（那里）指 A 句里的 the theater（剧院）。there 前面不加 to。"],["by subway","坐地铁","by + 交通工具，是“坐……”。by 后面不加 a，也不加 the。"]],
- "also":[["He got there by subway.","got 是 get 的过去式，get there 是“到那里”"],["He took the subway.","take the subway 也是“坐地铁”，这时 subway 前面要加 the"]],
- "e":"不要写成 He goes there by subway。A 问的是过去的事（did），要用过去式 went。",
- "k":"回答去的方式：went there by + 交通工具","w":[["by subway","phr.","坐地铁"],["subway","n.","地铁"]]},
-"sec-situation|80":{
- "en":"Have you ever watched a lion dance?","zh":"你曾经看过舞狮吗？",
- "see":"图里有一头“狮子”，下面露出人的腿，是舞狮表演。",
- "ask":"B 回答 Yes, I have（是的，我看过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“你看过没有”。\nB 又说 They're fantastic!（它们棒极了！）说的就是图里的舞狮。",
- "parts":[["Have you","你","问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I have 回答，正好对得上。"],["ever","曾经","ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"],["watched","看过","watch（看）的过去分词是 watched。前面有 have，所以用过去分词，表示“看过”。"],["a lion dance","舞狮","lion 是“狮子”，dance 是“舞蹈”，合起来是“舞狮”。这里说一场舞狮，前面加 a。"]],
- "also":[["Have you ever seen a lion dance?","seen 是 see 的过去分词，也是“看过”"],["Have you ever watched lion dances?","写成复数 lion dances，前面就不加 a"]],
- "e":"不要写成 Did you watch a lion dance?。用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。",
- "k":"问有没有做过：Have you ever + 过去分词 …?","w":[["lion dance","phr.","舞狮"],["ever","adv.","曾经"],["fantastic","adj.","极好的；棒极了的"]]}
-}}
+{
+ "jn-9-zhongkao-eng-2025": {
+  "sec-situation|76": {
+   "en": "It begins at 8 o'clock.",
+   "zh": "学校 8 点钟开始上课。",
+   "see": "图里是一栋教学楼，楼顶有一个钟。钟上的时间是 8 点整。",
+   "ask": "A 问的是 What time（几点），所以 B 要回答一个时间：8 点钟开始上课。\nA 用的是 does … begin，说的是每天都这样，所以 B 也用一般现在时。",
+   "parts": [
+    [
+     "It",
+     "学校",
+     "A 句里已经说过 the school（学校），回答时用 It（它）代替，不用再说一遍。"
+    ],
+    [
+     "begins",
+     "开始上课",
+     "原形是 begin（开始）。主语 It 是“它”，只有一个，所以动词后面要加 s，写成 begins。"
+    ],
+    [
+     "at 8 o'clock",
+     "8 点钟",
+     "说“在几点”，前面用 at。o'clock 是“……点钟”，只用在整点后面。"
+    ]
+   ],
+   "also": [
+    [
+     "It begins at eight o'clock.",
+     "8 写成单词 eight 也可以"
+    ],
+    [
+     "The school begins at 8 o'clock.",
+     "不用 It，直接写 The school"
+    ]
+   ],
+   "e": "常见的错有两个：忘了给 begin 加 s；只写 At 8 o'clock。题目要求写一个完整的句子，所以要有主语 It 和动词 begins。",
+   "k": "回答时间：主语 + 动词 + at + 几点",
+   "w": [
+    [
+     "begin",
+     "v.",
+     "开始"
+    ],
+    [
+     "o'clock",
+     "adv.",
+     "……点钟"
+    ]
+   ]
+  },
+  "sec-situation|77": {
+   "en": "How many people are there in your family?",
+   "zh": "你家里有多少人？",
+   "see": "图里是一家人坐在沙发上合影，一共有 6 个人。",
+   "ask": "B 回答 Six（六个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\nB 接着说 I love my big family（我爱我的大家庭），说的是自己家，所以 A 问的是“你家里有多少人”。",
+   "parts": [
+    [
+     "How many",
+     "多少",
+     "问能一个一个数的东西有多少，用 How many，后面的名词用复数。"
+    ],
+    [
+     "people",
+     "人",
+     "people 是“人们”，本身就表示不止一个人，后面不加 s。"
+    ],
+    [
+     "are there",
+     "有",
+     "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。people 是复数，所以用 are，不用 is。"
+    ],
+    [
+     "in your family",
+     "你家里",
+     "B 说的是 my family（我的家），A 问对方，要把 my（我的）换成 your（你的）。"
+    ]
+   ],
+   "also": [
+    [
+     "How many people are in your family?",
+     "省掉 there，意思一样"
+    ],
+    [
+     "How many family members are there in your family?",
+     "family members 是“家庭成员”"
+    ]
+   ],
+   "e": "不要写成 How many people is there。people 虽然没有 s，却是复数，动词用 are。",
+   "k": "问数量：How many + 复数名词 + are there …?",
+   "w": [
+    [
+     "how many",
+     "phr.",
+     "多少（后面接复数名词）"
+    ],
+    [
+     "family",
+     "n.",
+     "家；家庭"
+    ]
+   ]
+  },
+  "sec-situation|78": {
+   "en": "She's playing the erhu.",
+   "zh": "她正在拉二胡。",
+   "see": "图里有一个女孩坐在凳子上，手里拿着二胡和弓，正在拉二胡。",
+   "ask": "A 问 Where is Chen Jie?（陈洁在哪里？）B 先回答 In the music room（在音乐教室）。空格要接着说她在那里做什么，看图可以知道：她正在拉二胡。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+   "parts": [
+    [
+     "She's",
+     "她正在",
+     "She's 是 She is 的缩写。She（她）指 A 句里的 Chen Jie（陈洁）。is 后面接 playing，表示“正在”。"
+    ],
+    [
+     "playing",
+     "拉",
+     "play 后面接乐器，是“演奏”。拉二胡、弹钢琴都用 play。正在做，所以写成 playing。"
+    ],
+    [
+     "the erhu",
+     "二胡",
+     "play 后面接乐器时，乐器前面要加 the。"
+    ]
+   ],
+   "also": [
+    [
+     "She is playing the erhu.",
+     "不缩写也可以"
+    ],
+    [
+     "Chen Jie is playing the erhu.",
+     "不用 She，直接写名字"
+    ]
+   ],
+   "e": "常见的错有两个：漏掉 is，写成 She playing；漏掉 erhu 前面的 the。",
+   "k": "正在做某事：is + 动词 -ing；play the + 乐器",
+   "w": [
+    [
+     "play the erhu",
+     "phr.",
+     "拉二胡"
+    ]
+   ]
+  },
+  "sec-situation|79": {
+   "en": "He went there by subway.",
+   "zh": "他是坐地铁去那里的。",
+   "see": "图里是地铁站台，旁边停着地铁，有人在站台上。",
+   "ask": "A 问 How did Eric get to the theater?（埃里克是怎么到剧院的？）How（怎样）问的是去的方式，看图可以知道是坐地铁。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式。",
+   "parts": [
+    [
+     "He",
+     "他",
+     "He（他）代替 A 句里的 Eric（埃里克）。"
+    ],
+    [
+     "went",
+     "去",
+     "go（去）的过去式是 went，这个词要单独记。"
+    ],
+    [
+     "there",
+     "那里",
+     "there（那里）指 A 句里的 the theater（剧院）。there 前面不加 to。"
+    ],
+    [
+     "by subway",
+     "坐地铁",
+     "by + 交通工具，是“坐……”。by 后面不加 a，也不加 the。"
+    ]
+   ],
+   "also": [
+    [
+     "He got there by subway.",
+     "got 是 get 的过去式，get there 是“到那里”"
+    ],
+    [
+     "He took the subway.",
+     "take the subway 也是“坐地铁”，这时 subway 前面要加 the"
+    ]
+   ],
+   "e": "不要写成 He goes there by subway。A 问的是过去的事（did），要用过去式 went。",
+   "k": "回答去的方式：went there by + 交通工具",
+   "w": [
+    [
+     "by subway",
+     "phr.",
+     "坐地铁"
+    ],
+    [
+     "subway",
+     "n.",
+     "地铁"
+    ]
+   ]
+  },
+  "sec-situation|80": {
+   "en": "Have you ever watched a lion dance?",
+   "zh": "你曾经看过舞狮吗？",
+   "see": "图里有一头“狮子”，下面露出人的腿，是舞狮表演。",
+   "ask": "B 回答 Yes, I have（是的，我看过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“你看过没有”。\nB 又说 They're fantastic!（它们棒极了！）说的就是图里的舞狮。",
+   "parts": [
+    [
+     "Have you",
+     "你",
+     "问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I have 回答，正好对得上。"
+    ],
+    [
+     "ever",
+     "曾经",
+     "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+    ],
+    [
+     "watched",
+     "看过",
+     "watch（看）的过去分词是 watched。前面有 have，所以用过去分词，表示“看过”。"
+    ],
+    [
+     "a lion dance",
+     "舞狮",
+     "lion 是“狮子”，dance 是“舞蹈”，合起来是“舞狮”。这里说一场舞狮，前面加 a。"
+    ]
+   ],
+   "also": [
+    [
+     "Have you ever seen a lion dance?",
+     "seen 是 see 的过去分词，也是“看过”"
+    ],
+    [
+     "Have you ever watched lion dances?",
+     "写成复数 lion dances，前面就不加 a"
+    ]
+   ],
+   "e": "不要写成 Did you watch a lion dance?。用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。",
+   "k": "问有没有做过：Have you ever + 过去分词 …?",
+   "w": [
+    [
+     "lion dance",
+     "phr.",
+     "舞狮"
+    ],
+    [
+     "ever",
+     "adv.",
+     "曾经"
+    ],
+    [
+     "fantastic",
+     "adj.",
+     "极好的；棒极了的"
+    ]
+   ]
+  }
+ },
+ "jn-7-eng-a-licheng-mid-2026": {
+  "sec-grammar-fill|61": {
+   "fill": "well",
+   "en": "I can play basketball well.",
+   "zh": "我能把篮球打得很好。",
+   "ask": "空格前面的 I can play basketball（我能打篮球）已经是一句完整的话，空格要说的是打得怎么样。\n提示词 good 是“好的”，用来说一个人或一样东西好，比如 a good player（一名好球员）。\n这里说的是 play（打）这个动作做得好，要用 well（好地）。good 变成 well，整个词都变了，要单独记。",
+   "parts": [
+    [
+     "I",
+     "我",
+     "I 是“我”，说的是说话的人自己。"
+    ],
+    [
+     "can play basketball",
+     "能把篮球打得",
+     "can 是“能、会”，后面的动词用原形，所以是 play。play basketball 是“打篮球”，球类名称前面不加 the。"
+    ],
+    [
+     "well",
+     "很好",
+     "well 是“好地”，放在动作后面，说这件事做得好。"
+    ]
+   ],
+   "e": "不要填 good，也不要写成 goodly。good 说人或东西好，说动作做得好要用 well。",
+   "k": "动词 + well：某件事做得好",
+   "w": [
+    [
+     "well",
+     "adv.",
+     "好地"
+    ],
+    [
+     "play basketball",
+     "phr.",
+     "打篮球"
+    ]
+   ]
+  },
+  "sec-grammar-fill|68": {
+   "fill": "keys",
+   "en": "—Where are my keys? —They are in your bag.",
+   "zh": "—我的钥匙在哪里？—它们在你的包里。",
+   "ask": "空格前面是 my（我的），后面要接东西的名字。提示词 key 是“钥匙”，意思正好。\n前面用的是 are，回答用的是 They（它们），说明钥匙不止一把。\n不止一把，key 后面要加 s，写成 keys。",
+   "parts": [
+    [
+     "Where are",
+     "在哪里",
+     "Where 是“在哪里”，问地方。后面说的东西不止一个，所以用 are，不用 is。"
+    ],
+    [
+     "my",
+     "我的",
+     "my（我的）后面接东西的名字。"
+    ],
+    [
+     "keys",
+     "钥匙",
+     "key 是“钥匙”，不止一把，后面加 s。key 的 y 前面是 e，直接加 s，不用变成 ies。"
+    ],
+    [
+     "They are",
+     "它们",
+     "They（它们）指上一句的 my keys（我的钥匙）。"
+    ],
+    [
+     "in your bag",
+     "在你的包里",
+     "in 是“在……里面”。A 说 my（我的），B 回答时换成 your（你的）。"
+    ]
+   ],
+   "e": "常见的错有两个：忘了加 s，写成 key；把 y 变成 ies，写成 kies。",
+   "k": "are / They 说明不止一个，名词要加 s",
+   "w": [
+    [
+     "key",
+     "n.",
+     "钥匙"
+    ]
+   ]
+  }
+ }
+}

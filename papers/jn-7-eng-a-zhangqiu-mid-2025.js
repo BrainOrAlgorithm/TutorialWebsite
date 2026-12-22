@@ -3338,7 +3338,8 @@ window.JINAN_PAPERS.push({
               "conversation n. 谈话；交谈",
               "start a conversation 开启一段对话"
             ]
-          }
+          },
+          "stemZh": "关于怎样学习英语，我们进行了一次长时间的______ (谈话)。"
         },
         {
           "id": "37",
@@ -3356,7 +3357,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "country n. 国家（复数 countries）"
             ]
-          }
+          },
+          "stemZh": "中国是一个美丽又伟大的______ (国家)。"
         },
         {
           "id": "38",
@@ -3374,7 +3376,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "spend time doing sth. 花费时间做某事"
             ]
-          }
+          },
+          "stemZh": "我弟弟和我每天______ (花费) 30 分钟踢足球。"
         },
         {
           "id": "39",
@@ -3392,7 +3395,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "special adj. 特殊的；特别的"
             ]
-          }
+          },
+          "stemZh": "今天对我的家人来说是一个______ (特殊的) 日子。"
         },
         {
           "id": "40",
@@ -3410,7 +3414,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "Chinese chess 中国象棋"
             ]
-          }
+          },
+          "stemZh": "我们班的一些学生喜欢下中国______ (象棋)。"
         },
         {
           "id": "41",
@@ -3430,7 +3435,8 @@ window.JINAN_PAPERS.push({
               "first name 名字",
               "last name 姓氏"
             ]
-          }
+          },
+          "stemZh": "______ (she) 全名是 Ella Miller。"
         },
         {
           "id": "42",
@@ -3450,7 +3456,8 @@ window.JINAN_PAPERS.push({
               "such as 例如",
               "and so on 等等"
             ]
-          }
+          },
+          "stemZh": "Helen 有很多______ (hobby)，比如画画、唱歌等等。"
         },
         {
           "id": "43",
@@ -3469,7 +3476,8 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 想要做某事",
               "make friends with sb. 与某人交朋友"
             ]
-          }
+          },
+          "stemZh": "你愿意和我们______ (make) 朋友吗？"
         },
         {
           "id": "44",
@@ -3487,7 +3495,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "send sb. an email 给某人发电子邮件"
             ]
-          }
+          },
+          "stemZh": "每个周末，我的堂（表）亲都给我______ (send) 一封电子邮件。"
         },
         {
           "id": "45",
@@ -3505,7 +3514,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "grandparents' room 祖父母的房间"
             ]
-          }
+          },
+          "stemZh": "—地图在哪里？\n—它在你______ (grandparents) 房间里。"
         },
         {
           "id": "46",
@@ -3524,7 +3534,8 @@ window.JINAN_PAPERS.push({
               "locker n. 有锁存物柜；寄物柜",
               "at the back of 在……后面/后部"
             ]
-          }
+          },
+          "stemZh": "教室的后部______ (be) 一些储物柜。"
         }
       ]
     },

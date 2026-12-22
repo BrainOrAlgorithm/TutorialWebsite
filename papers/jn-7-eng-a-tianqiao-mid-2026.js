@@ -1101,6 +1101,13 @@ window.JINAN_PAPERS.push({
               "English dictionary 英语词典",
               "according to 根据；按照"
             ]
+          },
+          "stemZh": "根据短文，学习英语时最棒的帮手是哪一个？",
+          "optionsZh": {
+            "A": "英语老师。",
+            "B": "好朋友。",
+            "C": "汉语词典。",
+            "D": "英语词典。"
           }
         },
         {
@@ -1136,6 +1143,13 @@ window.JINAN_PAPERS.push({
               "pronunciation n. 发音",
               "meaning n. 意思；含义"
             ]
+          },
+          "stemZh": "英汉词典能告诉我们什么？",
+          "optionsZh": {
+            "A": "英语的历史。",
+            "B": "关于单词的信息。",
+            "C": "许多有趣的英语故事。",
+            "D": "英语学习的重要性。"
           }
         },
         {
@@ -1171,6 +1185,13 @@ window.JINAN_PAPERS.push({
               "look for 寻找",
               "quickly adv. 快速地"
             ]
+          },
+          "stemZh": "画线短语“target word”是什么意思？",
+          "optionsZh": {
+            "A": "你刚刚学的单词。",
+            "B": "你经常使用的单词。",
+            "C": "你要查找的单词。",
+            "D": "你觉得难的单词。"
           }
         },
         {
@@ -1205,6 +1226,13 @@ window.JINAN_PAPERS.push({
               "in dictionary order 按词典顺序",
               "alphabetical order 字母表顺序"
             ]
+          },
+          "stemZh": "按词典的顺序，哪个单词最先出现？",
+          "optionsZh": {
+            "A": "四月。",
+            "B": "星期日。",
+            "C": "胡萝卜。",
+            "D": "脸。"
           }
         },
         {
@@ -1239,6 +1267,13 @@ window.JINAN_PAPERS.push({
               "suitable adj. 合适的",
               "useful adj. 有用的"
             ]
+          },
+          "stemZh": "哪一项适合作这篇短文的标题？",
+          "optionsZh": {
+            "A": "英语学习计划。",
+            "B": "猜测生词的方法。",
+            "C": "学习英语的重要性。",
+            "D": "英语学习的有用帮手。"
           }
         }
       ]

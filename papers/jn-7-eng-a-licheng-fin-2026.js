@@ -3725,7 +3725,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "不定冠词 · 固定短语 take a shower（洗淋浴）",
-          "analysis": "无提示词考查冠词。固定短语 **take a shower** 意为“洗淋浴”（七上 Unit 6 核心日常作息词块），shower 以辅音音素开头，故填不定冠词 **a**。"
+          "analysis": "无提示词考查冠词。固定短语 **take a shower** 意为“洗淋浴”（七上 Unit 6 核心日常作息词块），shower 以辅音音素开头，故填不定冠词 **a**。",
+          "stemZh": "我妈妈每天早饭前冲______澡。"
         },
         {
           "id": "67",
@@ -3736,7 +3737,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "名词复数 · 基数词 two 后接可数名词复数",
-          "analysis": "空前有基数词 **two**（两个），可数名词 `egg` 须用复数形式，直接加 -s 变为 **eggs**。"
+          "analysis": "空前有基数词 **two**（两个），可数名词 `egg` 须用复数形式，直接加 -s 变为 **eggs**。",
+          "stemZh": "每天早上，我爸爸给我准备两个______ (egg)。"
         },
         {
           "id": "68",
@@ -3747,7 +3749,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "词性转换 · 动词变职业名词（sing → singer）",
-          "analysis": "空前为不定冠词 **a**，表示 Tom 长大后想成为一名“歌手”，应将动词 `sing` 加后缀 `-er` 变为表示职业的单数可数名词 **singer**。"
+          "analysis": "空前为不定冠词 **a**，表示 Tom 长大后想成为一名“歌手”，应将动词 `sing` 加后缀 `-er` 变为表示职业的单数可数名词 **singer**。",
+          "stemZh": "Tom 长大后想当一名______ (sing)。"
         },
         {
           "id": "69",
@@ -3758,7 +3761,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "时间介词 · 具体时刻点前用 at",
-          "analysis": "无提示词考查时间介词。`7:00` 为具体时刻点，英语中具体点钟前固定用介词 **at**（at 7:00）。"
+          "analysis": "无提示词考查时间介词。`7:00` 为具体时刻点，英语中具体点钟前固定用介词 **at**（at 7:00）。",
+          "stemZh": "他每天______ 7:00 刷牙。"
         },
         {
           "id": "70",
@@ -3769,7 +3773,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "主谓一致 · 单数主语配一般现在时 be 动词 is",
-          "analysis": "主语 **The English book** 为第三人称单数，陈述物品价格用一般现在时，故 be 动词填 **is**。"
+          "analysis": "主语 **The English book** 为第三人称单数，陈述物品价格用一般现在时，故 be 动词填 **is**。",
+          "stemZh": "这本英语书______ (be) 30 元。"
         },
         {
           "id": "71",
@@ -3780,7 +3785,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "代词变形 · 形容词性物主代词修饰名词（make good use of one's time）",
-          "analysis": "空格后为名词 `time`，需填入形容词性物主代词作定语，构成固定短语 `make good use of one's time`（充分利用某人的时间），故人称代词主格 `she` 变为 **her**。"
+          "analysis": "空格后为名词 `time`，需填入形容词性物主代词作定语，构成固定短语 `make good use of one's time`（充分利用某人的时间），故人称代词主格 `she` 变为 **her**。",
+          "stemZh": "Lisa 是怎样好好利用______ (she) 时间的？"
         },
         {
           "id": "72",
@@ -3791,7 +3797,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "词性转换 · 形容词变名词（high → height，七上 Unit 7 核心词）",
-          "analysis": "空处位于 `the ... of` 所有格结构中作主语，意为“它的**高度**是 3462 米”，须将形容词 `high` 变为名词 **height**（注意拼写：h-e-i-g-h-t）。"
+          "analysis": "空处位于 `the ... of` 所有格结构中作主语，意为“它的**高度**是 3462 米”，须将形容词 `high` 变为名词 **height**（注意拼写：h-e-i-g-h-t）。",
+          "stemZh": "这座山很高。而且它的______ (high) 是 3462 米。"
         },
         {
           "id": "73",
@@ -3802,7 +3809,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "情态动词用法 · can 后接动词原形",
-          "analysis": "空格前有情态动词 **can**，情态动词后必须接动词原形，故填 **open**（人教版七上 Unit 5 原句：`Books can open your mind and make you think.`）。"
+          "analysis": "空格前有情态动词 **can**，情态动词后必须接动词原形，故填 **open**（人教版七上 Unit 5 原句：`Books can open your mind and make you think.`）。",
+          "stemZh": "书能______ (open) 你的头脑，让你思考。"
         },
         {
           "id": "74",
@@ -3813,7 +3821,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "介词搭配 · with 表示“和……一起”（play tennis with sb.）",
-          "analysis": "无提示词考查介词。句意为“Tina 放学后经常**和**她的朋友一起打网球”，表示“和某人一起”用介词 **with**。"
+          "analysis": "无提示词考查介词。句意为“Tina 放学后经常**和**她的朋友一起打网球”，表示“和某人一起”用介词 **with**。",
+          "stemZh": "Tina 放学后经常______她的朋友打网球。"
         },
         {
           "id": "75",
@@ -3825,7 +3834,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "序数词 · 英语日期表达（the seventh of November）",
-          "analysis": "英语中表示几月几日须用序数词，`the + 序数词 + of + 月份`（11月7日），故将基数词 `seven` 变为序数词 **seventh**（或写作 7th）。"
+          "analysis": "英语中表示几月几日须用序数词，`the + 序数词 + of + 月份`（11月7日），故将基数词 `seven` 变为序数词 **seventh**（或写作 7th）。",
+          "stemZh": "Lisa 的生日在 11 月______ (seven)。"
         },
         {
           "id": "76",
@@ -3836,7 +3846,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "一般现在时 · 第三人称单数主谓一致（every day + Tom → plays）",
-          "analysis": "时间状语 **every day**（每天）标志一般现在时；主语 **Tom** 为第三人称单数，故动词 `play` 加 -s 变为 **plays**。"
+          "analysis": "时间状语 **every day**（每天）标志一般现在时；主语 **Tom** 为第三人称单数，故动词 `play` 加 -s 变为 **plays**。",
+          "stemZh": "Tom 每天在学校______ (play) 足球。"
         },
         {
           "id": "77",
@@ -3847,7 +3858,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "非谓语动词 · 固定句型 It's a great idea to do sth.",
-          "analysis": "固定句型 **It's a great idea to do sth.** 意为“做某事是个好主意”（It 为形式主语，真正主语为后面的动词不定式，人教版七上 Unit 7 核心原句），故填 **to plant**。"
+          "analysis": "固定句型 **It's a great idea to do sth.** 意为“做某事是个好主意”（It 为形式主语，真正主语为后面的动词不定式，人教版七上 Unit 7 核心原句），故填 **to plant**。",
+          "stemZh": "为你的生日______ (plant) 一棵树是个很棒的主意！"
         },
         {
           "id": "78",
@@ -3858,7 +3870,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "词性转换 · 名词变形容词（day → daily 每日的；日常的）",
-          "analysis": "空格修饰后面的名词 `plan`，意为“制定一个**每日**学习计划”，应将名词 `day` 改为形容词 **daily**（改 y 为 i 再加 ly，七上 Unit 6 核心词 `daily routine / daily plan`）。"
+          "analysis": "空格修饰后面的名词 `plan`，意为“制定一个**每日**学习计划”，应将名词 `day` 改为形容词 **daily**（改 y 为 i 再加 ly，七上 Unit 6 核心词 `daily routine / daily plan`）。",
+          "stemZh": "你需要为你的英语学习制订一份______ (day) 计划。"
         },
         {
           "id": "79",
@@ -3869,7 +3882,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "祈使句 · Let's 后并列动词均用原形（go and have）",
-          "analysis": "固定句型 **Let's do sth.** 后接动词原形；并列连词 `and` 连接 `go` 与空处动词，故须将第三人称单数 `has` 还原为动词原形 **have**（`have a look at` 看一看）。"
+          "analysis": "固定句型 **Let's do sth.** 后接动词原形；并列连词 `and` 连接 `go` 与空处动词，故须将第三人称单数 `has` 还原为动词原形 **have**（`have a look at` 看一看）。",
+          "stemZh": "我们去______ (has) 看一看它吧。"
         },
         {
           "id": "80",
@@ -3880,7 +3894,8 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "keyPoint": "连词辨析 · 因果关系（前果后因用 because）",
-          "analysis": "无提示词考查连词。前句“Lisa 喜欢穿红裙子”是结果，后句“她认为红色是好运的象征”是原因，前果后因应用从属连词 **because**（因为）引导原因状语从句。"
+          "analysis": "无提示词考查连词。前句“Lisa 喜欢穿红裙子”是结果，后句“她认为红色是好运的象征”是原因，前果后因应用从属连词 **because**（因为）引导原因状语从句。",
+          "stemZh": "Lisa 喜欢穿红色的连衣裙，______她认为它是好运的象征。"
         }
       ]
     },
