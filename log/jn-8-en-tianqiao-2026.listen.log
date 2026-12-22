@@ -1,0 +1,14 @@
+jn-8-en-tianqiao-2026: 234 clips, 225 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-8-en-tianqiao-2026: clips 234 first 225 other seed 0 left 9
+LEFT s 506ac669 | First aid: 33.90%. | First aid, 33.9%. | 0.0 ['length']
+LEFT s 7f1bcdce | Lin Ya: I don't want to ask my parents for help all the time in my life. | Lean ya, I don't want to ask my parents for help all the time in my life. / Lean ya, I don't want to ask my parents for help all the time in my life. | 0.021 []
+LEFT s 0743b69a | Her name was Niu Yu. | Her name was Nyoyu. / Her name was Neoyu. | 0.143 []
+LEFT s 4484f0f4 | Niu Yu used to be in the school sports team. | NeoU used to be in the school sports team. / Nyo Yu used to be in the school sports team. | 0.067 []
+LEFT s 7783a8b3 | With the love of her family and friends, Niu Yu slowly came out of the sadness. | With the love of her family and friends, Nyo-yu slowly came out of the sadness. / With the love of her family and friends, Nyoyu slowly came out of the sadness. | 0.058 []
+LEFT s 3d284522 | Now Niu Yu shares her story on social media to encourage others to look forward to the future. | Naunyo Yoo shares her story on social media to encourage others to look forward to the future. / Now Ngo Yu shares her story on social media to encourage others to look forward to the future. | 0.061 []
+LEFT s 862d41d8 | Ni Xin, the head of the hospital, discussed the boy's problem with 13 top experts from different places. | Nie Sheen, the head of the hospital, discussed the boy's problem with 13 top experts from different places. / Ni Sheen, the head of the hospital, discussed the boy's problem with 13 top experts from different places. | 0.026 []
+LEFT s a46cc6cd | Lastly, I put the dumplings into the pot and cooked them for a few minutes. | Lastly, I put the dumplings into the pot and cook them for a few minutes. / Lastly, I put the dumplings into the pot and cook them for a few minutes. | 0.019 []
+LEFT s d03c1a97 | can you help me hang the photo on the wall? | Can you help me hang the phone on the wall? / Can you help me hang the fold on the wall? | 0.074 []
