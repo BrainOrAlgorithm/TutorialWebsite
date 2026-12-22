@@ -123,10 +123,10 @@
    "kind": "w",
    "w": "hard-working",
    "pos": "",
-   "key": "hard-working",
+   "key": "hard-working~ca0992b2",
    "text": "hard-working.",
    "ps": "hˌɑɹdwˈɜɹkɪŋ .",
-   "file": "audio/w/hard-working.mp3"
+   "file": "audio/w/hard-working~ca0992b2.mp3"
   },
   {
    "kind": "w",
@@ -195,10 +195,10 @@
    "kind": "w",
    "w": "Earth",
    "pos": "n.",
-   "key": "earth",
+   "key": "earth~f7ee9777",
    "text": "Earth.",
    "ps": "ˈɜɹθ .",
-   "file": "audio/w/earth.mp3"
+   "file": "audio/w/earth~f7ee9777.mp3"
   },
   {
    "kind": "w",
@@ -231,10 +231,10 @@
    "kind": "w",
    "w": "help (to) do sth",
    "pos": "phr.",
-   "key": "help-to-do-sth",
+   "key": "help-to-do-sth~105639f2",
    "text": "help to do something.",
    "ps": "hˈɛlp tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-to-do-sth.mp3"
+   "file": "audio/w/help-to-do-sth~105639f2.mp3"
   },
   {
    "kind": "w",
@@ -618,10 +618,10 @@
    "kind": "w",
    "w": "waste time (in) doing sth",
    "pos": "phr.",
-   "key": "waste-time-in-doing-sth",
+   "key": "waste-time-in-doing-sth~5170ddae",
    "text": "waste time in doing something.",
    "ps": "wˈAst tˈIm ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/waste-time-in-doing-sth.mp3"
+   "file": "audio/w/waste-time-in-doing-sth~5170ddae.mp3"
   },
   {
    "kind": "w",
@@ -816,19 +816,19 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
    "w": "as ... as ...",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~113648cf",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~113648cf.mp3"
   },
   {
    "kind": "w",
@@ -1014,10 +1014,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -1095,10 +1095,10 @@
    "kind": "w",
    "w": "week-long",
    "pos": "adj.",
-   "key": "week-long",
+   "key": "week-long~fd752bae",
    "text": "week-long.",
    "ps": "wˈiklˌɔŋ .",
-   "file": "audio/w/week-long.mp3"
+   "file": "audio/w/week-long~fd752bae.mp3"
   },
   {
    "kind": "w",
@@ -1338,10 +1338,10 @@
    "kind": "w",
    "w": "real-time",
    "pos": "adj.",
-   "key": "real-time",
+   "key": "real-time~bc1c34e9",
    "text": "real-time.",
    "ps": "ɹˌiᵊltˈIm .",
-   "file": "audio/w/real-time.mp3"
+   "file": "audio/w/real-time~bc1c34e9.mp3"
   },
   {
    "kind": "w",
@@ -1707,10 +1707,10 @@
    "kind": "w",
    "w": "real-time",
    "pos": "",
-   "key": "real-time",
+   "key": "real-time~bc1c34e9",
    "text": "real-time.",
    "ps": "ɹˌiᵊltˈIm .",
-   "file": "audio/w/real-time.mp3"
+   "file": "audio/w/real-time~bc1c34e9.mp3"
   },
   {
    "kind": "w",
@@ -1977,19 +1977,19 @@
    "kind": "w",
    "w": "well-being",
    "pos": "n.",
-   "key": "well-being",
+   "key": "well-being~b216daa3",
    "text": "well-being.",
    "ps": "wˈɛlbˌiɪŋ .",
-   "file": "audio/w/well-being.mp3"
+   "file": "audio/w/well-being~b216daa3.mp3"
   },
   {
    "kind": "w",
    "w": "decrease",
    "pos": "v.",
-   "key": "decrease_v",
+   "key": "decrease",
    "text": "decrease.",
    "ps": "dəkɹˈis .",
-   "file": "audio/w/decrease_v.mp3"
+   "file": "audio/w/decrease.mp3"
   },
   {
    "kind": "w",
@@ -2310,10 +2310,10 @@
    "kind": "w",
    "w": "well-being",
    "pos": "",
-   "key": "well-being",
+   "key": "well-being~b216daa3",
    "text": "well-being.",
    "ps": "wˈɛlbˌiɪŋ .",
-   "file": "audio/w/well-being.mp3"
+   "file": "audio/w/well-being~b216daa3.mp3"
   },
   {
    "kind": "w",
@@ -2321,7 +2321,7 @@
    "pos": "",
    "key": "decrease",
    "text": "decrease.",
-   "ps": "dˈikɹˌis .",
+   "ps": "dəkɹˈis .",
    "file": "audio/w/decrease.mp3"
   },
   {
@@ -2418,19 +2418,19 @@
    "kind": "w",
    "w": "short-term",
    "pos": "adj.",
-   "key": "short-term",
+   "key": "short-term~5dd3186a",
    "text": "short-term.",
    "ps": "ʃˈɔɹttˌɜɹm .",
-   "file": "audio/w/short-term.mp3"
+   "file": "audio/w/short-term~5dd3186a.mp3"
   },
   {
    "kind": "w",
    "w": "long-term",
    "pos": "adj.",
-   "key": "long-term",
+   "key": "long-term~87caeff0",
    "text": "long-term.",
    "ps": "lˈɔŋtˌɜɹm .",
-   "file": "audio/w/long-term.mp3"
+   "file": "audio/w/long-term~87caeff0.mp3"
   },
   {
    "kind": "w",
@@ -2517,10 +2517,10 @@
    "kind": "w",
    "w": "lead a ... life",
    "pos": "phr.",
-   "key": "lead-a-life",
+   "key": "lead-a-life~683e4194",
    "text": "lead a life.",
    "ps": "lˈid ɐ lˈIf .",
-   "file": "audio/w/lead-a-life.mp3"
+   "file": "audio/w/lead-a-life~683e4194.mp3"
   },
   {
    "kind": "w",
@@ -2643,10 +2643,10 @@
    "kind": "w",
    "w": "the more ..., the more ...",
    "pos": "phr.",
-   "key": "the-more-the-more",
-   "text": "the more ..., the more.",
-   "ps": "ðə mˈɔɹ . . . , ðə mˈɔɹ .",
-   "file": "audio/w/the-more-the-more.mp3"
+   "key": "the-more-the-more~3d41eeb9",
+   "text": "the more, the more.",
+   "ps": "ðə mˈɔɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-more-the-more~3d41eeb9.mp3"
   },
   {
    "kind": "w",
@@ -2769,10 +2769,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -2796,10 +2796,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -2850,19 +2850,19 @@
    "kind": "w",
    "w": "make it + adj. + for sb to do sth",
    "pos": "phr.",
-   "key": "make-it-adj-for-sb-to-do-sth",
+   "key": "make-it-adj-for-sb-to-do-sth~95d7bcda",
    "text": "make it, adjective, for somebody to do something.",
    "ps": "mˌAk ɪt , ˈæʤəktɪv , fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-it-adj-for-sb-to-do-sth.mp3"
+   "file": "audio/w/make-it-adj-for-sb-to-do-sth~95d7bcda.mp3"
   },
   {
    "kind": "w",
    "w": "what's more",
    "pos": "phr.",
-   "key": "what-s-more",
+   "key": "what-s-more~66d19176",
    "text": "what's more.",
    "ps": "wˌʌts mˈɔɹ .",
-   "file": "audio/w/what-s-more.mp3"
+   "file": "audio/w/what-s-more~66d19176.mp3"
   },
   {
    "kind": "w",
@@ -2940,19 +2940,19 @@
    "kind": "w",
    "w": "short-term",
    "pos": "",
-   "key": "short-term",
+   "key": "short-term~5dd3186a",
    "text": "short-term.",
    "ps": "ʃˈɔɹttˌɜɹm .",
-   "file": "audio/w/short-term.mp3"
+   "file": "audio/w/short-term~5dd3186a.mp3"
   },
   {
    "kind": "w",
    "w": "long-term",
    "pos": "",
-   "key": "long-term",
+   "key": "long-term~87caeff0",
    "text": "long-term.",
    "ps": "lˈɔŋtˌɜɹm .",
-   "file": "audio/w/long-term.mp3"
+   "file": "audio/w/long-term~87caeff0.mp3"
   },
   {
    "kind": "w",
@@ -3093,10 +3093,10 @@
    "kind": "w",
    "w": "one of the most ...",
    "pos": "phr.",
-   "key": "one-of-the-most",
+   "key": "one-of-the-most~c8451b20",
    "text": "one of the most.",
    "ps": "wˈʌn ʌv ðə mˈOst .",
-   "file": "audio/w/one-of-the-most.mp3"
+   "file": "audio/w/one-of-the-most~c8451b20.mp3"
   },
   {
    "kind": "w",
@@ -3129,10 +3129,10 @@
    "kind": "w",
    "w": "the Warring States Period",
    "pos": "phr.",
-   "key": "the-warring-states-period",
+   "key": "the-warring-states-period~19d6f613",
    "text": "the Warring States Period.",
    "ps": "ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd .",
-   "file": "audio/w/the-warring-states-period.mp3"
+   "file": "audio/w/the-warring-states-period~19d6f613.mp3"
   },
   {
    "kind": "w",
@@ -3147,10 +3147,10 @@
    "kind": "w",
    "w": "Confucius",
    "pos": "n.",
-   "key": "confucius",
+   "key": "confucius~5ca2be92",
    "text": "Confucius.",
    "ps": "kənfjˈuʃəs .",
-   "file": "audio/w/confucius.mp3"
+   "file": "audio/w/confucius~5ca2be92.mp3"
   },
   {
    "kind": "w",
@@ -3282,10 +3282,10 @@
    "kind": "w",
    "w": "You are welcome.",
    "pos": "phr.",
-   "key": "you-are-welcome",
+   "key": "you-are-welcome~d6a22a18",
    "text": "You are welcome.",
    "ps": "jˌu ɑɹ wˈɛlkəm .",
-   "file": "audio/w/you-are-welcome.mp3"
+   "file": "audio/w/you-are-welcome~d6a22a18.mp3"
   },
   {
    "kind": "w",
@@ -3318,10 +3318,10 @@
    "kind": "w",
    "w": "the Warring States Period",
    "pos": "",
-   "key": "the-warring-states-period",
+   "key": "the-warring-states-period~19d6f613",
    "text": "the Warring States Period.",
    "ps": "ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd .",
-   "file": "audio/w/the-warring-states-period.mp3"
+   "file": "audio/w/the-warring-states-period~19d6f613.mp3"
   },
   {
    "kind": "w",
@@ -3336,10 +3336,10 @@
    "kind": "w",
    "w": "Confucius",
    "pos": "",
-   "key": "confucius",
+   "key": "confucius~5ca2be92",
    "text": "Confucius.",
    "ps": "kənfjˈuʃəs .",
-   "file": "audio/w/confucius.mp3"
+   "file": "audio/w/confucius~5ca2be92.mp3"
   },
   {
    "kind": "w",
@@ -3966,10 +3966,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -4281,10 +4281,10 @@
    "kind": "w",
    "w": "put ... on the Internet",
    "pos": "phr.",
-   "key": "put-on-the-internet",
+   "key": "put-on-the-internet~c6e71d13",
    "text": "put something on the Internet.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˌɔn ði ˈɪntəɹnˌɛt .",
-   "file": "audio/w/put-on-the-internet.mp3"
+   "file": "audio/w/put-on-the-internet~c6e71d13.mp3"
   },
   {
    "kind": "w",
@@ -4299,10 +4299,10 @@
    "kind": "w",
    "w": "Russian",
    "pos": "n.",
-   "key": "russian",
+   "key": "russian~47592386",
    "text": "Russian.",
    "ps": "ɹˈʌʃən .",
-   "file": "audio/w/russian.mp3"
+   "file": "audio/w/russian~47592386.mp3"
   },
   {
    "kind": "w",
@@ -4326,10 +4326,10 @@
    "kind": "w",
    "w": "think of ... as ...",
    "pos": "phr.",
-   "key": "think-of-as",
+   "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
    "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/think-of-as.mp3"
+   "file": "audio/w/think-of-as~f0600e44.mp3"
   },
   {
    "kind": "w",
@@ -4452,10 +4452,10 @@
    "kind": "w",
    "w": "think of ... as ...",
    "pos": "",
-   "key": "think-of-as",
+   "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
    "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/think-of-as.mp3"
+   "file": "audio/w/think-of-as~f0600e44.mp3"
   },
   {
    "kind": "w",
@@ -4488,10 +4488,10 @@
    "kind": "w",
    "w": "Would you like ...?",
    "pos": "",
-   "key": "would-you-like",
-   "text": "Would you like?",
-   "ps": "wˌʊd ju lˈIk ?",
-   "file": "audio/w/would-you-like.mp3"
+   "key": "would-you-like~2c0d98d3",
+   "text": "Would you like something?",
+   "ps": "wˌʊd ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like~2c0d98d3.mp3"
   },
   {
    "kind": "w",
@@ -4524,10 +4524,10 @@
    "kind": "w",
    "w": "How often",
    "pos": "",
-   "key": "how-often",
+   "key": "how-often~4366b0d9",
    "text": "How often.",
    "ps": "hˌW ˈɔfᵊn .",
-   "file": "audio/w/how-often.mp3"
+   "file": "audio/w/how-often~4366b0d9.mp3"
   },
   {
    "kind": "w",
@@ -4587,28 +4587,28 @@
    "kind": "w",
    "w": "Asia",
    "pos": "",
-   "key": "asia",
+   "key": "asia~89dc6f17",
    "text": "Asia.",
    "ps": "ˈAʒə .",
-   "file": "audio/w/asia.mp3"
+   "file": "audio/w/asia~89dc6f17.mp3"
   },
   {
    "kind": "w",
    "w": "invite sb. to sth.",
    "pos": "phr.",
-   "key": "invite-sb-to-sth",
+   "key": "invite-sb-to-sth~726b68ef",
    "text": "invite somebody to something.",
    "ps": "ɪnvˈIt sˈʌmbədi tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/invite-sb-to-sth.mp3"
+   "file": "audio/w/invite-sb-to-sth~726b68ef.mp3"
   },
   {
    "kind": "w",
    "w": "Open Day",
    "pos": "phr.",
-   "key": "open-day",
+   "key": "open-day~abe7b917",
    "text": "Open Day.",
    "ps": "ˈOpᵊn dˈA .",
-   "file": "audio/w/open-day.mp3"
+   "file": "audio/w/open-day~abe7b917.mp3"
   },
   {
    "kind": "w",
@@ -4632,10 +4632,10 @@
    "kind": "w",
    "w": "World Book Day",
    "pos": "phr.",
-   "key": "world-book-day",
+   "key": "world-book-day~e80f401e",
    "text": "World Book Day.",
    "ps": "wˈɜɹld bˈʊk dˈA .",
-   "file": "audio/w/world-book-day.mp3"
+   "file": "audio/w/world-book-day~e80f401e.mp3"
   },
   {
    "kind": "w",
@@ -4686,10 +4686,10 @@
    "kind": "w",
    "w": "enjoy doing sth.",
    "pos": "phr.",
-   "key": "enjoy-doing-sth",
+   "key": "enjoy-doing-sth~3fe20064",
    "text": "enjoy doing something.",
    "ps": "ɪnʤˈY dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/enjoy-doing-sth.mp3"
+   "file": "audio/w/enjoy-doing-sth~3fe20064.mp3"
   },
   {
    "kind": "w",
@@ -4767,19 +4767,19 @@
    "kind": "w",
    "w": "invite sb. to sth.",
    "pos": "",
-   "key": "invite-sb-to-sth",
+   "key": "invite-sb-to-sth~726b68ef",
    "text": "invite somebody to something.",
    "ps": "ɪnvˈIt sˈʌmbədi tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/invite-sb-to-sth.mp3"
+   "file": "audio/w/invite-sb-to-sth~726b68ef.mp3"
   },
   {
    "kind": "w",
    "w": "Open Day",
    "pos": "",
-   "key": "open-day",
+   "key": "open-day~abe7b917",
    "text": "Open Day.",
    "ps": "ˈOpᵊn dˈA .",
-   "file": "audio/w/open-day.mp3"
+   "file": "audio/w/open-day~abe7b917.mp3"
   },
   {
    "kind": "w",
@@ -4803,10 +4803,10 @@
    "kind": "w",
    "w": "World Book Day",
    "pos": "",
-   "key": "world-book-day",
+   "key": "world-book-day~e80f401e",
    "text": "World Book Day.",
    "ps": "wˈɜɹld bˈʊk dˈA .",
-   "file": "audio/w/world-book-day.mp3"
+   "file": "audio/w/world-book-day~e80f401e.mp3"
   },
   {
    "kind": "w",
@@ -4848,10 +4848,10 @@
    "kind": "w",
    "w": "enjoy doing sth.",
    "pos": "",
-   "key": "enjoy-doing-sth",
+   "key": "enjoy-doing-sth~3fe20064",
    "text": "enjoy doing something.",
    "ps": "ɪnʤˈY dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/enjoy-doing-sth.mp3"
+   "file": "audio/w/enjoy-doing-sth~3fe20064.mp3"
   },
   {
    "kind": "w",
@@ -4911,10 +4911,10 @@
    "kind": "w",
    "w": "be sure (that) …",
    "pos": "phr.",
-   "key": "be-sure-that",
+   "key": "be-sure-that~deb391d3",
    "text": "be sure that.",
    "ps": "bi ʃˈʊɹ ðˈæt .",
-   "file": "audio/w/be-sure-that.mp3"
+   "file": "audio/w/be-sure-that~deb391d3.mp3"
   },
   {
    "kind": "s",
@@ -5283,7 +5283,7 @@
    "key": "f679a28e",
    "text": "Wu Hongbo, a visitor from Dalian, recently used AI to plan a tour of Shanxi.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/f679a28e.mp3",
-   "ps": "wˈu hˌʊŋbˈɔ , ɐ vˈɪzəTəɹ fɹʌm dˌɑliˈæn , ɹˈisᵊntli jˈuzd ˈAˌI tə plˈæn ɐ tˈʊɹ ʌv ʃˌɑnʃˈi ."
+   "ps": "wˈu hˌʊŋbˈɔ , ɐ vˈɪzəTəɹ fɹʌm dˌɑljˈɛn , ɹˈisᵊntli jˈuzd ˈAˌI tə plˈæn ɐ tˈʊɹ ʌv ʃˌɑnʃˈi ."
   },
   {
    "kind": "s",
@@ -5427,7 +5427,7 @@
    "key": "2938b617",
    "text": "For example, the AI in Fujian recommends small restaurants with ginger duck, while the one in Guizhou helps people find the best spicy food.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/2938b617.mp3",
-   "ps": "fˌɔɹ ɪɡzˈæmpəl , ði ˈAˌI ɪn fuʤjˈɑn ɹˌɛkəmˈɛndz smˈɔl ɹˈɛstəɹənts wɪð ʤˈɪnʤəɹ dˈʌk , wˌIl ðə wˈʌn ɪn ɡwˌAʤˈO hˈɛlps pˈipᵊl fˈInd ðə bˈɛst spˈIsi fˈud ."
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ði ˈAˌI ɪn fˌuʤjˈɛn ɹˌɛkəmˈɛndz smˈɔl ɹˈɛstəɹənts wɪð ʤˈɪnʤəɹ dˈʌk , wˌIl ðə wˈʌn ɪn ɡwˌAʤˈO hˈɛlps pˈipᵊl fˈInd ðə bˈɛst spˈIsi fˈud ."
   },
   {
    "kind": "s",
@@ -5931,7 +5931,7 @@
    "key": "c2403f5b",
    "text": "Adam: Hi! Yaming. Who is the person you admire the most?",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/c2403f5b.mp3",
-   "ps": "ˈædəm : hˈI ! jˈæmɪŋ . hˌu ɪz ðə pˈɜɹsᵊn ju ədmˈIəɹ ðə mˈOst ?"
+   "ps": "ˈædəm : hˈI ! jˌɑmˈiŋ . hˌu ɪz ðə pˈɜɹsᵊn ju ədmˈIəɹ ðə mˈOst ?"
   },
   {
    "kind": "s",
@@ -5940,7 +5940,7 @@
    "key": "77f27144",
    "text": "Yaming: My favorite person is Mozi.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/77f27144.mp3",
-   "ps": "jˈæmɪŋ : mˌI fˈAvəɹət pˈɜɹsᵊn ɪz mˌɔdzˈə ."
+   "ps": "jˌɑmˈiŋ : mˌI fˈAvəɹət pˈɜɹsᵊn ɪz mˌɔdzˈə ."
   },
   {
    "kind": "s",
@@ -5958,7 +5958,7 @@
    "key": "cec021d6",
    "text": "Yaming: He is one of the most inspiring people in Chinese history.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/cec021d6.mp3",
-   "ps": "jˈæmɪŋ : hˌi ɪz wˈʌn ʌv ðə mˈOst ɪnspˈIəɹɪŋ pˈipᵊl ɪn ʧˌInˈiz hˈɪstəɹi ."
+   "ps": "jˌɑmˈiŋ : hˌi ɪz wˈʌn ʌv ðə mˈOst ɪnspˈIəɹɪŋ pˈipᵊl ɪn ʧˌInˈiz hˈɪstəɹi ."
   },
   {
    "kind": "s",
@@ -5976,7 +5976,7 @@
    "key": "3fcb818f",
    "text": "Yaming: He lived more than 2000 years ago, during the Warring States Period.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/3fcb818f.mp3",
-   "ps": "jˈæmɪŋ : hˌi lˈɪvd mˈɔɹ ðən tˈu θˈWzᵊnd jˈɪɹz əɡˈO , dˈʊɹɪŋ ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd ."
+   "ps": "jˌɑmˈiŋ : hˌi lˈɪvd mˈɔɹ ðən tˈu θˈWzᵊnd jˈɪɹz əɡˈO , dˈʊɹɪŋ ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd ."
   },
   {
    "kind": "s",
@@ -5994,7 +5994,7 @@
    "key": "d600d57b",
    "text": "Yaming: Yes, indeed. His ideas live on.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/d600d57b.mp3",
-   "ps": "jˈæmɪŋ : jˈɛs , ɪndˈid . hˌɪz Idˈiəz lˈɪv ˌɔn ."
+   "ps": "jˌɑmˈiŋ : jˈɛs , ɪndˈid . hˌɪz Idˈiəz lˈɪv ˌɔn ."
   },
   {
    "kind": "s",
@@ -6012,7 +6012,7 @@
    "key": "bad5c680",
    "text": "Yaming: He thought everyone should show kindness and care to others.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/bad5c680.mp3",
-   "ps": "jˈæmɪŋ : hˌi θˈɔt ˈɛvɹiwən ʃˌʊd ʃˈO kˈIndnəs ænd kˈɛɹ tʊ ˈʌðəɹz ."
+   "ps": "jˌɑmˈiŋ : hˌi θˈɔt ˈɛvɹiwən ʃˌʊd ʃˈO kˈIndnəs ænd kˈɛɹ tʊ ˈʌðəɹz ."
   },
   {
    "kind": "s",
@@ -6030,7 +6030,7 @@
    "key": "a9d28c41",
    "text": "Yaming: We should certainly learn from him and work together to build a peaceful world.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/a9d28c41.mp3",
-   "ps": "jˈæmɪŋ : wˌi ʃˌʊd sˈɜɹtnli lˈɜɹn fɹʌm hˌɪm ænd wˈɜɹk təɡˈɛðəɹ tə bˈɪld ɐ pˈisfᵊl wˈɜɹld ."
+   "ps": "jˌɑmˈiŋ : wˌi ʃˌʊd sˈɜɹtnli lˈɜɹn fɹʌm hˌɪm ænd wˈɜɹk təɡˈɛðəɹ tə bˈɪld ɐ pˈisfᵊl wˈɜɹld ."
   },
   {
    "kind": "s",
@@ -6048,7 +6048,7 @@
    "key": "49da9cec",
    "text": "Yaming: He was also the inventor of the kite.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/49da9cec.mp3",
-   "ps": "jˈæmɪŋ : hˌi wʌz ˈɔlsO ði ɪnvˈɛntəɹ ʌv ðə kˈIt ."
+   "ps": "jˌɑmˈiŋ : hˌi wʌz ˈɔlsO ði ɪnvˈɛntəɹ ʌv ðə kˈIt ."
   },
   {
    "kind": "s",
@@ -6066,7 +6066,7 @@
    "key": "8d76e775",
    "text": "Yaming: You are welcome.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/8d76e775.mp3",
-   "ps": "jˈæmɪŋ : jˌu ɑɹ wˈɛlkəm ."
+   "ps": "jˌɑmˈiŋ : jˌu ɑɹ wˈɛlkəm ."
   },
   {
    "kind": "s",

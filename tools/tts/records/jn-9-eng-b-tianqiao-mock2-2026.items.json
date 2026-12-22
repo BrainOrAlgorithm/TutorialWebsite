@@ -9,28 +9,28 @@
    "kind": "w",
    "w": "shouldn't",
    "pos": "",
-   "key": "shouldn-t",
+   "key": "shouldn-t~0b70261f",
    "text": "shouldn't.",
    "ps": "ʃˈʊdᵊnt .",
-   "file": "audio/w/shouldn-t.mp3"
+   "file": "audio/w/shouldn-t~0b70261f.mp3"
   },
   {
    "kind": "w",
    "w": "Would you like ...?",
    "pos": "",
-   "key": "would-you-like",
-   "text": "Would you like?",
-   "ps": "wˌʊd ju lˈIk ?",
-   "file": "audio/w/would-you-like.mp3"
+   "key": "would-you-like~2c0d98d3",
+   "text": "Would you like something?",
+   "ps": "wˌʊd ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like~2c0d98d3.mp3"
   },
   {
    "kind": "w",
    "w": "How often ...?",
    "pos": "",
-   "key": "how-often",
+   "key": "how-often~8d2d7ec8",
    "text": "How often?",
    "ps": "hˌW ˈɔfᵊn ?",
-   "file": "audio/w/how-often.mp3"
+   "file": "audio/w/how-often~8d2d7ec8.mp3"
   },
   {
    "kind": "w",
@@ -117,10 +117,10 @@
    "kind": "w",
    "w": "Britain",
    "pos": "",
-   "key": "britain",
+   "key": "britain~6f2e8040",
    "text": "Britain.",
    "ps": "bɹˈɪtᵊn .",
-   "file": "audio/w/britain.mp3"
+   "file": "audio/w/britain~6f2e8040.mp3"
   },
   {
    "kind": "w",
@@ -144,10 +144,10 @@
    "kind": "w",
    "w": "it's time to do sth",
    "pos": "phr.",
-   "key": "it-s-time-to-do-sth",
+   "key": "it-s-time-to-do-sth~ecad9450",
    "text": "it's time to do something.",
    "ps": "ɪts tˈIm tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-time-to-do-sth.mp3"
+   "file": "audio/w/it-s-time-to-do-sth~ecad9450.mp3"
   },
   {
    "kind": "w",
@@ -171,19 +171,19 @@
    "kind": "w",
    "w": "Sports Day",
    "pos": "n.",
-   "key": "sports-day",
+   "key": "sports-day~0ca397dc",
    "text": "Sports Day.",
    "ps": "spˈɔɹts dˈA .",
-   "file": "audio/w/sports-day.mp3"
+   "file": "audio/w/sports-day~0ca397dc.mp3"
   },
   {
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
@@ -297,19 +297,19 @@
    "kind": "w",
    "w": "tug-of-war",
    "pos": "n.",
-   "key": "tug-of-war",
+   "key": "tug-of-war~c5a1e504",
    "text": "tug-of-war.",
    "ps": "tˈʌɡʌvwˈɔɹ .",
-   "file": "audio/w/tug-of-war.mp3"
+   "file": "audio/w/tug-of-war~c5a1e504.mp3"
   },
   {
    "kind": "w",
    "w": "three-legged race",
    "pos": "n.",
-   "key": "three-legged-race",
+   "key": "three-legged-race~30a3cc4b",
    "text": "three-legged race.",
    "ps": "θɹˌilˈɛɡɪd ɹˈAs .",
-   "file": "audio/w/three-legged-race.mp3"
+   "file": "audio/w/three-legged-race~30a3cc4b.mp3"
   },
   {
    "kind": "w",
@@ -396,10 +396,10 @@
    "kind": "w",
    "w": "sign-up",
    "pos": "n.",
-   "key": "sign-up",
+   "key": "sign-up~3e615ebe",
    "text": "sign-up.",
    "ps": "sˈInˌʌp .",
-   "file": "audio/w/sign-up.mp3"
+   "file": "audio/w/sign-up~3e615ebe.mp3"
   },
   {
    "kind": "w",
@@ -423,10 +423,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -468,10 +468,10 @@
    "kind": "w",
    "w": "Student Union",
    "pos": "n.",
-   "key": "student-union",
+   "key": "student-union~46b26ea7",
    "text": "Student Union.",
    "ps": "stˈudᵊnt jˈunjən .",
-   "file": "audio/w/student-union.mp3"
+   "file": "audio/w/student-union~46b26ea7.mp3"
   },
   {
    "kind": "w",
@@ -540,10 +540,10 @@
    "kind": "w",
    "w": "Sports Day",
    "pos": "",
-   "key": "sports-day",
+   "key": "sports-day~0ca397dc",
    "text": "Sports Day.",
    "ps": "spˈɔɹts dˈA .",
-   "file": "audio/w/sports-day.mp3"
+   "file": "audio/w/sports-day~0ca397dc.mp3"
   },
   {
    "kind": "w",
@@ -585,19 +585,19 @@
    "kind": "w",
    "w": "tug-of-war",
    "pos": "",
-   "key": "tug-of-war",
+   "key": "tug-of-war~c5a1e504",
    "text": "tug-of-war.",
    "ps": "tˈʌɡʌvwˈɔɹ .",
-   "file": "audio/w/tug-of-war.mp3"
+   "file": "audio/w/tug-of-war~c5a1e504.mp3"
   },
   {
    "kind": "w",
    "w": "three-legged race",
    "pos": "",
-   "key": "three-legged-race",
+   "key": "three-legged-race~30a3cc4b",
    "text": "three-legged race.",
    "ps": "θɹˌilˈɛɡɪd ɹˈAs .",
-   "file": "audio/w/three-legged-race.mp3"
+   "file": "audio/w/three-legged-race~30a3cc4b.mp3"
   },
   {
    "kind": "w",
@@ -648,10 +648,10 @@
    "kind": "w",
    "w": "Student Union",
    "pos": "",
-   "key": "student-union",
+   "key": "student-union~46b26ea7",
    "text": "Student Union.",
    "ps": "stˈudᵊnt jˈunjən .",
-   "file": "audio/w/student-union.mp3"
+   "file": "audio/w/student-union~46b26ea7.mp3"
   },
   {
    "kind": "w",
@@ -999,10 +999,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -1377,10 +1377,10 @@
    "kind": "w",
    "w": "Peking Opera",
    "pos": "n.",
-   "key": "peking-opera",
+   "key": "peking-opera~debc06a6",
    "text": "Peking Opera.",
    "ps": "pˌikˈɪŋ ˈɑpəɹə .",
-   "file": "audio/w/peking-opera.mp3"
+   "file": "audio/w/peking-opera~debc06a6.mp3"
   },
   {
    "kind": "w",
@@ -1584,10 +1584,10 @@
    "kind": "w",
    "w": "the Three Kingdoms",
    "pos": "n.",
-   "key": "the-three-kingdoms",
+   "key": "the-three-kingdoms~de9cc26e",
    "text": "the Three Kingdoms.",
    "ps": "ðə θɹˈi kˈɪŋdəmz .",
-   "file": "audio/w/the-three-kingdoms.mp3"
+   "file": "audio/w/the-three-kingdoms~de9cc26e.mp3"
   },
   {
    "kind": "w",
@@ -1611,10 +1611,10 @@
    "kind": "w",
    "w": "either ... or ...",
    "pos": "phr.",
-   "key": "either-or",
-   "text": "either something or.",
-   "ps": "ˈiðəɹ sˈʌmθˌɪŋ ɔɹ .",
-   "file": "audio/w/either-or.mp3"
+   "key": "either-or~33bc26d5",
+   "text": "either something or something.",
+   "ps": "ˈiðəɹ sˈʌmθˌɪŋ ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/either-or~33bc26d5.mp3"
   },
   {
    "kind": "w",
@@ -1683,19 +1683,19 @@
    "kind": "w",
    "w": "Romance of the Three Kingdoms",
    "pos": "n.",
-   "key": "romance-of-the-three-kingdoms",
+   "key": "romance-of-the-three-kingdoms~7413f2ee",
    "text": "Romance of the Three Kingdoms.",
    "ps": "ɹOmˈæns ʌv ðə θɹˈi kˈɪŋdəmz .",
-   "file": "audio/w/romance-of-the-three-kingdoms.mp3"
+   "file": "audio/w/romance-of-the-three-kingdoms~7413f2ee.mp3"
   },
   {
    "kind": "w",
    "w": "Water Margin",
    "pos": "n.",
-   "key": "water-margin",
+   "key": "water-margin~23aa2f5e",
    "text": "Water Margin.",
    "ps": "wˈɔTəɹ mˈɑɹʤən .",
-   "file": "audio/w/water-margin.mp3"
+   "file": "audio/w/water-margin~23aa2f5e.mp3"
   },
   {
    "kind": "w",
@@ -1809,10 +1809,10 @@
    "kind": "w",
    "w": "tell the difference between ... and ...",
    "pos": "phr.",
-   "key": "tell-the-difference-between-and",
-   "text": "tell the difference between something and.",
-   "ps": "tˈɛl ðə dˈɪfəɹəns bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/tell-the-difference-between-and.mp3"
+   "key": "tell-the-difference-between-and~ab0b32b5",
+   "text": "tell the difference between something and something.",
+   "ps": "tˈɛl ðə dˈɪfəɹəns bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-the-difference-between-and~ab0b32b5.mp3"
   },
   {
    "kind": "w",
@@ -1845,10 +1845,10 @@
    "kind": "w",
    "w": "Peking Opera",
    "pos": "",
-   "key": "peking-opera",
+   "key": "peking-opera~debc06a6",
    "text": "Peking Opera.",
    "ps": "pˌikˈɪŋ ˈɑpəɹə .",
-   "file": "audio/w/peking-opera.mp3"
+   "file": "audio/w/peking-opera~debc06a6.mp3"
   },
   {
    "kind": "w",
@@ -1917,10 +1917,10 @@
    "kind": "w",
    "w": "the former / the latter",
    "pos": "",
-   "key": "the-former-the-latter",
-   "text": "the former.",
-   "ps": "ðə fˈɔɹməɹ .",
-   "file": "audio/w/the-former-the-latter.mp3"
+   "key": "the-former-the-latter~98f581a5",
+   "text": "the former or the latter.",
+   "ps": "ðə fˈɔɹməɹ ɔɹ ðə lˈæTəɹ .",
+   "file": "audio/w/the-former-the-latter~98f581a5.mp3"
   },
   {
    "kind": "w",
@@ -2106,10 +2106,10 @@
    "kind": "w",
    "w": "well-known",
    "pos": "adj.",
-   "key": "well-known",
+   "key": "well-known~43d5685b",
    "text": "well-known.",
    "ps": "wˌɛlnˈOn .",
-   "file": "audio/w/well-known.mp3"
+   "file": "audio/w/well-known~43d5685b.mp3"
   },
   {
    "kind": "w",
@@ -2511,10 +2511,10 @@
    "kind": "w",
    "w": "adj. + enough to do sth",
    "pos": "phr.",
-   "key": "adj-enough-to-do-sth",
+   "key": "adj-enough-to-do-sth~0b071cdc",
    "text": "adjective, enough to do something.",
    "ps": "ˈæʤəktɪv , ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/adj-enough-to-do-sth.mp3"
+   "file": "audio/w/adj-enough-to-do-sth~0b071cdc.mp3"
   },
   {
    "kind": "w",
@@ -3366,10 +3366,10 @@
    "kind": "w",
    "w": "What can I do for you?",
    "pos": "phr.",
-   "key": "what-can-i-do-for-you",
+   "key": "what-can-i-do-for-you~f7aa2578",
    "text": "What can I do for you?",
    "ps": "wˌʌt kæn ˌI dˈu fɔɹ ju ?",
-   "file": "audio/w/what-can-i-do-for-you.mp3"
+   "file": "audio/w/what-can-i-do-for-you~f7aa2578.mp3"
   },
   {
    "kind": "w",
@@ -3438,10 +3438,10 @@
    "kind": "w",
    "w": "not ... until ...",
    "pos": "phr.",
-   "key": "not-until",
-   "text": "not something until.",
-   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl .",
-   "file": "audio/w/not-until.mp3"
+   "key": "not-until~6cca51a2",
+   "text": "not something until something.",
+   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-until~6cca51a2.mp3"
   },
   {
    "kind": "w",
@@ -3528,10 +3528,10 @@
    "kind": "w",
    "w": "the Maritime Silk Road",
    "pos": "n.",
-   "key": "the-maritime-silk-road",
+   "key": "the-maritime-silk-road~89375ebb",
    "text": "the Maritime Silk Road.",
    "ps": "ðə mˈɛɹətˌIm sˈɪlk ɹˈOd .",
-   "file": "audio/w/the-maritime-silk-road.mp3"
+   "file": "audio/w/the-maritime-silk-road~89375ebb.mp3"
   },
   {
    "kind": "w",
@@ -3573,10 +3573,10 @@
    "kind": "w",
    "w": "Excuse me.",
    "pos": "",
-   "key": "excuse-me",
+   "key": "excuse-me~7635f880",
    "text": "Excuse me.",
    "ps": "ɪkskjˈuz mˌi .",
-   "file": "audio/w/excuse-me.mp3"
+   "file": "audio/w/excuse-me~7635f880.mp3"
   },
   {
    "kind": "w",
@@ -3627,10 +3627,10 @@
    "kind": "w",
    "w": "not ... until ...",
    "pos": "",
-   "key": "not-until",
-   "text": "not something until.",
-   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl .",
-   "file": "audio/w/not-until.mp3"
+   "key": "not-until~6cca51a2",
+   "text": "not something until something.",
+   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-until~6cca51a2.mp3"
   },
   {
    "kind": "w",
@@ -3681,19 +3681,19 @@
    "kind": "w",
    "w": "the Maritime Silk Road",
    "pos": "",
-   "key": "the-maritime-silk-road",
+   "key": "the-maritime-silk-road~89375ebb",
    "text": "the Maritime Silk Road.",
    "ps": "ðə mˈɛɹətˌIm sˈɪlk ɹˈOd .",
-   "file": "audio/w/the-maritime-silk-road.mp3"
+   "file": "audio/w/the-maritime-silk-road~89375ebb.mp3"
   },
   {
    "kind": "w",
    "w": "My pleasure.",
    "pos": "",
-   "key": "my-pleasure",
+   "key": "my-pleasure~b8427548",
    "text": "My pleasure.",
    "ps": "mˌI plˈɛʒəɹ .",
-   "file": "audio/w/my-pleasure.mp3"
+   "file": "audio/w/my-pleasure~b8427548.mp3"
   },
   {
    "kind": "w",
@@ -3897,10 +3897,10 @@
    "kind": "w",
    "w": "(not) ... at all",
    "pos": "phr.",
-   "key": "not-at-all",
+   "key": "not-at-all~f8931375",
    "text": "not something at all.",
    "ps": "nˌɑt sˈʌmθˌɪŋ æt ˈɔl .",
-   "file": "audio/w/not-at-all.mp3"
+   "file": "audio/w/not-at-all~f8931375.mp3"
   },
   {
    "kind": "w",
@@ -3915,10 +3915,10 @@
    "kind": "w",
    "w": "get sb/sth to do sth",
    "pos": "phr.",
-   "key": "get-sb-sth-to-do-sth",
-   "text": "get somebody to do something.",
-   "ps": "ɡɛt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/get-sb-sth-to-do-sth.mp3"
+   "key": "get-sb-sth-to-do-sth~b82ae959",
+   "text": "get somebody or something to do something.",
+   "ps": "ɡɛt sˈʌmbədi ɔɹ sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-sb-sth-to-do-sth~b82ae959.mp3"
   },
   {
    "kind": "w",
@@ -4095,19 +4095,19 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
    "w": "leave sth to sb/sth",
    "pos": "phr.",
-   "key": "leave-sth-to-sb-sth",
-   "text": "leave something to somebody.",
-   "ps": "lˈiv sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/leave-sth-to-sb-sth.mp3"
+   "key": "leave-sth-to-sb-sth~685c58b5",
+   "text": "leave something to somebody or something.",
+   "ps": "lˈiv sˈʌmθˌɪŋ tə sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/leave-sth-to-sb-sth~685c58b5.mp3"
   },
   {
    "kind": "w",
@@ -4311,10 +4311,10 @@
    "kind": "w",
    "w": "24-year-old",
    "pos": "adj.",
-   "key": "24-year-old",
+   "key": "24-year-old~78a3e75b",
    "text": "24-year-old.",
    "ps": "twˈɛnti fˈɔɹ jˈɪɹ ˈOld .",
-   "file": "audio/w/24-year-old.mp3"
+   "file": "audio/w/24-year-old~78a3e75b.mp3"
   },
   {
    "kind": "w",
@@ -4374,10 +4374,10 @@
    "kind": "w",
    "w": "e-bike",
    "pos": "n.",
-   "key": "e-bike",
+   "key": "e-bike~879f4cfa",
    "text": "e-bike.",
    "ps": "ˈibˌIk .",
-   "file": "audio/w/e-bike.mp3"
+   "file": "audio/w/e-bike~879f4cfa.mp3"
   },
   {
    "kind": "w",
@@ -4473,19 +4473,19 @@
    "kind": "w",
    "w": "second-hand",
    "pos": "adj.",
-   "key": "second-hand",
+   "key": "second-hand~d8c2f761",
    "text": "second-hand.",
    "ps": "sˈɛkəndhˌænd .",
-   "file": "audio/w/second-hand.mp3"
+   "file": "audio/w/second-hand~d8c2f761.mp3"
   },
   {
    "kind": "w",
    "w": "money-saving",
    "pos": "adj.",
-   "key": "money-saving",
+   "key": "money-saving~23c510a4",
    "text": "money-saving.",
    "ps": "mˌʌnisˈAvɪŋ .",
-   "file": "audio/w/money-saving.mp3"
+   "file": "audio/w/money-saving~23c510a4.mp3"
   },
   {
    "kind": "w",
@@ -4527,10 +4527,10 @@
    "kind": "w",
    "w": "not only ... but (also) ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~5adf8c23",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~5adf8c23.mp3"
   },
   {
    "kind": "w",
@@ -4599,10 +4599,10 @@
    "kind": "w",
    "w": "QR code",
    "pos": "n.",
-   "key": "qr-code",
+   "key": "qr-code~ba6c61c3",
    "text": "QR code.",
    "ps": "kjˌuˈɑɹ kˈOd .",
-   "file": "audio/w/qr-code.mp3"
+   "file": "audio/w/qr-code~ba6c61c3.mp3"
   },
   {
    "kind": "w",
@@ -4725,10 +4725,10 @@
    "kind": "w",
    "w": "live a ... life",
    "pos": "phr.",
-   "key": "live-a-life",
+   "key": "live-a-life~40f48614",
    "text": "live a life.",
    "ps": "lˈɪv ɐ lˈIf .",
-   "file": "audio/w/live-a-life.mp3"
+   "file": "audio/w/live-a-life~40f48614.mp3"
   },
   {
    "kind": "w",
@@ -4770,10 +4770,10 @@
    "kind": "w",
    "w": "e-bike",
    "pos": "",
-   "key": "e-bike",
+   "key": "e-bike~879f4cfa",
    "text": "e-bike.",
    "ps": "ˈibˌIk .",
-   "file": "audio/w/e-bike.mp3"
+   "file": "audio/w/e-bike~879f4cfa.mp3"
   },
   {
    "kind": "w",
@@ -4788,10 +4788,10 @@
    "kind": "w",
    "w": "used / second-hand",
    "pos": "",
-   "key": "used-second-hand",
-   "text": "used.",
-   "ps": "jˈuzd .",
-   "file": "audio/w/used-second-hand.mp3"
+   "key": "used-second-hand~a988321b",
+   "text": "used or second-hand.",
+   "ps": "jˈuzd ɔɹ sˈɛkəndhˌænd .",
+   "file": "audio/w/used-second-hand~a988321b.mp3"
   },
   {
    "kind": "w",
@@ -4824,10 +4824,10 @@
    "kind": "w",
    "w": "scan QR codes",
    "pos": "",
-   "key": "scan-qr-codes",
+   "key": "scan-qr-codes~e71f96e1",
    "text": "scan QR codes.",
    "ps": "skˈæn kjˌuˈɑɹ kˈOdz .",
-   "file": "audio/w/scan-qr-codes.mp3"
+   "file": "audio/w/scan-qr-codes~e71f96e1.mp3"
   },
   {
    "kind": "w",
@@ -4851,10 +4851,10 @@
    "kind": "w",
    "w": "ping-pong bat",
    "pos": "",
-   "key": "ping-pong-bat",
+   "key": "ping-pong-bat~ab14c89d",
    "text": "ping-pong bat.",
    "ps": "pˈɪŋpˌɔŋ bˈæt .",
-   "file": "audio/w/ping-pong-bat.mp3"
+   "file": "audio/w/ping-pong-bat~ab14c89d.mp3"
   },
   {
    "kind": "w",
@@ -4959,10 +4959,10 @@
    "kind": "w",
    "w": "help sb. (to) do sth.",
    "pos": "phr.",
-   "key": "help-sb-to-do-sth",
+   "key": "help-sb-to-do-sth~774537f7",
    "text": "help somebody to do something.",
    "ps": "hˈɛlp sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-to-do-sth.mp3"
+   "file": "audio/w/help-sb-to-do-sth~774537f7.mp3"
   },
   {
    "kind": "w",
@@ -5058,10 +5058,10 @@
    "kind": "w",
    "w": "to-do list",
    "pos": "n.",
-   "key": "to-do-list",
+   "key": "to-do-list~faf8041e",
    "text": "to-do list.",
    "ps": "tədˈu lˈɪst .",
-   "file": "audio/w/to-do-list.mp3"
+   "file": "audio/w/to-do-list~faf8041e.mp3"
   },
   {
    "kind": "w",
@@ -5094,10 +5094,10 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
@@ -5166,10 +5166,10 @@
    "kind": "w",
    "w": "to-do list",
    "pos": "",
-   "key": "to-do-list",
+   "key": "to-do-list~faf8041e",
    "text": "to-do list.",
    "ps": "tədˈu lˈɪst .",
-   "file": "audio/w/to-do-list.mp3"
+   "file": "audio/w/to-do-list~faf8041e.mp3"
   },
   {
    "kind": "w",
@@ -5202,10 +5202,10 @@
    "kind": "w",
    "w": "what I have learned",
    "pos": "phr.",
-   "key": "what-i-have-learned",
+   "key": "what-i-have-learned~5b69d021",
    "text": "what I have learned.",
    "ps": "wˌʌt ˌI hæv lˈɜɹnd .",
-   "file": "audio/w/what-i-have-learned.mp3"
+   "file": "audio/w/what-i-have-learned~5b69d021.mp3"
   },
   {
    "kind": "w",
@@ -5644,9 +5644,9 @@
    "sec": "sec-1-g2",
    "en": "Typical characters are ▲, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
    "key": "b91e7fa2",
-   "text": "Typical characters are , who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+   "text": "Typical characters are blank, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b91e7fa2.mp3",
-   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ɑɹ , hˌu wʌz pˈWəɹfᵊl bˌʌt kɹˈuᵊl ɪn ðə tˈIm ʌv ðə θɹˈi kˈɪŋdəmz , ænd ʧˈin hwˈA , hˌu pˌʊt ðə nˈæʃənᵊl hˈɪɹO juˈA fˈA tə dˈɛθ ."
+   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ɑɹ blˈæŋk , hˌu wʌz pˈWəɹfᵊl bˌʌt kɹˈuᵊl ɪn ðə tˈIm ʌv ðə θɹˈi kˈɪŋdəmz , ænd ʧˈin hwˈA , hˌu pˌʊt ðə nˈæʃənᵊl hˈɪɹO jwˈɛ fˈA tə dˈɛθ ."
   },
   {
    "kind": "s",
@@ -6438,7 +6438,7 @@
    "key": "3090610e",
    "text": "Li Weiqi, a 24-year-old man working in Shenzhen, is smart with his money.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/3090610e.mp3",
-   "ps": "lˈi wˌAʧˈi , ɐ twˈɛnti fˈɔɹ jˈɪɹ ˈOld mˈæn wˈɜɹkɪŋ ɪn ʃˌɛnʒˈɛn , ɪz smˈɑɹt wɪð hɪz mˈʌni ."
+   "ps": "lˈi wˌAʧˈi , ɐ twˈɛnti fˈɔɹ jˈɪɹ ˈOld mˈæn wˈɜɹkɪŋ ɪn ʃˌɛnʤˈɛn , ɪz smˈɑɹt wɪð hɪz mˈʌni ."
   },
   {
    "kind": "s",

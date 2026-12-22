@@ -2,7 +2,6 @@
  "id": "jn-9-eng-b-shanghe-mock2-2026",
  "unknown": [
   "Annie=ˈæni",
-  "Provine=pɹˈɑvIn",
   "Schacht=ʃˈækt",
   "Superbike=sˈupəɹbˌIk",
   "pinkstars=pˈɪŋkstɑɹz",
@@ -22,10 +21,10 @@
    "kind": "w",
    "w": "How far ...?",
    "pos": "",
-   "key": "how-far",
+   "key": "how-far~558838cf",
    "text": "How far?",
    "ps": "hˌW fˈɑɹ ?",
-   "file": "audio/w/how-far.mp3"
+   "file": "audio/w/how-far~558838cf.mp3"
   },
   {
    "kind": "w",
@@ -96,7 +95,7 @@
    "pos": "",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -265,10 +264,10 @@
    "kind": "w",
    "w": "cut ... open",
    "pos": "phr.",
-   "key": "cut-open",
+   "key": "cut-open~1cef15cb",
    "text": "cut something open.",
    "ps": "kˈʌt sˈʌmθˌɪŋ ˈOpᵊn .",
-   "file": "audio/w/cut-open.mp3"
+   "file": "audio/w/cut-open~1cef15cb.mp3"
   },
   {
    "kind": "w",
@@ -337,10 +336,10 @@
    "kind": "w",
    "w": "compress",
    "pos": "v.",
-   "key": "compress_v",
+   "key": "compress",
    "text": "compress.",
    "ps": "kəmpɹˈɛs .",
-   "file": "audio/w/compress_v.mp3"
+   "file": "audio/w/compress.mp3"
   },
   {
    "kind": "w",
@@ -537,7 +536,7 @@
    "pos": "",
    "key": "compress",
    "text": "compress.",
-   "ps": "kˈɑmpɹˌɛs .",
+   "ps": "kəmpɹˈɛs .",
    "file": "audio/w/compress.mp3"
   },
   {
@@ -697,10 +696,10 @@
    "kind": "w",
    "w": "invite",
    "pos": "v.",
-   "key": "invite_v",
+   "key": "invite",
    "text": "invite.",
    "ps": "ɪnvˈIt .",
-   "file": "audio/w/invite_v.mp3"
+   "file": "audio/w/invite.mp3"
   },
   {
    "kind": "w",
@@ -861,7 +860,7 @@
    "pos": "",
    "key": "invite",
    "text": "invite.",
-   "ps": "ˈɪnvˌIt .",
+   "ps": "ɪnvˈIt .",
    "file": "audio/w/invite.mp3"
   },
   {
@@ -1066,10 +1065,10 @@
    "kind": "w",
    "w": "focus ... on",
    "pos": "phr.",
-   "key": "focus-on",
+   "key": "focus-on~89993e92",
    "text": "focus something on something.",
    "ps": "fˈOkəs sˈʌmθˌɪŋ ˌɔn sˈʌmθˌɪŋ .",
-   "file": "audio/w/focus-on.mp3"
+   "file": "audio/w/focus-on~89993e92.mp3"
   },
   {
    "kind": "w",
@@ -1192,10 +1191,10 @@
    "kind": "w",
    "w": "keep sth + adj.",
    "pos": "phr.",
-   "key": "keep-sth-adj",
+   "key": "keep-sth-adj~cced22ed",
    "text": "keep something.",
    "ps": "kˈip sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-sth-adj.mp3"
+   "file": "audio/w/keep-sth-adj~cced22ed.mp3"
   },
   {
    "kind": "w",
@@ -1282,10 +1281,10 @@
    "kind": "w",
    "w": "long-term",
    "pos": "adj.",
-   "key": "long-term",
+   "key": "long-term~87caeff0",
    "text": "long-term.",
    "ps": "lˈɔŋtˌɜɹm .",
-   "file": "audio/w/long-term.mp3"
+   "file": "audio/w/long-term~87caeff0.mp3"
   },
   {
    "kind": "w",
@@ -1408,10 +1407,10 @@
    "kind": "w",
    "w": "combine ... with ...",
    "pos": "phr.",
-   "key": "combine-with",
+   "key": "combine-with~aca1d23a",
    "text": "combine something with something.",
    "ps": "kəmbˈIn sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/combine-with.mp3"
+   "file": "audio/w/combine-with~aca1d23a.mp3"
   },
   {
    "kind": "w",
@@ -1444,10 +1443,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -1606,10 +1605,10 @@
    "kind": "w",
    "w": "combine ... with ...",
    "pos": "",
-   "key": "combine-with",
+   "key": "combine-with~aca1d23a",
    "text": "combine something with something.",
    "ps": "kəmbˈIn sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/combine-with.mp3"
+   "file": "audio/w/combine-with~aca1d23a.mp3"
   },
   {
    "kind": "w",
@@ -1687,10 +1686,10 @@
    "kind": "w",
    "w": "German",
    "pos": "adj.",
-   "key": "german",
+   "key": "german~11100833",
    "text": "German.",
    "ps": "ʤˈɜɹmən .",
-   "file": "audio/w/german.mp3"
+   "file": "audio/w/german~11100833.mp3"
   },
   {
    "kind": "w",
@@ -2389,10 +2388,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -2578,10 +2577,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -2596,10 +2595,10 @@
    "kind": "w",
    "w": "... speaking",
    "pos": "phr.",
-   "key": "speaking",
+   "key": "speaking~2844eafd",
    "text": "something speaking.",
    "ps": "sˈʌmθˌɪŋ spˈikɪŋ .",
-   "file": "audio/w/speaking.mp3"
+   "file": "audio/w/speaking~2844eafd.mp3"
   },
   {
    "kind": "w",
@@ -2614,10 +2613,10 @@
    "kind": "w",
    "w": "It's nice of sb to do sth",
    "pos": "phr.",
-   "key": "it-s-nice-of-sb-to-do-sth",
+   "key": "it-s-nice-of-sb-to-do-sth~193d1156",
    "text": "It's nice of somebody to do something.",
    "ps": "ˌɪts nˈIs ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-nice-of-sb-to-do-sth.mp3"
+   "file": "audio/w/it-s-nice-of-sb-to-do-sth~193d1156.mp3"
   },
   {
    "kind": "w",
@@ -2650,10 +2649,10 @@
    "kind": "w",
    "w": "I'd like to ... (= I would like to)",
    "pos": "phr.",
-   "key": "i-d-like-to-i-would-like-to",
-   "text": "I'd like to something = I would like to.",
-   "ps": "ˌId lˈIk tə sˈʌmθˌɪŋ ˈikwᵊlz ˌI wʊd lˈIk tu .",
-   "file": "audio/w/i-d-like-to-i-would-like-to.mp3"
+   "key": "i-d-like-to-i-would-like-to~98413281",
+   "text": "I'd like to something, I would like to.",
+   "ps": "ˌId lˈIk tə sˈʌmθˌɪŋ , ˌI wʊd lˈIk tu .",
+   "file": "audio/w/i-d-like-to-i-would-like-to~98413281.mp3"
   },
   {
    "kind": "w",
@@ -2668,10 +2667,10 @@
    "kind": "w",
    "w": "o'clock",
    "pos": "adv.",
-   "key": "o-clock",
+   "key": "o-clock~5fc7021f",
    "text": "o'clock.",
    "ps": "əklˈɑk .",
-   "file": "audio/w/o-clock.mp3"
+   "file": "audio/w/o-clock~5fc7021f.mp3"
   },
   {
    "kind": "w",
@@ -2713,10 +2712,10 @@
    "kind": "w",
    "w": "See you then.",
    "pos": "phr.",
-   "key": "see-you-then",
+   "key": "see-you-then~2797237c",
    "text": "See you then.",
    "ps": "sˈi ju ðˈɛn .",
-   "file": "audio/w/see-you-then.mp3"
+   "file": "audio/w/see-you-then~2797237c.mp3"
   },
   {
    "kind": "w",
@@ -2731,10 +2730,10 @@
    "kind": "w",
    "w": "It's nice of sb to do sth",
    "pos": "",
-   "key": "it-s-nice-of-sb-to-do-sth",
+   "key": "it-s-nice-of-sb-to-do-sth~193d1156",
    "text": "It's nice of somebody to do something.",
    "ps": "ˌɪts nˈIs ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-nice-of-sb-to-do-sth.mp3"
+   "file": "audio/w/it-s-nice-of-sb-to-do-sth~193d1156.mp3"
   },
   {
    "kind": "w",
@@ -2776,10 +2775,10 @@
    "kind": "w",
    "w": "What time ...?",
    "pos": "",
-   "key": "what-time",
+   "key": "what-time~8be441cf",
    "text": "What time?",
    "ps": "wˌʌt tˈIm ?",
-   "file": "audio/w/what-time.mp3"
+   "file": "audio/w/what-time~8be441cf.mp3"
   },
   {
    "kind": "w",
@@ -2812,28 +2811,28 @@
    "kind": "w",
    "w": "See you then.",
    "pos": "",
-   "key": "see-you-then",
+   "key": "see-you-then~2797237c",
    "text": "See you then.",
    "ps": "sˈi ju ðˈɛn .",
-   "file": "audio/w/see-you-then.mp3"
+   "file": "audio/w/see-you-then~2797237c.mp3"
   },
   {
    "kind": "w",
    "w": "Chinese chess",
    "pos": "phr.",
-   "key": "chinese-chess",
+   "key": "chinese-chess~ce87f1d8",
    "text": "Chinese chess.",
    "ps": "ʧˌInˈiz ʧˈɛs .",
-   "file": "audio/w/chinese-chess.mp3"
+   "file": "audio/w/chinese-chess~ce87f1d8.mp3"
   },
   {
    "kind": "w",
    "w": "Canada",
    "pos": "n.",
-   "key": "canada",
+   "key": "canada~5cf10bfb",
    "text": "Canada.",
    "ps": "kˈænədə .",
-   "file": "audio/w/canada.mp3"
+   "file": "audio/w/canada~5cf10bfb.mp3"
   },
   {
    "kind": "w",
@@ -2902,10 +2901,10 @@
    "kind": "w",
    "w": "Internet",
    "pos": "n.",
-   "key": "internet",
+   "key": "internet~af34335c",
    "text": "Internet.",
    "ps": "ˈɪntəɹnˌɛt .",
-   "file": "audio/w/internet.mp3"
+   "file": "audio/w/internet~af34335c.mp3"
   },
   {
    "kind": "w",
@@ -3075,7 +3074,7 @@
    "pos": "phr.",
    "key": "get-used-to-doing-sth",
    "text": "get used to doing something.",
-   "ps": "ɡɛt jˈuzd tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "ps": "ɡɛt jˈust tə dˈuɪŋ sˈʌmθˌɪŋ .",
    "file": "audio/w/get-used-to-doing-sth.mp3"
   },
   {
@@ -3190,10 +3189,10 @@
    "kind": "w",
    "w": "Chinese chess",
    "pos": "",
-   "key": "chinese-chess",
+   "key": "chinese-chess~ce87f1d8",
    "text": "Chinese chess.",
    "ps": "ʧˌInˈiz ʧˈɛs .",
-   "file": "audio/w/chinese-chess.mp3"
+   "file": "audio/w/chinese-chess~ce87f1d8.mp3"
   },
   {
    "kind": "w",
@@ -3273,7 +3272,7 @@
    "pos": "",
    "key": "get-used-to-doing-sth",
    "text": "get used to doing something.",
-   "ps": "ɡɛt jˈuzd tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "ps": "ɡɛt jˈust tə dˈuɪŋ sˈʌmθˌɪŋ .",
    "file": "audio/w/get-used-to-doing-sth.mp3"
   },
   {
@@ -3550,10 +3549,10 @@
    "kind": "w",
    "w": "Portugal",
    "pos": "n.",
-   "key": "portugal",
+   "key": "portugal~268c9f87",
    "text": "Portugal.",
    "ps": "pˈɔɹʧəɡᵊl .",
-   "file": "audio/w/portugal.mp3"
+   "file": "audio/w/portugal~268c9f87.mp3"
   },
   {
    "kind": "w",
@@ -3595,10 +3594,10 @@
    "kind": "w",
    "w": "self-developed",
    "pos": "adj.",
-   "key": "self-developed",
+   "key": "self-developed~e073a5e2",
    "text": "self-developed.",
    "ps": "sˌɛlfdəvˈɛləpt .",
-   "file": "audio/w/self-developed.mp3"
+   "file": "audio/w/self-developed~e073a5e2.mp3"
   },
   {
    "kind": "w",
@@ -3712,10 +3711,10 @@
    "kind": "w",
    "w": "TV station",
    "pos": "",
-   "key": "tv-station",
+   "key": "tv-station~65ceb48b",
    "text": "TV station.",
    "ps": "tˌivˈi stˈAʃən .",
-   "file": "audio/w/tv-station.mp3"
+   "file": "audio/w/tv-station~65ceb48b.mp3"
   },
   {
    "kind": "w",
@@ -3766,10 +3765,10 @@
    "kind": "w",
    "w": "self-developed",
    "pos": "",
-   "key": "self-developed",
+   "key": "self-developed~e073a5e2",
    "text": "self-developed.",
    "ps": "sˌɛlfdəvˈɛləpt .",
-   "file": "audio/w/self-developed.mp3"
+   "file": "audio/w/self-developed~e073a5e2.mp3"
   },
   {
    "kind": "w",
@@ -3811,10 +3810,10 @@
    "kind": "w",
    "w": "What color ...?",
    "pos": "",
-   "key": "what-color",
+   "key": "what-color~8f2dcaab",
    "text": "What color?",
    "ps": "wˌʌt kˈʌləɹ ?",
-   "file": "audio/w/what-color.mp3"
+   "file": "audio/w/what-color~8f2dcaab.mp3"
   },
   {
    "kind": "w",
@@ -3910,10 +3909,10 @@
    "kind": "w",
    "w": "Student Union",
    "pos": "n.",
-   "key": "student-union",
+   "key": "student-union~46b26ea7",
    "text": "Student Union.",
    "ps": "stˈudᵊnt jˈunjən .",
-   "file": "audio/w/student-union.mp3"
+   "file": "audio/w/student-union~46b26ea7.mp3"
   },
   {
    "kind": "w",
@@ -3928,10 +3927,10 @@
    "kind": "w",
    "w": "self-management",
    "pos": "n.",
-   "key": "self-management",
+   "key": "self-management~50a497a5",
    "text": "self-management.",
    "ps": "sˌɛlfmˈænəʤmənt .",
-   "file": "audio/w/self-management.mp3"
+   "file": "audio/w/self-management~50a497a5.mp3"
   },
   {
    "kind": "w",
@@ -4072,10 +4071,10 @@
    "kind": "w",
    "w": "self-control",
    "pos": "n.",
-   "key": "self-control",
+   "key": "self-control~3d446d23",
    "text": "self-control.",
    "ps": "sˌɛlfkəntɹˈOl .",
-   "file": "audio/w/self-control.mp3"
+   "file": "audio/w/self-control~3d446d23.mp3"
   },
   {
    "kind": "w",
@@ -4126,19 +4125,19 @@
    "kind": "w",
    "w": "had better do sth.",
    "pos": "phr.",
-   "key": "had-better-do-sth",
+   "key": "had-better-do-sth~8a17f736",
    "text": "had better do something.",
    "ps": "hæd bˈɛTəɹ dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/had-better-do-sth.mp3"
+   "file": "audio/w/had-better-do-sth~8a17f736.mp3"
   },
   {
    "kind": "w",
    "w": "limit ... to ...",
    "pos": "phr.",
-   "key": "limit-to",
+   "key": "limit-to~0c2d6855",
    "text": "limit something to something.",
    "ps": "lˈɪmət sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/limit-to.mp3"
+   "file": "audio/w/limit-to~0c2d6855.mp3"
   },
   {
    "kind": "w",
@@ -4180,10 +4179,10 @@
    "kind": "w",
    "w": "thank you for doing sth.",
    "pos": "phr.",
-   "key": "thank-you-for-doing-sth",
+   "key": "thank-you-for-doing-sth~08e969b5",
    "text": "thank you for doing something.",
    "ps": "θˈæŋk ju fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/thank-you-for-doing-sth.mp3"
+   "file": "audio/w/thank-you-for-doing-sth~08e969b5.mp3"
   },
   {
    "kind": "w",
@@ -4198,19 +4197,19 @@
    "kind": "w",
    "w": "self-management",
    "pos": "",
-   "key": "self-management",
+   "key": "self-management~50a497a5",
    "text": "self-management.",
    "ps": "sˌɛlfmˈænəʤmənt .",
-   "file": "audio/w/self-management.mp3"
+   "file": "audio/w/self-management~50a497a5.mp3"
   },
   {
    "kind": "w",
    "w": "Student Union",
    "pos": "",
-   "key": "student-union",
+   "key": "student-union~46b26ea7",
    "text": "Student Union.",
    "ps": "stˈudᵊnt jˈunjən .",
-   "file": "audio/w/student-union.mp3"
+   "file": "audio/w/student-union~46b26ea7.mp3"
   },
   {
    "kind": "w",
@@ -4243,19 +4242,19 @@
    "kind": "w",
    "w": "on the one hand … on the other hand …",
    "pos": "",
-   "key": "on-the-one-hand-on-the-other-hand",
-   "text": "on the one hand something on the other hand.",
-   "ps": "ˌɔn ðə wˈʌn hˈænd sˈʌmθˌɪŋ ˌɔn ði ˈʌðəɹ hˈænd .",
-   "file": "audio/w/on-the-one-hand-on-the-other-hand.mp3"
+   "key": "on-the-one-hand-on-the-other-hand~e62cb325",
+   "text": "on the one hand something on the other hand something.",
+   "ps": "ˌɔn ðə wˈʌn hˈænd sˈʌmθˌɪŋ ˌɔn ði ˈʌðəɹ hˈænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/on-the-one-hand-on-the-other-hand~e62cb325.mp3"
   },
   {
    "kind": "w",
    "w": "lack self-control",
    "pos": "",
-   "key": "lack-self-control",
+   "key": "lack-self-control~e6718952",
    "text": "lack self-control.",
    "ps": "lˈæk sˌɛlfkəntɹˈOl .",
-   "file": "audio/w/lack-self-control.mp3"
+   "file": "audio/w/lack-self-control~e6718952.mp3"
   },
   {
    "kind": "w",
@@ -4288,10 +4287,10 @@
    "kind": "w",
    "w": "limit … to …",
    "pos": "",
-   "key": "limit-to",
-   "text": "limit something to.",
-   "ps": "lˈɪmət sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/limit-to.mp3"
+   "key": "limit-to~724ab70d",
+   "text": "limit something to something.",
+   "ps": "lˈɪmət sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/limit-to~724ab70d.mp3"
   },
   {
    "kind": "w",
@@ -4315,28 +4314,28 @@
    "kind": "w",
    "w": "on the one hand … on the other hand …",
    "pos": "phr.",
-   "key": "on-the-one-hand-on-the-other-hand",
-   "text": "on the one hand something on the other hand.",
-   "ps": "ˌɔn ðə wˈʌn hˈænd sˈʌmθˌɪŋ ˌɔn ði ˈʌðəɹ hˈænd .",
-   "file": "audio/w/on-the-one-hand-on-the-other-hand.mp3"
+   "key": "on-the-one-hand-on-the-other-hand~e62cb325",
+   "text": "on the one hand something on the other hand something.",
+   "ps": "ˌɔn ðə wˈʌn hˈænd sˈʌmθˌɪŋ ˌɔn ði ˈʌðəɹ hˈænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/on-the-one-hand-on-the-other-hand~e62cb325.mp3"
   },
   {
    "kind": "w",
    "w": "without sb. around",
    "pos": "phr.",
-   "key": "without-sb-around",
+   "key": "without-sb-around~96c97a9f",
    "text": "without somebody around.",
    "ps": "wɪðˈWt sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/without-sb-around.mp3"
+   "file": "audio/w/without-sb-around~96c97a9f.mp3"
   },
   {
    "kind": "w",
    "w": "lack self-control",
    "pos": "phr.",
-   "key": "lack-self-control",
+   "key": "lack-self-control~e6718952",
    "text": "lack self-control.",
    "ps": "lˈæk sˌɛlfkəntɹˈOl .",
-   "file": "audio/w/lack-self-control.mp3"
+   "file": "audio/w/lack-self-control~e6718952.mp3"
   },
   {
    "kind": "w",
@@ -4360,10 +4359,10 @@
    "kind": "w",
    "w": "limit … to …",
    "pos": "phr.",
-   "key": "limit-to",
-   "text": "limit something to.",
-   "ps": "lˈɪmət sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/limit-to.mp3"
+   "key": "limit-to~724ab70d",
+   "text": "limit something to something.",
+   "ps": "lˈɪmət sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/limit-to~724ab70d.mp3"
   },
   {
    "kind": "s",
@@ -4984,7 +4983,7 @@
    "key": "191516a9",
    "text": "Dr. Robert Provine, an expert on laughter, says laughter is a social signal that connects people.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/191516a9.mp3",
-   "ps": "dˈɑktəɹ ɹˈɑbəɹt pɹˈɑvIn , ɐn ˈɛkspˌɜɹt ˌɔn lˈæftəɹ , sˈɛz lˈæftəɹ ɪz ɐ sˈOʃᵊl sˈɪɡnᵊl ðæt kənˈɛkts pˈipᵊl ."
+   "ps": "dˈɑktəɹ ɹˈɑbəɹt pɹOvˈIn , ɐn ˈɛkspˌɜɹt ˌɔn lˈæftəɹ , sˈɛz lˈæftəɹ ɪz ɐ sˈOʃᵊl sˈɪɡnᵊl ðæt kənˈɛkts pˈipᵊl ."
   },
   {
    "kind": "s",
@@ -5254,7 +5253,7 @@
    "key": "4915c6cf",
    "text": "Daming: Hi, Tony. It's Daming. Do you want to see a film this evening?",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/4915c6cf.mp3",
-   "ps": "dˈæmɪŋ : hˈI , tˈOni . ˌɪts dˈæmɪŋ . dˈu ju wˈɑnt tə sˈi ɐ fˈɪlm ðɪs ˈivnɪŋ ?"
+   "ps": "dˌɑmˈiŋ : hˈI , tˈOni . ˌɪts dˌɑmˈiŋ . dˈu ju wˈɑnt tə sˈi ɐ fˈɪlm ðɪs ˈivnɪŋ ?"
   },
   {
    "kind": "s",
@@ -5272,7 +5271,7 @@
    "key": "7a6b033a",
    "text": "Daming: It's about animals in danger, and what the government is doing to protect them.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/7a6b033a.mp3",
-   "ps": "dˈæmɪŋ : ˌɪts əbˈWt ˈænəmᵊlz ɪn dˈAnʤəɹ , ænd wˌʌt ðə ɡˈʌvəɹnmənt ɪz dˈuɪŋ tə pɹətˈɛkt ðˌɛm ."
+   "ps": "dˌɑmˈiŋ : ˌɪts əbˈWt ˈænəmᵊlz ɪn dˈAnʤəɹ , ænd wˌʌt ðə ɡˈʌvəɹnmənt ɪz dˈuɪŋ tə pɹətˈɛkt ðˌɛm ."
   },
   {
    "kind": "s",
@@ -5290,7 +5289,7 @@
    "key": "578554ef",
    "text": "Daming: At eight o'clock.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/578554ef.mp3",
-   "ps": "dˈæmɪŋ : ˌæt ˈAt əklˈɑk ."
+   "ps": "dˌɑmˈiŋ : ˌæt ˈAt əklˈɑk ."
   },
   {
    "kind": "s",
@@ -5308,7 +5307,7 @@
    "key": "d70a7f56",
    "text": "Daming: Outside the school gate.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/d70a7f56.mp3",
-   "ps": "dˈæmɪŋ : ˌWtsˈId ðə skˈul ɡˈAt ."
+   "ps": "dˌɑmˈiŋ : ˌWtsˈId ðə skˈul ɡˈAt ."
   },
   {
    "kind": "s",
@@ -5326,7 +5325,7 @@
    "key": "41091897",
    "text": "Daming: See you.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/41091897.mp3",
-   "ps": "dˈæmɪŋ : sˈi ju ."
+   "ps": "dˌɑmˈiŋ : sˈi ju ."
   },
   {
    "kind": "s",
@@ -5479,7 +5478,7 @@
    "key": "cc5de1ca",
    "text": "Because we were still getting used to working together, we moved slowly.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/cc5de1ca.mp3",
-   "ps": "bəkˈʌz wi wɜɹ stˈɪl ɡˈɛTɪŋ jˈuzd tə wˈɜɹkɪŋ təɡˈɛðəɹ , wi mˈuvd slˈOli ."
+   "ps": "bəkˈʌz wi wɜɹ stˈɪl ɡˈɛTɪŋ jˈust tə wˈɜɹkɪŋ təɡˈɛðəɹ , wi mˈuvd slˈOli ."
   },
   {
    "kind": "s",
@@ -5659,7 +5658,7 @@
    "key": "20c9ce99",
    "text": "Years later, he started his own company, ZXMOTO.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/20c9ce99.mp3",
-   "ps": "jˈɪɹz lˈATəɹ , hi stˈɑɹTᵻd hɪz ˈOn kˈʌmpᵊni , zˌiˌɛksˌɛmˌOtˌiˈO ."
+   "ps": "jˈɪɹz lˈATəɹ , hi stˈɑɹTᵻd hɪz ˈOn kˈʌmpᵊni , zˌiˌɛksmˈOTO ."
   },
   {
    "kind": "s",

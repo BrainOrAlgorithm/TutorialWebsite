@@ -1,7 +1,6 @@
 {
  "id": "jn-9-eng-b-lixia-mock2-apr2026",
  "unknown": [
-  "Jarrod=ʤˈæɹɑd",
   "Joanna=ʤOˈænə",
   "Kyte=kˈIt",
   "NamibRand=nˈæmɪb ɹˈænd"
@@ -137,19 +136,19 @@
    "kind": "w",
    "w": "warm-hearted",
    "pos": "",
-   "key": "warm-hearted",
+   "key": "warm-hearted~de86dcac",
    "text": "warm-hearted.",
    "ps": "wˌɔɹmhˈɑɹTᵻd .",
-   "file": "audio/w/warm-hearted.mp3"
+   "file": "audio/w/warm-hearted~de86dcac.mp3"
   },
   {
    "kind": "w",
    "w": "e-dictionary",
    "pos": "n.",
-   "key": "e-dictionary",
+   "key": "e-dictionary~a51352ef",
    "text": "e-dictionary.",
    "ps": "ˈidˌɪkʃənɛɹi .",
-   "file": "audio/w/e-dictionary.mp3"
+   "file": "audio/w/e-dictionary~a51352ef.mp3"
   },
   {
    "kind": "w",
@@ -227,10 +226,10 @@
    "kind": "w",
    "w": "long-lasting",
    "pos": "adj.",
-   "key": "long-lasting",
+   "key": "long-lasting~460caf32",
    "text": "long-lasting.",
    "ps": "lˌɔŋlˈæstɪŋ .",
-   "file": "audio/w/long-lasting.mp3"
+   "file": "audio/w/long-lasting~460caf32.mp3"
   },
   {
    "kind": "w",
@@ -335,10 +334,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -461,10 +460,10 @@
    "kind": "w",
    "w": "keep ... away from",
    "pos": "phr.",
-   "key": "keep-away-from",
+   "key": "keep-away-from~25022e10",
    "text": "keep something away from something.",
    "ps": "kˈip sˈʌmθˌɪŋ əwˈA fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-away-from.mp3"
+   "file": "audio/w/keep-away-from~25022e10.mp3"
   },
   {
    "kind": "w",
@@ -515,10 +514,10 @@
    "kind": "w",
    "w": "overcharge",
    "pos": "v.",
-   "key": "overcharge_v",
+   "key": "overcharge",
    "text": "overcharge.",
    "ps": "ˌOvəɹʧˈɑɹʤ .",
-   "file": "audio/w/overcharge_v.mp3"
+   "file": "audio/w/overcharge.mp3"
   },
   {
    "kind": "w",
@@ -560,10 +559,10 @@
    "kind": "w",
    "w": "e-dictionary",
    "pos": "",
-   "key": "e-dictionary",
+   "key": "e-dictionary~a51352ef",
    "text": "e-dictionary.",
    "ps": "ˈidˌɪkʃənɛɹi .",
-   "file": "audio/w/e-dictionary.mp3"
+   "file": "audio/w/e-dictionary~a51352ef.mp3"
   },
   {
    "kind": "w",
@@ -670,7 +669,7 @@
    "pos": "",
    "key": "overcharge",
    "text": "overcharge.",
-   "ps": "ˈOvəɹʧˌɑɹʤ .",
+   "ps": "ˌOvəɹʧˈɑɹʤ .",
    "file": "audio/w/overcharge.mp3"
   },
   {
@@ -1039,7 +1038,7 @@
    "pos": "phr.",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -1073,10 +1072,10 @@
    "kind": "w",
    "w": "do one's best",
    "pos": "phr.",
-   "key": "do-one-s-best",
+   "key": "do-one-s-best~821c20d4",
    "text": "do one's best.",
    "ps": "dˈu wˈʌnz bˈɛst .",
-   "file": "audio/w/do-one-s-best.mp3"
+   "file": "audio/w/do-one-s-best~821c20d4.mp3"
   },
   {
    "kind": "w",
@@ -1219,7 +1218,7 @@
    "pos": "",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -1271,10 +1270,10 @@
    "kind": "w",
    "w": "in-crowd",
    "pos": "n.",
-   "key": "in-crowd",
+   "key": "in-crowd~cec2fc22",
    "text": "in-crowd.",
    "ps": "ˈɪnkɹˌWd .",
-   "file": "audio/w/in-crowd.mp3"
+   "file": "audio/w/in-crowd~cec2fc22.mp3"
   },
   {
    "kind": "w",
@@ -1523,10 +1522,10 @@
    "kind": "w",
    "w": "impress",
    "pos": "v.",
-   "key": "impress_v",
+   "key": "impress",
    "text": "impress.",
    "ps": "ɪmpɹˈɛs .",
-   "file": "audio/w/impress_v.mp3"
+   "file": "audio/w/impress.mp3"
   },
   {
    "kind": "w",
@@ -1559,10 +1558,10 @@
    "kind": "w",
    "w": "African-American",
    "pos": "adj.",
-   "key": "african-american",
+   "key": "african-american~be67186c",
    "text": "African-American.",
    "ps": "ˌæfɹəkənəmˈɛɹəkᵊn .",
-   "file": "audio/w/african-american.mp3"
+   "file": "audio/w/african-american~be67186c.mp3"
   },
   {
    "kind": "w",
@@ -1667,10 +1666,10 @@
    "kind": "w",
    "w": "make sb + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~95715af6",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~95715af6.mp3"
   },
   {
    "kind": "w",
@@ -1748,10 +1747,10 @@
    "kind": "w",
    "w": "open-minded",
    "pos": "adj.",
-   "key": "open-minded",
+   "key": "open-minded~2b43ebfd",
    "text": "open-minded.",
    "ps": "ˌOpᵊnmˈIndᵻd .",
-   "file": "audio/w/open-minded.mp3"
+   "file": "audio/w/open-minded~2b43ebfd.mp3"
   },
   {
    "kind": "w",
@@ -1883,10 +1882,10 @@
    "kind": "w",
    "w": "in-crowd",
    "pos": "",
-   "key": "in-crowd",
+   "key": "in-crowd~cec2fc22",
    "text": "in-crowd.",
    "ps": "ˈɪnkɹˌWd .",
-   "file": "audio/w/in-crowd.mp3"
+   "file": "audio/w/in-crowd~cec2fc22.mp3"
   },
   {
    "kind": "w",
@@ -1948,7 +1947,7 @@
    "pos": "",
    "key": "impress",
    "text": "impress.",
-   "ps": "ˈɪmpɹˌɛs .",
+   "ps": "ɪmpɹˈɛs .",
    "file": "audio/w/impress.mp3"
   },
   {
@@ -1982,10 +1981,10 @@
    "kind": "w",
    "w": "open-minded",
    "pos": "",
-   "key": "open-minded",
+   "key": "open-minded~2b43ebfd",
    "text": "open-minded.",
    "ps": "ˌOpᵊnmˈIndᵻd .",
-   "file": "audio/w/open-minded.mp3"
+   "file": "audio/w/open-minded~2b43ebfd.mp3"
   },
   {
    "kind": "w",
@@ -2018,10 +2017,10 @@
    "kind": "w",
    "w": "well-known",
    "pos": "adj.",
-   "key": "well-known",
+   "key": "well-known~43d5685b",
    "text": "well-known.",
    "ps": "wˌɛlnˈOn .",
-   "file": "audio/w/well-known.mp3"
+   "file": "audio/w/well-known~43d5685b.mp3"
   },
   {
    "kind": "w",
@@ -2036,10 +2035,10 @@
    "kind": "w",
    "w": "over-tourism",
    "pos": "n.",
-   "key": "over-tourism",
+   "key": "over-tourism~660fe617",
    "text": "over-tourism.",
    "ps": "ˌOvəɹtˈʊɹˌɪzəm .",
-   "file": "audio/w/over-tourism.mp3"
+   "file": "audio/w/over-tourism~660fe617.mp3"
   },
   {
    "kind": "w",
@@ -2225,10 +2224,10 @@
    "kind": "w",
    "w": "open one's doors to",
    "pos": "phr.",
-   "key": "open-one-s-doors-to",
+   "key": "open-one-s-doors-to~3a710343",
    "text": "open one's doors to.",
    "ps": "ˈOpᵊn wˈʌnz dˈɔɹz tu .",
-   "file": "audio/w/open-one-s-doors-to.mp3"
+   "file": "audio/w/open-one-s-doors-to~3a710343.mp3"
   },
   {
    "kind": "w",
@@ -2324,10 +2323,10 @@
    "kind": "w",
    "w": "spend money on (doing) sth",
    "pos": "phr.",
-   "key": "spend-money-on-doing-sth",
+   "key": "spend-money-on-doing-sth~73c5d28f",
    "text": "spend money on doing something.",
    "ps": "spˈɛnd mˈʌni ˌɔn dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-money-on-doing-sth.mp3"
+   "file": "audio/w/spend-money-on-doing-sth~73c5d28f.mp3"
   },
   {
    "kind": "w",
@@ -2387,10 +2386,10 @@
    "kind": "w",
    "w": "the Middle East",
    "pos": "phr.",
-   "key": "the-middle-east",
+   "key": "the-middle-east~8835126e",
    "text": "the Middle East.",
    "ps": "ðə mˈɪdᵊl ˈist .",
-   "file": "audio/w/the-middle-east.mp3"
+   "file": "audio/w/the-middle-east~8835126e.mp3"
   },
   {
    "kind": "w",
@@ -2450,10 +2449,10 @@
    "kind": "w",
    "w": "be well-known for",
    "pos": "phr.",
-   "key": "be-well-known-for",
+   "key": "be-well-known-for~46668349",
    "text": "be well-known for.",
    "ps": "bi wˌɛlnˈOn fɔɹ .",
-   "file": "audio/w/be-well-known-for.mp3"
+   "file": "audio/w/be-well-known-for~46668349.mp3"
   },
   {
    "kind": "w",
@@ -2495,10 +2494,10 @@
    "kind": "w",
    "w": "community-based",
    "pos": "adj.",
-   "key": "community-based",
+   "key": "community-based~8bd46640",
    "text": "community-based.",
    "ps": "kəmjˈunəTibˌAst .",
-   "file": "audio/w/community-based.mp3"
+   "file": "audio/w/community-based~8bd46640.mp3"
   },
   {
    "kind": "w",
@@ -2594,10 +2593,10 @@
    "kind": "w",
    "w": "the Milky Way",
    "pos": "phr.",
-   "key": "the-milky-way",
+   "key": "the-milky-way~252a45dd",
    "text": "the Milky Way.",
    "ps": "ðə mˈɪlki wˈA .",
-   "file": "audio/w/the-milky-way.mp3"
+   "file": "audio/w/the-milky-way~252a45dd.mp3"
   },
   {
    "kind": "w",
@@ -2630,19 +2629,19 @@
    "kind": "w",
    "w": "first-time",
    "pos": "adj.",
-   "key": "first-time",
+   "key": "first-time~c794a785",
    "text": "first-time.",
    "ps": "fˈɜɹsttˌIm .",
-   "file": "audio/w/first-time.mp3"
+   "file": "audio/w/first-time~c794a785.mp3"
   },
   {
    "kind": "w",
    "w": "mix ... with ...",
    "pos": "phr.",
-   "key": "mix-with",
+   "key": "mix-with~e2643bcf",
    "text": "mix something with something.",
    "ps": "mˈɪks sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/mix-with.mp3"
+   "file": "audio/w/mix-with~e2643bcf.mp3"
   },
   {
    "kind": "w",
@@ -2720,10 +2719,10 @@
    "kind": "w",
    "w": "over-tourism",
    "pos": "",
-   "key": "over-tourism",
+   "key": "over-tourism~660fe617",
    "text": "over-tourism.",
    "ps": "ˌOvəɹtˈʊɹˌɪzəm .",
-   "file": "audio/w/over-tourism.mp3"
+   "file": "audio/w/over-tourism~660fe617.mp3"
   },
   {
    "kind": "w",
@@ -2810,19 +2809,19 @@
    "kind": "w",
    "w": "community-based",
    "pos": "",
-   "key": "community-based",
+   "key": "community-based~8bd46640",
    "text": "community-based.",
    "ps": "kəmjˈunəTibˌAst .",
-   "file": "audio/w/community-based.mp3"
+   "file": "audio/w/community-based~8bd46640.mp3"
   },
   {
    "kind": "w",
    "w": "the Milky Way",
    "pos": "",
-   "key": "the-milky-way",
+   "key": "the-milky-way~252a45dd",
    "text": "the Milky Way.",
    "ps": "ðə mˈɪlki wˈA .",
-   "file": "audio/w/the-milky-way.mp3"
+   "file": "audio/w/the-milky-way~252a45dd.mp3"
   },
   {
    "kind": "w",
@@ -2891,10 +2890,10 @@
    "kind": "w",
    "w": "straight A's",
    "pos": "phr.",
-   "key": "straight-a-s",
+   "key": "straight-a-s~22b23f46",
    "text": "straight A's.",
    "ps": "stɹˈAt ˈAz .",
-   "file": "audio/w/straight-a-s.mp3"
+   "file": "audio/w/straight-a-s~22b23f46.mp3"
   },
   {
    "kind": "w",
@@ -3098,19 +3097,19 @@
    "kind": "w",
    "w": "self-doubt",
    "pos": "n.",
-   "key": "self-doubt",
+   "key": "self-doubt~154ee83c",
    "text": "self-doubt.",
    "ps": "sˌɛlfdˈWt .",
-   "file": "audio/w/self-doubt.mp3"
+   "file": "audio/w/self-doubt~154ee83c.mp3"
   },
   {
    "kind": "w",
    "w": "all-or-nothing",
    "pos": "adj.",
-   "key": "all-or-nothing",
+   "key": "all-or-nothing~c0dc683a",
    "text": "all-or-nothing.",
    "ps": "ˌɔləɹnˈʌθɪŋ .",
-   "file": "audio/w/all-or-nothing.mp3"
+   "file": "audio/w/all-or-nothing~c0dc683a.mp3"
   },
   {
    "kind": "w",
@@ -3233,10 +3232,10 @@
    "kind": "w",
    "w": "would rather ... than ...",
    "pos": "phr.",
-   "key": "would-rather-than",
-   "text": "would rather something than.",
-   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən .",
-   "file": "audio/w/would-rather-than.mp3"
+   "key": "would-rather-than~d749f627",
+   "text": "would rather something than something.",
+   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-rather-than~d749f627.mp3"
   },
   {
    "kind": "w",
@@ -3395,10 +3394,10 @@
    "kind": "w",
    "w": "self-confidence",
    "pos": "n.",
-   "key": "self-confidence",
+   "key": "self-confidence~a7077f5e",
    "text": "self-confidence.",
    "ps": "sˌɛlfkˈɑnfədᵊns .",
-   "file": "audio/w/self-confidence.mp3"
+   "file": "audio/w/self-confidence~a7077f5e.mp3"
   },
   {
    "kind": "w",
@@ -3449,10 +3448,10 @@
    "kind": "w",
    "w": "treat ... as ...",
    "pos": "phr.",
-   "key": "treat-as",
+   "key": "treat-as~db4b86f9",
    "text": "treat something as something.",
    "ps": "tɹˈit sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/treat-as.mp3"
+   "file": "audio/w/treat-as~db4b86f9.mp3"
   },
   {
    "kind": "w",
@@ -3521,10 +3520,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -3566,10 +3565,10 @@
    "kind": "w",
    "w": "straight A's",
    "pos": "",
-   "key": "straight-a-s",
+   "key": "straight-a-s~22b23f46",
    "text": "straight A's.",
    "ps": "stɹˈAt ˈAz .",
-   "file": "audio/w/straight-a-s.mp3"
+   "file": "audio/w/straight-a-s~22b23f46.mp3"
   },
   {
    "kind": "w",
@@ -3593,19 +3592,19 @@
    "kind": "w",
    "w": "self-doubt",
    "pos": "",
-   "key": "self-doubt",
+   "key": "self-doubt~154ee83c",
    "text": "self-doubt.",
    "ps": "sˌɛlfdˈWt .",
-   "file": "audio/w/self-doubt.mp3"
+   "file": "audio/w/self-doubt~154ee83c.mp3"
   },
   {
    "kind": "w",
    "w": "all-or-nothing",
    "pos": "",
-   "key": "all-or-nothing",
+   "key": "all-or-nothing~c0dc683a",
    "text": "all-or-nothing.",
    "ps": "ˌɔləɹnˈʌθɪŋ .",
-   "file": "audio/w/all-or-nothing.mp3"
+   "file": "audio/w/all-or-nothing~c0dc683a.mp3"
   },
   {
    "kind": "w",
@@ -3638,10 +3637,10 @@
    "kind": "w",
    "w": "would rather ... than ...",
    "pos": "",
-   "key": "would-rather-than",
-   "text": "would rather something than.",
-   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən .",
-   "file": "audio/w/would-rather-than.mp3"
+   "key": "would-rather-than~d749f627",
+   "text": "would rather something than something.",
+   "ps": "wʊd ɹˈæðəɹ sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/would-rather-than~d749f627.mp3"
   },
   {
    "kind": "w",
@@ -3656,10 +3655,10 @@
    "kind": "w",
    "w": "self-confidence",
    "pos": "",
-   "key": "self-confidence",
+   "key": "self-confidence~a7077f5e",
    "text": "self-confidence.",
    "ps": "sˌɛlfkˈɑnfədᵊns .",
-   "file": "audio/w/self-confidence.mp3"
+   "file": "audio/w/self-confidence~a7077f5e.mp3"
   },
   {
    "kind": "w",
@@ -3728,10 +3727,10 @@
    "kind": "w",
    "w": "I got it.",
    "pos": "phr.",
-   "key": "i-got-it",
+   "key": "i-got-it~778524a7",
    "text": "I got it.",
    "ps": "ˌI ɡɑt ɪt .",
-   "file": "audio/w/i-got-it.mp3"
+   "file": "audio/w/i-got-it~778524a7.mp3"
   },
   {
    "kind": "w",
@@ -3791,19 +3790,19 @@
    "kind": "w",
    "w": "don't have to",
    "pos": "phr.",
-   "key": "don-t-have-to",
+   "key": "don-t-have-to~bb7b1086",
    "text": "don't have to.",
    "ps": "dˈOnt hæv tu .",
-   "file": "audio/w/don-t-have-to.mp3"
+   "file": "audio/w/don-t-have-to~bb7b1086.mp3"
   },
   {
    "kind": "w",
    "w": "think of ... as ...",
    "pos": "phr.",
-   "key": "think-of-as",
+   "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
    "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/think-of-as.mp3"
+   "file": "audio/w/think-of-as~f0600e44.mp3"
   },
   {
    "kind": "w",
@@ -3872,10 +3871,10 @@
    "kind": "w",
    "w": "take one's time",
    "pos": "phr.",
-   "key": "take-one-s-time",
+   "key": "take-one-s-time~36a2d775",
    "text": "take one's time.",
    "ps": "tˈAk wˈʌnz tˈIm .",
-   "file": "audio/w/take-one-s-time.mp3"
+   "file": "audio/w/take-one-s-time~36a2d775.mp3"
   },
   {
    "kind": "w",
@@ -3953,10 +3952,10 @@
    "kind": "w",
    "w": "think of ... as ...",
    "pos": "",
-   "key": "think-of-as",
+   "key": "think-of-as~f0600e44",
    "text": "think of something as something.",
    "ps": "θˈɪŋk ʌv sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/think-of-as.mp3"
+   "file": "audio/w/think-of-as~f0600e44.mp3"
   },
   {
    "kind": "w",
@@ -3980,10 +3979,10 @@
    "kind": "w",
    "w": "Take your time.",
    "pos": "",
-   "key": "take-your-time",
+   "key": "take-your-time~22a86a18",
    "text": "Take your time.",
    "ps": "tˈAk jʊɹ tˈIm .",
-   "file": "audio/w/take-your-time.mp3"
+   "file": "audio/w/take-your-time~22a86a18.mp3"
   },
   {
    "kind": "w",
@@ -3998,10 +3997,10 @@
    "kind": "w",
    "w": "life-changing",
    "pos": "adj.",
-   "key": "life-changing",
+   "key": "life-changing~fdceafa5",
    "text": "life-changing.",
    "ps": "lˌIfʧˈAnʤɪŋ .",
-   "file": "audio/w/life-changing.mp3"
+   "file": "audio/w/life-changing~fdceafa5.mp3"
   },
   {
    "kind": "w",
@@ -4070,10 +4069,10 @@
    "kind": "w",
    "w": "make up one's mind",
    "pos": "phr.",
-   "key": "make-up-one-s-mind",
+   "key": "make-up-one-s-mind~9d505116",
    "text": "make up one's mind.",
    "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
-   "file": "audio/w/make-up-one-s-mind.mp3"
+   "file": "audio/w/make-up-one-s-mind~9d505116.mp3"
   },
   {
    "kind": "w",
@@ -4142,10 +4141,10 @@
    "kind": "w",
    "w": "refresh",
    "pos": "v.",
-   "key": "refresh_v",
+   "key": "refresh",
    "text": "refresh.",
    "ps": "ɹəfɹˈɛʃ .",
-   "file": "audio/w/refresh_v.mp3"
+   "file": "audio/w/refresh.mp3"
   },
   {
    "kind": "w",
@@ -4169,10 +4168,10 @@
    "kind": "w",
    "w": "full-time",
    "pos": "adj.",
-   "key": "full-time",
+   "key": "full-time~3e8f985a",
    "text": "full-time.",
    "ps": "fˌʊltˈIm .",
-   "file": "audio/w/full-time.mp3"
+   "file": "audio/w/full-time~3e8f985a.mp3"
   },
   {
    "kind": "w",
@@ -4196,10 +4195,10 @@
    "kind": "w",
    "w": "spend (time) doing sth",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~6da2ede3",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~6da2ede3.mp3"
   },
   {
    "kind": "w",
@@ -4349,10 +4348,10 @@
    "kind": "w",
    "w": "refuse",
    "pos": "v.",
-   "key": "refuse_v",
+   "key": "refuse",
    "text": "refuse.",
    "ps": "ɹəfjˈuz .",
-   "file": "audio/w/refuse_v.mp3"
+   "file": "audio/w/refuse.mp3"
   },
   {
    "kind": "w",
@@ -4439,10 +4438,10 @@
    "kind": "w",
    "w": "not ... but ...",
    "pos": "phr.",
-   "key": "not-but",
-   "text": "not something but.",
-   "ps": "nˌɑt sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-but.mp3"
+   "key": "not-but~b534e32d",
+   "text": "not something but something.",
+   "ps": "nˌɑt sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-but~b534e32d.mp3"
   },
   {
    "kind": "w",
@@ -4511,10 +4510,10 @@
    "kind": "w",
    "w": "make up one's mind",
    "pos": "",
-   "key": "make-up-one-s-mind",
+   "key": "make-up-one-s-mind~9d505116",
    "text": "make up one's mind.",
    "ps": "mˌAk ˌʌp wˈʌnz mˈInd .",
-   "file": "audio/w/make-up-one-s-mind.mp3"
+   "file": "audio/w/make-up-one-s-mind~9d505116.mp3"
   },
   {
    "kind": "w",
@@ -4529,10 +4528,10 @@
    "kind": "w",
    "w": "full-time",
    "pos": "",
-   "key": "full-time",
+   "key": "full-time~3e8f985a",
    "text": "full-time.",
    "ps": "fˌʊltˈIm .",
-   "file": "audio/w/full-time.mp3"
+   "file": "audio/w/full-time~3e8f985a.mp3"
   },
   {
    "kind": "w",
@@ -4610,10 +4609,10 @@
    "kind": "w",
    "w": "not ... but ...",
    "pos": "",
-   "key": "not-but",
-   "text": "not something but.",
-   "ps": "nˌɑt sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-but.mp3"
+   "key": "not-but~b534e32d",
+   "text": "not something but something.",
+   "ps": "nˌɑt sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-but~b534e32d.mp3"
   },
   {
    "kind": "w",
@@ -4772,28 +4771,28 @@
    "kind": "w",
    "w": "self-introduction",
    "pos": "n.",
-   "key": "self-introduction",
+   "key": "self-introduction~6cf20dca",
    "text": "self-introduction.",
    "ps": "sˌɛlfˌɪntɹədˈʌkʃən .",
-   "file": "audio/w/self-introduction.mp3"
+   "file": "audio/w/self-introduction~6cf20dca.mp3"
   },
   {
    "kind": "w",
    "w": "the clearer ..., the better ...",
    "pos": "phr.",
-   "key": "the-clearer-the-better",
-   "text": "the clearer ..., the better.",
-   "ps": "ðə klˈɪɹəɹ . . . , ðə bˈɛTəɹ .",
-   "file": "audio/w/the-clearer-the-better.mp3"
+   "key": "the-clearer-the-better~f0222e7d",
+   "text": "the clearer, the better.",
+   "ps": "ðə klˈɪɹəɹ , ðə bˈɛTəɹ .",
+   "file": "audio/w/the-clearer-the-better~f0222e7d.mp3"
   },
   {
    "kind": "w",
    "w": "role-playing",
    "pos": "n.",
-   "key": "role-playing",
+   "key": "role-playing~67bad34a",
    "text": "role-playing.",
    "ps": "ɹˌOlplˈAɪŋ .",
-   "file": "audio/w/role-playing.mp3"
+   "file": "audio/w/role-playing~67bad34a.mp3"
   },
   {
    "kind": "w",
@@ -4889,10 +4888,10 @@
    "kind": "w",
    "w": "make sth + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.mp3"
   },
   {
    "kind": "w",
@@ -5033,10 +5032,10 @@
    "kind": "w",
    "w": "self-introduction",
    "pos": "",
-   "key": "self-introduction",
+   "key": "self-introduction~6cf20dca",
    "text": "self-introduction.",
    "ps": "sˌɛlfˌɪntɹədˈʌkʃən .",
-   "file": "audio/w/self-introduction.mp3"
+   "file": "audio/w/self-introduction~6cf20dca.mp3"
   },
   {
    "kind": "w",
@@ -5051,10 +5050,10 @@
    "kind": "w",
    "w": "role-playing",
    "pos": "",
-   "key": "role-playing",
+   "key": "role-playing~67bad34a",
    "text": "role-playing.",
    "ps": "ɹˌOlplˈAɪŋ .",
-   "file": "audio/w/role-playing.mp3"
+   "file": "audio/w/role-playing~67bad34a.mp3"
   },
   {
    "kind": "w",
@@ -5213,10 +5212,10 @@
    "kind": "w",
    "w": "fix / repair / mend",
    "pos": "",
-   "key": "fix-repair-mend",
-   "text": "fix.",
-   "ps": "fˈɪks .",
-   "file": "audio/w/fix-repair-mend.mp3"
+   "key": "fix-repair-mend~a16a52cd",
+   "text": "fix, repair or mend.",
+   "ps": "fˈɪks , ɹəpˈɛɹ ɔɹ mˈɛnd .",
+   "file": "audio/w/fix-repair-mend~a16a52cd.mp3"
   },
   {
    "kind": "w",
@@ -5285,10 +5284,10 @@
    "kind": "w",
    "w": "blame sth. on sb.",
    "pos": "phr.",
-   "key": "blame-sth-on-sb",
+   "key": "blame-sth-on-sb~cf528b43",
    "text": "blame something on somebody.",
    "ps": "blˈAm sˈʌmθˌɪŋ ˌɔn sˈʌmbədi .",
-   "file": "audio/w/blame-sth-on-sb.mp3"
+   "file": "audio/w/blame-sth-on-sb~cf528b43.mp3"
   },
   {
    "kind": "w",
@@ -5312,19 +5311,19 @@
    "kind": "w",
    "w": "tell sb. the truth",
    "pos": "phr.",
-   "key": "tell-sb-the-truth",
+   "key": "tell-sb-the-truth~84b15669",
    "text": "tell somebody the truth.",
    "ps": "tˈɛl sˈʌmbədi ðə tɹˈuθ .",
-   "file": "audio/w/tell-sb-the-truth.mp3"
+   "file": "audio/w/tell-sb-the-truth~84b15669.mp3"
   },
   {
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -5339,10 +5338,10 @@
    "kind": "w",
    "w": "praise sb. for sth.",
    "pos": "phr.",
-   "key": "praise-sb-for-sth",
+   "key": "praise-sb-for-sth~cf784018",
    "text": "praise somebody for something.",
    "ps": "pɹˈAz sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/praise-sb-for-sth.mp3"
+   "file": "audio/w/praise-sb-for-sth~cf784018.mp3"
   },
   {
    "kind": "w",
@@ -5366,10 +5365,10 @@
    "kind": "w",
    "w": "be honest with sb.",
    "pos": "phr.",
-   "key": "be-honest-with-sb",
+   "key": "be-honest-with-sb~9f112da4",
    "text": "be honest with somebody.",
    "ps": "bi ˈɑnəst wɪð sˈʌmbədi .",
-   "file": "audio/w/be-honest-with-sb.mp3"
+   "file": "audio/w/be-honest-with-sb~9f112da4.mp3"
   },
   {
    "kind": "w",
@@ -5456,10 +5455,10 @@
    "kind": "w",
    "w": "blame sth. on sb.",
    "pos": "",
-   "key": "blame-sth-on-sb",
+   "key": "blame-sth-on-sb~cf528b43",
    "text": "blame something on somebody.",
    "ps": "blˈAm sˈʌmθˌɪŋ ˌɔn sˈʌmbədi .",
-   "file": "audio/w/blame-sth-on-sb.mp3"
+   "file": "audio/w/blame-sth-on-sb~cf528b43.mp3"
   },
   {
    "kind": "w",
@@ -5474,19 +5473,19 @@
    "kind": "w",
    "w": "tell sb. the truth",
    "pos": "",
-   "key": "tell-sb-the-truth",
+   "key": "tell-sb-the-truth~84b15669",
    "text": "tell somebody the truth.",
    "ps": "tˈɛl sˈʌmbədi ðə tɹˈuθ .",
-   "file": "audio/w/tell-sb-the-truth.mp3"
+   "file": "audio/w/tell-sb-the-truth~84b15669.mp3"
   },
   {
    "kind": "w",
    "w": "to one's surprise",
    "pos": "",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -5501,10 +5500,10 @@
    "kind": "w",
    "w": "praise sb. for sth.",
    "pos": "",
-   "key": "praise-sb-for-sth",
+   "key": "praise-sb-for-sth~cf784018",
    "text": "praise somebody for something.",
    "ps": "pɹˈAz sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/praise-sb-for-sth.mp3"
+   "file": "audio/w/praise-sb-for-sth~cf784018.mp3"
   },
   {
    "kind": "w",
@@ -5528,10 +5527,10 @@
    "kind": "w",
    "w": "be honest with sb.",
    "pos": "",
-   "key": "be-honest-with-sb",
+   "key": "be-honest-with-sb~9f112da4",
    "text": "be honest with somebody.",
    "ps": "bi ˈɑnəst wɪð sˈʌmbədi .",
-   "file": "audio/w/be-honest-with-sb.mp3"
+   "file": "audio/w/be-honest-with-sb~9f112da4.mp3"
   },
   {
    "kind": "w",
@@ -5546,10 +5545,10 @@
    "kind": "w",
    "w": "the root of ……",
    "pos": "",
-   "key": "the-root-of",
+   "key": "the-root-of~5b2ddf87",
    "text": "the root of.",
    "ps": "ðə ɹˈut ʌv .",
-   "file": "audio/w/the-root-of.mp3"
+   "file": "audio/w/the-root-of~5b2ddf87.mp3"
   },
   {
    "kind": "w",
@@ -5573,28 +5572,28 @@
    "kind": "w",
    "w": "instead of doing sth.",
    "pos": "phr.",
-   "key": "instead-of-doing-sth",
+   "key": "instead-of-doing-sth~7e4f2ed6",
    "text": "instead of doing something.",
    "ps": "ɪnstˈɛd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/instead-of-doing-sth.mp3"
+   "file": "audio/w/instead-of-doing-sth~7e4f2ed6.mp3"
   },
   {
    "kind": "w",
    "w": "the root of …",
    "pos": "phr.",
-   "key": "the-root-of",
+   "key": "the-root-of~8d61dd81",
    "text": "the root of.",
    "ps": "ðə ɹˈut ʌv .",
-   "file": "audio/w/the-root-of.mp3"
+   "file": "audio/w/the-root-of~8d61dd81.mp3"
   },
   {
    "kind": "w",
    "w": "not only … but also …",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~8254eaea",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~8254eaea.mp3"
   },
   {
    "kind": "s",
@@ -6179,7 +6178,7 @@
    "key": "cabc7876",
    "text": "Jarrod Kyte from Steppes Travel mentioned that there has been a growing rise in need for Namibia.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-apr2026/cabc7876.mp3",
-   "ps": "ʤˈæɹɑd kˈIt fɹʌm stˈɛps tɹˈævᵊl mˈɛnʧᵊnd ðæt ðɛɹ hæz bɪn ɐ ɡɹˈOɪŋ ɹˈIz ɪn nˈid fɔɹ nəmˈɪbiə ."
+   "ps": "ʤˈæɹəd kˈIt fɹʌm stˈɛps tɹˈævᵊl mˈɛnʧᵊnd ðæt ðɛɹ hæz bɪn ɐ ɡɹˈOɪŋ ɹˈIz ɪn nˈid fɔɹ nəmˈɪbiə ."
   },
   {
    "kind": "s",
@@ -6591,9 +6590,9 @@
    "sec": "sec-4",
    "en": "I sat down at my kitchen table at 7:30 a.m., made a resolution and held myself to it strictly.",
    "key": "a0b4859a",
-   "text": "I sat down at my kitchen table at seven thirty a.m. made a resolution and held myself to it strictly.",
+   "text": "I sat down at my kitchen table at seven thirty a.m., made a resolution and held myself to it strictly.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-apr2026/a0b4859a.mp3",
-   "ps": "ˌI sˈæt dˌWn æt mI kˈɪʧᵊn tˈAbᵊl æt sˈɛvən θˈɜɹTi ˌAˈɛm mˌAd ɐ ɹˌɛzəlˈuʃən ænd hˈɛld mIsˈɛlf tʊ ɪt stɹˈɪktli ."
+   "ps": "ˌI sˈæt dˌWn æt mI kˈɪʧᵊn tˈAbᵊl æt sˈɛvən θˈɜɹTi ˌAˈɛm , mˌAd ɐ ɹˌɛzəlˈuʃən ænd hˈɛld mIsˈɛlf tʊ ɪt stɹˈɪktli ."
   },
   {
    "kind": "s",
