@@ -1,0 +1,153 @@
+{
+ "id": "R-022",
+ "unknown": [
+  "Ann=ˈæn",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chew on",
+   "pos": "phr.",
+   "key": "chew-on",
+   "text": "chew on.",
+   "ps": "ʧˈu ˌɔn .",
+   "file": "audio/w/chew-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use ... as",
+   "pos": "phr.",
+   "key": "use-as~d925e812",
+   "text": "use something as something.",
+   "ps": "jˈuz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/use-as~d925e812.opus"
+  },
+  {
+   "kind": "w",
+   "w": "No photos.",
+   "pos": "",
+   "key": "no-photos~ac40e9c3",
+   "text": "No photos.",
+   "ps": "nˈO fˈOTˌOz .",
+   "file": "audio/w/no-photos~ac40e9c3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough figurine",
+   "pos": "",
+   "key": "dough-figurine",
+   "text": "dough figurine.",
+   "ps": "dˈO fˌɪɡjəɹˈin .",
+   "file": "audio/w/dough-figurine.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "(At home)",
+   "key": "e7e77b60",
+   "text": "(At home).",
+   "file": "audio/s/R-022/e7e77b60.opus",
+   "ps": "( ˌæt hˈOm ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "www.filmmaking-ginkgohill.edu.com",
+   "key": "a9846483",
+   "text": "www dot filmmaking dash ginkgohill dot EDU dot com.",
+   "file": "audio/s/R-022/a9846483.opus",
+   "ps": "dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt fˈɪlmmˌAkɪŋ dˈæʃ ɡˈɪŋkOhˌɪl dˈɑt ˌidˌijˈu dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Its growth is so rapid that \"picklers\" are actively trying to get it included in the Olympic Games.",
+   "key": "1695d726",
+   "text": "Its growth is so rapid that \"picklers\" are actively trying to get it included in the Olympic Games.",
+   "file": "audio/s/R-022/1695d726.opus",
+   "ps": "ˌɪts ɡɹˈOθ ɪz sˌO ɹˈæpəd ðæt “ pˈɪkᵊləɹz ” ɑɹ ˈæktəvli tɹˈIɪŋ tə ɡɛt ɪt ɪnklˈudᵻd ɪn ði əlˈɪmpɪk ɡˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is a photo of my family.",
+   "key": "c7c98ed9",
+   "text": "Here is a photo of my family.",
+   "file": "audio/s/R-022/c7c98ed9.opus",
+   "ps": "hˈɪɹ ɪz ɐ fˈOTˌO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• sports drink (590 ml): 10 teaspoons",
+   "key": "073aee6d",
+   "text": "sports drink (590 milliliters): 10 teaspoons.",
+   "file": "audio/s/R-022/073aee6d.opus",
+   "ps": "spˈɔɹts dɹˈɪŋk ( fˈIv hˈʌndɹəd nˈInti mˈɪləlˌiTəɹz  : tˈɛn tˈispˌunz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The music will stop when you touch this button.",
+   "key": "f112f451",
+   "text": "The music will stop when you touch this button.",
+   "file": "audio/s/R-022/f112f451.opus",
+   "ps": "ðə mjˈuzɪk wɪl stˈɑp wˌɛn ju tˈʌʧ ðɪs bˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ann: What a nice photo! Is the man with the black hat your dad?",
+   "key": "41b946e0",
+   "text": "Ann: What a nice photo! Is the man with the black hat your dad?",
+   "file": "audio/s/R-022/41b946e0.opus",
+   "ps": "ˈæn : wˌʌt ɐ nˈIs fˈOTˌO ! ˌɪz ðə mˈæn wɪð ðə blˈæk hˈæt jʊɹ dˈæd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I could see fear in the little kitten's eyes.",
+   "key": "b6d87d71",
+   "text": "I could see fear in the little kitten's eyes.",
+   "file": "audio/s/R-022/b6d87d71.opus",
+   "ps": "ˌI kʊd sˈi fˈɪɹ ɪn ðə lˈɪTᵊl kˈɪtᵊnz ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My daughter is interested in drawing small animals.",
+   "key": "a283b34d",
+   "text": "My daughter is interested in drawing small animals.",
+   "file": "audio/s/R-022/a283b34d.opus",
+   "ps": "mˌI dˈɔTəɹ ɪz ˈɪntɹəstᵻd ɪn dɹˈɔɪŋ smˈɔl ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "SUBWAY",
+   "key": "41747bd4",
+   "text": "SUBWAY.",
+   "file": "audio/s/R-022/41747bd4.opus",
+   "ps": "sˈʌbwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tongcao flowers are famous as \"the flower that never dies\".",
+   "key": "fe43302f",
+   "text": "Tongcao flowers are famous as \"the flower that never dies\".",
+   "file": "audio/s/R-022/fe43302f.opus",
+   "ps": "tˌʊŋtsˈW flˈWəɹz ɑɹ fˈAməs æz “ ðə flˈWəɹ ðæt nˈɛvəɹ dˈIz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In all, twenty students joined the running club.",
+   "key": "b67f8b8f",
+   "text": "In all, twenty students joined the running club.",
+   "file": "audio/s/R-022/b67f8b8f.opus",
+   "ps": "ɪn ˈɔl , twˈɛnti stˈudᵊnts ʤˈYnd ðə ɹˈʌnɪŋ klˈʌb ."
+  }
+ ]
+}
