@@ -105,3 +105,7 @@ jn-7-eng-a-shizhong-fin-2026
 jn-7-eng-a-tianqiao-mid-2026
 jn-7-eng-a-zhangqiu-mid-2026
 jn-7-gaoxin-mid-2025
+jn-7-licheng-mid-2025
+jn-7-yuying-zuoye3-2026
+jn-7-en-homework-2026
+jn-7-en-huaiyin-2026
