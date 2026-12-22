@@ -1,0 +1,153 @@
+{
+ "id": "R-027",
+ "unknown": [
+  "Ellie=ˈɛli",
+  "McBee=mək bˈi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "could",
+   "pos": "modal v.",
+   "key": "could",
+   "text": "could.",
+   "ps": "kˈʊd .",
+   "file": "audio/w/could.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if I were ...",
+   "pos": "phr.",
+   "key": "if-i-were~d32eb74c",
+   "text": "if I were.",
+   "ps": "ɪf ˌI wˈɜɹ .",
+   "file": "audio/w/if-i-were~d32eb74c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "certainly",
+   "pos": "",
+   "key": "certainly",
+   "text": "certainly.",
+   "ps": "sˈɜɹtᵊnli .",
+   "file": "audio/w/certainly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "except",
+   "pos": "",
+   "key": "except",
+   "text": "except.",
+   "ps": "ɪksˈɛpt .",
+   "file": "audio/w/except.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy in this story has a magic pen.",
+   "key": "56f0390d",
+   "text": "The boy in this story has a magic pen.",
+   "file": "audio/s/R-027/56f0390d.opus",
+   "ps": "ðə bˈY ɪn ðɪs stˈɔɹi hæz ɐ mˈæʤɪk pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The teacher gave me useful feedback on my drawing.",
+   "key": "e981d865",
+   "text": "The teacher gave me useful feedback on my drawing.",
+   "file": "audio/s/R-027/e981d865.opus",
+   "ps": "ðə tˈiʧəɹ ɡˈAv mˌi jˈusfᵊl fˈidbˌæk ˌɔn mI dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can choose any flower you like from this shop.",
+   "key": "deb1eee4",
+   "text": "You can choose any flower you like from this shop.",
+   "file": "audio/s/R-027/deb1eee4.opus",
+   "ps": "jˌu kæn ʧˈuz ˈɛni flˈWəɹ ju lˈIk fɹʌm ðɪs ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We took a photo in front of the library.",
+   "key": "c800ad04",
+   "text": "We took a photo in front of the library.",
+   "file": "audio/s/R-027/c800ad04.opus",
+   "ps": "wˌi tˈʊk ɐ fˈOTˌO ɪn fɹˈʌnt ʌv ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a kindergarten (幼儿园) in a mountain village of Tongren, Guizhou Province.",
+   "key": "c43be408",
+   "text": "There is a kindergarten in a mountain village of Tongren, Guizhou Province.",
+   "file": "audio/s/R-027/c43be408.opus",
+   "ps": "ðˌɛɹ ɪz ɐ kˈɪndəɹɡˌɑɹtᵊn ɪn ɐ mˈWntᵊn vˈɪlɪʤ ʌv tˌʊŋɹˈən , ɡwˌAʤˈO pɹˈɑvᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After years of hard work, careful research and countless tests, the company put AI and laser technology together, enabling a discovery rate of over 95 percent within six meters.",
+   "key": "83012f34",
+   "text": "After years of hard work, careful research and countless tests, the company put AI and laser technology together, enabling a discovery rate of over 95 percent within six meters.",
+   "file": "audio/s/R-027/83012f34.opus",
+   "ps": "ˈæftəɹ jˈɪɹz ʌv hˈɑɹd wˈɜɹk , kˈɛɹfᵊl ɹˈisˌɜɹʧ ænd kˈWntləs tˈɛsts , ðə kˈʌmpᵊni pˌʊt ˈAˌI ænd lˈAzəɹ tɛknˈɑləʤi təɡˈɛðəɹ , ɛnˈAblɪŋ ɐ dəskˈʌvəɹi ɹˈAt ʌv ˈOvəɹ nˈInti fˈIv pəɹsˈɛnt wɪðˈɪn sˈɪks mˈiTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes they ask, \"Have you eaten?\" or \"Where are you going?\"",
+   "key": "a15b860f",
+   "text": "Sometimes they ask, \"Have you eaten?\" or \"Where are you going?\"",
+   "file": "audio/s/R-027/a15b860f.opus",
+   "ps": "sˈʌmtˌImz ðA ˈæsk , “ hˌæv ju ˈitᵊn ? ” ɔɹ “ wˌɛɹ ɑɹ ju ɡˈOɪŋ ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ellie McBee, 13, South Carolina · 3 hours ago",
+   "key": "539f1f84",
+   "text": "Ellie McBee, 13, South Carolina. 3 hours ago.",
+   "file": "audio/s/R-027/539f1f84.opus",
+   "ps": "ˈɛli mək bˈi , θˌɜɹtˈin , sˈWθ kˌɛɹəlˈInə . θɹˈi ˈWəɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What to bring:",
+   "key": "8fffbed6",
+   "text": "What to bring.",
+   "file": "audio/s/R-027/8fffbed6.opus",
+   "ps": "wˌʌt tə bɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"What?",
+   "key": "e89c8d70",
+   "text": "\"What?",
+   "file": "audio/s/R-027/e89c8d70.opus",
+   "ps": "“ wˈʌt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scientists in Singapore asked magicians to do this trick for jays (松鸦).",
+   "key": "03d4ee2f",
+   "text": "Scientists in Singapore asked magicians to do this trick for jays.",
+   "file": "audio/s/R-027/03d4ee2f.opus",
+   "ps": "sˈIəntɪsts ɪn sˈɪŋəpˌɔɹ ˈæskt məʤˈɪʃənz tə dˈu ðɪs tɹˈɪk fɔɹ ʤˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Alex, aged 64: Learning Chinese calligraphy is enjoyable.",
+   "key": "b28ae75e",
+   "text": "Alex, aged 64: Learning Chinese calligraphy is enjoyable.",
+   "file": "audio/s/R-027/b28ae75e.opus",
+   "ps": "ˈælɪks , ˈAʤd sˈɪksti fˈɔɹ : lˈɜɹnɪŋ ʧˌInˈiz kəlˈɪɡɹəfi ɪz ɪnʤˈYəbᵊl ."
+  }
+ ]
+}
