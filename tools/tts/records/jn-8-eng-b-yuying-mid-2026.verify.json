@@ -1,6 +1,24 @@
 [
  {
   "kind": "w",
+  "key": "exercise",
+  "text": "exercise.",
+  "asr": "Next word, exercise.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "relax",
+  "text": "relax.",
+  "asr": "Next word, relax.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
   "key": "have-a-cold",
   "text": "have a cold.",
   "asr": "Next word. Have a cold.",
@@ -19,12 +37,30 @@
  },
  {
   "kind": "w",
+  "key": "upset",
+  "text": "upset.",
+  "asr": "Next word, upset.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
   "key": "consultation",
   "text": "consultation.",
   "asr": "Next word, consultation.",
   "wer": 0.0,
   "dur": 1.01,
   "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "create",
+  "text": "create.",
+  "asr": "Next word. Create.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3312
  },
  {
   "kind": "w",
@@ -61,6 +97,15 @@
   "wer": 0.0,
   "dur": 0.88,
   "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word, prepare for.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
  },
  {
   "kind": "w",
@@ -109,12 +154,57 @@
  },
  {
   "kind": "w",
-  "key": "how-about",
-  "text": "how about.",
-  "asr": "Next word. How about?",
+  "key": "free-time",
+  "text": "free time.",
+  "asr": "Next word, free time.",
   "wer": 0.0,
-  "dur": 0.82,
-  "bytes": 3936
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "perfect",
+  "text": "perfect.",
+  "asr": "Next word. Perfect.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "plan",
+  "text": "plan.",
+  "asr": "Next word, plan.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "how-about~8e67e562",
+  "text": "how about.",
+  "asr": "Next word. How about...",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "share",
+  "text": "share.",
+  "asr": "Next word, share.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "australia~65e98669",
+  "text": "Australia.",
+  "asr": "Next word, Australia.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4200
  },
  {
   "kind": "w",
@@ -145,20 +235,29 @@
  },
  {
   "kind": "w",
-  "key": "thursday",
+  "key": "club",
+  "text": "club.",
+  "asr": "Next word, club.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "thursday~99eb4fd7",
   "text": "Thursday.",
   "asr": "Next word, Thursday.",
   "wer": 0.0,
   "dur": 0.8,
-  "bytes": 4152
+  "bytes": 4272
  },
  {
   "kind": "w",
-  "key": "usa",
+  "key": "usa~966bd5c8",
   "text": "USA.",
   "asr": "Next word, USA.",
   "wer": 0.0,
-  "dur": 0.83,
+  "dur": 0.82,
   "bytes": 4104
  },
  {
@@ -181,7 +280,25 @@
  },
  {
   "kind": "w",
-  "key": "argentina",
+  "key": "guitar",
+  "text": "guitar.",
+  "asr": "Next word, guitar.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "argentina~cc75630e",
   "text": "Argentina.",
   "asr": "Next word, Argentina.",
   "wer": 0.0,
@@ -199,12 +316,30 @@
  },
  {
   "kind": "w",
-  "key": "on-tv",
+  "key": "o-clock~5fc7021f",
+  "text": "o'clock.",
+  "asr": "Next word, a clock.",
+  "wer": 2.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "on-tv~aeb2356e",
   "text": "on TV.",
   "asr": "Next word on TV.",
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "brazil~808bf777",
+  "text": "Brazil.",
+  "asr": "Next word. Brazil.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -217,21 +352,30 @@
  },
  {
   "kind": "w",
-  "key": "brazilian",
+  "key": "brazilian~a4110afd",
   "text": "Brazilian.",
   "asr": "Next word, Brazilian.",
   "wer": 0.0,
   "dur": 0.79,
-  "bytes": 4008
+  "bytes": 4152
  },
  {
   "kind": "w",
-  "key": "uk",
+  "key": "uk~7df3b621",
   "text": "UK.",
   "asr": "Next word, UK.",
   "wer": 0.0,
   "dur": 0.72,
-  "bytes": 3312
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "free",
+  "text": "free.",
+  "asr": "Next word, free.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -244,12 +388,39 @@
  },
  {
   "kind": "w",
+  "key": "lonely",
+  "text": "lonely.",
+  "asr": "Next word, lonely.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
   "key": "unloved",
   "text": "unloved.",
   "asr": "Next word. Unloved.",
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "deal-with",
+  "text": "deal with.",
+  "asr": "Next word, deal with.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "solve",
+  "text": "solve.",
+  "asr": "Next word. Solve.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3648
  },
  {
   "kind": "w",
@@ -280,12 +451,48 @@
  },
  {
   "kind": "w",
+  "key": "instead",
+  "text": "instead.",
+  "asr": "Next word. Instead.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
   "key": "calmly",
   "text": "calmly.",
   "asr": "Next word, calmly.",
   "wer": 0.0,
-  "dur": 0.66,
-  "bytes": 3168
+  "dur": 0.69,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "rather-than",
+  "text": "rather than.",
+  "asr": "Next word. Rather than.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "notice",
+  "text": "notice.",
+  "asr": "Next word. Notice.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "solution",
+  "text": "solution.",
+  "asr": "Next word, solution.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4224
  },
  {
   "kind": "w",
@@ -298,12 +505,30 @@
  },
  {
   "kind": "w",
-  "key": "get-one-s-own-way",
+  "key": "get-one-s-own-way~1d8e0776",
   "text": "get one's own way.",
   "asr": "Next word, get one's own way.",
   "wer": 0.0,
   "dur": 0.98,
-  "bytes": 5088
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "either-or~33bc26d5",
+  "text": "either something or something.",
+  "asr": "Next word, either something or something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8304
+ },
+ {
+  "kind": "w",
+  "key": "continue",
+  "text": "continue.",
+  "asr": "Next word. Continue.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3672
  },
  {
   "kind": "w",
@@ -325,6 +550,24 @@
  },
  {
   "kind": "w",
+  "key": "whether-or~edbf4caf",
+  "text": "whether something or something.",
+  "asr": "Next word. Whether something or something.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7920
+ },
+ {
+  "kind": "w",
+  "key": "explore",
+  "text": "explore.",
+  "asr": "Next word, explore.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "coral",
   "text": "coral.",
   "asr": "Next word, coral.",
@@ -334,12 +577,30 @@
  },
  {
   "kind": "w",
+  "key": "break-into~7bd00052",
+  "text": "break something into something.",
+  "asr": "Next word, break something into something.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "rounded",
   "text": "rounded.",
   "asr": "Next word, rounded.",
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "pleasant",
+  "text": "pleasant.",
+  "asr": "Next word. Pleasant.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
  },
  {
   "kind": "w",
@@ -370,6 +631,33 @@
  },
  {
   "kind": "w",
+  "key": "because-of",
+  "text": "because of.",
+  "asr": "Next word, because of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "support",
+  "text": "support.",
+  "asr": "Next word, support.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "natural",
+  "text": "natural.",
+  "asr": "Next word, natural.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
   "key": "be-basic-to",
   "text": "be basic to.",
   "asr": "Next word. Be basic too.",
@@ -388,12 +676,48 @@
  },
  {
   "kind": "w",
+  "key": "environment",
+  "text": "environment.",
+  "asr": "Next word, environment.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
   "key": "cactus",
   "text": "cactus.",
   "asr": "Next word, cactus.",
   "wer": 0.0,
   "dur": 0.76,
   "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "develop",
+  "text": "develop.",
+  "asr": "Next word, develop.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "store",
+  "text": "store.",
+  "asr": "Next word, store.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "while",
+  "text": "while.",
+  "asr": "Next word, while.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2664
  },
  {
   "kind": "w",
@@ -415,12 +739,39 @@
  },
  {
   "kind": "w",
+  "key": "shape",
+  "text": "shape.",
+  "asr": "Next word, shape.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
   "key": "marine",
   "text": "marine.",
   "asr": "Next word, Marine.",
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "beauty",
+  "text": "beauty.",
+  "asr": "Next word, beauty.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "situation",
+  "text": "situation.",
+  "asr": "Next word, situation.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5496
  },
  {
   "kind": "w",
@@ -442,6 +793,15 @@
  },
  {
   "kind": "w",
+  "key": "helpful",
+  "text": "helpful.",
+  "asr": "Next word. Helpful.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
   "key": "in-the-right-way",
   "text": "in the right way.",
   "asr": "Next word, in the right way.",
@@ -451,12 +811,21 @@
  },
  {
   "kind": "w",
-  "key": "on-one-s-mind",
+  "key": "on-one-s-mind~854bcc0e",
   "text": "on one's mind.",
   "asr": "Next word on one's mind.",
   "wer": 0.0,
   "dur": 0.87,
-  "bytes": 4392
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "alone",
+  "text": "alone.",
+  "asr": "Next word, alone.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3168
  },
  {
   "kind": "w",
@@ -469,12 +838,30 @@
  },
  {
   "kind": "w",
-  "key": "if-i-were",
+  "key": "put-oneself-in-sb-s-shoes~c38d2a92",
+  "text": "put oneself in somebody's shoes.",
+  "asr": "Next word, put oneself in somebody's shoes.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8640
+ },
+ {
+  "kind": "w",
+  "key": "if-i-were~d32eb74c",
   "text": "if I were.",
   "asr": "Next word, if I were.",
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "go-back-to",
+  "text": "go back to.",
+  "asr": "Next word. Go back to.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4224
  },
  {
   "kind": "w",
@@ -496,6 +883,51 @@
  },
  {
   "kind": "w",
+  "key": "what-s-the-matter~fad50cec",
+  "text": "What's the matter?",
+  "asr": "Next word. What's the matter?",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "happen",
+  "text": "happen.",
+  "asr": "Next word, happen.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "well-prepared~80b9b359",
+  "text": "well-prepared.",
+  "asr": "Next word, well prepared.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "too-to~9d564aba",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "prepare",
+  "text": "prepare.",
+  "asr": "Next word, prepare.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
   "key": "for-sure",
   "text": "for sure.",
   "asr": "Next word, for sure.",
@@ -505,39 +937,39 @@
  },
  {
   "kind": "w",
-  "key": "move-off",
-  "text": "move something off.",
-  "asr": "Next word, move something off.",
+  "key": "move-off~e8cc7c8d",
+  "text": "move something off something.",
+  "asr": "Next word, move something off something.",
   "wer": 0.0,
-  "dur": 1.03,
-  "bytes": 5424
+  "dur": 1.37,
+  "bytes": 6912
  },
  {
   "kind": "w",
-  "key": "it-s-better-to-do-sth",
+  "key": "it-s-better-to-do-sth~6e9d19bf",
   "text": "it's better to do something.",
   "asr": "Next word, it's better to do something.",
   "wer": 0.0,
   "dur": 1.31,
-  "bytes": 6984
+  "bytes": 6864
  },
  {
   "kind": "w",
-  "key": "12-year-old",
+  "key": "12-year-old~dd72b9f4",
   "text": "12-year-old.",
   "asr": "Next word, 12-year-old.",
   "wer": 0.0,
-  "dur": 0.95,
-  "bytes": 4656
+  "dur": 0.94,
+  "bytes": 4608
  },
  {
   "kind": "w",
-  "key": "notice-sb-sth-doing",
-  "text": "notice somebody doing.",
-  "asr": "Next word, notice somebody doing.",
+  "key": "notice-sb-sth-doing~2324b819",
+  "text": "notice somebody or something doing.",
+  "asr": "Next word, notice somebody or something doing.",
   "wer": 0.0,
-  "dur": 1.24,
-  "bytes": 6456
+  "dur": 1.83,
+  "bytes": 9696
  },
  {
   "kind": "w",
@@ -559,12 +991,21 @@
  },
  {
   "kind": "w",
-  "key": "it-wasn-t-long-before",
+  "key": "it-wasn-t-long-before~d6cef62d",
   "text": "it wasn't long before.",
-  "asr": "Next word, it wasn't long before.",
+  "asr": "Next word. It wasn't long before.",
   "wer": 0.0,
   "dur": 1.19,
   "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "action",
+  "text": "action.",
+  "asr": "Next word, action.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -577,12 +1018,21 @@
  },
  {
   "kind": "w",
-  "key": "heimlich-maneuver",
+  "key": "heimlich-maneuver~bbab5b2f",
   "text": "Heimlich Maneuver.",
   "asr": "Next word, Heimlich maneuver.",
   "wer": 0.0,
   "dur": 1.09,
-  "bytes": 5688
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "first-aid",
+  "text": "first aid.",
+  "asr": "Next word, first aid.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4608
  },
  {
   "kind": "w",
@@ -604,12 +1054,21 @@
  },
  {
   "kind": "w",
+  "key": "head-teacher",
+  "text": "head teacher.",
+  "asr": "Next word, head teacher.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
   "key": "so-that",
   "text": "so that.",
-  "asr": "Next word. So something that...",
-  "wer": 0.5,
-  "dur": 1.01,
-  "bytes": 5544
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -619,6 +1078,15 @@
   "wer": 0.0,
   "dur": 1.14,
   "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "cool",
+  "text": "cool.",
+  "asr": "Next word. Cool.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
  },
  {
   "kind": "w",
@@ -649,12 +1117,48 @@
  },
  {
   "kind": "w",
-  "key": "qingming-festival",
+  "key": "x-ray-x~203c4aaa",
+  "text": "X-ray X.",
+  "asr": "Next word, x-ray x.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "instead-of",
+  "text": "instead of.",
+  "asr": "Next word. Instead of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "be-connected-with",
+  "text": "be connected with.",
+  "asr": "Next word, be connected with.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "qingming-festival~f421a1b3",
   "text": "Qingming Festival.",
   "asr": "Next word, Qingming Festival.",
   "wer": 0.0,
   "dur": 1.17,
   "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "rest",
+  "text": "rest.",
+  "asr": "Next word, rest.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 3144
  },
  {
   "kind": "w",
@@ -685,6 +1189,24 @@
  },
  {
   "kind": "w",
+  "key": "freely",
+  "text": "freely.",
+  "asr": "Next word, freely.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "stay-away-from",
+  "text": "stay away from.",
+  "asr": "Next word, stay away from.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "inspire-sb-to-do",
   "text": "inspire somebody to do.",
   "asr": "Next word, inspire somebody to do.",
@@ -703,12 +1225,57 @@
  },
  {
   "kind": "w",
+  "key": "provide",
+  "text": "provide.",
+  "asr": "Next word, provide.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "including",
+  "text": "including.",
+  "asr": "Next word, including...",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
   "key": "public-transport",
   "text": "public transport.",
   "asr": "Next word, public transport.",
   "wer": 0.0,
   "dur": 1.13,
   "bytes": 5904
+ },
+ {
+  "kind": "w",
+  "key": "visitor",
+  "text": "visitor.",
+  "asr": "Next word, visitor.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "activity",
+  "text": "activity.",
+  "asr": "Next word, activity.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "experience",
+  "text": "experience.",
+  "asr": "Next word, experience.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4272
  },
  {
   "kind": "w",
@@ -721,12 +1288,21 @@
  },
  {
   "kind": "w",
-  "key": "never-until",
-  "text": "never something until.",
-  "asr": "Next word, never something until.",
+  "key": "reduce",
+  "text": "reduce.",
+  "asr": "Next word, reduce.",
   "wer": 0.0,
-  "dur": 1.3,
-  "bytes": 6984
+  "dur": 0.74,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "never-until~7a738fe1",
+  "text": "never something until something.",
+  "asr": "Next word. Never something until something.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8520
  },
  {
   "kind": "w",
@@ -739,12 +1315,21 @@
  },
  {
   "kind": "w",
-  "key": "mount-qomolangma",
+  "key": "mount-qomolangma~522e5f40",
   "text": "Mount Qomolangma.",
   "asr": "Next word, Mount Chomolangma.",
   "wer": 0.5,
   "dur": 1.11,
-  "bytes": 5376
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "how-high~0a308d6a",
+  "text": "How high?",
+  "asr": "Next word. How high?",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -754,6 +1339,15 @@
   "wer": 0.0,
   "dur": 1.04,
   "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "at-that-time",
+  "text": "at that time.",
+  "asr": "Next word. At that time.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4032
  },
  {
   "kind": "w",
@@ -804,19 +1398,64 @@
   "kind": "w",
   "key": "learn-from",
   "text": "learn from.",
-  "asr": "Next word, learn something from something.",
-  "wer": 1.0,
-  "dur": 1.46,
-  "bytes": 7512
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
  },
  {
   "kind": "w",
-  "key": "one-of-the-most-adj-n",
+  "key": "instead-of-doing-sth~7e4f2ed6",
+  "text": "instead of doing something.",
+  "asr": "Next word, instead of doing something.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the-most-adj-n~3d481537",
   "text": "one of the most, adjective, noun.",
   "asr": "Next word, one of the most adjective noun.",
   "wer": 0.0,
   "dur": 1.88,
-  "bytes": 9528
+  "bytes": 9624
+ },
+ {
+  "kind": "w",
+  "key": "history",
+  "text": "history.",
+  "asr": "Next word, history.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "top",
+  "text": "top.",
+  "asr": "Next word, top.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2520
+ },
+ {
+  "kind": "w",
+  "key": "show-sb-around~ae0c69be",
+  "text": "show somebody around.",
+  "asr": "Next word, show somebody around.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "look-forward-to-doing-sth~08b08974",
+  "text": "look forward to doing something.",
+  "asr": "Next word, look forward to doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8208
  },
  {
   "kind": "s",
@@ -1202,8 +1841,8 @@
   "text": "When I'm free on cold winter days, I read.",
   "asr": "When I'm free on cold winter days, I read.",
   "wer": 0.0,
-  "dur": 2.5,
-  "bytes": 12288
+  "dur": 2.54,
+  "bytes": 12576
  },
  {
   "kind": "s",

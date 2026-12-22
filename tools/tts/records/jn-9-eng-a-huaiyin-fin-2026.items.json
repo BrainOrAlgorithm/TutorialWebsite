@@ -150,10 +150,10 @@
    "kind": "w",
    "w": "DIY",
    "pos": "n.",
-   "key": "diy",
+   "key": "diy~6919bdd5",
    "text": "DIY.",
    "ps": "dˌiˌIwˈI .",
-   "file": "audio/w/diy.mp3"
+   "file": "audio/w/diy~6919bdd5.mp3"
   },
   {
    "kind": "w",
@@ -438,10 +438,10 @@
    "kind": "w",
    "w": "cut ... into pieces",
    "pos": "phr.",
-   "key": "cut-into-pieces",
+   "key": "cut-into-pieces~819cccec",
    "text": "cut something into pieces.",
    "ps": "kˈʌt sˈʌmθˌɪŋ ˈɪntu pˈisᵻz .",
-   "file": "audio/w/cut-into-pieces.mp3"
+   "file": "audio/w/cut-into-pieces~819cccec.mp3"
   },
   {
    "kind": "w",
@@ -591,10 +591,10 @@
    "kind": "w",
    "w": "the key to ……",
    "pos": "",
-   "key": "the-key-to",
+   "key": "the-key-to~e966db40",
    "text": "the key to.",
    "ps": "ðə kˈi tu .",
-   "file": "audio/w/the-key-to.mp3"
+   "file": "audio/w/the-key-to~e966db40.mp3"
   },
   {
    "kind": "w",
@@ -969,10 +969,10 @@
    "kind": "w",
    "w": "refuse",
    "pos": "v.",
-   "key": "refuse_v",
+   "key": "refuse",
    "text": "refuse.",
    "ps": "ɹəfjˈuz .",
-   "file": "audio/w/refuse_v.mp3"
+   "file": "audio/w/refuse.mp3"
   },
   {
    "kind": "w",
@@ -1023,10 +1023,10 @@
    "kind": "w",
    "w": "tell sb. to do sth.",
    "pos": "phr.",
-   "key": "tell-sb-to-do-sth",
+   "key": "tell-sb-to-do-sth~33381ede",
    "text": "tell somebody to do something.",
    "ps": "tˈɛl sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/tell-sb-to-do-sth.mp3"
+   "file": "audio/w/tell-sb-to-do-sth~33381ede.mp3"
   },
   {
    "kind": "w",
@@ -1086,19 +1086,19 @@
    "kind": "w",
    "w": "That's why ...",
    "pos": "phr.",
-   "key": "that-s-why",
+   "key": "that-s-why~a7656902",
    "text": "That's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why.mp3"
+   "file": "audio/w/that-s-why~a7656902.mp3"
   },
   {
    "kind": "w",
    "w": "give sth. back",
    "pos": "phr.",
-   "key": "give-sth-back",
+   "key": "give-sth-back~c3c85e40",
    "text": "give something back.",
    "ps": "ɡˈɪv sˈʌmθˌɪŋ bˈæk .",
-   "file": "audio/w/give-sth-back.mp3"
+   "file": "audio/w/give-sth-back~c3c85e40.mp3"
   },
   {
    "kind": "w",
@@ -1205,7 +1205,7 @@
    "pos": "",
    "key": "refuse",
    "text": "refuse.",
-   "ps": "ɹˈɛfjˌus .",
+   "ps": "ɹəfjˈuz .",
    "file": "audio/w/refuse.mp3"
   },
   {
@@ -1932,10 +1932,10 @@
    "kind": "w",
    "w": "the Pacific Ocean",
    "pos": "n.",
-   "key": "the-pacific-ocean",
+   "key": "the-pacific-ocean~dea258a9",
    "text": "the Pacific Ocean.",
    "ps": "ðə pəsˈɪfɪk ˈOʃən .",
-   "file": "audio/w/the-pacific-ocean.mp3"
+   "file": "audio/w/the-pacific-ocean~dea258a9.mp3"
   },
   {
    "kind": "w",
@@ -1977,10 +1977,10 @@
    "kind": "w",
    "w": "provide sth. to sb.",
    "pos": "phr.",
-   "key": "provide-sth-to-sb",
+   "key": "provide-sth-to-sb~43366bcd",
    "text": "provide something to somebody.",
    "ps": "pɹəvˈId sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/provide-sth-to-sb.mp3"
+   "file": "audio/w/provide-sth-to-sb~43366bcd.mp3"
   },
   {
    "kind": "w",
@@ -2040,10 +2040,10 @@
    "kind": "w",
    "w": "It was believed that ...",
    "pos": "phr.",
-   "key": "it-was-believed-that",
+   "key": "it-was-believed-that~6c59f6be",
    "text": "It was believed that.",
    "ps": "ˌɪt wʌz bəlˈivd ðˈæt .",
-   "file": "audio/w/it-was-believed-that.mp3"
+   "file": "audio/w/it-was-believed-that~6c59f6be.mp3"
   },
   {
    "kind": "w",
@@ -2085,10 +2085,10 @@
    "kind": "w",
    "w": "not as ... as",
    "pos": "phr.",
-   "key": "not-as-as",
+   "key": "not-as-as~b5a33464",
    "text": "not as something as something.",
    "ps": "nˌɑt æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/not-as-as.mp3"
+   "file": "audio/w/not-as-as~b5a33464.mp3"
   },
   {
    "kind": "w",
@@ -2391,10 +2391,10 @@
    "kind": "w",
    "w": "drive sb. to do sth.",
    "pos": "phr.",
-   "key": "drive-sb-to-do-sth",
+   "key": "drive-sb-to-do-sth~27f101e1",
    "text": "drive somebody to do something.",
    "ps": "dɹˈIv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/drive-sb-to-do-sth.mp3"
+   "file": "audio/w/drive-sb-to-do-sth~27f101e1.mp3"
   },
   {
    "kind": "w",
@@ -2580,10 +2580,10 @@
    "kind": "w",
    "w": "It's true that ...",
    "pos": "phr.",
-   "key": "it-s-true-that",
+   "key": "it-s-true-that~6b6d97a9",
    "text": "It's true that.",
    "ps": "ˌɪts tɹˈu ðˈæt .",
-   "file": "audio/w/it-s-true-that.mp3"
+   "file": "audio/w/it-s-true-that~6b6d97a9.mp3"
   },
   {
    "kind": "w",
@@ -2895,10 +2895,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -3300,10 +3300,10 @@
    "kind": "w",
    "w": "No problem.",
    "pos": "phr.",
-   "key": "no-problem",
+   "key": "no-problem~3d04d4e1",
    "text": "No problem.",
    "ps": "nˈO pɹˈɑbləm .",
-   "file": "audio/w/no-problem.mp3"
+   "file": "audio/w/no-problem~3d04d4e1.mp3"
   },
   {
    "kind": "w",
@@ -3336,10 +3336,10 @@
    "kind": "w",
    "w": "See you then!",
    "pos": "phr.",
-   "key": "see-you-then",
+   "key": "see-you-then~2e972e81",
    "text": "See you then!",
    "ps": "sˈi ju ðˈɛn !",
-   "file": "audio/w/see-you-then.mp3"
+   "file": "audio/w/see-you-then~2e972e81.mp3"
   },
   {
    "kind": "w",
@@ -3561,10 +3561,10 @@
    "kind": "w",
    "w": "begin by doing sth.",
    "pos": "phr.",
-   "key": "begin-by-doing-sth",
+   "key": "begin-by-doing-sth~1168f8d9",
    "text": "begin by doing something.",
    "ps": "bəɡˈɪn bI dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/begin-by-doing-sth.mp3"
+   "file": "audio/w/begin-by-doing-sth~1168f8d9.mp3"
   },
   {
    "kind": "w",
@@ -3579,10 +3579,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -3651,10 +3651,10 @@
    "kind": "w",
    "w": "end up doing sth.",
    "pos": "phr.",
-   "key": "end-up-doing-sth",
+   "key": "end-up-doing-sth~4ab76749",
    "text": "end up doing something.",
    "ps": "ˈɛnd ˌʌp dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/end-up-doing-sth.mp3"
+   "file": "audio/w/end-up-doing-sth~4ab76749.mp3"
   },
   {
    "kind": "w",
@@ -3714,10 +3714,10 @@
    "kind": "w",
    "w": "stop to do sth.",
    "pos": "phr.",
-   "key": "stop-to-do-sth",
+   "key": "stop-to-do-sth~42bb1184",
    "text": "stop to do something.",
    "ps": "stˈɑp tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/stop-to-do-sth.mp3"
+   "file": "audio/w/stop-to-do-sth~42bb1184.mp3"
   },
   {
    "kind": "w",
@@ -3957,10 +3957,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -4110,10 +4110,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -4227,10 +4227,10 @@
    "kind": "w",
    "w": "stop doing sth.",
    "pos": "phr.",
-   "key": "stop-doing-sth",
+   "key": "stop-doing-sth~9f19bf0b",
    "text": "stop doing something.",
    "ps": "stˈɑp dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/stop-doing-sth.mp3"
+   "file": "audio/w/stop-doing-sth~9f19bf0b.mp3"
   },
   {
    "kind": "w",
@@ -4290,10 +4290,10 @@
    "kind": "w",
    "w": "fall to one's knees",
    "pos": "phr.",
-   "key": "fall-to-one-s-knees",
+   "key": "fall-to-one-s-knees~459a6047",
    "text": "fall to one's knees.",
    "ps": "fˈɔl tə wˈʌnz nˈiz .",
-   "file": "audio/w/fall-to-one-s-knees.mp3"
+   "file": "audio/w/fall-to-one-s-knees~459a6047.mp3"
   },
   {
    "kind": "w",
@@ -4308,10 +4308,10 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "phr.",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
@@ -4335,10 +4335,10 @@
    "kind": "w",
    "w": "help sb. up",
    "pos": "phr.",
-   "key": "help-sb-up",
+   "key": "help-sb-up~6ca675fc",
    "text": "help somebody up.",
    "ps": "hˈɛlp sˈʌmbədi ˌʌp .",
-   "file": "audio/w/help-sb-up.mp3"
+   "file": "audio/w/help-sb-up~6ca675fc.mp3"
   },
   {
    "kind": "w",
@@ -4380,10 +4380,10 @@
    "kind": "w",
    "w": "decide to do sth.",
    "pos": "phr.",
-   "key": "decide-to-do-sth",
+   "key": "decide-to-do-sth~df268988",
    "text": "decide to do something.",
    "ps": "dəsˈId tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/decide-to-do-sth.mp3"
+   "file": "audio/w/decide-to-do-sth~df268988.mp3"
   },
   {
    "kind": "w",
@@ -4488,10 +4488,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -4767,10 +4767,10 @@
    "kind": "w",
    "w": "instead of doing sth.",
    "pos": "phr.",
-   "key": "instead-of-doing-sth",
+   "key": "instead-of-doing-sth~7e4f2ed6",
    "text": "instead of doing something.",
    "ps": "ɪnstˈɛd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/instead-of-doing-sth.mp3"
+   "file": "audio/w/instead-of-doing-sth~7e4f2ed6.mp3"
   },
   {
    "kind": "w",
@@ -4839,10 +4839,10 @@
    "kind": "w",
    "w": "keep sb. healthy",
    "pos": "phr.",
-   "key": "keep-sb-healthy",
+   "key": "keep-sb-healthy~d3cba8a0",
    "text": "keep somebody healthy.",
    "ps": "kˈip sˈʌmbədi hˈɛlθi .",
-   "file": "audio/w/keep-sb-healthy.mp3"
+   "file": "audio/w/keep-sb-healthy~d3cba8a0.mp3"
   },
   {
    "kind": "w",
@@ -4983,37 +4983,37 @@
    "kind": "w",
    "w": "fewer / less",
    "pos": "",
-   "key": "fewer-less",
-   "text": "fewer.",
-   "ps": "fjˈuəɹ .",
-   "file": "audio/w/fewer-less.mp3"
+   "key": "fewer-less~7d43cd64",
+   "text": "fewer or less.",
+   "ps": "fjˈuəɹ ɔɹ lˈɛs .",
+   "file": "audio/w/fewer-less~7d43cd64.mp3"
   },
   {
    "kind": "w",
    "w": "keep sb. healthy",
    "pos": "",
-   "key": "keep-sb-healthy",
+   "key": "keep-sb-healthy~d3cba8a0",
    "text": "keep somebody healthy.",
    "ps": "kˈip sˈʌmbədi hˈɛlθi .",
-   "file": "audio/w/keep-sb-healthy.mp3"
+   "file": "audio/w/keep-sb-healthy~d3cba8a0.mp3"
   },
   {
    "kind": "w",
    "w": "fewer / less",
    "pos": "adj.",
-   "key": "fewer-less",
-   "text": "fewer.",
-   "ps": "fjˈuəɹ .",
-   "file": "audio/w/fewer-less.mp3"
+   "key": "fewer-less~7d43cd64",
+   "text": "fewer or less.",
+   "ps": "fjˈuəɹ ɔɹ lˈɛs .",
+   "file": "audio/w/fewer-less~7d43cd64.mp3"
   },
   {
    "kind": "w",
    "w": "make sth. + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
   },
   {
    "kind": "s",
@@ -5733,7 +5733,7 @@
    "key": "1a0b1bf7",
    "text": "Understanding this can make your group projects much more successful and enjoyable.",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2026/1a0b1bf7.mp3",
-   "ps": "ˌʌndəɹstˈændɪŋ ðɪs kæn mˌAk jʊɹ ɡɹˈup pɹəʤˈɛkts mˈʌʧ mˈɔɹ səksˈɛsfᵊl ænd ɪnʤˈYəbᵊl ."
+   "ps": "ˌʌndəɹstˈændɪŋ ðɪs kæn mˌAk jʊɹ ɡɹˈup pɹˈɑʤˌɛkts mˈʌʧ mˈɔɹ səksˈɛsfᵊl ænd ɪnʤˈYəbᵊl ."
   },
   {
    "kind": "s",
@@ -5992,9 +5992,9 @@
    "sec": "sec-3",
    "en": "Ruby: It will start at 2:00 p.m. and last until 5:00 p.m. Don't be late!",
    "key": "42e1145f",
-   "text": "Ruby: It will start at two p.m. and last until five p.m. Don't be late!",
+   "text": "Ruby: It will start at two p.m. and last until five p.m. . Don't be late!",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2026/42e1145f.mp3",
-   "ps": "ɹˈubi : ˌɪt wɪl stˈɑɹt æt tˈu pˌiˈɛm ænd lˈæst ˌʌntˈɪl fˈIv pˌiˈɛm dˈOnt bi lˈAt !"
+   "ps": "ɹˈubi : ˌɪt wɪl stˈɑɹt æt tˈu pˌiˈɛm ænd lˈæst ˌʌntˈɪl fˈIv pˌiˈɛm . dˈOnt bi lˈAt !"
   },
   {
    "kind": "s",
@@ -6282,7 +6282,7 @@
    "key": "3d344244",
    "text": "In ancient China, there was a young man named Xue Tan who loved singing.",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2026/3d344244.mp3",
-   "ps": "ɪn ˈAnʧənt ʧˈInə , ðɛɹ wʌz ɐ jˈʌŋ mˈæn nˈAmd ʃwˈɛ tˈæn hˌu lˈʌvd sˈɪŋɪŋ ."
+   "ps": "ɪn ˈAnʧənt ʧˈInə , ðɛɹ wʌz ɐ jˈʌŋ mˈæn nˈAmd ʃwˈɛ tˈɑn hˌu lˈʌvd sˈɪŋɪŋ ."
   },
   {
    "kind": "s",
@@ -6300,7 +6300,7 @@
    "key": "2367dfe6",
    "text": "After practicing for a few months, Xue Tan became proud.",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2026/2367dfe6.mp3",
-   "ps": "ˈæftəɹ pɹˈæktəsɪŋ fɔɹ ɐ fjˈu mˈʌnθs , ʃwˈɛ tˈæn bəkˈAm pɹˈWd ."
+   "ps": "ˈæftəɹ pɹˈæktəsɪŋ fɔɹ ɐ fjˈu mˈʌnθs , ʃwˈɛ tˈɑn bəkˈAm pɹˈWd ."
   },
   {
    "kind": "s",
@@ -6444,7 +6444,7 @@
    "key": "e3e81229",
    "text": "From that day on, Xue Tan decided to practice hard.",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2026/e3e81229.mp3",
-   "ps": "fɹˌʌm ðˈæt dˈA ˌɔn , ʃwˈɛ tˈæn dəsˈIdᵻd tə pɹˈæktəs hˈɑɹd ."
+   "ps": "fɹˌʌm ðˈæt dˈA ˌɔn , ʃwˈɛ tˈɑn dəsˈIdᵻd tə pɹˈæktəs hˈɑɹd ."
   },
   {
    "kind": "s",

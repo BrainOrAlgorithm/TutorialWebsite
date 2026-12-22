@@ -30,10 +30,10 @@
    "kind": "w",
    "w": "save one's life",
    "pos": "phr.",
-   "key": "save-one-s-life",
+   "key": "save-one-s-life~d70d0d48",
    "text": "save one's life.",
    "ps": "sˈAv wˈʌnz lˈIf .",
-   "file": "audio/w/save-one-s-life.mp3"
+   "file": "audio/w/save-one-s-life~d70d0d48.mp3"
   },
   {
    "kind": "w",
@@ -165,10 +165,10 @@
    "kind": "w",
    "w": "connect ... to ...",
    "pos": "phr.",
-   "key": "connect-to",
+   "key": "connect-to~26546382",
    "text": "connect something to something.",
    "ps": "kənˈɛkt sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/connect-to.mp3"
+   "file": "audio/w/connect-to~26546382.mp3"
   },
   {
    "kind": "w",
@@ -219,10 +219,10 @@
    "kind": "w",
    "w": "CPR",
    "pos": "n.",
-   "key": "cpr",
+   "key": "cpr~3d25123c",
    "text": "CPR.",
    "ps": "sˌipˌiˈɑɹ .",
-   "file": "audio/w/cpr.mp3"
+   "file": "audio/w/cpr~3d25123c.mp3"
   },
   {
    "kind": "w",
@@ -426,10 +426,10 @@
    "kind": "w",
    "w": "call ... for help",
    "pos": "phr.",
-   "key": "call-for-help",
+   "key": "call-for-help~5d144513",
    "text": "call something for help.",
    "ps": "kˈɔl sˈʌmθˌɪŋ fɔɹ hˈɛlp .",
-   "file": "audio/w/call-for-help.mp3"
+   "file": "audio/w/call-for-help~5d144513.mp3"
   },
   {
    "kind": "w",
@@ -480,10 +480,10 @@
    "kind": "w",
    "w": "AED",
    "pos": "",
-   "key": "aed",
+   "key": "aed~a377d33d",
    "text": "AED.",
    "ps": "ˌAˌidˈi .",
-   "file": "audio/w/aed.mp3"
+   "file": "audio/w/aed~a377d33d.mp3"
   },
   {
    "kind": "w",
@@ -543,10 +543,10 @@
    "kind": "w",
    "w": "CPR",
    "pos": "",
-   "key": "cpr",
+   "key": "cpr~3d25123c",
    "text": "CPR.",
    "ps": "sˌipˌiˈɑɹ .",
-   "file": "audio/w/cpr.mp3"
+   "file": "audio/w/cpr~3d25123c.mp3"
   },
   {
    "kind": "w",
@@ -599,7 +599,7 @@
    "pos": "phr.",
    "key": "used-to-do-sth",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/used-to-do-sth.mp3"
   },
   {
@@ -777,10 +777,10 @@
    "kind": "w",
    "w": "The Analects of Confucius",
    "pos": "n.",
-   "key": "the-analects-of-confucius",
+   "key": "the-analects-of-confucius~cc168039",
    "text": "The Analects of Confucius.",
    "ps": "ði ˈænᵊlˌɛkts ʌv kənfjˈuʃəs .",
-   "file": "audio/w/the-analects-of-confucius.mp3"
+   "file": "audio/w/the-analects-of-confucius~cc168039.mp3"
   },
   {
    "kind": "w",
@@ -930,10 +930,10 @@
    "kind": "w",
    "w": "not ... at all",
    "pos": "phr.",
-   "key": "not-at-all",
+   "key": "not-at-all~0744bce6",
    "text": "not something at all.",
    "ps": "nˌɑt sˈʌmθˌɪŋ æt ˈɔl .",
-   "file": "audio/w/not-at-all.mp3"
+   "file": "audio/w/not-at-all~0744bce6.mp3"
   },
   {
    "kind": "w",
@@ -993,19 +993,19 @@
    "kind": "w",
    "w": "speak one's mind",
    "pos": "phr.",
-   "key": "speak-one-s-mind",
+   "key": "speak-one-s-mind~45f0b21d",
    "text": "speak one's mind.",
    "ps": "spˈik wˈʌnz mˈInd .",
-   "file": "audio/w/speak-one-s-mind.mp3"
+   "file": "audio/w/speak-one-s-mind~45f0b21d.mp3"
   },
   {
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -1022,7 +1022,7 @@
    "pos": "",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -1065,10 +1065,10 @@
    "kind": "w",
    "w": "go against one's will",
    "pos": "",
-   "key": "go-against-one-s-will",
+   "key": "go-against-one-s-will~12a52476",
    "text": "go against one's will.",
    "ps": "ɡˌO əɡˈɛnst wˈʌnz wˈɪl .",
-   "file": "audio/w/go-against-one-s-will.mp3"
+   "file": "audio/w/go-against-one-s-will~12a52476.mp3"
   },
   {
    "kind": "w",
@@ -1128,10 +1128,10 @@
    "kind": "w",
    "w": "speak one's mind",
    "pos": "",
-   "key": "speak-one-s-mind",
+   "key": "speak-one-s-mind~45f0b21d",
    "text": "speak one's mind.",
    "ps": "spˈik wˈʌnz mˈInd .",
-   "file": "audio/w/speak-one-s-mind.mp3"
+   "file": "audio/w/speak-one-s-mind~45f0b21d.mp3"
   },
   {
    "kind": "w",
@@ -1380,10 +1380,10 @@
    "kind": "w",
    "w": "with one's help",
    "pos": "phr.",
-   "key": "with-one-s-help",
+   "key": "with-one-s-help~1a106df6",
    "text": "with one's help.",
    "ps": "wɪð wˈʌnz hˈɛlp .",
-   "file": "audio/w/with-one-s-help.mp3"
+   "file": "audio/w/with-one-s-help~1a106df6.mp3"
   },
   {
    "kind": "w",
@@ -1452,10 +1452,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -1749,10 +1749,10 @@
    "kind": "w",
    "w": "impress",
    "pos": "v.",
-   "key": "impress_v",
+   "key": "impress",
    "text": "impress.",
    "ps": "ɪmpɹˈɛs .",
-   "file": "audio/w/impress_v.mp3"
+   "file": "audio/w/impress.mp3"
   },
   {
    "kind": "w",
@@ -1821,10 +1821,10 @@
    "kind": "w",
    "w": "well-written",
    "pos": "adj.",
-   "key": "well-written",
+   "key": "well-written~d654c80b",
    "text": "well-written.",
    "ps": "wˌɛlɹˈɪtn .",
-   "file": "audio/w/well-written.mp3"
+   "file": "audio/w/well-written~d654c80b.mp3"
   },
   {
    "kind": "w",
@@ -1974,10 +1974,10 @@
    "kind": "w",
    "w": "contrast ... with ...",
    "pos": "phr.",
-   "key": "contrast-with",
+   "key": "contrast-with~2cef31a1",
    "text": "contrast something with something.",
    "ps": "kəntɹˈæst sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/contrast-with.mp3"
+   "file": "audio/w/contrast-with~2cef31a1.mp3"
   },
   {
    "kind": "w",
@@ -2073,10 +2073,10 @@
    "kind": "w",
    "w": "put ... together",
    "pos": "phr.",
-   "key": "put-together",
+   "key": "put-together~478ffa5a",
    "text": "put something together.",
    "ps": "pˌʊt sˈʌmθˌɪŋ təɡˈɛðəɹ .",
-   "file": "audio/w/put-together.mp3"
+   "file": "audio/w/put-together~478ffa5a.mp3"
   },
   {
    "kind": "w",
@@ -2091,10 +2091,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -2129,7 +2129,7 @@
    "pos": "",
    "key": "impress",
    "text": "impress.",
-   "ps": "ˈɪmpɹˌɛs .",
+   "ps": "ɪmpɹˈɛs .",
    "file": "audio/w/impress.mp3"
   },
   {
@@ -2208,10 +2208,10 @@
    "kind": "w",
    "w": "contrast A with B",
    "pos": "",
-   "key": "contrast-a-with-b",
+   "key": "contrast-a-with-b~297ed686",
    "text": "contrast A with B.",
-   "ps": "kˈɑntɹˌæst ˈA wɪð bˈi",
-   "file": "audio/w/contrast-a-with-b.mp3"
+   "ps": "kəntɹˈæst ˈA wɪð bˈi",
+   "file": "audio/w/contrast-a-with-b~297ed686.mp3"
   },
   {
    "kind": "w",
@@ -2226,10 +2226,10 @@
    "kind": "w",
    "w": "active / passive voice",
    "pos": "",
-   "key": "active-passive-voice",
-   "text": "active.",
-   "ps": "ˈæktɪv .",
-   "file": "audio/w/active-passive-voice.mp3"
+   "key": "active-passive-voice~23bae109",
+   "text": "active or passive voice.",
+   "ps": "ˈæktɪv ɔɹ pˈæsɪv vˈYs .",
+   "file": "audio/w/active-passive-voice~23bae109.mp3"
   },
   {
    "kind": "w",
@@ -2334,19 +2334,19 @@
    "kind": "w",
    "w": "take ... seriously",
    "pos": "phr.",
-   "key": "take-seriously",
+   "key": "take-seriously~a84284a1",
    "text": "take something seriously.",
    "ps": "tˈAk sˈʌmθˌɪŋ sˈɪɹiəsli .",
-   "file": "audio/w/take-seriously.mp3"
+   "file": "audio/w/take-seriously~a84284a1.mp3"
   },
   {
    "kind": "w",
    "w": "as ... as ...",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~113648cf",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~113648cf.mp3"
   },
   {
    "kind": "w",
@@ -2379,10 +2379,10 @@
    "kind": "w",
    "w": "what's more",
    "pos": "phr.",
-   "key": "what-s-more",
+   "key": "what-s-more~66d19176",
    "text": "what's more.",
    "ps": "wˌʌts mˈɔɹ .",
-   "file": "audio/w/what-s-more.mp3"
+   "file": "audio/w/what-s-more~66d19176.mp3"
   },
   {
    "kind": "w",
@@ -2631,10 +2631,10 @@
    "kind": "w",
    "w": "take ... seriously",
    "pos": "",
-   "key": "take-seriously",
+   "key": "take-seriously~a84284a1",
    "text": "take something seriously.",
    "ps": "tˈAk sˈʌmθˌɪŋ sˈɪɹiəsli .",
-   "file": "audio/w/take-seriously.mp3"
+   "file": "audio/w/take-seriously~a84284a1.mp3"
   },
   {
    "kind": "w",
@@ -2802,10 +2802,10 @@
    "kind": "w",
    "w": "So do I.",
    "pos": "phr.",
-   "key": "so-do-i",
+   "key": "so-do-i~786db303",
    "text": "So do I.",
    "ps": "sˌO dˈu ˈI",
-   "file": "audio/w/so-do-i.mp3"
+   "file": "audio/w/so-do-i~786db303.mp3"
   },
   {
    "kind": "w",
@@ -2847,19 +2847,19 @@
    "kind": "w",
    "w": "the first ... to do sth",
    "pos": "phr.",
-   "key": "the-first-to-do-sth",
+   "key": "the-first-to-do-sth~0342b84b",
    "text": "the first something to do something.",
    "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/the-first-to-do-sth.mp3"
+   "file": "audio/w/the-first-to-do-sth~0342b84b.mp3"
   },
   {
    "kind": "w",
    "w": "What about you?",
    "pos": "phr.",
-   "key": "what-about-you",
+   "key": "what-about-you~7aa8c476",
    "text": "What about you?",
    "ps": "wˌʌt əbˈWt ju ?",
-   "file": "audio/w/what-about-you.mp3"
+   "file": "audio/w/what-about-you~7aa8c476.mp3"
   },
   {
    "kind": "w",
@@ -2991,10 +2991,10 @@
    "kind": "w",
    "w": "So do I.",
    "pos": "",
-   "key": "so-do-i",
+   "key": "so-do-i~786db303",
    "text": "So do I.",
    "ps": "sˌO dˈu ˈI",
-   "file": "audio/w/so-do-i.mp3"
+   "file": "audio/w/so-do-i~786db303.mp3"
   },
   {
    "kind": "w",
@@ -3063,10 +3063,10 @@
    "kind": "w",
    "w": "exchange A for B",
    "pos": "phr.",
-   "key": "exchange-a-for-b",
+   "key": "exchange-a-for-b~abd0d752",
    "text": "exchange A for B.",
    "ps": "ɪksʧˈAnʤ ˈA fɔɹ bˈi",
-   "file": "audio/w/exchange-a-for-b.mp3"
+   "file": "audio/w/exchange-a-for-b~abd0d752.mp3"
   },
   {
    "kind": "w",
@@ -3369,10 +3369,10 @@
    "kind": "w",
    "w": "recall",
    "pos": "v.",
-   "key": "recall_v",
+   "key": "recall",
    "text": "recall.",
    "ps": "ɹəkˈɔl .",
-   "file": "audio/w/recall_v.mp3"
+   "file": "audio/w/recall.mp3"
   },
   {
    "kind": "w",
@@ -3432,10 +3432,10 @@
    "kind": "w",
    "w": "trade A for B",
    "pos": "phr.",
-   "key": "trade-a-for-b",
+   "key": "trade-a-for-b~fa17febb",
    "text": "trade A for B.",
    "ps": "tɹˈAd ˈA fɔɹ bˈi",
-   "file": "audio/w/trade-a-for-b.mp3"
+   "file": "audio/w/trade-a-for-b~fa17febb.mp3"
   },
   {
    "kind": "w",
@@ -3450,10 +3450,10 @@
    "kind": "w",
    "w": "short-term",
    "pos": "adj.",
-   "key": "short-term",
+   "key": "short-term~5dd3186a",
    "text": "short-term.",
    "ps": "ʃˈɔɹttˌɜɹm .",
-   "file": "audio/w/short-term.mp3"
+   "file": "audio/w/short-term~5dd3186a.mp3"
   },
   {
    "kind": "w",
@@ -3468,10 +3468,10 @@
    "kind": "w",
    "w": "exchange A for B",
    "pos": "",
-   "key": "exchange-a-for-b",
+   "key": "exchange-a-for-b~abd0d752",
    "text": "exchange A for B.",
    "ps": "ɪksʧˈAnʤ ˈA fɔɹ bˈi",
-   "file": "audio/w/exchange-a-for-b.mp3"
+   "file": "audio/w/exchange-a-for-b~abd0d752.mp3"
   },
   {
    "kind": "w",
@@ -3569,7 +3569,7 @@
    "pos": "",
    "key": "recall",
    "text": "recall.",
-   "ps": "ɹˈikˌɔl .",
+   "ps": "ɹəkˈɔl .",
    "file": "audio/w/recall.mp3"
   },
   {
@@ -3684,10 +3684,10 @@
    "kind": "w",
    "w": "master's degree",
    "pos": "phr.",
-   "key": "master-s-degree",
+   "key": "master-s-degree~2089af2b",
    "text": "master's degree.",
    "ps": "mˈæstəɹz dəɡɹˈi .",
-   "file": "audio/w/master-s-degree.mp3"
+   "file": "audio/w/master-s-degree~2089af2b.mp3"
   },
   {
    "kind": "w",
@@ -3729,10 +3729,10 @@
    "kind": "w",
    "w": "four-legged",
    "pos": "adj.",
-   "key": "four-legged",
+   "key": "four-legged~b719d4a0",
    "text": "four-legged.",
    "ps": "fˌɔɹlˈɛɡɪd .",
-   "file": "audio/w/four-legged.mp3"
+   "file": "audio/w/four-legged~b719d4a0.mp3"
   },
   {
    "kind": "w",
@@ -3756,10 +3756,10 @@
    "kind": "w",
    "w": "Spring Festival Gala",
    "pos": "phr.",
-   "key": "spring-festival-gala",
+   "key": "spring-festival-gala~0d3f21d7",
    "text": "Spring Festival Gala.",
    "ps": "spɹˈɪŋ fˈɛstəvᵊl ɡˈAlə .",
-   "file": "audio/w/spring-festival-gala.mp3"
+   "file": "audio/w/spring-festival-gala~0d3f21d7.mp3"
   },
   {
    "kind": "w",
@@ -3774,19 +3774,19 @@
    "kind": "w",
    "w": "Winter Olympics",
    "pos": "phr.",
-   "key": "winter-olympics",
+   "key": "winter-olympics~18ce4a40",
    "text": "Winter Olympics.",
    "ps": "wˈɪntəɹ əlˈɪmpɪks .",
-   "file": "audio/w/winter-olympics.mp3"
+   "file": "audio/w/winter-olympics~18ce4a40.mp3"
   },
   {
    "kind": "w",
    "w": "achieve one's dream",
    "pos": "phr.",
-   "key": "achieve-one-s-dream",
+   "key": "achieve-one-s-dream~247d8f99",
    "text": "achieve one's dream.",
    "ps": "əʧˈiv wˈʌnz dɹˈim .",
-   "file": "audio/w/achieve-one-s-dream.mp3"
+   "file": "audio/w/achieve-one-s-dream~247d8f99.mp3"
   },
   {
    "kind": "w",
@@ -3945,10 +3945,10 @@
    "kind": "w",
    "w": "master's degree",
    "pos": "",
-   "key": "master-s-degree",
+   "key": "master-s-degree~2089af2b",
    "text": "master's degree.",
    "ps": "mˈæstəɹz dəɡɹˈi .",
-   "file": "audio/w/master-s-degree.mp3"
+   "file": "audio/w/master-s-degree~2089af2b.mp3"
   },
   {
    "kind": "w",
@@ -3981,10 +3981,10 @@
    "kind": "w",
    "w": "four-legged",
    "pos": "",
-   "key": "four-legged",
+   "key": "four-legged~b719d4a0",
    "text": "four-legged.",
    "ps": "fˌɔɹlˈɛɡɪd .",
-   "file": "audio/w/four-legged.mp3"
+   "file": "audio/w/four-legged~b719d4a0.mp3"
   },
   {
    "kind": "w",
@@ -4080,19 +4080,19 @@
    "kind": "w",
    "w": "improve one's memory",
    "pos": "",
-   "key": "improve-one-s-memory",
+   "key": "improve-one-s-memory~4c19c738",
    "text": "improve one's memory.",
    "ps": "ɪmpɹˈuv wˈʌnz mˈɛməɹi .",
-   "file": "audio/w/improve-one-s-memory.mp3"
+   "file": "audio/w/improve-one-s-memory~4c19c738.mp3"
   },
   {
    "kind": "w",
    "w": "Have you ever ...?",
    "pos": "",
-   "key": "have-you-ever",
+   "key": "have-you-ever~bed1bda3",
    "text": "Have you ever?",
    "ps": "hˌæv ju ˈɛvəɹ ?",
-   "file": "audio/w/have-you-ever.mp3"
+   "file": "audio/w/have-you-ever~bed1bda3.mp3"
   },
   {
    "kind": "w",
@@ -4163,17 +4163,17 @@
    "pos": "phr.",
    "key": "used-to",
    "text": "used to.",
-   "ps": "jˈuzd tu .",
+   "ps": "jˈust tu .",
    "file": "audio/w/used-to.mp3"
   },
   {
    "kind": "w",
    "w": "ask sb. to do sth.",
    "pos": "phr.",
-   "key": "ask-sb-to-do-sth",
+   "key": "ask-sb-to-do-sth~e2017b6e",
    "text": "ask somebody to do something.",
    "ps": "ˈæsk sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/ask-sb-to-do-sth.mp3"
+   "file": "audio/w/ask-sb-to-do-sth~e2017b6e.mp3"
   },
   {
    "kind": "w",
@@ -4314,10 +4314,10 @@
    "kind": "w",
    "w": "the more ..., the more ...",
    "pos": "phr.",
-   "key": "the-more-the-more",
-   "text": "the more ..., the more.",
-   "ps": "ðə mˈɔɹ . . . , ðə mˈɔɹ .",
-   "file": "audio/w/the-more-the-more.mp3"
+   "key": "the-more-the-more~3d41eeb9",
+   "text": "the more, the more.",
+   "ps": "ðə mˈɔɹ , ðə mˈɔɹ .",
+   "file": "audio/w/the-more-the-more~3d41eeb9.mp3"
   },
   {
    "kind": "w",
@@ -4404,10 +4404,10 @@
    "kind": "w",
    "w": "discuss sth. with sb.",
    "pos": "",
-   "key": "discuss-sth-with-sb",
+   "key": "discuss-sth-with-sb~79c44f9f",
    "text": "discuss something with somebody.",
    "ps": "dəskˈʌs sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
-   "file": "audio/w/discuss-sth-with-sb.mp3"
+   "file": "audio/w/discuss-sth-with-sb~79c44f9f.mp3"
   },
   {
    "kind": "w",
@@ -4433,7 +4433,7 @@
    "pos": "phr.",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -4458,10 +4458,10 @@
    "kind": "w",
    "w": "discuss sth. with sb.",
    "pos": "phr.",
-   "key": "discuss-sth-with-sb",
+   "key": "discuss-sth-with-sb~79c44f9f",
    "text": "discuss something with somebody.",
    "ps": "dəskˈʌs sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
-   "file": "audio/w/discuss-sth-with-sb.mp3"
+   "file": "audio/w/discuss-sth-with-sb~79c44f9f.mp3"
   },
   {
    "kind": "w",
@@ -4477,9 +4477,9 @@
    "sec": "sec-reading-a",
    "en": "An AED (Automated External Defibrillator 自动体外除颤器) is a small, smart machine that can help save a person's life during a heart emergency.",
    "key": "1b4a5b67",
-   "text": "An AED is a small, smart machine that can help save a person's life during a heart emergency.",
+   "text": "An AED (Automated External Defibrillator) is a small, smart machine that can help save a person's life during a heart emergency.",
    "file": "audio/s/jn-9-en-huaiyin-2026/1b4a5b67.mp3",
-   "ps": "ɐn ˌAˌidˈi ɪz ɐ smˈɔl , smˈɑɹt məʃˈin ðæt kæn hˈɛlp sˈAv ɐ pˈɜɹsᵊnz lˈIf dˈʊɹɪŋ ɐ hˈɑɹt əmˈɜɹʤənsi ."
+   "ps": "ɐn ˌAˌidˈi ( ˈɔTəmˌATᵻd ɪkstˈɜɹnᵊl dəfˈɪbɹəlˌATəɹ ) ɪz ɐ smˈɔl , smˈɑɹt məʃˈin ðæt kæn hˈɛlp sˈAv ɐ pˈɜɹsᵊnz lˈIf dˈʊɹɪŋ ɐ hˈɑɹt əmˈɜɹʤənsi ."
   },
   {
    "kind": "s",
@@ -4884,7 +4884,7 @@
    "key": "ba22af4f",
    "text": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
    "file": "audio/s/jn-9-en-huaiyin-2026/ba22af4f.mp3",
-   "ps": "bˈæk ɪn nˌIntˈin nˈIndi nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ ɹˈɑnᵊld sækˈɑlski wʌz dˈipli tˈʌʧt bI ˈin jˌuʤˈənz hˈɑɹd wˈɜɹk ˌɔn dˈɛzəɹt ɡɹˈinɪŋ ."
+   "ps": "bˈæk ɪn nˌIntˈin nˈIndi nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ ɹˈɑnᵊld sækˈɑlski wʌz dˈipli tˈʌʧt bI jˈin jˌuʤˈənz hˈɑɹd wˈɜɹk ˌɔn dˈɛzəɹt ɡɹˈinɪŋ ."
   },
   {
    "kind": "s",
@@ -4911,7 +4911,7 @@
    "key": "74d7c7a2",
    "text": "But Yin never forgot his help.",
    "file": "audio/s/jn-9-en-huaiyin-2026/74d7c7a2.mp3",
-   "ps": "bˌʌt jˈɪn nˈɛvəɹ fəɹɡˈɑt hɪz hˈɛlp ."
+   "ps": "bˌʌt jˈin nˈɛvəɹ fəɹɡˈɑt hɪz hˈɛlp ."
   },
   {
    "kind": "s",
@@ -4938,7 +4938,7 @@
    "key": "1f5d1b73",
    "text": "Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself.",
    "file": "audio/s/jn-9-en-huaiyin-2026/1f5d1b73.mp3",
-   "ps": "mˈɪsɪŋ ðə kˈInd fˈɔɹən fɹˈɛnd ˈɔl ðə tˈIm , jˈɪn mˌAd ɐ pˈʌblɪk vˈɪdiO ænd ɪnvˈITᵻd sækˈɑlski tə sˈi ðə fˈɔɹəst fɔɹ hɪmsˈɛlf ."
+   "ps": "mˈɪsɪŋ ðə kˈInd fˈɔɹən fɹˈɛnd ˈɔl ðə tˈIm , jˈin mˌAd ɐ pˈʌblɪk vˈɪdiO ænd ɪnvˈITᵻd sækˈɑlski tə sˈi ðə fˈɔɹəst fɔɹ hɪmsˈɛlf ."
   },
   {
    "kind": "s",

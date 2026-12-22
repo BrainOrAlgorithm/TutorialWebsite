@@ -756,10 +756,10 @@
    "kind": "w",
    "w": "turn ... into",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~c6389136",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~c6389136.mp3"
   },
   {
    "kind": "w",
@@ -801,10 +801,10 @@
    "kind": "w",
    "w": "hands-on",
    "pos": "adj.",
-   "key": "hands-on",
+   "key": "hands-on~2489a0d5",
    "text": "hands-on.",
    "ps": "hˌændzˈɑn .",
-   "file": "audio/w/hands-on.mp3"
+   "file": "audio/w/hands-on~2489a0d5.mp3"
   },
   {
    "kind": "w",
@@ -1062,10 +1062,10 @@
    "kind": "w",
    "w": "hands-on",
    "pos": "",
-   "key": "hands-on",
+   "key": "hands-on~2489a0d5",
    "text": "hands-on.",
    "ps": "hˌændzˈɑn .",
-   "file": "audio/w/hands-on.mp3"
+   "file": "audio/w/hands-on~2489a0d5.mp3"
   },
   {
    "kind": "w",
@@ -1287,10 +1287,10 @@
    "kind": "w",
    "w": "cover ... with",
    "pos": "phr.",
-   "key": "cover-with",
+   "key": "cover-with~7975015e",
    "text": "cover something with something.",
    "ps": "kˈʌvəɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/cover-with.mp3"
+   "file": "audio/w/cover-with~7975015e.mp3"
   },
   {
    "kind": "w",
@@ -1323,10 +1323,10 @@
    "kind": "w",
    "w": "well-known",
    "pos": "adj.",
-   "key": "well-known",
+   "key": "well-known~43d5685b",
    "text": "well-known.",
    "ps": "wˌɛlnˈOn .",
-   "file": "audio/w/well-known.mp3"
+   "file": "audio/w/well-known~43d5685b.mp3"
   },
   {
    "kind": "w",
@@ -1521,10 +1521,10 @@
    "kind": "w",
    "w": "not only ... but also",
    "pos": "phr.",
-   "key": "not-only-but-also",
+   "key": "not-only-but-also~0f39b770",
    "text": "not only something but also.",
    "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "file": "audio/w/not-only-but-also~0f39b770.mp3"
   },
   {
    "kind": "w",
@@ -1728,10 +1728,10 @@
    "kind": "w",
    "w": "African",
    "pos": "adj.",
-   "key": "african",
+   "key": "african~04f0018b",
    "text": "African.",
    "ps": "ˈæfɹəkən .",
-   "file": "audio/w/african.mp3"
+   "file": "audio/w/african~04f0018b.mp3"
   },
   {
    "kind": "w",
@@ -1782,10 +1782,10 @@
    "kind": "w",
    "w": "catch one's attention",
    "pos": "phr.",
-   "key": "catch-one-s-attention",
+   "key": "catch-one-s-attention~ff10371c",
    "text": "catch one's attention.",
-   "ps": "kˈɛʧ wˈʌnz ətˈɛnʧən .",
-   "file": "audio/w/catch-one-s-attention.mp3"
+   "ps": "kˈæʧ wˈʌnz ətˈɛnʧən .",
+   "file": "audio/w/catch-one-s-attention~ff10371c.mp3"
   },
   {
    "kind": "w",
@@ -1827,10 +1827,10 @@
    "kind": "w",
    "w": "share ... with",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~66ef2b16",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~66ef2b16.mp3"
   },
   {
    "kind": "w",
@@ -1863,10 +1863,10 @@
    "kind": "w",
    "w": "stop ... from doing",
    "pos": "phr.",
-   "key": "stop-from-doing",
+   "key": "stop-from-doing~d92abb8a",
    "text": "stop something from doing.",
    "ps": "stˈɑp sˈʌmθˌɪŋ fɹʌm dˈuɪŋ .",
-   "file": "audio/w/stop-from-doing.mp3"
+   "file": "audio/w/stop-from-doing~d92abb8a.mp3"
   },
   {
    "kind": "w",
@@ -2052,10 +2052,10 @@
    "kind": "w",
    "w": "describe ... as",
    "pos": "phr.",
-   "key": "describe-as",
+   "key": "describe-as~7d733116",
    "text": "describe something as something.",
    "ps": "dəskɹˈIb sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/describe-as.mp3"
+   "file": "audio/w/describe-as~7d733116.mp3"
   },
   {
    "kind": "w",
@@ -2196,10 +2196,10 @@
    "kind": "w",
    "w": "catch one's attention",
    "pos": "",
-   "key": "catch-one-s-attention",
+   "key": "catch-one-s-attention~ff10371c",
    "text": "catch one's attention.",
-   "ps": "kˈɛʧ wˈʌnz ətˈɛnʧən .",
-   "file": "audio/w/catch-one-s-attention.mp3"
+   "ps": "kˈæʧ wˈʌnz ətˈɛnʧən .",
+   "file": "audio/w/catch-one-s-attention~ff10371c.mp3"
   },
   {
    "kind": "w",
@@ -2295,10 +2295,10 @@
    "kind": "w",
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
-   "key": "one-of-the",
+   "key": "one-of-the~1fbb26da",
    "text": "one of the, superlative, plural noun.",
    "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
-   "file": "audio/w/one-of-the.mp3"
+   "file": "audio/w/one-of-the~1fbb26da.mp3"
   },
   {
    "kind": "w",
@@ -2781,10 +2781,10 @@
    "kind": "w",
    "w": "Why not do sth?",
    "pos": "phr.",
-   "key": "why-not-do-sth",
+   "key": "why-not-do-sth~6816a4ed",
    "text": "Why not do something?",
    "ps": "wˌI nˌɑt dˈu sˈʌmθˌɪŋ ?",
-   "file": "audio/w/why-not-do-sth.mp3"
+   "file": "audio/w/why-not-do-sth~6816a4ed.mp3"
   },
   {
    "kind": "w",
@@ -2799,10 +2799,10 @@
    "kind": "w",
    "w": "connect ... with ...",
    "pos": "phr.",
-   "key": "connect-with",
+   "key": "connect-with~5b731257",
    "text": "connect something with something.",
    "ps": "kənˈɛkt sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/connect-with.mp3"
+   "file": "audio/w/connect-with~5b731257.mp3"
   },
   {
    "kind": "w",
@@ -2898,10 +2898,10 @@
    "kind": "w",
    "w": "keep ... in mind",
    "pos": "phr.",
-   "key": "keep-in-mind",
+   "key": "keep-in-mind~9f4455e7",
    "text": "keep something in mind.",
    "ps": "kˈip sˈʌmθˌɪŋ ɪn mˈInd .",
-   "file": "audio/w/keep-in-mind.mp3"
+   "file": "audio/w/keep-in-mind~9f4455e7.mp3"
   },
   {
    "kind": "w",
@@ -2934,19 +2934,19 @@
    "kind": "w",
    "w": "Why not do…?",
    "pos": "",
-   "key": "why-not-do",
+   "key": "why-not-do~38cbeb04",
    "text": "Why not do?",
    "ps": "wˌI nˌɑt dˈu ?",
-   "file": "audio/w/why-not-do.mp3"
+   "file": "audio/w/why-not-do~38cbeb04.mp3"
   },
   {
    "kind": "w",
    "w": "connect… with…",
    "pos": "",
-   "key": "connect-with",
-   "text": "connect... with...",
-   "ps": "kənˈɛkt . . . wɪð . . .",
-   "file": "audio/w/connect-with.mp3"
+   "key": "connect-with~beb41607",
+   "text": "connect something with something.",
+   "ps": "kənˈɛkt sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/connect-with~beb41607.mp3"
   },
   {
    "kind": "w",
@@ -3024,10 +3024,10 @@
    "kind": "w",
    "w": "keep… in mind",
    "pos": "",
-   "key": "keep-in-mind",
-   "text": "keep... in mind.",
-   "ps": "kˈip . . . ɪn mˈInd .",
-   "file": "audio/w/keep-in-mind.mp3"
+   "key": "keep-in-mind~886b1f05",
+   "text": "keep something in mind.",
+   "ps": "kˈip sˈʌmθˌɪŋ ɪn mˈInd .",
+   "file": "audio/w/keep-in-mind~886b1f05.mp3"
   },
   {
    "kind": "w",
@@ -3258,10 +3258,10 @@
    "kind": "w",
    "w": "see ... as",
    "pos": "phr.",
-   "key": "see-as",
+   "key": "see-as~96e970ee",
    "text": "see something as something.",
    "ps": "sˈi sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/see-as.mp3"
+   "file": "audio/w/see-as~96e970ee.mp3"
   },
   {
    "kind": "w",
@@ -3276,10 +3276,10 @@
    "kind": "w",
    "w": "accept ... as",
    "pos": "phr.",
-   "key": "accept-as",
+   "key": "accept-as~35b9275d",
    "text": "accept something as something.",
    "ps": "æksˈɛpt sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/accept-as.mp3"
+   "file": "audio/w/accept-as~35b9275d.mp3"
   },
   {
    "kind": "w",
@@ -3321,10 +3321,10 @@
    "kind": "w",
    "w": "long-lasting",
    "pos": "adj.",
-   "key": "long-lasting",
+   "key": "long-lasting~460caf32",
    "text": "long-lasting.",
    "ps": "lˌɔŋlˈæstɪŋ .",
-   "file": "audio/w/long-lasting.mp3"
+   "file": "audio/w/long-lasting~460caf32.mp3"
   },
   {
    "kind": "w",
@@ -3483,10 +3483,10 @@
    "kind": "w",
    "w": "the way (that) sb do sth",
    "pos": "phr.",
-   "key": "the-way-that-sb-do-sth",
+   "key": "the-way-that-sb-do-sth~cdcaf5ae",
    "text": "the way that somebody do something.",
    "ps": "ðə wˈA ðæt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/the-way-that-sb-do-sth.mp3"
+   "file": "audio/w/the-way-that-sb-do-sth~cdcaf5ae.mp3"
   },
   {
    "kind": "w",
@@ -3771,10 +3771,10 @@
    "kind": "w",
    "w": "spend ... doing sth",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~a6bb6c8f",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~a6bb6c8f.mp3"
   },
   {
    "kind": "w",
@@ -3935,7 +3935,7 @@
    "pos": "phr.",
    "key": "used-to-do-sth",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/used-to-do-sth.mp3"
   },
   {
@@ -4014,19 +4014,19 @@
    "kind": "w",
    "w": "spend time doing sth.",
    "pos": "",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~06067970",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~06067970.mp3"
   },
   {
    "kind": "w",
    "w": "help sb. with sth.",
    "pos": "",
-   "key": "help-sb-with-sth",
+   "key": "help-sb-with-sth~f2d2c5aa",
    "text": "help somebody with something.",
    "ps": "hˈɛlp sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-with-sth.mp3"
+   "file": "audio/w/help-sb-with-sth~f2d2c5aa.mp3"
   },
   {
    "kind": "w",
@@ -4086,10 +4086,10 @@
    "kind": "w",
    "w": "used to do sth.",
    "pos": "",
-   "key": "used-to-do-sth",
+   "key": "used-to-do-sth~1d08e53b",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/used-to-do-sth.mp3"
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/used-to-do-sth~1d08e53b.mp3"
   },
   {
    "kind": "w",
@@ -4176,10 +4176,10 @@
    "kind": "w",
    "w": "by doing sth.",
    "pos": "",
-   "key": "by-doing-sth",
+   "key": "by-doing-sth~3546fe2c",
    "text": "by doing something.",
    "ps": "bI dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/by-doing-sth.mp3"
+   "file": "audio/w/by-doing-sth~3546fe2c.mp3"
   },
   {
    "kind": "w",
@@ -4275,10 +4275,10 @@
    "kind": "w",
    "w": "instead of doing sth.",
    "pos": "phr.",
-   "key": "instead-of-doing-sth",
+   "key": "instead-of-doing-sth~7e4f2ed6",
    "text": "instead of doing something.",
    "ps": "ɪnstˈɛd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/instead-of-doing-sth.mp3"
+   "file": "audio/w/instead-of-doing-sth~7e4f2ed6.mp3"
   },
   {
    "kind": "w",
@@ -4365,10 +4365,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -4392,10 +4392,10 @@
    "kind": "w",
    "w": "feel lucky to do sth.",
    "pos": "phr.",
-   "key": "feel-lucky-to-do-sth",
+   "key": "feel-lucky-to-do-sth~69fe6448",
    "text": "feel lucky to do something.",
    "ps": "fˈil lˈʌki tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/feel-lucky-to-do-sth.mp3"
+   "file": "audio/w/feel-lucky-to-do-sth~69fe6448.mp3"
   },
   {
    "kind": "w",
@@ -4518,10 +4518,10 @@
    "kind": "w",
    "w": "not only … but also …",
    "pos": "",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~8254eaea",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~8254eaea.mp3"
   },
   {
    "kind": "w",
@@ -4536,10 +4536,10 @@
    "kind": "w",
    "w": "develop one's interests",
    "pos": "",
-   "key": "develop-one-s-interests",
+   "key": "develop-one-s-interests~f04f10ab",
    "text": "develop one's interests.",
    "ps": "dəvˈɛləp wˈʌnz ˈɪntɹəsts .",
-   "file": "audio/w/develop-one-s-interests.mp3"
+   "file": "audio/w/develop-one-s-interests~f04f10ab.mp3"
   },
   {
    "kind": "w",
@@ -4554,10 +4554,10 @@
    "kind": "w",
    "w": "develop one's interests",
    "pos": "phr.",
-   "key": "develop-one-s-interests",
+   "key": "develop-one-s-interests~f04f10ab",
    "text": "develop one's interests.",
    "ps": "dəvˈɛləp wˈʌnz ˈɪntɹəsts .",
-   "file": "audio/w/develop-one-s-interests.mp3"
+   "file": "audio/w/develop-one-s-interests~f04f10ab.mp3"
   },
   {
    "kind": "s",
@@ -5844,7 +5844,7 @@
    "key": "60b5612c",
    "text": "In 1993, Yang left her village and went to Shenzhen, Guangdong.",
    "file": "audio/s/jn-9-en-zhangqiu-oct-2026/60b5612c.mp3",
-   "ps": "ɪn nˌIntˈin nˈIndi θɹˈi , jˈæŋ lˈɛft hɜɹ vˈɪlɪʤ ænd wˈɛnt tə ʃˌɛnʒˈɛn , ɡwɑŋdˈʊŋ ."
+   "ps": "ɪn nˌIntˈin nˈIndi θɹˈi , jˈɑŋ lˈɛft hɜɹ vˈɪlɪʤ ænd wˈɛnt tə ʃˌɛnʤˈɛn , ɡwɑŋdˈʊŋ ."
   },
   {
    "kind": "s",
@@ -5853,7 +5853,7 @@
    "key": "45ccecee",
    "text": "In Shenzhen, Yang worked in a factory.",
    "file": "audio/s/jn-9-en-zhangqiu-oct-2026/45ccecee.mp3",
-   "ps": "ɪn ʃˌɛnʒˈɛn , jˈæŋ wˈɜɹkt ɪn ɐ fˈæktəɹi ."
+   "ps": "ɪn ʃˌɛnʤˈɛn , jˈɑŋ wˈɜɹkt ɪn ɐ fˈæktəɹi ."
   },
   {
    "kind": "s",
@@ -5871,7 +5871,7 @@
    "key": "644a6285",
    "text": "Yang has gone from \"a village girl\" to \"a boss\".",
    "file": "audio/s/jn-9-en-zhangqiu-oct-2026/644a6285.mp3",
-   "ps": "jˈæŋ hæz ɡɔn fɹʌm “ ɐ vˈɪlɪʤ ɡˈɜɹl ” tə “ ɐ bˈɔs ” ."
+   "ps": "jˈɑŋ hæz ɡɔn fɹʌm “ ɐ vˈɪlɪʤ ɡˈɜɹl ” tə “ ɐ bˈɔs ” ."
   },
   {
    "kind": "s",

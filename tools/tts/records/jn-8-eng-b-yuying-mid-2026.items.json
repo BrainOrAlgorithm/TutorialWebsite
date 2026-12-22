@@ -558,10 +558,10 @@
    "kind": "w",
    "w": "how about ...",
    "pos": "phr.",
-   "key": "how-about",
+   "key": "how-about~8e67e562",
    "text": "how about.",
    "ps": "hˌW əbˈWt .",
-   "file": "audio/w/how-about.mp3"
+   "file": "audio/w/how-about~8e67e562.mp3"
   },
   {
    "kind": "w",
@@ -576,10 +576,10 @@
    "kind": "w",
    "w": "Australia",
    "pos": "n.",
-   "key": "australia",
+   "key": "australia~65e98669",
    "text": "Australia.",
    "ps": "ɔstɹˈAljə .",
-   "file": "audio/w/australia.mp3"
+   "file": "audio/w/australia~65e98669.mp3"
   },
   {
    "kind": "w",
@@ -657,19 +657,19 @@
    "kind": "w",
    "w": "Thursday",
    "pos": "n.",
-   "key": "thursday",
+   "key": "thursday~99eb4fd7",
    "text": "Thursday.",
    "ps": "θˈɜɹzdˌA .",
-   "file": "audio/w/thursday.mp3"
+   "file": "audio/w/thursday~99eb4fd7.mp3"
   },
   {
    "kind": "w",
    "w": "USA",
    "pos": "n.",
-   "key": "usa",
+   "key": "usa~966bd5c8",
    "text": "USA.",
    "ps": "jˌuˌɛsˈA .",
-   "file": "audio/w/usa.mp3"
+   "file": "audio/w/usa~966bd5c8.mp3"
   },
   {
    "kind": "w",
@@ -747,10 +747,10 @@
    "kind": "w",
    "w": "Argentina",
    "pos": "n.",
-   "key": "argentina",
+   "key": "argentina~cc75630e",
    "text": "Argentina.",
    "ps": "ˌɑɹʤəntˈinə .",
-   "file": "audio/w/argentina.mp3"
+   "file": "audio/w/argentina~cc75630e.mp3"
   },
   {
    "kind": "w",
@@ -765,10 +765,10 @@
    "kind": "w",
    "w": "o'clock",
    "pos": "adv.",
-   "key": "o-clock",
+   "key": "o-clock~5fc7021f",
    "text": "o'clock.",
    "ps": "əklˈɑk .",
-   "file": "audio/w/o-clock.mp3"
+   "file": "audio/w/o-clock~5fc7021f.mp3"
   },
   {
    "kind": "w",
@@ -801,10 +801,10 @@
    "kind": "w",
    "w": "on TV",
    "pos": "phr.",
-   "key": "on-tv",
+   "key": "on-tv~aeb2356e",
    "text": "on TV.",
    "ps": "ˌɔn tˌivˈi .",
-   "file": "audio/w/on-tv.mp3"
+   "file": "audio/w/on-tv~aeb2356e.mp3"
   },
   {
    "kind": "w",
@@ -819,10 +819,10 @@
    "kind": "w",
    "w": "Brazil",
    "pos": "n.",
-   "key": "brazil",
+   "key": "brazil~808bf777",
    "text": "Brazil.",
    "ps": "bɹəzˈɪl .",
-   "file": "audio/w/brazil.mp3"
+   "file": "audio/w/brazil~808bf777.mp3"
   },
   {
    "kind": "w",
@@ -882,19 +882,19 @@
    "kind": "w",
    "w": "Brazilian",
    "pos": "adj.",
-   "key": "brazilian",
+   "key": "brazilian~a4110afd",
    "text": "Brazilian.",
    "ps": "bɹəzˈɪljən .",
-   "file": "audio/w/brazilian.mp3"
+   "file": "audio/w/brazilian~a4110afd.mp3"
   },
   {
    "kind": "w",
    "w": "UK",
    "pos": "n.",
-   "key": "uk",
+   "key": "uk~7df3b621",
    "text": "UK.",
    "ps": "jˌukˈA .",
-   "file": "audio/w/uk.mp3"
+   "file": "audio/w/uk~7df3b621.mp3"
   },
   {
    "kind": "w",
@@ -1377,19 +1377,19 @@
    "kind": "w",
    "w": "get one's own way",
    "pos": "phr.",
-   "key": "get-one-s-own-way",
+   "key": "get-one-s-own-way~1d8e0776",
    "text": "get one's own way.",
    "ps": "ɡɛt wˈʌnz ˈOn wˈA .",
-   "file": "audio/w/get-one-s-own-way.mp3"
+   "file": "audio/w/get-one-s-own-way~1d8e0776.mp3"
   },
   {
    "kind": "w",
    "w": "either ... or ...",
    "pos": "phr.",
-   "key": "either-or",
-   "text": "either something or.",
-   "ps": "ˈiðəɹ sˈʌmθˌɪŋ ɔɹ .",
-   "file": "audio/w/either-or.mp3"
+   "key": "either-or~33bc26d5",
+   "text": "either something or something.",
+   "ps": "ˈiðəɹ sˈʌmθˌɪŋ ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/either-or~33bc26d5.mp3"
   },
   {
    "kind": "w",
@@ -1584,10 +1584,10 @@
    "kind": "w",
    "w": "whether ... or ...",
    "pos": "phr.",
-   "key": "whether-or",
-   "text": "whether something or.",
-   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ .",
-   "file": "audio/w/whether-or.mp3"
+   "key": "whether-or~edbf4caf",
+   "text": "whether something or something.",
+   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/whether-or~edbf4caf.mp3"
   },
   {
    "kind": "w",
@@ -1701,10 +1701,10 @@
    "kind": "w",
    "w": "break ... into ...",
    "pos": "phr.",
-   "key": "break-into",
+   "key": "break-into~7bd00052",
    "text": "break something into something.",
    "ps": "bɹˈAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/break-into.mp3"
+   "file": "audio/w/break-into~7bd00052.mp3"
   },
   {
    "kind": "w",
@@ -2286,10 +2286,10 @@
    "kind": "w",
    "w": "on one's mind",
    "pos": "phr.",
-   "key": "on-one-s-mind",
+   "key": "on-one-s-mind~854bcc0e",
    "text": "on one's mind.",
    "ps": "ˌɔn wˈʌnz mˈInd .",
-   "file": "audio/w/on-one-s-mind.mp3"
+   "file": "audio/w/on-one-s-mind~854bcc0e.mp3"
   },
   {
    "kind": "w",
@@ -2340,10 +2340,10 @@
    "kind": "w",
    "w": "put oneself in sb's shoes",
    "pos": "phr.",
-   "key": "put-oneself-in-sb-s-shoes",
+   "key": "put-oneself-in-sb-s-shoes~c38d2a92",
    "text": "put oneself in somebody's shoes.",
    "ps": "pˌʊt wˌʌnsˈɛlf ɪn sˈʌmbədiz ʃˈuz .",
-   "file": "audio/w/put-oneself-in-sb-s-shoes.mp3"
+   "file": "audio/w/put-oneself-in-sb-s-shoes~c38d2a92.mp3"
   },
   {
    "kind": "w",
@@ -2358,10 +2358,10 @@
    "kind": "w",
    "w": "if I were ...",
    "pos": "phr.",
-   "key": "if-i-were",
+   "key": "if-i-were~d32eb74c",
    "text": "if I were.",
    "ps": "ɪf ˌI wɜɹ .",
-   "file": "audio/w/if-i-were.mp3"
+   "file": "audio/w/if-i-were~d32eb74c.mp3"
   },
   {
    "kind": "w",
@@ -2457,10 +2457,10 @@
    "kind": "w",
    "w": "on one's mind",
    "pos": "",
-   "key": "on-one-s-mind",
+   "key": "on-one-s-mind~854bcc0e",
    "text": "on one's mind.",
    "ps": "ˌɔn wˈʌnz mˈInd .",
-   "file": "audio/w/on-one-s-mind.mp3"
+   "file": "audio/w/on-one-s-mind~854bcc0e.mp3"
   },
   {
    "kind": "w",
@@ -2475,10 +2475,10 @@
    "kind": "w",
    "w": "put oneself in sb's shoes",
    "pos": "",
-   "key": "put-oneself-in-sb-s-shoes",
+   "key": "put-oneself-in-sb-s-shoes~c38d2a92",
    "text": "put oneself in somebody's shoes.",
    "ps": "pˌʊt wˌʌnsˈɛlf ɪn sˈʌmbədiz ʃˈuz .",
-   "file": "audio/w/put-oneself-in-sb-s-shoes.mp3"
+   "file": "audio/w/put-oneself-in-sb-s-shoes~c38d2a92.mp3"
   },
   {
    "kind": "w",
@@ -2538,10 +2538,10 @@
    "kind": "w",
    "w": "What's the matter?",
    "pos": "phr.",
-   "key": "what-s-the-matter",
+   "key": "what-s-the-matter~fad50cec",
    "text": "What's the matter?",
    "ps": "wˌʌts ðə mˈæTəɹ ?",
-   "file": "audio/w/what-s-the-matter.mp3"
+   "file": "audio/w/what-s-the-matter~fad50cec.mp3"
   },
   {
    "kind": "w",
@@ -2601,10 +2601,10 @@
    "kind": "w",
    "w": "well-prepared",
    "pos": "adj.",
-   "key": "well-prepared",
+   "key": "well-prepared~80b9b359",
    "text": "well-prepared.",
    "ps": "wˌɛlpɹipˈɛɹd .",
-   "file": "audio/w/well-prepared.mp3"
+   "file": "audio/w/well-prepared~80b9b359.mp3"
   },
   {
    "kind": "w",
@@ -2664,10 +2664,10 @@
    "kind": "w",
    "w": "too ... to ...",
    "pos": "phr.",
-   "key": "too-to",
+   "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to.mp3"
+   "file": "audio/w/too-to~9d564aba.mp3"
   },
   {
    "kind": "w",
@@ -2736,19 +2736,19 @@
    "kind": "w",
    "w": "move ... off ...",
    "pos": "phr.",
-   "key": "move-off",
-   "text": "move something off.",
-   "ps": "mˈuv sˈʌmθˌɪŋ ˈɔf .",
-   "file": "audio/w/move-off.mp3"
+   "key": "move-off~e8cc7c8d",
+   "text": "move something off something.",
+   "ps": "mˈuv sˈʌmθˌɪŋ ˈɔf sˈʌmθˌɪŋ .",
+   "file": "audio/w/move-off~e8cc7c8d.mp3"
   },
   {
    "kind": "w",
    "w": "it's better to do sth",
    "pos": "phr.",
-   "key": "it-s-better-to-do-sth",
+   "key": "it-s-better-to-do-sth~6e9d19bf",
    "text": "it's better to do something.",
    "ps": "ɪts bˈɛTəɹ tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-better-to-do-sth.mp3"
+   "file": "audio/w/it-s-better-to-do-sth~6e9d19bf.mp3"
   },
   {
    "kind": "w",
@@ -2808,10 +2808,10 @@
    "kind": "w",
    "w": "well-prepared",
    "pos": "",
-   "key": "well-prepared",
+   "key": "well-prepared~80b9b359",
    "text": "well-prepared.",
    "ps": "wˌɛlpɹipˈɛɹd .",
-   "file": "audio/w/well-prepared.mp3"
+   "file": "audio/w/well-prepared~80b9b359.mp3"
   },
   {
    "kind": "w",
@@ -2880,10 +2880,10 @@
    "kind": "w",
    "w": "12-year-old",
    "pos": "adj.",
-   "key": "12-year-old",
+   "key": "12-year-old~dd72b9f4",
    "text": "12-year-old.",
    "ps": "twˈɛlv jˈɪɹ ˈOld .",
-   "file": "audio/w/12-year-old.mp3"
+   "file": "audio/w/12-year-old~dd72b9f4.mp3"
   },
   {
    "kind": "w",
@@ -2898,10 +2898,10 @@
    "kind": "w",
    "w": "notice sb / sth doing",
    "pos": "phr.",
-   "key": "notice-sb-sth-doing",
-   "text": "notice somebody doing.",
-   "ps": "nˈOTəs sˈʌmbədi dˈuɪŋ .",
-   "file": "audio/w/notice-sb-sth-doing.mp3"
+   "key": "notice-sb-sth-doing~2324b819",
+   "text": "notice somebody or something doing.",
+   "ps": "nˈOTəs sˈʌmbədi ɔɹ sˈʌmθˌɪŋ dˈuɪŋ .",
+   "file": "audio/w/notice-sb-sth-doing~2324b819.mp3"
   },
   {
    "kind": "w",
@@ -3033,10 +3033,10 @@
    "kind": "w",
    "w": "it wasn't long before ...",
    "pos": "phr.",
-   "key": "it-wasn-t-long-before",
+   "key": "it-wasn-t-long-before~d6cef62d",
    "text": "it wasn't long before.",
    "ps": "ɪt wˈʌzᵊnt lˈɔŋ bəfˈɔɹ .",
-   "file": "audio/w/it-wasn-t-long-before.mp3"
+   "file": "audio/w/it-wasn-t-long-before~d6cef62d.mp3"
   },
   {
    "kind": "w",
@@ -3114,10 +3114,10 @@
    "kind": "w",
    "w": "Heimlich Maneuver",
    "pos": "n.",
-   "key": "heimlich-maneuver",
+   "key": "heimlich-maneuver~bbab5b2f",
    "text": "Heimlich Maneuver.",
    "ps": "hˈImlɪk mənˈuvəɹ .",
-   "file": "audio/w/heimlich-maneuver.mp3"
+   "file": "audio/w/heimlich-maneuver~bbab5b2f.mp3"
   },
   {
    "kind": "w",
@@ -3465,10 +3465,10 @@
    "kind": "w",
    "w": "X-ray X",
    "pos": "",
-   "key": "x-ray-x",
+   "key": "x-ray-x~203c4aaa",
    "text": "X-ray X.",
    "ps": "ˈɛksɹˌA ˈɛks",
-   "file": "audio/w/x-ray-x.mp3"
+   "file": "audio/w/x-ray-x~203c4aaa.mp3"
   },
   {
    "kind": "w",
@@ -3627,10 +3627,10 @@
    "kind": "w",
    "w": "Qingming Festival",
    "pos": "n.",
-   "key": "qingming-festival",
+   "key": "qingming-festival~f421a1b3",
    "text": "Qingming Festival.",
    "ps": "ʧˌiŋmˈiŋ fˈɛstəvᵊl .",
-   "file": "audio/w/qingming-festival.mp3"
+   "file": "audio/w/qingming-festival~f421a1b3.mp3"
   },
   {
    "kind": "w",
@@ -3906,10 +3906,10 @@
    "kind": "w",
    "w": "never ... until ...",
    "pos": "phr.",
-   "key": "never-until",
-   "text": "never something until.",
-   "ps": "nˈɛvəɹ sˈʌmθˌɪŋ ˌʌntˈɪl .",
-   "file": "audio/w/never-until.mp3"
+   "key": "never-until~7a738fe1",
+   "text": "never something until something.",
+   "ps": "nˈɛvəɹ sˈʌmθˌɪŋ ˌʌntˈɪl sˈʌmθˌɪŋ .",
+   "file": "audio/w/never-until~7a738fe1.mp3"
   },
   {
    "kind": "w",
@@ -3960,10 +3960,10 @@
    "kind": "w",
    "w": "Qingming Festival",
    "pos": "",
-   "key": "qingming-festival",
+   "key": "qingming-festival~f421a1b3",
    "text": "Qingming Festival.",
    "ps": "ʧˌiŋmˈiŋ fˈɛstəvᵊl .",
-   "file": "audio/w/qingming-festival.mp3"
+   "file": "audio/w/qingming-festival~f421a1b3.mp3"
   },
   {
    "kind": "w",
@@ -4050,19 +4050,19 @@
    "kind": "w",
    "w": "Mount Qomolangma",
    "pos": "",
-   "key": "mount-qomolangma",
+   "key": "mount-qomolangma~522e5f40",
    "text": "Mount Qomolangma.",
    "ps": "mˈWnt ʧˌOmOlˈɑŋmə .",
-   "file": "audio/w/mount-qomolangma.mp3"
+   "file": "audio/w/mount-qomolangma~522e5f40.mp3"
   },
   {
    "kind": "w",
    "w": "How high ...? ……",
    "pos": "",
-   "key": "how-high",
-   "text": "How high something?",
-   "ps": "hˌW hˈI sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-high.mp3"
+   "key": "how-high~0a308d6a",
+   "text": "How high?",
+   "ps": "hˌW hˈI ?",
+   "file": "audio/w/how-high~0a308d6a.mp3"
   },
   {
    "kind": "w",
@@ -4095,10 +4095,10 @@
    "kind": "w",
    "w": "What's the matter?",
    "pos": "",
-   "key": "what-s-the-matter",
+   "key": "what-s-the-matter~fad50cec",
    "text": "What's the matter?",
    "ps": "wˌʌts ðə mˈæTəɹ ?",
-   "file": "audio/w/what-s-the-matter.mp3"
+   "file": "audio/w/what-s-the-matter~fad50cec.mp3"
   },
   {
    "kind": "w",
@@ -4194,10 +4194,10 @@
    "kind": "w",
    "w": "instead of doing sth.",
    "pos": "phr.",
-   "key": "instead-of-doing-sth",
+   "key": "instead-of-doing-sth~7e4f2ed6",
    "text": "instead of doing something.",
    "ps": "ɪnstˈɛd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/instead-of-doing-sth.mp3"
+   "file": "audio/w/instead-of-doing-sth~7e4f2ed6.mp3"
   },
   {
    "kind": "w",
@@ -4257,10 +4257,10 @@
    "kind": "w",
    "w": "one of the most + adj. + n.（复数）",
    "pos": "phr.",
-   "key": "one-of-the-most-adj-n",
+   "key": "one-of-the-most-adj-n~3d481537",
    "text": "one of the most, adjective, noun.",
    "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv , nˈWn .",
-   "file": "audio/w/one-of-the-most-adj-n.mp3"
+   "file": "audio/w/one-of-the-most-adj-n~3d481537.mp3"
   },
   {
    "kind": "w",
@@ -4338,19 +4338,19 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "phr.",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
    "w": "look forward to doing sth.",
    "pos": "phr.",
-   "key": "look-forward-to-doing-sth",
+   "key": "look-forward-to-doing-sth~08b08974",
    "text": "look forward to doing something.",
    "ps": "lˈʊk fˈɔɹwəɹd tə dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/look-forward-to-doing-sth.mp3"
+   "file": "audio/w/look-forward-to-doing-sth~08b08974.mp3"
   },
   {
    "kind": "w",
@@ -4473,10 +4473,10 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
@@ -4872,7 +4872,7 @@
    "key": "710769b2",
    "text": "When I'm free on cold winter days, I read.",
    "file": "audio/s/jn-8-eng-b-yuying-mid-2026/710769b2.mp3",
-   "ps": "wˌɛn ˌIm fɹˈi ˌɔn kˈOld wˈɪntəɹ dˈAz , ˌI ɹˈɛd ."
+   "ps": "wˌɛn ˌIm fɹˈi ˌɔn kˈOld wˈɪntəɹ dˈAz , ˌI ɹˈid ."
   },
   {
    "kind": "s",

@@ -33,10 +33,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -285,10 +285,10 @@
    "kind": "w",
    "w": "no other ... than ...",
    "pos": "phr.",
-   "key": "no-other-than",
-   "text": "no other something than.",
-   "ps": "nˈO ˈʌðəɹ sˈʌmθˌɪŋ ðən .",
-   "file": "audio/w/no-other-than.mp3"
+   "key": "no-other-than~a63b42fb",
+   "text": "no other something than something.",
+   "ps": "nˈO ˈʌðəɹ sˈʌmθˌɪŋ ðən sˈʌmθˌɪŋ .",
+   "file": "audio/w/no-other-than~a63b42fb.mp3"
   },
   {
    "kind": "w",
@@ -456,10 +456,10 @@
    "kind": "w",
    "w": "tell sb. to do sth.",
    "pos": "phr.",
-   "key": "tell-sb-to-do-sth",
+   "key": "tell-sb-to-do-sth~33381ede",
    "text": "tell somebody to do something.",
    "ps": "tˈɛl sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/tell-sb-to-do-sth.mp3"
+   "file": "audio/w/tell-sb-to-do-sth~33381ede.mp3"
   },
   {
    "kind": "w",
@@ -636,10 +636,10 @@
    "kind": "w",
    "w": "go on to do sth.",
    "pos": "phr.",
-   "key": "go-on-to-do-sth",
+   "key": "go-on-to-do-sth~e1e1eb7f",
    "text": "go on to do something.",
    "ps": "ɡˌO ˌɔn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/go-on-to-do-sth.mp3"
+   "file": "audio/w/go-on-to-do-sth~e1e1eb7f.mp3"
   },
   {
    "kind": "w",
@@ -735,10 +735,10 @@
    "kind": "w",
    "w": "open-minded",
    "pos": "adj.",
-   "key": "open-minded",
+   "key": "open-minded~2b43ebfd",
    "text": "open-minded.",
    "ps": "ˌOpᵊnmˈIndᵻd .",
-   "file": "audio/w/open-minded.mp3"
+   "file": "audio/w/open-minded~2b43ebfd.mp3"
   },
   {
    "kind": "w",
@@ -996,10 +996,10 @@
    "kind": "w",
    "w": "recall",
    "pos": "v.",
-   "key": "recall_v",
+   "key": "recall",
    "text": "recall.",
    "ps": "ɹəkˈɔl .",
-   "file": "audio/w/recall_v.mp3"
+   "file": "audio/w/recall.mp3"
   },
   {
    "kind": "w",
@@ -1086,10 +1086,10 @@
    "kind": "w",
    "w": "suggest doing sth.",
    "pos": "phr.",
-   "key": "suggest-doing-sth",
+   "key": "suggest-doing-sth~a3685e6b",
    "text": "suggest doing something.",
    "ps": "səɡʤˈɛst dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/suggest-doing-sth.mp3"
+   "file": "audio/w/suggest-doing-sth~a3685e6b.mp3"
   },
   {
    "kind": "w",
@@ -1329,10 +1329,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -1401,19 +1401,19 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "phr.",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
    "w": "the bigger ..., the less ...",
    "pos": "phr.",
-   "key": "the-bigger-the-less",
-   "text": "the bigger ..., the less.",
-   "ps": "ðə bˈɪɡəɹ . . . , ðə lˈɛs .",
-   "file": "audio/w/the-bigger-the-less.mp3"
+   "key": "the-bigger-the-less~ca0ce3c4",
+   "text": "the bigger, the less.",
+   "ps": "ðə bˈɪɡəɹ , ðə lˈɛs .",
+   "file": "audio/w/the-bigger-the-less~ca0ce3c4.mp3"
   },
   {
    "kind": "w",
@@ -1662,10 +1662,10 @@
    "kind": "w",
    "w": "encourage sb. to do sth.",
    "pos": "phr.",
-   "key": "encourage-sb-to-do-sth",
+   "key": "encourage-sb-to-do-sth~c68d0c56",
    "text": "encourage somebody to do something.",
    "ps": "ɪnkˈɜɹɪʤ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/encourage-sb-to-do-sth.mp3"
+   "file": "audio/w/encourage-sb-to-do-sth~c68d0c56.mp3"
   },
   {
    "kind": "w",
@@ -2076,10 +2076,10 @@
    "kind": "w",
    "w": "the more ..., the deeper ...",
    "pos": "phr.",
-   "key": "the-more-the-deeper",
-   "text": "the more ..., the deeper.",
-   "ps": "ðə mˈɔɹ . . . , ðə dˈipəɹ .",
-   "file": "audio/w/the-more-the-deeper.mp3"
+   "key": "the-more-the-deeper~f4eb3705",
+   "text": "the more, the deeper.",
+   "ps": "ðə mˈɔɹ , ðə dˈipəɹ .",
+   "file": "audio/w/the-more-the-deeper~f4eb3705.mp3"
   },
   {
    "kind": "w",
@@ -2184,10 +2184,10 @@
    "kind": "w",
    "w": "such ... that ...",
    "pos": "phr.",
-   "key": "such-that",
-   "text": "such something that.",
-   "ps": "sˈʌʧ sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/such-that.mp3"
+   "key": "such-that~d8dac34f",
+   "text": "such something that something.",
+   "ps": "sˈʌʧ sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/such-that~d8dac34f.mp3"
   },
   {
    "kind": "w",
@@ -2319,19 +2319,19 @@
    "kind": "w",
    "w": "why not do sth.",
    "pos": "phr.",
-   "key": "why-not-do-sth",
+   "key": "why-not-do-sth~8a9add8a",
    "text": "why not do something.",
    "ps": "wˌI nˌɑt dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/why-not-do-sth.mp3"
+   "file": "audio/w/why-not-do-sth~8a9add8a.mp3"
   },
   {
    "kind": "w",
    "w": "connect ... with ...",
    "pos": "phr.",
-   "key": "connect-with",
+   "key": "connect-with~5b731257",
    "text": "connect something with something.",
    "ps": "kənˈɛkt sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/connect-with.mp3"
+   "file": "audio/w/connect-with~5b731257.mp3"
   },
   {
    "kind": "w",
@@ -2357,7 +2357,7 @@
    "pos": "phr.",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -2391,10 +2391,10 @@
    "kind": "w",
    "w": "connect ... with ...",
    "pos": "",
-   "key": "connect-with",
+   "key": "connect-with~5b731257",
    "text": "connect something with something.",
    "ps": "kənˈɛkt sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/connect-with.mp3"
+   "file": "audio/w/connect-with~5b731257.mp3"
   },
   {
    "kind": "w",
@@ -2411,7 +2411,7 @@
    "pos": "",
    "key": "used-to-do",
    "text": "used to do.",
-   "ps": "jˈuzd tə dˈu .",
+   "ps": "jˈust tə dˈu .",
    "file": "audio/w/used-to-do.mp3"
   },
   {
@@ -2454,10 +2454,10 @@
    "kind": "w",
    "w": "spend time doing sth.",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~06067970",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~06067970.mp3"
   },
   {
    "kind": "w",
@@ -2508,10 +2508,10 @@
    "kind": "w",
    "w": "be supposed to do sth.",
    "pos": "phr.",
-   "key": "be-supposed-to-do-sth",
+   "key": "be-supposed-to-do-sth~e484bd92",
    "text": "be supposed to do something.",
    "ps": "bi səpˈOzd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-supposed-to-do-sth.mp3"
+   "file": "audio/w/be-supposed-to-do-sth~e484bd92.mp3"
   },
   {
    "kind": "w",
@@ -2679,10 +2679,10 @@
    "kind": "w",
    "w": "see sb. doing sth.",
    "pos": "phr.",
-   "key": "see-sb-doing-sth",
+   "key": "see-sb-doing-sth~66fc2a93",
    "text": "see somebody doing something.",
    "ps": "sˈi sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/see-sb-doing-sth.mp3"
+   "file": "audio/w/see-sb-doing-sth~66fc2a93.mp3"
   },
   {
    "kind": "w",
@@ -2724,10 +2724,10 @@
    "kind": "w",
    "w": "end up doing sth.",
    "pos": "phr.",
-   "key": "end-up-doing-sth",
+   "key": "end-up-doing-sth~4ab76749",
    "text": "end up doing something.",
    "ps": "ˈɛnd ˌʌp dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/end-up-doing-sth.mp3"
+   "file": "audio/w/end-up-doing-sth~4ab76749.mp3"
   },
   {
    "kind": "w",
@@ -2949,10 +2949,10 @@
    "kind": "w",
    "w": "It is + adj. + of sb. to do sth.",
    "pos": "phr.",
-   "key": "it-is-adj-of-sb-to-do-sth",
+   "key": "it-is-adj-of-sb-to-do-sth~8e70f210",
    "text": "It is, adjective, of somebody to do something.",
    "ps": "ˌɪt ɪz , ˈæʤəktɪv , ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-is-adj-of-sb-to-do-sth.mp3"
+   "file": "audio/w/it-is-adj-of-sb-to-do-sth~8e70f210.mp3"
   },
   {
    "kind": "w",
@@ -2994,10 +2994,10 @@
    "kind": "w",
    "w": "whether ... or not",
    "pos": "phr.",
-   "key": "whether-or-not",
+   "key": "whether-or-not~67712974",
    "text": "whether something or not.",
    "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ nˌɑt .",
-   "file": "audio/w/whether-or-not.mp3"
+   "file": "audio/w/whether-or-not~67712974.mp3"
   },
   {
    "kind": "w",
@@ -3012,10 +3012,10 @@
    "kind": "w",
    "w": "That is why ...",
    "pos": "phr.",
-   "key": "that-is-why",
+   "key": "that-is-why~8d765508",
    "text": "That is why.",
    "ps": "ðˈæt ɪz wˌI .",
-   "file": "audio/w/that-is-why.mp3"
+   "file": "audio/w/that-is-why~8d765508.mp3"
   },
   {
    "kind": "w",
@@ -3039,10 +3039,10 @@
    "kind": "w",
    "w": "brain-computer interface",
    "pos": "n.",
-   "key": "brain-computer-interface",
+   "key": "brain-computer-interface~7cd468a0",
    "text": "brain-computer interface.",
    "ps": "bɹˌAnkəmpjˈuTəɹ ˈɪntəɹfˌAs .",
-   "file": "audio/w/brain-computer-interface.mp3"
+   "file": "audio/w/brain-computer-interface~7cd468a0.mp3"
   },
   {
    "kind": "w",
@@ -3113,7 +3113,7 @@
    "pos": "v.",
    "key": "catch",
    "text": "catch.",
-   "ps": "kˈɛʧ .",
+   "ps": "kˈæʧ .",
    "file": "audio/w/catch.mp3"
   },
   {
@@ -3255,10 +3255,10 @@
    "kind": "w",
    "w": "brain-computer interface",
    "pos": "",
-   "key": "brain-computer-interface",
+   "key": "brain-computer-interface~7cd468a0",
    "text": "brain-computer interface.",
    "ps": "bɹˌAnkəmpjˈuTəɹ ˈɪntəɹfˌAs .",
-   "file": "audio/w/brain-computer-interface.mp3"
+   "file": "audio/w/brain-computer-interface~7cd468a0.mp3"
   },
   {
    "kind": "w",
@@ -3282,10 +3282,10 @@
    "kind": "w",
    "w": "learn ... by doing",
    "pos": "",
-   "key": "learn-by-doing",
+   "key": "learn-by-doing~48752677",
    "text": "learn something by doing.",
    "ps": "lˈɜɹn sˈʌmθˌɪŋ bI dˈuɪŋ .",
-   "file": "audio/w/learn-by-doing.mp3"
+   "file": "audio/w/learn-by-doing~48752677.mp3"
   },
   {
    "kind": "w",
@@ -3363,10 +3363,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -3381,28 +3381,28 @@
    "kind": "w",
    "w": "give up on sb.",
    "pos": "phr.",
-   "key": "give-up-on-sb",
+   "key": "give-up-on-sb~820b8247",
    "text": "give up on somebody.",
    "ps": "ɡˈɪv ˌʌp ˌɔn sˈʌmbədi .",
-   "file": "audio/w/give-up-on-sb.mp3"
+   "file": "audio/w/give-up-on-sb~820b8247.mp3"
   },
   {
    "kind": "w",
    "w": "used to do sth.",
    "pos": "phr.",
-   "key": "used-to-do-sth",
+   "key": "used-to-do-sth~1d08e53b",
    "text": "used to do something.",
-   "ps": "jˈuzd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/used-to-do-sth.mp3"
+   "ps": "jˈust tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/used-to-do-sth~1d08e53b.mp3"
   },
   {
    "kind": "w",
    "w": "too ... to ...",
    "pos": "phr.",
-   "key": "too-to",
+   "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to.mp3"
+   "file": "audio/w/too-to~9d564aba.mp3"
   },
   {
    "kind": "w",
@@ -3426,10 +3426,10 @@
    "kind": "w",
    "w": "choose sb. for sth.",
    "pos": "phr.",
-   "key": "choose-sb-for-sth",
+   "key": "choose-sb-for-sth~1378d13f",
    "text": "choose somebody for something.",
    "ps": "ʧˈuz sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/choose-sb-for-sth.mp3"
+   "file": "audio/w/choose-sb-for-sth~1378d13f.mp3"
   },
   {
    "kind": "w",
@@ -3462,10 +3462,10 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "phr.",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
@@ -3534,10 +3534,10 @@
    "kind": "w",
    "w": "thank sb. for doing sth.",
    "pos": "phr.",
-   "key": "thank-sb-for-doing-sth",
+   "key": "thank-sb-for-doing-sth~64eff177",
    "text": "thank somebody for doing something.",
    "ps": "θˈæŋk sˈʌmbədi fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/thank-sb-for-doing-sth.mp3"
+   "file": "audio/w/thank-sb-for-doing-sth~64eff177.mp3"
   },
   {
    "kind": "w",
@@ -3552,19 +3552,19 @@
    "kind": "w",
    "w": "give up on sb.",
    "pos": "",
-   "key": "give-up-on-sb",
+   "key": "give-up-on-sb~820b8247",
    "text": "give up on somebody.",
    "ps": "ɡˈɪv ˌʌp ˌɔn sˈʌmbədi .",
-   "file": "audio/w/give-up-on-sb.mp3"
+   "file": "audio/w/give-up-on-sb~820b8247.mp3"
   },
   {
    "kind": "w",
    "w": "too … to …",
    "pos": "",
-   "key": "too-to",
-   "text": "too something to.",
-   "ps": "tˈu sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/too-to.mp3"
+   "key": "too-to~fc028416",
+   "text": "too something to something.",
+   "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/too-to~fc028416.mp3"
   },
   {
    "kind": "w",
@@ -3588,10 +3588,10 @@
    "kind": "w",
    "w": "choose sb. for sth.",
    "pos": "",
-   "key": "choose-sb-for-sth",
+   "key": "choose-sb-for-sth~1378d13f",
    "text": "choose somebody for something.",
    "ps": "ʧˈuz sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/choose-sb-for-sth.mp3"
+   "file": "audio/w/choose-sb-for-sth~1378d13f.mp3"
   },
   {
    "kind": "w",
@@ -3624,10 +3624,10 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
@@ -3696,10 +3696,10 @@
    "kind": "w",
    "w": "instead of doing sth.",
    "pos": "phr.",
-   "key": "instead-of-doing-sth",
+   "key": "instead-of-doing-sth~7e4f2ed6",
    "text": "instead of doing something.",
    "ps": "ɪnstˈɛd ʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/instead-of-doing-sth.mp3"
+   "file": "audio/w/instead-of-doing-sth~7e4f2ed6.mp3"
   },
   {
    "kind": "s",
@@ -5137,9 +5137,9 @@
    "sec": "sec-fill",
    "en": "Many scientists believe that brain-computer interface (BCI脑机接口) will be a key part of our future.",
    "key": "bb685613",
-   "text": "Many scientists believe that brain-computer interface will be a key part of our future.",
+   "text": "Many scientists believe that brain-computer interface (BCI) will be a key part of our future.",
    "file": "audio/s/jn-9-en-shizhong-2026/bb685613.mp3",
-   "ps": "mˈɛni sˈIəntɪsts bəlˈiv ðæt bɹˌAnkəmpjˈuTəɹ ˈɪntəɹfˌAs wɪl bi ɐ kˈi pˈɑɹt ʌv ˌWəɹ fjˈuʧəɹ ."
+   "ps": "mˈɛni sˈIəntɪsts bəlˈiv ðæt bɹˌAnkəmpjˈuTəɹ ˈɪntəɹfˌAs ( bˌisˌiˈI ) wɪl bi ɐ kˈi pˈɑɹt ʌv ˌWəɹ fjˈuʧəɹ ."
   },
   {
    "kind": "s",
