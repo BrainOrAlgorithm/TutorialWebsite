@@ -1,0 +1,12 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1310.17it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 19011.62it/s]
+R-085: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-085: clips 16 first 9 other seed 2 left 0
