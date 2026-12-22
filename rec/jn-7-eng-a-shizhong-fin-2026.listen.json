@@ -4785,27 +4785,26 @@
 "kind": "s",
 "key": "b4630308",
 "text": "He finds his keys are not in his schoolbag.",
-"ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hɪz skˈulbæɡ .",
+"ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hˌɪz skˈulbæɡ .",
 "ok": true,
-"heard": false,
-"by": "phones",
-"near": 0.1,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"He finds his keys are not in a school bag.",
-"He finds his keys are not in a school bag."
+"He finds his keys are not in his school bag."
 ],
-"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n ə s k uː l b æ ɡ",
+"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n h ɪ z s k uː l b æ ɡ",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 2.27,
-"peak": -3.9,
+"dur": 2.37,
+"peak": -4.9,
 "level": -21.7,
-"head": -65.3,
-"tail": -86.8,
+"head": -65.6,
+"tail": -85.8,
 "floor": -99.9,
 "pause": 0.05,
-"click": 15.0,
+"click": 22.6,
 "blip": 0
 },
 {
@@ -5793,7 +5792,6 @@
 "s:e7e77b60": "L0",
 "s:31ea2c8c": "L0",
 "s:f69716e3": "L0",
-"s:b4630308": "L0",
 "s:56f0390d": "L2"
 }
 }

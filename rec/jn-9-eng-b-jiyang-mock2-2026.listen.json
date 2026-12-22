@@ -1650,34 +1650,26 @@
 "kind": "s",
 "key": "a4a903fd",
 "text": "Snow forests are facing several threats.",
-"ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts .",
-"ok": false,
+"ps": "snˈO fˈɔɹəsts  ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts .",
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Snow forests are facing several threats."
 ],
-"said": "s n oʊ f ɔːɹ ɹ ɪ s t ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s",
-"diff": [
-[
-"fˈɔɹəsts",
-6,
-"s",
-"t",
--4.9
-]
-],
-"weak": 4.9,
+"said": "s n oʊ f ɔːɹ ɹ ɪ s t s ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 2.35,
-"peak": -7.1,
-"level": -21.8,
-"head": -68.1,
-"tail": -83.7,
-"floor": -100.0,
-"pause": 0.06,
-"click": 14.8,
+"dur": 2.55,
+"peak": -5.8,
+"level": -21.7,
+"head": -71.5,
+"tail": -85.0,
+"floor": -99.2,
+"pause": 0.08,
+"click": 20.0,
 "blip": 0
 },
 {
@@ -5848,7 +5840,6 @@
 "s:274d7fad": 1,
 "s:336916f8": 8,
 "s:2d53e0e5": 3,
-"s:9057d245": 4,
-"s:a4a903fd": 8
+"s:9057d245": 4
 }
 }

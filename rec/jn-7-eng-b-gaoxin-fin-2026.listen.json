@@ -56,36 +56,26 @@
 "key": "3b59a8da",
 "text": "Wang Wei: I'm at the theatre in Jinan.",
 "ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Wang Wei, I'm at the theater in Jinan."
 ],
-"said": "w ɑː ŋ w eɪ aɪ m æ t ð ə θ iː ɾ ɚ ɹ ɪ n dʒ iː n ɑː n d",
+"said": "w ɑː ŋ w eɪ aɪ m æ t ð ə θ iː ɾ ɚ ɹ ɪ n dʒ iː n ɑː n",
 "diff": [],
 "weak": 0,
-"bad": [
-"hiss"
-],
-"dur": 2.48,
+"bad": [],
+"dur": 2.42,
 "peak": -8.2,
-"level": -22.0,
+"level": -21.9,
 "head": -60.7,
 "tail": -82.5,
-"floor": -99.2,
+"floor": -100.6,
 "pause": 0.25,
 "click": 12.5,
-"blip": 0,
-"hiss": [
-[
-"ʤˌinˈɑn",
-2.24,
--26.8,
--39.4
-]
-]
+"blip": 0
 },
 {
 "kind": "s",
@@ -836,34 +826,26 @@
 "kind": "s",
 "key": "8527018e",
 "text": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
-"ps": "pˈipᵊl ɪn sˌʌm sˈɪTiz , sˈʌʧ æz ʧˌɑŋʤˈO ɪn ʤiˌɑŋsˈu , ʤˌinˈɑn ɪn ʃˌɑndˈɔŋ ænd dˌʌjˈɑŋ ɪn sˌɪʧwˈɑn kæn tˈAk ðə bˈʌs .",
-"ok": false,
+"ps": "pˈipᵊl ɪn sˌʌm sˈɪTiz , sˈʌʧ æz ʧˌɑŋʤˈO ɪn ʤiˌɑŋsˈu , ʤˌinˈɑn ɪn ʃˌɑndˈɔŋ ænd dəjˈɑŋ ɪn sˌɪʧwˈɑn kæn tˈAk ðə bˈʌs .",
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Dayang in Sichuan can take the bus."
 ],
-"said": "p iː p əl l ɪ n s ʌ m s ɪ ɾ i z s ʌ tʃ æ z tʃ a ŋ dʒ oʊ ɛ n d dʒ i a ŋ s uː dʒ iː n ɑː n ɪ n ʃ a n d ɔ ŋ æ n d d aɪ j ɔ ŋ ɪ n d s ɪ tʃ w a n k æ n t eɪ k ð ə b ʌ s",
-"diff": [
-[
-"dˌʌjˈɑŋ",
-1,
-"ʌ",
-"aɪ",
--5.1
-]
-],
-"weak": 5.1,
+"said": "p iː p əl l ɪ n s ʌ m s ɪ ɾ i z s ʌ tʃ æ z tʃ a ŋ dʒ oʊ æ n d dʒ i j a ŋ s uː dʒ iː n ɑː n æ n d ʃ ɑː n d ɔ ŋ æ n d d eɪ j ɔ ŋ ɪ n d s ɪ tʃ w a n k æ n t eɪ k ð ə b ʌ s",
+"diff": [],
+"weak": 0,
 "bad": [],
-"dur": 6.91,
-"peak": -7.5,
+"dur": 6.88,
+"peak": -6.8,
 "level": -22.0,
-"head": -68.0,
-"tail": -83.2,
-"floor": -82.0,
-"pause": 0.25,
-"click": 22.3,
+"head": -67.7,
+"tail": -83.9,
+"floor": -85.4,
+"pause": 0.34,
+"click": 22.4,
 "blip": 0
 },
 {
@@ -5516,9 +5498,10 @@
 "s:e34a1d86": 1,
 "s:1268edf1": 1,
 "s:ed740f88": "L0",
-"s:8527018e": "L3",
 "s:ad46f6f5": "L0",
 "s:173d0b82": 1,
-"s:0997fbd9": "L0"
+"s:0997fbd9": "L0",
+"s:8527018e": 1,
+"s:3b59a8da": "0E2220"
 }
 }

@@ -1,0 +1,32 @@
+{
+"id": "E5-001",
+"clips": [
+{
+"kind": "s",
+"key": "a4a903fd",
+"text": "Snow forests are facing several threats.",
+"ps": "snˈO fˈɔɹəsts  ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Snow forests are facing several threats."
+],
+"said": "s n oʊ f ɔːɹ ɹ ɪ s t s ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.55,
+"peak": -5.8,
+"level": -21.7,
+"head": -71.5,
+"tail": -85.0,
+"floor": -99.2,
+"pause": 0.08,
+"click": 20.0,
+"blip": 0
+}
+],
+"alt": {}
+}

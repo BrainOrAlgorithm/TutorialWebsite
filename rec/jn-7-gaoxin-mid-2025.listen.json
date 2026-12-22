@@ -3463,34 +3463,26 @@
 "key": "19849b6c",
 "text": "You can call Ms Wu.",
 "ps": "jˌu kæn kˈɔl mˈɪz wˈu .",
-"ok": false,
+"ok": true,
 "heard": false,
-"by": "",
+"by": "phones",
 "near": 0.214,
 "asr": [
 "You can call Ms. Wu.",
 "You can call Ms. Wu."
 ],
-"said": "j uː k ə n k ɑː l m h ɪ z w ɪ l",
-"diff": [
-[
-"wˈu",
-1,
-"u",
-"ɪ",
--4.7
-]
-],
-"weak": 4.7,
+"said": "j uː k ə n k ɑː l m ɪ z w ɪ",
+"diff": [],
+"weak": 3.4,
 "bad": [],
 "dur": 1.24,
-"peak": -8.8,
+"peak": -8.7,
 "level": -22.0,
-"head": -57.5,
-"tail": -81.9,
+"head": -58.0,
+"tail": -82.0,
 "floor": -101.4,
 "pause": 0.01,
-"click": 11.7,
+"click": 12.9,
 "blip": 0
 },
 {
@@ -5992,6 +5984,6 @@
 "s:7203c56a": "L0",
 "s:c0ceb6d4": "L0",
 "s:8b9bb2ff": 1,
-"s:19849b6c": "L3"
+"s:19849b6c": "L10"
 }
 }

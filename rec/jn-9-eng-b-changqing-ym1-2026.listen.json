@@ -98,36 +98,26 @@
 "key": "7a4c743d",
 "text": "Li: We live and learn.",
 "ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn .",
-"ok": false,
+"ok": true,
 "heard": true,
 "by": "small",
 "near": 0.0,
 "asr": [
 "Lee, we live and learn."
 ],
-"said": "l iː w iː l ɪ v æ n l ɜː n d",
+"said": "l iː w iː l ɪ v æ n l ɜː n",
 "diff": [],
 "weak": 0,
-"bad": [
-"hiss"
-],
-"dur": 1.5,
+"bad": [],
+"dur": 1.44,
 "peak": -9.5,
-"level": -22.1,
+"level": -22.0,
 "head": -58.2,
 "tail": -81.2,
 "floor": -101.2,
 "pause": 0.11,
-"click": 10.1,
-"blip": 0,
-"hiss": [
-[
-"lˈɜɹn",
-1.25,
--28.8,
--42.5
-]
-]
+"click": 9.3,
+"blip": 0
 },
 {
 "kind": "s",
@@ -5580,7 +5570,7 @@
 }
 ],
 "alt": {
-"s:7a4c743d": "L0",
-"s:b00bf997": "L2"
+"s:b00bf997": "L2",
+"s:7a4c743d": "L0E1240"
 }
 }

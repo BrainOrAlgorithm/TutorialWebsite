@@ -4278,27 +4278,26 @@
 "kind": "s",
 "key": "f9252397",
 "text": "The bread in this shop is fresh and delicious.",
-"ps": "ðə bɹˈɛd ɪn ðɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs .",
+"ps": "ðə bɹˈɛd ɪn ðˌɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs .",
 "ok": true,
-"heard": false,
-"by": "phones",
-"near": 0.067,
+"heard": true,
+"by": "small",
+"near": 0.0,
 "asr": [
-"The bread in the shop is fresh and delicious.",
-"The bread in the shop is fresh and delicious."
+"The bread in this shop is fresh and delicious."
 ],
 "said": "ð ə b ɹ ɛ d ɪ n ð ə ʃ ɑː p ɪ z f ɹ ɛ ʃ æ n d d ᵻ l ɪ ʃ ə s",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 2.47,
-"peak": -6.4,
-"level": -21.8,
+"dur": 2.49,
+"peak": -6.9,
+"level": -21.9,
 "head": -61.3,
-"tail": -84.4,
-"floor": -100.2,
-"pause": 0.04,
-"click": 25.7,
+"tail": -83.9,
+"floor": -97.7,
+"pause": 0.05,
+"click": 26.6,
 "blip": 0
 },
 {
@@ -5460,11 +5459,10 @@
 "s:f5402d08": 1,
 "s:30512c02": 3,
 "s:06b638e2": "L0",
-"s:5f2bd096": "L0",
 "s:dd742002": "L2",
 "s:d5258d18": "L1",
 "s:25e6f7dc": "L0",
 "s:d4258b85": 1,
-"s:f9252397": "L0"
+"s:5f2bd096": "L0"
 }
 }

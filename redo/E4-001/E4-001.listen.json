@@ -1,0 +1,88 @@
+{
+"id": "E4-001",
+"clips": [
+{
+"kind": "s",
+"key": "de9317c4",
+"text": "What you will learn.",
+"ps": "wˌʌt ju wɪl lˈɜɹn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"what you will learn."
+],
+"said": "w ʌ t j uː w ʌ l ɜː n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.0,
+"peak": -7.2,
+"level": -21.9,
+"head": -63.7,
+"tail": -83.5,
+"floor": -101.9,
+"pause": 0.01,
+"click": 11.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3b59a8da",
+"text": "Wang Wei: I'm at the theatre in Jinan.",
+"ps": "wˈɑŋ wˈA : ˌIm æt ðə θˈiəTəɹ ɪn ʤˌinˈɑn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Wang Wei, I'm at the theater in Jinan."
+],
+"said": "w ɑː ŋ w eɪ aɪ m æ t ð ə θ iː ɾ ɚ ɹ ɪ n dʒ iː n ɑː n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.42,
+"peak": -8.2,
+"level": -21.9,
+"head": -60.7,
+"tail": -82.5,
+"floor": -100.6,
+"pause": 0.25,
+"click": 12.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "7a4c743d",
+"text": "Li: We live and learn.",
+"ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lee, we live and learn."
+],
+"said": "l iː w iː l ɪ v æ n l ɜː n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.44,
+"peak": -9.5,
+"level": -22.0,
+"head": -58.2,
+"tail": -81.2,
+"floor": -101.2,
+"pause": 0.11,
+"click": 9.3,
+"blip": 0
+}
+],
+"alt": {
+"s:de9317c4": "0E800",
+"s:3b59a8da": "0E2220",
+"s:7a4c743d": "L0E1240"
+}
+}

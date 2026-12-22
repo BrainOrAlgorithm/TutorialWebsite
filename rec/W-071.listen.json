@@ -2432,7 +2432,7 @@
 "Next word, what I or an adjective noun.",
 "Next word. What a-or-an adjective noun."
 ],
-"said": "w ʌ ɾ ɐ ɔːɹ ɹ ə n æ dʒ ɪ k t ɪ v n aʊ n",
+"said": "w ʌ ɾ ɐ ɔːɹ ə n æ dʒ ɪ k t ɪ v n aʊ n",
 "diff": [],
 "weak": 0,
 "bad": [],
@@ -2450,27 +2450,27 @@
 "kind": "w",
 "key": "what-a-an-adj-n~5908f99b",
 "text": "what a or an, adjective, noun.",
-"ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn .",
+"ps": "wˌʌt ˈA ɔɹ ˈæn , ˈæʤəktɪv , nˈWn .",
 "ok": true,
 "heard": false,
 "by": "phones",
-"near": 0.056,
+"near": 0.0,
 "asr": [
-"Next word, what I or an adjective noun.",
-"Next word, what I or an adjective noun."
+"Next word, would a or an adjective noun?",
+"Next word, what a or an adjective noun?"
 ],
-"said": "w ʌ ɾ oʊ ɔːɹ ɹ ə n æ dʒ ɪ k t ɪ v n aʊ n",
+"said": "w ʌ ɾ eɪ ɔːɹ ɹ æ n æ dʒ ɪ k t ɪ v n aʊ n",
 "diff": [],
 "weak": 0,
 "bad": [],
-"dur": 1.97,
-"peak": -3.5,
-"level": -22.0,
+"dur": 2.14,
+"peak": -4.4,
+"level": -21.9,
 "head": -140.0,
-"tail": -87.4,
-"floor": -106.8,
-"pause": 0.09,
-"click": 17.1,
+"tail": -86.4,
+"floor": -105.7,
+"pause": 0.1,
+"click": 15.4,
 "blip": 0
 },
 {
@@ -3955,9 +3955,9 @@
 ],
 "alt": {
 "w:weaken": 5,
-"w:what-a-an-adj-n~cfb164ee": 1,
 "w:what-be-like~33a99f6d": 3,
 "w:what-is-are-like~16bb2d92": 1,
-"w:what-a-an-adj-n~5908f99b": 4
+"w:what-a-an-adj-n~cfb164ee": 1,
+"w:what-a-an-adj-n~5908f99b": 7
 }
 }
