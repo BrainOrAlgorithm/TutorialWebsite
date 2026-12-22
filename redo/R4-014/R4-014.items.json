@@ -1,0 +1,60 @@
+{
+ "id": "R4-014",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Her",
+   "pos": "",
+   "key": "her~573f252c",
+   "text": "Her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her~573f252c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How often",
+   "pos": "",
+   "key": "how-often~4366b0d9",
+   "text": "How often.",
+   "ps": "hˌW ˈɔfᵊn .",
+   "file": "audio/w/how-often~4366b0d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Actually",
+   "pos": "adv.",
+   "key": "actually~8dbc1488",
+   "text": "Actually.",
+   "ps": "ˈækʧəwəli .",
+   "file": "audio/w/actually~8dbc1488.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Someone",
+   "pos": "pron.",
+   "key": "someone~cbacf9bb",
+   "text": "Someone.",
+   "ps": "sˈʌmwˌʌn .",
+   "file": "audio/w/someone~cbacf9bb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what's up",
+   "pos": "phr.",
+   "key": "what-s-up~341fe736",
+   "text": "what's up.",
+   "ps": "wˌʌts ˈʌp .",
+   "file": "audio/w/what-s-up~341fe736.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Courage",
+   "pos": "n.",
+   "key": "courage~6a95facf",
+   "text": "Courage.",
+   "ps": "kˈɜɹɪʤ .",
+   "file": "audio/w/courage~6a95facf.opus"
+  }
+ ]
+}
