@@ -1,0 +1,153 @@
+{
+ "id": "R-076",
+ "unknown": [
+  "Khalai=kˈɑlI",
+  "spidermen=spˈIdəɹmˌɛn"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "tell",
+   "pos": "v.",
+   "key": "tell",
+   "text": "tell.",
+   "ps": "tˈɛl .",
+   "file": "audio/w/tell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get it",
+   "pos": "phr.",
+   "key": "get-it",
+   "text": "get it.",
+   "ps": "ɡˈɛt ɪt .",
+   "file": "audio/w/get-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is",
+   "pos": "phr.",
+   "key": "there-is",
+   "text": "there is.",
+   "ps": "ðɛɹ ˈɪz .",
+   "file": "audio/w/there-is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shaped like",
+   "pos": "phr.",
+   "key": "shaped-like",
+   "text": "shaped like.",
+   "ps": "ʃˈApt lˈIk .",
+   "file": "audio/w/shaped-like.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I don't know, Mama,\" says Khalai.",
+   "key": "fce741f3",
+   "text": "\"I don't know, Mama,\" says Khalai.",
+   "file": "audio/s/R-076/fce741f3.opus",
+   "ps": "“ ˌI dˈOnt nˈO , mˈɑmə , ” sˈɛz kˈɑlI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hmm, maybe I should take my mom on the next field trip.",
+   "key": "b00bf997",
+   "text": "Hmm, maybe I should take my mom on the next field trip.",
+   "file": "audio/s/R-076/b00bf997.opus",
+   "ps": "hmm , mˈAbi ˌI ʃˌʊd tˈAk mI mˈɑm ˌɔn ðə nˈɛkst fˈild tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B · Memories of Greenville Senior High Academy",
+   "key": "1c4b6adb",
+   "text": "B. Memories of Greenville Senior High Academy.",
+   "file": "audio/s/R-076/1c4b6adb.opus",
+   "ps": "bˈi mˈɛməɹiz ʌv ɡɹˈinvɪl sˈinjəɹ hˈI əkˈædəmi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A review of 94 studies found that dancing three times a week improved balance in older people.",
+   "key": "722b80f1",
+   "text": "A review of 94 studies found that dancing three times a week improved balance in older people.",
+   "file": "audio/s/R-076/722b80f1.opus",
+   "ps": "ɐ ɹəvjˈu ʌv nˈInti fˈɔɹ stˈʌdiz fˈWnd ðæt dˈænsɪŋ θɹˈi tˈImz ɐ wˈik ɪmpɹˈuvd bˈæləns ɪn ˈOldəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he searched his drawing pencils and an eraser.",
+   "key": "4eb371b4",
+   "text": "Then he searched his drawing pencils and an eraser.",
+   "file": "audio/s/R-076/4eb371b4.opus",
+   "ps": "ðˈɛn hi sˈɜɹʧt hɪz dɹˈɔɪŋ pˈɛnsᵊlz ænd ɐn əɹˈAsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · Mom's Napkin Notes",
+   "key": "3c4597ce",
+   "text": "Cloze. Mom's Napkin Notes.",
+   "file": "audio/s/R-076/3c4597ce.opus",
+   "ps": "klˈOz . mˈɑmz nˈæpkɪn nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have a photo of my family on my desk.",
+   "key": "3b6977ec",
+   "text": "I have a photo of my family on my desk.",
+   "file": "audio/s/R-076/3b6977ec.opus",
+   "ps": "ˌI hæv ɐ fˈOTˌO ʌv mI fˈæmᵊli ˌɔn mI dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How to make a DIY bookmark:",
+   "key": "901547b3",
+   "text": "How to make a DIY bookmark.",
+   "file": "audio/s/R-076/901547b3.opus",
+   "ps": "hˌW tə mˌAk ɐ dˌiˌIwˈI bˈʊkmˌɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "tasty",
+   "key": "9b681808",
+   "text": "tasty.",
+   "file": "audio/s/R-076/9b681808.opus",
+   "ps": "tˈAsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China has its own “spidermen”.",
+   "key": "efa747db",
+   "text": "China has its own “spidermen”.",
+   "file": "audio/s/R-076/efa747db.opus",
+   "ps": "ʧˈInə hæz ɪts ˈOn “ spˈIdəɹmˌɛn ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
+   "key": "80117187",
+   "text": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
+   "file": "audio/s/R-076/80117187.opus",
+   "ps": "hWˈɛvəɹ , ɹˈisˌɜɹʧ ʃˈOz ðæt lˌOmˌɑʤjˈW mˈA hæv ˈækʧəwəli kˈʌm fɹʌm ɐ kˈInd ʌv ˈAnʧənt pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, self-centredness is tricky to outrun.",
+   "key": "88f1938e",
+   "text": "However, self-centredness is tricky to outrun.",
+   "file": "audio/s/R-076/88f1938e.opus",
+   "ps": "hWˈɛvəɹ , sˌɛlfsˈɛntəɹdnəs ɪz tɹˈɪki tʊ ˌWtɹˈʌn ."
+  }
+ ]
+}

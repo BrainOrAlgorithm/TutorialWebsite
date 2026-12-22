@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1165.62it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 29340.96it/s]
+R-076: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-076: clips 16 first 9 other seed 3 left 1
+LEFT s b00bf997 | Hmm, maybe I should take my mom on the next field trip. | Hmm, maybe I should take my mom on the next field trip. | h ə m m eɪ b i aɪ ʃ ə d t eɪ k m aɪ m ɑː m ɔ n ə n ɛ k s t f iː l d t ɹ ɪ p | [('hmm', 1, 'm', 'ə', -8.0)] 0.0 []
