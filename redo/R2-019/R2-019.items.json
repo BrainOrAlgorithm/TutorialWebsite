@@ -1,0 +1,96 @@
+{
+ "id": "R2-019",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "both of us",
+   "pos": "phr.",
+   "key": "both-of-us",
+   "text": "both of us.",
+   "ps": "bˈOθ ʌv ˌʌs .",
+   "file": "audio/w/both-of-us.opus"
+  },
+  {
+   "kind": "w",
+   "w": "IQ",
+   "pos": "",
+   "key": "iq~6be90c6f",
+   "text": "IQ.",
+   "ps": "ˌIkjˈu .",
+   "file": "audio/w/iq~6be90c6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write it down",
+   "pos": "",
+   "key": "write-it-down",
+   "text": "write it down.",
+   "ps": "ɹˈIt ɪt dˌWn .",
+   "file": "audio/w/write-it-down.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bernie had a lot of money.",
+   "key": "173d0b82",
+   "text": "Bernie had a lot of money.",
+   "file": "audio/s/R2-019/173d0b82.opus",
+   "ps": "bˈɜɹni hæd ɐ lˈɑt ʌv mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou.",
+   "key": "3b50a583",
+   "text": "It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou.",
+   "file": "audio/s/R2-019/3b50a583.opus",
+   "ps": "ˌɪt ɪz sˈɛd ðæt ˈɛmpəɹəɹ ʧjˌɛnlˈʊŋ ʌv ðə ʧˈiŋ dˈInəsti wˈʌns vˈɪzɪTᵻd ʃˌɜɹfˈəŋ mˈWntᵊn dˈʊɹɪŋ hɪz vˈɪzət tə hæŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You're not alone.",
+   "key": "59e3ea54",
+   "text": "You're not alone.",
+   "file": "audio/s/R2-019/59e3ea54.opus",
+   "ps": "jˌʊɹ nˌɑt əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
+   "key": "8527018e",
+   "text": "People in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus.",
+   "file": "audio/s/R2-019/8527018e.opus",
+   "ps": "pˈipᵊl ɪn sˌʌm sˈɪTiz , sˈʌʧ æz ʧˌɑŋʤˈO ɪn ʤiˌɑŋsˈu , ʤˌinˈɑn ɪn ʃˌɑndˈɔŋ ænd dˌʌjˈɑŋ ɪn sˌɪʧwˈɑn kæn tˈAk ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you. Goodbye.",
+   "key": "ab1006eb",
+   "text": "B: Thank you. Goodbye.",
+   "file": "audio/s/R2-019/ab1006eb.opus",
+   "ps": "bˈi : θˈæŋk ju . ɡˌʊdbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Why do you like him?",
+   "key": "d3022931",
+   "text": "B: Why do you like him?",
+   "file": "audio/s/R2-019/d3022931.opus",
+   "ps": "bˈi : wˌI dˈu ju lˈIk hˌɪm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "W: Little Women.",
+   "key": "ecfdd1b0",
+   "text": "W: Little Women.",
+   "file": "audio/s/R2-019/ecfdd1b0.opus",
+   "ps": "dˈʌbᵊlju : lˈɪTᵊl wˈɪmən ."
+  }
+ ]
+}
