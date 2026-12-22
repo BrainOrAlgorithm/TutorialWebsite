@@ -1,0 +1,6 @@
+global.window=global;const fs=require('fs');const vm=require('vm');const [f,nums]=process.argv.slice(2);
+const w={JINAN_PAPERS:[],QCData:{vis(o){Object.assign(V,o)}}};const V={};w.window=w;const c=vm.createContext(w);
+vm.runInContext(fs.readFileSync('papers/'+f+'.js','utf8'),c);const P=w.JINAN_PAPERS[0];if(!P){console.log('没有',f,Object.keys(w));process.exit()}
+const vf='data/vis/'+P.id+'.js';if(fs.existsSync(vf))vm.runInContext(fs.readFileSync(vf,'utf8'),c);
+const N=nums.split(',');const all=[];(function w2(o){if(!o||typeof o!=='object')return;if(Array.isArray(o))return o.forEach(w2);const n=o.num??o.number??o.no??o.n??(String(o.id||'').match(/^q?(\d+)$/)||[])[1];if(n!==undefined&&(o.answer!==undefined||o.stem||o.text||o.prompt)&&N.includes(String(n))){o.num=n;all.push(o);return}Object.values(o).forEach(w2)})(P);if(!all.length)console.log('没找到题',f,Object.keys(P).join());for(const q of all){const k=Object.keys(V).filter(k=>k===q.illustration||k.endsWith('q'+q.num)||k.includes('q'+q.num+'-'));
+console.log('\n#',P.id,q.num,'|',q.text||q.stem,'|',q.stemZh||'','|答',JSON.stringify(q.answer),'|ill',q.illustration||'','|',JSON.stringify(q.options||'').slice(0,400));if(q.sit)console.log('  sit',JSON.stringify(q.sit).slice(0,900));for(const x of k)console.log('  图',x,String(V[x]).slice(0,240))}

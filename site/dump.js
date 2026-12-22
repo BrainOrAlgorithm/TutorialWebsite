@@ -1,5 +1,8 @@
-const {chromium}=require('playwright');
-(async()=>{const b=await chromium.launch();const J=[['jn-9-zhongkao-phy-2025',6],['jn-9-zhongkao-cn-2026',2],['jn-9-zhongkao-cn-2026','w'],['jn-9-zhongkao-2026','w'],['jn-9-zhongkao-math-2026',3],['jn-8-phy-b-lixia-fin-2026',12]];
-await Promise.all(J.map(async([id,n])=>{const p=await b.newPage();await p.goto('http://127.0.0.1:8123/index.html#/p/'+id);await p.waitForSelector('.x-q');await p.click('[data-toggle-all-ana]').catch(()=>{});await p.waitForTimeout(500);
-const t=await p.evaluate(n=>{const o=[];const w=(e,d)=>{if(d>9||e.closest('.mx')&&!e.matches('.mx')||/svg/i.test(e.tagName))return;const own=[...e.childNodes].filter(x=>x.nodeType===3).map(x=>x.data.trim()).join(' ').slice(0,18);o.push(' '.repeat(d)+e.tagName.toLowerCase()+(typeof e.className==='string'&&e.className?'.'+e.className.trim().replace(/\s+/g,'.'):'')+(own?' "'+own+'"':''));const seen={};for(const c of e.children){const k=c.tagName+c.className;seen[k]=(seen[k]||0)+1;if(seen[k]<=1)w(c,d+1)}};
-const el=n==='w'?document.querySelector('.model-essay-card')?.parentElement:document.querySelectorAll('.x-q')[n].querySelector('.x-ana')?.parentElement;if(!el)return 'none '+document.querySelectorAll('.x-q')[0].outerHTML.slice(0,300);w(el,0);return o.join('\n')},n);console.log('#####',id,n,'\n'+t)}));await b.close()})()
+// 用法 node dump.js <文件> : 打印试卷的结构（题面、选项、答案、图）
+const fs=require('fs');global.window=global;const f=process.argv[2];
+const reg=[];global.QuanchengPapers={register:p=>reg.push(p)};global.registerPaper=p=>reg.push(p);
+try{eval(fs.readFileSync(f,'utf8'))}catch(e){console.log('ERR',e.message)}
+let p=reg[0];if(!p){for(const k of Object.keys(global)){const v=global[k];if(v&&typeof v==='object'&&(v.sections||Object.values(v).some(x=>x&&x.sections))){p=v.sections?v:Object.values(v).find(x=>x&&x.sections);}}}
+if(!p){console.log('no paper');process.exit()}
+console.log(p.id,p.title,Object.keys(p).join(','));
+for(const s of p.sections){console.log('\n##',s.id,'|',s.title,'|',Object.keys(s).join(','));if(s.passage)console.log('PASSAGE:',String(s.passage).slice(0,+process.argv[3]||3000));for(const q of s.questions||[])console.log('-',q.num,'|',q.stem,'|',JSON.stringify(q.options||''),'|答',JSON.stringify(q.answer),'|图',JSON.stringify(q.image||q.images||q.figure||''),'|',Object.keys(q).join(','))}

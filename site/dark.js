@@ -1,0 +1,4 @@
+const fs=require('fs'),vm=require('vm');const w={JINAN_PAPERS:[],QCData:{vis(o){Object.assign(V,o)},conv(){},},};const V={};w.window=w;const c=vm.createContext(w);
+for(const f of fs.readdirSync('papers')){try{vm.runInContext(fs.readFileSync('papers/'+f,'utf8'),c)}catch(e){console.log('ERR',f,e.message)}}
+let n=0,all=0;const list=[];for(const P of w.JINAN_PAPERS){let v=null;(function go(o){if(!o||typeof o!=='object')return;if(Array.isArray(o))return o.forEach(go);if(o.sit&&o.sit.see){all++;if(/不清|太黑|比较黑|模糊|看不|印得|不出|缺图|没有图|大致|隐约|只能/.test(o.sit.see)){if(!v){const vf='data/vis/'+P.id+'.js';if(fs.existsSync(vf))vm.runInContext(fs.readFileSync(vf,'utf8'),c);v=1}const k=o.visual||o.illustration;const m=k&&V[k]&&String(V[k]).match(/src="([^"?]+)/);n++;list.push([P.id,o.id||o.num,k,m?m[1]:'',o.answer,o.sit.see].join(' | '))}}Object.values(o).forEach(go)})(P.sections)}
+console.log(all,n);console.log(list.join('\n'));
