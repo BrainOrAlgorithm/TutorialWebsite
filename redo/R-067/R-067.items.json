@@ -1,0 +1,152 @@
+{
+ "id": "R-067",
+ "unknown": [
+  "MelindaT=məlˈɪndə tˈi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "rests",
+   "pos": "v.",
+   "key": "rests",
+   "text": "rests.",
+   "ps": "ɹˈɛsts .",
+   "file": "audio/w/rests.opus"
+  },
+  {
+   "kind": "w",
+   "w": "can’t help doing",
+   "pos": "",
+   "key": "can-t-help-doing~1fcbbd16",
+   "text": "can’t help doing.",
+   "ps": "kˈænt hˈɛlp dˈuɪŋ .",
+   "file": "audio/w/can-t-help-doing~1fcbbd16.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a photo",
+   "pos": "",
+   "key": "take-a-photo",
+   "text": "take a photo.",
+   "ps": "tˈAk ɐ fˈOTˌO .",
+   "file": "audio/w/take-a-photo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "presents",
+   "pos": "n.",
+   "key": "presents",
+   "text": "presents.",
+   "ps": "pɹˈɛzᵊnts .",
+   "file": "audio/w/presents.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ears says, \"No!",
+   "key": "f5402d08",
+   "text": "Ears says, \"No!",
+   "file": "audio/s/R-067/f5402d08.opus",
+   "ps": "ˈɪɹz sˈɛz , “ nˈO !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Up to now, his students have made important contributions (贡献) to the development of Zisha art in China.",
+   "key": "65251a62",
+   "text": "Up to now, his students have made important contributions to the development of Zisha art in China.",
+   "file": "audio/s/R-067/65251a62.opus",
+   "ps": "ˌʌp tə nˈW , hɪz stˈudᵊnts hæv mˌAd ɪmpˈɔɹtᵊnt kˌɑntɹəbjˈuʃənz tə ðə dəvˈɛləpmənt ʌv dzˌəʃˈɑ ˈɑɹt ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, Liu found a photo of the schoolbag on his phone and shared the story on social media.",
+   "key": "60e08171",
+   "text": "Recently, Liu found a photo of the schoolbag on his phone and shared the story on social media.",
+   "file": "audio/s/R-067/60e08171.opus",
+   "ps": "ɹˈisᵊntli , ljˈO fˈWnd ɐ fˈOTˌO ʌv ðə skˈulbæɡ ˌɔn hɪz fˈOn ænd ʃˈɛɹd ðə stˈɔɹi ˌɔn sˈOʃᵊl mˈidiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can certainly ask the doctor for help.",
+   "key": "0372af44",
+   "text": "You can certainly ask the doctor for help.",
+   "file": "audio/s/R-067/0372af44.opus",
+   "ps": "jˌu kæn sˈɜɹtᵊnli ˈæsk ðə dˈɑktəɹ fɔɹ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B · Adapted from The Railway Children",
+   "key": "1f2aa26e",
+   "text": "B. Adapted from The Railway Children.",
+   "file": "audio/s/R-067/1f2aa26e.opus",
+   "ps": "bˈi ədˈæptᵻd fɹʌm ðə ɹˈAlwˌA ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "MelindaT (Level: Teen Oracle I · Questions: 18 · Replies: 76)",
+   "key": "563ce500",
+   "text": "MelindaT (Level: Teen Oracle I. Questions: 18. Replies: 76).",
+   "file": "audio/s/R-067/563ce500.opus",
+   "ps": "məlˈɪndə tˈi ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˈI kwˈɛsʧᵊnz : ˌAtˈin . ɹᵻplˈIz : sˈɛvənti sˈɪks ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This photo reminds me of our trip to Xi'an.",
+   "key": "811d03b1",
+   "text": "This photo reminds me of our trip to Xi'an.",
+   "file": "audio/s/R-067/811d03b1.opus",
+   "ps": "ðˌɪs fˈOTˌO ɹəmˈIndz mˌi ʌv ˌWəɹ tɹˈɪp tʊ ʃˌiˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lin Tao: Not yet. I have only seen her photos online. Would you like to search for more information with me after school?",
+   "key": "54e2cb89",
+   "text": "Lin Tao: Not yet. I have only seen her photos online. Would you like to search for more information with me after school?",
+   "file": "audio/s/R-067/54e2cb89.opus",
+   "ps": "lˈin tˈW : nˌɑt jˈɛt . ˌI hæv ˈOnli sˈin hɜɹ fˈOTˌOz ˌɑnlˈIn . wˌʊd ju lˈIk tə sˈɜɹʧ fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən wɪð mˌi ˈæftəɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yes!",
+   "key": "dc811cc3",
+   "text": "Yes!",
+   "file": "audio/s/R-067/dc811cc3.opus",
+   "ps": "jˈɛs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are my blue socks?” asks Josh.",
+   "key": "57a74c9c",
+   "text": "Where are my blue socks?” asks Josh.",
+   "file": "audio/s/R-067/57a74c9c.opus",
+   "ps": "wˌɛɹ ɑɹ mI blˈu sˈɑks ? ” ˈæsks ʤˈɑʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rose | Pu'er tea | Mushroom | Eggplant | Ginseng | Olive | Chilli",
+   "key": "d64788ae",
+   "text": "Rose . Pu'er tea . Mushroom . Eggplant . Ginseng . Olive . Chilli.",
+   "file": "audio/s/R-067/d64788ae.opus",
+   "ps": "ɹˈOz . pˌuˈɑɹ tˈi . mˈʌʃɹˌum . ˈɛɡplˌænt . ʤˈɪnsˌɛŋ . ˈɑləv . ʧˈɪli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For a long time, khoomei was mainly performed by experienced older singers.",
+   "key": "af9fda97",
+   "text": "For a long time, khoomei was mainly performed by experienced older singers.",
+   "file": "audio/s/R-067/af9fda97.opus",
+   "ps": "fˌɔɹ ɐ lˈɔŋ tˈIm , hˈumA wʌz mˈAnli pəɹfˈɔɹmd bI ɪkspˈɪɹiənst ˈOldəɹ sˈɪŋəɹz ."
+  }
+ ]
+}
