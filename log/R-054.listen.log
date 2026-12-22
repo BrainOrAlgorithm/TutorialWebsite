@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 265.11it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 16671.99it/s]
+R-054: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 1 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 1 now pass
+  seed 7: 4 tried, 0 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-054: clips 16 first 10 other seed 2 left 2
+LEFT s 60683706 | "I don't agree with you!" | I don't agree with you. | aɪ d ɔ n t ɐ ɡ ɹ iː w ɪ θ j uː z | [('ju', 1, '+', 'z', -0.1)] 0.0 []
+LEFT s 27d5e43b | To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday. | To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday. / To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday. | t ə b ʊ k j ɚ s p ɑː t p l iː z k ɑː l æ n ɚ ɹ æ t s ɪ k s ɛ v ə n eɪ t n aɪ n w ʌ n t uː b aɪ s ɪ k s p iː ɛ m ɔ n s æ ɾ ɚ d eɪ | [('ˈænə', 2, '+', 'ɹ', -0.3)] 0.226 []
