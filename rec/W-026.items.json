@@ -1,0 +1,2166 @@
+{
+ "id": "W-026",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "generation",
+   "pos": "n.",
+   "key": "generation",
+   "text": "generation.",
+   "ps": "ʤˌɛnəɹˈAʃən .",
+   "file": "audio/w/generation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generation",
+   "pos": "",
+   "key": "generation",
+   "text": "generation.",
+   "ps": "ʤˌɛnəɹˈAʃən .",
+   "file": "audio/w/generation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generations",
+   "pos": "n.",
+   "key": "generations",
+   "text": "generations.",
+   "ps": "ʤˌɛnəɹˈAʃənz .",
+   "file": "audio/w/generations.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generously",
+   "pos": "adv.",
+   "key": "generously",
+   "text": "generously.",
+   "ps": "ʤˈɛnəɹəsli .",
+   "file": "audio/w/generously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "genius",
+   "pos": "n.",
+   "key": "genius",
+   "text": "genius.",
+   "ps": "ʤˈinjəs .",
+   "file": "audio/w/genius.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gentle",
+   "pos": "adj.",
+   "key": "gentle",
+   "text": "gentle.",
+   "ps": "ʤˈɛntəl .",
+   "file": "audio/w/gentle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gentle",
+   "pos": "",
+   "key": "gentle",
+   "text": "gentle.",
+   "ps": "ʤˈɛntəl .",
+   "file": "audio/w/gentle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gentleman",
+   "pos": "n.",
+   "key": "gentleman",
+   "text": "gentleman.",
+   "ps": "ʤˈɛntəlmən .",
+   "file": "audio/w/gentleman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gentleman",
+   "pos": "",
+   "key": "gentleman",
+   "text": "gentleman.",
+   "ps": "ʤˈɛntəlmən .",
+   "file": "audio/w/gentleman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gently",
+   "pos": "adv.",
+   "key": "gently",
+   "text": "gently.",
+   "ps": "ʤˈɛntli .",
+   "file": "audio/w/gently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gently",
+   "pos": "",
+   "key": "gently",
+   "text": "gently.",
+   "ps": "ʤˈɛntli .",
+   "file": "audio/w/gently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "geography",
+   "pos": "n.",
+   "key": "geography",
+   "text": "geography.",
+   "ps": "ʤiˈɑɡɹəfi .",
+   "file": "audio/w/geography.opus"
+  },
+  {
+   "kind": "w",
+   "w": "geography",
+   "pos": "",
+   "key": "geography",
+   "text": "geography.",
+   "ps": "ʤiˈɑɡɹəfi .",
+   "file": "audio/w/geography.opus"
+  },
+  {
+   "kind": "w",
+   "w": "German",
+   "pos": "adj.",
+   "key": "german~11100833",
+   "text": "German.",
+   "ps": "ʤˈɜɹmən .",
+   "file": "audio/w/german~11100833.opus"
+  },
+  {
+   "kind": "w",
+   "w": "germinate",
+   "pos": "v.",
+   "key": "germinate",
+   "text": "germinate.",
+   "ps": "ʤˈɜɹmənˌAt .",
+   "file": "audio/w/germinate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "germinate",
+   "pos": "",
+   "key": "germinate",
+   "text": "germinate.",
+   "ps": "ʤˈɜɹmənˌAt .",
+   "file": "audio/w/germinate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gesture",
+   "pos": "n.",
+   "key": "gesture",
+   "text": "gesture.",
+   "ps": "ʤˈɛsʧəɹ .",
+   "file": "audio/w/gesture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gesture",
+   "pos": "",
+   "key": "gesture",
+   "text": "gesture.",
+   "ps": "ʤˈɛsʧəɹ .",
+   "file": "audio/w/gesture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get",
+   "pos": "v.",
+   "key": "get",
+   "text": "get.",
+   "ps": "ɡˈɛt .",
+   "file": "audio/w/get.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a drink of water",
+   "pos": "phr.",
+   "key": "get-a-drink-of-water",
+   "text": "get a drink of water.",
+   "ps": "ɡɛt ɐ dɹˈɪŋk ʌv wˈɔTəɹ .",
+   "file": "audio/w/get-a-drink-of-water.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a good job",
+   "pos": "phr.",
+   "key": "get-a-good-job",
+   "text": "get a good job.",
+   "ps": "ɡɛt ɐ ɡˈʊd ʤˈɑb .",
+   "file": "audio/w/get-a-good-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a high score",
+   "pos": "phr.",
+   "key": "get-a-high-score",
+   "text": "get a high score.",
+   "ps": "ɡɛt ɐ hˈI skˈɔɹ .",
+   "file": "audio/w/get-a-high-score.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a lot from",
+   "pos": "phr.",
+   "key": "get-a-lot-from",
+   "text": "get a lot from.",
+   "ps": "ɡɛt ɐ lˈɑt fɹʌm .",
+   "file": "audio/w/get-a-lot-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a surprise",
+   "pos": "phr.",
+   "key": "get-a-surprise",
+   "text": "get a surprise.",
+   "ps": "ɡɛt ɐ səɹpɹˈIz .",
+   "file": "audio/w/get-a-surprise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get a surprise",
+   "pos": "",
+   "key": "get-a-surprise",
+   "text": "get a surprise.",
+   "ps": "ɡɛt ɐ səɹpɹˈIz .",
+   "file": "audio/w/get-a-surprise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get active",
+   "pos": "phr.",
+   "key": "get-active",
+   "text": "get active.",
+   "ps": "ɡɛt ˈæktɪv .",
+   "file": "audio/w/get-active.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get + adj.",
+   "pos": "phr.",
+   "key": "get-adj~ea9c2337",
+   "text": "get.",
+   "ps": "ɡˈɛt .",
+   "file": "audio/w/get-adj~ea9c2337.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get advice from",
+   "pos": "phr.",
+   "key": "get-advice-from",
+   "text": "get advice from.",
+   "ps": "ɡɛt ədvˈIs fɹʌm .",
+   "file": "audio/w/get-advice-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along",
+   "pos": "phr.",
+   "key": "get-along",
+   "text": "get along.",
+   "ps": "ɡɛt əlˈɔŋ .",
+   "file": "audio/w/get-along.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along",
+   "pos": "",
+   "key": "get-along",
+   "text": "get along.",
+   "ps": "ɡɛt əlˈɔŋ .",
+   "file": "audio/w/get-along.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along well",
+   "pos": "phr.",
+   "key": "get-along-well",
+   "text": "get along well.",
+   "ps": "ɡɛt əlˈɔŋ wˈɛl .",
+   "file": "audio/w/get-along-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along well",
+   "pos": "",
+   "key": "get-along-well",
+   "text": "get along well.",
+   "ps": "ɡɛt əlˈɔŋ wˈɛl .",
+   "file": "audio/w/get-along-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along well with",
+   "pos": "phr.",
+   "key": "get-along-well-with",
+   "text": "get along well with.",
+   "ps": "ɡɛt əlˈɔŋ wˈɛl wɪð .",
+   "file": "audio/w/get-along-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along well with",
+   "pos": "",
+   "key": "get-along-well-with",
+   "text": "get along well with.",
+   "ps": "ɡɛt əlˈɔŋ wˈɛl wɪð .",
+   "file": "audio/w/get-along-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get an A",
+   "pos": "phr.",
+   "key": "get-an-a~29da1e59",
+   "text": "get an A.",
+   "ps": "ɡɛt ɐn ˈA",
+   "file": "audio/w/get-an-a~29da1e59.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get an idea",
+   "pos": "phr.",
+   "key": "get-an-idea",
+   "text": "get an idea.",
+   "ps": "ɡɛt ɐn Idˈiə .",
+   "file": "audio/w/get-an-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get an X-ray",
+   "pos": "",
+   "key": "get-an-x-ray~40ddbd6b",
+   "text": "get an X-ray.",
+   "ps": "ɡɛt ɐn ˈɛksɹˌA .",
+   "file": "audio/w/get-an-x-ray~40ddbd6b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get an X-ray",
+   "pos": "phr.",
+   "key": "get-an-x-ray~40ddbd6b",
+   "text": "get an X-ray.",
+   "ps": "ɡɛt ɐn ˈɛksɹˌA .",
+   "file": "audio/w/get-an-x-ray~40ddbd6b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get angry",
+   "pos": "phr.",
+   "key": "get-angry",
+   "text": "get angry.",
+   "ps": "ɡɛt ˈæŋɡɹi .",
+   "file": "audio/w/get-angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get angry with",
+   "pos": "phr.",
+   "key": "get-angry-with",
+   "text": "get angry with.",
+   "ps": "ɡɛt ˈæŋɡɹi wɪð .",
+   "file": "audio/w/get-angry-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get angry with sb.",
+   "pos": "phr.",
+   "key": "get-angry-with-sb~1c428ec7",
+   "text": "get angry with somebody.",
+   "ps": "ɡɛt ˈæŋɡɹi wɪð sˈʌmbədi .",
+   "file": "audio/w/get-angry-with-sb~1c428ec7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get angry with sb.",
+   "pos": "",
+   "key": "get-angry-with-sb~1c428ec7",
+   "text": "get angry with somebody.",
+   "ps": "ɡɛt ˈæŋɡɹi wɪð sˈʌmbədi .",
+   "file": "audio/w/get-angry-with-sb~1c428ec7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get around",
+   "pos": "phr.",
+   "key": "get-around",
+   "text": "get around.",
+   "ps": "ɡɛt əɹˈWnd .",
+   "file": "audio/w/get-around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get away",
+   "pos": "phr.",
+   "key": "get-away",
+   "text": "get away.",
+   "ps": "ɡɛt əwˈA .",
+   "file": "audio/w/get-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get away from",
+   "pos": "phr.",
+   "key": "get-away-from",
+   "text": "get away from.",
+   "ps": "ɡɛt əwˈA fɹʌm .",
+   "file": "audio/w/get-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get away from",
+   "pos": "",
+   "key": "get-away-from",
+   "text": "get away from.",
+   "ps": "ɡɛt əwˈA fɹʌm .",
+   "file": "audio/w/get-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... back",
+   "pos": "phr.",
+   "key": "get-back~993f1304",
+   "text": "get something back.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ bˈæk .",
+   "file": "audio/w/get-back~993f1304.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back",
+   "pos": "phr.",
+   "key": "get-back",
+   "text": "get back.",
+   "ps": "ɡɛt bˈæk .",
+   "file": "audio/w/get-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back home",
+   "pos": "",
+   "key": "get-back-home",
+   "text": "get back home.",
+   "ps": "ɡɛt bˈæk hˈOm .",
+   "file": "audio/w/get-back-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back on track",
+   "pos": "phr.",
+   "key": "get-back-on-track",
+   "text": "get back on track.",
+   "ps": "ɡɛt bˈæk ˌɔn tɹˈæk .",
+   "file": "audio/w/get-back-on-track.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back on track",
+   "pos": "",
+   "key": "get-back-on-track",
+   "text": "get back on track.",
+   "ps": "ɡɛt bˈæk ˌɔn tɹˈæk .",
+   "file": "audio/w/get-back-on-track.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back one's energy",
+   "pos": "",
+   "key": "get-back-one-s-energy~a6235a5c",
+   "text": "get back one's energy.",
+   "ps": "ɡɛt bˈæk wˈʌnz ˈɛnəɹʤi .",
+   "file": "audio/w/get-back-one-s-energy~a6235a5c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back to",
+   "pos": "phr.",
+   "key": "get-back-to",
+   "text": "get back to.",
+   "ps": "ɡɛt bˈæk tu .",
+   "file": "audio/w/get-back-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get back up",
+   "pos": "phr.",
+   "key": "get-back-up",
+   "text": "get back up.",
+   "ps": "ɡɛt bˈæk ˌʌp .",
+   "file": "audio/w/get-back-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get bad grades",
+   "pos": "phr.",
+   "key": "get-bad-grades",
+   "text": "get bad grades.",
+   "ps": "ɡɛt bˈæd ɡɹˈAdz .",
+   "file": "audio/w/get-bad-grades.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get bad grades",
+   "pos": "",
+   "key": "get-bad-grades",
+   "text": "get bad grades.",
+   "ps": "ɡɛt bˈæd ɡɹˈAdz .",
+   "file": "audio/w/get-bad-grades.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get better",
+   "pos": "phr.",
+   "key": "get-better",
+   "text": "get better.",
+   "ps": "ɡɛt bˈɛTəɹ .",
+   "file": "audio/w/get-better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get better",
+   "pos": "",
+   "key": "get-better",
+   "text": "get better.",
+   "ps": "ɡɛt bˈɛTəɹ .",
+   "file": "audio/w/get-better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get better at",
+   "pos": "phr.",
+   "key": "get-better-at",
+   "text": "get better at.",
+   "ps": "ɡɛt bˈɛTəɹ æt .",
+   "file": "audio/w/get-better-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get bored",
+   "pos": "phr.",
+   "key": "get-bored",
+   "text": "get bored.",
+   "ps": "ɡɛt bˈɔɹd .",
+   "file": "audio/w/get-bored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get bored",
+   "pos": "",
+   "key": "get-bored",
+   "text": "get bored.",
+   "ps": "ɡɛt bˈɔɹd .",
+   "file": "audio/w/get-bored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get busy",
+   "pos": "phr.",
+   "key": "get-busy",
+   "text": "get busy.",
+   "ps": "ɡɛt bˈɪzi .",
+   "file": "audio/w/get-busy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get busy",
+   "pos": "",
+   "key": "get-busy",
+   "text": "get busy.",
+   "ps": "ɡɛt bˈɪzi .",
+   "file": "audio/w/get-busy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get busy doing sth.",
+   "pos": "phr.",
+   "key": "get-busy-doing-sth~7aa21700",
+   "text": "get busy doing something.",
+   "ps": "ɡɛt bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-busy-doing-sth~7aa21700.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get close to",
+   "pos": "phr.",
+   "key": "get-close-to",
+   "text": "get close to.",
+   "ps": "ɡɛt klˈOs tu .",
+   "file": "audio/w/get-close-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get close to",
+   "pos": "",
+   "key": "get-close-to",
+   "text": "get close to.",
+   "ps": "ɡɛt klˈOs tu .",
+   "file": "audio/w/get-close-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get close to nature",
+   "pos": "",
+   "key": "get-close-to-nature",
+   "text": "get close to nature.",
+   "ps": "ɡɛt klˈOs tə nˈAʧəɹ .",
+   "file": "audio/w/get-close-to-nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get close to nature",
+   "pos": "phr.",
+   "key": "get-close-to-nature",
+   "text": "get close to nature.",
+   "ps": "ɡɛt klˈOs tə nˈAʧəɹ .",
+   "file": "audio/w/get-close-to-nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get closer to",
+   "pos": "",
+   "key": "get-closer-to",
+   "text": "get closer to.",
+   "ps": "ɡɛt klˈOsəɹ tu .",
+   "file": "audio/w/get-closer-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get closer to",
+   "pos": "phr.",
+   "key": "get-closer-to",
+   "text": "get closer to.",
+   "ps": "ɡɛt klˈOsəɹ tu .",
+   "file": "audio/w/get-closer-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get cold",
+   "pos": "phr.",
+   "key": "get-cold",
+   "text": "get cold.",
+   "ps": "ɡɛt kˈOld .",
+   "file": "audio/w/get-cold.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get credit for",
+   "pos": "phr.",
+   "key": "get-credit-for",
+   "text": "get credit for.",
+   "ps": "ɡɛt kɹˈɛdət fɔɹ .",
+   "file": "audio/w/get-credit-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get credit for",
+   "pos": "",
+   "key": "get-credit-for",
+   "text": "get credit for.",
+   "ps": "ɡɛt kɹˈɛdət fɔɹ .",
+   "file": "audio/w/get-credit-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get dark",
+   "pos": "phr.",
+   "key": "get-dark",
+   "text": "get dark.",
+   "ps": "ɡɛt dˈɑɹk .",
+   "file": "audio/w/get-dark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get distracted",
+   "pos": "phr.",
+   "key": "get-distracted",
+   "text": "get distracted.",
+   "ps": "ɡɛt dəstɹˈæktᵻd .",
+   "file": "audio/w/get-distracted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get distracted",
+   "pos": "",
+   "key": "get-distracted",
+   "text": "get distracted.",
+   "ps": "ɡɛt dəstɹˈæktᵻd .",
+   "file": "audio/w/get-distracted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get down",
+   "pos": "phr.",
+   "key": "get-down",
+   "text": "get down.",
+   "ps": "ɡɛt dˌWn .",
+   "file": "audio/w/get-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get down",
+   "pos": "",
+   "key": "get-down",
+   "text": "get down.",
+   "ps": "ɡɛt dˌWn .",
+   "file": "audio/w/get-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get dressed",
+   "pos": "phr.",
+   "key": "get-dressed",
+   "text": "get dressed.",
+   "ps": "ɡɛt dɹˈɛst .",
+   "file": "audio/w/get-dressed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get enough exercise",
+   "pos": "",
+   "key": "get-enough-exercise",
+   "text": "get enough exercise.",
+   "ps": "ɡɛt ɪnˈʌf ˈɛksəɹsˌIz .",
+   "file": "audio/w/get-enough-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get enough sleep",
+   "pos": "phr.",
+   "key": "get-enough-sleep",
+   "text": "get enough sleep.",
+   "ps": "ɡɛt ɪnˈʌf slˈip .",
+   "file": "audio/w/get-enough-sleep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get enough sleep",
+   "pos": "",
+   "key": "get-enough-sleep",
+   "text": "get enough sleep.",
+   "ps": "ɡɛt ɪnˈʌf slˈip .",
+   "file": "audio/w/get-enough-sleep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get exercise",
+   "pos": "phr.",
+   "key": "get-exercise",
+   "text": "get exercise.",
+   "ps": "ɡɛt ˈɛksəɹsˌIz .",
+   "file": "audio/w/get-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get exercise",
+   "pos": "",
+   "key": "get-exercise",
+   "text": "get exercise.",
+   "ps": "ɡɛt ˈɛksəɹsˌIz .",
+   "file": "audio/w/get-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get fed up with",
+   "pos": "phr.",
+   "key": "get-fed-up-with",
+   "text": "get fed up with.",
+   "ps": "ɡɛt fˈɛd ˌʌp wɪð .",
+   "file": "audio/w/get-fed-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get fed up with",
+   "pos": "",
+   "key": "get-fed-up-with",
+   "text": "get fed up with.",
+   "ps": "ɡɛt fˈɛd ˌʌp wɪð .",
+   "file": "audio/w/get-fed-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get fit",
+   "pos": "phr.",
+   "key": "get-fit",
+   "text": "get fit.",
+   "ps": "ɡɛt fˈɪt .",
+   "file": "audio/w/get-fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... from ...",
+   "pos": "phr.",
+   "key": "get-from~43d32e59",
+   "text": "get something from something.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-from~43d32e59.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get good grades",
+   "pos": "phr.",
+   "key": "get-good-grades",
+   "text": "get good grades.",
+   "ps": "ɡɛt ɡˈʊd ɡɹˈAdz .",
+   "file": "audio/w/get-good-grades.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get good grades",
+   "pos": "",
+   "key": "get-good-grades",
+   "text": "get good grades.",
+   "ps": "ɡɛt ɡˈʊd ɡɹˈAdz .",
+   "file": "audio/w/get-good-grades.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get home",
+   "pos": "phr.",
+   "key": "get-home",
+   "text": "get home.",
+   "ps": "ɡɛt hˈOm .",
+   "file": "audio/w/get-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get home",
+   "pos": "",
+   "key": "get-home",
+   "text": "get home.",
+   "ps": "ɡɛt hˈOm .",
+   "file": "audio/w/get-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hooked",
+   "pos": "phr.",
+   "key": "get-hooked",
+   "text": "get hooked.",
+   "ps": "ɡɛt hˈʊkt .",
+   "file": "audio/w/get-hooked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hot",
+   "pos": "phr.",
+   "key": "get-hot",
+   "text": "get hot.",
+   "ps": "ɡɛt hˈɑt .",
+   "file": "audio/w/get-hot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hot",
+   "pos": "",
+   "key": "get-hot",
+   "text": "get hot.",
+   "ps": "ɡɛt hˈɑt .",
+   "file": "audio/w/get-hot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hurt",
+   "pos": "",
+   "key": "get-hurt",
+   "text": "get hurt.",
+   "ps": "ɡɛt hˈɜɹt .",
+   "file": "audio/w/get-hurt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hurt",
+   "pos": "phr.",
+   "key": "get-hurt",
+   "text": "get hurt.",
+   "ps": "ɡɛt hˈɜɹt .",
+   "file": "audio/w/get-hurt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ideas",
+   "pos": "phr.",
+   "key": "get-ideas",
+   "text": "get ideas.",
+   "ps": "ɡɛt Idˈiəz .",
+   "file": "audio/w/get-ideas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ideas",
+   "pos": "",
+   "key": "get-ideas",
+   "text": "get ideas.",
+   "ps": "ɡɛt Idˈiəz .",
+   "file": "audio/w/get-ideas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ideas from",
+   "pos": "phr.",
+   "key": "get-ideas-from",
+   "text": "get ideas from.",
+   "ps": "ɡɛt Idˈiəz fɹʌm .",
+   "file": "audio/w/get-ideas-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in",
+   "pos": "phr.",
+   "key": "get-in",
+   "text": "get in.",
+   "ps": "ɡɛt ˈɪn .",
+   "file": "audio/w/get-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in on the action",
+   "pos": "phr.",
+   "key": "get-in-on-the-action",
+   "text": "get in on the action.",
+   "ps": "ɡɛt ˈɪn ˌɔn ði ˈækʃən .",
+   "file": "audio/w/get-in-on-the-action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in the game",
+   "pos": "phr.",
+   "key": "get-in-the-game",
+   "text": "get in the game.",
+   "ps": "ɡɛt ɪn ðə ɡˈAm .",
+   "file": "audio/w/get-in-the-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in the habit of",
+   "pos": "phr.",
+   "key": "get-in-the-habit-of",
+   "text": "get in the habit of.",
+   "ps": "ɡɛt ɪn ðə hˈæbət ʌv .",
+   "file": "audio/w/get-in-the-habit-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in touch with",
+   "pos": "phr.",
+   "key": "get-in-touch-with",
+   "text": "get in touch with.",
+   "ps": "ɡɛt ɪn tˈʌʧ wɪð .",
+   "file": "audio/w/get-in-touch-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in touch with",
+   "pos": "",
+   "key": "get-in-touch-with",
+   "text": "get in touch with.",
+   "ps": "ɡɛt ɪn tˈʌʧ wɪð .",
+   "file": "audio/w/get-in-touch-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into",
+   "pos": "phr.",
+   "key": "get-into",
+   "text": "get into.",
+   "ps": "ɡɛt ˈɪntu .",
+   "file": "audio/w/get-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into",
+   "pos": "v. phr.",
+   "key": "get-into",
+   "text": "get into.",
+   "ps": "ɡɛt ˈɪntu .",
+   "file": "audio/w/get-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into",
+   "pos": "",
+   "key": "get-into",
+   "text": "get into.",
+   "ps": "ɡɛt ˈɪntu .",
+   "file": "audio/w/get-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into a fight",
+   "pos": "",
+   "key": "get-into-a-fight",
+   "text": "get into a fight.",
+   "ps": "ɡɛt ˈɪntu ɐ fˈIt .",
+   "file": "audio/w/get-into-a-fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into a fight",
+   "pos": "phr.",
+   "key": "get-into-a-fight",
+   "text": "get into a fight.",
+   "ps": "ɡɛt ˈɪntu ɐ fˈIt .",
+   "file": "audio/w/get-into-a-fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into position",
+   "pos": "phr.",
+   "key": "get-into-position",
+   "text": "get into position.",
+   "ps": "ɡɛt ˈɪntu pəzˈɪʃən .",
+   "file": "audio/w/get-into-position.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get it",
+   "pos": "phr.",
+   "key": "get-it",
+   "text": "get it.",
+   "ps": "ɡɛt ɪt .",
+   "file": "audio/w/get-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get it right",
+   "pos": "phr.",
+   "key": "get-it-right",
+   "text": "get it right.",
+   "ps": "ɡɛt ɪt ɹˈIt .",
+   "file": "audio/w/get-it-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get it right",
+   "pos": "",
+   "key": "get-it-right",
+   "text": "get it right.",
+   "ps": "ɡɛt ɪt ɹˈIt .",
+   "file": "audio/w/get-it-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get lost",
+   "pos": "phr.",
+   "key": "get-lost",
+   "text": "get lost.",
+   "ps": "ɡɛt lˈɔst .",
+   "file": "audio/w/get-lost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get lost",
+   "pos": "",
+   "key": "get-lost",
+   "text": "get lost.",
+   "ps": "ɡɛt lˈɔst .",
+   "file": "audio/w/get-lost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get lost in",
+   "pos": "phr.",
+   "key": "get-lost-in",
+   "text": "get lost in.",
+   "ps": "ɡɛt lˈɔst ˈɪn .",
+   "file": "audio/w/get-lost-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get lost in",
+   "pos": "",
+   "key": "get-lost-in",
+   "text": "get lost in.",
+   "ps": "ɡɛt lˈɔst ˈɪn .",
+   "file": "audio/w/get-lost-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get mad",
+   "pos": "phr.",
+   "key": "get-mad",
+   "text": "get mad.",
+   "ps": "ɡɛt mˈæd .",
+   "file": "audio/w/get-mad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get married",
+   "pos": "phr.",
+   "key": "get-married",
+   "text": "get married.",
+   "ps": "ɡɛt mˈɛɹid .",
+   "file": "audio/w/get-married.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get money from",
+   "pos": "phr.",
+   "key": "get-money-from",
+   "text": "get money from.",
+   "ps": "ɡɛt mˈʌni fɹʌm .",
+   "file": "audio/w/get-money-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get off",
+   "pos": "phr.",
+   "key": "get-off",
+   "text": "get off.",
+   "ps": "ɡɛt ˈɔf .",
+   "file": "audio/w/get-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get off",
+   "pos": "",
+   "key": "get-off",
+   "text": "get off.",
+   "ps": "ɡɛt ˈɔf .",
+   "file": "audio/w/get-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get old",
+   "pos": "phr.",
+   "key": "get-old",
+   "text": "get old.",
+   "ps": "ɡɛt ˈOld .",
+   "file": "audio/w/get-old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get older",
+   "pos": "phr.",
+   "key": "get-older",
+   "text": "get older.",
+   "ps": "ɡɛt ˈOldəɹ .",
+   "file": "audio/w/get-older.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on",
+   "pos": "phr.",
+   "key": "get-on",
+   "text": "get on.",
+   "ps": "ɡɛt ˌɔn .",
+   "file": "audio/w/get-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on",
+   "pos": "v. phr.",
+   "key": "get-on",
+   "text": "get on.",
+   "ps": "ɡɛt ˌɔn .",
+   "file": "audio/w/get-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on and off",
+   "pos": "phr.",
+   "key": "get-on-and-off",
+   "text": "get on and off.",
+   "ps": "ɡɛt ˌɔn ænd ˈɔf .",
+   "file": "audio/w/get-on-and-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on well with",
+   "pos": "phr.",
+   "key": "get-on-well-with",
+   "text": "get on well with.",
+   "ps": "ɡɛt ˌɔn wˈɛl wɪð .",
+   "file": "audio/w/get-on-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on well with",
+   "pos": "",
+   "key": "get-on-well-with",
+   "text": "get on well with.",
+   "ps": "ɡɛt ˌɔn wˈɛl wɪð .",
+   "file": "audio/w/get-on-well-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on with",
+   "pos": "phr.",
+   "key": "get-on-with",
+   "text": "get on with.",
+   "ps": "ɡɛt ˌɔn wɪð .",
+   "file": "audio/w/get-on-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get one's energy back",
+   "pos": "",
+   "key": "get-one-s-energy-back~f095dfba",
+   "text": "get one's energy back.",
+   "ps": "ɡɛt wˈʌnz ˈɛnəɹʤi bˈæk .",
+   "file": "audio/w/get-one-s-energy-back~f095dfba.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get one's own way",
+   "pos": "phr.",
+   "key": "get-one-s-own-way~1d8e0776",
+   "text": "get one's own way.",
+   "ps": "ɡɛt wˈʌnz ˈOn wˈA .",
+   "file": "audio/w/get-one-s-own-way~1d8e0776.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out",
+   "pos": "v. phr.",
+   "key": "get-out",
+   "text": "get out.",
+   "ps": "ɡɛt ˈWt .",
+   "file": "audio/w/get-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out",
+   "pos": "phr.",
+   "key": "get-out",
+   "text": "get out.",
+   "ps": "ɡɛt ˈWt .",
+   "file": "audio/w/get-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... out",
+   "pos": "phr.",
+   "key": "get-out~c2b0e23d",
+   "text": "get something out.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ˈWt .",
+   "file": "audio/w/get-out~c2b0e23d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of",
+   "pos": "phr.",
+   "key": "get-out-of",
+   "text": "get out of.",
+   "ps": "ɡɛt ˈWt ʌv .",
+   "file": "audio/w/get-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of",
+   "pos": "",
+   "key": "get-out-of",
+   "text": "get out of.",
+   "ps": "ɡɛt ˈWt ʌv .",
+   "file": "audio/w/get-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of breath",
+   "pos": "phr.",
+   "key": "get-out-of-breath",
+   "text": "get out of breath.",
+   "ps": "ɡɛt ˈWt ʌv bɹˈɛθ .",
+   "file": "audio/w/get-out-of-breath.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of breath",
+   "pos": "",
+   "key": "get-out-of-breath",
+   "text": "get out of breath.",
+   "ps": "ɡɛt ˈWt ʌv bɹˈɛθ .",
+   "file": "audio/w/get-out-of-breath.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get over",
+   "pos": "phr.",
+   "key": "get-over",
+   "text": "get over.",
+   "ps": "ɡɛt ˈOvəɹ .",
+   "file": "audio/w/get-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get over",
+   "pos": "v. phr.",
+   "key": "get-over",
+   "text": "get over.",
+   "ps": "ɡɛt ˈOvəɹ .",
+   "file": "audio/w/get-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get over",
+   "pos": "",
+   "key": "get-over",
+   "text": "get over.",
+   "ps": "ɡɛt ˈOvəɹ .",
+   "file": "audio/w/get-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... points",
+   "pos": "",
+   "key": "get-points~a4dc2bc0",
+   "text": "get something points.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ pˈYnts .",
+   "file": "audio/w/get-points~a4dc2bc0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get popular",
+   "pos": "phr.",
+   "key": "get-popular",
+   "text": "get popular.",
+   "ps": "ɡɛt pˈɑpjələɹ .",
+   "file": "audio/w/get-popular.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... ready",
+   "pos": "phr.",
+   "key": "get-ready~077dfe72",
+   "text": "get something ready.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɛdi .",
+   "file": "audio/w/get-ready~077dfe72.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... ready",
+   "pos": "",
+   "key": "get-ready~077dfe72",
+   "text": "get something ready.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɛdi .",
+   "file": "audio/w/get-ready~077dfe72.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready",
+   "pos": "phr.",
+   "key": "get-ready",
+   "text": "get ready.",
+   "ps": "ɡɛt ɹˈɛdi .",
+   "file": "audio/w/get-ready.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready",
+   "pos": "",
+   "key": "get-ready",
+   "text": "get ready.",
+   "ps": "ɡɛt ɹˈɛdi .",
+   "file": "audio/w/get-ready.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready for",
+   "pos": "phr.",
+   "key": "get-ready-for",
+   "text": "get ready for.",
+   "ps": "ɡɛt ɹˈɛdi fɔɹ .",
+   "file": "audio/w/get-ready-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready to do",
+   "pos": "",
+   "key": "get-ready-to-do",
+   "text": "get ready to do.",
+   "ps": "ɡɛt ɹˈɛdi tə dˈu .",
+   "file": "audio/w/get-ready-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready to do",
+   "pos": "phr.",
+   "key": "get-ready-to-do",
+   "text": "get ready to do.",
+   "ps": "ɡɛt ɹˈɛdi tə dˈu .",
+   "file": "audio/w/get-ready-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ready to do sth",
+   "pos": "phr.",
+   "key": "get-ready-to-do-sth",
+   "text": "get ready to do something.",
+   "ps": "ɡɛt ɹˈɛdi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-ready-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get relaxed",
+   "pos": "phr.",
+   "key": "get-relaxed",
+   "text": "get relaxed.",
+   "ps": "ɡɛt ɹəlˈækst .",
+   "file": "audio/w/get-relaxed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get rid of",
+   "pos": "phr.",
+   "key": "get-rid-of",
+   "text": "get rid of.",
+   "ps": "ɡɛt ɹˈɪd ʌv .",
+   "file": "audio/w/get-rid-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get rid of",
+   "pos": "",
+   "key": "get-rid-of",
+   "text": "get rid of.",
+   "ps": "ɡɛt ɹˈɪd ʌv .",
+   "file": "audio/w/get-rid-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sb dressed",
+   "pos": "phr.",
+   "key": "get-sb-dressed",
+   "text": "get somebody dressed.",
+   "ps": "ɡɛt sˈʌmbədi dɹˈɛst .",
+   "file": "audio/w/get-sb-dressed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sb in",
+   "pos": "phr.",
+   "key": "get-sb-in",
+   "text": "get somebody in.",
+   "ps": "ɡɛt sˈʌmbədi ˈɪn .",
+   "file": "audio/w/get-sb-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sb. sth.",
+   "pos": "phr.",
+   "key": "get-sb-sth~fb7651a7",
+   "text": "get somebody something.",
+   "ps": "ɡɛt sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-sb-sth~fb7651a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sb/sth to do sth",
+   "pos": "phr.",
+   "key": "get-sb-sth-to-do-sth~b82ae959",
+   "text": "get somebody or something to do something.",
+   "ps": "ɡɛt sˈʌmbədi ɔɹ sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-sb-sth-to-do-sth~b82ae959.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sb to do sth",
+   "pos": "phr.",
+   "key": "get-sb-to-do-sth",
+   "text": "get somebody to do something.",
+   "ps": "ɡɛt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sick",
+   "pos": "phr.",
+   "key": "get-sick",
+   "text": "get sick.",
+   "ps": "ɡɛt sˈɪk .",
+   "file": "audio/w/get-sick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get solved",
+   "pos": "phr.",
+   "key": "get-solved",
+   "text": "get solved.",
+   "ps": "ɡɛt sˈɑlvd .",
+   "file": "audio/w/get-solved.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get started",
+   "pos": "phr.",
+   "key": "get-started",
+   "text": "get started.",
+   "ps": "ɡɛt stˈɑɹTᵻd .",
+   "file": "audio/w/get-started.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth back",
+   "pos": "phr.",
+   "key": "get-sth-back",
+   "text": "get something back.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ bˈæk .",
+   "file": "audio/w/get-sth-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth. back",
+   "pos": "",
+   "key": "get-sth-back~0def5f5b",
+   "text": "get something back.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ bˈæk .",
+   "file": "audio/w/get-sth-back~0def5f5b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth mixed up",
+   "pos": "phr.",
+   "key": "get-sth-mixed-up",
+   "text": "get something mixed up.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ mˈɪkst ˌʌp .",
+   "file": "audio/w/get-sth-mixed-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth ready",
+   "pos": "phr.",
+   "key": "get-sth-ready",
+   "text": "get something ready.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɛdi .",
+   "file": "audio/w/get-sth-ready.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth right",
+   "pos": "phr.",
+   "key": "get-sth-right",
+   "text": "get something right.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈIt .",
+   "file": "audio/w/get-sth-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth. to do",
+   "pos": "phr.",
+   "key": "get-sth-to-do~9042ac96",
+   "text": "get something to do.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/get-sth-to-do~9042ac96.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sth. wrong",
+   "pos": "phr.",
+   "key": "get-sth-wrong~e997b835",
+   "text": "get something wrong.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
+   "file": "audio/w/get-sth-wrong~e997b835.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get stuck in traffic",
+   "pos": "phr.",
+   "key": "get-stuck-in-traffic",
+   "text": "get stuck in traffic.",
+   "ps": "ɡɛt stˈʌk ɪn tɹˈæfɪk .",
+   "file": "audio/w/get-stuck-in-traffic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get the most out of",
+   "pos": "phr.",
+   "key": "get-the-most-out-of",
+   "text": "get the most out of.",
+   "ps": "ɡɛt ðə mˈOst ˈWt ʌv .",
+   "file": "audio/w/get-the-most-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get the most out of",
+   "pos": "",
+   "key": "get-the-most-out-of",
+   "text": "get the most out of.",
+   "ps": "ɡɛt ðə mˈOst ˈWt ʌv .",
+   "file": "audio/w/get-the-most-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get the word out",
+   "pos": "phr.",
+   "key": "get-the-word-out",
+   "text": "get the word out.",
+   "ps": "ɡɛt ðə wˈɜɹd ˈWt .",
+   "file": "audio/w/get-the-word-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get the word out",
+   "pos": "",
+   "key": "get-the-word-out",
+   "text": "get the word out.",
+   "ps": "ɡɛt ðə wˈɜɹd ˈWt .",
+   "file": "audio/w/get-the-word-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get there",
+   "pos": "phr.",
+   "key": "get-there",
+   "text": "get there.",
+   "ps": "ɡɛt ðˈɛɹ .",
+   "file": "audio/w/get-there.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get things done",
+   "pos": "phr.",
+   "key": "get-things-done",
+   "text": "get things done.",
+   "ps": "ɡɛt θˈɪŋz dˈʌn .",
+   "file": "audio/w/get-things-done.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get through",
+   "pos": "phr.",
+   "key": "get-through",
+   "text": "get through.",
+   "ps": "ɡɛt θɹˈu .",
+   "file": "audio/w/get-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get through",
+   "pos": "",
+   "key": "get-through",
+   "text": "get through.",
+   "ps": "ɡɛt θɹˈu .",
+   "file": "audio/w/get-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... through",
+   "pos": "phr.",
+   "key": "get-through~235afe78",
+   "text": "get something through.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ θɹˈu .",
+   "file": "audio/w/get-through~235afe78.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get tired",
+   "pos": "phr.",
+   "key": "get-tired",
+   "text": "get tired.",
+   "ps": "ɡɛt tˈIəɹd .",
+   "file": "audio/w/get-tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get tired",
+   "pos": "",
+   "key": "get-tired",
+   "text": "get tired.",
+   "ps": "ɡɛt tˈIəɹd .",
+   "file": "audio/w/get-tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get tired of",
+   "pos": "phr.",
+   "key": "get-tired-of",
+   "text": "get tired of.",
+   "ps": "ɡɛt tˈIəɹd ʌv .",
+   "file": "audio/w/get-tired-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to",
+   "pos": "phr.",
+   "key": "get-to",
+   "text": "get to.",
+   "ps": "ɡɛt tu .",
+   "file": "audio/w/get-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to",
+   "pos": "",
+   "key": "get-to",
+   "text": "get to.",
+   "ps": "ɡɛt tu .",
+   "file": "audio/w/get-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to—got to",
+   "pos": "",
+   "key": "get-to-got-to~cc0bb139",
+   "text": "get to—got to.",
+   "ps": "ɡɛt tu — ɡɑt tu .",
+   "file": "audio/w/get-to-got-to~cc0bb139.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to know",
+   "pos": "phr.",
+   "key": "get-to-know",
+   "text": "get to know.",
+   "ps": "ɡɛt tə nˈO .",
+   "file": "audio/w/get-to-know.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to know",
+   "pos": "",
+   "key": "get-to-know",
+   "text": "get to know.",
+   "ps": "ɡɛt tə nˈO .",
+   "file": "audio/w/get-to-know.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to know",
+   "pos": "v. phr.",
+   "key": "get-to-know",
+   "text": "get to know.",
+   "ps": "ɡɛt tə nˈO .",
+   "file": "audio/w/get-to-know.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to one's feet",
+   "pos": "phr.",
+   "key": "get-to-one-s-feet~c38ee32e",
+   "text": "get to one's feet.",
+   "ps": "ɡɛt tə wˈʌnz fˈit .",
+   "file": "audio/w/get-to-one-s-feet~c38ee32e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to one's feet",
+   "pos": "",
+   "key": "get-to-one-s-feet~c38ee32e",
+   "text": "get to one's feet.",
+   "ps": "ɡɛt tə wˈʌnz fˈit .",
+   "file": "audio/w/get-to-one-s-feet~c38ee32e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to work",
+   "pos": "phr.",
+   "key": "get-to-work",
+   "text": "get to work.",
+   "ps": "ɡɛt tə wˈɜɹk .",
+   "file": "audio/w/get-to-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get together",
+   "pos": "phr.",
+   "key": "get-together",
+   "text": "get together.",
+   "ps": "ɡɛt təɡˈɛðəɹ .",
+   "file": "audio/w/get-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get together",
+   "pos": "",
+   "key": "get-together",
+   "text": "get together.",
+   "ps": "ɡɛt təɡˈɛðəɹ .",
+   "file": "audio/w/get-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get trapped",
+   "pos": "phr.",
+   "key": "get-trapped",
+   "text": "get trapped.",
+   "ps": "ɡɛt tɹˈæpt .",
+   "file": "audio/w/get-trapped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get trapped",
+   "pos": "",
+   "key": "get-trapped",
+   "text": "get trapped.",
+   "ps": "ɡɛt tɹˈæpt .",
+   "file": "audio/w/get-trapped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "phr.",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˌʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˌʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "v. phr.",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˌʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up late",
+   "pos": "",
+   "key": "get-up-late",
+   "text": "get up late.",
+   "ps": "ɡɛt ˌʌp lˈAt .",
+   "file": "audio/w/get-up-late.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up late",
+   "pos": "phr.",
+   "key": "get-up-late",
+   "text": "get up late.",
+   "ps": "ɡɛt ˌʌp lˈAt .",
+   "file": "audio/w/get-up-late.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get used to",
+   "pos": "",
+   "key": "get-used-to",
+   "text": "get used to.",
+   "ps": "ɡɛt jˈust tu .",
+   "file": "audio/w/get-used-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get used to",
+   "pos": "phr.",
+   "key": "get-used-to",
+   "text": "get used to.",
+   "ps": "ɡɛt jˈust tu .",
+   "file": "audio/w/get-used-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get used to doing",
+   "pos": "",
+   "key": "get-used-to-doing",
+   "text": "get used to doing.",
+   "ps": "ɡɛt jˈust tə dˈuɪŋ .",
+   "file": "audio/w/get-used-to-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get used to doing sth",
+   "pos": "phr.",
+   "key": "get-used-to-doing-sth",
+   "text": "get used to doing something.",
+   "ps": "ɡɛt jˈust tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-used-to-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get used to doing sth",
+   "pos": "",
+   "key": "get-used-to-doing-sth",
+   "text": "get used to doing something.",
+   "ps": "ɡɛt jˈust tə dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-used-to-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get warm",
+   "pos": "phr.",
+   "key": "get-warm",
+   "text": "get warm.",
+   "ps": "ɡɛt wˈɔɹm .",
+   "file": "audio/w/get-warm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get warm",
+   "pos": "",
+   "key": "get-warm",
+   "text": "get warm.",
+   "ps": "ɡɛt wˈɔɹm .",
+   "file": "audio/w/get-warm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get wet",
+   "pos": "",
+   "key": "get-wet",
+   "text": "get wet.",
+   "ps": "ɡɛt wˈɛt .",
+   "file": "audio/w/get-wet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get worried",
+   "pos": "phr.",
+   "key": "get-worried",
+   "text": "get worried.",
+   "ps": "ɡɛt wˈɜɹid .",
+   "file": "audio/w/get-worried.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get worried about",
+   "pos": "phr.",
+   "key": "get-worried-about",
+   "text": "get worried about.",
+   "ps": "ɡɛt wˈɜɹid əbˈWt .",
+   "file": "audio/w/get-worried-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get worse",
+   "pos": "phr.",
+   "key": "get-worse",
+   "text": "get worse.",
+   "ps": "ɡɛt wˈɜɹs .",
+   "file": "audio/w/get-worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get … wrong",
+   "pos": "phr.",
+   "key": "get-wrong~9ee1808a",
+   "text": "get something wrong.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
+   "file": "audio/w/get-wrong~9ee1808a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get … wrong",
+   "pos": "",
+   "key": "get-wrong~9ee1808a",
+   "text": "get something wrong.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
+   "file": "audio/w/get-wrong~9ee1808a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gets",
+   "pos": "v.",
+   "key": "gets",
+   "text": "gets.",
+   "ps": "ɡˈɛts .",
+   "file": "audio/w/gets.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gets home",
+   "pos": "v. phr.",
+   "key": "gets-home",
+   "text": "gets home.",
+   "ps": "ɡɛts hˈOm .",
+   "file": "audio/w/gets-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gets up",
+   "pos": "v. phr.",
+   "key": "gets-up",
+   "text": "gets up.",
+   "ps": "ɡɛts ˌʌp .",
+   "file": "audio/w/gets-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "getting",
+   "pos": "v.",
+   "key": "getting",
+   "text": "getting.",
+   "ps": "ɡˈɛTɪŋ .",
+   "file": "audio/w/getting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giant",
+   "pos": "adj.",
+   "key": "giant",
+   "text": "giant.",
+   "ps": "ʤˈIənt .",
+   "file": "audio/w/giant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giant panda",
+   "pos": "",
+   "key": "giant-panda",
+   "text": "giant panda.",
+   "ps": "ʤˈIənt pˈændə .",
+   "file": "audio/w/giant-panda.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift",
+   "pos": "n.",
+   "key": "gift",
+   "text": "gift.",
+   "ps": "ɡˈɪft .",
+   "file": "audio/w/gift.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift",
+   "pos": "",
+   "key": "gift",
+   "text": "gift.",
+   "ps": "ɡˈɪft .",
+   "file": "audio/w/gift.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift box",
+   "pos": "",
+   "key": "gift-box",
+   "text": "gift box.",
+   "ps": "ɡˈɪft bˈɑks .",
+   "file": "audio/w/gift-box.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift box",
+   "pos": "phr.",
+   "key": "gift-box",
+   "text": "gift box.",
+   "ps": "ɡˈɪft bˈɑks .",
+   "file": "audio/w/gift-box.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift shop",
+   "pos": "phr.",
+   "key": "gift-shop",
+   "text": "gift shop.",
+   "ps": "ɡˈɪft ʃˈɑp .",
+   "file": "audio/w/gift-shop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gifted",
+   "pos": "adj.",
+   "key": "gifted",
+   "text": "gifted.",
+   "ps": "ɡˈɪftᵻd .",
+   "file": "audio/w/gifted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gifted",
+   "pos": "",
+   "key": "gifted",
+   "text": "gifted.",
+   "ps": "ɡˈɪftᵻd .",
+   "file": "audio/w/gifted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gifts",
+   "pos": "n.",
+   "key": "gifts",
+   "text": "gifts.",
+   "ps": "ɡˈɪfts .",
+   "file": "audio/w/gifts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ginger",
+   "pos": "n.",
+   "key": "ginger",
+   "text": "ginger.",
+   "ps": "ʤˈɪnʤəɹ .",
+   "file": "audio/w/ginger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giraffe",
+   "pos": "",
+   "key": "giraffe",
+   "text": "giraffe.",
+   "ps": "ʤəɹˈæf .",
+   "file": "audio/w/giraffe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giraffe",
+   "pos": "n.",
+   "key": "giraffe",
+   "text": "giraffe.",
+   "ps": "ʤəɹˈæf .",
+   "file": "audio/w/giraffe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "girls",
+   "pos": "n.",
+   "key": "girls",
+   "text": "girls.",
+   "ps": "ɡˈɜɹlz .",
+   "file": "audio/w/girls.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give",
+   "pos": "v.",
+   "key": "give",
+   "text": "give.",
+   "ps": "ɡˈɪv .",
+   "file": "audio/w/give.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a concert",
+   "pos": "phr.",
+   "key": "give-a-concert",
+   "text": "give a concert.",
+   "ps": "ɡˈɪv ɐ kˈɑnsəɹt .",
+   "file": "audio/w/give-a-concert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a concert",
+   "pos": "",
+   "key": "give-a-concert",
+   "text": "give a concert.",
+   "ps": "ɡˈɪv ɐ kˈɑnsəɹt .",
+   "file": "audio/w/give-a-concert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a lecture on ...",
+   "pos": "phr.",
+   "key": "give-a-lecture-on~9dbde940",
+   "text": "give a lecture on.",
+   "ps": "ɡˈɪv ɐ lˈɛkʧəɹ ˌɔn .",
+   "file": "audio/w/give-a-lecture-on~9dbde940.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a lecture on",
+   "pos": "",
+   "key": "give-a-lecture-on",
+   "text": "give a lecture on.",
+   "ps": "ɡˈɪv ɐ lˈɛkʧəɹ ˌɔn .",
+   "file": "audio/w/give-a-lecture-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a lesson",
+   "pos": "phr.",
+   "key": "give-a-lesson",
+   "text": "give a lesson.",
+   "ps": "ɡˈɪv ɐ lˈɛsən .",
+   "file": "audio/w/give-a-lesson.opus"
+  }
+ ]
+}
