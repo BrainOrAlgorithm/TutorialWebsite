@@ -1,0 +1,89 @@
+{
+ "id": "R2-025",
+ "unknown": [
+  "Hodgson=hˈɑʤsən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "busier",
+   "pos": "adj.",
+   "key": "busier",
+   "text": "busier.",
+   "ps": "bˈɪziəɹ .",
+   "file": "audio/w/busier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a lantern",
+   "pos": "",
+   "key": "make-a-lantern",
+   "text": "make a lantern.",
+   "ps": "mˌAk ɐ lˈæntəɹn .",
+   "file": "audio/w/make-a-lantern.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
+   "key": "23b1daf4",
+   "text": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
+   "file": "audio/s/R2-025/23b1daf4.opus",
+   "ps": "ˌɔn ði ˌIsˌiˈAʧ tɹˈAn , ɡulˈɑjiəɹ , dɹˈɛst ɪn tɹədˈɪʃᵊnəl klˈOðz , sˈæŋ fˈOk sˈɔŋz ænd hɪz pˈɑɹtnəɹ plˈAd ði ˌɔɹOʧˈɛn ʤˈɔ hˈɑɹp , ɐ mjˈuzəkᵊl ˈɪnstɹəmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A LITTLE PRINCESS Writer: Frances Hodgson Burnett",
+   "key": "4743c270",
+   "text": "A LITTLE PRINCESS. Writer: Frances Hodgson Burnett.",
+   "file": "audio/s/R2-025/4743c270.opus",
+   "ps": "ɐ lˈɪTᵊl pɹˈɪnsɛs . ɹˈITəɹ : fɹˈænsɪs hˈɑʤsən bəɹnˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
+   "key": "5f4a8e51",
+   "text": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
+   "file": "audio/s/R2-025/5f4a8e51.opus",
+   "ps": "pɹəfˈɛsəɹ ʃjˈW fˈɑŋ fɹʌm bˌAʤˈɪŋ nˈɔɹmᵊl jˌunəvˈɜɹsəTi ʃˈɛɹz ɡulˈɑjiəɹz əpˈɪnjᵊn ˌɔn ðə nˈu jˈus ʌv ˌIsˌiˈAʧ tɹˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What a brave girl!",
+   "key": "8b553d0f",
+   "text": "What a brave girl!",
+   "file": "audio/s/R2-025/8b553d0f.opus",
+   "ps": "wˌʌt ɐ bɹˈAv ɡˈɜɹl !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hmm, maybe I should take my mom on the next field trip.",
+   "key": "b00bf997",
+   "text": "Hmm, maybe I should take my mom on the next field trip.",
+   "file": "audio/s/R2-025/b00bf997.opus",
+   "ps": "hmm , mˈAbi ˌI ʃˌʊd tˈAk mI mˈɑm ˌɔn ðə nˈɛkst fˈild tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Yes!",
+   "key": "d95e1450",
+   "text": "A: Yes!",
+   "file": "audio/s/R2-025/d95e1450.opus",
+   "ps": "ˈA : jˈɛs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They don't eat at all.",
+   "key": "f69716e3",
+   "text": "They don't eat at all.",
+   "file": "audio/s/R2-025/f69716e3.opus",
+   "ps": "ðˌA dˈOnt ˈit æt ˈɔl ."
+  }
+ ]
+}
