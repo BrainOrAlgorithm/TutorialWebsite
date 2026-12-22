@@ -1,0 +1,2157 @@
+{
+ "id": "W-023",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "feelings",
+   "pos": "n.",
+   "key": "feelings",
+   "text": "feelings.",
+   "ps": "fˈilɪŋz .",
+   "file": "audio/w/feelings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feels",
+   "pos": "v.",
+   "key": "feels",
+   "text": "feels.",
+   "ps": "fˈilz .",
+   "file": "audio/w/feels.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feet",
+   "pos": "n.",
+   "key": "feet",
+   "text": "feet.",
+   "ps": "fˈit .",
+   "file": "audio/w/feet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fell",
+   "pos": "v.",
+   "key": "fell",
+   "text": "fell.",
+   "ps": "fˈɛl .",
+   "file": "audio/w/fell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fellow",
+   "pos": "adj.",
+   "key": "fellow",
+   "text": "fellow.",
+   "ps": "fˈɛlO .",
+   "file": "audio/w/fellow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "felt",
+   "pos": "v.",
+   "key": "felt",
+   "text": "felt.",
+   "ps": "fˈɛlt .",
+   "file": "audio/w/felt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "female",
+   "pos": "adj.",
+   "key": "female",
+   "text": "female.",
+   "ps": "fˈimˌAl .",
+   "file": "audio/w/female.opus"
+  },
+  {
+   "kind": "w",
+   "w": "female",
+   "pos": "",
+   "key": "female",
+   "text": "female.",
+   "ps": "fˈimˌAl .",
+   "file": "audio/w/female.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feminine",
+   "pos": "adj.",
+   "key": "feminine",
+   "text": "feminine.",
+   "ps": "fˈɛmənən .",
+   "file": "audio/w/feminine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fence",
+   "pos": "n.",
+   "key": "fence",
+   "text": "fence.",
+   "ps": "fˈɛns .",
+   "file": "audio/w/fence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fence",
+   "pos": "",
+   "key": "fence",
+   "text": "fence.",
+   "ps": "fˈɛns .",
+   "file": "audio/w/fence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ferry",
+   "pos": "n.",
+   "key": "ferry",
+   "text": "ferry.",
+   "ps": "fˈɛɹi .",
+   "file": "audio/w/ferry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ferry",
+   "pos": "",
+   "key": "ferry",
+   "text": "ferry.",
+   "ps": "fˈɛɹi .",
+   "file": "audio/w/ferry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "festival",
+   "pos": "n.",
+   "key": "festival",
+   "text": "festival.",
+   "ps": "fˈɛstəvᵊl .",
+   "file": "audio/w/festival.opus"
+  },
+  {
+   "kind": "w",
+   "w": "festival",
+   "pos": "",
+   "key": "festival",
+   "text": "festival.",
+   "ps": "fˈɛstəvᵊl .",
+   "file": "audio/w/festival.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fever",
+   "pos": "",
+   "key": "fever",
+   "text": "fever.",
+   "ps": "fˈivəɹ .",
+   "file": "audio/w/fever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fever",
+   "pos": "n.",
+   "key": "fever",
+   "text": "fever.",
+   "ps": "fˈivəɹ .",
+   "file": "audio/w/fever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "few",
+   "pos": "adj.",
+   "key": "few",
+   "text": "few.",
+   "ps": "fjˈu .",
+   "file": "audio/w/few.opus"
+  },
+  {
+   "kind": "w",
+   "w": "few",
+   "pos": "pron.",
+   "key": "few",
+   "text": "few.",
+   "ps": "fjˈu .",
+   "file": "audio/w/few.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fewer",
+   "pos": "adj.",
+   "key": "fewer",
+   "text": "fewer.",
+   "ps": "fjˈuəɹ .",
+   "file": "audio/w/fewer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fewer / less",
+   "pos": "",
+   "key": "fewer-less~7d43cd64",
+   "text": "fewer or less.",
+   "ps": "fjˈuəɹ ɔɹ lˈɛs .",
+   "file": "audio/w/fewer-less~7d43cd64.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fewer / less",
+   "pos": "adj.",
+   "key": "fewer-less~7d43cd64",
+   "text": "fewer or less.",
+   "ps": "fjˈuəɹ ɔɹ lˈɛs .",
+   "file": "audio/w/fewer-less~7d43cd64.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fiction",
+   "pos": "n.",
+   "key": "fiction",
+   "text": "fiction.",
+   "ps": "fˈɪkʃən .",
+   "file": "audio/w/fiction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fiction",
+   "pos": "",
+   "key": "fiction",
+   "text": "fiction.",
+   "ps": "fˈɪkʃən .",
+   "file": "audio/w/fiction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fictions",
+   "pos": "n.",
+   "key": "fictions",
+   "text": "fictions.",
+   "ps": "fˈɪkʃənz .",
+   "file": "audio/w/fictions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "field",
+   "pos": "n.",
+   "key": "field",
+   "text": "field.",
+   "ps": "fˈild .",
+   "file": "audio/w/field.opus"
+  },
+  {
+   "kind": "w",
+   "w": "field trip",
+   "pos": "phr.",
+   "key": "field-trip",
+   "text": "field trip.",
+   "ps": "fˈild tɹˈɪp .",
+   "file": "audio/w/field-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "field trip",
+   "pos": "",
+   "key": "field-trip",
+   "text": "field trip.",
+   "ps": "fˈild tɹˈɪp .",
+   "file": "audio/w/field-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fields",
+   "pos": "n.",
+   "key": "fields",
+   "text": "fields.",
+   "ps": "fˈildz .",
+   "file": "audio/w/fields.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fifteen",
+   "pos": "num.",
+   "key": "fifteen",
+   "text": "fifteen.",
+   "ps": "fˌɪftˈin .",
+   "file": "audio/w/fifteen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fifth",
+   "pos": "",
+   "key": "fifth",
+   "text": "fifth.",
+   "ps": "fˈɪfθ .",
+   "file": "audio/w/fifth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fifth",
+   "pos": "num.",
+   "key": "fifth",
+   "text": "fifth.",
+   "ps": "fˈɪfθ .",
+   "file": "audio/w/fifth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight",
+   "pos": "v.",
+   "key": "fight",
+   "text": "fight.",
+   "ps": "fˈIt .",
+   "file": "audio/w/fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight",
+   "pos": "n.",
+   "key": "fight",
+   "text": "fight.",
+   "ps": "fˈIt .",
+   "file": "audio/w/fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight against",
+   "pos": "phr.",
+   "key": "fight-against",
+   "text": "fight against.",
+   "ps": "fˈIt əɡˈɛnst .",
+   "file": "audio/w/fight-against.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight back",
+   "pos": "",
+   "key": "fight-back",
+   "text": "fight back.",
+   "ps": "fˈIt bˈæk .",
+   "file": "audio/w/fight-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight fires",
+   "pos": "phr.",
+   "key": "fight-fires",
+   "text": "fight fires.",
+   "ps": "fˈIt fˈIəɹz .",
+   "file": "audio/w/fight-fires.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight for",
+   "pos": "phr.",
+   "key": "fight-for",
+   "text": "fight for.",
+   "ps": "fˈIt fɔɹ .",
+   "file": "audio/w/fight-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight for",
+   "pos": "",
+   "key": "fight-for",
+   "text": "fight for.",
+   "ps": "fˈIt fɔɹ .",
+   "file": "audio/w/fight-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight to the end",
+   "pos": "phr.",
+   "key": "fight-to-the-end",
+   "text": "fight to the end.",
+   "ps": "fˈIt tə ði ˈɛnd .",
+   "file": "audio/w/fight-to-the-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight to the end",
+   "pos": "",
+   "key": "fight-to-the-end",
+   "text": "fight to the end.",
+   "ps": "fˈIt tə ði ˈɛnd .",
+   "file": "audio/w/fight-to-the-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight with",
+   "pos": "phr.",
+   "key": "fight-with",
+   "text": "fight with.",
+   "ps": "fˈIt wɪð .",
+   "file": "audio/w/fight-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fighting with",
+   "pos": "v. phr.",
+   "key": "fighting-with",
+   "text": "fighting with.",
+   "ps": "fˈITɪŋ wɪð .",
+   "file": "audio/w/fighting-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure",
+   "pos": "n.",
+   "key": "figure",
+   "text": "figure.",
+   "ps": "fˈɪɡjəɹ .",
+   "file": "audio/w/figure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure",
+   "pos": "",
+   "key": "figure",
+   "text": "figure.",
+   "ps": "fˈɪɡjəɹ .",
+   "file": "audio/w/figure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure out",
+   "pos": "phr.",
+   "key": "figure-out",
+   "text": "figure out.",
+   "ps": "fˈɪɡjəɹ ˈWt .",
+   "file": "audio/w/figure-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure out",
+   "pos": "",
+   "key": "figure-out",
+   "text": "figure out.",
+   "ps": "fˈɪɡjəɹ ˈWt .",
+   "file": "audio/w/figure-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure skating",
+   "pos": "",
+   "key": "figure-skating",
+   "text": "figure skating.",
+   "ps": "fˈɪɡjəɹ skˈATɪŋ .",
+   "file": "audio/w/figure-skating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure skating",
+   "pos": "phr.",
+   "key": "figure-skating",
+   "text": "figure skating.",
+   "ps": "fˈɪɡjəɹ skˈATɪŋ .",
+   "file": "audio/w/figure-skating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filament",
+   "pos": "n.",
+   "key": "filament",
+   "text": "filament.",
+   "ps": "fˈɪləmənt .",
+   "file": "audio/w/filament.opus"
+  },
+  {
+   "kind": "w",
+   "w": "file",
+   "pos": "n.",
+   "key": "file",
+   "text": "file.",
+   "ps": "fˈIl .",
+   "file": "audio/w/file.opus"
+  },
+  {
+   "kind": "w",
+   "w": "file",
+   "pos": "",
+   "key": "file",
+   "text": "file.",
+   "ps": "fˈIl .",
+   "file": "audio/w/file.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill",
+   "pos": "v.",
+   "key": "fill",
+   "text": "fill.",
+   "ps": "fˈɪl .",
+   "file": "audio/w/fill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill in",
+   "pos": "phr.",
+   "key": "fill-in",
+   "text": "fill in.",
+   "ps": "fˈɪl ˈɪn .",
+   "file": "audio/w/fill-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill in",
+   "pos": "",
+   "key": "fill-in",
+   "text": "fill in.",
+   "ps": "fˈɪl ˈɪn .",
+   "file": "audio/w/fill-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill in a form",
+   "pos": "",
+   "key": "fill-in-a-form",
+   "text": "fill in a form.",
+   "ps": "fˈɪl ɪn ɐ fˈɔɹm .",
+   "file": "audio/w/fill-in-a-form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill in the form",
+   "pos": "",
+   "key": "fill-in-the-form",
+   "text": "fill in the form.",
+   "ps": "fˈɪl ɪn ðə fˈɔɹm .",
+   "file": "audio/w/fill-in-the-form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill sb. with sth.",
+   "pos": "phr.",
+   "key": "fill-sb-with-sth~b8f0ac30",
+   "text": "fill somebody with something.",
+   "ps": "fˈɪl sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/fill-sb-with-sth~b8f0ac30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill sb. with sth.",
+   "pos": "",
+   "key": "fill-sb-with-sth~b8f0ac30",
+   "text": "fill somebody with something.",
+   "ps": "fˈɪl sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/fill-sb-with-sth~b8f0ac30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill up",
+   "pos": "phr.",
+   "key": "fill-up",
+   "text": "fill up.",
+   "ps": "fˈɪl ˌʌp .",
+   "file": "audio/w/fill-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill up",
+   "pos": "",
+   "key": "fill-up",
+   "text": "fill up.",
+   "ps": "fˈɪl ˌʌp .",
+   "file": "audio/w/fill-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill weight",
+   "pos": "",
+   "key": "fill-weight",
+   "text": "fill weight.",
+   "ps": "fˈɪl wˈAt .",
+   "file": "audio/w/fill-weight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill with",
+   "pos": "phr.",
+   "key": "fill-with",
+   "text": "fill with.",
+   "ps": "fˈɪl wɪð .",
+   "file": "audio/w/fill-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill ... with ...",
+   "pos": "phr.",
+   "key": "fill-with~0c5a02c0",
+   "text": "fill something with something.",
+   "ps": "fˈɪl sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/fill-with~0c5a02c0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill ... with ...",
+   "pos": "",
+   "key": "fill-with~0c5a02c0",
+   "text": "fill something with something.",
+   "ps": "fˈɪl sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/fill-with~0c5a02c0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filled",
+   "pos": "v.",
+   "key": "filled",
+   "text": "filled.",
+   "ps": "fˈɪld .",
+   "file": "audio/w/filled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filling",
+   "pos": "adj.",
+   "key": "filling",
+   "text": "filling.",
+   "ps": "fˈɪlɪŋ .",
+   "file": "audio/w/filling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filling",
+   "pos": "n.",
+   "key": "filling",
+   "text": "filling.",
+   "ps": "fˈɪlɪŋ .",
+   "file": "audio/w/filling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filling",
+   "pos": "",
+   "key": "filling",
+   "text": "filling.",
+   "ps": "fˈɪlɪŋ .",
+   "file": "audio/w/filling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "film",
+   "pos": "n.",
+   "key": "film",
+   "text": "film.",
+   "ps": "fˈɪlm .",
+   "file": "audio/w/film.opus"
+  },
+  {
+   "kind": "w",
+   "w": "film",
+   "pos": "",
+   "key": "film",
+   "text": "film.",
+   "ps": "fˈɪlm .",
+   "file": "audio/w/film.opus"
+  },
+  {
+   "kind": "w",
+   "w": "film",
+   "pos": "v.",
+   "key": "film",
+   "text": "film.",
+   "ps": "fˈɪlm .",
+   "file": "audio/w/film.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filming location",
+   "pos": "phr.",
+   "key": "filming-location",
+   "text": "filming location.",
+   "ps": "fˈɪlmɪŋ lOkˈAʃən .",
+   "file": "audio/w/filming-location.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filming location",
+   "pos": "",
+   "key": "filming-location",
+   "text": "filming location.",
+   "ps": "fˈɪlmɪŋ lOkˈAʃən .",
+   "file": "audio/w/filming-location.opus"
+  },
+  {
+   "kind": "w",
+   "w": "films",
+   "pos": "n.",
+   "key": "films",
+   "text": "films.",
+   "ps": "fˈɪlmz .",
+   "file": "audio/w/films.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filter",
+   "pos": "n.",
+   "key": "filter",
+   "text": "filter.",
+   "ps": "fˈɪltəɹ .",
+   "file": "audio/w/filter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filter",
+   "pos": "",
+   "key": "filter",
+   "text": "filter.",
+   "ps": "fˈɪltəɹ .",
+   "file": "audio/w/filter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "final",
+   "pos": "n.",
+   "key": "final",
+   "text": "final.",
+   "ps": "fˈInᵊl .",
+   "file": "audio/w/final.opus"
+  },
+  {
+   "kind": "w",
+   "w": "final",
+   "pos": "",
+   "key": "final",
+   "text": "final.",
+   "ps": "fˈInᵊl .",
+   "file": "audio/w/final.opus"
+  },
+  {
+   "kind": "w",
+   "w": "final",
+   "pos": "adj.",
+   "key": "final",
+   "text": "final.",
+   "ps": "fˈInᵊl .",
+   "file": "audio/w/final.opus"
+  },
+  {
+   "kind": "w",
+   "w": "final exam",
+   "pos": "phr.",
+   "key": "final-exam",
+   "text": "final exam.",
+   "ps": "fˈInᵊl ɪɡzˈæm .",
+   "file": "audio/w/final-exam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "adv.",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "financial",
+   "pos": "adj.",
+   "key": "financial",
+   "text": "financial.",
+   "ps": "fənˈænʃᵊl .",
+   "file": "audio/w/financial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "financial",
+   "pos": "",
+   "key": "financial",
+   "text": "financial.",
+   "ps": "fənˈænʃᵊl .",
+   "file": "audio/w/financial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find",
+   "pos": "v.",
+   "key": "find",
+   "text": "find.",
+   "ps": "fˈInd .",
+   "file": "audio/w/find.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find",
+   "pos": "",
+   "key": "find",
+   "text": "find.",
+   "ps": "fˈInd .",
+   "file": "audio/w/find.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Find … and you will …",
+   "pos": "phr.",
+   "key": "find-and-you-will~071419c0",
+   "text": "Find something and you will something.",
+   "ps": "fˈInd sˈʌmθˌɪŋ ænd ju wɪl sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-and-you-will~071419c0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find fun in doing sth",
+   "pos": "phr.",
+   "key": "find-fun-in-doing-sth",
+   "text": "find fun in doing something.",
+   "ps": "fˈInd fˈʌn ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-fun-in-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find fun in doing sth",
+   "pos": "",
+   "key": "find-fun-in-doing-sth",
+   "text": "find fun in doing something.",
+   "ps": "fˈInd fˈʌn ɪn dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-fun-in-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find … hard",
+   "pos": "",
+   "key": "find-hard~f13771b3",
+   "text": "find something hard.",
+   "ps": "fˈInd sˈʌmθˌɪŋ hˈɑɹd .",
+   "file": "audio/w/find-hard~f13771b3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it + adj.",
+   "pos": "phr.",
+   "key": "find-it-adj~b676f55b",
+   "text": "find it.",
+   "ps": "fˈInd ɪt .",
+   "file": "audio/w/find-it-adj~b676f55b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it + adj. + to do",
+   "pos": "phr.",
+   "key": "find-it-adj-to-do~311c59ec",
+   "text": "find it, adjective, to do.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu .",
+   "file": "audio/w/find-it-adj-to-do~311c59ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it + adj. + to do sth",
+   "pos": "phr.",
+   "key": "find-it-adj-to-do-sth~22e20ea1",
+   "text": "find it, adjective, to do something.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-it-adj-to-do-sth~22e20ea1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it + adj. + to do sth.",
+   "pos": "phr.",
+   "key": "find-it-adj-to-do-sth~78dceb1d",
+   "text": "find it, adjective, to do something.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-it-adj-to-do-sth~78dceb1d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it difficult to do sth",
+   "pos": "phr.",
+   "key": "find-it-difficult-to-do-sth",
+   "text": "find it difficult to do something.",
+   "ps": "fˈInd ɪt dˈɪfəkəlt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-it-difficult-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it hard for sb to do sth",
+   "pos": "phr.",
+   "key": "find-it-hard-for-sb-to-do-sth",
+   "text": "find it hard for somebody to do something.",
+   "ps": "fˈInd ɪt hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-it-hard-for-sb-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find it hard to do sth",
+   "pos": "phr.",
+   "key": "find-it-hard-to-do-sth",
+   "text": "find it hard to do something.",
+   "ps": "fˈInd ɪt hˈɑɹd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-it-hard-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find meaning in",
+   "pos": "phr.",
+   "key": "find-meaning-in",
+   "text": "find meaning in.",
+   "ps": "fˈInd mˈinɪŋ ˈɪn .",
+   "file": "audio/w/find-meaning-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find + n. + adj.",
+   "pos": "phr.",
+   "key": "find-n-adj~195b984d",
+   "text": "find, noun, adjective.",
+   "ps": "fˈInd , nˈWn , ˈæʤəktɪv .",
+   "file": "audio/w/find-n-adj~195b984d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find new life",
+   "pos": "phr.",
+   "key": "find-new-life",
+   "text": "find new life.",
+   "ps": "fˈInd nˈu lˈIf .",
+   "file": "audio/w/find-new-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's place",
+   "pos": "phr.",
+   "key": "find-one-s-place~7ff69bb3",
+   "text": "find one's place.",
+   "ps": "fˈInd wˈʌnz plˈAs .",
+   "file": "audio/w/find-one-s-place~7ff69bb3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's place",
+   "pos": "",
+   "key": "find-one-s-place~7ff69bb3",
+   "text": "find one's place.",
+   "ps": "fˈInd wˈʌnz plˈAs .",
+   "file": "audio/w/find-one-s-place~7ff69bb3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's way",
+   "pos": "phr.",
+   "key": "find-one-s-way~d5478bbf",
+   "text": "find one's way.",
+   "ps": "fˈInd wˈʌnz wˈA .",
+   "file": "audio/w/find-one-s-way~d5478bbf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's way around",
+   "pos": "phr.",
+   "key": "find-one-s-way-around~36ad1f14",
+   "text": "find one's way around.",
+   "ps": "fˈInd wˈʌnz wˈA əɹˈWnd .",
+   "file": "audio/w/find-one-s-way-around~36ad1f14.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's way around",
+   "pos": "",
+   "key": "find-one-s-way-around~36ad1f14",
+   "text": "find one's way around.",
+   "ps": "fˈInd wˈʌnz wˈA əɹˈWnd .",
+   "file": "audio/w/find-one-s-way-around~36ad1f14.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's way back",
+   "pos": "phr.",
+   "key": "find-one-s-way-back~3d4d521a",
+   "text": "find one's way back.",
+   "ps": "fˈInd wˈʌnz wˈA bˈæk .",
+   "file": "audio/w/find-one-s-way-back~3d4d521a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find one's way out",
+   "pos": "phr.",
+   "key": "find-one-s-way-out~86bf1e47",
+   "text": "find one's way out.",
+   "ps": "fˈInd wˈʌnz wˈA ˈWt .",
+   "file": "audio/w/find-one-s-way-out~86bf1e47.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself",
+   "pos": "phr.",
+   "key": "find-oneself",
+   "text": "find oneself.",
+   "ps": "fˈInd wˌʌnsˈɛlf .",
+   "file": "audio/w/find-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself +",
+   "pos": "adj.",
+   "key": "find-oneself~79e57081",
+   "text": "find oneself.",
+   "ps": "fˈInd wˌʌnsˈɛlf .",
+   "file": "audio/w/find-oneself~79e57081.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself + adj.",
+   "pos": "phr.",
+   "key": "find-oneself-adj~8c31bd0e",
+   "text": "find oneself.",
+   "ps": "fˈInd wˌʌnsˈɛlf .",
+   "file": "audio/w/find-oneself-adj~8c31bd0e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself doing",
+   "pos": "",
+   "key": "find-oneself-doing",
+   "text": "find oneself doing.",
+   "ps": "fˈInd wˌʌnsˈɛlf dˈuɪŋ .",
+   "file": "audio/w/find-oneself-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself doing",
+   "pos": "phr.",
+   "key": "find-oneself-doing",
+   "text": "find oneself doing.",
+   "ps": "fˈInd wˌʌnsˈɛlf dˈuɪŋ .",
+   "file": "audio/w/find-oneself-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find oneself doing sth",
+   "pos": "phr.",
+   "key": "find-oneself-doing-sth",
+   "text": "find oneself doing something.",
+   "ps": "fˈInd wˌʌnsˈɛlf dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-oneself-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find out",
+   "pos": "phr.",
+   "key": "find-out",
+   "text": "find out.",
+   "ps": "fˈInd ˈWt .",
+   "file": "audio/w/find-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find out",
+   "pos": "",
+   "key": "find-out",
+   "text": "find out.",
+   "ps": "fˈInd ˈWt .",
+   "file": "audio/w/find-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find out",
+   "pos": "v. phr.",
+   "key": "find-out",
+   "text": "find out.",
+   "ps": "fˈInd ˈWt .",
+   "file": "audio/w/find-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sb. doing sth.",
+   "pos": "phr.",
+   "key": "find-sb-doing-sth~d2fd9b79",
+   "text": "find somebody doing something.",
+   "ps": "fˈInd sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-sb-doing-sth~d2fd9b79.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sb doing sth",
+   "pos": "phr.",
+   "key": "find-sb-doing-sth",
+   "text": "find somebody doing something.",
+   "ps": "fˈInd sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-sb-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sb sth",
+   "pos": "phr.",
+   "key": "find-sb-sth",
+   "text": "find somebody something.",
+   "ps": "fˈInd sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-sb-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sth. + 形容词",
+   "pos": "phr.",
+   "key": "find-sth~470bfa60",
+   "text": "find something, adjective.",
+   "ps": "fˈInd sˈʌmθˌɪŋ , ˈæʤəktɪv .",
+   "file": "audio/w/find-sth~470bfa60.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sth. + adj.",
+   "pos": "phr.",
+   "key": "find-sth-adj~acecf767",
+   "text": "find something.",
+   "ps": "fˈInd sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-sth-adj~acecf767.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find sth. difficult",
+   "pos": "",
+   "key": "find-sth-difficult~a8b69829",
+   "text": "find something difficult.",
+   "ps": "fˈInd sˈʌmθˌɪŋ dˈɪfəkəlt .",
+   "file": "audio/w/find-sth-difficult~a8b69829.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find the way",
+   "pos": "phr.",
+   "key": "find-the-way",
+   "text": "find the way.",
+   "ps": "fˈInd ðə wˈA .",
+   "file": "audio/w/find-the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find time to do sth",
+   "pos": "phr.",
+   "key": "find-time-to-do-sth",
+   "text": "find time to do something.",
+   "ps": "fˈInd tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-time-to-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find time to do sth.",
+   "pos": "",
+   "key": "find-time-to-do-sth~785df802",
+   "text": "find time to do something.",
+   "ps": "fˈInd tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/find-time-to-do-sth~785df802.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finding",
+   "pos": "n.",
+   "key": "finding",
+   "text": "finding.",
+   "ps": "fˈIndɪŋ .",
+   "file": "audio/w/finding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finding",
+   "pos": "",
+   "key": "finding",
+   "text": "finding.",
+   "ps": "fˈIndɪŋ .",
+   "file": "audio/w/finding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finds",
+   "pos": "v.",
+   "key": "finds",
+   "text": "finds.",
+   "ps": "fˈIndz .",
+   "file": "audio/w/finds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fine",
+   "pos": "adj.",
+   "key": "fine",
+   "text": "fine.",
+   "ps": "fˈIn .",
+   "file": "audio/w/fine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fine",
+   "pos": "n.",
+   "key": "fine",
+   "text": "fine.",
+   "ps": "fˈIn .",
+   "file": "audio/w/fine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fine",
+   "pos": "",
+   "key": "fine",
+   "text": "fine.",
+   "ps": "fˈIn .",
+   "file": "audio/w/fine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fine art",
+   "pos": "n.",
+   "key": "fine-art",
+   "text": "fine art.",
+   "ps": "fˈIn ˈɑɹt .",
+   "file": "audio/w/fine-art.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fine line",
+   "pos": "phr.",
+   "key": "fine-line",
+   "text": "fine line.",
+   "ps": "fˈIn lˈIn .",
+   "file": "audio/w/fine-line.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finger",
+   "pos": "n.",
+   "key": "finger",
+   "text": "finger.",
+   "ps": "fˈɪŋɡəɹ .",
+   "file": "audio/w/finger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fingerprint",
+   "pos": "n.",
+   "key": "fingerprint",
+   "text": "fingerprint.",
+   "ps": "fˈɪŋɡəɹpɹˌɪnt .",
+   "file": "audio/w/fingerprint.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fingers",
+   "pos": "n.",
+   "key": "fingers",
+   "text": "fingers.",
+   "ps": "fˈɪŋɡəɹz .",
+   "file": "audio/w/fingers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fingertip",
+   "pos": "n.",
+   "key": "fingertip",
+   "text": "fingertip.",
+   "ps": "fˈɪŋɡəɹtˌɪp .",
+   "file": "audio/w/fingertip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fingertip",
+   "pos": "",
+   "key": "fingertip",
+   "text": "fingertip.",
+   "ps": "fˈɪŋɡəɹtˌɪp .",
+   "file": "audio/w/fingertip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish",
+   "pos": "v.",
+   "key": "finish",
+   "text": "finish.",
+   "ps": "fˈɪnəʃ .",
+   "file": "audio/w/finish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish",
+   "pos": "",
+   "key": "finish",
+   "text": "finish.",
+   "ps": "fˈɪnəʃ .",
+   "file": "audio/w/finish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish doing",
+   "pos": "",
+   "key": "finish-doing",
+   "text": "finish doing.",
+   "ps": "fˈɪnəʃ dˈuɪŋ .",
+   "file": "audio/w/finish-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish doing",
+   "pos": "phr.",
+   "key": "finish-doing",
+   "text": "finish doing.",
+   "ps": "fˈɪnəʃ dˈuɪŋ .",
+   "file": "audio/w/finish-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish doing sth",
+   "pos": "phr.",
+   "key": "finish-doing-sth",
+   "text": "finish doing something.",
+   "ps": "fˈɪnəʃ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/finish-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish doing sth.",
+   "pos": "phr.",
+   "key": "finish-doing-sth~f420deba",
+   "text": "finish doing something.",
+   "ps": "fˈɪnəʃ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/finish-doing-sth~f420deba.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish doing sth",
+   "pos": "",
+   "key": "finish-doing-sth",
+   "text": "finish doing something.",
+   "ps": "fˈɪnəʃ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/finish-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish one's homework",
+   "pos": "",
+   "key": "finish-one-s-homework~c1a895fa",
+   "text": "finish one's homework.",
+   "ps": "fˈɪnəʃ wˈʌnz hˈOmwˌɜɹk .",
+   "file": "audio/w/finish-one-s-homework~c1a895fa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish school",
+   "pos": "phr.",
+   "key": "finish-school",
+   "text": "finish school.",
+   "ps": "fˈɪnəʃ skˈul .",
+   "file": "audio/w/finish-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish school",
+   "pos": "",
+   "key": "finish-school",
+   "text": "finish school.",
+   "ps": "fˈɪnəʃ skˈul .",
+   "file": "audio/w/finish-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish the hike",
+   "pos": "phr.",
+   "key": "finish-the-hike",
+   "text": "finish the hike.",
+   "ps": "fˈɪnəʃ ðə hˈIk .",
+   "file": "audio/w/finish-the-hike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finished",
+   "pos": "adj.",
+   "key": "finished",
+   "text": "finished.",
+   "ps": "fˈɪnəʃt .",
+   "file": "audio/w/finished.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finished",
+   "pos": "v.",
+   "key": "finished",
+   "text": "finished.",
+   "ps": "fˈɪnəʃt .",
+   "file": "audio/w/finished.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finishes",
+   "pos": "v.",
+   "key": "finishes",
+   "text": "finishes.",
+   "ps": "fˈɪnəʃᵻz .",
+   "file": "audio/w/finishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finishes",
+   "pos": "",
+   "key": "finishes",
+   "text": "finishes.",
+   "ps": "fˈɪnəʃᵻz .",
+   "file": "audio/w/finishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finishing",
+   "pos": "v.",
+   "key": "finishing",
+   "text": "finishing.",
+   "ps": "fˈɪnɪʃɪŋ .",
+   "file": "audio/w/finishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finishing line",
+   "pos": "phr.",
+   "key": "finishing-line",
+   "text": "finishing line.",
+   "ps": "fˈɪnɪʃɪŋ lˈIn .",
+   "file": "audio/w/finishing-line.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Finland",
+   "pos": "n.",
+   "key": "finland~4fd0e643",
+   "text": "Finland.",
+   "ps": "fˈɪnlənd .",
+   "file": "audio/w/finland~4fd0e643.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire",
+   "pos": "n.",
+   "key": "fire",
+   "text": "fire.",
+   "ps": "fˈIəɹ .",
+   "file": "audio/w/fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire",
+   "pos": "v.",
+   "key": "fire",
+   "text": "fire.",
+   "ps": "fˈIəɹ .",
+   "file": "audio/w/fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire alarm",
+   "pos": "n.",
+   "key": "fire-alarm",
+   "text": "fire alarm.",
+   "ps": "fˈIəɹ əlˈɑɹm .",
+   "file": "audio/w/fire-alarm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire company",
+   "pos": "phr.",
+   "key": "fire-company",
+   "text": "fire company.",
+   "ps": "fˈIəɹ kˈʌmpᵊni .",
+   "file": "audio/w/fire-company.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire pit",
+   "pos": "phr.",
+   "key": "fire-pit",
+   "text": "fire pit.",
+   "ps": "fˈIəɹ pˈɪt .",
+   "file": "audio/w/fire-pit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire station",
+   "pos": "n.",
+   "key": "fire-station",
+   "text": "fire station.",
+   "ps": "fˈIəɹ stˈAʃən .",
+   "file": "audio/w/fire-station.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firebreak",
+   "pos": "n.",
+   "key": "firebreak",
+   "text": "firebreak.",
+   "ps": "fˈIəɹbɹˌAk .",
+   "file": "audio/w/firebreak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firebreak",
+   "pos": "",
+   "key": "firebreak",
+   "text": "firebreak.",
+   "ps": "fˈIəɹbɹˌAk .",
+   "file": "audio/w/firebreak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firecracker",
+   "pos": "n.",
+   "key": "firecracker",
+   "text": "firecracker.",
+   "ps": "fˈIəɹkɹˌækəɹ .",
+   "file": "audio/w/firecracker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firefighter",
+   "pos": "",
+   "key": "firefighter",
+   "text": "firefighter.",
+   "ps": "fˈIəɹfˌITəɹ .",
+   "file": "audio/w/firefighter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firefighter",
+   "pos": "n.",
+   "key": "firefighter",
+   "text": "firefighter.",
+   "ps": "fˈIəɹfˌITəɹ .",
+   "file": "audio/w/firefighter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firefly",
+   "pos": "n.",
+   "key": "firefly",
+   "text": "firefly.",
+   "ps": "fˈIəɹflˌI .",
+   "file": "audio/w/firefly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firefly",
+   "pos": "",
+   "key": "firefly",
+   "text": "firefly.",
+   "ps": "fˈIəɹflˌI .",
+   "file": "audio/w/firefly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fireman",
+   "pos": "n.",
+   "key": "fireman",
+   "text": "fireman.",
+   "ps": "fˈIəɹmən .",
+   "file": "audio/w/fireman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firewood",
+   "pos": "n.",
+   "key": "firewood",
+   "text": "firewood.",
+   "ps": "fˈIəɹwˌʊd .",
+   "file": "audio/w/firewood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firewood",
+   "pos": "",
+   "key": "firewood",
+   "text": "firewood.",
+   "ps": "fˈIəɹwˌʊd .",
+   "file": "audio/w/firewood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firework",
+   "pos": "n.",
+   "key": "firework",
+   "text": "firework.",
+   "ps": "fˈIəɹwˌɜɹk .",
+   "file": "audio/w/firework.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firework",
+   "pos": "",
+   "key": "firework",
+   "text": "firework.",
+   "ps": "fˈIəɹwˌɜɹk .",
+   "file": "audio/w/firework.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firm",
+   "pos": "adj.",
+   "key": "firm",
+   "text": "firm.",
+   "ps": "fˈɜɹm .",
+   "file": "audio/w/firm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firm",
+   "pos": "",
+   "key": "firm",
+   "text": "firm.",
+   "ps": "fˈɜɹm .",
+   "file": "audio/w/firm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "num.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "adv.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "adj.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-aid",
+   "pos": "adj.",
+   "key": "first-aid~19d7e632",
+   "text": "first-aid.",
+   "ps": "fˈɜɹstˌAd .",
+   "file": "audio/w/first-aid~19d7e632.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "phr.",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "n.",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "First come, first served.",
+   "pos": "phr.",
+   "key": "first-come-first-served~40f8c582",
+   "text": "First come, first served.",
+   "ps": "fˈɜɹst kˈʌm , fˈɜɹst sˈɜɹvd .",
+   "file": "audio/w/first-come-first-served~40f8c582.opus"
+  },
+  {
+   "kind": "w",
+   "w": "First come, first served.",
+   "pos": "",
+   "key": "first-come-first-served~40f8c582",
+   "text": "First come, first served.",
+   "ps": "fˈɜɹst kˈʌm , fˈɜɹst sˈɜɹvd .",
+   "file": "audio/w/first-come-first-served~40f8c582.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-come, first-served",
+   "pos": "phr.",
+   "key": "first-come-first-served~9d731fbc",
+   "text": "first-come, first-served.",
+   "ps": "fˈɜɹstkˌʌm , fˌɜɹstsˈɜɹvd .",
+   "file": "audio/w/first-come-first-served~9d731fbc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-come, first-served",
+   "pos": "",
+   "key": "first-come-first-served~9d731fbc",
+   "text": "first-come, first-served.",
+   "ps": "fˈɜɹstkˌʌm , fˌɜɹstsˈɜɹvd .",
+   "file": "audio/w/first-come-first-served~9d731fbc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-ever",
+   "pos": "adj.",
+   "key": "first-ever~718f8334",
+   "text": "first-ever.",
+   "ps": "fˈɜɹstˌɛvəɹ .",
+   "file": "audio/w/first-ever~718f8334.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-ever",
+   "pos": "",
+   "key": "first-ever~718f8334",
+   "text": "first-ever.",
+   "ps": "fˈɜɹstˌɛvəɹ .",
+   "file": "audio/w/first-ever~718f8334.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first grader",
+   "pos": "phr.",
+   "key": "first-grader",
+   "text": "first grader.",
+   "ps": "fˈɜɹst ɡɹˈAdəɹ .",
+   "file": "audio/w/first-grader.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-hand",
+   "pos": "adv.",
+   "key": "first-hand~eab49765",
+   "text": "first-hand.",
+   "ps": "fˈɜɹsthˌænd .",
+   "file": "audio/w/first-hand~eab49765.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-hand",
+   "pos": "",
+   "key": "first-hand~eab49765",
+   "text": "first-hand.",
+   "ps": "fˈɜɹsthˌænd .",
+   "file": "audio/w/first-hand~eab49765.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first name",
+   "pos": "",
+   "key": "first-name",
+   "text": "first name.",
+   "ps": "fˈɜɹst nˈAm .",
+   "file": "audio/w/first-name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first name",
+   "pos": "phr.",
+   "key": "first-name",
+   "text": "first name.",
+   "ps": "fˈɜɹst nˈAm .",
+   "file": "audio/w/first-name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first of all",
+   "pos": "phr.",
+   "key": "first-of-all",
+   "text": "first of all.",
+   "ps": "fˈɜɹst ʌv ˈɔl .",
+   "file": "audio/w/first-of-all.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first of all",
+   "pos": "",
+   "key": "first-of-all",
+   "text": "first of all.",
+   "ps": "fˈɜɹst ʌv ˈɔl .",
+   "file": "audio/w/first-of-all.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first prize",
+   "pos": "phr.",
+   "key": "first-prize",
+   "text": "first prize.",
+   "ps": "fˈɜɹst pɹˈIz .",
+   "file": "audio/w/first-prize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first-time",
+   "pos": "adj.",
+   "key": "first-time~c794a785",
+   "text": "first-time.",
+   "ps": "fˈɜɹsttˌIm .",
+   "file": "audio/w/first-time~c794a785.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firstly",
+   "pos": "adv.",
+   "key": "firstly",
+   "text": "firstly.",
+   "ps": "fˈɜɹstli .",
+   "file": "audio/w/firstly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fish",
+   "pos": "v.",
+   "key": "fish",
+   "text": "fish.",
+   "ps": "fˈɪʃ .",
+   "file": "audio/w/fish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fisherman",
+   "pos": "n.",
+   "key": "fisherman",
+   "text": "fisherman.",
+   "ps": "fˈɪʃəɹmən .",
+   "file": "audio/w/fisherman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fisherman",
+   "pos": "",
+   "key": "fisherman",
+   "text": "fisherman.",
+   "ps": "fˈɪʃəɹmən .",
+   "file": "audio/w/fisherman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fishing",
+   "pos": "",
+   "key": "fishing",
+   "text": "fishing.",
+   "ps": "fˈɪʃɪŋ .",
+   "file": "audio/w/fishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fishing",
+   "pos": "n.",
+   "key": "fishing",
+   "text": "fishing.",
+   "ps": "fˈɪʃɪŋ .",
+   "file": "audio/w/fishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fishing rod",
+   "pos": "phr.",
+   "key": "fishing-rod",
+   "text": "fishing rod.",
+   "ps": "fˈɪʃɪŋ ɹˈɑd .",
+   "file": "audio/w/fishing-rod.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fishing rod",
+   "pos": "",
+   "key": "fishing-rod",
+   "text": "fishing rod.",
+   "ps": "fˈɪʃɪŋ ɹˈɑd .",
+   "file": "audio/w/fishing-rod.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fishing rod",
+   "pos": "n.",
+   "key": "fishing-rod",
+   "text": "fishing rod.",
+   "ps": "fˈɪʃɪŋ ɹˈɑd .",
+   "file": "audio/w/fishing-rod.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit",
+   "pos": "",
+   "key": "fit",
+   "text": "fit.",
+   "ps": "fˈɪt .",
+   "file": "audio/w/fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit",
+   "pos": "v.",
+   "key": "fit",
+   "text": "fit.",
+   "ps": "fˈɪt .",
+   "file": "audio/w/fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit",
+   "pos": "adj.",
+   "key": "fit",
+   "text": "fit.",
+   "ps": "fˈɪt .",
+   "file": "audio/w/fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit in",
+   "pos": "phr.",
+   "key": "fit-in",
+   "text": "fit in.",
+   "ps": "fˈɪt ˈɪn .",
+   "file": "audio/w/fit-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit in",
+   "pos": "",
+   "key": "fit-in",
+   "text": "fit in.",
+   "ps": "fˈɪt ˈɪn .",
+   "file": "audio/w/fit-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fitness",
+   "pos": "n.",
+   "key": "fitness",
+   "text": "fitness.",
+   "ps": "fˈɪtnəs .",
+   "file": "audio/w/fitness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fitness",
+   "pos": "",
+   "key": "fitness",
+   "text": "fitness.",
+   "ps": "fˈɪtnəs .",
+   "file": "audio/w/fitness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fits",
+   "pos": "v.",
+   "key": "fits",
+   "text": "fits.",
+   "ps": "fˈɪts .",
+   "file": "audio/w/fits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "five",
+   "pos": "num.",
+   "key": "five",
+   "text": "five.",
+   "ps": "fˈIv .",
+   "file": "audio/w/five.opus"
+  },
+  {
+   "kind": "w",
+   "w": "five-minute",
+   "pos": "adj.",
+   "key": "five-minute~4c568430",
+   "text": "five-minute.",
+   "ps": "fˌIvmˈɪnət .",
+   "file": "audio/w/five-minute~4c568430.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix",
+   "pos": "v.",
+   "key": "fix",
+   "text": "fix.",
+   "ps": "fˈɪks .",
+   "file": "audio/w/fix.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix",
+   "pos": "",
+   "key": "fix",
+   "text": "fix.",
+   "ps": "fˈɪks .",
+   "file": "audio/w/fix.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix / repair a bike",
+   "pos": "",
+   "key": "fix-repair-a-bike~df65bf06",
+   "text": "fix or repair a bike.",
+   "ps": "fˈɪks ɔɹ ɹəpˈɛɹ ɐ bˈIk .",
+   "file": "audio/w/fix-repair-a-bike~df65bf06.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix / repair / mend",
+   "pos": "",
+   "key": "fix-repair-mend~a16a52cd",
+   "text": "fix, repair or mend.",
+   "ps": "fˈɪks , ɹəpˈɛɹ ɔɹ mˈɛnd .",
+   "file": "audio/w/fix-repair-mend~a16a52cd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixed",
+   "pos": "adj.",
+   "key": "fixed",
+   "text": "fixed.",
+   "ps": "fˈɪkst .",
+   "file": "audio/w/fixed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixed",
+   "pos": "",
+   "key": "fixed",
+   "text": "fixed.",
+   "ps": "fˈɪkst .",
+   "file": "audio/w/fixed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixed thinking pattern",
+   "pos": "n.",
+   "key": "fixed-thinking-pattern",
+   "text": "fixed thinking pattern.",
+   "ps": "fˈɪkst θˈɪŋkɪŋ pˈæTəɹn .",
+   "file": "audio/w/fixed-thinking-pattern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixed up",
+   "pos": "v. phr.",
+   "key": "fixed-up",
+   "text": "fixed up.",
+   "ps": "fˈɪkst ˌʌp .",
+   "file": "audio/w/fixed-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixes",
+   "pos": "v.",
+   "key": "fixes",
+   "text": "fixes.",
+   "ps": "fˈɪksᵻz .",
+   "file": "audio/w/fixes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flag",
+   "pos": "",
+   "key": "flag",
+   "text": "flag.",
+   "ps": "flˈæɡ .",
+   "file": "audio/w/flag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flag",
+   "pos": "n.",
+   "key": "flag",
+   "text": "flag.",
+   "ps": "flˈæɡ .",
+   "file": "audio/w/flag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flag football",
+   "pos": "phr.",
+   "key": "flag-football",
+   "text": "flag football.",
+   "ps": "flˈæɡ fˈʊtbˌɔl .",
+   "file": "audio/w/flag-football.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flags",
+   "pos": "n.",
+   "key": "flags",
+   "text": "flags.",
+   "ps": "flˈæɡz .",
+   "file": "audio/w/flags.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flame",
+   "pos": "n.",
+   "key": "flame",
+   "text": "flame.",
+   "ps": "flˈAm .",
+   "file": "audio/w/flame.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flash",
+   "pos": "n.",
+   "key": "flash",
+   "text": "flash.",
+   "ps": "flˈæʃ .",
+   "file": "audio/w/flash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flash",
+   "pos": "",
+   "key": "flash",
+   "text": "flash.",
+   "ps": "flˈæʃ .",
+   "file": "audio/w/flash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flashcard",
+   "pos": "",
+   "key": "flashcard",
+   "text": "flashcard.",
+   "ps": "flˈæʃkˌɑɹd .",
+   "file": "audio/w/flashcard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flashing",
+   "pos": "v.",
+   "key": "flashing",
+   "text": "flashing.",
+   "ps": "flˈæʃɪŋ .",
+   "file": "audio/w/flashing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flat",
+   "pos": "n.",
+   "key": "flat",
+   "text": "flat.",
+   "ps": "flˈæt .",
+   "file": "audio/w/flat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flat",
+   "pos": "",
+   "key": "flat",
+   "text": "flat.",
+   "ps": "flˈæt .",
+   "file": "audio/w/flat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flat",
+   "pos": "adj.",
+   "key": "flat",
+   "text": "flat.",
+   "ps": "flˈæt .",
+   "file": "audio/w/flat.opus"
+  }
+ ]
+}
