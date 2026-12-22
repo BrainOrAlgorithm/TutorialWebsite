@@ -1,0 +1,16 @@
+jn-8-eng-b-licheng-fin-2026: 254 clips, 242 pass at once
+  seed 1: 12 tried, 1 now pass
+  seed 2: 11 tried, 0 now pass
+  seed 3: 11 tried, 0 now pass
+LISTEN jn-8-eng-b-licheng-fin-2026: clips 254 first 242 other seed 1 left 11
+LEFT s fa37b99b | Li Jun's family live on a lovely farm in the countryside. | Lee, June's family live on a lovely farm in the countryside. / Lee, June's family live on a lovely farm in the countryside. | 0.026 []
+LEFT s 2e2df006 | Li Jun loves ducks. | Lee June loves ducks. / Lee June loves ducks. | 0.077 []
+LEFT s 82048ffc | Cows are Li Jun's mother's favorite. | Cows are Lee, June's mother's favorite. / Cows are Lee, June's mother's favorite. | 0.042 []
+LEFT s e9374b8c | Li Jun's father loves horses. | Lee June's father loves horses. / Lee June's father loves horses. | 0.048 []
+LEFT s 631c7fc6 | Li Jun's grandparents live with them, and they keep a small dog. | Lee June's grandparents live with them, and they keep a small dog. / Lee June's grandparents live with them, and they keep a small dog. | 0.023 []
+LEFT s a8d101e1 | Recently, I've found many old photos of Mum, Dad, David, me and my first dog Coco. | Recently, I found many old photos of Mom, Dad, David, me and my first dog, Coco. / Recently, I've found many old photos of Mom, Dad, David, me and my first dog, Coco. | 0.018 []
+LEFT s d024ea75 | Susa: What are you busy doing right now? | Sousa, what are you busy doing right now? / Sousa, what are you busy doing right now? | 0.083 []
+LEFT s cbc58448 | Susa: That sounds so cool! It feels great to wait for fish to bite the hook. | Sousa that sounds so cool. It feels great to wait for fish to bite the hook / Sousa, that sounds so cool. It feels great to wait for fish to bite the hook. | 0.042 []
+LEFT s a66157f5 | Susa: It's snowy outside. You know I like snow very much. | Sousa, it's snowy outside. You know I like snow very much. / Sousa, it's snowy outside. You know I like snow very much. | 0.059 []
+LEFT s 39e85fd2 | Susa: I agree with you. It's very funny. | Sousa, I agree with you. It's very funny. / Sousa, I agree with you. It's very funny. | 0.08 []
+LEFT s c36d69cd | I checked the video again before showing it to them. | I check the video again before showing it to them. / I check the video again, before showing it to them. | 0.031 []
