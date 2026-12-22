@@ -42,11 +42,22 @@
     return { n: "n", v: "v", vt: "v", vi: "v", adj: "adj", adv: "adv" }[p] || "";
   }
 
+  // 文件名规则与 tools/tts/gen_audio.py 的 word_key 一致：纯小写单词/词组用 slug；
+  // 带省略号、撇号、大写等的条目加上原文的哈希，避免 “learn from” 与 “learn … from …” 共用一个文件
+  function wordKeys(w) {
+    const n = normSentence(w), s = slug(n);
+    if (/^[a-z0-9]+(?: [a-z0-9]+)*$/.test(n)) return [s];
+    const keys = [s + "~" + fnv8(n)];
+    if (/^[A-Z]?[a-z0-9]+(?: [a-z0-9]+)*$/.test(n)) keys.push(s);        // 仅首字母大写：可用小写条目的录音
+    return keys;
+  }
   function wordUrl(w, pos) {
-    const s = slug(w); if (!s) return null;
+    if (!slug(w)) return null;
     const pc = posClass(pos);
-    if (pc && words().has(s + "_" + pc)) return BASE + "w/" + s + "_" + pc + ".mp3";
-    if (words().has(s)) return BASE + "w/" + s + ".mp3";
+    for (const k of wordKeys(w)) {
+      if (pc && words().has(k + "_" + pc)) return BASE + "w/" + k + "_" + pc + ".mp3";
+      if (words().has(k)) return BASE + "w/" + k + ".mp3";
+    }
     return null;
   }
   function sentenceUrl(en, paperId) {
@@ -159,5 +170,5 @@
     else playSentence(b.getAttribute("data-say-s"), b.getAttribute("data-say-p"), b);
   }, true);
 
-  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, playSequence, stopSequence, sequenceActive, stop, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug };
+  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, playSequence, stopSequence, sequenceActive, stop, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug, wordKeys };
 })();

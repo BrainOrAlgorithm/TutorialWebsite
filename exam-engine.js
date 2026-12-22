@@ -1605,7 +1605,7 @@
       const name = escapeHTML(getShortSectionTitle(sec.title));
       if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w ${(engineState.essays[sec.id] || "").trim() ? "on" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">${(engineState.essays[sec.id] || "").trim() ? "已写草稿" : "去写作"}</button></div>`;
       const graded = isSectionGraded(sec.id);
-      return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => String(q.num).replace(/[()（）]/g, "").length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
+      return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
         const key = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, engineState.answers[key]);
         const c = graded && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
         const n = String(q.num).replace(/\(([^)]+)\)/, (_, s) => sub[s] || "." + s);

@@ -1399,7 +1399,7 @@ window.JINAN_PAPERS.push({
           "parking space 停车位",
           "mobile payment 移动支付",
           "beat the crowds 避开人潮",
-          "produce 农产品"
+          "produce n. 农产品"
         ],
         "tips": "应用文的细节题答案几乎都能在原文中直接找到，答题时一定回到对应摊位或条目逐字核对，警惕把甲摊位的特点安到乙摊位上（第 23 题 C 项）。"
       }
