@@ -1,0 +1,22 @@
+jn-9-eng-a-huaiyin-fin-2026: 247 clips, 228 pass at once
+  seed 1: 19 tried, 0 now pass
+  seed 2: 19 tried, 2 now pass
+  seed 3: 17 tried, 0 now pass
+LISTEN jn-9-eng-a-huaiyin-fin-2026: clips 247 first 228 other seed 3 left 17
+LEFT s 7111f033 | Liu's day begins early at seven thirty. | Leo's day begins early at 7.30. / Leo's day begins early at 730. | 0.321 []
+LEFT s 27189512 | "I walk the dogs one by one so I can make sure they are healthy and ready for training that day," said Liu. | I walk the dogs one by one, so I can make sure they are healthy and ready for training that day," said Leo. / I walk the dogs one by one so I can make sure they are healthy and ready for training that day," said Leo. | 0.03 []
+LEFT s 7967af11 | "We need to repeat just one order hundreds of times," explained Liu. | We need to repeat just one order hundreds of times, explained Leo. / We need to repeat just one order hundreds of times. Explained Leo. | 0.041 []
+LEFT s 9ac9290c | Liu said the hardest part of training is teaching dogs something called "smart disobedience". | Leo said the hardest part of training is teaching dogs something called smart disobedience. / Leo said the hardest part of training is teaching dogs something called smart disobedience. | 0.031 []
+LEFT s b1b7cb46 | By setting up safe practice situations, Liu teaches dogs to understand the things around them. | By setting up safe practice situations, Leo teaches dogs to understand the things around them. / By setting up safe practice situations, Leo teaches dogs to understand the things around them. | 0.03 []
+LEFT s 785af378 | Even though the work is hard, Liu believes it is worth it. | Even though the work is hard, Leo believes it is worth it. / Even though the work is hard, Leo believes it is worth it. | 0.054 []
+LEFT s ab32c025 | When Liu saw videos of them traveling together, he felt very proud. | When Leo saw videos of them traveling together, he felt very proud. / When Leo saw videos of them traveling together, he felt very proud. | 0.043 []
+LEFT s 0d4d53d2 | "That's why I do this job," said Liu. | That's why I do this job," said Leo. / That's why I do this job, said Leo. | 0.095 []
+LEFT s 169cde6b | Ruby: Well, we'll also have a "Lucky Ring" game. If you get three rings on the bottles, you can win a small gift. | Ruby, well, will also have a lucky ring game. If you get three rings on the bottles, you can win a small gift. / Ruby, well, will also have a lucky ring game. If you get three rings on the bottles, you can win a small gift. | 0.014 []
+LEFT s 7e7faa35 | Mike: Sure! See you then! | Mike Schor see you then! / Mike Schurr, see you then. | 0.077 []
+LEFT s 3d344244 | In ancient China, there was a young man named Xue Tan who loved singing. | In ancient China, there was a young man named Shwetan who loved singing. / In ancient China, there was a young man named Shwe Tan who loved singing. | 0.222 []
+LEFT s 2367dfe6 | After practicing for a few months, Xue Tan became proud. | After practicing for a few months, Shwetan became proud. / After practicing for a few months, Shwetaan became proud. | 0.175 []
+LEFT s 4a58a14e | As the sun set, Qin Qing began to sing. | As the sun set, Qin Qin began to sing. / As the sun set, Ching Ching began to sing. | 0.038 []
+LEFT s c81c1b2c | The clouds in the pink evening sky seemed to freeze in place. | The clouds in the pink evening sky seem to freeze in place. / The clouds in the pink evening sky seem to freeze in place. | 0.026 []
+LEFT s 4376c2f4 | Xue Tan's face turned red with shame. | Shwetan's face turned red with shame. / Shwatan's face turned red with shame. | 0.304 []
+LEFT s e3e81229 | From that day on, Xue Tan decided to practice hard. | From that day on, Shwetan decided to practice hard. / From that day on, Shwetan decided to practice hard. | 0.194 []
+LEFT s 12476d1e | Years later, when his talent was praised by people, he always said, "I'm still just Qin Qing's student." | Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student. / Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student. | 0.015 []
