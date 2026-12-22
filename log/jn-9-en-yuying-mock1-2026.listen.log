@@ -1,0 +1,13 @@
+jn-9-en-yuying-mock1-2026: 242 clips, 230 pass at once
+  seed 1: 12 tried, 2 now pass
+  seed 2: 10 tried, 1 now pass
+  seed 3: 9 tried, 1 now pass
+LISTEN jn-9-en-yuying-mock1-2026: clips 242 first 230 other seed 4 left 8
+LEFT s 6a6f7713 | On August 9, it made landfall in Yuhuan, Zhejiang Province. | On August 9, it made landfall in Yuwan, Zhejiang Province. / On August 9, it made landfall in Yuan, Zhejiang Province. | 0.093 []
+LEFT s 0602223f | In Yuhuan, a man living on the fourth floor suddenly found a small octopus stuck to his window. | In U1, a man living on the fourth floor suddenly found a small octopus stuck to his window. / In U1, a man living on the fourth floor suddenly found a small octopus stuck to his window. | 0.045 []
+LEFT s 78929fdb | From a musical family, Li grew up with folk songs and his grandfather's traditional instruments, the erhu and guzheng. | From a musical family, Lee grew up with folk songs and his grandfather's traditional instruments, the Erhu and Gujang. / From a musical family, Lee grew up with folk songs and his grandfather's traditional instruments, the Erhu and Gujang. | 0.035 []
+LEFT s 58ff0973 | Most people suppose Xu Fu is just an ordinary cook. | Most people suppose shifu is just an ordinary cook. / Most people suppose Shifu is just an ordinary cook. | 0.057 []
+LEFT s 40ec5859 | Don't forget to bring your erhu tomorrow morning. | Don't forget to bring your ahu tomorrow morning. / Don't forget to bring your Ahoo tomorrow morning. | 0.057 []
+LEFT s eebfa9e6 | Did you use to drink coffee in the morning? | Did you used to drink coffee in the morning? / Did you used to drink coffee in the morning? | 0.034 []
+LEFT s ad3bf930 | Did you use to have coffee for breakfast? | Did you used to have coffee for breakfast? / Did you used to have coffee for breakfast? | 0.036 []
+LEFT s 05df6880 | Did you use to drink coffee? | Did you used to drink coffee? / Did you used to drink coffee? | 0.053 []
