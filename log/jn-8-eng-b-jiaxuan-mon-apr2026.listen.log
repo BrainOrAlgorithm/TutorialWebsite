@@ -1,0 +1,7 @@
+jn-8-eng-b-jiaxuan-mon-apr2026: 238 clips, 236 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN jn-8-eng-b-jiaxuan-mon-apr2026: clips 238 first 236 other seed 0 left 2
+LEFT s 074c8e17 | The earth surface temperature has risen about 3.5 degrees Celsius during the past 100 years. | The Earth's surface temperature has risen about 3.5 degrees Celsius during the past 100 years. / the Earth's surface temperature has risen about 3.5 degrees Celsius during the past 100 years. | 0.013 []
+LEFT s 21bbbda7 | We learn that people can do a lot of harm to the Earth without realizing it. | We learned that people can do a lot of harm to the Earth without realizing it. / We learned that people can do a lot of harm to the Earth without realizing it. | 0.02 []
