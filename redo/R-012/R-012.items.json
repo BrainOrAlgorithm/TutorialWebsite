@@ -1,0 +1,159 @@
+{
+ "id": "R-012",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bus stop",
+   "pos": "phr.",
+   "key": "bus-stop",
+   "text": "bus stop.",
+   "ps": "bˈʌs stˈɑp .",
+   "file": "audio/w/bus-stop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I’d love to.",
+   "pos": "",
+   "key": "i-d-love-to~0637d940",
+   "text": "I’d love to.",
+   "ps": "ˌId lˈʌv tu .",
+   "file": "audio/w/i-d-love-to~0637d940.opus"
+  },
+  {
+   "kind": "w",
+   "w": "him",
+   "pos": "",
+   "key": "him",
+   "text": "him.",
+   "ps": "hˈɪm .",
+   "file": "audio/w/him.opus"
+  },
+  {
+   "kind": "w",
+   "w": "congratulation",
+   "pos": "n.",
+   "key": "congratulation",
+   "text": "congratulation.",
+   "ps": "kənɡɹˌæʧəlˈAʃən .",
+   "file": "audio/w/congratulation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What ... like? ……",
+   "pos": "",
+   "key": "what-like~d053ddf7",
+   "text": "What something like?",
+   "ps": "wˌʌt sˈʌmθˌɪŋ lˈIk ?",
+   "file": "audio/w/what-like~d053ddf7.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "School Clubs",
+   "key": "870219c8",
+   "text": "School Clubs.",
+   "file": "audio/s/R-012/870219c8.opus",
+   "ps": "skˈul klˈʌbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To help everyone in our school step into the world of books easily, we have prepared this borrowing guide for you.",
+   "key": "337efaa0",
+   "text": "To help everyone in our school step into the world of books easily, we have prepared this borrowing guide for you.",
+   "file": "audio/s/R-012/337efaa0.opus",
+   "ps": "tə hˈɛlp ˈɛvɹiwən ɪn ˌWəɹ skˈul stˈɛp ˈɪntu ðə wˈɜɹld ʌv bˈʊks ˈizᵊli , wi hæv pɹipˈɛɹd ðɪs bˈɑɹəwɪŋ ɡˈId fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was drawing a horse.",
+   "key": "33c060b2",
+   "text": "She was drawing a horse.",
+   "file": "audio/s/R-012/33c060b2.opus",
+   "ps": "ʃˌi wʌz dɹˈɔɪŋ ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How do you choose and organize your subjects within your photo?",
+   "key": "846f341b",
+   "text": "How do you choose and organize your subjects within your photo?",
+   "file": "audio/s/R-012/846f341b.opus",
+   "ps": "hˌW dˈu ju ʧˈuz ænd ˈɔɹɡənˌIz jʊɹ sˈʌbʤɛkts wɪðˈɪn jʊɹ fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We took many photos at the park last Sunday.",
+   "key": "f5d6c0b0",
+   "text": "We took many photos at the park last Sunday.",
+   "file": "audio/s/R-012/f5d6c0b0.opus",
+   "ps": "wˌi tˈʊk mˈɛni fˈOTˌOz æt ðə pˈɑɹk lˈæst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you eaten zongzi before?",
+   "key": "886ba3ee",
+   "text": "Have you eaten zongzi before?",
+   "file": "audio/s/R-012/886ba3ee.opus",
+   "ps": "hˌæv ju ˈitᵊn dzˌʊŋdzˈə bəfˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage C · Campus Brain Game",
+   "key": "2d3d8a54",
+   "text": "Passage C. Campus Brain Game.",
+   "file": "audio/s/R-012/2d3d8a54.opus",
+   "ps": "pˈæsɪʤ sˈi kˈæmpəs bɹˈAn ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She may press buttons, and in that process, she sometimes ends up teaching me things!",
+   "key": "f5b0aec6",
+   "text": "She may press buttons, and in that process, she sometimes ends up teaching me things!",
+   "file": "audio/s/R-012/f5b0aec6.opus",
+   "ps": "ʃˌi mˈA pɹˈɛs bˈʌtᵊnz , ænd ɪn ðˈæt pɹˈɑsˌɛs , ʃi sˈʌmtˌImz ˈɛndz ˌʌp tˈiʧɪŋ mˌi θˈɪŋz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Notes:",
+   "key": "66fafef0",
+   "text": "Notes.",
+   "file": "audio/s/R-012/66fafef0.opus",
+   "ps": "nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "as",
+   "key": "5e25208d",
+   "text": "as.",
+   "file": "audio/s/R-012/5e25208d.opus",
+   "ps": "ˈæz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
+   "key": "202ec9b8",
+   "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine sixty to twelve seventy-nine).",
+   "file": "audio/s/R-012/202ec9b8.opus",
+   "ps": "bˌʌt ðə tˈɜɹm “ fˈud dəlˈɪvəɹi ” wʌz fˈɜɹst jˈuzd ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪksti tə twˈɛlv sˈɛvəntinˌIn ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After being accepted, he planned to start his college life in a special way—riding to the university.",
+   "key": "86350da5",
+   "text": "After being accepted, he planned to start his college life in a special way, riding to the university.",
+   "file": "audio/s/R-012/86350da5.opus",
+   "ps": "ˈæftəɹ bˈiɪŋ æksˈɛptᵻd , hi plˈænd tə stˈɑɹt hɪz kˈɑlɪʤ lˈIf ɪn ɐ spˈɛʃᵊl wˈA , ɹˈIdɪŋ tə ðə jˌunəvˈɜɹsəTi ."
+  }
+ ]
+}

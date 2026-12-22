@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2230.62it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 21045.23it/s]
+R-012: 17 clips, 9 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 1 now pass
+  seed 3: 7 tried, 1 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-012: clips 17 first 9 other seed 2 left 1
+LEFT s 870219c8 | School Clubs. | School Clubs. | ɪ s k uː l k l ʌ b z | [('^', 0, '+', 'ɪ', -0.2)] 0.0 []
