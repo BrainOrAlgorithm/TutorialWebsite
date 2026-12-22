@@ -1,0 +1,14 @@
+jn-9-eng-b-zhangqiu-mock2-2026: 251 clips, 241 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 1 now pass
+  seed 3: 9 tried, 0 now pass
+LISTEN jn-9-eng-b-zhangqiu-mock2-2026: clips 251 first 241 other seed 4 left 9
+LEFT s b8f514b6 | But week after week, the fisherman kept coming back. | But week after week, the fishermen kept coming back. / But week after week, the fishermen kept coming back. | 0.028 []
+LEFT s 5a9cd750 | This library was started by Mr. Xu, a businessman, in 2010. | This library was started by Mr. Hsu, a businessman, in 2010. / This library was started by Mr. Shue, a businessman, in 2010. | 0.039 []
+LEFT s f12cc2c0 | The idea took shape when Xu recommended books online to students, but found it hard for them to get the books from their school libraries. | The idea took shape when Hsu recommended books online to students, but found it hard for them to get the books from their school libraries. / The idea took shape when Shue recommended books online to students, but found it hard for them to get the books from their school libraries. | 0.021 []
+LEFT s f11238c1 | So, Xu bought and gave away nearly 1,000 books in the following year. | So, she bought and gave away nearly 1,000 books in the following year. / So, she bought and gave away nearly 1,000 books in the following year. | 0.043 []
+LEFT s c897ea1b | Xu's library might be the smallest in the world, but in another sense, it's also the biggest because its books keep moving. | Hsu's library might be the smallest in the world, but in another sense, it's also the biggest because its books keep moving. / Shue's library might be the smallest in the world, but in another sense, it's also the biggest because its books keep moving. | 0.024 []
+LEFT s 87920f68 | Who did you go to Xueye Lake with? | Who did you go to Schweil Lake with? / Who did you go to Schuyell Lake with? | 0.2 []
+LEFT s 725f10e3 | Who went to Xueye Lake with you? | who went to Shuaia Lake with you. / Who went to Schwaya Lake with you? | 0.211 []
+LEFT s f4211495 | With whom did you go to Xueye Lake? | With whom did you go to Shweil Lake? / With whom did you go to Schuyell Lake? | 0.19 []
+LEFT s d4705aa4 | Could you help me hang the photo on the wall? | Could you help me hang the phone on the wall? / Could you help me hang the phone on the wall? | 0.074 []
