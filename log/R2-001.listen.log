@@ -1,0 +1,19 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2156.82it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26507.85it/s]
+R2-001: 10 clips, 3 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 1 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 0 now pass
+  seed 6: 5 tried, 0 now pass
+  seed 7: 4 tried, 0 now pass
+  seed 8: 4 tried, 0 now pass
+  seed L0: 4 tried, 1 now pass
+  seed L1: 3 tried, 0 now pass
+  seed L2: 3 tried, 0 now pass
+  seed L3: 3 tried, 0 now pass
+LISTEN R2-001: clips 10 first 3 other seed 6 left 3
+LEFT s 013ff2fc | A panda is eating bamboo. | A panda is eating bamboo. | ɐ p æ n d ɚ ɹ ɪ z iː ɾ ɪ ŋ b æ m b uː | [('pˈændə', 4, '+', 'ɹ', -0.1)] 0.0 []
+LEFT s 485e698c | Annie: Hmm, just OK. | Annie, I'm just okay. / Annie, I'm just okay. | æ n i h ə m dʒ ʌ s t oʊ k eɪ | [('hmm', 1, 'm', 'ə', -6.1)] 0.154 []
+LEFT s dd742002 | They are the Beijing kite, the Tianjin kite and the Weifang kite. | They are the Beijing kite, the Tianjin kite, and the Weifang kite. | ð eɪ ɑːɹ ð ə b eɪ dʒ ɪ ŋ k aɪ t ð ə t æ n dʒ ə n k aɪ t æ n ð ə w eɪ f ɔ ŋ k aɪ t | [('tjˌɛnʤˈɪn', 1, 'j', 'æ', -4.1)] 0.0 []

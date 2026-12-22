@@ -1,0 +1,99 @@
+{
+ "id": "R2-001",
+ "unknown": [
+  "Annie=ˈæni",
+  "Barrie=bˈæɹi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "by one's side",
+   "pos": "phr.",
+   "key": "by-one-s-side~9f5e48a5",
+   "text": "by one's side.",
+   "ps": "bI wˈʌnz sˈId .",
+   "file": "audio/w/by-one-s-side~9f5e48a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "messy",
+   "pos": "",
+   "key": "messy",
+   "text": "messy.",
+   "ps": "mˈɛsi .",
+   "file": "audio/w/messy.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A panda is eating bamboo.",
+   "key": "013ff2fc",
+   "text": "A panda is eating bamboo.",
+   "file": "audio/s/R2-001/013ff2fc.opus",
+   "ps": "ɐ pˈændə ɪz ˈiTɪŋ bˌæmbˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just look with your eyes It is nice to see animal friends in nature.",
+   "key": "25411848",
+   "text": "Just look with your eyes. It is nice to see animal friends in nature.",
+   "file": "audio/s/R2-001/25411848.opus",
+   "ps": "ʤˈʌst lˈʊk wɪð jʊɹ ˈIz . ˌɪt ɪz nˈIs tə sˈi ˈænəmᵊl fɹˈɛndz ɪn nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Annie: Hmm, just OK.",
+   "key": "485e698c",
+   "text": "Annie: Hmm, just OK.",
+   "file": "audio/s/R2-001/485e698c.opus",
+   "ps": "ˈæni : hmm , ʤˈʌst ˌOkˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I don't agree with you!\"",
+   "key": "60683706",
+   "text": "\"I don't agree with you!\"",
+   "file": "audio/s/R2-001/60683706.opus",
+   "ps": "“ ˌI dˈOnt əɡɹˈi wɪð ju ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ms Wu is a worker in the library.",
+   "key": "8b9bb2ff",
+   "text": "Ms Wu is a worker in the library.",
+   "file": "audio/s/R2-001/8b9bb2ff.opus",
+   "ps": "mˈɪz wˈu ɪz ɐ wˈɜɹkəɹ ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "PETER PAN Writer: J.M Barrie",
+   "key": "b23b2eb1",
+   "text": "PETER PAN. Writer: J.M Barrie.",
+   "file": "audio/s/R2-001/b23b2eb1.opus",
+   "ps": "pˈiTəɹ pˈæn . ɹˈITəɹ : ʤˌAˈɛm bˈæɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are the Beijing kite, the Tianjin kite and the Weifang kite.",
+   "key": "dd742002",
+   "text": "They are the Beijing kite, the Tianjin kite and the Weifang kite.",
+   "file": "audio/s/R2-001/dd742002.opus",
+   "ps": "ðˌA ɑɹ ðə bˌAʤˈɪŋ kˈIt , ðə tjˌɛnʤˈɪn kˈIt ænd ðə wˌAfˈɑŋ kˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A1: No!",
+   "key": "f70a8201",
+   "text": "A1: No!",
+   "file": "audio/s/R2-001/f70a8201.opus",
+   "ps": "ˈA wˈʌn : nˈO !"
+  }
+ ]
+}

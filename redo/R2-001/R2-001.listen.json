@@ -1,0 +1,302 @@
+{
+"id": "R2-001",
+"clips": [
+{
+"kind": "w",
+"key": "by-one-s-side~9f5e48a5",
+"text": "by one's side.",
+"ps": "bI wˈʌnz sˈId .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.111,
+"asr": [
+"Next word, by one side.",
+"Next word, by one side."
+],
+"said": "b aɪ w ʌ n s aɪ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.01,
+"peak": -6.6,
+"level": -21.9,
+"head": -140.0,
+"tail": -84.2,
+"floor": -140.0,
+"pause": 0.01,
+"click": 14.3,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "messy",
+"text": "messy.",
+"ps": "mˈɛsi .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word, messy.",
+"Next word, messy."
+],
+"said": "m ɛ s i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.73,
+"peak": -4.0,
+"level": -21.9,
+"head": -140.0,
+"tail": -86.8,
+"floor": -140.0,
+"pause": 0.01,
+"click": 12.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "013ff2fc",
+"text": "A panda is eating bamboo.",
+"ps": "ɐ pˈændə ɪz ˈiTɪŋ bˌæmbˈu .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A panda is eating bamboo."
+],
+"said": "ɐ p æ n d ɚ ɹ ɪ z iː ɾ ɪ ŋ b æ m b uː",
+"diff": [
+[
+"pˈændə",
+4,
+"+",
+"ɹ",
+-0.1
+]
+],
+"weak": 0.1,
+"bad": [],
+"dur": 1.65,
+"peak": -4.1,
+"level": -21.9,
+"head": -67.6,
+"tail": -86.6,
+"floor": -100.3,
+"pause": 0.03,
+"click": 17.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "25411848",
+"text": "Just look with your eyes. It is nice to see animal friends in nature.",
+"ps": "ʤˈʌst lˈʊk wɪð jʊɹ ˈIz . ˌɪt ɪz nˈIs tə sˈi ˈænəmᵊl fɹˈɛndz ɪn nˈAʧəɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Just look with your eyes, it is nice to see animal friends in nature."
+],
+"said": "dʒ ʌ s t l ʊ k w ɪ ð j ɚ ɹ aɪ z ɪ ɾ ɪ z n aɪ s t ə s iː æ n ɪ m əl f ɹ ɛ n d z ɪ n n eɪ tʃ ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.98,
+"peak": -6.2,
+"level": -21.9,
+"head": -68.5,
+"tail": -84.6,
+"floor": -87.9,
+"pause": 0.36,
+"click": 13.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "485e698c",
+"text": "Annie: Hmm, just OK.",
+"ps": "ˈæni : hmm , ʤˈʌst ˌOkˈA .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.154,
+"asr": [
+"Annie, I'm just okay.",
+"Annie, I'm just okay."
+],
+"said": "æ n i h ə m dʒ ʌ s t oʊ k eɪ",
+"diff": [
+[
+"hmm",
+1,
+"m",
+"ə",
+-6.1
+]
+],
+"weak": 6.1,
+"bad": [],
+"dur": 1.58,
+"peak": -8.2,
+"level": -21.9,
+"head": -61.5,
+"tail": -82.5,
+"floor": -101.2,
+"pause": 0.01,
+"click": 13.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "60683706",
+"text": "\"I don't agree with you!\"",
+"ps": "“ ˌI dˈOnt əɡɹˈi wɪð ju ! ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"I don't agree with you."
+],
+"said": "aɪ d oʊ n t ɐ ɡ ɹ iː w ɪ θ j uː",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.18,
+"peak": -6.9,
+"level": -21.9,
+"head": -61.9,
+"tail": -83.8,
+"floor": -101.8,
+"pause": 0.01,
+"click": 13.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "8b9bb2ff",
+"text": "Ms Wu is a worker in the library.",
+"ps": "mˈɪz wˈu ɪz ɐ wˈɜɹkəɹ ɪn ðə lˈIbɹˌɛɹi .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.115,
+"asr": [
+"Ms. Wu is a worker in the library.",
+"Ms. Wu is a worker in the library."
+],
+"said": "m ɪ z w uː ɪ z ɐ w ɜː k ɚ ɹ ɪ n ð ə l aɪ b ɹ ɛ ɹ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.41,
+"peak": -7.2,
+"level": -22.0,
+"head": -65.7,
+"tail": -83.5,
+"floor": -98.3,
+"pause": 0.19,
+"click": 30.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b23b2eb1",
+"text": "PETER PAN. Writer: J.M Barrie.",
+"ps": "pˈiTəɹ pˈæn . ɹˈITəɹ : ʤˌAˈɛm bˈæɹi .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Peter Pan, writer J.M. Barry.",
+"Peter Pan, writer J.M. Barrie."
+],
+"said": "p iː ɾ ɚ p æ n ɹ aɪ ɾ ɚ dʒ eɪ ɛ m b æ ɹ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.51,
+"peak": -4.2,
+"level": -22.0,
+"head": -70.3,
+"tail": -86.5,
+"floor": -99.2,
+"pause": 0.25,
+"click": 18.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "dd742002",
+"text": "They are the Beijing kite, the Tianjin kite and the Weifang kite.",
+"ps": "ðˌA ɑɹ ðə bˌAʤˈɪŋ kˈIt , ðə tjˌɛnʤˈɪn kˈIt ænd ðə wˌAfˈɑŋ kˈIt .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"They are the Beijing kite, the Tianjin kite, and the Weifang kite."
+],
+"said": "ð eɪ ɑːɹ ð ə b eɪ dʒ ɪ ŋ k aɪ t ð ə t æ n dʒ ə n k aɪ t æ n ð ə w eɪ f ɔ ŋ k aɪ t",
+"diff": [
+[
+"tjˌɛnʤˈɪn",
+1,
+"j",
+"æ",
+-4.1
+]
+],
+"weak": 4.1,
+"bad": [],
+"dur": 3.59,
+"peak": -7.7,
+"level": -22.0,
+"head": -64.6,
+"tail": -83.0,
+"floor": -91.7,
+"pause": 0.25,
+"click": 16.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f70a8201",
+"text": "A1: No!",
+"ps": "ˈA wˈʌn : nˈO !",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A1, no."
+],
+"said": "ɛ w ʌ n n oʊ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.39,
+"peak": -7.0,
+"level": -21.9,
+"head": -63.9,
+"tail": -83.8,
+"floor": -101.4,
+"pause": 0.18,
+"click": 10.6,
+"blip": 0
+}
+],
+"alt": {
+"s:8b9bb2ff": 1,
+"s:dd742002": "L2",
+"s:485e698c": 2,
+"s:f70a8201": 3,
+"w:by-one-s-side~9f5e48a5": 6,
+"s:60683706": "L0"
+}
+}
