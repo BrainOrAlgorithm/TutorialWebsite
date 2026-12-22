@@ -1,0 +1,16 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1921.35it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24440.79it/s]
+R-017: 16 clips, 8 pass at once
+  seed 1: 8 tried, 1 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-017: clips 16 first 8 other seed 3 left 4
+LEFT w check-in~77dd6ba1 | check-in. | Next word. Check-in. / Next word. Check-in. | tʃ a k i n | [('ʧˈɛkˌɪn', 1, 'ɛ', 'a', -5.4)] 0.0 []
+LEFT s f927d0b1 | Judy: See you then! | Judy, see you then. | dʒ uː r i s i j uː ð a n | [('ðˈɛn', 1, 'ɛ', 'a', -5.6)] 0.0 []
+LEFT s eb2a53b6 | On the movie review website RottenTomatoes, Ne Zha has a rating of 88 percent. | On the movie review website Rotten Tomatoes, nudgeaw has a rating of 88 percent. / On the movie review website, Rotten Tomatoes, Najah has a rating of 88%. | ɔ n ð ə m uː v i ɹ ᵻ v j uː w ɛ b s aɪ t ɹ ɑː t t ə m eɪ ɾ oʊ z n ʌ dʒ ɑː h æ z ɐ ɹ eɪ ɾ ɪ ŋ ʌ v eɪ ɾ i eɪ t p ɚ s ɛ n t | [('ɹˌɑtntəmˈATOz', 3, 'n', 't', -5.9)] 0.053 []
+LEFT s 65355b2e | In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Aoyu is considered a symbol of good luck. | In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Ao Yu is considered a symbol of good luck. | ɪ n l iː n ɑː n k ʌ l tʃ ɚ s ʌ ð ɚ n tʃ aɪ n ɐ ɪ ŋ k l uː d ɪ ŋ ɡ w a ŋ d oʊ ŋ ɡ w a ŋ ʃ iː æ n d h aɪ n ɑː n aʊ j uː ɪ z k ə n s ɪ d ɚ d ɐ s ɪ m b əl ʌ v ɡ ʊ d l ʌ k | [('lˌiŋnˈɑn', 2, 'ŋ', '-', -4.9)] 0.0 []

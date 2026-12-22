@@ -1,0 +1,150 @@
+{
+ "id": "R-017",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "check-in",
+   "pos": "n.",
+   "key": "check-in~77dd6ba1",
+   "text": "check-in.",
+   "ps": "ʧˈɛkˌɪn .",
+   "file": "audio/w/check-in~77dd6ba1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it",
+   "pos": "",
+   "key": "make-it",
+   "text": "make it.",
+   "ps": "mˈAk ɪt .",
+   "file": "audio/w/make-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instant photo",
+   "pos": "",
+   "key": "instant-photo",
+   "text": "instant photo.",
+   "ps": "ˈɪnstᵊnt fˈOTˌO .",
+   "file": "audio/w/instant-photo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "determine to do",
+   "pos": "",
+   "key": "determine-to-do",
+   "text": "determine to do.",
+   "ps": "dətˈɜɹmən tə dˈu .",
+   "file": "audio/w/determine-to-do.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Judy: See you then!",
+   "key": "f927d0b1",
+   "text": "Judy: See you then!",
+   "file": "audio/s/R-017/f927d0b1.opus",
+   "ps": "ʤˈudi : sˈi ju ðˈɛn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the movie review (影评) website RottenTomatoes, Ne Zha has a rating (评分) of 88 percent.",
+   "key": "eb2a53b6",
+   "text": "On the movie review website RottenTomatoes, Ne Zha has a rating of 88 percent.",
+   "file": "audio/s/R-017/eb2a53b6.opus",
+   "ps": "ˌɔn ðə mˈuvi ɹəvjˈu wˈɛbsˌIt ɹˌɑtntəmˈATOz , nˈʌ ʤˈɑ hæz ɐ ɹˈATɪŋ ʌv ˈATi ˈAt pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Lingnan culture — southern China, including Guangdong, Guangxi and Hainan — Aoyu is considered a symbol of good luck.",
+   "key": "65355b2e",
+   "text": "In Lingnan culture, southern China, including Guangdong, Guangxi and Hainan, Aoyu is considered a symbol of good luck.",
+   "file": "audio/s/R-017/65355b2e.opus",
+   "ps": "ɪn lˌiŋnˈɑn kˈʌlʧəɹ , sˈʌðəɹn ʧˈInə , ɪnklˈudɪŋ ɡwɑŋdˈʊŋ , ɡwˌɑŋʃˈi ænd hˌInˈɑn , ˌWjˈu ɪz kənsˈɪdəɹd ɐ sˈɪmbᵊl ʌv ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "- Day 2: At Art Room — Activities: Drawing pictures; making cards",
+   "key": "4117be62",
+   "text": "- Day 2: At Art Room, Activities: Drawing pictures; making cards.",
+   "file": "audio/s/R-017/4117be62.opus",
+   "ps": " dˈA tˈu : ˌæt ˈɑɹt ɹˈum , æktˈɪvəTiz : dɹˈɔɪŋ pˈɪkʧəɹz ; mˈAkɪŋ kˈɑɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These old photos bring back memories of my childhood.",
+   "key": "e357cae1",
+   "text": "These old photos bring back memories of my childhood.",
+   "file": "audio/s/R-017/e357cae1.opus",
+   "ps": "ðˌiz ˈOld fˈOTˌOz bɹˈɪŋ bˈæk mˈɛməɹiz ʌv mI ʧˈIldhˌʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Honey Lip Balm",
+   "key": "d5707215",
+   "text": "Passage A. Honey Lip Balm.",
+   "file": "audio/s/R-017/d5707215.opus",
+   "ps": "pˈæsɪʤ ˈA hˈʌni lˈɪp bˈɑlm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our PE teacher often runs with us.",
+   "key": "287053de",
+   "text": "Our PE teacher often runs with us.",
+   "file": "audio/s/R-017/287053de.opus",
+   "ps": "ˌWəɹ pˌi ˈi tˈiʧəɹ ˈɔfᵊn ɹˈʌnz wɪð ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, drones cannot fly near airports (because they may cause problems for planes) and must not be used to take photos of other people's houses without asking.",
+   "key": "bb8cbc5c",
+   "text": "For example, drones cannot fly near airports (because they may cause problems for planes) and must not be used to take photos of other people's houses without asking.",
+   "file": "audio/s/R-017/bb8cbc5c.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , dɹˈOnz kənˈɑt flˈI nˌɪɹ ˈɛɹpˌɔɹts ( bəkˈʌz ðA mˈA kˈɔz pɹˈɑbləmz fɔɹ plˈAnz ) ænd mˈʌst nˌɑt bi jˈuzd tə tˈAk fˈOTˌOz ʌv ˈʌðəɹ pˈipᵊlz hˈWsᵻz wɪðˈWt ˈæskɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When the water becomes more acidic, it also can't absorb (吸收) certain sounds.",
+   "key": "559d71fd",
+   "text": "When the water becomes more acidic, it also can't absorb certain sounds.",
+   "file": "audio/s/R-017/559d71fd.opus",
+   "ps": "wˌɛn ðə wˈɔTəɹ bəkˈʌmz mˈɔɹ əsˈɪdɪk , ɪt ˈɔlsO kˈænt əbzˈɔɹb sˈɜɹtᵊn sˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Right?\"",
+   "key": "20a25684",
+   "text": "Right?\"",
+   "file": "audio/s/R-017/20a25684.opus",
+   "ps": "ɹˈIt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tongcao Flowers Paper Art Workshop",
+   "key": "2e215130",
+   "text": "Tongcao Flowers Paper Art Workshop.",
+   "file": "audio/s/R-017/2e215130.opus",
+   "ps": "tˌʊŋtsˈW flˈWəɹz pˈApəɹ ˈɑɹt wˈɜɹkʃˌɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When my classmates asked how I had improved, I simply said, \"I trained my memory like a muscle.\"",
+   "key": "576e312d",
+   "text": "When my classmates asked how I had improved, I simply said, \"I trained my memory like a muscle.\"",
+   "file": "audio/s/R-017/576e312d.opus",
+   "ps": "wˌɛn mI klˈæsmˌAts ˈæskt hˌW ˌI hæd ɪmpɹˈuvd , ˌI sˈɪmpli sˈɛd , “ ˌI tɹˈAnd mI mˈɛməɹi lˈIk ɐ mˈʌsᵊl . ”"
+  }
+ ]
+}
