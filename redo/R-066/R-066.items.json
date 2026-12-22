@@ -1,0 +1,150 @@
+{
+ "id": "R-066",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "repeated",
+   "pos": "v.",
+   "key": "repeated",
+   "text": "repeated.",
+   "ps": "ɹəpˈiTᵻd .",
+   "file": "audio/w/repeated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "its",
+   "pos": "pron.",
+   "key": "its",
+   "text": "its.",
+   "ps": "ˈɪts .",
+   "file": "audio/w/its.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pole",
+   "pos": "n.",
+   "key": "pole",
+   "text": "pole.",
+   "ps": "pˈOl .",
+   "file": "audio/w/pole.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nose says, \"You are wrong.",
+   "key": "5f2bd096",
+   "text": "Nose says, \"You are wrong.",
+   "file": "audio/s/R-066/5f2bd096.opus",
+   "ps": "nˈOz sˈɛz , “ jˌu ɑɹ ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 1954, Gu helped the government set up the Tangdu Pottery Co.",
+   "key": "76f7f575",
+   "text": "In 1954, Gu helped the government set up the Tangdu Pottery Co.",
+   "file": "audio/s/R-066/76f7f575.opus",
+   "ps": "ɪn nˌIntˈin fˈɪfti fˈɔɹ , ɡˈu hˈɛlpt ðə ɡˈʌvəɹnmənt sˈɛt ˌʌp ðə tˌɑŋdˈu pˈɑTəɹi kˈO"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now I'm looking at our photos and writing my diary.",
+   "key": "c4f85d31",
+   "text": "Now I'm looking at our photos and writing my diary.",
+   "file": "audio/s/R-066/c4f85d31.opus",
+   "ps": "nˈW ˌIm lˈʊkɪŋ æt ˌWəɹ fˈOTˌOz ænd ɹˈITɪŋ mI dˈIəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.",
+   "key": "65797960",
+   "text": "It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.",
+   "file": "audio/s/R-066/65797960.opus",
+   "ps": "ˌɪt wʌz ˈOnli ˈitᵊn wˌɛn pˈipᵊl wɜɹ vˈɛɹi hˈʌŋɡɹi bəkˈʌz ðɛɹ wɜɹ sˌO mˈɛni ʌv ðˌɛm ænd ɪt wˈʌzᵊnt ˈizi tə kˈip ðˌɛm fɹˈɛʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Wow, great! Can I take some photos?",
+   "key": "0086d924",
+   "text": "B: Wow, great! Can I take some photos?",
+   "file": "audio/s/R-066/0086d924.opus",
+   "ps": "bˈi : wˈW , ɡɹˈAt ! kˌæn ˌI tˈAk sˌʌm fˈOTˌOz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Travel is more than taking photos and buying gifts.",
+   "key": "dedbaea4",
+   "text": "Travel is more than taking photos and buying gifts.",
+   "file": "audio/s/R-066/dedbaea4.opus",
+   "ps": "tɹˈævᵊl ɪz mˈɔɹ ðən tˈAkɪŋ fˈOTˌOz ænd bˈIɪŋ ɡˈɪfts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you follow them, you are certain to improve your memory.",
+   "key": "ec97c7b4",
+   "text": "If you follow them, you are certain to improve your memory.",
+   "file": "audio/s/R-066/ec97c7b4.opus",
+   "ps": "ˌɪf ju fˈɑlO ðˌɛm , ju ɑɹ sˈɜɹtᵊn tʊ ɪmpɹˈuv jʊɹ mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, Viola has eaten tomatoes before.",
+   "key": "eacaf10f",
+   "text": "For example, Viola has eaten tomatoes before.",
+   "file": "audio/s/R-066/eacaf10f.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , viˈOlə hæz ˈitᵊn təmˈATOz bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Great!\"",
+   "key": "20f2d32d",
+   "text": "\"Great!\"",
+   "file": "audio/s/R-066/20f2d32d.opus",
+   "ps": "“ ɡɹˈAt ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Name: Fred Smith Class: Eight Grade: Seven Birthday: 2012-9-10",
+   "key": "fb28aa6d",
+   "text": "Name: Fred Smith Class: Eight Grade: Seven Birthday: September 10th, 2012.",
+   "file": "audio/s/R-066/fb28aa6d.opus",
+   "ps": "nˈAm : fɹˈɛd smˈɪθ klˈæs : ˈAt ɡɹˈAd : sˈɛvən bˈɜɹθdˌA : sɛptˈɛmbəɹ tˈɛnθ , twˈɛnti twˈɛlv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most readers felt confused after reading it once.",
+   "key": "7cc6513c",
+   "text": "Most readers felt confused after reading it once.",
+   "file": "audio/s/R-066/7cc6513c.opus",
+   "ps": "mˈOst ɹˈidəɹz fˈɛlt kənfjˈuzd ˈæftəɹ ɹˈidɪŋ ɪt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In this way, khoomei is more than a form of music.",
+   "key": "fb2d59d6",
+   "text": "In this way, khoomei is more than a form of music.",
+   "file": "audio/s/R-066/fb2d59d6.opus",
+   "ps": "ɪn ðɪs wˈA , hˈumA ɪz mˈɔɹ ðən ɐ fˈɔɹm ʌv mjˈuzɪk ."
+  }
+ ]
+}

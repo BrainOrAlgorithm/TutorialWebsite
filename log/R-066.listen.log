@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2311.34it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26214.79it/s]
+R-066: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 1 now pass
+  seed 7: 5 tried, 0 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-066: clips 16 first 10 other seed 4 left 1
+LEFT s 5f2bd096 | Nose says, "You are wrong. | No says you are wrong. / No says you are wrong. | n oʊ s ɛ z j uː ɑːɹ ɹ ɑː ŋ | [('nˈOz', 2, 'z', '-', -8.1)] 0.077 []
