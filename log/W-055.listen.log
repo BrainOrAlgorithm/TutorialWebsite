@@ -1,0 +1,9 @@
+W-055: 156 clips, 152 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN W-055: clips 156 first 152 other seed 0 left 4
+LEFT w sea-of-clouds | sea of clouds. | Next word. See if clouds. / Next word, sea of clouds. | 0.0 []
+LEFT w seating | seating. | Next word, seeding. / Next word. Seating. | 0.0 []
+LEFT w see-as~44b120d8 | see something as something. | Next word. See something is something. / Next word. See something as something. | 0.0 []
+LEFT w see-as~96e970ee | see something as something. | Next word. See something is something. / Next word. See something as something. | 0.0 []

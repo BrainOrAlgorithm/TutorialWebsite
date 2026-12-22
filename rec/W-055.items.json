@@ -1,0 +1,2132 @@
+{
+ "id": "W-055",
+ "unknown": [
+  "seafloor=sˈiflɔɹ"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "save electricity",
+   "pos": "",
+   "key": "save-electricity",
+   "text": "save electricity.",
+   "ps": "sˈAv əlˌɛktɹˈɪsəTi .",
+   "file": "audio/w/save-electricity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save face",
+   "pos": "phr.",
+   "key": "save-face",
+   "text": "save face.",
+   "ps": "sˈAv fˈAs .",
+   "file": "audio/w/save-face.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save face",
+   "pos": "",
+   "key": "save-face",
+   "text": "save face.",
+   "ps": "sˈAv fˈAs .",
+   "file": "audio/w/save-face.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save for",
+   "pos": "phr.",
+   "key": "save-for",
+   "text": "save for.",
+   "ps": "sˈAv fɔɹ .",
+   "file": "audio/w/save-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save ... from ...",
+   "pos": "phr.",
+   "key": "save-from~5c95b888",
+   "text": "save something from something.",
+   "ps": "sˈAv sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/save-from~5c95b888.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save lives",
+   "pos": "phr.",
+   "key": "save-lives",
+   "text": "save lives.",
+   "ps": "sˈAv lˈIvz .",
+   "file": "audio/w/save-lives.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save money",
+   "pos": "",
+   "key": "save-money",
+   "text": "save money.",
+   "ps": "sˈAv mˈʌni .",
+   "file": "audio/w/save-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save money on",
+   "pos": "phr.",
+   "key": "save-money-on",
+   "text": "save money on.",
+   "ps": "sˈAv mˈʌni ˌɔn .",
+   "file": "audio/w/save-money-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save one's life",
+   "pos": "phr.",
+   "key": "save-one-s-life~d70d0d48",
+   "text": "save one's life.",
+   "ps": "sˈAv wˈʌnz lˈIf .",
+   "file": "audio/w/save-one-s-life~d70d0d48.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save sb from ...",
+   "pos": "phr.",
+   "key": "save-sb-from~7739ca19",
+   "text": "save somebody from.",
+   "ps": "sˈAv sˈʌmbədi fɹʌm .",
+   "file": "audio/w/save-sb-from~7739ca19.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save sb. from sth.",
+   "pos": "phr.",
+   "key": "save-sb-from-sth~adf867d4",
+   "text": "save somebody from something.",
+   "ps": "sˈAv sˈʌmbədi fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/save-sb-from-sth~adf867d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save sb time",
+   "pos": "phr.",
+   "key": "save-sb-time",
+   "text": "save somebody time.",
+   "ps": "sˈAv sˈʌmbədi tˈIm .",
+   "file": "audio/w/save-sb-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save the earth",
+   "pos": "",
+   "key": "save-the-earth",
+   "text": "save the earth.",
+   "ps": "sˈAv ði ˈɜɹθ .",
+   "file": "audio/w/save-the-earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save the earth",
+   "pos": "phr.",
+   "key": "save-the-earth",
+   "text": "save the earth.",
+   "ps": "sˈAv ði ˈɜɹθ .",
+   "file": "audio/w/save-the-earth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save time",
+   "pos": "phr.",
+   "key": "save-time",
+   "text": "save time.",
+   "ps": "sˈAv tˈIm .",
+   "file": "audio/w/save-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save water",
+   "pos": "phr.",
+   "key": "save-water",
+   "text": "save water.",
+   "ps": "sˈAv wˈɔTəɹ .",
+   "file": "audio/w/save-water.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saved",
+   "pos": "v.",
+   "key": "saved",
+   "text": "saved.",
+   "ps": "sˈAvd .",
+   "file": "audio/w/saved.opus"
+  },
+  {
+   "kind": "w",
+   "w": "savings",
+   "pos": "n.",
+   "key": "savings",
+   "text": "savings.",
+   "ps": "sˈAvɪŋz .",
+   "file": "audio/w/savings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "savings",
+   "pos": "",
+   "key": "savings",
+   "text": "savings.",
+   "ps": "sˈAvɪŋz .",
+   "file": "audio/w/savings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "savor",
+   "pos": "v.",
+   "key": "savor",
+   "text": "savor.",
+   "ps": "sˈAvəɹ .",
+   "file": "audio/w/savor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saw",
+   "pos": "v.",
+   "key": "saw",
+   "text": "saw.",
+   "ps": "sˈɔ .",
+   "file": "audio/w/saw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say",
+   "pos": "v.",
+   "key": "say",
+   "text": "say.",
+   "ps": "sˈA .",
+   "file": "audio/w/say.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say a lot about",
+   "pos": "phr.",
+   "key": "say-a-lot-about",
+   "text": "say a lot about.",
+   "ps": "sˈA ɐ lˈɑt əbˈWt .",
+   "file": "audio/w/say-a-lot-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say goodbye",
+   "pos": "phr.",
+   "key": "say-goodbye",
+   "text": "say goodbye.",
+   "ps": "sˈA ɡˌʊdbˈI .",
+   "file": "audio/w/say-goodbye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say goodbye to",
+   "pos": "phr.",
+   "key": "say-goodbye-to",
+   "text": "say goodbye to.",
+   "ps": "sˈA ɡˌʊdbˈI tu .",
+   "file": "audio/w/say-goodbye-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say goodbye to",
+   "pos": "",
+   "key": "say-goodbye-to",
+   "text": "say goodbye to.",
+   "ps": "sˈA ɡˌʊdbˈI tu .",
+   "file": "audio/w/say-goodbye-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say hello",
+   "pos": "phr.",
+   "key": "say-hello",
+   "text": "say hello.",
+   "ps": "sˈA həlˈO .",
+   "file": "audio/w/say-hello.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say no",
+   "pos": "phr.",
+   "key": "say-no",
+   "text": "say no.",
+   "ps": "sˈA nˈO .",
+   "file": "audio/w/say-no.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say no",
+   "pos": "",
+   "key": "say-no",
+   "text": "say no.",
+   "ps": "sˈA nˈO .",
+   "file": "audio/w/say-no.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say no to",
+   "pos": "phr.",
+   "key": "say-no-to",
+   "text": "say no to.",
+   "ps": "sˈA nˈO tu .",
+   "file": "audio/w/say-no-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say no to",
+   "pos": "",
+   "key": "say-no-to",
+   "text": "say no to.",
+   "ps": "sˈA nˈO tu .",
+   "file": "audio/w/say-no-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say sorry about",
+   "pos": "phr.",
+   "key": "say-sorry-about",
+   "text": "say sorry about.",
+   "ps": "sˈA sˈɔɹi əbˈWt .",
+   "file": "audio/w/say-sorry-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say sorry for",
+   "pos": "phr.",
+   "key": "say-sorry-for",
+   "text": "say sorry for.",
+   "ps": "sˈA sˈɔɹi fɔɹ .",
+   "file": "audio/w/say-sorry-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say thanks",
+   "pos": "",
+   "key": "say-thanks",
+   "text": "say thanks.",
+   "ps": "sˈA θˈæŋks .",
+   "file": "audio/w/say-thanks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say thanks to",
+   "pos": "phr.",
+   "key": "say-thanks-to",
+   "text": "say thanks to.",
+   "ps": "sˈA θˈæŋks tu .",
+   "file": "audio/w/say-thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say to oneself",
+   "pos": "phr.",
+   "key": "say-to-oneself",
+   "text": "say to oneself.",
+   "ps": "sˈA tə wˌʌnsˈɛlf .",
+   "file": "audio/w/say-to-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say to oneself",
+   "pos": "",
+   "key": "say-to-oneself",
+   "text": "say to oneself.",
+   "ps": "sˈA tə wˌʌnsˈɛlf .",
+   "file": "audio/w/say-to-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say yes to",
+   "pos": "phr.",
+   "key": "say-yes-to",
+   "text": "say yes to.",
+   "ps": "sˈA jˈɛs tu .",
+   "file": "audio/w/say-yes-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saying",
+   "pos": "v.",
+   "key": "saying",
+   "text": "saying.",
+   "ps": "sˈAɪŋ .",
+   "file": "audio/w/saying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saying",
+   "pos": "n.",
+   "key": "saying",
+   "text": "saying.",
+   "ps": "sˈAɪŋ .",
+   "file": "audio/w/saying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saying",
+   "pos": "",
+   "key": "saying",
+   "text": "saying.",
+   "ps": "sˈAɪŋ .",
+   "file": "audio/w/saying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sayings",
+   "pos": "n.",
+   "key": "sayings",
+   "text": "sayings.",
+   "ps": "sˈAɪŋz .",
+   "file": "audio/w/sayings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "says",
+   "pos": "v.",
+   "key": "says",
+   "text": "says.",
+   "ps": "sˈɛz .",
+   "file": "audio/w/says.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scaffold",
+   "pos": "n.",
+   "key": "scaffold",
+   "text": "scaffold.",
+   "ps": "skˈæfəld .",
+   "file": "audio/w/scaffold.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scale",
+   "pos": "n.",
+   "key": "scale",
+   "text": "scale.",
+   "ps": "skˈAl .",
+   "file": "audio/w/scale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scale",
+   "pos": "",
+   "key": "scale",
+   "text": "scale.",
+   "ps": "skˈAl .",
+   "file": "audio/w/scale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scan",
+   "pos": "v.",
+   "key": "scan",
+   "text": "scan.",
+   "ps": "skˈæn .",
+   "file": "audio/w/scan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scan",
+   "pos": "",
+   "key": "scan",
+   "text": "scan.",
+   "ps": "skˈæn .",
+   "file": "audio/w/scan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scan QR codes",
+   "pos": "",
+   "key": "scan-qr-codes~e71f96e1",
+   "text": "scan QR codes.",
+   "ps": "skˈæn kjˌuˈɑɹ kˈOdz .",
+   "file": "audio/w/scan-qr-codes~e71f96e1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scar",
+   "pos": "n.",
+   "key": "scar",
+   "text": "scar.",
+   "ps": "skˈɑɹ .",
+   "file": "audio/w/scar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scar",
+   "pos": "",
+   "key": "scar",
+   "text": "scar.",
+   "ps": "skˈɑɹ .",
+   "file": "audio/w/scar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scared",
+   "pos": "adj.",
+   "key": "scared",
+   "text": "scared.",
+   "ps": "skˈɛɹd .",
+   "file": "audio/w/scared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scared",
+   "pos": "",
+   "key": "scared",
+   "text": "scared.",
+   "ps": "skˈɛɹd .",
+   "file": "audio/w/scared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scarf",
+   "pos": "",
+   "key": "scarf",
+   "text": "scarf.",
+   "ps": "skˈɑɹf .",
+   "file": "audio/w/scarf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scarf",
+   "pos": "n.",
+   "key": "scarf",
+   "text": "scarf.",
+   "ps": "skˈɑɹf .",
+   "file": "audio/w/scarf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scarves",
+   "pos": "n.",
+   "key": "scarves",
+   "text": "scarves.",
+   "ps": "skˈɑɹvz .",
+   "file": "audio/w/scarves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scary",
+   "pos": "",
+   "key": "scary",
+   "text": "scary.",
+   "ps": "skˈɛɹi .",
+   "file": "audio/w/scary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scary",
+   "pos": "adj.",
+   "key": "scary",
+   "text": "scary.",
+   "ps": "skˈɛɹi .",
+   "file": "audio/w/scary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scene",
+   "pos": "n.",
+   "key": "scene",
+   "text": "scene.",
+   "ps": "sˈin .",
+   "file": "audio/w/scene.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scene",
+   "pos": "",
+   "key": "scene",
+   "text": "scene.",
+   "ps": "sˈin .",
+   "file": "audio/w/scene.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenery",
+   "pos": "n.",
+   "key": "scenery",
+   "text": "scenery.",
+   "ps": "sˈinəɹi .",
+   "file": "audio/w/scenery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenery",
+   "pos": "",
+   "key": "scenery",
+   "text": "scenery.",
+   "ps": "sˈinəɹi .",
+   "file": "audio/w/scenery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenic area",
+   "pos": "n.",
+   "key": "scenic-area",
+   "text": "scenic area.",
+   "ps": "sˈinɪk ˈɛɹiə .",
+   "file": "audio/w/scenic-area.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenic area",
+   "pos": "",
+   "key": "scenic-area",
+   "text": "scenic area.",
+   "ps": "sˈinɪk ˈɛɹiə .",
+   "file": "audio/w/scenic-area.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenic spot",
+   "pos": "phr.",
+   "key": "scenic-spot",
+   "text": "scenic spot.",
+   "ps": "sˈinɪk spˈɑt .",
+   "file": "audio/w/scenic-spot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scenic spot",
+   "pos": "",
+   "key": "scenic-spot",
+   "text": "scenic spot.",
+   "ps": "sˈinɪk spˈɑt .",
+   "file": "audio/w/scenic-spot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scent",
+   "pos": "n.",
+   "key": "scent",
+   "text": "scent.",
+   "ps": "sˈɛnt .",
+   "file": "audio/w/scent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scent",
+   "pos": "",
+   "key": "scent",
+   "text": "scent.",
+   "ps": "sˈɛnt .",
+   "file": "audio/w/scent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schedule",
+   "pos": "n.",
+   "key": "schedule",
+   "text": "schedule.",
+   "ps": "skˈɛʤˌul .",
+   "file": "audio/w/schedule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schedule",
+   "pos": "",
+   "key": "schedule",
+   "text": "schedule.",
+   "ps": "skˈɛʤˌul .",
+   "file": "audio/w/schedule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scholar",
+   "pos": "n.",
+   "key": "scholar",
+   "text": "scholar.",
+   "ps": "skˈɑləɹ .",
+   "file": "audio/w/scholar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scholarship",
+   "pos": "n.",
+   "key": "scholarship",
+   "text": "scholarship.",
+   "ps": "skˈɑləɹʃˌɪp .",
+   "file": "audio/w/scholarship.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school",
+   "pos": "n.",
+   "key": "school",
+   "text": "school.",
+   "ps": "skˈul .",
+   "file": "audio/w/school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school bus",
+   "pos": "phr.",
+   "key": "school-bus",
+   "text": "school bus.",
+   "ps": "skˈul bˈʌs .",
+   "file": "audio/w/school-bus.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school day",
+   "pos": "phr.",
+   "key": "school-day",
+   "text": "school day.",
+   "ps": "skˈul dˈA .",
+   "file": "audio/w/school-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school gate",
+   "pos": "",
+   "key": "school-gate",
+   "text": "school gate.",
+   "ps": "skˈul ɡˈAt .",
+   "file": "audio/w/school-gate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school gate",
+   "pos": "n.",
+   "key": "school-gate",
+   "text": "school gate.",
+   "ps": "skˈul ɡˈAt .",
+   "file": "audio/w/school-gate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school gate",
+   "pos": "phr.",
+   "key": "school-gate",
+   "text": "school gate.",
+   "ps": "skˈul ɡˈAt .",
+   "file": "audio/w/school-gate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school hall",
+   "pos": "",
+   "key": "school-hall",
+   "text": "school hall.",
+   "ps": "skˈul hˈɔl .",
+   "file": "audio/w/school-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school hall",
+   "pos": "n.",
+   "key": "school-hall",
+   "text": "school hall.",
+   "ps": "skˈul hˈɔl .",
+   "file": "audio/w/school-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school hall",
+   "pos": "phr.",
+   "key": "school-hall",
+   "text": "school hall.",
+   "ps": "skˈul hˈɔl .",
+   "file": "audio/w/school-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school ID card",
+   "pos": "",
+   "key": "school-id-card~d433e708",
+   "text": "school ID card.",
+   "ps": "skˈul ˌIdˈi kˈɑɹd .",
+   "file": "audio/w/school-id-card~d433e708.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school ID card",
+   "pos": "phr.",
+   "key": "school-id-card~d433e708",
+   "text": "school ID card.",
+   "ps": "skˈul ˌIdˈi kˈɑɹd .",
+   "file": "audio/w/school-id-card~d433e708.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school life",
+   "pos": "phr.",
+   "key": "school-life",
+   "text": "school life.",
+   "ps": "skˈul lˈIf .",
+   "file": "audio/w/school-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school life",
+   "pos": "",
+   "key": "school-life",
+   "text": "school life.",
+   "ps": "skˈul lˈIf .",
+   "file": "audio/w/school-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school things",
+   "pos": "phr.",
+   "key": "school-things",
+   "text": "school things.",
+   "ps": "skˈul θˈɪŋz .",
+   "file": "audio/w/school-things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school things",
+   "pos": "",
+   "key": "school-things",
+   "text": "school things.",
+   "ps": "skˈul θˈɪŋz .",
+   "file": "audio/w/school-things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school things",
+   "pos": "n.",
+   "key": "school-things",
+   "text": "school things.",
+   "ps": "skˈul θˈɪŋz .",
+   "file": "audio/w/school-things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school trip",
+   "pos": "phr.",
+   "key": "school-trip",
+   "text": "school trip.",
+   "ps": "skˈul tɹˈɪp .",
+   "file": "audio/w/school-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school trip",
+   "pos": "",
+   "key": "school-trip",
+   "text": "school trip.",
+   "ps": "skˈul tɹˈɪp .",
+   "file": "audio/w/school-trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school uniform",
+   "pos": "",
+   "key": "school-uniform",
+   "text": "school uniform.",
+   "ps": "skˈul jˈunəfˌɔɹm .",
+   "file": "audio/w/school-uniform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school uniform",
+   "pos": "phr.",
+   "key": "school-uniform",
+   "text": "school uniform.",
+   "ps": "skˈul jˈunəfˌɔɹm .",
+   "file": "audio/w/school-uniform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school visit",
+   "pos": "",
+   "key": "school-visit",
+   "text": "school visit.",
+   "ps": "skˈul vˈɪzət .",
+   "file": "audio/w/school-visit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school yard",
+   "pos": "phr.",
+   "key": "school-yard",
+   "text": "school yard.",
+   "ps": "skˈul jˈɑɹd .",
+   "file": "audio/w/school-yard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school year",
+   "pos": "n.",
+   "key": "school-year",
+   "text": "school year.",
+   "ps": "skˈul jˈɪɹ .",
+   "file": "audio/w/school-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolbag",
+   "pos": "n.",
+   "key": "schoolbag",
+   "text": "schoolbag.",
+   "ps": "skˈulbæɡ .",
+   "file": "audio/w/schoolbag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolbag",
+   "pos": "",
+   "key": "schoolbag",
+   "text": "schoolbag.",
+   "ps": "skˈulbæɡ .",
+   "file": "audio/w/schoolbag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schooling",
+   "pos": "n.",
+   "key": "schooling",
+   "text": "schooling.",
+   "ps": "skˈulɪŋ .",
+   "file": "audio/w/schooling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolmate",
+   "pos": "",
+   "key": "schoolmate",
+   "text": "schoolmate.",
+   "ps": "skˈulmˌAt .",
+   "file": "audio/w/schoolmate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolmate",
+   "pos": "n.",
+   "key": "schoolmate",
+   "text": "schoolmate.",
+   "ps": "skˈulmˌAt .",
+   "file": "audio/w/schoolmate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schools",
+   "pos": "n.",
+   "key": "schools",
+   "text": "schools.",
+   "ps": "skˈulz .",
+   "file": "audio/w/schools.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolwork",
+   "pos": "n.",
+   "key": "schoolwork",
+   "text": "schoolwork.",
+   "ps": "skˈulwˌɜɹk .",
+   "file": "audio/w/schoolwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolwork",
+   "pos": "",
+   "key": "schoolwork",
+   "text": "schoolwork.",
+   "ps": "skˈulwˌɜɹk .",
+   "file": "audio/w/schoolwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolyard",
+   "pos": "n.",
+   "key": "schoolyard",
+   "text": "schoolyard.",
+   "ps": "skˈuljˌɑɹd .",
+   "file": "audio/w/schoolyard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolyard",
+   "pos": "",
+   "key": "schoolyard",
+   "text": "schoolyard.",
+   "ps": "skˈuljˌɑɹd .",
+   "file": "audio/w/schoolyard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sci-fi",
+   "pos": "n.",
+   "key": "sci-fi~8fddd3ec",
+   "text": "sci-fi.",
+   "ps": "sˈIfˌI .",
+   "file": "audio/w/sci-fi~8fddd3ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science",
+   "pos": "n.",
+   "key": "science",
+   "text": "science.",
+   "ps": "sˈIəns .",
+   "file": "audio/w/science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science",
+   "pos": "",
+   "key": "science",
+   "text": "science.",
+   "ps": "sˈIəns .",
+   "file": "audio/w/science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science and technology",
+   "pos": "phr.",
+   "key": "science-and-technology",
+   "text": "science and technology.",
+   "ps": "sˈIəns ænd tɛknˈɑləʤi .",
+   "file": "audio/w/science-and-technology.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Science and Technology Festival",
+   "pos": "phr.",
+   "key": "science-and-technology-festival~ae3fda3a",
+   "text": "Science and Technology Festival.",
+   "ps": "sˈIəns ænd tɛknˈɑləʤi fˈɛstəvᵊl .",
+   "file": "audio/w/science-and-technology-festival~ae3fda3a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Science and Technology Festival",
+   "pos": "",
+   "key": "science-and-technology-festival~ae3fda3a",
+   "text": "Science and Technology Festival.",
+   "ps": "sˈIəns ænd tɛknˈɑləʤi fˈɛstəvᵊl .",
+   "file": "audio/w/science-and-technology-festival~ae3fda3a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science building",
+   "pos": "",
+   "key": "science-building",
+   "text": "science building.",
+   "ps": "sˈIəns bˈɪldɪŋ .",
+   "file": "audio/w/science-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science building",
+   "pos": "phr.",
+   "key": "science-building",
+   "text": "science building.",
+   "ps": "sˈIəns bˈɪldɪŋ .",
+   "file": "audio/w/science-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science club",
+   "pos": "",
+   "key": "science-club",
+   "text": "science club.",
+   "ps": "sˈIəns klˈʌb .",
+   "file": "audio/w/science-club.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science club",
+   "pos": "phr.",
+   "key": "science-club",
+   "text": "science club.",
+   "ps": "sˈIəns klˈʌb .",
+   "file": "audio/w/science-club.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science fair",
+   "pos": "",
+   "key": "science-fair",
+   "text": "science fair.",
+   "ps": "sˈIəns fˈɛɹ .",
+   "file": "audio/w/science-fair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science fiction",
+   "pos": "phr.",
+   "key": "science-fiction",
+   "text": "science fiction.",
+   "ps": "sˈIəns fˈɪkʃən .",
+   "file": "audio/w/science-fiction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science fiction",
+   "pos": "",
+   "key": "science-fiction",
+   "text": "science fiction.",
+   "ps": "sˈIəns fˈɪkʃən .",
+   "file": "audio/w/science-fiction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science lab",
+   "pos": "",
+   "key": "science-lab",
+   "text": "science lab.",
+   "ps": "sˈIəns lˈæb .",
+   "file": "audio/w/science-lab.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science magazine",
+   "pos": "",
+   "key": "science-magazine",
+   "text": "science magazine.",
+   "ps": "sˈIəns mˈæɡəzˌin .",
+   "file": "audio/w/science-magazine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science museum",
+   "pos": "",
+   "key": "science-museum",
+   "text": "science museum.",
+   "ps": "sˈIəns mjuzˈiəm .",
+   "file": "audio/w/science-museum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science museum",
+   "pos": "phr.",
+   "key": "science-museum",
+   "text": "science museum.",
+   "ps": "sˈIəns mjuzˈiəm .",
+   "file": "audio/w/science-museum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science project",
+   "pos": "n.",
+   "key": "science-project",
+   "text": "science project.",
+   "ps": "sˈIəns pɹˈɑʤˌɛkt .",
+   "file": "audio/w/science-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientific",
+   "pos": "adj.",
+   "key": "scientific",
+   "text": "scientific.",
+   "ps": "sˌIəntˈɪfɪk .",
+   "file": "audio/w/scientific.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientific",
+   "pos": "",
+   "key": "scientific",
+   "text": "scientific.",
+   "ps": "sˌIəntˈɪfɪk .",
+   "file": "audio/w/scientific.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientifically",
+   "pos": "adv.",
+   "key": "scientifically",
+   "text": "scientifically.",
+   "ps": "sˌIəntˈɪfəkᵊli .",
+   "file": "audio/w/scientifically.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientist",
+   "pos": "n.",
+   "key": "scientist",
+   "text": "scientist.",
+   "ps": "sˈIəntɪst .",
+   "file": "audio/w/scientist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientist",
+   "pos": "",
+   "key": "scientist",
+   "text": "scientist.",
+   "ps": "sˈIəntɪst .",
+   "file": "audio/w/scientist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scientists",
+   "pos": "n.",
+   "key": "scientists",
+   "text": "scientists.",
+   "ps": "sˈIəntɪsts .",
+   "file": "audio/w/scientists.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scissors",
+   "pos": "n.",
+   "key": "scissors",
+   "text": "scissors.",
+   "ps": "sˈɪzəɹz .",
+   "file": "audio/w/scissors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scissors",
+   "pos": "",
+   "key": "scissors",
+   "text": "scissors.",
+   "ps": "sˈɪzəɹz .",
+   "file": "audio/w/scissors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "score",
+   "pos": "n.",
+   "key": "score",
+   "text": "score.",
+   "ps": "skˈɔɹ .",
+   "file": "audio/w/score.opus"
+  },
+  {
+   "kind": "w",
+   "w": "score",
+   "pos": "",
+   "key": "score",
+   "text": "score.",
+   "ps": "skˈɔɹ .",
+   "file": "audio/w/score.opus"
+  },
+  {
+   "kind": "w",
+   "w": "score",
+   "pos": "v.",
+   "key": "score",
+   "text": "score.",
+   "ps": "skˈɔɹ .",
+   "file": "audio/w/score.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scramble",
+   "pos": "v.",
+   "key": "scramble",
+   "text": "scramble.",
+   "ps": "skɹˈæmbᵊl .",
+   "file": "audio/w/scramble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scraps",
+   "pos": "n.",
+   "key": "scraps",
+   "text": "scraps.",
+   "ps": "skɹˈæps .",
+   "file": "audio/w/scraps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scraps",
+   "pos": "",
+   "key": "scraps",
+   "text": "scraps.",
+   "ps": "skɹˈæps .",
+   "file": "audio/w/scraps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scream",
+   "pos": "v.",
+   "key": "scream",
+   "text": "scream.",
+   "ps": "skɹˈim .",
+   "file": "audio/w/scream.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screamed",
+   "pos": "v.",
+   "key": "screamed",
+   "text": "screamed.",
+   "ps": "skɹˈimd .",
+   "file": "audio/w/screamed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen",
+   "pos": "",
+   "key": "screen",
+   "text": "screen.",
+   "ps": "skɹˈin .",
+   "file": "audio/w/screen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen",
+   "pos": "n.",
+   "key": "screen",
+   "text": "screen.",
+   "ps": "skɹˈin .",
+   "file": "audio/w/screen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen saver",
+   "pos": "phr.",
+   "key": "screen-saver",
+   "text": "screen saver.",
+   "ps": "skɹˈin sˈAvəɹ .",
+   "file": "audio/w/screen-saver.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen saver",
+   "pos": "",
+   "key": "screen-saver",
+   "text": "screen saver.",
+   "ps": "skɹˈin sˈAvəɹ .",
+   "file": "audio/w/screen-saver.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen time",
+   "pos": "n.",
+   "key": "screen-time",
+   "text": "screen time.",
+   "ps": "skɹˈin tˈIm .",
+   "file": "audio/w/screen-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen time",
+   "pos": "",
+   "key": "screen-time",
+   "text": "screen time.",
+   "ps": "skɹˈin tˈIm .",
+   "file": "audio/w/screen-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen time",
+   "pos": "phr.",
+   "key": "screen-time",
+   "text": "screen time.",
+   "ps": "skɹˈin tˈIm .",
+   "file": "audio/w/screen-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "script",
+   "pos": "n.",
+   "key": "script",
+   "text": "script.",
+   "ps": "skɹˈɪpt .",
+   "file": "audio/w/script.opus"
+  },
+  {
+   "kind": "w",
+   "w": "script",
+   "pos": "",
+   "key": "script",
+   "text": "script.",
+   "ps": "skɹˈɪpt .",
+   "file": "audio/w/script.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sculpture",
+   "pos": "n.",
+   "key": "sculpture",
+   "text": "sculpture.",
+   "ps": "skˈʌlpʧəɹ .",
+   "file": "audio/w/sculpture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sculpture",
+   "pos": "",
+   "key": "sculpture",
+   "text": "sculpture.",
+   "ps": "skˈʌlpʧəɹ .",
+   "file": "audio/w/sculpture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea",
+   "pos": "n.",
+   "key": "sea",
+   "text": "sea.",
+   "ps": "sˈi .",
+   "file": "audio/w/sea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea fishing",
+   "pos": "phr.",
+   "key": "sea-fishing",
+   "text": "sea fishing.",
+   "ps": "sˈi fˈɪʃɪŋ .",
+   "file": "audio/w/sea-fishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea fishing",
+   "pos": "",
+   "key": "sea-fishing",
+   "text": "sea fishing.",
+   "ps": "sˈi fˈɪʃɪŋ .",
+   "file": "audio/w/sea-fishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea level",
+   "pos": "phr.",
+   "key": "sea-level",
+   "text": "sea level.",
+   "ps": "sˈi lˈɛvᵊl .",
+   "file": "audio/w/sea-level.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea of clouds",
+   "pos": "",
+   "key": "sea-of-clouds",
+   "text": "sea of clouds.",
+   "ps": "sˈi ʌv klˈWdz .",
+   "file": "audio/w/sea-of-clouds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seafloor",
+   "pos": "n.",
+   "key": "seafloor",
+   "text": "seafloor.",
+   "ps": "sˈiflɔɹ .",
+   "file": "audio/w/seafloor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seafloor",
+   "pos": "",
+   "key": "seafloor",
+   "text": "seafloor.",
+   "ps": "sˈiflɔɹ .",
+   "file": "audio/w/seafloor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seafood",
+   "pos": "n.",
+   "key": "seafood",
+   "text": "seafood.",
+   "ps": "sˈifˌud .",
+   "file": "audio/w/seafood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seal",
+   "pos": "n.",
+   "key": "seal",
+   "text": "seal.",
+   "ps": "sˈiᵊl .",
+   "file": "audio/w/seal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "search",
+   "pos": "n.",
+   "key": "search",
+   "text": "search.",
+   "ps": "sˈɜɹʧ .",
+   "file": "audio/w/search.opus"
+  },
+  {
+   "kind": "w",
+   "w": "search",
+   "pos": "v.",
+   "key": "search",
+   "text": "search.",
+   "ps": "sˈɜɹʧ .",
+   "file": "audio/w/search.opus"
+  },
+  {
+   "kind": "w",
+   "w": "search for",
+   "pos": "v. phr.",
+   "key": "search-for",
+   "text": "search for.",
+   "ps": "sˈɜɹʧ fɔɹ .",
+   "file": "audio/w/search-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "search for",
+   "pos": "",
+   "key": "search-for",
+   "text": "search for.",
+   "ps": "sˈɜɹʧ fɔɹ .",
+   "file": "audio/w/search-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "search for",
+   "pos": "phr.",
+   "key": "search-for",
+   "text": "search for.",
+   "ps": "sˈɜɹʧ fɔɹ .",
+   "file": "audio/w/search-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searched",
+   "pos": "v.",
+   "key": "searched",
+   "text": "searched.",
+   "ps": "sˈɜɹʧt .",
+   "file": "audio/w/searched.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searched for",
+   "pos": "v. phr.",
+   "key": "searched-for",
+   "text": "searched for.",
+   "ps": "sˈɜɹʧt fɔɹ .",
+   "file": "audio/w/searched-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searching",
+   "pos": "v.",
+   "key": "searching",
+   "text": "searching.",
+   "ps": "sˈɜɹʧɪŋ .",
+   "file": "audio/w/searching.opus"
+  },
+  {
+   "kind": "w",
+   "w": "season",
+   "pos": "n.",
+   "key": "season",
+   "text": "season.",
+   "ps": "sˈizᵊn .",
+   "file": "audio/w/season.opus"
+  },
+  {
+   "kind": "w",
+   "w": "season",
+   "pos": "",
+   "key": "season",
+   "text": "season.",
+   "ps": "sˈizᵊn .",
+   "file": "audio/w/season.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat",
+   "pos": "n.",
+   "key": "seat",
+   "text": "seat.",
+   "ps": "sˈit .",
+   "file": "audio/w/seat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat",
+   "pos": "",
+   "key": "seat",
+   "text": "seat.",
+   "ps": "sˈit .",
+   "file": "audio/w/seat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat belt",
+   "pos": "",
+   "key": "seat-belt",
+   "text": "seat belt.",
+   "ps": "sˈit bˈɛlt .",
+   "file": "audio/w/seat-belt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat belt",
+   "pos": "n.",
+   "key": "seat-belt",
+   "text": "seat belt.",
+   "ps": "sˈit bˈɛlt .",
+   "file": "audio/w/seat-belt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seated",
+   "pos": "adj.",
+   "key": "seated",
+   "text": "seated.",
+   "ps": "sˈiTᵻd .",
+   "file": "audio/w/seated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seating",
+   "pos": "n.",
+   "key": "seating",
+   "text": "seating.",
+   "ps": "sˈiTɪŋ .",
+   "file": "audio/w/seating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seaweed",
+   "pos": "n.",
+   "key": "seaweed",
+   "text": "seaweed.",
+   "ps": "sˈiwˌid .",
+   "file": "audio/w/seaweed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second",
+   "pos": "num.",
+   "key": "second",
+   "text": "second.",
+   "ps": "sˈɛkənd .",
+   "file": "audio/w/second.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second",
+   "pos": "adv.",
+   "key": "second",
+   "text": "second.",
+   "ps": "sˈɛkənd .",
+   "file": "audio/w/second.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second",
+   "pos": "adj.",
+   "key": "second",
+   "text": "second.",
+   "ps": "sˈɛkənd .",
+   "file": "audio/w/second.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second",
+   "pos": "",
+   "key": "second",
+   "text": "second.",
+   "ps": "sˈɛkənd .",
+   "file": "audio/w/second.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second",
+   "pos": "n.",
+   "key": "second",
+   "text": "second.",
+   "ps": "sˈɛkənd .",
+   "file": "audio/w/second.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second-hand",
+   "pos": "adj.",
+   "key": "second-hand~d8c2f761",
+   "text": "second-hand.",
+   "ps": "sˈɛkəndhˌænd .",
+   "file": "audio/w/second-hand~d8c2f761.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second-hand",
+   "pos": "",
+   "key": "second-hand~d8c2f761",
+   "text": "second-hand.",
+   "ps": "sˈɛkəndhˌænd .",
+   "file": "audio/w/second-hand~d8c2f761.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secondly",
+   "pos": "adv.",
+   "key": "secondly",
+   "text": "secondly.",
+   "ps": "sˈɛkəndli .",
+   "file": "audio/w/secondly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secret",
+   "pos": "n.",
+   "key": "secret",
+   "text": "secret.",
+   "ps": "sˈikɹət .",
+   "file": "audio/w/secret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secret",
+   "pos": "",
+   "key": "secret",
+   "text": "secret.",
+   "ps": "sˈikɹət .",
+   "file": "audio/w/secret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secret",
+   "pos": "adj.",
+   "key": "secret",
+   "text": "secret.",
+   "ps": "sˈikɹət .",
+   "file": "audio/w/secret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secretly",
+   "pos": "adv.",
+   "key": "secretly",
+   "text": "secretly.",
+   "ps": "sˈikɹətli .",
+   "file": "audio/w/secretly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secretly",
+   "pos": "",
+   "key": "secretly",
+   "text": "secretly.",
+   "ps": "sˈikɹətli .",
+   "file": "audio/w/secretly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secrets",
+   "pos": "n.",
+   "key": "secrets",
+   "text": "secrets.",
+   "ps": "sˈikɹəts .",
+   "file": "audio/w/secrets.opus"
+  },
+  {
+   "kind": "w",
+   "w": "section",
+   "pos": "n.",
+   "key": "section",
+   "text": "section.",
+   "ps": "sˈɛkʃən .",
+   "file": "audio/w/section.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sections",
+   "pos": "n.",
+   "key": "sections",
+   "text": "sections.",
+   "ps": "sˈɛkʃənz .",
+   "file": "audio/w/sections.opus"
+  },
+  {
+   "kind": "w",
+   "w": "security",
+   "pos": "n.",
+   "key": "security",
+   "text": "security.",
+   "ps": "səkjˈʊɹəTi .",
+   "file": "audio/w/security.opus"
+  },
+  {
+   "kind": "w",
+   "w": "security",
+   "pos": "",
+   "key": "security",
+   "text": "security.",
+   "ps": "səkjˈʊɹəTi .",
+   "file": "audio/w/security.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sedentary",
+   "pos": "",
+   "key": "sedentary",
+   "text": "sedentary.",
+   "ps": "sˈɛdᵊntˌɛɹi .",
+   "file": "audio/w/sedentary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see",
+   "pos": "v.",
+   "key": "see",
+   "text": "see.",
+   "ps": "sˈi .",
+   "file": "audio/w/see.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see",
+   "pos": "",
+   "key": "see",
+   "text": "see.",
+   "ps": "sˈi .",
+   "file": "audio/w/see.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a dentist",
+   "pos": "",
+   "key": "see-a-dentist",
+   "text": "see a dentist.",
+   "ps": "sˈi ɐ dˈɛntɪst .",
+   "file": "audio/w/see-a-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a doctor",
+   "pos": "phr.",
+   "key": "see-a-doctor",
+   "text": "see a doctor.",
+   "ps": "sˈi ɐ dˈɑktəɹ .",
+   "file": "audio/w/see-a-doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a doctor",
+   "pos": "",
+   "key": "see-a-doctor",
+   "text": "see a doctor.",
+   "ps": "sˈi ɐ dˈɑktəɹ .",
+   "file": "audio/w/see-a-doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a film",
+   "pos": "",
+   "key": "see-a-film",
+   "text": "see a film.",
+   "ps": "sˈi ɐ fˈɪlm .",
+   "file": "audio/w/see-a-film.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see ... as ...",
+   "pos": "phr.",
+   "key": "see-as~44b120d8",
+   "text": "see something as something.",
+   "ps": "sˈi sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-as~44b120d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see ... as",
+   "pos": "phr.",
+   "key": "see-as~96e970ee",
+   "text": "see something as something.",
+   "ps": "sˈi sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-as~96e970ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb do sth",
+   "pos": "phr.",
+   "key": "see-sb-do-sth",
+   "text": "see somebody do something.",
+   "ps": "sˈi sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-sb-do-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb doing",
+   "pos": "phr.",
+   "key": "see-sb-doing",
+   "text": "see somebody doing.",
+   "ps": "sˈi sˈʌmbədi dˈuɪŋ .",
+   "file": "audio/w/see-sb-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb. doing",
+   "pos": "phr.",
+   "key": "see-sb-doing~d81df4ae",
+   "text": "see somebody doing.",
+   "ps": "sˈi sˈʌmbədi dˈuɪŋ .",
+   "file": "audio/w/see-sb-doing~d81df4ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb doing sth",
+   "pos": "phr.",
+   "key": "see-sb-doing-sth",
+   "text": "see somebody doing something.",
+   "ps": "sˈi sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-sb-doing-sth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb. doing sth.",
+   "pos": "phr.",
+   "key": "see-sb-doing-sth~66fc2a93",
+   "text": "see somebody doing something.",
+   "ps": "sˈi sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/see-sb-doing-sth~66fc2a93.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb. off",
+   "pos": "phr.",
+   "key": "see-sb-off~473204e4",
+   "text": "see somebody off.",
+   "ps": "sˈi sˈʌmbədi ˈɔf .",
+   "file": "audio/w/see-sb-off~473204e4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb. off",
+   "pos": "",
+   "key": "see-sb-off~473204e4",
+   "text": "see somebody off.",
+   "ps": "sˈi sˈʌmbədi ˈɔf .",
+   "file": "audio/w/see-sb-off~473204e4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sb./sth. doing",
+   "pos": "phr.",
+   "key": "see-sb-sth-doing~4c5fa72c",
+   "text": "see somebody or something doing.",
+   "ps": "sˈi sˈʌmbədi ɔɹ sˈʌmθˌɪŋ dˈuɪŋ .",
+   "file": "audio/w/see-sb-sth-doing~4c5fa72c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sth. do",
+   "pos": "phr.",
+   "key": "see-sth-do~ce711ad6",
+   "text": "see something do.",
+   "ps": "sˈi sˈʌmθˌɪŋ dˈu .",
+   "file": "audio/w/see-sth-do~ce711ad6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sth through",
+   "pos": "phr.",
+   "key": "see-sth-through",
+   "text": "see something through.",
+   "ps": "sˈi sˈʌmθˌɪŋ θɹˈu .",
+   "file": "audio/w/see-sth-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see sth through",
+   "pos": "",
+   "key": "see-sth-through",
+   "text": "see something through.",
+   "ps": "sˈi sˈʌmθˌɪŋ θɹˈu .",
+   "file": "audio/w/see-sth-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see the bigger picture",
+   "pos": "phr.",
+   "key": "see-the-bigger-picture",
+   "text": "see the bigger picture.",
+   "ps": "sˈi ðə bˈɪɡəɹ pˈɪkʧəɹ .",
+   "file": "audio/w/see-the-bigger-picture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see the bigger picture",
+   "pos": "",
+   "key": "see-the-bigger-picture",
+   "text": "see the bigger picture.",
+   "ps": "sˈi ðə bˈɪɡəɹ pˈɪkʧəɹ .",
+   "file": "audio/w/see-the-bigger-picture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see the dentist",
+   "pos": "",
+   "key": "see-the-dentist",
+   "text": "see the dentist.",
+   "ps": "sˈi ðə dˈɛntɪst .",
+   "file": "audio/w/see-the-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see the dentist",
+   "pos": "phr.",
+   "key": "see-the-dentist",
+   "text": "see the dentist.",
+   "ps": "sˈi ðə dˈɛntɪst .",
+   "file": "audio/w/see-the-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you.",
+   "pos": "phr.",
+   "key": "see-you~75735f9f",
+   "text": "See you.",
+   "ps": "sˈi ju .",
+   "file": "audio/w/see-you~75735f9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you.",
+   "pos": "",
+   "key": "see-you~75735f9f",
+   "text": "See you.",
+   "ps": "sˈi ju .",
+   "file": "audio/w/see-you~75735f9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you next time.",
+   "pos": "phr.",
+   "key": "see-you-next-time~9e283b01",
+   "text": "See you next time.",
+   "ps": "sˈi ju nˈɛkst tˈIm .",
+   "file": "audio/w/see-you-next-time~9e283b01.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see you soon",
+   "pos": "phr.",
+   "key": "see-you-soon",
+   "text": "see you soon.",
+   "ps": "sˈi ju sˈun .",
+   "file": "audio/w/see-you-soon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you soon!",
+   "pos": "",
+   "key": "see-you-soon~833bc385",
+   "text": "See you soon!",
+   "ps": "sˈi ju sˈun !",
+   "file": "audio/w/see-you-soon~833bc385.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you soon!",
+   "pos": "phr.",
+   "key": "see-you-soon~833bc385",
+   "text": "See you soon!",
+   "ps": "sˈi ju sˈun !",
+   "file": "audio/w/see-you-soon~833bc385.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see you then",
+   "pos": "phr.",
+   "key": "see-you-then",
+   "text": "see you then.",
+   "ps": "sˈi ju ðˈɛn .",
+   "file": "audio/w/see-you-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you then.",
+   "pos": "phr.",
+   "key": "see-you-then~2797237c",
+   "text": "See you then.",
+   "ps": "sˈi ju ðˈɛn .",
+   "file": "audio/w/see-you-then~2797237c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you then!",
+   "pos": "phr.",
+   "key": "see-you-then~2e972e81",
+   "text": "See you then!",
+   "ps": "sˈi ju ðˈɛn !",
+   "file": "audio/w/see-you-then~2e972e81.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you then",
+   "pos": "",
+   "key": "see-you-then~697f6c3a",
+   "text": "See you then.",
+   "ps": "sˈi ju ðˈɛn .",
+   "file": "audio/w/see-you-then~697f6c3a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you then.",
+   "pos": "",
+   "key": "see-you-then~2797237c",
+   "text": "See you then.",
+   "ps": "sˈi ju ðˈɛn .",
+   "file": "audio/w/see-you-then~2797237c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See you tomorrow.",
+   "pos": "phr.",
+   "key": "see-you-tomorrow~557fef14",
+   "text": "See you tomorrow.",
+   "ps": "sˈi ju təmˈɑɹO .",
+   "file": "audio/w/see-you-tomorrow~557fef14.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seed",
+   "pos": "n.",
+   "key": "seed",
+   "text": "seed.",
+   "ps": "sˈid .",
+   "file": "audio/w/seed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seed",
+   "pos": "",
+   "key": "seed",
+   "text": "seed.",
+   "ps": "sˈid .",
+   "file": "audio/w/seed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seeds",
+   "pos": "n.",
+   "key": "seeds",
+   "text": "seeds.",
+   "ps": "sˈidz .",
+   "file": "audio/w/seeds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seek",
+   "pos": "v.",
+   "key": "seek",
+   "text": "seek.",
+   "ps": "sˈik .",
+   "file": "audio/w/seek.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seek out",
+   "pos": "phr.",
+   "key": "seek-out",
+   "text": "seek out.",
+   "ps": "sˈik ˈWt .",
+   "file": "audio/w/seek-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seem",
+   "pos": "v.",
+   "key": "seem",
+   "text": "seem.",
+   "ps": "sˈim .",
+   "file": "audio/w/seem.opus"
+  }
+ ]
+}
