@@ -1,0 +1,152 @@
+{
+ "id": "R-062",
+ "unknown": [
+  "Eric=ˈɛɹɪk"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "poor",
+   "pos": "",
+   "key": "poor",
+   "text": "poor.",
+   "ps": "pˈʊɹ .",
+   "file": "audio/w/poor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your",
+   "pos": "",
+   "key": "your",
+   "text": "your.",
+   "ps": "jˈʊɹ .",
+   "file": "audio/w/your.opus"
+  },
+  {
+   "kind": "w",
+   "w": "P.E. class",
+   "pos": "",
+   "key": "p-e-class~944c1cf4",
+   "text": "P.E. class.",
+   "ps": "pˌi ˈi klˈæs .",
+   "file": "audio/w/p-e-class~944c1cf4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "o'clock ……",
+   "pos": "",
+   "key": "o-clock~5b693f2d",
+   "text": "o'clock.",
+   "ps": "əklˈɑk .",
+   "file": "audio/w/o-clock~5b693f2d.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Helen: Hi, Eric.",
+   "key": "78e2e907",
+   "text": "Helen: Hi, Eric.",
+   "file": "audio/s/R-062/78e2e907.opus",
+   "ps": "hˈɛlən : hˈI , ˈɛɹɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou.",
+   "key": "3b50a583",
+   "text": "It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou.",
+   "file": "audio/s/R-062/3b50a583.opus",
+   "ps": "ˌɪt ɪz sˈɛd ðæt ˈɛmpəɹəɹ ʧjˌɛnlˈʊŋ ʌv ðə ʧˈiŋ dˈInəsti wˈʌns vˈɪzɪTᵻd ʃˌɜɹfˈəŋ mˈWntᵊn dˈʊɹɪŋ hɪz vˈɪzət tə hæŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2005, a small red robot named Toddler surprised the whole world.",
+   "key": "8c566fb8",
+   "text": "In 2005, a small red robot named Toddler surprised the whole world.",
+   "file": "audio/s/R-062/8c566fb8.opus",
+   "ps": "ɪn tˈu θˈWzᵊnd fˈIv , ɐ smˈɔl ɹˈɛd ɹˈObˌɑt nˈAmd tˈɑdləɹ səɹpɹˈIzd ðə hˈOl wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: I like PE best. I can play basketball with my classmates.",
+   "key": "01c0f771",
+   "text": "Li Hua: I like PE best. I can play basketball with my classmates.",
+   "file": "audio/s/R-062/01c0f771.opus",
+   "ps": "lˈi hwˈɑ : ˌI lˈIk pˌi ˈi bˈɛst . ˌI kæn plˈA bˈæskətbˌɔl wɪð mI klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With this idea, gardens in China certainly create pleasant environments.",
+   "key": "74acb105",
+   "text": "With this idea, gardens in China certainly create pleasant environments.",
+   "file": "audio/s/R-062/74acb105.opus",
+   "ps": "wˌɪð ðɪs Idˈiə , ɡˈɑɹdənz ɪn ʧˈInə sˈɜɹtᵊnli kɹiˈAt plˈɛzᵊnt ənvˈIɹənmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In certain situations, high temperatures can even be deadly.",
+   "key": "3cc47eb2",
+   "text": "In certain situations, high temperatures can even be deadly.",
+   "file": "audio/s/R-062/3cc47eb2.opus",
+   "ps": "ɪn sˈɜɹtᵊn sˌɪʧəwˈAʃənz , hˈI tˈɛmpɹəʧəɹz kæn ˈivən bi dˈɛdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The photo wall (照片墙)",
+   "key": "7a37295f",
+   "text": "The photo wall.",
+   "file": "audio/s/R-062/7a37295f.opus",
+   "ps": "ðə fˈOTˌO wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The photo quickly received over 10 million likes.",
+   "key": "6f4b9b56",
+   "text": "The photo quickly received over 10 million likes.",
+   "file": "audio/s/R-062/6f4b9b56.opus",
+   "ps": "ðə fˈOTˌO kwˈɪkli ɹəsˈivd ˈOvəɹ tˈɛn mˈɪljᵊn lˈIks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Formed in 1990, the group is still active today.",
+   "key": "59586d21",
+   "text": "Formed in 1990, the group is still active today.",
+   "file": "audio/s/R-062/59586d21.opus",
+   "ps": "fˈɔɹmd ɪn nˌIntˈin nˈInti , ðə ɡɹˈup ɪz stˈɪl ˈæktɪv tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call Sarah at 17700986345.",
+   "key": "b9f1b4cf",
+   "text": "Call Sarah at one seven seven zero zero nine eight six three four five.",
+   "file": "audio/s/R-062/b9f1b4cf.opus",
+   "ps": "kˈɔl sˈɛɹə æt wˈʌn sˈɛvən sˈɛvən zˈɪɹO zˈɪɹO nˈIn ˈAt sˈɪks θɹˈi fˈɔɹ fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We are going to have a school trip to the city science museum on Saturday, May 13th.",
+   "key": "85fb18e0",
+   "text": "We are going to have a school trip to the city science museum on Saturday, May 13th.",
+   "file": "audio/s/R-062/85fb18e0.opus",
+   "ps": "wˌi ɑɹ ɡˈOɪŋ tə hæv ɐ skˈul tɹˈɪp tə ðə sˈɪTi sˈIəns mjuzˈiəm ˌɔn sˈæTəɹdˌA , mˈA θˌɜɹtˈinθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unluckily, he left us on February 6th, 2025.",
+   "key": "a9dcdf71",
+   "text": "Unluckily, he left us on February 6th, 2025.",
+   "file": "audio/s/R-062/a9dcdf71.opus",
+   "ps": "ˌʌnlˈʌkəli , hi lˈɛft ˌʌs ˌɔn fˈɛbjəwˌɛɹi sˈɪksθ , twˈɛnti twˈɛnti fˈIv ."
+  }
+ ]
+}

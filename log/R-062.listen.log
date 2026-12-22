@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2232.20it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 39173.20it/s]
+R-062: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-062: clips 16 first 9 other seed 3 left 1
+LEFT s 3b50a583 | It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou. | It is said that Emperor Qianlong of the Qing Dynasty once visited Surefeng Mountain during his visit to Hangzhou. / It is said that Emperor Qianlong of the Qing Dynasty once visited Shifang Mountain during his visit to Hangzhou. | ɪ ɾ ɪ z s ɛ d ð æ t ɛ m p ɹ ɚ tʃ æ n l ʊ ŋ ʌ v ð ə tʃ iː ŋ d aɪ n ə s t i w ʌ n s v ɪ z ɪ ɾ ᵻ d ʃ ɜː f ʌ ŋ m aʊ n t ə n d ɜː ɹ ɪ ŋ h ɪ z v ɪ z ɪ t t ə h æ ŋ dʒ oʊ | [('ʧjˌɛnlˈʊŋ', 1, 'j', 'æ', -6.6)] 0.037 []
