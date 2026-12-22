@@ -1,0 +1,4 @@
+发音：第三道检查 phones.py，逐个音素核对，查出识别模型会自动“听对”的错误
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

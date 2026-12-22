@@ -1,0 +1,4 @@
+import json
+L=[["coat","coating","kˈOtɪŋ."],["lit","liter","lˈitəɹ."],["put","putting","pˈʊtɪŋ."],["pet","petal","pˈɛtᵊl."],["seat","seating","sˈitɪŋ."],["grade","grader","ɡɹˈAdəɹ."],["latter","the latter","ðə lˈætəɹ."],["thinks","thinks","θˈiŋks."],["mere","mere","mˈiɹ."],
+["asas","as something as something","ˌæz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ."],["asas2","as something as something","æz sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ."],["seeas","see something as something","sˈi sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ."],["ice","ice skate","ˈIs skˈAt."],["what","what a, adjective, noun","wˌʌt ˈA , ˈæʤəktɪv , nˈWn!"],["whatan","what an","wˌʌt ˈæn."],["an","an","ˈæn."],["shall","shall","ʃˈæl."],["partin","take part in","tˈAk pˈɑɹt ɪn."],["partin2","take part in","tˈAk pˈɑɹt ˌɪn."],["wearout","wear out","wˈɛɹ ˈWt."],["conf","confuse A with B","kənfjˈuz ˈA wɪð bˈi."],["drank","drank","dɹˈæŋk."],["indoor","indoor","ˈɪndˌɔɹ."]]
+json.dump(L,open('e4.json','w'))

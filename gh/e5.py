@@ -1,0 +1,3 @@
+import json
+L=[["draw","drawing","dɹˈɔɪŋ."],["draw2","drawing","dɹˈɔˌɪŋ."],["draw3","drawing","dɹˈɔəŋ."],["S:d1","I like drawing very much.","ˌI lˈIk dɹˈɔɪŋ vˈɛɹi mˈʌʧ."],["S:d2","I like drawing very much.","ˌI lˈIk dɹˈYŋ vˈɛɹi mˈʌʧ."],["dand","dandelion","dˈændəlˌIən."],["ath","athlete","ˈæθlˌit."],["ath2","athletic","æθlˈɛTɪk."],["simp","simplest","sˈɪmpləst."],["tod","toddler","tˈɑdləɹ."],["exp","experiencing","ɪkspˈɪɹiənsɪŋ."],["put4","putting","pˈʊt ɪŋ."],["put5","putting","pˈʊttɪŋ."],["put6","putting","pˈʊʔɪŋ."],["cert","certainly","sˈɜɹtnli."],["cert2","certainly","sˈɜɹtᵊnli."],["but","buttons","bˈʌtᵊnz."],["S:tips","Tips.","tˈɪps."]]
+json.dump(L,open('e5.json','w'))

@@ -1,0 +1,332 @@
+28063 Counter({'s': 678, 'w': 228})
+330 sentences beyond tn / photo
+A. 4 Most Popular Clubs in Our School. | ɐ  fˈɔɹ mˈOst pˈɑpjələɹ klˈʌbz ɪn ˌWəɹ skˈul . -> ˈA fˈɔɹ mˈOst pˈɑpjələɹ klˈʌbz ɪn ˌWəɹ skˈul .
+B. Memories of Greenville Senior High Academy. | bˈi  mˈɛməɹiz ʌv ɡɹˈinvɪl sˈinjəɹ hˈI əkˈædəmi . -> bˈi mˈɛməɹiz ʌv ɡɹˈinvɪl sˈinjəɹ hˈI əkˈædəmi .
+C. Biodegradable Cellulose Robots. | sˈi  bˌIOdəɡɹˈAdəbᵊl sˈɛljəlˌOs ɹˈObˌɑts . -> sˈi bˌIOdəɡɹˈAdəbᵊl sˈɛljəlˌOs ɹˈObˌɑts .
+Cloze. Mom's Napkin Notes. | klˈOz  mˈɑmz nˈæpkɪn nˈOts . -> klˈOz . mˈɑmz nˈæpkɪn nˈOts .
+Brother Bear is good at drawing pictures of animals. | bɹˈʌðəɹ bˈɛɹ ɪz ɡˈʊd æt dɹˈYŋ pˈɪkʧəɹz ʌv ˈænəmᵊlz . -> bɹˈʌðəɹ bˈɛɹ ɪz ɡˈʊd æt dɹˈɔɪŋ pˈɪkʧəɹz ʌv ˈænəmᵊlz .
+Activities. | æktˈɪvəTiz : . -> æktˈɪvəTiz .
+Just come to the PE office and fill in a form before this Friday. | ʤˈʌst kˈʌm tə ðə pˌiˈi ˈɔfəs ænd fˈɪl ˈɪn ɐ fˈɔɹm bəfˈɔɹ ðɪs -> ʤˈʌst kˈʌm tə ðə pˌi ˈi ˈɔfəs ænd fˈɪl ˈɪn ɐ fˈɔɹm bəfˈɔɹ ðɪ
+We are looking for new members who can. | wˌi ɑɹ lˈʊkɪŋ fɔɹ nˈu mˈɛmbəɹz hˌu kˈæn : . -> wˌi ɑɹ lˈʊkɪŋ fɔɹ nˈu mˈɛmbəɹz hˌu kˈæn .
+Tom: We have math, Chinese and PE in the morning. | tˈɑm : wˌi hæv mˈæθ , ʧˌInˈiz ænd pˌiˈi ɪn ðə mˈɔɹnɪŋ . -> tˈɑm : wˌi hæv mˈæθ , ʧˌInˈiz ænd pˌi ˈi ɪn ðə mˈɔɹnɪŋ .
+Do you like drawing or coloring? | dˈu ju lˈIk dɹˈYŋ ɔɹ kˈʌləɹɪŋ ? -> dˈu ju lˈIk dɹˈɔɪŋ ɔɹ kˈʌləɹɪŋ ?
+What we do. | wˌʌt wi dˈu : . -> wˌʌt wi dˈu .
+Who we want. | hˌu wi wˈɑnt : . -> hˌu wi wˈɑnt .
+Passage A. Email About Alan's School. | pˈæsɪʤ ˈA  ˈimˌAl əbˈWt ˈælənz skˈul . -> pˈæsɪʤ ˈA ˈimˌAl əbˈWt ˈælənz skˈul .
+Passage B. My Big and Modern School. | pˈæsɪʤ bˈi  mˌI bˈɪɡ ænd mˈɑdəɹn skˈul . -> pˈæsɪʤ bˈi mˌI bˈɪɡ ænd mˈɑdəɹn skˈul .
+Students often play sports here during PE class or after school. | stˈudᵊnts ˈɔfᵊn plˈA spˈɔɹts hˈɪɹ dˈʊɹɪŋ pˌiˈi klˈæs ɔɹ ˈæft -> stˈudᵊnts ˈɔfᵊn plˈA spˈɔɹts hˈɪɹ dˈʊɹɪŋ pˌi ˈi klˈæs ɔɹ ˈæf
+Passage C. Study with Partners Online. | pˈæsɪʤ sˈi  stˈʌdi wɪð pˈɑɹtnəɹz ˌɑnlˈIn . -> pˈæsɪʤ sˈi stˈʌdi wɪð pˈɑɹtnəɹz ˌɑnlˈIn .
+Dialogue. Showing Mike Around the Campus. | dˈIəlˌɔɡ  ʃˈOɪŋ mˈIk əɹˈWnd ðə kˈæmpəs . -> dˈIəlˌɔɡ . ʃˈOɪŋ mˈIk əɹˈWnd ðə kˈæmpəs .
+Cloze. Classroom Buses in India. | klˈOz  klˈæsɹˌum bˈʌsᵻz ɪn ˈɪndiə . -> klˈOz . klˈæsɹˌum bˈʌsᵻz ɪn ˈɪndiə .
+September 6, Wednesday Sunny. | sɛptˈɛmbəɹ sˈɪks , wˈɛnzdˌA sˈʌni : . -> sɛptˈɛmbəɹ sˈɪks , wˈɛnzdˌA sˈʌni .
+September 10, Sunday Windy. | sɛptˈɛmbəɹ tˈɛn , sˈʌndˌA wˈɪndi : . -> sɛptˈɛmbəɹ tˈɛn , sˈʌndˌA wˈɪndi .
+Our PE teacher often runs with us. | ˌWəɹ pˌiˈi tˈiʧəɹ ˈɔfᵊn ɹˈʌnz wɪð ˌʌs . -> ˌWəɹ pˌi ˈi tˈiʧəɹ ˈɔfᵊn ɹˈʌnz wɪð ˌʌs .
+The students in the UK are having a PE class in the mountains. | ðə stˈudᵊnts ɪn ðə jˌukˈA ɑɹ hˈævɪŋ ɐ pˌiˈi klˈæs ɪn ðə mˈWn -> ðə stˈudᵊnts ɪn ðə jˌukˈA ɑɹ hˈævɪŋ ɐ pˌi ˈi klˈæs ɪn ðə mˈW
+Li Mei: The art building, because I like drawing. And next to it is a large sports field. | lˈi mˈA : ði ˈɑɹt bˈɪldɪŋ , bəkˈʌz ˌI lˈIk dɹˈYŋ . ˌænd nˈɛk -> lˈi mˈA : ði ˈɑɹt bˈɪldɪŋ , bəkˈʌz ˌI lˈIk dɹˈɔɪŋ . ˌænd nˈɛ
+She spends lots of her free time drawing and wants to show the lovely pictures at the scho | ʃˌi spˈɛndz lˈɑts ʌv hɜɹ fɹˈi tˈIm dɹˈYŋ ænd wˈɑnts tə ʃˈO ð -> ʃˌi spˈɛndz lˈɑts ʌv hɜɹ fɹˈi tˈIm dɹˈɔɪŋ ænd wˈɑnts tə ʃˈO 
+In the afternoon, we have English and PE from two p.m. to three thirty p.m. | ɪn ði ˌæftəɹnˈun , wi hæv ˈɪŋɡlɪʃ ænd pˌiˈi fɹʌm tˈu pˌiˈɛm  -> ɪn ði ˌæftəɹnˈun , wi hæv ˈɪŋɡlɪʃ ænd pˌi ˈi fɹʌm tˈu pˌiˈɛm
+Mike likes drawing cars in his free time. | mˈIk lˈIks dɹˈYŋ kˈɑɹz ɪn hɪz fɹˈi tˈIm . -> mˈIk lˈIks dɹˈɔɪŋ kˈɑɹz ɪn hɪz fɹˈi tˈIm .
+He also has PE and he's good at playing basketball. | hˌi ˈɔlsO hæz pˌiˈi ænd hiz ɡˈʊd æt plˈAɪŋ bˈæskətbˌɔl . -> hˌi ˈɔlsO hæz pˌi ˈi ænd hiz ɡˈʊd æt plˈAɪŋ bˈæskətbˌɔl .
+- Day 2: At Art Room, Activities: Drawing pictures; making cards. |  dˈA tˈu : ˌæt ˈɑɹt ɹˈum , æktˈɪvəTiz : dɹˈYŋ pˈɪkʧəɹz ; mˈA ->  dˈA tˈu : ˌæt ˈɑɹt ɹˈum , æktˈɪvəTiz : dɹˈɔɪŋ pˈɪkʧəɹz ; mˈ
+Jamie Gates works at a housing community in Birmingham. | ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋˌæm . -> ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋəm .
+Flora: I have two, Anna and Mia. We all like drawing. | flˈɔɹə : ˌI hæv tˈu , ˈænə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈYŋ . -> flˈɔɹə : ˌI hæv tˈu , ˈænə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈɔɪŋ .
+My hobbies are drawing and playing the violin. | mˌI hˈɑbiz ɑɹ dɹˈYŋ ænd plˈAɪŋ ðə vˌIəlˈɪn . -> mˌI hˈɑbiz ɑɹ dɹˈɔɪŋ ænd plˈAɪŋ ðə vˌIəlˈɪn .
+My new classmate is good at drawing. | mˌI nˈu klˈæsmˌAt ɪz ɡˈʊd æt dɹˈYŋ . -> mˌI nˈu klˈæsmˌAt ɪz ɡˈʊd æt dɹˈɔɪŋ .
+Our PE class will start at ten o'clock. | ˌWəɹ pˌiˈi klˈæs wɪl stˈɑɹt æt tˈɛn əklˈɑk . -> ˌWəɹ pˌi ˈi klˈæs wɪl stˈɑɹt æt tˈɛn əklˈɑk .
+I like: ping-pong, reading and drawing. | ˌI lˈIk : pˈɪŋpˌɔŋ , ɹˈidɪŋ ænd dɹˈYŋ . -> ˌI lˈIk : pˈɪŋpˌɔŋ , ɹˈidɪŋ ænd dɹˈɔɪŋ .
+And we can ride horses in PE class. | ˌænd wi kæn ɹˈId hˈɔɹsᵻz ɪn pˌiˈi klˈæs . -> ˌænd wi kæn ɹˈId hˈɔɹsᵻz ɪn pˌi ˈi klˈæs .
+Every child in this family likes drawing. | ˈɛvəɹi ʧˈIld ɪn ðɪs fˈæmᵊli lˈIks dɹˈYŋ . -> ˈɛvəɹi ʧˈIld ɪn ðɪs fˈæmᵊli lˈIks dɹˈɔɪŋ .
+Your drawing is really beautiful, and I like it. | jˌʊɹ dɹˈYŋ ɪz ɹˈiᵊli bjˈuTəfəl , ænd ˌI lˈIk ɪt . -> jˌʊɹ dɹˈɔɪŋ ɪz ɹˈiᵊli bjˈuTəfəl , ænd ˌI lˈIk ɪt .
+Students will show their drawings at the art festival. | stˈudᵊnts wɪl ʃˈO ðɛɹ dɹˈYŋz æt ði ˈɑɹt fˈɛstəvᵊl . -> stˈudᵊnts wɪl ʃˈO ðɛɹ dɹˈɔɪŋz æt ði ˈɑɹt fˈɛstəvᵊl .
+After showing us some beautiful paintings, he often takes us to play some interesting game | ˈæftəɹ ʃˈOɪŋ ˌʌs sˌʌm bjˈuTəfəl pˈAntɪŋz , hi ˈɔfᵊn tˈAks ˌʌ -> ˈæftəɹ ʃˈOɪŋ ˌʌs sˌʌm bjˈuTəfəl pˈAntɪŋz , hi ˈɔfᵊn tˈAks ˌʌ
+Helen has a lot of hobbies, such as drawing, singing and so on. | hˈɛlən hæz ɐ lˈɑt ʌv hˈɑbiz , sˈʌʧ æz dɹˈYŋ , sˈɪŋɪŋ ænd sˌO -> hˈɛlən hæz ɐ lˈɑt ʌv hˈɑbiz , sˈʌʧ æz dɹˈɔɪŋ , sˈɪŋɪŋ ænd sˌ
+At the weekend, I like swimming and drawing. | ˌæt ðə wˈikˌɛnd , ˌI lˈIk swˈɪmɪŋ ænd dɹˈYŋ . -> ˌæt ðə wˈikˌɛnd , ˌI lˈIk swˈɪmɪŋ ænd dɹˈɔɪŋ .
+He started this job in 1999. | hˌi stˈɑɹTᵻd ðɪs ʤˈɑb ɪn nˌIntˈin nˈIndi nˈIn . -> hˌi stˈɑɹTᵻd ðɪs ʤˈɑb ɪn nˌIntˈin nˈInti nˈIn .
+When Rao was born in Tongren in 1991, most people there knew nothing about kindergartens. | wˌɛn ɹˈW wʌz bˈɔɹn ɪn tˌʊŋɹˈən ɪn nˌIntˈin nˈIndi wˈʌn , mˈO -> wˌɛn ɹˈW wʌz bˈɔɹn ɪn tˌʊŋɹˈən ɪn nˌIntˈin nˈInti wˈʌn , mˈO
+All of the students in my class like PE. | ˈɔl ʌv ðə stˈudᵊnts ɪn mI klˈæs lˈIk pˌiˈi . -> ˈɔl ʌv ðə stˈudᵊnts ɪn mI klˈæs lˈIk pˌi ˈi .
+I love painting because I can show my feelings by drawing pictures. | ˌI lˈʌv pˈAntɪŋ bəkˈʌz ˌI kæn ʃˈO mI fˈilɪŋz bI dɹˈYŋ pˈɪkʧə -> ˌI lˈʌv pˈAntɪŋ bəkˈʌz ˌI kæn ʃˈO mI fˈilɪŋz bI dɹˈɔɪŋ pˈɪkʧ
+It takes 20 minutes for Lily to finish her best rainbow drawing. | ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAn -> ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAn
+Some artists even make huge personal drawings of famous stars. | sˌʌm ˈɑɹTɪsts ˈivən mˌAk hjˈuʤ pˈɜɹsᵊnəl dɹˈYŋz ʌv fˈAməs st -> sˌʌm ˈɑɹTɪsts ˈivən mˌAk hjˈuʤ pˈɜɹsᵊnəl dɹˈɔɪŋz ʌv fˈAməs s
+Opinions about using QR code menus. | əpˈɪnjᵊnz əbˈWt jˈuzɪŋ kjˌuˈɑɹ kˈOd mˈɛnjuz : . -> əpˈɪnjᵊnz əbˈWt jˈuzɪŋ kjˌuˈɑɹ kˈOd mˈɛnjuz .
+It took Lily 20 minutes to finish drawing the rainbow. | ˌɪt tˈʊk lˈɪli twˈɛnti mˈɪnəts tə fˈɪnəʃ dɹˈYŋ ðə ɹˈAnbˌO . -> ˌɪt tˈʊk lˈɪli twˈɛnti mˈɪnəts tə fˈɪnəʃ dɹˈɔɪŋ ðə ɹˈAnbˌO .
+She picked a red pencil from the box and started drawing. | ʃˌi pˈɪkt ɐ ɹˈɛd pˈɛnsᵊl fɹʌm ðə bˈɑks ænd stˈɑɹTᵻd dɹˈYŋ . -> ʃˌi pˈɪkt ɐ ɹˈɛd pˈɛnsᵊl fɹʌm ðə bˈɑks ænd stˈɑɹTᵻd dɹˈɔɪŋ .
+The girl held her drawing up for everyone to see. | ðə ɡˈɜɹl hˈɛld hɜɹ dɹˈYŋ ˌʌp fɔɹ ˈɛvɹiwən tə sˈi . -> ðə ɡˈɜɹl hˈɛld hɜɹ dɹˈɔɪŋ ˌʌp fɔɹ ˈɛvɹiwən tə sˈi .
+They also practise with me - just like how you practice counting or drawing! | ðˌA ˈɔlsO pɹˈæktəs wɪð mˌi — ʤˈʌst lˈIk hˌW ju pɹˈæktəs kˈWn -> ðˌA ˈɔlsO pɹˈæktəs wɪð mˌi — ʤˈʌst lˈIk hˌW ju pɹˈæktəs kˈWn
+"But an AI made face can't do this." | “ bˌʌt ɐn ˈAˌImˌAd fˈAs kˈænt dˈu ðˈɪs . ” -> “ bˌʌt ɐn ˈAˌI mˌAd fˈAs kˈænt dˈu ðˈɪs . ”
+Say no to drawing Drawing looks nice. | sˈA nˈO tə dɹˈYŋ dɹˈYŋ lˈʊks nˈIs . -> sˈA nˈO tə dɹˈɔɪŋ dɹˈɔɪŋ lˈʊks nˈIs .
+But drawing is not a good way to have fun in nature. | bˌʌt dɹˈYŋ ɪz nˌɑt ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ . -> bˌʌt dɹˈɔɪŋ ɪz nˌɑt ɐ ɡˈʊd wˈA tə hæv fˈʌn ɪn nˈAʧəɹ .
+Drawing is a good way to show your love for nature. | dɹˈYŋ ɪz ɐ ɡˈʊd wˈA tə ʃˈO jʊɹ lˈʌv fɔɹ nˈAʧəɹ . -> dɹˈɔɪŋ ɪz ɐ ɡˈʊd wˈA tə ʃˈO jʊɹ lˈʌv fɔɹ nˈAʧəɹ .
+A. Mike's Four Good Friends. | ɐ  mˈIks fˈɔɹ ɡˈʊd fɹˈɛndz . -> ˈA mˈIks fˈɔɹ ɡˈʊd fɹˈɛndz .
+Rose loves drawing, but she doesn't have pens or pencils. | ɹˈOz lˈʌvz dɹˈYŋ , bˌʌt ʃi dˈʌzᵊnt hæv pˈɛnz ɔɹ pˈɛnsᵊlz . -> ɹˈOz lˈʌvz dɹˈɔɪŋ , bˌʌt ʃi dˈʌzᵊnt hæv pˈɛnz ɔɹ pˈɛnsᵊlz .
+An old woman sees Rose drawing and says, "Hello! | ɐn ˈOld wˈʊmən sˈiz ɹˈOz dɹˈYŋ ænd sˈɛz , “ həlˈO ! -> ɐn ˈOld wˈʊmən sˈiz ɹˈOz dɹˈɔɪŋ ænd sˈɛz , “ həlˈO !
+Completing the Dialogue. Lost Model Plane. | kəmplˈiTɪŋ ðə dˈIəlˌɔɡ  lˈɔst mˈɑdᵊl plˈAn . -> kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . lˈɔst mˈɑdᵊl plˈAn .
+A. Tom's Grandpa's Farm. | ɐ  tˈɑmz ɡɹˈændpˌɑz fˈɑɹm . -> ˈA tˈɑmz ɡɹˈændpˌɑz fˈɑɹm .
+B. The Lost and Found Box. | bˈi  ðə lˈɔst ænd fˈWnd bˈɑks . -> bˈi ðə lˈɔst ænd fˈWnd bˈɑks .
+A. Visiting Grandparents' Farm. | ɐ  vˈɪzɪTɪŋ ɡɹˈændpˌɛɹənts fˈɑɹm . -> ˈA vˈɪzɪTɪŋ ɡɹˈændpˌɛɹənts fˈɑɹm .
+Name: Mary Gates . Age: 12 . Family: Parents and a pet dog . Favourite subject: PE . Favou | nˈAm : mˈɛɹi ɡˈAts . ˈAʤ : twˈɛlv . fˈæmᵊli : pˈɛɹᵊnts ænd ɐ -> nˈAm : mˈɛɹi ɡˈAts . ˈAʤ : twˈɛlv . fˈæmᵊli : pˈɛɹᵊnts ænd ɐ
+D. Genes Make You YOU. | dˈi  ʤˈinz mˌAk jˌu jˈu . -> dˈi ʤˈinz mˌAk jˌu jˈu .
+Li Hua: I like PE best. I can play basketball with my classmates. | lˈi hwˈɑ : ˌI lˈIk pˌiˈi bˈɛst . ˌI kæn plˈA bˈæskətbˌɔl wɪð -> lˈi hwˈɑ : ˌI lˈIk pˌi ˈi bˈɛst . ˌI kæn plˈA bˈæskətbˌɔl wɪ
+She is drawing a big cake for her mom. | ʃˌi ɪz dɹˈYŋ ɐ bˈɪɡ kˈAk fɔɹ hɜɹ mˈɑm . -> ʃˌi ɪz dɹˈɔɪŋ ɐ bˈɪɡ kˈAk fɔɹ hɜɹ mˈɑm .
+Things to do. | θˈɪŋz tə dˈu : . -> θˈɪŋz tə dˈu .
+Tips. | tˈɪps : . -> tˈɪps .
+C. Welcome to the Animal House. | sˈi  wˈɛlkəm tə ði ˈænəmᵊl hˈWs . -> sˈi wˈɛlkəm tə ði ˈænəmᵊl hˈWs .
+Completing the Dialogue. School Open Day. | kəmplˈiTɪŋ ðə dˈIəlˌɔɡ  skˈul ˈOpᵊn dˈA . -> kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . skˈul ˈOpᵊn dˈA .
+Here are some great activities. | hˈɪɹ ɑɹ sˌʌm ɡɹˈAt æktˈɪvəTiz : . -> hˈɪɹ ɑɹ sˌʌm ɡɹˈAt æktˈɪvəTiz .
+After P.E. class, the water dispenser gets busy because everyone is in need of water. | ˈæftəɹ pˌiˈi klˈæs , ðə wˈɔTəɹ dəspˈɛnsəɹ ɡɛts bˈɪzi bəkˈʌz  -> ˈæftəɹ pˌi ˈi klˈæs , ðə wˈɔTəɹ dəspˈɛnsəɹ ɡɛts bˈɪzi bəkˈʌz
+In her free time, she likes drawing and singing. | ɪn hɜɹ fɹˈi tˈIm , ʃi lˈIks dɹˈYŋ ænd sˈɪŋɪŋ . -> ɪn hɜɹ fɹˈi tˈIm , ʃi lˈIks dɹˈɔɪŋ ænd sˈɪŋɪŋ .
+She is really good at drawing animals. | ʃˌi ɪz ɹˈiᵊli ɡˈʊd æt dɹˈYŋ ˈænəmᵊlz . -> ʃˌi ɪz ɹˈiᵊli ɡˈʊd æt dɹˈɔɪŋ ˈænəmᵊlz .
+I spend an hour drawing pictures every weekend. | ˌI spˈɛnd ɐn ˈWəɹ dɹˈYŋ pˈɪkʧəɹz ˈɛvəɹi wˈikˌɛnd . -> ˌI spˈɛnd ɐn ˈWəɹ dɹˈɔɪŋ pˈɪkʧəɹz ˈɛvəɹi wˈikˌɛnd .
+I like drawing very much. | ˌI lˈIk dɹˈYŋ vˈɛɹi mˈʌʧ . -> ˌI lˈIk dɹˈɔɪŋ vˈɛɹi mˈʌʧ .
+One day, she spent 30 minutes drawing "ceng" and posted it on Xiaohongshu. | wˈʌn dˈA , ʃi spˈɛnt θˈɜɹTi mˈɪnəts dɹˈYŋ “ tsˈəŋ ” ænd pˈOs -> wˈʌn dˈA , ʃi spˈɛnt θˈɜɹTi mˈɪnəts dɹˈɔɪŋ “ tsˈəŋ ” ænd pˈO
+The "AI powered study rooms" that are popping up all over the country promise to do just t | ði “ ˌAIpˈWəɹd stˈʌdi ɹˈumz ” ðæt ɑɹ pˈɑpɪŋ ˌʌp ˈɔl ˈOvəɹ ðə -> ði “ ˈAˌI pˈWəɹd stˈʌdi ɹˈumz ” ðæt ɑɹ pˈɑpɪŋ ˌʌp ˈɔl ˈOvəɹ 
+Many parents who have signed their children up for these "AI powered study rooms" are far  | mˈɛni pˈɛɹᵊnts hˌu hæv sˈInd ðɛɹ ʧˈɪldɹᵊn ˌʌp fɔɹ ðiz “ ˌAIp -> mˈɛni pˈɛɹᵊnts hˌu hæv sˈInd ðɛɹ ʧˈɪldɹᵊn ˌʌp fɔɹ ðiz “ ˈAˌI
+"These so-called 'AI powered study rooms' are more of a lie than a real display of new tec | “ ðˌiz sˌOkˈɔld “ ˌAIpˈWəɹd stˈʌdi ɹˈumz ɑɹ mˈɔɹ ʌv ɐ lˈI ðə -> “ ðˌiz sˌOkˈɔld “ ˈAˌI pˈWəɹd stˈʌdi ɹˈumz ɑɹ mˈɔɹ ʌv ɐ lˈI 
+It will take some time and practice to become a smart AI user, but that effort will serve  | ˌɪt wɪl tˈAk sˌʌm tˈIm ænd pɹˈæktəs tə bəkˈʌm ɐ smˈɑɹt ˈAˌI  -> ˌɪt wɪl tˈAk sˌʌm tˈIm ænd pɹˈæktəs tə bəkˈʌm ɐ smˈɑɹt ˈAˌI 
+Yes, some of them are useful. We should make ourselves better. 92.9%. | jˈɛs , sˌʌm ʌv ðˌɛm ɑɹ jˈusfᵊl . wˌi ʃˌʊd mˌAk Wɹsˈɛlvz bˈɛT -> jˈɛs , sˌʌm ʌv ðˌɛm ɑɹ jˈusfᵊl . wˌi ʃˌʊd mˌAk Wɹsˈɛlvz bˈɛT
+Between 80 and 90 percent of trees are on this "wood-wide web". | bətwˈin ˈATi ænd nˈIndi pəɹsˈɛnt ʌv tɹˈiz ɑɹ ˌɔn ðɪs “ wˌʊdw -> bətwˈin ˈATi ænd nˈInti pəɹsˈɛnt ʌv tɹˈiz ɑɹ ˌɔn ðɪs “ wˌʊdw
+He had been experiencing muscle spasms for a long time. | hˌi hæd bɪn ɛkspˈiəɹiənsɪŋ mˈʌsᵊl spˈæzəmz fɔɹ ɐ lˈɔŋ tˈIm . -> hˌi hæd bɪn ɪkspˈɪɹiənsɪŋ mˈʌsᵊl spˈæzəmz fɔɹ ɐ lˈɔŋ tˈIm .
+Sugar that is hidden in foods and drinks (by teaspoons shown in the infographic). | ʃˈʊɡəɹ ðæt ɪz hˈɪdᵊn ɪn fˈudz ænd dɹˈɪŋks ( bI tˈispˌunz ʃˈO -> ʃˈʊɡəɹ ðæt ɪz hˈɪdᵊn ɪn fˈudz ænd dɹˈɪŋks ( bI tˈispˌunz ʃˈO
+cheesecake (95 grams): 5 teaspoons. | ʧˈizkˌAk ( nˈIndi fˈIv ɡɹˈæmz  : fˈIv tˈispˌunz . -> ʧˈizkˌAk ( nˈInti fˈIv ɡɹˈæmz  : fˈIv tˈispˌunz .
+sports drink (590 milliliters): 10 teaspoons. | spˈɔɹts dɹˈɪŋk ( fˈIv hˈʌndɹəd nˈIndi mˈɪləlˌiTəɹz  : tˈɛn t -> spˈɔɹts dɹˈɪŋk ( fˈIv hˈʌndɹəd nˈInti mˈɪləlˌiTəɹz  : tˈɛn t
+How do I know whether I am overweight? | hˌW dˈu ˌI nˈO wˈɛðəɹ ˌI ɐm ˌOvəɹwˈAt ? . -> hˌW dˈu ˌI nˈO wˈɛðəɹ ˌI ɐm ˌOvəɹwˈAt ?
+I can see a big improvement in your drawing. | ˌI kæn sˈi ɐ bˈɪɡ ɪmpɹˈuvmənt ɪn jʊɹ dɹˈYŋ . -> ˌI kæn sˈi ɐ bˈɪɡ ɪmpɹˈuvmənt ɪn jʊɹ dɹˈɔɪŋ .
+Here you can. | hˈɪɹ ju kˈæn : . -> hˈɪɹ ju kˈæn .
+To make sure everyone has a good time, please follow our rules. | tə mˌAk ʃˈʊɹ ˈɛvɹiwən hæz ɐ ɡˈʊd tˈIm , plˈiz fˈɑlO ˌWəɹ ɹˈu -> tə mˌAk ʃˈʊɹ ˈɛvɹiwən hæz ɐ ɡˈʊd tˈIm , plˈiz fˈɑlO ˌWəɹ ɹˈu
+The 24 Solar Terms (Home, China, Culture). | ðə twˈɛnti fˈɔɹ sˈOləɹ tˈɜɹmz ( hˈOm  ʧˈInə  kˈʌlʧəɹ ) . -> ðə twˈɛnti fˈɔɹ sˈOləɹ tˈɜɹmz ( hˈOm , ʧˈInə , kˈʌlʧəɹ ) .
+You are here: Home, China, Culture. | jˌu ɑɹ hˈɪɹ : hˈOm  ʧˈInə  kˈʌlʧəɹ . -> jˌu ɑɹ hˈɪɹ : hˈOm , ʧˈInə , kˈʌlʧəɹ .
+rain water. |  ɹˈAn wˈɔTəɹ . -> ɹˈAn wˈɔTəɹ .
+White Dew. |  wˈIt dˈu . -> wˈIt dˈu .
+The Beginning of Winter. |  ðə bəɡˈɪnɪŋ ʌv wˈɪntəɹ . -> ðə bəɡˈɪnɪŋ ʌv wˈɪntəɹ .
+A review of 94 studies found that dancing three times a week improved balance in older peo | ɐ ɹəvjˈu ʌv nˈIndi fˈɔɹ stˈʌdiz fˈWnd ðæt dˈænsɪŋ θɹˈi tˈImz -> ɐ ɹəvjˈu ʌv nˈInti fˈɔɹ stˈʌdiz fˈWnd ðæt dˈænsɪŋ θɹˈi tˈImz
+However, she is more outgoing than me, while I am quieter and better at drawing. | hWˈɛvəɹ , ʃi ɪz mˈɔɹ ˈWtɡˌOɪŋ ðən mˌi , wˌIl ˌI ɐm kwˈIəTəɹ  -> hWˈɛvəɹ , ʃi ɪz mˈɔɹ ˈWtɡˌOɪŋ ðən mˌi , wˌIl ˌI ɐm kwˈIəTəɹ 
+A: Yeah, I know him! He's amazing. Do you want to be an athlete like him? | ˈA : jˈɛə , ˌI nˈO hˌɪm ! hˌiz əmˈAzɪŋ . dˈu ju wˈɑnt tə bi  -> ˈA : jˈɛə , ˌI nˈO hˌɪm ! hˌiz əmˈAzɪŋ . dˈu ju wˈɑnt tə bi 
+Tips. | tˈɪps : . -> tˈɪps .
+Mark: I know! The athletes looked super strong and confident. | mˈɑɹk : ˌI nˈO ! ði ˈæθəlˌits lˈʊkt sˈupəɹ stɹˈɔŋ ænd kˈɑnfə -> mˈɑɹk : ˌI nˈO ! ði ˈæθlˌits lˈʊkt sˈupəɹ stɹˈɔŋ ænd kˈɑnfəd
+The other 91 people on that plane, including her mother, all died. | ði ˈʌðəɹ nˈIndi wˈʌn pˈipᵊl ˌɔn ðˈæt plˈAn , ɪnklˈudɪŋ hɜɹ m -> ði ˈʌðəɹ nˈInti wˈʌn pˈipᵊl ˌɔn ðˈæt plˈAn , ɪnklˈudɪŋ hɜɹ m
+Experiencing a new culture will also help you grow. | ɛkspˈiəɹiənsɪŋ ɐ nˈu kˈʌlʧəɹ wɪl ˈɔlsO hˈɛlp ju ɡɹˈO . -> ɪkspˈɪɹiənsɪŋ ɐ nˈu kˈʌlʧəɹ wɪl ˈɔlsO hˈɛlp ju ɡɹˈO .
+The little boy was drawing a picture of his family. | ðə lˈɪTᵊl bˈY wʌz dɹˈYŋ ɐ pˈɪkʧəɹ ʌv hɪz fˈæmᵊli . -> ðə lˈɪTᵊl bˈY wʌz dɹˈɔɪŋ ɐ pˈɪkʧəɹ ʌv hɪz fˈæmᵊli .
+But scientists at Westlake University in China found that in mice, this kind of fasting ca | bˌʌt sˈIəntɪsts æt wˈɛslAk jˌunəvˈɜɹsəTi ɪn ʧˈInə fˈWnd ðæt  -> bˌʌt sˈIəntɪsts æt wˈɛstlˌAk jˌunəvˈɜɹsəTi ɪn ʧˈInə fˈWnd ðæ
+He wants to be an athlete. | hˌi wˈɑnts tə bi ɐn ˈæθəlˌit . -> hˌi wˈɑnts tə bi ɐn ˈæθlˌit .
+He is a member of Chinese Freemasons Athletic Club. | hˌi ɪz ɐ mˈɛmbəɹ ʌv ʧˌInˈiz fɹˈimˌAsᵊnz æθəlˈɛTɪk klˈʌb . -> hˌi ɪz ɐ mˈɛmbəɹ ʌv ʧˌInˈiz fɹˈimˌAsᵊnz æθlˈɛTɪk klˈʌb .
+Responsibilities. | ɹəspˌɑnsəbˈɪləTiz : . -> ɹəspˌɑnsəbˈɪləTiz .
+Requirements. | ɹəkwˈIəɹmᵊnts : . -> ɹəkwˈIəɹmᵊnts .
+Benefits. | bˈɛnəfɪts : . -> bˈɛnəfɪts .
+Passage A. Wildfire Safety Guide. | pˈæsɪʤ ˈA  wˈIldfˌIəɹ sˈAfti ɡˈId . -> pˈæsɪʤ ˈA wˈIldfˌIəɹ sˈAfti ɡˈId .
+If you have a first-degree burn, follow these steps. | ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps : . -> ˌɪf ju hæv ɐ fˌɜɹstdəɡɹˈi bˈɜɹn , fˈɑlO ðiz stˈɛps .
+Passage A. Volunteer jobs for students. | pˈæsɪʤ ˈA  vˌɑləntˈɪɹ ʤˈɑbz fɔɹ stˈudᵊnts . -> pˈæsɪʤ ˈA vˌɑləntˈɪɹ ʤˈɑbz fɔɹ stˈudᵊnts .
+Passage A. School Notice Board. | pˈæsɪʤ ˈA  skˈul nˈOTəs bˈɔɹd . -> pˈæsɪʤ ˈA skˈul nˈOTəs bˈɔɹd .
+Because of too much fishing, almost 90 percent of the worldwide population of large fish,  | bəkˈʌz ʌv tˈu mˈʌʧ fˈɪʃɪŋ , ˈɔlmOst nˈIndi pəɹsˈɛnt ʌv ðə wˈ -> bəkˈʌz ʌv tˈu mˈʌʧ fˈɪʃɪŋ , ˈɔlmOst nˈInti pəɹsˈɛnt ʌv ðə wˈ
+Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast ov | nˈɪɹli nˈIndi pəɹsˈɛnt ʌv ʧˌInˈiz pˈipᵊl wˈɑʧt ɪt æt ðə tˈIm -> nˈɪɹli nˈInti pəɹsˈɛnt ʌv ʧˌInˈiz pˈipᵊl wˈɑʧt ɪt æt ðə tˈIm
+Competitors: 4,000+ athletes from 100+ countries. | kəmpˈɛTəTəɹz : fˈɔɹ θˈWzᵊnd plˈʌs ˈæθəlˌits fɹʌm wˈʌn hˈʌndɹ -> kəmpˈɛTəTəɹz : fˈɔɹ θˈWzᵊnd plˈʌs ˈæθlˌits fɹʌm wˈʌn hˈʌndɹə
+His eyes fell on the notebook. | hˌɪz ˈIz fˈɛl ˌɔn ðə nˈOtbˌʊk : . -> hˌɪz ˈIz fˈɛl ˌɔn ðə nˈOtbˌʊk .
+For the first time, he saw his life differently. | fˌɔɹ ðə fˈɜɹst tˈIm , hi sˈɔ hɪz lˈIf dˈɪfəɹəntli : . -> fˌɔɹ ðə fˈɜɹst tˈIm , hi sˈɔ hɪz lˈIf dˈɪfəɹəntli .
+The first musical road appeared in Gylling, Denmark, in 1995. | ðə fˈɜɹst mjˈuzəkᵊl ɹˈOd əpˈɪɹd ɪn ʤˈɪlɪŋ , dˈɛnmˌɑɹk , ɪn n -> ðə fˈɜɹst mjˈuzəkᵊl ɹˈOd əpˈɪɹd ɪn ʤˈɪlɪŋ , dˈɛnmˌɑɹk , ɪn n
+Since the mid-1990, musical roads have appeared in many different countries. | sˈɪns ðə mˈɪd nˌIntˈin nˈIndi , mjˈuzəkᵊl ɹˈOdz hæv əpˈɪɹd ɪ -> sˈɪns ðə mˈɪd nˌIntˈin nˈInti , mjˈuzəkᵊl ɹˈOdz hæv əpˈɪɹd ɪ
+Formed in 1990, the group is still active today. | fˈɔɹmd ɪn nˌIntˈin nˈIndi , ðə ɡɹˈup ɪz stˈɪl ˈæktɪv tədˈA . -> fˈɔɹmd ɪn nˌIntˈin nˈInti , ðə ɡɹˈup ɪz stˈɪl ˈæktɪv tədˈA .
+Passage A. Tengger Desert Nature Camp. | pˈæsɪʤ ˈA  tˈɛŋəɹ dˈɛzəɹt nˈAʧəɹ kˈæmp . -> pˈæsɪʤ ˈA tˈɛŋəɹ dˈɛzəɹt nˈAʧəɹ kˈæmp .
+Daily Learning Themes. | dˈAli lˈɜɹnɪŋ θˈimz : . -> dˈAli lˈɜɹnɪŋ θˈimz .
+Special Courses. | spˈɛʃᵊl kˈɔɹsᵻz : . -> spˈɛʃᵊl kˈɔɹsᵻz .
+Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms. | ˈiʧ hˈæt ɪz nˈIndi sˈɛntəmˌiTəɹz wˈId , wˈʌn pYnt fˈIv mˈiTə -> ˈiʧ hˈæt ɪz nˈInti sˈɛntəmˌiTəɹz wˈId , wˈʌn pYnt fˈIv mˈiTə
+During PE class, quietly, I sat under a big tree, watching others play badminton. | dˈʊɹɪŋ pˌiˈi klˈæs , kwˈIətli , ˌI sˈæt ˈʌndəɹ ɐ bˈɪɡ tɹˈi , -> dˈʊɹɪŋ pˌi ˈi klˈæs , kwˈIətli , ˌI sˈæt ˈʌndəɹ ɐ bˈɪɡ tɹˈi 
+We planned to play badminton after PE class. | wˌi plˈænd tə plˈA bˈædmˌɪntᵊn ˈæftəɹ pˌiˈi klˈæs . -> wˌi plˈænd tə plˈA bˈædmˌɪntᵊn ˈæftəɹ pˌi ˈi klˈæs .
+Normally, our PE class starts at ten o'clock. | nˈɔɹməli , ˌWəɹ pˌiˈi klˈæs stˈɑɹts æt tˈɛn əklˈɑk . -> nˈɔɹməli , ˌWəɹ pˌi ˈi klˈæs stˈɑɹts æt tˈɛn əklˈɑk .
+You can try drawing first, and then create the final one on the drawing paper. | jˌu kæn tɹˈI dɹˈYŋ fˈɜɹst , ænd ðˈɛn kɹiˈAt ðə fˈInᵊl wˈʌn ˌ -> jˌu kæn tɹˈI dɹˈɔɪŋ fˈɜɹst , ænd ðˈɛn kɹiˈAt ðə fˈInᵊl wˈʌn 
+Sarah Green, an expert. | sˈɛɹə ɡɹˈin , ɐn ˈɛkspˌɜɹt : . -> sˈɛɹə ɡɹˈin , ɐn ˈɛkspˌɜɹt .
+She was drawing. | ʃˌi wʌz dɹˈYŋ . -> ʃˌi wʌz dɹˈɔɪŋ .
+Passage A. Classical English Novels. | pˈæsɪʤ ɐ  klˈæsəkᵊl ˈɪŋɡlɪʃ nˈɑvᵊlz . -> pˈæsɪʤ ˈA klˈæsəkᵊl ˈɪŋɡlɪʃ nˈɑvᵊlz .
+What is self-acceptance? | wˌʌt ɪz sˌɛlfəksˈɛptᵊns ? . -> wˌʌt ɪz sˌɛlfəksˈɛptᵊns ?
+Why is self-acceptance good for you? | wˌI ɪz sˌɛlfəksˈɛptᵊns ɡˈʊd fɔɹ ju ? . -> wˌI ɪz sˌɛlfəksˈɛptᵊns ɡˈʊd fɔɹ ju ?
+How can you accept yourself? | hˌW kæn ju æksˈɛpt jəɹsˈɛlf ? . -> hˌW kæn ju æksˈɛpt jəɹsˈɛlf ?
+Others are good at drawing, speaking, or collecting information. | ˈʌðəɹz ɑɹ ɡˈʊd æt dɹˈYŋ , spˈikɪŋ , ɔɹ kəlˈɛktɪŋ ˌɪnfəɹmˈAʃə -> ˈʌðəɹz ɑɹ ɡˈʊd æt dɹˈɔɪŋ , spˈikɪŋ , ɔɹ kəlˈɛktɪŋ ˌɪnfəɹmˈAʃ
+Dialogue. Asking About Nice Places in Town. | dˈIəlˌɔɡ  ˈæskɪŋ əbˈWt nˈIs plˈAsᵻz ɪn tˈWn . -> dˈIəlˌɔɡ . ˈæskɪŋ əbˈWt nˈIs plˈAsᵻz ɪn tˈWn .
+Cloze. The Pace of Bamboo and Growth. | klˈOz  ðə pˈAs ʌv bˌæmbˈu ænd ɡɹˈOθ . -> klˈOz . ðə pˈAs ʌv bˌæmbˈu ænd ɡɹˈOθ .
+Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhe | bˈæk ɪn nˌIntˈin nˈIndi nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ  -> bˈæk ɪn nˌIntˈin nˈInti nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ 
+Space Farming Mini Book. | spˈAs fˈɑɹmɪŋ mˈɪni bˈʊk  . -> spˈAs fˈɑɹmɪŋ mˈɪni bˈʊk .
+The children are drawing, and their mother is helping them. | ðə ʧˈɪldɹᵊn ɑɹ dɹˈYŋ , ænd ðɛɹ mˈʌðəɹ ɪz hˈɛlpɪŋ ðˌɛm . -> ðə ʧˈɪldɹᵊn ɑɹ dɹˈɔɪŋ , ænd ðɛɹ mˈʌðəɹ ɪz hˈɛlpɪŋ ðˌɛm .
+The teacher gave me useful feedback on my drawing. | ðə tˈiʧəɹ ɡˈAv mˌi jˈusfᵊl fˈidbˌæk ˌɔn mI dɹˈYŋ . -> ðə tˈiʧəɹ ɡˈAv mˌi jˈusfᵊl fˈidbˌæk ˌɔn mI dɹˈɔɪŋ .
+I guessed that the animal in the drawing was a cat. | ˌI ɡˈɛst ðæt ði ˈænəmᵊl ɪn ðə dɹˈYŋ wʌz ɐ kˈæt . -> ˌI ɡˈɛst ðæt ði ˈænəmᵊl ɪn ðə dɹˈɔɪŋ wʌz ɐ kˈæt .
+In the book Lobster: A Global History by food writer Elisabeth Townsend, lobster was once  | ɪn ðə bˈʊk lˈɑbstəɹ : ɐ ɡlˈObᵊl hˈɪstəɹi bI fˈud ɹˈITəɹ ᵻlˈɪ -> ɪn ðə bˈʊk lˈɑbstəɹ : ɐ ɡlˈObᵊl hˈɪstəɹi bI fˈud ɹˈITəɹ ᵻlˈɪ
+Wang Hong was born in 1991 in Guilin, Guangxi. | wˈɑŋ hˈʊŋ wʌz bˈɔɹn ɪn nˌIntˈin nˈIndi wˈʌn ɪn ɡwˌAlˈɪn , ɡw -> wˈɑŋ hˈʊŋ wʌz bˈɔɹn ɪn nˌIntˈin nˈInti wˈʌn ɪn ɡwˌAlˈɪn , ɡw
+In the early 1980s, a huge heat wave turned more than 90 percent of these corals a pale, l | ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ð -> ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ð
+Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015 to 2016,  | hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌ -> hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌ
+Passage A. Four Intangible Cultural Heritages of Humanity. | pˈæsɪʤ ˈA  fˈɔɹ ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤᵻz ʌv hjumˈænə -> pˈæsɪʤ ˈA fˈɔɹ ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤᵻz ʌv hjumˈænəT
+Passage B. Reshaping School Grounds. | pˈæsɪʤ bˈi  ɹᵻʃˈApɪŋ skˈul ɡɹˈWndz . -> pˈæsɪʤ bˈi ɹᵻʃˈApɪŋ skˈul ɡɹˈWndz .
+Dialogue. Ways to Memorize English Words. | dˈIəlˌɔɡ  wˈAz tə mˈɛməɹˌIz ˈɪŋɡlɪʃ wˈɜɹdz . -> dˈIəlˌɔɡ . wˈAz tə mˈɛməɹˌIz ˈɪŋɡlɪʃ wˈɜɹdz .
+Cloze. Thomas Edison and the Light Bulb. | klˈOz  tˈɑməs ˈɛdəsən ænd ðə lˈIt bˈʌlb . -> klˈOz . tˈɑməs ˈɛdəsən ænd ðə lˈIt bˈʌlb .
+He believed that success comes from 1% inspiration and 99% perspiration. | hˌi bəlˈivd ðæt səksˈɛs kˈʌmz fɹʌm wˈʌn pəɹsˈɛnt ˌɪnspəɹˈAʃə -> hˌi bəlˈivd ðæt səksˈɛs kˈʌmz fɹʌm wˈʌn pəɹsˈɛnt ˌɪnspəɹˈAʃə
+Grammar Fill. Great Changes Over Forty Years. | ɡɹˈæməɹ fˈɪl  ɡɹˈAt ʧˈAnʤᵻz ˈOvəɹ fˈɔɹTi jˈɪɹz . -> ɡɹˈæməɹ fˈɪl . ɡɹˈAt ʧˈAnʤᵻz ˈOvəɹ fˈɔɹTi jˈɪɹz .
+In 1993, Yang left her village and went to Shenzhen, Guangdong. | ɪn nˌIntˈin nˈIndi θɹˈi , jˈɑŋ lˈɛft hɜɹ vˈɪlɪʤ ænd wˈɛnt tə -> ɪn nˌIntˈin nˈInti θɹˈi , jˈɑŋ lˈɛft hɜɹ vˈɪlɪʤ ænd wˈɛnt tə
+Chinese courses. Chinese cultural courses. Educational trips. | ʧˌInˈiz kˈɔɹsᵻz  ʧˌInˈiz kˈʌlʧəɹəl kˈɔɹsᵻz  ˌɛʤəkˈAʃᵊnəl tɹˈ -> ʧˌInˈiz kˈɔɹsᵻz . ʧˌInˈiz kˈʌlʧəɹəl kˈɔɹsᵻz . ˌɛʤəkˈAʃᵊnəl t
+Ad 1. No beauty ever uses Harsh Soap. | ˈæd wˈʌn  nˈO bjˈuTi ˈɛvəɹ jˈuzᵻz hˈɑɹʃ sˈOp . -> ˈæd wˈʌn . nˈO bjˈuTi ˈɛvəɹ jˈuzᵻz hˈɑɹʃ sˈOp .
+Ad 2. Pure Ice Cream. | ˈæd tˈu  pjˈʊɹ ˈIs kɹˈim . -> ˈæd tˈu . pjˈʊɹ ˈIs kɹˈim .
+Passage A. Enjoy DIY Time. | pˈæsɪʤ ˈA  ɪnʤˈY dˌiˌIwˈI tˈIm . -> pˈæsɪʤ ˈA ɪnʤˈY dˌiˌIwˈI tˈIm .
+In the early 1980s, a huge heat wave turned more than 90 percent of these corals a pale, l | ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ð -> ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ð
+Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015 to 2016,  | hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌ -> hˈit wˈAvz wˈɔɹmd ˌʌp ðə sˈAm pəsˈɪfɪk wˈɔTəɹz ɪn ðə lˈAt nˌ
+The students are drawing pictures in the art room. | ðə stˈudᵊnts ɑɹ dɹˈYŋ pˈɪkʧəɹz ɪn ði ˈɑɹt ɹˈum . -> ðə stˈudᵊnts ɑɹ dɹˈɔɪŋ pˈɪkʧəɹz ɪn ði ˈɑɹt ɹˈum .
+Drawing is a useful skill for an art teacher. | dɹˈYŋ ɪz ɐ jˈusfᵊl skˈɪl fɔɹ ɐn ˈɑɹt tˈiʧəɹ . -> dɹˈɔɪŋ ɪz ɐ jˈusfᵊl skˈɪl fɔɹ ɐn ˈɑɹt tˈiʧəɹ .
+After years of hard work, careful research and countless tests, the company put AI and las | ˈæftəɹ jˈɪɹz ʌv hˈɑɹd wˈɜɹk , kˈɛɹfᵊl ɹˈisˌɜɹʧ ænd kˈWntləs  -> ˈæftəɹ jˈɪɹz ʌv hˈɑɹd wˈɜɹk , kˈɛɹfᵊl ɹˈisˌɜɹʧ ænd kˈWntləs 
+The first time these kids took the test, 98% scored the highest possible score. | ðə fˈɜɹst tˈIm ðiz kˈɪdz tˈʊk ðə tˈɛst , nˈIndi ˈAt pəɹsˈɛnt -> ðə fˈɜɹst tˈIm ðiz kˈɪdz tˈʊk ðə tˈɛst , nˈInti ˈAt pəɹsˈɛnt
+She felt deep regret for not finishing her drawing. | ʃˌi fˈɛlt dˈip ɹəɡɹˈɛt fɔɹ nˌɑt fˈɪnɪʃɪŋ hɜɹ dɹˈYŋ . -> ʃˌi fˈɛlt dˈip ɹəɡɹˈɛt fɔɹ nˌɑt fˈɪnɪʃɪŋ hɜɹ dɹˈɔɪŋ .
+You must finish your drawing before class ends. | jˌu mˈʌst fˈɪnəʃ jʊɹ dɹˈYŋ bəfˈɔɹ klˈæs ˈɛndz . -> jˌu mˈʌst fˈɪnəʃ jʊɹ dɹˈɔɪŋ bəfˈɔɹ klˈæs ˈɛndz .
+The little girl took her drawing and walked away. | ðə lˈɪTᵊl ɡˈɜɹl tˈʊk hɜɹ dɹˈYŋ ænd wˈɔkt əwˈA . -> ðə lˈɪTᵊl ɡˈɜɹl tˈʊk hɜɹ dɹˈɔɪŋ ænd wˈɔkt əwˈA .
+Dad looked over my shoulder and saw my drawing. | dˈæd lˈʊkt ˈOvəɹ mI ʃˈOldəɹ ænd sˈɔ mI dɹˈYŋ . -> dˈæd lˈʊkt ˈOvəɹ mI ʃˈOldəɹ ænd sˈɔ mI dɹˈɔɪŋ .
+Drawing a horse is difficult for most of us. | dɹˈYŋ ɐ hˈɔɹs ɪz dˈɪfəkəlt fɔɹ mˈOst ʌv ˌʌs . -> dɹˈɔɪŋ ɐ hˈɔɹs ɪz dˈɪfəkəlt fɔɹ mˈOst ʌv ˌʌs .
+I like to share my drawings with my friends. | ˌI lˈIk tə ʃˈɛɹ mI dɹˈYŋz wɪð mI fɹˈɛndz . -> ˌI lˈIk tə ʃˈɛɹ mI dɹˈɔɪŋz wɪð mI fɹˈɛndz .
+Practice every day, and you will improve your drawing. | pɹˈæktəs ˈɛvəɹi dˈA , ænd ju wɪl ɪmpɹˈuv jʊɹ dɹˈYŋ . -> pɹˈæktəs ˈɛvəɹi dˈA , ænd ju wɪl ɪmpɹˈuv jʊɹ dɹˈɔɪŋ .
+Sleepy Teen (Level: Apprentice II. Questions: 6. Replies: 12). | slˈipi tˈin ( lˈɛvᵊl : əpɹˈɛntəs ˌIˈI  kwˈɛsʧᵊnz : sˈɪks  ɹᵻ -> slˈipi tˈin ( lˈɛvᵊl : əpɹˈɛntəs ˌIˈI . kwˈɛsʧᵊnz : sˈɪks . 
+Delphi (Level: Teen Oracle III. Questions: 24. Replies: 112). | dˈɛlfˌI ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˌIˌIˈI  kwˈɛsʧᵊnz : twˈɛnti  -> dˈɛlfˌI ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˌIˌIˈI . kwˈɛsʧᵊnz : twˈɛnti
+MelindaT (Level: Teen Oracle I. Questions: 18. Replies: 76). | məlˈɪndə tˈi ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˈI  kwˈɛsʧᵊnz : ˌAtˈin  -> məlˈɪndə tˈi ( lˈɛvᵊl : tˈin ˈɔɹəkᵊl ˈI kwˈɛsʧᵊnz : ˌAtˈin .
+Passage A. Honey Lip Balm. | pˈæsɪʤ ˈA  hˈʌni lˈɪp bˈɑlm . -> pˈæsɪʤ ˈA hˈʌni lˈɪp bˈɑlm .
+Class information. | klˈæs ˌɪnfəɹmˈAʃən : . -> klˈæs ˌɪnfəɹmˈAʃən .
+Please note. | plˈiz nˈOt : . -> plˈiz nˈOt .
+For those who want to try at home, here are the steps. | fˌɔɹ ðOz hˌu wˈɑnt tə tɹˈI æt hˈOm , hˈɪɹ ɑɹ ðə stˈɛps : . -> fˌɔɹ ðOz hˌu wˈɑnt tə tɹˈI æt hˈOm , hˈɪɹ ɑɹ ðə stˈɛps .
+Passage C. Campus Brain Game. | pˈæsɪʤ sˈi  kˈæmpəs bɹˈAn ɡˈAm . -> pˈæsɪʤ sˈi kˈæmpəs bɹˈAn ɡˈAm .
+Group 3 dropped to 120 WPM, and Group 4 was the slowest at only 90 WPM. | ɡɹˈup θɹˈi dɹˈɑpt tə wˈʌn hˈʌndɹəd twˈɛnti dˌʌbᵊljupˌiˈɛm ,  -> ɡɹˈup θɹˈi dɹˈɑpt tə wˈʌn hˈʌndɹəd twˈɛnti dˌʌbᵊljupˌiˈɛm , 
+Flow often happens when you do something you enjoy and are quite skilled at, like solving  | flˈO ˈɔfᵊn hˈæpənz wˌɛn ju dˈu sˈʌmθˌɪŋ ju ɪnʤˈY ænd ɑɹ kwˈI -> flˈO ˈɔfᵊn hˈæpənz wˌɛn ju dˈu sˈʌmθˌɪŋ ju ɪnʤˈY ænd ɑɹ kwˈI
+Passage A. Community Organic Fruit Festival. | pˈæsɪʤ ˈA  kəmjˈunəTi ɔɹɡˈænɪk fɹˈut fˈɛstəvᵊl . -> pˈæsɪʤ ˈA kəmjˈunəTi ɔɹɡˈænɪk fɹˈut fˈɛstəvᵊl .
+Fruit stalls. | fɹˈut stˈɔlz : . -> fɹˈut stˈɔlz .
+Notes. | nˈOts : . -> nˈOts .
+Another study made by Common Sense Media showed that 97% of kids use their phones at schoo | ənˈʌðəɹ stˈʌdi mˌAd bI kˈɑmən sˈɛns mˈidiə ʃˈOd ðæt nˈIndi s -> ənˈʌðəɹ stˈʌdi mˌAd bI kˈɑmən sˈɛns mˈidiə ʃˈOd ðæt nˈInti s
+92% said they learned more than in history class. | nˈIndi tˈu pəɹsˈɛnt sˈɛd ðA lˈɜɹnd mˈɔɹ ðən ɪn hˈɪstəɹi klˈæ -> nˈInti tˈu pəɹsˈɛnt sˈɛd ðA lˈɜɹnd mˈɔɹ ðən ɪn hˈɪstəɹi klˈæ
+Passage D. Murphy's Law. | pˈæsɪʤ dˈi  mˈɜɹfiz lˈɔ . -> pˈæsɪʤ dˈi mˈɜɹfiz lˈɔ .
+Actors are needed for the following roles. | ˈæktəɹz ɑɹ nˈidᵻd fɔɹ ðə fˈɑlOɪŋ ɹˈOlz : . -> ˈæktəɹz ɑɹ nˈidᵻd fɔɹ ðə fˈɑlOɪŋ ɹˈOlz .
+Not an actor? We also need. | nˌɑt ɐn ˈæktəɹ ? wˌi ˈɔlsO nˈid : . -> nˌɑt ɐn ˈæktəɹ ? wˌi ˈɔlsO nˈid .
+Unfortunately, we have actually lost nearly 90% of the wetlands in the last 100 years, thr | ˌʌnfˈɔɹʧᵊnətli , wi hæv ˈækʧəwəli lˈɔst nˈɪɹli nˈIndi pəɹsˈɛ -> ˌʌnfˈɔɹʧᵊnətli , wi hæv ˈækʧəwəli lˈɔst nˈɪɹli nˈInti pəɹsˈɛ
+Whether it's listening to music, drawing pictures or playing video games, hobbies are perf | wˈɛðəɹ ɪts lˈɪsənɪŋ tə mjˈuzɪk , dɹˈYŋ pˈɪkʧəɹz ɔɹ plˈAɪŋ vˈ -> wˈɛðəɹ ɪts lˈɪsənɪŋ tə mjˈuzɪk , dɹˈɔɪŋ pˈɪkʧəɹz ɔɹ plˈAɪŋ v
+At the Snow Farm Summer, you are not a student. |  ˌæt ðə snˈO fˈɑɹm sˈʌməɹ , ju ɑɹ nˌɑt ɐ stˈudᵊnt . -> ˌæt ðə snˈO fˈɑɹm sˈʌməɹ , ju ɑɹ nˌɑt ɐ stˈudᵊnt .
+It offers small-group studios led by professional artists. |  ˌɪt ˈɔfəɹz smˌɔlɡɹˈup stˈudiOz lˈɛd bI pɹəfˈɛʃᵊnəl ˈɑɹTɪsts -> ˌɪt ˈɔfəɹz smˌɔlɡɹˈup stˈudiOz lˈɛd bI pɹəfˈɛʃᵊnəl ˈɑɹTɪsts 
+You can have drawing, painting classes in the studios. |  jˌu kæn hæv dɹˈYŋ , pˈAntɪŋ klˈæsᵻz ɪn ðə stˈudiOz . -> jˌu kæn hæv dɹˈɔɪŋ , pˈAntɪŋ klˈæsᵻz ɪn ðə stˈudiOz .
+For 8th to 12th graders from July 15 to July 20. |  fˌɔɹ ˈAθ tə twˈɛlfθ ɡɹˈAdəɹz fɹʌm ʤəlˈI fˌɪftˈin tə ʤəlˈI t -> fˌɔɹ ˈAθ tə twˈɛlfθ ɡɹˈAdəɹz fɹʌm ʤəlˈI fˌɪftˈin tə ʤəlˈI tw
+The National Teen Leadership Program includes leadership exercises and speech training. |  ðə nˈæʃənᵊl tˈin lˈidəɹʃˌɪp pɹˈOɡɹˌæm ɪnklˈudz lˈidəɹʃˌɪp ˈ -> ðə nˈæʃənᵊl tˈin lˈidəɹʃˌɪp pɹˈOɡɹˌæm ɪnklˈudz lˈidəɹʃˌɪp ˈɛ
+Open to 9th to 12th graders. |  ˈOpᵊn tə nˈInθ tə twˈɛlfθ ɡɹˈAdəɹz . -> ˈOpᵊn tə nˈInθ tə twˈɛlfθ ɡɹˈAdəɹz .
+Have you ever wanted to build a bridge? |  hˌæv ju ˈɛvəɹ wˈɑntᵻd tə bˈɪld ɐ bɹˈɪʤ ? -> hˌæv ju ˈɛvəɹ wˈɑntᵻd tə bˈɪld ɐ bɹˈɪʤ ?
+Students will use their design skills and the scientific methods they learned in physics c |  stˈudᵊnts wɪl jˈuz ðɛɹ dəzˈIn skˈɪlz ænd ðə sˌIəntˈɪfɪk mˈɛ -> stˈudᵊnts wɪl jˈuz ðɛɹ dəzˈIn skˈɪlz ænd ðə sˌIəntˈɪfɪk mˈɛθ
+It is open to 7th to 9th graders and will start on July 10. |  ˌɪt ɪz ˈOpᵊn tə sˈɛvənθ tə nˈInθ ɡɹˈAdəɹz ænd wɪl stˈɑɹt ˌɔ -> ˌɪt ɪz ˈOpᵊn tə sˈɛvənθ tə nˈInθ ɡɹˈAdəɹz ænd wɪl stˈɑɹt ˌɔn
+Toddler: A Smart Walking Robot. | tˈɑdᵊləɹ : ɐ smˈɑɹt wˈɔkɪŋ ɹˈObˌɑt . -> tˈɑdləɹ : ɐ smˈɑɹt wˈɔkɪŋ ɹˈObˌɑt .
+In 2005, a small red robot named Toddler surprised the whole world. | ɪn tˈu θˈWzᵊnd fˈIv , ɐ smˈɔl ɹˈɛd ɹˈObˌɑt nˈAmd tˈɑdᵊləɹ sə -> ɪn tˈu θˈWzᵊnd fˈIv , ɐ smˈɔl ɹˈɛd ɹˈObˌɑt nˈAmd tˈɑdləɹ səɹ
+Toddler was only as tall as a six-year-old child, and it had no eyes or mouth, just two st | tˈɑdᵊləɹ wʌz ˈOnli æz tˈɔl æz ɐ sˈɪksjˌɪɹˈOld ʧˈIld , ænd ɪt -> tˈɑdləɹ wʌz ˈOnli æz tˈɔl æz ɐ sˈɪksjˌɪɹˈOld ʧˈIld , ænd ɪt 
+Toddler was shown to the public at the big American Association for the Advancement of Sci | tˈɑdᵊləɹ wʌz ʃˈOn tə ðə pˈʌblɪk æt ðə bˈɪɡ əmˈɛɹəkᵊn əsˌOsiˈ -> tˈɑdləɹ wʌz ʃˈOn tə ðə pˈʌblɪk æt ðə bˈɪɡ əmˈɛɹəkᵊn əsˌOsiˈA
+Two other walking robots stood beside it, but Toddler was the smartest. | tˈu ˈʌðəɹ wˈɔkɪŋ ɹˈObˌɑts stˈʊd bəsˈId ɪt , bˌʌt tˈɑdᵊləɹ wʌ -> tˈu ˈʌðəɹ wˈɔkɪŋ ɹˈObˌɑts stˈʊd bəsˈId ɪt , bˌʌt tˈɑdləɹ wʌz
+Toddler was different. | tˈɑdᵊləɹ wʌz dˈɪfəɹənt . -> tˈɑdləɹ wʌz dˈɪfəɹənt .
+The team leader, Michael Foster, explained why they built Toddler. | ðə tˈim lˈidəɹ , mˈIkᵊl fˈɔstəɹ , ɪksplˈAnd wˌI ðA bˈɪlt tˈɑ -> ðə tˈim lˈidəɹ , mˈIkᵊl fˈɔstəɹ , ɪksplˈAnd wˌI ðA bˈɪlt tˈɑ
+Foster believes that today's Toddler is only the first step. | fˈɔstəɹ bəlˈivz ðæt tədˈAz tˈɑdᵊləɹ ɪz ˈOnli ðə fˈɜɹst stˈɛp -> fˈɔstəɹ bəlˈivz ðæt tədˈAz tˈɑdləɹ ɪz ˈOnli ðə fˈɜɹst stˈɛp 
+Schools are now arranging longer break times and "sweaty" PE classes to encourage exercise | skˈulz ɑɹ nˈW əɹˈAnʤɪŋ lˈɔŋɡəɹ bɹˈAk tˈImz ænd “ swˈɛTi ” pˌ -> skˈulz ɑɹ nˈW əɹˈAnʤɪŋ lˈɔŋɡəɹ bɹˈAk tˈImz ænd “ swˈɛTi ” pˌ
+When we do something we love, such as drawing or playing the guitar, we become more confid | wˌɛn wi dˈu sˈʌmθˌɪŋ wi lˈʌv , sˈʌʧ æz dɹˈYŋ ɔɹ plˈAɪŋ ðə ɡə -> wˌɛn wi dˈu sˈʌmθˌɪŋ wi lˈʌv , sˈʌʧ æz dɹˈɔɪŋ ɔɹ plˈAɪŋ ðə ɡ
+Bring your model or a clear drawing on the event day. | bɹˈɪŋ jʊɹ mˈɑdᵊl ɔɹ ɐ klˈɪɹ dɹˈYŋ ˌɔn ði əvˈɛnt dˈA . -> bɹˈɪŋ jʊɹ mˈɑdᵊl ɔɹ ɐ klˈɪɹ dɹˈɔɪŋ ˌɔn ði əvˈɛnt dˈA .
+In Spain, studies on peach trees showed the system to be 90% correct in flower counts, whi | ɪn spˈAn , stˈʌdiz ˌɔn pˈiʧ tɹˈiz ʃˈOd ðə sˈɪstəm tə bi nˈIn -> ɪn spˈAn , stˈʌdiz ˌɔn pˈiʧ tɹˈiz ʃˈOd ðə sˈɪstəm tə bi nˈIn
+BYD sold over 2.7 million NEVs in the first nine months of 2024, and almost 90% of those w | bˌiwˌIdˈi sˈOld ˈOvəɹ tˈu pYnt sˈɛvən mˈɪljᵊn ˌɛnˌivˈiz ɪn ð -> bˌiwˌIdˈi sˈOld ˈOvəɹ tˈu pYnt sˈɛvən mˈɪljᵊn ˌɛnˌivˈiz ɪn ð
+Li Shizhen's great medical book Ben Cao Gang Mu came out in 1593. | lˈi ʃˌɜɹʤˈənz ɡɹˈAt mˈɛdəkᵊl bˈʊk bˈɛn tsˈW ɡˈɑŋ mjˈu kˈAm ˈ -> lˈi ʃˌɜɹʤˈənz ɡɹˈAt mˈɛdəkᵊl bˈʊk bˈɛn tsˈW ɡˈɑŋ mjˈu kˈAm ˈ
+In P.E. class, I volunteered to record points to hide it. | ɪn pˌiˈi klˈæs , ˌI vˌɑləntˈɪɹd tə ɹˈɛkəɹd pˈYnts tə hˈId ɪt -> ɪn pˌi ˈi klˈæs , ˌI vˌɑləntˈɪɹd tə ɹˈɛkəɹd pˈYnts tə hˈId ɪ
+The teacher praised my drawing in front of the class. | ðə tˈiʧəɹ pɹˈAzd mI dɹˈYŋ ɪn fɹˈʌnt ʌv ðə klˈæs . -> ðə tˈiʧəɹ pɹˈAzd mI dɹˈɔɪŋ ɪn fɹˈʌnt ʌv ðə klˈæs .
+Finally, he pulled out his drawing book. | fˈInᵊli , hi pˈʊld ˈWt hɪz dɹˈYŋ bˈʊk . -> fˈInᵊli , hi pˈʊld ˈWt hɪz dɹˈɔɪŋ bˈʊk .
+Then he searched his drawing pencils and an eraser. | ðˈɛn hi sˈɜɹʧt hɪz dɹˈYŋ pˈɛnsᵊlz ænd ɐn əɹˈAsəɹ . -> ðˈɛn hi sˈɜɹʧt hɪz dɹˈɔɪŋ pˈɛnsᵊlz ænd ɐn əɹˈAsəɹ .
+What you will learn. | wˌʌt ju wɪl lˈɜɹn : . -> wˌʌt ju wɪl lˈɜɹn .
+Costs. | kˈɔsts : . -> kˈɔsts .
+What to bring. | wˌʌt tə bɹˈɪŋ : . -> wˌʌt tə bɹˈɪŋ .
+One of the biggest difficulties is that some schools often replace P.E. classes with other | wˈʌn ʌv ðə bˈɪɡᵻst dˈɪfəkəltiz ɪz ðæt sˌʌm skˈulz ˈɔfᵊn ɹəpl -> wˈʌn ʌv ðə bˈɪɡᵻst dˈɪfəkəltiz ɪz ðæt sˌʌm skˈulz ˈɔfᵊn ɹəpl
+In the past, college students had few P.E. classes and took little exercise. | ɪn ðə pˈæst , kˈɑlɪʤ stˈudᵊnts hæd fjˈu pˌiˈi klˈæsᵻz ænd tˈ -> ɪn ðə pˈæst , kˈɑlɪʤ stˈudᵊnts hæd fjˈu pˌi ˈi klˈæsᵻz ænd t
+Now colleges should offer them P.E. classes and ask them to exercise at least three times  | nˈW kˈɑlɪʤᵻz ʃˌʊd ˈɔfəɹ ðˌɛm pˌiˈi klˈæsᵻz ænd ˈæsk ðˌɛm tʊ  -> nˈW kˈɑlɪʤᵻz ʃˌʊd ˈɔfəɹ ðˌɛm pˌi ˈi klˈæsᵻz ænd ˈæsk ðˌɛm tʊ
+Alia saw her classmates looking at their faces carefully and drawing slowly. | ˈɑliə sˈɔ hɜɹ klˈæsmˌAts lˈʊkɪŋ æt ðɛɹ fˈAsᵻz kˈɛɹfᵊli ænd d -> ˈɑliə sˈɔ hɜɹ klˈæsmˌAts lˈʊkɪŋ æt ðɛɹ fˈAsᵻz kˈɛɹfᵊli ænd d
+Alia started her own drawing, feeling a little nervous. | ˈɑliə stˈɑɹTᵻd hɜɹ ˈOn dɹˈYŋ , fˈilɪŋ ɐ lˈɪTᵊl nˈɜɹvəs . -> ˈɑliə stˈɑɹTᵻd hɜɹ ˈOn dɹˈɔɪŋ , fˈilɪŋ ɐ lˈɪTᵊl nˈɜɹvəs .
+Drawing needed a lot of work. | dɹˈYŋ nˈidᵻd ɐ lˈɑt ʌv wˈɜɹk . -> dɹˈɔɪŋ nˈidᵻd ɐ lˈɑt ʌv wˈɜɹk .
+A long time ago, there lived two woodcutters called Barry and Kent in a village. | ɐ lˈɔŋ tˈIm əɡˈO , ðɛɹ lˈɪvd tˈu wˈʊdkˌʌTəɹz kˈɔld bˈɑɹi ænd -> ɐ lˈɔŋ tˈIm əɡˈO , ðɛɹ lˈɪvd tˈu wˈʊdkˌʌTəɹz kˈɔld bˈæɹi ænd
+Barry felt great pity for Clark, and he took from his bag some food that he kept for later | bˈɑɹi fˈɛlt ɡɹˈAt pˈɪTi fɔɹ klˈɑɹk , ænd hi tˈʊk fɹʌm hɪz bˈ -> bˈæɹi fˈɛlt ɡɹˈAt pˈɪTi fɔɹ klˈɑɹk , ænd hi tˈʊk fɹʌm hɪz bˈ
+Passage A. Eco-Friendly Student Water Bottle. | pˈæsɪʤ ɐ  ˌikOfɹˈɛndli stˈudᵊnt wˈɔTəɹ bˈɑTəl . -> pˈæsɪʤ ˈA ˌikOfɹˈɛndli stˈudᵊnt wˈɔTəɹ bˈɑTəl .
+Product Information. | pɹˈɑdˌʌkt ˌɪnfəɹmˈAʃən : . -> pɹˈɑdˌʌkt ˌɪnfəɹmˈAʃən .
+Important Tips. | ɪmpˈɔɹtᵊnt tˈɪps : . -> ɪmpˈɔɹtᵊnt tˈɪps .
+The children are drawing flowers in the art room. | ðə ʧˈɪldɹᵊn ɑɹ dɹˈYŋ flˈWəɹz ɪn ði ˈɑɹt ɹˈum . -> ðə ʧˈɪldɹᵊn ɑɹ dɹˈɔɪŋ flˈWəɹz ɪn ði ˈɑɹt ɹˈum .
+Notice. | nˈOTəs : . -> nˈOTəs .
+October 9th, Lower Reaches. | ɑktˈObəɹ nˈInθ , lˈOəɹ ɹˈiʧᵻz : . -> ɑktˈObəɹ nˈInθ , lˈOəɹ ɹˈiʧᵻz .
+October 10th, Middle Reaches. | ɑktˈObəɹ tˈɛnθ , mˈɪdᵊl ɹˈiʧᵻz : . -> ɑktˈObəɹ tˈɛnθ , mˈɪdᵊl ɹˈiʧᵻz .
+October 11th, Upper Reaches. | ɑktˈObəɹ əlˈɛvənθ , ˈʌpəɹ ɹˈiʧᵻz : . -> ɑktˈObəɹ əlˈɛvənθ , ˈʌpəɹ ɹˈiʧᵻz .
+Interestingly, 93% of top company leaders (like CEOs and CFOs) said they had pets as kids, | ˈɪntɹəstɪŋli , nˈIndi θɹˈi pəɹsˈɛnt ʌv tˈɑp kˈʌmpᵊni lˈidəɹz -> ˈɪntɹəstɪŋli , nˈInti θɹˈi pəɹsˈɛnt ʌv tˈɑp kˈʌmpᵊni lˈidəɹz
+What you can do inside. | wˌʌt ju kæn dˈu ɪnsˈId : . -> wˌʌt ju kæn dˈu ɪnsˈId .
+99% of the bananas we sell and eat today are Cavendish bananas. | nˈIndi nˈIn pəɹsˈɛnt ʌv ðə bənˈænəz wi sˈɛl ænd ˈit tədˈA ɑɹ -> nˈInti nˈIn pəɹsˈɛnt ʌv ðə bənˈænəz wi sˈɛl ænd ˈit tədˈA ɑɹ
+During the task, an AI powered system played a key role. | dˈʊɹɪŋ ðə tˈæsk , ɐn ˌAIpˈWəɹd sˈɪstəm plˈAd ɐ kˈi ɹˈOl . -> dˈʊɹɪŋ ðə tˈæsk , ɐn ˈAˌI pˈWəɹd sˈɪstəm plˈAd ɐ kˈi ɹˈOl .
+These are special white or light-colored covers that reflect over 90% of sunlight. | ðˌiz ɑɹ spˈɛʃᵊl wˈIt ɔɹ lˌItkˈʌləɹd kˈʌvəɹz ðæt ɹəflˈɛkt ˈOv -> ðˌiz ɑɹ spˈɛʃᵊl wˈIt ɔɹ lˌItkˈʌləɹd kˈʌvəɹz ðæt ɹəflˈɛkt ˈOv
+What to prepare. | wˌʌt tə pɹipˈɛɹ : . -> wˌʌt tə pɹipˈɛɹ .
+How to make a DIY bookmark. | hˌW tə mˌAk ɐ dˌiˌIwˈI bˈʊkmˌɑɹk : . -> hˌW tə mˌAk ɐ dˌiˌIwˈI bˈʊkmˌɑɹk .
+Carlos Mendez, 38, grew up in a working-class community in Houston, Texas. | kˈɑɹlOz mˈɛndɛz , θˈɜɹTi ˈAt , ɡɹˈu ˌʌp ɪn ɐ wˈɜɹkɪŋklˌæs kə -> kˈɑɹlOs mˈɛndɛz , θˈɜɹTi ˈAt , ɡɹˈu ˌʌp ɪn ɐ wˈɜɹkɪŋklˌæs kə
+With the help of his wife, Lila, Carlos began learning to read at the age of 36. | wˌɪð ðə hˈɛlp ʌv hɪz wˈIf , lˈilə , kˈɑɹlOz bəɡˈæn lˈɜɹnɪŋ t -> wˌɪð ðə hˈɛlp ʌv hɪz wˈIf , lˈilə , kˈɑɹlOs bəɡˈæn lˈɜɹnɪŋ t
+Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and  | tədˈA , kˈɑɹlOz hæz ˈOvəɹ tˈu hˈʌndɹəd fˈɪfti θˈWzᵊnd fˈɑlOə -> tədˈA , kˈɑɹlOs hæz ˈOvəɹ tˈu hˈʌndɹəd fˈɪfti θˈWzᵊnd fˈɑlOə
+Now, Carlos lives with his family in Austin, Texas. | nˈW , kˈɑɹlOz lˈɪvz wɪð hɪz fˈæmᵊli ɪn ˈɔstən , tˈɛksəs . -> nˈW , kˈɑɹlOs lˈɪvz wɪð hɪz fˈæmᵊli ɪn ˈɔstən , tˈɛksəs .
+My daughter is interested in drawing small animals. | mˌI dˈɔTəɹ ɪz ˈɪntɹəstᵻd ɪn dɹˈYŋ smˈɔl ˈænəmᵊlz . -> mˌI dˈɔTəɹ ɪz ˈɪntɹəstᵻd ɪn dɹˈɔɪŋ smˈɔl ˈænəmᵊlz .
+Steps. | stˈɛps : . -> stˈɛps .
+Science Principle. | sˈIəns pɹˈɪnsəpᵊl : . -> sˈIəns pɹˈɪnsəpᵊl .
+Safety Tips. | sˈAfti tˈɪps : . -> sˈAfti tˈɪps .
+His 76-day journey was extended to 90 days, covering over 40 cities, including Beijing, Na | hˌɪz sˈɛvənti sˈɪks dˈA ʤˈɜɹni wʌz ɪkstˈɛndᵻd tə nˈIndi dˈAz -> hˌɪz sˈɛvənti sˈɪks dˈA ʤˈɜɹni wʌz ɪkstˈɛndᵻd tə nˈInti dˈAz
+Scientists scanned the brains of about 4,000 people, from babies to 90-year-olds. | sˈIəntɪsts skˈænd ðə bɹˈAnz ʌv əbˈWt fˈɔɹ θˈWzᵊnd pˈipᵊl , f -> sˈIəntɪsts skˈænd ðə bɹˈAnz ʌv əbˈWt fˈɔɹ θˈWzᵊnd pˈipᵊl , f
+Dandelions: More Than Just a Weed. | dˈændlˌIənz : mˈɔɹ ðˌən ʤˈʌst ɐ wˈid . -> dˈændəlˌIənz : mˈɔɹ ðˌən ʤˈʌst ɐ wˈid .
+Dandelions are very common plants. | dˈændlˌIənz ɑɹ vˈɛɹi kˈɑmən plˈænts . -> dˈændəlˌIənz ɑɹ vˈɛɹi kˈɑmən plˈænts .
+Although many people think of them as weeds, dandelions are actually full of surprises. | ɔlðˈO mˈɛni pˈipᵊl θˈɪŋk ʌv ðˌɛm æz wˈidz , dˈændlˌIənz ɑɹ ˈ -> ɔlðˈO mˈɛni pˈipᵊl θˈɪŋk ʌv ðˌɛm æz wˈidz , dˈændəlˌIənz ɑɹ 
+A dandelion has several special features. | ɐ dˈændlˌIən hæz sˈɛvəɹəl spˈɛʃᵊl fˈiʧəɹz . -> ɐ dˈændəlˌIən hæz sˈɛvəɹəl spˈɛʃᵊl fˈiʧəɹz .
+Besides its beauty, the dandelion is also famous for its strong ability to survive. | bəsˈIdz ɪts bjˈuTi , ðə dˈændlˌIən ɪz ˈɔlsO fˈAməs fɔɹ ɪts s -> bəsˈIdz ɪts bjˈuTi , ðə dˈændəlˌIən ɪz ˈɔlsO fˈAməs fɔɹ ɪts 
+Dandelions can grow almost anywhere, in grass, on hills, or even through cracks in the pav | dˈændlˌIənz kæn ɡɹˈO ˈɔlmOst ˈɛniwˌɛɹ , ɪn ɡɹˈæs , ˌɔn hˈɪlz -> dˈændəlˌIənz kæn ɡɹˈO ˈɔlmOst ˈɛniwˌɛɹ , ɪn ɡɹˈæs , ˌɔn hˈɪl
+A single dandelion can produce over 100 seeds, and the wind can carry them far away. | ɐ sˈɪŋɡᵊl dˈændlˌIən kæn pɹədˈus ˈOvəɹ wˈʌn hˈʌndɹəd sˈidz , -> ɐ sˈɪŋɡᵊl dˈændəlˌIən kæn pɹədˈus ˈOvəɹ wˈʌn hˈʌndɹəd sˈidz 
+What is more, dandelions are not just pretty, they are useful too. | wˌʌt ɪz mˈɔɹ , dˈændlˌIənz ɑɹ nˌɑt ʤˈʌst pɹˈɪTi , ðA ɑɹ jˈus -> wˌʌt ɪz mˈɔɹ , dˈændəlˌIənz ɑɹ nˌɑt ʤˈʌst pɹˈɪTi , ðA ɑɹ jˈu
+In traditional Chinese medicine, dandelion is believed to help reduce body heat and is goo | ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn , dˈændlˌIən ɪz bəlˈivd tə h -> ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn , dˈændəlˌIən ɪz bəlˈivd tə 
+Young dandelion leaves are also edible. | jˈʌŋ dˈændlˌIən lˈivz ɑɹ ˈɔlsO ˈɛdəbᵊl . -> jˈʌŋ dˈændəlˌIən lˈivz ɑɹ ˈɔlsO ˈɛdəbᵊl .
+Apart from its practical value, the dandelion also carries rich cultural meaning. | əpˈɑɹt fɹʌm ɪts pɹˈæktəkᵊl vˈælju , ðə dˈændlˌIən ˈɔlsO kˈɛɹ -> əpˈɑɹt fɹʌm ɪts pɹˈæktəkᵊl vˈælju , ðə dˈændəlˌIən ˈɔlsO kˈɛ
+In many Western countries, children love to blow dandelion seeds and make a wish. | ɪn mˈɛni wˈɛstəɹn kˈʌntɹiz , ʧˈɪldɹᵊn lˈʌv tə blˈO dˈændlˌIə -> ɪn mˈɛni wˈɛstəɹn kˈʌntɹiz , ʧˈɪldɹᵊn lˈʌv tə blˈO dˈændəlˌI
+In China, the dandelion stands for a strong will because it can survive in hard conditions | ɪn ʧˈInə , ðə dˈændlˌIən stˈændz fɔɹ ɐ stɹˈɔŋ wɪl bəkˈʌz ɪt  -> ɪn ʧˈInə , ðə dˈændəlˌIən stˈændz fɔɹ ɐ stɹˈɔŋ wɪl bəkˈʌz ɪt
+So next time you see a dandelion, do not just walk past it. | sˌO nˈɛkst tˈIm ju sˈi ɐ dˈændlˌIən , dˈu nˌɑt ʤˈʌst wˈɔk pˈ -> sˌO nˈɛkst tˈIm ju sˈi ɐ dˈændəlˌIən , dˈu nˌɑt ʤˈʌst wˈɔk p
+Today, the space station provides more than 190 kinds of food, with the menu changing ever | tədˈA , ðə spˈAs stˈAʃən pɹəvˈIdz mˈɔɹ ðən wˈʌn hˈʌndɹəd nˈI -> tədˈA , ðə spˈAs stˈAʃən pɹəvˈIdz mˈɔɹ ðən wˈʌn hˈʌndɹəd nˈI
+No matter how far away from Earth, a delicious hot meal remains one of the simplest and gr | nˈO mˈæTəɹ hˌW fˈɑɹ əwˈA fɹʌm ˈɜɹθ , ɐ dəlˈɪʃəs hˈɑt mˈil ɹə -> nˈO mˈæTəɹ hˌW fˈɑɹ əwˈA fɹʌm ˈɜɹθ , ɐ dəlˈɪʃəs hˈɑt mˈil ɹə
+I love this photo not only because it is beautiful, but also because it reminds me that tr | ˌI lˈʌv ðɪs fˈOTO nˌɑt ˈOnli bəkˈʌz ɪt ɪz bjˈuTəfəl , bˌʌt ˈ -> ˌI lˈʌv ðɪs fˈOTˌO nˌɑt ˈOnli bəkˈʌz ɪt ɪz bjˈuTəfəl , bˌʌt 
+There are lots of things we can do to help. | ðˌɛɹ ɑɹ lˈɑts ʌv θˈɪŋz wi kæn dˈu tə hˈɛlp : . -> ðˌɛɹ ɑɹ lˈɑts ʌv θˈɪŋz wi kæn dˈu tə hˈɛlp .
+Our bodies sleep in 90-minute cycles, experiencing five to six each night. | ˌWəɹ bˈɑdiz slˈip ɪn nˈIndi mˈɪnət sˈIkəlz , ɛkspˈiəɹiənsɪŋ  -> ˌWəɹ bˈɑdiz slˈip ɪn nˈInti mˈɪnət sˈIkəlz , ɪkspˈɪɹiənsɪŋ f
+I have a passion for drawing. | ˌI hæv ɐ pˈæʃən fɔɹ dɹˈYŋ . -> ˌI hæv ɐ pˈæʃən fɔɹ dɹˈɔɪŋ .
+However, because I loved drawing, I kept practicing for an hour every day. | hWˈɛvəɹ , bəkˈʌz ˌI lˈʌvd dɹˈYŋ , ˌI kˈɛpt pɹˈæktəsɪŋ fɔɹ ɐn -> hWˈɛvəɹ , bəkˈʌz ˌI lˈʌvd dɹˈɔɪŋ , ˌI kˈɛpt pɹˈæktəsɪŋ fɔɹ ɐ
+Slowly, I made great progress, and last month my drawing won second prize in an art compet | slˈOli , ˌI mˌAd ɡɹˈAt pɹˈɑɡɹəs , ænd lˈæst mˈʌnθ mI dɹˈYŋ w -> slˈOli , ˌI mˌAd ɡɹˈAt pɹˈɑɡɹəs , ænd lˈæst mˈʌnθ mI dɹˈɔɪŋ 
+A. Join Us for an Exploration of Chinese Arts! | ɐ  ʤˈYn ˌʌs fɔɹ ɐn ˌɛkspləɹˈAʃən ʌv ʧˌInˈiz ˈɑɹts ! -> ˈA ʤˈYn ˌʌs fɔɹ ɐn ˌɛkspləɹˈAʃən ʌv ʧˌInˈiz ˈɑɹts !
+nine o'clock to ten thirty. Chinese Dough Modelling. Learn this traditional skill! | nˈIn əklˈɑk tə tˈɛn θˈɜɹTi  ʧˌInˈiz dˈO mˈɑdᵊlɪŋ . lˈɜɹn ðɪs -> nˈIn əklˈɑk tə tˈɛn θˈɜɹTi . ʧˌInˈiz dˈO mˈɑdᵊlɪŋ . lˈɜɹn ðɪ
+ten forty-five to twelve o'clock. Rice Paper Making. Discover how to make rice paper (a ke | tˈɛn fˌɔɹTifˈIv tə twˈɛlv əklˈɑk  ɹˈIs pˈApəɹ mˈAkɪŋ . dəskˈ -> tˈɛn fˌɔɹTifˈIv tə twˈɛlv əklˈɑk . ɹˈIs pˈApəɹ mˈAkɪŋ . dəsk
+two p.m. to three thirty p.m. . Sugar Painting. Find out the amazing art of sugar painting | tˈu pˌiˈɛm tə θɹˈi θˈɜɹTi pˌiˈɛm  ʃˈʊɡəɹ pˈAntɪŋ . fˈInd ˈWt -> tˈu pˌiˈɛm tə θɹˈi θˈɜɹTi pˌiˈɛm . ʃˈʊɡəɹ pˈAntɪŋ . fˈInd ˈW
+B. Adapted from The Railway Children. | bˈi  ədˈæptᵻd fɹʌm ðə ɹˈAlwˌA ʧˈɪldɹᵊn . -> bˈi ədˈæptᵻd fɹʌm ðə ɹˈAlwˌA ʧˈɪldɹᵊn .
+The letter said. | ðə lˈɛTəɹ sˈɛd : . -> ðə lˈɛTəɹ sˈɛd .
+It said. | ˌɪt sˈɛd : . -> ˌɪt sˈɛd .
+Some scientists even think that 91 percent of sea animals haven't been discovered yet. | sˌʌm sˈIəntɪsts ˈivən θˈɪŋk ðæt nˈIndi wˈʌn pəɹsˈɛnt ʌv sˈi  -> sˌʌm sˈIəntɪsts ˈivən θˈɪŋk ðæt nˈInti wˈʌn pəɹsˈɛnt ʌv sˈi 
+Cloze. Dion's Stage Scenery. | klˈOz  dˈiˌɑnz stˈAʤ sˈinəɹi . -> klˈOz . dˈiˌɑnz stˈAʤ sˈinəɹi .
+Tom, 14. 1 hour ago. Actually, I don't plan much. | tˈɑm , fˌɔɹtˈin  wˈʌn ˈWəɹ əɡˈO . ˈækʧəwəli , ˌI dˈOnt plˈæn -> tˈɑm , fˌɔɹtˈin wˈʌn ˈWəɹ əɡˈO . ˈækʧəwəli , ˌI dˈOnt plˈæn 
+Emma, 13. 3 hours ago. My problem is that I get distracted easily by video games. | ˈɛmə , θˌɜɹtˈin  θɹˈi ˈWəɹz əɡˈO . mˌI pɹˈɑbləm ɪz ðæt ˌI ɡɛ -> ˈɛmə , θˌɜɹtˈin . θɹˈi ˈWəɹz əɡˈO . mˌI pɹˈɑbləm ɪz ðæt ˌI ɡ
+Sarah, 14. 6 hours ago. I used to be a real couch potato. | sˈɛɹə , fˌɔɹtˈin  sˈɪks ˈWəɹz əɡˈO . ˌI jˈust tə bi ɐ ɹˈiᵊl  -> sˈɛɹə , fˌɔɹtˈin . sˈɪks ˈWəɹz əɡˈO . ˌI jˈust tə bi ɐ ɹˈiᵊl
+Leo, 15. 7 hours ago. I make a to-do list every morning. | lˈiO , fˌɪftˈin  sˈɛvən ˈWəɹz əɡˈO . ˌI mˌAk ɐ tədˈu lˈɪst ˈ -> lˈiO , fˌɪftˈin sˈɛvən ˈWəɹz əɡˈO . ˌI mˌAk ɐ tədˈu lˈɪst ˈɛ
+Dialogue. Grandma's Old Days. | dˈIəlˌɔɡ  ɡɹˈændmˌɑz ˈOld dˈAz . -> dˈIəlˌɔɡ . ɡɹˈændmˌɑz ˈOld dˈAz .
+Cloze. A Garden of Personal Growth. | klˈOz  ɐ ɡˈɑɹdən ʌv pˈɜɹsᵊnəl ɡɹˈOθ . -> klˈOz . ɐ ɡˈɑɹdən ʌv pˈɜɹsᵊnəl ɡɹˈOθ .
+In 1999, Sakorsky was working as a teacher in Luoyang, Henan Province. | ɪn nˌIntˈin nˈIndi nˈIn , sækˈɔɹski wʌz wˈɜɹkɪŋ æz ɐ tˈiʧəɹ  -> ɪn nˌIntˈin nˈInti nˈIn , sækˈɔɹski wʌz wˈɜɹkɪŋ æz ɐ tˈiʧəɹ 
+Changes Brought to Me by My P.E. Teacher. | ʧˈAnʤᵻz bɹˈɔt tə mˌi bI mˌI pˌiˈi tˈiʧəɹ . -> ʧˈAnʤᵻz bɹˈɔt tə mˌi bI mˌI pˌi ˈi tˈiʧəɹ .
+My P.E. teacher has brought great changes to me. | mˌI pˌiˈi tˈiʧəɹ hæz bɹˈɔt ɡɹˈAt ʧˈAnʤᵻz tə mˌi . -> mˌI pˌi ˈi tˈiʧəɹ hæz bɹˈɔt ɡɹˈAt ʧˈAnʤᵻz tə mˌi .
+Here are the results and some opinions. | hˈɪɹ ɑɹ ðə ɹəzˈʌlts ænd sˌʌm əpˈɪnjᵊnz : . -> hˈɪɹ ɑɹ ðə ɹəzˈʌlts ænd sˌʌm əpˈɪnjᵊnz .
+For information: 190. | fˌɔɹ ˌɪnfəɹmˈAʃən : wˈʌn hˈʌndɹəd nˈIndi . -> fˌɔɹ ˌɪnfəɹmˈAʃən : wˈʌn hˈʌndɹəd nˈInti .
+For drawing: 160. | fˌɔɹ dɹˈYŋ : wˈʌn hˈʌndɹəd sˈɪksti . -> fˌɔɹ dɹˈɔɪŋ : wˈʌn hˈʌndɹəd sˈɪksti .
+Ellie McBee, 13, South Carolina. 3 hours ago. | ˈɛli mək bˈi , θˌɜɹtˈin , sˈWθ kˌɛɹəlˈInə  θɹˈi ˈWəɹz əɡˈO . -> ˈɛli mək bˈi , θˌɜɹtˈin , sˈWθ kˌɛɹəlˈInə . θɹˈi ˈWəɹz əɡˈO 
+In this fun game, the AI tries to guess my funny drawings, even bad ones! | ɪn ðɪs fˈʌn ɡˈAm , ði ˈAˌI tɹˈIz tə ɡˈɛs mI fˈʌni dɹˈYŋz , ˈ -> ɪn ðɪs fˈʌn ɡˈAm , ði ˈAˌI tɹˈIz tə ɡˈɛs mI fˈʌni dɹˈɔɪŋz , 
+Tom Lee, 14, Canada. 2 hours ago. | tˈɑm lˈi , fˌɔɹtˈin , kˈænədə  tˈu ˈWəɹz əɡˈO . -> tˈɑm lˈi , fˌɔɹtˈin , kˈænədə . tˈu ˈWəɹz əɡˈO .
+Maren Altrup, 14, Kenya. 1 hour ago. | mˈæɹən ˈɔltɹʌp , fˌɔɹtˈin , kˈɛnjə  wˈʌn ˈWəɹ əɡˈO . -> mˈæɹən ˈɔltɹʌp , fˌɔɹtˈin , kˈɛnjə . wˈʌn ˈWəɹ əɡˈO .
+All he had was $24 and the bicycle he wanted cost at least $90! | ˈɔl hi hæd wʌz  twˈɛnti fˈɔɹ dˈɑləɹz ænd ðə bˈIsəkəl hi wˈɑn -> ˈɔl hi hæd wʌz  twˈɛnti fˈɔɹ dˈɑləɹz ænd ðə bˈIsəkəl hi wˈɑn
+Finally, the day came when James counted his money again, $94. | fˈInᵊli , ðə dˈA kˈAm wˌɛn ʤˈAmz kˈWntᵻd hɪz mˈʌni əɡˈɛn ,   -> fˈInᵊli , ðə dˈA kˈAm wˌɛn ʤˈAmz kˈWntᵻd hɪz mˈʌni əɡˈɛn ,  
+I know why he needs ninety dollars this month. | ˌI nˈO wˌI hi nˈidz nˈIndi dˈɑləɹz ðɪs mˈʌnθ . -> ˌI nˈO wˌI hi nˈidz nˈInti dˈɑləɹz ðɪs mˈʌnθ .
+A. The American Museum of Natural History. | ɐ  ði əmˈɛɹəkᵊn mjuzˈiəm ʌv nˈæʧəɹᵊl hˈɪstəɹi . -> ˈA ði əmˈɛɹəkᵊn mjuzˈiəm ʌv nˈæʧəɹᵊl hˈɪstəɹi .
+C. Global Warming and Humpback Whales' Breeding Grounds. | sˈi  ɡlˈObᵊl wˈɔɹmɪŋ ænd hˈʌmpbˌæk wˈAlz bɹˈidɪŋ ɡɹˈWndz . -> sˈi ɡlˈObᵊl wˈɔɹmɪŋ ænd hˈʌmpbˌæk wˈAlz bɹˈidɪŋ ɡɹˈWndz .
+When researchers asked people whether they would like to take a break from a bad smell or  | wˌɛn ɹəsˈɜɹʧəɹz ˈæskt pˈipᵊl wˈɛðəɹ ðA wʊd lˈIk tə tˈAk ɐ bɹ -> wˌɛn ɹəsˈɜɹʧəɹz ˈæskt pˈipᵊl wˈɛðəɹ ðA wʊd lˈIk tə tˈAk ɐ bɹ
+Completing the Dialogue. Chinese Calligraphy and Paper Cutting. | kəmplˈiTɪŋ ðə dˈIəlˌɔɡ  ʧˌInˈiz kəlˈɪɡɹəfi ænd pˈApəɹ kˈʌTɪŋ -> kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . ʧˌInˈiz kəlˈɪɡɹəfi ænd pˈApəɹ kˈʌTɪ
+Cloze. The Bicycle Man. | klˈOz  ðə bˈIsəkəl mˈæn . -> klˈOz . ðə bˈIsəkəl mˈæn .
+She was drawing a horse. | ʃˌi wʌz dɹˈYŋ ɐ hˈɔɹs . -> ʃˌi wʌz dɹˈɔɪŋ ɐ hˈɔɹs .
+A. Friendly Shandong. Qilu number 1. | ɐ  fɹˈɛndli ʃˌɑndˈɔŋ  ʧˌilˈu nˈʌmbəɹ wˈʌn . -> ˈA fɹˈɛndli ʃˌɑndˈɔŋ . ʧˌilˈu nˈʌmbəɹ wˈʌn .
+They competed in football, athletics, dance, and martial arts. | ðˌA kəmpˈiTᵻd ɪn fˈʊtbˌɔl , æθəlˈɛTɪks , dˈæns , ænd mˈɑɹʃəl -> ðˌA kəmpˈiTᵻd ɪn fˈʊtbˌɔl , æθlˈɛTɪks , dˈæns , ænd mˈɑɹʃəl 
+Completing the Dialogue. 2026 Qilu Spring Auto Show. | kəmplˈiTɪŋ ðə dˈIəlˌɔɡ  twˈɛnti twˈɛnti sˈɪks ʧˌilˈu spɹˈɪŋ  -> kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . twˈɛnti twˈɛnti sˈɪks ʧˌilˈu spɹˈɪŋ
+Cloze. The Secret of Monarch Lake. | klˈOz  ðə sˈikɹət ʌv mˈɑnəɹk lˈAk . -> klˈOz . ðə sˈikɹət ʌv mˈɑnəɹk lˈAk .
+B. Sarah's Green Community Project. | bˈi  sˈɛɹəz ɡɹˈin kəmjˈunəTi pɹˈɑʤˌɛkt . -> bˈi sˈɛɹəz ɡɹˈin kəmjˈunəTi pɹˈɑʤˌɛkt .
+C. The Feynman Technique. | sˈi  ðə fˈAnmən tɛknˈik . -> sˈi ðə fˈAnmən tɛknˈik .
+This requires you to use the simplest and clearest language possible, just like helping a  | ðˌɪs ɹəkwˈIəɹz ju tə jˈuz ðə sˈɪmpᵊlᵻst ænd klˈɪɹɪst lˈæŋɡwɪ -> ðˌɪs ɹəkwˈIəɹz ju tə jˈuz ðə sˈɪmpləst ænd klˈɪɹɪst lˈæŋɡwɪʤ
+Cloze. Passing Light Through Old Books. | klˈOz  pˈæsɪŋ lˈIt θɹˌu ˈOld bˈʊks . -> klˈOz . pˈæsɪŋ lˈIt θɹˌu ˈOld bˈʊks .
+For example, if you meet someone who says "Hi, I'm Carlos", don't just say "Hello". | fˌɔɹ ɪɡzˈæmpəl , ɪf ju mˈit sˈʌmwˌʌn hˌu sˈɛz “ hˈI , ˌIm kˈ -> fˌɔɹ ɪɡzˈæmpəl , ɪf ju mˈit sˈʌmwˌʌn hˌu sˈɛz “ hˈI , ˌIm kˈ
+Say "Hello, Carlos." | sˈA “ həlˈO , kˈɑɹlOz . ” -> sˈA “ həlˈO , kˈɑɹlOs . ”
+Baseball became a medal sport in the Olympics in 1992, while softball became a medal sport | bˈAsbˌɔl bəkˈAm ɐ mˈɛdᵊl spˈɔɹt ɪn ði əlˈɪmpɪks ɪn nˌIntˈin  -> bˈAsbˌɔl bəkˈAm ɐ mˈɛdᵊl spˈɔɹt ɪn ði əlˈɪmpɪks ɪn nˌIntˈin 
+Part of the attraction is that you don't have to be super strong and athletic to pick it u | pˈɑɹt ʌv ði ətɹˈækʃən ɪz ðæt ju dˈOnt hæv tə bi sˈupəɹ stɹˈɔ -> pˈɑɹt ʌv ði ətɹˈækʃən ɪz ðæt ju dˈOnt hæv tə bi sˈupəɹ stɹˈɔ
+Pickleball suits serious athletes and weekend players alike. | pˈɪkᵊlbˌɔl sˈuts sˈɪɹiəs ˈæθəlˌits ænd wˈikˌɛnd plˈAəɹz əlˈI -> pˈɪkᵊlbˌɔl sˈuts sˈɪɹiəs ˈæθlˌits ænd wˈikˌɛnd plˈAəɹz əlˈIk
+Dialogue. School Sports Meet. | dˈIəlˌɔɡ  skˈul spˈɔɹts mˈit . -> dˈIəlˌɔɡ . skˈul spˈɔɹts mˈit .
+B: I agree. The athletes trained hard and showed great team spirit. | bˈi : ˌI əɡɹˈi . ði ˈæθəlˌits tɹˈAnd hˈɑɹd ænd ʃˈOd ɡɹˈAt tˈ -> bˈi : ˌI əɡɹˈi . ði ˈæθlˌits tɹˈAnd hˈɑɹd ænd ʃˈOd ɡɹˈAt tˈi
+In fact, she was painting with a drawing program. | ɪn fˈækt , ʃi wʌz pˈAntɪŋ wɪð ɐ dɹˈYŋ pɹˈOɡɹˌæm . -> ɪn fˈækt , ʃi wʌz pˈAntɪŋ wɪð ɐ dɹˈɔɪŋ pɹˈOɡɹˌæm .
+At the 1992 Olympics, he was running in the 400-meter semi-final. | ˌæt ðə nˌIntˈin nˈIndi tˈu əlˈɪmpɪks , hi wʌz ɹˈʌnɪŋ ɪn ðə f -> ˌæt ðə nˌIntˈin nˈInti tˈu əlˈɪmpɪks , hi wʌz ɹˈʌnɪŋ ɪn ðə f
+I was drawing. | ˌI wʌz dɹˈYŋ . -> ˌI wʌz dɹˈɔɪŋ .

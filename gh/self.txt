@@ -1,0 +1,14 @@
+1) environment
+  python 3.12.3 | ffmpeg version 6.1.1-3ubuntu5 Copyright 
+2) generate test clips (model files are downloaded on first run and checked by sha256)
+3) compare with selftest/expected.json
+  same  s/tts-selftest/83f44ac5.opus
+  same  s/tts-selftest/a53c068d.opus
+  same  s/tts-selftest/a5c83622.opus
+  same  w/accept.opus
+  same  w/competition.opus
+  same  w/record.opus
+  same  w/record_n.opus
+  same  w/take-part-in.opus
+  test output kept in /tmp/tts-selftest-j9d5kj5d
+SELFTEST PASSED — this machine reproduces the original audio bit for bit

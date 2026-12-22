@@ -1,0 +1,550 @@
+1176 clips 549 groups
+57 [mum] M:mom*57 S:mom*57
+51 [] M:thousand*35 ; hundred*7 ; hundred eighty*2 ; hundred twenty*2 ; hundred seventy ; about S:thousand*21 ; =ok=*14 ; hundred*6 ; hundred twenty*4
+27 [lin] M:lean*24 ; lien*3 S:lean*24 ; =ok=*2 ; lien
+22 [dot] M:*22 S:*19 ; =ok=*3
+19 [ms] M:miz*18 ; miss S:miz*18 ; =ok=
+16 [jinan] M:genon*8 ; genome*7 ; gnine S:genon*14 ; genan ; g nan
+16 [liu] M:leo*16 S:leo*15 ; =ok=
+16 [two] M:hundred twenty*13 ; ii*2 ; tu S:hundred twenty*9 ; =ok=*5 ; ii*2
+15 [khalai] M:kalei*10 ; kali*2 ; kallai*2 ; calli S:kalei*9 ; kale*2 ; kalai*2 ; kali
+14 [five] M:hundred fifty*14 S:hundred fifty*11 ; =ok=*3
+13 [use] M:used*13 S:used*13
+12 [three] M:hundred thirty*9 ; thirty*2 ;  S:hundred thirty*8 ; =ok=*4
+11 [cuju] M:suju*8 ; tsuju*3 S:tsuju*5 ; suzhu*2 ; =ok= ; soo ju
+11 [eight] M:hundred eighty*9 ; eighty ; eightth S:hundred eighty*8 ; eighty ; eightth ; =ok=
+10 [qianfo] M:qianfa*6 ; chien fa*2 ; qianfao*2 S:chen fa*6 ; chin pho*2 ; chinfah*2
+10 [six] M:hundred sixty*10 S:hundred sixty*7 ; =ok=*3
+10 [xiaomo] M:xiaoma*4 ; xiao ma*3 ; xiamo*2 ; xiaomao S:xiaoma*7 ; =ok= ; shaoma ; chamois
+9 [ms li] M:miz lee*6 ; miss lee*2 ; misley S:miz lee*9
+9 [teng] M:tung*7 ; tang*2 S:tung*3 ; tang*3 ; =ok=*2 ; tongue
+9 [zongzi] M:zunza*4 ; zunzi*2 ; zunze*2 ; zonza S:zonza*5 ; zonesa*2 ; zung za ; zunza
+8 [a] M:*4 ; of*2 ; an ; aye S:*3 ; of ; ate ; an
+8 [tongcao] M:tongsao*4 ; tung sow*2 ; tung sau ; tonsao S:tung sao*4 ; tongsao*2 ; tun sao ; =ok=
+8 [wang] M:wong*8 S:wong*7 ; =ok=
+8 [zisha] M:zexia*4 ; zasha*2 ; za sha ; zhe sha S:zesha*4 ; za sha*3 ; zashah
+7 [khoomei] M:humei*2 ; humay*2 ; jume*2 ; whome S:hume*3 ; humay*2 ; humei*2
+7 [learn] M:learned*7 S:learned*5 ; =ok=*2
+7 [lins] M:leans*7 S:leans*7
+7 [qomolangma] M:chomolongma*7 S:chomalangma*4 ; chomolangma*3
+7 [quancheng] M:chunchung*7 S:quenchung*6 ; quan chung
+7 [seven] M:hundred seventy*6 ; seventh S:hundred seventy*6 ; seventh
+7 [yingge] M:yinga*7 S:yingga*5 ; yin ga*2
+7 [zhu] M:ju*3 ; joo*2 ; jew ; you S:ju*5 ; you ; joo
+6 [doubao] M:dobao*4 ; doubout*2 S:dobao*4 ; dobow ; dao bao
+6 [in] M:and*6 S:and*6
+6 [li] M:lee*4 ; le ; glee S:lee*4 ; ley ; flee
+6 [looked] M:looks*4 ; look*2 S:looks*4 ; look*2
+6 [this] M:the*6 S:the*6
+6 [two zero] M:hundred twenty*6 S:hundred twenty*4 ; =ok=*2
+6 [xu] M:shue*3 ; shoe ; shu ; she S:hsu*2 ; shue ; shoe ; shoo
+6 [xueye] M:schuyell*4 ; schwaya*2 S:schweil*2 ; shuaia*2 ; shweil*2
+5 [baotu] M:batu*2 ;  ; bout to ; bout two S:bautou*2 ; bautu ;  ; about to
+5 [dandelion] M:danlion*3 ; dan lion*2 S:dan lion*5
+5 [erhu] M:or who*3 ; our hoo ; ahoo S:=ok=*3 ; or hoo ; ahu
+5 [four] M:hundred forty*5 S:hundred forty*5
+5 [kuaiban] M:qui bon*3 ; kuai bahn ; quaibon S:qui ban*4 ; kwaiban
+5 [li mei] M:lemay*3 ; limay*2 S:lemay*4 ; limay
+5 [mico] M:meko*3 ; meco*2 S:meco*5
+5 [riding] M:writing*5 S:writing*5
+5 [yin] M:yeen*4 ; yi S:yeen*4 ; yean
+4 [ai] M:aa*4 S:aa*4
+4 [asked] M:ask*3 ; asks S:ask*3 ; =ok=
+4 [cloze] M:close*3 ; clothes S:close*4
+4 [drewett] M:druitt*4 S:druitt*4
+4 [li juns] M:lee junes*4 S:lee junes*4
+4 [loumajiao] M:lomajiao*2 ; lo ma jiao ; lomaxao S:lo ma jiao*2 ; loma zhao*2
+4 [mapo] M:mapa*4 S:mapa*3 ; ma pa
+4 [miss] M:miz*4 S:miz*4
+4 [sun lin] M:swen lien*3 ; swenleen S:swen lean*4
+4 [susa] M:sousa*4 S:sousa*4
+4 [zero] M:*4 S:*4
+3 [<<none>>] M:cost, $3.50 a time. ; cost, $7.50 a time. ; Adult, $15. S:['length']*3
+3 [ann] M:and*3 S:and*3
+3 [buda] M:buddha*3 S:buddha*2 ; bouda
+3 [chen jie] M:chenjia*3 S:chenjia*2 ; =ok=
+3 [daming] M:domming*3 S:domingue ; dumbing ; domming
+3 [dandelions] M:dan lions*2 ; dan lyons S:dan lyons*2 ; dan lions
+3 [first] M:one*3 S:=ok=*2 ; one
+3 [forgotten] M:forgot*3 S:forgot*2 ; for gods
+3 [gros michel] M:grow mitchell*2 ; gro mitchell S:grow mitchell*3
+3 [guzheng] M:gujang*3 S:gujang*3
+3 [he] M:ha*2 ; we S:ha*2 ; we
+3 [jie is] M:jazz*3 S:=ok=*3
+3 [langlang] M:long long*3 S:long long*3
+3 [learnt] M:learned*3 S:learned*3
+3 [leng] M:lung*3 S:lung*3
+3 [lesa] M:lisa*3 S:lisa*3
+3 [lius] M:leos*3 S:leos*3
+3 [nezha] M:najah*3 S:najah*2 ; nejal
+3 [nine] M:hundred ninety*2 ; ninety S:=ok=*2 ; hundred ninety
+3 [niu lai] M:neolai*2 ; nyolai S:neolai*3
+3 [oh] M:hundred*3 S:hundred*3
+3 [opened] M:open*3 S:open*3
+3 [photo] M:phone*2 ; fold S:phone*3
+3 [planned] M:plan*3 S:plan*3
+3 [qilin] M:chilene*3 S:chilean*2 ; chileen
+3 [sakolsky] M:sakalski*3 S:=ok=*3
+3 [students] M:student*3 S:student*3
+3 [suona] M:swana*2 ; suana S:swana*3
+3 [sure] M:schurr ; schur ; shor S:schor*2 ; shure
+3 [used] M:use*3 S:use*3
+3 [well] M:will*2 ; while S:will*2 ; while
+3 [xiake] M:xiaca*3 S:xiaco ; =ok= ; xiaca
+3 [xuhua] M:shihua*3 S:shihua*2 ; shiwa
+3 [xus] M:shus ; shoes ; shues S:shus ; shoes ; hsus
+3 [zero zero] M: ; thousand ; hundred S:=ok=*2 ; hundred
+3 [zhanshuo] M:janshua*3 S:=ok=*2 ; janshua
+2 [aged] M:age*2 S:age*2
+2 [an] M:and ; in S:and ; in
+2 [and] M:in*2 S:in*2
+2 [anshi] M:anshur ; anshu S:=ok= ; anshir
+2 [b] M:be*2 S:be ; =ok=
+2 [binbin] M:bean bean*2 S:bean bean*2
+2 [ceng] M:sun*2 S:sung*2
+2 [centre] M:center*2 S:center*2
+2 [checked] M:check*2 S:check ; =ok=
+2 [cooked] M:cook*2 S:cook*2
+2 [dafen] M:dauphin*2 S:dauphin*2
+2 [dai medicine] M:dimedicine ; diamedicine S:dimedicine ; diamedicine
+2 [dashu] M:daxu ; doshu S:daxu ; doshu
+2 [dereck] M:derek*2 S:derek*2
+2 [favourite] M:favorite*2 S:favorite*2
+2 [forests] M:vorists ; forest S:vorests ; forest
+2 [guadi n] M:guadian*2 S:guadion*2
+2 [gulayier] M:gulayir ; g ler S:gulayir*2
+2 [hans] M:hands*2 S:hands*2
+2 [hi li mei] M:haile may*2 S:hailemais*2
+2 [hi nick] M:hynek*2 S:hynek*2
+2 [hmm] M:im ; hum S:im ; him
+2 [hurt] M:heard*2 S:heard*2
+2 [jin] M:jean*2 S:jean*2
+2 [joined] M:join*2 S:join*2
+2 [junior] M:jr*2 S:jr*2
+2 [kail] M:kale*2 S:kael ; kale
+2 [l] M:elle*2 S:=ok=*2
+2 [leizu] M:laidzu ; laid zou S:laidzu ; laidzoo
+2 [li bai] M:levi*2 S:levi*2
+2 [li lan well] M:leelan will*2 S:leelan will*2
+2 [li lei] M:le lay ; lele S:lele*2
+2 [lidenbrock] M:leidenbrock*2 S:leidenbrock*2
+2 [lin tao] M:lean tau*2 S:=ok=*2
+2 [liu mei] M:leomay ; leo may S:leomay ; leo may
+2 [m ng ti n ji n] M:ming tian jian ; ming tianjian S:ming tian jian*2
+2 [mingshui] M:mingxue*2 S:mingxue*2
+2 [mozi] M:madza ; modza S:madza ; modza
+2 [ms lin] M:miz lean*2 S:miz lean*2
+2 [mums] M:moms*2 S:moms*2
+2 [nineth] M:nine*2 S:nine*2
+2 [niu] M:nyo ; ngo S:=ok=*2
+2 [niu yu] M:neoyu ; nyoyu S:nyoyu ; =ok=
+2 [ok] M:okay*2 S:okay*2
+2 [one two] M:hundred twelve*2 S:hundred twelve*2
+2 [own] M:on*2 S:on*2
+2 [passed] M:pass*2 S:pass*2
+2 [pe] M:p*2 S:p*2
+2 [qian xuesen] M:chen shue sen ; chen shusen S:chen shui sen ; chen schwesen
+2 [qilu] M:cheeloo*2 S:chilu*2
+2 [reached] M:reach*2 S:reach*2
+2 [robotarium] M:robitarium*2 S:robitarium*2
+2 [shiji] M:shurji ; shirdi S:shurji*2
+2 [shunqing] M:xunqing ; xuanqing S:xuanqing*2
+2 [spidermen] M:spider man*2 S:spider man*2
+2 [sun] M:suen ; son S:=ok= ; son
+2 [sun mei] M:swin may ; swinmei S:swin may ; swinmaye
+2 [teng fei] M:tongue face ; tung fe S:tongue face ; =ok=
+2 [tips] M:tipsy*2 S:tipsa*2
+2 [to] M:*2 S:*2
+2 [twelve] M:one thousand two hundred*2 S:one thousand two hundred*2
+2 [unitree] M:unitary*2 S:=ok= ; unitary
+2 [wan] M:juan*2 S:juan ; =ok=
+2 [watched] M:watch*2 S:watch*2
+2 [weiwei] M:way way*2 S:weigh weigh*2
+2 [xu xiake] M:shushyaka ; shushaka S:shu shiaka ; shushaka
+2 [xue tan] M:shwetaan ; shwetan S:shwetan*2
+2 [yangzhou] M:yanzhou*2 S:yanzhou*2
+2 [yuhuan] M:yuan ; uone S:yuwan ; uone
+2 [zero two] M:twenty ; thousand twenty S:twenty ; =ok=
+2 [zero two four] M:hundred forty*2 S:hundred forty*2
+2 [zha] M:jia ; ja S:jia ; jha
+2 [zhangqiu] M:jiangqiu ; jiangxiu S:jiangqiu ; zhangqiao
+2 [zhas] M:jaas ; jaws S:jias ; jaws
+2 [zhusuan] M:juswan ; jusuan S:jusuan*2
+1 [a day] M:dei S:dei
+1 [a join] M:adjoin S:=ok=
+1 [a tengger] M:etanger S:=ok=
+1 [ah] M:nah S:nah
+1 [aimed] M:aim S:aim
+1 [aksentijevic] M:aksintajevic S:axentajevic
+1 [alan] M:allen S:=ok=
+1 [alans] M:allen S:allen
+1 [alxa see] M:alshasi S:alsha sea
+1 [anne] M:and S:and
+1 [answered] M:answer S:answer
+1 [aoyus] M:au yous S:auus
+1 [asics] M:essex S:essex
+1 [ask doubao] M:asked dobaou S:=ok=
+1 [auat cheein] M:ayat chien S:ayatchian
+1 [b hi li jun] M:be highly june S:be highly june
+1 [b o] M:bao S:=ok=
+1 [babymassage at wellness dot] M:babymassageatwellness S:babymassageatwellness
+1 [baimai] M:by my S:by my
+1 [bazi] M:badza S:bodza
+1 [bed] M:bet S:bet
+1 [bilibili] M:by libeli S:=ok=
+1 [blagoveshchensk] M:blagovshensk S:blagoevschensk
+1 [bounce] M:bounds S:bounds
+1 [bumps] M:bump S:bump
+1 [caf s] M:cafes S:cafes
+1 [centredness] M:centeredness S:centeredness
+1 [centredness boomerasking] M:centeredness boomer asking S:centeredness boomer asking
+1 [centres] M:centers S:centers
+1 [ch n f n le ma] M:cherney fonlema S:=ok=
+1 [changed] M:change S:change
+1 [cheein] M:cheehan S:cheehan
+1 [chen] M:chun S:=ok=
+1 [chenault] M:chanel S:chenau
+1 [cheng] M:chung a S:chung
+1 [chilli] M:chili S:chili
+1 [citymuseum at volunteerjob dot] M:sitamuseumatvolunteerjob S:sitemuseumatvolunteerjob
+1 [cleaned] M:clean S:clean
+1 [colourful] M:colorful S:colorful
+1 [compail] M:compel S:=ok=
+1 [core] M:kaur S:kaur
+1 [cory] M:kari S:kari
+1 [costs] M:cost S:cost
+1 [cotton] M:cots S:cots
+1 [cricket] M:crickets S:cricut
+1 [crossed] M:cross S:cross
+1 [culturalshow at chinaartmuseum dot] M:chainartmuseum S:=ok=
+1 [daiyang] M:dayong S:dayang
+1 [danio] M:danyo S:danyo
+1 [dash ginkgohill dot] M:gincohill S:ginkohill
+1 [dept] M:department S:department
+1 [deyang] M:dayang S:dayang
+1 [dialogue] M:dialog S:=ok=
+1 [disliked] M:dislike S:dislike
+1 [dizi] M:didza S:deedza
+1 [doctors] M:doctor S:doctor
+1 [dollar] M: S:
+1 [dollars] M: S:
+1 [dot bestreading dot] M:bestreting S:=ok=
+1 [dot diyeasy dot] M:diyeezy S:=ok=
+1 [dot li eight] M:leeeight S:leeeight
+1 [dough] M:dou S:dou
+1 [ears] M:ear S:ear
+1 [earth] M:earths S:earths
+1 [eaten] M:eat S:eat
+1 [eatrainbow] M:etrainbow S:etrainbow
+1 [echelbarger] M:etchel barger S:echolbarger
+1 [eddy] M:eddie S:eddie
+1 [eight eight nine nine two one two six] M:88992126 S:=ok=
+1 [eight six] M:sixty S:sixty
+1 [eight six one eight zero four seven seven three three four zero] M:plus 861804773340 S:=ok=
+1 [eight three] M:thirty S:=ok=
+1 [eight zero] M:hundred eighty S:hundred eighty
+1 [eleventh] M:eleven S:eleven
+1 [elisabeth] M:elizabeth S:elizabeth
+1 [end] M:and S:and
+1 [eye deer] M:idea S:idea
+1 [eyes] M:i S:i
+1 [fifteenth] M:fifteen S:=ok=
+1 [finished] M:finish S:finish
+1 [first hand liu] M:firsthand leo S:firsthand leo
+1 [fisherman] M:fishermen S:fishermen
+1 [five eight eight two eight one eight one] M:58828181 S:58828181
+1 [five seven] M:hundred seventy S:hundred seventy
+1 [five three seven eight zero two six seven eight] M:537802678 S:537802678
+1 [for] M:four S:=ok=
+1 [fourteenth] M:fourteen S:fourteen
+1 [fourth] M:four S:four
+1 [franksmith at france dot] M:franksmithatfrance S:franksmithatfrance
+1 [friederike] M:frida rica S:friderica
+1 [fu zai] M:foodzai S:foodzai
+1 [g r e e n] M:gren S:gren
+1 [gang] M:gong S:=ok=
+1 [ginkgohill] M:gingko hill S:=ok=
+1 [gongbao] M:gumbao S:gung bao
+1 [gouqi] M:gochi S:gochi
+1 [grade] M:grades S:grades
+1 [gregg] M:greg S:greg
+1 [guadi ns] M:guadillons S:guadillons
+1 [guessed] M:guess S:guess
+1 [gulayiers] M:goliaths S:g liars
+1 [gylling] M:gilling S:gilling
+1 [h o ma n] M:haumani S:how money
+1 [hands] M:hand S:han
+1 [haoze] M:haozi S:haozi
+1 [happymail] M:hapmail S:=ok=
+1 [happymail dot] M:happimail S:happamail
+1 [happyschool dot] M:hapaschool S:hapiscool
+1 [hebei] M:hubei S:habei
+1 [hegang] M:hagang S:hagang
+1 [heihe] M:heya S:haa
+1 [helen hi] M:helens high S:helens high
+1 [here is] M:heres S:heres
+1 [hi] M:hight S:=ok=
+1 [hi chen jie] M:hai chenjia S:haichunjia
+1 [hi helen] M:heithellen S:heitelen
+1 [hi li hua] M:hailehua S:hailehua
+1 [hi li lei] M:hailele S:hailele
+1 [hinze hogendoorn] M:hinza hoogendorn S:hinzahogendorn
+1 [his] M:a S:a
+1 [his schoolbag] M:a school bag S:a school bag
+1 [hong tang] M:hung tong S:=ok=
+1 [hongbo] M:hongba S:hongba
+1 [huangshan] M:wangshan S:wanshan
+1 [humblot] M:amblo S:mbloe
+1 [ice] M:i S:i
+1 [iced] M:ice S:ice
+1 [improved] M:improve S:improve
+1 [increased] M:increase S:increase
+1 [it] M:at S:at
+1 [jarrod kyte] M:jared kite S:jared kite
+1 [jiaozuo] M:jiaozhua S:=ok=
+1 [jiluo] M:gilhwa S:jilwa
+1 [jin yongs] M:jean jungs S:jean yeungs
+1 [jinan zoo] M:jinanzu S:genanzu
+1 [jinci] M:jinsa S:jinsa
+1 [jion sheibani] M:john chabani S:gian shebani
+1 [jiyuan] M:jiwen S:=ok=
+1 [jono] M:jonah S:jonah
+1 [jug] M:jog S:jog
+1 [juliane koepcke] M:julianne koepka S:julianne kepke
+1 [juliane koepckes] M:julianne koepkas S:julianne kepkas
+1 [juliette] M:juliet S:=ok=
+1 [karen] M:karan S:=ok=
+1 [khalais] M:callis S:khalis
+1 [kindergartener] M:kindergartner S:kindergartner
+1 [kolton] M:colton S:colton
+1 [kolton hersh] M:colton hirsch S:colton hirsch
+1 [laikago aliengo] M:leikego eliango S:lekego elingo
+1 [landianchang] M:londianchong S:londian chong
+1 [langs] M:longs S:longs
+1 [lauder] M:lotter S:=ok=
+1 [laumer] M:lamer S:lamer
+1 [lei] M:lay S:=ok=
+1 [lei cha] M:lay char S:lechar
+1 [lena seemed] M:lina seem S:=ok=
+1 [leng wenying] M:lang wening S:langwen ying
+1 [lengs] M:lungs S:lungs
+1 [lesa stricklan] M:lisa strickland S:lisa strickland
+1 [li bang] M:lee bong S:=ok=
+1 [li jun] M:lee june S:lee june
+1 [li lin] M:leelean S:lee lean
+1 [li xuan] M:leigh schwen S:leigh schwenn
+1 [liaocheng] M:laochang S:laochang
+1 [licheng] M:lichung S:=ok=
+1 [liked] M:like S:like
+1 [lila] M:leila S:leila
+1 [lin lin] M:lien lien S:lean lane
+1 [liqiu] M:licio S:leachio
+1 [lisa] M:elisa S:elisa
+1 [listened] M:listen S:listen
+1 [littered] M:litter S:litter
+1 [liu weibo] M:leo weiba S:leo weibaugh
+1 [liu xilei] M:leo shille S:leo shilei
+1 [liuzi] M:liuzza S:liodza
+1 [lockroy] M:lockrey S:lockray
+1 [longjing] M:lungjing S:lung jing
+1 [longshan] M:lungshan S:=ok=
+1 [madam] M:madamed S:madamed
+1 [mafengwo] M:mofengwa S:moffingua
+1 [mafengwos sun yunlei] M:ma feng huas swen yun lei S:=ok=
+1 [mantou] M:monto S:manto
+1 [mapo tofu] M:mapatofu S:mapato fu
+1 [mar a guadi n miers] M:maria guadillon mirs S:maria guadion mirs
+1 [marties] M:mardis S:martys
+1 [matched] M:match S:match
+1 [meitan] M:meitang S:meitang
+1 [mi n b o] M:mian bao S:mianbao
+1 [michaels] M:michael S:michael
+1 [mier] M:meir S:meir
+1 [mike] M:mikes S:mikes
+1 [minnan] M:mean non S:mean non
+1 [misjudged] M:misjudge S:misjudge
+1 [miss honeybear] M:miz hunnebear S:=ok=
+1 [missed] M:miss S:miss
+1 [mohe] M:mahe S:maha
+1 [mooncakes] M:moon kicks S:moon kicks
+1 [moquan] M:machuen S:machuen
+1 [mount] M:mt S:=ok=
+1 [mount lianghuang] M:mt leung wong S:=ok=
+1 [mr cheng] M:mister chung S:mister chung
+1 [mr m ller] M:mister muller S:mister mueller
+1 [mr wang] M:mister wong S:mister wong
+1 [mrs] M:missus S:missus
+1 [mrs qin] M:missus cheen S:missus cheen
+1 [mrs sun] M:missus swin S:missus swen
+1 [ms chen] M:miz chun S:miz chun
+1 [ms wu] M:mizwoo S:=ok=
+1 [ms wus] M:miz woos S:miz woos
+1 [mu] M:meu S:=ok=
+1 [mu us] M:mua S:mua
+1 [muhammad] M:mohammad S:=ok=
+1 [n ch f n] M:ni qu fan S:ni chur fan
+1 [n h o] M:ni hao S:ni hao
+1 [n mi n b o] M:ni mian bao S:ni mian bao
+1 [namibrand] M:nama brand S:nama brand
+1 [ne zha] M:nai jia S:naja
+1 [new zisha] M:nude zasha S:nude za sha
+1 [ni chi le ma] M: S:=ok=
+1 [ni zijie] M:need zajja S:nied zijieh
+1 [nicobo] M:nikobo S:nikobo
+1 [nid way] M:midway S:midway
+1 [ninety] M:nine S:=ok=
+1 [no] M:number S:number
+1 [nose] M:no S:no
+1 [offered] M:offer S:offer
+1 [ok mum] M:okay mom S:okay mom
+1 [oli] M:oly S:oly
+1 [omdia] M:amdia S:amdia
+1 [one] M:hundred fifteen S:hundred fifteen
+1 [one four] M:hundred fourteen S:hundred fourteen
+1 [one nine] M:hundred nineteen S:hundred nineteen
+1 [one one] M:hundred eleven S:eleven
+1 [one six] M:hundred sixteen S:hundred sixteen
+1 [one thousand] M:ten S:ten
+1 [one three] M:hundred thirteen S:hundred thirteen
+1 [one zero nine two four four one five three] M:109244153 S:109244153
+1 [organize] M:organized S:organized
+1 [oroqen jaw] M:orochenja S:orochenja
+1 [owned] M:own S:own
+1 [pets] M:patsy S:p a t t t t t
+1 [pindou] M:pindo S:pinto
+1 [plant] M:plants S:plants
+1 [policemen] M:policeman S:policeman
+1 [possenti] M:passenti S:passente
+1 [programme] M:program S:program
+1 [puc] M:puck S:puck
+1 [pucs] M:pucks S:pucks
+1 [puer] M:puerh S:poor
+1 [puning] M:pooning S:pooning
+1 [puning yingge] M:pooning yingga S:pooning yingga
+1 [pusa] M:pusan S:posa
+1 [puts] M:put S:put
+1 [qian] M:chen S:=ok=
+1 [qianhai] M:chanhai S:chanhai
+1 [qie zi] M:chiedza S:chiedzha
+1 [qijis] M:qi jies S:=ok=
+1 [qin qing] M:ching ching S:=ok=
+1 [qin qings] M:ching chings S:ching chings
+1 [qixianqin] M:chi shan chin S:qi shan qin
+1 [raydis] M:rades S:radees
+1 [read] M:raid S:raid
+1 [realised] M:realized S:realized
+1 [received] M:receive S:receive
+1 [result] M:results S:results
+1 [ride] M:right S:right
+1 [rottentomatoes ne zha] M:rotten tomatoes najah S:rotten tomatoes najah
+1 [rushed] M:rush S:rush
+1 [sakorsky] M:sakorski S:=ok=
+1 [sallyanns sixty] M:sallynsixty S:sallyannsixty
+1 [sarah] M:sara S:=ok=
+1 [scanned] M:scan S:scan
+1 [scientist] M:scientists S:scientists
+1 [seemed] M:seem S:seem
+1 [set] M:said S:said
+1 [seventeenth] M:seventeen S:seventeen
+1 [seventieth] M:seventy S:seventy
+1 [shamian] M:xiamen S:xamyuan
+1 [shangyan] M:xiangyuan S:xiangyan
+1 [shanxi] M:shaanxi S:=ok=
+1 [shed] M:she S:she
+1 [shevegen] M:shevige and S:shevajin
+1 [shifeng] M:shifang S:surefeng
+1 [shifeng longjing] M:surefanglongjing S:=ok=
+1 [shizhens] M:shijins S:shijins
+1 [sight] M:site S:site
+1 [signed] M:sign S:sign
+1 [sihao] M:sehao S:se hao
+1 [since] M:sensor S:sansa
+1 [siqi] M:ciqi S:=ok=
+1 [six seven four five three eight two] M:6745382 S:6745382
+1 [six seven four five three five two] M:6745352 S:6745352
+1 [sixth] M:six S:six
+1 [snacks] M:snack S:snack
+1 [sooooo] M:so S:so
+1 [spines] M:spine S:spine
+1 [stars shone] M:star is shown S:star is shown
+1 [steppes] M:steps S:steps
+1 [steps] M:estapsa S:estapsa
+1 [stopped] M:stop S:stop
+1 [supposed] M:suppose S:suppose
+1 [taian] M:tayon S:=ok=
+1 [tang lee] M:tangli S:tangli
+1 [tangdu] M:tondu S:tongdu
+1 [tea] M:so S:=ok=
+1 [tengfei] M:tungfei S:tung fei
+1 [tengger] M:tanger S:=ok=
+1 [tenth] M:ten S:ten
+1 [tfourteen thousand two hundred seventy two twenty twenty one] M:t142722021 S:=ok=
+1 [the] M:a S:a
+1 [thiago] M:tiago S:tiago
+1 [thinks] M:thanks S:thanks
+1 [third] M:three S:three
+1 [thirteenth] M:thirteen S:thirteen
+1 [three by three] M:threexthree S:threexthree
+1 [tims] M:tim S:tim
+1 [tom] M:tam S:tam
+1 [tongren] M:tungren S:tungren
+1 [tongtuo] M:tungtua S:tung tua
+1 [tongzhou] M:tung jo S:tungjo
+1 [touched] M:touch S:touch
+1 [trained] M:train S:train
+1 [twentyth] M:twenty S:=ok=
+1 [v rmd] M:vamder S:vamder
+1 [vicky] M:vicki S:=ok=
+1 [voisot] M:voiseau S:=ok=
+1 [w mi] M:huami S:=ok=
+1 [wadongo] M:wodongo S:wedango
+1 [walked] M:walk S:walk
+1 [wallet] M:while at S:while at
+1 [washed] M:wash S:wash
+1 [weather is] M:whether its S:whether its
+1 [wenhua] M:wanoi S:when wah
+1 [wenwen] M:whenwhen S:when when
+1 [wenxin] M:wenshin S:=ok=
+1 [where are] M:wear S:wear
+1 [wileylibrary] M:wylalibrary S:wylie library
+1 [worked] M:work S:work
+1 [writer] M:rider S:reiter
+1 [xiaomos] M:xiao mas S:xiaomis
+1 [xiaoxitian] M:xiaoshitian S:xiaoshitian
+1 [xiling] M:shealing S:shiling
+1 [xin] M:sheen S:=ok=
+1 [xin qiji] M:shin chiji S:shin chiji
+1 [xingcun] M:xinxuan S:xinswen
+1 [xingxing] M:xingxin S:xingxin
+1 [xinhua] M:chinois S:shinwa
+1 [xiuping] M:xiaoping S:xiaoping
+1 [xu fu] M:shifu S:shifu
+1 [xue] M:shwe S:=ok=
+1 [xue tans] M:shwatans S:shwetans
+1 [yaming] M:yamin S:yamin
+1 [yangfan zhang] M:yang fanjang S:yang fanjang
+1 [yangge] M:yanga S:yanga
+1 [yangko] M:yanko S:yanko
+1 [yanmen] M:yen men S:yen men
+1 [yinguo] M:yingguo S:=ok=
+1 [yins] M:yeens S:yeans
+1 [yongding] M:yunding S:=ok=
+1 [yongqi] M:yunqi S:yunqi
+1 [you zuo] M:yuzhua S:yuzhua
+1 [youll] M:you S:you
+1 [yuanchong] M:yuanqiong S:=ok=
+1 [yunba] M:yoonbaa S:=ok=
+1 [yuzhens] M:yu jens S:=ok=
+1 [zajonc] M:zients S:zients
+1 [zero eight] M:thousand eighty S:thousand eighty
+1 [zero five six seven eight] M: S:
+1 [zero one zero] M:ten S:ten
+1 [zero six] M:thousand sixty S:thousand sixty
+1 [zha liguo] M:jalee gua S:jolligua
+1 [zhan] M:jon S:=ok=
+1 [zhang xue] M:jiangsui S:=ok=
+1 [zhenfang] M:jinfang S:jinfang
+1 [zhongguancun] M:jungwanswin S:jungwon swin
+1 [zi] M:za S:=ok=
+1 [zijie] M:zajie S:=ok=
+1 [zixuan] M:zexuan S:zeshuan
