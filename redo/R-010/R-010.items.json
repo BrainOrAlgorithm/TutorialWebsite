@@ -1,0 +1,159 @@
+{
+ "id": "R-010",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "buildings",
+   "pos": "",
+   "key": "buildings",
+   "text": "buildings.",
+   "ps": "bˈɪldɪŋz .",
+   "file": "audio/w/buildings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "prep.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go up to",
+   "pos": "phr.",
+   "key": "go-up-to",
+   "text": "go up to.",
+   "ps": "ɡˌO ˈʌp tu .",
+   "file": "audio/w/go-up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cloze",
+   "pos": "n.",
+   "key": "cloze",
+   "text": "cloze.",
+   "ps": "klˈOz .",
+   "file": "audio/w/cloze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What ... for?",
+   "pos": "phr.",
+   "key": "what-for~fe1ec41b",
+   "text": "What something for?",
+   "ps": "wˌʌt sˈʌmθˌɪŋ fɔɹ ?",
+   "file": "audio/w/what-for~fe1ec41b.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Yes, it is.",
+   "key": "b123d1e2",
+   "text": "A: Yes, it is.",
+   "file": "audio/s/R-010/b123d1e2.opus",
+   "ps": "ˈA : jˈɛs , ɪt ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All his anger died away and he rushed towards his home.",
+   "key": "97443c07",
+   "text": "All his anger died away and he rushed towards his home.",
+   "file": "audio/s/R-010/97443c07.opus",
+   "ps": "ˈɔl hɪz ˈæŋɡəɹ dˈId əwˈA ænd hi ɹˈʌʃt tˈɔɹdz hɪz hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Smart learning with AI is changing students' studies across China.",
+   "key": "4c969779",
+   "text": "Smart learning with AI is changing students' studies across China.",
+   "file": "audio/s/R-010/4c969779.opus",
+   "ps": "smˈɑɹt lˈɜɹnɪŋ wɪð ˈAˌI ɪz ʧˈAnʤɪŋ stˈudᵊnts stˈʌdiz əkɹˈɔs ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My sister and I went to the same kindergarten.",
+   "key": "9ff5b481",
+   "text": "My sister and I went to the same kindergarten.",
+   "file": "audio/s/R-010/9ff5b481.opus",
+   "ps": "mˌI sˈɪstəɹ ænd ˌI wˈɛnt tə ðə sˈAm kˈɪndəɹɡˌɑɹtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fruit stalls (摊位):",
+   "key": "56798a12",
+   "text": "Fruit stalls.",
+   "file": "audio/s/R-010/56798a12.opus",
+   "ps": "fɹˈut stˈɔlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is a photo of my whole family.",
+   "key": "24ba3940",
+   "text": "This is a photo of my whole family.",
+   "file": "audio/s/R-010/24ba3940.opus",
+   "ps": "ðˌɪs ɪz ɐ fˈOTˌO ʌv mI hˈOl fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yaming: We should certainly learn from him and work together to build a peaceful world.",
+   "key": "a9d28c41",
+   "text": "Yaming: We should certainly learn from him and work together to build a peaceful world.",
+   "file": "audio/s/R-010/a9d28c41.opus",
+   "ps": "jˌɑmˈiŋ : wˌi ʃˌʊd sˈɜɹtᵊnli lˈɜɹn fɹʌm hˌɪm ænd wˈɜɹk təɡˈɛðəɹ tə bˈɪld ɐ pˈisfᵊl wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "can you help me hang the photo on the wall?",
+   "key": "d03c1a97",
+   "text": "can you help me hang the photo on the wall?",
+   "file": "audio/s/R-010/d03c1a97.opus",
+   "ps": "kæn ju hˈɛlp mˌi hˈæŋ ðə fˈOTˌO ˌɔn ðə wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drawing is a useful skill for an art teacher.",
+   "key": "12dc911e",
+   "text": "Drawing is a useful skill for an art teacher.",
+   "file": "audio/s/R-010/12dc911e.opus",
+   "ps": "dɹˈɔɪŋ ɪz ɐ jˈusfᵊl skˈɪl fɔɹ ɐn ˈɑɹt tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "near",
+   "key": "54f3570f",
+   "text": "near.",
+   "file": "audio/s/R-010/54f3570f.opus",
+   "ps": "nˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lastly, I put the dumplings into the pot and cooked them for a few minutes.",
+   "key": "a46cc6cd",
+   "text": "Lastly, I put the dumplings into the pot and cooked them for a few minutes.",
+   "file": "audio/s/R-010/a46cc6cd.opus",
+   "ps": "lˈæstli , ˌI pˌʊt ðə dˈʌmplɪŋz ˈɪntu ðə pˈɑt ænd kˈʊkt ðˌɛm fɔɹ ɐ fjˈu mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tel: 120-3541268",
+   "key": "f3cb4d71",
+   "text": "Telephone: one two zero, three five four one two six eight.",
+   "file": "audio/s/R-010/f3cb4d71.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , θɹˈi fˈIv fˈɔɹ wˈʌn tˈu sˈɪks ˈAt ."
+  }
+ ]
+}

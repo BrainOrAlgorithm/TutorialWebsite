@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1150.81it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24587.78it/s]
+R-010: 17 clips, 9 pass at once
+  seed 1: 8 tried, 1 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-010: clips 17 first 9 other seed 3 left 3
+LEFT w buildings | buildings. | Next word, buildings. / Next word, buildings. | b ɪ l d ɪ ŋ z | [] 0.0 ['blip']
+LEFT s 97443c07 | All his anger died away and he rushed towards his home. | All his anger died away, and he rushed towards his home. | ɑː l h ɪ z æ ŋ ɡ ɚ d aɪ d ə w eɪ æ n d h iː ɹ ʌ ʃ t w ɔːɹ d z h ɪ z h oʊ m | [('tˈɔɹdz', 0, '+', 'w', -0.3)] 0.0 []
+LEFT s 4c969779 | Smart learning with AI is changing students' studies across China. | Smart learning with AI is changing student studies across China. / Smart Learning with AI is changing student studies across China. | s m ɑːɹ t l ɜː n ɪ ŋ w ɪ ð eɪ aɪ ɪ z tʃ eɪ n dʒ ɪ ŋ s t uː d ə n t s t ʌ d i z ɐ k ɹ ɑː s tʃ aɪ n ɐ | [('stˈudᵊnts', 7, 's', 't', -5.9)] 0.022 []
