@@ -1,0 +1,10 @@
+jn-9-eng-b-zhangqiu-mock1-apr2026: 231 clips, 225 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 1 now pass
+LISTEN jn-9-eng-b-zhangqiu-mock1-apr2026: clips 231 first 225 other seed 2 left 5
+LEFT s 15c2a68c | Lauder and schoolmate Yangfan Zhang worked with giant danio. | Lauder and schoolmate, Yang Fanjang worked with giant Danyo. / Lotter and schoolmate Yang Fanjang worked with giant Danyo. | 0.119 []
+LEFT s 8a71309c | To make them swim fast, the researchers increased the speed of the water current. | To make them swim fast, the researchers increase the speed of the water current. / To make them swim fast, the researchers increase the speed of the water current. | 0.018 []
+LEFT s 12eb580b | And people have used this name since the Tang Dynasty (six eighteen to nine oh seven). | And people have used this name since the Tang Dynasty, 618-907. / and people have used this name since the Tang Dynasty, 618-907. | 0.164 []
+LEFT s 0a4dabcf | In the Song Dynasty (nine sixty to twelve seventy-nine), the Broken Bridge became a popular sight for visitors. | In the Song Dynasty, 960 to 1279, the Broken Bridge became a popular site for visitors. / In the Song Dynasty, 960 to 1279, the broken bridge became a popular site for visitors. | 0.087 []
+LEFT s 9d73756b | Did you use to wear glasses? | Did you used to wear glasses? / Did you used to wear glasses? | 0.053 []
