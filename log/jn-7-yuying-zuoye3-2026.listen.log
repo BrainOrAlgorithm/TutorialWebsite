@@ -1,0 +1,13 @@
+jn-7-yuying-zuoye3-2026: 241 clips, 232 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 1 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN jn-7-yuying-zuoye3-2026: clips 241 first 232 other seed 1 left 8
+LEFT s 51440058 | My QQ number is five three seven eight zero two six seven eight. | My QQ number is 537802678. / My QQ number is 537802678. | 0.739 []
+LEFT s 6a95edc1 | My telephone number is three seven four, one zero six five. | My telephone number is 374-1065. / My telephone number is 374-1065. | 0.405 []
+LEFT s 6a48ebba | Liu Mei: Good morning! | Leomay, good morning. / Leomay, good morning. | 0.143 []
+LEFT s 1733b3a3 | I'm Liu Mei. | I'm Leo May. / I'm Leo May. | 0.286 []
+LEFT s b6e7f1ed | My QQ number is six five three three four eight seven two one. | My QQ number is 653348721. / My QQ number is 653-34-8721. | 0.432 []
+LEFT s f7732531 | My telephone number is six one two, nine three one four. | My telephone number is 612-9314. / My telephone number is 612-9314. | 0.447 []
+LEFT s 13335783 | My telephone number is five eight zero, seven two three one. | My telephone number is 580-7231. / My telephone number is 580-7231. | 0.333 []
+LEFT s d7375a44 | His phone number is four five six, nine zero eight seven. | His phone number is 456-9087. / His phone number is 456-9087. | 0.421 []
