@@ -229,7 +229,7 @@
     const rest1 = (c) => P([short(c.note) ? "" : c.note, ...c.more].filter((x) => x && /[\u4e00-\u9fff]{4}/.test(x)).join("\n"));
     let G = [], zhG = null;
     const card = (ss, frags, note, zhIn, say, g) => {
-      const en = ss.map((s) => (bl && ss.includes(bl.s) && s === bl.s ? bl.s.t.en.replace(new RegExp(`\\[\\[${bl.n}\\|([^\\]]*)\\]\\]`), "\u0001$1\u0002") : s.en)).map(plain).join(" "), z = ss.map((s) => s.zh).filter(Boolean).join("") || zhIn;
+      const en = ss.map((s) => (bl && ss.includes(bl.s) && s === bl.s ? bl.s.t.en.replace(new RegExp(`\\[\\[${bl.n}\\|([^\\]]*)\\]\\]`), "\u0001$1\u0002") : s.en)).map(plain).join(" "), z = String(ss.map((s) => s.zh).filter(Boolean).join("") || zhIn || "").replace(/<\/?(?:u|i|b|em|strong)>|\*\*/g, "");
       const cs = g || G, has = cs.length && tint(H.t(en), cs) !== H.t(en), fc = (g || []).find((x) => x.f === "____");
       const body = en.includes("\u0001") ? tint(H.t(en).replace("\u0001", `<mark class="en-fill${fc ? ` c${fc.c}` : ""}">`).replace("\u0002", "</mark>"), cs) : has ? tint(H.t(en), cs) : g ? H.t(en) : mark(en, keys(en, frags, why), H);
       return `<div class="en-ev"><div class="en-loc"><b>${H.t(column(ss, ix) || place(ss, ix))}</b>${note && note.length < 26 && /[\u4e00-\u9fff]/.test(note) ? `<span>${T(note)}</span>` : ""}<button type="button" class="en-go" data-ev-go="${H.t(sec.id)}|${ss.map((s) => ix.list.indexOf(s)).join(",")}">在原文里看</button>${say && H.saySent && ss.length === 1 ? H.saySent(ss[0].t.en) : ""}</div><p class="en-s" lang="en">${body}</p>${z ? `<p class="en-zh">${zhG ? tintZh(z, zhG(z), H) : H.t(z)}</p>` : ""}</div>`;
