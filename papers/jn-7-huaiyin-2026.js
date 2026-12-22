@@ -423,7 +423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "There are different sports to enjoy and a quiet room for homework and reading.",
-          "zh": "这里有各种各样的运动可以参加，还有一间安静的房间供写作业和读书。",
+          "zh": "这里有各种各样的运动可以享受，还有一间安静的房间供写作业和读书。",
           "words": [
             {
               "w": "different",
@@ -560,7 +560,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者为什么写这篇短文？",
           "optionsZh": {
-            "A": "为了让人们不要去看熊。",
+            "A": "为了请人们不要去看熊。",
             "B": "为了让人们了解阿拉斯加的熊。",
             "C": "为了叫人们去阿拉斯加居住。",
             "D": "为了告诉人们如何充分了解阿拉斯加。"
@@ -1303,7 +1303,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "warm",
               "pos": "adj.",
-              "zh": "温暖的"
+              "zh": "（颜色）暖的；温暖的"
             },
             {
               "w": "bring sb sth",
@@ -1548,7 +1548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "These days, we students are sometimes very busy with our schoolwork and other activities.",
-          "zh": "如今，我们学生有时会忙于学业和其他活动。",
+          "zh": "如今，我们学生有时会非常忙，忙于学业和其他活动。",
           "words": [
             {
               "w": "these days",
@@ -1575,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "What should we do to keep healthy when we have a lot to do?",
-          "zh": "当我们有很多事情要做的时候，应该怎样保持健康呢？",
+          "zh": "当我们有很多事情要做的时候，应该做些什么来保持健康呢？",
           "words": [
             {
               "w": "keep healthy",
@@ -2348,7 +2348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If we waste time, we waste a little of our life.",
-          "zh": "如果我们浪费时间，就是在浪费我们的一部分生命。",
+          "zh": "如果我们浪费时间，就是在浪费我们的一小部分生命。",
           "words": [
             {
               "w": "waste",
@@ -2429,7 +2429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "In Harbin, North China, winter is a white world.",
-          "zh": "在中国北方的哈尔滨，冬天是一个银白的世界。",
+          "zh": "在中国北方的哈尔滨，冬天是一个白色的世界。",
           "words": [
             {
               "w": "north",
@@ -2446,7 +2446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Xiao Ming builds snowmen and enjoys the snow here.",
-          "zh": "小明在这里堆雪人、享受冰雪的乐趣。",
+          "zh": "小明在这里堆雪人、享受雪带来的乐趣。",
           "words": [
             {
               "w": "build",
@@ -2463,7 +2463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "In Guangzhou, South China, winter is mild and green.",
-          "zh": "在中国南方的广州，冬天温和而且绿意盎然。",
+          "zh": "在中国南方的广州，冬天温和，而且是绿色的。",
           "words": [
             {
               "w": "south",
@@ -2480,7 +2480,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "His cousin Lin Huan still plays basketball outside in a sweater.",
-          "zh": "他的表亲林欢仍然穿着一件毛衣在户外打篮球。",
+          "zh": "他的表亲林欢穿着一件毛衣，仍然在户外打篮球。",
           "words": [
             {
               "w": "cousin",
@@ -2536,7 +2536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "They laugh about their different winters, both loving their own.",
-          "zh": "他们为彼此不同的冬天开怀大笑，两人都喜爱自己家乡的冬天。",
+          "zh": "他们为彼此不同的冬天笑了起来，两人都喜爱自己那里的冬天。",
           "words": [
             {
               "w": "laugh about",
@@ -2985,7 +2985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "B: I like the warm yellow and light pink ones. They'll make the party so nice and warm.",
-          "zh": "B：我喜欢暖黄色和浅粉色的。它们会让派对显得非常漂亮又温馨。",
+          "zh": "B：我喜欢暖黄色和浅粉色的。它们会让派对变得非常美好、温馨。",
           "words": [
             {
               "w": "light",
@@ -3125,7 +3125,7 @@ window.JINAN_PAPERS.push({
               "club n. 社团；俱乐部"
             ]
           },
-          "stemZh": "他非常喜欢它，想在这个社团里______。",
+          "stemZh": "他非常喜欢芭蕾，想在这个社团里______。",
           "optionsZh": {
             "A": "工作",
             "B": "唱歌",
@@ -3461,7 +3461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Then after school, he tells [[52|his]] dad about it excitedly.",
-          "zh": "后来放学后，他兴奋地把这件事告诉了爸爸。",
+          "zh": "后来放学后，他兴奋地把这件事告诉了他的爸爸。",
           "words": [
             {
               "w": "tell sb about sth",
@@ -3542,7 +3542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"We dance [[56|from]] 4:00 to 6:00 every afternoon. Come on.\"",
-          "zh": "“我们每天下午从 4 点跳到 6 点。来吧。”",
+          "zh": "“我们每天下午从 4 点到 6 点跳舞。来吧。”",
           "words": [
             {
               "w": "from ... to ...",
@@ -3656,7 +3656,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "parent",
               "pos": "n.",
-              "zh": "父亲；母亲（parents 父母）"
+              "zh": "父亲；母亲（parents 父母；家长）"
             }
           ]
         },
@@ -3733,7 +3733,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "grow"
-          ]
+          ],
+          "stemZh": "这些小植物在温暖的阳光下快速______ (生长)。"
         },
         {
           "num": 62,
@@ -3751,7 +3752,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "finish"
-          ]
+          ],
+          "stemZh": "她想在这个周末______ (完成) 这本小说的阅读。"
         },
         {
           "num": 63,
@@ -3769,7 +3771,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "prepare"
-          ]
+          ],
+          "stemZh": "你应该学会______ (准备) 第二天要用的学习用品。"
         },
         {
           "num": 64,
@@ -3787,7 +3790,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "same"
-          ]
+          ],
+          "stemZh": "我和我最好的朋友有______ (相同的) 彩色水瓶。"
         },
         {
           "num": 65,
@@ -3805,7 +3809,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "hobby"
-          ]
+          ],
+          "stemZh": "我的______ (爱好) 是听音乐，因为它能让我放松和快乐。"
         },
         {
           "num": 66,
@@ -3823,7 +3828,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "meaningful"
-          ]
+          ],
+          "stemZh": "你怎样让你的旅行变得______ (meaning)？"
         },
         {
           "num": 67,
@@ -3841,7 +3847,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "helping"
-          ]
+          ],
+          "stemZh": "谢谢你______ (help) 我学习中文。"
         },
         {
           "num": 68,
@@ -3860,7 +3867,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "their"
-          ]
+          ],
+          "stemZh": "孩子们正在公园里放______ (they) 风筝。"
         },
         {
           "num": 69,
@@ -3878,7 +3886,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to make"
-          ]
+          ],
+          "stemZh": "我的英语老师努力工作，______ (make) 课堂变得有趣。"
         },
         {
           "num": 70,
@@ -3897,7 +3906,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "reasons"
-          ]
+          ],
+          "stemZh": "我最喜欢暑假的______ (reason) 之一是吃美味的冰激凌。"
         }
       ],
       "handout": {
@@ -4004,7 +4014,8 @@ window.JINAN_PAPERS.push({
                 "好（说事情做得好）"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：男孩 Jack 正在拉小提琴】\nA：______？\nB：是的，他会。他拉得非常好。"
         },
         {
           "num": 72,
@@ -4098,7 +4109,8 @@ window.JINAN_PAPERS.push({
                 "酸奶"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一盒酸奶】\nA：______？\nB：5 元。"
         },
         {
           "num": 73,
@@ -4206,7 +4218,8 @@ window.JINAN_PAPERS.push({
                 "体育馆"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：三栋建筑从左到右依次为：餐厅、教学楼、体育馆】\nA：打扰一下，教学楼在哪里？\nB：______。"
         },
         {
           "num": 74,
@@ -4296,7 +4309,8 @@ window.JINAN_PAPERS.push({
                 "大约；……左右"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：男孩 Bob 正在床上睡觉】\nA：______？\nB：晚上 10:00 左右。"
         },
         {
           "num": 75,
@@ -4384,7 +4398,8 @@ window.JINAN_PAPERS.push({
                 "将来"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一位穿白大褂、正在看显微镜的科学家】\nA：你将来想当什么？\nB：______。"
         }
       ],
       "handout": {

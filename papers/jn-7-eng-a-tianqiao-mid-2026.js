@@ -236,6 +236,13 @@ window.JINAN_PAPERS.push({
               "Seventh Graders 七年级学生",
               "get ready for 为……做好准备"
             ]
+          },
+          "stemZh": "这篇文章是写给谁的？",
+          "optionsZh": {
+            "A": "七年级学生。",
+            "B": "九年级学生。",
+            "C": "老师。",
+            "D": "家长。"
           }
         },
         {
@@ -271,6 +278,13 @@ window.JINAN_PAPERS.push({
               "self-introduction n. 自我介绍",
               "textbook n. 课本"
             ]
+          },
+          "stemZh": "学生们将在新教室里做什么？",
+          "optionsZh": {
+            "A": "玩有趣的游戏。",
+            "B": "阅读新的故事书。",
+            "C": "打扫这个房间。",
+            "D": "做自我介绍。"
           }
         },
         {
@@ -305,6 +319,13 @@ window.JINAN_PAPERS.push({
               "water bottle 水杯；水瓶",
               "mobile phone 手机"
             ]
+          },
+          "stemZh": "开学第一天，学生们可以带什么到学校？",
+          "optionsZh": {
+            "A": "一部手机。",
+            "B": "一个水杯。",
+            "C": "一些玩具。",
+            "D": "新课本。"
           }
         },
         {
@@ -339,6 +360,13 @@ window.JINAN_PAPERS.push({
               "school hall 学校礼堂",
               "dining hall 食堂"
             ]
+          },
+          "stemZh": "学生们下午将去哪里？",
+          "optionsZh": {
+            "A": "操场。",
+            "B": "教室。",
+            "C": "学校礼堂。",
+            "D": "食堂。"
           }
         },
         {
@@ -373,6 +401,13 @@ window.JINAN_PAPERS.push({
               "type n. 类型；体裁",
               "notice n. 通知；布告"
             ]
+          },
+          "stemZh": "这篇文章是什么类型的？",
+          "optionsZh": {
+            "A": "一份通知。",
+            "B": "一张地图。",
+            "C": "一封信。",
+            "D": "一封电子邮件。"
           }
         }
       ]
@@ -428,7 +463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One summer, Grandma gives him a small yellow chicken as his own pet.",
-          "zh": "有一年夏天，奶奶/外婆送给他一只小黄鸡当作他自己的宠物。",
+          "zh": "有一年夏天，外婆送给他一只小黄鸡当作他自己的宠物。",
           "words": [
             {
               "w": "own",
@@ -445,7 +480,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"You have to feed it every day,\" Grandma tells him.",
-          "zh": "“你必须每天喂它，”奶奶告诉他。",
+          "zh": "“你必须每天喂它，”外婆告诉他。",
           "words": [
             {
               "w": "have to",
@@ -556,7 +591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"This is your chicken,\" Grandma says.",
-          "zh": "“这就是你的小鸡呀，”奶奶说。",
+          "zh": "“这就是你的小鸡呀，”外婆说。",
           "words": []
         },
         {
@@ -659,6 +694,13 @@ window.JINAN_PAPERS.push({
               "on the farm 在农场上",
               "yard n. 院子"
             ]
+          },
+          "stemZh": "博比在哪里过暑假？",
+          "optionsZh": {
+            "A": "在他自己家里。",
+            "B": "在他外祖父母的农场上。",
+            "C": "在一所暑期学校里。",
+            "D": "在他外祖父母的院子里。"
           }
         },
         {
@@ -693,6 +735,13 @@ window.JINAN_PAPERS.push({
               "as his own pet 当作他自己的宠物",
               "hen n. 母鸡"
             ]
+          },
+          "stemZh": "有一年夏天，外婆送给博比什么宠物？",
+          "optionsZh": {
+            "A": "一只可爱的狗。",
+            "B": "一只棕色的母鸡。",
+            "C": "一头小猪。",
+            "D": "一只黄色的鸡。"
           }
         },
         {
@@ -727,6 +776,13 @@ window.JINAN_PAPERS.push({
               "before leaving 离开之前",
               "say goodbye to sb. 向某人道别"
             ]
+          },
+          "stemZh": "博比离开农场之前做了什么？",
+          "optionsZh": {
+            "A": "他把小鸡带回家。",
+            "B": "他把一颗鸡蛋放在角落里。",
+            "C": "他帮忙喂奶牛和猪。",
+            "D": "他向小鸡道别。"
           }
         },
         {
@@ -762,6 +818,13 @@ window.JINAN_PAPERS.push({
               "amazed adj. 惊奇的",
               "gift n. 礼物"
             ]
+          },
+          "stemZh": "博比看到鸡蛋时感觉怎么样？",
+          "optionsZh": {
+            "A": "难过。",
+            "B": "生气。",
+            "C": "开心。",
+            "D": "滑稽。"
           }
         },
         {
@@ -797,6 +860,13 @@ window.JINAN_PAPERS.push({
               "personal profile 个人简介",
               "be taken from 摘自……"
             ]
+          },
+          "stemZh": "这篇文章可能选自哪里？",
+          "optionsZh": {
+            "A": "一本故事书。",
+            "B": "一本词典。",
+            "C": "一个科学网站。",
+            "D": "一份个人简介。"
           }
         }
       ]
@@ -1211,7 +1281,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Greetings are important when people meet.",
-          "zh": "人们见面时，问候是非常重要的。",
+          "zh": "人们见面时，问候很重要。",
           "words": []
         },
         {
@@ -1281,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These are friendly greetings, not real questions.",
-          "zh": "这些都是友好的寒暄，并不是真的在发问。",
+          "zh": "这些都是友好的问候，并不是真的在发问。",
           "words": []
         },
         {
@@ -1323,7 +1393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In India, people say \"Namaste\" and put their hands together in front of their chests (胸部).",
-          "zh": "在印度，人们会说“Namaste（合十礼）”，并将双手合十放在胸前。",
+          "zh": "在印度，人们会说“Namaste”（印度问候语，相当于“你好”），并将双手合十放在胸前。",
           "words": [
             {
               "w": "in front of",
@@ -1358,7 +1428,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In France, close friends kiss on the face—one or two kisses!",
-          "zh": "在法国，亲密的朋友会行贴面礼——亲一下或两下！",
+          "zh": "在法国，亲密的朋友会互相亲吻脸颊——亲一下或两下！",
           "words": [
             {
               "w": "close friend",
@@ -1489,6 +1559,13 @@ window.JINAN_PAPERS.push({
               "start a conversation 开启交谈",
               "friendly talk 友好交谈"
             ]
+          },
+          "stemZh": "中国人为什么问“你吃了吗”？",
+          "optionsZh": {
+            "A": "为了开启一段友好的交谈。",
+            "B": "为了问一个真正的问题。",
+            "C": "为了知道你最喜欢的食物。",
+            "D": "为了和别人一起吃饭。"
           }
         },
         {
@@ -1527,7 +1604,8 @@ window.JINAN_PAPERS.push({
               "put one's hands together 双手合十",
               "in front of one's chest 在胸前"
             ]
-          }
+          },
+          "stemZh": "在印度，人们怎样互相打招呼？"
         },
         {
           "id": "38",
@@ -1561,6 +1639,13 @@ window.JINAN_PAPERS.push({
               "mainly adv. 主要地",
               "greeting way 问候方式"
             ]
+          },
+          "stemZh": "第 3 段主要讲的是什么？",
+          "optionsZh": {
+            "A": "“Namaste”这个词的意思。",
+            "B": "在法国，人们为什么亲吻朋友。",
+            "C": "在泰国，人们怎样互相打招呼。",
+            "D": "许多国家不同的问候方式。"
           }
         },
         {
@@ -1595,6 +1680,13 @@ window.JINAN_PAPERS.push({
               "all over the world 全世界",
               "the same 相同的"
             ]
+          },
+          "stemZh": "哪种问候方式在全世界都是一样的？",
+          "optionsZh": {
+            "A": "碰鼻礼（hongi）。",
+            "B": "微笑。",
+            "C": "合十礼（wai）。",
+            "D": "点头。"
           }
         },
         {
@@ -1629,6 +1721,13 @@ window.JINAN_PAPERS.push({
               "infer v. 推断",
               "When in Rome, do as the Romans do. 入乡随俗。"
             ]
+          },
+          "stemZh": "从这篇文章中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "熟能生巧。",
+            "B": "东好西好，还是家最好。",
+            "C": "有志者，事竟成。",
+            "D": "入乡随俗。"
           }
         }
       ]
@@ -1650,31 +1749,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Remember, it's OK to feel worried."
+          "text": "Remember, it's OK to feel worried.",
+          "zh": "记住，感到担心也没关系。"
         },
         {
           "key": "B",
-          "text": "Find fun things to do in your free time."
+          "text": "Find fun things to do in your free time.",
+          "zh": "在空闲时间找些有趣的事情做。"
         },
         {
           "key": "C",
-          "text": "So relax and enjoy your new school life."
+          "text": "So relax and enjoy your new school life.",
+          "zh": "所以放松下来，享受你的新校园生活吧。"
         },
         {
           "key": "D",
-          "text": "It's not easy to make good friends quickly."
+          "text": "It's not easy to make good friends quickly.",
+          "zh": "很快交到好朋友并不容易。"
         },
         {
           "key": "E",
-          "text": "Just take it easy and give yourself some time."
+          "text": "Just take it easy and give yourself some time.",
+          "zh": "只需放轻松，给自己一点时间。"
         },
         {
           "key": "F",
-          "text": "You could visit the school before the new term."
+          "text": "You could visit the school before the new term.",
+          "zh": "你可以在新学期开始前先去参观一下学校。"
         },
         {
           "key": "G",
-          "text": "On the first day of school, try to say hello first."
+          "text": "On the first day of school, try to say hello first.",
+          "zh": "开学第一天，试着先主动打招呼。"
         }
       ],
       "translation": [
@@ -1711,13 +1817,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|Remember, it's OK to feel worried.]]",
-          "zh": "记住，感到担心是很正常的。",
+          "zh": "记住，感到担心也没关系。",
           "words": []
         },
         {
           "para": 2,
           "en": "Almost all first-year middle school students feel the same when they come to a new place.",
-          "zh": "几乎所有初一新生来到新环境时都有同样的感受。",
+          "zh": "几乎所有初一新生来到新地方时都有同样的感受。",
           "words": [
             {
               "w": "feel the same",
@@ -1729,7 +1835,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You're facing something new.",
-          "zh": "你正在面对全新的事物。",
+          "zh": "你正在面对新的事物。",
           "words": []
         },
         {
@@ -1831,7 +1937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A friendly greeting can be a good way to start a friendship.",
-          "zh": "一声友好的问候是开启友谊的好方式。",
+          "zh": "一声友好的问候可以是开启友谊的好方式。",
           "words": [
             {
               "w": "friendship",
@@ -1843,13 +1949,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "For studying, you may find things difficult at first because you have more subjects.",
-          "zh": "在学习方面，起初你可能会因为科目增多而觉得有些困难。",
+          "zh": "在学习方面，起初你可能会因为科目增多而觉得困难。",
           "words": []
         },
         {
           "para": 5,
           "en": "[[44|Just take it easy and give yourself some time.]]",
-          "zh": "放轻松，给自己一点时间。",
+          "zh": "只需放轻松，给自己一点时间。",
           "words": [
             {
               "w": "take it easy",
@@ -1896,13 +2002,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "With these tips, you may find your middle school life easier and happier.",
-          "zh": "有了这些小建议，你会发现初中生活变得更轻松、更快乐。",
+          "zh": "有了这些小建议，你可能会发现初中生活变得更轻松、更快乐。",
           "words": []
         },
         {
           "para": 6,
           "en": "[[45|So relax and enjoy your new school life.]]",
-          "zh": "所以放松下来，尽情享受你的新校园生活吧。",
+          "zh": "所以放松下来，享受你的新校园生活吧。",
           "words": [
             {
               "w": "relax",
@@ -2036,7 +2142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ann: He looks handsome. Peter: Thanks. He likes making things and we make lots of toy planes together.",
-          "zh": "安：他看起来真帅。彼得：谢谢。他喜欢做手工，我们一起做了很多玩具飞机。",
+          "zh": "安：他看起来真帅。彼得：谢谢。他喜欢动手做东西，我们一起做很多玩具飞机。",
           "words": [
             {
               "w": "handsome",
@@ -2065,7 +2171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ann: [[48|Are these girls your sisters?]]",
-          "zh": "安：这两个女孩是你的姐妹吗？",
+          "zh": "安：这些女孩是你的姐妹吗？",
           "words": []
         },
         {
@@ -2095,7 +2201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ann: [[50|What sports do you do?]] Peter: We usually play tennis. And sometimes we play badminton.",
-          "zh": "安：你们做什么运动？彼得：我们通常打网球，有时打羽毛球。",
+          "zh": "安：你们做什么运动？彼得：我们通常打网球，有时还打羽毛球。",
           "words": [
             {
               "w": "tennis",
@@ -2143,6 +2249,12 @@ window.JINAN_PAPERS.push({
               "handsome adj. 英俊的",
               "toy plane 玩具飞机"
             ]
+          },
+          "optionsZh": {
+            "A": "是的，她是。",
+            "B": "是的，那就是他。",
+            "C": "不，它不是。",
+            "D": "不，他不能。"
           }
         },
         {
@@ -2177,6 +2289,12 @@ window.JINAN_PAPERS.push({
               "That's cool. 那太酷了。",
               "Not really. 算不上；并不是。"
             ]
+          },
+          "optionsZh": {
+            "A": "太酷了！",
+            "B": "好主意。",
+            "C": "不完全是。",
+            "D": "不客气。"
           }
         },
         {
@@ -2211,6 +2329,12 @@ window.JINAN_PAPERS.push({
               "That's right. 没错；对的。",
               "twin n. 双胞胎之一"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢这些食物吗？",
+            "B": "这些女孩是谁？",
+            "C": "这些女孩是你的姐妹吗？",
+            "D": "她们来自哪里？"
           }
         },
         {
@@ -2245,6 +2369,12 @@ window.JINAN_PAPERS.push({
               "different adj. 不同的",
               "lovely adj. 可爱的"
             ]
+          },
+          "optionsZh": {
+            "A": "而且她们喜欢画画。",
+            "B": "所以她们在同一个班。",
+            "C": "因为她们住在英国。",
+            "D": "但她们不一样。"
           }
         },
         {
@@ -2279,6 +2409,12 @@ window.JINAN_PAPERS.push({
               "play tennis 打网球",
               "play badminton 打羽毛球"
             ]
+          },
+          "optionsZh": {
+            "A": "运动日是什么时候？",
+            "B": "你们和谁一起去？",
+            "C": "你们做什么运动？",
+            "D": "你们通常去哪里？"
           }
         }
       ]
@@ -2359,7 +2495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Her father then asks if she can [[54|share]] one with him.",
-          "zh": "爸爸接着问她能不能分一个给自己。",
+          "zh": "爸爸接着问她能不能分一个给他。",
           "words": [
             {
               "w": "share sth. with sb.",
@@ -2388,7 +2524,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The father is surprised and his [[57|smile]] is soon gone.",
-          "zh": "爸爸大吃一惊，脸上的笑容很快消失了。",
+          "zh": "爸爸吃了一惊，脸上的笑容很快消失了。",
           "words": [
             {
               "w": "surprised",
@@ -2440,7 +2576,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But then, his daughter, holding one apple, says, \"Dad, you can have this one.",
-          "zh": "但就在这时，女儿举起一个苹果说：“爸爸，你吃这一个吧。",
+          "zh": "但就在这时，女儿拿着一个苹果说：“爸爸，你可以吃这一个。",
           "words": []
         },
         {
@@ -2458,13 +2594,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Hearing this, the father can't say a word.",
-          "zh": "听到这话，爸爸一时说不出话来。",
+          "zh": "听到这话，爸爸一句话也说不出来。",
           "words": []
         },
         {
           "para": 4,
           "en": "He [[61|feels]] sorry for thinking of his daughter that way.",
-          "zh": "他为刚才那样误解女儿感到十分愧疚。",
+          "zh": "他为自己那样看待女儿感到愧疚。",
           "words": [
             {
               "w": "feel sorry for",
@@ -2488,7 +2624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He finds that [[63|love]] often hides (隐藏) in small and simple things.",
-          "zh": "他发现爱常常藏在细微而质朴的小事里。",
+          "zh": "他发现爱常常藏在微小而简单的事情里。",
           "words": [
             {
               "w": "hide",
@@ -2512,7 +2648,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We should not be too quick to [[65|think]] badly about others.",
-          "zh": "我们不应当过早地把别人往坏处想。",
+          "zh": "我们不应当太快就把别人往坏处想。",
           "words": [
             {
               "w": "think badly about",
@@ -2555,6 +2691,12 @@ window.JINAN_PAPERS.push({
               "apple n. 苹果",
               "fruit shop 水果店"
             ]
+          },
+          "optionsZh": {
+            "A": "苹果",
+            "B": "香蕉",
+            "C": "橙子",
+            "D": "葡萄"
           }
         },
         {
@@ -2589,6 +2731,12 @@ window.JINAN_PAPERS.push({
               "too much 太多（修饰不可数名词）",
               "a few 几个（修饰可数名词复数）"
             ]
+          },
+          "optionsZh": {
+            "A": "并且",
+            "B": "所以",
+            "C": "因为",
+            "D": "但"
           }
         },
         {
@@ -2622,6 +2770,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "buy sth. for sb. 给某人买某物"
             ]
+          },
+          "optionsZh": {
+            "A": "和……一起",
+            "B": "从……",
+            "C": "给；为",
+            "D": "……的"
           }
         },
         {
@@ -2655,6 +2809,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "share sth. with sb. 与某人分享某物"
             ]
+          },
+          "optionsZh": {
+            "A": "分享",
+            "B": "找到",
+            "C": "帮助",
+            "D": "保留"
           }
         },
         {
@@ -2689,6 +2849,12 @@ window.JINAN_PAPERS.push({
               "without thinking twice 毫不犹豫地",
               "take a bite 咬一口"
             ]
+          },
+          "optionsZh": {
+            "A": "说",
+            "B": "想；思考",
+            "C": "看",
+            "D": "听"
           }
         },
         {
@@ -2723,6 +2889,12 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至",
               "say a word 说一句话"
             ]
+          },
+          "optionsZh": {
+            "A": "应该",
+            "B": "可能",
+            "C": "必须",
+            "D": "能"
           }
         },
         {
@@ -2757,6 +2929,12 @@ window.JINAN_PAPERS.push({
               "be gone 消失了；不见了",
               "come back 回来"
             ]
+          },
+          "optionsZh": {
+            "A": "笑容",
+            "B": "礼物",
+            "C": "话",
+            "D": "苹果"
           }
         },
         {
@@ -2791,6 +2969,12 @@ window.JINAN_PAPERS.push({
               "a little 有点儿",
               "sad adj. 难过的；伤心的"
             ]
+          },
+          "optionsZh": {
+            "A": "忙碌的",
+            "B": "疲倦的",
+            "C": "难过的",
+            "D": "幸运的"
           }
         },
         {
@@ -2825,6 +3009,12 @@ window.JINAN_PAPERS.push({
               "quietly adv. 安静地；静静地",
               "reply n. 答复；回答"
             ]
+          },
+          "optionsZh": {
+            "A": "疲倦地",
+            "B": "静静地",
+            "C": "早早地",
+            "D": "自由地"
           }
         },
         {
@@ -2858,6 +3048,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sweet adj. 甜的（比较级 sweeter）"
             ]
+          },
+          "optionsZh": {
+            "A": "更大的",
+            "B": "更加新的",
+            "C": "更甜的",
+            "D": "更红的"
           }
         },
         {
@@ -2892,6 +3088,12 @@ window.JINAN_PAPERS.push({
               "feel sorry for 为……感到愧疚/遗憾",
               "think of 认为；看待"
             ]
+          },
+          "optionsZh": {
+            "A": "感到",
+            "B": "停留；保持",
+            "C": "制作；使",
+            "D": "需要"
           }
         },
         {
@@ -2925,6 +3127,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "at once 立刻；马上"
             ]
+          },
+          "optionsZh": {
+            "A": "她的",
+            "B": "他的",
+            "C": "你的",
+            "D": "我们的"
           }
         },
         {
@@ -2959,6 +3167,12 @@ window.JINAN_PAPERS.push({
               "hide v. 隐藏",
               "simple adj. 简单的；质朴的"
             ]
+          },
+          "optionsZh": {
+            "A": "爱",
+            "B": "愿望",
+            "C": "钱",
+            "D": "困难"
           }
         },
         {
@@ -2993,6 +3207,12 @@ window.JINAN_PAPERS.push({
               "learn a lesson 学到一课；吸取教训",
               "such a little girl 如此小的一个女孩"
             ]
+          },
+          "optionsZh": {
+            "A": "（一份）工作；职业",
+            "B": "游戏",
+            "C": "（一）课；教训",
+            "D": "工作；劳动"
           }
         },
         {
@@ -3027,6 +3247,12 @@ window.JINAN_PAPERS.push({
               "be too quick to do sth. 过快做某事",
               "think badly about sb. 把某人往坏处想"
             ]
+          },
+          "optionsZh": {
+            "A": "想要",
+            "B": "帮助",
+            "C": "展示",
+            "D": "想；认为"
           }
         }
       ]
@@ -3270,7 +3496,8 @@ window.JINAN_PAPERS.push({
               "come from 来自",
               "the UK 英国"
             ]
-          }
+          },
+          "stemZh": "我来(66)______英国。"
         },
         {
           "id": "67",
@@ -3289,7 +3516,8 @@ window.JINAN_PAPERS.push({
               "wonderful adj. 精彩的；美妙的",
               "have a wonderful time 玩得开心"
             ]
-          }
+          },
+          "stemZh": "我在中国玩得(67)______ (wonder)！"
         },
         {
           "id": "68",
@@ -3307,7 +3535,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "go to a museum 去博物馆"
             ]
-          }
+          },
+          "stemZh": "陈洁(68)______我明天要去博物馆。"
         },
         {
           "id": "69",
@@ -3326,7 +3555,8 @@ window.JINAN_PAPERS.push({
               "exciting adj. 令人激动的；精彩的",
               "show n. 展览；演出"
             ]
-          }
+          },
+          "stemZh": "那里有(69)______关于中国历法的精彩展览。"
         },
         {
           "id": "70",
@@ -3345,7 +3575,8 @@ window.JINAN_PAPERS.push({
               "for example 例如",
               "calendar n. 日历"
             ]
-          }
+          },
+          "stemZh": "例如，今天(70)______ (be) 7月23日。"
         },
         {
           "id": "71",
@@ -3364,7 +3595,8 @@ window.JINAN_PAPERS.push({
               "weather n. 天气（不可数）",
               "come with 伴随……而来"
             ]
-          }
+          },
+          "stemZh": "炎热的天气伴随着大暑而(71)______ (come)。"
         },
         {
           "id": "72",
@@ -3382,7 +3614,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "favourite season 最喜欢的季节"
             ]
-          }
+          },
+          "stemZh": "这也是(72)______ (she) 最喜欢的季节。"
         },
         {
           "id": "73",
@@ -3401,7 +3634,8 @@ window.JINAN_PAPERS.push({
               "important adj. 重要的",
               "holiday n. 节日；假期"
             ]
-          }
+          },
+          "stemZh": "秋天有一些重要的(73)______ (holiday)。"
         },
         {
           "id": "74",
@@ -3421,7 +3655,8 @@ window.JINAN_PAPERS.push({
               "China's National Day 中国国庆节",
               "October 1st 十月一日"
             ]
-          }
+          },
+          "stemZh": "(74)______ (China) 国庆节在10月1日。"
         },
         {
           "id": "75",
@@ -3440,7 +3675,8 @@ window.JINAN_PAPERS.push({
               "hope v. 希望",
               "visit v. 参观；游览"
             ]
-          }
+          },
+          "stemZh": "我希望秋天能再次(75)______ (visit) 北京，享受那些美好的日子。"
         }
       ]
     },
@@ -4214,7 +4450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On the right of the gym is the dining hall, and the food there is delicious.",
-          "zh": "体育馆右边是食堂，那里的饭菜非常美味。",
+          "zh": "体育馆右边是食堂，那里的饭菜很美味。",
           "words": [
             {
               "w": "on the right of",

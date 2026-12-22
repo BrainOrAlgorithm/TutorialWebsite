@@ -195,7 +195,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Activities:",
-          "zh": "活动安排：",
+          "zh": "活动：",
           "words": [
             {
               "w": "activity",
@@ -372,7 +372,7 @@ window.JINAN_PAPERS.push({
               "kind adj. 友善的"
             ]
           },
-          "stemZh": "我们可以做什么来让每一天都过得有意义？\n① 整天睡觉。  ② 整天玩电脑游戏。  ③ 认真做家庭作业。  ④ 放学后和朋友们一起做运动。  ⑤ 和家人共度时光。"
+          "stemZh": "我们可以做什么来让每一天都变得有用？\n① 整天睡觉。  ② 整天玩电脑游戏。  ③ 认真做家庭作业。  ④ 放学后和朋友们一起做运动。  ⑤ 享受和家人在一起的时光。"
         },
         {
           "num": 26,
@@ -607,7 +607,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's why you have to make every day useful.",
-          "zh": "这就是为什么你必须让每一天都过得有意义。",
+          "zh": "这就是为什么你必须让每一天都变得有用。",
           "words": [
             {
               "w": "that's why",
@@ -684,7 +684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One day, you'll get to the end of your life and you will not have any time left to use at all.",
-          "zh": "总有一天，你会走到生命的尽头，那时你将再也没有剩下的时间可用了。",
+          "zh": "总有一天，你会走到生命的尽头，那时你将一点可用的时间都不剩了。",
           "words": [
             {
               "w": "one day",
@@ -1016,8 +1016,8 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "few",
-              "pos": "adj.",
-              "zh": "很少的；几乎没有的"
+              "pos": "pron.",
+              "zh": "很少；几乎没有"
             },
             {
               "w": "alive",
@@ -1034,7 +1034,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "②Long ago, thousands of these beautiful tigers lived in the mountains and forests of south China.",
-          "zh": "②很久以前，成千上万只这种美丽的老虎生活在中国南方的山林里。",
+          "zh": "②很久以前，成千上万只这种美丽的老虎生活在中国南方的山区和森林里。",
           "words": [
             {
               "w": "long ago",
@@ -1139,7 +1139,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "③First, people cut down many forests to build farms and cities.",
-          "zh": "③首先，人们砍伐了大片森林来修建农场和城市。",
+          "zh": "③首先，人们砍伐了许多森林来修建农场和城市。",
           "words": [
             {
               "w": "cut down",
@@ -1161,7 +1161,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This <u>destroyed</u> the tigers' habitat — the natural place where an animal lives.",
-          "zh": "这破坏了老虎的栖息地——也就是动物生活的自然环境。",
+          "zh": "这破坏了老虎的栖息地——也就是动物生活的自然场所。",
           "words": [
             {
               "w": "destroy",
@@ -1257,7 +1257,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "China is trying very hard to save them.",
-          "zh": "中国正在竭尽全力拯救它们。",
+          "zh": "中国正在非常努力地拯救它们。",
           "words": [
             {
               "w": "try hard",
@@ -1773,7 +1773,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They look like gold ingots, which symbolize wealth.",
-          "zh": "饺子看起来像金元宝，象征着财富。",
+          "zh": "饺子看起来像金元宝，而金元宝象征着财富。",
           "words": [
             {
               "w": "look like",
@@ -1817,7 +1817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[36|People usually stay up late to welcome the new year.]]",
-          "zh": "人们通常会熬夜守岁，迎接新年的到来。",
+          "zh": "人们通常会熬夜到很晚来迎接新年。",
           "words": [
             {
               "w": "stay up late",
@@ -2348,8 +2348,8 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "alone",
-              "pos": "adv.",
-              "zh": "独自地；单独地"
+              "pos": "adj.",
+              "zh": "独自的；单独的"
             }
           ]
         },
@@ -2479,7 +2479,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "We often get a little money from our parents.",
-          "zh": "我们经常从父母那里得到一点零花钱。",
+          "zh": "我们经常从父母那里得到一点钱。",
           "words": [
             {
               "w": "a little",
@@ -2491,7 +2491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "We may spend it without thinking about how to use it.",
-          "zh": "我们可能还没想好怎么用就把它花掉了。",
+          "zh": "我们可能不考虑怎么用就把它花掉。",
           "words": [
             {
               "w": "without doing sth.",
@@ -2795,7 +2795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "L: It looks nice. [[44|How much is it?]]",
-          "zh": "李华：它看起来不错。多少钱？",
+          "zh": "李华：它看起来不错。它多少钱？",
           "words": [
             {
               "w": "look",
@@ -2863,7 +2863,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "L: [[46|I like green.]] What's the price of it?",
-          "zh": "李华：我喜欢绿色的。它的价格是多少？",
+          "zh": "李华：我喜欢绿色。它的价格是多少？",
           "words": [
             {
               "w": "price",
@@ -3318,7 +3318,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "After breakfast, Lily and her mum [[51|start]] to work.",
-          "zh": "早饭后，Lily 和妈妈开始动手干活。",
+          "zh": "早饭后，Lily 和妈妈开始干活。",
           "words": [
             {
               "w": "start to do sth.",
@@ -3490,7 +3490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "She thinks sharing is the best [[55|gift]] of all.",
-          "zh": "她认为，分享是所有礼物中最好的礼物。",
+          "zh": "她认为，分享是所有礼物中最好的。",
           "words": [
             {
               "w": "share",
@@ -3534,7 +3534,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "flag"
-          ]
+          ],
+          "stemZh": "上学的日子里，Joe 每周一早上都会升______ (旗)。"
         },
         {
           "num": 57,
@@ -3553,7 +3554,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "blow"
-          ]
+          ],
+          "stemZh": "许完愿后，我们______ (吹灭) 蜡烛。"
         },
         {
           "num": 58,
@@ -3571,7 +3573,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "violin"
-          ]
+          ],
+          "stemZh": "Emma 喜欢拉______ (小提琴)。"
         },
         {
           "num": 59,
@@ -3590,7 +3593,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "yogurt",
             "yoghurt"
-          ]
+          ],
+          "stemZh": "我需要一些______ (酸奶) 来做美味的食物。"
         },
         {
           "num": 60,
@@ -3608,7 +3612,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "own"
-          ]
+          ],
+          "stemZh": "你可以叫他用他______ (自己的) 电脑。"
         },
         {
           "num": 61,
@@ -3626,7 +3631,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "him"
-          ]
+          ],
+          "stemZh": "Peter 是我亲密的朋友。我非常了解______ (he)。"
         },
         {
           "num": 62,
@@ -3644,7 +3650,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "fifth"
-          ]
+          ],
+          "stemZh": "David 是我的弟弟。今天是他的______ (five) 生日。"
         },
         {
           "num": 63,
@@ -3662,7 +3669,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "are"
-          ]
+          ],
+          "stemZh": "动物园里______ (be) 许多不同种类的动物。"
         },
         {
           "num": 64,
@@ -3680,7 +3688,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "finishes"
-          ]
+          ],
+          "stemZh": "Sam 总是在晚上 8:00 之前______ (finish) 家庭作业。"
         },
         {
           "num": 65,
@@ -3698,7 +3707,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "wolves"
-          ]
+          ],
+          "stemZh": "那两只看起来像狗的动物是______ (wolf)。"
         },
         {
           "num": 66,
@@ -3716,7 +3726,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to listen"
-          ]
+          ],
+          "stemZh": "请安静。到我们______ (listen) 音乐的时间了。"
         },
         {
           "num": 67,
@@ -3735,7 +3746,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "interested"
-          ]
+          ],
+          "stemZh": "我们对唱歌______ (interest)，所以我们加入音乐社团。"
         }
       ],
       "handout": {
@@ -3834,7 +3846,8 @@ window.JINAN_PAPERS.push({
                 "用英语"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：两只鹅】\nA: 这些用英语怎么说？\nB: ______。"
         },
         {
           "num": "68(图2)",
@@ -3905,7 +3918,8 @@ window.JINAN_PAPERS.push({
                 "鼓"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一面中国大鼓】\nA: ______？\nB: 它是我弟弟的。他擅长演奏它。"
         },
         {
           "num": "69(图3)",
@@ -3968,7 +3982,8 @@ window.JINAN_PAPERS.push({
                 "会；能"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：男孩拿着网球拍打网球】\nA: ______？\nB: 不，他不会。但是他想跟他的爸爸学这个。"
         },
         {
           "num": "70(图4)",
@@ -4065,7 +4080,8 @@ window.JINAN_PAPERS.push({
                 "通常"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：男孩 Tom 晚上 9:00 躺在床上睡觉】\nA: Tom 通常几点上床睡觉？\nB: ______。"
         },
         {
           "num": "71(图5)",
@@ -4142,7 +4158,8 @@ window.JINAN_PAPERS.push({
                 "中国"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：大熊猫】\nA: 这些大熊猫来自哪里？\nB: ______。"
         }
       ],
       "handout": {
@@ -4305,7 +4322,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His favorite teacher is our math teacher because her classes are lively.",
-          "zh": "他最喜欢的老师是我们的数学老师，因为她的课总是很生动。",
+          "zh": "他最喜欢的老师是我们的数学老师，因为她的课很生动。",
           "words": [
             {
               "w": "lively",
@@ -4388,7 +4405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He is really a shining classmate!",
-          "zh": "他真是一位闪闪发光的同学！",
+          "zh": "他真是一位闪光的同学！",
           "words": []
         }
       ],

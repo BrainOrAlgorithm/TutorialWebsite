@@ -416,7 +416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Let's make beautiful things together!",
-          "zh": "让我们一起做出漂亮的作品吧！",
+          "zh": "让我们一起做出漂亮的东西吧！",
           "words": [
             {
               "w": "together",
@@ -939,7 +939,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "Tom 看到数学分数后感到很高兴。",
             "B": "Tom 一开始很快就把热水全喝光了。",
-            "C": "爷爷放进茶是因为水太烫了。",
+            "C": "爷爷把茶放进去，是因为水太烫了。",
             "D": "爷爷放入茶包后，水变了颜色。"
           }
         },
@@ -1146,7 +1146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"It's tasteless.\" he says and puts the cup down.",
-          "zh": "“没什么味道。”他说着把杯子放了下来。",
+          "zh": "“没有味道。”他说着把杯子放了下来。",
           "words": [
             {
               "w": "tasteless",
@@ -1896,7 +1896,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, while genes give us a start, our own choices and experiences (经历) help make us who we are.",
-          "zh": "所以，虽然基因给了我们一个起点，但我们自己的选择和经历也在帮助塑造我们成为现在的自己。",
+          "zh": "所以，虽然基因给了我们一个起点，但我们自己的选择和经历也帮助我们成为现在的自己。",
           "words": [
             {
               "w": "while",
@@ -2270,7 +2270,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Try all kinds of sports and look for one, two sports you like.",
-          "zh": "尝试各种各样的运动，从中找到一两项你喜欢的。",
+          "zh": "尝试各种各样的运动，从中寻找一两项你喜欢的。",
           "words": [
             {
               "w": "all kinds of",
@@ -2704,7 +2704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Tom: Yes. [[48|I love playing basketball.]] And I like travelling too.",
-          "zh": "Tom：有。我很喜欢打篮球，也喜欢旅行。",
+          "zh": "Tom：有。我很喜欢打篮球。而且我也喜欢旅行。",
           "words": [
             {
               "w": "love doing sth",
@@ -3059,7 +3059,7 @@ window.JINAN_PAPERS.push({
               "member n. 成员"
             ]
           },
-          "stemZh": "第二周，李先生让 Peter ______一些俱乐部的新成员。",
+          "stemZh": "第二周，李先生让 Peter ______俱乐部的一些新成员。",
           "optionsZh": {
             "A": "打破；弄坏",
             "B": "种植；生长",
@@ -3401,7 +3401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Before the match, his [[54|teacher]] Mr. Li, says to him: \"Ping-pong is not only about winning.",
-          "zh": "比赛前，他的老师李老师对他说：“打乒乓球不只是为了赢。",
+          "zh": "比赛前，他的老师李先生对他说：“打乒乓球不只是为了赢。",
           "words": [
             {
               "w": "match",
@@ -3454,7 +3454,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He tries his best, [[57|but]] he loses.",
-          "zh": "他尽了最大努力，但还是输了。",
+          "zh": "他尽了最大努力，但他输了。",
           "words": [
             {
               "w": "try one's best",
@@ -3488,7 +3488,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The next week, Mr. Li asks Peter to [[58|help]] some new club members.",
-          "zh": "第二周，李老师让 Peter 帮助一些俱乐部的新成员。",
+          "zh": "第二周，李先生让 Peter 帮助俱乐部的一些新成员。",
           "words": [
             {
               "w": "ask sb to do sth",
@@ -3505,7 +3505,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At first, Peter doesn't want to.",
-          "zh": "起初，Peter 并不想去。",
+          "zh": "起初，Peter 并不想帮忙。",
           "words": [
             {
               "w": "at first",
@@ -3603,7 +3603,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He [[62|remembers]] Mr. Li's words now.",
-          "zh": "现在，他想起了李老师的话。",
+          "zh": "现在，他想起了李先生的话。",
           "words": [
             {
               "w": "remember",
@@ -3710,7 +3710,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "third"
-          ]
+          ],
+          "stemZh": "第 66 空：在加拿大，家庭日是一个假日，在二月的______ (three) 个星期一。"
         },
         {
           "num": 67,
@@ -3729,7 +3730,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "kinds"
-          ]
+          ],
+          "stemZh": "第 67 空：这里有许多______ (kind) 精彩的家庭日庆祝活动。"
         },
         {
           "num": 68,
@@ -3748,7 +3750,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "at"
-          ]
+          ],
+          "stemZh": "第 68 空：我们可以就待______家里，一起打扫卫生、做饭或者玩游戏。"
         },
         {
           "num": 69,
@@ -3767,7 +3770,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "an"
-          ]
+          ],
+          "stemZh": "第 69 空：做______像足球这样激动人心的运动很有趣。"
         },
         {
           "num": 70,
@@ -3787,7 +3791,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to have"
-          ]
+          ],
+          "stemZh": "第 70 空：我们可以出门______ (have) 一次家庭徒步，去探索大自然。"
         },
         {
           "num": 71,
@@ -3806,7 +3811,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "interested"
-          ]
+          ],
+          "stemZh": "第 71 空：孩子们通常对动物很______ (interest)。"
         },
         {
           "num": 72,
@@ -3825,7 +3831,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "photos"
-          ]
+          ],
+          "stemZh": "第 72 空：他们拍______ (photo) 来纪念这次旅行。"
         },
         {
           "num": 73,
@@ -3844,7 +3851,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "meaningful"
-          ]
+          ],
+          "stemZh": "第 73 空：帮助他人是一项非常______ (meaning) 的家庭活动，所以……"
         },
         {
           "num": 74,
@@ -3863,7 +3871,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "do"
-          ]
+          ],
+          "stemZh": "第 74 空：……所以我们可以去看望一些老人，并帮他们______ (do) 卫生。"
         },
         {
           "num": 75,
@@ -3882,7 +3891,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "it"
-          ]
+          ],
+          "stemZh": "第 75 空：不同的家庭有不同的庆祝方式，但每个人都很开心——______让人们的关系更加亲近。"
         }
       ],
       "handout": {
@@ -3981,7 +3991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here are many [[67|kinds]] of wonderful celebrations for Family Day.",
-          "zh": "这里有许多种精彩的家庭日庆祝方式。",
+          "zh": "这里有许多种精彩的家庭日庆祝活动。",
           "words": [
             {
               "w": "many kinds of",
@@ -4049,7 +4059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Playing [[69|an]] exciting game like football is fun.",
-          "zh": "玩足球这样激动人心的运动很有趣。",
+          "zh": "做一项像足球这样激动人心的运动很有趣。",
           "words": [
             {
               "w": "exciting",
@@ -4110,7 +4120,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We can go to a pet shop and look at different animals.",
-          "zh": "我们可以去宠物店看看各种各样的动物。",
+          "zh": "我们可以去宠物店看看不同的动物。",
           "words": [
             {
               "w": "pet shop",
@@ -4276,7 +4286,8 @@ window.JINAN_PAPERS.push({
                 "现代的"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一座现代宽敞的学校教学楼与操场】 / — ______？ / — 它又现代又大。"
         },
         {
           "num": 77,
@@ -4365,7 +4376,8 @@ window.JINAN_PAPERS.push({
                 "最喜欢的"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一台显微镜，旁标“生物”】 / — 你最喜欢的科目是什么？ / — ______。"
         },
         {
           "num": 78,
@@ -4429,7 +4441,8 @@ window.JINAN_PAPERS.push({
                 "鼓"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一个男孩正在敲架子鼓】 / — ______？ / — 是的，他会。"
         },
         {
           "num": 79,
@@ -4501,7 +4514,8 @@ window.JINAN_PAPERS.push({
                 "……岁"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：女孩 Lisa 端着插着蜡烛的生日蛋糕】 / — ______？ / — 她十二岁。"
         },
         {
           "num": 80,
@@ -4589,7 +4603,8 @@ window.JINAN_PAPERS.push({
                 "牙齿（复数是 teeth）"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：Tom 正在刷牙，旁有时钟指向 7:30】 / Tom 通常几点刷牙？ / — ______。"
         }
       ],
       "handout": {
@@ -4855,7 +4870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "My school life is busy but colourful.",
-          "zh": "我的校园生活忙碌而丰富多彩。",
+          "zh": "我的校园生活忙碌却丰富多彩。",
           "words": [
             {
               "w": "busy",
@@ -5205,7 +5220,7 @@ window.JINAN_PAPERS.push({
             "zh": "忙碌却丰富多彩",
             "note": "colourful 美式拼写 colorful",
             "inEssay": "My school life is busy but colourful.",
-            "inEssayZh": "我的校园生活忙碌而丰富多彩。"
+            "inEssayZh": "我的校园生活忙碌却丰富多彩。"
           }
         ],
         "keySentences": [
@@ -5235,7 +5250,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "My school life is busy but colourful.",
-            "zh": "我的校园生活忙碌而丰富多彩。",
+            "zh": "我的校园生活忙碌却丰富多彩。",
             "pattern": "My … is adj. but adj.",
             "note": "用 but 连接两个形容词，一句话总结全文，适合作结尾句。迁移：My first week at school was tiring but exciting."
           }

@@ -295,7 +295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Don't worry if you can't draw well — you can learn with us!",
-          "zh": "如果你画得不好，也别担心——你可以跟我们学！",
+          "zh": "如果你画得不好，也别担心——你可以和我们一起学！",
           "words": [
             {
               "w": "worry",
@@ -498,7 +498,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "work as a team",
-          "zh": "善于团队合作",
+          "zh": "能进行团队合作",
           "words": [
             {
               "w": "work as a team",
@@ -876,7 +876,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My mouth feels dry.",
-          "zh": "我感到口干舌燥。",
+          "zh": "我感到嘴里发干。",
           "words": [
             {
               "w": "mouth",
@@ -1288,7 +1288,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Each kid wants different kinds of parties.",
-          "zh": "每个孩子想要的派对都各不相同。",
+          "zh": "每个孩子想要的派对种类都不一样。",
           "words": [
             {
               "w": "each",
@@ -1815,7 +1815,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This kind of baby liked to make sounds and move around a lot.",
-          "zh": "这类婴儿喜欢发出声音，还经常动来动去。",
+          "zh": "这类婴儿喜欢发出声音，也喜欢经常动来动去。",
           "words": [
             {
               "w": "make sounds",
@@ -1844,7 +1844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These babies might be shy when they grew up.",
-          "zh": "这些婴儿长大后可能会很害羞。",
+          "zh": "这些婴儿长大后可能会害羞。",
           "words": [
             {
               "w": "grow up",
@@ -1947,7 +1947,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They are good friends because they listen more than they talk.",
-          "zh": "他们是很好的朋友，因为他们听得多、说得少。",
+          "zh": "他们是很好的朋友，因为他们听的比说的多。",
           "words": [
             {
               "w": "more than",
@@ -2245,7 +2245,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sharing small times makes love grow in the big family.",
-          "zh": "一起分享这些小小的时光，能让爱在大家庭中不断生长。",
+          "zh": "一起分享这些小小的时光，能让爱在大家庭中生长。",
           "words": [
             {
               "w": "share",
@@ -2262,7 +2262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Second, talk with your family.]]",
-          "zh": "第二，多和家人交流。",
+          "zh": "第二，和家人交流。",
           "words": [
             {
               "w": "talk with",
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|Or tell your dad to take an umbrella when it rains.]]",
-          "zh": "或者下雨时提醒爸爸带上雨伞。",
+          "zh": "或者下雨时告诉爸爸带上雨伞。",
           "words": [
             {
               "w": "tell sb to do sth",
@@ -2424,7 +2424,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Your care makes everyone in your family feel important and close.",
-          "zh": "你的关心会让每一位家人都感到自己很重要，彼此也更亲近。",
+          "zh": "你的关心会让每一位家人都感到自己很重要，彼此也很亲近。",
           "words": [
             {
               "w": "care",
@@ -2468,7 +2468,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Or tell your dad to take an umbrella when it rains.",
-          "zh": "或者下雨时提醒你爸爸带上雨伞。"
+          "zh": "或者下雨时告诉你爸爸带上雨伞。"
         },
         {
           "key": "G",
@@ -2904,7 +2904,7 @@ window.JINAN_PAPERS.push({
               "story n. 故事"
             ]
           },
-          "stemZh": "他唯一______的事，就是读奶奶写的动物故事。",
+          "stemZh": "他唯一______做的事，就是读奶奶写的动物故事。",
           "optionsZh": {
             "A": "需要（need 的第三人称单数）",
             "B": "喜欢；享受（enjoy 的第三人称单数）",
@@ -2962,7 +2962,7 @@ window.JINAN_PAPERS.push({
               "exactly adv. 确切地"
             ]
           },
-          "stemZh": "所以她______擅长写作！",
+          "stemZh": "所以她______很擅长写作！",
           "optionsZh": {
             "A": "真正地；确实",
             "B": "确切地；正好",
@@ -3191,7 +3191,7 @@ window.JINAN_PAPERS.push({
               "idea n. 想法；主意"
             ]
           },
-          "stemZh": "而且，我从它们身上为我的故事______了许多好点子。",
+          "stemZh": "而且，我从它们身上______许多好点子，用在我的故事里。",
           "optionsZh": {
             "A": "帮助",
             "B": "拿；带走",
@@ -3337,7 +3337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He loves her, [[51|but]] he doesn't like to stay at her home — the old house has no computer or toys.",
-          "zh": "他爱奶奶，但不喜欢待在她家——那所老房子里既没有电脑，也没有玩具。",
+          "zh": "他爱奶奶，但他不喜欢待在她家——那所老房子里既没有电脑，也没有玩具。",
           "words": [
             {
               "w": "stay",
@@ -3536,7 +3536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"They look so [[60|cute]]!\" Max asks, \"Your friends?\"",
-          "zh": "“它们看起来好可爱！”Max 问，“这就是你的朋友们吗？”",
+          "zh": "“它们看起来好可爱！”Max 问，“是你的朋友们吗？”",
           "words": [
             {
               "w": "look",
@@ -3570,7 +3570,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Sometimes, I make fruit salad for them.",
-          "zh": "有时候，我还给它们做水果沙拉。",
+          "zh": "有时候，我给它们做水果沙拉。",
           "words": [
             {
               "w": "fruit salad",
@@ -3582,7 +3582,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "And from them, I [[62|get]] many nice ideas for my stories.\" Grandma says happily.",
-          "zh": "而且，我从它们身上为我的故事找到了许多好点子。”奶奶开心地说。",
+          "zh": "而且，我从它们身上得到许多好点子，用在我的故事里。”奶奶开心地说。",
           "words": [
             {
               "w": "get ideas",
@@ -3640,7 +3640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "\"It's not the same as mine, but it's [[65|great]]!\"",
-          "zh": "它和我写的不一样，但写得很棒！”",
+          "zh": "它和我写的不一样，但它很棒！”",
           "words": [
             {
               "w": "the same as",
@@ -3683,7 +3683,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "an"
-          ]
+          ],
+          "stemZh": "第 66 空：你了解学校的园艺课吗？它是______有趣的学科。"
         },
         {
           "num": 67,
@@ -3701,7 +3702,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to learn"
-          ]
+          ],
+          "stemZh": "第 67 空：对很多学生来说，他们想要到教室外面去______ (learn)。"
         },
         {
           "num": 68,
@@ -3719,7 +3721,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "their"
-          ]
+          ],
+          "stemZh": "第 68 空：他们学着用______ (they) 双手种蔬菜。"
         },
         {
           "num": 69,
@@ -3737,7 +3740,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "how"
-          ]
+          ],
+          "stemZh": "第 69 空：他们还发现了不同种类的植物是______生长的。"
         },
         {
           "num": 70,
@@ -3755,7 +3759,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "tomatoes"
-          ]
+          ],
+          "stemZh": "第 70 空：他们最喜欢的蔬菜是胡萝卜和______ (tomato)。"
         },
         {
           "num": 71,
@@ -3773,7 +3778,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "useful"
-          ]
+          ],
+          "stemZh": "第 71 空：有些老师则认为这门课很______ (use)。它能帮助学生了解大自然。"
         },
         {
           "num": 72,
@@ -3791,7 +3797,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "in"
-          ]
+          ],
+          "stemZh": "第 72 空：今年，我们班______校园分到了一小块园地。"
         },
         {
           "num": 73,
@@ -3809,7 +3816,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "usually"
-          ]
+          ],
+          "stemZh": "第 73 空：我们______ (usual) 在周三下午到园地里劳动。"
         },
         {
           "num": 74,
@@ -3827,7 +3835,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "teaches"
-          ]
+          ],
+          "stemZh": "第 74 空：我们的班主任赵老师______ (teach) 我们团结协作。"
         },
         {
           "num": 75,
@@ -3845,7 +3854,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "and"
-          ]
+          ],
+          "stemZh": "第 75 空：我们还懂得了，照顾植物需要时间______爱心。"
         }
       ],
       "handout": {
@@ -3905,7 +3915,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For many students, they would like [[67|to learn]] outside the classroom.",
-          "zh": "对很多学生来说，他们很想到教室外面去学习。",
+          "zh": "对很多学生来说，他们想要到教室外面去学习。",
           "words": [
             {
               "w": "would like to do sth",
@@ -3922,7 +3932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They learn to plant vegetables with [[68|their]] hands.",
-          "zh": "他们学着亲手种蔬菜。",
+          "zh": "他们学着用自己的双手种蔬菜。",
           "words": [
             {
               "w": "plant",
@@ -4213,7 +4223,8 @@ window.JINAN_PAPERS.push({
                 "在网上"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：两个小朋友正在下国际象棋】\nA: ______？\nB: 是的，我会。我在网上学这个。"
         },
         {
           "num": 77,
@@ -4291,7 +4302,8 @@ window.JINAN_PAPERS.push({
                 "图书馆"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：图书馆对面是学堂餐厅】\nA: 打扰一下，餐厅在哪里？\nB: ______。"
         },
         {
           "num": 78,
@@ -4370,7 +4382,8 @@ window.JINAN_PAPERS.push({
                 "烹饪俱乐部"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：厨师们正在厨房做菜】\nA: 彼得想加入什么俱乐部？\nB: ______。"
         },
         {
           "num": 79,
@@ -4459,7 +4472,8 @@ window.JINAN_PAPERS.push({
                 "过去"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：教室里正在上历史课《第九课 秦统一中国》】\nA: ______？\nB: 因为了解过去的事情很有趣。"
         },
         {
           "num": 80,
@@ -4550,7 +4564,8 @@ window.JINAN_PAPERS.push({
                 "通常"
               ]
             ]
-          }
+          },
+          "stemZh": "【图片情景：一家人在 Happy Birthday 背景前合影拍照】\nA: 韩林，你通常怎样庆祝你的生日？\nB: ______。"
         }
       ],
       "handout": {
@@ -4602,7 +4617,7 @@ window.JINAN_PAPERS.push({
           "such as 例如",
           "favorite 最喜欢的",
           "kind 和蔼的",
-          "busy but happy 忙碌而快乐",
+          "busy but happy 忙碌但快乐",
           "learn to do sth. 学会做某事",
           "on one's own 靠自己"
         ],
@@ -4751,12 +4766,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My school life is busy but happy.",
-          "zh": "我的校园生活忙碌而快乐。",
+          "zh": "我的校园生活忙碌但快乐。",
           "words": [
             {
               "w": "busy but happy",
               "pos": "phr.",
-              "zh": "忙碌而快乐"
+              "zh": "忙碌但快乐"
             }
           ]
         },
@@ -4768,7 +4783,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "learn to do sth.",
               "pos": "phr.",
-              "zh": "学会做某事"
+              "zh": "学着做某事；学会做某事"
             },
             {
               "w": "on one's own",
@@ -5050,14 +5065,14 @@ window.JINAN_PAPERS.push({
           {
             "w": "busy but happy",
             "pos": "phr.",
-            "zh": "忙碌而快乐",
+            "zh": "忙碌但快乐",
             "inEssay": "My school life is busy but happy.",
-            "inEssayZh": "我的校园生活忙碌而快乐。"
+            "inEssayZh": "我的校园生活忙碌但快乐。"
           },
           {
             "w": "learn to do sth.",
             "pos": "phr.",
-            "zh": "学会做某事",
+            "zh": "学着做某事；学会做某事",
             "inEssay": "I am learning to study on my own",
             "inEssayZh": "我正在学着自己学习"
           },
