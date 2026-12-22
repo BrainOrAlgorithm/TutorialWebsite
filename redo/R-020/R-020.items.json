@@ -1,0 +1,153 @@
+{
+ "id": "R-020",
+ "unknown": [
+  "Mia=mˈiə",
+  "Roehampton=ɹOhˈæmptən"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chess",
+   "pos": "",
+   "key": "chess",
+   "text": "chess.",
+   "ps": "ʧˈɛs .",
+   "file": "audio/w/chess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put on",
+   "pos": "",
+   "key": "put-on",
+   "text": "put on.",
+   "ps": "pˌʊt ˈɔn .",
+   "file": "audio/w/put-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "",
+   "key": "to",
+   "text": "to.",
+   "ps": "tˈu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good deed",
+   "pos": "",
+   "key": "do-a-good-deed",
+   "text": "do a good deed.",
+   "ps": "dˈu ɐ ɡˈʊd dˈid .",
+   "file": "audio/w/do-a-good-deed.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Flora: I have two, Anna and Mia. We all like drawing.",
+   "key": "2bbac108",
+   "text": "Flora: I have two, Anna and Mia. We all like drawing.",
+   "file": "audio/s/R-020/2bbac108.opus",
+   "ps": "flˈɔɹə : ˌI hæv tˈu , ˈænə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Day Camp】",
+   "key": "cf1540ad",
+   "text": "Day Camp.",
+   "file": "audio/s/R-020/cf1540ad.opus",
+   "ps": "dˈA kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【squash】",
+   "key": "03cbf0ab",
+   "text": "squash.",
+   "file": "audio/s/R-020/03cbf0ab.opus",
+   "ps": "skwˈɔʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They took photos of thousands of paper-cut works and old patterns into this storeroom.",
+   "key": "283e9826",
+   "text": "They took photos of thousands of paper-cut works and old patterns into this storeroom.",
+   "file": "audio/s/R-020/283e9826.opus",
+   "ps": "ðˌA tˈʊk fˈOTˌOz ʌv θˈWzᵊndz ʌv pˈApəɹkˌʌt wˈɜɹks ænd ˈOld pˈæTəɹnz ˈɪntu ðɪs stˈɔɹɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the early 1980s, a huge heat wave (浪潮) turned more than 90 percent of these corals a pale, lifeless white.",
+   "key": "715b5abc",
+   "text": "In the early 1980s, a huge heat wave turned more than 90 percent of these corals a pale, lifeless white.",
+   "file": "audio/s/R-020/715b5abc.opus",
+   "ps": "ɪn ði ˈɜɹli nˌIntˈin ˈATiz , ɐ hjˈuʤ hˈit wˈAv tˈɜɹnd mˈɔɹ ðən nˈInti pəɹsˈɛnt ʌv ðiz kˈɔɹəlz ɐ pˈAl , lˈIfləs wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grammar Fill · Great Changes Over Forty Years",
+   "key": "4b11495e",
+   "text": "Grammar Fill. Great Changes Over Forty Years.",
+   "file": "audio/s/R-020/4b11495e.opus",
+   "ps": "ɡɹˈæməɹ fˈɪl . ɡɹˈAt ʧˈAnʤᵻz ˈOvəɹ fˈɔɹTi jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During PE class, quietly, I sat under a big tree, watching others play badminton.",
+   "key": "8415dc0c",
+   "text": "During PE class, quietly, I sat under a big tree, watching others play badminton.",
+   "file": "audio/s/R-020/8415dc0c.opus",
+   "ps": "dˈʊɹɪŋ pˌi ˈi klˈæs , kwˈIətli , ˌI sˈæt ˈʌndəɹ ɐ bˈɪɡ tɹˈi , wˈɑʧɪŋ ˈʌðəɹz plˈA bˈædmˌɪntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "October 10th, Middle Reaches:",
+   "key": "336916f8",
+   "text": "October 10th, Middle Reaches.",
+   "file": "audio/s/R-020/336916f8.opus",
+   "ps": "ɑktˈObəɹ tˈɛnθ , mˈɪdᵊl ɹˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later, while surfing the Internet, I found that many people were also joining the \"trunk-filling competition\" and sharing photos of their trunks.",
+   "key": "bd557936",
+   "text": "Later, while surfing the Internet, I found that many people were also joining the \"trunk-filling competition\" and sharing photos of their trunks.",
+   "file": "audio/s/R-020/bd557936.opus",
+   "ps": "lˈATəɹ , wˌIl sˈɜɹfɪŋ ði ˈɪntəɹnˌɛt , ˌI fˈWnd ðæt mˈɛni pˈipᵊl wɜɹ ˈɔlsO ʤˈYnɪŋ ðə “ tɹˌʌŋkfˈɪlɪŋ kˌɑmpətˈɪʃən ” ænd ʃˈɛɹɪŋ fˈOTˌOz ʌv ðɛɹ tɹˈʌŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Forum",
+   "key": "3b4293f6",
+   "text": "Forum.",
+   "file": "audio/s/R-020/3b4293f6.opus",
+   "ps": "fˈɔɹəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tongcao flowers are made from tongcao paper.",
+   "key": "377124a2",
+   "text": "Tongcao flowers are made from tongcao paper.",
+   "file": "audio/s/R-020/377124a2.opus",
+   "ps": "tˌʊŋtsˈW flˈWəɹz ɑɹ mˌAd fɹʌm tˌʊŋtsˈW pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scientist from the university of Roehampton in the UK said this activity can help people improve their short-term memory.",
+   "key": "876b12ba",
+   "text": "Scientist from the university of Roehampton in the UK said this activity can help people improve their short-term memory.",
+   "file": "audio/s/R-020/876b12ba.opus",
+   "ps": "sˈIəntɪst fɹʌm ðə jˌunəvˈɜɹsəTi ʌv ɹOhˈæmptən ɪn ðə jˌukˈA sˈɛd ðɪs æktˈɪvəTi kæn hˈɛlp pˈipᵊl ɪmpɹˈuv ðɛɹ ʃˈɔɹttˌɜɹm mˈɛməɹi ."
+  }
+ ]
+}
