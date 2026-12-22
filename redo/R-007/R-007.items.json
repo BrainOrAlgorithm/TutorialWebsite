@@ -1,0 +1,159 @@
+{
+ "id": "R-007",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "boulder",
+   "pos": "",
+   "key": "boulder",
+   "text": "boulder.",
+   "ps": "bˈOldəɹ .",
+   "file": "audio/w/boulder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shall I ...?",
+   "pos": "phr.",
+   "key": "shall-i~dfc4cce9",
+   "text": "shall I?",
+   "ps": "ʃˈæl ˌI ?",
+   "file": "audio/w/shall-i~dfc4cce9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bring sb. joy",
+   "pos": "phr.",
+   "key": "bring-sb-joy~0d5457b4",
+   "text": "bring somebody joy.",
+   "ps": "bɹˈɪŋ sˈʌmbədi ʤˈY .",
+   "file": "audio/w/bring-sb-joy~0d5457b4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What a/an + adj. + n.!",
+   "pos": "phr.",
+   "key": "what-a-an-adj-n~cfb164ee",
+   "text": "What a or an, adjective, noun!",
+   "ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn !",
+   "file": "audio/w/what-a-an-adj-n~cfb164ee.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Max says, looking at the birds.",
+   "key": "2af9f088",
+   "text": "Max says, looking at the birds.",
+   "file": "audio/s/R-007/2af9f088.opus",
+   "ps": "mˈæks sˈɛz , lˈʊkɪŋ æt ðə bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many small stores on this street.",
+   "key": "1d95b1c1",
+   "text": "There are many small stores on this street.",
+   "file": "audio/s/R-007/1d95b1c1.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni smˈɔl stˈɔɹz ˌɔn ðɪs stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them.",
+   "key": "7fbf957d",
+   "text": "Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them.",
+   "file": "audio/s/R-007/7fbf957d.opus",
+   "ps": "ˈOʃənz kˈʌvəɹ əbˈWt sˈɛvənti wˈʌn pəɹsˈɛnt ʌv ði ˈɜɹθs sˈɜɹfəs , bˌʌt ðɛɹz stˈɪl ɐ lˈɑt wi dˈOnt nˈO əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We have sweet and sour carp, mutton kebabs, dumplings and so on.",
+   "key": "7e8a8281",
+   "text": "We have sweet and sour carp, mutton kebabs, dumplings and so on.",
+   "file": "audio/s/R-007/7e8a8281.opus",
+   "ps": "wˌi hæv swˈit ænd sˈWəɹ kˈɑɹp , mˈʌtᵊn kəbˈɑbz , dˈʌmplɪŋz ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Up close, they are just beads, but from a distance, they look like real photos.",
+   "key": "c79b1b51",
+   "text": "Up close, they are just beads, but from a distance, they look like real photos.",
+   "file": "audio/s/R-007/c79b1b51.opus",
+   "ps": "ˌʌp klˈOs , ðA ɑɹ ʤˈʌst bˈidz , bˌʌt fɹʌm ɐ dˈɪstᵊns , ðA lˈʊk lˈIk ɹˈiᵊl fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our bodies sleep in 90-minute cycles, experiencing five to six each night.",
+   "key": "cf33cc83",
+   "text": "Our bodies sleep in 90-minute cycles, experiencing five to six each night.",
+   "file": "audio/s/R-007/cf33cc83.opus",
+   "ps": "ˌWəɹ bˈɑdiz slˈip ɪn nˈInti mˈɪnət sˈIkəlz , ɪkspˈɪɹiənsɪŋ fˈIv tə sˈɪks ˈiʧ nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And we can ride horses in PE class.",
+   "key": "cb618fd4",
+   "text": "And we can ride horses in PE class.",
+   "file": "audio/s/R-007/cb618fd4.opus",
+   "ps": "ˌænd wi kæn ɹˈId hˈɔɹsᵻz ɪn pˌi ˈi klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "白露 · White Dew",
+   "key": "6d3d6fa9",
+   "text": "White Dew.",
+   "file": "audio/s/R-007/6d3d6fa9.opus",
+   "ps": "wˈIt dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who was this photo taken by?",
+   "key": "ee46dc83",
+   "text": "Who was this photo taken by?",
+   "file": "audio/s/R-007/ee46dc83.opus",
+   "ps": "hˌu wʌz ðɪs fˈOTˌO tˈAkən bˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "amongst",
+   "key": "030cb734",
+   "text": "amongst.",
+   "file": "audio/s/R-007/030cb734.opus",
+   "ps": "əmˈʌŋst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My telephone number is 580-7231.",
+   "key": "13335783",
+   "text": "My telephone number is five eight zero, seven two three one.",
+   "file": "audio/s/R-007/13335783.opus",
+   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz fˈIv ˈAt zˈɪɹO , sˈɛvən tˈu θɹˈi wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tel: 120-2436885",
+   "key": "e884dcbe",
+   "text": "Telephone: one two zero, two four three six eight eight five.",
+   "file": "audio/s/R-007/e884dcbe.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , tˈu fˈɔɹ θɹˈi sˈɪks ˈAt ˈAt fˈIv ."
+  }
+ ]
+}

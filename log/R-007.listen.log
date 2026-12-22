@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2050.00it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33845.63it/s]
+R-007: 17 clips, 9 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 0 now pass
+LISTEN R-007: clips 17 first 9 other seed 3 left 3
+LEFT w boulder | boulder. | Next word. Boulder. / Next word. Boulder. | b oʊ l d ɚ | [] 0.0 ['blip']
+LEFT s 2af9f088 | Max says, looking at the birds. | Max says, looking at the birds. | m æ k s ɛ z l ʊ k ɪ ŋ æ t ə b ɜː d z | [('mˈæks', 3, 's', 'k', -6.0)] 0.0 []
+LEFT s 7fbf957d | Oceans cover about 71 percent of the earth's surface, but there's still a lot we don't know about them. | Oceans cover about 71% of the Earth's surface, but there's still a lot we don't know about them. | oʊ ʃ ə n z k ʌ v ɚ ɹ ɐ b aʊ t s ɛ v ə n d i w ʌ n p ɚ s ɛ n t ʌ v ð i ɜː θ s ɜː f ɪ s b ʌ t ɛ s t ɪ l ɐ l ɑː t w iː d oʊ t n oʊ ɐ b aʊ ð ɛ m | [('ˈɜɹθs', 2, 's', '-', -4.4)] 0.0 []
