@@ -1,0 +1,2485 @@
+{
+ "id": "jn-7-lixia-mid-2026",
+ "unknown": [
+  "Khalai's=kˈɑlIz",
+  "Khalai=kˈɑlI",
+  "Lubukusu=lˌubjukˈusu"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "City Park Activity Centre",
+   "key": "fe7f3396",
+   "text": "City Park Activity Centre.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fe7f3396.opus",
+   "ps": "sˈɪTi pˈɑɹk æktˈɪvəTi sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Come and enjoy sports, make new friends and relax yourself!",
+   "key": "aa245d04",
+   "text": "Come and enjoy sports, make new friends and relax yourself!",
+   "file": "audio/s/jn-7-lixia-mid-2026/aa245d04.opus",
+   "ps": "kˈʌm ænd ɪnʤˈY spˈɔɹts , mˌAk nˈu fɹˈɛndz ænd ɹəlˈæks jəɹsˈɛlf !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "We have many kinds of activities for you in our centre!",
+   "key": "d262c5b0",
+   "text": "We have many kinds of activities for you in our centre!",
+   "file": "audio/s/jn-7-lixia-mid-2026/d262c5b0.opus",
+   "ps": "wˌi hæv mˈɛni kˈIndz ʌv æktˈɪvəTiz fɔɹ ju ɪn ˌWəɹ sˈɛntəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Activities: basketball, football, baseball, swimming, climbing",
+   "key": "f1fbadaa",
+   "text": "Activities: basketball, football, baseball, swimming, climbing.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f1fbadaa.opus",
+   "ps": "æktˈɪvəTiz : bˈæskətbˌɔl , fˈʊtbˌɔl , bˈAsbˌɔl , swˈɪmɪŋ , klˈImɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Places: sports hall, climbing wall, swimming pool, baseball field, football ground",
+   "key": "3f0069cb",
+   "text": "Places: sports hall, climbing wall, swimming pool, baseball field, football ground.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3f0069cb.opus",
+   "ps": "plˈAsᵻz : spˈɔɹts hˈɔl , klˈImɪŋ wˈɔl , swˈɪmɪŋ pˈul , bˈAsbˌɔl fˈild , fˈʊtbˌɔl ɡɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: Tuesday to Sunday (from 9:00 a.m. to 5:30 p.m.)",
+   "key": "f1e48c44",
+   "text": "Time: Tuesday to Sunday (from nine a.m. to five thirty p.m.).",
+   "file": "audio/s/jn-7-lixia-mid-2026/f1e48c44.opus",
+   "ps": "tˈIm : tˈuzdˌA tə sˈʌndˌA ( fɹʌm nˈIn ˌAˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Prices: children under 8: free ｜ aged 8 to 60: ¥20 / person ｜ aged over 60: ¥10 / person",
+   "key": "124dc5e2",
+   "text": "Prices: children under 8: free . aged 8 to 60: 20 yuan per person . aged over 60: 10 yuan per person.",
+   "file": "audio/s/jn-7-lixia-mid-2026/124dc5e2.opus",
+   "ps": "pɹˈIsᵻz : ʧˈɪldɹᵊn ˈʌndəɹ ˈAt : fɹˈi . ˈAʤd ˈAt tə sˈɪksti: twˈɛnti juˈɑn pɜɹ pˈɜɹsᵊn . ˈAʤd ˈOvəɹ sˈɪksti: tˈɛn juˈɑn pɜɹ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Children under 8 need a parent to help with sports.",
+   "key": "f46efde8",
+   "text": "Children under 8 need a parent to help with sports.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f46efde8.opus",
+   "ps": "ʧˈɪldɹᵊn ˈʌndəɹ ˈAt nˈid ɐ pˈɛɹᵊnt tə hˈɛlp wɪð spˈɔɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can buy food and drinks in the centre.",
+   "key": "3eb35165",
+   "text": "You can buy food and drinks in the centre.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3eb35165.opus",
+   "ps": "jˌu kæn bˈI fˈud ænd dɹˈɪŋks ɪn ðə sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Remember to wear swimming caps before swimming.",
+   "key": "c151968a",
+   "text": "Remember to wear swimming caps before swimming.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c151968a.opus",
+   "ps": "ɹəmˈɛmbəɹ tə wˈɛɹ swˈɪmɪŋ kˈæps bəfˈɔɹ swˈɪmɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Workers can help you with climbing.",
+   "key": "71af3d49",
+   "text": "Workers can help you with climbing.",
+   "file": "audio/s/jn-7-lixia-mid-2026/71af3d49.opus",
+   "ps": "wˈɜɹkəɹz kæn hˈɛlp ju wɪð klˈImɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Please call us at 8675-2341 if you want to know more information.",
+   "key": "fce5fcd0",
+   "text": "Please call us at eight six seven five, two three four one if you want to know more information.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fce5fcd0.opus",
+   "ps": "plˈiz kˈɔl ˌʌs æt ˈAt sˈɪks sˈɛvən fˈIv , tˈu θɹˈi fˈɔɹ wˈʌn ɪf ju wˈɑnt tə nˈO mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai and Her Plant Friends",
+   "key": "726e8953",
+   "text": "Khalai and Her Plant Friends.",
+   "file": "audio/s/jn-7-lixia-mid-2026/726e8953.opus",
+   "ps": "kˈɑlI ænd hˌɜɹ plˈænt fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "This is Khalai, a seven-year-old African girl.",
+   "key": "a3571719",
+   "text": "This is Khalai, a seven-year-old African girl.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a3571719.opus",
+   "ps": "ðˌɪs ɪz kˈɑlI , ɐ sˈɛvənjˌɪɹˈOld ˈæfɹəkən ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Her name means \"the good one\" in Lubukusu.",
+   "key": "abcc63c2",
+   "text": "Her name means \"the good one\" in Lubukusu.",
+   "file": "audio/s/jn-7-lixia-mid-2026/abcc63c2.opus",
+   "ps": "hˌɜɹ nˈAm mˈinz “ ðə ɡˈʊd wˈʌn ” ɪn lˌubjukˈusu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai loves all plants.",
+   "key": "c141ce9b",
+   "text": "Khalai loves all plants.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c141ce9b.opus",
+   "ps": "kˈɑlI lˈʌvz ˈɔl plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "She always talks to them and wishes them well.",
+   "key": "e85492f0",
+   "text": "She always talks to them and wishes them well.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e85492f0.opus",
+   "ps": "ʃˌi ˈɔlwˌAz tˈɔks tə ðˌɛm ænd wˈɪʃᵻz ðˌɛm wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai gets up and talks to the orange tree.",
+   "key": "c06b46cf",
+   "text": "Khalai gets up and talks to the orange tree.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c06b46cf.opus",
+   "ps": "kˈɑlI ɡɛts ˌʌp ænd tˈɔks tə ði ˈɔɹᵊnʤ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please, orange tree, grow big and give us lots of oranges.\"",
+   "key": "f5cb5462",
+   "text": "\"Please, orange tree, grow big and give us lots of oranges.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/f5cb5462.opus",
+   "ps": "“ plˈiz , ˈɔɹᵊnʤ tɹˈi , ɡɹˈO bˈɪɡ ænd ɡˈɪv ˌʌs lˈɑts ʌv ˈɔɹᵊnʤᵻz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai always walks to school.",
+   "key": "b925bde3",
+   "text": "Khalai always walks to school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b925bde3.opus",
+   "ps": "kˈɑlI ˈɔlwˌAz wˈɔks tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "On the way she talks to the grass.",
+   "key": "d18c3fc3",
+   "text": "On the way she talks to the grass.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d18c3fc3.opus",
+   "ps": "ˌɔn ðə wˈA ʃi tˈɔks tə ðə ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please grass, grow greener and don't dry up.\"",
+   "key": "7fdf3671",
+   "text": "\"Please grass, grow greener and don't dry up.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/7fdf3671.opus",
+   "ps": "“ plˈiz ɡɹˈæs , ɡɹˈO ɡɹˈinəɹ ænd dˈOnt dɹˈI ˌʌp . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai passes wild flowers.",
+   "key": "973a5870",
+   "text": "Khalai passes wild flowers.",
+   "file": "audio/s/jn-7-lixia-mid-2026/973a5870.opus",
+   "ps": "kˈɑlI pˈæsᵻz wˈIld flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please flowers, keep blooming (开花) so I can put you in my hair.\"",
+   "key": "7766b618",
+   "text": "\"Please flowers, keep blooming so I can put you in my hair.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/7766b618.opus",
+   "ps": "“ plˈiz flˈWəɹz , kˈip blˈumɪŋ sˌO ˌI kæn pˌʊt ju ɪn mI hˈɛɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At school, Khalai talks to the tree in the middle of the yard.",
+   "key": "17d47ffc",
+   "text": "At school, Khalai talks to the tree in the middle of the yard.",
+   "file": "audio/s/jn-7-lixia-mid-2026/17d47ffc.opus",
+   "ps": "ˌæt skˈul , kˈɑlI tˈɔks tə ðə tɹˈi ɪn ðə mˈɪdᵊl ʌv ðə jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please tree, grow big and tall so we can read under you.\"",
+   "key": "179a8825",
+   "text": "\"Please tree, grow big and tall so we can read under you.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/179a8825.opus",
+   "ps": "“ plˈiz tɹˈi , ɡɹˈO bˈɪɡ ænd tˈɔl sˌO wi kæn ɹˈid ˈʌndəɹ ju . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai talks to the hedge (树篱) in her school.",
+   "key": "f248c53c",
+   "text": "Khalai talks to the hedge in her school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f248c53c.opus",
+   "ps": "kˈɑlI tˈɔks tə ðə hˈɛʤ ɪn hɜɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please grow strong and stop bad people from coming in.\"",
+   "key": "350eaa88",
+   "text": "\"Please grow strong and stop bad people from coming in.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/350eaa88.opus",
+   "ps": "“ plˈiz ɡɹˈO stɹˈɔŋ ænd stˈɑp bˈæd pˈipᵊl fɹʌm kˈʌmɪŋ ˈɪn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai passes a banana tree on her way home.",
+   "key": "01a20ff8",
+   "text": "Khalai passes a banana tree on her way home.",
+   "file": "audio/s/jn-7-lixia-mid-2026/01a20ff8.opus",
+   "ps": "kˈɑlI pˈæsᵻz ɐ bənˈænə tɹˈi ˌɔn hɜɹ wˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Please, banana tree, give us many bananas this year,\" she says.",
+   "key": "0d330681",
+   "text": "\"Please, banana tree, give us many bananas this year,\" she says.",
+   "file": "audio/s/jn-7-lixia-mid-2026/0d330681.opus",
+   "ps": "“ plˈiz , bənˈænə tɹˈi , ɡˈɪv ˌʌs mˈɛni bənˈænəz ðɪs jˈɪɹ , ” ʃi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Then I can share them with my little brothers.\"",
+   "key": "ca8cc9ff",
+   "text": "\"Then I can share them with my little brothers.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/ca8cc9ff.opus",
+   "ps": "“ ðˈɛn ˌI kæn ʃˈɛɹ ðˌɛm wɪð mI lˈɪTᵊl bɹˈʌðəɹz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "When Khalai gets home from school, she visits the orange tree again.",
+   "key": "8f476186",
+   "text": "When Khalai gets home from school, she visits the orange tree again.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8f476186.opus",
+   "ps": "wˌɛn kˈɑlI ɡɛts hˈOm fɹʌm skˈul , ʃi vˈɪzəts ði ˈɔɹᵊnʤ tɹˈi əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Are your oranges ready to eat yet?\" asks Khalai.",
+   "key": "ba1b9ee4",
+   "text": "\"Are your oranges ready to eat yet?\" asks Khalai.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ba1b9ee4.opus",
+   "ps": "“ ˌɑɹ jʊɹ ˈɔɹᵊnʤᵻz ɹˈɛdi tʊ ˈit jˈɛt ? ” ˈæsks kˈɑlI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"The oranges are still green,\" says Khalai.",
+   "key": "6e1c16fc",
+   "text": "\"The oranges are still green,\" says Khalai.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6e1c16fc.opus",
+   "ps": "“ ði ˈɔɹᵊnʤᵻz ɑɹ stˈɪl ɡɹˈin , ” sˈɛz kˈɑlI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"I will see you tomorrow, orange tree,\" says Khalai.",
+   "key": "ded20999",
+   "text": "\"I will see you tomorrow, orange tree,\" says Khalai.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ded20999.opus",
+   "ps": "“ ˌI wɪl sˈi ju təmˈɑɹO , ˈɔɹᵊnʤ tɹˈi , ” sˈɛz kˈɑlI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Perhaps then you will have sweet oranges for me!\"",
+   "key": "6a278d39",
+   "text": "\"Perhaps then you will have sweet oranges for me!\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/6a278d39.opus",
+   "ps": "“ pəɹhˈæps ðˈɛn ju wɪl hæv swˈit ˈɔɹᵊnʤᵻz fɔɹ mˌi ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai's mother laughs and asks, \"Do you think the plants can really hear you, my child?\"",
+   "key": "759582df",
+   "text": "Khalai's mother laughs and asks, \"Do you think the plants can really hear you, my child?\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/759582df.opus",
+   "ps": "kˈɑlIz mˈʌðəɹ lˈæfs ænd ˈæsks , “ dˈu ju θˈɪŋk ðə plˈænts kæn ɹˈiᵊli hˈɪɹ ju , mI ʧˈIld ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"I don't know, Mama,\" says Khalai.",
+   "key": "fce741f3",
+   "text": "\"I don't know, Mama,\" says Khalai.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fce741f3.opus",
+   "ps": "“ ˌI dˈOnt nˈO , mˈɑmə , ” sˈɛz kˈɑlI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"But plants are our friends.",
+   "key": "eb8380c7",
+   "text": "\"But plants are our friends.",
+   "file": "audio/s/jn-7-lixia-mid-2026/eb8380c7.opus",
+   "ps": "“ bˌʌt plˈænts ɑɹ ˌWəɹ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "If we are kind to them, they grow well.",
+   "key": "7c36ea62",
+   "text": "If we are kind to them, they grow well.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7c36ea62.opus",
+   "ps": "ˌɪf wi ɑɹ kˈInd tə ðˌɛm , ðA ɡɹˈO wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "We look after them, and they give us fruit and beauty.",
+   "key": "1ad07aef",
+   "text": "We look after them, and they give us fruit and beauty.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1ad07aef.opus",
+   "ps": "wˌi lˈʊk ˈæftəɹ ðˌɛm , ænd ðA ɡˈɪv ˌʌs fɹˈut ænd bjˈuTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "We grow up together.\"",
+   "key": "8502df69",
+   "text": "We grow up together.\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/8502df69.opus",
+   "ps": "wˌi ɡɹˈO ˌʌp təɡˈɛðəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Khalai knows that love and good wishes help all living things grow.",
+   "key": "a2793150",
+   "text": "Khalai knows that love and good wishes help all living things grow.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a2793150.opus",
+   "ps": "kˈɑlI nˈOz ðæt lˈʌv ænd ɡˈʊd wˈɪʃᵻz hˈɛlp ˈɔl lˈɪvɪŋ θˈɪŋz ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When we take a photo, we often say a funny word.",
+   "key": "2d50b0f7",
+   "text": "When we take a photo, we often say a funny word.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2d50b0f7.opus",
+   "ps": "wˌɛn wi tˈAk ɐ fˈOTO , wi ˈɔfᵊn sˈA ɐ fˈʌni wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In English, people say \"Cheese!\"",
+   "key": "2c922cfe",
+   "text": "In English, people say \"Cheese!\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/2c922cfe.opus",
+   "ps": "ɪn ˈɪŋɡlɪʃ , pˈipᵊl sˈA “ ʧˈiz ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In China, people say \"Qie zi!\"",
+   "key": "cd65f2ae",
+   "text": "In China, people say \"Qie zi!\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/cd65f2ae.opus",
+   "ps": "ɪn ʧˈInə , pˈipᵊl sˈA “ ʧjˈɛ dzˈə ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Why do we say food words when we smile?",
+   "key": "fa450963",
+   "text": "Why do we say food words when we smile?",
+   "file": "audio/s/jn-7-lixia-mid-2026/fa450963.opus",
+   "ps": "wˌI dˈu wi sˈA fˈud wˈɜɹdz wˌɛn wi smˈIl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The answer is in your mouth.",
+   "key": "60fe327b",
+   "text": "The answer is in your mouth.",
+   "file": "audio/s/jn-7-lixia-mid-2026/60fe327b.opus",
+   "ps": "ði ˈænsəɹ ɪz ɪn jʊɹ mˈWθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When you say \"cheese\", you will open your mouth, and your teeth will show.",
+   "key": "8372c43c",
+   "text": "When you say \"cheese\", you will open your mouth, and your teeth will show.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8372c43c.opus",
+   "ps": "wˌɛn ju sˈA “ ʧˈiz ” , ju wɪl ˈOpᵊn jʊɹ mˈWθ , ænd jʊɹ tˈiθ wɪl ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This is very close to a real smile.",
+   "key": "740705c3",
+   "text": "This is very close to a real smile.",
+   "file": "audio/s/jn-7-lixia-mid-2026/740705c3.opus",
+   "ps": "ðˌɪs ɪz vˈɛɹi klˈOs tə ɐ ɹˈiᵊl smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"Qie zi\" does the same thing.",
+   "key": "9ee33257",
+   "text": "\"Qie zi\" does the same thing.",
+   "file": "audio/s/jn-7-lixia-mid-2026/9ee33257.opus",
+   "ps": "“ ʧjˈɛ dzˈə ” dˈʌz ðə sˈAm θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "So the word is not really about food.",
+   "key": "a20916bf",
+   "text": "So the word is not really about food.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a20916bf.opus",
+   "ps": "sˌO ðə wˈɜɹd ɪz nˌɑt ɹˈiᵊli əbˈWt fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It is only a small trick (小窍门) for the face, but it works.",
+   "key": "3cfd4253",
+   "text": "It is only a small trick for the face, but it works.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3cfd4253.opus",
+   "ps": "ˌɪt ɪz ˈOnli ɐ smˈɔl tɹˈɪk fɔɹ ðə fˈAs , bˌʌt ɪt wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "But the word is not the only trick.",
+   "key": "c4b2fce0",
+   "text": "But the word is not the only trick.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c4b2fce0.opus",
+   "ps": "bˌʌt ðə wˈɜɹd ɪz nˌɑt ði ˈOnli tɹˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "If someone says \"One, two, three\" and then waits, your smile may become hard and strange.",
+   "key": "1220220f",
+   "text": "If someone says \"One, two, three\" and then waits, your smile may become hard and strange.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1220220f.opus",
+   "ps": "ˌɪf sˈʌmwˌʌn sˈɛz “ wˈʌn , tˈu , θɹˈi ” ænd ðˈɛn wˈAts , jʊɹ smˈIl mˈA bəkˈʌm hˈɑɹd ænd stɹˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A better way is to talk to the person before the photo.",
+   "key": "df65ab4b",
+   "text": "A better way is to talk to the person before the photo.",
+   "file": "audio/s/jn-7-lixia-mid-2026/df65ab4b.opus",
+   "ps": "ɐ bˈɛTəɹ wˈA ɪz tə tˈɔk tə ðə pˈɜɹsᵊn bəfˈɔɹ ðə fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When you laugh at a joke, the photo catches a real smile.",
+   "key": "4ff8376b",
+   "text": "When you laugh at a joke, the photo catches a real smile.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4ff8376b.opus",
+   "ps": "wˌɛn ju lˈæf æt ɐ ʤˈOk , ðə fˈOTO kˈæʧᵻz ɐ ɹˈiᵊl smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Remember: a real smile does not last for a long time, so be ready to take the photo at once.",
+   "key": "aa50d0b3",
+   "text": "Remember: a real smile does not last for a long time, so be ready to take the photo at once.",
+   "file": "audio/s/jn-7-lixia-mid-2026/aa50d0b3.opus",
+   "ps": "ɹəmˈɛmbəɹ : ɐ ɹˈiᵊl smˈIl dˈʌz nˌɑt lˈæst fɔɹ ɐ lˈɔŋ tˈIm , sˌO bi ɹˈɛdi tə tˈAk ðə fˈOTO æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Talk first, laugh first, and then take the photo.",
+   "key": "e0550052",
+   "text": "Talk first, laugh first, and then take the photo.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e0550052.opus",
+   "ps": "tˈɔk fˈɜɹst , lˈæf fˈɜɹst , ænd ðˈɛn tˈAk ðə fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Also, a smiling photo is not the only good photo.",
+   "key": "2111e933",
+   "text": "Also, a smiling photo is not the only good photo.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2111e933.opus",
+   "ps": "ˈɔlsO , ɐ smˈIlɪŋ fˈOTO ɪz nˌɑt ði ˈOnli ɡˈʊd fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Look at the old photos in your grandparents' home.",
+   "key": "0efca2bb",
+   "text": "Look at the old photos in your grandparents' home.",
+   "file": "audio/s/jn-7-lixia-mid-2026/0efca2bb.opus",
+   "ps": "lˈʊk æt ði ˈOld fˈOTOz ɪn jʊɹ ɡɹˈændpˌɛɹənts hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Many people in them look serious (严肃的) and sit very still (不动).",
+   "key": "32745997",
+   "text": "Many people in them look serious and sit very still.",
+   "file": "audio/s/jn-7-lixia-mid-2026/32745997.opus",
+   "ps": "mˈɛni pˈipᵊl ɪn ðˌɛm lˈʊk sˈɪɹiəs ænd sˈɪt vˈɛɹi stˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For them, a photo is something big and important, so they want to look serious.",
+   "key": "c4e71560",
+   "text": "For them, a photo is something big and important, so they want to look serious.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c4e71560.opus",
+   "ps": "fˌɔɹ ðˌɛm , ɐ fˈOTO ɪz sˈʌmθˌɪŋ bˈɪɡ ænd ɪmpˈɔɹtᵊnt , sˌO ðA wˈɑnt tə lˈʊk sˈɪɹiəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It could also take a long time for people to take photos at that time.",
+   "key": "ebfbe6c3",
+   "text": "It could also take a long time for people to take photos at that time.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ebfbe6c3.opus",
+   "ps": "ˌɪt kʊd ˈɔlsO tˈAk ɐ lˈɔŋ tˈIm fɔɹ pˈipᵊl tə tˈAk fˈOTOz æt ðˈæt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "But now our phones take a photo quickly, so we can take fifty and choose the best one.",
+   "key": "37cf8a1d",
+   "text": "But now our phones take a photo quickly, so we can take fifty and choose the best one.",
+   "file": "audio/s/jn-7-lixia-mid-2026/37cf8a1d.opus",
+   "ps": "bˌʌt nˈW ˌWəɹ fˈOnz tˈAk ɐ fˈOTO kwˈɪkli , sˌO wi kæn tˈAk fˈɪfti ænd ʧˈuz ðə bˈɛst wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "So next time, you can say \"Cheese!\" — or you can just think of something funny.",
+   "key": "04a21670",
+   "text": "So next time, you can say \"Cheese!\", or you can just think of something funny.",
+   "file": "audio/s/jn-7-lixia-mid-2026/04a21670.opus",
+   "ps": "sˌO nˈɛkst tˈIm , ju kæn sˈA “ ʧˈiz ! ” , ɔɹ ju kæn ʤˈʌst θˈɪŋk ʌv sˈʌmθˌɪŋ fˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A photo with a real feeling is always a good photo.",
+   "key": "b0fdf1f6",
+   "text": "A photo with a real feeling is always a good photo.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b0fdf1f6.opus",
+   "ps": "ɐ fˈOTO wɪð ɐ ɹˈiᵊl fˈilɪŋ ɪz ˈɔlwˌAz ɐ ɡˈʊd fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When you look at it years later, you will smile again.",
+   "key": "411d5064",
+   "text": "When you look at it years later, you will smile again.",
+   "file": "audio/s/jn-7-lixia-mid-2026/411d5064.opus",
+   "ps": "wˌɛn ju lˈʊk æt ɪt jˈɪɹz lˈATəɹ , ju wɪl smˈIl əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Nowadays, many posts about cute animals get hot on the Internet quickly.",
+   "key": "2cc171a0",
+   "text": "Nowadays, many posts about cute animals get hot on the Internet quickly.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2cc171a0.opus",
+   "ps": "nˈWədˌAz , mˈɛni pˈOsts əbˈWt kjˈut ˈænəmᵊlz ɡɛt hˈɑt ˌɔn ði ˈɪntəɹnˌɛt kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "People feel close to these animals because of their happy looks.",
+   "key": "52940bd2",
+   "text": "People feel close to these animals because of their happy looks.",
+   "file": "audio/s/jn-7-lixia-mid-2026/52940bd2.opus",
+   "ps": "pˈipᵊl fˈil klˈOs tə ðiz ˈænəmᵊlz bəkˈʌz ʌv ðɛɹ hˈæpi lˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They love watching little cats play or small dogs run.",
+   "key": "2636262f",
+   "text": "They love watching little cats play or small dogs run.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2636262f.opus",
+   "ps": "ðˌA lˈʌv wˈɑʧɪŋ lˈɪTᵊl kˈæts plˈA ɔɹ smˈɔl dˈɔɡz ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "But animal scientists say sometimes animals look happy, but they may feel worried or angry.",
+   "key": "bd060478",
+   "text": "But animal scientists say sometimes animals look happy, but they may feel worried or angry.",
+   "file": "audio/s/jn-7-lixia-mid-2026/bd060478.opus",
+   "ps": "bˌʌt ˈænəmᵊl sˈIəntɪsts sˈA sˈʌmtˌImz ˈænəmᵊlz lˈʊk hˈæpi , bˌʌt ðA mˈA fˈil wˈɜɹid ɔɹ ˈæŋɡɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We cannot tell their feelings only by what we see.",
+   "key": "617feedc",
+   "text": "We cannot tell their feelings only by what we see.",
+   "file": "audio/s/jn-7-lixia-mid-2026/617feedc.opus",
+   "ps": "wˌi kənˈɑt tˈɛl ðɛɹ fˈilɪŋz ˈOnli bI wˌʌt wi sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The main reason for this is anthropomorphism (拟人化).",
+   "key": "4c66dd52",
+   "text": "The main reason for this is anthropomorphism.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4c66dd52.opus",
+   "ps": "ðə mˈAn ɹˈizᵊn fɔɹ ðɪs ɪz ˌænθɹəpəmˈɔɹfˌɪzəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It means we see animals' actions (行为) just like people's actions.",
+   "key": "20e3e127",
+   "text": "It means we see animals' actions just like people's actions.",
+   "file": "audio/s/jn-7-lixia-mid-2026/20e3e127.opus",
+   "ps": "ˌɪt mˈinz wi sˈi ˈænəmᵊlz ˈækʃənz ʤˈʌst lˈIk pˈipᵊlz ˈækʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Long ago, people thought this was not good.",
+   "key": "9fd3cfc9",
+   "text": "Long ago, people thought this was not good.",
+   "file": "audio/s/jn-7-lixia-mid-2026/9fd3cfc9.opus",
+   "ps": "lˈɔŋ əɡˈO , pˈipᵊl θˈɔt ðɪs wʌz nˌɑt ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They said it was wrong to think animals feel just like us.",
+   "key": "adf56f86",
+   "text": "They said it was wrong to think animals feel just like us.",
+   "file": "audio/s/jn-7-lixia-mid-2026/adf56f86.opus",
+   "ps": "ðˌA sˈɛd ɪt wʌz ɹˈɔŋ tə θˈɪŋk ˈænəmᵊlz fˈil ʤˈʌst lˈIk ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "But now many scientists have new ideas.",
+   "key": "d2122854",
+   "text": "But now many scientists have new ideas.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d2122854.opus",
+   "ps": "bˌʌt nˈW mˈɛni sˈIəntɪsts hæv nˈu Idˈiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They believe animals can have real feelings, and some of these \"people-like\" ideas about animals are true.",
+   "key": "29b814b1",
+   "text": "They believe animals can have real feelings, and some of these \"people-like\" ideas about animals are true.",
+   "file": "audio/s/jn-7-lixia-mid-2026/29b814b1.opus",
+   "ps": "ðˌA bəlˈiv ˈænəmᵊlz kæn hæv ɹˈiᵊl fˈilɪŋz , ænd sˌʌm ʌv ðiz “ pˈipᵊllˌIk ” Idˈiəz əbˈWt ˈænəmᵊlz ɑɹ tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We cannot answer this question with a simple yes or no.",
+   "key": "09ea1e30",
+   "text": "We cannot answer this question with a simple yes or no.",
+   "file": "audio/s/jn-7-lixia-mid-2026/09ea1e30.opus",
+   "ps": "wˌi kənˈɑt ˈænsəɹ ðɪs kwˈɛsʧᵊn wɪð ɐ sˈɪmpəl jˈɛs ɔɹ nˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We need to think carefully.",
+   "key": "6cc3b473",
+   "text": "We need to think carefully.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6cc3b473.opus",
+   "ps": "wˌi nˈid tə θˈɪŋk kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "If we know animals have their own feelings, we can find the real problem of anthropomorphism.",
+   "key": "ab1b6c6d",
+   "text": "If we know animals have their own feelings, we can find the real problem of anthropomorphism.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ab1b6c6d.opus",
+   "ps": "ˌɪf wi nˈO ˈænəmᵊlz hæv ðɛɹ ˈOn fˈilɪŋz , wi kæn fˈInd ðə ɹˈiᵊl pɹˈɑbləm ʌv ˌænθɹəpəmˈɔɹfˌɪzəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The problem is not whether animals have feelings.",
+   "key": "e78caa7f",
+   "text": "The problem is not whether animals have feelings.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e78caa7f.opus",
+   "ps": "ðə pɹˈɑbləm ɪz nˌɑt wˈɛðəɹ ˈænəmᵊlz hæv fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It is that we sometimes misunderstand (误解) their true feelings.",
+   "key": "c82ee3a0",
+   "text": "It is that we sometimes misunderstand their true feelings.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c82ee3a0.opus",
+   "ps": "ˌɪt ɪz ðæt wi sˈʌmtˌImz mˌɪsˌʌndəɹstˈænd ðɛɹ tɹˈu fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "People can easily understand each other.",
+   "key": "a18853ea",
+   "text": "People can easily understand each other.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a18853ea.opus",
+   "ps": "pˈipᵊl kæn ˈizᵊli ˌʌndəɹstˈænd ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It works well when we talk with people.",
+   "key": "272c2e1b",
+   "text": "It works well when we talk with people.",
+   "file": "audio/s/jn-7-lixia-mid-2026/272c2e1b.opus",
+   "ps": "ˌɪt wˈɜɹks wˈɛl wˌɛn wi tˈɔk wɪð pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "But it may not work for animals.",
+   "key": "264427ce",
+   "text": "But it may not work for animals.",
+   "file": "audio/s/jn-7-lixia-mid-2026/264427ce.opus",
+   "ps": "bˌʌt ɪt mˈA nˌɑt wˈɜɹk fɔɹ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For example, many people think a monkey's big smile means it is happy.",
+   "key": "6607ac17",
+   "text": "For example, many people think a monkey's big smile means it is happy.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6607ac17.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , mˈɛni pˈipᵊl θˈɪŋk ɐ mˈʌŋkiz bˈɪɡ smˈIl mˈinz ɪt ɪz hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In fact, this look usually shows worry.",
+   "key": "ad40b829",
+   "text": "In fact, this look usually shows worry.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ad40b829.opus",
+   "ps": "ɪn fˈækt , ðɪs lˈʊk jˈuʒəwəli ʃˈOz wˈɜɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The monkey feels not safe and wants to keep away from danger.",
+   "key": "325c70b3",
+   "text": "The monkey feels not safe and wants to keep away from danger.",
+   "file": "audio/s/jn-7-lixia-mid-2026/325c70b3.opus",
+   "ps": "ðə mˈʌŋki fˈilz nˌɑt sˈAf ænd wˈɑnts tə kˈip əwˈA fɹʌm dˈAnʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is our bias, and we hardly find it in daily life.",
+   "key": "acbdc3d5",
+   "text": "This is our bias, and we hardly find it in daily life.",
+   "file": "audio/s/jn-7-lixia-mid-2026/acbdc3d5.opus",
+   "ps": "ðˌɪs ɪz ˌWəɹ bˈIəs , ænd wi hˈɑɹdli fˈInd ɪt ɪn dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We need to study anthropomorphism in a scientific way.",
+   "key": "07aa7ae1",
+   "text": "We need to study anthropomorphism in a scientific way.",
+   "file": "audio/s/jn-7-lixia-mid-2026/07aa7ae1.opus",
+   "ps": "wˌi nˈid tə stˈʌdi ˌænθɹəpəmˈɔɹfˌɪzəm ɪn ɐ sˌIəntˈɪfɪk wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We should not only talk about if animals have people's feelings.",
+   "key": "5df87390",
+   "text": "We should not only talk about if animals have people's feelings.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5df87390.opus",
+   "ps": "wˌi ʃˌʊd nˌɑt ˈOnli tˈɔk əbˈWt ɪf ˈænəmᵊlz hæv pˈipᵊlz fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We need to find why we easily read animals in our own way.",
+   "key": "bd433585",
+   "text": "We need to find why we easily read animals in our own way.",
+   "file": "audio/s/jn-7-lixia-mid-2026/bd433585.opus",
+   "ps": "wˌi nˈid tə fˈInd wˌI wi ˈizᵊli ɹˈid ˈænəmᵊlz ɪn ˌWəɹ ˈOn wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is the best way for us to truly know animals' real feelings.",
+   "key": "4e425683",
+   "text": "This is the best way for us to truly know animals' real feelings.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4e425683.opus",
+   "ps": "ðˌɪs ɪz ðə bˈɛst wˈA fɔɹ ˌʌs tə tɹˈuli nˈO ˈænəmᵊlz ɹˈiᵊl fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "When Chinese people meet for the first time, they often ask, \"May I know your family name, please?\"",
+   "key": "f32d4dee",
+   "text": "When Chinese people meet for the first time, they often ask, \"May I know your family name, please?\"",
+   "file": "audio/s/jn-7-lixia-mid-2026/f32d4dee.opus",
+   "ps": "wˌɛn ʧˌInˈiz pˈipᵊl mˈit fɔɹ ðə fˈɜɹst tˈIm , ðA ˈɔfᵊn ˈæsk , “ mˈA ˌI nˈO jʊɹ fˈæmᵊli nˈAm , plˈiz ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They are not just words before a person's name.",
+   "key": "11f87257",
+   "text": "They are not just words before a person's name.",
+   "file": "audio/s/jn-7-lixia-mid-2026/11f87257.opus",
+   "ps": "ðˌA ɑɹ nˌɑt ʤˈʌst wˈɜɹdz bəfˈɔɹ ɐ pˈɜɹsᵊnz nˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They are a part of Chinese ways of lives.",
+   "key": "ac647d45",
+   "text": "They are a part of Chinese ways of lives.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ac647d45.opus",
+   "ps": "ðˌA ɑɹ ɐ pˈɑɹt ʌv ʧˌInˈiz wˈAz ʌv lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They also help us learn about Chinese history.",
+   "key": "edc32ff7",
+   "text": "They also help us learn about Chinese history.",
+   "file": "audio/s/jn-7-lixia-mid-2026/edc32ff7.opus",
+   "ps": "ðˌA ˈɔlsO hˈɛlp ˌʌs lˈɜɹn əbˈWt ʧˌInˈiz hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Chinese people usually talk about a famous old book.",
+   "key": "324e736f",
+   "text": "Chinese people usually talk about a famous old book.",
+   "file": "audio/s/jn-7-lixia-mid-2026/324e736f.opus",
+   "ps": "ʧˌInˈiz pˈipᵊl jˈuʒəwəli tˈɔk əbˈWt ɐ fˈAməs ˈOld bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "It is called Baijiaxing and it tells us about Chinese family names.",
+   "key": "2ab230e1",
+   "text": "It is called Baijiaxing and it tells us about Chinese family names.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2ab230e1.opus",
+   "ps": "ˌɪt ɪz kˈɔld bˌIʤjˌɑʃˈiŋ ænd ɪt tˈɛlz ˌʌs əbˈWt ʧˌInˈiz fˈæmᵊli nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "People wrote it about 1,000 years ago.",
+   "key": "e6d66635",
+   "text": "People wrote it about 1,000 years ago.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e6d66635.opus",
+   "ps": "pˈipᵊl ɹˈOt ɪt əbˈWt wˈʌn θˈWzᵊnd jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "At that time, it had more than 400 common family names.",
+   "key": "abc790cd",
+   "text": "At that time, it had more than 400 common family names.",
+   "file": "audio/s/jn-7-lixia-mid-2026/abc790cd.opus",
+   "ps": "ˌæt ðˈæt tˈIm , ɪt hæd mˈɔɹ ðən fˈɔɹ hˈʌndɹəd kˈɑmən fˈæmᵊli nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "But now, there are at least 5,662 Chinese family names.",
+   "key": "c45c2bd8",
+   "text": "But now, there are at least 5,662 Chinese family names.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c45c2bd8.opus",
+   "ps": "bˌʌt nˈW , ðɛɹ ɑɹ æt lˈist fˈIv θˈWzᵊnd sˈɪks hˈʌndɹəd sˈɪksti tˈu ʧˌInˈiz fˈæmᵊli nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Among them, 3,484 are one-character (汉字) names, 2,032 are two-character names, and 146 are three-character names.",
+   "key": "b1125fc5",
+   "text": "Among them, 3,484 are one-character names, 2,032 are two-character names, and 146 are three-character names.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b1125fc5.opus",
+   "ps": "əmˈʌŋ ðˌɛm , θɹˈi θˈWzᵊnd fˈɔɹ hˈʌndɹəd ˈATi fˈɔɹ ɑɹ wˌʌnkˈɛɹəktəɹ nˈAmz , tˈu θˈWzᵊnd θˈɜɹTi tˈu ɑɹ tˌukˈɛɹəktəɹ nˈAmz , ænd wˈʌn hˈʌndɹəd fˈɔɹTi sˈɪks ɑɹ θɹˌikˈɛɹəktəɹ nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "But it's hard to see three-character names, for there are too few.",
+   "key": "ebb9c2ab",
+   "text": "But it's hard to see three-character names, for there are too few.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ebb9c2ab.opus",
+   "ps": "bˌʌt ɪts hˈɑɹd tə sˈi θɹˌikˈɛɹəktəɹ nˈAmz , fɔɹ ðɛɹ ɑɹ tˈu fjˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Chinese family names have a history of more than 4,000 years.",
+   "key": "f633e19a",
+   "text": "Chinese family names have a history of more than 4,000 years.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f633e19a.opus",
+   "ps": "ʧˌInˈiz fˈæmᵊli nˈAmz hæv ɐ hˈɪstəɹi ʌv mˈɔɹ ðən fˈɔɹ θˈWzᵊnd jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They have changed in the history.",
+   "key": "fb35b561",
+   "text": "They have changed in the history.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fb35b561.opus",
+   "ps": "ðˌA hæv ʧˈAnʤd ɪn ðə hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "It is not easy to know where they all came from.",
+   "key": "cb2b7a05",
+   "text": "It is not easy to know where they all came from.",
+   "file": "audio/s/jn-7-lixia-mid-2026/cb2b7a05.opus",
+   "ps": "ˌɪt ɪz nˌɑt ˈizi tə nˈO wˌɛɹ ðA ˈɔl kˈAm fɹʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Sometimes, one family name has many origins (起源).",
+   "key": "b877e7c3",
+   "text": "Sometimes, one family name has many origins.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b877e7c3.opus",
+   "ps": "sˈʌmtˌImz , wˈʌn fˈæmᵊli nˈAm hæz mˈɛni ˈɔɹəʤᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Sometimes, lots of names come from the same origin.",
+   "key": "1e971f89",
+   "text": "Sometimes, lots of names come from the same origin.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1e971f89.opus",
+   "ps": "sˈʌmtˌImz , lˈɑts ʌv nˈAmz kˈʌm fɹʌm ðə sˈAm ˈɔɹəʤᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Chinese family names have a long history.",
+   "key": "12421d95",
+   "text": "Chinese family names have a long history.",
+   "file": "audio/s/jn-7-lixia-mid-2026/12421d95.opus",
+   "ps": "ʧˌInˈiz fˈæmᵊli nˈAmz hæv ɐ lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Family names are very important to the Chinese.",
+   "key": "4f081a0a",
+   "text": "Family names are very important to the Chinese.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4f081a0a.opus",
+   "ps": "fˈæmᵊli nˈAmz ɑɹ vˈɛɹi ɪmpˈɔɹtᵊnt tə ðə ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They are also an important part of Chinese traditions (传统).",
+   "key": "b80c2919",
+   "text": "They are also an important part of Chinese traditions.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b80c2919.opus",
+   "ps": "ðˌA ɑɹ ˈɔlsO ɐn ɪmpˈɔɹtᵊnt pˈɑɹt ʌv ʧˌInˈiz tɹədˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "Scientists want to put Chinese family names into UNESCO's Memory, a world program.",
+   "key": "3b271028",
+   "text": "Scientists want to put Chinese family names into UNESCO's Memory, a world program.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3b271028.opus",
+   "ps": "sˈIəntɪsts wˈɑnt tə pˌʊt ʧˌInˈiz fˈæmᵊli nˈAmz ˈɪntu junˈɛskOz mˈɛməɹi , ɐ wˈɜɹld pɹˈOɡɹˌæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "They hope more people all over the world can learn about Chinese family names and their origins.",
+   "key": "b6be72c3",
+   "text": "They hope more people all over the world can learn about Chinese family names and their origins.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b6be72c3.opus",
+   "ps": "ðˌA hˈOp mˈɔɹ pˈipᵊl ˈɔl ˈOvəɹ ðə wˈɜɹld kæn lˈɜɹn əbˈWt ʧˌInˈiz fˈæmᵊli nˈAmz ænd ðɛɹ ˈɔɹəʤᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "A. Many kids like to talk about their given names.",
+   "key": "8abdb3fa",
+   "text": "A. Many kids like to talk about their given names.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8abdb3fa.opus",
+   "ps": "ˈA mˈɛni kˈɪdz lˈIk tə tˈɔk əbˈWt ðɛɹ ɡˈɪvən nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-7choose5",
+   "en": "F. We can find many interesting stories in our family trees.",
+   "key": "1f22e3f4",
+   "text": "F. We can find many interesting stories in our family trees.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1f22e3f4.opus",
+   "ps": "ˈɛf wˌi kæn fˈInd mˈɛni ˈɪntɹəstɪŋ stˈɔɹiz ɪn ˌWəɹ fˈæmᵊli tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom & Amy at the School Sports Meeting",
+   "key": "c743dc48",
+   "text": "Tom and Amy at the School Sports Meeting.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c743dc48.opus",
+   "ps": "tˈɑm ænd ˈAmi æt ðə skˈul spˈɔɹts mˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: Hi, Amy! Come and look! Our school sports meeting is going on.",
+   "key": "15464198",
+   "text": "Tom: Hi, Amy! Come and look! Our school sports meeting is going on.",
+   "file": "audio/s/jn-7-lixia-mid-2026/15464198.opus",
+   "ps": "tˈɑm : hˈI , ˈAmi ! kˈʌm ænd lˈʊk ! ˌWəɹ skˈul spˈɔɹts mˈiTɪŋ ɪz ɡˈOɪŋ ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Amy: Wow! It's so busy here. Who is that boy?",
+   "key": "32169dea",
+   "text": "Amy: Wow! It's so busy here. Who is that boy?",
+   "file": "audio/s/jn-7-lixia-mid-2026/32169dea.opus",
+   "ps": "ˈAmi : wˈW ! ˌɪts sˌO bˈɪzi hˈɪɹ . hˌu ɪz ðˈæt bˈY ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: He is my classmate, Jack. He will jump in the sports meeting.",
+   "key": "183140c1",
+   "text": "Tom: He is my classmate, Jack. He will jump in the sports meeting.",
+   "file": "audio/s/jn-7-lixia-mid-2026/183140c1.opus",
+   "ps": "tˈɑm : hˌi ɪz mI klˈæsmˌAt , ʤˈæk . hˌi wɪl ʤˈʌmp ɪn ðə spˈɔɹts mˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Amy: Cool! Is he good at jumping?",
+   "key": "70fc62ca",
+   "text": "Amy: Cool! Is he good at jumping?",
+   "file": "audio/s/jn-7-lixia-mid-2026/70fc62ca.opus",
+   "ps": "ˈAmi : kˈul ! ˌɪz hi ɡˈʊd æt ʤˈʌmpɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: Yes, he is. He likes jumping.",
+   "key": "b98abb5a",
+   "text": "Tom: Yes, he is. He likes jumping.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b98abb5a.opus",
+   "ps": "tˈɑm : jˈɛs , hi ɪz . hˌi lˈIks ʤˈʌmpɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Amy: What time is the meeting?",
+   "key": "f6c21770",
+   "text": "Amy: What time is the meeting?",
+   "file": "audio/s/jn-7-lixia-mid-2026/f6c21770.opus",
+   "ps": "ˈAmi : wˌʌt tˈIm ɪz ðə mˈiTɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: It begins at nine thirty. We can watch it together.",
+   "key": "9deb6ab9",
+   "text": "Tom: It begins at nine thirty. We can watch it together.",
+   "file": "audio/s/jn-7-lixia-mid-2026/9deb6ab9.opus",
+   "ps": "tˈɑm : ˌɪt bəɡˈɪnz æt nˈIn θˈɜɹTi . wˌi kæn wˈɑʧ ɪt təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Amy: Great! Where can we put our schoolbags?",
+   "key": "9143a464",
+   "text": "Amy: Great! Where can we put our schoolbags?",
+   "file": "audio/s/jn-7-lixia-mid-2026/9143a464.opus",
+   "ps": "ˈAmi : ɡɹˈAt ! wˌɛɹ kæn wi pˌʊt ˌWəɹ skˈulbæɡz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: There are some lockers. We can put our bags there.",
+   "key": "3de3c57a",
+   "text": "Tom: There are some lockers. We can put our bags there.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3de3c57a.opus",
+   "ps": "tˈɑm : ðˌɛɹ ɑɹ sˌʌm lˈɑkəɹz . wˌi kæn pˌʊt ˌWəɹ bˈæɡz ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Amy: Sounds good.",
+   "key": "8959ab19",
+   "text": "Amy: Sounds good.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8959ab19.opus",
+   "ps": "ˈAmi : sˈWndz ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Tom: OK. Let's go and watch.",
+   "key": "5758e6a2",
+   "text": "Tom: OK. Let's go and watch.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5758e6a2.opus",
+   "ps": "tˈɑm : ˌOkˈA . lˈɛts ɡˌO ænd wˈɑʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A good book is like a good friend.",
+   "key": "fedbe60d",
+   "text": "A good book is like a good friend.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fedbe60d.opus",
+   "ps": "ɐ ɡˈʊd bˈʊk ɪz lˈIk ɐ ɡˈʊd fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I love reading in my free time.",
+   "key": "8f495bd6",
+   "text": "I love reading in my free time.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8f495bd6.opus",
+   "ps": "ˌI lˈʌv ɹˈidɪŋ ɪn mI fɹˈi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My name is Mary.",
+   "key": "b4133d51",
+   "text": "My name is Mary.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b4133d51.opus",
+   "ps": "mˌI nˈAm ɪz mˈɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am a student in a middle school.",
+   "key": "77fb5d9d",
+   "text": "I am a student in a middle school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/77fb5d9d.opus",
+   "ps": "ˌI ɐm ɐ stˈudᵊnt ɪn ɐ mˈɪdᵊl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am eleven years old.",
+   "key": "11d8357a",
+   "text": "I am eleven years old.",
+   "file": "audio/s/jn-7-lixia-mid-2026/11d8357a.opus",
+   "ps": "ˌI ɐm əlˈɛvᵊn jˈɪɹz ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to tell you why I like reading books so much.",
+   "key": "54e58a2c",
+   "text": "I want to tell you why I like reading books so much.",
+   "file": "audio/s/jn-7-lixia-mid-2026/54e58a2c.opus",
+   "ps": "ˌI wˈɑnt tə tˈɛl ju wˌI ˌI lˈIk ɹˈidɪŋ bˈʊks sˌO mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I think we can find answers to our questions from different books.",
+   "key": "2b638b77",
+   "text": "I think we can find answers to our questions from different books.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2b638b77.opus",
+   "ps": "ˌI θˈɪŋk wi kæn fˈInd ˈænsəɹz tʊ ˌWəɹ kwˈɛsʧᵊnz fɹʌm dˈɪfəɹənt bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I know a nice book.",
+   "key": "4fe5622c",
+   "text": "I know a nice book.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4fe5622c.opus",
+   "ps": "ˌI nˈO ɐ nˈIs bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Its name is The Stories for the Kids.",
+   "key": "902badd3",
+   "text": "Its name is The Stories for the Kids.",
+   "file": "audio/s/jn-7-lixia-mid-2026/902badd3.opus",
+   "ps": "ˌɪts nˈAm ɪz ðə stˈɔɹiz fɔɹ ðə kˈɪdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The book has many stories for young children.",
+   "key": "e17f6b79",
+   "text": "The book has many stories for young children.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e17f6b79.opus",
+   "ps": "ðə bˈʊk hæz mˈɛni stˈɔɹiz fɔɹ jˈʌŋ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They are nice and they can tell you many useful things.",
+   "key": "99e86869",
+   "text": "They are nice and they can tell you many useful things.",
+   "file": "audio/s/jn-7-lixia-mid-2026/99e86869.opus",
+   "ps": "ðˌA ɑɹ nˈIs ænd ðA kæn tˈɛl ju mˈɛni jˈusfᵊl θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often read it before I go to bed.",
+   "key": "8b7793a7",
+   "text": "I often read it before I go to bed.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8b7793a7.opus",
+   "ps": "ˌI ˈɔfᵊn ɹˈid ɪt bəfˈɔɹ ˌI ɡˌO tə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is very good and I like it so much.",
+   "key": "7ddc42be",
+   "text": "It is very good and I like it so much.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7ddc42be.opus",
+   "ps": "ˌɪt ɪz vˈɛɹi ɡˈʊd ænd ˌI lˈIk ɪt sˌO mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like science books, too.",
+   "key": "10093d63",
+   "text": "I like science books, too.",
+   "file": "audio/s/jn-7-lixia-mid-2026/10093d63.opus",
+   "ps": "ˌI lˈIk sˈIəns bˈʊks , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They are like my science teachers.",
+   "key": "1ff3be73",
+   "text": "They are like my science teachers.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1ff3be73.opus",
+   "ps": "ðˌA ɑɹ lˈIk mI sˈIəns tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can learn a lot.",
+   "key": "d6713aea",
+   "text": "I can learn a lot.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d6713aea.opus",
+   "ps": "ˌI kæn lˈɜɹn ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I once read a book and it tells me when the cat eats fish.",
+   "key": "e392d4fb",
+   "text": "I once read a book and it tells me when the cat eats fish.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e392d4fb.opus",
+   "ps": "ˌI wˈʌns ɹˈɛd ɐ bˈʊk ænd ɪt tˈɛlz mˌi wˌɛn ðə kˈæt ˈits fˈɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When you go to another city by bus, it may take a long time.",
+   "key": "708e47af",
+   "text": "When you go to another city by bus, it may take a long time.",
+   "file": "audio/s/jn-7-lixia-mid-2026/708e47af.opus",
+   "ps": "wˌɛn ju ɡˌO tʊ ənˈʌðəɹ sˈɪTi bI bˈʌs , ɪt mˈA tˈAk ɐ lˈɔŋ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It doesn't matter.",
+   "key": "c427a713",
+   "text": "It doesn't matter.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c427a713.opus",
+   "ps": "ˌɪt dˈʌzᵊnt mˈæTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can read storybooks.",
+   "key": "25dfba83",
+   "text": "You can read storybooks.",
+   "file": "audio/s/jn-7-lixia-mid-2026/25dfba83.opus",
+   "ps": "jˌu kæn ɹˈid stˈɔɹibˌʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a lot of fun in the stories.",
+   "key": "02202bb0",
+   "text": "There is a lot of fun in the stories.",
+   "file": "audio/s/jn-7-lixia-mid-2026/02202bb0.opus",
+   "ps": "ðˌɛɹ ɪz ɐ lˈɑt ʌv fˈʌn ɪn ðə stˈɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It can make your trip great.",
+   "key": "1d6973db",
+   "text": "It can make your trip great.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1d6973db.opus",
+   "ps": "ˌɪt kæn mˌAk jʊɹ tɹˈɪp ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Reading also helps me open my eyes.",
+   "key": "c00bca0a",
+   "text": "Reading also helps me open my eyes.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c00bca0a.opus",
+   "ps": "ɹˈidɪŋ ˈɔlsO hˈɛlps mˌi ˈOpᵊn mI ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It helps me know more about the world.",
+   "key": "5dc2bb5a",
+   "text": "It helps me know more about the world.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5dc2bb5a.opus",
+   "ps": "ˌɪt hˈɛlps mˌi nˈO mˈɔɹ əbˈWt ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sometimes I read books in the library after school.",
+   "key": "4fe01f2b",
+   "text": "Sometimes I read books in the library after school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4fe01f2b.opus",
+   "ps": "sˈʌmtˌImz ˌI ɹˈid bˈʊks ɪn ðə lˈIbɹˌɛɹi ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are all kinds of books here.",
+   "key": "8af4b822",
+   "text": "There are all kinds of books here.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8af4b822.opus",
+   "ps": "ðˌɛɹ ɑɹ ˈɔl kˈIndz ʌv bˈʊks hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My teacher always says reading is helpful.",
+   "key": "2fa99ca2",
+   "text": "My teacher always says reading is helpful.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2fa99ca2.opus",
+   "ps": "mˌI tˈiʧəɹ ˈɔlwˌAz sˈɛz ɹˈidɪŋ ɪz hˈɛlpfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often read books for half an hour every day.",
+   "key": "d196fa56",
+   "text": "I often read books for half an hour every day.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d196fa56.opus",
+   "ps": "ˌI ˈɔfᵊn ɹˈid bˈʊks fɔɹ hˈæf ɐn ˈWəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mom buys new books for me as my birthday gift.",
+   "key": "5f6f77c3",
+   "text": "My mom buys new books for me as my birthday gift.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5f6f77c3.opus",
+   "ps": "mˌI mˈɑm bˈIz nˈu bˈʊks fɔɹ mˌi æz mI bˈɜɹθdˌA ɡˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I feel really happy when I get them.",
+   "key": "e36daf30",
+   "text": "I feel really happy when I get them.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e36daf30.opus",
+   "ps": "ˌI fˈil ɹˈiᵊli hˈæpi wˌɛn ˌI ɡɛt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I think books are my best friends.",
+   "key": "d2f13db5",
+   "text": "I think books are my best friends.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d2f13db5.opus",
+   "ps": "ˌI θˈɪŋk bˈʊks ɑɹ mI bˈɛst fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I hope more students can start reading.",
+   "key": "4c9bd6b7",
+   "text": "I hope more students can start reading.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4c9bd6b7.opus",
+   "ps": "ˌI hˈOp mˈɔɹ stˈudᵊnts kæn stˈɑɹt ɹˈidɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When you read, you can go to many new places.",
+   "key": "abe09103",
+   "text": "When you read, you can go to many new places.",
+   "file": "audio/s/jn-7-lixia-mid-2026/abe09103.opus",
+   "ps": "wˌɛn ju ɹˈid , ju kæn ɡˌO tə mˈɛni nˈu plˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You don't need to go out of your home.",
+   "key": "60ec2278",
+   "text": "You don't need to go out of your home.",
+   "file": "audio/s/jn-7-lixia-mid-2026/60ec2278.opus",
+   "ps": "jˌu dˈOnt nˈid tə ɡˌO ˈWt ʌv jʊɹ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Books bring me great joy, so I want to keep reading every day.",
+   "key": "d117109e",
+   "text": "Books bring me great joy, so I want to keep reading every day.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d117109e.opus",
+   "ps": "bˈʊks bɹˈɪŋ mˌi ɡɹˈAt ʤˈY , sˌO ˌI wˈɑnt tə kˈip ɹˈidɪŋ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Small Help Is Great Love",
+   "key": "8a79cb64",
+   "text": "Small Help Is Great Love.",
+   "file": "audio/s/jn-7-lixia-mid-2026/8a79cb64.opus",
+   "ps": "smˈɔl hˈɛlp ˌɪz ɡɹˈAt lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Mrs. White is an old woman.",
+   "key": "5ca5da40",
+   "text": "Mrs. White is an old woman.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5ca5da40.opus",
+   "ps": "mˈɪsɪz wˈIt ɪz ɐn ˈOld wˈʊmən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "She lives with her little cat on a quiet street.",
+   "key": "d138b0bc",
+   "text": "She lives with her little cat on a quiet street.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d138b0bc.opus",
+   "ps": "ʃˌi lˈɪvz wɪð hɜɹ lˈɪTᵊl kˈæt ˌɔn ɐ kwˈIət stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "There is a small food shop near her home.",
+   "key": "94d808cf",
+   "text": "There is a small food shop near her home.",
+   "file": "audio/s/jn-7-lixia-mid-2026/94d808cf.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl fˈud ʃˈɑp nˌɪɹ hɜɹ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Every morning, she goes to the shop and gets one free piece of bread.",
+   "key": "64962733",
+   "text": "Every morning, she goes to the shop and gets one free piece of bread.",
+   "file": "audio/s/jn-7-lixia-mid-2026/64962733.opus",
+   "ps": "ˈɛvəɹi mˈɔɹnɪŋ , ʃi ɡˈOz tə ðə ʃˈɑp ænd ɡɛts wˈʌn fɹˈi pˈis ʌv bɹˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The shop owner is a kind man and always gives her the bread with a smile.",
+   "key": "999a01ad",
+   "text": "The shop owner is a kind man and always gives her the bread with a smile.",
+   "file": "audio/s/jn-7-lixia-mid-2026/999a01ad.opus",
+   "ps": "ðə ʃˈɑp ˈOnəɹ ɪz ɐ kˈInd mˈæn ænd ˈɔlwˌAz ɡˈɪvz hɜɹ ðə bɹˈɛd wɪð ɐ smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "People on the street see this every day.",
+   "key": "4eec6491",
+   "text": "People on the street see this every day.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4eec6491.opus",
+   "ps": "pˈipᵊl ˌɔn ðə stɹˈit sˈi ðɪs ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Some talk about it when they meet.",
+   "key": "68571694",
+   "text": "Some talk about it when they meet.",
+   "file": "audio/s/jn-7-lixia-mid-2026/68571694.opus",
+   "ps": "sˌʌm tˈɔk əbˈWt ɪt wˌɛn ðA mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They all think Mrs. White is poor, but they are wrong.",
+   "key": "6879353b",
+   "text": "They all think Mrs. White is poor, but they are wrong.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6879353b.opus",
+   "ps": "ðˌA ˈɔl θˈɪŋk mˈɪsɪz wˈIt ɪz pˈʊɹ , bˌʌt ðA ɑɹ ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "One morning, a young girl follows Mrs. White.",
+   "key": "9b59b341",
+   "text": "One morning, a young girl follows Mrs. White.",
+   "file": "audio/s/jn-7-lixia-mid-2026/9b59b341.opus",
+   "ps": "wˈʌn mˈɔɹnɪŋ , ɐ jˈʌŋ ɡˈɜɹl fˈɑlOz mˈɪsɪz wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "She finds the old woman never eats the bread herself.",
+   "key": "196fee78",
+   "text": "She finds the old woman never eats the bread herself.",
+   "file": "audio/s/jn-7-lixia-mid-2026/196fee78.opus",
+   "ps": "ʃˌi fˈIndz ði ˈOld wˈʊmən nˈɛvəɹ ˈits ðə bɹˈɛd həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "She walks to a small park and gives the bread to three little cats.",
+   "key": "705cbb14",
+   "text": "She walks to a small park and gives the bread to three little cats.",
+   "file": "audio/s/jn-7-lixia-mid-2026/705cbb14.opus",
+   "ps": "ʃˌi wˈɔks tə ɐ smˈɔl pˈɑɹk ænd ɡˈɪvz ðə bɹˈɛd tə θɹˈi lˈɪTᵊl kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "When people hear about the story, they all feel very warm.",
+   "key": "6685d057",
+   "text": "When people hear about the story, they all feel very warm.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6685d057.opus",
+   "ps": "wˌɛn pˈipᵊl hˈɪɹ əbˈWt ðə stˈɔɹi , ðA ˈɔl fˈil vˈɛɹi wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Many people spend much time with the cats every week.",
+   "key": "079bf7f6",
+   "text": "Many people spend much time with the cats every week.",
+   "file": "audio/s/jn-7-lixia-mid-2026/079bf7f6.opus",
+   "ps": "mˈɛni pˈipᵊl spˈɛnd mˈʌʧ tˈIm wɪð ðə kˈæts ˈɛvəɹi wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They bring food to the park and look after them well.",
+   "key": "2ef04ae1",
+   "text": "They bring food to the park and look after them well.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2ef04ae1.opus",
+   "ps": "ðˌA bɹˈɪŋ fˈud tə ðə pˈɑɹk ænd lˈʊk ˈæftəɹ ðˌɛm wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Small help is great love.",
+   "key": "b930623e",
+   "text": "Small help is great love.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b930623e.opus",
+   "ps": "smˈɔl hˈɛlp ɪz ɡɹˈAt lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Everyone can do a little thing for others in everyday life.",
+   "key": "cfaeb170",
+   "text": "Everyone can do a little thing for others in everyday life.",
+   "file": "audio/s/jn-7-lixia-mid-2026/cfaeb170.opus",
+   "ps": "ˈɛvɹiwən kæn dˈu ɐ lˈɪTᵊl θˈɪŋ fɔɹ ˈʌðəɹz ɪn ˈɛvɹidˌA lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "It is nice for us to make the world full of love.",
+   "key": "f2225304",
+   "text": "It is nice for us to make the world full of love.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f2225304.opus",
+   "ps": "ˌɪt ɪz nˈIs fɔɹ ˌʌs tə mˌAk ðə wˈɜɹld fˈʊl ʌv lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Dear Peter,",
+   "key": "58ae0b71",
+   "text": "Dear Peter.",
+   "file": "audio/s/jn-7-lixia-mid-2026/58ae0b71.opus",
+   "ps": "dˈɪɹ pˈiTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Welcome to our school.",
+   "key": "d376a3c8",
+   "text": "Welcome to our school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d376a3c8.opus",
+   "ps": "wˈɛlkəm tʊ ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I'm Li Hua.",
+   "key": "7e699705",
+   "text": "I'm Li Hua.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7e699705.opus",
+   "ps": "ˌIm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I'm 13 years old, and I'm in Class 2, Grade 7.",
+   "key": "0fd2fe74",
+   "text": "I'm 13 years old, and I'm in Class 2, Grade 7.",
+   "file": "audio/s/jn-7-lixia-mid-2026/0fd2fe74.opus",
+   "ps": "ˌIm θˌɜɹtˈin jˈɪɹz ˈOld , ænd ˌIm ɪn klˈæs tˈu , ɡɹˈAd sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I have many hobbies, such as reading and playing basketball.",
+   "key": "2027ca6e",
+   "text": "I have many hobbies, such as reading and playing basketball.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2027ca6e.opus",
+   "ps": "ˌI hæv mˈɛni hˈɑbiz , sˈʌʧ æz ɹˈidɪŋ ænd plˈAɪŋ bˈæskətbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My best friend is my deskmate.",
+   "key": "d7a1f79d",
+   "text": "My best friend is my deskmate.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d7a1f79d.opus",
+   "ps": "mˌI bˈɛst fɹˈɛnd ɪz mI dˈɛskmˌAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "He is outgoing and helpful.",
+   "key": "b3631623",
+   "text": "He is outgoing and helpful.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b3631623.opus",
+   "ps": "hˌi ɪz ˈWtɡˌOɪŋ ænd hˈɛlpfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "We often play basketball together after school, and he always helps me with my maths.",
+   "key": "4b76ca7e",
+   "text": "We often play basketball together after school, and he always helps me with my maths.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4b76ca7e.opus",
+   "ps": "wˌi ˈɔfᵊn plˈA bˈæskətbˌɔl təɡˈɛðəɹ ˈæftəɹ skˈul , ænd hi ˈɔlwˌAz hˈɛlps mˌi wɪð mI mˈæθs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Our school life is busy but interesting.",
+   "key": "525dbf6b",
+   "text": "Our school life is busy but interesting.",
+   "file": "audio/s/jn-7-lixia-mid-2026/525dbf6b.opus",
+   "ps": "ˌWəɹ skˈul lˈIf ɪz bˈɪzi bˌʌt ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My favourite school activity is the English Corner.",
+   "key": "7b873afd",
+   "text": "My favourite school activity is the English Corner.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7b873afd.opus",
+   "ps": "mˌI fˈAvəɹət skˈul æktˈɪvəTi ɪz ði ˈɪŋɡlɪʃ kˈɔɹnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+   "key": "7a5fa98e",
+   "text": "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7a5fa98e.opus",
+   "ps": "ˈɛvəɹi fɹˈIdˌA ˌæftəɹnˈun , wi sˈɪŋ ˈɪŋɡlɪʃ sˈɔŋz , plˈA ɡˈAmz ænd tˈɔk wɪð ˈiʧ ˈʌðəɹ ɪn ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "It's really fun, and I can learn a lot there.",
+   "key": "2798ccde",
+   "text": "It's really fun, and I can learn a lot there.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2798ccde.opus",
+   "ps": "ˌɪts ɹˈiᵊli fˈʌn , ænd ˌI kæn lˈɜɹn ɐ lˈɑt ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "You can come and join us!",
+   "key": "c4c2efbe",
+   "text": "You can come and join us!",
+   "file": "audio/s/jn-7-lixia-mid-2026/c4c2efbe.opus",
+   "ps": "jˌu kæn kˈʌm ænd ʤˈYn ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I hope you will enjoy your life in China.",
+   "key": "62659235",
+   "text": "I hope you will enjoy your life in China.",
+   "file": "audio/s/jn-7-lixia-mid-2026/62659235.opus",
+   "ps": "ˌI hˈOp ju wɪl ɪnʤˈY jʊɹ lˈIf ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Li Hua",
+   "key": "adc1b640",
+   "text": "Li Hua.",
+   "file": "audio/s/jn-7-lixia-mid-2026/adc1b640.opus",
+   "ps": "lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My teacher often reads stories to us after class.",
+   "key": "624dbcae",
+   "text": "My teacher often reads stories to us after class.",
+   "file": "audio/s/jn-7-lixia-mid-2026/624dbcae.opus",
+   "ps": "mˌI tˈiʧəɹ ˈɔfᵊn ɹˈidz stˈɔɹiz tʊ ˌʌs ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every student in my class has a library card.",
+   "key": "3a1d9048",
+   "text": "Every student in my class has a library card.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3a1d9048.opus",
+   "ps": "ˈɛvəɹi stˈudᵊnt ɪn mI klˈæs hæz ɐ lˈIbɹˌɛɹi kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother is a doctor and works in a hospital.",
+   "key": "77d92e2d",
+   "text": "My mother is a doctor and works in a hospital.",
+   "file": "audio/s/jn-7-lixia-mid-2026/77d92e2d.opus",
+   "ps": "mˌI mˈʌðəɹ ɪz ɐ dˈɑktəɹ ænd wˈɜɹks ɪn ɐ hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle is a worker in a big car factory.",
+   "key": "90fdc567",
+   "text": "My uncle is a worker in a big car factory.",
+   "file": "audio/s/jn-7-lixia-mid-2026/90fdc567.opus",
+   "ps": "mˌI ˈʌŋkəl ɪz ɐ wˈɜɹkəɹ ɪn ɐ bˈɪɡ kˈɑɹ fˈæktəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My teacher tells us how to choose a good book.",
+   "key": "231229ec",
+   "text": "My teacher tells us how to choose a good book.",
+   "file": "audio/s/jn-7-lixia-mid-2026/231229ec.opus",
+   "ps": "mˌI tˈiʧəɹ tˈɛlz ˌʌs hˌW tə ʧˈuz ɐ ɡˈʊd bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to know what you read every evening.",
+   "key": "d7463e4c",
+   "text": "I want to know what you read every evening.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d7463e4c.opus",
+   "ps": "ˌI wˈɑnt tə nˈO wˌʌt ju ɹˈid ˈɛvəɹi ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I don't know why he never reads storybooks.",
+   "key": "a844f7bc",
+   "text": "I don't know why he never reads storybooks.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a844f7bc.opus",
+   "ps": "ˌI dˈOnt nˈO wˌI hi nˈɛvəɹ ɹˈidz stˈɔɹibˌʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can't decide which of the two books to buy.",
+   "key": "d59e6c61",
+   "text": "I can't decide which of the two books to buy.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d59e6c61.opus",
+   "ps": "ˌI kˈænt dəsˈId wˌɪʧ ʌv ðə tˈu bˈʊks tə bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I borrow two books from the school library every week.",
+   "key": "1ea40ea6",
+   "text": "I borrow two books from the school library every week.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1ea40ea6.opus",
+   "ps": "ˌI bˈɑɹO tˈu bˈʊks fɹʌm ðə skˈul lˈIbɹˌɛɹi ˈɛvəɹi wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are many beautiful pictures in this storybook.",
+   "key": "912d6615",
+   "text": "There are many beautiful pictures in this storybook.",
+   "file": "audio/s/jn-7-lixia-mid-2026/912d6615.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni bjˈuTəfəl pˈɪkʧəɹz ɪn ðɪs stˈɔɹibˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are five people in my family.",
+   "key": "18a687e5",
+   "text": "There are five people in my family.",
+   "file": "audio/s/jn-7-lixia-mid-2026/18a687e5.opus",
+   "ps": "ðˌɛɹ ɑɹ fˈIv pˈipᵊl ɪn mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often learn some new words from English stories.",
+   "key": "c5194bc4",
+   "text": "I often learn some new words from English stories.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c5194bc4.opus",
+   "ps": "ˌI ˈɔfᵊn lˈɜɹn sˌʌm nˈu wˈɜɹdz fɹʌm ˈɪŋɡlɪʃ stˈɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I always carry a storybook in my bag.",
+   "key": "a74517ae",
+   "text": "I always carry a storybook in my bag.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a74517ae.opus",
+   "ps": "ˌI ˈɔlwˌAz kˈɛɹi ɐ stˈɔɹibˌʊk ɪn mI bˈæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you tell me the name of that book?",
+   "key": "e431bd21",
+   "text": "Can you tell me the name of that book?",
+   "file": "audio/s/jn-7-lixia-mid-2026/e431bd21.opus",
+   "ps": "kˌæn ju tˈɛl mˌi ðə nˈAm ʌv ðˈæt bˈʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Red is my favorite color, so I bought a red schoolbag.",
+   "key": "99eef931",
+   "text": "Red is my favorite color, so I bought a red schoolbag.",
+   "file": "audio/s/jn-7-lixia-mid-2026/99eef931.opus",
+   "ps": "ɹˈɛd ɪz mI fˈAvəɹət kˈʌləɹ , sˌO ˌI bˈɔt ɐ ɹˈɛd skˈulbæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have a reading day at school every month.",
+   "key": "6861ef6c",
+   "text": "We have a reading day at school every month.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6861ef6c.opus",
+   "ps": "wˌi hæv ɐ ɹˈidɪŋ dˈA æt skˈul ˈɛvəɹi mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a small reading room in our school.",
+   "key": "e7da58e5",
+   "text": "There is a small reading room in our school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e7da58e5.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl ɹˈidɪŋ ɹˈum ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I felt sad when I read the end of the story.",
+   "key": "0f0804b5",
+   "text": "I felt sad when I read the end of the story.",
+   "file": "audio/s/jn-7-lixia-mid-2026/0f0804b5.opus",
+   "ps": "ˌI fˈɛlt sˈæd wˌɛn ˌI ɹˈɛd ði ˈɛnd ʌv ðə stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Reading in the dark is bad for your eyes.",
+   "key": "5f970908",
+   "text": "Reading in the dark is bad for your eyes.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5f970908.opus",
+   "ps": "ɹˈidɪŋ ɪn ðə dˈɑɹk ɪz bˈæd fɔɹ jʊɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandma told me a nice story last night.",
+   "key": "a96a63ef",
+   "text": "My grandma told me a nice story last night.",
+   "file": "audio/s/jn-7-lixia-mid-2026/a96a63ef.opus",
+   "ps": "mˌI ɡɹˈændmˌɑ tˈOld mˌi ɐ nˈIs stˈɔɹi lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like to draw the animals in my storybooks.",
+   "key": "33e1a026",
+   "text": "I like to draw the animals in my storybooks.",
+   "file": "audio/s/jn-7-lixia-mid-2026/33e1a026.opus",
+   "ps": "ˌI lˈIk tə dɹˈɔ ði ˈænəmᵊlz ɪn mI stˈɔɹibˌʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can find many interesting stories in this book.",
+   "key": "b2dd0147",
+   "text": "You can find many interesting stories in this book.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b2dd0147.opus",
+   "ps": "jˌu kæn fˈInd mˈɛni ˈɪntɹəstɪŋ stˈɔɹiz ɪn ðɪs bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many of my classmates like reading in the evening.",
+   "key": "d2990f30",
+   "text": "Many of my classmates like reading in the evening.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d2990f30.opus",
+   "ps": "mˈɛni ʌv mI klˈæsmˌAts lˈIk ɹˈidɪŋ ɪn ði ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have a small library near our school.",
+   "key": "3b888470",
+   "text": "We have a small library near our school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3b888470.opus",
+   "ps": "wˌi hæv ɐ smˈɔl lˈIbɹˌɛɹi nˌɪɹ ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can't sleep well before a big exam.",
+   "key": "04726a8b",
+   "text": "I can't sleep well before a big exam.",
+   "file": "audio/s/jn-7-lixia-mid-2026/04726a8b.opus",
+   "ps": "ˌI kˈænt slˈip wˈɛl bəfˈɔɹ ɐ bˈɪɡ ɪɡzˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister can count from one to one hundred.",
+   "key": "04baeaeb",
+   "text": "My little sister can count from one to one hundred.",
+   "file": "audio/s/jn-7-lixia-mid-2026/04baeaeb.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ kæn kˈWnt fɹʌm wˈʌn tə wˈʌn hˈʌndɹəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I never eat anything when I read library books.",
+   "key": "5e97f0bc",
+   "text": "I never eat anything when I read library books.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5e97f0bc.opus",
+   "ps": "ˌI nˈɛvəɹ ˈit ˈɛniθˌɪŋ wˌɛn ˌI ɹˈid lˈIbɹˌɛɹi bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can learn many things from science books.",
+   "key": "c8cae073",
+   "text": "We can learn many things from science books.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c8cae073.opus",
+   "ps": "wˌi kæn lˈɜɹn mˈɛni θˈɪŋz fɹʌm sˈIəns bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa often tells me stories about animals.",
+   "key": "f1d57ac5",
+   "text": "My grandpa often tells me stories about animals.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f1d57ac5.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ ˈɔfᵊn tˈɛlz mˌi stˈɔɹiz əbˈWt ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We sing English songs on the bus every Friday.",
+   "key": "fa891932",
+   "text": "We sing English songs on the bus every Friday.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fa891932.opus",
+   "ps": "wˌi sˈɪŋ ˈɪŋɡlɪʃ sˈɔŋz ˌɔn ðə bˈʌs ˈɛvəɹi fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father tells jokes to make us laugh.",
+   "key": "1fb9f8a7",
+   "text": "My father tells jokes to make us laugh.",
+   "file": "audio/s/jn-7-lixia-mid-2026/1fb9f8a7.opus",
+   "ps": "mˌI fˈɑðəɹ tˈɛlz ʤˈOks tə mˌAk ˌʌs lˈæf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We took many photos on our trip to Beijing.",
+   "key": "72681e59",
+   "text": "We took many photos on our trip to Beijing.",
+   "file": "audio/s/jn-7-lixia-mid-2026/72681e59.opus",
+   "ps": "wˌi tˈʊk mˈɛni fˈOTOz ˌɔn ˌWəɹ tɹˈɪp tə bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother keeps his books on the desk.",
+   "key": "7baec068",
+   "text": "My brother keeps his books on the desk.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7baec068.opus",
+   "ps": "mˌI bɹˈʌðəɹ kˈips hɪz bˈʊks ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mom reads to me in her free time.",
+   "key": "aace6bc3",
+   "text": "My mom reads to me in her free time.",
+   "file": "audio/s/jn-7-lixia-mid-2026/aace6bc3.opus",
+   "ps": "mˌI mˈɑm ɹˈidz tə mˌi ɪn hɜɹ fɹˈi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can read my new storybook this weekend.",
+   "key": "98cc0bdf",
+   "text": "You can read my new storybook this weekend.",
+   "file": "audio/s/jn-7-lixia-mid-2026/98cc0bdf.opus",
+   "ps": "jˌu kæn ɹˈid mI nˈu stˈɔɹibˌʊk ðɪs wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The book is old, but its stories are interesting.",
+   "key": "233b80d8",
+   "text": "The book is old, but its stories are interesting.",
+   "file": "audio/s/jn-7-lixia-mid-2026/233b80d8.opus",
+   "ps": "ðə bˈʊk ɪz ˈOld , bˌʌt ɪts stˈɔɹiz ɑɹ ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The library in our school opens at eight o'clock.",
+   "key": "ac0d4d01",
+   "text": "The library in our school opens at eight o'clock.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ac0d4d01.opus",
+   "ps": "ðə lˈIbɹˌɛɹi ɪn ˌWəɹ skˈul ˈOpᵊnz æt ˈAt əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We saw many monkeys at the zoo last Sunday.",
+   "key": "690372cd",
+   "text": "We saw many monkeys at the zoo last Sunday.",
+   "file": "audio/s/jn-7-lixia-mid-2026/690372cd.opus",
+   "ps": "wˌi sˈɔ mˈɛni mˈʌŋkiz æt ðə zˈu lˈæst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a small shop next to my school.",
+   "key": "bae863f5",
+   "text": "There is a small shop next to my school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/bae863f5.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl ʃˈɑp nˈɛkst tə mI skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandparents often walk in the park after dinner.",
+   "key": "c13f4103",
+   "text": "My grandparents often walk in the park after dinner.",
+   "file": "audio/s/jn-7-lixia-mid-2026/c13f4103.opus",
+   "ps": "mˌI ɡɹˈændpˌɛɹənts ˈɔfᵊn wˈɔk ɪn ðə pˈɑɹk ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a big tree behind the school library.",
+   "key": "5fe0d322",
+   "text": "There is a big tree behind the school library.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5fe0d322.opus",
+   "ps": "ðˌɛɹ ɪz ɐ bˈɪɡ tɹˈi bəhˈInd ðə skˈul lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The storybook on the desk is my sister's.",
+   "key": "b93a3e45",
+   "text": "The storybook on the desk is my sister's.",
+   "file": "audio/s/jn-7-lixia-mid-2026/b93a3e45.opus",
+   "ps": "ðə stˈɔɹibˌʊk ˌɔn ðə dˈɛsk ɪz mI sˈɪstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We read in the library for three hours yesterday.",
+   "key": "e58e0198",
+   "text": "We read in the library for three hours yesterday.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e58e0198.opus",
+   "ps": "wˌi ɹˈɛd ɪn ðə lˈIbɹˌɛɹi fɔɹ θɹˈi ˈWəɹz jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have our reading class at ten every Monday.",
+   "key": "792907fa",
+   "text": "We have our reading class at ten every Monday.",
+   "file": "audio/s/jn-7-lixia-mid-2026/792907fa.opus",
+   "ps": "wˌi hæv ˌWəɹ ɹˈidɪŋ klˈæs æt tˈɛn ˈɛvəɹi mˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I feel tired after a long day at school.",
+   "key": "e7df91ac",
+   "text": "I feel tired after a long day at school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/e7df91ac.opus",
+   "ps": "ˌI fˈil tˈIəɹd ˈæftəɹ ɐ lˈɔŋ dˈA æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was happy to get a new storybook.",
+   "key": "51a448fc",
+   "text": "She was happy to get a new storybook.",
+   "file": "audio/s/jn-7-lixia-mid-2026/51a448fc.opus",
+   "ps": "ʃˌi wʌz hˈæpi tə ɡɛt ɐ nˈu stˈɔɹibˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often read in the library when I am free.",
+   "key": "4a6e6104",
+   "text": "I often read in the library when I am free.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4a6e6104.opus",
+   "ps": "ˌI ˈɔfᵊn ɹˈid ɪn ðə lˈIbɹˌɛɹi wˌɛn ˌI ɐm fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is too hot to play outside today.",
+   "key": "212fc474",
+   "text": "It is too hot to play outside today.",
+   "file": "audio/s/jn-7-lixia-mid-2026/212fc474.opus",
+   "ps": "ˌɪt ɪz tˈu hˈɑt tə plˈA ˌWtsˈId tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often share good books with my friends.",
+   "key": "77084775",
+   "text": "I often share good books with my friends.",
+   "file": "audio/s/jn-7-lixia-mid-2026/77084775.opus",
+   "ps": "ˌI ˈɔfᵊn ʃˈɛɹ ɡˈʊd bˈʊks wɪð mI fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some of my classmates keep cats as pets.",
+   "key": "3e0a50bc",
+   "text": "Some of my classmates keep cats as pets.",
+   "file": "audio/s/jn-7-lixia-mid-2026/3e0a50bc.opus",
+   "ps": "sˌʌm ʌv mI klˈæsmˌAts kˈip kˈæts æz pˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "English and science are my favorite subjects at school.",
+   "key": "6f68ba98",
+   "text": "English and science are my favorite subjects at school.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6f68ba98.opus",
+   "ps": "ˈɪŋɡlɪʃ ænd sˈIəns ɑɹ mI fˈAvəɹət sˈʌbʤɛkts æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Basketball and swimming are my favorite sports.",
+   "key": "ac62672f",
+   "text": "Basketball and swimming are my favorite sports.",
+   "file": "audio/s/jn-7-lixia-mid-2026/ac62672f.opus",
+   "ps": "bˈæskətbˌɔl ænd swˈɪmɪŋ ɑɹ mI fˈAvəɹət spˈɔɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't forget to bring your library card tomorrow.",
+   "key": "6daac12e",
+   "text": "Don't forget to bring your library card tomorrow.",
+   "file": "audio/s/jn-7-lixia-mid-2026/6daac12e.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə bɹˈɪŋ jʊɹ lˈIbɹˌɛɹi kˈɑɹd təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We start reading together at eight every evening.",
+   "key": "5f10b238",
+   "text": "We start reading together at eight every evening.",
+   "file": "audio/s/jn-7-lixia-mid-2026/5f10b238.opus",
+   "ps": "wˌi stˈɑɹt ɹˈidɪŋ təɡˈɛðəɹ æt ˈAt ˈɛvəɹi ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please stop talking when you are in the library.",
+   "key": "84195263",
+   "text": "Please stop talking when you are in the library.",
+   "file": "audio/s/jn-7-lixia-mid-2026/84195263.opus",
+   "ps": "plˈiz stˈɑp tˈɔkɪŋ wˌɛn ju ɑɹ ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Good books can help us learn about the world.",
+   "key": "0a557ac5",
+   "text": "Good books can help us learn about the world.",
+   "file": "audio/s/jn-7-lixia-mid-2026/0a557ac5.opus",
+   "ps": "ɡˈʊd bˈʊks kæn hˈɛlp ˌʌs lˈɜɹn əbˈWt ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like this book because its pictures are beautiful.",
+   "key": "76a2befc",
+   "text": "I like this book because its pictures are beautiful.",
+   "file": "audio/s/jn-7-lixia-mid-2026/76a2befc.opus",
+   "ps": "ˌI lˈIk ðɪs bˈʊk bəkˈʌz ɪts pˈɪkʧəɹz ɑɹ bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can read at home or in the library.",
+   "key": "2051495c",
+   "text": "You can read at home or in the library.",
+   "file": "audio/s/jn-7-lixia-mid-2026/2051495c.opus",
+   "ps": "jˌu kæn ɹˈid æt hˈOm ɔɹ ɪn ðə lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The book is long, but I finished it in two days.",
+   "key": "93d971b0",
+   "text": "The book is long, but I finished it in two days.",
+   "file": "audio/s/jn-7-lixia-mid-2026/93d971b0.opus",
+   "ps": "ðə bˈʊk ɪz lˈɔŋ , bˌʌt ˌI fˈɪnəʃt ɪt ɪn tˈu dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was raining, so we stayed at home and read.",
+   "key": "61ef362a",
+   "text": "It was raining, so we stayed at home and read.",
+   "file": "audio/s/jn-7-lixia-mid-2026/61ef362a.opus",
+   "ps": "ˌɪt wʌz ɹˈAnɪŋ , sˌO wi stˈAd æt hˈOm ænd ɹˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What color is the cap?",
+   "key": "43a26518",
+   "text": "What color is the cap?",
+   "file": "audio/s/jn-7-lixia-mid-2026/43a26518.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðə kˈæp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What color is your cap?",
+   "key": "ee0a2198",
+   "text": "What color is your cap?",
+   "file": "audio/s/jn-7-lixia-mid-2026/ee0a2198.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz jʊɹ kˈæp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the color of the cap?",
+   "key": "48fddcfe",
+   "text": "What's the color of the cap?",
+   "file": "audio/s/jn-7-lixia-mid-2026/48fddcfe.opus",
+   "ps": "wˌʌts ðə kˈʌləɹ ʌv ðə kˈæp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She likes to play the piano.",
+   "key": "fc73d470",
+   "text": "She likes to play the piano.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fc73d470.opus",
+   "ps": "ʃˌi lˈIks tə plˈA ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She likes playing the piano.",
+   "key": "fd44b25d",
+   "text": "She likes playing the piano.",
+   "file": "audio/s/jn-7-lixia-mid-2026/fd44b25d.opus",
+   "ps": "ʃˌi lˈIks plˈAɪŋ ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "My sister likes to play the piano.",
+   "key": "f307961c",
+   "text": "My sister likes to play the piano.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f307961c.opus",
+   "ps": "mˌI sˈɪstəɹ lˈIks tə plˈA ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many sheep are there on the farm?",
+   "key": "46c3c1ce",
+   "text": "How many sheep are there on the farm?",
+   "file": "audio/s/jn-7-lixia-mid-2026/46c3c1ce.opus",
+   "ps": "hˌW mˈɛni ʃˈip ɑɹ ðɛɹ ˌɔn ðə fˈɑɹm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many sheep are there?",
+   "key": "edad04a8",
+   "text": "How many sheep are there?",
+   "file": "audio/s/jn-7-lixia-mid-2026/edad04a8.opus",
+   "ps": "hˌW mˈɛni ʃˈip ɑɹ ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many sheep are there in the picture?",
+   "key": "bc686f84",
+   "text": "How many sheep are there in the picture?",
+   "file": "audio/s/jn-7-lixia-mid-2026/bc686f84.opus",
+   "ps": "hˌW mˈɛni ʃˈip ɑɹ ðɛɹ ɪn ðə pˈɪkʧəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are these ping-pong bats yours?",
+   "key": "7ecb1c8e",
+   "text": "Are these ping-pong bats yours?",
+   "file": "audio/s/jn-7-lixia-mid-2026/7ecb1c8e.opus",
+   "ps": "ˌɑɹ ðiz pˈɪŋpˌɔŋ bˈæts jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are these your ping-pong bats?",
+   "key": "587bee99",
+   "text": "Are these your ping-pong bats?",
+   "file": "audio/s/jn-7-lixia-mid-2026/587bee99.opus",
+   "ps": "ˌɑɹ ðiz jʊɹ pˈɪŋpˌɔŋ bˈæts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are they your ping-pong bats?",
+   "key": "da915f9c",
+   "text": "Are they your ping-pong bats?",
+   "file": "audio/s/jn-7-lixia-mid-2026/da915f9c.opus",
+   "ps": "ˌɑɹ ðA jʊɹ pˈɪŋpˌɔŋ bˈæts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It is between the library and the sports field.",
+   "key": "f815d0c9",
+   "text": "It is between the library and the sports field.",
+   "file": "audio/s/jn-7-lixia-mid-2026/f815d0c9.opus",
+   "ps": "ˌɪt ɪz bətwˈin ðə lˈIbɹˌɛɹi ænd ðə spˈɔɹts fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The teaching building is between the library and the sports field.",
+   "key": "d1da8aba",
+   "text": "The teaching building is between the library and the sports field.",
+   "file": "audio/s/jn-7-lixia-mid-2026/d1da8aba.opus",
+   "ps": "ðə tˈiʧɪŋ bˈɪldɪŋ ɪz bətwˈin ðə lˈIbɹˌɛɹi ænd ðə spˈɔɹts fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It is between the library and the playground.",
+   "key": "7d55f1a7",
+   "text": "It is between the library and the playground.",
+   "file": "audio/s/jn-7-lixia-mid-2026/7d55f1a7.opus",
+   "ps": "ˌɪt ɪz bətwˈin ðə lˈIbɹˌɛɹi ænd ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It is between the library and the stadium.",
+   "key": "4cbfed45",
+   "text": "It is between the library and the stadium.",
+   "file": "audio/s/jn-7-lixia-mid-2026/4cbfed45.opus",
+   "ps": "ˌɪt ɪz bətwˈin ðə lˈIbɹˌɛɹi ænd ðə stˈAdiəm ."
+  }
+ ]
+}
