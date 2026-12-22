@@ -1,0 +1,153 @@
+{
+ "id": "R-082",
+ "unknown": [
+  "Eric=ˈɛɹɪk",
+  "le=lə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "tuna",
+   "pos": "",
+   "key": "tuna",
+   "text": "tuna.",
+   "ps": "tˈunə .",
+   "file": "audio/w/tuna.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regard ... as ...",
+   "pos": "",
+   "key": "regard-as~f297a0f2",
+   "text": "regard something as something.",
+   "ps": "ɹəɡˈɑɹd sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/regard-as~f297a0f2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "certain",
+   "pos": "",
+   "key": "certain",
+   "text": "certain.",
+   "ps": "sˈɜɹtᵊn .",
+   "file": "audio/w/certain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "such ... that ...",
+   "pos": "phr.",
+   "key": "such-that~d8dac34f",
+   "text": "such something that something.",
+   "ps": "sˈʌʧ sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/such-that~d8dac34f.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, she spent 30 minutes drawing \"ceng\" and posted it on Xiaohongshu.",
+   "key": "5ab01d2b",
+   "text": "One day, she spent 30 minutes drawing \"ceng\" and posted it on Xiaohongshu.",
+   "file": "audio/s/R-082/5ab01d2b.opus",
+   "ps": "wˈʌn dˈA , ʃi spˈɛnt θˈɜɹTi mˈɪnəts dɹˈɔɪŋ “ tsˈəŋ ” ænd pˈOstᵻd ɪt ˌɔn ʃjˌWhˌʊŋʃˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
+   "key": "5f4a8e51",
+   "text": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
+   "file": "audio/s/R-082/5f4a8e51.opus",
+   "ps": "pɹəfˈɛsəɹ ʃjˈW fˈɑŋ fɹʌm bˌAʤˈɪŋ nˈɔɹmᵊl jˌunəvˈɜɹsəTi ʃˈɛɹz ɡulˈɑjiəɹz əpˈɪnjᵊn ˌɔn ðə nˈu jˈus ʌv ˌIsˌiˈAʧ tɹˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Helen has a lot of hobbies, such as drawing, singing and so on.",
+   "key": "b2033d22",
+   "text": "Helen has a lot of hobbies, such as drawing, singing and so on.",
+   "file": "audio/s/R-082/b2033d22.opus",
+   "ps": "hˈɛlən hæz ɐ lˈɑt ʌv hˈɑbiz , sˈʌʧ æz dɹˈɔɪŋ , sˈɪŋɪŋ ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The birds flew away before I could take a photo.",
+   "key": "f6420d9b",
+   "text": "The birds flew away before I could take a photo.",
+   "file": "audio/s/R-082/f6420d9b.opus",
+   "ps": "ðə bˈɜɹdz flˈu əwˈA bəfˈɔɹ ˌI kʊd tˈAk ɐ fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This requires you to use the simplest and clearest language possible, just like helping a kid grasp the idea.",
+   "key": "0380b0c9",
+   "text": "This requires you to use the simplest and clearest language possible, just like helping a kid grasp the idea.",
+   "file": "audio/s/R-082/0380b0c9.opus",
+   "ps": "ðˌɪs ɹəkwˈIəɹz ju tə jˈuz ðə sˈɪmpləst ænd klˈɪɹɪst lˈæŋɡwɪʤ pˈɑsəbᵊl , ʤˈʌst lˈIk hˈɛlpɪŋ ɐ kˈɪd ɡɹˈæsp ði Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dandelions are very common plants.",
+   "key": "21aca239",
+   "text": "Dandelions are very common plants.",
+   "file": "audio/s/R-082/21aca239.opus",
+   "ps": "dˈændəlˌIənz ɑɹ vˈɛɹi kˈɑmən plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For the first time, he saw his life differently:",
+   "key": "6157e2f6",
+   "text": "For the first time, he saw his life differently.",
+   "file": "audio/s/R-082/6157e2f6.opus",
+   "ps": "fˌɔɹ ðə fˈɜɹst tˈIm , hi sˈɔ hɪz lˈIf dˈɪfəɹəntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I didn't know how to take good photos.",
+   "key": "7463ce11",
+   "text": "I didn't know how to take good photos.",
+   "file": "audio/s/R-082/7463ce11.opus",
+   "ps": "ˌI dˈɪdᵊnt nˈO hˌW tə tˈAk ɡˈʊd fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Welcome!",
+   "key": "13cb3336",
+   "text": "Welcome!",
+   "file": "audio/s/R-082/13cb3336.opus",
+   "ps": "wˈɛlkəm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the first day of the class, we learned greetings such as “nǐ hǎo ma?”, “nǐ chī fàn le ma?” and “míng tiān jiàn!”, and many more.",
+   "key": "bd6e1bac",
+   "text": "On the first day of the class, we learned greetings such as “nǐ hǎo ma?”, “nǐ chī fàn le ma?” and “míng tiān jiàn!”, and many more.",
+   "file": "audio/s/R-082/bd6e1bac.opus",
+   "ps": "ˌɔn ðə fˈɜɹst dˈA ʌv ðə klˈæs , wi lˈɜɹnd ɡɹˈiTɪŋz sˈʌʧ æz “ nˈi hˈW mˈɑ ? ” , “ nˈi ʧˈɜɹ fˈɑn lə mˈɑ ? ” ænd “ mˈiŋ tjˈɛn ʤjˈɛn ! ” , ænd mˈɛni mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eric: We will eat zongzi and watch the boat races on TV.",
+   "key": "2b40cadf",
+   "text": "Eric: We will eat zongzi and watch the boat races on TV.",
+   "file": "audio/s/R-082/2b40cadf.opus",
+   "ps": "ˈɛɹɪk : wˌi wɪl ˈit dzˌʊŋdzˈə ænd wˈɑʧ ðə bˈOt ɹˈAsᵻz ˌɔn tˌivˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Supporting each other, they crossed the finishing line side by side.",
+   "key": "6f0430a7",
+   "text": "Supporting each other, they crossed the finishing line side by side.",
+   "file": "audio/s/R-082/6f0430a7.opus",
+   "ps": "səpˈɔɹTɪŋ ˈiʧ ˈʌðəɹ , ðA kɹˈɔst ðə fˈɪnɪʃɪŋ lˈIn sˈId bI sˈId ."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1527.05it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 18638.03it/s]
+R-082: 16 clips, 9 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 1 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 1 now pass
+  seed 8: 5 tried, 0 now pass
+LISTEN R-082: clips 16 first 9 other seed 4 left 1
+LEFT s 5f4a8e51 | Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains. | Professor Xiao Fang from Beijing Normal University shares Güliar's opinion on the new use of ICH trains. / Professor Xiao Fang from Beijing Normal University shares Goliath's opinion on the new use of ICH trains. | p ɹ ə f ɛ s ɚ ʃ j aʊ f ɑː ŋ f ɹ ʌ m b eɪ dʒ ɪ ŋ n oːɹ m əl j uː n ɪ v ɜː s ɪ ɾ i ʃ ɛ z ɡ ʊ l aɪ j ɚ z ɐ p ɪ n j ə n ɔ n ð ə n uː j uː s ʌ v aɪ s iː eɪ tʃ ʃ t ɹ eɪ n z | [('ɡulˈɑjiəɹz', 3, 'ɑ', 'aɪ', -5.3)] 0.075 []
