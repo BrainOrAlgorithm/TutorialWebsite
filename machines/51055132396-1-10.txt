@@ -1,0 +1,6 @@
+INTEL(R) XEON(R) PLATINUM 8573C
+  FAIL w/record.mp3: sha256 025a8c827d082715fe2b29b0f4cd6c0a246505ddbf79a46aaf3e7d351a6002e3 expected ca676c3b633616dbe4563877b2076aea4f8b0144489b7d81f338cc9a09ecb840
+  FAIL w/record_n.mp3: sha256 c9ecbe05f8fb5f51fbd822f8e44323481a31e9346f6c8e6961a92c7362280d20 expected None
+  FAIL w/record_v.mp3: sha256 None expected 4db837ef90c4569a6351b25bd73a72700411492175ee5a4badcb3de6706a8bea
+SELFTEST FAILED — do not generate audio for the site on this machine (README §7)
+CHECK same 81/81, different or extra: 0 []
