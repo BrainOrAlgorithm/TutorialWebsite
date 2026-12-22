@@ -1,0 +1,9 @@
+jn-8-eng-b-jiaxuan-fin-mock2-2026: 252 clips, 248 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN jn-8-eng-b-jiaxuan-fin-mock2-2026: clips 252 first 248 other seed 0 left 4
+LEFT s 2266e10a | I'm planning to visit the filming locations soon to experience the cultural heritage first-hand," Liu said. | I'm planning to visit the filming locations, soon to experience the cultural heritage firsthand," Leo said. / I'm planning to visit the filming locations, soon to experience the cultural heritage firsthand," Leo said. | 0.026 []
+LEFT s f7237b48 | One such location is the Xiaoxitian Temple where tourists go to the rather beautiful Daxiong Hall, a 100-square-meter building with an amazing 400-year-old sculptures. | One such location is the Xiaoshitian Temple, where tourists go to the rather beautiful Daxiang Hall, a 100-square-meter building with an amazing 400-year-old sculptures. / One such location is the Xiaoshitian Temple, where tourists go to the rather beautiful Daxiong Hall, a 100 square meter building with an amazing 400 year old sculptures. | 0.015 []
+LEFT s d092a3bb | The boy's situation worried Cory. | The boy's situation worried Kari. / The boys' situation worried Kari. | 0.043 []
+LEFT s ecbab97c | The boy felt nervous about talking to the policemen. | The boy felt nervous about talking to the policeman. / The boy felt nervous about talking to the policeman. | 0.029 []
