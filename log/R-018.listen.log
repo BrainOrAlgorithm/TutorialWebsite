@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2194.06it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 38299.20it/s]
+R-018: 16 clips, 9 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-018: clips 16 first 9 other seed 3 left 3
+LEFT w check-in | check in. | Next word. Check in. / Next word. Check in. | tʃ a k i n | [('ʧˈɛk', 1, 'ɛ', 'a', -5.6)] 0.0 []
+LEFT s 407ef4b0 | Hi, I'm Li Hua. | Hi, I'm Li Hua. | h aɪ s aɪ m l iː x w ɑː | [('hˈI', 1, '+', 's', -0.3)] 0.0 []
+LEFT s b7a1d5d6 | Before this, most smart cars on the market had Level 2 (L2) driving assistance systems. | Before this, most smart cars on the market had level 2, L2, driving assistance systems. | b ᵻ f oːɹ ð ɪ s m oʊ s t s m ɑːɹ t k ɑːɹ z ɔ n ð ə m ɑːɹ k ɪ t h æ d l ɛ v əl d t uː ɛ l t uː d ɹ aɪ v ɪ ŋ ɐ s ɪ s t ə n t s ɪ s t ə m z | [('əsˈɪstᵊns', 7, 's', 'n', -6.1)] 0.0 []

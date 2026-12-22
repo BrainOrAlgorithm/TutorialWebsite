@@ -1,0 +1,150 @@
+{
+ "id": "R-018",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "check in",
+   "pos": "",
+   "key": "check-in",
+   "text": "check in.",
+   "ps": "ʧˈɛk ˈɪn .",
+   "file": "audio/w/check-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "athletics",
+   "pos": "n.",
+   "key": "athletics",
+   "text": "athletics.",
+   "ps": "æθlˈɛTɪks .",
+   "file": "audio/w/athletics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "petal",
+   "pos": "",
+   "key": "petal",
+   "text": "petal.",
+   "ps": "pˈɛtᵊl .",
+   "file": "audio/w/petal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "determine to do sth.",
+   "pos": "phr.",
+   "key": "determine-to-do-sth~5b42ee55",
+   "text": "determine to do something.",
+   "ps": "dətˈɜɹmən tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/determine-to-do-sth~5b42ee55.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hi, I'm Li Hua.",
+   "key": "407ef4b0",
+   "text": "Hi, I'm Li Hua.",
+   "file": "audio/s/R-018/407ef4b0.opus",
+   "ps": "hˈI , ˌIm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
+   "key": "b7a1d5d6",
+   "text": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
+   "file": "audio/s/R-018/b7a1d5d6.opus",
+   "ps": "bəfˈɔɹ ðˈɪs , mˈOst smˈɑɹt kˈɑɹz ˌɔn ðə mˈɑɹkət hæd lˈɛvᵊl tˈu ( ˈɛl tˈu ) dɹˈIvɪŋ əsˈɪstᵊns sˈɪstəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you skip this step, you'll end up jumping between topics without developing a deeper understanding of any of them.",
+   "key": "1f1bac5b",
+   "text": "If you skip this step, you'll end up jumping between topics without developing a deeper understanding of any of them.",
+   "file": "audio/s/R-018/1f1bac5b.opus",
+   "ps": "ˌɪf ju skˈɪp ðɪs stˈɛp , jul ˈɛnd ˌʌp ʤˈʌmpɪŋ bətwˈin tˈɑpɪks wɪðˈWt dəvˈɛləpɪŋ ɐ dˈipəɹ ˌʌndəɹstˈændɪŋ ʌv ˈɛni ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Responsibilities (职责):",
+   "key": "f609c616",
+   "text": "Responsibilities.",
+   "file": "audio/s/R-018/f609c616.opus",
+   "ps": "ɹəspˌɑnsəbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you help me put up the photo?",
+   "key": "66ed33cc",
+   "text": "Could you help me put up the photo?",
+   "file": "audio/s/R-018/66ed33cc.opus",
+   "ps": "kˌʊd ju hˈɛlp mˌi pˌʊt ˌʌp ðə fˈOTˌO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Changes Brought to Me by My P.E. Teacher",
+   "key": "f690e74e",
+   "text": "Changes Brought to Me by My P.E. Teacher.",
+   "file": "audio/s/R-018/f690e74e.opus",
+   "ps": "ʧˈAnʤᵻz bɹˈɔt tə mˌi bI mˌI pˌi ˈi tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now colleges should offer them P.E. classes and ask them to exercise at least three times a week.",
+   "key": "a3e1c669",
+   "text": "Now colleges should offer them P.E. classes and ask them to exercise at least three times a week.",
+   "file": "audio/s/R-018/a3e1c669.opus",
+   "ps": "nˈW kˈɑlɪʤᵻz ʃˌʊd ˈɔfəɹ ðˌɛm pˌi ˈi klˈæsᵻz ænd ˈæsk ðˌɛm tʊ ˈɛksəɹsˌIz æt lˈist θɹˈi tˈImz ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many visitors take photos in front of the art works.",
+   "key": "35b5e32e",
+   "text": "Many visitors take photos in front of the art works.",
+   "file": "audio/s/R-018/35b5e32e.opus",
+   "ps": "mˈɛni vˈɪzəTəɹz tˈAk fˈOTˌOz ɪn fɹˈʌnt ʌv ði ˈɑɹt wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can I put some photos on the table?",
+   "key": "6d0c9341",
+   "text": "Can I put some photos on the table?",
+   "file": "audio/s/R-018/6d0c9341.opus",
+   "ps": "kˌæn ˌI pˌʊt sˌʌm fˈOTˌOz ˌɔn ðə tˈAbᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Water",
+   "key": "d63556b0",
+   "text": "Water.",
+   "file": "audio/s/R-018/d63556b0.opus",
+   "ps": "wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is called the Tongcao Flowers Paper Art Workshop (通草花纸艺术工作坊).",
+   "key": "a7f0a81b",
+   "text": "It is called the Tongcao Flowers Paper Art Workshop.",
+   "file": "audio/s/R-018/a7f0a81b.opus",
+   "ps": "ˌɪt ɪz kˈɔld ðə tˌʊŋtsˈW flˈWəɹz pˈApəɹ ˈɑɹt wˈɜɹkʃˌɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Plastic production has been rising since the end of World War II.",
+   "key": "f6d298cd",
+   "text": "Plastic production has been rising since the end of World War two.",
+   "file": "audio/s/R-018/f6d298cd.opus",
+   "ps": "plˈæstɪk pɹədˈʌkʃən hæz bɪn ɹˈIzɪŋ sˈɪns ði ˈɛnd ʌv wˈɜɹld wˈɔɹ tˈu ."
+  }
+ ]
+}
