@@ -871,7 +871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A shark isn't interested in going after food that hits back, so it will probably swim away.",
-          "zh": "鲨鱼对会还击的食物不感兴趣，所以它很可能会游走。",
+          "zh": "鲨鱼对追逐会还击的食物不感兴趣，所以它很可能会游走。",
           "words": [
             {
               "w": "be interested in",
@@ -1153,7 +1153,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Don't pick up a telephone.",
-          "zh": "不要接电话。",
+          "zh": "不要拿起电话。",
           "words": [
             {
               "w": "pick up",
@@ -3026,7 +3026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Freddy now lives with the people who helped save her life.",
-          "zh": "Freddy 现在和救了她性命的人们生活在一起。",
+          "zh": "Freddy 现在和帮忙救了她性命的人们生活在一起。",
           "words": [
             {
               "w": "save one's life",
@@ -3364,7 +3364,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|However, they can enjoy music while taking road trips.]]",
-          "zh": "然而，他们在公路旅行时依然可以欣赏音乐。",
+          "zh": "然而，他们可以在公路旅行时欣赏音乐。",
           "words": [
             {
               "w": "however",
@@ -3440,7 +3440,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Signs often tell drivers the right speed.",
-          "zh": "路标通常会告诉司机合适的速度。",
+          "zh": "路标常常会告诉司机合适的速度。",
           "words": [
             {
               "w": "sign",
@@ -4693,7 +4693,7 @@ window.JINAN_PAPERS.push({
               "leave sb alone 把某人独自留下"
             ]
           },
-          "stemZh": "第 53 空：Li 的爸爸______回家照顾她，把 Li 的妈妈一个人留在了福建。",
+          "stemZh": "第 53 空：Li 的爸爸______回家照顾奶奶，把 Li 的妈妈一个人留在了福建。",
           "optionsZh": {
             "A": "清楚地",
             "B": "提前；早",
@@ -5249,7 +5249,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Most of the students finished all the questions without much effort until they all read the last one.",
-          "zh": "大多数学生都没费多大力气就顺利答完了前面所有的题，直到他们都读到最后一道题。",
+          "zh": "大多数学生都没费多大力气就答完了前面所有的题，直到他们都读到最后一道题。",
           "words": [
             {
               "w": "finish",
@@ -5305,7 +5305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They had all seen the cleaning woman many [[68|times]] during each day at school, [[69|but]] no one knew her name.",
-          "zh": "他们每天在学校里都见过那位清洁工很多次，但没有一个人知道她的名字。",
+          "zh": "他们每个人每天在学校里都见过那位清洁工很多次，但没有一个人知道她的名字。",
           "words": [
             {
               "w": "time",
@@ -5493,7 +5493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And they will never forget [[75|the]] lesson that their teacher gave them.",
-          "zh": "他们永远不会忘记老师给他们上的这一课。",
+          "zh": "而且他们永远不会忘记老师给他们上的这一课。",
           "words": [
             {
               "w": "forget",
@@ -5527,7 +5527,8 @@ window.JINAN_PAPERS.push({
               "last name 姓",
               "clean v. 打扫"
             ]
-          }
+          },
+          "stemZh": "第 66 空：这道题是：“打扫学校的那位女士叫什么______ (one) 名字？”"
         },
         {
           "id": "67",
@@ -5547,7 +5548,8 @@ window.JINAN_PAPERS.push({
               "some kind of 某种",
               "joke n. 玩笑"
             ]
-          }
+          },
+          "stemZh": "第 67 空：所有学生都______ (think) 那是某种玩笑。"
         },
         {
           "id": "68",
@@ -5567,7 +5569,8 @@ window.JINAN_PAPERS.push({
               "cleaning woman 女清洁工",
               "during prep. 在……期间"
             ]
-          }
+          },
+          "stemZh": "第 68 空：他们每个人每天在学校里都见过那位清洁工很多______ (time)，……"
         },
         {
           "id": "69",
@@ -5587,7 +5590,8 @@ window.JINAN_PAPERS.push({
               "but conj. 但是",
               "no one 没有人"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他们每个人每天在学校里都见过那位清洁工很多次，______没有一个人知道她的名字。"
         },
         {
           "id": "70",
@@ -5607,7 +5611,8 @@ window.JINAN_PAPERS.push({
               "count toward 计入",
               "result n. 成绩；结果"
             ]
-          }
+          },
+          "stemZh": "第 70 空：就在快下课时，一个学生______ (quiet) 问，最后一题是否会计入测验成绩。"
         },
         {
           "id": "71",
@@ -5626,7 +5631,8 @@ window.JINAN_PAPERS.push({
               "in our lives 在我们的生活中",
               "go on 继续（说）"
             ]
-          }
+          },
+          "stemZh": "第 71 空：“______我们的生活中，你每天都会遇到很多人，他们都很重要，……”"
         },
         {
           "id": "72",
@@ -5645,7 +5651,8 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到",
               "importance n. 重要性"
             ]
-          }
+          },
+          "stemZh": "第 72 空：所有学生都意识到了它的______ (important)。"
         },
         {
           "id": "73",
@@ -5665,7 +5672,8 @@ window.JINAN_PAPERS.push({
               "find out 查明；弄清楚",
               "following adj. 接下来的"
             ]
-          }
+          },
+          "stemZh": "第 73 空：在接下来的几天里，每个学生都设法______ (find) 那位清洁工的名字。"
         },
         {
           "id": "74",
@@ -5684,7 +5692,8 @@ window.JINAN_PAPERS.push({
               "introduce oneself to sb. 向某人介绍自己",
               "themselves pron. 他们自己"
             ]
-          }
+          },
+          "stemZh": "第 74 空：每个人都认真地向这位清洁工做了______ (they) 介绍。"
         },
         {
           "id": "75",
@@ -5703,7 +5712,8 @@ window.JINAN_PAPERS.push({
               "lesson n. 课；教训",
               "forget v. 忘记"
             ]
-          }
+          },
+          "stemZh": "第 75 空：而且他们永远不会忘记老师给他们上的______课。"
         }
       ],
       "handout": {
@@ -6361,7 +6371,7 @@ window.JINAN_PAPERS.push({
             "zh": "为什么不做某事呢？（提建议）",
             "note": "= Why don't you do sth.?",
             "inEssay": "why not play basketball with your friends again?",
-            "inEssayZh": "为什么不再和朋友们一起打打篮球呢？"
+            "inEssayZh": "为什么不和朋友们再一起打打篮球呢？"
           },
           {
             "w": "used to do sth.",
@@ -6369,7 +6379,7 @@ window.JINAN_PAPERS.push({
             "zh": "过去常常做某事（现在不再）",
             "note": "区分 be used to doing sth. 习惯于做某事",
             "inEssay": "You used to love it",
-            "inEssayZh": "你以前那么喜欢它"
+            "inEssayZh": "你以前很喜欢它"
           },
           {
             "w": "make sb. + adj.",
@@ -6432,13 +6442,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "First, why not play basketball with your friends again?",
-            "zh": "第一，为什么不再和朋友们一起打打篮球呢？",
+            "zh": "第一，为什么不和朋友们再一起打打篮球呢？",
             "pattern": "Why not do sth.?",
             "note": "比 You should … 更委婉，适合朋友之间提建议。迁移：Why not join the school art club?"
           },
           {
             "en": "You used to love it, and it may make you happy again.",
-            "zh": "你以前那么喜欢篮球，它也许能让你重新快乐起来。",
+            "zh": "你以前很喜欢篮球，它也许能让你重新快乐起来。",
             "pattern": "sb. used to do …, and sth. may make sb. + adj.",
             "note": "used to do 写“过去如此、现在不再”，最适合写变化。迁移：I used to be shy, but now I enjoy speaking in class."
           },
@@ -6569,7 +6579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "First, why not play basketball with your friends again?",
-          "zh": "第一，为什么不再和朋友们一起打打篮球呢？",
+          "zh": "第一，为什么不和朋友们再一起打打篮球呢？",
           "words": [
             {
               "w": "why not do sth.",
@@ -6581,7 +6591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You used to love it, and it may make you happy again.",
-          "zh": "你以前那么喜欢篮球，它也许能让你重新快乐起来。",
+          "zh": "你以前很喜欢篮球，它也许能让你重新快乐起来。",
           "words": [
             {
               "w": "used to do sth.",

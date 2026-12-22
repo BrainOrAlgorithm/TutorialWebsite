@@ -6951,7 +6951,59 @@ window.JINAN_PAPERS.push({
               "English teacher 英语老师"
             ]
           },
-          "stemZh": "A: Sarah 长大后想做什么？\nB: ______。"
+          "stemZh": "A: Sarah 长大后想做什么？\nB: ______。",
+          "sit": {
+            "en": "She wants to be an English teacher.",
+            "zh": "她想当一名英语老师。",
+            "see": "图里有一位女老师站在黑板前，手指着黑板上的 A B C。",
+            "ask": "A 问 What does Sarah want to be when she grows up?（Sarah 长大后想做什么？）问的是职业，所以 B 要说想当什么。\n图里的老师在教 A B C，教的是英语，所以写“英语老师”。\nA 用的是 does … want，是一般现在时（说现在或平时的情况），所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Sarah，不用再说一遍名字。"
+              ],
+              [
+                "wants to be",
+                "想当",
+                "want to be 是“想当”，后面接职业。主语 She 只有一个人，所以 want 后面要加 s，写成 wants。to 后面用原形 be。"
+              ],
+              [
+                "an English teacher",
+                "一名英语老师",
+                "English 是“英语”，第一个字母要大写。teacher 是“老师”。说“一名”，前面要加 a 或 an，English 开头读元音，所以用 an。"
+              ]
+            ],
+            "also": [
+              [
+                "She wants to be a teacher.",
+                "只说“老师”。teacher 开头读的不是元音，所以前面用 a"
+              ],
+              [
+                "She wants to become an English teacher.",
+                "become 是“成为”，代替 be"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 want 加 s，写成 She want to be；把 an 写成 a，写成 a English teacher。",
+            "k": "说长大想当什么：主语 + want / wants to be + a / an + 职业",
+            "w": [
+              [
+                "want to be",
+                "phr.",
+                "想当；想成为"
+              ],
+              [
+                "teacher",
+                "n.",
+                "老师"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6990,7 +7042,49 @@ window.JINAN_PAPERS.push({
               "hurt v. 使受伤"
             ]
           },
-          "stemZh": "A: 看，______？\nB: 他踢足球时伤了腿。"
+          "stemZh": "A: 看，______？\nB: 他踢足球时伤了腿。",
+          "sit": {
+            "en": "what happened to Henry?",
+            "zh": "Henry 怎么了？",
+            "see": "图里有一个男孩拄着双拐，一条腿上缠着厚厚的绷带，样子很难过。旁边写着他的名字 Henry（亨利）。",
+            "ask": "B 回答 He hurt his leg while playing football（他踢足球时伤了腿），说的是出了什么事，所以 A 问的是“怎么了”。\n图里写着名字 Henry，B 说的 He（他）就是 Henry，所以 A 问的是“Henry 怎么了”。\nHe 后面的 hurt（伤了）没有加 s，说明它是过去式（说已经发生的事），所以 A 也用过去式。",
+            "parts": [
+              [
+                "what happened",
+                "怎么了",
+                "what 是“什么”，happen 是“发生”。事情已经发生了，所以用过去式 happened。合起来是“发生了什么事”，也就是“怎么了”。what 在这里是主语，后面直接接 happened，不用加 did。"
+              ],
+              [
+                "to Henry",
+                "Henry",
+                "说事情发生在谁身上，用 happen to + 人，to 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "what's wrong with Henry?",
+                "wrong 是“不对劲的”，后面用 with，不用 to"
+              ],
+              [
+                "what's the matter with Henry?",
+                "matter 是“麻烦事”，前面要加 the，后面用 with"
+              ]
+            ],
+            "e": "不要写成 what did Henry happen? happen（发生）的主语是事情，不是人，人要放在 to 后面。空格前面已经有 Look 和逗号，所以 what 的第一个字母不用大写。",
+            "k": "问某人出了什么事：What happened to + 人?",
+            "w": [
+              [
+                "happen",
+                "v.",
+                "发生"
+              ],
+              [
+                "hurt",
+                "v.",
+                "使受伤（过去式也是 hurt）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7027,7 +7121,49 @@ window.JINAN_PAPERS.push({
               "last weekend 上周末"
             ]
           },
-          "stemZh": "A: 他们上周末做了什么？\nB: ______。"
+          "stemZh": "A: 他们上周末做了什么？\nB: ______。",
+          "sit": {
+            "en": "They had a picnic.",
+            "zh": "他们野餐了。",
+            "see": "图里有几个人在树旁的草地上，围着一块铺开的布，那里有篮子、瓶子和吃的，旁边还有一个球。",
+            "ask": "A 问 What did they do last weekend?（他们上周末做了什么？）B 要说他们做的事，看图可以知道是野餐。\nA 用了 did，又说 last weekend（上周末），是已经发生的事，所以 B 的动词要用过去式（说过去的事用的形式）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "A 问的是 they（他们），回答时还用 They，放在句子开头，第一个字母大写。"
+              ],
+              [
+                "had a picnic",
+                "野餐了",
+                "have a picnic 是固定搭配，意思是“野餐”。这是上周末的事，所以 have 要变成过去式 had。picnic 前面的 a 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "They went for a picnic.",
+                "go for a picnic 是“去野餐”，go 的过去式是 went"
+              ],
+              [
+                "They had a picnic in the park.",
+                "多说了地点 in the park（在公园里）"
+              ]
+            ],
+            "e": "不要写成 They have a picnic。这是上周末的事，要用过去式 had。也不要写成 They did a picnic。“野餐”用的动词是 have，不是 do。",
+            "k": "回答过去做了什么：主语 + 动词过去式",
+            "w": [
+              [
+                "have a picnic",
+                "phr.",
+                "野餐（过去式 had a picnic）"
+              ],
+              [
+                "weekend",
+                "n.",
+                "周末"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7056,7 +7192,59 @@ window.JINAN_PAPERS.push({
               "relaxed adj. 放松的"
             ]
           },
-          "stemZh": "A: ______？\nB: 每天。她认为音乐让她感到放松。"
+          "stemZh": "A: ______？\nB: 每天。她认为音乐让她感到放松。",
+          "sit": {
+            "en": "How often does she play the piano?",
+            "zh": "她多久弹一次钢琴？",
+            "see": "图里有一个女孩坐在钢琴前弹钢琴，旁边画着音符。",
+            "ask": "B 回答 Every day（每天），说的是多久做一次，所以 A 用 How often（多久一次）开头。\n看图可以知道，问的是弹钢琴这件事。B 说的 She（她）就是图里的女孩。\nB 用的是 thinks（认为），是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "often 是“经常”，How often 合起来问“多久一次”。Every day（每天）说的就是多久一次，所以用 How often 来问。"
+              ],
+              [
+                "does she",
+                "她",
+                "she（她）指图里的女孩。她只有一个人，所以一般现在时变成问句，在 she 前面加 does，不加 do。"
+              ],
+              [
+                "play the piano",
+                "弹一次钢琴",
+                "play 后面接乐器，是“弹、拉”，乐器前面要加 the。前面有了 does，play 就用原形。“一次”的意思在 How often 里，英文不用另外写。"
+              ]
+            ],
+            "also": [
+              [
+                "How often does the girl play the piano?",
+                "不用 she，写 the girl（这个女孩）"
+              ],
+              [
+                "How often does she practice playing the piano?",
+                "practice 是“练习”，后面的动词要写成 -ing 形式"
+              ]
+            ],
+            "e": "不要写成 How often does she plays the piano? 前面有了 does，play 就不再加 s。也不要用 How long 来问。How long 问的是“多长时间”，和 Every day（每天）对不上。",
+            "k": "问多久一次：How often + do / does + 主语 + 动词原形?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "relaxed",
+                "adj.",
+                "放松的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7122,7 +7310,69 @@ window.JINAN_PAPERS.push({
               "library n. 图书馆"
             ]
           },
-          "stemZh": "A: ______？\nB: 当然可以。它在学校图书馆后面。"
+          "stemZh": "A: ______？\nB: 当然可以。它在学校图书馆后面。",
+          "sit": {
+            "en": "Could you please tell me where the dining hall is?",
+            "zh": "请问你能告诉我餐厅在哪里吗？",
+            "see": "图里是一座楼，大门上方写着“餐厅”两个字。",
+            "ask": "B 先说 Sure（当然可以），这是在答应别人的请求，所以 A 要客气地请 B 帮忙，用 Could you please 开头。\nB 又说 It's behind the school library（它在学校图书馆后面），说的是位置。It（它）就是图里的餐厅，所以 A 问的是“餐厅在哪里”。\n问的是餐厅现在的位置，所以后半句用 is。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "Could you …? 是“你能……吗？”，比 Can you …? 更客气。please 是“请”，放在 you 后面。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”，后面直接接人。前面有 Could，所以 tell 用原形。"
+              ],
+              [
+                "where",
+                "哪里",
+                "where 是“哪里”，放在后半句的最前面。"
+              ],
+              [
+                "the dining hall",
+                "餐厅",
+                "dining hall 是“餐厅、食堂”。说的就是图里这一个，所以前面加 the。"
+              ],
+              [
+                "is",
+                "在",
+                "is 在这里是“在”。前面已经用 Could you 提问了，后半句就按平常的顺序，先写地方，再写 is。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you tell me where the canteen is?",
+                "canteen 是“食堂”。不写 please 也可以"
+              ],
+              [
+                "Could you please tell me where the restaurant is?",
+                "restaurant 是“餐馆、餐厅”"
+              ]
+            ],
+            "e": "不要写成 Could you please tell me where is the dining hall? 前面有了 Could you tell me，is 就要放到 the dining hall 后面。也不要只写 Where is the dining hall?，这样和 B 说的 Sure（当然可以）对不上。",
+            "k": "客气地问地方在哪里：Could you please tell me where + 地方 + is?",
+            "w": [
+              [
+                "dining hall",
+                "phr.",
+                "餐厅；食堂"
+              ],
+              [
+                "behind",
+                "prep.",
+                "在……后面"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

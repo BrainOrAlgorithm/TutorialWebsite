@@ -5032,7 +5032,59 @@ window.JINAN_PAPERS.push({
               "just once 仅仅一次"
             ]
           },
-          "stemZh": "A：______？\nB：是的，只有一次。我们在山里过了一夜。"
+          "stemZh": "A：______？\nB：是的，只有一次。我们在山里过了一夜。",
+          "sit": {
+            "en": "Have you ever gone camping?",
+            "zh": "你曾经去露营过吗？",
+            "see": "图里有一顶帐篷，旁边有一堆火，后面是树和高山。",
+            "ask": "B 回答 Yes, just once（是的，只有一次），说明 A 问的是“你做过这件事没有”。\nB 又说 We spent a night in the mountains（我们在山里过了一夜），图里有帐篷，所以说的是露营。\n问到现在为止做过没有，用现在完成时：have + 过去分词（动词的一种变化，跟在 have 后面用）。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词。变成问句时，Have 放到 you 前面。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "gone camping",
+                "去露营",
+                "go camping 是固定搭配，意思是“去露营”。前面有 have，所以 go 要用过去分词 gone。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever been camping?",
+                "been 是 be 的过去分词，been camping 表示“去露营过，已经回来了”"
+              ],
+              [
+                "Have you ever camped in the mountains?",
+                "camp 当动词用，是“露营”，过去分词是 camped"
+              ]
+            ],
+            "e": "不要写成 Have you ever went camping? went 是 go 的过去式，不能放在 have 后面。have 后面要用过去分词 gone。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "go camping",
+                "phr.",
+                "去露营"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "once",
+                "adv.",
+                "一次"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -5061,7 +5113,64 @@ window.JINAN_PAPERS.push({
               "a whole afternoon 一整个下午"
             ]
           },
-          "stemZh": "A：______？\nB：我昨天玩这个玩了整整一个下午。"
+          "stemZh": "A：______？\nB：我昨天玩这个玩了整整一个下午。",
+          "sit": {
+            "en": "How long did you play soccer yesterday?",
+            "zh": "你昨天踢了多久足球？",
+            "see": "图里是一个足球。",
+            "ask": "B 说 for a whole afternoon（整整一个下午），是一段时间，所以 A 问的是“多久”，用 How long 开头。\nB 说的 it（它）就是图里的足球。\nB 用了 played 和 yesterday（昨天），说的是过去的事，所以 A 用 did 来提问。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "问一段时间有多长，用 How long。"
+              ],
+              [
+                "did you",
+                "你",
+                "说过去的事，在 you 前面加 did 来提问。B 用 I（我）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "play",
+                "踢",
+                "play 后面接球类，是“踢；打”。前面已经有 did，所以 play 用原形（动词没有变化的样子）。"
+              ],
+              [
+                "soccer",
+                "足球",
+                "soccer 是“足球”。play 后面接球类时，前面不加 the。"
+              ],
+              [
+                "yesterday",
+                "昨天",
+                "B 句里有 yesterday，说明问的是昨天的事。放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "How long did you play football yesterday?",
+                "football 也是“足球”"
+              ],
+              [
+                "How long did you play soccer?",
+                "省掉 yesterday，B 的回答里会说到"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 How long did you played soccer?，前面有了 did，play 就用原形。二是写成 play the soccer，球类前面不加 the。",
+            "k": "问过去做了多久：How long did you + 动词原形 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "play soccer",
+                "phr.",
+                "踢足球"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5105,7 +5214,11 @@ window.JINAN_PAPERS.push({
             "He hurt his leg",
             "He hurt his foot",
             "He broke his leg",
-            "He broke his foot"
+            "He broke his foot",
+            "Because his leg was hurt.",
+            "Because his leg was broken.",
+            "His leg was hurt.",
+            "His leg was broken."
           ],
           "score": 2,
           "visual": "eng9b_cq_ym2_25_q78",
@@ -5120,7 +5233,68 @@ window.JINAN_PAPERS.push({
               "take the P.E. test 参加体育考试"
             ]
           },
-          "stemZh": "A：你哥哥（或弟弟）为什么没有参加体育考试？\nB：______。"
+          "stemZh": "A：你哥哥（或弟弟）为什么没有参加体育考试？\nB：______。",
+          "sit": {
+            "en": "Because he hurt his leg.",
+            "zh": "因为他弄伤了腿。",
+            "see": "图里有一个男孩拄着两根拐杖，一条腿弯着，那只脚上包着厚厚的东西。",
+            "ask": "A 问 Why didn't your brother take the P.E. test?（你哥哥或弟弟为什么没有参加体育考试？）Why（为什么）问的是原因，看图可以知道：他的腿受伤了。\nA 用的是 didn't，说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Why（为什么）问原因，常用 Because（因为）来回答。"
+              ],
+              [
+                "he",
+                "他",
+                "he（他）代替 A 句里的 your brother（你哥哥或弟弟）。"
+              ],
+              [
+                "hurt",
+                "弄伤了",
+                "hurt 是“弄伤”。它的过去式还是 hurt，样子不变。"
+              ],
+              [
+                "his leg",
+                "腿",
+                "leg 是“腿”。英文里要说清楚是谁的腿，所以前面加 his（他的）。中文里可以不说“他的”。"
+              ]
+            ],
+            "also": [
+              [
+                "He broke his leg.",
+                "broke 是 break（弄断）的过去式，意思是“他的腿断了”"
+              ],
+              [
+                "Because he hurt his foot.",
+                "foot 是“脚”，图里他的脚上包着东西，这样写也对"
+              ],
+              [
+                "Because one of his legs was injured.",
+                "one of his legs 是“他的一条腿”，injured 是“受伤的”"
+              ]
+            ],
+            "e": "不要写成 Because he hurted his leg。hurt（弄伤）的过去式还是 hurt，后面不加 ed。也不要漏掉 his（他的），写成 he hurt leg。",
+            "k": "说受伤：主语 + hurt + his / her + 身体部位",
+            "w": [
+              [
+                "hurt",
+                "v.",
+                "弄伤；使受伤（过去式也是 hurt）"
+              ],
+              [
+                "leg",
+                "n.",
+                "腿"
+              ],
+              [
+                "take the test",
+                "phr.",
+                "参加考试"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5157,7 +5331,9 @@ window.JINAN_PAPERS.push({
             "Will you go to the movies tonight",
             "Will you go to the cinema tonight",
             "Do you want to go to the movies tonight",
-            "Do you want to go to the cinema tonight"
+            "Do you want to go to the cinema tonight",
+            "Are you going to go to the movies tonight?",
+            "Are you going to see a film tonight?"
           ],
           "score": 2,
           "visual": "eng9b_cq_ym2_25_q79",
@@ -5172,7 +5348,59 @@ window.JINAN_PAPERS.push({
               "tonight adv. 今晚"
             ]
           },
-          "stemZh": "A：______？\nB：不，我今晚有太多工作要做。"
+          "stemZh": "A：______？\nB：不，我今晚有太多工作要做。",
+          "sit": {
+            "en": "Are you going to the movies tonight?",
+            "zh": "你今晚要去看电影吗？",
+            "see": "图里是一座房子，上面的大牌子写着“电影院”。",
+            "ask": "B 先回答 No（不），所以 A 问的是一个能用 Yes 或 No 回答的问题。\nB 又说 I have too much work to do tonight（我今晚有太多工作要做），图里是电影院，所以 A 问的是今晚去不去看电影。\n今晚的事还没有发生，用 are going 表示“打算要去”。",
+            "parts": [
+              [
+                "Are you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。变成问句时，Are 放到 you 前面。"
+              ],
+              [
+                "going to the movies",
+                "要去看电影",
+                "go to the movies 是固定搭配，意思是“去看电影”，movies 前面有 the，后面有 s。Are you going 表示“你打算要去”，所以 go 写成 going。"
+              ],
+              [
+                "tonight",
+                "今晚",
+                "tonight 是“今晚”。B 句里有 tonight，说明问的是今晚的事。"
+              ]
+            ],
+            "also": [
+              [
+                "Will you go to the cinema tonight?",
+                "用 Will 问将来的事，go 用原形；cinema 是“电影院”"
+              ],
+              [
+                "Are you going to watch a movie tonight?",
+                "be going to + 动词原形，是“打算做……”；watch a movie 是“看电影”"
+              ]
+            ],
+            "e": "不要写成 Do you going to the movies tonight? 动词写成了 going，前面就要用 are，不能用 do。也不要写成 go to the movie，这个搭配里 movies 有 s。",
+            "k": "问打算去哪里：Are you going to + 地点或活动 + 时间?",
+            "w": [
+              [
+                "go to the movies",
+                "phr.",
+                "去看电影"
+              ],
+              [
+                "tonight",
+                "adv.",
+                "今晚"
+              ],
+              [
+                "cinema",
+                "n.",
+                "电影院"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5211,7 +5439,64 @@ window.JINAN_PAPERS.push({
               "ten more minutes 再多十分钟"
             ]
           },
-          "stemZh": "A：该睡觉了，Peter。\nB：妈妈，______。我还需要十分钟。"
+          "stemZh": "A：该睡觉了，Peter。\nB：妈妈，______。我还需要十分钟。",
+          "sit": {
+            "en": "I haven't finished my homework yet.",
+            "zh": "我还没写完作业。",
+            "see": "图里是厚厚的作业本，上面写着“作业”两个字。",
+            "ask": "A 是妈妈，她说 It's time to go to bed, Peter（该睡觉了，彼得）。空格是彼得说的话，他要说明为什么现在还不睡。\n他接着说 I need ten more minutes（我还需要十分钟），图里是作业，所以他要说作业还没写完。\n说到现在为止还没做完，用现在完成时：haven't + 过去分词。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "彼得说的是自己，用 I（我）。"
+              ],
+              [
+                "haven't finished",
+                "没写完",
+                "haven't 是 have not 的缩写。finish 是“完成”，前面有 have，所以用过去分词 finished。haven't finished 就是“没完成”，这里是“没写完”。"
+              ],
+              [
+                "my homework",
+                "作业",
+                "homework 是“作业”，不能一个一个数，后面不加 s。my 是“我的”，中文里可以不说出来。"
+              ],
+              [
+                "yet",
+                "还",
+                "yet 用在有 not 的句子里，意思是“还（没）”，放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm still doing my homework.",
+                "still 是“仍然”，意思是“我还在写作业”，也能说明为什么不睡"
+              ],
+              [
+                "I haven't finished doing my homework yet.",
+                "finish 后面接动词时，动词要加 -ing，所以写 doing"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 I haven't finish my homework，haven't 后面要用过去分词 finished。二是写成 finished to do my homework，finish 后面的动词要写成 doing。",
+            "k": "说还没做完：I haven't finished + 事情 + yet",
+            "w": [
+              [
+                "finish",
+                "v.",
+                "完成；做完"
+              ],
+              [
+                "yet",
+                "adv.",
+                "还（用在有 not 的句子里）"
+              ],
+              [
+                "homework",
+                "n.",
+                "作业"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

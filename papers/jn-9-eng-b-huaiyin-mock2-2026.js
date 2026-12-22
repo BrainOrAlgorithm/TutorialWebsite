@@ -6952,7 +6952,59 @@ window.JINAN_PAPERS.push({
               "on June 1st 在 6 月 1 日"
             ]
           },
-          "stemZh": "A：儿童节是什么时候？\nB：______。"
+          "stemZh": "A：儿童节是什么时候？\nB：______。",
+          "sit": {
+            "en": "It's on June 1st.",
+            "zh": "儿童节在 6 月 1 日。",
+            "see": "图里写着“6月1号”，下面写着“儿童节快乐”。",
+            "ask": "A 问 When is Children's Day?（儿童节是什么时候？）When（什么时候）问的是时间，所以 B 要说出日期。图里写着 6 月 1 号。\n儿童节每年都在这一天，A 用的是 is，所以 B 也用 is，是一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "It's",
+                "儿童节",
+                "It's 是 It is 的缩写。A 句里已经说过 Children's Day（儿童节），回答时用 It（它）代替。it 后面用 is。"
+              ],
+              [
+                "on",
+                "在",
+                "说“在某一天”，前面用 on。"
+              ],
+              [
+                "June 1st",
+                "6 月 1 日",
+                "June 是“六月”，第一个字母要大写。英文先写月份，再写几号。1st 是 first（第一）的简写，几号要用“第几”来说。"
+              ]
+            ],
+            "also": [
+              [
+                "It's on June first.",
+                "把 1st 写成单词 first"
+              ],
+              [
+                "It's on the first of June.",
+                "先说几号，再说月份，中间用 of"
+              ]
+            ],
+            "e": "不要写成 It's in June 1st。只说在哪个月，用 in，例如 in June（在六月）。说到具体哪一天，要用 on。June 的第一个字母也不能小写。",
+            "k": "回答日期：It's on + 月份 + 几号",
+            "w": [
+              [
+                "June",
+                "n.",
+                "六月"
+              ],
+              [
+                "Children's Day",
+                "phr.",
+                "儿童节"
+              ],
+              [
+                "on",
+                "prep.",
+                "在（某一天）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6977,7 +7029,54 @@ window.JINAN_PAPERS.push({
               "ball game 球类运动"
             ]
           },
-          "stemZh": "A：______？\nB：是的，他会。这是他最喜欢的球类运动。"
+          "stemZh": "A：______？\nB：是的，他会。这是他最喜欢的球类运动。",
+          "sit": {
+            "en": "Can Tom play football?",
+            "zh": "Tom 会踢足球吗？",
+            "see": "图里有一个男孩正在踢足球，右下角写着他的名字 Tom（汤姆）。",
+            "ask": "B 回答 Yes, he can（是的，他会）。用 can 回答，说明 A 是用 Can 开头来问的，问的是“会不会”。\nB 又说 It's his favorite ball game（这是他最喜欢的球类运动）。It（这）指的就是图里的足球，所以 A 问的是“会踢足球吗”。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。变成问句时，can 放到 Tom 前面。不管主语是谁，can 都不变。"
+              ],
+              [
+                "Tom",
+                "Tom",
+                "B 说的 he（他）就是图里的 Tom。A 先开口，要说出名字，B 才知道问的是谁。"
+              ],
+              [
+                "play football",
+                "踢足球",
+                "football 是“足球”。play 后面接球类时，前面不加 the。前面有 Can，所以 play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Can Tom play soccer?",
+                "soccer 也是“足球”，是美式说法"
+              ],
+              [
+                "Can Tom play football well?",
+                "多了 well（好），问“踢得好吗”"
+              ]
+            ],
+            "e": "不要写成 Can Tom plays football? 有了 Can，play 就用原形。也不要写成 Does Tom play football? 用 Does 问，就要用 does 回答，和 B 的 Yes, he can 对不上。",
+            "k": "问会不会做某事：Can + 主语 + 动词原形?",
+            "w": [
+              [
+                "play football",
+                "phr.",
+                "踢足球"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7000,7 +7099,60 @@ window.JINAN_PAPERS.push({
               "need v. 需要"
             ]
           },
-          "stemZh": "A：______？\nB：我需要一个。"
+          "stemZh": "A：______？\nB：我需要一个。",
+          "sit": {
+            "en": "How many cups of milk do you need?",
+            "zh": "你需要多少杯牛奶？",
+            "see": "图里是一杯牛奶，旁边写着“牛奶”两个字。",
+            "ask": "B 回答 I need one（我需要一个），说的是数量，所以 A 问的是“多少”。\n图里是一杯牛奶，B 说的 one（一个）就是“一杯”，所以 A 问的是“多少杯牛奶”。\nB 用的是 need，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How many",
+                "多少",
+                "问能一个一个数的东西有多少，用 How many，后面的名词用复数。这里数的是杯子。"
+              ],
+              [
+                "cups of",
+                "杯",
+                "cup 是“杯子”，a cup of 是“一杯……”。前面是 How many，所以 cup 要加 s，写成 cups。"
+              ],
+              [
+                "milk",
+                "牛奶",
+                "milk 是“牛奶”，不能一个一个数，所以后面不加 s。"
+              ],
+              [
+                "do you need",
+                "你需要",
+                "need 是“需要”。B 说的是 I（我），A 问对方，要换成 you（你）。变成问句时，在 you 前面加 do，need 还用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How many glasses of milk do you need?",
+                "glass 是“玻璃杯”，图里的就是玻璃杯。glass 的复数是 glasses"
+              ]
+            ],
+            "e": "不要写成 How many milk do you need? milk（牛奶）不能一个一个数，能数的是杯子，所以 How many 后面要写 cups of milk。cup 后面的 s 也不能丢。",
+            "k": "问多少杯：How many cups of + 喝的东西 + do + 主语 + need?",
+            "w": [
+              [
+                "cup",
+                "n.",
+                "杯子；一杯"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7036,7 +7188,54 @@ window.JINAN_PAPERS.push({
               "camp v. 露营"
             ]
           },
-          "stemZh": "A：你在城市公园露营了吗？\nB：其实没有。______。"
+          "stemZh": "A：你在城市公园露营了吗？\nB：其实没有。______。",
+          "sit": {
+            "en": "I had a picnic in the city park.",
+            "zh": "我在城市公园野餐了。",
+            "see": "图里有一个女孩坐在公园的草地上，身下铺着布，旁边放着篮子和吃的。",
+            "ask": "A 问 Did you camp in the city park?（你在城市公园露营了吗？）B 先回答 Not really（其实没有）。空格要接着说自己实际做了什么，看图可以知道：是野餐。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式（说过去的事用的形式）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "had a picnic",
+                "野餐了",
+                "have a picnic 是固定搭配，意思是“野餐”。这是过去的事，所以 have 要变成过去式 had。picnic 前面的 a 不能丢。"
+              ],
+              [
+                "in the city park",
+                "在城市公园",
+                "in 是“在……里”。A 句里说的就是 the city park（城市公园），照着写就可以。英文里地点常放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I went for a picnic in the city park.",
+                "go for a picnic 是“去野餐”，go 的过去式是 went"
+              ],
+              [
+                "I had a picnic there.",
+                "there（那里）指 A 说的城市公园"
+              ]
+            ],
+            "e": "不要写成 I have a picnic in the city park。A 问的是过去的事（did），要用过去式 had。也不要漏掉 a，写成 had picnic。",
+            "k": "说过去在哪里做了什么：主语 + 动词过去式 + in + 地方",
+            "w": [
+              [
+                "have a picnic",
+                "phr.",
+                "野餐（过去式 had a picnic）"
+              ],
+              [
+                "camp",
+                "v.",
+                "露营"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7065,7 +7264,59 @@ window.JINAN_PAPERS.push({
               "mountain n. 山"
             ]
           },
-          "stemZh": "A：______？\nB：它高 285 米。"
+          "stemZh": "A：______？\nB：它高 285 米。",
+          "sit": {
+            "en": "How high is Qianfo Mountain?",
+            "zh": "千佛山有多高？",
+            "see": "图里是一座山，山上写着“千佛山”，旁边有一条竖线标着山的高度。",
+            "ask": "B 回答 It's 285 meters high（它高 285 米），说的是高度，所以 A 用 How high（多高）开头。\n图里的山上写着“千佛山”，B 说的 It（它）就是千佛山，所以 A 问的是“千佛山有多高”。\nB 用的是 is，是一般现在时（说现在或平时的情况），所以 A 也用 is。",
+            "parts": [
+              [
+                "How high",
+                "多高",
+                "how 是“多么”，high 是“高的”，合起来问“多高”。B 说的是 meters high（……米高），所以问的时候也用 high。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有多高”，英文用 is，不用 has。变成问句时，is 放到山的名字前面。"
+              ],
+              [
+                "Qianfo Mountain",
+                "千佛山",
+                "mountain 是“山”。这是一座山的名字，所以两个词的第一个字母都要大写，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How high is the mountain?",
+                "不写名字，用 the mountain（这座山）"
+              ],
+              [
+                "How high is Qianfo Hill?",
+                "hill 是“小山”，也可以用来说千佛山"
+              ]
+            ],
+            "e": "不要写成 How high has Qianfo Mountain? 中文里的“有”在这里不是“拥有”，英文要用 is。也不要写成 How high Qianfo Mountain is? 这是问句，is 要放到前面。",
+            "k": "问高度：How high is + 山或楼?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "mountain",
+                "n.",
+                "山"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

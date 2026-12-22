@@ -684,7 +684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As a fast and great way, the online medical consultation (问诊) is coming into people's lives, more and more people are choosing to use mobile phones for online consultation.",
-          "zh": "作为一种快捷又好用的方式，线上问诊正走进人们的生活，越来越多的人选择用手机进行线上问诊。",
+          "zh": "作为一种又快又好的方式，线上问诊正走进人们的生活，越来越多的人选择用手机进行线上问诊。",
           "words": [
             {
               "w": "online",
@@ -716,7 +716,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here are the steps.",
-          "zh": "以下是具体步骤。",
+          "zh": "步骤如下。",
           "words": [
             {
               "w": "step",
@@ -1348,7 +1348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I play the keyboards (键盘式电子音乐) and the guitar.",
-          "zh": "我弹电子键盘和吉他。",
+          "zh": "我弹电子琴和吉他。",
           "words": [
             {
               "w": "keyboard",
@@ -1382,7 +1382,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I dream of having a band one day.",
-          "zh": "我梦想有一天能拥有一支自己的乐队。",
+          "zh": "我梦想有一天能拥有一支乐队。",
           "words": [
             {
               "w": "dream of",
@@ -2331,7 +2331,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "短文中画线词 interrupt 是什么意思？",
           "optionsZh": {
-            "A": "在别人说话时打断他们。",
+            "A": "在别人说话时让他们停下来。",
             "B": "认真倾听。",
             "C": "总是同意别人的看法。",
             "D": "表达不同的观点。"
@@ -2417,7 +2417,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "如何在与他人的冲突中获胜",
             "B": "为什么青少年常常与家人发生冲突",
-            "C": "处理冲突的有效方法",
+            "C": "处理冲突的有用方法",
             "D": "冲突对人际关系总是有害的"
           }
         }
@@ -2730,7 +2730,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Desert sand is short of the minerals and nutrients found in beach sand, making the desert a much harder environment for life to live in.",
-          "zh": "沙漠沙缺少海滩沙中所含的矿物质和营养物质，这使得沙漠成为一个生物更难生存的环境。",
+          "zh": "沙漠沙缺少海滩沙中所含的矿物质和营养物质，这使得沙漠成为一个生物生存起来要难得多的环境。",
           "words": [
             {
               "w": "be short of",
@@ -3051,7 +3051,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者写这篇短文的目的是什么？",
           "optionsZh": {
-            "A": "描述有沙子的地方的独特之美。",
+            "A": "描述有沙子的地方的特别之美。",
             "B": "介绍在沙漠中生活面临的挑战。",
             "C": "说明海滩沙和沙漠沙之间的差异。",
             "D": "谈论海滩沙和沙漠沙的形成。"
@@ -3439,7 +3439,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It is hard to listen to your friend repeat the same thing, but you cannot help.",
-          "zh": "听朋友一遍遍重复同样的事情是很难受的，而你又帮不上忙。",
+          "zh": "听朋友一遍遍重复同样的事情是很不容易的，但你又帮不上忙。",
           "words": [
             {
               "w": "repeat",
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "B: I just read the article about the typhoon in the magazine.",
-          "zh": "B：我刚在杂志上读了一篇关于台风的文章。",
+          "zh": "B：我刚在杂志上读了那篇关于这次台风的文章。",
           "words": [
             {
               "w": "article",
@@ -3808,7 +3808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "A: That's good! And it's better to stay inside during the typhoon.",
-          "zh": "A：好主意！而且台风期间最好待在室内。",
+          "zh": "A：那很好！而且台风期间最好待在室内。",
           "words": [
             {
               "w": "it's better to do sth",
@@ -4083,7 +4083,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "That day, during lunch in the school dining hall, she noticed [[51|something]] unexpected happening.",
-          "zh": "那天，在学校食堂吃午饭时，她注意到有意想不到的事情发生了。",
+          "zh": "那天，在学校食堂吃午饭时，她注意到有意想不到的事情正在发生。",
           "words": [
             {
               "w": "dining hall",
@@ -4173,7 +4173,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She pushed Nancy a bit forward, put her arms [[53|around]] Nancy's waist (腰部), and then [[54|pressed]] as hard as she could.",
-          "zh": "她把 Nancy 稍稍往前推，用双臂环抱住 Nancy 的腰，然后用尽全力往里按压。",
+          "zh": "她把 Nancy 稍稍往前推，用双臂环抱住 Nancy 的腰，然后用尽全力按压。",
           "words": [
             {
               "w": "push",
@@ -4222,7 +4222,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Thanks to her [[55|quick]] action, Nancy was free to breathe again.",
-          "zh": "多亏了 Maya 的迅速行动，Nancy 又能顺畅地呼吸了。",
+          "zh": "多亏了 Maya 的迅速行动，Nancy 又能自由地呼吸了。",
           "words": [
             {
               "w": "thanks to",
@@ -4452,7 +4452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Maya was also excited to get a personal tour of a hospital [[64|because]] she dreamed of becoming a doctor.",
-          "zh": "Maya 还很兴奋地获得了一次专人陪同参观医院的机会，因为她梦想成为一名医生。",
+          "zh": "Maya 还很兴奋能得到一次专人陪同参观医院的机会，因为她梦想成为一名医生。",
           "words": [
             {
               "w": "excited",
@@ -5082,7 +5082,7 @@ window.JINAN_PAPERS.push({
               "personal adj. 个人的"
             ]
           },
-          "stemZh": "第 64 空：Maya 还很兴奋地获得了一次专人陪同参观医院的机会，______她梦想成为一名医生。",
+          "stemZh": "第 64 空：Maya 还很兴奋能得到一次专人陪同参观医院的机会，______她梦想成为一名医生。",
           "optionsZh": {
             "A": "因为",
             "B": "虽然；尽管",
@@ -5186,7 +5186,8 @@ window.JINAN_PAPERS.push({
               "relax v. 放松",
               "flute n. 长笛"
             ]
-          }
+          },
+          "stemZh": "我吹长笛______ (relax) 自己。"
         },
         {
           "id": "67",
@@ -5206,7 +5207,8 @@ window.JINAN_PAPERS.push({
               "while conj. 当……的时候",
               "rain hard 下大雨"
             ]
-          }
+          },
+          "stemZh": "他们往回______ (drive) 的时候，雨正下得很大。"
         },
         {
           "id": "68",
@@ -5226,7 +5228,8 @@ window.JINAN_PAPERS.push({
               "fall off 从……跌落",
               "himself pron. 他自己"
             ]
-          }
+          },
+          "stemZh": "那个男孩从自行车上摔下来时，弄伤了______ (him)。"
         },
         {
           "id": "69",
@@ -5246,7 +5249,8 @@ window.JINAN_PAPERS.push({
               "get an X-ray 拍 X 光片",
               "dentist n. 牙医"
             ]
-          }
+          },
+          "stemZh": "你应该______ (see) 牙医，并拍一张 X 光片。"
         },
         {
           "id": "70",
@@ -5266,7 +5270,8 @@ window.JINAN_PAPERS.push({
               "one of ……之一",
               "large adj. 大的"
             ]
-          }
+          },
+          "stemZh": "维多利亚瀑布是世界上______ (large) 的瀑布之一。"
         },
         {
           "id": "71",
@@ -5286,7 +5291,8 @@ window.JINAN_PAPERS.push({
               "decide to do 决定做某事",
               "give it a go 试一试"
             ]
-          }
+          },
+          "stemZh": "谢谢你的建议！它让我______ (decide) 试一试。"
         },
         {
           "id": "72",
@@ -5306,7 +5312,8 @@ window.JINAN_PAPERS.push({
               "emergency n. 紧急情况",
               "supply n. 供应物资（常用复数）"
             ]
-          }
+          },
+          "stemZh": "记得在台风来临之前，在家里储存一些应急______ (supply)。"
         }
       ],
       "handout": {
@@ -5377,7 +5384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Instead of being a local test, it is now a [[73|widely]] popular plan in many places.",
-          "zh": "它不再只是地方性的试点，如今已成为许多地方广受欢迎的计划。",
+          "zh": "它不再是地方性的试点，如今已成为许多地方广受欢迎的计划。",
           "words": [
             {
               "w": "instead of",
@@ -5517,7 +5524,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To inspire students to step outside, many places also provide special things, [[77|including]] free tickets and public transport.",
-          "zh": "为了激励学生走出家门，许多地方还提供了一些特别的福利，包括免费门票和公共交通。",
+          "zh": "为了激励学生走出家门，许多地方还提供了一些特别的东西，包括免费的门票和公共交通。",
           "words": [
             {
               "w": "inspire sb to do",
@@ -5635,7 +5642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After all, students will never know how wonderful the world is [[80|until]] they experience it themselves.",
-          "zh": "毕竟，学生们只有亲身体验过，才会知道世界有多么精彩。",
+          "zh": "毕竟，学生们直到亲身体验过，才会知道世界有多么精彩。",
           "words": [
             {
               "w": "after all",
@@ -5669,7 +5676,8 @@ window.JINAN_PAPERS.push({
               "popular adj. 受欢迎的",
               "local adj. 地方的"
             ]
-          }
+          },
+          "stemZh": "第 73 空：它不再是地方性的试点，如今已成为许多地方______ (wide) 受欢迎的计划。"
         },
         {
           "id": "74",
@@ -5689,7 +5697,8 @@ window.JINAN_PAPERS.push({
               "than usual 比平常",
               "be connected with 与……相连"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……春假与清明节假期连在一起，让学生得到比平时______ (long) 的休息。"
         },
         {
           "id": "75",
@@ -5709,7 +5718,8 @@ window.JINAN_PAPERS.push({
               "advise v. 建议",
               "it's important for sb to do 做某事对某人很重要"
             ]
-          }
+          },
+          "stemZh": "第 75 空：教育工作者建议，学校在假期里______ (not give) 作业很重要，……"
         },
         {
           "id": "76",
@@ -5730,7 +5740,8 @@ window.JINAN_PAPERS.push({
               "mental adj. 心理的",
               "stay away from 远离"
             ]
-          }
+          },
+          "stemZh": "第 76 空：他们认为，远离繁重的作业对______ (student) 身心健康有好处。"
         },
         {
           "id": "77",
@@ -5750,7 +5761,8 @@ window.JINAN_PAPERS.push({
               "provide v. 提供",
               "public transport 公共交通"
             ]
-          }
+          },
+          "stemZh": "第 77 空：为了激励学生走出家门，许多地方还提供了一些特别的东西，______ (include) 免费的门票和公共交通。"
         },
         {
           "id": "78",
@@ -5770,7 +5782,8 @@ window.JINAN_PAPERS.push({
               "visitor n. 游客",
               "activity n. 活动"
             ]
-          }
+          },
+          "stemZh": "第 78 空：游客们还可以享受各种______ (wonder) 的春季活动。"
         },
         {
           "id": "79",
@@ -5791,7 +5804,8 @@ window.JINAN_PAPERS.push({
               "bamboo shoot 竹笋",
               "hike v. 徒步"
             ]
-          }
+          },
+          "stemZh": "第 79 空：例如，他们可以______ (experience) 在四川的林子里挖竹笋，或者在蒙顶山的绿茶丛中徒步。"
         },
         {
           "id": "80",
@@ -5813,7 +5827,8 @@ window.JINAN_PAPERS.push({
               "until conj. 直到",
               "unless conj. 除非"
             ]
-          }
+          },
+          "stemZh": "第 80 空：毕竟，学生们______亲身体验过，才会知道世界有多么精彩。"
         }
       ],
       "handout": {
@@ -5883,7 +5898,8 @@ window.JINAN_PAPERS.push({
               "How high ...? ……有多高？",
               "metre n. 米"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它高 8848.86 米。"
         },
         {
           "id": "82",
@@ -5923,7 +5939,8 @@ window.JINAN_PAPERS.push({
               "do calligraphy 练书法",
               "free time 空闲时间"
             ]
-          }
+          },
+          "stemZh": "A：Yaming 在空闲时间做什么？\nB：______。"
         },
         {
           "id": "83",
@@ -5950,7 +5967,8 @@ window.JINAN_PAPERS.push({
               "throat n. 喉咙",
               "What's the matter with you? 你怎么了？"
             ]
-          }
+          },
+          "stemZh": "A：你怎么了？\nB：______。"
         },
         {
           "id": "84",
@@ -5981,7 +5999,8 @@ window.JINAN_PAPERS.push({
               "hit v. （台风等）袭击",
               "at that time 那时"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我们那时正在一起看书。"
         },
         {
           "id": "85",
@@ -6020,7 +6039,8 @@ window.JINAN_PAPERS.push({
               "write to sb 给某人写信",
               "should modal v. 应该"
             ]
-          }
+          },
+          "stemZh": "A：Ella 和我昨天吵架了，我该怎么办？\nB：______。"
         }
       ],
       "handout": {
@@ -6283,7 +6303,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "而不是做某事",
             "inEssay": "instead of blaming yourself",
-            "inEssayZh": "而不是一味责怪自己"
+            "inEssayZh": "而不是责怪自己"
           },
           {
             "w": "teammate",
@@ -6305,7 +6325,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "值得做",
             "inEssay": "Mount Tai is worth visiting",
-            "inEssayZh": "泰山很值得一去"
+            "inEssayZh": "泰山值得一去"
           },
           {
             "w": "one of the most + adj. + n.（复数）",
@@ -6334,7 +6354,7 @@ window.JINAN_PAPERS.push({
             "zh": "日出",
             "note": "sunset 日落",
             "inEssay": "The sunrise from the top is amazing.",
-            "inEssayZh": "在山顶看到的日出美极了。"
+            "inEssayZh": "在山顶看到的日出令人惊叹。"
           },
           {
             "w": "hometown",
@@ -6361,19 +6381,19 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "To stay positive, learn from the mistake instead of blaming yourself.",
-            "zh": "要保持积极，就要从这次失误中吸取教训，而不是一味责怪自己。",
+            "zh": "要保持积极，就要从这次失误中吸取教训，而不是责怪自己。",
             "pattern": "To do sth., do A instead of doing B.",
             "note": "不定式开头说明目的，后面用祈使句给办法；用来回答“怎样才能……”的问题。迁移：To make more friends, try to talk to others instead of staying alone."
           },
           {
             "en": "Practice more with your teammates, and you'll play better next time.",
-            "zh": "和队友们多练习，下次你一定会打得更好。",
+            "zh": "和队友们多练习，下次你就会打得更好。",
             "pattern": "祈使句, and + 主语 + will do",
             "note": "“这样做，就会……”，建议里带着鼓励。迁移：Read for half an hour every day, and you'll improve your English."
           },
           {
             "en": "As for your trip, I think Mount Tai is worth visiting.",
-            "zh": "至于你们的旅行，我觉得泰山很值得一去。",
+            "zh": "至于你们的旅行，我觉得泰山值得一去。",
             "pattern": "As for …, I think sth. is worth doing.",
             "note": "As for 转换话题，be worth doing 给出推荐。迁移：As for the book, I think it is worth reading twice."
           },
@@ -6385,7 +6405,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Besides, it is near my hometown, so I can show you around.",
-            "zh": "而且，泰山离我的家乡很近，我可以带你们四处看看。",
+            "zh": "而且，泰山离我的家乡很近，所以我可以带你们四处看看。",
             "pattern": "Besides, …, so I can …",
             "note": "Besides 追加理由，so 引出结果；推荐类书信常用。迁移：Besides, the museum is free, so we can visit it any time."
           }
@@ -6449,7 +6469,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To stay positive, learn from the mistake instead of blaming yourself.",
-          "zh": "要保持积极，就要从这次失误中吸取教训，而不是一味责怪自己。",
+          "zh": "要保持积极，就要从这次失误中吸取教训，而不是责怪自己。",
           "words": [
             {
               "w": "stay positive",
@@ -6476,7 +6496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Practice more with your teammates, and you'll play better next time.",
-          "zh": "和队友们多练习，下次你一定会打得更好。",
+          "zh": "和队友们多练习，下次你就会打得更好。",
           "words": [
             {
               "w": "practice",
@@ -6498,7 +6518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As for your trip, I think Mount Tai is worth visiting.",
-          "zh": "至于你们的旅行，我觉得泰山很值得一去。",
+          "zh": "至于你们的旅行，我觉得泰山值得一去。",
           "words": [
             {
               "w": "as for",
@@ -6547,7 +6567,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The sunrise from the top is amazing.",
-          "zh": "在山顶看到的日出美极了。",
+          "zh": "在山顶看到的日出令人惊叹。",
           "words": [
             {
               "w": "sunrise",
@@ -6569,7 +6589,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Besides, it is near my hometown, so I can show you around.",
-          "zh": "而且，泰山离我的家乡很近，我可以带你们四处看看。",
+          "zh": "而且，泰山离我的家乡很近，所以我可以带你们四处看看。",
           "words": [
             {
               "w": "besides",

@@ -5758,7 +5758,59 @@ window.JINAN_PAPERS.push({
             "How many meters long is the tunnel?",
             "How many metres long is the tunnel?"
           ],
-          "stemZh": "A: ______？\nB: 它是 1500 米。"
+          "stemZh": "A: ______？\nB: 它是 1500 米。",
+          "sit": {
+            "en": "How long is the tunnel?",
+            "zh": "这条隧道有多长？",
+            "see": "图里是一条公路隧道，下面写着“隧道”两个字。",
+            "ask": "B 回答 It is 1,500 meters（它是 1500 米），是一个长度，所以 A 问的是“多长”，用 How long 开头。\nB 说的 It（它）指图里的隧道，所以 A 问的是隧道有多长。\nB 用了 is，说的是现在的情况，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "How long",
+                "多长",
+                "long 是“长的”。问一个东西有多长，用 How long，放在句子最前面。"
+              ],
+              [
+                "is",
+                "有",
+                "隧道只有一条，所以用 is。变成问句时，is 放到 the tunnel 前面。中文说“有多长”，英文用 is，不用 has。"
+              ],
+              [
+                "the tunnel",
+                "这条隧道",
+                "tunnel 是“隧道”。说的就是图里这一条，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the length of the tunnel?",
+                "length 是“长度”，整句是“这条隧道的长度是多少”"
+              ],
+              [
+                "How many meters long is the tunnel?",
+                "问得更具体：有多少米长"
+              ]
+            ],
+            "e": "不要写成 How long the tunnel is。问句里 is 要放在 the tunnel 前面。也不要用 How far（多远），How far 问的是两个地方之间的距离，这里问的是隧道本身的长度。",
+            "k": "问长度：How long + is / are + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多长"
+              ],
+              [
+                "tunnel",
+                "n.",
+                "隧道"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ]
+            ]
+          }
         },
         {
           "num": 57,
@@ -5787,7 +5839,59 @@ window.JINAN_PAPERS.push({
             "They used to go to the big cities to work.",
             "People used to go to the big cities to work."
           ],
-          "stemZh": "A: 人们过去常常做什么？\nB: ______。"
+          "stemZh": "A: 人们过去常常做什么？\nB: ______。",
+          "sit": {
+            "en": "They used to go to big cities to work.",
+            "zh": "他们过去常常去大城市工作。",
+            "see": "图里有一群人正往前走，后面是高楼，下面写着“去大城市工作”。",
+            "ask": "A 问 What did people use to do?（人们过去常常做什么？）B 要回答过去常常做的事。\n图下面写着“去大城市工作”，这就是要写的内容。\nA 问的是 use to do（过去常常做），所以 B 用 used to 来回答。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people（人们）。"
+              ],
+              [
+                "used to",
+                "过去常常",
+                "used to + 动词原形（动词没有变化的样子），是“过去常常做某事”。A 句里有 did，所以写 use to；这里没有 did，要写带 d 的 used to。"
+              ],
+              [
+                "go to big cities",
+                "去大城市",
+                "go to + 地方，是“去某地”。前面有 used to，所以 go 用原形。city（城市）的复数是把 y 改成 i，再加 es，写成 cities。"
+              ],
+              [
+                "to work",
+                "工作",
+                "to + 动词原形，说明去大城市是为了做什么。这里的 work 是动词“工作”。"
+              ]
+            ],
+            "also": [
+              [
+                "They used to work in big cities.",
+                "直接说“在大城市工作”，在城市里用 in"
+              ],
+              [
+                "People used to go to big cities for work.",
+                "不用 They，直接写 People；for work 是“为了工作”"
+              ]
+            ],
+            "e": "不要写成 They use to go。A 句里的 use 不带 d，是因为前面有 did。回答里没有 did，要写 used。另外，cities 不要写成 citys。",
+            "k": "过去常常做某事：主语 + used to + 动词原形",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常"
+              ],
+              [
+                "city",
+                "n.",
+                "城市（复数 cities）"
+              ]
+            ]
+          }
         },
         {
           "num": 58,
@@ -5817,7 +5921,59 @@ window.JINAN_PAPERS.push({
             "Why is Qian Xuesen so famous?",
             "Why do you think Qian Xuesen is great?"
           ],
-          "stemZh": "A: ______？\nB: 因为他是中国航天事业的一位伟大先驱。"
+          "stemZh": "A: ______？\nB: 因为他是中国航天事业的一位伟大先驱。",
+          "sit": {
+            "en": "Why do you admire Qian Xuesen?",
+            "zh": "你为什么敬佩钱学森？",
+            "see": "图里是一位戴眼镜的先生，下面写着“钱学森”。",
+            "ask": "B 用 Because（因为）开头，说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说的 he（他）指图里的钱学森。B 说他是中国航天事业的一位伟大先驱，这是敬佩他的理由。\nB 用了 is，说的是现在的看法，所以 A 用一般现在时。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "问原因用 Why，放在句子最前面。B 用 Because 回答，正好对得上。"
+              ],
+              [
+                "do you",
+                "你",
+                "主语（句子说的是谁）是 you（你），后面的动词是 admire。变成问句时，you 前面要加 do。"
+              ],
+              [
+                "admire",
+                "敬佩",
+                "admire 是“敬佩，钦佩”。前面有 do，所以用原形。后面直接接人，中间不加别的词。"
+              ],
+              [
+                "Qian Xuesen",
+                "钱学森",
+                "中国人的名字写拼音，姓在前，名在后。姓和名分开写，第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do people respect Qian Xuesen?",
+                "respect 是“尊敬”；这里问的是人们为什么尊敬他"
+              ],
+              [
+                "Why is Qian Xuesen famous?",
+                "famous 是“有名的”，问的是他为什么有名"
+              ]
+            ],
+            "e": "不要写成 Why you admire Qian Xuesen，漏了 do。也不要写成 Qian XueSen 或 qian xuesen，“学森”是一个名，只有开头的 X 大写。",
+            "k": "问原因：Why do you + 动词原形 …?",
+            "w": [
+              [
+                "admire",
+                "v.",
+                "敬佩；钦佩"
+              ],
+              [
+                "pioneer",
+                "n.",
+                "先驱；开拓者"
+              ]
+            ]
+          }
         },
         {
           "num": 59,
@@ -5847,7 +6003,59 @@ window.JINAN_PAPERS.push({
             "I make word cards to learn new words.",
             "I learn new words by making cards."
           ],
-          "stemZh": "A: 你是怎样学习新单词的？\nB: ______。"
+          "stemZh": "A: 你是怎样学习新单词的？\nB: ______。",
+          "sit": {
+            "en": "I learn new words by making word cards.",
+            "zh": "我通过制作单词卡片学习新单词。",
+            "see": "图里是一张单词卡片，上面写着 APPLE 和 apple，中间画着一个苹果。",
+            "ask": "A 问 How do you learn new words?（你是怎样学习新单词的？）How（怎样）问的是方法，看图可以知道：用单词卡片。\nA 用了 do，说的是平时的做法，所以 B 用一般现在时。\nA 问 you（你），B 说自己，用 I（我）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I。"
+              ],
+              [
+                "learn new words",
+                "学习新单词",
+                "learn 是“学习”。主语是 I，动词用原形 learn。new words 是“新单词”，不止一个，所以 word 加 s。"
+              ],
+              [
+                "by making",
+                "通过制作",
+                "by + 动词的 -ing 形式，是“通过做某事”。make（制作）去掉 e 再加 ing，写成 making。"
+              ],
+              [
+                "word cards",
+                "单词卡片",
+                "word 是“单词”，card 是“卡片”。卡片不止一张，所以 card 加 s，前面的 word 不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I learn them by using word cards.",
+                "them（它们）代替 new words；using 是“使用”"
+              ],
+              [
+                "I make word cards to learn new words.",
+                "先说做卡片，再用 to learn 说做卡片是为了什么"
+              ]
+            ],
+            "e": "不要写成 by make word cards。by 后面的动词要用 -ing 形式，写成 by making。",
+            "k": "回答方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ],
+              [
+                "word card",
+                "phr.",
+                "单词卡片"
+              ]
+            ]
+          }
         },
         {
           "num": 60,
@@ -5876,7 +6084,59 @@ window.JINAN_PAPERS.push({
             "Has Frank planted a tree yet?",
             "Has Frank already planted a tree?"
           ],
-          "stemZh": "A: ______？\nB: 是的，他做过。他非常关心环境保护。"
+          "stemZh": "A: ______？\nB: 是的，他做过。他非常关心环境保护。",
+          "sit": {
+            "en": "Has Frank planted a tree?",
+            "zh": "弗兰克种过树吗？",
+            "see": "图里有一个戴帽子的男孩，正在种一棵小树。图上标着他的名字 Frank。",
+            "ask": "B 回答 Yes, he has（是的，他做过）。用 has 回答，说明 A 是用 Has 开头来问的，问的是“他做过没有”。\nB 说的 he（他）指图里的 Frank（弗兰克）。\nB 又说他非常关心环境保护，图里他在种树，所以 A 问的是他种过树没有。",
+            "parts": [
+              [
+                "Has Frank",
+                "弗兰克",
+                "问某人有没有做过某事，用 Have 或 Has 开头。Frank 只有一个人，所以用 Has，放在 Frank 前面。"
+              ],
+              [
+                "planted",
+                "种过",
+                "plant 是“种植”。前面有 Has，后面要用过去分词（和 have、has 连用的动词形式）。plant 的过去分词是加 ed，写成 planted。"
+              ],
+              [
+                "a tree",
+                "树",
+                "tree 是“树”。这里说一棵，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Has Frank ever planted trees?",
+                "加了 ever（曾经）；写成复数 trees，前面就不加 a"
+              ],
+              [
+                "Has Frank planted a tree before?",
+                "句末加了 before（以前）"
+              ]
+            ],
+            "e": "不要写成 Did Frank plant a tree。用 Did 问，就要用 did 回答，和 B 的 Yes, he has 对不上。也不要写成 Has Frank plant，has 后面要用 planted。",
+            "k": "问某人有没有做过：Has + 人名 + 过去分词 …?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种植"
+              ],
+              [
+                "plant a tree",
+                "phr.",
+                "种树"
+              ],
+              [
+                "environmental protection",
+                "phr.",
+                "环境保护"
+              ]
+            ]
+          }
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分。根据图片和对话情境，用完整的句子提问或应答。"

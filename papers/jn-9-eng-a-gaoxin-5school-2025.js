@@ -4547,7 +4547,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-situation",
-      "title": "VII. 书面表达 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      "title": "VII. 书面表达 · 第一节 情境运用（看图写句子）",
       "subtitle": "共5小题，每小题2分，满分10分。请根据所提供的英语句子和图片信息，用完整的句子完成情境交际。",
       "type": "fill",
       "questions": [
@@ -4574,7 +4574,60 @@ window.JINAN_PAPERS.push({
               "what kind of 什么种类的",
               "dance to 随着……跳舞"
             ]
-          }
+          },
+          "sit": {
+            "en": "What kind of music does Julia like?",
+            "zh": "朱莉娅喜欢哪种音乐？",
+            "see": "图里有一个女孩拿着话筒唱歌，下面写着她的名字 Julia（朱莉娅）。",
+            "ask": "B 回答 She likes music that she can dance to（她喜欢能跟着跳舞的音乐），说的是哪一种音乐，所以 A 用 What kind of music 开头。\nB 说的 She（她）就是图里的 Julia（朱莉娅），所以 A 要把名字写出来。\nB 用的 likes 是一般现在时，说的又是 Julia 一个人，所以 A 用 does 来提问。",
+            "parts": [
+              [
+                "What kind of",
+                "哪种",
+                "kind 是“种类”，What kind of + 名词，是“哪种……”。"
+              ],
+              [
+                "music",
+                "音乐",
+                "music 是“音乐”，不能一个一个数，后面不加 s。"
+              ],
+              [
+                "does Julia",
+                "朱莉娅",
+                "一般现在时的问句，Julia 只有一个人，所以在她的名字前面加 does。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面已经有 does，所以 like 用原形（动词没有变化的样子），不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "What music does Julia like?",
+                "省掉 kind of，意思差不多"
+              ],
+              [
+                "What kind of music does she like?",
+                "用 she（她）代替 Julia"
+              ]
+            ],
+            "e": "不要写成 What kind of music does Julia likes? 前面有了 does，like 就不再加 s。也不要写成 What kind of music is Julia like?，like（喜欢）是动词，提问时用 does，不用 is。",
+            "k": "问喜欢哪种：What kind of + 名词 + does + 一个人 + like?",
+            "w": [
+              [
+                "what kind of",
+                "phr.",
+                "哪种；什么种类的"
+              ],
+              [
+                "music",
+                "n.",
+                "音乐"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：她喜欢能跟着跳舞的音乐。"
         },
         {
           "id": "77",
@@ -4609,7 +4662,64 @@ window.JINAN_PAPERS.push({
               "make sb. do sth. 使某人做某事",
               "cry v. 哭泣"
             ]
-          }
+          },
+          "sit": {
+            "en": "Because it makes me cry.",
+            "zh": "因为它让我哭。",
+            "see": "图里有一个女孩在哭，脸上流着两行眼泪。",
+            "ask": "A 问 Why don't you like this new movie?（你为什么不喜欢这部新电影？）Why（为什么）问的是原因，看图可以知道：这部电影让人哭。\nA 用的是 don't，说的是现在的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Why（为什么）问原因，常用 Because（因为）来回答。"
+              ],
+              [
+                "it",
+                "它",
+                "it（它）代替 A 句里的 this new movie（这部新电影）。"
+              ],
+              [
+                "makes me",
+                "让我",
+                "make 在这里是“让；使”。主语 it 只有一个，所以 make 后面要加 s。me 是“我”，放在动词后面要用 me，不用 I。"
+              ],
+              [
+                "cry",
+                "哭",
+                "cry 是“哭”。make + 人 + 动词原形，是“让某人做某事”，所以 cry 用原形，前面不加 to。"
+              ]
+            ],
+            "also": [
+              [
+                "It makes me cry.",
+                "省掉 Because，直接说原因"
+              ],
+              [
+                "Because this new movie makes me cry.",
+                "不用 it，把 this new movie 再说一遍"
+              ],
+              [
+                "Because sad movies make me cry.",
+                "sad movies 是“悲伤的电影”，是复数，所以 make 不加 s"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 makes me to cry，make + 人后面直接用动词原形，不加 to。二是写成 it make me cry，it 只有一个，要写 makes。",
+            "k": "让某人做某事：make + 人 + 动词原形",
+            "w": [
+              [
+                "make sb. do",
+                "phr.",
+                "让某人做某事"
+              ],
+              [
+                "cry",
+                "v.",
+                "哭"
+              ]
+            ]
+          },
+          "stemZh": "A：你为什么不喜欢这部新电影？\nB：______。"
         },
         {
           "id": "78",
@@ -4629,7 +4739,10 @@ window.JINAN_PAPERS.push({
             "Who does this train belong to?",
             "Who does the train belong to?",
             "Whom does this toy train belong to?",
-            "Whom does the toy train belong to?"
+            "Whom does the toy train belong to?",
+            "Whose is this toy train?",
+            "Whose is the toy train?",
+            "Whose is that toy train?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问物品归属（九上 Unit 8 核心句型）",
@@ -4642,7 +4755,60 @@ window.JINAN_PAPERS.push({
               "whose 谁的",
               "belong to 属于"
             ]
-          }
+          },
+          "sit": {
+            "en": "Whose toy train is this?",
+            "zh": "这是谁的玩具火车？",
+            "see": "图里是一列彩色的小火车。B 说到了小男孩，所以这是一列玩具火车。",
+            "ask": "B 回答 It must be Tony's（它一定是托尼的）。Tony's 是“托尼的”，所以 A 问的是“谁的”，用 Whose 开头。\nB 说的 It（它）就是图里的玩具火车。\n问的是这列火车现在是谁的，所以用一般现在时，写 is。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "问东西是谁的，用 Whose + 东西开头。"
+              ],
+              [
+                "toy train",
+                "玩具火车",
+                "toy 是“玩具”，train 是“火车”，合起来是“玩具火车”。这里说一列，所以 train 后面不加 s。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这；这个”。平常说 This is …，变成问句时，is 放到 this 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose toy train is that?",
+                "this（这个）换成 that（那个）"
+              ],
+              [
+                "Who does this toy train belong to?",
+                "belong to 是“属于”，最后的 to 不能丢"
+              ]
+            ],
+            "e": "不要写成 Who's toy train is this? Who's 是 Who is 的缩写，意思是“谁是”。Whose 才是“谁的”。这两个词读音一样，写的时候要分清。",
+            "k": "问东西是谁的：Whose + 东西 + is this?",
+            "w": [
+              [
+                "whose",
+                "adj.",
+                "谁的（后面接东西）"
+              ],
+              [
+                "belong to",
+                "phr.",
+                "属于"
+              ],
+              [
+                "toy",
+                "n.",
+                "玩具"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：它一定是托尼的。他是唯一的小男孩。"
         },
         {
           "id": "79",
@@ -4679,7 +4845,64 @@ window.JINAN_PAPERS.push({
               "be allowed to do sth. 被允许做某事",
               "take photos 拍照"
             ]
-          }
+          },
+          "sit": {
+            "en": "They are not allowed to take photos in the museum.",
+            "zh": "他们不可以在博物馆里拍照。",
+            "see": "图里是禁止拍照的标志：红色圆圈里有一台相机，相机上画着一条红色斜线。",
+            "ask": "A 问 What are people not allowed to do in the museum?（人们在博物馆里不可以做什么？）B 要说出不可以做的事，看图可以知道是拍照。\nA 用的是 are … not allowed to，说的是博物馆的规定，所以 B 也用一般现在时。回答时 They 放在最前面，后面写 are not allowed to。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people（人们）。"
+              ],
+              [
+                "are not allowed to",
+                "不可以",
+                "allow 是“允许”，allowed 是它的过去分词（动词的一种变化，可以和 have、be 连用）。are allowed to 是“被允许做……”，加上 not 就是“不被允许做……”，也就是“不可以”。"
+              ],
+              [
+                "take photos",
+                "拍照",
+                "take photos 是固定搭配，意思是“拍照”。前面有 to，所以 take 用原形。拍的不止一张，所以 photo 后面加 s。"
+              ],
+              [
+                "in the museum",
+                "在博物馆里",
+                "in 是“在……里”。A 句里有 in the museum，照着写就可以。"
+              ]
+            ],
+            "also": [
+              [
+                "They are not allowed to take photos.",
+                "省掉 in the museum，A 句里已经说过了"
+              ],
+              [
+                "They are not allowed to take pictures in the museum.",
+                "take pictures 也是“拍照”"
+              ],
+              [
+                "People aren't allowed to take photos in the museum.",
+                "不用 They，写 People（人们）；aren't 是 are not 的缩写"
+              ]
+            ],
+            "e": "常见的错有两个。一是漏掉 are，写成 They not allowed to take photos。二是漏掉 not，写成 They are allowed to take photos，意思就变成“可以拍照”，和图正好相反。",
+            "k": "说不可以做什么：主语 + are not allowed to + 动词原形",
+            "w": [
+              [
+                "be allowed to do",
+                "phr.",
+                "被允许做……；可以做……"
+              ],
+              [
+                "take photos",
+                "phr.",
+                "拍照"
+              ]
+            ]
+          },
+          "stemZh": "A：人们在博物馆里不可以做什么？\nB：______。"
         },
         {
           "id": "80",
@@ -4726,7 +4949,70 @@ window.JINAN_PAPERS.push({
               "stick... into... 把……插进……",
               "chopsticks n. 筷子"
             ]
-          }
+          },
+          "sit": {
+            "en": "They are not supposed to stick their chopsticks into the food.",
+            "zh": "他们不应该把筷子插进食物里。",
+            "see": "图里是一碗盛得满满的米饭。图里没有画筷子，要自己想到。",
+            "ask": "A 问 What are people not supposed to do when they eat with others?（和别人一起吃饭时，人们不应该做什么？）B 要说出一件吃饭时不该做的事。\n图里是一碗米饭，和它有关的餐桌规矩是：不要把筷子插在饭里。\nA 用的是 are … not supposed to，说的是平时的规矩，所以 B 也用一般现在时。回答时 They 放在最前面，后面写 are not supposed to。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people（人们）。"
+              ],
+              [
+                "are not supposed to",
+                "不应该",
+                "be supposed to + 动词原形，是“应该做……”，在 be 后面加上 not 就是“不应该做……”。They 是复数，所以用 are。"
+              ],
+              [
+                "stick",
+                "插",
+                "stick 在这里是动词，意思是“插；刺”。前面有 to，所以用原形。"
+              ],
+              [
+                "their chopsticks",
+                "筷子",
+                "their 是“他们的”，中文里可以不说出来。chopsticks 是“筷子”，一双有两根，所以后面有 s。"
+              ],
+              [
+                "into the food",
+                "进食物里",
+                "into 是“到……里面去”，food 是“食物”。stick … into … 就是“把……插进……里”。"
+              ]
+            ],
+            "also": [
+              [
+                "They are not supposed to stick their chopsticks into the rice.",
+                "food 换成 rice（米饭），和图更贴近"
+              ],
+              [
+                "People aren't supposed to stick their chopsticks into the food.",
+                "不用 They，写 People（人们）；aren't 是 are not 的缩写"
+              ]
+            ],
+            "e": "常见的错有两个。一是把 supposed 写成 suppose，这个搭配里的 d 不能丢。二是 chopsticks 忘了加 s。",
+            "k": "说不应该做什么：主语 + are not supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to do",
+                "phr.",
+                "应该做……"
+              ],
+              [
+                "stick … into …",
+                "phr.",
+                "把……插进……里"
+              ],
+              [
+                "chopsticks",
+                "n.",
+                "筷子"
+              ]
+            ]
+          },
+          "stemZh": "A：和别人一起吃饭时，人们不应该做什么？\nB：______。"
         }
       ]
     },

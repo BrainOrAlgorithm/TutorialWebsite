@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
               "discover v. 发现"
             ]
           },
-          "stemZh": "第 1 段中画线的单词“<u>**detect**</u>”最可能是什么意思？",
+          "stemZh": "第 1 段中画线的单词“<u>detect</u>”最可能是什么意思？",
           "optionsZh": {
             "A": "警告。",
             "B": "吹。",
@@ -4008,6 +4008,56 @@ window.JINAN_PAPERS.push({
               "start simple 从简单开始",
               "build up 逐步建立；逐步累加"
             ]
+          },
+          "sit": {
+            "en": "Start simple and build up.",
+            "zh": "从简单开始，逐步累加。",
+            "ask": "这句话没有说“谁”，是在建议别人怎么做，所以不写主语（做这件事的人），直接用动词原形（动词没有变化的样子）开头。\n一共有两个动作：“从简单开始”和“逐步累加”，中间用 and 连起来。",
+            "parts": [
+              [
+                "Start simple",
+                "从简单开始",
+                "start 是“开始”，simple 是“简单的”。Start simple 是英文里现成的说法，意思是“从简单的做起”，中间不加 from。"
+              ],
+              [
+                "and",
+                "",
+                "中文用逗号隔开两个动作，英文要用 and（然后，并且）连起来。"
+              ],
+              [
+                "build up",
+                "逐步累加",
+                "build 是“建造”，build up 是固定搭配，意思是“一点一点地增加、积累”。它和前面的 Start 一样，用动词原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Start with something simple and build up.",
+                "start with 是“从……开始”；something simple 是“简单的东西”，simple 放在 something 后面"
+              ],
+              [
+                "Start small and build up.",
+                "small 是“小的”，意思是“从小处做起”"
+              ],
+              [
+                "Start simple and build up step by step.",
+                "加了 step by step（一步一步地）"
+              ]
+            ],
+            "e": "不要写成 Start from simple。simple（简单的）是形容词（说明怎么样的词），这里不能直接放在 from 后面。想用 from，要写成 Start from something simple（从简单的东西开始）。也不要漏掉 and，两个动作要用 and 连起来。",
+            "k": "建议别人做两件事：动词原形 … and + 动词原形 …",
+            "w": [
+              [
+                "build up",
+                "phr.",
+                "逐步增加；积累"
+              ],
+              [
+                "simple",
+                "adj.",
+                "简单的"
+              ]
+            ]
           }
         },
         {
@@ -4044,6 +4094,57 @@ window.JINAN_PAPERS.push({
               "be satisfied / pleased with 对……满意",
               "railway n. 铁路"
             ]
+          },
+          "sit": {
+            "en": "I am very satisfied with this new railway.",
+            "zh": "我对这条新铁路非常满意。",
+            "ask": "先找出谁、怎么样：我，非常满意。“对这条新铁路”放到句子后面。\n说的是现在的感受，所以用一般现在时，主语 I 后面用 am。",
+            "parts": [
+              [
+                "I am",
+                "我",
+                "satisfied 是形容词，不是动词，所以前面要有 am。主语是 I，用 am。"
+              ],
+              [
+                "very satisfied",
+                "非常满意",
+                "satisfied 是“满意的”，very 是“非常”，放在它前面。"
+              ],
+              [
+                "with",
+                "对",
+                "be satisfied with 是固定搭配，意思是“对……满意”。中文的“对”在这里用 with。"
+              ],
+              [
+                "this new railway",
+                "这条新铁路",
+                "this 是“这”，new 是“新的”，railway 是“铁路”。英文的顺序和中文一样。"
+              ]
+            ],
+            "also": [
+              [
+                "I am very pleased with this new railway.",
+                "pleased 也是“满意的，高兴的”，后面同样接 with"
+              ],
+              [
+                "I'm very happy with this new railway.",
+                "happy with 也可以表示“对……满意”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 am，写成 I very satisfied；看到“对”就写 to 或 for。satisfied 后面用 with。",
+            "k": "对……满意：主语 + am / is / are + satisfied with + 事物",
+            "w": [
+              [
+                "be satisfied with",
+                "phr.",
+                "对……满意"
+              ],
+              [
+                "railway",
+                "n.",
+                "铁路"
+              ]
+            ]
           }
         },
         {
@@ -4057,7 +4158,8 @@ window.JINAN_PAPERS.push({
             "The road used to be narrow and dirty",
             "This road was narrow and dirty in the past.",
             "This road was narrow and dirty in the past",
-            "The road was narrow and dirty in the past."
+            "The road was narrow and dirty in the past.",
+            "In the past, this road was narrow and dirty."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 过去常常/过去曾经结构 used to be + adj.",
@@ -4069,6 +4171,53 @@ window.JINAN_PAPERS.push({
               "used to be 过去曾经是",
               "narrow adj. 狭窄的",
               "dirty adj. 脏的"
+            ]
+          },
+          "sit": {
+            "en": "This road used to be narrow and dirty.",
+            "zh": "这条路过去又窄又脏。",
+            "ask": "先找出谁、怎么样：这条路，又窄又脏。\n“过去”说明这是以前的样子，现在不这样了，用 used to 来写。\n“窄”和“脏”都是形容词，所以 used to 后面要加 be。",
+            "parts": [
+              [
+                "This road",
+                "这条路",
+                "this 是“这”，road 是“路”。中文的“条”不用写出来。"
+              ],
+              [
+                "used to be",
+                "过去",
+                "used to + 动词原形，说的是过去的情况，现在变了。后面的“窄、脏”是形容词，不是动词，所以要加上 be（是），用原形。"
+              ],
+              [
+                "narrow and dirty",
+                "又窄又脏",
+                "narrow 是“窄的”，dirty 是“脏的”。“又……又……”用 and 连起来就可以。"
+              ]
+            ],
+            "also": [
+              [
+                "This road was narrow and dirty in the past.",
+                "用过去式 was（是），再加 in the past（在过去）"
+              ]
+            ],
+            "e": "不要写成 This road used to narrow and dirty，漏了 be。也不要写成 This road is used to be，说“过去怎么样”时，used to 前面不加 is。",
+            "k": "过去是什么样：主语 + used to be + 形容词",
+            "w": [
+              [
+                "used to be",
+                "phr.",
+                "过去是"
+              ],
+              [
+                "narrow",
+                "adj.",
+                "窄的"
+              ],
+              [
+                "dirty",
+                "adj.",
+                "脏的"
+              ]
             ]
           }
         },
@@ -4098,6 +4247,62 @@ window.JINAN_PAPERS.push({
               "wonder v. 想知道",
               "whether / if conj. 是否",
               "support v. 支持"
+            ]
+          },
+          "sit": {
+            "en": "I wonder if you can support me.",
+            "zh": "我想知道你是否能支持我。",
+            "ask": "这句话有两层：“我想知道”和“你是否能支持我”，中间用 if（是否）连起来。\n说的是现在的想法，所以用一般现在时。\n整句是在说“我想知道”，不是直接提问，所以句末用句号。",
+            "parts": [
+              [
+                "I wonder",
+                "我想知道",
+                "wonder 是“想知道”。主语是 I，动词用原形。"
+              ],
+              [
+                "if",
+                "是否",
+                "if 在这里是“是否”，不是“如果”。它放在“你能支持我”这句话的前面。"
+              ],
+              [
+                "you",
+                "你",
+                "you 是后半句的主语。它要放在 can 前面，不能放到后面。"
+              ],
+              [
+                "can support me",
+                "能支持我",
+                "can 是“能”，后面接动词原形 support（支持）。“我”在动词后面要写成 me。"
+              ]
+            ],
+            "also": [
+              [
+                "I want to know whether you can support me.",
+                "want to know 也是“想知道”；whether 也是“是否”"
+              ],
+              [
+                "I wonder if you could support me.",
+                "用 could，语气更客气"
+              ]
+            ],
+            "e": "不要写成 I wonder if can you support me。if 后面按平常说话的顺序写，先写 you，再写 can。句末也不要写问号。",
+            "k": "想知道是否……：I wonder if + 主语 + 动词 …",
+            "w": [
+              [
+                "wonder",
+                "v.",
+                "想知道"
+              ],
+              [
+                "if",
+                "conj.",
+                "是否"
+              ],
+              [
+                "support",
+                "v.",
+                "支持"
+              ]
             ]
           }
         },
@@ -4129,6 +4334,67 @@ window.JINAN_PAPERS.push({
               "design v. 设计",
               "museum n. 博物馆"
             ]
+          },
+          "sit": {
+            "en": "It is creative of him to design this museum.",
+            "zh": "设计这座博物馆，他很有创意。",
+            "ask": "这句话说的是：他做了一件事（设计这座博物馆），从这件事看出他很有创意。\n做一件事能看出一个人怎么样，用 It is + 形容词 + of + 人 + to + 动词原形。\n这是说现在对他的评价，所以用 is。",
+            "parts": [
+              [
+                "It is",
+                "",
+                "It 只是先放在开头占个位置，真正要说的事是后面的 to design this museum。中文里没有对应的字。"
+              ],
+              [
+                "creative",
+                "很有创意",
+                "creative 是形容词，意思是“有创意的”。中文的“很”可以不写出来，也可以加 very。"
+              ],
+              [
+                "of him",
+                "他",
+                "creative 说的是他这个人怎么样，所以人前面用 of。he（他）放在 of 后面，要写成 him。"
+              ],
+              [
+                "to design",
+                "设计",
+                "design 是“设计”。to + 动词原形，说明他做了什么事。"
+              ],
+              [
+                "this museum",
+                "这座博物馆",
+                "museum 是“博物馆”。中文的“座”不用写出来。"
+              ]
+            ],
+            "also": [
+              [
+                "It is very creative of him to design this museum.",
+                "加了 very（很）"
+              ],
+              [
+                "He is very creative to design this museum.",
+                "用 He（他）开头，意思差不多"
+              ]
+            ],
+            "e": "不要把 of him 写成 for him。形容词说的是人的特点时用 of，例如 kind（善良的）、clever（聪明的）、creative（有创意的）。说一件事对某人难不难、重不重要，才用 for。也不要写成 of he。",
+            "k": "做某事说明某人怎么样：It is + 形容词 + of + 人 + to + 动词原形",
+            "w": [
+              [
+                "creative",
+                "adj.",
+                "有创意的；有创造力的"
+              ],
+              [
+                "design",
+                "v.",
+                "设计"
+              ],
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ]
+            ]
           }
         },
         {
@@ -4156,6 +4422,67 @@ window.JINAN_PAPERS.push({
               "greatly adv. 极大地",
               "improve v. 改善；提高"
             ]
+          },
+          "sit": {
+            "en": "Have these changes greatly improved your life?",
+            "zh": "这些变化已经极大地改善了你们的生活吗？",
+            "ask": "先找出谁、做什么：这些变化，改善了你们的生活。\n“已经”说明事情做完了，对现在有影响，用现在完成时：have / has + 过去分词（和 have、has 连用的动词形式）。\n句末有“吗”，是问句，所以把 Have 放到最前面。",
+            "parts": [
+              [
+                "Have",
+                "已经",
+                "主语 these changes 是复数，所以用 Have，不用 Has。变成问句时，Have 放到最前面。Have 和后面的 improved 一起，表示“已经改善了”。"
+              ],
+              [
+                "these changes",
+                "这些变化",
+                "these 是“这些”，后面的名词用复数，所以 change（变化）加 s。"
+              ],
+              [
+                "greatly",
+                "极大地",
+                "great 是“大的，极好的”，加 ly 变成 greatly，意思是“极大地”，用来说明改善的程度。"
+              ],
+              [
+                "improved",
+                "改善了",
+                "improve 是“改善”，过去分词是加 d，写成 improved。前面有 Have，所以用过去分词。"
+              ],
+              [
+                "your life",
+                "你们的生活",
+                "your 是“你的”，也是“你们的”。life 是“生活”。"
+              ]
+            ],
+            "also": [
+              [
+                "Have these changes greatly improved your lives?",
+                "lives 是 life 的复数，说的是你们每个人的生活"
+              ],
+              [
+                "Have these changes improved your life a lot?",
+                "用 a lot（很多）代替 greatly，放在句末"
+              ]
+            ],
+            "e": "不要写成 Has these changes。changes 是复数，要用 Have。也不要写成 Have these changes improve，have 后面要用过去分词 improved。",
+            "k": "问是否已经做了：Have + 复数主语 + 过去分词 …?",
+            "w": [
+              [
+                "change",
+                "n.",
+                "变化"
+              ],
+              [
+                "greatly",
+                "adv.",
+                "极大地；非常"
+              ],
+              [
+                "improve",
+                "v.",
+                "改善；提高"
+              ]
+            ]
           }
         },
         {
@@ -4174,7 +4501,8 @@ window.JINAN_PAPERS.push({
             "It's necessary to get guidance from a teacher or coach.",
             "It is necessary to get advice from teachers or coaches.",
             "It is necessary to get instruction from teachers or coaches.",
-            "Getting guidance from teachers or coaches is necessary."
+            "Getting guidance from teachers or coaches is necessary.",
+            "To get guidance from teachers or coaches is necessary."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 形式主语句型 It is necessary to do sth. 与词块 get guidance from",
@@ -4186,6 +4514,57 @@ window.JINAN_PAPERS.push({
               "necessary adj. 必要的",
               "guidance n. 指导（不可数）",
               "coach n. 教练（复数 coaches）"
+            ]
+          },
+          "sit": {
+            "en": "It is necessary to get guidance from teachers or coaches.",
+            "zh": "从老师或教练那里获得指导是有必要的。",
+            "ask": "这句话说的是：做一件事（获得指导）是有必要的。\n要做的事比较长，英文常把它放到后面，前面先用 It is necessary 开头。\n说的是一般的道理，所以用一般现在时 is。",
+            "parts": [
+              [
+                "It is necessary",
+                "是有必要的",
+                "necessary 是“有必要的”。It 先放在开头占个位置，真正要说的事是后面的 to get guidance。"
+              ],
+              [
+                "to get guidance",
+                "获得指导",
+                "to + 动词原形，说明做什么事有必要。get 是“获得”，guidance 是“指导”，不能一个一个数，所以不加 a，也不加 s。"
+              ],
+              [
+                "from teachers or coaches",
+                "从老师或教练那里",
+                "from 是“从……那里”，or 是“或者”。coach（教练）以 ch 结尾，变复数时加 es，写成 coaches。"
+              ]
+            ],
+            "also": [
+              [
+                "Getting guidance from teachers or coaches is necessary.",
+                "把要做的事放到开头，get 写成 getting"
+              ],
+              [
+                "It is necessary to get guidance from a teacher or a coach.",
+                "老师和教练都只说一位，所以前面各加一个 a"
+              ]
+            ],
+            "e": "常见的错有两个：把 guidance 写成 guidances；把 coaches 写成 coachs。也不要写成 It is necessary get guidance，get 前面的 to 不能漏。",
+            "k": "做某事是有必要的：It is necessary to + 动词原形",
+            "w": [
+              [
+                "necessary",
+                "adj.",
+                "有必要的"
+              ],
+              [
+                "guidance",
+                "n.",
+                "指导（不可数）"
+              ],
+              [
+                "coach",
+                "n.",
+                "教练（复数 coaches）"
+              ]
             ]
           }
         },
@@ -4219,6 +4598,67 @@ window.JINAN_PAPERS.push({
               "studies n. 学业；功课",
               "schoolwork n. 学业；学校作业"
             ]
+          },
+          "sit": {
+            "en": "I believe reading has helped me a lot in my studies.",
+            "zh": "我相信阅读已经在学业方面帮了我很多。",
+            "ask": "这句话有两层：“我相信”和“阅读已经帮了我很多”。先写 I believe，再写相信的内容。\n“已经”说明从过去到现在一直有帮助，用现在完成时：has + 过去分词。\n“在学业方面”放到句子最后。",
+            "parts": [
+              [
+                "I believe",
+                "我相信",
+                "believe 是“相信”。说的是现在的想法，主语是 I，动词用原形。后面可以加 that，也可以不加。"
+              ],
+              [
+                "reading",
+                "阅读",
+                "read 是动词“读”。这里“阅读”是后半句的主语，动词要加 ing，写成 reading。"
+              ],
+              [
+                "has",
+                "已经",
+                "has 和后面的 helped 一起，表示“已经帮了”。reading 是一件事，所以用 has，不用 have。"
+              ],
+              [
+                "helped me a lot",
+                "帮了我很多",
+                "help（帮助）的过去分词是 helped，前面有 has，所以用它。“我”在动词后面写成 me。a lot 是“很多”，放在后面。"
+              ],
+              [
+                "in my studies",
+                "在学业方面",
+                "study 作名词是“学习，学业”。说各门功课时用复数，把 y 改成 i，再加 es，写成 studies。my（我的）要写上。"
+              ]
+            ],
+            "also": [
+              [
+                "I believe that reading has helped me a lot with my studies.",
+                "加了 that；help 人 with 事，是“在某件事上帮某人”"
+              ],
+              [
+                "I believe reading has helped me a lot with my schoolwork.",
+                "schoolwork 是“学校的功课”，不加 s"
+              ]
+            ],
+            "e": "不要写成 I believe read has helped me。read 是动词，不能直接作主语，要写成 reading。也不要写成 reading have helped，reading 是一件事，用 has。",
+            "k": "我相信某事已经帮了我：I believe + 动词 -ing + has helped me …",
+            "w": [
+              [
+                "believe",
+                "v.",
+                "相信"
+              ],
+              [
+                "reading",
+                "n.",
+                "阅读"
+              ],
+              [
+                "study",
+                "n.",
+                "学业；学习（复数 studies）"
+              ]
+            ]
           }
         },
         {
@@ -4250,6 +4690,67 @@ window.JINAN_PAPERS.push({
               "live adj. 直播的",
               "from space 从太空"
             ]
+          },
+          "sit": {
+            "en": "She is the first woman to give a live lesson from space.",
+            "zh": "她是第一位从太空上直播授课的女性。",
+            "ask": "先写最主要的意思：她是第一位女性。\n“从太空上直播授课的”说明是怎样的女性，中文放在“女性”前面，英文要放到 woman 后面，用 to + 动词原形。\n说的是她是谁，用一般现在时 is。",
+            "parts": [
+              [
+                "She is",
+                "她是",
+                "主语 She（她）只有一个人，用 is。"
+              ],
+              [
+                "the first",
+                "第一位",
+                "first 是“第一”。这里说“第一位”，first 前面要加 the。"
+              ],
+              [
+                "woman",
+                "女性",
+                "woman 是“女性，女人”。只说一位，所以用 woman，不用复数 women。"
+              ],
+              [
+                "to give a live lesson",
+                "直播授课",
+                "the first + 人 + to + 动词原形，是“第一个做某事的人”。give a lesson 是“上课，授课”。live 在这里是形容词“现场直播的”，里面的 i 和 five（五）里的 i 读音一样。"
+              ],
+              [
+                "from space",
+                "从太空上",
+                "from 是“从”，space 是“太空”。作“太空”讲时，space 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "She was the first woman to give a live lesson from space.",
+                "用过去式 was，因为这件事已经发生了"
+              ],
+              [
+                "She is the first woman to teach a live class from space.",
+                "teach a class 也是“上课，授课”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 She is first woman；按中文的顺序，把“从太空上直播授课”放到 woman 前面。英文要先写 the first woman，再写 to give a live lesson。",
+            "k": "第一个做某事的人：the first + 人 + to + 动词原形",
+            "w": [
+              [
+                "live",
+                "adj.",
+                "现场直播的"
+              ],
+              [
+                "space",
+                "n.",
+                "太空"
+              ],
+              [
+                "give a lesson",
+                "phr.",
+                "授课；上课"
+              ]
+            ]
           }
         },
         {
@@ -4277,6 +4778,63 @@ window.JINAN_PAPERS.push({
               "love for 对……的热爱",
               "research n. 研究（不可数）",
               "live on 继续存在；延续下去"
+            ]
+          },
+          "sit": {
+            "en": "His love for work and research lives on in his students.",
+            "zh": "他对工作和研究的热爱在他的学生身上延续下去。",
+            "ask": "先找出什么、怎么样：“他的热爱”延续下去。“对工作和研究的”说明是对什么的热爱，英文放到 love 后面。\n说的是现在的情况，所以用一般现在时。\n主语是 love（热爱），是一样东西，所以动词后面要加 s。",
+            "parts": [
+              [
+                "His",
+                "他",
+                "后面的 love 是名词“热爱”，“他的热爱”要用 His（他的），不用 He。"
+              ],
+              [
+                "love",
+                "热爱",
+                "love 在这里是名词，意思是“热爱”，是整句话的主语。"
+              ],
+              [
+                "for work and research",
+                "对工作和研究",
+                "love for + 事物，是“对……的热爱”。work 是“工作”，research 是“研究”，这里都不加 s。"
+              ],
+              [
+                "lives on",
+                "延续下去",
+                "live on 是固定搭配，意思是“继续存在，延续下去”。主语 His love 是一样东西，所以 live 加 s，写成 lives。"
+              ],
+              [
+                "in his students",
+                "在他的学生身上",
+                "in 在这里是“在……身上”。学生不止一个，所以 student 加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "His love of work and research continues in his students.",
+                "love of 也是“对……的热爱”；continue 是“继续”，也要加 s"
+              ]
+            ],
+            "e": "不要写成 live on，漏了 s。work and research 是两样东西，但它们不是主语，主语是 His love（他的热爱），所以动词要加 s。",
+            "k": "对某事的热爱延续下去：one's love for + 事物 + lives on",
+            "w": [
+              [
+                "live on",
+                "phr.",
+                "继续存在；延续"
+              ],
+              [
+                "research",
+                "n.",
+                "研究"
+              ],
+              [
+                "love for",
+                "phr.",
+                "对……的热爱"
+              ]
             ]
           }
         }

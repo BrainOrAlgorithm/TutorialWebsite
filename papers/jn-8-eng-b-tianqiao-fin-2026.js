@@ -1529,7 +1529,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"But I didn't know how to start,\" said Zhu.",
-          "zh": "“可是我不知道该从哪里做起。”Zhu 说。",
+          "zh": "“可是我不知道该怎么开始。”Zhu 说。",
           "words": [
             {
               "w": "how to do sth.",
@@ -1707,7 +1707,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If we don't act quickly, the number of stray animals will grow and put public health and safety at risk.",
-          "zh": "如果我们不迅速行动，流浪动物的数量就会不断增长，并使公众的健康和安全面临危险。",
+          "zh": "如果我们不迅速行动，流浪动物的数量就会增长，并使公众的健康和安全面临危险。",
           "words": [
             {
               "w": "act",
@@ -2298,7 +2298,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Also, not many people know about this amazing place because it's far from big cities.",
-          "zh": "此外，知道这个神奇地方的人并不多，因为它远离大城市。",
+          "zh": "此外，知道这个令人惊叹的地方的人并不多，因为它远离大城市。",
           "words": [
             {
               "w": "know about",
@@ -2661,7 +2661,7 @@ window.JINAN_PAPERS.push({
             "A": "安全游览沙漠的方法。",
             "B": "世界各地的伟大奇观。",
             "C": "非洲沙漠中的巨石。",
-            "D": "神奇的撒哈拉之眼。"
+            "D": "令人惊叹的撒哈拉之眼。"
           }
         }
       ],
@@ -2995,12 +2995,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And the researchers found that when people understand ideas more easily, they are likely to see the speaker as more skilled, confident and believable.",
-          "zh": "研究人员还发现，当人们更容易理解观点时，他们往往会认为演讲者更有技巧、更自信、更可信。",
+          "zh": "研究人员还发现，当人们更容易理解观点时，他们很可能会认为演讲者更有技巧、更自信、更可信。",
           "words": [
             {
               "w": "be likely to do sth.",
               "pos": "phr.",
-              "zh": "可能做某事；往往会"
+              "zh": "很可能做某事"
             },
             {
               "w": "see ... as ...",
@@ -3288,7 +3288,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Drink a cup of warm milk!",
-          "zh": "喝一杯热牛奶吧！"
+          "zh": "喝一杯温牛奶吧！"
         },
         {
           "key": "C",
@@ -3574,7 +3574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For many people, reading a book also means they won't be looking at a phone or computer screen.",
-          "zh": "对许多人来说，读书还意味着他们不会一直盯着手机或电脑屏幕。",
+          "zh": "对许多人来说，读书还意味着他们不会去看手机或电脑屏幕。",
           "words": [
             {
               "w": "mean",
@@ -3608,7 +3608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Of course, this means that reading an e-book on a screen probably won't have the same positive effect on sleep.",
-          "zh": "当然，这也意味着在屏幕上读电子书，可能就不会对睡眠产生同样的积极作用了。",
+          "zh": "当然，这意味着在屏幕上读电子书，可能就不会对睡眠产生同样的积极作用了。",
           "words": [
             {
               "w": "of course",
@@ -3681,7 +3681,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's a simple way to turn your nights into restful ones and start your days with more energy.",
-          "zh": "这是一个让你夜晚睡得安稳、白天精力更充沛的简单方法。",
+          "zh": "这是一个让你夜晚睡得安稳，并以更充沛的精力开始每一天的简单方法。",
           "words": [
             {
               "w": "restful",
@@ -3698,7 +3698,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "B. Drink a cup of warm milk!",
-          "zh": "B. 喝一杯热牛奶吧！（未选用的多余选项）",
+          "zh": "B. 喝一杯温牛奶吧！（未选用的多余选项）",
           "words": [
             {
               "w": "warm",
@@ -4388,7 +4388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Through her care, the yard becomes a living work of art that [[54|changes]] with every season.",
-          "zh": "在她的精心照料下，院子变成了一件随季节变换的“活的艺术品”。",
+          "zh": "在她的照料下，院子变成了一件随季节变换的“活的艺术品”。",
           "words": [
             {
               "w": "through",
@@ -4898,7 +4898,7 @@ window.JINAN_PAPERS.push({
               "living adj. 活的"
             ]
           },
-          "stemZh": "第 54 空：在她的精心照料下，院子变成了一件随着每个季节而______的“活的艺术品”。",
+          "stemZh": "第 54 空：在她的照料下，院子变成了一件随着每个季节而______的“活的艺术品”。",
           "optionsZh": {
             "A": "出现",
             "B": "生长；变得",
@@ -5718,7 +5718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now he [[74|has created]] his own style already.",
-          "zh": "现在，他已经形成了自己的风格。",
+          "zh": "现在，他已经创造出了自己的风格。",
           "words": [
             {
               "w": "style",
@@ -5768,7 +5768,8 @@ window.JINAN_PAPERS.push({
               "begin – began – begun",
               "high school 高中"
             ]
-          }
+          },
+          "stemZh": "第 66 空：他对汉语的热爱在他上高中时以一种很简单的方式______ (begin)。"
         },
         {
           "id": "67",
@@ -5787,7 +5788,8 @@ window.JINAN_PAPERS.push({
               "one of ……之一",
               "give a speech 做演讲"
             ]
-          }
+          },
+          "stemZh": "第 67 空：在高中时，他的一位______ (classmate) 用汉语做了一次演讲。"
         },
         {
           "id": "68",
@@ -5808,7 +5810,8 @@ window.JINAN_PAPERS.push({
               "attract v. 吸引",
               "not ... a word 一个字也不……"
             ]
-          }
+          },
+          "stemZh": "第 68 空：Raydis 一个字也听不懂，______它深深地吸引了他。"
         },
         {
           "id": "69",
@@ -5828,7 +5831,8 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "university n. 大学"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他对汉语非常______ (interest)，于是在 2015 年来到中国，在天津大学学习。"
         },
         {
           "id": "70",
@@ -5848,7 +5852,8 @@ window.JINAN_PAPERS.push({
               "hear from 收到……的来信 / 消息",
               "enjoy v. 欣赏"
             ]
-          }
+          },
+          "stemZh": "第 70 空：住在天津期间，他收到一位朋友的消息，这位朋友邀请他______ (enjoy) 相声。"
         },
         {
           "id": "71",
@@ -5868,7 +5873,8 @@ window.JINAN_PAPERS.push({
               "determine to do sth. 决心做某事",
               "artist n. 艺术家"
             ]
-          }
+          },
+          "stemZh": "第 71 空：不久，他下定决心______著名艺术家学习。"
         },
         {
           "id": "72",
@@ -5888,7 +5894,8 @@ window.JINAN_PAPERS.push({
               "create v. 创作",
               "piece n. （一件）作品"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他甚至______ (he) 创作了作品。"
         },
         {
           "id": "73",
@@ -5908,7 +5915,8 @@ window.JINAN_PAPERS.push({
               "program n. 项目；节目",
               "introduce sth. to sb. 向某人介绍某物"
             ]
-          }
+          },
+          "stemZh": "第 73 空：后来，Franco 参加了______向说西班牙语的人介绍相声的项目。"
         },
         {
           "id": "74",
@@ -5928,7 +5936,8 @@ window.JINAN_PAPERS.push({
               "style n. 风格",
               "already adv. 已经"
             ]
-          }
+          },
+          "stemZh": "第 74 空：现在，他已经______ (create) 自己的风格。"
         },
         {
           "id": "75",
@@ -5948,7 +5957,8 @@ window.JINAN_PAPERS.push({
               "laugh n. 笑；笑声",
               "believe v. 相信"
             ]
-          }
+          },
+          "stemZh": "第 75 空：他相信，开怀一笑能把人们聚到一起，而这______ (be) 他的工作中最美好的地方。"
         }
       ],
       "handout": {
@@ -6021,7 +6031,8 @@ window.JINAN_PAPERS.push({
               "What's wrong with ...? ……怎么了？",
               "What's the matter with ...? ……怎么了？"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 他肚子疼。他吃了太多冷的食物。"
         },
         {
           "id": "77",
@@ -6055,7 +6066,8 @@ window.JINAN_PAPERS.push({
               "meter n. 米（英式 metre）",
               "Lake Baikal 贝加尔湖"
             ]
-          }
+          },
+          "stemZh": "A: 贝加尔湖有多深？\nB: ______。"
         },
         {
           "id": "78",
@@ -6092,7 +6104,8 @@ window.JINAN_PAPERS.push({
               "paint v. （用颜料）画",
               "relaxed adj. 放松的"
             ]
-          }
+          },
+          "stemZh": "A: 昨天暴风雨来的时候，Lily 正在做什么？\nB: ______。这让她感到放松。"
         },
         {
           "id": "79",
@@ -6127,7 +6140,8 @@ window.JINAN_PAPERS.push({
               "shake hands 握手",
               "by doing 通过……方式"
             ]
-          }
+          },
+          "stemZh": "A: 在中国，你们怎样和人打招呼？\nB: ______。"
         },
         {
           "id": "80",
@@ -6151,7 +6165,8 @@ window.JINAN_PAPERS.push({
               "live in 住在",
               "such a + adj. + n. 如此……的……"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 我已经在那里住了 10 年了。那是一座如此美丽的城市。"
         }
       ],
       "handout": {
@@ -6319,7 +6334,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "回到那次经历：方法奏效，走出负面情绪",
-            "detail": "题目要求“适当加入细节，使内容充实、行文连贯”。介绍完方法，用两句把它和第 2 段的经历连起来：They worked that time, too.（那一次它们也奏效了——work 在这里是“起作用”；that time 是时间标志，提示时态切回一般过去时）。Soon I felt better and went over my mistakes.（很快我就好多了，还认真分析了错题——go over 意为“仔细检查、复习”）。这样经历有了结局，也说明积极心态让人“面对困难”，呼应第 1 段。",
+            "detail": "题目要求“适当加入细节，使内容充实、行文连贯”。介绍完方法，用两句把它和第 2 段的经历连起来：They worked that time, too.（那一次它们也奏效了——work 在这里是“起作用”；that time 是时间标志，提示时态切回一般过去时）。Soon I felt better and went over my mistakes.（很快我就感觉好些了，并仔细检查了自己的错误——go over 意为“仔细检查、复习”）。这样经历有了结局，也说明积极心态让人“面对困难”，呼应第 1 段。",
             "write": [
               "They worked that time, too.",
               "Soon I felt better and went over my mistakes."
@@ -6514,7 +6529,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "仔细检查；复习",
             "inEssay": "went over my mistakes",
-            "inEssayZh": "认真分析了自己的错题"
+            "inEssayZh": "仔细检查了自己的错误"
           },
           {
             "w": "smile at life",
@@ -6527,7 +6542,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "It helps us face difficulties bravely and keeps us healthy and happy.",
-            "zh": "它帮助我们勇敢地面对困难，并让我们保持身心健康、快乐。",
+            "zh": "它帮助我们勇敢地面对困难，并让我们保持健康和快乐。",
             "pattern": "sth. helps sb. do … and keeps sb. + adj.",
             "note": "一句话给出两个理由，写“重要性”最省字。迁移：Reading helps us learn more and keeps us curious."
           },
@@ -6603,7 +6618,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It helps us face difficulties bravely and keeps us healthy and happy.",
-          "zh": "它帮助我们勇敢地面对困难，并让我们保持身心健康、快乐。",
+          "zh": "它帮助我们勇敢地面对困难，并让我们保持健康和快乐。",
           "words": [
             {
               "w": "help sb. do sth.",
@@ -6716,9 +6731,9 @@ window.JINAN_PAPERS.push({
               "zh": "忘记"
             },
             {
-              "w": "worries",
+              "w": "worry",
               "pos": "n.",
-              "zh": "烦恼（worry 的复数）"
+              "zh": "烦恼（复数 worries）"
             }
           ]
         },
@@ -6754,7 +6769,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Soon I felt better and went over my mistakes.",
-          "zh": "很快我就感觉好多了，并认真分析了自己的错题。",
+          "zh": "很快我就感觉好些了，并仔细检查了自己的错误。",
           "words": [
             {
               "w": "feel better",

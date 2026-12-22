@@ -4302,7 +4302,8 @@ window.JINAN_PAPERS.push({
               "precious 珍贵的",
               "folk art 民间艺术"
             ]
-          }
+          },
+          "stemZh": "在扬州，一群年轻的艺术家正在使用数字技术______ (protect) 这门古老的艺术。"
         },
         {
           "id": "67",
@@ -4320,7 +4321,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "researcher 研究员"
             ]
-          }
+          },
+          "stemZh": "王娜，28岁，是______艺术研究员，她在当地一家剪纸博物馆工作。"
         },
         {
           "id": "68",
@@ -4339,7 +4341,8 @@ window.JINAN_PAPERS.push({
               "digital model 数字模型",
               "pattern 图案；纹样"
             ]
-          }
+          },
+          "stemZh": "然后他们______ (make) 数字模型，来帮助电脑学习图案的风格，并收集关于它们的故事。"
         },
         {
           "id": "69",
@@ -4357,7 +4360,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "send... into... 把……送入/输入……"
             ]
-          }
+          },
+          "stemZh": "当人们想了解一件特别的剪纸作品时，这件作品会先______ (send) 进电脑，然后系统就开始它的快速检查。"
         },
         {
           "id": "70",
@@ -4376,7 +4380,8 @@ window.JINAN_PAPERS.push({
               "search for 搜索；查找",
               "in seconds 几秒钟内"
             ]
-          }
+          },
+          "stemZh": "系统在几秒钟内______ (search) 相似的作品，以及和这件作品有联系的故事。"
         },
         {
           "id": "71",
@@ -4394,7 +4399,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "or even 或者甚至"
             ]
-          }
+          },
+          "stemZh": "多年前，这项工作要花人们很多个小时，______甚至好几个星期。"
         },
         {
           "id": "72",
@@ -4413,7 +4419,8 @@ window.JINAN_PAPERS.push({
               "be of great value 极具价值",
               "replace 取代；代替"
             ]
-          }
+          },
+          "stemZh": "“数字技术对剪纸爱好者有很大的______ (valuable)，但是它不能完全取代人类艺术家，”王娜说。"
         },
         {
           "id": "73",
@@ -4432,7 +4439,8 @@ window.JINAN_PAPERS.push({
               "by itself 独自；靠它自己",
               "store v. 储存"
             ]
-          }
+          },
+          "stemZh": "电脑储存了大量的图案，但是它不擅长______ (it) 创造温暖的新想法。"
         },
         {
           "id": "74",
@@ -4450,7 +4458,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in the past few years 在过去几年里"
             ]
-          }
+          },
+          "stemZh": "在过去的几年里，数字工具在保存作品方面______ (help) 很多忙。"
         },
         {
           "id": "75",
@@ -4469,7 +4478,8 @@ window.JINAN_PAPERS.push({
               "truly adv. 真正地",
               "creativity 创造力"
             ]
-          }
+          },
+          "stemZh": "然而，它们几乎不能告诉我们这些美丽的图案______ (true) 是什么意思。"
         }
       ],
       "translation": [
@@ -4879,7 +4889,64 @@ window.JINAN_PAPERS.push({
               "narrow 狭窄的",
               "rough 崎岖不平的"
             ]
-          }
+          },
+          "sit": {
+            "en": "The roads used to be narrow.",
+            "zh": "那些路以前很窄。",
+            "see": "图里是一个村子，几座房子中间有一条弯弯曲曲的小路，路很窄。",
+            "ask": "A 问 What did the roads use to be like in your village before?（以前你们村里的路是什么样的？）be like 问的是样子，所以 B 要说路以前是什么样。\nA 用了 did … use to，问的是以前的情况，所以 B 用 used to be（以前是）来回答。",
+            "parts": [
+              [
+                "The roads",
+                "那些路",
+                "road 是“路”。A 问的是 the roads（那些路），不止一条，所以 B 也写 roads，后面有 s。"
+              ],
+              [
+                "used to be",
+                "以前",
+                "used to + 动词原形，表示“以前是这样，现在不是了”。动词原形就是没有变化的样子，这里是 be（是）。"
+              ],
+              [
+                "narrow",
+                "很窄",
+                "narrow 是形容词，意思是“窄的”，用来说路的样子，放在 be 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "They used to be narrow.",
+                "用 They（它们）代替 The roads"
+              ],
+              [
+                "The roads used to be dirty.",
+                "dirty 是“脏的”，图里的路看起来是土路，这样写也对"
+              ],
+              [
+                "The roads used to be rough.",
+                "rough 是“不平的”"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 The roads use to be narrow。A 句里有 did，所以写 use；回答里没有 did，要写 used。二是写成 used to narrow，漏掉了 be（是）。narrow 在这里是形容词，前面要有 be。",
+            "k": "说以前的样子：主语 + used to be + 形容词",
+            "w": [
+              [
+                "narrow",
+                "adj.",
+                "窄的"
+              ],
+              [
+                "used to",
+                "phr.",
+                "过去……（现在不这样了），后面接动词原形"
+              ],
+              [
+                "rough",
+                "adj.",
+                "不平的；粗糙的"
+              ]
+            ]
+          },
+          "stemZh": "A：以前你们村里的路是什么样的？\nB：______。"
         },
         {
           "id": "77",
@@ -4911,7 +4978,69 @@ window.JINAN_PAPERS.push({
               "look up to 敬仰；钦佩",
               "historian 历史学家"
             ]
-          }
+          },
+          "sit": {
+            "en": "Who do you admire the most?",
+            "zh": "你最钦佩谁？",
+            "see": "图里是一位古代人物的画像，他留着胡子，穿着古代的衣服。看 B 的话可以知道，他是司马迁。",
+            "ask": "B 先回答 Sima Qian（司马迁），是一个人的名字，所以 A 问的是“谁”，用 Who 开头。\nB 接着说喜欢他写的《史记》，还说他是最著名的历史学家之一，这是在称赞他，所以 A 问的是“你最钦佩谁”。\nB 说的 I love（我爱）、I think（我认为）是现在的想法，所以 A 用一般现在时，用 do 来提问。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "问人是谁，用 Who 开头。"
+              ],
+              [
+                "do you",
+                "你",
+                "一般现在时的问句，主语是 you（你），动词是 admire（钦佩），就在 you 前面加 do 来提问。"
+              ],
+              [
+                "admire",
+                "钦佩",
+                "admire 是动词，意思是“钦佩”。前面有 do，所以用原形，不用变。"
+              ],
+              [
+                "the most",
+                "最",
+                "the most 放在句子最后，表示“最”。admire … the most 就是“最钦佩……”。"
+              ]
+            ],
+            "also": [
+              [
+                "Who do you look up to the most?",
+                "look up to 是“敬仰”，这里的 to 不能丢"
+              ],
+              [
+                "Who do you respect the most?",
+                "respect 是“尊敬”"
+              ],
+              [
+                "Who is your favorite historian?",
+                "换个问法：“你最喜欢的历史学家是谁”"
+              ]
+            ],
+            "e": "不要写成 Who are you admire the most? admire（钦佩）是动词，提问时前面用 do，不用 are。也不要漏掉 do，写成 Who you admire the most?",
+            "k": "问最钦佩、最尊敬谁：Who do you + 动词原形 + the most?",
+            "w": [
+              [
+                "admire",
+                "v.",
+                "钦佩；仰慕"
+              ],
+              [
+                "look up to",
+                "phr.",
+                "敬仰"
+              ],
+              [
+                "historian",
+                "n.",
+                "历史学家"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：司马迁。我非常喜欢他写的《史记》这本书，我认为他是最著名的历史学家之一。"
         },
         {
           "id": "78",
@@ -4930,7 +5059,9 @@ window.JINAN_PAPERS.push({
             "He likes doing experiments.",
             "Jack likes doing experiments.",
             "He learns physics well by doing hands-on experiments.",
-            "Jack learns physics well by doing hands-on experiments."
+            "Jack learns physics well by doing hands-on experiments.",
+            "Jack learns it well by doing experiments.",
+            "Jack learns it by doing experiments."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · by doing sth. 表达学习方式（九上 Unit 1 核心句型）",
@@ -4942,7 +5073,65 @@ window.JINAN_PAPERS.push({
               "by doing sth. 通过做某事",
               "do experiments 做实验"
             ]
-          }
+          },
+          "sit": {
+            "en": "He learns physics well by doing experiments.",
+            "zh": "他通过做实验学好物理。",
+            "see": "图里有两个学生，戴着护目镜，穿着实验服，正在做实验。桌上有试管、烧杯和量筒。",
+            "ask": "A 问 How does Jack learn physics well?（杰克是怎么学好物理的？）How（怎么）问的是方法，看图可以知道方法是做实验。\nA 用的是 does，说的是平时的情况，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Jack（杰克）。"
+              ],
+              [
+                "learns physics well",
+                "学好物理",
+                "learn 是“学”，physics 是“物理”，well 是“好”，放在 physics 后面。主语 He 只有一个人，所以 learn 后面要加 s。physics 后面的 s 是这个词本来就有的，不能去掉。"
+              ],
+              [
+                "by",
+                "通过",
+                "by 在这里是“通过（某种方法）”。用 How 问方法时，常用 by 来回答。"
+              ],
+              [
+                "doing experiments",
+                "做实验",
+                "do experiments 是“做实验”。by 后面的动词要加 -ing，所以 do 写成 doing。experiment 是“实验”，做的不止一次，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He learns it by doing experiments.",
+                "用 it（它）代替 physics，省掉 well"
+              ],
+              [
+                "He does experiments.",
+                "直接说他做什么：“他做实验”。do 要变成 does"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 by do experiments，by 后面的动词要写成 doing。二是写成 He learn physics，主语 He 只有一个人，要写 learns。",
+            "k": "回答方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "experiment",
+                "n.",
+                "实验"
+              ],
+              [
+                "physics",
+                "n.",
+                "物理"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ]
+            ]
+          },
+          "stemZh": "A：杰克是怎么学好物理的？\nB：______。"
         },
         {
           "id": "79",
@@ -4975,7 +5164,65 @@ window.JINAN_PAPERS.push({
               "be used to do sth. 被用来做某事",
               "protect... (away) from... 保护……免受……"
             ]
-          }
+          },
+          "sit": {
+            "en": "They are used to protect our eyes.",
+            "zh": "它们是用来保护我们的眼睛的。",
+            "see": "图里是一副眼镜。A 说的是 sunglasses（太阳镜），所以这是一副太阳镜。",
+            "ask": "A 问 What are sunglasses used to do?（太阳镜是用来做什么的？）B 要说出太阳镜的用处：保护眼睛。\nA 用的是 are used to，说的是一直都有的用处，所以 B 也用一般现在时，照着写 are used to。",
+            "parts": [
+              [
+                "They",
+                "它们",
+                "They（它们）代替 A 句里的 sunglasses（太阳镜）。sunglasses 是复数，所以用 They，不用 It。"
+              ],
+              [
+                "are used to",
+                "是用来",
+                "use 是“使用”，used 是它的过去分词（动词的一种变化，可以和 have、be 连用）。are used 是“被使用”，后面接 to + 动词原形，合起来就是“被用来做……”。They 是复数，所以用 are。"
+              ],
+              [
+                "protect",
+                "保护",
+                "protect 是动词，意思是“保护”。前面有 to，所以用原形。"
+              ],
+              [
+                "our eyes",
+                "我们的眼睛",
+                "our 是“我们的”。eye 是“眼睛”，每个人有两只，所以写 eyes。"
+              ]
+            ],
+            "also": [
+              [
+                "They are used to protect our eyes from the sun.",
+                "protect … from … 是“保护……不受……的伤害”，the sun 是“太阳”"
+              ],
+              [
+                "Sunglasses are used to protect our eyes from strong sunlight.",
+                "strong sunlight 是“强烈的阳光”"
+              ]
+            ],
+            "e": "不要漏掉 are。写成 They used to protect our eyes，意思就变成“它们以前保护我们的眼睛”了。也不要写成 are used to protecting，那是“习惯做……”的意思。",
+            "k": "说用处：东西 + is / are used to + 动词原形",
+            "w": [
+              [
+                "be used to do",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "protect",
+                "v.",
+                "保护"
+              ],
+              [
+                "sunglasses",
+                "n.",
+                "太阳镜（总是用复数）"
+              ]
+            ]
+          },
+          "stemZh": "A：太阳镜是用来做什么的？\nB：______。"
         },
         {
           "id": "80",
@@ -5003,7 +5250,60 @@ window.JINAN_PAPERS.push({
               "own v. 拥有",
               "camera 照相机"
             ]
-          }
+          },
+          "sit": {
+            "en": "How long have you had the camera?",
+            "zh": "你有这台相机多久了？",
+            "see": "图里是一台相机。",
+            "ask": "B 回答 For about 2 years（大约两年），是一段时间，所以 A 问的是“多久”，用 How long 开头。\nB 又说 My parents bought it for me（我爸妈给我买的），it（它）指图里的相机，所以 A 问的是“你有这台相机多久了”。\n从两年前到现在一直都有，要用现在完成时：have + 过去分词。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "问一段时间有多长，用 How long。"
+              ],
+              [
+                "have you had",
+                "你有",
+                "had 是 have（有）的过去分词。变成问句时，前面那个 have 放到 you 前面。前一个 have 用来提问，后一个 had 才是“有”，两个都不能少。"
+              ],
+              [
+                "the camera",
+                "这台相机",
+                "camera 是“相机”。两个人都知道说的是哪一台，所以前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long have you owned this camera?",
+                "own 是“拥有”，owned 是它的过去分词"
+              ],
+              [
+                "How long have you kept the camera?",
+                "keep 是“留着；保存”，kept 是它的过去分词"
+              ]
+            ],
+            "e": "不要写成 How long have you bought the camera? buy（买）是一下子就做完的事，不能一直持续两年，所以不能和 How long 这样用。“有”可以一直持续，所以用 had。",
+            "k": "问有了多久：How long have you had + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "camera",
+                "n.",
+                "照相机"
+              ],
+              [
+                "own",
+                "v.",
+                "拥有"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：大约两年了。我爸妈买来送给我当生日礼物的。"
         }
       ]
     },

@@ -4683,7 +4683,58 @@ window.JINAN_PAPERS.push({
               "at seven o'clock 在七点整"
             ]
           },
-          "stemZh": "A: 保罗什么时候去上班？\nB: ______。"
+          "stemZh": "A: 保罗什么时候去上班？\nB: ______。",
+          "sit": {
+            "en": "He goes to work at 7:00.",
+            "zh": "他 7 点去上班。",
+            "see": "图里是一个钟，短针指着 7，长针指着 12，时间是 7 点整。",
+            "ask": "A 问 When does Paul go to work?（保罗什么时候去上班？）When（什么时候）问的是时间，看图可以知道是 7 点。\nA 用的是 does，说的是每天都这样，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Paul（保罗）。"
+              ],
+              [
+                "goes to work",
+                "去上班",
+                "go to work 是固定搭配，意思是“去上班”，work 前面不加 the。主语 He 只有一个人，所以 go 后面要加 es，写成 goes。"
+              ],
+              [
+                "at 7:00",
+                "7 点",
+                "说“在几点”，前面用 at。7:00 也可以写成 seven o'clock。"
+              ]
+            ],
+            "also": [
+              [
+                "He goes to work at seven o'clock.",
+                "把 7:00 写成单词"
+              ],
+              [
+                "Paul goes to work at 7:00.",
+                "不用 He，直接写名字"
+              ],
+              [
+                "He usually goes to work at 7:00.",
+                "加上 usually（通常），放在 goes 前面"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 He go to work，主语 He 只有一个人，要写 goes。二是写成 in 7:00 或 on 7:00，说几点用 at。",
+            "k": "回答时间：主语 + 动词 + at + 几点",
+            "w": [
+              [
+                "go to work",
+                "phr.",
+                "去上班"
+              ],
+              [
+                "o'clock",
+                "adv.",
+                "……点钟"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4714,7 +4765,63 @@ window.JINAN_PAPERS.push({
               "since last year 自从去年以来"
             ]
           },
-          "stemZh": "A: ______？\nB: 从去年到现在，大约 500 棵树。"
+          "stemZh": "A: ______？\nB: 从去年到现在，大约 500 棵树。",
+          "sit": {
+            "en": "How many trees have they planted since last year?",
+            "zh": "从去年到现在，他们种了多少棵树？",
+            "see": "图里有几个孩子在种树，有人扶着小树，有人拿着铁锹。",
+            "ask": "B 回答 About 500 trees（大约 500 棵树），是一个数量，所以 A 问的是“多少棵树”，用 How many trees 开头。\nB 又说 since last year（从去年到现在），这段时间一直算到现在，所以用现在完成时：have + 过去分词（动词的一种变化，跟在 have 后面用）。\n图里是几个孩子在种树，所以 A 问的是“他们种了多少棵树”。",
+            "parts": [
+              [
+                "How many trees",
+                "多少棵树",
+                "问能一个一个数的东西有多少，用 How many。后面的名词用复数，所以 tree（树）要加 s。"
+              ],
+              [
+                "have they planted",
+                "他们种了",
+                "plant 是“种”，planted 是它的过去分词。they（他们）指图里种树的孩子。变成问句时，have 放到 they 前面。"
+              ],
+              [
+                "since last year",
+                "从去年到现在",
+                "since 是“自从”，last year 是“去年”。since + 过去的时间，说的是从那时一直到现在。"
+              ]
+            ],
+            "also": [
+              [
+                "How many trees have you planted since last year?",
+                "把 they（他们）换成 you（你们），问的是 B 和同伴们种了多少"
+              ],
+              [
+                "How many trees have been planted since last year?",
+                "不说是谁种的。have been planted 是“被种下”，整句的意思是“从去年到现在，有多少棵树被种下了”"
+              ],
+              [
+                "How many trees have the students planted?",
+                "the students 是“学生们”，省掉了 since last year"
+              ]
+            ],
+            "e": "不要写成 How many trees did they plant since last year? since last year 要一直算到现在，用 have … planted，不用 did。也不要忘了给 tree 加 s。",
+            "k": "问到现在做了多少：How many + 复数名词 + have they + 过去分词 …?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "since",
+                "prep.",
+                "自从"
+              ],
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4745,7 +4852,69 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝"
             ]
           },
-          "stemZh": "A: ______？\nB: 我会为我妈妈做一顿美味的饭菜。"
+          "stemZh": "A: ______？\nB: 我会为我妈妈做一顿美味的饭菜。",
+          "sit": {
+            "en": "What will you do for your mother on Mother's Day?",
+            "zh": "母亲节那天你会为你妈妈做什么？",
+            "see": "图里是一位妈妈和一个孩子靠在一起，左上角写着“母亲节快乐”。",
+            "ask": "B 回答 I'll cook a delicious meal for my mother（我会为我妈妈做一顿美味的饭菜），说的是要做的事，所以 A 问的是“你会做什么”，用 What 开头。\nI'll 是 I will（我会）的缩写，说的是将来的事，所以 A 也用 will 来提问。\n图里写着“母亲节快乐”，所以 A 问的是在母亲节做什么。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问做什么事，用 What 开头。"
+              ],
+              [
+                "will you",
+                "你会",
+                "will 是“会；将要”，说的是将来的事。变成问句时，will 放到 you 前面。"
+              ],
+              [
+                "do",
+                "做",
+                "do 是“做”。前面有 will，所以用原形（动词没有变化的样子）。"
+              ],
+              [
+                "for your mother",
+                "为你妈妈",
+                "for 是“为；给”。B 说的是 my mother（我妈妈），A 问对方，要把 my（我的）换成 your（你的）。"
+              ],
+              [
+                "on Mother's Day",
+                "母亲节那天",
+                "Mother's Day 是“母亲节”，两个词的第一个字母都要大写，Mother 后面有 's。说在某一天，前面用 on。"
+              ]
+            ],
+            "also": [
+              [
+                "What are you going to do on Mother's Day?",
+                "be going to 是“打算”，也说将来的事"
+              ],
+              [
+                "How will you celebrate Mother's Day?",
+                "celebrate 是“庆祝”，意思是“你会怎么庆祝母亲节”"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 in Mother's Day，母亲节是具体的一天，前面用 on。二是把 Mother's Day 写成 mother day，漏了 's，也忘了大写。",
+            "k": "问在某天会做什么：What will you do + on + 某一天?",
+            "w": [
+              [
+                "Mother's Day",
+                "n.",
+                "母亲节"
+              ],
+              [
+                "delicious",
+                "adj.",
+                "美味的"
+              ],
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4788,7 +4957,58 @@ window.JINAN_PAPERS.push({
               "have a cold 感冒"
             ]
           },
-          "stemZh": "A: 埃里克昨天为什么没去上学？\nB: ______。"
+          "stemZh": "A: 埃里克昨天为什么没去上学？\nB: ______。",
+          "sit": {
+            "en": "Because he had a fever.",
+            "zh": "因为他发烧了。",
+            "see": "图里有一个男孩闭着眼睛躺在床上，盖着被子，看起来很不舒服。",
+            "ask": "A 问 Why didn't Eric go to school yesterday?（埃里克昨天为什么没去上学？）Why（为什么）问的是原因，看图可以知道：他生病了，躺在床上。答案写的是发烧，只写生病也可以。\nA 用了 didn't 和 yesterday（昨天），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Why（为什么）问原因，常用 Because（因为）来回答。"
+              ],
+              [
+                "he",
+                "他",
+                "he（他）代替 A 句里的 Eric（埃里克）。"
+              ],
+              [
+                "had a fever",
+                "发烧了",
+                "fever 是“发烧”，have a fever 是固定搭配，fever 前面要加 a。说的是昨天的事，所以 have 用过去式 had。"
+              ]
+            ],
+            "also": [
+              [
+                "Because he was sick.",
+                "sick 是“生病的”，前面用 was（is 的过去式）"
+              ],
+              [
+                "Because he had a high fever.",
+                "加上 high（高的），意思是“发高烧”"
+              ],
+              [
+                "He had a fever.",
+                "省掉 Because，直接说原因"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 Because he has a fever，说的是昨天的事，要用过去式 had。二是漏掉 a，写成 he had fever。",
+            "k": "说过去得了病：主语 + had a + fever（发烧）/ cold（感冒）/ cough（咳嗽）",
+            "w": [
+              [
+                "have a fever",
+                "phr.",
+                "发烧"
+              ],
+              [
+                "sick",
+                "adj.",
+                "生病的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4819,7 +5039,68 @@ window.JINAN_PAPERS.push({
               "shirt n. 衬衫"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的。它摸起来很柔软。"
+          "stemZh": "A: ______？\nB: 是的。它摸起来很柔软。",
+          "sit": {
+            "en": "Is the shirt made of cotton?",
+            "zh": "这件衬衫是棉做的吗？",
+            "see": "图里是一件长袖衬衫，右上角写着“100%棉”。",
+            "ask": "B 回答 Yes, it is（是的），用的是 is，所以 A 用 Is 开头来问。it（它）就是图里的衬衫。\n图上写着“100%棉”，B 又说 It feels soft（它摸起来很柔软），所以 A 问的是衬衫是不是棉做的。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "衬衫只有一件，所以用 is。变成问句时，Is 放到最前面。"
+              ],
+              [
+                "the shirt",
+                "这件衬衫",
+                "shirt 是“衬衫”。两个人都知道说的是哪一件，所以前面用 the。"
+              ],
+              [
+                "made of",
+                "做的",
+                "made 是 make（做）的过去分词，这里和 is 连用，表示“被做成”。be made of + 材料，是“用……做的”。做好以后还能看出是什么材料，就用 of。"
+              ],
+              [
+                "cotton",
+                "棉",
+                "cotton 是“棉；棉布”，是材料，不能一个一个数，前面不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Is your shirt made of cotton?",
+                "the 换成 your（你的）"
+              ],
+              [
+                "Is the shirt made of 100% cotton?",
+                "加上图里写的 100%"
+              ],
+              [
+                "Is it made of cotton?",
+                "用 it（它）代替衬衫"
+              ]
+            ],
+            "e": "不要写成 Does the shirt made of cotton? B 用 it is 回答，所以 A 要用 Is 来问。也不要写成 Is the shirt make of cotton?，make（做）在这里要用过去分词 made。",
+            "k": "问是什么材料做的：Is + 东西 + made of + 材料?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "用……做的（能看出材料）"
+              ],
+              [
+                "cotton",
+                "n.",
+                "棉；棉布"
+              ],
+              [
+                "shirt",
+                "n.",
+                "衬衫"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -6805,7 +6805,59 @@ window.JINAN_PAPERS.push({
               "dumpling n. 饺子"
             ]
           },
-          "stemZh": "A: 李文小时候喜欢什么？\nB: ______。但是现在她更喜欢饺子。"
+          "stemZh": "A: 李文小时候喜欢什么？\nB: ______。但是现在她更喜欢饺子。",
+          "sit": {
+            "en": "She liked hamburgers.",
+            "zh": "她喜欢汉堡包。",
+            "see": "图里一个小女孩双手捧着汉堡包在吃，后面的招牌上写着 BURGER（汉堡包）。",
+            "ask": "A 问 What did Li Wen like when she was a child?（李文小时候喜欢什么？）看图，她喜欢的是汉堡包。\nA 用了 did，说的是小时候的事，所以 B 用一般过去时（说过去的事）。\nB 后面说 But now she prefers dumplings（但是现在她更喜欢饺子），也说明空格讲的是以前。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Li Wen（李文）。"
+              ],
+              [
+                "liked",
+                "喜欢",
+                "原形是 like（喜欢）。说小时候的事，要用过去式，词尾已经有 e，加 d 就行，写成 liked。"
+              ],
+              [
+                "hamburgers",
+                "汉堡包",
+                "hamburger 是“汉堡包”。这里说喜欢汉堡包这种食物，不是某一个，所以加 s 用复数。"
+              ]
+            ],
+            "also": [
+              [
+                "She liked eating hamburgers.",
+                "like 后面可以接动词的 -ing 形式，liked eating 是“喜欢吃”"
+              ],
+              [
+                "She used to like hamburgers.",
+                "used to 是“以前”，后面接动词原形 like"
+              ]
+            ],
+            "e": "不要写成 She likes hamburgers。A 问的是小时候的事（did），要用过去式 liked。也不要漏掉 hamburgers 的 s，这里说的是汉堡包这一类食物，要用复数。",
+            "k": "说过去喜欢什么：主语 + liked + 东西（能数的东西用复数）",
+            "w": [
+              [
+                "hamburger",
+                "n.",
+                "汉堡包"
+              ],
+              [
+                "prefer",
+                "v.",
+                "更喜欢"
+              ],
+              [
+                "dumpling",
+                "n.",
+                "饺子"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6833,7 +6885,59 @@ window.JINAN_PAPERS.push({
               "film n. 电影"
             ]
           },
-          "stemZh": "A: ______？\nB: 它们是用来看 3D 电影的。"
+          "stemZh": "A: ______？\nB: 它们是用来看 3D 电影的。",
+          "sit": {
+            "en": "What are 3D glasses used for?",
+            "zh": "3D 眼镜是用来做什么的？",
+            "see": "图里是一副 3D 眼镜。",
+            "ask": "B 回答 They are used for watching 3D films（它们是用来看 3D 电影的），说的是用处，所以 A 问的是“用来做什么”。\n看图可以知道，They（它们）指 3D 眼镜。\nB 用的是 are used for，A 也用 are … used for 来问，把“看 3D 电影”换成 What（什么）。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”，放在最前面，问用来做什么。"
+              ],
+              [
+                "are",
+                "是",
+                "glasses 是复数，B 也用 They are 回答，所以用 are。问句里 are 放到 3D glasses 前面。"
+              ],
+              [
+                "3D glasses",
+                "3D 眼镜",
+                "glasses 是“眼镜”，有两个镜片，总是用复数，一副眼镜也写 glasses。B 的句子里有 3D，可以照着写。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "be used for 是固定搭配，意思是“被用来做……”。used 是 use（用）的过去分词，和前面的 are 合起来表示“被用”。for 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "What are these glasses used for?",
+                "these glasses 是“这副眼镜”"
+              ],
+              [
+                "What are these 3D glasses used for?",
+                "加上 these，说“这副 3D 眼镜”"
+              ]
+            ],
+            "e": "不要写成 What is 3D glasses used for。glasses 是复数，要用 are。也不要漏掉最后的 for，be used for（被用来做……）是一个整体。",
+            "k": "问用处：What + is / are + 东西 + used for?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜（总是用复数）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6864,7 +6968,59 @@ window.JINAN_PAPERS.push({
               "must be 一定是（推测）"
             ]
           },
-          "stemZh": "A: ______？\nB: 它一定是 Tony 的。他是这里唯一的小孩子。"
+          "stemZh": "A: ______？\nB: 它一定是 Tony 的。他是这里唯一的小孩子。",
+          "sit": {
+            "en": "Whose toy car is this?",
+            "zh": "这是谁的玩具车？",
+            "see": "图里是一辆玩具小汽车，车头上有大眼睛和笑脸。",
+            "ask": "B 回答 It must be Tony's（它一定是 Tony 的）。Tony's 是“Tony 的”，所以 A 问的是“谁的”，用 Whose 开头。\nB 说 Tony 是这里唯一的小孩子，看图可以知道，It（它）指玩具车。\n只有一辆，说的是现在的情况，所以用 is this。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "whose 是“谁的”，问东西属于谁。后面紧跟那样东西。"
+              ],
+              [
+                "toy car",
+                "玩具车",
+                "toy 是“玩具”，car 是“小汽车”，合起来是“玩具车”。只有一辆，后面不加 s。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这”，指这辆玩具车。B 用 It 回答，说明只有一个，所以用 is。问句里 is 放到 this 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose is this toy car?",
+                "先说 Whose is，再说 this toy car，意思一样"
+              ],
+              [
+                "Who does this toy car belong to?",
+                "belong to 是“属于”，最后的 to 不能丢"
+              ]
+            ],
+            "e": "不要写成 Who's toy car is this。Who's 是 Who is（谁是）的缩写，和 Whose（谁的）读音一样，意思不同。也不要写成 Whose toy car this is，问句里 is 要放到 this 前面。",
+            "k": "问东西是谁的：Whose + 东西 + is this?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "toy",
+                "n.",
+                "玩具"
+              ],
+              [
+                "must be",
+                "phr.",
+                "一定是"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6903,7 +7059,64 @@ window.JINAN_PAPERS.push({
               "dress n. 连衣裙"
             ]
           },
-          "stemZh": "A: Lily 在聚会上应该穿什么？\nB: ______。"
+          "stemZh": "A: Lily 在聚会上应该穿什么？\nB: ______。",
+          "sit": {
+            "en": "She is supposed to wear a dress.",
+            "zh": "她应该穿一条连衣裙。",
+            "see": "图里一个女孩穿着一条连衣裙，裙摆很大。",
+            "ask": "A 问 What is Lily supposed to wear at the party?（Lily 在聚会上应该穿什么？）看图，她穿的是连衣裙。\nA 用了 is supposed to wear（应该穿），B 照着用同样的结构来回答，把 What（什么）换成 a dress（一条连衣裙）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lily。"
+              ],
+              [
+                "is supposed to",
+                "应该",
+                "be supposed to 是固定搭配，意思是“应该”，后面接动词原形。主语 She 只有一个人，所以 be 用 is。"
+              ],
+              [
+                "wear",
+                "穿",
+                "wear 是“穿着”。前面有 to，用原形 wear。"
+              ],
+              [
+                "a dress",
+                "一条连衣裙",
+                "dress 是“连衣裙”。说一条，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "She is supposed to wear a party dress.",
+                "party dress 是“参加聚会穿的裙子”"
+              ],
+              [
+                "She is supposed to wear a dress at the party.",
+                "加上 at the party（在聚会上），说得更完整"
+              ]
+            ],
+            "e": "常见的错有两个：supposed 漏掉最后的 d，写成 She is suppose to；漏掉 dress 前面的 a，写成 wear dress。",
+            "k": "应该做某事：主语 + am / is / are supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to",
+                "phr.",
+                "应该（做某事）"
+              ],
+              [
+                "dress",
+                "n.",
+                "连衣裙"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿着；戴着"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6934,7 +7147,64 @@ window.JINAN_PAPERS.push({
               "save the earth 拯救地球"
             ]
           },
-          "stemZh": "A: 我们能做些什么来拯救地球？\nB: ______。"
+          "stemZh": "A: 我们能做些什么来拯救地球？\nB: ______。",
+          "sit": {
+            "en": "We can recycle paper.",
+            "zh": "我们可以回收纸张。",
+            "see": "图里是一个回收箱，上面写着“回收纸张”，下面有循环回收的标志。",
+            "ask": "A 问 What can we do to save the earth?（我们能做些什么来拯救地球？）B 要说出一件能做的事。看图，是回收纸张。\nA 用了 can we do，B 就用 We can + 动词原形 来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），B 也用 We 来回答。"
+              ],
+              [
+                "can",
+                "可以",
+                "can 是“可以、能”。不管主语是谁，can 都不变，后面接动词原形。"
+              ],
+              [
+                "recycle",
+                "回收",
+                "recycle 是“回收利用”。前面有 can，所以用原形，不加 s，也不加 ing。"
+              ],
+              [
+                "paper",
+                "纸张",
+                "paper 是“纸”。说的是纸这种材料，不能一个一个数，后面不加 s，前面也不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "We should recycle paper.",
+                "should 是“应该”，也能回答 A 的问题"
+              ],
+              [
+                "We can recycle waste paper.",
+                "waste paper 是“废纸”"
+              ]
+            ],
+            "e": "不要写成 We can recycle papers。papers 是“报纸、试卷、文件”，说纸这种材料时不加 s。也不要写成 We can recycling paper，can 后面要用动词原形。",
+            "k": "说能做什么：We can + 动词原形 + 东西",
+            "w": [
+              [
+                "recycle",
+                "v.",
+                "回收利用"
+              ],
+              [
+                "paper",
+                "n.",
+                "纸；纸张"
+              ],
+              [
+                "save the earth",
+                "phr.",
+                "拯救地球"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -4784,7 +4784,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-situation",
-      "title": "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "type": "fill",
       "questions": [
@@ -4812,7 +4812,65 @@ window.JINAN_PAPERS.push({
               "learn cooking / learn to cook 学习做饭",
               "by watching videos online 通过在网上看视频"
             ]
-          }
+          },
+          "sit": {
+            "en": "How do you learn cooking?",
+            "zh": "你是怎么学做饭的？",
+            "see": "图里有一个人系着围裙，一只手拿着锅铲，一只手握着锅把，正在炒菜。",
+            "ask": "B 回答 I learn it by watching the videos online（我是看网上的视频学的）。by watching 说的是方法，所以 A 用 How（怎么）来问。\nB 说的 it（它）就是 A 问的那件事，看图可以知道是做饭。\nB 用的 learn（学）是一般现在时，所以 A 也用一般现在时，用 do 来提问。",
+            "parts": [
+              [
+                "How",
+                "怎么",
+                "问方法，用 How 开头。"
+              ],
+              [
+                "do you",
+                "你",
+                "B 用 I（我）回答，所以 A 问的是 you（你）。一般现在时的问句，在 you 前面加 do。"
+              ],
+              [
+                "learn",
+                "学",
+                "learn 是“学”。前面有 do，所以用原形（动词没有变化的样子）。"
+              ],
+              [
+                "cooking",
+                "做饭",
+                "cook 是“做饭”，加上 -ing 变成 cooking，就成了一件事的名字，可以放在 learn 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you learn to cook?",
+                "learn to + 动词原形，是“学着做……”"
+              ],
+              [
+                "How do you learn how to cook?",
+                "how to cook 是“怎样做饭”"
+              ]
+            ],
+            "e": "不要写成 How do you learn cook? learn（学）和 cook（做饭）都是动词，不能直接连在一起，要写成 learn cooking 或 learn to cook。也不要漏掉 do，写成 How you learn cooking?",
+            "k": "问怎么学：How do you learn + 要学的东西?　要学的是动作时，也可以写 learn to + 动词原形",
+            "w": [
+              [
+                "cooking",
+                "n.",
+                "做饭；烹饪"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（后面接动词 -ing）"
+              ],
+              [
+                "online",
+                "adv.",
+                "在网上"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：我是通过看网上的视频来学的。"
         },
         {
           "id": "57",
@@ -4852,7 +4910,69 @@ window.JINAN_PAPERS.push({
               "Spring Festival couplets 春联",
               "celebrate v. 庆祝"
             ]
-          }
+          },
+          "sit": {
+            "en": "They usually put up couplets.",
+            "zh": "他们通常贴春联。",
+            "see": "图里有两个人在门口贴春联。一个人站在凳子上，另一个人站在旁边。",
+            "ask": "A 问 What do Chinese people usually do to celebrate the Spring Festival?（中国人通常做什么来庆祝春节？）B 要说出一件过春节时做的事，看图可以知道是贴春联。\nA 用的是 do 和 usually（通常），说的是年年都这样，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 Chinese people（中国人）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 put 的前面。"
+              ],
+              [
+                "put up",
+                "贴",
+                "put up 是固定搭配，意思是“张贴；挂起”。主语 They 是很多人，所以 put 后面不加 s。"
+              ],
+              [
+                "couplets",
+                "春联",
+                "couplet 是“对联”，过春节时贴的就是春联。这里说的不止一副，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "They usually put up Spring Festival couplets.",
+                "加上 Spring Festival（春节），说得更清楚"
+              ],
+              [
+                "Chinese people put up couplets.",
+                "不用 They，也省掉了 usually"
+              ],
+              [
+                "They usually put up couplets on the door.",
+                "加上 on the door（在门上）"
+              ]
+            ],
+            "e": "常见的错有两个。一是漏掉 up，写成 They usually put couplets，put 单独用是“放”，put up 才是“贴”。二是 couplets 忘了加 s。",
+            "k": "说通常做什么：They usually + 动词原形 + 东西",
+            "w": [
+              [
+                "put up",
+                "phr.",
+                "张贴；挂起"
+              ],
+              [
+                "couplet",
+                "n.",
+                "对联"
+              ],
+              [
+                "celebrate",
+                "v.",
+                "庆祝"
+              ]
+            ]
+          },
+          "stemZh": "A：中国人通常做什么来庆祝春节？\nB：______"
         },
         {
           "id": "58",
@@ -4881,7 +5001,8 @@ window.JINAN_PAPERS.push({
             "Can you tell me how to get to Shandong Museum?",
             "Can you tell me where Shandong Museum is?",
             "Could you please tell me how to get to Shandong Provincial Museum?",
-            "Could you please tell me where Shandong Provincial Museum is?"
+            "Could you please tell me where Shandong Provincial Museum is?",
+            "Can you tell me the way to Shandong Museum?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 礼貌问路与宾语从句陈述语序（九上 Unit 3）",
@@ -4894,7 +5015,65 @@ window.JINAN_PAPERS.push({
               "Shandong Museum 山东省博物馆",
               "go along 沿着……走"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you please tell me how to get to Shandong Museum?",
+            "zh": "请问你能告诉我怎么去山东博物馆吗？",
+            "see": "图里是一座大楼，门的上方写着“山东省博物馆”。",
+            "ask": "A 先说 Pardon me（打扰一下）。B 回答 Sure（当然可以），又说 Go along Jingshi Road（沿着经十路走），说明 A 在问路。\n图里是山东省博物馆，所以 A 问的是怎么去那里。\n向别人问路要客气，用 Could you please … 开头。这里的 Could 只表示客气，说的不是过去的事。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "请别人帮忙时，用 Could you please + 动词原形，意思是“请问你能……吗”。Could 比 Can 更客气。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”，用原形。me 是“我”，放在动词后面要用 me，不用 I。"
+              ],
+              [
+                "how to get to",
+                "怎么去",
+                "how to + 动词原形，是“怎么做……”。get to + 地点，是“到……”。这里有两个 to，都不能丢。"
+              ],
+              [
+                "Shandong Museum",
+                "山东博物馆",
+                "museum 是“博物馆”。这是一个馆的名字，所以两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please tell me how I can get to Shandong Museum?",
+                "how to get to 换成 how I can get to，I 在 can 前面"
+              ],
+              [
+                "Could you please tell me where Shandong Museum is?",
+                "问“山东博物馆在哪里”，is 放在最后"
+              ]
+            ],
+            "e": "不要写成 Could you please tell me how can I get to Shandong Museum? 前面已经用 Could you 提问了，后半句就用平常说话的顺序，I 在 can 前面，写成 how I can get to。",
+            "k": "客气地问路：Could you please tell me how to get to + 地点?",
+            "w": [
+              [
+                "museum",
+                "n.",
+                "博物馆"
+              ],
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ],
+              [
+                "pardon me",
+                "phr.",
+                "打扰一下；对不起"
+              ]
+            ]
+          },
+          "stemZh": "A：打扰一下。______\nB：当然可以。沿着经十路走，你就会找到它。"
         },
         {
           "id": "59",
@@ -4921,7 +5100,60 @@ window.JINAN_PAPERS.push({
               "used to do sth. 过去常常做某事",
               "fly a kite / fly kites 放风筝"
             ]
-          }
+          },
+          "sit": {
+            "en": "She used to fly a kite.",
+            "zh": "她以前常常放风筝。",
+            "see": "图里有一个女孩在跑，她前面的天上飘着一只风筝。",
+            "ask": "A 问 What did Emma use to do on weekends?（埃玛以前周末常常做什么？）B 要说出她以前常做的事，看图可以知道是放风筝。\nA 用了 did … use to，问的是以前常做的事，所以 B 用 used to 来回答。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Emma（埃玛）。"
+              ],
+              [
+                "used to",
+                "以前常常",
+                "used to + 动词原形，表示“以前常常做，现在不做了”。"
+              ],
+              [
+                "fly",
+                "放",
+                "fly 本来是“飞”，fly a kite 是“让风筝飞起来”，也就是“放风筝”。前面有 used to，所以 fly 用原形。"
+              ],
+              [
+                "a kite",
+                "风筝",
+                "kite 是“风筝”。这里说一只，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "She used to fly kites.",
+                "写成复数 kites，前面就不加 a"
+              ],
+              [
+                "Emma used to fly a kite on weekends.",
+                "直接写名字，再加上 on weekends（在周末）"
+              ]
+            ],
+            "e": "不要写成 She use to fly a kite。A 句里有 did，所以写 use；回答里没有 did，要写 used。也不要写成 used to flying，used to 表示“以前常常”时，后面用动词原形。",
+            "k": "说以前常做的事：主语 + used to + 动词原形",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "以前常常（后面接动词原形）"
+              ],
+              [
+                "fly a kite",
+                "phr.",
+                "放风筝"
+              ]
+            ]
+          },
+          "stemZh": "A：埃玛以前周末常常做什么？\nB：______"
         },
         {
           "id": "60",
@@ -4956,7 +5188,65 @@ window.JINAN_PAPERS.push({
               "take place 举行；发生",
               "marathon 马拉松"
             ]
-          }
+          },
+          "sit": {
+            "en": "When was the 2025 Jinan Marathon held?",
+            "zh": "2025 济南马拉松是什么时候举行的？",
+            "see": "图里有一个人举起双手跑向终点，下面写着“济南欢迎您”和“2025济南马拉松”。",
+            "ask": "B 先回答 On October 19, 2025（在 2025 年 10 月 19 日），是一个日期，所以 A 问的是“什么时候”，用 When 开头。\nB 又说到 Jinan Marathon（济南马拉松），图里也写着“2025济南马拉松”，所以 A 问的是它什么时候举行。\n这次考试在 2025 年 11 月，10 月 19 日已经过去了，所以用过去式 was。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "问日期、问时间，用 When 开头。"
+              ],
+              [
+                "was",
+                "是",
+                "was 是 is 的过去式。was 和后面的 held 合起来，表示“被举行”。马拉松只有一场，所以用 was，不用 were。变成问句时，was 放到马拉松的名字前面。"
+              ],
+              [
+                "the 2025 Jinan Marathon",
+                "2025 济南马拉松",
+                "marathon 是“马拉松”。说的是 2025 年的这一场，前面加 the。名字里 Jinan 和 Marathon 的第一个字母要大写。"
+              ],
+              [
+                "held",
+                "举行",
+                "hold 是“举行”，held 是它的过去分词（动词的一种变化，可以和 have、be 连用）。马拉松自己不会举行，是被人举行的，所以用 was … held。"
+              ]
+            ],
+            "also": [
+              [
+                "When did the 2025 Jinan Marathon take place?",
+                "take place 是“举行；发生”，前面用 did 来提问"
+              ],
+              [
+                "When was the 2025 Jinan Marathon?",
+                "省掉 held，意思一样"
+              ]
+            ],
+            "e": "不要写成 When did the 2025 Jinan Marathon held? 马拉松是被举行的，用 held 时，前面要用 was。想用 did 提问，后面就要换成 take place。",
+            "k": "问活动什么时候举行：When was + 活动 + held?",
+            "w": [
+              [
+                "hold",
+                "v.",
+                "举行（过去式和过去分词都是 held）"
+              ],
+              [
+                "take place",
+                "phr.",
+                "举行；发生"
+              ],
+              [
+                "marathon",
+                "n.",
+                "马拉松"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：在 2025 年 10 月 19 日。我觉得看济南马拉松很有意思。"
         }
       ]
     },

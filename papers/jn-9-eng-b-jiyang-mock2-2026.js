@@ -7169,7 +7169,59 @@ window.JINAN_PAPERS.push({
               "like v. 喜欢"
             ]
           },
-          "stemZh": "A: Helen 早餐喜欢吃什么？\nB: ______。"
+          "stemZh": "A: Helen 早餐喜欢吃什么？\nB: ______。",
+          "sit": {
+            "en": "She likes noodles for breakfast.",
+            "zh": "她早餐喜欢吃面条。",
+            "see": "图里是一份面条。",
+            "ask": "A 问 What does Helen like for breakfast?（Helen 早餐喜欢吃什么？）What（什么）问的是吃的东西，看图可以知道是面条。\nA 用的是 does … like，说的是平时的习惯，所以 B 也用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Helen。"
+              ],
+              [
+                "likes",
+                "喜欢吃",
+                "like 是“喜欢”。主语 She 只有一个人，所以动词后面要加 s，写成 likes。后面接的是食物，所以中文说“喜欢吃”。"
+              ],
+              [
+                "noodles",
+                "面条",
+                "noodle 是“面条”。一份面里有很多根，所以平时都用复数 noodles。"
+              ],
+              [
+                "for breakfast",
+                "早餐",
+                "breakfast 是“早餐”。for breakfast 是固定搭配，意思是“早餐吃……”，breakfast 前面不加 the。英文里它放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "She likes noodles.",
+                "省掉 for breakfast，A 句里已经说过了"
+              ],
+              [
+                "She likes eating noodles for breakfast.",
+                "like doing 是“喜欢做某事”，eat（吃）要写成 eating"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 like 加 s，写成 She like noodles；漏掉 noodles 后面的 s。",
+            "k": "说三餐喜欢吃什么：主语 + like / likes + 食物 + for breakfast / lunch / dinner",
+            "w": [
+              [
+                "noodle",
+                "n.",
+                "面条（常用复数 noodles）"
+              ],
+              [
+                "breakfast",
+                "n.",
+                "早餐"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7201,7 +7253,64 @@ window.JINAN_PAPERS.push({
               "help in people's homes 在人们家里帮忙"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，有。而且将来会有更多在人们家里帮忙的。"
+          "stemZh": "A: ______？\nB: 是的，有。而且将来会有更多在人们家里帮忙的。",
+          "sit": {
+            "en": "Are there any robots helping in people's homes?",
+            "zh": "有机器人在人们家里帮忙吗？",
+            "see": "图里有一个带轮子的机器人，它在屋子里。",
+            "ask": "B 回答 Yes, there are（是的，有），说明 A 是用 Are there 开头来问的，问的是“有没有”。\nB 又说 And there will be more helping in people's homes（而且将来会有更多在人们家里帮忙的）。more（更多）指更多的机器人，图里画的就是机器人。\n所以 A 问的是：现在有没有机器人在人们家里帮忙。",
+            "parts": [
+              [
+                "Are there any",
+                "有",
+                "There are … 是“有……”。变成问句时，are 放到 there 前面。any 是“任何、一些”，常用在问句里。"
+              ],
+              [
+                "robots",
+                "机器人",
+                "robot 是“机器人”。前面用的是 Are there any，所以要用复数，加 s。"
+              ],
+              [
+                "helping",
+                "帮忙",
+                "help 是“帮忙”。前面已经有动词 Are 了，再说机器人在做什么，要写成 helping。B 句里也是 helping。"
+              ],
+              [
+                "in people's homes",
+                "在人们家里",
+                "people's 是“人们的”，在 people 后面加 's。home 是“家”，这里说的是很多人的家，所以用复数 homes。"
+              ]
+            ],
+            "also": [
+              [
+                "Are there any robots that help in people's homes?",
+                "用 that help 说明是什么样的机器人，这时 help 不加 ing"
+              ],
+              [
+                "Are there any robots in people's homes?",
+                "省掉 helping，只问人们家里有没有机器人"
+              ]
+            ],
+            "e": "不要写成 Are there any robots help in people's homes? 句子里已经有 Are 了，help 要写成 helping。也不要用 Is there 开头，B 是用 are 回答的，robots 也是复数。",
+            "k": "问有没有谁在做某事：Are there any + 复数名词 + 动词 -ing …?",
+            "w": [
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "help",
+                "v.",
+                "帮忙；帮助"
+              ],
+              [
+                "home",
+                "n.",
+                "家"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7237,7 +7346,64 @@ window.JINAN_PAPERS.push({
               "come to 来到"
             ]
           },
-          "stemZh": "A: ______？\nB: 一年了。高老师是去年来我们学校的。"
+          "stemZh": "A: ______？\nB: 一年了。高老师是去年来我们学校的。",
+          "sit": {
+            "en": "How long has Ms. Gao been a teacher at your school?",
+            "zh": "高老师在你们学校当老师多久了？",
+            "see": "图里有一位戴眼镜的女老师，站在教室的黑板前。",
+            "ask": "B 回答 For one year（一年了），说的是一段时间，所以 A 用 How long（多久）开头。\nB 又说 Ms. Gao came to our school last year（高老师是去年来我们学校的）。看图可以知道她是老师，所以 A 问的是她当老师多久了。\n她从去年到现在一直在这所学校当老师，所以用现在完成时：has / have + 过去分词（和 has、have 搭配用的动词形式）。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "long 是“长的”，How long 问的是“多长时间”。回答是 For one year（一年）这样的一段时间，就用它来问。"
+              ],
+              [
+                "has Ms. Gao",
+                "高老师",
+                "Ms. 是“女士”，这里用来称呼女老师。高老师只有一个人，所以用 has，不用 have。变成问句时，has 放到 Ms. Gao 前面。"
+              ],
+              [
+                "been a teacher",
+                "当老师",
+                "be a teacher 是“当老师”。be 的过去分词是 been，和前面的 has 配在一起，表示从过去一直到现在。"
+              ],
+              [
+                "at your school",
+                "在你们学校",
+                "B 说的是 our school（我们学校），A 问对方，要把 our 换成 your（你们的）。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Ms. Gao taught at your school?",
+                "taught 是 teach（教书）的过去分词"
+              ],
+              [
+                "How long has Ms. Gao been at your school?",
+                "省掉 a teacher，问“高老师在你们学校多久了”"
+              ]
+            ],
+            "e": "不要写成 How long has Ms. Gao come to your school? come（来）是一下子就完成的动作，英文里不能用 How long（多久）来问，所以要换成 been。也不要用 When 来问。When 问的是哪个时候，For one year（一年）说的是多长时间。",
+            "k": "问做了多久：How long has / have + 主语 + 过去分词 …?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久；多长时间"
+              ],
+              [
+                "be",
+                "v.",
+                "是；当（过去分词 been）"
+              ],
+              [
+                "last year",
+                "phr.",
+                "去年"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7278,7 +7444,64 @@ window.JINAN_PAPERS.push({
               "birthday gift 生日礼物"
             ]
           },
-          "stemZh": "A: 我想给我妈妈准备一份生日礼物。你能给我一些建议吗？\nB: 当然可以。______。"
+          "stemZh": "A: 我想给我妈妈准备一份生日礼物。你能给我一些建议吗？\nB: 当然可以。______。",
+          "sit": {
+            "en": "You can buy her a scarf.",
+            "zh": "你可以给她买一条围巾。",
+            "see": "图里是一条围巾，一头卷着，另一头摊开。",
+            "ask": "A 想给妈妈准备 a birthday gift（一份生日礼物），又问 Can you give me some advice?（你能给我一些建议吗？）B 回答 Sure（当然可以），所以空格要给一个建议。\n看图可以知道，建议的礼物是围巾。\n给建议可以用 You can（你可以）+ 动词原形（动词不加任何东西的样子）。",
+            "parts": [
+              [
+                "You can",
+                "你可以",
+                "A 说的是 I（我），B 对 A 说话，用 You（你）。can 在这里是“可以”，后面接动词原形。"
+              ],
+              [
+                "buy",
+                "买",
+                "buy 是“买”。前面有 can，所以用原形。"
+              ],
+              [
+                "her",
+                "给她",
+                "her（她）指 A 的妈妈。buy + 人 + 东西，是“给某人买某物”，人在前面，中间不加 for。放在动词后面，要用 her，不用 she。"
+              ],
+              [
+                "a scarf",
+                "一条围巾",
+                "scarf 是“围巾”。说一条，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You can buy a scarf for her.",
+                "东西在前面，人在后面，中间就要加 for"
+              ],
+              [
+                "You should buy her a scarf.",
+                "should 是“应该”，也可以用来给建议"
+              ]
+            ],
+            "e": "不要写成 You can buy she a scarf。放在动词 buy 后面，“她”要用 her。也不要写成 You can buy a scarf her。东西在前面时，人的前面要加 for。",
+            "k": "建议给某人买什么：You can buy + 人 + 东西",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ],
+              [
+                "gift",
+                "n.",
+                "礼物"
+              ],
+              [
+                "advice",
+                "n.",
+                "建议"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7315,7 +7538,64 @@ window.JINAN_PAPERS.push({
               "cut up 切碎"
             ]
           },
-          "stemZh": "A: ______？\nB: 用来切碎水果和蔬菜。"
+          "stemZh": "A: ______？\nB: 用来切碎水果和蔬菜。",
+          "sit": {
+            "en": "What is the knife used for?",
+            "zh": "这把刀是用来做什么的？",
+            "see": "图里有一把刀，旁边有几块切下来的东西。",
+            "ask": "B 回答 For cutting up fruit and vegetables（用来切碎水果和蔬菜），说的是用处，所以 A 问的是“用来做什么”。\n图里是一把刀，所以 A 问的是这把刀的用处。\n说的是刀平时的用处，所以用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”，放在句子最前面，问的是用处。"
+              ],
+              [
+                "is",
+                "是",
+                "只有一把刀，所以用 is。变成问句时，is 放到 the knife 前面。"
+              ],
+              [
+                "the knife",
+                "这把刀",
+                "knife 是“刀”，第一个字母 k 不发音。说的就是图里这一把，所以前面加 the。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "use 是“用”，used 是它的过去分词（这里和 is 搭配，表示“被用”的动词形式）。be used for 是固定搭配，意思是“被用来做……”。刀是被人用的，所以写成 is … used。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the knife for?",
+                "省掉 used，意思一样"
+              ],
+              [
+                "What can the knife be used for?",
+                "多了 can（能），问“能用来做什么”，can 后面用 be"
+              ]
+            ],
+            "e": "不要漏掉最后的 for，写成 What is the knife used? B 是用 For 开头回答的，问句里也要有 for。也不要写成 What does the knife use for? 刀不会自己用东西，它是被人用的。",
+            "k": "问东西的用处：What is + 东西 + used for?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "knife",
+                "n.",
+                "刀"
+              ],
+              [
+                "cut up",
+                "phr.",
+                "切碎"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

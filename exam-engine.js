@@ -988,9 +988,11 @@
   function renderTranslationHTML(sec) {
     const paras = [];
     let idx = 0;
+    const hide = sec.headTells && !gistOpen(sec);
     sec.translation.forEach((item) => {
       if (!item || !item.en) return;
       const entry = { item, i: idx++ };
+      if (hide && item.heading && !entry.i) return;
       const last = paras[paras.length - 1];
       const p = item.para == null ? (last ? last.para : 0) : item.para;
       if (!last || last.para !== p) paras.push({ para: p, items: [entry] });
@@ -1028,6 +1030,7 @@
       const newPara = nx && nx.para != null && t.para != null && nx.para !== t.para;
       return { url, text: A.cleanEn(t.en), gap: t.heading || newPara ? 600 : 160 };
     });
+    if (items.length && list[0].heading && sec.headTells && !gistOpen(sec)) items[0].skip = true;
     return recorded ? items : null;
   }
 

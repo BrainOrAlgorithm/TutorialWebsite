@@ -1028,7 +1028,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "VII. 书面表达 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      title: "VII. 书面表达 · 第一节 情境运用（看图写句子）",
       subtitle: "共5小题，每小题2分，满分10分。请根据所给语句和图片信息，用完整句子完成情境交际。",
       type: "fill",
       questions: [

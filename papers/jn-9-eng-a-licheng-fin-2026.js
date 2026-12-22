@@ -6889,6 +6889,57 @@ window.JINAN_PAPERS.push({
               "hair band 发带",
               "belong to 属于"
             ]
+          },
+          "sit": {
+            "en": "Whose hair band is this?",
+            "zh": "这是谁的发带？",
+            "ask": "句子问的是“谁的”，所以用 Whose（谁的）开头。\n问的是眼前这一条发带现在是谁的，用一般现在时（说现在的情况），动词用 is。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "whose 是“谁的”，问东西属于谁。它后面紧跟着那样东西：Whose + 东西。"
+              ],
+              [
+                "hair band",
+                "发带",
+                "hair 是“头发”，band 是“带子”，合起来是“发带”。这里只有一条，后面不加 s。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这”，指这条发带。只有一条，所以动词用 is。这是问句，is 要放到 this 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose is this hair band?",
+                "把 hair band 放到后面，先说 Whose is，意思一样"
+              ],
+              [
+                "Who does this hair band belong to?",
+                "belong to 是“属于”，直译是“这条发带属于谁”，最后的 to 不能丢"
+              ]
+            ],
+            "e": "不要写成 Who's hair band is this。Who's 是 Who is（谁是）的缩写，和 Whose（谁的）读音一样，意思不同。也不要写成 Whose hair band this is，问句里 is 要放到 this 前面。",
+            "k": "问东西是谁的：Whose + 东西 + is this?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "hair band",
+                "phr.",
+                "发带"
+              ],
+              [
+                "belong to",
+                "phr.",
+                "属于"
+              ]
+            ]
           }
         },
         {
@@ -6921,6 +6972,62 @@ window.JINAN_PAPERS.push({
               "arrive v. 到达",
               "important adj. 重要的"
             ]
+          },
+          "sit": {
+            "en": "Is it important to arrive on time?",
+            "zh": "准时到重要吗？",
+            "ask": "句子问“准时到”这件事重要不重要，可以用 Yes（是）或 No（不是）来回答，所以用 Is 开头来问。\n说的是平时的道理，用一般现在时。\n英语习惯先说“重要吗”，再说是什么事：Is it important + to 做某事。",
+            "parts": [
+              [
+                "Is it",
+                "吗",
+                "把 is 放到最前面，就成了“……吗”这样的问句。这里的 it 不翻译成“它”。it 先占住主语（句子说的是谁或什么事）的位置，指的是后面的 to arrive on time（准时到）这件事。"
+              ],
+              [
+                "important",
+                "重要",
+                "important 是形容词（说明事情怎么样的词），意思是“重要的”，放在 is it 后面。"
+              ],
+              [
+                "to arrive",
+                "到",
+                "arrive 是“到达”。Is it important 后面要说做什么事，用 to + 动词原形，所以是 to arrive。"
+              ],
+              [
+                "on time",
+                "准时",
+                "on time 是固定搭配，意思是“准时”，放在 arrive 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Is it important to be on time?",
+                "be on time 也是“准时到”"
+              ],
+              [
+                "Is arriving on time important?",
+                "把“准时到”直接放在 is 后面当主语，这时 arrive 要写成 arriving"
+              ]
+            ],
+            "e": "不要漏掉 it 写成 Is important to arrive on time。也不要漏掉 to 写成 Is it important arrive on time，这个句子里 important 后面要用 to + 动词原形。",
+            "k": "问做某事怎么样：Is it + 形容词 + to + 动词原形 …?",
+            "w": [
+              [
+                "on time",
+                "phr.",
+                "准时"
+              ],
+              [
+                "arrive",
+                "v.",
+                "到达"
+              ],
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ]
+            ]
           }
         },
         {
@@ -6948,6 +7055,62 @@ window.JINAN_PAPERS.push({
               "suit n. 西装",
               "tie n. 领带",
               "wear v. 穿；戴"
+            ]
+          },
+          "sit": {
+            "en": "You should wear a suit and tie.",
+            "zh": "你应该穿西装打领带。",
+            "ask": "先找出谁、做什么：你，穿西装，打领带。\n“应该”用 should，后面的动词用原形（不加任何东西的样子）。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "主语是“你”，用 You。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”。不管主语是谁，should 都不变，后面的动词用原形。"
+              ],
+              [
+                "wear",
+                "穿",
+                "wear 是“穿着、戴着”。英语里穿西装、打领带都用 wear，所以只写一次。前面有 should，用原形 wear。"
+              ],
+              [
+                "a suit and tie",
+                "西装打领带",
+                "suit 是“西装”，tie 是“领带”。a suit and tie 指西装配领带这一整套，前面加一个 a 就行。"
+              ]
+            ],
+            "also": [
+              [
+                "You should wear a suit and a tie.",
+                "tie 前面也加一个 a，把两样东西分开说"
+              ],
+              [
+                "You are supposed to wear a suit and tie.",
+                "be supposed to 也是“应该”，后面同样接动词原形"
+              ]
+            ],
+            "e": "不要写成 You should to wear。should 后面直接接动词原形，中间没有 to。也不要漏掉 a 写成 wear suit and tie。",
+            "k": "应该做某事：主语 + should + 动词原形",
+            "w": [
+              [
+                "suit",
+                "n.",
+                "西装；套装"
+              ],
+              [
+                "tie",
+                "n.",
+                "领带"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿着；戴着"
+              ]
             ]
           }
         },
@@ -6980,6 +7143,62 @@ window.JINAN_PAPERS.push({
               "seriously adv. 严重地",
               "air n. 空气"
             ]
+          },
+          "sit": {
+            "en": "The air is seriously polluted.",
+            "zh": "空气被严重污染了。",
+            "ask": "空气自己不会做“污染”这个动作，它是“被污染”，所以用 be + 过去分词（动词的一种形式，和 be 连用可以表示“被……”）。\n说的是空气现在的情况，用一般现在时，be 用 is。",
+            "parts": [
+              [
+                "The air",
+                "空气",
+                "air 是“空气”，不能一个一个数，后面不加 s。这里说我们周围的空气，前面加 the。"
+              ],
+              [
+                "is",
+                "被",
+                "is 和后面的 polluted 合在一起，表示“被污染”。air 不能数，动词用 is，不用 are。"
+              ],
+              [
+                "seriously",
+                "严重",
+                "serious 是“严重的”，加 ly 变成 seriously，意思是“严重地”。seriously 说明污染的程度，这里放在 is 和 polluted 中间。"
+              ],
+              [
+                "polluted",
+                "污染了",
+                "原形是 pollute（污染），词尾已经有 e，加 d 就变成过去分词 polluted。is polluted 是“被污染了”。"
+              ]
+            ],
+            "also": [
+              [
+                "The air is badly polluted.",
+                "badly 也可以表示“严重地”"
+              ],
+              [
+                "The air has been seriously polluted.",
+                "has been polluted 强调到现在已经被污染了"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 The air seriously polluted；把 seriously 写成 serious。说明 polluted（被污染）的程度，要用带 ly 的 seriously。",
+            "k": "被……：主语 + is / are + 过去分词",
+            "w": [
+              [
+                "pollute",
+                "v.",
+                "污染"
+              ],
+              [
+                "seriously",
+                "adv.",
+                "严重地"
+              ],
+              [
+                "air",
+                "n.",
+                "空气"
+              ]
+            ]
           }
         },
         {
@@ -7010,6 +7229,67 @@ window.JINAN_PAPERS.push({
               "out of 从……出来",
               "quickly adv. 快速地"
             ]
+          },
+          "sit": {
+            "en": "I just rushed out of the door quickly.",
+            "zh": "我只是快速地冲出了门。",
+            "ask": "先找出谁、做什么：我，冲出了门。\n“冲出了”说的是已经做完的事，用一般过去时（说过去的事），动词要变成过去式。\n再加上“只是” just 和“快速地” quickly。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "主语是“我”，用 I，永远大写。"
+              ],
+              [
+                "just",
+                "只是",
+                "just 是“只是”，放在动词 rushed 前面。"
+              ],
+              [
+                "rushed out of",
+                "冲出了",
+                "rush 是“冲”，事情已经发生，加 ed 变成过去式 rushed。out of 是“从……里出来”，合起来是“冲出”。"
+              ],
+              [
+                "the door",
+                "门",
+                "door 是“门”。说的是当时冲出去的那扇门，前面加 the。"
+              ],
+              [
+                "quickly",
+                "快速地",
+                "quick 是“快的”，加 ly 变成 quickly，意思是“快速地”。它说明怎样冲，可以放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "I just quickly rushed out of the door.",
+                "把 quickly 放到 rushed 前面"
+              ],
+              [
+                "I just ran out of the door quickly.",
+                "ran 是 run（跑）的过去式，run out of 是“跑出”"
+              ]
+            ],
+            "e": "常见的错有两个：rush 忘了加 ed，写成 I just rush；把 quickly 写成 quick。说明动作做得怎样，要用带 ly 的 quickly。",
+            "k": "冲出某地：主语 + rushed out of + 地方",
+            "w": [
+              [
+                "rush",
+                "v.",
+                "冲；急促地跑"
+              ],
+              [
+                "out of",
+                "phr.",
+                "从……里出来"
+              ],
+              [
+                "quickly",
+                "adv.",
+                "快速地"
+              ]
+            ]
           }
         },
         {
@@ -7035,6 +7315,57 @@ window.JINAN_PAPERS.push({
               "river n. 河",
               "clean adj. 干净的"
             ]
+          },
+          "sit": {
+            "en": "This river used to be very clean.",
+            "zh": "这条河以前很干净。",
+            "ask": "“以前很干净”，意思是过去干净，现在不一样了。\n说“以前是这样，现在不这样了”，用 used to（以前），后面接动词原形。",
+            "parts": [
+              [
+                "This river",
+                "这条河",
+                "this 是“这”，river 是“河”。只有一条，river 后面不加 s。"
+              ],
+              [
+                "used to be",
+                "以前",
+                "used to 是“以前”，后面接动词原形。clean（干净的）是形容词（说明事物怎么样的词），前面要有 be，所以写 used to be。"
+              ],
+              [
+                "very clean",
+                "很干净",
+                "very 是“很”，clean 是“干净的”，放在 be 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "This river was very clean in the past.",
+                "用 was 加 in the past（在过去）来说以前"
+              ],
+              [
+                "This river was once very clean.",
+                "once 是“曾经”，放在 was 后面"
+              ]
+            ],
+            "e": "不要漏掉 be 写成 This river used to very clean。也不要写成 This river used to was very clean，used to 后面要用动词原形 be。",
+            "k": "以前怎么样（现在不这样了）：主语 + used to be + 形容词",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "以前；过去常常（后面接动词原形）"
+              ],
+              [
+                "river",
+                "n.",
+                "河"
+              ],
+              [
+                "clean",
+                "adj.",
+                "干净的"
+              ]
+            ]
           }
         },
         {
@@ -7059,6 +7390,52 @@ window.JINAN_PAPERS.push({
               "be hard on sb 对某人苛刻",
               "yourself pron. 你自己",
               "too adv. 太"
+            ]
+          },
+          "sit": {
+            "en": "Don't be too hard on yourself.",
+            "zh": "不要对你自己太苛刻。",
+            "ask": "这是在劝对方不要怎么样，用 Don't 开头，前面不用写主语 You。\n“苛刻”用形容词（说明人怎么样的词）hard。Don't 后面要有动词，所以加上 be：Don't be。",
+            "parts": [
+              [
+                "Don't be",
+                "不要",
+                "Don't 是“不要”，后面接动词原形。hard（苛刻的）是形容词，不是动词，所以前面加 be。"
+              ],
+              [
+                "too hard",
+                "太苛刻",
+                "too 是“太”。hard 平时是“硬的、难的”，这里是“苛刻的、严厉的”。"
+              ],
+              [
+                "on yourself",
+                "对你自己",
+                "be hard on + 人 是固定搭配，意思是“对某人苛刻”，“对”用 on。yourself 是“你自己”，说的是一个人。"
+              ]
+            ],
+            "also": [
+              [
+                "Don't be too harsh on yourself.",
+                "harsh 也是“严厉的、苛刻的”"
+              ],
+              [
+                "Don't be too tough on yourself.",
+                "tough 在这里也是“严厉的”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 be，写成 Don't too hard on yourself；把 yourself 写成 you。这句话是劝“你”不要对“你自己”苛刻，说的是同一个人，所以用 yourself（你自己），不用 you（你）。",
+            "k": "劝人不要怎么样：Don't be + 形容词；对某人苛刻：be hard on + 人",
+            "w": [
+              [
+                "be hard on",
+                "phr.",
+                "对……苛刻"
+              ],
+              [
+                "yourself",
+                "pron.",
+                "你自己"
+              ]
             ]
           }
         },
@@ -7091,6 +7468,62 @@ window.JINAN_PAPERS.push({
               "be going to 打算",
               "join v. 加入",
               "volleyball n. 排球"
+            ]
+          },
+          "sit": {
+            "en": "I am going to join the school volleyball team.",
+            "zh": "我打算加入学校排球队。",
+            "ask": "先找出谁、做什么：我，加入学校排球队。\n“打算”说的是还没做、准备去做的事，用 be going to + 动词原形。主语是 I，be 用 am。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "主语是“我”，用 I。"
+              ],
+              [
+                "am going to",
+                "打算",
+                "be going to 是“打算、将要”，后面接动词原形。主语是 I，所以 be 写成 am。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”，用在加入球队、俱乐部这样的团体。前面有 going to，用原形 join。"
+              ],
+              [
+                "the school volleyball team",
+                "学校排球队",
+                "school 是“学校”，volleyball 是“排球”，team 是“队”。英文的顺序和中文一样。说的是学校的那支队，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I plan to join the school volleyball team.",
+                "plan to 是“计划、打算”，后面也接动词原形"
+              ],
+              [
+                "I am going to join our school volleyball team.",
+                "把 the 换成 our（我们的）"
+              ]
+            ],
+            "e": "不要漏掉 am 写成 I going to join。也不要写成 I am going to joining，going to 后面要用动词原形 join。",
+            "k": "打算做某事：主语 + am / is / are going to + 动词原形",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入（团体）"
+              ],
+              [
+                "volleyball",
+                "n.",
+                "排球"
+              ],
+              [
+                "team",
+                "n.",
+                "队；队伍"
+              ]
             ]
           }
         },
@@ -7125,6 +7558,57 @@ window.JINAN_PAPERS.push({
               "replace v. 取代",
               "try to do 尽力做"
             ]
+          },
+          "sit": {
+            "en": "Many people are trying to take my place.",
+            "zh": "许多人正尽力取代我的位置。",
+            "ask": "先找出谁、做什么：许多人，尽力取代我的位置。\n句子里有“正”，说的是正在做的事，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "Many people",
+                "许多人",
+                "many 是“许多”，后面接复数。people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "are trying to",
+                "正尽力",
+                "try to + 动词原形 是“尽力去做某事”。正在做，所以 try 写成 trying。people 是复数，前面用 are。"
+              ],
+              [
+                "take my place",
+                "取代我的位置",
+                "take one's place 是固定搭配，意思是“取代某人的位置”。这里说“我的”，用 my。前面有 to，take 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Many people are trying their best to take my place.",
+                "try one's best to 是“尽最大努力去做”"
+              ],
+              [
+                "Many people are trying to replace me.",
+                "replace 是“取代”，后面直接接人，所以用 me"
+              ]
+            ],
+            "e": "不要写成 Many people is trying。people 虽然没有 s，却是复数，要用 are。也不要漏掉 to 写成 are trying take。",
+            "k": "正尽力做某事：主语 + am / is / are trying to + 动词原形",
+            "w": [
+              [
+                "try to",
+                "phr.",
+                "尽力（做某事）"
+              ],
+              [
+                "take one's place",
+                "phr.",
+                "取代某人的位置"
+              ],
+              [
+                "replace",
+                "v.",
+                "取代；代替"
+              ]
+            ]
           }
         },
         {
@@ -7157,6 +7641,57 @@ window.JINAN_PAPERS.push({
               "drama n. 戏剧",
               "sad adj. 伤心的",
               "when conj. 当……时"
+            ]
+          },
+          "sit": {
+            "en": "I don't watch dramas when I am sad.",
+            "zh": "当我伤心的时候我不看戏剧。",
+            "ask": "句子有两层意思：我不看戏剧；当我伤心的时候。用 when（当……的时候）把它们连起来。\n说的是平时的习惯，两边都用一般现在时。",
+            "parts": [
+              [
+                "I don't watch",
+                "我不看",
+                "watch 是“看”。主语是 I，说“不做某事”用 don't + 动词原形，所以是 don't watch。"
+              ],
+              [
+                "dramas",
+                "戏剧",
+                "drama 是“戏剧”。这里说的是所有的戏剧，不是某一部，所以用复数 dramas。"
+              ],
+              [
+                "when I am sad",
+                "当我伤心的时候",
+                "when 是“当……的时候”，后面接一个完整的小句子。sad 是形容词（说明人怎么样的词），意思是“伤心的”，前面要有 am。"
+              ]
+            ],
+            "also": [
+              [
+                "When I am sad, I don't watch dramas.",
+                "把 when 的部分放到前面，中间要加逗号"
+              ],
+              [
+                "I don't watch dramas when I feel sad.",
+                "feel 是“感到”，feel sad 是“感到伤心”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I am not watch dramas，watch 是动词，说“不看”要用 don't；漏掉 am，写成 when I sad。",
+            "k": "当……的时候我不做某事：I don't + 动词原形 + when + 小句子",
+            "w": [
+              [
+                "drama",
+                "n.",
+                "戏剧；戏"
+              ],
+              [
+                "when",
+                "conj.",
+                "当……的时候"
+              ],
+              [
+                "sad",
+                "adj.",
+                "伤心的"
+              ]
             ]
           }
         }

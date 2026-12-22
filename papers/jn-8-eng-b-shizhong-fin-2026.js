@@ -878,7 +878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You can try drawing first, and then create the final one on the drawing paper.",
-          "zh": "你可以先试着画一画，然后在绘图纸上完成最终的封面。",
+          "zh": "你可以先试着画一画，然后在绘图纸上创作最终的封面。",
           "words": [
             {
               "w": "try doing",
@@ -1648,7 +1648,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In the end, I not only helped the charity get the wheelchairs, but also discovered a stronger and more confident part of myself.",
-          "zh": "最终，我不仅帮助慈善机构得到了轮椅，还发现了一个更坚强、更自信的自己。",
+          "zh": "最终，我不仅帮助慈善机构得到了轮椅，还发现了自己更坚强、更自信的一面。",
           "words": [
             {
               "w": "in the end",
@@ -1751,7 +1751,7 @@ window.JINAN_PAPERS.push({
               "make progress 取得进步"
             ]
           },
-          "stemZh": "作者经历的正确顺序是哪一项？\n① 她跑完了马拉松，并为自己感到骄傲。\n② 她为一家慈善机构做了一些志愿工作。\n③ 她坚持每晚跑步，几个月里不断进步。\n④ 她决定去跑马拉松。"
+          "stemZh": "作者经历的正确顺序是哪一项？\n① 她跑完了马拉松，并为自己感到骄傲。\n② 她为一家慈善机构做了一些志愿工作。\n③ 她坚持每晚跑步，几个月里取得了进步。\n④ 她决定去跑马拉松。"
         },
         {
           "id": "28",
@@ -1931,7 +1931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It is not about changing your passport or country.",
-          "zh": "它和更换你的护照或国籍无关。",
+          "zh": "它和更换你的护照或国家无关。",
           "words": [
             {
               "w": "passport",
@@ -2660,7 +2660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last November, Jingshan city introduced its first forest fire robot.",
-          "zh": "去年 11 月，京山市引进了第一台森林消防机器人。",
+          "zh": "去年 11 月，京山市引进了该市第一台森林消防机器人。",
           "words": [
             {
               "w": "introduce",
@@ -2787,7 +2787,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It has a special cutting tool that cuts down trees up to 20 centimeters thick.",
-          "zh": "它有一个特殊的切割工具，可以砍倒粗达 20 厘米的树。",
+          "zh": "它有一个特殊的切割工具，可以砍倒最粗可达 20 厘米的树。",
           "words": [
             {
               "w": "special",
@@ -2933,7 +2933,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When there are no fires, it helps with other forest chores like clearing old plants and taking care of the trees.",
-          "zh": "没有火情的时候，它还帮忙做森林里的其他杂活，比如清理老旧的植物、照料树木。",
+          "zh": "没有火情的时候，它还帮忙做森林里的其他杂活，比如清理衰老的植物、照料树木。",
           "words": [
             {
               "w": "help with",
@@ -3016,7 +3016,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They even use satellites (卫星) and AI to watch the trees from space!",
-          "zh": "他们甚至利用卫星和人工智能从太空监测森林！",
+          "zh": "他们甚至利用卫星和人工智能从太空监测树木！",
           "words": [
             {
               "w": "even",
@@ -3330,12 +3330,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Getting enough sleep also helps.",
-          "zh": "充足的睡眠也有帮助。"
+          "zh": "保证充足的睡眠也有帮助。"
         },
         {
           "key": "C",
           "text": "Doctors often suggest the \"20-20-20 rule\".",
-          "zh": "医生们经常建议遵循“20-20-20 法则”。"
+          "zh": "医生们常常建议遵循“20-20-20 法则”。"
         },
         {
           "key": "D",
@@ -3345,7 +3345,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Holding them too close may be bad for your eyesight.",
-          "zh": "把它们拿得太近可能对你的视力有害。"
+          "zh": "把它们拿得太近可能会对你的视力有害。"
         },
         {
           "key": "F",
@@ -3739,7 +3739,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It gives your eyes time to rest after a busy day.",
-          "zh": "它能让你的眼睛在忙碌的一天之后得到休息。",
+          "zh": "它能让你的眼睛在忙碌的一天之后有时间休息。",
           "words": [
             {
               "w": "busy",
@@ -4035,7 +4035,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A: I am glad you were safe! [[48|Did your family make any preparations?]]",
-          "zh": "A：很高兴你们平安无事！你们家事先做了什么准备吗？",
+          "zh": "A：很高兴你们平安无事！你们家做了什么准备吗？",
           "words": [
             {
               "w": "safe",
@@ -4052,7 +4052,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: Yes. We always prepare well before going out.",
-          "zh": "B：做了。我们外出前总是会做好充分的准备。",
+          "zh": "B：是的。我们外出前总是会做好充分的准备。",
           "words": [
             {
               "w": "prepare",
@@ -4208,10 +4208,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "补全第 47 处对话：\nA：听起来好吓人啊！______\nB：大约一个小时！我们找到了一个小小的避雨处躲了进去。",
           "optionsZh": {
-            "A": "这场暴雨持续了多久？",
+            "A": "那场暴雨持续了多久？",
             "B": "你们为什么去山里？",
-            "C": "你们在哪里躲避暴雨？",
-            "D": "你觉得这场暴雨怎么样？"
+            "C": "你们是在哪里躲避那场暴雨的？",
+            "D": "你觉得那场暴雨怎么样？"
           }
         },
         {
@@ -4486,7 +4486,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I made mistakes, [[53|but]] I kept practicing.",
-          "zh": "我犯了不少错误，但我一直坚持练习。",
+          "zh": "我犯了一些错误，但我一直坚持练习。",
           "words": [
             {
               "w": "make mistakes",
@@ -4549,7 +4549,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Slowly, my photos became [[54|better]].",
-          "zh": "慢慢地，我的照片越拍越好了。",
+          "zh": "慢慢地，我的照片变得更好了。",
           "words": [
             {
               "w": "slowly",
@@ -4884,7 +4884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "That's the greatest gift I've ever [[65|received]] from photography.",
-          "zh": "这是我从摄影中得到过的最珍贵的礼物。",
+          "zh": "这是我从摄影中得到过的最棒的礼物。",
           "words": [
             {
               "w": "gift",
@@ -5018,7 +5018,7 @@ window.JINAN_PAPERS.push({
               "practice v. 练习"
             ]
           },
-          "stemZh": "第 53 空：我犯了不少错误，______我一直坚持练习。",
+          "stemZh": "第 53 空：我犯了一些错误，______我一直坚持练习。",
           "optionsZh": {
             "A": "所以",
             "B": "因为",
@@ -5521,7 +5521,7 @@ window.JINAN_PAPERS.push({
               "the greatest ... I've ever done 我做过的最……的"
             ]
           },
-          "stemZh": "第 65 空：这是我从摄影中______过的最珍贵的礼物。",
+          "stemZh": "第 65 空：这是我从摄影中______过的最棒的礼物。",
           "optionsZh": {
             "A": "学习（learn 的过去分词）",
             "B": "借（borrow 的过去分词）",
@@ -5976,7 +5976,8 @@ window.JINAN_PAPERS.push({
               "regulation n. 条例",
               "encourage v. 鼓励"
             ]
-          }
+          },
+          "stemZh": "2026 年 2 月 1 日，一项新规定——《全民阅读促进条例》——______ (come) 施行，以鼓励全中国的人们更多地阅读。"
         },
         {
           "id": "67",
@@ -5997,7 +5998,8 @@ window.JINAN_PAPERS.push({
               "work hard to do 努力做某事",
               "public reading 全民阅读"
             ]
-          }
+          },
+          "stemZh": "多年来，中国______ (work) 努力发展全民阅读。"
         },
         {
           "id": "68",
@@ -6017,7 +6019,8 @@ window.JINAN_PAPERS.push({
               "achievement n. 成就",
               "growth n. 增长"
             ]
-          }
+          },
+          "stemZh": "公共图书馆数量的增长是全民阅读方面的一项重要______ (achieve)。"
         },
         {
           "id": "69",
@@ -6037,7 +6040,8 @@ window.JINAN_PAPERS.push({
               "provide v. 提供",
               "support n. 支持"
             ]
-          }
+          },
+          "stemZh": "据《法治日报》报道，这项新规定提供了比以往______ (strong) 的支持。"
         },
         {
           "id": "70",
@@ -6057,7 +6061,8 @@ window.JINAN_PAPERS.push({
               "offer v. 提供；开设",
               "parent n. 家长"
             ]
-          }
+          },
+          "stemZh": "学校必须开设阅读课，并______家长更紧密地合作。"
         },
         {
           "id": "71",
@@ -6079,7 +6084,8 @@ window.JINAN_PAPERS.push({
               "smartphone n. 智能手机",
               "advantage n. 优势"
             ]
-          }
+          },
+          "stemZh": "______智能手机让阅读变得更容易，纸质书仍有自己的优势。"
         },
         {
           "id": "72",
@@ -6099,7 +6105,8 @@ window.JINAN_PAPERS.push({
               "expert n. 专家",
               "understand v. 理解"
             ]
-          }
+          },
+          "stemZh": "专家们告诉中央电视台，纸质书能帮助读者更______ (clear) 理解作者的思想。"
         },
         {
           "id": "73",
@@ -6119,7 +6126,8 @@ window.JINAN_PAPERS.push({
               "improve v. 提高；改善",
               "quality n. 质量"
             ]
-          }
+          },
+          "stemZh": "因此，新规定要求数字阅读服务______ (improve) 其内容质量。"
         },
         {
           "id": "74",
@@ -6139,7 +6147,8 @@ window.JINAN_PAPERS.push({
               "under prep. 根据",
               "national adj. 全国的"
             ]
-          }
+          },
+          "stemZh": "根据这项规定，每年 4 月的______ (four) 周是中国的全民阅读周。"
         },
         {
           "id": "75",
@@ -6159,7 +6168,8 @@ window.JINAN_PAPERS.push({
               "make sth + n. 使某物成为……",
               "wonderful adj. 美好的"
             ]
-          }
+          },
+          "stemZh": "这些活动将帮助更多的人爱上阅读，让阅读成为日常生活中______美好的部分。"
         }
       ],
       "handout": {
@@ -6230,7 +6240,8 @@ window.JINAN_PAPERS.push({
               "play the flute 吹长笛",
               "in one's free time 在某人空闲时"
             ]
-          }
+          },
+          "stemZh": "A：Lin Xia 在空闲时间做什么？\nB：______。"
         },
         {
           "id": "77",
@@ -6255,7 +6266,8 @@ window.JINAN_PAPERS.push({
               "the Yangtze River 长江",
               "the longest 最长的"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，长江是中国最长的河流。"
         },
         {
           "id": "78",
@@ -6283,7 +6295,8 @@ window.JINAN_PAPERS.push({
               "happen v. 发生",
               "at that time 当时"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：那时我们正在吃晚饭。"
         },
         {
           "id": "79",
@@ -6316,7 +6329,8 @@ window.JINAN_PAPERS.push({
               "greet v. 问候；打招呼",
               "bow v. 鞠躬"
             ]
-          }
+          },
+          "stemZh": "A：美国人通常用鞠躬来问候别人吗？\nB：不，他们不这样做。______。"
         },
         {
           "id": "80",
@@ -6342,7 +6356,8 @@ window.JINAN_PAPERS.push({
               "The Three-Body Problem《三体》",
               "novel n. 小说"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，有过。我非常喜欢它。"
         }
       ],
       "handout": {

@@ -7533,7 +7533,64 @@ window.JINAN_PAPERS.push({
               "win first prize 获得一等奖"
             ]
           },
-          "stemZh": "A：______？\nB：她表现得很好，获得了一等奖。"
+          "stemZh": "A：______？\nB：她表现得很好，获得了一等奖。",
+          "sit": {
+            "en": "How did Lily do in the Speech Competition?",
+            "zh": "Lily 在演讲比赛中表现得怎么样？",
+            "see": "图上方写着 Speech Competition（演讲比赛）。一个女孩站在讲台后对着话筒说话，旁边的牌子上写着 Lily。",
+            "ask": "B 回答 She did a good job and won first prize（她表现得很好，获得了一等奖），说的是表现，所以 A 问的是“表现得怎么样”，用 How 开头。\nB 用了过去式 did（做）和 won（赢得），说的是已经发生的事，所以 A 用 did 来问。\n看图可以知道，She（她）指 Lily，比赛是演讲比赛。",
+            "parts": [
+              [
+                "How did",
+                "怎么样",
+                "how 是“怎么样”。问过去的事，用 did 帮忙提问，放在人名前面。"
+              ],
+              [
+                "Lily",
+                "Lily",
+                "图里的牌子上写着 Lily，就是 B 说的 She（她）。"
+              ],
+              [
+                "do",
+                "表现得",
+                "do 在这里是“表现”。前面已经有 did 表示过去，所以这里用原形 do。"
+              ],
+              [
+                "in the Speech Competition",
+                "在演讲比赛中",
+                "speech 是“演讲”，competition 是“比赛”，照着图上抄就行。“在比赛中”前面用 in。"
+              ]
+            ],
+            "also": [
+              [
+                "How did Lily perform in the Speech Competition?",
+                "perform 也是“表现”"
+              ],
+              [
+                "How well did Lily do in the Speech Competition?",
+                "how well 是“有多好”，也是问表现"
+              ]
+            ],
+            "e": "不要写成 How did Lily did。前面有 did，后面的动词用原形 do。也不要用 What 开头，What did Lily do 问的是“做了什么事”，不是问表现得好不好。",
+            "k": "问过去表现得怎么样：How did + 人 + do in + 比赛 / 考试?",
+            "w": [
+              [
+                "speech",
+                "n.",
+                "演讲"
+              ],
+              [
+                "competition",
+                "n.",
+                "比赛；竞赛"
+              ],
+              [
+                "do a good job",
+                "phr.",
+                "做得好；表现得好"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7571,7 +7628,54 @@ window.JINAN_PAPERS.push({
               "tool n. 工具"
             ]
           },
-          "stemZh": "A：______？\nB：它们一定是陈女士的。我刚才看见她在剪纸。"
+          "stemZh": "A：______？\nB：它们一定是陈女士的。我刚才看见她在剪纸。",
+          "sit": {
+            "en": "Whose scissors are these?",
+            "zh": "这是谁的剪刀？",
+            "see": "图里是一把剪刀。",
+            "ask": "B 回答 They must be Ms Chen's（它们一定是陈女士的）。Ms Chen's 是“陈女士的”，所以 A 问的是“谁的”，用 Whose 开头。\nB 又说刚才看见陈女士在剪纸，再看图可以知道，They（它们）指剪刀。\nB 用 They 来说，A 也要用复数：are these。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "whose 是“谁的”，问东西属于谁。后面紧跟那样东西。"
+              ],
+              [
+                "scissors",
+                "剪刀",
+                "scissors 是“剪刀”。剪刀有两片刀刃，这个词总是用复数，一把剪刀也写 scissors，后面的 s 不能丢。"
+              ],
+              [
+                "are these",
+                "这是",
+                "scissors 是复数，所以动词用 are，“这”用复数 these。问句里 are 放到 these 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose are these scissors?",
+                "先说 Whose are，再说 these scissors，意思一样"
+              ],
+              [
+                "Whose scissors are they?",
+                "用 they（它们）指这把剪刀"
+              ]
+            ],
+            "e": "不要写成 Whose scissors is this。scissors 是复数，要用 are these。也不要把 Whose 写成 Who's，Who's 是 Who is（谁是）的缩写。",
+            "k": "问成双的东西是谁的：Whose + 复数名词 + are these?",
+            "w": [
+              [
+                "scissors",
+                "n.",
+                "剪刀（总是用复数）"
+              ],
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7618,7 +7722,54 @@ window.JINAN_PAPERS.push({
               "study v. 学习"
             ]
           },
-          "stemZh": "A：Jason 没有接我的电话。他在哪儿？\nB：他在上课。______。"
+          "stemZh": "A：Jason 没有接我的电话。他在哪儿？\nB：他在上课。______。",
+          "sit": {
+            "en": "He is studying.",
+            "zh": "他正在学习。",
+            "see": "图里一个男生坐在教室的课桌前，桌上摊开着一本书。墙上有一个禁止使用手机的标志。",
+            "ask": "A 说 Jason 没接电话，问 Where's he?（他在哪里？）B 先回答 He's in class（他在上课）。空格接着说 Jason 在做什么，这样就说明了他为什么没接电话。\n看图，Jason 坐在课桌前，面前摊开着书，是在学习。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）指 A 说的 Jason。"
+              ],
+              [
+                "is studying",
+                "正在学习",
+                "study 是“学习”，后面直接加 ing，写成 studying，字母 y 要留着。主语 He 只有一个人，前面用 is。is + studying 表示“正在学习”。"
+              ]
+            ],
+            "also": [
+              [
+                "He is studying now.",
+                "加上 now（现在），说明是这个时候正在学习"
+              ],
+              [
+                "He is busy studying.",
+                "be busy 后面接动词的 -ing 形式，是“忙着做某事”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He studying；把 studying 写成 studing，少了字母 y。",
+            "k": "正在做某事：主语 + am / is / are + 动词 -ing",
+            "w": [
+              [
+                "study",
+                "v.",
+                "学习"
+              ],
+              [
+                "pick up",
+                "phr.",
+                "接（电话）"
+              ],
+              [
+                "in class",
+                "phr.",
+                "在上课"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7657,7 +7808,59 @@ window.JINAN_PAPERS.push({
               "headphones n. 耳机"
             ]
           },
-          "stemZh": "A：你更喜欢哪种音乐？\nB：______。"
+          "stemZh": "A：你更喜欢哪种音乐？\nB：______。",
+          "sit": {
+            "en": "I prefer music that I can dance to.",
+            "zh": "我更喜欢能跟着跳舞的音乐。",
+            "see": "图里一个人戴着耳机，张开双臂，抬起一条腿，正在跳舞。",
+            "ask": "A 问 What kind of music do you prefer?（你更喜欢哪种音乐？）所以 B 要说清楚是什么样的音乐。看图，是能跟着跳舞的音乐。\nA 用的是 do you prefer，说的是平时的爱好，B 也用一般现在时。",
+            "parts": [
+              [
+                "I prefer",
+                "我更喜欢",
+                "prefer 是“更喜欢”。A 问 do you prefer，B 就用 I prefer 来回答。"
+              ],
+              [
+                "music",
+                "音乐",
+                "music 是“音乐”，不能一个一个数，后面不加 s。"
+              ],
+              [
+                "that I can",
+                "能",
+                "that 指前面的 music（音乐），后面的话说明是什么样的音乐。英语里这种说明放在 music 后面，用 that 连起来。I 是“我”，中文里不用再说一遍，英文里不能丢。can 是“能”，后面接动词原形。"
+              ],
+              [
+                "dance to",
+                "跟着跳舞的",
+                "dance to music 是“跟着音乐跳舞”，“跟着”用 to。music 已经放到前面去了，to 还要留在 dance 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "I prefer music which I can dance to.",
+                "that 换成 which，意思一样"
+              ],
+              [
+                "I like music that I can dance to.",
+                "用 like（喜欢）代替 prefer"
+              ]
+            ],
+            "e": "不要漏掉最后的 to 写成 music that I can dance。也不要写成 music that I can dance to it，that 已经指音乐了，后面不用再写 it。",
+            "k": "喜欢什么样的东西：I prefer + 名词 + that + 说明它的话",
+            "w": [
+              [
+                "prefer",
+                "v.",
+                "更喜欢"
+              ],
+              [
+                "dance to",
+                "phr.",
+                "跟着（音乐）跳舞"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7698,7 +7901,64 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物"
             ]
           },
-          "stemZh": "A：______？\nB：它是用来装送给我朋友们的礼物的。"
+          "stemZh": "A：______？\nB：它是用来装送给我朋友们的礼物的。",
+          "sit": {
+            "en": "What is this bag used for?",
+            "zh": "这个袋子是用来做什么的？",
+            "see": "图里是一个袋子，上面有绳子做的提手。",
+            "ask": "B 回答 It's for holding gifts for my friends（它是用来装送给我朋友们的礼物的），说的是用处，所以 A 问的是“用来做什么”。\n看图可以知道，It（它）指这个袋子。\nB 用 It's，说的是现在的情况，所以 A 用一般现在时，动词用 is。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”，放在最前面，问用来做什么。"
+              ],
+              [
+                "is",
+                "是",
+                "只有一个袋子，用 is。问句里 is 放到 this bag 前面。"
+              ],
+              [
+                "this bag",
+                "这个袋子",
+                "bag 是“袋子”，this 是“这个”。B 用 It（它）回答，说明只有一个，bag 后面不加 s。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "be used for 是固定搭配，意思是“被用来做……”。used 是 use（用）的过去分词，和前面的 is 合起来表示“被用”。for 后面本来要接用处，用处已经换成 What 放到最前面了，for 还要留在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "What is this bag for?",
+                "省掉 used，也是问用处"
+              ],
+              [
+                "What is that bag used for?",
+                "that 是“那个”"
+              ]
+            ],
+            "e": "不要漏掉最后的 for 写成 What is this bag used。也不要写成 What does this bag used for，袋子是“被用来”，要用 is … used for。",
+            "k": "问用处：What + is / are + 东西 + used for?",
+            "w": [
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ],
+              [
+                "bag",
+                "n.",
+                "袋子；包"
+              ],
+              [
+                "hold",
+                "v.",
+                "装；容纳"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

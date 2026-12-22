@@ -112,7 +112,7 @@ window.JINAN_PAPERS.push({
     {
       id: "sec-read-b",
       title: "第二部分 阅读 · 第一节 B篇（春季学校研学三大最佳活动）",
-      subtitle: "共4小题，每小题2.5分（含第7题1:1原卷篇章结构图辨析）",
+      subtitle: "共4小题，每小题2.5分",
       type: "mcq",
       passageTitle: "B · Best Activities for a Spring School Trip",
       passage: [
@@ -941,7 +941,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（看图写句子）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

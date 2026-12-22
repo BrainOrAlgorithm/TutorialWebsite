@@ -6790,7 +6790,59 @@ window.JINAN_PAPERS.push({
               "by doing sth 通过做某事"
             ]
           },
-          "stemZh": "A: 你是怎样提高英语的？\nB: ______。"
+          "stemZh": "A: 你是怎样提高英语的？\nB: ______。",
+          "sit": {
+            "en": "I improve my English by keeping a diary.",
+            "zh": "我通过写日记提高英语。",
+            "see": "图里有一个男孩坐在书桌前，拿着笔在本子上写字。",
+            "ask": "A 问 How do you improve your English?（你是怎样提高英语的？）How（怎样）问的是方法。图里男孩在本子上写字，可以写成“写日记”。\nA 用了 do，说的是平时的做法，所以 B 用一般现在时。\nA 问 you（你），B 说自己，用 I（我）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I。"
+              ],
+              [
+                "improve my English",
+                "提高英语",
+                "improve 是“提高”。主语（句子说的是谁）是 I，动词用原形（动词没有变化的样子）。A 说 your English（你的英语），B 说自己的，要换成 my（我的）。English 的 E 要大写。"
+              ],
+              [
+                "by",
+                "通过",
+                "by 是“通过（某种方法）”，后面的动词要用 -ing 形式。"
+              ],
+              [
+                "keeping a diary",
+                "写日记",
+                "keep a diary 是固定搭配，意思是“写日记”。前面有 by，所以 keep 加 ing，写成 keeping。"
+              ]
+            ],
+            "also": [
+              [
+                "I improve my English by writing a diary in English.",
+                "用 write（写），去掉 e 再加 ing；in English 是“用英语”"
+              ],
+              [
+                "I improve my English by keeping an English diary.",
+                "English 开头是元音的读音，所以前面用 an"
+              ]
+            ],
+            "e": "不要写成 by keep a diary。by 后面的动词要用 -ing 形式，写成 by keeping。diary 前面的 a 也不要漏。",
+            "k": "回答方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "improve",
+                "v.",
+                "提高；改进"
+              ],
+              [
+                "keep a diary",
+                "phr.",
+                "写日记"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6826,7 +6878,59 @@ window.JINAN_PAPERS.push({
               "the way to ... 去……的路"
             ]
           },
-          "stemZh": "A: 打扰一下，______？(新华书店)\nB: 当然。你可以坐公交车去那里。"
+          "stemZh": "A: 打扰一下，______？(新华书店)\nB: 当然。你可以坐公交车去那里。",
+          "sit": {
+            "en": "Could you tell me how to get to Xinhua Bookstore?",
+            "zh": "你能告诉我怎么去新华书店吗？",
+            "see": "图里是一家书店，招牌上写着“新华书店”。门口有一个背书包的男孩，正在和一位先生说话。",
+            "ask": "B 先说 Sure（当然），说明 A 在请 B 帮忙，可以用 Could you … 来问。\nB 又说 You can go there by bus（你可以坐公交车去那里），说明 A 问的是怎么去一个地方。\nthere（那里）指新华书店，题目的括号里已经给出来了。",
+            "parts": [
+              [
+                "Could you",
+                "你能",
+                "请别人帮忙时用 Could you … 开头，比 Can you 更客气。这里的 Could 不表示过去。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”，前面有 Could，所以用原形。tell 后面直接接人，“我”在动词后面要写成 me。"
+              ],
+              [
+                "how to get to",
+                "怎么去",
+                "how to + 动词原形，是“怎么做某事”。get to + 地方，是“到某地”。前一个 to 跟着 how，后一个 to 跟着 get，两个都要写。"
+              ],
+              [
+                "Xinhua Bookstore",
+                "新华书店",
+                "bookstore 是“书店”。这是书店的名字，两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you tell me the way to Xinhua Bookstore?",
+                "the way to + 地方，是“去某地的路”"
+              ],
+              [
+                "Can you tell me how I can get to Xinhua Bookstore?",
+                "how 后面接一句完整的话，I 要放在 can 前面"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 get 后面的 to，写成 how to get Xinhua Bookstore；后半句写成 how can I get to。前面已经用 Could you 来问了，后面要写 how I can get to。另外，单独写这句话时开头大写；写进空格时，前面有 Excuse me 和逗号，是同一句话，could 的 c 要小写。",
+            "k": "客气地问路：Could you tell me how to get to + 地方?",
+            "w": [
+              [
+                "get to",
+                "phr.",
+                "到达；去到"
+              ],
+              [
+                "bookstore",
+                "n.",
+                "书店"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6856,7 +6960,59 @@ window.JINAN_PAPERS.push({
               "the most 最"
             ]
           },
-          "stemZh": "A: ______？\nB: 我最钦佩袁隆平。"
+          "stemZh": "A: ______？\nB: 我最钦佩袁隆平。",
+          "sit": {
+            "en": "Who do you admire the most?",
+            "zh": "你最钦佩谁？",
+            "see": "图里是一位老人站在稻田里，手里拿着稻穗。看 B 的回答可以知道，他是袁隆平。",
+            "ask": "B 回答 I admire Yuan Longping the most（我最钦佩袁隆平）。Yuan Longping 是一个人，所以 A 问的是“谁”，用 Who 开头。\nB 说 I（我），A 问的就是 you（你）。\nB 说的是现在的看法，admire 用的是一般现在时，所以 A 也用一般现在时，用 do 来问。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "问人用 Who，放在句子最前面。"
+              ],
+              [
+                "do you",
+                "你",
+                "主语是 you（你），后面的动词是 admire。变成问句时，you 前面要加 do。"
+              ],
+              [
+                "admire",
+                "钦佩",
+                "admire 是“钦佩，敬佩”。B 句里就有这个词，可以照着写。前面有 do，所以用原形。"
+              ],
+              [
+                "the most",
+                "最",
+                "most 是“最”，the most 放在句末，说明钦佩的程度最深。这里的 the 可以不写。"
+              ]
+            ],
+            "also": [
+              [
+                "Whom do you admire most?",
+                "Whom 也是“谁”，问“钦佩谁”时可以用它代替 Who；most 前面的 the 可以省掉"
+              ],
+              [
+                "Who is the person you admire the most?",
+                "整句是“你最钦佩的人是谁”"
+              ]
+            ],
+            "e": "不要写成 Who you admire the most，漏了 do。也不要把 B 的 I 照抄过来，写成 Who do I admire。A 问的是对方，要用 you。",
+            "k": "问最……谁：Who do you + 动词原形 + the most?",
+            "w": [
+              [
+                "admire",
+                "v.",
+                "钦佩；敬佩"
+              ],
+              [
+                "the most",
+                "phr.",
+                "最"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6894,7 +7050,64 @@ window.JINAN_PAPERS.push({
               "take the subway 乘地铁"
             ]
           },
-          "stemZh": "A: Teng Fei 怎样去学校？(骑自行车 vs 坐地铁)\nB: ______。但现在他坐地铁。"
+          "stemZh": "A: Teng Fei 怎样去学校？(骑自行车 vs 坐地铁)\nB: ______。但现在他坐地铁。",
+          "sit": {
+            "en": "He used to ride a bike to school.",
+            "zh": "他过去常常骑自行车去上学。",
+            "see": "左边的图标着 Past（过去），一个男孩骑着自行车。右边的图里，他站在地铁车厢里。",
+            "ask": "A 问 Teng Fei 怎样去学校。空格后面 B 说 But now he takes the subway（但现在他坐地铁），说明空格里要写他过去怎么去。\n左边的图标着 Past（过去），图里他骑自行车。\n“过去常常做，现在不做了”，用 used to + 动词原形。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Teng Fei。"
+              ],
+              [
+                "used to",
+                "过去常常",
+                "used to + 动词原形，是“过去常常做某事”，意思是现在不这样了，正好和后面的 But now（但现在）对得上。"
+              ],
+              [
+                "ride a bike",
+                "骑自行车",
+                "ride 是“骑”，bike 是“自行车”。前面有 used to，所以 ride 用原形。"
+              ],
+              [
+                "to school",
+                "去上学",
+                "to 是“到”，to school 是“去上学”，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He used to go to school by bike.",
+                "by bike 是“骑自行车”，bike 前面不加 a"
+              ],
+              [
+                "He used to cycle to school.",
+                "cycle 在这里是动词，意思是“骑自行车”"
+              ]
+            ],
+            "e": "不要写成 He rides a bike to school。后面有 But now（但现在），说明骑车是过去的事。也不要写成 used to riding，这里的 used to 后面用动词原形。",
+            "k": "过去常常做某事：主语 + used to + 动词原形",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常"
+              ],
+              [
+                "ride a bike",
+                "phr.",
+                "骑自行车"
+              ],
+              [
+                "take the subway",
+                "phr.",
+                "坐地铁"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6932,7 +7145,59 @@ window.JINAN_PAPERS.push({
               "shopping list 购物清单"
             ]
           },
-          "stemZh": "A: 他妈妈给了他什么建议？(你最好带着购物清单)\nB: ______。"
+          "stemZh": "A: 他妈妈给了他什么建议？(你最好带着购物清单)\nB: ______。",
+          "sit": {
+            "en": "You'd better take a shopping list.",
+            "zh": "你最好带着购物清单。",
+            "see": "图里一位妈妈把一张清单递给男孩，清单上画着苹果这样的食物。男孩肩上背着一个布袋，站在门口附近。",
+            "ask": "A 问 What advice did his mother give him?（他妈妈给了他什么建议？）B 要写出妈妈的建议。\n题目的括号里给了中文“你最好带着购物清单”，照着写成英文就可以。这是妈妈对他说的话，所以用 You（你）。\n“你最好做某事”用 You'd better + 动词原形。",
+            "parts": [
+              [
+                "You'd better",
+                "你最好",
+                "You'd 是 You had 的缩写。had better 是固定搭配，意思是“最好”。这里的 had 不表示过去。"
+              ],
+              [
+                "take",
+                "带着",
+                "take 是“带上，带走”。had better 后面直接用动词原形，所以写 take。"
+              ],
+              [
+                "a shopping list",
+                "购物清单",
+                "shopping 是“购物”，list 是“清单”。说的是一张清单，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You had better take a shopping list with you.",
+                "不缩写；句末加 with you，是“带在身上”"
+              ],
+              [
+                "You'd better take the shopping list.",
+                "a 换成 the，指妈妈手里拿着的这一张清单"
+              ]
+            ],
+            "e": "不要写成 You'd better to take a shopping list。had better 后面直接接动词原形，中间不加 to。也不要漏掉 'd，写成 You better take。",
+            "k": "建议别人最好做某事：You'd better + 动词原形",
+            "w": [
+              [
+                "had better",
+                "phr.",
+                "最好（做某事）"
+              ],
+              [
+                "shopping list",
+                "phr.",
+                "购物清单"
+              ],
+              [
+                "advice",
+                "n.",
+                "建议"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

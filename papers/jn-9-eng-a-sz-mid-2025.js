@@ -7286,7 +7286,64 @@ window.JINAN_PAPERS.push({
               "learning pyramid 学习金字塔"
             ]
           },
-          "stemZh": "A：Emma 最喜欢的学习方式是什么？\nB：______。"
+          "stemZh": "A：Emma 最喜欢的学习方式是什么？\nB：______。",
+          "sit": {
+            "en": "Her favorite way of learning is teaching others.",
+            "zh": "她最喜欢的学习方式是教别人。",
+            "see": "图里是“费曼学习法”的金字塔图，每一层是一种学习方式。最下面一层写着 90%，意思是讲给别人听，这一层前面打了勾。",
+            "ask": "A 问 What is Emma's favorite way of learning?（Emma 最喜欢的学习方式是什么？）B 要回答“她最喜欢的学习方式是……”。\n图里打勾的是讲给别人听，也就是教别人：teaching others。\nA 用的是 is，B 也用一般现在时。",
+            "parts": [
+              [
+                "Her favorite",
+                "她最喜欢的",
+                "her 是“她的”，代替 A 句里的 Emma's（Emma 的）。favorite 是“最喜欢的”。"
+              ],
+              [
+                "way of learning",
+                "学习方式",
+                "way 是“方式”。way of + 动词的 -ing 形式 是“做某事的方式”，所以 learn（学习）写成 learning。这几个词 A 句里有，可以照着写。"
+              ],
+              [
+                "is",
+                "是",
+                "说的是一种方式，用 is。"
+              ],
+              [
+                "teaching others",
+                "教别人",
+                "teach 是“教”。这里说“教别人”这件事，动词加 ing 写成 teaching。others 是“别人”，后面的 s 不能丢。"
+              ]
+            ],
+            "also": [
+              [
+                "Her favorite way of learning is to teach others.",
+                "teaching 换成 to teach，也可以表示“教别人”这件事"
+              ],
+              [
+                "Teaching others is her favorite way of learning.",
+                "把“教别人”放到前面当主语"
+              ]
+            ],
+            "e": "不要写成 Her favorite way of learning is teach others。这里 is 后面说的是“教别人”这件事，teach 不能用原形，要写 teaching 或 to teach。也不要把 others 写成 other，other（别的）后面要跟着名词，others 才是“别人”。",
+            "k": "最喜欢的方式是做某事：Her favorite way of learning is + 动词 -ing",
+            "w": [
+              [
+                "way",
+                "n.",
+                "方式；方法"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ],
+              [
+                "others",
+                "pron.",
+                "别人；其他人"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7327,7 +7384,64 @@ window.JINAN_PAPERS.push({
               "public restroom 公共厕所"
             ]
           },
-          "stemZh": "A：请问你能告诉我停车场在哪里吗？\nB：当然可以。______。"
+          "stemZh": "A：请问你能告诉我停车场在哪里吗？\nB：当然可以。______。",
+          "sit": {
+            "en": "It's between the bookstore and the public restroom.",
+            "zh": "它在书店和公共厕所之间。",
+            "see": "图里左边是书店，右边是公共厕所，中间有一个写着 P 的牌子。P 是停车场的标志。",
+            "ask": "A 问 where the parking lot is（停车场在哪里），所以 B 要回答停车场的位置。\n看图，停车场在书店和公共厕所中间，用 between … and …（在……和……之间）。\n说的是现在的位置，用一般现在时。",
+            "parts": [
+              [
+                "It's",
+                "它在",
+                "It's 是 It is 的缩写。It（它）指 A 句里的 the parking lot（停车场）。is 在这里是“在”。"
+              ],
+              [
+                "between",
+                "之间",
+                "between 是“在两者之间”，和后面的 and 搭配：between A and B，意思是“在 A 和 B 之间”。"
+              ],
+              [
+                "the bookstore",
+                "书店",
+                "book 是“书”，store 是“商店”，合成一个词 bookstore。说的是图里这家书店，前面加 the。"
+              ],
+              [
+                "and the public restroom",
+                "和公共厕所",
+                "and 是“和”，跟前面的 between 搭配。public 是“公共的”，restroom 是“厕所”。restroom 是一个词，中间不空格。"
+              ]
+            ],
+            "also": [
+              [
+                "It's between the bookshop and the public toilet.",
+                "bookshop 也是“书店”，toilet 也是“厕所”"
+              ],
+              [
+                "It's between the bookstore and the restroom.",
+                "不写 public（公共的）也可以"
+              ]
+            ],
+            "e": "不要写成 between the bookstore to the public restroom。和 between 搭配的是 and，不是 to。也不要漏掉 is，写成 It between the bookstore and the public restroom。",
+            "k": "说位置：It's between + A + and + B",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "restroom",
+                "n.",
+                "厕所；洗手间"
+              ],
+              [
+                "public",
+                "adj.",
+                "公共的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7363,7 +7477,64 @@ window.JINAN_PAPERS.push({
               "take place 举行"
             ]
           },
-          "stemZh": "A：______？\nB：在云南。"
+          "stemZh": "A：______？\nB：在云南。",
+          "sit": {
+            "en": "Where is the Water Festival held?",
+            "zh": "泼水节在哪里举行？",
+            "see": "图里有很多人在互相泼水，后面有尖顶的房子。这是泼水节的场面。",
+            "ask": "B 回答 In Yunnan（在云南），是一个地方，所以 A 问的是“在哪里”，用 Where 开头。\n看图，人们在泼水，说的是泼水节：the Water Festival。\n泼水节每年都有，用一般现在时。节日是“被举行”的，用 is + 过去分词。",
+            "parts": [
+              [
+                "Where",
+                "在哪里",
+                "where 是“在哪里”，问地方，放在最前面。"
+              ],
+              [
+                "is",
+                "",
+                "is 和后面的 held 合在一起，表示“被举行”，中文里“被”字不用说出来。问句里 is 放到节日名字前面。"
+              ],
+              [
+                "the Water Festival",
+                "泼水节",
+                "water 是“水”，festival 是“节日”，合起来是“泼水节”。节日名字里的两个词开头都要大写，前面加 the。"
+              ],
+              [
+                "held",
+                "举行",
+                "原形是 hold（举行），过去分词是 held，要单独记。节日是被人们举行的，所以用 is … held。"
+              ]
+            ],
+            "also": [
+              [
+                "Where do people celebrate the Water Festival?",
+                "换成“人们在哪里庆祝泼水节”，celebrate 是“庆祝”"
+              ],
+              [
+                "Where does the Water Festival take place?",
+                "take place 是“举行、发生”，这时不用 is，用 does 来提问"
+              ]
+            ],
+            "e": "不要写成 Where is the Water Festival hold。前面有 is，表示“被举行”，后面要用过去分词 held。",
+            "k": "问活动在哪里举行：Where is + 活动 + held?",
+            "w": [
+              [
+                "hold",
+                "v.",
+                "举行（过去分词 held）"
+              ],
+              [
+                "festival",
+                "n.",
+                "节日"
+              ],
+              [
+                "take place",
+                "phr.",
+                "举行；发生"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7393,7 +7564,64 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的"
             ]
           },
-          "stemZh": "A：______？\nB：不，他过去不是这样。他过去很文静，而且戴眼镜。"
+          "stemZh": "A：______？\nB：不，他过去不是这样。他过去很文静，而且戴眼镜。",
+          "sit": {
+            "en": "Did David use to be outgoing?",
+            "zh": "David 以前是外向的吗？",
+            "see": "图里的男生叫 David。他戴着眼镜，正低着头看书。",
+            "ask": "B 回答 No, he didn't（不，他以前不是）。用 didn't 回答，说明 A 是用 Did 开头来问的。\nB 又说 He used to be quiet and wear glasses（他以前很文静，还戴眼镜），说明 A 问的也是“以前”，要用 use to。\nB 先说 No，再说他以前很文静，所以 A 问的是和文静相反的样子：outgoing（外向的）。",
+            "parts": [
+              [
+                "Did",
+                "吗",
+                "问过去的事，用 Did 放在最前面，就成了“……吗”这样的问句。B 用 didn't 回答，正好对得上。"
+              ],
+              [
+                "David",
+                "David",
+                "图里写着名字 David，就是 B 说的 he（他）。"
+              ],
+              [
+                "use to be",
+                "以前是",
+                "used to 是“以前”。前面已经有 Did 表示过去，所以 used 去掉 d，写成 use。to 后面接动词原形 be。"
+              ],
+              [
+                "outgoing",
+                "外向的",
+                "outgoing 是形容词（说明人怎么样的词），意思是“外向的”，和 B 说的 quiet（文静的）相反，放在 be 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "Did David use to be talkative?",
+                "talkative 是“爱说话的”，也和 quiet 相反"
+              ],
+              [
+                "Did he use to be outgoing?",
+                "用 he（他）代替 David"
+              ]
+            ],
+            "e": "不要写成 Did David used to be outgoing。前面有 Did，后面要写 use，不加 d。也不要问 Did David use to be quiet（David 以前是文静的吗），B 回答的是 No（不），又说 David 以前很文静，这样就前后矛盾了。",
+            "k": "问以前是不是这样：Did + 人 + use to be + 形容词?",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "以前；过去常常（后面接动词原形）"
+              ],
+              [
+                "outgoing",
+                "adj.",
+                "外向的"
+              ],
+              [
+                "quiet",
+                "adj.",
+                "文静的；安静的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7421,7 +7649,64 @@ window.JINAN_PAPERS.push({
               "comfortable adj. 舒服的"
             ]
           },
-          "stemZh": "A：______？\nB：是的，它们是。所以它们给人的感觉这么舒服。"
+          "stemZh": "A：______？\nB：是的，它们是。所以它们给人的感觉这么舒服。",
+          "sit": {
+            "en": "Are the gloves made of cotton?",
+            "zh": "这副手套是棉花做的吗？",
+            "see": "图里是一副手套，上面的标签写着“材质：棉花，产地：中国”。",
+            "ask": "B 回答 Yes, they are（是的），用 are 回答，说明 A 是用 Are 开头来问的，they（它们）指手套。\nB 又说 So they feel so comfortable（所以它们给人的感觉这么舒服）。舒服和材料有关，标签上写着棉花，所以 A 问的是“是不是棉花做的”。",
+            "parts": [
+              [
+                "Are",
+                "是",
+                "手套有两只，是复数，所以用 are。把 are 放到最前面，就变成问句“是……吗”。"
+              ],
+              [
+                "the gloves",
+                "这副手套",
+                "glove 是“手套”，一副有两只，所以加 s 写成 gloves。说的是图里这副，前面加 the。"
+              ],
+              [
+                "made of",
+                "做的",
+                "be made of + 材料 是固定搭配，意思是“由……做成”。made 是 make（做）的过去分词，和前面的 are 合起来表示“被做成”。"
+              ],
+              [
+                "cotton",
+                "棉花",
+                "cotton 是“棉花、棉布”，是一种材料，不能一个一个数，后面不加 s，前面也不加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Are these gloves made of cotton?",
+                "the 换成 these（这些）"
+              ],
+              [
+                "Are your gloves made of cotton?",
+                "问“你的手套”"
+              ]
+            ],
+            "e": "不要写成 Are the gloves made in cotton。made in 后面接地方，例如 made in China（中国制造）；说材料要用 made of。也不要漏掉 gloves 的 s，一副手套有两只，要用复数。",
+            "k": "问是不是某种材料做的：Are + 复数名词 + made of + 材料?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "由……（材料）做成"
+              ],
+              [
+                "cotton",
+                "n.",
+                "棉花；棉布"
+              ],
+              [
+                "glove",
+                "n.",
+                "手套"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

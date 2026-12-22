@@ -938,7 +938,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Famous Environmentalist to Give a Talk",
-          "zh": "著名环保专家将来校作讲座",
+          "zh": "著名环保专家将作讲座",
           "words": [
             {
               "w": "famous",
@@ -1793,7 +1793,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After a 10-year project to count tuna and other large fish in the world's oceans, scientists have made a very surprising discovery: these fish are almost gone.",
-          "zh": "科学家们开展了一项为期 10 年、统计全世界海洋中金枪鱼和其他大型鱼类数量的项目，之后得出了一个非常惊人的发现：这些鱼几乎消失殆尽了。",
+          "zh": "科学家们开展了一项为期 10 年、统计全世界海洋中金枪鱼和其他大型鱼类数量的项目，之后有了一个非常惊人的发现：这些鱼几乎都消失了。",
           "words": [
             {
               "w": "project",
@@ -1825,7 +1825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Because of too much fishing, almost 90 percent of the worldwide population of large fish—the ones we usually eat—has disappeared.",
-          "zh": "由于过度捕捞，全世界近 90% 的大型鱼类——也就是我们平常吃的那些鱼——已经消失了。",
+          "zh": "由于过度捕捞，按数量算，全世界的大型鱼类——也就是我们平常吃的那些鱼——已经有近 90% 消失了。",
           "words": [
             {
               "w": "because of",
@@ -1996,7 +1996,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A dish of tuna in restaurants costs more than just one animal's life.",
-          "zh": "餐馆里的一盘金枪鱼，代价远不止一条动物的生命。",
+          "zh": "餐馆里的一盘金枪鱼，代价不只是一只动物的生命。",
           "words": [
             {
               "w": "dish",
@@ -2094,7 +2094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "World organizations are ordering countries to stop fishing too much.",
-          "zh": "世界性组织正在要求各国停止过度捕捞。",
+          "zh": "世界性组织正在命令各国停止过度捕捞。",
           "words": [
             {
               "w": "organization",
@@ -2476,7 +2476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "China's video game Black Myth: Wukong uses 3D scanning technology to recreate Chinese wonderful old buildings.",
-          "zh": "中国电子游戏《黑神话：悟空》运用 3D 扫描技术，再现了中国精美的古建筑。",
+          "zh": "中国电子游戏《黑神话：悟空》运用 3D 扫描技术，再现了中国美妙的古建筑。",
           "words": [
             {
               "w": "video game",
@@ -2648,12 +2648,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Known as the \"treasure of ancient Chinese buildings,\" Shanxi has 531 nationally protected cultural heritage sites—near 10.5 percent of the country's total—the highest in China.",
-          "zh": "山西被誉为“中国古代建筑宝库”，拥有 531 处全国重点文物保护单位——约占全国总数的 10.5%——居全国首位。",
+          "zh": "山西被誉为“中国古代建筑宝库”，拥有 531 处全国重点文物保护单位——占全国总数将近 10.5%——居全国首位。",
           "words": [
             {
               "w": "be known as",
               "pos": "phr.",
-              "zh": "被称为；以……著称"
+              "zh": "被称为；作为……而出名"
             },
             {
               "w": "treasure",
@@ -2934,7 +2934,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "Liu 为什么想去参观取景地？",
           "optionsZh": {
             "A": "为了描述游戏的故事情节。",
-            "B": "为了重建那些古建筑。",
+            "B": "为了再现那些古建筑。",
             "C": "为了亲身探索那里的文化。",
             "D": "为了观看这部高质量的电影。"
           }
@@ -3124,7 +3124,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Few people question the changes the series made to the story.",
-          "zh": "很少有人对这部剧对故事所做的改动提出质疑。"
+          "zh": "很少有人质疑这部剧对故事所做的改动。"
         },
         {
           "key": "E",
@@ -3134,7 +3134,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "The TV series was welcomed by both young and old when it first came out.",
-          "zh": "这部电视剧刚一播出，就受到了男女老少的欢迎。"
+          "zh": "这部电视剧刚一播出，就受到了老老少少的欢迎。"
         },
         {
           "key": "G",
@@ -3207,7 +3207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|The TV series was welcomed by both young and old when it first came out.]]",
-          "zh": "这部电视剧刚一播出，就受到了男女老少的欢迎。",
+          "zh": "这部电视剧刚一播出，就受到了老老少少的欢迎。",
           "words": [
             {
               "w": "welcome",
@@ -3390,7 +3390,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[43|Few people question the changes the series made to the story.]]",
-          "zh": "很少有人对这部剧对故事所做的改动提出质疑。",
+          "zh": "很少有人质疑这部剧对故事所做的改动。",
           "words": [
             {
               "w": "few",
@@ -3429,7 +3429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It was able to show the key values like the seeking of truth, the importance of keeping going, and the success of good over bad.",
-          "zh": "它展现出了一些核心价值观，比如对真理的追求、坚持不懈的重要性以及正义战胜邪恶。",
+          "zh": "它能够展现出一些核心价值观，比如对真理的追求、坚持不懈的重要性以及正义战胜邪恶。",
           "words": [
             {
               "w": "be able to",
@@ -3828,7 +3828,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "A: [[49|It's exciting.]] I haven't seen such a novel for long. Where did you buy it?",
-          "zh": "A：它很精彩。我好久没见过这样的小说了。你是在哪儿买的？",
+          "zh": "A：它很令人激动。我好久没见过这样的小说了。你是在哪儿买的？",
           "words": [
             {
               "w": "exciting",
@@ -4080,7 +4080,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 49 空：B：你觉得这本小说怎么样？A：______我好久没见过这样的小说了。",
           "optionsZh": {
-            "A": "它很精彩。",
+            "A": "它很令人激动。",
             "B": "它很悲伤。",
             "C": "它太长了。",
             "D": "它很无聊。"
@@ -4236,7 +4236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People must have been at home now for [[52|warmth]] since it was freezing cold on such a winter evening.",
-          "zh": "在这样一个寒冷刺骨的冬夜，人们这时候一定都待在家里取暖。",
+          "zh": "人们这时候一定都待在家里取暖，因为在这样一个冬夜，天气冷得刺骨。",
           "words": [
             {
               "w": "must have done",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Cory was walking to a crossroad (十字路口) when suddenly he saw a little boy standing in the middle of the road alone [[53|like]] him.",
-          "zh": "Cory 正朝一个十字路口走去，突然看见一个小男孩像他一样独自站在马路中央。",
+          "zh": "Cory 正朝一个十字路口走去，突然看见一个小男孩站在马路中央，独自一人，像他一样。",
           "words": [
             {
               "w": "crossroad",
@@ -4714,7 +4714,7 @@ window.JINAN_PAPERS.push({
               "since conj. 因为；既然"
             ]
           },
-          "stemZh": "第 52 空：在这样一个寒冷刺骨的冬夜，人们这时候一定都为了______待在家里。",
+          "stemZh": "第 52 空：人们这时候一定都为了______待在家里，因为在这样一个冬夜，天气冷得刺骨。",
           "optionsZh": {
             "A": "温暖",
             "B": "健康",
@@ -4756,7 +4756,7 @@ window.JINAN_PAPERS.push({
               "crossroad n. 十字路口"
             ]
           },
-          "stemZh": "第 53 空：……他看见一个小男孩独自站在马路中央，______他。",
+          "stemZh": "第 53 空：……他看见一个小男孩站在马路中央，独自一人，______他。",
           "optionsZh": {
             "A": "为了；对于",
             "B": "和……一起",
@@ -5347,7 +5347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He hoped that someone could help him, [[66|but]] no one seemed to come.",
-          "zh": "他希望有人能来救他，但似乎没有人来。",
+          "zh": "他希望有人能帮助他，但似乎没有人来。",
           "words": [
             {
               "w": "seem to do sth",
@@ -5669,7 +5669,8 @@ window.JINAN_PAPERS.push({
               "seem to do sth 似乎做某事",
               "no one 没有人"
             ]
-          }
+          },
+          "stemZh": "第 66 空：他希望有人能帮助他，______似乎没有人来。"
         },
         {
           "id": "67",
@@ -5689,7 +5690,8 @@ window.JINAN_PAPERS.push({
               "although conj. 虽然",
               "not ... yet 还没有"
             ]
-          }
+          },
+          "stemZh": "第 67 空：“虽然我______ (lose) 一切，但我还没有失去生命。”"
         },
         {
           "id": "68",
@@ -5708,7 +5710,8 @@ window.JINAN_PAPERS.push({
               "by the time 到……的时候",
               "on fire 着火"
             ]
-          }
+          },
+          "stemZh": "第 68 空：______他回来的时候，他发现小房子着火了。"
         },
         {
           "id": "69",
@@ -5728,7 +5731,8 @@ window.JINAN_PAPERS.push({
               "upset adj. 难过的；心烦的",
               "sadly adv. 伤心地"
             ]
-          }
+          },
+          "stemZh": "第 69 空：失去了所有东西，他感到______ (terrible) 难过，伤心地哭了起来。"
         },
         {
           "id": "70",
@@ -5748,7 +5752,8 @@ window.JINAN_PAPERS.push({
               "arrive v. 到达",
               "island n. 岛"
             ]
-          }
+          },
+          "stemZh": "第 70 空：然而，第二天一大早，就在他重新______ (build) 小房子的时候，一艘船来到了岛上。"
         },
         {
           "id": "71",
@@ -5767,7 +5772,8 @@ window.JINAN_PAPERS.push({
               "sailor n. 水手",
               "save v. 救；拯救"
             ]
-          }
+          },
+          "stemZh": "第 71 空：水手们是来______ (save) 他的。"
         },
         {
           "id": "72",
@@ -5786,7 +5792,8 @@ window.JINAN_PAPERS.push({
               "be thankful for 因……而感激",
               "deeply adv. 深深地"
             ]
-          }
+          },
+          "stemZh": "第 72 空：这个人对______ (they) 帮助深表感激，问道：……"
         },
         {
           "id": "73",
@@ -5806,7 +5813,8 @@ window.JINAN_PAPERS.push({
               "smoke n. 烟",
               "signal n. 信号"
             ]
-          }
+          },
+          "stemZh": "第 73 空：“我们看到了你的烟雾信号。”他们______ (reply)。"
         },
         {
           "id": "74",
@@ -5826,7 +5834,8 @@ window.JINAN_PAPERS.push({
               "surprised adj. 感到惊讶的",
               "What a/an + adj. + n. ...! 多么……的……啊！"
             ]
-          }
+          },
+          "stemZh": "第 74 空：生活带来的变化多么______ (surprise) 啊！"
         },
         {
           "id": "75",
@@ -5846,7 +5855,8 @@ window.JINAN_PAPERS.push({
               "turn into 变成",
               "lose heart 灰心"
             ]
-          }
+          },
+          "stemZh": "第 75 空：有时候，坏事也能变成好运，带来______不一样的结果。"
         }
       ],
       "handout": {
@@ -6269,7 +6279,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 2 段 · 亲身经历（5 句，约 57 词）",
-            "content": "时间、地点、事件 1 句 → 困难 2 句（比预想的难；老人总忘步骤）→ 办法 1 句（把步骤写在卡片上）→ 结果 1 句（一位老爷爷自己打通了视频电话）。",
+            "content": "时间、地点、事件 1 句 → 困难 2 句（比预想的难；老人总忘步骤）→ 办法 1 句（把步骤写在卡片上）→ 结果 1 句（一位老爷爷自己给孙子打了一个视频电话）。",
             "purpose": "完成要点 1。经历有起伏（难 → 想办法 → 成功），听众才愿意听下去，也为下一段的感受做好铺垫。"
           },
           {
@@ -6339,7 +6349,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "aspect": "内容要点 · 完整切题",
-            "detail": "要点 1 亲身经历：去年夏天在社区中心教老人用智能手机，写出了困难（总忘步骤）、办法（写卡片）和结果（老爷爷自己打通视频电话）；要点 2 实践感受：自豪 + 明白“耐心是帮助别人的关键”；要点 3 成长愿景：参加更多这样的活动，成长为更有耐心、更有责任心的人。紧扣“实践 成长”主题。"
+            "detail": "要点 1 亲身经历：去年夏天在社区中心教老人用智能手机，写出了困难（总忘步骤）、办法（写卡片）和结果（老爷爷自己给孙子打了一个视频电话）；要点 2 实践感受：自豪 + 明白“耐心是帮助别人的关键”；要点 3 成长愿景：参加更多这样的活动，成长为更有耐心、更有责任心的人。紧扣“实践 成长”主题。"
           },
           {
             "aspect": "语言 · 准确而丰富",
@@ -6520,7 +6530,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "A week later, an old man made a video call to his grandson by himself.",
-            "zh": "一周后，一位老爷爷自己给孙子打通了视频电话。",
+            "zh": "一周后，一位老爷爷自己给孙子打了一个视频电话。",
             "pattern": "A week later, sb. did sth. by himself / herself.",
             "note": "用一个具体结果收束经历，by oneself 点出“学会了”。迁移：Two days later, my little brother rode the bike by himself."
           },
@@ -6650,7 +6660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A week later, an old man made a video call to his grandson by himself.",
-          "zh": "一周后，一位老爷爷自己给孙子打通了视频电话。",
+          "zh": "一周后，一位老爷爷自己给孙子打了一个视频电话。",
           "words": [
             {
               "w": "make a video call",

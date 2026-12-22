@@ -7248,7 +7248,54 @@ window.JINAN_PAPERS.push({
               "go to school 去上学"
             ]
           },
-          "stemZh": "A：你怎么去上学？\nB：______。"
+          "stemZh": "A：你怎么去上学？\nB：______。",
+          "sit": {
+            "en": "I go to school by bus.",
+            "zh": "我坐公交车去上学。",
+            "see": "图里有一个男孩坐在公交车的座位上，旁边是车窗和扶手。",
+            "ask": "A 问 How do you go to school?（你怎么去上学？）How（怎样）问的是去的方式，看图可以知道是坐公交车。\nA 用的是 do you go，说的是平时的习惯，所以 B 也用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "go to school",
+                "去上学",
+                "go to school 是固定搭配，意思是“去上学”，school 前面不加 the。主语是 I，说的是平时的事，所以 go 用原形。"
+              ],
+              [
+                "by bus",
+                "坐公交车",
+                "by 后面接交通工具，说的是怎么去，by bus 就是“坐公交车”。by 和 bus 中间不加 a，也不加 the。英文里 by bus 放在 go to school 后面。"
+              ]
+            ],
+            "also": [
+              [
+                "I take the bus to school.",
+                "take the bus 也是“坐公交车”，这时 bus 前面要加 the 或 a"
+              ],
+              [
+                "I usually go to school by bus.",
+                "多了 usually（通常），放在 go 前面"
+              ]
+            ],
+            "e": "不要写成 I go to school by a bus。by 后面直接接交通工具。也不要按中文的顺序写成 I by bus go to school。by 不是动词，by bus 要放到 go to school 后面。",
+            "k": "回答上学的方式：I go to school by + 交通工具",
+            "w": [
+              [
+                "by bus",
+                "phr.",
+                "坐公交车"
+              ],
+              [
+                "go to school",
+                "phr.",
+                "去上学"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7273,7 +7320,59 @@ window.JINAN_PAPERS.push({
               "What does sb look like? 某人长什么样？"
             ]
           },
-          "stemZh": "A：______？\nB：她留着短直发。"
+          "stemZh": "A：______？\nB：她留着短直发。",
+          "sit": {
+            "en": "What does Lucy look like?",
+            "zh": "Lucy 长什么样？",
+            "see": "图里是一个留着短直发的女孩，右下角写着她的名字 Lucy（露西）。",
+            "ask": "B 回答 She has short straight hair（她留着短直发），说的是长相，所以 A 问的是“长什么样”。\n图里写着名字 Lucy，B 说的 She（她）就是 Lucy，所以 A 要在问句里写出 Lucy。\nB 用的是 has，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么样",
+                "what 是“什么”，放在句子最前面，和后面的 look like 配在一起，问“长什么样”。"
+              ],
+              [
+                "does Lucy",
+                "Lucy",
+                "Lucy 只有一个人，所以一般现在时变成问句，在 Lucy 前面加 does，不加 do。"
+              ],
+              [
+                "look like",
+                "长",
+                "look like 是固定搭配，意思是“看起来像”，问长相时用它。前面有了 does，look 就用原形。这里的 like 是“像”，不是“喜欢”。"
+              ]
+            ],
+            "also": [
+              [
+                "What kind of hair does Lucy have?",
+                "What kind of hair 是“什么样的头发”，直接问头发"
+              ],
+              [
+                "Can you tell me what Lucy looks like?",
+                "后半句里没有 does，所以 look 要加 s"
+              ]
+            ],
+            "e": "不要写成 What does Lucy looks like? 前面有了 does，look 就不再加 s。也不要漏掉 look。What does Lucy like? 的意思是“Lucy 喜欢什么”，和 B 的回答对不上。",
+            "k": "问长相：What do / does + 人 + look like?",
+            "w": [
+              [
+                "look like",
+                "phr.",
+                "看起来像；长得像"
+              ],
+              [
+                "straight",
+                "adj.",
+                "直的"
+              ],
+              [
+                "hair",
+                "n.",
+                "头发"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7306,7 +7405,59 @@ window.JINAN_PAPERS.push({
               "see a dentist 看牙医"
             ]
           },
-          "stemZh": "A：Judy 牙疼。她应该怎么做？\nB：______。"
+          "stemZh": "A：Judy 牙疼。她应该怎么做？\nB：______。",
+          "sit": {
+            "en": "She should see a dentist.",
+            "zh": "她应该去看牙医。",
+            "see": "图里有一位戴口罩的牙医，正在给坐在椅子上的女孩检查牙齿。",
+            "ask": "A 说 Judy has a toothache（Judy 牙疼），又问 What should she do?（她应该怎么做？）所以 B 要给一个建议。看图可以知道：去看牙医。\nA 用了 should（应该），所以 B 也用 should + 动词原形（动词不加任何东西的样子）来回答。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Judy。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给建议。不管主语是谁，should 都不变。"
+              ],
+              [
+                "see a dentist",
+                "去看牙医",
+                "dentist 是“牙医”，see a dentist 是“去看牙医”。前面有 should，所以 see 用原形。这里说一位牙医，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "She should go to the dentist.",
+                "go to the dentist 也是“去看牙医”"
+              ],
+              [
+                "She should see a dentist right away.",
+                "多了 right away（马上）"
+              ]
+            ],
+            "e": "不要写成 She should to see a dentist 或 She should sees a dentist。should 后面直接接动词原形，不加 to，动词也不加 s。“看牙医”的“看”用 see，不用 look。",
+            "k": "给建议：主语 + should + 动词原形",
+            "w": [
+              [
+                "should",
+                "v.",
+                "应该"
+              ],
+              [
+                "dentist",
+                "n.",
+                "牙医"
+              ],
+              [
+                "toothache",
+                "n.",
+                "牙疼"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7341,7 +7492,54 @@ window.JINAN_PAPERS.push({
               "at 8:00 p.m. yesterday 昨晚八点"
             ]
           },
-          "stemZh": "A：昨天晚上 8 点你在哪里？\nB：在公园里。______。"
+          "stemZh": "A：昨天晚上 8 点你在哪里？\nB：在公园里。______。",
+          "sit": {
+            "en": "I was walking my dog.",
+            "zh": "我当时正在遛我的狗。",
+            "see": "图里有一位女士牵着绳子，正在遛一只小狗。",
+            "ask": "A 问 Where were you at 8:00 p.m. yesterday?（昨天晚上 8 点你在哪里？）B 先回答 In the park（在公园里）。空格要接着说当时在做什么，看图可以知道：在遛狗。\n昨天晚上 8 点是过去的一个时刻。说那个时刻正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "was walking",
+                "当时正在遛",
+                "walk 平时是“走路”，后面接狗就是“遛狗”。说过去那个时刻正在做，用 was + walking。主语是 I，所以用 was，不用 were。"
+              ],
+              [
+                "my dog",
+                "我的狗",
+                "my 是“我的”，dog 是“狗”。说“遛狗”，walk 后面直接接 my dog。"
+              ]
+            ],
+            "also": [
+              [
+                "I was walking the dog.",
+                "用 the 代替 my"
+              ],
+              [
+                "I was taking my dog for a walk.",
+                "take … for a walk 是“带……去散步”"
+              ]
+            ],
+            "e": "不要写成 I am walking my dog。A 问的是昨天晚上 8 点，是过去的事，am 要换成 was。也不要漏掉 was，写成 I walking my dog。",
+            "k": "说过去某个时刻正在做什么：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "walk",
+                "v.",
+                "遛（狗）；走路"
+              ],
+              [
+                "yesterday",
+                "adv.",
+                "昨天"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7377,7 +7575,54 @@ window.JINAN_PAPERS.push({
               "writer n. 作者"
             ]
           },
-          "stemZh": "A：______？\nB：李清照。"
+          "stemZh": "A：______？\nB：李清照。",
+          "sit": {
+            "en": "Who wrote the poem?",
+            "zh": "这首词是谁写的？",
+            "see": "图里写着《如梦令》这首词，右下角画着一位古代女子。",
+            "ask": "B 回答 Li Qingzhao（李清照），是一个人的名字，所以 A 问的是“谁”，用 Who 开头。\n图里是《如梦令》，李清照是写这首词的人，所以 A 问的是“这首词是谁写的”。\n这首词是古时候写的，是过去的事，所以动词要用过去式（说过去的事用的形式）。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "who 是“谁”，问人的时候用它，放在句子最前面。"
+              ],
+              [
+                "wrote",
+                "写的",
+                "write（写）的过去式是 wrote，这个词要单独记。Who 在这里是主语，后面直接接动词，不用加 did。"
+              ],
+              [
+                "the poem",
+                "这首词",
+                "poem 是“诗”，古代的词也可以用 poem。说的就是图里这一首，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Who was the poem written by?",
+                "written 是 write 的过去分词（这里和 was 搭配，表示“被写”的动词形式），was written by 是“是由……写的”"
+              ],
+              [
+                "Who is the writer of this poem?",
+                "writer 是“作者”，问“这首词的作者是谁”"
+              ]
+            ],
+            "e": "不要写成 Who did wrote the poem? Who 就是主语，后面直接写 wrote，不加 did。write 的过去式也不是加 ed，不要写成 writed。",
+            "k": "问过去的事是谁做的：Who + 动词过去式 + 东西?",
+            "w": [
+              [
+                "write",
+                "v.",
+                "写（过去式 wrote）"
+              ],
+              [
+                "poem",
+                "n.",
+                "诗；词"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

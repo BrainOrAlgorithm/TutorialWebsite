@@ -7319,7 +7319,59 @@ window.JINAN_PAPERS.push({
               "whose pron. 谁的"
             ]
           },
-          "stemZh": "A: ______？\nB: 它属于 Carla。"
+          "stemZh": "A: ______？\nB: 它属于 Carla。",
+          "sit": {
+            "en": "Whose volleyball is it?",
+            "zh": "它是谁的排球？",
+            "see": "图里是一个排球，左上角写着名字 Carla。",
+            "ask": "B 回答 It belongs to Carla（它属于 Carla），说的是东西归谁，所以 A 问的是“谁的”，用 Whose 开头。\nB 说的 It（它）指图里的排球，所以 A 问的是谁的排球。\nB 的 belongs 说的是现在的情况，用的是一般现在时，所以 A 也用一般现在时，写 is。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "Whose 是“谁的”，问东西归谁，放在句子最前面。"
+              ],
+              [
+                "volleyball",
+                "排球",
+                "volleyball 是“排球”，紧跟在 Whose 后面，合起来是“谁的排球”。前面有了 Whose，就不再加 a 或 the。"
+              ],
+              [
+                "is it",
+                "它是",
+                "it（它）指这个排球，只有一个，所以用 is。变成问句时，is 放到 it 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose is this volleyball?",
+                "把 volleyball 放到后面，意思是“这个排球是谁的”"
+              ],
+              [
+                "Who does the volleyball belong to?",
+                "belong to 是“属于”；句末的 to 不能漏"
+              ]
+            ],
+            "e": "不要把 Whose 写成 Who's。两个词读音一样，但 Who's 是 Who is（谁是）的缩写，Whose 才是“谁的”。也不要写成 Whose volleyball it is，问句里 is 在 it 前面。",
+            "k": "问东西是谁的：Whose + 名词 + is it / are they?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "volleyball",
+                "n.",
+                "排球"
+              ],
+              [
+                "belong to",
+                "phr.",
+                "属于"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7346,7 +7398,59 @@ window.JINAN_PAPERS.push({
               "cotton n. 棉花"
             ]
           },
-          "stemZh": "A: ______？\nB: 是的，它是。"
+          "stemZh": "A: ______？\nB: 是的，它是。",
+          "sit": {
+            "en": "Is the shirt made of cotton?",
+            "zh": "这件衬衫是用棉花做的吗？",
+            "see": "图里是一件叠好的衬衫，旁边放着两朵棉花。",
+            "ask": "B 回答 Yes, it is（是的，它是）。用 is 回答，说明 A 是用 Is 开头来问的。\nB 说的 it（它）指图里的衬衫。衬衫旁边放着棉花，说明问的是衬衫是不是用棉花做的。",
+            "parts": [
+              [
+                "Is",
+                "是",
+                "陈述句是 The shirt is made of cotton（这件衬衫是用棉花做的）。变成问句时，is 放到最前面。衬衫只有一件，所以用 Is。"
+              ],
+              [
+                "the shirt",
+                "这件衬衫",
+                "shirt 是“衬衫”。说的就是图里这一件，所以前面加 the。"
+              ],
+              [
+                "made of cotton",
+                "用棉花做的",
+                "be made of + 材料，是“用……做的”，用在能看出原材料的时候。made 是 make（做）的过去分词，和 is 一起用，表示“被做成”。cotton 是“棉花”，不能一个一个数，所以不加 a，也不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Is your shirt made of cotton?",
+                "问的是对方的衬衫，把 the 换成 your（你的）"
+              ],
+              [
+                "Is this shirt made of cotton?",
+                "把 the 换成 this（这件）"
+              ]
+            ],
+            "e": "不要写成 Is the shirt make of cotton。is 后面要用 made。也不要写成 made in cotton，made in 后面接的是地方，例如 made in China（中国制造），说材料要用 made of。",
+            "k": "问材料：Is + 东西 + made of + 材料?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "用……做的（看得出原材料）"
+              ],
+              [
+                "cotton",
+                "n.",
+                "棉；棉花"
+              ],
+              [
+                "shirt",
+                "n.",
+                "衬衫"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7383,7 +7487,59 @@ window.JINAN_PAPERS.push({
               "shake hands 握手"
             ]
           },
-          "stemZh": "A: 人们第一次见面时应该做什么？\nB: ______。"
+          "stemZh": "A: 人们第一次见面时应该做什么？\nB: ______。",
+          "sit": {
+            "en": "They are supposed to shake hands.",
+            "zh": "他们应该握手。",
+            "see": "图里是两只手握在一起，这是在握手。",
+            "ask": "A 问 What are people supposed to do when they meet for the first time?（人们第一次见面时应该做什么？）看图可以知道：应该握手。\nA 用了 are supposed to（应该），B 照着这个说法回答，时态也一样，用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 people（人们）。"
+              ],
+              [
+                "are supposed to",
+                "应该",
+                "be supposed to + 动词原形（动词没有变化的样子），是“应该做某事”，常用来说规矩和习惯。主语（句子说的是谁）They 是复数，所以用 are。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake 是“摇，握”。shake hands 是固定搭配，意思是“握手”。握手要两只手，所以 hand 加 s。前面有 to，所以 shake 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "They should shake hands.",
+                "should 也是“应该”，后面直接接动词原形，不加 to"
+              ],
+              [
+                "People are expected to shake hands.",
+                "不用 They，直接写 People；are expected to 在这里也是“应该”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 supposed 的 d，写成 are suppose to；漏掉 hands 的 s，写成 shake hand。",
+            "k": "应该做某事：主语 + am / is / are + supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to",
+                "phr.",
+                "应该"
+              ],
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "for the first time",
+                "phr.",
+                "第一次"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7416,7 +7572,59 @@ window.JINAN_PAPERS.push({
               "sleepy adj. 困倦的"
             ]
           },
-          "stemZh": "A: 你觉得轻柔的音乐怎么样？\nB: ______。"
+          "stemZh": "A: 你觉得轻柔的音乐怎么样？\nB: ______。",
+          "sit": {
+            "en": "It makes me sleepy.",
+            "zh": "它让我犯困。",
+            "see": "图里有一个人在窗边，一只手抬到脸旁。图印得很黑，脸看不太清，看样子是困了。",
+            "ask": "A 问 How do you feel about soft music?（你觉得轻柔的音乐怎么样？）B 要说自己听了有什么感觉。图里的人像是困了，所以写“它让我犯困”。\nA 用了 do，说的是平时的感觉，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替 A 句里的 soft music（轻柔的音乐）。"
+              ],
+              [
+                "makes me",
+                "让我",
+                "make + 人 + 形容词（说明怎么样的词），是“让某人怎么样”。主语 It 只有一个，所以 make 后面加 s。“我”在动词后面要写成 me，不写 I。"
+              ],
+              [
+                "sleepy",
+                "犯困",
+                "sleepy 是形容词，意思是“困的，想睡的”，是 sleep（睡觉）加 y 变来的。"
+              ]
+            ],
+            "also": [
+              [
+                "Soft music makes me feel sleepy.",
+                "不用 It，直接写 Soft music；feel 是“感到”，前面不加 to"
+              ],
+              [
+                "It makes me want to sleep.",
+                "want to sleep 是“想睡觉”"
+              ]
+            ],
+            "e": "不要写成 It make me sleepy，make 漏了 s。也不要写成 It makes me to feel sleepy，make me 后面接动词时，直接用原形，不加 to。",
+            "k": "让某人感到怎么样：It makes + 人 + 形容词",
+            "w": [
+              [
+                "sleepy",
+                "adj.",
+                "困的；想睡的"
+              ],
+              [
+                "make",
+                "v.",
+                "使；让"
+              ],
+              [
+                "soft",
+                "adj.",
+                "轻柔的"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7450,7 +7658,59 @@ window.JINAN_PAPERS.push({
               "take the bus 乘公交车"
             ]
           },
-          "stemZh": "A: 我们能做些什么来减少空气污染？\nB: ______。"
+          "stemZh": "A: 我们能做些什么来减少空气污染？\nB: ______。",
+          "sit": {
+            "en": "We can take the bus.",
+            "zh": "我们可以坐公交车。",
+            "see": "图里是一辆公交车。",
+            "ask": "A 问 What can we do to cut down air pollution?（我们能做些什么来减少空气污染？）图里是公交车，所以办法是坐公交车，少开私家车。\nA 用 can we 来问，B 就用 We can 来回答。",
+            "parts": [
+              [
+                "We can",
+                "我们可以",
+                "A 问 can we，回答时换成 We can。can 是“可以，能”，后面接动词原形。"
+              ],
+              [
+                "take",
+                "坐",
+                "take + 交通工具，是“乘坐”。前面有 can，所以用原形。"
+              ],
+              [
+                "the bus",
+                "公交车",
+                "take the bus 是固定搭配，意思是“坐公交车”。用 take 时，单数的 bus 前面要有 the 或 a。"
+              ]
+            ],
+            "also": [
+              [
+                "We can travel by bus.",
+                "by bus 也是“坐公交车”，by 后面不加 the"
+              ],
+              [
+                "We can take the bus instead of driving.",
+                "instead of driving 是“而不是开车”，说得更清楚"
+              ]
+            ],
+            "e": "不要写成 We can by bus。by bus 里没有动词，前面要加动词 travel（出行），写成 We can travel by bus。也不要写成 take bus，漏了 the。",
+            "k": "回答能做什么：We can + 动词原形；take the + 交通工具",
+            "w": [
+              [
+                "take the bus",
+                "phr.",
+                "坐公交车"
+              ],
+              [
+                "cut down",
+                "phr.",
+                "减少"
+              ],
+              [
+                "air pollution",
+                "phr.",
+                "空气污染"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

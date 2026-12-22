@@ -3034,7 +3034,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "51",
-          "stem": "Chinese people have some traditional ______ (method) for reducing the summer heat besides keeping calm.",
+          "stem": "When temperature rises in summer, Chinese people have some traditional ______ (method) for reducing the summer heat besides keeping calm.",
           "answer": "methods",
           "accept": [
             "methods"
@@ -3049,7 +3049,8 @@ window.JINAN_PAPERS.push({
               "saying 谚语；俗语",
               "reduce 减少；缓解"
             ]
-          }
+          },
+          "stemZh": "夏天气温升高时，除了保持平静，中国人还有一些传统的______ (method) 来减轻暑热。"
         },
         {
           "id": "52",
@@ -3067,7 +3068,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "certainly 当然；肯定地"
             ]
-          }
+          },
+          "stemZh": "下面是一些选择，它们______ (certain) 会给你带来凉爽的体验。"
         },
         {
           "id": "53",
@@ -3086,11 +3088,12 @@ window.JINAN_PAPERS.push({
               "plum juice 酸梅汤",
               "all year round 全年"
             ]
-          }
+          },
+          "stemZh": "酸梅汤是北京一种传统的______ (health) 夏季饮品。"
         },
         {
           "id": "54",
-          "stem": "Because of the ______ (develop) of storage technology, people can have the juice all year round...",
+          "stem": "Because of the ______ (develop) of storage technology, people can have the juice all year round, yet summer (55) ______ (be) the best time.",
           "answer": "development",
           "accept": [
             "development"
@@ -3104,11 +3107,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "storage technology 储藏技术"
             ]
-          }
+          },
+          "stemZh": "因为储存技术的______ (develop)，人们一年到头都可以喝到酸梅汤，但是夏天（55）______ (be) 最好的时候。"
         },
         {
           "id": "55",
-          "stem": "...people can have the juice all year round, yet summer ______ (be) the best time.",
+          "stem": "Because of the (54) ______ (develop) of storage technology, people can have the juice all year round, yet summer ______ (be) the best time.",
           "answer": "is",
           "accept": [
             "is"
@@ -3122,7 +3126,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "yet 然而；但是"
             ]
-          }
+          },
+          "stemZh": "因为储存技术的（54）______ (develop)，人们一年到头都可以喝到酸梅汤，但是夏天______ (be) 最好的时候。"
         },
         {
           "id": "56",
@@ -3141,7 +3146,8 @@ window.JINAN_PAPERS.push({
               "herb 草药",
               "hotbed 温床"
             ]
-          }
+          },
+          "stemZh": "点用草药做成的熏香，在中国有______悠久的历史。"
         },
         {
           "id": "57",
@@ -3160,7 +3166,8 @@ window.JINAN_PAPERS.push({
               "must-have 必备之物",
               "visual comfort 视觉舒适感"
             ]
-          }
+          },
+          "stemZh": "竹席是一件讨人喜欢的必备品，它带着______ (nature) 气味，能让你的夏天凉爽下来。"
         },
         {
           "id": "58",
@@ -3179,11 +3186,12 @@ window.JINAN_PAPERS.push({
               "lead a ... life/style of living 过……的生活",
               "low carbon 低碳的"
             ]
-          }
+          },
+          "stemZh": "如果你想______ (lead) 一种低碳方式的生活，夏天有一把扇子是必需的。"
         },
         {
           "id": "59",
-          "stem": "Also in ancient China, the silk fans with beautiful embroideries (刺绣) ______ (use) by women quite often...",
+          "stem": "Also in ancient China, the silk fans with beautiful embroideries (刺绣) ______ (use) by women quite often, especially unmarried young ladies.",
           "answer": "were used",
           "accept": [
             "were used"
@@ -3198,7 +3206,8 @@ window.JINAN_PAPERS.push({
               "silk fan 丝绸扇/团扇",
               "embroidery 刺绣"
             ]
-          }
+          },
+          "stemZh": "另外，在中国古代，带有美丽刺绣的丝绸扇子很常被女性______ (use)，尤其是未婚的年轻女子。"
         },
         {
           "id": "60",
@@ -3217,7 +3226,8 @@ window.JINAN_PAPERS.push({
               "feminine 女性的",
               "shyness 羞涩；害羞"
             ]
-          }
+          },
+          "stemZh": "当她们需要表现出一些女性的羞涩时，她们就用扇子遮住______ (they) 嘴或者脸。"
         }
       ],
       "translation": [

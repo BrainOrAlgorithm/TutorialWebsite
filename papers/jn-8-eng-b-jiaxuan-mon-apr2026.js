@@ -684,7 +684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "2025 will be a great year for sports lovers!",
-          "zh": "对体育爱好者来说，2025 年将是精彩的一年！",
+          "zh": "对体育爱好者来说，2025 年将是很棒的一年！",
           "words": [
             {
               "w": "lover",
@@ -718,7 +718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Whether you like swimming, technology, or adventures, there's something for everyone.",
-          "zh": "无论你喜欢游泳、科技还是探险，总有一项适合你。",
+          "zh": "无论你喜欢游泳、科技还是探险，每个人都能找到适合自己的项目。",
           "words": [
             {
               "w": "whether",
@@ -821,7 +821,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Theme: Healthy Lifestyles for the Next Generation",
-          "zh": "主题：为下一代倡导健康的生活方式",
+          "zh": "主题：面向下一代的健康生活方式",
           "words": [
             {
               "w": "theme",
@@ -920,7 +920,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Location: Gobi Desert, Ningxia",
-          "zh": "地点：宁夏戈壁",
+          "zh": "地点：宁夏戈壁沙漠",
           "words": []
         },
         {
@@ -1018,7 +1018,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Theme: Traditional Games Meet Modern Culture",
-          "zh": "主题：传统运动邂逅现代文化",
+          "zh": "主题：传统运动遇上现代文化",
           "words": [
             {
               "w": "modern",
@@ -1452,7 +1452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"You are learning more than writing,\" he smiled.",
-          "zh": "“你学到的不只是写字。”他笑着说。",
+          "zh": "“你正在学的不只是写字。”他笑着说。",
           "words": [
             {
               "w": "more than",
@@ -1645,7 +1645,7 @@ window.JINAN_PAPERS.push({
             "A": "因为这是他最喜欢的字。",
             "B": "因为它对初学者来说非常简单。",
             "C": "因为它包含八种基本笔画。",
-            "D": "因为它是最常用的字。"
+            "D": "因为它是最常见的字。"
           }
         },
         {
@@ -2672,7 +2672,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many studies have linked higher weights with increased risk of chronic (慢性的) diseases such as blood pressure, heart problems, and so on.",
-          "zh": "许多研究已经把体重增加与慢性病风险的升高联系在一起，比如血压问题、心脏问题等等。",
+          "zh": "许多研究已经把较高的体重与患慢性病（比如血压问题、心脏问题等等）的风险升高联系在一起。",
           "words": [
             {
               "w": "link ... with ...",
@@ -2704,7 +2704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Internationally, people often use the body mass index (BMI) to tell if someone is obese.",
-          "zh": "在国际上，人们通常用身体质量指数（BMI）来判断一个人是否肥胖。",
+          "zh": "在国际上，人们常常用身体质量指数（BMI）来判断一个人是否肥胖。",
           "words": [
             {
               "w": "internationally",
@@ -2946,7 +2946,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据雷海潮的说法，“体重管理门诊”的目的是什么？",
           "optionsZh": {
             "A": "帮助患者安全地减重，过上更健康的生活。",
-            "B": "为慢性病提供医疗治疗。",
+            "B": "为慢性病提供医学治疗。",
             "C": "为肥胖研究打造专业的医院平台。",
             "D": "增加医生和护士的数量。"
           }
@@ -3031,7 +3031,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他患心脏病的风险很高",
             "B": "他的 BMI 低于 24，患慢性病的风险较低",
-            "C": "他很肥胖，需要到门诊治疗",
+            "C": "他属于肥胖，需要到门诊治疗",
             "D": "他必须到体重门诊复诊"
           }
         },
@@ -3142,7 +3142,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Others think that the proverb is a warning for people who never do anything:",
-          "zh": "另一些人则认为，这条谚语是在告诫那些什么都不做的人："
+          "zh": "另一些人则认为，这条谚语是在告诫那些从不做任何事的人："
         },
         {
           "key": "G",
@@ -3176,7 +3176,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "saying",
               "pos": "n.",
-              "zh": "谚语；格言"
+              "zh": "说法；谚语；格言"
             },
             {
               "w": "pass on",
@@ -3259,7 +3259,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Anyone who's about to make a decision in a rush, without weighing the pros and cons first, is warned of the terrible consequences (后果) of a bad choice.",
-          "zh": "任何人如果即将匆忙做出决定，事先没有权衡利弊，都会被提醒错误选择带来的可怕后果。",
+          "zh": "任何人如果即将匆忙做出决定，事先没有权衡利弊，都会受到警告：糟糕的选择会带来可怕的后果。",
           "words": [
             {
               "w": "be about to do sth",
@@ -3359,7 +3359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[43|Others think that the proverb is a warning for people who never do anything:]] if you don't move and change with the times, you'll become like an old mossy piece of rock.",
-          "zh": "另一些人则认为，这条谚语是在告诫那些什么都不做的人：如果你不行动、不与时俱进，你就会变得像一块长满苔藓的老石头。",
+          "zh": "另一些人则认为，这条谚语是在告诫那些从不做任何事的人：如果你不行动、不与时俱进，你就会变得像一块长满苔藓的老石头。",
           "words": [
             {
               "w": "change with the times",
@@ -3398,7 +3398,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Maybe this is because proverbs have traveled and have been translated from one language to another, or maybe it's because they're just common sense.",
-          "zh": "也许这是因为谚语四处传播，被从一种语言翻译成另一种语言；又或许是因为它们本来就是常识。",
+          "zh": "也许这是因为谚语四处传播，被从一种语言翻译成另一种语言；又或许是因为它们只不过是常识。",
           "words": [
             {
               "w": "travel",
@@ -3473,7 +3473,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "whatever",
-              "pos": "pron.",
+              "pos": "adj.",
               "zh": "无论什么"
             }
           ]
@@ -3481,7 +3481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "All proverbs teach us that although societies are changing and becoming more developed every day, there are some basic facts about life and human nature that'll never change.",
-          "zh": "所有的谚语都告诉我们：尽管社会每天都在变化、变得更加发达，但关于生活和人性，有一些基本的道理永远不会改变。",
+          "zh": "所有的谚语都告诉我们：尽管社会每天都在变化、变得更加发达，但关于生活和人性，有一些基本的事实永远不会改变。",
           "words": [
             {
               "w": "society",
@@ -3496,7 +3496,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "fact",
               "pos": "n.",
-              "zh": "事实；道理"
+              "zh": "事实"
             },
             {
               "w": "human nature",
@@ -3721,7 +3721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A: Why don't you listen to some music? Music can help you feel better.",
-          "zh": "A：你为什么不听听音乐呢？音乐能让你感觉好一些。",
+          "zh": "A：你为什么不听听音乐呢？音乐能帮助你感觉好一些。",
           "words": [
             {
               "w": "Why don't you ...?",
@@ -3878,7 +3878,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 47 空：A：听你这么说我很难过。______",
           "optionsZh": {
-            "A": "你是怎么到这儿的？",
+            "A": "你怎么到这儿来？",
             "B": "我能帮你什么？",
             "C": "你在忙什么呢？",
             "D": "你完成作业了吗？"
@@ -4255,7 +4255,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After doing that [[60|successfully]], he told people about his experiences on TV.",
-          "zh": "成功完成之后，他在电视上向人们讲述了自己的经历。",
+          "zh": "成功做完那件事之后，他在电视上向人们讲述了自己的经历。",
           "words": [
             {
               "w": "successfully",
@@ -4272,7 +4272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He wanted people to know that glaciers in the Himalayas are [[61|disappearing]] because of global warming and that there's less water for people in nearby [[62|countries]], like China, India, and Pakistan.",
-          "zh": "他想让人们知道，由于全球变暖，喜马拉雅山脉的冰川正在消失，而且附近国家（如中国、印度和巴基斯坦）的人们可用的水越来越少。",
+          "zh": "他想让人们知道，由于全球变暖，喜马拉雅山脉的冰川正在消失，而且附近国家（如中国、印度和巴基斯坦）的人们可用的水更少了。",
           "words": [
             {
               "w": "disappear",
@@ -4294,12 +4294,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "From Kevin's story, we learn two [[63|lessons]].",
-          "zh": "从 Kevin 的故事中，我们学到了两点。",
+          "zh": "从 Kevin 的故事中，我们学到了两个道理。",
           "words": [
             {
               "w": "lesson",
               "pos": "n.",
-              "zh": "教训；经验"
+              "zh": "教训；道理"
             }
           ]
         },
@@ -5157,7 +5157,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I kept asking my teachers and classmates [[72|for]] advice, and I kept practicing every day.",
-          "zh": "我不断地向老师和同学们请教，并且每天坚持练习。",
+          "zh": "我不断地向老师和同学们征求建议，并且每天坚持练习。",
           "words": [
             {
               "w": "keep doing sth",
@@ -5211,7 +5211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[74|Surprisingly]], after months of hard work, my grades improved quickly.",
-          "zh": "令人惊喜的是，经过几个月的努力，我的成绩提高得很快。",
+          "zh": "令人惊讶的是，经过几个月的努力，我的成绩提高得很快。",
           "words": [
             {
               "w": "surprisingly",
@@ -5233,7 +5233,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I became more confident and learned that nothing is impossible if I never give up.",
-          "zh": "我变得更加自信，并且明白了只要我永不放弃，就没有什么是不可能的。",
+          "zh": "我变得更加自信，并且明白了如果我永不放弃，就没有什么是不可能的。",
           "words": [
             {
               "w": "confident",
@@ -5333,7 +5333,8 @@ window.JINAN_PAPERS.push({
               "worried adj. 担心的",
               "fail v. 不及格；失败"
             ]
-          }
+          },
+          "stemZh": "第 66 空：……好几次考试不及格，感到非常______ (worry)。"
         },
         {
           "id": "67",
@@ -5354,7 +5355,8 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "because conj. 因为"
             ]
-          }
+          },
+          "stemZh": "第 67 空：我甚至想要放弃，______我觉得自己不够好。"
         },
         {
           "id": "68",
@@ -5373,7 +5375,8 @@ window.JINAN_PAPERS.push({
               "try one's best to do 尽力做某事",
               "deep in one's heart 在内心深处"
             ]
-          }
+          },
+          "stemZh": "第 68 空：……我有一种强烈的感觉：我应该尽全力______ (not give)。"
         },
         {
           "id": "69",
@@ -5392,7 +5395,8 @@ window.JINAN_PAPERS.push({
               "tell oneself 告诉自己",
               "solve v. 解决"
             ]
-          }
+          },
+          "stemZh": "第 69 空：我告诉______ (me)，放弃不是解决问题的办法。"
         },
         {
           "id": "70",
@@ -5411,7 +5415,8 @@ window.JINAN_PAPERS.push({
               "make a plan 制订计划",
               "careful adj. 仔细的；周密的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：于是我制订了______周密的计划，开始比以前更加努力。"
         },
         {
           "id": "71",
@@ -5431,7 +5436,8 @@ window.JINAN_PAPERS.push({
               "run away 逃跑；逃避",
               "every time 每次……时"
             ]
-          }
+          },
+          "stemZh": "第 71 空：每次遇到难题，我都勇敢地去______ (deal)，而不是逃避。"
         },
         {
           "id": "72",
@@ -5450,7 +5456,8 @@ window.JINAN_PAPERS.push({
               "ask sb for advice 向某人征求建议",
               "keep doing 一直做"
             ]
-          }
+          },
+          "stemZh": "第 72 空：我不断地向老师和同学们征求______建议，……"
         },
         {
           "id": "73",
@@ -5471,7 +5478,8 @@ window.JINAN_PAPERS.push({
               "get over 克服",
               "move forward 前进"
             ]
-          }
+          },
+          "stemZh": "第 73 空：克服自己的错误和对______ (fail) 的恐惧并不容易，但我一直在向前进。"
         },
         {
           "id": "74",
@@ -5491,7 +5499,8 @@ window.JINAN_PAPERS.push({
               "improve v. 提高",
               "grade n. 成绩"
             ]
-          }
+          },
+          "stemZh": "第 74 空：______ (Surprising)，经过几个月的努力，我的成绩提高得很快。"
         },
         {
           "id": "75",
@@ -5511,7 +5520,8 @@ window.JINAN_PAPERS.push({
               "hold on to 坚持",
               "better and better 越来越好"
             ]
-          }
+          },
+          "stemZh": "第 75 空：只要我们坚持自己的梦想，我们就______ (become) 越来越好。"
         }
       ],
       "handout": {
@@ -5638,7 +5648,8 @@ window.JINAN_PAPERS.push({
               "cry out 大声叫喊",
               "fall to the ground 倒在地上"
             ]
-          }
+          },
+          "stemZh": "James 惊叫着扑倒在地。"
         },
         {
           "id": "80",
@@ -5776,7 +5787,8 @@ window.JINAN_PAPERS.push({
               "a good way to do sth 做某事的好方法",
               "think v. 认为"
             ]
-          }
+          },
+          "stemZh": "他认为 AI 可以成为帮助人们的好方式。"
         },
         {
           "id": "85",
@@ -6084,7 +6096,7 @@ window.JINAN_PAPERS.push({
             "zh": "发抖；颤抖",
             "note": "shake-shook-shaken",
             "inEssay": "my hands were shaking",
-            "inEssayZh": "我的双手不停地发抖"
+            "inEssayZh": "我的双手在发抖"
           },
           {
             "w": "go blank",
@@ -6134,7 +6146,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "保持冷静",
             "inEssay": "If we stay calm",
-            "inEssayZh": "只要我们保持冷静"
+            "inEssayZh": "如果我们保持冷静"
           },
           {
             "w": "believe in oneself",
@@ -6161,7 +6173,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "On the stage, my hands were shaking and my mind went blank.",
-            "zh": "站在台上，我的双手不停地发抖，脑子里一片空白。",
+            "zh": "站在台上，我的双手在发抖，脑子里一片空白。",
             "pattern": "my hands were shaking and my mind went blank",
             "note": "用身体反应写紧张，比 I was very nervous. 生动得多。迁移：My heart was beating fast and my face turned red."
           },
@@ -6179,7 +6191,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "If we stay calm and believe in ourselves, we can do better than we think.",
-            "zh": "只要我们保持冷静、相信自己，就能做得比自己想象的更好。",
+            "zh": "如果我们保持冷静、相信自己，就能做得比自己想象的更好。",
             "pattern": "If we …, we can do better than we think.",
             "note": "感悟段的升华句，主句和从句都用一般现在时讲普遍道理。迁移：If we work hard, we can go further than we think."
           }
@@ -6192,7 +6204,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Emotions in my growth",
-          "zh": "成长中的情绪",
+          "zh": "我成长中的情绪",
           "words": [
             {
               "w": "emotion",
@@ -6280,7 +6292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On the stage, my hands were shaking and my mind went blank.",
-          "zh": "站在台上，我的双手不停地发抖，脑子里一片空白。",
+          "zh": "站在台上，我的双手在发抖，脑子里一片空白。",
           "words": [
             {
               "w": "stage",
@@ -6385,7 +6397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If we stay calm and believe in ourselves, we can do better than we think.",
-          "zh": "只要我们保持冷静、相信自己，就能做得比自己想象的更好。",
+          "zh": "如果我们保持冷静、相信自己，就能做得比自己想象的更好。",
           "words": [
             {
               "w": "stay calm",

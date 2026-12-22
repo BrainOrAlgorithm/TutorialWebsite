@@ -310,12 +310,23 @@
   }
   // 文章上方由网站加的标题（“C · A School with a Difference”）是不是等于标题题、主旨题的答案
   const HEAD = /^\s*\*\*\s*(?:(?:Passage\s+)?[A-E](?:\s?篇)?\s*·\s*)([^*\n]+?)\s*\*\*\s*/;
+  function headOf(sec) {
+    const p = String(sec.passage || ""), h = p.match(HEAD); if (h) return h;
+    const t = sec.passageTitle && `**${sec.passageTitle}**`;
+    return t && p.startsWith(t) ? [t, String(sec.passageTitle).replace(/^\s*Cloze\s*·\s*/i, "")] : null;
+  }
   function headTells(sec) {
-    const h = String(sec.passage || "").match(HEAD);
+    const h = headOf(sec);
     if (!h) return false;
     const stop = new Set("a an the of to in on for and or is are be how what why it its with from by at as that this your their our".split(" "));
     const words = (x) => new Set(String(x || "").replace(/<[^>]+>|\*\*/g, "").toLowerCase().replace(/[^a-z ']+/g, " ").split(/\s+/).filter((y) => y && !stop.has(y)).map((y) => y.replace(/(ing|ed|es|s)$/, "")));
     const T = words(h[1]);
+    // 完形、填空：标题里有某一空的答案
+    if (/完形|填空|填词/.test(sec.title || "") && (sec.questions || []).some((q) => {
+      let a = String((q && q.answer) || "").split("|")[0].trim();
+      if (/^[A-G]$/.test(a)) { const o = (q.options || []).find((x) => (typeof x === "object" ? x.key : String(x).trim()[0]) === a); a = o ? (typeof o === "object" ? o.text : String(o).slice(2)) : ""; }
+      const w = [...words(a)]; return w.length > 0 && w.length < 4 && w.every((x) => T.has(x));
+    })) return true;
     return (sec.questions || []).some((q) => {
       const st = String((q && q.stem) || "");
       if (/\btitle\b/i.test(st)) return true;
@@ -326,7 +337,7 @@
     });
   }
   // 还没交卷时看到的原文
-  const plainPassage = (sec) => (sec.headTells ? String(sec.passage).replace(HEAD, "") : sec.passage);
+  const plainPassage = (sec) => (sec.headTells ? String(sec.passage).slice(headOf(sec)[0].length).replace(/^\s+/, "") : sec.passage);
 
   function getShortSectionTitle(title) {
     const keep = String(title || "").replace(/《[^》]*》|“[^”]*”|【[^】]*】/g, (m) => m.replace(/·/g, "\u0001"));

@@ -4784,7 +4784,7 @@ window.JINAN_PAPERS.push({
               "freshly cooked 现做的"
             ]
           },
-          "stemZh": "现在，他们可以在地球 ______ 几百公里的地方，享用热的、新鲜做好的食物。"
+          "stemZh": "现在，他们可以在地球______几百公里的地方，享用热的、新鲜做好的食物。"
         },
         {
           "id": "67",
@@ -4804,7 +4804,7 @@ window.JINAN_PAPERS.push({
               "pre-made 预制的"
             ]
           },
-          "stemZh": "过去，太空食品 ______ (most) 是预先做好的。"
+          "stemZh": "过去，太空食品______ (most) 是预先做好的。"
         },
         {
           "id": "68",
@@ -4823,7 +4823,7 @@ window.JINAN_PAPERS.push({
               "limited 有限的"
             ]
           },
-          "stemZh": "但是有了这台新烤箱，情况 ______ (change)！"
+          "stemZh": "但是有了这台新烤箱，情况______ (change)！"
         },
         {
           "id": "69",
@@ -4842,7 +4842,7 @@ window.JINAN_PAPERS.push({
               "enjoyable 令人愉快的"
             ]
           },
-          "stemZh": "现在，太空里的菜单 ______ (rich) 多了，也更让人喜爱。"
+          "stemZh": "现在，太空里的菜单______ (rich) 多了，也更让人喜爱。"
         },
         {
           "id": "70",
@@ -4862,7 +4862,7 @@ window.JINAN_PAPERS.push({
               "praise 赞扬"
             ]
           },
-          "stemZh": "正好 28 分钟后，鸡翅出炉了，又软又好吃，空间站上的每个人都 ______ (give) 它们热情的称赞。"
+          "stemZh": "正好 28 分钟后，鸡翅出炉了，又软又好吃，空间站上的每个人都______ (give) 它们热情的称赞。"
         },
         {
           "id": "71",
@@ -4881,7 +4881,7 @@ window.JINAN_PAPERS.push({
               "exist 存在"
             ]
           },
-          "stemZh": "然而，在太空做饭 ______ (bring) 一些地球上不存在的特别的困难。"
+          "stemZh": "然而，在太空做饭会______ (bring) 一些地球上不存在的特别的困难。"
         },
         {
           "id": "72",
@@ -4903,7 +4903,7 @@ window.JINAN_PAPERS.push({
               "dependable 可靠的"
             ]
           },
-          "stemZh": "为了解决这个问题，这台烤箱 ______ (fit) 先进的技术，来净化空气并收集多余的油。"
+          "stemZh": "为了解决这个问题，这台烤箱______ (fit) 先进的技术，来净化空气并收集多余的油。"
         },
         {
           "id": "73",
@@ -4922,11 +4922,11 @@ window.JINAN_PAPERS.push({
               "living conditions 生活条件"
             ]
           },
-          "stemZh": "中国为在太空 ______ (create) 更好的生活条件做出了努力，这台烤箱只是其中的一部分。"
+          "stemZh": "中国为在太空______ (create) 更好的生活条件做出了努力，这台烤箱只是其中的一部分。"
         },
         {
           "id": "74",
-          "stem": "...grow fresh vegetables such as lettuce and cherry tomatoes in the ______ (station) small \"space garden\"...",
+          "stem": "In addition, astronauts have managed to grow fresh vegetables such as lettuce and cherry tomatoes in the ______ (station) small \"space garden\", making their diet even healthier.",
           "answer": "station's",
           "accept": [
             "station's"
@@ -4942,7 +4942,7 @@ window.JINAN_PAPERS.push({
               "cherry tomato 圣女果/樱桃番茄"
             ]
           },
-          "stemZh": "……在 ______ (station) 小“太空菜园”里种出了新鲜蔬菜，比如生菜和樱桃番茄……"
+          "stemZh": "此外，航天员们还成功地在______ (station) 小“太空菜园”里种出了新鲜蔬菜，比如生菜和樱桃番茄，让他们的饮食更加健康。"
         },
         {
           "id": "75",
@@ -4962,7 +4962,7 @@ window.JINAN_PAPERS.push({
               "comfort 慰藉"
             ]
           },
-          "stemZh": "“美味、温热的食物不仅仅是填饱航天员的 ______ (stomach)——它还能让他们的内心平静下来，并改善他们的心情。”"
+          "stemZh": "“美味、温热的食物不仅仅是填饱航天员的______ (stomach)——它还能让他们的内心平静下来，并改善他们的心情。”"
         }
       ],
       "translation": [

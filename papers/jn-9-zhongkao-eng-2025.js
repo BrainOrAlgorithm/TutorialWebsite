@@ -4703,7 +4703,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "How many people are there in your family?",
             "zh": "你家里有多少人？",
-            "see": "图里是一家人坐在沙发上合影，一共有 6 个人。",
+            "see": "图里是一家人的合影：前面坐着两位老人，后面站着一对夫妻。图很模糊，一共几个人看不清，要靠 B 的回答来判断。",
             "ask": "B 回答 Six（六个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\nB 接着说 I love my big family（我爱我的大家庭），说的是自己家，所以 A 问的是“你家里有多少人”。",
             "parts": [
               [

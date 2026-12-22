@@ -4238,7 +4238,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "lie in 位于"
             ]
-          }
+          },
+          "stemZh": "它______ (lie) 中国的北部。"
         },
         {
           "id": "67",
@@ -4257,7 +4258,8 @@ window.JINAN_PAPERS.push({
               "dynasty 朝代",
               "capital 首都；省会"
             ]
-          }
+          },
+          "stemZh": "他给它______ (give) 长安这个名字。"
         },
         {
           "id": "68",
@@ -4275,7 +4277,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "follow one's example 效仿某人"
             ]
-          }
+          },
+          "stemZh": "在唐朝期间，西安取得了______ (it) 极其重要的地位。"
         },
         {
           "id": "69",
@@ -4293,7 +4296,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cultural site 文化遗址"
             ]
-          }
+          },
+          "stemZh": "今天在西安，仍然能______ (find) 许多古代的东西。"
         },
         {
           "id": "70",
@@ -4309,7 +4313,8 @@ window.JINAN_PAPERS.push({
             "core": "单数可数名词 site + 元音音素开头 important → an。",
             "trap": "无提示词空格修饰单数可数名词时优先查冠词 a/an/the。",
             "vocab": []
-          }
+          },
+          "stemZh": "它环绕着这座城市，并且是______重要的文化遗址。"
         },
         {
           "id": "71",
@@ -4328,7 +4333,8 @@ window.JINAN_PAPERS.push({
               "Bell Tower 钟楼",
               "remaining 现存的"
             ]
-          }
+          },
+          "stemZh": "在西安的中心有钟楼——中国留存下来的______ (large) 的钟楼。"
         },
         {
           "id": "72",
@@ -4347,7 +4353,8 @@ window.JINAN_PAPERS.push({
               "emergency alarm 警钟",
               "warn sb. of sth. 警告某人某事"
             ]
-          }
+          },
+          "stemZh": "这口钟最初是作为紧急警钟来设计的，______ (warn) 人们有危险。"
         },
         {
           "id": "73",
@@ -4365,7 +4372,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "tell the time 报时"
             ]
-          }
+          },
+          "stemZh": "______，它很多时候是用来告诉人们时间的。"
         },
         {
           "id": "74",
@@ -4383,11 +4391,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "with a long history 历史悠久"
             ]
-          }
+          },
+          "stemZh": "虽然西安是一座______悠久历史的城市，但它也实实在在是现代世界的一部分。"
         },
         {
           "id": "75",
-          "stem": "...placed it far in front of many other ______ (city).",
+          "stem": "Historically, Xi'an has always been a city of art, industry and business that have placed it far in front of many other ______ (city).",
           "answer": "cities",
           "accept": [
             "cities"
@@ -4402,7 +4411,8 @@ window.JINAN_PAPERS.push({
               "in front of 领先于；在……前面",
               "remake 重塑"
             ]
-          }
+          },
+          "stemZh": "从历史上看，西安一直是一座艺术、工业和商业之城，这些使它远远走在许多其他______ (city) 的前面。"
         }
       ],
       "translation": [
@@ -4443,7 +4453,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It (66) ______ (lie) in the north of China.",
+          "en": "It [[66|lies]] in the north of China.",
           "zh": "它位于中国的北部。",
           "words": [
             {
@@ -4472,13 +4482,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He (67) ______ (give) it the name Chang'an.",
+          "en": "He [[67|gave]] it the name Chang'an.",
           "zh": "他给它取了长安这个名字。",
           "words": []
         },
         {
           "para": 1,
-          "en": "During the Tang Dynasty, Xi'an achieved (68) ______ (it) great importance.",
+          "en": "During the Tang Dynasty, Xi'an achieved [[68|its]] great importance.",
           "zh": "在唐朝期间，西安取得了它极其重要的地位。",
           "words": [
             {
@@ -4517,7 +4527,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many things from ancient times can still (69) ______ (find) in Xi'an today.",
+          "en": "Many things from ancient times can still [[69|be found]] in Xi'an today.",
           "zh": "今天在西安，仍然能找到许多古代的东西。",
           "words": [
             {
@@ -4546,7 +4556,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It goes around the city and is (70) ______ important cultural site.",
+          "en": "It goes around the city and is [[70|an]] important cultural site.",
           "zh": "它环绕着这座城市，并且是一处重要的文化遗址。",
           "words": [
             {
@@ -4563,7 +4573,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In central Xi'an there is the Bell Tower—the (71) ______ (large) bell tower remaining in China.",
+          "en": "In central Xi'an there is the Bell Tower—the [[71|largest]] bell tower remaining in China.",
           "zh": "在西安的中心有钟楼——中国留存下来的最大的钟楼。",
           "words": [
             {
@@ -4585,7 +4595,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The bell was first designed as an emergency alarm (警钟) (72) ______ (warn) people of danger.",
+          "en": "The bell was first designed as an emergency alarm (警钟) [[72|to warn]] people of danger.",
           "zh": "这口钟最初是作为紧急警钟来设计的，用来警告人们有危险。",
           "words": [
             {
@@ -4612,7 +4622,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "(73) ______, it was very often used to tell people the time.",
+          "en": "[[73|However]], it was very often used to tell people the time.",
           "zh": "然而，它很多时候是用来告诉人们时间的。",
           "words": [
             {
@@ -4624,7 +4634,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "While Xi'an is a city (74) ______ a long history, it is also very much a part of the modern world.",
+          "en": "While Xi'an is a city [[74|with]] a long history, it is also very much a part of the modern world.",
           "zh": "虽然西安是一座有着悠久历史的城市，但它也实实在在是现代世界的一部分。",
           "words": [
             {
@@ -4668,7 +4678,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Historically, Xi'an has always been a city of art, industry and business that have placed it far in front of many other (75) ______ (city).",
+          "en": "Historically, Xi'an has always been a city of art, industry and business that have placed it far in front of many other [[75|cities]].",
           "zh": "从历史上看，西安一直是一座艺术、工业和商业之城，这些使它远远走在许多其他城市的前面。",
           "words": [
             {
@@ -4714,7 +4724,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-situation",
-      "title": "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话 · 含哪吒与春晚宇树机器人）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "type": "fill",
       "questions": [
@@ -4738,7 +4748,55 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "walk to school = go to school on foot 步行上学"
             ]
-          }
+          },
+          "sit": {
+            "en": "He walks to school.",
+            "zh": "他走路去学校。",
+            "see": "图里有一个男孩背着书包在走路。",
+            "ask": "A 问 How does your brother go to school?（你哥哥或弟弟怎么去学校？）How（怎么）问的是去的方式，看图可以知道是走路。\nA 用的是 does，说的是平时每天都这样，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 your brother（你哥哥或弟弟）。"
+              ],
+              [
+                "walks",
+                "走路",
+                "walk 是动词，意思是“走路”。主语 He 只有一个人，所以 walk 后面要加 s。"
+              ],
+              [
+                "to school",
+                "去学校",
+                "to 是“到；去”。去学校上学时，school 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He goes to school on foot.",
+                "on foot 是固定搭配，意思是“步行”，foot 不能写成 feet"
+              ],
+              [
+                "My brother walks to school.",
+                "不用 He，写 My brother（我哥哥或弟弟）"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 He walk to school，主语 He 只有一个人，要写 walks。二是写成 He walks go to school，walks 已经是动词，后面直接接 to school，不能再加 go。",
+            "k": "说走路去哪里：主语 + walk(s) to + 地点",
+            "w": [
+              [
+                "walk to school",
+                "phr.",
+                "走路去上学"
+              ],
+              [
+                "on foot",
+                "phr.",
+                "步行"
+              ]
+            ]
+          },
+          "stemZh": "A：你哥哥（或弟弟）怎么去学校？\nB：______。"
         },
         {
           "id": "77",
@@ -4773,7 +4831,8 @@ window.JINAN_PAPERS.push({
             "Shall we fly a kite?",
             "Shall we fly kites?",
             "Shall we go to fly a kite?",
-            "Why don't we fly a kite?"
+            "Why don't we fly a kite?",
+            "Shall we fly a kite together?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 礼貌邀约与提建议句型（fly a kite / kites）",
@@ -4785,7 +4844,55 @@ window.JINAN_PAPERS.push({
               "fly a kite / fly kites 放风筝",
               "Would you like to do...? 你愿意做……吗？"
             ]
-          }
+          },
+          "sit": {
+            "en": "Would you like to fly a kite with me?",
+            "zh": "你想和我一起放风筝吗？",
+            "see": "图里有一个女孩在草地上放风筝。",
+            "ask": "A 先说 What a sunny day!（今天阳光真好！）B 回答 Sure（当然可以），说明 A 在邀请 B 一起做一件事。\n图里是放风筝，B 说 I like it so much（我非常喜欢），it（它）就是指放风筝。\n邀请别人，用 Would you like to + 动词原形（动词没有变化的样子），这样说很客气。",
+            "parts": [
+              [
+                "Would you like to",
+                "你想",
+                "Would you like to + 动词原形，意思是“你想……吗”，用来邀请别人。这里的 would like 是“想要”，和 like（喜欢）不一样。"
+              ],
+              [
+                "fly a kite",
+                "放风筝",
+                "fly 本来是“飞”，fly a kite 是“放风筝”。前面有 to，所以 fly 用原形。"
+              ],
+              [
+                "with me",
+                "和我一起",
+                "with 是“和……一起”，后面用 me（我），不用 I。"
+              ]
+            ],
+            "also": [
+              [
+                "Do you want to fly a kite with me?",
+                "want to 是“想要”，说法更随便一些"
+              ],
+              [
+                "Would you like to fly kites?",
+                "写成复数 kites，前面不加 a，省掉 with me"
+              ]
+            ],
+            "e": "不要写成 Would you like fly a kite?，like 后面的 to 不能漏。也不要写成 Do you like to fly a kite?，这句问的是“你平时喜欢放风筝吗”，不是邀请。",
+            "k": "邀请别人：Would you like to + 动词原形 + with me?",
+            "w": [
+              [
+                "would like to",
+                "phr.",
+                "想要（后面接动词原形）"
+              ],
+              [
+                "fly a kite",
+                "phr.",
+                "放风筝"
+              ]
+            ]
+          },
+          "stemZh": "A：今天阳光真好！______？\nB：当然可以。我非常喜欢。"
         },
         {
           "id": "78",
@@ -4810,7 +4917,65 @@ window.JINAN_PAPERS.push({
               "plant trees 植树",
               "protect the environment 保护环境"
             ]
-          }
+          },
+          "sit": {
+            "en": "We can plant more trees.",
+            "zh": "我们可以种更多的树。",
+            "see": "图里有一个男孩在种树，他一只手扶着小树，一只手拿着铁锹。",
+            "ask": "A 问 What can we do to protect the environment better?（我们可以做什么来更好地保护环境？）B 要说出一件可以做的事，看图可以知道是种树。\nA 用 can（可以）来问，所以 B 也用 can 来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们）可以做什么，B 也用 We 来回答。"
+              ],
+              [
+                "can",
+                "可以",
+                "can 是“可以；能”，后面的动词用原形。"
+              ],
+              [
+                "plant",
+                "种",
+                "plant 在这里是动词，意思是“种”。前面有 can，所以用原形。"
+              ],
+              [
+                "more trees",
+                "更多的树",
+                "more 是“更多的”。tree 是“树”，能一棵一棵数，说的不止一棵，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "We can plant trees.",
+                "省掉 more（更多的）"
+              ],
+              [
+                "We should plant more trees.",
+                "should 是“应该”，后面也用动词原形"
+              ]
+            ],
+            "e": "常见的错有两个。一是写成 We can planting trees，can 后面要用动词原形 plant。二是写成 more tree，more 后面接能数的东西时，要用复数 trees。",
+            "k": "说可以做什么：We can + 动词原形 …",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "protect",
+                "v.",
+                "保护"
+              ],
+              [
+                "environment",
+                "n.",
+                "环境"
+              ]
+            ]
+          },
+          "stemZh": "A：我们可以做什么来更好地保护环境？\nB：______。"
         },
         {
           "id": "79",
@@ -4842,7 +5007,65 @@ window.JINAN_PAPERS.push({
               "What do you think of...? = How do you like...? 你觉得……怎么样？",
               "intelligent 聪明的；有才智的"
             ]
-          }
+          },
+          "sit": {
+            "en": "What is Nezha like?",
+            "zh": "哪吒是什么样的人？",
+            "see": "图里画的是哪吒，下面写着“我命由我不由天”。",
+            "ask": "B 回答 He is brave and intelligent（他又勇敢又聪明），说的是一个人的特点，所以 A 问的是“他是什么样的人”。\nB 说的 He（他）就是图里的哪吒，A 要把名字写出来。\nB 用的是 is，说的是现在的看法，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 和句子最后的 like 要一起用，What is … like? 意思是“……是什么样的”。"
+              ],
+              [
+                "is",
+                "是",
+                "哪吒是一个人，所以用 is。变成问句时，is 放到名字前面。"
+              ],
+              [
+                "Nezha",
+                "哪吒",
+                "哪吒的名字用拼音写，第一个字母要大写。"
+              ],
+              [
+                "like",
+                "样的人",
+                "like 在这里是“像”，不是“喜欢”。它和 What 一起用，问人的特点。"
+              ]
+            ],
+            "also": [
+              [
+                "What do you think of Nezha?",
+                "意思是“你觉得哪吒怎么样”，think of 前面用 do 来提问"
+              ],
+              [
+                "How do you like Nezha?",
+                "也是“你觉得哪吒怎么样”，这一句用 How 开头"
+              ]
+            ],
+            "e": "不要写成 What does Nezha like? 这句的意思是“哪吒喜欢什么”，和 B 的回答对不上。也不要写成 How is Nezha like?，和 is … like 一起用的是 What，不是 How。",
+            "k": "问一个人怎么样：What is + 人 + like?",
+            "w": [
+              [
+                "brave",
+                "adj.",
+                "勇敢的"
+              ],
+              [
+                "intelligent",
+                "adj.",
+                "聪明的"
+              ],
+              [
+                "like",
+                "prep.",
+                "像"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：他又勇敢又聪明。"
         },
         {
           "id": "80",
@@ -4881,7 +5104,8 @@ window.JINAN_PAPERS.push({
             "By whom were the robots made?",
             "By whom were they made?",
             "By whose company were the robots made?",
-            "By whose company were they made?"
+            "By whose company were they made?",
+            "Which company were the robots made by?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时/一般现在时被动语态特殊疑问句（be made/invented/produced/designed by）",
@@ -4892,7 +5116,69 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be made/invented/produced/designed by 由……制造/发明/生产/设计"
             ]
-          }
+          },
+          "sit": {
+            "en": "Who were the robots made by?",
+            "zh": "这些机器人是谁制造的？",
+            "see": "图印得比较黑，只能大概看出几个站着的身影。A 说到机器人在跳舞，所以这些就是跳舞的机器人。",
+            "ask": "B 回答 By Wang Xingxing's company（由王兴兴的公司）。By（由；被）后面说的是谁做的，所以 A 问的是“谁制造的”。\nA 前面说 How beautifully the robots dance!（这些机器人跳舞跳得真美！）所以问的就是这些机器人。\n机器人是被人制造出来的，而且已经造好了，所以用 were + 过去分词 made（制造）。过去分词是动词的一种变化，和 were 连用，表示“被……”。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "问是谁，用 Who 开头。"
+              ],
+              [
+                "were",
+                "是",
+                "were 是 are 的过去式。robots（机器人）是复数，所以用 were，不用 was。were 和后面的 made 合起来是“被制造”。"
+              ],
+              [
+                "the robots",
+                "这些机器人",
+                "robot 是“机器人”。A 前面刚说过 the robots，这里照着写，也可以换成 they（它们）。"
+              ],
+              [
+                "made by",
+                "制造的",
+                "made 是 make（制造）的过去分词。by 是“由；被”，后面本来要接制造的人，现在这个人用 Who 问，放到了最前面，by 就留在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Who were they made by?",
+                "用 they（它们）代替 the robots"
+              ],
+              [
+                "Who were the robots designed by?",
+                "designed 是 design（设计）的过去分词"
+              ],
+              [
+                "Who are the robots made by?",
+                "were 换成 are，不强调是过去造的，只问是谁制造的，也对"
+              ]
+            ],
+            "e": "不要漏掉最后的 by，写成 Who were the robots made? B 用 By 来回答，A 的问句里也要有 by。也不要写成 Who did the robots make?，意思就变成“机器人制造了谁”。",
+            "k": "问东西是谁做的：Who were + 复数名词 + made by?",
+            "w": [
+              [
+                "be made by",
+                "phr.",
+                "由……制造"
+              ],
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "company",
+                "n.",
+                "公司"
+              ]
+            ]
+          },
+          "stemZh": "A：这些机器人跳舞跳得真美！______？\nB：由王兴兴的公司。"
         }
       ]
     },

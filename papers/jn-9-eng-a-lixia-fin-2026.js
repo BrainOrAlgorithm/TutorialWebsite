@@ -4942,7 +4942,59 @@ window.JINAN_PAPERS.push({
               "long hair 长发"
             ]
           },
-          "stemZh": "A：______？\nB：是的。不过现在她的头发是短的。"
+          "stemZh": "A：______？\nB：是的。不过现在她的头发是短的。",
+          "sit": {
+            "en": "Did Sally use to have long hair?",
+            "zh": "萨莉过去留长头发吗？",
+            "see": "图里是一个留着长头发的女孩，左上角写着她的名字 Sally。",
+            "ask": "B 回答 Yes, she did（是的）。用 did 回答，说明 A 是用 Did 开头来问的，问的是过去的事。she（她）指图里的 Sally（萨莉）。\nB 又说 But now her hair is short（不过现在她的头发是短的），说明她过去是长头发，和图一样。\n过去是这样，现在变了，用 use to。",
+            "parts": [
+              [
+                "Did Sally",
+                "萨莉",
+                "问过去的事，用 Did 开头，放在 Sally 前面。"
+              ],
+              [
+                "use to",
+                "过去",
+                "used to + 动词原形（动词没有变化的样子），说的是过去的情况，现在变了。前面有了 Did，used 就要变回原形 use，不带 d。"
+              ],
+              [
+                "have",
+                "留",
+                "have 是“有”。说一个人留着什么样的头发，用 have。前面有 use to，所以用原形。"
+              ],
+              [
+                "long hair",
+                "长头发",
+                "long 是“长的”，hair 是“头发”。说一个人的头发时，hair 不加 a，也不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Did Sally have long hair in the past?",
+                "不用 use to，在句末加 in the past（在过去）"
+              ],
+              [
+                "Did Sally use to wear long hair?",
+                "wear 在这里也是“留着（头发）”"
+              ]
+            ],
+            "e": "不要写成 Did Sally used to have long hair。前面有了 Did，后面要写 use，不带 d。也不要写成 long hairs，这里的 hair 不加 s。",
+            "k": "问过去是不是这样：Did + 主语 + use to + 动词原形 …?",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常；过去是"
+              ],
+              [
+                "long hair",
+                "phr.",
+                "长头发"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4979,7 +5031,64 @@ window.JINAN_PAPERS.push({
               "graduation ceremony 毕业典礼"
             ]
           },
-          "stemZh": "A：毕业典礼我应该穿什么？\nB：______。"
+          "stemZh": "A：毕业典礼我应该穿什么？\nB：______。",
+          "sit": {
+            "en": "You are supposed to wear a suit.",
+            "zh": "你应该穿一套西装。",
+            "see": "图里是一套西装，有上衣和裤子，领口还有一条领带。",
+            "ask": "A 问 What am I supposed to wear for the graduation ceremony?（毕业典礼我应该穿什么？）看图可以知道：应该穿西装。\nA 用了 am I supposed to（我应该），B 照着这个说法回答。A 说 I（我），B 对 A 说话，要换成 You（你）。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说的是 I（我），B 回答 A，所以换成 You。"
+              ],
+              [
+                "are supposed to",
+                "应该",
+                "be supposed to + 动词原形，是“应该做某事”。A 句里是 am，因为主语（句子说的是谁）是 I。这里主语是 You，所以换成 are。"
+              ],
+              [
+                "wear",
+                "穿",
+                "wear 是“穿着”。前面有 to，所以用原形。"
+              ],
+              [
+                "a suit",
+                "一套西装",
+                "suit 是“西装，套装”，上衣和裤子合起来是一套，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You are supposed to wear a suit and tie.",
+                "图里还有领带，加上 tie（领带）也可以"
+              ],
+              [
+                "You're supposed to wear a suit for the graduation ceremony.",
+                "句末加上 for the graduation ceremony（参加毕业典礼）"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 A 句，写成 I am supposed to；漏掉 supposed 的 d，写成 You are suppose to。",
+            "k": "应该做某事：You are supposed to + 动词原形",
+            "w": [
+              [
+                "be supposed to",
+                "phr.",
+                "应该"
+              ],
+              [
+                "suit",
+                "n.",
+                "西装；套装"
+              ],
+              [
+                "graduation ceremony",
+                "phr.",
+                "毕业典礼"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -5040,7 +5149,64 @@ window.JINAN_PAPERS.push({
               "responsible adj. 有责任心的"
             ]
           },
-          "stemZh": "A：看！______。\nB：说到保持学校干净，他真是很负责。"
+          "stemZh": "A：看！______。\nB：说到保持学校干净，他真是很负责。",
+          "sit": {
+            "en": "Jim is throwing rubbish into the bin.",
+            "zh": "吉姆正在把垃圾扔进垃圾桶。",
+            "see": "图里有一个男孩站在垃圾桶旁边，正把一袋垃圾往桶里放。他身边写着名字 Jim，后面有楼房和树。",
+            "ask": "A 先说 Look（看），叫 B 看眼前正在发生的事，所以空格里用现在进行时：am / is / are + 动词的 -ing 形式。\nB 说 He's so responsible（他真是很负责），He（他）指图里的 Jim（吉姆）。\nB 又说到保持学校干净，和图一样：吉姆在把垃圾扔进垃圾桶。",
+            "parts": [
+              [
+                "Jim is",
+                "吉姆正在",
+                "图上写着名字，第一次说到他，要写 Jim，这样 B 后面才能用 He（他）。Jim 只有一个人，用 is。is 后面接 throwing，表示“正在”。"
+              ],
+              [
+                "throwing",
+                "扔",
+                "throw 是“扔”。正在做，所以加 ing，写成 throwing。"
+              ],
+              [
+                "rubbish",
+                "把垃圾",
+                "rubbish 是“垃圾”，不能一个一个数，所以不加 a，也不加 s。"
+              ],
+              [
+                "into the bin",
+                "进垃圾桶",
+                "into 是“到……里面”，bin 是“垃圾桶”。throw … into … 是“把……扔进……”。"
+              ]
+            ],
+            "also": [
+              [
+                "Jim is throwing litter in the bin.",
+                "litter 也是“垃圾”；这里用 in 也可以"
+              ],
+              [
+                "Jim is throwing the rubbish into the dustbin.",
+                "dustbin 也是“垃圾桶”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 Jim throwing；写成 Jim throws。前面有 Look（看），说的是正在发生的事，要写 is throwing。",
+            "k": "叫别人看正在发生的事：Look! + 人 + is + 动词 -ing …",
+            "w": [
+              [
+                "throw",
+                "v.",
+                "扔"
+              ],
+              [
+                "rubbish",
+                "n.",
+                "垃圾（不可数）"
+              ],
+              [
+                "bin",
+                "n.",
+                "垃圾桶"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -5070,7 +5236,59 @@ window.JINAN_PAPERS.push({
               "must be 一定是（表肯定推测）"
             ]
           },
-          "stemZh": "A：______？\nB：它们一定是玛丽的。她现在正在找自己的。"
+          "stemZh": "A：______？\nB：它们一定是玛丽的。她现在正在找自己的。",
+          "sit": {
+            "en": "Whose keys are these?",
+            "zh": "这些是谁的钥匙？",
+            "see": "图里有一个女孩用手摸着头，正在想东西。她想的是一串钥匙。",
+            "ask": "B 回答 They must be Mary's（它们一定是玛丽的），说的是东西归谁，所以 A 问的是“谁的”，用 Whose 开头。\nB 又说 She is looking for hers right now（她现在正在找自己的），She（她）指 Mary（玛丽）。图里的女孩在想一串钥匙，所以 A 问的东西是钥匙。\nB 用 They（它们），说明钥匙不止一把，要用复数 keys 和 are。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "Whose 是“谁的”，问东西归谁，放在句子最前面。"
+              ],
+              [
+                "keys",
+                "钥匙",
+                "key 是“钥匙”。图里不止一把，B 也用了 They（它们），所以加 s。"
+              ],
+              [
+                "are these",
+                "这些是",
+                "these 是“这些”，是复数，所以用 are。变成问句时，are 放到 these 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose are these keys?",
+                "把 keys 放到后面，意思是“这些钥匙是谁的”"
+              ],
+              [
+                "Who do these keys belong to?",
+                "belong to 是“属于”；句末的 to 不能漏"
+              ]
+            ],
+            "e": "不要写成 Whose key is this。B 用 They（它们）回答，说明是复数，要写 keys 和 are these。也不要把 Whose 写成 Who's，Who's 是 Who is（谁是）的缩写。",
+            "k": "问东西是谁的：Whose + 复数名词 + are these / they?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "key",
+                "n.",
+                "钥匙"
+              ],
+              [
+                "look for",
+                "phr.",
+                "寻找"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -5094,7 +5312,64 @@ window.JINAN_PAPERS.push({
               "be made of 由……制成（看得出原材料）"
             ]
           },
-          "stemZh": "A：______？\nB：木头。它们在我们的日常生活中很常见。"
+          "stemZh": "A：______？\nB：木头。它们在我们的日常生活中很常见。",
+          "sit": {
+            "en": "What are the chopsticks made of?",
+            "zh": "这些筷子是什么做的？",
+            "see": "图里是一双筷子。",
+            "ask": "B 回答 Wood（木头），是一种材料，所以 A 问的是“用什么做的”，用 What 开头，后面用 made of。\nB 说的 They（它们）指图里的筷子，是复数，所以用 are。\nB 又说筷子在日常生活中很常见，说的是平时的情况，用了一般现在时，所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问是什么材料，用 What，放在句子最前面。"
+              ],
+              [
+                "are",
+                "是",
+                "主语 the chopsticks 是复数，所以用 are。变成问句时，are 放到 the chopsticks 前面。"
+              ],
+              [
+                "the chopsticks",
+                "这些筷子",
+                "chopstick 是“一根筷子”。筷子两根一双，所以常用复数 chopsticks。"
+              ],
+              [
+                "made of",
+                "做的",
+                "be made of + 材料，是“用……做的”，用在能看出原材料的时候。made 是 make（做）的过去分词，和 are 一起用，表示“被做成”。"
+              ]
+            ],
+            "also": [
+              [
+                "What are chopsticks made of?",
+                "不加 the，说的是所有的筷子"
+              ],
+              [
+                "What are these chopsticks made of?",
+                "把 the 换成 these（这些）"
+              ]
+            ],
+            "e": "不要漏掉句末的 of，写成 What are the chopsticks made。of 后面本来接材料，材料变成 What 放到了前面，of 还要留在最后。也不要写成 What is the chopsticks，chopsticks 是复数，用 are。",
+            "k": "问材料：What + is / are + 东西 + made of?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "用……做的（看得出原材料）"
+              ],
+              [
+                "chopstick",
+                "n.",
+                "筷子（常用复数）"
+              ],
+              [
+                "wood",
+                "n.",
+                "木头"
+              ]
+            ]
+          }
         }
       ]
     },

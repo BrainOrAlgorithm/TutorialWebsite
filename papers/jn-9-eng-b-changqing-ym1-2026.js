@@ -3846,11 +3846,11 @@ window.JINAN_PAPERS.push({
               "surely 一定；无疑"
             ]
           },
-          "stemZh": "有人可能会说，我 ______ (sure) 会帮助它。"
+          "stemZh": "有人可能会说，我______ (sure) 会帮助它。"
         },
         {
           "id": "67",
-          "stem": "Nick is ______ 15-year-old boy who loves playing rugby...",
+          "stem": "Nick is ______ 15-year-old boy who loves playing rugby (橄榄球) and dreams of becoming a rugby player one day.",
           "answer": "a",
           "accept": [
             "a"
@@ -3865,11 +3865,11 @@ window.JINAN_PAPERS.push({
               "rugby 橄榄球"
             ]
           },
-          "stemZh": "尼克是 ______ 15 岁的男孩，他热爱打橄榄球……"
+          "stemZh": "尼克是______ 15 岁的男孩，他热爱打橄榄球，梦想有一天成为一名橄榄球运动员。"
         },
         {
           "id": "68",
-          "stem": "He ______ (choose) for his school's rugby team two years ago...",
+          "stem": "He ______ (choose) for his school's rugby team two years ago because he could play rugby very well.",
           "answer": "was chosen",
           "accept": [
             "was chosen"
@@ -3884,7 +3884,7 @@ window.JINAN_PAPERS.push({
               "be chosen for 被选入……"
             ]
           },
-          "stemZh": "两年前，他 ______ (choose) 进了学校的橄榄球队……"
+          "stemZh": "两年前，他______ (choose) 进了学校的橄榄球队，因为他橄榄球打得非常好。"
         },
         {
           "id": "69",
@@ -3903,7 +3903,7 @@ window.JINAN_PAPERS.push({
               "call sb. ... 称呼某人为……"
             ]
           },
-          "stemZh": "在他的学校里，学生们叫 ______ (he)“未来之星”。"
+          "stemZh": "在他的学校里，学生们叫______ (he)“未来之星”。"
         },
         {
           "id": "70",
@@ -3922,7 +3922,7 @@ window.JINAN_PAPERS.push({
               "be thought to be 被认为是"
             ]
           },
-          "stemZh": "而且，他被认为是 ______ (good) 的球员之一。"
+          "stemZh": "而且，他被认为是______ (good) 球员之一。"
         },
         {
           "id": "71",
@@ -3941,7 +3941,7 @@ window.JINAN_PAPERS.push({
               "in need 在危难中；需要帮助"
             ]
           },
-          "stemZh": "尼克请父母 ______ (stop) 车，然后跑去帮助那只可怜的羊。"
+          "stemZh": "尼克请父母______ (stop) 车，然后跑去帮助那只可怜的羊。"
         },
         {
           "id": "72",
@@ -3962,7 +3962,7 @@ window.JINAN_PAPERS.push({
               "drive sb. to do sth. 驱使某人做某事"
             ]
           },
-          "stemZh": "______ 他知道这可能会让他比赛迟到，他心中的善意驱使他这样做。"
+          "stemZh": "______他知道这可能会让他比赛迟到，但是他心中的善意驱使他这样做。"
         },
         {
           "id": "73",
@@ -3982,7 +3982,7 @@ window.JINAN_PAPERS.push({
               "rescue 营救；解救"
             ]
           },
-          "stemZh": "______ 尼克的帮助，这只羊最后得救了。"
+          "stemZh": "______尼克的帮助下，这只羊最后得救了。"
         },
         {
           "id": "74",
@@ -4002,7 +4002,7 @@ window.JINAN_PAPERS.push({
               "catch 赶上"
             ]
           },
-          "stemZh": "幸运的是，尼克赶上了橄榄球 ______ (compete)，他的球队赢得了一等奖。"
+          "stemZh": "幸运的是，尼克赶上了橄榄球______ (compete)，他的球队赢得了一等奖。"
         },
         {
           "id": "75",
@@ -4022,7 +4022,7 @@ window.JINAN_PAPERS.push({
               "as well as 以及；既……又……"
             ]
           },
-          "stemZh": "清楚地面对这两个选择，他首先 ______ (make) 善意的决定。"
+          "stemZh": "清楚地面对这两个选择，他首先______ (make) 善意的决定。"
         }
       ],
       "translation": [
@@ -4058,7 +4058,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Someone may say I will help it (66) ______ (sure).",
+          "en": "Someone may say I will help it [[66|surely]].",
           "zh": "有人可能会说，我一定会帮助它。",
           "words": []
         },
@@ -4070,7 +4070,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Nick is (67) ______ 15-year-old boy who loves playing rugby (橄榄球) and dreams of becoming a rugby player one day.",
+          "en": "Nick is [[67|a]] 15-year-old boy who loves playing rugby (橄榄球) and dreams of becoming a rugby player one day.",
           "zh": "尼克是一个 15 岁的男孩，他热爱打橄榄球，梦想有一天成为一名橄榄球运动员。",
           "words": [
             {
@@ -4087,13 +4087,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He (68) ______ (choose) for his school's rugby team two years ago because he could play rugby very well.",
+          "en": "He [[68|was chosen]] for his school's rugby team two years ago because he could play rugby very well.",
           "zh": "两年前，他被选进了学校的橄榄球队，因为他橄榄球打得非常好。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Students called (69) ______ (he) \"The future star\" in his school.",
+          "en": "Students called [[69|him]] \"The future star\" in his school.",
           "zh": "在他的学校里，学生们叫他“未来之星”。",
           "words": [
             {
@@ -4117,7 +4117,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And he was thought to be one of the (70) ______ (good) players.",
+          "en": "And he was thought to be one of the [[70|best]] players.",
           "zh": "而且，他被认为是最好的球员之一。",
           "words": []
         },
@@ -4157,7 +4157,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Nick asked his parents (71) ______ (stop) the car and ran to help the poor sheep.",
+          "en": "Nick asked his parents [[71|to stop]] the car and ran to help the poor sheep.",
           "zh": "尼克请父母停下车，然后跑去帮助那只可怜的羊。",
           "words": [
             {
@@ -4169,7 +4169,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "(72) ______ he knew this might make him be late for his game, the kindness in his heart drove him to do so.",
+          "en": "[[72|Although]] he knew this might make him be late for his game, the kindness in his heart drove him to do so.",
           "zh": "虽然他知道这可能会让他比赛迟到，但是他心中的善意驱使他这样做。",
           "words": [
             {
@@ -4208,7 +4208,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "(73) ______ Nick's help, the sheep was rescued finally.",
+          "en": "[[73|With]] Nick's help, the sheep was rescued finally.",
           "zh": "在尼克的帮助下，这只羊最后得救了。",
           "words": [
             {
@@ -4226,7 +4226,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Luckily, Nick caught the rugby (74) ______ (compete) and his team won the first prize.",
+          "en": "Luckily, Nick caught the rugby [[74|competition]] and his team won the first prize.",
           "zh": "幸运的是，尼克赶上了橄榄球比赛，他的球队赢得了一等奖。",
           "words": [
             {
@@ -4265,7 +4265,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Facing these two choices clearly, he (75) ______ (make) a decision of kindness first.",
+          "en": "Facing these two choices clearly, he [[75|made]] a decision of kindness first.",
           "zh": "清楚地面对这两个选择，他首先做出了善意的决定。",
           "words": [
             {
@@ -4299,7 +4299,9 @@ window.JINAN_PAPERS.push({
             "What color is this tree?",
             "What colour is this tree?",
             "What color is that tree?",
-            "What colour is that tree?"
+            "What colour is that tree?",
+            "What is the color of the tree?",
+            "What is the colour of the tree?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · What color 询问物体颜色",
@@ -4312,7 +4314,54 @@ window.JINAN_PAPERS.push({
               "tree 树"
             ]
           },
-          "stemZh": "A: ______？\nB: 它是绿色的。"
+          "stemZh": "A: ______？\nB: 它是绿色的。",
+          "sit": {
+            "en": "What color is the tree?",
+            "zh": "这棵树是什么颜色的？",
+            "see": "图里是一棵大树，有粗粗的树干和一大片树叶。",
+            "ask": "B 回答 It is green（它是绿色的），说的是颜色，所以 A 问的是“什么颜色”，用 What color 开头。\n图里只有一棵树，B 说的 It（它）就是这棵树，所以 A 问的是 the tree（这棵树）。\nB 用的是 is，说的是现在的样子，所以 A 也用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "What color",
+                "什么颜色的",
+                "what 是“什么”，color 是“颜色”，合起来问“什么颜色”。这两个词要挨在一起，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "问的是一棵树，只有一个，所以用 is，不用 are。变成问句时，is 放到 the tree 前面。"
+              ],
+              [
+                "the tree",
+                "这棵树",
+                "tree 是“树”。说的就是图里这一棵，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What colour is the tree?",
+                "colour 是 color 的英式拼写，意思一样"
+              ],
+              [
+                "What color is this tree?",
+                "用 this（这）代替 the"
+              ]
+            ],
+            "e": "不要写成 What color the tree is? 这是问句，is 要放到 the tree 前面。也不要写成 What color is it? A 先开口，不说出 the tree（这棵树），B 就不知道 it（它）指什么。",
+            "k": "问颜色：What color + is + 东西?",
+            "w": [
+              [
+                "color",
+                "n.",
+                "颜色"
+              ],
+              [
+                "tree",
+                "n.",
+                "树"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4345,7 +4394,59 @@ window.JINAN_PAPERS.push({
               "enough 足够的"
             ]
           },
-          "stemZh": "A: ______？\nB: 一杯就够了。"
+          "stemZh": "A: ______？\nB: 一杯就够了。",
+          "sit": {
+            "en": "How much yogurt do we need?",
+            "zh": "我们需要多少酸奶？",
+            "see": "图里是一杯酸奶，杯子上写着“酸奶”两个字。",
+            "ask": "B 回答 One cup is enough（一杯就够了），说的是数量，所以 A 问的是“多少”。\n图里是酸奶，B 说的“一杯”就是一杯酸奶，所以 A 问的是“需要多少酸奶”。\nB 用的是 is，说的是现在的事，所以 A 用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "How much",
+                "多少",
+                "问不能一个一个数的东西有多少，用 How much。能一个一个数的东西，才用 How many。"
+              ],
+              [
+                "yogurt",
+                "酸奶",
+                "yogurt 是“酸奶”，不能一个一个数，所以后面不加 s。"
+              ],
+              [
+                "do we need",
+                "我们需要",
+                "need 是“需要”。一般现在时变成问句，要在 we（我们）前面加 do，need 还用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How many cups of yogurt do we need?",
+                "问“多少杯酸奶”。杯子能一个一个数，所以用 How many，cup 要加 s"
+              ],
+              [
+                "How much yogurt would you like?",
+                "would like 是“想要”，问“你想要多少酸奶”，说得比较客气"
+              ]
+            ],
+            "e": "不要写成 How many yogurt。yogurt（酸奶）不能一个一个数，要用 How much。想用 How many，就要加上“杯”，写成 How many cups of yogurt（多少杯酸奶）。",
+            "k": "问数量（不能一个一个数的东西）：How much + 名词 + do + 主语 + 动词原形?",
+            "w": [
+              [
+                "yogurt",
+                "n.",
+                "酸奶"
+              ],
+              [
+                "how much",
+                "phr.",
+                "多少（后面接不能一个一个数的东西）"
+              ],
+              [
+                "enough",
+                "adj.",
+                "足够的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4375,7 +4476,54 @@ window.JINAN_PAPERS.push({
               "playground 操场"
             ]
           },
-          "stemZh": "A: 刘鑫在哪里？\nB: 在操场上。______。"
+          "stemZh": "A: 刘鑫在哪里？\nB: 在操场上。______。",
+          "sit": {
+            "en": "He is playing ping-pong.",
+            "zh": "他正在打乒乓球。",
+            "see": "图里有一个男孩，手里拿着球拍，正在球台边打乒乓球。",
+            "ask": "A 问 Where is Liu Xin?（刘鑫在哪里？）B 先回答 In the playground（在操场上）。空格要接着说他在那里做什么，看图可以知道：他正在打乒乓球。\nA 用的是 is，问的是他现在在哪里，所以空格说他现在正在做什么。说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He is",
+                "他正在",
+                "He（他）指 A 句里的 Liu Xin（刘鑫），图里是个男孩，所以用 He。is 后面接 playing，表示“正在”。"
+              ],
+              [
+                "playing",
+                "打",
+                "play 后面接球类，是“打、踢”。正在做，所以在 play 后面加 ing，写成 playing。"
+              ],
+              [
+                "ping-pong",
+                "乒乓球",
+                "ping-pong 是“乒乓球”。play 后面接球类时，球类前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He is playing table tennis.",
+                "table tennis 也是“乒乓球”"
+              ],
+              [
+                "Liu Xin is playing ping-pong.",
+                "不用 He，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He playing ping-pong；多写了 the，写成 playing the ping-pong。play 后面接乐器时要加 the，接球类时不加。",
+            "k": "正在做某事：主语 + am / is / are + 动词 -ing；play + 球类（不加 the）",
+            "w": [
+              [
+                "play ping-pong",
+                "phr.",
+                "打乒乓球"
+              ],
+              [
+                "playground",
+                "n.",
+                "操场"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4411,7 +4559,64 @@ window.JINAN_PAPERS.push({
               "have to 不得不"
             ]
           },
-          "stemZh": "A: 这个周末你能来参加我的聚会吗？\nB: 对不起，______。"
+          "stemZh": "A: 这个周末你能来参加我的聚会吗？\nB: 对不起，______。",
+          "sit": {
+            "en": "I have to visit my grandparents.",
+            "zh": "我得去看望我的爷爷奶奶。",
+            "see": "图里有一个男孩提着篮子，对面是坐在椅子上的老爷爷和站在旁边的老奶奶。",
+            "ask": "A 问 Can you come to my party this weekend?（这个周末你能来参加我的聚会吗？）B 说 Sorry（对不起），意思是去不了，所以空格要说去不了的原因。\n看图可以知道，原因是要去看望爷爷奶奶。\n有事不得不做，用 have to + 动词原形（动词不加任何东西的样子）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。I 在哪里都要大写。"
+              ],
+              [
+                "have to",
+                "得",
+                "have to 是“不得不、得”，后面接动词原形。主语是 I，所以用 have，不用 has。"
+              ],
+              [
+                "visit",
+                "去看望",
+                "visit 是“看望”。前面是 have to，所以用原形 visit，不加 s，也不加 ing。"
+              ],
+              [
+                "my grandparents",
+                "我的爷爷奶奶",
+                "my 是“我的”。grandparents 是“爷爷奶奶”，也可以指外公外婆。图里有两位老人，所以后面有 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I must visit my grandparents.",
+                "must 是“一定要”，后面直接接动词原形，不加 to"
+              ],
+              [
+                "I'm going to visit my grandparents.",
+                "be going to 是“打算”，说的是计划好的事"
+              ]
+            ],
+            "e": "不要写成 I have visit my grandparents。have to 是一个整体，to 不能丢。图里有两位老人，所以也不要漏掉 grandparents 后面的 s。",
+            "k": "说去不了的原因：Sorry, I have to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "不得不；得"
+              ],
+              [
+                "visit",
+                "v.",
+                "看望；拜访"
+              ],
+              [
+                "grandparent",
+                "n.",
+                "爷爷或奶奶；外公或外婆"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4426,7 +4631,8 @@ window.JINAN_PAPERS.push({
             "Which scarf is the most expensive of the three?",
             "Which of the scarves is the most expensive?",
             "Which of the three scarves is the most expensive?",
-            "Which scarf is the dearest?"
+            "Which scarf is the dearest?",
+            "Which scarf costs the most?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 多音节形容词最高级（the most expensive）",
@@ -4439,7 +4645,64 @@ window.JINAN_PAPERS.push({
               "the most expensive 最贵的"
             ]
           },
-          "stemZh": "A: ______？\nB: 第一个。"
+          "stemZh": "A: ______？\nB: 第一个。",
+          "sit": {
+            "en": "Which scarf is the most expensive?",
+            "zh": "哪条围巾最贵？",
+            "see": "图里有三条围巾，下面标着价格，从左到右是 128 元、89 元和 56 元。",
+            "ask": "B 回答 The first one（第一个），是从几个里面挑出一个，所以 A 问的是“哪一个”，用 Which 开头。\n图里第一条围巾是 128 元，三条里面它最贵，所以 A 问的是“哪条围巾最贵”。\n问的是现在标的价格，所以用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "Which",
+                "哪条",
+                "which 是“哪一个”，从几样东西里挑的时候用它。这里挑的是围巾，中文就说“哪条”。"
+              ],
+              [
+                "scarf",
+                "围巾",
+                "scarf 是“围巾”。答案只有一条，所以用 scarf，不用复数。Which 和 scarf 要挨在一起。"
+              ],
+              [
+                "is",
+                "",
+                "中文说“最贵”，不用说“是”。英文里 expensive 不是动词，前面的 is 不能丢。"
+              ],
+              [
+                "the most expensive",
+                "最贵",
+                "expensive 是“贵的”。三样或更多的东西放在一起比，要说“最……”。这个词比较长，所以在前面加 the most（最），词尾不变。"
+              ]
+            ],
+            "also": [
+              [
+                "Which is the most expensive scarf?",
+                "把 scarf（围巾）放到最后，意思一样"
+              ],
+              [
+                "Which of the three scarves is the most expensive?",
+                "of the three scarves 是“三条围巾当中”，scarves 是 scarf 的复数"
+              ]
+            ],
+            "e": "不要写成 Which scarf is more expensive? more expensive 是“更贵”，两样东西比的时候才用，图里有三条，要用 the most expensive。也不要漏掉 is。",
+            "k": "问哪一个最……：Which + 名词 + is + the most + 长的形容词?",
+            "w": [
+              [
+                "scarf",
+                "n.",
+                "围巾（复数 scarves）"
+              ],
+              [
+                "expensive",
+                "adj.",
+                "贵的"
+              ],
+              [
+                "which",
+                "adj. / pron.",
+                "哪一个"
+              ]
+            ]
+          }
         }
       ]
     },

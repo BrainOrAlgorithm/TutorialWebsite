@@ -469,8 +469,7 @@
   setImg(['zk25-77', 'yijia9-77'], 'assets/exams/eng9-zk26/zk25_77.jpg', 'Family of six');
   setImg(['zk25-78', 'yijia9-78'], 'assets/exams/eng9-zk26/zk25_78.jpg', 'Girl playing the erhu');
   setImg(['zk25-79', 'yijia9-79', 'ym-lx-77', 'g9-lx-ym1-q77'], 'assets/exams/eng9-zk26/zk25_79.jpg', 'Boy taking the subway');
-  setImg(['zk25-80'], 'assets/exams/eng9-zk26/zk25_80.jpg', 'Cloth Tiger');
-  setImg(['yijia9-80'], 'assets/exams/eng9-zk26/yijia9_80.jpg', 'Lion Dance');
+  setImg(['zk25-80', 'yijia9-80'], 'assets/exams/eng9-zk26/yijia9_80.jpg', 'Lion Dance');
 
   // 2024 / 2023 / 2022 济南中考英语情景运用
   setImg(['zk24-76'], 'assets/exams/eng9-zk26/zk24_76.jpg', 'Oriental Pearl TV Tower');

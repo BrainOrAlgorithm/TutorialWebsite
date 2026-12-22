@@ -4589,7 +4589,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "66",
-          "stem": "66. Recently, Jinan Metro Line 8 ____________ (open) to the public...",
+          "stem": "Recently, Jinan Metro Line 8 ______ (open) to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District.",
           "answer": "has been opened",
           "accept": [
             "has been opened",
@@ -4605,11 +4605,12 @@ window.JINAN_PAPERS.push({
               "be opened to the public 向公众开放",
               "promote v. 促进"
             ]
-          }
+          },
+          "stemZh": "最近，济南地铁8号线已经向公众______ (open)，成为一条连接济南市中心和章丘区的亮丽的新纽带。"
         },
         {
           "id": "67",
-          "stem": "67. This 25.5-kilometer line with 14 ____________ (station)...",
+          "stem": "This 25.5-kilometer line with 14 ______ (station) has brought great changes to people's lives and promoted the development of both areas.",
           "answer": "stations",
           "accept": [
             "stations"
@@ -4623,11 +4624,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "station n. 车站；站点"
             ]
-          }
+          },
+          "stemZh": "这条25.5公里长、有14个______ (station) 的线路，给人们的生活带来了巨大的变化，也促进了两个地区的发展。"
         },
         {
           "id": "68",
-          "stem": "68. Metro Line 8 has made travel much ____________ (convenient).",
+          "stem": "Metro Line 8 has made travel much ______ (convenient).",
           "answer": "more convenient",
           "accept": [
             "more convenient"
@@ -4641,11 +4643,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "convenient adj. 便利的；方便的"
             ]
-          }
+          },
+          "stemZh": "地铁8号线让出行______ (convenient) 多了。"
         },
         {
           "id": "69",
-          "stem": "69. Especially college students from more than 10 universities along the line ____________ (influence) greatly.",
+          "stem": "Especially college students from more than 10 universities along the line ______ (influence) greatly.",
           "answer": "are influenced",
           "accept": [
             "are influenced",
@@ -4661,11 +4664,12 @@ window.JINAN_PAPERS.push({
               "influence v./n. 影响",
               "along the line 沿线"
             ]
-          }
+          },
+          "stemZh": "尤其是沿线10多所大学的大学生，受到很大的______ (influence)。"
         },
         {
           "id": "70",
-          "stem": "70. They can travel or take part in activities between schools and downtown ____________ (easy).",
+          "stem": "They can travel or take part in activities between schools and downtown ______ (easy).",
           "answer": "easily",
           "accept": [
             "easily"
@@ -4679,11 +4683,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "easily adv. 容易地；轻松地"
             ]
-          }
+          },
+          "stemZh": "他们可以______ (easy) 在学校和市中心之间往来，或者参加活动。"
         },
         {
           "id": "71",
-          "stem": "71. It ____________ (connect) Zhangqiu's famous scenic spots... with Jinan's urban area.",
+          "stem": "It ______ (connect) Zhangqiu's famous scenic spots, such as Mingshui Ancient City and Longshan Cultural Site, with Jinan's urban area.",
           "answer": "connects",
           "accept": [
             "connects"
@@ -4698,11 +4703,12 @@ window.JINAN_PAPERS.push({
               "connect A with B 把A和B连接起来",
               "scenic spot 风景名胜"
             ]
-          }
+          },
+          "stemZh": "它把章丘著名的景点，例如明水古城和龙山文化遗址，和济南市区______ (connect)。"
         },
         {
           "id": "72",
-          "stem": "72. Now people can take a 40-minute metro ride ____________ (enjoy) ancient culture and natural beauty on weekends.",
+          "stem": "Now people can take a 40-minute metro ride ______ (enjoy) ancient culture and natural beauty on weekends.",
           "answer": "to enjoy",
           "accept": [
             "to enjoy"
@@ -4717,11 +4723,12 @@ window.JINAN_PAPERS.push({
               "natural beauty 自然美景",
               "Mingshui Ancient City 明水古城"
             ]
-          }
+          },
+          "stemZh": "现在，人们周末可以乘坐40分钟的地铁，______ (enjoy) 古代文化和自然美景。"
         },
         {
           "id": "73",
-          "stem": "73. At ____________ same time, it also promotes economic development.",
+          "stem": "At ______ same time, it also promotes economic development.",
           "answer": "the",
           "accept": [
             "the"
@@ -4736,11 +4743,12 @@ window.JINAN_PAPERS.push({
               "at the same time 同时",
               "economic development 经济发展"
             ]
-          }
+          },
+          "stemZh": "（At ______ same time）同时，它也促进经济发展。"
         },
         {
           "id": "74",
-          "stem": "74. It shortens not only the physical distance ____________ also the \"psychological distance\" between the two places.",
+          "stem": "It shortens not only the physical distance ______ also the \"psychological distance\" between the two places.",
           "answer": "but",
           "accept": [
             "but"
@@ -4756,11 +4764,12 @@ window.JINAN_PAPERS.push({
               "physical distance 物理距离",
               "psychological distance 心理距离"
             ]
-          }
+          },
+          "stemZh": "它不仅缩短了两地之间的实际距离，______也缩短了两地之间的“心理距离”。"
         },
         {
           "id": "75",
-          "stem": "75. As a student, I'm ____________ (excite) to take this metro to explore more about Jinan and Zhangqiu.",
+          "stem": "As a student, I'm ______ (excite) to take this metro to explore more about Jinan and Zhangqiu.",
           "answer": "excited",
           "accept": [
             "excited"
@@ -4774,7 +4783,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "be excited to do sth. 兴奋地做某事"
             ]
-          }
+          },
+          "stemZh": "作为一名学生，我很______ (excite) 能乘坐这条地铁，去探索更多关于济南和章丘的事。"
         }
       ],
       "translation": [
@@ -4810,7 +4820,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Recently, Jinan Metro Line 8 **66. ____________** (open) to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District.",
+          "en": "Recently, Jinan Metro Line 8 [[66|has been opened]] to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District.",
           "zh": "最近，济南地铁8号线已经向公众开放，成为一条连接济南市中心和章丘区的亮丽的新纽带。",
           "words": [
             {
@@ -4837,7 +4847,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "This 25.5-kilometer line with 14 **67. ____________** (station) has brought great changes to people's lives and promoted the development of both areas.",
+          "en": "This 25.5-kilometer line with 14 [[67|stations]] has brought great changes to people's lives and promoted the development of both areas.",
           "zh": "这条25.5公里长、有14个车站的线路，给人们的生活带来了巨大的变化，也促进了两个地区的发展。",
           "words": [
             {
@@ -4864,7 +4874,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Metro Line 8 has made travel much **68. ____________** (convenient).",
+          "en": "Metro Line 8 has made travel much [[68|more convenient]].",
           "zh": "地铁8号线让出行方便多了。",
           "words": [
             {
@@ -4915,7 +4925,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Especially college students from more than 10 universities along the line **69. ____________** (influence) greatly.",
+          "en": "Especially college students from more than 10 universities along the line [[69|are influenced]] greatly.",
           "zh": "尤其是沿线10多所大学的大学生，受到很大的影响。",
           "words": [
             {
@@ -4942,7 +4952,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They can travel or take part in activities between schools and downtown **70. ____________** (easy).",
+          "en": "They can travel or take part in activities between schools and downtown [[70|easily]].",
           "zh": "他们可以轻松地在学校和市中心之间往来，或者参加活动。",
           "words": [
             {
@@ -4986,7 +4996,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It **71. ____________** (connect) Zhangqiu's famous scenic spots, such as Mingshui Ancient City and Longshan Cultural Site, with Jinan's urban area.",
+          "en": "It [[71|connects]] Zhangqiu's famous scenic spots, such as Mingshui Ancient City and Longshan Cultural Site, with Jinan's urban area.",
           "zh": "它把章丘著名的景点，例如明水古城和龙山文化遗址，和济南市区连接起来。",
           "words": [
             {
@@ -5013,7 +5023,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Now people can take a 40-minute metro ride **72. ____________** (enjoy) ancient culture and natural beauty on weekends.",
+          "en": "Now people can take a 40-minute metro ride [[72|to enjoy]] ancient culture and natural beauty on weekends.",
           "zh": "现在，人们周末可以乘坐40分钟的地铁，去欣赏古代文化和自然美景。",
           "words": [
             {
@@ -5040,7 +5050,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At **73. ____________** same time, it also promotes economic development.",
+          "en": "At [[73|the]] same time, it also promotes economic development.",
           "zh": "同时，它也促进经济发展。",
           "words": [
             {
@@ -5074,7 +5084,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It shortens not only the physical distance **74. ____________** also the \"psychological distance\" between the two places.",
+          "en": "It shortens not only the physical distance [[74|but]] also the \"psychological distance\" between the two places.",
           "zh": "它不仅缩短了两地之间的实际距离，也缩短了两地之间的“心理距离”。",
           "words": [
             {
@@ -5101,7 +5111,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As a student, I'm **75. ____________** (excite) to take this metro to explore more about Jinan and Zhangqiu.",
+          "en": "As a student, I'm [[75|excited]] to take this metro to explore more about Jinan and Zhangqiu.",
           "zh": "作为一名学生，我很兴奋能乘坐这条地铁，去探索更多关于济南和章丘的事。",
           "words": [
             {
@@ -5145,7 +5155,70 @@ window.JINAN_PAPERS.push({
               "take notes 记笔记",
               "by doing sth. 通过做某事"
             ]
-          }
+          },
+          "sit": {
+            "en": "I learn history by taking notes.",
+            "zh": "我通过记笔记学习历史。",
+            "see": "图里有一个本子，封面上写着“笔记本”，旁边有两支笔和一块橡皮。",
+            "ask": "A 问 How do you learn history?（你怎样学习历史？）How（怎样）问的是方法。看图里的笔记本，方法是记笔记。\n说“通过做某事”，用 by + 动词的 -ing 形式。\nA 用的是 do you learn，说的是平时的做法，B 也用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 用 I（我）来回答。"
+              ],
+              [
+                "learn",
+                "学习",
+                "learn 是“学习”。主语是 I，动词用原形。"
+              ],
+              [
+                "history",
+                "历史",
+                "history 是“历史”。这里是一门学科的名字，前面不加 the，也不加 a。"
+              ],
+              [
+                "by",
+                "通过",
+                "by 是“通过、靠”，用来说方法，后面的动词要加 ing。"
+              ],
+              [
+                "taking notes",
+                "记笔记",
+                "take notes 是固定搭配，意思是“记笔记”，note 要加 s。前面有 by，所以 take 去掉 e 加 ing，写成 taking。"
+              ]
+            ],
+            "also": [
+              [
+                "I study history by taking notes.",
+                "study 也是“学习”"
+              ],
+              [
+                "I learn it by taking notes.",
+                "用 it（它）代替 A 句里的 history（历史）"
+              ]
+            ],
+            "e": "不要写成 I learn history by take notes。by 后面的动词要加 ing，写成 taking。也不要漏掉 notes 的 s。",
+            "k": "说做事的方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "take notes",
+                "phr.",
+                "记笔记"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过；靠"
+              ],
+              [
+                "history",
+                "n.",
+                "历史"
+              ]
+            ]
+          },
+          "stemZh": "A：你怎样学习历史？\nB：______"
         },
         {
           "id": "77",
@@ -5161,7 +5234,12 @@ window.JINAN_PAPERS.push({
             "Can you tell me when the library opens?",
             "Excuse me, could you tell me when the library opens?",
             "Do you know when the library opens in the morning?",
-            "Do you know when the library opens?"
+            "Do you know when the library opens?",
+            "Could you tell me what time the library opens in the morning?",
+            "Could you please tell me what time the library opens in the morning?",
+            "Could you tell me what time the library opens?",
+            "Could you please tell me what time the library opens?",
+            "Can you tell me what time the library opens?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 宾语从句礼貌询问（Could you tell me when...?）",
@@ -5173,7 +5251,70 @@ window.JINAN_PAPERS.push({
               "library n. 图书馆",
               "open v. 开放；开门"
             ]
-          }
+          },
+          "sit": {
+            "en": "Could you tell me when the library opens in the morning?",
+            "zh": "你能告诉我图书馆早上几点开门吗？",
+            "see": "图里是一座楼，门上方的牌子写着“图书馆”。",
+            "ask": "B 先说 Sure（当然可以），说明 A 是在客气地请 B 帮忙：Could you tell me …?（你能告诉我……吗？）\nB 又说 it opens at 9 o'clock in the morning（它早上 9 点开门），说明 A 问的是开门的时间。看图可以知道，it（它）指图书馆。",
+            "parts": [
+              [
+                "Could you tell me",
+                "你能告诉我",
+                "Could you …? 是客气地问“你能……吗”，后面接动词原形 tell（告诉）。tell me 是“告诉我”。"
+              ],
+              [
+                "when",
+                "几点",
+                "when 是“什么时候”，这里问的就是几点。放在 tell me 后面，说明想知道的是时间。"
+              ],
+              [
+                "the library",
+                "图书馆",
+                "library 是“图书馆”。when 后面先说 the library，再说 opens，和平常说一句话的顺序一样。"
+              ],
+              [
+                "opens",
+                "开门",
+                "open 是“开门”。图书馆只有一个，说的是每天都这样，所以动词后面加 s，写成 opens。"
+              ],
+              [
+                "in the morning",
+                "早上",
+                "in the morning 是固定搭配，意思是“在早上”，前面用 in，中间有 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please tell me when the library opens?",
+                "加上 please（请），更客气；不写 in the morning 也可以"
+              ],
+              [
+                "Do you know when the library opens in the morning?",
+                "Do you know 是“你知道……吗”"
+              ]
+            ],
+            "e": "不要写成 Could you tell me when does the library open。前面已经用 Could you 提问了，when 后面不再用 does，直接写 the library opens。也不要漏掉 opens 的 s，图书馆只有一个，动词要加 s。",
+            "k": "客气地问时间：Could you tell me when + 主语 + 动词 …?",
+            "w": [
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "open",
+                "v.",
+                "开门；营业"
+              ],
+              [
+                "in the morning",
+                "phr.",
+                "在早上；在上午"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：当然可以，它早上 9 点开门。"
         },
         {
           "id": "78",
@@ -5198,7 +5339,65 @@ window.JINAN_PAPERS.push({
               "take a photo 拍照",
               "photographer n. 摄影师"
             ]
-          }
+          },
+          "sit": {
+            "en": "Who was this photo taken by?",
+            "zh": "这张照片是谁拍的？",
+            "see": "图里是一张照片，照片上是一家人的合影。",
+            "ask": "B 回答 By a famous photographer（由一位著名的摄影师），说的是一个人，所以 A 问的是“谁”，用 Who 开头。\nB 用了 By（由、被），说明 A 问的是照片“被谁拍的”，用 be + 过去分词 + by。\n照片已经拍好了，是过去的事，所以 be 用 was。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "who 是“谁”，问人，放在最前面。"
+              ],
+              [
+                "was",
+                "是",
+                "照片只有一张，拍照是过去的事，所以用 was。was 和后面的 taken 合起来表示“被拍”。问句里 was 放到 this photo 前面。"
+              ],
+              [
+                "this photo",
+                "这张照片",
+                "photo 是“照片”，this 是“这张”。"
+              ],
+              [
+                "taken by",
+                "拍的",
+                "take a photo 是“拍照”。take 的过去分词是 taken，要单独记。by 是“由、被”，后面本来要接拍照的人，这个人已经用 Who 放到最前面了，by 留在最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Who was this picture taken by?",
+                "picture 也可以指“照片”"
+              ],
+              [
+                "By whom was this photo taken?",
+                "把 by 放到最前面，这时 who 要改成 whom"
+              ]
+            ],
+            "e": "不要漏掉最后的 by 写成 Who was this photo taken。也不要写成 Who took this photo（谁拍了这张照片），这样问，回答应该是 A famous photographer（一位著名的摄影师），前面没有 By，和 B 的话对不上。",
+            "k": "问东西是被谁做的：Who was + 东西 + 过去分词 + by?",
+            "w": [
+              [
+                "take a photo",
+                "phr.",
+                "拍照"
+              ],
+              [
+                "by",
+                "prep.",
+                "由；被"
+              ],
+              [
+                "photographer",
+                "n.",
+                "摄影师"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：由一位著名的摄影师。"
         },
         {
           "id": "79",
@@ -5209,7 +5408,8 @@ window.JINAN_PAPERS.push({
             "Which cup is yours?",
             "Which one is your cup?",
             "Which of the two cups is yours?",
-            "Which mug is yours?"
+            "Which mug is yours?",
+            "Which is your cup?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 特殊疑问句（Which cup is yours?）",
@@ -5221,7 +5421,65 @@ window.JINAN_PAPERS.push({
               "which pron./adj. 哪一个",
               "yours pron. 你的（名词性物主代词）"
             ]
-          }
+          },
+          "sit": {
+            "en": "Which cup is yours?",
+            "zh": "哪个杯子是你的？",
+            "see": "图里有两个杯子，左边的大，右边的小。",
+            "ask": "B 回答 The bigger one is mine（大一点的那个是我的）。这是从两个里面指出一个，所以 A 问的是“哪个”，用 Which 开头。\n看图可以知道，one（那个）指杯子。\nB 说 mine（我的），所以 A 问的是 yours（你的）。",
+            "parts": [
+              [
+                "Which",
+                "哪个",
+                "which 是“哪一个”。东西就在眼前，要从里面选一个，用 which。"
+              ],
+              [
+                "cup",
+                "杯子",
+                "cup 是“杯子”，紧跟在 which 后面。问的是其中一个，不加 s。"
+              ],
+              [
+                "is",
+                "是",
+                "问的是一个杯子，用 is。"
+              ],
+              [
+                "yours",
+                "你的",
+                "yours 是“你的（东西）”，在这里就是 your cup（你的杯子）。后面没有别的词了，所以用 yours，不用 your。"
+              ]
+            ],
+            "also": [
+              [
+                "Which one is your cup?",
+                "your 后面有 cup，所以用 your"
+              ],
+              [
+                "Which of the two cups is yours?",
+                "which of the two cups 是“这两个杯子中的哪一个”"
+              ]
+            ],
+            "e": "不要写成 Which cup is your。your（你的）后面一定要跟着东西，后面没有词时要用 yours。也不要用 Whose 开头，Whose 问的是“谁的”，B 回答的是“大一点的那个”，对不上。",
+            "k": "从几个里面问哪一个：Which + 东西 + is yours?",
+            "w": [
+              [
+                "which",
+                "pron.",
+                "哪一个"
+              ],
+              [
+                "yours",
+                "pron.",
+                "你的（东西）"
+              ],
+              [
+                "mine",
+                "pron.",
+                "我的（东西）"
+              ]
+            ]
+          },
+          "stemZh": "A：______\nB：大一点的那个是我的。"
         },
         {
           "id": "80",
@@ -5236,7 +5494,10 @@ window.JINAN_PAPERS.push({
             "You should knock at the door before entering the room.",
             "You should knock on the door first.",
             "You are supposed to knock on the door first.",
-            "You should knock on the door before entering."
+            "You should knock on the door before entering.",
+            "You should knock on the door before you enter the room.",
+            "You are supposed to knock on the door before you enter the room.",
+            "We should knock on the door before we enter the room."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 礼仪建议（should / be supposed to + knock on the door）",
@@ -5248,7 +5509,70 @@ window.JINAN_PAPERS.push({
               "knock on/at the door 敲门",
               "be supposed to do sth. 应该做某事"
             ]
-          }
+          },
+          "sit": {
+            "en": "You should knock on the door before entering the room.",
+            "zh": "你进入房间之前应该敲门。",
+            "see": "图里一个男孩站在关着的门前，正抬手敲门。",
+            "ask": "A 问 Is it polite to enter the room directly in China?（在中国，直接进入房间礼貌吗？）B 回答 No（不礼貌），所以空格要说应该怎么做。\n看图，男孩在敲门，说明进房间之前应该敲门。\n“应该”用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "这是在告诉对方该怎么做，主语用 You。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”。不管主语是谁，should 都不变，后面接动词原形。"
+              ],
+              [
+                "knock on the door",
+                "敲门",
+                "knock on the door 是固定搭配，意思是“敲门”，knock 后面要有 on。前面有 should，用原形 knock。knock 开头的 k 不发音，写的时候不能丢。"
+              ],
+              [
+                "before",
+                "之前",
+                "before 是“在……之前”，后面说进房间这件事。"
+              ],
+              [
+                "entering the room",
+                "进入房间",
+                "enter 是“进入”。before 后面直接接动词时要加 ing，所以写成 entering。enter 后面直接接地方，不加 into。"
+              ]
+            ],
+            "also": [
+              [
+                "You are supposed to knock on the door before entering the room.",
+                "be supposed to 也是“应该”，后面接动词原形"
+              ],
+              [
+                "You should knock on the door first.",
+                "first 是“先”，说“你应该先敲门”"
+              ]
+            ],
+            "e": "不要写成 before enter the room。before 后面直接接动词时，动词要加 ing，写成 entering。也不要漏掉 on 写成 knock the door。",
+            "k": "做某事之前应该先做什么：You should + 动词原形 + before + 动词 -ing",
+            "w": [
+              [
+                "knock on the door",
+                "phr.",
+                "敲门"
+              ],
+              [
+                "enter",
+                "v.",
+                "进入"
+              ],
+              [
+                "polite",
+                "adj.",
+                "有礼貌的"
+              ]
+            ]
+          },
+          "stemZh": "A：在中国，直接进入房间礼貌吗？\nB：不礼貌。______"
         }
       ]
     },

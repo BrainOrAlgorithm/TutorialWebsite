@@ -1707,7 +1707,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-1-g2",
       "title": "II. 阅读理解 · C篇",
       "type": "mcq",
-      "subtitle": "共5小题，每小题2分，满分10分",
+      "subtitle": "共5小题，每小题2分，满分10分。编者注：本篇改编自 2023 年四川眉山中考题，本站收录的文本在第 1 段和第 2 段之间缺了一段（写的是屏保照片里小时候的作者），第 32 题的依据就在那一段里：It was how I spent a lot of my winter afternoons as a girl, hugging Coco and reading an old book.（小时候，我的许多个冬日下午就是这样度过的：抱着 Coco，读一本旧书。）",
       "passage": "C\nRecently, I've found many old photos of Mum, Dad, David, me and my first dog Coco. They meant a lot to me. I wondered how to keep them forever. Luckily, my son used a new app to restore (恢复) and improve some of the old photos. Looking at them brought back so many loving and happy memories. I even used one as my computer screen saver.\nIt is surprising that, 60 years later, that girl still lives inside of me. I still love comfortable chairs, warm stoves, Snoopy shirts, hugging dogs and reading books on cold winter days. But when I look in the mirror now, all I see is a thin face, grey hair and lots of wrinkles (皱纹). The only thing that hasn't completely changed is the eyes. They are hiding behind glasses now and full of wisdom (智慧) given by ages. But they still have that same joyful shining light.\nIt can be a little bit strange at times to look at the little girl on the computer screen and the 66-year-old woman in the mirror. They look so different. However, they are both me. We can't stop getting older, but we can remain both joyful and young at heart forever.",
       "translation": [
         {
@@ -1791,7 +1791,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Looking at them brought back so many loving and happy memories.",
-          "zh": "看着这些照片，许多充满爱意的快乐回忆涌上了心头。",
+          "zh": "看着这些照片，那么多充满爱意的快乐回忆涌上了心头。",
           "words": [
             {
               "w": "bring back",
@@ -1869,7 +1869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But when I look in the mirror now, all I see is a thin face, grey hair and lots of wrinkles (皱纹).",
-          "zh": "但如今当我照镜子时，看到的只有一张消瘦的脸、一头灰白的头发和满脸的皱纹。",
+          "zh": "但如今当我照镜子时，看到的只有一张消瘦的脸、一头灰白的头发和许多皱纹。",
           "words": [
             {
               "w": "mirror",
@@ -1935,7 +1935,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But they still have that same joyful shining light.",
-          "zh": "但它们依然闪烁着那份同样快乐的光芒。",
+          "zh": "但它们依然闪烁着和从前一样的快乐光芒。",
           "words": [
             {
               "w": "joyful",
@@ -1952,7 +1952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It can be a little bit strange at times to look at the little girl on the computer screen and the 66-year-old woman in the mirror.",
-          "zh": "有时候，看着电脑屏幕上的小女孩和镜子里那位 66 岁的老妇人，会觉得有点儿奇怪。",
+          "zh": "有时候，看着电脑屏幕上的小女孩和镜子里那位 66 岁的女士，会觉得有点儿奇怪。",
           "words": [
             {
               "w": "a little bit",
@@ -2185,7 +2185,7 @@ window.JINAN_PAPERS.push({
             "A": "老照片，年轻心",
             "B": "可爱的狗，快乐的时光",
             "C": "灰白的头发，温暖的火炉",
-            "D": "漂亮的衬衫，好看的书"
+            "D": "漂亮的衬衫，好书"
           }
         },
         {
@@ -2473,7 +2473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Luckily, Chinese engineers created a smart oven to fix these problems.",
-          "zh": "幸运的是，中国工程师们研制出一款智能烤箱，解决了这些问题。",
+          "zh": "幸运的是，中国工程师们研制出一款智能烤箱，用来解决这些问题。",
           "words": [
             {
               "w": "engineer",
@@ -2517,7 +2517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A closed system is added to it to catch smoke and oil.",
-          "zh": "烤箱上还加装了一个封闭系统，用来收集油烟。",
+          "zh": "烤箱上还加装了一个封闭系统，用来收集烟和油。",
           "words": [
             {
               "w": "closed",
@@ -3600,7 +3600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Alex: Yes, it is. It's about 37°C. And it's always bright and sunny all day.",
-          "zh": "Alex：是的，很热。大约 37℃，而且整天都阳光明媚。",
+          "zh": "Alex：是的，很热。大约 37℃，而且总是整天阳光明媚。",
           "words": [
             {
               "w": "bright",
@@ -4158,7 +4158,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She always touched the screen too hard and often turned on special filters (特效滤镜) that made her face look round and funny.",
-          "zh": "她总是用力过猛地点屏幕，还经常打开特效滤镜，把自己的脸变得又圆又滑稽。",
+          "zh": "她总是用力过猛地点屏幕，还经常打开特效滤镜，让自己的脸看起来又圆又滑稽。",
           "words": [
             {
               "w": "touch",
@@ -5072,7 +5072,7 @@ window.JINAN_PAPERS.push({
               "skill n. 技巧；技能"
             ]
           },
-          "stemZh": "第 63 空：我渐渐明白，一部完美的作品从来不只取决于技巧，而是取决于我们内心深处真挚的______。",
+          "stemZh": "第 63 空：我渐渐明白，一部完美的作品从来不只取决于技巧，更取决于我们内心深处真挚的______。",
           "optionsZh": {
             "A": "计划",
             "B": "希望",
@@ -5291,7 +5291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We [[69|have decided]] to each sell five things that we no longer use.",
-          "zh": "我们决定每人卖掉五件不再使用的东西。",
+          "zh": "我们已经决定每人卖掉五件不再使用的东西。",
           "words": [
             {
               "w": "decide to do",
@@ -5379,7 +5379,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And he did not want to lose his toy monkey, either.",
-          "zh": "他也不想失去他的玩具猴子。",
+          "zh": "而且他也不想失去他的玩具猴子。",
           "words": [
             {
               "w": "lose",
@@ -5485,7 +5485,8 @@ window.JINAN_PAPERS.push({
               "get + 比较级 变得更……",
               "seem to do 似乎……"
             ]
-          }
+          },
+          "stemZh": "第 66 空：随着孩子们越长越大，我们的房子似乎变得______ (small) 了。"
         },
         {
           "id": "67",
@@ -5505,7 +5506,8 @@ window.JINAN_PAPERS.push({
               "children's home 儿童福利院",
               "money n. 钱（不可数）"
             ]
-          }
+          },
+          "stemZh": "第 67 空：所以我们想在庭院旧物售卖中卖掉一些东西，然后把______钱捐给一家儿童福利院。"
         },
         {
           "id": "68",
@@ -5525,7 +5527,8 @@ window.JINAN_PAPERS.push({
               "a lot of 许多",
               "bedroom n. 卧室"
             ]
-          }
+          },
+          "stemZh": "第 68 空：我们已经从各自的卧室里清理出了很多______ (thing)。"
         },
         {
           "id": "69",
@@ -5546,7 +5549,8 @@ window.JINAN_PAPERS.push({
               "decide to do 决定做某事",
               "no longer 不再"
             ]
-          }
+          },
+          "stemZh": "第 69 空：我们______ (decide) 每人卖掉五件不再使用的东西。"
         },
         {
           "id": "70",
@@ -5565,7 +5569,8 @@ window.JINAN_PAPERS.push({
               "for a long time 很长时间",
               "toy n. 玩具"
             ]
-          }
+          },
+          "stemZh": "第 70 空：虽然他已经______很长时间没玩他的旧玩具了，但他还是想留着它们。"
         },
         {
           "id": "71",
@@ -5585,7 +5590,8 @@ window.JINAN_PAPERS.push({
               "own v. 拥有",
               "railway n. 铁路"
             ]
-          }
+          },
+          "stemZh": "第 71 空：比如，他从______ (four) 生日起就有了一套火车和铁轨玩具，直到七岁左右，他几乎每周都玩。"
         },
         {
           "id": "72",
@@ -5604,7 +5610,8 @@ window.JINAN_PAPERS.push({
               "sleep – slept – slept 睡觉",
               "next to 紧挨着"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他小时候每天晚上都挨着那只猴子______ (sleep)。"
         },
         {
           "id": "73",
@@ -5625,7 +5632,8 @@ window.JINAN_PAPERS.push({
               "part with 与……分开；舍弃",
               "understanding adj. 通情达理的"
             ]
-          }
+          },
+          "stemZh": "第 73 空：我女儿要更通情达理一些，______和某些玩具分开她也感到难过。"
         },
         {
           "id": "74",
@@ -5645,7 +5653,8 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "to be honest 说实话"
             ]
-          }
+          },
+          "stemZh": "第 74 空：至于我，我不想______ (give) 我的足球衫，但说实话，我已经有一段时间没踢球了。"
         },
         {
           "id": "75",
@@ -5665,7 +5674,8 @@ window.JINAN_PAPERS.push({
               "get older 变老",
               "grow up 长大"
             ]
-          }
+          },
+          "stemZh": "第 75 空：我也______ (get) 老。"
         }
       ],
       "handout": {
@@ -6413,7 +6423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Dear Tom,",
-          "zh": "亲爱的汤姆：",
+          "zh": "亲爱的 Tom：",
           "words": []
         },
         {

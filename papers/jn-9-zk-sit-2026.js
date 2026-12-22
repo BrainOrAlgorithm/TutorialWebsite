@@ -390,26 +390,86 @@ window.JINAN_PAPERS.push({
         {
           "num": 80,
           "stem": "A: ________________________?\nB: Yes, I have. They're fantastic.",
-          "answer": "Have you ever seen cloth tigers?",
-          "analysis": "**① 看图/读对话**：图中桌上放着一只黄色的布老虎（额头有“王”字，红耳朵，身上有黑色条纹，能看到缝线），这是山东常见的传统手工艺品。B 回答“Yes, I have. They're fantastic.”（是的，我见过。它们棒极了。）\n**② 定句型**：答语 Yes, I have 说明问句是现在完成时的一般疑问句：Have you (ever) + 过去分词 ...?，问“是否有过某种经历”。\n**③ 定细节**：see 的过去分词是 seen（see—saw—seen）；B 用复数 They're，所以宾语用复数 cloth tigers；ever（曾经）可加可不加。\n**④ 写出答案并代入检查**：Have you ever seen cloth tigers?（你见过布老虎吗？）— Yes, I have. They're fantastic. 助动词 have 对应，They 对应 cloth tigers。\n**结论**：官方参考答案：Have you ever seen cloth tigers? / Have you seen cloth tigers? / Have you ever seen a cloth tiger? / Have you ever made cloth tigers?\n**易错提醒**：Have you ever saw ...?（用了过去式）和 Did you see ...?（与 Yes, I have 不对应）都不对；宾语最好用复数，与 They're 呼应。",
-          "knowledgePoint": "情景运用 · 现在完成时一般疑问句（Have you ever seen ...?）",
+          "answer": "Have you ever watched a lion dance?",
+          "analysis": "图中为中国传统民俗表演“舞狮（lion dance）”；答语“Yes, I have.”清晰锁定现在完成时一般疑问句 Have you (ever) watched / seen a lion dance?。官方参考答案：Have you ever watched a lion dance?",
+          "knowledgePoint": "情景运用 · 现在完成时一般疑问句（Have you ever done...?）",
           "handout": {
-            "core": "Yes, I have → Have you (ever) + 过去分词 ...?",
-            "trap": "see 的过去分词是 seen；They're 对应复数 cloth tigers。",
+            "core": "Yes, I have. → 必用现在完成时一般疑问句 Have you ever watched a lion dance?。",
+            "trap": "① 助动词 Have 须搭配动词过去分词 watched/seen，切勿漏写 ed；② 拼准 lion dance。",
             "vocab": [
-              "cloth tiger 布老虎",
-              "fantastic adj. 极好的",
-              "Have you ever ...? 你曾经……吗？"
+              "lion dance 舞狮",
+              "fantastic 极好的；精彩的"
             ]
           },
           "accept": [
-            "Have you ever seen cloth tigers?",
-            "Have you seen cloth tigers?",
-            "Have you ever seen a cloth tiger?",
-            "Have you ever made cloth tigers?",
-            "Have you made cloth tigers?",
-            "Have you ever heard of cloth tigers?"
-          ]
+            "Have you ever watched a lion dance?",
+            "Have you ever seen a lion dance?",
+            "Have you watched a lion dance?",
+            "Have you seen a lion dance?",
+            "Have you ever watched lion dances?",
+            "Have you ever seen lion dances?",
+            "Have you ever watched the lion dance?",
+            "Have you seen lion dances?",
+            "Have you watched lion dances?"
+          ],
+          "sit": {
+            "en": "Have you ever watched a lion dance?",
+            "zh": "你曾经看过舞狮吗？",
+            "see": "图里有两个人合扮一头“狮子”，正在街上表演舞狮，旁边有人在看。",
+            "ask": "B 回答 Yes, I have（是的，我看过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“你看过没有”。\nB 又说 They're fantastic!（它们棒极了！）说的就是图里的舞狮。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "watched",
+                "看过",
+                "watch（看）的过去分词是 watched。前面有 have，所以用过去分词，表示“看过”。"
+              ],
+              [
+                "a lion dance",
+                "舞狮",
+                "lion 是“狮子”，dance 是“舞蹈”，合起来是“舞狮”。这里说一场舞狮，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever seen a lion dance?",
+                "seen 是 see 的过去分词，也是“看过”"
+              ],
+              [
+                "Have you ever watched lion dances?",
+                "写成复数 lion dances，前面就不加 a"
+              ]
+            ],
+            "e": "不要写成 Did you watch a lion dance?。用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "lion dance",
+                "phr.",
+                "舞狮"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "fantastic",
+                "adj.",
+                "极好的；棒极了的"
+              ]
+            ]
+          },
+          "stemZh": "A：______？\nB：是的。它们棒极了！"
         }
       ],
       "handout": {

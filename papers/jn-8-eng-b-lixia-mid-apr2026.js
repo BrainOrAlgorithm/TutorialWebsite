@@ -1466,7 +1466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The sky was blue.",
-          "zh": "天空湛蓝。",
+          "zh": "天空是蓝色的。",
           "words": []
         },
         {
@@ -1536,7 +1536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He started running.",
-          "zh": "他拔腿就跑。",
+          "zh": "他开始跑起来。",
           "words": [
             {
               "w": "start doing sth",
@@ -1554,7 +1554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Rain began to fall—first slow drops, then a flood.",
-          "zh": "雨开始落下来——起初是稀稀落落的雨点，接着就成了倾盆大雨。",
+          "zh": "雨开始落下来——起初是慢慢滴落的雨点，接着就成了倾盆大雨。",
           "words": [
             {
               "w": "drop",
@@ -1571,7 +1571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Lightning quickly split the sky.",
-          "zh": "闪电猛地划破了天空。",
+          "zh": "闪电迅速划破了天空。",
           "words": [
             {
               "w": "lightning",
@@ -1651,7 +1651,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Pip's own fear was still there, but now there was something else too—a need to help.",
-          "zh": "Pip 自己的恐惧仍然在，但此刻他心里还多了一样东西——想要去帮忙的念头。",
+          "zh": "Pip 自己的恐惧仍然在，但此刻他心里还多了一样东西——他觉得自己需要去帮忙。",
           "words": [
             {
               "w": "own",
@@ -1839,7 +1839,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "His mother was waiting.",
-          "zh": "Pip 的妈妈一直在等他。",
+          "zh": "Pip 的妈妈正在等他。",
           "words": [
             {
               "w": "wait",
@@ -1869,7 +1869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And he was.",
-          "zh": "他确实没事。",
+          "zh": "他也确实没事。",
           "words": []
         },
         {
@@ -2372,7 +2372,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If there's too much noise around, it can be hard for spiders to notice the tiny insects they want to catch.",
-          "zh": "如果周围的噪音太多，蜘蛛就很难察觉到它们想捕捉的小昆虫。",
+          "zh": "如果周围的噪音太多，蜘蛛可能就很难察觉到它们想捕捉的微小昆虫。",
           "words": [
             {
               "w": "it be hard for sb to do sth",
@@ -2394,7 +2394,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But nature is full of surprises!",
-          "zh": "但大自然总是充满惊喜！",
+          "zh": "但大自然充满惊喜！",
           "words": [
             {
               "w": "be full of",
@@ -2487,7 +2487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Spiders just improved their webs instead!",
-          "zh": "而蜘蛛则是改进了自己的网！",
+          "zh": "只不过蜘蛛是改进了自己的网！",
           "words": [
             {
               "w": "improve",
@@ -3171,7 +3171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The young dancers grow together, with older students helping younger ones practice and improve.",
-          "zh": "年轻的舞者们共同成长，高年级的学生帮助低年级的学生练习、进步。",
+          "zh": "年轻的舞者们共同成长，年龄大一些的学生帮助更年轻的学生练习、进步。",
           "words": [
             {
               "w": "grow",
@@ -3291,7 +3291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Old sayings say rain on this day means a lucky year.",
-          "zh": "老话说，这一天下雨预示着一个好年景。",
+          "zh": "老话说，这一天下雨预示着吉利的一年。",
           "words": [
             {
               "w": "saying",
@@ -3379,7 +3379,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"<u>Joyful rain brings spring, and good things will happen.</u>\"",
-          "zh": "“喜雨带来春天，好事即将发生。”",
+          "zh": "“喜雨带来春天，好事将会发生。”",
           "words": [
             {
               "w": "happen",
@@ -4346,7 +4346,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Lisa: Yes. Everyone got the invitation card but I didn't! I don't know why.",
-          "zh": "Lisa：是的。每个人都收到了邀请卡，就我没有！我不知道为什么。",
+          "zh": "Lisa：是的。每个人都收到了邀请卡，可我没有！我不知道为什么。",
           "words": [
             {
               "w": "invitation card",
@@ -4370,7 +4370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Lisa: So, I was angry and said something hurtful to her. [[48|I feel awful now.]]",
-          "zh": "Lisa：所以我很生气，对她说了些伤人的话。我现在心里很难受。",
+          "zh": "Lisa：所以我很生气，对她说了些伤人的话。我现在感觉很糟糕。",
           "words": [
             {
               "w": "angry",
@@ -4465,7 +4465,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "Judy: No problem. I hope you can clear the air soon.",
-          "zh": "Judy：不客气。希望你们能早日消除误会、和好如初。",
+          "zh": "Judy：不客气。希望你们能早日消除误会。",
           "words": [
             {
               "w": "No problem.",
@@ -4812,7 +4812,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I could only mumble(嘟囔) my name in a low voice, then rushed to my seat, with my face turning red from nervousness.",
-          "zh": "我只能低声嘟囔出自己的名字，然后冲回座位，脸因为紧张而涨得通红。",
+          "zh": "我只能低声嘟囔出自己的名字，然后冲到座位上，脸因为紧张而涨红了。",
           "words": [
             {
               "w": "mumble",
@@ -4850,7 +4850,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At lunch time, I filled my water bottle by [[53|myself]], walking slowly past groups of laughing and talking students.",
-          "zh": "午饭时间，我独自去接水，慢慢地从一群群说说笑笑的同学身边走过。",
+          "zh": "午饭时间，我独自去给水瓶接水，慢慢地从一群群说说笑笑的同学身边走过。",
           "words": [
             {
               "w": "fill",
@@ -5197,7 +5197,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At that moment, I truly felt [[64|part]] of the class.",
-          "zh": "那一刻，我真正感觉到自己成了这个班级的一员。",
+          "zh": "那一刻，我真正感觉到自己是这个班级的一员。",
           "words": [
             {
               "w": "at that moment",
@@ -5241,7 +5241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Kindness and courage helped me find my [[65|place]] in this warm new school.",
-          "zh": "善良和勇气帮助我在这所温暖的新学校里找到了属于自己的位置。",
+          "zh": "善良和勇气帮助我在这所温暖的新学校里找到了自己的位置。",
           "words": [
             {
               "w": "kindness",
@@ -5933,7 +5933,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Kelly Turner [[66|threw]] her backpack onto the sofa.",
-          "zh": "Kelly Turner 把书包往沙发上一扔。",
+          "zh": "Kelly Turner 把背包往沙发上一扔。",
           "words": [
             {
               "w": "throw",
@@ -6130,7 +6130,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"I was exactly like you at your age. My mom didn't push me—she just sat there every day [[70|until]] I was ready. I'll sit with you too. Take all the time you need.\"",
-          "zh": "“我在你这个年纪时和你一模一样。我妈妈没有逼我——她只是每天坐在那儿陪着我，直到我准备好为止。我也会陪你坐着。你需要多长时间都行，慢慢来。”",
+          "zh": "“我在你这个年纪时和你一模一样。我妈妈没有逼我——她只是每天坐在那儿，直到我准备好。我也会陪你坐着。你需要多长时间都行，慢慢来。”",
           "words": [
             {
               "w": "exactly",
@@ -6278,7 +6278,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "\"Pushing me [[74|to face]] my fear was the best thing you could do.",
-          "zh": "“逼我去面对恐惧，是你能为我做的最好的事。",
+          "zh": "“逼我去面对恐惧，是你能做的最好的事。",
           "words": [
             {
               "w": "push sb to do sth",
@@ -6312,7 +6312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "From now on, whenever I'm scared of something, I [[75|will remember]] your advice.\"",
-          "zh": "从现在起，每当我害怕什么的时候，我都会记住你的建议。”",
+          "zh": "从现在起，每当我害怕什么的时候，我都会想起你的建议。”",
           "words": [
             {
               "w": "from now on",
@@ -6372,7 +6372,8 @@ window.JINAN_PAPERS.push({
               "throw v. 扔（threw, thrown）",
               "backpack n. 双肩背包"
             ]
-          }
+          },
+          "stemZh": "第 66 空：Kelly Turner 把背包往沙发上一______ (throw)。"
         },
         {
           "id": "67",
@@ -6391,7 +6392,8 @@ window.JINAN_PAPERS.push({
               "uncomfortable adj. 不舒服的",
               "under water 在水下"
             ]
-          }
+          },
+          "stemZh": "第 67 空：“你知道我在泳池里有多______ (comfortable)！”"
         },
         {
           "id": "68",
@@ -6409,7 +6411,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "for a long time 很长时间"
             ]
-          }
+          },
+          "stemZh": "第 68 空：Kelly 想了______很久。（填介词）"
         },
         {
           "id": "69",
@@ -6428,7 +6431,8 @@ window.JINAN_PAPERS.push({
               "next to 在……旁边",
               "coach n. 教练"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他在______ (she) 旁边坐了下来。"
         },
         {
           "id": "70",
@@ -6450,7 +6454,8 @@ window.JINAN_PAPERS.push({
               "push v. 逼迫",
               "be ready 准备好"
             ]
-          }
+          },
+          "stemZh": "第 70 空：我妈妈没有逼我——她只是每天坐在那儿，______我准备好。（填连词）"
         },
         {
           "id": "71",
@@ -6470,7 +6475,8 @@ window.JINAN_PAPERS.push({
               "day by day 一天天地",
               "enjoy v. 喜欢"
             ]
-          }
+          },
+          "stemZh": "第 71 空：______ (slow)，Kelly 开始喜欢上了水。"
         },
         {
           "id": "72",
@@ -6489,7 +6495,8 @@ window.JINAN_PAPERS.push({
               "month n. 月",
               "pass v. （时间）过去"
             ]
-          }
+          },
+          "stemZh": "第 72 空：四个______ (month) 过去了。"
         },
         {
           "id": "73",
@@ -6508,7 +6515,8 @@ window.JINAN_PAPERS.push({
               "believe v. 相信",
               "couldn't believe one's eyes 不敢相信自己的眼睛"
             ]
-          }
+          },
+          "stemZh": "第 73 空：她简直不敢______ (believe) 自己的眼睛。"
         },
         {
           "id": "74",
@@ -6528,7 +6536,8 @@ window.JINAN_PAPERS.push({
               "face v. 面对",
               "fear n. 恐惧"
             ]
-          }
+          },
+          "stemZh": "第 74 空：“逼我______ (face) 恐惧，是你能做的最好的事。”"
         },
         {
           "id": "75",
@@ -6548,7 +6557,8 @@ window.JINAN_PAPERS.push({
               "whenever conj. 每当",
               "advice n. 建议"
             ]
-          }
+          },
+          "stemZh": "第 75 空：从现在起，每当我害怕什么的时候，我都______ (remember) 你的建议。"
         }
       ],
       "handout": {
@@ -6628,7 +6638,8 @@ window.JINAN_PAPERS.push({
               "practice / practise v. 练习",
               "free time 空闲时间"
             ]
-          }
+          },
+          "stemZh": "A：嗨，Sam，你空闲时间通常做什么？\nB：______。"
         },
         {
           "id": "77",
@@ -6660,7 +6671,8 @@ window.JINAN_PAPERS.push({
               "lie down 躺下",
               "feel sick 感觉不舒服"
             ]
-          }
+          },
+          "stemZh": "A：妈妈，我觉得不舒服。我该怎么办？\nB：______。"
         },
         {
           "id": "78",
@@ -6692,7 +6704,8 @@ window.JINAN_PAPERS.push({
               "How high ...? ……有多高？",
               "height n. 高度"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：它高 8848.86 米，是世界上最高的山。"
         },
         {
           "id": "79",
@@ -6718,7 +6731,8 @@ window.JINAN_PAPERS.push({
               "Chinese flute 中国竹笛",
               "do yoga 做瑜伽"
             ]
-          }
+          },
+          "stemZh": "A：Alice，______？\nB：没有，我昨晚练瑜伽了。"
         },
         {
           "id": "80",
@@ -6768,7 +6782,8 @@ window.JINAN_PAPERS.push({
               "give sb sth 给某人某物",
               "Mother's Day 母亲节"
             ]
-          }
+          },
+          "stemZh": "A：母亲节快到了！Eric 会为他妈妈做点什么吗？\nB：当然。______。"
         }
       ],
       "handout": {
@@ -7057,7 +7072,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "与……联系、交流",
             "inEssay": "I connect with people around me",
-            "inEssayZh": "我和身边的人多交流"
+            "inEssayZh": "我和身边的人交流"
           },
           {
             "w": "patiently",
@@ -7259,7 +7274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, I connect with people around me.",
-          "zh": "第一，我和身边的人多交流。",
+          "zh": "第一，我和身边的人交流。",
           "words": [
             {
               "w": "connect with",

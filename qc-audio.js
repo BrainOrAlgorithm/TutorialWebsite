@@ -103,6 +103,7 @@
       s.i += 1;
       if (s.i >= list.length) { stopSequence(); return; }
       const it = list[s.i];
+      if (it.skip) { next(); return; }
       if (s.opts.onIndex) { try { s.opts.onIndex(s.i, list.length); } catch (e) { /* ignore */ } }
       const after = () => { if (seq === s) s.timer = setTimeout(next, it.gap == null ? 120 : it.gap); };
       const viaSpeech = () => {

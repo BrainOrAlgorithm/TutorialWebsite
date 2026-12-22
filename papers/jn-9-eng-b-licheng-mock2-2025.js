@@ -6964,7 +6964,54 @@ window.JINAN_PAPERS.push({
               "under the trees 在树下"
             ]
           },
-          "stemZh": "A：______？\nB：是的，有。"
+          "stemZh": "A：______？\nB：是的，有。",
+          "sit": {
+            "en": "Are there any snakes in the forest?",
+            "zh": "森林里有蛇吗？",
+            "see": "图里有几棵树，树下有两条蛇。",
+            "ask": "B 回答 Yes, there are（是的，有），说明 A 是用 Are there 开头来问的，问的是“有没有”。\n图里有树，树下有蛇，所以 A 问的是“森林里有蛇吗”。\nB 用的是 are，是一般现在时（说现在或平时的情况），所以 A 也用 are。",
+            "parts": [
+              [
+                "Are there any",
+                "有",
+                "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。any 是“任何、一些”，常用在问句里。"
+              ],
+              [
+                "snakes",
+                "蛇",
+                "snake 是“蛇”。前面用的是 Are there any，图里的蛇也不止一条，所以要用复数，加 s。"
+              ],
+              [
+                "in the forest",
+                "森林里",
+                "forest 是“森林”，in 是“在……里”。英文里地点常放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "Are there any snakes under the trees?",
+                "under the trees 是“在树下”"
+              ],
+              [
+                "Are there two snakes in the forest?",
+                "图里有两条蛇，直接问“有两条蛇吗”"
+              ]
+            ],
+            "e": "不要写成 Is there a snake in the forest? 用 Is 问，就要用 is 回答，和 B 的 Yes, there are 对不上。用了 Are there，snake 就要加 s。",
+            "k": "问某处有没有某物：Are there any + 复数名词 + in + 地方?",
+            "w": [
+              [
+                "snake",
+                "n.",
+                "蛇"
+              ],
+              [
+                "forest",
+                "n.",
+                "森林"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -7000,7 +7047,59 @@ window.JINAN_PAPERS.push({
               "don’t mind 不介意"
             ]
           },
-          "stemZh": "A：______？\nB：我不介意它。"
+          "stemZh": "A：______？\nB：我不介意它。",
+          "sit": {
+            "en": "What do you think of the news?",
+            "zh": "你觉得新闻怎么样？",
+            "see": "图里是电视上的新闻节目，画面上方有 CCTV 的字样，桌子后面坐着两位主持人。",
+            "ask": "B 回答 I don't mind it（我不介意它），意思是“还可以，不讨厌”，说的是自己的看法，所以 A 问的是“觉得怎么样”。\n图里是电视新闻，B 说的 it（它）就是新闻，所以 A 问的是对新闻的看法。\nB 用的是 don't，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "怎么样",
+                "what 是“什么”，放在句子最前面，和后面的 think of 配在一起，问“觉得怎么样”。"
+              ],
+              [
+                "do you think of",
+                "你觉得",
+                "think 是“想、认为”。What do you think of …? 是固定搭配，用来问别人的看法。B 说的是 I（我），A 问对方，用 you（你），前面加 do。"
+              ],
+              [
+                "the news",
+                "新闻",
+                "news 是“新闻”。说的就是图里电视上的新闻，所以前面加 the。news 最后有 s，却不是复数，所以 B 用 it 来代替它。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you like the news?",
+                "用 How … like 来问，也是“觉得怎么样”"
+              ],
+              [
+                "What do you think about the news?",
+                "of 换成 about（关于），意思差不多"
+              ]
+            ],
+            "e": "不要写成 How do you think of the news? 用 think of，开头就要用 What。想用 How 开头，后面要换成 like，写成 How do you like the news?",
+            "k": "问看法：What do you think of + 东西?",
+            "w": [
+              [
+                "think of",
+                "phr.",
+                "认为；对……有看法"
+              ],
+              [
+                "news",
+                "n.",
+                "新闻"
+              ],
+              [
+                "mind",
+                "v.",
+                "介意"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7030,7 +7129,59 @@ window.JINAN_PAPERS.push({
               "bowl n. 碗"
             ]
           },
-          "stemZh": "A：______？\nB：我想要一份中号的。"
+          "stemZh": "A：______？\nB：我想要一份中号的。",
+          "sit": {
+            "en": "What size bowl of noodles would you like?",
+            "zh": "你想要多大碗的面条？",
+            "see": "图里是一碗面条。",
+            "ask": "B 回答 I'd like a medium one（我想要一份中号的）。medium（中号的）说的是大小，所以 A 问的是“多大”，用 What size 开头。\n图里是一碗面条，B 说的 one（一份）就是一碗面条，所以 A 问的是“多大碗的面条”。\nI'd like 是 I would like（我想要）的缩写，所以 A 也用 would you like 来问。",
+            "parts": [
+              [
+                "What size",
+                "多大",
+                "size 是“大小、尺寸”。What size 问的是“多大”，两个词要挨在一起，放在句子最前面。"
+              ],
+              [
+                "bowl of noodles",
+                "碗的面条",
+                "a bowl of 是“一碗……”，noodles 是“面条”，用复数。What size 后面直接接 bowl，中间不加 a。"
+              ],
+              [
+                "would you like",
+                "你想要",
+                "would like 是“想要”，点餐时常用，比 want 客气。变成问句时，would 放到 you 前面，like 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "What size would you like?",
+                "不说出是什么，只问要多大的"
+              ],
+              [
+                "What size bowl of noodles do you want?",
+                "want 也是“想要”，这时前面用 do"
+              ]
+            ],
+            "e": "不要写成 What size bowl of noodles do you like? do you like 问的是“喜欢”，would you like 才是“想要”，和 B 的 I'd like 对得上。noodles 后面的 s 也不能丢。",
+            "k": "点餐时问大小：What size bowl of + 食物 + would you like?",
+            "w": [
+              [
+                "size",
+                "n.",
+                "大小；尺寸"
+              ],
+              [
+                "bowl",
+                "n.",
+                "碗；一碗"
+              ],
+              [
+                "would like",
+                "phr.",
+                "想要"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7061,7 +7212,64 @@ window.JINAN_PAPERS.push({
               "science n. 科学"
             ]
           },
-          "stemZh": "A：你想加入什么社团？\nB：______。"
+          "stemZh": "A：你想加入什么社团？\nB：______。",
+          "sit": {
+            "en": "I want to join the science club.",
+            "zh": "我想加入科学社团。",
+            "see": "图里有一个男孩，一只手抱着一本书，另一只手举着一根带灯泡的小棒。他身后的桌子上有试管，旁边还画着磁铁。",
+            "ask": "A 问 What club do you want to join?（你想加入什么社团？）所以 B 要说出社团的名字。图里的试管、磁铁和灯泡都和科学有关，所以写“科学社团”。\nA 用的是 do you want，是一般现在时（说现在或平时的情况），所以 B 也用一般现在时，照着 want to join 来回答。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "want to",
+                "想",
+                "want to 是“想要”，后面接动词原形。主语是 I，所以 want 不加 s。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”，后面直接接社团，中间不加 in 或 to。前面是 want to，所以 join 用原形。"
+              ],
+              [
+                "the science club",
+                "科学社团",
+                "science 是“科学”，club 是“社团、俱乐部”。说的是学校里的那个科学社团，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I would like to join the science club.",
+                "would like to 也是“想要”，说得更客气"
+              ],
+              [
+                "I want to be in the science club.",
+                "be in 是“在……里”，意思是“成为科学社团的一员”"
+              ]
+            ],
+            "e": "不要写成 I want join the science club。want 后面接动词时，中间要有 to。也不要只写 The science club。题目要求写句子，所以要有主语 I 和动词 want。",
+            "k": "说想加入什么社团：I want to join the + 社团名",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "science",
+                "n.",
+                "科学"
+              ],
+              [
+                "club",
+                "n.",
+                "社团；俱乐部"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7088,7 +7296,59 @@ window.JINAN_PAPERS.push({
               "wear glasses 戴眼镜"
             ]
           },
-          "stemZh": "A：______？\nB：她留着长发，戴着眼镜。"
+          "stemZh": "A：______？\nB：她留着长发，戴着眼镜。",
+          "sit": {
+            "en": "What does Carla look like?",
+            "zh": "Carla 长什么样？",
+            "see": "图里有一个长头发的女孩，戴着眼镜，右下角的牌子上写着她的名字 Carla（卡拉）。",
+            "ask": "B 回答 She has long hair and wears glasses（她留着长发，戴着眼镜），说的是长相，所以 A 问的是“长什么样”。\n图里写着名字 Carla，B 说的 She（她）就是 Carla，所以 A 问的是“Carla 长什么样”。\nB 用的是 has 和 wears，是一般现在时（说现在或平时的情况），所以 A 也用一般现在时。",
+            "parts": [
+              [
+                "What",
+                "什么样",
+                "what 是“什么”，放在句子最前面，和后面的 look like 配在一起，问“长什么样”。"
+              ],
+              [
+                "does Carla",
+                "Carla",
+                "Carla 只有一个人，所以一般现在时变成问句，在 Carla 前面加 does，不加 do。名字的第一个字母要大写。"
+              ],
+              [
+                "look like",
+                "长",
+                "look like 是固定搭配，意思是“看起来像”，问长相时用它。前面有了 does，look 就用原形。这里的 like 是“像”，不是“喜欢”。"
+              ]
+            ],
+            "also": [
+              [
+                "What does she look like?",
+                "不写名字，用 she（她）。图里有名字，写 Carla 更清楚"
+              ],
+              [
+                "Can you tell me what Carla looks like?",
+                "后半句里没有 does，所以 look 要加 s"
+              ]
+            ],
+            "e": "不要写成 What does Carla looks like? 前面有了 does，look 就不再加 s。也不要写成 How does Carla look like? 用了 look like，开头就要用 What，不用 How。",
+            "k": "问长相：What do / does + 人 + look like?",
+            "w": [
+              [
+                "look like",
+                "phr.",
+                "看起来像；长得像"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿；戴"
+              ],
+              [
+                "glasses",
+                "n.",
+                "眼镜"
+              ]
+            ]
+          }
         }
       ],
       "handout": {
