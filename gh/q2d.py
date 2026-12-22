@@ -1,0 +1,11 @@
+import subprocess,numpy as np,glob
+from pesq import pesq
+D='/tmp/claude-0/s/505180673132/scratchpad/gh/';ff=lambda a,**k:subprocess.run(["ffmpeg","-v","quiet","-y",*a],capture_output=True,**k).stdout
+def dec(f,sr):return np.frombuffer(ff(["-i",f,"-f","f32le","-ac","1","-ar",str(sr),"-"]),np.float32)
+R={}
+for w in sorted(glob.glob(D+'raw*.npy')):
+    a=np.load(w);pcm=(np.clip(a,-1,1)*32767).astype("<i2").tobytes();ff(["-f","s16le","-ar","24000","-ac","1","-i","-",D+"r2.wav"],input=pcm);ref=dec(D+"r2.wav",16000)
+    for n,ext,q in [(f"Opus {b}k {fd}ms","ogg",["-c:a","libopus","-b:a",f"{b}k","-application","audio","-frame_duration",str(fd),"-page_duration","2000000","-fflags","+bitexact"]) for b in (30,32,34,40,48) for fd in (20,40,60)]:
+        f=D+"y."+ext;ff(["-i",D+"r2.wav",*q,f]);y=dec(f,16000);c=np.correlate(y[:16000],ref[1600:9600],"valid");d=int(np.argmax(c))-1600;y=y[max(d,0):] if d>=0 else np.pad(y,(-d,0));k=min(len(y),len(ref))
+        import os;R.setdefault(n,[]).append((pesq(16000,ref[:k],y[:k],'wb'),os.path.getsize(f)*8/len(a)*24))
+for n,v in R.items():print(f"{n:12s} PESQ 平均 {np.mean([x[0] for x in v]):.2f} 最低 {min(x[0] for x in v):.2f} | {np.mean([x[1] for x in v]):.0f} kbps")

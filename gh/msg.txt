@@ -1,0 +1,4 @@
+Record the English audio on GitHub's own machines (byte-for-byte check first)
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro

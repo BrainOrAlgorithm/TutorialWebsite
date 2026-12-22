@@ -1,0 +1,8 @@
+发音：换成 Opus 高音质，新的过关检查，改正核对出来的念法
+
+- 单词 48 kbps、句子 32 kbps 的 Opus；引导语、首尾安静和音量统一
+- listen.py：两个识别模型听，查杂声，不过关的换种子重录
+- 改正 70 多处念法（read 的时态、live streaming、人名、拼音、时间区间等）
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018Kg61yhUeCwJNDu8kJiFro
