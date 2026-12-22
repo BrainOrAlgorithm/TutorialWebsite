@@ -4,7 +4,7 @@ set -euo pipefail
 H=$(cd "$(dirname "$0")" && pwd); E=$HOME/tts-env; export HF_HOME=$E/hf
 retry() { for i in 1 2 3 4 5 6 7 8; do "$@" && return 0; echo "retry $i: $1"; sleep $((i * 20)); done; return 1; }
 retry sudo apt-get update -q
-retry sudo apt-get install -y -q --allow-downgrades ffmpeg=7:6.1.1-3ubuntu5
+retry sudo apt-get install -y -q --allow-downgrades ffmpeg=7:6.1.1-3ubuntu5 libopus0=1.4-1build1
 bash "$H/sources.sh"                                   # ~/site：录音脚本、已有音频、试卷
 [ -f "$E/ok" ] && { echo "environment from cache"; exit 0; }
 mkdir -p "$E"

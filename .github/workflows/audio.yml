@@ -1,6 +1,6 @@
 # 泉城题库 · 在 GitHub 的机器上录制英语发音。推送到 claude/audio-run 分支就会运行，不需要任何人看着。
 # 每台机器先重录 81 段已有音频，和原版逐字节对比；有一个字节不同，这台机器就不录。
-# 录好并用 Whisper 校对过的音频放到 claude/audio-out 分支。说明见 README.md。
+# 每一段录好后由识别模型听、查杂声，不过关的自动重录；过关的放到 claude/audio-out 分支。说明见 README.md。
 name: 录制发音
 on:
   push:
@@ -40,5 +40,47 @@ jobs:
           key: tts-env-${{ hashFiles('setup.sh') }}
       - run: bash setup.sh
       - run: bash worker.sh ${{ matrix.worker }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ROUND: 1
+  # 有机器中途断了的话，把没录完的补上（都录完了就马上结束）
+  again:
+    needs: record
+    if: ${{ !cancelled() }}
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+      - run: bash worker.sh ${{ matrix.worker }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ROUND: 2
+  # 全部录完后逐套核对：每套试卷要读的每一段都有音频，一段不缺
+  records:
+    needs: again
+    if: ${{ !cancelled() }}
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/tts-env
+          key: tts-env-${{ hashFiles('setup.sh') }}
+      - run: bash setup.sh
+      - run: bash records.sh ${{ matrix.part }} 6
         env:
           GH_TOKEN: ${{ github.token }}
