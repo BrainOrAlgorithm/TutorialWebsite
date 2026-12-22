@@ -1,0 +1,150 @@
+{
+ "id": "R-081",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "tofu",
+   "pos": "n.",
+   "key": "tofu",
+   "text": "tofu.",
+   "ps": "tˌOfˈu .",
+   "file": "audio/w/tofu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "should",
+   "pos": "",
+   "key": "should",
+   "text": "should.",
+   "ps": "ʃˈʊd .",
+   "file": "audio/w/should.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you",
+   "pos": "pron.",
+   "key": "you",
+   "text": "you.",
+   "ps": "jˈu .",
+   "file": "audio/w/you.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stepped tea garden",
+   "pos": "",
+   "key": "stepped-tea-garden",
+   "text": "stepped tea garden.",
+   "ps": "stˈɛpt tˈi ɡˈɑɹdən .",
+   "file": "audio/w/stepped-tea-garden.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is really good at drawing animals.",
+   "key": "e90753d7",
+   "text": "She is really good at drawing animals.",
+   "file": "audio/s/R-081/e90753d7.opus",
+   "ps": "ʃˌi ɪz ɹˈiᵊli ɡˈʊd æt dɹˈɔɪŋ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
+   "key": "289d1ddb",
+   "text": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
+   "file": "audio/s/R-081/289d1ddb.opus",
+   "ps": "ɡulˈɑjiəɹ sˈɛd ðə tɹˈAn mˌAd ɪt ˈiziəɹ tə hˈOld tˈʊɹɪsts ətˈɛnʧən ˌɔn hɪz ʃˈOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Daily Learning Themes:",
+   "key": "c1849084",
+   "text": "Daily Learning Themes.",
+   "file": "audio/s/R-081/c1849084.opus",
+   "ps": "dˈAli lˈɜɹnɪŋ θˈimz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please note:",
+   "key": "fddb3751",
+   "text": "Please note.",
+   "file": "audio/s/R-081/fddb3751.opus",
+   "ps": "plˈiz nˈOt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Wildfire Safety Guide",
+   "key": "b86e36e9",
+   "text": "Passage A. Wildfire Safety Guide.",
+   "file": "audio/s/R-081/b86e36e9.opus",
+   "ps": "pˈæsɪʤ ˈA wˈIldfˌIəɹ sˈAfti ɡˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He is a member of Chinese Freemasons Athletic Club.",
+   "key": "ba6a74f0",
+   "text": "He is a member of Chinese Freemasons Athletic Club.",
+   "file": "audio/s/R-081/ba6a74f0.opus",
+   "ps": "hˌi ɪz ɐ mˈɛmbəɹ ʌv ʧˌInˈiz fɹˈimˌAsᵊnz æθlˈɛTɪk klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Completing the Dialogue · Lost Model Plane",
+   "key": "34547e4c",
+   "text": "Completing the Dialogue. Lost Model Plane.",
+   "file": "audio/s/R-081/34547e4c.opus",
+   "ps": "kəmplˈiTɪŋ ðə dˈIəlˌɔɡ . lˈɔst mˈɑdᵊl plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Science Principle:",
+   "key": "37163079",
+   "text": "Science Principle.",
+   "file": "audio/s/R-081/37163079.opus",
+   "ps": "sˈIəns pɹˈɪnsəpᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Others",
+   "key": "69bad712",
+   "text": "Others.",
+   "file": "audio/s/R-081/69bad712.opus",
+   "ps": "ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, we should learn cultural knowledge well at school.",
+   "key": "fe847c13",
+   "text": "First, we should learn cultural knowledge well at school.",
+   "file": "audio/s/R-081/fe847c13.opus",
+   "ps": "fˈɜɹst , wi ʃˌʊd lˈɜɹn kˈʌlʧəɹəl nˈɑləʤ wˈɛl æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On December 4th, 2024, China's application (申请) for the Spring Festival was officially (正式地) included in the UNESCO Representative List of the Intangible Cultural Heritage of Humanity (联合国教科文组织人类非物质文化遗产代表作名录).",
+   "key": "3c691d27",
+   "text": "On December 4th, 2024, China's application for the Spring Festival was officially included in the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+   "file": "audio/s/R-081/3c691d27.opus",
+   "ps": "ˌɔn disˈɛmbəɹ fˈɔɹθ , twˈɛnti twˈɛnti fˈɔɹ , ʧˈInəz ˌæpləkˈAʃən fɔɹ ðə spɹˈɪŋ fˈɛstəvᵊl wʌz əfˈɪʃəli ɪnklˈudᵻd ɪn ðə junˈɛskO ɹˌɛpɹəzˈɛntəTɪv lˈɪst ʌv ði ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ʌv hjumˈænəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the evening of November 9th, 2025, the 15th National Games began.",
+   "key": "07f913e7",
+   "text": "On the evening of November 9th, 2025, the 15th National Games began.",
+   "file": "audio/s/R-081/07f913e7.opus",
+   "ps": "ˌɔn ði ˈivnɪŋ ʌv nOvˈɛmbəɹ nˈInθ , twˈɛnti twˈɛnti fˈIv , ðə fˌɪftˈinθ nˈæʃənᵊl ɡˈAmz bəɡˈæn ."
+  }
+ ]
+}
