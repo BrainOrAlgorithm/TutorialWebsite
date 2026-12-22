@@ -1,0 +1,13 @@
+jn-9-yuying-u3-2026: 274 clips, 266 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN jn-9-yuying-u3-2026: clips 274 first 266 other seed 0 left 8
+LEFT s 06d7403c | Plastic bottles, empty cans, and broken toys littered the roadside. | Plastic bottles, empty cans, and broken toys litter the roadside. / Plastic bottles, empty cans, and broken toys litter the roadside. | 0.021 []
+LEFT s 6ac07de5 | People stopped to buy it. | People stop to buy it. / People stop to buy it. | 0.067 []
+LEFT s 91ee2227 | "Mum, what if we sell handmade crafts?" she asked excitedly that evening. | Mom, what if we sell handmade crafts? She asked excitedly that evening. / Mom, what if we sell handmade crafts? She asked excitedly that evening. | 0.02 []
+LEFT s f7a2764d | With her mum's help, Sarah started making crafts with great interest, using old boxes, plastic bottles and empty cans. | With her mom's help, Sarah started making crafts with great interest, using old boxes, plastic bottles, and empty cans. / With her mom's help, Sarah started making crafts with great interest using old boxes, plastic bottles, and empty cans. | 0.011 []
+LEFT s 88f1938e | However, self-centredness is tricky to outrun. | However, self-centeredness is tricky to outrun. / However, self-centeredness is tricky to outrun. | 0.03 []
+LEFT s ab42aab4 | But compared with these ways we try to hide our self-centredness, boomerasking may be worse because it reduces the benefits of asking questions. | But compared with these ways, we try to hide our self-centeredness. Boomer asking may be worse because it reduces the benefits of asking questions. / But compared with these ways, we try to hide our self-centeredness. Boomer asking may be worse because it reduces the benefits of asking questions. | 0.02 []
+LEFT s 8efc43c4 | Try taking notes, answering questions, summarizing ideas, or using what you learnt to solve a problem. | Try taking notes, answering questions, summarizing ideas, or using what you learned to solve a problem. / Try taking notes, answering questions, summarizing ideas, or using what you learned to solve a problem. | 0.014 []
+LEFT s 8ba497a8 | Cloze · Passing Light Through Old Books. | Close passing light through old books. / Clothes passing light through old books. | 0.045 []
