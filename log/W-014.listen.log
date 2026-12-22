@@ -1,0 +1,6 @@
+W-014: 152 clips, 150 pass at once
+  seed 1: 2 tried, 1 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+LISTEN W-014: clips 152 first 150 other seed 1 left 1
+LEFT w confuse-a-with-b~841efa59 | confuse A with B. | Next word, Confuza with B. / Next word. Confuse a with B. | 0.0 []

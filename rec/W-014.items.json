@@ -1,0 +1,2166 @@
+{
+ "id": "W-014",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "collect",
+   "pos": "v.",
+   "key": "collect",
+   "text": "collect.",
+   "ps": "kəlˈɛkt .",
+   "file": "audio/w/collect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect coins",
+   "pos": "",
+   "key": "collect-coins",
+   "text": "collect coins.",
+   "ps": "kəlˈɛkt kˈYnz .",
+   "file": "audio/w/collect-coins.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect data",
+   "pos": "",
+   "key": "collect-data",
+   "text": "collect data.",
+   "ps": "kəlˈɛkt dˈATə .",
+   "file": "audio/w/collect-data.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect stamps",
+   "pos": "",
+   "key": "collect-stamps",
+   "text": "collect stamps.",
+   "ps": "kəlˈɛkt stˈæmps .",
+   "file": "audio/w/collect-stamps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collected",
+   "pos": "v.",
+   "key": "collected",
+   "text": "collected.",
+   "ps": "kəlˈɛktᵻd .",
+   "file": "audio/w/collected.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collection",
+   "pos": "n.",
+   "key": "collection",
+   "text": "collection.",
+   "ps": "kəlˈɛkʃən .",
+   "file": "audio/w/collection.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collection",
+   "pos": "",
+   "key": "collection",
+   "text": "collection.",
+   "ps": "kəlˈɛkʃən .",
+   "file": "audio/w/collection.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collections",
+   "pos": "n.",
+   "key": "collections",
+   "text": "collections.",
+   "ps": "kəlˈɛkʃənz .",
+   "file": "audio/w/collections.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collects",
+   "pos": "v.",
+   "key": "collects",
+   "text": "collects.",
+   "ps": "kəlˈɛkts .",
+   "file": "audio/w/collects.opus"
+  },
+  {
+   "kind": "w",
+   "w": "college",
+   "pos": "n.",
+   "key": "college",
+   "text": "college.",
+   "ps": "kˈɑlɪʤ .",
+   "file": "audio/w/college.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collision",
+   "pos": "n.",
+   "key": "collision",
+   "text": "collision.",
+   "ps": "kəlˈɪʒᵊn .",
+   "file": "audio/w/collision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "color",
+   "pos": "n.",
+   "key": "color",
+   "text": "color.",
+   "ps": "kˈʌləɹ .",
+   "file": "audio/w/color.opus"
+  },
+  {
+   "kind": "w",
+   "w": "color",
+   "pos": "v.",
+   "key": "color",
+   "text": "color.",
+   "ps": "kˈʌləɹ .",
+   "file": "audio/w/color.opus"
+  },
+  {
+   "kind": "w",
+   "w": "color in",
+   "pos": "phr.",
+   "key": "color-in",
+   "text": "color in.",
+   "ps": "kˈʌləɹ ˈɪn .",
+   "file": "audio/w/color-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colored",
+   "pos": "adj.",
+   "key": "colored",
+   "text": "colored.",
+   "ps": "kˈʌləɹd .",
+   "file": "audio/w/colored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colored",
+   "pos": "",
+   "key": "colored",
+   "text": "colored.",
+   "ps": "kˈʌləɹd .",
+   "file": "audio/w/colored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colorful",
+   "pos": "adj.",
+   "key": "colorful",
+   "text": "colorful.",
+   "ps": "kˈʌləɹfᵊl .",
+   "file": "audio/w/colorful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colorful",
+   "pos": "",
+   "key": "colorful",
+   "text": "colorful.",
+   "ps": "kˈʌləɹfᵊl .",
+   "file": "audio/w/colorful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colorful and meaningful",
+   "pos": "",
+   "key": "colorful-and-meaningful",
+   "text": "colorful and meaningful.",
+   "ps": "kˈʌləɹfᵊl ænd mˈinɪŋfᵊl .",
+   "file": "audio/w/colorful-and-meaningful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colorful school clubs",
+   "pos": "",
+   "key": "colorful-school-clubs",
+   "text": "colorful school clubs.",
+   "ps": "kˈʌləɹfᵊl skˈul klˈʌbz .",
+   "file": "audio/w/colorful-school-clubs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coloring",
+   "pos": "n.",
+   "key": "coloring",
+   "text": "coloring.",
+   "ps": "kˈʌləɹɪŋ .",
+   "file": "audio/w/coloring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coloring",
+   "pos": "",
+   "key": "coloring",
+   "text": "coloring.",
+   "ps": "kˈʌləɹɪŋ .",
+   "file": "audio/w/coloring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coloring book",
+   "pos": "phr.",
+   "key": "coloring-book",
+   "text": "coloring book.",
+   "ps": "kˈʌləɹɪŋ bˈʊk .",
+   "file": "audio/w/coloring-book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colors",
+   "pos": "n.",
+   "key": "colors",
+   "text": "colors.",
+   "ps": "kˈʌləɹz .",
+   "file": "audio/w/colors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colour",
+   "pos": "n.",
+   "key": "colour",
+   "text": "colour.",
+   "ps": "kˈʌləɹ .",
+   "file": "audio/w/colour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colour",
+   "pos": "",
+   "key": "colour",
+   "text": "colour.",
+   "ps": "kˈʌləɹ .",
+   "file": "audio/w/colour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colour pencil",
+   "pos": "phr.",
+   "key": "colour-pencil",
+   "text": "colour pencil.",
+   "ps": "kˈʌləɹ pˈɛnsᵊl .",
+   "file": "audio/w/colour-pencil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colour pencil",
+   "pos": "",
+   "key": "colour-pencil",
+   "text": "colour pencil.",
+   "ps": "kˈʌləɹ pˈɛnsᵊl .",
+   "file": "audio/w/colour-pencil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coloured",
+   "pos": "adj.",
+   "key": "coloured",
+   "text": "coloured.",
+   "ps": "kˈʌləɹd .",
+   "file": "audio/w/coloured.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colourful",
+   "pos": "adj.",
+   "key": "colourful",
+   "text": "colourful.",
+   "ps": "kˈʌləɹfᵊl .",
+   "file": "audio/w/colourful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colourful",
+   "pos": "",
+   "key": "colourful",
+   "text": "colourful.",
+   "ps": "kˈʌləɹfᵊl .",
+   "file": "audio/w/colourful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "combination",
+   "pos": "n.",
+   "key": "combination",
+   "text": "combination.",
+   "ps": "kˌɑmbənˈAʃən .",
+   "file": "audio/w/combination.opus"
+  },
+  {
+   "kind": "w",
+   "w": "combination",
+   "pos": "",
+   "key": "combination",
+   "text": "combination.",
+   "ps": "kˌɑmbənˈAʃən .",
+   "file": "audio/w/combination.opus"
+  },
+  {
+   "kind": "w",
+   "w": "combine",
+   "pos": "v.",
+   "key": "combine_v",
+   "text": "combine.",
+   "ps": "kəmbˈIn .",
+   "file": "audio/w/combine_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "combine ... with ...",
+   "pos": "phr.",
+   "key": "combine-with~aca1d23a",
+   "text": "combine something with something.",
+   "ps": "kəmbˈIn sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/combine-with~aca1d23a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "combine ... with ...",
+   "pos": "",
+   "key": "combine-with~aca1d23a",
+   "text": "combine something with something.",
+   "ps": "kəmbˈIn sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/combine-with~aca1d23a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come",
+   "pos": "v.",
+   "key": "come",
+   "text": "come.",
+   "ps": "kˈʌm .",
+   "file": "audio/w/come.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come across",
+   "pos": "phr.",
+   "key": "come-across",
+   "text": "come across.",
+   "ps": "kˈʌm əkɹˈɔs .",
+   "file": "audio/w/come-across.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come alive",
+   "pos": "phr.",
+   "key": "come-alive",
+   "text": "come alive.",
+   "ps": "kˈʌm əlˈIv .",
+   "file": "audio/w/come-alive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come alive",
+   "pos": "",
+   "key": "come-alive",
+   "text": "come alive.",
+   "ps": "kˈʌm əlˈIv .",
+   "file": "audio/w/come-alive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come along",
+   "pos": "phr.",
+   "key": "come-along",
+   "text": "come along.",
+   "ps": "kˈʌm əlˈɔŋ .",
+   "file": "audio/w/come-along.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come and join",
+   "pos": "phr.",
+   "key": "come-and-join",
+   "text": "come and join.",
+   "ps": "kˈʌm ænd ʤˈYn .",
+   "file": "audio/w/come-and-join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Come and join us!",
+   "pos": "",
+   "key": "come-and-join-us~110ffa03",
+   "text": "Come and join us!",
+   "ps": "kˈʌm ænd ʤˈYn ˌʌs !",
+   "file": "audio/w/come-and-join-us~110ffa03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Come and join us!",
+   "pos": "phr.",
+   "key": "come-and-join-us~110ffa03",
+   "text": "Come and join us!",
+   "ps": "kˈʌm ænd ʤˈYn ˌʌs !",
+   "file": "audio/w/come-and-join-us~110ffa03.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come around",
+   "pos": "phr.",
+   "key": "come-around",
+   "text": "come around.",
+   "ps": "kˈʌm əɹˈWnd .",
+   "file": "audio/w/come-around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come back",
+   "pos": "phr.",
+   "key": "come-back",
+   "text": "come back.",
+   "ps": "kˈʌm bˈæk .",
+   "file": "audio/w/come-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come back to",
+   "pos": "phr.",
+   "key": "come-back-to",
+   "text": "come back to.",
+   "ps": "kˈʌm bˈæk tu .",
+   "file": "audio/w/come-back-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come back to sb.",
+   "pos": "phr.",
+   "key": "come-back-to-sb~240ca4fc",
+   "text": "come back to somebody.",
+   "ps": "kˈʌm bˈæk tə sˈʌmbədi .",
+   "file": "audio/w/come-back-to-sb~240ca4fc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come—came",
+   "pos": "",
+   "key": "come-came~c892dcf3",
+   "text": "come—came.",
+   "ps": "kˈʌm — kˈAm .",
+   "file": "audio/w/come-came~c892dcf3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come close",
+   "pos": "phr.",
+   "key": "come-close",
+   "text": "come close.",
+   "ps": "kˈʌm klˈOs .",
+   "file": "audio/w/come-close.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come close",
+   "pos": "",
+   "key": "come-close",
+   "text": "come close.",
+   "ps": "kˈʌm klˈOs .",
+   "file": "audio/w/come-close.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come close to",
+   "pos": "phr.",
+   "key": "come-close-to",
+   "text": "come close to.",
+   "ps": "kˈʌm klˈOs tu .",
+   "file": "audio/w/come-close-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come closer",
+   "pos": "phr.",
+   "key": "come-closer",
+   "text": "come closer.",
+   "ps": "kˈʌm klˈOsəɹ .",
+   "file": "audio/w/come-closer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come first",
+   "pos": "phr.",
+   "key": "come-first",
+   "text": "come first.",
+   "ps": "kˈʌm fˈɜɹst .",
+   "file": "audio/w/come-first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come first",
+   "pos": "",
+   "key": "come-first",
+   "text": "come first.",
+   "ps": "kˈʌm fˈɜɹst .",
+   "file": "audio/w/come-first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come from",
+   "pos": "phr.",
+   "key": "come-from",
+   "text": "come from.",
+   "ps": "kˈʌm fɹʌm .",
+   "file": "audio/w/come-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come from",
+   "pos": "",
+   "key": "come-from",
+   "text": "come from.",
+   "ps": "kˈʌm fɹʌm .",
+   "file": "audio/w/come-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come from",
+   "pos": "v. phr.",
+   "key": "come-from",
+   "text": "come from.",
+   "ps": "kˈʌm fɹʌm .",
+   "file": "audio/w/come-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come in",
+   "pos": "phr.",
+   "key": "come-in",
+   "text": "come in.",
+   "ps": "kˈʌm ˈɪn .",
+   "file": "audio/w/come-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come in",
+   "pos": "",
+   "key": "come-in",
+   "text": "come in.",
+   "ps": "kˈʌm ˈɪn .",
+   "file": "audio/w/come-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into being",
+   "pos": "phr.",
+   "key": "come-into-being",
+   "text": "come into being.",
+   "ps": "kˈʌm ˈɪntu bˈiɪŋ .",
+   "file": "audio/w/come-into-being.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into being",
+   "pos": "",
+   "key": "come-into-being",
+   "text": "come into being.",
+   "ps": "kˈʌm ˈɪntu bˈiɪŋ .",
+   "file": "audio/w/come-into-being.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into effect",
+   "pos": "phr.",
+   "key": "come-into-effect",
+   "text": "come into effect.",
+   "ps": "kˈʌm ˈɪntu əfˈɛkt .",
+   "file": "audio/w/come-into-effect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into effect",
+   "pos": "",
+   "key": "come-into-effect",
+   "text": "come into effect.",
+   "ps": "kˈʌm ˈɪntu əfˈɛkt .",
+   "file": "audio/w/come-into-effect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into sight",
+   "pos": "phr.",
+   "key": "come-into-sight",
+   "text": "come into sight.",
+   "ps": "kˈʌm ˈɪntu sˈIt .",
+   "file": "audio/w/come-into-sight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into sight",
+   "pos": "",
+   "key": "come-into-sight",
+   "text": "come into sight.",
+   "ps": "kˈʌm ˈɪntu sˈIt .",
+   "file": "audio/w/come-into-sight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into use",
+   "pos": "phr.",
+   "key": "come-into-use",
+   "text": "come into use.",
+   "ps": "kˈʌm ˈɪntu jˈus .",
+   "file": "audio/w/come-into-use.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into use",
+   "pos": "",
+   "key": "come-into-use",
+   "text": "come into use.",
+   "ps": "kˈʌm ˈɪntu jˈus .",
+   "file": "audio/w/come-into-use.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come naturally",
+   "pos": "phr.",
+   "key": "come-naturally",
+   "text": "come naturally.",
+   "ps": "kˈʌm nˈæʧəɹəli .",
+   "file": "audio/w/come-naturally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come naturally",
+   "pos": "",
+   "key": "come-naturally",
+   "text": "come naturally.",
+   "ps": "kˈʌm nˈæʧəɹəli .",
+   "file": "audio/w/come-naturally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come naturally to sb.",
+   "pos": "phr.",
+   "key": "come-naturally-to-sb~56605e59",
+   "text": "come naturally to somebody.",
+   "ps": "kˈʌm nˈæʧəɹəli tə sˈʌmbədi .",
+   "file": "audio/w/come-naturally-to-sb~56605e59.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come near",
+   "pos": "phr.",
+   "key": "come-near",
+   "text": "come near.",
+   "ps": "kˈʌm nˌɪɹ .",
+   "file": "audio/w/come-near.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come off",
+   "pos": "phr.",
+   "key": "come-off",
+   "text": "come off.",
+   "ps": "kˈʌm ˈɔf .",
+   "file": "audio/w/come-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come off",
+   "pos": "",
+   "key": "come-off",
+   "text": "come off.",
+   "ps": "kˈʌm ˈɔf .",
+   "file": "audio/w/come-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come on",
+   "pos": "phr.",
+   "key": "come-on",
+   "text": "come on.",
+   "ps": "kˈʌm ˌɔn .",
+   "file": "audio/w/come-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come on",
+   "pos": "",
+   "key": "come-on",
+   "text": "come on.",
+   "ps": "kˈʌm ˌɔn .",
+   "file": "audio/w/come-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out",
+   "pos": "phr.",
+   "key": "come-out",
+   "text": "come out.",
+   "ps": "kˈʌm ˈWt .",
+   "file": "audio/w/come-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out",
+   "pos": "",
+   "key": "come-out",
+   "text": "come out.",
+   "ps": "kˈʌm ˈWt .",
+   "file": "audio/w/come-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out",
+   "pos": "v. phr.",
+   "key": "come-out",
+   "text": "come out.",
+   "ps": "kˈʌm ˈWt .",
+   "file": "audio/w/come-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out of",
+   "pos": "phr.",
+   "key": "come-out-of",
+   "text": "come out of.",
+   "ps": "kˈʌm ˈWt ʌv .",
+   "file": "audio/w/come-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out of",
+   "pos": "",
+   "key": "come-out-of",
+   "text": "come out of.",
+   "ps": "kˈʌm ˈWt ʌv .",
+   "file": "audio/w/come-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come over",
+   "pos": "phr.",
+   "key": "come-over",
+   "text": "come over.",
+   "ps": "kˈʌm ˈOvəɹ .",
+   "file": "audio/w/come-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come over",
+   "pos": "",
+   "key": "come-over",
+   "text": "come over.",
+   "ps": "kˈʌm ˈOvəɹ .",
+   "file": "audio/w/come-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to",
+   "pos": "phr.",
+   "key": "come-to",
+   "text": "come to.",
+   "ps": "kˈʌm tu .",
+   "file": "audio/w/come-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to a close",
+   "pos": "phr.",
+   "key": "come-to-a-close",
+   "text": "come to a close.",
+   "ps": "kˈʌm tə ɐ klˈOz .",
+   "file": "audio/w/come-to-a-close.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to a close",
+   "pos": "",
+   "key": "come-to-a-close",
+   "text": "come to a close.",
+   "ps": "kˈʌm tə ɐ klˈOz .",
+   "file": "audio/w/come-to-a-close.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to an end",
+   "pos": "phr.",
+   "key": "come-to-an-end",
+   "text": "come to an end.",
+   "ps": "kˈʌm tə ɐn ˈɛnd .",
+   "file": "audio/w/come-to-an-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to an end",
+   "pos": "",
+   "key": "come-to-an-end",
+   "text": "come to an end.",
+   "ps": "kˈʌm tə ɐn ˈɛnd .",
+   "file": "audio/w/come-to-an-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to do",
+   "pos": "phr.",
+   "key": "come-to-do",
+   "text": "come to do.",
+   "ps": "kˈʌm tə dˈu .",
+   "file": "audio/w/come-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to life",
+   "pos": "phr.",
+   "key": "come-to-life",
+   "text": "come to life.",
+   "ps": "kˈʌm tə lˈIf .",
+   "file": "audio/w/come-to-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to life",
+   "pos": "",
+   "key": "come-to-life",
+   "text": "come to life.",
+   "ps": "kˈʌm tə lˈIf .",
+   "file": "audio/w/come-to-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to mind",
+   "pos": "phr.",
+   "key": "come-to-mind",
+   "text": "come to mind.",
+   "ps": "kˈʌm tə mˈInd .",
+   "file": "audio/w/come-to-mind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to one's mind",
+   "pos": "phr.",
+   "key": "come-to-one-s-mind~535d440c",
+   "text": "come to one's mind.",
+   "ps": "kˈʌm tə wˈʌnz mˈInd .",
+   "file": "audio/w/come-to-one-s-mind~535d440c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to our school",
+   "pos": "",
+   "key": "come-to-our-school",
+   "text": "come to our school.",
+   "ps": "kˈʌm tʊ ˌWəɹ skˈul .",
+   "file": "audio/w/come-to-our-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to sb",
+   "pos": "phr.",
+   "key": "come-to-sb",
+   "text": "come to somebody.",
+   "ps": "kˈʌm tə sˈʌmbədi .",
+   "file": "audio/w/come-to-sb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to sb.",
+   "pos": "phr.",
+   "key": "come-to-sb~7c7755df",
+   "text": "come to somebody.",
+   "ps": "kˈʌm tə sˈʌmbədi .",
+   "file": "audio/w/come-to-sb~7c7755df.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to see",
+   "pos": "phr.",
+   "key": "come-to-see",
+   "text": "come to see.",
+   "ps": "kˈʌm tə sˈi .",
+   "file": "audio/w/come-to-see.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to the end of",
+   "pos": "phr.",
+   "key": "come-to-the-end-of",
+   "text": "come to the end of.",
+   "ps": "kˈʌm tə ði ˈɛnd ʌv .",
+   "file": "audio/w/come-to-the-end-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come together",
+   "pos": "phr.",
+   "key": "come-together",
+   "text": "come together.",
+   "ps": "kˈʌm təɡˈɛðəɹ .",
+   "file": "audio/w/come-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come true",
+   "pos": "phr.",
+   "key": "come-true",
+   "text": "come true.",
+   "ps": "kˈʌm tɹˈu .",
+   "file": "audio/w/come-true.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come true",
+   "pos": "",
+   "key": "come-true",
+   "text": "come true.",
+   "ps": "kˈʌm tɹˈu .",
+   "file": "audio/w/come-true.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up",
+   "pos": "phr.",
+   "key": "come-up",
+   "text": "come up.",
+   "ps": "kˈʌm ˌʌp .",
+   "file": "audio/w/come-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up",
+   "pos": "",
+   "key": "come-up",
+   "text": "come up.",
+   "ps": "kˈʌm ˌʌp .",
+   "file": "audio/w/come-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up to",
+   "pos": "phr.",
+   "key": "come-up-to",
+   "text": "come up to.",
+   "ps": "kˈʌm ˌʌp tu .",
+   "file": "audio/w/come-up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up with",
+   "pos": "phr.",
+   "key": "come-up-with",
+   "text": "come up with.",
+   "ps": "kˈʌm ˌʌp wɪð .",
+   "file": "audio/w/come-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up with",
+   "pos": "",
+   "key": "come-up-with",
+   "text": "come up with.",
+   "ps": "kˈʌm ˌʌp wɪð .",
+   "file": "audio/w/come-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come with",
+   "pos": "phr.",
+   "key": "come-with",
+   "text": "come with.",
+   "ps": "kˈʌm wɪð .",
+   "file": "audio/w/come-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comedy",
+   "pos": "n.",
+   "key": "comedy",
+   "text": "comedy.",
+   "ps": "kˈɑmədi .",
+   "file": "audio/w/comedy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comedy",
+   "pos": "",
+   "key": "comedy",
+   "text": "comedy.",
+   "ps": "kˈɑmədi .",
+   "file": "audio/w/comedy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comes",
+   "pos": "v.",
+   "key": "comes",
+   "text": "comes.",
+   "ps": "kˈʌmz .",
+   "file": "audio/w/comes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comes from",
+   "pos": "v. phr.",
+   "key": "comes-from",
+   "text": "comes from.",
+   "ps": "kˈʌmz fɹʌm .",
+   "file": "audio/w/comes-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort",
+   "pos": "n.",
+   "key": "comfort",
+   "text": "comfort.",
+   "ps": "kˈʌmfəɹt .",
+   "file": "audio/w/comfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort",
+   "pos": "v.",
+   "key": "comfort",
+   "text": "comfort.",
+   "ps": "kˈʌmfəɹt .",
+   "file": "audio/w/comfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort",
+   "pos": "",
+   "key": "comfort",
+   "text": "comfort.",
+   "ps": "kˈʌmfəɹt .",
+   "file": "audio/w/comfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort zone",
+   "pos": "phr.",
+   "key": "comfort-zone",
+   "text": "comfort zone.",
+   "ps": "kˈʌmfəɹt zˈOn .",
+   "file": "audio/w/comfort-zone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort zone",
+   "pos": "",
+   "key": "comfort-zone",
+   "text": "comfort zone.",
+   "ps": "kˈʌmfəɹt zˈOn .",
+   "file": "audio/w/comfort-zone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortable",
+   "pos": "adj.",
+   "key": "comfortable",
+   "text": "comfortable.",
+   "ps": "kˈʌmfəɹTəbᵊl .",
+   "file": "audio/w/comfortable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortable",
+   "pos": "",
+   "key": "comfortable",
+   "text": "comfortable.",
+   "ps": "kˈʌmfəɹTəbᵊl .",
+   "file": "audio/w/comfortable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortably",
+   "pos": "adv.",
+   "key": "comfortably",
+   "text": "comfortably.",
+   "ps": "kˈʌmfəɹTəbli .",
+   "file": "audio/w/comfortably.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comic",
+   "pos": "n.",
+   "key": "comic",
+   "text": "comic.",
+   "ps": "kˈɑmɪk .",
+   "file": "audio/w/comic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coming",
+   "pos": "v.",
+   "key": "coming",
+   "text": "coming.",
+   "ps": "kˈʌmɪŋ .",
+   "file": "audio/w/coming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coming",
+   "pos": "adj.",
+   "key": "coming",
+   "text": "coming.",
+   "ps": "kˈʌmɪŋ .",
+   "file": "audio/w/coming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coming out",
+   "pos": "v. phr.",
+   "key": "coming-out",
+   "text": "coming out.",
+   "ps": "kˈʌmɪŋ ˈWt .",
+   "file": "audio/w/coming-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comment",
+   "pos": "n.",
+   "key": "comment",
+   "text": "comment.",
+   "ps": "kˈɑmˌɛnt .",
+   "file": "audio/w/comment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commercial",
+   "pos": "adj.",
+   "key": "commercial",
+   "text": "commercial.",
+   "ps": "kəmˈɜɹʃəl .",
+   "file": "audio/w/commercial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commercial",
+   "pos": "",
+   "key": "commercial",
+   "text": "commercial.",
+   "ps": "kəmˈɜɹʃəl .",
+   "file": "audio/w/commercial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commit",
+   "pos": "v.",
+   "key": "commit",
+   "text": "commit.",
+   "ps": "kəmˈɪt .",
+   "file": "audio/w/commit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commitment",
+   "pos": "",
+   "key": "commitment",
+   "text": "commitment.",
+   "ps": "kəmˈɪtmᵊnt .",
+   "file": "audio/w/commitment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common",
+   "pos": "adj.",
+   "key": "common",
+   "text": "common.",
+   "ps": "kˈɑmən .",
+   "file": "audio/w/common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common",
+   "pos": "",
+   "key": "common",
+   "text": "common.",
+   "ps": "kˈɑmən .",
+   "file": "audio/w/common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common ground",
+   "pos": "phr.",
+   "key": "common-ground",
+   "text": "common ground.",
+   "ps": "kˈɑmən ɡɹˈWnd .",
+   "file": "audio/w/common-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common ground",
+   "pos": "",
+   "key": "common-ground",
+   "text": "common ground.",
+   "ps": "kˈɑmən ɡɹˈWnd .",
+   "file": "audio/w/common-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common people",
+   "pos": "phr.",
+   "key": "common-people",
+   "text": "common people.",
+   "ps": "kˈɑmən pˈipᵊl .",
+   "file": "audio/w/common-people.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common people",
+   "pos": "n.",
+   "key": "common-people",
+   "text": "common people.",
+   "ps": "kˈɑmən pˈipᵊl .",
+   "file": "audio/w/common-people.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common sense",
+   "pos": "phr.",
+   "key": "common-sense",
+   "text": "common sense.",
+   "ps": "kˈɑmən sˈɛns .",
+   "file": "audio/w/common-sense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common sense",
+   "pos": "",
+   "key": "common-sense",
+   "text": "common sense.",
+   "ps": "kˈɑmən sˈɛns .",
+   "file": "audio/w/common-sense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commonly",
+   "pos": "adv.",
+   "key": "commonly",
+   "text": "commonly.",
+   "ps": "kˈɑmənli .",
+   "file": "audio/w/commonly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate",
+   "pos": "v.",
+   "key": "communicate",
+   "text": "communicate.",
+   "ps": "kəmjˈunəkˌAt .",
+   "file": "audio/w/communicate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate",
+   "pos": "",
+   "key": "communicate",
+   "text": "communicate.",
+   "ps": "kəmjˈunəkˌAt .",
+   "file": "audio/w/communicate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with",
+   "pos": "phr.",
+   "key": "communicate-with",
+   "text": "communicate with.",
+   "ps": "kəmjˈunəkˌAt wɪð .",
+   "file": "audio/w/communicate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with",
+   "pos": "",
+   "key": "communicate-with",
+   "text": "communicate with.",
+   "ps": "kəmjˈunəkˌAt wɪð .",
+   "file": "audio/w/communicate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with sb.",
+   "pos": "phr.",
+   "key": "communicate-with-sb~1d1cf41f",
+   "text": "communicate with somebody.",
+   "ps": "kəmjˈunəkˌAt wɪð sˈʌmbədi .",
+   "file": "audio/w/communicate-with-sb~1d1cf41f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicated",
+   "pos": "v.",
+   "key": "communicated",
+   "text": "communicated.",
+   "ps": "kəmjˈunəkˌATᵻd .",
+   "file": "audio/w/communicated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication",
+   "pos": "n.",
+   "key": "communication",
+   "text": "communication.",
+   "ps": "kəmjˌunəkˈAʃən .",
+   "file": "audio/w/communication.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication",
+   "pos": "",
+   "key": "communication",
+   "text": "communication.",
+   "ps": "kəmjˌunəkˈAʃən .",
+   "file": "audio/w/communication.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community",
+   "pos": "n.",
+   "key": "community",
+   "text": "community.",
+   "ps": "kəmjˈunəTi .",
+   "file": "audio/w/community.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community",
+   "pos": "",
+   "key": "community",
+   "text": "community.",
+   "ps": "kəmjˈunəTi .",
+   "file": "audio/w/community.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community-based",
+   "pos": "adj.",
+   "key": "community-based~8bd46640",
+   "text": "community-based.",
+   "ps": "kəmjˈunəTibˌAst .",
+   "file": "audio/w/community-based~8bd46640.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community-based",
+   "pos": "",
+   "key": "community-based~8bd46640",
+   "text": "community-based.",
+   "ps": "kəmjˈunəTibˌAst .",
+   "file": "audio/w/community-based~8bd46640.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community center",
+   "pos": "phr.",
+   "key": "community-center",
+   "text": "community center.",
+   "ps": "kəmjˈunəTi sˈɛntəɹ .",
+   "file": "audio/w/community-center.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community center",
+   "pos": "",
+   "key": "community-center",
+   "text": "community center.",
+   "ps": "kəmjˈunəTi sˈɛntəɹ .",
+   "file": "audio/w/community-center.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community service",
+   "pos": "",
+   "key": "community-service",
+   "text": "community service.",
+   "ps": "kəmjˈunəTi sˈɜɹvəs .",
+   "file": "audio/w/community-service.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community service",
+   "pos": "phr.",
+   "key": "community-service",
+   "text": "community service.",
+   "ps": "kəmjˈunəTi sˈɜɹvəs .",
+   "file": "audio/w/community-service.opus"
+  },
+  {
+   "kind": "w",
+   "w": "companion",
+   "pos": "n.",
+   "key": "companion",
+   "text": "companion.",
+   "ps": "kəmpˈænjən .",
+   "file": "audio/w/companion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "company",
+   "pos": "n.",
+   "key": "company",
+   "text": "company.",
+   "ps": "kˈʌmpᵊni .",
+   "file": "audio/w/company.opus"
+  },
+  {
+   "kind": "w",
+   "w": "company",
+   "pos": "",
+   "key": "company",
+   "text": "company.",
+   "ps": "kˈʌmpᵊni .",
+   "file": "audio/w/company.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare",
+   "pos": "v.",
+   "key": "compare",
+   "text": "compare.",
+   "ps": "kəmpˈɛɹ .",
+   "file": "audio/w/compare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare",
+   "pos": "",
+   "key": "compare",
+   "text": "compare.",
+   "ps": "kəmpˈɛɹ .",
+   "file": "audio/w/compare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... to",
+   "pos": "phr.",
+   "key": "compare-to~6a5d8b0b",
+   "text": "compare something to something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-to~6a5d8b0b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... to ...",
+   "pos": "phr.",
+   "key": "compare-to~66d7ebd5",
+   "text": "compare something to something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-to~66d7ebd5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... with ...",
+   "pos": "phr.",
+   "key": "compare-with~6f531094",
+   "text": "compare something with something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-with~6f531094.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... with ...",
+   "pos": "",
+   "key": "compare-with~6f531094",
+   "text": "compare something with something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-with~6f531094.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... with",
+   "pos": "phr.",
+   "key": "compare-with~f23fd632",
+   "text": "compare something with something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-with~f23fd632.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... with",
+   "pos": "",
+   "key": "compare-with~f23fd632",
+   "text": "compare something with something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-with~f23fd632.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared",
+   "pos": "v.",
+   "key": "compared",
+   "text": "compared.",
+   "ps": "kəmpˈɛɹd .",
+   "file": "audio/w/compared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared to",
+   "pos": "",
+   "key": "compared-to",
+   "text": "compared to.",
+   "ps": "kəmpˈɛɹd tu .",
+   "file": "audio/w/compared-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared to",
+   "pos": "phr.",
+   "key": "compared-to",
+   "text": "compared to.",
+   "ps": "kəmpˈɛɹd tu .",
+   "file": "audio/w/compared-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared with",
+   "pos": "phr.",
+   "key": "compared-with",
+   "text": "compared with.",
+   "ps": "kəmpˈɛɹd wɪð .",
+   "file": "audio/w/compared-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared with",
+   "pos": "",
+   "key": "compared-with",
+   "text": "compared with.",
+   "ps": "kəmpˈɛɹd wɪð .",
+   "file": "audio/w/compared-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete",
+   "pos": "v.",
+   "key": "compete",
+   "text": "compete.",
+   "ps": "kəmpˈit .",
+   "file": "audio/w/compete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete",
+   "pos": "",
+   "key": "compete",
+   "text": "compete.",
+   "ps": "kəmpˈit .",
+   "file": "audio/w/compete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete for",
+   "pos": "phr.",
+   "key": "compete-for",
+   "text": "compete for.",
+   "ps": "kəmpˈit fɔɹ .",
+   "file": "audio/w/compete-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete for",
+   "pos": "",
+   "key": "compete-for",
+   "text": "compete for.",
+   "ps": "kəmpˈit fɔɹ .",
+   "file": "audio/w/compete-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete in",
+   "pos": "phr.",
+   "key": "compete-in",
+   "text": "compete in.",
+   "ps": "kəmpˈit ˈɪn .",
+   "file": "audio/w/compete-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compete in",
+   "pos": "",
+   "key": "compete-in",
+   "text": "compete in.",
+   "ps": "kəmpˈit ˈɪn .",
+   "file": "audio/w/compete-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "n.",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competitive",
+   "pos": "adj.",
+   "key": "competitive",
+   "text": "competitive.",
+   "ps": "kəmpˈɛTəTɪv .",
+   "file": "audio/w/competitive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competitor",
+   "pos": "n.",
+   "key": "competitor",
+   "text": "competitor.",
+   "ps": "kəmpˈɛTəTəɹ .",
+   "file": "audio/w/competitor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competitor",
+   "pos": "",
+   "key": "competitor",
+   "text": "competitor.",
+   "ps": "kəmpˈɛTəTəɹ .",
+   "file": "audio/w/competitor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complain",
+   "pos": "v.",
+   "key": "complain",
+   "text": "complain.",
+   "ps": "kəmplˈAn .",
+   "file": "audio/w/complain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complain",
+   "pos": "",
+   "key": "complain",
+   "text": "complain.",
+   "ps": "kəmplˈAn .",
+   "file": "audio/w/complain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complain about",
+   "pos": "phr.",
+   "key": "complain-about",
+   "text": "complain about.",
+   "ps": "kəmplˈAn əbˈWt .",
+   "file": "audio/w/complain-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complained",
+   "pos": "v.",
+   "key": "complained",
+   "text": "complained.",
+   "ps": "kəmplˈAnd .",
+   "file": "audio/w/complained.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complete",
+   "pos": "v.",
+   "key": "complete",
+   "text": "complete.",
+   "ps": "kəmplˈit .",
+   "file": "audio/w/complete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complete",
+   "pos": "adj.",
+   "key": "complete",
+   "text": "complete.",
+   "ps": "kəmplˈit .",
+   "file": "audio/w/complete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complete",
+   "pos": "",
+   "key": "complete",
+   "text": "complete.",
+   "ps": "kəmplˈit .",
+   "file": "audio/w/complete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completed",
+   "pos": "adj.",
+   "key": "completed",
+   "text": "completed.",
+   "ps": "kəmplˈiTᵻd .",
+   "file": "audio/w/completed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely",
+   "pos": "adv.",
+   "key": "completely",
+   "text": "completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely",
+   "pos": "",
+   "key": "completely",
+   "text": "completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complex",
+   "pos": "adj.",
+   "key": "complex",
+   "text": "complex.",
+   "ps": "kˈɑmplˌɛks .",
+   "file": "audio/w/complex.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complex",
+   "pos": "",
+   "key": "complex",
+   "text": "complex.",
+   "ps": "kˈɑmplˌɛks .",
+   "file": "audio/w/complex.opus"
+  },
+  {
+   "kind": "w",
+   "w": "composition",
+   "pos": "n.",
+   "key": "composition",
+   "text": "composition.",
+   "ps": "kˌɑmpəzˈɪʃən .",
+   "file": "audio/w/composition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "composition",
+   "pos": "",
+   "key": "composition",
+   "text": "composition.",
+   "ps": "kˌɑmpəzˈɪʃən .",
+   "file": "audio/w/composition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compress",
+   "pos": "v.",
+   "key": "compress",
+   "text": "compress.",
+   "ps": "kəmpɹˈɛs .",
+   "file": "audio/w/compress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compress",
+   "pos": "",
+   "key": "compress",
+   "text": "compress.",
+   "ps": "kəmpɹˈɛs .",
+   "file": "audio/w/compress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer",
+   "pos": "",
+   "key": "computer",
+   "text": "computer.",
+   "ps": "kəmpjˈuTəɹ .",
+   "file": "audio/w/computer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer",
+   "pos": "n.",
+   "key": "computer",
+   "text": "computer.",
+   "ps": "kəmpjˈuTəɹ .",
+   "file": "audio/w/computer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer game",
+   "pos": "phr.",
+   "key": "computer-game",
+   "text": "computer game.",
+   "ps": "kəmpjˈuTəɹ ɡˈAm .",
+   "file": "audio/w/computer-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer programmer",
+   "pos": "",
+   "key": "computer-programmer",
+   "text": "computer programmer.",
+   "ps": "kəmpjˈuTəɹ pɹˈOɡɹˌæməɹ .",
+   "file": "audio/w/computer-programmer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer room",
+   "pos": "phr.",
+   "key": "computer-room",
+   "text": "computer room.",
+   "ps": "kəmpjˈuTəɹ ɹˈum .",
+   "file": "audio/w/computer-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer room",
+   "pos": "",
+   "key": "computer-room",
+   "text": "computer room.",
+   "ps": "kəmpjˈuTəɹ ɹˈum .",
+   "file": "audio/w/computer-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer science",
+   "pos": "phr.",
+   "key": "computer-science",
+   "text": "computer science.",
+   "ps": "kəmpjˈuTəɹ sˈIəns .",
+   "file": "audio/w/computer-science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer science",
+   "pos": "",
+   "key": "computer-science",
+   "text": "computer science.",
+   "ps": "kəmpjˈuTəɹ sˈIəns .",
+   "file": "audio/w/computer-science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "computer science",
+   "pos": "n.",
+   "key": "computer-science",
+   "text": "computer science.",
+   "ps": "kəmpjˈuTəɹ sˈIəns .",
+   "file": "audio/w/computer-science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentrate",
+   "pos": "v.",
+   "key": "concentrate",
+   "text": "concentrate.",
+   "ps": "kˈɑnsəntɹˌAt .",
+   "file": "audio/w/concentrate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentrate",
+   "pos": "",
+   "key": "concentrate",
+   "text": "concentrate.",
+   "ps": "kˈɑnsəntɹˌAt .",
+   "file": "audio/w/concentrate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentrate on",
+   "pos": "phr.",
+   "key": "concentrate-on",
+   "text": "concentrate on.",
+   "ps": "kˈɑnsəntɹˌAt ˌɔn .",
+   "file": "audio/w/concentrate-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentration",
+   "pos": "n.",
+   "key": "concentration",
+   "text": "concentration.",
+   "ps": "kˌɑnsəntɹˈAʃən .",
+   "file": "audio/w/concentration.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentration",
+   "pos": "",
+   "key": "concentration",
+   "text": "concentration.",
+   "ps": "kˌɑnsəntɹˈAʃən .",
+   "file": "audio/w/concentration.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concept",
+   "pos": "n.",
+   "key": "concept",
+   "text": "concept.",
+   "ps": "kˈɑnsˌɛpt .",
+   "file": "audio/w/concept.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concern",
+   "pos": "n.",
+   "key": "concern",
+   "text": "concern.",
+   "ps": "kənsˈɜɹn .",
+   "file": "audio/w/concern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert",
+   "pos": "n.",
+   "key": "concert",
+   "text": "concert.",
+   "ps": "kˈɑnsəɹt .",
+   "file": "audio/w/concert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert",
+   "pos": "",
+   "key": "concert",
+   "text": "concert.",
+   "ps": "kˈɑnsəɹt .",
+   "file": "audio/w/concert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert hall",
+   "pos": "phr.",
+   "key": "concert-hall",
+   "text": "concert hall.",
+   "ps": "kˈɑnsəɹt hˈɔl .",
+   "file": "audio/w/concert-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert hall",
+   "pos": "",
+   "key": "concert-hall",
+   "text": "concert hall.",
+   "ps": "kˈɑnsəɹt hˈɔl .",
+   "file": "audio/w/concert-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert hall",
+   "pos": "n.",
+   "key": "concert-hall",
+   "text": "concert hall.",
+   "ps": "kˈɑnsəɹt hˈɔl .",
+   "file": "audio/w/concert-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "condiment",
+   "pos": "n.",
+   "key": "condiment",
+   "text": "condiment.",
+   "ps": "kˈɑndəmᵊnt .",
+   "file": "audio/w/condiment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "condiment",
+   "pos": "",
+   "key": "condiment",
+   "text": "condiment.",
+   "ps": "kˈɑndəmᵊnt .",
+   "file": "audio/w/condiment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "condition",
+   "pos": "n.",
+   "key": "condition",
+   "text": "condition.",
+   "ps": "kəndˈɪʃən .",
+   "file": "audio/w/condition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conditional",
+   "pos": "adj.",
+   "key": "conditional",
+   "text": "conditional.",
+   "ps": "kəndˈɪʃᵊnəl .",
+   "file": "audio/w/conditional.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conditional",
+   "pos": "",
+   "key": "conditional",
+   "text": "conditional.",
+   "ps": "kəndˈɪʃᵊnəl .",
+   "file": "audio/w/conditional.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conduct",
+   "pos": "v.",
+   "key": "conduct_v",
+   "text": "conduct.",
+   "ps": "kəndˈʌkt .",
+   "file": "audio/w/conduct_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confidence",
+   "pos": "n.",
+   "key": "confidence",
+   "text": "confidence.",
+   "ps": "kˈɑnfədᵊns .",
+   "file": "audio/w/confidence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confidence",
+   "pos": "",
+   "key": "confidence",
+   "text": "confidence.",
+   "ps": "kˈɑnfədᵊns .",
+   "file": "audio/w/confidence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confident",
+   "pos": "adj.",
+   "key": "confident",
+   "text": "confident.",
+   "ps": "kˈɑnfədᵊnt .",
+   "file": "audio/w/confident.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confident",
+   "pos": "",
+   "key": "confident",
+   "text": "confident.",
+   "ps": "kˈɑnfədᵊnt .",
+   "file": "audio/w/confident.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confidently",
+   "pos": "adv.",
+   "key": "confidently",
+   "text": "confidently.",
+   "ps": "kˈɑnfədəntli .",
+   "file": "audio/w/confidently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confidently",
+   "pos": "",
+   "key": "confidently",
+   "text": "confidently.",
+   "ps": "kˈɑnfədəntli .",
+   "file": "audio/w/confidently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conflict",
+   "pos": "n.",
+   "key": "conflict",
+   "text": "conflict.",
+   "ps": "kˈɑnflˌɪkt .",
+   "file": "audio/w/conflict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conflict",
+   "pos": "",
+   "key": "conflict",
+   "text": "conflict.",
+   "ps": "kˈɑnflˌɪkt .",
+   "file": "audio/w/conflict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Confucius",
+   "pos": "n.",
+   "key": "confucius~5ca2be92",
+   "text": "Confucius.",
+   "ps": "kənfjˈuʃəs .",
+   "file": "audio/w/confucius~5ca2be92.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Confucius",
+   "pos": "",
+   "key": "confucius~5ca2be92",
+   "text": "Confucius.",
+   "ps": "kənfjˈuʃəs .",
+   "file": "audio/w/confucius~5ca2be92.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confuse",
+   "pos": "v.",
+   "key": "confuse",
+   "text": "confuse.",
+   "ps": "kənfjˈuz .",
+   "file": "audio/w/confuse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confuse",
+   "pos": "",
+   "key": "confuse",
+   "text": "confuse.",
+   "ps": "kənfjˈuz .",
+   "file": "audio/w/confuse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confuse A with B",
+   "pos": "",
+   "key": "confuse-a-with-b~841efa59",
+   "text": "confuse A with B.",
+   "ps": "kənfjˈuz ɐ wɪð bˈi",
+   "file": "audio/w/confuse-a-with-b~841efa59.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confused",
+   "pos": "adj.",
+   "key": "confused",
+   "text": "confused.",
+   "ps": "kənfjˈuzd .",
+   "file": "audio/w/confused.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confused",
+   "pos": "",
+   "key": "confused",
+   "text": "confused.",
+   "ps": "kənfjˈuzd .",
+   "file": "audio/w/confused.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confusing",
+   "pos": "adj.",
+   "key": "confusing",
+   "text": "confusing.",
+   "ps": "kənfjˈuzɪŋ .",
+   "file": "audio/w/confusing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confusion",
+   "pos": "n.",
+   "key": "confusion",
+   "text": "confusion.",
+   "ps": "kənfjˈuʒᵊn .",
+   "file": "audio/w/confusion.opus"
+  }
+ ]
+}
