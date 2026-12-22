@@ -1,0 +1,13 @@
+W-010: 159 clips, 149 pass at once
+  seed 1: 10 tried, 1 now pass
+  seed 2: 9 tried, 1 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN W-010: clips 159 first 149 other seed 2 left 8
+LEFT w brighten | brighten. | Next word. Bright. / Next word, bright. | 0.2 []
+LEFT w bring-sb-joy~0d5457b4 | bring somebody joy. | Next word. Bring somebody joy. / Next word brings somebody joy. | 0.0 []
+LEFT w broom | broom. | Next word. / Next word. | 1.0 ['length']
+LEFT w buildings | buildings. | Next word, buildings. / Next word. Buildings. | 0.0 ['blip']
+LEFT w burn-up | burn up. | Next word, burn up. / Next word, burn up. | 0.0 ['blip']
+LEFT w busier | busier. | Next word, busier. / Next word, busier. | 0.0 ['blip']
+LEFT w by-car | by car. | Next word, by KAR. / Next Word by Car | 0.0 []
+LEFT w by-one-s-side~9f5e48a5 | by one's side. | Next word, by one side. / Next word, by one side. | 0.111 []
