@@ -1,0 +1,141 @@
+{
+ "id": "R-100",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "PE class",
+   "pos": "",
+   "key": "pe-class~4e5c4e4a",
+   "text": "PE class.",
+   "ps": "pˌi ˈi klˈæs .",
+   "file": "audio/w/pe-class~4e5c4e4a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go with",
+   "pos": "",
+   "key": "go-with",
+   "text": "go with.",
+   "ps": "ɡˈO wɪð .",
+   "file": "audio/w/go-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be low in fat",
+   "pos": "phr.",
+   "key": "be-low-in-fat",
+   "text": "be low in fat.",
+   "ps": "bi lˈO ɪn fˈæt .",
+   "file": "audio/w/be-low-in-fat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use to do",
+   "pos": "",
+   "key": "use-to-do",
+   "text": "use to do.",
+   "ps": "jˈuz tə dˈu .",
+   "file": "audio/w/use-to-do.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They used fake (假的) leaves with force sensors (传感器) to see how strong the ants are when pulling leaves.",
+   "key": "0f494ce3",
+   "text": "They used fake leaves with force sensors to see how strong the ants are when pulling leaves.",
+   "file": "audio/s/R-100/0f494ce3.opus",
+   "ps": "ðˌA jˈuzd fˈAk lˈivz wɪð fˈɔɹs sˈɛnsəɹz tə sˈi hˌW stɹˈɔŋ ði ˈænts ɑɹ wˌɛn pˈʊlɪŋ lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The Giraffe Project\" is a 10-year-old group which finds and honors (表彰) \"giraffes\" in the US and in the world.",
+   "key": "7cb64467",
+   "text": "\"The Giraffe Project\" is a 10-year-old group which finds and honors \"giraffes\" in the US and in the world.",
+   "file": "audio/s/R-100/7cb64467.opus",
+   "ps": "“ ðə ʤəɹˈæf pɹˈɑʤˌɛkt ” ɪz ɐ tˈɛn jˈɪɹ ˈOld ɡɹˈup wˌɪʧ fˈIndz ænd ˈɑnəɹz “ ʤəɹˈæfs ” ɪn ðə jˌuˈɛs ænd ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is it made of cotton?",
+   "key": "ebb15d80",
+   "text": "Is it made of cotton?",
+   "file": "audio/s/R-100/ebb15d80.opus",
+   "ps": "ˌɪz ɪt mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Passage A · Enjoy DIY Time",
+   "key": "98e319f7",
+   "text": "Passage A. Enjoy DIY Time.",
+   "file": "audio/s/R-100/98e319f7.opus",
+   "ps": "pˈæsɪʤ ˈA ɪnʤˈY dˌiˌIwˈI tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared, even his own image in the photos was unclear.",
+   "key": "e72c0e1c",
+   "text": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared, even his own image in the photos was unclear.",
+   "file": "audio/s/R-100/e72c0e1c.opus",
+   "ps": "ˌɔn ɐ kwˈIət nˈIt , æz hi lˈʊkt θɹu ɐn ˈOld fˈOTˌO ˈælbəm , hi ɹˈiəlˌIzd ˈɔl mˈɛməɹiz əbˈWt hɪz ʧˈIldhˌʊd hæd dˌɪsəpˈɪɹd , ˈivən hɪz ˈOn ˈɪmɪʤ ɪn ðə fˈOTˌOz wʌz ˌʌnklˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please hang up the photos?",
+   "key": "e5779711",
+   "text": "Could you please hang up the photos?",
+   "file": "audio/s/R-100/e5779711.opus",
+   "ps": "kˌʊd ju plˈiz hˈæŋ ˌʌp ðə fˈOTˌOz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I took a photo of my family by the lake.",
+   "key": "4007f7bc",
+   "text": "I took a photo of my family by the lake.",
+   "file": "audio/s/R-100/4007f7bc.opus",
+   "ps": "ˌI tˈʊk ɐ fˈOTˌO ʌv mI fˈæmᵊli bI ðə lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We often share our photos after class.",
+   "key": "7cbcb107",
+   "text": "We often share our photos after class.",
+   "file": "audio/s/R-100/7cbcb107.opus",
+   "ps": "wˌi ˈɔfᵊn ʃˈɛɹ ˌWəɹ fˈOTˌOz ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Though",
+   "key": "92939712",
+   "text": "Though.",
+   "file": "audio/s/R-100/92939712.opus",
+   "ps": "ðˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a bed of course.",
+   "key": "97839f99",
+   "text": "There is a bed of course.",
+   "file": "audio/s/R-100/97839f99.opus",
+   "ps": "ðˌɛɹ ɪz ɐ bˈɛd ʌv kˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I tried my best, but my picture still looked strange.",
+   "key": "579c0693",
+   "text": "I tried my best, but my picture still looked strange.",
+   "file": "audio/s/R-100/579c0693.opus",
+   "ps": "ˌI tɹˈId mI bˈɛst , bˌʌt mI pˈɪkʧəɹ stˈɪl lˈʊkt stɹˈAnʤ ."
+  }
+ ]
+}

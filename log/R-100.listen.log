@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1840.15it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 37361.81it/s]
+R-100: 15 clips, 9 pass at once
+  seed 1: 6 tried, 1 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+  seed 4: 5 tried, 0 now pass
+  seed 5: 5 tried, 1 now pass
+  seed 6: 4 tried, 0 now pass
+  seed 7: 4 tried, 0 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-100: clips 15 first 9 other seed 3 left 1
+LEFT s 0f494ce3 | They used fake leaves with force sensors to see how strong the ants are when pulling leaves. | They used fake leaves with force sensors to see how strong the ants are when pulling leaves. | ð eɪ j uː z d f eɪ k l iː v z w ɪ ð f oːɹ s ɛ n s ɚ z t ə s iː h aʊ s t ɹ ɑː ŋ ð ɪ i æ n t s ɑːɹ w ɛ n p ʊ l ɪ ŋ l iː v z | [('fˈɔɹs', 2, 's', '-', -6.5)] 0.0 []
