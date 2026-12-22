@@ -229,16 +229,20 @@
   window.QCPractice = { start: startPractice };
 
   // ==================== 错题本 ====================
-  const wrongList = () => E.getWrongBook().filter((w) => (!W.subject || w.subject === W.subject) && (W.show === "all" || (W.show === "ok") === Boolean(w.ok)));
+  const subRank = (w) => { const i = SUBJECTS.indexOf(w.subject); return i < 0 ? 99 : i; };
+  // 按学科排在一起，同一学科里保持原来的先后
+  const wrongList = () => E.getWrongBook().filter((w) => (!W.subject || w.subject === W.subject) && (W.show === "all" || (W.show === "ok") === Boolean(w.ok))).map((w, i) => [w, i]).sort((a, b) => subRank(a[0]) - subRank(b[0]) || a[1] - b[1]).map((x) => x[0]);
   function drawWrong() {
     const all = E.getWrongBook(), todo = all.filter((w) => !w.ok), list = wrongList();
     const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
+    const shown = all.filter((w) => W.show === "all" || (W.show === "ok") === Boolean(w.ok)), part = list.slice(0, W.n);
+    const groups = [...subs, ""].map((s) => { const g = part.filter((w) => (w.subject || "") === s); return g.length ? `${W.subject ? "" : `<h2 class="sec-h">${esc(s || "其他")}<small>${list.filter((w) => (w.subject || "") === s).length} 题</small></h2>`}<div class="plist">${g.map(wrongCard).join("")}</div>` : ""; }).join("");
     if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，以后可以在这里重做。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
     view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。重做时做对了，会自动移到“已掌握”。</p></div>
         <div class="acts">${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
       <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", "没掌握"], ["ok", "已掌握"], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
-      ${subs.length > 1 ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部</button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>` : ""}</div>
-      ${list.length ? `<div class="plist">${list.slice(0, W.n).map(wrongCard).join("")}</div>${list.length > W.n ? '<div class="more"><button type="button" class="btn btn-lg" data-w-more>再看 30 题</button></div>' : ""}
+      ${subs.length ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部 <i>${shown.length}</i></button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)} <i>${shown.filter((w) => w.subject === s).length}</i></button>`).join("")}</div></div>` : ""}</div>
+      ${list.length ? `${groups}${list.length > W.n ? '<div class="more"><button type="button" class="btn btn-lg" data-w-more>再看 30 题</button></div>' : ""}
       <div class="more"><button type="button" class="btn-link" data-w-clear>清空错题本</button></div>` : '<div class="empty"><h3>这里没有题</h3><p>换个状态或学科看看。</p></div>'}`;
     fillPics(list.slice(0, W.n));
   }
@@ -250,7 +254,7 @@
       ${o.length ? `<div class="wb-opts">${o.map((x) => `<span>${rt(x)}</span>`).join("")}</div>` : ""}
       ${open ? E.renderAnswerFor(w.paperId, w.secId, w.qNum) || `<div class="x-ana"><div class="x-ans"><span>答案</span><strong>${rt(String(w.answer || "").split("|")[0])}</strong></div>${w.analysis ? `<div class="x-para"><p>${rt(w.analysis)}</p></div>` : ""}</div>` : ""}
       ${open && w.userWrongAnswer ? `<p class="wb-mine">上次作答：${esc(w.userWrongAnswer)}</p>` : ""}
-      <div class="wb-a"><button type="button" class="x-link ${open ? "on" : ""}" data-w-open="${esc(w.id)}">${open ? "收起解析" : "查看解析"}${E.ICO.chev}</button><button type="button" class="x-link is-q" data-w-ok="${esc(w.id)}">${w.ok ? "改回没掌握" : "标为已掌握"}</button><button type="button" class="x-link is-q" data-w-del="${esc(w.id)}">移除</button></div></article>`;
+      <div class="wb-a"><button type="button" class="x-link ${open ? "on" : ""}" data-w-open="${esc(w.id)}">${open ? "收起解析" : "查看解析"}${E.ICO.chev}</button><a class="x-link" href="#/p/${esc(w.paperId)}/${esc(w.secId)}/${encodeURIComponent(w.qNum)}">回到原卷做这题</a><button type="button" class="x-link is-q" data-w-ok="${esc(w.id)}">${w.ok ? "改回没掌握" : "标为已掌握"}</button><button type="button" class="x-link is-q" data-w-del="${esc(w.id)}">移除</button></div></article>`;
   }
   async function fillPics(items) {
     for (const w of items) {

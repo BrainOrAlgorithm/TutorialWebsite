@@ -84,6 +84,7 @@ const index = all.map((p) => {
   const secs = p.sections || [];
   const anaF = `analysis/${p.id}.js`, ana = fs.existsSync(path.join(ROOT, anaF)) ? rd(anaF) : ""; // 精讲内容，打开试卷时一起加载
   if (ana) m.ana = hash(ana);
+  const enF = `data/en/${p.id}.js`; if (fs.existsSync(path.join(ROOT, enF))) m.en = hash(rd(enF)); // 完形填空逐词精讲
   m.f = (ana || secs.some((s) => (s.questions || []).some((q) => q.solution)) ? "s" : "")       // 分步精解
     + (secs.some((s) => (s.translation || []).length) ? "t" : "")                         // 逐句翻译
     + (secs.some((s) => (s.translation || []).some((x) => (x.grammar || []).length)) ? "g" : "")

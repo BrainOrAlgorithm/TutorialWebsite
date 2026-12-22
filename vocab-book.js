@@ -40,7 +40,7 @@
     return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
   function normKey(w) {
-    return String(w || "").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").replace(/^[\s"'(]+|[\s"'.,!?;:)]+$/g, "").trim();
+    return String(w || "").toLowerCase().replace(/[’‘ʼ]/g, "'").replace(/\s+/g, " ").replace(/^[\s"'(]+|[\s"'.,!?;:)]+$/g, "").trim();
   }
   function uid() { return "v" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
   function bridge() { return window.QuanchengBridge || null; }
@@ -235,7 +235,7 @@
     }
     return {
       w: btn.dataset.vbW, pos: btn.dataset.vbPos || "", zh: btn.dataset.vbZh || "",
-      ex: paper ? { en, zh: enzh, wzh: btn.dataset.vbZh || "", paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId, secTitle: shortSecTitle(sec && sec.title), at: Date.now() } : null,
+      ex: paper ? { en, zh: enzh, wzh: btn.dataset.vbZh || "", q: btn.dataset.vbQ || "", paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId, secTitle: shortSecTitle(sec && sec.title), at: Date.now() } : null,
       paper
     };
   }
@@ -488,7 +488,7 @@
         ${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}
         ${x.wzh && x.wzh !== e.zh ? `<div class="vb-ex-wzh">本处释义：${esc(x.wzh)}</div>` : ""}
         ${x.paperId ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span>
-          <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}">回到原文</button></div>` : ""}
+          <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}" data-vb-oq="${esc(x.q || "")}">${x.q ? `回到第 ${esc(x.q)} 题` : "回到原文"}</button></div>` : ""}
       </div>`;
     return `
       <article class="vb-card${e.status === "known" ? " is-known" : ""}" data-vb-id="${esc(e.id)}">
@@ -606,6 +606,7 @@
     if (op) {
       const eng = window.QuanchengExamEngine;
       if (!paperById(op.dataset.vbOpen)) { toast("这套试卷暂时不可用"); return; }
+      if (op.dataset.vbOq) { location.hash = `#/p/${op.dataset.vbOpen}/${op.dataset.vbOsec}/${encodeURIComponent(op.dataset.vbOq)}`; return; }
       if (eng && eng.openPaperAt) eng.openPaperAt(op.dataset.vbOpen, op.dataset.vbOsec, op.dataset.vbOen);
       return;
     }

@@ -342,7 +342,7 @@
       if (t) prev = t[t.length - 1];
       if (isMath) out = out.replace(/(^|[\s(（\[=,，、；;<>≤≥+×÷:：/|]|[\dA-Za-z²³⁴)\]πα-ω°′])-(?=[\dA-Za-z(√π.α-ω])/g, (m, a, off, all) => (/(?:19|20)\d\d$/.test(all.slice(0, off + 1)) && /^-?(?:19|20)\d\d/.test(all.slice(off + a.length + 1)) ? m : a + "−"));
       return out;
-    }).join("");
+    }).join("").replace(/[A-Za-z]’(?=[A-Za-z])/g, (m) => m[0] + "ʼ"); // 英文单词里的撇号用窄的那种，不然会被中文标点字体撑宽
   }
 
   root.QCCore = { typo, normalizePaper, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle };

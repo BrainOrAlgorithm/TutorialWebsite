@@ -17,7 +17,7 @@ const hard = (q) => (q.options || []).length || (String(q.answer || "").length <
 async function sheets(sel, name, width) {
   const b = await chromium.launch(), p = await (await b.newContext({ viewport: { width: 1200, height: 900 } })).newPage();
   await p.goto(`${BASE}/index.html`);
-  await p.evaluate(async (i) => { await window.QuanchengExamEngine.openPaper(i); const t = document.querySelector("[data-toggle-all-ana]"); if (t) t.click(); }, id);
+  await p.evaluate(async (i) => { const m = window.QCData.index.papers.find((x) => x.id === i); if (m && !m.ana) m.ana = String(Date.now()); await window.QuanchengExamEngine.openPaper(i); const t = document.querySelector("[data-toggle-all-ana]"); if (t) t.click(); }, id);
   await p.waitForTimeout(600);
   const n = await p.evaluate(async ([s, W]) => {
     const box = document.createElement("div"); box.style.cssText = `width:${W}px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;background:#fff;padding:6px`;

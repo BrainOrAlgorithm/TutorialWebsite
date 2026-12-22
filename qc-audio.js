@@ -26,7 +26,7 @@
     return String(en || "").replace(/\[\[\d+\|([^\]]+?)\]\]/g, "$1").replace(/<\/?u>/gi, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
   }
   function normSentence(en) {
-    return cleanEn(en).replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ").trim();
+    return cleanEn(en).replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ").trim();
   }
   function fnv8(s) {
     const bytes = new TextEncoder().encode(s);
@@ -35,7 +35,7 @@
     return ("0000000" + h.toString(16)).slice(-8);
   }
   function slug(w) {
-    return String(w || "").toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+    return String(w || "").toLowerCase().replace(/[’‘ʼ]/g, "'").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
   }
   function posClass(pos) {
     const p = String(pos || "").toLowerCase().trim().replace(/\.$/, "");

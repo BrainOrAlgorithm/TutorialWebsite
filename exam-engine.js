@@ -265,13 +265,52 @@
   let mxFrame = 0;
   function scheduleTypeset() {
     if (mxFrame) return;
-    mxFrame = requestAnimationFrame(() => { mxFrame = 0; typesetMath(document); });
+    mxFrame = requestAnimationFrame(() => { mxFrame = 0; typesetMath(document); syncEvidence(); });
   }
+  // 英语：把已展开的精讲用到的依据句在原文里标出来，段落前标段号
+  function syncEvidence() {
+    if (!window.QCEn || !engineState.paper || engineState.paper.subject !== "英语") return;
+    const root = document.getElementById("examWorkspace"); if (!root) return;
+    engineState.paper.sections.forEach((sec) => {
+      const el = root.querySelector(`[data-passage="${CSS.escape(sec.id)}"] .exam-passage`); if (!el || sec.type === "writing") return;
+      const want = new Map();
+      root.querySelectorAll(`#sec_${CSS.escape(sec.id)} .en-go`).forEach((b) => {
+        const hit = findQ(b.closest(".x-q").id.replace("qcard_", ""));
+        b.dataset.evGo.split("|")[1].split(",").forEach((i) => { if (!want.has(+i)) want.set(+i, new Set()); if (hit) want.get(+i).add(hit.q.num); });
+      });
+      const sig = [...want].map(([i, n]) => `${i}:${[...n]}`).join(";") || "0";
+      if (el._ev === sig) return;
+      el._ev = sig;
+      el.classList.toggle("ev-quiet", /完形/.test(sec.title || "") && root.querySelectorAll(`#sec_${CSS.escape(sec.id)} .x-ana`).length > 2); // 完形几乎每句都有空，展开得多时只在点“在原文里看”时标出来
+      window.QCEn.paint(el, sec, want);
+    });
+  }
+  // “在原文里看”：滚到那一句并闪一下；离开了题目就给一个回来的按钮
+  const backBtn = document.createElement("button");
+  backBtn.type = "button"; backBtn.className = "en-back"; backBtn.textContent = "回到这道题"; backBtn.hidden = true;
+  let backCard = null, backTimer = 0;
+  backBtn.addEventListener("click", () => { backBtn.hidden = true; if (backCard && backCard.isConnected) window.scrollTo({ top: backCard.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" }); });
+  document.body.append(backBtn);
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest(".en-go"); if (!b) return;
+    const [sid, ii] = b.dataset.evGo.split("|"), root = document.getElementById("examWorkspace");
+    const ms = ii.split(",").flatMap((i) => [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.en-m[data-s="${i}"]`)]);
+    if (!ms.length) { // 七选五：整句都是空格，原文里没有字可标，就跳到那个空
+      const hit = findQ(b.closest(".x-q").id.replace("qcard_", "")), box = root.querySelector(`[data-passage="${CSS.escape(sid)}"]`), hole = hit && box && [...box.querySelectorAll("button, u, span, b, i")].find((x) => x.textContent.trim() === String(hit.q.num));
+      if (hole) { backCard = b.closest(".x-q"); hole.scrollIntoView({ block: "center", behavior: "smooth" }); hole.classList.remove("q-highlight-flash"); void hole.offsetWidth; hole.classList.add("q-highlight-flash"); setTimeout(() => hole.classList.remove("q-highlight-flash"), 1600); } else UI.toast("原文里没有找到这一句");
+      return;
+    }
+    const y = window.scrollY; backCard = b.closest(".x-q");
+    ms[0].scrollIntoView({ block: "center", behavior: "smooth" });
+    ms.forEach((m) => { m.classList.remove("is-now"); void m.offsetWidth; m.classList.add("is-now"); });
+    clearTimeout(backTimer);
+    backTimer = setTimeout(() => { ms.forEach((m) => m.classList.remove("is-now")); backBtn.hidden = Math.abs(window.scrollY - y) < 120; backTimer = setTimeout(() => { backBtn.hidden = true; }, 15000); }, 1400);
+  });
   if (typeof MutationObserver !== "undefined") {
     new MutationObserver((muts) => {
       for (const m of muts) {
         for (const n of m.addedNodes) {
-          if (n.nodeType === 1 && ((n.classList && n.classList.contains("mx")) || (n.querySelector && n.querySelector(".mx:not(.mx-done)")))) {
+          if (n.nodeType === 1 && ((n.classList && n.classList.contains("mx")) || (n.classList && n.classList.contains("x-q")) || (n.querySelector && n.querySelector(".mx:not(.mx-done), .x-q, .exam-passage")) || (m.target.closest && m.target.closest("[data-passage]") && !n.matches(".en-m, .pn")))) {
             scheduleTypeset();
             return;
           }
@@ -495,7 +534,7 @@
   function normalizeFillAnswer(val) {
     return String(val || "")
       .trim()
-      .replace(/[’‘]/g, "'")
+      .replace(/[’‘ʼ]/g, "'")
       .replace(/[“”]/g, '"')
       .replace(/℃/g, "°C")
       .replace(/（/g, "(")
@@ -783,13 +822,13 @@
       .trim();
   }
 
-  function vbBtnHTML(sec, w, pos, zh, en, enzh, find) {
+  function vbBtnHTML(sec, w, pos, zh, en, enzh, find, qNum) {
     const word = String(w || "").trim();
     if (!word || !sec || subjectNow() === "语文") return "";
     const vb = window.QuanchengVocab;
     const saved = Boolean(vb && vb.isSaved && vb.isSaved(word));
     const tip = saved ? "已在单词本中（点击管理）" : "加入单词本";
-    return `<button type="button" class="vb-add${saved ? " is-saved" : ""}" data-vb-add="1" data-vb-w="${escapeHTML(word)}" data-vb-pos="${escapeHTML(pos || "")}" data-vb-zh="${escapeHTML(zh || "")}" data-vb-en="${escapeHTML(vbCleanEn(en))}" data-vb-enzh="${escapeHTML(enzh || "")}" data-vb-sec="${escapeHTML(sec.id)}"${find ? ' data-vb-find="1"' : ""} title="${tip}" aria-label="${escapeHTML(word)}：${tip}">${saved ? "✓" : "+"}</button>`;
+    return `<button type="button" class="vb-add${saved ? " is-saved" : ""}" data-vb-add="1" data-vb-w="${escapeHTML(word)}" data-vb-pos="${escapeHTML(pos || "")}" data-vb-zh="${escapeHTML(zh || "")}" data-vb-en="${escapeHTML(vbCleanEn(en))}" data-vb-enzh="${escapeHTML(enzh || "")}" data-vb-sec="${escapeHTML(sec.id)}"${find ? ' data-vb-find="1"' : ""}${qNum ? ` data-vb-q="${escapeHTML(String(qNum))}"` : ""} title="${tip}" aria-label="${escapeHTML(word)}：${tip}">${saved ? "✓" : "+"}</button>`;
   }
 
   // “word 释义”式的讲义词条拆成英文与中文
@@ -1213,23 +1252,25 @@
     const pend = isAnswerPending(q);
     const userVal = String(engineState.answers[key] || "").trim();
     const ansVis = getAnswerVisualId(engineState.paper, sec, q);
+    const en = subjectNow() === "英语" && window.QCEn && q.analysis && !q.solution && !listenOnly && !pend;
+    const enBank = en && sec.optionBank && sec.optionBank.length ? sec.optionBank : q.options || [], enOpt = en && /^[A-G]$/.test(String(q.answer || "").trim()) && enBank.find((o) => getOptionLetter(o) === String(q.answer).trim()), enZh = enOpt && q.optionsZh && q.optionsZh[String(q.answer).trim()];
     const row = (k, body, cls) => `<div class="x-step ${cls || ""}"><b class="x-lab">${k}</b><div>${body}</div></div>`;
     const kp = String(q.keyPoint || "").trim(), core = String(q.core || "").trim();
     const vocab = q.handout && Array.isArray(q.handout.vocab) ? q.handout.vocab.filter(Boolean) : [];
     const more = listenOnly || q.solution ? "" : [
       kp && !String(q.analysis || "").includes(kp) ? row("考点", `<p>${renderRichText(kp)}</p>`, "is-kp") : "",
-      core && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
+      core && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
       q.trap && !kp.includes(q.trap) ? row("易错", `<p>${renderRichText(q.trap)}</p>`, "is-trap") : "",
       vocab.length && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
     ].join("");
     const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
     return `
       <div class="x-ana">
-        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
+        <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? escapeHTML(q.solution.answer) : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>${enOpt && getOptionBody(enOpt) ? `<span class="en-ansx"><span lang="en">${renderRichText(getOptionBody(enOpt))}</span>${enZh ? `<span class="en-gl">${escapeHTML(typo(enZh))}</span>` : ""}</span>` : ""}`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
         ${pend && !listenOnly ? '<p class="x-para">这道题的官方答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
         ${ansVis ? `<div class="x-ansfig"><b class="x-lab">参考作图</b>${renderFigure(ansVis, `第 ${q.num} 题 · 参考作图`, "answer")}</div>` : ""}
         ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
-        ${q.analysis && !listenOnly && !q.solution ? renderAnalysis(q.analysis, q.answer) : ""}
+        ${en ? window.QCEn.render(sec, q, { sayWord: sayWordHTML, saySent: saySentHTML, vb: (w, pos, zh, en, enzh) => vbBtnHTML(sec, w, pos, zh, en, enzh, false, q.num), zhShown: !/^__/.test(key) && isTranslationOn(sec), rich: renderRichText, t: (x) => escapeHTML(typo(x)), check: `${ICO.check}<span class="sr">正确</span>`, cross: `${ICO.cross}<span class="sr">错误</span>` }) : q.analysis && !listenOnly && !q.solution ? renderAnalysis(q.analysis, q.answer) : ""}
         ${more}
       </div>`;
   }
@@ -2093,7 +2134,7 @@
       else if (sec.handout) engineState.peekedHandouts.add(sec.id);
       renderExamWorkspace();
     }
-    const norm = (t) => String(t || "").replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim().toLowerCase();
+    const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim().toLowerCase();
     setTimeout(() => {
       const secEl = document.getElementById(`sec_${secId}`);
       if (!secEl) return;
@@ -2139,7 +2180,7 @@
   // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
   let docxLoading = null;
   function loadDocx() {
-    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=1"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=2"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
     return Promise.all([docxLoading, loadKatex()]);
   }
   const docPic = (id, w) => {
@@ -2169,6 +2210,16 @@
   }
   const docMine = (k, v, n) => `<div class="x-step is-trap"><b class="x-lab">${k}</b><div><p>${escapeHTML(v || "未作答")}${n ? `<span class="dim">（${n}）</span>` : ""}</p></div></div>`;
 
+  // 英语：Word 的原文里也标出每题的依据句（底色 + 题号）和段号
+  function docEvidence(sec, h) {
+    const D = new DOMParser().parseFromString(`<body>${h}</body>`, "text/html"), el = D.querySelector(".passage"); if (!el) return h;
+    const want = new Map(); if (!/完形/.test(sec.title || "")) arr1(sec.questions).forEach((q) => { if (q.analysis) window.QCEn.used(sec, q).forEach((i) => { if (!want.has(i)) want.set(i, new Set()); want.get(i).add(q.num); }); });
+    window.QCEn.paint(el, sec, want);
+    el.querySelectorAll(".pn").forEach((x) => { x.className = "dim"; x.textContent += " "; });
+    el.querySelectorAll("mark.en-m[data-n]").forEach((m) => { const s = D.createElement("span"); s.className = "ev-n"; s.textContent = m.dataset.n; m.before(s); });
+    if (want.size) el.insertAdjacentHTML("beforebegin", '<p class="note">浅黄色的句子是答题依据，前面的小数字是题号。</p>');
+    return D.body.innerHTML;
+  }
   function docSection(paper, sec, mode, answersMap, ctx) {
     const isFull = mode === "full", isWrong = mode === "wrong", blank = mode === "blank";
     let qs = sec.questions || [];
@@ -2198,6 +2249,7 @@
       if (!blank) o += docAnswer(sec, q, isWrong ? docMine("你的作答", (answersMap || {})[qKey(sec.id, q.num)]) : "");
       return o;
     }).join("");
+    if (isFull && sec.passage && window.QCEn && paper.subject === "英语") h = docEvidence(sec, h);
     const tr = isFull ? arr1(sec.translation).filter((t) => t && t.en) : [];
     if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => `<p>${renderTransEnglish(it.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${escapeHTML(it.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w) => `${escapeHTML(w.w)}${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`).join("")}</div>`;
     const k = !blank && !qs.some((q) => q.solution) && sec.handout;
@@ -2230,16 +2282,17 @@
   }
 
   async function downloadWrongBookWord(items) {
-    const list = Array.isArray(items) && items.length ? items : getWrongBook();
+    const src = Array.isArray(items) && items.length ? items : getWrongBook(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s)); // 同一学科排在一起
     if (!list.length) { UI.toast("错题本还是空的"); return; }
     UI.toast("正在生成 Word，请稍等");
     const papers = {};
     await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));   // 配图和最新解析都在各自的试卷里
     try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
-    const html = `<h1>错题本</h1><p class="sub-meta">共 ${list.length} 题</p>${list.map((it, i) => {
+    const html = `<h1>错题本</h1><p class="sub-meta">共 ${list.length} 题${kinds.length > 1 ? "　" + kinds.map((s) => `${s} ${list.filter((x) => (x.subject || "其他") === s).length} 题`).join("　") : ""}</p>${list.map((it, i) => {
+      const head = kinds.length > 1 && (!i || (list[i - 1].subject || "其他") !== (it.subject || "其他")) ? `<h2>${escapeHTML(it.subject || "其他")}</h2>` : "";
       const p = papers[it.paperId], sec = p && (p.sections || []).find((s) => s.id === it.secId || s.title === it.secTitle && (s.questions || []).some((q) => String(q.num) === String(it.qNum))), q = sec && (sec.questions || []).find((x) => String(x.num) === String(it.qNum));
       const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
-      return asPaper(p || engineState.paper || { subject: "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, docMine("上次作答", it.userWrongAnswer, `错过 ${it.wrongCount || 1} 次`))}`);
+      return head + asPaper(p || engineState.paper || { subject: "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, docMine("上次作答", it.userWrongAnswer, `错过 ${it.wrongCount || 1} 次`))}`);
     }).join("")}<p class="footer-note">泉城题库　brainoralgorithm.github.io/TutorialWebsite</p>`;
     try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
     UI.toast(`已下载错题本，共 ${list.length} 题`);

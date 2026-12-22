@@ -42,13 +42,18 @@
       (s.questions || []).forEach((q) => { const y = a.q && (a.q[`${s.id}|${q.num}`] || a.q[q.num]); if (y) q.solution = y; });
     });
   }
+  // data/en/<id>.js：英语每道题的线索对应、选项讲解、完形的单词和例句
+  function applyEn(p) {
+    const a = (window.QC_EN || {})[p.id]; if (!a) return;
+    (p.sections || []).forEach((s) => (s.questions || []).forEach((q) => { if (a[q.num] && (s.translation || []).length) q.enx = a[q.num]; }));
+  }
   function load(id) {
     const p = byId.get(id);
     if (!p) return Promise.reject(new Error("没有找到这套试卷"));
     if (p._full && (p._ready || p._extra)) { window.QCCore.normalizePaper(p); return Promise.resolve(p); }
     if (pending.has(id)) return pending.get(id);
-    const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null, p.ana ? script(`analysis/${id}.js?v=${p.ana}`).catch(() => null) : null])
-      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); pending.delete(id); return p; })
+    const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null, p.ana ? script(`analysis/${id}.js?v=${p.ana}`).catch(() => null) : null, p.en ? script(`data/en/${id}.js?v=${p.en}`).catch(() => null) : null])
+      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); applyEn(p); pending.delete(id); return p; })
       .catch((e) => { pending.delete(id); throw e; });
     pending.set(id, job);
     return job;
