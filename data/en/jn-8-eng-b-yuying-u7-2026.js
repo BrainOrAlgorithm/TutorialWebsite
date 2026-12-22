@@ -175,8 +175,8 @@
 "33": {
   ask: "问的是：关于 Anna Holmwood，能推出什么。原文不会直接写出答案，要看第 4 段里她做了什么、做得怎么样。",
   m: [
-    ["B|difficult phrases","说的是同一件事",24,"hard to translate","hard 是“难的”。这一句说，书里的许多词句很难翻译。B 选项的 difficult phrases（难译的词句）说的就是它们。","难译的词句","很难翻译"],
-    ["25|them","指的是",24,"Many phrases in the book","下一句的 them（它们），指的是这一句里的 Many phrases in the book（书中的许多词句）。","它们","书中的许多词句"],
+    ["B|difficult phrases","说的是同一件事",24,"hard to translate","hard 是“难的”。原文说，书里的许多词句很难翻译。B 选项的 difficult phrases（难译的词句）说的就是它们。","难译的词句","很难翻译"],
+    ["25|them","指的是",24,"Many phrases in the book","them（它们）指的是上一句里的 Many phrases in the book（书中的许多词句）。Holmwood 改变的就是这些很难翻译的词句。","它们","书中的许多词句"],
     ["B|worked hard on","从结果看出来",25,"easy to understand and natural","这些词句本来很难翻译，她却翻译得又好懂又自然。要做到这一点，得花很多力气，这就是“下了很大功夫”。","下了很大功夫","通俗易懂、自然流畅"] ],
   l: "很难翻译的词句，她翻译得好懂又自然，说明她下了很大功夫，所以选 B。",
   w: {
@@ -208,7 +208,7 @@
     ["B|let the world understand China","说的是同一件事",1,"Chinese culture is becoming more and more popular in the world","第 1 段第一句说，中国文化在世界上越来越受欢迎。这说明世界上有更多人在了解中国。","让世界了解中国","中国文化在世界上正变得越来越受欢迎"],
     ["B|Excellent","这样才叫优秀",25,"easy to understand and natural","第 4 段说，Holmwood 把很难翻译的词句变得好懂又自然。这就是优秀的翻译。","优秀的","通俗易懂、自然流畅"],
     ["B|Excellent","带来的好处",18,"helped English speakers enjoy the movie","第 3 段说，翻译工作帮助讲英语的人欣赏到了《哪吒》。可见好的翻译能让外国人看懂中国作品。","优秀的","帮助讲英语的人欣赏到了这部电影"] ],
-  l: "三个部分讲的都是好的翻译让外国人喜欢上中国作品，所以选 B：优秀的翻译能让世界了解中国。",
+  l: "三个部分讲的都是翻译怎样帮助外国人看懂、喜欢上中国作品，所以选 B。优秀的翻译能让世界了解中国。",
   w: {
     A: "这只说了外国人喜欢中国作品，漏掉了文章一直在讲的 translation（翻译）。",
     B: "既说到了翻译，又说到了中国走向世界，和全文一致。",
@@ -252,7 +252,7 @@
     ["题目|in the future","就在这一句",25,"in the future","题目问的是未来的自动驾驶汽车。最后一句说的正是未来，所以重点看它。","未来","未来"],
     ["C|Supportive","说的是好处",25,"make our trips more convenient and safe","作者说，自动驾驶汽车也许有一天会让出行更加便捷和安全。说的都是好处，说明作者支持它。","支持的","让我们的出行更加便捷和安全"],
     ["C|Supportive","用的是好词",1,"exciting news","文章开头把这件事叫作 exciting news（令人振奋的消息）。这也是好的评价。","支持的","令人振奋的消息"] ],
-  l: "作者从开头到最后说的都是好话，所以选 C：支持的。",
+  l: "作者说自动驾驶会让出行更便捷、更安全，用的都是好词，说明他支持它，所以选 C。",
   w: {
     A: "原文说的 may（也许）只是说还没有实现，不是不相信。作者说的是它会带来的好处。",
     B: "作者提醒司机随时准备接管，是在讲安全。原文没有说作者担忧这种汽车。",
@@ -269,7 +269,7 @@
     ["C|in specific situations","意思相近",19,"in specific areas","原文说的是在特定区域内，选项说的是在特定情况下。两边都说明是有条件的，不是在哪里都行。","在特定情况下","在特定区域内"] ],
   l: "L2 要司机时刻控制，L3 在特定情况下可以自己掌控，所以选 C。",
   w: {
-    A: "避开小障碍物是原文说 L3 能做的。L2 只能提醒司机，或者自动刹车以避免碰撞（avoid collisions）。",
+    A: "避开小障碍物，原文说的是 L3。L2 只能提供 basic help（基础的帮助），例如提醒司机、自动刹车。",
     B: "说反了。司机要 at all times（时刻）控制汽车，说的是 L2，不是 L3。",
     C: "和原文的 L3 cars can take full control in specific areas（L3 级汽车可以在特定区域内完全掌控驾驶）一致。",
     D: "原文说 L2 是 driving assistance systems（驾驶辅助系统）。连 L3 都不是完全自动驾驶，L2 更不是。" },
@@ -284,7 +284,7 @@
     ["B|New Stage","也在说这件事",3,"a key step","第 1 段说，这是中国智能汽车产业的 a key step（关键一步）。这也说明有了新的进展。","新阶段","关键一步"] ],
   l: "文章讲的是 L3 汽车获准上路，中国进入新阶段，所以标题选 B。",
   w: {
-    A: "原文只简单说了以前的汽车用的是 L2，没有讲中国自动驾驶汽车的历史。",
+    A: "原文只简单说了以前大多数智能汽车用的是 L2，没有讲中国自动驾驶汽车的历史。",
     B: "说出了 L3 汽车、获批、新阶段这三点，和全文一致。",
     C: "原文只说司机要随时准备接管，没有教怎样驾驶 L3 汽车。",
     D: "原文比较的是 L3 和 L2，没有专门比较自动驾驶和人类驾驶。" },
@@ -349,7 +349,7 @@
   ask: "这一空在第 4 段中间。上一句说书的封面上有书评，下一句说一些网站有读书建议。要选的句子得把这两句连起来。",
   z: "你也可以在网上阅读书评",
   m: [
-    ["D|read reviews","小标题就是它",14,"Read reviews","这一段的小标题是“阅读书评”，整段讲的都是到哪里看书评。D 选项说的也是阅读书评。","阅读书评","阅读书评"],
+    ["D|read reviews","小标题就是它",14,"Read reviews","这一段的小标题是“阅读书评”，后面讲的也都是书评。D 选项说的也是阅读书评。","阅读书评","阅读书评"],
     ["D|also","再加一个地方",16,"on the covers of books","上一句说，书的封面上有书评。also 是“也”，说明还有另一个看书评的地方。","也","书的封面上"],
     ["D|online","说的就是网上",18,"Some websites","下一句说，一些网站提供读书建议。websites 是“网站”，网站就在网上，所以前面先说 online（在网上）。","在网上","一些网站"] ],
   l: "从封面上的书评说到网站上的书评，中间要说“网上也有”，所以填 D。",
@@ -467,7 +467,7 @@
     A: ["n.","have an interest in… 对……有兴趣","She has an interest in books about the sea.","她对讲大海的书有{兴趣}。","had little interest in it 就是“对它没什么兴趣”，搭配和意思都对。"],
     B: ["n.","healthy food 健康的食物","There was no food left on the old ship.","那艘旧船上没有{食物}了。","这里说的是一本书，和食物没有关系，food 后面也不接 in it。"],
     C: ["n.","have time to do… 有时间做……","I often have no time to read long novels.","我常常没有{时间}读长篇小说。","“没时间做某事”要说 have no time to do 或 time for，不说 time in it。"],
-    D: ["n.","save money 攒钱；spend money on… 在……上花钱","He saved some money to buy a new novel.","他攒了一些{钱}，买了一本新小说。","这里说的是作者怎么看这本书，和钱没有关系。"] },
+    D: ["n.","save money 攒钱；spend money on… 在……上花钱","He saved some money to buy a new novel.","他攒了一些{钱}，想买一本新小说。","这里说的是作者怎么看这本书，和钱没有关系。"] },
   k: "名词辨析：interest in",
   e: "容易错选 C，因为 have little time（没什么时间）很常见，但后面是 in it，time 不能这样用。" },
 "52": {
@@ -546,14 +546,14 @@
   z: "孤独",
   m: [
     ["____","要赶走的东西",17,"drive away","drive away 是“赶走、驱散”。人想赶走的是不好的感受，所以空格要填一个不好的感受。","","驱散"],
-    ["____","住的地方是这样",11,"lonely island","第 2 段最后一句说，他在一座荒凉的小岛上。lonely 有“荒凉的”意思，也有“孤独的”意思。loneliness 就是由它变来的。","","荒凉的小岛"],
+    ["____","住的地方是这样",11,"small, lonely island","第 2 段最后一句说，他在一座荒凉的小岛上。lonely 有“荒凉的”意思，也有“孤独的”意思。loneliness 就是由它变来的。","","荒凉的小岛"],
     ["____","没有人陪",11,"no people","同一句还说，岛上没有人烟。一个人都没有，当然会感到孤独。","","没有人烟"] ],
   l: "岛上只有他一个人，他想赶走的是孤独，所以选 loneliness（孤独）。",
   r: "loneliness 是不可数名词，作 drive away（驱散）的对象。形容词 lonely 把 y 变成 i，再加 ness，就变成名词。",
   w: {
     A: ["n.","bring happiness to… 给……带来快乐","Good friends can bring us a lot of happiness.","好朋友能给我们带来很多{快乐}。","快乐是好的感受，不用赶走。"],
     B: ["n.","feelings of loneliness 孤独感","Writing letters helped her forget her loneliness.","写信帮她忘掉了{孤独}。","岛上没有别人，写日记能帮他赶走孤独。"],
-    C: ["n.","show kindness to… 对……友善","Everyone in the village remembers the doctor's kindness.","村里的每个人都记得那位医生的{善良}。","善良是好的品质，不用赶走。"],
+    C: ["n.","show kindness to… 对……表现出善良","Everyone in the village remembers the doctor's kindness.","村里的每个人都记得那位医生的{善良}。","善良是好的品质，不用赶走。"],
     D: ["n.","fairness in games 比赛中的公平","Fairness is important when we play games together.","我们一起玩游戏时，{公平}很重要。","岛上只有他一个人，说不上公平不公平。公平也不用赶走。"] },
   k: "名词辨析：从小岛的样子推出来",
   e: "容易错选 A，因为没看懂 drive away（赶走）。平时说 drive away loneliness 就行，不用加 from。" },
@@ -603,14 +603,14 @@
 "61": {
   z: "最后",
   m: [
-    ["____","前面过了很久",21,"Several years later","第 4 段前面说到“几年后”。故事按时间往下讲，过了很多年，讲到最后的结果。","","几年后"],
+    ["____","前面过了很久",21,"Several years later","第 4 段前面说到“几年后”。故事按时间往下讲，过了好几年，讲到最后的结果。","","几年后"],
     ["____","故事的结局",23,"took them back home","他们被带回了家乡。回到家，故事就讲完了，所以这是“最后”发生的事。","","把他们带回了家乡"],
     ["them","指的是",22,"close friends","them（他们）指的是鲁滨孙和“星期五”。上一句说，他们成了亲密的朋友。","他们","亲密的朋友"] ],
-  l: "在岛上过了很多年，终于回了家，这是故事的结局，所以选 Finally（最后）。",
+  l: "过了好几年，他们终于回了家，这是故事的结局，所以选 Finally（最后）。",
   r: "Finally 是副词，放在句子最前面，说明这是最后发生的事。形容词 final（最后的）加 ly，就变成副词。",
   w: {
     A: ["adv.","unluckily for… 对……来说很不幸","Unluckily, it rained all day during our trip.","{不幸的是}，我们旅行时下了一整天雨。","被船救了、回了家，是幸运的事，不是不幸。"],
-    B: ["adv.","finally arrive 终于到达","Finally, the boat reached a quiet village.","{最后}，小船到了一个安静的村庄。","过了很多年终于回家，正好是故事的结局。"],
+    B: ["adv.","finally arrive 终于到达","Finally, the boat reached a quiet village.","{最后}，小船到了一个安静的村庄。","过了好几年终于回家，正好是故事的结局。"],
     C: ["adv.","will probably do… 很可能会做……","She will probably finish the book this weekend.","她这个周末{大概}会读完这本书。","船救了他们，这是已经发生的事，不用说“大概”。"],
     D: ["adv.","suddenly stop 突然停下","Suddenly, a big wave hit the small boat.","{突然}，一个大浪打在了小船上。","前面一直按时间讲，这里讲到了结局。“突然”只说事情来得快，说不出这是结局。"] },
   k: "副词辨析：故事的结局",
@@ -623,7 +623,7 @@
   l: "作者读得放不下，又感谢这本书，所以选 favorite（最喜爱的）。",
   r: "favorite 是形容词，修饰后面的名词 books（书）。one of my favorite books 是“我最喜爱的书之一”，one of 后面的名词用复数。",
   w: {
-    A: ["adj.","my favorite book 我最喜爱的书","Treasure Island is my favorite story about the sea.","《金银岛》是我{最喜爱的}大海故事。","和前面读得放不下的感受一致。"],
+    A: ["adj.","my favorite book 我最喜爱的书","Treasure Island is my favorite story about the sea.","在讲大海的故事里，我{最喜爱的}是《金银岛》。","和前面读得放不下的感受一致。"],
     B: ["adj.","a boring movie 无聊的电影","Nobody wanted to listen to his boring speech.","没有人想听他{无聊的}演讲。","这是作者起初的看法。读了以后，他已经改变了想法。"],
     C: ["adj.","an expensive coat 昂贵的大衣","That expensive watch was a gift from her uncle.","那块{昂贵的}手表是她叔叔送的礼物。","文章没有说这本书的价钱。"],
     D: ["adj.","a strange noise 奇怪的响声","We heard a strange sound in the forest.","我们在森林里听到一个{奇怪的}声音。","文章没有说这本书奇怪，只说它吸引人，还教会人勇敢。"] },
@@ -633,7 +633,7 @@
   z: "铭记",
   m: [
     ["____","固定搭配",26,"in my heart","keep … in one's heart 是固定的说法：把……记在心里。空格后面正好有 in my heart（在我心里）。","","在心"],
-    ["this lesson","指的是",25,"we must be brave enough to face them","this lesson（这一课）指的是上一句说的道理：我们必须足够勇敢地去面对。them 指的是困难（difficulties）。","这一课","我们必须足够勇敢地去面对"] ],
+    ["this lesson","指的是",25,"we must be brave enough to face them","this lesson（这一课）指的是上一句说的道理：我们必须足够勇敢地去面对。them（它们）指的是同一句里的 difficulties（困难）。","这一课","我们必须足够勇敢地去面对"] ],
   l: "把学到的道理一直记在心里，要用 keep，所以选 keep（保存、铭记）。",
   r: "keep 是谓语动词，主语是 I（我）。前面有 will（会），所以用原形。",
   w: {
@@ -666,7 +666,7 @@
   l: "前面有 the，要用最高级，good 的最高级是 best，所以选 best（最好的）。",
   r: "best 是形容词，修饰名词 version。good 的变化要单独记：good（好的）、better（更好的）、best（最好的）。",
   w: {
-    A: ["adj.","a good reader 爱读书、会读书的人","A good book can teach us many things.","一本{好}书能教会我们很多东西。","没有“最”的意思。成为最好的自己，要说 the best version。"],
+    A: ["adj.","a good friend 好朋友","A good book can teach us many things.","一本{好}书能教会我们很多东西。","没有“最”的意思。成为最好的自己，要说 the best version。"],
     B: ["adj.","a better life 更好的生活","I want to be a better reader this year.","今年我想成为一个{更好的}读者。","“更好的自己”常说 a better version of myself，前面用 a，这里是 the。"],
     C: ["adj.","the best way 最好的方法","The best time of the day is story time.","一天中{最好的}时光是讲故事的时间。","the best version of myself 就是“最好的自己”。"],
     D: ["adv.","swim well 游泳游得好","He can swim very well in the sea.","他在海里游泳游得很{好}。","well 作“好”讲时是副词，修饰动词，不能放在名词 version 前面。"] },
@@ -770,7 +770,7 @@
     ["____","指的是",18,"prince","them（他们）指两个角色。一个是上一句里的 prince（王子）。","","王子"],
     ["____","还指",17,"The bird","另一个是第 4 段前面说的 The bird（小鸟）。","","小鸟"],
     ["____","正好是两样",19,"the two most valuable things","后面说，他们是最珍贵的两样东西。王子和小鸟，正好是两样。","","最珍贵的两样东西"] ],
-  l: "动词 chose 后面要用“他们”的宾格，所以填 them（他们）。",
+  l: "they 放在动词 chose 后面，要变成 them，所以填 them（他们）。",
   r: "them 是代词，作动词 chose 的宾语，也就是被选中的对象。they 只能作主语，放在动词后面要变成 them。",
   k: "代词的形式：动词后面用 them",
   e: "容易填 their，但 their 是“他们的”，后面要接名词。也不要照抄 they，they 只能放在动词前面作主语。" },

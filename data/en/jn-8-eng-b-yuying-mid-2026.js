@@ -90,8 +90,8 @@
 "27": {
   ask: "问的是：Sally 和 Alejo 两个人都喜欢做什么。先分别看这两个人写的话，再找两个人都有的爱好。",
   m: [
-    ["B|Playing sports","Sally 喜欢的",6,"love sports","Sally 第一句就说她热爱运动。后面她说自己打曲棍球、网球和篮球，这些都是运动。","做运动","热爱运动"],
-    ["B|Playing sports","Alejo 喜欢的",19,"my favourite sport","Alejo 说这是他最喜欢的运动。可见他也喜欢做运动。","做运动","我最喜欢的运动"],
+    ["B|Playing sports","Sally 说",6,"love sports","Sally 第一句就说她热爱运动。后面她说自己打曲棍球、网球和篮球，这些都是运动。","做运动","热爱运动"],
+    ["B|Playing sports","Alejo 说",19,"my favourite sport","Alejo 说这是他最喜欢的运动。可见他也喜欢做运动。","做运动","我最喜欢的运动"],
     ["19|It","指的是",18,"football","It（这）指的是上一句里的 football（足球）。足球也是一种运动。","这","足球"] ],
   l: "Sally 热爱运动，Alejo 喜欢踢足球，两个人都喜欢做运动，所以选 B。",
   w: {
@@ -105,23 +105,23 @@
   ask: "问的是：画线的 brushing up on 是什么意思。不认识没关系，先看它后面接的是什么，再看同一句里他还做了什么。",
   m: [
     ["26|brushing up on","后面接的是",26,"my cooking skills","brushing up on 后面接的是 my cooking skills（自己的厨艺）。所以要想的是：他会让自己的厨艺怎么样。","提高","自己的厨艺"],
-    ["D|Improving","这样做的结果",26,"trying new recipes","同一句里，他说空闲时喜欢尝试新菜谱。常常学做新菜，厨艺就会变得更好，也就是“提高”。","提高","尝试新菜谱"],
+    ["D|Improving","这样做的结果",26,"trying new recipes","同一句里，他说空闲时喜欢尝试新菜谱。多做新菜，厨艺就会变得更好，也就是“提高”。","提高","尝试新菜谱"],
     ["26|my cooking skills","他本来就会",27,"making Brazilian food for my family","下一句说，他放学后喜欢给家人做巴西菜。可见他本来就会做菜，不是从头学起，而是让厨艺更好。","自己的厨艺","给家人做巴西菜"] ],
-  l: "他本来就会做菜，又常常尝试新菜谱，厨艺会越来越好，所以选 D：提高。",
+  l: "他本来就会做菜，又喜欢尝试新菜谱，厨艺会越来越好，所以选 D：提高。",
   w: {
     A: "原文没有说他把厨艺展示给别人看，只说他空闲时尝试新菜谱。",
     B: "“学习”多用来说原来不会的东西。my cooking skills（自己的厨艺）是他已经有的本领。",
     C: "原文没有说他把厨艺传给别人，只说他自己尝试新菜谱。",
-    D: "常常尝试新菜谱，厨艺就会变得更好，放进句子里意思通顺。" },
+    D: "喜欢尝试新菜谱，厨艺就会变得更好，放进句子里意思通顺。" },
   k: "猜词义：看后面接的词",
   e: "容易错选 B，因为尝试新菜谱像是在学习，但他本来就会做菜，这里说的是让厨艺更好。" },
 "29": {
   ask: "题目要把五个人和他们喜欢做的事连起来。先一个人一个人地回原文找，每找到一个，就去掉不对的选项。",
   m: [
     ["题目|Play hockey","Sally 喜欢",8,"My favourite sport is hockey","这是 Sally 写的话：我最喜欢的运动是曲棍球。所以 ① 连 d。看到这里就只剩 B 和 C 了。","打曲棍球","我最喜欢的运动是曲棍球"],
-    ["题目|Play the guitar","Justin 喜欢",14,"the guitar","这是 Justin 写的话。他说自己弹电子琴和吉他，所以 ② 连 c。B 和 C 里只有 C 是这样连的。","弹吉他","吉他"],
+    ["题目|Play the guitar","他喜欢",14,"the guitar","这是 Justin 写的话。他说自己弹电子琴和吉他，所以 ② 连 c。B 和 C 里只有 C 是这样连的。","弹吉他","吉他"],
     ["题目|Play football","Alejo 喜欢",18,"play football","这是 Alejo 写的话：我周末踢足球。所以 ③ 连 b。","踢足球","踢足球"],
-    ["题目|Cook","Thiago 喜欢",25,"love cooking","这是 Thiago 写的话：我热爱烹饪。cooking 就是由 Cook（做饭）变来的，所以 ④ 连 a。","做饭","热爱烹饪"] ],
+    ["题目|Cook","他喜欢",25,"love cooking","这是 Thiago 写的话：我热爱烹饪。cooking 就是由 Cook（做饭）变来的，所以 ④ 连 a。","做饭","热爱烹饪"] ],
   l: "剩下的 ⑤ Sarah 说晴天骑自行车（I ride my bike），连 e。所以是 ①-d、②-c、③-b、④-a、⑤-e，选 C。",
   w: {
     A: "五个都连错了。Sally 打曲棍球，Justin 弹吉他，Alejo 踢足球，Thiago 做饭，Sarah 骑自行车。",
@@ -223,7 +223,7 @@
     ["题目|smooth and rounded","就是这几个词",6,"smooth and rounded","这一句说海滩沙往往光滑圆润。原因没有写在这一句里，要看它的上一句。","光滑圆润","光滑圆润"],
     ["B|waves and water","意思相同",5,"waves and the running water","上一句讲的是海滩沙怎样形成。是海浪和流动的水在起作用，B 选项说的也是这两样。","海浪和流水","海浪和流动的水"],
     ["B|break it down","说的是同一件事",5,"break these larger pieces into smaller ones","ones 指的是 pieces（碎片）。大碎片被打碎成更小的碎片，就成了沙子。B 选项里的 it（它）指的是海滩沙。","把它打碎了","把这些较大的碎片打碎成更小的碎片"],
-    ["B|over time","就是这个词组",5,"Over time","over time 是“随着时间的推移”。海浪和流水长时间地打碎它、冲刷它，沙子就变得光滑圆润了。","随着时间的推移","随着时间的推移"] ],
+    ["B|over time","就是这个词组",5,"Over time","over time 是“随着时间的推移”，说明时间很长。海浪和流水慢慢把碎片越打越小，下一句就说沙子光滑圆润。可见光滑圆润就是这样来的。","随着时间的推移","随着时间的推移"] ],
   l: "先说海浪和流水长时间把碎片打碎，接着就说沙子光滑圆润，前面就是原因，所以选 B。",
   w: {
     A: "原文说的是 small pieces of shells, coral（贝壳、珊瑚的小碎片），不是大块的珊瑚。",
@@ -313,7 +313,7 @@
   z: "那么，给出建议总是一个好主意吗",
   m: [
     ["____","下一句的回答",11,"The answer is yes","下一句说答案是肯定的。有答案，前面就要有问题。七个选项里只有 C 是问句。","","答案是肯定的"],
-    ["C|give advice","do it 指的是",11,"do it","下一句说，我们应该用正确的方式 do it（去做）。it 指的就是本句的 give advice（给出建议）这件事。","给出建议","去做"],
+    ["C|give advice","指的就是",11,"do it","下一句说，我们应该用正确的方式 do it（去做）。it 指的就是本句的 give advice（给出建议）这件事。","给出建议","去做"],
     ["C|give advice","说的是同一件事",5,"give a solution","第 2 段第一句说，别人带着问题来，我们很自然地想给出一个解决办法。这和给出建议是同一件事。","给出建议","给出一个解决办法"] ],
   l: "后面有回答，前面就要有问题，问的又是给建议这件事，所以填 C。",
   w: {
@@ -332,7 +332,7 @@
   m: [
     ["F|talking alone","说的是同一件事",13,"talk about what is on their mind","上一句说，朋友可能只想聊聊心里的事。本句的 talking alone 接着说这件事。alone 在这里是“仅仅”，不是“独自”。","仅仅是把话说出来","聊聊心里的事"],
     ["F|make people feel better","说明了原因",12,"just want someone to listen","这一段第一句说，朋友常常只是想要有人倾听。为什么呢？因为把话说出来，心里就能好受一些。","让人感觉好一些","只是想要有人倾听"],
-    ["____","说完、听完之后",15,"After listening","下一句说“听完之后”。朋友先把话说出来，你听完了，再问他要不要建议。前后的顺序正好连得上。","","听完之后"] ],
+    ["____","说完、听完之后",15,"After listening","下一句说“听完之后”。朋友先把话说出来，你听完了，再问朋友要不要建议。前后的顺序正好连得上。","","听完之后"] ],
   l: "朋友想聊聊心里的事，因为说出来就会好受一些，所以填 F。",
   w: {
     A: "“友谊最重要”没有说到倾听和说话，和这一段连不上。它是多出来的选项。",
@@ -368,7 +368,7 @@
   z: "有时候，问题并不会很快消失",
   m: [
     ["E|does not go away quickly","所以才会这样",24,"repeat the same thing","下一句说，朋友一遍遍重复同样的事情。问题一直没有解决，朋友才会一直说它。这里的 go away 是“消失”。","并不会很快消失","重复同样的事情"],
-    ["E|does not go away quickly","也没有办法",24,"you cannot help","下一句还说，你又帮不上忙。没有人能马上解决它，所以问题不会很快消失。","并不会很快消失","你又帮不上忙"],
+    ["E|does not go away quickly","也没有办法",24,"you cannot help","下一句还说，你又帮不上忙。可见这个问题一时解决不了，所以它不会很快消失。","并不会很快消失","你又帮不上忙"],
     ["____","那该怎么做",26,"being there for her","这一段最后说，也许只要陪在她身边就行了。问题一时解决不了，能做的就是陪着她。her（她）指的是你的朋友。","","陪在她身边"] ],
   l: "问题还在，朋友才会重复说，你也帮不上忙，所以第一句填 E。",
   w: {
@@ -430,7 +430,7 @@
   z: "你说得对",
   m: [
     ["B|right","同意这个看法",9,"too dangerous to travel during a typhoon","上一句 A 说，台风期间出行太危险了。这是 A 的看法。B 觉得 A 说得对，就用这句话来回应。","对","台风期间出行太危险了"],
-    ["And","再补充一点",10,"the typhoon was worse than they expected","And 是“而且”。B 接着说台风比他们预想的还要严重，也就是更危险。they（他们）指开车回家的那家人。B 在帮 A 说话，说明 B 同意。","而且","台风比他们预想的还要严重"] ],
+    ["And","再补充一点",10,"the typhoon was worse than they expected","And 是“而且”。B 接着说台风比他们预想的还要严重，也就是更危险。they（他们）指开车回家的那家人。这句话在支持 A 的看法，说明 B 同意。","而且","台风比他们预想的还要严重"] ],
   l: "B 同意 A 的看法，还补充了一点，所以选 B：你说得对。",
   w: {
     A: "“好主意”用来回应别人的建议。A 说的是看法，不是建议。",
@@ -509,7 +509,7 @@
     A: ["v.","press the button 按按钮","He pressed the button, and the door opened at once.","他{按}下按钮，门立刻打开了。","抱住腰以后用力按压，热狗才会从喉咙里出来，前后连得上。"],
     B: ["v.","turn around 转身；turn on 打开","She turned around and saw a doctor behind her.","她{转}过身，看到一位医生站在身后。","用力转动，不能让卡在喉咙里的热狗出来。"],
     C: ["v.","put… on… 把……放在……上","He put his hand on the sick boy's head.","他把手{放}在那个生病的男孩头上。","put 后面要说出放的是什么东西。这里后面没有，句子不完整。"],
-    D: ["v.","cut… into pieces 把……切成小块","She cut the hot dog into small pieces for him.","她帮他把热狗{切}成了小块。","她是在救人，手里没有刀，也没有说要切什么东西。"] },
+    D: ["v.","cut… into pieces 把……切成小块","She cut the hot dog into small pieces for him.","她帮他把热狗{切}成了小块。","原文没有说要切什么东西。切东西也不能让热狗从 Nancy 的喉咙里出来。"] },
   k: "动词辨析：看下一句的结果",
   e: "容易错选 C，因为前面刚用过 put her arms，但 put 后面要有放的东西，这里没有。" },
 "55": {
@@ -539,7 +539,7 @@
   w: {
     A: ["adj.","be happy to do sth. 高兴做某事","We were happy to see Nancy at school again.","又在学校见到 Nancy，我们很{高兴}。","“一点儿也不高兴”，和后面说的赶快救人连不上。"],
     B: ["adj.","be scared of… 害怕……","The little boy was scared of the big dog.","那个小男孩{害怕}那只大狗。","“一点儿也不害怕”，所以她能马上去救人，前后连得上。"],
-    C: ["adj.","be excited about… 对……感到兴奋","The children were excited about the school trip.","孩子们对这次学校旅行感到很{兴奋}。","朋友出了事，没有人会兴奋，不用特别说“一点儿也不兴奋”。"],
+    C: ["adj.","be excited about… 对……感到兴奋","The children were excited about the school trip.","孩子们对这次学校旅行感到很{兴奋}。","朋友出了事，本来就不会兴奋，没有必要说“一点儿也不兴奋”。"],
     D: ["adj.","feel relaxed 感到放松","I always feel relaxed when I listen to music.","听音乐的时候，我总是感到很{放松}。","“一点儿也不放松”就是很紧张，和她马上动手、保持冷静的样子不一致。"] },
   k: "形容词辨析：注意 not… at all",
   e: "容易错选 D，因为漏看了前面的 wasn't。加上“一点儿也不”，意思就成了很紧张。" },
@@ -552,9 +552,9 @@
   r: "surprisingly 是副词，放在句子最前面，说明后面整件事让人有什么感受。Most 在这里是“最”。surprising 加 ly 就变成副词。",
   w: {
     A: ["adv.","nearly an hour 将近一个小时","It took me nearly an hour to learn first aid.","我花了{将近}一个小时学习急救。","“最几乎的是”说不通，nearly 前面不能加 most。"],
-    B: ["adv.","放在句首，表示“令人惊讶的是”","Surprisingly, the little girl knew what to do.","{令人惊讶的是}，那个小女孩知道该怎么做。","学了不到 24 小时就救了人，确实最让人惊讶。"],
-    C: ["adv.","放在句首，表示“遗憾的是”","Sadly, nobody at the table knew first aid.","{遗憾的是}，桌边没有人懂急救。","Maya 救了朋友，这是好事，不会让人难过。"],
-    D: ["adv.","放在句首或动词前，表示“终于”","We finally got to the hospital at midnight.","我们{终于}在半夜赶到了医院。","“最终于的是”说不通，finally 前面不加 most。故事到这里也没有结束。"] },
+    B: ["adv.","most surprisingly 最令人惊讶的是","Surprisingly, the little girl knew what to do.","{令人惊讶的是}，那个小女孩知道该怎么做。","学了不到 24 小时就救了人，确实最让人惊讶。"],
+    C: ["adv.","look at sb. sadly 难过地看着某人","Sadly, nobody at the table knew first aid.","{遗憾的是}，桌边没有人懂急救。","Maya 救了朋友，这是好事，不会让人难过。"],
+    D: ["adv.","finally do sth. 终于做了某事","We finally got to the hospital at midnight.","我们{终于}在半夜赶到了医院。","“最终于的是”说不通，finally 前面不加 most。故事到这里也没有结束。"] },
   k: "副词辨析：看这件事让人怎么想",
   e: "容易错选 D，因为常见到 finally 放在句子开头，但这里前面有 Most（最），两个词不能一起用。" },
 "58": {
@@ -562,7 +562,7 @@
   m: [
     ["____","真的去上课了",15,"At the class","下一句开头说“在课上”，接着说她在课上做了什么。可见她真的去参加了这个课程。","","在课上"],
     ["____","还学到了东西",15,"learned basic first aid","她在课上学了基本的急救知识。不去或者很少去上课，和这句话就对不上。","","学习了基本的急救知识"] ],
-  l: "她真的去上了课，四个词里只有 often（经常）不表示“不”，所以选 often。",
+  l: "她真的去上了课，另外三个词都有否定的意思，所以选 often（经常）。",
   r: "often 是副词，表示多久做一次，放在动词 took part in（参加）的前面。took 是 take 的过去式，说的是过去的事。",
   w: {
     A: ["adv.","never give up 永不放弃；本身就是否定，不再加 not","I will never forget the day she saved me.","我{永远不}会忘记她救我的那一天。","“从不参加”，和下一句的 At the class（在课上）矛盾。"],
@@ -700,7 +700,7 @@
   ask: "括号里给的是 not give（不给、不布置）。要做的事：先看前面 it's important for schools 这个说法，再决定 give 前面加什么、not 放在哪里。",
   z: "不布置",
   m: [
-    ["____","固定的说法",5,"important","It is important for 某人 to do 某事，是固定的说法，意思是“某人做某事很重要”。所以动词前面要加 to。","","很重要"],
+    ["____","固定的说法",5,"important","It is important for 某人 to do 某事，是固定的说法，意思是“某人做某事很重要”。所以动词前面要加 to。","","重要"],
     ["____","谁来做这件事",5,"for schools","for 后面的 schools（学校）就是做这件事的人。整句是说：学校不布置作业，这很重要。","","学校"],
     ["____","这样做的好处",5,"allowing teenagers to get close to nature freely","后面说，这样能让青少年自由地亲近大自然。不布置作业，学生才有时间出去，所以 not（不）不能漏掉。","","让青少年自由地亲近大自然"] ],
   l: "要说“做某事很重要”，动词前加 to；要说“不做”，把 not 放在 to 前面，所以填 not to give。",
@@ -733,7 +733,7 @@
   z: "精彩的",
   m: [
     ["____","修饰的是",8,"activities","空格后面的 spring-time activities 是“春季活动”。这一空说的是活动怎么样，修饰名词 activities，所以要用形容词。","","活动"],
-    ["____","作用一样",8,"different","空格前面的 different（不同的）也是形容词，也修饰活动。两个形容词可以这样排在一起。","","各种"],
+    ["____","作用一样",8,"different","空格前面的 different 也是形容词，本来是“不同的”，这里译成“各种”。它也修饰活动。两个形容词可以这样排在一起。","","各种"],
     ["____","后面举了例子",9,"digging bamboo shoots","下一句举了例子：在四川的林子里挖竹笋，还有在绿茶丛中徒步。这些活动都很有意思，用“精彩的”正合适。","","挖竹笋"] ],
   l: "修饰名词要用形容词，wonder 加 ful 变成形容词，所以填 wonderful（精彩的）。",
   r: "wonderful 是形容词，修饰名词 activities。wonder 后面直接加 ful，就变成形容词。",
