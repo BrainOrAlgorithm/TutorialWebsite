@@ -1,0 +1,150 @@
+{
+ "id": "R-045",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "kindergarten",
+   "pos": "",
+   "key": "kindergarten",
+   "text": "kindergarten.",
+   "ps": "kˈɪndəɹɡˌɑɹtᵊn .",
+   "file": "audio/w/kindergarten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get on with",
+   "pos": "phr.",
+   "key": "get-on-with",
+   "text": "get on with.",
+   "ps": "ɡɛt ˈɔn wɪð .",
+   "file": "audio/w/get-on-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ice skate",
+   "pos": "phr.",
+   "key": "ice-skate",
+   "text": "ice skate.",
+   "ps": "ˈIs skˈAt .",
+   "file": "audio/w/ice-skate.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It takes 20 minutes for Lily to finish her best rainbow drawing.",
+   "key": "777dbc03",
+   "text": "It takes 20 minutes for Lily to finish her best rainbow drawing.",
+   "file": "audio/s/R-045/777dbc03.opus",
+   "ps": "ˌɪt tˈAks twˈɛnti mˈɪnəts fɔɹ lˈɪli tə fˈɪnəʃ hɜɹ bˈɛst ɹˈAnbˌO dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
+   "key": "12476d1e",
+   "text": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
+   "file": "audio/s/R-045/12476d1e.opus",
+   "ps": "jˈɪɹz lˈATəɹ , wˌɛn hɪz tˈælənt wʌz pɹˈAzd bI pˈipᵊl , hi ˈɔlwˌAz sˈɛd , “ ˌIm stˈɪl ʤˈʌst ʧˈin ʧˈiŋz stˈudᵊnt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloze · The Secret of Monarch Lake",
+   "key": "39a76a08",
+   "text": "Cloze. The Secret of Monarch Lake.",
+   "file": "audio/s/R-045/39a76a08.opus",
+   "ps": "klˈOz . ðə sˈikɹət ʌv mˈɑnəɹk lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.",
+   "key": "2018d21e",
+   "text": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.",
+   "file": "audio/s/R-045/2018d21e.opus",
+   "ps": "slˈOli , ˌI mˌAd ɡɹˈAt pɹˈɑɡɹəs , ænd lˈæst mˈʌnθ mI dɹˈɔɪŋ wˈʌn sˈɛkənd pɹˈIz ɪn ɐn ˈɑɹt kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two photos cost 30 yuan.",
+   "key": "a68171af",
+   "text": "Two photos cost 30 yuan.",
+   "file": "audio/s/R-045/a68171af.opus",
+   "ps": "tˈu fˈOTˌOz kˈɔst θˈɜɹTi juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On photo day, I stood at the last line to hide it behind my classmate's back.",
+   "key": "8c54aef0",
+   "text": "On photo day, I stood at the last line to hide it behind my classmate's back.",
+   "file": "audio/s/R-045/8c54aef0.opus",
+   "ps": "ˌɔn fˈOTˌO dˈA , ˌI stˈʊd æt ðə lˈæst lˈIn tə hˈId ɪt bəhˈInd mI klˈæsmˌAts bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · Tom's Grandpa's Farm",
+   "key": "3285db5e",
+   "text": "A. Tom's Grandpa's Farm.",
+   "file": "audio/s/R-045/3285db5e.opus",
+   "ps": "ˈA tˈɑmz ɡɹˈændpˌɑz fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It could also take a long time for people to take photos at that time.",
+   "key": "ebfbe6c3",
+   "text": "It could also take a long time for people to take photos at that time.",
+   "file": "audio/s/R-045/ebfbe6c3.opus",
+   "ps": "ˌɪt kʊd ˈɔlsO tˈAk ɐ lˈɔŋ tˈIm fɔɹ pˈipᵊl tə tˈAk fˈOTˌOz æt ðˈæt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The other 91 people on that plane, including her mother, all died.",
+   "key": "1ff0caff",
+   "text": "The other 91 people on that plane, including her mother, all died.",
+   "file": "audio/s/R-045/1ff0caff.opus",
+   "ps": "ði ˈʌðəɹ nˈInti wˈʌn pˈipᵊl ˌɔn ðˈæt plˈAn , ɪnklˈudɪŋ hɜɹ mˈʌðəɹ , ˈɔl dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【Prizes】",
+   "key": "9e2b025f",
+   "text": "Prizes.",
+   "file": "audio/s/R-045/9e2b025f.opus",
+   "ps": "pɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dough figurine making (面人制作) is a traditional Chinese art.",
+   "key": "0e6bdee1",
+   "text": "Dough figurine making is a traditional Chinese art.",
+   "file": "audio/s/R-045/0e6bdee1.opus",
+   "ps": "dˈO fˌɪɡjəɹˈin mˈAkɪŋ ɪz ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They aimed to observe how the brain's \"wiring\" changes over time.",
+   "key": "55406b41",
+   "text": "They aimed to observe how the brain's \"wiring\" changes over time.",
+   "file": "audio/s/R-045/55406b41.opus",
+   "ps": "ðˌA ˈAmd tʊ əbzˈɜɹv hˌW ðə bɹˈAnz “ wˈIəɹɪŋ ” ʧˈAnʤᵻz ˈOvəɹ tˈIm ."
+  }
+ ]
+}
