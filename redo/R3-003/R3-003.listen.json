@@ -1,0 +1,62 @@
+{
+"id": "R3-003",
+"clips": [
+{
+"kind": "w",
+"key": "perfume",
+"text": "perfume.",
+"ps": "pˈɜɹfjˌum .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Perfume.",
+"Next word, perfume."
+],
+"said": "p ɜː f j uː m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.81,
+"peak": -5.0,
+"level": -22.0,
+"head": -140.0,
+"tail": -85.7,
+"floor": -140.0,
+"pause": 0.01,
+"click": 22.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "407ef4b0",
+"text": "Hi, I'm Li Hua.",
+"ps": "hˈI , ˌIm lˈi hwˈɑ .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Hi, I'm Leigh Hoa.",
+"Hi, I'm Li Hua."
+],
+"said": "x ai5 ʔ a m l i5 x w ɑ5",
+"diff": [],
+"weak": 4.0,
+"bad": [],
+"dur": 1.19,
+"peak": -7.1,
+"level": -21.8,
+"head": -61.6,
+"tail": -83.6,
+"floor": -101.9,
+"pause": 0.01,
+"click": 14.9,
+"blip": 0
+}
+],
+"alt": {
+"s:407ef4b0": "L6"
+}
+}
